@@ -11037,3 +11037,219 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a3a24db32d7d19655d3d108c4cad563a396ccb5af66584e28293ce229a89cfff.png)
 [Contexto 8](../../assets/originals/c872312c7a4e01e30e06019179999a615918bad21c20548835247b571e31f73b.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/27a561dff5d9db56cf13da4099e0ae67e21cc0b462d16165d71ff8d43e9f0da5.png)
+
+```text
+João, [2026.12.15 16:16]
+[ Foto ]
+
+João, [2026.12.15 16:18]
+Aproveitando este benefício, convidei a minha família a juntar-se ao TIMI e tornar-se parceira TIMI. Neste momento, os meus familiares ainda podem ter o dispositivo T6 e usufruir de 7 dias de rendimentos do dispositivo.
+
+João, [2026.12.15 16:19]
+Olá a todos, sou o João. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+João, [2026.12.15 16:19]
+[ Foto ]
+
+Vicente, [2026.12.15 16:30]
+[ Foto ]
+
+Vicente, [2026.12.15 16:31]
+Está tudo pronto. Só falta esperar pelas 20h00 para começar a comprar. 😊
+
+Carlos Brandão, [2026.12.15 16:35]
+[ Foto ]
+
+Martim, [2026.12.15 16:53]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 16:54]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 16:54]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore!
+
+O Joaquim recrutou com sucesso 5 novos membros num só dia que escolheram o dispositivo T4, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+Martim, [2026.12.15 16:54]
+Já preparei tudo para os novos membros da equipa. Falta 1 hora para já ser possível comprar os produtos do TIMI MALL.
+
+TIMI, [2026.12.15 16:56]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c872312c7a4e01e30e06019179999a615918bad21c20548835247b571e31f73b.png)
+[Contexto 2](../../assets/originals/c1217b1d18e52ac744cc70e6d80bac84e42ee59352ba67eaf06053fcfe3f6ce9.png)
+[Contexto 3](../../assets/originals/d0cfe50e22fe0deb7d49a147d259ba9b612329b5f6d0715ad1afcc536bc2856a.png)
+[Contexto 4](../../assets/originals/1e7ecd66fbb8667c4dc36efc0e8d6f045b253ba817a7f2ba82f38cc86a93682c.png)
+[Contexto 5](../../assets/originals/b4f23221c4d51bc40a569aadbedd6525bac84790311ff3aa5c977fbb58bc1b86.png)
+[Contexto 6](../../assets/originals/2418ab2605ef1a0c5592bb439dccdf819e8e5c9b2cc188fec808a536d4a36594.png)
+[Contexto 7](../../assets/originals/2bc702a6c5d7eabd9e3aea4fb16d4a5ff2ea6d5a4bd8375975f94f1ddfff4f63.png)
+[Contexto 8](../../assets/originals/27a561dff5d9db56cf13da4099e0ae67e21cc0b462d16165d71ff8d43e9f0da5.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/a1e2349e7ce6fb434a4ab76cea4fe5807600dec39a3964e53ad4e485ef01f17c.png)
+
+```text
+Olivia, [2026.12.15 15:32]
+Olá a todos, sou a Olivia. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.15 15:43]
+[ Vídeo ]
+
+TIMI, [2026.12.15 15:43]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+zaqueu, [2026.12.15 15:47]
+[ Foto ]
+
+cabeça, [2026.12.15 15:52]
+ola boa tarde alguém me pode mandar.  o folheto onde. tem as lojas com parsaria da TIMi
+
+TIMI, [2026.12.15 16:00]
+[ Vídeo ]
+
+TIMI, [2026.12.15 16:00]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore!
+
+O Joaquim recrutou com sucesso 5 novos membros num só dia que escolheram o dispositivo T4, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+Cláudia, [2026.12.15 16:09]
+[ Foto ]
+
+João, [2026.12.15 16:16]
+[ Foto ]
+
+João, [2026.12.15 16:18]
+Aproveitando este benefício, convidei a minha família a juntar-se ao TIMI e tornar-se parceira TIMI. Neste momento, os meus familiares ainda podem ter o dispositivo T6 e usufruir de 7 dias de rendimentos do dispositivo.
+
+João, [2026.12.15 16:19]
+Olá a todos, sou o João. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+João, [2026.12.15 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27a561dff5d9db56cf13da4099e0ae67e21cc0b462d16165d71ff8d43e9f0da5.png)
+[Contexto 2](../../assets/originals/0db59f2d7867045ad7fd27476d890185476c483fba27cfaa81a322b120f368b3.png)
+[Contexto 3](../../assets/originals/00bf48f82c176d917b4e3f3771a3c6852c4fd608be9609236e2575c725b5844b.png)
+[Contexto 4](../../assets/originals/dfc8cc4783913bd190a267122e96721c4538d8afa2795935cfdaf28e7c2c5514.png)
+[Contexto 5](../../assets/originals/37b39f67baa666e366a579c99cbb40c4a94ef49e00357fb5484106ee6f19e04c.png)
+[Contexto 6](../../assets/originals/a854ee4d6108cb2f4a5a2e1ae639aa62f29fdc0dc57d95915a9c0d514470f080.png)
+[Contexto 7](../../assets/originals/160d6010d26161b229844eb8b6e8cdfde8f935ce6fdf15c3c6e4232873631b00.png)
+[Contexto 8](../../assets/originals/a1e2349e7ce6fb434a4ab76cea4fe5807600dec39a3964e53ad4e485ef01f17c.png)
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/f4268968ccc949cb08e371740709e34735d53bee257639c67445440116b15280.png)
+
+```text
+Andre, [2026.12.15 15:10]
+carregador top trocado pelos pontos
+
+Andre, [2026.12.15 15:11]
+a minha primeira troca de pontos
+
+TIMI, [2026.12.15 15:20]
+[ Vídeo ]
+
+TIMI, [2026.12.15 15:20]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+Olivia, [2026.12.15 15:27]
+[ Foto ]
+
+TIMI, [2026.12.15 15:30]
+[ Vídeo ]
+
+TIMI, [2026.12.15 15:30]
+🎉 Parabéns ao Fernando, parceiro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Cada promoção é o testemunho do esforço e da dedicação, e também um passo importante rumo a uma nova etapa. Esperamos que o Fernando continue a manter uma atitude proativa e empreendedora, assuma um papel de liderança, ajude mais parceiros a aprender e a crescer, e fortaleça a equipa!
+
+Esperamos também que os outros parceiros sigam o exemplo do Fernando, ajam ativamente, se aperfeiçoem constantemente e procurem alcançar novas conquistas o mais breve possível! 👏
+
+Olivia, [2026.12.15 15:30]
+Convidei o meu vizinho para se juntar ao TIMI como parceiro TIMI e gerar rendimentos no TIMI. Eu também recebi o direito de utilizar o dispositivo T5 durante 5 dias, podendo assim usufruir dos rendimentos do dispositivo. Além da comissão que me é devida, ainda recebo uma recompensa extra de 50% sobre a comissão.
+
+Olivia, [2026.12.15 15:31]
+[ Foto ]
+
+Afonso, [2026.12.15 15:31]
+Olá a todos, eu sou ( Afonso )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( Rafael) a ser promovido a Elite ( S )!
+
+💰 Recebi com sucesso ( 200 ) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Olivia, [2026.12.15 15:32]
+Olá a todos, sou a Olivia. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.15 15:43]
+[ Vídeo ]
+
+TIMI, [2026.12.15 15:43]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+zaqueu, [2026.12.15 15:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a1e2349e7ce6fb434a4ab76cea4fe5807600dec39a3964e53ad4e485ef01f17c.png)
+[Contexto 2](../../assets/originals/cfa426e2eebe3cc6d9bca3c5d8d8ebe23406c2a481835a560c516322a135bb18.png)
+[Contexto 3](../../assets/originals/1ae80107992acb2b3337aa7faaba3f8632bf48a74ddf1a95cac13dccee5ff788.png)
+[Contexto 4](../../assets/originals/838f55ae176eca64b25040447e4f433838df7a633df3ed5e9e0c8edde6e45856.png)
+[Contexto 5](../../assets/originals/259c330a28432adfe2ec8dcb006503ad9d05649653a9527fe5d3799d02f27999.png)
+[Contexto 6](../../assets/originals/8fb2c356e34ed3f8775d6cafff7358678852b6efc63607e044108cc09fdeeaf1.png)
+[Contexto 7](../../assets/originals/927ce7419f53cfd10510f3eb759f817f8c0026608157ce7c2356f901c2c11e6f.png)
+[Contexto 8](../../assets/originals/f4268968ccc949cb08e371740709e34735d53bee257639c67445440116b15280.png)
+
