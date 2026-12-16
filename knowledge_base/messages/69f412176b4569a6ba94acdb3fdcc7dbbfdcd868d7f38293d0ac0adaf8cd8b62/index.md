@@ -5898,3 +5898,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b61bc8832bee841ec46b84c709d94577634c11c3443dfa8087c93369a51c9eae.png)
 [Contexto 8](../../assets/originals/27d95a210c815e067299d3d7ad6afc0476b4bd67d0b82d471acde7c5d8f140c6.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/66461aa5a7a426e0ed9555db7271716a75afc63c82df9659ba9ef9524ccc0cad.png)
+
+```text
+Ray, [2026.12.15 16:13]
+1.18 obg
+
+Leticia, [2026.12.15 16:13]
+1.02
+
+Henrique Santos, [2026.12.15 16:13]
+[ Foto ]
+
+Luziene Araújo, [2026.12.15 16:13]
+0.11 obrigado
+
+nunes, [2026.12.15 16:13]
+[ Foto ]
+
+Dália Da Silva, [2026.12.15 16:13]
+1.06. obrigada timi
+
+Alda, [2026.12.15 16:13]
+[ Foto ]
+
+Ildefonso, [2026.12.15 16:13]
+qual o codigo?
+
+Azorianguy, [2026.12.15 16:13]
+o,86
+
+Vítor Garcia, [2026.12.15 16:13]
+1.52
+
+Samuel, [2026.12.15 16:13]
+0.04
+
+Santos, [2026.12.15 16:13]
+[ Foto ]
+
+nuñez, [2026.12.15 16:13]
+Obrigada
+
+Santos, [2026.12.15 16:14]
+obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27d95a210c815e067299d3d7ad6afc0476b4bd67d0b82d471acde7c5d8f140c6.png)
+[Contexto 2](../../assets/originals/074417cdc3c1ffcd3a26103b5659ebe086bb6b01d84f6412258f7727ab0a5b8f.png)
+[Contexto 3](../../assets/originals/54ac837ac393a3813ca166d471a2ee20231b335a097b266a006ed07a99665439.png)
+[Contexto 4](../../assets/originals/3694c4c2e9f17d494ebf7e84361ab9fd8f70f043cbdbd876209d1cefa4b01230.png)
+[Contexto 5](../../assets/originals/f34262753dcded5e587a53fc7b2608e36af65f7afec5f4a3910c5ba4c82f711d.png)
+[Contexto 6](../../assets/originals/5c87171e54eb8e90ba3740a6126e463bdd7760e68ab9254be31b88b55fbecbd9.png)
+[Contexto 7](../../assets/originals/5c588e19e1880dac14f2d608bcd75b172ace95a313571740e4c158d5c28bdfad.png)
+[Contexto 8](../../assets/originals/66461aa5a7a426e0ed9555db7271716a75afc63c82df9659ba9ef9524ccc0cad.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/099f37e3379953e2493704acdc995635c540b5704082c35fc87a2517a63e913a.png)
+
+```text
+Agata, [2026.12.15 16:13]
+Por favor, não envie mensagens como «ok», «ok», «sim», «sim», «sim». Isso dificulta a receção do código .
+
+Rafaela, [2026.12.15 16:13]
+[ Foto ]
+
+figueira, [2026.12.15 16:13]
+obrigado timi 0.09
+
+carlos, [2026.12.15 16:13]
+0,89
+
+maria Lourenço, [2026.12.15 16:13]
+Obrigada
+
+MORETTO, [2026.12.15 16:13]
+Valeu Timiiii
+
+Graziele, [2026.12.15 16:13]
+[ Foto ]
+
+ilailson, [2026.12.15 16:13]
+1.53 
+obrigado
+
+Jes. sika, [2026.12.15 16:13]
+1,48 💚
+
+carla, [2026.12.15 16:13]
+0.31
+
+vitinho, [2026.12.15 16:13]
+1.04 🔥🔥🔥
+
+Alessandra, [2026.12.15 16:13]
+1,21 obrigada
+
+Agata, [2026.12.15 16:13]
+Por favor, não envie mensagens como «ok», «ok», «sim», «sim», «sim». Isso dificulta a receção do código .😡😡😡😡😡
+
+Alrimar, [2026.12.15 16:13]
+1,34 gratidão
+
+nunes, [2026.12.15 16:13]
+Obrigado Teodoro
+
+vitinho, [2026.12.15 16:13]
+Obrigado
+
+santos, [2026.12.15 16:13]
+1,07
+
+klifton, [2026.12.15 16:13]
+0.06 😂
+
+Laura, [2026.12.15 16:13]
+0,35
+
+Hermes, [2026.12.15 16:13]
+Obrigada
+
+Ray, [2026.12.15 16:13]
+1.18 obg
+
+Leticia, [2026.12.15 16:13]
+1.02
+
+Henrique Santos, [2026.12.15 16:13]
+[ Foto ]
+
+Luziene Araújo, [2026.12.15 16:13]
+0.11 obrigado
+
+nunes, [2026.12.15 16:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66461aa5a7a426e0ed9555db7271716a75afc63c82df9659ba9ef9524ccc0cad.png)
+[Contexto 2](../../assets/originals/361a02d9852e173ef71e6ca56a485fd4e84fd964d03b4959cfbb6d8c8d81d220.png)
+[Contexto 3](../../assets/originals/7251a3b37c32f7b70f15aefeeef7f570103194bfb433a9d31e3008a1515f7242.png)
+[Contexto 4](../../assets/originals/b35c3b5094d97445c22b5be7469e1f44755c00a1f689ee1eaceb292d5e5abf74.png)
+[Contexto 5](../../assets/originals/849980e8d7c679301746db860ba743f10b97d7d0419a7f58055ee2f098405afd.png)
+[Contexto 6](../../assets/originals/fc554fb13e0a60dd62893d28b5ec929ade838a3ec64c652e702e56cdc9dff961.png)
+[Contexto 7](../../assets/originals/3e95c51050dad47042bab696ae2ee8264ef13b6763886d2bc379ff25b27eeab9.png)
+[Contexto 8](../../assets/originals/099f37e3379953e2493704acdc995635c540b5704082c35fc87a2517a63e913a.png)
+
