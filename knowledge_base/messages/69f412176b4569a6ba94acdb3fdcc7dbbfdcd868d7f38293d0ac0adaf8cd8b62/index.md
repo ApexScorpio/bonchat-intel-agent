@@ -7922,3 +7922,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2c45b27a0d254f91fa42ef9ae46fae89d34e3dfd41a8c1c7fdfa935fa8634e56.png)
 [Contexto 8](../../assets/originals/1145da940f0a733fe6e8bb008f07893c2e2f150fb27faad0f129c6be357785e6.png)
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/d62270a651f808111712c4bb6d07c3bf2240ef15b345b1ac002d8fc461a6e7a6.png)
+
+```text
+MJ Pires, [2026.12.15 14:12]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 14:12]
+Podemos expressar o nosso agradecimento por escrito
+
+MORETTO, [2026.12.15 14:13]
+ok....Gostaria de agradecer a todos aqui pela união e energia positiva, hoje cheguei á T4 Obrigado a todos e á minha equipe \Õ/\Õ/\Õ/
+
+Paulinho Couto, [2026.12.15 14:14]
+Parabéns 👏🏻👏🏻
+
+Yolanda, [2026.12.15 14:14]
+parabéns 🎉
+
+MORETTO, [2026.12.15 14:14]
+tmj 💪💪💪
+
+MORETTO, [2026.12.15 14:14]
+Valeu Yolanda !!
+
+TIMI, [2026.12.15 14:18]
+[ Foto ]
+
+Sara, [2026.12.15 14:18]
+[ Foto ]
+
+TIMI, [2026.12.15 14:18]
+🎉 A Cléria, agente de nível 3 da região de Bragança, organizou com sucesso uma reunião de equipa, com a participação ativa de mais de 40 parceiros no local!
+
+Isto não só demonstra a excelente capacidade de organização da Cléria, como também reflete a boa coesão da equipa!
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação, e impulsionem o crescimento conjunto da equipa. 👏💪
+
+Sara, [2026.12.15 14:20]
+Agradeço à pessoa que me convidou pela ajuda. Também consegui juntar-me ao TIMI sem problemas, tornar-me parceiro oficial TIMI e gerar rendimentos no TIMI. E ainda recebi 7 dias de direito de utilização do dispositivo T6. Que bom!
+
+MORETTO, [2026.12.15 14:20]
+👏👏👏
+
+Pedro Bureman, [2026.12.15 14:20]
+[ Foto ]
+
+Haian, [2026.12.15 14:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1145da940f0a733fe6e8bb008f07893c2e2f150fb27faad0f129c6be357785e6.png)
+[Contexto 2](../../assets/originals/5ad2d8087f9afd2ad5f293f86fa1c7520c0175d24c29e5b5fac980d11f5d6d4f.png)
+[Contexto 3](../../assets/originals/e33f97475a2f4323bc41d4a01ed7b54c97af437880d5a35fc464a24736d6c598.png)
+[Contexto 4](../../assets/originals/072dad293755bc87d6294d36870ca9694afefecbb89971ad0d91b5cd9c60ab4a.png)
+[Contexto 5](../../assets/originals/dfb9016cbe1796a829fc065bddbaa67b8745a19da7209455a246c2a810341509.png)
+[Contexto 6](../../assets/originals/f930860a7ae3f2d24805623fd30f469c293beda2ee4f7a1ab13aa89ab891903d.png)
+[Contexto 7](../../assets/originals/6b2c4a6873901d22bb58886fc4088d8fea2e887012e379083a7302ed941261c4.png)
+[Contexto 8](../../assets/originals/d62270a651f808111712c4bb6d07c3bf2240ef15b345b1ac002d8fc461a6e7a6.png)
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/25ef41ff62d65ec2929cf21757cda97377b9320c2772145d4b02c655031d5077.png)
+
+```text
+diego, [2026.12.15 14:02]
+[ Foto ]
+
+Rodrigo, [2026.12.15 14:03]
+Meu Deus esta comissão é tão generosa 😍👍🏻👍🏻
+
+Lucy MArie, [2026.12.15 14:06]
+Quando convidas um membro com equipamento T5 também podes receber esta generosa comissão de recrutamento
+
+Paulinho Couto, [2026.12.15 14:09]
+[ Foto ]
+
+MORETTO, [2026.12.15 14:10]
+è permitido enviar áudio no grupo pessoal?
+
+Paulinho Couto, [2026.12.15 14:11]
+Pelo que me lembro parece que não é permitido
+
+MORETTO, [2026.12.15 14:11]
+Ah ok...ia envir um áudio de agradecimento, mas tudo bem
+
+MJ Pires, [2026.12.15 14:12]
+[ Foto ]
+
+MJ Pires, [2026.12.15 14:12]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 14:12]
+Podemos expressar o nosso agradecimento por escrito
+
+MORETTO, [2026.12.15 14:13]
+ok....Gostaria de agradecer a todos aqui pela união e energia positiva, hoje cheguei á T4 Obrigado a todos e á minha equipe \Õ/\Õ/\Õ/
+
+Paulinho Couto, [2026.12.15 14:14]
+Parabéns 👏🏻👏🏻
+
+Yolanda, [2026.12.15 14:14]
+parabéns 🎉
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d62270a651f808111712c4bb6d07c3bf2240ef15b345b1ac002d8fc461a6e7a6.png)
+[Contexto 2](../../assets/originals/2860204c5fb76af2355b30e436d4fc1f900f39460fb3e2974dff4e35dad14071.png)
+[Contexto 3](../../assets/originals/a88383e0e40dd012e7566581f39a1dd26a53161c520a38cf3814957fe4effe16.png)
+[Contexto 4](../../assets/originals/20eda8aeba4285ba7aa10725233f28459f3118caed13635ac7bd4c245b914695.png)
+[Contexto 5](../../assets/originals/081a14e61300be82ef587ba77e6e5bfaa0386619f3608128dcc12216a62fe364.png)
+[Contexto 6](../../assets/originals/b2cd86ab9580d328fc86aeaabfc4018cfa387d2eaf52820e18078fd609ab7ff6.png)
+[Contexto 7](../../assets/originals/4826d692883fa87ecda04d294cf641337f49dd606c5d5dd576012d79d7ce88bc.png)
+[Contexto 8](../../assets/originals/25ef41ff62d65ec2929cf21757cda97377b9320c2772145d4b02c655031d5077.png)
+
