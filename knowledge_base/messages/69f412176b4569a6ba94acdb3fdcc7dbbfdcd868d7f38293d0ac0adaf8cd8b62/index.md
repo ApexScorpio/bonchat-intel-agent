@@ -12877,3 +12877,176 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6dd89ee06f586c89c8683c3b9de00af68a026032559b92ff4a379c8442498677.png)
 [Contexto 8](../../assets/originals/7f02401068a3d528aa3db6b498f6146990245420739fdcd1753810be191827d5.png)
 
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/36c2c5cb127f8456b54a7b4376eefd2cb1d9eb884afeb8e248868b336a2539be.png)
+
+```text
+TIMI--NO.08, [2026.12.15 11:03]
+Espero que, no decorrer do trabalho de mercado, não se limitem a apresentar os benefícios da atividade, mas ajudem também os novos parceiros a compreender plenamente o modelo de cooperação da TIMI e as regras da atividade, para que decidam autonomamente se participam ou não.
+
+TIMI--NO.08, [2026.12.15 11:04]
+Além disso, gostaria também de recordar a todos uma questão sobre a atividade do TIMI MALL.
+
+TIMI--NO.08, [2026.12.15 11:04]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 11:05]
+O horário de abertura da atividade é em hora de Portugal:
+
+12:00—13:00
+
+20:00—21:00
+
+O valor de participação neste produto é de 600 USDT, o ciclo do produto é de 15 dias e cada parceiro pode comprar, no máximo, 3 unidades.
+
+TIMI--NO.08, [2026.12.15 11:05]
+Se tiver interesse na área do MALL, pode contactar a assistente MALL do respetivo gestor para conhecer as informações do projeto e, depois, decidir se participa de acordo com a sua situação real.
+
+TIMI--NO.08, [2026.12.15 11:06]
+A seguir, gostaria de falar com todos sobre a confiança entre parceiros e a política de proteção de ativos da empresa.
+
+TIMI--NO.08, [2026.12.15 11:06]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 11:07]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 11:07]
+Quer no desenvolvimento pessoal quer na construção de equipas, a base da cooperação é sempre a confiança mútua, e a confiança vem do conhecimento pleno e da comunicação transparente.
+
+TIMI--NO.08, [2026.12.15 11:08]
+No processo de expansão do mercado, é inevitável encontrar alguns amigos que tenham dúvidas em relação à TIMI; isso é perfeitamente normal.
+
+TIMI--NO.08, [2026.12.15 11:08]
+O que é preciso fazer não é apressar-se a convencê-los, mas sim responder com paciência às suas perguntas, para que compreendam claramente o modelo de cooperação, as responsabilidades de ambas as partes e as condições concretas da política de proteção de ativos.
+
+TIMI--NO.08, [2026.12.15 11:09]
+Se os parceiros existentes ainda tiverem dúvidas quanto a continuar a cooperação, podem também contactar o seu gestor para conhecer o processo de pedido de devolução dos fundos, as condições aplicáveis e os custos relevantes, e só depois decidir se continuam a cooperação.
+
+TIMI--NO.08, [2026.12.15 11:09]
+Espero que cada parceiro possa desenvolver a cooperação de forma voluntária, com base numa compreensão plena.
+
+TIMI--NO.08, [2026.12.15 11:10]
+O fim de 2026 está cada vez mais próximo. Espero que todos revejam seriamente os seus objetivos anuais, vejam que planos ainda não foram concluídos e que problemas dos membros da equipa ainda precisam da nossa ajuda para serem resolvidos.
+
+TIMI--NO.08, [2026.12.15 11:10]
+O desenvolvimento do mercado não depende de uma única atividade, mas sim da aprendizagem contínua, da comunicação proativa e da ação concreta de cada parceiro.
+
+TIMI--NO.08, [2026.12.15 11:10]
+Espero que todos acolham 2027 com objetivos mais claros e uma atitude mais positiva!
+
+TIMI--NO.08, [2026.12.15 11:11]
+Por fim, peço a todos que estejam atentos às informações sobre a reunião do diretor-geral, organizem o seu tempo com antecedência e participem na reunião com atenção.
+
+TIMI--NO.08, [2026.12.15 11:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f02401068a3d528aa3db6b498f6146990245420739fdcd1753810be191827d5.png)
+[Contexto 2](../../assets/originals/355027d7cd46c9fa41834c0dd62d7e2878348e3bca87b10111ac92273563a113.png)
+[Contexto 3](../../assets/originals/8ab7a89923f9b96875929c6381ac779c141cf78213c09bfccca9012491f96d44.png)
+[Contexto 4](../../assets/originals/32e5a3e68657902faaa058ad495205aff607a2c4ad0749923683e80bb6f7b5a0.png)
+[Contexto 5](../../assets/originals/1c2913641950a7a8053ffcdee10b3cc6dddb18a49c58deffdfd965239f3aa04d.png)
+[Contexto 6](../../assets/originals/7e464561a3e7c3dd84b30ea0a495542f3e9d2a3e7db3681871464e5f69970613.png)
+[Contexto 7](../../assets/originals/0aa0a0171cec302a47953dee1d4e82b38b912b051445ff7033acfceacb3029a9.png)
+[Contexto 8](../../assets/originals/36c2c5cb127f8456b54a7b4376eefd2cb1d9eb884afeb8e248868b336a2539be.png)
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/b7a891e46f2cc3a6ecaff140f716d9b27ce751b6bfe8cadce1d0efd62d421920.png)
+
+```text
+TIMI--NO.08, [2026.12.15 10:59]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 10:59]
+🎉🎉🎉O parceiro Felipe, da região do Brasil, organizou com sucesso um jantar de equipa com mais de 40 participantes!
+
+Através da comunicação cara a cara durante o jantar, muitos parceiros escolheram juntar-se à TIMI no local.
+
+Esperamos que mais parceiros ajam proativamente, colaborem de mãos dadas, fortaleçam continuamente a equipa e criem juntos um futuro melhor!
+
+Denis Cabral, [2026.12.15 10:59]
+😉 🙌
+
+escobar, [2026.12.15 10:59]
+bom dia famíia timi, mais um dia para prosperar e levar outros a prosperar!
+
+Denis Cabral, [2026.12.15 10:59]
+Bom.dia família TIMI!!!
+
+joão miguel, [2026.12.15 10:59]
+boas
+
+Gomes Sanca, [2026.12.15 10:59]
+Bom dia
+
+lança, [2026.12.15 10:59]
+Bom dia TIMI uma ótima semana para todos
+
+TIMI--NO.08, [2026.12.15 11:00]
+Bom dia a todos os parceiros da TIMI!
+
+TIMI--NO.08, [2026.12.15 11:00]
+Para atingir a meta faseada de 2% de quota de mercado até ao final de dezembro de 2026, a empresa lançou uma nova ronda de atividades limitadas de fim de ano, esperando alargar ainda mais a influência da marca, dar a conhecer a TIMI a mais pessoas e, ao mesmo tempo, criar mais oportunidades de intercâmbio de mercado e de desenvolvimento de equipas para os parceiros.
+
+TIMI--NO.08, [2026.12.15 11:01]
+A maior característica desta atividade é que tanto os parceiros novos como os antigos podem usufruir dos respetivos benefícios da atividade.
+
+TIMI--NO.08, [2026.12.15 11:01]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 11:02]
+Em primeiro lugar, a recompensa de recomendação para os parceiros existentes: durante a atividade, a recompensa aumenta 50%.
+
+Recomendar parceiro T3: 56 + 28 = 84 USDT
+
+Recomendar parceiro T4: 195 + 97,5 = 292,5 USDT
+
+Recomendar parceiro T5: 405 + 202,5 = 607,5 USDT
+
+TIMI--NO.08, [2026.12.15 11:02]
+Em segundo lugar, os benefícios exclusivos para novos parceiros.
+
+Escolher o equipamento T3: usufruir do benefício de rendimento do equipamento T4 durante 3 dias.
+
+Escolher o equipamento T4: usufruir do benefício de rendimento do equipamento T5 durante 5 dias.
+
+Escolher o equipamento T5: usufruir do benefício de rendimento do equipamento T6 durante 7 dias.
+
+TIMI--NO.08, [2026.12.15 11:03]
+Período da atividade: de 14 a 20 de dezembro.
+
+Durante a atividade, é proibido que uma pessoa utilize várias contas; as recompensas correspondentes devem ser solicitadas junto dos respetivos gestores.
+
+TIMI--NO.08, [2026.12.15 11:03]
+Espero que, no decorrer do trabalho de mercado, não se limitem a apresentar os benefícios da atividade, mas ajudem também os novos parceiros a compreender plenamente o modelo de cooperação da TIMI e as regras da atividade, para que decidam autonomamente se participam ou não.
+
+TIMI--NO.08, [2026.12.15 11:04]
+Além disso, gostaria também de recordar a todos uma questão sobre a atividade do TIMI MALL.
+
+TIMI--NO.08, [2026.12.15 11:04]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 11:05]
+O horário de abertura da atividade é em hora de Portugal:
+
+12:00—13:00
+
+20:00—21:00
+
+O valor de participação neste produto é de 600 USDT, o ciclo do produto é de 15 dias e cada parceiro pode comprar, no máximo, 3 unidades.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36c2c5cb127f8456b54a7b4376eefd2cb1d9eb884afeb8e248868b336a2539be.png)
+[Contexto 2](../../assets/originals/b0eb8d46e6544705037e39f658f5649091bf37bec600b452f9fb0e31e67d0696.png)
+[Contexto 3](../../assets/originals/1f8f4b31cb53e4177cad0bcad037c440ffd2414d587779e574a7c005dde2d383.png)
+[Contexto 4](../../assets/originals/59b17d6822e1f2df5eb3b063ea7487236482960deecb10c5452ddae8c6144c9e.png)
+[Contexto 5](../../assets/originals/75b21ffdb1d1f76459ea73bc596df57fbdb6380565779048825b09d8d4fe0bf1.png)
+[Contexto 6](../../assets/originals/84658ca7ed22f70631f7845f9889fd12d618ed0aa8249ec781a1ae00ac26bd5b.png)
+[Contexto 7](../../assets/originals/fadc3efbfeb6b876b3bde6a072f9e6938579af000e24981148a8ce2b151cc793.png)
+[Contexto 8](../../assets/originals/b7a891e46f2cc3a6ecaff140f716d9b27ce751b6bfe8cadce1d0efd62d421920.png)
+
