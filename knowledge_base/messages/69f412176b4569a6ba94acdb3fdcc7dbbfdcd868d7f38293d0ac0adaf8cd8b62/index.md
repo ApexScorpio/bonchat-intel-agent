@@ -571,3 +571,129 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/8ec65a4ead2c323d6109f4e8c5faeff109207a2b79368c920f0d778ec4635e83.png)
 [Contexto 9](../../assets/originals/311eb2f1fbec2187dcfb26158d40b62dc9419ebd4ce81847c5d8e0864bfbdc69.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/3832ab131199712a562c282a53a4523346221a4906c28344d26066a5ef11e9d1.png)
+
+```text
+Vady, [2026.12.15 21:41]
+[ Foto ]
+
+Francisco, [2026.12.15 21:42]
+[ Foto ]
+
+Yolanda, [2026.12.15 21:42]
+você está na Timi a algum tempo e já deve ter visto que e proibido dar bom dia boa noite ou boa tarde este tipo de mensagem enche a cx de mensagens.De o exemplo
+
+Yolanda, [2026.12.15 21:42]
+[ Foto ]
+
+Francisco, [2026.12.15 21:42]
+🥳🥳
+
+Jorge Freitas, [2026.12.15 21:42]
+👊
+
+Júlio, [2026.12.15 21:43]
+😄😍
+
+Andreia Lima, [2026.12.15 21:45]
+boa noite
+
+Túlio Vaz, [2026.12.15 21:45]
+[ Vídeo ]
+
+Túlio Vaz, [2026.12.15 21:45]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+Salvador, [2026.12.15 21:47]
+Parece que muitos colegas já alcançaram um enorme sucesso na TIMI 👏🏻👏🏻
+
+Alex Novais, [2026.12.15 21:48]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 21:48]
+Claro que sim desde que te esforces também podes alcançar o sucesso na TIMI 😜
+
+Vinicius rafael, [2026.12.15 21:49]
+boa tarde! alguém tem o código de agora?
+
+Vailavai, [2026.12.15 21:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/311eb2f1fbec2187dcfb26158d40b62dc9419ebd4ce81847c5d8e0864bfbdc69.png)
+[Contexto 2](../../assets/originals/33c2a25bfae458a84d496b9e45b7f7109152fcf05b8302fc92024315c4301550.png)
+[Contexto 3](../../assets/originals/af770cdba25e55a83b4c2b44ba679e968a24202baf3a4eb01341ac272c4593b4.png)
+[Contexto 4](../../assets/originals/9d5bd6736a0cc4dda2db0eef208ca2a5caa0f4ee45943fb112af12de2db6a0df.png)
+[Contexto 5](../../assets/originals/57de2fd53e27ace5ff02ab74bc18659867998d136cd7264b874eb30b1979998a.png)
+[Contexto 6](../../assets/originals/5e5db2f441cc7bdbb978d340cc34459291a9d2b027f5e1c018a0cb921f27c1a8.png)
+[Contexto 7](../../assets/originals/7d28573ac2cc8180b9745ac57159126bbeb31f9babe704ce47d0fb1a11a0cad5.png)
+[Contexto 8](../../assets/originals/3832ab131199712a562c282a53a4523346221a4906c28344d26066a5ef11e9d1.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/58c0388e8f56a0cdcf0bf47a6e3cd91679b1b4393e08ae2c010ab022003c3b95.png)
+
+```text
+Olivia, [2026.12.15 21:37]
+[ Foto ]
+
+Oliveira, [2026.12.15 21:37]
+essas foram a recompensa que recebi
+
+Salvador, [2026.12.15 21:37]
+Excelente parabéns recentemente também estou a planear convidar um amigo para se juntar à minha equipa
+
+Olivia, [2026.12.15 21:37]
+Olá a todos, sou a Olivia. Acabei de convidar dois amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Silva, [2026.12.15 21:38]
+boa noite
+
+Filipe Mealha, [2026.12.15 21:38]
+885465
+
+Marcelo Santos, [2026.12.15 21:39]
+Olá pessoal
+
+Santiago, [2026.12.15 21:39]
+Boa noite
+
+Ediney007, [2026.12.15 21:40]
+boa noite
+
+Ana, [2026.12.15 21:40]
+[ Foto ]
+
+Vady, [2026.12.15 21:41]
+[ Foto ]
+
+Francisco, [2026.12.15 21:42]
+[ Foto ]
+
+Yolanda, [2026.12.15 21:42]
+você está na Timi a algum tempo e já deve ter visto que e proibido dar bom dia boa noite ou boa tarde este tipo de mensagem enche a cx de mensagens.De o exemplo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3832ab131199712a562c282a53a4523346221a4906c28344d26066a5ef11e9d1.png)
+[Contexto 2](../../assets/originals/cf5e26493160d6a8535327ba872c0dba94d56a6acfb78806f9e515fa222b618d.png)
+[Contexto 3](../../assets/originals/f6fa1968f97573fb23ff4fd0b49e49e2f8538ef2196d10c2abd3da1893c26615.png)
+[Contexto 4](../../assets/originals/4b7c9cd9949c94fa3ed6d4961c43e4129edc30f6d648dea4474816c8a9b61562.png)
+[Contexto 5](../../assets/originals/9bf36fd137d0051d9aec0be53bc72a61587010a72ac1d2fc05f986afb95cc385.png)
+[Contexto 6](../../assets/originals/d0b1d02817a1507c4d9ddbac379abf97923e3481464261fe8b7d63618d2100b3.png)
+[Contexto 7](../../assets/originals/6deb56eb655665e801bc65b4b28a655a9b1d270da0ab1c7bfa59d407eb7dfdf4.png)
+[Contexto 8](../../assets/originals/58c0388e8f56a0cdcf0bf47a6e3cd91679b1b4393e08ae2c010ab022003c3b95.png)
+
