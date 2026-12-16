@@ -1489,3 +1489,160 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b2abeaa0cd2d42017514a02454bc8e3dbcd3b6d7da3cf195e7281058f1f2c59b.png)
 [Contexto 8](../../assets/originals/29061210bfb8011ed76b3577e2af17e96ccb7e2579844674b0f1bcb62ccd3b43.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/a11aa5f7cc76a20a775fc2fde677cca5f42eed87c7a760627319e92ba0196b32.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.15 15:43]
+Gastar 600 USDT numa compra; ao fim de 15 dias, pode receber o capital de 600 USDT + 208 USDT de rendimento, num total de 808 USDT.
+
+Jorge, [2026.12.15 15:52]
+[ Foto ]
+
+Jorge, [2026.12.15 15:52]
+Obrigado pela ajuda da pessoa que me convidou. Já está tudo pronto.
+
+Marilda, [2026.12.15 15:55]
+Olá  não to conseguindo fazer o deposito na Binance porque está fora do ar, como posso fazer, posso abrir uma conta na okx?
+
+Violeta, [2026.12.15 16:05]
+sim, podes. eu também fiz por lá
+
+Cláudia, [2026.12.15 16:09]
+[ Foto ]
+
+Luziene Araújo, [2026.12.15 16:09]
+Boa tarde equipe Timi
+
+AmáliA, [2026.12.15 16:21]
+[ Foto ]
+
+Marilda, [2026.12.15 16:21]
+Desculpa  a perturbação  kkk eu posso carregar  agora e deixar só  pra comprar  na hora? Eu não saquei o do outro que comprei e lá  tem 138, posso só  completar  e na hora comprar?
+
+Rogério, [2026.12.15 16:22]
+boa tarde a todos
+
+Mendonca, [2026.12.15 16:24]
+pode sim, .as precisa acompanhar os prados das promoções
+
+Olivia, [2026.12.15 16:28]
+Prepara a conta TIMI MALL com antecedência e começa a comprar depois das 20h00. Assim, a probabilidade de conseguires comprar é maior, porque as vagas são limitadas. 😊
+
+Vicente, [2026.12.15 16:30]
+[ Foto ]
+
+Vicente, [2026.12.15 16:31]
+Está tudo pronto. Só falta esperar pelas 20h00 para começar a comprar. 😊
+
+Marilda, [2026.12.15 16:32]
+Poderia me fazer um passo a passo pra isso, não  sei fazer e ja pedi ajuda e ninguém  me ajuda. já estou com o dinheiro  na okx, depois vou na TIMI MALL faço  a recarga  não  é  isso?  depois aparece um QR code e onde copio e colo esse código? Tenho dificuldade .
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29061210bfb8011ed76b3577e2af17e96ccb7e2579844674b0f1bcb62ccd3b43.png)
+[Contexto 2](../../assets/originals/979e5c6915f2a2516e84c85ef46983e4185b40eef2a849b4095034151be83a9d.png)
+[Contexto 3](../../assets/originals/de17e096fa83fa71e10f9531801fc64937d722599923db4f2d1567bce28718ab.png)
+[Contexto 4](../../assets/originals/85977d6ccbc85ddd2c5785fb8d34af7c05cc06162acde611596d1471eb8150c7.png)
+[Contexto 5](../../assets/originals/dd52db6cc7ae5400375d38a79005eeb7e80f258e6d1c545b131586c9055b0956.png)
+[Contexto 6](../../assets/originals/8b194880e7760ec2dc59acf11cd19a838881172f5d464114dd4608c605d44b9c.png)
+[Contexto 7](../../assets/originals/684ee870186c17011571dc02738ae2e9915d36b34abfb60df84f9b5c15cb47ff.png)
+[Contexto 8](../../assets/originals/a11aa5f7cc76a20a775fc2fde677cca5f42eed87c7a760627319e92ba0196b32.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/560960ec482bf8a6ecb3988aa4707d24ac563ed40dbc2c4524674f6ff52b73db.png)
+
+```text
+Manuel, [2026.12.15 15:13]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 15:27]
+[ Foto ]
+
+Mendonca, [2026.12.15 15:31]
+muito obrigado pela orientação
+
+Man, [2026.12.15 15:35]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 15:36]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.15 15:36]
+👏👏👏Parabéns ao parceiro que investiu 500 USDT num produto com benefícios da loja TIMI e, ao fim de 13 dias, levantou o capital + o rendimento, num total de 628 USDT.
+
+u41933 maria, [2026.12.15 15:37]
+o preço das sapatilhas
+
+TIMI Mall — Administrador, [2026.12.15 15:42]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 15:43]
+Gastar 600 USDT numa compra; ao fim de 15 dias, pode receber o capital de 600 USDT + 208 USDT de rendimento, num total de 808 USDT.
+
+Jorge, [2026.12.15 15:52]
+[ Foto ]
+
+Jorge, [2026.12.15 15:52]
+Obrigado pela ajuda da pessoa que me convidou. Já está tudo pronto.
+
+Marilda, [2026.12.15 15:55]
+Olá  não to conseguindo fazer o deposito na Binance porque está fora do ar, como posso fazer, posso abrir uma conta na okx?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a11aa5f7cc76a20a775fc2fde677cca5f42eed87c7a760627319e92ba0196b32.png)
+[Contexto 2](../../assets/originals/6d23775380a75060617b7df57591f6c1b762987f0113aac499da585aed581699.png)
+[Contexto 3](../../assets/originals/d817967545e84c6da53f9d5f3602795bb762554e41df5199a65ebc5f73cd78b9.png)
+[Contexto 4](../../assets/originals/bf216b9b4672c0747bcc631c6220689d31eb2d9e116987278dc375efd36be52c.png)
+[Contexto 5](../../assets/originals/f1278703e590e8901c99b25494db8ba5c517ed6f8c6353694812cae71b5fc62c.png)
+[Contexto 6](../../assets/originals/4d04184edb8822edcaec00303d97b1657671520147863539fd3802f2d5487060.png)
+[Contexto 7](../../assets/originals/1b04fa0ca8cad62a51e7e3bbb41ec6f65f94cc7d36a07172a7775124670a2f25.png)
+[Contexto 8](../../assets/originals/560960ec482bf8a6ecb3988aa4707d24ac563ed40dbc2c4524674f6ff52b73db.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/7416f7def3b8cf5f81ead20d4ca296d13f7267568a8e0d764aa62fe97f0200e2.png)
+
+```text
+Timi-120-Lar de Idosos, [2026.12.15 14:46]
+[ Foto ]
+
+Timi-120-Lar de Idosos, [2026.12.15 14:47]
+Recebimento bem sucedido, obrigado Orion pela ajuda em todos os esclarecimentos.
+
+Obrigado James!
+
+Obrigado TIMI!
+
+Timóteo, [2026.12.15 14:52]
+[ Foto ]
+
+Alice, [2026.12.15 14:55]
+[ Foto ]
+
+Rhayssa, [2026.12.15 15:01]
+[ Foto ]
+
+Manuel, [2026.12.15 15:13]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 15:27]
+[ Foto ]
+
+Mendonca, [2026.12.15 15:31]
+muito obrigado pela orientação
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/560960ec482bf8a6ecb3988aa4707d24ac563ed40dbc2c4524674f6ff52b73db.png)
+[Contexto 2](../../assets/originals/afe43afdcb4deacc8918acaa8ca41c806598ef53320762f0fb81a37caf47b7d0.png)
+[Contexto 3](../../assets/originals/e0762ff711ea2b2187a1f065b15c8615387537a4310aa6b5a8619681bb0ba427.png)
+[Contexto 4](../../assets/originals/9e9153e1614ee005200877647d496043aa220453a01b0b60b3a41b168e68e400.png)
+[Contexto 5](../../assets/originals/495b6f6a78ddabb9a24e1c0a149eac05513a34ffdd4a51952a8c7334376cddb3.png)
+[Contexto 6](../../assets/originals/2a67f276eb8843ce4a66ff90d1dd9a870a60daadd99eaf155891741c3c24fac2.png)
+[Contexto 7](../../assets/originals/6e73d9e9f32f765d6ba21899cc8c12f41a3948ced60258c9daea70088371f4c2.png)
+[Contexto 8](../../assets/originals/7416f7def3b8cf5f81ead20d4ca296d13f7267568a8e0d764aa62fe97f0200e2.png)
+
