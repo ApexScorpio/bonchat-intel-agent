@@ -268,3 +268,142 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/936665454a5156fcad65d09bfdeeb08e8ab808ce8e1c5a40220b9f5873a84583.png)
 [Contexto 8](../../assets/originals/1b23c6d41604a98748c1f7e475365ed3e36ae488bb155590ac5c9907fac22be0.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/eec5a1292b5c13c6e598cb75e1db046c7e8d7eb3c95ae026d5846d28fbd43b5c.png)
+
+```text
+Sara, [2026.12.15 20:25]
+Ainda não investi em nenhuma
+
+Tânia, [2026.12.15 20:25]
+Ainda faltam algumas pessoas na minha equipa que querem comprar agora. O administrador pode ajudar a reabrir a compra para todos? Eu vou ajudá-los.
+
+Sara, [2026.12.15 20:25]
+Não funcionou
+
+Vailavai, [2026.12.15 20:25]
+Ok entao pode livremente
+
+João, [2026.12.15 20:25]
+já não tem mais vagas
+
+SiriusBar, [2026.12.15 20:25]
+Invista no que escolher, desde que esteja disponível. A senha de transação é, por defeito, 123456. A não ser que a tenha alterado...
+
+Valdemar, [2026.12.15 20:26]
+Desta vez, o tempo de compra foi demasiado rápido. Já comprei 2 vezes e queria comprar uma terceira, mas as vagas esgotaram-se.
+
+Filipa, [2026.12.15 20:26]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:26]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:26]
+Clique aqui e envie-me a captura de ecrã.
+
+TIMI Mall — Administrador, [2026.12.15 20:27]
+Esperamos que possa compreender: esta noite há apenas 200 vagas e, assim que forem preenchidas, a atividade termina.
+
+TIMI Mall — Administrador, [2026.12.15 20:27]
+Esperamos que possa compreender: esta noite há apenas 200 vagas e, assim que forem preenchidas, a atividade termina.
+
+Filipa, [2026.12.15 20:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b23c6d41604a98748c1f7e475365ed3e36ae488bb155590ac5c9907fac22be0.png)
+[Contexto 2](../../assets/originals/06fc5dcbea0deba595db7b1ccc648686266a189318ab09dd959272e880688340.png)
+[Contexto 3](../../assets/originals/a9510851cf9f3e499a9afff8a3fa1b3293a2382dea5c38664138528a9e67dd33.png)
+[Contexto 4](../../assets/originals/8b0978597fdc1b4f55f975fcb880e5981037bb0b7bc140b28d3c6eb8812db4b2.png)
+[Contexto 5](../../assets/originals/4d74370db51cbfce7cdc71c20c9e4d7c10cec499adf1dea9c134a739fce81ba1.png)
+[Contexto 6](../../assets/originals/c527e01712560dcc251826dab80398c54880b3618115261d3cff842e58c53354.png)
+[Contexto 7](../../assets/originals/e65b2a6b9c5e3d7e6e12622ea3785ad8dce7c993ff5c18e3a00c1e452e43c8aa.png)
+[Contexto 8](../../assets/originals/eec5a1292b5c13c6e598cb75e1db046c7e8d7eb3c95ae026d5846d28fbd43b5c.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/08a235122726d1dcf41bb080b472e9cda32a69af51f21746d1248edd9145d684.png)
+
+```text
+Débora, [2026.12.15 20:22]
+[ Foto ]
+
+Iulian ghet, [2026.12.15 20:22]
+ja acabou ?
+
+TIMI Mall — Administrador, [2026.12.15 20:22]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:22]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram preenchidas, o que significa que esta campanha dos ténis de desporto em fibra de carbono com benefícios da loja TIMI chegou ao fim com sucesso.
+
+Os parceiros que não conseguiram comprar devem continuar atentos às informações do grupo e podem também consultar outros produtos da loja TIMI. Depois de comprarem qualquer produto, podem obter rendimento normalmente.
+
+Débora, [2026.12.15 20:22]
+a de 600 sim
+
+Filipa, [2026.12.15 20:23]
+[ Foto ]
+
+Filipa, [2026.12.15 20:23]
+Alguém sabe o que se passa
+
+TIMI Mall — Administrador, [2026.12.15 20:23]
+Já comprou 3 vezes, certo?
+
+Débora, [2026.12.15 20:23]
+e só clicar em cima da opção q vc quer
+
+TIMI Mall — Administrador, [2026.12.15 20:24]
+Volte à página inicial da sua conta da loja e envie-me uma captura de ecrã.
+
+TIMI Mall — Administrador, [2026.12.15 20:24]
+Pode comprar livremente produtos da loja TIMI.
+
+Vailavai, [2026.12.15 20:24]
+Se ja invedtiu na de duzentos alguma vez acho que agora ja nao podr so noutra superior
+
+Sara, [2026.12.15 20:25]
+E a primeira vez que estou a tentar investir
+
+Sara, [2026.12.15 20:25]
+Ainda não investi em nenhuma
+
+Tânia, [2026.12.15 20:25]
+Ainda faltam algumas pessoas na minha equipa que querem comprar agora. O administrador pode ajudar a reabrir a compra para todos? Eu vou ajudá-los.
+
+Sara, [2026.12.15 20:25]
+Não funcionou
+
+Vailavai, [2026.12.15 20:25]
+Ok entao pode livremente
+
+João, [2026.12.15 20:25]
+já não tem mais vagas
+
+SiriusBar, [2026.12.15 20:25]
+Invista no que escolher, desde que esteja disponível. A senha de transação é, por defeito, 123456. A não ser que a tenha alterado...
+
+Valdemar, [2026.12.15 20:26]
+Desta vez, o tempo de compra foi demasiado rápido. Já comprei 2 vezes e queria comprar uma terceira, mas as vagas esgotaram-se.
+
+Filipa, [2026.12.15 20:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eec5a1292b5c13c6e598cb75e1db046c7e8d7eb3c95ae026d5846d28fbd43b5c.png)
+[Contexto 2](../../assets/originals/943204f3b1b8f3cbef2bf193b2f5693940be87a9327f607f50de5cd37464472d.png)
+[Contexto 3](../../assets/originals/26c7d474eca35a67dda445eec27132b485924f6fda95ad9c04e1e850b176dfa7.png)
+[Contexto 4](../../assets/originals/94756d63400087d721caba7c91f7259cb7180059f641241a5987f3dcc2f06d98.png)
+[Contexto 5](../../assets/originals/3653d1dd18d0a3eb904be029061571c499b144c81ac8c0fd0bf34eb996d9d8fe.png)
+[Contexto 6](../../assets/originals/af54a10ea970a28f85bfa0d47c164c46d26c96b6aa453d2fbdec47bb47493631.png)
+[Contexto 7](../../assets/originals/ef3e2e3594288f11d8d7b80928249f0956d65729aa99c509ece08d2106a7a3db.png)
+[Contexto 8](../../assets/originals/08a235122726d1dcf41bb080b472e9cda32a69af51f21746d1248edd9145d684.png)
+
