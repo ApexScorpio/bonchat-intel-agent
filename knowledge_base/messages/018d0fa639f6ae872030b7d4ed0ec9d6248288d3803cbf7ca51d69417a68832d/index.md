@@ -5835,3 +5835,266 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e12113018bb33e8d482c67ea660a440c52799c54904996f37ec921d8da7da629.png)
 [Contexto 8](../../assets/originals/c312f011c6bac16ea8714b755ae00a7898abb99047fda36f0e93ebb40e2aa74f.png)
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/8f7f04b9b87c88da0ba235e26d2ce9f79b9887c33156195997fadb9cda7ccdc1.png)
+
+```text
+Daisy, [2026.12.15 21:15]
+Seria muito especial se pudéssemos contar com a presença do Theodore na festa
+
+kaue, [2026.12.15 21:15]
+Churrasco
+
+Neves, [2026.12.15 21:15]
+Cozido à portuguesa
+
+Alberto, [2026.12.15 21:15]
+churrasco
+
+Papi, [2026.12.15 21:15]
+tudo
+
+Gustavo henrique, [2026.12.15 21:15]
+Cerveja
+
+Rodrigues, [2026.12.15 21:15]
+frango
+
+Elisângela Gonçalves, [2026.12.15 21:15]
+pizza
+
+Jhonatan, [2026.12.15 21:15]
+churrascaria
+
+Rodrigo Carvalho, [2026.12.15 21:15]
+salmão com grilos e uma punheta
+
+PLK2, [2026.12.15 21:15]
+carne
+
+moreira, [2026.12.15 21:15]
+Bacalhau
+
+Olinda, [2026.12.15 21:15]
+bacalhau
+
+Miguel Libanio, [2026.12.15 21:15]
+Rodízio carne
+
+seven, [2026.12.15 21:15]
+borrego ou marisco
+
+Sandra de Sá Pereira, [2026.12.15 21:16]
+Bacalhau
+
+Joana, [2026.12.15 21:16]
+sushi
+
+Daisy, [2026.12.15 21:16]
+Bacalhau
+
+Jacyra Sebastião, [2026.12.15 21:16]
+Picanha
+
+Fernanda, [2026.12.15 21:16]
+suchi
+
+Rosilene, [2026.12.15 21:16]
+Churras o
+
+João Montes, [2026.12.15 21:16]
+Marisco
+
+Salomé, [2026.12.15 21:16]
+Bacalhau
+
+Richar, [2026.12.15 21:16]
+churrasco
+
+Victor, [2026.12.15 21:16]
+bacalhau
+
+Ailine, [2026.12.15 21:16]
+marisco
+
+nuñez, [2026.12.15 21:16]
+churrasco
+
+Anibal, [2026.12.15 21:16]
+picanha com batatas
+
+Olga, [2026.12.15 21:16]
+tudo
+
+Mendonca, [2026.12.15 21:16]
+sushi
+
+lauri, [2026.12.15 21:16]
+charrasco
+
+Tatss, [2026.12.15 21:16]
+Bacalhau 😂
+
+sandra, [2026.12.15 21:16]
+Shushi
+
+luiza, [2026.12.15 21:16]
+comida
+
+Jorgedias, [2026.12.15 21:16]
+churrasco
+
+Nuno Soares, [2026.12.15 21:16]
+carne da boa
+
+Rodrigues, [2026.12.15 21:16]
+churrasco
+
+carla, [2026.12.15 21:16]
+Comida chinesa
+
+Paulo Ramalho, [2026.12.15 21:16]
+suchi
+
+Neuza Alexandra, [2026.12.15 21:16]
+bacalhau
+
+Zuleica, [2026.12.15 21:16]
+bacalhau com natas
+
+Edgar, [2026.12.15 21:16]
+algo bom
+
+Luísa Montenegro, [2026.12.15 21:16]
+churrasco
+
+Ana Silva, [2026.12.15 21:16]
+picanha
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2cc2c7772307034ba40632c211e70ba120f27fce84a9ca31229c259b45cda407.png)
+[Contexto 2](../../assets/originals/cb29ec62654484c45fb03e5332074aba8176d04020f07697044b8fc7df7b6e7c.png)
+[Contexto 3](../../assets/originals/fc2c8bfaef63b0a2809dc86995316e0b84688a8b8cae77005097fdba00787a12.png)
+[Contexto 4](../../assets/originals/42d785b034e69dcf8f5b7d7b71940c7e9bae6bd379dbba3163b0b1be1e2fd23d.png)
+[Contexto 5](../../assets/originals/006ce6f8522acdc0eca56aa8f4e94bcc9e578c14fafacf41f60a48453b0a9c4f.png)
+[Contexto 6](../../assets/originals/43729c6fcf0096e725ba9992bc3610a1fe4e1c44f4637ad25648d37d75346eab.png)
+[Contexto 7](../../assets/originals/b1768d4d4395a2630a91be64b5d46853e6652a6555b18aae8386ddf6ada07845.png)
+[Contexto 8](../../assets/originals/8f7f04b9b87c88da0ba235e26d2ce9f79b9887c33156195997fadb9cda7ccdc1.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/c74fdae09c8f80af885eb0a8b3d94e2d838128c9be70f43a23e919d93baa8ee7.png)
+
+```text
+Miguel, [2026.12.15 21:10]
+Sim
+
+Mikail, [2026.12.15 21:10]
+sim
+
+Ediney007, [2026.12.15 21:10]
+sim
+
+mimi, [2026.12.15 21:10]
+Vamossss 🥷🏽
+
+Boni, [2026.12.15 21:10]
+sim
+
+Marcos, [2026.12.15 21:10]
+sim]
+
+Gabriel, [2026.12.15 21:10]
+Sim
+
+Edgar Afonso, [2026.12.15 21:10]
+lembro
+
+Elena Marjineanu, [2026.12.15 21:10]
+sim
+
+Theodore, [2026.12.15 21:11]
+Afinal, depois de um ano inteiro de trabalho, é raro haver uma festa para relaxar um pouco.
+
+Theodore, [2026.12.15 21:11]
+Normalmente todos devem andar ocupados com o trabalho e com todo o tipo de assuntos; quando chega o Natal, deviam dar-se ao menos um pouco de descanso e de alegria!
+
+Theodore, [2026.12.15 21:11]
+A propósito disso, tenho uma ideia.
+
+Theodore, [2026.12.15 21:12]
+Este Natal, será que podemos não só conversar online, mas também organizar alguns jantares de equipa presenciais?
+
+Theodore, [2026.12.15 21:12]
+Pensem bem: normalmente conversamos no grupo e talvez todos os dias vejam as mensagens uns dos outros, mas muitos parceiros nem sequer sabem qual é a cara uns dos outros.
+
+Theodore, [2026.12.15 21:12]
+Um exemplo simples: só a equipa do Rui em Portimão já tem mais de 1000 pessoas.
+
+Theodore, [2026.12.15 21:13]
+Mas é possível que as pessoas da própria equipa nem saibam quantas pessoas tem a sua equipa.
+
+Theodore, [2026.12.15 21:13]
+Talvez algumas pessoas sejam muito ativas nas conversas online e, na vida real, fiquem muito caladas, haha!😄
+
+Theodore, [2026.12.15 21:13]
+Por isso acho que o Natal é uma boa oportunidade.
+
+Theodore, [2026.12.15 21:14]
+Podem combinar com os parceiros que estão por perto, escolher um bom restaurante, comer, conversar e tirar algumas fotografias.
+
+Theodore, [2026.12.15 21:15]
+[ Foto ]
+
+Theodore, [2026.12.15 21:15]
+Faço-vos uma pergunta: se este Natal organizarmos um jantar de equipa, o que é que vos apetece mais comer?
+
+Anna Sofia, [2026.12.15 21:15]
+tudo
+
+Eduardo Pita, [2026.12.15 21:15]
+Sushi
+
+Daisy, [2026.12.15 21:15]
+Seria muito especial se pudéssemos contar com a presença do Theodore na festa
+
+kaue, [2026.12.15 21:15]
+Churrasco
+
+Neves, [2026.12.15 21:15]
+Cozido à portuguesa
+
+Alberto, [2026.12.15 21:15]
+churrasco
+
+Papi, [2026.12.15 21:15]
+tudo
+
+Gustavo henrique, [2026.12.15 21:15]
+Cerveja
+
+Rodrigues, [2026.12.15 21:15]
+frango
+
+Elisângela Gonçalves, [2026.12.15 21:15]
+pizza
+
+Jhonatan, [2026.12.15 21:15]
+churrascaria
+
+Rodrigo Carvalho, [2026.12.15 21:15]
+salmão com grilos e uma punheta
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f7f04b9b87c88da0ba235e26d2ce9f79b9887c33156195997fadb9cda7ccdc1.png)
+[Contexto 2](../../assets/originals/f4b729be203cf37365eaa3d800843d670252c1eac4092a49229c46a337124eed.png)
+[Contexto 3](../../assets/originals/0848f5e30914ea8e72b841ef9e8c47783737da87fd08c4c1de02c0a25f9032fa.png)
+[Contexto 4](../../assets/originals/ffc58d0000c34c2e8abebb3cce3331a490df3b318e9a3407b97fff51dd8c06db.png)
+[Contexto 5](../../assets/originals/96885d5ec1f2b2c542b1d754668b0a92d88030737300dc6809c4fd9684baac03.png)
+[Contexto 6](../../assets/originals/528b6e413df36fc1120f5b747abc11aa7a591d973c67c14597b4e6696f99d870.png)
+[Contexto 7](../../assets/originals/bcc60e70482a431bbb0189bd1693eac6d4c8d0ac0924d06f7b58e9b866324a06.png)
+[Contexto 8](../../assets/originals/c74fdae09c8f80af885eb0a8b3d94e2d838128c9be70f43a23e919d93baa8ee7.png)
+
