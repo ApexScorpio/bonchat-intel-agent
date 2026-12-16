@@ -2754,3 +2754,180 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/443ecd161033d5ded96fe5a695c97f0578538bf517bfcc6b79c8e7daa5b416e8.png)
 [Contexto 8](../../assets/originals/24b572d6fab1e64a693a4d9e84c8565953ef7a7c228435cf3a72c19a1da64929.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/49d1f0aff9b42de4851f2bc24b1f6f99a515eee4853a531ec7b47fac577871a3.png)
+
+```text
+Miguel, [2026.12.15 21:32]
+Obrigado
+
+angilo, [2026.12.15 21:32]
+[ Foto ]
+
+Mónica Pinheiro, [2026.12.15 21:32]
+ok
+
+keily, [2026.12.15 21:32]
+Tudo ok
+
+angilo, [2026.12.15 21:32]
+[ Foto ]
+
+Vargas, [2026.12.15 21:32]
+é vdd 😅
+
+Preciosa Correia, [2026.12.15 21:32]
+[ Foto ]
+
+Preciosa Correia, [2026.12.15 21:32]
+[ Foto ]
+
+Preciosa Correia, [2026.12.15 21:32]
+[ Foto ]
+
+Preciosa Correia, [2026.12.15 21:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24b572d6fab1e64a693a4d9e84c8565953ef7a7c228435cf3a72c19a1da64929.png)
+[Contexto 2](../../assets/originals/601c4e6dd8f19c72089d5ff367247acf2f0cf8f12d79bd7877d487a4ae232441.png)
+[Contexto 3](../../assets/originals/c2c1cf4ee973617725cb48389e8dce20070eee2684284f24035f3df4e1b0c495.png)
+[Contexto 4](../../assets/originals/b0eee28a77a4c76fe80400745ab30db18ba2d7b0e39d831ebb0f752278340fd7.png)
+[Contexto 5](../../assets/originals/a32020c40164fdbfabe8cd18eecf124fdadcf1a3dc3cda351725236d5f4f5af2.png)
+[Contexto 6](../../assets/originals/843e1c3b0fbabde7f97a33cd4d6722ed165521a1d1cb64eafa7bfacd3218bb69.png)
+[Contexto 7](../../assets/originals/72caaac4c14997b95063f3ee8a031c96215e3bded76e3d31c95e1ff6e4d0acfd.png)
+[Contexto 8](../../assets/originals/49d1f0aff9b42de4851f2bc24b1f6f99a515eee4853a531ec7b47fac577871a3.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/28c7fdbe47ec2a9ae0d787e7c6b7cb76cb166d2f20d7d09066253509c4aa0091.png)
+
+```text
+Marco, [2026.12.15 21:32]
+[ Foto ]
+
+Jorgedias, [2026.12.15 21:32]
+ok
+
+angilo, [2026.12.15 21:32]
+[ Foto ]
+
+Edgar Afonso, [2026.12.15 21:32]
+☕️
+
+angilo, [2026.12.15 21:32]
+[ Foto ]
+
+alan, [2026.12.15 21:32]
+OK
+
+abel, [2026.12.15 21:32]
+Obrigado
+
+Odália, [2026.12.15 21:32]
+Obrigada vou organizar o jantar
+
+Bruno, [2026.12.15 21:32]
+tudo ok
+
+Ramos, [2026.12.15 21:32]
+obrigado
+
+heliodoro, [2026.12.15 21:32]
+o saber estar à mesa é importante
+
+angilo, [2026.12.15 21:32]
+[ Foto ]
+
+Miguel, [2026.12.15 21:32]
+Obrigado
+
+angilo, [2026.12.15 21:32]
+[ Foto ]
+
+Mónica Pinheiro, [2026.12.15 21:32]
+ok
+
+keily, [2026.12.15 21:32]
+Tudo ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fcf51bba7365455d5717a51efdc70a3dbb3699a1ee3162fef75bb31f4ef7b15f.png)
+[Contexto 2](../../assets/originals/55f2050f0262e98504da3c2eabe06efa1f8c61636b13589bf27e46060a0e837e.png)
+[Contexto 3](../../assets/originals/3c36f7ac97651a9d2ff0cd9f2693a9edceeffe42076512c28159570c8b471f76.png)
+[Contexto 4](../../assets/originals/2eaf77ca94aaa6749fe63a3703db1faee3e7a07f72fa1b8fbe72c9a4e12c5218.png)
+[Contexto 5](../../assets/originals/86112482c40008e28fb0b3a2d10a97d920d01edc6d039a86a12330d967c07fae.png)
+[Contexto 6](../../assets/originals/875f7dc01541cc0f60094bbcf72956cb1227831f1ff2b018f00845f4599f782c.png)
+[Contexto 7](../../assets/originals/c1775053bcaf74a199e71407a7427ff2d40031d3bfeb0eb160e8dc7161ac4f42.png)
+[Contexto 8](../../assets/originals/28c7fdbe47ec2a9ae0d787e7c6b7cb76cb166d2f20d7d09066253509c4aa0091.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/4ddc64b247c1002f6abef8d0830c21868fb72236635dbb1d67b595d0656e6b49.png)
+
+```text
+Eliezer, [2026.12.15 21:32]
+ótimo Conselho😄
+
+Miguel, [2026.12.15 21:32]
+Obrigado
+
+Nilza Batista, [2026.12.15 21:32]
+obrigada
+
+Ana Clara, [2026.12.15 21:32]
+ok
+
+Sandra, [2026.12.15 21:32]
+Você hoje está muito relaxado, muitas informações com muita leveza!!! Obrigado
+
+oliveira, [2026.12.15 21:32]
+ok
+
+carlos bastos, [2026.12.15 21:32]
+ok
+
+Bruno, [2026.12.15 21:32]
+acho que sim
+
+angilo, [2026.12.15 21:32]
+[ Foto ]
+
+Bruna Mendes, [2026.12.15 21:32]
+Ok
+
+Marco, [2026.12.15 21:32]
+[ Foto ]
+
+Theodore, [2026.12.15 21:32]
+[ Foto ]
+
+angilo, [2026.12.15 21:32]
+[ Foto ]
+
+Albertino Costa, [2026.12.15 21:32]
+Obrigado Theodore pelo conselho e ensinamento de utilizar garfo e faca.kikkkkkkk
+
+Marco, [2026.12.15 21:32]
+[ Foto ]
+
+Jorgedias, [2026.12.15 21:32]
+ok
+
+angilo, [2026.12.15 21:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2293c33ed8446b38fc6fe7d2d7bf4d22d5f38069c2cb081271da5caa97bbc2b.png)
+[Contexto 2](../../assets/originals/30da441bd61e1e5c9761b50e9f9460cefd52b6f3524fdd8adad213569448d55c.png)
+[Contexto 3](../../assets/originals/633940ffa997bafebbc714954c8487f312bb36c4606809149b9b5fcc1eaf667a.png)
+[Contexto 4](../../assets/originals/a1cfb55943902a1e7d9f9f91b528ad325388bd08345036942cb1c0cbee185c29.png)
+[Contexto 5](../../assets/originals/900a2a8ada4240fb4263f022f6b208a684588ea96517da8a87692102f58c1c54.png)
+[Contexto 6](../../assets/originals/715ea02019e58785818deca5c776829dfdef9626444fe32b45a67ea0064fbad3.png)
+[Contexto 7](../../assets/originals/d09b599be3330b4ffbb2aaf2b8b87f802be21eb869933d0a23ebf09b62753b7e.png)
+[Contexto 8](../../assets/originals/4ddc64b247c1002f6abef8d0830c21868fb72236635dbb1d67b595d0656e6b49.png)
+
