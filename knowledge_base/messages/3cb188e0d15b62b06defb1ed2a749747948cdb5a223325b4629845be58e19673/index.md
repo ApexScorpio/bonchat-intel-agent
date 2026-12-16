@@ -8722,3 +8722,161 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2babb172107e28ef4d65ecd1ecaa23081c2359df2db9f0b6939d9c7ea9e55888.png)
 [Contexto 8](../../assets/originals/108abdc71178af12850ae2f0dcc82573d26f3b45811d78d4aadb80bde4df23e4.png)
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/4fe05efb59d4853f70580858c8f695603b5cceb294a16f611591959249209cd0.png)
+
+```text
+cintia cortes, [2026.12.15 20:56]
+Boa noite
+
+Elena Marjineanu, [2026.12.15 20:56]
+[ Foto ]
+
+Fernando Martins, [2026.12.15 20:56]
+presente
+
+mimi, [2026.12.15 20:56]
+[ Foto ]
+
+mimi, [2026.12.15 20:56]
+[ Foto ]
+
+Miguel, [2026.12.15 20:57]
+Boa noite
+
+nuñez, [2026.12.15 20:57]
+boa noite
+
+Sandra de Sá Pereira, [2026.12.15 20:57]
+[ Foto ]
+
+Bruno Ferreira, [2026.12.15 20:57]
+presente
+
+Dulce, [2026.12.15 20:57]
+Boa noite.
+
+jbezerra, [2026.12.15 20:57]
+Presente.
+
+mimi, [2026.12.15 20:57]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.15 20:57]
+[ Foto ]
+
+Aliona, [2026.12.15 20:57]
+presente
+
+Natércia, [2026.12.15 20:57]
+Boa noite
+
+mimi, [2026.12.15 20:57]
+[ Foto ]
+
+Brito, [2026.12.15 20:57]
+[ Foto ]
+
+Anabela Maria, [2026.12.15 20:57]
+Boa noite
+
+Gênero da Cruz, [2026.12.15 20:57]
+presente
+
+mimi, [2026.12.15 20:57]
+[ Foto ]
+
+rodrigo nascimento, [2026.12.15 20:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7b4b64bfd5d49bbd762abc43881c760132c1bfe5adcb36f756b45e90310b1ed9.png)
+[Contexto 2](../../assets/originals/a7258d7d02759f1b4605c8529bfd8dd34b584728d67839ba53ad09f0053845c4.png)
+[Contexto 3](../../assets/originals/85dd55862f04f5c26440c23c4b8e51070ef215cc522f274acdd901e1f2650490.png)
+[Contexto 4](../../assets/originals/c6dba2131d16eb65e58c2c00760925fdf50fb3ff4bd47044762eb2e3eb631f4f.png)
+[Contexto 5](../../assets/originals/5b0f1d6eeb5c13ed2c832dfcd575be9c4c3ad4a4ff9ee77f828cbce4ee90a6d9.png)
+[Contexto 6](../../assets/originals/9ef16b6ce376d7612ec577d79bb21476660e81ea0b1f5b69c396f6afd3e1e63f.png)
+[Contexto 7](../../assets/originals/e2548485eda4a0765fe71bbd0efa3854a1ca12291cd5ccfcb973fb36557020cf.png)
+[Contexto 8](../../assets/originals/4fe05efb59d4853f70580858c8f695603b5cceb294a16f611591959249209cd0.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/fa6732e2c491b5c0d9100d2162217d003f299c0557fb0056652ff2e70d69169b.png)
+
+```text
+Neuza Alexandra, [2026.12.15 20:56]
+[ Foto ]
+
+Agnalda, [2026.12.15 20:56]
+presente
+
+Theodore, [2026.12.15 20:56]
+Aos membros que não participam nas reuniões, enviem-lhes esta imagem e depois partilhem a captura de ecrã no grupo.
+
+Gicu, [2026.12.15 20:56]
+[ Foto ]
+
+Theodore, [2026.12.15 20:56]
+[ Foto ]
+
+Tatss, [2026.12.15 20:56]
+Presente
+
+Cátia, [2026.12.15 20:56]
+boa noite
+
+Jorgedias, [2026.12.15 20:56]
+boa noite
+
+Joao, [2026.12.15 20:56]
+Presente
+
+Marta Domingos, [2026.12.15 20:56]
+Olá a todos presente
+
+mimi, [2026.12.15 20:56]
+[ Foto ]
+
+Agnalda, [2026.12.15 20:56]
+[ Foto ]
+
+FabioPires, [2026.12.15 20:56]
+Boa noite a todos
+
+mimi, [2026.12.15 20:56]
+[ Foto ]
+
+Brito, [2026.12.15 20:56]
+Boa noite a todos!
+
+cintia cortes, [2026.12.15 20:56]
+Boa noite
+
+Elena Marjineanu, [2026.12.15 20:56]
+[ Foto ]
+
+Fernando Martins, [2026.12.15 20:56]
+presente
+
+mimi, [2026.12.15 20:56]
+[ Foto ]
+
+mimi, [2026.12.15 20:56]
+[ Foto ]
+
+Miguel, [2026.12.15 20:57]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/489485e25146e992b14099c05a5d53610d9704bf0b375a2516eb06d8372b96f8.png)
+[Contexto 2](../../assets/originals/6cd3a903c38f4dc462a56f1b33d1895ab95d21fe5641635c6bf35eff9fa503c9.png)
+[Contexto 3](../../assets/originals/7687a2df9e493a2beee75a9fe2ca961123b27cbd5f89c260d9f356ed5a556b17.png)
+[Contexto 4](../../assets/originals/1c0d5212a069b155b915cab964a0b62231df71b05845b7162ce5c9744c871573.png)
+[Contexto 5](../../assets/originals/3098ff4f356697f09322f1f024bd528ab918544f08d4651fae8f4b8acfbb24fb.png)
+[Contexto 6](../../assets/originals/5a1c131382f48316b754af66a4f9c8f470efc4d6640f0ccc2d6318fb856bf554.png)
+[Contexto 7](../../assets/originals/1d2dbb2a0095b81c2019282331719c450cd14817597077631ae76773e631f492.png)
+[Contexto 8](../../assets/originals/fa6732e2c491b5c0d9100d2162217d003f299c0557fb0056652ff2e70d69169b.png)
+
