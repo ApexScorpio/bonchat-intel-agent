@@ -2339,3 +2339,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8c2185164b675bc9052b00fe2c44e19e562621554fcf2b1cf60a5ec906af478d.png)
 [Contexto 8](../../assets/originals/5d33dea75288809c031c71f71a4689205d997dab86b30b7749beaaa5a760037b.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/c70e9def4e6430ce881bf0e5274a1d3220e25f639c4ef559bb257970ce742b35.png)
+
+```text
+Ekira, [2026.12.15 12:07]
+[ Foto ]
+
+Ekira, [2026.12.15 12:07]
+[ Foto ]
+
+Ekira, [2026.12.15 12:08]
+Compra feita com sucesso
+
+Maria, [2026.12.15 12:09]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 12:09]
+[ Foto ]
+
+Júnior, [2026.12.15 12:09]
+pois não, disculpa-me.
+
+Túlio Vaz, [2026.12.15 12:09]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 12:10]
+[ Foto ]
+
+juarez oliveira, [2026.12.15 12:10]
+Boa tarde
+
+Pedro, [2026.12.15 12:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/44f147498b5e17961e098a0816b213b2f9a928a6de4dbe811f74e0fd2cc77d49.png)
+[Contexto 2](../../assets/originals/0e3b281000f62b124b0a5c86a90526b29a90171a95d77d9b14f39222ede63465.png)
+[Contexto 3](../../assets/originals/559a31b65eaf5e94214b5e093058c76633395f127bf7f6aa9de0e24ed36a9a28.png)
+[Contexto 4](../../assets/originals/a9ea3e778c56d03fdc3fb24e0ff4555eaf55a03636b729d3ea943baab7594066.png)
+[Contexto 5](../../assets/originals/c85e2e94958238481455f7e30a762a15bf64efc6754c90441361a1a1dbd9dbc0.png)
+[Contexto 6](../../assets/originals/98417b936562f745bb1bf6e920886c04997f3d9cb5fea3bf8ffdce79d56059c7.png)
+[Contexto 7](../../assets/originals/c9633d74e93c9c8e564c5d09c4f79cad6cc3428e5b060b9b01cff2aee199a297.png)
+[Contexto 8](../../assets/originals/c70e9def4e6430ce881bf0e5274a1d3220e25f639c4ef559bb257970ce742b35.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/9cf1b242353646bd4d668c4a272c98ddd709065e9e995774e372d231f9fc7fd0.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.15 12:05]
+[ Foto ]
+
+Júnior, [2026.12.15 12:06]
+O código da bicicleta já foi liberado?
+
+Suzana Alcantara, [2026.12.15 12:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 12:06]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 34% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Carla, [2026.12.15 12:06]
+[ Foto ]
+
+lopes, [2026.12.15 12:07]
+não é aqui amigo o codigo é no grupo 13
+
+mariocosta, [2026.12.15 12:07]
+[ Foto ]
+
+Ekira, [2026.12.15 12:07]
+[ Foto ]
+
+Ekira, [2026.12.15 12:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c70e9def4e6430ce881bf0e5274a1d3220e25f639c4ef559bb257970ce742b35.png)
+[Contexto 2](../../assets/originals/24d6bb86128f9e0444f03b309ef0b65e1525a37a2ad04a9624d7ce68eb645311.png)
+[Contexto 3](../../assets/originals/1fc1161f2414c8bd11c1a9fbdb059724a4e800d94ff23e25ee0e1712b44c341a.png)
+[Contexto 4](../../assets/originals/dea834b1b4f7184a68db9b43aa687c8122788e80caa5946edf7a0b315d012e7c.png)
+[Contexto 5](../../assets/originals/fa609f486ce1770c67edc9e6fb269b0f8186bb77cabedc5f8cab4b33f817354c.png)
+[Contexto 6](../../assets/originals/98cd662dd3e9d114e0a78001f25c56d65060dba4b23e55b110b25323f0aef3c3.png)
+[Contexto 7](../../assets/originals/c79935518d1eff24067c707682682ff51ba028b9141d388f6956512631e7d2e0.png)
+[Contexto 8](../../assets/originals/9cf1b242353646bd4d668c4a272c98ddd709065e9e995774e372d231f9fc7fd0.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/625e7a64bec7cd56e24d0bfb0e7aeceb860190fe97138594d415fac6ffa982b9.png)
+
+```text
+Maurícia, [2026.12.15 12:03]
+[ Foto ]
+
+Callifo, [2026.12.15 12:04]
+[ Foto ]
+
+Sandra, [2026.12.15 12:04]
+[ Foto ]
+
+Catarina, [2026.12.15 12:04]
+[ Foto ]
+
+Júnior, [2026.12.15 12:04]
+Boa tarde à todos.
+
+TIMI Mall — Administrador, [2026.12.15 12:05]
+[ Foto ]
+
+Júnior, [2026.12.15 12:06]
+O código da bicicleta já foi liberado?
+
+Suzana Alcantara, [2026.12.15 12:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 12:06]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 34% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9cf1b242353646bd4d668c4a272c98ddd709065e9e995774e372d231f9fc7fd0.png)
+[Contexto 2](../../assets/originals/ca1c56122afbc117414c24d9c07f0742dff293228653162001ee80a2cadf49ff.png)
+[Contexto 3](../../assets/originals/5ad65bdb08e53817836243303810babf3a46b688daecfda777d62a8a20a96cf7.png)
+[Contexto 4](../../assets/originals/e20a9d46a897dc636ef925b4bab4c0637389f1f3b6c8d424f6ca43a715604364.png)
+[Contexto 5](../../assets/originals/5705d24976ed7405725ec516722caa20551cda80953e169f951c0a8100db5348.png)
+[Contexto 6](../../assets/originals/e41da4b0837f4c64ecb6e62b942bd7c381d76935b87b8a185bb354aadaa12eea.png)
+[Contexto 7](../../assets/originals/71296983973708a3ea35bd8069c74f68360f31106b05cb1d5b3b45074c84e915.png)
+[Contexto 8](../../assets/originals/625e7a64bec7cd56e24d0bfb0e7aeceb860190fe97138594d415fac6ffa982b9.png)
+
