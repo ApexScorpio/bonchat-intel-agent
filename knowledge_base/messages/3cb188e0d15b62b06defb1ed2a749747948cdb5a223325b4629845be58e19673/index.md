@@ -11480,3 +11480,243 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/57c8dcd723da23ed9036ac393fc91db448473b9f67c7d9bef5cf1f21830fc389.png)
 [Contexto 8](../../assets/originals/5952eea06336c9f012acfc5f8161c894649b15521b7d3e9e636923081f9bb91b.png)
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/8dae580134f73d8d26927f517714a0fe79e41851b604fa0957ffda3b7394f3f9.png)
+
+```text
+Sílvia Diogo, [2026.12.15 13:30]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 13:30]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 13:30]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 13:30]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 13:30]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Sílvia Diogo, [2026.12.15 13:30]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 13:30]
+🎉 A excelente agente Tanya, da região de Portimão, organizou com sucesso uma reunião presencial de equipa, com a participação ativa de um total de 200 parceiros!
+
+Isto não só demonstra a excelente capacidade de organização da Tanya, como também reflete a forte coesão da equipa! 👏
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação na equipa, cresçam juntos e criem em conjunto melhores resultados! 💪
+
+Sílvia Diogo, [2026.12.15 13:30]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 13:30]
+👏👏👏Parabéns ao parceiro que investiu 500 USDT num produto com benefícios da loja TIMI e, ao fim de 13 dias, levantou o capital + o rendimento, num total de 628 USDT.
+
+Frank, [2026.12.15 13:30]
+meus parabéns 👏👏👏
+
+Sílvia Diogo, [2026.12.15 13:30]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 13:30]
+🚀🚀🚀O excelente agente Paulo partilha consigo o facto de já ter acumulado mais de 10000 USDT de rendimento desde que se juntou à TIMI. Podem aprender com a forma como ele ganha rendimento.
+
+castelejo, [2026.12.15 13:34]
+boa tarde a todos
+
+Bob, [2026.12.15 13:39]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5952eea06336c9f012acfc5f8161c894649b15521b7d3e9e636923081f9bb91b.png)
+[Contexto 2](../../assets/originals/48fcd1fa0363d8ed61f9e87fd2aea4b0e27e7a8b4a42d39354835a3e65c9b248.png)
+[Contexto 3](../../assets/originals/53cc9b3992d6c73323cc79c898ae7459408f957d66d2fc1624428a926829afd4.png)
+[Contexto 4](../../assets/originals/cbabf2d065c51085c65afcf6ac864dc272ebedebfd1706c41e7ecb1d2af4828c.png)
+[Contexto 5](../../assets/originals/55dab1f77cd71ef04f9124b2a419cbcb40dcf2b73bd89c0ebd25c3a70712fddd.png)
+[Contexto 6](../../assets/originals/85bc4d805c75d974460a60a0e34c93ecc26fbb1c56c00cf11db8e72a76289648.png)
+[Contexto 7](../../assets/originals/a81697d980281467babda299c121745dcb035550cdab75297476ab95a9a78af8.png)
+[Contexto 8](../../assets/originals/8dae580134f73d8d26927f517714a0fe79e41851b604fa0957ffda3b7394f3f9.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/8925c98540ea2dc95840f2f97a6cca53098593e368b699f2cd77e0003052a23d.png)
+
+```text
+Laura, [2026.12.15 13:09]
+[ Foto ]
+
+Laura, [2026.12.15 13:10]
+O amigo que convidei para se juntar ao TIMI ficou muito contente: tornou-se parceiro TIMI e ainda pode receber 5 dias de rendimentos do dispositivo T5 no TIMI.
+
+Rui Santos, [2026.12.15 13:11]
+[ Foto ]
+
+Rui Santos, [2026.12.15 13:11]
+1a Mulher Agente 5 de Portugal,  Europa e Brasil, 
+2a Agente nivel 5 em Portugal
+
+Laura, [2026.12.15 13:12]
+👏👏👏👏👏👏👏👏👏👏👏
+
+Bica, [2026.12.15 13:12]
+Muitos parabéns pela conquista.
+
+Flor, [2026.12.15 13:13]
+Parabéns. Até fiquei com inveja — agente de nível 5. 👍👍👍👍👍👍👏👏👏👏👏👏
+
+Rui Santos, [2026.12.15 13:13]
+💪💪🤝🤝
+
+Rui Santos, [2026.12.15 13:14]
+é só ir continuando a trabalhar. Não é preciso inveja, cada um faz o seu caminho, uns mais rapido. outros mais devagar e outros nem tentam,  acomodam se na vida
+
+Marcia, [2026.12.15 13:19]
+Parabéns,mulheres ganhando o mundo😊😊
+
+Martins, [2026.12.15 13:20]
+no grupo 68 as mulheres são sempre beneficiadas...
+
+Rui Santos, [2026.12.15 13:21]
+não tem a ver com ser beneficiadas,  tem a ver com cumprimento de objetivos
+
+JE Castanheira, [2026.12.15 13:24]
+Muitos parabéns! Parabéns a toda a equipa e em especial ao Rui! Grande abraço Rui 👏👏👏
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 13:24]
+Muito óptimo atingir níveis altos.
+Meus parabéns...
+
+Ailine, [2026.12.15 13:28]
+boas tardes
+
+Sílvia Diogo, [2026.12.15 13:30]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 13:30]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 13:30]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 13:30]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 13:30]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 13:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8dae580134f73d8d26927f517714a0fe79e41851b604fa0957ffda3b7394f3f9.png)
+[Contexto 2](../../assets/originals/ec09e71e1c4b99eb2649778c4df454e5671476c1a9f94f3fd4345b1bd19d977c.png)
+[Contexto 3](../../assets/originals/b82f0dd1273443b5a5d86c9172f2efffeec96578ef4c85501ef6834fabeb827b.png)
+[Contexto 4](../../assets/originals/56bba684514c2b2d609b0125b58dc83f0943191fbb6be63bcfbb76e41c2e3a0b.png)
+[Contexto 5](../../assets/originals/881e6ab2ef04456e6d716c7213f0846fe5f688750a6800565060cb477d30a6f9.png)
+[Contexto 6](../../assets/originals/6ba5e072ca5543c8fad72e93d0ca9ab4b45444cb58853436a1c42f2b657a9328.png)
+[Contexto 7](../../assets/originals/b28bcafa49402a061ca30589882035fe473e892996fb8df8803bb8f69dc4c3de.png)
+[Contexto 8](../../assets/originals/8925c98540ea2dc95840f2f97a6cca53098593e368b699f2cd77e0003052a23d.png)
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/53565d393df3d57c12de56127d557c09dfd9871b1f0fc76ea9c8b42e519f99d6.png)
+
+```text
+Neves, [2026.12.15 12:39]
+Bom dia
+
+Flor, [2026.12.15 12:47]
+[ Foto ]
+
+Flor, [2026.12.15 12:47]
+Está tudo preparado. Às 20h00, ajudo os membros da equipa a comprar.
+
+diego, [2026.12.15 12:54]
+Bom-dia timi
+
+tomas, [2026.12.15 12:55]
+boas, sou novo na TIMI e gostaria de fazer levantamentos, mas não sei a password de transação, como descubro?
+
+Nini, [2026.12.15 12:55]
+.
+
+Ciso, [2026.12.15 12:55]
+boa tarde
+
+Nanda Barroso, [2026.12.15 12:55]
+Boa tarde já tem o código
+
+Carlos, [2026.12.15 12:57]
+bom dia Tomás
+quem te pode ajudar com isso e diretamente quente ajudou e a fazer a inscrição
+
+MurilloCosta, [2026.12.15 13:00]
+Bom dia
+
+correia, [2026.12.15 13:01]
+[ Foto ]
+
+Laura, [2026.12.15 13:04]
+[ Foto ]
+
+Laura, [2026.12.15 13:06]
+Olá a todos, sou a Laura. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Laura, [2026.12.15 13:09]
+[ Foto ]
+
+Laura, [2026.12.15 13:10]
+O amigo que convidei para se juntar ao TIMI ficou muito contente: tornou-se parceiro TIMI e ainda pode receber 5 dias de rendimentos do dispositivo T5 no TIMI.
+
+Rui Santos, [2026.12.15 13:11]
+[ Foto ]
+
+Rui Santos, [2026.12.15 13:11]
+1a Mulher Agente 5 de Portugal,  Europa e Brasil, 
+2a Agente nivel 5 em Portugal
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02df041197737cb81a1db6c241595c1ff68b896232818b54ffe81da76c24505a.png)
+[Contexto 2](../../assets/originals/77049e9369fcf52d87fd249669105990931baee123cc23b79a20128db80707d1.png)
+[Contexto 3](../../assets/originals/5ec1c3c89960f30349ae7f24b774b0e88fe8f9353072be7b5e2a0d4f6757d008.png)
+[Contexto 4](../../assets/originals/2a80e22523dd9e07b1a8b2b96bc79ff1923d9e349cc346ff5c7921aabafc4dc9.png)
+[Contexto 5](../../assets/originals/5a8aa598962943db558798c083dea0b2b927a39d8965994362f5105efe7a795c.png)
+[Contexto 6](../../assets/originals/898270dafcf92b030976f2dec3b28f76bdf2f1d1a0bb24dd129d25065d47f4d2.png)
+[Contexto 7](../../assets/originals/26a9c16e34a24268c159dc35f186bbe52dacbfea7234b896e899e43658d42277.png)
+[Contexto 8](../../assets/originals/53565d393df3d57c12de56127d557c09dfd9871b1f0fc76ea9c8b42e519f99d6.png)
+
