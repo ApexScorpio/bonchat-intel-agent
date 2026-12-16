@@ -12336,3 +12336,205 @@ Capturas adicionais deste lote:
 [Contexto 6](../../assets/originals/df54fea3cb30acd8b51c7837c7ad8711c07990d2473bbc342cd0c6da094b80f6.png)
 [Contexto 7](../../assets/originals/3cf48a295149447880d3fb3307b60f2a3931d67ab2afd9a404e646b6982d0fcb.png)
 
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/c7ab473cb074bff4bcac5553ebd153b36e782ef767cd791d749791e392b6884f.png)
+
+```text
+Maurícia, [2026.12.15 10:59]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 11:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 11:00]
+📌📌📌 Atenção, parceiros: restam 400 vagas para os ténis de desporto com benefícios da loja TIMI — 200 serão abertas hoje ao meio-dia, às 12h00. Os parceiros que pretendem comprar podem contactar agora o seu referenciador ou o assistente da loja do gestor, para os ajudar a depositar antecipadamente fundos suficientes e evitar perder o horário de compra.
+
+⚠️Atenção: faltam 1 horas para o início da compra.
+
+Maurícia, [2026.12.15 11:00]
+Com a ajuda da minha família, consegui juntar-me ao TIMI sem problemas e tornar-me parceiro TIMI para gerar rendimentos no TIMI. Primeiro, vou usufruir dos 7 dias de rendimentos do dispositivo T6 que recebi.
+
+SiriusBar, [2026.12.15 11:03]
+[ Foto ]
+
+SiriusBar, [2026.12.15 11:05]
+[ Foto ]
+
+SiriusBar, [2026.12.15 11:05]
+Cumprir é importante..
+
+TIMI Mall — Administrador, [2026.12.15 11:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 11:06]
+📌📌📌 Atenção, parceiros: restam 400 vagas para os ténis de desporto com benefícios da loja TIMI — 200 serão abertas hoje ao meio-dia, às 12h00. Os parceiros que pretendem comprar podem contactar agora o seu referenciador ou o assistente da loja do gestor, para os ajudar a depositar antecipadamente fundos suficientes e evitar perder o horário de compra.
+
+⚠️Atenção: faltam 1 horas para o início da compra.
+
+Nadisonc7, [2026.12.15 11:08]
+bom dia
+
+Nataliya, [2026.12.15 11:09]
+Bom dia!
+
+Aliona, [2026.12.15 11:11]
+bom dia
+
+Nuno Soares, [2026.12.15 11:12]
+bons dias
+
+Ailine, [2026.12.15 11:13]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3cf48a295149447880d3fb3307b60f2a3931d67ab2afd9a404e646b6982d0fcb.png)
+[Contexto 2](../../assets/originals/6ea5e222768c57b60e9c39509a6cc93aad82759d174683c3e8bd87f9f0f09e4c.png)
+[Contexto 3](../../assets/originals/9c2c5725c3e91f2a4069fe610bcf41f40d71845a6996f3b9c078b7a5823ebe8e.png)
+[Contexto 4](../../assets/originals/38da26890dd331cc2da42ee3b3977d196df1517a5e82117176c7be0035de7a05.png)
+[Contexto 5](../../assets/originals/adc8e74aea4aab45c41b8d5d002c0db2538542caa2f41231271bf812a7d9be1d.png)
+[Contexto 6](../../assets/originals/38a966197bce704c7578596a1d4cf2e0a565602f6a0b04258928f362e0e8f848.png)
+[Contexto 7](../../assets/originals/bc7ea38b1716ed0b7193f3cb05002b8c46a38f5c08612ef6020370a35fc3eae5.png)
+[Contexto 8](../../assets/originals/c7ab473cb074bff4bcac5553ebd153b36e782ef767cd791d749791e392b6884f.png)
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/c9e86cd9970aca36237c7dde22493f3f83c633ef95c046fd50be479fdbc38335.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:42]
+[ Foto ]
+
+Rodrigo Gomes, [2026.12.15 10:43]
+Bom dia
+
+cavalcante, [2026.12.15 10:44]
+Bom dia
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:44]
+Bom Família TIMI!
+Ayrton é o meu nome, Sou novato na empresa, e comprei o dispositivo de T.03, e aderi a promoção de render em 3 dias o nível superior (T.04) estou muito feliz.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:44]
+[ Foto ]
+
+TIMI, [2026.12.15 10:45]
+[ Vídeo ]
+
+TIMI, [2026.12.15 10:45]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+Tiago, [2026.12.15 10:54]
+[ Foto ]
+
+Tiago, [2026.12.15 10:54]
+Olá a todos, sou o Tiago. Acabei de convidar um familiar para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu familiar recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Maurícia, [2026.12.15 10:59]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 11:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 11:00]
+📌📌📌 Atenção, parceiros: restam 400 vagas para os ténis de desporto com benefícios da loja TIMI — 200 serão abertas hoje ao meio-dia, às 12h00. Os parceiros que pretendem comprar podem contactar agora o seu referenciador ou o assistente da loja do gestor, para os ajudar a depositar antecipadamente fundos suficientes e evitar perder o horário de compra.
+
+⚠️Atenção: faltam 1 horas para o início da compra.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c7ab473cb074bff4bcac5553ebd153b36e782ef767cd791d749791e392b6884f.png)
+[Contexto 2](../../assets/originals/fd3bd21edc6e38a130bd86feaaeafd5854da56527f5a5c5f382a0a4d4b10c8e2.png)
+[Contexto 3](../../assets/originals/c18f779dfbd857ef8371056f0280de55b2011f6c50c99fea527f1fc06b17ceb5.png)
+[Contexto 4](../../assets/originals/d8ce0bd28684381b357ab3c2f0fbed0eb62d14ee84210b660b479d5022bc6e55.png)
+[Contexto 5](../../assets/originals/19a444308d89e465d9bce23d84d4d2643517e23abfe01ddb3e1a01ff8f3477f5.png)
+[Contexto 6](../../assets/originals/825561c83de0897e6d24eeb064836295993245dd220404ffc7db344a9e278c4b.png)
+[Contexto 7](../../assets/originals/062be30ac4ba2855b218a41e9f70ce47c79bae6bdef65b878f975f336c169ab3.png)
+[Contexto 8](../../assets/originals/c9e86cd9970aca36237c7dde22493f3f83c633ef95c046fd50be479fdbc38335.png)
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/87cc4e6f780860b7c21bd17f224ee6c1ad2da83ecda464544a58c838392f7de7.png)
+
+```text
+TIMI, [2026.12.15 10:22]
+🚀🚀🚀O excelente agente Paulo partilha consigo o facto de já ter acumulado mais de 10000 USDT de rendimento desde que se juntou à TIMI. Podem aprender com a forma como ele ganha rendimento.
+
+Madalena, [2026.12.15 10:22]
+[ Foto ]
+
+Madalena, [2026.12.15 10:24]
+Convidei um amigo para se juntar ao TIMI e tornar-se parceiro TIMI. A recompensa da comissão de convite e a recompensa extra de 50% sobre a comissão já estão na minha conta TIMI.
+
+Madalena, [2026.12.15 10:27]
+Olá a todos, sou a Madalena. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 +  63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Filipa, [2026.12.15 10:28]
+[ Foto ]
+
+tomas, [2026.12.15 10:28]
+Bom dia, alguém sabe como se obtem a password de transação? entrei a pouco tempo da timi e não sei como se obtém isso, obrigado
+
+Filipa, [2026.12.15 10:29]
+Também já sou parceiro oficial TIMI e estou a gerar rendimentos no TIMI. Para já, vou usufruir dos 5 dias de rendimentos do dispositivo T5 — este também é um benefício que tenho.
+
+TIMI, [2026.12.15 10:31]
+[ Vídeo ]
+
+Gênero da Cruz, [2026.12.15 10:34]
+bom dia pessoal Timi
+
+Marlon Domingues, [2026.12.15 10:40]
+Bom dia parceiros Timi
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:41]
+Bom Família TIMI!
+Sou novato na empresa, e comprei o dispositivo de T.03, e aderi a promoção de render em 3 dias o nível superior (T.04) estou muito feliz.
+
+TIMI, [2026.12.15 10:41]
+[ Vídeo ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:42]
+[ Foto ]
+
+Rodrigo Gomes, [2026.12.15 10:43]
+Bom dia
+
+cavalcante, [2026.12.15 10:44]
+Bom dia
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:44]
+Bom Família TIMI!
+Ayrton é o meu nome, Sou novato na empresa, e comprei o dispositivo de T.03, e aderi a promoção de render em 3 dias o nível superior (T.04) estou muito feliz.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e347e0b96e9ac0658c5cdd56f756773c1327f60353f49baa704bbb7d5e9887c.png)
+[Contexto 2](../../assets/originals/d5dd878e02775b3f602152b75bb42f2dba34b64cb524bf95e68701da5fa1d0b5.png)
+[Contexto 3](../../assets/originals/8703e54e0770c3163b99c05655b7c366fe654242f4fe256089d78d7964e864c3.png)
+[Contexto 4](../../assets/originals/31bf1c6016bac71585123d3b09ade048a4eed26f3f89cb8efb05e5aacdf3ba7f.png)
+[Contexto 5](../../assets/originals/01e05bb29250748c8a0c7bd5dbd22aa1b1f1ec2080125fd3b23c97cce95a84ac.png)
+[Contexto 6](../../assets/originals/73f10b3a969f353f29f4cbdb3040c8824600ca4ee93d7e19c96a26f5ce41e12c.png)
+[Contexto 7](../../assets/originals/206b4d2f68dafe8554ee410c8488b627a1f54dfadb2d953f02ea0579d75679bd.png)
+[Contexto 8](../../assets/originals/87cc4e6f780860b7c21bd17f224ee6c1ad2da83ecda464544a58c838392f7de7.png)
+
