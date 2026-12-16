@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T02:12:57.945888",
+  "at": "2026-12-16T02:13:21.806953",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -117,7 +117,11 @@
       "native_blocks": 2,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED"
+      "error_code": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED",
+      "draft_exported": false,
+      "native_published": true,
+      "archive": "knowledge_base/messages/3b73109ddf3b71cd7dddc090ff6b5cb01bb82bac1a3661a3a0eda63b5fbcaccd/index.md",
+      "remote_commit": "0223ffe26f26955c5a0b1dabe8c6cf3c2cfba4ae"
     },
     "TIMI--NO.08": {
       "complete": true,
@@ -144,7 +148,8 @@
     "69f412176b4569a6ba94acdb3fdcc7dbbfdcd868d7f38293d0ac0adaf8cd8b62",
     "8aebd1f1d84fe67a7c793bdcdc0777959f642b07bad06f47c4eb4dccb2a3205f",
     "bb285015b46ab33e68fc2d0ec5f0f37f4a79f8f4fc656220717f891610b997ee",
-    "7d2d8a261c43d8a7663271dc032f4f5eee7e7e132ceba97e84c07c7ba2306a75"
+    "7d2d8a261c43d8a7663271dc032f4f5eee7e7e132ceba97e84c07c7ba2306a75",
+    "3b73109ddf3b71cd7dddc090ff6b5cb01bb82bac1a3661a3a0eda63b5fbcaccd"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -153,7 +158,7 @@
     "native_copy_seconds": 510.5,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 6793.656,
+    "elapsed_seconds": 6817.516,
     "native_batch_elapsed_seconds": 5738.845,
     "native_batch_views": 1452,
     "native_batch_messages": 3389
@@ -1542,13 +1547,7 @@
       "channel": "Grupo de reuniões",
       "frames": 1,
       "captured_at": "2026-12-16T00:22:20.300429"
-    },
-    {
-      "scan_key": "3b73109ddf3b71cd7dddc090ff6b5cb01bb82bac1a3661a3a0eda63b5fbcaccd",
-      "channel": "TIMI-68",
-      "frames": 13,
-      "captured_at": "2026-12-16T00:31:58.220781"
     }
   ],
-  "latest_native_commit": "79dbbcf5c4472f541e2750fa7c2f0d14555fcee6"
+  "latest_native_commit": "0223ffe26f26955c5a0b1dabe8c6cf3c2cfba4ae"
 }
