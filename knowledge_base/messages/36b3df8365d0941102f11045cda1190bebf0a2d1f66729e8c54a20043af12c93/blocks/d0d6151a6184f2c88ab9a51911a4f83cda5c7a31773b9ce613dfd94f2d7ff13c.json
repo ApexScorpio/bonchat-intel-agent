@@ -1,0 +1,91 @@
+{
+  "raw_text": "TIMI, [2026.12.15 21:33]\r\n🎉 Parabéns à excelente parceira Arlete, da equipa do gestor Alexey, pela sua promoção a Agente de Nível 4! 👏\r\n\r\nCada promoção é o reflexo do esforço e da dedicação, mas também o início de uma nova etapa de crescimento. Esperamos que a Arlete continue a motivar a equipa e a contribuir para o progresso de todos!\r\n\r\nEsperamos também que mais parceiros tomem a iniciativa, continuem a evoluir e procurem alcançar novas conquistas em breve! 💪❤️\r\n\r\nTIMI, [2026.12.15 23:20]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.15 23:20]\r\n🎉🎉🎉 Parabéns ao Isac por ter ajudado o seu subordinado Valtemi a ser promovido a S Elite!\r\n\r\n💰 Obteve com sucesso 200 USDT de recompensa Elite por formação de equipa! 💰\r\n\r\nTIMI, [2026.12.15 23:21]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.15 23:21]\r\n🎉 🎉 🎉 Parabéns ao Valtemir pela promoção a S Elite!\r\n💰 Obteve com sucesso 300 USDT de recompensa Elite por formação de equipa! 💰",
+  "raw_sha256": "4739d9d9087c89ce87f2026e417d2f3180db7636f9904a4349c48c02789f03fc",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-15",
+      "time": "21:33",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-15",
+      "time": "23:20",
+      "offset": 471
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-15",
+      "time": "23:20",
+      "offset": 510
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-15",
+      "time": "23:21",
+      "offset": 708
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-15",
+      "time": "23:21",
+      "offset": 747
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    910,
+    226
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-NeWs",
+  "copied_at": "2026-12-16T02:21:12.123943",
+  "clipboard_owner_pid": 45620,
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 5,
+      "visible_controls": 4,
+      "begin_elapsed_seconds": 1.6425657998770475,
+      "frame_hash": "d62f249979b144357eb9e3e545898eccb6134b1423e16f56ca0d326d93e2ca60"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.8044744001235813,
+  "elapsed_seconds": 3.7891327999532223,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "e710ea94b1cfa16e4bffdf3f4fce3de065dc49203deb2db06fe55b10639fde07",
+    "after_sha256": "e710ea94b1cfa16e4bffdf3f4fce3de065dc49203deb2db06fe55b10639fde07"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "d62f249979b144357eb9e3e545898eccb6134b1423e16f56ca0d326d93e2ca60",
+      "original_sha256": "5040cb955db6f1a580f9bd3542baf8d9b8d99b236f58402593d6d426bdaad148"
+    }
+  ],
+  "frame_hash": "d62f249979b144357eb9e3e545898eccb6134b1423e16f56ca0d326d93e2ca60",
+  "original_sha256": "5040cb955db6f1a580f9bd3542baf8d9b8d99b236f58402593d6d426bdaad148",
+  "scan_key": "36b3df8365d0941102f11045cda1190bebf0a2d1f66729e8c54a20043af12c93",
+  "block_id": "d0d6151a6184f2c88ab9a51911a4f83cda5c7a31773b9ce613dfd94f2d7ff13c",
+  "context_images": [
+    {
+      "frame_hash": "d62f249979b144357eb9e3e545898eccb6134b1423e16f56ca0d326d93e2ca60",
+      "original_sha256": "5040cb955db6f1a580f9bd3542baf8d9b8d99b236f58402593d6d426bdaad148",
+      "image": "knowledge_base/assets/originals/5040cb955db6f1a580f9bd3542baf8d9b8d99b236f58402593d6d426bdaad148.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/5040cb955db6f1a580f9bd3542baf8d9b8d99b236f58402593d6d426bdaad148.png",
+  "context_image_kind": "conversation_screenshot"
+}
