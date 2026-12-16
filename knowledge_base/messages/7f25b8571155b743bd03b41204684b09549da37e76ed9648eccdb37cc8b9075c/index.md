@@ -807,3 +807,167 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/50ecc048f8c2f5256380272b74d1bc4708b283d63864f9f3449d8b11cb835b91.png)
 [Contexto 8](../../assets/originals/0fcc6faf336c1d405b8858ffa64f245ded6b73e3fb28cee530fe45d6636ccd82.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/af5af240560915a62a1aa22b78e392b81c14dfce9c87648640773b0caf864746.png)
+
+```text
+Lucy MArie, [2026.12.15 20:01]
+[ Foto ]
+
+Carlos, [2026.12.15 20:01]
+[ Foto ]
+
+Elisabete, [2026.12.15 20:01]
+[ Foto ]
+
+Marilda, [2026.12.15 20:02]
+[ Foto ]
+
+Sara, [2026.12.15 20:02]
+Qual é a senha que se coloca?
+
+Sara, [2026.12.15 20:02]
+Não estou a. Conseguir
+
+Lucy MArie, [2026.12.15 20:02]
+123456
+
+Sara, [2026.12.15 20:03]
+Eu não consigo
+
+Victor De Avila, [2026.12.15 20:03]
+Feito!
+
+Sara, [2026.12.15 20:03]
+Senha de pagamento incorreto!
+
+Sara, [2026.12.15 20:03]
+Alguém me pode ajudar?
+
+Sara, [2026.12.15 20:03]
+Sff
+
+Marilda, [2026.12.15 20:03]
+[ Foto ]
+
+Victor De Avila, [2026.12.15 20:03]
+Onde está o problema?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0fcc6faf336c1d405b8858ffa64f245ded6b73e3fb28cee530fe45d6636ccd82.png)
+[Contexto 2](../../assets/originals/66ceba77b4abe8bb58d3c9903db062c766c4fe03f8a66d3947dba4f2b807da9c.png)
+[Contexto 3](../../assets/originals/3646b7617ce2012af0e20c1424cc493f210c5324c5e7a653eb7e4bd39899a297.png)
+[Contexto 4](../../assets/originals/551334791f3557c4b41da954a3c6f3bc1f9ddd00fc31cd10fd7e0382c33f1549.png)
+[Contexto 5](../../assets/originals/252fcee3d73b57255d928db99947623040c52813011c10d38e5661c73319df3c.png)
+[Contexto 6](../../assets/originals/3201542198a300615a4fe8a15507f3bd20278885f4115f63f1a217a11a164674.png)
+[Contexto 7](../../assets/originals/f1ee3e3fa9c94ee19e10c677693d0008572691d7849badd950d429900c048db0.png)
+[Contexto 8](../../assets/originals/af5af240560915a62a1aa22b78e392b81c14dfce9c87648640773b0caf864746.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/edf0d49cd9f078702129eecf7a5159d89137431cf677cd3e3af3e0105587cb99.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.15 19:55]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 5 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Lainam, [2026.12.15 19:55]
+[ Foto ]
+
+Lainam, [2026.12.15 19:56]
+Ajudei os membros da equipa a preparar tudo.
+
+TIMI Mall — Administrador, [2026.12.15 20:00]
+📌📌📌 Atenção, parceiros: a última ronda de compra dos produtos com benefícios da loja começou agora.
+
+Esta noite ainda há 200 vagas.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+Jaime, [2026.12.15 20:00]
+[ Foto ]
+
+Leonor, [2026.12.15 20:01]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 20:01]
+[ Foto ]
+
+Carlos, [2026.12.15 20:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/af5af240560915a62a1aa22b78e392b81c14dfce9c87648640773b0caf864746.png)
+[Contexto 2](../../assets/originals/1b0c91b81e1963724c500774c8104c6293292f9618d81a79865bcbfe9bab2bbe.png)
+[Contexto 3](../../assets/originals/3be4d71731ea8240f5da53f82c95692a00884700aa0e14f3f713d9d75ee6bf72.png)
+[Contexto 4](../../assets/originals/10d53e24491bf507a381389a310a53f3d1edb5ed5540cb9a3e763caee9911c75.png)
+[Contexto 5](../../assets/originals/0711ad7e3bb875301bc68c40ef06e71532f739db7f47845b09f8109d47dd2899.png)
+[Contexto 6](../../assets/originals/270e9dcf403f0c7b91d8bd39add16243eefd3bbb70f7bc711a7896ba02c93dc0.png)
+[Contexto 7](../../assets/originals/a3e5f96e7445dd5f0d22199ce6ec6643d3fb345f11663cafc38d8e3785d16e4a.png)
+[Contexto 8](../../assets/originals/edf0d49cd9f078702129eecf7a5159d89137431cf677cd3e3af3e0105587cb99.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/a4563b381231fdb5d6c6231af87bb3b98ad4ab896dcc4aa58eaf2ddb851ddd3a.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.15 19:40]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 20 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Túlio Vaz, [2026.12.15 19:41]
+[ Foto ]
+
+Isa Jesus, [2026.12.15 19:43]
+Boa
+
+Salvador, [2026.12.15 19:44]
+[ Foto ]
+
+Salvador, [2026.12.15 19:44]
+Ajudar a minha esposa a preparar a compra de uma ordem
+
+Tiago, [2026.12.15 19:47]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 19:50]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 10 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Victor De Avila, [2026.12.15 19:53]
+Aguardando…
+
+TIMI Mall — Administrador, [2026.12.15 19:55]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 5 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Lainam, [2026.12.15 19:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/edf0d49cd9f078702129eecf7a5159d89137431cf677cd3e3af3e0105587cb99.png)
+[Contexto 2](../../assets/originals/e6f17022e4123e9eb8866b4e583ef6d011bb8be27b8b27285bfd9ee6a5921f79.png)
+[Contexto 3](../../assets/originals/b82c07876f26ba515e3f837f33efcabe7846f6b67b5a2f7cb690777d12b08f94.png)
+[Contexto 4](../../assets/originals/51f088ba8188cc249c24894955c224282c74b246f39935dfb772bcf41a45a320.png)
+[Contexto 5](../../assets/originals/e3b08e12850ea2077bad13e3231a3c7d545eaeafdd6ff5253d34c0df59bb8949.png)
+[Contexto 6](../../assets/originals/7bb157dd51833794ccc4589e8aa60c8485e4e97f22ae73c0cfb8873f8c12f427.png)
+[Contexto 7](../../assets/originals/d4476a6706e0716799478a70651f2082ad7d8bb5c39574579b8327c2ca1d4e29.png)
+[Contexto 8](../../assets/originals/a4563b381231fdb5d6c6231af87bb3b98ad4ab896dcc4aa58eaf2ddb851ddd3a.png)
+
