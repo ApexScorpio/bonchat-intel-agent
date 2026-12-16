@@ -3494,3 +3494,187 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/903b38d4d4aa45de4eebcf7bb9d0acee14c17f5e90e6de5e04cb6647e489d771.png)
 [Contexto 8](../../assets/originals/4adb38c5b69e17ad85f3b84523a347a06ff328d2391dc611d9f8bbb25858920b.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/48fea9b4c695493489e7a2d842b2ae03c8f8f6e420a9b6758154cecc1118a1b7.png)
+
+```text
+Boy on Fleek, [2026.12.15 19:55]
+[ Foto ]
+
+Sandra Soares / LavyBela, [2026.12.15 19:55]
+Boa noite
+
+Jessica, [2026.12.15 19:56]
+Parabéns 👏👏
+
+Andressa, [2026.12.15 19:56]
+Boa noite
+
+Jorgedias, [2026.12.15 19:56]
+boa noite
+
+filipe, [2026.12.15 19:56]
+boa noite
+
+Tkapa, [2026.12.15 19:56]
+[ Foto ]
+
+Danila, [2026.12.15 19:56]
+Boa noite timi
+
+Iolanda Gomes, [2026.12.15 19:56]
+😎
+
+MatheusG, [2026.12.15 19:56]
+Boa tarde
+
+jbezerra, [2026.12.15 19:56]
+Boa noite.
+
+ana, [2026.12.15 19:56]
+Olá boa noite James
+
+AfonsoMaria, [2026.12.15 19:56]
+boa tarde
+
+catia, [2026.12.15 19:56]
+boa noite!
+
+Álvaro, [2026.12.15 19:56]
+Boa tarde
+
+Carla, [2026.12.15 19:57]
+😀
+
+CelinaG, [2026.12.15 19:57]
+Presente 💚
+
+Emidio, [2026.12.15 19:57]
+boa tarde
+
+GustavoG, [2026.12.15 19:57]
+Boa tarde
+
+iris, [2026.12.15 19:57]
+Boa noite
+
+adson, [2026.12.15 19:57]
+boa tarde
+
+Elaine cristina, [2026.12.15 19:57]
+boa noite
+
+MauricioR, [2026.12.15 19:57]
+Boa tarde
+
+Repuche, [2026.12.15 19:57]
+[ Foto ]
+
+Zezinho, [2026.12.15 19:57]
+Boa noite. presente.
+
+izael de paula, [2026.12.15 19:57]
+Boa noite
+
+carrasco, [2026.12.15 19:57]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4adb38c5b69e17ad85f3b84523a347a06ff328d2391dc611d9f8bbb25858920b.png)
+[Contexto 2](../../assets/originals/c9ef364fcacc6b99b4edb0648934568158150b0b32e86b6e935acaecfff25dc3.png)
+[Contexto 3](../../assets/originals/c4c29ea78ed3db51abec65a4a4dd73d31d5dc54db0ceddc2ce7022f6fca2a5fb.png)
+[Contexto 4](../../assets/originals/9e74da6ac60ef436c508f03a18e0fb807a7894b9caff9a26999e323a38e467ee.png)
+[Contexto 5](../../assets/originals/1c992522e4266ec479f6736d223c3954feb949cc79c1cdf4dcdf142e4b23b1b2.png)
+[Contexto 6](../../assets/originals/678a7943d871e32f8ccf4b8baa7c1a19c7adcaf5c424c2ebe31cbc8b16ae745d.png)
+[Contexto 7](../../assets/originals/6d7f93b4de029cb777d1d667e39b87c3b05cb2b2bfb16b0a873005c2d21d5a85.png)
+[Contexto 8](../../assets/originals/48fea9b4c695493489e7a2d842b2ae03c8f8f6e420a9b6758154cecc1118a1b7.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/781dedb8dac1267c9768d992d2cad7312813b952ada9129a4c962b7bd02f3808.png)
+
+```text
+Pedro_Cota, [2026.12.15 19:52]
+Boa noite Timi
+
+Wagner, [2026.12.15 19:52]
+🌙
+
+TIMI--NO.08, [2026.12.15 19:53]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 19:53]
+👏👏👏Parabéns ao parceiro que investiu 500 USDT num produto com benefícios da loja TIMI e, ao fim de 13 dias, levantou o capital + o rendimento, num total de 628 USDT.
+
+ARL &ALA&JP, [2026.12.15 19:53]
+👏👏👏👏
+
+Bruno Rodrigues, [2026.12.15 19:54]
+[ Foto ]
+
+Hugo Costa, [2026.12.15 19:54]
+Boa noite a todos os parceiros.
+Quero agradecer ao Gestor Theodore e a Timi por já ter recebido a recompensa dos 5 Usdt ganhos na Roleta da Sorte
+
+Kaka, [2026.12.15 19:54]
+boa noite
+
+Bruno Rodrigues, [2026.12.15 19:54]
+mais um T3 cadastrado com sucesso a família cresce
+
+Bruno Rodrigues, [2026.12.15 19:54]
+obrigado ao james
+
+Timóteo, [2026.12.15 19:54]
+Presente
+
+karen, [2026.12.15 19:54]
+Boa noite
+
+Bruno Rodrigues, [2026.12.15 19:54]
+só tenho agradecer com persistir
+
+FabioPires, [2026.12.15 19:55]
+Boa noite
+
+heliodoro, [2026.12.15 19:55]
+presente
+
+Patinhas, [2026.12.15 19:55]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.15 19:55]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 5 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Boy on Fleek, [2026.12.15 19:55]
+[ Foto ]
+
+Sandra Soares / LavyBela, [2026.12.15 19:55]
+Boa noite
+
+Jessica, [2026.12.15 19:56]
+Parabéns 👏👏
+
+Andressa, [2026.12.15 19:56]
+Boa noite
+
+Jorgedias, [2026.12.15 19:56]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05068fbbf95f4304bd2d99ded7d54c0e87648a9046d590e9469557b1c5070398.png)
+[Contexto 2](../../assets/originals/be86f9ee5f7d9e0dd33b20647e8b318566bc9491136434195f03fbdde54b773a.png)
+[Contexto 3](../../assets/originals/43e6b01f38ae63d49cad90a98fddbc6e841293b33cf7a7634ab08666d75b9b3a.png)
+[Contexto 4](../../assets/originals/d061fe1d18609f1e52e1b5225823b03ca415d8d14c6cf38040a4369140298ace.png)
+[Contexto 5](../../assets/originals/af7f63ba6c61e776c5e241f78460d06f2f4914e00e40e06cc3eeea06ab08e0be.png)
+[Contexto 6](../../assets/originals/a3e9ab9ac3473e32104bd5e5e2f1a42b5258a7c70e000dcb269dcdf0f29a4ff9.png)
+[Contexto 7](../../assets/originals/a69b22e70e20481812b7c188b1d5cf5dc98f1789d1fa0b95df0286aa5e078456.png)
+[Contexto 8](../../assets/originals/781dedb8dac1267c9768d992d2cad7312813b952ada9129a4c962b7bd02f3808.png)
+
