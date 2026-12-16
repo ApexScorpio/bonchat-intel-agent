@@ -1551,3 +1551,174 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/78d3ec22f24241c3c501561b7ba5622f9923fe44e80fcd1dd134bc7ae7d84f91.png)
 [Contexto 9](../../assets/originals/7e90cc66068ee1c4a1ceafa41f39141d427140d1e8c08938da5e340a514fa599.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/68040da1db9c9b97bb9482d33d4ff5015cfd0e1737e1e822dabb9b6c78773aad.png)
+
+```text
+Benedita, [2026.12.15 20:55]
+Olá a todos, sou a pnoqq. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+maria, [2026.12.15 20:55]
+então hoje não tem?
+
+Isabel Morais, [2026.12.15 20:55]
+boa noite
+
+Jalo, [2026.12.15 20:55]
+Boa noite
+
+toni, [2026.12.15 20:55]
+Boa noite
+
+João Montes, [2026.12.15 20:56]
+Presente
+
+Benedita, [2026.12.15 20:56]
+[ Foto ]
+
+João Montes, [2026.12.15 20:56]
+Boa noite
+
+Yolanda, [2026.12.15 20:56]
+[ Foto ]
+
+Cátia, [2026.12.15 20:56]
+boa noite
+
+Gomes Sanca, [2026.12.15 20:56]
+[ Foto ]
+
+Marcia, [2026.12.15 20:57]
+Boa noite
+
+Yolanda, [2026.12.15 20:57]
+[ Foto ]
+
+Cart, [2026.12.15 20:57]
+boa noi
+
+Yolanda, [2026.12.15 20:57]
+[ Foto ]
+
+Elizângela 0linda, [2026.12.15 20:57]
+boa noite
+
+Yolanda, [2026.12.15 20:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e90cc66068ee1c4a1ceafa41f39141d427140d1e8c08938da5e340a514fa599.png)
+[Contexto 2](../../assets/originals/2cb850132883c524c636fe60dd07cfb2d5130629c37bd5e590c0e2bdda8cb928.png)
+[Contexto 3](../../assets/originals/87e374c3fbd04c7a5707300a81a2466f3b2a17448c78ace6669fe00f93a2f53a.png)
+[Contexto 4](../../assets/originals/8a252c8098f7c8d611ad89b4ee100a5948bbd12857e91d1f1394de38f43f75a1.png)
+[Contexto 5](../../assets/originals/faf1cf76d0c764873ffba5a309ef8b09350c1e823b29a9178a90ecd65d9a7126.png)
+[Contexto 6](../../assets/originals/bc3bc53e0846ac8ff77ca553798dbafc13e941df1b7d1dc0ff9a807c29d6ea39.png)
+[Contexto 7](../../assets/originals/073c853723854dbff0ce341ba84407c40096535788f8ec19fb046f6eaa369cb3.png)
+[Contexto 8](../../assets/originals/68040da1db9c9b97bb9482d33d4ff5015cfd0e1737e1e822dabb9b6c78773aad.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/279553b1505b9100b313b57d5a049e0271f08324f7967c13df5c26e5db444f50.png)
+
+```text
+maria, [2026.12.15 20:53]
+?
+
+Pedro Costa, [2026.12.15 20:53]
+21:00
+
+Delfina, [2026.12.15 20:53]
+Não uma hoje tb?
+
+Alexandra Salvador, [2026.12.15 20:53]
+Obrigado pela informação
+
+Santos, [2026.12.15 20:53]
+boa noite
+
+Lurdes, [2026.12.15 20:53]
+Hoje tem interação
+
+Lurdes, [2026.12.15 20:54]
+Reunião é às segundas quartas e sextas
+
+Paulinho Couto, [2026.12.15 20:54]
+[ Foto ]
+
+Yolanda, [2026.12.15 20:54]
+[ Foto ]
+
+Delfina, [2026.12.15 20:54]
+Neste grupo?
+
+murilo Teixeira, [2026.12.15 20:54]
+Obrigado
+
+Paola Ferreira, [2026.12.15 20:54]
+que horas?
+
+Ailine, [2026.12.15 20:54]
+presente
+
+Paulinho Couto, [2026.12.15 20:54]
+Todos precisam de se lembrar que a reunião do Jonathan é amanhã à noite às 20 horas no grupo 08
+
+Paola Ferreira, [2026.12.15 20:54]
+as 17hs do Brasil e 20hs de Portugal
+
+Benedita, [2026.12.15 20:55]
+Olá a todos, sou a pnoqq. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+maria, [2026.12.15 20:55]
+então hoje não tem?
+
+Isabel Morais, [2026.12.15 20:55]
+boa noite
+
+Jalo, [2026.12.15 20:55]
+Boa noite
+
+toni, [2026.12.15 20:55]
+Boa noite
+
+João Montes, [2026.12.15 20:56]
+Presente
+
+Benedita, [2026.12.15 20:56]
+[ Foto ]
+
+João Montes, [2026.12.15 20:56]
+Boa noite
+
+Yolanda, [2026.12.15 20:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/68040da1db9c9b97bb9482d33d4ff5015cfd0e1737e1e822dabb9b6c78773aad.png)
+[Contexto 2](../../assets/originals/b8eb18971d22038ff41a3c948025209e5c8f30af610869983534264a4ba1d34d.png)
+[Contexto 3](../../assets/originals/efeb3d26fb9d50e6b024f73696ddcf2016da45e7e302ea9e14bea67de663e5e9.png)
+[Contexto 4](../../assets/originals/a8ab2e77f48e3754dc9ea9b863d2be3094b9aea243b2bd92afe97978e05f040c.png)
+[Contexto 5](../../assets/originals/183ff909baac4bd0e172b7e7704fd4c575f3fcbb4744886ad3415a55afb71631.png)
+[Contexto 6](../../assets/originals/a0afc381dc7a3f343cefc3e195e81c12aae26aae3dbbbe2d0d75144c2a0e86b6.png)
+[Contexto 7](../../assets/originals/c66c587dcdcfc29c89cc6dd007a9de93e7141f5518614452893cde0356c0317c.png)
+[Contexto 8](../../assets/originals/279553b1505b9100b313b57d5a049e0271f08324f7967c13df5c26e5db444f50.png)
+
