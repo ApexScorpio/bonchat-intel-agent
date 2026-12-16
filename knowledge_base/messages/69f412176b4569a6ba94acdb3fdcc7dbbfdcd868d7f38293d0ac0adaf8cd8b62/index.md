@@ -3003,3 +3003,251 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/59fba63c2730cc55e69a0e381b1688b2a64f319d765150255decc0f125295afe.png)
 [Contexto 8](../../assets/originals/dc3bc9d9467ad53c905b267eca32608b44d37338ed08ca72041a0e609ac56470.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/0bbd160401db68f3305a9cd3b9ad4e8cbffd3e60624b039b597cfe8379f9f5bc.png)
+
+```text
+Carlos, [2026.12.15 20:02]
+[ Foto ]
+
+Fonseca, [2026.12.15 20:02]
+Presente
+
+Joana, [2026.12.15 20:02]
+oi
+
+Jessica, [2026.12.15 20:02]
+presente
+
+Bertha Perez Machiz, [2026.12.15 20:02]
+presente
+
+Macajo, [2026.12.15 20:03]
+Presente
+
+ARL &ALA&JP, [2026.12.15 20:03]
+olá a todos
+
+Sandro, [2026.12.15 20:03]
+Presente
+
+peres, [2026.12.15 20:03]
+pesente
+
+conceição Portugal, [2026.12.15 20:03]
+boa noite a todos
+
+Joana, [2026.12.15 20:03]
+presente
+
+M.João, [2026.12.15 20:03]
+Presente
+
+Maria Santos, [2026.12.15 20:03]
+Presente
+
+Elaine cristina, [2026.12.15 20:03]
+presente
+
+Nazária, [2026.12.15 20:03]
+presente
+
+Stephanie, [2026.12.15 20:03]
+presente
+
+Antonio, [2026.12.15 20:03]
+boa noite
+
+Antonio, [2026.12.15 20:03]
+presente
+
+Riquelme, [2026.12.15 20:03]
+boa noite
+
+frances, [2026.12.15 20:03]
+,👀
+
+Tkapa, [2026.12.15 20:03]
+[ Foto ]
+
+Riquelme, [2026.12.15 20:03]
+presente
+
+Marisa, [2026.12.15 20:03]
+Boa Noite!
+
+eunice, [2026.12.15 20:03]
+Presente
+
+Thiago Madeira, [2026.12.15 20:03]
+Boa tarde
+
+maria neves, [2026.12.15 20:03]
+Presente
+
+Santos, [2026.12.15 20:03]
+boas
+
+Paula Silva, [2026.12.15 20:03]
+presente
+
+Gonçalo, [2026.12.15 20:03]
+presente
+
+ARL &ALA&JP, [2026.12.15 20:03]
+[ Foto ]
+
+marcinha do litoral sp, [2026.12.15 20:03]
+boa noite
+
+isabela, [2026.12.15 20:03]
+Boa noite grupo
+
+teixeira, [2026.12.15 20:04]
+Boa noite
+
+Roberto, [2026.12.15 20:04]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc3bc9d9467ad53c905b267eca32608b44d37338ed08ca72041a0e609ac56470.png)
+[Contexto 2](../../assets/originals/ddd77adff3e23c89b21a8f35bd7ab03d531c523e0fc75113030a00db2c6cacaf.png)
+[Contexto 3](../../assets/originals/ab8eed0961e19e395170f9480c7b167144f36c2dfe01e05b82c6e068a91620f8.png)
+[Contexto 4](../../assets/originals/5ab489c2a5b0f94f12a76e81e5c677873c1e68887c826d2d99424391fbf20ab9.png)
+[Contexto 5](../../assets/originals/f1b7d9326e9787e568221379ede9b197b65f0c3e73f8d050a625062332ef4a1a.png)
+[Contexto 6](../../assets/originals/b58d12785ebf7ab5e1489ce7d7b643af0addec35f8fb054082fe21e9e381dcf1.png)
+[Contexto 7](../../assets/originals/e98ba898562791012b52b048d2f43630b4c220145d74d1dae829ec8606f1cf9e.png)
+[Contexto 8](../../assets/originals/0bbd160401db68f3305a9cd3b9ad4e8cbffd3e60624b039b597cfe8379f9f5bc.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/c28cde6635b1f93531c807f12e69d75bcc31e0fc5ee9afb0a0b8702e543a1909.png)
+
+```text
+Jessé, [2026.12.15 20:00]
+presente
+
+Bety, [2026.12.15 20:00]
+Boa noite
+
+Tiago, [2026.12.15 20:00]
+Presente
+
+Alessandro, [2026.12.15 20:00]
+ops boas
+
+teixeira, [2026.12.15 20:00]
+😃
+
+Marcia Prietsch, [2026.12.15 20:00]
+presente
+
+Kaisser, [2026.12.15 20:00]
+ÿyyyÿyyyyyyyyyyyyyyyyyyyyyyyy
+
+Rodrigo M, [2026.12.15 20:01]
+boas
+
+Magda, [2026.12.15 20:01]
+presente
+
+Nuno Cruz, [2026.12.15 20:01]
+Boa noite
+
+Teixeira, [2026.12.15 20:01]
+boas
+
+Ferr.:, [2026.12.15 20:01]
+Boas
+
+Meriem, [2026.12.15 20:01]
+Ola
+
+Edneusa dos Santos, [2026.12.15 20:01]
+Boa noite
+
+costa, [2026.12.15 20:01]
+Olá boa noite
+
+Saquina, [2026.12.15 20:01]
+Boa noite a todos
+
+Yama, [2026.12.15 20:01]
+Boa noite
+
+Eduardo Pita, [2026.12.15 20:01]
+Boa noite
+
+Cristina, [2026.12.15 20:01]
+ola
+
+Pedro Tomas, [2026.12.15 20:01]
+boa noite presente
+
+Tkapa, [2026.12.15 20:01]
+consegui
+
+Ruberto, [2026.12.15 20:02]
+presente
+
+Rosana Julio, [2026.12.15 20:02]
+Boa noite
+
+steve, [2026.12.15 20:02]
+presente
+
+Rosana Julio, [2026.12.15 20:02]
+Pessoal
+
+Aliona, [2026.12.15 20:02]
+Boa noite pessoal á reunião é só às 21 horas não é
+
+Jessica, [2026.12.15 20:02]
+Presente
+
+Carlos, [2026.12.15 20:02]
+[ Foto ]
+
+Fonseca, [2026.12.15 20:02]
+Presente
+
+Joana, [2026.12.15 20:02]
+oi
+
+Jessica, [2026.12.15 20:02]
+presente
+
+Bertha Perez Machiz, [2026.12.15 20:02]
+presente
+
+Macajo, [2026.12.15 20:03]
+Presente
+
+ARL &ALA&JP, [2026.12.15 20:03]
+olá a todos
+
+Sandro, [2026.12.15 20:03]
+Presente
+
+peres, [2026.12.15 20:03]
+pesente
+
+conceição Portugal, [2026.12.15 20:03]
+boa noite a todos
+
+Joana, [2026.12.15 20:03]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0bbd160401db68f3305a9cd3b9ad4e8cbffd3e60624b039b597cfe8379f9f5bc.png)
+[Contexto 2](../../assets/originals/3f85fae45d2fbb9962bcb5868c2058610d08b0303a9639e4edf4c1943f5a1b1f.png)
+[Contexto 3](../../assets/originals/7a5c131a89c026709b48fe6b23bad17e8380337ef18e688f93442572548f2110.png)
+[Contexto 4](../../assets/originals/a7346688a6eed608a265f1c8cd888b1ffea8b147dc45bf6cab1b3cdaa3802f9c.png)
+[Contexto 5](../../assets/originals/e343247a110670de768e370332ce6394c9e1c70b225536b84957519d05d3556e.png)
+[Contexto 6](../../assets/originals/a769086e11be5ee98c6c421bb1e46f6146991d1853efb34f79a82c554728d957.png)
+[Contexto 7](../../assets/originals/17d8ade96d31bf500f2b0cafdf59be7bfa6aa0491cd038f00e1b4cc36597ada8.png)
+[Contexto 8](../../assets/originals/c28cde6635b1f93531c807f12e69d75bcc31e0fc5ee9afb0a0b8702e543a1909.png)
+
