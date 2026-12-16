@@ -6098,3 +6098,320 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bcc60e70482a431bbb0189bd1693eac6d4c8d0ac0924d06f7b58e9b866324a06.png)
 [Contexto 8](../../assets/originals/c74fdae09c8f80af885eb0a8b3d94e2d838128c9be70f43a23e919d93baa8ee7.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/6eff9c93a7adba1552adbc5ec04f112367640267789cbfd3098783b983b79523.png)
+
+```text
+Andrei Marjineanu, [2026.12.15 21:10]
+sim
+
+Rodrigo Carvalho, [2026.12.15 21:10]
+Sim sim
+
+Daniela, [2026.12.15 21:10]
+sim
+
+Bruno Ferreira, [2026.12.15 21:10]
+sim
+
+Andreia Lima, [2026.12.15 21:10]
+sim
+
+Cristina, [2026.12.15 21:10]
+sim
+
+Marcos, [2026.12.15 21:10]
+sim
+
+Laura, [2026.12.15 21:10]
+sim
+
+Rutinha, [2026.12.15 21:10]
+sim
+
+Gouveia, [2026.12.15 21:10]
+sim
+
+Gênero da Cruz, [2026.12.15 21:10]
+sim
+
+Dangelo, [2026.12.15 21:10]
+sim
+
+Santos, [2026.12.15 21:10]
+Sim
+
+raniely, [2026.12.15 21:10]
+Sim
+
+NENA, [2026.12.15 21:10]
+sim
+
+Adaisa, [2026.12.15 21:10]
+sim
+
+Gouveia, [2026.12.15 21:10]
+Sim
+
+kadu, [2026.12.15 21:10]
+Sim vamos
+
+karen, [2026.12.15 21:10]
+Sim
+
+Hugo, [2026.12.15 21:10]
+sim
+
+Silvia Marjineanu, [2026.12.15 21:10]
+sim
+
+Preciosa Correia, [2026.12.15 21:10]
+sim
+
+Maria Soares, [2026.12.15 21:10]
+sim
+
+zaqueu, [2026.12.15 21:10]
+sim
+
+Svitlana, [2026.12.15 21:10]
+sim
+
+Fernando, [2026.12.15 21:10]
+Sim.
+
+Amaral, [2026.12.15 21:10]
+Sim
+
+Angela Sousa, [2026.12.15 21:10]
+Sim
+
+Correia2026, [2026.12.15 21:10]
+sim
+
+Elizângela 0linda, [2026.12.15 21:10]
+sim
+
+Sérgio Manuel, [2026.12.15 21:10]
+sim
+
+Cristina, [2026.12.15 21:10]
+sim
+
+ANGELINA GOMEZ, [2026.12.15 21:10]
+Ujummm
+
+Valentyna, [2026.12.15 21:10]
+sim
+
+keily, [2026.12.15 21:10]
+Sim
+
+Sílvia Diogo, [2026.12.15 21:10]
+sim
+
+Miguel, [2026.12.15 21:10]
+Sim
+
+Mikail, [2026.12.15 21:10]
+sim
+
+Ediney007, [2026.12.15 21:10]
+sim
+
+mimi, [2026.12.15 21:10]
+Vamossss 🥷🏽
+
+Boni, [2026.12.15 21:10]
+sim
+
+Marcos, [2026.12.15 21:10]
+sim]
+
+Gabriel, [2026.12.15 21:10]
+Sim
+
+Edgar Afonso, [2026.12.15 21:10]
+lembro
+
+Elena Marjineanu, [2026.12.15 21:10]
+sim
+
+Theodore, [2026.12.15 21:11]
+Afinal, depois de um ano inteiro de trabalho, é raro haver uma festa para relaxar um pouco.
+
+Theodore, [2026.12.15 21:11]
+Normalmente todos devem andar ocupados com o trabalho e com todo o tipo de assuntos; quando chega o Natal, deviam dar-se ao menos um pouco de descanso e de alegria!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c74fdae09c8f80af885eb0a8b3d94e2d838128c9be70f43a23e919d93baa8ee7.png)
+[Contexto 2](../../assets/originals/8b46d3233b2c3e1d28a6691508512ae956f65d44d75b1de9253a57799eea383a.png)
+[Contexto 3](../../assets/originals/99c47829d4f47ee584be05fd27c716173efa7d7de0c97fa0c503889314315491.png)
+[Contexto 4](../../assets/originals/7b8a5daaffdeba966f0f25bc26e2cf4c4dc0743405ed431a508cfa29ecb62523.png)
+[Contexto 5](../../assets/originals/27409bbf8bf11afb9439fa464d7f5debcedfd4728e39b4de62f48ec29e30f594.png)
+[Contexto 6](../../assets/originals/791f0c3b8d61a496de0b1d9449e871c6f0d8461b3460c4c2a3eebf83a0265718.png)
+[Contexto 7](../../assets/originals/872b087b416efbe7b2ca234fb51d9cae58564363a6b76b0d5b7ca0138241643c.png)
+[Contexto 8](../../assets/originals/6eff9c93a7adba1552adbc5ec04f112367640267789cbfd3098783b983b79523.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/9282bc2a27f34bc159507bf9e90b11402a39571dbb11cd4267d1aaf010051cae.png)
+
+```text
+Daisy, [2026.12.15 21:10]
+Lembro
+
+Márcia Pereira, [2026.12.15 21:10]
+Sim
+
+luiza, [2026.12.15 21:10]
+sim
+
+Guilherme, [2026.12.15 21:10]
+sim
+
+Juvenil, [2026.12.15 21:10]
+sim
+
+Samuel, [2026.12.15 21:10]
+sim
+
+Alessandro, [2026.12.15 21:10]
+sim
+
+Nuno Soares, [2026.12.15 21:10]
+sim
+
+Santos, [2026.12.15 21:10]
+Boa noite
+
+Maria, [2026.12.15 21:10]
+sim
+
+Alis, [2026.12.15 21:10]
+sim
+
+Fernanda, [2026.12.15 21:10]
+lembro
+
+susana, [2026.12.15 21:10]
+sim
+
+Telma Queiroz, [2026.12.15 21:10]
+Sim
+
+F.lopes, [2026.12.15 21:10]
+sim
+
+Regina Marcelo, [2026.12.15 21:10]
+sim
+
+Nadia Silva, [2026.12.15 21:10]
+sim
+
+Maksym, [2026.12.15 21:10]
+sim
+
+Gouveia, [2026.12.15 21:10]
+sim
+
+Welington, [2026.12.15 21:10]
+sim
+
+Jessica, [2026.12.15 21:10]
+boa noite sim
+
+jbezerra, [2026.12.15 21:10]
+sim
+
+Braz, [2026.12.15 21:10]
+sim
+
+Bruno, [2026.12.15 21:10]
+ainda não consegui organizar nada
+
+JSoares, [2026.12.15 21:10]
+sim
+
+Jhonatan, [2026.12.15 21:10]
+sim
+
+Nini, [2026.12.15 21:10]
+sim dinheiro e comida muito bom
+
+Marta Domingos, [2026.12.15 21:10]
+sim
+
+luff, [2026.12.15 21:10]
+sim
+
+Cristiano Silva, [2026.12.15 21:10]
+sim
+
+Paulo, [2026.12.15 21:10]
+sim
+
+Michele, [2026.12.15 21:10]
+sim
+
+Lorenzo, [2026.12.15 21:10]
+que bom
+
+Paulo, [2026.12.15 21:10]
+Sim
+
+Nuno Ferreira TIMI, [2026.12.15 21:10]
+Sim eu já organizei a da minha equipa
+
+Frank, [2026.12.15 21:10]
+sim
+
+Andrei Marjineanu, [2026.12.15 21:10]
+sim
+
+Rodrigo Carvalho, [2026.12.15 21:10]
+Sim sim
+
+Daniela, [2026.12.15 21:10]
+sim
+
+Bruno Ferreira, [2026.12.15 21:10]
+sim
+
+Andreia Lima, [2026.12.15 21:10]
+sim
+
+Cristina, [2026.12.15 21:10]
+sim
+
+Marcos, [2026.12.15 21:10]
+sim
+
+Laura, [2026.12.15 21:10]
+sim
+
+Rutinha, [2026.12.15 21:10]
+sim
+
+Gouveia, [2026.12.15 21:10]
+sim
+
+Gênero da Cruz, [2026.12.15 21:10]
+sim
+
+Dangelo, [2026.12.15 21:10]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6bab4a5c9aabf1f0670423676b4766a5b8d1cd05087d865b124330c6a26aad34.png)
+[Contexto 2](../../assets/originals/ba750f09f2d1c23a610a4cee1c896cdf6c819ba6d4fad9090089b4d4252ceadd.png)
+[Contexto 3](../../assets/originals/546ef94831d49a0bb7bfd03950415ae9359bf7c473baa7d0ad25cd197d1488f3.png)
+[Contexto 4](../../assets/originals/1f57c7f4b5f29387ce971f1bfc4c99751ee55a51c0b688299a496f1c9a0a9cb9.png)
+[Contexto 5](../../assets/originals/4f7ca2f26fe09b28daacb8be057c17bbc4c7548b6881938a3fb2b916ad5eea20.png)
+[Contexto 6](../../assets/originals/8a3adbc4a8d9a8e55a553721834ad11cc7b80f9446bc28b0b5acee3ac97cb772.png)
+[Contexto 7](../../assets/originals/fd80bcd6c7ce6cc171289fda7e34e04fffd21ecc38b7dff75cb67d74bccaa174.png)
+[Contexto 8](../../assets/originals/9282bc2a27f34bc159507bf9e90b11402a39571dbb11cd4267d1aaf010051cae.png)
+
