@@ -2106,3 +2106,186 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a2f370c64470c3ff6a489d59d7194ab0b73bef10de936652c6e979e26fdd8405.png)
 [Contexto 8](../../assets/originals/e6ecec25a4c9ce139eacbc50af24c2f7a3d8aa2578e86d75f8a89e3a7f4721d9.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/61a34e8ed07df059a80de510f5d77dfc3520abe8f6b0643d1e528503e58d3246.png)
+
+```text
+Alessandra, [2026.12.15 20:23]
+[ Foto ]
+
+Adjaksom, [2026.12.15 20:23]
+Boa noite
+
+Dora, [2026.12.15 20:24]
+boa noite pra todos da família timi
+
+Santos, [2026.12.15 20:24]
+Boa noite
+
+TIMI--NO.08, [2026.12.15 20:24]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 20:24]
+🎉 A excelente agente Tanya, da região de Portimão, organizou com sucesso uma reunião presencial de equipa, com a participação ativa de um total de 200 parceiros!
+
+Isto não só demonstra a excelente capacidade de organização da Tanya, como também reflete a forte coesão da equipa! 👏
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação na equipa, cresçam juntos e criem em conjunto melhores resultados! 💪
+
+Márcia, [2026.12.15 20:25]
+Boa noite
+
+Dora, [2026.12.15 20:25]
+obrigado
+
+sheila, [2026.12.15 20:26]
+Boa noite
+
+Tiago, [2026.12.15 20:26]
+boa noite
+
+Perseverança, [2026.12.15 20:26]
+[ Foto ]
+
+Nunes, [2026.12.15 20:26]
+excelente
+
+ingrid, [2026.12.15 20:27]
+Presente, boa noite
+
+ribeiro, [2026.12.15 20:27]
+Boa
+
+Tiago, [2026.12.15 20:27]
+presente
+
+Abílio, [2026.12.15 20:28]
+bem eu sei que somos pessoas muito ocupadas, não estamos 100% conectados com o nosso chat, mas também é importante saber o que se informou no momento que não estamos conectados.
+é importante ler as mensagens que encontramos.
+BOA NOITE FAMÍLIA TIMI.
+
+Dougfvieira, [2026.12.15 20:29]
+Peesente
+
+Franco, [2026.12.15 20:29]
+Presente
+
+Lucy MArie, [2026.12.15 20:30]
+Ninguém lhe pede para estar sempre a olhar para a aplicação de mensagens só precisa de gastar 30 minutos por dia
+
+João Dias, [2026.12.15 20:30]
+👍
+
+Olga Dias, [2026.12.15 20:32]
+👍
+
+Luciane, [2026.12.15 20:32]
+Olá a todos! Sou o Luciane.
+
+Consegui recrutar o meu terceiro membro e fui promovido a Agente Júnior S Elite.
+
+Recebi uma recompensa de 150 USDT do Plano de Crescimento para Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Total de recompensas recebidas: 314USDT!**
+
+Obrigado ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para fazer crescer a equipa em conjunto! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e6ecec25a4c9ce139eacbc50af24c2f7a3d8aa2578e86d75f8a89e3a7f4721d9.png)
+[Contexto 2](../../assets/originals/205b8bf9a0aa45cac3efa15c4391ef727271406794b896d9b975416f772cdada.png)
+[Contexto 3](../../assets/originals/550c51379afa771ed2697cee027cea34bf479e4bf4b7cb9ed3d192993be2e361.png)
+[Contexto 4](../../assets/originals/24ea03f43d966e560def116d92f79ac2d17ff8406baa3dffb2eae82fc254414f.png)
+[Contexto 5](../../assets/originals/4474ad703a7acc26b8f03b6c330b80922a8465400fec6a90c0a16711c55ce0ef.png)
+[Contexto 6](../../assets/originals/717d656229dc63b6c49a2187c10b3207a7170665f33de013a7bf2700f4f23755.png)
+[Contexto 7](../../assets/originals/ce60ec6c5e27fcbee677335e25d35975b969c36a822a3e3fb62aa2b8cce289d1.png)
+[Contexto 8](../../assets/originals/61a34e8ed07df059a80de510f5d77dfc3520abe8f6b0643d1e528503e58d3246.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/961646034ed2228a4300c026f9cdea921b3209dcc262a6f67104cf2e0cb94975.png)
+
+```text
+Fátima Pires, [2026.12.15 20:18]
+[ Foto ]
+
+Tatss, [2026.12.15 20:18]
+Presente
+
+Álvaro, [2026.12.15 20:18]
+Reunião amanhã 16/12
+
+Álvaro, [2026.12.15 20:18]
+Tá no informativo
+
+Karyn, [2026.12.15 20:19]
+👆
+
+suzi, [2026.12.15 20:19]
+Olá a todos! 👋😊
+Sou a Suzimary 🎉 Hoje consegui recrutar com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite obtida desta vez: 56 USDT
+💵 50% da recompensa de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30 + 30 + 30 = 90 USDT
+
+Agradeço especialmente ao meu gestor Alexey e à TIMI pelo apoio e orientação que me deram 🙏❤️
+
+barata, [2026.12.15 20:20]
+Olá  boa noite
+
+Ildefonso, [2026.12.15 20:20]
+boa noite
+
+iris, [2026.12.15 20:21]
+[ Foto ]
+
+Ferreira, [2026.12.15 20:21]
+presente
+
+Abílio, [2026.12.15 20:21]
+885465
+
+Santos, [2026.12.15 20:21]
+Obrigada colega pela informação
+
+Alves de Carvalho, [2026.12.15 20:22]
+boa noite familia alguém pode me falr o código desta noite por favor
+
+Abílio, [2026.12.15 20:22]
+885465
+
+Alves de Carvalho, [2026.12.15 20:23]
+ok obrigado
+
+Alessandra, [2026.12.15 20:23]
+[ Foto ]
+
+Adjaksom, [2026.12.15 20:23]
+Boa noite
+
+Dora, [2026.12.15 20:24]
+boa noite pra todos da família timi
+
+Santos, [2026.12.15 20:24]
+Boa noite
+
+TIMI--NO.08, [2026.12.15 20:24]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c8df16c9054a50a61e97e3ccf2de22369fbb1c9630a984276156f8808515f749.png)
+[Contexto 2](../../assets/originals/130ff58f97ac2d5c99d3c38d7a3f0374ebe37059edc9b60c0f0d3b2e41622699.png)
+[Contexto 3](../../assets/originals/2220fb8756c224817d897d0ce66e212f6626ff8299a382174bc696c89bffaa8b.png)
+[Contexto 4](../../assets/originals/d368344419ad1cd50534a8c27f93944db9ae8fe9ef23fec7231d4bd7f0092854.png)
+[Contexto 5](../../assets/originals/8c33786fb4d535b0518190396aa8d679fcf5120c5c7ab1d45f453116b4d65d38.png)
+[Contexto 6](../../assets/originals/71316849216f4080959e655dea900595a539eb3ab03f3687de5b71e9f922d38a.png)
+[Contexto 7](../../assets/originals/dcbde451c6a33d8038dda5d5e941147214ba118c8b6dabc459d64c3491da6785.png)
+[Contexto 8](../../assets/originals/961646034ed2228a4300c026f9cdea921b3209dcc262a6f67104cf2e0cb94975.png)
+
