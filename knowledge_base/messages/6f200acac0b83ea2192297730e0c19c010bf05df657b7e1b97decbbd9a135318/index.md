@@ -1280,3 +1280,261 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/29951c6a715fc4f69eb59e3177d3fd464a8df7e5088a0d03ea90c97e0368b61b.png)
 [Contexto 8](../../assets/originals/fe8d1a038fd1cd461c714dda651f0d81f58fef99d9b97a38afd9906ca933ea8a.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/c950331d3ef81f2a599369ba7b7ad4b07fa6396c201119272b98581a030da76e.png)
+
+```text
+Theodore, [2026.12.15 21:40]
+[ Foto ]
+
+jbezerra, [2026.12.15 21:40]
+0.05
+
+Joel ferros, [2026.12.15 21:40]
+[ Foto ]
+
+cintia cortes, [2026.12.15 21:40]
+👏👏👏
+
+mimi, [2026.12.15 21:40]
+Garcias 🥷🏽
+
+Ailine, [2026.12.15 21:40]
+obrigado
+
+Samuel jr, [2026.12.15 21:40]
+valeu
+
+Alis, [2026.12.15 21:40]
+obrigada
+
+Lorenzo, [2026.12.15 21:40]
+0.71
+
+Adriano, [2026.12.15 21:40]
+obrigado
+
+Stianeth, [2026.12.15 21:40]
+esgotado?
+
+Dulce, [2026.12.15 21:40]
+Obrigada Theodore.
+
+Fernandes, [2026.12.15 21:40]
+0,34
+
+Suely Domingues, [2026.12.15 21:40]
+0,35
+
+Welington, [2026.12.15 21:40]
+nossa quase 0.9
+faltou mais um 9 kkkk
+
+Daisy, [2026.12.15 21:40]
+Parabéns Vady. Envia o print🥳🥳🥳
+
+Esteves, [2026.12.15 21:40]
+muito obrigado
+
+Sandra, [2026.12.15 21:40]
+Obrigado pela reunião descontraída!
+
+luiza, [2026.12.15 21:40]
+tanta espera pra ganhar 0.02😳
+
+PC Cosmetics - Paula Cristina, [2026.12.15 21:40]
+Obrigado Theodore pela reunião descontraída
+
+Vargas, [2026.12.15 21:40]
+0, 55
+
+seven, [2026.12.15 21:40]
+esgotou super rapido
+
+Filipa pires, [2026.12.15 21:40]
+😂😂😂
+
+Guilherme, [2026.12.15 21:40]
+[ Foto ]
+
+SiriusBar, [2026.12.15 21:40]
+Obrigado e boa noite. Felizes festas a todos 🥂
+
+Adaisa, [2026.12.15 21:40]
+0.59
+
+Eduardo Pita, [2026.12.15 21:41]
+0.51
+
+agomedes, [2026.12.15 21:41]
+muito rapido hj
+
+Cido, [2026.12.15 21:41]
+0.09
+
+António Matias, [2026.12.15 21:41]
+obrigado e boa noite a todos
+
+Suely Domingues, [2026.12.15 21:41]
+obrigado Theodore reunião ótima
+
+Denis Cabral, [2026.12.15 21:41]
+😱🤑 0,06‼️🤑😝 Obrigado!
+
+Fernanda, [2026.12.15 21:41]
+isto é  gozo tambem nem segundo ja esta esgostado
+
+Sandra sousa, [2026.12.15 21:41]
+boa noite a todos
+
+Williams, [2026.12.15 21:41]
+obrigado  pela reunião
+
+Helenice, [2026.12.15 21:41]
+😂😂😂
+
+agomedes, [2026.12.15 21:41]
+deu tempo nem colocar
+
+barata, [2026.12.15 21:41]
+Esgotado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe8d1a038fd1cd461c714dda651f0d81f58fef99d9b97a38afd9906ca933ea8a.png)
+[Contexto 2](../../assets/originals/cdfb2d37555ca23b47c3730b1f9fbf02b268493f37d4141ad9649b40c1178726.png)
+[Contexto 3](../../assets/originals/3e118b3aa7d2c947912c97a2e41578b7f383ee86a029516cbfd8a37e11a49025.png)
+[Contexto 4](../../assets/originals/0c0d384686283025079c57277d062cba1a01a34a964964712aea6bed1dafb947.png)
+[Contexto 5](../../assets/originals/c6e657d18ddcc1eb4b9353b55354118020348ccd93cf4d3143cd1bc6bb75a824.png)
+[Contexto 6](../../assets/originals/628a1823ea1515758c8b42d9dc0237b7b026c7dc654a32b1d512e34d9921dbc2.png)
+[Contexto 7](../../assets/originals/5a207a4fd75d98a9dfdb4f45c350949762f8d02e3e4c22b444a597abfc4fcca2.png)
+[Contexto 8](../../assets/originals/c950331d3ef81f2a599369ba7b7ad4b07fa6396c201119272b98581a030da76e.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/01969bf7ecde1bab0bd317ffc48a648a8ef1e000f7e2518d8cabcfd67f9025cd.png)
+
+```text
+Manuel Duarte, [2026.12.15 21:40]
+[ Foto ]
+
+Marlon Domingues, [2026.12.15 21:40]
+😂
+
+Tiago, [2026.12.15 21:40]
+obrigado
+
+Sirlei Aparecida Silva, [2026.12.15 21:40]
+0,03
+
+Michele, [2026.12.15 21:40]
+obrigado
+
+Samuel jr, [2026.12.15 21:40]
+0.16
+
+oliveira, [2026.12.15 21:40]
+0,56
+
+Manuel Duarte, [2026.12.15 21:40]
+yesssss
+
+Alberto, [2026.12.15 21:40]
+1.01 obrigada
+
+Micaela, [2026.12.15 21:40]
+esgotado
+
+Laura, [2026.12.15 21:40]
+obrigado
+
+Maria, [2026.12.15 21:40]
+0.84
+
+Paulo, [2026.12.15 21:40]
+0,82
+
+Hugo, [2026.12.15 21:40]
+obrigado
+
+Sandra de Sá Pereira, [2026.12.15 21:40]
+1, 13
+
+Helenice, [2026.12.15 21:40]
+0,53
+
+Dulce, [2026.12.15 21:40]
+1.09
+
+Omar, [2026.12.15 21:40]
+0,24
+
+Said Ali, [2026.12.15 21:40]
+Obrigada Theodore excelente reunião 🙋 👏0.24
+
+Cristina, [2026.12.15 21:40]
+obrigado
+
+Sílvia Diogo, [2026.12.15 21:40]
+0,15 😞
+
+Ediney007, [2026.12.15 21:40]
+obrigado
+
+santiago Lourenço, [2026.12.15 21:40]
+Obrigado 🙏
+
+lorena, [2026.12.15 21:40]
+obrigada
+
+Andre Azevedo, [2026.12.15 21:40]
+0.9
+
+Carlos Sousa, [2026.12.15 21:40]
+042
+
+Marlon Domingues, [2026.12.15 21:40]
+0,08 obrigado Theodore
+
+Filipa pires, [2026.12.15 21:40]
+nao fui a tempo
+
+MORETTO, [2026.12.15 21:40]
+Valeu Theodore
+
+Rodrigues, [2026.12.15 21:40]
+0,36
+
+Xinha, [2026.12.15 21:40]
+1 .12   esqueci de levar as mãos 😳😅😅😅
+
+Theodore, [2026.12.15 21:40]
+[ Foto ]
+
+jbezerra, [2026.12.15 21:40]
+0.05
+
+Joel ferros, [2026.12.15 21:40]
+[ Foto ]
+
+cintia cortes, [2026.12.15 21:40]
+👏👏👏
+
+mimi, [2026.12.15 21:40]
+Garcias 🥷🏽
+
+Ailine, [2026.12.15 21:40]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/12384722af41ae7cc1d42b4a716df7403ee16e035d0d56dfa158864aab893bd7.png)
+[Contexto 2](../../assets/originals/bd11f5b57cd052bed18ff5248fb0da113ee50c0ff8bd809f0ff4979f5bc021af.png)
+[Contexto 3](../../assets/originals/8cd1d0072a89ae19ddf0c59b97994006f87ddadd9a24ce547299133033770671.png)
+[Contexto 4](../../assets/originals/1de97b199cecfca2649288000982ba1e1e55bd84a18015ad8836e00a32963788.png)
+[Contexto 5](../../assets/originals/d3637e60650b51ac252f1a1fe70b6abd28c2e8157e1361e4f7647a0bf22f597d.png)
+[Contexto 6](../../assets/originals/168acde3e3bdb039f1d569d2537e99076208679e0311db1924b04dad6f1ec1a2.png)
+[Contexto 7](../../assets/originals/591ae5a86b46d03e6ad6792992aa12e3841b4e5dd5012ec46b7e75f758452e2b.png)
+[Contexto 8](../../assets/originals/01969bf7ecde1bab0bd317ffc48a648a8ef1e000f7e2518d8cabcfd67f9025cd.png)
+
