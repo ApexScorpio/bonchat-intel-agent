@@ -11530,3 +11530,190 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a8486d6095069174c3a208d9ee4ffb03a6d9960a2aed0a1618a62da5db870c62.png)
 [Contexto 8](../../assets/originals/bffcc7b012aa877d9211a1a77b9abd79d83a34a7180a0e848df645bc577ca720.png)
 
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/1cef925ce92bf4e0fa491c266449d41e30f89bdcc2edbda45099b6001ad69513.png)
+
+```text
+Azorianguy, [2026.12.15 12:58]
+[ Foto ]
+
+Azorianguy, [2026.12.15 12:58]
+obrigado Theodore para Novo poster
+
+Fabíola Mourão, [2026.12.15 12:58]
+Boa tarde
+
+Manuel 👑, [2026.12.15 12:58]
+boa tarde
+
+Wilson, [2026.12.15 12:59]
+Boa tarde
+
+Gustavo Gomes, [2026.12.15 12:59]
+presente na reunião
+
+Sonia, [2026.12.15 12:59]
+Bom dia.
+
+barata, [2026.12.15 12:59]
+Olá🙏🙏🥰
+
+Marquinhos95, [2026.12.15 12:59]
+Bora
+
+maria Lourenço, [2026.12.15 12:59]
+Presente
+
+sandracaldas, [2026.12.15 12:59]
+Boa tarde
+
+Dias, [2026.12.15 12:59]
+AINDA CONTINUAM COM AS BOAS TARDES?????????
+
+vanessa, [2026.12.15 13:00]
+bom dia
+
+Braz, [2026.12.15 13:00]
+😁
+
+Carol, [2026.12.15 13:00]
+Calma
+
+Pedro Tiago, [2026.12.15 13:00]
+[ Foto ]
+
+Dino Silva, [2026.12.15 13:00]
+Boa Tarde
+
+Reji🇧🇷🌹, [2026.12.15 13:00]
+Bom dia a todos 🛵
+
+MORETTO, [2026.12.15 13:00]
+E bons dias rsssss
+
+Galyna, [2026.12.15 13:00]
+🖐🖐
+
+steve, [2026.12.15 13:00]
+Bom dia
+
+Fevia, [2026.12.15 13:00]
+Boatarde
+
+TIMI, [2026.12.15 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+maria Lourenço, [2026.12.15 13:00]
+cheguei
+
+Dangelo, [2026.12.15 13:00]
+Boa tarde
+
+TIMI, [2026.12.15 13:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️
+
+TIMI, [2026.12.15 13:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bffcc7b012aa877d9211a1a77b9abd79d83a34a7180a0e848df645bc577ca720.png)
+[Contexto 2](../../assets/originals/d48c7db71eca7bfc40cf929a18f4881cb9e17a3aeab44f59095cb47eb1db9ebd.png)
+[Contexto 3](../../assets/originals/196ac794fe9a538885868cd03ad1d1a8d0e0cbcfb3ed9ced477e6d858ca33da3.png)
+[Contexto 4](../../assets/originals/48c35678ad18f623d3019abd68bbf7610e57f1538dd91ff15f4147168c1df758.png)
+[Contexto 5](../../assets/originals/fe32165b86088ffc2542211b844903742674d5431c68e18c5a1df695bfca5ade.png)
+[Contexto 6](../../assets/originals/31d659182f23898bcde069b7793e7280ff5964bc071e98b90eca719e5953e0c3.png)
+[Contexto 7](../../assets/originals/81d985db0a363b93eb62bc5d88964a2afe919d333b2f3482facaff625f8fe6ba.png)
+[Contexto 8](../../assets/originals/1cef925ce92bf4e0fa491c266449d41e30f89bdcc2edbda45099b6001ad69513.png)
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/f87023194b0e665effe5c67d12d9da8ce65adfe84f3cc7d2f2b966a109104552.png)
+
+```text
+TIMI--NO.08, [2026.12.15 12:54]
+🎉 As agentes Elaine e Joana, da região de Lisboa, organizaram com sucesso um encontro presencial de equipa!
+
+A comunicação cara a cara permite reforçar a confiança entre os membros, partilhar experiências e definir claramente a direção de desenvolvimento. Esperamos que mais parceiros organizem ativamente atividades presenciais, para que a equipa cresça através do intercâmbio e progrida continuamente na colaboração! 🚀
+
+Ciso, [2026.12.15 12:54]
+boa tarde
+
+jucilene, [2026.12.15 12:54]
+boa tarde
+
+diego, [2026.12.15 12:55]
+Bom-dia timi
+
+Leticia, [2026.12.15 12:55]
+Boa tarde
+
+Frank, [2026.12.15 12:55]
+boa tarde
+
+YuliaChu, [2026.12.15 12:55]
+Добрый день!
+
+Gomes, [2026.12.15 12:55]
+[ Foto ]
+
+djalo1, [2026.12.15 12:56]
+boa tarde a todas
+
+Gomes, [2026.12.15 12:56]
+Obrigado TIMI e James.
+
+mimi, [2026.12.15 12:56]
+Buenas
+
+maria Lourenço, [2026.12.15 12:57]
+Boa tarde
+
+carina almada, [2026.12.15 12:57]
+boa tarde
+
+Vieira, [2026.12.15 12:57]
+boa tarde
+
+FerMatos, [2026.12.15 12:57]
+[ Foto ]
+
+Pedro Esteves, [2026.12.15 12:57]
+Boa tarde
+
+Lucas, [2026.12.15 12:58]
+boa tarde
+
+Gelson, [2026.12.15 12:58]
+Boa tarde
+
+Laura, [2026.12.15 12:58]
+boa tarde
+
+Azorianguy, [2026.12.15 12:58]
+[ Foto ]
+
+Azorianguy, [2026.12.15 12:58]
+obrigado Theodore para Novo poster
+
+Fabíola Mourão, [2026.12.15 12:58]
+Boa tarde
+
+Manuel 👑, [2026.12.15 12:58]
+boa tarde
+
+Wilson, [2026.12.15 12:59]
+Boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f02172a77b33f09145d13a1b0b32bcaba5c3b5f5b3b0fc1fbbceaa3ca718e96d.png)
+[Contexto 2](../../assets/originals/3d56437f15c739855ac52ed0262b3bfe663f36015aac94ed5f5202d10961b73d.png)
+[Contexto 3](../../assets/originals/0171f92f113a3b8dc48b9f6b339d9c4a355a8a7fa7396e285f3028dce9e18276.png)
+[Contexto 4](../../assets/originals/f75d26c7417b499a2c18e0de5b0d29a5120b5965217daeb07af247bcb93bd5df.png)
+[Contexto 5](../../assets/originals/503ddfe383192dbe0425e43b6d16a0064c2b7d70327e719798715712f487c651.png)
+[Contexto 6](../../assets/originals/01378d75401f13af9dc60be1da0b91b4fa607c9710b1da2bf158f08ffd6d689d.png)
+[Contexto 7](../../assets/originals/52ff112964417cf9f557078bf1b135015c4dca633ef8e3e98e14b8e9e7aaa311.png)
+[Contexto 8](../../assets/originals/f87023194b0e665effe5c67d12d9da8ce65adfe84f3cc7d2f2b966a109104552.png)
+
