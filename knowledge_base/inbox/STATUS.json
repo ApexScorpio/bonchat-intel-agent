@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T00:01:02.281617",
+  "at": "2026-12-16T00:02:11.639583",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -12,11 +12,14 @@
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "Grupo de reuniões": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError",
+      "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED",
+      "scan_key": "3b047694285f84489549bb262132ee9543991e317bb31a0559d8bc3fdc07eaf3",
+      "frames": 1
     },
     "Parceiro sénior.": {
       "complete": false,
@@ -58,7 +61,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 59.078
+    "elapsed_seconds": 128.438
   },
   "purpose": null,
   "scope_id": null,
@@ -1408,6 +1411,12 @@
       "channel": "TIMI--NO.08",
       "frames": 752,
       "captured_at": "2026-12-15T00:48:25.064931"
+    },
+    {
+      "scan_key": "3b047694285f84489549bb262132ee9543991e317bb31a0559d8bc3fdc07eaf3",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-16T00:02:02.981489"
     }
   ]
 }
