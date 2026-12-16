@@ -8227,3 +8227,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4f43e8351c4fb6c1a077089bc296ae9592be119c983a6b01278fe10c7207b15c.png)
 [Contexto 8](../../assets/originals/336978fa19f2284aa700df8628951ea79f6665156598a2123c4502e908a034b5.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/370c8aed42605aaaff722b3a3bb518448d0fae85e0f5b70f6da53a66ed52776e.png)
+
+```text
+Wilson Ribeiro, [2026.12.15 13:32]
+1.35
+
+Wilson Ribeiro, [2026.12.15 13:33]
+[ Foto ]
+
+Conceição, [2026.12.15 13:34]
+0.54
+
+Paulinho Couto, [2026.12.15 13:34]
+[ Foto ]
+
+Guilhermina, [2026.12.15 13:36]
+[ Foto ]
+
+Monteiro, [2026.12.15 13:38]
+[ Foto ]
+
+Sofia, [2026.12.15 13:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ee4271b1f9031df8ed3a175935371d3adec3b97ba4df7593ca7ba19db0d765d.png)
+[Contexto 2](../../assets/originals/a31ce32b459336af33ac4ba30b5f49f700e65442c6e107b0394ae63530cd5ac8.png)
+[Contexto 3](../../assets/originals/e69a809ac8d661fb45ec11ce136f8c10a34e78814a3c9d9ad697ac30ca116c97.png)
+[Contexto 4](../../assets/originals/0d3125ed168fdeadf6a2003979d7acd4ea9b1288546aaecf7b87688f441f7ae6.png)
+[Contexto 5](../../assets/originals/2526e9ad0313998388943123bf92da358cbae8f647dadb5da4f804b195651697.png)
+[Contexto 6](../../assets/originals/d8633c859e0d2bfdd23560c405fdc79b56b79282a01c339153977f3fef332448.png)
+[Contexto 7](../../assets/originals/927a4d72be74c5dbfe0606e0a70af6ecdee3386fb9737adb258d085861983e92.png)
+[Contexto 8](../../assets/originals/370c8aed42605aaaff722b3a3bb518448d0fae85e0f5b70f6da53a66ed52776e.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/d0b5e2e3753925b8cf5e33459d53501771803deaf28fcb34ba64f81d56185f12.png)
+
+```text
+Carol, [2026.12.15 13:27]
+[ Foto ]
+
+Carol, [2026.12.15 13:27]
+[ Foto ]
+
+Carol, [2026.12.15 13:27]
+[ Foto ]
+
+Micaela Meireles, [2026.12.15 13:27]
+[ Foto ]
+
+FSousa, [2026.12.15 13:30]
+[ Foto ]
+
+Wilson Ribeiro, [2026.12.15 13:32]
+1.35
+
+Wilson Ribeiro, [2026.12.15 13:33]
+[ Foto ]
+
+Conceição, [2026.12.15 13:34]
+0.54
+
+Paulinho Couto, [2026.12.15 13:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/370c8aed42605aaaff722b3a3bb518448d0fae85e0f5b70f6da53a66ed52776e.png)
+[Contexto 2](../../assets/originals/b8c2d30deb480b370d9ddc5bf68b777a053f2c9443d2cc8245ebd9564d55a641.png)
+[Contexto 3](../../assets/originals/5cdfd914273e79929f3db57f971dd4b634be23dd4a1c484691fa9c2b16d54f36.png)
+[Contexto 4](../../assets/originals/39f5ebcf9f043e2b0e7a206c5017e182c514876778254789c7b2d35587428384.png)
+[Contexto 5](../../assets/originals/3e80ebbdab6654049fef38eb6855a6b3f1a355ddf2ff0043e068293e55f90f04.png)
+[Contexto 6](../../assets/originals/df3836ae53630628e667eaac05a1cca747c69eca656b8fa0eaad2a9f6ecbe1ac.png)
+[Contexto 7](../../assets/originals/16c4b75d15ae737e727f7568972f4293a86db0063deff8c733b5db6608740555.png)
+[Contexto 8](../../assets/originals/d0b5e2e3753925b8cf5e33459d53501771803deaf28fcb34ba64f81d56185f12.png)
+
