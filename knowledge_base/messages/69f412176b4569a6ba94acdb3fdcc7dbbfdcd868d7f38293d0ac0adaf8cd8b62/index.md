@@ -2776,3 +2776,230 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/596c9a1d679d4ae75d27390d0e5e7de25f0fd7b75a7652283ecbbb2d916a4ce1.png)
 [Contexto 8](../../assets/originals/f8b76e7a4924d64327377b0aee84fad82486d5b1c6551172f8373a5b44dc6b35.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/ec11d8eecab9f233aae8130c5c5d0b2228a2528367915f7a1fe0c647c500c582.png)
+
+```text
+catia, [2026.12.15 20:06]
+presente
+
+Hugo, [2026.12.15 20:06]
+presente
+
+Graciano, [2026.12.15 20:06]
+Bora
+
+Silvio, [2026.12.15 20:06]
+presente
+
+joao diogo, [2026.12.15 20:06]
+Boa noite
+
+Zezinho, [2026.12.15 20:06]
+presente
+
+Ildo Antonio, [2026.12.15 20:06]
+presente
+
+suzi, [2026.12.15 20:06]
+presente
+
+Felix De Jesus Cardoso, [2026.12.15 20:06]
+Olá
+
+Diego, [2026.12.15 20:06]
+presente
+
+pedro, [2026.12.15 20:06]
+presente
+
+Victor, [2026.12.15 20:06]
+Presente, boa noite
+
+P silva, [2026.12.15 20:06]
+presente
+
+maria pinto, [2026.12.15 20:07]
+Olá
+
+Juli4no, [2026.12.15 20:07]
+Presente
+
+Renato, [2026.12.15 20:07]
+Presente
+
+rui abel, [2026.12.15 20:07]
+Olá
+
+Helenice, [2026.12.15 20:07]
+E nem presente
+
+Jesus, [2026.12.15 20:07]
+presente
+
+jbezerra, [2026.12.15 20:07]
+presente
+
+Almeida, [2026.12.15 20:07]
+Presente
+
+Baptista, [2026.12.15 20:07]
+Presente
+
+Francisco, [2026.12.15 20:07]
+[ Foto ]
+
+Branca Correia, [2026.12.15 20:07]
+[ Vídeo ]
+
+Branca Correia, [2026.12.15 20:07]
+[ Vídeo ]
+
+Deia, [2026.12.15 20:07]
+presente
+
+cynthia, [2026.12.15 20:07]
+Presente
+
+Francisco, [2026.12.15 20:07]
+[ Foto ]
+
+Helenice, [2026.12.15 20:07]
+E nem presente pessoal. Por favor
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f8b76e7a4924d64327377b0aee84fad82486d5b1c6551172f8373a5b44dc6b35.png)
+[Contexto 2](../../assets/originals/15e8064eda3c5d7ad5a69ea8ed6a4755c6f02e2c8dbfe3ebc50eacb69fd89811.png)
+[Contexto 3](../../assets/originals/becbeaf0a4014742a8d6b2f58de1791c48c51d2b908cbe2269b30f68cc9e2987.png)
+[Contexto 4](../../assets/originals/11d33cd8b6c65921996a68549f5839f6faee22725eb8c563c5f000e1c728991d.png)
+[Contexto 5](../../assets/originals/013debe2249ae2078c836a6954fbcbff80a1f2b21cd9adb6a50a8c8f545fe60d.png)
+[Contexto 6](../../assets/originals/616b64f39dba781bbf36b435f9fa54fe514a81e719d0024de8fe4ec7c4f8835f.png)
+[Contexto 7](../../assets/originals/8939c6f8b02224256a172a60ca0fd6b81aab6fce2d4bdb8fc55665b7d831232f.png)
+[Contexto 8](../../assets/originals/ec11d8eecab9f233aae8130c5c5d0b2228a2528367915f7a1fe0c647c500c582.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/dc3bc9d9467ad53c905b267eca32608b44d37338ed08ca72041a0e609ac56470.png)
+
+```text
+ARL &ALA&JP, [2026.12.15 20:03]
+[ Foto ]
+
+marcinha do litoral sp, [2026.12.15 20:03]
+boa noite
+
+isabela, [2026.12.15 20:03]
+Boa noite grupo
+
+teixeira, [2026.12.15 20:04]
+Boa noite
+
+Roberto, [2026.12.15 20:04]
+presente
+
+Alessandra, [2026.12.15 20:04]
+🙋
+
+Vanessa, [2026.12.15 20:04]
+Presente
+
+Vasti, [2026.12.15 20:04]
+boa noite
+
+Vaneide, [2026.12.15 20:04]
+presente
+
+endley.castro@icloud.com, [2026.12.15 20:05]
+Boa noite
+
+Maria Rego, [2026.12.15 20:05]
+Boa noite
+
+carla, [2026.12.15 20:05]
+Precisa marca a presença?
+
+Maria, [2026.12.15 20:05]
+boa noite
+
+E Neto, [2026.12.15 20:05]
+presente
+
+Maura Rodrigues, [2026.12.15 20:05]
+Boa noite família Timi
+
+Silvio, [2026.12.15 20:05]
+cpdigo de hj
+
+TIMI Mall — Administrador, [2026.12.15 20:05]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 31% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Elena, [2026.12.15 20:05]
+Boa noit presente
+
+Paulo, [2026.12.15 20:05]
+boa noite 
+presente
+
+Fernando, [2026.12.15 20:05]
+Onde não entenderam que não é para cumprimentar mais com Bom dia, tarde ou noite?
+
+Paula, [2026.12.15 20:05]
+Presente
+
+barbeiro, [2026.12.15 20:05]
+Presente
+
+maria quintinhas, [2026.12.15 20:05]
+.
+
+Biatriz Fernando, [2026.12.15 20:06]
+presente
+
+Josue Neto, [2026.12.15 20:06]
+Presente
+
+catia, [2026.12.15 20:06]
+presente
+
+Hugo, [2026.12.15 20:06]
+presente
+
+Graciano, [2026.12.15 20:06]
+Bora
+
+Silvio, [2026.12.15 20:06]
+presente
+
+joao diogo, [2026.12.15 20:06]
+Boa noite
+
+Zezinho, [2026.12.15 20:06]
+presente
+
+Ildo Antonio, [2026.12.15 20:06]
+presente
+
+suzi, [2026.12.15 20:06]
+presente
+
+Felix De Jesus Cardoso, [2026.12.15 20:06]
+Olá
+
+Diego, [2026.12.15 20:06]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/878a733ea51ff282a3790895ffbf2f70569bc47e9e744912cba1e033f3cda384.png)
+[Contexto 2](../../assets/originals/50bf4facf4089608024b9c89619bc6eaf930eb2e7471a73b6578c6ea2c51aff3.png)
+[Contexto 3](../../assets/originals/1414bf9e1528171da078a477e184c31eb3c32502b4275f15b753f3de9e75aa2d.png)
+[Contexto 4](../../assets/originals/b158c14acba284a0621403f127945e4ced01e489a849d4d3230a62bcfb383ced.png)
+[Contexto 5](../../assets/originals/672416345738523af347ed8cc21c404cb9c3b7373fba97c360b8d97c344f0b5b.png)
+[Contexto 6](../../assets/originals/5752eb43aeba10fe1e2454aa499e9554d9d3936459ceadd1597cb88a7986a7b7.png)
+[Contexto 7](../../assets/originals/59fba63c2730cc55e69a0e381b1688b2a64f319d765150255decc0f125295afe.png)
+[Contexto 8](../../assets/originals/dc3bc9d9467ad53c905b267eca32608b44d37338ed08ca72041a0e609ac56470.png)
+
