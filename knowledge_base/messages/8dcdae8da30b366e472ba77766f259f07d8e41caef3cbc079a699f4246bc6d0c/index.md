@@ -4455,3 +4455,237 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bd6e8227304e0871f4b70c3775d6b867826044c05338d1de35e651a195d86f67.png)
 [Contexto 8](../../assets/originals/b4c9239a60b3f8bcd28f2f33ba481c62f78c32b00032abd5bdfde91a4f1d1654.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/1ff772dd3763a3992d25d277228234598491c5f97326543bc0258bef796a4fd5.png)
+
+```text
+carla, [2026.12.15 21:23]
+[ Foto ]
+
+Teresa, [2026.12.15 21:23]
+Olá a todos, sou a Teresa. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Andreza Nascimento, [2026.12.15 21:23]
+ja vou organizar
+
+Mariana, [2026.12.15 21:23]
+ok
+
+Brito, [2026.12.15 21:23]
+Eu ainda não participei em nenhum…
+
+Leonardo, [2026.12.15 21:23]
+Ainda não fui
+
+Angela Sousa, [2026.12.15 21:23]
+Eu não participei de nenhum
+
+Alexandre, [2026.12.15 21:23]
+sim
+
+Andreia B., [2026.12.15 21:23]
+OK.
+
+jbezerra, [2026.12.15 21:23]
+vou organizar
+
+lauri, [2026.12.15 21:23]
+Ainda não
+
+Sirlei Aparecida Silva, [2026.12.15 21:23]
+ainda nao
+
+Papi, [2026.12.15 21:23]
+Ainda não
+
+Pedro Azevedo, [2026.12.15 21:23]
+naoo
+
+Priscila, [2026.12.15 21:23]
+Ainda não
+
+Aliona, [2026.12.15 21:23]
+Ainda não
+
+Alis, [2026.12.15 21:23]
+vamos preparar o jantar de Natal
+
+Helenice, [2026.12.15 21:23]
+Você hoje está sensacional Theodore kkkk
+
+Mónica Pinheiro, [2026.12.15 21:23]
+bora
+
+Dani, [2026.12.15 21:23]
+Ainda não
+
+Jacyra Sebastião, [2026.12.15 21:23]
+O meu grupo já está organizado
+
+lauri, [2026.12.15 21:23]
+vou organizar
+
+Junior Almeida, [2026.12.15 21:23]
+Eu ainda vou organizar 🤩🤩
+
+Svitlana, [2026.12.15 21:23]
+ok
+
+Albertino Costa, [2026.12.15 21:23]
+ainda não organizamos
+
+Ana Silva, [2026.12.15 21:23]
+o grupo do Moura irá realizar dia 6 de janeiro
+
+Nuno Rebelo, [2026.12.15 21:23]
+ainda vou organizar
+
+Rodrigues, [2026.12.15 21:23]
+vou organizar
+
+Said Ali, [2026.12.15 21:23]
+Ainda não
+
+Luísa Montenegro, [2026.12.15 21:23]
+sim
+
+Mikail, [2026.12.15 21:23]
+ok
+
+carla, [2026.12.15 21:23]
+[ Vídeo ]
+
+Freitas, [2026.12.15 21:23]
+uns quantos
+
+Natalya 🌺, [2026.12.15 21:23]
+Ainda não
+
+melo, [2026.12.15 21:23]
+Meu segundo dia no time 🙌
+
+Ilto, [2026.12.15 21:23]
+ok
+
+Victor, [2026.12.15 21:23]
+ainda năo
+
+Mily, [2026.12.15 21:23]
+Ainda não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b4c9239a60b3f8bcd28f2f33ba481c62f78c32b00032abd5bdfde91a4f1d1654.png)
+[Contexto 2](../../assets/originals/4f9afe0f3905b7bfda48a0b445814bfabb98707a15b14f1935297f55ec657610.png)
+[Contexto 3](../../assets/originals/b89da7727d751d476b2f7774936c426ce2c9fe2c2d402ab4dfcba74cc4b9f36e.png)
+[Contexto 4](../../assets/originals/76f13d1feb48369c19b663a2fc44e4f900fda895275694050a94615252f2227e.png)
+[Contexto 5](../../assets/originals/f30a80cc5376190598868a03ab26f15a56e0174a1e04ee45639e4b521892f14d.png)
+[Contexto 6](../../assets/originals/f96e5f2706380ad178f36267d74376b87a7c1146114134551bfc72856dce5533.png)
+[Contexto 7](../../assets/originals/b6f5171dd0f499ea670c152a1104966140b39d64577c5262b086433a50a3c7d6.png)
+[Contexto 8](../../assets/originals/1ff772dd3763a3992d25d277228234598491c5f97326543bc0258bef796a4fd5.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/3d18afdbf5d3dbcbdba693b9b8a0660b9312493a8ac41c44ada8968485bd7769.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.15 21:23]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.15 21:23]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.15 21:23]
+[ Vídeo ]
+
+Freitas, [2026.12.15 21:23]
+ja
+
+sandra, [2026.12.15 21:23]
+Vou organizar
+
+Claudia, [2026.12.15 21:23]
+ok
+
+Sandra Silva, [2026.12.15 21:23]
+Ainda não 😂😂😂
+
+Maria, [2026.12.15 21:23]
+ok
+
+Gênero da Cruz, [2026.12.15 21:23]
+pk
+
+Jorgedias, [2026.12.15 21:23]
+vou organizar
+
+sandra, [2026.12.15 21:23]
+Kk
+
+Sílvia Diogo, [2026.12.15 21:23]
+eu ainda não, esteve quase mas foi cancelado 😕
+
+Erick, [2026.12.15 21:23]
+Boraaaaa
+
+Edgar Afonso, [2026.12.15 21:23]
+Ainda não
+
+Lorenzo, [2026.12.15 21:23]
+eu
+
+Anibal, [2026.12.15 21:23]
+vou participar
+
+Cristina, [2026.12.15 21:23]
+ja
+
+Zuleica, [2026.12.15 21:23]
+Eu ainda
+
+carla, [2026.12.15 21:23]
+[ Foto ]
+
+carla, [2026.12.15 21:23]
+[ Foto ]
+
+Teresa, [2026.12.15 21:23]
+Olá a todos, sou a Teresa. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Andreza Nascimento, [2026.12.15 21:23]
+ja vou organizar
+
+Mariana, [2026.12.15 21:23]
+ok
+
+Brito, [2026.12.15 21:23]
+Eu ainda não participei em nenhum…
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8be004d06740b2c5cd23c5a26cc08c4fbe2f60f72ed4a8e3f6eefddfdce8ec1.png)
+[Contexto 2](../../assets/originals/215107f216ee53acc2c0fa77b22af75343606e6f9c177c6f347ceed971f01fc6.png)
+[Contexto 3](../../assets/originals/107724dae06b6af61d8ab452369fb6c6220df07616fcbb73382e6fefbb5179eb.png)
+[Contexto 4](../../assets/originals/a620abf1f68d4dec3ea44d308428e7555551c59702f9e57193dacf2de2660ea6.png)
+[Contexto 5](../../assets/originals/4d0716243955ec3b856690c57ee6474d56265b7b8effbd82600f6b3f8bb54c5c.png)
+[Contexto 6](../../assets/originals/b223159bc2992860bebfd92957a06fb373c9094cd7f7cddb1967f97b11895a97.png)
+[Contexto 7](../../assets/originals/d17f69669a09d50f03099a8606cd73106c00236cf75fd88d1bd7120f394f3968.png)
+[Contexto 8](../../assets/originals/3d18afdbf5d3dbcbdba693b9b8a0660b9312493a8ac41c44ada8968485bd7769.png)
+
