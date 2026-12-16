@@ -5393,3 +5393,214 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/58283dfcbc77f3e6caea44aa688d73685ec7ab73e8e3ae14d62285192945f985.png)
 [Contexto 8](../../assets/originals/98ec90eafee04e80c9629906052fc2d7a0a18c3819c7e9f743b44a4a8821e759.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/7e2db4d47f5cf1a63ee647a5799b23930c79dda2d61cc5e913766ec5b5f6b60f.png)
+
+```text
+Lucy MArie, [2026.12.15 16:22]
+👏🏻👏🏻
+
+Moacir_Teodoro, [2026.12.15 16:22]
+obrigado
+
+Rogério, [2026.12.15 16:22]
+boa tarde pessoal
+
+Junior, [2026.12.15 16:25]
+tava ocupado nao deu pra pegar
+
+Paulinho Couto, [2026.12.15 16:26]
+Da próxima vez precisa de vir mais cedo
+
+Infinity, [2026.12.15 16:26]
+[ Foto ]
+
+Infinity, [2026.12.15 16:26]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 1,09$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Infinity, [2026.12.15 16:28]
+[ Foto ]
+
+Infinity, [2026.12.15 16:28]
+Olá gente linda, eu sou a Fénix
+E vou falar da nova campanha espectacular da TIMI.
+A TIMI já está a pensar nas vossas prendas de Natal e não só tu vais ganhar mais 50% do valor normal do recrutamento, como também a pessoa que recrutares vai ter benefícios fantásticos, fica por aqui, pois vou explicar tudo ao pormenor.
+Então é assim.
+O Período da campanha é de 14 a 20 de dezembro.
+Se Recomendares T3 a tua recompensa passa de 56 usdt ou dólares para 84.
+Se for T4 a recompensa aumenta de 195 para 292,5 dólares 
+Caso seja investido na T5 a recompensa em vez de 405 dólares vai para 607,5. Dólares 
+Espera aí, porque ainda não acabou.
+Também há benefícios para quem vais recrutar e investir e os benefícios são estes:
+O novo membro que investiu no T3 vai durante 3 dias receber o rendimento do T4.
+Se investir no T4 vai receber durante 5 dias o rendimento do T5 que é 63 dólares diário que dá ao final doa 5 dias 315 dólares de ganho. 
+
+Se investir no T5 vai receber o rendimento diário do T6 durante 7 dias que é 121 dólares por dia, no final dos 7 dias vai ganhar 847 dólares.
+Digam lá se esta campanha não mesmo magnífica?
+Pois é, não percam esta oportunidade.
+TIMI, todos juntos Rumo ao Topo.
+
+Ildefonso, [2026.12.15 16:28]
+porque para uns da e para outros nao eu meti o codigo mais ou menos 16:14
+e apareceu esgotado
+e outros meteram bem depois e conseguirao
+
+Lucy MArie, [2026.12.15 16:29]
+É possível que outra pessoa já tenha apanhado muito cedo e só tenha enviado mais tarde
+
+Vicente, [2026.12.15 16:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/98ec90eafee04e80c9629906052fc2d7a0a18c3819c7e9f743b44a4a8821e759.png)
+[Contexto 2](../../assets/originals/dcf3e8ee91f092bb33da357d2d81f86b73107cee30cdebe146a6c154ed6c72b3.png)
+[Contexto 3](../../assets/originals/a517f80853dbc8a8f607c0afcfcf02ef09b0e21b1e8495587255473246ccbc40.png)
+[Contexto 4](../../assets/originals/d95e1ea70ddeee194eb021989309a117573cd71cc34c725b08a5112adf2d47b4.png)
+[Contexto 5](../../assets/originals/a73d46b22bc807e30168753532244c2d12015ae78f11fb555b995a5359c73b7d.png)
+[Contexto 6](../../assets/originals/4d5e615b9b1e55d8e0496a68242c749de7968e904339c55b849d89f07648d957.png)
+[Contexto 7](../../assets/originals/1d759cb40bfc53fec743e5d4c2f2bd5cb1403299355bffc13a54050102b46a95.png)
+[Contexto 8](../../assets/originals/7e2db4d47f5cf1a63ee647a5799b23930c79dda2d61cc5e913766ec5b5f6b60f.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/e102fcca7b8022e112b3cc69f541171d0ff172fbe1a863cc50ee397a7a4e818b.png)
+
+```text
+Costa, [2026.12.15 16:19]
+[ Foto ]
+
+Hermes, [2026.12.15 16:20]
+185324
+
+vania reis, [2026.12.15 16:20]
+Já está esgotado
+
+edmar, [2026.12.15 16:21]
+esgotado
+
+AmáliA, [2026.12.15 16:21]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.15 16:21]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.15 16:21]
+1.35 obrigada 💗
+
+Ildefonso, [2026.12.15 16:21]
+o codigo nao deu
+
+Moacir_Teodoro, [2026.12.15 16:21]
+Olá a todos, sou o Moacir Teodoro. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao  gestor Alisson pela ajuda; e também agradeço à empresa TIMI.
+
+Moacir_Teodoro, [2026.12.15 16:21]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 16:22]
+👏🏻👏🏻
+
+Moacir_Teodoro, [2026.12.15 16:22]
+obrigado
+
+Rogério, [2026.12.15 16:22]
+boa tarde pessoal
+
+Junior, [2026.12.15 16:25]
+tava ocupado nao deu pra pegar
+
+Paulinho Couto, [2026.12.15 16:26]
+Da próxima vez precisa de vir mais cedo
+
+Infinity, [2026.12.15 16:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0dcbe6a3d86c490d26fc527629c40775b6bdfcc93ed5aa569cdf1a916eecccb0.png)
+[Contexto 2](../../assets/originals/8645f9e6dd030a59b5fad6033bd358977ddd3601fccc61358947572fe08ed02a.png)
+[Contexto 3](../../assets/originals/48faf4c5c8fceeabc815b5f25309ad0ece8c52bdee8eed4792020bc4411f1626.png)
+[Contexto 4](../../assets/originals/27734f93778e40e80af7c18da299ee606bde0079b435914fbbb5923374b88a18.png)
+[Contexto 5](../../assets/originals/cbbfe6a4baddda2af0de7d264a917a14027c98f01792254deb516a3adbe9170e.png)
+[Contexto 6](../../assets/originals/713eb19960b3430a1e2b2f97215f3fc4c7c8c23f762a8a69af1bd17dca9dfecc.png)
+[Contexto 7](../../assets/originals/f5f1c31d1f5d0c17d3b6cef3efc707a110783d12db33f2b9154902a31809185f.png)
+[Contexto 8](../../assets/originals/e102fcca7b8022e112b3cc69f541171d0ff172fbe1a863cc50ee397a7a4e818b.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/e8e05f57aebd26544cc0a5a0bb19b6f3931e4ebcbc8920230e11399ee0c68375.png)
+
+```text
+Ferr.:, [2026.12.15 16:18]
+[ Foto ]
+
+Ildefonso, [2026.12.15 16:19]
+nada
+
+João, [2026.12.15 16:19]
+Olá a todos, sou o João. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+tinoco, [2026.12.15 16:19]
+[ Foto ]
+
+João, [2026.12.15 16:19]
+[ Foto ]
+
+tinoco, [2026.12.15 16:19]
+Obrigado timi
+
+Rompão, [2026.12.15 16:19]
+Qual è o codigo
+
+Costa, [2026.12.15 16:19]
+[ Foto ]
+
+Costa, [2026.12.15 16:19]
+[ Foto ]
+
+Hermes, [2026.12.15 16:20]
+185324
+
+vania reis, [2026.12.15 16:20]
+Já está esgotado
+
+edmar, [2026.12.15 16:21]
+esgotado
+
+AmáliA, [2026.12.15 16:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e102fcca7b8022e112b3cc69f541171d0ff172fbe1a863cc50ee397a7a4e818b.png)
+[Contexto 2](../../assets/originals/57fadca07d4957e2ba1cfac28ecc007362964df0a3a7abc19a779e6bde1d8bf2.png)
+[Contexto 3](../../assets/originals/8a786d3fbc319b3f1bdab8fe2936109353dba0a382aa08619bab9b7e00e2c736.png)
+[Contexto 4](../../assets/originals/b9a57dc1039675f6827f79f79707d0f7a82ddfcccffb617555589b56ce5bb7b6.png)
+[Contexto 5](../../assets/originals/6b93b91baa4321b34cbfc07003f6b2a1af50d7099d75f0ed5a3b9f815728235e.png)
+[Contexto 6](../../assets/originals/83b5352bd644db195bc699da417259bf2230a5d608250a4334d6a045ccb13b2e.png)
+[Contexto 7](../../assets/originals/6cac9f4883f106e6234876e51f9cfc66436e5e0a5f80d0f14040374fc3e46503.png)
+[Contexto 8](../../assets/originals/e8e05f57aebd26544cc0a5a0bb19b6f3931e4ebcbc8920230e11399ee0c68375.png)
+
