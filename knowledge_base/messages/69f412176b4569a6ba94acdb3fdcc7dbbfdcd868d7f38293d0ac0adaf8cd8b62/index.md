@@ -13050,3 +13050,173 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fadc3efbfeb6b876b3bde6a072f9e6938579af000e24981148a8ce2b151cc793.png)
 [Contexto 8](../../assets/originals/b7a891e46f2cc3a6ecaff140f716d9b27ce751b6bfe8cadce1d0efd62d421920.png)
 
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/6f523d12a52832308cef8e3351fa1890e0a5f148879cff6996593fbce10ec3da.png)
+
+```text
+Elisangela, [2026.12.15 10:53]
+[ Foto ]
+
+MrPereira, [2026.12.15 10:54]
+bom dia
+
+Tiago, [2026.12.15 10:54]
+[ Foto ]
+
+Tiago, [2026.12.15 10:54]
+Olá a todos, sou o Tiago. Acabei de convidar um familiar para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu familiar recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+MrPereira, [2026.12.15 10:55]
+boa
+
+lew, [2026.12.15 10:56]
+bom dia
+
+Sol, [2026.12.15 10:56]
+Maravilha esse é o primeiro de muitos sucesso a vc ,com a TIMI estamos sempre a crescer e desenvonver nossas aptidões
+
+Leo Olive, [2026.12.15 10:56]
+show esse T5, para ficar 7 dias ganhando como T6
+
+Man, [2026.12.15 10:57]
+Bom dia família
+
+Leo Olive, [2026.12.15 10:57]
+parabéns p vc e para novo parceiro Timi
+
+Manuella Pollo, [2026.12.15 10:57]
+bom dia a todos
+
+Leo Olive, [2026.12.15 10:57]
+amém, já deu certo
+
+Sol, [2026.12.15 10:58]
+Isso é bom demais,aproveita o desafio 💚
+
+Maurícia, [2026.12.15 10:58]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 10:59]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 10:59]
+🎉🎉🎉O parceiro Felipe, da região do Brasil, organizou com sucesso um jantar de equipa com mais de 40 participantes!
+
+Através da comunicação cara a cara durante o jantar, muitos parceiros escolheram juntar-se à TIMI no local.
+
+Esperamos que mais parceiros ajam proativamente, colaborem de mãos dadas, fortaleçam continuamente a equipa e criem juntos um futuro melhor!
+
+Denis Cabral, [2026.12.15 10:59]
+😉 🙌
+
+escobar, [2026.12.15 10:59]
+bom dia famíia timi, mais um dia para prosperar e levar outros a prosperar!
+
+Denis Cabral, [2026.12.15 10:59]
+Bom.dia família TIMI!!!
+
+joão miguel, [2026.12.15 10:59]
+boas
+
+Gomes Sanca, [2026.12.15 10:59]
+Bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7a891e46f2cc3a6ecaff140f716d9b27ce751b6bfe8cadce1d0efd62d421920.png)
+[Contexto 2](../../assets/originals/7bfdfe16b25353e0388e5674716ca3b8ddda820c76b98e9661d7f52fb01edbb6.png)
+[Contexto 3](../../assets/originals/5e7754c04f331678f704142de3476254ba381e23a7a6939149ea7dbb1b3b6b31.png)
+[Contexto 4](../../assets/originals/d3b81cdb724298813e48df6344958cbad68068ddfb0a24ade4d270a014f88c67.png)
+[Contexto 5](../../assets/originals/251dc676bb0894ce149ad06c81a98da5fc1bbfc7f641dbfb19b59b5b616569a6.png)
+[Contexto 6](../../assets/originals/70ef1a3b01d4b0532ba490f328946191ed505fd358de7b2d43b7daffc49e042d.png)
+[Contexto 7](../../assets/originals/d5b859cbbd0cbe330389046e2376a1724bd54ea96f481b1f9c4c5dd4d5fdf11b.png)
+[Contexto 8](../../assets/originals/6f523d12a52832308cef8e3351fa1890e0a5f148879cff6996593fbce10ec3da.png)
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/03ee88d6a30d6b31563460d6ec337dcd319d2532fc53a4b3260c5dd85c5e3356.png)
+
+```text
+Nando, [2026.12.15 10:50]
+bom dia
+
+Bruno Ramos, [2026.12.15 10:50]
+Bom dia
+
+bicicleta, [2026.12.15 10:50]
+Blz obrigado
+
+SiriusBar, [2026.12.15 10:51]
+[ Foto ]
+
+wesley wallas silva, [2026.12.15 10:51]
+Bom dia
+
+Lucy MArie, [2026.12.15 10:51]
+[ Foto ]
+
+pereira, [2026.12.15 10:51]
+Bom dia
+
+Mona, [2026.12.15 10:51]
+Bom dia
+
+SiriusBar, [2026.12.15 10:51]
+l1.. com menos de 1 mês
+
+Sol, [2026.12.15 10:51]
+obg por compartilhar 😊
+
+MrPereira, [2026.12.15 10:52]
+bom dia
+
+Marta, [2026.12.15 10:52]
+Olá bom dia família timi
+
+Lucy MArie, [2026.12.15 10:53]
+De nada querido 💚
+
+Elisangela, [2026.12.15 10:53]
+Olá, sou a Elisangela fiz um mês na TIMI e hoje recebi meu primeiro pagamento, estou muito feliz agradeço meu líder Leandro por ter me ajudado a entrar na TIMI por todo suporte que me dá juntamente com o Theodoro, enfim agradeço a todos e a TIMI pela oportunidade, espero alcançar meus objetivos e ajudar no crescimento da TIMI juntamente com todos!
+Deus abençoe à todos nós 🙌🚀
+
+Elisangela, [2026.12.15 10:53]
+[ Foto ]
+
+MrPereira, [2026.12.15 10:54]
+bom dia
+
+Tiago, [2026.12.15 10:54]
+[ Foto ]
+
+Tiago, [2026.12.15 10:54]
+Olá a todos, sou o Tiago. Acabei de convidar um familiar para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu familiar recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f523d12a52832308cef8e3351fa1890e0a5f148879cff6996593fbce10ec3da.png)
+[Contexto 2](../../assets/originals/80c270738fb6c29e3cf502ebd7928b839f6c4e73cb5a98d3d3373c5b9af0a5d3.png)
+[Contexto 3](../../assets/originals/07f81d99e84fa9541a6338cb868f475e707aba5b94a808199356460f8f87f8a4.png)
+[Contexto 4](../../assets/originals/1c412ed1223c58b90506302a26c11504c0c8e609fe232b02c16018c04bb6f46e.png)
+[Contexto 5](../../assets/originals/f7579724fb60c64b70984a23070a13df2a6d07555e3e917ad75aa5dca3509755.png)
+[Contexto 6](../../assets/originals/a5777f32310f942b1a939375237b450820e8adf8f04682b910ba58c9616cf13e.png)
+[Contexto 7](../../assets/originals/a5a8ff49db3b211466a01d6edc508ed60871913586f1750a4ea61ec6eeca076e.png)
+[Contexto 8](../../assets/originals/03ee88d6a30d6b31563460d6ec337dcd319d2532fc53a4b3260c5dd85c5e3356.png)
+
