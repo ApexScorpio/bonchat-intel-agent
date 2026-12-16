@@ -9745,3 +9745,253 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/53737d27e50c0776ba7b5aba4ac435061a2d3acf5a7433d4ac44acdbdbb94907.png)
 [Contexto 8](../../assets/originals/03ac1585af53f5b0bb691432e15be8b58c57d0c98006242403669707a3cd825e.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/3002f82c9d35923c3ae78ab16b01990474b470bedd2f1d881ec128219d766021.png)
+
+```text
+Sílvia Diogo, [2026.12.15 19:35]
+📌📌📌 Atenção, parceiros: hoje à noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+Edilke Coelho Marta, [2026.12.15 19:35]
+ola
+
+Sílvia Diogo, [2026.12.15 19:35]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 30 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Francisco, [2026.12.15 19:39]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 19:40]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 20 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Francisco, [2026.12.15 19:41]
+Ajudei o meu amigo a comprar o dispositivo T5 sem problemas, e ele ainda recebeu o direito de utilizar o dispositivo T6 durante 7 dias, podendo assim usufruir dos rendimentos do dispositivo... e a recompensa que recebi já está na minha conta TIMI.
+
+Francisco, [2026.12.15 19:43]
+[ Foto ]
+
+Guilherme, [2026.12.15 19:43]
+oi
+
+Fran, [2026.12.15 19:44]
+boa noite
+
+Francisco, [2026.12.15 19:45]
+[ Vídeo ]
+
+Francisco, [2026.12.15 19:45]
+[ Vídeo ]
+
+Francisco, [2026.12.15 19:45]
+Olá a todos, sou o Francisco. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI Mall — Administrador, [2026.12.15 19:50]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 10 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Mih, [2026.12.15 19:50]
+Boa tarde
+
+Gênero da Cruz, [2026.12.15 19:51]
+boa noite pessoal Timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/77cc5d84280e434bdc549ae9cdc83599dd2671cc014a8bd3b16c21baa2d46881.png)
+[Contexto 2](../../assets/originals/423011fc4f9f806a6a2abcb8f8642411d35645e17893c20b778116d6ac5913d7.png)
+[Contexto 3](../../assets/originals/5a2ae02361f248bafd9d9919a73b6a25c22418dafd28f3fafd9adeae77a80075.png)
+[Contexto 4](../../assets/originals/b4b0764a129bd6711b91f4a57b1576032e6040b87d351eaaeb1d7c5197675012.png)
+[Contexto 5](../../assets/originals/75ccc095be3d559aa80ace4a68efd4e0997e4ed02674bcc3cd3a3ef678582965.png)
+[Contexto 6](../../assets/originals/184f7f90fdc1bb8e02d3b3da3b05e27be6a7d608f165e3def0f2b1e9aaf36d05.png)
+[Contexto 7](../../assets/originals/14ab5b311ef96a5b0b033ad8e03468fe5afec94679f87624b212320d41667171.png)
+[Contexto 8](../../assets/originals/3002f82c9d35923c3ae78ab16b01990474b470bedd2f1d881ec128219d766021.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/255af2bdae63fe319e5cbe1ff81e7383c6c5d2d84bbe9e4d5e7691092a198732.png)
+
+```text
+SiriusBar, [2026.12.15 19:32]
+Olá a toda a família TIMI.
+Hoje coloquei a amiga Adriana como nova parceira TIMI. Ajudei com financiamento a 100% na aquisição do equipamento T4, para que possa fazer parte desta família.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Quero agradecer ao Agente Gustavo, o meu patrocinador João, e ao meu Gestor Theodore, pelo aconselhamento e apoio prestados.
+Também agradeço à empresa TIMI.
+Obrigado.
+
+Sílvia Diogo, [2026.12.15 19:32]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:32]
+🎉 A Cléria, agente de nível 3 da região de Bragança, organizou com sucesso uma reunião de equipa, com a participação ativa de mais de 40 parceiros no local!
+
+Isto não só demonstra a excelente capacidade de organização da Cléria, como também reflete a boa coesão da equipa!
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação, e impulsionem o crescimento conjunto da equipa. 👏💪
+
+Sílvia Diogo, [2026.12.15 19:33]
+[ Vídeo ]
+
+Aguiar, [2026.12.15 19:33]
+Boa noite
+
+Sílvia Diogo, [2026.12.15 19:33]
+🎉 A excelente agente Tanya, da região de Portimão, organizou com sucesso uma reunião presencial de equipa, com a participação ativa de um total de 200 parceiros!
+
+Isto não só demonstra a excelente capacidade de organização da Tanya, como também reflete a forte coesão da equipa! 👏
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação na equipa, cresçam juntos e criem em conjunto melhores resultados! 💪
+
+Sílvia Diogo, [2026.12.15 19:34]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+Sílvia Diogo, [2026.12.15 19:34]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:35]
+📌📌📌 Atenção, parceiros: hoje à noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+Edilke Coelho Marta, [2026.12.15 19:35]
+ola
+
+Sílvia Diogo, [2026.12.15 19:35]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 30 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Francisco, [2026.12.15 19:39]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 19:40]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 20 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3002f82c9d35923c3ae78ab16b01990474b470bedd2f1d881ec128219d766021.png)
+[Contexto 2](../../assets/originals/725d56be3107620a15ed834220b076dfc0274043dbb70500b4dd1cc0c4585836.png)
+[Contexto 3](../../assets/originals/f527fb6a793ad8f0db525df7080c51450565a3d2610cfb9972d7f9300198fc2e.png)
+[Contexto 4](../../assets/originals/7504ebcde1ffe5d37c33181ecb59662b1cf1edfb240595a3e2097f4a760e0e45.png)
+[Contexto 5](../../assets/originals/b6753e80723b27258237b60087347740f484b4c07a2374ebe7caf4d833b36e15.png)
+[Contexto 6](../../assets/originals/89530e5ae5aa8de5ed3d7601fcea255f639e6be955ef12556590e933be01f462.png)
+[Contexto 7](../../assets/originals/9caa74a0cb607970c20cddf3a3164c637885c4e0ff6bc148bb340fd43322184f.png)
+[Contexto 8](../../assets/originals/255af2bdae63fe319e5cbe1ff81e7383c6c5d2d84bbe9e4d5e7691092a198732.png)
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/13a805342d54960bbed7b670757a691a06f0eef8ffa0158ce07e038cb63ce288.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.15 19:30]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 30 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Carolina, [2026.12.15 19:31]
+📢 Aviso de reunião TIMI-68
+
+Esta noite, às 21:00, haverá uma reunião no grupo TIMI-68, com foco na apresentação da atual política de benefícios e assuntos relacionados, e com uma recompensa especial de USDT da sorte preparada.
+
+Avisem uns aos outros e compareçam sem falta. Os parceiros que faltarem repetidamente sem justificação terão 5 a 10 pontos de credibilidade deduzidos conforme as regras.
+
+⏰ Hoje às 21:00, não faltem!
+
+Sílvia Diogo, [2026.12.15 19:31]
+📢 Aviso de reunião presencial da TIMI
+
+Caros parceiros, com o crescimento contínuo da TIMI no mercado português, cada vez mais gente nova começa a conhecer-nos e a juntar-se a nós.
+
+Convidar pessoas novas é só o primeiro passo, o mais importante é ajudá-las a perceber realmente o negócio, os produtos e o modelo de parceria da TIMI.
+
+Espero que as equipas organizem ativamente reuniões presenciais, para os novatos conhecerem a empresa cara a cara, trocarem ideias, tirarem dúvidas, e também para todos terem a oportunidade de partilhar experiências e aprender uns com os outros.
+
+📌 Quem quiser organizar uma reunião presencial pode contactar-me com antecedência. Ensino-vos a organizar a reunião e a preparar o conteúdo da apresentação, para vos ajudar a aprender aos poucos a organizar reuniões de forma autónoma.
+
+Primeiro aprendemos nós, para depois conseguirmos liderar a equipa e crescer juntos! 🤝🚀
+
+Sílvia Diogo, [2026.12.15 19:31]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:31]
+[ Foto ]
+
+SiriusBar, [2026.12.15 19:32]
+Olá a toda a família TIMI.
+Hoje coloquei a amiga Adriana como nova parceira TIMI. Ajudei com financiamento a 100% na aquisição do equipamento T4, para que possa fazer parte desta família.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Quero agradecer ao Agente Gustavo, o meu patrocinador João, e ao meu Gestor Theodore, pelo aconselhamento e apoio prestados.
+Também agradeço à empresa TIMI.
+Obrigado.
+
+Sílvia Diogo, [2026.12.15 19:32]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:32]
+🎉 A Cléria, agente de nível 3 da região de Bragança, organizou com sucesso uma reunião de equipa, com a participação ativa de mais de 40 parceiros no local!
+
+Isto não só demonstra a excelente capacidade de organização da Cléria, como também reflete a boa coesão da equipa!
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação, e impulsionem o crescimento conjunto da equipa. 👏💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/255af2bdae63fe319e5cbe1ff81e7383c6c5d2d84bbe9e4d5e7691092a198732.png)
+[Contexto 2](../../assets/originals/f500cf8a2ffb9a6fd2aec53a2b9ab7362e9b1c916a9175de2cad0003eeaf06f6.png)
+[Contexto 3](../../assets/originals/3557094cc958936b8551e9b934c22c05d395d5cfc9c5d252fa123cdd4a2c1e15.png)
+[Contexto 4](../../assets/originals/6894f81e9aee03de4210e82274f04747df8e0eada5d18e148da1b2fc00f3eb3d.png)
+[Contexto 5](../../assets/originals/9de649dc2e5da80ee037145212685bec35e9a88e4566cad8ad199e22d67e8979.png)
+[Contexto 6](../../assets/originals/75581ec80ca0540037bb6b6b975113f4fc7a1ec8e35899ef56ce9018658c63ad.png)
+[Contexto 7](../../assets/originals/56cd2792db5d18b8bc451537cf328a5f3b529567dd6a7c4b53eae2e0a86258b4.png)
+[Contexto 8](../../assets/originals/13a805342d54960bbed7b670757a691a06f0eef8ffa0158ce07e038cb63ce288.png)
+
