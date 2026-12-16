@@ -1259,3 +1259,218 @@ Capturas adicionais deste lote:
 [Contexto 6](../../assets/originals/d76fa8152bea123b71d21dde7e58671d5b5bd45a547ffb34a8236e02d081c488.png)
 [Contexto 7](../../assets/originals/46311f4da09caee77bc1c0736f26086dc797d97507d02a5eb8803c82b5a6aeeb.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/e6297a9123e4e082761c39b2bd4df5faf9eed8fc42f9d50d342eab0d5271a90c.png)
+
+```text
+Liliana Pereira, [2026.12.15 21:02]
+Boa noite
+
+Maria, [2026.12.15 21:02]
+Boa noite
+
+Gênero da Cruz, [2026.12.15 21:02]
+boa noite
+
+Welington, [2026.12.15 21:02]
+boa noite
+
+Amado, [2026.12.15 21:02]
+boa noite pessoal
+
+kadu, [2026.12.15 21:02]
+Bora
+
+Fabi123, [2026.12.15 21:02]
+boa noite
+
+Yolanda, [2026.12.15 21:02]
+[ Foto ]
+
+Carlos Silva, [2026.12.15 21:03]
+Avança.
+
+Victor De Avila, [2026.12.15 21:03]
+[ Foto ]
+
+SiriusBar, [2026.12.15 21:03]
+Ainda há muitas pessoas que não vieram participar na interação. Podem interagir e lembrá-las.
+
+Carolina calisto, [2026.12.15 21:03]
+Boa noite
+
+Delfina, [2026.12.15 21:03]
+N percebi yolanda, n se pode dizer boa noite?
+
+Ritaf, [2026.12.15 21:04]
+Presente
+
+Fernanda, [2026.12.15 21:04]
+sim
+
+Iolanda Gomes, [2026.12.15 21:04]
+presente
+
+Abril, [2026.12.15 21:04]
+Olá boa noite
+
+Figueiredo, [2026.12.15 21:04]
+presente
+
+costa, [2026.12.15 21:04]
+Presente
+
+nunes, [2026.12.15 21:04]
+presente
+
+Macedo, [2026.12.15 21:04]
+Olá a todos! Sou a Valtemir.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 434 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Dani, [2026.12.15 21:04]
+boa noite
+
+calisto, [2026.12.15 21:05]
+Presente
+
+miranda, [2026.12.15 21:05]
+estou aqui
+
+Dayanne H Silva, [2026.12.15 21:05]
+Não pode ! Nem Bom dia, Boa tarde e Boa noite !
+
+Francisco, [2026.12.15 21:05]
+Olá a todos, sou a Francisco. Acabei de convidar 2 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46311f4da09caee77bc1c0736f26086dc797d97507d02a5eb8803c82b5a6aeeb.png)
+[Contexto 2](../../assets/originals/525569cc7fa723be50fd7810f7c37313b3e753470fc61d41336c3a133de9bc6e.png)
+[Contexto 3](../../assets/originals/a56e67229798e9c94481b6fce12d2422f659bc33a96e2f885e58331e1b06021e.png)
+[Contexto 4](../../assets/originals/d367fb5b2daefb1f1f6084c34165f3c8ca16531fe88d005bd7846cc0ce0157b3.png)
+[Contexto 5](../../assets/originals/d8697f00faa911f26954b897103de978f5b52d32a964809a6c154db42b0d9dbb.png)
+[Contexto 6](../../assets/originals/7b8016e80bcb76e7a772c859e3083376091a18f46fbcbc1c42ba5d44910a1df7.png)
+[Contexto 7](../../assets/originals/e5c5fbd88139905e64f8bbe6459a4d900f405106b6eab04ca37d32961b014808.png)
+[Contexto 8](../../assets/originals/e6297a9123e4e082761c39b2bd4df5faf9eed8fc42f9d50d342eab0d5271a90c.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/bf2c92b37ba7b4babb5032b9a8f9c463e5a235a3fe1c6154e0cb9408ffe83697.png)
+
+```text
+bi, [2026.12.15 21:00]
+Presente
+
+Brys177, [2026.12.15 21:00]
+Boa noite
+
+Joao Ursu, [2026.12.15 21:01]
+Ola
+
+Mayeuris, [2026.12.15 21:01]
+presente
+
+Martins, [2026.12.15 21:01]
+boa noite
+
+Nini, [2026.12.15 21:01]
+.
+
+Sara Castanheira, [2026.12.15 21:01]
+olá
+
+Yolanda, [2026.12.15 21:01]
+[ Foto ]
+
+TIMI, [2026.12.15 21:01]
+[ Vídeo ]
+
+TIMI, [2026.12.15 21:01]
+[ Vídeo ]
+
+Schulthza Gomes, [2026.12.15 21:01]
+presente
+
+Dayanne H Silva, [2026.12.15 21:01]
+[ Vídeo ]
+
+Amado, [2026.12.15 21:01]
+presente ✌️
+
+Ediney007, [2026.12.15 21:02]
+boa noite
+
+Iulian ghet, [2026.12.15 21:02]
+presente
+
+João Montes, [2026.12.15 21:02]
+Boa noite Theodore
+
+silva, [2026.12.15 21:02]
+boa noite
+
+Sousa, [2026.12.15 21:02]
+Boa noite!
+
+Yolanda, [2026.12.15 21:02]
+quando vocês começarem a notar os pontos a desaparecer vocês vão reclamar e as mensagens de boa noite estará fixada
+
+catia, [2026.12.15 21:02]
+Boa noite
+
+Alda, [2026.12.15 21:02]
+Boa noite
+
+Liliana Pereira, [2026.12.15 21:02]
+Boa noite
+
+Maria, [2026.12.15 21:02]
+Boa noite
+
+Gênero da Cruz, [2026.12.15 21:02]
+boa noite
+
+Welington, [2026.12.15 21:02]
+boa noite
+
+Amado, [2026.12.15 21:02]
+boa noite pessoal
+
+kadu, [2026.12.15 21:02]
+Bora
+
+Fabi123, [2026.12.15 21:02]
+boa noite
+
+Yolanda, [2026.12.15 21:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e6297a9123e4e082761c39b2bd4df5faf9eed8fc42f9d50d342eab0d5271a90c.png)
+[Contexto 2](../../assets/originals/2bc1ea7605ba25e37fdd3f6e874d7b1dbe0bcad1ad3eb8b2b7b369c0bc01e449.png)
+[Contexto 3](../../assets/originals/99c343cdf7a34b7cfcf2a3eb9085b7e01a6cf829ae9dc07dcd40eda4276beb78.png)
+[Contexto 4](../../assets/originals/78c82fe6ca3827cf983a646059a5f4e1da87db95755bc14b2f3c739b13548800.png)
+[Contexto 5](../../assets/originals/b3928e0119fa7f45485655ae1d071f7d8f1a93f800e9941801369573eb9d86db.png)
+[Contexto 6](../../assets/originals/b4d961ec1af669c9affcf53d6d90c1bcb46d200e5124ec5804117f3b15f5caed.png)
+[Contexto 7](../../assets/originals/3d88c63efe6a43eac183e75eb6b49ca04178af95d173ed7eb2b0100be052a0a2.png)
+[Contexto 8](../../assets/originals/bf2c92b37ba7b4babb5032b9a8f9c463e5a235a3fe1c6154e0cb9408ffe83697.png)
+
