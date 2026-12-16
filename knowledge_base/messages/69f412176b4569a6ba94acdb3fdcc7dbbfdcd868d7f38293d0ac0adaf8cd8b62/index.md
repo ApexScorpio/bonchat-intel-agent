@@ -3678,3 +3678,208 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a69b22e70e20481812b7c188b1d5cf5dc98f1789d1fa0b95df0286aa5e078456.png)
 [Contexto 8](../../assets/originals/781dedb8dac1267c9768d992d2cad7312813b952ada9129a4c962b7bd02f3808.png)
 
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/906c8597c1fa1756828c180831303e349e01b44f08e0b63c52a547838ea6a7f4.png)
+
+```text
+TIMI--NO.08, [2026.12.15 19:45]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 19:45]
+🎉🎉🎉Parabéns ao Adriano, que recrutou 3 pessoas e solicitou metade da recompensa SS Elite por formação de equipa, no valor de 500 USDT.
+Ao atingir 5 pessoas na equipa, pode continuar a receber mais 500 USDT de recompensa Elite por formação de equipa.
+
+Machado, [2026.12.15 19:45]
+boa noite
+
+SERGIOSILVA, [2026.12.15 19:45]
+[ Foto ]
+
+Marta, [2026.12.15 19:46]
+Olá a todos
+
+alicealvescosta1010@gmail.com, [2026.12.15 19:46]
+Boa tarde
+
+salvaleque, [2026.12.15 19:46]
+Boa noite
+
+João Costa, [2026.12.15 19:47]
+boa noite
+
+Suzana Alcantara, [2026.12.15 19:47]
+[ Foto ]
+
+Almeida, [2026.12.15 19:47]
+Boa noite
+
+Goncalves, [2026.12.15 19:48]
+Código da noite
+
+Cinthia, [2026.12.15 19:48]
+boa noite
+
+silva, [2026.12.15 19:48]
+Presente!
+
+Nana, [2026.12.15 19:49]
+885465
+
+Nana, [2026.12.15 19:49]
+código da noite
+
+Noah, [2026.12.15 19:49]
+boa noite
+
+RPM, [2026.12.15 19:49]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.15 19:50]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 10 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Junior, [2026.12.15 19:51]
+boa noite a todos amigos
+
+Gênero da Cruz, [2026.12.15 19:51]
+boa noite pessoal Timi
+
+Pedro_Cota, [2026.12.15 19:52]
+Boa noite Timi
+
+Wagner, [2026.12.15 19:52]
+🌙
+
+TIMI--NO.08, [2026.12.15 19:53]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 19:53]
+👏👏👏Parabéns ao parceiro que investiu 500 USDT num produto com benefícios da loja TIMI e, ao fim de 13 dias, levantou o capital + o rendimento, num total de 628 USDT.
+
+ARL &ALA&JP, [2026.12.15 19:53]
+👏👏👏👏
+
+Bruno Rodrigues, [2026.12.15 19:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/781dedb8dac1267c9768d992d2cad7312813b952ada9129a4c962b7bd02f3808.png)
+[Contexto 2](../../assets/originals/862c1ce298e704ce15110c7dc2dd6b4e4654e83cb0bcde9eff6d7379973489cb.png)
+[Contexto 3](../../assets/originals/86791eba827cf7a664c5e3f72c19f04a45864a559205efebc2d31353156beaab.png)
+[Contexto 4](../../assets/originals/1ab5024d4db5e60c7b578e33510183d0facf592314b74149f5a3a4f8d770f60d.png)
+[Contexto 5](../../assets/originals/e0de0bf662a22c1885cc56ebb6c7d4a8be21415bc47690c14784274d8573c407.png)
+[Contexto 6](../../assets/originals/a38ff11b2ffe33fa3589267f389585e469ca85c8c2427bcc0c23624ace57716c.png)
+[Contexto 7](../../assets/originals/5592e23909dd601371ac2cbbc24ffeb048e89391c179244e6ec0ff11e90395e2.png)
+[Contexto 8](../../assets/originals/906c8597c1fa1756828c180831303e349e01b44f08e0b63c52a547838ea6a7f4.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/37bfbe83432000e57eec709b26d20b94db9ea3a531d700d156ef9db7cbf05013.png)
+
+```text
+Sergio Santos, [2026.12.15 19:40]
+[ Foto ]
+
+Isabel Nobre, [2026.12.15 19:41]
+Boa noite
+
+Cart, [2026.12.15 19:41]
+boa noi
+
+Francisco, [2026.12.15 19:41]
+Ajudei o meu amigo a comprar o dispositivo T5 sem problemas, e ele ainda recebeu o direito de utilizar o dispositivo T6 durante 7 dias, podendo assim usufruir dos rendimentos do dispositivo... e a recompensa que recebi já está na minha conta TIMI.
+
+Guilherme, [2026.12.15 19:42]
+boa noite
+
+Cart, [2026.12.15 19:42]
+muito bom
+
+Francisco, [2026.12.15 19:43]
+[ Foto ]
+
+joaquim moita, [2026.12.15 19:43]
+Boa noite a todos
+
+Isa Jesus, [2026.12.15 19:43]
+Boa noite
+
+Guilherme, [2026.12.15 19:43]
+oi
+
+Fran, [2026.12.15 19:43]
+boa noite
+
+Sonia, [2026.12.15 19:43]
+boa noite
+
+Afonso Manuel, [2026.12.15 19:44]
+Boa noite pessoal
+
+nunes, [2026.12.15 19:44]
+Boa noite família timi
+
+Fernando, [2026.12.15 19:44]
+Boa noite
+
+Infante, [2026.12.15 19:44]
+Boas noites
+
+Nuno Soares, [2026.12.15 19:45]
+boas noites
+
+Joana Rocha, [2026.12.15 19:45]
+Boa noite
+
+Barbosa, [2026.12.15 19:45]
+Boa noite
+
+Francisco, [2026.12.15 19:45]
+Olá a todos, sou o Francisco. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI--NO.08, [2026.12.15 19:45]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 19:45]
+🎉🎉🎉Parabéns ao Adriano, que recrutou 3 pessoas e solicitou metade da recompensa SS Elite por formação de equipa, no valor de 500 USDT.
+Ao atingir 5 pessoas na equipa, pode continuar a receber mais 500 USDT de recompensa Elite por formação de equipa.
+
+Machado, [2026.12.15 19:45]
+boa noite
+
+SERGIOSILVA, [2026.12.15 19:45]
+[ Foto ]
+
+Marta, [2026.12.15 19:46]
+Olá a todos
+
+alicealvescosta1010@gmail.com, [2026.12.15 19:46]
+Boa tarde
+
+salvaleque, [2026.12.15 19:46]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/906c8597c1fa1756828c180831303e349e01b44f08e0b63c52a547838ea6a7f4.png)
+[Contexto 2](../../assets/originals/3ec9f651132f390ab45b5099dba4e2914510c04ffa2812f6a448416b3afd9bbb.png)
+[Contexto 3](../../assets/originals/741eb49e1577a82437b7a4527f1d9ec8fea631dd3a9357a8b23e349d65f6a41a.png)
+[Contexto 4](../../assets/originals/85ff774aae8310699e2ac1640bb61ebaf4c714311a6e0672b7cecf73e798a571.png)
+[Contexto 5](../../assets/originals/f6a78362dc37b95df2228f55739bbfc844434032e2ac0cfbed6759bd7ac1b77e.png)
+[Contexto 6](../../assets/originals/ea77969b59020579ffe0e9f43c2cf03cf102a7f61c3da8c021b6faa888422f8b.png)
+[Contexto 7](../../assets/originals/ddf079531cfb5749e67ff2736a8bc18f173993b3a6c1a794ace219e1542e159a.png)
+[Contexto 8](../../assets/originals/37bfbe83432000e57eec709b26d20b94db9ea3a531d700d156ef9db7cbf05013.png)
+
