@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "scan_key": "0e56a89477353c7be6d4ea54d2d884ed2cb1727803c8618d1a1427426a3d2f5a",
+  "channel": "Theodore.Grupo de Agentes20",
+  "target_date": "2026-12-15",
+  "scan_since": "2026-12-15",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "traversal_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-16T00:28:53.913492",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura por lotes em curso",
+    "hashes": [],
+    "native_dates": [
+      "2026-12-15"
+    ],
+    "continuity_confirmed_pairs": 0,
+    "text_source": "bonchat_native_copy",
+    "acquisition_mode": "native_selection_batch_v1"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "4fa0d663dd5283a788066cd4b4a18acb1cb5377933f333ee472c14ff4a940fc1",
+      "file": "blocks/4fa0d663dd5283a788066cd4b4a18acb1cb5377933f333ee472c14ff4a940fc1.json",
+      "raw_sha256": "4f6ffab6fce8edf71589d9aa4a13e2700602ac99e4a8894bbd52e3bc48634be8",
+      "frame_hash": "e7ef517a89a2a9ae61e69053fdfdb571f3125e9754cfbda83364cf4b0d30745e",
+      "context_frames": [
+        "e7ef517a89a2a9ae61e69053fdfdb571f3125e9754cfbda83364cf4b0d30745e"
+      ]
+    },
+    {
+      "block_id": "4fa0d663dd5283a788066cd4b4a18acb1cb5377933f333ee472c14ff4a940fc1",
+      "file": "blocks/4fa0d663dd5283a788066cd4b4a18acb1cb5377933f333ee472c14ff4a940fc1.json",
+      "raw_sha256": "4f6ffab6fce8edf71589d9aa4a13e2700602ac99e4a8894bbd52e3bc48634be8",
+      "frame_hash": "e7ef517a89a2a9ae61e69053fdfdb571f3125e9754cfbda83364cf4b0d30745e",
+      "context_frames": [
+        "e7ef517a89a2a9ae61e69053fdfdb571f3125e9754cfbda83364cf4b0d30745e"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "e7ef517a89a2a9ae61e69053fdfdb571f3125e9754cfbda83364cf4b0d30745e",
+      "original_sha256": "a95b619d17cee2cd2805a6a284e28c62189d9c217afca35bc0990c3488a9239a",
+      "image": "knowledge_base/assets/originals/a95b619d17cee2cd2805a6a284e28c62189d9c217afca35bc0990c3488a9239a.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "inherited_verified_prefix": {
+    "scan_key": "bb285015b46ab33e68fc2d0ec5f0f37f4a79f8f4fc656220717f891610b997ee",
+    "frames": 1,
+    "resume_proof": {
+      "dy": 0,
+      "overlap_rows": 548,
+      "equal_fraction": 1.0,
+      "reference_from_y": 160,
+      "current_from_y": 250,
+      "native_text_verified": true,
+      "pixel_overlap_verified": true,
+      "frame_hash": "e7ef517a89a2a9ae61e69053fdfdb571f3125e9754cfbda83364cf4b0d30745e"
+    }
+  }
+}

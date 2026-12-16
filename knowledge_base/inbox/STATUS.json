@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T02:21:41.403002",
+  "at": "2026-12-16T02:22:30.407054",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -96,18 +96,13 @@
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "scan_key": "bb285015b46ab33e68fc2d0ec5f0f37f4a79f8f4fc656220717f891610b997ee",
-      "frames": 6,
-      "native_blocks": 1,
+      "scan_key": "0e56a89477353c7be6d4ea54d2d884ed2cb1727803c8618d1a1427426a3d2f5a",
+      "frames": 1,
+      "native_blocks": 2,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VISIBLE_SELECTION_INCOMPLETE",
-      "draft_exported": false,
-      "native_published": true,
-      "archive": "knowledge_base/messages/bb285015b46ab33e68fc2d0ec5f0f37f4a79f8f4fc656220717f891610b997ee/index.md",
-      "remote_commit": "c2c1f77405d07f8aa1674da001f6470a48dd4789"
+      "native_text_complete": false
     },
     "TIMI Mall": {
       "complete": false,
@@ -183,14 +178,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 3,
-    "native_copy_seconds": 6.526,
+    "native_copy_calls": 4,
+    "native_copy_seconds": 8.523,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 181.0,
-    "native_batch_elapsed_seconds": 15.525,
-    "native_batch_views": 3,
-    "native_batch_messages": 14
+    "elapsed_seconds": 230.0,
+    "native_batch_elapsed_seconds": 19.426,
+    "native_batch_views": 4,
+    "native_batch_messages": 18
   },
   "purpose": null,
   "scope_id": null,
@@ -1606,6 +1601,12 @@
       "channel": "TIMI-NeWs",
       "frames": 12,
       "captured_at": "2026-12-16T00:27:17.968316"
+    },
+    {
+      "scan_key": "0e56a89477353c7be6d4ea54d2d884ed2cb1727803c8618d1a1427426a3d2f5a",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 1,
+      "captured_at": "2026-12-16T00:28:53.913492"
     }
   ],
   "latest_native_commit": "54c0149b6c4ffe63ca964bd649caef2fab8ec4d1"
