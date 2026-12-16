@@ -14,17 +14,19 @@
   "captured_at": "2026-12-16T00:31:58.220781",
   "coverage": {
     "complete": false,
-    "reason": "leitura por lotes em curso",
+    "reason": "erro RuntimeError",
     "hashes": [],
     "native_dates": [
       "2026-12-15"
     ],
-    "continuity_confirmed_pairs": 166,
+    "continuity_confirmed_pairs": 174,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1"
+    "acquisition_mode": "native_selection_batch_v1",
+    "failed_frame_hash": "8722d43b9a00ab4c50ff54ac98d8a6d76193a60f20fa222fc2dc6989f681d39b",
+    "resume_frame_hash": "3000a811e476715109c5c7a77471849f6f1dd172aa4828c21e8d1c3015a66e85"
   },
   "source": "bonchat_native_copy",
-  "native_text_complete": true,
+  "native_text_complete": false,
   "complete": false,
   "native_message_copy_complete": false,
   "blocks": [
@@ -3829,10 +3831,54 @@
       "frame_hash": "3c72af5b26780743edcb7bf78e76aa4a742ce641d9c57dde724156d439dce158",
       "original_sha256": "b45fbcd6007b1d5bb04874499ba6592c443b60e6e08d3befa0a397d7ef0a9f04",
       "image": "knowledge_base/assets/originals/b45fbcd6007b1d5bb04874499ba6592c443b60e6e08d3befa0a397d7ef0a9f04.png"
+    },
+    {
+      "frame_hash": "3000a811e476715109c5c7a77471849f6f1dd172aa4828c21e8d1c3015a66e85",
+      "original_sha256": "2bc5098e172aba7635cb3a445b6db1e80b5328eaf1f9a0ebc06fd3d16664782a",
+      "image": "knowledge_base/assets/originals/2bc5098e172aba7635cb3a445b6db1e80b5328eaf1f9a0ebc06fd3d16664782a.png"
+    },
+    {
+      "frame_hash": "fc0a3f52722b8f2bea4f1e97e173aa462d6f20d8d5b12a107219835256d43aa6",
+      "original_sha256": "ab7759462ed4206bcad5c5e21ef602a47d2bd2be3b021b950a79e76761369a4b",
+      "image": "knowledge_base/assets/originals/ab7759462ed4206bcad5c5e21ef602a47d2bd2be3b021b950a79e76761369a4b.png"
+    },
+    {
+      "frame_hash": "fee849d25f30d1d4eae03945097d291e3c94c305a8fffc01358d8e4ca65dc866",
+      "original_sha256": "5b04533edcb1ef27ac6898a89dfa65629ee894190b1542952997a4a5c34f9050",
+      "image": "knowledge_base/assets/originals/5b04533edcb1ef27ac6898a89dfa65629ee894190b1542952997a4a5c34f9050.png"
+    },
+    {
+      "frame_hash": "a3bc02b53d56294c262c463ae73a94043e9ff7645ef53d0aa29c70be46b7eaa6",
+      "original_sha256": "67ffaa1389ef14d1e5208811421a4386eee5124d5c9f6862175636879862c1ff",
+      "image": "knowledge_base/assets/originals/67ffaa1389ef14d1e5208811421a4386eee5124d5c9f6862175636879862c1ff.png"
+    },
+    {
+      "frame_hash": "39d062d391ccb27a00f16dd18c673e190efbceb4a7c93b966e8579d3e62cd857",
+      "original_sha256": "af66db09b02d02b3105351e6c461ee4c57bfd4c54328aecc9326aa56dac2fc51",
+      "image": "knowledge_base/assets/originals/af66db09b02d02b3105351e6c461ee4c57bfd4c54328aecc9326aa56dac2fc51.png"
+    },
+    {
+      "frame_hash": "8722d43b9a00ab4c50ff54ac98d8a6d76193a60f20fa222fc2dc6989f681d39b",
+      "original_sha256": "53ea4cd93bd50c5f9ca81e2700e764829863e3187a67e345cfabfa6573f146de",
+      "image": "knowledge_base/assets/originals/53ea4cd93bd50c5f9ca81e2700e764829863e3187a67e345cfabfa6573f146de.png"
     }
   ],
-  "missing_native_frames": [],
-  "incomplete_native_frames": [],
+  "missing_native_frames": [
+    "3000a811e476715109c5c7a77471849f6f1dd172aa4828c21e8d1c3015a66e85",
+    "39d062d391ccb27a00f16dd18c673e190efbceb4a7c93b966e8579d3e62cd857",
+    "8722d43b9a00ab4c50ff54ac98d8a6d76193a60f20fa222fc2dc6989f681d39b",
+    "a3bc02b53d56294c262c463ae73a94043e9ff7645ef53d0aa29c70be46b7eaa6",
+    "fc0a3f52722b8f2bea4f1e97e173aa462d6f20d8d5b12a107219835256d43aa6",
+    "fee849d25f30d1d4eae03945097d291e3c94c305a8fffc01358d8e4ca65dc866"
+  ],
+  "incomplete_native_frames": [
+    "3000a811e476715109c5c7a77471849f6f1dd172aa4828c21e8d1c3015a66e85",
+    "39d062d391ccb27a00f16dd18c673e190efbceb4a7c93b966e8579d3e62cd857",
+    "8722d43b9a00ab4c50ff54ac98d8a6d76193a60f20fa222fc2dc6989f681d39b",
+    "a3bc02b53d56294c262c463ae73a94043e9ff7645ef53d0aa29c70be46b7eaa6",
+    "fc0a3f52722b8f2bea4f1e97e173aa462d6f20d8d5b12a107219835256d43aa6",
+    "fee849d25f30d1d4eae03945097d291e3c94c305a8fffc01358d8e4ca65dc866"
+  ],
   "copy_confirmations": [],
   "native_errors": [],
   "normal_message_copy_complete": false,
