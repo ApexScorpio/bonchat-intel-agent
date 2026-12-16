@@ -299,3 +299,70 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/73e6cb0a752b2158293ffe7f39b0c9b38d6cbc037e20afe20a0c461134defffa.png)
 [Contexto 8](../../assets/originals/7f1d6924c14cce81a246f5f2249a08b4ccf4175abcdb9a7a9b3b85546c66bcef.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/ad9ac987f87ca359cce2d056ff631d143b0c70ac27cd757421204254b0d7697d.png)
+
+```text
+TIMI, [2026.12.14 18:32]
+Ótica TIMI-1009
+
+Nome: Ester cantinho da visao TIMI_NO.1009
+
+Endereço Google: https://maps.app.goo.gl/1WxRh8w2RUM3TmhC6
+
+Região: Brasil
+
+TIMI, [2026.12.14 18:34]
+[ Foto ]
+
+TIMI, [2026.12.14 18:34]
+Pizzaria TIMI_NO.1073
+
+Nome: Bom paladar delivery de pizza TIMI_NO.1073
+
+Endereço Google: https://maps.app.goo.gl/MmkeW4NZQfL21C8q9
+
+Região: Brasil
+
+TIMI Mall — Administrador, [2026.12.14 21:46]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.14 21:47]
+📌📌📌Atenção, parceiros: restam 400 vagas para os ténis de desporto com benefícios da loja TIMI — 200 amanhã ao meio-dia, às 12h00, e 200 amanhã à noite, às 20h00. Os parceiros que pretendem comprar podem contactar agora o seu referenciador ou o assistente da loja do gestor, para os ajudar a depositar antecipadamente fundos suficientes e evitar perder o horário de compra.
+
+TIMI, [2026.12.15 10:19]
+[ Vídeo ]
+
+TIMI, [2026.12.15 10:20]
+🚀🚀🚀O excelente agente Paulo partilha consigo o facto de já ter acumulado mais de 10000 USDT de rendimento desde que se juntou à TIMI. Podem aprender com a forma como ele ganha rendimento.
+
+TIMI, [2026.12.15 10:31]
+[ Vídeo ]
+
+TIMI, [2026.12.15 10:41]
+[ Vídeo ]
+
+TIMI, [2026.12.15 10:42]
+[ Vídeo ]
+
+TIMI, [2026.12.15 10:42]
+[ Vídeo ]
+
+TIMI, [2026.12.15 10:42]
+[ Vídeo ]
+
+TIMI, [2026.12.15 11:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f1d6924c14cce81a246f5f2249a08b4ccf4175abcdb9a7a9b3b85546c66bcef.png)
+[Contexto 2](../../assets/originals/19916a5de20814f629555ea44515111adb0c427d3ffeaa9365ceb517cd73a77d.png)
+[Contexto 3](../../assets/originals/c39796a14b031f3b69a6b32c4322887e9bb057c89e9d49ab8214518db8bd4ad9.png)
+[Contexto 4](../../assets/originals/35f29559de46e65d6cc9d8212075d5539e42c757127c2ebc17d29df414e74ac9.png)
+[Contexto 5](../../assets/originals/67117ac00aec1db90bef41f9f54eab6a26fe321ad4a55152e16a9009bd7b9bb8.png)
+[Contexto 6](../../assets/originals/927de1c798a03041dbb17873485dd94365f233894dd62d6d4e64a0847e6348bd.png)
+[Contexto 7](../../assets/originals/ff441bc162f614d1edfd9cf79fb342f0b97a0354192b2a69706484d1fc1ba989.png)
+[Contexto 8](../../assets/originals/ad9ac987f87ca359cce2d056ff631d143b0c70ac27cd757421204254b0d7697d.png)
+
