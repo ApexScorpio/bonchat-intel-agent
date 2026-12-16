@@ -1,0 +1,86 @@
+{
+  "raw_text": "Claudilene, [2026.12.15 21:33]\r\n[ Foto ]\r\n\r\nVargas, [2026.12.15 21:33]\r\nMT boa reunião\r\n\r\nAnaisa Clementina, [2026.12.15 21:33]\r\n[ Foto ]\r\n\r\nClaudilene, [2026.12.15 21:33]\r\n[ Foto ]",
+  "raw_sha256": "572bc223b49adfcdc32a2be3be71c425e5020dca244d2bee2ee0b465ecec7b58",
+  "native_headers": [
+    {
+      "author": "Claudilene",
+      "date": "2026-12-15",
+      "time": "21:33",
+      "offset": 0
+    },
+    {
+      "author": "Vargas",
+      "date": "2026-12-15",
+      "time": "21:33",
+      "offset": 44
+    },
+    {
+      "author": "Anaisa Clementina",
+      "date": "2026-12-15",
+      "time": "21:33",
+      "offset": 90
+    },
+    {
+      "author": "Claudilene",
+      "date": "2026-12-15",
+      "time": "21:33",
+      "offset": 141
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    580,
+    265
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-16T04:06:21.756641",
+  "clipboard_owner_pid": 45620,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 1.8034465999808162,
+      "frame_hash": "93f844da414dc96a6a7a44d1c9d1e98d39632dcbcb7693b812766ce39b5d52e8"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.4663399001583457,
+  "elapsed_seconds": 4.594742999877781,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "eeb1ea8eb5a7bbb59f9d4d16f2004e418c9d75d7c5861af4ff785d67416d0a4c",
+    "after_sha256": "eeb1ea8eb5a7bbb59f9d4d16f2004e418c9d75d7c5861af4ff785d67416d0a4c"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "93f844da414dc96a6a7a44d1c9d1e98d39632dcbcb7693b812766ce39b5d52e8",
+      "original_sha256": "e73708c49ce72842be9eb3242b4fd1f9e7f7ab03b263ce206176863987fea8c8"
+    }
+  ],
+  "frame_hash": "93f844da414dc96a6a7a44d1c9d1e98d39632dcbcb7693b812766ce39b5d52e8",
+  "original_sha256": "e73708c49ce72842be9eb3242b4fd1f9e7f7ab03b263ce206176863987fea8c8",
+  "scan_key": "018d0fa639f6ae872030b7d4ed0ec9d6248288d3803cbf7ca51d69417a68832d",
+  "block_id": "ee6ae334f94a9d9eddb597d4ef48b3756f4f891d13f1e520c1a5f261416092b3",
+  "inherited_from_scan": "8dcdae8da30b366e472ba77766f259f07d8e41caef3cbc079a699f4246bc6d0c",
+  "context_images": [
+    {
+      "frame_hash": "93f844da414dc96a6a7a44d1c9d1e98d39632dcbcb7693b812766ce39b5d52e8",
+      "original_sha256": "e73708c49ce72842be9eb3242b4fd1f9e7f7ab03b263ce206176863987fea8c8",
+      "image": "knowledge_base/assets/originals/e73708c49ce72842be9eb3242b4fd1f9e7f7ab03b263ce206176863987fea8c8.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/e73708c49ce72842be9eb3242b4fd1f9e7f7ab03b263ce206176863987fea8c8.png",
+  "context_image_kind": "conversation_screenshot"
+}
