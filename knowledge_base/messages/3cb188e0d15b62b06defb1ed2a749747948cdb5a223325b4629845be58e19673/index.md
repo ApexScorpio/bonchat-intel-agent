@@ -10231,3 +10231,187 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/99fc00b8123ef9edee94f723041544770bb3cd17cc6767edc9214e7005cbd623.png)
 [Contexto 8](../../assets/originals/459e9fe17bbdc7e73abdd99a72c7c69c68438c97bff5a3756325ebb2820b3b53.png)
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/c1443e778264d2e866789c2efeaea9bc53027c73d5d4508d70fc003a6d6b628a.png)
+
+```text
+Sílvia Diogo, [2026.12.15 19:14]
+O horário de abertura da última sessão de hoje é das 20:00 às 21:00, hora de Portugal.
+
+Sílvia Diogo, [2026.12.15 19:14]
+Esta manhã já foram apresentadas a todos as informações relevantes da atividade. Os parceiros interessados em saber mais podem confirmar antecipadamente as regras da atividade e as condições de levantamento, e organizar racionalmente os seus fundos.
+
+Sílvia Diogo, [2026.12.15 19:14]
+A seguir, vamos também compreender, do ponto de vista dos próprios parceiros, o mecanismo de garantia de cooperação da empresa.
+
+Sílvia Diogo, [2026.12.15 19:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:14]
+Quer se trate de desenvolvimento de mercado, construção de equipas ou cooperação a longo prazo, a confiança mútua é sempre a base da cooperação.
+
+Sílvia Diogo, [2026.12.15 19:14]
+Se durante o processo de cooperação encontrar algum problema, constatar que a TIMI é diferente das suas expectativas iniciais, ou tiver dúvidas quanto a continuar a cooperação, pode solicitar a saída, sem necessidade de explicar motivos pessoais.
+
+Sílvia Diogo, [2026.12.15 19:14]
+De acordo com a política de proteção de ativos divulgada pela empresa, a empresa apresentou o compromisso de tratamento de reembolso em 10 minutos e de garantia contra perdas de fundos, estando os termos específicos sujeitos às cláusulas da política e às condições reais de execução.
+
+Sílvia Diogo, [2026.12.15 19:14]
+A TIMI mantém o princípio de cooperação aberta e transparente, respeita a escolha e os sentimentos de cada parceiro e dá importância aos direitos e interesses legítimos dos parceiros.
+
+Sílvia Diogo, [2026.12.15 19:14]
+Espero que todos, com base na plena compreensão das regras de cooperação, definam claramente a sua direção de desenvolvimento, implementem seriamente o plano de desenvolvimento da equipa e impulsionem em conjunto a construção do mercado da TIMI em Portugal.
+
+Sílvia Diogo, [2026.12.15 19:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:14]
+📢 Aviso importante de reunião da TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá recompensas de USDT pela sorte durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e se informem uns aos outros junto dos membros das equipas, garantindo que a informação importante chegue atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de reputação deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se, efetivamente, não puderem participar por motivos de trabalho, familiares ou outros motivos importantes, informem antecipadamente o vosso gestor.
+
+Sílvia Diogo, [2026.12.15 19:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/954c378e3e9f55bfebe0d220c89273e5dff3bd77c245b7188ff16d1769bf0ad4.png)
+[Contexto 2](../../assets/originals/7c7e2054a82f9baa16c8286127e3a57259cadedc9e6ccadd0ae1facfb1dbbb46.png)
+[Contexto 3](../../assets/originals/9640aa43c761468d72dc70e66a4fe5f290dda8b2621c027be50e11a0d7b4cda0.png)
+[Contexto 4](../../assets/originals/6c03ef026c18651280f56af977e7845a3de3db87356fe94986815b7eb7b7e143.png)
+[Contexto 5](../../assets/originals/e8c3dc2171424948e28e746308afaa8e690a90722ebce135a830b9d54682d687.png)
+[Contexto 6](../../assets/originals/a8e0db149a476fdde7e7f9c873dada2f968bb8e933ae5374b6890f5670430a95.png)
+[Contexto 7](../../assets/originals/2ec172515986ea0889cbf21d22aa8d2e934e1e120f84b878165e4134b89a43e0.png)
+[Contexto 8](../../assets/originals/c1443e778264d2e866789c2efeaea9bc53027c73d5d4508d70fc003a6d6b628a.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/ff38c8317c95376a4b99c8d03ed889fa0cab3c96df751eca444872da6ec1d04f.png)
+
+```text
+Sílvia Diogo, [2026.12.15 19:14]
+Então, como fazer com que a sua própria equipa continue a desenvolver-se?
+
+Sílvia Diogo, [2026.12.15 19:14]
+Além de realizar individualmente o trabalho de mercado, é também necessário dar importância à formação dos membros da equipa, e organizar formações presenciais é uma das formas importantes de o fazer.
+
+Sílvia Diogo, [2026.12.15 19:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:14]
+Através da formação presencial, podemos ajudar os membros da equipa a compreender mais profundamente a TIMI, a dominar métodos de desenvolvimento de mercado e a melhorar a capacidade de realizar autonomamente o trabalho de mercado.
+
+Sílvia Diogo, [2026.12.15 19:14]
+Quando cada vez mais membros tiverem a capacidade de realizar autonomamente o trabalho de mercado, toda a equipa terá também a base para um desenvolvimento mais aprofundado.
+
+Sílvia Diogo, [2026.12.15 19:14]
+Portanto, para impulsionar o crescimento da quota de mercado, a empresa apoia os senhores agentes e parceiros na organização de formações de equipa na região onde a sua equipa se encontra, ou nas lojas de experiência offline da TIMI.
+
+Sílvia Diogo, [2026.12.15 19:14]
+Os parceiros que tenham planos relacionados ou precisem de ajuda podem contactar proativamente o seu gestor para solicitar apoio.
+
+SiriusBar, [2026.12.15 19:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:14]
+Além disso, recordo a todos que hoje é o último dia da atividade das sapatilhas de ciclismo profissionais em fibra de carbono do TIMI MALL.
+
+Sílvia Diogo, [2026.12.15 19:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:14]
+O horário de abertura da última sessão de hoje é das 20:00 às 21:00, hora de Portugal.
+
+Sílvia Diogo, [2026.12.15 19:14]
+Esta manhã já foram apresentadas a todos as informações relevantes da atividade. Os parceiros interessados em saber mais podem confirmar antecipadamente as regras da atividade e as condições de levantamento, e organizar racionalmente os seus fundos.
+
+Sílvia Diogo, [2026.12.15 19:14]
+A seguir, vamos também compreender, do ponto de vista dos próprios parceiros, o mecanismo de garantia de cooperação da empresa.
+
+Sílvia Diogo, [2026.12.15 19:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c1443e778264d2e866789c2efeaea9bc53027c73d5d4508d70fc003a6d6b628a.png)
+[Contexto 2](../../assets/originals/e0c1c190eebeb8c2b7f412871a966e31edb6901a4d7e9807892b85bf9dac8238.png)
+[Contexto 3](../../assets/originals/abc48ca7a62e495f1e6fbc056e3b06bb793ce0dfad4f8ca7ef14ade9224695be.png)
+[Contexto 4](../../assets/originals/21e23278e21ee0a323ad9b4027a3c8b5508d3ae5e86719b93d7a4ed9805a7796.png)
+[Contexto 5](../../assets/originals/89d6c50fe377fb7554f44d589353cfecf3375a7d0df4786b0330440c5bb3a7f5.png)
+[Contexto 6](../../assets/originals/e10cb48a023e1b1aa3d49024420bf778bc44c683fd8cc71839d7c0d1ad3b2256.png)
+[Contexto 7](../../assets/originals/14ffb7ec673aefc184ec79a829edc84969a38ca462d5cc0ca5aef3c25ff072f1.png)
+[Contexto 8](../../assets/originals/ff38c8317c95376a4b99c8d03ed889fa0cab3c96df751eca444872da6ec1d04f.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/0699194e5fc480013a8b899bf3e84cfd068e4db56634d589be96addfb0e1c063.png)
+
+```text
+TIMI, [2026.12.15 19:09]
+A agente Vanessa partilha como obter um rendimento mensal de 2500 EUR ao juntar-se à TIMI. Depois de ver o vídeo da partilha dela, acredito que todos poderão ter novas ideias e novas perspetivas.
+
+Montes, [2026.12.15 19:14]
+boa noite o código da tarde?
+
+Sílvia Diogo, [2026.12.15 19:14]
+Boa tarde a todos os parceiros da TIMI!
+
+Sílvia Diogo, [2026.12.15 19:14]
+Esta manhã, partilhámos com todos o objetivo faseado de a empresa procurar atingir 2% de quota de mercado até ao final de dezembro.
+
+Sílvia Diogo, [2026.12.15 19:14]
+Então, vamos primeiro recordar a evolução do mercado da TIMI em Portugal este ano.
+
+Sílvia Diogo, [2026.12.15 19:14]
+Atualmente, as lojas parceiras já se aproximam de 1200, as lojas de experiência offline já atingiram 12, e realizaram-se sucessivamente três conferências de apresentação do produto em Setúbal, Lisboa e Porto.
+
+Sílvia Diogo, [2026.12.15 19:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:14]
+Desde o aumento das lojas parceiras, passando pela criação das lojas de experiência offline, até à realização das conferências de apresentação do produto, tudo isto são componentes importantes da construção do mercado da empresa.
+
+Sílvia Diogo, [2026.12.15 19:14]
+Entretanto, cada parceiro também está a participar, através das suas próprias ações e esforços, na construção do mercado local.
+
+Sílvia Diogo, [2026.12.15 19:14]
+Então, como fazer com que a sua própria equipa continue a desenvolver-se?
+
+Sílvia Diogo, [2026.12.15 19:14]
+Além de realizar individualmente o trabalho de mercado, é também necessário dar importância à formação dos membros da equipa, e organizar formações presenciais é uma das formas importantes de o fazer.
+
+Sílvia Diogo, [2026.12.15 19:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:14]
+Através da formação presencial, podemos ajudar os membros da equipa a compreender mais profundamente a TIMI, a dominar métodos de desenvolvimento de mercado e a melhorar a capacidade de realizar autonomamente o trabalho de mercado.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff38c8317c95376a4b99c8d03ed889fa0cab3c96df751eca444872da6ec1d04f.png)
+[Contexto 2](../../assets/originals/bee0a07984f991a86cf11a82e04917d85700bb8896e1494901843c582db48d30.png)
+[Contexto 3](../../assets/originals/139243cdd07086192650181dbb61c651206cda122f42fb207bb6962bcee73c61.png)
+[Contexto 4](../../assets/originals/769c7b107e659b200319c6d840a98d3547774ed7f76fbca35c032ce332ff2be8.png)
+[Contexto 5](../../assets/originals/1718338a7460d52f05da99daba0ed8574ef175acc93c5bb06e9a1c5171b658d7.png)
+[Contexto 6](../../assets/originals/b5b8eeca49df0bd70563d0d1cb879a1e3b5018a15326b5550448bd8d433d3fdf.png)
+[Contexto 7](../../assets/originals/ef2ea7b87da04c4c3f703d891ac0e57b3984ff3e890684a7928b333fcfec9adb.png)
+[Contexto 8](../../assets/originals/0699194e5fc480013a8b899bf3e84cfd068e4db56634d589be96addfb0e1c063.png)
+
