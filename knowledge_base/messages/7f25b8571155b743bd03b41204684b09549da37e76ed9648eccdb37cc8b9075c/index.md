@@ -1857,3 +1857,206 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7b8d9837c5c4f1ccdd6875c7eba4b9350ed8101d6638e19425cebed529111965.png)
 [Contexto 8](../../assets/originals/4c5b7bd5d9063f15ba59eceb32b0be311405470f28f1db5541a2c5c2c88e8ccb.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/0addb5f20ed3558a5d59befab0e6663494c83bd37435922dce89ac61787a6b63.png)
+
+```text
+Picanty, [2026.12.15 13:23]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 13:32]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 13:32]
+Ajudar novamente os membros da equipa a carregar uma ordem
+
+Lillian, [2026.12.15 13:33]
+Acho que é USDT, porque só depois de levantares o dinheiro da tua conta TIMI MALL para a tua carteira é que o convertes em USDC.
+
+Teresa, [2026.12.15 13:44]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.15 13:46]
+Quem sabe como recuperar pass no Timi mall
+
+TIMI Mall — Administrador, [2026.12.15 13:49]
+Precisa da palavra-passe de início de sessão ou da palavra-passe de transação?
+
+Lillian, [2026.12.15 13:53]
+Podes tentar introduzir a tua palavra-passe inicial. Tenta.
+
+Teresa, [2026.12.15 13:54]
+[ Foto ]
+
+Teresa, [2026.12.15 13:54]
+Ajudei os membros da equipa a preparar tudo para comprarem os produtos do TIMI MALL às 20h00.
+
+Monteiro, [2026.12.15 13:55]
+📢 TIMI MALL｜Aviso de compra por tempo limitado
+
+Esta atividade de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas; os produtos serão retirados antecipadamente assim que esgotarem!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+Pedimos a todos os parceiros que preparem antecipadamente os fundos de carregamento, para não perderem o horário de compra!
+
+⚠️Atenção: amanhã é o último dia — 200 vagas ao meio-dia e 200 vagas à noite.
+
+Esthefany, [2026.12.15 13:57]
+Ainda há disponíveis?
+
+Lopez, [2026.12.15 13:58]
+Só as 20h
+
+Nataliya Voroshylova, [2026.12.15 14:04]
+De inicio sessão
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c5b7bd5d9063f15ba59eceb32b0be311405470f28f1db5541a2c5c2c88e8ccb.png)
+[Contexto 2](../../assets/originals/cf3da6032df36dd7d21e4456db6835b5f39dadf0a751c92dd39bd544825e0e5c.png)
+[Contexto 3](../../assets/originals/6f740b4cd33fe34049e6d0f37b9e883a92f099d147b72ad2954f8cd4b14d3cee.png)
+[Contexto 4](../../assets/originals/56820189c2a6de0fc6febf1896ddc640f43ab830e9947dac7d63e192ee752b79.png)
+[Contexto 5](../../assets/originals/a17ba41c085ac584f96e333dd4deb8f7759f2bd7976dc5eb9819f6d54dffc7e5.png)
+[Contexto 6](../../assets/originals/091587d66f0432df616d03e9affa6ad98475c7887edbe6d47608428057e4b968.png)
+[Contexto 7](../../assets/originals/3623d526fcbbb0474a7e704ea0ab0c48cf2705d0dc59d7e6f74fd6d277ce5070.png)
+[Contexto 8](../../assets/originals/0addb5f20ed3558a5d59befab0e6663494c83bd37435922dce89ac61787a6b63.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/93610e1a1145a7a5386fbdc5e8edae9354db987bae294eed292518208947248f.png)
+
+```text
+Sofia, [2026.12.15 12:59]
+[ Foto ]
+
+Lillian, [2026.12.15 13:01]
+Não faz mal. Quando chegar a hora, já podes receber os rendimentos. 😊
+
+doces, [2026.12.15 13:02]
+Podes voltar a preparar os USDT com antecedência para comprar este produto de tempo limitado. Eu também já comprei este produto 3 vezes; gosto mesmo deste tipo de coisas que dão rendimentos. ☺️
+
+Inês, [2026.12.15 13:13]
+[ Foto ]
+
+Inês, [2026.12.15 13:14]
+Também estou a preparar-me para comprar 3 vezes este produto para a minha família.
+
+Nataliya Voroshylova, [2026.12.15 13:14]
+Bom dia 
+Não consegui abrir Timi Mall
+Que segnefica?
+
+Nataliya Voroshylova, [2026.12.15 13:15]
+[ Foto ]
+
+Lillian, [2026.12.15 13:18]
+http://timixk.com/
+
+Lillian, [2026.12.15 13:18]
+Tenta este link: copia-o e abre-o no navegador.
+
+Inês, [2026.12.15 13:22]
+Sim. Podes tentar clicar no link, copiá-lo e abri-lo no navegador.
+
+Mendonca, [2026.12.15 13:22]
+ppr favor, alguém tira uma dúvida: eu posso resgatar em USDC tendo aplicado em USDT?
+
+Picanty, [2026.12.15 13:23]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 13:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0addb5f20ed3558a5d59befab0e6663494c83bd37435922dce89ac61787a6b63.png)
+[Contexto 2](../../assets/originals/65784fa59aa118b30dc64e0fb8d95331a7936c21ce5b8bf500fde5cdc2be9e6a.png)
+[Contexto 3](../../assets/originals/0d662ec2d6c63b0c936c75145dec12c957023ed4793069b310758b1ad13648cf.png)
+[Contexto 4](../../assets/originals/bd0b266c8a57c046d7a8f2078ad3856d8474009b9cfa02fe598e1044f1af5115.png)
+[Contexto 5](../../assets/originals/b36e3f33f5d408278f759e9a582d0ae9fb4538e2964ca2a385a6a4d6beb363c5.png)
+[Contexto 6](../../assets/originals/aab80bada04d9fa6498a3ec93aa99169b965b91d80dd4368ad920539366d796c.png)
+[Contexto 7](../../assets/originals/f3a37b668f93524fff469712c74a0078e406bb6e87c33177876fc6a2e53fcb3b.png)
+[Contexto 8](../../assets/originals/93610e1a1145a7a5386fbdc5e8edae9354db987bae294eed292518208947248f.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/747946e459dbaaa44f847a402bbebb74fd67e9ece7599eb427117ebde19239f8.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.15 12:34]
+Peço que compreenda: as regras da empresa são às 20h00 de hoje. Agora pode preparar os fundos e aguardar as 20h00 para voltar a participar na compra.
+
+kadu, [2026.12.15 12:35]
+Fiz um investimento errado
+
+kadu, [2026.12.15 12:35]
+queria
+
+kadu, [2026.12.15 12:35]
+recuperar o dinheiro pra investir na certo
+
+kadu, [2026.12.15 12:35]
+por favor Preciso de ajuda
+
+doces, [2026.12.15 12:39]
+Encontraste algum problema? Vou ver se consigo ajudar-te.
+
+Catarina, [2026.12.15 12:41]
+Está bem, obrigado pela explicação. A pessoa que me convidou já me disse que às 20h00 podemos voltar a comprar esse produto.
+
+TIMI Mall — Administrador, [2026.12.15 12:41]
+[ Vídeo ]
+
+Catarina, [2026.12.15 12:42]
+Ah, então há vagas limitadas. Foi por isso que não consegui comprar este produto. Às 20h00 tenho de preparar-me bem e ser rápido. 😂
+
+TIMI Mall — Administrador, [2026.12.15 12:42]
+👏👏👏Parabéns ao parceiro que investiu 500 USDT num produto com benefícios da loja TIMI e, ao fim de 13 dias, levantou o capital + o rendimento, num total de 628 USDT.
+
+Lillian, [2026.12.15 12:44]
+Diz-me qual é o problema com que te deparaste, para eu te poder ajudar. 😊
+
+kadu, [2026.12.15 12:44]
+Obrigado
+
+kadu, [2026.12.15 12:45]
+Eu investir errado , eu queria investir na da peomocao investir sem querer em uma de 200
+
+Flor, [2026.12.15 12:46]
+[ Foto ]
+
+Flor, [2026.12.15 12:47]
+Está tudo preparado. Às 20h00, ajudo os membros da equipa a comprar.
+
+Ciso, [2026.12.15 12:58]
+boa tarde
+
+Sofia, [2026.12.15 12:59]
+[ Foto ]
+
+Lillian, [2026.12.15 13:01]
+Não faz mal. Quando chegar a hora, já podes receber os rendimentos. 😊
+
+doces, [2026.12.15 13:02]
+Podes voltar a preparar os USDT com antecedência para comprar este produto de tempo limitado. Eu também já comprei este produto 3 vezes; gosto mesmo deste tipo de coisas que dão rendimentos. ☺️
+
+Inês, [2026.12.15 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b063f2914b855df37b1aafb7c6c5cadac484a8d90a919b808b998ba2cec7a0f7.png)
+[Contexto 2](../../assets/originals/6144d7ae962df4af85bfc46d6ea06b464fe6a611d74df178856d535010d9804d.png)
+[Contexto 3](../../assets/originals/ed482f468fcea9e1a045f7b5859c3918c119aa242503ae6e2d2408e007a50d7d.png)
+[Contexto 4](../../assets/originals/2b47f2d91798d691acd07f9a9daba6d1e92b0007a6cda9791d137ac642d3ff01.png)
+[Contexto 5](../../assets/originals/d3911b870e2b04e5ac4ec6af8884767e9c7da5e0325a32b7ea23cc42e267318e.png)
+[Contexto 6](../../assets/originals/45aa33aaa3ead884082e7fddd5e5afc6e55a30cc18dc040096956a04b593f193.png)
+[Contexto 7](../../assets/originals/f3e31a192cdcb967c5e4220ea35dfac49e7ddb53c3df052683d976d359103cf7.png)
+[Contexto 8](../../assets/originals/747946e459dbaaa44f847a402bbebb74fd67e9ece7599eb427117ebde19239f8.png)
+
