@@ -51,3 +51,252 @@ TIMI, [2026.12.15 23:19]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/5e96b20e96d65e17bc8654c4da0d97baa9d30c95a7a25bfbc6ff05c6daffdf70.png)
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/d8bcf4275847d342f4e083a6a62451eab234b7a670995ccedbe39b98dcced86e.png)
+
+```text
+TIMI, [2026.12.15 22:45]
+🎉🎉🎉Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.15 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.15 22:47]
+[ Foto ]
+
+TIMI, [2026.12.15 22:49]
+Boas notícias! Boas notícias!
+
+Parceiros novos e antigos podem receber os benefícios correspondentes!
+
+🎁 1. O referenciador pode receber 50% adicionais na recompensa de recrutamento!
+
+Recrutar T3 — recompensa original de 56 USDT — agora 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — agora 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — agora 607,5 USDT
+
+🎁 2. Benefícios para os novos parceiros:
+
+Novo parceiro que compre o dispositivo T3: pode usufruir da experiência com o dispositivo T4 durante 3 dias
+
+Novo parceiro que compre o dispositivo T4: pode usufruir da experiência com o dispositivo T5 durante 5 dias
+
+Novo parceiro que compre o dispositivo T5: pode usufruir da experiência com o dispositivo T6 durante 7 dias
+
+📅 Período da atividade: de 14 a 20 de dezembro
+
+Pedimos a todos os parceiros que partilhem atempadamente esta boa notícia com os membros da equipa e com os amigos interessados, ajudando-se mutuamente — parceiros novos e antigos — a receber os benefícios da empresa.
+
+Parceiros novos e antigos partilham os benefícios, unindo esforços para impulsionar o desenvolvimento do mercado e receber juntos o ano de 2027! ❤️
+
+TIMI, [2026.12.15 23:16]
+📢 Aviso importante de reunião TIMI
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá prémios de sorte em USDT durante a reunião.
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+TIMI, [2026.12.15 23:19]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e96b20e96d65e17bc8654c4da0d97baa9d30c95a7a25bfbc6ff05c6daffdf70.png)
+[Contexto 2](../../assets/originals/bda2b4c523686bfe69175f8e4be1ef671646ec9c5f8e5a9c257f37b40717d476.png)
+[Contexto 3](../../assets/originals/6d6fa69b1efc14bc43e08620e5a5a3ff578590f9c0d702ecbf46d4f3b1b8943c.png)
+[Contexto 4](../../assets/originals/eea0eed88562c5e11cbedddbdb50f643ec590d59aa2fd91ff456b953ed46e00d.png)
+[Contexto 5](../../assets/originals/98ede261d66e649e584227d21ad242cffd7d98752d442759e9b3c43cbbec87df.png)
+[Contexto 6](../../assets/originals/24d13637256c28dda0a7debe3594726e171048107e6a6e623d3915669b91d881.png)
+[Contexto 7](../../assets/originals/23905ea9582652eee160cea6872337b1aa9d3b5ef61359c808f3f16cdc1c4edb.png)
+[Contexto 8](../../assets/originals/d8bcf4275847d342f4e083a6a62451eab234b7a670995ccedbe39b98dcced86e.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/69e7b319ca71aeaa1deaf8172cc9fc129bafaef29dc19dbb0e105325419c2eec.png)
+
+```text
+TIMI, [2026.12.15 22:40]
+🛡🛡🛡A TIMI definiu claramente o mecanismo de reembolso, garantindo aos parceiros o direito à informação e à escolha autónoma, e assegurando que nenhum parceiro sofra perdas ao aderir à TIMI.
+
+TIMI, [2026.12.15 22:41]
+[ Vídeo ]
+
+TIMI, [2026.12.15 22:42]
+🎉 🎉 🎉 O parceiro Algarvio, da região de Sintra, organizou um jantar com várias pessoas. Através da comunicação presencial durante o jantar, todos optaram por se juntar à equipa TIMI!
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e esclareçam dúvidas, para que a equipa continue a crescer! 👏💪
+
+TIMI, [2026.12.15 22:42]
+[ Vídeo ]
+
+TIMI, [2026.12.15 22:42]
+📌📌📌A excelente agente Tanya, da região de Portimão, organizou com sucesso uma reunião presencial de equipa, com a participação ativa de um total de 200 parceiros!
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação na equipa, cresçam juntos e criem em conjunto melhores resultados!
+
+TIMI, [2026.12.15 22:43]
+[ Vídeo ]
+
+TIMI, [2026.12.15 22:43]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore, que recrutou com sucesso 5 novos membros que escolheram o dispositivo T4 num só dia, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+TIMI, [2026.12.15 22:43]
+[ Vídeo ]
+
+TIMI, [2026.12.15 22:44]
+📌📌📌A agente Vanessa partilha como obter um rendimento mensal de 2500 euros ao juntar-se à TIMI. Depois de ver o vídeo da partilha dela, acredito que todos terão novas ideias e novas perspetivas.
+
+TIMI, [2026.12.15 22:44]
+[ Vídeo ]
+
+TIMI, [2026.12.15 22:45]
+🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+TIMI, [2026.12.15 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.15 22:45]
+🎉🎉🎉Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+TIMI, [2026.12.15 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.15 22:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d8bcf4275847d342f4e083a6a62451eab234b7a670995ccedbe39b98dcced86e.png)
+[Contexto 2](../../assets/originals/d1bcc39271d2c02a04a4c474481becbdd4d1da6906759bc986f75bbc8bfe94ef.png)
+[Contexto 3](../../assets/originals/c48db274420b15042d81d64ae80589aa9e9006ad0fa58c764930ec6e65403889.png)
+[Contexto 4](../../assets/originals/271d82833fbfa914034201641a254ff9df4c2128b8f7858b25bdf1aaa01e8c37.png)
+[Contexto 5](../../assets/originals/3aae0a31c4ee50a97b6cd16e529b8e2c9f7cb41cf7fb00de80ca212df457c875.png)
+[Contexto 6](../../assets/originals/e2e57143bef1d54a6dc9e81961c505f367d785f218f17c4dcf4d066b11058da9.png)
+[Contexto 7](../../assets/originals/b2ceb10cdd53189accb31b8de2c66953767fbd5f4b598bf622588be0612de1a1.png)
+[Contexto 8](../../assets/originals/69e7b319ca71aeaa1deaf8172cc9fc129bafaef29dc19dbb0e105325419c2eec.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/5116f5835c8b9a561e9a1565790e759f7532d603a33b204661d6b08815b78577.png)
+
+```text
+Salvador, [2026.12.15 22:23]
+Então e os agentes de terceiro e quarto nível vi na imagem que também há tablets e computadores portáteis serão essas as recompensas correspondentes aos níveis
+
+Túlio Vaz, [2026.12.15 22:24]
+Exatamente o agente de terceiro nível precisa de formar 2 agentes de segundo nível a recompensa de promoção é de 400 USDT correspondente a um tablet e o agente de quarto nível precisa de formar 2 agentes de terceiro nível a recompensa de promoção é de 800 USDT correspondente a um computador portátil
+
+Salvador, [2026.12.15 22:26]
+Excelente estas recompensas são realmente muito generosas mas acredito que tudo isto não é nada fácil
+
+herik, [2026.12.15 22:26]
+Olá
+
+Túlio Vaz, [2026.12.15 22:28]
+Sim seja o que for é preciso fazer algum esforço para ter uma recompensa generosa
+
+Ekira, [2026.12.15 22:29]
+Olá a todos! Sou a Ekira.
+
+Hoje, consegui ajudar o meu colega de equipa Lara a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+TIMI, [2026.12.15 22:37]
+[ Vídeo ]
+
+TIMI, [2026.12.15 22:37]
+🎉 Boas notícias! Boas notícias! Boas notícias!
+
+Os capacetes de ciclismo TIMI já estão oficialmente à venda em loja física! 🚴
+
+📍 Endereço da loja física: R. Dr. Quina Ferreira, 3850-273 Albergaria-a-Velha
+
+Endereço Google: https://maps.app.goo.gl/HU6DWc9aveRqGSTaA?g_st=atm
+
+Convidamos os parceiros interessados a visitar a loja física para conhecer e comprar. Use o capacete corretamente para pedalar com mais tranquilidade!
+
+TIMI, [2026.12.15 22:38]
+[ Vídeo ]
+
+TIMI, [2026.12.15 22:38]
+🎉 Parabéns à excelente parceira Arlete, da equipa do gestor Alexey, pela sua promoção a Agente de Nível 4! 👏
+
+Cada promoção é o reflexo do esforço e da dedicação, mas também o início de uma nova etapa de crescimento. Esperamos que a Arlete continue a motivar a equipa e a contribuir para o progresso de todos!
+
+Esperamos também que mais parceiros tomem a iniciativa, continuem a evoluir e procurem alcançar novas conquistas em breve! 💪❤️
+
+TIMI, [2026.12.15 22:39]
+[ Vídeo ]
+
+TIMI, [2026.12.15 22:39]
+🎉🎉🎉O agente brasileiro Paulo partilha consigo: desde que se juntou à TIMI, já levantou um total acumulado de 10000 USDT.
+
+TIMI, [2026.12.15 22:40]
+[ Vídeo ]
+
+TIMI, [2026.12.15 22:40]
+🛡🛡🛡A TIMI definiu claramente o mecanismo de reembolso, garantindo aos parceiros o direito à informação e à escolha autónoma, e assegurando que nenhum parceiro sofra perdas ao aderir à TIMI.
+
+TIMI, [2026.12.15 22:41]
+[ Vídeo ]
+
+TIMI, [2026.12.15 22:42]
+🎉 🎉 🎉 O parceiro Algarvio, da região de Sintra, organizou um jantar com várias pessoas. Através da comunicação presencial durante o jantar, todos optaram por se juntar à equipa TIMI!
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e esclareçam dúvidas, para que a equipa continue a crescer! 👏💪
+
+TIMI, [2026.12.15 22:42]
+[ Vídeo ]
+
+TIMI, [2026.12.15 22:42]
+📌📌📌A excelente agente Tanya, da região de Portimão, organizou com sucesso uma reunião presencial de equipa, com a participação ativa de um total de 200 parceiros!
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação na equipa, cresçam juntos e criem em conjunto melhores resultados!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69e7b319ca71aeaa1deaf8172cc9fc129bafaef29dc19dbb0e105325419c2eec.png)
+[Contexto 2](../../assets/originals/f5261bd3e5c1bfbeb27f80ca36967d784a10ba9b20bac9bdaf3942e0f6705402.png)
+[Contexto 3](../../assets/originals/b268abee01bf6c6a8d7ed9e87058bd2361e75f2730f403949d3d5a09b2efe519.png)
+[Contexto 4](../../assets/originals/662edf5b155bae3cac7f5fab86c06bde26f9746ff4bbe124669f40655a92852d.png)
+[Contexto 5](../../assets/originals/67e9fbcc800c6d1ea07be46b71a2f79eacc0aafb6395f5c56b3962fbd8e9a944.png)
+[Contexto 6](../../assets/originals/0ec906ca66aa4be196858e8c848e878283f460acbaa718d410e5dc791803acf1.png)
+[Contexto 7](../../assets/originals/b4084be62dfc5ba48e7e5571903694f3f273b5a1a915a50144f65b73a35cb672.png)
+[Contexto 8](../../assets/originals/5116f5835c8b9a561e9a1565790e759f7532d603a33b204661d6b08815b78577.png)
+
