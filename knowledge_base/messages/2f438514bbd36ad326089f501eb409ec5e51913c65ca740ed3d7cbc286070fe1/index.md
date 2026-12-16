@@ -847,3 +847,193 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9099b5603b182390ce4d31a8122b9a4da802945245987afcfef4e08b6fd3ef75.png)
 [Contexto 8](../../assets/originals/d860ed8c41e3b610a01bbff62647ade10c14c937e6cc43fcbe5df6177aeff8dd.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/311178f70dfd7006891e0ec1d14300b50c03ad5e021e8d7f9e01186c1af5544b.png)
+
+```text
+RRego, [2026.12.15 08:34]
+[ Foto ]
+
+RRego, [2026.12.15 08:35]
+obrigado James pela recompensa.
+
+Ferr.:, [2026.12.15 08:51]
+Bom-dia
+
+D. Reis, [2026.12.15 08:59]
+👍👍
+
+Carlos Brandão, [2026.12.15 09:50]
+Olá, bom dia
+
+TIMI, [2026.12.15 10:22]
+[ Vídeo ]
+
+TIMI, [2026.12.15 10:22]
+🚀🚀🚀O excelente agente Paulo partilha consigo o facto de já ter acumulado mais de 10000 USDT de rendimento desde que se juntou à TIMI. Podem aprender com a forma como ele ganha rendimento.
+
+Adriano Alves, [2026.12.15 10:25]
+Olá a todos, sou o Adriano.
+
+Ontem recrutei com sucesso o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento SS Elite, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa SS Elite.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado à minha convidadora Danielle e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+cavalcante, [2026.12.15 10:44]
+Bom
+Dia
+
+Iris, [2026.12.15 10:45]
+Bom dia pessoal
+
+Iris, [2026.12.15 10:45]
+Que maravilha
+
+Karen, [2026.12.15 11:00]
+[ Foto ]
+
+Karen, [2026.12.15 11:00]
+Bom dia,
+Obrigado James pela Comissao de Recrutamento L2 e também pela Recompensa do Gestor.
+
+criptomilionario, [2026.12.15 11:05]
+bom dia
+
+Kabi Isabel, [2026.12.15 11:49]
+Bom dia um pergunta, dá para usar o mesmo endereço de carteira da TIMI para fazer dois carregamentos de momentos diferentes ( apesar de ser na prazo de validade da carteira)? Ou seja,  a pessoa carrega primeiro 10 e depois carrega 500 com mesmo endereço? Já alguém fez isso?!
+
+Rhayssa, [2026.12.15 12:17]
+Não, temos que gerar novo endereço
+
+iris, [2026.12.15 12:59]
+sim pode ,eu ja fiz e deu certo
+
+Débora, [2026.12.15 13:08]
+bom dia o melhor a ser feito e pegar sempre um novo endereço.
+ Pois não cai na hora se usar o mesmo endereço.
+
+Rui Santos, [2026.12.15 13:11]
+[ Foto ]
+
+Rui Santos, [2026.12.15 13:11]
+1a Mulher Agente 5 de Portugal,  Europa e Brasil, 
+2a Agente nivel 5 em Portugal
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d860ed8c41e3b610a01bbff62647ade10c14c937e6cc43fcbe5df6177aeff8dd.png)
+[Contexto 2](../../assets/originals/13088724b86e9bd12cc3214fa939cc4aa1c75821c3615efe9e77fabaa86f8252.png)
+[Contexto 3](../../assets/originals/4b8051ab87730ab05fd6e3a841482478f5151e0e2b081ecdd03a576fe5758599.png)
+[Contexto 4](../../assets/originals/dfac14b3e266186ed6af5d7407686de3600f1ffef7c5720956f5c0a187f0bb29.png)
+[Contexto 5](../../assets/originals/ce4c1893a897d83257c1aec443fcd6eb9fbccf3e9139e1e5574d899ac9658476.png)
+[Contexto 6](../../assets/originals/f2c65ace455a64c527b919faa7d985d583326460c6b6f3452156ffcf4a08341a.png)
+[Contexto 7](../../assets/originals/e9972986ab7c59c9785a815bcfaab56a9aa0f9f16079e2ae1d767077dcdbd3ed.png)
+[Contexto 8](../../assets/originals/311178f70dfd7006891e0ec1d14300b50c03ad5e021e8d7f9e01186c1af5544b.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/eb11160d4f2dd222635cda15d7d9e019401f8ff51354cfc239f7bed1dcdd5b2d.png)
+
+```text
+João Dias, [2026.12.14 22:16]
+[ Foto ]
+
+MayaCesar, [2026.12.14 23:00]
+Olá a todos! Sou a Mailda.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 286 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+RM, [2026.12.14 23:06]
+[ Foto ]
+
+Lulytah, [2026.12.14 23:10]
+Olá a todos! Sou a Ludimila.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 300 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+viegas, [2026.12.15 00:11]
+Olá a todos! Sou a Adenise.
+
+Hoje, consegui ajudar o meu colega de equipa Ludimila a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Yanca Miguel, [2026.12.15 02:21]
+Olá a todos, sou a Yanca.
+
+Ontem recrutei com sucesso o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento S Elite, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 286 USDT!
+
+Obrigada à minha convidadora Maria e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Miguel Lima, [2026.12.15 02:45]
+Agradeço a Timi e ao Theodore , por mais uma saque recebido ! sem falhas ou demoras!
+
+Placido, [2026.12.15 08:14]
+A força com alegria andam de mãos dadas,  agora é só pedalar  juntamente com a TIMI 
+Bom dia com trabalho, organização, dedicação, desenha a TIMI na tua vida:)) 
+Saudavelmente,...
+
+Placido, [2026.12.15 08:15]
+Boa jornada laboral!
+
+RRego, [2026.12.15 08:34]
+[ Foto ]
+
+RRego, [2026.12.15 08:35]
+obrigado James pela recompensa.
+
+Ferr.:, [2026.12.15 08:51]
+Bom-dia
+
+D. Reis, [2026.12.15 08:59]
+👍👍
+
+Carlos Brandão, [2026.12.15 09:50]
+Olá, bom dia
+
+TIMI, [2026.12.15 10:22]
+[ Vídeo ]
+
+TIMI, [2026.12.15 10:22]
+🚀🚀🚀O excelente agente Paulo partilha consigo o facto de já ter acumulado mais de 10000 USDT de rendimento desde que se juntou à TIMI. Podem aprender com a forma como ele ganha rendimento.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/311178f70dfd7006891e0ec1d14300b50c03ad5e021e8d7f9e01186c1af5544b.png)
+[Contexto 2](../../assets/originals/2d904eadac0d3e2b3d500a8f40293fcd76e45974c2ad209187e60318dc67f368.png)
+[Contexto 3](../../assets/originals/52b35ba332da1ceb22e8dc1fa8f223442836453e0c22e0c3cfa0bcf687193cc4.png)
+[Contexto 4](../../assets/originals/277daaf776caa1ccc0dc55e04b890bc2508a8ecd9309fe15f99d6ccd3878721f.png)
+[Contexto 5](../../assets/originals/d1ec678071b567ae97819200cce4e29829af267bf74685d5a0f98a752c52717a.png)
+[Contexto 6](../../assets/originals/51202cb7749188d8d41e47aad8ac133f9c5e4c31b0de6b5efbccebeaf82f6aa1.png)
+[Contexto 7](../../assets/originals/6390730a27cdac4940f16c46177a6439ea3b8d84c69634c69b95c56b47b75b52.png)
+[Contexto 8](../../assets/originals/eb11160d4f2dd222635cda15d7d9e019401f8ff51354cfc239f7bed1dcdd5b2d.png)
+
