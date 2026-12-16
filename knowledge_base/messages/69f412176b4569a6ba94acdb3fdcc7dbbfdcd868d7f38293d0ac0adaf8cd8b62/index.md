@@ -9372,3 +9372,169 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/366e8022654001a77dc3d7aa549f62f00b67b721f31099149c3b14728ac5e1b6.png)
 [Contexto 8](../../assets/originals/91a0b763de80b36258cad6c3594a4e3a4bcafb862dc2e29edf14a817a4266b60.png)
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/aba7108b84ee80c5f5a35a23001fb6db74adaa1afc1f5ba02f05e0a39d9c1360.png)
+
+```text
+frances, [2026.12.15 13:16]
+kk
+
+Jessica, [2026.12.15 13:16]
+kkkkkkk
+
+Reji🇧🇷🌹, [2026.12.15 13:16]
+[ Foto ]
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.15 13:16]
+triste
+
+Tiago Oliveira, [2026.12.15 13:16]
+o pessoal se passa kkkkk
+
+Nobre, [2026.12.15 13:16]
+Tb n consigo
+
+K Ferreira, [2026.12.15 13:16]
+[ Foto ]
+
+Reji🇧🇷🌹, [2026.12.15 13:16]
+[ Foto ]
+
+Filipe, [2026.12.15 13:16]
+povo nao sabe ler! kkkk
+
+Ulquiorra, [2026.12.15 13:16]
+Kkkk
+
+Andreia B., [2026.12.15 13:16]
+[ Foto ]
+
+Costa, [2026.12.15 13:16]
+🤦🏻‍♂️
+
+Joaquim, [2026.12.15 13:16]
+porquê não consigo publicar o vídeo
+
+LenaMoreira, [2026.12.15 13:16]
+😡
+
+Machado, [2026.12.15 13:16]
+Alinhado
+
+TIMI, [2026.12.15 13:16]
+Número da sorte de hoje:  599235
+
+Número da sorte especial de hoje: xx.35=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Susana, [2026.12.15 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91a0b763de80b36258cad6c3594a4e3a4bcafb862dc2e29edf14a817a4266b60.png)
+[Contexto 2](../../assets/originals/297aff0c41f0aac53bdaac221c373988302de76e093365b3e29f3c09f0d1826b.png)
+[Contexto 3](../../assets/originals/bf20aa9d388ceb1528b33c30b8f6bd1b9add1e5d50dc9e18330eb0cd8f198990.png)
+[Contexto 4](../../assets/originals/2428664f208be387a02fe9f3e55f2b1b160e6d62a535c82dc858034d4769b720.png)
+[Contexto 5](../../assets/originals/7f1d9748caa32ca7322685b8a32f53d4e9ea84a14be3d7b43337b0278ad2aa34.png)
+[Contexto 6](../../assets/originals/cfa7993716805d6a71f61734320e63223ac11cd20758917d3cf66acd939b9f65.png)
+[Contexto 7](../../assets/originals/f815a99e942cb62f510fdde8b2d2bf3900bd01695d2553ade09807ea302e8e59.png)
+[Contexto 8](../../assets/originals/aba7108b84ee80c5f5a35a23001fb6db74adaa1afc1f5ba02f05e0a39d9c1360.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/15d46952f4e2de47c5d4f52c23d3e2faa3efb281503070b48a62d72041fae62c.png)
+
+```text
+Fernandes, [2026.12.15 13:16]
+[ Foto ]
+
+Scila, [2026.12.15 13:16]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.15 13:16]
+Não é possível kkkkk
+
+Sandra Rodrigues, [2026.12.15 13:16]
+[ Foto ]
+
+Alessandra, [2026.12.15 13:16]
+[ Foto ]
+
+Telma, [2026.12.15 13:16]
+[ Foto ]
+
+frances, [2026.12.15 13:16]
+kk
+
+Jessica, [2026.12.15 13:16]
+kkkkkkk
+
+Reji🇧🇷🌹, [2026.12.15 13:16]
+[ Foto ]
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.15 13:16]
+triste
+
+Tiago Oliveira, [2026.12.15 13:16]
+o pessoal se passa kkkkk
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aba7108b84ee80c5f5a35a23001fb6db74adaa1afc1f5ba02f05e0a39d9c1360.png)
+[Contexto 2](../../assets/originals/0f6d69bc8b6676640642c4211c29ca32c77c4380ff7e8d65bf1e3b9b6b3c0f55.png)
+[Contexto 3](../../assets/originals/13d887934af35625cd8b194f5c1b2d23f6d6d33bd8f9c45b6cd09f648ef63ea0.png)
+[Contexto 4](../../assets/originals/881cc429b0662ae5558667c2542443f5840db69bbcf676f32be5eafbad3c4d37.png)
+[Contexto 5](../../assets/originals/5fb28bc370e87f9fb52269f63e776981e83d4430646f053bf29656ba0b012f04.png)
+[Contexto 6](../../assets/originals/d7d444642d92c99f0825fbd101a527f83652c4069138bf2d62d9fdd85efc3b8f.png)
+[Contexto 7](../../assets/originals/aee8943239343e40e35de568aac115f693c292ac1c6787015bbd418c306320a8.png)
+[Contexto 8](../../assets/originals/15d46952f4e2de47c5d4f52c23d3e2faa3efb281503070b48a62d72041fae62c.png)
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/56d1f684e82caaf1df96f53ee9ab870ac017d2263747ea3ea2021d3c560e30ae.png)
+
+```text
+Natalia, [2026.12.15 13:16]
+[ Foto ]
+
+Neusa, [2026.12.15 13:16]
+[ Foto ]
+
+Azorianguy, [2026.12.15 13:16]
+[ Foto ]
+
+Micaela Meireles, [2026.12.15 13:16]
+[ Foto ]
+
+Fevia, [2026.12.15 13:16]
+Ok
+
+Diogo Salvado, [2026.12.15 13:16]
+drika jekas
+
+Fernandes, [2026.12.15 13:16]
+[ Foto ]
+
+Scila, [2026.12.15 13:16]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.15 13:16]
+Não é possível kkkkk
+
+Sandra Rodrigues, [2026.12.15 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/15d46952f4e2de47c5d4f52c23d3e2faa3efb281503070b48a62d72041fae62c.png)
+[Contexto 2](../../assets/originals/b29577636f967f2882b5011ca95204ba13b13e74d648c23e16fca1e4ebcb7dfe.png)
+[Contexto 3](../../assets/originals/9668973a3e1849018af4b77db6fabd1b1a1e80423b13cd41cecfa1936bab46e6.png)
+[Contexto 4](../../assets/originals/9e3d91ab563840ac6970411b17553304de2333b728d72f5e86686024381320a1.png)
+[Contexto 5](../../assets/originals/d95aa52fceaaa4ed0e74db0ead9e8f2204b9726f02f78874b10c07f31f5b1b15.png)
+[Contexto 6](../../assets/originals/8e6b6e38c3dd393c52fbd5dd9bcc3893edb73590c85cdba11c030c696148fd0c.png)
+[Contexto 7](../../assets/originals/b9c91de457243b6dd784c38da349609d7a55a224ad01a5fca5495e83e0b96322.png)
+[Contexto 8](../../assets/originals/56d1f684e82caaf1df96f53ee9ab870ac017d2263747ea3ea2021d3c560e30ae.png)
+
