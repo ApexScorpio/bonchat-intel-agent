@@ -11717,3 +11717,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/52ff112964417cf9f557078bf1b135015c4dca633ef8e3e98e14b8e9e7aaa311.png)
 [Contexto 8](../../assets/originals/f87023194b0e665effe5c67d12d9da8ce65adfe84f3cc7d2f2b966a109104552.png)
 
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/ee3430a8f37b4b22b6337cab0635d02aef8d24f34ef25e6cd5dd55afc7999919.png)
+
+```text
+Flor, [2026.12.15 12:47]
+[ Foto ]
+
+Flor, [2026.12.15 12:47]
+Está tudo preparado. Às 20h00, ajudo os membros da equipa a comprar.
+
+Inês, [2026.12.15 12:48]
+[ Foto ]
+
+Inês, [2026.12.15 12:50]
+Não só recebi a recompensa de 50% sobre a comissão, como a minha família ainda pode usufruir de 7 dias de rendimentos do dispositivo T6, num total de quase mais de 800 USDT.
+
+Victor De Avila, [2026.12.15 12:50]
+[ Foto ]
+
+Inês, [2026.12.15 12:50]
+Olá a todos, sou a Inês. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+carina almada, [2026.12.15 12:51]
+boa tarde
+
+Rompão, [2026.12.15 12:51]
+Ola boa tarde
+
+Rui, [2026.12.15 12:52]
+Boa tarde
+
+Julia Lima, [2026.12.15 12:53]
+Olá
+
+TIMI--NO.08, [2026.12.15 12:54]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 12:54]
+🎉 As agentes Elaine e Joana, da região de Lisboa, organizaram com sucesso um encontro presencial de equipa!
+
+A comunicação cara a cara permite reforçar a confiança entre os membros, partilhar experiências e definir claramente a direção de desenvolvimento. Esperamos que mais parceiros organizem ativamente atividades presenciais, para que a equipa cresça através do intercâmbio e progrida continuamente na colaboração! 🚀
+
+Ciso, [2026.12.15 12:54]
+boa tarde
+
+jucilene, [2026.12.15 12:54]
+boa tarde
+
+diego, [2026.12.15 12:55]
+Bom-dia timi
+
+Leticia, [2026.12.15 12:55]
+Boa tarde
+
+Frank, [2026.12.15 12:55]
+boa tarde
+
+YuliaChu, [2026.12.15 12:55]
+Добрый день!
+
+Gomes, [2026.12.15 12:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f87023194b0e665effe5c67d12d9da8ce65adfe84f3cc7d2f2b966a109104552.png)
+[Contexto 2](../../assets/originals/9696557ccd99c1954576b2fff4e2ba511416e00511fd4d56696c5b065535650b.png)
+[Contexto 3](../../assets/originals/ab43e49d9a2bb5bcd55b85e0d5082417c139d7289b0f23a1e00d41d978b9fb35.png)
+[Contexto 4](../../assets/originals/be6781b8dd8924dd5ad02c7eaa06749889e590b150e826d6952ecbec8f5edafa.png)
+[Contexto 5](../../assets/originals/c9985cc29fe193941fde3c022a5d3752a9c1979a9752518f4b92802723974457.png)
+[Contexto 6](../../assets/originals/6ab22796982fe6eaef698b9b155a1ede756714c327cde811f0ab8e4d46d5c666.png)
+[Contexto 7](../../assets/originals/abee76f5679db6e8d010cddaee2baa65cf85bea59d207685afdb3eb654461f8a.png)
+[Contexto 8](../../assets/originals/ee3430a8f37b4b22b6337cab0635d02aef8d24f34ef25e6cd5dd55afc7999919.png)
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/c4cfa8265b829c5e7266d3af4e90bf3fea44b04dcaa204742f16be78ee5e39bf.png)
+
+```text
+valerio Rosario Vaz, [2026.12.15 12:37]
+[ Foto ]
+
+Inês, [2026.12.15 12:37]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 12:37]
+👏🏻👏🏻
+
+Inês, [2026.12.15 12:38]
+Ajudei a minha família a comprar o dispositivo e a juntar-se ao TIMI como parceiro TIMI, para gerar rendimentos no TIMI.
+
+nuñez, [2026.12.15 12:39]
+boa tarde
+
+Lucy MArie, [2026.12.15 12:39]
+Excelente parabéns à sua equipa por ter adicionado novos membros e você também recebeu um bónus generoso
+
+nunes, [2026.12.15 12:43]
+parabéns altamente
+
+nunes, [2026.12.15 12:43]
+crescemos todos juntos
+
+Paulinho Couto, [2026.12.15 12:43]
+[ Vídeo ]
+
+Paulinho Couto, [2026.12.15 12:43]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 12:47]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 12:47]
+🎉🎉🎉Este vídeo vai mostrar-lhe: como obter um rendimento de 2500 euros por mês ao juntar-se à TIMI? E que benefícios a empresa TIMI lhe pode trazer.
+
+Recomendamos que todos assistam atentamente ao vídeo completo para compreenderem o modo de funcionamento concreto. Só com uma compreensão plena poderão fazer a melhor escolha para vocês próprios!
+
+Flor, [2026.12.15 12:47]
+[ Foto ]
+
+Flor, [2026.12.15 12:47]
+Está tudo preparado. Às 20h00, ajudo os membros da equipa a comprar.
+
+Inês, [2026.12.15 12:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee3430a8f37b4b22b6337cab0635d02aef8d24f34ef25e6cd5dd55afc7999919.png)
+[Contexto 2](../../assets/originals/72c95cc8e40548dc6192a4c4f92a09d44470beb557cb125c7fa1ace131753e45.png)
+[Contexto 3](../../assets/originals/f94b707d170447344782c2a6515c05bc732320c9a2ff07a5137fbbc44df7d9ef.png)
+[Contexto 4](../../assets/originals/6ce89409810c7ec6addbad5bf3d2748257bf4b2dbffaa9280d9c727628a75d1e.png)
+[Contexto 5](../../assets/originals/f022cbb86e158e65897ee5dbcec08b3d463e54c517dc08280df6340fa4aff541.png)
+[Contexto 6](../../assets/originals/ef5c4cab43df36557b69e0df4e6cc73c26f8e183e2e54fe931e321272f312510.png)
+[Contexto 7](../../assets/originals/2300fb445dd5451f7d03073bb4ce1dd8a52368a1cd4f94bce6a29b0b0ad356fe.png)
+[Contexto 8](../../assets/originals/c4cfa8265b829c5e7266d3af4e90bf3fea44b04dcaa204742f16be78ee5e39bf.png)
+
