@@ -12538,3 +12538,249 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/206b4d2f68dafe8554ee410c8488b627a1f54dfadb2d953f02ea0579d75679bd.png)
 [Contexto 8](../../assets/originals/87cc4e6f780860b7c21bd17f224ee6c1ad2da83ecda464544a58c838392f7de7.png)
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/30e6857cdfb9945ac1008c1d78bae8c7218b8d2b592c70afd4a3a190327d8b02.png)
+
+```text
+Theodore, [2026.12.15 00:12]
+📢 TIMI MALL｜Aviso de compra por tempo limitado
+
+Esta atividade de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas; os produtos serão retirados antecipadamente assim que esgotarem!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+Pedimos a todos os parceiros que preparem antecipadamente os fundos de carregamento, para não perderem o horário de compra!
+
+⚠️Atenção: amanhã é o último dia — 200 vagas ao meio-dia e 200 vagas à noite.
+
+Theodore, [2026.12.15 00:13]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+
+Theodore, [2026.12.15 00:13]
+[ Vídeo ]
+
+Theodore, [2026.12.15 00:13]
+Boa notícia! Já está disponível o bónus de Natal por tempo limitado! 🎄
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima.
+Por exemplo: comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente, informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Theodore, [2026.12.15 00:31]
+[ Vídeo ]
+
+Theodore, [2026.12.15 00:31]
+📢 Aviso de reunião presencial TIMI
+
+Caros parceiros, com o crescimento contínuo da TIMI no mercado português, cada vez mais novos amigos começam a conhecer-nos e a juntar-se a nós.
+
+Convidar novos membros é apenas o primeiro passo; o mais importante é ajudá-los a compreender verdadeiramente o negócio, os produtos e o modelo de cooperação da TIMI.
+
+Espero que cada equipa organize ativamente reuniões presenciais, para que os novos membros conheçam a empresa cara a cara, troquem ideias, coloquem dúvidas, e para que todos tenham oportunidade de partilhar experiências e aprender uns com os outros.
+
+📌 Os parceiros que quiserem organizar uma reunião presencial podem contactar-me com antecedência. Ensino-vos a organizar a reunião e a preparar o conteúdo da apresentação, ajudando-vos a aprender gradualmente a organizar reuniões de forma independente.
+
+Primeiro aprende-se, só assim se consegue liderar melhor a equipa a crescer junta! 🤝🚀
+
+TIMI, [2026.12.15 10:09]
+[ Vídeo ]
+
+Albertino Costa, [2026.12.15 10:10]
+Bom dia
+
+TIMI Mall — Administrador, [2026.12.15 10:13]
+📌📌📌 Atenção, parceiros: restam 400 vagas para os ténis de desporto com benefícios da loja TIMI — 200 serão abertas hoje ao meio-dia, às 12h00. Os parceiros que pretendem comprar podem contactar agora o seu referenciador ou o assistente da loja do gestor, para os ajudar a depositar antecipadamente fundos suficientes e evitar perder o horário de compra.
+
+⚠️Atenção: faltam 2 horas para o início da compra.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:13]
+Bom dia, pessoal!
+
+TIMI, [2026.12.15 10:22]
+[ Vídeo ]
+
+TIMI, [2026.12.15 10:22]
+🚀🚀🚀O excelente agente Paulo partilha consigo o facto de já ter acumulado mais de 10000 USDT de rendimento desde que se juntou à TIMI. Podem aprender com a forma como ele ganha rendimento.
+
+Madalena, [2026.12.15 10:22]
+[ Foto ]
+
+Madalena, [2026.12.15 10:24]
+Convidei um amigo para se juntar ao TIMI e tornar-se parceiro TIMI. A recompensa da comissão de convite e a recompensa extra de 50% sobre a comissão já estão na minha conta TIMI.
+
+Madalena, [2026.12.15 10:27]
+Olá a todos, sou a Madalena. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 +  63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/87cc4e6f780860b7c21bd17f224ee6c1ad2da83ecda464544a58c838392f7de7.png)
+[Contexto 2](../../assets/originals/0087559ba77453474616715f244e88a26d36dcf08ac7c90abbcd430a61a846cc.png)
+[Contexto 3](../../assets/originals/5989dbdcc62bb563aaedc8bfa08fda9cdf6a8237d491c86e67fcdbbc4e8d17df.png)
+[Contexto 4](../../assets/originals/de05fbfaa81bfbddd2d77d200f86d76e582b087aada5a8964ec7273232502477.png)
+[Contexto 5](../../assets/originals/415b8cb0a4e477eb1f093106e6a47ba2c0e2dbe0701de25c7baae2dc20815864.png)
+[Contexto 6](../../assets/originals/25dd331d4321c17fc9b774ced17a738c99c6ba7b2e2b592289c1da2137acafc8.png)
+[Contexto 7](../../assets/originals/a27fe2b2b9c305e557ed4fcd1f390ff47bdd5d29cf5bb1ebdb17b090520e7810.png)
+[Contexto 8](../../assets/originals/30e6857cdfb9945ac1008c1d78bae8c7218b8d2b592c70afd4a3a190327d8b02.png)
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/e3de74a8c41f8720b55091e7471d28dfc09341f4da708671dfea2d08a9083d4a.png)
+
+```text
+Reginaldo, [2026.12.14 23:00]
+Nossa reunião de hoje, o Theodore reforçou que uma boa liderança passa pelo acompanhamento, apoio e desenvolvimento dos membros da equipa, destacando o empenho e a evolução profissional de Mikael e Joaquim.
+
+Foram ainda abordados os planos de expansão da TIMI em Portugal, a abertura de novos espaços comerciais e os esclarecimentos sobre a campanha da MALL, salientando a importância de uma adesão consciente, de acordo com as possibilidades financeiras de cada parceiro.
+
+Por fim, foi destacada a importância da comunicação, da partilha de informações e do envolvimento de todos para fortalecer a união e a produtividade da equipa.
+
+Rui, [2026.12.14 23:00]
+Na reunião de hoje o Theodore falou sobre a importância de ajudar os novos parceiros e acompanhar o crescimento das nossas equipas, dando o exemplo do Mikael e do Joaquim. Falou também das novas lojas que estão a ser preparadas para abrir depois do Natal e lembrou que amanhã é o último dia da campanha da TIMI Mall. É importante partilharmos experiências e ajudarmo-nos uns aos outros a crescer.
+
+Ana Silva, [2026.12.14 23:03]
+Na reunião, Theodore destacou que a liderança eficaz exige acompanhar os parceiros, partilhar conhecimento e apoiar na resolução de problemas, dando como exemplo de dedicação e crescimento interno o reconhecimento de Mikael e a promoção de Joaquim.
+Foram também abordados os planos de expansão da TIMI em Portugal, com foco na abertura de novos espaços comerciais, e esclarecida a campanha da MALL, recomendando-se que cada parceiro avalie a adesão consoante a sua capacidade financeira.
+Por fim, reforçou-se a importância de manter uma comunicação aberta, partilha de informação e participação ativa no dia a dia para fortalecer a união e a produtividade da equipa.
+O encontro focou-se em três prioridades principais: tirar partido da campanha de dezembro, apoiar o crescimento dos elementos da equipa e colaborar no desenvolvimento das lojas de experiência. Foram ainda definidos os montantes exigidos para os pedidos, fixados em 600 USDT por encomenda individual ou 1800 USDT para um conjunto de três. De acordo com as normas estabelecidas, os retornos associados são de 208 USDT por cada ordem e de 624 USDT no caso de três encomendas.
+
+Duarte, [2026.12.14 23:22]
+boa noite amigos e amigas
+
+bicicleta, [2026.12.14 23:32]
+O código já passou
+
+Muniz, [2026.12.14 23:39]
+bom
+
+Theodore, [2026.12.15 00:12]
+[ Foto ]
+
+Theodore, [2026.12.15 00:12]
+📢 TIMI MALL｜Aviso de compra por tempo limitado
+
+Esta atividade de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas; os produtos serão retirados antecipadamente assim que esgotarem!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+Pedimos a todos os parceiros que preparem antecipadamente os fundos de carregamento, para não perderem o horário de compra!
+
+⚠️Atenção: amanhã é o último dia — 200 vagas ao meio-dia e 200 vagas à noite.
+
+Theodore, [2026.12.15 00:13]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+
+Theodore, [2026.12.15 00:13]
+[ Vídeo ]
+
+Theodore, [2026.12.15 00:13]
+Boa notícia! Já está disponível o bónus de Natal por tempo limitado! 🎄
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima.
+Por exemplo: comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente, informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30e6857cdfb9945ac1008c1d78bae8c7218b8d2b592c70afd4a3a190327d8b02.png)
+[Contexto 2](../../assets/originals/e40cbe00fc1c6870e934affdf07332aed14934a06ebdf5f7acc4bde9eb7d7566.png)
+[Contexto 3](../../assets/originals/94d91c659688892fbc975211b38ff938c1bd86cb6de4161838c8aba21ebf9d2b.png)
+[Contexto 4](../../assets/originals/bcbc6bc42ba490507a7fcabe827e0a5d21c1ce853597b15b47b8e4d5fd3cb3d0.png)
+[Contexto 5](../../assets/originals/4615470209fbf8af6e0217c5461dddc22fbb317e72a3f1da86b322ebca2b3eec.png)
+[Contexto 6](../../assets/originals/01a795afece603b4c31e5550e6ea4b79c22797cac90217dca00d8392e4f23752.png)
+[Contexto 7](../../assets/originals/40d0aaf432443c29c1bb959528649a37ac9544e486178516bad52d234383243d.png)
+[Contexto 8](../../assets/originals/e3de74a8c41f8720b55091e7471d28dfc09341f4da708671dfea2d08a9083d4a.png)
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/a11c2a71f50be4bf57f271dbe8e78ab0a16c34af525e5b091d3d6573500a78c7.png)
+
+```text
+Sonia, [2026.12.14 22:40]
+[ Foto ]
+
+Sonia, [2026.12.14 22:42]
+0.44 eu ganhei os 150 $
+
+Sonia, [2026.12.14 22:43]
+Obrigada Theodore.
+
+Andreza Nascimento, [2026.12.14 22:50]
+Durante a reunião, foram abordadas várias iniciativas destinadas a reforçar a posição da TIMI em Portugal e a melhorar os resultados da equipa. Theodore destacou que um bom líder deve estar presente no percurso dos seus parceiros, partilhar os seus conhecimentos e apoiar a integração e evolução de novos elementos, promovendo assim uma equipa mais independente, organizada e focada nas metas propostas.
+
+Foi igualmente apresentada a campanha promocional, que decorrerá até 20 de dezembro, com o propósito de dar maior visibilidade ao projeto e conquistar novos participantes. Foram ainda mencionados os planos de expansão, que incluem a abertura de futuras lojas em Lisboa, Portimão, Paços de Ferreira e Madeira.
+
+Por fim, foi sublinhada a necessidade de manter uma comunicação clara, agir com transparência e garantir um acompanhamento regular das tarefas e iniciativas semanais, de forma a assegurar uma melhor colaboração e o crescimento de toda a equipa.
+
+D. Reis, [2026.12.14 22:51]
+A reunião serviu para alinhar os próximos passos para fazer crescer a Timi e atingir os 2% de quota de mercado. Entre 14 e 20 de dezembro haverá uma campanha para atrair novos membros e recuperar antigos parceiros, com mais 50% de bónus nas indicações para quem já está na rede e a possibilidade de os novos membros experimentarem equipamentos de categoria superior. Foi também reforçada a importância do apoio dos líderes e da divulgação transparente. Depois do Natal, está prevista a abertura de lojas físicas e recordar que a promoção que está a decorrer da Timi mall vai terminar amanhã 👍👍
+
+Paulo, [2026.12.14 22:56]
+Hoje o Theodore falou da abertura de novas lojas depois do Natal e recordou que a campanha da TIMI Mall termina amanhã. Falou ainda do trabalho do Mikael e do Joaquim e de como é importante dar apoio aos novos membros das nossas equipas para conseguirmos crescer juntos.
+
+rodrigo nascimento, [2026.12.14 22:57]
+Durante a reunião, Theodore salientou que liderar uma equipa vai muito além de atribuir responsabilidades, sendo fundamental acompanhar os parceiros, transmitir conhecimentos e oferecer apoio na resolução dos desafios que possam surgir. O reconhecimento de Mikael e a evolução de Joaquim para uma nova posição foram apresentados como demonstrações de empenho, dedicação e crescimento dentro da equipa.
+
+Também foram discutidos os planos para a expansão da TIMI em território português, nomeadamente a preparação da abertura de novos espaços comerciais. Além disso, foram esclarecidos alguns aspetos da campanha atualmente promovida pela MALL, reforçando-se a necessidade de cada parceiro analisar cuidadosamente a sua adesão de acordo com as suas possibilidades económicas.
+
+No final, Theodore voltou a destacar o valor de uma comunicação eficaz, da troca de informações entre todos os membros e do envolvimento contínuo nas tarefas e iniciativas diárias, contribuindo para uma equipa mais unida e produtiva.
+
+Marco, [2026.12.14 22:57]
+Na reunião de hoje o Theodore falou sobre a importância de ajudar os novos parceiros e acompanhar o crescimento das nossas equipas, dando o exemplo do Mikael e do Joaquim. Falou também das novas lojas que estão a ser preparadas para abrir depois do Natal e lembrou que amanhã é o último dia da campanha da TIMI Mall. É importante partilharmos experiências e ajudarmo-nos uns aos outros a crescer.
+
+Andre, [2026.12.14 22:59]
+A reunião destacou três pontos importantes: aproveitar a campanha de dezembro, ajudar os membros da equipa a crescer e participar no desenvolvimento das lojas de experiência. Também foram apresentados os valores necessários para as encomendas: 600 USDT para uma ordem e 1800 USDT para três. Segundo as regras indicadas, os benefícios correspondem a 208 USDT por ordem ou 624 USDT por três.
+
+Reginaldo, [2026.12.14 23:00]
+Nossa reunião de hoje, o Theodore reforçou que uma boa liderança passa pelo acompanhamento, apoio e desenvolvimento dos membros da equipa, destacando o empenho e a evolução profissional de Mikael e Joaquim.
+
+Foram ainda abordados os planos de expansão da TIMI em Portugal, a abertura de novos espaços comerciais e os esclarecimentos sobre a campanha da MALL, salientando a importância de uma adesão consciente, de acordo com as possibilidades financeiras de cada parceiro.
+
+Por fim, foi destacada a importância da comunicação, da partilha de informações e do envolvimento de todos para fortalecer a união e a produtividade da equipa.
+
+Rui, [2026.12.14 23:00]
+Na reunião de hoje o Theodore falou sobre a importância de ajudar os novos parceiros e acompanhar o crescimento das nossas equipas, dando o exemplo do Mikael e do Joaquim. Falou também das novas lojas que estão a ser preparadas para abrir depois do Natal e lembrou que amanhã é o último dia da campanha da TIMI Mall. É importante partilharmos experiências e ajudarmo-nos uns aos outros a crescer.
+
+Ana Silva, [2026.12.14 23:03]
+Na reunião, Theodore destacou que a liderança eficaz exige acompanhar os parceiros, partilhar conhecimento e apoiar na resolução de problemas, dando como exemplo de dedicação e crescimento interno o reconhecimento de Mikael e a promoção de Joaquim.
+Foram também abordados os planos de expansão da TIMI em Portugal, com foco na abertura de novos espaços comerciais, e esclarecida a campanha da MALL, recomendando-se que cada parceiro avalie a adesão consoante a sua capacidade financeira.
+Por fim, reforçou-se a importância de manter uma comunicação aberta, partilha de informação e participação ativa no dia a dia para fortalecer a união e a produtividade da equipa.
+O encontro focou-se em três prioridades principais: tirar partido da campanha de dezembro, apoiar o crescimento dos elementos da equipa e colaborar no desenvolvimento das lojas de experiência. Foram ainda definidos os montantes exigidos para os pedidos, fixados em 600 USDT por encomenda individual ou 1800 USDT para um conjunto de três. De acordo com as normas estabelecidas, os retornos associados são de 208 USDT por cada ordem e de 624 USDT no caso de três encomendas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3de74a8c41f8720b55091e7471d28dfc09341f4da708671dfea2d08a9083d4a.png)
+[Contexto 2](../../assets/originals/7cdf3596a82efb028d04a02aadf3eed8572659fa99bb1e76f2b729389073e77f.png)
+[Contexto 3](../../assets/originals/73cfe6196a85b0fd7d698ea92ed440cc13b6f871c9c88962bf6f04156faba776.png)
+[Contexto 4](../../assets/originals/cde228ea0f92d30ca725d8d4b37d0b05b98b00420cd2ca057baa10d281245423.png)
+[Contexto 5](../../assets/originals/0f4378f66c77b3f0028e0e4beeb7291dbacfa5c513ef18b32edf65de5a03d910.png)
+[Contexto 6](../../assets/originals/61ee989744693fc6b17ea3ac41b7ac65762360fc3a2bc6d5d1cd50807759e0a7.png)
+[Contexto 7](../../assets/originals/efcf7db8a1e8e3a471cba221cdb1ceb2544c91790edc20ac4ed950db51ead0f7.png)
+[Contexto 8](../../assets/originals/a11c2a71f50be4bf57f271dbe8e78ab0a16c34af525e5b091d3d6573500a78c7.png)
+
