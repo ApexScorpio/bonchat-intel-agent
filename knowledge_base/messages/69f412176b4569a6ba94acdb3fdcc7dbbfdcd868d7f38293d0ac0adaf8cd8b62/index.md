@@ -3251,3 +3251,246 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/17d8ade96d31bf500f2b0cafdf59be7bfa6aa0491cd038f00e1b4cc36597ada8.png)
 [Contexto 8](../../assets/originals/c28cde6635b1f93531c807f12e69d75bcc31e0fc5ee9afb0a0b8702e543a1909.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/9814f9fd56e96eff3bcfef7f03035d3b916e29f79fdebafb5e5a1e01ea11645b.png)
+
+```text
+carla Lima, [2026.12.15 19:58]
+boa noite
+
+Ferr.:, [2026.12.15 19:58]
+Top
+
+Mendes, [2026.12.15 19:58]
+boa noite
+
+Taty, [2026.12.15 19:58]
+presente
+
+David Gonçalves, [2026.12.15 19:59]
+Já foi publicado não sei quantas vezes para não entupir os chat com boas noites e boas tardes mas o pessoal nao percebe
+
+Braz, [2026.12.15 19:59]
+presente
+
+António, [2026.12.15 19:59]
+🎅👍
+
+Adinilson Oliveira, [2026.12.15 19:59]
+presente
+
+Nuno Soares, [2026.12.15 19:59]
+presente
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 19:59]
+Eu sou novato e não sabia... desculpa.
+
+Sandra Soares / LavyBela, [2026.12.15 19:59]
+Presente
+
+mimi, [2026.12.15 19:59]
+Presente 🥷🏽
+
+Andressa, [2026.12.15 19:59]
+Presente
+
+hamilton, [2026.12.15 19:59]
+Boa noite
+
+Angélica, [2026.12.15 19:59]
+presente
+
+Sérgio Sofia, [2026.12.15 19:59]
+presente
+
+Diana, [2026.12.15 19:59]
+Boa noite
+
+Tanabe, [2026.12.15 19:59]
+Presente aqui
+
+Ferr.:, [2026.12.15 19:59]
+Presente
+
+natalia, [2026.12.15 19:59]
+Boa noite presente
+
+Licínio Carvalho, [2026.12.15 19:59]
+presente
+
+Sandoval.meo@gmail.com, [2026.12.15 20:00]
+presente
+
+Tanabe, [2026.12.15 20:00]
+Estou aqui
+
+Sandra Serra, [2026.12.15 20:00]
+presente
+
+Monteiro, [2026.12.15 20:00]
+Boa noite
+
+Macajo, [2026.12.15 20:00]
+Presente
+
+jbezerra, [2026.12.15 20:00]
+presente.
+
+Vitória Rodrigues, [2026.12.15 20:00]
+Boa noitee
+
+Tiago, [2026.12.15 20:00]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.15 20:00]
+📌📌📌 Atenção, parceiros: a última ronda de compra dos produtos com benefícios da loja começou agora.
+
+Esta noite ainda há 200 vagas.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+mimi, [2026.12.15 20:00]
+Vamos🥷🏽🍀🍀🍀
+
+maria, [2026.12.15 20:00]
+boa noite
+
+Jessé, [2026.12.15 20:00]
+presente
+
+Bety, [2026.12.15 20:00]
+Boa noite
+
+Tiago, [2026.12.15 20:00]
+Presente
+
+Alessandro, [2026.12.15 20:00]
+ops boas
+
+teixeira, [2026.12.15 20:00]
+😃
+
+Marcia Prietsch, [2026.12.15 20:00]
+presente
+
+Kaisser, [2026.12.15 20:00]
+ÿyyyÿyyyyyyyyyyyyyyyyyyyyyyyy
+
+Rodrigo M, [2026.12.15 20:01]
+boas
+
+Magda, [2026.12.15 20:01]
+presente
+
+Nuno Cruz, [2026.12.15 20:01]
+Boa noite
+
+Teixeira, [2026.12.15 20:01]
+boas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c28cde6635b1f93531c807f12e69d75bcc31e0fc5ee9afb0a0b8702e543a1909.png)
+[Contexto 2](../../assets/originals/331ecb7952ac75f52b982e66524789dce5b5877653e68a01bdaf459c26543aab.png)
+[Contexto 3](../../assets/originals/0eb27a05be4ab23d5ddaa9c1bd4bdfc4b3fdbd105137f1a1acdb24777e90c6b0.png)
+[Contexto 4](../../assets/originals/d96485e549f6d7becde50b1280bd9672d37d7076968590a0063f3ca2daf39f97.png)
+[Contexto 5](../../assets/originals/b731c3c3dcdf20d33562becd07b948ef26fdef2ed20ed660edcd8f9e61dff9cb.png)
+[Contexto 6](../../assets/originals/03ead67d9384b1207cc4cd85ac5f670ca509896a1c79db2461d9b76b9df458cb.png)
+[Contexto 7](../../assets/originals/26ce2bcc8716d7cfeb56878f31bbc6399f80a3fa9e06fb3c26a988b2a97d19f8.png)
+[Contexto 8](../../assets/originals/9814f9fd56e96eff3bcfef7f03035d3b916e29f79fdebafb5e5a1e01ea11645b.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/4adb38c5b69e17ad85f3b84523a347a06ff328d2391dc611d9f8bbb25858920b.png)
+
+```text
+MauricioR, [2026.12.15 19:57]
+Boa tarde
+
+Repuche, [2026.12.15 19:57]
+[ Foto ]
+
+Zezinho, [2026.12.15 19:57]
+Boa noite. presente.
+
+izael de paula, [2026.12.15 19:57]
+Boa noite
+
+carrasco, [2026.12.15 19:57]
+boa noite
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 19:57]
+Boa noite família!
+
+Lino, [2026.12.15 19:58]
+✌
+
+marcilene, [2026.12.15 19:58]
+[ Foto ]
+
+Antonio Pedro, [2026.12.15 19:58]
+boa noite
+
+Alexandro, [2026.12.15 19:58]
+boa tarde
+
+mimi, [2026.12.15 19:58]
+[ Foto ]
+
+Stephanie, [2026.12.15 19:58]
+boa noite
+
+Túlio Vaz, [2026.12.15 19:58]
+[ Vídeo ]
+
+Túlio Vaz, [2026.12.15 19:58]
+[ Vídeo ]
+
+Leandro, [2026.12.15 19:58]
+Boa tarde
+
+mimi, [2026.12.15 19:58]
+[ Foto ]
+
+carla Lima, [2026.12.15 19:58]
+boa noite
+
+Ferr.:, [2026.12.15 19:58]
+Top
+
+Mendes, [2026.12.15 19:58]
+boa noite
+
+Taty, [2026.12.15 19:58]
+presente
+
+David Gonçalves, [2026.12.15 19:59]
+Já foi publicado não sei quantas vezes para não entupir os chat com boas noites e boas tardes mas o pessoal nao percebe
+
+Braz, [2026.12.15 19:59]
+presente
+
+António, [2026.12.15 19:59]
+🎅👍
+
+Adinilson Oliveira, [2026.12.15 19:59]
+presente
+
+Nuno Soares, [2026.12.15 19:59]
+presente
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 19:59]
+Eu sou novato e não sabia... desculpa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9814f9fd56e96eff3bcfef7f03035d3b916e29f79fdebafb5e5a1e01ea11645b.png)
+[Contexto 2](../../assets/originals/d5c6885fcbf4674b22c0e0ade566161a68172b681656e807a5fe9c32b1891c80.png)
+[Contexto 3](../../assets/originals/bdeb43d7720982e8b2636c007f0a793a05476d7e3181f749c95721aefbc965bc.png)
+[Contexto 4](../../assets/originals/b96a206ecfd2495489fe7e6537b7a6f963efce2c1052173aa80033400e4e74c6.png)
+[Contexto 5](../../assets/originals/8123e52a9705066a3e42fd7509e6491bb547df869f5008e3161574fc41420f7d.png)
+[Contexto 6](../../assets/originals/a3020e504a83081a93078274abbce90e8ed920edd1039fc9d4d43a3bf62a6b2f.png)
+[Contexto 7](../../assets/originals/903b38d4d4aa45de4eebcf7bb9d0acee14c17f5e90e6de5e04cb6647e489d771.png)
+[Contexto 8](../../assets/originals/4adb38c5b69e17ad85f3b84523a347a06ff328d2391dc611d9f8bbb25858920b.png)
+
