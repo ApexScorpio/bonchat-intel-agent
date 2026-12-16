@@ -4941,3 +4941,299 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dfff1bdfcae140df75973928e1337294c26920d3daca3b14fc0c093033661da7.png)
 [Contexto 8](../../assets/originals/ccd71c9cf1598f4f1193fc50ecaff3ec516418d0f646afa08474b3d584db09c7.png)
 
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/d054d5965787041b399aef40f0402bc2a8ddb96e122e040c0612623ef4a8f894.png)
+
+```text
+keily, [2026.12.15 21:17]
+Carne, frango e peixe
+
+Alexandra Salvador, [2026.12.15 21:17]
+bom bife 😊😊😚😚
+
+Nunes, [2026.12.15 21:17]
+picanha
+
+Ricardo, [2026.12.15 21:17]
+bacalhau
+
+Daniela, [2026.12.15 21:17]
+marisco
+
+Dias, [2026.12.15 21:17]
+tudo
+
+Rodrigo Carvalho, [2026.12.15 21:17]
+Boa 😅👏🏻👏🏻👏🏻
+
+keily, [2026.12.15 21:17]
+😂😂
+
+Arlinda, [2026.12.15 21:17]
+banana pau .com peixe grelhado
+
+PC Cosmetics - Paula Cristina, [2026.12.15 21:17]
+churrasco
+
+Luiz, [2026.12.15 21:17]
+tudo
+
+Vanessa Cardoso, [2026.12.15 21:17]
+marisco
+
+Simão, [2026.12.15 21:17]
+francesinha
+
+Williams, [2026.12.15 21:17]
+[ Foto ]
+
+Mena, [2026.12.15 21:17]
+de tudo um pouco
+
+Andrei Marjineanu, [2026.12.15 21:17]
+carne
+
+Ricardo, [2026.12.15 21:17]
+Doces
+
+Agnalda, [2026.12.15 21:17]
+picanha
+
+Jessica, [2026.12.15 21:17]
+churrasco
+
+Ketiene, [2026.12.15 21:17]
+Marisco
+
+Vanessa Cardoso, [2026.12.15 21:17]
+Buffett
+
+maria quintinhas, [2026.12.15 21:17]
+bacalhao
+
+Mendes, [2026.12.15 21:17]
+chanfana
+
+Lopes, [2026.12.15 21:17]
+polvo á lagareiro
+
+Gênero da Cruz, [2026.12.15 21:17]
+👏👏👏
+
+Vânia, [2026.12.15 21:17]
+churrasco
+
+Diogo Castanheira, [2026.12.15 21:17]
+o Theodore organiza e escolhe o restaurante que vamos todos lá  conhece-lo
+
+Andreia Lima, [2026.12.15 21:17]
+Um bom chinês
+
+seven, [2026.12.15 21:17]
+marisco e borrego
+
+Richar, [2026.12.15 21:17]
+un espectáculo
+
+Reginaldo, [2026.12.15 21:17]
+Churrasco
+
+Licínio Carvalho, [2026.12.15 21:17]
+tbm gosto de cabrito
+
+Fernando, [2026.12.15 21:17]
+Concordo com a Mariana.
+
+Filipe, [2026.12.15 21:17]
+chocolate
+
+Silvia Marjineanu, [2026.12.15 21:17]
+peixe
+
+Theodore, [2026.12.15 21:17]
+😄😄
+
+Andreia Lima, [2026.12.15 21:17]
+rodízio
+
+Maria jose, [2026.12.15 21:17]
+tabua de carnes grelhada
+
+Edgar Afonso, [2026.12.15 21:17]
+tudo
+
+Zuleica, [2026.12.15 21:17]
+Rodízio de carne
+
+P4dilha01, [2026.12.15 21:17]
+comida
+
+Elisângela Gonçalves, [2026.12.15 21:17]
+panetone
+
+Natércia, [2026.12.15 21:17]
+Bacalhau
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ccc5eccdf9be2376920b1c45ff461eb2024a21c7bcb94b668d1f06d2852ed465.png)
+[Contexto 2](../../assets/originals/6f0fdcf01bbecc632f75602667d6aab03fb4dfb36d62d15246ff19b1e2845d7c.png)
+[Contexto 3](../../assets/originals/e7dbf64744e6408838ae8e39d7244ccc18171c742e30e96c9069e8e4854cf755.png)
+[Contexto 4](../../assets/originals/a895ebc08f925874da0de3c9f1688d7d498ec1aaab7f09fc441a29e509ef478b.png)
+[Contexto 5](../../assets/originals/a0ef27ba7a9a1e81b93457a5fe989dde8721fc8d1060a67713b4f5e0be4981eb.png)
+[Contexto 6](../../assets/originals/1d057dd68dc8086039be39ea839252cf1dad4b24cf21e2290e1354dd54b05539.png)
+[Contexto 7](../../assets/originals/2d4b9be067d90557933298498616fbbbc5a296ae75e9b84f51207f1b9b4f1aae.png)
+[Contexto 8](../../assets/originals/d054d5965787041b399aef40f0402bc2a8ddb96e122e040c0612623ef4a8f894.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/89dbfe0cc8d22d111531c80b77d448bef248321af0de6e589c552f7fb6a148f6.png)
+
+```text
+Ivanete, [2026.12.15 21:16]
+todas as comidas
+
+mimi, [2026.12.15 21:16]
+🍲
+
+Williams, [2026.12.15 21:16]
+hallaca
+
+Sandra sousa, [2026.12.15 21:16]
+churrasco e cerveja
+
+Paulo, [2026.12.15 21:16]
+Marisco
+
+Marisa, [2026.12.15 21:16]
+ratatouill
+
+Regina Marcelo, [2026.12.15 21:16]
+Bacalhau
+
+Patrício, [2026.12.15 21:16]
+Bacalhau
+
+keily, [2026.12.15 21:16]
+Tudo 😂
+
+Alexandra Salvador, [2026.12.15 21:16]
+gostava de conhecer ou pessoalmente o Theodore
+
+Schulthza Gomes, [2026.12.15 21:16]
+Bacalhau
+
+joao pedro, [2026.12.15 21:16]
+carne
+
+Delfina, [2026.12.15 21:16]
+Choco grelhado
+
+maria quintinhas, [2026.12.15 21:16]
+churrasco
+
+Micaela.Costa, [2026.12.15 21:16]
+marisco
+
+Dennis Adones, [2026.12.15 21:16]
+Churrasco
+
+Miguel, [2026.12.15 21:16]
+bacalhau
+
+MNEVES, [2026.12.15 21:16]
+a presença de todos para estarmos presentes como familia timi acima de tudo
+
+Bruna, [2026.12.15 21:16]
+Mariscada
+
+Vady, [2026.12.15 21:16]
+Peru assado
+
+Paula Ferreira, [2026.12.15 21:16]
+Bacalhau cozido
+
+Juvenil, [2026.12.15 21:16]
+rodízio de carnes ( churrascaria)
+
+Maksym, [2026.12.15 21:16]
+grilhados
+
+Gualter, [2026.12.15 21:16]
+Polvo
+
+Ligia, [2026.12.15 21:16]
+marisco
+
+Gicu, [2026.12.15 21:16]
+carne
+
+Gênero da Cruz, [2026.12.15 21:16]
+batata
+
+Ilto, [2026.12.15 21:16]
+bacalhau
+
+Odália, [2026.12.15 21:16]
+Gosto de cabrito
+
+Loução, [2026.12.15 21:17]
+polvo
+
+Zânia, [2026.12.15 21:17]
+pizza
+
+seven, [2026.12.15 21:17]
+era top
+
+laudylene, [2026.12.15 21:17]
+sushi
+
+Elena Marjineanu, [2026.12.15 21:17]
+carne
+
+keily, [2026.12.15 21:17]
+Carne, frango e peixe
+
+Alexandra Salvador, [2026.12.15 21:17]
+bom bife 😊😊😚😚
+
+Nunes, [2026.12.15 21:17]
+picanha
+
+Ricardo, [2026.12.15 21:17]
+bacalhau
+
+Daniela, [2026.12.15 21:17]
+marisco
+
+Dias, [2026.12.15 21:17]
+tudo
+
+Rodrigo Carvalho, [2026.12.15 21:17]
+Boa 😅👏🏻👏🏻👏🏻
+
+keily, [2026.12.15 21:17]
+😂😂
+
+Arlinda, [2026.12.15 21:17]
+banana pau .com peixe grelhado
+
+PC Cosmetics - Paula Cristina, [2026.12.15 21:17]
+churrasco
+
+Luiz, [2026.12.15 21:17]
+tudo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d054d5965787041b399aef40f0402bc2a8ddb96e122e040c0612623ef4a8f894.png)
+[Contexto 2](../../assets/originals/84f18bd039cf82c9919a7427603a5d66c364285de5ce0e55cf1a692d40df9456.png)
+[Contexto 3](../../assets/originals/215926ffc7b117d601fb8a4e4c9c2b0af9b289924a567dbac4ed969a2497406d.png)
+[Contexto 4](../../assets/originals/6c6c30ce051e9587fff7d66fdbe641ae8f973747da0e5bc05910096b574d5aae.png)
+[Contexto 5](../../assets/originals/33260716507c0c536df231b0dfce831b79f79c49ce7ef6086b7e60bb4e1afdda.png)
+[Contexto 6](../../assets/originals/9405ae1decc0ab1529be78219675fcf84db6a78adaa8aba5c33482425dbbf2de.png)
+[Contexto 7](../../assets/originals/c1a42012d43c5b3aac75a941be2446b4ae237b9a46f8d62fba30fd054acd7ceb.png)
+[Contexto 8](../../assets/originals/89dbfe0cc8d22d111531c80b77d448bef248321af0de6e589c552f7fb6a148f6.png)
+
