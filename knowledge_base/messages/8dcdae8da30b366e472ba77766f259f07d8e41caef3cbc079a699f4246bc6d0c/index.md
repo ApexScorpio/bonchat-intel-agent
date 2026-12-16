@@ -3945,3 +3945,130 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ade2abfd8a4e0e14e8c442f6557d8abc9cc9bdcd235465bba6e1f3f423ab69f7.png)
 [Contexto 8](../../assets/originals/a8176a2145eacf0f0c96c22280eb3d52d7989b9426a43d1592f86a94b0a99ccb.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/7dc3f3afb8dba3921b39e82fa04e2896100314685b3b246cbc19f42bfb44ac01.png)
+
+```text
+Elis, [2026.12.15 21:24]
+[ Foto ]
+
+João Montes, [2026.12.15 21:24]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.15 21:24]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.15 21:24]
+[ Foto ]
+
+Sónia Santos, [2026.12.15 21:24]
+ja organizei antes do natal
+
+ em casa
+
+Gicu, [2026.12.15 21:24]
+vou organizar
+
+Neuza Alexandra, [2026.12.15 21:24]
+[ Foto ]
+
+Theodore, [2026.12.15 21:25]
+[ Foto ]
+
+Anna Sofia, [2026.12.15 21:25]
+sim
+
+Daisy, [2026.12.15 21:25]
+[ Foto ]
+
+Odália, [2026.12.15 21:25]
+Vou organizar u. A jantar com amigos
+
+Eduardo Pita, [2026.12.15 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e57175ef163eb2a4865453c4393dae965498905cdbb3d6c43c1b47b123605c01.png)
+[Contexto 2](../../assets/originals/b80ded1fa955aeb1dcb9a01ac6af8d4aa187a0372ddb13b4406d9e7144aef00d.png)
+[Contexto 3](../../assets/originals/5929958512a8acd73998e1dce2d1ad897a6522a018dd4e71aab3bcd1d0a87d8f.png)
+[Contexto 4](../../assets/originals/c9f568b722c77acafc0cc6b26b3bea1e23f056d9920d3321ffd57c089f49a882.png)
+[Contexto 5](../../assets/originals/e667c0aac06f650189b5fefaa7f23a1af0d25c6a501bc487669290488bcac055.png)
+[Contexto 6](../../assets/originals/e18ed42024c17a68382e77db8fbf1272976a94710553793c47373f8d080e89ca.png)
+[Contexto 7](../../assets/originals/13543014a540004d54fe3170b34102fdc9ea61732bb0fb4e88fad3fef46460f6.png)
+[Contexto 8](../../assets/originals/7dc3f3afb8dba3921b39e82fa04e2896100314685b3b246cbc19f42bfb44ac01.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/410363df089fe744fb48cff5b912b87d86150554ae319ebdaaf33e6a90bc0bcb.png)
+
+```text
+Erick, [2026.12.15 21:24]
+[ Foto ]
+
+mychel, [2026.12.15 21:24]
+Boa
+
+Ivanete, [2026.12.15 21:24]
+ja
+
+ANGELINA GOMEZ, [2026.12.15 21:24]
+Nosso almoço é o 22
+
+catia, [2026.12.15 21:24]
+vou organizar ainda antes do natal
+
+Esteves, [2026.12.15 21:24]
+este sábado já vou ajudar o L1 a fazer um almoço
+
+Zânia, [2026.12.15 21:24]
+nãõ
+
+Elena Marjineanu, [2026.12.15 21:24]
+vou tentar
+
+alan, [2026.12.15 21:24]
+JA
+
+SiriusBar, [2026.12.15 21:24]
+O jantar de Natal terá a presença de parceiros, e outros possíveis.. 🙏
+
+Mendes, [2026.12.15 21:24]
+contém comigo
+
+Luiz, [2026.12.15 21:24]
+sim
+
+Jhonatan, [2026.12.15 21:24]
+[ Foto ]
+
+heliodoro, [2026.12.15 21:24]
+vou organizar
+
+MORETTO, [2026.12.15 21:24]
+Vcs taum muito amostradinuhs rss
+
+Theodore, [2026.12.15 21:24]
+Esta fotografia precisa de uma lupa.
+
+Elis, [2026.12.15 21:24]
+[ Foto ]
+
+João Montes, [2026.12.15 21:24]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.15 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7dc3f3afb8dba3921b39e82fa04e2896100314685b3b246cbc19f42bfb44ac01.png)
+[Contexto 2](../../assets/originals/de95a06d8c47bdf670791b9e34a3e176b2778106f82b5920f75e1fe47be1b333.png)
+[Contexto 3](../../assets/originals/652b213670acf6f0cef53b83bafaa980234b8aa3ae1814c33e82ed7a5bf5cf22.png)
+[Contexto 4](../../assets/originals/e6f2c315063ee457bce66423d177867eaab730fcaaabf8bde26ccfe2ef034e46.png)
+[Contexto 5](../../assets/originals/b478af8977e5aebc5afcd4179efa59add01a6795dfdbdfd7cac66a10c273b322.png)
+[Contexto 6](../../assets/originals/7a01a5b00bf6995fb2d1fd38faee5265272d5b2997ba0dac70699f5e0bad497b.png)
+[Contexto 7](../../assets/originals/8aa33aa9e1fe01e612508145c7b39733967dd2cdd87d82122c97cffa02793045.png)
+[Contexto 8](../../assets/originals/410363df089fe744fb48cff5b912b87d86150554ae319ebdaaf33e6a90bc0bcb.png)
+
