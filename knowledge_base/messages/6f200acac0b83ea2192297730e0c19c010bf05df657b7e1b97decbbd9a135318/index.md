@@ -1070,3 +1070,213 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/de650b2d667e2248d390df7721d8df1537c4421637d86f2bcf1125e004ef72ab.png)
 [Contexto 8](../../assets/originals/585e2498e3cd2196a068abc43c1d7f9794e1cb941c908bdb93bdceac5b022f08.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/345e45058ade8a595686bbe5aaa13ed04383fe3b8edafda2ff7202be9bcf3221.png)
+
+```text
+Daisy, [2026.12.15 21:41]
+Parabéns 🥳
+
+Silvia Marjineanu, [2026.12.15 21:41]
+acho que os pontos e melhor😊
+
+Marlon Domingues, [2026.12.15 21:41]
+muita gente pegando o código
+
+Sara Santos, [2026.12.15 21:41]
+obrigado
+
+Vargas, [2026.12.15 21:41]
+obg 0,55
+
+melo, [2026.12.15 21:41]
+[ Foto ]
+
+Alessandro, [2026.12.15 21:41]
+final 0.29 ganha o que?
+
+Claudia, [2026.12.15 21:41]
+otima reunião
+
+Adaisa, [2026.12.15 21:41]
+obrigado Theodore pela reunião foi excelente
+
+Theodore, [2026.12.15 21:41]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.15 21:41]
+kkkkkkk
+
+Jorgedias, [2026.12.15 21:41]
+[ Foto ]
+
+Xinha, [2026.12.15 21:42]
+amanhã lavo as ver se corre melhor
+
+Anna Sofia, [2026.12.15 21:42]
+um parabéns 🤣🤣🤣
+
+Alessandro, [2026.12.15 21:42]
+obrigado boa reunião
+
+Aliona, [2026.12.15 21:42]
+Obrigada Theodore pêlo reunião
+
+Amaral, [2026.12.15 21:42]
+Esgotado
+
+Paulo Ramalho, [2026.12.15 21:42]
+0.01
+
+Denis Cabral, [2026.12.15 21:42]
+Quase sempre é assim.🤤🫩
+
+Vargas, [2026.12.15 21:42]
+obg Theadoro 👍🏻🤌🏻🤌🏻🤌🏻
+
+Luísa Montenegro, [2026.12.15 21:42]
+obrigada pela reunião
+
+Reginaldo, [2026.12.15 21:42]
+obrigado pela reuniao Theodore
+
+barata, [2026.12.15 21:42]
+Caramba!!! Saio lancei 1 min e já estava esgotado 🥲🥲☹️
+
+Theodore, [2026.12.15 21:42]
+[ Foto ]
+
+Suely Domingues, [2026.12.15 21:42]
+Parabéns Vady
+
+jorge ssntos, [2026.12.15 21:42]
+alô  boas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/585e2498e3cd2196a068abc43c1d7f9794e1cb941c908bdb93bdceac5b022f08.png)
+[Contexto 2](../../assets/originals/d89074ef333925ad8cdb5f09bbf3f48d0b648e109f1ba1fa635e27eda5cf4c11.png)
+[Contexto 3](../../assets/originals/3e37af98c520bfb39ea4ddf7406c72d605ba056ca7900efd99424f2d3df21845.png)
+[Contexto 4](../../assets/originals/c4acb52281f51909e0d7583f3ad6115241e7aa66258644a239b2c4026688568e.png)
+[Contexto 5](../../assets/originals/66084255225fd78265de8f48b16ff4656b529db242d6b1c2941550d6de0017b9.png)
+[Contexto 6](../../assets/originals/fa66e2855a50604d402ec996022a07a283c7d0231cb938e075787d23ef633f11.png)
+[Contexto 7](../../assets/originals/aab63c46dda7cac05af08df1c6cf3a852b0bbd1f8872cc9b31de8ecb4dfa1a00.png)
+[Contexto 8](../../assets/originals/345e45058ade8a595686bbe5aaa13ed04383fe3b8edafda2ff7202be9bcf3221.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/fe8d1a038fd1cd461c714dda651f0d81f58fef99d9b97a38afd9906ca933ea8a.png)
+
+```text
+Eduardo Pita, [2026.12.15 21:41]
+0.51
+
+agomedes, [2026.12.15 21:41]
+muito rapido hj
+
+Cido, [2026.12.15 21:41]
+0.09
+
+António Matias, [2026.12.15 21:41]
+obrigado e boa noite a todos
+
+Suely Domingues, [2026.12.15 21:41]
+obrigado Theodore reunião ótima
+
+Denis Cabral, [2026.12.15 21:41]
+😱🤑 0,06‼️🤑😝 Obrigado!
+
+Fernanda, [2026.12.15 21:41]
+isto é  gozo tambem nem segundo ja esta esgostado
+
+Sandra sousa, [2026.12.15 21:41]
+boa noite a todos
+
+Williams, [2026.12.15 21:41]
+obrigado  pela reunião
+
+Helenice, [2026.12.15 21:41]
+😂😂😂
+
+agomedes, [2026.12.15 21:41]
+deu tempo nem colocar
+
+barata, [2026.12.15 21:41]
+Esgotado
+
+Ligia, [2026.12.15 21:41]
+0.51
+
+cabeça, [2026.12.15 21:41]
+esgotou
+
+Agnalda, [2026.12.15 21:41]
+go
+
+Alicia, [2026.12.15 21:41]
+Obrigada
+
+Joel ferros, [2026.12.15 21:41]
+boa reunião
+
+lauri, [2026.12.15 21:41]
+obrigada pela reunião Theodore
+
+Anna Sofia, [2026.12.15 21:41]
+pior foi eu 92😭
+
+melo, [2026.12.15 21:41]
+0.6 obrigado 😊
+
+Aliona, [2026.12.15 21:41]
+0.96
+
+seven, [2026.12.15 21:41]
+até amanhã langores
+
+lucio, [2026.12.15 21:41]
+fogo foi um flash
+
+Sara Santos, [2026.12.15 21:41]
+obrigado Sr.Theodore pela reunião, mas não consegui resgatar
+
+Aguiar, [2026.12.15 21:41]
+Obrigada pela reunião 
+boa noite
+
+Cláudia, [2026.12.15 21:41]
+0,12 Obrigada
+
+Vady, [2026.12.15 21:41]
+[ Foto ]
+
+Daisy, [2026.12.15 21:41]
+Parabéns 🥳
+
+Silvia Marjineanu, [2026.12.15 21:41]
+acho que os pontos e melhor😊
+
+Marlon Domingues, [2026.12.15 21:41]
+muita gente pegando o código
+
+Sara Santos, [2026.12.15 21:41]
+obrigado
+
+Vargas, [2026.12.15 21:41]
+obg 0,55
+
+melo, [2026.12.15 21:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6418ad3c4cb66c38512a7b143ce4fbc9262ec37b34f1ea175a4e106633c9fea.png)
+[Contexto 2](../../assets/originals/2f69eaa54865d287fb4c70bdee64e9d7a0da55c0f3511f154aab2ce127b50279.png)
+[Contexto 3](../../assets/originals/843b976fc82d5a5f7d6e3a18c2cca93e9ee6ede5c3f5614c234e90a86d179c76.png)
+[Contexto 4](../../assets/originals/fa0708d6c36102364948beecdfe3c4d70185e9db39872b98a51c1cdcd0773652.png)
+[Contexto 5](../../assets/originals/9f311445bf062a12e39652ae7ba0fe08c89e168a1e008a93a6f05f5f4fd246f7.png)
+[Contexto 6](../../assets/originals/5b5469ef9499f85fbef21bc3db4e936d1bdc3e604183540048b397dcff17800e.png)
+[Contexto 7](../../assets/originals/29951c6a715fc4f69eb59e3177d3fd464a8df7e5088a0d03ea90c97e0368b61b.png)
+[Contexto 8](../../assets/originals/fe8d1a038fd1cd461c714dda651f0d81f58fef99d9b97a38afd9906ca933ea8a.png)
+
