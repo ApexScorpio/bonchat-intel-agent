@@ -4704,3 +4704,240 @@ Nuno Ferreira TIMI, [2026.12.15 21:23]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/04a7c8b1ab456b07cac118016872cbce34bb0d4f2b80fdf909559604d625544f.png)
 
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/e8677317400c4f4520dec656433a41fdc01dc9c33bd99986665634612b93eb57.png)
+
+```text
+Paula Ferreira, [2026.12.15 21:23]
+[ Foto ]
+
+Paula Ferreira, [2026.12.15 21:23]
+[ Foto ]
+
+Paula Ferreira, [2026.12.15 21:23]
+[ Foto ]
+
+Mendonca, [2026.12.15 21:23]
+ainda não
+
+PC Cosmetics - Paula Cristina, [2026.12.15 21:23]
+ainda não
+
+António Matias, [2026.12.15 21:23]
+ainda não
+
+paulo h, [2026.12.15 21:23]
+Meu líder theodore
+
+Sara Santos, [2026.12.15 21:23]
+ok
+
+Nuno Ferreira TIMI, [2026.12.15 21:23]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.15 21:23]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.15 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04a7c8b1ab456b07cac118016872cbce34bb0d4f2b80fdf909559604d625544f.png)
+[Contexto 2](../../assets/originals/583065d2058f097087cb7d0279ccb28a58d7692c5e376f705285ced185cb093d.png)
+[Contexto 3](../../assets/originals/b5d5c05e38dcd152d462d13793f99f62b378cd0731d34410712359d67c816bf0.png)
+[Contexto 4](../../assets/originals/0d5404b5d8942842cda89a25054077464ed800d4e5577983f61294463d8dd4fa.png)
+[Contexto 5](../../assets/originals/52de90d72125cb19978f9729a01127a2fcc40b4b0336217139655231521a9d83.png)
+[Contexto 6](../../assets/originals/a2fa6d5f95bbc81c7d679408b82d9ab329d82b37fdfe3b7f7e0367b5e90cc08d.png)
+[Contexto 7](../../assets/originals/4f11e338f498cc25f9b1fd6f9f14a802a87702f8f70e83453be445ca7d73492a.png)
+[Contexto 8](../../assets/originals/e8677317400c4f4520dec656433a41fdc01dc9c33bd99986665634612b93eb57.png)
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/238dc49e26e7e4805b9ff43ad9a3400fd0a8e2fc85a16f7702cb961b2c979cc4.png)
+
+```text
+Theodore, [2026.12.15 21:22]
+[ Foto ]
+
+paulo h, [2026.12.15 21:23]
+Sim theodore
+
+Rosilene, [2026.12.15 21:23]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.15 21:23]
+🤣🤣🤣🤣
+
+irina, [2026.12.15 21:23]
+vou organizar
+
+Joana, [2026.12.15 21:23]
+ainda não
+
+armelys, [2026.12.15 21:23]
+🤣
+
+jhordan, [2026.12.15 21:23]
+Ok
+
+paulo h, [2026.12.15 21:23]
+Vamos organizar
+
+Vargas, [2026.12.15 21:23]
+[ Foto ]
+
+Lorenzo, [2026.12.15 21:23]
+ok
+
+Sara Santos, [2026.12.15 21:23]
+pk
+
+Joana, [2026.12.15 21:23]
+ja
+
+Alberto, [2026.12.15 21:23]
+vamos jantar equipa
+
+serrano, [2026.12.15 21:23]
+uauuu
+
+Carlos, [2026.12.15 21:23]
+ainda não
+
+Paula Ferreira, [2026.12.15 21:23]
+[ Foto ]
+
+Paula Ferreira, [2026.12.15 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b57ea30f6940f45483c14b704464f72392cac411f0ce5c93fcee2f4e7fa72227.png)
+[Contexto 2](../../assets/originals/a427bb0e0370b215c80e6398db889aa4dd2099c0500badb126d937fd5d74a87c.png)
+[Contexto 3](../../assets/originals/6af702ff39416b18bc0645968b2952ae6667cdae0c0df904a620f313bf3e693f.png)
+[Contexto 4](../../assets/originals/9af69d87557d278c935938e417f8663d1fa158ce558fe6ce8eec68c7b50debf7.png)
+[Contexto 5](../../assets/originals/5f3fad669bc059810cfb5800f6b8405bc2c23e045fc4ac552189eca861694f8d.png)
+[Contexto 6](../../assets/originals/be9ae44aff018ff075ac3cb3ab3f0eadbc7ba1cdcaf960562f600146836c4e36.png)
+[Contexto 7](../../assets/originals/1b2d8985fbbeee7ed571b89001377fded3617e958c6711afd66dffa993eca44a.png)
+[Contexto 8](../../assets/originals/238dc49e26e7e4805b9ff43ad9a3400fd0a8e2fc85a16f7702cb961b2c979cc4.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/ccd71c9cf1598f4f1193fc50ecaff3ec516418d0f646afa08474b3d584db09c7.png)
+
+```text
+Fernando, [2026.12.15 21:17]
+Concordo com a Mariana.
+
+Filipe, [2026.12.15 21:17]
+chocolate
+
+Silvia Marjineanu, [2026.12.15 21:17]
+peixe
+
+Theodore, [2026.12.15 21:17]
+😄😄
+
+Andreia Lima, [2026.12.15 21:17]
+rodízio
+
+Maria jose, [2026.12.15 21:17]
+tabua de carnes grelhada
+
+Edgar Afonso, [2026.12.15 21:17]
+tudo
+
+Zuleica, [2026.12.15 21:17]
+Rodízio de carne
+
+P4dilha01, [2026.12.15 21:17]
+comida
+
+Elisângela Gonçalves, [2026.12.15 21:17]
+panetone
+
+Natércia, [2026.12.15 21:17]
+Bacalhau
+
+mimi, [2026.12.15 21:17]
+Alll
+
+Dulce, [2026.12.15 21:17]
+Bacalhau
+
+Maria Soares, [2026.12.15 21:17]
+uma boa posta Mirandesa
+
+rodrigo nascimento, [2026.12.15 21:17]
+comida boa, churrasco
+
+correia, [2026.12.15 21:17]
+Pizza
+
+Erick, [2026.12.15 21:17]
+Rodízio
+
+Aliona, [2026.12.15 21:17]
+Eu também gostava de conhecer o Theodore
+
+Alessandro, [2026.12.15 21:17]
+churrasco com ukal
+
+Tatss, [2026.12.15 21:17]
+Tudo menos bolo rei
+
+Theodore, [2026.12.15 21:17]
+Vocês estão a deixar-me com água na boca.
+
+Theodore, [2026.12.15 21:18]
+Claro que, além de comer, também espero que todos aproveitem esta oportunidade para conhecer mais parceiros.
+
+Theodore, [2026.12.15 21:18]
+Normalmente, todos podem vir de regiões diferentes e ter experiências de trabalho e de vida diferentes.
+
+Theodore, [2026.12.15 21:19]
+Quando estiverem juntos, podem falar das coisas engraçadas que aconteceram recentemente, partilhar as vossas experiências e também falar dos novos planos para o próximo ano.
+
+Theodore, [2026.12.15 21:19]
+Sempre achei que o melhor estado de uma equipa é este: ser-se sério e responsável quando se trabalha, e conseguir estar descontraído e feliz quando se está junto.
+
+Theodore, [2026.12.15 21:19]
+Não é preciso que, todos os dias que nos vemos, só se fale de trabalho; também deve haver alguma conversa sobre a vida.
+
+Theodore, [2026.12.15 21:20]
+Por exemplo: uma pessoa está deitada em casa a mexer no telemóvel e um amigo pergunta-lhe: "O restaurante aqui em baixo fica só a dois minutos da tua casa, porque é que não sais para comer?" Ela responde: "É longe demais, não me apetece mexer-me." O amigo pergunta outra vez: "Então porque é que passas horas todos os dias a mexer no telemóvel?" Ela ri-se e diz: "É que o telemóvel está perto de mim!" Haha!
+
+Theodore, [2026.12.15 21:21]
+Espero que todos não se deixem ficar presos a este estado.
+
+Theodore, [2026.12.15 21:22]
+Os parceiros que já organizaram jantares podem enviar uma fotografia vossa para mostrar a todos. Deixem-me ver quantos membros ainda não participaram em nenhum jantar.
+
+Theodore, [2026.12.15 21:22]
+[ Foto ]
+
+paulo h, [2026.12.15 21:23]
+Sim theodore
+
+Rosilene, [2026.12.15 21:23]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.15 21:23]
+🤣🤣🤣🤣
+
+irina, [2026.12.15 21:23]
+vou organizar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66f02b8c9929e0d5c89b12fb355e670de6bfa89ae8bbb96ceb391db9acd8a64a.png)
+[Contexto 2](../../assets/originals/3a8bd68ea89b199cbdf34676dd42216d352d9630c04d431f4f885a7679ea60d0.png)
+[Contexto 3](../../assets/originals/fe0aa21b328be532e198b82cc9690167102ea9963ce2a61f2d73041457019642.png)
+[Contexto 4](../../assets/originals/c19c753a19ea693fecdccc47848819f776ad3d60e3acab97a0fcdb4af095aacf.png)
+[Contexto 5](../../assets/originals/491beefafc4b2f8d0311230baf7b28a366cbf5c4281ad6f4f624bcd86bbce9a0.png)
+[Contexto 6](../../assets/originals/7847dbda8de2647772f7de85a8d73eb41d5bf0441cde25849ad05f9432fcff30.png)
+[Contexto 7](../../assets/originals/dfff1bdfcae140df75973928e1337294c26920d3daca3b14fc0c093033661da7.png)
+[Contexto 8](../../assets/originals/ccd71c9cf1598f4f1193fc50ecaff3ec516418d0f646afa08474b3d584db09c7.png)
+
