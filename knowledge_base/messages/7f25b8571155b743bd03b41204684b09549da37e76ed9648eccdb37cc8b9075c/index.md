@@ -1105,3 +1105,184 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3c003e3dc254d10e99e2816dcd90451fbdea693efd96016017f23b9516f9ee81.png)
 [Contexto 8](../../assets/originals/9ae949b40c1f296e3cdf1d88f2be0eb671ae5e293cccb1b7bb6296d06b2086ce.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/be87685479650e76f3ab56e0bc5e7d852bffad70856b209bffa3dba20f20f812.png)
+
+```text
+Vailavai, [2026.12.15 18:37]
+Agora o processo é o mesmo
+
+TIMI Mall — Administrador, [2026.12.15 18:39]
+@Vailavai/PADRINHO    ❤️❤️
+
+TIMI Mall — Administrador, [2026.12.15 18:39]
+🎉 Agradecemos ao parceiro Vailavai/PADRINHO pela participação ativa de sempre nas interações do grupo, por ajudar proativamente os outros parceiros a esclarecer dúvidas e partilhar experiências. Para agradecer o seu contributo caloroso, atribuímos especialmente uma recompensa de 10 USDT! 🎁
+
+Esperamos que continue a manter este espírito positivo e entusiasta, e também que mais parceiros participem ativamente nas interações do grupo, ajudando-se uns aos outros e crescendo em conjunto. Cada contributo merece reconhecimento; vamos criar juntos um melhor ambiente para a equipa! 💪
+
+Martim, [2026.12.15 18:47]
+[ Foto ]
+
+Victor De Avila, [2026.12.15 18:47]
+Deu certo!!! Muito obrigado pela ajuda! 💚
+
+Victor De Avila, [2026.12.15 18:47]
+[ Foto ]
+
+Victor De Avila, [2026.12.15 18:47]
+Já coloquei o despertador pra tocar pra não perder a hora ahahaha
+
+Victor De Avila, [2026.12.15 18:48]
+Na hora da compra, algumas pessoas aqui falaram que tem um código 123456, é isso mesmo? Sempre o mesmo código?
+
+pnoqq, [2026.12.15 18:49]
+[ Foto ]
+
+Victor De Avila, [2026.12.15 18:52]
+Sua dica de fazer 2x foi essencial pq quando eu transferi 1200 para OKX, demorou 2 dias úteis para o valor ficar disponível
+
+Vailavai, [2026.12.15 18:52]
+Olhe eu nao pus esse escolhi um , mas se quizer usar esse tb dá e para futuras é sempre o mesmo. assim que o quizer mudar para um seu na pag principal tem no canto superior direito o segundo simbolo clica nele abre uma pag e ai pode alterar o codigo que é o da segunda fila
+
+Victor De Avila, [2026.12.15 18:52]
+Vou usar essa dica quando colocar dinheiro na OKX também, talvez siga o mesmo processo de demorar quando o valor é superior a mil
+
+Vailavai, [2026.12.15 18:54]
+pois sim eu tive que colocar em duas prestacoes, agora o contrario nao sei mas secalhar é sempre bom como se diz mais vale prevenir duque remediar
+
+Vailavai, [2026.12.15 18:57]
+A minha primeira vez tb dava erro dividi em duas partes e fou direto, mas mesmo assim perdi uma tarde ate descobrir ; ja para a inscricao de um parceiro estivemos nove dias  á espera de autorizacao do banco psra o okx. Se for pouco de cada vez nao ha problema
+
+Joaodelrei, [2026.12.15 18:57]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ae949b40c1f296e3cdf1d88f2be0eb671ae5e293cccb1b7bb6296d06b2086ce.png)
+[Contexto 2](../../assets/originals/03bea9e90d91a9d9e61ada55c7002364f084d7415efdaceae00817f0385833cc.png)
+[Contexto 3](../../assets/originals/ef45dd46286a93c5a345dd151945d23786bd088a2bb11567221c9e3e5936e7e0.png)
+[Contexto 4](../../assets/originals/19e9746501bf4b442abee98c09522ac67e0575fc8a627d9fbff08e62c2faf8eb.png)
+[Contexto 5](../../assets/originals/8a1427854cac5814b189834535965d0e9a597fae2b43cf8c8f29d23919b07949.png)
+[Contexto 6](../../assets/originals/908d59248d0a7abb82fe9027c30626ebe000f3a7df2e950f8c396e165ce48cfe.png)
+[Contexto 7](../../assets/originals/d99234fd694550456426c623baa34436b095552938b4439f48f5296f4005433c.png)
+[Contexto 8](../../assets/originals/be87685479650e76f3ab56e0bc5e7d852bffad70856b209bffa3dba20f20f812.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/6e95b235f1a00865482c70e523b7aca7285b906d84869144fddf3fc3d38ad99d.png)
+
+```text
+Victor De Avila, [2026.12.15 18:30]
+[ Foto ]
+
+Victor De Avila, [2026.12.15 18:30]
+[ Foto ]
+
+Victor De Avila, [2026.12.15 18:30]
+Nessa parte escolho o que?
+
+Vailavai, [2026.12.15 18:36]
+[ Foto ]
+
+Victor De Avila, [2026.12.15 18:36]
+Escolhi OKX mesmo só pra clicar em algo e deu certo kkkkkk
+
+Victor De Avila, [2026.12.15 18:36]
+Muito obrigado pela ajuda 🙏🏻💙
+
+Vailavai, [2026.12.15 18:36]
+fiz o lenantar aqui
+
+Victor De Avila, [2026.12.15 18:37]
+[ Foto ]
+
+Vailavai, [2026.12.15 18:37]
+veja la
+
+Vailavai, [2026.12.15 18:37]
+Agora o processo é o mesmo
+
+TIMI Mall — Administrador, [2026.12.15 18:39]
+@Vailavai/PADRINHO    ❤️❤️
+
+TIMI Mall — Administrador, [2026.12.15 18:39]
+🎉 Agradecemos ao parceiro Vailavai/PADRINHO pela participação ativa de sempre nas interações do grupo, por ajudar proativamente os outros parceiros a esclarecer dúvidas e partilhar experiências. Para agradecer o seu contributo caloroso, atribuímos especialmente uma recompensa de 10 USDT! 🎁
+
+Esperamos que continue a manter este espírito positivo e entusiasta, e também que mais parceiros participem ativamente nas interações do grupo, ajudando-se uns aos outros e crescendo em conjunto. Cada contributo merece reconhecimento; vamos criar juntos um melhor ambiente para a equipa! 💪
+
+Martim, [2026.12.15 18:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/be87685479650e76f3ab56e0bc5e7d852bffad70856b209bffa3dba20f20f812.png)
+[Contexto 2](../../assets/originals/561a16996022890c1bd7c56f7f2ddbd0aca7aa644183e8d9a0a1ab1e7db7a458.png)
+[Contexto 3](../../assets/originals/e9bbc6b62ba1a129ba227cde7cbce1885dc8fa48dd25f3e5a47a444a33451173.png)
+[Contexto 4](../../assets/originals/e5a1adadcf8d13f93f5ff92e2bdf8885022b9a6501e1d39648c6d0e4d99854f9.png)
+[Contexto 5](../../assets/originals/f26aca70e40ba3d7d16beb394f556c89a8c5270993e294ab2a90100077558e39.png)
+[Contexto 6](../../assets/originals/76c60c8208c7af9e312ab3b8aa8cb06a28c3afbd51b8cf5cc5a1eb91dc6da8a5.png)
+[Contexto 7](../../assets/originals/1364216fb8746717920ff8ba84237c95070767b066c2143c1772933bd445276c.png)
+[Contexto 8](../../assets/originals/6e95b235f1a00865482c70e523b7aca7285b906d84869144fddf3fc3d38ad99d.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/051b7e9a291a5fac0e156ba219c749c79e69347adb32c075295c320ccb379e0d.png)
+
+```text
+Lucy MArie, [2026.12.15 18:24]
+[ Foto ]
+
+Victor De Avila, [2026.12.15 18:25]
+Perfeito, e depois ?
+
+Vailavai, [2026.12.15 18:26]
+Agora tens que colar o link da timi , no okx  porque vais enviar pra timi. Repare vai fazer um carregamento na Timi certo Entao vai a timi recarregar  depois poe a quantidade e  escolhe usdc polingon  aceita e vai lhe aparecer um codigo esse copia e transporta - o pro OKX e faz no okx levantar e vai pedir para colar o endereco cola e depois é so seguir as instrucoes vailhe aparecer um codigo de autorizacao e outro de justificar seu email  aceitar e dali a dois minutos ja esta a transferencia feita abre a plataforma da Timi e verefica se ja deu entrada. Atencao que na okx nao se deve fazer o levantamento de uma grande quantidade de uma vez divida em duas vezes se for mais de mil porwue senao dizem so dali a dois dias
+
+Victor De Avila, [2026.12.15 18:27]
+[ Foto ]
+
+Vailavai, [2026.12.15 18:28]
+onde diz poligon
+
+Victor De Avila, [2026.12.15 18:28]
+Polygon ou Polygon (USDC.e)??
+
+Victor De Avila, [2026.12.15 18:28]
+Só o Polygon então? Ok! Vou fazer agora
+
+Lucy MArie, [2026.12.15 18:28]
+Carregou para a conta TIMI ou para o TIMI Mall
+
+Victor De Avila, [2026.12.15 18:28]
+E valeu pela dica de fazer 2x, pq eu iria colocar 1200 direto, então vou fazer 2x de 600
+
+Victor De Avila, [2026.12.15 18:28]
+To tentando carregar a da TIMI Mall para fazer a compra daqui 1 hora
+
+Vailavai, [2026.12.15 18:28]
+Sim é melhor
+
+BB, [2026.12.15 18:29]
+[ Foto ]
+
+BB, [2026.12.15 18:29]
+Está tudo pronto para começar a comprar às 20h00.
+
+Victor De Avila, [2026.12.15 18:30]
+[ Foto ]
+
+Victor De Avila, [2026.12.15 18:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/23310b5f556f603b2b083ee1184b03b1aaf8938832bc47dae2b2635da10964f0.png)
+[Contexto 2](../../assets/originals/b50396ce4c72e31ba5e8a13d351824dc3c9ea71d025a62e93e8ca64d546b99e6.png)
+[Contexto 3](../../assets/originals/6a5317a44ebaacd338512e05f8b9914e7fdb49879fa118992bab86d851319b2e.png)
+[Contexto 4](../../assets/originals/ed7245214012d8e620a07e2ed4b1346b1b9e814bb20076d6e141af9dc3d968ab.png)
+[Contexto 5](../../assets/originals/0a65bcfd6cbe358c95cad8fa545cd09dbeaa4c28d415686842b2bfb7129f9dee.png)
+[Contexto 6](../../assets/originals/a92cf2c0fb02309f5b429a1e479228958c0545b4f3c296225d4b721035d88dd5.png)
+[Contexto 7](../../assets/originals/533399c3050cf5a05da35b86adcf1a340ca1622a7672933d1107e59011448224.png)
+[Contexto 8](../../assets/originals/051b7e9a291a5fac0e156ba219c749c79e69347adb32c075295c320ccb379e0d.png)
+
