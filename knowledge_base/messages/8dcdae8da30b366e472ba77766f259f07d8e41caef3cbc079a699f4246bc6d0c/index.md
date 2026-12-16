@@ -1,0 +1,2484 @@
+# TIMI-68
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/ff9e6e08a72ef657523a2df625e014bbbbd5e2a165fdf9bc2ceb58e82aeb1f03.png)
+
+```text
+Theodore, [2026.12.15 23:58]
+Boa notícia! Já está disponível o bónus de Natal por tempo limitado! 🎄
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima.
+Por exemplo: comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente, informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Theodore, [2026.12.15 23:59]
+📢 Aviso importante de reunião TIMI
+
+Hora: 16 de dezembro (quarta-feira), às 20h00, hora de Portugal
+Formato: reunião online (TIMI-NO.08)
+Moderador: diretor-geral Jonathan
+
+Esta reunião é muito importante. Durante a reunião haverá sorteio de prémios em USDT.
+
+Pedimos a todos os parceiros que organizem o tempo com antecedência e informem os membros da equipa, para garantir que a informação chega a cada parceiro.
+
+De acordo com o regulamento de gestão da empresa, os parceiros que faltarem à reunião sem justificação terão 10 a 20 pontos de crédito deduzidos.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, contactem-me com antecedência.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff9e6e08a72ef657523a2df625e014bbbbd5e2a165fdf9bc2ceb58e82aeb1f03.png)
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/8d18bba1e3d71227c0dcc1b18f3f01a52223d07662a40676723375da366f2129.png)
+
+```text
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+Theodore, [2026.12.15 23:57]
+[ Foto ]
+
+Theodore, [2026.12.15 23:57]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.15 23:58]
+[ Vídeo ]
+
+Theodore, [2026.12.15 23:58]
+[ Vídeo ]
+
+Theodore, [2026.12.15 23:58]
+Boa notícia! Já está disponível o bónus de Natal por tempo limitado! 🎄
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima.
+Por exemplo: comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente, informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Theodore, [2026.12.15 23:59]
+📢 Aviso importante de reunião TIMI
+
+Hora: 16 de dezembro (quarta-feira), às 20h00, hora de Portugal
+Formato: reunião online (TIMI-NO.08)
+Moderador: diretor-geral Jonathan
+
+Esta reunião é muito importante. Durante a reunião haverá sorteio de prémios em USDT.
+
+Pedimos a todos os parceiros que organizem o tempo com antecedência e informem os membros da equipa, para garantir que a informação chega a cada parceiro.
+
+De acordo com o regulamento de gestão da empresa, os parceiros que faltarem à reunião sem justificação terão 10 a 20 pontos de crédito deduzidos.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, contactem-me com antecedência.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff9e6e08a72ef657523a2df625e014bbbbd5e2a165fdf9bc2ceb58e82aeb1f03.png)
+[Contexto 2](../../assets/originals/02479f682d4dc7f8c4050c4d8d9950b7bdea812b19018fa1c9355799a3be1365.png)
+[Contexto 3](../../assets/originals/0245957f53ada70d095976e66e14b0957827af5056f3d7bcc3ce6d63d2c950e7.png)
+[Contexto 4](../../assets/originals/de2708ca82710bbdc90a4f9fa1899261380092120901ace2234e79c4ce9ecb1c.png)
+[Contexto 5](../../assets/originals/9d6f6222e9904e54728a68069abf0d68a49984e4bb1fe5b1001a745923934821.png)
+[Contexto 6](../../assets/originals/5e90c673097ac95cea5078132e895dad0faf9b022dd59e048c32405160588223.png)
+[Contexto 7](../../assets/originals/727f20f7a827adeb75398b8a43819cc206d8d780566392027f100c9895b58f65.png)
+[Contexto 8](../../assets/originals/8d18bba1e3d71227c0dcc1b18f3f01a52223d07662a40676723375da366f2129.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/935627172904341e4ae917d9459a2b09b52fccb492223aaa9f53edfbcc7e9ded.png)
+
+```text
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+Theodore, [2026.12.15 23:57]
+[ Foto ]
+
+Theodore, [2026.12.15 23:57]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.15 23:58]
+[ Vídeo ]
+
+Theodore, [2026.12.15 23:58]
+[ Vídeo ]
+
+Theodore, [2026.12.15 23:58]
+Boa notícia! Já está disponível o bónus de Natal por tempo limitado! 🎄
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima.
+Por exemplo: comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente, informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Theodore, [2026.12.15 23:59]
+📢 Aviso importante de reunião TIMI
+
+Hora: 16 de dezembro (quarta-feira), às 20h00, hora de Portugal
+Formato: reunião online (TIMI-NO.08)
+Moderador: diretor-geral Jonathan
+
+Esta reunião é muito importante. Durante a reunião haverá sorteio de prémios em USDT.
+
+Pedimos a todos os parceiros que organizem o tempo com antecedência e informem os membros da equipa, para garantir que a informação chega a cada parceiro.
+
+De acordo com o regulamento de gestão da empresa, os parceiros que faltarem à reunião sem justificação terão 10 a 20 pontos de crédito deduzidos.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, contactem-me com antecedência.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff9e6e08a72ef657523a2df625e014bbbbd5e2a165fdf9bc2ceb58e82aeb1f03.png)
+[Contexto 2](../../assets/originals/02479f682d4dc7f8c4050c4d8d9950b7bdea812b19018fa1c9355799a3be1365.png)
+[Contexto 3](../../assets/originals/0245957f53ada70d095976e66e14b0957827af5056f3d7bcc3ce6d63d2c950e7.png)
+[Contexto 4](../../assets/originals/de2708ca82710bbdc90a4f9fa1899261380092120901ace2234e79c4ce9ecb1c.png)
+[Contexto 5](../../assets/originals/9d6f6222e9904e54728a68069abf0d68a49984e4bb1fe5b1001a745923934821.png)
+[Contexto 6](../../assets/originals/5e90c673097ac95cea5078132e895dad0faf9b022dd59e048c32405160588223.png)
+[Contexto 7](../../assets/originals/6b33fecc1520634e139930ae85949d8a1f79385d2afbbe0687b530096bed8ec9.png)
+[Contexto 8](../../assets/originals/935627172904341e4ae917d9459a2b09b52fccb492223aaa9f53edfbcc7e9ded.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/7da002f0b4d59a34d9ab9dcd57afb09d45873d93fb2b2a81b513cf22b44de9ab.png)
+
+```text
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+🎉 A excelente agente Tanya, da região de Portimão, organizou com sucesso uma reunião presencial de equipa, com a participação ativa de um total de 200 parceiros!
+
+Isto não só demonstra a excelente capacidade de organização da Tanya, como também reflete a forte coesão da equipa! 👏
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação na equipa, cresçam juntos e criem em conjunto melhores resultados! 💪
+
+João Montes, [2026.12.15 22:24]
+N mandaram o código é injusto
+
+Sílvia Diogo, [2026.12.15 22:26]
+está a falar do código de recompensa, certo?
+
+João Montes, [2026.12.15 22:26]
+Sim
+
+João Montes, [2026.12.15 22:26]
+Qual seria
+
+herik, [2026.12.15 22:26]
+Olá
+
+Sílvia Diogo, [2026.12.15 22:27]
+foi enviado pelo Theodore às 21:39
+
+Sílvia Diogo, [2026.12.15 22:29]
+689867 mas já esgotou
+
+João Montes, [2026.12.15 22:29]
+👍
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d18bba1e3d71227c0dcc1b18f3f01a52223d07662a40676723375da366f2129.png)
+[Contexto 2](../../assets/originals/9dcf2e33390cf54926af3a8bc101f2ecf795411aa12914abfa5f009a6682cc12.png)
+[Contexto 3](../../assets/originals/bf3545fee91311522df9b7f438505a468ff611fe910e668ada39e3deb5724adb.png)
+[Contexto 4](../../assets/originals/ce8573484370a7a49239bbee0205dad1104799049e7c917d7422df7af59878b8.png)
+[Contexto 5](../../assets/originals/c1a10c5aa7c60d6e6d340314dd9b89ef8e537e55ce735727af88614ee48ff643.png)
+[Contexto 6](../../assets/originals/c2ba3727d7256ca7239d0011e264f1b57cd632603dbbf0ca4822fd7d4f6359d3.png)
+[Contexto 7](../../assets/originals/267d7b0a28347b8dede246acc65004e7aa19d78f89633899ab2837b1ba69d50f.png)
+[Contexto 8](../../assets/originals/7da002f0b4d59a34d9ab9dcd57afb09d45873d93fb2b2a81b513cf22b44de9ab.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/ed6a2db1cd47ed3b2bdfcbb1a2662f2bbba91fadf7ce1b1adecde95ad68c4bf4.png)
+
+```text
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7da002f0b4d59a34d9ab9dcd57afb09d45873d93fb2b2a81b513cf22b44de9ab.png)
+[Contexto 2](../../assets/originals/2c5f84aaac59d14f1fbaf534b305093c00a26d883362c2818e17e04cde39ffb4.png)
+[Contexto 3](../../assets/originals/900def1d60e73fb9218d6f34afd9cae7a311eca484759d2751079ae09bca0d67.png)
+[Contexto 4](../../assets/originals/c35a4fd68fd1815ebf6b1fef606bcfc0e5157f804b01334e67209bd856db1d86.png)
+[Contexto 5](../../assets/originals/12990f54095024c598145bc79eba42d882bd528d34ecdfbd066c3b9eb1a8e9df.png)
+[Contexto 6](../../assets/originals/02ba630d23059c9dbdb9735ad7d3bd0c48d983224549971ddeecebb5083ea4a5.png)
+[Contexto 7](../../assets/originals/275b4f8d9e417cdb6b385a200b275f6700b324ad65d356c01aa1393f4955b589.png)
+[Contexto 8](../../assets/originals/ed6a2db1cd47ed3b2bdfcbb1a2662f2bbba91fadf7ce1b1adecde95ad68c4bf4.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/a3c78cb89bb9f736d90618175fffe6a6b506ad6d3880886cfbf0c31048ea57f4.png)
+
+```text
+Sílvia Diogo, [2026.12.15 22:21]
+já foi enviado e já esgotou
+
+Sílvia Diogo, [2026.12.15 22:22]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:22]
+🎉 🎉 🎉 O parceiro Algarvio, da região de Sintra, organizou um jantar com várias pessoas. Através da comunicação presencial durante o jantar, todos optaram por se juntar à equipa TIMI!
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e esclareçam dúvidas, para que a equipa continue a crescer! 👏💪
+
+João Montes, [2026.12.15 22:24]
+N mandaram
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ed6a2db1cd47ed3b2bdfcbb1a2662f2bbba91fadf7ce1b1adecde95ad68c4bf4.png)
+[Contexto 2](../../assets/originals/2602c806b5fec38bd340ddc4b6d35ade6e44e9fa9ea3ce01f9d58fe26112acda.png)
+[Contexto 3](../../assets/originals/7328115d10ca7ba1cb8c9cbba294dda119d4c9ae194878902fa99b41da201364.png)
+[Contexto 4](../../assets/originals/930aa850a57a89a46eed9a54db52603f7d1b44e8213d4bc51023d36631d081d3.png)
+[Contexto 5](../../assets/originals/1ac4cfce8c9274a2fec120db30ce190bc7dcf55cadcd3b364e8bd84086230511.png)
+[Contexto 6](../../assets/originals/1aae7bea4d234d2031f1dd755680eebd082d84ecb9e6013ccd44ff21cd026d25.png)
+[Contexto 7](../../assets/originals/5966c6ffd0ff11392d62504eeb71a0e0e0ff43950d3dfc5dad36638fbdfb0de8.png)
+[Contexto 8](../../assets/originals/a3c78cb89bb9f736d90618175fffe6a6b506ad6d3880886cfbf0c31048ea57f4.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/4eb6b2f2fc51c341552ced5691cfa7fba1c15e65ac73ca420eb0736205be1b9f.png)
+
+```text
+António, [2026.12.15 22:06]
+[ Foto ]
+
+António, [2026.12.15 22:06]
+O meu amigo já pode começar a usar o dispositivo T6 amanhã, e durante 7 dias consecutivos vai poder gerar os rendimentos do dispositivo T6.
+
+João Montes, [2026.12.15 22:06]
+E o código ????
+
+Theodore, [2026.12.15 22:08]
+[ Foto ]
+
+Sónia, [2026.12.15 22:11]
+👍
+
+João Montes, [2026.12.15 22:12]
+E o código Theodore
+
+João Montes, [2026.12.15 22:13]
+??
+
+Diogo, [2026.12.15 22:14]
+[ Foto ]
+
+Diogo, [2026.12.15 22:17]
+Acabei de ajudar o meu amigo a comprar o dispositivo T4, e ele recebeu 6 dias de rendimentos do dispositivo T5. O meu amigo ficou muito contente e eu também fiquei, porque não só recebo a recompensa da comissão de convite, como ainda recebo uma recompensa extra de 50% sobre a comissão.
+
+Diogo, [2026.12.15 22:19]
+[ Foto ]
+
+Arlete, [2026.12.15 22:20]
+@Theodore
+
+Diogo, [2026.12.15 22:20]
+Olá a todos, sou o Diogo. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sílvia Diogo, [2026.12.15 22:21]
+já foi enviado e já esgotou
+
+Sílvia Diogo, [2026.12.15 22:22]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:22]
+🎉 🎉 🎉 O parceiro Algarvio, da região de Sintra, organizou um jantar com várias pessoas. Através da comunicação presencial durante o jantar, todos optaram por se juntar à equipa TIMI!
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e esclareçam dúvidas, para que a equipa continue a crescer! 👏💪
+
+João Montes, [2026.12.15 22:24]
+N mandaram
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a3c78cb89bb9f736d90618175fffe6a6b506ad6d3880886cfbf0c31048ea57f4.png)
+[Contexto 2](../../assets/originals/eca1759b18491a3abc849f35dd0b1740a011221d298c2d49cd5e6e14c6d52c86.png)
+[Contexto 3](../../assets/originals/f973e32308b2d028ead3e3fb2f11744f3916da1135b222df7cde5ee42cbe56aa.png)
+[Contexto 4](../../assets/originals/97848524db54a42500fd61986988c3aaa4214187ed30e24d801f2887fd5ba9cb.png)
+[Contexto 5](../../assets/originals/9057bf4d9d21776277373becc3e8a8d295ab68fed6a576742fe84358796b26cb.png)
+[Contexto 6](../../assets/originals/872e933db256965c0ffcf5ea52e8e53713322afae6d93d13e12a9940bb5c37b1.png)
+[Contexto 7](../../assets/originals/2845c20073c609536f882b0a34d6cae427a73febf5b5cf29af417099ff79d969.png)
+[Contexto 8](../../assets/originals/4eb6b2f2fc51c341552ced5691cfa7fba1c15e65ac73ca420eb0736205be1b9f.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/008253d38b3986561ab364d60c2c4779570f7483372c9798508c16cd33179c29.png)
+
+```text
+Morais.H, [2026.12.15 21:50]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.15 21:51]
+ok
+
+raquel, [2026.12.15 21:51]
+Qual é o código ????
+
+Mariana Ferreira, [2026.12.15 21:52]
+🙏🏻🙏🏻
+
+Odália, [2026.12.15 21:52]
+Queria saber qual é o código
+
+raquel, [2026.12.15 21:53]
+Eu também
+
+Olivia, [2026.12.15 21:54]
+Olá a todos, sou a Olivia. Acabei de convidar dois amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+raquel, [2026.12.15 21:54]
+885465
+
+nunes, [2026.12.15 21:56]
+Já saiu código secreto
+
+Aline, [2026.12.15 21:57]
+😂
+
+Said Ali, [2026.12.15 21:57]
+🤣🤣👌🍴🍽️
+
+Leticia, [2026.12.15 21:59]
+[ Foto ]
+
+silva, [2026.12.15 22:03]
+Boa noite
+
+António, [2026.12.15 22:04]
+Olá a todos, sou o António. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+António, [2026.12.15 22:06]
+[ Foto ]
+
+António, [2026.12.15 22:06]
+O meu amigo já pode começar a usar o dispositivo T6 amanhã, e durante 7 dias consecutivos vai poder gerar os rendimentos do dispositivo T6.
+
+João Montes, [2026.12.15 22:06]
+E o código ????
+
+Theodore, [2026.12.15 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4eb6b2f2fc51c341552ced5691cfa7fba1c15e65ac73ca420eb0736205be1b9f.png)
+[Contexto 2](../../assets/originals/7ecbfabff3e40597b7b0559054329f9f53cd171774f31d67dd611998dbded690.png)
+[Contexto 3](../../assets/originals/eb5d491c74d28a4796bb4cd495ffcb23537fbeaa132e25d1a27e39aaf6aea363.png)
+[Contexto 4](../../assets/originals/ee8929beff2b9803d0439b8764e31a8d266fdefee4b0903dbd866c59f3182050.png)
+[Contexto 5](../../assets/originals/31965a3dbb2842bd1696f3f9f9bf58c0267ad82ce3b16fcac1320c98e9c43d0a.png)
+[Contexto 6](../../assets/originals/7af8e54b5c70d974ca29edfc0d97cb99b52c0eb1a41aac9f39039854f55061f6.png)
+[Contexto 7](../../assets/originals/d3ec55765e07087b9e05278485d9932ad1e7dfc2589de5e1d0f14ca38daa0a6c.png)
+[Contexto 8](../../assets/originals/008253d38b3986561ab364d60c2c4779570f7483372c9798508c16cd33179c29.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/784e6ca4c9b342716192a67d0c10866f4f316fdd5b585ebd6fb0b1bad00c48de.png)
+
+```text
+Andreia Lima, [2026.12.15 21:45]
+boa noite
+
+SiriusBar, [2026.12.15 21:45]
+😷😷😷
+
+Edgar Afonso, [2026.12.15 21:45]
+😳
+
+Viorica, [2026.12.15 21:45]
+👏👏👏👏
+
+Odália, [2026.12.15 21:45]
+Kkkkkk
+
+Solange, [2026.12.15 21:46]
+😳
+
+Edgar Afonso, [2026.12.15 21:46]
+👏👏👏💸💸
+
+Odália, [2026.12.15 21:46]
+Oo3
+
+Bruna Mendes, [2026.12.15 21:46]
+Engraçado
+
+cintia cortes, [2026.12.15 21:46]
+🤑🤑🤑
+
+seven, [2026.12.15 21:47]
+lavarem as e abrirem bem os olhos de ver
+
+Freitas, [2026.12.15 21:47]
+pronto 😀
+
+Sonia, [2026.12.15 21:48]
+Já lavei.
+
+Fraldas, [2026.12.15 21:48]
+ok
+
+cintia cortes, [2026.12.15 21:48]
+Theodore é uma pessoa muito divertida 👏👏👏
+
+Bruna Mendes, [2026.12.15 21:48]
+Atao Theoooo
+
+cabeça, [2026.12.15 21:48]
+theodore é muito simpático ☺️
+
+Tania Martins, [2026.12.15 21:49]
+[ Foto ]
+
+jessica, [2026.12.15 21:50]
+Concordo com voçês...sempre disponivel😊
+
+Morais.H, [2026.12.15 21:50]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.15 21:51]
+ok
+
+raquel, [2026.12.15 21:51]
+Qual é o código ????
+
+Mariana Ferreira, [2026.12.15 21:52]
+🙏🏻🙏🏻
+
+Odália, [2026.12.15 21:52]
+Queria saber qual é o código
+
+raquel, [2026.12.15 21:53]
+Eu também
+
+Olivia, [2026.12.15 21:54]
+Olá a todos, sou a Olivia. Acabei de convidar dois amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+raquel, [2026.12.15 21:54]
+885465
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/008253d38b3986561ab364d60c2c4779570f7483372c9798508c16cd33179c29.png)
+[Contexto 2](../../assets/originals/09e89393bd5bd5e993458ed5ef7644acca532aac1caa9917a4baa9a4c18cef87.png)
+[Contexto 3](../../assets/originals/a9c9af8f380890aada51285304df8126c91988d4e87c1c9f04400481114086a7.png)
+[Contexto 4](../../assets/originals/011531f460084aea6f8675af42eef4b83d6bd4cef43bdb76cdd0cb9b5f5c450f.png)
+[Contexto 5](../../assets/originals/83083d320decf6372606e514e8aab7136247fd17f1ad6b574c1844c5ddee2b56.png)
+[Contexto 6](../../assets/originals/766a05df94cd8d2ab0168c8b80d55e76fe9be912070314215a88b9b9e036a864.png)
+[Contexto 7](../../assets/originals/a7a1fb1bbbbf467887c9ea93fdb5c63cd074c261cc1498ca85d0a49356d35de9.png)
+[Contexto 8](../../assets/originals/784e6ca4c9b342716192a67d0c10866f4f316fdd5b585ebd6fb0b1bad00c48de.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/a5834bd7288739b2a0064a5c9569a171f8dcdf8cf7e6891b03d652e62b3fc15a.png)
+
+```text
+Dias, [2026.12.15 21:44]
+[ Foto ]
+
+Vargas, [2026.12.15 21:44]
+[ Foto ]
+
+Odália, [2026.12.15 21:44]
+Boaaa
+
+Vargas, [2026.12.15 21:44]
+[ Foto ]
+
+Delfina, [2026.12.15 21:44]
+Lavei as mãos mais n sequei kkkk
+
+Vargas, [2026.12.15 21:44]
+ontem hotel Júpiter em Portimão
+
+Andreia Lima, [2026.12.15 21:45]
+boa noite
+
+Andreia Lima, [2026.12.15 21:45]
+obrigada pela reunião
+
+Theodore, [2026.12.15 21:45]
+Antes de receber o prémio da sorte, lembrem-se de lavar as mãos.😏
+
+Micaela, [2026.12.15 21:45]
+🤣🤣
+
+Vargas, [2026.12.15 21:45]
+obg chefe👍🏻
+
+Fraldas, [2026.12.15 21:45]
+ok
+
+Xinha, [2026.12.15 21:45]
+🤣🤣🤣🤣
+
+cintia cortes, [2026.12.15 21:45]
+😹
+
+Adriano, [2026.12.15 21:45]
+lkkkkk
+
+Elena Marjineanu, [2026.12.15 21:45]
+😂😂😂
+
+Odália, [2026.12.15 21:45]
+Vou lava
+
+Sirlei Aparecida Silva, [2026.12.15 21:45]
+kkkkkkk
+
+Andreia Lima, [2026.12.15 21:45]
+boa noite
+
+SiriusBar, [2026.12.15 21:45]
+😷😷😷
+
+Edgar Afonso, [2026.12.15 21:45]
+😳
+
+Viorica, [2026.12.15 21:45]
+👏👏👏👏
+
+Odália, [2026.12.15 21:45]
+Kkkkkk
+
+Solange, [2026.12.15 21:46]
+😳
+
+Edgar Afonso, [2026.12.15 21:46]
+👏👏👏💸💸
+
+Odália, [2026.12.15 21:46]
+Oo3
+
+Bruna Mendes, [2026.12.15 21:46]
+Engraçado
+
+cintia cortes, [2026.12.15 21:46]
+🤑🤑🤑
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/784e6ca4c9b342716192a67d0c10866f4f316fdd5b585ebd6fb0b1bad00c48de.png)
+[Contexto 2](../../assets/originals/b36d2694a852cd81d975bf43b0ef49ac5130555fa20b686925ac262abe813d90.png)
+[Contexto 3](../../assets/originals/39e93cbc5ad23fb818e9d9a9f813dcd00a5fd9ccac26ca936f9e37bc3c2ffe4d.png)
+[Contexto 4](../../assets/originals/a2e4b96cf07765ef0e7f635350fae2c859f2560aaa8f87113f539d9fc01d14c5.png)
+[Contexto 5](../../assets/originals/a0fa146db4c38e577c0cab845e91c88490f388f2aa8133f47f1c496d00e8f5d9.png)
+[Contexto 6](../../assets/originals/1eb26d75fc6f54063d037ddb46a518fd57de7bda9f3cefdefe7406abec34a563.png)
+[Contexto 7](../../assets/originals/8a14a7f9b202dcc2c3dc046b8b92e945b7944c6535ed9058b4597504f86b04f9.png)
+[Contexto 8](../../assets/originals/a5834bd7288739b2a0064a5c9569a171f8dcdf8cf7e6891b03d652e62b3fc15a.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/238079f5f137e073fb37a346b58732ed9235272bd7fe0893876845a213dced87.png)
+
+```text
+Freitas, [2026.12.15 21:43]
+01
+
+Viorica, [2026.12.15 21:43]
+gustei de reuniao pozitiva
+
+Theodore, [2026.12.15 21:43]
+Formulário de Pedido de Reembolso de Despesas com Refeições de Grupo
+
+Nome do Requerente:
+Conta TIMI do Requerente:
+Data:
+Local:
+Número de Participantes no Jantar:
+Número de Novos Parceiros:
+Número de Pessoas a Aderir à Empresa:
+Objetivo do Jantar:
+Valor Estimado:
+
+SiriusBar, [2026.12.15 21:43]
+Mesmo sem lavar.. não foi mau. Só me calhou 0.50..
+
+João Montes, [2026.12.15 21:43]
+Obrigado 🙏🏻 pela reunião excelente Theodore
+
+Ivanete, [2026.12.15 21:43]
+obrigada pela reunião
+
+Vargas, [2026.12.15 21:43]
+obg chefão
+
+Zânia, [2026.12.15 21:43]
+obrigada
+
+Vargas, [2026.12.15 21:43]
+[ Foto ]
+
+Tatss, [2026.12.15 21:43]
+Obrigado!
+
+Luiz, [2026.12.15 21:43]
+otima renião
+
+Vargas, [2026.12.15 21:43]
+ontem hotel Júpiter em Portimão
+
+Victor, [2026.12.15 21:43]
+Obrigado
+
+carlos bastos, [2026.12.15 21:44]
+🙏🏼
+
+Neves, [2026.12.15 21:44]
+Obrigada pela reunião theodoro
+
+João Montes, [2026.12.15 21:44]
+Viva ao Theodore
+
+Anna Sofia, [2026.12.15 21:44]
+obrigada pela reunião foi ótima
+
+Rodrigues, [2026.12.15 21:44]
+obrigada
+
+Andrei Marjineanu, [2026.12.15 21:44]
+não lavaste as mãos😂
+
+Dias, [2026.12.15 21:44]
+[ Foto ]
+
+Vargas, [2026.12.15 21:44]
+[ Foto ]
+
+Odália, [2026.12.15 21:44]
+Boaaa
+
+Vargas, [2026.12.15 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a5834bd7288739b2a0064a5c9569a171f8dcdf8cf7e6891b03d652e62b3fc15a.png)
+[Contexto 2](../../assets/originals/8417b32e59725bce1e80f75f5ab45da74d0ce3f66798fec6838fb22dea5338eb.png)
+[Contexto 3](../../assets/originals/d8d7a53f81eb11a81e92f0eaba9c270a4473ca95f61176207d54615118ad73c9.png)
+[Contexto 4](../../assets/originals/88dd7d58be3edd14d9e1789266ea6726fcfd95c97acf3547c75c9fbcb7027d06.png)
+[Contexto 5](../../assets/originals/e95ac4ac0ddcf02e70d1d27d9d5e003a0872cb1c38ab03e6cdf54fcd953720a7.png)
+[Contexto 6](../../assets/originals/e34b93e54f205ddc7b54407efa55ba6ca09157bd073e14d26406bb7002e55682.png)
+[Contexto 7](../../assets/originals/f8aee66cfcafe204f42171955834a0eb0e08d8247b229e0fde6f65a2529d157d.png)
+[Contexto 8](../../assets/originals/238079f5f137e073fb37a346b58732ed9235272bd7fe0893876845a213dced87.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/585e2498e3cd2196a068abc43c1d7f9794e1cb941c908bdb93bdceac5b022f08.png)
+
+```text
+Paulo Ramalho, [2026.12.15 21:42]
+0.01
+
+Denis Cabral, [2026.12.15 21:42]
+Quase sempre é assim.🤤🫩
+
+Vargas, [2026.12.15 21:42]
+obg Theadoro 👍🏻🤌🏻🤌🏻🤌🏻
+
+Luísa Montenegro, [2026.12.15 21:42]
+obrigada pela reunião
+
+Reginaldo, [2026.12.15 21:42]
+obrigado pela reuniao Theodore
+
+barata, [2026.12.15 21:42]
+Caramba!!! Saio lancei 1 min e já estava esgotado 🥲🥲☹️
+
+Theodore, [2026.12.15 21:42]
+[ Foto ]
+
+Suely Domingues, [2026.12.15 21:42]
+Parabéns Vady
+
+jorge ssntos, [2026.12.15 21:42]
+alô  boas
+
+Dália Da Silva, [2026.12.15 21:42]
+Ao copiar deu azar kkkkk
+
+Marcos, [2026.12.15 21:42]
+obrigada
+
+barata, [2026.12.15 21:42]
+😱😱😱
+
+carlos bastos, [2026.12.15 21:42]
+0.93
+
+Amaral, [2026.12.15 21:42]
+Obrigado pela interação
+
+cabeça, [2026.12.15 21:42]
+theodore responda quando puder
+
+barata, [2026.12.15 21:42]
+🙀🙀🙀
+
+Manel, [2026.12.15 21:42]
+Obrigado pela boa disposição
+
+Filipe, [2026.12.15 21:42]
+otims reunião
+
+Elisângela Gonçalves, [2026.12.15 21:42]
+obrigada
+
+Agnalda, [2026.12.15 21:42]
+🤣🤣
+
+maria quintinhas, [2026.12.15 21:42]
+nada
+
+iara isidro, [2026.12.15 21:42]
+boa reuniao 😉
+
+Welington, [2026.12.15 21:43]
+muito obrigado chefe !  ótima reunião!!
+
+Denis Cabral, [2026.12.15 21:43]
+Melhor que "esgotado" 🤷‍♂️🤪🎉🥳🤑
+
+jorge ssntos, [2026.12.15 21:43]
+nem deu tempo de copiar
+
+barata, [2026.12.15 21:43]
+Reunião descontraída! E
+
+Maria, [2026.12.15 21:43]
+otima renião
+
+SERGIOSILVA, [2026.12.15 21:43]
+😎💪👏👏👏
+
+Delfina, [2026.12.15 21:43]
+Obrigada boss😜
+
+Micaela, [2026.12.15 21:43]
+jantar da Timi de ontem 😍♥️
+
+Freitas, [2026.12.15 21:43]
+01
+
+Viorica, [2026.12.15 21:43]
+gustei de reuniao pozitiva
+
+Theodore, [2026.12.15 21:43]
+Formulário de Pedido de Reembolso de Despesas com Refeições de Grupo
+
+Nome do Requerente:
+Conta TIMI do Requerente:
+Data:
+Local:
+Número de Participantes no Jantar:
+Número de Novos Parceiros:
+Número de Pessoas a Aderir à Empresa:
+Objetivo do Jantar:
+Valor Estimado:
+
+SiriusBar, [2026.12.15 21:43]
+Mesmo sem lavar.. não foi mau. Só me calhou 0.50..
+
+João Montes, [2026.12.15 21:43]
+Obrigado 🙏🏻 pela reunião excelente Theodore
+
+Ivanete, [2026.12.15 21:43]
+obrigada pela reunião
+
+Vargas, [2026.12.15 21:43]
+obg chefão
+
+Zânia, [2026.12.15 21:43]
+obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/238079f5f137e073fb37a346b58732ed9235272bd7fe0893876845a213dced87.png)
+[Contexto 2](../../assets/originals/94669c815fcec1788dd805ce5c431072f1d346a3927b13dc55c2b882b7878cd9.png)
+[Contexto 3](../../assets/originals/360fb55aeb68265d899b39ce6e07d0519a2ed88c36e01fb17632200036018fb2.png)
+[Contexto 4](../../assets/originals/3db4263cb174cd527a46ece061f835cee94a1e1c104f8219e03ddc12106bfe1f.png)
+[Contexto 5](../../assets/originals/cdd44d5b7378e5712d7d49a005d53fd40f48470df49d753950ebb4088ffdbc82.png)
+[Contexto 6](../../assets/originals/8a5b6f498037d94e6c8d7696263a2b1b3ad10f410d9be90af9dda96d1445965a.png)
+[Contexto 7](../../assets/originals/de650b2d667e2248d390df7721d8df1537c4421637d86f2bcf1125e004ef72ab.png)
+[Contexto 8](../../assets/originals/585e2498e3cd2196a068abc43c1d7f9794e1cb941c908bdb93bdceac5b022f08.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/345e45058ade8a595686bbe5aaa13ed04383fe3b8edafda2ff7202be9bcf3221.png)
+
+```text
+Daisy, [2026.12.15 21:41]
+Parabéns 🥳
+
+Silvia Marjineanu, [2026.12.15 21:41]
+acho que os pontos e melhor😊
+
+Marlon Domingues, [2026.12.15 21:41]
+muita gente pegando o código
+
+Sara Santos, [2026.12.15 21:41]
+obrigado
+
+Vargas, [2026.12.15 21:41]
+obg 0,55
+
+melo, [2026.12.15 21:41]
+[ Foto ]
+
+Alessandro, [2026.12.15 21:41]
+final 0.29 ganha o que?
+
+Claudia, [2026.12.15 21:41]
+otima reunião
+
+Adaisa, [2026.12.15 21:41]
+obrigado Theodore pela reunião foi excelente
+
+Theodore, [2026.12.15 21:41]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.15 21:41]
+kkkkkkk
+
+Jorgedias, [2026.12.15 21:41]
+[ Foto ]
+
+Xinha, [2026.12.15 21:42]
+amanhã lavo as ver se corre melhor
+
+Anna Sofia, [2026.12.15 21:42]
+um parabéns 🤣🤣🤣
+
+Alessandro, [2026.12.15 21:42]
+obrigado boa reunião
+
+Aliona, [2026.12.15 21:42]
+Obrigada Theodore pêlo reunião
+
+Amaral, [2026.12.15 21:42]
+Esgotado
+
+Paulo Ramalho, [2026.12.15 21:42]
+0.01
+
+Denis Cabral, [2026.12.15 21:42]
+Quase sempre é assim.🤤🫩
+
+Vargas, [2026.12.15 21:42]
+obg Theadoro 👍🏻🤌🏻🤌🏻🤌🏻
+
+Luísa Montenegro, [2026.12.15 21:42]
+obrigada pela reunião
+
+Reginaldo, [2026.12.15 21:42]
+obrigado pela reuniao Theodore
+
+barata, [2026.12.15 21:42]
+Caramba!!! Saio lancei 1 min e já estava esgotado 🥲🥲☹️
+
+Theodore, [2026.12.15 21:42]
+[ Foto ]
+
+Suely Domingues, [2026.12.15 21:42]
+Parabéns Vady
+
+jorge ssntos, [2026.12.15 21:42]
+alô  boas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/585e2498e3cd2196a068abc43c1d7f9794e1cb941c908bdb93bdceac5b022f08.png)
+[Contexto 2](../../assets/originals/d89074ef333925ad8cdb5f09bbf3f48d0b648e109f1ba1fa635e27eda5cf4c11.png)
+[Contexto 3](../../assets/originals/3e37af98c520bfb39ea4ddf7406c72d605ba056ca7900efd99424f2d3df21845.png)
+[Contexto 4](../../assets/originals/c4acb52281f51909e0d7583f3ad6115241e7aa66258644a239b2c4026688568e.png)
+[Contexto 5](../../assets/originals/66084255225fd78265de8f48b16ff4656b529db242d6b1c2941550d6de0017b9.png)
+[Contexto 6](../../assets/originals/fa66e2855a50604d402ec996022a07a283c7d0231cb938e075787d23ef633f11.png)
+[Contexto 7](../../assets/originals/aab63c46dda7cac05af08df1c6cf3a852b0bbd1f8872cc9b31de8ecb4dfa1a00.png)
+[Contexto 8](../../assets/originals/345e45058ade8a595686bbe5aaa13ed04383fe3b8edafda2ff7202be9bcf3221.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/fe8d1a038fd1cd461c714dda651f0d81f58fef99d9b97a38afd9906ca933ea8a.png)
+
+```text
+Eduardo Pita, [2026.12.15 21:41]
+0.51
+
+agomedes, [2026.12.15 21:41]
+muito rapido hj
+
+Cido, [2026.12.15 21:41]
+0.09
+
+António Matias, [2026.12.15 21:41]
+obrigado e boa noite a todos
+
+Suely Domingues, [2026.12.15 21:41]
+obrigado Theodore reunião ótima
+
+Denis Cabral, [2026.12.15 21:41]
+😱🤑 0,06‼️🤑😝 Obrigado!
+
+Fernanda, [2026.12.15 21:41]
+isto é  gozo tambem nem segundo ja esta esgostado
+
+Sandra sousa, [2026.12.15 21:41]
+boa noite a todos
+
+Williams, [2026.12.15 21:41]
+obrigado  pela reunião
+
+Helenice, [2026.12.15 21:41]
+😂😂😂
+
+agomedes, [2026.12.15 21:41]
+deu tempo nem colocar
+
+barata, [2026.12.15 21:41]
+Esgotado
+
+Ligia, [2026.12.15 21:41]
+0.51
+
+cabeça, [2026.12.15 21:41]
+esgotou
+
+Agnalda, [2026.12.15 21:41]
+go
+
+Alicia, [2026.12.15 21:41]
+Obrigada
+
+Joel ferros, [2026.12.15 21:41]
+boa reunião
+
+lauri, [2026.12.15 21:41]
+obrigada pela reunião Theodore
+
+Anna Sofia, [2026.12.15 21:41]
+pior foi eu 92😭
+
+melo, [2026.12.15 21:41]
+0.6 obrigado 😊
+
+Aliona, [2026.12.15 21:41]
+0.96
+
+seven, [2026.12.15 21:41]
+até amanhã langores
+
+lucio, [2026.12.15 21:41]
+fogo foi um flash
+
+Sara Santos, [2026.12.15 21:41]
+obrigado Sr.Theodore pela reunião, mas não consegui resgatar
+
+Aguiar, [2026.12.15 21:41]
+Obrigada pela reunião 
+boa noite
+
+Cláudia, [2026.12.15 21:41]
+0,12 Obrigada
+
+Vady, [2026.12.15 21:41]
+[ Foto ]
+
+Daisy, [2026.12.15 21:41]
+Parabéns 🥳
+
+Silvia Marjineanu, [2026.12.15 21:41]
+acho que os pontos e melhor😊
+
+Marlon Domingues, [2026.12.15 21:41]
+muita gente pegando o código
+
+Sara Santos, [2026.12.15 21:41]
+obrigado
+
+Vargas, [2026.12.15 21:41]
+obg 0,55
+
+melo, [2026.12.15 21:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6418ad3c4cb66c38512a7b143ce4fbc9262ec37b34f1ea175a4e106633c9fea.png)
+[Contexto 2](../../assets/originals/2f69eaa54865d287fb4c70bdee64e9d7a0da55c0f3511f154aab2ce127b50279.png)
+[Contexto 3](../../assets/originals/843b976fc82d5a5f7d6e3a18c2cca93e9ee6ede5c3f5614c234e90a86d179c76.png)
+[Contexto 4](../../assets/originals/fa0708d6c36102364948beecdfe3c4d70185e9db39872b98a51c1cdcd0773652.png)
+[Contexto 5](../../assets/originals/9f311445bf062a12e39652ae7ba0fe08c89e168a1e008a93a6f05f5f4fd246f7.png)
+[Contexto 6](../../assets/originals/5b5469ef9499f85fbef21bc3db4e936d1bdc3e604183540048b397dcff17800e.png)
+[Contexto 7](../../assets/originals/29951c6a715fc4f69eb59e3177d3fd464a8df7e5088a0d03ea90c97e0368b61b.png)
+[Contexto 8](../../assets/originals/fe8d1a038fd1cd461c714dda651f0d81f58fef99d9b97a38afd9906ca933ea8a.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/c950331d3ef81f2a599369ba7b7ad4b07fa6396c201119272b98581a030da76e.png)
+
+```text
+Theodore, [2026.12.15 21:40]
+[ Foto ]
+
+jbezerra, [2026.12.15 21:40]
+0.05
+
+Joel ferros, [2026.12.15 21:40]
+[ Foto ]
+
+cintia cortes, [2026.12.15 21:40]
+👏👏👏
+
+mimi, [2026.12.15 21:40]
+Garcias 🥷🏽
+
+Ailine, [2026.12.15 21:40]
+obrigado
+
+Samuel jr, [2026.12.15 21:40]
+valeu
+
+Alis, [2026.12.15 21:40]
+obrigada
+
+Lorenzo, [2026.12.15 21:40]
+0.71
+
+Adriano, [2026.12.15 21:40]
+obrigado
+
+Stianeth, [2026.12.15 21:40]
+esgotado?
+
+Dulce, [2026.12.15 21:40]
+Obrigada Theodore.
+
+Fernandes, [2026.12.15 21:40]
+0,34
+
+Suely Domingues, [2026.12.15 21:40]
+0,35
+
+Welington, [2026.12.15 21:40]
+nossa quase 0.9
+faltou mais um 9 kkkk
+
+Daisy, [2026.12.15 21:40]
+Parabéns Vady. Envia o print🥳🥳🥳
+
+Esteves, [2026.12.15 21:40]
+muito obrigado
+
+Sandra, [2026.12.15 21:40]
+Obrigado pela reunião descontraída!
+
+luiza, [2026.12.15 21:40]
+tanta espera pra ganhar 0.02😳
+
+PC Cosmetics - Paula Cristina, [2026.12.15 21:40]
+Obrigado Theodore pela reunião descontraída
+
+Vargas, [2026.12.15 21:40]
+0, 55
+
+seven, [2026.12.15 21:40]
+esgotou super rapido
+
+Filipa pires, [2026.12.15 21:40]
+😂😂😂
+
+Guilherme, [2026.12.15 21:40]
+[ Foto ]
+
+SiriusBar, [2026.12.15 21:40]
+Obrigado e boa noite. Felizes festas a todos 🥂
+
+Adaisa, [2026.12.15 21:40]
+0.59
+
+Eduardo Pita, [2026.12.15 21:41]
+0.51
+
+agomedes, [2026.12.15 21:41]
+muito rapido hj
+
+Cido, [2026.12.15 21:41]
+0.09
+
+António Matias, [2026.12.15 21:41]
+obrigado e boa noite a todos
+
+Suely Domingues, [2026.12.15 21:41]
+obrigado Theodore reunião ótima
+
+Denis Cabral, [2026.12.15 21:41]
+😱🤑 0,06‼️🤑😝 Obrigado!
+
+Fernanda, [2026.12.15 21:41]
+isto é  gozo tambem nem segundo ja esta esgostado
+
+Sandra sousa, [2026.12.15 21:41]
+boa noite a todos
+
+Williams, [2026.12.15 21:41]
+obrigado  pela reunião
+
+Helenice, [2026.12.15 21:41]
+😂😂😂
+
+agomedes, [2026.12.15 21:41]
+deu tempo nem colocar
+
+barata, [2026.12.15 21:41]
+Esgotado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe8d1a038fd1cd461c714dda651f0d81f58fef99d9b97a38afd9906ca933ea8a.png)
+[Contexto 2](../../assets/originals/cdfb2d37555ca23b47c3730b1f9fbf02b268493f37d4141ad9649b40c1178726.png)
+[Contexto 3](../../assets/originals/3e118b3aa7d2c947912c97a2e41578b7f383ee86a029516cbfd8a37e11a49025.png)
+[Contexto 4](../../assets/originals/0c0d384686283025079c57277d062cba1a01a34a964964712aea6bed1dafb947.png)
+[Contexto 5](../../assets/originals/c6e657d18ddcc1eb4b9353b55354118020348ccd93cf4d3143cd1bc6bb75a824.png)
+[Contexto 6](../../assets/originals/628a1823ea1515758c8b42d9dc0237b7b026c7dc654a32b1d512e34d9921dbc2.png)
+[Contexto 7](../../assets/originals/5a207a4fd75d98a9dfdb4f45c350949762f8d02e3e4c22b444a597abfc4fcca2.png)
+[Contexto 8](../../assets/originals/c950331d3ef81f2a599369ba7b7ad4b07fa6396c201119272b98581a030da76e.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/01969bf7ecde1bab0bd317ffc48a648a8ef1e000f7e2518d8cabcfd67f9025cd.png)
+
+```text
+Manuel Duarte, [2026.12.15 21:40]
+[ Foto ]
+
+Marlon Domingues, [2026.12.15 21:40]
+😂
+
+Tiago, [2026.12.15 21:40]
+obrigado
+
+Sirlei Aparecida Silva, [2026.12.15 21:40]
+0,03
+
+Michele, [2026.12.15 21:40]
+obrigado
+
+Samuel jr, [2026.12.15 21:40]
+0.16
+
+oliveira, [2026.12.15 21:40]
+0,56
+
+Manuel Duarte, [2026.12.15 21:40]
+yesssss
+
+Alberto, [2026.12.15 21:40]
+1.01 obrigada
+
+Micaela, [2026.12.15 21:40]
+esgotado
+
+Laura, [2026.12.15 21:40]
+obrigado
+
+Maria, [2026.12.15 21:40]
+0.84
+
+Paulo, [2026.12.15 21:40]
+0,82
+
+Hugo, [2026.12.15 21:40]
+obrigado
+
+Sandra de Sá Pereira, [2026.12.15 21:40]
+1, 13
+
+Helenice, [2026.12.15 21:40]
+0,53
+
+Dulce, [2026.12.15 21:40]
+1.09
+
+Omar, [2026.12.15 21:40]
+0,24
+
+Said Ali, [2026.12.15 21:40]
+Obrigada Theodore excelente reunião 🙋 👏0.24
+
+Cristina, [2026.12.15 21:40]
+obrigado
+
+Sílvia Diogo, [2026.12.15 21:40]
+0,15 😞
+
+Ediney007, [2026.12.15 21:40]
+obrigado
+
+santiago Lourenço, [2026.12.15 21:40]
+Obrigado 🙏
+
+lorena, [2026.12.15 21:40]
+obrigada
+
+Andre Azevedo, [2026.12.15 21:40]
+0.9
+
+Carlos Sousa, [2026.12.15 21:40]
+042
+
+Marlon Domingues, [2026.12.15 21:40]
+0,08 obrigado Theodore
+
+Filipa pires, [2026.12.15 21:40]
+nao fui a tempo
+
+MORETTO, [2026.12.15 21:40]
+Valeu Theodore
+
+Rodrigues, [2026.12.15 21:40]
+0,36
+
+Xinha, [2026.12.15 21:40]
+1 .12   esqueci de levar as mãos 😳😅😅😅
+
+Theodore, [2026.12.15 21:40]
+[ Foto ]
+
+jbezerra, [2026.12.15 21:40]
+0.05
+
+Joel ferros, [2026.12.15 21:40]
+[ Foto ]
+
+cintia cortes, [2026.12.15 21:40]
+👏👏👏
+
+mimi, [2026.12.15 21:40]
+Garcias 🥷🏽
+
+Ailine, [2026.12.15 21:40]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/12384722af41ae7cc1d42b4a716df7403ee16e035d0d56dfa158864aab893bd7.png)
+[Contexto 2](../../assets/originals/bd11f5b57cd052bed18ff5248fb0da113ee50c0ff8bd809f0ff4979f5bc021af.png)
+[Contexto 3](../../assets/originals/8cd1d0072a89ae19ddf0c59b97994006f87ddadd9a24ce547299133033770671.png)
+[Contexto 4](../../assets/originals/1de97b199cecfca2649288000982ba1e1e55bd84a18015ad8836e00a32963788.png)
+[Contexto 5](../../assets/originals/d3637e60650b51ac252f1a1fe70b6abd28c2e8157e1361e4f7647a0bf22f597d.png)
+[Contexto 6](../../assets/originals/168acde3e3bdb039f1d569d2537e99076208679e0311db1924b04dad6f1ec1a2.png)
+[Contexto 7](../../assets/originals/591ae5a86b46d03e6ad6792992aa12e3841b4e5dd5012ec46b7e75f758452e2b.png)
+[Contexto 8](../../assets/originals/01969bf7ecde1bab0bd317ffc48a648a8ef1e000f7e2518d8cabcfd67f9025cd.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/f0166414e30e2e657a2dc16da70ed8cb484b346c8178f08e591ee203c0b42b1d.png)
+
+```text
+Mily, [2026.12.15 21:40]
+0,53
+
+Anizalda Pires, [2026.12.15 21:40]
+0.37
+
+Alexandre Souza - Brasil, [2026.12.15 21:40]
+obrigado
+
+joao pedro, [2026.12.15 21:40]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.15 21:40]
+[ Foto ]
+
+alan, [2026.12.15 21:40]
+0.89
+
+MNEVES, [2026.12.15 21:40]
+0.50
+
+Cleitin, [2026.12.15 21:40]
+obrigado
+
+castelejo, [2026.12.15 21:40]
+0.17
+
+nuñez, [2026.12.15 21:40]
+0.11
+
+Santos, [2026.12.15 21:40]
+0.6😣
+
+Mariana, [2026.12.15 21:40]
+0.89
+
+Samuel, [2026.12.15 21:40]
+obrigado
+
+Agnalda, [2026.12.15 21:40]
+obrigada chefe
+
+Vale, [2026.12.15 21:40]
+esgotado
+
+Welington, [2026.12.15 21:40]
+obrigado
+
+SiriusBar, [2026.12.15 21:40]
+0.5
+
+Manuel Duarte, [2026.12.15 21:40]
+[ Foto ]
+
+Marlon Domingues, [2026.12.15 21:40]
+😂
+
+Tiago, [2026.12.15 21:40]
+obrigado
+
+Sirlei Aparecida Silva, [2026.12.15 21:40]
+0,03
+
+Michele, [2026.12.15 21:40]
+obrigado
+
+Samuel jr, [2026.12.15 21:40]
+0.16
+
+oliveira, [2026.12.15 21:40]
+0,56
+
+Manuel Duarte, [2026.12.15 21:40]
+yesssss
+
+Alberto, [2026.12.15 21:40]
+1.01 obrigada
+
+Micaela, [2026.12.15 21:40]
+esgotado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63efc47191dc34ff93e537672de9269a52fafc65c290d76eecae4da9c84562a0.png)
+[Contexto 2](../../assets/originals/4a5ee25b2d54a64150dd9a206dd179087de4cf0c99d987f5c8e5f2e91cc881a4.png)
+[Contexto 3](../../assets/originals/647e1d66bdda1547cc4ed0702e1dfc389e3551357cd87bc37cd2bdd121ed443b.png)
+[Contexto 4](../../assets/originals/c9eb129d2f1e1be331db442e62457b3e3b1a14aee4618ff51d9c28511ed251f2.png)
+[Contexto 5](../../assets/originals/2bc6facbf0418b0691c9f05c6f8f84f9041f8314374ddd19d172632ffc1fff33.png)
+[Contexto 6](../../assets/originals/38293cb8ac12ef725c22ff0fead7b0b33be12aad9a36f662edb35e66134b16e1.png)
+[Contexto 7](../../assets/originals/d0123f33692dbd3c081ec57fa98ebc50603dac344716c3c7c02c943c7cea55cd.png)
+[Contexto 8](../../assets/originals/f0166414e30e2e657a2dc16da70ed8cb484b346c8178f08e591ee203c0b42b1d.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/47eaddb59dceeb020fb22333c2f68a5545ccd79ec7b0f6fed63d515b6b0aa5a1.png)
+
+```text
+jhordan, [2026.12.15 21:39]
+[ Foto ]
+
+lauri, [2026.12.15 21:39]
+0.45
+
+Anibal, [2026.12.15 21:39]
+0.57
+
+PC Cosmetics - Paula Cristina, [2026.12.15 21:39]
+0.16
+
+Andreia Lima, [2026.12.15 21:39]
+0.08
+
+Sandra, [2026.12.15 21:39]
+0.08
+
+Vady, [2026.12.15 21:39]
+0.99
+
+Leticia, [2026.12.15 21:40]
+0.99
+
+Priscila, [2026.12.15 21:40]
+[ Foto ]
+
+Joana, [2026.12.15 21:40]
+0.11
+
+Iuliana Sacara, [2026.12.15 21:40]
+0.29
+
+Albertino Costa, [2026.12.15 21:40]
+0,22 obrigado
+
+Bruna Mendes, [2026.12.15 21:40]
+0.18 uauuuu
+
+Ketiene, [2026.12.15 21:40]
+0.32
+
+Lucília, [2026.12.15 21:40]
+[ Foto ]
+
+Rick, [2026.12.15 21:40]
+0.02
+
+mariana, [2026.12.15 21:40]
+0.33 obrigada
+
+Anna Sofia, [2026.12.15 21:40]
+92😭
+
+Alexandre Souza - Brasil, [2026.12.15 21:40]
+1,0
+
+Antonio Cabello, [2026.12.15 21:40]
+0,96
+
+Mily, [2026.12.15 21:40]
+0,53
+
+Anizalda Pires, [2026.12.15 21:40]
+0.37
+
+Alexandre Souza - Brasil, [2026.12.15 21:40]
+obrigado
+
+joao pedro, [2026.12.15 21:40]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.15 21:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0166414e30e2e657a2dc16da70ed8cb484b346c8178f08e591ee203c0b42b1d.png)
+[Contexto 2](../../assets/originals/a273a81483d94db864162c601cbb56b0bbf2872f7878bef5a1ece375ef44f645.png)
+[Contexto 3](../../assets/originals/619876eb19683c291b3da9b3c348e91b6ffa3487e44c3ee608b58bd32b01f05b.png)
+[Contexto 4](../../assets/originals/20a2ed9bbe3564d92ed5caee385dd9eadb3eb01432ebcfc8b0f2d12f52739e19.png)
+[Contexto 5](../../assets/originals/de0e16da3192924d94fec572c4e258e4bdbdec6a217d9eb7246481d75aba657f.png)
+[Contexto 6](../../assets/originals/5e2d72da5e42dc9f702b1a92baab548c780790fb6c218a14bc92078c4be10dab.png)
+[Contexto 7](../../assets/originals/8b9cf5dcd13f3e0d816e4e5aed466332034f497c3dc6d340ab9e932ade4c27c7.png)
+[Contexto 8](../../assets/originals/47eaddb59dceeb020fb22333c2f68a5545ccd79ec7b0f6fed63d515b6b0aa5a1.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/9e2d1fad1b133d99a4f1181b26fdea4f30bb3e9f02832e3bc867a935ab669832.png)
+
+```text
+Fernando, [2026.12.15 21:37]
+Hoje ajudei um amigo a comprar um equipamento T5.
+
+Recompensa de recrutamento: 405 USDT
+Recompensa de 50%: 202,5 USDT
+
+Acumulei um total de: 607,5 USDT
+
+O meu amigo obteve 7 dias de direito de utilização do T6: 121x7=847 USDT
+
+Agradeço ao meu gestor e também à empresa TIMI!
+
+Anna Sofia, [2026.12.15 21:37]
+uai
+
+Theodore, [2026.12.15 21:38]
+OK, caros patrões, agora vou enviar o prémio da sorte.
+
+Theodore, [2026.12.15 21:38]
+Lavem as mãos e preparem-se para copiar.
+
+Theodore, [2026.12.15 21:39]
+Código da sorte: 689867. Quem tiver o número final do valor do prémio 99 pode receber um liquidificador no valor de 100 dólares.
+
+Theodore, [2026.12.15 21:39]
+[ Foto ]
+
+Daisy, [2026.12.15 21:39]
+0,56
+
+Tiago, [2026.12.15 21:39]
+0.69
+
+Rodrigo Carvalho, [2026.12.15 21:39]
+1,43
+
+Jacyra Sebastião, [2026.12.15 21:39]
+0.33
+
+Fábio, [2026.12.15 21:39]
+0.21
+
+Costa, [2026.12.15 21:39]
+0.18
+
+Abril, [2026.12.15 21:39]
+0.29
+
+Sandra Silva, [2026.12.15 21:39]
+0,74
+
+António Matias, [2026.12.15 21:39]
+0.24
+
+michele, [2026.12.15 21:39]
+não foi dessa vez k
+
+SiriusBar, [2026.12.15 21:39]
+👍
+
+Neves, [2026.12.15 21:39]
+0.04
+
+Agnalda, [2026.12.15 21:39]
+0, 64
+
+Daisy, [2026.12.15 21:39]
+Obrigada
+
+Carlos, [2026.12.15 21:39]
+0,84
+
+Joana, [2026.12.15 21:39]
+[ Foto ]
+
+Alessandro, [2026.12.15 21:39]
+029
+
+jhordan, [2026.12.15 21:39]
+[ Foto ]
+
+lauri, [2026.12.15 21:39]
+0.45
+
+Anibal, [2026.12.15 21:39]
+0.57
+
+PC Cosmetics - Paula Cristina, [2026.12.15 21:39]
+0.16
+
+Andreia Lima, [2026.12.15 21:39]
+0.08
+
+Sandra, [2026.12.15 21:39]
+0.08
+
+Vady, [2026.12.15 21:39]
+0.99
+
+Leticia, [2026.12.15 21:40]
+0.99
+
+Priscila, [2026.12.15 21:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/47eaddb59dceeb020fb22333c2f68a5545ccd79ec7b0f6fed63d515b6b0aa5a1.png)
+[Contexto 2](../../assets/originals/c796c7b37a6f91644fca1b7e40132069e58b0a9d25e4984690d4ab43f832885b.png)
+[Contexto 3](../../assets/originals/70ec2a8aa50efad4b21084a3a9ef3245ef79f5523abf0935dee4cb26d0232685.png)
+[Contexto 4](../../assets/originals/11bbad53f9de3fa4e365c3e151570bc6e83bd87ae44125598019a5229de1eabd.png)
+[Contexto 5](../../assets/originals/d015d9d8e3909636b22ae17d27959861dadaccc279e2d0e2e549ad1d2ab3f72b.png)
+[Contexto 6](../../assets/originals/72bb95c8641b05da64f691d4a3129b9325745d0724663b2b8cb663a7d4afd453.png)
+[Contexto 7](../../assets/originals/ac518b3cbbbe1cb54839c512c6bb863cbcec31785c8b8586d7f5111d3cbaab4a.png)
+[Contexto 8](../../assets/originals/9e2d1fad1b133d99a4f1181b26fdea4f30bb3e9f02832e3bc867a935ab669832.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/9ace4514e2e63b571f935e04db7c824c442a5b9fedaab27094c9b13653576a29.png)
+
+```text
+Salomé, [2026.12.15 21:37]
+[ Foto ]
+
+Olivia, [2026.12.15 21:37]
+[ Foto ]
+
+Guilherme, [2026.12.15 21:37]
+ur
+
+Rick, [2026.12.15 21:37]
+ué
+
+Olga, [2026.12.15 21:37]
+Obrigada pela reunião
+
+Fernando, [2026.12.15 21:37]
+[ Foto ]
+
+kadu, [2026.12.15 21:37]
+Kakak sim
+
+Fernando, [2026.12.15 21:37]
+[ Foto ]
+
+Bruna Mendes, [2026.12.15 21:37]
+Nossa
+
+Vargas, [2026.12.15 21:37]
+código
+
+Fernando, [2026.12.15 21:37]
+[ Foto ]
+
+Guilherme, [2026.12.15 21:37]
+ue
+
+Filipa pires, [2026.12.15 21:37]
+😅😅😅😅😂😂😂😂
+
+Fernando, [2026.12.15 21:37]
+Hoje ajudei um amigo a comprar um equipamento T5.
+
+Recompensa de recrutamento: 405 USDT
+Recompensa de 50%: 202,5 USDT
+
+Acumulei um total de: 607,5 USDT
+
+O meu amigo obteve 7 dias de direito de utilização do T6: 121x7=847 USDT
+
+Agradeço ao meu gestor e também à empresa TIMI!
+
+Anna Sofia, [2026.12.15 21:37]
+uai
+
+Theodore, [2026.12.15 21:38]
+OK, caros patrões, agora vou enviar o prémio da sorte.
+
+Theodore, [2026.12.15 21:38]
+Lavem as mãos e preparem-se para copiar.
+
+Theodore, [2026.12.15 21:39]
+Código da sorte: 689867. Quem tiver o número final do valor do prémio 99 pode receber um liquidificador no valor de 100 dólares.
+
+Theodore, [2026.12.15 21:39]
+[ Foto ]
+
+Daisy, [2026.12.15 21:39]
+0,56
+
+Tiago, [2026.12.15 21:39]
+0.69
+
+Rodrigo Carvalho, [2026.12.15 21:39]
+1,43
+
+Jacyra Sebastião, [2026.12.15 21:39]
+0.33
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e2d1fad1b133d99a4f1181b26fdea4f30bb3e9f02832e3bc867a935ab669832.png)
+[Contexto 2](../../assets/originals/bee9c4e7df6f1a9ab88af4f6cbb8ccd2bf9e831c0a3fe9bef30001cf54ddd4de.png)
+[Contexto 3](../../assets/originals/6cca752ea3bf3ebb5ad6a4a47c0bddda3cbe9ee45b83a1a5b0ef32d3ef77ee14.png)
+[Contexto 4](../../assets/originals/75bd3f0715a1064a3d8759c752f49a57a647fb84f16cf1ac1e8fa1e1d1f8a993.png)
+[Contexto 5](../../assets/originals/8dc8ce44ba37c3a3478eb8c00d434f2654255191ac2e37795b40bba2e6c744c4.png)
+[Contexto 6](../../assets/originals/f5593e8c3cf3e725cafda4336170049f45608d24bd56046ce884b7cac39bdf0b.png)
+[Contexto 7](../../assets/originals/b3c7f5627682f03d11cd429a6b39c94567559051d6f821756b2262f8738b7a0f.png)
+[Contexto 8](../../assets/originals/9ace4514e2e63b571f935e04db7c824c442a5b9fedaab27094c9b13653576a29.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/7fe16ae34787a3cb004b0138e5c2d9fcfb312eeb6f45e010a278e43686f8ffac.png)
+
+```text
+paulo h, [2026.12.15 21:36]
+Se for tanajura é bom
+
+alan, [2026.12.15 21:36]
+SIIIM
+
+Bruno, [2026.12.15 21:36]
+sim
+
+Rui, [2026.12.15 21:36]
+obrigado
+
+Olivia, [2026.12.15 21:36]
+Estou agora com o meu amigo. Acabei de o ajudar a comprar o dispositivo T5. O meu amigo pode usufruir de 7 dias de rendimentos do dispositivo T6, e a minha recompensa também já está na minha conta TIMI.
+
+MNEVES, [2026.12.15 21:36]
+sim
+
+SiriusBar, [2026.12.15 21:36]
+[ Foto ]
+
+Vargas, [2026.12.15 21:36]
+sim
+
+Sónia Santos, [2026.12.15 21:36]
+obrigada pela reuniao
+
+paulo h, [2026.12.15 21:36]
+Fecha o grupo theodore
+
+Neves, [2026.12.15 21:36]
+Código theoforo
+
+Micaela, [2026.12.15 21:37]
+[ Foto ]
+
+Luciana Monteiro, [2026.12.15 21:37]
+😱😊😱😊😱
+
+kadu, [2026.12.15 21:37]
+Fecha
+
+Mendes, [2026.12.15 21:37]
+boa noite a todos 
+Deus abençoe
+
+paulo h, [2026.12.15 21:37]
+O povo que conversa kk
+
+michele, [2026.12.15 21:37]
+acaba pelo amor de Deus k k k
+
+Gustavo Gomes, [2026.12.15 21:37]
+kkkkk
+
+Guilherme, [2026.12.15 21:37]
+ur
+
+Diogo Castanheira, [2026.12.15 21:37]
+ok
+
+Salomé, [2026.12.15 21:37]
+[ Foto ]
+
+Olivia, [2026.12.15 21:37]
+[ Foto ]
+
+Guilherme, [2026.12.15 21:37]
+ur
+
+Rick, [2026.12.15 21:37]
+ué
+
+Olga, [2026.12.15 21:37]
+Obrigada pela reunião
+
+Fernando, [2026.12.15 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ace4514e2e63b571f935e04db7c824c442a5b9fedaab27094c9b13653576a29.png)
+[Contexto 2](../../assets/originals/2c5a5b29f8f6f0115f93477176057c0dd6d8adb782cfd849950833779ec9ee36.png)
+[Contexto 3](../../assets/originals/dcca1a379ceaf712edb21d8b7b028495e22fa0ae0a03dc0fc6e7340f08218009.png)
+[Contexto 4](../../assets/originals/07b275bb54cf0fc25afe4bd93d27fd9a1c9d16151fece9bb4f1718e7407c1145.png)
+[Contexto 5](../../assets/originals/635972aec476e55e399fbd72b3e2163740f4830244528911c93917a1e42c979a.png)
+[Contexto 6](../../assets/originals/6ad0e57b49166d389cd0f3990d81071aad2573a485c3b57188bb623163ba49d5.png)
+[Contexto 7](../../assets/originals/c794b08af39a70592938f2d2e1f4d77dd22a7f26500bbd9d49e4969ffd549090.png)
+[Contexto 8](../../assets/originals/7fe16ae34787a3cb004b0138e5c2d9fcfb312eeb6f45e010a278e43686f8ffac.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/aa133a3200dee94adcf3e4803b7a032c483730a61505f739dd5f6614a9c81040.png)
+
+```text
+Said Ali, [2026.12.15 21:35]
+Boa gastronomia 👌😊😋
+
+paulo h, [2026.12.15 21:35]
+Calango com tapioca
+
+Marta pereira, [2026.12.15 21:35]
+Obrigada
+
+seven, [2026.12.15 21:35]
+tem que exprimentar theodore é bom
+
+Micaela.Costa, [2026.12.15 21:35]
+tenho tantas fotos que não consigo encontrar as dos jantares. mas fiz alguns 🙂
+
+Jorgedias, [2026.12.15 21:35]
+🤣
+
+Vargas, [2026.12.15 21:35]
+👍🏻
+
+Xinha, [2026.12.15 21:36]
+😂😂😂😂😜
+
+Denis Cabral, [2026.12.15 21:36]
+[ Foto ]
+
+alan, [2026.12.15 21:36]
+CODIGUIIIN
+
+Tiago, [2026.12.15 21:36]
+kkk
+
+Anna Sofia, [2026.12.15 21:36]
+formiga frita
+
+João Montes, [2026.12.15 21:36]
+Excelente reunião obrigado 🙏🏻 Theodore
+
+Diogo Castanheira, [2026.12.15 21:36]
+baratinhas fritas...
+
+Alessandra, [2026.12.15 21:36]
+novo cardápio brasileiro que o governo propôs kkk
+
+Sonia, [2026.12.15 21:36]
+Que
+
+Alexandre, [2026.12.15 21:36]
+0k foi bom reunião de hoje ya Theodore
+
+SERGIOSILVA, [2026.12.15 21:36]
+😎
+
+Theodore, [2026.12.15 21:36]
+Já passaram cinco minutos? Há demasiadas mensagens, não consigo entrar.😄
+
+Miguel Libanio, [2026.12.15 21:36]
+😂😂😂
+
+Eduardo Viegas, [2026.12.15 21:36]
+Excelente reunião Theodore 🙏
+
+Jacyra Sebastião, [2026.12.15 21:36]
+Obrigada 
+Boa noite
+
+maria quintinhas, [2026.12.15 21:36]
+😂😂😂😂😂😂
+
+paulo h, [2026.12.15 21:36]
+Se for tanajura é bom
+
+alan, [2026.12.15 21:36]
+SIIIM
+
+Bruno, [2026.12.15 21:36]
+sim
+
+Rui, [2026.12.15 21:36]
+obrigado
+
+Olivia, [2026.12.15 21:36]
+Estou agora com o meu amigo. Acabei de o ajudar a comprar o dispositivo T5. O meu amigo pode usufruir de 7 dias de rendimentos do dispositivo T6, e a minha recompensa também já está na minha conta TIMI.
+
+MNEVES, [2026.12.15 21:36]
+sim
+
+SiriusBar, [2026.12.15 21:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7fe16ae34787a3cb004b0138e5c2d9fcfb312eeb6f45e010a278e43686f8ffac.png)
+[Contexto 2](../../assets/originals/cd31d56caf3b32d7f22f35816f93893d863d020bb1c53ddf3f89815f6bc86a9c.png)
+[Contexto 3](../../assets/originals/be3d518ad7d5e63e7f5a9ff5d3bfe4617b666d7ca421949957a04cf517b9f2e3.png)
+[Contexto 4](../../assets/originals/edef005172628cfb984f759959b87a42bba341b51afbb40e753f2f4aa2f8db1f.png)
+[Contexto 5](../../assets/originals/634fa763ae548393c039949f5d4193d72c45a57d34af11b9e95cd7a1d91bb5f2.png)
+[Contexto 6](../../assets/originals/4851e3d800eeef42588574bf19662aa46fa8eb945e633067f14779ea363cd8e4.png)
+[Contexto 7](../../assets/originals/20acd0d34e0d02c5fb13f5ef4eee70e762573d43199e3a8771d66e004ad7eccf.png)
+[Contexto 8](../../assets/originals/aa133a3200dee94adcf3e4803b7a032c483730a61505f739dd5f6614a9c81040.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/b098fdd329727a4fadd3e131b546fe31b655b391aadb7fb7a27832d5dfa70e5e.png)
+
+```text
+melo, [2026.12.15 21:35]
+[ Foto ]
+
+Olivia, [2026.12.15 21:35]
+[ Foto ]
+
+Aliona, [2026.12.15 21:35]
+É verdade não vamos apanhar o código
+
+Xinha, [2026.12.15 21:35]
+🍺☕️🎂🎂
+
+silva, [2026.12.15 21:35]
+Boa noite
+
+Odália, [2026.12.15 21:35]
+Muito bom
+
+Viorica, [2026.12.15 21:35]
+😄
+
+Bruno, [2026.12.15 21:35]
+😅
+
+Theodore, [2026.12.15 21:35]
+😱😱
+
+Alexandra Salvador, [2026.12.15 21:35]
+excelente reunião,  obrigado Theodore 😘😘😘
+
+SiriusBar, [2026.12.15 21:35]
+Oi menina.. bjs
+
+Dayane, [2026.12.15 21:35]
+obrigada
+
+Joana, [2026.12.15 21:35]
+obfigada
+
+paulo h, [2026.12.15 21:35]
+Calando feito com tapioca
+
+Charles, [2026.12.15 21:35]
+😂😂
+
+Joana, [2026.12.15 21:35]
+obrigada
+
+Joana, [2026.12.15 21:35]
+obrigada
+
+Vargas, [2026.12.15 21:35]
+excelente reunião MT obg
+
+Ailine, [2026.12.15 21:35]
+obrigado
+
+maria quintinhas, [2026.12.15 21:35]
+ratos e melhor
+
+Said Ali, [2026.12.15 21:35]
+Boa gastronomia 👌😊😋
+
+paulo h, [2026.12.15 21:35]
+Calango com tapioca
+
+Marta pereira, [2026.12.15 21:35]
+Obrigada
+
+seven, [2026.12.15 21:35]
+tem que exprimentar theodore é bom
+
+Micaela.Costa, [2026.12.15 21:35]
+tenho tantas fotos que não consigo encontrar as dos jantares. mas fiz alguns 🙂
+
+Jorgedias, [2026.12.15 21:35]
+🤣
+
+Vargas, [2026.12.15 21:35]
+👍🏻
+
+Xinha, [2026.12.15 21:36]
+😂😂😂😂😜
+
+Denis Cabral, [2026.12.15 21:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa133a3200dee94adcf3e4803b7a032c483730a61505f739dd5f6614a9c81040.png)
+[Contexto 2](../../assets/originals/ab7ba4411fbdb4a92ccd9e20470e7c1bcc581ee65ba21c9de24df84cd2c9b825.png)
+[Contexto 3](../../assets/originals/c167454b71ce5b85ed699406c7630a9088c24391d9bde2d214504e2f67d83074.png)
+[Contexto 4](../../assets/originals/9d427f65c1bd1849e382ee070faea5e37b3cd2ebb2e21956522606c74ebb0058.png)
+[Contexto 5](../../assets/originals/e3a73dc8e83a3d06ba60e4b7533db9668b3606a102014195117265597a4a0803.png)
+[Contexto 6](../../assets/originals/b0297e72eb73b3ec1728dc6bcf3e2e9b8fcdf0461c109db76f3ce65dbb4304fc.png)
+[Contexto 7](../../assets/originals/11abffc9c0abae5eedbea2f5cd3f5768181ed79fc5bcb5e9349b19e4c137b4a9.png)
+[Contexto 8](../../assets/originals/8f94601ad991ec57b5f93f129bf32a2edd14d08145448493d41813453fa0ccb3.png)
+[Contexto 9](../../assets/originals/b098fdd329727a4fadd3e131b546fe31b655b391aadb7fb7a27832d5dfa70e5e.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/ae3c57b59e4a134ca26b62e102ab7154c5b7d0e04779f2a69aab46d928bc375e.png)
+
+```text
+Anna Sofia, [2026.12.15 21:34]
+sempre arrasando 😍
+
+Samuel, [2026.12.15 21:34]
+ok
+
+Welington, [2026.12.15 21:34]
+obrigado
+
+Afonso, [2026.12.15 21:34]
+boa noite
+
+Cristina, [2026.12.15 21:34]
+obrigado
+
+Odália, [2026.12.15 21:34]
+[ Foto ]
+
+Hugo, [2026.12.15 21:34]
+obrigado
+
+Tatss, [2026.12.15 21:34]
+Obrigada
+
+Mily, [2026.12.15 21:34]
+Reunião divertida
+
+Laura, [2026.12.15 21:34]
+obrigado
+
+Bruno, [2026.12.15 21:34]
+já chega se não, ninguém apanha o código
+
+Andreia B., [2026.12.15 21:34]
+obrigada
+
+jhordan, [2026.12.15 21:34]
+Obrigado
+
+Filipa pires, [2026.12.15 21:34]
+que reunião  boa 😅😂😅😂😅
+
+Denis Cabral, [2026.12.15 21:34]
+[ Foto ]
+
+Sonia, [2026.12.15 21:34]
+😍
+
+Omar, [2026.12.15 21:35]
+Kkkk
+
+Mily, [2026.12.15 21:35]
+🤣
+
+maria quintinhas, [2026.12.15 21:35]
+excelente reunião
+
+seven, [2026.12.15 21:35]
+comam cobras e lagartos fritos
+
+melo, [2026.12.15 21:35]
+[ Foto ]
+
+Olivia, [2026.12.15 21:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b098fdd329727a4fadd3e131b546fe31b655b391aadb7fb7a27832d5dfa70e5e.png)
+[Contexto 2](../../assets/originals/c740e4810d28fdf9e751ae76b57137937c26047fb2bc148b0aa73fe3a8fa2438.png)
+[Contexto 3](../../assets/originals/3833d8448d6da7b6f2ca4ee0af1a8ea765c1d5af49ebd7c076c4bb385407d1e0.png)
+[Contexto 4](../../assets/originals/70e62647d8080436d5c16c4ff778b96fae3e06b398bd63245a420b91aaa5a630.png)
+[Contexto 5](../../assets/originals/2ba89a45e15ce6afaf5bcbdef73ae58543581ec206bdb391894bb3752e93b9fc.png)
+[Contexto 6](../../assets/originals/1921eeef55d900266c95789434418c1e4c709d8ff44447433a106b8b06c1ad6b.png)
+[Contexto 7](../../assets/originals/6320b1626c8a8cb87be357773f05a901788012c4586bef8489959c65ce3d36ef.png)
+[Contexto 8](../../assets/originals/ae3c57b59e4a134ca26b62e102ab7154c5b7d0e04779f2a69aab46d928bc375e.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/97f7b8603e6ba73c70b00d408edf7d7f133a28d74cb7df6d15d7aef64e2c3372.png)
+
+```text
+Bruna Mendes, [2026.12.15 21:33]
+[ Foto ]
+
+maria quintinhas, [2026.12.15 21:33]
+uns ratos grelhados e muito bom
+
+Anaisa Clementina, [2026.12.15 21:33]
+[ Foto ]
+
+Williams, [2026.12.15 21:33]
+🙀
+
+cintia cortes, [2026.12.15 21:34]
+Theodore trava as mensagem uns minutos antes de mandar o código pq assim n conseguimos ver o código
+
+sandra, [2026.12.15 21:34]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.15 21:34]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.15 21:34]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.15 21:34]
+ok
+
+Cleitin, [2026.12.15 21:34]
+ok
+
+Juvenil, [2026.12.15 21:34]
+reunião muito produtiva
+
+Vargas, [2026.12.15 21:34]
+é uma delícia 🤣🤣🤣🤣
+
+Lorenzo, [2026.12.15 21:34]
+[ Foto ]
+
+Anna Sofia, [2026.12.15 21:34]
+sempre arrasando 😍
+
+Samuel, [2026.12.15 21:34]
+ok
+
+Welington, [2026.12.15 21:34]
+obrigado
+
+Afonso, [2026.12.15 21:34]
+boa noite
+
+Cristina, [2026.12.15 21:34]
+obrigado
+
+Odália, [2026.12.15 21:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae3c57b59e4a134ca26b62e102ab7154c5b7d0e04779f2a69aab46d928bc375e.png)
+[Contexto 2](../../assets/originals/e99091d7221c0bf6f25eb8a4b2179481dc365286d311cf50b7361e92f6a86b1c.png)
+[Contexto 3](../../assets/originals/beffa4da208cdeeb22f144d842efebeaa22251eb9c70fb7411724a2dbbcca744.png)
+[Contexto 4](../../assets/originals/e4863fac81d0b6d233c64996fb4caa7e49a71f27e0b7b70813b7496b337b3565.png)
+[Contexto 5](../../assets/originals/ea78acf41ff88dd8aacff769f39f7dfa8fcf84f7794c8bf641ce4bdb9d2f4e57.png)
+[Contexto 6](../../assets/originals/788e5b92defcfb0c862beedee386005fcffa8de23a557e541c8ea960152c652a.png)
+[Contexto 7](../../assets/originals/a4ca98bbef6aa3bead889b616f6d6993076c083a0f76affdb4ba803058e6c223.png)
+[Contexto 8](../../assets/originals/97f7b8603e6ba73c70b00d408edf7d7f133a28d74cb7df6d15d7aef64e2c3372.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/327fd7926122005ad7fa27ce75c3634a926bb88b9456d364acd2ec162eefd805.png)
+
+```text
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Vídeo ]
+
+Claudilene, [2026.12.15 21:33]
+[ Vídeo ]
+
+Claudilene, [2026.12.15 21:33]
+[ Vídeo ]
+
+Claudilene, [2026.12.15 21:33]
+[ Vídeo ]
+
+Claudilene, [2026.12.15 21:33]
+[ Vídeo ]
+
+MORETTO, [2026.12.15 21:33]
+Na TIMI tem umas moças bunitas tb pelo jeito rss
+
+Bruna Mendes, [2026.12.15 21:33]
+[ Foto ]
+
+maria quintinhas, [2026.12.15 21:33]
+uns ratos grelhados e muito bom
+
+Anaisa Clementina, [2026.12.15 21:33]
+[ Foto ]
+
+Williams, [2026.12.15 21:33]
+🙀
+
+cintia cortes, [2026.12.15 21:34]
+Theodore trava as mensagem uns minutos antes de mandar o código pq assim n conseguimos ver o código
+
+sandra, [2026.12.15 21:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/97f7b8603e6ba73c70b00d408edf7d7f133a28d74cb7df6d15d7aef64e2c3372.png)
+[Contexto 2](../../assets/originals/2707a8f5eac6ac8c2d11e09a57786f80911099fca9b9bf7e52799e1d1814344b.png)
+[Contexto 3](../../assets/originals/18371bc8149d326488aa30b17f8ffdefcf714d804437d62a432dd6d7962646bf.png)
+[Contexto 4](../../assets/originals/12e6a9af1b2b2550826bc590436119f4bcf07314301a219d6e6b18bda402067b.png)
+[Contexto 5](../../assets/originals/dbec2ce0b46d5ade154888fc9ba5b6ce695e307d14a4b0795f26d6525f204f84.png)
+[Contexto 6](../../assets/originals/f8d34af5d61d2445e66d325070a2f938ca0b634aa2d6fbc806cd8ac24ed4f584.png)
+[Contexto 7](../../assets/originals/e0e6e93d3470498592cf6af63aea19a5f38d08c628acbbf808ec4470956bb508.png)
+[Contexto 8](../../assets/originals/327fd7926122005ad7fa27ce75c3634a926bb88b9456d364acd2ec162eefd805.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/532951eea97e99b056d1ed537ea1ba2c36aff2760b8983a2f21f2b50d945f242.png)
+
+```text
+Anaisa Clementina, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a866d203617fb8fc530a7d34e8aeefd090f7b3e5f32a9347717f3e9bb844497b.png)
+[Contexto 2](../../assets/originals/08217dc4602973ad202d26e08df2cf7ec188db4d696b1cf8f868362e2922aff9.png)
+[Contexto 3](../../assets/originals/ba01d47d9172edf26b74a8f20922dcc6594afe723faf8d69875ded7f57ce3171.png)
+[Contexto 4](../../assets/originals/2b2c08933464917f0dc8bcd6fb3aef0df9aa6191c78a86f3c407c12baa99b491.png)
+[Contexto 5](../../assets/originals/7bd0d6201e69749e857cb3b45646ddecfdb89fde237704d3601bfffbdba2b777.png)
+[Contexto 6](../../assets/originals/c338bd47bb5f4315d7465b669c31da43b13881c32bf7b42c865c87be2a79872e.png)
+[Contexto 7](../../assets/originals/769d8821986876ced222b6a76b8e6bec68f558f2d07d7fe450029bdf135cc74f.png)
+[Contexto 8](../../assets/originals/532951eea97e99b056d1ed537ea1ba2c36aff2760b8983a2f21f2b50d945f242.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/e73708c49ce72842be9eb3242b4fd1f9e7f7ab03b263ce206176863987fea8c8.png)
+
+```text
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Vargas, [2026.12.15 21:33]
+MT boa reunião
+
+Anaisa Clementina, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e73708c49ce72842be9eb3242b4fd1f9e7f7ab03b263ce206176863987fea8c8.png)
+

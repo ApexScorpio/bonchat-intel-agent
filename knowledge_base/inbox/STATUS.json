@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T03:24:48.650568",
+  "at": "2026-12-16T04:06:23.702754",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -152,18 +152,13 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "scan_key": "6f200acac0b83ea2192297730e0c19c010bf05df657b7e1b97decbbd9a135318",
-      "frames": 186,
+      "scan_key": "8dcdae8da30b366e472ba77766f259f07d8e41caef3cbc079a699f4246bc6d0c",
+      "frames": 184,
       "native_blocks": 28,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VISIBLE_SELECTION_INCOMPLETE",
-      "draft_exported": false,
-      "native_published": true,
-      "archive": "knowledge_base/messages/6f200acac0b83ea2192297730e0c19c010bf05df657b7e1b97decbbd9a135318/index.md",
-      "remote_commit": "ca5e93bc9fae97d61112b733ac5ff6305bbcd3c3"
+      "native_text_complete": false
     },
     "TIMI--NO.08": {
       "complete": true,
@@ -197,14 +192,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 10,
-    "native_copy_seconds": 25.014,
+    "native_copy_calls": 11,
+    "native_copy_seconds": 27.48,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 463.203,
-    "native_batch_elapsed_seconds": 235.837,
-    "native_batch_views": 66,
-    "native_batch_messages": 124
+    "elapsed_seconds": 2958.25,
+    "native_batch_elapsed_seconds": 240.432,
+    "native_batch_views": 67,
+    "native_batch_messages": 128
   },
   "purpose": null,
   "scope_id": null,
@@ -1638,6 +1633,12 @@
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 47,
       "captured_at": "2026-12-16T00:12:07.717663"
+    },
+    {
+      "scan_key": "8dcdae8da30b366e472ba77766f259f07d8e41caef3cbc079a699f4246bc6d0c",
+      "channel": "TIMI-68",
+      "frames": 184,
+      "captured_at": "2026-12-16T00:31:58.220781"
     }
   ],
   "latest_native_commit": "ed443ed0616ad0c19b8008c49c07ac845304e37c"
