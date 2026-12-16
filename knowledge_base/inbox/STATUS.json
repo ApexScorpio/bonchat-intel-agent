@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T00:02:11.639583",
+  "at": "2026-12-16T00:02:49.963695",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -23,7 +23,13 @@
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "leitura nativa por lotes",
+      "read_complete": false,
+      "scan_key": "bcbba54abf2fd20a1f295e01629a9cec8b174a6b96b583c7e25f8921b8c44f31",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "TIMI-NeWs": {
       "complete": false,
@@ -57,11 +63,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 2.045,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 128.438
+    "elapsed_seconds": 166.766,
+    "native_batch_elapsed_seconds": 5.445,
+    "native_batch_views": 1,
+    "native_batch_messages": 4
   },
   "purpose": null,
   "scope_id": null,
@@ -1417,6 +1426,12 @@
       "channel": "Grupo de reuniões",
       "frames": 1,
       "captured_at": "2026-12-16T00:02:02.981489"
+    },
+    {
+      "scan_key": "bcbba54abf2fd20a1f295e01629a9cec8b174a6b96b583c7e25f8921b8c44f31",
+      "channel": "Parceiro sénior.",
+      "frames": 1,
+      "captured_at": "2026-12-16T00:02:41.190932"
     }
   ]
 }
