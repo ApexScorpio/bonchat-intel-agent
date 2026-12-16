@@ -692,3 +692,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/64e28d6b1b1d4df6c736c67aa235abae8a8134087fb58f4bd21744dc57c4da5c.png)
 [Contexto 8](../../assets/originals/b026cdbe86b82664208210c7770b663650e01d25cdf69bc68fd292078f063a97.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/862831f6c9c6069f23ac96b2702e1232046a2cff2d08d41f2fea73c8768e5ade.png)
+
+```text
+Alice, [2026.12.15 20:05]
+[ Foto ]
+
+Sara, [2026.12.15 20:05]
+Pode ajudar-me sff?
+
+Victor De Avila, [2026.12.15 20:05]
+Esse que você selecionou não é o tênis
+
+TIMI Mall — Administrador, [2026.12.15 20:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:05]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 31% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Danielle Sampaio, [2026.12.15 20:05]
+[ Foto ]
+
+Danielle Sampaio, [2026.12.15 20:05]
+🫡🫡
+
+Lucy MArie, [2026.12.15 20:06]
+Contacte o seu gestor ou o assistente do TIMI Mall
+
+Victor De Avila, [2026.12.15 20:06]
+A senha de transação é uma senha que você definiu
+
+Sara, [2026.12.15 20:06]
+Eu sei. É o das luvas. Já não se pode investir neste?
+
+Victor De Avila, [2026.12.15 20:06]
+As pessoas costumam colocar 123456
+
+Victor De Avila, [2026.12.15 20:06]
+Pode sim!
+
+Francisco, [2026.12.15 20:07]
+[ Foto ]
+
+Francisco, [2026.12.15 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d0243f4345d45a92d269bab6b382795925c117cc8d6490c0042a950dd9c8a50.png)
+[Contexto 2](../../assets/originals/005af87a6d648e39f2bf8da935175ee125a63086edb811cfcc3adc565c2aa977.png)
+[Contexto 3](../../assets/originals/794c2ea70e88535fad3e1a5e66cdffc436628bdaeef2dc6c89c9311c4ccf7914.png)
+[Contexto 4](../../assets/originals/d520fbe4dd5f566d9515cf60d337425158abbf39274813b2f192396350c9f4b1.png)
+[Contexto 5](../../assets/originals/81f052da5ce8ddec372b921ec6fbeee38a849395fc1f3f654512c1908005a1e1.png)
+[Contexto 6](../../assets/originals/9d5a1f7143b8616d9d7ebf88c92e9abe0de73e7b361cbd2b3b30b43be24302cd.png)
+[Contexto 7](../../assets/originals/acaf0b065207ea80c054e4867205af853448520e84f32455d66826e0992a36f5.png)
+[Contexto 8](../../assets/originals/862831f6c9c6069f23ac96b2702e1232046a2cff2d08d41f2fea73c8768e5ade.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/0fcc6faf336c1d405b8858ffa64f245ded6b73e3fb28cee530fe45d6636ccd82.png)
+
+```text
+Sara, [2026.12.15 20:03]
+Alguém me pode ajudar?
+
+Sara, [2026.12.15 20:03]
+Sff
+
+Marilda, [2026.12.15 20:03]
+[ Foto ]
+
+Victor De Avila, [2026.12.15 20:03]
+Onde está o problema?
+
+Marilda, [2026.12.15 20:04]
+obrigada  a quem me ajudou, consegui.
+
+Victor De Avila, [2026.12.15 20:04]
+Manda print! Eu acabei de conseguir, posso ajudar
+
+Sara, [2026.12.15 20:04]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 20:04]
+[ Foto ]
+
+Sara, [2026.12.15 20:05]
+O que faço?
+
+Alice, [2026.12.15 20:05]
+[ Foto ]
+
+Sara, [2026.12.15 20:05]
+Pode ajudar-me sff?
+
+Victor De Avila, [2026.12.15 20:05]
+Esse que você selecionou não é o tênis
+
+TIMI Mall — Administrador, [2026.12.15 20:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/862831f6c9c6069f23ac96b2702e1232046a2cff2d08d41f2fea73c8768e5ade.png)
+[Contexto 2](../../assets/originals/acd8a5f1090a8c842c2a63b1c0c5b3f7f3bfb85119931229d4748882d68981be.png)
+[Contexto 3](../../assets/originals/b2200dd22a607da98d7614ddd768e1780f12faac30009f42e6015eed56d2d45d.png)
+[Contexto 4](../../assets/originals/582afb76c2a5833d182ab8d1cc115a3c1ec99aabb7af9003e51f6a8730e32960.png)
+[Contexto 5](../../assets/originals/487c96aacfc733c7a1f89d4e0775601f9d95c81124931a608ff4707bce151576.png)
+[Contexto 6](../../assets/originals/120bc1ab25d8c0f00901913b4ea5bd95f058e04c2ad1bc661f107d7069529809.png)
+[Contexto 7](../../assets/originals/50ecc048f8c2f5256380272b74d1bc4708b283d63864f9f3449d8b11cb835b91.png)
+[Contexto 8](../../assets/originals/0fcc6faf336c1d405b8858ffa64f245ded6b73e3fb28cee530fe45d6636ccd82.png)
+
