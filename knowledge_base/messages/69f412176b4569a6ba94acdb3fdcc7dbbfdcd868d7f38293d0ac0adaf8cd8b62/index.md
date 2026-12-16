@@ -3883,3 +3883,144 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ddf079531cfb5749e67ff2736a8bc18f173993b3a6c1a794ace219e1542e159a.png)
 [Contexto 8](../../assets/originals/37bfbe83432000e57eec709b26d20b94db9ea3a531d700d156ef9db7cbf05013.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/5ed4cd549729c27c1dae43bfaaa9151134b2858b3912a82133968989aeca28a7.png)
+
+```text
+Leonardo, [2026.12.15 19:36]
+[ Foto ]
+
+Jesus, [2026.12.15 19:37]
+[ Foto ]
+
+Jorgedias, [2026.12.15 19:37]
+boa noite
+
+helton moura, [2026.12.15 19:37]
+boa noite 🌙
+
+helton moura, [2026.12.15 19:38]
+[ Arquivo : file_000000009c20820c9e13fbc15ec7eb51.png ]
+
+helton moura, [2026.12.15 19:38]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.15 19:38]
+Boa noite TIMI'S 💫🙏🏼✨️
+
+Adelta Castro💪🏾🧠, [2026.12.15 19:39]
+885465
+
+Francisco, [2026.12.15 19:39]
+[ Foto ]
+
+Sergio Santos, [2026.12.15 19:40]
+[ Foto ]
+
+Isabel Nobre, [2026.12.15 19:41]
+Boa noite
+
+Cart, [2026.12.15 19:41]
+boa noi
+
+Francisco, [2026.12.15 19:41]
+Ajudei o meu amigo a comprar o dispositivo T5 sem problemas, e ele ainda recebeu o direito de utilizar o dispositivo T6 durante 7 dias, podendo assim usufruir dos rendimentos do dispositivo... e a recompensa que recebi já está na minha conta TIMI.
+
+Guilherme, [2026.12.15 19:42]
+boa noite
+
+Cart, [2026.12.15 19:42]
+muito bom
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/37bfbe83432000e57eec709b26d20b94db9ea3a531d700d156ef9db7cbf05013.png)
+[Contexto 2](../../assets/originals/c4b9ec42c061c6ee20edabcbdeef9d510eb95a5da0012cb0095aecdd02dcd765.png)
+[Contexto 3](../../assets/originals/9336f8350aa43fdca84512d1b91c9450fafeeb260eacdee8eb8badab4777f7f7.png)
+[Contexto 4](../../assets/originals/64f9743af89139cd4aaa65891400858cf7b39a8cc45a04a6f193fd340e6769f6.png)
+[Contexto 5](../../assets/originals/1f4f5493a26c76ce460f281001727cbd19f5c324b41a9cf9bef58ecab9cb4d38.png)
+[Contexto 6](../../assets/originals/a0179c80c77dfb20a28e4f285d7883c5ae45169dbff3e1cb905c492557668e6e.png)
+[Contexto 7](../../assets/originals/025bd62b40c1ece876a344fcc2cbe0962e86b0a073b4133fcd72bbd50b1cb781.png)
+[Contexto 8](../../assets/originals/5ed4cd549729c27c1dae43bfaaa9151134b2858b3912a82133968989aeca28a7.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/f4c8443286115e8025b42b4f279d48af55ade2975011cbaa7b63a5d2d8703141.png)
+
+```text
+Paulinho Couto, [2026.12.15 19:33]
+Junte-se a nós todas as noites às 19:30 para explorar juntos mais conteúdos interessantes sobre a TIMI! Na minha transmissão em direto, não só pode aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão: 15 de dezembro de 2026 (terça-feira), 19:30 - 20:30
+
+Link da transmissão: https://www.youtube.com/live/qd7tdWG7irQ?is=K_0r3Tcr9Zp2BfNM
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Aguiar, [2026.12.15 19:33]
+Boa noite
+
+Leninha, [2026.12.15 19:33]
+boa noite
+
+nunes, [2026.12.15 19:33]
+Já saiu código dinâmico
+
+Djú, [2026.12.15 19:33]
+boa noite
+
+Gonçalves, [2026.12.15 19:33]
+Boa noite
+
+Salvador, [2026.12.15 19:34]
+[ Foto ]
+
+isac dantas, [2026.12.15 19:34]
+Olá a todos! Sou a isac.
+
+Hoje, consegui ajudar o meu colega de equipa Valtemir a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Lopez, [2026.12.15 19:34]
+[ Arquivo : IMG_7300-1.PNG ]
+
+lá gomes, [2026.12.15 19:34]
+Boa tarde
+
+Dani, [2026.12.15 19:35]
+Boa noite
+
+Pereira, [2026.12.15 19:35]
+boa noite
+
+João silva, [2026.12.15 19:36]
+boa noite
+
+Túlio Vaz, [2026.12.15 19:36]
+[ Foto ]
+
+Rodrigo, [2026.12.15 19:36]
+Pra cima
+
+João silva, [2026.12.15 19:36]
+boa noite
+
+Leonardo, [2026.12.15 19:36]
+[ Foto ]
+
+Jesus, [2026.12.15 19:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ed4cd549729c27c1dae43bfaaa9151134b2858b3912a82133968989aeca28a7.png)
+[Contexto 2](../../assets/originals/dc061234706d953c5eccff0c1cea2db638187ba0e38e2f0362a493f346cbc113.png)
+[Contexto 3](../../assets/originals/8fb5a33dc725c7f11301a0b42367f5c3919e06783a40774f534c82dd385d3aea.png)
+[Contexto 4](../../assets/originals/b6b169fa437c4e7fc461715ae26a0e1943598b3eeacb8502faac09b36043d906.png)
+[Contexto 5](../../assets/originals/fad49456a32932fb062fac90bdce7705d318fbd3143fdbe28ae16ea3dca6b08d.png)
+[Contexto 6](../../assets/originals/b7b765ff7d1f52d8b26a181e9d3558eea1295529794b701776407a1f538091ce.png)
+[Contexto 7](../../assets/originals/bd3244b4dee447c565bc606149eedeeffc68f36e0d70cfb96929fc7bfe790c40.png)
+[Contexto 8](../../assets/originals/f4c8443286115e8025b42b4f279d48af55ade2975011cbaa7b63a5d2d8703141.png)
+
