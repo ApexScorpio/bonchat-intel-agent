@@ -4819,3 +4819,211 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a4344ad09739e59b91c34835c816638a26cb2acfb8a5c48eaca6b2f7b6cc18ad.png)
 [Contexto 8](../../assets/originals/a5bd63c992781477f92ae8fe09f1125d18f4bfac696bee77f5e197184608af78.png)
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/92736c9c3304109f1b53be4a9447f4f3157920f3559a64f8c3e046c4677012a8.png)
+
+```text
+Suzana Alcantara, [2026.12.15 17:39]
+Assim também se evitam muitos problemas afinal a cooperação não é uma questão unilateral só quando o comerciante está disposto a participar e cumpre os requisitos aplicáveis é que as fases seguintes podem decorrer com mais facilidade
+
+Ferr.:, [2026.12.15 17:40]
+Show
+
+TIMI, [2026.12.15 17:41]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:41]
+🎉 Um excelente parceiro do Brasil, Alisson, organizou ativamente uma reunião presencial em equipa!
+
+As reuniões presenciais não só aproximam os parceiros, como também proporcionam oportunidades de comunicação cara a cara, partilha de experiências e resolução de problemas.
+
+Esperamos que mais parceiros organizem ativamente intercâmbios presenciais, aprendam uns com os outros e progridam em conjunto, tornando o desenvolvimento da equipa mais sólido! 👏💪
+
+Salvador, [2026.12.15 17:42]
+Então porque é que os comerciantes estão dispostos a cooperar com a TIMI além de aumentar a exposição da marca que apoio é que a empresa lhes oferece
+
+Lucy MArie, [2026.12.15 17:44]
+De acordo com a política de cooperação divulgada anteriormente os proprietários de comerciantes elegíveis podem receber um equipamento T2 e dois meses de rendimento as condições específicas de levantamento podem ser confirmadas junto do gestor
+
+MiGo, [2026.12.15 17:46]
+[ Foto ]
+
+MiGo, [2026.12.15 17:46]
+Olá a todos, sou o MiGo. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Suzana Alcantara, [2026.12.15 17:47]
+Acho que isto é apenas uma parte do apoio se for possível ajudar o comerciante a fazer boa publicidade de acordo com a situação real isso também pode ser útil para o funcionamento a longo prazo da loja
+
+Paulinho Couto, [2026.12.15 17:48]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 17:48]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Salvador, [2026.12.15 17:52]
+Alguém mencionou anteriormente o Google Maps acho que isso é bastante prático os comerciantes parceiros também podem através do mapa permitir que os clientes das proximidades encontrem a sua loja
+
+MiGo, [2026.12.15 17:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a5bd63c992781477f92ae8fe09f1125d18f4bfac696bee77f5e197184608af78.png)
+[Contexto 2](../../assets/originals/5291897c90108cf97a7d66ed914ad73f50c8135cae4be98ab7840a43f7192dbd.png)
+[Contexto 3](../../assets/originals/81a24d361332d39006ac736ae7663a07df6845fd060e2854557f10fd990cdb44.png)
+[Contexto 4](../../assets/originals/c1db7f08252db0f6704b5a36c1534da441e650787a94bda0389df36c896d88d4.png)
+[Contexto 5](../../assets/originals/b13d239d8c54f07221c5d354e53b4e71f968aa1198b6ceaa465627961134030c.png)
+[Contexto 6](../../assets/originals/3460b0d75b3c46391e125ff04aba0007cdd6915194e7a66175b5c75aa264c100.png)
+[Contexto 7](../../assets/originals/67effdf314c95299df8f836c1d89bac8b82f631822097e9e718a88341abebe59.png)
+[Contexto 8](../../assets/originals/92736c9c3304109f1b53be4a9447f4f3157920f3559a64f8c3e046c4677012a8.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/0fe1af9c1f5d3476144e809f77ccbbdb84cfba2268f39ecc6450f294f9143bff.png)
+
+```text
+Lucy MArie, [2026.12.15 17:27]
+Claro que sim habitualmente pode estar mais atento às zonas comerciais que conhece bem por exemplo restaurantes lojas de conveniência salões de beleza etc primeiro veja a situação de funcionamento do comerciante e depois avalie a possibilidade de cooperação
+
+BB, [2026.12.15 17:28]
+[ Foto ]
+
+BB, [2026.12.15 17:29]
+O dispositivo T6 tem 7 dias. Depois de introduzir o código à noite para o ativar, já começa a gerar rendimentos: 121 USDT por dia, e posso usufruir dos 7 dias completos. Obrigado ao meu amigo por me ter ajudado a juntar-me ao TIMI sem problemas.
+
+Constança, [2026.12.15 17:29]
+Olá a todos, sou a Constança. Acabei de convidar 1 amigo para se juntar ao TIMI.
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Suzana Alcantara, [2026.12.15 17:30]
+Acho que o mais importante é primeiro compreender a ideia do proprietário alguns comerciantes podem dar mais importância aos clientes outros podem querer aumentar os canais de publicidade devemos primeiro ouvir as necessidades reais deles
+
+Constança, [2026.12.15 17:31]
+[ Foto ]
+
+Constança, [2026.12.15 17:31]
+A pessoa que me convidou já me ajudou a preparar tudo.
+
+Salvador, [2026.12.15 17:33]
+Se o proprietário estiver interessado na cooperação podemos logo ajudálo a registar o pedido
+
+TIMI, [2026.12.15 17:35]
+[ Vídeo ]
+
+Lucy MArie, [2026.12.15 17:36]
+É melhor não ter pressa em registar pode primeiro organizar as informações básicas do comerciante e a vontade de cooperar e depois contactar o gestor para confirmar as condições específicas e o processo de candidatura
+
+Martim, [2026.12.15 17:37]
+boas
+
+Suzana Alcantara, [2026.12.15 17:39]
+Assim também se evitam muitos problemas afinal a cooperação não é uma questão unilateral só quando o comerciante está disposto a participar e cumpre os requisitos aplicáveis é que as fases seguintes podem decorrer com mais facilidade
+
+Ferr.:, [2026.12.15 17:40]
+Show
+
+TIMI, [2026.12.15 17:41]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:41]
+🎉 Um excelente parceiro do Brasil, Alisson, organizou ativamente uma reunião presencial em equipa!
+
+As reuniões presenciais não só aproximam os parceiros, como também proporcionam oportunidades de comunicação cara a cara, partilha de experiências e resolução de problemas.
+
+Esperamos que mais parceiros organizem ativamente intercâmbios presenciais, aprendam uns com os outros e progridam em conjunto, tornando o desenvolvimento da equipa mais sólido! 👏💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92736c9c3304109f1b53be4a9447f4f3157920f3559a64f8c3e046c4677012a8.png)
+[Contexto 2](../../assets/originals/663e4633119ed76a1e2c12de94119c5d707c804e322ae35effb485c834c8db64.png)
+[Contexto 3](../../assets/originals/d0c0d910781a1dfa4fa3fc04915cb9d86fb999544591990ec03139ec480047b7.png)
+[Contexto 4](../../assets/originals/82880435ca69dd224a3770941596bbe86c7563f3cc3a34c0fbc0cfbf7b9a4e42.png)
+[Contexto 5](../../assets/originals/125586347146e311aa886a7350e2b47135ce499f9adbb43127101ffd65f18b29.png)
+[Contexto 6](../../assets/originals/38f420cc539eff03b8efffee4d15586b78cef7610a54d8bbf6c239ca363bc679.png)
+[Contexto 7](../../assets/originals/fe56d96448b1027d32d8236a6388410c16bd4c23b405d55fd17bc2d3097d0ab9.png)
+[Contexto 8](../../assets/originals/0fe1af9c1f5d3476144e809f77ccbbdb84cfba2268f39ecc6450f294f9143bff.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/69c54f97f045306c610d92144feb432332203ef631edfa5ca248f58d176dc9d3.png)
+
+```text
+TIMI, [2026.12.15 17:20]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:20]
+[ Foto ]
+
+TIMI, [2026.12.15 17:20]
+Aqui, podem não só ficar a conhecer as informações sobre as bicicletas partilhadas TIMI, como também comprar produtos com benefícios da loja TIMI no Centro de Experiência e receber ofertas exclusivas! 🎁
+
+Além disso, os parceiros que tratarem da adesão à equipa no local podem também participar na atividade de abrir envelopes e ganhar prémios em dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+Constança, [2026.12.15 17:21]
+[ Foto ]
+
+Denise, [2026.12.15 17:21]
+boa tarde
+
+Constança, [2026.12.15 17:22]
+Olá a todos, sou a Constança. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Suzana Alcantara, [2026.12.15 17:22]
+Exatamente por exemplo um restaurante ou uma loja de conveniência tem clientes a entrar e a sair todos os dias se a informação da parceria estiver bem visível mais residentes locais terão oportunidade de conhecer a TIMI
+
+Salvador, [2026.12.15 17:25]
+Ao ouvirvos dizer isso as lojas parceiras realmente não servem apenas para aumentar o número então nós os parceiros comuns temos oportunidade de participar na procura de comerciantes adequados
+
+TIMI, [2026.12.15 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:27]
+🎉🎉🎉Parabéns ao Adriano, que recrutou 3 pessoas e solicitou metade da recompensa SS Elite por formação de equipa, no valor de 500 USDT.
+Ao atingir 5 pessoas na equipa, pode continuar a receber mais 500 USDT de recompensa Elite por formação de equipa.
+
+Lucy MArie, [2026.12.15 17:27]
+Claro que sim habitualmente pode estar mais atento às zonas comerciais que conhece bem por exemplo restaurantes lojas de conveniência salões de beleza etc primeiro veja a situação de funcionamento do comerciante e depois avalie a possibilidade de cooperação
+
+BB, [2026.12.15 17:28]
+[ Foto ]
+
+BB, [2026.12.15 17:29]
+O dispositivo T6 tem 7 dias. Depois de introduzir o código à noite para o ativar, já começa a gerar rendimentos: 121 USDT por dia, e posso usufruir dos 7 dias completos. Obrigado ao meu amigo por me ter ajudado a juntar-me ao TIMI sem problemas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0fe1af9c1f5d3476144e809f77ccbbdb84cfba2268f39ecc6450f294f9143bff.png)
+[Contexto 2](../../assets/originals/82ae2c4debd213d43bc2a36f9d144aa2d5103e7dc4189e1c5b61834868759dc8.png)
+[Contexto 3](../../assets/originals/3c27f5503bd1ae28b7ee1d63375039ac7d9ebc41c1154b7537c43e6c247698dc.png)
+[Contexto 4](../../assets/originals/2bc06fc6121aa0b33e67f07f6e55231b37cc82aa63e8e58f4ac73e98961153c8.png)
+[Contexto 5](../../assets/originals/451159aaaf13290f82f5efa16c85050d363a56a9e9049452d97f010fb1554a71.png)
+[Contexto 6](../../assets/originals/4f18526fb24c96e4678f80121ca346c92d7388861b43af2c1a60784dd980fc95.png)
+[Contexto 7](../../assets/originals/cd5c67ec84c5404aa295839f080388ad573466814efab7ab93cede91be7dd2ec.png)
+[Contexto 8](../../assets/originals/69c54f97f045306c610d92144feb432332203ef631edfa5ca248f58d176dc9d3.png)
+
