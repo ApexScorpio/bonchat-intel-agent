@@ -4190,3 +4190,210 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/70aab996412108fc9648adde34d179ee4201e4921712e5226862e08aa381ea20.png)
 [Contexto 8](../../assets/originals/0edf5e3779104f6a9e878240f9157dc221cfe95b07f5b99f9c7d720a209e7e53.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/36b045d690d157811af2a9768448fc8af86a8738d9f15e13cec3ae4a75ff1861.png)
+
+```text
+TIMI--NO.08, [2026.12.15 19:13]
+Junte-se a nós todas as noites às 19:30 para explorar juntos mais conteúdos interessantes sobre a TIMI! Na minha transmissão em direto, não só pode aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão: 15 de dezembro de 2026 (terça-feira), 19:30 - 20:30
+
+Link da transmissão: https://www.youtube.com/live/qd7tdWG7irQ?is=K_0r3Tcr9Zp2BfNM
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Kelly Borges, [2026.12.15 19:21]
+boa tarde a todos!
+
+Missicley Oliveira, [2026.12.15 19:22]
+Boa noite
+
+Lucy MArie, [2026.12.15 19:22]
+[ Foto ]
+
+Mel, [2026.12.15 19:22]
+Boa noite
+
+Benedita, [2026.12.15 19:23]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 19:23]
+Ajudar novamente o L1 a concluir o carregamento
+
+Rodrigo, [2026.12.15 19:23]
+boa tarde
+
+Fevia, [2026.12.15 19:23]
+Boa tarde
+
+TIMI--NO.08, [2026.12.15 19:24]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 19:24]
+🎉 A Cléria, agente de nível 3 da região de Bragança, organizou com sucesso uma reunião de equipa, com a participação ativa de mais de 40 parceiros no local!
+
+Isto não só demonstra a excelente capacidade de organização da Cléria, como também reflete a boa coesão da equipa!
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação, e impulsionem o crescimento conjunto da equipa. 👏💪
+
+martim neves, [2026.12.15 19:24]
+Ola a todos
+
+Nini, [2026.12.15 19:24]
+.
+
+Paulinho Couto, [2026.12.15 19:25]
+Porque é que fazes isso para provar que fizeste o registo no grupo
+
+Túlio Vaz, [2026.12.15 19:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0edf5e3779104f6a9e878240f9157dc221cfe95b07f5b99f9c7d720a209e7e53.png)
+[Contexto 2](../../assets/originals/e0b1c35ab1e9d5bb6c4767418ad9a1fb530fc4414c82f57386295cf6c5d3e92f.png)
+[Contexto 3](../../assets/originals/98e42b5c37fb161f052417ca29505014372c17c5d0ea8426d6f318d9c3ea978c.png)
+[Contexto 4](../../assets/originals/c7be3dcc73ba049f046cb0e3aacfc0d0000e0caeddb3e1b73c02e6f696089c71.png)
+[Contexto 5](../../assets/originals/d8cfdcba812da53cdd2f5d4525df639b75468df91ce378993e0782ceb323e583.png)
+[Contexto 6](../../assets/originals/88ddab9159a287375fdeda43063fe9b8bbdcc74f30cdb4aae17bc875567b8662.png)
+[Contexto 7](../../assets/originals/a0f4b89f9652ecf0b2222827e3683a0b084cebbc35a54606ae360ed3d8130ea3.png)
+[Contexto 8](../../assets/originals/36b045d690d157811af2a9768448fc8af86a8738d9f15e13cec3ae4a75ff1861.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/eaffab6ba83001b8fd290e26dcd15c3b16fa0679827f858121dc50765ecdbdee.png)
+
+```text
+TIMI--NO.08, [2026.12.15 19:11]
+Espero que todos, com base na plena compreensão das regras de cooperação, definam claramente a sua direção de desenvolvimento, implementem seriamente o plano de desenvolvimento da equipa e impulsionem em conjunto a construção do mercado da TIMI em Portugal.
+
+TIMI--NO.08, [2026.12.15 19:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 19:12]
+📢 Aviso importante de reunião da TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá recompensas de USDT pela sorte durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e se informem uns aos outros junto dos membros das equipas, garantindo que a informação importante chegue atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de reputação deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se, efetivamente, não puderem participar por motivos de trabalho, familiares ou outros motivos importantes, informem antecipadamente o vosso gestor.
+
+TIMI--NO.08, [2026.12.15 19:12]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 19:13]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 19:13]
+Junte-se a nós todas as noites às 19:30 para explorar juntos mais conteúdos interessantes sobre a TIMI! Na minha transmissão em direto, não só pode aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão: 15 de dezembro de 2026 (terça-feira), 19:30 - 20:30
+
+Link da transmissão: https://www.youtube.com/live/qd7tdWG7irQ?is=K_0r3Tcr9Zp2BfNM
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Kelly Borges, [2026.12.15 19:21]
+boa tarde a todos!
+
+Missicley Oliveira, [2026.12.15 19:22]
+Boa noite
+
+Lucy MArie, [2026.12.15 19:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36b045d690d157811af2a9768448fc8af86a8738d9f15e13cec3ae4a75ff1861.png)
+[Contexto 2](../../assets/originals/b2c6ff14c2829eac279566fb119e741f3751959333c8bad82e1f20f7709e55d6.png)
+[Contexto 3](../../assets/originals/5abc96fa6ada7c20f82c2f3fd8b7bd7bc110535cd5bf69a2de71af7681c178fb.png)
+[Contexto 4](../../assets/originals/bcb5754633481f09f0ebd5e808cb8a27a5c30ad2da794681c3cee2b86abf94af.png)
+[Contexto 5](../../assets/originals/7938d1a0472516b389212bff8dec96e96a7407989fb4c7d69a1c549a2068d030.png)
+[Contexto 6](../../assets/originals/65896d880d27893cf8a015564398d90471e31936f47f17c117d804dbb3cb0473.png)
+[Contexto 7](../../assets/originals/de1f0bbb16a2a5db01c3609351c77d7ccfdde3a0eb063b16e2b8189314db8369.png)
+[Contexto 8](../../assets/originals/eaffab6ba83001b8fd290e26dcd15c3b16fa0679827f858121dc50765ecdbdee.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/48be79b5136825a1e0fa71bf8220a8538653ef725b10fb94ac25afba185aeb0d.png)
+
+```text
+TIMI--NO.08, [2026.12.15 19:04]
+Através da formação presencial, podemos ajudar os membros da equipa a compreender mais profundamente a TIMI, a dominar métodos de desenvolvimento de mercado e a melhorar a capacidade de realizar autonomamente o trabalho de mercado.
+
+TIMI--NO.08, [2026.12.15 19:04]
+Quando cada vez mais membros tiverem a capacidade de realizar autonomamente o trabalho de mercado, toda a equipa terá também a base para um desenvolvimento mais aprofundado.
+
+TIMI--NO.08, [2026.12.15 19:05]
+Portanto, para impulsionar o crescimento da quota de mercado, a empresa apoia os senhores agentes e parceiros na organização de formações de equipa na região onde a sua equipa se encontra, ou nas lojas de experiência offline da TIMI.
+
+TIMI--NO.08, [2026.12.15 19:05]
+Os parceiros que tenham planos relacionados ou precisem de ajuda podem contactar proativamente o seu gestor para solicitar apoio.
+
+TIMI--NO.08, [2026.12.15 19:06]
+Além disso, recordo a todos que hoje é o último dia da atividade das sapatilhas de ciclismo profissionais em fibra de carbono do TIMI MALL.
+
+TIMI--NO.08, [2026.12.15 19:06]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 19:06]
+O horário de abertura da última sessão de hoje é das 20:00 às 21:00, hora de Portugal.
+
+TIMI--NO.08, [2026.12.15 19:07]
+Esta manhã já foram apresentadas a todos as informações relevantes da atividade. Os parceiros interessados em saber mais podem confirmar antecipadamente as regras da atividade e as condições de levantamento, e organizar racionalmente os seus fundos.
+
+TIMI--NO.08, [2026.12.15 19:08]
+A seguir, vamos também compreender, do ponto de vista dos próprios parceiros, o mecanismo de garantia de cooperação da empresa.
+
+TIMI--NO.08, [2026.12.15 19:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 19:10]
+Quer se trate de desenvolvimento de mercado, construção de equipas ou cooperação a longo prazo, a confiança mútua é sempre a base da cooperação.
+
+TIMI--NO.08, [2026.12.15 19:10]
+Se durante o processo de cooperação encontrar algum problema, constatar que a TIMI é diferente das suas expectativas iniciais, ou tiver dúvidas quanto a continuar a cooperação, pode solicitar a saída, sem necessidade de explicar motivos pessoais.
+
+TIMI--NO.08, [2026.12.15 19:10]
+De acordo com a política de proteção de ativos divulgada pela empresa, a empresa apresentou o compromisso de tratamento de reembolso em 10 minutos e de garantia contra perdas de fundos, estando os termos específicos sujeitos às cláusulas da política e às condições reais de execução.
+
+TIMI--NO.08, [2026.12.15 19:11]
+A TIMI mantém o princípio de cooperação aberta e transparente, respeita a escolha e os sentimentos de cada parceiro e dá importância aos direitos e interesses legítimos dos parceiros.
+
+TIMI--NO.08, [2026.12.15 19:11]
+Espero que todos, com base na plena compreensão das regras de cooperação, definam claramente a sua direção de desenvolvimento, implementem seriamente o plano de desenvolvimento da equipa e impulsionem em conjunto a construção do mercado da TIMI em Portugal.
+
+TIMI--NO.08, [2026.12.15 19:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 19:12]
+📢 Aviso importante de reunião da TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá recompensas de USDT pela sorte durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e se informem uns aos outros junto dos membros das equipas, garantindo que a informação importante chegue atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de reputação deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se, efetivamente, não puderem participar por motivos de trabalho, familiares ou outros motivos importantes, informem antecipadamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eaffab6ba83001b8fd290e26dcd15c3b16fa0679827f858121dc50765ecdbdee.png)
+[Contexto 2](../../assets/originals/16e49be830d7efd5de95bab7ce9283afe97ce5ba7e0e3ab9f07c97a06e0abd09.png)
+[Contexto 3](../../assets/originals/2aaaf60c1fddf54912a38d43d7f529cc92e80ffba1586f6ce3a7312fa6837dee.png)
+[Contexto 4](../../assets/originals/97e72e7479f5a49ae166d9ed891ea96c32208fc1b86d4182ff8462fe0e77d9f2.png)
+[Contexto 5](../../assets/originals/d47dcc08f1a242932f144837571a84556696ddcf3fc2f93f4b28b87443c10c86.png)
+[Contexto 6](../../assets/originals/607821be0d2d0e9065c612dac72b2224ca1ed774566df23236d432dda2a94a9c.png)
+[Contexto 7](../../assets/originals/1466028decb3af8886bde5d5527e35adac4407f5747c85b71d8e8ab415619b4e.png)
+[Contexto 8](../../assets/originals/48be79b5136825a1e0fa71bf8220a8538653ef725b10fb94ac25afba185aeb0d.png)
+
