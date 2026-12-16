@@ -971,3 +971,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d4476a6706e0716799478a70651f2082ad7d8bb5c39574579b8327c2ca1d4e29.png)
 [Contexto 8](../../assets/originals/a4563b381231fdb5d6c6231af87bb3b98ad4ab896dcc4aa58eaf2ddb851ddd3a.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/077ecf4c201edd2f5c6dfab3f1f81128677367047dc604a6da8014e8be8569ba.png)
+
+```text
+Teresa, [2026.12.15 19:20]
+[ Foto ]
+
+Kelly Borges, [2026.12.15 19:21]
+boa tarde a todos!
+
+Lucy MArie, [2026.12.15 19:22]
+[ Foto ]
+
+Rodrigo, [2026.12.15 19:22]
+boa tarde
+
+Lucy MArie, [2026.12.15 19:23]
+Ajudar novamente o L1 a concluir o carregamento
+
+marina, [2026.12.15 19:28]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.15 19:30]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 30 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Francisco, [2026.12.15 19:30]
+[ Foto ]
+
+Carolina, [2026.12.15 19:31]
+📢 Aviso de reunião TIMI-68
+
+Esta noite, às 21:00, haverá uma reunião no grupo TIMI-68, com foco na apresentação da atual política de benefícios e assuntos relacionados, e com uma recompensa especial de USDT da sorte preparada.
+
+Avisem uns aos outros e compareçam sem falta. Os parceiros que faltarem repetidamente sem justificação terão 5 a 10 pontos de credibilidade deduzidos conforme as regras.
+
+⏰ Hoje às 21:00, não faltem!
+
+TIMI Mall — Administrador, [2026.12.15 19:40]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 20 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Túlio Vaz, [2026.12.15 19:41]
+[ Foto ]
+
+Isa Jesus, [2026.12.15 19:43]
+Boa
+
+Salvador, [2026.12.15 19:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4563b381231fdb5d6c6231af87bb3b98ad4ab896dcc4aa58eaf2ddb851ddd3a.png)
+[Contexto 2](../../assets/originals/2971c7788bcdf9ed020bab1d24947bced78d9b909689f2804c28c47db2bfba9b.png)
+[Contexto 3](../../assets/originals/12683cc7985060f30592c4c0a44f1ea0a2c9bb8a405ad728026fb068159fc346.png)
+[Contexto 4](../../assets/originals/09a668b41b95d4e6322fcc61a97efdfd3893e6257f8298e8a7470661aeaa495a.png)
+[Contexto 5](../../assets/originals/ed7822d559e8e973786147bc48a4cf331ca12300cd154f1deac85356777abacf.png)
+[Contexto 6](../../assets/originals/fab068fc68fdc7338b562458e2bd86c98c7f1c184eafd8a6a7440df816807065.png)
+[Contexto 7](../../assets/originals/8530bef77dbffefdb2ea6f6060f3918a1b729ce0e449e921b06f39301349bdef.png)
+[Contexto 8](../../assets/originals/077ecf4c201edd2f5c6dfab3f1f81128677367047dc604a6da8014e8be8569ba.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/9ae949b40c1f296e3cdf1d88f2be0eb671ae5e293cccb1b7bb6296d06b2086ce.png)
+
+```text
+Vailavai, [2026.12.15 18:52]
+Olhe eu nao pus esse escolhi um , mas se quizer usar esse tb dá e para futuras é sempre o mesmo. assim que o quizer mudar para um seu na pag principal tem no canto superior direito o segundo simbolo clica nele abre uma pag e ai pode alterar o codigo que é o da segunda fila
+
+Victor De Avila, [2026.12.15 18:52]
+Vou usar essa dica quando colocar dinheiro na OKX também, talvez siga o mesmo processo de demorar quando o valor é superior a mil
+
+Vailavai, [2026.12.15 18:54]
+pois sim eu tive que colocar em duas prestacoes, agora o contrario nao sei mas secalhar é sempre bom como se diz mais vale prevenir duque remediar
+
+Vailavai, [2026.12.15 18:57]
+A minha primeira vez tb dava erro dividi em duas partes e fou direto, mas mesmo assim perdi uma tarde ate descobrir ; ja para a inscricao de um parceiro estivemos nove dias  á espera de autorizacao do banco psra o okx. Se for pouco de cada vez nao ha problema
+
+Joaodelrei, [2026.12.15 18:57]
+boa noite
+
+Lucy MArie, [2026.12.15 19:00]
+@PADRINHO Não viste a recompensa que o administrador te deu 🤔🤔
+
+TIMI Mall — Administrador, [2026.12.15 19:00]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️Faltam 1 horas para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para evitarem perder o horário.
+
+Victor De Avila, [2026.12.15 19:00]
+Perfeito, muito boa e útil sua dica! Espero que mais pessoas vejam isso aqui e aprendam para evitar problema
+
+Victor De Avila, [2026.12.15 19:00]
+Tomara q ele tenha ganhado mesmo pq me ajudou bastante!
+
+Vailavai, [2026.12.15 19:00]
+Obrigado pela oferta.Mas nao faco mais que a minha obrigacao em contribuir para que os parceiros se sintam bem nesta familia epossam se ajudados . OBRIGADO
+
+Vailavai, [2026.12.15 19:02]
+Reparei agora e ja agradeci , nao o fiz por recompensa mas sim com satisfacao em ajudar .Obrg
+
+Alice, [2026.12.15 19:05]
+[ Foto ]
+
+Teresa, [2026.12.15 19:20]
+[ Foto ]
+
+Kelly Borges, [2026.12.15 19:21]
+boa tarde a todos!
+
+Lucy MArie, [2026.12.15 19:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/af0da7e114afe44797a7bb78e4fa18b060430434c6a3ef251fd509611204d0b9.png)
+[Contexto 2](../../assets/originals/80cd9704782b2e5d28d9f35ff5cb0ae56a8f9757773799412d1bcfd04224a76e.png)
+[Contexto 3](../../assets/originals/09c80b7295ead99bce7b046d10f2b5135a629a23c0ec62a2ab4457c4b5ebd2fc.png)
+[Contexto 4](../../assets/originals/d179bb464d0551a9794d1e7ef1a556921b75931a810f667ce086716e65ef808a.png)
+[Contexto 5](../../assets/originals/8bbcb9205ae32d6a1b19dcd9df4069ae56f470d4a7681f3c483fa8700de27bc0.png)
+[Contexto 6](../../assets/originals/f1a42d4376f6ca6ad25f1598e366adb59cdc9253c0294ebd407aff569c6d1de5.png)
+[Contexto 7](../../assets/originals/3c003e3dc254d10e99e2816dcd90451fbdea693efd96016017f23b9516f9ee81.png)
+[Contexto 8](../../assets/originals/9ae949b40c1f296e3cdf1d88f2be0eb671ae5e293cccb1b7bb6296d06b2086ce.png)
+
