@@ -11288,3 +11288,245 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e680ed25945580f4130817ee16702e7729f5fd978b40960474d3979d2aba85c9.png)
 [Contexto 8](../../assets/originals/169c8ae4df5ff05c60b83dc150c4e24122b1badb9b080e635d70b2ed498712f5.png)
 
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/ee6edd423285063f6bfb36d34c92bae311f46b4fa9d375662e2460ae6f85f327.png)
+
+```text
+Fabíola Mourão, [2026.12.15 13:02]
+Eu
+
+timiser, [2026.12.15 13:02]
+lembro
+
+Edgar, [2026.12.15 13:02]
+eu
+
+Dangelo, [2026.12.15 13:02]
+lembro
+
+Jadhy, [2026.12.15 13:02]
+eu
+
+Lucas, [2026.12.15 13:02]
+sim lembro
+
+Tiago Vila Nova, [2026.12.15 13:02]
+eu
+
+Irlla Magalhães, [2026.12.15 13:02]
+[ Foto ]
+
+Jamily Nascimento, [2026.12.15 13:02]
+lembro sim
+
+Mayeuris, [2026.12.15 13:02]
+eu
+
+MarDa, [2026.12.15 13:02]
+lembro
+
+Carol, [2026.12.15 13:02]
+Mim
+
+Silvio, [2026.12.15 13:02]
+lembro
+
+maria Lourenço, [2026.12.15 13:02]
+lembro
+
+CordeiroElizeu, [2026.12.15 13:02]
+Bom dia meu povo
+
+TIMI, [2026.12.15 13:02]
+Investir 250 USDT; ao fim de 13 dias, pode levantar o capital de 250 USDT + 64 USDT de rendimento.
+
+TIMI, [2026.12.15 13:02]
+Muitos parceiros optaram por comprar 2 vezes, por isso, ao fim de 13 dias, podem levantar o capital de 500 USDT + 128 USDT de rendimento, num total acumulado de 628 USDT. Certo?
+
+TIMI, [2026.12.15 13:02]
+[ Vídeo ]
+
+TIMI, [2026.12.15 13:03]
+Agora gostaria de perguntar aos parceiros: alguém que comprou esta mochila já recebeu o capital + o rendimento?
+
+Galyna, [2026.12.15 13:04]
+sim tudo certinho
+
+branco, [2026.12.15 13:04]
+não
+
+Tavares, [2026.12.15 13:04]
+venha outra vez a campanha 🙏🙏🙏
+
+Marianne Leal, [2026.12.15 13:04]
+Já sim
+
+Luciane, [2026.12.15 13:04]
+Sim
+
+Edgar, [2026.12.15 13:04]
+eu não consegui investir
+
+Galyna, [2026.12.15 13:04]
+❤️
+
+Marcia, [2026.12.15 13:04]
+sim, recebi
+
+Laura, [2026.12.15 13:04]
+[ Foto ]
+
+Carlos Sampaio, [2026.12.15 13:04]
+Sim
+
+mazoni, [2026.12.15 13:04]
+Bora pra campanha
+
+Pedro Tiago, [2026.12.15 13:04]
+infelizmente não consegui comprar
+
+Sergio, [2026.12.15 13:04]
+Eu nao
+
+Laura, [2026.12.15 13:04]
+eu não
+
+ingred, [2026.12.15 13:04]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/169c8ae4df5ff05c60b83dc150c4e24122b1badb9b080e635d70b2ed498712f5.png)
+[Contexto 2](../../assets/originals/e6cbf48cd8beefd4e1cdf976b73c945dad3140bede65995a6798285952a65241.png)
+[Contexto 3](../../assets/originals/de76425cd56eb20f7cc370252c3385b206a349266e722663d559a655b2a2afea.png)
+[Contexto 4](../../assets/originals/19c38e509d9d64b188411ce34ba33d7503eac999e9d049e41403e0675438a67d.png)
+[Contexto 5](../../assets/originals/88d1e4712d95d06ee038a44553dbaf6f5ac4b68bd3dcdc11739816be69b0064c.png)
+[Contexto 6](../../assets/originals/149556a2d0473d13abdebaccd2f6fbbfef4de7e81c458fa9f51979cee54dd25d.png)
+[Contexto 7](../../assets/originals/1cd63a5a862cd56cdbbe225ac86a23ed254eeb4316c4246d0b370c6d7d05ee4e.png)
+[Contexto 8](../../assets/originals/ee6edd423285063f6bfb36d34c92bae311f46b4fa9d375662e2460ae6f85f327.png)
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/bffcc7b012aa877d9211a1a77b9abd79d83a34a7180a0e848df645bc577ca720.png)
+
+```text
+Fevia, [2026.12.15 13:00]
+Boatarde
+
+TIMI, [2026.12.15 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+maria Lourenço, [2026.12.15 13:00]
+cheguei
+
+Dangelo, [2026.12.15 13:00]
+Boa tarde
+
+TIMI, [2026.12.15 13:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️
+
+TIMI, [2026.12.15 13:01]
+[ Foto ]
+
+TIMI, [2026.12.15 13:01]
+Quantos parceiros ainda se lembram deste produto com benefícios da loja TIMI da última vez?
+
+Dias, [2026.12.15 13:01]
+eu
+
+Pedro Tiago, [2026.12.15 13:01]
+eu
+
+Lisa, [2026.12.15 13:01]
+eu
+
+Luciane, [2026.12.15 13:01]
+Eu lembro
+
+Iolanda V., [2026.12.15 13:01]
+eu
+
+Niine, [2026.12.15 13:01]
+eu
+
+Sally, [2026.12.15 13:01]
+eu
+
+Galyna, [2026.12.15 13:01]
+eu comprei
+
+Irlla Magalhães, [2026.12.15 13:01]
+eu
+
+irina, [2026.12.15 13:01]
+Lembro
+
+Nini, [2026.12.15 13:01]
+lembro
+
+Fernando, [2026.12.15 13:01]
+Boa Tarde
+
+Fati, [2026.12.15 13:01]
+Eu
+
+Marcelino, [2026.12.15 13:01]
+eu investi
+
+Dayanne H Silva, [2026.12.15 13:01]
+Eu
+
+Fernandes, [2026.12.15 13:01]
+Eu
+
+Nicolas Tavares, [2026.12.15 13:01]
+Lembro com certeza
+
+Carlos, [2026.12.15 13:01]
+eu lembro
+
+Gustavo Gomes, [2026.12.15 13:01]
+lembro
+
+steve, [2026.12.15 13:01]
+Eu
+
+Micaela Meireles, [2026.12.15 13:02]
+eu
+
+Fabíola Mourão, [2026.12.15 13:02]
+Eu
+
+timiser, [2026.12.15 13:02]
+lembro
+
+Edgar, [2026.12.15 13:02]
+eu
+
+Dangelo, [2026.12.15 13:02]
+lembro
+
+Jadhy, [2026.12.15 13:02]
+eu
+
+Lucas, [2026.12.15 13:02]
+sim lembro
+
+Tiago Vila Nova, [2026.12.15 13:02]
+eu
+
+Irlla Magalhães, [2026.12.15 13:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee6edd423285063f6bfb36d34c92bae311f46b4fa9d375662e2460ae6f85f327.png)
+[Contexto 2](../../assets/originals/53dc65cca77ff9839eacf1dea20eb622e60021bab0a51512eeb6f3ed3cd8a0ed.png)
+[Contexto 3](../../assets/originals/b44937aa7c9dbee06da96e57edabab14633c7225d8f296606b8dfbee6907aaa4.png)
+[Contexto 4](../../assets/originals/f44093291a368bc2334c7d2a8c303239d4bc453294eb3b6394e812e5a877892f.png)
+[Contexto 5](../../assets/originals/f43d321de13f53bcd2dc70d728b81df2cd5491e018f9785ee5e13439be14a9f8.png)
+[Contexto 6](../../assets/originals/f84636a8ab76fc1840976be927c0b570edbb386e4aa72fcc86e431ae612bf912.png)
+[Contexto 7](../../assets/originals/a8486d6095069174c3a208d9ee4ffb03a6d9960a2aed0a1618a62da5db870c62.png)
+[Contexto 8](../../assets/originals/bffcc7b012aa877d9211a1a77b9abd79d83a34a7180a0e848df645bc577ca720.png)
+
