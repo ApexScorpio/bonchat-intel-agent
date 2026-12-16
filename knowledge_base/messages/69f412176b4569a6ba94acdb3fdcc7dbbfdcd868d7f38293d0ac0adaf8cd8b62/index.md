@@ -1722,3 +1722,186 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c66c587dcdcfc29c89cc6dd007a9de93e7141f5518614452893cde0356c0317c.png)
 [Contexto 8](../../assets/originals/279553b1505b9100b313b57d5a049e0271f08324f7967c13df5c26e5db444f50.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/ec840766577cad2d1a18e02a956a29185434f9f01048505e8d5841e8f7e057ef.png)
+
+```text
+Mary, [2026.12.15 20:50]
+[ Foto ]
+
+Pedro Costa, [2026.12.15 20:50]
+boa noite a todos
+
+Patrício, [2026.12.15 20:50]
+Boa noite
+
+Delfina, [2026.12.15 20:51]
+Olá malta
+
+Mary, [2026.12.15 20:51]
+Comprei o dispositivo T5 para a minha família. Amanhã, o dispositivo T6 deles começa a ser ativado durante 7 dias para gerar rendimentos.
+
+Cely, [2026.12.15 20:51]
+Boa noite já tenho na minha conta disponível o dinheiro do paquete de boas vindas 
+Obrigada a Maria B pela ajuda 
+Obrigada
+
+Delfina, [2026.12.15 20:51]
+A reuníão será neste grupo certo?
+
+Pedro Costa, [2026.12.15 20:52]
+sim
+
+Sónia Santos, [2026.12.15 20:52]
+boa noite
+
+Neves, [2026.12.15 20:52]
+sim
+
+Carol, [2026.12.15 20:52]
+[ Foto ]
+
+Delfina, [2026.12.15 20:52]
+Obrigada Pedro
+
+Graciano, [2026.12.15 20:52]
+Sim amanhã
+
+Paulinho Couto, [2026.12.15 20:52]
+Sim realizase amanhã à noite
+
+maria, [2026.12.15 20:52]
+que hora
+
+Nabiça, [2026.12.15 20:53]
+boa noite
+
+maria, [2026.12.15 20:53]
+hoje não tem
+
+maria, [2026.12.15 20:53]
+?
+
+Pedro Costa, [2026.12.15 20:53]
+21:00
+
+Delfina, [2026.12.15 20:53]
+Não uma hoje tb?
+
+Alexandra Salvador, [2026.12.15 20:53]
+Obrigado pela informação
+
+Santos, [2026.12.15 20:53]
+boa noite
+
+Lurdes, [2026.12.15 20:53]
+Hoje tem interação
+
+Lurdes, [2026.12.15 20:54]
+Reunião é às segundas quartas e sextas
+
+Paulinho Couto, [2026.12.15 20:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/279553b1505b9100b313b57d5a049e0271f08324f7967c13df5c26e5db444f50.png)
+[Contexto 2](../../assets/originals/e6afa60c7ed7b7608554103d414f302302a2bd9a317f1a6b7662976c508b3093.png)
+[Contexto 3](../../assets/originals/1cff2f4bbded6924c61a6781cb5eb3cd721af29402cd7f6f5c9b67be97d35110.png)
+[Contexto 4](../../assets/originals/1b5af4030d2d1d8546433b7ab954ca61f19b75e5a0403f175f5a4eaff295b24f.png)
+[Contexto 5](../../assets/originals/e0de854e892808c6220de800491979af7b28e28cccaf8db8b751fa61b85c77ab.png)
+[Contexto 6](../../assets/originals/6a3852287380bf4940d50e0c76e4d1e773949c6de7522aae6704786801faa793.png)
+[Contexto 7](../../assets/originals/d1ae88fdb567474d551a4b60052040154fe1171655b063f0f8dc92159e22e1f8.png)
+[Contexto 8](../../assets/originals/ec840766577cad2d1a18e02a956a29185434f9f01048505e8d5841e8f7e057ef.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/982978817bfc41fe2ece43a539a424ee5eebfa9384a63ef1cad2d761d8b9dfe2.png)
+
+```text
+Yolanda, [2026.12.15 20:44]
+e verdade 
+quem chega do trabalho e quer entrar e ver todas estas mensagens de bom dia boa noite isso e revoltante
+
+Correia, [2026.12.15 20:45]
+Boa noite
+
+Paola Ferreira, [2026.12.15 20:45]
+esse código não deu
+
+RAy, [2026.12.15 20:45]
+boa tarde a todos
+
+frances, [2026.12.15 20:46]
+tira o desenvolvimento das ideias
+
+frances, [2026.12.15 20:46]
+me perco toda
+
+Lucy MArie, [2026.12.15 20:46]
+Pode partilhar uma captura de ecrã para que possamos ajudálo melhor
+
+Mary, [2026.12.15 20:48]
+[ Foto ]
+
+Richar, [2026.12.15 20:49]
+esse código é para por o equipamento a rodar
+
+Mateus Moreira, [2026.12.15 20:49]
+Boa noite
+
+deadsix227, [2026.12.15 20:49]
+bom dia timo
+
+Mary, [2026.12.15 20:49]
+Olá a todos, sou a Mary. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Juninho, [2026.12.15 20:49]
+presente
+
+deadsix227, [2026.12.15 20:49]
+[ Foto ]
+
+Eva Horta, [2026.12.15 20:49]
+boa noite
+
+Mary, [2026.12.15 20:50]
+[ Foto ]
+
+Pedro Costa, [2026.12.15 20:50]
+boa noite a todos
+
+Patrício, [2026.12.15 20:50]
+Boa noite
+
+Delfina, [2026.12.15 20:51]
+Olá malta
+
+Mary, [2026.12.15 20:51]
+Comprei o dispositivo T5 para a minha família. Amanhã, o dispositivo T6 deles começa a ser ativado durante 7 dias para gerar rendimentos.
+
+Cely, [2026.12.15 20:51]
+Boa noite já tenho na minha conta disponível o dinheiro do paquete de boas vindas 
+Obrigada a Maria B pela ajuda 
+Obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec840766577cad2d1a18e02a956a29185434f9f01048505e8d5841e8f7e057ef.png)
+[Contexto 2](../../assets/originals/b3e38b012b29d8d9ed1886854af3978581912789ae521b48ebde36f0c0097abf.png)
+[Contexto 3](../../assets/originals/fcf8274383e57d2084654ad1c89086417cac02b66276a517d2e43803adac7eb1.png)
+[Contexto 4](../../assets/originals/fa08b9a467a1e7e69ee9799170cdb77a18592dc8d817072044753158d4dd0ee1.png)
+[Contexto 5](../../assets/originals/ac963718e02bde59a399321e85a3e5d6a45b1450a76844b4602b11ce7c8f37b1.png)
+[Contexto 6](../../assets/originals/6a49bccf5d5fd80e7707199090e8c8de0f37a09494e129d269e2f8429e1641f8.png)
+[Contexto 7](../../assets/originals/d3f3e2dbb4ee7dfc8bd73182f147dccd6f1be5cac29e2a11f0426428d32edbd4.png)
+[Contexto 8](../../assets/originals/982978817bfc41fe2ece43a539a424ee5eebfa9384a63ef1cad2d761d8b9dfe2.png)
+
