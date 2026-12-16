@@ -2858,3 +2858,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8e9d704c2f6c1a2367c349ea9e4f228d6ac36570d4b4598e99344c528cb5ec87.png)
 [Contexto 8](../../assets/originals/0221ceaaf767cebf8a52534c89f5c90348220eb8d605717b6fc15fea834b571e.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/b7559e509786670fa8538a62b485957f3e8dae11d8f13a6200025c4438e22946.png)
+
+```text
+Galvão, [2026.12.15 11:05]
+[ Foto ]
+
+Nadisonc7, [2026.12.15 11:08]
+bom dia
+
+Maurícia, [2026.12.15 11:10]
+[ Foto ]
+
+Maurícia, [2026.12.15 11:10]
+A pessoa que me convidou já me ajudou a carregar a minha conta TIMI MALL.
+
+TIMI Mall — Administrador, [2026.12.15 11:10]
+[ Vídeo ]
+
+Esthefany, [2026.12.15 11:11]
+Bom dia!! Alguém tem aquele documento da TIMI MALL com as comissões por item da loja?
+
+TIMI Mall — Administrador, [2026.12.15 11:12]
+[ Foto ]
+
+Esthefany, [2026.12.15 11:16]
+Muito obrigada!!!
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:18]
+Novatono grupo Mall, podem me explicar a funcionalidade desta imagem?
+
+Suzana Alcantara, [2026.12.15 11:20]
+[ Foto ]
+
+TIMI Administrator, [2026.12.15 11:20]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.15 11:20]
+Os colegas que ainda não compraram devem apressar-se o produto já entrou em contagem decrescente
+
+TIMI Administrator, [2026.12.15 11:21]
+Recomendo-te comprar este produto — mais nenhum outro é tão vantajoso como este.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0221ceaaf767cebf8a52534c89f5c90348220eb8d605717b6fc15fea834b571e.png)
+[Contexto 2](../../assets/originals/04e2ad44803ce8bea90323fa2bf55e8e107ce8f1cf8d7c2a31456f769c07c6bb.png)
+[Contexto 3](../../assets/originals/fa7a0ea0843bb3c99a170cfb86e714f007b7b3a86210cc32eae065b2529c34a6.png)
+[Contexto 4](../../assets/originals/80726bc4f5fa18304a23bfcea2c47931450932c0d69aabc3ae6bc4ee1f3f4e19.png)
+[Contexto 5](../../assets/originals/6f88813f197681ae8807e66a6d046d3d8b41e492371d72448527024a5ec737db.png)
+[Contexto 6](../../assets/originals/0ce6e50be9f32063b0595436ba861d617758ebc760201c98717243d34768027b.png)
+[Contexto 7](../../assets/originals/834daf8c47cf7778f707f68594230ceac50be03574eadca5839427324ac6afcc.png)
+[Contexto 8](../../assets/originals/b7559e509786670fa8538a62b485957f3e8dae11d8f13a6200025c4438e22946.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/5cf9feb1ca94c2e68094f4186777ea258b14b6d3e6ec730839276087503f7cd6.png)
+
+```text
+Maria, [2026.12.15 10:39]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 10:56]
+[ Foto ]
+
+Rita, [2026.12.15 10:56]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 10:57]
+Ajudar novamente o L1 a carregar três ordens
+
+Gomes Sanca, [2026.12.15 10:59]
+Bom dia
+
+TIMI Mall — Administrador, [2026.12.15 11:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 11:00]
+📌📌📌 Atenção, parceiros: restam 400 vagas para os ténis de desporto com benefícios da loja TIMI — 200 serão abertas hoje ao meio-dia, às 12h00. Os parceiros que pretendem comprar podem contactar agora o seu referenciador ou o assistente da loja do gestor, para os ajudar a depositar antecipadamente fundos suficientes e evitar perder o horário de compra.
+
+⚠️Atenção: faltam 1 horas para o início da compra.
+
+Galvão, [2026.12.15 11:05]
+[ Foto ]
+
+Nadisonc7, [2026.12.15 11:08]
+bom dia
+
+Maurícia, [2026.12.15 11:10]
+[ Foto ]
+
+Maurícia, [2026.12.15 11:10]
+A pessoa que me convidou já me ajudou a carregar a minha conta TIMI MALL.
+
+TIMI Mall — Administrador, [2026.12.15 11:10]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7559e509786670fa8538a62b485957f3e8dae11d8f13a6200025c4438e22946.png)
+[Contexto 2](../../assets/originals/6996b77a1498fbbed290fd2388b2f362cc04e5f8478069638e676e8e8fe6bcbc.png)
+[Contexto 3](../../assets/originals/d45bb56e49e8f04a33fc7dfb2e0200612ff3390da8139972e207599168f8a7f7.png)
+[Contexto 4](../../assets/originals/1e112829b89c80563dbd6dc00053442015783b3caeb8fd3ff6427a8b8e481ec2.png)
+[Contexto 5](../../assets/originals/cdfc9ace3011bc6cb852dd0b0ad53a7ab6e2c195f810442ff3141756b8da01c4.png)
+[Contexto 6](../../assets/originals/02df83ebb2bcbab5260b03252be589d703889d2befe3416351dac55fe7a04646.png)
+[Contexto 7](../../assets/originals/6e0a5b064de791d589abb1f3574897701f8d886a05829f23ab0b71a0da044adf.png)
+[Contexto 8](../../assets/originals/5cf9feb1ca94c2e68094f4186777ea258b14b6d3e6ec730839276087503f7cd6.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/a73f1d61424def8f34a320ad95ee5580f5bbbbb4c8c63c9b56a2f73065b134a6.png)
+
+```text
+lopes, [2026.12.15 10:29]
+ok vou já tratar disso TIMI MALL obrigado
+
+Callifo, [2026.12.15 10:29]
+[ Foto ]
+
+Pedro, [2026.12.15 10:32]
+[ Foto ]
+
+lopes, [2026.12.15 10:35]
+[ Foto ]
+
+lopes, [2026.12.15 10:35]
+muito obrigado já tou preparado a espera do 12h 😃
+
+Maria, [2026.12.15 10:39]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 10:56]
+[ Foto ]
+
+Rita, [2026.12.15 10:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5cf9feb1ca94c2e68094f4186777ea258b14b6d3e6ec730839276087503f7cd6.png)
+[Contexto 2](../../assets/originals/9f4cd9c3dec348533b681711b41848edc6287c76777e0145f724c36a603ec77b.png)
+[Contexto 3](../../assets/originals/e784761e50dca34999035ad26632332c2b5b5ddfc4c66e5507983957650cc44e.png)
+[Contexto 4](../../assets/originals/d8081fee57c8d276545abdd66a305fe2b6e1748fdcc3b93aa656ae85f85e14f5.png)
+[Contexto 5](../../assets/originals/343fc24a1679574110f4963dab5d303ce8671b00bb78aa1062d3114d9736921d.png)
+[Contexto 6](../../assets/originals/6cc085da282c68de19ec41f2943161482129dd3f3082abfcbf82109916cddbaa.png)
+[Contexto 7](../../assets/originals/d9f11157fa06b40cfd88c80ca858004651743dc72ae89bdd315d8484a97f9bc1.png)
+[Contexto 8](../../assets/originals/a73f1d61424def8f34a320ad95ee5580f5bbbbb4c8c63c9b56a2f73065b134a6.png)
+
