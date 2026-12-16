@@ -12360,3 +12360,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/43e9f1301189903bb6e0358d363fe046af829d77db26778c0d2f13b2f2a3d27e.png)
 [Contexto 8](../../assets/originals/c72bb507db85324409e11bd92bc5108bd090662a164bcef2e8dfebc5f41dbb7f.png)
 
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/6a056196424c0aa957aedb895c2b1c5daca873bc1c7740fdb178381b30c252fc.png)
+
+```text
+Pereira, [2026.12.15 11:39]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:40]
+👏🏾👏🏾👏🏾👏🏾
+
+verogarcias, [2026.12.15 11:40]
+Obrigada pela informacao e bom saber q estao Seguro
+
+Paulinho Couto, [2026.12.15 11:40]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:40]
+Bonjour Madme!
+
+TIMI Mall — Administrador, [2026.12.15 11:40]
+📌 📌 📌  Atenção, parceiros: faltam 20 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+⚠️Atenção: estes ténis de desporto com benefícios só têm 2 períodos de compra — hoje ao meio-dia e à noite — e depois terminam.
+
+ingred, [2026.12.15 11:42]
+Bom dia
+
+Marta, [2026.12.15 11:43]
+que bom
+
+Túlio Vaz, [2026.12.15 11:44]
+[ Foto ]
+
+Sonia, [2026.12.15 11:45]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:45]
+Esse app baixo onde?
+
+Túlio Vaz, [2026.12.15 11:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/485ba120316013a038bbd11c65abcf95055bbcd1d63599e93c6222d812edf471.png)
+[Contexto 2](../../assets/originals/d7f740aff122eff21c2ab2f3f979cd125332de3471de03f6b2a1f850846497d4.png)
+[Contexto 3](../../assets/originals/43858835e5c18418d03b448d585f577019877007b390a3212340167c72c4eb33.png)
+[Contexto 4](../../assets/originals/db2ebc713eaa194024d759ebfe77c43847790dd3693e42ad422b095eb93f32bd.png)
+[Contexto 5](../../assets/originals/d99c0455435b73136a3dfd7adce1c33a67052a69a191498ef6ecd297a6308e0d.png)
+[Contexto 6](../../assets/originals/e062a2028641a0660cf8e5c2dbcf1d0382d9dbe885995d2af824ec137998891b.png)
+[Contexto 7](../../assets/originals/27f1115e68a0d4c3ad54af1eede723dbf728c52e08ad03c5890d368f8d430106.png)
+[Contexto 8](../../assets/originals/6a056196424c0aa957aedb895c2b1c5daca873bc1c7740fdb178381b30c252fc.png)
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/9664a7c4396830c0ae97fd88aa51d47c2a0f3ecbb42935dc3ea0852086a6c8ff.png)
+
+```text
+Joelma, [2026.12.15 11:35]
+Bom dia 🌺
+
+Nascimento, [2026.12.15 11:36]
+[ Foto ]
+
+Giovana, [2026.12.15 11:37]
+Bom dia
+
+Paulo formiga, [2026.12.15 11:37]
+amnaha renuiao??
+
+Nuno Ferreira TIMI, [2026.12.15 11:37]
+Cumprimentos grupo
+
+OTEIMOSO, [2026.12.15 11:37]
+obrigado
+
+marie pierre, [2026.12.15 11:38]
+Bonjour à tous 👋
+
+TIMI--NO.08, [2026.12.15 11:39]
+[ Vídeo ]
+
+Marta, [2026.12.15 11:39]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 11:39]
+🎉 A excelente agente Tanya, da região de Portimão, organizou com sucesso uma reunião presencial de equipa, com a participação ativa de um total de 200 parceiros!
+
+Isto não só demonstra a excelente capacidade de organização da Tanya, como também reflete a forte coesão da equipa! 👏
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação na equipa, cresçam juntos e criem em conjunto melhores resultados! 💪
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:39]
+Sim
+
+T.A, [2026.12.15 11:39]
+📸🚙
+
+Pereira, [2026.12.15 11:39]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:40]
+👏🏾👏🏾👏🏾👏🏾
+
+verogarcias, [2026.12.15 11:40]
+Obrigada pela informacao e bom saber q estao Seguro
+
+Paulinho Couto, [2026.12.15 11:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6a056196424c0aa957aedb895c2b1c5daca873bc1c7740fdb178381b30c252fc.png)
+[Contexto 2](../../assets/originals/5bad96cf23ad3d54caf28e81759311eb87117c8a6d72aeca526da7238388ef9a.png)
+[Contexto 3](../../assets/originals/c03449cd7a3d291dae9bfc1c8c9db7c1cc6ba3180418159aeed02c6ad825dddc.png)
+[Contexto 4](../../assets/originals/ba010ebcc6644d25000d80e3409cd5c235bc0de98ade96c706115babd12f3c6e.png)
+[Contexto 5](../../assets/originals/44297c66f1509887baa746f5895270eec9fb48ba1fbc89716567251dfe245b0c.png)
+[Contexto 6](../../assets/originals/17313845668887a268b8d07968597472a1685faded09a14a4c63db6c492d4b88.png)
+[Contexto 7](../../assets/originals/06319335d22c14951c029c061c7a04efd701f28585e1c3b8f79d00be3e26f8f6.png)
+[Contexto 8](../../assets/originals/9664a7c4396830c0ae97fd88aa51d47c2a0f3ecbb42935dc3ea0852086a6c8ff.png)
+
