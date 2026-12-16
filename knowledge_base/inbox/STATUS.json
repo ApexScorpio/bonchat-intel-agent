@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T00:21:45.387357",
+  "at": "2026-12-16T00:22:27.326209",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -29,7 +29,7 @@
       "complete": false,
       "reason": "erro RuntimeError",
       "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED",
-      "scan_key": "3b047694285f84489549bb262132ee9543991e317bb31a0559d8bc3fdc07eaf3",
+      "scan_key": "4ea1ae7498d25c8f8b7c1dd6618e694b218fac54c7e08650d775a58a354971da",
       "frames": 1,
       "read_complete": false
     },
@@ -97,7 +97,7 @@
     "native_copy_seconds": 2.215,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 121.094,
+    "elapsed_seconds": 163.031,
     "native_batch_elapsed_seconds": 5.368,
     "native_batch_views": 1,
     "native_batch_messages": 2
@@ -1480,6 +1480,12 @@
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 8,
       "captured_at": "2026-12-16T00:12:07.717663"
+    },
+    {
+      "scan_key": "4ea1ae7498d25c8f8b7c1dd6618e694b218fac54c7e08650d775a58a354971da",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-16T00:22:20.300429"
     }
   ],
   "latest_native_commit": "3bb0a3fa7c59dfd98ae91351c4e6e711c5f818f1"
