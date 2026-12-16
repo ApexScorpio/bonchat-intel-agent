@@ -3212,3 +3212,296 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8a16f0d918e1018d5aa0a1115b937c7328543f41ec55503cb97f431656f32d1c.png)
 [Contexto 8](../../assets/originals/ae6f904d3ca28dfd077eed220f03fecf6507acb2fa5595d3134652b8b3fa6f2c.png)
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/fa50b2a963a553a005486208d2ba770e9d63399d8c1a491629278894856afc4a.png)
+
+```text
+Andreia Lima, [2026.12.15 21:31]
+ok
+
+Eduardo Pita, [2026.12.15 21:31]
+Obrigado Theodore
+
+Gabriel, [2026.12.15 21:31]
+Certamente.
+
+Amadeu, [2026.12.15 21:31]
+ok
+
+Alexandra Salvador, [2026.12.15 21:31]
+Obrigado 🙏🙏🙏
+
+Freitas, [2026.12.15 21:31]
+ok
+
+Elly, [2026.12.15 21:31]
+ok
+
+Sandra de Sá Pereira, [2026.12.15 21:31]
+Ok
+
+Said Ali, [2026.12.15 21:31]
+🫡🆗
+
+joao pedro, [2026.12.15 21:31]
+ok
+
+Edgar Afonso, [2026.12.15 21:31]
+okay
+
+Junior Almeida, [2026.12.15 21:31]
+Top
+
+Maksym, [2026.12.15 21:31]
+ok
+
+Mariana, [2026.12.15 21:31]
+ok
+
+Papi, [2026.12.15 21:31]
+ok
+
+catia, [2026.12.15 21:31]
+ok
+
+Sérgio Manuel, [2026.12.15 21:31]
+nice
+
+CordeiroElizeu, [2026.12.15 21:31]
+ok
+
+Paulo Ramalho, [2026.12.15 21:31]
+ok
+
+SiriusBar, [2026.12.15 21:31]
+Certo..
+
+barata, [2026.12.15 21:31]
+E ainda temos aula de etiqueta obrigada Theodore
+
+Angela Sousa, [2026.12.15 21:31]
+Ok
+
+Maksym, [2026.12.15 21:31]
+ok
+
+Roza, [2026.12.15 21:31]
+ok
+
+Mena, [2026.12.15 21:31]
+🤣🤣🤣🤣
+
+Nilza Batista, [2026.12.15 21:31]
+presente
+
+Zuleica, [2026.12.15 21:31]
+Ok
+
+Nuno, [2026.12.15 21:31]
+ok
+
+Lorenzo, [2026.12.15 21:31]
+obrigado
+
+Fernanda, [2026.12.15 21:31]
+ok
+
+Regina Marcelo, [2026.12.15 21:31]
+ok
+
+seven, [2026.12.15 21:31]
+o theodore paga a viagem e vamos jantar consigo
+
+Amaral, [2026.12.15 21:31]
+ok
+
+Rick, [2026.12.15 21:31]
+okok
+
+M. Fernanda Fernandes, [2026.12.15 21:31]
+Certamente
+
+Daniela, [2026.12.15 21:31]
+ok
+
+Anna Sofia, [2026.12.15 21:31]
+[ Foto ]
+
+agomedes, [2026.12.15 21:31]
+pode deixar theorore
+
+Edineia, [2026.12.15 21:31]
+😃
+
+Vargas, [2026.12.15 21:31]
+obg Theadoro 👍🏻👍🏻👍🏻
+
+Jacyra Sebastião, [2026.12.15 21:31]
+Vou seguir o cconselho
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae6f904d3ca28dfd077eed220f03fecf6507acb2fa5595d3134652b8b3fa6f2c.png)
+[Contexto 2](../../assets/originals/8d5b98bffb1cbe491c997100397a21e02859b30112edfe8be41b2b6c02829ccb.png)
+[Contexto 3](../../assets/originals/ee4cf638cec646dd1b67cb7965044b30829e90f8348c373853bdc8da6054f2b3.png)
+[Contexto 4](../../assets/originals/e476204f8e3b933a118eee71eafe3ed1a29175573a70596b37e2fefc9b3ff85b.png)
+[Contexto 5](../../assets/originals/ca5912d58962010ce9e35ff12ebd3da7a10382e9666af873b201ae8cd254cb7e.png)
+[Contexto 6](../../assets/originals/847cb5a07fffe7555c0875dc8e1e5126302610c7a6aea71273d9e7bff0902386.png)
+[Contexto 7](../../assets/originals/e7c55d634ba65ccf3274cc00334728287220871ce2839035c0f8393a53e0c8bd.png)
+[Contexto 8](../../assets/originals/fa50b2a963a553a005486208d2ba770e9d63399d8c1a491629278894856afc4a.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/24f99a17e0bb06e33fa9a3bff68d16d22988333947f225551699bca43a1c5d16.png)
+
+```text
+Delfina, [2026.12.15 21:31]
+Ok
+
+Alessandra, [2026.12.15 21:31]
+ok
+
+Dennis Adones, [2026.12.15 21:31]
+Ok
+
+Noleto, [2026.12.15 21:31]
+Tabom
+
+mychel, [2026.12.15 21:31]
+Ok
+
+Ana Viegas, [2026.12.15 21:31]
+Obrigada Theodore
+
+Brice Cunha, [2026.12.15 21:31]
+ok
+
+Jesselainy Quaresma, [2026.12.15 21:31]
+ok
+
+Dulce, [2026.12.15 21:31]
+ok
+
+Cristina, [2026.12.15 21:31]
+ok
+
+Juvenil, [2026.12.15 21:31]
+ok
+
+Ligia, [2026.12.15 21:31]
+Está bem
+
+lauri, [2026.12.15 21:31]
+ok
+
+Rosamila, [2026.12.15 21:31]
+okii
+
+Svitlana, [2026.12.15 21:31]
+ok
+
+Eliezer, [2026.12.15 21:31]
+kkkk
+
+kaue, [2026.12.15 21:31]
+Ok
+
+Sara Santos, [2026.12.15 21:31]
+sim ,Sr.Theodore
+
+nuñez, [2026.12.15 21:31]
+ok
+
+Frank, [2026.12.15 21:31]
+OK
+
+Vargas, [2026.12.15 21:31]
+ok obg
+
+Mikail, [2026.12.15 21:31]
+ok
+
+Sílvia Diogo, [2026.12.15 21:31]
+ok
+
+susana, [2026.12.15 21:31]
+obrigada
+
+Alex Arrais, [2026.12.15 21:31]
+Ok
+
+Erick, [2026.12.15 21:31]
+Ok
+
+Filipa pires, [2026.12.15 21:31]
+ok
+
+Agnalda, [2026.12.15 21:31]
+😅😂😂😂
+
+Minda, [2026.12.15 21:31]
+ok
+
+Adaisa, [2026.12.15 21:31]
+OK
+
+Rutinha, [2026.12.15 21:31]
+ok
+
+Valentyna, [2026.12.15 21:31]
+ok
+
+Dani, [2026.12.15 21:31]
+ok
+
+Nuno Ferreira TIMI, [2026.12.15 21:31]
+Muito bom
+
+Andreia Lima, [2026.12.15 21:31]
+ok
+
+Eduardo Pita, [2026.12.15 21:31]
+Obrigado Theodore
+
+Gabriel, [2026.12.15 21:31]
+Certamente.
+
+Amadeu, [2026.12.15 21:31]
+ok
+
+Alexandra Salvador, [2026.12.15 21:31]
+Obrigado 🙏🙏🙏
+
+Freitas, [2026.12.15 21:31]
+ok
+
+Elly, [2026.12.15 21:31]
+ok
+
+Sandra de Sá Pereira, [2026.12.15 21:31]
+Ok
+
+Said Ali, [2026.12.15 21:31]
+🫡🆗
+
+joao pedro, [2026.12.15 21:31]
+ok
+
+Edgar Afonso, [2026.12.15 21:31]
+okay
+
+Junior Almeida, [2026.12.15 21:31]
+Top
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/16b858d91bd623a25a199e56b412cb9405f91feb76ac300ef8811688b78aa06a.png)
+[Contexto 2](../../assets/originals/5c7cada87b9af716fb7eff75a254b8ea116d47045861af5118842e94aa35f8cf.png)
+[Contexto 3](../../assets/originals/e464217696d2b50447a619fb30a23a99e6b635947002a72bd452d9ec0bd675ec.png)
+[Contexto 4](../../assets/originals/48875360859d387f735f6e4fd123ffeb18db8c79e79adfdbbf4607744b4e850e.png)
+[Contexto 5](../../assets/originals/785a6598df1c8274df4b1a5d24baf08639bfb140ed0886431469b55e17401172.png)
+[Contexto 6](../../assets/originals/2042c827a4d27851f35ca6aabae3d1f985279c69ef857a5db3fef62ea3a00257.png)
+[Contexto 7](../../assets/originals/7f3579596ea47118abc03a4e71eb04045be5019dc00708722cd07086b47a7ce3.png)
+[Contexto 8](../../assets/originals/24f99a17e0bb06e33fa9a3bff68d16d22988333947f225551699bca43a1c5d16.png)
+
