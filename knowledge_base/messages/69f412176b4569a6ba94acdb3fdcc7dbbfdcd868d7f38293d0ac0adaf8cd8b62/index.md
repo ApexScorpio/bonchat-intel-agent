@@ -9809,3 +9809,252 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/651c8d93fe999e33a1f3e41bb3817d2f467a722bfe5eee8fae08830550841313.png)
 [Contexto 8](../../assets/originals/c301faf8eebf20759d8d8aa0f95d87511dc9ff750d0e87ea78dc5b9ddf83dc10.png)
 
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/055b45f9ce1091544418fda1c4da40308315359b7a1c1b8e45dfffa9e141ea9f.png)
+
+```text
+Márcio Santos, [2026.12.15 13:10]
+partilhar
+
+Lopes, [2026.12.15 13:10]
+partilhar
+
+Lidi Tavares, [2026.12.15 13:10]
+Partilha
+
+Arleth Dambi, [2026.12.15 13:10]
+Partilhar
+
+Santos, [2026.12.15 13:10]
+Partilhar
+
+juh, [2026.12.15 13:10]
+partilhar
+
+Gabriel Freitas, [2026.12.15 13:10]
+partilhar
+
+Hernani, [2026.12.15 13:10]
+partilhar
+
+TIMI, [2026.12.15 13:10]
+Muito obrigado a todos pela interação ativa. Se quiserem ser alguém que partilha com os outros o levantamento de fundos, após o fim da interação podem contactar o vosso gestor para vos ajudar a depositar fundos suficientes.
+
+TIMI, [2026.12.15 13:10]
+Hoje volto a dizer a todos: cada pessoa pode comprar com tranquilidade os produtos com benefícios da loja TIMI. Ao fim de 15 dias, se tiverem algum prejuízo, venham dizer-me e eu indemnizo-vos.
+
+TIMI, [2026.12.15 13:10]
+——————————
+————————————————————
+
+TIMI, [2026.12.15 13:10]
+[ Vídeo ]
+
+TIMI, [2026.12.15 13:11]
+🚲 Mobilidade verde, escolha TIMI!
+
+Escolha as bicicletas partilhadas TIMI e integre a proteção ambiental no dia a dia. Ao mesmo tempo que a deslocação é prática, a segurança também não pode ser negligenciada! Em cada viagem, use corretamente o capacete, verifique se está em bom estado e se está bem apertado, para acrescentar uma garantia de segurança a cada deslocação.
+
+💚 Mobilidade verde, começa na TIMI; condução segura, começa por usar corretamente o capacete!
+
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+
+TIMI, [2026.12.15 13:11]
+——————————————
+——————————————————
+
+TIMI, [2026.12.15 13:11]
+Agora, pedimos a todos os parceiros que publiquem o vídeo + o texto acima em qualquer rede social (Facebook, Instagram, YouTube, TikTok, X/Twitter). Depois de concluírem, partilhem uma captura de ecrã no grupo.
+
+TIMI, [2026.12.15 13:11]
+Partilhar é uma obrigação básica de cada parceiro, e também uma forma importante de ampliar a influência da TIMI e impulsionar o desenvolvimento conjunto da equipa.
+
+TIMI, [2026.12.15 13:11]
+Esperamos que cada parceiro que participa nesta interação publique agora numa rede social e depois partilhe a captura de ecrã.
+
+TIMI, [2026.12.15 13:11]
+Dentro de 3 minutos vou partilhar os números da sorte, para que todos possam receber uma recompensa.
+
+TIMI, [2026.12.15 13:14]
+Se já publicou nas redes sociais, partilhe a captura de ecrã. Se ainda não publicou nas redes sociais, esperamos que possa continuar a publicar após o fim da interação. Mas, por favor, não envie apenas "OK" nem "Sim". Contamos com a vossa colaboração.
+
+TIMI, [2026.12.15 13:15]
+Por favor, não enviem "OK" nem "Sim".❤️❤️❤️
+
+Pedro Soares, [2026.12.15 13:15]
+[ Foto ]
+
+Erick, [2026.12.15 13:15]
+Feito com sucesso
+
+Diogo Salvado, [2026.12.15 13:15]
+DRIKAAAA
+
+irina, [2026.12.15 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c301faf8eebf20759d8d8aa0f95d87511dc9ff750d0e87ea78dc5b9ddf83dc10.png)
+[Contexto 2](../../assets/originals/cb9afe5c1567fd10509d91bb383c29648964569510cd8ade966175d60a93844a.png)
+[Contexto 3](../../assets/originals/f6f1b7dadbe7da5a0e4b1290b7f7c3c4fb995c6936f611f90535a1e34f1cf38a.png)
+[Contexto 4](../../assets/originals/cc42ba021b5f93b6920e2044c822093bff86a44ec1d88745d0c1f6bbcf95ae37.png)
+[Contexto 5](../../assets/originals/75ebfbc8bf9ea1bbc808555fe71890a5b558fa3a6c252eccf27ec39e68578b62.png)
+[Contexto 6](../../assets/originals/7be630761741bfd38bd31e21cf79afde473f18a91082c20a400ba26b2c58cf5b.png)
+[Contexto 7](../../assets/originals/32eead92824d449d38779a03804c897a7afe3b52756629661be55e75e9ec7a7a.png)
+[Contexto 8](../../assets/originals/055b45f9ce1091544418fda1c4da40308315359b7a1c1b8e45dfffa9e141ea9f.png)
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/648a7462b9dd05dee7cb467211a48f86cba1e191886005c89b16b97ec2e26969.png)
+
+```text
+alan, [2026.12.15 13:10]
+partilhar
+
+Wilson, [2026.12.15 13:10]
+Partilhar
+
+Pinto, [2026.12.15 13:10]
+partilhar
+
+Jean Tubarão, [2026.12.15 13:10]
+partilhar
+
+mariocosta, [2026.12.15 13:10]
+partilhar
+
+Flora, [2026.12.15 13:10]
+partilhar
+
+Nàdiia Pinto 🦋, [2026.12.15 13:10]
+Partilhar
+
+Alessandra, [2026.12.15 13:10]
+partilhar
+
+Marcos H fonseca silva, [2026.12.15 13:10]
+Partilhar
+
+Sergio Santos, [2026.12.15 13:10]
+fazer partilha
+
+Adalberto, [2026.12.15 13:10]
+Partilhar
+
+Ilisabel, [2026.12.15 13:10]
+partilhar
+
+Mily, [2026.12.15 13:10]
+Partilhar
+
+K Ferreira, [2026.12.15 13:10]
+Partilhar
+
+Rita Luis, [2026.12.15 13:10]
+partilhar
+
+Joelma, [2026.12.15 13:10]
+partilhar
+
+Fabíola Mourão, [2026.12.15 13:10]
+Partilhar
+
+Sâmara, [2026.12.15 13:10]
+partilhar
+
+10494, [2026.12.15 13:10]
+partilhar
+
+Arsénia Brandão, [2026.12.15 13:10]
+partilhar
+
+David, [2026.12.15 13:10]
+partilhar
+
+Lili, [2026.12.15 13:10]
+Partilhar
+
+CordeiroElizeu, [2026.12.15 13:10]
+partilhar
+
+MONICA, [2026.12.15 13:10]
+Partilhar
+
+Gonçalo, [2026.12.15 13:10]
+partilhar
+
+Calebe, [2026.12.15 13:10]
+partilhar
+
+Cleo, [2026.12.15 13:10]
+Partilhar
+
+Salomé, [2026.12.15 13:10]
+que seja bom para mim e para os outros parceiros. Que todos possamos partilhar 🌟
+
+André Luiz, [2026.12.15 13:10]
+partilhar
+
+Hernâni, [2026.12.15 13:10]
+Sim
+
+Antunes, [2026.12.15 13:10]
+partilhar
+
+Luciane, [2026.12.15 13:10]
+Partilhar
+
+Gelson, [2026.12.15 13:10]
+Estou sem fundo nesse momento
+
+vanessa, [2026.12.15 13:10]
+partilhar
+
+buba, [2026.12.15 13:10]
+partilhar
+
+Márcio Santos, [2026.12.15 13:10]
+partilhar
+
+Lopes, [2026.12.15 13:10]
+partilhar
+
+Lidi Tavares, [2026.12.15 13:10]
+Partilha
+
+Arleth Dambi, [2026.12.15 13:10]
+Partilhar
+
+Santos, [2026.12.15 13:10]
+Partilhar
+
+juh, [2026.12.15 13:10]
+partilhar
+
+Gabriel Freitas, [2026.12.15 13:10]
+partilhar
+
+Hernani, [2026.12.15 13:10]
+partilhar
+
+TIMI, [2026.12.15 13:10]
+Muito obrigado a todos pela interação ativa. Se quiserem ser alguém que partilha com os outros o levantamento de fundos, após o fim da interação podem contactar o vosso gestor para vos ajudar a depositar fundos suficientes.
+
+TIMI, [2026.12.15 13:10]
+Hoje volto a dizer a todos: cada pessoa pode comprar com tranquilidade os produtos com benefícios da loja TIMI. Ao fim de 15 dias, se tiverem algum prejuízo, venham dizer-me e eu indemnizo-vos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/055b45f9ce1091544418fda1c4da40308315359b7a1c1b8e45dfffa9e141ea9f.png)
+[Contexto 2](../../assets/originals/7753d830de31d8fb50ff162c061ba36d0bbfb8e17b27f36e2610068f0a6e91fe.png)
+[Contexto 3](../../assets/originals/fc8c7c4440f3b72fe19c26a336a4d2ec64ab288f395a1248528e0487d13a3977.png)
+[Contexto 4](../../assets/originals/0bd60c421a64706d48dbe22f672b3fd9d36e97e9af8375858a4fb22b110d19fb.png)
+[Contexto 5](../../assets/originals/b3e7c6d08c6a13d57720029b48ab1b62f2f5420ab8a72f2c71a4a47466f65dc8.png)
+[Contexto 6](../../assets/originals/b18ff8a3670ee5408648858c4061d63d891f2fdebcda2560d54efb3a86890226.png)
+[Contexto 7](../../assets/originals/1cf6defa719680b5616f8fd18e6fabee941c1c392989eb859c127573ea2db516.png)
+[Contexto 8](../../assets/originals/648a7462b9dd05dee7cb467211a48f86cba1e191886005c89b16b97ec2e26969.png)
+
