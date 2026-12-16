@@ -1,0 +1,86 @@
+{
+  "raw_text": "Tania Martins, [2026.12.15 21:57]\r\ncerto\r\n\r\nNuno Ferreira TIMI, [2026.12.15 21:58]\r\n♥️🫂\r\n\r\nTheodore, [2026.12.15 22:08]\r\n[ Foto ]\r\n\r\nBica, [2026.12.15 23:12]\r\n👍",
+  "raw_sha256": "69119b8e56f438538f91f17ac7b2bfb83fbf4b18da6bf7ee9a531c9498f074dd",
+  "native_headers": [
+    {
+      "author": "Tania Martins",
+      "date": "2026-12-15",
+      "time": "21:57",
+      "offset": 0
+    },
+    {
+      "author": "Nuno Ferreira TIMI",
+      "date": "2026-12-15",
+      "time": "21:58",
+      "offset": 44
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-15",
+      "time": "22:08",
+      "offset": 91
+    },
+    {
+      "author": "Bica",
+      "date": "2026-12-15",
+      "time": "23:12",
+      "offset": 133
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    552,
+    146
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-16T00:02:46.842773",
+  "clipboard_owner_pid": 45620,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 3.0451610998716205,
+      "frame_hash": "fe8015f03b8b0f78c76fce1c4312983985d623e69a7ab0c2a072afb2ed0566da"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.0453993000555784,
+  "elapsed_seconds": 5.445161300012842,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "cb9dfdf757684dad26ded36b802ba80aa238d31fbd1e58ee9dbc176f7d57687b",
+    "after_sha256": "cb9dfdf757684dad26ded36b802ba80aa238d31fbd1e58ee9dbc176f7d57687b"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "fe8015f03b8b0f78c76fce1c4312983985d623e69a7ab0c2a072afb2ed0566da",
+      "original_sha256": "454168d7e0fd6bca3e9a6a1c3de727ef9c25e64f7b26f3e4b71d4e263abcd5da"
+    }
+  ],
+  "frame_hash": "fe8015f03b8b0f78c76fce1c4312983985d623e69a7ab0c2a072afb2ed0566da",
+  "original_sha256": "454168d7e0fd6bca3e9a6a1c3de727ef9c25e64f7b26f3e4b71d4e263abcd5da",
+  "scan_key": "1d0e5785a8265628edcde56458e3cce04a32d3a477e553f126164dcad135d63f",
+  "block_id": "efee925652e1d024984c3fcacf056c563e252e61a526a31f74512e928d67eda4",
+  "inherited_from_scan": "5eed81a487077a47da12ed649a4020bf0e88a735d4cd936ac2765ffede56b76f",
+  "context_images": [
+    {
+      "frame_hash": "fe8015f03b8b0f78c76fce1c4312983985d623e69a7ab0c2a072afb2ed0566da",
+      "original_sha256": "454168d7e0fd6bca3e9a6a1c3de727ef9c25e64f7b26f3e4b71d4e263abcd5da",
+      "image": "knowledge_base/assets/originals/454168d7e0fd6bca3e9a6a1c3de727ef9c25e64f7b26f3e4b71d4e263abcd5da.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/454168d7e0fd6bca3e9a6a1c3de727ef9c25e64f7b26f3e4b71d4e263abcd5da.png",
+  "context_image_kind": "conversation_screenshot"
+}
