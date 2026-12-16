@@ -321,3 +321,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/267d7b0a28347b8dede246acc65004e7aa19d78f89633899ab2837b1ba69d50f.png)
 [Contexto 8](../../assets/originals/7da002f0b4d59a34d9ab9dcd57afb09d45873d93fb2b2a81b513cf22b44de9ab.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/ed6a2db1cd47ed3b2bdfcbb1a2662f2bbba91fadf7ce1b1adecde95ad68c4bf4.png)
+
+```text
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7da002f0b4d59a34d9ab9dcd57afb09d45873d93fb2b2a81b513cf22b44de9ab.png)
+[Contexto 2](../../assets/originals/2c5f84aaac59d14f1fbaf534b305093c00a26d883362c2818e17e04cde39ffb4.png)
+[Contexto 3](../../assets/originals/900def1d60e73fb9218d6f34afd9cae7a311eca484759d2751079ae09bca0d67.png)
+[Contexto 4](../../assets/originals/c35a4fd68fd1815ebf6b1fef606bcfc0e5157f804b01334e67209bd856db1d86.png)
+[Contexto 5](../../assets/originals/12990f54095024c598145bc79eba42d882bd528d34ecdfbd066c3b9eb1a8e9df.png)
+[Contexto 6](../../assets/originals/02ba630d23059c9dbdb9735ad7d3bd0c48d983224549971ddeecebb5083ea4a5.png)
+[Contexto 7](../../assets/originals/275b4f8d9e417cdb6b385a200b275f6700b324ad65d356c01aa1393f4955b589.png)
+[Contexto 8](../../assets/originals/ed6a2db1cd47ed3b2bdfcbb1a2662f2bbba91fadf7ce1b1adecde95ad68c4bf4.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/a3c78cb89bb9f736d90618175fffe6a6b506ad6d3880886cfbf0c31048ea57f4.png)
+
+```text
+Sílvia Diogo, [2026.12.15 22:21]
+já foi enviado e já esgotou
+
+Sílvia Diogo, [2026.12.15 22:22]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:22]
+🎉 🎉 🎉 O parceiro Algarvio, da região de Sintra, organizou um jantar com várias pessoas. Através da comunicação presencial durante o jantar, todos optaram por se juntar à equipa TIMI!
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e esclareçam dúvidas, para que a equipa continue a crescer! 👏💪
+
+João Montes, [2026.12.15 22:24]
+N mandaram
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ed6a2db1cd47ed3b2bdfcbb1a2662f2bbba91fadf7ce1b1adecde95ad68c4bf4.png)
+[Contexto 2](../../assets/originals/2602c806b5fec38bd340ddc4b6d35ade6e44e9fa9ea3ce01f9d58fe26112acda.png)
+[Contexto 3](../../assets/originals/7328115d10ca7ba1cb8c9cbba294dda119d4c9ae194878902fa99b41da201364.png)
+[Contexto 4](../../assets/originals/930aa850a57a89a46eed9a54db52603f7d1b44e8213d4bc51023d36631d081d3.png)
+[Contexto 5](../../assets/originals/1ac4cfce8c9274a2fec120db30ce190bc7dcf55cadcd3b364e8bd84086230511.png)
+[Contexto 6](../../assets/originals/1aae7bea4d234d2031f1dd755680eebd082d84ecb9e6013ccd44ff21cd026d25.png)
+[Contexto 7](../../assets/originals/5966c6ffd0ff11392d62504eeb71a0e0e0ff43950d3dfc5dad36638fbdfb0de8.png)
+[Contexto 8](../../assets/originals/a3c78cb89bb9f736d90618175fffe6a6b506ad6d3880886cfbf0c31048ea57f4.png)
+
