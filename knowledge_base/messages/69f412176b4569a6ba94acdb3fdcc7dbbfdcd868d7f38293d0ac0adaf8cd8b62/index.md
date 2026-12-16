@@ -6200,3 +6200,189 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7f88cbcfc6d9310fcad980f409f54e984cbd0eaa22fd470b042ec2d03e935961.png)
 [Contexto 8](../../assets/originals/616dc570fa0e800f24526f258dc5809c24ab0c54e30524957653628cbeba4fff.png)
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/a4c7f035b04a362036da75d305f35872819315bd103642d57f8cd8b88f28ba8a.png)
+
+```text
+Luziene Araújo, [2026.12.15 16:11]
+Boa tarde
+
+Gabriela, [2026.12.15 16:11]
+185324
+
+Eunice, [2026.12.15 16:11]
+ok
+
+Sandra de Sá Pereira, [2026.12.15 16:11]
+0,95
+
+Antonio Jimenez, [2026.12.15 16:12]
+1,41 obrigado
+
+Meire, [2026.12.15 16:12]
+0.91 obrigadaaaa
+
+Lucília, [2026.12.15 16:12]
+[ Foto ]
+
+Cido, [2026.12.15 16:12]
+ok
+
+penhor, [2026.12.15 16:12]
+1,27$
+
+Obrigada ☺️
+
+Fabiano, [2026.12.15 16:12]
+obrigado!!
+
+lauri, [2026.12.15 16:12]
+ok
+
+Deb, [2026.12.15 16:12]
+1.44 obrigada 🙏
+
+lorena, [2026.12.15 16:12]
+muito obrigada
+
+Sandra Rodrigues, [2026.12.15 16:12]
+Obrigada 1.33
+
+Maria Helena, [2026.12.15 16:12]
+obrigada
+
+Geovanna, [2026.12.15 16:12]
+Obrigado
+
+Ana Ferreira, [2026.12.15 16:12]
+obrigada
+
+Santos, [2026.12.15 16:12]
+0.61
+
+Jessé, [2026.12.15 16:12]
+[ Foto ]
+
+Galyna, [2026.12.15 16:12]
+0.58
+
+Telma, [2026.12.15 16:12]
+👍
+
+Fábio, [2026.12.15 16:12]
+0.19
+
+Fevia, [2026.12.15 16:12]
+Obrigado
+
+Cido, [2026.12.15 16:12]
+0.02
+
+Geovanna, [2026.12.15 16:12]
+0.16
+
+Fábio, [2026.12.15 16:12]
+🙏
+
+Jessica, [2026.12.15 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/616dc570fa0e800f24526f258dc5809c24ab0c54e30524957653628cbeba4fff.png)
+[Contexto 2](../../assets/originals/c4f725444955d68f8479013b08ac5db46b23f5c6474a8663659058c18c056492.png)
+[Contexto 3](../../assets/originals/78b7723913501163cb18632ffcb1d72bd8af7773456493a752e33de9ff486bdd.png)
+[Contexto 4](../../assets/originals/27322e5c6bb9ad7e3de0830b968459ab12dc8a2067a52d4d7711f696058b5f04.png)
+[Contexto 5](../../assets/originals/2d75b278425a6fdd14f31ac4bb586ce7793ef970c6e281b6a343a11d39c03410.png)
+[Contexto 6](../../assets/originals/8bc8f29477eb44ee54d4e9cf7ab2f9062d53777c955774832f9b6cd8ff41a16c.png)
+[Contexto 7](../../assets/originals/cc229d0dd3d52302a6e52090e9b8a6c6860c71bdccf310110c020c15521ded67.png)
+[Contexto 8](../../assets/originals/a4c7f035b04a362036da75d305f35872819315bd103642d57f8cd8b88f28ba8a.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/9aa2bf555e5944c3bc273c1ac1248023d504aad8a6611cecb98af77b73335d75.png)
+
+```text
+Lívia Jardim, [2026.12.15 16:11]
+ok
+
+Joyce, [2026.12.15 16:11]
+Ok
+
+Geovanna, [2026.12.15 16:11]
+Feito
+
+joão miguel, [2026.12.15 16:11]
+ok.
+
+TIMI, [2026.12.15 16:11]
+Número da sorte de hoje:  185324
+
+Número da sorte especial de hoje: xx.35=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+iza emidio, [2026.12.15 16:11]
+ok
+
+camelia, [2026.12.15 16:11]
+k
+
+Vady, [2026.12.15 16:11]
+Ok
+
+Andrade, [2026.12.15 16:11]
+Claro que sim
+
+iza emidio, [2026.12.15 16:11]
+estarei lá
+
+Mariane, [2026.12.15 16:11]
+[ Foto ]
+
+Hugo Costa, [2026.12.15 16:11]
+Irei informar todos os membros da minha equipa
+
+Ester Nunes, [2026.12.15 16:11]
+1.45
+obrigada
+
+Rogerio, [2026.12.15 16:11]
+sim
+
+figueira, [2026.12.15 16:11]
+[ Foto ]
+
+Luziene Araújo, [2026.12.15 16:11]
+Boa tarde
+
+Gabriela, [2026.12.15 16:11]
+185324
+
+Eunice, [2026.12.15 16:11]
+ok
+
+Sandra de Sá Pereira, [2026.12.15 16:11]
+0,95
+
+Antonio Jimenez, [2026.12.15 16:12]
+1,41 obrigado
+
+Meire, [2026.12.15 16:12]
+0.91 obrigadaaaa
+
+Lucília, [2026.12.15 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4c7f035b04a362036da75d305f35872819315bd103642d57f8cd8b88f28ba8a.png)
+[Contexto 2](../../assets/originals/b6c5a40ae6ab83059a37574b54cb9cbf11228902cbaca501f98432ceea75912d.png)
+[Contexto 3](../../assets/originals/b62fbfb0c7d16112332da82ff9ce3cb1bf18ac12196580a961e8fe2936a3a694.png)
+[Contexto 4](../../assets/originals/1da1ed8019ba8bb225cb51ea88a5b459407ef75a6617c3d9cfdb00c349af9372.png)
+[Contexto 5](../../assets/originals/642df891e1d7fbb0cdc95ccc17c5c59643e68fa8dc2eecccdc512a1949966d30.png)
+[Contexto 6](../../assets/originals/5f2e14ac545e53fb63c5591ac27ac6c3842a0de992034ff87d76d57eb8a3800e.png)
+[Contexto 7](../../assets/originals/27ed9c7e3cd413122e8b28dfa58174e3c9b1b8a4c6ed7d94bd2b721f616a24ad.png)
+[Contexto 8](../../assets/originals/9aa2bf555e5944c3bc273c1ac1248023d504aad8a6611cecb98af77b73335d75.png)
+
