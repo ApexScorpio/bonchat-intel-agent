@@ -7638,3 +7638,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0280519de3d8b479f61b4350f1a9bbc0814aed8931a1ac5f84f94a9d4144a73b.png)
 [Contexto 8](../../assets/originals/8553de675f33405a6b8b25c634b0a267cc2fbb8c3d12e6aed877756771be6915.png)
 
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/a880df088aa3ee19da2d13ffffe855d09f12e63b1b9939c85ee7a4eb31055f88.png)
+
+```text
+Dália Da Silva, [2026.12.15 14:47]
+Ola boa tarde parceiros.
+
+Alguém esta tendo dificuldades ao entrar na timi?
+Podem por favor enviar-me o link de entrada.
+
+Lucy MArie, [2026.12.15 14:48]
+Vejo que muitos parceiros não conseguem abrir a conta TIMI a seguir vou partilhar estes links para todos usarem vou fixar os links
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Rodrigo, [2026.12.15 14:48]
+Então como é que podemos avaliar se um local é adequado para publicidade exterior não podemos simplesmente ver um espaço vazio e achar que já dá para instalar
+
+nunes, [2026.12.15 14:49]
+boas, também não consigo entrar
+
+Lucy MArie, [2026.12.15 14:52]
+Já partilhei o link pode usar o link que partilhei para experimentar
+
+Túlio Vaz, [2026.12.15 14:52]
+Claro que não se pode avaliar assim primeiro é preciso observar o ambiente à volta por exemplo se há instalações comerciais nas proximidades se a estrada tem muito movimento e se a visibilidade é facilmente obstruída
+
+Gusttavo, [2026.12.15 14:52]
+Boa tarde
+
+Amadeu, [2026.12.15 14:52]
+Eu não consigo acessar mesmo com o link partilhado
+
+Lucy MArie, [2026.12.15 14:53]
+Precisa de copiar para o navegador para abrir não pode clicar diretamente
+
+Túlio Vaz, [2026.12.15 14:53]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 14:54]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 14:54]
+[ Foto ]
+
+Rosi Soares, [2026.12.15 14:55]
+nenhum desses links estão a abrir
+
+Paulinho Couto, [2026.12.15 14:57]
+Também é preciso considerar o ângulo de exposição do painel publicitário se as pessoas que passam não conseguirem ver bem mesmo que o local seja bom o efeito da publicidade também pode ser afetado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8553de675f33405a6b8b25c634b0a267cc2fbb8c3d12e6aed877756771be6915.png)
+[Contexto 2](../../assets/originals/8b3332f2b41cf21f614e0f7ff7931ffa135a131c55afc3dd7fab5048cba2c04d.png)
+[Contexto 3](../../assets/originals/331134ebc3725b4a074ed0e5e57ec25e0b5451ca5ea7ee75ff02a353c4fa961f.png)
+[Contexto 4](../../assets/originals/3d4ad23cb3aaec93880491073585f1ee2f2b28810c19bfdfb87462d90a04e5be.png)
+[Contexto 5](../../assets/originals/ef6b835f0ff2ea611666de89ab66da783fb04b1395fa161c77c20cf070549d2c.png)
+[Contexto 6](../../assets/originals/64340ec16f803acb8ebf42694efeecb2b397c3d874d27b34b9455183ffa9fa8d.png)
+[Contexto 7](../../assets/originals/500f5f76531e8c508fe4ca9abbd848500f26e2df6d40639f2db41e2b8dedce95.png)
+[Contexto 8](../../assets/originals/a880df088aa3ee19da2d13ffffe855d09f12e63b1b9939c85ee7a4eb31055f88.png)
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/f1da6a1b14f1cb7e5672475e8525e1ffa02ab048794190a3611d19752950751b.png)
+
+```text
+Paulinho Couto, [2026.12.15 14:37]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 14:37]
+[ Foto ]
+
+Manuel, [2026.12.15 14:37]
+Obrigado ao meu amigo Luís por me ter convidado a juntar-me ao TIMI como parceiro. Também usufruí de 5 dias de rendimentos do dispositivo T5, o que também dá algumas centenas de USDT de rendimento.
+
+Lara, [2026.12.15 14:38]
+Ola
+
+Rodrigo, [2026.12.15 14:40]
+No entanto tenho uma dúvida se uma cidade já tem bastantes anúncios da TIMI ainda é necessário continuar a aumentar os locais de publicidade
+
+Túlio Vaz, [2026.12.15 14:43]
+Acho que depende da zona específica o fluxo de pessoas e o público são diferentes em cada local e algumas zonas podem ainda não estar cobertas
+
+Kamila, [2026.12.15 14:45]
+Bom dia
+
+Reginaldo, [2026.12.15 14:46]
+[ Foto ]
+
+Reginaldo, [2026.12.15 14:46]
+Muito obrigado pela recompensa Theodore!
+
+Paulinho Couto, [2026.12.15 14:46]
+Exatamente a publicidade não é só uma questão de quantidade o mais importante é fazer a marca aparecer nos locais certos para que as pessoas que realmente passam por lá a possam ver
+
+Dália Da Silva, [2026.12.15 14:47]
+Ola boa tarde parceiros.
+
+Alguém esta tendo dificuldades ao entrar na timi?
+Podem por favor enviar-me o link de entrada.
+
+Lucy MArie, [2026.12.15 14:48]
+Vejo que muitos parceiros não conseguem abrir a conta TIMI a seguir vou partilhar estes links para todos usarem vou fixar os links
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Rodrigo, [2026.12.15 14:48]
+Então como é que podemos avaliar se um local é adequado para publicidade exterior não podemos simplesmente ver um espaço vazio e achar que já dá para instalar
+
+nunes, [2026.12.15 14:49]
+boas, também não consigo entrar
+
+Lucy MArie, [2026.12.15 14:52]
+Já partilhei o link pode usar o link que partilhei para experimentar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a880df088aa3ee19da2d13ffffe855d09f12e63b1b9939c85ee7a4eb31055f88.png)
+[Contexto 2](../../assets/originals/36bd28c40b5f22965bee153b24fd75cdf6b5f8ecb7b5f71dbb96a140bd3e8614.png)
+[Contexto 3](../../assets/originals/f049ca669021d30f39e9cf13b178f4952f4a83d799ceb5764412d0f34b2de2e9.png)
+[Contexto 4](../../assets/originals/c5e5f3228e775e6523f1c115e6b7ad1b91ae4a330bca2b5677fe766942c751d2.png)
+[Contexto 5](../../assets/originals/43281f3a41dcf313d56226f537e3b87190207feaf90645795da97a388aaf8306.png)
+[Contexto 6](../../assets/originals/7b917319a5dae1b40d41ce00e186fc8a7cc31b8d87a9c56c20b9d143ae7287eb.png)
+[Contexto 7](../../assets/originals/9f6a08ff403ce55fd1c7cff7eb87966fec9999597650a46512ee7aba4a96a55e.png)
+[Contexto 8](../../assets/originals/f1da6a1b14f1cb7e5672475e8525e1ffa02ab048794190a3611d19752950751b.png)
+
