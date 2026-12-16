@@ -4024,3 +4024,169 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bd3244b4dee447c565bc606149eedeeffc68f36e0d70cfb96929fc7bfe790c40.png)
 [Contexto 8](../../assets/originals/f4c8443286115e8025b42b4f279d48af55ade2975011cbaa7b63a5d2d8703141.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/bddde0282661941b95821154624031f7d262be4890bd92900af8f456a7518743.png)
+
+```text
+Lucy MArie, [2026.12.15 19:31]
+Obrigado ao administrador pelo aviso já ajudei três membros da equipa a concluir o carregamento
+
+SiriusBar, [2026.12.15 19:31]
+Olá a toda a família TIMI.
+Hoje coloquei a amiga Adriana como nova parceira TIMI. Ajudei com financiamento a 100% na aquisição do equipamento T4, para que possa fazer parte desta família.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Quero agradecer ao Agente Gustavo, o meu patrocinador João, e ao meu Gestor Theodore, pelo aconselhamento e apoio prestados.
+Também agradeço à empresa TIMI.
+Obrigado.
+
+Marta, [2026.12.15 19:32]
+[ Foto ]
+
+Lopez, [2026.12.15 19:32]
+[ Arquivo : IMG_7299-1.PNG ]
+
+Paulinho Couto, [2026.12.15 19:32]
+[ Foto ]
+
+pereira, [2026.12.15 19:32]
+Olá presente
+
+André Faria, [2026.12.15 19:32]
+885465
+
+VM, [2026.12.15 19:33]
+Boa noite!
+
+Paulinho Couto, [2026.12.15 19:33]
+Junte-se a nós todas as noites às 19:30 para explorar juntos mais conteúdos interessantes sobre a TIMI! Na minha transmissão em direto, não só pode aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão: 15 de dezembro de 2026 (terça-feira), 19:30 - 20:30
+
+Link da transmissão: https://www.youtube.com/live/qd7tdWG7irQ?is=K_0r3Tcr9Zp2BfNM
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Aguiar, [2026.12.15 19:33]
+Boa noite
+
+Leninha, [2026.12.15 19:33]
+boa noite
+
+nunes, [2026.12.15 19:33]
+Já saiu código dinâmico
+
+Djú, [2026.12.15 19:33]
+boa noite
+
+Gonçalves, [2026.12.15 19:33]
+Boa noite
+
+Salvador, [2026.12.15 19:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4c8443286115e8025b42b4f279d48af55ade2975011cbaa7b63a5d2d8703141.png)
+[Contexto 2](../../assets/originals/0892166d937b37ec77eb9da940f74d0123bd7d8edd68af6192f62057f47471d0.png)
+[Contexto 3](../../assets/originals/6c07f8c684700a9a6c62c24f3f5f5575bbc097d894487bd88e5daa4e6b2e1781.png)
+[Contexto 4](../../assets/originals/f0922403d4a677c3eb8d1d5dc31f1cd525fc635534718cc08aae9978225d696c.png)
+[Contexto 5](../../assets/originals/bdfa36822083f533d5687bfd404ad6e4e2929b4ba61ccda6e40aeaeeaf5a213b.png)
+[Contexto 6](../../assets/originals/c08758377a5d7875c512524c4694f0e6feebdf1900a04d7d5a9a1a034f605ccf.png)
+[Contexto 7](../../assets/originals/87c466e52bf2fb0a08d26175425b5a003520bd2021c40b45524e515c449b7712.png)
+[Contexto 8](../../assets/originals/bddde0282661941b95821154624031f7d262be4890bd92900af8f456a7518743.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/0edf5e3779104f6a9e878240f9157dc221cfe95b07f5b99f9c7d720a209e7e53.png)
+
+```text
+TIMI--NO.08, [2026.12.15 19:24]
+🎉 A Cléria, agente de nível 3 da região de Bragança, organizou com sucesso uma reunião de equipa, com a participação ativa de mais de 40 parceiros no local!
+
+Isto não só demonstra a excelente capacidade de organização da Cléria, como também reflete a boa coesão da equipa!
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação, e impulsionem o crescimento conjunto da equipa. 👏💪
+
+martim neves, [2026.12.15 19:24]
+Ola a todos
+
+Nini, [2026.12.15 19:24]
+.
+
+Paulinho Couto, [2026.12.15 19:25]
+Porque é que fazes isso para provar que fizeste o registo no grupo
+
+Túlio Vaz, [2026.12.15 19:28]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 19:28]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Johnny, [2026.12.15 19:28]
+boa noite
+
+Lucy MArie, [2026.12.15 19:28]
+[ Vídeo ]
+
+Lucy MArie, [2026.12.15 19:29]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.15 19:30]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 30 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Salvador, [2026.12.15 19:30]
+Eu já guardei estes vídeos ontem
+
+Carla, [2026.12.15 19:31]
+boa noite mais uma reunião para saber mais
+
+Carolina, [2026.12.15 19:31]
+Boa noite
+
+Leandro, [2026.12.15 19:31]
+boa tarde
+
+Lucy MArie, [2026.12.15 19:31]
+Obrigado ao administrador pelo aviso já ajudei três membros da equipa a concluir o carregamento
+
+SiriusBar, [2026.12.15 19:31]
+Olá a toda a família TIMI.
+Hoje coloquei a amiga Adriana como nova parceira TIMI. Ajudei com financiamento a 100% na aquisição do equipamento T4, para que possa fazer parte desta família.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Quero agradecer ao Agente Gustavo, o meu patrocinador João, e ao meu Gestor Theodore, pelo aconselhamento e apoio prestados.
+Também agradeço à empresa TIMI.
+Obrigado.
+
+Marta, [2026.12.15 19:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bddde0282661941b95821154624031f7d262be4890bd92900af8f456a7518743.png)
+[Contexto 2](../../assets/originals/18b73e113ca297a663727c77807a2cabe783c552fb191128951000daa0e1165b.png)
+[Contexto 3](../../assets/originals/3b0aaafbd8511a036d79ab56c9b61dcb28303cd5d55236a3fd1d57eeedc90629.png)
+[Contexto 4](../../assets/originals/341934d22976f60f1d2c61d3d5ffd5b411c1dd66417912d1ff45545c9328f60b.png)
+[Contexto 5](../../assets/originals/4eb44ba3a0c7ea75254adbfa2161dc4391a3a49359b9fc5803cb1f35bde42a56.png)
+[Contexto 6](../../assets/originals/53ca10f6c0fcf14c2988b8d2e59c765df56e77df5c87720daf5e94da60e797bb.png)
+[Contexto 7](../../assets/originals/70aab996412108fc9648adde34d179ee4201e4921712e5226862e08aa381ea20.png)
+[Contexto 8](../../assets/originals/0edf5e3779104f6a9e878240f9157dc221cfe95b07f5b99f9c7d720a209e7e53.png)
+
