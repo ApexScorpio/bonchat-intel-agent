@@ -8307,3 +8307,129 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/16c4b75d15ae737e727f7568972f4293a86db0063deff8c733b5db6608740555.png)
 [Contexto 8](../../assets/originals/d0b5e2e3753925b8cf5e33459d53501771803deaf28fcb34ba64f81d56185f12.png)
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/64706a4778130568b305d4bd932c659dc9c4b491470bb82f18e1554a662d852b.png)
+
+```text
+Lisley Silva, [2026.12.15 13:24]
+[ Foto ]
+
+Reginaldo, [2026.12.15 13:25]
+[ Foto ]
+
+Reginaldo, [2026.12.15 13:25]
+Ganhei Cod extra hoje!! 1,35
+
+Bertha Perez Machiz, [2026.12.15 13:26]
+1,24
+
+Carol, [2026.12.15 13:27]
+[ Foto ]
+
+Lisley Silva, [2026.12.15 13:27]
+Por um tbm ganharia kkk o meu foi 1,36
+
+Carol, [2026.12.15 13:27]
+[ Foto ]
+
+Carol, [2026.12.15 13:27]
+[ Foto ]
+
+Carol, [2026.12.15 13:27]
+[ Foto ]
+
+Carol, [2026.12.15 13:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0b5e2e3753925b8cf5e33459d53501771803deaf28fcb34ba64f81d56185f12.png)
+[Contexto 2](../../assets/originals/833f1b79aa64912e7758e5aed85481826697bcba2ec54b1de279391d1deab276.png)
+[Contexto 3](../../assets/originals/a48b9417c94b3f5e22118567d7d6ba1ab51c0379e06fe2494a6eadb84912069c.png)
+[Contexto 4](../../assets/originals/f0251cd46760d572f3f918dee1cf289cc43ce1520c0439e43e6399fb8d68873f.png)
+[Contexto 5](../../assets/originals/be7a8b7350b68894bcc69eb43ef99c3d0f8d42195e93aca85ed59055335bc3b7.png)
+[Contexto 6](../../assets/originals/ef757c95a103eecb44ed6d94bcc8f4ddaa1f37487deebbc6ee6f9309c163532b.png)
+[Contexto 7](../../assets/originals/82cedc0835c500bf7d5856448c8a6126330ce882c4e08394237b9379664bd671.png)
+[Contexto 8](../../assets/originals/64706a4778130568b305d4bd932c659dc9c4b491470bb82f18e1554a662d852b.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/98484bf9895ba6dc856287771321ff73340a67bcd10d6fc478d8f42b2ea01720.png)
+
+```text
+Lívia Jardim, [2026.12.15 13:22]
+[ Foto ]
+
+Ferr.:, [2026.12.15 13:23]
+[ Foto ]
+
+Picanty, [2026.12.15 13:24]
+[ Foto ]
+
+armelys, [2026.12.15 13:24]
+[ Foto ]
+
+Fonseca, [2026.12.15 13:24]
+😍
+
+Lisley Silva, [2026.12.15 13:24]
+[ Foto ]
+
+Reginaldo, [2026.12.15 13:25]
+[ Foto ]
+
+Reginaldo, [2026.12.15 13:25]
+Ganhei Cod extra hoje!! 1,35
+
+Bertha Perez Machiz, [2026.12.15 13:26]
+1,24
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/64706a4778130568b305d4bd932c659dc9c4b491470bb82f18e1554a662d852b.png)
+[Contexto 2](../../assets/originals/71d7b9e649ec40134fa4f736ccc2119b0755e649a5909c79a0c5ea2412b50833.png)
+[Contexto 3](../../assets/originals/8ff611d92ff1db01211bc640214dea05aa2ee573eb056d3eae0e3b2aff364f0a.png)
+[Contexto 4](../../assets/originals/c7c5ea1cde0cfd3adec35cbf2ac0663361ba5325400e95262326ed3595a54d8d.png)
+[Contexto 5](../../assets/originals/408de715b41f05ab978fb18867436d52a1d9e6270444287711415cecc3adfb1b.png)
+[Contexto 6](../../assets/originals/2913e46555245e00581700601d41bee0f17ffd19d8472213147a5fd82391d20d.png)
+[Contexto 7](../../assets/originals/f9d7e288944bc6291f31213319c8ab4e1e9188020e4541d9a2fdbbbd9f70757a.png)
+[Contexto 8](../../assets/originals/98484bf9895ba6dc856287771321ff73340a67bcd10d6fc478d8f42b2ea01720.png)
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/3c339012bf2141f7b8b5ef5205354f5271ded2c6f0c3a4c7771cc46d09c65f02.png)
+
+```text
+Francisco, [2026.12.15 13:22]
+[ Foto ]
+
+Milton, [2026.12.15 13:22]
+[ Foto ]
+
+Fabiano, [2026.12.15 13:22]
+[ Foto ]
+
+Almeida, [2026.12.15 13:22]
+[ Foto ]
+
+Lívia Jardim, [2026.12.15 13:22]
+[ Foto ]
+
+Ferr.:, [2026.12.15 13:23]
+[ Foto ]
+
+Picanty, [2026.12.15 13:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/98484bf9895ba6dc856287771321ff73340a67bcd10d6fc478d8f42b2ea01720.png)
+[Contexto 2](../../assets/originals/3de140bd38d56071e4c33a3aed2ca206ba2d93826dd73311a90617e93918a5c1.png)
+[Contexto 3](../../assets/originals/3c83802d45d64e8e3b92c9b63150a2cd1e323b0ecffe517ade1c5587532aa989.png)
+[Contexto 4](../../assets/originals/ffc8992c14b03a01f12fd12f39f966601e698ed02d45f314d7ee9ec09e7cc8ba.png)
+[Contexto 5](../../assets/originals/cd2b4d8f042670bddfddb6ec3a6f1040c8d3f4dc8c9c8b7bf41255d7cd2b7055.png)
+[Contexto 6](../../assets/originals/c3bff86c9da62f5ca3097664b13da82b083db0fcacd47f22d04415f469341a14.png)
+[Contexto 7](../../assets/originals/e1916f7d0a782f1ba476af0b7d9ad0636308bf2c882d1719f8db9a251047a238.png)
+[Contexto 8](../../assets/originals/3c339012bf2141f7b8b5ef5205354f5271ded2c6f0c3a4c7771cc46d09c65f02.png)
+
