@@ -9995,3 +9995,239 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/56cd2792db5d18b8bc451537cf328a5f3b529567dd6a7c4b53eae2e0a86258b4.png)
 [Contexto 8](../../assets/originals/13a805342d54960bbed7b670757a691a06f0eef8ffa0158ce07e038cb63ce288.png)
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/b28e531e1f569fc4dfb62c081a599fda3724d7a7624adca384b4c36c351381cd.png)
+
+```text
+Tânia, [2026.12.15 19:21]
+Hoje ajudei um amigo a comprar um equipamento T4.
+
+Recompensa de recrutamento: 195 USDT
+Recompensa de 50%: 97,5 USDT
+
+Acumulei um total de: 292,5 USDT
+
+O meu amigo obteve 5 dias de direito de utilização do T5: 63x5=315 USDT
+
+Agradeço ao meu gestor e também à empresa TIMI!
+
+Kelly Borges, [2026.12.15 19:21]
+boa tarde a todos!
+
+Bob, [2026.12.15 19:24]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+martim neves, [2026.12.15 19:24]
+Ola a todos
+
+Bob, [2026.12.15 19:24]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️Faltam 1 horas para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para evitarem perder o horário.
+
+Bob, [2026.12.15 19:24]
+[ Foto ]
+
+Sandra de Sá Pereira, [2026.12.15 19:25]
+📢 Aviso de reunião TIMI-68
+
+Esta noite, às 21:00, haverá uma reunião no grupo TIMI-68, com foco na apresentação da atual política de benefícios e assuntos relacionados, e com uma recompensa especial de USDT da sorte preparada.
+
+Avisem uns aos outros e compareçam sem falta. Os parceiros que faltarem repetidamente sem justificação terão 5 a 10 pontos de credibilidade deduzidos conforme as regras.
+
+⏰ Hoje às 21:00, não faltem!
+
+Anna Patterson, [2026.12.15 19:29]
+[ Vídeo ]
+
+Anna Patterson, [2026.12.15 19:29]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.15 19:30]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 30 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Carolina, [2026.12.15 19:31]
+📢 Aviso de reunião TIMI-68
+
+Esta noite, às 21:00, haverá uma reunião no grupo TIMI-68, com foco na apresentação da atual política de benefícios e assuntos relacionados, e com uma recompensa especial de USDT da sorte preparada.
+
+Avisem uns aos outros e compareçam sem falta. Os parceiros que faltarem repetidamente sem justificação terão 5 a 10 pontos de credibilidade deduzidos conforme as regras.
+
+⏰ Hoje às 21:00, não faltem!
+
+Sílvia Diogo, [2026.12.15 19:31]
+📢 Aviso de reunião presencial da TIMI
+
+Caros parceiros, com o crescimento contínuo da TIMI no mercado português, cada vez mais gente nova começa a conhecer-nos e a juntar-se a nós.
+
+Convidar pessoas novas é só o primeiro passo, o mais importante é ajudá-las a perceber realmente o negócio, os produtos e o modelo de parceria da TIMI.
+
+Espero que as equipas organizem ativamente reuniões presenciais, para os novatos conhecerem a empresa cara a cara, trocarem ideias, tirarem dúvidas, e também para todos terem a oportunidade de partilhar experiências e aprender uns com os outros.
+
+📌 Quem quiser organizar uma reunião presencial pode contactar-me com antecedência. Ensino-vos a organizar a reunião e a preparar o conteúdo da apresentação, para vos ajudar a aprender aos poucos a organizar reuniões de forma autónoma.
+
+Primeiro aprendemos nós, para depois conseguirmos liderar a equipa e crescer juntos! 🤝🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13a805342d54960bbed7b670757a691a06f0eef8ffa0158ce07e038cb63ce288.png)
+[Contexto 2](../../assets/originals/17c30b9d54f4e35f91975580e6c6b3d507578329228e26191883cac0af43a6b1.png)
+[Contexto 3](../../assets/originals/eb4ba758671a1ed95771891fedd6f51a62c2b86e3e086dbb8cfb7b357205f090.png)
+[Contexto 4](../../assets/originals/7d98ea9231e4303f6e8831d36163c3579994af7cdc6ef0392f0083c4d4c0116c.png)
+[Contexto 5](../../assets/originals/e221b0758a34516dec2bd40fb5f482fd22250b2ce1f9baabbbb968fb65007f7d.png)
+[Contexto 6](../../assets/originals/bed5d363456e5d052107d0c388b89184b588d7b7feee966be34b84489b6b970e.png)
+[Contexto 7](../../assets/originals/6ca0ca274e07983aa70591cc93403384c9d51d31d441678233e0322d13b7d06a.png)
+[Contexto 8](../../assets/originals/b28e531e1f569fc4dfb62c081a599fda3724d7a7624adca384b4c36c351381cd.png)
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/9e66e2a4298952eb8cf9a02c99d77b11a2b71c01cea1bb6d4f1882276bc4e2a6.png)
+
+```text
+Lena Reis, [2026.12.15 19:16]
+[ Foto ]
+
+Anna Patterson, [2026.12.15 19:19]
+[ Vídeo ]
+
+Tânia, [2026.12.15 19:21]
+[ Foto ]
+
+Tânia, [2026.12.15 19:21]
+[ Foto ]
+
+Tânia, [2026.12.15 19:21]
+[ Foto ]
+
+Tânia, [2026.12.15 19:21]
+Hoje ajudei um amigo a comprar um equipamento T4.
+
+Recompensa de recrutamento: 195 USDT
+Recompensa de 50%: 97,5 USDT
+
+Acumulei um total de: 292,5 USDT
+
+O meu amigo obteve 5 dias de direito de utilização do T5: 63x5=315 USDT
+
+Agradeço ao meu gestor e também à empresa TIMI!
+
+Kelly Borges, [2026.12.15 19:21]
+boa tarde a todos!
+
+Bob, [2026.12.15 19:24]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+martim neves, [2026.12.15 19:24]
+Ola a todos
+
+Bob, [2026.12.15 19:24]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️Faltam 1 horas para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para evitarem perder o horário.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b28e531e1f569fc4dfb62c081a599fda3724d7a7624adca384b4c36c351381cd.png)
+[Contexto 2](../../assets/originals/277f47904232386467036f42766841ec745b61564f2179d2faa9d0661e01db6c.png)
+[Contexto 3](../../assets/originals/b730387b5016935119531f1ef36d70d748b55aaab40d9a417574c6f5b93f803a.png)
+[Contexto 4](../../assets/originals/3c99f960f13697ea84fa3ed0ed73949ff6aa9d92f0fb48b9c8ce26b2c6eb361e.png)
+[Contexto 5](../../assets/originals/707cef387def01b14fbee7ce044c0d861dc160032356011ec34fcea38d6a4f8a.png)
+[Contexto 6](../../assets/originals/1454122844e4547df5e018f9ed58c65176a0b9b15baf1e0575a025c0fce4daaf.png)
+[Contexto 7](../../assets/originals/e4b8ab14a83e224ca3c87c5d6b81291cad64c4ba3d2e3ada27918373eb8c88d4.png)
+[Contexto 8](../../assets/originals/9e66e2a4298952eb8cf9a02c99d77b11a2b71c01cea1bb6d4f1882276bc4e2a6.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/459e9fe17bbdc7e73abdd99a72c7c69c68438c97bff5a3756325ebb2820b3b53.png)
+
+```text
+Sílvia Diogo, [2026.12.15 19:14]
+📢 Aviso importante de reunião da TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá recompensas de USDT pela sorte durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e se informem uns aos outros junto dos membros das equipas, garantindo que a informação importante chegue atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de reputação deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se, efetivamente, não puderem participar por motivos de trabalho, familiares ou outros motivos importantes, informem antecipadamente o vosso gestor.
+
+Sílvia Diogo, [2026.12.15 19:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 19:14]
+Junte-se a nós todas as noites às 19:30 para explorar juntos mais conteúdos interessantes sobre a TIMI! Na minha transmissão em direto, não só pode aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão: 15 de dezembro de 2026 (terça-feira), 19:30 - 20:30
+
+Link da transmissão: https://www.youtube.com/live/qd7tdWG7irQ?is=K_0r3Tcr9Zp2BfNM
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Edgar montes, [2026.12.15 19:15]
+Olá a todos, eu sou o Edgar
+
+Hoje recrutei com sucesso o 3.º membro e fui promovido a Elite ( ss)!
+
+Já recebi ( 580) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite (ss ).
+
+💰 Total desta recompensa: (580 ) USDT!
+
+Agradeço ao meu convidante ( ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Edgar montes, [2026.12.15 19:16]
+[ Foto ]
+
+Lena Reis, [2026.12.15 19:16]
+[ Foto ]
+
+Anna Patterson, [2026.12.15 19:19]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8990eeee260b695c8b9792814b65e0e3c3f28437adb5105ad8ef0a42a947c10f.png)
+[Contexto 2](../../assets/originals/76af653acfab05cdce985402cd29b35f4d9d0ab0001654b1c6fd79dd2702cc44.png)
+[Contexto 3](../../assets/originals/c8c8d2ebd8e02738ee98b8a2c8b75c077a1496d3581f0aad6aaff21ba786f807.png)
+[Contexto 4](../../assets/originals/cc4591192885a9b9c491f811ab4f6b55a00279b00c0744b307197c461105c4ff.png)
+[Contexto 5](../../assets/originals/f554e5cd1e1fcdfef02726c7c52a2a1ab60fd26afe930f97afaa1148e53fa9c0.png)
+[Contexto 6](../../assets/originals/a7466e18b1fc193492bdb64822466fde0bae55b8d9cbab5987d3966b73d3c6be.png)
+[Contexto 7](../../assets/originals/99fc00b8123ef9edee94f723041544770bb3cd17cc6767edc9214e7005cbd623.png)
+[Contexto 8](../../assets/originals/459e9fe17bbdc7e73abdd99a72c7c69c68438c97bff5a3756325ebb2820b3b53.png)
+
