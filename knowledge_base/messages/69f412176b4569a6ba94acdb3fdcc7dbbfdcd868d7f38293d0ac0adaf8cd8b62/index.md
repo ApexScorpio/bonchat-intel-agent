@@ -6678,3 +6678,273 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/aeaf1f686816036cd6a2f2d271629589350871b2370ad62779b482f65975f299.png)
 [Contexto 8](../../assets/originals/b6bedcc571a5cccfaf5ba2d9b8eada75a57364cd9503a3b2d51e93421e1171ec.png)
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/89af0184fb3f574ba07c0cf03293991991eeb9f0e48394c8c7a2f53271f528e3.png)
+
+```text
+Dias, [2026.12.15 16:11]
+agendado
+
+Camila, [2026.12.15 16:11]
+Ok
+
+MORETTO, [2026.12.15 16:11]
+👍
+
+Jean Farias, [2026.12.15 16:11]
+ok
+
+Santos, [2026.12.15 16:11]
+certo
+
+Dreds, [2026.12.15 16:11]
+ok
+
+Mily, [2026.12.15 16:11]
+Claro
+
+Aurea, [2026.12.15 16:11]
+Ok
+
+Elaine cristina, [2026.12.15 16:11]
+sim
+
+nuñez, [2026.12.15 16:11]
+ok
+
+Ester Nunes, [2026.12.15 16:11]
+sim
+
+Fabiano, [2026.12.15 16:11]
+ok
+
+Bernardo, [2026.12.15 16:11]
+ok
+
+Mel07, [2026.12.15 16:11]
+sim
+
+Maria Santos, [2026.12.15 16:11]
+Certo
+
+Joyce, [2026.12.15 16:11]
+Ok
+
+Andy, [2026.12.15 16:11]
+ok
+
+Sally, [2026.12.15 16:11]
+ok
+
+António Freitas, [2026.12.15 16:11]
+OK
+
+Marcos H fonseca silva, [2026.12.15 16:11]
+Ok
+
+leandra, [2026.12.15 16:11]
+ok
+
+Antonio Jimenez, [2026.12.15 16:11]
+ok
+
+Sandra de Sá Pereira, [2026.12.15 16:11]
+Ok
+
+Scila, [2026.12.15 16:11]
+Sim
+
+Infinity, [2026.12.15 16:11]
+ok
+
+Márcio Santos, [2026.12.15 16:11]
+ok
+
+Meire, [2026.12.15 16:11]
+eu vou estar presente na reunião
+
+Íris Fernandes, [2026.12.15 16:11]
+Obrigada pela informação
+
+vanessa, [2026.12.15 16:11]
+ok
+
+Sam, [2026.12.15 16:11]
+👍
+
+Anna, [2026.12.15 16:11]
+ok
+
+Jessé, [2026.12.15 16:11]
+ok
+
+Cris, [2026.12.15 16:11]
+Obrigada
+
+Agata, [2026.12.15 16:11]
+para!!!
+
+K Ferreira, [2026.12.15 16:11]
+Sm sim
+
+timiser, [2026.12.15 16:11]
+ok
+
+José, [2026.12.15 16:11]
+Sim
+
+carlos, [2026.12.15 16:11]
+Sim
+
+Gonçalo, [2026.12.15 16:11]
+ok
+
+Ana Ferreira, [2026.12.15 16:11]
+certo
+
+Andreia B., [2026.12.15 16:11]
+certo
+
+Gabriel Freitas, [2026.12.15 16:11]
+ok
+
+MayaCesar, [2026.12.15 16:11]
+ok
+
+Gustavo Gomes, [2026.12.15 16:11]
+serão avisados
+
+Abranches, [2026.12.15 16:11]
+ok
+
+marcela, [2026.12.15 16:11]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a9d4523f9e95fcbf2b664fec533b1ac2b29bba5f4aac399e011e6bfce2f9054.png)
+[Contexto 2](../../assets/originals/184ef83afa1d94f7ba6d4725e5deb28071ba8214784d5180ae330eaf4a12a08f.png)
+[Contexto 3](../../assets/originals/8de2768218619f8bb0869ceef755ec304c86557b43d0679ad9c5a41a0cb09d26.png)
+[Contexto 4](../../assets/originals/0c0b3b06e609c4fbc503ba86a62c846e6b5021e7803bf7a577ba05ea37aa5b38.png)
+[Contexto 5](../../assets/originals/dde334ddf19207311463030ec58ba082028337e33eaf040607efeaf09457ddac.png)
+[Contexto 6](../../assets/originals/a217dac34bcf8a5adfc317c1983dc9fc7657a8b85e04c0a4aeb873b55ad6077c.png)
+[Contexto 7](../../assets/originals/79ca80c56f3f9782c839b0aec563ae41eb1e22442fc07df629902f50cee26e19.png)
+[Contexto 8](../../assets/originals/89af0184fb3f574ba07c0cf03293991991eeb9f0e48394c8c7a2f53271f528e3.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/db60b2fe498d188080b02905aacc76f9f8f23bbb1e3388b415bc1cdf5793c534.png)
+
+```text
+Ray, [2026.12.15 16:10]
+ok
+
+Alda, [2026.12.15 16:10]
+Sim
+
+Lucas, [2026.12.15 16:11]
+ok
+
+Gabriele, [2026.12.15 16:11]
+sim
+
+Fernando Martins, [2026.12.15 16:11]
+👍🏾👍🏾👍🏾👍🏾👍🏾
+
+Andressa, [2026.12.15 16:11]
+Ok
+
+Rafaela, [2026.12.15 16:11]
+Ok
+
+Guilherme, [2026.12.15 16:11]
+ok
+
+Calebe, [2026.12.15 16:11]
+ok
+
+Carol, [2026.12.15 16:11]
+Feito
+
+Lopes, [2026.12.15 16:11]
+sim
+
+lorena, [2026.12.15 16:11]
+ótimo
+
+brunonettoo, [2026.12.15 16:11]
+Ok
+
+Infinity, [2026.12.15 16:11]
+[ Foto ]
+
+Infinity, [2026.12.15 16:11]
+Olá gente linda, eu sou a Fénix
+E vou falar da nova campanha espectacular da TIMI.
+A TIMI já está a pensar nas vossas prendas de Natal e não só tu vais ganhar mais 50% do valor normal do recrutamento, como também a pessoa que recrutares vai ter benefícios fantásticos, fica por aqui, pois vou explicar tudo ao pormenor.
+Então é assim.
+O Período da campanha é de 14 a 20 de dezembro.
+Se Recomendares T3 a tua recompensa passa de 56 usdt ou dólares para 84.
+Se for T4 a recompensa aumenta de 195 para 292,5 dólares 
+Caso seja investido na T5 a recompensa em vez de 405 dólares vai para 607,5. Dólares 
+Espera aí, porque ainda não acabou.
+Também há benefícios para quem vais recrutar e investir e os benefícios são estes:
+O novo membro que investiu no T3 vai durante 3 dias receber o rendimento do T4.
+Se investir no T4 vai receber durante 5 dias o rendimento do T5 que é 63 dólares diário que dá ao final doa 5 dias 315 dólares de ganho. 
+
+Se investir no T5 vai receber o rendimento diário do T6 durante 7 dias que é 121 dólares por dia, no final dos 7 dias vai ganhar 847 dólares.
+Digam lá se esta campanha não mesmo magnífica?
+Pois é, não percam esta oportunidade.
+TIMI, todos juntos Rumo ao Topo.
+
+Reg, [2026.12.15 16:11]
+boa tarde
+
+figueira, [2026.12.15 16:11]
+lá estarei
+
+Dias, [2026.12.15 16:11]
+agendado
+
+Camila, [2026.12.15 16:11]
+Ok
+
+MORETTO, [2026.12.15 16:11]
+👍
+
+Jean Farias, [2026.12.15 16:11]
+ok
+
+Santos, [2026.12.15 16:11]
+certo
+
+Dreds, [2026.12.15 16:11]
+ok
+
+Mily, [2026.12.15 16:11]
+Claro
+
+Aurea, [2026.12.15 16:11]
+Ok
+
+Elaine cristina, [2026.12.15 16:11]
+sim
+
+nuñez, [2026.12.15 16:11]
+ok
+
+Ester Nunes, [2026.12.15 16:11]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89af0184fb3f574ba07c0cf03293991991eeb9f0e48394c8c7a2f53271f528e3.png)
+[Contexto 2](../../assets/originals/1bfedcddb5f2b5658e565d5c8cffae099272e01b440c3fe3d692a1164e92a832.png)
+[Contexto 3](../../assets/originals/dc498298515b1e4480e10dfef0d7987d7e5d5d4a5bcc47f15a82ebac5fcbdbb6.png)
+[Contexto 4](../../assets/originals/43a9541f1efd0081d789dad2c359f757bbfb05b3b667bbf82833bafaa799330f.png)
+[Contexto 5](../../assets/originals/e56535366f6c066017f58cb383182c57d9248f783365bed524eb37fcb59aeaad.png)
+[Contexto 6](../../assets/originals/40f6f9ef6891692cec877c6851e475ba03352e3a7ceb17a6daa294a9f983dc22.png)
+[Contexto 7](../../assets/originals/d94460371ac4ee45e8400264e835f0b3d10637d4ad8de2436be059fd29a90d46.png)
+[Contexto 8](../../assets/originals/db60b2fe498d188080b02905aacc76f9f8f23bbb1e3388b415bc1cdf5793c534.png)
+
