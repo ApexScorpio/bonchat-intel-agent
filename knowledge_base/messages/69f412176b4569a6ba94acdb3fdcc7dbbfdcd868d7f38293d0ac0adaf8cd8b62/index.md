@@ -4397,3 +4397,210 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1466028decb3af8886bde5d5527e35adac4407f5747c85b71d8e8ab415619b4e.png)
 [Contexto 8](../../assets/originals/48be79b5136825a1e0fa71bf8220a8538653ef725b10fb94ac25afba185aeb0d.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/97cfd1da2687114d539fd6d9304f187fd5d6ccd099830c9342343ad0fb9d028c.png)
+
+```text
+TIMI--NO.08, [2026.12.15 19:01]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 19:01]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 19:01]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 19:02]
+Desde o aumento das lojas parceiras, passando pela criação das lojas de experiência offline, até à realização das conferências de apresentação do produto, tudo isto são componentes importantes da construção do mercado da empresa.
+
+TIMI--NO.08, [2026.12.15 19:02]
+Entretanto, cada parceiro também está a participar, através das suas próprias ações e esforços, na construção do mercado local.
+
+TIMI--NO.08, [2026.12.15 19:03]
+Então, como fazer com que a sua própria equipa continue a desenvolver-se?
+
+TIMI--NO.08, [2026.12.15 19:03]
+Além de realizar individualmente o trabalho de mercado, é também necessário dar importância à formação dos membros da equipa, e organizar formações presenciais é uma das formas importantes de o fazer.
+
+TIMI--NO.08, [2026.12.15 19:03]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 19:04]
+Através da formação presencial, podemos ajudar os membros da equipa a compreender mais profundamente a TIMI, a dominar métodos de desenvolvimento de mercado e a melhorar a capacidade de realizar autonomamente o trabalho de mercado.
+
+TIMI--NO.08, [2026.12.15 19:04]
+Quando cada vez mais membros tiverem a capacidade de realizar autonomamente o trabalho de mercado, toda a equipa terá também a base para um desenvolvimento mais aprofundado.
+
+TIMI--NO.08, [2026.12.15 19:05]
+Portanto, para impulsionar o crescimento da quota de mercado, a empresa apoia os senhores agentes e parceiros na organização de formações de equipa na região onde a sua equipa se encontra, ou nas lojas de experiência offline da TIMI.
+
+TIMI--NO.08, [2026.12.15 19:05]
+Os parceiros que tenham planos relacionados ou precisem de ajuda podem contactar proativamente o seu gestor para solicitar apoio.
+
+TIMI--NO.08, [2026.12.15 19:06]
+Além disso, recordo a todos que hoje é o último dia da atividade das sapatilhas de ciclismo profissionais em fibra de carbono do TIMI MALL.
+
+TIMI--NO.08, [2026.12.15 19:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48be79b5136825a1e0fa71bf8220a8538653ef725b10fb94ac25afba185aeb0d.png)
+[Contexto 2](../../assets/originals/f5a0be5ac3f85882d92dcc11a2e76e5e98ba523d1510251bdc7b0ffb6c39f5e6.png)
+[Contexto 3](../../assets/originals/4e576485ce3699cf3e14704b09ed0e825d376079eabb002250063ef354433f60.png)
+[Contexto 4](../../assets/originals/2a1d2ba3417ed02c5363b24b7d2038c92579d28f7ddf2e614d606206f6efef61.png)
+[Contexto 5](../../assets/originals/bd59dfae94085c8a47850120722947007f244978dc670786c7c9cc9ce359702c.png)
+[Contexto 6](../../assets/originals/ab4e64303f1058fc3a060e4fd169838d759c7a829fb7307e1d6a51cfa9b22944.png)
+[Contexto 7](../../assets/originals/e0501989e77d3c1bb626f26aa41e6d7901cc697e16f16637be659fe31adf9f65.png)
+[Contexto 8](../../assets/originals/97cfd1da2687114d539fd6d9304f187fd5d6ccd099830c9342343ad0fb9d028c.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/a68251cfd39f8c3047963f947322cf40bc8c4a79243bd2569967e1284679855b.png)
+
+```text
+Paulinho Couto, [2026.12.15 18:51]
+[ Foto ]
+
+João Montes, [2026.12.15 18:51]
+O código de hoje das 19:00
+
+João lima, [2026.12.15 18:53]
+boa noite a todos
+
+Ailine, [2026.12.15 18:53]
+boa noite
+
+Salvador, [2026.12.15 18:53]
+Isto é realmente fantástico 👏🏻👏🏻
+
+Túlio Vaz, [2026.12.15 18:54]
+[ Foto ]
+
+Ana, [2026.12.15 18:54]
+boa tarde
+
+Túlio Vaz, [2026.12.15 18:54]
+📢 Aviso importante de reunião TIMI
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá prémios de sorte em USDT durante a reunião.
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Paulinho Couto, [2026.12.15 18:56]
+Portanto desde que tenhas coragem para tentar vais certamente conseguir
+
+Joaodelrei, [2026.12.15 18:57]
+boa noite
+
+TIMI--NO.08, [2026.12.15 19:00]
+Boa tarde a todos os parceiros da TIMI!
+
+TIMI--NO.08, [2026.12.15 19:00]
+Esta manhã, partilhámos com todos o objetivo faseado de a empresa procurar atingir 2% de quota de mercado até ao final de dezembro.
+
+TIMI--NO.08, [2026.12.15 19:01]
+Então, vamos primeiro recordar a evolução do mercado da TIMI em Portugal este ano.
+
+TIMI--NO.08, [2026.12.15 19:01]
+Atualmente, as lojas parceiras já se aproximam de 1200, as lojas de experiência offline já atingiram 12, e realizaram-se sucessivamente três conferências de apresentação do produto em Setúbal, Lisboa e Porto.
+
+TIMI--NO.08, [2026.12.15 19:01]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 19:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/78b0e7466c91e9d1b65b0bccd7f0f4943c2bf00c44e6817a68138ac7ca5c4d06.png)
+[Contexto 2](../../assets/originals/0963aab69c78500f9018803014aa8dc68110f805d9c5d143858737dd866aedd3.png)
+[Contexto 3](../../assets/originals/2062583e836175d124dea72961716754efd472c12f75fa2c4ae3e9ff57df9440.png)
+[Contexto 4](../../assets/originals/b6071e1507d9cb08f6358d0e47a301590673c268ba636abaae8f57e8c566043a.png)
+[Contexto 5](../../assets/originals/12b055fccc91be9a5bd4475c37fb2827c432d69859d9896be197f6c7b486abe5.png)
+[Contexto 6](../../assets/originals/885f00ce2d8c071273fa6dba71e664b8de23a26005ab4ef8b96ad222f26f40a4.png)
+[Contexto 7](../../assets/originals/a680000bd4428d2790938c9ba42e96fe38d3ca526b8b70845098fbf2ac863ff6.png)
+[Contexto 8](../../assets/originals/a68251cfd39f8c3047963f947322cf40bc8c4a79243bd2569967e1284679855b.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/7c38fac5386fac473972d7c7cd5a48f89aa168054efa45480f26b698c68a608c.png)
+
+```text
+ACAC, [2026.12.15 18:39]
+Olá a todos, sou a ACAC. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.15 18:40]
+[ Vídeo ]
+
+TIMI, [2026.12.15 18:40]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Salvador, [2026.12.15 18:40]
+🙏🏻🙏🏻
+
+ACAC, [2026.12.15 18:42]
+[ Foto ]
+
+ACAC, [2026.12.15 18:42]
+Faltam 20 minutos para os meus familiares poderem ativar o dispositivo T5 e usufruírem de 5 dias de rendimentos do dispositivo.
+
+Jessica, [2026.12.15 18:43]
+Boa
+
+TIMI--NO.08, [2026.12.15 18:45]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 18:45]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore!
+
+O Joaquim recrutou com sucesso 5 novos membros num só dia que escolheram o dispositivo T4, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+Jalo, [2026.12.15 18:47]
+Eu não estou conseguindo activar código
+
+Salvador, [2026.12.15 18:48]
+Meu Deus convidar cinco pessoas num dia e receber 2175USDT é realmente fantástico nem consigo imaginar 👏🏻👏🏻
+
+Paulinho Couto, [2026.12.15 18:51]
+Não há nada que não se possa imaginar quando convidas cinco pessoas num dia para comprar o equipamento T5 podes subir a agente SS e receber este rendimento tão elevado
+
+Paulinho Couto, [2026.12.15 18:51]
+[ Foto ]
+
+João Montes, [2026.12.15 18:51]
+O código de hoje das 19:00
+
+João lima, [2026.12.15 18:53]
+boa noite a todos
+
+Ailine, [2026.12.15 18:53]
+boa noite
+
+Salvador, [2026.12.15 18:53]
+Isto é realmente fantástico 👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3f198645beb98ead0a4e192aaf70b41000a5026c9c08c50a4a0702f35511a1d.png)
+[Contexto 2](../../assets/originals/a05fbb8ade29410d7402ad157232e03d6c1c65fe7064b91cb734e3f0eabf8824.png)
+[Contexto 3](../../assets/originals/89e89cf4bc60cef52d6f121119eedbb83f8a945fd8f1075536bd6de68f66e055.png)
+[Contexto 4](../../assets/originals/eb465196345e7573db70650acca615eb80ede6db7d4ad0add26802d60a172e04.png)
+[Contexto 5](../../assets/originals/7ea8f51ed3fab5675d96bee2ea582c7140242ef6f0d8075746a813d70465f890.png)
+[Contexto 6](../../assets/originals/4b0637e2403e66da6c8f91b5190ea8b252b432f91ab377fccd918e8e5b253f19.png)
+[Contexto 7](../../assets/originals/06d9475d86ccaab551fbc7f4e856d71203c1161afcfb4bee6697414cd6f6819c.png)
+[Contexto 8](../../assets/originals/7c38fac5386fac473972d7c7cd5a48f89aa168054efa45480f26b698c68a608c.png)
+
