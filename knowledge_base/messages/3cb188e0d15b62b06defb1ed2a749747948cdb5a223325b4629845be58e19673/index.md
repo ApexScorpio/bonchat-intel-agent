@@ -10678,3 +10678,193 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2ed63d437fee4affaa2c9b11fd7b04201d10b730f77984d9c6d3375d8ec1e8b3.png)
 [Contexto 8](../../assets/originals/056ca834a8245fd5f6c2af2b4573d0539ca2b437339f1ae80a530a8ca98d99c8.png)
 
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/215b98efefb31be99d8ec93cbbd21ff4f5377ca11c1dfd00588d3bc52ac6ef7d.png)
+
+```text
+Elisabete, [2026.12.15 17:53]
+[ Foto ]
+
+Elisabete, [2026.12.15 17:53]
+[ Foto ]
+
+Elisabete, [2026.12.15 17:53]
+[ Foto ]
+
+Elisabete, [2026.12.15 17:53]
+[ Foto ]
+
+Elisabete, [2026.12.15 17:53]
+[ Foto ]
+
+Elisabete, [2026.12.15 17:53]
+Hoje ajudei 2 amigos a comprar equipamentos T4.
+
+Recompensa de recrutamento: 195 USDT 195 USDT
+Recompensa de 50%: 97,5 USDT 97,5 USDT
+Recompensa de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Acumulei um total de: 1165 USDT
+
+Os meus amigos obtiveram 5 dias de direito de utilização do T5: 63x5=315 USDT
+
+Agradeço ao meu gestor e também à empresa TIMI!
+
+TIMI Mall — Administrador, [2026.12.15 18:07]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️Faltam 2 horas para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para evitarem perder o horário.
+
+ACAC, [2026.12.15 18:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/056ca834a8245fd5f6c2af2b4573d0539ca2b437339f1ae80a530a8ca98d99c8.png)
+[Contexto 2](../../assets/originals/34da438d46b864e43b2bb408b6cb6a9da84b42a75ecc30796cbd91864fcd2fab.png)
+[Contexto 3](../../assets/originals/364ff3efcb540851651f6542a3890362db97cf656cc83cc3d7c0a249a6f66377.png)
+[Contexto 4](../../assets/originals/2aa11d1f087833cdffb49797a8c04199aa5b9b2bf1940091efd3f54f02904808.png)
+[Contexto 5](../../assets/originals/beec5cd415592ff90b91d2e5c2a6ace0014ac0b62c587bd66125f17574963809.png)
+[Contexto 6](../../assets/originals/cfa21c6714fa75ec28a0e5b9d8d2007b7c5849af8cf76084a6cb8ff0477b172c.png)
+[Contexto 7](../../assets/originals/7bec0675519bc58162be3d8fc85bd2381615ee517db8a84e040d7d334c41e678.png)
+[Contexto 8](../../assets/originals/215b98efefb31be99d8ec93cbbd21ff4f5377ca11c1dfd00588d3bc52ac6ef7d.png)
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/0f047932ceb6c72d622b0421938f014d21f1f6aeed8c21f9c3abcc9392349d48.png)
+
+```text
+BB, [2026.12.15 17:28]
+[ Foto ]
+
+BB, [2026.12.15 17:29]
+O dispositivo T6 tem 7 dias. Depois de introduzir o código à noite para o ativar, já começa a gerar rendimentos: 121 USDT por dia, e posso usufruir dos 7 dias completos. Obrigado ao meu amigo por me ter ajudado a juntar-me ao TIMI sem problemas.
+
+Constança, [2026.12.15 17:29]
+Olá a todos, sou a Constança. Acabei de convidar 1 amigo para se juntar ao TIMI.
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Constança, [2026.12.15 17:32]
+[ Foto ]
+
+Constança, [2026.12.15 17:32]
+A pessoa que me convidou já me ajudou a preparar tudo.
+
+TIMI, [2026.12.15 17:35]
+[ Vídeo ]
+
+Martim, [2026.12.15 17:37]
+olá
+
+TIMI, [2026.12.15 17:41]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:41]
+🎉 Um excelente parceiro do Brasil, Alisson, organizou ativamente uma reunião presencial em equipa!
+
+As reuniões presenciais não só aproximam os parceiros, como também proporcionam oportunidades de comunicação cara a cara, partilha de experiências e resolução de problemas.
+
+Esperamos que mais parceiros organizem ativamente intercâmbios presenciais, aprendam uns com os outros e progridam em conjunto, tornando o desenvolvimento da equipa mais sólido! 👏💪
+
+Ferr.:, [2026.12.15 17:42]
+[ Foto ]
+
+Elisabete, [2026.12.15 17:53]
+[ Foto ]
+
+Elisabete, [2026.12.15 17:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/215b98efefb31be99d8ec93cbbd21ff4f5377ca11c1dfd00588d3bc52ac6ef7d.png)
+[Contexto 2](../../assets/originals/22224b5e44def8537dcfff905375a761aa11ff806ef32b60fa892a27b6d14cc3.png)
+[Contexto 3](../../assets/originals/2f7d31565bf50d70631ebf2ca6365305b9ee7f415758cbacbfbee1d11b58c95e.png)
+[Contexto 4](../../assets/originals/91d7a4d2448c3ed684ae1bcc1d2d5b7e987ff0edae89be5a3a98e430584a4bf8.png)
+[Contexto 5](../../assets/originals/c02aee3c6effa4d9b1d770f5b6916380bbfd6fa489c81714915096ed166630d6.png)
+[Contexto 6](../../assets/originals/9880864fc67dc291e6822cbb117369140d45c6239bc51fc03949e9ba6673d172.png)
+[Contexto 7](../../assets/originals/d6ee2da66184bbae7562b9b19583fd31804b720ed9fca7817325fa6e7fc62f86.png)
+[Contexto 8](../../assets/originals/0f047932ceb6c72d622b0421938f014d21f1f6aeed8c21f9c3abcc9392349d48.png)
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/500a12d943aeb580a3dfcb2111ad9638a17580facac7f0b531c707534bed897e.png)
+
+```text
+TIMI, [2026.12.15 17:20]
+Aqui, podem não só ficar a conhecer as informações sobre as bicicletas partilhadas TIMI, como também comprar produtos com benefícios da loja TIMI no Centro de Experiência e receber ofertas exclusivas! 🎁
+
+Além disso, os parceiros que tratarem da adesão à equipa no local podem também participar na atividade de abrir envelopes e ganhar prémios em dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+Constança, [2026.12.15 17:21]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 17:21]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 17:21]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Rafael Tico, [2026.12.15 17:25]
+💪🏻💪🏻
+
+Bernardes, [2026.12.15 17:27]
+Olá
+
+TIMI, [2026.12.15 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:27]
+🎉🎉🎉Parabéns ao Adriano, que recrutou 3 pessoas e solicitou metade da recompensa SS Elite por formação de equipa, no valor de 500 USDT.
+Ao atingir 5 pessoas na equipa, pode continuar a receber mais 500 USDT de recompensa Elite por formação de equipa.
+
+BB, [2026.12.15 17:28]
+[ Foto ]
+
+BB, [2026.12.15 17:29]
+O dispositivo T6 tem 7 dias. Depois de introduzir o código à noite para o ativar, já começa a gerar rendimentos: 121 USDT por dia, e posso usufruir dos 7 dias completos. Obrigado ao meu amigo por me ter ajudado a juntar-me ao TIMI sem problemas.
+
+Constança, [2026.12.15 17:29]
+Olá a todos, sou a Constança. Acabei de convidar 1 amigo para se juntar ao TIMI.
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Constança, [2026.12.15 17:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0f047932ceb6c72d622b0421938f014d21f1f6aeed8c21f9c3abcc9392349d48.png)
+[Contexto 2](../../assets/originals/613a2cd73ae15f15fe45c85a2b9ab8e0d6d008263f054a6a850df81a4c28b738.png)
+[Contexto 3](../../assets/originals/be2fec93310908d002a60488286c502cdb290789f66e1ac94d2fee1d74f8a878.png)
+[Contexto 4](../../assets/originals/575e07be473bd6cb9849f80ca3418ad81caf5ba0f56f3cfcb81ffe7c70be6f3b.png)
+[Contexto 5](../../assets/originals/6638422b850a32447017d892371b257f9919da0c13164bbd261662ed71c65d7d.png)
+[Contexto 6](../../assets/originals/8a5170e1b6905cd3d0db5f49f0fa5e8f72f8a2f31ee8203180b57e200f44717a.png)
+[Contexto 7](../../assets/originals/248c5324bf733d19afeb881b0162b89780e4c37c0ab2719a8c84a5b6d12bcacd.png)
+[Contexto 8](../../assets/originals/500a12d943aeb580a3dfcb2111ad9638a17580facac7f0b531c707534bed897e.png)
+
