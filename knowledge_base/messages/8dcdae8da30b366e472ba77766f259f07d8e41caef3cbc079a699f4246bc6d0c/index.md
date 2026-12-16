@@ -3505,3 +3505,254 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7f3579596ea47118abc03a4e71eb04045be5019dc00708722cd07086b47a7ce3.png)
 [Contexto 8](../../assets/originals/24f99a17e0bb06e33fa9a3bff68d16d22988333947f225551699bca43a1c5d16.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/87fe11dd1ea10134f3f3a7f953a18c29a23b4c32f0495f0ae7b344b1cd4bf196.png)
+
+```text
+Theodore, [2026.12.15 21:27]
+Não é só no Natal; sempre que houver oportunidade, todos podem também organizar pequenos encontros e atividades de convívio, para que os parceiros de diferentes regiões tenham mais oportunidades de se conhecerem.
+
+Theodore, [2026.12.15 21:27]
+Considero que um jantar é muito simples: definam bem o restaurante e as pessoas que vão participar, venham ter comigo para preencher um formulário de candidatura.
+
+Theodore, [2026.12.15 21:28]
+Durante o jantar, segure o garfo com a mão esquerda e a faca com a mão direita. Evite ao máximo agitar o garfo e a faca.
+
+Theodore, [2026.12.15 21:29]
+Evite ferir outras pessoas por engano e danificar os utensílios de mesa.
+
+Theodore, [2026.12.15 21:29]
+Se danificarem os utensílios de mesa por descuido, não vou ajudar a pagar a indemnização.
+
+Theodore, [2026.12.15 21:30]
+A seguir, todos podem comunicar uns com os outros e partilhar algumas fotografias e dicas sobre jantares, para ajudar os novos membros a compreender rapidamente o processo do jantar. Dentro de cinco minutos, vou enviar o prémio da sorte e começar o sorteio.
+
+Daisy, [2026.12.15 21:30]
+Ok
+
+Nuno Rebelo, [2026.12.15 21:30]
+ok
+
+Rodrigues, [2026.12.15 21:30]
+ok
+
+agomedes, [2026.12.15 21:30]
+ok
+
+Albertino Costa, [2026.12.15 21:30]
+ok
+
+Samuel jr, [2026.12.15 21:30]
+Presente
+
+jbezerra, [2026.12.15 21:30]
+beleza
+
+cabeça, [2026.12.15 21:30]
+ok
+
+Ketiene, [2026.12.15 21:30]
+ok
+
+MORETTO, [2026.12.15 21:30]
+Da hora 👍👍👍
+
+Sara Santos, [2026.12.15 21:30]
+ok
+
+Esteves, [2026.12.15 21:30]
+ok
+
+Laura, [2026.12.15 21:30]
+OK
+
+Neves, [2026.12.15 21:30]
+Ok
+
+Anizalda Pires, [2026.12.15 21:30]
+ok
+
+Gustavo Gomes, [2026.12.15 21:30]
+kkkkk
+
+Santos, [2026.12.15 21:30]
+Ok
+
+mariana, [2026.12.15 21:30]
+oki
+
+Bruna Mendes, [2026.12.15 21:30]
+Boa
+
+Telma Queiroz, [2026.12.15 21:30]
+Ok
+
+Aliona, [2026.12.15 21:30]
+Obrigada
+
+Lorenzo, [2026.12.15 21:30]
+ok
+
+Luciana Monteiro, [2026.12.15 21:30]
+ok
+
+MNEVES, [2026.12.15 21:30]
+ok
+
+lucio, [2026.12.15 21:30]
+boa
+
+castelejo, [2026.12.15 21:31]
+ok
+
+Delfina, [2026.12.15 21:31]
+Ok
+
+Alessandra, [2026.12.15 21:31]
+ok
+
+Dennis Adones, [2026.12.15 21:31]
+Ok
+
+Noleto, [2026.12.15 21:31]
+Tabom
+
+mychel, [2026.12.15 21:31]
+Ok
+
+Ana Viegas, [2026.12.15 21:31]
+Obrigada Theodore
+
+Brice Cunha, [2026.12.15 21:31]
+ok
+
+Jesselainy Quaresma, [2026.12.15 21:31]
+ok
+
+Dulce, [2026.12.15 21:31]
+ok
+
+Cristina, [2026.12.15 21:31]
+ok
+
+Juvenil, [2026.12.15 21:31]
+ok
+
+Ligia, [2026.12.15 21:31]
+Está bem
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f0e32b560e0dd8c6cb112547f3854f947a66a4ce90c8b866d9bbf6840036e93.png)
+[Contexto 2](../../assets/originals/f91d2ab19edcbb591197a0d5a3feeacab1b3a104f0d442378a4c37580095d5e6.png)
+[Contexto 3](../../assets/originals/14958cba739c4f67d2b9e6f17e7d6a73175ad08cbe566a220dc4f2e78de5884b.png)
+[Contexto 4](../../assets/originals/5876402b2cc4fae54b6e0059f56f538f5128bcc033e36f70420f9210c4347443.png)
+[Contexto 5](../../assets/originals/3717a70443e679fd54a9418046339ef2325a86ab5bbbd8b71d89be4a9176971b.png)
+[Contexto 6](../../assets/originals/c25915fde09e0f8936aeec5ee129c64a177d88a305190633b07e8f2145cedfb0.png)
+[Contexto 7](../../assets/originals/079d7bb1c038dc00ff8515077dfe8a8337ec7b68f8884de3568a7634778416f1.png)
+[Contexto 8](../../assets/originals/87fe11dd1ea10134f3f3a7f953a18c29a23b4c32f0495f0ae7b344b1cd4bf196.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/ef7b0617b7104b8933bee37ebb4779deaa61667b5abfb8c17bbcc10781d583af.png)
+
+```text
+FabioPires, [2026.12.15 21:26]
+[ Foto ]
+
+Maksym, [2026.12.15 21:26]
+aceito
+
+Antonio, [2026.12.15 21:26]
+Quero
+
+FabioPires, [2026.12.15 21:26]
+[ Foto ]
+
+Jhonatan, [2026.12.15 21:26]
+😂😂😂😂
+
+Alexandre, [2026.12.15 21:26]
+👍
+
+Priscila, [2026.12.15 21:26]
+Aceito convite aqui no Brasil🇧🇷
+
+lopes, [2026.12.15 21:26]
+Venha de lá o jantar
+
+Paulo Ramalho, [2026.12.15 21:26]
+onde e o jantar ? kkk
+
+Odália, [2026.12.15 21:26]
+Vou chamar o meus netos todos
+
+Mendes, [2026.12.15 21:26]
+comer é comigo
+
+michele, [2026.12.15 21:26]
+me chama Priscila kkkkk
+
+silva, [2026.12.15 21:26]
+[ Foto ]
+
+Leonardo, [2026.12.15 21:26]
+É só me chamar que eu vou
+
+Omar, [2026.12.15 21:26]
+Champanhe
+
+Elena Sirbu, [2026.12.15 21:26]
+aceito o convite
+
+Anna Sofia, [2026.12.15 21:26]
+me chama também
+
+Alexandra Salvador, [2026.12.15 21:26]
+fico a espera do convite 😔😔😔
+
+Suely Domingues, [2026.12.15 21:26]
+Eu também aceito o convite aqui no Brasil
+
+Theodore, [2026.12.15 21:27]
+Não é só no Natal; sempre que houver oportunidade, todos podem também organizar pequenos encontros e atividades de convívio, para que os parceiros de diferentes regiões tenham mais oportunidades de se conhecerem.
+
+Theodore, [2026.12.15 21:27]
+Considero que um jantar é muito simples: definam bem o restaurante e as pessoas que vão participar, venham ter comigo para preencher um formulário de candidatura.
+
+Theodore, [2026.12.15 21:28]
+Durante o jantar, segure o garfo com a mão esquerda e a faca com a mão direita. Evite ao máximo agitar o garfo e a faca.
+
+Theodore, [2026.12.15 21:29]
+Evite ferir outras pessoas por engano e danificar os utensílios de mesa.
+
+Theodore, [2026.12.15 21:29]
+Se danificarem os utensílios de mesa por descuido, não vou ajudar a pagar a indemnização.
+
+Theodore, [2026.12.15 21:30]
+A seguir, todos podem comunicar uns com os outros e partilhar algumas fotografias e dicas sobre jantares, para ajudar os novos membros a compreender rapidamente o processo do jantar. Dentro de cinco minutos, vou enviar o prémio da sorte e começar o sorteio.
+
+Daisy, [2026.12.15 21:30]
+Ok
+
+Nuno Rebelo, [2026.12.15 21:30]
+ok
+
+Rodrigues, [2026.12.15 21:30]
+ok
+
+agomedes, [2026.12.15 21:30]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/87fe11dd1ea10134f3f3a7f953a18c29a23b4c32f0495f0ae7b344b1cd4bf196.png)
+[Contexto 2](../../assets/originals/f59632f8669debb5cf01a5cc429f8d5dba9953d28379e4746664474c853f40d7.png)
+[Contexto 3](../../assets/originals/6eee53398e46d10566168ce87c72c2d9837a44d1945d4e3b5b702e44e806c6ed.png)
+[Contexto 4](../../assets/originals/0c6237c797ee84507f3c33fa1bb144afb663fbefdf970f0e5ee1304de1c08ca3.png)
+[Contexto 5](../../assets/originals/886962f892e8625370ef10cbb80911dcd530c049533d59076068c5d519e35750.png)
+[Contexto 6](../../assets/originals/997aea821d85a71c40910b7b99beb53bf3083190e52154b198ff5704bd11dfa9.png)
+[Contexto 7](../../assets/originals/5a2e8a94f13a477c3a534009a62174d55b8888a680f3067f34f641f1d4868f8f.png)
+[Contexto 8](../../assets/originals/ef7b0617b7104b8933bee37ebb4779deaa61667b5abfb8c17bbcc10781d583af.png)
+
