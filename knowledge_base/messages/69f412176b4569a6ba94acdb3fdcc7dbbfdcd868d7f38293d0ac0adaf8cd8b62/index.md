@@ -12136,3 +12136,227 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/08387c298e5aeaf53cecb6870e48fbb9f67cffe353ac7dac6c7db0ae9cc02d2b.png)
 [Contexto 8](../../assets/originals/9fcdf1edd781e4b5703f600e67eed1690b05adc3e7c0a67aeef43f680f455b91.png)
 
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/11cc7915a9f901d02838fd25b32203dcb3f5173d67cffa142f045f7ff3e3feb1.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 12:00]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 12:00]
+Tenho apenas este.
+
+Suzana Alcantara, [2026.12.15 12:00]
+Isto é o TIMI Mall só os parceiros oficiais podem participar
+
+TIMI Mall — Administrador, [2026.12.15 12:00]
+🚀🚀🚀 Atenção, parceiros: boas notícias, a compra dos produtos com benefícios da loja TIMI começou oficialmente.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a ganhar recompensas.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 12:01]
+Percebi agora.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 12:01]
+Obrigado!
+
+Etélio, [2026.12.15 12:01]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 12:01]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 12:02]
+[ Foto ]
+
+MayaCesar, [2026.12.15 12:03]
+bom dia pessoal qual e o codigo de hj para pedalar obrigado.
+
+Callifo, [2026.12.15 12:04]
+[ Foto ]
+
+Yuli, [2026.12.15 12:04]
+753465
+
+MayaCesar, [2026.12.15 12:04]
+brigadin😘😘😘
+
+Suzana Alcantara, [2026.12.15 12:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9fcdf1edd781e4b5703f600e67eed1690b05adc3e7c0a67aeef43f680f455b91.png)
+[Contexto 2](../../assets/originals/8a1b547c720aa4d67b0769624c61e03784b3e7d7f0c9f029d298ba30a3d4210d.png)
+[Contexto 3](../../assets/originals/6f69707ed2ffd52db5ce7c4cb1a1528278a11c6170f3c398de1fceae95f2fd66.png)
+[Contexto 4](../../assets/originals/e6985d81629eb4b4998948449d344f8b156fe9b01227328df5482298cbac35bb.png)
+[Contexto 5](../../assets/originals/30574fd75772abc1b58df8dab7d41811542fe562091c823bc8139036db02849b.png)
+[Contexto 6](../../assets/originals/267f5ff8258684f9bf66f96f4d5cea33f6bebf12df9765702556be102947311b.png)
+[Contexto 7](../../assets/originals/018455b33687210e7091a659af5522d4bd66759685cfcb8ee2bef6bd6ebaa855.png)
+[Contexto 8](../../assets/originals/11cc7915a9f901d02838fd25b32203dcb3f5173d67cffa142f045f7ff3e3feb1.png)
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/85f788a18fec7e4d71fcabc9b34d82346c0d2088e0ada8bc71be244a2b74629a.png)
+
+```text
+ingred, [2026.12.15 11:53]
+[ Foto ]
+
+Ferreira, [2026.12.15 11:54]
+bom dia
+
+Suzana Alcantara, [2026.12.15 11:54]
+Abra o ecrã principal da sua conta TIMI Mall e depois verá a opção de descarregar a APP
+
+Bravo, [2026.12.15 11:54]
+Bom dia o código
+
+TIMI Mall — Administrador, [2026.12.15 11:55]
+📌 📌 📌  Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+⚠️Atenção: estes ténis de desporto com benefícios só têm 2 períodos de compra — hoje ao meio-dia e à noite — e depois terminam.
+
+Sidnei Magalhães, [2026.12.15 11:55]
+bom dia
+
+Paulinho Couto, [2026.12.15 11:55]
+O código está lá em cima pode perder algum tempo a procurálo
+
+Túlio Vaz, [2026.12.15 11:57]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 11:57]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas
+
+Inês, [2026.12.15 11:58]
+bom dia
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:59]
+Não tenho este...e para que serve?
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 12:00]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 12:00]
+Tenho apenas este.
+
+Suzana Alcantara, [2026.12.15 12:00]
+Isto é o TIMI Mall só os parceiros oficiais podem participar
+
+TIMI Mall — Administrador, [2026.12.15 12:00]
+🚀🚀🚀 Atenção, parceiros: boas notícias, a compra dos produtos com benefícios da loja TIMI começou oficialmente.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a ganhar recompensas.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 12:01]
+Percebi agora.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11cc7915a9f901d02838fd25b32203dcb3f5173d67cffa142f045f7ff3e3feb1.png)
+[Contexto 2](../../assets/originals/48daedbda70c7156e8037216130b00c22d2fcdd36b7affccc82e86eeb8b63c67.png)
+[Contexto 3](../../assets/originals/c1423edfbe51e4cf9b50a90afc3b47d36c34297808d869a3aeceb00567f39031.png)
+[Contexto 4](../../assets/originals/ba43feeaa85521b36dd1e44e5143fc085d1232213fea8cccd7ce31d4a1961ae7.png)
+[Contexto 5](../../assets/originals/0a24f437cb8ed6d6e3a4a214a616d1e98a7ca9f10c7e2b9172ae6787feaeb867.png)
+[Contexto 6](../../assets/originals/612b3fab63c83881451587d18b0488635d0bcadfbc2f0758dd5c88181d46997a.png)
+[Contexto 7](../../assets/originals/62eb59f235e88fd456f969bf334036b4e4b6c5ebd74fd4f4d9bc09d3da07f662.png)
+[Contexto 8](../../assets/originals/85f788a18fec7e4d71fcabc9b34d82346c0d2088e0ada8bc71be244a2b74629a.png)
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/c72bb507db85324409e11bd92bc5108bd090662a164bcef2e8dfebc5f41dbb7f.png)
+
+```text
+Sonia, [2026.12.15 11:45]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:45]
+Esse app baixo onde?
+
+Túlio Vaz, [2026.12.15 11:48]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 11:52]
+📌 📌 📌  Atenção, parceiros: faltam 10 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+⚠️Atenção: estes ténis de desporto com benefícios só têm 2 períodos de compra — hoje ao meio-dia e à noite — e depois terminam.
+
+TIMI--NO.08, [2026.12.15 11:52]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 11:52]
+🚀🚀🚀O excelente agente Paulo partilha consigo o facto de já ter acumulado mais de 10000 USDT de rendimento desde que se juntou à TIMI. Podem aprender com a forma como ele ganha rendimento.
+
+ingred, [2026.12.15 11:53]
+[ Foto ]
+
+Ferreira, [2026.12.15 11:54]
+bom dia
+
+Suzana Alcantara, [2026.12.15 11:54]
+Abra o ecrã principal da sua conta TIMI Mall e depois verá a opção de descarregar a APP
+
+Bravo, [2026.12.15 11:54]
+Bom dia o código
+
+TIMI Mall — Administrador, [2026.12.15 11:55]
+📌 📌 📌  Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+⚠️Atenção: estes ténis de desporto com benefícios só têm 2 períodos de compra — hoje ao meio-dia e à noite — e depois terminam.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85f788a18fec7e4d71fcabc9b34d82346c0d2088e0ada8bc71be244a2b74629a.png)
+[Contexto 2](../../assets/originals/51f74fb1f017f732e54daa24e6d03589968f0308a452076e173d6e74133562f8.png)
+[Contexto 3](../../assets/originals/43b9b1e090f0a6ece20eb9bfe1361eac8cdc087a955181abcce11a92f6736f7d.png)
+[Contexto 4](../../assets/originals/dba6b5726e27256380b4e7e66990e9931deb97f85bef2f5a7f05f6ff33863a70.png)
+[Contexto 5](../../assets/originals/951ee28dcb88028243ad57a14e38acc248059fa0b48b2b8b9d3363d8b181ce55.png)
+[Contexto 6](../../assets/originals/7d0e8cc7ce31f31cdd1924a16f36149f5a49380bebf7d75d96578dd37017b378.png)
+[Contexto 7](../../assets/originals/43e9f1301189903bb6e0358d363fe046af829d77db26778c0d2f13b2f2a3d27e.png)
+[Contexto 8](../../assets/originals/c72bb507db85324409e11bd92bc5108bd090662a164bcef2e8dfebc5f41dbb7f.png)
+
