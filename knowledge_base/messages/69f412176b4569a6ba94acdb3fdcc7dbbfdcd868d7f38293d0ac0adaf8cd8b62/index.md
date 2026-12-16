@@ -7775,3 +7775,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9f6a08ff403ce55fd1c7cff7eb87966fec9999597650a46512ee7aba4a96a55e.png)
 [Contexto 8](../../assets/originals/f1da6a1b14f1cb7e5672475e8525e1ffa02ab048794190a3611d19752950751b.png)
 
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/56502a52f125200fa604bd8dd462a127915d9a465dc06236edad208fcd348c49.png)
+
+```text
+Túlio Vaz, [2026.12.15 14:33]
+Sim acho que a publicidade offline é muito necessária algumas pessoas não prestam muita atenção à internet no dia a dia mas passam todos os dias por diferentes zonas comerciais
+
+Luís, [2026.12.15 14:34]
+[ Foto ]
+
+Luís, [2026.12.15 14:35]
+Olá a todos, sou o Luís. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.15 14:35]
+[ Vídeo ]
+
+TIMI, [2026.12.15 14:35]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+Manuel, [2026.12.15 14:35]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 14:36]
+E além disso a publicidade exterior tem uma característica que é poder ser exibida durante muito tempo ao contrário de algumas informações na internet que são rapidamente tapadas por outros conteúdos
+
+Paulinho Couto, [2026.12.15 14:37]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 14:37]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 14:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb65753f262c8d1a5d3f4bd96a526aa35928be71dd0859b6581d3ac13e174895.png)
+[Contexto 2](../../assets/originals/be055e4c5a82e31a7b117d6fc3a58ff414bd0fe092336434040471e47c21392d.png)
+[Contexto 3](../../assets/originals/24084ce55312021a698c16b0cf2daa1ddd874f4ff86b89018a40a98ad7ffe037.png)
+[Contexto 4](../../assets/originals/d8bcdc97cd48f6468f080d3292087fefee554829bbb073aad9c101f207193829.png)
+[Contexto 5](../../assets/originals/99aebc725d666cbb5f0bd28889e3773254dfb8312afd9343603a31f7a75b9c97.png)
+[Contexto 6](../../assets/originals/3f6d3ec748055708d24ca8b92b48c3107896d222b7aa6c0bc895aef783d6e4da.png)
+[Contexto 7](../../assets/originals/49c17c4b0cf3f64d4a7fb18b5ed393078f14f04c1476b4296f55dbd7c1541990.png)
+[Contexto 8](../../assets/originals/56502a52f125200fa604bd8dd462a127915d9a465dc06236edad208fcd348c49.png)
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/1145da940f0a733fe6e8bb008f07893c2e2f150fb27faad0f129c6be357785e6.png)
+
+```text
+Sara, [2026.12.15 14:20]
+Agradeço à pessoa que me convidou pela ajuda. Também consegui juntar-me ao TIMI sem problemas, tornar-me parceiro oficial TIMI e gerar rendimentos no TIMI. E ainda recebi 7 dias de direito de utilização do dispositivo T6. Que bom!
+
+MORETTO, [2026.12.15 14:20]
+👏👏👏
+
+Pedro Bureman, [2026.12.15 14:20]
+[ Foto ]
+
+Haian, [2026.12.15 14:21]
+[ Foto ]
+
+TIMI, [2026.12.15 14:22]
+[ Vídeo ]
+
+TIMI, [2026.12.15 14:22]
+🎉🎉🎉Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+Haian, [2026.12.15 14:22]
+Olá a todos, sou o Haian. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Emanuel Q, [2026.12.15 14:25]
+boa tarde equipa TIMI
+
+Reginaldo, [2026.12.15 14:27]
+Eu também ganhei mas não recebi ainda, mandei mensagem para Theodore, é isso mesmo que tenho que fazer ou outra coisa?
+
+Paulinho Couto, [2026.12.15 14:28]
+Só precisa de partilhar a captura de ecrã com o gestor o gestor pode estar ocupado e por isso não ter reparado
+
+Rodrigo, [2026.12.15 14:30]
+Descobri que a TIMI agora não só faz publicidade online como também já tem várias marcas expostas offline
+
+Túlio Vaz, [2026.12.15 14:33]
+Sim acho que a publicidade offline é muito necessária algumas pessoas não prestam muita atenção à internet no dia a dia mas passam todos os dias por diferentes zonas comerciais
+
+Luís, [2026.12.15 14:34]
+[ Foto ]
+
+Luís, [2026.12.15 14:35]
+Olá a todos, sou o Luís. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.15 14:35]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/56502a52f125200fa604bd8dd462a127915d9a465dc06236edad208fcd348c49.png)
+[Contexto 2](../../assets/originals/a9faff69f7a6642f099ed748048f0476ba2ea530cffc1ad2bdc2ec72a560e92d.png)
+[Contexto 3](../../assets/originals/cab14ecdacb0bbd940ecaf2540a0d8011523354a5e8d94770e13ff09633edbdf.png)
+[Contexto 4](../../assets/originals/51d5170f139a49a360dc5132e53da248e64ccf00f6728c67202368be398b6c1d.png)
+[Contexto 5](../../assets/originals/74c59a13c3bac3adaf2c1a235446cb11b14570a66d7a2ce8ed4527a13ffc89aa.png)
+[Contexto 6](../../assets/originals/c42117cd1b03150ace5ddb98c1e088b899b91a4bc11b1aa19c3627399e46e32a.png)
+[Contexto 7](../../assets/originals/2c45b27a0d254f91fa42ef9ae46fae89d34e3dfd41a8c1c7fdfa935fa8634e56.png)
+[Contexto 8](../../assets/originals/1145da940f0a733fe6e8bb008f07893c2e2f150fb27faad0f129c6be357785e6.png)
+
