@@ -13781,3 +13781,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/57d4fc4c8f573130b28007d9079875e0ad2bb38be2dc74ab0c23c786306468ca.png)
 [Contexto 8](../../assets/originals/ac1a3c0c9f7daf6db782219f589bbf9f80800431a41971b94ece63e1631ea49e.png)
 
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/d3a380761f574eb933eef47c2e08c75f2f6c776fee1b9c9b9db5089349907f8e.png)
+
+```text
+TIMI, [2026.12.14 23:17]
+Boas notícias! Boas notícias!
+
+Parceiros novos e antigos podem receber os benefícios correspondentes!
+
+🎁 1. O referenciador pode receber 50% adicionais na recompensa de recrutamento!
+
+Recrutar T3 — recompensa original de 56 USDT — agora 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — agora 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — agora 607,5 USDT
+
+🎁 2. Benefícios para os novos parceiros:
+
+Novo parceiro que compre o dispositivo T3: pode usufruir da experiência com o dispositivo T4 durante 3 dias
+
+Novo parceiro que compre o dispositivo T4: pode usufruir da experiência com o dispositivo T5 durante 5 dias
+
+Novo parceiro que compre o dispositivo T5: pode usufruir da experiência com o dispositivo T6 durante 7 dias
+
+📅 Período da atividade: de 14 a 20 de dezembro
+
+Pedimos a todos os parceiros que partilhem atempadamente esta boa notícia com os membros da equipa e com os amigos interessados, ajudando-se mutuamente — parceiros novos e antigos — a receber os benefícios da empresa.
+
+Parceiros novos e antigos partilham os benefícios, unindo esforços para impulsionar o desenvolvimento do mercado e receber juntos o ano de 2027! ❤️
+
+TIMI, [2026.12.15 10:03]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.15 10:05]
+bom dia pessoal Timi
+
+Marta, [2026.12.15 10:05]
+[ Foto ]
+
+Beto, [2026.12.15 10:07]
+Bom dia a todos
+
+Francisco, [2026.12.15 10:10]
+já mandaram o número da sorte?
+
+TIMI, [2026.12.15 10:10]
+[ Vídeo ]
+
+Albertino Costa, [2026.12.15 10:10]
+Bom dia
+
+Lillian, [2026.12.15 10:10]
+[ Vídeo ]
+
+doces, [2026.12.15 10:11]
+Hoje vou convidar dois amigos para se juntarem ao TIMI e tornarem-se parceiros TIMI.
+
+Erick, [2026.12.15 10:13]
+Estou realizando apresentações on-line , e já tenho 2 novos parceiros para realizar a aquisição 👏🏼👏🏼🙏🏼🙏🏼
+
+Lillian, [2026.12.15 10:13]
+Que bom, assim também podes receber uma recompensa extra de 50% sobre a comissão. Claro que os amigos que convidares também podem beneficiar.
+
+TIMI Mall — Administrador, [2026.12.15 10:13]
+📌📌📌 Atenção, parceiros: restam 400 vagas para os ténis de desporto com benefícios da loja TIMI — 200 serão abertas hoje ao meio-dia, às 12h00. Os parceiros que pretendem comprar podem contactar agora o seu referenciador ou o assistente da loja do gestor, para os ajudar a depositar antecipadamente fundos suficientes e evitar perder o horário de compra.
+
+⚠️Atenção: faltam 2 horas para o início da compra.
+
+Suzana Alcantara, [2026.12.15 10:16]
+[ Vídeo ]
+
+Suzana Alcantara, [2026.12.15 10:16]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac1a3c0c9f7daf6db782219f589bbf9f80800431a41971b94ece63e1631ea49e.png)
+[Contexto 2](../../assets/originals/89831a6380ad9e494ad0465eb1d7ce1a3dd68c0501ac0aa8887081a78efeff24.png)
+[Contexto 3](../../assets/originals/8c315a54a18ed685bf7bb5be3a82a1ddc435ff4d024eefdeea713c1335476f6f.png)
+[Contexto 4](../../assets/originals/03a82d9068951ba6872733b07583f3a6828f238561c90264cbdd46052b6abe44.png)
+[Contexto 5](../../assets/originals/4d6f1830cfe559935c7321e9228ec4214bbdf0e5ae53c862a741f4fe6b1a542d.png)
+[Contexto 6](../../assets/originals/98762029fada4438b366e4fa3447acba70a81a4527775f83c11c3fdc466117d3.png)
+[Contexto 7](../../assets/originals/64b4b34081221f6589b0e47272a1b7ecc7b78cfbe661452fddcf00d5aaddfd0b.png)
+[Contexto 8](../../assets/originals/d3a380761f574eb933eef47c2e08c75f2f6c776fee1b9c9b9db5089349907f8e.png)
+
