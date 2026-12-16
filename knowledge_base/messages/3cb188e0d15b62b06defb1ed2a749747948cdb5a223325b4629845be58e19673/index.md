@@ -10868,3 +10868,172 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/248c5324bf733d19afeb881b0162b89780e4c37c0ab2719a8c84a5b6d12bcacd.png)
 [Contexto 8](../../assets/originals/500a12d943aeb580a3dfcb2111ad9638a17580facac7f0b531c707534bed897e.png)
 
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/6a6f5cc8b379a9d1f295af94ad50c0a87de9bb2db398079c180239edbdbce66c.png)
+
+```text
+Tania Martins, [2026.12.15 17:06]
+[ Foto ]
+
+Rafael Tico, [2026.12.15 17:11]
+Olá a todos, eu sou o Rafael Tico
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 504 USDT!
+
+Agradeço ao meu convidante Afonso Freire e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Tania Martins, [2026.12.15 17:13]
+parabéns Rafael 👏🏼👏🏼👏🏼👏🏼👏🏼 muito sucesso 🎉 obrigada por fazeres parte da nossa equipa 🍀🥳
+
+TIMI, [2026.12.15 17:13]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:20]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:20]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:20]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:20]
+[ Foto ]
+
+TIMI, [2026.12.15 17:20]
+Aqui, podem não só ficar a conhecer as informações sobre as bicicletas partilhadas TIMI, como também comprar produtos com benefícios da loja TIMI no Centro de Experiência e receber ofertas exclusivas! 🎁
+
+Além disso, os parceiros que tratarem da adesão à equipa no local podem também participar na atividade de abrir envelopes e ganhar prémios em dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+Constança, [2026.12.15 17:21]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 17:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/500a12d943aeb580a3dfcb2111ad9638a17580facac7f0b531c707534bed897e.png)
+[Contexto 2](../../assets/originals/4f09991d88da16793f0f70c5ea4380dd1d4856c3514c0fd9fa0f93e0b200cc88.png)
+[Contexto 3](../../assets/originals/ca44e088dec05a96402fc5843fed6457ddf272e7050250d35d16b8648fa89cac.png)
+[Contexto 4](../../assets/originals/09820888143648c35ee9564bde5de2698a5b2b652eaf18d65b47915be8b9c030.png)
+[Contexto 5](../../assets/originals/5af7f657c7a312214a1dd88f56fbbd572f4b00d9db47360d42c46c1b7c25b8fe.png)
+[Contexto 6](../../assets/originals/1b1c2b46d9367c297232aa533fa09a99c7c9a461d4612c7a9cb1bd9625832401.png)
+[Contexto 7](../../assets/originals/cae8326b9b48348cd2d33e44a2e4edf7e5324e3bce0441e64dfbf8ec155efb1b.png)
+[Contexto 8](../../assets/originals/6a6f5cc8b379a9d1f295af94ad50c0a87de9bb2db398079c180239edbdbce66c.png)
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/4a4fcba438c6863bebb4294d1628bd7f2259ce82f99d7561bd7ce7f84dd73eb9.png)
+
+```text
+zaqueu, [2026.12.15 17:06]
+[ Arquivo : VID-20261214-WA0030(2).mp4 ]
+
+Tania Martins, [2026.12.15 17:06]
+[ Foto ]
+
+Tania Martins, [2026.12.15 17:06]
+[ Foto ]
+
+Tania Martins, [2026.12.15 17:06]
+[ Foto ]
+
+Tania Martins, [2026.12.15 17:06]
+[ Foto ]
+
+Tania Martins, [2026.12.15 17:06]
+[ Foto ]
+
+Rafael Tico, [2026.12.15 17:11]
+Olá a todos, eu sou o Rafael Tico
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 504 USDT!
+
+Agradeço ao meu convidante Afonso Freire e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/435339d2478bfb9a8355549d458e01b17c043ba69d4f68ed2a64d0b4aa31105f.png)
+[Contexto 2](../../assets/originals/60a82f5ee029ae3bd21ce8baf29a3f1b23b86715ea66d1b9cf432b58abb6e113.png)
+[Contexto 3](../../assets/originals/4875628ea9a826850f8aaa96f1c5435c34bb49befc89579d226d070790d4cbe8.png)
+[Contexto 4](../../assets/originals/e2c401616bb7977b62393ced625a3fe5b9fb460ba23c1618fc52884ebac8a45c.png)
+[Contexto 5](../../assets/originals/a5cac05799e83da5ef9be3572362e24a14388cc7a3db83debaae12f18d09911d.png)
+[Contexto 6](../../assets/originals/071657b56a9f3485a65c5d5de3a4e0bb62cdb3c10b4b617d86d005e8973fbf83.png)
+[Contexto 7](../../assets/originals/e070e52edc85e07ab5f8020bba298ed123cceac780247184ca0d76378e23df23.png)
+[Contexto 8](../../assets/originals/4a4fcba438c6863bebb4294d1628bd7f2259ce82f99d7561bd7ce7f84dd73eb9.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/c872312c7a4e01e30e06019179999a615918bad21c20548835247b571e31f73b.png)
+
+```text
+Martim, [2026.12.15 16:53]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 16:54]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 16:54]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore!
+
+O Joaquim recrutou com sucesso 5 novos membros num só dia que escolheram o dispositivo T4, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+Martim, [2026.12.15 16:54]
+Já preparei tudo para os novos membros da equipa. Falta 1 hora para já ser possível comprar os produtos do TIMI MALL.
+
+TIMI, [2026.12.15 16:56]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:01]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:01]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+zaqueu, [2026.12.15 17:02]
+[ Foto ]
+
+zaqueu, [2026.12.15 17:03]
+[ Foto ]
+
+zaqueu, [2026.12.15 17:06]
+[ Arquivo : VID-20261214-WA0030(2).mp4 ]
+
+zaqueu, [2026.12.15 17:06]
+[ Arquivo : VID-20261214-WA0030(2).mp4 ]
+
+Tania Martins, [2026.12.15 17:06]
+[ Foto ]
+
+Tania Martins, [2026.12.15 17:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a4fcba438c6863bebb4294d1628bd7f2259ce82f99d7561bd7ce7f84dd73eb9.png)
+[Contexto 2](../../assets/originals/be11ee1542a3076cea9d592dddbd60da885f62b85ff2865a9f3d6617d3177514.png)
+[Contexto 3](../../assets/originals/b13cfbaf7847b0630414718d6eb6426ab841566b29ec635c9fcf86d1ad0adef3.png)
+[Contexto 4](../../assets/originals/04b7200d409d8091f1352498b1e065d27cc8cdb0af6f816268d6d32d01eff971.png)
+[Contexto 5](../../assets/originals/a5dd2dde63a1eba51dfda58963c9cce21602edbbdf9cde86545b7e7157999daf.png)
+[Contexto 6](../../assets/originals/a12daf483bb1de3c6444aba1e5b288f01db9a3fb4cf0edd5b4211b1c7c025d6a.png)
+[Contexto 7](../../assets/originals/a3a24db32d7d19655d3d108c4cad563a396ccb5af66584e28293ce229a89cfff.png)
+[Contexto 8](../../assets/originals/c872312c7a4e01e30e06019179999a615918bad21c20548835247b571e31f73b.png)
+
