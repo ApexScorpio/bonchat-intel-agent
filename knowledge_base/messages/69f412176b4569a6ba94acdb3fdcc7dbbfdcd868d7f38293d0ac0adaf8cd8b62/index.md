@@ -13623,3 +13623,161 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ae4738d28d596c783782bd0ad9a324552fda054307bba800f4589bc94ff155e6.png)
 [Contexto 8](../../assets/originals/3fc7e440b4ea395abe815adf22f9822da8296e4dd43269707d706d0d2fa0c837.png)
 
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/c866204b152e4a00da22e4f5b1546714052ceec16246517efa1ad2abb7f14ba7.png)
+
+```text
+Madalena, [2026.12.15 10:22]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.15 10:23]
+Não se preocupe o levantamento de quinta-feira será recebido hoje à noite depois das 22 horas
+
+Madalena, [2026.12.15 10:24]
+Convidei um amigo para se juntar ao TIMI e tornar-se parceiro TIMI. A recompensa da comissão de convite e a recompensa extra de 50% sobre a comissão já estão na minha conta TIMI.
+
+Adriano Alves, [2026.12.15 10:24]
+Olá a todos, sou o Adriano.
+
+Ontem recrutei com sucesso o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento SS Elite, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa SS Elite.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado à minha convidadora Danielle e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Lucy MArie, [2026.12.15 10:24]
+Cada levantamento demora mais de 72 horas a ser recebido
+
+Lucy MArie, [2026.12.15 10:25]
+[ Foto ]
+
+Helena, [2026.12.15 10:25]
+Mas o meu levantamento de quinta-feira já ultrapassou 72 horas
+
+Paulinho Couto, [2026.12.15 10:26]
+Não o tempo do levantamento não pode contar com o fim de semana
+
+Santos, [2026.12.15 10:26]
+Bom diaaa
+Deus abençoe mais um dia
+
+Paulinho Couto, [2026.12.15 10:26]
+[ Vídeo ]
+
+Madalena, [2026.12.15 10:28]
+Olá a todos, sou a Madalena. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 +  63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Paulinho Couto, [2026.12.15 10:28]
+[ Vídeo ]
+
+Filipa, [2026.12.15 10:28]
+[ Foto ]
+
+Filipa, [2026.12.15 10:30]
+Também já sou parceiro oficial TIMI e estou a gerar rendimentos no TIMI. Para já, vou usufruir dos 5 dias de rendimentos do dispositivo T5 — este também é um benefício que tenho.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3fc7e440b4ea395abe815adf22f9822da8296e4dd43269707d706d0d2fa0c837.png)
+[Contexto 2](../../assets/originals/83c50e8398112bc9618120267801e9f0e234dc10b219db990997bd14c9bf4b42.png)
+[Contexto 3](../../assets/originals/eaf25d2d5802190101279f9861920055ad2f8e4e51f54e9b06cf875b55113fe3.png)
+[Contexto 4](../../assets/originals/e22f035132ddcd1714bc90bd84767e56e3033d767496cb86a52d4d90b0008d44.png)
+[Contexto 5](../../assets/originals/b39484e09fcd7f2e972eb1cd33edddee9118e3d4322d7f16433adf1768672bca.png)
+[Contexto 6](../../assets/originals/c1a1aa7dc611fcddb6d6d2900bca14aab762b62d6c0bcb827a46cea2e7e0e0dd.png)
+[Contexto 7](../../assets/originals/032753ffa0f441db0cfc4a2c94c0960619c4778497452ff1f6cf469fc6ad4b8e.png)
+[Contexto 8](../../assets/originals/c866204b152e4a00da22e4f5b1546714052ceec16246517efa1ad2abb7f14ba7.png)
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/ac1a3c0c9f7daf6db782219f589bbf9f80800431a41971b94ece63e1631ea49e.png)
+
+```text
+Erick, [2026.12.15 10:13]
+Estou realizando apresentações on-line , e já tenho 2 novos parceiros para realizar a aquisição 👏🏼👏🏼🙏🏼🙏🏼
+
+Lillian, [2026.12.15 10:13]
+Que bom, assim também podes receber uma recompensa extra de 50% sobre a comissão. Claro que os amigos que convidares também podem beneficiar.
+
+TIMI Mall — Administrador, [2026.12.15 10:13]
+📌📌📌 Atenção, parceiros: restam 400 vagas para os ténis de desporto com benefícios da loja TIMI — 200 serão abertas hoje ao meio-dia, às 12h00. Os parceiros que pretendem comprar podem contactar agora o seu referenciador ou o assistente da loja do gestor, para os ajudar a depositar antecipadamente fundos suficientes e evitar perder o horário de compra.
+
+⚠️Atenção: faltam 2 horas para o início da compra.
+
+Suzana Alcantara, [2026.12.15 10:16]
+[ Vídeo ]
+
+Suzana Alcantara, [2026.12.15 10:16]
+[ Vídeo ]
+
+Rita, [2026.12.15 10:16]
+[ Vídeo ]
+
+Jessica, [2026.12.15 10:17]
+força
+
+Luzinete, [2026.12.15 10:17]
+Bom diaaaa
+
+Túlio Vaz, [2026.12.15 10:17]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 10:17]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Helena, [2026.12.15 10:20]
+Bom dia gostaria de saber quando vou receber o levantamento de quintafeira
+
+TIMI, [2026.12.15 10:22]
+[ Vídeo ]
+
+TIMI, [2026.12.15 10:22]
+🚀🚀🚀O excelente agente Paulo partilha consigo o facto de já ter acumulado mais de 10000 USDT de rendimento desde que se juntou à TIMI. Podem aprender com a forma como ele ganha rendimento.
+
+Madalena, [2026.12.15 10:22]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.15 10:23]
+Não se preocupe o levantamento de quinta-feira será recebido hoje à noite depois das 22 horas
+
+Madalena, [2026.12.15 10:24]
+Convidei um amigo para se juntar ao TIMI e tornar-se parceiro TIMI. A recompensa da comissão de convite e a recompensa extra de 50% sobre a comissão já estão na minha conta TIMI.
+
+Adriano Alves, [2026.12.15 10:24]
+Olá a todos, sou o Adriano.
+
+Ontem recrutei com sucesso o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento SS Elite, 500 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa SS Elite.
+
+💰 Total desta recompensa: 872,5 USDT!
+
+Obrigado à minha convidadora Danielle e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c866204b152e4a00da22e4f5b1546714052ceec16246517efa1ad2abb7f14ba7.png)
+[Contexto 2](../../assets/originals/9a200074c3eaaf42d15981f38d96ab047e356c304458fe92c5887e582335a21a.png)
+[Contexto 3](../../assets/originals/92edceaedc8c26841864e44e679d6e486fea573b03a3f42b6994019b4003e119.png)
+[Contexto 4](../../assets/originals/cbf6923aa3b91f160bf353d56a69fedf9975a8498d70daa9e44777192d4c2b21.png)
+[Contexto 5](../../assets/originals/3781c1423fd5f59cde90614a6c80c0de449fe3425ed90c9b63f139f4552013f7.png)
+[Contexto 6](../../assets/originals/6ab2ea46182381df92b62d6a7d7e367a26913eaf472054b6cc53e80819852e2b.png)
+[Contexto 7](../../assets/originals/57d4fc4c8f573130b28007d9079875e0ad2bb38be2dc74ab0c23c786306468ca.png)
+[Contexto 8](../../assets/originals/ac1a3c0c9f7daf6db782219f589bbf9f80800431a41971b94ece63e1631ea49e.png)
+
