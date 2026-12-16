@@ -697,3 +697,173 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6deb56eb655665e801bc65b4b28a655a9b1d270da0ab1c7bfa59d407eb7dfdf4.png)
 [Contexto 8](../../assets/originals/58c0388e8f56a0cdcf0bf47a6e3cd91679b1b4393e08ae2c010ab022003c3b95.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/65a9c17787cf7b48b33e68873e45a0fd3d7542fb2dd7ac4d656afa754a7a9c0e.png)
+
+```text
+Olivia, [2026.12.15 21:33]
+[ Foto ]
+
+TIMI, [2026.12.15 21:33]
+[ Vídeo ]
+
+TIMI, [2026.12.15 21:33]
+🎉 Parabéns à excelente parceira Arlete, da equipa do gestor Alexey, pela sua promoção a Agente de Nível 4! 👏
+
+Cada promoção é o reflexo do esforço e da dedicação, mas também o início de uma nova etapa de crescimento. Esperamos que a Arlete continue a motivar a equipa e a contribuir para o progresso de todos!
+
+Esperamos também que mais parceiros tomem a iniciativa, continuem a evoluir e procurem alcançar novas conquistas em breve! 💪❤️
+
+Dória, [2026.12.15 21:33]
+Sim
+
+Nando, [2026.12.15 21:34]
+aim
+
+costa, [2026.12.15 21:35]
+Ok
+
+silva, [2026.12.15 21:35]
+Boa noite
+
+Lenia, [2026.12.15 21:35]
+Olá a todos sou a Lénia .
+consegui convidar o meu primeiro membro para se juntar á equipa da TIMI 🤩😁
+
+Olivia, [2026.12.15 21:36]
+Estou agora com o meu amigo. Acabei de o ajudar a comprar o dispositivo T5. O meu amigo pode usufruir de 7 dias de rendimentos do dispositivo T6, e a minha recompensa também já está na minha conta TIMI.
+
+Oliveira, [2026.12.15 21:37]
+Olá a todos! 👋😊
+Sou a Daniela 🎉 Hoje consegui recrutar com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 50% da recompensa de recrutamento: 202,5 USDT
+💵 Recompensa de gestor: 100 USDT
+
+O meu amigo recebeu 7 dias de acesso ao T7: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT
+
+Agradeço especialmente ao meu gestor Alexey e à TIMI pelo apoio e orientação que me deram 🙏❤️
+
+elsacosta, [2026.12.15 21:37]
+Boa noite
+
+Oliveira, [2026.12.15 21:37]
+[ Foto ]
+
+Olivia, [2026.12.15 21:37]
+[ Foto ]
+
+Oliveira, [2026.12.15 21:37]
+essas foram a recompensa que recebi
+
+Salvador, [2026.12.15 21:37]
+Excelente parabéns recentemente também estou a planear convidar um amigo para se juntar à minha equipa
+
+Olivia, [2026.12.15 21:37]
+Olá a todos, sou a Olivia. Acabei de convidar dois amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ed90f5f6b107f74a3e4f9d35b740348a48d04da6f2cf5b192300335ff261b04.png)
+[Contexto 2](../../assets/originals/26b0d51862c5da4ce03e77f06759bd82dedd8a4f463699ec6d1189709888f1b4.png)
+[Contexto 3](../../assets/originals/b2bddda29ad81ad52278549b4bbdd4165bf11c3b0af5e1e5bebe325305937bda.png)
+[Contexto 4](../../assets/originals/1f9d7a2832a27acfbfde7083b72fce48ab72ad675c61807f6e4e6cc69e2b449c.png)
+[Contexto 5](../../assets/originals/294899bf3f54137551e90b372476320d036382a06fc2b7885df792944d46f1b3.png)
+[Contexto 6](../../assets/originals/697cfa0bd6d21716b1b8b7ec7c332b569d5b348ad1230fd12a020017eb6689b2.png)
+[Contexto 7](../../assets/originals/5f05097e13b3fa886f501eedda61fc739e308b587f15862a193a31caf88feec2.png)
+[Contexto 8](../../assets/originals/5a75c33797f832e34217a96d411ee05ff68fcc4e611305d588d4ae449c339a57.png)
+[Contexto 9](../../assets/originals/65a9c17787cf7b48b33e68873e45a0fd3d7542fb2dd7ac4d656afa754a7a9c0e.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/698bd1a7445f99387f37fb566ce0e5137a21e9c5b303e9375d5930a2db5b7870.png)
+
+```text
+Paulinho Couto, [2026.12.15 21:21]
+Acredito que o Rui é atualmente o colega com mais membros na equipa 👏🏻👏🏻
+
+Fernandes, [2026.12.15 21:21]
+sim o Rui é o nosso líder
+
+Helena, [2026.12.15 21:21]
+presente
+
+silva, [2026.12.15 21:22]
+presente
+
+Elly, [2026.12.15 21:22]
+olá
+
+ARL &ALA&JP, [2026.12.15 21:22]
+parabéns Mary pelo excelenteinvestimento. 👏👏
+
+irina, [2026.12.15 21:22]
+👏👏👏👏👏 o Rui é 5 estrelas
+
+Teresa, [2026.12.15 21:23]
+Olá a todos, sou a Teresa. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Joaosousa, [2026.12.15 21:24]
+Boa noite
+
+Pedro Santos, [2026.12.15 21:24]
+Portimao com mais de 1000 parceiros 😎😎😎😎
+
+Andrés, [2026.12.15 21:25]
+[ Foto ]
+
+Salvador, [2026.12.15 21:26]
+👏🏻👏🏻
+
+TIMI--NO.08, [2026.12.15 21:29]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 21:29]
+🎉🎉🎉Este vídeo vai mostrar-lhe: como obter um rendimento de 2500 euros por mês ao juntar-se à TIMI? E que benefícios a empresa TIMI lhe pode trazer.
+
+Recomendamos que todos assistam atentamente ao vídeo completo para compreenderem o modo de funcionamento concreto. Só com uma compreensão plena poderão fazer a melhor escolha para vocês próprios!
+
+Rodrigues, [2026.12.15 21:32]
+Boas pessoal
+
+Olivia, [2026.12.15 21:33]
+[ Foto ]
+
+TIMI, [2026.12.15 21:33]
+[ Vídeo ]
+
+TIMI, [2026.12.15 21:33]
+🎉 Parabéns à excelente parceira Arlete, da equipa do gestor Alexey, pela sua promoção a Agente de Nível 4! 👏
+
+Cada promoção é o reflexo do esforço e da dedicação, mas também o início de uma nova etapa de crescimento. Esperamos que a Arlete continue a motivar a equipa e a contribuir para o progresso de todos!
+
+Esperamos também que mais parceiros tomem a iniciativa, continuem a evoluir e procurem alcançar novas conquistas em breve! 💪❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65a9c17787cf7b48b33e68873e45a0fd3d7542fb2dd7ac4d656afa754a7a9c0e.png)
+[Contexto 2](../../assets/originals/e2f30a69b085dd57b3cc6d9bdef26cccb69de610ce788ec5828817401260a53c.png)
+[Contexto 3](../../assets/originals/45ae58498a74bf8a6e2f1b37bac31efec51073071fa2192c269ae9c6aa29952c.png)
+[Contexto 4](../../assets/originals/eefb5cf29ec3c4d3c79601434a3f00e6aaa3d0e75e9ba0b329f2d460579bc5b9.png)
+[Contexto 5](../../assets/originals/cffaa36362efac9a643a1caf227ba3d71b008463d1b75b5eb2776259c5d260e3.png)
+[Contexto 6](../../assets/originals/698bd1a7445f99387f37fb566ce0e5137a21e9c5b303e9375d5930a2db5b7870.png)
+
