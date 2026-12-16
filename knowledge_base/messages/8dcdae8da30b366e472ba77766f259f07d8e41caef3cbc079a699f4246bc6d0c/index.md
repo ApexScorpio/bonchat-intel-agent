@@ -2482,3 +2482,144 @@ Claudilene, [2026.12.15 21:33]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/e73708c49ce72842be9eb3242b4fd1f9e7f7ab03b263ce206176863987fea8c8.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/977b83691975d92222590bac79db490d30bfb51f1ca0c0cda4f98059bd2639b8.png)
+
+```text
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+seven, [2026.12.15 21:33]
+oh que lindas
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Vargas, [2026.12.15 21:33]
+MT boa reunião
+
+Anaisa Clementina, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e73708c49ce72842be9eb3242b4fd1f9e7f7ab03b263ce206176863987fea8c8.png)
+[Contexto 2](../../assets/originals/697927fec794a46b4a914a45f6dc575c5c9ceee92d7903f735afa804c994c14b.png)
+[Contexto 3](../../assets/originals/5d8c0b644c3300596acadb577a6937326e952439af984e7a948678e02f8116d7.png)
+[Contexto 4](../../assets/originals/7bf73f3851f4369d2f84d77c33267ca55d41c45b5bfbb4917541df2ff1bfaa6b.png)
+[Contexto 5](../../assets/originals/0993af7402cf19ae1b73f89af6fa7deb3aea2cd2808ff1f607adac77a123e394.png)
+[Contexto 6](../../assets/originals/e43039a7b2782e0e6d1baeffbd09e3cd7dd627bda9e02533dda501ce4eace1d3.png)
+[Contexto 7](../../assets/originals/4873e6ecd7c91e602c9a293d5d1761728dab579221b07d6669b841c79c4d0ee3.png)
+[Contexto 8](../../assets/originals/977b83691975d92222590bac79db490d30bfb51f1ca0c0cda4f98059bd2639b8.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/2a2d952e84b815575356c88629974dc8747b426eed8422d8d69e97f843763c29.png)
+
+```text
+Anna Sofia, [2026.12.15 21:33]
+[ Foto ]
+
+Aliona, [2026.12.15 21:33]
+Gostei muito de reunião dê oji, Obrigada Theodore
+
+oliveira, [2026.12.15 21:33]
+tbm quero marca um jantar
+
+Adaisa, [2026.12.15 21:33]
+👍
+
+isaias, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b99ab4bb824805571161631484603091302e98f92251c844907120d7b465c741.png)
+[Contexto 2](../../assets/originals/737ec6f606fe23bef55f6b3e48efe47cb72597edde6226e6afbcdb2b10fcb983.png)
+[Contexto 3](../../assets/originals/86e6f4eb67a5103a904f9a8e16053c5cbce04ad8e24af8c623d566e5b9b0320c.png)
+[Contexto 4](../../assets/originals/46c1a30ec3b0ca91ea7313aa0ea0d99013fa145ce71cc23819b8db1445c6dbfd.png)
+[Contexto 5](../../assets/originals/2974f1a43c7174832102e3dc6f318e2d55d1f4e6d8d4368fc5944c025ed11f25.png)
+[Contexto 6](../../assets/originals/b608b7bc69b080f3d0e87712a943535b6539ede173debde79975a600dafce831.png)
+[Contexto 7](../../assets/originals/e387c3bccfa647446d51d14bd0ddbe90d0e57804505f2b864a3632d9f0385f14.png)
+[Contexto 8](../../assets/originals/2a2d952e84b815575356c88629974dc8747b426eed8422d8d69e97f843763c29.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/72f9ca277200d1bc37ec81e9238f66f0fb91cbb1da360733acbb4fedc2506aca.png)
+
+```text
+carla, [2026.12.15 21:33]
+[ Foto ]
+
+carla, [2026.12.15 21:33]
+[ Foto ]
+
+carla, [2026.12.15 21:33]
+[ Foto ]
+
+Fernanda, [2026.12.15 21:33]
+e nem convidas te
+
+maria quintinhas, [2026.12.15 21:33]
+😂😂😂😂😂😂
+
+Sara Santos, [2026.12.15 21:33]
+[ Foto ]
+
+Anna Sofia, [2026.12.15 21:33]
+[ Foto ]
+
+Aliona, [2026.12.15 21:33]
+Gostei muito de reunião dê oji, Obrigada Theodore
+
+oliveira, [2026.12.15 21:33]
+tbm quero marca um jantar
+
+Adaisa, [2026.12.15 21:33]
+👍
+
+isaias, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a2d952e84b815575356c88629974dc8747b426eed8422d8d69e97f843763c29.png)
+[Contexto 2](../../assets/originals/8a82d746921468c2884291d5fd77416ea333bac597c7028d556e393f3e462135.png)
+[Contexto 3](../../assets/originals/7bc079b9261b92df4614efb453f7b67a037f0e40b2b2c794f2fa59abce5dbb61.png)
+[Contexto 4](../../assets/originals/b8bbe09e9675c60a94bdd54d04f64d9ce455b714cad5f3c017fb7efd3558ee18.png)
+[Contexto 5](../../assets/originals/7e49f10839cfcf59f38c513c126e16d052be6baac672d5e2ae18fef2d3bc175c.png)
+[Contexto 6](../../assets/originals/b3dac45d441e1bea95b1fbf683c790572c97f917bdbd4fb2e0849f3ffdbc23a5.png)
+[Contexto 7](../../assets/originals/5dc860608b294f49b7c5789de1a8004b8d0cada1251a358a7e55384cc7f300f5.png)
+[Contexto 8](../../assets/originals/72f9ca277200d1bc37ec81e9238f66f0fb91cbb1da360733acbb4fedc2506aca.png)
+
