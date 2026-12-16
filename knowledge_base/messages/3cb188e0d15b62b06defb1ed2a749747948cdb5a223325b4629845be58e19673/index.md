@@ -10415,3 +10415,266 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ef2ea7b87da04c4c3f703d891ac0e57b3984ff3e890684a7928b333fcfec9adb.png)
 [Contexto 8](../../assets/originals/0699194e5fc480013a8b899bf3e84cfd068e4db56634d589be96addfb0e1c063.png)
 
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/867f13835e95a680b9c90af7619f64c8961dda7c290945c52333acc88e9419f6.png)
+
+```text
+pnoqq, [2026.12.15 18:49]
+[ Foto ]
+
+Fonseca, [2026.12.15 18:56]
+boa noite a todos
+
+Fonseca, [2026.12.15 18:57]
+já tem o código
+
+Sílvia Diogo, [2026.12.15 18:57]
+ainda não saiu
+
+catia maia, [2026.12.15 19:00]
+boa noite
+
+TIMI Mall — Administrador, [2026.12.15 19:00]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️Faltam 1 horas para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para evitarem perder o horário.
+
+TIMI, [2026.12.15 19:04]
+[ Vídeo ]
+
+TIMI, [2026.12.15 19:04]
+🌟🌟A agente Pedro partilha como obter um rendimento mensal de 2500 euros após se juntar à TIMI.
+
+Alice, [2026.12.15 19:06]
+[ Foto ]
+
+TIMI, [2026.12.15 19:07]
+[ Vídeo ]
+
+TIMI, [2026.12.15 19:07]
+A agente Branca partilha que, após se juntar à TIMI, o seu rendimento mensal ultrapassa os 3480 USDT.
+
+Podem verificar através do vídeo de partilha dela se isso vos pode ajudar.
+
+Dani, [2026.12.15 19:09]
+Boa noite
+
+TIMI, [2026.12.15 19:09]
+[ Vídeo ]
+
+TIMI, [2026.12.15 19:09]
+A agente Vanessa partilha como obter um rendimento mensal de 2500 EUR ao juntar-se à TIMI. Depois de ver o vídeo da partilha dela, acredito que todos poderão ter novas ideias e novas perspetivas.
+
+Montes, [2026.12.15 19:14]
+boa noite o código da tarde?
+
+Sílvia Diogo, [2026.12.15 19:14]
+Boa tarde a todos os parceiros da TIMI!
+
+Sílvia Diogo, [2026.12.15 19:14]
+Esta manhã, partilhámos com todos o objetivo faseado de a empresa procurar atingir 2% de quota de mercado até ao final de dezembro.
+
+Sílvia Diogo, [2026.12.15 19:14]
+Então, vamos primeiro recordar a evolução do mercado da TIMI em Portugal este ano.
+
+Sílvia Diogo, [2026.12.15 19:14]
+Atualmente, as lojas parceiras já se aproximam de 1200, as lojas de experiência offline já atingiram 12, e realizaram-se sucessivamente três conferências de apresentação do produto em Setúbal, Lisboa e Porto.
+
+Sílvia Diogo, [2026.12.15 19:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0699194e5fc480013a8b899bf3e84cfd068e4db56634d589be96addfb0e1c063.png)
+[Contexto 2](../../assets/originals/88a8a41e9dc6605ca9915142f5e88d760fa7b76b9e854cdb82de619611778511.png)
+[Contexto 3](../../assets/originals/f470a809edeea9fbc1c0761287f5b0c2e66c83c4449222d6d939f65488eeca62.png)
+[Contexto 4](../../assets/originals/52fc53b196ec4e3957440e028ae47681c178740db8661b88891b9c77c6287350.png)
+[Contexto 5](../../assets/originals/1b909dbd7c9fc7a68ac807781ef38ef1e5d32346b359966565ea1351a7bc3e69.png)
+[Contexto 6](../../assets/originals/70f0d4c320354a00b97986f594b59a11f6145ac099f78bec2f6229bf4da5d38c.png)
+[Contexto 7](../../assets/originals/f8beab4f1b7f4c279a70597be1b04a849505738da3df16b80458640897343e10.png)
+[Contexto 8](../../assets/originals/867f13835e95a680b9c90af7619f64c8961dda7c290945c52333acc88e9419f6.png)
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/e59e8171414b0404427f786a3a582942bc342561a7cb8452aa5fef9881ece08c.png)
+
+```text
+Bob, [2026.12.15 18:45]
+🎉 Boas notícias! Boas notícias! Boas notícias!
+
+Os capacetes de ciclismo TIMI já estão oficialmente à venda em loja física! 🚴
+
+📍 Endereço da loja física: R. Dr. Quina Ferreira, 3850-273 Albergaria-a-Velha
+
+Endereço Google: https://maps.app.goo.gl/HU6DWc9aveRqGSTaA?g_st=atm
+
+Convidamos os parceiros interessados a visitar a loja física para conhecer e comprar. Use o capacete corretamente para pedalar com mais tranquilidade!
+
+Bob, [2026.12.15 18:45]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Bob, [2026.12.15 18:45]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️Faltam 2 horas para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para evitarem perder o horário.
+
+Valdemar, [2026.12.15 18:49]
+[ Foto ]
+
+Valdemar, [2026.12.15 18:49]
+[ Foto ]
+
+Valdemar, [2026.12.15 18:49]
+Hoje ajudei um amigo a comprar um equipamento T5.
+
+Recompensa de recrutamento: 405 USDT
+Recompensa de 50%: 202,5 USDT
+
+Acumulei um total de: 607,5 USDT
+
+O meu amigo obteve 7 dias de direito de utilização do T6: 121x7=847 USDT
+
+Agradeço ao meu gestor e também à empresa TIMI!
+
+pnoqq, [2026.12.15 18:49]
+[ Foto ]
+
+Fonseca, [2026.12.15 18:56]
+boa noite a todos
+
+Fonseca, [2026.12.15 18:57]
+já tem o código
+
+Sílvia Diogo, [2026.12.15 18:57]
+ainda não saiu
+
+catia maia, [2026.12.15 19:00]
+boa noite
+
+TIMI Mall — Administrador, [2026.12.15 19:00]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️Faltam 1 horas para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para evitarem perder o horário.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/867f13835e95a680b9c90af7619f64c8961dda7c290945c52333acc88e9419f6.png)
+[Contexto 2](../../assets/originals/91d40e659dff3e267de763a0425c39728db0f23bde2b7bb2f960830102869ace.png)
+[Contexto 3](../../assets/originals/c2eb25389a8162fe856153496e93db5358a6aff998cf1a5414f0c4a559592b7a.png)
+[Contexto 4](../../assets/originals/a0bdade0ed01d6ea7b86b6da02bb7bc9de5cebf65e4eb303cda06ace2c4eac72.png)
+[Contexto 5](../../assets/originals/1595561ac0aceeb406dc4c772fe64cd79389c242ce8c5a56c088a53899db8a7d.png)
+[Contexto 6](../../assets/originals/8fe898e11aa4e07567e3352795b4b6145bccef768848c2f97752c57bc6c06fbe.png)
+[Contexto 7](../../assets/originals/9166a977e0377a12ca4bb674159e0859ae3b9ec014d1abd5d2f8ceaecf870197.png)
+[Contexto 8](../../assets/originals/e59e8171414b0404427f786a3a582942bc342561a7cb8452aa5fef9881ece08c.png)
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/056ca834a8245fd5f6c2af2b4573d0539ca2b437339f1ae80a530a8ca98d99c8.png)
+
+```text
+Elisabete, [2026.12.15 17:53]
+Hoje ajudei 2 amigos a comprar equipamentos T4.
+
+Recompensa de recrutamento: 195 USDT 195 USDT
+Recompensa de 50%: 97,5 USDT 97,5 USDT
+Recompensa de promoção: 80 USDT
+Recompensa de 50% de Elite SS: 500 USDT
+
+Acumulei um total de: 1165 USDT
+
+Os meus amigos obtiveram 5 dias de direito de utilização do T5: 63x5=315 USDT
+
+Agradeço ao meu gestor e também à empresa TIMI!
+
+TIMI Mall — Administrador, [2026.12.15 18:07]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️Faltam 2 horas para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para evitarem perder o horário.
+
+ACAC, [2026.12.15 18:34]
+[ Foto ]
+
+ACAC, [2026.12.15 18:35]
+Consegui convidar a minha família para se juntar ao TIMI e tornar-se parceira TIMI, para juntos gerarmos rendimentos no TIMI. Agradeço ao TIMI: já recebi a recompensa da comissão de convite e ainda tenho uma recompensa extra de 50% sobre a comissão.
+
+TIMI, [2026.12.15 18:37]
+[ Vídeo ]
+
+ACAC, [2026.12.15 18:39]
+Olá a todos, sou a ACAC. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.15 18:40]
+[ Vídeo ]
+
+TIMI, [2026.12.15 18:40]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+ACAC, [2026.12.15 18:42]
+[ Foto ]
+
+ACAC, [2026.12.15 18:42]
+Faltam 20 minutos para os meus familiares poderem ativar o dispositivo T5 e usufruírem de 5 dias de rendimentos do dispositivo.
+
+Bob, [2026.12.15 18:45]
+🎉 Boas notícias! Boas notícias! Boas notícias!
+
+Os capacetes de ciclismo TIMI já estão oficialmente à venda em loja física! 🚴
+
+📍 Endereço da loja física: R. Dr. Quina Ferreira, 3850-273 Albergaria-a-Velha
+
+Endereço Google: https://maps.app.goo.gl/HU6DWc9aveRqGSTaA?g_st=atm
+
+Convidamos os parceiros interessados a visitar a loja física para conhecer e comprar. Use o capacete corretamente para pedalar com mais tranquilidade!
+
+Bob, [2026.12.15 18:45]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e59e8171414b0404427f786a3a582942bc342561a7cb8452aa5fef9881ece08c.png)
+[Contexto 2](../../assets/originals/f7b5ce59ebb401f14bf281ae791d308c3bd324f89dd635e5955b070f4ab3859c.png)
+[Contexto 3](../../assets/originals/da8a0bd640c654d8c5d2b403039cbccf58e6e5a534288c7dafb5fde955e27d0e.png)
+[Contexto 4](../../assets/originals/2f1890b9058935816a88b36fdddd3741f4248a540b76ca3d068cb071bd57b7b5.png)
+[Contexto 5](../../assets/originals/336b56d2a44483228e47fbb4fd5529930255f765a0012cf34627f60605b99782.png)
+[Contexto 6](../../assets/originals/332ba5f8ffb11a9d63344426dd8fe0f62fe0a1c88374c1fe9a85d01b31aab04e.png)
+[Contexto 7](../../assets/originals/2ed63d437fee4affaa2c9b11fd7b04201d10b730f77984d9c6d3375d8ec1e8b3.png)
+[Contexto 8](../../assets/originals/056ca834a8245fd5f6c2af2b4573d0539ca2b437339f1ae80a530a8ca98d99c8.png)
+
