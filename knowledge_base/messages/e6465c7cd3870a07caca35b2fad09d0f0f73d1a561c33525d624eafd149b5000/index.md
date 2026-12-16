@@ -372,3 +372,191 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2427b1bb24b1f5620e1ba11858a4cd88b920305789b896ddf2c198b4722437ac.png)
 [Contexto 8](../../assets/originals/cb6db44d87fd22da8b0136bf13685dcd6ee0c1dcc3aea94df8db9e474f83ad65.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/cf8ea662bce5106ca9350fa8bb0b1891bb27b7d81238a25bf87551f9f5336798.png)
+
+```text
+Rafael Tico, [2026.12.15 17:10]
+Olá a todos, eu sou o Rafael Tico
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 504 USDT!
+
+Agradeço ao meu convidante Afonso Freire e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Alex Novais, [2026.12.15 17:19]
+Parabéns 🚀🚀🚀🚀🚀
+
+TIMI, [2026.12.15 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:27]
+🎉🎉🎉Parabéns ao Adriano, que recrutou 3 pessoas e solicitou metade da recompensa SS Elite por formação de equipa, no valor de 500 USDT.
+Ao atingir 5 pessoas na equipa, pode continuar a receber mais 500 USDT de recompensa Elite por formação de equipa.
+
+Bethy Rika, [2026.12.15 17:34]
+😂😂😂
+
+CZ, [2026.12.15 18:17]
+[ Foto ]
+
+Bethy Rika, [2026.12.15 19:05]
+[ Vídeo ]
+
+Bethy Rika, [2026.12.15 19:05]
+[ Vídeo ]
+
+DasNeves, [2026.12.15 19:22]
+[ Foto ]
+
+DasNeves, [2026.12.15 19:22]
+Olá a todos! Sou a Homilzio.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+isac dantas, [2026.12.15 19:35]
+Olá a todos! Sou a isac.
+
+Hoje, consegui ajudar o meu colega de equipa Valtemir a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Isa Jesus, [2026.12.15 19:44]
+Boa noite
+
+Infante, [2026.12.15 19:45]
+Boas noites a todos
+
+Neto, [2026.12.15 19:46]
+boa noite
+
+Bruno Rodrigues, [2026.12.15 19:52]
+hoje o James me ajudou mais uma vez
+
+Bruno Rodrigues, [2026.12.15 19:52]
+mais um T3 cadastrado com sucesso
+
+Bruno Rodrigues, [2026.12.15 19:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb6db44d87fd22da8b0136bf13685dcd6ee0c1dcc3aea94df8db9e474f83ad65.png)
+[Contexto 2](../../assets/originals/3b5abdc29e5332dfa31fe32960aa4f30c24118d96afe5af73dd878e81ad1c8ff.png)
+[Contexto 3](../../assets/originals/65b175bafea2532c076a38d6c8e05b4ab1a28a5be116f78d0cdaec03c6eec58a.png)
+[Contexto 4](../../assets/originals/1ce9eae6f53efc58ee5e167052df304bab27b83321ccaf89ff48fb88cd277593.png)
+[Contexto 5](../../assets/originals/4ab0ce3131173cc16657c5bb90909df891a36d7bfdecc71859cb243449ee345d.png)
+[Contexto 6](../../assets/originals/61f2e73bb137469b91264fe751147a05b03cd2e6d3d9a68c0288700d828223a6.png)
+[Contexto 7](../../assets/originals/e646f0a978a8b676586a3ddc22c956e489fc1a223570ebd71093eff2e31fd403.png)
+[Contexto 8](../../assets/originals/cf8ea662bce5106ca9350fa8bb0b1891bb27b7d81238a25bf87551f9f5336798.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/503d4042ad722f5c59ac34411cabd300eb8d288ab799cd402e502c4af9d38032.png)
+
+```text
+Nuno Afilhado, [2026.12.15 15:07]
+[ Foto ]
+
+Nuno Afilhado, [2026.12.15 15:07]
+Qual carteira escolho?
+
+Nuno Afilhado, [2026.12.15 15:07]
+Alguém me consegue ajudar sff
+
+Sónia Leal assistente, [2026.12.15 15:10]
+Tem alguma wallet criada?
+
+Sónia Leal assistente, [2026.12.15 15:12]
+Vai levantar para que conta?
+
+jeff, [2026.12.15 15:22]
+Olá a todos! Sou a Jeferson.
+
+Hoje consegui ajudar o membro da minha equipa, Rosângela, a alcançar o nível de Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+
+jeff, [2026.12.15 15:22]
+[ Foto ]
+
+Junior Almeida, [2026.12.15 15:29]
+Será que eu ganhei um número da sorte. Subi a nível Júnior a alguns dias
+
+Junior Almeida, [2026.12.15 15:30]
+Atingi no dia 11
+
+Afonso, [2026.12.15 15:31]
+Olá a todos, eu sou ( Afonso )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( Rafael) a ser promovido a Elite ( S )!
+
+💰 Recebi com sucesso ( 200 ) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Alex Novais, [2026.12.15 16:18]
+Toda minha equipa pegou código. Obrigado TIMI ❤️🚀
+
+Alex Novais, [2026.12.15 16:19]
+[ Vídeo ]
+
+Anaisa Clementina, [2026.12.15 17:00]
+Eu sou Anaisa , e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 14
+Objetivo do desafio: recrutar 10 novos membros para a equipa 
+Tempo do desafio: 1 semana 
+Recompensa do desafio: 800 USDC 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Rafael Tico, [2026.12.15 17:10]
+Olá a todos, eu sou o Rafael Tico
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 504 USDT!
+
+Agradeço ao meu convidante Afonso Freire e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Alex Novais, [2026.12.15 17:19]
+Parabéns 🚀🚀🚀🚀🚀
+
+TIMI, [2026.12.15 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:27]
+🎉🎉🎉Parabéns ao Adriano, que recrutou 3 pessoas e solicitou metade da recompensa SS Elite por formação de equipa, no valor de 500 USDT.
+Ao atingir 5 pessoas na equipa, pode continuar a receber mais 500 USDT de recompensa Elite por formação de equipa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c5a484ce5fc5ea39b41f382e5a4fa8d903b83d51a576e982e363f927ef36ef9e.png)
+[Contexto 2](../../assets/originals/6f4ae2f8b49d308cdc12ffbed5561d96ed39b437aa02f02c302a0e2188bc07e6.png)
+[Contexto 3](../../assets/originals/c4419b2428a379e9f301310902564b4b982f96c69a047685278d91a7107d8f6a.png)
+[Contexto 4](../../assets/originals/b41ecddab33be583320dfe549ffd9723ed1e0d9b422072675ddb1b67bb33081c.png)
+[Contexto 5](../../assets/originals/a0768c36cdf2276b2101cdf90c895ac0744015ae5e922938adbb2fdec5fc4dda.png)
+[Contexto 6](../../assets/originals/3706af51f5ca7c7bc6ee5488432844dcd539ab15f0951320544d0acba5e4fe56.png)
+[Contexto 7](../../assets/originals/556f3246e012b1007b54517603456bcbed1aa629cbff5b982c7594315242cbe7.png)
+[Contexto 8](../../assets/originals/503d4042ad722f5c59ac34411cabd300eb8d288ab799cd402e502c4af9d38032.png)
+
