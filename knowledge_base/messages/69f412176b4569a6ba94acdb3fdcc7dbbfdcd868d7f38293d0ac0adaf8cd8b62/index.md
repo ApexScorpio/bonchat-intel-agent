@@ -12491,3 +12491,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/06319335d22c14951c029c061c7a04efd701f28585e1c3b8f79d00be3e26f8f6.png)
 [Contexto 8](../../assets/originals/9664a7c4396830c0ae97fd88aa51d47c2a0f3ecbb42935dc3ea0852086a6c8ff.png)
 
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/e7b1e2aff4a161abd9285c72ffa471c6f727621cde04618bac0f2f2077c4c3e9.png)
+
+```text
+marylene, [2026.12.15 11:33]
+[ Foto ]
+
+Sol, [2026.12.15 11:33]
+[ Foto ]
+
+vania reis, [2026.12.15 11:33]
+Bora 🙏
+
+vania reis, [2026.12.15 11:34]
+O código do envelope tou a espera 😂
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:34]
+Sem problemas.
+
+OTEIMOSO, [2026.12.15 11:34]
+Bom dia. não encontrei o código para pedalar hoje
+
+Thiago Madeira, [2026.12.15 11:34]
+Bom dia
+
+Lopez, [2026.12.15 11:35]
+753465
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:35]
+753465
+
+mariocosta, [2026.12.15 11:35]
+[ Foto ]
+
+vania reis, [2026.12.15 11:35]
+Código 753465
+
+Joelma, [2026.12.15 11:35]
+Bom dia 🌺
+
+Nascimento, [2026.12.15 11:36]
+[ Foto ]
+
+Giovana, [2026.12.15 11:37]
+Bom dia
+
+Paulo formiga, [2026.12.15 11:37]
+amnaha renuiao??
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9664a7c4396830c0ae97fd88aa51d47c2a0f3ecbb42935dc3ea0852086a6c8ff.png)
+[Contexto 2](../../assets/originals/ecc59dffb4d00cc8db6902ac9e50df4cebc1bd0ebff6df6cad655494b3956d10.png)
+[Contexto 3](../../assets/originals/89ee32dd36535ab64d874455060acbf8f3a9a5293a9960c0a6b272d78f026929.png)
+[Contexto 4](../../assets/originals/ac5ad320057d432d66c48a48fb4fefe5dcd6bb36d1fac35cafc09b7d9652d4fa.png)
+[Contexto 5](../../assets/originals/7d1c575904d66c4d1df2c569a2edd9b3221c6a0068f44bd673bf9380d4f7f349.png)
+[Contexto 6](../../assets/originals/7b04292bc131164f8400327538c8787feefd80804520675abd5a8caca0b6c523.png)
+[Contexto 7](../../assets/originals/bbb970b3205f158501d9265bcbdac23e7d27a5fa3b62622738d2346bc96ee2f5.png)
+[Contexto 8](../../assets/originals/e7b1e2aff4a161abd9285c72ffa471c6f727621cde04618bac0f2f2077c4c3e9.png)
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/193998011049b6e15caf886052961b0cb1e00939b6536c40ecd128516d897099.png)
+
+```text
+Lucy MArie, [2026.12.15 11:29]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.15 11:30]
+@Lucy MArie O processo de resgate já foi partilhado
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:30]
+Muito obrigado Suzana.
+
+keliane, [2026.12.15 11:30]
+Olá a todos! 👋😊
+Sou a Kelly🎉 Hoje consegui recrutar um novo membro para a equipa🚀📈
+
+💰 Nível de entrada do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USD
+💵 50% de recompensa de recrutamento: 28 USDT
+Ganho total de hoje: 56+28=84 USDT
+Um agradecimento especial ao meu gestor Alexey e à TIMI pelo apoio e orientação🙏❤️
+
+juliocastro, [2026.12.15 11:30]
+Bom dia a todos
+
+pedrini, [2026.12.15 11:30]
+bom dia
+
+Lucy MArie, [2026.12.15 11:31]
+De nada na TIMI precisamos de nos ajudar uns aos outros
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:31]
+Além deste Nível T-03, não há um de menos quantia?
+
+Juliana Fernandes, [2026.12.15 11:31]
+Bom dia equipe
+
+mariocosta, [2026.12.15 11:31]
+O código de resgate é só às 13horas
+
+Barreira, [2026.12.15 11:31]
+753465
+
+Suzana Alcantara, [2026.12.15 11:32]
+Antes havia mas atualmente o equipamento com o valor mais baixo é o equipamento T3
+
+mariocosta, [2026.12.15 11:32]
+este é para colocar o equipamento a funcionar
+
+Juliana Fernandes, [2026.12.15 11:32]
+Bora fatura
+
+marylene, [2026.12.15 11:33]
+[ Foto ]
+
+Sol, [2026.12.15 11:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f5606f0a8a9a3e2e5be1be4335d8ec47271643328c00d6d85320c0260344195.png)
+[Contexto 2](../../assets/originals/f63aa9988fe5d49eb2b7aa881a1f65fa04cacf06343c1868dad79664da2bc643.png)
+[Contexto 3](../../assets/originals/c9079fdb058a17e0015aed887d93b18c5ce265bdbf87cbc09b1354702e9c04da.png)
+[Contexto 4](../../assets/originals/e78ae53961cc4af03a0ebbf1e0d06a6ec8fbb61784940097b56303d67f042546.png)
+[Contexto 5](../../assets/originals/04e0aed25d49c2c1cec5ab17b8879abb960ad2c9aa608a44f5004dcf83d8d901.png)
+[Contexto 6](../../assets/originals/23ef295a0f3e84afa274b3d4059f85f4983fc7ea3fa79668d7f02dd40fad4f5c.png)
+[Contexto 7](../../assets/originals/cc86c9a38f399d1c059890e789db477a879fae950de4ede8b2a492a9b55b034c.png)
+[Contexto 8](../../assets/originals/193998011049b6e15caf886052961b0cb1e00939b6536c40ecd128516d897099.png)
+
