@@ -1726,3 +1726,218 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8b9cf5dcd13f3e0d816e4e5aed466332034f497c3dc6d340ab9e932ade4c27c7.png)
 [Contexto 8](../../assets/originals/47eaddb59dceeb020fb22333c2f68a5545ccd79ec7b0f6fed63d515b6b0aa5a1.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/9e2d1fad1b133d99a4f1181b26fdea4f30bb3e9f02832e3bc867a935ab669832.png)
+
+```text
+Fernando, [2026.12.15 21:37]
+Hoje ajudei um amigo a comprar um equipamento T5.
+
+Recompensa de recrutamento: 405 USDT
+Recompensa de 50%: 202,5 USDT
+
+Acumulei um total de: 607,5 USDT
+
+O meu amigo obteve 7 dias de direito de utilização do T6: 121x7=847 USDT
+
+Agradeço ao meu gestor e também à empresa TIMI!
+
+Anna Sofia, [2026.12.15 21:37]
+uai
+
+Theodore, [2026.12.15 21:38]
+OK, caros patrões, agora vou enviar o prémio da sorte.
+
+Theodore, [2026.12.15 21:38]
+Lavem as mãos e preparem-se para copiar.
+
+Theodore, [2026.12.15 21:39]
+Código da sorte: 689867. Quem tiver o número final do valor do prémio 99 pode receber um liquidificador no valor de 100 dólares.
+
+Theodore, [2026.12.15 21:39]
+[ Foto ]
+
+Daisy, [2026.12.15 21:39]
+0,56
+
+Tiago, [2026.12.15 21:39]
+0.69
+
+Rodrigo Carvalho, [2026.12.15 21:39]
+1,43
+
+Jacyra Sebastião, [2026.12.15 21:39]
+0.33
+
+Fábio, [2026.12.15 21:39]
+0.21
+
+Costa, [2026.12.15 21:39]
+0.18
+
+Abril, [2026.12.15 21:39]
+0.29
+
+Sandra Silva, [2026.12.15 21:39]
+0,74
+
+António Matias, [2026.12.15 21:39]
+0.24
+
+michele, [2026.12.15 21:39]
+não foi dessa vez k
+
+SiriusBar, [2026.12.15 21:39]
+👍
+
+Neves, [2026.12.15 21:39]
+0.04
+
+Agnalda, [2026.12.15 21:39]
+0, 64
+
+Daisy, [2026.12.15 21:39]
+Obrigada
+
+Carlos, [2026.12.15 21:39]
+0,84
+
+Joana, [2026.12.15 21:39]
+[ Foto ]
+
+Alessandro, [2026.12.15 21:39]
+029
+
+jhordan, [2026.12.15 21:39]
+[ Foto ]
+
+lauri, [2026.12.15 21:39]
+0.45
+
+Anibal, [2026.12.15 21:39]
+0.57
+
+PC Cosmetics - Paula Cristina, [2026.12.15 21:39]
+0.16
+
+Andreia Lima, [2026.12.15 21:39]
+0.08
+
+Sandra, [2026.12.15 21:39]
+0.08
+
+Vady, [2026.12.15 21:39]
+0.99
+
+Leticia, [2026.12.15 21:40]
+0.99
+
+Priscila, [2026.12.15 21:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/47eaddb59dceeb020fb22333c2f68a5545ccd79ec7b0f6fed63d515b6b0aa5a1.png)
+[Contexto 2](../../assets/originals/c796c7b37a6f91644fca1b7e40132069e58b0a9d25e4984690d4ab43f832885b.png)
+[Contexto 3](../../assets/originals/70ec2a8aa50efad4b21084a3a9ef3245ef79f5523abf0935dee4cb26d0232685.png)
+[Contexto 4](../../assets/originals/11bbad53f9de3fa4e365c3e151570bc6e83bd87ae44125598019a5229de1eabd.png)
+[Contexto 5](../../assets/originals/d015d9d8e3909636b22ae17d27959861dadaccc279e2d0e2e549ad1d2ab3f72b.png)
+[Contexto 6](../../assets/originals/72bb95c8641b05da64f691d4a3129b9325745d0724663b2b8cb663a7d4afd453.png)
+[Contexto 7](../../assets/originals/ac518b3cbbbe1cb54839c512c6bb863cbcec31785c8b8586d7f5111d3cbaab4a.png)
+[Contexto 8](../../assets/originals/9e2d1fad1b133d99a4f1181b26fdea4f30bb3e9f02832e3bc867a935ab669832.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/9ace4514e2e63b571f935e04db7c824c442a5b9fedaab27094c9b13653576a29.png)
+
+```text
+Salomé, [2026.12.15 21:37]
+[ Foto ]
+
+Olivia, [2026.12.15 21:37]
+[ Foto ]
+
+Guilherme, [2026.12.15 21:37]
+ur
+
+Rick, [2026.12.15 21:37]
+ué
+
+Olga, [2026.12.15 21:37]
+Obrigada pela reunião
+
+Fernando, [2026.12.15 21:37]
+[ Foto ]
+
+kadu, [2026.12.15 21:37]
+Kakak sim
+
+Fernando, [2026.12.15 21:37]
+[ Foto ]
+
+Bruna Mendes, [2026.12.15 21:37]
+Nossa
+
+Vargas, [2026.12.15 21:37]
+código
+
+Fernando, [2026.12.15 21:37]
+[ Foto ]
+
+Guilherme, [2026.12.15 21:37]
+ue
+
+Filipa pires, [2026.12.15 21:37]
+😅😅😅😅😂😂😂😂
+
+Fernando, [2026.12.15 21:37]
+Hoje ajudei um amigo a comprar um equipamento T5.
+
+Recompensa de recrutamento: 405 USDT
+Recompensa de 50%: 202,5 USDT
+
+Acumulei um total de: 607,5 USDT
+
+O meu amigo obteve 7 dias de direito de utilização do T6: 121x7=847 USDT
+
+Agradeço ao meu gestor e também à empresa TIMI!
+
+Anna Sofia, [2026.12.15 21:37]
+uai
+
+Theodore, [2026.12.15 21:38]
+OK, caros patrões, agora vou enviar o prémio da sorte.
+
+Theodore, [2026.12.15 21:38]
+Lavem as mãos e preparem-se para copiar.
+
+Theodore, [2026.12.15 21:39]
+Código da sorte: 689867. Quem tiver o número final do valor do prémio 99 pode receber um liquidificador no valor de 100 dólares.
+
+Theodore, [2026.12.15 21:39]
+[ Foto ]
+
+Daisy, [2026.12.15 21:39]
+0,56
+
+Tiago, [2026.12.15 21:39]
+0.69
+
+Rodrigo Carvalho, [2026.12.15 21:39]
+1,43
+
+Jacyra Sebastião, [2026.12.15 21:39]
+0.33
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e2d1fad1b133d99a4f1181b26fdea4f30bb3e9f02832e3bc867a935ab669832.png)
+[Contexto 2](../../assets/originals/bee9c4e7df6f1a9ab88af4f6cbb8ccd2bf9e831c0a3fe9bef30001cf54ddd4de.png)
+[Contexto 3](../../assets/originals/6cca752ea3bf3ebb5ad6a4a47c0bddda3cbe9ee45b83a1a5b0ef32d3ef77ee14.png)
+[Contexto 4](../../assets/originals/75bd3f0715a1064a3d8759c752f49a57a647fb84f16cf1ac1e8fa1e1d1f8a993.png)
+[Contexto 5](../../assets/originals/8dc8ce44ba37c3a3478eb8c00d434f2654255191ac2e37795b40bba2e6c744c4.png)
+[Contexto 6](../../assets/originals/f5593e8c3cf3e725cafda4336170049f45608d24bd56046ce884b7cac39bdf0b.png)
+[Contexto 7](../../assets/originals/b3c7f5627682f03d11cd429a6b39c94567559051d6f821756b2262f8738b7a0f.png)
+[Contexto 8](../../assets/originals/9ace4514e2e63b571f935e04db7c824c442a5b9fedaab27094c9b13653576a29.png)
+
