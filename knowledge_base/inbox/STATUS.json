@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T00:25:56.103312",
+  "at": "2026-12-16T00:26:19.011578",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -35,13 +35,18 @@
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "leitura nativa por lotes",
       "read_complete": false,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "1fbbba5bfd91d8c93718235352da1633c36f00678c63793f950b4e83b55cad7b",
       "frames": 30,
-      "native_blocks": 6,
-      "native_error_count": 1,
-      "native_text_complete": false
+      "draft_exported": false,
+      "boundary_review_required": false,
+      "elapsed_seconds": 198.937,
+      "native_published": true,
+      "native_text_complete": false,
+      "archive": "knowledge_base/messages/1fbbba5bfd91d8c93718235352da1633c36f00678c63793f950b4e83b55cad7b/index.md",
+      "remote_commit": "8a7c3a5ca4b3f3e2a3700168db7f7d13a199ea82"
     },
     "TIMI-NeWs": {
       "complete": false,
@@ -83,7 +88,8 @@
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
-    "c63f72435393243a7f523a0ae22b7963e5d8319af1579d9f5f0d7e6d82a5d927"
+    "c63f72435393243a7f523a0ae22b7963e5d8319af1579d9f5f0d7e6d82a5d927",
+    "1fbbba5bfd91d8c93718235352da1633c36f00678c63793f950b4e83b55cad7b"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -92,7 +98,7 @@
     "native_copy_seconds": 13.992,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 371.813,
+    "elapsed_seconds": 394.719,
     "native_batch_elapsed_seconds": 140.551,
     "native_batch_views": 34,
     "native_batch_messages": 82
@@ -1481,13 +1487,7 @@
       "channel": "Grupo de reuniões",
       "frames": 1,
       "captured_at": "2026-12-16T00:22:20.300429"
-    },
-    {
-      "scan_key": "1fbbba5bfd91d8c93718235352da1633c36f00678c63793f950b4e83b55cad7b",
-      "channel": "Parceiro sénior.",
-      "frames": 30,
-      "captured_at": "2026-12-16T00:02:41.190932"
     }
   ],
-  "latest_native_commit": "f58c8e4690d6e8d8c843808d5f90a27eaed61919"
+  "latest_native_commit": "8a7c3a5ca4b3f3e2a3700168db7f7d13a199ea82"
 }
