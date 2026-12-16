@@ -10675,3 +10675,314 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e214658c9c108ee6fdbb0708fef236b73a16424900a3f6d081ba208dc46dcb21.png)
 [Contexto 8](../../assets/originals/3e2a52f65098af061d2ff269aff58988ea23fec7c92957575dbee21fbc1d9b1f.png)
 
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/99f3cc3daa72c18c92104d0cb307ffe112d26b476d274ebce6b549b1698d2e86.png)
+
+```text
+Sandy, [2026.12.15 13:07]
+Sim
+
+K Ferreira, [2026.12.15 13:07]
+Sim
+
+Filipe, [2026.12.15 13:07]
+sim
+
+Micaela Meireles, [2026.12.15 13:07]
+sim
+
+janaina silvino, [2026.12.15 13:07]
+Sim
+
+mazoni, [2026.12.15 13:07]
+Sim
+
+Beatriz, [2026.12.15 13:07]
+Sim
+
+María, [2026.12.15 13:07]
+sim
+
+Andreia B., [2026.12.15 13:07]
+certo 👍
+
+Marilda, [2026.12.15 13:07]
+isso
+
+Ediney007, [2026.12.15 13:07]
+certo
+
+Agnalda, [2026.12.15 13:07]
+sim
+
+Gustavo Gomes, [2026.12.15 13:07]
+sempre ganhar mais
+
+Marquinhos95, [2026.12.15 13:07]
+Sim
+
+Telma, [2026.12.15 13:07]
+sim.
+
+Mariana, [2026.12.15 13:07]
+sim
+
+Vailavai, [2026.12.15 13:07]
+Sim
+
+Manuela, [2026.12.15 13:07]
+sim
+
+REMO, [2026.12.15 13:07]
+sim
+
+Nicolas Tavares, [2026.12.15 13:07]
+Positivo
+
+Rita Luis, [2026.12.15 13:07]
+sim
+
+Lavres, [2026.12.15 13:07]
+sim
+
+Hermes, [2026.12.15 13:07]
+Sim
+
+Daisy, [2026.12.15 13:07]
+Sim
+
+Tiago, [2026.12.15 13:07]
+sim
+
+Wilson, [2026.12.15 13:07]
+Sim
+
+Alessandra, [2026.12.15 13:07]
+certo
+
+Laura, [2026.12.15 13:07]
+sim
+
+Jessica, [2026.12.15 13:07]
+certo
+
+Carlos Sampaio, [2026.12.15 13:07]
+Sim
+
+Antonio Jimenez, [2026.12.15 13:07]
+certo
+
+Negrao, [2026.12.15 13:07]
+ok
+
+Araújo, [2026.12.15 13:07]
+sim 👍
+
+Lívia Jardim, [2026.12.15 13:07]
+Certo
+
+Dália Da Silva, [2026.12.15 13:07]
+ok
+
+MLAurich, [2026.12.15 13:07]
+certo
+
+Galyna, [2026.12.15 13:07]
+sim
+
+debora almada, [2026.12.15 13:07]
+Boa tarde
+
+Nadi 88, [2026.12.15 13:07]
+serto
+
+rosi, [2026.12.15 13:07]
+e uma ajuda mas finanças
+
+Lucas, [2026.12.15 13:07]
+obviooo
+
+herrera, [2026.12.15 13:07]
+sim
+
+Mayeuris, [2026.12.15 13:07]
+certo
+
+vanessa, [2026.12.15 13:07]
+👍
+
+TIMI, [2026.12.15 13:07]
+Esperamos que todos compreendam uma coisa: os produtos com benefícios da loja TIMI não podem ser comprados livremente só porque se tem dinheiro; são benefícios de que só podem usufruir os parceiros oficiais.
+
+TIMI, [2026.12.15 13:08]
+Todos os dias, quando o período de compra termina, vemos muitos parceiros no grupo que perderam o horário de compra porque o depósito dos fundos chegou com atraso ou porque se esqueceram da palavra-passe de transação.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e2a52f65098af061d2ff269aff58988ea23fec7c92957575dbee21fbc1d9b1f.png)
+[Contexto 2](../../assets/originals/1693c8cc1d7b30f5a88f7c21fcb53a4103897c43751b2840d725e833f9997d9f.png)
+[Contexto 3](../../assets/originals/3b4d8aeaae0c23ea2aa360bec00e7cf736a465a2157608ff5513e1d542202a8d.png)
+[Contexto 4](../../assets/originals/88845ad64d58fc71ae33dc677545e84651f3544823dc75d905e8b14f48703975.png)
+[Contexto 5](../../assets/originals/42cb3a316810d8e5256553d973b3af9dcd6d8f0ff9447e5ebca48b197e28a452.png)
+[Contexto 6](../../assets/originals/a022eab182c0acddaec07b3b06f8d24fcf3611a37cb0780e669847140a9defaf.png)
+[Contexto 7](../../assets/originals/832b15d1cfb00f5965bf680cf28c25cf453c5d4d33b7d76afbee0fbff87fd00e.png)
+[Contexto 8](../../assets/originals/99f3cc3daa72c18c92104d0cb307ffe112d26b476d274ebce6b549b1698d2e86.png)
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/664b6888208516722584ed36a9a3e527bcdded96def0ae3a4dc0c7598f7f43fa.png)
+
+```text
+MJ Pires, [2026.12.15 13:07]
+certo
+
+Fati, [2026.12.15 13:07]
+Certo
+
+Jadhy, [2026.12.15 13:07]
+sim
+
+Nelson Ramos, [2026.12.15 13:07]
+sim
+
+steve, [2026.12.15 13:07]
+S’il
+
+Ray, [2026.12.15 13:07]
+sim
+
+Edgar, [2026.12.15 13:07]
+sim
+
+Bruno Ribeiro, [2026.12.15 13:07]
+certo
+
+Iolanda V., [2026.12.15 13:07]
+sim
+
+carina almada, [2026.12.15 13:07]
+certo
+
+ingred, [2026.12.15 13:07]
+Sim
+
+jhenifer, [2026.12.15 13:07]
+Sim
+
+quaresma, [2026.12.15 13:07]
+sim
+
+Marcelino, [2026.12.15 13:07]
+sim
+
+Monica Alberto, [2026.12.15 13:07]
+sim
+
+Ferr.:, [2026.12.15 13:07]
+Sim
+
+maria Lourenço, [2026.12.15 13:07]
+sim
+
+brunonettoo, [2026.12.15 13:07]
+Sim
+
+Bernardo, [2026.12.15 13:07]
+Sim
+
+Monteiro, [2026.12.15 13:07]
+Sim
+
+Zuleica, [2026.12.15 13:07]
+sim
+
+Rogerio, [2026.12.15 13:07]
+s
+
+Cação, [2026.12.15 13:07]
+sim
+
+sofia, [2026.12.15 13:07]
+sim
+
+Nini, [2026.12.15 13:07]
+sim
+
+Kelly Melo, [2026.12.15 13:07]
+Sim
+
+10494, [2026.12.15 13:07]
+sim
+
+Gelson, [2026.12.15 13:07]
+Sim
+
+Olinda, [2026.12.15 13:07]
+sim
+
+Ingrid Barros, [2026.12.15 13:07]
+Sim
+
+Marramaque, [2026.12.15 13:07]
+sim
+
+debora almada, [2026.12.15 13:07]
+Certo
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 13:07]
+Sim.
+
+Dayana, [2026.12.15 13:07]
+certo
+
+Fernando Caetano, [2026.12.15 13:07]
+Sim
+
+Nadia, [2026.12.15 13:07]
+certo
+
+Sandy, [2026.12.15 13:07]
+Sim
+
+K Ferreira, [2026.12.15 13:07]
+Sim
+
+Filipe, [2026.12.15 13:07]
+sim
+
+Micaela Meireles, [2026.12.15 13:07]
+sim
+
+janaina silvino, [2026.12.15 13:07]
+Sim
+
+mazoni, [2026.12.15 13:07]
+Sim
+
+Beatriz, [2026.12.15 13:07]
+Sim
+
+María, [2026.12.15 13:07]
+sim
+
+Andreia B., [2026.12.15 13:07]
+certo 👍
+
+Marilda, [2026.12.15 13:07]
+isso
+
+Ediney007, [2026.12.15 13:07]
+certo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/99f3cc3daa72c18c92104d0cb307ffe112d26b476d274ebce6b549b1698d2e86.png)
+[Contexto 2](../../assets/originals/d85ba09c9a24ac6d02eab2814f6e5e65cfc27a92b969b67b4e340d1128447139.png)
+[Contexto 3](../../assets/originals/634b31e288f1e06df025c8b55a42037c5b6b4de00a1bcdd1e3b4a50f040b9ca5.png)
+[Contexto 4](../../assets/originals/dec041feffb8923d477c75ad9eda34dd473fa1587933eaf8420e1a6f3aa46a32.png)
+[Contexto 5](../../assets/originals/b364fd4897ac009ace33f6d6656d4aaefeac4bcc5dc3af652563468ecc63612d.png)
+[Contexto 6](../../assets/originals/25da40badf87ec1d58a6e721cd9450e81f970838222bef2447b95f4e6e934d0e.png)
+[Contexto 7](../../assets/originals/baac2b87e0d9288a40686c9629a2e4911c4dc45b1823d0127d6df2263cad74bf.png)
+[Contexto 8](../../assets/originals/664b6888208516722584ed36a9a3e527bcdded96def0ae3a4dc0c7598f7f43fa.png)
+
