@@ -12751,3 +12751,129 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d70231cdef8f95a38ac20472e6cb222a8e406806659956cfc4c5540f0143eee5.png)
 [Contexto 8](../../assets/originals/0d4eac97f7deb7521e7769fc66ce60eae63b2276cff51d429349fd99e372ac07.png)
 
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/baeb7914fbfb783de832943df24be84913b9d0271615ecdb554953355f4ea751.png)
+
+```text
+barata, [2026.12.15 11:22]
+Olá bom dia 😃
+
+Martins, [2026.12.15 11:22]
+bom dia
+
+Isabel Bernardo, [2026.12.15 11:22]
+Bom dia
+
+yuhri, [2026.12.15 11:22]
+👍🏻👍🏻👍🏻
+
+Lopo, [2026.12.15 11:23]
+[ Foto ]
+
+Lopo, [2026.12.15 11:23]
+Obrigado TIMI
+
+Zuleica, [2026.12.15 11:23]
+Bom dia
+
+Maria Helena, [2026.12.15 11:23]
+bom dia
+
+Sol, [2026.12.15 11:23]
+[ Foto ]
+
+Anabela, [2026.12.15 11:23]
+[ Foto ]
+
+Anabela, [2026.12.15 11:23]
+[ Foto ]
+
+Lorador, [2026.12.15 11:23]
+bom dia
+
+nikolly, [2026.12.15 11:24]
+bom dia
+
+Duarte, [2026.12.15 11:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d4eac97f7deb7521e7769fc66ce60eae63b2276cff51d429349fd99e372ac07.png)
+[Contexto 2](../../assets/originals/88d2eb9c01da0a301ae6136400f500327b8b8921174b2802738985c46ecd45c9.png)
+[Contexto 3](../../assets/originals/15760bfe6f6e50e549d9416e60fbeb7152ed660a3ec0954e5b578d8f9afd7a13.png)
+[Contexto 4](../../assets/originals/987c599e1e2e38b228e5e6a976ad3a09ffe441df3c778c6526752439b533afe4.png)
+[Contexto 5](../../assets/originals/8614cd14f8e86e61e782a5457d13888cad870c318238a9efff542136d8828db1.png)
+[Contexto 6](../../assets/originals/20b2a85cabce3b9d976c59f7f57ffb0758951d7831c24fd553a43cf9f1d717ae.png)
+[Contexto 7](../../assets/originals/b582c59fa720308a2dea2865c09a0a47638deaadc9024f11d692f6ee6f102914.png)
+[Contexto 8](../../assets/originals/baeb7914fbfb783de832943df24be84913b9d0271615ecdb554953355f4ea751.png)
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/7f02401068a3d528aa3db6b498f6146990245420739fdcd1753810be191827d5.png)
+
+```text
+TIMI--NO.08, [2026.12.15 11:09]
+Se os parceiros existentes ainda tiverem dúvidas quanto a continuar a cooperação, podem também contactar o seu gestor para conhecer o processo de pedido de devolução dos fundos, as condições aplicáveis e os custos relevantes, e só depois decidir se continuam a cooperação.
+
+TIMI--NO.08, [2026.12.15 11:09]
+Espero que cada parceiro possa desenvolver a cooperação de forma voluntária, com base numa compreensão plena.
+
+TIMI--NO.08, [2026.12.15 11:10]
+O fim de 2026 está cada vez mais próximo. Espero que todos revejam seriamente os seus objetivos anuais, vejam que planos ainda não foram concluídos e que problemas dos membros da equipa ainda precisam da nossa ajuda para serem resolvidos.
+
+TIMI--NO.08, [2026.12.15 11:10]
+O desenvolvimento do mercado não depende de uma única atividade, mas sim da aprendizagem contínua, da comunicação proativa e da ação concreta de cada parceiro.
+
+TIMI--NO.08, [2026.12.15 11:10]
+Espero que todos acolham 2027 com objetivos mais claros e uma atitude mais positiva!
+
+TIMI--NO.08, [2026.12.15 11:11]
+Por fim, peço a todos que estejam atentos às informações sobre a reunião do diretor-geral, organizem o seu tempo com antecedência e participem na reunião com atenção.
+
+TIMI--NO.08, [2026.12.15 11:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 11:11]
+📢 Aviso importante de reunião da TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá recompensas de USDT pela sorte durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e se informem uns aos outros junto dos membros das equipas, garantindo que a informação importante chegue atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de reputação deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se, efetivamente, não puderem participar por motivos de trabalho, familiares ou outros motivos importantes, informem antecipadamente o vosso gestor.
+
+TIMI--NO.08, [2026.12.15 11:12]
+[ Foto ]
+
+barata, [2026.12.15 11:22]
+Olá bom dia 😃
+
+Martins, [2026.12.15 11:22]
+bom dia
+
+Isabel Bernardo, [2026.12.15 11:22]
+Bom dia
+
+yuhri, [2026.12.15 11:22]
+👍🏻👍🏻👍🏻
+
+Lopo, [2026.12.15 11:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/baeb7914fbfb783de832943df24be84913b9d0271615ecdb554953355f4ea751.png)
+[Contexto 2](../../assets/originals/0619578abe45826479cfe1b0d2c2e91c41cf93cfdb17638f18f0dabc51c4cfa8.png)
+[Contexto 3](../../assets/originals/34ea564b52d74b00962b38a6619dcc2fe8d0898c7f8875d39e8e9a9e2b062f27.png)
+[Contexto 4](../../assets/originals/1750750c635f0645be028871d9a781e4b7764342aa84d7b19190ea28c5234052.png)
+[Contexto 5](../../assets/originals/cd4bf4bd183a55a658bb5481770314d1224f6a91b773c94a4005c5f536521d6c.png)
+[Contexto 6](../../assets/originals/70d7a51ce478aaa6b351003437397133ff4d0d1864b9db8f13dcd1cc06a13987.png)
+[Contexto 7](../../assets/originals/6dd89ee06f586c89c8683c3b9de00af68a026032559b92ff4a379c8442498677.png)
+[Contexto 8](../../assets/originals/7f02401068a3d528aa3db6b498f6146990245420739fdcd1753810be191827d5.png)
+
