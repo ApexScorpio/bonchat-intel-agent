@@ -8525,3 +8525,200 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/74a75e1dd42be722a8bdd753ffdcc28c2b0c74b224e05e9be9618695bab01cd0.png)
 [Contexto 8](../../assets/originals/d911d25ebc92fecce01eb9220521832a5cca7fe337057637f0118b58b08cae4f.png)
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/8dc69677a4f6a453e2424958f5dfe11f9b67d701ec5f317a6675608bcb6203de.png)
+
+```text
+Regina Marcelo, [2026.12.15 20:58]
+[ Foto ]
+
+joao pedro, [2026.12.15 20:58]
+boa noite
+
+Theodore, [2026.12.15 20:58]
+[ Foto ]
+
+Gualter, [2026.12.15 20:58]
+Presente
+
+nuñez, [2026.12.15 20:58]
+presente
+
+Rodrigues, [2026.12.15 20:58]
+boa noite
+
+Antonio, [2026.12.15 20:58]
+Hey
+
+Sandra de Sá Pereira, [2026.12.15 20:58]
+[ Foto ]
+
+Juvenil, [2026.12.15 20:58]
+boa noite
+
+Diego, [2026.12.15 20:58]
+boa noite presente
+
+Elena Sirbu, [2026.12.15 20:58]
+[ Foto ]
+
+Cristiano Silva, [2026.12.15 20:58]
+boa noite
+
+Mónica Pinheiro, [2026.12.15 20:58]
+boa noite Theodore presente na reunião
+
+Eliete, [2026.12.15 20:58]
+boa noite
+
+Paula Duarte, [2026.12.15 20:58]
+Boa noite
+
+Neves, [2026.12.15 20:58]
+Presente
+
+Joana, [2026.12.15 20:58]
+presente
+
+Cristiano Silva, [2026.12.15 20:58]
+presente
+
+Maria jose, [2026.12.15 20:58]
+presente
+
+Mena, [2026.12.15 20:58]
+Olá boa noite a todos
+
+Ana Mar, [2026.12.15 20:59]
+[ Foto ]
+
+Ricardo, [2026.12.15 20:59]
+Boas
+
+Hugo, [2026.12.15 20:59]
+presente
+
+Nadia Silva, [2026.12.15 20:59]
+presente
+
+Costa, [2026.12.15 20:59]
+Boa noite a todos
+
+alan, [2026.12.15 20:59]
+boa noite pessoal
+
+Fernando, [2026.12.15 20:59]
+[ Foto ]
+
+Inês Duarte, [2026.12.15 20:59]
+Boa noite
+
+Laura, [2026.12.15 20:59]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d911d25ebc92fecce01eb9220521832a5cca7fe337057637f0118b58b08cae4f.png)
+[Contexto 2](../../assets/originals/f97ef555144399fa9a68cfd6b556e227e858b9c7d5ddae88d1a5a0c7ca55c6af.png)
+[Contexto 3](../../assets/originals/118d5ccd26559c14896b26ce4b377e68c6ba6e881144bd444b881e53b9dac7af.png)
+[Contexto 4](../../assets/originals/97cfcb3eba35c891966b20edc4e0c611213167e36b118efb587ffa1afa1cf98f.png)
+[Contexto 5](../../assets/originals/3bd0c057fec5e6595a625a865e332ab66d08b3dfb9b6755da3ce4175a031b1da.png)
+[Contexto 6](../../assets/originals/1749b6390b5cfafc71ab81170a29fe6131a5c8f1bac3c10dcb56ddd9419df1f4.png)
+[Contexto 7](../../assets/originals/089a0c5e5cab5be759c022f65fb8b48a1cfd76ac1daed6f055543697edcf5793.png)
+[Contexto 8](../../assets/originals/8dc69677a4f6a453e2424958f5dfe11f9b67d701ec5f317a6675608bcb6203de.png)
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/108abdc71178af12850ae2f0dcc82573d26f3b45811d78d4aadb80bde4df23e4.png)
+
+```text
+Brito, [2026.12.15 20:57]
+[ Foto ]
+
+Anabela Maria, [2026.12.15 20:57]
+Boa noite
+
+Gênero da Cruz, [2026.12.15 20:57]
+presente
+
+mimi, [2026.12.15 20:57]
+[ Foto ]
+
+rodrigo nascimento, [2026.12.15 20:57]
+[ Foto ]
+
+abel, [2026.12.15 20:57]
+Boa noite entrei ontem e já coloquei o meu primeiro L1 uma T5 e hoje uma T4
+
+Igor, [2026.12.15 20:57]
+presente
+
+lucio, [2026.12.15 20:57]
+boa noite
+
+Nadia Silva, [2026.12.15 20:58]
+boa noite
+
+mimi, [2026.12.15 20:58]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.15 20:58]
+[ Foto ]
+
+Andreia B., [2026.12.15 20:58]
+[ Foto ]
+
+Xiomara, [2026.12.15 20:58]
+Hola 😗
+
+Luís, [2026.12.15 20:58]
+Presente
+
+abel, [2026.12.15 20:58]
+Estou contente com a TIMI
+
+mimi, [2026.12.15 20:58]
+[ Foto ]
+
+Theodore, [2026.12.15 20:58]
+👍👍👍👍Fizeste um ótimo trabalho.
+
+Rodrigues, [2026.12.15 20:58]
+presente
+
+Regina Marcelo, [2026.12.15 20:58]
+[ Foto ]
+
+joao pedro, [2026.12.15 20:58]
+boa noite
+
+Theodore, [2026.12.15 20:58]
+[ Foto ]
+
+Gualter, [2026.12.15 20:58]
+Presente
+
+nuñez, [2026.12.15 20:58]
+presente
+
+Rodrigues, [2026.12.15 20:58]
+boa noite
+
+Antonio, [2026.12.15 20:58]
+Hey
+
+Sandra de Sá Pereira, [2026.12.15 20:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74c15c4209a3c83ab315632ef1fc838d06bb852c877ce192a22276c8a0b5efb2.png)
+[Contexto 2](../../assets/originals/e994ddd2bb09c9ddb36fa64ccf56d64437d4f252584c2b3ebcf1594a3aafb6d5.png)
+[Contexto 3](../../assets/originals/a385cfb66fc080a5fb0eae458cc63cc1796a277cd955ad831b335dfc514e7c6a.png)
+[Contexto 4](../../assets/originals/c6415ad88f91a6a315512697676ba5b4174deae0a1b2cf113b569564da534fb6.png)
+[Contexto 5](../../assets/originals/bfab507b80589e2419afb5546817fdc9faf6f9a5bcd7b51462e00eaaec527711.png)
+[Contexto 6](../../assets/originals/84f17ebd66e40dbb69d2364b5450e8afa0e80e02a08bf84c82a8a053316cbf98.png)
+[Contexto 7](../../assets/originals/2babb172107e28ef4d65ecd1ecaa23081c2359df2db9f0b6939d9c7ea9e55888.png)
+[Contexto 8](../../assets/originals/108abdc71178af12850ae2f0dcc82573d26f3b45811d78d4aadb80bde4df23e4.png)
+
