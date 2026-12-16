@@ -13368,3 +13368,258 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/75272107c8c2fdd67ae2cc2e11e2d5b6e1af79727708775d10f7139b86f9c150.png)
 [Contexto 8](../../assets/originals/ee34f92ed2af6afed59cbaaa420353487fb346cfc9c7715618d7cdb57b9ec1c0.png)
 
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/c467ce7aaf613a5314601b2fcd55244981f3014d474b4242d4451b3c1a0a3622.png)
+
+```text
+Sol, [2026.12.15 10:38]
+[ Foto ]
+
+Paulo Jorge, [2026.12.15 10:39]
+bom dia
+
+Paulinho Couto, [2026.12.15 10:40]
+[ Vídeo ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:41]
+Bom Família TIMI!
+Sou novato na empresa, e comprei o dispositivo de T.03, e aderi a promoção de render em 3 dias o nível superior (T.04) estou muito feliz.
+
+Pedro, [2026.12.15 10:41]
+[ Foto ]
+
+Pedro, [2026.12.15 10:41]
+Olá a todos, sou o Pedro. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.15 10:41]
+[ Vídeo ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:43]
+[ Foto ]
+
+Helena, [2026.12.15 10:43]
+Agradeço novamente a todos os colegas que me ajudaram agora há pouco 🙏🏻🙏🏻
+
+SiriusBar, [2026.12.15 10:43]
+[ Foto ]
+
+cavalcante, [2026.12.15 10:44]
+Bom
+Dia
+
+sousa Pontes, [2026.12.15 10:44]
+Bom dia
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:44]
+Bom Família TIMI!
+Ayrton é o meu nome, Sou novato na empresa, e comprei o dispositivo de T.03, e aderi a promoção de render em 3 dias o nível superior (T.04) estou muito feliz.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee34f92ed2af6afed59cbaaa420353487fb346cfc9c7715618d7cdb57b9ec1c0.png)
+[Contexto 2](../../assets/originals/eee5660b1fd2cf6fe70e6270781d751761f2773bdd8f3d0fe3a383fd10153673.png)
+[Contexto 3](../../assets/originals/093921b707460929cfb8b868cf796320434bd40b9c1ba6f685ce9235a7f7ae69.png)
+[Contexto 4](../../assets/originals/b86ab1249ea324bdf63de1ae25e4e000c4437368c118006eb128b181a794e7a7.png)
+[Contexto 5](../../assets/originals/c703207f1cdad031582dafba5537926a047ca69fe7faea24c142092ce87354ad.png)
+[Contexto 6](../../assets/originals/190568b163ec4f3b6b1d78f406b1640c5d1aaaeeebce640e38521d650297e496.png)
+[Contexto 7](../../assets/originals/8234fc517ec9f9c4f89253b17d7207229817031b9cbe71d62e4638ebd9fc3297.png)
+[Contexto 8](../../assets/originals/c467ce7aaf613a5314601b2fcd55244981f3014d474b4242d4451b3c1a0a3622.png)
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/bc2cba9beef70821476bf1e9d0239d3abee53e7fff16aa84e16212ec57866d8a.png)
+
+```text
+TIMI--NO.08, [2026.12.15 10:33]
+🧑‍💼 Gestor de Mercado todos os dias das 10h00 às 23h00
+
+🛎 Equipa Oficial todos os dias das 10h00 às 23h00
+
+👩‍💻 Apoio ao Cliente TIMI online 24 horas por dia de segunda a domingo
+
+📲 Conta oficial da equipa no BonChat Administrator
+
+🌍 Conta do Representante Oficial Europeu da TIMI no BonChat Jonathan01
+
+Para garantir um ambiente tranquilo durante a noite o grupo permanecerá em silêncio Todas as interações e respostas serão retomadas às 10h00 do dia seguinte
+
+Segue-se a lista de links oficiais da TIMI
+
+Designação social TIMI Sharing Technology Co Ltd
+Designação abreviada TIMI
+
+Site oficial da TIMI https://timivav.com
+
+Site oficial de consulta da licença MSB dos Estados Unidos https://www.fincen.gov/msb-state-selector
+Número da empresa TIMI 31000310065469
+
+Site oficial de consulta do Governo do Estado da Califórnia dos Estados Unidos https://bizfileonline.sos.ca.gov/search/business
+
+Site oficial de consulta do Governo de Hong Kong https://www.e-services.cr.gov.hk/
+
+Pesquisa TIMI SHARING TECHNOLOGY CO LTD
+
+Parceria de publicidade exterior da TIMI https://tinyurl.com/TIMI-Outdoorda
+
+Centro de experiência presencial da TIMI https://tinyurl.com/TIMI-Experience-Center
+
+Lojas parceiras da TIMI https://timivav.com/#/news/newss
+
+TIMI PDF https://9847232.top/
+
+TIMI Antifraude https://timiim.com/
+
+TIMI A Voz Da Confiança https://timiuss.com
+
+Media oficial da TIMI X Twitter https://x.com/TIMISHARED?s=20
+
+YouTube oficial da TIMI www.youtube.com/@TIMI-y9y
+
+Pesquisa no Google TIMI Sharing Technology Co Ltd
+
+Helena, [2026.12.15 10:33]
+Agradeço a todos pela paciência na explicação vou aguardar com paciência para ver se recebo o levantamento esta noite
+
+Graciano, [2026.12.15 10:35]
+Excelente
+
+Rasaq, [2026.12.15 10:35]
+ola
+
+Sol, [2026.12.15 10:37]
+[ Foto ]
+
+Sol, [2026.12.15 10:38]
+[ Foto ]
+
+Paulo Jorge, [2026.12.15 10:39]
+bom dia
+
+Paulinho Couto, [2026.12.15 10:40]
+[ Vídeo ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:41]
+Bom Família TIMI!
+Sou novato na empresa, e comprei o dispositivo de T.03, e aderi a promoção de render em 3 dias o nível superior (T.04) estou muito feliz.
+
+Pedro, [2026.12.15 10:41]
+[ Foto ]
+
+Pedro, [2026.12.15 10:41]
+Olá a todos, sou o Pedro. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c467ce7aaf613a5314601b2fcd55244981f3014d474b4242d4451b3c1a0a3622.png)
+[Contexto 2](../../assets/originals/4c1196650c6e9ab1cd92b64ba827c0afc76eb11fcd140734997c3d0a7ba82f66.png)
+[Contexto 3](../../assets/originals/134c13593284be67f73d94ec47a144fe8a6e19857c6744fd65b1dfc029aa2339.png)
+[Contexto 4](../../assets/originals/67f82b24f9384ffad579bbb58e955180b4ea81f1990e0d196b3c219d9e850255.png)
+[Contexto 5](../../assets/originals/ded5843c6e490794c10c2ceb7bf7ae463b780ca16f0ee8ca32e0d89b032d2e64.png)
+[Contexto 6](../../assets/originals/ccbc7bb9013462544213ca4a1f23016b4cf5394fb7aad150462764da4d6183ab.png)
+[Contexto 7](../../assets/originals/9c71eff4e06e24339f92adac1d97565538672ca10630e5fa0eef8d4bdd789ec1.png)
+[Contexto 8](../../assets/originals/bc2cba9beef70821476bf1e9d0239d3abee53e7fff16aa84e16212ec57866d8a.png)
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/3fc7e440b4ea395abe815adf22f9822da8296e4dd43269707d706d0d2fa0c837.png)
+
+```text
+Paulinho Couto, [2026.12.15 10:28]
+[ Vídeo ]
+
+Filipa, [2026.12.15 10:28]
+[ Foto ]
+
+Filipa, [2026.12.15 10:30]
+Também já sou parceiro oficial TIMI e estou a gerar rendimentos no TIMI. Para já, vou usufruir dos 5 dias de rendimentos do dispositivo T5 — este também é um benefício que tenho.
+
+Helena, [2026.12.15 10:31]
+Então vou receber o pagamento hoje à noite na hora certa certo
+
+TIMI, [2026.12.15 10:31]
+[ Vídeo ]
+
+Túlio Vaz, [2026.12.15 10:32]
+Sim não se preocupe vai receber o seu levantamento hoje à noite depois das 22 horas a TIMI nunca atrasa o levantamento de ninguém chega sempre a horas
+
+TIMI--NO.08, [2026.12.15 10:33]
+🧑‍💼 Gestor de Mercado todos os dias das 10h00 às 23h00
+
+🛎 Equipa Oficial todos os dias das 10h00 às 23h00
+
+👩‍💻 Apoio ao Cliente TIMI online 24 horas por dia de segunda a domingo
+
+📲 Conta oficial da equipa no BonChat Administrator
+
+🌍 Conta do Representante Oficial Europeu da TIMI no BonChat Jonathan01
+
+Para garantir um ambiente tranquilo durante a noite o grupo permanecerá em silêncio Todas as interações e respostas serão retomadas às 10h00 do dia seguinte
+
+Segue-se a lista de links oficiais da TIMI
+
+Designação social TIMI Sharing Technology Co Ltd
+Designação abreviada TIMI
+
+Site oficial da TIMI https://timivav.com
+
+Site oficial de consulta da licença MSB dos Estados Unidos https://www.fincen.gov/msb-state-selector
+Número da empresa TIMI 31000310065469
+
+Site oficial de consulta do Governo do Estado da Califórnia dos Estados Unidos https://bizfileonline.sos.ca.gov/search/business
+
+Site oficial de consulta do Governo de Hong Kong https://www.e-services.cr.gov.hk/
+
+Pesquisa TIMI SHARING TECHNOLOGY CO LTD
+
+Parceria de publicidade exterior da TIMI https://tinyurl.com/TIMI-Outdoorda
+
+Centro de experiência presencial da TIMI https://tinyurl.com/TIMI-Experience-Center
+
+Lojas parceiras da TIMI https://timivav.com/#/news/newss
+
+TIMI PDF https://9847232.top/
+
+TIMI Antifraude https://timiim.com/
+
+TIMI A Voz Da Confiança https://timiuss.com
+
+Media oficial da TIMI X Twitter https://x.com/TIMISHARED?s=20
+
+YouTube oficial da TIMI www.youtube.com/@TIMI-y9y
+
+Pesquisa no Google TIMI Sharing Technology Co Ltd
+
+Helena, [2026.12.15 10:33]
+Agradeço a todos pela paciência na explicação vou aguardar com paciência para ver se recebo o levantamento esta noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc2cba9beef70821476bf1e9d0239d3abee53e7fff16aa84e16212ec57866d8a.png)
+[Contexto 2](../../assets/originals/aeebc8946a7d09b68cd1ff3d80cf9ea85cc9db78943eee803338d3cd42e641c7.png)
+[Contexto 3](../../assets/originals/97dc4f8e3268be748db9c30e7b1d48a5ea0b19235172e18346b8a2a046949176.png)
+[Contexto 4](../../assets/originals/5f1775d4cbc9929cae8aae817de4fda8beed604d034511b921af36d8adb21c21.png)
+[Contexto 5](../../assets/originals/35937be08bddd20c63d5bd184b8b081edfda641a8c1be102f27a48db19a5d871.png)
+[Contexto 6](../../assets/originals/9997ea6420c3a547a96c1629a872d0ef888f090a95493d69cbbc19b601ee2265.png)
+[Contexto 7](../../assets/originals/ae4738d28d596c783782bd0ad9a324552fda054307bba800f4589bc94ff155e6.png)
+[Contexto 8](../../assets/originals/3fc7e440b4ea395abe815adf22f9822da8296e4dd43269707d706d0d2fa0c837.png)
+
