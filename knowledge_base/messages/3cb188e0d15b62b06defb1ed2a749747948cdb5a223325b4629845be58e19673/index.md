@@ -11253,3 +11253,230 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/927ce7419f53cfd10510f3eb759f817f8c0026608157ce7c2356f901c2c11e6f.png)
 [Contexto 8](../../assets/originals/f4268968ccc949cb08e371740709e34735d53bee257639c67445440116b15280.png)
 
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/7ba89464996b6b11d368b65635e2895a6ec2debe1da6c39ac103f41ae6e882e9.png)
+
+```text
+TIMI, [2026.12.15 14:35]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+Manuel, [2026.12.15 14:36]
+[ Foto ]
+
+Manuel, [2026.12.15 14:37]
+Obrigado ao meu amigo Luís por me ter convidado a juntar-me ao TIMI como parceiro. Também usufruí de 5 dias de rendimentos do dispositivo T5, o que também dá algumas centenas de USDT de rendimento.
+
+Alice, [2026.12.15 14:55]
+[ Foto ]
+
+Rhayssa, [2026.12.15 15:01]
+[ Foto ]
+
+Andre, [2026.12.15 15:10]
+[ Foto ]
+
+Andre, [2026.12.15 15:10]
+carregador top trocado pelos pontos
+
+Andre, [2026.12.15 15:11]
+a minha primeira troca de pontos
+
+TIMI, [2026.12.15 15:20]
+[ Vídeo ]
+
+TIMI, [2026.12.15 15:20]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+Olivia, [2026.12.15 15:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4268968ccc949cb08e371740709e34735d53bee257639c67445440116b15280.png)
+[Contexto 2](../../assets/originals/bdaf38c2d6dbc8c2a59e7a261e66dc98188b83d2f89e8b2a1ac95e0c1a3a3117.png)
+[Contexto 3](../../assets/originals/a11cd42e840f0de05b1d5c5bce2c9f72d96c465dcc8a7ea2b03a6ac19b6b3c6f.png)
+[Contexto 4](../../assets/originals/8acdab57fb31c162aed181c5856777cb3947a3c0723ded03e3d4168417afe254.png)
+[Contexto 5](../../assets/originals/7da5839e0fb6f8b23021a1fa405dd632f564bd58bab4dfffe7e51cce88c4e614.png)
+[Contexto 6](../../assets/originals/cc26fd95166cf76557e97eeb22109ca793b1861ad6d73cee76594704c7cd42bc.png)
+[Contexto 7](../../assets/originals/dfa14225cfbd635d276c93346935a19d1b070cc82478d3e8043ad92f9b575956.png)
+[Contexto 8](../../assets/originals/7ba89464996b6b11d368b65635e2895a6ec2debe1da6c39ac103f41ae6e882e9.png)
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/31aae59f16d5a3608f82dbf09a83ec61216393e2506cf78c1fcb43e3d49bad36.png)
+
+```text
+Sílvia Diogo, [2026.12.15 14:17]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+TIMI, [2026.12.15 14:18]
+[ Foto ]
+
+TIMI, [2026.12.15 14:18]
+🎉 A Cléria, agente de nível 3 da região de Bragança, organizou com sucesso uma reunião de equipa, com a participação ativa de mais de 40 parceiros no local!
+
+Isto não só demonstra a excelente capacidade de organização da Cléria, como também reflete a boa coesão da equipa!
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação, e impulsionem o crescimento conjunto da equipa. 👏💪
+
+TIMI, [2026.12.15 14:22]
+[ Vídeo ]
+
+TIMI, [2026.12.15 14:22]
+🎉🎉🎉Se algum amigo vosso quiser juntar-se à TIMI, mas atualmente não tiver fundos disponíveis, podem ir ao Centro de Experiência TIMI. Atualmente há 3 centros de experiência que podem ajudar a resolver o problema dos fundos; podem ir ao centro de experiência para saber mais.
+
+Região: Portimão — Rui
+Endereço no Google: https://share.google/Y0omrjO8O9a2Gn6VA
+
+Região: Sintra — Aline
+Endereço no Google: https://maps.app.goo.gl/1MBAchDaQ8esBuHT8?g_st=ac
+
+Região: Lisboa — Fernando
+Endereço: R. Amélia Rey Colaço 50C, 2790-017 Carnaxide
+Endereço no Google: https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Pinhal Novo — João
+Endereço detalhado: Rua Manuel Maria Barbosa du Bocage N.º 37 - Pinhal Novo
+Endereço no Google: https://maps.app.goo.gl/7mKrHBhPy7dxuufp6?g_st=ic
+
+silva, [2026.12.15 14:26]
+Boa tarde
+
+Luís, [2026.12.15 14:34]
+[ Foto ]
+
+Luís, [2026.12.15 14:35]
+Olá a todos, sou o Luís. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.15 14:35]
+[ Vídeo ]
+
+TIMI, [2026.12.15 14:35]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+Manuel, [2026.12.15 14:36]
+[ Foto ]
+
+Manuel, [2026.12.15 14:37]
+Obrigado ao meu amigo Luís por me ter convidado a juntar-me ao TIMI como parceiro. Também usufruí de 5 dias de rendimentos do dispositivo T5, o que também dá algumas centenas de USDT de rendimento.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05d0d1db1fedc53afc51c7d13bfb0cc2b3334059901ab82a211d867f7ec5f329.png)
+[Contexto 2](../../assets/originals/8cc416b5958ac7489ed3c9075e09429523a8d07409ba976695637c200a108dc0.png)
+[Contexto 3](../../assets/originals/dd674009e5eb277f68e076c3b819fdf9d05102266a24cd8fe67b394a06001a68.png)
+[Contexto 4](../../assets/originals/639d698733c3a78b4d4f6db6dee6e6104ab6e34533178a1d2434ea57315b0580.png)
+[Contexto 5](../../assets/originals/552c204637e4625b9a9343d54575e16533281e1bdd7093c7a7f60ed0b2a51d52.png)
+[Contexto 6](../../assets/originals/38e64384b62cbcace9a1e8cde8af5e963748182c3b121715ee96b6c68a325372.png)
+[Contexto 7](../../assets/originals/c9b78b49ec36bc160f91af5cb8fe826f667ef0473a0046186df041b13e9473e8.png)
+[Contexto 8](../../assets/originals/31aae59f16d5a3608f82dbf09a83ec61216393e2506cf78c1fcb43e3d49bad36.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/5952eea06336c9f012acfc5f8161c894649b15521b7d3e9e636923081f9bb91b.png)
+
+```text
+Frank, [2026.12.15 13:30]
+meus parabéns 👏👏👏
+
+Sílvia Diogo, [2026.12.15 13:30]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 13:30]
+🚀🚀🚀O excelente agente Paulo partilha consigo o facto de já ter acumulado mais de 10000 USDT de rendimento desde que se juntou à TIMI. Podem aprender com a forma como ele ganha rendimento.
+
+castelejo, [2026.12.15 13:34]
+boa tarde a todos
+
+Bob, [2026.12.15 13:39]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Bob, [2026.12.15 13:40]
+As vagas de hoje ao meio-dia já terminaram. Podem preparar os fundos e aguardar hoje às 20h00 para voltar a participar na compra.
+
+Os ténis de desporto com benefícios da loja TIMI têm apenas as últimas 200 vagas. Não percam a oportunidade.
+
+TIMI, [2026.12.15 13:56]
+[ Vídeo ]
+
+TIMI, [2026.12.15 13:56]
+🎉 Boas notícias! Boas notícias! Boas notícias!
+
+Os capacetes de ciclismo TIMI já estão oficialmente à venda em loja física! 🚴
+
+📍 Endereço da loja física: R. Dr. Quina Ferreira, 3850-273 Albergaria-a-Velha
+
+Endereço Google: https://maps.app.goo.gl/HU6DWc9aveRqGSTaA?g_st=atm
+
+Convidamos os parceiros interessados a visitar a loja física para conhecer e comprar. Use o capacete corretamente para pedalar com mais tranquilidade!
+
+Sílvia Diogo, [2026.12.15 14:17]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 14:17]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+TIMI, [2026.12.15 14:18]
+[ Foto ]
+
+TIMI, [2026.12.15 14:18]
+🎉 A Cléria, agente de nível 3 da região de Bragança, organizou com sucesso uma reunião de equipa, com a participação ativa de mais de 40 parceiros no local!
+
+Isto não só demonstra a excelente capacidade de organização da Cléria, como também reflete a boa coesão da equipa!
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação, e impulsionem o crescimento conjunto da equipa. 👏💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31aae59f16d5a3608f82dbf09a83ec61216393e2506cf78c1fcb43e3d49bad36.png)
+[Contexto 2](../../assets/originals/de7cf7a32aec6a91438d68454ff475359fff5d21fd9ee5482b6b3ab29dc063c1.png)
+[Contexto 3](../../assets/originals/be7dbbf44b668160fc921b75876faa72e4786c716b3fe3eb52e38a303db4efa4.png)
+[Contexto 4](../../assets/originals/9915ee0fb03ef5ac38c3b1fa241b603b07087789fff53d0cf25b2b11ff97ffd2.png)
+[Contexto 5](../../assets/originals/40c47b0bea36138609805679bb7617256248320646d6b25a797ca48f76af3ed9.png)
+[Contexto 6](../../assets/originals/cc6670df65fc3dbd9b875191c060128c2fafe35b613ba29d60917133ae65b60b.png)
+[Contexto 7](../../assets/originals/57c8dcd723da23ed9036ac393fc91db448473b9f67c7d9bef5cf1f21830fc389.png)
+[Contexto 8](../../assets/originals/5952eea06336c9f012acfc5f8161c894649b15521b7d3e9e636923081f9bb91b.png)
+
