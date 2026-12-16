@@ -440,3 +440,9 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1902929b75b9103ed64e3014ca70fabe876d02136db7848cf96ffd2847bd87b8.png)
 [Contexto 8](../../assets/originals/31f1f369405ae6ca255a1a0569e2db65a37c498ae19dab1d6780f0e7988deb7d.png)
 
+## Cartões de contacto guardados como imagem
+
+Exceção autorizada: o BonChat não inclui estes cartões no texto copiado. As restantes mensagens estão copiadas; o cartão fica na imagem abaixo. Não se apresenta texto gerado como conteúdo do clipboard.
+
+[Cartão de contacto — imagem](../../assets/originals/20598f9fbedf5c8a36f7b8c1e0f9065b72526a0acbeb62b4e0b810d6fd0790a0.png)
+
