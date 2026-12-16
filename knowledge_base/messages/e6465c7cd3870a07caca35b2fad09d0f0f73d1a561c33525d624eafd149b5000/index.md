@@ -560,3 +560,76 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/556f3246e012b1007b54517603456bcbed1aa629cbff5b982c7594315242cbe7.png)
 [Contexto 8](../../assets/originals/503d4042ad722f5c59ac34411cabd300eb8d288ab799cd402e502c4af9d38032.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/1fbbd47f6b989eca247402c59c1e7e3133182ad05162c5601ab2952840d5d5b0.png)
+
+```text
+Alex, [2026.12.15 14:08]
+Olá a todos, sou o Alex.
+
+Hoje recrutei com sucesso o 5.º membro e subi a SS Elite!
+
+Já recebi 1000 USDT de recompensa do plano de crescimento SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa SS Elite.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigado à minha convidadora Ana e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+TIMI, [2026.12.15 14:18]
+[ Foto ]
+
+TIMI, [2026.12.15 14:18]
+🎉 A Cléria, agente de nível 3 da região de Bragança, organizou com sucesso uma reunião de equipa, com a participação ativa de mais de 40 parceiros no local!
+
+Isto não só demonstra a excelente capacidade de organização da Cléria, como também reflete a boa coesão da equipa!
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação, e impulsionem o crescimento conjunto da equipa. 👏💪
+
+luis dias, [2026.12.15 14:58]
+Parabéns
+
+Nuno Afilhado, [2026.12.15 15:07]
+[ Foto ]
+
+Nuno Afilhado, [2026.12.15 15:07]
+Boa tarde pessoal a okx agora.pede isto
+
+Nuno Afilhado, [2026.12.15 15:07]
+[ Foto ]
+
+Nuno Afilhado, [2026.12.15 15:07]
+Qual carteira escolho?
+
+Nuno Afilhado, [2026.12.15 15:07]
+Alguém me consegue ajudar sff
+
+Sónia Leal assistente, [2026.12.15 15:10]
+Tem alguma wallet criada?
+
+Sónia Leal assistente, [2026.12.15 15:12]
+Vai levantar para que conta?
+
+jeff, [2026.12.15 15:22]
+Olá a todos! Sou a Jeferson.
+
+Hoje consegui ajudar o membro da minha equipa, Rosângela, a alcançar o nível de Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+
+jeff, [2026.12.15 15:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/503d4042ad722f5c59ac34411cabd300eb8d288ab799cd402e502c4af9d38032.png)
+[Contexto 2](../../assets/originals/8abc98a3fbad8c488c4abd37b681a9c35400603a77731f7856b424221a0e3b54.png)
+[Contexto 3](../../assets/originals/5a4cc4ecdb42115bc2c4c1d42b849ec00316a2954aceb93c4c0f16931fc93cbd.png)
+[Contexto 4](../../assets/originals/7df30096c55b4ece2e5d1aaf74c044b60684af6e76bc5e800bafa4412411c5e5.png)
+[Contexto 5](../../assets/originals/5827c7c3dc77bb5e19b521f2266d00e2dca08b184674f7d170b77a6bdba53848.png)
+[Contexto 6](../../assets/originals/d21a04d43a71b9d0e5467f4e517a716a5dad1ba062ac07ff102723493ec44e70.png)
+[Contexto 7](../../assets/originals/7f1a36614fea8e6193a837d698aef30948d85d4aed59a68bb3e3bfa04ae372cb.png)
+[Contexto 8](../../assets/originals/1fbbd47f6b989eca247402c59c1e7e3133182ad05162c5601ab2952840d5d5b0.png)
+
