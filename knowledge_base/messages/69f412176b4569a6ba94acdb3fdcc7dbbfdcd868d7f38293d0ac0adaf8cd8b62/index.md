@@ -9667,3 +9667,145 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2e352f416fdff3c357904b2e96ca27bbb97e729bd6a4729647a1f8ecdd72a894.png)
 [Contexto 8](../../assets/originals/2ed7183af6efd5e71aebf2dd1598710aae5984b06a4ccce965532c0f8aced03d.png)
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/19236c2b5e65ef22dea20d1fe984cc03d19cc62936403e73d91b28f876b0d4d6.png)
+
+```text
+Vanessa Cardoso, [2026.12.15 13:15]
+[ Foto ]
+
+Íris Fernandes, [2026.12.15 13:15]
+Obrigada pela reunião
+
+Ticiane, [2026.12.15 13:15]
+[ Foto ]
+
+Le, [2026.12.15 13:15]
+ok
+
+Niine, [2026.12.15 13:15]
+[ Foto ]
+
+Lara Carmo, [2026.12.15 13:15]
+[ Foto ]
+
+Edu, [2026.12.15 13:15]
+[ Foto ]
+
+mazoni, [2026.12.15 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d9746d4baff38d192d3ddf1345489f8407bb4b6ebd65c1bd4eca693ed8ba7cb9.png)
+[Contexto 2](../../assets/originals/72510aaed03ec0aea2e698e0ba4b01ed3babfb0f93df8b225f06bdfd9401c8aa.png)
+[Contexto 3](../../assets/originals/ed615cef055efe13aa14672b0fa7c5249cedcbd72f3b42dde6a4135736842e07.png)
+[Contexto 4](../../assets/originals/5517f62cb7a3593e4cc8b388793e5dc82487c10daa8771698ed0780bbba64027.png)
+[Contexto 5](../../assets/originals/56c4f15673bc68afd391ba5c03455a32e53f27a93326d29156d6d60d005ea4e8.png)
+[Contexto 6](../../assets/originals/7bf9ee53a171709f704e482a4d4a61328e9b00cacb02e8cb7673230a6ff7b556.png)
+[Contexto 7](../../assets/originals/6b1c63dd79f3f6517b7da4890fd7053b8896803d833b9b1722ac575112e935fa.png)
+[Contexto 8](../../assets/originals/5b9655977512df7c998858576656d8d4b59b525927147760ca6ed0bfaaa5f79c.png)
+[Contexto 9](../../assets/originals/19236c2b5e65ef22dea20d1fe984cc03d19cc62936403e73d91b28f876b0d4d6.png)
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/d0ab490a48598869b8801188320c60c45eea3aa97e56e5c0e95f4d79cd6e5f18.png)
+
+```text
+Ferr.:, [2026.12.15 13:15]
+Ok
+
+lauri, [2026.12.15 13:15]
+[ Foto ]
+
+herrera, [2026.12.15 13:15]
+ok
+
+vanessa, [2026.12.15 13:15]
+ok
+
+Pedro Tiago, [2026.12.15 13:15]
+[ Foto ]
+
+Tavares, [2026.12.15 13:15]
+[ Foto ]
+
+santos, [2026.12.15 13:15]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.15 13:15]
+[ Foto ]
+
+Íris Fernandes, [2026.12.15 13:15]
+Obrigada pela reunião
+
+Ticiane, [2026.12.15 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/19236c2b5e65ef22dea20d1fe984cc03d19cc62936403e73d91b28f876b0d4d6.png)
+[Contexto 2](../../assets/originals/e7e5e440813acc1aa6852f86b02726631d9cca0634c132d8cee8728b59bead98.png)
+[Contexto 3](../../assets/originals/a73c2ae34b8eeef03a3cfb1bc8543b5d1e980cd5e6a0280972581ed7de88ae9e.png)
+[Contexto 4](../../assets/originals/80cb65d7cf24975af12ef85f82a397018b08de8c07687b07aa977162f9186dcf.png)
+[Contexto 5](../../assets/originals/03e61c0425d27cb66c2e37e05bd164467e456e433bd0f002355898a8a51af2b8.png)
+[Contexto 6](../../assets/originals/68370a30409af7a853e3a0b6506ed14758230ad206140fee7e0c99adc7ff4bf9.png)
+[Contexto 7](../../assets/originals/e7277d22185807619ee2a3c616ee41f7ac61855319bd4ea6979a8007b84b187d.png)
+[Contexto 8](../../assets/originals/d0ab490a48598869b8801188320c60c45eea3aa97e56e5c0e95f4d79cd6e5f18.png)
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/c301faf8eebf20759d8d8aa0f95d87511dc9ff750d0e87ea78dc5b9ddf83dc10.png)
+
+```text
+Pedro Soares, [2026.12.15 13:15]
+[ Foto ]
+
+Erick, [2026.12.15 13:15]
+Feito com sucesso
+
+Diogo Salvado, [2026.12.15 13:15]
+DRIKAAAA
+
+irina, [2026.12.15 13:15]
+[ Foto ]
+
+Paula Ferreira, [2026.12.15 13:15]
+[ Foto ]
+
+Narciso, [2026.12.15 13:15]
+[ Foto ]
+
+steve, [2026.12.15 13:15]
+Ok
+
+Charlotte, [2026.12.15 13:15]
+Si vous avez déjà publié sur les réseaux sociaux, merci de partager la capture d'écran. Si vous n'avez pas encore publié sur les réseaux sociaux, nous espérons que vous pourrez continuer à le faire après la fin de l'interaction. Mais s'il vous plaît, n'envoyez pas seulement « OK » ni « Oui ». Nous comptons sur votre collaboration
+
+Ferr.:, [2026.12.15 13:15]
+Ok
+
+lauri, [2026.12.15 13:15]
+[ Foto ]
+
+herrera, [2026.12.15 13:15]
+ok
+
+vanessa, [2026.12.15 13:15]
+ok
+
+Pedro Tiago, [2026.12.15 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0ab490a48598869b8801188320c60c45eea3aa97e56e5c0e95f4d79cd6e5f18.png)
+[Contexto 2](../../assets/originals/a03aa03a623d7d0b6d7b1e51b7047b438bff952a06c58943a059fdb677d5927c.png)
+[Contexto 3](../../assets/originals/390442b23ce96496e074157a801e5b459b5eca5c578ff16f323528181a4b1978.png)
+[Contexto 4](../../assets/originals/6a9f86c7bcb64907c8aaa2d92507e6d2d77da10cb3b374ab360b65b3d0777e32.png)
+[Contexto 5](../../assets/originals/9ae7691f9cc83cbcc34f8de33c4a0e63ac7cce4abba19017dd0cbbb301f80e83.png)
+[Contexto 6](../../assets/originals/457719df6f3a2416b9606cf6dcd98afb8957a03e90a955b825d00b97ee1e3293.png)
+[Contexto 7](../../assets/originals/651c8d93fe999e33a1f3e41bb3817d2f467a722bfe5eee8fae08830550841313.png)
+[Contexto 8](../../assets/originals/c301faf8eebf20759d8d8aa0f95d87511dc9ff750d0e87ea78dc5b9ddf83dc10.png)
+
