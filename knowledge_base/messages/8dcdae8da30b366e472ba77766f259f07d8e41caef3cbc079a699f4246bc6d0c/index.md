@@ -4248,3 +4248,210 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cbe70cd2bca78f31ba45765c79a0a229a21b5da7052f21a13444c71ddae4cc6b.png)
 [Contexto 8](../../assets/originals/7ce99a9d174293b4cfa429164251f4d3fe4c1f6a21c61a46d428194f953a0b52.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/cfd7b61fdff0f5f1f65642e39aa00643d24447a9750ef43c55de4d347c26b166.png)
+
+```text
+correia, [2026.12.15 21:23]
+[ Foto ]
+
+Adaisa, [2026.12.15 21:23]
+ainda não
+
+Daniela, [2026.12.15 21:23]
+ok
+
+Ligia, [2026.12.15 21:23]
+ok
+
+Teresa, [2026.12.15 21:23]
+Olá a todos, sou a Teresa. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Osvaldo Neto, [2026.12.15 21:23]
+[ Foto ]
+
+Brice Cunha, [2026.12.15 21:23]
+Ainda não organizei.
+
+Pedro Santos, [2026.12.15 21:23]
+nos ja fizemos jantar
+
+Filipe, [2026.12.15 21:23]
+sim
+
+Jesselainy Quaresma, [2026.12.15 21:23]
+Ainda não
+
+Dias, [2026.12.15 21:23]
+vamos organizar
+
+Ilto, [2026.12.15 21:24]
+go go TIMI
+
+Joana, [2026.12.15 21:24]
+[ Foto ]
+
+Gustavo Gomes, [2026.12.15 21:24]
+[ Foto ]
+
+Edgar Afonso, [2026.12.15 21:24]
+vou deixar para dia 25
+
+Marcos, [2026.12.15 21:24]
+não
+
+Joana, [2026.12.15 21:24]
+[ Foto ]
+
+rodrigo nascimento, [2026.12.15 21:24]
+vou organizar
+
+Gustavo Gomes, [2026.12.15 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ce99a9d174293b4cfa429164251f4d3fe4c1f6a21c61a46d428194f953a0b52.png)
+[Contexto 2](../../assets/originals/7efa65d2656df3aafb3db16533c1131688b44a4f3ad26126d3d2037c6f2eb5f0.png)
+[Contexto 3](../../assets/originals/700907981a8778911ffd4b9591aebe3b171a3bf89f4118bd6266b8087b2a95be.png)
+[Contexto 4](../../assets/originals/ea858b733042b4c17625db63371e54cdc6cd62298671b020793fbd3843c5655a.png)
+[Contexto 5](../../assets/originals/54f5fa06314824fd95c8bbc728aa05009c8fa202983010d33c0d3f08b3d6a1e0.png)
+[Contexto 6](../../assets/originals/369f706f255c820262cdb58f177334387e641402028fbdf8e3ae0abec5fd8986.png)
+[Contexto 7](../../assets/originals/c04b54849c13cdcff01322a30ccbd00f51c2656d560a003bbc8e504c22b53d9b.png)
+[Contexto 8](../../assets/originals/cfd7b61fdff0f5f1f65642e39aa00643d24447a9750ef43c55de4d347c26b166.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/b4c9239a60b3f8bcd28f2f33ba481c62f78c32b00032abd5bdfde91a4f1d1654.png)
+
+```text
+Rodrigues, [2026.12.15 21:23]
+vou organizar
+
+Said Ali, [2026.12.15 21:23]
+Ainda não
+
+Luísa Montenegro, [2026.12.15 21:23]
+sim
+
+Mikail, [2026.12.15 21:23]
+ok
+
+carla, [2026.12.15 21:23]
+[ Vídeo ]
+
+Freitas, [2026.12.15 21:23]
+uns quantos
+
+Natalya 🌺, [2026.12.15 21:23]
+Ainda não
+
+melo, [2026.12.15 21:23]
+Meu segundo dia no time 🙌
+
+Ilto, [2026.12.15 21:23]
+ok
+
+Victor, [2026.12.15 21:23]
+ainda năo
+
+Mily, [2026.12.15 21:23]
+Ainda não
+
+Valentyna, [2026.12.15 21:23]
+ok
+
+Moraes, [2026.12.15 21:23]
+Vamos lá
+
+Rick, [2026.12.15 21:23]
+vou organizar
+
+mariana, [2026.12.15 21:23]
+ainda não
+
+Andreia Lima, [2026.12.15 21:23]
+Ainda não
+
+Reginaldo, [2026.12.15 21:23]
+Vou organizar
+
+Alessandra, [2026.12.15 21:23]
+eu ainda não
+
+Elly, [2026.12.15 21:23]
+ok
+
+Maksym, [2026.12.15 21:23]
+ok
+
+Alessandro, [2026.12.15 21:23]
+ok
+
+Marcelino, [2026.12.15 21:23]
+Ainda não organizei pous ainda não tenho verbas para tal
+
+iara isidro, [2026.12.15 21:23]
+ainda nao mas espero organizar este natal
+
+jociel soares, [2026.12.15 21:23]
+vou organizar  o meu
+
+Frank, [2026.12.15 21:23]
+vamos organizar um no dia 25
+
+Isabel, [2026.12.15 21:23]
+Não
+
+Sara Santos, [2026.12.15 21:23]
+vamos organizar isso
+
+nuñez, [2026.12.15 21:23]
+já voy organizar
+
+correia, [2026.12.15 21:23]
+[ Foto ]
+
+Adaisa, [2026.12.15 21:23]
+ainda não
+
+Daniela, [2026.12.15 21:23]
+ok
+
+Ligia, [2026.12.15 21:23]
+ok
+
+Teresa, [2026.12.15 21:23]
+Olá a todos, sou a Teresa. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Osvaldo Neto, [2026.12.15 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cfd7b61fdff0f5f1f65642e39aa00643d24447a9750ef43c55de4d347c26b166.png)
+[Contexto 2](../../assets/originals/0fd31568333a39ae27f6b2f9f1a60e9f45b2023ea82a6b7699a8438c195a4c43.png)
+[Contexto 3](../../assets/originals/6c187b2eb56fb16cdf4b5884bbddb3203f20f101e77605b27dccde05449ddb83.png)
+[Contexto 4](../../assets/originals/5391d3ce2e41885d76d89e0ed5320e50d32684b6719a8f92d7f893ce15601904.png)
+[Contexto 5](../../assets/originals/05411246e3f26ef41f59c0de4f66b63680b7d774d1d0dd0fd2cc384d17f3da69.png)
+[Contexto 6](../../assets/originals/c6809be25e6d1ce7c69e2f56efdfc4ac845a071ba9e49985f88155b7a4090459.png)
+[Contexto 7](../../assets/originals/bd6e8227304e0871f4b70c3775d6b867826044c05338d1de35e651a195d86f67.png)
+[Contexto 8](../../assets/originals/b4c9239a60b3f8bcd28f2f33ba481c62f78c32b00032abd5bdfde91a4f1d1654.png)
+
