@@ -450,3 +450,124 @@ Capturas adicionais deste lote:
 [Contexto 6](../../assets/originals/007d19c8eb8585ebcb1643e9d4b1cd41a7fced475cf7e866f20cf834d1d8c453.png)
 [Contexto 7](../../assets/originals/d74ce4a0497d4242a21121d13cd1a614de436581407ba0dabe016e0cadb4ed4a.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/00b4031215a75bb78593069aa30c4018fabd27a9f43d12caa330c74028040955.png)
+
+```text
+edmundosacuienga, [2026.12.15 21:55]
+[ Foto ]
+
+Andryu, [2026.12.15 21:55]
+[ Foto ]
+
+Hele, [2026.12.15 21:57]
+👍
+
+Túlio Vaz, [2026.12.15 21:57]
+Parabéns por ter convidado um amigo a comprar o equipamento T5 e assim ter recebido uma recompensa generosa 👏🏻👏🏻
+
+António, [2026.12.15 21:59]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.15 21:59]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.15 21:59]
+Obrigada pela recompensa
+
+Odália, [2026.12.15 22:01]
+Olá boa noite
+
+Andryu, [2026.12.15 22:02]
+olá a todos boa noite, sou o Andryu, acabei de convidar um amigo para se juntar ao TIMI.
+
+ele aproveitou a campanha que está tendo e iniciou com o equipamento T5 (2700 USDT).
+Com isso ele obteve acesso a 7 dias do equipamento T6 que equivale a: 121X7= 847 USDT
+Eu obtive: 405 USDT de comissão de recrutamento e agora com a campanha recebi mais 50% pela comissão de convite 202,5 USDT que totalizou num valor de 607,5 USDT
+
+Agradeço ao meu gestor Fabio pela ajuda e pelo Wando por ter me auxíliado no processo e agradeço a empresa TIMI pela oportunidade
+
+António, [2026.12.15 22:04]
+Olá a todos, sou o António. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+António, [2026.12.15 22:06]
+[ Foto ]
+
+António, [2026.12.15 22:06]
+O meu amigo já pode começar a usar o dispositivo T6 amanhã, e durante 7 dias consecutivos vai poder gerar os rendimentos do dispositivo T6.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d74ce4a0497d4242a21121d13cd1a614de436581407ba0dabe016e0cadb4ed4a.png)
+[Contexto 2](../../assets/originals/977cd8a35ef39d7edb63d4301c3b5511d4829ba724a988e1428269a4faa6d3be.png)
+[Contexto 3](../../assets/originals/3400bcb4f1a2dcfbdd9554e2230ad5e45fae1f309f86ef72d3fcf9bfc01bd4d6.png)
+[Contexto 4](../../assets/originals/11bfca50f50c24e6f23d3a0b11eca941bef169f2c1f20aa218dfcd54f4f0e6b4.png)
+[Contexto 5](../../assets/originals/8983ed57c72c81c7b101923ff2b2b997ef0042fe8f94d66c08d9c2d9ea8e772a.png)
+[Contexto 6](../../assets/originals/beb3bff753867cf16cd8b5e42e9f0e2f90a90b359102e6e92146f3ddff91b9fc.png)
+[Contexto 7](../../assets/originals/00b4031215a75bb78593069aa30c4018fabd27a9f43d12caa330c74028040955.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/311eb2f1fbec2187dcfb26158d40b62dc9419ebd4ce81847c5d8e0864bfbdc69.png)
+
+```text
+Alex Novais, [2026.12.15 21:48]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 21:48]
+Claro que sim desde que te esforces também podes alcançar o sucesso na TIMI 😜
+
+Vinicius rafael, [2026.12.15 21:49]
+boa tarde! alguém tem o código de agora?
+
+Vailavai, [2026.12.15 21:50]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 21:51]
+O código é divulgado todos os dias das 11 horas às 19 horas
+
+Cida, [2026.12.15 21:53]
+Boa noite
+
+Salvador, [2026.12.15 21:54]
+Pode partilhar a imagem com o horário de divulgação do código
+
+Paulinho Couto, [2026.12.15 21:54]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 21:54]
+Já analisei pode guardar
+
+edmundosacuienga, [2026.12.15 21:55]
+[ Foto ]
+
+Andryu, [2026.12.15 21:55]
+[ Foto ]
+
+Hele, [2026.12.15 21:57]
+👍
+
+Túlio Vaz, [2026.12.15 21:57]
+Parabéns por ter convidado um amigo a comprar o equipamento T5 e assim ter recebido uma recompensa generosa 👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/00b4031215a75bb78593069aa30c4018fabd27a9f43d12caa330c74028040955.png)
+[Contexto 2](../../assets/originals/acf7a719b76e47215805c3a316bb313bedd156202f2bcc60b62b742ce4b9f013.png)
+[Contexto 3](../../assets/originals/5ef997cac372bf5cfa9d76322c9afe31134221bb34694a7149faaf77b2fe201e.png)
+[Contexto 4](../../assets/originals/f58bfa530f046efb8728ced045352eaabbe2002352a28753c90b3f272440f28f.png)
+[Contexto 5](../../assets/originals/3bebe255ad6d290c18c14c850b18b9467f2a7daa85e6565cd0b130a289e3d4b6.png)
+[Contexto 6](../../assets/originals/4ac9d80e84446e3812785a6ee174bcca5688fd93fe4b67f21897c2ce189ec3af.png)
+[Contexto 7](../../assets/originals/6e8a898cbb76e881e0b93e02911bfd7d209b452b89e4c6ddba8e09ef3c39d3c3.png)
+[Contexto 8](../../assets/originals/8ec65a4ead2c323d6109f4e8c5faeff109207a2b79368c920f0d778ec4635e83.png)
+[Contexto 9](../../assets/originals/311eb2f1fbec2187dcfb26158d40b62dc9419ebd4ce81847c5d8e0864bfbdc69.png)
+
