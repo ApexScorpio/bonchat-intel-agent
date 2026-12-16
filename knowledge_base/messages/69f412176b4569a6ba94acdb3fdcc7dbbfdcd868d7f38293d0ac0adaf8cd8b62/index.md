@@ -8039,3 +8039,191 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4826d692883fa87ecda04d294cf641337f49dd606c5d5dd576012d79d7ce88bc.png)
 [Contexto 8](../../assets/originals/25ef41ff62d65ec2929cf21757cda97377b9320c2772145d4b02c655031d5077.png)
 
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/0dc0fb175c2d80f49e3be9abf3f50019802b959c51fcf5a15512a09e39ba8f4a.png)
+
+```text
+TIMI, [2026.12.15 13:56]
+[ Vídeo ]
+
+TIMI, [2026.12.15 13:56]
+🎉 Boas notícias! Boas notícias! Boas notícias!
+
+Os capacetes de ciclismo TIMI já estão oficialmente à venda em loja física! 🚴
+
+📍 Endereço da loja física: R. Dr. Quina Ferreira, 3850-273 Albergaria-a-Velha
+
+Endereço Google: https://maps.app.goo.gl/HU6DWc9aveRqGSTaA?g_st=atm
+
+Convidamos os parceiros interessados a visitar a loja física para conhecer e comprar. Use o capacete corretamente para pedalar com mais tranquilidade!
+
+Monteiro, [2026.12.15 13:57]
+🚲 Mobilidade verde, escolha TIMI!
+
+Escolha as bicicletas partilhadas TIMI e integre a proteção ambiental no dia a dia. Ao mesmo tempo que a deslocação é prática, a segurança também não pode ser negligenciada! Em cada viagem, use corretamente o capacete, verifique se está em bom estado e se está bem apertado, para acrescentar uma garantia de segurança a cada deslocação.
+
+💚 Mobilidade verde, começa na TIMI; condução segura, começa por usar corretamente o capacete!
+
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+
+Moacir_Teodoro, [2026.12.15 13:59]
+[ Foto ]
+
+Moacir_Teodoro, [2026.12.15 13:59]
+Obrigado Timi Volta Redonda !!! ao Alisson, Ramon e Felipe Santos. ótima equipa
+
+Suzana Alcantara, [2026.12.15 14:00]
+@Moacir_Teodoro Parabéns à sua equipa por ter adicionado um novo membro e por ter recebido uma comissão generosa 👏🏻👏🏻
+
+Mónica, [2026.12.15 14:00]
+[ Foto ]
+
+diego, [2026.12.15 14:02]
+[ Foto ]
+
+Rodrigo, [2026.12.15 14:03]
+Meu Deus esta comissão é tão generosa 😍👍🏻👍🏻
+
+Lucy MArie, [2026.12.15 14:06]
+Quando convidas um membro com equipamento T5 também podes receber esta generosa comissão de recrutamento
+
+Paulinho Couto, [2026.12.15 14:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a384962062d42f3dcf5d95e962bcf0e09962da51a42a5549f5a5f7291c3e6f6b.png)
+[Contexto 2](../../assets/originals/a4a28119552b2d4ad3f2b9af126828e9a870554d80e9b18087e87f64a3234a55.png)
+[Contexto 3](../../assets/originals/ba2fc7d4fb18f39d055e6bde8101b5b3015d1c9512a3f32fae41b5758fe6f324.png)
+[Contexto 4](../../assets/originals/08f9f480271db967acd394450615ac6873b59d06ccd5a5b94e242fec7e574883.png)
+[Contexto 5](../../assets/originals/55e8af73113e94def2117e1ec7ee47956de9974998a3273d6bdefd03c959564c.png)
+[Contexto 6](../../assets/originals/02d2ae932dea6d819f372886df5c2ec8d10e019fe71a0b0109b65d64fa432a43.png)
+[Contexto 7](../../assets/originals/a01d8ff552d2477cf768811bb1bd99a62cd21755987c5699f8c2bced0d3bc28d.png)
+[Contexto 8](../../assets/originals/0dc0fb175c2d80f49e3be9abf3f50019802b959c51fcf5a15512a09e39ba8f4a.png)
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/60b7a3a5f1cc598c5a6294ffcfc3b3b5e9c8ae45dc0b48f40b04e3312f3b6921.png)
+
+```text
+Monteiro, [2026.12.15 13:51]
+[ Foto ]
+
+Lazara Duarte, [2026.12.15 13:52]
+[ Foto ]
+
+Lazara Duarte, [2026.12.15 13:52]
+Obrigada Sr. THEODORE 🤑
+
+Rodrigo, [2026.12.15 13:53]
+O que é que fizeste para receber a recompensa de 10USDT
+
+TIMI--NO.08, [2026.12.15 13:56]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 13:56]
+🎉 A excelente agente Tanya, da região de Portimão, organizou com sucesso uma reunião presencial de equipa, com a participação ativa de um total de 200 parceiros!
+
+Isto não só demonstra a excelente capacidade de organização da Tanya, como também reflete a forte coesão da equipa! 👏
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação na equipa, cresçam juntos e criem em conjunto melhores resultados! 💪
+
+tinoco, [2026.12.15 13:56]
+[ Foto ]
+
+tinoco, [2026.12.15 13:56]
+Obrigado
+
+TIMI, [2026.12.15 13:56]
+[ Vídeo ]
+
+TIMI, [2026.12.15 13:56]
+🎉 Boas notícias! Boas notícias! Boas notícias!
+
+Os capacetes de ciclismo TIMI já estão oficialmente à venda em loja física! 🚴
+
+📍 Endereço da loja física: R. Dr. Quina Ferreira, 3850-273 Albergaria-a-Velha
+
+Endereço Google: https://maps.app.goo.gl/HU6DWc9aveRqGSTaA?g_st=atm
+
+Convidamos os parceiros interessados a visitar a loja física para conhecer e comprar. Use o capacete corretamente para pedalar com mais tranquilidade!
+
+Monteiro, [2026.12.15 13:57]
+🚲 Mobilidade verde, escolha TIMI!
+
+Escolha as bicicletas partilhadas TIMI e integre a proteção ambiental no dia a dia. Ao mesmo tempo que a deslocação é prática, a segurança também não pode ser negligenciada! Em cada viagem, use corretamente o capacete, verifique se está em bom estado e se está bem apertado, para acrescentar uma garantia de segurança a cada deslocação.
+
+💚 Mobilidade verde, começa na TIMI; condução segura, começa por usar corretamente o capacete!
+
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0dc0fb175c2d80f49e3be9abf3f50019802b959c51fcf5a15512a09e39ba8f4a.png)
+[Contexto 2](../../assets/originals/20a85e8e02f8864dff232144d68e60e09be53df6e3074fcc5d708fc912b21636.png)
+[Contexto 3](../../assets/originals/afb064ef97567bfbb8320be26a875a076c8701c859b508bd78347ea8511e44dc.png)
+[Contexto 4](../../assets/originals/10d9e00d49f56951067fd1a6b9e2ee5443a868d0c2e5b6ac3652cb146a6f8d88.png)
+[Contexto 5](../../assets/originals/4e6ed321ae6ab62466cc34467c4932b566fba1919a0949a2cf32f036097ccd64.png)
+[Contexto 6](../../assets/originals/82caaabccc96d19601c9fb04c2c6707f17fdf89047cacca8b4c08c8f601b527b.png)
+[Contexto 7](../../assets/originals/fa5d49ac7aee2f1e1d9faeb0312b7da73e84e9781978ca83812eca6db0ffea52.png)
+[Contexto 8](../../assets/originals/60b7a3a5f1cc598c5a6294ffcfc3b3b5e9c8ae45dc0b48f40b04e3312f3b6921.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/336978fa19f2284aa700df8628951ea79f6665156598a2123c4502e908a034b5.png)
+
+```text
+Monteiro, [2026.12.15 13:38]
+[ Foto ]
+
+Sofia, [2026.12.15 13:40]
+[ Foto ]
+
+Sofia, [2026.12.15 13:41]
+Olá a todos, sou a Sofia. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+nunes, [2026.12.15 13:42]
+Boa tarde família timi
+
+Sofia, [2026.12.15 13:46]
+[ Foto ]
+
+Sofia, [2026.12.15 13:47]
+O dispositivo T5 do meu amigo, às 19h00, assim que for ativado, já pode gerar rendimentos.
+
+Paulinho Couto, [2026.12.15 13:49]
+Sim é isso mesmo o período do código da manhã já terminou só resta esperar pelas 19 horas para a divulgação do novo código
+
+Monteiro, [2026.12.15 13:50]
+[ Foto ]
+
+Monteiro, [2026.12.15 13:51]
+[ Foto ]
+
+Lazara Duarte, [2026.12.15 13:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d992c7928a9734fbddc1adc7357dad1964ef1b1522636e3fd4255c23e6a934e0.png)
+[Contexto 2](../../assets/originals/435faae3f6f6c055f89770de114d16d359f70bd0d1b835b95527f22ff8837615.png)
+[Contexto 3](../../assets/originals/3e51c4f4f896a7bd6311e34ec55da74835be1a116de0e1b320df4a67af5dabc1.png)
+[Contexto 4](../../assets/originals/e15b1e41d3a419af5e15e1203564660f923d02e3e0dee4772c6131b28da0131e.png)
+[Contexto 5](../../assets/originals/ded365864d272cf46a14863d75729194185896009f93628e8798840c219ba07e.png)
+[Contexto 6](../../assets/originals/406b1b24b51987a68c9c06a4e2d8045046145e71a3c60a32f66d75c81ef69770.png)
+[Contexto 7](../../assets/originals/4f43e8351c4fb6c1a077089bc296ae9592be119c983a6b01278fe10c7207b15c.png)
+[Contexto 8](../../assets/originals/336978fa19f2284aa700df8628951ea79f6665156598a2123c4502e908a034b5.png)
+
