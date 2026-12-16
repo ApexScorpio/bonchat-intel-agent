@@ -155,3 +155,169 @@ Se realmente não puderem participar por motivos de trabalho, família ou outros
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/ff9e6e08a72ef657523a2df625e014bbbbd5e2a165fdf9bc2ceb58e82aeb1f03.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/8d18bba1e3d71227c0dcc1b18f3f01a52223d07662a40676723375da366f2129.png)
+
+```text
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+Theodore, [2026.12.15 23:57]
+[ Foto ]
+
+Theodore, [2026.12.15 23:57]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.15 23:58]
+[ Vídeo ]
+
+Theodore, [2026.12.15 23:58]
+[ Vídeo ]
+
+Theodore, [2026.12.15 23:58]
+Boa notícia! Já está disponível o bónus de Natal por tempo limitado! 🎄
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima.
+Por exemplo: comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente, informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Theodore, [2026.12.15 23:59]
+📢 Aviso importante de reunião TIMI
+
+Hora: 16 de dezembro (quarta-feira), às 20h00, hora de Portugal
+Formato: reunião online (TIMI-NO.08)
+Moderador: diretor-geral Jonathan
+
+Esta reunião é muito importante. Durante a reunião haverá sorteio de prémios em USDT.
+
+Pedimos a todos os parceiros que organizem o tempo com antecedência e informem os membros da equipa, para garantir que a informação chega a cada parceiro.
+
+De acordo com o regulamento de gestão da empresa, os parceiros que faltarem à reunião sem justificação terão 10 a 20 pontos de crédito deduzidos.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, contactem-me com antecedência.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff9e6e08a72ef657523a2df625e014bbbbd5e2a165fdf9bc2ceb58e82aeb1f03.png)
+[Contexto 2](../../assets/originals/02479f682d4dc7f8c4050c4d8d9950b7bdea812b19018fa1c9355799a3be1365.png)
+[Contexto 3](../../assets/originals/0245957f53ada70d095976e66e14b0957827af5056f3d7bcc3ce6d63d2c950e7.png)
+[Contexto 4](../../assets/originals/de2708ca82710bbdc90a4f9fa1899261380092120901ace2234e79c4ce9ecb1c.png)
+[Contexto 5](../../assets/originals/9d6f6222e9904e54728a68069abf0d68a49984e4bb1fe5b1001a745923934821.png)
+[Contexto 6](../../assets/originals/5e90c673097ac95cea5078132e895dad0faf9b022dd59e048c32405160588223.png)
+[Contexto 7](../../assets/originals/727f20f7a827adeb75398b8a43819cc206d8d780566392027f100c9895b58f65.png)
+[Contexto 8](../../assets/originals/8d18bba1e3d71227c0dcc1b18f3f01a52223d07662a40676723375da366f2129.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/7da002f0b4d59a34d9ab9dcd57afb09d45873d93fb2b2a81b513cf22b44de9ab.png)
+
+```text
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Sílvia Diogo, [2026.12.15 22:24]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 22:24]
+🎉 A excelente agente Tanya, da região de Portimão, organizou com sucesso uma reunião presencial de equipa, com a participação ativa de um total de 200 parceiros!
+
+Isto não só demonstra a excelente capacidade de organização da Tanya, como também reflete a forte coesão da equipa! 👏
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação na equipa, cresçam juntos e criem em conjunto melhores resultados! 💪
+
+João Montes, [2026.12.15 22:24]
+N mandaram o código é injusto
+
+Sílvia Diogo, [2026.12.15 22:26]
+está a falar do código de recompensa, certo?
+
+João Montes, [2026.12.15 22:26]
+Sim
+
+João Montes, [2026.12.15 22:26]
+Qual seria
+
+herik, [2026.12.15 22:26]
+Olá
+
+Sílvia Diogo, [2026.12.15 22:27]
+foi enviado pelo Theodore às 21:39
+
+Sílvia Diogo, [2026.12.15 22:29]
+689867 mas já esgotou
+
+João Montes, [2026.12.15 22:29]
+👍
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d18bba1e3d71227c0dcc1b18f3f01a52223d07662a40676723375da366f2129.png)
+[Contexto 2](../../assets/originals/9dcf2e33390cf54926af3a8bc101f2ecf795411aa12914abfa5f009a6682cc12.png)
+[Contexto 3](../../assets/originals/bf3545fee91311522df9b7f438505a468ff611fe910e668ada39e3deb5724adb.png)
+[Contexto 4](../../assets/originals/ce8573484370a7a49239bbee0205dad1104799049e7c917d7422df7af59878b8.png)
+[Contexto 5](../../assets/originals/c1a10c5aa7c60d6e6d340314dd9b89ef8e537e55ce735727af88614ee48ff643.png)
+[Contexto 6](../../assets/originals/c2ba3727d7256ca7239d0011e264f1b57cd632603dbbf0ca4822fd7d4f6359d3.png)
+[Contexto 7](../../assets/originals/267d7b0a28347b8dede246acc65004e7aa19d78f89633899ab2837b1ba69d50f.png)
+[Contexto 8](../../assets/originals/7da002f0b4d59a34d9ab9dcd57afb09d45873d93fb2b2a81b513cf22b44de9ab.png)
+
