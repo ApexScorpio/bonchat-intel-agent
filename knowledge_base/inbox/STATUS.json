@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T04:22:13.210693",
+  "at": "2026-12-16T04:22:32.378195",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -163,7 +163,11 @@
       "native_blocks": 53,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VISIBLE_SELECTION_INCOMPLETE"
+      "error_code": "BONCHAT_NATIVE_VISIBLE_SELECTION_INCOMPLETE",
+      "draft_exported": false,
+      "native_published": true,
+      "archive": "knowledge_base/messages/8dcdae8da30b366e472ba77766f259f07d8e41caef3cbc079a699f4246bc6d0c/index.md",
+      "remote_commit": "e2178813990305df0c8b4526523fa3a85e3ffd54"
     },
     "TIMI--NO.08": {
       "complete": true,
@@ -193,7 +197,8 @@
     "1fbbba5bfd91d8c93718235352da1633c36f00678c63793f950b4e83b55cad7b",
     "ca917f14ccb809cc010893c926ecc08b2cf817b731f726d1482bf9c9f341266e",
     "67455694086e0ef9c720e6d4ae8035c996dae078addb5bf9f7210852d1cc9f8e",
-    "e6465c7cd3870a07caca35b2fad09d0f0f73d1a561c33525d624eafd149b5000"
+    "e6465c7cd3870a07caca35b2fad09d0f0f73d1a561c33525d624eafd149b5000",
+    "8dcdae8da30b366e472ba77766f259f07d8e41caef3cbc079a699f4246bc6d0c"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -202,7 +207,7 @@
     "native_copy_seconds": 90.495,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 3907.766,
+    "elapsed_seconds": 3926.922,
     "native_batch_elapsed_seconds": 1099.979,
     "native_batch_views": 267,
     "native_batch_messages": 719
@@ -1633,13 +1638,7 @@
       "channel": "TIMI-68",
       "frames": 186,
       "captured_at": "2026-12-16T00:31:58.220781"
-    },
-    {
-      "scan_key": "8dcdae8da30b366e472ba77766f259f07d8e41caef3cbc079a699f4246bc6d0c",
-      "channel": "TIMI-68",
-      "frames": 371,
-      "captured_at": "2026-12-16T00:31:58.220781"
     }
   ],
-  "latest_native_commit": "76b396caf4db674cd49474c30e0b542a0d82cc4f"
+  "latest_native_commit": "e2178813990305df0c8b4526523fa3a85e3ffd54"
 }
