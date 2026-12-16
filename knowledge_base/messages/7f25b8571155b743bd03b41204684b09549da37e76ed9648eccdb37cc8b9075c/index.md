@@ -407,3 +407,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ef3e2e3594288f11d8d7b80928249f0956d65729aa99c509ece08d2106a7a3db.png)
 [Contexto 8](../../assets/originals/08a235122726d1dcf41bb080b472e9cda32a69af51f21746d1248edd9145d684.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/6ee537c19f5c5156411201fb2d9eb190add28f1195815ee84797a4b48b3b6011.png)
+
+```text
+Elisabete, [2026.12.15 20:18]
+[ Foto ]
+
+Fátima Pires, [2026.12.15 20:18]
+[ Foto ]
+
+Cristiana, [2026.12.15 20:18]
+[ Foto ]
+
+Vailavai, [2026.12.15 20:18]
+nao é 200 tem que ser o equipamento de 600 e é so fazer  depois o cdg 123456 ou outro que voce escolher
+
+Victor De Avila, [2026.12.15 20:19]
+Eu comprei pela primeira vez agora também, eles me pediram pra escolher um código e depois deu certo! Você pode colocar 123456 ou qualquer outro, você que escolhe! E depois precisa usar o mesmo código para confirmar
+
+Sara, [2026.12.15 20:19]
+Mas eu queria investir no de 200
+
+K Ferreira, [2026.12.15 20:21]
+Preciso de ajuda para investir por favor
+
+K Ferreira, [2026.12.15 20:21]
+[ Foto ]
+
+Débora, [2026.12.15 20:22]
+[ Foto ]
+
+Iulian ghet, [2026.12.15 20:22]
+ja acabou ?
+
+TIMI Mall — Administrador, [2026.12.15 20:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/08a235122726d1dcf41bb080b472e9cda32a69af51f21746d1248edd9145d684.png)
+[Contexto 2](../../assets/originals/04d97bb34e6cea1169fef486c683751b3eb884f15fc11b34c57ec1ca924a5df6.png)
+[Contexto 3](../../assets/originals/a9784180d9347f311b939df5c942b8cbb8eaae7d240916c365f207baa68d701d.png)
+[Contexto 4](../../assets/originals/403f7eac57184533eef45468499e2d193d5cbc88a96ed2e5171e1ce763e174fd.png)
+[Contexto 5](../../assets/originals/6baaebccd35ddfbada0e56d0317e33cf32e6744f65d05288e6e748c1049c5a7b.png)
+[Contexto 6](../../assets/originals/446fc7d2b857ec233a2dc1df6c8852b5848277786df3881d2ac248a8860d1499.png)
+[Contexto 7](../../assets/originals/f7d2f82fd897539a7ce5c291bcc3e03982d39451edc447df38a266fc2bc87f29.png)
+[Contexto 8](../../assets/originals/6ee537c19f5c5156411201fb2d9eb190add28f1195815ee84797a4b48b3b6011.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/3220cc84b642d63a3f282ee0cc4b97acb58499c9ed136b62fe570eab07277921.png)
+
+```text
+Eliete, [2026.12.15 20:15]
+boa noite
+
+Benedita, [2026.12.15 20:16]
+[ Foto ]
+
+Benedita, [2026.12.15 20:16]
+[ Foto ]
+
+Sandra Rodrigues, [2026.12.15 20:17]
+[ Foto ]
+
+Sandra Rodrigues, [2026.12.15 20:17]
+Olá boa noite acabei de fazer a minha compra
+
+Sara, [2026.12.15 20:17]
+É a primeira vez que estou a investir na timi mall
+
+Elisabete, [2026.12.15 20:18]
+[ Foto ]
+
+Fátima Pires, [2026.12.15 20:18]
+[ Foto ]
+
+Cristiana, [2026.12.15 20:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ee537c19f5c5156411201fb2d9eb190add28f1195815ee84797a4b48b3b6011.png)
+[Contexto 2](../../assets/originals/c0295d9cfc88b28b50ea3ff6e12d155d830b5320ff22304218b963612755aaaf.png)
+[Contexto 3](../../assets/originals/ae6291fb5123989e5576ab4efdf7ac9a46ac5251a73988d819041dcbb0ab801d.png)
+[Contexto 4](../../assets/originals/6915755407194f82d03a5f831c5f40d9040ab05c89428d659acd15fcd2c9e51f.png)
+[Contexto 5](../../assets/originals/64d8d123a1d43fa84001c39953c83c4959fc7f09638a2abf8cb17acd97b5dc74.png)
+[Contexto 6](../../assets/originals/98ea0d36637540941b9c10862c95c78ce98104e0319f5860f8ff581a1e1545f8.png)
+[Contexto 7](../../assets/originals/5aaa7a152e00087800bba63022bae85e0354db6abc44b61a4c69f5c09f3232e3.png)
+[Contexto 8](../../assets/originals/3220cc84b642d63a3f282ee0cc4b97acb58499c9ed136b62fe570eab07277921.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/1b7fe9847db544021eddaa2cd5f57a29114a41fd05436f4b7300e4217e87b8b7.png)
+
+```text
+Pedro, [2026.12.15 20:12]
+[ Foto ]
+
+Pedro, [2026.12.15 20:12]
+Comprei duas vezes. 😊😜
+
+Lopo, [2026.12.15 20:13]
+[ Foto ]
+
+Maria Esteves, [2026.12.15 20:13]
+Boa noite 🥱
+
+Victor De Avila, [2026.12.15 20:13]
+É só o problema do código? Você já comprou outros produtos ou é a primeira vez?
+
+Eliete, [2026.12.15 20:13]
+ola boa noite
+
+TIMI Mall — Administrador, [2026.12.15 20:13]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:13]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 83% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Vailavai, [2026.12.15 20:13]
+Na consegue porquê se ja tem o dinheiro na timi mall é so fazer a compra e por o codigo que escolheu ou este 123456
+
+Eunice, [2026.12.15 20:14]
+[ Foto ]
+
+Eliete, [2026.12.15 20:15]
+boa noite
+
+Benedita, [2026.12.15 20:16]
+[ Foto ]
+
+Benedita, [2026.12.15 20:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3220cc84b642d63a3f282ee0cc4b97acb58499c9ed136b62fe570eab07277921.png)
+[Contexto 2](../../assets/originals/6909da918c9f6b43654393c4edaed7d10e971afe7286d8e3d959426f9607cbfa.png)
+[Contexto 3](../../assets/originals/9242628c7c3c87a5ee5556d1de3f01b7fd63e1983a38f9e33a759bd7707630f5.png)
+[Contexto 4](../../assets/originals/1afd96057c962f9401b28463c20b2e8874f44188cbfba13da9bf21fe4f787830.png)
+[Contexto 5](../../assets/originals/7075ac90a22c652c866a401cba0ed715fa966e950b20ab8b53e68b4829dda6cc.png)
+[Contexto 6](../../assets/originals/bfc6ca551557896008c952c5f20540c7836cb2f86dfd3ba9dbc1481c0bfc8b48.png)
+[Contexto 7](../../assets/originals/c2db6b84605664ced5ec51d77fa4c3ea622e919491426c1029bcfc58a6fb15a9.png)
+[Contexto 8](../../assets/originals/1b7fe9847db544021eddaa2cd5f57a29114a41fd05436f4b7300e4217e87b8b7.png)
+
