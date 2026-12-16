@@ -9534,3 +9534,214 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f24066cd1eab661b280884470163c0a2cefa4005b5b3e3b91040c2c50d48c49e.png)
 [Contexto 8](../../assets/originals/44939c1eae7a526e1fcdc1b9f99f346d0325f4caedc4d5095f5e8b372a1fb1e5.png)
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/20537de62f3dc310a8b04d54f6fdbe355dc746e3bbc376deec8fd82f6370614d.png)
+
+```text
+Alice, [2026.12.15 20:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:05]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 31% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Hugo, [2026.12.15 20:06]
+boa noite
+
+Paulo, [2026.12.15 20:07]
+boa noite
+
+Diego, [2026.12.15 20:07]
+Boa noite
+
+maria quintinhas, [2026.12.15 20:07]
+.
+
+Luís, [2026.12.15 20:08]
+Boa noite
+
+Lisandrodasilva, [2026.12.15 20:08]
+boa noite
+
+Sílvia Diogo, [2026.12.15 20:08]
+📢 Aviso de reunião presencial da TIMI
+
+Caros parceiros, com o crescimento contínuo da TIMI no mercado português, cada vez mais gente nova começa a conhecer-nos e a juntar-se a nós.
+
+Convidar pessoas novas é só o primeiro passo, o mais importante é ajudá-las a perceber realmente o negócio, os produtos e o modelo de parceria da TIMI.
+
+Espero que as equipas organizem ativamente reuniões presenciais, para os novatos conhecerem a empresa cara a cara, trocarem ideias, tirarem dúvidas, e também para todos terem a oportunidade de partilhar experiências e aprender uns com os outros.
+
+📌 Quem quiser organizar uma reunião presencial pode contactar-me com antecedência. Ensino-vos a organizar a reunião e a preparar o conteúdo da apresentação, para vos ajudar a aprender aos poucos a organizar reuniões de forma autónoma.
+
+Primeiro aprendemos nós, para depois conseguirmos liderar a equipa e crescer juntos! 🤝🚀
+
+Sílvia Diogo, [2026.12.15 20:08]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 20:08]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 20:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/03d41ab3a0092c0220f5d747574a1495bdd599c80159ad9b1cab7c1cd76551ef.png)
+[Contexto 2](../../assets/originals/caed5ff5515138e09079e3178e98d46316cfd3d92463942065d6587477c096af.png)
+[Contexto 3](../../assets/originals/08f5869e1b2f62ab4542013240701f9902d1009ee27fe3f42b2825d3d68ba238.png)
+[Contexto 4](../../assets/originals/9a69f639a1d3a31caf9f94a7412e69deb22c0a7c9a47c59636fce4f3bbb6e319.png)
+[Contexto 5](../../assets/originals/1e1114a08b377476b977995122d767288e0cfc5b1ddc94638fb304623a23ad3b.png)
+[Contexto 6](../../assets/originals/7753064d99db9fff38dd16607a2e5d6b563d04f0b51d99698f658ab6b99376a0.png)
+[Contexto 7](../../assets/originals/5047b1884f41275185cdad7aae790931b6787dd2eb57811a997488b338fbc7d4.png)
+[Contexto 8](../../assets/originals/20537de62f3dc310a8b04d54f6fdbe355dc746e3bbc376deec8fd82f6370614d.png)
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/290cc8119653395b5fa042acf3857061aaf830d941b12f8a64f382a74f172a98.png)
+
+```text
+bruno, [2026.12.15 20:00]
+Boa noite
+
+benedito, [2026.12.15 20:01]
+boa noite
+
+Rodrigo M, [2026.12.15 20:01]
+boas
+
+Sílvia Diogo, [2026.12.15 20:01]
+[ Foto ]
+
+Carlos, [2026.12.15 20:02]
+[ Foto ]
+
+Carlos, [2026.12.15 20:02]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 20:03]
+Gratidão Sílvia.
+
+Thiago Madeira, [2026.12.15 20:03]
+Boa tarde
+
+Alice, [2026.12.15 20:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:05]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 31% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Hugo, [2026.12.15 20:06]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec77f4cfc4cd9d157d9517ce8099f3729173681a45daf27bc80d87db90777a84.png)
+[Contexto 2](../../assets/originals/0b6e70f93a08ce3e43512f1b7e94b86dd2ca1bf7cb30e09df86763964b092446.png)
+[Contexto 3](../../assets/originals/f5262203eb0e1251977fd5a00c5f5c0a6d395b5cada2640880c381fa377f67dd.png)
+[Contexto 4](../../assets/originals/7dab4aab5e7d6d3e440038a79b77801cd186724626982c6c98377f6644fb05dd.png)
+[Contexto 5](../../assets/originals/3c90322bff5284a35541a3934bd506ce8e1a61c96895c35213cdaf1d9333aa9b.png)
+[Contexto 6](../../assets/originals/732ac583f1fc5b612c0dab4242661e7a7e6416a61bf4d837dfc2129f09297beb.png)
+[Contexto 7](../../assets/originals/ff9f14d6046cb9c7abc22b2f57e2c051c14949cc924156fbf90977feb58e603b.png)
+[Contexto 8](../../assets/originals/290cc8119653395b5fa042acf3857061aaf830d941b12f8a64f382a74f172a98.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/03ac1585af53f5b0bb691432e15be8b58c57d0c98006242403669707a3cd825e.png)
+
+```text
+Francisco, [2026.12.15 19:45]
+Olá a todos, sou o Francisco. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI Mall — Administrador, [2026.12.15 19:50]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 10 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+Mih, [2026.12.15 19:50]
+Boa tarde
+
+Gênero da Cruz, [2026.12.15 19:51]
+boa noite pessoal Timi
+
+Guilherme silva, [2026.12.15 19:54]
+Boa noite
+
+Marta pereira, [2026.12.15 19:54]
+ola boa noite
+
+Boy on Fleek, [2026.12.15 19:55]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 19:55]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️ Faltam 5 minutos para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para não perderem a oportunidade.
+
+FabioPires, [2026.12.15 19:55]
+Boa noite
+
+iris, [2026.12.15 19:57]
+Boa noite
+
+benedito, [2026.12.15 19:57]
+boa noite
+
+Quaresma, [2026.12.15 19:58]
+boa noite
+
+TIMI Mall — Administrador, [2026.12.15 20:00]
+📌📌📌 Atenção, parceiros: a última ronda de compra dos produtos com benefícios da loja começou agora.
+
+Esta noite ainda há 200 vagas.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+bruno, [2026.12.15 20:00]
+Boa noite
+
+benedito, [2026.12.15 20:01]
+boa noite
+
+Rodrigo M, [2026.12.15 20:01]
+boas
+
+Sílvia Diogo, [2026.12.15 20:01]
+[ Foto ]
+
+Carlos, [2026.12.15 20:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/290cc8119653395b5fa042acf3857061aaf830d941b12f8a64f382a74f172a98.png)
+[Contexto 2](../../assets/originals/62ee1388f49700c3c4127e323c317921488742898840fca714af98f07c1caf4e.png)
+[Contexto 3](../../assets/originals/28bb1a102b0e29392fb828e201d3388a41e8a5d4cb92e1955cadcd77f47be285.png)
+[Contexto 4](../../assets/originals/152b5c1232d0926eeb0e2b4d5d3c651d3e4e8c51e4fe8227b38e5e4271f366ae.png)
+[Contexto 5](../../assets/originals/2fad886debbe109be664be21e8f8907713a531d43c51fe5ef5a58b621e49af68.png)
+[Contexto 6](../../assets/originals/dd57a357a866b9865ae8bcc7bb9bbd0b0491c036c1cff8e01559fd4326afc1d5.png)
+[Contexto 7](../../assets/originals/53737d27e50c0776ba7b5aba4ac435061a2d3acf5a7433d4ac44acdbdbb94907.png)
+[Contexto 8](../../assets/originals/03ac1585af53f5b0bb691432e15be8b58c57d0c98006242403669707a3cd825e.png)
+
