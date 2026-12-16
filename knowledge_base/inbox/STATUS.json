@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T09:53:25.258590",
+  "at": "2026-12-16T10:10:01.288221",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -244,7 +244,7 @@
       "native_blocks": 53,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_HISTORY_CAPTURE_FAILED",
+      "error_code": "BONCHAT_NATIVE_MOUSE_UNCONFIRMED",
       "draft_exported": false,
       "native_published": true,
       "archive": "knowledge_base/messages/8dcdae8da30b366e472ba77766f259f07d8e41caef3cbc079a699f4246bc6d0c/index.md",
@@ -267,30 +267,27 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_published",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "c63f72435393243a7f523a0ae22b7963e5d8319af1579d9f5f0d7e6d82a5d927",
     "0ef8f811f6f2ce65f1e09000f0b4fe63db8b1243d6d4299cc5c9a418bf256af5",
     "892531a969649e98e18a05f32fdbe9cf9f03c5867ae2f990d96e36e97495c762",
-    "ca917f14ccb809cc010893c926ecc08b2cf817b731f726d1482bf9c9f341266e",
-    "7f25b8571155b743bd03b41204684b09549da37e76ed9648eccdb37cc8b9075c",
-    "69f412176b4569a6ba94acdb3fdcc7dbbfdcd868d7f38293d0ac0adaf8cd8b62",
     "1fbbba5bfd91d8c93718235352da1633c36f00678c63793f950b4e83b55cad7b",
+    "ca917f14ccb809cc010893c926ecc08b2cf817b731f726d1482bf9c9f341266e",
     "67455694086e0ef9c720e6d4ae8035c996dae078addb5bf9f7210852d1cc9f8e",
-    "2f438514bbd36ad326089f501eb409ec5e51913c65ca740ed3d7cbc286070fe1"
+    "7f25b8571155b743bd03b41204684b09549da37e76ed9648eccdb37cc8b9075c",
+    "2f438514bbd36ad326089f501eb409ec5e51913c65ca740ed3d7cbc286070fe1",
+    "69f412176b4569a6ba94acdb3fdcc7dbbfdcd868d7f38293d0ac0adaf8cd8b62"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 6,
-    "native_copy_seconds": 9.169,
+    "native_copy_calls": 0,
+    "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 473.672,
-    "native_batch_elapsed_seconds": 128.393,
-    "native_batch_views": 41,
-    "native_batch_messages": 83
+    "elapsed_seconds": 688.25
   },
   "purpose": null,
   "scope_id": null,
@@ -1736,6 +1733,5 @@
       "frames": 371,
       "captured_at": "2026-12-16T00:31:58.220781"
     }
-  ],
-  "latest_native_commit": "b86eec140a24d1a49a5772da613c8f25e2d398e4"
+  ]
 }
