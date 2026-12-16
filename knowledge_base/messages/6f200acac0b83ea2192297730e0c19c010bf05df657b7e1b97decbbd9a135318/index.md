@@ -1941,3 +1941,205 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b3c7f5627682f03d11cd429a6b39c94567559051d6f821756b2262f8738b7a0f.png)
 [Contexto 8](../../assets/originals/9ace4514e2e63b571f935e04db7c824c442a5b9fedaab27094c9b13653576a29.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/7fe16ae34787a3cb004b0138e5c2d9fcfb312eeb6f45e010a278e43686f8ffac.png)
+
+```text
+paulo h, [2026.12.15 21:36]
+Se for tanajura é bom
+
+alan, [2026.12.15 21:36]
+SIIIM
+
+Bruno, [2026.12.15 21:36]
+sim
+
+Rui, [2026.12.15 21:36]
+obrigado
+
+Olivia, [2026.12.15 21:36]
+Estou agora com o meu amigo. Acabei de o ajudar a comprar o dispositivo T5. O meu amigo pode usufruir de 7 dias de rendimentos do dispositivo T6, e a minha recompensa também já está na minha conta TIMI.
+
+MNEVES, [2026.12.15 21:36]
+sim
+
+SiriusBar, [2026.12.15 21:36]
+[ Foto ]
+
+Vargas, [2026.12.15 21:36]
+sim
+
+Sónia Santos, [2026.12.15 21:36]
+obrigada pela reuniao
+
+paulo h, [2026.12.15 21:36]
+Fecha o grupo theodore
+
+Neves, [2026.12.15 21:36]
+Código theoforo
+
+Micaela, [2026.12.15 21:37]
+[ Foto ]
+
+Luciana Monteiro, [2026.12.15 21:37]
+😱😊😱😊😱
+
+kadu, [2026.12.15 21:37]
+Fecha
+
+Mendes, [2026.12.15 21:37]
+boa noite a todos 
+Deus abençoe
+
+paulo h, [2026.12.15 21:37]
+O povo que conversa kk
+
+michele, [2026.12.15 21:37]
+acaba pelo amor de Deus k k k
+
+Gustavo Gomes, [2026.12.15 21:37]
+kkkkk
+
+Guilherme, [2026.12.15 21:37]
+ur
+
+Diogo Castanheira, [2026.12.15 21:37]
+ok
+
+Salomé, [2026.12.15 21:37]
+[ Foto ]
+
+Olivia, [2026.12.15 21:37]
+[ Foto ]
+
+Guilherme, [2026.12.15 21:37]
+ur
+
+Rick, [2026.12.15 21:37]
+ué
+
+Olga, [2026.12.15 21:37]
+Obrigada pela reunião
+
+Fernando, [2026.12.15 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ace4514e2e63b571f935e04db7c824c442a5b9fedaab27094c9b13653576a29.png)
+[Contexto 2](../../assets/originals/2c5a5b29f8f6f0115f93477176057c0dd6d8adb782cfd849950833779ec9ee36.png)
+[Contexto 3](../../assets/originals/dcca1a379ceaf712edb21d8b7b028495e22fa0ae0a03dc0fc6e7340f08218009.png)
+[Contexto 4](../../assets/originals/07b275bb54cf0fc25afe4bd93d27fd9a1c9d16151fece9bb4f1718e7407c1145.png)
+[Contexto 5](../../assets/originals/635972aec476e55e399fbd72b3e2163740f4830244528911c93917a1e42c979a.png)
+[Contexto 6](../../assets/originals/6ad0e57b49166d389cd0f3990d81071aad2573a485c3b57188bb623163ba49d5.png)
+[Contexto 7](../../assets/originals/c794b08af39a70592938f2d2e1f4d77dd22a7f26500bbd9d49e4969ffd549090.png)
+[Contexto 8](../../assets/originals/7fe16ae34787a3cb004b0138e5c2d9fcfb312eeb6f45e010a278e43686f8ffac.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/aa133a3200dee94adcf3e4803b7a032c483730a61505f739dd5f6614a9c81040.png)
+
+```text
+Said Ali, [2026.12.15 21:35]
+Boa gastronomia 👌😊😋
+
+paulo h, [2026.12.15 21:35]
+Calango com tapioca
+
+Marta pereira, [2026.12.15 21:35]
+Obrigada
+
+seven, [2026.12.15 21:35]
+tem que exprimentar theodore é bom
+
+Micaela.Costa, [2026.12.15 21:35]
+tenho tantas fotos que não consigo encontrar as dos jantares. mas fiz alguns 🙂
+
+Jorgedias, [2026.12.15 21:35]
+🤣
+
+Vargas, [2026.12.15 21:35]
+👍🏻
+
+Xinha, [2026.12.15 21:36]
+😂😂😂😂😜
+
+Denis Cabral, [2026.12.15 21:36]
+[ Foto ]
+
+alan, [2026.12.15 21:36]
+CODIGUIIIN
+
+Tiago, [2026.12.15 21:36]
+kkk
+
+Anna Sofia, [2026.12.15 21:36]
+formiga frita
+
+João Montes, [2026.12.15 21:36]
+Excelente reunião obrigado 🙏🏻 Theodore
+
+Diogo Castanheira, [2026.12.15 21:36]
+baratinhas fritas...
+
+Alessandra, [2026.12.15 21:36]
+novo cardápio brasileiro que o governo propôs kkk
+
+Sonia, [2026.12.15 21:36]
+Que
+
+Alexandre, [2026.12.15 21:36]
+0k foi bom reunião de hoje ya Theodore
+
+SERGIOSILVA, [2026.12.15 21:36]
+😎
+
+Theodore, [2026.12.15 21:36]
+Já passaram cinco minutos? Há demasiadas mensagens, não consigo entrar.😄
+
+Miguel Libanio, [2026.12.15 21:36]
+😂😂😂
+
+Eduardo Viegas, [2026.12.15 21:36]
+Excelente reunião Theodore 🙏
+
+Jacyra Sebastião, [2026.12.15 21:36]
+Obrigada 
+Boa noite
+
+maria quintinhas, [2026.12.15 21:36]
+😂😂😂😂😂😂
+
+paulo h, [2026.12.15 21:36]
+Se for tanajura é bom
+
+alan, [2026.12.15 21:36]
+SIIIM
+
+Bruno, [2026.12.15 21:36]
+sim
+
+Rui, [2026.12.15 21:36]
+obrigado
+
+Olivia, [2026.12.15 21:36]
+Estou agora com o meu amigo. Acabei de o ajudar a comprar o dispositivo T5. O meu amigo pode usufruir de 7 dias de rendimentos do dispositivo T6, e a minha recompensa também já está na minha conta TIMI.
+
+MNEVES, [2026.12.15 21:36]
+sim
+
+SiriusBar, [2026.12.15 21:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7fe16ae34787a3cb004b0138e5c2d9fcfb312eeb6f45e010a278e43686f8ffac.png)
+[Contexto 2](../../assets/originals/cd31d56caf3b32d7f22f35816f93893d863d020bb1c53ddf3f89815f6bc86a9c.png)
+[Contexto 3](../../assets/originals/be3d518ad7d5e63e7f5a9ff5d3bfe4617b666d7ca421949957a04cf517b9f2e3.png)
+[Contexto 4](../../assets/originals/edef005172628cfb984f759959b87a42bba341b51afbb40e753f2f4aa2f8db1f.png)
+[Contexto 5](../../assets/originals/634fa763ae548393c039949f5d4193d72c45a57d34af11b9e95cd7a1d91bb5f2.png)
+[Contexto 6](../../assets/originals/4851e3d800eeef42588574bf19662aa46fa8eb945e633067f14779ea363cd8e4.png)
+[Contexto 7](../../assets/originals/20acd0d34e0d02c5fb13f5ef4eee70e762573d43199e3a8771d66e004ad7eccf.png)
+[Contexto 8](../../assets/originals/aa133a3200dee94adcf3e4803b7a032c483730a61505f739dd5f6614a9c81040.png)
+
