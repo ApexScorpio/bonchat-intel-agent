@@ -3756,3 +3756,192 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5a2e8a94f13a477c3a534009a62174d55b8888a680f3067f34f641f1d4868f8f.png)
 [Contexto 8](../../assets/originals/ef7b0617b7104b8933bee37ebb4779deaa61667b5abfb8c17bbcc10781d583af.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/50aa2233dc8b3bbe2a9857855fd3e42d2bad6e1190bb1ba1700859c13b950e4b.png)
+
+```text
+kadu, [2026.12.15 21:26]
+Vamos jantareee
+
+Amaral, [2026.12.15 21:26]
+Água na boca
+
+Gênero da Cruz, [2026.12.15 21:26]
+👏👏😂
+
+Neves, [2026.12.15 21:26]
+Ok
+
+Zuleica, [2026.12.15 21:26]
+Estou disponível para jantar. Podem me convidar
+
+FabioPires, [2026.12.15 21:26]
+[ Foto ]
+
+FabioPires, [2026.12.15 21:26]
+[ Foto ]
+
+Zenilda, [2026.12.15 21:26]
+[ Foto ]
+
+Suely Domingues, [2026.12.15 21:26]
+Que delícia
+
+FabioPires, [2026.12.15 21:26]
+[ Foto ]
+
+Maksym, [2026.12.15 21:26]
+aceito
+
+Antonio, [2026.12.15 21:26]
+Quero
+
+FabioPires, [2026.12.15 21:26]
+[ Foto ]
+
+Jhonatan, [2026.12.15 21:26]
+😂😂😂😂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef7b0617b7104b8933bee37ebb4779deaa61667b5abfb8c17bbcc10781d583af.png)
+[Contexto 2](../../assets/originals/2d49311479b3521ee578719f15c61c460ff9b2de6ed58a4a7aeb8862e3c73a80.png)
+[Contexto 3](../../assets/originals/3c0ef279444c13f5f1b5a73a6ef0cffc2644c90ca6bcfbef7acd42c0f5a5af6b.png)
+[Contexto 4](../../assets/originals/c139e2d22344d48499156b3e32ee6811c6b4d79304c3b256e31191a1e99681f6.png)
+[Contexto 5](../../assets/originals/50660b9c9443d52eb72acb63fd222c07a684256ad0244e59b2cec8d2c9ededbf.png)
+[Contexto 6](../../assets/originals/4cbacf6c3bf332dead46f7177d85f6514b1c8045d56dba525eeab824c19c90fc.png)
+[Contexto 7](../../assets/originals/0fd86d8dd777e2c4ce8c61169c6ee2207189458997f13e31e1d53af0bc9cb6f0.png)
+[Contexto 8](../../assets/originals/50aa2233dc8b3bbe2a9857855fd3e42d2bad6e1190bb1ba1700859c13b950e4b.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/8cf505d2a715d5ba767d5b15170172077043b129dfd26852eca17852a88cbc5d.png)
+
+```text
+Vanessa Cardoso, [2026.12.15 21:25]
+vamos organizar aqui na serra da estrela com neve?
+
+barata, [2026.12.15 21:25]
+Aceito convite
+
+Preciosa Correia, [2026.12.15 21:25]
+[ Foto ]
+
+Preciosa Correia, [2026.12.15 21:25]
+[ Foto ]
+
+Preciosa Correia, [2026.12.15 21:25]
+[ Foto ]
+
+Preciosa Correia, [2026.12.15 21:25]
+[ Foto ]
+
+Ramos, [2026.12.15 21:25]
+convidem um gah
+
+Ana Mar, [2026.12.15 21:25]
+aceito convite
+
+barata, [2026.12.15 21:26]
+😍😍😔
+
+Welington, [2026.12.15 21:26]
+😎
+
+Suely Domingues, [2026.12.15 21:26]
+boa noite
+
+kadu, [2026.12.15 21:26]
+Vamos jantareee
+
+Amaral, [2026.12.15 21:26]
+Água na boca
+
+Gênero da Cruz, [2026.12.15 21:26]
+👏👏😂
+
+Neves, [2026.12.15 21:26]
+Ok
+
+Zuleica, [2026.12.15 21:26]
+Estou disponível para jantar. Podem me convidar
+
+FabioPires, [2026.12.15 21:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/50aa2233dc8b3bbe2a9857855fd3e42d2bad6e1190bb1ba1700859c13b950e4b.png)
+[Contexto 2](../../assets/originals/f998b5ec680c054a1713554119a8818d75c7a1001d9f7bbee18125c6457d802e.png)
+[Contexto 3](../../assets/originals/8e70c48ad1804ab4b93c28aa341c3857d5cf99f76925a021d15eb7b5b963f357.png)
+[Contexto 4](../../assets/originals/7433f7bc989f04b9934a8611f1c78d1ca2ebf236ad7343a7eeb7cd0857f5e22e.png)
+[Contexto 5](../../assets/originals/b4d36f1d1b7bf70b8a073fd64e79a623d16ae5125b0e54eef5106689932cbfcc.png)
+[Contexto 6](../../assets/originals/8a83b292f30d297c316ada9f92ca9ad9e5139123bf9cf4e51ea119e7b104f176.png)
+[Contexto 7](../../assets/originals/6f22f8c06da8a24e483a2308fe7da1572b275ad2102726887f6a00b27822f94a.png)
+[Contexto 8](../../assets/originals/8cf505d2a715d5ba767d5b15170172077043b129dfd26852eca17852a88cbc5d.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/a8176a2145eacf0f0c96c22280eb3d52d7989b9426a43d1592f86a94b0a99ccb.png)
+
+```text
+Daisy, [2026.12.15 21:25]
+[ Foto ]
+
+Odália, [2026.12.15 21:25]
+Vou organizar u. A jantar com amigos
+
+Eduardo Pita, [2026.12.15 21:25]
+[ Foto ]
+
+Snejana, [2026.12.15 21:25]
+🤣
+
+Regina Marcelo, [2026.12.15 21:25]
+espero que me convide
+
+Victor, [2026.12.15 21:25]
+😄
+
+michele, [2026.12.15 21:25]
+😜😜
+
+Odália, [2026.12.15 21:25]
+[ Foto ]
+
+SiriusBar, [2026.12.15 21:25]
+👍
+
+Anibal, [2026.12.15 21:25]
+só vou comer
+
+Reginaldo, [2026.12.15 21:25]
+aceito convites para jantares kkk
+
+Bruna Mendes, [2026.12.15 21:25]
+Top
+
+Vanessa Cardoso, [2026.12.15 21:25]
+vamos organizar aqui na serra da estrela com neve?
+
+barata, [2026.12.15 21:25]
+Aceito convite
+
+Preciosa Correia, [2026.12.15 21:25]
+[ Foto ]
+
+Preciosa Correia, [2026.12.15 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8cf505d2a715d5ba767d5b15170172077043b129dfd26852eca17852a88cbc5d.png)
+[Contexto 2](../../assets/originals/fbdf7e3079eca1fed90022dff6622939feb3fa952eec44c934582b8970c25eb3.png)
+[Contexto 3](../../assets/originals/1d8b687dec0b463bebbb2e148d5daf4e84601488821e2e3792a4d8d81e282862.png)
+[Contexto 4](../../assets/originals/bb038e38f2e4acacb41e817bf62fd648eaf49ede49e2e46d7b8004bc0f249c3c.png)
+[Contexto 5](../../assets/originals/0da3b9a8fe85fb4d62c104a30a7f214bdd139ac68886ad209a21a1a773202b5c.png)
+[Contexto 6](../../assets/originals/5c63d5d1de0bb87dec502339b1f100ee781bbe5ae362e22fa8ea26c9e0df7cc5.png)
+[Contexto 7](../../assets/originals/ade2abfd8a4e0e14e8c442f6557d8abc9cc9bdcd235465bba6e1f3f423ab69f7.png)
+[Contexto 8](../../assets/originals/a8176a2145eacf0f0c96c22280eb3d52d7989b9426a43d1592f86a94b0a99ccb.png)
+
