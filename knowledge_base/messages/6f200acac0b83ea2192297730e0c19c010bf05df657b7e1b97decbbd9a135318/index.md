@@ -835,3 +835,238 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8a14a7f9b202dcc2c3dc046b8b92e945b7944c6535ed9058b4597504f86b04f9.png)
 [Contexto 8](../../assets/originals/a5834bd7288739b2a0064a5c9569a171f8dcdf8cf7e6891b03d652e62b3fc15a.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/238079f5f137e073fb37a346b58732ed9235272bd7fe0893876845a213dced87.png)
+
+```text
+Freitas, [2026.12.15 21:43]
+01
+
+Viorica, [2026.12.15 21:43]
+gustei de reuniao pozitiva
+
+Theodore, [2026.12.15 21:43]
+Formulário de Pedido de Reembolso de Despesas com Refeições de Grupo
+
+Nome do Requerente:
+Conta TIMI do Requerente:
+Data:
+Local:
+Número de Participantes no Jantar:
+Número de Novos Parceiros:
+Número de Pessoas a Aderir à Empresa:
+Objetivo do Jantar:
+Valor Estimado:
+
+SiriusBar, [2026.12.15 21:43]
+Mesmo sem lavar.. não foi mau. Só me calhou 0.50..
+
+João Montes, [2026.12.15 21:43]
+Obrigado 🙏🏻 pela reunião excelente Theodore
+
+Ivanete, [2026.12.15 21:43]
+obrigada pela reunião
+
+Vargas, [2026.12.15 21:43]
+obg chefão
+
+Zânia, [2026.12.15 21:43]
+obrigada
+
+Vargas, [2026.12.15 21:43]
+[ Foto ]
+
+Tatss, [2026.12.15 21:43]
+Obrigado!
+
+Luiz, [2026.12.15 21:43]
+otima renião
+
+Vargas, [2026.12.15 21:43]
+ontem hotel Júpiter em Portimão
+
+Victor, [2026.12.15 21:43]
+Obrigado
+
+carlos bastos, [2026.12.15 21:44]
+🙏🏼
+
+Neves, [2026.12.15 21:44]
+Obrigada pela reunião theodoro
+
+João Montes, [2026.12.15 21:44]
+Viva ao Theodore
+
+Anna Sofia, [2026.12.15 21:44]
+obrigada pela reunião foi ótima
+
+Rodrigues, [2026.12.15 21:44]
+obrigada
+
+Andrei Marjineanu, [2026.12.15 21:44]
+não lavaste as mãos😂
+
+Dias, [2026.12.15 21:44]
+[ Foto ]
+
+Vargas, [2026.12.15 21:44]
+[ Foto ]
+
+Odália, [2026.12.15 21:44]
+Boaaa
+
+Vargas, [2026.12.15 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a5834bd7288739b2a0064a5c9569a171f8dcdf8cf7e6891b03d652e62b3fc15a.png)
+[Contexto 2](../../assets/originals/8417b32e59725bce1e80f75f5ab45da74d0ce3f66798fec6838fb22dea5338eb.png)
+[Contexto 3](../../assets/originals/d8d7a53f81eb11a81e92f0eaba9c270a4473ca95f61176207d54615118ad73c9.png)
+[Contexto 4](../../assets/originals/88dd7d58be3edd14d9e1789266ea6726fcfd95c97acf3547c75c9fbcb7027d06.png)
+[Contexto 5](../../assets/originals/e95ac4ac0ddcf02e70d1d27d9d5e003a0872cb1c38ab03e6cdf54fcd953720a7.png)
+[Contexto 6](../../assets/originals/e34b93e54f205ddc7b54407efa55ba6ca09157bd073e14d26406bb7002e55682.png)
+[Contexto 7](../../assets/originals/f8aee66cfcafe204f42171955834a0eb0e08d8247b229e0fde6f65a2529d157d.png)
+[Contexto 8](../../assets/originals/238079f5f137e073fb37a346b58732ed9235272bd7fe0893876845a213dced87.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/585e2498e3cd2196a068abc43c1d7f9794e1cb941c908bdb93bdceac5b022f08.png)
+
+```text
+Paulo Ramalho, [2026.12.15 21:42]
+0.01
+
+Denis Cabral, [2026.12.15 21:42]
+Quase sempre é assim.🤤🫩
+
+Vargas, [2026.12.15 21:42]
+obg Theadoro 👍🏻🤌🏻🤌🏻🤌🏻
+
+Luísa Montenegro, [2026.12.15 21:42]
+obrigada pela reunião
+
+Reginaldo, [2026.12.15 21:42]
+obrigado pela reuniao Theodore
+
+barata, [2026.12.15 21:42]
+Caramba!!! Saio lancei 1 min e já estava esgotado 🥲🥲☹️
+
+Theodore, [2026.12.15 21:42]
+[ Foto ]
+
+Suely Domingues, [2026.12.15 21:42]
+Parabéns Vady
+
+jorge ssntos, [2026.12.15 21:42]
+alô  boas
+
+Dália Da Silva, [2026.12.15 21:42]
+Ao copiar deu azar kkkkk
+
+Marcos, [2026.12.15 21:42]
+obrigada
+
+barata, [2026.12.15 21:42]
+😱😱😱
+
+carlos bastos, [2026.12.15 21:42]
+0.93
+
+Amaral, [2026.12.15 21:42]
+Obrigado pela interação
+
+cabeça, [2026.12.15 21:42]
+theodore responda quando puder
+
+barata, [2026.12.15 21:42]
+🙀🙀🙀
+
+Manel, [2026.12.15 21:42]
+Obrigado pela boa disposição
+
+Filipe, [2026.12.15 21:42]
+otims reunião
+
+Elisângela Gonçalves, [2026.12.15 21:42]
+obrigada
+
+Agnalda, [2026.12.15 21:42]
+🤣🤣
+
+maria quintinhas, [2026.12.15 21:42]
+nada
+
+iara isidro, [2026.12.15 21:42]
+boa reuniao 😉
+
+Welington, [2026.12.15 21:43]
+muito obrigado chefe !  ótima reunião!!
+
+Denis Cabral, [2026.12.15 21:43]
+Melhor que "esgotado" 🤷‍♂️🤪🎉🥳🤑
+
+jorge ssntos, [2026.12.15 21:43]
+nem deu tempo de copiar
+
+barata, [2026.12.15 21:43]
+Reunião descontraída! E
+
+Maria, [2026.12.15 21:43]
+otima renião
+
+SERGIOSILVA, [2026.12.15 21:43]
+😎💪👏👏👏
+
+Delfina, [2026.12.15 21:43]
+Obrigada boss😜
+
+Micaela, [2026.12.15 21:43]
+jantar da Timi de ontem 😍♥️
+
+Freitas, [2026.12.15 21:43]
+01
+
+Viorica, [2026.12.15 21:43]
+gustei de reuniao pozitiva
+
+Theodore, [2026.12.15 21:43]
+Formulário de Pedido de Reembolso de Despesas com Refeições de Grupo
+
+Nome do Requerente:
+Conta TIMI do Requerente:
+Data:
+Local:
+Número de Participantes no Jantar:
+Número de Novos Parceiros:
+Número de Pessoas a Aderir à Empresa:
+Objetivo do Jantar:
+Valor Estimado:
+
+SiriusBar, [2026.12.15 21:43]
+Mesmo sem lavar.. não foi mau. Só me calhou 0.50..
+
+João Montes, [2026.12.15 21:43]
+Obrigado 🙏🏻 pela reunião excelente Theodore
+
+Ivanete, [2026.12.15 21:43]
+obrigada pela reunião
+
+Vargas, [2026.12.15 21:43]
+obg chefão
+
+Zânia, [2026.12.15 21:43]
+obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/238079f5f137e073fb37a346b58732ed9235272bd7fe0893876845a213dced87.png)
+[Contexto 2](../../assets/originals/94669c815fcec1788dd805ce5c431072f1d346a3927b13dc55c2b882b7878cd9.png)
+[Contexto 3](../../assets/originals/360fb55aeb68265d899b39ce6e07d0519a2ed88c36e01fb17632200036018fb2.png)
+[Contexto 4](../../assets/originals/3db4263cb174cd527a46ece061f835cee94a1e1c104f8219e03ddc12106bfe1f.png)
+[Contexto 5](../../assets/originals/cdd44d5b7378e5712d7d49a005d53fd40f48470df49d753950ebb4088ffdbc82.png)
+[Contexto 6](../../assets/originals/8a5b6f498037d94e6c8d7696263a2b1b3ad10f410d9be90af9dda96d1445965a.png)
+[Contexto 7](../../assets/originals/de650b2d667e2248d390df7721d8df1537c4421637d86f2bcf1125e004ef72ab.png)
+[Contexto 8](../../assets/originals/585e2498e3cd2196a068abc43c1d7f9794e1cb941c908bdb93bdceac5b022f08.png)
+
