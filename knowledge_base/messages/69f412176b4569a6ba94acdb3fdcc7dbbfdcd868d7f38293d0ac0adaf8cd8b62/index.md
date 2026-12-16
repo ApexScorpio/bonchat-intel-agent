@@ -300,3 +300,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b4084be62dfc5ba48e7e5571903694f3f273b5a1a915a50144f65b73a35cb672.png)
 [Contexto 8](../../assets/originals/5116f5835c8b9a561e9a1565790e759f7532d603a33b204661d6b08815b78577.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/2b55beca53417e02d82efec04ffc0378a201152707b79e4606e15221a857225b.png)
+
+```text
+Diogo, [2026.12.15 22:13]
+[ Foto ]
+
+Salvador, [2026.12.15 22:14]
+Então quais são os salários de agente do agente de primeiro nível além da recompensa de promoção há mais alguma coisa
+
+Túlio Vaz, [2026.12.15 22:16]
+A imagem mostra que o agente de primeiro nível recebe 30 USDT nos dias 1 11 e 21 e também lista um benefício médico de 400 USDT
+
+Diogo, [2026.12.15 22:17]
+Acabei de ajudar o meu amigo a comprar o dispositivo T4, e ele recebeu 6 dias de rendimentos do dispositivo T5. O meu amigo ficou muito contente e eu também fiquei, porque não só recebo a recompensa da comissão de convite, como ainda recebo uma recompensa extra de 50% sobre a comissão.
+
+Salvador, [2026.12.15 22:19]
+Se já se tornou agente de primeiro nível ainda é preciso continuar a formar outros agentes em vez de apenas aumentar o número de membros da própria equipa
+
+Andreia Christiane, [2026.12.15 22:19]
+como eu faço pra adicionar um número aqui no grupo?
+
+Diogo, [2026.12.15 22:20]
+[ Foto ]
+
+Ana Petrucci, [2026.12.15 22:20]
+😍
+
+Lucy MArie, [2026.12.15 22:20]
+Pode explicar com mais detalhe
+
+Paulinho Couto, [2026.12.15 22:20]
+Sim o requisito para agente de segundo nível é formar 2 agentes de primeiro nível a recompensa de promoção é de 200 USDT e os bónus faseados correspondentes são de 60 120 e 180 USDT e o benefício médico é de 600 USDT
+
+Diogo, [2026.12.15 22:20]
+Olá a todos, sou o Diogo. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Infinity, [2026.12.15 22:20]
+Muitos Parabéns Rafael.
+👍🏻😉😘
+
+Correia, [2026.12.15 22:22]
+parabéns
+
+Salvador, [2026.12.15 22:23]
+Então e os agentes de terceiro e quarto nível vi na imagem que também há tablets e computadores portáteis serão essas as recompensas correspondentes aos níveis
+
+Túlio Vaz, [2026.12.15 22:24]
+Exatamente o agente de terceiro nível precisa de formar 2 agentes de segundo nível a recompensa de promoção é de 400 USDT correspondente a um tablet e o agente de quarto nível precisa de formar 2 agentes de terceiro nível a recompensa de promoção é de 800 USDT correspondente a um computador portátil
+
+Salvador, [2026.12.15 22:26]
+Excelente estas recompensas são realmente muito generosas mas acredito que tudo isto não é nada fácil
+
+herik, [2026.12.15 22:26]
+Olá
+
+Túlio Vaz, [2026.12.15 22:28]
+Sim seja o que for é preciso fazer algum esforço para ter uma recompensa generosa
+
+Ekira, [2026.12.15 22:29]
+Olá a todos! Sou a Ekira.
+
+Hoje, consegui ajudar o meu colega de equipa Lara a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5116f5835c8b9a561e9a1565790e759f7532d603a33b204661d6b08815b78577.png)
+[Contexto 2](../../assets/originals/ca00fc3db0d96d20b3a6dae3354066b3de26fa4fa7c1415cc993a50dc695691f.png)
+[Contexto 3](../../assets/originals/a59257afd43d845a35aab41c45cc947520f6d6c47c079a8a9dc52345255462a0.png)
+[Contexto 4](../../assets/originals/ca7ffd399a19b2f474919934cdefe3097b3a4efa1443d1b9f1a43423e18979b6.png)
+[Contexto 5](../../assets/originals/b5352e4df72e34a86b024f35201782d86923194bc11fb802231a1ce3581a8309.png)
+[Contexto 6](../../assets/originals/048d9eafea77d11412292bd48a8cc98eadff17eff652327e7761cdd08d308e9c.png)
+[Contexto 7](../../assets/originals/2b55beca53417e02d82efec04ffc0378a201152707b79e4606e15221a857225b.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/d74ce4a0497d4242a21121d13cd1a614de436581407ba0dabe016e0cadb4ed4a.png)
+
+```text
+António, [2026.12.15 22:04]
+Olá a todos, sou o António. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+António, [2026.12.15 22:06]
+[ Foto ]
+
+António, [2026.12.15 22:06]
+O meu amigo já pode começar a usar o dispositivo T6 amanhã, e durante 7 dias consecutivos vai poder gerar os rendimentos do dispositivo T6.
+
+Salvador, [2026.12.15 22:06]
+Vi o sistema de níveis de agente divulgado pela empresa e reparei que diferentes níveis têm diferentes condições de promoção e recompensas como é que um parceiro comum se pode tornar agente
+
+Túlio Vaz, [2026.12.15 22:08]
+Primeiro é preciso cumprir os requisitos de agente inicial recrutar 3 membros L1 elegíveis permite receber uma recompensa de 80 USDT
+
+Salvador, [2026.12.15 22:09]
+Afinal o agente inicial precisa de 3 membros L1 então se continuar a desenvolver a equipa e atingir 5 membros L1 já se pode promover a agente de primeiro nível
+
+Paulinho Couto, [2026.12.15 22:12]
+Exatamente o agente de primeiro nível precisa de atingir 5 membros L1 a recompensa de promoção correspondente é de 120 USDT e nos dias 1 11 e 21 de cada mês pode receber um salário fixo de agente de 30 USDT
+
+Paulinho Couto, [2026.12.15 22:12]
+[ Foto ]
+
+Joana, [2026.12.15 22:12]
+presente
+
+Ricardo, [2026.12.15 22:12]
+Convidar 5 pessoas para sua equipa como L1 e após isso receberá um total de $780(caso eles opitem comprar o equipamento T3)e também se torna agente S nivel 1, podendo também receber um salario de agente de $30 todo dia 1,11 e 21
+
+Diogo, [2026.12.15 22:13]
+[ Foto ]
+
+Salvador, [2026.12.15 22:14]
+Então quais são os salários de agente do agente de primeiro nível além da recompensa de promoção há mais alguma coisa
+
+Túlio Vaz, [2026.12.15 22:16]
+A imagem mostra que o agente de primeiro nível recebe 30 USDT nos dias 1 11 e 21 e também lista um benefício médico de 400 USDT
+
+Diogo, [2026.12.15 22:17]
+Acabei de ajudar o meu amigo a comprar o dispositivo T4, e ele recebeu 6 dias de rendimentos do dispositivo T5. O meu amigo ficou muito contente e eu também fiquei, porque não só recebo a recompensa da comissão de convite, como ainda recebo uma recompensa extra de 50% sobre a comissão.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b55beca53417e02d82efec04ffc0378a201152707b79e4606e15221a857225b.png)
+[Contexto 2](../../assets/originals/b4f9efb286b891c0bc7b8749ea4adec3bf27c68b0d034615cfd739a04b6b2f0f.png)
+[Contexto 3](../../assets/originals/24dbfc36e713dc0a4abe4a6dbf593d8ccc6a87574af4a09d43d04984489e1f63.png)
+[Contexto 4](../../assets/originals/39d7c3a66851a4efa31b8354e7cbf199a87849e6d550961c3c96383b716663ee.png)
+[Contexto 5](../../assets/originals/dd00b3590335b47c7c0403af1e44d46f5da7f7922190b23771f1b50ef4a802af.png)
+[Contexto 6](../../assets/originals/007d19c8eb8585ebcb1643e9d4b1cd41a7fced475cf7e866f20cf834d1d8c453.png)
+[Contexto 7](../../assets/originals/d74ce4a0497d4242a21121d13cd1a614de436581407ba0dabe016e0cadb4ed4a.png)
+
