@@ -1286,3 +1286,206 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/533399c3050cf5a05da35b86adcf1a340ca1622a7672933d1107e59011448224.png)
 [Contexto 8](../../assets/originals/051b7e9a291a5fac0e156ba219c749c79e69347adb32c075295c320ccb379e0d.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/448e425eb2260dc7d035ae2b8c8e144c90d0b3c6eb922a77d485e909554f35bd.png)
+
+```text
+Constança, [2026.12.15 17:31]
+A pessoa que me convidou já me ajudou a preparar tudo.
+
+Ferr.:, [2026.12.15 17:41]
+Forte de mais este projeto
+
+Matilde, [2026.12.15 17:44]
+[ Foto ]
+
+Olivia, [2026.12.15 18:02]
+[ Foto ]
+
+Olivia, [2026.12.15 18:02]
+Ajudei os membros da equipa a preparar tudo.
+
+TIMI Mall — Administrador, [2026.12.15 18:07]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️Faltam 2 horas para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para evitarem perder o horário.
+
+Victor De Avila, [2026.12.15 18:14]
+Oiii! Estou preparando meus fundos, já tenho tudo na OKX convertido em USDC, como faço para colocar na TIMI Mall? Cheguei numa etapa de gerar um link, mas colo ele onde na OKX??
+
+Victor De Avila, [2026.12.15 18:15]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 18:24]
+[ Foto ]
+
+Victor De Avila, [2026.12.15 18:25]
+Perfeito, e depois ?
+
+Vailavai, [2026.12.15 18:26]
+Agora tens que colar o link da timi , no okx  porque vais enviar pra timi. Repare vai fazer um carregamento na Timi certo Entao vai a timi recarregar  depois poe a quantidade e  escolhe usdc polingon  aceita e vai lhe aparecer um codigo esse copia e transporta - o pro OKX e faz no okx levantar e vai pedir para colar o endereco cola e depois é so seguir as instrucoes vailhe aparecer um codigo de autorizacao e outro de justificar seu email  aceitar e dali a dois minutos ja esta a transferencia feita abre a plataforma da Timi e verefica se ja deu entrada. Atencao que na okx nao se deve fazer o levantamento de uma grande quantidade de uma vez divida em duas vezes se for mais de mil porwue senao dizem so dali a dois dias
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/051b7e9a291a5fac0e156ba219c749c79e69347adb32c075295c320ccb379e0d.png)
+[Contexto 2](../../assets/originals/322f033844ae9e50e2ff2e3858f78224d8383a6006e077b8140aee50541c1212.png)
+[Contexto 3](../../assets/originals/7f7ad55aeb2413ab62cf28ab6b38f4e058f318400f315308055294e49ce59070.png)
+[Contexto 4](../../assets/originals/2058e546aa94228fb074c5ff835eca15ef09046b97c03a6d3c5adaba0dc97575.png)
+[Contexto 5](../../assets/originals/6694b66ee6159f796faff831c0c89e015448ec424ca289d449c154bc57c49d73.png)
+[Contexto 6](../../assets/originals/708ca8ad0ecf0651e14113fa2b72734af8d55eb26e0d3acad711174ef9fec27d.png)
+[Contexto 7](../../assets/originals/b3f76e0181fa39374252d9c3788fb80f3804ba112ebac5e95aab9ec1b84eb7ec.png)
+[Contexto 8](../../assets/originals/448e425eb2260dc7d035ae2b8c8e144c90d0b3c6eb922a77d485e909554f35bd.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/7166438befaf14c37a403f8aeb2308577a67cc19273cd4029e55bc841ed87cae.png)
+
+```text
+Martim, [2026.12.15 16:53]
+[ Foto ]
+
+Martim, [2026.12.15 16:54]
+Já preparei tudo para os novos membros da equipa. Falta 1 hora para já ser possível comprar os produtos do TIMI MALL.
+
+TIMI Mall — Administrador, [2026.12.15 17:09]
+O processo de levantamento de fundos na loja TIMI é igual ao da TIMI Bicicletas: todos têm de aguardar 72 horas. Pode dizer-me a hora do seu levantamento e eu posso ajudá-lo a verificá-lo.
+
+TIMI Mall — Administrador, [2026.12.15 17:09]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.15 17:09]
+🎉 Boas notícias! Boas notícias! Boas notícias!
+
+Os capacetes de ciclismo TIMI já estão oficialmente à venda em loja física! 🚴
+
+📍 Endereço da loja física: R. Dr. Quina Ferreira, 3850-273 Albergaria-a-Velha
+
+Endereço Google: https://maps.app.goo.gl/HU6DWc9aveRqGSTaA?g_st=atm
+
+Convidamos os parceiros interessados a visitar a loja física para conhecer e comprar. Use o capacete corretamente para pedalar com mais tranquilidade!
+
+Túlio Vaz, [2026.12.15 17:13]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 17:14]
+Ajudar novamente o L1 a carregar os colegas que ainda não compraram devem apressar-se hoje é o último dia
+
+Tania Martins, [2026.12.15 17:23]
+preciso de ajuda enviei mensagem privada obrigada millie
+
+TIMI Mall — Administrador, [2026.12.15 17:23]
+📌📌📌 Atenção, parceiros: hoje à noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+Constança, [2026.12.15 17:31]
+[ Foto ]
+
+Constança, [2026.12.15 17:31]
+A pessoa que me convidou já me ajudou a preparar tudo.
+
+Ferr.:, [2026.12.15 17:41]
+Forte de mais este projeto
+
+Matilde, [2026.12.15 17:44]
+[ Foto ]
+
+Olivia, [2026.12.15 18:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/448e425eb2260dc7d035ae2b8c8e144c90d0b3c6eb922a77d485e909554f35bd.png)
+[Contexto 2](../../assets/originals/f750cd8e6986154ddfc4dc1c2b4888983cb74b446760caa4b2330c335689b4f6.png)
+[Contexto 3](../../assets/originals/46316b19558717e83812ecccec29c2d2c40593f54f94b2e782fa9bb1005c434f.png)
+[Contexto 4](../../assets/originals/58285296b4862c9deb37363c119a88a8a0619e6ddc9cff90e6c06784d5ce7cd9.png)
+[Contexto 5](../../assets/originals/6a6e0ce4c800e02acaf02ec5bd3f381635a9d6717f38421dd25a42c84e18b85c.png)
+[Contexto 6](../../assets/originals/498d748d2144d4bca27c117e233e34a6cc6bae89d5a8297859ee0988e1accee3.png)
+[Contexto 7](../../assets/originals/ab3883eea230900d54a41b49bf73faf097c08a3ce5a8527e95e22c2cee84f93c.png)
+[Contexto 8](../../assets/originals/7166438befaf14c37a403f8aeb2308577a67cc19273cd4029e55bc841ed87cae.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/29061210bfb8011ed76b3577e2af17e96ccb7e2579844674b0f1bcb62ccd3b43.png)
+
+```text
+Olivia, [2026.12.15 16:28]
+Prepara a conta TIMI MALL com antecedência e começa a comprar depois das 20h00. Assim, a probabilidade de conseguires comprar é maior, porque as vagas são limitadas. 😊
+
+Vicente, [2026.12.15 16:30]
+[ Foto ]
+
+Vicente, [2026.12.15 16:31]
+Está tudo pronto. Só falta esperar pelas 20h00 para começar a comprar. 😊
+
+Marilda, [2026.12.15 16:32]
+Poderia me fazer um passo a passo pra isso, não  sei fazer e ja pedi ajuda e ninguém  me ajuda. já estou com o dinheiro  na okx, depois vou na TIMI MALL faço  a recarga  não  é  isso?  depois aparece um QR code e onde copio e colo esse código? Tenho dificuldade .
+
+Amiar, [2026.12.15 16:32]
+[ Foto ]
+
+Amiar, [2026.12.15 16:32]
+Viva!
+
+Levantei pela primeira vez da TIMI Mall com sucesso!
+
+TIMI Mall — Administrador, [2026.12.15 16:32]
+Só precisa de ter 600 USDT suficientes na sua conta da loja TIMI e já pode participar na compra às 20h00.
+Por isso, pode contactar agora o assistente do seu gestor ou o seu referenciador; eles ajudar-vos-ão.
+
+Carla Ventura, [2026.12.15 16:33]
+Boa tarde TIMIANOS
+
+Marilda, [2026.12.15 16:33]
+Meu gestor não  me responde por isso a insistência,  não  sei passar da okx para a timi mall
+
+Amiar, [2026.12.15 16:36]
+[ Foto ]
+
+Amiar, [2026.12.15 16:36]
+👌🏼
+
+Elizabeth Conceição Iponema, [2026.12.15 16:39]
+Quantos dias demora para creditar no Kast??
+consegui..creio..Ontem..
+
+Jose Oliveira, [2026.12.15 16:49]
+Boa Tarde a todos
+
+Martim, [2026.12.15 16:53]
+[ Foto ]
+
+Martim, [2026.12.15 16:54]
+Já preparei tudo para os novos membros da equipa. Falta 1 hora para já ser possível comprar os produtos do TIMI MALL.
+
+TIMI Mall — Administrador, [2026.12.15 17:09]
+O processo de levantamento de fundos na loja TIMI é igual ao da TIMI Bicicletas: todos têm de aguardar 72 horas. Pode dizer-me a hora do seu levantamento e eu posso ajudá-lo a verificá-lo.
+
+TIMI Mall — Administrador, [2026.12.15 17:09]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.15 17:09]
+🎉 Boas notícias! Boas notícias! Boas notícias!
+
+Os capacetes de ciclismo TIMI já estão oficialmente à venda em loja física! 🚴
+
+📍 Endereço da loja física: R. Dr. Quina Ferreira, 3850-273 Albergaria-a-Velha
+
+Endereço Google: https://maps.app.goo.gl/HU6DWc9aveRqGSTaA?g_st=atm
+
+Convidamos os parceiros interessados a visitar a loja física para conhecer e comprar. Use o capacete corretamente para pedalar com mais tranquilidade!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7166438befaf14c37a403f8aeb2308577a67cc19273cd4029e55bc841ed87cae.png)
+[Contexto 2](../../assets/originals/0a621b6cb10d2b15ab6d334d7c3b5525fced5719910f342ea913fe050f259809.png)
+[Contexto 3](../../assets/originals/4f44bb997e892296f38e5ed900b74450aea51d79fcebaa2d433b08b2359267ac.png)
+[Contexto 4](../../assets/originals/2585b1085acc1aa39204f35ad421bbea899e9b24bbb2757c44353e5b958f6960.png)
+[Contexto 5](../../assets/originals/9e24d00e41969e0700e05f974eba5fbb02f31f1042f0d6711209ec2564160f2b.png)
+[Contexto 6](../../assets/originals/365c8e1b4ea17fb0505beb9ca3a87d8fe95eba0bd7f156e51cbb9ba654beba99.png)
+[Contexto 7](../../assets/originals/b2abeaa0cd2d42017514a02454bc8e3dbcd3b6d7da3cf195e7281058f1f2c59b.png)
+[Contexto 8](../../assets/originals/29061210bfb8011ed76b3577e2af17e96ccb7e2579844674b0f1bcb62ccd3b43.png)
+
