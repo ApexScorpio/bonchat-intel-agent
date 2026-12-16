@@ -4072,3 +4072,179 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8aa33aa9e1fe01e612508145c7b39733967dd2cdd87d82122c97cffa02793045.png)
 [Contexto 8](../../assets/originals/410363df089fe744fb48cff5b912b87d86150554ae319ebdaaf33e6a90bc0bcb.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/fbc6f4804afaeb8dcd2a03dc61324e98070c1476e36a6bc40092e47971eebd33.png)
+
+```text
+mariana, [2026.12.15 21:24]
+oki
+
+Mónica Pinheiro, [2026.12.15 21:24]
+já
+
+Silvia Marjineanu, [2026.12.15 21:24]
+vou organizar
+
+Sandra, [2026.12.15 21:24]
+Ainda não, no Brasil e cidade afastada
+
+Maria, [2026.12.15 21:24]
+pizza
+
+lorenna bianca, [2026.12.15 21:24]
+ainda nn
+
+Erico_Filho, [2026.12.15 21:24]
+Boa noite, tbm preciso organizar horário para ir
+
+Odália, [2026.12.15 21:24]
+Comer conversa com os amigos muito e falar da Timi organisar
+
+sandra, [2026.12.15 21:24]
+[ Foto ]
+
+Gabriel, [2026.12.15 21:24]
+Já participei
+
+Arlete, [2026.12.15 21:24]
+vou organizar
+
+Maria, [2026.12.15 21:24]
+ainda não
+
+Andrei Marjineanu, [2026.12.15 21:24]
+em breve
+
+Gouveia, [2026.12.15 21:24]
+[ Foto ]
+
+Erick, [2026.12.15 21:24]
+[ Foto ]
+
+Erick, [2026.12.15 21:24]
+[ Foto ]
+
+mychel, [2026.12.15 21:24]
+Boa
+
+Ivanete, [2026.12.15 21:24]
+ja
+
+ANGELINA GOMEZ, [2026.12.15 21:24]
+Nosso almoço é o 22
+
+catia, [2026.12.15 21:24]
+vou organizar ainda antes do natal
+
+Esteves, [2026.12.15 21:24]
+este sábado já vou ajudar o L1 a fazer um almoço
+
+Zânia, [2026.12.15 21:24]
+nãõ
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/531503bb18340aef60ed9ef094bc9238af01f6b2700682e1114c597e0b24349d.png)
+[Contexto 2](../../assets/originals/2a0056460aacf59576a7b5a68705b1a8bef5529cae1f65bacbf98ec5959aee62.png)
+[Contexto 3](../../assets/originals/ea5ffbb889ccb52a8947c63761d6bbb808d75821389c0661abeda42a8a5c51b3.png)
+[Contexto 4](../../assets/originals/81854d3a8172bfbf1a10233a24bf73a3e0d4025bc17efed75301189204315f20.png)
+[Contexto 5](../../assets/originals/efd54aa1760fdde74eeb2d73ec440671eb71b3a4d9dc5ad61b83f90f561ab726.png)
+[Contexto 6](../../assets/originals/ed2dbe399bc47e977054fdf153974017c04dd9ae3d2551bcce8459cae098b297.png)
+[Contexto 7](../../assets/originals/88f1454173f04b115953cee5fe71904c11f67766f407a9408303e1f5f944a880.png)
+[Contexto 8](../../assets/originals/fbc6f4804afaeb8dcd2a03dc61324e98070c1476e36a6bc40092e47971eebd33.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/7ce99a9d174293b4cfa429164251f4d3fe4c1f6a21c61a46d428194f953a0b52.png)
+
+```text
+Gustavo Gomes, [2026.12.15 21:24]
+[ Foto ]
+
+Edgar Afonso, [2026.12.15 21:24]
+vou deixar para dia 25
+
+Marcos, [2026.12.15 21:24]
+não
+
+Joana, [2026.12.15 21:24]
+[ Foto ]
+
+rodrigo nascimento, [2026.12.15 21:24]
+vou organizar
+
+Gustavo Gomes, [2026.12.15 21:24]
+[ Foto ]
+
+Agnalda, [2026.12.15 21:24]
+já
+
+Guilherme, [2026.12.15 21:24]
+gooo
+
+Vanessa Samartinho, [2026.12.15 21:24]
+em breve
+
+Andreia Lima, [2026.12.15 21:24]
+Mas prendo organizar
+
+Gustavo Gomes, [2026.12.15 21:24]
+[ Foto ]
+
+Guilherme, [2026.12.15 21:24]
+ja
+
+michele, [2026.12.15 21:24]
+vou organizar
+
+Helenice, [2026.12.15 21:24]
+Nosso jantar será dia 27
+
+Telma Queiroz, [2026.12.15 21:24]
+Ainda não
+
+Elisângela Gonçalves, [2026.12.15 21:24]
+em breve
+
+Dennis Adones, [2026.12.15 21:24]
+👏🏾👏🏾👏🏾
+
+mariana, [2026.12.15 21:24]
+oki
+
+Mónica Pinheiro, [2026.12.15 21:24]
+já
+
+Silvia Marjineanu, [2026.12.15 21:24]
+vou organizar
+
+Sandra, [2026.12.15 21:24]
+Ainda não, no Brasil e cidade afastada
+
+Maria, [2026.12.15 21:24]
+pizza
+
+lorenna bianca, [2026.12.15 21:24]
+ainda nn
+
+Erico_Filho, [2026.12.15 21:24]
+Boa noite, tbm preciso organizar horário para ir
+
+Odália, [2026.12.15 21:24]
+Comer conversa com os amigos muito e falar da Timi organisar
+
+sandra, [2026.12.15 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fbc6f4804afaeb8dcd2a03dc61324e98070c1476e36a6bc40092e47971eebd33.png)
+[Contexto 2](../../assets/originals/6281d3b68ab824b6e632f13ae627d95fe16b43a7293f228457825bfd994352f9.png)
+[Contexto 3](../../assets/originals/765e8ae3861ad3aae963dbd2280db6c9e94ee4934c6f84620549aa807a6de0bb.png)
+[Contexto 4](../../assets/originals/360b95ebef086ba5013f849d37d465996005f3e235e54b57cc1b067d46e4df9e.png)
+[Contexto 5](../../assets/originals/23f466669a46dee70d5ed278cf9e362d30e67f65088c1b7d8371d1197cce8939.png)
+[Contexto 6](../../assets/originals/52cf1d3a86572b5ad9d4fde7698a9786b1b046ba46d0a10bfb1d1ea6b951b6d5.png)
+[Contexto 7](../../assets/originals/cbe70cd2bca78f31ba45765c79a0a229a21b5da7052f21a13444c71ddae4cc6b.png)
+[Contexto 8](../../assets/originals/7ce99a9d174293b4cfa429164251f4d3fe4c1f6a21c61a46d428194f953a0b52.png)
+
