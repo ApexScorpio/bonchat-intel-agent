@@ -2652,3 +2652,209 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8ca0d6183673262a5ee61f319e6d8ae4f3adeea715749cab9908a05dd73e48a8.png)
 [Contexto 8](../../assets/originals/ad843e1d3cc329d3fc73d9905844f6940ff95143de02c2c2f47369867ce2215d.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/995646dda714965fefdafd3a1cf76b498a3d1f0bbe074a0b48dade0ce2122607.png)
+
+```text
+Lillian, [2026.12.15 11:32]
+[ Foto ]
+
+Juliana Fernandes, [2026.12.15 11:32]
+Bom dia equipa
+
+Lillian, [2026.12.15 11:33]
+Já carreguei as contas dos novos membros da equipa. Assim que der 12h00, começamos a comprar.
+
+Paulo formiga, [2026.12.15 11:34]
+alguem m ensina como entrar
+
+TIMI Mall — Administrador, [2026.12.15 11:37]
+Já registou uma conta na loja TIMI?
+
+Paulo formiga, [2026.12.15 11:39]
+ja
+
+Paulo formiga, [2026.12.15 11:40]
+isto tem app como a timi ou e atrevez da internet
+
+TIMI Mall — Administrador, [2026.12.15 11:40]
+📌 📌 📌  Atenção, parceiros: faltam 20 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+⚠️Atenção: estes ténis de desporto com benefícios só têm 2 períodos de compra — hoje ao meio-dia e à noite — e depois terminam.
+
+Túlio Vaz, [2026.12.15 11:44]
+[ Foto ]
+
+Rita, [2026.12.15 11:45]
+[ Foto ]
+
+Rita, [2026.12.15 11:46]
+Ajudei o meu amigo a preparar tudo.
+
+Carla, [2026.12.15 11:48]
+[ Foto ]
+
+Kabi Isabel, [2026.12.15 11:49]
+Bom dia um pergunta, dá para usar o mesmo endereço de carteira da TIMI para fazer dois carregamentos de momentos diferentes ( apesar de ser na prazo de validade da carteira)? Ou seja,  a pessoa carrega primeiro 10 e depois carrega 500 com mesmo endereço? Já alguém fez isso?!
+
+Lillian, [2026.12.15 11:49]
+Ajudei os membros da equipa a preparar tudo.
+
+Lillian, [2026.12.15 11:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad843e1d3cc329d3fc73d9905844f6940ff95143de02c2c2f47369867ce2215d.png)
+[Contexto 2](../../assets/originals/a19d1e75a3ea6fe4e54e7bec55afcc1e593b35a139e2b0758f2355eea3f74a90.png)
+[Contexto 3](../../assets/originals/e5316a3a6e0868fb62110a7af2875ddc32e7e46e54472d12225688e1a14bb250.png)
+[Contexto 4](../../assets/originals/ebfba96a39ae7db769b81d5c749908ae3ed11044d21ce0574899639d8ae3f1d1.png)
+[Contexto 5](../../assets/originals/18ce4a6af6e9cbbfcb1f005662fd84a421bcae2080e3e42fccd06312fee4e0cf.png)
+[Contexto 6](../../assets/originals/e078b263888c7dd5a8095d9d798f6c1a4d55d4bd6b3599a9e1801dd9b027d21f.png)
+[Contexto 7](../../assets/originals/dd8a394b6be002c73501e6afa8b568001e207eb392e2e866cfe786d6ccf1eede.png)
+[Contexto 8](../../assets/originals/995646dda714965fefdafd3a1cf76b498a3d1f0bbe074a0b48dade0ce2122607.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/22fdb5fccb57d0e16b8cd97d3eb1eb14262b7273b6dea37e280687e9c3c01550.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.15 11:23]
+[ Foto ]
+
+Duarte, [2026.12.15 11:24]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.15 11:24]
+todos os dias contam no timi mall. Então é exatamente 2 semanas e um dia.
+
+Atenção que a retirar a política é a mesma que na Timi, só dias úteis,  demora 72 h chegar na sua conta!
+
+TIMI Mall — Administrador, [2026.12.15 11:25]
+Por exemplo, se hoje, 15 de dezembro, comprar os ténis de desporto, a contagem começa amanhã e, a 30 de dezembro, já poderá receber 808 USDT. Pode levantar os fundos quando quiser.
+
+Esthefany, [2026.12.15 11:25]
+Obrigada, mais uma vez!
+
+TIMI Mall — Administrador, [2026.12.15 11:30]
+📌 📌 📌  Atenção, parceiros: faltam 30 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+⚠️Atenção: estes ténis de desporto com benefícios só têm 2 períodos de compra — hoje ao meio-dia e à noite — e depois terminam.
+
+Lillian, [2026.12.15 11:32]
+[ Foto ]
+
+Juliana Fernandes, [2026.12.15 11:32]
+Bom dia equipa
+
+Lillian, [2026.12.15 11:33]
+Já carreguei as contas dos novos membros da equipa. Assim que der 12h00, começamos a comprar.
+
+Paulo formiga, [2026.12.15 11:34]
+alguem m ensina como entrar
+
+TIMI Mall — Administrador, [2026.12.15 11:37]
+Já registou uma conta na loja TIMI?
+
+Paulo formiga, [2026.12.15 11:39]
+ja
+
+Paulo formiga, [2026.12.15 11:40]
+isto tem app como a timi ou e atrevez da internet
+
+TIMI Mall — Administrador, [2026.12.15 11:40]
+📌 📌 📌  Atenção, parceiros: faltam 20 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+⚠️Atenção: estes ténis de desporto com benefícios só têm 2 períodos de compra — hoje ao meio-dia e à noite — e depois terminam.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/995646dda714965fefdafd3a1cf76b498a3d1f0bbe074a0b48dade0ce2122607.png)
+[Contexto 2](../../assets/originals/76bd5b62db7499daeda90b2136296e3e42f942177f9d1f844b4670d968c6ee67.png)
+[Contexto 3](../../assets/originals/e222d008126950c1e5f9155ef5f621bb94a5f7cb058b01dec9b3957c7ce939c1.png)
+[Contexto 4](../../assets/originals/7632aa035d681b4895017237a94fb9c7c42b04d00d0487ee53bbfb75d8b6ebd8.png)
+[Contexto 5](../../assets/originals/76f46260d7ee93b11280aff43b20ab73664597ff49e3bb474410ad79642668ef.png)
+[Contexto 6](../../assets/originals/ed26acfb5abe0cf57ac706e61b23fde4673ce083431403b58523d96bb62132fa.png)
+[Contexto 7](../../assets/originals/df5adbe4cf02f39ace7f366c4a0ff59ac3131961089ed8a94151628a17186fd0.png)
+[Contexto 8](../../assets/originals/22fdb5fccb57d0e16b8cd97d3eb1eb14262b7273b6dea37e280687e9c3c01550.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/0221ceaaf767cebf8a52534c89f5c90348220eb8d605717b6fc15fea834b571e.png)
+
+```text
+Suzana Alcantara, [2026.12.15 11:20]
+[ Foto ]
+
+TIMI Administrator, [2026.12.15 11:20]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.15 11:20]
+Os colegas que ainda não compraram devem apressar-se o produto já entrou em contagem decrescente
+
+TIMI Administrator, [2026.12.15 11:21]
+Recomendo-te comprar este produto — mais nenhum outro é tão vantajoso como este.
+
+Etélio, [2026.12.15 11:21]
+[ Foto ]
+
+Esthefany, [2026.12.15 11:22]
+O período de 15 dias são dias úteis ou corridos?
+
+Etélio, [2026.12.15 11:22]
+A pessoa que me convidou disse-me que, assim que der 12h00, já é possível começar a comprar os produtos do TIMI MALL.
+
+Lopo, [2026.12.15 11:22]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 11:23]
+Qualquer produto com benefícios da loja TIMI pode trazer-lhe um rendimento extra. Por exemplo: hoje haverá ténis de desporto TIMI, cuja compra começa ao meio-dia, às 12h00, no valor de 600 USDT. Depois de concluir a compra, o rendimento começa a ser gerado a partir do dia seguinte e, ao fim de 15 dias, pode receber 208 USDT de rendimento. Ao fim de 15 dias, pode levantar livremente o capital de 600 USDT + 208 USDT de rendimento = 808 USDT.
+
+Lopo, [2026.12.15 11:23]
+Obrigado TIMI
+
+TIMI Mall — Administrador, [2026.12.15 11:23]
+[ Foto ]
+
+Duarte, [2026.12.15 11:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d03fca5c240de22325d1ed2bce7b5070d32eb0bd6904ba1241d4cb2b8b3656ab.png)
+[Contexto 2](../../assets/originals/1eed875a3d8c0c054f95e2d3e08cf66ac6e57f92465e3327c472d74861befb7b.png)
+[Contexto 3](../../assets/originals/e84926410e7b07a8481055ce5201cf8c1c0e5b44895ba9fc4a61841421294691.png)
+[Contexto 4](../../assets/originals/0290d1004ad3256d3649049e1fcfde40be6e820f54f73261c47b449b21dcd60f.png)
+[Contexto 5](../../assets/originals/8708b15414b9e9464c0a17bfd06097b12af782283b00b3ea18683b512135bd10.png)
+[Contexto 6](../../assets/originals/5449f9fcbddc38911135f70c2beffac6874250a6ac38a7db3413e3f9d97da5c9.png)
+[Contexto 7](../../assets/originals/8e9d704c2f6c1a2367c349ea9e4f228d6ac36570d4b4598e99344c528cb5ec87.png)
+[Contexto 8](../../assets/originals/0221ceaaf767cebf8a52534c89f5c90348220eb8d605717b6fc15fea834b571e.png)
+
