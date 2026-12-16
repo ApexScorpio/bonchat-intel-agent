@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T02:26:53.930682",
+  "at": "2026-12-16T02:28:50.106306",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -111,18 +111,13 @@
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "scan_key": "7d2d8a261c43d8a7663271dc032f4f5eee7e7e132ceba97e84c07c7ba2306a75",
-      "frames": 10,
-      "native_blocks": 2,
+      "scan_key": "7f25b8571155b743bd03b41204684b09549da37e76ed9648eccdb37cc8b9075c",
+      "frames": 9,
+      "native_blocks": 3,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VISIBLE_SELECTION_INCOMPLETE",
-      "draft_exported": false,
-      "native_published": true,
-      "archive": "knowledge_base/messages/7d2d8a261c43d8a7663271dc032f4f5eee7e7e132ceba97e84c07c7ba2306a75/index.md",
-      "remote_commit": "79dbbcf5c4472f541e2750fa7c2f0d14555fcee6"
+      "native_text_complete": false
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
@@ -184,14 +179,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 11,
-    "native_copy_seconds": 22.634,
+    "native_copy_calls": 12,
+    "native_copy_seconds": 25.098,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 493.532,
-    "native_batch_elapsed_seconds": 187.613,
-    "native_batch_views": 53,
-    "native_batch_messages": 120
+    "elapsed_seconds": 609.704,
+    "native_batch_elapsed_seconds": 192.135,
+    "native_batch_views": 54,
+    "native_batch_messages": 123
   },
   "purpose": null,
   "scope_id": null,
@@ -1613,6 +1608,12 @@
       "channel": "Theodore.Grupo de Agentes20",
       "frames": 26,
       "captured_at": "2026-12-16T00:28:53.913492"
+    },
+    {
+      "scan_key": "7f25b8571155b743bd03b41204684b09549da37e76ed9648eccdb37cc8b9075c",
+      "channel": "TIMI Mall",
+      "frames": 9,
+      "captured_at": "2026-12-16T00:29:48.068265"
     }
   ],
   "latest_native_commit": "7a523a590083244e4ae0f334adab2a9ca103b403"
