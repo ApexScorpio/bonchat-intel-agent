@@ -7322,3 +7322,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f3eea3d278d23c6e0d860b1b6c442755612f106cf7165ae83c0e0fd89c5321a2.png)
 [Contexto 8](../../assets/originals/fd7009db75602242c0afa07f62ed98770c7d0e779dbdfce101fc8704fd1bf939.png)
 
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/5d9f984a71bf3f080a3a9f05e433c549ab3dff34d2dd1982da6a195848b90781.png)
+
+```text
+Rodrigo, [2026.12.15 15:30]
+Acho que também se pode acompanhar a situação real após a exibição do anúncio por exemplo se os residentes das proximidades repararam se alguém perguntou ativamente informações relacionadas
+
+sofia, [2026.12.15 15:30]
+[ Foto ]
+
+Afonso, [2026.12.15 15:31]
+Olá a todos, eu sou ( Afonso )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( Rafael) a ser promovido a Elite ( S )!
+
+💰 Recebi com sucesso ( 200 ) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Olivia, [2026.12.15 15:31]
+[ Foto ]
+
+Olivia, [2026.12.15 15:32]
+Olá a todos, sou a Olivia. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Túlio Vaz, [2026.12.15 15:34]
+Esta sugestão é boa recolher feedback real pode ajudar a equipa a compreender o efeito da publicidade e também servir de referência para escolher outros locais no futuro
+
+Paulinho Couto, [2026.12.15 15:37]
+A publicidade online também não pode ser ignorada se alguém conhecer a TIMI através de publicidade exterior pode ser orientado a obter informações precisas através dos canais oficiais
+
+ivone manjate, [2026.12.15 15:39]
+ola timi
+
+oliveira, [2026.12.15 15:40]
+Boa tarde
+
+Rodrigo, [2026.12.15 15:41]
+Assim o online e o offline podem funcionar em conjunto um encarrega-se de ampliar a exposição da marca e o outro facilita a quem está interessado conhecer melhor
+
+ivone manjate, [2026.12.15 15:42]
+boa tarde Timi
+
+Túlio Vaz, [2026.12.15 15:43]
+Mas também não podemos recomendar locais de forma arbitrária só para cumprir a tarefa de publicidade encontrar recursos verdadeiramente adequados é que faz sentido
+
+TIMI, [2026.12.15 15:44]
+[ Vídeo ]
+
+TIMI, [2026.12.15 15:44]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+Anibal, [2026.12.15 15:45]
+boas pessoal
+
+Paulinho Couto, [2026.12.15 15:45]
+Sim cada um pode começar pelas pequenas coisas à sua volta estar atento ao ambiente de mercado partilhar informações úteis e consultar o gestor atempadamente quando houver processos que não estejam claros
+
+Rodrigo, [2026.12.15 15:47]
+A discussão de hoje ajudou-me a perceber que a publicidade exterior não se resume à produção e instalação exige também avaliação prévia gestão contínua e feedback real A partir de agora vou estar mais atento ao ambiente de publicidade da minha cidade para dar à equipa sugestões verdadeiramente úteis
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd7009db75602242c0afa07f62ed98770c7d0e779dbdfce101fc8704fd1bf939.png)
+[Contexto 2](../../assets/originals/158415461e38ffa511db21d741f7a19764e3a8c920bef58c99398d5d86ba626e.png)
+[Contexto 3](../../assets/originals/27279a3109287b5c91212afb7c39c6eb5ecac8100447625fd64f2f6c75a7bd53.png)
+[Contexto 4](../../assets/originals/9de9ade4d678d3341b4521f40d63958b1b92d3a2136f457c0a972770d2d32578.png)
+[Contexto 5](../../assets/originals/2cce1c852a6f112d2e1db4b15722c9580f1ffe176703cb57b8762616b96289db.png)
+[Contexto 6](../../assets/originals/fa5f289de9af81b0e76d8a2d02fdeb1f252967cac0295763aed1eedafc5f3cf9.png)
+[Contexto 7](../../assets/originals/f6aa0388e0fb674bbc383c262a251a79e2ad3d35531e4b79f44df3a923cac4fd.png)
+[Contexto 8](../../assets/originals/5d9f984a71bf3f080a3a9f05e433c549ab3dff34d2dd1982da6a195848b90781.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/b086ca4385befd0b9934e2f37d6a22ae3f0a0fadf0929bbe0f14eb6a2ff817ae.png)
+
+```text
+Túlio Vaz, [2026.12.15 15:23]
+Estes passos são todos necessários primeiro prepare bem os documentos depois confirme com o gestor e os arranjos seguintes ficarão mais claros
+
+rosangela, [2026.12.15 15:25]
+Olá a todos! Sou o Rosângela.
+
+Consegui recrutar o meu terceiro membro e fui promovido a Agente Júnior SS Elite.
+
+Recebi uma recompensa de 150 USDT do Plano de Crescimento para Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Total de recompensas recebidas: 314USDT!**
+
+Obrigado ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para fazer crescer a equipa em conjunto! 👏
+
+Olivia, [2026.12.15 15:27]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 15:27]
+Além disso o conteúdo do anúncio também é importante o texto não precisa de ser muito o logótipo da marca e as informações principais claras já são suficientes
+
+MJ Pires, [2026.12.15 15:28]
+[ Foto ]
+
+MJ Pires, [2026.12.15 15:28]
+Obrigada James pela recompensa ☺️
+
+Olivia, [2026.12.15 15:30]
+Convidei o meu vizinho para se juntar ao TIMI como parceiro TIMI e gerar rendimentos no TIMI. Eu também recebi o direito de utilizar o dispositivo T5 durante 5 dias, podendo assim usufruir dos rendimentos do dispositivo. Além da comissão que me é devida, ainda recebo uma recompensa extra de 50% sobre a comissão.
+
+TIMI, [2026.12.15 15:30]
+[ Vídeo ]
+
+TIMI, [2026.12.15 15:30]
+🎉 Parabéns ao Fernando, parceiro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Cada promoção é o testemunho do esforço e da dedicação, e também um passo importante rumo a uma nova etapa. Esperamos que o Fernando continue a manter uma atitude proativa e empreendedora, assuma um papel de liderança, ajude mais parceiros a aprender e a crescer, e fortaleça a equipa!
+
+Esperamos também que os outros parceiros sigam o exemplo do Fernando, ajam ativamente, se aperfeiçoem constantemente e procurem alcançar novas conquistas o mais breve possível! 👏
+
+Rodrigo, [2026.12.15 15:30]
+Acho que também se pode acompanhar a situação real após a exibição do anúncio por exemplo se os residentes das proximidades repararam se alguém perguntou ativamente informações relacionadas
+
+sofia, [2026.12.15 15:30]
+[ Foto ]
+
+Afonso, [2026.12.15 15:31]
+Olá a todos, eu sou ( Afonso )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( Rafael) a ser promovido a Elite ( S )!
+
+💰 Recebi com sucesso ( 200 ) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d9f984a71bf3f080a3a9f05e433c549ab3dff34d2dd1982da6a195848b90781.png)
+[Contexto 2](../../assets/originals/ea2efd32fbf3d5af782842382b92efb914418d4bd335dc943d4ad6452acc24f5.png)
+[Contexto 3](../../assets/originals/0911c8d25256ddf5564c7090ff284c42384d12ba58515edfeb457b784882f90d.png)
+[Contexto 4](../../assets/originals/3e2b999561010451c3a2b3fd9dc4f34665d2ed3c74ae26e12e41f5b747396d75.png)
+[Contexto 5](../../assets/originals/56108fc31e6d53ddfe8252b028913c3ef64d3d7c9e788b36d8a229c570aada19.png)
+[Contexto 6](../../assets/originals/8b47e0e071848affd63f1a3b3a63acf0db6fcd808e1296f7117ee56aa55bc2b4.png)
+[Contexto 7](../../assets/originals/6d65260387a729f5e65d4c198af9dc13cbe90cbfd796086b21a87dc6c50daf1d.png)
+[Contexto 8](../../assets/originals/b086ca4385befd0b9934e2f37d6a22ae3f0a0fadf0929bbe0f14eb6a2ff817ae.png)
+
