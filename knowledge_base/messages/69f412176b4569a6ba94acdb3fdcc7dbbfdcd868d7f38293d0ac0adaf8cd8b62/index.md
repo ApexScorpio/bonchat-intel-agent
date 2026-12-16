@@ -10058,3 +10058,317 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1cf6defa719680b5616f8fd18e6fabee941c1c392989eb859c127573ea2db516.png)
 [Contexto 8](../../assets/originals/648a7462b9dd05dee7cb467211a48f86cba1e191886005c89b16b97ec2e26969.png)
 
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/58596f4ec68a1feb8f2226904d5f8989eed9780025cff39916abb2c8b945931c.png)
+
+```text
+María, [2026.12.15 13:09]
+partilhar
+
+Elena, [2026.12.15 13:09]
+partilhar
+
+Rozelia, [2026.12.15 13:09]
+partilhar
+
+Renato, [2026.12.15 13:09]
+Partilha
+
+Mayeuris, [2026.12.15 13:09]
+partilhar
+
+Fabíola Mourão, [2026.12.15 13:09]
+Em
+
+Erick, [2026.12.15 13:09]
+partilhar sempre
+
+Hermes, [2026.12.15 13:09]
+Partilhar
+
+Ferr.:, [2026.12.15 13:09]
+Partilha
+
+brunonettoo, [2026.12.15 13:09]
+Partilhar
+
+Barbosa, [2026.12.15 13:09]
+Partilhar
+
+Iolanda Gomes, [2026.12.15 13:09]
+partilhar
+
+Janaina Cordeiro, [2026.12.15 13:09]
+partilhar
+
+Rosi Soares, [2026.12.15 13:09]
+partilhar
+
+Andrea, [2026.12.15 13:09]
+Partilhar
+
+Lourdes Br, [2026.12.15 13:09]
+partilhar
+
+steve, [2026.12.15 13:09]
+partilhar
+
+Dayana, [2026.12.15 13:09]
+partilhar
+
+Edu, [2026.12.15 13:09]
+partilhar
+
+jucilene, [2026.12.15 13:09]
+partilhar
+
+Gouveia, [2026.12.15 13:09]
+partilhar
+
+djalo1, [2026.12.15 13:09]
+partilhar
+
+Sandy, [2026.12.15 13:09]
+Partilhar
+
+Francisco, [2026.12.15 13:09]
+partilha sempre
+
+Olinda, [2026.12.15 13:09]
+compartilha com o  outro
+
+Joaquim, [2026.12.15 13:09]
+partilhar
+
+Daniel, [2026.12.15 13:09]
+partilhar
+
+lauri, [2026.12.15 13:10]
+partilhar
+
+Gil Guimarães, [2026.12.15 13:10]
+Partilhar
+
+janaina silvino, [2026.12.15 13:10]
+Partilhar
+
+Mendonca, [2026.12.15 13:10]
+partilhar
+
+Scila, [2026.12.15 13:10]
+Partilhar
+
+Miranda, [2026.12.15 13:10]
+Partilhar
+
+10494, [2026.12.15 13:10]
+conserteza
+
+Santos, [2026.12.15 13:10]
+partilhar
+
+maria Lourenço, [2026.12.15 13:10]
+partilhar
+
+alan, [2026.12.15 13:10]
+partilhar
+
+Wilson, [2026.12.15 13:10]
+Partilhar
+
+Pinto, [2026.12.15 13:10]
+partilhar
+
+Jean Tubarão, [2026.12.15 13:10]
+partilhar
+
+mariocosta, [2026.12.15 13:10]
+partilhar
+
+Flora, [2026.12.15 13:10]
+partilhar
+
+Nàdiia Pinto 🦋, [2026.12.15 13:10]
+Partilhar
+
+Alessandra, [2026.12.15 13:10]
+partilhar
+
+Marcos H fonseca silva, [2026.12.15 13:10]
+Partilhar
+
+Sergio Santos, [2026.12.15 13:10]
+fazer partilha
+
+Adalberto, [2026.12.15 13:10]
+Partilhar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/648a7462b9dd05dee7cb467211a48f86cba1e191886005c89b16b97ec2e26969.png)
+[Contexto 2](../../assets/originals/40ada41d478f8c38277ea25981b915cc9f8ea24c1ff27c67ee92cfda6588c475.png)
+[Contexto 3](../../assets/originals/9014ed4cb38ca1f54502e2fa09b79837513eafe800b2fc66030425c83dacfef7.png)
+[Contexto 4](../../assets/originals/34357028d7cc7bef95187d47705f289056f421d2524c8066480fd7fe2c216418.png)
+[Contexto 5](../../assets/originals/c131be6a3fb8cc19fd4ce75c8bda0a5795285a1c7ab30f0ce4f917c94db17ce5.png)
+[Contexto 6](../../assets/originals/bdb0f96ff7480958c9cfc67626b9b5c9e277fee84a8405a93a16947e78b0dae6.png)
+[Contexto 7](../../assets/originals/3fcbfbd675a0342252ef5909ee3a9fab8d28363e6538a7d19b424ab617b3a84f.png)
+[Contexto 8](../../assets/originals/58596f4ec68a1feb8f2226904d5f8989eed9780025cff39916abb2c8b945931c.png)
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/de7bf4d799a0673ffb1c8b33552fcecf957e760aa44480398df3644c24e3b8c8.png)
+
+```text
+Araújo, [2026.12.15 13:09]
+participar
+
+Cris, [2026.12.15 13:09]
+perfiro partilhar
+
+jhenifer, [2026.12.15 13:09]
+Partilhar
+
+correia, [2026.12.15 13:09]
+Partilhar
+
+Marramaque, [2026.12.15 13:09]
+partilhar
+
+Zuleica, [2026.12.15 13:09]
+partilhar
+
+nikolly, [2026.12.15 13:09]
+partilha
+
+Lara Carmo, [2026.12.15 13:09]
+Partilhar
+
+steve, [2026.12.15 13:09]
+SIM
+
+Sandra de Sá Pereira, [2026.12.15 13:09]
+Partilhar
+
+Niine, [2026.12.15 13:09]
+partilhar
+
+Bruno Cardoso, [2026.12.15 13:09]
+partilhar
+
+Tiago, [2026.12.15 13:09]
+partilha
+
+REMO, [2026.12.15 13:09]
+partilha
+
+debora almada, [2026.12.15 13:09]
+Partilhar sempre óbvio
+
+Nini, [2026.12.15 13:09]
+partilhar
+
+nuñez, [2026.12.15 13:09]
+partilhar
+
+Galyna, [2026.12.15 13:09]
+Partilhar
+
+Junior, [2026.12.15 13:09]
+patrilha com os outros
+
+Lívia Jardim, [2026.12.15 13:09]
+partilhar com os outros
+
+Lavres, [2026.12.15 13:09]
+partilhar
+
+Maria Santos, [2026.12.15 13:09]
+Partilhar
+
+MayaCesar, [2026.12.15 13:09]
+partinhar
+
+Azorianguy, [2026.12.15 13:09]
+partilhar
+
+Maria, [2026.12.15 13:09]
+partilhar
+
+Paulo, [2026.12.15 13:09]
+partilhar
+
+Sirlei Aparecida Silva, [2026.12.15 13:09]
+não tenho fundo pra investir
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 13:09]
+partilhar é indispensável
+
+Ana Cunha, [2026.12.15 13:09]
+Partilhar
+
+Moraes, [2026.12.15 13:09]
+Partilhar
+
+Tatyna, [2026.12.15 13:09]
+partilhar
+
+Vanessa Cardoso, [2026.12.15 13:09]
+partilhar
+
+Antonio Jimenez, [2026.12.15 13:09]
+levantar o meu
+
+Ray, [2026.12.15 13:09]
+levantar
+
+Marcelo C, [2026.12.15 13:09]
+partilhar
+
+María, [2026.12.15 13:09]
+partilhar
+
+Elena, [2026.12.15 13:09]
+partilhar
+
+Rozelia, [2026.12.15 13:09]
+partilhar
+
+Renato, [2026.12.15 13:09]
+Partilha
+
+Mayeuris, [2026.12.15 13:09]
+partilhar
+
+Fabíola Mourão, [2026.12.15 13:09]
+Em
+
+Erick, [2026.12.15 13:09]
+partilhar sempre
+
+Hermes, [2026.12.15 13:09]
+Partilhar
+
+Ferr.:, [2026.12.15 13:09]
+Partilha
+
+brunonettoo, [2026.12.15 13:09]
+Partilhar
+
+Barbosa, [2026.12.15 13:09]
+Partilhar
+
+Iolanda Gomes, [2026.12.15 13:09]
+partilhar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/58596f4ec68a1feb8f2226904d5f8989eed9780025cff39916abb2c8b945931c.png)
+[Contexto 2](../../assets/originals/5009609e444c27992283d2eb55c06d3adfbb2647d03675d98ae5e2978f425c06.png)
+[Contexto 3](../../assets/originals/b062475a366ddaf9dfb6cce1e5db838a4922d3d78e082b8c1fda7036a19bd369.png)
+[Contexto 4](../../assets/originals/702d0811a9ac152511d395dde9c2aaa3e774677527afaf48f3bc1cb08ea6c2d1.png)
+[Contexto 5](../../assets/originals/a4f7306756b43ae92549ec852474903338b1e8281415f05d021a72905ae93e29.png)
+[Contexto 6](../../assets/originals/6548bb10df2efdc88073f2e75e65d177664526463df30df1bd7f068a7fd43670.png)
+[Contexto 7](../../assets/originals/74f4b6ee454fe9132ba0fb17096d6efb4fa3ade79fb187b152c7861f4383c4cc.png)
+[Contexto 8](../../assets/originals/de7bf4d799a0673ffb1c8b33552fcecf957e760aa44480398df3644c24e3b8c8.png)
+
