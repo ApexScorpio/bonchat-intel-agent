@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T11:36:28.241106",
+  "at": "2026-12-16T11:37:01.469156",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -236,16 +236,70 @@
       "normal_message_copy_complete": true
     },
     "TIMI-68": {
-      "complete": false,
-      "reason": "leitura nativa por lotes",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; cartões de contacto guardados como imagem (exceção aprovada)",
+      "group_header_verified": true,
       "scan_key": "3cb188e0d15b62b06defb1ed2a749747948cdb5a223325b4629845be58e19673",
       "frames": 974,
-      "native_blocks": 138,
-      "native_error_count": 1,
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 2662.094,
+      "native_published": true,
       "native_text_complete": false,
+      "archive": "knowledge_base/messages/3cb188e0d15b62b06defb1ed2a749747948cdb5a223325b4629845be58e19673/index.md",
+      "remote_commit": "073bf8b41d606550aa3e394792235fe16e042c66",
       "native_message_copy_complete": false,
-      "normal_message_copy_complete": false
+      "normal_message_copy_complete": true,
+      "complete_with_asset_exceptions": true,
+      "asset_copy_exceptions": [
+        {
+          "kind": "contact_card",
+          "block_id": "a670c93d79e583d9cb22f57d653e89bad05a2fce5c9df2acf92bc474caee667b",
+          "raw_sha256": "4365f2375f44894e879b41ea0ecd41da58c695e5475e1231675339107c73d20f",
+          "selected_messages": 16,
+          "copied_headers": 15,
+          "omitted_items": 1,
+          "approval_id": "user_contact_cards_as_images_20261216",
+          "classification": "exact_known_native_contact_ui",
+          "native_text_copied": false,
+          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
+          "rect": [
+            88,
+            36,
+            338,
+            139
+          ],
+          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
+          "frame_hash": "4080721353f966447b627290e2c99ef5c75f9d3be0b52c77c69d66b85ebbeebe",
+          "original_sha256": "30e6857cdfb9945ac1008c1d78bae8c7218b8d2b592c70afd4a3a190327d8b02",
+          "image": "knowledge_base/assets/originals/30e6857cdfb9945ac1008c1d78bae8c7218b8d2b592c70afd4a3a190327d8b02.png",
+          "card_pixels_sha256": "d384c0d07c40e1dbdac7c415b178f90b614d49da871b1fd28782b21ba955f80b"
+        },
+        {
+          "kind": "contact_card",
+          "block_id": "6b5dd8daf4ad59c1d718c278aea2818c63d1f63ad6c1fc9c6c5b9632e28f5dc1",
+          "raw_sha256": "527d454f6d89c20fad8a1fd07de6dd2df291cf9621c2d4a6d10a621be492c188",
+          "selected_messages": 12,
+          "copied_headers": 11,
+          "omitted_items": 1,
+          "approval_id": "user_contact_cards_as_images_20261216",
+          "classification": "exact_known_native_contact_ui",
+          "native_text_copied": false,
+          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
+          "rect": [
+            88,
+            36,
+            338,
+            139
+          ],
+          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
+          "frame_hash": "4080721353f966447b627290e2c99ef5c75f9d3be0b52c77c69d66b85ebbeebe",
+          "original_sha256": "30e6857cdfb9945ac1008c1d78bae8c7218b8d2b592c70afd4a3a190327d8b02",
+          "image": "knowledge_base/assets/originals/30e6857cdfb9945ac1008c1d78bae8c7218b8d2b592c70afd4a3a190327d8b02.png",
+          "card_pixels_sha256": "d384c0d07c40e1dbdac7c415b178f90b614d49da871b1fd28782b21ba955f80b"
+        }
+      ]
     },
     "TIMI--NO.08": {
       "complete": true,
@@ -263,7 +317,7 @@
       "remote_commit": "e50fb147a2a21d4119b159c97d3324df243252e2"
     }
   },
-  "complete": false,
+  "complete": true,
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
@@ -275,7 +329,8 @@
     "67455694086e0ef9c720e6d4ae8035c996dae078addb5bf9f7210852d1cc9f8e",
     "7f25b8571155b743bd03b41204684b09549da37e76ed9648eccdb37cc8b9075c",
     "2f438514bbd36ad326089f501eb409ec5e51913c65ca740ed3d7cbc286070fe1",
-    "69f412176b4569a6ba94acdb3fdcc7dbbfdcd868d7f38293d0ac0adaf8cd8b62"
+    "69f412176b4569a6ba94acdb3fdcc7dbbfdcd868d7f38293d0ac0adaf8cd8b62",
+    "3cb188e0d15b62b06defb1ed2a749747948cdb5a223325b4629845be58e19673"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -284,19 +339,20 @@
     "native_copy_seconds": 108.518,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 2662.234,
+    "elapsed_seconds": 2695.453,
     "native_batch_elapsed_seconds": 1690.077,
     "native_batch_views": 497,
     "native_batch_messages": 1106
   },
   "purpose": null,
   "scope_id": null,
-  "full_calendar_day_complete": false,
+  "full_calendar_day_complete": true,
   "status_scope": "daily",
-  "normal_message_copy_complete": false,
+  "normal_message_copy_complete": true,
   "asset_exception_groups": [
     "Parceiro sénior.",
-    "Theodore.Grupo de Agentes20"
+    "Theodore.Grupo de Agentes20",
+    "TIMI-68"
   ],
   "pending_original_scans": [
     {
@@ -1738,13 +1794,7 @@
       "channel": "TIMI-68",
       "frames": 530,
       "captured_at": "2026-12-16T00:31:58.220781"
-    },
-    {
-      "scan_key": "3cb188e0d15b62b06defb1ed2a749747948cdb5a223325b4629845be58e19673",
-      "channel": "TIMI-68",
-      "frames": 974,
-      "captured_at": "2026-12-16T00:31:58.220781"
     }
   ],
-  "latest_native_commit": "478405d819618db4e4dfd87a37f174a25475f538"
+  "latest_native_commit": "073bf8b41d606550aa3e394792235fe16e042c66"
 }
