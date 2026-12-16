@@ -4604,3 +4604,218 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/06d9475d86ccaab551fbc7f4e856d71203c1161afcfb4bee6697414cd6f6819c.png)
 [Contexto 8](../../assets/originals/7c38fac5386fac473972d7c7cd5a48f89aa168054efa45480f26b698c68a608c.png)
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/0478c718a6e7c93d65eee7b98a3fc146f23f520d7c6a546b4a9c188fcddd04e8.png)
+
+```text
+CZ, [2026.12.15 18:16]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 18:17]
+👏🏻👏🏻
+
+Salvador, [2026.12.15 18:20]
+Com esta conversa percebi que desenvolver parcerias exige mais do que procurar lojas É importante conhecer as necessidades dos comerciantes e seguir os procedimentos corretos Vou estar mais atento às oportunidades na minha região e contactar o gestor sempre que encontrar um parceiro adequado
+
+TIMI--NO.08, [2026.12.15 18:24]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 18:24]
+🎉🎉🎉Parabéns ao Adriano, que recrutou 3 pessoas e solicitou metade da recompensa SS Elite por formação de equipa, no valor de 500 USDT.
+Ao atingir 5 pessoas na equipa, pode continuar a receber mais 500 USDT de recompensa Elite por formação de equipa.
+
+Lucy MArie, [2026.12.15 18:30]
+Se ainda houver alguma coisa que não perceba pode perguntar que todos nós o ajudaremos
+
+Salvador, [2026.12.15 18:32]
+Muito obrigado pela sua ajuda
+
+ivone manjate, [2026.12.15 18:32]
+é verdade
+
+ACAC, [2026.12.15 18:34]
+[ Foto ]
+
+ACAC, [2026.12.15 18:35]
+Consegui convidar a minha família para se juntar ao TIMI e tornar-se parceira TIMI, para juntos gerarmos rendimentos no TIMI. Agradeço ao TIMI: já recebi a recompensa da comissão de convite e ainda tenho uma recompensa extra de 50% sobre a comissão.
+
+Suzana Alcantara, [2026.12.15 18:36]
+De nada na grande família TIMI precisamos de nos ajudar uns aos outros
+
+TIMI, [2026.12.15 18:37]
+[ Vídeo ]
+
+ACAC, [2026.12.15 18:39]
+Olá a todos, sou a ACAC. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.15 18:40]
+[ Vídeo ]
+
+TIMI, [2026.12.15 18:40]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Salvador, [2026.12.15 18:40]
+🙏🏻🙏🏻
+
+ACAC, [2026.12.15 18:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c38fac5386fac473972d7c7cd5a48f89aa168054efa45480f26b698c68a608c.png)
+[Contexto 2](../../assets/originals/7b8d137e6406b2a30b3b0711ac91fbea5838407337b1fde40ff3e1860ac20cc2.png)
+[Contexto 3](../../assets/originals/a5e03fd4e2b69bb2c967911589bef84def871ef6220d2e1a85366e8cf0e1ffb5.png)
+[Contexto 4](../../assets/originals/c606cd740f84697c3f2d79ed63b22efc10fbe32fb4d4d8ded6603d96eab19964.png)
+[Contexto 5](../../assets/originals/6a1a7ea7b07a4ce91159d2fc49f98a6448b8ea8f811146e508edcb770908645f.png)
+[Contexto 6](../../assets/originals/5264c617bed3db90d21dae501f4e694b929e4264166c580f7448c3efa4337f88.png)
+[Contexto 7](../../assets/originals/af41f5d71168e6f7cc8648abb4962ad10d925d2e9e918f4e57a25b25f830d37d.png)
+[Contexto 8](../../assets/originals/0478c718a6e7c93d65eee7b98a3fc146f23f520d7c6a546b4a9c188fcddd04e8.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/98d7cf8fd0e41d1d548b9b26494abefad5adf4780bf07d598f35eaa0e121be04.png)
+
+```text
+Lucy MArie, [2026.12.15 18:04]
+Sim de acordo com as regras de recompensa divulgadas anteriormente quem conseguir encontrar uma loja parceira elegível pode receber 100 USDT
+
+Lucy MArie, [2026.12.15 18:04]
+[ Foto ]
+
+Francisco, [2026.12.15 18:06]
+Olá a todos, sou o Alberto!
+
+Completei o desafio de 15 dias para novos membros, consegui convidar um parceiro e recebi estas recompensas:
+
+🏆 Recompensa de convite: 195 USDT
+🏆 Bónus extra de recrutamento de 50%: 97,5 USDT
+🏆 Recompensa do desafio de 15 dias: 100 USDT
+🏆 Recompensa de pontos: 3 pontos
+
+Um obrigado especial aos meus amigos Celsio e Alexey, por todo o apoio e ajuda que me deram sempre! A seguir, o meu objetivo é ser promovido a agente, continuar a melhorar e fazer crescer a equipa. Basta estares disposto a agir e a não desistir, e vais ter oportunidade de ganhar bons retornos com o teu próprio esforço! 💪
+
+TIMI Mall — Administrador, [2026.12.15 18:07]
+📌📌📌 Atenção, parceiros: esta noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+⚠️⚠️⚠️Faltam 2 horas para o início da compra. Pedimos a todos os parceiros que organizem o seu tempo, para evitarem perder o horário.
+
+Suzana Alcantara, [2026.12.15 18:08]
+Mas acho que todos não devem concentrar toda a atenção na recompensa se não compreenderem bem a situação do comerciante mesmo que registem quantidade a cooperação verdadeiramente estável pode não se concretizar mais tarde
+
+Salvador, [2026.12.15 18:11]
+Percebi primeiro encontrar um comerciante adequado e só depois confirmar a cooperação assim é mais seguro Além disso se os novos parceiros quiserem conhecer melhor a TIMI também podem ir ao centro de formação offline
+
+Lucy MArie, [2026.12.15 18:13]
+Sim atualmente o centro de formação de Sintra tem a Aline responsável pelo acolhimento e o centro de formação de São João da Madeira tem a Liliana Leal responsável
+
+Suzana Alcantara, [2026.12.15 18:16]
+Acho que a comunicação offline é muito útil para os novos parceiros alguns detalhes de operação e cooperação não são necessariamente fáceis de compreender no grupo se tiverem oportunidade de conhecer no local no centro de formação também podem colocar as suas dúvidas atempadamente
+
+CZ, [2026.12.15 18:16]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 18:17]
+👏🏻👏🏻
+
+Salvador, [2026.12.15 18:20]
+Com esta conversa percebi que desenvolver parcerias exige mais do que procurar lojas É importante conhecer as necessidades dos comerciantes e seguir os procedimentos corretos Vou estar mais atento às oportunidades na minha região e contactar o gestor sempre que encontrar um parceiro adequado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/257f98863850e112cc87ca71676e08f9bfa264a42f4194d23c5ac742c19d395c.png)
+[Contexto 2](../../assets/originals/e2893fdf60456436198bd9169f7957a4ff670005277b868ecf23dd091265370b.png)
+[Contexto 3](../../assets/originals/dfa1b4c0a65301b2ec56f33143dd79b6bef8f27e89e3bfeedcafbd62cb2d0c7a.png)
+[Contexto 4](../../assets/originals/a113742240f193a02dff855f6e95f8989fda82a6dd5a5702afac917203a666d1.png)
+[Contexto 5](../../assets/originals/af1358452e9f5423898036f1521a61bb864f791b791a68d1512dc1012360454c.png)
+[Contexto 6](../../assets/originals/b615b25297f78b5501d9b3fbc4aaa6c3e1da03622b169e1ea9576443f7b0e221.png)
+[Contexto 7](../../assets/originals/8ff4012b62381ea2289f129c9a3cda1de9336c540e751287e08de35b63da0263.png)
+[Contexto 8](../../assets/originals/98d7cf8fd0e41d1d548b9b26494abefad5adf4780bf07d598f35eaa0e121be04.png)
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/a5bd63c992781477f92ae8fe09f1125d18f4bfac696bee77f5e197184608af78.png)
+
+```text
+Paulinho Couto, [2026.12.15 17:48]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 17:48]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Salvador, [2026.12.15 17:52]
+Alguém mencionou anteriormente o Google Maps acho que isso é bastante prático os comerciantes parceiros também podem através do mapa permitir que os clientes das proximidades encontrem a sua loja
+
+MiGo, [2026.12.15 17:53]
+[ Foto ]
+
+MiGo, [2026.12.15 17:54]
+Às 19h00, depois de o código ser divulgado no grupo, ajudo o novo parceiro a ativar o dispositivo T5, para assim começar a gerar rendimentos do dispositivo. O meu amigo também recebeu o direito de 7 dias do dispositivo T5. 😊👍
+
+Lucy MArie, [2026.12.15 17:55]
+Sim após obter o consentimento do comerciante pode-se de acordo com os arranjos reais ajudar a completar as informações da loja no Google Maps para que os clientes possam consultar mais facilmente a localização e as informações relacionadas
+
+TIMI--NO.08, [2026.12.15 17:57]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 17:57]
+🎉 Um excelente parceiro do Brasil, Alisson, organizou ativamente uma reunião presencial em equipa!
+
+As reuniões presenciais não só aproximam os parceiros, como também proporcionam oportunidades de comunicação cara a cara, partilha de experiências e resolução de problemas.
+
+Esperamos que mais parceiros organizem ativamente intercâmbios presenciais, aprendam uns com os outros e progridam em conjunto, tornando o desenvolvimento da equipa mais sólido! 👏💪
+
+Rogerio, [2026.12.15 17:58]
+parabéns
+
+Suzana Alcantara, [2026.12.15 17:58]
+Especialmente algumas lojas de pequena dimensão cujos proprietários podem não ter muito tempo no dia a dia para gerir as informações online se as informações forem organizadas de forma mais completa também será mais fácil para os clientes encontrarem a loja
+
+Salvador, [2026.12.15 18:01]
+Além dos benefícios do próprio comerciante os parceiros que participam na procura de lojas parceiras também têm uma recompensa correspondente
+
+João Victor, [2026.12.15 18:01]
+boa tarde a todos
+
+Lucy MArie, [2026.12.15 18:04]
+Sim de acordo com as regras de recompensa divulgadas anteriormente quem conseguir encontrar uma loja parceira elegível pode receber 100 USDT
+
+Lucy MArie, [2026.12.15 18:04]
+[ Foto ]
+
+Francisco, [2026.12.15 18:06]
+Olá a todos, sou o Alberto!
+
+Completei o desafio de 15 dias para novos membros, consegui convidar um parceiro e recebi estas recompensas:
+
+🏆 Recompensa de convite: 195 USDT
+🏆 Bónus extra de recrutamento de 50%: 97,5 USDT
+🏆 Recompensa do desafio de 15 dias: 100 USDT
+🏆 Recompensa de pontos: 3 pontos
+
+Um obrigado especial aos meus amigos Celsio e Alexey, por todo o apoio e ajuda que me deram sempre! A seguir, o meu objetivo é ser promovido a agente, continuar a melhorar e fazer crescer a equipa. Basta estares disposto a agir e a não desistir, e vais ter oportunidade de ganhar bons retornos com o teu próprio esforço! 💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/98d7cf8fd0e41d1d548b9b26494abefad5adf4780bf07d598f35eaa0e121be04.png)
+[Contexto 2](../../assets/originals/0f141b8f3167f384e01fc37e9f533a08c7a9ab69b23c92c0d667e5c751eb8a39.png)
+[Contexto 3](../../assets/originals/aab789f007af0aa434d6edb9a17740ca98aa39d4adf7b117ce31f5aeb2da9399.png)
+[Contexto 4](../../assets/originals/b4b34954608feb00b16f5911005c83f31c8f525198dd9fa55c76822e9f3a0b9f.png)
+[Contexto 5](../../assets/originals/ef832cc6070ff66241155a946f1a01189e395c9fc1772bf19b2d2c827f4f477b.png)
+[Contexto 6](../../assets/originals/abf0508450f828cdfd82f8155dbac846c92adb03f5d60ccf984be5158a47b516.png)
+[Contexto 7](../../assets/originals/a4344ad09739e59b91c34835c816638a26cb2acfb8a5c48eaca6b2f7b6cc18ad.png)
+[Contexto 8](../../assets/originals/a5bd63c992781477f92ae8fe09f1125d18f4bfac696bee77f5e197184608af78.png)
+
