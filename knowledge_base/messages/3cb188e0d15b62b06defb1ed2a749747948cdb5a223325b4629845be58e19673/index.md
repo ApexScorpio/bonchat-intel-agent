@@ -11936,3 +11936,236 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/beed59a6cad87b10c82906d6fbe9b397bce2d7ae97309f9b8469a902efddad6b.png)
 [Contexto 8](../../assets/originals/7200fc74ea8294201aa6eb1ff47fc4b93ee0427cc7934a9d115b1697241523b7.png)
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/0215fc4700458545890561de75809814aeaa021836d825c964563b43f8e00bef.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.15 11:30]
+📌 📌 📌  Atenção, parceiros: faltam 30 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+⚠️Atenção: estes ténis de desporto com benefícios só têm 2 períodos de compra — hoje ao meio-dia e à noite — e depois terminam.
+
+Fernando, [2026.12.15 11:33]
+Bom dia, Família Timi.
+
+Fernando, [2026.12.15 11:33]
+[ Foto ]
+
+Thiago Madeira, [2026.12.15 11:33]
+Bom diaa
+
+Fernando, [2026.12.15 11:33]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 11:40]
+📌 📌 📌  Atenção, parceiros: faltam 20 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+⚠️Atenção: estes ténis de desporto com benefícios só têm 2 períodos de compra — hoje ao meio-dia e à noite — e depois terminam.
+
+Eva Horta, [2026.12.15 11:41]
+Sorteio da sorte: quem sair com um número da sorte terminado em 44 recebe uma recompensa de prémio exclusivo no valor de 150 USDT.
+
+Eva Horta, [2026.12.15 11:41]
+Código de troca da sorte: 435544
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:41]
+Como participar?
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:44]
+Alguém pode explicar?
+
+Eva Horta, [2026.12.15 11:45]
+nas reuniões a que asistir as reuniões  do Theodore
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:46]
+Está bem.
+
+Sonia, [2026.12.15 11:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7200fc74ea8294201aa6eb1ff47fc4b93ee0427cc7934a9d115b1697241523b7.png)
+[Contexto 2](../../assets/originals/0c0f845d2c08f6bfb1ba2087c40a788689e4ecd8f17b1afb982fe5da02209e38.png)
+[Contexto 3](../../assets/originals/603a2187f8470d8e34b7482c1e098e545ca3d62c7bb648b87016d900bc1ae1c1.png)
+[Contexto 4](../../assets/originals/9ec5d677c14ce9aa3a9a47b23d64fa19808ad7fcd3baf8a2cf3df2bac07769d4.png)
+[Contexto 5](../../assets/originals/e802479265daf57f716651ab2fc8805d565126de9ad43774ae799739b8c8d3ad.png)
+[Contexto 6](../../assets/originals/93014828ea3ef7c21e955fcda35c4bea17ec822430e8d77f18f0810ce5e449b8.png)
+[Contexto 7](../../assets/originals/9917dcc14981bf489fe409e7fcb2183eda854409a7d07be11efdb011db145fe7.png)
+[Contexto 8](../../assets/originals/0215fc4700458545890561de75809814aeaa021836d825c964563b43f8e00bef.png)
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/761d7257b4fa75444881706dadb6b5a8b05818e543c8b15f04cff9f5611854ca.png)
+
+```text
+Beatriz, [2026.12.15 11:23]
+[ Foto ]
+
+Beatriz, [2026.12.15 11:23]
+📢 Aviso importante de reunião da TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá recompensas de USDT pela sorte durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e se informem uns aos outros junto dos membros das equipas, garantindo que a informação importante chegue atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de reputação deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se, efetivamente, não puderem participar por motivos de trabalho, familiares ou outros motivos importantes, informem antecipadamente o vosso gestor.
+
+Beatriz, [2026.12.15 11:23]
+[ Foto ]
+
+Braz, [2026.12.15 11:23]
+[ Foto ]
+
+Braz, [2026.12.15 11:23]
+bora bora
+
+Cátia, [2026.12.15 11:28]
+Bom dia a todos
+
+Ediney007, [2026.12.15 11:29]
+📢 Aviso de reunião TIMI-68
+
+Esta noite, às 21:00, haverá uma reunião no grupo TIMI-68, com foco na apresentação da atual política de benefícios e assuntos relacionados, e com uma recompensa especial de USDT da sorte preparada.
+
+Avisem uns aos outros e compareçam sem falta. Os parceiros que faltarem repetidamente sem justificação terão 5 a 10 pontos de credibilidade deduzidos conforme as regras.
+
+⏰ Hoje às 21:00, não faltem!
+
+TIMI Mall — Administrador, [2026.12.15 11:30]
+📌 📌 📌  Atenção, parceiros: faltam 30 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+⚠️Atenção: estes ténis de desporto com benefícios só têm 2 períodos de compra — hoje ao meio-dia e à noite — e depois terminam.
+
+Fernando, [2026.12.15 11:33]
+Bom dia, Família Timi.
+
+Fernando, [2026.12.15 11:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0215fc4700458545890561de75809814aeaa021836d825c964563b43f8e00bef.png)
+[Contexto 2](../../assets/originals/f6e17e7d5babfdaaf079d871856c1b8422d3d0b95d0a3a0a5305e756c980fa2b.png)
+[Contexto 3](../../assets/originals/b43e7f48c41ede227b0d2348cab910045e5e09ad73ba398462acc310453468f3.png)
+[Contexto 4](../../assets/originals/361ae44f4d456f92c09bcc821b34e97302e982efc71af812e771fb614a872064.png)
+[Contexto 5](../../assets/originals/97e6685bc3997e762227aed95451b959f339b783d428fb0fee2edbc7f9969385.png)
+[Contexto 6](../../assets/originals/36ab4fcd02bd2c44a2db52259ae3c163f086422d4c4a0d978882c7a7cf736d99.png)
+[Contexto 7](../../assets/originals/24c003b8af7c6a3394313d9283836260d4b84c840e1f2e1568e41072b44da3b7.png)
+[Contexto 8](../../assets/originals/761d7257b4fa75444881706dadb6b5a8b05818e543c8b15f04cff9f5611854ca.png)
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/147cb53a9dd5b70c915ba1d9b06e9d8ba1d652e6778cb0583820686c8dc734b2.png)
+
+```text
+Beatriz, [2026.12.15 11:23]
+O horário de abertura da atividade é em hora de Portugal:
+
+12:00—13:00
+
+20:00—21:00
+
+O valor de participação neste produto é de 600 USDT, o ciclo do produto é de 15 dias e cada parceiro pode comprar, no máximo, 3 unidades.
+
+Beatriz, [2026.12.15 11:23]
+Se tiver interesse na área do MALL, pode contactar a assistente MALL do respetivo gestor para conhecer as informações do projeto e, depois, decidir se participa de acordo com a sua situação real.
+
+Beatriz, [2026.12.15 11:23]
+A seguir, gostaria de falar com todos sobre a confiança entre parceiros e a política de proteção de ativos da empresa.
+
+Beatriz, [2026.12.15 11:23]
+[ Foto ]
+
+Beatriz, [2026.12.15 11:23]
+[ Vídeo ]
+
+Beatriz, [2026.12.15 11:23]
+Quer no desenvolvimento pessoal quer na construção de equipas, a base da cooperação é sempre a confiança mútua, e a confiança vem do conhecimento pleno e da comunicação transparente.
+
+Beatriz, [2026.12.15 11:23]
+No processo de expansão do mercado, é inevitável encontrar alguns amigos que tenham dúvidas em relação à TIMI; isso é perfeitamente normal.
+
+Beatriz, [2026.12.15 11:23]
+O que é preciso fazer não é apressar-se a convencê-los, mas sim responder com paciência às suas perguntas, para que compreendam claramente o modelo de cooperação, as responsabilidades de ambas as partes e as condições concretas da política de proteção de ativos.
+
+Beatriz, [2026.12.15 11:23]
+Se os parceiros existentes ainda tiverem dúvidas quanto a continuar a cooperação, podem também contactar o seu gestor para conhecer o processo de pedido de devolução dos fundos, as condições aplicáveis e os custos relevantes, e só depois decidir se continuam a cooperação.
+
+Beatriz, [2026.12.15 11:23]
+Espero que cada parceiro possa desenvolver a cooperação de forma voluntária, com base numa compreensão plena.
+
+Beatriz, [2026.12.15 11:23]
+O fim de 2026 está cada vez mais próximo. Espero que todos revejam seriamente os seus objetivos anuais, vejam que planos ainda não foram concluídos e que problemas dos membros da equipa ainda precisam da nossa ajuda para serem resolvidos.
+
+Beatriz, [2026.12.15 11:23]
+O desenvolvimento do mercado não depende de uma única atividade, mas sim da aprendizagem contínua, da comunicação proativa e da ação concreta de cada parceiro.
+
+Beatriz, [2026.12.15 11:23]
+Espero que todos acolham 2027 com objetivos mais claros e uma atitude mais positiva!
+
+Beatriz, [2026.12.15 11:23]
+Por fim, peço a todos que estejam atentos às informações sobre a reunião do diretor-geral, organizem o seu tempo com antecedência e participem na reunião com atenção.
+
+Beatriz, [2026.12.15 11:23]
+[ Foto ]
+
+Beatriz, [2026.12.15 11:23]
+📢 Aviso importante de reunião da TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá recompensas de USDT pela sorte durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e se informem uns aos outros junto dos membros das equipas, garantindo que a informação importante chegue atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de reputação deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se, efetivamente, não puderem participar por motivos de trabalho, familiares ou outros motivos importantes, informem antecipadamente o vosso gestor.
+
+Beatriz, [2026.12.15 11:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/761d7257b4fa75444881706dadb6b5a8b05818e543c8b15f04cff9f5611854ca.png)
+[Contexto 2](../../assets/originals/20e6338591535b5e6a13b3cf52de58955560d841e28d67a4385eb808308d1686.png)
+[Contexto 3](../../assets/originals/0a9e9dc6e0de31b3acbcbec80cd767e4a2804ee53066fa480136d7b22fa03ad6.png)
+[Contexto 4](../../assets/originals/893fa1fc472a46330c012b9acb9ca19183a88952878bfa4216e23923296006a3.png)
+[Contexto 5](../../assets/originals/7105f7e9d91f66d194cc444616bedc8628c8ad52016531da675ba3c1862c7d39.png)
+[Contexto 6](../../assets/originals/bcd50a0ea4faa1d32ad5ded9e264b456d1ad5a6fea1a8094b4c0a8e60265c169.png)
+[Contexto 7](../../assets/originals/b72294766ea885e1fb5c27c8f37678f69570ce26c04bb42daf0b2428727cd937.png)
+[Contexto 8](../../assets/originals/147cb53a9dd5b70c915ba1d9b06e9d8ba1d652e6778cb0583820686c8dc734b2.png)
+
