@@ -556,3 +556,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c2db6b84605664ced5ec51d77fa4c3ea622e919491426c1029bcfc58a6fb15a9.png)
 [Contexto 8](../../assets/originals/1b7fe9847db544021eddaa2cd5f57a29114a41fd05436f4b7300e4217e87b8b7.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/a1c9d76b317096e060e2ce965a58fc081c1affc4ad9fca1a5a73656595a20a57.png)
+
+```text
+Lucy MArie, [2026.12.15 20:12]
+[ Foto ]
+
+Sara, [2026.12.15 20:12]
+Não estou a conseguir
+
+Lucy MArie, [2026.12.15 20:12]
+[ Foto ]
+
+Pedro, [2026.12.15 20:12]
+[ Foto ]
+
+Pedro, [2026.12.15 20:12]
+[ Foto ]
+
+Pedro, [2026.12.15 20:12]
+[ Foto ]
+
+Pedro, [2026.12.15 20:12]
+Comprei duas vezes. 😊😜
+
+Lopo, [2026.12.15 20:13]
+[ Foto ]
+
+Maria Esteves, [2026.12.15 20:13]
+Boa noite 🥱
+
+Victor De Avila, [2026.12.15 20:13]
+É só o problema do código? Você já comprou outros produtos ou é a primeira vez?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69c3fea0663f56d93efe8a9a303ca6e928e0c36a3efe481fd26982d153d46bb3.png)
+[Contexto 2](../../assets/originals/8cd89f2f4a85afc5d8b08ce79d4d27f296d7714515a2593d367ba8bb56d5c6c3.png)
+[Contexto 3](../../assets/originals/d62bd646962644fc8cf368cbfe328e48d69da19ae66888129f961ace3767cdb9.png)
+[Contexto 4](../../assets/originals/a9c9c7199a1b14c6c15b0cd61170245fed72b4978ca0100e5d9cf94a1954ee70.png)
+[Contexto 5](../../assets/originals/a5fda903ec03c32fb50fec933e859f9b679e091060db895b7109b181deadb1db.png)
+[Contexto 6](../../assets/originals/c9e7bfc3e16560cf3534425a50e70536f4f611bff6ba7013f3c6e61d7ec9b72b.png)
+[Contexto 7](../../assets/originals/bccf1239aa0096196f260a02ded4c6f19caf800563e6763b1501f423384dde50.png)
+[Contexto 8](../../assets/originals/a1c9d76b317096e060e2ce965a58fc081c1affc4ad9fca1a5a73656595a20a57.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/8cbb2ede7099140098f1c3b0a495f1e4654e3bb5015bd9d69cb88043ab63c972.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.15 20:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:09]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 57% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Nadisonc7, [2026.12.15 20:09]
+boa tarde
+
+nunes, [2026.12.15 20:10]
+[ Foto ]
+
+Tiago, [2026.12.15 20:10]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 20:10]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 20:12]
+[ Foto ]
+
+Sara, [2026.12.15 20:12]
+Não estou a conseguir
+
+Lucy MArie, [2026.12.15 20:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a1c9d76b317096e060e2ce965a58fc081c1affc4ad9fca1a5a73656595a20a57.png)
+[Contexto 2](../../assets/originals/417941062642b53e4b46bdaaa18597581cdf060ee66697d290532cdf44f70646.png)
+[Contexto 3](../../assets/originals/6d0c667d939101903ca8b8172c65856610ee3736c9815d7f88d4edddcfe67d60.png)
+[Contexto 4](../../assets/originals/41d1c06a6ebc218fe7333a42b963acb7b9cc9cc24a9e6282b4811805a87e07a6.png)
+[Contexto 5](../../assets/originals/f897593c6dea5a2b96d7dd7c6bb42b68e55ea938a8a23140dac0c6ce94b2f9d5.png)
+[Contexto 6](../../assets/originals/4c7a09a1d691d5d684a13c1c4b9e9d86eadf5ee0ece33f18046bd7e79275db76.png)
+[Contexto 7](../../assets/originals/8963fe66e8bb0828f24d4560197a85d526f1c78f12df3648f098c54d05efcae4.png)
+[Contexto 8](../../assets/originals/8cbb2ede7099140098f1c3b0a495f1e4654e3bb5015bd9d69cb88043ab63c972.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/b026cdbe86b82664208210c7770b663650e01d25cdf69bc68fd292078f063a97.png)
+
+```text
+Francisco, [2026.12.15 20:07]
+[ Foto ]
+
+Francisco, [2026.12.15 20:07]
+[ Foto ]
+
+Sergio Santos, [2026.12.15 20:08]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 20:08]
+[ Foto ]
+
+Victor De Avila, [2026.12.15 20:09]
+E aí Sara? Deu certo?
+
+TIMI Mall — Administrador, [2026.12.15 20:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:09]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 57% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Nadisonc7, [2026.12.15 20:09]
+boa tarde
+
+nunes, [2026.12.15 20:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8cbb2ede7099140098f1c3b0a495f1e4654e3bb5015bd9d69cb88043ab63c972.png)
+[Contexto 2](../../assets/originals/eec1f24142aad16f5861183949303136e54981cd1706bd51595bb2ae6b1b834d.png)
+[Contexto 3](../../assets/originals/a1291969aa4ae04d512f9eb0245a8ff44cdaff3827c7f606bc93c8bf8c19be9d.png)
+[Contexto 4](../../assets/originals/a364d29cbebd62fa8bfda7287527305eae96c1ee7a0b08f70b42172ef57d41b0.png)
+[Contexto 5](../../assets/originals/c1c005dbb304f6c94d986fb945fd337c3f980d15c8c81981b4396e350c1d2f13.png)
+[Contexto 6](../../assets/originals/e1646af1eb814d2356ce86ec247305dfefc7e4245432c706f23a4e20aad93092.png)
+[Contexto 7](../../assets/originals/64e28d6b1b1d4df6c736c67aa235abae8a8134087fb58f4bd21744dc57c4da5c.png)
+[Contexto 8](../../assets/originals/b026cdbe86b82664208210c7770b663650e01d25cdf69bc68fd292078f063a97.png)
+
