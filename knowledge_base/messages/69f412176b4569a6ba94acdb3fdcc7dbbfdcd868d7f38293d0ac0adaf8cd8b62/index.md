@@ -5604,3 +5604,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6cac9f4883f106e6234876e51f9cfc66436e5e0a5f80d0f14040374fc3e46503.png)
 [Contexto 8](../../assets/originals/e8e05f57aebd26544cc0a5a0bb19b6f3931e4ebcbc8920230e11399ee0c68375.png)
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/7673859e9d52b38dd97748c14e78856e7ae87449eb745536dff633ed94de53d1.png)
+
+```text
+Rodrigues, [2026.12.15 16:17]
+[ Foto ]
+
+Rodrigues, [2026.12.15 16:17]
+1,35 😊 obrigada
+
+Ildefonso, [2026.12.15 16:17]
+diz esgotado
+
+Ana, [2026.12.15 16:17]
+[ Foto ]
+
+Ana, [2026.12.15 16:17]
+obrigado Timi
+
+João, [2026.12.15 16:18]
+Aproveitando este benefício, convidei a minha família a juntar-se ao TIMI e tornar-se parceira TIMI. Neste momento, os meus familiares ainda podem ter o dispositivo T6 e usufruir de 7 dias de rendimentos do dispositivo.
+
+Andy, [2026.12.15 16:18]
+1,11
+
+Alex Novais, [2026.12.15 16:18]
+Toda minha equipa pegou código. Obrigado TIMI ❤️
+
+Alex Novais, [2026.12.15 16:18]
+[ Vídeo ]
+
+Rompão, [2026.12.15 16:18]
+Qual è o codigo
+
+Conceição, [2026.12.15 16:18]
+0.76
+
+Quaresma Vaz, [2026.12.15 16:18]
+[ Foto ]
+
+Ferr.:, [2026.12.15 16:18]
+[ Foto ]
+
+Ildefonso, [2026.12.15 16:19]
+nada
+
+João, [2026.12.15 16:19]
+Olá a todos, sou o João. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+tinoco, [2026.12.15 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e8e05f57aebd26544cc0a5a0bb19b6f3931e4ebcbc8920230e11399ee0c68375.png)
+[Contexto 2](../../assets/originals/c2dec53aa15f9b09e8e536e722303b248b993333020fddd28812a27afeefcc7e.png)
+[Contexto 3](../../assets/originals/4cdbd136df3c93eafc74ba710da1037855f61f60270a25cdcb6dec15c03ccec6.png)
+[Contexto 4](../../assets/originals/0baa96246799abadb363cdc7d11ea820bf08e8999eee8eae0d315c7b7b446f24.png)
+[Contexto 5](../../assets/originals/388a0379c10e8a98c8213ab21a4691bc9a2e4c15edb2768a7dbfc75c339d08e3.png)
+[Contexto 6](../../assets/originals/7f250aa208c80fba32bc592b68172e4ed46c4c55e265b87494ce686c974cdedb.png)
+[Contexto 7](../../assets/originals/539c6add63d76a87f46e3f23a817877dee6da7331c9a7daf89ab46b87d88091b.png)
+[Contexto 8](../../assets/originals/7673859e9d52b38dd97748c14e78856e7ae87449eb745536dff633ed94de53d1.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/3bab3dbaa0fd1456ff02266a6a7e7e0f785663ec6a635ec50942a4cc7365f36c.png)
+
+```text
+Nelson Sousa, [2026.12.15 16:15]
+[ Foto ]
+
+Iasmin Belchior, [2026.12.15 16:15]
+1,09
+
+Juyce, [2026.12.15 16:15]
+obrigado timi
+
+Mily, [2026.12.15 16:15]
+As pessoas não percebem 😞
+
+Cristian, [2026.12.15 16:15]
+1,35
+obrigado!
+
+Helenita, [2026.12.15 16:15]
+Boa tarde
+
+Nelson Sousa, [2026.12.15 16:15]
+0.35
+
+Lourdes Br, [2026.12.15 16:16]
+obrigado.
+
+Alicia, [2026.12.15 16:16]
+Como faz pra pegar o bônus?
+
+Laura, [2026.12.15 16:16]
+[ Foto ]
+
+Ildefonso, [2026.12.15 16:16]
+nao consegui
+
+João, [2026.12.15 16:16]
+[ Foto ]
+
+Agata, [2026.12.15 16:17]
+ponha mais OK OK OK
+
+Rodrigues, [2026.12.15 16:17]
+[ Foto ]
+
+Rodrigues, [2026.12.15 16:17]
+1,35 😊 obrigada
+
+Ildefonso, [2026.12.15 16:17]
+diz esgotado
+
+Ana, [2026.12.15 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/177f2265ab4007a29f0dd4b476628cd2332586c1e95e0f746b040c81370d99d1.png)
+[Contexto 2](../../assets/originals/6c245b300518efbe2d5fd99ee113ff23b8076b8d2bd8a695f7bb9c6f7c79ed0b.png)
+[Contexto 3](../../assets/originals/4ad42a7711afbdcbe01f72e7cb15e9726671a3be769760cc7111bcec21711954.png)
+[Contexto 4](../../assets/originals/d4e15c0b7204ff1f46adaf28feafdaab4ee42d0d508562a9530621773ab7133f.png)
+[Contexto 5](../../assets/originals/ebec029171f6a91081dac26b77416615f3ea0b08d6e9d1a0e57bc82516bcc6e2.png)
+[Contexto 6](../../assets/originals/3fd5546694d1a3bee3676247fbe455b4ab777ca6d478f92b4549766582c9002a.png)
+[Contexto 7](../../assets/originals/3d314e79bfc5ec91271abb24229d5fe0d567b0e4b8b52e6763b8622ab05777ac.png)
+[Contexto 8](../../assets/originals/3bab3dbaa0fd1456ff02266a6a7e7e0f785663ec6a635ec50942a4cc7365f36c.png)
+
