@@ -7477,3 +7477,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6d65260387a729f5e65d4c198af9dc13cbe90cbfd796086b21a87dc6c50daf1d.png)
 [Contexto 8](../../assets/originals/b086ca4385befd0b9934e2f37d6a22ae3f0a0fadf0929bbe0f14eb6a2ff817ae.png)
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/2a879ddeed4275dc45d01e52ce673966acb3d7eb96bc9e3eae00ca8f33881ad9.png)
+
+```text
+André, [2026.12.15 15:04]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 15:05]
+Claro que pode quando sair habitualmente preste mais atenção se encontrar uma zona de publicidade adequada pode tirar fotografias e registar a localização específica
+
+André, [2026.12.15 15:05]
+Olá a todos, sou o André. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Paulinho Couto, [2026.12.15 15:08]
+Mas é melhor tirar as fotografias de ângulos diferentes para que o gestor possa compreender a situação no local e também facilitar a avaliação posterior sobre se vale a pena uma análise mais aprofundada
+
+vanessa, [2026.12.15 15:08]
+olá
+
+Cláudia, [2026.12.15 15:09]
+[ Foto ]
+
+Rosi Soares, [2026.12.15 15:10]
+já normalizou. obrigado pela atenção ☺️
+
+Cláudia, [2026.12.15 15:10]
+Já consegui juntar-me ao TIMI, tornar-me parceiro TIMI e ainda usufruir do benefício de 7 dias de rendimentos do dispositivo T6. 😊👏👏👏👏👏
+
+Lucy MArie, [2026.12.15 15:11]
+De nada 😘
+
+Rodrigo, [2026.12.15 15:12]
+Então se já houver painéis publicitários de outras marcas nas proximidades isso significa que esta zona é relativamente adequada para publicidade
+
+Túlio Vaz, [2026.12.15 15:15]
+Certo o direito de uso do espaço a licença de publicidade e os custos relacionados precisam de ser confirmados antecipadamente não se pode considerar apenas o efeito da publicidade e ignorar os procedimentos práticos
+
+Rodrigo, [2026.12.15 15:19]
+Antes pensava que bastava encontrar o local e a empresa tratava logo da produção agora é que percebi que ainda é preciso passar por vários processos de aprovação
+
+TIMI, [2026.12.15 15:21]
+[ Vídeo ]
+
+TIMI, [2026.12.15 15:21]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+jeff, [2026.12.15 15:23]
+Olá a todos! Sou a Jeferson.
+
+Hoje consegui ajudar o membro da minha equipa, Rosângela, a alcançar o nível de Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+
+Túlio Vaz, [2026.12.15 15:23]
+Estes passos são todos necessários primeiro prepare bem os documentos depois confirme com o gestor e os arranjos seguintes ficarão mais claros
+
+rosangela, [2026.12.15 15:25]
+Olá a todos! Sou o Rosângela.
+
+Consegui recrutar o meu terceiro membro e fui promovido a Agente Júnior SS Elite.
+
+Recebi uma recompensa de 150 USDT do Plano de Crescimento para Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Total de recompensas recebidas: 314USDT!**
+
+Obrigado ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para fazer crescer a equipa em conjunto! 👏
+
+Olivia, [2026.12.15 15:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b086ca4385befd0b9934e2f37d6a22ae3f0a0fadf0929bbe0f14eb6a2ff817ae.png)
+[Contexto 2](../../assets/originals/a9694087ff77ca80e6af034a25d55300ddb1b0800c1d3950dffe0ec6cce34fe1.png)
+[Contexto 3](../../assets/originals/759fee31e64dbf4956691678c2d2879beba9aeb5ff82aac5a94b6d6317f06e5e.png)
+[Contexto 4](../../assets/originals/e65d24ffc1177424a114f649e0cb6e291f68c2ae5ab056978baf8052dc62145e.png)
+[Contexto 5](../../assets/originals/9498230ff9db7a7f974a095fa84db6a959a376296d19bd74b49f65e9b21184df.png)
+[Contexto 6](../../assets/originals/8bf117320682573e6d1630490331fd2a71a50c5438b9ead78a7c14f1953f60ad.png)
+[Contexto 7](../../assets/originals/041c7fc8db0d6e183e81c4438157e3e040fcbd4254eb15a091b3834813a79515.png)
+[Contexto 8](../../assets/originals/2a879ddeed4275dc45d01e52ce673966acb3d7eb96bc9e3eae00ca8f33881ad9.png)
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/8553de675f33405a6b8b25c634b0a267cc2fbb8c3d12e6aed877756771be6915.png)
+
+```text
+Túlio Vaz, [2026.12.15 14:54]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 14:54]
+[ Foto ]
+
+Rosi Soares, [2026.12.15 14:55]
+nenhum desses links estão a abrir
+
+Paulinho Couto, [2026.12.15 14:57]
+Também é preciso considerar o ângulo de exposição do painel publicitário se as pessoas que passam não conseguirem ver bem mesmo que o local seja bom o efeito da publicidade também pode ser afetado
+
+Lucy MArie, [2026.12.15 14:57]
+Consigo abrir normalmente pode partilhar uma captura de ecrã
+
+nunes, [2026.12.15 14:58]
+também gostava de por na minha cidade
+
+Rosi Soares, [2026.12.15 14:58]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 15:01]
+Pode tentar sair e voltar a entrar
+
+Rodrigo, [2026.12.15 15:02]
+Visto isto a avaliação prévia é mais complicada do que eu pensava os parceiros comuns também podem participar na procura destes locais
+
+Túlio Vaz, [2026.12.15 15:02]
+Pode ver se há locais adequados perto de onde vive e depois enviar a localização ao seu gestor ele dirá como proceder
+
+André, [2026.12.15 15:04]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 15:05]
+Claro que pode quando sair habitualmente preste mais atenção se encontrar uma zona de publicidade adequada pode tirar fotografias e registar a localização específica
+
+André, [2026.12.15 15:05]
+Olá a todos, sou o André. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Paulinho Couto, [2026.12.15 15:08]
+Mas é melhor tirar as fotografias de ângulos diferentes para que o gestor possa compreender a situação no local e também facilitar a avaliação posterior sobre se vale a pena uma análise mais aprofundada
+
+vanessa, [2026.12.15 15:08]
+olá
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a879ddeed4275dc45d01e52ce673966acb3d7eb96bc9e3eae00ca8f33881ad9.png)
+[Contexto 2](../../assets/originals/9b057949501658c34f14eeaabd0859d6089045c953e40844f2cef628e8a08132.png)
+[Contexto 3](../../assets/originals/d8852a1aeb8a9ea2df53df98377983db56c88c368907998f680b1e234e224b76.png)
+[Contexto 4](../../assets/originals/04109eb4c15f7d19ac8d208ab86727d29371eefe7e7543fe572b8d6d001467e7.png)
+[Contexto 5](../../assets/originals/193bba703cecd6af96c47cbbf071cbacf899976b7e12b9a648f3294f29e3e90e.png)
+[Contexto 6](../../assets/originals/b8339504ee358ace1e2caf3012f897a10ddc14fbaf0cde7be2375384b9a5f761.png)
+[Contexto 7](../../assets/originals/0280519de3d8b479f61b4350f1a9bbc0814aed8931a1ac5f84f94a9d4144a73b.png)
+[Contexto 8](../../assets/originals/8553de675f33405a6b8b25c634b0a267cc2fbb8c3d12e6aed877756771be6915.png)
+
