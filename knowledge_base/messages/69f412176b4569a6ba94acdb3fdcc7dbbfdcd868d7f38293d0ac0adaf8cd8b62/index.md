@@ -2422,3 +2422,168 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/14b6973a84e2bd0adb18db565f0fc62c3a1a9e66bcfb3009739101f2d9c8a9fb.png)
 [Contexto 8](../../assets/originals/48a0f93cc5c7fd0f672471881a17521a5fdbe78fa77a8fa5f1ad82a00ae755d4.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/87819aa83c094cb2df45eecb431c0245d9f83eb5d37b4c3681aa8b8490b12cbf.png)
+
+```text
+Lucy MArie, [2026.12.15 20:12]
+[ Foto ]
+
+Tchura Ngongo, [2026.12.15 20:12]
+presente
+
+Shina, [2026.12.15 20:12]
+presente
+
+Rui Brito, [2026.12.15 20:12]
+😂😂
+
+Ruth, [2026.12.15 20:12]
+Oi
+
+Jose, [2026.12.15 20:12]
+presente
+
+paulamiranda, [2026.12.15 20:12]
+Presente
+
+Ruth, [2026.12.15 20:12]
+Boa noite
+
+Rui Brito, [2026.12.15 20:12]
+estão presentes no que??
+
+Ruth, [2026.12.15 20:12]
+Presente
+
+Rui Brito, [2026.12.15 20:12]
+a reunião é amanha !!!
+
+Pedro, [2026.12.15 20:12]
+[ Foto ]
+
+Pedro, [2026.12.15 20:12]
+[ Foto ]
+
+Pedro, [2026.12.15 20:12]
+[ Foto ]
+
+Pedro, [2026.12.15 20:13]
+Comprei duas vezes. 😊😜
+
+Maria Esteves, [2026.12.15 20:13]
+Boa noite 👍
+
+Branca Correia, [2026.12.15 20:13]
+[ Vídeo ]
+
+Aliona, [2026.12.15 20:13]
+Pois á reunião é amanhã
+
+Luisa Domingos, [2026.12.15 20:13]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48a0f93cc5c7fd0f672471881a17521a5fdbe78fa77a8fa5f1ad82a00ae755d4.png)
+[Contexto 2](../../assets/originals/b196bc7f7d5269085b48eb340b82e6d86c1cd01a9cedccecddf50c3bfbc94e0e.png)
+[Contexto 3](../../assets/originals/2fb7ab4a5a2701576c768129e33f02850b1cec044c3187ea8afa0e6f4789accd.png)
+[Contexto 4](../../assets/originals/31b30f8d1ef6cb393f67e87fb7399491da0f7763c10c6b474f21c141b9ac5f4c.png)
+[Contexto 5](../../assets/originals/9b13198c55ea52be4c78262d31747a5baebed0ec3d5638e6f87e2f92d7efe817.png)
+[Contexto 6](../../assets/originals/b2fe53776667eb90c8df39ea7128c1beb4046d239302359cac59130229e0bd2c.png)
+[Contexto 7](../../assets/originals/0d73ddf01242ae5f5356aa37255526e924249d1d3be81d9ce6a1c1afa214ba54.png)
+[Contexto 8](../../assets/originals/87819aa83c094cb2df45eecb431c0245d9f83eb5d37b4c3681aa8b8490b12cbf.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/4c1115f35e07c0ebb67e260b1d9a04c6f577776d4ce2bf72c8903019a675c7af.png)
+
+```text
+Paulinho Couto, [2026.12.15 20:10]
+[ Foto ]
+
+Simone, [2026.12.15 20:11]
+Parabéns a todos que conseguiram aplicar.
+
+Mãda, [2026.12.15 20:11]
+boas
+
+SERGIOSILVA, [2026.12.15 20:11]
+📢 Aviso importante de reunião da TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá recompensas de USDT pela sorte durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e se informem uns aos outros junto dos membros das equipas, garantindo que a informação importante chegue atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de reputação deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se, efetivamente, não puderem participar por motivos de trabalho, familiares ou outros motivos importantes, informem antecipadamente o vosso gestor.
+
+Maimuna, [2026.12.15 20:11]
+Boa noite
+
+Aliona, [2026.12.15 20:11]
+Pois eu também estão curiosa porque todos estão á dizer presente sê amanhã é reunião com Jonathan
+
+Mariama, [2026.12.15 20:11]
+Boa noite
+
+Muller, [2026.12.15 20:11]
+Boa noite
+
+miranda jr, [2026.12.15 20:11]
+Boa noite
+
+Lilly, [2026.12.15 20:11]
+Presente
+
+Vargas, [2026.12.15 20:11]
+boa noite
+
+dos santos, [2026.12.15 20:11]
+presente
+
+Soares, [2026.12.15 20:12]
+Boa noite
+
+maria, [2026.12.15 20:12]
+presente
+
+eunice, [2026.12.15 20:12]
+Présente
+
+Sandoval.meo@gmail.com, [2026.12.15 20:12]
+boa noite
+
+Lucy MArie, [2026.12.15 20:12]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 20:12]
+[ Foto ]
+
+Tchura Ngongo, [2026.12.15 20:12]
+presente
+
+Shina, [2026.12.15 20:12]
+presente
+
+Rui Brito, [2026.12.15 20:12]
+😂😂
+
+Ruth, [2026.12.15 20:12]
+Oi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3cdaa8430e78d223098a5ad4383ad42f789d722598bd609bad0386b0b46e4ef7.png)
+[Contexto 2](../../assets/originals/cc983f375a356826e9e308df3fc59dd52ad9f82e0d5a47adde36d6270b17377c.png)
+[Contexto 3](../../assets/originals/e77440eb4581ee156531c9484ac75ae9e2f71bdd515dc03dca153d5a8f95a82e.png)
+[Contexto 4](../../assets/originals/e849b4ddd06dab31d5f13a0ea477f3a594ded899df906e621d2800622b82ee47.png)
+[Contexto 5](../../assets/originals/186ef0747079199b9a31666f4c1429ac054ea91515f4a24abf66d7cbc729cf91.png)
+[Contexto 6](../../assets/originals/6f94e97c17e1be6c2a12c310322ac4460da790461534d77db3eef69da0225fea.png)
+[Contexto 7](../../assets/originals/e50fed4bf77630c215431955c54d57463633b7a46b867beced26d00736b8a926.png)
+[Contexto 8](../../assets/originals/4c1115f35e07c0ebb67e260b1d9a04c6f577776d4ce2bf72c8903019a675c7af.png)
+
