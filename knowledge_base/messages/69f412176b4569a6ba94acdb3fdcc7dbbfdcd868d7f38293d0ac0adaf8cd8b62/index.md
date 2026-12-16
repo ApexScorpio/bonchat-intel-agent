@@ -11863,3 +11863,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2300fb445dd5451f7d03073bb4ce1dd8a52368a1cd4f94bce6a29b0b0ad356fe.png)
 [Contexto 8](../../assets/originals/c4cfa8265b829c5e7266d3af4e90bf3fea44b04dcaa204742f16be78ee5e39bf.png)
 
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/518b758eb7be3b9e1b926de1442c7d993e460d81f45c4726c67cda82cfe340b1.png)
+
+```text
+Pedro Bureman, [2026.12.15 12:29]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.15 12:30]
+Já notifiquei os membros da minha equipa
+
+Ruan Andrade, [2026.12.15 12:31]
+Ok
+
+Helena, [2026.12.15 12:32]
+Onde é que vai ser realizado
+
+valerio Rosario Vaz, [2026.12.15 12:32]
+[ Foto ]
+
+Malik, [2026.12.15 12:33]
+Bom dia
+
+Nini, [2026.12.15 12:33]
+.
+
+Suzana Alcantara, [2026.12.15 12:33]
+A reunião realizase no grupo 08 da TIMI
+
+TIMI--NO.08, [2026.12.15 12:35]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 12:35]
+🎉 Parabéns ao Fernando, parceiro da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Cada promoção é o testemunho do esforço e da dedicação, e também um passo importante rumo a uma nova etapa. Esperamos que o Fernando continue a manter uma atitude proativa e empreendedora, assuma um papel de liderança, ajude mais parceiros a aprender e a crescer, e fortaleça a equipa!
+
+Esperamos também que os outros parceiros sigam o exemplo do Fernando, ajam ativamente, se aperfeiçoem constantemente e procurem alcançar novas conquistas o mais breve possível! 👏
+
+valerio Rosario Vaz, [2026.12.15 12:37]
+[ Foto ]
+
+Inês, [2026.12.15 12:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c4cfa8265b829c5e7266d3af4e90bf3fea44b04dcaa204742f16be78ee5e39bf.png)
+[Contexto 2](../../assets/originals/ec8ab82bc8beabe8022c5bf8bc286e7600a2b5b06c985e0e8dd3964858d0fdd8.png)
+[Contexto 3](../../assets/originals/2b58135c81cbc04fe339b2b97001432ac827115fb975a139ce91d8f9eb802a6a.png)
+[Contexto 4](../../assets/originals/04f5ca02858d602215645a0868b63219a0076f422e1bb34524d1086f48d56cb7.png)
+[Contexto 5](../../assets/originals/78ae993802a87f5d7eb6081b71ba116bc6191bf32a97626c4f7d5883089743db.png)
+[Contexto 6](../../assets/originals/63577b1a7bc6346ea2fdab197eb48e9c5eee048799d963771d07395fe682fdd1.png)
+[Contexto 7](../../assets/originals/5213559c9cbc698bf71bcc250490f1bc2cdc30984181bf65f42b46f8f35e9163.png)
+[Contexto 8](../../assets/originals/518b758eb7be3b9e1b926de1442c7d993e460d81f45c4726c67cda82cfe340b1.png)
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/70771c2278b8f31d1bb854a85b2c94f2e42eea835b7b33bb6386081a232989bc.png)
+
+```text
+Telmó, [2026.12.15 12:15]
+[ Foto ]
+
+coelho, [2026.12.15 12:21]
+Bom diaaa
+
+Dino Silva, [2026.12.15 12:23]
+[ Foto ]
+
+Inaldo Paquete, [2026.12.15 12:25]
+Bom
+
+Inaldo Paquete, [2026.12.15 12:25]
+Dia
+
+TIMI--NO.08, [2026.12.15 12:27]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 12:27]
+🎉 🎉 🎉 O agente José, da equipa do gestor Theodore, participou no sorteio Elite e ganhou um iPhone 18 no valor equivalente a 2200 USDT.
+
+l, [2026.12.15 12:28]
+Código da tarde
+
+Túlio Vaz, [2026.12.15 12:29]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 12:29]
+📢 Aviso importante de reunião TIMI
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá prémios de sorte em USDT durante a reunião.
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Pedro Bureman, [2026.12.15 12:29]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.15 12:30]
+Já notifiquei os membros da minha equipa
+
+Ruan Andrade, [2026.12.15 12:31]
+Ok
+
+Helena, [2026.12.15 12:32]
+Onde é que vai ser realizado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/518b758eb7be3b9e1b926de1442c7d993e460d81f45c4726c67cda82cfe340b1.png)
+[Contexto 2](../../assets/originals/1222a9bab419263c2a47402bcc504d82e881816f4bf98a1f41802319113f45b0.png)
+[Contexto 3](../../assets/originals/e2f837d42aced7bca6841cc0cb64f3b09a47091a1f3b9de5f154b6eab57adff1.png)
+[Contexto 4](../../assets/originals/f715c503cfb1ed924de6ec031c82dbd20a12672def50700f6e0d4abfc13a14fd.png)
+[Contexto 5](../../assets/originals/561f117cbe4be8001aabc2d15de962afa2e71f7ed1cf10cea2f31b8e3a03096f.png)
+[Contexto 6](../../assets/originals/43918575f5c212a0fb1b18e95b18d31a2ccce3bc38da1d869e8b988bc5500de7.png)
+[Contexto 7](../../assets/originals/fca6e5e0da566617df7a9e852d4c2d987577bdcf2168f35720fe8344dfa4d464.png)
+[Contexto 8](../../assets/originals/70771c2278b8f31d1bb854a85b2c94f2e42eea835b7b33bb6386081a232989bc.png)
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/5532d2b1cac4d3823cd04c2e03529237d829346e048980677a892a0b09890655.png)
+
+```text
+Helena, [2026.12.15 12:12]
+[ Foto ]
+
+lei, [2026.12.15 12:12]
+bom dia
+
+Bermudo, [2026.12.15 12:14]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 12:14]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 12:14]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 87% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Robin, [2026.12.15 12:14]
+bom dia
+
+joceliatimi, [2026.12.15 12:15]
+[ Foto ]
+
+Telmó, [2026.12.15 12:15]
+[ Foto ]
+
+coelho, [2026.12.15 12:21]
+Bom diaaa
+
+Dino Silva, [2026.12.15 12:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad255ac489ad7e4a1c878a296f82562d9fd514ffa6cc82f590d291d7735b8b8b.png)
+[Contexto 2](../../assets/originals/d51eaca52f73af417222c934f6cf0bb8838af821b013e608e462bfcfafc02f67.png)
+[Contexto 3](../../assets/originals/4030c42fd0568188da9cf8db31da719cbbc26bf2e7fb895892b11c3b0aed4a24.png)
+[Contexto 4](../../assets/originals/3710721d68a9fe7f2954cb5073838001f93f9780d72554ecbbd3d36686042b1f.png)
+[Contexto 5](../../assets/originals/98f11cdd537eb40994eca905d5c2f352bf77e840fea14aec30545277414e4869.png)
+[Contexto 6](../../assets/originals/53aef39dd3da8aa66dd2b59c4206bb6ddcb433d5a959ba3c2c16f884d3f4161c.png)
+[Contexto 7](../../assets/originals/d95b94f9562515a0d6d0f254eb5b3c90e50fbc0dfe42659dccb6603a8db8ca7a.png)
+[Contexto 8](../../assets/originals/5532d2b1cac4d3823cd04c2e03529237d829346e048980677a892a0b09890655.png)
+
