@@ -12169,3 +12169,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b72294766ea885e1fb5c27c8f37678f69570ce26c04bb42daf0b2428727cd937.png)
 [Contexto 8](../../assets/originals/147cb53a9dd5b70c915ba1d9b06e9d8ba1d652e6778cb0583820686c8dc734b2.png)
 
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/1b3ecca89cb21143ea291cc9302ad9911760d436c1c1329a504fd945e260e90e.png)
+
+```text
+maria quintinhas, [2026.12.15 11:21]
+[ Foto ]
+
+Beatriz, [2026.12.15 11:23]
+Bom dia a todos os parceiros da TIMI!
+
+Beatriz, [2026.12.15 11:23]
+Para atingir a meta faseada de 2% de quota de mercado até ao final de dezembro de 2026, a empresa lançou uma nova ronda de atividades limitadas de fim de ano, esperando alargar ainda mais a influência da marca, dar a conhecer a TIMI a mais pessoas e, ao mesmo tempo, criar mais oportunidades de intercâmbio de mercado e de desenvolvimento de equipas para os parceiros.
+
+Beatriz, [2026.12.15 11:23]
+A maior característica desta atividade é que tanto os parceiros novos como os antigos podem usufruir dos respetivos benefícios da atividade.
+
+Beatriz, [2026.12.15 11:23]
+[ Foto ]
+
+Beatriz, [2026.12.15 11:23]
+Em primeiro lugar, a recompensa de recomendação para os parceiros existentes: durante a atividade, a recompensa aumenta 50%.
+
+Recomendar parceiro T3: 56 + 28 = 84 USDT
+
+Recomendar parceiro T4: 195 + 97,5 = 292,5 USDT
+
+Recomendar parceiro T5: 405 + 202,5 = 607,5 USDT
+
+Beatriz, [2026.12.15 11:23]
+Em segundo lugar, os benefícios exclusivos para novos parceiros.
+
+Escolher o equipamento T3: usufruir do benefício de rendimento do equipamento T4 durante 3 dias.
+
+Escolher o equipamento T4: usufruir do benefício de rendimento do equipamento T5 durante 5 dias.
+
+Escolher o equipamento T5: usufruir do benefício de rendimento do equipamento T6 durante 7 dias.
+
+Beatriz, [2026.12.15 11:23]
+Período da atividade: de 14 a 20 de dezembro.
+
+Durante a atividade, é proibido que uma pessoa utilize várias contas; as recompensas correspondentes devem ser solicitadas junto dos respetivos gestores.
+
+Beatriz, [2026.12.15 11:23]
+Espero que, no decorrer do trabalho de mercado, não se limitem a apresentar os benefícios da atividade, mas ajudem também os novos parceiros a compreender plenamente o modelo de cooperação da TIMI e as regras da atividade, para que decidam autonomamente se participam ou não.
+
+Beatriz, [2026.12.15 11:23]
+Além disso, gostaria também de recordar a todos uma questão sobre a atividade do TIMI MALL.
+
+Beatriz, [2026.12.15 11:23]
+[ Foto ]
+
+Beatriz, [2026.12.15 11:23]
+O horário de abertura da atividade é em hora de Portugal:
+
+12:00—13:00
+
+20:00—21:00
+
+O valor de participação neste produto é de 600 USDT, o ciclo do produto é de 15 dias e cada parceiro pode comprar, no máximo, 3 unidades.
+
+Beatriz, [2026.12.15 11:23]
+Se tiver interesse na área do MALL, pode contactar a assistente MALL do respetivo gestor para conhecer as informações do projeto e, depois, decidir se participa de acordo com a sua situação real.
+
+Beatriz, [2026.12.15 11:23]
+A seguir, gostaria de falar com todos sobre a confiança entre parceiros e a política de proteção de ativos da empresa.
+
+Beatriz, [2026.12.15 11:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/147cb53a9dd5b70c915ba1d9b06e9d8ba1d652e6778cb0583820686c8dc734b2.png)
+[Contexto 2](../../assets/originals/c516340a04a303bb28c5d8b7bc714abdf49204381346199cd2eaca3db47f694e.png)
+[Contexto 3](../../assets/originals/c9f067cf47cb8cea5a1a0fe4c4f703d5c9181be65389ebbd107df89c83a77ffc.png)
+[Contexto 4](../../assets/originals/22446f45edbe133c999da1b2029dfe922375dd907a9b635ffba85d3184156252.png)
+[Contexto 5](../../assets/originals/29a310b4e11b58512895571a5f55629ae3d087c7cde2cd42217f29bab50d4b2f.png)
+[Contexto 6](../../assets/originals/3ff02a5c1eb21ad7206b17564f8d3d6ead2b80a2c4950af5d9c390fb97a441c9.png)
+[Contexto 7](../../assets/originals/8e16559679019bb7474f25dc70b60af0c4c74f77548f88cf5fbd07734fb4fdd2.png)
+[Contexto 8](../../assets/originals/1b3ecca89cb21143ea291cc9302ad9911760d436c1c1329a504fd945e260e90e.png)
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/3cf48a295149447880d3fb3307b60f2a3931d67ab2afd9a404e646b6982d0fcb.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.15 11:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 11:06]
+📌📌📌 Atenção, parceiros: restam 400 vagas para os ténis de desporto com benefícios da loja TIMI — 200 serão abertas hoje ao meio-dia, às 12h00. Os parceiros que pretendem comprar podem contactar agora o seu referenciador ou o assistente da loja do gestor, para os ajudar a depositar antecipadamente fundos suficientes e evitar perder o horário de compra.
+
+⚠️Atenção: faltam 1 horas para o início da compra.
+
+Nadisonc7, [2026.12.15 11:08]
+bom dia
+
+Nataliya, [2026.12.15 11:09]
+Bom dia!
+
+Aliona, [2026.12.15 11:11]
+bom dia
+
+Nuno Soares, [2026.12.15 11:12]
+bons dias
+
+Ailine, [2026.12.15 11:13]
+bom dia
+
+Sousa, [2026.12.15 11:14]
+Bom dia
+
+maria quintinhas, [2026.12.15 11:15]
+.
+
+Ferr.:, [2026.12.15 11:15]
+Bom-dia
+
+maria, [2026.12.15 11:15]
+bom dia
+
+maria quintinhas, [2026.12.15 11:15]
+bom dia
+
+MNEVES, [2026.12.15 11:15]
+Bom dia parceiros!
+
+lucio, [2026.12.15 11:15]
+bom dia
+
+Luciana Monteiro, [2026.12.15 11:16]
+bom dia
+
+Emanuel Q, [2026.12.15 11:17]
+Bom dia família TIMI
+
+taci, [2026.12.15 11:17]
+Bom dia
+
+Fernandes, [2026.12.15 11:19]
+código
+
+maria quintinhas, [2026.12.15 11:21]
+[ Foto ]
+
+Beatriz, [2026.12.15 11:23]
+Bom dia a todos os parceiros da TIMI!
+
+Beatriz, [2026.12.15 11:23]
+Para atingir a meta faseada de 2% de quota de mercado até ao final de dezembro de 2026, a empresa lançou uma nova ronda de atividades limitadas de fim de ano, esperando alargar ainda mais a influência da marca, dar a conhecer a TIMI a mais pessoas e, ao mesmo tempo, criar mais oportunidades de intercâmbio de mercado e de desenvolvimento de equipas para os parceiros.
+
+Beatriz, [2026.12.15 11:23]
+A maior característica desta atividade é que tanto os parceiros novos como os antigos podem usufruir dos respetivos benefícios da atividade.
+
+Beatriz, [2026.12.15 11:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b3ecca89cb21143ea291cc9302ad9911760d436c1c1329a504fd945e260e90e.png)
+[Contexto 2](../../assets/originals/d2095bb4300a456d953f61b5ac621b3c3d5d7178a723d75f61f6289b635dd5c0.png)
+[Contexto 3](../../assets/originals/29fae4f3f521f1706b561c1f90c52f3abfb938c0ee4ff9769f49b37f18e214dd.png)
+[Contexto 4](../../assets/originals/5072ea80d4b94cd45096ba3b752649ba69b5bf2153887d858364f35ebeab3cf7.png)
+[Contexto 5](../../assets/originals/805f0685213b003954a977230159d3d36c87bdea54c2e843f62d1ebd4a3403d5.png)
+[Contexto 6](../../assets/originals/df54fea3cb30acd8b51c7837c7ad8711c07990d2473bbc342cd0c6da094b80f6.png)
+[Contexto 7](../../assets/originals/3cf48a295149447880d3fb3307b60f2a3931d67ab2afd9a404e646b6982d0fcb.png)
+
