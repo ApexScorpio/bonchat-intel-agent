@@ -12623,3 +12623,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cc86c9a38f399d1c059890e789db477a879fae950de4ede8b2a492a9b55b034c.png)
 [Contexto 8](../../assets/originals/193998011049b6e15caf886052961b0cb1e00939b6536c40ecd128516d897099.png)
 
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/3d353e4849a9e83d3ae62e490374a59d3c68e07c866774501eba984fe5d6af24.png)
+
+```text
+Suzana Alcantara, [2026.12.15 11:25]
+O código de resgate da recompensa da sorte será divulgado às 13 horas e às 16 horas
+
+tinoco, [2026.12.15 11:25]
+Bom dia
+
+Suzana Alcantara, [2026.12.15 11:26]
+[ Foto ]
+
+mariocosta, [2026.12.15 11:26]
+Ess código é para colocar o equipamento em função
+
+Sol, [2026.12.15 11:27]
+obgda por compartilhar 💚
+
+nunes, [2026.12.15 11:27]
+Qual é código dinâmico
+
+sousa, [2026.12.15 11:27]
+753465 codigo de hoje
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:27]
+Suzana, esta campanha todos podem participar?
+
+Cátia, [2026.12.15 11:28]
+bom dia a todos
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:28]
+Pode me explicar mais por favor?
+
+Diogo, [2026.12.15 11:28]
+753465
+
+Suzana Alcantara, [2026.12.15 11:28]
+Sim é isso mesmo qualquer pessoa pode participar sem qualquer restrição
+
+nunes, [2026.12.15 11:28]
+Mas não consigo por trabalhar
+
+Lucy MArie, [2026.12.15 11:29]
+Todos os dias às 13 horas o administrador interage com todos e após o fim da interação será divulgado o código de resgate da recompensa da sorte só precisamos de introduzir o código de resgate na conta TIMI para resgatar
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:29]
+E como faço? Vou no aplicativo da TIMI e clicoem resgatar?
+
+Lucy MArie, [2026.12.15 11:29]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.15 11:30]
+@Lucy MArie O processo de resgate já foi partilhado
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 11:30]
+Muito obrigado Suzana.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f92811f2dac0c11c9a60d00937bf35dc886a561d3a2903a75eb3bb46e485b51.png)
+[Contexto 2](../../assets/originals/f43ef088b05648249803f07ce3af53b8c3f013e9d8181a93b9247933d4860606.png)
+[Contexto 3](../../assets/originals/decfd916bc25fb3f3d194cfe8b169838c680fe0bf290d5c1d3de2b93aa2b383b.png)
+[Contexto 4](../../assets/originals/bc8cbcb4561f31917fe030eb63c1da1c5425a4fd943149851189f01f29a4c533.png)
+[Contexto 5](../../assets/originals/6a1054c50dbf55c9ec1bdfb87290ef65ef4adb7537e0fa7a5a22c5bbb95b7d53.png)
+[Contexto 6](../../assets/originals/d72e73547b684ee2eaee9c8cfaad15f50de1d2fa37db0f044fab6bb31a7e30fc.png)
+[Contexto 7](../../assets/originals/01911d05e12dadc828b9fa769e97e2d567627b2db6552157ac47ffac07d43b3e.png)
+[Contexto 8](../../assets/originals/3d353e4849a9e83d3ae62e490374a59d3c68e07c866774501eba984fe5d6af24.png)
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/0d4eac97f7deb7521e7769fc66ce60eae63b2276cff51d429349fd99e372ac07.png)
+
+```text
+Anabela, [2026.12.15 11:23]
+[ Foto ]
+
+Lorador, [2026.12.15 11:23]
+bom dia
+
+nikolly, [2026.12.15 11:24]
+bom dia
+
+Duarte, [2026.12.15 11:24]
+[ Foto ]
+
+gabi, [2026.12.15 11:24]
+Bom día
+
+Peter, [2026.12.15 11:24]
+Bm dia ☀️
+
+Elisangela, [2026.12.15 11:24]
+Com certeza logo irei recrutar meu L1 e poder avançar ainda mais com todos, obrigada ❤️
+
+Andreia 2026, [2026.12.15 11:24]
+bom dia qual o código de hoje válido?
+
+Andreia 2026, [2026.12.15 11:24]
+[ Foto ]
+
+Anabela, [2026.12.15 11:25]
+753465 codigo de hoje
+
+Sol, [2026.12.15 11:25]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.15 11:25]
+O código de resgate da recompensa da sorte será divulgado às 13 horas e às 16 horas
+
+tinoco, [2026.12.15 11:25]
+Bom dia
+
+Suzana Alcantara, [2026.12.15 11:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d353e4849a9e83d3ae62e490374a59d3c68e07c866774501eba984fe5d6af24.png)
+[Contexto 2](../../assets/originals/ffd9ba0c1c490a0decabf8602169359e1d88ae1cc88733e2c802de9ac3b5c476.png)
+[Contexto 3](../../assets/originals/d7e53c8ee0e9a999452f960f3cd0e6a468a85eea025097822bac570e8b118e22.png)
+[Contexto 4](../../assets/originals/2f875a6821b451d0835936116e6f21948021eb72a3af01eb6be955ef5be64c7a.png)
+[Contexto 5](../../assets/originals/aedacdcc3f4c922b400c714fec212e0a27b43569538fbdc2be74a311eb0af54b.png)
+[Contexto 6](../../assets/originals/0b93a5c122a19dac65107be3446841610e7fc299302b0ab1e930944e42828381.png)
+[Contexto 7](../../assets/originals/d70231cdef8f95a38ac20472e6cb222a8e406806659956cfc4c5540f0143eee5.png)
+[Contexto 8](../../assets/originals/0d4eac97f7deb7521e7769fc66ce60eae63b2276cff51d429349fd99e372ac07.png)
+
