@@ -2329,3 +2329,171 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6320b1626c8a8cb87be357773f05a901788012c4586bef8489959c65ce3d36ef.png)
 [Contexto 8](../../assets/originals/ae3c57b59e4a134ca26b62e102ab7154c5b7d0e04779f2a69aab46d928bc375e.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/97f7b8603e6ba73c70b00d408edf7d7f133a28d74cb7df6d15d7aef64e2c3372.png)
+
+```text
+Bruna Mendes, [2026.12.15 21:33]
+[ Foto ]
+
+maria quintinhas, [2026.12.15 21:33]
+uns ratos grelhados e muito bom
+
+Anaisa Clementina, [2026.12.15 21:33]
+[ Foto ]
+
+Williams, [2026.12.15 21:33]
+🙀
+
+cintia cortes, [2026.12.15 21:34]
+Theodore trava as mensagem uns minutos antes de mandar o código pq assim n conseguimos ver o código
+
+sandra, [2026.12.15 21:34]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.15 21:34]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.15 21:34]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.15 21:34]
+ok
+
+Cleitin, [2026.12.15 21:34]
+ok
+
+Juvenil, [2026.12.15 21:34]
+reunião muito produtiva
+
+Vargas, [2026.12.15 21:34]
+é uma delícia 🤣🤣🤣🤣
+
+Lorenzo, [2026.12.15 21:34]
+[ Foto ]
+
+Anna Sofia, [2026.12.15 21:34]
+sempre arrasando 😍
+
+Samuel, [2026.12.15 21:34]
+ok
+
+Welington, [2026.12.15 21:34]
+obrigado
+
+Afonso, [2026.12.15 21:34]
+boa noite
+
+Cristina, [2026.12.15 21:34]
+obrigado
+
+Odália, [2026.12.15 21:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae3c57b59e4a134ca26b62e102ab7154c5b7d0e04779f2a69aab46d928bc375e.png)
+[Contexto 2](../../assets/originals/e99091d7221c0bf6f25eb8a4b2179481dc365286d311cf50b7361e92f6a86b1c.png)
+[Contexto 3](../../assets/originals/beffa4da208cdeeb22f144d842efebeaa22251eb9c70fb7411724a2dbbcca744.png)
+[Contexto 4](../../assets/originals/e4863fac81d0b6d233c64996fb4caa7e49a71f27e0b7b70813b7496b337b3565.png)
+[Contexto 5](../../assets/originals/ea78acf41ff88dd8aacff769f39f7dfa8fcf84f7794c8bf641ce4bdb9d2f4e57.png)
+[Contexto 6](../../assets/originals/788e5b92defcfb0c862beedee386005fcffa8de23a557e541c8ea960152c652a.png)
+[Contexto 7](../../assets/originals/a4ca98bbef6aa3bead889b616f6d6993076c083a0f76affdb4ba803058e6c223.png)
+[Contexto 8](../../assets/originals/97f7b8603e6ba73c70b00d408edf7d7f133a28d74cb7df6d15d7aef64e2c3372.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/327fd7926122005ad7fa27ce75c3634a926bb88b9456d364acd2ec162eefd805.png)
+
+```text
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Vídeo ]
+
+Claudilene, [2026.12.15 21:33]
+[ Vídeo ]
+
+Claudilene, [2026.12.15 21:33]
+[ Vídeo ]
+
+Claudilene, [2026.12.15 21:33]
+[ Vídeo ]
+
+Claudilene, [2026.12.15 21:33]
+[ Vídeo ]
+
+MORETTO, [2026.12.15 21:33]
+Na TIMI tem umas moças bunitas tb pelo jeito rss
+
+Bruna Mendes, [2026.12.15 21:33]
+[ Foto ]
+
+maria quintinhas, [2026.12.15 21:33]
+uns ratos grelhados e muito bom
+
+Anaisa Clementina, [2026.12.15 21:33]
+[ Foto ]
+
+Williams, [2026.12.15 21:33]
+🙀
+
+cintia cortes, [2026.12.15 21:34]
+Theodore trava as mensagem uns minutos antes de mandar o código pq assim n conseguimos ver o código
+
+sandra, [2026.12.15 21:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/97f7b8603e6ba73c70b00d408edf7d7f133a28d74cb7df6d15d7aef64e2c3372.png)
+[Contexto 2](../../assets/originals/2707a8f5eac6ac8c2d11e09a57786f80911099fca9b9bf7e52799e1d1814344b.png)
+[Contexto 3](../../assets/originals/18371bc8149d326488aa30b17f8ffdefcf714d804437d62a432dd6d7962646bf.png)
+[Contexto 4](../../assets/originals/12e6a9af1b2b2550826bc590436119f4bcf07314301a219d6e6b18bda402067b.png)
+[Contexto 5](../../assets/originals/dbec2ce0b46d5ade154888fc9ba5b6ce695e307d14a4b0795f26d6525f204f84.png)
+[Contexto 6](../../assets/originals/f8d34af5d61d2445e66d325070a2f938ca0b634aa2d6fbc806cd8ac24ed4f584.png)
+[Contexto 7](../../assets/originals/e0e6e93d3470498592cf6af63aea19a5f38d08c628acbbf808ec4470956bb508.png)
+[Contexto 8](../../assets/originals/327fd7926122005ad7fa27ce75c3634a926bb88b9456d364acd2ec162eefd805.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/532951eea97e99b056d1ed537ea1ba2c36aff2760b8983a2f21f2b50d945f242.png)
+
+```text
+Anaisa Clementina, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+
+Claudilene, [2026.12.15 21:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a866d203617fb8fc530a7d34e8aeefd090f7b3e5f32a9347717f3e9bb844497b.png)
+[Contexto 2](../../assets/originals/08217dc4602973ad202d26e08df2cf7ec188db4d696b1cf8f868362e2922aff9.png)
+[Contexto 3](../../assets/originals/ba01d47d9172edf26b74a8f20922dcc6594afe723faf8d69875ded7f57ce3171.png)
+[Contexto 4](../../assets/originals/2b2c08933464917f0dc8bcd6fb3aef0df9aa6191c78a86f3c407c12baa99b491.png)
+[Contexto 5](../../assets/originals/7bd0d6201e69749e857cb3b45646ddecfdb89fde237704d3601bfffbdba2b777.png)
+[Contexto 6](../../assets/originals/c338bd47bb5f4315d7465b669c31da43b13881c32bf7b42c865c87be2a79872e.png)
+[Contexto 7](../../assets/originals/769d8821986876ced222b6a76b8e6bec68f558f2d07d7fe450029bdf135cc74f.png)
+[Contexto 8](../../assets/originals/532951eea97e99b056d1ed537ea1ba2c36aff2760b8983a2f21f2b50d945f242.png)
+
