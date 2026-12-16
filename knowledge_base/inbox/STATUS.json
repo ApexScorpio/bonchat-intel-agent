@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T00:13:35.921870",
+  "at": "2026-12-16T00:13:57.840292",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -30,7 +30,11 @@
       "native_blocks": 5,
       "native_error_count": 2,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VISIBLE_SELECTION_INCOMPLETE"
+      "error_code": "BONCHAT_NATIVE_VISIBLE_SELECTION_INCOMPLETE",
+      "draft_exported": false,
+      "native_published": true,
+      "archive": "knowledge_base/messages/1d0e5785a8265628edcde56458e3cce04a32d3a477e553f126164dcad135d63f/index.md",
+      "remote_commit": "babbb758c06699858eb23f659588a7fcb4abb8f6"
     },
     "TIMI-NeWs": {
       "complete": false,
@@ -71,7 +75,9 @@
   "complete": false,
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
-  "scans": [],
+  "scans": [
+    "1d0e5785a8265628edcde56458e3cce04a32d3a477e553f126164dcad135d63f"
+  ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
@@ -79,7 +85,7 @@
     "native_copy_seconds": 27.125,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 812.719,
+    "elapsed_seconds": 834.641,
     "native_batch_elapsed_seconds": 241.335,
     "native_batch_views": 61,
     "native_batch_messages": 132
@@ -1452,17 +1458,11 @@
       "captured_at": "2026-12-16T00:02:41.190932"
     },
     {
-      "scan_key": "1d0e5785a8265628edcde56458e3cce04a32d3a477e553f126164dcad135d63f",
-      "channel": "Parceiro sénior.",
-      "frames": 23,
-      "captured_at": "2026-12-16T00:02:41.190932"
-    },
-    {
       "scan_key": "0de09c1b7b963d58844c5d09501fb966ee82e9127bc9ead78a00fea42d65d6af",
       "channel": "Equipa de Agentes de Elite da TIMI",
       "frames": 8,
       "captured_at": "2026-12-16T00:12:07.717663"
     }
   ],
-  "latest_native_commit": "4dfd0311148c07e1bbd4ac1a4a8f76597a3eb76a"
+  "latest_native_commit": "babbb758c06699858eb23f659588a7fcb4abb8f6"
 }
