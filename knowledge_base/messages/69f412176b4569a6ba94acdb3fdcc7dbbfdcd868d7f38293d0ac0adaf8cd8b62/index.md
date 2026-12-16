@@ -7119,3 +7119,206 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/51aa1f663c112c584396d725c56c1f78bf5481db0ed84fdf33a3133b8b2da13c.png)
 [Contexto 8](../../assets/originals/b663fae4957bfbc8a4b9c1c0b6a46dd2fe1a68a999297613bdd67691177eb80f.png)
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/ac56c1ead7ca43bf88fcada7e4358919a4e84947e4a235d6a97b587d6376710b.png)
+
+```text
+Carlos Almeida, [2026.12.15 15:59]
+[ Foto ]
+
+Elaine cristina, [2026.12.15 15:59]
+boa tarde
+
+figueira, [2026.12.15 15:59]
+[ Foto ]
+
+Meire, [2026.12.15 16:00]
+[ Foto ]
+
+Paula Ferreira, [2026.12.15 16:00]
+[ Foto ]
+
+Anabela Pires, [2026.12.15 16:00]
+[ Foto ]
+
+Fabiano, [2026.12.15 16:00]
+[ Foto ]
+
+Fevia, [2026.12.15 16:00]
+Boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b663fae4957bfbc8a4b9c1c0b6a46dd2fe1a68a999297613bdd67691177eb80f.png)
+[Contexto 2](../../assets/originals/7059493be191d88e2a8b85929625290f359e29af039ba5f2f2f638116331172c.png)
+[Contexto 3](../../assets/originals/4ff66233069826e7ab4c8ac6054e41f6403396c4be72622955111cd9b9d66222.png)
+[Contexto 4](../../assets/originals/6ff381a06c371a070d02cc11f76bf26059a181074223813613fb1906df81393b.png)
+[Contexto 5](../../assets/originals/de70be40958fc2de495a32a257e05654a1c6cfb028fe5620330f2f88af1c4dfb.png)
+[Contexto 6](../../assets/originals/0b77cdd8244908e7b47d1b01e23bb37f68d55964a0593b2d53d1efca5e22b36f.png)
+[Contexto 7](../../assets/originals/e34069db0c77c51009b1cb2302f2be2433dc5197868549c8fc77a2f05ba56d35.png)
+[Contexto 8](../../assets/originals/ac56c1ead7ca43bf88fcada7e4358919a4e84947e4a235d6a97b587d6376710b.png)
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/1a652a4bbd2cf288f64d4304b070748c409913a33d88a7acd664c4677f46feea.png)
+
+```text
+Fernandes, [2026.12.15 15:56]
+[ Foto ]
+
+Fernandes, [2026.12.15 15:56]
+hoje graças a Gestor Theodore hoje fui promovido, e estou muito feliz com promoção muito obrigado senhor Theodore por ter paciência, atenção, por me ensinar e explicar tudo que hoje sei.
+
+Lucy MArie, [2026.12.15 15:56]
+Referese à recompensa da sorte
+
+Juliana, [2026.12.15 15:57]
+entendidoo
+
+Juliana, [2026.12.15 15:57]
+obrigada
+
+Juliana, [2026.12.15 15:57]
+não não
+
+Gloria, [2026.12.15 15:57]
+Boa tarde
+
+TIMI--NO.08, [2026.12.15 15:57]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 15:57]
+🎉 A Cléria, agente de nível 3 da região de Bragança, organizou com sucesso uma reunião de equipa, com a participação ativa de mais de 40 parceiros no local!
+
+Isto não só demonstra a excelente capacidade de organização da Cléria, como também reflete a boa coesão da equipa!
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação, e impulsionem o crescimento conjunto da equipa. 👏💪
+
+Carlos Almeida, [2026.12.15 15:57]
+[ Foto ]
+
+Fernando, [2026.12.15 15:57]
+Boa Tarde
+
+Laura, [2026.12.15 15:57]
+boa tarde
+
+Frank, [2026.12.15 15:58]
+boa tarde
+
+Carlos Almeida, [2026.12.15 15:58]
+Olá a todos, sou o Carlos Almeida. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Carlos Almeida, [2026.12.15 15:59]
+[ Foto ]
+
+Elaine cristina, [2026.12.15 15:59]
+boa tarde
+
+figueira, [2026.12.15 15:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b018dada1356e8b230176be048c5c1e0d537f74a134f81b613b35edcbd95bbc3.png)
+[Contexto 2](../../assets/originals/714e95a761bb5b545b79d9366da45a6891fe2629b61f790953324f0ff8fb06fb.png)
+[Contexto 3](../../assets/originals/ff03c102a70078fa2a1ca6c1a7208aab96d7cfeb82d06a9b21416f022e65313e.png)
+[Contexto 4](../../assets/originals/d4b41d3590005ee17192c71c01c87010b587b28ef0d7c08ad844a0b7ce276e54.png)
+[Contexto 5](../../assets/originals/e67baf2e36c99e12e21a22bfe70b90fa5fefb7d3ae1a6c0d0416e7df1427b538.png)
+[Contexto 6](../../assets/originals/6d4ec1cb0af8a7792a02de65eb7e9a3ebafbda888357797ae6185ec7b3373bb3.png)
+[Contexto 7](../../assets/originals/8ff1517d50c72f8a2a3e800ec88353e33abc2f0f3bebc71866071d750449e969.png)
+[Contexto 8](../../assets/originals/1a652a4bbd2cf288f64d4304b070748c409913a33d88a7acd664c4677f46feea.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/fd7009db75602242c0afa07f62ed98770c7d0e779dbdfce101fc8704fd1bf939.png)
+
+```text
+Túlio Vaz, [2026.12.15 15:43]
+Mas também não podemos recomendar locais de forma arbitrária só para cumprir a tarefa de publicidade encontrar recursos verdadeiramente adequados é que faz sentido
+
+TIMI, [2026.12.15 15:44]
+[ Vídeo ]
+
+TIMI, [2026.12.15 15:44]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+Anibal, [2026.12.15 15:45]
+boas pessoal
+
+Paulinho Couto, [2026.12.15 15:45]
+Sim cada um pode começar pelas pequenas coisas à sua volta estar atento ao ambiente de mercado partilhar informações úteis e consultar o gestor atempadamente quando houver processos que não estejam claros
+
+Rodrigo, [2026.12.15 15:47]
+A discussão de hoje ajudou-me a perceber que a publicidade exterior não se resume à produção e instalação exige também avaliação prévia gestão contínua e feedback real A partir de agora vou estar mais atento ao ambiente de publicidade da minha cidade para dar à equipa sugestões verdadeiramente úteis
+
+Lucy MArie, [2026.12.15 15:48]
+[ Foto ]
+
+Rodrigo, [2026.12.15 15:51]
+👍🏻👍🏻
+
+Jessica, [2026.12.15 15:51]
+Ok
+
+leandro, [2026.12.15 15:52]
+ok
+
+Juliana, [2026.12.15 15:52]
+Olá boa tarde a Todos, estarei presente!
+
+Tavares, [2026.12.15 15:53]
+essas reuniões são sempre muito instrutivas! Farei tudo para estar presente 🙏🙏🙏
+
+Juliana, [2026.12.15 15:56]
+temos o código de hoje?
+
+Jessica, [2026.12.15 15:56]
+ainda não saiu
+
+Fernandes, [2026.12.15 15:56]
+[ Foto ]
+
+Fernandes, [2026.12.15 15:56]
+hoje graças a Gestor Theodore hoje fui promovido, e estou muito feliz com promoção muito obrigado senhor Theodore por ter paciência, atenção, por me ensinar e explicar tudo que hoje sei.
+
+Lucy MArie, [2026.12.15 15:56]
+Referese à recompensa da sorte
+
+Juliana, [2026.12.15 15:57]
+entendidoo
+
+Juliana, [2026.12.15 15:57]
+obrigada
+
+Juliana, [2026.12.15 15:57]
+não não
+
+Gloria, [2026.12.15 15:57]
+Boa tarde
+
+TIMI--NO.08, [2026.12.15 15:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a652a4bbd2cf288f64d4304b070748c409913a33d88a7acd664c4677f46feea.png)
+[Contexto 2](../../assets/originals/77f1535eaff1f9236da968eb0272602e08190b99b0885e68061bb4627807912a.png)
+[Contexto 3](../../assets/originals/aa92907b9b8357153a8d21460fb1e8b34cc38c84952581917ad3bcaa676422a7.png)
+[Contexto 4](../../assets/originals/c8ff74be206ee46b3ea34d7504fe646943223908f8be55920df0202a9e5b2785.png)
+[Contexto 5](../../assets/originals/787b289f3c9a7ce08f72fd7ab5f72c1db7edeed8f4ad01bb3162b16c25b7c245.png)
+[Contexto 6](../../assets/originals/8fb27dd04ded2268f164f9e5de980e6bbe1d2c9572f08139b688d35508c756fa.png)
+[Contexto 7](../../assets/originals/f3eea3d278d23c6e0d860b1b6c442755612f106cf7165ae83c0e0fd89c5321a2.png)
+[Contexto 8](../../assets/originals/fd7009db75602242c0afa07f62ed98770c7d0e779dbdfce101fc8704fd1bf939.png)
+
