@@ -13220,3 +13220,151 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a5a8ff49db3b211466a01d6edc508ed60871913586f1750a4ea61ec6eeca076e.png)
 [Contexto 8](../../assets/originals/03ee88d6a30d6b31563460d6ec337dcd319d2532fc53a4b3260c5dd85c5e3356.png)
 
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/5b0f95d28af773ea65fe7854bf2d5143029b11d751e6e103c82726045f40a65b.png)
+
+```text
+TIMI, [2026.12.15 10:45]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:46]
+Grato Suzana
+
+Sol, [2026.12.15 10:46]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:46]
+Obrigado Sol.
+
+SiriusBar, [2026.12.15 10:46]
+Qualquer dúvida.. só pergunta!
+
+TIMI--NO.08, [2026.12.15 10:47]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 10:47]
+🚀🚀🚀O excelente agente Paulo partilha consigo o facto de já ter acumulado mais de 10000 USDT de rendimento desde que se juntou à TIMI. Podem aprender com a forma como ele ganha rendimento.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:47]
+Quero tanto aderir a essa campanha, sei que conseguirei.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:47]
+Boas
+
+Suzana Alcantara, [2026.12.15 10:48]
+Pode falar com o seu gestor
+
+bicicleta, [2026.12.15 10:49]
+Olá como vai temos o código
+
+SiriusBar, [2026.12.15 10:49]
+👏👏👏👏👏
+
+Sol, [2026.12.15 10:49]
+Claro que sim aqui vc será instruído para isso,com impenho e dedicação vc alcançará resultados incríveis e estamos aqui para te ajudar
+
+Cunha, [2026.12.15 10:49]
+Bom dia. Alguém pode partilhar os ganhos de l1 e l2 por favor? Obrigado. A imagem com os valores.
+
+Lucy MArie, [2026.12.15 10:49]
+O código só será divulgado às 11 horas
+
+Simoes1974, [2026.12.15 10:50]
+Bom dia!!!
+
+Nando, [2026.12.15 10:50]
+bom dia
+
+Bruno Ramos, [2026.12.15 10:50]
+Bom dia
+
+bicicleta, [2026.12.15 10:50]
+Blz obrigado
+
+SiriusBar, [2026.12.15 10:51]
+[ Foto ]
+
+wesley wallas silva, [2026.12.15 10:51]
+Bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d55175a7b73890eee6343198463e581ea13955fe967e587cf5fbf2d59c3af718.png)
+[Contexto 2](../../assets/originals/6f399fdac5cbc68983aad7a6ba0a0ea9677f895a6725e7298ce2a0cda6a091bc.png)
+[Contexto 3](../../assets/originals/4b96bd159092acfce43032c8a6f1696f73f440e9da263f782713dc064e3a3b45.png)
+[Contexto 4](../../assets/originals/23736e5bad079607868f04be8a84d6065fdfec01a3e03594ee562533318f5426.png)
+[Contexto 5](../../assets/originals/c3fd0e2b1d6b0e5faad7ff58ab1ca900c0d98908320a3405817b7fd29cabf068.png)
+[Contexto 6](../../assets/originals/2f42044d73ebb9a7f0b329385aca8ac1c3cafed058f0334dba456d8486072491.png)
+[Contexto 7](../../assets/originals/fdff2115c02c70390c7b4dd722cde8a2a240bfad91725ea25bcc50fe93137d16.png)
+[Contexto 8](../../assets/originals/5b0f95d28af773ea65fe7854bf2d5143029b11d751e6e103c82726045f40a65b.png)
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/ee34f92ed2af6afed59cbaaa420353487fb346cfc9c7715618d7cdb57b9ec1c0.png)
+
+```text
+SiriusBar, [2026.12.15 10:43]
+[ Foto ]
+
+cavalcante, [2026.12.15 10:44]
+Bom
+Dia
+
+sousa Pontes, [2026.12.15 10:44]
+Bom dia
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:44]
+Bom Família TIMI!
+Ayrton é o meu nome, Sou novato na empresa, e comprei o dispositivo de T.03, e aderi a promoção de render em 3 dias o nível superior (T.04) estou muito feliz.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:44]
+[ Foto ]
+
+Etélio, [2026.12.15 10:44]
+[ Foto ]
+
+Sol, [2026.12.15 10:44]
+Parabéns sucesso
+
+SiriusBar, [2026.12.15 10:45]
+🥂👏👏👏🥂🥂🥂
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:45]
+😎😎😎😎😎
+
+Suzana Alcantara, [2026.12.15 10:45]
+@𝕬𝖞𝖗𝖙𝖔𝖓7 Bemvindo à família TIMI se tiver alguma dúvida pode perguntar que vamos ajudálo
+
+Sol, [2026.12.15 10:45]
+Parabéns querido seus bem vinda a família TIMi 💚💚💚
+
+Etélio, [2026.12.15 10:45]
+Obrigado à pessoa que me convidou por me ter ajudado a juntar-me ao TIMI e a tornar-me parceiro oficial TIMI para gerar rendimentos no TIMI. Também posso usufruir do benefício de 7 dias de rendimentos do dispositivo T6.
+
+TIMI, [2026.12.15 10:45]
+[ Vídeo ]
+
+TIMI, [2026.12.15 10:45]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:46]
+Grato Suzana
+
+Sol, [2026.12.15 10:46]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 10:46]
+Obrigado Sol.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b0f95d28af773ea65fe7854bf2d5143029b11d751e6e103c82726045f40a65b.png)
+[Contexto 2](../../assets/originals/afb054cc54af1b6c1a0fd54d5a27ca15e7a6045dc32691a477f08dc2d5df206f.png)
+[Contexto 3](../../assets/originals/d44efc7416c73fe80df33ecb4c7b83eeb3c7717155584b28a26aa8996bd5c58d.png)
+[Contexto 4](../../assets/originals/a5d5b67a0a89e2ee4a8d4ac3a151f06eebd41a495a57374e7a4a4bbdb257b4d8.png)
+[Contexto 5](../../assets/originals/c218873b45da33bbcfe9b7dce432b5b1d47f97ee729c5055560783cf84103e76.png)
+[Contexto 6](../../assets/originals/92af71ec03555b9a62b409ee322716517add88711c479b23c80d1aa714e763f4.png)
+[Contexto 7](../../assets/originals/75272107c8c2fdd67ae2cc2e11e2d5b6e1af79727708775d10f7139b86f9c150.png)
+[Contexto 8](../../assets/originals/ee34f92ed2af6afed59cbaaa420353487fb346cfc9c7715618d7cdb57b9ec1c0.png)
+
