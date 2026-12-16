@@ -9012,3 +9012,180 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f136714e9a7e3cf5500404d6ec79dd54f02cc9824f4d09e87661e3726ea0c19b.png)
 [Contexto 8](../../assets/originals/ccca1b2cc08b049ba575450b7a9fc5f17e8f72a0a16ccc6cf9d07e72e2dbae59.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/33975c154e8689e772f89e4a731ac176be422279433a1848871bb706b4ce1b9b.png)
+
+```text
+vania reis, [2026.12.15 13:17]
+[ Foto ]
+
+Dália Da Silva, [2026.12.15 13:17]
+1,38 obrigada timi
+
+djalo1, [2026.12.15 13:17]
+[ Foto ]
+
+ianna, [2026.12.15 13:17]
+[ Foto ]
+
+Leandro, [2026.12.15 13:17]
+[ Foto ]
+
+vania reis, [2026.12.15 13:17]
+Obrigada
+
+barata, [2026.12.15 13:17]
+Obrigada 1,11 euros
+
+Cleo, [2026.12.15 13:17]
+[ Foto ]
+
+Mariane, [2026.12.15 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28e0818b6e7d2e66f7d4ed72a884fbb1aedaa3f09a3ea5263589148405e05b15.png)
+[Contexto 2](../../assets/originals/c1c6b13bcef6fdc1b854b1681477d30fd762069e8cb81eac55bb8983db0de4bd.png)
+[Contexto 3](../../assets/originals/d6573c3868f44bcab7e069168ba017474765b137ca232b8f8665d475879e9cad.png)
+[Contexto 4](../../assets/originals/a7ec8e445c13f3b0e1b7599e2f35ac55b017274b410814508dd51d1bf5b16351.png)
+[Contexto 5](../../assets/originals/ca47619919d6da4c523eb31ea5c00c00d82b92598f60dba1e9b72e1a490836f4.png)
+[Contexto 6](../../assets/originals/7f95067833f20945784a98947284112a365fa4973b15e3174cecd0ed7eab6525.png)
+[Contexto 7](../../assets/originals/3a0692e5a79970b655f01fab39f4de9c25fb904538f888397589aa85fcada844.png)
+[Contexto 8](../../assets/originals/33975c154e8689e772f89e4a731ac176be422279433a1848871bb706b4ce1b9b.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/243dfbf17bab508667e5addbe99735e35eadec2934e8485c858524addc99c037.png)
+
+```text
+Narciso, [2026.12.15 13:17]
+1.11 obrigado!
+
+Inês, [2026.12.15 13:17]
+0.84 obrigada Timi
+
+Neguin, [2026.12.15 13:17]
+0.13
+
+vitinho, [2026.12.15 13:17]
+0.79 🔥🔥🔥
+
+mirianmac, [2026.12.15 13:17]
+0,19
+
+Flora, [2026.12.15 13:17]
+1,24 obrigada
+
+Mariana, [2026.12.15 13:17]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.15 13:17]
+[ Foto ]
+
+irina, [2026.12.15 13:17]
+0.7 obrigada
+
+vitinho, [2026.12.15 13:17]
+Obrigado Timi
+
+Gabriela, [2026.12.15 13:17]
+599235
+
+Rozelia, [2026.12.15 13:17]
+[ Foto ]
+
+mirianmac, [2026.12.15 13:17]
+Obrigada
+
+vania reis, [2026.12.15 13:17]
+[ Foto ]
+
+Dália Da Silva, [2026.12.15 13:17]
+1,38 obrigada timi
+
+djalo1, [2026.12.15 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df04a26dd428d77632775d299613c2c3f7554321020b94c6b8f82bfec5d5392a.png)
+[Contexto 2](../../assets/originals/44f25792fc756ae235aab89e65732ef30e86404c09903b4d78a77d8c65fb72a2.png)
+[Contexto 3](../../assets/originals/248e85a12dccca7735a34555efead50030bac3984a31bf527f41d30cb3aa56f4.png)
+[Contexto 4](../../assets/originals/748ef2ac61775748102f7a83c5cedccaf08a24ce21a0ebe905d9b16272b55232.png)
+[Contexto 5](../../assets/originals/74e14e2d926ab7e58bc5c9729333a1a73f70ee8a484d5b555ac55964d19dae79.png)
+[Contexto 6](../../assets/originals/a3ad3acb6a6130d4079984bcde47a3445e90a39cb66fd41c3f7e65d10f8f4f80.png)
+[Contexto 7](../../assets/originals/7260340d93e5d2f88b00d5cbf3ece8f3ff4b95b69676fa0d76153122093f97e2.png)
+[Contexto 8](../../assets/originals/243dfbf17bab508667e5addbe99735e35eadec2934e8485c858524addc99c037.png)
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/fe8fddb2b86a439a812b3cadedd488d821d9da2dc150cde6a31d74d54a768589.png)
+
+```text
+Graziele, [2026.12.15 13:17]
+[ Foto ]
+
+Casal, [2026.12.15 13:17]
+Obrigado
+
+Lenin, [2026.12.15 13:17]
+0.79
+
+ingred, [2026.12.15 13:17]
+[ Foto ]
+
+Gouveia, [2026.12.15 13:17]
+1,16
+
+nunes, [2026.12.15 13:17]
+0.56 obrigado TIMI
+
+Gabriela, [2026.12.15 13:17]
+599235
+
+Elena, [2026.12.15 13:17]
+[ Foto ]
+
+Meire, [2026.12.15 13:17]
+[ Foto ]
+
+Iolanda V., [2026.12.15 13:17]
+obrigada
+
+maria Lourenço, [2026.12.15 13:17]
+Obrigada
+
+Narciso, [2026.12.15 13:17]
+1.11 obrigado!
+
+Inês, [2026.12.15 13:17]
+0.84 obrigada Timi
+
+Neguin, [2026.12.15 13:17]
+0.13
+
+vitinho, [2026.12.15 13:17]
+0.79 🔥🔥🔥
+
+mirianmac, [2026.12.15 13:17]
+0,19
+
+Flora, [2026.12.15 13:17]
+1,24 obrigada
+
+Mariana, [2026.12.15 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/243dfbf17bab508667e5addbe99735e35eadec2934e8485c858524addc99c037.png)
+[Contexto 2](../../assets/originals/6fb2e00f7b496ade50113027a004009e9a5028e052b57ad99164181e8fb1c201.png)
+[Contexto 3](../../assets/originals/924d0f14f97753a28d6ebf2f75a53107d9d35cea1217d8653de50b13aed5c9ff.png)
+[Contexto 4](../../assets/originals/9c18c7736ba6834709a2c57dc46b20120014de8ff630b938fed27ce42846c7d7.png)
+[Contexto 5](../../assets/originals/872f3107b2690ceff4987e6a4275e75d01e131ee5299da28dc7007bf01bbf318.png)
+[Contexto 6](../../assets/originals/b125225130da1bb8c2b618f1ae49cb587735758ecd4ec3d675897ee7c6762904.png)
+[Contexto 7](../../assets/originals/cec4fc2d34367844a5f77a1738f181d5cd1b9d500bc5684311af1834559fc6e0.png)
+[Contexto 8](../../assets/originals/fe8fddb2b86a439a812b3cadedd488d821d9da2dc150cde6a31d74d54a768589.png)
+
