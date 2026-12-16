@@ -231,3 +231,73 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2339568c96e8ffba5a33f8b9794d57c86bef4d0212996861b0314e9ec8ea65f3.png)
 [Contexto 8](../../assets/originals/eb6ad364fff52a2ae02f8df604c5a9e439c04d38bbf6074172abc0e15da76dbe.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/d991724e04d2c9478e557f277e7ea6bab6b79edc209e2a7fbf51bbd4943846bd.png)
+
+```text
+Tania Martins, [2026.12.14 22:10]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:10]
+[ Foto ]
+
+Tania Martins, [2026.12.14 22:11]
+mais uma reunião de sucesso 😊
+
+Juliana, [2026.12.14 22:33]
+ola, Theodore. Desculpe,  ainda nao consegui,  mas amanhã envio sem falta 🙏
+
+Theodore, [2026.12.14 22:56]
+[ Foto ]
+
+Theodore, [2026.12.14 22:57]
+Gosto mesmo deste tipo de reunião. Quanto maior for o ambiente, mais gosto. Todos podem avançar com confiança. O problema do financiamento, eu trato.
+
+Theodore, [2026.12.15 00:24]
+[ Foto ]
+
+Theodore, [2026.12.15 00:24]
+📢 TIMI MALL｜Aviso de compra por tempo limitado
+
+Esta atividade de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas; os produtos serão retirados antecipadamente assim que esgotarem!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+Pedimos a todos os parceiros que preparem antecipadamente os fundos de carregamento, para não perderem o horário de compra!
+
+⚠️Atenção: amanhã é o último dia — 200 vagas ao meio-dia e 200 vagas à noite.
+
+Theodore, [2026.12.15 00:24]
+Este é o contacto da minha assistente Millie. Podes contactá-la sempre que tiveres alguma dúvida ou problema relacionado com a TIMI Mall.
+
+Theodore, [2026.12.15 00:24]
+[ Vídeo ]
+
+Theodore, [2026.12.15 00:24]
+Boa notícia! Já está disponível o bónus de Natal por tempo limitado! 🎄
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima.
+Por exemplo: comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente, informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb6ad364fff52a2ae02f8df604c5a9e439c04d38bbf6074172abc0e15da76dbe.png)
+[Contexto 2](../../assets/originals/eccf1a6bc75cf790d759256a89a51d0df6cb5d1c74726db3dc1d0d79cd7a6ce7.png)
+[Contexto 3](../../assets/originals/fd8d9ddf119c8cb62f39d48800e1e2582105c1d2f512b6fe8aea92633fccc208.png)
+[Contexto 4](../../assets/originals/7aa1ac8699646d220454c555aa785a284603860f88769006ea66e80060084ad6.png)
+[Contexto 5](../../assets/originals/55eb2fd3403854caaee74b5fbdf627d73e58dee2d543e978a1e065dbeaa12d06.png)
+[Contexto 6](../../assets/originals/22c3454b9d236209db070951f2bc788c3ef71cde9acd21d9c0bca4bed8fd2b8c.png)
+[Contexto 7](../../assets/originals/a614dcf81159b0a10bcac614f7d702a932c55ca080ddbcf2f55d475b40c0b6a1.png)
+[Contexto 8](../../assets/originals/d991724e04d2c9478e557f277e7ea6bab6b79edc209e2a7fbf51bbd4943846bd.png)
+
