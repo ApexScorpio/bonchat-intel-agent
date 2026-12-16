@@ -3007,3 +3007,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d9f11157fa06b40cfd88c80ca858004651743dc72ae89bdd315d8484a97f9bc1.png)
 [Contexto 8](../../assets/originals/a73f1d61424def8f34a320ad95ee5580f5bbbbb4c8c63c9b56a2f73065b134a6.png)
 
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/a157438cbdf27e1e5f82c57c52a252c0aee6e6877d5d46e7b68a64ed890b8995.png)
+
+```text
+Catarina, [2026.12.15 10:21]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 10:22]
+[ Foto ]
+
+lopes, [2026.12.15 10:22]
+bom dia a todos hoje venho falar aqui de alguém que pode não ter a relevancia para muitos de Alexey ou do jonathan mas para mim tem sido muito importante. A pessoa que me refiro é a ALICE, esta senhora é incrivel em todos os sentidos já disse ao ALEXEY nao podia ter escolhido uma assistente melhor 😊
+ Alice me ensinou tudo como depositar como levantar como ver os investimentos e "coitada" sempre com uma enorme paciência e compreensão comigo.
+ por fim até transferências já me ajudou e se ontem consegui fazer o investimento nas botas de ciclismo devo totalmente a ela que com todo o carinho e dedicação resolveu minha situação antes do 12h
+ Por isso ALICE DEIXO TE UM ENORME OBRIGADO POR TUDO QUE SEJAMOS AMIGOS POR MUITOS ANOS E UM BEIJINHO NO TEU LINDO CORAÇÃO ❤️
+
+Túlio Vaz, [2026.12.15 10:23]
+Ajudar novamente os membros da equipa a concluir o carregamento
+
+Lopez, [2026.12.15 10:27]
+Alice pode me ajudar. Enviei-lhe mensagem
+
+TIMI Mall — Administrador, [2026.12.15 10:27]
+Não se preocupe. Vou ajudá-lo agora a resolver o problema.
+
+lopes, [2026.12.15 10:27]
+[ Foto ]
+
+lopes, [2026.12.15 10:27]
+olha amigo ajuda me sff com este valor na carteira ja posso comprar a ultima unidade das botas de ciclismo ?
+
+TIMI Mall — Administrador, [2026.12.15 10:28]
+Os ténis de ciclismo custam 600 USDT, por isso ainda precisa de depositar 22 USDT.
+
+lopes, [2026.12.15 10:28]
+é que em cima diz que só tenho valor disponivel para saque 578
+
+lopes, [2026.12.15 10:29]
+ok vou já tratar disso TIMI MALL obrigado
+
+Callifo, [2026.12.15 10:29]
+[ Foto ]
+
+Pedro, [2026.12.15 10:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a73f1d61424def8f34a320ad95ee5580f5bbbbb4c8c63c9b56a2f73065b134a6.png)
+[Contexto 2](../../assets/originals/09542d82831e0087cbd5035c32d5a918c7b1ac1db7a811d36420e59153c4a352.png)
+[Contexto 3](../../assets/originals/f6025319fc02da8817da58ee0bda2acb1f5d1a511362693a17eb39ce7fd6bfac.png)
+[Contexto 4](../../assets/originals/223f63cfa329f8a031a4df33c1c8e07ff3367d30eb427e47af6d8d7b6a451ed3.png)
+[Contexto 5](../../assets/originals/67723aff514f6e53077563bac22b5720d8165d08467702dfa7a28e80507f68af.png)
+[Contexto 6](../../assets/originals/12c86ba59e52ab52c707f0a37c5beb213fa1f3c79686a2aabe81014e744d44d3.png)
+[Contexto 7](../../assets/originals/59c9c57c6ef1c0a9b4abf925a4dc457ed61d9144354cb28b7fcdb26bc4de768e.png)
+[Contexto 8](../../assets/originals/a157438cbdf27e1e5f82c57c52a252c0aee6e6877d5d46e7b68a64ed890b8995.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/0723f76b5e2897591e6e73b54c6ffc600a4784fb2bf294c6c40df8b6120ba232.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.14 23:22]
+📢 TIMI MALL｜Aviso de compra por tempo limitado
+
+Esta atividade de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas; os produtos serão retirados antecipadamente assim que esgotarem!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+Pedimos a todos os parceiros que preparem antecipadamente os fundos de carregamento, para não perderem o horário de compra!
+
+⚠️Atenção: amanhã é o último dia — 200 vagas ao meio-dia e 200 vagas à noite.
+
+TIMI Mall — Administrador, [2026.12.15 10:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 10:13]
+📌📌📌 Atenção, parceiros: restam 400 vagas para os ténis de desporto com benefícios da loja TIMI — 200 serão abertas hoje ao meio-dia, às 12h00. Os parceiros que pretendem comprar podem contactar agora o seu referenciador ou o assistente da loja do gestor, para os ajudar a depositar antecipadamente fundos suficientes e evitar perder o horário de compra.
+
+⚠️Atenção: faltam 2 horas para o início da compra.
+
+Sandra, [2026.12.15 10:15]
+[ Foto ]
+
+Sandra, [2026.12.15 10:15]
+Já ajudei o meu L2 a depositar fundos suficientes. Agora estou só à espera de que o horário de compra comece.
+
+Victor De Avila, [2026.12.15 10:20]
+Fiz domingo, ainda não caiu
+
+Victor De Avila, [2026.12.15 10:20]
+[ Foto ]
+
+Antonio, [2026.12.15 10:20]
+perdi o login para o grupo 08 alguém pode ajudar ?
+
+Antonio, [2026.12.15 10:20]
+nem consigo falar com gestores
+
+Catarina, [2026.12.15 10:21]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 10:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/10ed305a96f25a651e089f8980891e8fe2e97fe80f6433e76649542da6ac645b.png)
+[Contexto 2](../../assets/originals/4a054b2a5047556b903f1cc856ebe15791aa141ed0915c9d9a4a5de49dbd1563.png)
+[Contexto 3](../../assets/originals/f1adc3dda40bc5b292622380dfc3549dc56470647c87a16a120621d25c0b21b7.png)
+[Contexto 4](../../assets/originals/4a44aeb0d033a38db51a8cee6f583c05626d9595a140ac91888824580ad4b941.png)
+[Contexto 5](../../assets/originals/bb296e6e8842f217b7488529bd67ba4bcb04040a28a884845473131b374d5ad4.png)
+[Contexto 6](../../assets/originals/578599c36c5d27585c0d9a3eaca1a567b8339ce19dfb8dcd21affd9f9e737a63.png)
+[Contexto 7](../../assets/originals/9175add95bc8abcdd2b86590ccfdb9d636d998aa1ebd750042f249626f2cc827.png)
+[Contexto 8](../../assets/originals/0723f76b5e2897591e6e73b54c6ffc600a4784fb2bf294c6c40df8b6120ba232.png)
+
