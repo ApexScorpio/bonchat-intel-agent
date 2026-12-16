@@ -5027,3 +5027,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cd5c67ec84c5404aa295839f080388ad573466814efab7ab93cede91be7dd2ec.png)
 [Contexto 8](../../assets/originals/69c54f97f045306c610d92144feb432332203ef631edfa5ca248f58d176dc9d3.png)
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/dd2196c5a48350593ecf4474110d9dda3dd5a32ebeac396b0d5dd1017b5a9c2d.png)
+
+```text
+Rafael Tico, [2026.12.15 17:11]
+Olá a todos, eu sou o Rafael Tico
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 504 USDT!
+
+Agradeço ao meu convidante Afonso Freire e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Suzana Alcantara, [2026.12.15 17:12]
+Acho que isto mostra que o mercado offline está a expandirse gradualmente e para os comerciantes locais também é um canal para conhecerem uma nova marca e oportunidades de cooperação
+
+TIMI, [2026.12.15 17:13]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 17:15]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.15 17:15]
+Junte-se a nós todas as noites às 19:30 para explorar mais conteúdos interessantes sobre a TIMI Na minha live não só vai aprender técnicas para aumentar os rendimentos como também ficar a par de todas as novidades da TIMI
+
+📌 Horário da live: 15 de dezembro de 2026 (terça-feira) 19:30 - 20:30
+
+Link da live: https://www.youtube.com/live/qd7tdWG7irQ?is=K_0r3Tcr9Zp2BfNM
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Salvador, [2026.12.15 17:17]
+Mas tenho alguma curiosidade porque é que a empresa dá tanta importância às lojas parceiras se já tem publicidade na televisão e online porque é que ainda investe esforços em desenvolver comerciantes offline
+
+Lucy MArie, [2026.12.15 17:20]
+Porque a publicidade serve principalmente para dar a conhecer a marca e as lojas parceiras permitem que a TIMI entre no ambiente quotidiano familiar dos residentes locais assim a exposição da marca não fica apenas no online
+
+TIMI, [2026.12.15 17:20]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:20]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:20]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:20]
+[ Foto ]
+
+TIMI, [2026.12.15 17:20]
+Aqui, podem não só ficar a conhecer as informações sobre as bicicletas partilhadas TIMI, como também comprar produtos com benefícios da loja TIMI no Centro de Experiência e receber ofertas exclusivas! 🎁
+
+Além disso, os parceiros que tratarem da adesão à equipa no local podem também participar na atividade de abrir envelopes e ganhar prémios em dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69c54f97f045306c610d92144feb432332203ef631edfa5ca248f58d176dc9d3.png)
+[Contexto 2](../../assets/originals/c9cf84e906ac6cea8ce82d59f2f77eb12e3500fffed9f5ed487d6d356dff8858.png)
+[Contexto 3](../../assets/originals/0c813f720e86543c04ce3555f4c4b969f71d35dcc0b09fba8a34e7f37726aae5.png)
+[Contexto 4](../../assets/originals/679cb83576c9b7acf43404d693b0f4dd9fcc071278a32862fafb68c1f930f890.png)
+[Contexto 5](../../assets/originals/55b4d49b04462ac951ab01326e33eb13b032a7e520d100642902ca2a5791a30d.png)
+[Contexto 6](../../assets/originals/3d03e28baaea337ff73cb613a02de7b021ea37853963e4ecfeb1b5cc5b10ca42.png)
+[Contexto 7](../../assets/originals/96221489935b17df268b4a1c08df5295c0714358f56186456d7594b04aafb2e8.png)
+[Contexto 8](../../assets/originals/dd2196c5a48350593ecf4474110d9dda3dd5a32ebeac396b0d5dd1017b5a9c2d.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/2f92668f0359044aa8b5329310807c684525414182a5813e68e69b4c71e99d65.png)
+
+```text
+Keyte, [2026.12.15 16:55]
+[ Foto ]
+
+TIMI, [2026.12.15 16:56]
+[ Vídeo ]
+
+Salvador, [2026.12.15 16:59]
+Sempre quis levar a minha família para experimentar as bicicletas da TIMI mas não tenho tempo
+
+Anaisa Clementina, [2026.12.15 17:00]
+Eu sou Anaisa , e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 14
+Objetivo do desafio: recrutar 10 novos membros para a equipa 
+Tempo do desafio: 1 semana 
+Recompensa do desafio: 800 USDC 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+TIMI, [2026.12.15 17:01]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:01]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+Salvador, [2026.12.15 17:05]
+Recentemente ao passar por várias lojas reparei que algumas já têm publicidade em parceria com a TIMI como está agora o desenvolvimento das lojas parceiras em Portugal
+
+Fernando Caetano, [2026.12.15 17:07]
+Obrigado
+
+Lucy MArie, [2026.12.15 17:07]
+Atualmente as lojas parceiras da TIMI em Portugal já ultrapassam 1100 e estão distribuídas por diferentes cidades e regiões esta dimensão é de facto maior do que eu imaginava inicialmente
+
+Lucy MArie, [2026.12.15 17:08]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 17:09]
+[ Foto ]
+
+Infinity, [2026.12.15 17:09]
+[ Arquivo : VID-20261215-WA0011.mp4 ]
+
+Rafael Tico, [2026.12.15 17:11]
+Olá a todos, eu sou o Rafael Tico
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 504 USDT!
+
+Agradeço ao meu convidante Afonso Freire e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Suzana Alcantara, [2026.12.15 17:12]
+Acho que isto mostra que o mercado offline está a expandirse gradualmente e para os comerciantes locais também é um canal para conhecerem uma nova marca e oportunidades de cooperação
+
+TIMI, [2026.12.15 17:13]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a3706fb8f0eadb52fd95a515bf11994d5bcb25b9be10d20c7b8396dbab8240d.png)
+[Contexto 2](../../assets/originals/6deba0aca22eaedeb1f5cc9d0600885eb44aa61feca97d68f935be7345f75864.png)
+[Contexto 3](../../assets/originals/3b7eff38d4c25e4bfd14567d4c3bffd48781dbbcab93403042bb88261e31e852.png)
+[Contexto 4](../../assets/originals/cf74bd463adc84855ec4770e343a4a0795926f472914cfe97f6a5da80ca59f3a.png)
+[Contexto 5](../../assets/originals/c01516abfb6aecacb60b9851e68ceb86718b0b603febf8bcd59116d4e250110f.png)
+[Contexto 6](../../assets/originals/948d3590c4e6d48fe1185f6d615271c1ec5f360dd2aed365ae45aa82edfee1ac.png)
+[Contexto 7](../../assets/originals/e27531c1d4103e9658824784415153aff1e0e97db05c6d51375ff285e87493e7.png)
+[Contexto 8](../../assets/originals/2f92668f0359044aa8b5329310807c684525414182a5813e68e69b4c71e99d65.png)
+
