@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T03:18:58.709610",
+  "at": "2026-12-16T03:19:40.554020",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -85,14 +85,19 @@
       "remote_commit": "155f0e95caebb0f537a7138d2978fca8df8e88cc"
     },
     "TIMI-NeWs": {
-      "complete": false,
-      "reason": "leitura nativa por lotes",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "ca917f14ccb809cc010893c926ecc08b2cf817b731f726d1482bf9c9f341266e",
-      "frames": 23,
-      "native_blocks": 5,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "frames": 30,
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 129.282,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/ca917f14ccb809cc010893c926ecc08b2cf817b731f726d1482bf9c9f341266e/index.md",
+      "remote_commit": "e19663bbb7ba189cc40bdb4400a9bb2c54688860"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -179,19 +184,20 @@
     "892531a969649e98e18a05f32fdbe9cf9f03c5867ae2f990d96e36e97495c762",
     "7f25b8571155b743bd03b41204684b09549da37e76ed9648eccdb37cc8b9075c",
     "69f412176b4569a6ba94acdb3fdcc7dbbfdcd868d7f38293d0ac0adaf8cd8b62",
-    "1fbbba5bfd91d8c93718235352da1633c36f00678c63793f950b4e83b55cad7b"
+    "1fbbba5bfd91d8c93718235352da1633c36f00678c63793f950b4e83b55cad7b",
+    "ca917f14ccb809cc010893c926ecc08b2cf817b731f726d1482bf9c9f341266e"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 3,
-    "native_copy_seconds": 8.237,
+    "native_copy_calls": 4,
+    "native_copy_seconds": 10.972,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 113.266,
-    "native_batch_elapsed_seconds": 59.711,
-    "native_batch_views": 17,
-    "native_batch_messages": 27
+    "elapsed_seconds": 155.11,
+    "native_batch_elapsed_seconds": 86.539,
+    "native_batch_views": 25,
+    "native_batch_messages": 40
   },
   "purpose": null,
   "scope_id": null,
@@ -1625,13 +1631,7 @@
       "channel": "TIMI-68",
       "frames": 186,
       "captured_at": "2026-12-16T00:31:58.220781"
-    },
-    {
-      "scan_key": "ca917f14ccb809cc010893c926ecc08b2cf817b731f726d1482bf9c9f341266e",
-      "channel": "TIMI-NeWs",
-      "frames": 23,
-      "captured_at": "2026-12-16T00:27:17.968316"
     }
   ],
-  "latest_native_commit": "ceab2e795290b8e53b590af3c0f6d441e71b97d5"
+  "latest_native_commit": "e19663bbb7ba189cc40bdb4400a9bb2c54688860"
 }
