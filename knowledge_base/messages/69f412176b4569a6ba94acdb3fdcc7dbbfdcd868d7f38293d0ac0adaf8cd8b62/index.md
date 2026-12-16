@@ -10986,3 +10986,305 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/baac2b87e0d9288a40686c9629a2e4911c4dc45b1823d0127d6df2263cad74bf.png)
 [Contexto 8](../../assets/originals/664b6888208516722584ed36a9a3e527bcdded96def0ae3a4dc0c7598f7f43fa.png)
 
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/4b86f111a05b95a87d092c03da20d8a54c0533278921adfa1b1bb030b78f5c8b.png)
+
+```text
+Nadia, [2026.12.15 13:05]
+ainda não comprei
+
+Hugo Costa, [2026.12.15 13:05]
+Eu a primeira vez que investi até a data está tudo certinho
+
+Tatyna, [2026.12.15 13:05]
+ainda não
+
+lew, [2026.12.15 13:05]
+nao
+
+Ediney007, [2026.12.15 13:05]
+não recebi nai não
+
+lew, [2026.12.15 13:05]
+ainda
+
+Nini, [2026.12.15 13:05]
+não comprei
+
+Licínio Carvalho, [2026.12.15 13:05]
+ainda
+
+Fabíola Mourão, [2026.12.15 13:05]
+Não
+
+Agnalda, [2026.12.15 13:05]
+Ainda não
+
+CordeiroElizeu, [2026.12.15 13:05]
+Bom dia
+
+Calebe, [2026.12.15 13:05]
+ainda não
+
+Galyna, [2026.12.15 13:05]
+porque o tempo foi limitado
+
+TIMI, [2026.12.15 13:05]
+Por isso, hoje gostaria de vos dar uma informação importante.
+
+TIMI, [2026.12.15 13:06]
+Os ténis de desporto com benefícios da loja TIMI têm apenas a última ronda de compras hoje às 20h00, com apenas 200 vagas. O fim da compra significa o fim da atividade.
+
+TIMI, [2026.12.15 13:07]
+Investir 600 USDT. Ao fim de 15 dias, poderá receber o capital de 600 USDT + 208 USDT de rendimento; pode levantar livremente os fundos, num total de 808 USDT.
+
+TIMI, [2026.12.15 13:07]
+O objetivo de cada pessoa ao juntar-se à TIMI é ganhar um rendimento extra, certo?
+
+Gloria, [2026.12.15 13:07]
+sim
+
+Braz, [2026.12.15 13:07]
+sim
+
+Pedro Tiago, [2026.12.15 13:07]
+sim
+
+Ferr.:, [2026.12.15 13:07]
+Top
+
+Carlos, [2026.12.15 13:07]
+sim
+
+Mel07, [2026.12.15 13:07]
+certo
+
+Alda, [2026.12.15 13:07]
+Certo
+
+Marianne Leal, [2026.12.15 13:07]
+Certo
+
+Mirik, [2026.12.15 13:07]
+sim
+
+Sally, [2026.12.15 13:07]
+certo
+
+nikolly, [2026.12.15 13:07]
+simn
+
+Cris, [2026.12.15 13:07]
+sim
+
+Jamily Nascimento, [2026.12.15 13:07]
+simm
+
+nuñez, [2026.12.15 13:07]
+sim
+
+Dias, [2026.12.15 13:07]
+sim
+
+Lara Carmo, [2026.12.15 13:07]
+Sim
+
+MJ Pires, [2026.12.15 13:07]
+certo
+
+Fati, [2026.12.15 13:07]
+Certo
+
+Jadhy, [2026.12.15 13:07]
+sim
+
+Nelson Ramos, [2026.12.15 13:07]
+sim
+
+steve, [2026.12.15 13:07]
+S’il
+
+Ray, [2026.12.15 13:07]
+sim
+
+Edgar, [2026.12.15 13:07]
+sim
+
+Bruno Ribeiro, [2026.12.15 13:07]
+certo
+
+Iolanda V., [2026.12.15 13:07]
+sim
+
+carina almada, [2026.12.15 13:07]
+certo
+
+ingred, [2026.12.15 13:07]
+Sim
+
+jhenifer, [2026.12.15 13:07]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/664b6888208516722584ed36a9a3e527bcdded96def0ae3a4dc0c7598f7f43fa.png)
+[Contexto 2](../../assets/originals/60c70ab66bd1ade2923ce3c2990059bc1b10930df459ff600a4f9b94f9682122.png)
+[Contexto 3](../../assets/originals/6fe74118716f0f2a5209562156b15d6ab6a53901ca26a68fcc1abfe3d93266d7.png)
+[Contexto 4](../../assets/originals/145146a8023559ac556713ec2c4c42784ed5e7f52242e56dd741e81a82c38cfa.png)
+[Contexto 5](../../assets/originals/a0d7a5125f47f780e8d295b13899dc5f7dcd2d297c93d8213533c064c78ae399.png)
+[Contexto 6](../../assets/originals/1d2994b89750f8e45e1c14c59209ec127024673696cfb4e2db8505fc19e0b623.png)
+[Contexto 7](../../assets/originals/8fc6c1fbbe44c6a23ef232920501e16979e1ba55898e27aa33f4f259cb1085bc.png)
+[Contexto 8](../../assets/originals/4b86f111a05b95a87d092c03da20d8a54c0533278921adfa1b1bb030b78f5c8b.png)
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/169c8ae4df5ff05c60b83dc150c4e24122b1badb9b080e635d70b2ed498712f5.png)
+
+```text
+Galyna, [2026.12.15 13:04]
+❤️
+
+Marcia, [2026.12.15 13:04]
+sim, recebi
+
+Laura, [2026.12.15 13:04]
+[ Foto ]
+
+Carlos Sampaio, [2026.12.15 13:04]
+Sim
+
+mazoni, [2026.12.15 13:04]
+Bora pra campanha
+
+Pedro Tiago, [2026.12.15 13:04]
+infelizmente não consegui comprar
+
+Sergio, [2026.12.15 13:04]
+Eu nao
+
+Laura, [2026.12.15 13:04]
+eu não
+
+ingred, [2026.12.15 13:04]
+Sim
+
+rosi, [2026.12.15 13:04]
+não consegui investir
+
+Sally, [2026.12.15 13:04]
+eu não consegui investir
+
+maria Lourenço, [2026.12.15 13:04]
+não
+
+Marite, [2026.12.15 13:04]
+boa tarde
+
+correia, [2026.12.15 13:04]
+Eu nunca comprei
+
+Nicolas Tavares, [2026.12.15 13:04]
+Sim 🙏🤝
+
+Lidi Tavares, [2026.12.15 13:04]
+Não comprei ainda
+
+Araújo, [2026.12.15 13:04]
+não participei
+
+Gama, [2026.12.15 13:04]
+Eu não
+
+Ferr.:, [2026.12.15 13:05]
+Bom-dia
+
+Lucas, [2026.12.15 13:05]
+nao consegui investir
+
+Carol, [2026.12.15 13:05]
+Ainda não
+
+Marramaque, [2026.12.15 13:05]
+não comprei
+
+Marquinhos95, [2026.12.15 13:05]
+Ainda não comprei
+
+MJ Pires, [2026.12.15 13:05]
+sim
+
+ismael, [2026.12.15 13:05]
+eu recebi
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.15 13:05]
+Fiquei sabendo hoje, pois sou novato.
+
+Junior, [2026.12.15 13:05]
+bomdia
+
+juh, [2026.12.15 13:05]
+não participei
+
+Antonio Jimenez, [2026.12.15 13:05]
+eu ñao
+
+Telma, [2026.12.15 13:05]
+Bom dia!
+
+soares, [2026.12.15 13:05]
+Boa tarde Timi
+
+Patrícia, [2026.12.15 13:05]
+ainda não!
+
+Braz, [2026.12.15 13:05]
+não partecipei
+
+Nadia, [2026.12.15 13:05]
+ainda não comprei
+
+Hugo Costa, [2026.12.15 13:05]
+Eu a primeira vez que investi até a data está tudo certinho
+
+Tatyna, [2026.12.15 13:05]
+ainda não
+
+lew, [2026.12.15 13:05]
+nao
+
+Ediney007, [2026.12.15 13:05]
+não recebi nai não
+
+lew, [2026.12.15 13:05]
+ainda
+
+Nini, [2026.12.15 13:05]
+não comprei
+
+Licínio Carvalho, [2026.12.15 13:05]
+ainda
+
+Fabíola Mourão, [2026.12.15 13:05]
+Não
+
+Agnalda, [2026.12.15 13:05]
+Ainda não
+
+CordeiroElizeu, [2026.12.15 13:05]
+Bom dia
+
+Calebe, [2026.12.15 13:05]
+ainda não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4b86f111a05b95a87d092c03da20d8a54c0533278921adfa1b1bb030b78f5c8b.png)
+[Contexto 2](../../assets/originals/5fa2a5ca2bad30c4d78389dc0a0bf4a5929b77a12a60c07efcaea5f10c706c2f.png)
+[Contexto 3](../../assets/originals/e853da1c638ed6fad1534eaf587b316b86a11945007d8a48116948d552693b36.png)
+[Contexto 4](../../assets/originals/ffab5215e94f637a049bb7cb9247a81fdd34d59ee8e30e34cd927d57373f6132.png)
+[Contexto 5](../../assets/originals/3b1580385de19ec23b54346fe69a62dca50db7511e87e9520ca4e1e990f71acb.png)
+[Contexto 6](../../assets/originals/4d3d0c7cfba8a6d4efb500dcdf7ef1bbfff6e29b19f29c5837a0a9ac17b288ec.png)
+[Contexto 7](../../assets/originals/e680ed25945580f4130817ee16702e7729f5fd978b40960474d3979d2aba85c9.png)
+[Contexto 8](../../assets/originals/169c8ae4df5ff05c60b83dc150c4e24122b1badb9b080e635d70b2ed498712f5.png)
+
