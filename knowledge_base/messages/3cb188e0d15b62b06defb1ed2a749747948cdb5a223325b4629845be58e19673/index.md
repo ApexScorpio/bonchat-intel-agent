@@ -7975,3 +7975,287 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/da2df08e651b36b20e02219196963cbe83ad399c6bff09c10f67d48d57f28411.png)
 [Contexto 8](../../assets/originals/d4ba51dbf3cd1296ef721ca87beb0de6ada41907ff68d50d11b8702cfca99355.png)
 
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/6796047a4d93fa4cfbe653da8f28c1534497c227bae0580771c0f2004aa99108.png)
+
+```text
+Claudilene, [2026.12.15 21:01]
+Boa noite
+
+Gênero da Cruz, [2026.12.15 21:01]
+boa noite
+
+Anthony, [2026.12.15 21:01]
+Boa noite
+
+Nuno Rebelo, [2026.12.15 21:01]
+Olá theodore
+
+F.lopes, [2026.12.15 21:01]
+boa noite
+
+Andreia, [2026.12.15 21:01]
+Boa noite
+
+Filipa pires, [2026.12.15 21:01]
+boa noite
+
+Theodore, [2026.12.15 21:02]
+Boa noite a todos os parceiros!
+
+Theodore, [2026.12.15 21:02]
+Ainda há muitas pessoas que não vieram participar na interação. Podem interagir e lembrá-las.
+
+Theodore, [2026.12.15 21:03]
+Esta noite é a mesma rotina de sempre. Depois de terminar a interação, vou enviar o prémio da sorte e depois sortear o prémio especial. O prémio desta noite é um liquidificador no valor de 100 dólares.
+
+Theodore, [2026.12.15 21:04]
+Ainda há muitas pessoas que não sabem como receber o prémio. É muito simples: depois de ganhar, guarda a captura de ecrã, envia-ma, e depois podes ir comprar o liquidificador de que gostas. Depois de terminar a compra, tira três fotografias e envia-mas, e podes receber o prémio.
+
+Theodore, [2026.12.15 21:05]
+Já repararam como o tempo passa depressa? Parece que foi há poucos dias que começou o ano novo e, num instante, o Natal está quase a chegar!
+
+Theodore, [2026.12.15 21:05]
+Quero fazer-vos uma pergunta:
+
+Theodore, [2026.12.15 21:05]
+O que é que mais esperam pelo Natal?
+
+Theodore, [2026.12.15 21:06]
+São os presentes de Natal? A comida? As férias? Ou reunir com a família e os amigos?
+
+Antonio Cabello, [2026.12.15 21:06]
+Paz Emaús humanidade
+
+Cátia, [2026.12.15 21:06]
+família
+
+seven, [2026.12.15 21:06]
+saide e paz
+
+Antonio, [2026.12.15 21:06]
+Amigos
+
+Salomé, [2026.12.15 21:06]
+saúde e paz
+
+lauri, [2026.12.15 21:06]
+reunir com os amigos e família
+
+Edgar, [2026.12.15 21:06]
+família e amigos
+
+Helenice, [2026.12.15 21:06]
+Família e amigos
+
+Joana, [2026.12.15 21:06]
+paz
+
+Pedro Azevedo, [2026.12.15 21:06]
+reunir com a familia
+
+Ana Mar, [2026.12.15 21:06]
+familia
+
+Miguel Libanio, [2026.12.15 21:06]
+Família
+
+Williams, [2026.12.15 21:06]
+reunir con a família
+
+jbezerra, [2026.12.15 21:06]
+amigos.
+
+Guilherme, [2026.12.15 21:06]
+reunião com a família
+
+Rosilene, [2026.12.15 21:06]
+Reunir a família
+
+karina reis, [2026.12.15 21:06]
+Família
+
+correia, [2026.12.15 21:06]
+Paz
+
+Iuliana Sacara, [2026.12.15 21:06]
+saude
+
+Jhonatan, [2026.12.15 21:06]
+tudo isso
+
+P4dilha01, [2026.12.15 21:06]
+família
+
+Alberto, [2026.12.15 21:06]
+reunir com família
+
+AMoreno, [2026.12.15 21:06]
+Férias e comida 😁
+
+Ediney007, [2026.12.15 21:06]
+família
+
+Rodrigues, [2026.12.15 21:06]
+reunir com família
+
+Lorenzo, [2026.12.15 21:06]
+paz
+
+Xiomara, [2026.12.15 21:06]
+salud
+
+gugabaiao, [2026.12.15 21:06]
+presentes
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4ba51dbf3cd1296ef721ca87beb0de6ada41907ff68d50d11b8702cfca99355.png)
+[Contexto 2](../../assets/originals/8b505c11cfe3a3b0bd0e7b91733b982ea9bdd251a1c0d53cb741bda486b88d27.png)
+[Contexto 3](../../assets/originals/e9dbea93c16c4fc52a789fb2b7b0a967e2a1f490693c0221b764feb5a73d55e9.png)
+[Contexto 4](../../assets/originals/936e1444711db13df4d377a034ec0d06623f6a4b20262d809ec3652baf02f638.png)
+[Contexto 5](../../assets/originals/313586722913415eba2a24b5900877cbcfdd013b6e1884c82a0a6e2d781d9f6e.png)
+[Contexto 6](../../assets/originals/6f64c55238f5e9053ff828ad74140cadc7654ecc16b2fde2b27038bee648085e.png)
+[Contexto 7](../../assets/originals/fdca07b028233d1a49f5b7e01bbc731d893621aca6474ee02f4fdd020f8be53f.png)
+[Contexto 8](../../assets/originals/6796047a4d93fa4cfbe653da8f28c1534497c227bae0580771c0f2004aa99108.png)
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/d8bf76203cf18ed261b64c2ba321b2104fa911f76bf5a0d062e90a7d8cbab5ca.png)
+
+```text
+Luciana Monteiro, [2026.12.15 21:01]
+boa noite
+
+Alessandro, [2026.12.15 21:01]
+boa noite
+
+Albertino Costa, [2026.12.15 21:01]
+Bora na reunião
+
+Sandra de Sá Pereira, [2026.12.15 21:01]
+[ Foto ]
+
+Amanda, [2026.12.15 21:01]
+boa noite
+
+armelys, [2026.12.15 21:01]
+Olá boa noite
+
+Suzi, [2026.12.15 21:01]
+boa noite
+
+Mónica Pinheiro, [2026.12.15 21:01]
+boa noite Theodore
+
+oliveira, [2026.12.15 21:01]
+boa noite
+
+Carmen, [2026.12.15 21:01]
+Boa noite
+
+Marcos, [2026.12.15 21:01]
+presente
+
+Amaral, [2026.12.15 21:01]
+Boa noite
+
+lucio, [2026.12.15 21:01]
+boa noite
+
+heliodoro, [2026.12.15 21:01]
+boa noite
+
+Helenice, [2026.12.15 21:01]
+Boa noite Theodore
+
+Rosamila, [2026.12.15 21:01]
+aquii
+
+susana, [2026.12.15 21:01]
+boa noite
+
+Sandra, [2026.12.15 21:01]
+boa noite
+
+Sílvia Diogo, [2026.12.15 21:01]
+boa noite Theodore
+
+Rodrigues, [2026.12.15 21:01]
+boa noite
+
+Papi, [2026.12.15 21:01]
+Boa noite
+
+Alis, [2026.12.15 21:01]
+Olá, Theodore
+
+Edgar, [2026.12.15 21:01]
+👍
+
+jbezerra, [2026.12.15 21:01]
+presente.
+
+Rosamila, [2026.12.15 21:01]
+boa noite
+
+Leonardo, [2026.12.15 21:01]
+Boa noite
+
+Jhonatan, [2026.12.15 21:01]
+boa noite boss
+
+Filipe, [2026.12.15 21:01]
+boa noite
+
+SiriusBar, [2026.12.15 21:01]
+Boa noite Theodore
+
+correia, [2026.12.15 21:01]
+[ Foto ]
+
+Gouveia, [2026.12.15 21:01]
+Boa noite
+
+Claudilene, [2026.12.15 21:01]
+Boa noite
+
+Gênero da Cruz, [2026.12.15 21:01]
+boa noite
+
+Anthony, [2026.12.15 21:01]
+Boa noite
+
+Nuno Rebelo, [2026.12.15 21:01]
+Olá theodore
+
+F.lopes, [2026.12.15 21:01]
+boa noite
+
+Andreia, [2026.12.15 21:01]
+Boa noite
+
+Filipa pires, [2026.12.15 21:01]
+boa noite
+
+Theodore, [2026.12.15 21:02]
+Boa noite a todos os parceiros!
+
+Theodore, [2026.12.15 21:02]
+Ainda há muitas pessoas que não vieram participar na interação. Podem interagir e lembrá-las.
+
+Theodore, [2026.12.15 21:03]
+Esta noite é a mesma rotina de sempre. Depois de terminar a interação, vou enviar o prémio da sorte e depois sortear o prémio especial. O prémio desta noite é um liquidificador no valor de 100 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/272d6e995ac51719e2768414af88acfaf12cca67a52792092bffe9335f0dcfc5.png)
+[Contexto 2](../../assets/originals/75d6db8a291b944203aa2f90f900d6d28d2ff4c56ba0d01a6a92eacdce2ebe91.png)
+[Contexto 3](../../assets/originals/bd88b22dd62894b29e4567fa232c2b723c2222a45ff027a3f3b12ef1d4f35e55.png)
+[Contexto 4](../../assets/originals/8cb76a63bab0b5cd32c92ff37036803e3b7c9150f7ef946e4e2322fc192908c8.png)
+[Contexto 5](../../assets/originals/3b37cf20aff5b2abe575b913de66b187adf34785bd6a950634945366c298fb77.png)
+[Contexto 6](../../assets/originals/4e2eae01f5e28a67592847e04c6bae49ac5d785d665b7ffa5407bb369b22d8fb.png)
+[Contexto 7](../../assets/originals/9fecf498d7b0e092e4599ecb8f8e146b00d5f7c624112d7effe02be4e78c8839.png)
+[Contexto 8](../../assets/originals/d8bf76203cf18ed261b64c2ba321b2104fa911f76bf5a0d062e90a7d8cbab5ca.png)
+
