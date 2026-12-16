@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T00:14:33.013011",
+  "at": "2026-12-16T00:20:40.760711",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -7,19 +7,25 @@
   "channels": {
     "Grupo de Recompensas por Objetivos 1": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "error_code": "BONCHAT_NATIVE_SEARCH_WINDOW_NOT_CONFIRMED"
+      "reason": "leitura nativa por lotes",
+      "read_complete": false,
+      "scan_key": "c63f72435393243a7f523a0ae22b7963e5d8319af1579d9f5f0d7e6d82a5d927",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "Grupo de reuniões": {
       "complete": false,
       "reason": "erro RuntimeError",
       "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED",
       "scan_key": "3b047694285f84489549bb262132ee9543991e317bb31a0559d8bc3fdc07eaf3",
-      "frames": 1
+      "frames": 1,
+      "read_complete": false
     },
     "Parceiro sénior.": {
       "complete": false,
@@ -38,18 +44,15 @@
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED"
+      "reason": "por ler"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED"
+      "reason": "por ler"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED"
+      "reason": "por ler"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
@@ -68,32 +71,28 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED"
+      "reason": "por ler"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
-  "scans": [
-    "1d0e5785a8265628edcde56458e3cce04a32d3a477e553f126164dcad135d63f",
-    "0de09c1b7b963d58844c5d09501fb966ee82e9127bc9ead78a00fea42d65d6af"
-  ],
+  "scans": [],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 11,
-    "native_copy_seconds": 27.125,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 2.215,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 869.813,
-    "native_batch_elapsed_seconds": 241.335,
-    "native_batch_views": 61,
-    "native_batch_messages": 132
+    "elapsed_seconds": 56.469,
+    "native_batch_elapsed_seconds": 5.368,
+    "native_batch_views": 1,
+    "native_batch_messages": 2
   },
   "purpose": null,
   "scope_id": null,
@@ -1461,7 +1460,24 @@
       "channel": "Parceiro sénior.",
       "frames": 18,
       "captured_at": "2026-12-16T00:02:41.190932"
+    },
+    {
+      "scan_key": "1d0e5785a8265628edcde56458e3cce04a32d3a477e553f126164dcad135d63f",
+      "channel": "Parceiro sénior.",
+      "frames": 23,
+      "captured_at": "2026-12-16T00:02:41.190932"
+    },
+    {
+      "scan_key": "0de09c1b7b963d58844c5d09501fb966ee82e9127bc9ead78a00fea42d65d6af",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 8,
+      "captured_at": "2026-12-16T00:12:07.717663"
+    },
+    {
+      "scan_key": "c63f72435393243a7f523a0ae22b7963e5d8319af1579d9f5f0d7e6d82a5d927",
+      "channel": "Grupo de Recompensas por Objetivos 1",
+      "frames": 1,
+      "captured_at": "2026-12-16T00:20:32.777869"
     }
-  ],
-  "latest_native_commit": "d7da816a468903cdfef054d2f615c2496a692d8a"
+  ]
 }
