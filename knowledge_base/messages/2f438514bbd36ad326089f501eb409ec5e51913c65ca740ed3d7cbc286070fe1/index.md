@@ -598,3 +598,252 @@ CZ, [2026.12.15 18:17]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/c29f8c6023b1379ca21ad400107c011ee3c37e208d57361c4445b21a99e4060e.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/0d86c1cf8af1eebefa88016cde774971d98819f1ae6d49e87b053eb13a14ee65.png)
+
+```text
+Nuno Afilhado, [2026.12.15 15:07]
+Alguém me consegue ajudar sff
+
+Sónia Leal assistente, [2026.12.15 15:10]
+Tem alguma wallet criada?
+
+Sónia Leal assistente, [2026.12.15 15:12]
+Vai levantar para que conta?
+
+jeff, [2026.12.15 15:22]
+Olá a todos! Sou a Jeferson.
+
+Hoje consegui ajudar o membro da minha equipa, Rosângela, a alcançar o nível de Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+
+jeff, [2026.12.15 15:22]
+[ Foto ]
+
+Junior Almeida, [2026.12.15 15:29]
+Será que eu ganhei um número da sorte. Subi a nível Júnior a alguns dias
+
+Junior Almeida, [2026.12.15 15:30]
+Atingi no dia 11
+
+Afonso, [2026.12.15 15:31]
+Olá a todos, eu sou ( Afonso )
+
+Hoje ajudei com sucesso o membro da minha equipa subordinada ( Rafael) a ser promovido a Elite ( S )!
+
+💰 Recebi com sucesso ( 200 ) USDT de recompensa de formação de equipa de Elite! 💰
+
+Agradeço ao gestor e aos parceiros da equipa pelo apoio! Vou continuar a esforçar-me para ajudar mais membros a crescer e a progredirmos juntos! 👏
+
+Alex Novais, [2026.12.15 16:18]
+Toda minha equipa pegou código. Obrigado TIMI ❤️🚀
+
+Alex Novais, [2026.12.15 16:19]
+[ Vídeo ]
+
+Anaisa Clementina, [2026.12.15 17:00]
+Eu sou Anaisa , e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 14
+Objetivo do desafio: recrutar 10 novos membros para a equipa 
+Tempo do desafio: 1 semana 
+Recompensa do desafio: 800 USDC 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Rafael Tico, [2026.12.15 17:10]
+Olá a todos, eu sou o Rafael Tico
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 300 USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 504 USDT!
+
+Agradeço ao meu convidante Afonso Freire e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Alex Novais, [2026.12.15 17:19]
+Parabéns 🚀🚀🚀🚀🚀
+
+TIMI, [2026.12.15 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.15 17:27]
+🎉🎉🎉Parabéns ao Adriano, que recrutou 3 pessoas e solicitou metade da recompensa SS Elite por formação de equipa, no valor de 500 USDT.
+Ao atingir 5 pessoas na equipa, pode continuar a receber mais 500 USDT de recompensa Elite por formação de equipa.
+
+Bethy Rika, [2026.12.15 17:34]
+😂😂😂
+
+CZ, [2026.12.15 18:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c29f8c6023b1379ca21ad400107c011ee3c37e208d57361c4445b21a99e4060e.png)
+[Contexto 2](../../assets/originals/be602feaaa5b04378fce150f8a182603bf5f0decbeea55b61197e426ec3ca44a.png)
+[Contexto 3](../../assets/originals/ff69a9d18f132fb74d14e55ddabf45531b31730d25f15cf1ce27d59df7b278f4.png)
+[Contexto 4](../../assets/originals/123c6c52d148ec37f0b179da8ba428d829cee045d8cf6213d88883118a2d5802.png)
+[Contexto 5](../../assets/originals/f4aa4a374b88df12e1c311c01698c7d07e31066f22133c0d930b52a081199abd.png)
+[Contexto 6](../../assets/originals/5120431b1353483bbf2b359f2c3535e8642a987f13a6eb4b0a951b1ec8667208.png)
+[Contexto 7](../../assets/originals/843103434c0f215a5298676d863325f3c153aabace686394ebce4938f144b60f.png)
+[Contexto 8](../../assets/originals/0d86c1cf8af1eebefa88016cde774971d98819f1ae6d49e87b053eb13a14ee65.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/58dd5f1071b1d1f9e46237b70b5c04939844684c1e20ec8b2f7495ba28e6172b.png)
+
+```text
+Alex, [2026.12.15 14:08]
+Olá a todos, sou o Alex.
+
+Hoje recrutei com sucesso o 5.º membro e subi a SS Elite!
+
+Já recebi 1000 USDT de recompensa do plano de crescimento SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa SS Elite.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigado à minha convidadora Ana e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+TIMI, [2026.12.15 14:18]
+[ Foto ]
+
+TIMI, [2026.12.15 14:18]
+🎉 A Cléria, agente de nível 3 da região de Bragança, organizou com sucesso uma reunião de equipa, com a participação ativa de mais de 40 parceiros no local!
+
+Isto não só demonstra a excelente capacidade de organização da Cléria, como também reflete a boa coesão da equipa!
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação, e impulsionem o crescimento conjunto da equipa. 👏💪
+
+luis dias, [2026.12.15 14:58]
+Parabéns
+
+Nuno Afilhado, [2026.12.15 15:07]
+[ Foto ]
+
+Nuno Afilhado, [2026.12.15 15:07]
+Boa tarde pessoal a okx agora.pede isto
+
+Nuno Afilhado, [2026.12.15 15:07]
+[ Foto ]
+
+Nuno Afilhado, [2026.12.15 15:07]
+Qual carteira escolho?
+
+Nuno Afilhado, [2026.12.15 15:07]
+Alguém me consegue ajudar sff
+
+Sónia Leal assistente, [2026.12.15 15:10]
+Tem alguma wallet criada?
+
+Sónia Leal assistente, [2026.12.15 15:12]
+Vai levantar para que conta?
+
+jeff, [2026.12.15 15:22]
+Olá a todos! Sou a Jeferson.
+
+Hoje consegui ajudar o membro da minha equipa, Rosângela, a alcançar o nível de Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+
+jeff, [2026.12.15 15:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d86c1cf8af1eebefa88016cde774971d98819f1ae6d49e87b053eb13a14ee65.png)
+[Contexto 2](../../assets/originals/906fba433b2338e8838f3e1aad38ef8036ad918a1c6460a5f6feb1c4ca9bd55d.png)
+[Contexto 3](../../assets/originals/0a154508514062e15173a9a0fa9f9a8cc8043a25d94421766b3365cd7e403f97.png)
+[Contexto 4](../../assets/originals/df657180a087be575158e50ce119eeda63378082eebd5c43071e8e56a0633e05.png)
+[Contexto 5](../../assets/originals/000cc96650a7ec8d44421774c10ada8e9b1d3e4f95add08723c553c2c1f09cdf.png)
+[Contexto 6](../../assets/originals/208e12bfd25d7421d5cbb9b92ae831b35a4ff792d63e5f568c20ee5e6d3509e1.png)
+[Contexto 7](../../assets/originals/bad8601c9f426502c36f4cc33bf693fad732c62f75cf6d69cab1de93cde62ef5.png)
+[Contexto 8](../../assets/originals/58dd5f1071b1d1f9e46237b70b5c04939844684c1e20ec8b2f7495ba28e6172b.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/d860ed8c41e3b610a01bbff62647ade10c14c937e6cc43fcbe5df6177aeff8dd.png)
+
+```text
+iris, [2026.12.15 12:59]
+sim pode ,eu ja fiz e deu certo
+
+Débora, [2026.12.15 13:08]
+bom dia o melhor a ser feito e pegar sempre um novo endereço.
+ Pois não cai na hora se usar o mesmo endereço.
+
+Rui Santos, [2026.12.15 13:11]
+[ Foto ]
+
+Rui Santos, [2026.12.15 13:11]
+1a Mulher Agente 5 de Portugal,  Europa e Brasil, 
+2a Agente nivel 5 em Portugal
+
+Rosi Soares, [2026.12.15 13:13]
+[ Foto ]
+
+Quibela, [2026.12.15 13:22]
+Sim, da
+
+Gil Guimarães, [2026.12.15 13:36]
+👏🏾👏🏾👏🏾👏🏾👏🏾👏🏾
+
+TIMI Mall — Administrador, [2026.12.15 13:54]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI Mall — Administrador, [2026.12.15 13:54]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Alex, [2026.12.15 14:08]
+Olá a todos, sou o Alex.
+
+Hoje recrutei com sucesso o 5.º membro e subi a SS Elite!
+
+Já recebi 1000 USDT de recompensa do plano de crescimento SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa SS Elite.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigado à minha convidadora Ana e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+TIMI, [2026.12.15 14:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/58dd5f1071b1d1f9e46237b70b5c04939844684c1e20ec8b2f7495ba28e6172b.png)
+[Contexto 2](../../assets/originals/98c94a118f631a05668b28b5bbee0242e956fe6ac0b0500c89daa99c69083141.png)
+[Contexto 3](../../assets/originals/63e9d6b9a027d5e169915b17635e227a865c90ca0aa1f4c7bf0408426a627b7b.png)
+[Contexto 4](../../assets/originals/62e0d39bf70cc4c2a23a199c78d7bfd19f8955d7f00dcb8f57eb0874d0b85aab.png)
+[Contexto 5](../../assets/originals/79477d818fe646bcd5ae0df762785c2bb91b258b0ddd40ed53c2890d3f3a3b0a.png)
+[Contexto 6](../../assets/originals/b9ef392686b8449717504f97ded96dbd60a1161c6b9d149fef8ec067c5f14527.png)
+[Contexto 7](../../assets/originals/9099b5603b182390ce4d31a8122b9a4da802945245987afcfef4e08b6fd3ef75.png)
+[Contexto 8](../../assets/originals/d860ed8c41e3b610a01bbff62647ade10c14c937e6cc43fcbe5df6177aeff8dd.png)
+
