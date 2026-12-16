@@ -5178,3 +5178,218 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e27531c1d4103e9658824784415153aff1e0e97db05c6d51375ff285e87493e7.png)
 [Contexto 8](../../assets/originals/2f92668f0359044aa8b5329310807c684525414182a5813e68e69b4c71e99d65.png)
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/69da5a37232b9d6bfc7684b95dd07cd1228fe55643c9466aae6e123b19c6c705.png)
+
+```text
+João, [2026.12.15 16:47]
+[ Foto ]
+
+Jose Oliveira, [2026.12.15 16:48]
+Boa Tarde
+
+João, [2026.12.15 16:49]
+O amigo que convidei já recebeu o direito de 7 dias do dispositivo T6. O código vai ser divulgado já no grupo e, depois de ativar o dispositivo T6, já pode começar a gerar rendimentos. 👏👏👏
+
+Martim, [2026.12.15 16:53]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 16:53]
+Parabéns à sua equipa por ter adicionado um novo membro 👏🏻👏🏻
+
+Keyte, [2026.12.15 16:53]
+[ Foto ]
+
+Keyte, [2026.12.15 16:54]
+Muito Felix Jaime
+
+Martim, [2026.12.15 16:54]
+Já preparei tudo para os novos membros da equipa. Falta 1 hora para já ser possível comprar os produtos do TIMI MALL.
+
+Suzana Alcantara, [2026.12.15 16:55]
+Isto parece ser o ponto de formação do Fernando 👍🏻👍🏻
+
+Keyte, [2026.12.15 16:55]
+É verdade, tive lá ontem
+
+Keyte, [2026.12.15 16:55]
+[ Foto ]
+
+TIMI, [2026.12.15 16:56]
+[ Vídeo ]
+
+Salvador, [2026.12.15 16:59]
+Sempre quis levar a minha família para experimentar as bicicletas da TIMI mas não tenho tempo
+
+Anaisa Clementina, [2026.12.15 17:00]
+Eu sou Anaisa , e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 14
+Objetivo do desafio: recrutar 10 novos membros para a equipa 
+Tempo do desafio: 1 semana 
+Recompensa do desafio: 800 USDC 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f92668f0359044aa8b5329310807c684525414182a5813e68e69b4c71e99d65.png)
+[Contexto 2](../../assets/originals/4662c32473a9322dcbca8658d652ffa0b31a27f6180b2ee99d90b72896e79894.png)
+[Contexto 3](../../assets/originals/f43aa0eda3750d66c8657a28d3cc190e160ea2c849a28e5e15fd8aa64d439141.png)
+[Contexto 4](../../assets/originals/89d43e15d8d689e673b966855e1c23e91fc64909986afa28ce8b0470c7807741.png)
+[Contexto 5](../../assets/originals/95f835387a975d9126ac3360c3d985dfd066ff45e9bf0b209235c400aaefa4ee.png)
+[Contexto 6](../../assets/originals/6c6ab690486aaeb5daa194ddc6b983cb837c73eb3b581f4a5986b2feaca39d28.png)
+[Contexto 7](../../assets/originals/6355b9c7993a9248ac3f7abc2ebcefab0daeb1a8115076440c6c0c192460c034.png)
+[Contexto 8](../../assets/originals/69da5a37232b9d6bfc7684b95dd07cd1228fe55643c9466aae6e123b19c6c705.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/fa1a66e10df371fe43bcb85b4aae750f6594674d405670f5cebb48fdbfc3436c.png)
+
+```text
+TIMI--NO.08, [2026.12.15 16:37]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 16:37]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore!
+
+O Joaquim recrutou com sucesso 5 novos membros num só dia que escolheram o dispositivo T4, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+Carlos Brandão, [2026.12.15 16:39]
+[ Foto ]
+
+maria quintinhas, [2026.12.15 16:39]
+.
+
+LLkk, [2026.12.15 16:43]
+[ Foto ]
+
+Salvador, [2026.12.15 16:46]
+👍🏻👍🏻
+
+João, [2026.12.15 16:46]
+[ Foto ]
+
+João, [2026.12.15 16:46]
+Olá a todos sou o João acabei de convidar um amigo para se juntar ao TIMI
+
+Nível de entrada do novo membro 2700 USDT T5
+Obtido desta vez 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite 202,5 USDT
+Rendimento acumulado 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT
+
+Agradeço ao meu gestor pela ajuda e também agradeço à empresa TIMI
+
+João, [2026.12.15 16:47]
+[ Foto ]
+
+Jose Oliveira, [2026.12.15 16:48]
+Boa Tarde
+
+João, [2026.12.15 16:49]
+O amigo que convidei já recebeu o direito de 7 dias do dispositivo T6. O código vai ser divulgado já no grupo e, depois de ativar o dispositivo T6, já pode começar a gerar rendimentos. 👏👏👏
+
+Martim, [2026.12.15 16:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69da5a37232b9d6bfc7684b95dd07cd1228fe55643c9466aae6e123b19c6c705.png)
+[Contexto 2](../../assets/originals/58530dc0e5a711a378346711c455a8210558e0f4324a51dc17c53be3d42388e2.png)
+[Contexto 3](../../assets/originals/ca02f87e6894985f69b1c6b0caa5de36354eb0e3a4fcb5955991791c19dd2d3c.png)
+[Contexto 4](../../assets/originals/2ef13ca34a2f4dfaa3439d1ec7f8b8cfb2a99b25044b098d33970d553345e8dc.png)
+[Contexto 5](../../assets/originals/7ecf7efa78ecc3c2bd15d7ba611e5fdd3c4befbad9958262c56370fd328da5f7.png)
+[Contexto 6](../../assets/originals/e28eab7678f0e17df9ce70a7d9e57373fa5bfa18c0601b3927309d6729a13d43.png)
+[Contexto 7](../../assets/originals/daeb2f6dc66c3452ce8ec6fd71de5be9973b73d06e2a6d3588e892194875d189.png)
+[Contexto 8](../../assets/originals/fa1a66e10df371fe43bcb85b4aae750f6594674d405670f5cebb48fdbfc3436c.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/98ec90eafee04e80c9629906052fc2d7a0a18c3819c7e9f743b44a4a8821e759.png)
+
+```text
+Infinity, [2026.12.15 16:28]
+Olá gente linda, eu sou a Fénix
+E vou falar da nova campanha espectacular da TIMI.
+A TIMI já está a pensar nas vossas prendas de Natal e não só tu vais ganhar mais 50% do valor normal do recrutamento, como também a pessoa que recrutares vai ter benefícios fantásticos, fica por aqui, pois vou explicar tudo ao pormenor.
+Então é assim.
+O Período da campanha é de 14 a 20 de dezembro.
+Se Recomendares T3 a tua recompensa passa de 56 usdt ou dólares para 84.
+Se for T4 a recompensa aumenta de 195 para 292,5 dólares 
+Caso seja investido na T5 a recompensa em vez de 405 dólares vai para 607,5. Dólares 
+Espera aí, porque ainda não acabou.
+Também há benefícios para quem vais recrutar e investir e os benefícios são estes:
+O novo membro que investiu no T3 vai durante 3 dias receber o rendimento do T4.
+Se investir no T4 vai receber durante 5 dias o rendimento do T5 que é 63 dólares diário que dá ao final doa 5 dias 315 dólares de ganho. 
+
+Se investir no T5 vai receber o rendimento diário do T6 durante 7 dias que é 121 dólares por dia, no final dos 7 dias vai ganhar 847 dólares.
+Digam lá se esta campanha não mesmo magnífica?
+Pois é, não percam esta oportunidade.
+TIMI, todos juntos Rumo ao Topo.
+
+Ildefonso, [2026.12.15 16:28]
+porque para uns da e para outros nao eu meti o codigo mais ou menos 16:14
+e apareceu esgotado
+e outros meteram bem depois e conseguirao
+
+Lucy MArie, [2026.12.15 16:29]
+É possível que outra pessoa já tenha apanhado muito cedo e só tenha enviado mais tarde
+
+Vicente, [2026.12.15 16:30]
+[ Foto ]
+
+Ildefonso, [2026.12.15 16:31]
+ok
+
+Ildefonso, [2026.12.15 16:31]
+obrigada
+
+Vicente, [2026.12.15 16:31]
+Está tudo pronto. Só falta esperar pelas 20h00 para começar a comprar. 😊
+
+Davi, [2026.12.15 16:31]
+1,31 obrigado
+
+Carla Ventura, [2026.12.15 16:31]
+Boa tarde tio
+
+Carla Ventura, [2026.12.15 16:32]
+Boa tarde TIMIANOS
+
+Túlio Vaz, [2026.12.15 16:34]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 16:34]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI--NO.08, [2026.12.15 16:37]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 16:37]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore!
+
+O Joaquim recrutou com sucesso 5 novos membros num só dia que escolheram o dispositivo T4, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+Carlos Brandão, [2026.12.15 16:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa1a66e10df371fe43bcb85b4aae750f6594674d405670f5cebb48fdbfc3436c.png)
+[Contexto 2](../../assets/originals/f43b03673775d8ee6e930e06523ace49f0750c9aad3d3c5269cf0d11ed161a1c.png)
+[Contexto 3](../../assets/originals/9b4b030deafb488fae9f8beb781ad5c94b5d5b7720607e0aeb71afc9f858deb2.png)
+[Contexto 4](../../assets/originals/1b150b9b2f2956c02da02bf57c84ca8d2fc59913582625f21a88b8fe2e73e1db.png)
+[Contexto 5](../../assets/originals/83edba7e4be1fa6131804e1757192961c9f986f37ac06c93a39b2ff491327cd2.png)
+[Contexto 6](../../assets/originals/8e450ff2dc8f75db1c61a82d407824d4faa84eb521b4f4e02141f8234da5ef9f.png)
+[Contexto 7](../../assets/originals/58283dfcbc77f3e6caea44aa688d73685ec7ab73e8e3ae14d62285192945f985.png)
+[Contexto 8](../../assets/originals/98ec90eafee04e80c9629906052fc2d7a0a18c3819c7e9f743b44a4a8821e759.png)
+
