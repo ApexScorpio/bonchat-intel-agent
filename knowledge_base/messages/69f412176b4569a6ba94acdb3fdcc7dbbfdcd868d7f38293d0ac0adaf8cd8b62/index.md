@@ -2587,3 +2587,192 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e50fed4bf77630c215431955c54d57463633b7a46b867beced26d00736b8a926.png)
 [Contexto 8](../../assets/originals/4c1115f35e07c0ebb67e260b1d9a04c6f577776d4ce2bf72c8903019a675c7af.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/f0514929f41989db8476383f9d6b3e08fd5ab20e004fcea731d4c9fb1a88e80a.png)
+
+```text
+Túlio Vaz, [2026.12.15 20:08]
+[ Foto ]
+
+Almeida, [2026.12.15 20:08]
+presente
+
+Tchuda, [2026.12.15 20:09]
+✌️
+
+TIMI Mall — Administrador, [2026.12.15 20:09]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 57% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Edilson, [2026.12.15 20:09]
+Boa noite
+
+Victor De Avila, [2026.12.15 20:09]
+[ Foto ]
+
+Igor, [2026.12.15 20:09]
+Boa noite presente, mais não é amanhã reunião com Jonathan?
+
+Cintia, [2026.12.15 20:09]
+boa noite
+
+David Gonçalves, [2026.12.15 20:09]
+Mas presente não e só para quando a reuniões??
+
+António, [2026.12.15 20:09]
+e amanhã..
+
+Victor De Avila, [2026.12.15 20:09]
+Sim, é amanhã! Não sei pq as pessoas tão dando boa noite aqui
+
+Nadisonc7, [2026.12.15 20:09]
+boa tarde
+
+joao, [2026.12.15 20:09]
+Boa noite
+
+Tiago, [2026.12.15 20:10]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 20:10]
+[ Foto ]
+
+Simone, [2026.12.15 20:11]
+Parabéns a todos que conseguiram aplicar.
+
+Mãda, [2026.12.15 20:11]
+boas
+
+SERGIOSILVA, [2026.12.15 20:11]
+📢 Aviso importante de reunião da TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20:00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá recompensas de USDT pela sorte durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e se informem uns aos outros junto dos membros das equipas, garantindo que a informação importante chegue atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de reputação deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se, efetivamente, não puderem participar por motivos de trabalho, familiares ou outros motivos importantes, informem antecipadamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c1115f35e07c0ebb67e260b1d9a04c6f577776d4ce2bf72c8903019a675c7af.png)
+[Contexto 2](../../assets/originals/4a2e30168ed1acb6463b67d9e8fc77702fd725e9d47b3b77a3ba8429d0539fc8.png)
+[Contexto 3](../../assets/originals/a4f646c760f5b54ffc617f60564e3c815e040a6738d717c0dffbd728319caebb.png)
+[Contexto 4](../../assets/originals/f6fae7d0419e1b8b52ac9273a8838a6e277e6cf1d77ce5885fceb50e6e5831d4.png)
+[Contexto 5](../../assets/originals/2c981fa118cfe7a1a61d027f51220d9e36ebca222ddcce07de429653f0b64142.png)
+[Contexto 6](../../assets/originals/499114d0511a04872dadef916ed8314e16d9afaccb9718142924c77bfc4723cf.png)
+[Contexto 7](../../assets/originals/8986388e9b7de02bcd4808274ff34d862169a909549180192fcc0cd1bb373a36.png)
+[Contexto 8](../../assets/originals/f0514929f41989db8476383f9d6b3e08fd5ab20e004fcea731d4c9fb1a88e80a.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/f8b76e7a4924d64327377b0aee84fad82486d5b1c6551172f8373a5b44dc6b35.png)
+
+```text
+Deia, [2026.12.15 20:07]
+presente
+
+cynthia, [2026.12.15 20:07]
+Presente
+
+Francisco, [2026.12.15 20:07]
+[ Foto ]
+
+Helenice, [2026.12.15 20:07]
+E nem presente pessoal. Por favor
+
+Luís, [2026.12.15 20:07]
+Boa noite presente
+
+Fernando, [2026.12.15 20:07]
+Não precisa marcar presença, quando entramos e permanecemos, já registraram- nos.
+
+vera, [2026.12.15 20:07]
+presente
+
+eunice, [2026.12.15 20:07]
+Boa noite
+
+Livia, [2026.12.15 20:07]
+presente
+
+Silvio, [2026.12.15 20:07]
+codigo de hj a noite
+
+luis, [2026.12.15 20:07]
+presente
+
+luis, [2026.12.15 20:07]
+presente
+
+Paulo, [2026.12.15 20:08]
+boa noite 
+boa noite 
+boa noite
+
+Silvio, [2026.12.15 20:08]
+qual é
+
+Tanabe, [2026.12.15 20:08]
+Eu já fiz a minha compra
+
+Riquelme, [2026.12.15 20:08]
+presente
+
+Helenice, [2026.12.15 20:08]
+Não adianta falar....Eles não entendem
+
+Cátia, [2026.12.15 20:08]
+Boa noite
+
+Nuno Ca, [2026.12.15 20:08]
+Presente
+
+Anita Lavres, [2026.12.15 20:08]
+boa noite parceiros
+
+costa, [2026.12.15 20:08]
+Presente
+
+gecy Ribeiro, [2026.12.15 20:08]
+👍
+
+Andreia Baron, [2026.12.15 20:08]
+Presente
+
+Túlio Vaz, [2026.12.15 20:08]
+[ Foto ]
+
+Almeida, [2026.12.15 20:08]
+presente
+
+Tchuda, [2026.12.15 20:09]
+✌️
+
+TIMI Mall — Administrador, [2026.12.15 20:09]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 57% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Edilson, [2026.12.15 20:09]
+Boa noite
+
+Victor De Avila, [2026.12.15 20:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0514929f41989db8476383f9d6b3e08fd5ab20e004fcea731d4c9fb1a88e80a.png)
+[Contexto 2](../../assets/originals/125132bf3bd1a99e603cd7f7eecb533fcde03c6f5baf49abcfcfdba16f25ed02.png)
+[Contexto 3](../../assets/originals/436c020767b5735ac96bc3bb751f8e01b24b45d706c104bb2dd64fb711bf30d4.png)
+[Contexto 4](../../assets/originals/7d38ed41a33bdc4185166c872f373c942b646cabfd807b1009d1cf00e52580cb.png)
+[Contexto 5](../../assets/originals/7c48db8cddccec7be02ccb6983ddc42c46167dcbac221bf51f2a6419649eecaa.png)
+[Contexto 6](../../assets/originals/7fa32e5d82cfc0e9a62100a3506853dd57bdc57a6382323e8462db6ad5d970da.png)
+[Contexto 7](../../assets/originals/596c9a1d679d4ae75d27390d0e5e7de25f0fd7b75a7652283ecbbb2d916a4ce1.png)
+[Contexto 8](../../assets/originals/f8b76e7a4924d64327377b0aee84fad82486d5b1c6551172f8373a5b44dc6b35.png)
+
