@@ -12030,3 +12030,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d95b94f9562515a0d6d0f254eb5b3c90e50fbc0dfe42659dccb6603a8db8ca7a.png)
 [Contexto 8](../../assets/originals/5532d2b1cac4d3823cd04c2e03529237d829346e048980677a892a0b09890655.png)
 
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/46c47fa937f56a6edfe3fcb197dad97de8145631c79eb45161f7345c8668d915.png)
+
+```text
+Sonia, [2026.12.15 12:09]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 12:09]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 12:09]
+[ Foto ]
+
+Paulinho Couto, [2026.12.15 12:10]
+[ Foto ]
+
+Serra, [2026.12.15 12:10]
+Bom dia
+
+Denise, [2026.12.15 12:10]
+bom dia
+
+juarez oliveira, [2026.12.15 12:11]
+Boa tarde
+
+Adriano, [2026.12.15 12:11]
+Bom dia
+
+Epinto, [2026.12.15 12:12]
+Boa tarde
+
+Aurea, [2026.12.15 12:12]
+Boa tarde
+
+Helena, [2026.12.15 12:12]
+[ Foto ]
+
+lei, [2026.12.15 12:12]
+bom dia
+
+Bermudo, [2026.12.15 12:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5532d2b1cac4d3823cd04c2e03529237d829346e048980677a892a0b09890655.png)
+[Contexto 2](../../assets/originals/3214ce6a7f7685aba31c204f2116afbf85769730b12641ab2475909f1d49fe6b.png)
+[Contexto 3](../../assets/originals/23b7680d03565c849e4378450d42376ed1605fc37518302e72b3794b2c1e9669.png)
+[Contexto 4](../../assets/originals/44e13ee93ec04d1824506190edf89777e3c14543ed28e1d070ff6e686943a11e.png)
+[Contexto 5](../../assets/originals/db38fb09047f1423378c937e7e357b9f5a0735f69039189dbdb5c24354331389.png)
+[Contexto 6](../../assets/originals/5710273bd45670e801afb95935d4b2adb4e556b9e99e26cac06200c71b9756ec.png)
+[Contexto 7](../../assets/originals/21b31f78189830e9c336d5b08226400bef2c581170f3e1c955159496b1e413a0.png)
+[Contexto 8](../../assets/originals/46c47fa937f56a6edfe3fcb197dad97de8145631c79eb45161f7345c8668d915.png)
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/9fcdf1edd781e4b5703f600e67eed1690b05adc3e7c0a67aeef43f680f455b91.png)
+
+```text
+MayaCesar, [2026.12.15 12:03]
+bom dia pessoal qual e o codigo de hj para pedalar obrigado.
+
+Callifo, [2026.12.15 12:04]
+[ Foto ]
+
+Yuli, [2026.12.15 12:04]
+753465
+
+MayaCesar, [2026.12.15 12:04]
+brigadin😘😘😘
+
+Suzana Alcantara, [2026.12.15 12:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 12:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 12:06]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 34% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Francisca, [2026.12.15 12:07]
+bom dia
+
+Sonia, [2026.12.15 12:09]
+[ Foto ]
+
+Lucy MArie, [2026.12.15 12:09]
+[ Foto ]
+
+Túlio Vaz, [2026.12.15 12:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46c47fa937f56a6edfe3fcb197dad97de8145631c79eb45161f7345c8668d915.png)
+[Contexto 2](../../assets/originals/034a237c2b995741250ae55fbfae938eddddea4e929e90ac7a1ddb01ca948f89.png)
+[Contexto 3](../../assets/originals/2e1048e3a0f53ccea2d18becc1e5612eb5ae74d107c96fa6a01a4316d652df31.png)
+[Contexto 4](../../assets/originals/d42bd98a4ccf8297ca25240002da22afd18c6f5f0703bc5c4558b89e9e7e1c32.png)
+[Contexto 5](../../assets/originals/f174f7b6496c3245d69e18c7ef99ea9ff4ce795ffff26ad4fb61655d82db30a3.png)
+[Contexto 6](../../assets/originals/eaf8608bee308c3f130ac9cdc8d954ede0693bd4676ad5e7cce1e1cc643520be.png)
+[Contexto 7](../../assets/originals/08387c298e5aeaf53cecb6870e48fbb9f67cffe353ac7dac6c7db0ae9cc02d2b.png)
+[Contexto 8](../../assets/originals/9fcdf1edd781e4b5703f600e67eed1690b05adc3e7c0a67aeef43f680f455b91.png)
+
