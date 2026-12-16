@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T09:46:00.457441",
+  "at": "2026-12-16T09:50:05.617553",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-15",
@@ -220,18 +220,13 @@
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "scan_key": "e6465c7cd3870a07caca35b2fad09d0f0f73d1a561c33525d624eafd149b5000",
-      "frames": 47,
+      "scan_key": "2f438514bbd36ad326089f501eb409ec5e51913c65ca740ed3d7cbc286070fe1",
+      "frames": 39,
       "native_blocks": 8,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_UNKNOWN_MODAL_BLOCKING",
-      "draft_exported": false,
-      "native_published": true,
-      "archive": "knowledge_base/messages/e6465c7cd3870a07caca35b2fad09d0f0f73d1a561c33525d624eafd149b5000/index.md",
-      "remote_commit": "76b396caf4db674cd49474c30e0b542a0d82cc4f"
+      "native_text_complete": false
     },
     "TIMI-68": {
       "complete": false,
@@ -280,11 +275,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 1.565,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 28.875
+    "elapsed_seconds": 274.031,
+    "native_batch_elapsed_seconds": 3.489,
+    "native_batch_views": 1,
+    "native_batch_messages": 6
   },
   "purpose": null,
   "scope_id": null,
@@ -1729,6 +1727,12 @@
       "channel": "TIMI-68",
       "frames": 371,
       "captured_at": "2026-12-16T00:31:58.220781"
+    },
+    {
+      "scan_key": "2f438514bbd36ad326089f501eb409ec5e51913c65ca740ed3d7cbc286070fe1",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 39,
+      "captured_at": "2026-12-16T00:12:07.717663"
     }
   ],
   "latest_native_commit": "3b140d81861ac8635e59cf4b1d0da449e01edc2c"
