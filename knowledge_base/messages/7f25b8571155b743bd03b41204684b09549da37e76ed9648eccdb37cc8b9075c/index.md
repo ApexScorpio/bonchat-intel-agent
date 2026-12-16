@@ -2060,3 +2060,145 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f3e31a192cdcb967c5e4220ea35dfac49e7ddb53c3df052683d976d359103cf7.png)
 [Contexto 8](../../assets/originals/747946e459dbaaa44f847a402bbebb74fd67e9ece7599eb427117ebde19239f8.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/d298d4f5b1b7b3903c870be3b44ee3a2c862f852e6ec1c6575e6b24d8eb38474.png)
+
+```text
+Margarida, [2026.12.15 12:23]
+[ Foto ]
+
+Dinis, [2026.12.15 12:23]
+Acabei de depositar os fundos, mas descobri que já não posso comprar. Estou muito triste.
+
+Margarida, [2026.12.15 12:24]
+O novo membro da minha equipa ainda não conseguiu comprar.
+
+doces, [2026.12.15 12:25]
+Na minha equipa também há situações destas: alguns parceiros já concluíram a compra, enquanto outros ainda não conseguiram apanhar os produtos do TIMI MALL. 😂
+
+Teresa, [2026.12.15 12:27]
+[ Foto ]
+
+Teresa, [2026.12.15 12:28]
+A conta TIMI MALL já está carregada, mas ainda assim cheguei um bocadinho tarde. 😞
+
+TIMI Mall — Administrador, [2026.12.15 12:29]
+As vagas de hoje ao meio-dia já foram preenchidas. Agora só pode aguardar hoje às 20h00 para voltar a participar na compra.
+
+Atenção, a todos: preparem antecipadamente fundos suficientes; podem contactar o vosso referenciador ou o assistente do gestor para vos ajudar.
+
+Além disso, os ténis de desporto com benefícios da loja TIMI têm apenas a última ronda de compras esta noite, com 200 vagas.
+
+TIMI Mall — Administrador, [2026.12.15 12:30]
+As vagas de hoje ao meio-dia já foram preenchidas. Agora só pode aguardar hoje às 20h00 para voltar a participar na compra.
+
+Catarina, [2026.12.15 12:31]
+E agora, o que faço? Ainda consigo comprar?
+
+Sónia, [2026.12.15 12:31]
+O administrador pode abrir o horário agora para nos deixar comprar?
+
+Catarina, [2026.12.15 12:31]
+A pessoa que me convidou disse-me que este produto deixa de estar à venda hoje, é isso?
+
+TIMI Mall — Administrador, [2026.12.15 12:33]
+As vagas de hoje ao meio-dia já terminaram. Podem preparar os fundos e aguardar hoje às 20h00 para voltar a participar na compra.
+
+Os ténis de desporto com benefícios da loja TIMI têm apenas as últimas 200 vagas. Não percam a oportunidade.
+
+TIMI Mall — Administrador, [2026.12.15 12:34]
+Agora pode contactar o seu referenciador e pedir-lhe que o ajude a depositar fundos suficientes; hoje à noite ainda poderá voltar a participar na compra.
+
+TIMI Mall — Administrador, [2026.12.15 12:34]
+Peço que compreenda: as regras da empresa são às 20h00 de hoje. Agora pode preparar os fundos e aguardar as 20h00 para voltar a participar na compra.
+
+kadu, [2026.12.15 12:35]
+Fiz um investimento errado
+
+kadu, [2026.12.15 12:35]
+queria
+
+kadu, [2026.12.15 12:35]
+recuperar o dinheiro pra investir na certo
+
+kadu, [2026.12.15 12:35]
+por favor Preciso de ajuda
+
+doces, [2026.12.15 12:39]
+Encontraste algum problema? Vou ver se consigo ajudar-te.
+
+Catarina, [2026.12.15 12:41]
+Está bem, obrigado pela explicação. A pessoa que me convidou já me disse que às 20h00 podemos voltar a comprar esse produto.
+
+TIMI Mall — Administrador, [2026.12.15 12:41]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/747946e459dbaaa44f847a402bbebb74fd67e9ece7599eb427117ebde19239f8.png)
+[Contexto 2](../../assets/originals/3fcd3cc07ff29bc9aba92a491fedcc345dbdc074ff32e32b29fadc572cfa84a9.png)
+[Contexto 3](../../assets/originals/075b527a8bc0ed99bd187ce312d4c51d3f710df5eb80273bec0816305510be1a.png)
+[Contexto 4](../../assets/originals/bae18ed49a56c9a44c1c5d3d4def6f7f66ff42943763fd8481f9487794455f38.png)
+[Contexto 5](../../assets/originals/19c2547941f78573e22a6f720a1815b7b8f682965221656291907c8c69c272ab.png)
+[Contexto 6](../../assets/originals/151912572800252ed756211967d5526f8c4b28d924fcbcf7dd6ae8ce658a3b0a.png)
+[Contexto 7](../../assets/originals/85fccd7025b947725e805fb83e4ebd2d5a010185afe9f535ba9f79496f2ac835.png)
+[Contexto 8](../../assets/originals/d298d4f5b1b7b3903c870be3b44ee3a2c862f852e6ec1c6575e6b24d8eb38474.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/fd84b3f1515a737054d1549272de623315c7ba9e5d5a6984306ef1138759382d.png)
+
+```text
+Aan, [2026.12.15 12:18]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 12:19]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 12:20]
+📌📌📌 Atenção, parceiros: as 200 vagas de hoje já foram preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+Catarina, [2026.12.15 12:20]
+[ Foto ]
+
+Catarina, [2026.12.15 12:21]
+Já não é possível comprar esse produto.
+
+coelho, [2026.12.15 12:21]
+Bom dia
+
+Lopez, [2026.12.15 12:21]
+Agora só mais tarde
+
+doces, [2026.12.15 12:22]
+Foste um bocadinho lento a reagir. Os produtos do TIMI MALL têm vagas limitadas, por isso é quem chega primeiro que os consegue. 😊
+
+Margarida, [2026.12.15 12:23]
+[ Foto ]
+
+Dinis, [2026.12.15 12:23]
+Acabei de depositar os fundos, mas descobri que já não posso comprar. Estou muito triste.
+
+Margarida, [2026.12.15 12:24]
+O novo membro da minha equipa ainda não conseguiu comprar.
+
+doces, [2026.12.15 12:25]
+Na minha equipa também há situações destas: alguns parceiros já concluíram a compra, enquanto outros ainda não conseguiram apanhar os produtos do TIMI MALL. 😂
+
+Teresa, [2026.12.15 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d298d4f5b1b7b3903c870be3b44ee3a2c862f852e6ec1c6575e6b24d8eb38474.png)
+[Contexto 2](../../assets/originals/8d4167fa7d38894e943b1324291949bee1eeceb04c6e741719135f85abef6d28.png)
+[Contexto 3](../../assets/originals/f10a126ddbeadcc3ad5ab2b0f764efc76092a9bd12af54d5cbdeee5ee6a532ae.png)
+[Contexto 4](../../assets/originals/13224ef1c5b978759a01e718baa9c83409c20b5f7b145e43d896d8a23f681234.png)
+[Contexto 5](../../assets/originals/4acf2657b0baadc5cea750e169331983f3ed22cfee5e7b7ebc918a9c725edb75.png)
+[Contexto 6](../../assets/originals/752e6e287873bd29c649a2037af2ff9f8959bf5f8349efd6a58df785bea940f6.png)
+[Contexto 7](../../assets/originals/ee1451a1b37bcd3ff5e87df175341fcb1b3d9c006e8be9a8c625ce58c89ddd1c.png)
+[Contexto 8](../../assets/originals/fd84b3f1515a737054d1549272de623315c7ba9e5d5a6984306ef1138759382d.png)
+
