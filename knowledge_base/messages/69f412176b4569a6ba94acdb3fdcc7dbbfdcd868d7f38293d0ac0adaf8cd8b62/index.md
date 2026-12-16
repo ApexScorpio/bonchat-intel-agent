@@ -1905,3 +1905,204 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d3f3e2dbb4ee7dfc8bd73182f147dccd6f1be5cac29e2a11f0426428d32edbd4.png)
 [Contexto 8](../../assets/originals/982978817bfc41fe2ece43a539a424ee5eebfa9384a63ef1cad2d761d8b9dfe2.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/a8205e8e3880a41284f6f7a9000e5de8b35c6d7bb7677739b1e16a75bd5eb5bd.png)
+
+```text
+Paulinho Couto, [2026.12.15 20:35]
+[ Foto ]
+
+Frank, [2026.12.15 20:36]
+boa noite
+
+Julieta Santos, [2026.12.15 20:38]
+boa noite
+
+Alberto, [2026.12.15 20:38]
+Boa noite
+
+lucio, [2026.12.15 20:39]
+boas noite
+
+Gui Costa, [2026.12.15 20:39]
+boa noite
+
+Fonseca, [2026.12.15 20:40]
+boa noite
+
+santos, [2026.12.15 20:40]
+boa noite
+
+melo, [2026.12.15 20:40]
+Boa noite
+
+TIMI--NO.08, [2026.12.15 20:40]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.15 20:40]
+🚀🚀🚀O excelente agente Paulo partilha consigo o facto de já ter acumulado mais de 10000 USDT de rendimento desde que se juntou à TIMI. Podem aprender com a forma como ele ganha rendimento.
+
+Yolanda, [2026.12.15 20:41]
+mas que desagradável sempre a repetir as mesmas coisas:... e proibido dar boa noite boa tarde e bom dia será o não entendem.
+
+Nini, [2026.12.15 20:42]
+.
+
+Gomes Sanca, [2026.12.15 20:42]
+Boa noite
+
+Gomes Sanca, [2026.12.15 20:42]
+Consegui o primeiro convidado
+
+Beto, [2026.12.15 20:43]
+🙏
+
+alexapeed, [2026.12.15 20:43]
+🙏
+
+Paulinho Couto, [2026.12.15 20:43]
+Parabéns basta dar o primeiro passo com coragem e o resto também vai correr muito bem 👏🏻👏🏻
+
+Danielle Sampaio, [2026.12.15 20:43]
+Fica difícil acompanhar as mensagens importantes quando se tem mais de 2k de mensagens
+
+Frank, [2026.12.15 20:44]
+kkkkkkkk é verdade
+
+vasco, [2026.12.15 20:44]
+verdade
+
+Yolanda, [2026.12.15 20:44]
+e verdade 
+quem chega do trabalho e quer entrar e ver todas estas mensagens de bom dia boa noite isso e revoltante
+
+Correia, [2026.12.15 20:45]
+Boa noite
+
+Paola Ferreira, [2026.12.15 20:45]
+esse código não deu
+
+RAy, [2026.12.15 20:45]
+boa tarde a todos
+
+frances, [2026.12.15 20:46]
+tira o desenvolvimento das ideias
+
+frances, [2026.12.15 20:46]
+me perco toda
+
+Lucy MArie, [2026.12.15 20:46]
+Pode partilhar uma captura de ecrã para que possamos ajudálo melhor
+
+Mary, [2026.12.15 20:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/982978817bfc41fe2ece43a539a424ee5eebfa9384a63ef1cad2d761d8b9dfe2.png)
+[Contexto 2](../../assets/originals/80cc0d0496e7130a8d3f8df59b7535493201e12b3141928255e7a4f3f7e208a7.png)
+[Contexto 3](../../assets/originals/6a38b2f9fd6167efd3e14916befe38ef94e444f6acef4cf626957e48e775745d.png)
+[Contexto 4](../../assets/originals/f6eb3242008ad8b41e876c9116d510e9edc782d0db9e5c8a3be98260385cb8c0.png)
+[Contexto 5](../../assets/originals/971644e35c185cdde7d4eefe7abd58931f80f57d0e595aa959ff0ef1e5b310b4.png)
+[Contexto 6](../../assets/originals/5cb03be9895e0b8462912ed24fe9835b8c7d75f0b0740d556d10a4c541079a75.png)
+[Contexto 7](../../assets/originals/2760cd4ce2ff9e852922b264b595009459622f6f3a1d5e6c6734e7bf01237ca2.png)
+[Contexto 8](../../assets/originals/a8205e8e3880a41284f6f7a9000e5de8b35c6d7bb7677739b1e16a75bd5eb5bd.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/e6ecec25a4c9ce139eacbc50af24c2f7a3d8aa2578e86d75f8a89e3a7f4721d9.png)
+
+```text
+Abílio, [2026.12.15 20:28]
+bem eu sei que somos pessoas muito ocupadas, não estamos 100% conectados com o nosso chat, mas também é importante saber o que se informou no momento que não estamos conectados.
+é importante ler as mensagens que encontramos.
+BOA NOITE FAMÍLIA TIMI.
+
+Dougfvieira, [2026.12.15 20:29]
+Peesente
+
+Franco, [2026.12.15 20:29]
+Presente
+
+Lucy MArie, [2026.12.15 20:30]
+Ninguém lhe pede para estar sempre a olhar para a aplicação de mensagens só precisa de gastar 30 minutos por dia
+
+João Dias, [2026.12.15 20:30]
+👍
+
+Olga Dias, [2026.12.15 20:32]
+👍
+
+Luciane, [2026.12.15 20:32]
+Olá a todos! Sou o Luciane.
+
+Consegui recrutar o meu terceiro membro e fui promovido a Agente Júnior S Elite.
+
+Recebi uma recompensa de 150 USDT do Plano de Crescimento para Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa da equipa S Elite.
+
+💰 **Total de recompensas recebidas: 314USDT!**
+
+Obrigado ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para fazer crescer a equipa em conjunto! 👏
+
+Junior, [2026.12.15 20:32]
+ola prese
+
+Junior, [2026.12.15 20:32]
+presente
+
+frances, [2026.12.15 20:33]
+essas reuniões começan muito tarde
+
+Carol, [2026.12.15 20:33]
+[ Foto ]
+
+Erica, [2026.12.15 20:33]
+presente
+
+Damiana, [2026.12.15 20:33]
+[ Foto ]
+
+Damiana, [2026.12.15 20:33]
+recompensa recebida 🙏
+
+teixeira, [2026.12.15 20:33]
+ja estou aqui.
+
+Mary Souza, [2026.12.15 20:34]
+presente
+
+Selma Paz, [2026.12.15 20:34]
+O Que fiquei saber è que  terça não è reunião, è uma discussão
+
+Jania Ludimila, [2026.12.15 20:35]
+Boa noite
+
+Paulinho Couto, [2026.12.15 20:35]
+[ Foto ]
+
+Frank, [2026.12.15 20:36]
+boa noite
+
+Julieta Santos, [2026.12.15 20:38]
+boa noite
+
+Alberto, [2026.12.15 20:38]
+Boa noite
+
+lucio, [2026.12.15 20:39]
+boas noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8205e8e3880a41284f6f7a9000e5de8b35c6d7bb7677739b1e16a75bd5eb5bd.png)
+[Contexto 2](../../assets/originals/97a02e099248eaa789b572f516f9acb1ee9ae11973e60fd894a75ef03e82dca2.png)
+[Contexto 3](../../assets/originals/8fb5e92d4453fbbe65a134e203b785682eb1ce439f384e4e0f0a0f72f2cea7d2.png)
+[Contexto 4](../../assets/originals/a64d8d2f34d68fed1d20befb6c17f335d26120244466e3919456b27a62872775.png)
+[Contexto 5](../../assets/originals/cdd0c2c323fd4f07bc7e32d63cc453e0eef67398a1ec905c436e852d3f3afa7c.png)
+[Contexto 6](../../assets/originals/6a7c2869d07b7da942ec7ea9aaf9c8784f92b43733f0ad5da9543251792b1fc8.png)
+[Contexto 7](../../assets/originals/a2f370c64470c3ff6a489d59d7194ab0b73bef10de936652c6e979e26fdd8405.png)
+[Contexto 8](../../assets/originals/e6ecec25a4c9ce139eacbc50af24c2f7a3d8aa2578e86d75f8a89e3a7f4721d9.png)
+
