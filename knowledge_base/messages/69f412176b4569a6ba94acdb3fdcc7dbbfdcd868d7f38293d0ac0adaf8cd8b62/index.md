@@ -6948,3 +6948,174 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d94460371ac4ee45e8400264e835f0b3d10637d4ad8de2436be059fd29a90d46.png)
 [Contexto 8](../../assets/originals/db60b2fe498d188080b02905aacc76f9f8f23bbb1e3388b415bc1cdf5793c534.png)
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/886627291c43231af9f7c0654200ef6818ef0c33f62e673f963fd3bd9163a0e7.png)
+
+```text
+TIMI, [2026.12.15 16:04]
+Portanto, esta campanha não só tem em conta a recompensa dos referenciadores, como também preparou para os novos parceiros a oportunidade de experimentarem equipamentos de nível superior.
+
+TIMI, [2026.12.15 16:05]
+Podem pensar: se tiverem amigos que antes estavam interessados na TIMI, mas ainda estavam na fase de conhecer e ponderar, agora é o momento certo para lhes falar desta campanha. Se depois de se juntarem à TIMI não ficarem satisfeitos, podem ainda obter um reembolso total, pelo que não terão qualquer prejuízo ao juntar-se à TIMI.
+
+TIMI, [2026.12.15 16:05]
+O período da campanha é de 14 a 20 de dezembro. O tempo é limitado, por isso lembrem-se de partilhar o conteúdo da campanha com os parceiros da equipa.
+
+TIMI, [2026.12.15 16:06]
+Por fim, lembramos a todos os parceiros:
+Os ténis de desporto em fibra de carbono com benefícios da loja TIMI têm a última ronda de compras hoje às 20h00, com 200 vagas.
+
+TIMI, [2026.12.15 16:06]
+[ Foto ]
+
+TIMI, [2026.12.15 16:06]
+Gastar 600 USDT. Ao fim de 15 dias, pode levantar o capital de 600 USDT + 208 USDT de rendimento, num total de 808 USDT.
+
+TIMI, [2026.12.15 16:07]
+Quando a compra começar, a atividade termina assim que as 200 vagas forem preenchidas. Esperamos que todos se lembrem uns aos outros. Os parceiros que já concluíram a compra podem ajudar os membros da sua equipa a comprar — ajudando todos a ganhar rendimento e ao mesmo tempo ganhando eles próprios recompensas.
+
+TIMI, [2026.12.15 16:07]
+O administrador da loja TIMI tem sempre lembrado a todos os parceiros que devem preparar os fundos com antecedência, para evitar que um atraso na chegada dos fundos no momento da compra faça perder o horário de compra.
+
+TIMI, [2026.12.15 16:08]
+[ Foto ]
+
+TIMI, [2026.12.15 16:08]
+📢 Aviso importante de reunião TIMI
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá prémios de sorte em USDT durante a reunião.
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+TIMI, [2026.12.15 16:09]
+Esperamos que cada líder de equipa possa informar os membros da sua equipa de que é obrigatório participar pontualmente nas reuniões importantes.
+
+Ray, [2026.12.15 16:10]
+ok
+
+Alda, [2026.12.15 16:10]
+Sim
+
+Lucas, [2026.12.15 16:11]
+ok
+
+Gabriele, [2026.12.15 16:11]
+sim
+
+Fernando Martins, [2026.12.15 16:11]
+👍🏾👍🏾👍🏾👍🏾👍🏾
+
+Andressa, [2026.12.15 16:11]
+Ok
+
+Rafaela, [2026.12.15 16:11]
+Ok
+
+Guilherme, [2026.12.15 16:11]
+ok
+
+Calebe, [2026.12.15 16:11]
+ok
+
+Carol, [2026.12.15 16:11]
+Feito
+
+Lopes, [2026.12.15 16:11]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01cc69efa278db33e1a7c379cb0963e78c59e5c36cded26826ee66e9e4196874.png)
+[Contexto 2](../../assets/originals/a3d357a1bd83315f49c7f3cacacc10a9debe1bcf032d3a5ee3822aa7658bbf01.png)
+[Contexto 3](../../assets/originals/f267be1b749c8f025b4fd85ddcb13440e14bbe2539610599f66128c815ead25a.png)
+[Contexto 4](../../assets/originals/5b081a6cba7618ac6b8ef0dee6421f212501fe64866589abe2aa537aa5baf999.png)
+[Contexto 5](../../assets/originals/10f4890907f321073c32097a44a97c509693f9c07a20a93ccd18b848d842f52e.png)
+[Contexto 6](../../assets/originals/0571cb25f1355b483f15393b4b243419571dbe953b1e142e14313df2c9b8f17d.png)
+[Contexto 7](../../assets/originals/6f6b405381473e48de514d184a2f546a136e7c860ba902c9873585c9a8f29df1.png)
+[Contexto 8](../../assets/originals/886627291c43231af9f7c0654200ef6818ef0c33f62e673f963fd3bd9163a0e7.png)
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/b663fae4957bfbc8a4b9c1c0b6a46dd2fe1a68a999297613bdd67691177eb80f.png)
+
+```text
+Anabela Pires, [2026.12.15 16:00]
+[ Foto ]
+
+Fabiano, [2026.12.15 16:00]
+[ Foto ]
+
+Fevia, [2026.12.15 16:00]
+Boa tarde
+
+cabeça, [2026.12.15 16:00]
+boa tarde
+
+Carlos Almeida, [2026.12.15 16:00]
+Os rendimentos de 7 dias do dispositivo T6 do meu parceiro já estão na conta TIMI.
+
+Lourdes Br, [2026.12.15 16:00]
+boa tarde
+
+TIMI, [2026.12.15 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+TIMI, [2026.12.15 16:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+TIMI, [2026.12.15 16:01]
+Hoje gostaria de falar convosco sobre uma boa notícia: a campanha de benefícios para parceiros novos e antigos que a empresa lançou de 14 a 20 de dezembro.
+
+TIMI, [2026.12.15 16:02]
+Talvez alguns parceiros já tenham visto o aviso da campanha, mas gostaria ainda de, através de alguns exemplos simples, ajudar todos a compreender mais claramente esta campanha, para evitar perder os benefícios.
+
+TIMI, [2026.12.15 16:02]
+Em primeiro lugar, vejamos a recompensa de recomendação.
+
+TIMI, [2026.12.15 16:02]
+Por exemplo, habitualmente, quando recomenda com sucesso um amigo que compre o dispositivo T3, recebe originalmente 56 USDT de recompensa de recrutamento; agora, durante o período da campanha, pode receber 84 USDT, o que equivale a mais 28 USDT!
+
+TIMI, [2026.12.15 16:03]
+Se a recomendação for de T4, a recompensa aumenta de 195 USDT para 292,5 USDT; se for de T5, aumenta de 405 USDT para 607,5 USDT.
+
+TIMI, [2026.12.15 16:03]
+Ou seja, esta recompensa de recomendação representa um aumento adicional de 50% sobre o valor original. Podem memorizar: T3 é 84, T4 é 292,5 e T5 é 607,5 USDT.
+
+TIMI, [2026.12.15 16:04]
+Em segundo lugar, os novos parceiros também têm benefícios exclusivos.
+
+TIMI, [2026.12.15 16:04]
+Por exemplo:
+Se o novo parceiro comprar o dispositivo T3, pode experimentar o dispositivo T4 durante 3 dias;
+se comprar o dispositivo T4, pode experimentar o dispositivo T5 durante 5 dias;
+se comprar o dispositivo T5, pode experimentar o dispositivo T6 durante 7 dias.
+
+TIMI, [2026.12.15 16:04]
+Portanto, esta campanha não só tem em conta a recompensa dos referenciadores, como também preparou para os novos parceiros a oportunidade de experimentarem equipamentos de nível superior.
+
+TIMI, [2026.12.15 16:05]
+Podem pensar: se tiverem amigos que antes estavam interessados na TIMI, mas ainda estavam na fase de conhecer e ponderar, agora é o momento certo para lhes falar desta campanha. Se depois de se juntarem à TIMI não ficarem satisfeitos, podem ainda obter um reembolso total, pelo que não terão qualquer prejuízo ao juntar-se à TIMI.
+
+TIMI, [2026.12.15 16:05]
+O período da campanha é de 14 a 20 de dezembro. O tempo é limitado, por isso lembrem-se de partilhar o conteúdo da campanha com os parceiros da equipa.
+
+TIMI, [2026.12.15 16:06]
+Por fim, lembramos a todos os parceiros:
+Os ténis de desporto em fibra de carbono com benefícios da loja TIMI têm a última ronda de compras hoje às 20h00, com 200 vagas.
+
+TIMI, [2026.12.15 16:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/886627291c43231af9f7c0654200ef6818ef0c33f62e673f963fd3bd9163a0e7.png)
+[Contexto 2](../../assets/originals/5214ce00d24e7e2e729906400aab0356bf3a1f66eaddec2d1f1f5eae9b8841cb.png)
+[Contexto 3](../../assets/originals/90ef31c2dc1a108473cddcf3a3d123d0dffd6143dd7c33bc412b62b8753fc898.png)
+[Contexto 4](../../assets/originals/04497c2963f0f8a5b1bf7c0efbef2c8d69c0e5c7ac633c25a9a089f0eda879e1.png)
+[Contexto 5](../../assets/originals/366a2dee152ef22f46a05ef361cdad3bdb00bef3209aaba81d8a5db4e7facd91.png)
+[Contexto 6](../../assets/originals/1e1c75f1e77852916dd6e236bcaf97be30f82291c84f9191a15cba61327c1736.png)
+[Contexto 7](../../assets/originals/51aa1f663c112c584396d725c56c1f78bf5481db0ed84fdf33a3133b8b2da13c.png)
+[Contexto 8](../../assets/originals/b663fae4957bfbc8a4b9c1c0b6a46dd2fe1a68a999297613bdd67691177eb80f.png)
+
