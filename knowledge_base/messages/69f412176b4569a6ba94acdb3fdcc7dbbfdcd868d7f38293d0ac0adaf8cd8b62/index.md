@@ -2289,3 +2289,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dcbde451c6a33d8038dda5d5e941147214ba118c8b6dabc459d64c3491da6785.png)
 [Contexto 8](../../assets/originals/961646034ed2228a4300c026f9cdea921b3209dcc262a6f67104cf2e0cb94975.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/7e5a5a5ec63d6ad8789666d99613fcd82bb2f71a29b7eb67285ecfb827f000d0.png)
+
+```text
+Eunice, [2026.12.15 20:14]
+[ Foto ]
+
+alexandre, [2026.12.15 20:15]
+Acho q não tem reunião hj não em
+
+Guilherme, [2026.12.15 20:16]
+Olá
+
+Benedita, [2026.12.15 20:17]
+[ Foto ]
+
+Benedita, [2026.12.15 20:17]
+[ Foto ]
+
+Aliona, [2026.12.15 20:17]
+[ Foto ]
+
+Veloso, [2026.12.15 20:18]
+boa noite alguém pode me enviar o código desta noite por favor
+
+Fátima Pires, [2026.12.15 20:18]
+[ Foto ]
+
+Tatss, [2026.12.15 20:18]
+Presente
+
+Álvaro, [2026.12.15 20:18]
+Reunião amanhã 16/12
+
+Álvaro, [2026.12.15 20:18]
+Tá no informativo
+
+Karyn, [2026.12.15 20:19]
+👆
+
+suzi, [2026.12.15 20:19]
+Olá a todos! 👋😊
+Sou a Suzimary 🎉 Hoje consegui recrutar com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite obtida desta vez: 56 USDT
+💵 50% da recompensa de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30 + 30 + 30 = 90 USDT
+
+Agradeço especialmente ao meu gestor Alexey e à TIMI pelo apoio e orientação que me deram 🙏❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/961646034ed2228a4300c026f9cdea921b3209dcc262a6f67104cf2e0cb94975.png)
+[Contexto 2](../../assets/originals/6a70b439517e4883eb27860da0826c4625e158e0d03a35c2084aad8e3842e9f3.png)
+[Contexto 3](../../assets/originals/497f8c316888249de1f457b226f598b39ba9313c8086aa42caefa5c886502291.png)
+[Contexto 4](../../assets/originals/c4b0dea273b261c4f3744c81e0af812b181362633b764074c5580225ca575cc6.png)
+[Contexto 5](../../assets/originals/cba0c2eb093b6ab471c5efe8ec5a1ec5d1555d8db40b753e4f300c1c544f1547.png)
+[Contexto 6](../../assets/originals/5fd0acefe7ef04b1fc23a19b02049d7b0dad51ec680155acec55afa1225245f3.png)
+[Contexto 7](../../assets/originals/0732379cdc01709ae7d40468f23904c113c83ce0b6d8be15954eb08aac3354a1.png)
+[Contexto 8](../../assets/originals/7e5a5a5ec63d6ad8789666d99613fcd82bb2f71a29b7eb67285ecfb827f000d0.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/48a0f93cc5c7fd0f672471881a17521a5fdbe78fa77a8fa5f1ad82a00ae755d4.png)
+
+```text
+Pedro, [2026.12.15 20:12]
+[ Foto ]
+
+Pedro, [2026.12.15 20:13]
+Comprei duas vezes. 😊😜
+
+Maria Esteves, [2026.12.15 20:13]
+Boa noite 👍
+
+Branca Correia, [2026.12.15 20:13]
+[ Vídeo ]
+
+Aliona, [2026.12.15 20:13]
+Pois á reunião é amanhã
+
+Luisa Domingos, [2026.12.15 20:13]
+presente
+
+Vieira, [2026.12.15 20:13]
+boa noite
+
+Lopo, [2026.12.15 20:13]
+[ Foto ]
+
+Andrea, [2026.12.15 20:13]
+Presente 💪
+
+TIMI Mall — Administrador, [2026.12.15 20:13]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:13]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 83% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Vargas, [2026.12.15 20:13]
+boa noite
+
+Victor De Avila, [2026.12.15 20:13]
+Vamos nessa 👏🏻💚
+
+Eunice, [2026.12.15 20:14]
+[ Foto ]
+
+alexandre, [2026.12.15 20:15]
+Acho q não tem reunião hj não em
+
+Guilherme, [2026.12.15 20:16]
+Olá
+
+Benedita, [2026.12.15 20:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e5a5a5ec63d6ad8789666d99613fcd82bb2f71a29b7eb67285ecfb827f000d0.png)
+[Contexto 2](../../assets/originals/5ab8a526dc2e086ba9bcc22083d8c84facf2717d97e9a61fb333787070fc89d7.png)
+[Contexto 3](../../assets/originals/63511dd91220944c447c9ef83377640cc2146a5e1dcd8ee4decccf526451130f.png)
+[Contexto 4](../../assets/originals/f1404069d04cc25a7bbf47ec13dd027220bc709d67251fdf742dd428d387e2f5.png)
+[Contexto 5](../../assets/originals/56d42e17ade65ba1e7d378238b824c9b4e0f34f0adc6b90ff9762fba93a28cba.png)
+[Contexto 6](../../assets/originals/f1e8dff0ecce90d6131113a9bbd3604f25e7c0acd3336926828a9cac4b5b6d6f.png)
+[Contexto 7](../../assets/originals/14b6973a84e2bd0adb18db565f0fc62c3a1a9e66bcfb3009739101f2d9c8a9fb.png)
+[Contexto 8](../../assets/originals/48a0f93cc5c7fd0f672471881a17521a5fdbe78fa77a8fa5f1ad82a00ae755d4.png)
+
