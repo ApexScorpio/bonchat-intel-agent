@@ -6997,3 +6997,314 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/007f67e61be4ae009845d9d4e0296734371e1cf0e4045a0f8d0a302221f88c4c.png)
 [Contexto 8](../../assets/originals/1189eeb932ff7b4e7476d47ca1675120611941fd8a7139263569a4ede7f7af8d.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/74c4f0ade198c72ecbeea56a9105e86f21327de09f8b116cc8327e28b4b014b4.png)
+
+```text
+Olinda, [2026.12.15 21:07]
+saúde
+
+Edgar Afonso, [2026.12.15 21:07]
+convívio e uma grande festa
+
+Gustavo henrique, [2026.12.15 21:07]
+Família e esperança de um ano melhor
+
+luiza, [2026.12.15 21:07]
+família reunida
+
+Silvia Marjineanu, [2026.12.15 21:07]
+familia e ferias
+
+Sandra, [2026.12.15 21:07]
+Reunião em família
+
+Sandra de Sá Pereira, [2026.12.15 21:07]
+Saúde
+
+Solange, [2026.12.15 21:07]
+Reunião com a família
+
+Ion Ursu, [2026.12.15 21:07]
+saud
+
+kaue, [2026.12.15 21:07]
+Família
+
+mimi, [2026.12.15 21:07]
+Family 🥷🏽
+
+Leonardo, [2026.12.15 21:07]
+Família
+
+armelys, [2026.12.15 21:07]
+Reunir  com a família
+
+paulo h, [2026.12.15 21:07]
+Dinheiro
+
+Carlos Sousa, [2026.12.15 21:07]
+familia e amigos
+
+Nuno Ferreira TIMI, [2026.12.15 21:07]
+União e esperança
+
+Diego Lopes, [2026.12.15 21:07]
+reunir família e os amigos
+
+Márcia Pereira, [2026.12.15 21:07]
+Família
+
+Ana Silva, [2026.12.15 21:07]
+família
+
+joao pedro, [2026.12.15 21:07]
+Família e esperança de um ano melhor
+
+Leonardo, [2026.12.15 21:07]
+Prendas
+
+Guilherme, [2026.12.15 21:07]
+family
+
+Sonia, [2026.12.15 21:07]
+Paz
+
+silva, [2026.12.15 21:07]
+família e paz
+
+kadu, [2026.12.15 21:07]
+Jesus
+
+mimi, [2026.12.15 21:07]
+Dinheiro🥷🏽💸💸
+
+Leonardo, [2026.12.15 21:07]
+Confraternização
+
+Dora, [2026.12.15 21:07]
+saúde, e dinheiro para comprar prendas de natal 🤣
+
+Simão, [2026.12.15 21:07]
+família
+
+karen, [2026.12.15 21:07]
+Reunir família amigos
+
+Vânia, [2026.12.15 21:07]
+familia
+
+Rodrigo Carvalho, [2026.12.15 21:07]
+subsídio de Natal da empresa 🤑
+
+Coelho, [2026.12.15 21:07]
+paz e família
+
+Liliana, [2026.12.15 21:07]
+Familia
+
+Dália Da Silva, [2026.12.15 21:07]
+reunir com a família e boa comida
+
+Filipa pires, [2026.12.15 21:07]
+família
+
+Cristiano Silva, [2026.12.15 21:07]
+jesus
+
+Marcia, [2026.12.15 21:07]
+reunir com familia
+
+Fabiana, [2026.12.15 21:07]
+descanso
+
+Marta pereira, [2026.12.15 21:07]
+ola boa noite
+
+keily, [2026.12.15 21:07]
+Tudo d bom 😍
+
+Paulo, [2026.12.15 21:07]
+reunir com a família e amigos
+
+Nuno Rebelo, [2026.12.15 21:07]
+saude e amor
+
+Coelho, [2026.12.15 21:07]
+paz
+
+Rutinha, [2026.12.15 21:07]
+Natal è Jesus
+
+Anabela Maria, [2026.12.15 21:07]
+Família
+
+RBP, [2026.12.15 21:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d7b20af2586938695e98a4e84a3e9f1716dbe9a6acd8cf106ef64368fcb26ce7.png)
+[Contexto 2](../../assets/originals/901bf8f04490a4da204a29da851ab6df669fe2d8af520b219a78be104b726b9f.png)
+[Contexto 3](../../assets/originals/fe7089067104873dd8ee9509c2e9738928f81e2fa2ba2cf1f5a6a69ec0f887f8.png)
+[Contexto 4](../../assets/originals/ecd12f5fa40debed1ed2e12da5f7f1deb0da96083e05a91eb1fa095aa6470592.png)
+[Contexto 5](../../assets/originals/d1967fda3447cedb34d898c42a98f49f32f7389e596c4c55877d480235aac163.png)
+[Contexto 6](../../assets/originals/6397101d2e42130b31e41c0fb91958403a368143c5bf5f71f131a302a79c9887.png)
+[Contexto 7](../../assets/originals/25737f65a873ef6641d252837f07c1e199a743f843f9f85a13907505f8f29940.png)
+[Contexto 8](../../assets/originals/74c4f0ade198c72ecbeea56a9105e86f21327de09f8b116cc8327e28b4b014b4.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/f6bc1673db81b1669da4b00c7be298e7ca80bc941c756a5224d63d8086672b58.png)
+
+```text
+susana, [2026.12.15 21:06]
+saúde e prosperidade
+
+Ana Costa, [2026.12.15 21:06]
+Família , saude e paz
+
+Fernando, [2026.12.15 21:06]
+Reunião de família. Timi também é família.
+
+Agnalda, [2026.12.15 21:06]
+Sossego e paz e reunir com família e amigos
+
+Zânia, [2026.12.15 21:06]
+boa noite
+
+Sara, [2026.12.15 21:06]
+Tudo um pouco mas mais importante a família
+
+ANGELINA GOMEZ, [2026.12.15 21:06]
+Disfrutar con mi esposo y mi hijo
+
+Vady, [2026.12.15 21:06]
+Tudo
+
+Bruna, [2026.12.15 21:06]
+Saúde
+
+Andreia B., [2026.12.15 21:06]
+férias
+
+Leandra, [2026.12.15 21:06]
+estar em família em paz
+
+Correia2026, [2026.12.15 21:06]
+boa noite
+
+Santiago, [2026.12.15 21:06]
+Reunir á mesa com a família
+
+Daniela, [2026.12.15 21:06]
+familia
+
+Nuno Soares, [2026.12.15 21:06]
+família
+
+Osvaldo Neto, [2026.12.15 21:06]
+esperamos que todos possam realmente intender o que é o natal.
+
+Anibal, [2026.12.15 21:06]
+reunir.  com a familia
+
+Andrei Marjineanu, [2026.12.15 21:06]
+familiae paz
+
+mimi, [2026.12.15 21:06]
+Familia comida
+
+Miguel, [2026.12.15 21:06]
+Saude e paz
+
+Rui Santos, [2026.12.15 21:06]
+férias
+
+Rutinha, [2026.12.15 21:07]
+família e amigos.
+
+silva, [2026.12.15 21:07]
+boas noites
+
+Nadia Silva, [2026.12.15 21:07]
+familia e presentes
+
+keily, [2026.12.15 21:07]
+Saúde, família
+
+Suzi, [2026.12.15 21:07]
+reunir famílias e amigos
+
+Aliona, [2026.12.15 21:07]
+Reunir com família, pára temos pás é saúde
+
+Luiz, [2026.12.15 21:07]
+boa noite
+
+CarlosV, [2026.12.15 21:07]
+familia
+
+Stianeth, [2026.12.15 21:07]
+Tudo
+
+Alessandro, [2026.12.15 21:07]
+kkk
+
+Correia2026, [2026.12.15 21:07]
+presente
+
+Guilherme, [2026.12.15 21:07]
+claro que a timi continue a crescer
+
+Sérgio Manuel, [2026.12.15 21:07]
+família
+
+Olinda, [2026.12.15 21:07]
+saúde
+
+Edgar Afonso, [2026.12.15 21:07]
+convívio e uma grande festa
+
+Gustavo henrique, [2026.12.15 21:07]
+Família e esperança de um ano melhor
+
+luiza, [2026.12.15 21:07]
+família reunida
+
+Silvia Marjineanu, [2026.12.15 21:07]
+familia e ferias
+
+Sandra, [2026.12.15 21:07]
+Reunião em família
+
+Sandra de Sá Pereira, [2026.12.15 21:07]
+Saúde
+
+Solange, [2026.12.15 21:07]
+Reunião com a família
+
+Ion Ursu, [2026.12.15 21:07]
+saud
+
+kaue, [2026.12.15 21:07]
+Família
+
+mimi, [2026.12.15 21:07]
+Family 🥷🏽
+
+Leonardo, [2026.12.15 21:07]
+Família
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74c4f0ade198c72ecbeea56a9105e86f21327de09f8b116cc8327e28b4b014b4.png)
+[Contexto 2](../../assets/originals/072ced4fca108e8edb3526412de9d4fb1cf579572bb10704c6a5da35c6f92abf.png)
+[Contexto 3](../../assets/originals/a2b0b928b0123952e218548199571b589ba9871bcaf708b9ac75b6a8e4ae58e0.png)
+[Contexto 4](../../assets/originals/166b3deb0dadd42b94d1590b28ae8916aaaba7ed0f32bbaf97c7fc7ce46cbbc8.png)
+[Contexto 5](../../assets/originals/4877d382b1d581ef0bf567df7b0dde34f667c3606e35643ad853d75d5c9002a7.png)
+[Contexto 6](../../assets/originals/ab2d3af3f7a7c28bd59644f4f8398fcc38e037ae7db662b5c9034fcf0035797f.png)
+[Contexto 7](../../assets/originals/eb8a29a54b36d588bec7b21e69291515dd1a0c9567afebd98a9d2124c8ace1ca.png)
+[Contexto 8](../../assets/originals/f6bc1673db81b1669da4b00c7be298e7ca80bc941c756a5224d63d8086672b58.png)
+
