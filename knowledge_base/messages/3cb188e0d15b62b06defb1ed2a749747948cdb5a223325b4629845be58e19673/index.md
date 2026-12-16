@@ -9344,3 +9344,193 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/512979b797ce8aee2626072b8cc2e34974f3eb62d4b8574808c8338e3158c3aa.png)
 [Contexto 8](../../assets/originals/325078d628673611d3d7b4189d6e8eb49c5f01e9ee9be4cfdf1f1ba880bc2e3d.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/e6805904a458a4cf63eae3e145354831066dff1573cafaa3fb7f349b6be32fb4.png)
+
+```text
+Tiago, [2026.12.15 20:10]
+[ Foto ]
+
+Nuno Soares, [2026.12.15 20:11]
+boas noites
+
+Aliona, [2026.12.15 20:12]
+Boa noite
+
+Alessandro, [2026.12.15 20:13]
+boas
+
+Pedro, [2026.12.15 20:13]
+[ Foto ]
+
+Pedro, [2026.12.15 20:13]
+[ Foto ]
+
+Pedro, [2026.12.15 20:13]
+[ Foto ]
+
+Pedro, [2026.12.15 20:13]
+Comprei duas vezes. 😊😜
+
+TIMI Mall — Administrador, [2026.12.15 20:13]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:13]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 83% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Sílvia Diogo, [2026.12.15 20:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/325078d628673611d3d7b4189d6e8eb49c5f01e9ee9be4cfdf1f1ba880bc2e3d.png)
+[Contexto 2](../../assets/originals/a0379aa7f33dd23f36e65d7dc5fce063d91924882b97e21213bfd6530625168f.png)
+[Contexto 3](../../assets/originals/98693d15fc467a8a572391e9c2ae3bef082fcee3e54e021907ede858178c5f8a.png)
+[Contexto 4](../../assets/originals/b794b7be3df4223fec75fb336d48e5fbce5e218d853e7d68a6e0f02eee07c155.png)
+[Contexto 5](../../assets/originals/6a3013b808e78e3f74faed30ee2bc5f0d4244712393e8d86b7e175df66bf0d84.png)
+[Contexto 6](../../assets/originals/d4b680c377ea1bca37141bcb8aa1744ac464aa5be39bb08032f5a9bcf6e3a67f.png)
+[Contexto 7](../../assets/originals/354c93c4791b8e1d834970cf1018c6e39eff86bfca0e2fa6dea27da2626f0267.png)
+[Contexto 8](../../assets/originals/e6805904a458a4cf63eae3e145354831066dff1573cafaa3fb7f349b6be32fb4.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/927173a6e11498f4cd89d99d020214385947ebcb0b540aa5bfcc8168b55014ed.png)
+
+```text
+Sílvia Diogo, [2026.12.15 20:08]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 20:08]
+📌📌📌 Atenção, parceiros: hoje à noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+Laura, [2026.12.15 20:08]
+boa noite
+
+TIMI Mall — Administrador, [2026.12.15 20:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 20:09]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 57% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Sílvia Diogo, [2026.12.15 20:09]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 20:09]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Igor, [2026.12.15 20:09]
+Boa noite
+
+Nadisonc7, [2026.12.15 20:09]
+boa tarde
+
+Jorgedias, [2026.12.15 20:09]
+boa noite
+
+Tiago, [2026.12.15 20:10]
+[ Foto ]
+
+Nuno Soares, [2026.12.15 20:11]
+boas noites
+
+Aliona, [2026.12.15 20:12]
+Boa noite
+
+Alessandro, [2026.12.15 20:13]
+boas
+
+Pedro, [2026.12.15 20:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e6805904a458a4cf63eae3e145354831066dff1573cafaa3fb7f349b6be32fb4.png)
+[Contexto 2](../../assets/originals/65cc2c2f5e16546d07c84431d4043f3e0e53520fd99e73ab624970c4bb282acb.png)
+[Contexto 3](../../assets/originals/f559fb55e7cdc6c23f0e847aa61da4133f9c3b72b1308a671895dee480964362.png)
+[Contexto 4](../../assets/originals/1c6c57bcdd32addbba750f172bb83216409661472a0ba07c9b9e431951e8b9b3.png)
+[Contexto 5](../../assets/originals/ec5e3590fdf0397e28b575ab4f24ef2c45af46783095d9807174eb6894bc2607.png)
+[Contexto 6](../../assets/originals/ad7761a2e91f27eb67fee5869fbb4a0fc0007279aa8d623ff59d67a44dbb6dba.png)
+[Contexto 7](../../assets/originals/90427c2ffe4cd8b7c2149c8398a554e2eb9ae27357e3a01029ff2965a3cc72b6.png)
+[Contexto 8](../../assets/originals/927173a6e11498f4cd89d99d020214385947ebcb0b540aa5bfcc8168b55014ed.png)
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/44939c1eae7a526e1fcdc1b9f99f346d0325f4caedc4d5095f5e8b372a1fb1e5.png)
+
+```text
+Sílvia Diogo, [2026.12.15 20:08]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 20:08]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 20:08]
+🎉 A Cléria, agente de nível 3 da região de Bragança, organizou com sucesso uma reunião de equipa, com a participação ativa de mais de 40 parceiros no local!
+
+Isto não só demonstra a excelente capacidade de organização da Cléria, como também reflete a boa coesão da equipa!
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação, e impulsionem o crescimento conjunto da equipa. 👏💪
+
+Sílvia Diogo, [2026.12.15 20:08]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.15 20:08]
+🎉 A excelente agente Tanya, da região de Portimão, organizou com sucesso uma reunião presencial de equipa, com a participação ativa de um total de 200 parceiros!
+
+Isto não só demonstra a excelente capacidade de organização da Tanya, como também reflete a forte coesão da equipa! 👏
+
+Esperamos que mais parceiros ajam ativamente, reforcem a comunicação e a cooperação na equipa, cresçam juntos e criem em conjunto melhores resultados! 💪
+
+Sílvia Diogo, [2026.12.15 20:08]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+Sílvia Diogo, [2026.12.15 20:08]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.15 20:08]
+📌📌📌 Atenção, parceiros: hoje à noite ainda há 200 vagas. Preparem fundos suficientes e aguardem hoje às 20h00 para voltar a participar na compra.
+
+⚠️⚠️⚠️ Lembramos também a todos os parceiros que hoje à noite é a última ronda de compras; o fim da compra significa o fim desta atividade. Esperamos que todos aproveitem a oportunidade para se ajudarem a si próprios ou para ajudar os membros da equipa.
+
+Laura, [2026.12.15 20:08]
+boa noite
+
+TIMI Mall — Administrador, [2026.12.15 20:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/927173a6e11498f4cd89d99d020214385947ebcb0b540aa5bfcc8168b55014ed.png)
+[Contexto 2](../../assets/originals/dd119370afba30829c5ea5ea6601948cd5ca619c1b866f78cf781975877153d7.png)
+[Contexto 3](../../assets/originals/c945c04af6ae0dbc8302f4290f1861c95f0d342c3ba0fd69787e4c7649dc9255.png)
+[Contexto 4](../../assets/originals/97a834721f2472fc1384d9cace7127e2c9660b397f6affcb0270bfea87de1931.png)
+[Contexto 5](../../assets/originals/d8b3bb778aea0e71404b840d72933e27ce8191e0532ad9f1d1975b959045f23b.png)
+[Contexto 6](../../assets/originals/dc32778f4026e64daf4acb048e59bcf6a39184940153095185c776ac99ac8ad5.png)
+[Contexto 7](../../assets/originals/f24066cd1eab661b280884470163c0a2cefa4005b5b3e3b91040c2c50d48c49e.png)
+[Contexto 8](../../assets/originals/44939c1eae7a526e1fcdc1b9f99f346d0325f4caedc4d5095f5e8b372a1fb1e5.png)
+
