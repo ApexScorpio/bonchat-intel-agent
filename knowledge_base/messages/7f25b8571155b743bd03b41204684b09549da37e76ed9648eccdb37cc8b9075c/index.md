@@ -1646,3 +1646,214 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6e73d9e9f32f765d6ba21899cc8c12f41a3948ced60258c9daea70088371f4c2.png)
 [Contexto 8](../../assets/originals/7416f7def3b8cf5f81ead20d4ca296d13f7267568a8e0d764aa62fe97f0200e2.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/1c59d057ec9ac22d7b86dc68810ec9c4cc123a6d2460d5c4953b6142697fde96.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.15 14:33]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.15 14:37]
+😞
+
+Nataliya Voroshylova, [2026.12.15 14:38]
+Não isso
+
+Nataliya Voroshylova, [2026.12.15 14:38]
+Não consigo entrar
+
+Nataliya Voroshylova, [2026.12.15 14:38]
+Aqui no início
+
+Nataliya Voroshylova, [2026.12.15 14:38]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.15 14:39]
+Onde diss adicionar senha
+
+Rhayssa, [2026.12.15 14:42]
+[ Foto ]
+
+ss, [2026.12.15 14:43]
+[ Foto ]
+
+ss, [2026.12.15 14:44]
+No sítio que te marquei, introduz a palavra-passe inicial 123456 e tenta.
+
+Timi-120-Lar de Idosos, [2026.12.15 14:46]
+[ Foto ]
+
+Timi-120-Lar de Idosos, [2026.12.15 14:47]
+Recebimento bem sucedido, obrigado Orion pela ajuda em todos os esclarecimentos.
+
+Obrigado James!
+
+Obrigado TIMI!
+
+Timóteo, [2026.12.15 14:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7416f7def3b8cf5f81ead20d4ca296d13f7267568a8e0d764aa62fe97f0200e2.png)
+[Contexto 2](../../assets/originals/ba4a6f34ec73397a97a1618e9230f34c50cf68833fbb1418d3d99942708e3cea.png)
+[Contexto 3](../../assets/originals/9f63b9d8b7dc213188be74bc42fd705c58ebf01a2001754841a225679e56a7c9.png)
+[Contexto 4](../../assets/originals/e644e319c9baaf91068e1abc10a85b0c4bae4e9cedf47e4a8b41e5eedc93df86.png)
+[Contexto 5](../../assets/originals/d86dc9dedec6e92fd5a80b798fb18532a27b82ad8b17d9659e93745e6b944bb1.png)
+[Contexto 6](../../assets/originals/0596e9f9a8a0f3af97687068ce08dcae1f203c2848493d979de304113d9be7d1.png)
+[Contexto 7](../../assets/originals/fc6d9262800110bb92eafa207e502f9b7a6b765013a222339e953f8c7f16487c.png)
+[Contexto 8](../../assets/originals/1c59d057ec9ac22d7b86dc68810ec9c4cc123a6d2460d5c4953b6142697fde96.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/504cc52b86c7300c6665a154d5e6c9d680d639b6b4ca860ff69378379f0b55a4.png)
+
+```text
+Nataliya Voroshylova, [2026.12.15 14:15]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.15 14:15]
+Onde dis digita a senha ,eu não lembro
+
+Nataliya Voroshylova, [2026.12.15 14:16]
+Quando tive aplicação foi tudo automático
+
+Nataliya Voroshylova, [2026.12.15 14:16]
+Queria hoje comprar pacote😭
+
+RENAN LEFFA, [2026.12.15 14:17]
+seu telemóvel deve ter salvo a senha de maneira automática, pode verificar clicando na chave preta que aparece sobre o teclado
+
+RENAN LEFFA, [2026.12.15 14:17]
+depois clique em gerenciar senhas
+
+RENAN LEFFA, [2026.12.15 14:18]
+pesquise na lista por "timi"
+
+Anabela Domingos, [2026.12.15 14:18]
+o melhor é sacar para uma carteira
+
+Nataliya Voroshylova, [2026.12.15 14:21]
+Problema que eu não LEMBRO PALAVRA PASS
+
+Pailam Kakdn, [2026.12.15 14:27]
+[ Foto ]
+
+Pailam Kakdn, [2026.12.15 14:27]
+Já preparei tudo para os novos membros da equipa.
+
+Nataliya Voroshylova, [2026.12.15 14:28]
+Como redefinir a palavra passe?
+
+ss, [2026.12.15 14:29]
+Tenta introduzir a palavra-passe inicial 123456.
+
+TIMI Mall — Administrador, [2026.12.15 14:33]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.15 14:37]
+😞
+
+Nataliya Voroshylova, [2026.12.15 14:38]
+Não isso
+
+Nataliya Voroshylova, [2026.12.15 14:38]
+Não consigo entrar
+
+Nataliya Voroshylova, [2026.12.15 14:38]
+Aqui no início
+
+Nataliya Voroshylova, [2026.12.15 14:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c59d057ec9ac22d7b86dc68810ec9c4cc123a6d2460d5c4953b6142697fde96.png)
+[Contexto 2](../../assets/originals/34dfa2f15eb686ea089df5fb3d37baf48f48d2e77d53950ce10930a56b8fb716.png)
+[Contexto 3](../../assets/originals/5d3853440b6efd18c93c0eb093898838e8802d5bdc187702ac180f87b829f4e3.png)
+[Contexto 4](../../assets/originals/97ee7b74227b7e9fec918327be16ed3af4bab883014c0322ec5cfebb066e9ca0.png)
+[Contexto 5](../../assets/originals/971c3a3e66d9a47b77e9a3f7af02128ac5643d51f399f35f9dcc769b46c30f4d.png)
+[Contexto 6](../../assets/originals/3b1916ba747519cf90f08a404db7d40391a5405c38c1a5c6902218914df81d05.png)
+[Contexto 7](../../assets/originals/c8513e804e297b4a1141297401cc4ba789d79beed4e7a69501c03650e3ca5486.png)
+[Contexto 8](../../assets/originals/504cc52b86c7300c6665a154d5e6c9d680d639b6b4ca860ff69378379f0b55a4.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/4c5b7bd5d9063f15ba59eceb32b0be311405470f28f1db5541a2c5c2c88e8ccb.png)
+
+```text
+Teresa, [2026.12.15 13:54]
+[ Foto ]
+
+Teresa, [2026.12.15 13:54]
+Ajudei os membros da equipa a preparar tudo para comprarem os produtos do TIMI MALL às 20h00.
+
+Monteiro, [2026.12.15 13:55]
+📢 TIMI MALL｜Aviso de compra por tempo limitado
+
+Esta atividade de produtos da loja tem apenas dois períodos de compra por dia (hora local de Portugal):
+De 11 a 15 de dezembro
+☀️ Ao meio-dia: 12h00—13h00
+🌙 À noite: 20h00—21h00
+
+Cada período tem um limite de 200 encomendas; os produtos serão retirados antecipadamente assim que esgotarem!
+
+O primeiro período de compra de amanhã será: ao meio-dia, 12h00—13h00.
+Pedimos a todos os parceiros que preparem antecipadamente os fundos de carregamento, para não perderem o horário de compra!
+
+⚠️Atenção: amanhã é o último dia — 200 vagas ao meio-dia e 200 vagas à noite.
+
+Esthefany, [2026.12.15 13:57]
+Ainda há disponíveis?
+
+Lopez, [2026.12.15 13:58]
+Só as 20h
+
+Nataliya Voroshylova, [2026.12.15 14:04]
+De inicio sessão
+
+Nataliya Voroshylova, [2026.12.15 14:04]
+Não consigo entrar
+
+TIMI Mall — Administrador, [2026.12.15 14:06]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Laura, [2026.12.15 14:07]
+[ Foto ]
+
+Lillian, [2026.12.15 14:10]
+Atualiza a página inicial onde estás a fazer login e tenta entrar com a palavra-passe inicial. Se ainda assim não conseguires entrar, envia-me uma captura de ecrã e eu vejo o que se passa.
+
+Túlio Vaz, [2026.12.15 14:11]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.15 14:15]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.15 14:15]
+Onde dis digita a senha ,eu não lembro
+
+Nataliya Voroshylova, [2026.12.15 14:16]
+Quando tive aplicação foi tudo automático
+
+Nataliya Voroshylova, [2026.12.15 14:16]
+Queria hoje comprar pacote😭
+
+RENAN LEFFA, [2026.12.15 14:17]
+seu telemóvel deve ter salvo a senha de maneira automática, pode verificar clicando na chave preta que aparece sobre o teclado
+
+RENAN LEFFA, [2026.12.15 14:17]
+depois clique em gerenciar senhas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/504cc52b86c7300c6665a154d5e6c9d680d639b6b4ca860ff69378379f0b55a4.png)
+[Contexto 2](../../assets/originals/841a9f4d65d87452b4c82109d9f3dc40730d4d1a16c1edeff60cdee16a9d9482.png)
+[Contexto 3](../../assets/originals/1faaf63b1937e2e8a42ddb6c883236df0ecb8c4dab495de049a17b02320fcaa8.png)
+[Contexto 4](../../assets/originals/68f02805e76c5b94c10ec53962d41a6b5d905009228fd2c0333710f8e28ce705.png)
+[Contexto 5](../../assets/originals/8491a9e772d84c0db35806d6ceba3812fd2b1fe01d2ff2897e835df7750e562f.png)
+[Contexto 6](../../assets/originals/5f410865b3c09bf23346add170a038a1340cabd424368030edb7d0c51564c328.png)
+[Contexto 7](../../assets/originals/7b8d9837c5c4f1ccdd6875c7eba4b9350ed8101d6638e19425cebed529111965.png)
+[Contexto 8](../../assets/originals/4c5b7bd5d9063f15ba59eceb32b0be311405470f28f1db5541a2c5c2c88e8ccb.png)
+
