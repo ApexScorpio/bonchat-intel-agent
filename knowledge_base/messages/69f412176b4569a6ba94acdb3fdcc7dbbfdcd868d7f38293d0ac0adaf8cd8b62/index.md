@@ -10372,3 +10372,306 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/74f4b6ee454fe9132ba0fb17096d6efb4fa3ade79fb187b152c7861f4383c4cc.png)
 [Contexto 8](../../assets/originals/de7bf4d799a0673ffb1c8b33552fcecf957e760aa44480398df3644c24e3b8c8.png)
 
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/ca355b774c4b4ebaa8e1438483bfb95eb13e93f96aa2b587d186c88b9681faaa.png)
+
+```text
+Ediney007, [2026.12.15 13:09]
+partilhar
+
+Alda, [2026.12.15 13:09]
+Partilhar
+
+Thatá, [2026.12.15 13:09]
+partilhar
+
+herrera, [2026.12.15 13:09]
+partilhar
+
+mazoni, [2026.12.15 13:09]
+Partilhar
+
+Alessandra, [2026.12.15 13:09]
+Partilha
+
+Juyce, [2026.12.15 13:09]
+partilhar
+
+MORETTO, [2026.12.15 13:09]
+partilhar
+
+MLAurich, [2026.12.15 13:09]
+partilhar
+
+Erick, [2026.12.15 13:09]
+partilhar
+
+Ferr.:, [2026.12.15 13:09]
+Partilha
+
+Rogerio, [2026.12.15 13:09]
+partilhar
+
+isaias, [2026.12.15 13:09]
+sim
+
+Almeida, [2026.12.15 13:09]
+partilhar
+
+Diogo Rocha, [2026.12.15 13:09]
+PArtilhar
+
+Nelson Ramos, [2026.12.15 13:09]
+partilha
+
+luff, [2026.12.15 13:09]
+partilhar
+
+Hélder, [2026.12.15 13:09]
+Partilhar
+
+Dayanne H Silva, [2026.12.15 13:09]
+Partilhar
+
+Nadi 88, [2026.12.15 13:09]
+partilhpar
+
+MJ Pires, [2026.12.15 13:09]
+partilhar
+
+Salomé, [2026.12.15 13:09]
+as duas coisas.
+
+Gustavo Gomes, [2026.12.15 13:09]
+prefiro fazer o investimento
+
+conceição Portugal, [2026.12.15 13:09]
+compartilhar
+
+Jessica, [2026.12.15 13:09]
+partilhar
+
+Tavares, [2026.12.15 13:09]
+partilhar com família
+
+Pedro Tiago, [2026.12.15 13:09]
+partilhar
+
+Sousa, [2026.12.15 13:09]
+Partilhar
+
+Ana B. Coelho, [2026.12.15 13:09]
+eu a partilhar com os outros
+
+Lucília, [2026.12.15 13:09]
+👍
+
+Lopez, [2026.12.15 13:09]
+Partilhar
+
+Ticiane, [2026.12.15 13:09]
+partilhar
+
+Daisy, [2026.12.15 13:09]
+Partilhar
+
+Dangelo, [2026.12.15 13:09]
+partilhar
+
+Saira, [2026.12.15 13:09]
+808
+
+Manuela, [2026.12.15 13:09]
+partilhar
+
+Araújo, [2026.12.15 13:09]
+participar
+
+Cris, [2026.12.15 13:09]
+perfiro partilhar
+
+jhenifer, [2026.12.15 13:09]
+Partilhar
+
+correia, [2026.12.15 13:09]
+Partilhar
+
+Marramaque, [2026.12.15 13:09]
+partilhar
+
+Zuleica, [2026.12.15 13:09]
+partilhar
+
+nikolly, [2026.12.15 13:09]
+partilha
+
+Lara Carmo, [2026.12.15 13:09]
+Partilhar
+
+steve, [2026.12.15 13:09]
+SIM
+
+Sandra de Sá Pereira, [2026.12.15 13:09]
+Partilhar
+
+Niine, [2026.12.15 13:09]
+partilhar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de7bf4d799a0673ffb1c8b33552fcecf957e760aa44480398df3644c24e3b8c8.png)
+[Contexto 2](../../assets/originals/f0e6096cfc45e4d266371d34b26544da68295e2e3ee7ce820d241d8fb8a84d5c.png)
+[Contexto 3](../../assets/originals/9e24eb1e272ea2690ab415c85a4c8a3423efc032b2c9b98b6268874b87c3e025.png)
+[Contexto 4](../../assets/originals/24c05658d12157358c43db40b3ae67745307d17353b1b92109f970b668b2c745.png)
+[Contexto 5](../../assets/originals/e2e053cf5689420256acbc65ec3fee8b11c8c6281143a2653ba5b51decdc31c0.png)
+[Contexto 6](../../assets/originals/250530029263bc26f2f8ada7edba1ca3b77163f6b98a50f34101a9cfea950673.png)
+[Contexto 7](../../assets/originals/14c2915bf6941454984f525a0264a65e87317266334396c8dfd4190bf00b2ace.png)
+[Contexto 8](../../assets/originals/ca355b774c4b4ebaa8e1438483bfb95eb13e93f96aa2b587d186c88b9681faaa.png)
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/3e2a52f65098af061d2ff269aff58988ea23fec7c92957575dbee21fbc1d9b1f.png)
+
+```text
+MLAurich, [2026.12.15 13:07]
+certo
+
+Galyna, [2026.12.15 13:07]
+sim
+
+debora almada, [2026.12.15 13:07]
+Boa tarde
+
+Nadi 88, [2026.12.15 13:07]
+serto
+
+rosi, [2026.12.15 13:07]
+e uma ajuda mas finanças
+
+Lucas, [2026.12.15 13:07]
+obviooo
+
+herrera, [2026.12.15 13:07]
+sim
+
+Mayeuris, [2026.12.15 13:07]
+certo
+
+vanessa, [2026.12.15 13:07]
+👍
+
+TIMI, [2026.12.15 13:07]
+Esperamos que todos compreendam uma coisa: os produtos com benefícios da loja TIMI não podem ser comprados livremente só porque se tem dinheiro; são benefícios de que só podem usufruir os parceiros oficiais.
+
+TIMI, [2026.12.15 13:08]
+Todos os dias, quando o período de compra termina, vemos muitos parceiros no grupo que perderam o horário de compra porque o depósito dos fundos chegou com atraso ou porque se esqueceram da palavra-passe de transação.
+
+TIMI, [2026.12.15 13:08]
+Por isso, o administrador da loja TIMI tem sempre lembrado a todos os parceiros que devem preparar antecipadamente fundos suficientes, para que possam concluir a compra sem problemas quando participarem.
+
+TIMI, [2026.12.15 13:08]
+Por fim, gostaria de fazer uma pergunta a todos:
+Ao fim de 15 dias, preferem ser alguém que partilha com os outros o levantamento de 808 USDT de rendimento, ou preferem continuar a ser alguém que vê os outros partilharem consigo o levantamento de 808 USDT?
+
+Marianne Leal, [2026.12.15 13:09]
+Partilhar com os outros
+
+Carlos Sampaio, [2026.12.15 13:09]
+Partilhar sempre
+
+Nobre, [2026.12.15 13:09]
+Preferia partilhar, claro
+
+Olinda, [2026.12.15 13:09]
+o primeiro
+
+ismael, [2026.12.15 13:09]
+808
+
+Lucas, [2026.12.15 13:09]
+levantar o meu
+
+Edgar, [2026.12.15 13:09]
+não tenho fundos para unvestir
+
+Jamily Nascimento, [2026.12.15 13:09]
+partilhar
+
+Brenno, [2026.12.15 13:09]
+partilhar
+
+Pedro Soares, [2026.12.15 13:09]
+Partilhar
+
+quaresma, [2026.12.15 13:09]
+partilhar
+
+Dias, [2026.12.15 13:09]
+partilha
+
+Bernardo, [2026.12.15 13:09]
+Partilhar sempre
+
+Paula Ferreira, [2026.12.15 13:09]
+Prefiro partilhar
+
+Bruno Ribeiro, [2026.12.15 13:09]
+partilhar
+
+Cação, [2026.12.15 13:09]
+partilhar
+
+Beatriz, [2026.12.15 13:09]
+Partilha
+
+Braz, [2026.12.15 13:09]
+partilhar
+
+Reji🇧🇷🌹, [2026.12.15 13:09]
+partilhar
+
+Ediney007, [2026.12.15 13:09]
+partilhar
+
+Alda, [2026.12.15 13:09]
+Partilhar
+
+Thatá, [2026.12.15 13:09]
+partilhar
+
+herrera, [2026.12.15 13:09]
+partilhar
+
+mazoni, [2026.12.15 13:09]
+Partilhar
+
+Alessandra, [2026.12.15 13:09]
+Partilha
+
+Juyce, [2026.12.15 13:09]
+partilhar
+
+MORETTO, [2026.12.15 13:09]
+partilhar
+
+MLAurich, [2026.12.15 13:09]
+partilhar
+
+Erick, [2026.12.15 13:09]
+partilhar
+
+Ferr.:, [2026.12.15 13:09]
+Partilha
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/893f28a89d3f68863b009c11db4e611d3d2e93b4566ca7d036c790df11a5164a.png)
+[Contexto 2](../../assets/originals/015e1f7be921edc81c8fea296a2bc2e9ed7835ac3a9f3a9457a83be7ab5bcb75.png)
+[Contexto 3](../../assets/originals/352916b6971682cc70183da5749febe0f869fb63f30290e3f7b6e6161f7c43f0.png)
+[Contexto 4](../../assets/originals/d2e22ce2f6d2dd6b0f180adf6a0c196853a23b1ad3503f76eda7e08e064d0afb.png)
+[Contexto 5](../../assets/originals/fc7542ed8020ac6ef408551d185c8888c91e5920fe42b62eebc36efcf9ce3c9e.png)
+[Contexto 6](../../assets/originals/8f47c9dfda5c197a67ba64286f75e97fe36164af3f49e08c645f1ad57218b308.png)
+[Contexto 7](../../assets/originals/e214658c9c108ee6fdbb0708fef236b73a16424900a3f6d081ba208dc46dcb21.png)
+[Contexto 8](../../assets/originals/3e2a52f65098af061d2ff269aff58988ea23fec7c92957575dbee21fbc1d9b1f.png)
+
