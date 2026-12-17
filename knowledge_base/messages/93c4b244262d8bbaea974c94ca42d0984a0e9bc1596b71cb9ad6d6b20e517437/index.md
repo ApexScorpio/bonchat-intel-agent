@@ -5283,3 +5283,145 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ff4d18bfc0799cae364e92a8645f7c0641d75c30787be94b18e6fee89ca13396.png)
 [Contexto 8](../../assets/originals/3d7bdfaaf137d9b1c918816cbf36957dba85696264bbfd9afcb4164de8d2cd5a.png)
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/dbb739cb1e5f1fd407726febddf975d717a38e6587c34cf3aadbb1491a7d37ef.png)
+
+```text
+Carlinda, [2026.12.16 14:29]
+Acho que isto é bastante importante a equipa não olha só para quantas coisas cada um concluiu se todos estiverem dispostos a partilhar experiências e a ajudar-se uns aos outros a comunicação geral também será muito mais fluida
+
+António, [2026.12.16 14:32]
+Então as reuniões de equipa também são muito importantes às vezes o trabalho está mais ocupado se faltar ocasionalmente a uma reunião isso afeta os meus pontos
+
+Conceição, [2026.12.16 14:32]
+[ Foto ]
+
+Conceição, [2026.12.16 14:32]
+Live agora
+
+TIMI, [2026.12.16 14:34]
+[ Vídeo ]
+
+Sérgio, [2026.12.16 14:35]
+As reuniões realmente precisam de ser valorizadas a imagem especifica claramente que faltar a reuniões importantes sem justificação pode custar de 5 a 10 pontos por isso se houver uma situação especial é melhor avisar o gestor com antecedência
+
+Carlinda, [2026.12.16 14:37]
+E as reuniões não servem só para assinar a presença também permitem conhecer os planos mais recentes da empresa ouvir as explicações do gestor e dar aos parceiros de diferentes regiões a oportunidade de trocar os problemas que enfrentam
+
+António, [2026.12.16 14:40]
+Isto eu compreendo bem às vezes um problema que eu não consigo perceber depois de participar na reunião e ouvir as experiências de outros parceiros encontro rapidamente a direção da solução
+
+Francisca, [2026.12.16 14:42]
+sim
+
+Sérgio, [2026.12.16 14:43]
+Exatamente sobretudo os novos parceiros devem aproveitar as reuniões e as formações para aprender e fazer perguntas a tempo quando não entendem algo não precisam de ter vergonha de perguntar só porque a questão é simples
+
+Santos, [2026.12.16 14:44]
+Será que alguém aqui podes me ajudar com uma infeção
+
+Santos, [2026.12.16 14:46]
+Meu amigo tem T4 e quer atualizar o seu equipamento quanto de diferença ele deve ter
+
+Jesuine, [2026.12.16 14:47]
+Para que equipamento é que ele quer atualizar
+
+António, [2026.12.16 14:47]
+Além de faltar às reuniões que outros comportamentos causam facilmente perda de pontos acho que estas regras também devem ser conhecidas com antecedência
+
+António Gomes, [2026.12.16 14:47]
+1400 USDT para o equipamento T5
+
+Santos, [2026.12.16 14:47]
+T5
+
+António Gomes, [2026.12.16 14:47]
+1400 USDT para o equipamento T5
+
+Jesuine, [2026.12.16 14:47]
+1400 USDT
+
+Santos, [2026.12.16 14:47]
+Obrigada pela informação
+
+Santos, [2026.12.16 14:48]
+Muito obrigado pela informação
+
+António Gomes, [2026.12.16 14:48]
+🔥
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d7bdfaaf137d9b1c918816cbf36957dba85696264bbfd9afcb4164de8d2cd5a.png)
+[Contexto 2](../../assets/originals/8a8d33fe53c7a8795e55893eece63bea4bfffd460b691f849dfcc192f3a4cbc4.png)
+[Contexto 3](../../assets/originals/673ec40d10dd9ea446b276a8c85efc16da346d557da9f2501aeed754f44d8234.png)
+[Contexto 4](../../assets/originals/31235a07b8cf4ed1b9792ff149d499089c88cb74640be61259b8c4aa5d93e7bb.png)
+[Contexto 5](../../assets/originals/bc6a2b8cbd38e447f1b354e487f5e79e0468051c6bf1d74a7618eac9197f23b1.png)
+[Contexto 6](../../assets/originals/db8e1510852c20a80057bed390ae795baf66ec70e580ef75b3a5e5ef456cb533.png)
+[Contexto 7](../../assets/originals/b636c3656fc78bee959be83da514f798db86762a573ff2ac2114d0336f1efdf5.png)
+[Contexto 8](../../assets/originals/dbb739cb1e5f1fd407726febddf975d717a38e6587c34cf3aadbb1491a7d37ef.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/c3402fcf0a7f162b2bb32fad13cc7aa1cfe0bde23ad8d0c76f7fd2fbae73f57d.png)
+
+```text
+Jadhy, [2026.12.16 11:57]
+[ Foto ]
+
+Sérgio, [2026.12.16 11:57]
+[ Foto ]
+
+Sérgio, [2026.12.16 11:57]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Aldegunda, [2026.12.16 12:01]
+[ Foto ]
+
+Aldegunda, [2026.12.16 12:01]
+Obrigado à minha convidante Natalie por me ter ajudado a comprar o dispositivo T5, o que me permitiu juntar-me ao TIMI com sucesso e tornar-me parceiro. Pessoal, vejam: posso usufruir de 7 dias do dispositivo T6, com um rendimento de 121 USDT por dia.
+
+l, [2026.12.16 12:02]
+Código da tarde
+
+Vjevo, [2026.12.16 14:01]
+Obrigado @James Vick 😊
+
+António, [2026.12.16 14:23]
+Afinal há tantas oportunidades de ganhar pontos então ajudar outros parceiros a resolver problemas e colaborar ativamente com o trabalho do gestor essas atitudes também são consideradas
+
+TIMI, [2026.12.16 14:23]
+[ Vídeo ]
+
+Lilly, [2026.12.16 14:25]
+Sim
+
+Sérgio, [2026.12.16 14:26]
+Sim a imagem menciona especialmente a proatividade ajudar os colegas a resolver problemas colaborar com o gestor e contribuir para o desenvolvimento do mercado
+
+Santos, [2026.12.16 14:29]
+Boa tarde Parceiro e agente
+
+Carlinda, [2026.12.16 14:29]
+Acho que isto é bastante importante a equipa não olha só para quantas coisas cada um concluiu se todos estiverem dispostos a partilhar experiências e a ajudar-se uns aos outros a comunicação geral também será muito mais fluida
+
+António, [2026.12.16 14:32]
+Então as reuniões de equipa também são muito importantes às vezes o trabalho está mais ocupado se faltar ocasionalmente a uma reunião isso afeta os meus pontos
+
+Conceição, [2026.12.16 14:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dbb739cb1e5f1fd407726febddf975d717a38e6587c34cf3aadbb1491a7d37ef.png)
+[Contexto 2](../../assets/originals/41dc0958f96ba04e9e7f1b9b34c3e493bad91cf11770af10f9010738c41a55ea.png)
+[Contexto 3](../../assets/originals/774694c2a3f1d6ede2ba48df354b0774e195df4e4a2b9900e8fe34c72a08cff6.png)
+[Contexto 4](../../assets/originals/b8ff10c0494046626d680fbb603c08dabaf0627f5cc029e088417d40cc823233.png)
+[Contexto 5](../../assets/originals/7ff3c7ebd115599031761417758ca5a4cbf3bcf7e8a191810ff9edafdeb4f15a.png)
+[Contexto 6](../../assets/originals/be386ce601cfa0ba95aa8b372009154dc6812694d9c4a8d83b57b854c88ce2b1.png)
+[Contexto 7](../../assets/originals/575d4d6291142a3ff78b538ec1e48f26ecfa23dd289f70e9794015c6c99a129c.png)
+[Contexto 8](../../assets/originals/c3402fcf0a7f162b2bb32fad13cc7aa1cfe0bde23ad8d0c76f7fd2fbae73f57d.png)
+
