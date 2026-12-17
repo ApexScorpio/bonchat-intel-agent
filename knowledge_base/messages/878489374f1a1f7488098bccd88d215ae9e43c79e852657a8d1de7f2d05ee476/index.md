@@ -4622,3 +4622,229 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7db773468cea6c6d81252ac5185f85d10739bd9df8fe83883a4aa0ad019635a6.png)
 [Contexto 8](../../assets/originals/ae4f89491a70359b218b89dea5dc521ea2299245ba9ed39df8897a300f266c08.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/3c2e0369149202f927f0382d44afc45d6ce9f4d4dee201a042be4b4010e16120.png)
+
+```text
+António, [2026.12.16 17:20]
+Olá a todos! 👋😊
+Sou o António 🎉 Hoje consegui recrutar 1 novo membro para a equipa 
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USDT
+💵 50% de bónus de recrutamento: 97,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63+63+63+63+63=315 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação
+
+TIMI, [2026.12.16 17:23]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:24]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:24]
+🎉🎉Parabéns ao Diogo pela promoção a SS Elite!
+💰 Obteve com sucesso 1000 USDT de recompensa Elite por formação de equipa! 💰
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 17:28]
+Parabéns ao Diogo.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 17:28]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Carlos, [2026.12.16 17:36]
+[ Foto ]
+
+Carlos, [2026.12.16 17:37]
+A comissão de convite e a comissão extra de 50% já foram creditadas. Agradeço ao TIMI e também ao meu gestor. O meu amigo também já recebeu o dispositivo T5 para gerar rendimentos no TIMI, e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Carlos, [2026.12.16 17:39]
+[ Foto ]
+
+Joao, [2026.12.16 17:39]
+[ Foto ]
+
+Joao, [2026.12.16 17:39]
+Olá a todos, sou o Joao. Hoje cumpri o plano de desafio que defini com o meu gestor: aumentar a equipa em 25 pessoas em 10 dias. Por isso, recebi uma recompensa de 1000 USDT.
+
+Carlos, [2026.12.16 17:39]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.16 17:41]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:41]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+
+Sílvia Diogo, [2026.12.16 17:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae4f89491a70359b218b89dea5dc521ea2299245ba9ed39df8897a300f266c08.png)
+[Contexto 2](../../assets/originals/1023a56886fe889568b30153f2fc485edfc6eee6277d3a44a397b5a0e0d6bef4.png)
+[Contexto 3](../../assets/originals/f8b6b37b322cb4e2f833ffb0be4658914da7b38341fb1b34e18be3dcb8de5b47.png)
+[Contexto 4](../../assets/originals/2216c66061a9ab97a7ed7f7f9a404fdb36b5b7d42e96c845b3e7a1d7c5c6d055.png)
+[Contexto 5](../../assets/originals/0e5d4dc2c9da2ebea384e29e6f20325cb4397dcc336355b9f9c9dcb546f85cec.png)
+[Contexto 6](../../assets/originals/2e00288adb1ba1e79c60353ca17442a97198239f4d23c96ea855fdf1c9db2f07.png)
+[Contexto 7](../../assets/originals/77f107228c54ed62913c33d13e024732818e09295a7f3e2fc4929c6f38cac158.png)
+[Contexto 8](../../assets/originals/3c2e0369149202f927f0382d44afc45d6ce9f4d4dee201a042be4b4010e16120.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/1d83cbbbeacb72e99e1ad7a0b20f113bd23285cc71f2e58e3827790d7cb8ce0c.png)
+
+```text
+Tânia, [2026.12.16 16:47]
+[ Foto ]
+
+Tânia, [2026.12.16 16:47]
+[ Foto ]
+
+Tânia, [2026.12.16 16:47]
+[ Foto ]
+
+Tânia, [2026.12.16 16:47]
+[ Foto ]
+
+Tânia, [2026.12.16 16:47]
+Hoje comprei o dispositivo T5 para o meu amigo.
+
+Recompensa de recrutamento: 405 USDT
+Recompensa de 50%: 202,5 USDT
+
+Eu obtive um total acumulado de: 607,5 USDT
+
+O meu amigo obteve 7 dias de direito de utilização do T6: 121x7=847 USDT
+
+Agradeço ao meu gestor e também à empresa TIMI!
+
+Sara, [2026.12.16 16:50]
+Boa tarde. Qual é a conta que usam para as transações, é o Revolut ou kraken ou kraken pro?
+
+TIMI, [2026.12.16 16:50]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:00]
+[ Vídeo ]
+
+António, [2026.12.16 17:20]
+Olá a todos! 👋😊
+Sou o António 🎉 Hoje consegui recrutar 1 novo membro para a equipa 
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USDT
+💵 50% de bónus de recrutamento: 97,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63+63+63+63+63=315 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação
+
+TIMI, [2026.12.16 17:23]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:24]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:24]
+🎉🎉Parabéns ao Diogo pela promoção a SS Elite!
+💰 Obteve com sucesso 1000 USDT de recompensa Elite por formação de equipa! 💰
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 17:28]
+Parabéns ao Diogo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c2e0369149202f927f0382d44afc45d6ce9f4d4dee201a042be4b4010e16120.png)
+[Contexto 2](../../assets/originals/4a8ea6d49b3efc7cd59251a1c1b53ba74b8d9a9e0c133cb47af1e85e30b56d83.png)
+[Contexto 3](../../assets/originals/f68676d0ea7d552efa2603ab48335b4647c7a7838af70feac6a0243728433abe.png)
+[Contexto 4](../../assets/originals/26a30aa22c00c568b18712239cda42a947fdd2c5ed6691545467c121cd905869.png)
+[Contexto 5](../../assets/originals/c7840415e82c0649bdfdff61e49d15a47130b104928534920df5461a1f828d69.png)
+[Contexto 6](../../assets/originals/3dbdabaeddec047d7c8ee540c33c08321b589ba88e031d1fb8b342cf9de6b363.png)
+[Contexto 7](../../assets/originals/77e48ecad7748732b34df348f711cbb85547613901b1c7aaa2b383f322f857c3.png)
+[Contexto 8](../../assets/originals/1d83cbbbeacb72e99e1ad7a0b20f113bd23285cc71f2e58e3827790d7cb8ce0c.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/8d4e37a0f9301feb868ffb60669951e5f110d3d624261517e83d434ba10cec11.png)
+
+```text
+Raiane Schlickmann, [2026.12.16 16:16]
+[ Arquivo : VID-20261216-WA0018.mp4 ]
+
+TIMI, [2026.12.16 16:19]
+[ Vídeo ]
+
+Leonardo, [2026.12.16 16:30]
+[ Foto ]
+
+Leonardo, [2026.12.16 16:30]
+Obrigado ao meu gestor, já recebi a recompensa do desafio. O meu gestor propôs-me um desafio e eu concluí-o hoje antecipadamente.
+
+Sara, [2026.12.16 16:30]
+Boa tarde. Qual é a conta que usam para as transações, é o Revolut ou kraken ou kraken pro?
+
+Miguel, [2026.12.16 16:35]
+[ Foto ]
+
+Miguel, [2026.12.16 16:36]
+O meu amigo finalmente conseguiu juntar-se ao TIMI com sucesso, tem o dispositivo T5 para gerar rendimentos no TIMI, juntou-se à minha equipa e tornou-se parceiro. 😊👍
+
+Lana, [2026.12.16 16:37]
+❤️
+
+Miguel, [2026.12.16 16:37]
+[ Foto ]
+
+Miguel, [2026.12.16 16:38]
+Olá a todos, sou o Miguel. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Tânia, [2026.12.16 16:47]
+[ Foto ]
+
+Tânia, [2026.12.16 16:47]
+[ Foto ]
+
+Tânia, [2026.12.16 16:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d83cbbbeacb72e99e1ad7a0b20f113bd23285cc71f2e58e3827790d7cb8ce0c.png)
+[Contexto 2](../../assets/originals/6fa3787a844bac2750ba6e3d3a1e6eeceba43a4b0826df4a5385a55170470f18.png)
+[Contexto 3](../../assets/originals/8a07eb6ad026b8950dfaff8b5cf67e51022313a85ba9925c784d1cb267f23721.png)
+[Contexto 4](../../assets/originals/5fae5737cccd1c20d4dc520f2d03acddfd5f28f5e59744f83a58f76ddcf5164f.png)
+[Contexto 5](../../assets/originals/9efa9079dde22d5a001940ad3cf0ccf8ae59421581c74f0a13d71711636fdeb0.png)
+[Contexto 6](../../assets/originals/2e4657186afb38cc46ac6ee8188a1d7dfced780603e28a3484ada01be006de09.png)
+[Contexto 7](../../assets/originals/9d97070c44b824c35b40eee984bc50fd074b0fdb7f18c7dcd2bd344533ec86d9.png)
+[Contexto 8](../../assets/originals/8d4e37a0f9301feb868ffb60669951e5f110d3d624261517e83d434ba10cec11.png)
+
