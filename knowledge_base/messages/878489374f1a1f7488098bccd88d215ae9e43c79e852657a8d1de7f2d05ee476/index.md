@@ -1768,3 +1768,189 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a70a1e42381c5feb39fb66dd1109122e33712a8569aba14e7ac6c71de0ca97f5.png)
 [Contexto 8](../../assets/originals/305e696d99ec6d8a41a08ad32005818f8da9107e993aa572c1126a901947706a.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/6f7299394d65299f82b0856e857df2d7a70639afc56a1d6c8b51d8412a8f2360.png)
+
+```text
+eduarda, [2026.12.16 20:48]
+reunião mt boa
+
+igor nascimento, [2026.12.16 20:49]
+Boa noite tem algum codigo hoje de andar ??
+
+Ferr.:, [2026.12.16 20:49]
+Show
+
+micaela jimenez, [2026.12.16 20:49]
+excelente reunião
+
+maria quintinhas, [2026.12.16 20:49]
+ja saio
+
+Alexandra Salvador, [2026.12.16 20:49]
+[ Foto ]
+
+Agnalda, [2026.12.16 20:49]
+[ Foto ]
+
+Jhonatan, [2026.12.16 20:49]
+com toda certeza
+
+Claudinho, [2026.12.16 20:49]
+Reunião maravilhosa. Vamos pra cima.
+
+igor nascimento, [2026.12.16 20:49]
+Das 19h
+
+Rui, [2026.12.16 20:49]
+obrigado boa noite
+
+igor nascimento, [2026.12.16 20:49]
+?
+
+Daisy, [2026.12.16 20:49]
+Sim. Temos de trabalhar
+
+Andrea Bispo, [2026.12.16 20:49]
+pena pelos parceiros não aproveitarem a oportunidade de ganhar 200$ em 15 dias se. fazer nada. 🙂 é esse o sentido da " sinto pena"
+Entendo,  porém houve quem não conseguiu. 🤔
+Obrigado pela atenção e votos de excelente continuação. 🙏
+
+Odália, [2026.12.16 20:49]
+438346
+
+claudio, [2026.12.16 20:49]
+boas noite
+
+catia maia, [2026.12.16 20:50]
+boa noite
+
+TIMI, [2026.12.16 20:50]
+[ Arquivo : 16122026_20261216_203745 TIMI 008.pdf ]
+
+TIMI, [2026.12.16 20:50]
+📅16/12/2026
+
+🎉O conteúdo da reunião do diretor-geral Jonathan já foi organizado. Esperamos que todos os parceiros façam o download e guardem atempadamente, e partilhem ativamente com os membros da equipa. Familiarizem-se com o conteúdo da reunião, dominem as regras e as formas de recompensa, para se ajudarem a ganhar mais recompensas! Pedimos a todos que aproveitem o tempo para estudar e passar à ação.
+
+Machado, [2026.12.16 20:50]
+boa noite
+
+Jhonatan, [2026.12.16 20:50]
+se cada um de nós fazermos nosso trabalho, com certeza esse prémio já é teu !
+
+Nini, [2026.12.16 20:50]
+.
+
+Sonia, [2026.12.16 20:50]
+Boa noite a todos.
+
+Ferreira, [2026.12.16 20:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/305e696d99ec6d8a41a08ad32005818f8da9107e993aa572c1126a901947706a.png)
+[Contexto 2](../../assets/originals/de6d3acf0a011084f9fe9f8ffd03fa8a7dee45ab9aefd14dea3db17547c3179f.png)
+[Contexto 3](../../assets/originals/123a2ec3c383586f2edb171e6b4818ad51bdd21cb4c3b4eb578382f4c0fc1766.png)
+[Contexto 4](../../assets/originals/98f29ced26aaabb49e9cf148fa2214709601c108843ecd9a50bb5a924783dfaf.png)
+[Contexto 5](../../assets/originals/6c192dfc6f662a6c0f4b6f4231d05b92ac41890bf117000b96428d44e6c586db.png)
+[Contexto 6](../../assets/originals/558d2d185eaf909c4e13dcc134730b5510518560ecfcfe6239ba5b7830b5deb2.png)
+[Contexto 7](../../assets/originals/6d3cc0d9bce8217f2e153df6dd20cbe548ad0bdb14d61b978d3970f483cb4b1f.png)
+[Contexto 8](../../assets/originals/6f7299394d65299f82b0856e857df2d7a70639afc56a1d6c8b51d8412a8f2360.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/bb0c5cb7e7cd562fe510d1b0c9fb636e2647cd3c037c9ced55c96efc47e1786c.png)
+
+```text
+Edgar Afonso, [2026.12.16 20:47]
+vamos lá 🙏🙏💸💸💸
+
+Said Ali, [2026.12.16 20:47]
+Excelente reunião e iniciativa inspiradora ao premiar os nossos líderes e gestores, obrigada Jonathan 👌👏🙋🚴😊
+
+Odália, [2026.12.16 20:47]
+Gosto de falar com amigos iteresado
+
+Paula Silva, [2026.12.16 20:47]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 20:48]
+claro que sim 🙏🙏
+
+melo, [2026.12.16 20:48]
+Minha primeira semana na Timi ❤️
+
+maria quintinhas, [2026.12.16 20:48]
+theodore  é noso chef e noso amigo
+
+Xiomara, [2026.12.16 20:48]
+vamos, vamos
+
+nunes, [2026.12.16 20:48]
+Reunião top
+
+costa, [2026.12.16 20:48]
+A reunião foi excelente.
+
+Alessandro, [2026.12.16 20:48]
+top
+
+jorge ssntos, [2026.12.16 20:48]
+[ Foto ]
+
+Marina, [2026.12.16 20:48]
+obrigada pela reunião
+
+Tatss, [2026.12.16 20:48]
+Foi mesmo
+
+nicole, [2026.12.16 20:48]
+Ótima reunião
+
+Odália, [2026.12.16 20:48]
+Também vá Minh primeira semana
+
+eduarda, [2026.12.16 20:48]
+Obrigado
+
+jorge ssntos, [2026.12.16 20:48]
+[ Foto ]
+
+Victor Bravo, [2026.12.16 20:48]
+Reunião fantástica.
+
+Wesley, [2026.12.16 20:48]
+perfeita
+
+eduarda, [2026.12.16 20:48]
+reunião mt boa
+
+igor nascimento, [2026.12.16 20:49]
+Boa noite tem algum codigo hoje de andar ??
+
+Ferr.:, [2026.12.16 20:49]
+Show
+
+micaela jimenez, [2026.12.16 20:49]
+excelente reunião
+
+maria quintinhas, [2026.12.16 20:49]
+ja saio
+
+Alexandra Salvador, [2026.12.16 20:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f7299394d65299f82b0856e857df2d7a70639afc56a1d6c8b51d8412a8f2360.png)
+[Contexto 2](../../assets/originals/8e124f88db230ebabb0caec2adc011833e825ba4ca0e3723c690aa29f3e4e6e8.png)
+[Contexto 3](../../assets/originals/33bade28236a953870ffa1e3e39d1ca26816b625c84cefd2e4e965376839dd2b.png)
+[Contexto 4](../../assets/originals/cf95cee54b3e6a56f7095c3cf18a5ef48819672f40fcac3cdf2fc13d00a4b8fa.png)
+[Contexto 5](../../assets/originals/bdf803c38ff9d9dc3a7cc67b8a1cf73eb053e3a2c56ab4491e737d6c5f5ea0ec.png)
+[Contexto 6](../../assets/originals/2cc92e0870128df3d051fd0433a6e4080e6945fe749e3c095d48747c3d174699.png)
+[Contexto 7](../../assets/originals/f0a5852658b597e00c5dd7e4e0d15664e1c60764edec98a9643b61e211110249.png)
+[Contexto 8](../../assets/originals/bb0c5cb7e7cd562fe510d1b0c9fb636e2647cd3c037c9ced55c96efc47e1786c.png)
+
