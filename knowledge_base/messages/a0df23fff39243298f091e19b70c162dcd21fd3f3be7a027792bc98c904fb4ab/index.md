@@ -415,3 +415,251 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4a3b46312cacbf47d4a6282fc3051af8ee273ea9e3917ec254e5cf5feb004d60.png)
 [Contexto 8](../../assets/originals/83cb4876cf95661b24b919bcabd7cb76445d7c35b6a008aef858d06b7e9eaf09.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/fb61d545bfa889ebce61a4fdb3e0a7357a97ff975b03161ef598ef52a7c43e0e.png)
+
+```text
+Sophie, [2026.12.16 20:09]
+Sim
+
+Tiago Jorge, [2026.12.16 20:09]
+si
+
+Roberto, [2026.12.16 20:09]
+Sim
+
+maria Lourenço, [2026.12.16 20:09]
+sim
+
+castanheira, [2026.12.16 20:09]
+sim
+
+ismael, [2026.12.16 20:09]
+eu
+
+SiriusBar, [2026.12.16 20:09]
+sim 3x
+
+Thainá, [2026.12.16 20:09]
+sim
+
+Pires, [2026.12.16 20:09]
+sim
+
+Greice, [2026.12.16 20:09]
+sim
+
+kauan, [2026.12.16 20:09]
+presente
+
+jorginho, [2026.12.16 20:09]
+presente
+
+Quibela, [2026.12.16 20:09]
+Sim
+
+Cátia, [2026.12.16 20:09]
+sim
+
+Sacramento, [2026.12.16 20:09]
+sim
+
+tamires, [2026.12.16 20:09]
+Sim
+
+Pedro Azevedo, [2026.12.16 20:09]
+sim
+
+Denircia, [2026.12.16 20:09]
+Sim
+
+summer, [2026.12.16 20:09]
+sim
+
+TIMI-Jonathan, [2026.12.16 20:09]
+Se não conseguiram comprar este produto com benefícios, sinto pena por vocês.
+
+TIMI-Jonathan, [2026.12.16 20:10]
+Muitas vezes, todos só prestam atenção ao seu próprio equipamento de bicicletas partilhadas e negligenciam as oportunidades de rendimento dos produtos com benefícios oferecidos pela TIMI MALL.
+
+TIMI-Jonathan, [2026.12.16 20:10]
+Porque, se fizerem vocês próprios as contas com cuidado em relação a este produto, vão descobrir que este produto equivale ao rendimento de 2 T3.
+
+TIMI-Jonathan, [2026.12.16 20:11]
+Agora o produto já foi retirado. Só espero que todos não percam cada benefício de ganho que a empresa oferece, porque esta é uma oportunidade de terem mais um rendimento.
+
+TIMI-Jonathan, [2026.12.16 20:11]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.16 20:11]
+Agora este produto já foi retirado. Espero que todos se lembrem de estar atentos a rendimentos de várias fontes.
+
+TIMI-Jonathan, [2026.12.16 20:11]
+No futuro, todos os parceiros novos e antigos podem estar mais atentos ao MALL. Sempre que houver algum benefício, o administrador do MALL irá anunciá-lo imediatamente. Podem ficar atentos e comprar logo, para criar mais oportunidades de rendimento para vocês próprios!
+
+TIMI-Jonathan, [2026.12.16 20:11]
+Todos devem lembrar-se: a TIMI MALL é um benefício que a empresa oferece aos parceiros oficiais; quem ainda não é parceiro oficial não tem oportunidade de participar.
+
+TIMI-Jonathan, [2026.12.16 20:12]
+Na última reunião, partilhei convosco como, através de três passos, podemos trabalhar rumo ao objetivo de um rendimento mensal superior a 2500 euros.
+
+TIMI-Jonathan, [2026.12.16 20:12]
+Depois da reunião, muitos parceiros excelentes contactaram proativamente os seus gestores e, de acordo com o plano de desenvolvimento definido para a equipa, implementaram os objetivos passo a passo e também alcançaram o sucesso.
+
+TIMI-Jonathan, [2026.12.16 20:12]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.16 20:12]
+O Joaquim, de Portimão, com a orientação e o apoio do seu superior Mikael, desenvolveu com sucesso 5 membros num só dia, recebeu a recompensa total de SS Elite de 2 175 USDT e foi promovido com sucesso a agente de nível 1!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83cb4876cf95661b24b919bcabd7cb76445d7c35b6a008aef858d06b7e9eaf09.png)
+[Contexto 2](../../assets/originals/500de1e081ab4b10f0e35c264a1bdec72666489d010bd5f0d63c43e5b00f981c.png)
+[Contexto 3](../../assets/originals/4b8e2162e2c308d5e3ee525edbbe9ed80d65463c18537e44b5201373739e9b7d.png)
+[Contexto 4](../../assets/originals/07fd90ac8427cef08b056a05d1127e415c955e471f93a8d41a5dd5db60a5fa02.png)
+[Contexto 5](../../assets/originals/b66c03374a780e0a62ade6fbc7b5856e13ac070a40a5906370a9a4a538ce0560.png)
+[Contexto 6](../../assets/originals/51f7a3164e357bc1305769099d44afecb037ff616eda099f37ccf9ef11e6ef51.png)
+[Contexto 7](../../assets/originals/22d75572238931f5310b311d97f252ede5be8f748331259d02f1281115c8eb21.png)
+[Contexto 8](../../assets/originals/fb61d545bfa889ebce61a4fdb3e0a7357a97ff975b03161ef598ef52a7c43e0e.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/ecb0660c5529bc0509e2e60f6952600fcca7828206d241d3aec1b34ce2fbab3a.png)
+
+```text
+mastafex, [2026.12.16 20:09]
+Olá
+
+Algarvio29, [2026.12.16 20:09]
+Sim
+
+roxi, [2026.12.16 20:09]
+eu não
+
+Ana Rita, [2026.12.16 20:09]
+Sim
+
+Geisa, [2026.12.16 20:09]
+sim
+
+Rompao, [2026.12.16 20:09]
+sim
+
+Claudilene, [2026.12.16 20:09]
+Eu
+
+keliane, [2026.12.16 20:09]
+Sim
+
+Nini, [2026.12.16 20:09]
+sim
+
+João Pereira, [2026.12.16 20:09]
+não
+
+Fernando, [2026.12.16 20:09]
+Sim
+
+Daniela, [2026.12.16 20:09]
+Sim
+
+Pedro Soares, [2026.12.16 20:09]
+[ Foto ]
+
+Agostinho, [2026.12.16 20:09]
+sim
+
+Mariana, [2026.12.16 20:09]
+sim
+
+Daniele, [2026.12.16 20:09]
+sim
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.16 20:09]
+sim
+
+Augusto, [2026.12.16 20:09]
+Acompanhei mas não adquiri
+
+Branca Correia, [2026.12.16 20:09]
+👍
+
+mary, [2026.12.16 20:09]
+Sim
+
+jobisson silva, [2026.12.16 20:09]
+Sim
+
+Lilian, [2026.12.16 20:09]
+Sim
+
+Hele, [2026.12.16 20:09]
+Presente
+
+Silva, [2026.12.16 20:09]
+sim
+
+Pedro Bureman, [2026.12.16 20:09]
+Sim
+
+edouard, [2026.12.16 20:09]
+Sim
+
+Ruben, [2026.12.16 20:09]
+sim
+
+dani, [2026.12.16 20:09]
+sim
+
+Luísa Montenegro, [2026.12.16 20:09]
+sim
+
+Sónia Santos, [2026.12.16 20:09]
+eu ja
+
+Sophie, [2026.12.16 20:09]
+Sim
+
+Tiago Jorge, [2026.12.16 20:09]
+si
+
+Roberto, [2026.12.16 20:09]
+Sim
+
+maria Lourenço, [2026.12.16 20:09]
+sim
+
+castanheira, [2026.12.16 20:09]
+sim
+
+ismael, [2026.12.16 20:09]
+eu
+
+SiriusBar, [2026.12.16 20:09]
+sim 3x
+
+Thainá, [2026.12.16 20:09]
+sim
+
+Pires, [2026.12.16 20:09]
+sim
+
+Greice, [2026.12.16 20:09]
+sim
+
+kauan, [2026.12.16 20:09]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9264d4dc5acd6dc6d061dff1128a5652bd9129f05eae7c3d3f988e1b964dd53.png)
+[Contexto 2](../../assets/originals/7cb640ecc7f0d6bc9c996618ed73ffb9e76e94c2b484eec9d5f327005d9a6cda.png)
+[Contexto 3](../../assets/originals/04bcdd9be57e53ac7e1c5067e3983c50ae9fb778ab78a26d548e4650b6137cee.png)
+[Contexto 4](../../assets/originals/574be9b22eace183056ad5e7d2bb21fb2f7b9660d4960fd776ec3feadb4a66bc.png)
+[Contexto 5](../../assets/originals/193ea47e627decab82770d72f4a37a589eab0d918bad0b24c4d8186439ccf830.png)
+[Contexto 6](../../assets/originals/4c9939cbe4484ff357cdaf6196ed234916922a82b563f72e501f1408aa5afa3e.png)
+[Contexto 7](../../assets/originals/0c087ffe593b5499ea78c4e43c1a8e1de7b51e08b25b129deadecf339ae77af9.png)
+[Contexto 8](../../assets/originals/ecb0660c5529bc0509e2e60f6952600fcca7828206d241d3aec1b34ce2fbab3a.png)
+
