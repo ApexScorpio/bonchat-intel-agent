@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T09:42:59.061724",
+  "at": "2026-12-17T10:01:17.064883",
   "mode": "text_only",
   "shift": "RECUPERACAO 16/12",
   "target_date": "2026-12-16",
@@ -7,20 +7,15 @@
   "channels": {
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "scan_key": "b6184e806205e544c64072a03774f719d77ee13f3944d6ecfe8160db93a684f5",
-      "frames": 87,
+      "scan_key": "9d7bf2bbb751a618d151b686b4f41eb4dba0f5222ec0d7a4ed5835dc483ff495",
+      "frames": 76,
       "native_blocks": 14,
       "native_error_count": 0,
       "native_text_complete": false,
       "native_message_copy_complete": false,
-      "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_NATIVE_SEARCH_WINDOW_NOT_CONFIRMED",
-      "draft_exported": true,
-      "native_published": true,
-      "archive": "knowledge_base/messages/b6184e806205e544c64072a03774f719d77ee13f3944d6ecfe8160db93a684f5/index.md",
-      "remote_commit": "67215d4120cc9685648cea053a3bd5c049d499af"
+      "normal_message_copy_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -177,7 +172,7 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_published",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "d5f73f8a2b7b27797035dd4ae68e020dad08a837c82e794bc56e9aa5a31d70be",
@@ -193,11 +188,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 1.686,
     "reused_frames": 0,
-    "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 66.094
+    "guardian_wait_seconds": 4.015,
+    "elapsed_seconds": 389.875,
+    "native_batch_elapsed_seconds": 3.867,
+    "native_batch_views": 1,
+    "native_batch_messages": 3
   },
   "purpose": null,
   "scope_id": null,
@@ -1680,6 +1678,18 @@
       "scan_key": "b6184e806205e544c64072a03774f719d77ee13f3944d6ecfe8160db93a684f5",
       "channel": "TIMI--NO.08",
       "frames": 87,
+      "captured_at": "2026-12-17T01:00:39.132242"
+    },
+    {
+      "scan_key": "b953c58047365a5333a5c2d6ca549a9e49d66b54f630ee241643976481c81319",
+      "channel": "TIMI--NO.08",
+      "frames": 76,
+      "captured_at": "2026-12-17T01:00:39.132242"
+    },
+    {
+      "scan_key": "9d7bf2bbb751a618d151b686b4f41eb4dba0f5222ec0d7a4ed5835dc483ff495",
+      "channel": "TIMI--NO.08",
+      "frames": 76,
       "captured_at": "2026-12-17T01:00:39.132242"
     }
   ]
