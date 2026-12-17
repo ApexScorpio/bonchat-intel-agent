@@ -1113,3 +1113,237 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fb44638342ee6d15f9ca78617836febe57385cec9841772052a976e81cf513fb.png)
 [Contexto 8](../../assets/originals/7b1a71be6ccfa54de356b83980f708e8b696ed09acbb7f4fc630fcb01f0b4282.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/8408cea8b1f7ea7850334a7082e7aed60f43afef4dc690d37c3420484f0c2791.png)
+
+```text
+Aam, [2026.12.16 20:58]
+[ Foto ]
+
+Patinhas, [2026.12.16 20:58]
+sim
+
+lucio, [2026.12.16 20:58]
+eu perciso tenho o meu carro avariado
+
+micaela jimenez, [2026.12.16 20:58]
+eu quero muito
+
+Andreza Nascimento, [2026.12.16 20:58]
+Vamos a isso
+
+Lisandrodasilva, [2026.12.16 20:58]
+boa noite pessoal
+
+Luísa Montenegro, [2026.12.16 20:59]
+boa noite
+
+Rutinha, [2026.12.16 20:59]
+vamos juntos
+
+Mariana Ferreira, [2026.12.16 20:59]
+Boa noite
+
+Sandra, [2026.12.16 20:59]
+olá boa noite
+
+Alessandro, [2026.12.16 20:59]
+bos noite
+
+Marcos, [2026.12.16 20:59]
+boa noite
+
+Aam, [2026.12.16 20:59]
+[ Foto ]
+
+Aam, [2026.12.16 20:59]
+Finalmente consegui trazer o meu amigo para o TIMI. Ele já tem o dispositivo T4 e já pode ganhar dinheiro no TIMI. Ainda melhor, também pode usufruir primeiro de 5 dias de rendimentos do dispositivo T5.
+
+Denis Cabral, [2026.12.16 20:59]
+sua arte sugere que o Theodore esteja com um pé em.cima da mesa. 🧐🧐🧐🤭🤷‍♂️
+
+Vargas, [2026.12.16 20:59]
+sim
+
+Filipe, [2026.12.16 20:59]
+boa noite
+
+Paula Ferreira, [2026.12.16 20:59]
+[ Foto ]
+
+Vargas, [2026.12.16 21:00]
+boa noite
+
+Elisângela Gonçalves, [2026.12.16 21:00]
+boa noite
+
+Maria, [2026.12.16 21:00]
+boa noite
+
+maria quintinhas, [2026.12.16 21:00]
+um bom carro quem não  gosta de por pedal a fundo
+
+Miguel, [2026.12.16 21:00]
+boa reunião hoje
+
+Ivanete, [2026.12.16 21:00]
+boa noite
+
+Zânia, [2026.12.16 21:00]
+boa noite
+
+maria quintinhas, [2026.12.16 21:00]
+🚗🚗🚗🚗
+
+Rosário Matoso, [2026.12.16 21:00]
+boa noite
+
+Theodore, [2026.12.16 21:00]
+Esta noite já não há reunião. Todos devem resumir bem a reunião do diretor-geral Jonathan e transmiti-la aos membros da equipa.
+
+Nataliya, [2026.12.16 21:00]
+sim
+
+Joana, [2026.12.16 21:00]
+presente
+
+Luiz, [2026.12.16 21:00]
+boa noite
+
+Lindsay Oliveira, [2026.12.16 21:00]
+Olá presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7b1a71be6ccfa54de356b83980f708e8b696ed09acbb7f4fc630fcb01f0b4282.png)
+[Contexto 2](../../assets/originals/accc8528e6a12be47649af37b0d26124b7b368cf7081f0f52631fd2359653079.png)
+[Contexto 3](../../assets/originals/7315282a77062400c21fdfb1ae9ed2d694f4dac2bb42ad46bc59a2f40b58343b.png)
+[Contexto 4](../../assets/originals/78a5ec9831b9c60b96bf7fd52de350f27da78cc80be8c48d3c69079bb7661bbc.png)
+[Contexto 5](../../assets/originals/01426aa0beac7d6b32f5571a62a7821a1b225d548c27022f507f4bc69b7a3bb3.png)
+[Contexto 6](../../assets/originals/3012b37a47c0c499328e19744966e957e29be5f90856932c9a0a045ae02adc7c.png)
+[Contexto 7](../../assets/originals/bd0c6e5fd31bbf2f2434ddfd6fe7df4d6437b67f8a426dc424c3a81c6cdfe07b.png)
+[Contexto 8](../../assets/originals/8408cea8b1f7ea7850334a7082e7aed60f43afef4dc690d37c3420484f0c2791.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/7d31192b3cbc5b9a9b86387edab6628442170c9f05f231829a289073f5506b23.png)
+
+```text
+isaias, [2026.12.16 20:56]
+certo
+
+Helio Meirim, [2026.12.16 20:57]
+ai simmmm
+
+Cabrita, [2026.12.16 20:57]
+excelente incentivo pra trabalhar mais ! 
+😉
+
+Patrícia, [2026.12.16 20:57]
+Sim
+
+Lamy, [2026.12.16 20:57]
+sim
+
+Welington, [2026.12.16 20:57]
+sim
+
+Michele, [2026.12.16 20:57]
+sim
+
+karen, [2026.12.16 20:57]
+Siim
+
+Aliona, [2026.12.16 20:57]
+Não Karen como eu sei temos com Theodore às 21h, temos todos às noites
+
+Hugo, [2026.12.16 20:57]
+sim
+
+Cristina, [2026.12.16 20:57]
+sim
+
+Patrícia, [2026.12.16 20:57]
+Tenho mesmo muita vontade de tentar.
+
+Oscar Miguel, [2026.12.16 20:57]
+obrigado
+
+ANGELINA GOMEZ, [2026.12.16 20:57]
+🙋🏻‍♀️
+
+Odália, [2026.12.16 20:57]
+Sim
+
+Alexandra Salvador, [2026.12.16 20:57]
+adorava
+
+Sanchez, [2026.12.16 20:57]
+Boa noite
+
+Paula Silva, [2026.12.16 20:57]
+vamos tentar Theodore
+
+Patrícia, [2026.12.16 20:57]
+Preciso de uma oportunidade.
+
+Lamy, [2026.12.16 20:57]
+vamos a isso
+
+António Matias, [2026.12.16 20:58]
+boa noite
+
+Lorenzo, [2026.12.16 20:58]
+sim
+
+Carlos, [2026.12.16 20:58]
+[ Foto ]
+
+Aam, [2026.12.16 20:58]
+[ Foto ]
+
+Aam, [2026.12.16 20:58]
+[ Foto ]
+
+Patinhas, [2026.12.16 20:58]
+sim
+
+lucio, [2026.12.16 20:58]
+eu perciso tenho o meu carro avariado
+
+micaela jimenez, [2026.12.16 20:58]
+eu quero muito
+
+Andreza Nascimento, [2026.12.16 20:58]
+Vamos a isso
+
+Lisandrodasilva, [2026.12.16 20:58]
+boa noite pessoal
+
+Luísa Montenegro, [2026.12.16 20:59]
+boa noite
+
+Rutinha, [2026.12.16 20:59]
+vamos juntos
+
+Mariana Ferreira, [2026.12.16 20:59]
+Boa noite
+
+Sandra, [2026.12.16 20:59]
+olá boa noite
+
+Alessandro, [2026.12.16 20:59]
+bos noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c2b1ec21e2adc67ae98c0ea51852d642bef9661f7549df1dfc4d343c254aac0.png)
+[Contexto 2](../../assets/originals/5d16fae3679d49303eb088189881029effa67e0e54bae7a4de40f0b7ba186435.png)
+[Contexto 3](../../assets/originals/db122762c0723435e7e1d7c799cb6ced2a5294be95a3bf05fb0f4a0bf93cf86d.png)
+[Contexto 4](../../assets/originals/618bcc01178b73ecac3d9e8f03251a89359358c53e642d2ef880b0dda63c83da.png)
+[Contexto 5](../../assets/originals/796cc8d4649eb647659fef2ad680af1bd9a2069809fe6d889fc363d60dc30853.png)
+[Contexto 6](../../assets/originals/64fd7ea55be7655308ad85f98228833396aeaf25b87f8e5145d766418bbd4687.png)
+[Contexto 7](../../assets/originals/3cfa92efb3b7aaacd62908febd9955232a31b0a61f3878116aaf8df5af02db74.png)
+[Contexto 8](../../assets/originals/7d31192b3cbc5b9a9b86387edab6628442170c9f05f231829a289073f5506b23.png)
+
