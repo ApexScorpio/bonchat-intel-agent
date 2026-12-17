@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T01:02:12.287568",
+  "at": "2026-12-17T01:07:33.435344",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-16",
@@ -7,8 +7,13 @@
   "channels": {
     "Grupo de Recompensas por Objetivos 1": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED"
+      "reason": "leitura nativa por lotes",
+      "read_complete": false,
+      "scan_key": "d5f73f8a2b7b27797035dd4ae68e020dad08a837c82e794bc56e9aa5a31d70be",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
@@ -28,12 +33,11 @@
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED"
+      "reason": "por ler"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": true,
@@ -122,26 +126,24 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "91a6d674f8e6f56d5780f048b341dff9c328f43651f425d172bfe74c3860540a",
     "ef2c3e6daac5c441d2b1ffc3c9d0a45f0946fbd43452317da059a521e25d80cb",
-    "878489374f1a1f7488098bccd88d215ae9e43c79e852657a8d1de7f2d05ee476",
-    "588fe8f5f5581686e4d48710218db63af8af3f31eb39cc435622def33396c06d",
-    "ea1cb0e7c8726ed606f556b3c8c3fbb27b81a1a01c5827304aab05aea29028b6"
+    "878489374f1a1f7488098bccd88d215ae9e43c79e852657a8d1de7f2d05ee476"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 91,
-    "native_copy_seconds": 156.292,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 1.307,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 3011.719,
-    "native_batch_elapsed_seconds": 2442.4,
-    "native_batch_views": 693,
-    "native_batch_messages": 1793
+    "elapsed_seconds": 13.859,
+    "native_batch_elapsed_seconds": 4.195,
+    "native_batch_views": 1,
+    "native_batch_messages": 2
   },
   "purpose": null,
   "scope_id": null,
@@ -1601,7 +1603,24 @@
       "channel": "Grupo de reuniões",
       "frames": 1,
       "captured_at": "2026-12-17T00:02:17.886511"
+    },
+    {
+      "scan_key": "588fe8f5f5581686e4d48710218db63af8af3f31eb39cc435622def33396c06d",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 4,
+      "captured_at": "2026-12-17T00:23:52.263849"
+    },
+    {
+      "scan_key": "ea1cb0e7c8726ed606f556b3c8c3fbb27b81a1a01c5827304aab05aea29028b6",
+      "channel": "TIMI--NO.08",
+      "frames": 11,
+      "captured_at": "2026-12-17T01:00:39.132242"
+    },
+    {
+      "scan_key": "d5f73f8a2b7b27797035dd4ae68e020dad08a837c82e794bc56e9aa5a31d70be",
+      "channel": "Grupo de Recompensas por Objetivos 1",
+      "frames": 1,
+      "captured_at": "2026-12-17T01:07:27.033660"
     }
-  ],
-  "latest_native_commit": "e9700be70ec33dfd827f57de769b5e8fbc7e8b89"
+  ]
 }
