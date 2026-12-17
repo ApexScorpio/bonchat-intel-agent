@@ -2867,3 +2867,260 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c4e4753bfd7ac4d389ffae1e7eb3b80a0717e294f58e710f252e041f8940fb60.png)
 [Contexto 8](../../assets/originals/7b063851bc3b2f7e8151256c7ffe904dfcc8cbba3626a38877ae74fa26e7ac2d.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/c6264e3dcfe874b9efe9ab9c327be0a4f9efefaac334405b0bcbea76153d9dd1.png)
+
+```text
+Costa, [2026.12.16 20:34]
+Espero ver, na reunião de fim de ano no final do mês, os nomes de mais parceiros excelentes, e também espero que em 2027 haja mais caras novas a subir ao palco que lhes pertence.
+
+Costa, [2026.12.16 20:35]
+Vamos juntos pôr um ponto final brilhante em 2026 e preparar-nos também para o desenvolvimento de 2027!
+Obrigado a todos!
+
+Theodore, [2026.12.16 20:39]
+Se eu conseguir ganhar o prémio anual de 400 mil dólares, estou disposto a reservar 200 mil dólares como benefício para a equipa, para partilhar esta conquista com todos! Espero que cada parceiro tenha objetivos claros e aja ativamente, para nos esforçarmos juntos, crescermos em conjunto e procurarmos alcançar melhores resultados!
+
+Daisy, [2026.12.16 20:40]
+Boa
+
+Theodore, [2026.12.16 20:40]
+[ Foto ]
+
+Diogo Castanheira, [2026.12.16 20:40]
+isso ...
+
+Cátia, [2026.12.16 20:40]
+obrigada
+
+Andreia Baron, [2026.12.16 20:40]
+Boa
+
+Osvaldo Neto, [2026.12.16 20:40]
+conta comigo Chefe
+
+Lisandrodasilva, [2026.12.16 20:40]
+boa
+
+Claudilene, [2026.12.16 20:40]
+Vai conseguir
+
+YARA VARELA, [2026.12.16 20:40]
+👏👏
+
+Dália Da Silva, [2026.12.16 20:40]
+vamos a luta
+
+Fernandes, [2026.12.16 20:40]
+boa ideia
+
+Abril, [2026.12.16 20:40]
+Boa
+
+Kethlen, [2026.12.16 20:40]
+Obrigado
+
+Vargas, [2026.12.16 20:40]
+boa noite
+
+AntonioBarreto, [2026.12.16 20:40]
+Obrigada
+
+costa, [2026.12.16 20:40]
+Perfeito
+
+Sara Santos, [2026.12.16 20:40]
+boa noite
+
+Sílvia Diogo, [2026.12.16 20:40]
+boa 💪💪💪💪👏👏👏
+
+correia, [2026.12.16 20:40]
+[ Foto ]
+
+Matilde, [2026.12.16 20:40]
+obrigada
+
+roxana montes, [2026.12.16 20:40]
+Obrigado
+
+Tatss, [2026.12.16 20:40]
+🤩🤩🤩
+
+maria quintinhas, [2026.12.16 20:40]
+obrigada
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 20:40]
+[ Foto ]
+
+Fernandes, [2026.12.16 20:41]
+bora bora
+
+Maria Anjos, [2026.12.16 20:41]
+boa, assim seja
+
+Sara Santos, [2026.12.16 20:41]
+perfeito
+
+karen, [2026.12.16 20:41]
+Ótimo
+
+Maria, [2026.12.16 20:41]
+Obrigado
+
+Joana, [2026.12.16 20:41]
+otima reuniao
+
+Natalya 🌺, [2026.12.16 20:41]
+Boa
+
+carla, [2026.12.16 20:41]
+Perfeito
+
+Micaela.Costa, [2026.12.16 20:41]
+boa!
+
+marinho, [2026.12.16 20:41]
+👍👍👍👍
+
+nunes, [2026.12.16 20:41]
+Obrigado
+
+Alexandra Salvador, [2026.12.16 20:41]
+conta comigo 💪💪
+
+Tatss, [2026.12.16 20:41]
+Obrigada
+
+Helio Meirim, [2026.12.16 20:41]
+perfeito
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7b063851bc3b2f7e8151256c7ffe904dfcc8cbba3626a38877ae74fa26e7ac2d.png)
+[Contexto 2](../../assets/originals/7de5d53defafc72b8b53d9787d2936db4e8b0e33ac37e88b287c98969ce08a97.png)
+[Contexto 3](../../assets/originals/a13999a4472b8cdee062f14c344ec950b071ed9e28b704325e1e366aa06c786e.png)
+[Contexto 4](../../assets/originals/d79a14096e24bb542a72e7bb05004d90ac6b467ef1bbcb55beb492bf1715a330.png)
+[Contexto 5](../../assets/originals/122eb42ac2bbc1a59a381527348c5326706e5c003140bfb6740c8147e2a11487.png)
+[Contexto 6](../../assets/originals/1d27374fe3b38fd5eadbd4aa66d0135bfd7410ecf11d3959852aebefb019df41.png)
+[Contexto 7](../../assets/originals/73e1b613c5d8a9e2df79d0d5673bbca9d6f895c6b53ab98f0a63f110cca70f02.png)
+[Contexto 8](../../assets/originals/c6264e3dcfe874b9efe9ab9c327be0a4f9efefaac334405b0bcbea76153d9dd1.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/d97710d87f99ca49274a3c8a1c52c2358f0f14269068aa8c552a01e70db91ec2.png)
+
+```text
+Costa, [2026.12.16 20:27]
+Vagas para as recompensas de fim de ano de 2026:
+Vamos realizar a avaliação anual.
+Melhor Gestor do Ano: 400000 USDT
+(número de vagas a definir)
+Prémio Anual de Melhor Proatividade: 20000 (3 pessoas)
+Prémio Anual de Melhor Equipa: 8000 (5 pessoas)
+Prémio Anual de Melhor Agente: 2000 (30 pessoas)
+Prémio Anual de Melhor Líder do MALL: 1000 (30 pessoas)
+
+Costa, [2026.12.16 20:27]
+Isto não é apenas uma recompensa, mas sim o reconhecimento do esforço, da dedicação e do contributo real de todos ao longo do último ano.
+
+Costa, [2026.12.16 20:28]
+A seguir, espero que cada gestor verifique cuidadosamente a sua equipa e identifique, até ao final do mês, as pessoas que verdadeiramente se dedicaram e agiram e que merecem reconhecimento.
+
+Costa, [2026.12.16 20:29]
+Não olhamos apenas para o nível de uma pessoa, nem apenas para o número de membros da equipa — mais importante ainda é o contributo que essa pessoa deu.
+
+Costa, [2026.12.16 20:30]
+Por exemplo:
+Participou ativamente na expansão do mercado e trouxe novos resultados de mercado para a TIMI?
+Formou cuidadosamente novos membros e ajudou os membros da equipa a crescer?
+Assumiu proativamente responsabilidades de gestão de equipa e ajudou a resolver problemas concretos?
+Tem boa capacidade de execução e consegue liderar a implementação das orientações de trabalho da empresa?
+Continua a contribuir no seu próprio posto de trabalho e criou valor para o desenvolvimento da equipa?
+
+Costa, [2026.12.16 20:30]
+Espero que os gestores não recomendem apenas as pessoas com resultados destacados na equipa, mas sim aqueles que estão verdadeiramente dispostos a dedicar-se, capazes de assumir responsabilidades e que merecem ser desenvolvidos a longo prazo.
+
+Costa, [2026.12.16 20:31]
+A empresa está também atualmente a preparar antecipadamente talentos para o desenvolvimento do próximo mercado, na esperança de descobrir mais parceiros excelentes com capacidade, capacidade de execução e potencial de gestão.
+
+Costa, [2026.12.16 20:31]
+Por isso, cada gestor deve organizar cuidadosamente a lista da equipa e recomendar os talentos excelentes.
+
+Costa, [2026.12.16 20:31]
+Caros parceiros, hoje faltam apenas cerca de 15 dias para o fim de 2026.
+
+Costa, [2026.12.16 20:31]
+Espero que todos levem a sério cada um dos próximos dias.
+Cada gestor, com base no desempenho real da sua equipa, organize cuidadosamente a lista de recomendação de talentos excelentes.
+
+Costa, [2026.12.16 20:32]
+Cada líder de equipa deve também mostrar à empresa a sua capacidade de execução, capacidade de gestão e contributo real.
+
+Costa, [2026.12.16 20:32]
+Cada parceiro comum tem igualmente a oportunidade de provar à equipa a sua capacidade através das suas próprias ações, resultados e crescimento.
+
+Costa, [2026.12.16 20:32]
+Não pensem que, por serem apenas parceiros comuns, não têm oportunidades; nem pensem que, por já serem agentes, podem deixar de progredir.
+
+Costa, [2026.12.16 20:32]
+A TIMI precisa de talentos em constante crescimento, de pessoas capazes de assumir responsabilidades, ajudar a equipa a desenvolver-se e criar valor para o mercado.
+
+Costa, [2026.12.16 20:32]
+Sempre acreditei que o desenvolvimento sustentável de um mercado não depende da força de uma só pessoa, mas sim de um grupo de pessoas dispostas a assumir responsabilidades e a crescer continuamente.
+
+Costa, [2026.12.16 20:33]
+As oportunidades são para quem está preparado, e as honras pertencem a quem verdadeiramente passa à ação!
+
+Costa, [2026.12.16 20:33]
+Ainda faltam 15 dias. Espero que cada gestor me faça recomendações com base no excelente desempenho de cada equipa.
+
+Costa, [2026.12.16 20:33]
+Cada líder de equipa e cada parceiro têm ainda 15 dias para mostrar o seu talento, para que a empresa e o vosso gestor vejam a vossa capacidade e o vosso empenho e façam a sua escolha.
+
+Costa, [2026.12.16 20:33]
+A TIMI é um palco que permite a todos mostrar capacidades, realizar o seu valor e desenvolver-se em conjunto. Todos têm oportunidade, mas as oportunidades conquistam-se com ação e resultados!
+
+Costa, [2026.12.16 20:34]
+Espero ver, na reunião de fim de ano no final do mês, os nomes de mais parceiros excelentes, e também espero que em 2027 haja mais caras novas a subir ao palco que lhes pertence.
+
+Costa, [2026.12.16 20:35]
+Vamos juntos pôr um ponto final brilhante em 2026 e preparar-nos também para o desenvolvimento de 2027!
+Obrigado a todos!
+
+Theodore, [2026.12.16 20:39]
+Se eu conseguir ganhar o prémio anual de 400 mil dólares, estou disposto a reservar 200 mil dólares como benefício para a equipa, para partilhar esta conquista com todos! Espero que cada parceiro tenha objetivos claros e aja ativamente, para nos esforçarmos juntos, crescermos em conjunto e procurarmos alcançar melhores resultados!
+
+Daisy, [2026.12.16 20:40]
+Boa
+
+Theodore, [2026.12.16 20:40]
+[ Foto ]
+
+Diogo Castanheira, [2026.12.16 20:40]
+isso ...
+
+Cátia, [2026.12.16 20:40]
+obrigada
+
+Andreia Baron, [2026.12.16 20:40]
+Boa
+
+Osvaldo Neto, [2026.12.16 20:40]
+conta comigo Chefe
+
+Lisandrodasilva, [2026.12.16 20:40]
+boa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c6264e3dcfe874b9efe9ab9c327be0a4f9efefaac334405b0bcbea76153d9dd1.png)
+[Contexto 2](../../assets/originals/f40432c2223f85600f4ccfe6deb5919f12ea917bc634b9259dde58d6af3b1d5e.png)
+[Contexto 3](../../assets/originals/1cb1d99aa861e21b874440cc712ac2dfa98b23645a3f56514e513692e672829a.png)
+[Contexto 4](../../assets/originals/fd6484d08b2981070762dc329ea9de4b67fabe61739fb9d806d41619e1e2ff13.png)
+[Contexto 5](../../assets/originals/565058046d264225dfa8e7f32cef61417da08ffe4ba488069a9ace18060bd670.png)
+[Contexto 6](../../assets/originals/f7baeb6a819417bf0aece74eb9093d0e616a84e4764fd72341dfdae0f8fbb606.png)
+[Contexto 7](../../assets/originals/5d4a0157ec5806c1f49a4024054796a044807b18cc26f01a6e3625b3d494fd67.png)
+[Contexto 8](../../assets/originals/d97710d87f99ca49274a3c8a1c52c2358f0f14269068aa8c552a01e70db91ec2.png)
+
