@@ -1954,3 +1954,186 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f0a5852658b597e00c5dd7e4e0d15664e1c60764edec98a9643b61e211110249.png)
 [Contexto 8](../../assets/originals/bb0c5cb7e7cd562fe510d1b0c9fb636e2647cd3c037c9ced55c96efc47e1786c.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/897da5f037b29f3bc70488720667add973c45f1871fb5cdd1cc7d62787ff3840.png)
+
+```text
+Regina Marcelo, [2026.12.16 20:46]
+[ Foto ]
+
+barata, [2026.12.16 20:46]
+Bravo
+
+Tania Martins, [2026.12.16 20:46]
+pena pelos parceiros não aproveitarem a oportunidade de ganhar 200$ em 15 dias se. fazer nada. 🙂 é esse o sentido da " sinto pena"
+
+Alexandra Salvador, [2026.12.16 20:46]
+[ Foto ]
+
+Isabel FN😍, [2026.12.16 20:46]
+Bravo
+
+Viorica, [2026.12.16 20:46]
+M.obrigada
+
+Angela Sousa, [2026.12.16 20:46]
+[ Foto ]
+
+Santiago, [2026.12.16 20:46]
+Dedicação, foco, resiliência, tudo conta na avaliação. Todos tiveram as mesmas oportunidades. Que sejam recompensados os que realmente merecem.
+
+Adriana Pereira, [2026.12.16 20:46]
+reunião boa
+
+Tiago, [2026.12.16 20:46]
+Temos de ajudar o Theodore a conseguir o prémio anual de 400 mil dólares.
+
+Ncono, [2026.12.16 20:46]
+A reunião foi muito boa
+
+Andrei Marjineanu, [2026.12.16 20:46]
+[ Foto ]
+
+Helio Meirim, [2026.12.16 20:46]
+animação totaaaalll
+
+Silvia Marjineanu, [2026.12.16 20:47]
+[ Foto ]
+
+igor nascimento, [2026.12.16 20:47]
+Ao rubrooo
+
+Maria, [2026.12.16 20:47]
+reunião top!
+
+CordeiroElizeu, [2026.12.16 20:47]
+[ Foto ]
+
+Mariana, [2026.12.16 20:47]
+muito bom boa reunião
+
+Edgar Afonso, [2026.12.16 20:47]
+vamos lá 🙏🙏💸💸💸
+
+Said Ali, [2026.12.16 20:47]
+Excelente reunião e iniciativa inspiradora ao premiar os nossos líderes e gestores, obrigada Jonathan 👌👏🙋🚴😊
+
+Odália, [2026.12.16 20:47]
+Gosto de falar com amigos iteresado
+
+Paula Silva, [2026.12.16 20:47]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 20:48]
+claro que sim 🙏🙏
+
+melo, [2026.12.16 20:48]
+Minha primeira semana na Timi ❤️
+
+maria quintinhas, [2026.12.16 20:48]
+theodore  é noso chef e noso amigo
+
+Xiomara, [2026.12.16 20:48]
+vamos, vamos
+
+nunes, [2026.12.16 20:48]
+Reunião top
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5656aec5d72358cd7ba405a5a483f5173ab093ee7fdae61254689bf629dfe081.png)
+[Contexto 2](../../assets/originals/41b2013da9078ce75079c95b9ace7953210525325d9304a1020084bc9b31244f.png)
+[Contexto 3](../../assets/originals/f93efa73b790ed04fca0f3c5cf6beeb196f298b20921bba9bfefcd16b8153a91.png)
+[Contexto 4](../../assets/originals/1775400b84846e24d2fdc11e7e58fcd3e47448fb19e53f747bbc4bbdb8815240.png)
+[Contexto 5](../../assets/originals/63aba22d5c54cffa48cc97e9bfc96b98452d8fe22fac0344e66dee013d29e0f6.png)
+[Contexto 6](../../assets/originals/b8335e79659a5929006f4cb4319514c22c3542163f47f732da98da78c77b006d.png)
+[Contexto 7](../../assets/originals/9eb2027bf5b1545ffc387c70050b3b0a7029cbe411d46f0be0d454c2e43cef6e.png)
+[Contexto 8](../../assets/originals/897da5f037b29f3bc70488720667add973c45f1871fb5cdd1cc7d62787ff3840.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/ba6daadb5d07e086242b4d223959e348b5cb785008d7e7fb70f6cfe1b6d9c44f.png)
+
+```text
+D. Reis, [2026.12.16 20:44]
+Vamos a isso
+
+nunes, [2026.12.16 20:44]
+Obrigado
+
+Ana Mar, [2026.12.16 20:44]
+obrigada
+
+Ion Ursu, [2026.12.16 20:44]
+Bora Patrão
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 20:45]
+Obrigado pela força Boss.
+
+Joao Ursu, [2026.12.16 20:45]
+top
+
+LenaMoreira, [2026.12.16 20:45]
+Obrigada
+
+MORETTO, [2026.12.16 20:45]
+Desta vez cheguei um poco depois mas deu pra pegar boa parte do Jhonatan falando
+
+Andrea Bispo, [2026.12.16 20:45]
+Se não conseguiram comprar este produto com benefícios, sinto pena por vocês.
+Pena?🤗
+
+Tania Martins, [2026.12.16 20:45]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.16 20:45]
+[ Foto ]
+
+Martim, [2026.12.16 20:45]
+Às vezes, uma palavra de incentivo pode mesmo dar a alguém a motivação outra vez.
+
+Lenia, [2026.12.16 20:45]
+excelente reunião ✨🤞🏼
+
+Elena Sirbu, [2026.12.16 20:45]
+[ Foto ]
+
+Carlos, [2026.12.16 20:45]
+Na verdade, gosto bastante de ver o pessoal a falar uns com os outros, em vez de haver só avisos e tarefas todos os dias.
+
+nunes, [2026.12.16 20:45]
+Excelente reunião
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 20:46]
+[ Foto ]
+
+Fátima, [2026.12.16 20:46]
+excelente a reunião
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 20:46]
+[ Foto ]
+
+Regina Marcelo, [2026.12.16 20:46]
+[ Foto ]
+
+barata, [2026.12.16 20:46]
+Bravo
+
+Tania Martins, [2026.12.16 20:46]
+pena pelos parceiros não aproveitarem a oportunidade de ganhar 200$ em 15 dias se. fazer nada. 🙂 é esse o sentido da " sinto pena"
+
+Alexandra Salvador, [2026.12.16 20:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/897da5f037b29f3bc70488720667add973c45f1871fb5cdd1cc7d62787ff3840.png)
+[Contexto 2](../../assets/originals/21aed82e92cfe6924ea190881876623fa982ec55f3a66d62a762aec00e05877e.png)
+[Contexto 3](../../assets/originals/89ff382e75b350e0d6624a2b899ce021444e762bfe25a353daa3ec125db41177.png)
+[Contexto 4](../../assets/originals/a1fe5739b74ec361074712dac70cab868665a5470f9350d324b31fe29849f851.png)
+[Contexto 5](../../assets/originals/a4d93b5b5dabc49c2e925f2bb66c9c91413f7d8d70c40e5d9b8d6e2dfba770c9.png)
+[Contexto 6](../../assets/originals/3f50b40b3e2f4c243f26fe4b6d58139e23a14624f465e99cd87f652c1c53de2e.png)
+[Contexto 7](../../assets/originals/2178b6ad6b1fd5fd0cc4dc0ae15d8e2a8dc3223c8c951258a0f726143a81a1f9.png)
+[Contexto 8](../../assets/originals/ba6daadb5d07e086242b4d223959e348b5cb785008d7e7fb70f6cfe1b6d9c44f.png)
+
