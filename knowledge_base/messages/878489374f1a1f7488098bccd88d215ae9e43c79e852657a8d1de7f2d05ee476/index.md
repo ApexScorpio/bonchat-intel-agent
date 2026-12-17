@@ -1347,3 +1347,255 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3cfa92efb3b7aaacd62908febd9955232a31b0a61f3878116aaf8df5af02db74.png)
 [Contexto 8](../../assets/originals/7d31192b3cbc5b9a9b86387edab6628442170c9f05f231829a289073f5506b23.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/cb95fc79be29cf79cd09de2e4722aceff8cd2608e775335fd76cd3616823bd96.png)
+
+```text
+Denis Cabral, [2026.12.16 20:56]
+🧐😬🤭😲🤣🤣🤣
+
+karen, [2026.12.16 20:56]
+Siiim
+
+Claudilene, [2026.12.16 20:56]
+Sim
+
+Jorgedias, [2026.12.16 20:56]
+boa noite
+
+Jorgedias, [2026.12.16 20:56]
+sim
+
+Nina, [2026.12.16 20:56]
+Sim
+
+micaela jimenez, [2026.12.16 20:56]
+simmm 😀
+
+lucio, [2026.12.16 20:56]
+sim
+
+Pardal, [2026.12.16 20:56]
+sim
+
+Gênero da Cruz, [2026.12.16 20:56]
+sim
+
+ANGELINA GOMEZ, [2026.12.16 20:56]
+🙋🏻‍♀️
+
+Sara Santos, [2026.12.16 20:56]
+sim
+
+Denis Cabral, [2026.12.16 20:56]
+gostaria muuuito!
+
+Andreia Baron, [2026.12.16 20:56]
+Sim
+
+Cleitin, [2026.12.16 20:56]
+sim
+
+jorge ssntos, [2026.12.16 20:56]
+boas
+
+Patrícia, [2026.12.16 20:56]
+Tenho muita vontade de tentar.
+
+Rutinha, [2026.12.16 20:56]
+sim muito
+
+rodrigo nascimento, [2026.12.16 20:56]
+sim
+
+Alexandre Souza - Brasil, [2026.12.16 20:56]
+sim
+
+Alis, [2026.12.16 20:56]
+🙏🙏🙏
+
+Ludmila, [2026.12.16 20:56]
+??????
+
+Patrícia, [2026.12.16 20:56]
+[ Foto ]
+
+jorge ssntos, [2026.12.16 20:56]
+sim
+
+Alexandra Salvador, [2026.12.16 20:56]
+gostaria muito
+
+Miguel, [2026.12.16 20:56]
+sim
+
+Odália, [2026.12.16 20:56]
+Gostaria
+
+Theodore, [2026.12.16 20:56]
+Há algum parceiro que queira tentar o telemóvel, o relógio ou o ouro? Seja o que for que queiras, vem ter comigo para definirmos um objetivo de desafio.
+
+Leonor, [2026.12.16 20:56]
+💪
+
+isaias, [2026.12.16 20:56]
+certo
+
+Helio Meirim, [2026.12.16 20:57]
+ai simmmm
+
+Cabrita, [2026.12.16 20:57]
+excelente incentivo pra trabalhar mais ! 
+😉
+
+Patrícia, [2026.12.16 20:57]
+Sim
+
+Lamy, [2026.12.16 20:57]
+sim
+
+Welington, [2026.12.16 20:57]
+sim
+
+Michele, [2026.12.16 20:57]
+sim
+
+karen, [2026.12.16 20:57]
+Siim
+
+Aliona, [2026.12.16 20:57]
+Não Karen como eu sei temos com Theodore às 21h, temos todos às noites
+
+Hugo, [2026.12.16 20:57]
+sim
+
+Cristina, [2026.12.16 20:57]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4b8573bafbb932ec262a7c81a59a3d491cf96e123bbfb93d05208a0ce935f2a7.png)
+[Contexto 2](../../assets/originals/7b9d075f2326ae6fc434bad3d13ae8e6684828feee6d9dfc3ff9d7009e41beb0.png)
+[Contexto 3](../../assets/originals/5519a7edab06d68ca88a591c59d8dc25c96879f403843dc25491ceb1a37bc507.png)
+[Contexto 4](../../assets/originals/84b115f31f84e0251696be5359c9c02d891b0196d7e530bf3a7300dd23c4eae6.png)
+[Contexto 5](../../assets/originals/fc6191ab73fff943563938f76af1644d50d2750d78e53b24114ad037eb4a071b.png)
+[Contexto 6](../../assets/originals/1c9b043391b31a903d80d36c7f0622e83f15e0cd6c2be4feb539ae1ffa55b19c.png)
+[Contexto 7](../../assets/originals/cd9c45bfa05019b98f7c1beb53d5bf6c3e4f361a2c56c6b980f6c56b3a964bd8.png)
+[Contexto 8](../../assets/originals/cb95fc79be29cf79cd09de2e4722aceff8cd2608e775335fd76cd3616823bd96.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/85be101296430b8f2e153b18a2eb997d56592b06d081abb5b49dc1f088bd5bbf.png)
+
+```text
+Richar, [2026.12.16 20:53]
+espectacular reunião
+
+Theodore, [2026.12.16 20:53]
+Não ponhas os pés em cima da mesa dos outros.😏
+
+Fatima Carvalho, [2026.12.16 20:53]
+[ Foto ]
+
+angelo, [2026.12.16 20:53]
+[ Foto ]
+
+Maczuel, [2026.12.16 20:54]
+😎
+
+Queieoz, [2026.12.16 20:54]
+Boa noite
+
+Queieoz, [2026.12.16 20:54]
+A todos
+
+pereiraI, [2026.12.16 20:54]
+oi
+
+Queieoz, [2026.12.16 20:54]
+A reunião hj foi boa
+
+Margarida, [2026.12.16 20:54]
+Boa reunião , excelente incentivo para acreditarmos mais em nós e que também podemos lá chegar 💪💪
+
+Aliona, [2026.12.16 20:54]
+Boa noite pessoal
+
+Rutinha, [2026.12.16 20:54]
+Boa noite
+
+Nina, [2026.12.16 20:54]
+Boa noite.
+
+maria quintinhas, [2026.12.16 20:55]
+eu a senti  no 08 e a mesma
+
+micaela jimenez, [2026.12.16 20:55]
+boa noite Timi
+
+Josephine Finney, [2026.12.16 20:55]
+Ver os outros a atingir os objetivos passo a passo deixa-me mesmo a pensar, porque no fundo todos queremos que a nossa vida melhore cada vez mais.
+
+rodrigues, [2026.12.16 20:55]
+Muito bom, boa noite!
+
+Jorgedias, [2026.12.16 20:55]
+O material da reunião do diretor-geral Jonathan já está pronto. Pedem-nos que o descarreguemos e guardemos já, que o passemos à equipa e que o estudemos bem, sobretudo as regras e as formas de recompensa, para depois pormos tudo em prática e ganharmos mais.
+
+Leonor, [2026.12.16 20:55]
+pessoal  não  vem formação  para não  dizerem boa noite  nem bom. dia  nada disso  possa
+
+Reginaldo, [2026.12.16 20:55]
+Boa noite
+
+Theodore, [2026.12.16 20:55]
+Há algum parceiro que queira tentar o grande prémio do carro?
+
+Theodore, [2026.12.16 20:56]
+[ Foto ]
+
+Denis Cabral, [2026.12.16 20:56]
+🧐😬🤭😲🤣🤣🤣
+
+karen, [2026.12.16 20:56]
+Siiim
+
+Claudilene, [2026.12.16 20:56]
+Sim
+
+Jorgedias, [2026.12.16 20:56]
+boa noite
+
+Jorgedias, [2026.12.16 20:56]
+sim
+
+Nina, [2026.12.16 20:56]
+Sim
+
+micaela jimenez, [2026.12.16 20:56]
+simmm 😀
+
+lucio, [2026.12.16 20:56]
+sim
+
+Pardal, [2026.12.16 20:56]
+sim
+
+Gênero da Cruz, [2026.12.16 20:56]
+sim
+
+ANGELINA GOMEZ, [2026.12.16 20:56]
+🙋🏻‍♀️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb95fc79be29cf79cd09de2e4722aceff8cd2608e775335fd76cd3616823bd96.png)
+[Contexto 2](../../assets/originals/30594cef4138ad006055e627bfb7ac5ad50c81f9c20d5e5e716512e2acd12bd6.png)
+[Contexto 3](../../assets/originals/0e370db21f5d2e4855a7e1cc7a171fd093b6dcc8a3cf2e9467658a25b685e272.png)
+[Contexto 4](../../assets/originals/b91058b1062c6618d5f0cc08947c5902fb752d1b84e27528665be12d9353ad96.png)
+[Contexto 5](../../assets/originals/0653d5e58b99cb7ed002f258d7b22e14e01bdd4f97b5e908fc329ee08cc0c72c.png)
+[Contexto 6](../../assets/originals/334460369b2021eec190b9a8437cc63ef58e0c025b9de680c95d0e04e9775f4b.png)
+[Contexto 7](../../assets/originals/02e7e15c0afb1819fe2b63752233450608c4dc8aa703ac37c5bd45e088599e1f.png)
+[Contexto 8](../../assets/originals/85be101296430b8f2e153b18a2eb997d56592b06d081abb5b49dc1f088bd5bbf.png)
+
