@@ -5077,3 +5077,209 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/956da416112baf965a9d51b95532a3cded83d6c862bf150aea28c6eb7b91fdb1.png)
 [Contexto 8](../../assets/originals/1ddba95e790aa30f2fc6b33dea784340be322d54b3798a94ab1cac78da643465.png)
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/975d5c8d1af7a3612dc80d16eec05006cac2bb2ffa0db7ede857f8c089e9c091.png)
+
+```text
+natalia, [2026.12.16 15:03]
+[ Foto ]
+
+natalia, [2026.12.16 15:03]
+Ontem conseguimos reunir grande parte da nossa equipa para um jantar muito especial, de partilha, alinhamento e planeamento dos próximos passos da TIMI. Foi um momento importante para fortalecer a equipa e traçar novas estratégias de crescimento.
+
+Já recebemos o reembolso do jantar! Quero agradecer ao Teodoro por todo o apoio, incentivo e confiança que tem depositado em mim e por contribuir para que eu possa crescer e evoluir cada dia mais.
+
+Deixo também o incentivo a todos: organizem os vossos jantares, reúnam as vossas equipas e criem estes momentos de união. São oportunidades importantes para fortalecer relações, partilhar ideias e crescer juntos!
+
+Um passo de cada vez, mas sempre em frente!
+
+ACAC, [2026.12.16 15:05]
+[ Foto ]
+
+ACAC, [2026.12.16 15:06]
+O meu amigo finalmente conseguiu juntar-se ao TIMI sem problemas e tornou-se parceiro TIMI. Ele também pode usufruir de 7 dias do dispositivo T6, que rende 121 USDT por dia.
+
+Sérgio, [2026.12.16 15:09]
+Se ficar abaixo de 30 pontos a imagem indica ainda que a empresa devolve a diferença do equipamento e termina a cooperação por isso os pontos não são um número pequeno que se possa ignorar todos devem conhecer seriamente as regras relevantes
+
+António, [2026.12.16 15:11]
+Assim parece que não prestar atenção à comunicação no dia a dia não participar em reuniões ou ignorar as formações pode afetar os pontos já acumulados realmente não se pode esperar até à avaliação para pensar nisso
+
+Carlinda, [2026.12.16 15:14]
+Assim parece que não prestar atenção à comunicação no dia a dia não participar em reuniões ou ignorar as formações pode afetar os pontos já acumulados realmente não se pode esperar até à avaliação para pensar nisso
+
+Maria, [2026.12.16 15:15]
+[ Foto ]
+
+Maria, [2026.12.16 15:16]
+Olá a todos, sou a Maria. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+joceliatimi, [2026.12.16 15:17]
+[ Foto ]
+
+edmar, [2026.12.16 15:18]
+boa tarde galera timi!!
+
+Meury, [2026.12.16 15:18]
+bom dia com alegria
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ddba95e790aa30f2fc6b33dea784340be322d54b3798a94ab1cac78da643465.png)
+[Contexto 2](../../assets/originals/edaec2d3a72d52a7a7d0b00794957383f14ffc2288e2c45c8b64727e7432f73f.png)
+[Contexto 3](../../assets/originals/b453cb85c99560e6c0a1f57979f0024198ca01652a87f038f54f09f0daf60cbc.png)
+[Contexto 4](../../assets/originals/ec3b5863129befce059615b4cb82ace4268bb7b01fd3d433375f0e2e6e5b5261.png)
+[Contexto 5](../../assets/originals/6413c177350cee539692ede74460b8a8f4673f63c649038b9d5521786415e3bb.png)
+[Contexto 6](../../assets/originals/dcc210e1c90187eaef21de3bbc94e0c5765875ac7adcf520c07ecac6b5313c86.png)
+[Contexto 7](../../assets/originals/0075ab918ceee31bf5dab39e7fc39e510895969d8c100233f051a06b51758395.png)
+[Contexto 8](../../assets/originals/975d5c8d1af7a3612dc80d16eec05006cac2bb2ffa0db7ede857f8c089e9c091.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/8ef764b2b77fc5c7eede77281f73c2ade6c5557685086b32de4bf18e759820da.png)
+
+```text
+Ângelo, [2026.12.16 14:56]
+[ Foto ]
+
+Ângelo, [2026.12.16 14:56]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI--NO.08, [2026.12.16 14:58]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.16 15:00]
+[ Vídeo ]
+
+ACAC, [2026.12.16 15:01]
+[ Foto ]
+
+António, [2026.12.16 15:01]
+Então se os pontos nunca atingirem o exigido isso vai afetar a proporção de rendimento correspondente aos nossos equipamentos
+
+Luerne, [2026.12.16 15:02]
+Boa tarde.
+
+ACAC, [2026.12.16 15:03]
+Olá a todos, sou a ACAC. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+natalia, [2026.12.16 15:03]
+[ Foto ]
+
+natalia, [2026.12.16 15:03]
+Ontem conseguimos reunir grande parte da nossa equipa para um jantar muito especial, de partilha, alinhamento e planeamento dos próximos passos da TIMI. Foi um momento importante para fortalecer a equipa e traçar novas estratégias de crescimento.
+
+Já recebemos o reembolso do jantar! Quero agradecer ao Teodoro por todo o apoio, incentivo e confiança que tem depositado em mim e por contribuir para que eu possa crescer e evoluir cada dia mais.
+
+Deixo também o incentivo a todos: organizem os vossos jantares, reúnam as vossas equipas e criem estes momentos de união. São oportunidades importantes para fortalecer relações, partilhar ideias e crescer juntos!
+
+Um passo de cada vez, mas sempre em frente!
+
+ACAC, [2026.12.16 15:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/975d5c8d1af7a3612dc80d16eec05006cac2bb2ffa0db7ede857f8c089e9c091.png)
+[Contexto 2](../../assets/originals/314636bf6637ef77cacc832089d2ba88f950dfeef19c5bcd50ee3d8e6e68aec8.png)
+[Contexto 3](../../assets/originals/5a158400fc05f3d8df624523310ddad662e242748d27a5d387de347c99bda7de.png)
+[Contexto 4](../../assets/originals/3943c1949df70d9a9e18d76571afb31493de6631c0f3a3d4e850490e78c2c468.png)
+[Contexto 5](../../assets/originals/fd9b9585962e81f45f1f81fd35aae34c9f05a5e2d1dc7aeef821dfaa3e011fda.png)
+[Contexto 6](../../assets/originals/bef46c0b122c76e00d4517b15e276a61d3dd43763d711e03e265b483d262e119.png)
+[Contexto 7](../../assets/originals/c44edfe89c9de1063a055ae0bfde2d8651fcc5663cab98af78b4874c94613dd0.png)
+[Contexto 8](../../assets/originals/8ef764b2b77fc5c7eede77281f73c2ade6c5557685086b32de4bf18e759820da.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/3d7bdfaaf137d9b1c918816cbf36957dba85696264bbfd9afcb4164de8d2cd5a.png)
+
+```text
+António Gomes, [2026.12.16 14:47]
+1400 USDT para o equipamento T5
+
+Santos, [2026.12.16 14:47]
+T5
+
+António Gomes, [2026.12.16 14:47]
+1400 USDT para o equipamento T5
+
+Jesuine, [2026.12.16 14:47]
+1400 USDT
+
+Santos, [2026.12.16 14:47]
+Obrigada pela informação
+
+Santos, [2026.12.16 14:48]
+Muito obrigado pela informação
+
+António Gomes, [2026.12.16 14:48]
+🔥
+
+SiriusBar, [2026.12.16 14:50]
+[ Foto ]
+
+SiriusBar, [2026.12.16 14:50]
+A não esquecer.. reunião com o diretor geral Jonathan, hoje às 20h.
+
+Elyud, [2026.12.16 14:51]
+Boa tarde a todos! Alguém sabe me dizer, depois de fazer o levantamento, quanto tempo demora para o valor chegar a minha conta?(usei a binance)
+
+Carlinda, [2026.12.16 14:51]
+Por exemplo mais de 5 dias sem usar a ferramenta de comunicação pode custar de 5 a 10 pontos mais de 48 horas sem responder às mensagens do gestor também pode custar de 5 a 10 pontos além disso não participar em formações ou não promover o negócio também pode custar pontos
+
+Jesuine, [2026.12.16 14:51]
+Mais de 72 horas
+
+SiriusBar, [2026.12.16 14:52]
+O tempo estimado são 72h..
+
+Henry, [2026.12.16 14:52]
+Boa tarde Equipa Timi. Alguém aqui utiliza o kraken? Obrigada pessoal
+
+Graciano, [2026.12.16 14:53]
+Sāo contados 72 horas que são 3 dias úteis
+
+Sérgio, [2026.12.16 14:55]
+E também o equipamento de bicicletas partilhadas não ativado 3 a 5 vezes seguidas pode custar de 3 a 10 pontos contactar outros parceiros sem autorização do gestor também pode custar de 5 a 10 pontos por isso é preciso conhecer bem os requisitos de gestão
+
+Ângelo, [2026.12.16 14:56]
+[ Foto ]
+
+Ângelo, [2026.12.16 14:56]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI--NO.08, [2026.12.16 14:58]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7455b6c549c8f0ace4a9a0a1540e9656f83fdc3885e57818dc7df35ee05958bf.png)
+[Contexto 2](../../assets/originals/2c21e28b1b8015b7ad0eef1630e4960f57844d4762671872bc507d57d940cfe1.png)
+[Contexto 3](../../assets/originals/12e24f190f1fa4865d110f357be26b7060b4ff559a64a60683478fba86f0a382.png)
+[Contexto 4](../../assets/originals/a33d537a6e07e7e8a10c0715378dd6f10dcbcb8f4e3d589feb078947d0f99d4c.png)
+[Contexto 5](../../assets/originals/01e59493e48eedb605b0a6d17d822aa2bbb009b35b864c7ca2106de886ca9897.png)
+[Contexto 6](../../assets/originals/616529484e8c2e750786ea9cb2ff5f9df343ab1d1db3b3557bc3b431fa7983f6.png)
+[Contexto 7](../../assets/originals/ff4d18bfc0799cae364e92a8645f7c0641d75c30787be94b18e6fee89ca13396.png)
+[Contexto 8](../../assets/originals/3d7bdfaaf137d9b1c918816cbf36957dba85696264bbfd9afcb4164de8d2cd5a.png)
+
