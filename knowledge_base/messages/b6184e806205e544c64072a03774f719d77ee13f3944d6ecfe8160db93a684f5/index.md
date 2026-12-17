@@ -369,3 +369,252 @@ A maioria dos parceiros tem o seu próprio emprego e, contando apenas com os ren
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/acb5ed16748041bcb644d622f64df775cafc64aa0a9c09181fc8e58a20f8761f.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/42a826f940deda79a6f1a94019690c7287e3286fb53a64fd10bd0b1e56e18fb4.png)
+
+```text
+João Victor, [2026.12.16 18:48]
+boa tarde a todos!!!!
+
+TIMI, [2026.12.16 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.16 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.16 18:49]
+🔥🔥🔥Os parceiros que tratarem da adesão à equipa presencialmente no Centro de Experiência TIMI podem ainda participar na atividade de abrir envelopes vermelhos para ganhar dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência, para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+Nini, [2026.12.16 18:49]
+.
+
+André, [2026.12.16 18:50]
+estou presente
+
+marcinha do litoral sp, [2026.12.16 18:50]
+presente
+
+Stephanie, [2026.12.16 18:51]
+boa tarde
+
+Flavia, [2026.12.16 18:51]
+Presente
+
+Carlinda, [2026.12.16 18:52]
+Já chegámos todos mas a reunião do Jonathan só começa às oito
+
+Carlinda, [2026.12.16 18:52]
+[ Foto ]
+
+Man, [2026.12.16 18:52]
+Boa tarde
+
+Micaela Meireles, [2026.12.16 18:52]
+podes usar o teu cartão de crédito
+
+Vailavai, [2026.12.16 18:52]
+Instala o OKX que é muito bom se quizeres eu mando te o convite e registas te.
+
+carlos, [2026.12.16 18:53]
+Olá a todos! 👋😊
+Sou o Carlos 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+💵 Bónus de recompensa: 50 USDT
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30+30+30=90
+
+Agradeço especialmente ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Sérgio, [2026.12.16 18:55]
+👏🏻👏🏻
+
+Ricardo, [2026.12.16 18:55]
+👏👏👏
+
+TIMI, [2026.12.16 18:59]
+Caros parceiros, boa noite a todos!
+
+TIMI, [2026.12.16 19:00]
+Agora, peço a todos que reflitam primeiro sobre uma questão.
+
+TIMI, [2026.12.16 19:00]
+Quanto tempo precisarias de trabalhar para ganhar 4.700 dólares?
+
+TIMI, [2026.12.16 19:00]
+Uma semana, um mês, dois meses, vários meses ou até meio ano?
+
+TIMI, [2026.12.16 19:01]
+Todos podem refletir seriamente sobre esta questão e, tendo em conta os rendimentos do vosso trabalho atual, pensar quanto tempo e esforço precisam de dedicar para conseguir juntar este montante.
+
+TIMI, [2026.12.16 19:02]
+A maioria dos parceiros tem o seu próprio emprego e, contando apenas com os rendimentos de um trabalho normal, em condições habituais, poderá precisar de dois a três meses para ganhar 4.700 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/acb5ed16748041bcb644d622f64df775cafc64aa0a9c09181fc8e58a20f8761f.png)
+[Contexto 2](../../assets/originals/2659bbb7966d1ce63f2064d3925d4400eac6b851d80f36b458afbee4b1f3726a.png)
+[Contexto 3](../../assets/originals/a44d9064325cd5282052bb3aeaac9f4d9627147b25054ff64da960513436db33.png)
+[Contexto 4](../../assets/originals/a8f3b8f9f4f77646a29d1ffaa349d8b7c20d452a5db9802015e612007e2ee2c6.png)
+[Contexto 5](../../assets/originals/9e9fa322b4c91eb39d4995b9baeb9905f0f824757a2bdff7c1616191a9d1307e.png)
+[Contexto 6](../../assets/originals/431b8e65cc0a8cb9482ccc2a1cefa2d77b37741b631b37bcd8c3d26829a622cb.png)
+[Contexto 7](../../assets/originals/fdf286e4e88e70a927202cd3916788b057b09fe14cb6cd8de7bb5c6268d0273a.png)
+[Contexto 8](../../assets/originals/42a826f940deda79a6f1a94019690c7287e3286fb53a64fd10bd0b1e56e18fb4.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/6757c3aa619ddf268224802c32e71806d730046db4ab303d5de5202a1000ace4.png)
+
+```text
+Andre, [2026.12.16 18:39]
+Olá a todos, eu sou André 
+
+Recrutei com sucesso o 5.º membro e fui promovido a Elite S!!
+Recebi 500$ pela promoção ! 
+Agradeço ao meu convidante e gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Daniel, [2026.12.16 18:40]
+[ Foto ]
+
+Daniel, [2026.12.16 18:42]
+Finalmente consegui trazer o meu amigo para o TIMI. Agora ele também já tem o dispositivo T4 e pode gerar rendimentos no TIMI. Ainda melhor, também pode receber primeiro 5 dias de rendimentos do dispositivo T5.
+
+Jesuine, [2026.12.16 18:42]
+Parabéns pela tua promoção a agente de nível S 👏🏻👏🏻
+
+Daniel, [2026.12.16 18:43]
+[ Foto ]
+
+Nadisonc7, [2026.12.16 18:44]
+boa tarde
+
+Nadisonc7, [2026.12.16 18:44]
+boa tarde
+
+fernando mota, [2026.12.16 18:44]
+👏
+
+TIMI--NO.08, [2026.12.16 18:46]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.16 18:46]
+🎉🎉🎉 Parabéns ao Isac por ter ajudado o seu subordinado Valtemi a ser promovido a S Elite!
+
+💰 Obteve com sucesso 200 USDT de recompensa Elite por formação de equipa! 💰
+
+Daniel, [2026.12.16 18:47]
+Olá a todos, sou o Daniel. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Vailavai, [2026.12.16 18:48]
+E tambem tem a opessão wathsp.amim tb nao conseguia o cod de verificacao e pedi no wtsp e resolveu logo
+
+João Victor, [2026.12.16 18:48]
+boa tarde a todos!!!!
+
+TIMI, [2026.12.16 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.16 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.16 18:49]
+🔥🔥🔥Os parceiros que tratarem da adesão à equipa presencialmente no Centro de Experiência TIMI podem ainda participar na atividade de abrir envelopes vermelhos para ganhar dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência, para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+Nini, [2026.12.16 18:49]
+.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42a826f940deda79a6f1a94019690c7287e3286fb53a64fd10bd0b1e56e18fb4.png)
+[Contexto 2](../../assets/originals/a50707d1a3779d3da8e90e0bd470552600570d719df433b32560560ae1383461.png)
+[Contexto 3](../../assets/originals/862a16a0b25cc6b0bad002600b31c5e5dfec36d02de51191c66dc8b30b4bc892.png)
+[Contexto 4](../../assets/originals/2e345392410c89308d8ab776a5e5cd6afbb286825c5c35bc3ee7e1858bbc474d.png)
+[Contexto 5](../../assets/originals/f0a43e1d90be3efd66477a89c3c5ce7b9e7ecea2331481d6e9d7e9500c07e11c.png)
+[Contexto 6](../../assets/originals/db4b7eef513ebd338743ed29e6903b7dd7db3435b6ae52c839a76bc861bd2eae.png)
+[Contexto 7](../../assets/originals/054bc3bdbea9188980568231499df1a3075d772d8f87180eab19db3c338023ac.png)
+[Contexto 8](../../assets/originals/6757c3aa619ddf268224802c32e71806d730046db4ab303d5de5202a1000ace4.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/d25fea4abb0badadb7a605792aef2f1fe2a0f557068ac75b6304366861e8f748.png)
+
+```text
+Diana, [2026.12.16 18:25]
+Já recebi a recompensa da comissão de convite, obrigado ao meu gestor. O meu colega também conseguiu juntar-se ao TIMI com sucesso, tornou-se parceiro TIMI e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6. O mais importante é que os rendimentos do dispositivo T6 durante estes 7 dias não são nada de pouco. 😊👍
+
+TIMI, [2026.12.16 18:26]
+[ Vídeo ]
+
+marie pierre, [2026.12.16 18:29]
+Bonsoir à tous
+
+Diana, [2026.12.16 18:30]
+[ Foto ]
+
+TIMI, [2026.12.16 18:30]
+[ Vídeo ]
+
+TIMI, [2026.12.16 18:30]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Diana, [2026.12.16 18:31]
+Olá a todos, sou a Diana. Acabei de convidar 1 colega para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu colega recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Sérgio, [2026.12.16 18:38]
+[ Foto ]
+
+Vítor, [2026.12.16 18:38]
+Olá boa noite a todos
+
+Andre, [2026.12.16 18:39]
+[ Foto ]
+
+Andre, [2026.12.16 18:39]
+Olá a todos, eu sou André 
+
+Recrutei com sucesso o 5.º membro e fui promovido a Elite S!!
+Recebi 500$ pela promoção ! 
+Agradeço ao meu convidante e gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Daniel, [2026.12.16 18:40]
+[ Foto ]
+
+Daniel, [2026.12.16 18:42]
+Finalmente consegui trazer o meu amigo para o TIMI. Agora ele também já tem o dispositivo T4 e pode gerar rendimentos no TIMI. Ainda melhor, também pode receber primeiro 5 dias de rendimentos do dispositivo T5.
+
+Jesuine, [2026.12.16 18:42]
+Parabéns pela tua promoção a agente de nível S 👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6757c3aa619ddf268224802c32e71806d730046db4ab303d5de5202a1000ace4.png)
+[Contexto 2](../../assets/originals/5093120c2407374b161c0cdbdca88b59b0a3955930fa5f8d0abf6a55a2d54236.png)
+[Contexto 3](../../assets/originals/d294057d8b6691424f98d060171ff48051452464fc5344f72254c409d95218c3.png)
+[Contexto 4](../../assets/originals/8fe91ea2fea745a9e6cb2d6256358c91e8d5b32c8e2658c10a3b93ceccd84443.png)
+[Contexto 5](../../assets/originals/77d5351bcbec1f7febc8594042a48d38c47996ac938b8e7551469a8e99df3e4f.png)
+[Contexto 6](../../assets/originals/81da077055429e3fb68f87330fd5233d229415247b699172b42d047cfa679a90.png)
+[Contexto 7](../../assets/originals/e2724cf12378902e7f1f9435dffeae6b07cd42b435d3ab86a0b044fb00f283a1.png)
+[Contexto 8](../../assets/originals/d25fea4abb0badadb7a605792aef2f1fe2a0f557068ac75b6304366861e8f748.png)
+
