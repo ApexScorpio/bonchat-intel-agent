@@ -1662,3 +1662,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3789fc0237936ba3c242ed62c2aeea43f4579f300b338a6d0d8c1500ccdc6a39.png)
 [Contexto 8](../../assets/originals/e13d171a6719ca88523f555e52a09c95a38c655ed60797f2b8f139edcb652d95.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/b561f2a0a90a132c0e3dc1ed0b43de7dd6459430f653c5a5fb4bc18bcb06f731.png)
+
+```text
+Domingos Sardinha, [2026.12.16 20:00]
+boa noite presente
+
+ana, [2026.12.16 20:00]
+Boa noite
+
+Humberto Apolinario, [2026.12.16 20:00]
+boa noite
+
+marcinha do litoral sp, [2026.12.16 20:00]
+[ Foto ]
+
+Débora, [2026.12.16 20:00]
+[ Foto ]
+
+Baptista, [2026.12.16 20:00]
+Presente
+
+Abílio, [2026.12.16 20:00]
+vamos evitar mensagens sem importância
+
+Wilson, [2026.12.16 20:00]
+Presente
+
+Sandy, [2026.12.16 20:00]
+Presente
+
+Gil, [2026.12.16 20:00]
+boa noite
+
+Raiane Schlickmann, [2026.12.16 20:00]
+[ Foto ]
+
+Brice Cunha, [2026.12.16 20:00]
+Presente
+
+Psilva, [2026.12.16 20:00]
+boa noite
+
+Anaisa Clementina, [2026.12.16 20:00]
+[ Foto ]
+
+Thiago, [2026.12.16 20:00]
+Boa tarde
+
+Franco, [2026.12.16 20:00]
+pronto para reunião
+
+Sanhudo, [2026.12.16 20:00]
+Boa noite a todos
+
+maria quintinhas, [2026.12.16 20:00]
+.
+
+Adinilson Oliveira, [2026.12.16 20:00]
+presente
+
+Patricia, [2026.12.16 20:00]
+presente
+
+Miguel, [2026.12.16 20:00]
+presente
+
+Almeida, [2026.12.16 20:00]
+Presente
+
+Figueiredo, [2026.12.16 20:00]
+presente
+
+yvann, [2026.12.16 20:00]
+👍
+
+jhordan, [2026.12.16 20:00]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e13d171a6719ca88523f555e52a09c95a38c655ed60797f2b8f139edcb652d95.png)
+[Contexto 2](../../assets/originals/d08d3b26e6098509ff15b48ee6451279d1b0b9d7bb310320006fac4c5e30a7ff.png)
+[Contexto 3](../../assets/originals/53e10da2aab5b37a1dd25c049da3e1d4b939db5eed85c02dc83871dd006623b4.png)
+[Contexto 4](../../assets/originals/9bcf67205ff1c6eb5e2896dd582fdfdc090dbdf9dc23fcc8d3c615f3a86cea87.png)
+[Contexto 5](../../assets/originals/256f73af47eb6aee17363041b6cd6897c31f02c366f084898c5804596661ffdb.png)
+[Contexto 6](../../assets/originals/eb59c74671c4892225b4b6a8b897c3524de6487d623bb111053d710f43da1d6d.png)
+[Contexto 7](../../assets/originals/4857e552cd0dc9d92dfc062983d106dd357a8a89b83549f6b6abafab9a7bf8ba.png)
+[Contexto 8](../../assets/originals/b561f2a0a90a132c0e3dc1ed0b43de7dd6459430f653c5a5fb4bc18bcb06f731.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/006201836bbb64ed693c077f5e0b29ca99a8a3d2f3a2cb61052b33b8c6d8589e.png)
+
+```text
+Alessandra, [2026.12.16 20:00]
+[ Foto ]
+
+sofia, [2026.12.16 20:00]
+boa noite
+
+Pedro, [2026.12.16 20:00]
+Ola
+
+Sara, [2026.12.16 20:00]
+Boa noite
+
+bryan, [2026.12.16 20:00]
+[ Foto ]
+
+jhordan, [2026.12.16 20:00]
+Presente
+
+jaine Mendes, [2026.12.16 20:00]
+presente
+
+Marcos, [2026.12.16 20:00]
+boa noite
+
+NunoF, [2026.12.16 20:00]
+Boa noite
+
+Olivier, [2026.12.16 20:00]
+[ Foto ]
+
+Pozzobom, [2026.12.16 20:00]
+Boa noite
+
+Figueiredo, [2026.12.16 20:00]
+mais uma reunião
+
+Sandra de Sá Pereira, [2026.12.16 20:00]
+[ Foto ]
+
+silva, [2026.12.16 20:00]
+boa noite colegas Timi
+
+Furtado, [2026.12.16 20:00]
+Presente. Boa noite
+
+Jorgedias, [2026.12.16 20:00]
+boa noite
+
+David Lopes, [2026.12.16 20:00]
+boa noite gente boa
+
+Maria Ferreira, [2026.12.16 20:00]
+Presente.
+
+filipe, [2026.12.16 20:00]
+presente
+
+Ludmila, [2026.12.16 20:00]
+Presente
+
+Anabela Pires, [2026.12.16 20:00]
+[ Foto ]
+
+Domingos Sardinha, [2026.12.16 20:00]
+boa noite presente
+
+ana, [2026.12.16 20:00]
+Boa noite
+
+Humberto Apolinario, [2026.12.16 20:00]
+boa noite
+
+marcinha do litoral sp, [2026.12.16 20:00]
+[ Foto ]
+
+Débora, [2026.12.16 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/71d11e8a6ad0d950c2230889be8c31f73ef89fd80347df9cda0d5352dec73c9b.png)
+[Contexto 2](../../assets/originals/f054c047d7e9745cb893ef8b928f932e433f805cdd50512b50f6238d3ebdd8c2.png)
+[Contexto 3](../../assets/originals/aef9dbc02b03b8db8c3d4229fc7cedafa0a0e4238c5de13140a63200ee460a2f.png)
+[Contexto 4](../../assets/originals/5fc161ab0afd75afbaa7d97f0e512fd26b50ad03e9a9ed393bd084837a781544.png)
+[Contexto 5](../../assets/originals/a517c9eeb545db2038436850b280162b6be32da0191899cfdd7322362456b33e.png)
+[Contexto 6](../../assets/originals/a4062e46cfc0c2287661a67fae64ed446aec21a3ffad95d87ca9f804d5e57caa.png)
+[Contexto 7](../../assets/originals/a2dd9ce60698c64812ed532d633482cc946a9c555f977080bdab98ffbad213e5.png)
+[Contexto 8](../../assets/originals/006201836bbb64ed693c077f5e0b29ca99a8a3d2f3a2cb61052b33b8c6d8589e.png)
+
