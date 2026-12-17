@@ -6342,3 +6342,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/969ccf201597131c54d1f216c857f8d4a341dda9284dbec294f742e00d4c1f82.png)
 [Contexto 8](../../assets/originals/221585de93273f38889b59d50c3e35ce42347275e2332f1747a751cd034d142d.png)
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/d1f86b9b427826994c461310a8251716226d287f0a497f7d40d5cd347e2ffd64.png)
+
+```text
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+bastos, [2026.12.15 22:58]
+[ Vídeo ]
+
+Theodore, [2026.12.15 23:57]
+[ Foto ]
+
+Theodore, [2026.12.15 23:57]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Theodore, [2026.12.15 23:58]
+[ Vídeo ]
+
+Theodore, [2026.12.15 23:58]
+[ Vídeo ]
+
+Theodore, [2026.12.15 23:58]
+Boa notícia! Já está disponível o bónus de Natal por tempo limitado! 🎄
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima.
+Por exemplo: comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente, informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Theodore, [2026.12.15 23:59]
+📢 Aviso importante de reunião TIMI
+
+Hora: 16 de dezembro (quarta-feira), às 20h00, hora de Portugal
+Formato: reunião online (TIMI-NO.08)
+Moderador: diretor-geral Jonathan
+
+Esta reunião é muito importante. Durante a reunião haverá sorteio de prémios em USDT.
+
+Pedimos a todos os parceiros que organizem o tempo com antecedência e informem os membros da equipa, para garantir que a informação chega a cada parceiro.
+
+De acordo com o regulamento de gestão da empresa, os parceiros que faltarem à reunião sem justificação terão 10 a 20 pontos de crédito deduzidos.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, contactem-me com antecedência.
+
+Costa, [2026.12.16 10:09]
+[ Foto ]
+
+Costa, [2026.12.16 10:09]
+Mais um levantamento bem sucedido 💪
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 10:12]
+Olá pessoal. Estou a acompanhar toda a informação do grupo e aprendo.
+Desejo óptimo dia.
+
+flavio, [2026.12.16 10:14]
+bom dia
+
+Nezinho_fonseca, [2026.12.16 10:19]
+Já saiu código ?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/221585de93273f38889b59d50c3e35ce42347275e2332f1747a751cd034d142d.png)
+[Contexto 2](../../assets/originals/30adb48a82e07cfcebd4a3815347cfdf76f0d3648af91c1dddb2e50d8e4e798e.png)
+[Contexto 3](../../assets/originals/f0c4bb8bbb8750642c1e865c3b7c817e8abced648e426dc6c96080050adb3dbf.png)
+[Contexto 4](../../assets/originals/bb66c05264f0393a55ad66619ca4b6045441579ef5528f3c55fa18ffe3f89d41.png)
+[Contexto 5](../../assets/originals/ebf2949108bc909fe6348c3426194263302bc896ba74ad36bc1ac98ef3f9e430.png)
+[Contexto 6](../../assets/originals/ac97f029b851fb2c5b134718b3611e79b03a0b95aa22bdb4e13b3c417d6f9591.png)
+[Contexto 7](../../assets/originals/716c76339363ba65cbde576caf8ae80250c0722ba444a06fda56de3781733561.png)
+[Contexto 8](../../assets/originals/d1f86b9b427826994c461310a8251716226d287f0a497f7d40d5cd347e2ffd64.png)
+
