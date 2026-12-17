@@ -553,3 +553,250 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/39ce2e4dae7d2b415013ac439d44f362ae99cb2fbd3833c94414adf55f6e836c.png)
 [Contexto 8](../../assets/originals/d61be77324f905328baec20255bd3d344038ab029b7aea31e20c9d81120d2a30.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/8d1b8baef2066a48afb5b7e59080593b9912c3d7bbdf2b0db1db53f709cb2d48.png)
+
+```text
+Santiago, [2026.12.16 11:37]
+[ Foto ]
+
+Santiago, [2026.12.16 11:37]
+Bom dia, mais um levantamento com sucesso.
+
+Ian, [2026.12.16 12:41]
+Olá a todos! Sou a Ian.
+
+Hoje consegui ajudar o membro da minha equipa, Alisson, a alcançar o nível de Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+
+Ludovino, [2026.12.16 13:41]
+[ Foto ]
+
+Ludovino, [2026.12.16 13:41]
+[ Foto ]
+
+Ludovino, [2026.12.16 13:41]
+Mais um levantamento com Sucesso
+
+Rosi Soares, [2026.12.16 15:50]
+Olá a todos, sou a Rosi.
+Hoje ajudei com sucesso a Mariana, membro da minha subequipa, a ser promovida a Elite S!
+💰 Recebi com sucesso um prémio de equipa de elite de 100 USDT! 💰
+
+Miguel Dias, [2026.12.16 15:55]
+[ Arquivo : 20261216_124715.jpg ]
+
+Miguel Dias, [2026.12.16 15:55]
+[ Arquivo : 20261216_124746.jpg ]
+
+TIMI, [2026.12.16 15:58]
+[ Foto ]
+
+TIMI, [2026.12.16 15:58]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9c4b5de77c27172a8576c40fd189d75bcc58f9f1c548435bbd71714b796e0e52.png)
+[Contexto 2](../../assets/originals/e6461731be861a1925be36235c5c6de55f661b6c987600bcb0b232adb02bcea2.png)
+[Contexto 3](../../assets/originals/2ead0c2e4c9f680f3fc4287476f55651ed721e26e7569f9423fd76ff51068281.png)
+[Contexto 4](../../assets/originals/1470d363efb87ada8c0ca4544ba7ec92c173e0e1ebf42d2888301d1b9f5d462d.png)
+[Contexto 5](../../assets/originals/8ef0d17e8720a6b1de0001563ff3c878c4e0d02ad8d65badfd76e962196adaeb.png)
+[Contexto 6](../../assets/originals/fad8bf180342efea96f1b330bafe7a2e996c1e6aef46208d3d489a0c8c6b3fca.png)
+[Contexto 7](../../assets/originals/08969766ccc900a7554939f69bedac11b535c96f9af15889e7efc9be0d37498d.png)
+[Contexto 8](../../assets/originals/8d1b8baef2066a48afb5b7e59080593b9912c3d7bbdf2b0db1db53f709cb2d48.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/339a4f42e9f05b0c86af2cde75d3d9b76e7ebb6ca327c62725a21701afe5f615.png)
+
+```text
+Sandoval.meo@gmail.com, [2026.12.16 09:39]
+📢 Aviso importante de reunião TIMI
+
+Hora: 16 de dezembro (quarta-feira), às 20h00, hora de Portugal
+Formato: reunião online (TIMI-NO.08)
+Moderador: diretor-geral Jonathan
+
+Esta reunião é muito importante. Durante a reunião haverá sorteio de prémios em USDT.
+
+Pedimos a todos os parceiros que organizem o tempo com antecedência e informem os membros da equipa, para garantir que a informação chega a cada parceiro.
+
+De acordo com o regulamento de gestão da empresa, os parceiros que faltarem à reunião sem justificação terão 10 a 20 pontos de crédito deduzidos.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, contactem com antecedência Alexey.
+
+Caso contrário, perderão 10 a 20 pontos
+
+Fernando, [2026.12.16 09:40]
+Parabéns!!!! Mais um membro da equipa subindo a agente. Essa família só cresce 😎😃💪💪👏👏👏👏
+
+Alberto, [2026.12.16 09:41]
+obrigado Fernando🙏❤️
+
+Adriano Alves, [2026.12.16 10:21]
+obrigado! junior
+
+Lielson Lima, [2026.12.16 10:37]
+Bom dia
+
+FabioPires, [2026.12.16 10:50]
+Bom dia
+
+António Gomes, [2026.12.16 10:54]
+[ Foto ]
+
+Adelaida, [2026.12.16 11:08]
+Olá a todos! Sou a Adelaida.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Santos, [2026.12.16 11:20]
+Olá a todos! Sou a Bruno.
+
+Hoje, consegui ajudar o meu colega de equipa Adelaida a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Santiago, [2026.12.16 11:37]
+[ Foto ]
+
+Santiago, [2026.12.16 11:37]
+[ Foto ]
+
+Santiago, [2026.12.16 11:37]
+Bom dia, mais um levantamento com sucesso.
+
+Ian, [2026.12.16 12:41]
+Olá a todos! Sou a Ian.
+
+Hoje consegui ajudar o membro da minha equipa, Alisson, a alcançar o nível de Agente Júnior S Elite!
+
+💰 Recebi com sucesso uma recompensa de 100 USDT pela formação da equipa S Elite! 💰
+
+Ludovino, [2026.12.16 13:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ccf7caafe6cbac04cf5d1e5fc71a421a493555f5170d27938a5e09de95881a82.png)
+[Contexto 2](../../assets/originals/37ff67c5083252f1f384f6c73161325c882dcde7750f88c60d1a2b4e708fa862.png)
+[Contexto 3](../../assets/originals/248b8fe193475a4633071600ca9b306ab6736103c02c64181f0228f0dacb73c4.png)
+[Contexto 4](../../assets/originals/1383b9c8e5bb4390842796287d04380546bc69db33d8aac7f55be84c917526b1.png)
+[Contexto 5](../../assets/originals/d915e787a269141b1ec77769546b2800c8060b89d91470024321e4e656c7da0e.png)
+[Contexto 6](../../assets/originals/435b7c838fd34cbcbafeb810e97c103b1e3c26eab7d9f2ebcf19e0b533af0ff0.png)
+[Contexto 7](../../assets/originals/93081a5ecfa8d8abdc45e96524e9081adbfdb8cf6ba7a190031cd87785189132.png)
+[Contexto 8](../../assets/originals/339a4f42e9f05b0c86af2cde75d3d9b76e7ebb6ca327c62725a21701afe5f615.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/b777cb83d40421434c351345280dc274f50eab72e0dae61d51dd04666f05e0db.png)
+
+```text
+João Dias, [2026.12.15 23:33]
+[ Foto ]
+
+João Dias, [2026.12.15 23:33]
+Obrigado TIMI 
+Obrigado Alexey 😊💪
+
+Kelly Melo, [2026.12.16 00:01]
+Olá a todos, sou a Kelly.
+
+Hoje recrutei com sucesso o 5.º membro e subi a SS Elite!
+
+Já recebi 1000 USDT da recompensa do plano de crescimento SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa pela promoção a agente e a recompensa de equipa SS Elite.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigada ao meu convidador Wesley e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Ricardo, [2026.12.16 00:24]
+👏👏👏
+
+Wesley, [2026.12.16 00:35]
+👏👏👏👏👏
+
+Wesley, [2026.12.16 00:36]
+[ Foto ]
+
+Kelly Melo, [2026.12.16 00:45]
+Deus é bom o tempo todo o tempo todo Deus é bom
+
+Kelly Melo, [2026.12.16 00:45]
+🙏🏼🙏🏼
+
+Ricardo, [2026.12.16 02:58]
+🙏
+
+Reginaldo Junior, [2026.12.16 02:58]
+parabéns Adriano
+
+Alberto, [2026.12.16 08:05]
+[ Foto ]
+
+Sandoval.meo@gmail.com, [2026.12.16 09:39]
+📢 Aviso importante de reunião TIMI
+
+Hora: 16 de dezembro (quarta-feira), às 20h00, hora de Portugal
+Formato: reunião online (TIMI-NO.08)
+Moderador: diretor-geral Jonathan
+
+Esta reunião é muito importante. Durante a reunião haverá sorteio de prémios em USDT.
+
+Pedimos a todos os parceiros que organizem o tempo com antecedência e informem os membros da equipa, para garantir que a informação chega a cada parceiro.
+
+De acordo com o regulamento de gestão da empresa, os parceiros que faltarem à reunião sem justificação terão 10 a 20 pontos de crédito deduzidos.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, contactem com antecedência Alexey.
+
+Caso contrário, perderão 10 a 20 pontos
+
+Fernando, [2026.12.16 09:40]
+Parabéns!!!! Mais um membro da equipa subindo a agente. Essa família só cresce 😎😃💪💪👏👏👏👏
+
+Alberto, [2026.12.16 09:41]
+obrigado Fernando🙏❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bdd98741567a165fb7ec52ed3e74e91a06a3a486cfc271029b09c8bf7c1a70fb.png)
+[Contexto 2](../../assets/originals/3c020cf4e2809a5a0aa06ff673c3106f91241378e4db3e0b7bae45ca9577444b.png)
+[Contexto 3](../../assets/originals/13d68e1b43b2138994620824e8e52fad2a5c1ad99b6f6f156c35fe59390a5f00.png)
+[Contexto 4](../../assets/originals/c8457a510b4c39262a46e29cdec44f9fce305882630251d337aa5ef27d2b859f.png)
+[Contexto 5](../../assets/originals/53fa586884aede432946d6ea62f7cebeede2979ab05e61d19d87abb8ac454ebc.png)
+[Contexto 6](../../assets/originals/2d6f8318dc247b526e3c0e8ead614cf29f18137ecb2f67ff69d0559580bf8866.png)
+[Contexto 7](../../assets/originals/33af4f433ba773e84b641de1ae907365255ed084ca76bfcb99b31659fb7d5088.png)
+[Contexto 8](../../assets/originals/b777cb83d40421434c351345280dc274f50eab72e0dae61d51dd04666f05e0db.png)
+
