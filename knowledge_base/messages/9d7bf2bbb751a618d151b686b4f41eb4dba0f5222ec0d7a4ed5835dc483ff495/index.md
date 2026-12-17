@@ -943,3 +943,150 @@ Qual é o código mano
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/bece887cbd78728a736c8e12e65d84cca2e9e04f6ee11b79042a9b3d36973d67.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/1b183e0d39b8619fc82b649bebb0467374c651ed229e25ecdbf8b4a3c1bb8baa.png)
+
+```text
+Manuel, [2026.12.16 17:23]
+Recentemente reparei que alguns parceiros L1 ainda não sabem gerir bem a sua equipa como é que os devemos ajudar
+
+Graciano, [2026.12.16 17:24]
+Ok está bem entendí
+
+TIMI, [2026.12.16 17:24]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:24]
+🎉🎉Parabéns ao Diogo pela promoção a SS Elite!
+💰 Obteve com sucesso 1000 USDT de recompensa Elite por formação de equipa! 💰
+
+Jesuine, [2026.12.16 17:25]
+Podemos primeiro perceber que dificuldades estão a enfrentar e depois partilhar a nossa experiência
+
+Ângelo, [2026.12.16 17:28]
+Isto também é o foco do plano de apoio às equipas Elite S e Elite SS não é só a promoção individual mas também ajudar os membros subordinados a crescer
+
+Ângelo, [2026.12.16 17:29]
+[ Foto ]
+
+Manuel, [2026.12.16 17:31]
+Então também é preciso ajudar os membros L1 diretamente recrutados a atingir a meta de equipa de cinco pessoas
+
+Edgar, [2026.12.16 17:32]
+eu entrei sexta feira para a TIMI,e quero muito conseguir atingir as cinco pessoas
+
+Carlinda, [2026.12.16 17:33]
+Desde que te esforces acredito que vais conseguir concluir
+
+Jesuine, [2026.12.16 17:34]
+Exatamente só quando eles conhecerem bem as regras e dominarem o método é que conseguem desenvolverse de forma independente aos poucos
+
+Edgar, [2026.12.16 17:35]
+eu sei e hei-de comseguir
+
+Ricardo, [2026.12.16 17:35]
+eu comecei ontem na TIMI e vou conseguir atingir as 5 pessoas para que a nossa família seja cada vez maior
+
+Carlos, [2026.12.16 17:36]
+[ Foto ]
+
+Ângelo, [2026.12.16 17:37]
+Soube que o Elite S recebe um bónus de apoio de 200 USDT por cada membro L1 diretamente recrutado que cumpra os requisitos e conclua a meta
+
+Carlos, [2026.12.16 17:37]
+A comissão de convite e a comissão extra de 50% já foram creditadas. Agradeço ao TIMI e também ao meu gestor. O meu amigo também já recebeu o dispositivo T5 para gerar rendimentos no TIMI, e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Carlos, [2026.12.16 17:38]
+[ Foto ]
+
+Cosme, [2026.12.16 17:39]
+Olá boa tarde 
+Qual é o código mano
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bece887cbd78728a736c8e12e65d84cca2e9e04f6ee11b79042a9b3d36973d67.png)
+[Contexto 2](../../assets/originals/3ba8dd1f138135be74259334396c20840d7146941ec909f4ddddf7f7ca562608.png)
+[Contexto 3](../../assets/originals/144c21041e2aac0b7f2e0db424ac38e21179544a868dbc0f56d3dc2a153e8dde.png)
+[Contexto 4](../../assets/originals/a6d99c16a46930abf784d93e5f0494b4ed5160823cf1ae03d3199b2a664c5d1a.png)
+[Contexto 5](../../assets/originals/78cffd7176eb06a6c077bbe1c21b051933ab105c1e0cd0fbd69d30f1010e23b0.png)
+[Contexto 6](../../assets/originals/4bf33a63119727c447b35d298762162e4ebcf107e569600cb75ab0137dde7875.png)
+[Contexto 7](../../assets/originals/d002222b164c243306a7fd5345fa4d2859fc7475a777bec0471cb461c172268d.png)
+[Contexto 8](../../assets/originals/1b183e0d39b8619fc82b649bebb0467374c651ed229e25ecdbf8b4a3c1bb8baa.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/269b2bb2535186ff2dc8627a91bbe4190c21d2f50ab04c5269e26bb37937c5f9.png)
+
+```text
+Sérgio, [2026.12.16 17:15]
+[ Foto ]
+
+Sérgio, [2026.12.16 17:15]
+Escolhe continuar e tenta
+
+Graciano, [2026.12.16 17:16]
+Esse cobra taxa, e a opção Sepa não, será que já não é possível fazer transferência?
+É tambem na opção de Levantamento já não aparece nenhuma opção, mudou mesmo muita coisa
+
+Sérgio, [2026.12.16 17:17]
+Em que país estás
+
+Graciano, [2026.12.16 17:18]
+Portugal
+
+Pri, [2026.12.16 17:18]
+[ Foto ]
+
+arycm, [2026.12.16 17:19]
+🥳🥳🥳
+
+Pri, [2026.12.16 17:19]
+[ Foto ]
+
+Pri, [2026.12.16 17:19]
+obrigada James e TIMI pelo reembolso do jantar de ontem!
+
+Sérgio, [2026.12.16 17:21]
+Depois da reformulação da Binance só se pode escolher esta opção
+
+Gustavo Loureiro, [2026.12.16 17:22]
+Carol eu não sei o que se passa com o meu OKX que manda um código para validar e nunca aparece esse código estou a usar a Binance e esta um absurdo de caro para levantar o valor
+
+Amandinha, [2026.12.16 17:22]
+o código chega no e-mail, ou via sms.
+
+TIMI, [2026.12.16 17:23]
+[ Vídeo ]
+
+Manuel, [2026.12.16 17:23]
+Recentemente reparei que alguns parceiros L1 ainda não sabem gerir bem a sua equipa como é que os devemos ajudar
+
+Graciano, [2026.12.16 17:24]
+Ok está bem entendí
+
+TIMI, [2026.12.16 17:24]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:24]
+🎉🎉Parabéns ao Diogo pela promoção a SS Elite!
+💰 Obteve com sucesso 1000 USDT de recompensa Elite por formação de equipa! 💰
+
+Jesuine, [2026.12.16 17:25]
+Podemos primeiro perceber que dificuldades estão a enfrentar e depois partilhar a nossa experiência
+
+Ângelo, [2026.12.16 17:28]
+Isto também é o foco do plano de apoio às equipas Elite S e Elite SS não é só a promoção individual mas também ajudar os membros subordinados a crescer
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b183e0d39b8619fc82b649bebb0467374c651ed229e25ecdbf8b4a3c1bb8baa.png)
+[Contexto 2](../../assets/originals/0b9986381547afe33f4de2346743cb1ee7a98aafffcb4823c9966ea77f140d23.png)
+[Contexto 3](../../assets/originals/8be267f5e452a46a91429d02526f8626e71ad870da8f938de33bb274e07952c2.png)
+[Contexto 4](../../assets/originals/4dfa35506cb8c14eb51fd63d4f43b8713c77822a13c2618beb67bf23b0b885b6.png)
+[Contexto 5](../../assets/originals/81a95afd2f4596edd626b29c7fe95ddea76a54843e46e3859aae2e8fd288891d.png)
+[Contexto 6](../../assets/originals/602db497732e72d6fc6fdba5c87cbf9fb572f917776d8262422e38aa59b78921.png)
+[Contexto 7](../../assets/originals/fe71706a631ed07b577f05b726380ca8956e882ff4821e8fc754694809da8480.png)
+[Contexto 8](../../assets/originals/269b2bb2535186ff2dc8627a91bbe4190c21d2f50ab04c5269e26bb37937c5f9.png)
+
