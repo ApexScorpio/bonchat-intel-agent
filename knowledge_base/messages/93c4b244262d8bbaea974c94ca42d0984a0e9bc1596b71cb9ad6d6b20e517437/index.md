@@ -3199,3 +3199,305 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d70d9d4b4c07a0945cd993f83fb12137b8a26bb70341bcd11fb9c3f1ca64e47c.png)
 [Contexto 8](../../assets/originals/f7d7147789ee05830e48f434973013e65ac7dbfafc9304286101851dcaa1fb30.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/99c312d6b108e0230abfbc4001c9d714c9fd93cd39701caf98308b1a61d6d0a4.png)
+
+```text
+Olga, [2026.12.16 16:12]
+sim
+
+Geovanna, [2026.12.16 16:12]
+Sim
+
+juh, [2026.12.16 16:12]
+o melhor seria convidar para conhecer
+
+Carlos Sampaio, [2026.12.16 16:12]
+Já apresentaria a campanha
+
+Iolanda Gomes, [2026.12.16 16:12]
+sim
+
+Braz, [2026.12.16 16:12]
+claro
+
+ARL &ALA&JP, [2026.12.16 16:12]
+não. 
+quero apresentar-lhe a TIMI MALL
+
+Leonardo, [2026.12.16 16:12]
+Claro
+
+Omar, [2026.12.16 16:12]
+Claro
+
+João silva, [2026.12.16 16:12]
+sim
+
+Beatriz, [2026.12.16 16:12]
+Claro que sim
+
+maria neves, [2026.12.16 16:12]
+Sim
+
+Castro, [2026.12.16 16:12]
+sim
+
+Ly Viegas, [2026.12.16 16:12]
+sim
+
+Iulian ghet, [2026.12.16 16:12]
+sim
+
+nunes, [2026.12.16 16:12]
+Sim
+
+Tay, [2026.12.16 16:12]
+Claramente
+
+Djeka, [2026.12.16 16:12]
+Sim
+
+Edgar, [2026.12.16 16:12]
+sim
+
+Casto, [2026.12.16 16:12]
+sim
+
+Denis Cabral, [2026.12.16 16:12]
+Primeiro os benefícios da campanha
+
+Jean Farias, [2026.12.16 16:12]
+sim
+
+Simoes1974, [2026.12.16 16:12]
+Sim
+
+Almeida, [2026.12.16 16:12]
+SIM
+
+Luiza, [2026.12.16 16:12]
+sim
+
+Cristian, [2026.12.16 16:12]
+sim
+
+Nini, [2026.12.16 16:12]
+primeiro apresentar os benefícios e depois levar a loja
+
+Paulo Gabriel, [2026.12.16 16:12]
+Claramente que sim
+
+Azorianguy, [2026.12.16 16:12]
+sim
+
+Gil Guimarães, [2026.12.16 16:12]
+Claro
+
+Calebe, [2026.12.16 16:12]
+sim
+
+Raposo, [2026.12.16 16:12]
+sim
+
+Alisson Glauco, [2026.12.16 16:12]
+sim
+
+djalo1, [2026.12.16 16:12]
+sim
+
+klifton, [2026.12.16 16:12]
+sim
+
+Célia, [2026.12.16 16:12]
+sim
+
+Fabíola Mourão, [2026.12.16 16:12]
+Onde moramos ainda não existe loja parceira
+
+marylene, [2026.12.16 16:12]
+sim
+
+leandra, [2026.12.16 16:12]
+sim
+
+Brito, [2026.12.16 16:12]
+As lojas físicas ficam muito longe da nossa área de residência, por isso terei que falar diretamente e mostrar os resultados
+
+timiser, [2026.12.16 16:12]
+sim
+
+Ediney007, [2026.12.16 16:12]
+sim
+
+10494, [2026.12.16 16:12]
+sim
+
+Bruno, [2026.12.16 16:12]
+Sim
+
+malu, [2026.12.16 16:12]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f7d7147789ee05830e48f434973013e65ac7dbfafc9304286101851dcaa1fb30.png)
+[Contexto 2](../../assets/originals/fbdc79a14f9442178d366010b5a62dcfc92fe74c02f81027780af89b2869d408.png)
+[Contexto 3](../../assets/originals/c08697b300784e39140b25c19472e423bb7520443bfce2fd948e5a88dabb7e75.png)
+[Contexto 4](../../assets/originals/f3c8f506f4b13b25402bd9e60ac7b99e188439d9ded46a2081ac2fc9ab8d04f7.png)
+[Contexto 5](../../assets/originals/3f6fe093f15793c37c1d61dc232160e97bffd02103d0b030832051235dfa87ce.png)
+[Contexto 6](../../assets/originals/97aebbcbfac77b40afc5585b729ee38a30ed80964abd50460e96d6d46c792deb.png)
+[Contexto 7](../../assets/originals/d9967a392088e6d5b0cb780cd621256bf2f69f9dc902890325e54d8982b2d568.png)
+[Contexto 8](../../assets/originals/99c312d6b108e0230abfbc4001c9d714c9fd93cd39701caf98308b1a61d6d0a4.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/373edb4511a7a7c4129251b31178ab240f3525e121168fb6f1f3d4685f0e9fc7.png)
+
+```text
+Erick Ferreira - Brasil 🇧🇷, [2026.12.16 16:12]
+não conseguimos. ainda não temos loja perto
+
+Marta, [2026.12.16 16:12]
+Sim
+
+mazoni, [2026.12.16 16:12]
+Sim
+
+Ângelo, [2026.12.16 16:12]
+Sim
+
+Pedro Tiago, [2026.12.16 16:12]
+apresentar na loja 😉
+
+Ray, [2026.12.16 16:12]
+apresentar primeiro e depois complementar na loja parceira
+
+Alda, [2026.12.16 16:12]
+Sim
+
+Alessandra, [2026.12.16 16:12]
+Simm
+
+Luziene Araújo, [2026.12.16 16:12]
+beleza
+
+Barbosa, [2026.12.16 16:12]
+Sim
+
+Jessica, [2026.12.16 16:12]
+sim
+
+Iolanda V., [2026.12.16 16:12]
+os
+ doisl
+
+Claudinho, [2026.12.16 16:12]
+Certamente. Seria muito melhor
+
+steve, [2026.12.16 16:12]
+SIM
+
+Santos, [2026.12.16 16:12]
+sim
+
+Carol, [2026.12.16 16:12]
+Parece me o mais correto, sim
+
+Costa, [2026.12.16 16:12]
+sim
+
+Niacol, [2026.12.16 16:12]
+Sim
+
+Mel07, [2026.12.16 16:12]
+sim
+
+Paulinha, [2026.12.16 16:12]
+sim
+
+Ferr.:, [2026.12.16 16:12]
+Sim
+
+Daya, [2026.12.16 16:12]
+claro
+
+alan, [2026.12.16 16:12]
+sim
+
+Rafa, [2026.12.16 16:12]
+claro
+
+kruz, [2026.12.16 16:12]
+sim claro
+
+larissa, [2026.12.16 16:12]
+certo
+
+Joyce, [2026.12.16 16:12]
+Sim
+
+Rozelia, [2026.12.16 16:12]
+sim
+
+Manuel 👑, [2026.12.16 16:12]
+eu claro que Faso
+
+ingred, [2026.12.16 16:12]
+Sim
+
+Gia ❤️🎶💚🎶❤️, [2026.12.16 16:12]
+com certeza
+
+Jadhy, [2026.12.16 16:12]
+sim
+
+nathy, [2026.12.16 16:12]
+sim
+
+Cido, [2026.12.16 16:12]
+sim
+
+Olga, [2026.12.16 16:12]
+sim
+
+Geovanna, [2026.12.16 16:12]
+Sim
+
+juh, [2026.12.16 16:12]
+o melhor seria convidar para conhecer
+
+Carlos Sampaio, [2026.12.16 16:12]
+Já apresentaria a campanha
+
+Iolanda Gomes, [2026.12.16 16:12]
+sim
+
+Braz, [2026.12.16 16:12]
+claro
+
+ARL &ALA&JP, [2026.12.16 16:12]
+não. 
+quero apresentar-lhe a TIMI MALL
+
+Leonardo, [2026.12.16 16:12]
+Claro
+
+Omar, [2026.12.16 16:12]
+Claro
+
+João silva, [2026.12.16 16:12]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/99c312d6b108e0230abfbc4001c9d714c9fd93cd39701caf98308b1a61d6d0a4.png)
+[Contexto 2](../../assets/originals/4877f3f5fbcbb8bc2d1879b701421f9ea02c90140e99328de2c9296053843e28.png)
+[Contexto 3](../../assets/originals/71219df1fbe3f164b26512713367ea50f28ab74e4d788b635cf2afd9e08dddbd.png)
+[Contexto 4](../../assets/originals/3c9772532a7e227aa83cd9755ff27cc35968ee99f605226659f164d62c32c3e7.png)
+[Contexto 5](../../assets/originals/1455159473fb8fd53d98de492b51fad0645d50d7591f3bcb8e75c3273e79f892.png)
+[Contexto 6](../../assets/originals/bc4e88b2913255255168491f65cebab4a4c34bf5f520b624f63ae3811525f889.png)
+[Contexto 7](../../assets/originals/0a47d1f0ebbaa099ab1f37f7fdfacd4822eedc1c8be33a9d4e8afd35ee6e6d9f.png)
+[Contexto 8](../../assets/originals/373edb4511a7a7c4129251b31178ab240f3525e121168fb6f1f3d4685f0e9fc7.png)
+
