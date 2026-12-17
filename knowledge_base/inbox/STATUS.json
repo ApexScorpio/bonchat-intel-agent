@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T01:17:45.561211",
+  "at": "2026-12-17T01:18:32.530412",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-16",
@@ -160,18 +160,13 @@
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "scan_key": "ea1cb0e7c8726ed606f556b3c8c3fbb27b81a1a01c5827304aab05aea29028b6",
-      "frames": 11,
-      "native_blocks": 2,
+      "scan_key": "62d4e8921dd2e40f96084604c142a9b27874e47506050e795f91894bbe8e6840",
+      "frames": 9,
+      "native_blocks": 3,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_VISIBLE_SELECTION_INCOMPLETE",
-      "draft_exported": true,
-      "native_published": true,
-      "archive": "knowledge_base/messages/ea1cb0e7c8726ed606f556b3c8c3fbb27b81a1a01c5827304aab05aea29028b6/index.md",
-      "remote_commit": "e9700be70ec33dfd827f57de769b5e8fbc7e8b89",
       "native_message_copy_complete": false,
       "normal_message_copy_complete": false
     }
@@ -193,14 +188,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 19,
-    "native_copy_seconds": 28.826,
+    "native_copy_calls": 20,
+    "native_copy_seconds": 29.656,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 625.984,
-    "native_batch_elapsed_seconds": 348.596,
-    "native_batch_views": 110,
-    "native_batch_messages": 222
+    "elapsed_seconds": 672.953,
+    "native_batch_elapsed_seconds": 351.272,
+    "native_batch_views": 111,
+    "native_batch_messages": 229
   },
   "purpose": null,
   "scope_id": null,
@@ -1671,6 +1666,12 @@
       "scan_key": "ea1cb0e7c8726ed606f556b3c8c3fbb27b81a1a01c5827304aab05aea29028b6",
       "channel": "TIMI--NO.08",
       "frames": 11,
+      "captured_at": "2026-12-17T01:00:39.132242"
+    },
+    {
+      "scan_key": "62d4e8921dd2e40f96084604c142a9b27874e47506050e795f91894bbe8e6840",
+      "channel": "TIMI--NO.08",
+      "frames": 9,
       "captured_at": "2026-12-17T01:00:39.132242"
     }
   ],
