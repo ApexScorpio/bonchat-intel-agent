@@ -847,3 +847,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8589b756690cc4c20c94e1f57ed6580099ae8489335c8bf150a76cbe4a35ea94.png)
 [Contexto 8](../../assets/originals/eeb28f2888624172c72bf431ff3f20984d3aa30b54ff949256a94a1a615256e1.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/76cdd0531496bb67089b5d76c49dd7ec41cf4c8fd2cf5cad825543903ad4aa2a.png)
+
+```text
+Carlos, [2026.12.16 17:36]
+[ Foto ]
+
+Ângelo, [2026.12.16 17:37]
+Soube que o Elite S recebe um bónus de apoio de 200 USDT por cada membro L1 diretamente recrutado que cumpra os requisitos e conclua a meta
+
+Carlos, [2026.12.16 17:37]
+A comissão de convite e a comissão extra de 50% já foram creditadas. Agradeço ao TIMI e também ao meu gestor. O meu amigo também já recebeu o dispositivo T5 para gerar rendimentos no TIMI, e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Carlos, [2026.12.16 17:38]
+[ Foto ]
+
+Cosme, [2026.12.16 17:39]
+Olá boa tarde 
+Qual é o código mano
+
+Carlos, [2026.12.16 17:39]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Manuel, [2026.12.16 17:39]
+Se cinco membros concluírem a meta os bónus podem ser acumulados
+
+TIMI, [2026.12.16 17:41]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:41]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+
+Jesuine, [2026.12.16 17:42]
+De acordo com o exemplo da imagem se os cinco cumprirem todos os requisitos são 1000 USDT
+
+tathy, [2026.12.16 17:43]
+[ Foto ]
+
+tathy, [2026.12.16 17:43]
+boa tarde,reunião bem produtiva
+
+Manuel, [2026.12.16 17:45]
+Então o bónus de apoio do Elite SS é mais alto
+
+Davi Martins, [2026.12.16 17:46]
+Olá a todos! Sou a Davi.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46f81272599c0b41953e880fe3c1d5381efa8602e22c307e7089c96833cbfdfb.png)
+[Contexto 2](../../assets/originals/fc8f4a2e663f44be82aad3ee45646251230422dd66d797c80a21ab99aa5997f7.png)
+[Contexto 3](../../assets/originals/767ddc496cc4722d16be991d67bc7ef7c77792843f883f55305bcae720ad92e2.png)
+[Contexto 4](../../assets/originals/9745ee6e1c123f50e5d3ea1ca8b649e5901d40edd8e83ce3b4fe54ad390a25af.png)
+[Contexto 5](../../assets/originals/357e946b43c48845c4667f5866cb1683080866c9c53da230b4a0fb389adf97f8.png)
+[Contexto 6](../../assets/originals/41f388ec544df30fd3d1b47de8e194bca5a4407d831374f752a7d083fd9ce1f2.png)
+[Contexto 7](../../assets/originals/440d2c54cfdfbb4a1dd27b27cfa7b5b766547125c698806865e49f813570f887.png)
+[Contexto 8](../../assets/originals/76cdd0531496bb67089b5d76c49dd7ec41cf4c8fd2cf5cad825543903ad4aa2a.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/243fbad39f14e9197ccd8638b5b8c1c6ab38b8e33f71e665f6c28deb4508f94b.png)
+
+```text
+Amandinha, [2026.12.16 17:22]
+o código chega no e-mail, ou via sms.
+
+TIMI, [2026.12.16 17:23]
+[ Vídeo ]
+
+Manuel, [2026.12.16 17:23]
+Recentemente reparei que alguns parceiros L1 ainda não sabem gerir bem a sua equipa como é que os devemos ajudar
+
+Graciano, [2026.12.16 17:24]
+Ok está bem entendí
+
+TIMI, [2026.12.16 17:24]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:24]
+🎉🎉Parabéns ao Diogo pela promoção a SS Elite!
+💰 Obteve com sucesso 1000 USDT de recompensa Elite por formação de equipa! 💰
+
+Jesuine, [2026.12.16 17:25]
+Podemos primeiro perceber que dificuldades estão a enfrentar e depois partilhar a nossa experiência
+
+Ângelo, [2026.12.16 17:28]
+Isto também é o foco do plano de apoio às equipas Elite S e Elite SS não é só a promoção individual mas também ajudar os membros subordinados a crescer
+
+Ângelo, [2026.12.16 17:29]
+[ Foto ]
+
+Manuel, [2026.12.16 17:31]
+Então também é preciso ajudar os membros L1 diretamente recrutados a atingir a meta de equipa de cinco pessoas
+
+Edgar, [2026.12.16 17:32]
+eu entrei sexta feira para a TIMI,e quero muito conseguir atingir as cinco pessoas
+
+Carlinda, [2026.12.16 17:33]
+Desde que te esforces acredito que vais conseguir concluir
+
+Jesuine, [2026.12.16 17:34]
+Exatamente só quando eles conhecerem bem as regras e dominarem o método é que conseguem desenvolverse de forma independente aos poucos
+
+Edgar, [2026.12.16 17:35]
+eu sei e hei-de comseguir
+
+Ricardo, [2026.12.16 17:35]
+eu comecei ontem na TIMI e vou conseguir atingir as 5 pessoas para que a nossa família seja cada vez maior
+
+Carlos, [2026.12.16 17:36]
+[ Foto ]
+
+Ângelo, [2026.12.16 17:37]
+Soube que o Elite S recebe um bónus de apoio de 200 USDT por cada membro L1 diretamente recrutado que cumpra os requisitos e conclua a meta
+
+Carlos, [2026.12.16 17:37]
+A comissão de convite e a comissão extra de 50% já foram creditadas. Agradeço ao TIMI e também ao meu gestor. O meu amigo também já recebeu o dispositivo T5 para gerar rendimentos no TIMI, e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Carlos, [2026.12.16 17:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/76cdd0531496bb67089b5d76c49dd7ec41cf4c8fd2cf5cad825543903ad4aa2a.png)
+[Contexto 2](../../assets/originals/13e03d701ef97bd315483b07af83cf7e02b4c31cde43effab8a882478b9c54a0.png)
+[Contexto 3](../../assets/originals/8405722b27762d919e3ce99c9a16f604639de5d226e35cd0cee27e1014c42311.png)
+[Contexto 4](../../assets/originals/2ac8c220575b21a02cc49c7a5f2525ac1c87023dd6952a1abb7d4d8c261e3503.png)
+[Contexto 5](../../assets/originals/eadba9836134d0e4961e094228e3a31ba12f12125567c58124edc220298742a2.png)
+[Contexto 6](../../assets/originals/7e88d1e757cacd18a5f1883c8010374e980c34a0d2a3b0c2a04d93e300c9b362.png)
+[Contexto 7](../../assets/originals/3c5858013a390d46e148b2b32c3468263c998dcced0af0f555e1d1d1042b5eac.png)
+[Contexto 8](../../assets/originals/243fbad39f14e9197ccd8638b5b8c1c6ab38b8e33f71e665f6c28deb4508f94b.png)
+
