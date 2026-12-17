@@ -3749,3 +3749,311 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/45682badd68d302358326a69dcc7105ec4eab5b717b94695d9c0d56c699e4fbe.png)
 [Contexto 8](../../assets/originals/fa0e27c508acff21bf6ee274f3aa912f0ed03157214a3996c88d3f994ffb57bf.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/acfdfa158055fd740f9bfd36932f6cdb4d5eddf79c8ca6b2d0d1121ff3685bf5.png)
+
+```text
+Reji🇧🇷🌹, [2026.12.16 16:08]
+nada viu
+
+camila, [2026.12.16 16:08]
+Mas essas lojas tem q se tornar todas parceiras investidoras ?
+
+Castro, [2026.12.16 16:08]
+nady
+
+Jamily Nascimento, [2026.12.16 16:08]
+no momento nada kkk
+
+Ruben Silva, [2026.12.16 16:08]
+Uma oficina é uma loja viável para ser parceira?
+
+Almeida, [2026.12.16 16:08]
+0
+
+Aspr, [2026.12.16 16:08]
+muito difícil
+
+Ediney007, [2026.12.16 16:08]
+nada
+
+melo, [2026.12.16 16:08]
+Pouquíssimo
+
+Alda, [2026.12.16 16:08]
+Difícil
+
+Joyce, [2026.12.16 16:08]
+Nada
+
+Dayana, [2026.12.16 16:08]
+ultimamente nada
+
+Sara Santos, [2026.12.16 16:08]
+Pouco
+
+Greice, [2026.12.16 16:08]
+0
+
+gigante, [2026.12.16 16:08]
+nada
+
+irina, [2026.12.16 16:08]
+🫣
+
+Nobre, [2026.12.16 16:08]
+Nada
+
+Dayanne H Silva, [2026.12.16 16:08]
+Nada
+
+Nayane, [2026.12.16 16:08]
+Difícil msmo
+
+Ana, [2026.12.16 16:08]
+Nada
+
+Marilda, [2026.12.16 16:08]
+pouco
+
+Lu, [2026.12.16 16:08]
+nada
+
+María, [2026.12.16 16:08]
+nada
+
+Jean Farias, [2026.12.16 16:08]
+0
+
+Helana, [2026.12.16 16:08]
+0
+
+Daya, [2026.12.16 16:08]
+nada
+
+Gustavo Gomes, [2026.12.16 16:08]
+não tenho conhecimento
+
+Vanda, [2026.12.16 16:08]
+nada
+
+Alisson Glauco, [2026.12.16 16:08]
+nada
+
+henrique, [2026.12.16 16:08]
+Pouco
+
+Angela Sousa, [2026.12.16 16:08]
+Pouco
+
+Adriano Alves, [2026.12.16 16:08]
+nada
+
+Joyce, [2026.12.16 16:08]
+0
+
+TIMI, [2026.12.16 16:08]
+😂😂😂😂😂
+
+Hermes, [2026.12.16 16:08]
+Pouco
+
+ANELIZA RODRIGUES, [2026.12.16 16:08]
+Nada
+
+Gil Guimarães, [2026.12.16 16:08]
+Nada
+
+djalo1, [2026.12.16 16:08]
+nada
+
+Simão Saraiva, [2026.12.16 16:08]
+Bastante até
+
+Isabel, [2026.12.16 16:08]
+😦
+
+Lívia Jardim, [2026.12.16 16:08]
+pouco
+
+Giullia Vida, [2026.12.16 16:08]
+Uns 200
+
+Nayane, [2026.12.16 16:08]
+Ainda mais nos dias atuais
+
+Iolanda V., [2026.12.16 16:08]
+difícil
+
+Jessica, [2026.12.16 16:08]
+nada
+
+Luiza, [2026.12.16 16:08]
+pouco
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa0e27c508acff21bf6ee274f3aa912f0ed03157214a3996c88d3f994ffb57bf.png)
+[Contexto 2](../../assets/originals/49ab76d06877cb139e7b35a9892d9267dc3e5798d455686602df16f2ad636bf2.png)
+[Contexto 3](../../assets/originals/69eb4b990f98171a2e6823d017ae6b0b8207548f95c365de95773dafdb96ebd6.png)
+[Contexto 4](../../assets/originals/e2f8cc6d387502633dcd20ea6cf8e95a910e4336663b8ff74f6773f6a10bdc55.png)
+[Contexto 5](../../assets/originals/29f1dcccf4d1aca6c9ce89245d755ea3016f34d26e739890577d6ae678a85b37.png)
+[Contexto 6](../../assets/originals/3799f4368dfebac1d0a7964ac691e9cb1206335b9c9b6131659fe03d0a5a0bda.png)
+[Contexto 7](../../assets/originals/81e50252ac521605e0c3800256c23976237d2d599264fcd9a59e6de46a53849d.png)
+[Contexto 8](../../assets/originals/acfdfa158055fd740f9bfd36932f6cdb4d5eddf79c8ca6b2d0d1121ff3685bf5.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/d818bae54ed144b6da9ba0bbb3dda90a6635e4fd022ee4afa226a8fa3eba9b79.png)
+
+```text
+TIMI, [2026.12.16 16:07]
+100x50=5000USDT；
+5000USDT+6000USDT=11000USDT；
+11000-25%=8250 USDT
+8250USDT=7600 EUR
+
+TIMI, [2026.12.16 16:07]
+Então surge a questão: em Portugal, talvez ainda seja fácil ganhar 7600 EUR, mas já pensaram numa coisa? Mesmo que atualmente recebam um salário de 1000 EUR por mês, quanto dinheiro conseguem poupar para irem de férias ou viajar?
+
+Dias, [2026.12.16 16:07]
+0
+
+Braz, [2026.12.16 16:07]
+0
+
+figueira, [2026.12.16 16:07]
+nada
+
+Anabela Pires, [2026.12.16 16:07]
+Nada
+
+steve, [2026.12.16 16:07]
+0
+
+Claudinho, [2026.12.16 16:07]
+Difícil
+
+Vieira, [2026.12.16 16:07]
+0
+
+Sónia Leal assistente, [2026.12.16 16:07]
+Nada
+
+kruz, [2026.12.16 16:07]
+pouco
+
+Joana, [2026.12.16 16:07]
+Nada
+
+eduardo, [2026.12.16 16:07]
+0
+
+frances, [2026.12.16 16:07]
+nada
+
+TIMI, [2026.12.16 16:07]
+😂😂😂😂
+
+Nini, [2026.12.16 16:07]
+nada
+
+Simone Duarte, [2026.12.16 16:07]
+O
+
+Casto, [2026.12.16 16:07]
+0
+
+Luis, [2026.12.16 16:07]
+nada
+
+jbezerra, [2026.12.16 16:08]
+0
+
+erick, [2026.12.16 16:08]
+Nada
+
+ismael, [2026.12.16 16:08]
+0
+
+Scila, [2026.12.16 16:08]
+Nenhum kkk
+
+Rogerio, [2026.12.16 16:08]
+não muito
+
+sousa Pontes, [2026.12.16 16:08]
+O
+
+Sergio Santos, [2026.12.16 16:08]
+pouco
+
+Carlos, [2026.12.16 16:08]
+nada
+
+Tavares, [2026.12.16 16:08]
+zero
+
+juh, [2026.12.16 16:08]
+nada
+
+Niine, [2026.12.16 16:08]
+nd
+
+Jadhy, [2026.12.16 16:08]
+0
+
+conceição Portugal, [2026.12.16 16:08]
+nada
+
+Calebe, [2026.12.16 16:08]
+nada
+
+Ana Cunha, [2026.12.16 16:08]
+nada
+
+Daniela, [2026.12.16 16:08]
+Nada
+
+Reji🇧🇷🌹, [2026.12.16 16:08]
+nada viu
+
+camila, [2026.12.16 16:08]
+Mas essas lojas tem q se tornar todas parceiras investidoras ?
+
+Castro, [2026.12.16 16:08]
+nady
+
+Jamily Nascimento, [2026.12.16 16:08]
+no momento nada kkk
+
+Ruben Silva, [2026.12.16 16:08]
+Uma oficina é uma loja viável para ser parceira?
+
+Almeida, [2026.12.16 16:08]
+0
+
+Aspr, [2026.12.16 16:08]
+muito difícil
+
+Ediney007, [2026.12.16 16:08]
+nada
+
+melo, [2026.12.16 16:08]
+Pouquíssimo
+
+Alda, [2026.12.16 16:08]
+Difícil
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aec702cc602191fff57d491101b619426935eaea86f9e775f20e355789ad436a.png)
+[Contexto 2](../../assets/originals/12c858019fcb88db7ed6780124d5591814f5de7921207edfefe1eb8ef6fe9a3b.png)
+[Contexto 3](../../assets/originals/59f160bca43eec2f2bfe0ce592b85296a78a85304c6cd8b76e8227e4ba8847aa.png)
+[Contexto 4](../../assets/originals/1f5e87d17b04d0542829f5e0e2b9b80e0c0fead03e3ce0c75ba6c6a258ff4b1d.png)
+[Contexto 5](../../assets/originals/459044129f8d2171eaab75675ec182ab6e538c4686c67f63aea60acc4b670b4d.png)
+[Contexto 6](../../assets/originals/44ab034f299c16bf5df47734a6e46cbc2d992547ef77d9da288b6250ba14e5f2.png)
+[Contexto 7](../../assets/originals/0a1bf476cb288ba6d893208c9898b92e5e6c8e48244338a5df5ff72db5fbb2ed.png)
+[Contexto 8](../../assets/originals/d818bae54ed144b6da9ba0bbb3dda90a6635e4fd022ee4afa226a8fa3eba9b79.png)
+
