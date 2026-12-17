@@ -1599,3 +1599,172 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/02e7e15c0afb1819fe2b63752233450608c4dc8aa703ac37c5bd45e088599e1f.png)
 [Contexto 8](../../assets/originals/85be101296430b8f2e153b18a2eb997d56592b06d081abb5b49dc1f088bd5bbf.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/541e8827dfc2b135169030e0a8bc51975f0747956bed72fb6407ac4ce4efd053.png)
+
+```text
+Rodrigo Carvalho, [2026.12.16 20:50]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.16 20:51]
+Muito bom 👏🏻👏🏻👏🏻
+
+Neusa Lucia, [2026.12.16 20:51]
+Agradecida pela aprendizagem.
+
+heliodoro, [2026.12.16 20:51]
+boa
+
+nunes, [2026.12.16 20:51]
+Agradecido pela aprendizagem
+
+maria, [2026.12.16 20:51]
+boa noite
+
+Tiago, [2026.12.16 20:52]
+boa noite pessoal alguém pode me passar o código das sete porque fiquei sem telemóvel
+
+Victor Bravo, [2026.12.16 20:52]
+Muito boa reunião
+
+Claudilene, [2026.12.16 20:52]
+[ Foto ]
+
+Aliona, [2026.12.16 20:52]
+Obrigada Theodore
+
+Tiago, [2026.12.16 20:52]
+muito obrigado
+
+Ludmila, [2026.12.16 20:52]
+[ Foto ]
+
+Paula Silva, [2026.12.16 20:52]
+top Theodore
+
+lucio, [2026.12.16 20:53]
+muito bom
+
+karen, [2026.12.16 20:53]
+Por hoje a reunião já encerrou ?
+
+Issac Velozo, [2026.12.16 20:53]
+Gostei bastante da reunião de hoje. Foi muito importante compreender melhor as oportunidades que a empresa oferece e perceber que existem várias formas de aumentar os nossos rendimentos através de dedicação, aprendizagem e objetivos bem definidos. Saio desta reunião com mais motivação para continuar a evoluir e aproveitar as oportunidades que surgirem.
+
+Almas, [2026.12.16 20:53]
+[ Foto ]
+
+Leonor, [2026.12.16 20:53]
+[ Foto ]
+
+Richar, [2026.12.16 20:53]
+espectacular reunião
+
+Theodore, [2026.12.16 20:53]
+Não ponhas os pés em cima da mesa dos outros.😏
+
+Fatima Carvalho, [2026.12.16 20:53]
+[ Foto ]
+
+angelo, [2026.12.16 20:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c1d320d6c68f7f8ffcebb283816031c6731f0b52fe11c0cde96d9e414f7587d0.png)
+[Contexto 2](../../assets/originals/86cb1a2360d48089cbe80f206b463db9254223438a10007398fecfce14dadb38.png)
+[Contexto 3](../../assets/originals/7778c822cb44e0ea5301418db62b8ec8237dc7e26e16630c13befc2e4ea1ee07.png)
+[Contexto 4](../../assets/originals/ba861bdd5aee1c7fc58ba102c8207dd364cfcab04262a70429f2176b9d57d83f.png)
+[Contexto 5](../../assets/originals/70a6f58175e58eb753d2ee50cd52176b293494f312250b147dc25fb3e2f503f2.png)
+[Contexto 6](../../assets/originals/3e2026dc568dc52040049778958701dd7b35eced6cc1726297930ffbc1519e4f.png)
+[Contexto 7](../../assets/originals/6e896cdcbc2df83f15cdf95f9d76b5b0c577950c95f538ac2a1092c1dc3c008d.png)
+[Contexto 8](../../assets/originals/541e8827dfc2b135169030e0a8bc51975f0747956bed72fb6407ac4ce4efd053.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/305e696d99ec6d8a41a08ad32005818f8da9107e993aa572c1126a901947706a.png)
+
+```text
+TIMI, [2026.12.16 20:50]
+📅16/12/2026
+
+🎉O conteúdo da reunião do diretor-geral Jonathan já foi organizado. Esperamos que todos os parceiros façam o download e guardem atempadamente, e partilhem ativamente com os membros da equipa. Familiarizem-se com o conteúdo da reunião, dominem as regras e as formas de recompensa, para se ajudarem a ganhar mais recompensas! Pedimos a todos que aproveitem o tempo para estudar e passar à ação.
+
+Machado, [2026.12.16 20:50]
+boa noite
+
+Jhonatan, [2026.12.16 20:50]
+se cada um de nós fazermos nosso trabalho, com certeza esse prémio já é teu !
+
+Nini, [2026.12.16 20:50]
+.
+
+Sonia, [2026.12.16 20:50]
+Boa noite a todos.
+
+Ferreira, [2026.12.16 20:50]
+[ Foto ]
+
+Daisy, [2026.12.16 20:50]
+💪🏼💪🏼
+
+Ferreira, [2026.12.16 20:50]
+Acredito que, com a capacidade do Theodore, ele vai conseguir receber este prémio anual de 400 mil, porque acredito na nossa equipa.
+
+Jesselainy Quaresma, [2026.12.16 20:50]
+muitos prémios bom 😳😎
+
+Andrea Bispo, [2026.12.16 20:50]
+Bem-vindo.💪
+
+ina, [2026.12.16 20:50]
+[ Foto ]
+
+Alexandra Salvador, [2026.12.16 20:50]
+eu também acredito
+
+Rodrigo Carvalho, [2026.12.16 20:50]
+[ Foto ]
+
+Daisy, [2026.12.16 20:50]
+🫡
+
+Rodrigo Carvalho, [2026.12.16 20:50]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.16 20:51]
+Muito bom 👏🏻👏🏻👏🏻
+
+Neusa Lucia, [2026.12.16 20:51]
+Agradecida pela aprendizagem.
+
+heliodoro, [2026.12.16 20:51]
+boa
+
+nunes, [2026.12.16 20:51]
+Agradecido pela aprendizagem
+
+maria, [2026.12.16 20:51]
+boa noite
+
+Tiago, [2026.12.16 20:52]
+boa noite pessoal alguém pode me passar o código das sete porque fiquei sem telemóvel
+
+Victor Bravo, [2026.12.16 20:52]
+Muito boa reunião
+
+Claudilene, [2026.12.16 20:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab9e2f8cbc0063f8321de0c0fd6db6d844606a9ff63f3a70ba93be20a4618d15.png)
+[Contexto 2](../../assets/originals/c7c553ef6a1672adb4c45ce74650dadffd4b7a69576c0de8bc7da16bd55abd99.png)
+[Contexto 3](../../assets/originals/7023f50cb1f768418b2dc5edcb352d72c1b523ed435b79dec7b3d2ff4263c52e.png)
+[Contexto 4](../../assets/originals/147c374cc9d8514e5194dd5709d070dcf214775dd566fd1ec13dc729decc0ee5.png)
+[Contexto 5](../../assets/originals/1e2a5ce524cbb92d2e1b4534caa4c551a4b0e6cd6e95feb5ff98478f94fcd3ca.png)
+[Contexto 6](../../assets/originals/6e284ff14d2c435e92be732fa0167d3cbac0603ffe0e4c6ee126d827210fa284.png)
+[Contexto 7](../../assets/originals/a70a1e42381c5feb39fb66dd1109122e33712a8569aba14e7ac6c71de0ca97f5.png)
+[Contexto 8](../../assets/originals/305e696d99ec6d8a41a08ad32005818f8da9107e993aa572c1126a901947706a.png)
+
