@@ -439,3 +439,282 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e9e3030d24dab0e5b33941882f1145ae780678562913c5061111ec46ca462e36.png)
 [Contexto 8](../../assets/originals/690355fa43b4fd3e25f96192978a7b4f19fb4f06f47b19bf60ee5cfaed9db6e4.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/6fa0d7da50e7b5ce2ff817dc25774f2ff7dfb4b2bae098b2e0bbd2a565e63ec7.png)
+
+```text
+Denis Cabral, [2026.12.16 21:24]
+[ Foto ]
+
+Denis Cabral, [2026.12.16 21:24]
+então um cosolo, amiga‼️
+
+Alexandra Salvador, [2026.12.16 21:24]
+Também preciso
+
+cabeça, [2026.12.16 21:25]
+tbl presciso.
+
+Sílvia Diogo, [2026.12.16 21:26]
+ele tem 24 aninhos mas anda muito bem 😅😅😅
+esse consolo é muito bom 😜😜😜😜
+
+Costa, [2026.12.16 21:27]
+Boas notícias! Boas notícias!
+
+Parceiros novos e antigos podem receber os benefícios correspondentes!
+
+🎁 1. O referenciador pode receber 50% adicionais na recompensa de recrutamento!
+
+Recrutar T3 — recompensa original de 56 USDT — agora 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — agora 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — agora 607,5 USDT
+
+🎁 2. Benefícios para os novos parceiros:
+
+Novo parceiro que compre o dispositivo T3: pode usufruir da experiência com o dispositivo T4 durante 3 dias
+
+Novo parceiro que compre o dispositivo T4: pode usufruir da experiência com o dispositivo T5 durante 5 dias
+
+Novo parceiro que compre o dispositivo T5: pode usufruir da experiência com o dispositivo T6 durante 7 dias
+
+📅 Período da atividade: de 14 a 20 de dezembro
+
+Pedimos a todos os parceiros que partilhem atempadamente esta boa notícia com os membros da equipa e com os amigos interessados, ajudando-se mutuamente — parceiros novos e antigos — a receber os benefícios da empresa.
+
+Parceiros novos e antigos partilham os benefícios, unindo esforços para impulsionar o desenvolvimento do mercado e receber juntos o ano de 2027! ❤️
+
+Denis Cabral, [2026.12.16 21:28]
+[ Foto ]
+
+Denis Cabral, [2026.12.16 21:28]
+Ainda não encontramos esta viatura que o Sr. Rui jura que não chegou na Praia da Rocha, em Portimão. 🤷‍♂️🤣
+
+Alexandra Salvador, [2026.12.16 21:30]
+Está para breve 😉😉😉
+
+Denis Cabral, [2026.12.16 21:32]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.16 21:32]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+
+Denis Cabral, [2026.12.16 21:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/690355fa43b4fd3e25f96192978a7b4f19fb4f06f47b19bf60ee5cfaed9db6e4.png)
+[Contexto 2](../../assets/originals/b610b60c5b7569b9ceb8660a9c1874ce2aa78506eb247ff4eaa4a84dfc259eca.png)
+[Contexto 3](../../assets/originals/b20628bc1e1b672b194ee42c558283cdc29f380b9df19df6d0b40b9c00555374.png)
+[Contexto 4](../../assets/originals/5e2aac1775044667df9b0ccb415f6cc95183c332126baca440f53d5cc5ea52c8.png)
+[Contexto 5](../../assets/originals/037e2acc23b3bb991b4b84077575a6c76c0ef59e12ae3d992924303228836045.png)
+[Contexto 6](../../assets/originals/c2e28eecf55f1b34235841035760a86a8cabbeaf11dc1c8858b6f0f21e7f67ed.png)
+[Contexto 7](../../assets/originals/8e5104166fd7b330da44e914398a702d203cbaecd623515dd6bdc5b99bebc650.png)
+[Contexto 8](../../assets/originals/6fa0d7da50e7b5ce2ff817dc25774f2ff7dfb4b2bae098b2e0bbd2a565e63ec7.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/a1620c85a0d40b66c9dcb5fe547d39ef9893fa9bfb5e73f124b4a9bbbf005049.png)
+
+```text
+Theodore, [2026.12.16 21:16]
+Queres um carro, um iPhone 18 ou uma recompensa em dinheiro? Em qualquer dos casos, podes vir ter comigo com toda a confiança e propor ativamente o teu objetivo de desafio!
+
+Basta estares disposto a agir e a atrever-te a superar-te para teres oportunidade de alcançar o teu objetivo. Não tenhas medo de te desafiares a ti próprio; prova a tua capacidade com ações e conquista a recompensa que te pertence! 💪
+
+bruno silva, [2026.12.16 21:17]
+👍
+
+Gênero da Cruz, [2026.12.16 21:17]
+👍
+
+Fatima Carvalho, [2026.12.16 21:17]
+👍
+
+Joana, [2026.12.16 21:17]
+A recompensa da comissão de convite já a recebi, obrigado ao meu gestor. O meu colega também conseguiu juntar-se ao TIMI, tornou-se parceiro e ainda pode receber 7 dias de rendimentos do dispositivo T6. Estes 7 dias de rendimentos são realmente bastante bons.
+
+Silva, [2026.12.16 21:17]
+👍
+
+Denis Cabral, [2026.12.16 21:18]
+Só pra descontrair: uma scooter TIMI já me da jeito. 🤣🤣🤣
+
+Alexandra Salvador, [2026.12.16 21:18]
+😂😂😂😂😂
+
+Joana, [2026.12.16 21:19]
+[ Foto ]
+
+FabioPires, [2026.12.16 21:19]
+Boa noite
+
+Theodore, [2026.12.16 21:19]
+Independentemente de teres ou não uma equipa neste momento, mesmo que partas do zero, basta que, no período seguinte, demonstres a tua capacidade e te destaques em pouco tempo, que eu incluo-te na lista do prémio anual e entrego-a ao diretor-geral Jonathan.
+
+Sílvia Diogo, [2026.12.16 21:19]
+carro eu tenho 😅😅
+
+Theodore, [2026.12.16 21:19]
+[ Foto ]
+
+Joana, [2026.12.16 21:19]
+Olá a todos, sou a Joana. Acabei de convidar 1 colega para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu colega recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+sofia, [2026.12.16 21:20]
+boa noite
+
+Sílvia Diogo, [2026.12.16 21:20]
+telemóvel só se for Xiaomi 😅 mas o ouro também pode ser 😜😜😜
+
+cabeça, [2026.12.16 21:21]
+tbm tou a precisar de um
+
+Landim, [2026.12.16 21:22]
+Boa noite
+
+Denis Cabral, [2026.12.16 21:24]
+[ Foto ]
+
+Denis Cabral, [2026.12.16 21:24]
+então um cosolo, amiga‼️
+
+Alexandra Salvador, [2026.12.16 21:24]
+Também preciso
+
+cabeça, [2026.12.16 21:25]
+tbl presciso.
+
+Sílvia Diogo, [2026.12.16 21:26]
+ele tem 24 aninhos mas anda muito bem 😅😅😅
+esse consolo é muito bom 😜😜😜😜
+
+Costa, [2026.12.16 21:27]
+Boas notícias! Boas notícias!
+
+Parceiros novos e antigos podem receber os benefícios correspondentes!
+
+🎁 1. O referenciador pode receber 50% adicionais na recompensa de recrutamento!
+
+Recrutar T3 — recompensa original de 56 USDT — agora 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — agora 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — agora 607,5 USDT
+
+🎁 2. Benefícios para os novos parceiros:
+
+Novo parceiro que compre o dispositivo T3: pode usufruir da experiência com o dispositivo T4 durante 3 dias
+
+Novo parceiro que compre o dispositivo T4: pode usufruir da experiência com o dispositivo T5 durante 5 dias
+
+Novo parceiro que compre o dispositivo T5: pode usufruir da experiência com o dispositivo T6 durante 7 dias
+
+📅 Período da atividade: de 14 a 20 de dezembro
+
+Pedimos a todos os parceiros que partilhem atempadamente esta boa notícia com os membros da equipa e com os amigos interessados, ajudando-se mutuamente — parceiros novos e antigos — a receber os benefícios da empresa.
+
+Parceiros novos e antigos partilham os benefícios, unindo esforços para impulsionar o desenvolvimento do mercado e receber juntos o ano de 2027! ❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6fa0d7da50e7b5ce2ff817dc25774f2ff7dfb4b2bae098b2e0bbd2a565e63ec7.png)
+[Contexto 2](../../assets/originals/338cff2ffd2d0028485f69047b79ad1df6bfa936fddd28535cf2593f904d0258.png)
+[Contexto 3](../../assets/originals/bf881a87eb1b9ab881097a150e3f978a846169950ec0a2fbe1ea14c03c667035.png)
+[Contexto 4](../../assets/originals/a6124c952567a0b903cab3b94cff235a90f3b663306cbffd6f405847affd2d98.png)
+[Contexto 5](../../assets/originals/5919f88377d27964deb2926ac99780859c097ed1b1269168ddbb97e84a3461a7.png)
+[Contexto 6](../../assets/originals/2947d0f62a72d72f75ecc41001390265651a8c44969327278be47fdf70916ccd.png)
+[Contexto 7](../../assets/originals/f9254a09765147932e7bd040d37540974d1c7ac0c2bef93e3e5822c2ed3581b3.png)
+[Contexto 8](../../assets/originals/a1620c85a0d40b66c9dcb5fe547d39ef9893fa9bfb5e73f124b4a9bbbf005049.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/35bb81413896ecabece211e4f3b1893dc28b7d3607edf1bface7cf065ee3344b.png)
+
+```text
+Alexandra Salvador, [2026.12.16 21:12]
+sim Theodore ❤️❤️❤️
+
+Silva, [2026.12.16 21:13]
+sim 🙂
+
+Denis Cabral, [2026.12.16 21:13]
+[ Foto ]
+
+Fernanda, [2026.12.16 21:13]
+sim
+
+catia, [2026.12.16 21:13]
+ok
+
+Denis Cabral, [2026.12.16 21:14]
+demorei, Clau... 🤷‍♂️
+foi aquele gole de Moscatel. 🤭
+
+Fatima Carvalho, [2026.12.16 21:15]
+👍
+
+Cunha, [2026.12.16 21:16]
+Boa noite, venho pedir imensas desculpas... peço perdão! Não me foi possível acompanhar a Reunião🙏🙏🙏
+
+J.Victor, [2026.12.16 21:16]
+👍
+
+Joana, [2026.12.16 21:16]
+[ Foto ]
+
+Denis Cabral, [2026.12.16 21:16]
+[ Foto ]
+
+Theodore, [2026.12.16 21:16]
+Queres um carro, um iPhone 18 ou uma recompensa em dinheiro? Em qualquer dos casos, podes vir ter comigo com toda a confiança e propor ativamente o teu objetivo de desafio!
+
+Basta estares disposto a agir e a atrever-te a superar-te para teres oportunidade de alcançar o teu objetivo. Não tenhas medo de te desafiares a ti próprio; prova a tua capacidade com ações e conquista a recompensa que te pertence! 💪
+
+bruno silva, [2026.12.16 21:17]
+👍
+
+Gênero da Cruz, [2026.12.16 21:17]
+👍
+
+Fatima Carvalho, [2026.12.16 21:17]
+👍
+
+Joana, [2026.12.16 21:17]
+A recompensa da comissão de convite já a recebi, obrigado ao meu gestor. O meu colega também conseguiu juntar-se ao TIMI, tornou-se parceiro e ainda pode receber 7 dias de rendimentos do dispositivo T6. Estes 7 dias de rendimentos são realmente bastante bons.
+
+Silva, [2026.12.16 21:17]
+👍
+
+Denis Cabral, [2026.12.16 21:18]
+Só pra descontrair: uma scooter TIMI já me da jeito. 🤣🤣🤣
+
+Alexandra Salvador, [2026.12.16 21:18]
+😂😂😂😂😂
+
+Joana, [2026.12.16 21:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a1620c85a0d40b66c9dcb5fe547d39ef9893fa9bfb5e73f124b4a9bbbf005049.png)
+[Contexto 2](../../assets/originals/2aa97598c9868c7430cd5324edc4579e971518f44b6b87101997de97f9cc0e9e.png)
+[Contexto 3](../../assets/originals/7ed5304297f0a797705775ac59c60cc6ddd7387049a3178fbbd814d1b7680f90.png)
+[Contexto 4](../../assets/originals/f943f1bb0f55a7cd50d7c1c4618a9c924fe79f2eacefe51aa8189d894d8b03a5.png)
+[Contexto 5](../../assets/originals/95c5f6d84c045fb9807512ebff09b319ce5e1f5b5820ce9086281d6e813d8d31.png)
+[Contexto 6](../../assets/originals/328be626d252fdc58b3c74e96461675418c538321cd1fe513a2af67e9a7316c1.png)
+[Contexto 7](../../assets/originals/959b5c9e6c7f8bd954fb7322949059fb1413d2c1d2d1a6342cf1cdd2a37e37d7.png)
+[Contexto 8](../../assets/originals/35bb81413896ecabece211e4f3b1893dc28b7d3607edf1bface7cf065ee3344b.png)
+
