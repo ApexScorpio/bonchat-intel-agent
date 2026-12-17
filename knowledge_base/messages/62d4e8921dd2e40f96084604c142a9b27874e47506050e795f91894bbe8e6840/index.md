@@ -167,3 +167,159 @@ Todos estes esforços, vejo-os com os meus próprios olhos, e espero que o empen
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/a0e5118ce93fcbb092b0c329c48cc22213ea72bdca0baff692d015bbd0574a00.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/1b8fa4098ac1012de42576fbcc47612cd359a62994d6fa4009216cad2922396d.png)
+
+```text
+TIMI-Jonathan, [2026.12.16 20:15]
+Nestes casos, alguns parceiros, através do estudo e da execução contínuos, atingiram em relativamente pouco tempo o objetivo de 2500 euros ou até mais de rendimento; outros parceiros lançaram proativamente desafios pessoais aos seus gestores e, com ações concretas, concluíram o desafio e ganharam as recompensas que lhes pertencem — um iPhone 18 ou recompensas em USDT!
+
+TIMI-Jonathan, [2026.12.16 20:17]
+Além disso, vi também que alguns parceiros de equipas de excelência lançaram já proativamente um desafio automóvel ao seu gestor, e o desafio encontra-se atualmente em curso!
+
+Aguardo com grande expectativa ver-vos concluir o desafio com êxito e conquistar o vosso próprio automóvel!
+
+TIMI-Jonathan, [2026.12.16 20:17]
+O que eu realmente espero que todos vejam não é apenas um telemóvel nem apenas um número de rendimento, mas sim a atitude de quererem aprender proativamente, definir objetivos e passarem à ação.
+
+TIMI-Jonathan, [2026.12.16 20:17]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.16 20:17]
+Vejam novamente estes três passos. São os que partilhámos anteriormente. Esperamos que todos, tendo em conta a vossa situação real, contactem proativamente o gestor para conhecer os requisitos específicos e definam um plano adequado a vocês próprios.
+
+TIMI-Jonathan, [2026.12.16 20:18]
+Se já atingiu o objetivo, esperamos que continue a esforçar-se, rumo ao próximo objetivo de rendimento, e que partilhe a sua experiência com os membros da equipa, para que eles também atinjam este nível de rendimento.
+
+TIMI-Jonathan, [2026.12.16 20:18]
+Se ainda não atingiu o objetivo de 2500 euros por mês, contacte proativamente o seu gestor ou superior para saber que condições lhe faltam e defina um plano de desenvolvimento adequado a si próprio.
+
+TIMI-Jonathan, [2026.12.16 20:19]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.16 20:19]
+Especialmente agora, a empresa está a realizar a campanha de benefícios de fim de ano. Podem aproveitar esta oportunidade para conhecer as novidades de desenvolvimento e ver que benefícios podem obter.
+
+TIMI-Jonathan, [2026.12.16 20:19]
+Espero que no futuro possa ver frequentemente todos a partilhar no grupo crescimentos e resultados reais. Ao ver-vos a progredir continuamente, também ficarei sinceramente feliz por todos!
+
+TIMI-Jonathan, [2026.12.16 20:21]
+A seguir, gostaria de partilhar convosco uma boa notícia, algo que todos têm vindo a aguardar com expectativa — as recompensas de fim de ano da TIMI de 2026!
+
+TIMI-Jonathan, [2026.12.16 20:22]
+Faltam cerca de 15 dias para o fim de 2026. No final do mês, planeio realizar para todos uma reunião especial de fim de ano, para rever o desenvolvimento da TIMI ao longo deste ano e também distinguir os parceiros que se destacaram este ano e deram contributos para o mercado.
+
+TIMI-Jonathan, [2026.12.16 20:22]
+Em 2025, a TIMI acabou de entrar num novo mercado e todo o mercado ainda estava na fase inicial. Precisávamos de expandir o mercado, construir equipas, procurar parceiros e também de lançar as bases passo a passo.
+
+TIMI-Jonathan, [2026.12.16 20:22]
+Por isso, em 2025 não criámos recompensas de fim de ano específicas.
+
+TIMI-Jonathan, [2026.12.16 20:23]
+Após o desenvolvimento deste ano, a TIMI já entrou numa nova fase de desenvolvimento. Cada vez mais parceiros se juntaram, cada vez mais pessoas começaram a assumir responsabilidades de gestão de equipa, e também muitos parceiros excelentes, através do seu próprio esforço, fizeram progressos na expansão do mercado, na formação de equipas e no desenvolvimento do negócio.
+
+TIMI-Jonathan, [2026.12.16 20:23]
+Todos estes esforços, vejo-os com os meus próprios olhos, e espero que o empenho de todos possa receber o reconhecimento que merece! Por isso, este ano planeio solicitar especialmente um lote de recompensas de fim de ano, com vagas reais de recompensa, para distinguir os talentos excelentes que se destacaram este ano.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0e5118ce93fcbb092b0c329c48cc22213ea72bdca0baff692d015bbd0574a00.png)
+[Contexto 2](../../assets/originals/63871f88e4588199f3cec2ac33dad739e348b4cdad5ce9e9508e3c61bc8c0a9c.png)
+[Contexto 3](../../assets/originals/2f7e3bcf190e373dc7abf1914b89bfb64fac5e1989977820ace5cb1c9cf0815c.png)
+[Contexto 4](../../assets/originals/75c178bd7218ff714ee491d1a07557193786ae042f1797721e69d6929cb9787d.png)
+[Contexto 5](../../assets/originals/afe22ab3551b3f1fe86f84e5a49980d6768d93c0ec68e22ec2046c7d92700bda.png)
+[Contexto 6](../../assets/originals/7320376733376e69bcf07e3494e897c5a44041216d9a15eb25024a57cb813946.png)
+[Contexto 7](../../assets/originals/aaee97eae1e421ebdf2f44e035dd766a662225191c1b30dc22ce8b1f35088b96.png)
+[Contexto 8](../../assets/originals/1b8fa4098ac1012de42576fbcc47612cd359a62994d6fa4009216cad2922396d.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/3f664359fff7c0edc9b9c672836600093382ab792db9cc4f7bb2668a0ec0eaf2.png)
+
+```text
+TIMI, [2026.12.16 19:00]
+Quanto tempo precisarias de trabalhar para ganhar 4.700 dólares?
+
+TIMI, [2026.12.16 19:00]
+Uma semana, um mês, dois meses, vários meses ou até meio ano?
+
+TIMI, [2026.12.16 19:01]
+Todos podem refletir seriamente sobre esta questão e, tendo em conta os rendimentos do vosso trabalho atual, pensar quanto tempo e esforço precisam de dedicar para conseguir juntar este montante.
+
+TIMI, [2026.12.16 19:02]
+A maioria dos parceiros tem o seu próprio emprego e, contando apenas com os rendimentos de um trabalho normal, em condições habituais, poderá precisar de dois a três meses para ganhar 4.700 dólares.
+
+TIMI, [2026.12.16 19:02]
+Isto também nos permite compreender melhor a relação entre o tempo e os rendimentos, bem como o esforço que cada pessoa precisa de fazer para alcançar os seus objetivos financeiros.
+
+TIMI, [2026.12.16 19:02]
+Mas, na TIMI, na equipa do nosso gestor Alexey, temos um parceiro que conseguiu alcançar um rendimento de 4.700 dólares em apenas 13 dias!
+
+TIMI, [2026.12.16 19:02]
+[ Vídeo ]
+
+TIMI, [2026.12.16 19:03]
+[ Vídeo ]
+
+TIMI, [2026.12.16 19:04]
+Isto significa que, em menos de meio mês, conseguiu alcançar um rendimento que muitas pessoas precisam de dois a três meses de trabalho para atingir.
+
+TIMI, [2026.12.16 19:04]
+Isto também nos mostra que a TIMI oferece mais oportunidades de desenvolvimento aos seus parceiros.
+
+TIMI, [2026.12.16 19:05]
+Para alguns parceiros com rendimentos mais elevados, 4.700 dólares podem não representar um valor significativo, podendo até considerar que esta quantia não é assim tão atrativa.
+
+TIMI, [2026.12.16 19:05]
+Mas, se conseguisses obter um rendimento de 2.175 dólares num único dia, como avaliarias um resultado destes?
+
+TIMI, [2026.12.16 19:05]
+[ Vídeo ]
+
+TIMI, [2026.12.16 19:06]
+Um parceiro da equipa do gestor Theodore conseguiu obter um rendimento de 2.175 dólares em apenas um dia!
+
+TIMI, [2026.12.16 19:06]
+Na realidade, na TIMI, todos os parceiros têm a oportunidade de alcançar este tipo de desenvolvimento e resultados financeiros.
+
+TIMI, [2026.12.16 19:07]
+O mais importante é saber se estamos dispostos a tomar a iniciativa, participar ativamente e aproveitar ao máximo a plataforma e os recursos disponibilizados pela empresa.
+
+TIMI-Jonathan, [2026.12.16 20:14]
+🔥 Este parceiro, com dois meses na TIMI, obteve 2200 USDT de rendimento num só dia.
+
+TIMI-Jonathan, [2026.12.16 20:14]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.16 20:14]
+Este parceiro juntou-se à empresa TIMI e, num só dia, alcançou um rendimento de 2330 USDT.
+
+TIMI-Jonathan, [2026.12.16 20:14]
+Podem ver estes vídeos. Há ainda muitos casos de parceiros excelentes que não vou mostrar um a um; basta que todos estejam atentos ao grupo no dia a dia para verem o seu crescimento e as suas partilhas.
+
+TIMI-Jonathan, [2026.12.16 20:15]
+Nestes casos, alguns parceiros, através do estudo e da execução contínuos, atingiram em relativamente pouco tempo o objetivo de 2500 euros ou até mais de rendimento; outros parceiros lançaram proativamente desafios pessoais aos seus gestores e, com ações concretas, concluíram o desafio e ganharam as recompensas que lhes pertencem — um iPhone 18 ou recompensas em USDT!
+
+TIMI-Jonathan, [2026.12.16 20:17]
+Além disso, vi também que alguns parceiros de equipas de excelência lançaram já proativamente um desafio automóvel ao seu gestor, e o desafio encontra-se atualmente em curso!
+
+Aguardo com grande expectativa ver-vos concluir o desafio com êxito e conquistar o vosso próprio automóvel!
+
+TIMI-Jonathan, [2026.12.16 20:17]
+O que eu realmente espero que todos vejam não é apenas um telemóvel nem apenas um número de rendimento, mas sim a atitude de quererem aprender proativamente, definir objetivos e passarem à ação.
+
+TIMI-Jonathan, [2026.12.16 20:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b8fa4098ac1012de42576fbcc47612cd359a62994d6fa4009216cad2922396d.png)
+[Contexto 2](../../assets/originals/69d46e9a2ea90b1c763b2d7bced3bab73d5d33c6ae68d17b50cf99249b12f721.png)
+[Contexto 3](../../assets/originals/5ca4f0841d79e739bbc6a657d4c50920dc1d494a3153d0d246538e3bef61d574.png)
+[Contexto 4](../../assets/originals/2229d28315f21bc25280aa850265d2b5472cd5a2ed8202b91ca38ae1f5ec7cc9.png)
+[Contexto 5](../../assets/originals/dc8aea762c0686eaba597c7d9c085732a7042707fc8c556db17d4417ec628d12.png)
+[Contexto 6](../../assets/originals/7360d3cf262119e1f809269c95afbedeb38c6e2520144276aac5baa7b752e5d6.png)
+[Contexto 7](../../assets/originals/e469c15f47571eab00cd7c19d08149168255080f9b946c4e9140f67d86fd91cf.png)
+[Contexto 8](../../assets/originals/3f664359fff7c0edc9b9c672836600093382ab792db9cc4f7bb2668a0ec0eaf2.png)
+
