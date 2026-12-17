@@ -283,3 +283,159 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/605b6da5211fd1baac69cc5be6334765f963d8d0d564ccd57ab60b0aff449761.png)
 [Contexto 8](../../assets/originals/d9e6e0c6684b01e31ddd10b9bc29a2d5f057e0d5c9260aeb9b5df1548b9c96d0.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/d75badc052288565c54cb29f5cc1af3ab18957adb5bc0921904438043d270bd2.png)
+
+```text
+Denis Cabral, [2026.12.16 21:38]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.16 21:38]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.16 21:38]
+[ Vídeo ]
+
+nunes, [2026.12.16 21:38]
+Teodoro é mesmo melhor
+
+Cunha, [2026.12.16 21:42]
+Grande mestre Teodoro, Grande abraço e obrigado ☺️
+
+nunes, [2026.12.16 21:43]
+Grande abraço Teodoro
+
+Denis Cabral, [2026.12.16 21:45]
+Isso mesmo, Bastos! Reconheço, valorizo e bato palmas 👏👏 pra sua iniciativa, enorme força de vontade, disponibilidade e humildade. Logo vc colherá frutos! 🤞🤞🤞🤑🤑🤑🙏
+
+Fraldas, [2026.12.16 21:46]
+perfeito
+
+Denis Cabral, [2026.12.16 21:46]
+Ainda me verás fazendo o mesmo‼️
+
+Lim10H, [2026.12.16 21:54]
+Boa noite 😴
+
+Aline, [2026.12.16 21:59]
+É filho da mãe dele 😬😂😂😂😂 sai da escola tarde, vai entregar panfletos e depois fazer música. Cheio de objetivos e foco o meu Leo.
+
+silva, [2026.12.16 21:59]
+Boa noite
+
+Fabiana Valente, [2026.12.16 22:03]
+Boa noite
+
+bruno silva, [2026.12.16 22:03]
+👍
+
+Denis Cabral, [2026.12.16 22:08]
+👏👏
+
+Natasha, [2026.12.16 22:11]
+[ Foto ]
+
+Denis Cabral, [2026.12.16 22:12]
+Me chama que eu vou... 🙌
+Prosperidade financeira deve ser partilhada, viu... 😉 não à toa estamos na TIMI! 🤑
+
+Olivia, [2026.12.16 22:14]
+[ Foto ]
+
+Olivia, [2026.12.16 22:15]
+Agradeço ao TIMI e ao meu gestor. O meu amigo também recebeu o dispositivo T5, pode gerar rendimentos no TIMI e ainda usufrui de 7 dias de rendimentos do dispositivo T6. A minha recompensa também já chegou à minha conta TIMI.
+
+Olivia, [2026.12.16 22:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b19f07c38a198d3b2b2f4fdeee030977b4f67916989c26c31489d6b9d180528a.png)
+[Contexto 2](../../assets/originals/9da219ded5cfcfcee62b608b026c4a8dbcd010d6a187ffbfe3da7fd5d0b3d8ee.png)
+[Contexto 3](../../assets/originals/1c214f835c980d053814dfc672c31ed9502b897a699d0d82c9bba9efc236133d.png)
+[Contexto 4](../../assets/originals/c8f1931dd39fe247c83881565f44c674f910809d4b711ce4174fb93920eccf3a.png)
+[Contexto 5](../../assets/originals/344b46b5464bdb475c348b184159d2e00f55a25605179f3360d5276bead78dca.png)
+[Contexto 6](../../assets/originals/40d1c1954f977121a18b2969d4743fdf19f71741e57e6f4a8e417c8b42d998ae.png)
+[Contexto 7](../../assets/originals/1775aed53048682c75a0ee2b51f73968a574fe74acbc098b397b0feb81462996.png)
+[Contexto 8](../../assets/originals/d75badc052288565c54cb29f5cc1af3ab18957adb5bc0921904438043d270bd2.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/690355fa43b4fd3e25f96192978a7b4f19fb4f06f47b19bf60ee5cfaed9db6e4.png)
+
+```text
+Alexandra Salvador, [2026.12.16 21:30]
+Está para breve 😉😉😉
+
+Denis Cabral, [2026.12.16 21:32]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.16 21:32]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+
+Denis Cabral, [2026.12.16 21:34]
+[ Foto ]
+
+Denis Cabral, [2026.12.16 21:34]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.16 21:34]
+🎉🎉Parabéns ao Diogo pela promoção a SS Elite!
+💰 Obteve com sucesso 1000 USDT de recompensa Elite por formação de equipa! 💰
+
+Aline, [2026.12.16 21:35]
+Não há qualquer dúvida que é o melhor gestor da TIMI. Sei bem do que falo.
+Se você ganhar, eu não faço questão de que divida, mas vou sentir uma alegria enorme por si, porque é merecedor!
+Fico a torcer por si, e se dependesse de mim, já ganhou! 💪🍀
+
+Aline, [2026.12.16 21:35]
+[ Foto ]
+
+Dora, [2026.12.16 21:37]
+boa noite
+
+Junior Almeida, [2026.12.16 21:38]
+Com certeza! Melhor Gestor do Ano 👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Junior Almeida, [2026.12.16 21:38]
+Dale Theodoro 🎊🎉🤩
+
+Denis Cabral, [2026.12.16 21:38]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.16 21:38]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.16 21:38]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.16 21:38]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.16 21:38]
+[ Vídeo ]
+
+nunes, [2026.12.16 21:38]
+Teodoro é mesmo melhor
+
+Cunha, [2026.12.16 21:42]
+Grande mestre Teodoro, Grande abraço e obrigado ☺️
+
+nunes, [2026.12.16 21:43]
+Grande abraço Teodoro
+
+Denis Cabral, [2026.12.16 21:45]
+Isso mesmo, Bastos! Reconheço, valorizo e bato palmas 👏👏 pra sua iniciativa, enorme força de vontade, disponibilidade e humildade. Logo vc colherá frutos! 🤞🤞🤞🤑🤑🤑🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d75badc052288565c54cb29f5cc1af3ab18957adb5bc0921904438043d270bd2.png)
+[Contexto 2](../../assets/originals/7d100a7dc9414413d974ba04958408897350edead38314337138202294fed1e2.png)
+[Contexto 3](../../assets/originals/9c6c5c2d8052308d705d922016d3198891530fa22b4b46c1ac840ef57e47e065.png)
+[Contexto 4](../../assets/originals/17adda3b31cc85269c0f0bea78c8f73b95079cf3544ef085d0348ec911cf98c1.png)
+[Contexto 5](../../assets/originals/89ba667cd2a4a8c2d18eba44ef335ea4937805116d2be23ca3560984f7a8c0d9.png)
+[Contexto 6](../../assets/originals/0441cc3ee5c518c1d7c0602a87b2db259c7416250550e73a1fc5f5bcec8ba425.png)
+[Contexto 7](../../assets/originals/e9e3030d24dab0e5b33941882f1145ae780678562913c5061111ec46ca462e36.png)
+[Contexto 8](../../assets/originals/690355fa43b4fd3e25f96192978a7b4f19fb4f06f47b19bf60ee5cfaed9db6e4.png)
+
