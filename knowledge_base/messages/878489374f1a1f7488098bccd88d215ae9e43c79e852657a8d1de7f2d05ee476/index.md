@@ -718,3 +718,199 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/959b5c9e6c7f8bd954fb7322949059fb1413d2c1d2d1a6342cf1cdd2a37e37d7.png)
 [Contexto 8](../../assets/originals/35bb81413896ecabece211e4f3b1893dc28b7d3607edf1bface7cf065ee3344b.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/b04e379610405261de5006f66c2049d3c3230048960c82c8182ab293b99eebe0.png)
+
+```text
+Ciso, [2026.12.16 21:09]
+boa noite
+
+Denis Cabral, [2026.12.16 21:09]
+[ Foto ]
+
+Andrea Bispo, [2026.12.16 21:09]
+A Reunião de hoje. 👆
+
+anastasiia, [2026.12.16 21:09]
+podem dizer o código pfff
+
+joao pedro, [2026.12.16 21:09]
+boa noite
+
+mariana, [2026.12.16 21:09]
+obrigada pela reunião como sempre exelente.
+
+Gonçalo, [2026.12.16 21:10]
+Boa noite a todos
+
+Juvenil, [2026.12.16 21:10]
+não teve código na reunião das 18 nao
+
+Andrea Bispo, [2026.12.16 21:10]
+Aqui. Veronica. 👆
+
+nunes, [2026.12.16 21:10]
+Código s de secreto não saiu
+
+Denis Cabral, [2026.12.16 21:11]
+Quis mostrar um exemplo para a parceira Márcia. 😉
+
+anastasiia, [2026.12.16 21:11]
+estou a referir a código que colocam duas vezes ao dia
+
+Andrea Bispo, [2026.12.16 21:11]
+Código para pedalar?
+
+anastasiia, [2026.12.16 21:11]
+sim
+
+Andreia Lima, [2026.12.16 21:11]
+Boa noite a todos
+
+Ketiene, [2026.12.16 21:11]
+[ Foto ]
+
+anastasiia, [2026.12.16 21:12]
+obg
+
+Dayana, [2026.12.16 21:12]
+Sim
+
+Alexandra Salvador, [2026.12.16 21:12]
+sim Theodore ❤️❤️❤️
+
+Silva, [2026.12.16 21:13]
+sim 🙂
+
+Denis Cabral, [2026.12.16 21:13]
+[ Foto ]
+
+Fernanda, [2026.12.16 21:13]
+sim
+
+catia, [2026.12.16 21:13]
+ok
+
+Denis Cabral, [2026.12.16 21:14]
+demorei, Clau... 🤷‍♂️
+foi aquele gole de Moscatel. 🤭
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/35bb81413896ecabece211e4f3b1893dc28b7d3607edf1bface7cf065ee3344b.png)
+[Contexto 2](../../assets/originals/b0b215e974481b66f146aa4b0bbf5a59b0ab04020ef47be1f0ff6e782bf89b4d.png)
+[Contexto 3](../../assets/originals/6f04aff4eaf17d546e374723e37f175c46b63794292fa3d9b8a9f9db18046125.png)
+[Contexto 4](../../assets/originals/800215b8a8fa4a05fe43cf1cd80ca7b0312b36c247e450325a1d440d3c2ad137.png)
+[Contexto 5](../../assets/originals/027809d6b796d151e3d1137d328d128f8809640ff8634bcf618a44c4b03f800f.png)
+[Contexto 6](../../assets/originals/897160c56836522bd6a6b35aeb055b41b239d9bb864fd39a2671be56b06d7fc7.png)
+[Contexto 7](../../assets/originals/2031ed90ab62a395af10867311bdbcb47e62849ff5d9d5f8682e7531cebd10d1.png)
+[Contexto 8](../../assets/originals/b04e379610405261de5006f66c2049d3c3230048960c82c8182ab293b99eebe0.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/18a06419ef93b92989e4fd4e0dbdff836ebd97d5133d2349206b9c9cd3f8d43a.png)
+
+```text
+Andrea Bispo, [2026.12.16 21:02]
+O sorteio é para todos parceiros?
+
+Telma Queiroz, [2026.12.16 21:03]
+Já houve a reunião hoje?
+
+lucio, [2026.12.16 21:03]
+sim foi 20h
+
+Agnalda, [2026.12.16 21:03]
+👍🏾
+
+Aliona, [2026.12.16 21:03]
+Eu também pensava que á reunião com Theodore sê é assim Boa noite á todos até amanhã
+
+Veronica, [2026.12.16 21:03]
+Já houve claro, do johnatan, correu bem!
+Então não assistiu? 🫪🫪
+
+Mónica Pinheiro, [2026.12.16 21:04]
+boa noite
+
+pedrini, [2026.12.16 21:04]
+😎
+
+Veronica, [2026.12.16 21:04]
+Pode ir ver novamente, é só passar para cima 😊😊😊
+
+Anibal, [2026.12.16 21:04]
+foi boa
+
+Anibal, [2026.12.16 21:04]
+correr muito bem.
+
+Gilberto, [2026.12.16 21:05]
+A reunião foi muito produtiva e gostei bastante de todos os assuntos partilhados. Foi uma excelente oportunidade para compreender melhor os planos de desenvolvimento, as recompensas e as possibilidades de crescimento dentro da TIMI. É importante mantermos o foco, procurarmos conhecimento e transformarmos os nossos objetivos em ações concretas. Espero continuar a evoluir, alcançar bons resultados e aproveitar da melhor forma as oportunidades que a empresa disponibiliza.
+
+Oscar Miguel, [2026.12.16 21:05]
+boa noite
+
+robson souza, [2026.12.16 21:05]
+Boa noite acabei de recrutar meu primeiro membro t 3 nessa campanha meu ganho foi de 84 dólares agradeço ao meu gestor theodore
+
+Denis Cabral, [2026.12.16 21:06]
+há várias chamadas, alertas ou publicações, desde ontem, talvez já desde domingo, pela manhã, à tarde e à noite, sobre a reunião do Jonathan.
+
+Jamily Silva, [2026.12.16 21:06]
+Boa noite a todos e bom descanso
+
+Denny, [2026.12.16 21:06]
+Reunião top !!!
+
+Frank, [2026.12.16 21:06]
+a reunião foi maravilhosa
+
+Elly, [2026.12.16 21:07]
+boas reflexões obrigada
+
+nunes, [2026.12.16 21:07]
+Reunião top mesmo
+
+Olivia, [2026.12.16 21:08]
+Chefe, não vou dizer que me esforcei, mas garanto-te que vou lutar por isso.
+
+Talita Batista, [2026.12.16 21:08]
+top demais a reunião
+
+Denis Cabral, [2026.12.16 21:08]
+A do Diretor-Geral tem sido sempre às 20hs. 😉 🙌
+
+Alicia, [2026.12.16 21:08]
+👏🏾👏🏾 parabéns
+
+Andrea Bispo, [2026.12.16 21:08]
+[ Arquivo : 16122026_20261216_203745 TIMI 008.pdf ]
+
+Ciso, [2026.12.16 21:09]
+boa noite
+
+Denis Cabral, [2026.12.16 21:09]
+[ Foto ]
+
+Andrea Bispo, [2026.12.16 21:09]
+A Reunião de hoje. 👆
+
+anastasiia, [2026.12.16 21:09]
+podem dizer o código pfff
+
+joao pedro, [2026.12.16 21:09]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/73f5f45867d04fa327dc4716263e05b43a7dd834b7c72517e7fd59705c106458.png)
+[Contexto 2](../../assets/originals/bdfd2285b1ffd52dcf04939bb45e91d270327c901dbd2dacaa8323803f4e22b4.png)
+[Contexto 3](../../assets/originals/f971b686bc485a6dc3833f844eda42baf60ae5e57b7b7e4149cfa557ea2e658c.png)
+[Contexto 4](../../assets/originals/7c3cf38656c6638d3e62ebccca26a983dd67a9c5a6725bad5a2b797181c8b2c6.png)
+[Contexto 5](../../assets/originals/2d442307e9e731e2111b3e539a9ddf0736cf771fc4d80e4119a420f86f179641.png)
+[Contexto 6](../../assets/originals/9c7c0df10092c50447cac1b5a9ea0ec90342e0f6f72b45a9fffbde9726109d2e.png)
+[Contexto 7](../../assets/originals/7ed02e63e7fd2a5569b15027277ba787f8dcb0025f9d30afda466663aa76efe9.png)
+[Contexto 8](../../assets/originals/18a06419ef93b92989e4fd4e0dbdff836ebd97d5133d2349206b9c9cd3f8d43a.png)
+
