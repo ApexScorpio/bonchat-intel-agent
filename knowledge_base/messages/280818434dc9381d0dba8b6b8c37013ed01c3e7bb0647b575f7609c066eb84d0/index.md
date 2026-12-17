@@ -1251,3 +1251,89 @@ Rosi Soares, [2026.12.16 17:04]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/d250b4e9f8221e687347479196d86d60ef42948d857298b3716df46ab0d75b9a.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/52da17e8709c4581755e4151f7263062bd965b1675a1518118253033a9741f77.png)
+
+```text
+Marta, [2026.12.16 16:51]
+[ Foto ]
+
+Ângelo, [2026.12.16 16:51]
+Eu uso a Binance mas também sei usar a OKX
+
+Simoes1974, [2026.12.16 16:51]
+Olá a todos! Sou o Pedro Simões e recentemente aderi á TIMI através do Nuno Sousa. Comecei á experiência de 3 dias e rapidamente decidi seguir em frente passando a T3 investindo 370 USDT.
+Após concluir a minha formação de três dias com sucesso, fico feliz por continuar com esta nova família TIMI, ajudando a divulgar, aumentando a expansão deste negócio que é a partilha de bicicletas.💪
+
+Sara, [2026.12.16 16:52]
+Obrigado
+
+Sara, [2026.12.16 16:52]
+Obrigado
+
+Marta, [2026.12.16 16:53]
+hoje cheguei comprar o equipamento 5 para o meu filho e ganhei 67€ de recompensa e o meu filho vai fazer o teste de 7 dias com o enquadramento 6
+
+Carlinda, [2026.12.16 16:54]
+Fantástico parabéns a tua equipa adicionou um novo membro 👏🏻👏🏻
+
+Angela Sousa, [2026.12.16 16:54]
+[ Vídeo ]
+
+Marta, [2026.12.16 16:55]
+hoje cheguei comprar o equipamento 5 para o meu filho e ganhei 67€ de recompensa e o meu filho vai fazer o teste de 7 dias com o enquadramento 6
+
+Jesuine, [2026.12.16 16:56]
+👏🏻👏🏻
+
+Vailavai, [2026.12.16 16:56]
+Toca no link abaixo para receberes até 150 € quando começares a fazer trading na OKX. Também podes utilizar o meu código de convite 3L2CLTAB.
+https://my.okx.com/pt-pt/join/3L2CLTAB
+
+Rafael Tico, [2026.12.16 16:57]
+[ Vídeo ]
+
+António, [2026.12.16 16:59]
+👍🏻👍🏻
+
+TIMI--NO.08, [2026.12.16 17:00]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:00]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.16 17:00]
+🎉🎉🎉A parceira Mónica, da região de Tomar, organizou uma sessão de formação presencial para a equipa, com mais de 25 participantes!
+
+A formação presencial não só ajuda os parceiros a compreender mais claramente o conteúdo e o modo de funcionamento do projeto, como esperamos também que mais parceiros organizem ativamente atividades semelhantes. 👏💪
+
+fernando mota, [2026.12.16 17:02]
+👍
+
+auxpi08, [2026.12.16 17:03]
+👏🏻👏🏻
+
+Daniel Pinto, [2026.12.16 17:03]
+👏🏼👏🏼👏🏼👏🏼👏🏼
+
+LUZ, [2026.12.16 17:03]
+Olá 👋
+
+Jalo, [2026.12.16 17:04]
+Olá boa noite
+
+Rosi Soares, [2026.12.16 17:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d250b4e9f8221e687347479196d86d60ef42948d857298b3716df46ab0d75b9a.png)
+[Contexto 2](../../assets/originals/b8dbf2e74508d2b830b42fbf93429b8554d0d9786fce5762dcee2c5886ea8bf7.png)
+[Contexto 3](../../assets/originals/3d4c940b460b26eff4f7c9874d32e20878f5941a7d916726caadf979d9c28377.png)
+[Contexto 4](../../assets/originals/0a2f3cb7b3980a88cc32f65d1b22e4cddf42c60dda9bc307848804be0a5b80a0.png)
+[Contexto 5](../../assets/originals/0925fc6117c0788ae7f487f28ee3cc9ea9c028f37c844e1b570c019288db9730.png)
+[Contexto 6](../../assets/originals/f58e982d874dc256c5f8ab7474185c3afdba6440d183d48fd7847b4f84ede17f.png)
+[Contexto 7](../../assets/originals/bc6d4975c91340877d1fc01595025f48ac282b01814b257227326e06eb511599.png)
+[Contexto 8](../../assets/originals/52da17e8709c4581755e4151f7263062bd965b1675a1518118253033a9741f77.png)
+
