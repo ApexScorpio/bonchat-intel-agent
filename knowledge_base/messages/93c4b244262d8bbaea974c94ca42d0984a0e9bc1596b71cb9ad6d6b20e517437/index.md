@@ -2674,3 +2674,226 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c3e9deb30619203d6ab70144e379d042353b90a6f2527e27ac55fba96d0701a8.png)
 [Contexto 8](../../assets/originals/c24a17b20b575d488ba0014c6a78f2793847086e8f508dd5e1039606cff0094a.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/08c91992bb3b562f2480a7d68da18835c9da6e854f11ad096c1fa460d4dd696f.png)
+
+```text
+vanessa, [2026.12.16 16:15]
+[ Foto ]
+
+Marramaque, [2026.12.16 16:15]
+sim
+
+sousa Pontes, [2026.12.16 16:15]
+Sim
+
+Dias, [2026.12.16 16:15]
+feito
+
+irina, [2026.12.16 16:15]
+O futuro está em suas mãos
+
+MayaCesar, [2026.12.16 16:15]
+ok
+
+Jadhy, [2026.12.16 16:15]
+vdd
+
+Daniela, [2026.12.16 16:16]
+Sim
+
+Sandra de Sá Pereira, [2026.12.16 16:16]
+Sim
+
+Barros, [2026.12.16 16:16]
+sim
+
+Susana, [2026.12.16 16:16]
+sim
+
+Gloria, [2026.12.16 16:16]
+verdade
+
+Gouveia, [2026.12.16 16:16]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.16 16:16]
+Certo
+
+Ncono, [2026.12.16 16:16]
+muito obrigado
+
+Laura, [2026.12.16 16:16]
+sim
+
+Pedro Tiago, [2026.12.16 16:16]
+o futuro está nas tuas mãos ☺️
+
+Godinho, [2026.12.16 16:16]
+[ Foto ]
+
+Nobre, [2026.12.16 16:16]
+[ Foto ]
+
+Arlinda, [2026.12.16 16:16]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c24a17b20b575d488ba0014c6a78f2793847086e8f508dd5e1039606cff0094a.png)
+[Contexto 2](../../assets/originals/758650ef6e41849ad65211f7a1906c2634a7560359c515f0d32e676567f46727.png)
+[Contexto 3](../../assets/originals/557420e1e4d72c1fa6b27e99cbdb4fd3d1aea1b20ed3d102ad99fd087468b323.png)
+[Contexto 4](../../assets/originals/687105b3ba47c5435bb65474f39b3ff8f78000df05ef4207b345885f3e826022.png)
+[Contexto 5](../../assets/originals/b9cd1b17d7f08888e442e735486872e15b182ddfa4bb94928f657ee859cd46be.png)
+[Contexto 6](../../assets/originals/bc13a8907f24d6841ffa570cd4166b4be5936dfb430a86e6ffe2916b1f993a1b.png)
+[Contexto 7](../../assets/originals/44424c294460266fd63690200c5ec08380edf0281e5d448ab9270f1e22ea36eb.png)
+[Contexto 8](../../assets/originals/08c91992bb3b562f2480a7d68da18835c9da6e854f11ad096c1fa460d4dd696f.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/3a6213826cfa7633a70078cccba592c8d4924485ee4153ae6bd0bffa9d0d1051.png)
+
+```text
+nunes, [2026.12.16 16:15]
+sim
+
+Telmo, [2026.12.16 16:15]
+[ Foto ]
+
+figueira, [2026.12.16 16:15]
+[ Foto ]
+
+Tiago Oliveira, [2026.12.16 16:15]
+com certeza
+
+Marta, [2026.12.16 16:15]
+[ Foto ]
+
+Edite, [2026.12.16 16:15]
+muito obrigada
+
+vanessa, [2026.12.16 16:15]
+[ Foto ]
+
+Marramaque, [2026.12.16 16:15]
+sim
+
+sousa Pontes, [2026.12.16 16:15]
+Sim
+
+Dias, [2026.12.16 16:15]
+feito
+
+irina, [2026.12.16 16:15]
+O futuro está em suas mãos
+
+MayaCesar, [2026.12.16 16:15]
+ok
+
+Jadhy, [2026.12.16 16:15]
+vdd
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/08c91992bb3b562f2480a7d68da18835c9da6e854f11ad096c1fa460d4dd696f.png)
+[Contexto 2](../../assets/originals/aabee74fb507b3ea05e523a19e808ed04cfbb4505113713bf75050a517ef3152.png)
+[Contexto 3](../../assets/originals/6366ae5a8aed8beb3d93385d4f6afd2b84fa993c010becf3e969a1feee578685.png)
+[Contexto 4](../../assets/originals/8e58bd6198f1f75e738bebe2e3a7ae953d9665d2324cd56f075a3ddae83e1d8e.png)
+[Contexto 5](../../assets/originals/b04db70980d19df486356ff5ce819d0d7281fe1f8c841b637e0b50d3f4ec696c.png)
+[Contexto 6](../../assets/originals/eb54c94d22c919690aacd1831e816175317c9299013847c5560c54b042366ce9.png)
+[Contexto 7](../../assets/originals/9bbea738a7cb762eae000fce65720f6f88460de2289ad204743b90230c8667d6.png)
+[Contexto 8](../../assets/originals/3a6213826cfa7633a70078cccba592c8d4924485ee4153ae6bd0bffa9d0d1051.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/069334ac7df5f0221d47cfcdaf35efe041d5b2c88bfb103448472b8fc918f3ad.png)
+
+```text
+Gustavo Gomes, [2026.12.16 16:12]
+estou trabalhando seriamente nisso
+
+Sandra Rodrigues, [2026.12.16 16:12]
+Sim
+
+Fernanda, [2026.12.16 16:12]
+sim
+
+António Gomes, [2026.12.16 16:12]
+A TIMI em 1°lugar
+
+Juvenil, [2026.12.16 16:12]
+sim
+
+jhenifer, [2026.12.16 16:12]
+Sim
+
+Marcia Prietsch, [2026.12.16 16:12]
+os dois
+
+barata, [2026.12.16 16:12]
+Sim
+
+conceição Portugal, [2026.12.16 16:12]
+claro
+
+Isabel, [2026.12.16 16:12]
+Eu irei mostrar os benefícios e se quiser vamos conhecer uma loja
+
+rhuan, [2026.12.16 16:12]
+sim
+
+Ncono, [2026.12.16 16:12]
+claro
+
+K Ferreira, [2026.12.16 16:12]
+Sim
+
+Nobre, [2026.12.16 16:12]
+Enquanto o levo a conhecer a loja dou a conhecer a empresa
+
+Flora, [2026.12.16 16:12]
+sim
+
+Cristian, [2026.12.16 16:12]
+apresentar primeiro
+
+TIMI, [2026.12.16 16:13]
+[ Foto ]
+
+TIMI, [2026.12.16 16:13]
+📢 Aviso importante de reunião TIMI
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá prémios de sorte em USDT durante a reunião.
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+TIMI, [2026.12.16 16:13]
+Agora, pedimos a cada parceiro que clique no link da transmissão em direto, entre na sala e envie a frase: "Mobilidade verde — escolha TIMI".
+
+https://youtube.com/@timiecomov?si=owWriL4Axt5RdSou
+
+TIMI, [2026.12.16 16:14]
+Isto também é uma forma de apoiar os nossos colegas da transmissão em direto, não é verdade? Esperamos que todos enviem uma frase. Muito obrigado.
+
+nunes, [2026.12.16 16:15]
+sim
+
+Telmo, [2026.12.16 16:15]
+[ Foto ]
+
+figueira, [2026.12.16 16:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a6213826cfa7633a70078cccba592c8d4924485ee4153ae6bd0bffa9d0d1051.png)
+[Contexto 2](../../assets/originals/92cc355457f54cdbbc864182b7dcd3a5608fdd23b4761ab80cddf36d3c8dd2f6.png)
+[Contexto 3](../../assets/originals/26fc573c854a48a4f2b7bac5e7d72f8f50942ae7047bed78585052049ba40d9f.png)
+[Contexto 4](../../assets/originals/dc58d62aaf430e7c3721ccc44086aa8bf4baf49207ab296c01c9e07f85773947.png)
+[Contexto 5](../../assets/originals/0deb1efe2c56b5aadc63d431cfa0436451588e314040908be6da32045976fa34.png)
+[Contexto 6](../../assets/originals/283a2e05e5db112ff1afdc5914e129fe53a4a0862c3a86c2dfed9f89473dd3bc.png)
+[Contexto 7](../../assets/originals/c771f5549085f3fefdb95ee84043e1776279a458de60951c39c6a3b1fb599710.png)
+[Contexto 8](../../assets/originals/069334ac7df5f0221d47cfcdaf35efe041d5b2c88bfb103448472b8fc918f3ad.png)
+
