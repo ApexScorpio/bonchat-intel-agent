@@ -4586,3 +4586,281 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bdccbb036f244ac46678b5d42d7a05452126464f37dd0783d4cc350673cf0eaf.png)
 [Contexto 8](../../assets/originals/623b11e4166ab414e83cc6665f7abbe042d209f2c4fb639f85be1221938099d6.png)
 
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/36d1d7a99fc6bc1239056cf3146bc32746c9c38e179b14074f3bdd3beadc85e5.png)
+
+```text
+Tavares, [2026.12.16 16:00]
+o Natal é só dia 25
+
+Almeida, [2026.12.16 16:00]
+presente
+
+figueira, [2026.12.16 16:00]
+[ Foto ]
+
+Azorianguy, [2026.12.16 16:00]
+[ Foto ]
+
+sergio, [2026.12.16 16:00]
+Obrigado james vick por mais uma recompensa ao ajudar o meu parceiro na compra do equipamento t4
+
+Claudinho, [2026.12.16 16:00]
+Vamos pra cima!
+
+Jessica, [2026.12.16 16:00]
+mas vcs não sabem ler pá....é proibido mandar essas mensagem no grupo ...vcs tbm
+
+Anabela Pires, [2026.12.16 16:00]
+Dia 24 🤣🤣
+
+Frank, [2026.12.16 16:00]
+vamos que vamos
+
+Edgar, [2026.12.16 16:00]
+👍
+
+Denis Cabral, [2026.12.16 16:00]
+🥳 🤑 🎉 🤑
+
+TIMI, [2026.12.16 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Dangelo, [2026.12.16 16:01]
+Boa tarde
+
+TIMI, [2026.12.16 16:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+TIMI, [2026.12.16 16:01]
+Caros parceiros, sabem quantas lojas parceiras a TIMI já tem atualmente?
+
+Lucas, [2026.12.16 16:01]
+3
+
+Dias, [2026.12.16 16:01]
+1100
+
+Jessica, [2026.12.16 16:02]
+1100
+
+Denis Cabral, [2026.12.16 16:02]
++ de 1300 🙄
+
+Patricia, [2026.12.16 16:02]
+1100
+
+Elaine, [2026.12.16 16:02]
+1100
+
+João Morrão, [2026.12.16 16:02]
+a minha é a 121
+
+conceição Portugal, [2026.12.16 16:02]
+100
+
+Joelma, [2026.12.16 16:02]
+Mais de 800
+
+Iolanda V., [2026.12.16 16:02]
+1150
+
+Anabela Pires, [2026.12.16 16:02]
+1100
+
+figueira, [2026.12.16 16:02]
+1100
+
+Edgar, [2026.12.16 16:02]
+n sei
+
+jbezerra, [2026.12.16 16:02]
+mais 2000
+
+Gscholz, [2026.12.16 16:02]
+2000?
+
+Lorenzo, [2026.12.16 16:02]
+mais
+
+Vieira, [2026.12.16 16:02]
+1100
+
+Carla Ventura, [2026.12.16 16:02]
+1100
+
+Juvenil, [2026.12.16 16:02]
+200
+
+Rogerio, [2026.12.16 16:02]
+não sei
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/623b11e4166ab414e83cc6665f7abbe042d209f2c4fb639f85be1221938099d6.png)
+[Contexto 2](../../assets/originals/b0f73132be732579dc5d69f8c59b61067c72dfc64ab6bbcf3cc1099c693c3212.png)
+[Contexto 3](../../assets/originals/30a57f686caf6f1535998d5d2d6be233d3be9f3aafa419c80678f53f29d19859.png)
+[Contexto 4](../../assets/originals/fbc14b4f77d2cfb241d0ab5c36cb00259567fe72be6905db6e3e1ca93ebda332.png)
+[Contexto 5](../../assets/originals/590f563664035bff68fcf3d05916ec109d80ad6c3529124282adeb5dd0af552c.png)
+[Contexto 6](../../assets/originals/3b3831ccc8d028f5fde23753028a443ee561e0118744aa04fe3f5e82ebff7731.png)
+[Contexto 7](../../assets/originals/4db3c84a5f2feb34be43310048859a82744b04e1b02f2ce05093e1ca510ededa.png)
+[Contexto 8](../../assets/originals/36d1d7a99fc6bc1239056cf3146bc32746c9c38e179b14074f3bdd3beadc85e5.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/9b038055592495ba2ae5b382b598c10e804fa3853ee4d2e959c14f447becee23.png)
+
+```text
+mariocosta, [2026.12.16 15:58]
+Boa Tarde a todos!
+
+FerMatos, [2026.12.16 15:58]
+[ Foto ]
+
+Mariana, [2026.12.16 15:58]
+Olá a todos, sou o Mariana.
+Recrutei com sucesso o 5.º membro e fui promovido a Elite S.
+Já recebi o prémio de 300 USDT do Programa de Crescimento Elite S.
+🎁 Este prémio inclui a minha comissão de recrutamento, o bónus de promoção a agente e o bónus de equipa Elite S.
+💰 Total deste prémio: 836 USDT!
+Obrigado ao gestor James Vick! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Vieira, [2026.12.16 15:58]
+boa tarde
+
+Ana, [2026.12.16 15:59]
+[ Foto ]
+
+sergio, [2026.12.16 15:59]
+[ Foto ]
+
+Manuel 👑, [2026.12.16 15:59]
+boa tarde
+
+Zezinho, [2026.12.16 15:59]
+presente.
+
+Anabela Pires, [2026.12.16 15:59]
+Presente
+
+Tavares, [2026.12.16 16:00]
+o Natal é só dia 25
+
+Almeida, [2026.12.16 16:00]
+presente
+
+figueira, [2026.12.16 16:00]
+[ Foto ]
+
+Azorianguy, [2026.12.16 16:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36d1d7a99fc6bc1239056cf3146bc32746c9c38e179b14074f3bdd3beadc85e5.png)
+[Contexto 2](../../assets/originals/ed4dfa03941fc4e90450d38578ff1328a2197568f18f0b262454cbb96d57c297.png)
+[Contexto 3](../../assets/originals/86b30bec3311a56ae9058abee0caf1bfe794ba9ded6c2ec3baaa58461237c72e.png)
+[Contexto 4](../../assets/originals/32eb82724207201096ef54e2353d939a401cc94293feb2dc1c73970a91def762.png)
+[Contexto 5](../../assets/originals/3fcceedc2ceaddc591a67d0305e281deac8f62a5a9f7c406371dc820b1e73505.png)
+[Contexto 6](../../assets/originals/eab75bc611501dd78c7e3bbfa5e7b55aa356dc51451652c82cf1334ce2aff2d5.png)
+[Contexto 7](../../assets/originals/c2e84ee13075ed0ed8ebf1eed9520883b966aa24d63341d530c322c49cbcfe5c.png)
+[Contexto 8](../../assets/originals/9b038055592495ba2ae5b382b598c10e804fa3853ee4d2e959c14f447becee23.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/ff1ced761180ac23d42692670d2aebd5b1a2a94e825c4ac778a8a6230334c0b4.png)
+
+```text
+Ângelo, [2026.12.16 15:49]
+[ Vídeo ]
+
+Rosi Soares, [2026.12.16 15:49]
+Olá a todos, sou a Rosi.
+Hoje ajudei com sucesso a Mariana, membro da minha subequipa, a ser promovida a Elite S!
+💰 Recebi com sucesso um prémio de equipa de elite de 100 USDT! 💰
+
+Ângelo, [2026.12.16 15:50]
+[ Vídeo ]
+
+Bete, [2026.12.16 15:50]
+👏👏👏😍
+
+nuñez, [2026.12.16 15:52]
+boa tarde
+
+doces, [2026.12.16 15:54]
+[ Foto ]
+
+Miguel Dias, [2026.12.16 15:54]
+[ Arquivo : 20261216_124715.jpg ]
+
+Miguel Dias, [2026.12.16 15:54]
+[ Arquivo : 20261216_124746.jpg ]
+
+doces, [2026.12.16 15:54]
+Olá a todos, sou a doces. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Jessica, [2026.12.16 15:56]
+parabéns 👏👏👏👏
+
+Rogério, [2026.12.16 15:57]
+boa tarde pessoal
+
+Laura, [2026.12.16 15:57]
+boa tarde
+
+Filipe, [2026.12.16 15:58]
+Boa tarde
+
+Taty, [2026.12.16 15:58]
+ótima tarde à todos TIMI
+
+jbezerra, [2026.12.16 15:58]
+Boa tarde
+
+TIMI, [2026.12.16 15:58]
+[ Vídeo ]
+
+Adaisa, [2026.12.16 15:58]
+boa tarde
+
+Ana, [2026.12.16 15:58]
+Presente
+
+Braz, [2026.12.16 15:58]
+😊
+
+mariocosta, [2026.12.16 15:58]
+Boa Tarde a todos!
+
+FerMatos, [2026.12.16 15:58]
+[ Foto ]
+
+Mariana, [2026.12.16 15:58]
+Olá a todos, sou o Mariana.
+Recrutei com sucesso o 5.º membro e fui promovido a Elite S.
+Já recebi o prémio de 300 USDT do Programa de Crescimento Elite S.
+🎁 Este prémio inclui a minha comissão de recrutamento, o bónus de promoção a agente e o bónus de equipa Elite S.
+💰 Total deste prémio: 836 USDT!
+Obrigado ao gestor James Vick! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b038055592495ba2ae5b382b598c10e804fa3853ee4d2e959c14f447becee23.png)
+[Contexto 2](../../assets/originals/61b4f6f0a9ce8bdb877f398212be4b7ab781ed7f3d03062756b6bf3d9b42dedf.png)
+[Contexto 3](../../assets/originals/18678c488418831ce3282e4fcedb01c2d8a960acb2d06f42a7f5bf032297fb1d.png)
+[Contexto 4](../../assets/originals/582f96df89b39968515b4d3395fded173b6c34816b4043450d36e03a068d6d39.png)
+[Contexto 5](../../assets/originals/fcf0c3f77fbe7f3b6681a3b09a0f0ce1d66f6dfcb1d0cbad30fa52afcba44f63.png)
+[Contexto 6](../../assets/originals/779386dab619130eea82d531ee79f13b6c6279607e18aa195a7659c419f30b29.png)
+[Contexto 7](../../assets/originals/1ab22c42b3beeaf42398278257b3b1a4c2fcba4afb83c37822c38b24bebd73b2.png)
+[Contexto 8](../../assets/originals/ff1ced761180ac23d42692670d2aebd5b1a2a94e825c4ac778a8a6230334c0b4.png)
+
