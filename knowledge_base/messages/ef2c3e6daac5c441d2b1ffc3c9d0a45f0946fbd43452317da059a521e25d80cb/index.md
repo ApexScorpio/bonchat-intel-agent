@@ -408,3 +408,186 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/135ab53af4fdd549ee8927ae334ef724becc33fa973fcb369f215093da07e3bc.png)
 [Contexto 8](../../assets/originals/62a97d87dd358568ce1d22a7b17c99d3aaeb0ba59461043dd54dbc0bcb2ccfc7.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/b840a234bdffeaa40c3d0240d0dcb2918b80c9aaf0b19fe32f98e9050e112edf.png)
+
+```text
+Oleg26, [2026.12.16 15:36]
+[ Foto ]
+
+Oleg26, [2026.12.16 15:36]
+[ Foto ]
+
+Oleg26, [2026.12.16 15:38]
+obrigado Orion/TIMI
+
+Victor De Avila, [2026.12.16 15:41]
+Entendido! Obrigado pela resposta 😊
+
+Ferreira, [2026.12.16 15:48]
+Boa tarde 
+Não tenho dito nada por motivos de estar doente 
+Obrigado
+
+Taty, [2026.12.16 15:59]
+de covid19?
+
+Yuca Diogo, [2026.12.16 16:39]
+Já proibiram essas mensagens. Bom dia, boa tarde, boa noite.
+
+TIMI Mall — Administrador, [2026.12.16 16:50]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.16 16:50]
+[ Vídeo ]
+
+Esteves, [2026.12.16 16:55]
+o pacote de boas vindas ou algum produto do mesmo valor não vai voltar?
+
+tenho alguns membros que queriam experimentar
+
+Marta, [2026.12.16 16:56]
+hoje cheguei comprar o equipamento 5 para o meu filho e ganhei 67€ de recompensa e o meu filho vai fazer o teste de 7 dias com o enquadramento 6
+
+Sara, [2026.12.16 17:53]
+Quanto tempo recebemos os dólares após o saque? Leva dias?
+
+Esteves, [2026.12.16 17:55]
+3 dias uteis
+
+Filipe, [2026.12.16 17:55]
+72hrs em dias úteis.
+
+TIMI Mall — Administrador, [2026.12.16 17:57]
+Por favor, fiquem atentos às informações do grupo. Se houver mais campanhas de pacotes no futuro, informarei todos.
+
+silva, [2026.12.16 17:57]
+[ Foto ]
+
+silva, [2026.12.16 17:58]
+Ainda a espera do meu investimento
+
+TIMI Mall — Administrador, [2026.12.16 17:58]
+O processo de levantamento de fundos na loja TIMI é igual ao da TIMI Bicicletas: todos têm de aguardar 72 horas. No entanto, a taxa de levantamento de fundos na loja TIMI é de 5%, e não é necessário introduzir todos os dias o código de verificação para ativar o dispositivo. O rendimento começa a ser gerado a partir do dia seguinte à compra dos produtos da loja TIMI e, quando o ciclo terminar, pode levantar livremente o capital + o rendimento.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/62a97d87dd358568ce1d22a7b17c99d3aaeb0ba59461043dd54dbc0bcb2ccfc7.png)
+[Contexto 2](../../assets/originals/1429dfca429a9062167a0bfcfdd5d4f1dfc7f9c106bdfcd4cbe4afa535825ed0.png)
+[Contexto 3](../../assets/originals/36107c6060d3d25113cfda1df86b471b5725e0b803848af6e3aa120d5dd834ee.png)
+[Contexto 4](../../assets/originals/a50fc63acea3d4482a5f3a55e80b7ebe7d5f81e7c4fb31fa55ecafa2d90fd63e.png)
+[Contexto 5](../../assets/originals/06623b3c2c8641b70974ffa7aa8af683b04c04cc194a71d9e3d276a20d532c1c.png)
+[Contexto 6](../../assets/originals/bfcb6e72b81efbba70128653d4690e9efec0bdd50c34745c6861ba29eb3cff05.png)
+[Contexto 7](../../assets/originals/e11db0ce7b6c11a4b9e5ad14ea9302b62200f92c4e028a6375642c91b74c78cf.png)
+[Contexto 8](../../assets/originals/b840a234bdffeaa40c3d0240d0dcb2918b80c9aaf0b19fe32f98e9050e112edf.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/edf8c10f4259ef316baeb8232305588e636786a8e643ba5b9b8f2eeaa3be1684.png)
+
+```text
+Jose Oliveira, [2026.12.16 13:56]
+Método de cálculo..Boa
+
+Leandro, [2026.12.16 14:19]
+[ Foto ]
+
+Leandro, [2026.12.16 14:19]
+[ Foto ]
+
+Leandro, [2026.12.16 14:19]
+[ Foto ]
+
+SiriusBar, [2026.12.16 14:56]
+Sim, acabou a campanha das sapatilhas. Esteve disponível por 5 dias apenas.
+
+Victor De Avila, [2026.12.16 15:18]
+Não vi esse pacote de boas vindas!
+
+TIMI Mall — Administrador, [2026.12.16 15:20]
+Este é o pacote de boas-vindas para novos membros de 28 de novembro; agora a campanha já terminou.
+
+Oleg26, [2026.12.16 15:36]
+[ Foto ]
+
+Oleg26, [2026.12.16 15:36]
+[ Foto ]
+
+Oleg26, [2026.12.16 15:38]
+obrigado Orion/TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e81a898ece5d485ed7036b7c4e215c0729cbb9d65996572cf70ac55b89d2bd94.png)
+[Contexto 2](../../assets/originals/9d628e8c0fcda6518482b8a56059670fcf4e7b6c473787f721645a79ca0aa7a2.png)
+[Contexto 3](../../assets/originals/45d0943d02f8c9f37cbb4a3caafc763acd3c756affc70714834c03e76379d471.png)
+[Contexto 4](../../assets/originals/6fd34756d85073fe43c689e21d212e75d8d1ee46342f7ce996840768d8db76cc.png)
+[Contexto 5](../../assets/originals/c4533ba23d66bd15520a5bee07863d3f5f62ef4409e8415e4bff89c695dc7116.png)
+[Contexto 6](../../assets/originals/7f32ae888fabc9104f31325b0f7f6ac16aebd34a3b9cb480b86ea81524e15aa1.png)
+[Contexto 7](../../assets/originals/74dc67bde422fe3c29798d0213cb9d2de1ff1d509e62e5ba2ce12b4227ce9bce.png)
+[Contexto 8](../../assets/originals/edf8c10f4259ef316baeb8232305588e636786a8e643ba5b9b8f2eeaa3be1684.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/3ab823608f9a65e23b166c6790f429df8f6882a8a67d955c891c5ff2a7738293.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.16 11:18]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.16 11:18]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.16 11:19]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+Gabriel, [2026.12.16 11:19]
+Certo
+
+Taty, [2026.12.16 11:22]
+bom dia a todos TIMI
+
+Victor De Avila, [2026.12.16 11:38]
+Qual foi esse investimento? Luvas?
+
+Diana, [2026.12.16 11:46]
+Considero que este investimento é uma luva.
+
+Tavares, [2026.12.16 11:49]
+sim as luvas.
+
+TIMI Mall — Administrador, [2026.12.16 12:33]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.16 12:33]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+Sergio Santos, [2026.12.16 13:03]
+Resgate feito. Obrigado Timi Mall.
+
+Sergio Santos, [2026.12.16 13:04]
+[ Foto ]
+
+Jose Oliveira, [2026.12.16 13:56]
+Método de cálculo..Boa
+
+Leandro, [2026.12.16 14:19]
+[ Foto ]
+
+Leandro, [2026.12.16 14:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/edf8c10f4259ef316baeb8232305588e636786a8e643ba5b9b8f2eeaa3be1684.png)
+[Contexto 2](../../assets/originals/c67dae9b97ae2bfce07b50e37e4129dcb865100a4f1a370ef6b4cbce6ac489a0.png)
+[Contexto 3](../../assets/originals/c32fdd8d87d5d0f438379daaec88f3bd1a61ecc56c798562d0b5284eae61fb0f.png)
+[Contexto 4](../../assets/originals/e700e2a5db8393691028ee3f62444dce8d3f27d8afeac34e78bb2755a3a8ada4.png)
+[Contexto 5](../../assets/originals/ee0045e172d377084eeb612e51325417a45862e77f7390098735b457d4811efa.png)
+[Contexto 6](../../assets/originals/7a0fdff04cf508af438103a79199efab95796edb9f8a4e238d0c5df93b477812.png)
+[Contexto 7](../../assets/originals/e283976d276a83cff134834529f55da2c8a36afd09fded63688997d302847559.png)
+[Contexto 8](../../assets/originals/3ab823608f9a65e23b166c6790f429df8f6882a8a67d955c891c5ff2a7738293.png)
+
