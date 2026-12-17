@@ -5206,3 +5206,239 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d2ab4a3f90e3d20e8b6be5fa976e37bc7ce448a8002a287094c1aedc20e0f111.png)
 [Contexto 8](../../assets/originals/42be50756c0585d1ce2d0bb17e64a73c5d2bdcdb42bce52cee2a6ae344f0dd65.png)
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/a08854b60908ee627b521762dc13ae4d02a01b6b4587edf6f450f252c39df784.png)
+
+```text
+Bob, [2026.12.16 12:16]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+João silva, [2026.12.16 12:18]
+boa tarde
+
+Bob, [2026.12.16 12:18]
+Junte-se a nós todas as noites às 19:30 para explorar juntos mais conteúdos interessantes sobre a TIMI! Na minha transmissão em direto, não só pode aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão: 15 de dezembro de 2026 (terça-feira), 19:30 - 20:30
+
+Link da transmissão: https://www.youtube.com/live/qd7tdWG7irQ?is=K_0r3Tcr9Zp2BfNM
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Leonardo, [2026.12.16 12:18]
+Olá a todos, sou o Leonardo. Acabei de convidar 1 amigo, o Custódio, para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Custódio, [2026.12.16 12:21]
+[ Foto ]
+
+Custódio, [2026.12.16 12:22]
+Agradeço ao meu convidante Leonardo por me ter ajudado a comprar o dispositivo T4, o que me permitiu juntar-me ao TIMI com sucesso, fazer parte da equipa de amigos e tornar-me parceiro TIMI. Pessoal, vejam: posso usufruir de 5 dias do dispositivo T5, que rende 63 USDT por dia.
+
+TIMI, [2026.12.16 12:27]
+[ Vídeo ]
+
+Pedro, [2026.12.16 12:29]
+[ Foto ]
+
+Pedro, [2026.12.16 12:29]
+Olá a todos. Hoje concluí o desafio que tinha definido com o Theodore: a equipa passou de 21 para 42 pessoas em 15 dias — hoje é o 11.º dia — e concluí o desafio com sucesso, recebendo uma recompensa de 1000 USDT. Agradeço aos membros da minha equipa pela ajuda que me deram.
+
+TIMI, [2026.12.16 12:31]
+[ Vídeo ]
+
+TIMI, [2026.12.16 12:45]
+[ Vídeo ]
+
+Ciso, [2026.12.16 12:57]
+boa tarde
+
+TIMI, [2026.12.16 13:00]
+[ Vídeo ]
+
+TIMI, [2026.12.16 13:00]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.16 13:04]
+[ Vídeo ]
+
+TIMI, [2026.12.16 13:04]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42be50756c0585d1ce2d0bb17e64a73c5d2bdcdb42bce52cee2a6ae344f0dd65.png)
+[Contexto 2](../../assets/originals/92ed5c65bdaa2fa1e04e627d9e9dad5f7261fee3833715c4a9f05ad89b362ed1.png)
+[Contexto 3](../../assets/originals/90edc927136df9d4ac0e6a85d7b27268b98e4e0ac3afa68823e5f8a9627ff000.png)
+[Contexto 4](../../assets/originals/d0e01cf769a7bfc52730b358ecccc9bd6a878c69ff2b45811c6773369aa42aa9.png)
+[Contexto 5](../../assets/originals/a6ebe043f8c7bf16e8ae6aace7767ca0f61405dcaf28939c8d30ae502af565a0.png)
+[Contexto 6](../../assets/originals/82ffe64d5849c26edb9851428431bfdabda6b0b09f83c3f6df0e6a4ae2eecdfd.png)
+[Contexto 7](../../assets/originals/2cc255af585573c8e2ef20e146b8bf88ce2fe3ef40d85db12f1845d4a7858722.png)
+[Contexto 8](../../assets/originals/a08854b60908ee627b521762dc13ae4d02a01b6b4587edf6f450f252c39df784.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/ba9188ce914002a53db4b70148921642843399c6921e65734aef3fcb1ec0edd7.png)
+
+```text
+TIMI, [2026.12.16 11:42]
+🎉🎉🎉A parceira Mónica, da região de Tomar, organizou uma sessão de formação presencial para a equipa, com mais de 25 participantes!
+
+A formação presencial não só ajuda os parceiros a compreender mais claramente o conteúdo e o modo de funcionamento do projeto, como esperamos também que mais parceiros organizem ativamente atividades semelhantes. 👏💪
+
+TIMI, [2026.12.16 11:43]
+[ Vídeo ]
+
+Costa, [2026.12.16 11:47]
+[ Foto ]
+
+Brenda, [2026.12.16 11:52]
+bom dia
+
+TIMI, [2026.12.16 12:03]
+[ Vídeo ]
+
+jorge ssntos, [2026.12.16 12:13]
+[ Foto ]
+
+Bob, [2026.12.16 12:14]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Leonardo, [2026.12.16 12:16]
+[ Foto ]
+
+Bob, [2026.12.16 12:16]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+João silva, [2026.12.16 12:18]
+boa tarde
+
+Bob, [2026.12.16 12:18]
+Junte-se a nós todas as noites às 19:30 para explorar juntos mais conteúdos interessantes sobre a TIMI! Na minha transmissão em direto, não só pode aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão: 15 de dezembro de 2026 (terça-feira), 19:30 - 20:30
+
+Link da transmissão: https://www.youtube.com/live/qd7tdWG7irQ?is=K_0r3Tcr9Zp2BfNM
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Leonardo, [2026.12.16 12:18]
+Olá a todos, sou o Leonardo. Acabei de convidar 1 amigo, o Custódio, para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a08854b60908ee627b521762dc13ae4d02a01b6b4587edf6f450f252c39df784.png)
+[Contexto 2](../../assets/originals/c74c17b90e835b70f719b07cce500ac9cd65dffa8fc09ada6f8a65b0b0f07981.png)
+[Contexto 3](../../assets/originals/dc0c216fb8e195f8982c6ccc6d1280bd07026294deafadab8610c3650bb8bd56.png)
+[Contexto 4](../../assets/originals/212960346cafc5479e3924d9bdea6cae9a1d2057418e5230185d53d7405d3d47.png)
+[Contexto 5](../../assets/originals/e6e6af7e267257988af4eb0cc1ca30740c35b5b50f468b75ee0ea11af9274b8e.png)
+[Contexto 6](../../assets/originals/a4eb724f4b14c80eaac38e176f0ba24ed1ca38240385c48d8f04dea498a08782.png)
+[Contexto 7](../../assets/originals/637a15f9cfbdd36a79802bdb38daaf4dd79da149501121ee46c8252958c0f567.png)
+[Contexto 8](../../assets/originals/ba9188ce914002a53db4b70148921642843399c6921e65734aef3fcb1ec0edd7.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/aaec066f577c9a3fd069e7a646a5767d6935df9923d4506a4f740dca8940b10e.png)
+
+```text
+Santiago, [2026.12.16 11:36]
+[ Foto ]
+
+Santiago, [2026.12.16 11:36]
+Bom dia, mais um levantamento com sucesso.
+
+Jeferson, [2026.12.16 11:36]
+[ Foto ]
+
+OTEIMOSO, [2026.12.16 11:37]
+fico feliz ao ver os vossos levantamentos
+
+Ana, [2026.12.16 11:38]
+[ Foto ]
+
+Ana, [2026.12.16 11:38]
+Hoje comprei o dispositivo T5 para o meu amigo.
+
+Recompensa de recrutamento: 405 USDT
+Recompensa de 50%: 202,5 USDT
+
+Eu obtive um total acumulado de: 607,5 USDT
+
+O meu amigo obteve 7 dias de direito de utilização do T6: 121x7=847 USDT
+
+Agradeço ao meu gestor e também à empresa TIMI!
+
+Ana, [2026.12.16 11:38]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 11:39]
+muito estranho, mas sei que há parceiros que têm encontrado dificuldades em entrar, poderá ser um bug. Espero que se resolva pelo melhor 🙏
+
+Santiago, [2026.12.16 11:39]
+Fico também contente por ajudar e motivar .
+
+TIMI, [2026.12.16 11:42]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:42]
+🎉🎉🎉A parceira Mónica, da região de Tomar, organizou uma sessão de formação presencial para a equipa, com mais de 25 participantes!
+
+A formação presencial não só ajuda os parceiros a compreender mais claramente o conteúdo e o modo de funcionamento do projeto, como esperamos também que mais parceiros organizem ativamente atividades semelhantes. 👏💪
+
+TIMI, [2026.12.16 11:43]
+[ Vídeo ]
+
+Costa, [2026.12.16 11:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/71db072f80c45a19965fe0b6cb824ef418ce374b193982e1a71432464a03d6cd.png)
+[Contexto 2](../../assets/originals/5c6d4b5717d7df04856c2914d5aac70f81738842a3342227b8ed7c6a82c74c90.png)
+[Contexto 3](../../assets/originals/6e99f655fa9e39f8c6782cf65c7c5038127a269edde326a7bbf49854b9fb7c61.png)
+[Contexto 4](../../assets/originals/7f0b800887fd5df87e87971bece9c5a1d29ec6c8152ee9cf2706d6b577b5a19e.png)
+[Contexto 5](../../assets/originals/722b8dda8a6e5757b4470c8a6ef2eb8c0fad88ae71b0502509197d4175707275.png)
+[Contexto 6](../../assets/originals/e6867febd6148a67e364a844fc463178d353d707b9a8cdf6044592a2a0f60617.png)
+[Contexto 7](../../assets/originals/983b39b3630e7d423271c7ff4e3ef80cb2df83c1a26b9777d7e619db7475908d.png)
+[Contexto 8](../../assets/originals/aaec066f577c9a3fd069e7a646a5767d6935df9923d4506a4f740dca8940b10e.png)
+
