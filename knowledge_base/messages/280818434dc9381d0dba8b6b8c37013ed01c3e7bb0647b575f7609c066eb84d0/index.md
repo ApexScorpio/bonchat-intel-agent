@@ -1,0 +1,1253 @@
+# TIMI--NO.08
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/bbde2741698159842e922bda8c9c9a7b2561c283305f08be4a0128c3ed35b469.png)
+
+```text
+TIMI-Jonathan, [2026.12.16 20:32]
+Sempre acreditei que o desenvolvimento sustentável de um mercado não depende da força de uma só pessoa, mas sim de um grupo de pessoas dispostas a assumir responsabilidades e a crescer continuamente.
+
+TIMI-Jonathan, [2026.12.16 20:32]
+As oportunidades são para quem está preparado, e as honras pertencem a quem verdadeiramente passa à ação!
+
+TIMI-Jonathan, [2026.12.16 20:33]
+Ainda faltam 15 dias. Espero que cada gestor me faça recomendações com base no excelente desempenho de cada equipa.
+
+TIMI-Jonathan, [2026.12.16 20:33]
+Cada líder de equipa e cada parceiro têm ainda 15 dias para mostrar o seu talento, para que a empresa e o vosso gestor vejam a vossa capacidade e o vosso empenho e façam a sua escolha.
+
+TIMI-Jonathan, [2026.12.16 20:33]
+A TIMI é um palco que permite a todos mostrar capacidades, realizar o seu valor e desenvolver-se em conjunto. Todos têm oportunidade, mas as oportunidades conquistam-se com ação e resultados!
+
+TIMI-Jonathan, [2026.12.16 20:34]
+Espero ver, na reunião de fim de ano no final do mês, os nomes de mais parceiros excelentes, e também espero que em 2027 haja mais caras novas a subir ao palco que lhes pertence.
+
+TIMI-Jonathan, [2026.12.16 20:34]
+Vamos juntos pôr um ponto final brilhante em 2026 e preparar-nos também para o desenvolvimento de 2027!
+Obrigado a todos!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bbde2741698159842e922bda8c9c9a7b2561c283305f08be4a0128c3ed35b469.png)
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/bfadb908250bb672c11451affd2fb9ac1366669a142e926f690f67d591de17af.png)
+
+```text
+TIMI-Jonathan, [2026.12.16 20:23]
+Após o desenvolvimento deste ano, a TIMI já entrou numa nova fase de desenvolvimento. Cada vez mais parceiros se juntaram, cada vez mais pessoas começaram a assumir responsabilidades de gestão de equipa, e também muitos parceiros excelentes, através do seu próprio esforço, fizeram progressos na expansão do mercado, na formação de equipas e no desenvolvimento do negócio.
+
+TIMI-Jonathan, [2026.12.16 20:23]
+Todos estes esforços, vejo-os com os meus próprios olhos, e espero que o empenho de todos possa receber o reconhecimento que merece! Por isso, este ano planeio solicitar especialmente um lote de recompensas de fim de ano, com vagas reais de recompensa, para distinguir os talentos excelentes que se destacaram este ano.
+
+TIMI-Jonathan, [2026.12.16 20:26]
+Vagas para as recompensas de fim de ano de 2026:
+Vamos realizar a avaliação anual.
+Melhor Gestor do Ano: 400000 USDT
+(número de vagas a definir)
+Prémio Anual de Melhor Proatividade: 20000 (3 pessoas)
+Prémio Anual de Melhor Equipa: 8000 (5 pessoas)
+Prémio Anual de Melhor Agente: 2000 (30 pessoas)
+Prémio Anual de Melhor Líder do MALL: 1000 (30 pessoas)
+
+TIMI-Jonathan, [2026.12.16 20:27]
+Isto não é apenas uma recompensa, mas sim o reconhecimento do esforço, da dedicação e do contributo real de todos ao longo do último ano.
+
+TIMI-Jonathan, [2026.12.16 20:28]
+A seguir, espero que cada gestor verifique cuidadosamente a sua equipa e identifique, até ao final do mês, as pessoas que verdadeiramente se dedicaram e agiram e que merecem reconhecimento.
+
+TIMI-Jonathan, [2026.12.16 20:29]
+Não olhamos apenas para o nível de uma pessoa, nem apenas para o número de membros da equipa — mais importante ainda é o contributo que essa pessoa deu.
+
+TIMI-Jonathan, [2026.12.16 20:30]
+Por exemplo:
+Participou ativamente na expansão do mercado e trouxe novos resultados de mercado para a TIMI?
+Formou cuidadosamente novos membros e ajudou os membros da equipa a crescer?
+Assumiu proativamente responsabilidades de gestão de equipa e ajudou a resolver problemas concretos?
+Tem boa capacidade de execução e consegue liderar a implementação das orientações de trabalho da empresa?
+Continua a contribuir no seu próprio posto de trabalho e criou valor para o desenvolvimento da equipa?
+
+TIMI-Jonathan, [2026.12.16 20:30]
+Espero que os gestores não recomendem apenas as pessoas com resultados destacados na equipa, mas sim aqueles que estão verdadeiramente dispostos a dedicar-se, capazes de assumir responsabilidades e que merecem ser desenvolvidos a longo prazo.
+
+TIMI-Jonathan, [2026.12.16 20:30]
+A empresa está também atualmente a preparar antecipadamente talentos para o desenvolvimento do próximo mercado, na esperança de descobrir mais parceiros excelentes com capacidade, capacidade de execução e potencial de gestão.
+
+TIMI-Jonathan, [2026.12.16 20:31]
+O talento não aparece apenas numa equipa, nem deve concentrar-se apenas num determinado nível. Cada pessoa que se dedica seriamente e cria verdadeiramente valor merece ser vista.
+
+TIMI-Jonathan, [2026.12.16 20:31]
+Por isso, cada gestor deve organizar cuidadosamente a lista da equipa e recomendar os talentos excelentes.
+
+TIMI-Jonathan, [2026.12.16 20:31]
+Caros parceiros, hoje faltam apenas cerca de 15 dias para o fim de 2026.
+
+TIMI-Jonathan, [2026.12.16 20:31]
+Espero que todos levem a sério cada um dos próximos dias.
+Cada gestor, com base no desempenho real da sua equipa, organize cuidadosamente a lista de recomendação de talentos excelentes.
+
+TIMI-Jonathan, [2026.12.16 20:31]
+Cada líder de equipa deve também mostrar à empresa a sua capacidade de execução, capacidade de gestão e contributo real.
+
+TIMI-Jonathan, [2026.12.16 20:32]
+Cada parceiro comum tem igualmente a oportunidade de provar à equipa a sua capacidade através das suas próprias ações, resultados e crescimento.
+
+TIMI-Jonathan, [2026.12.16 20:32]
+Não pensem que, por serem apenas parceiros comuns, não têm oportunidades; nem pensem que, por já serem agentes, podem deixar de progredir.
+
+TIMI-Jonathan, [2026.12.16 20:32]
+A TIMI precisa de talentos em constante crescimento, de pessoas capazes de assumir responsabilidades, ajudar a equipa a desenvolver-se e criar valor para o mercado.
+
+TIMI-Jonathan, [2026.12.16 20:32]
+Sempre acreditei que o desenvolvimento sustentável de um mercado não depende da força de uma só pessoa, mas sim de um grupo de pessoas dispostas a assumir responsabilidades e a crescer continuamente.
+
+TIMI-Jonathan, [2026.12.16 20:32]
+As oportunidades são para quem está preparado, e as honras pertencem a quem verdadeiramente passa à ação!
+
+TIMI-Jonathan, [2026.12.16 20:33]
+Ainda faltam 15 dias. Espero que cada gestor me faça recomendações com base no excelente desempenho de cada equipa.
+
+TIMI-Jonathan, [2026.12.16 20:33]
+Cada líder de equipa e cada parceiro têm ainda 15 dias para mostrar o seu talento, para que a empresa e o vosso gestor vejam a vossa capacidade e o vosso empenho e façam a sua escolha.
+
+TIMI-Jonathan, [2026.12.16 20:33]
+A TIMI é um palco que permite a todos mostrar capacidades, realizar o seu valor e desenvolver-se em conjunto. Todos têm oportunidade, mas as oportunidades conquistam-se com ação e resultados!
+
+TIMI-Jonathan, [2026.12.16 20:34]
+Espero ver, na reunião de fim de ano no final do mês, os nomes de mais parceiros excelentes, e também espero que em 2027 haja mais caras novas a subir ao palco que lhes pertence.
+
+TIMI-Jonathan, [2026.12.16 20:34]
+Vamos juntos pôr um ponto final brilhante em 2026 e preparar-nos também para o desenvolvimento de 2027!
+Obrigado a todos!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bbde2741698159842e922bda8c9c9a7b2561c283305f08be4a0128c3ed35b469.png)
+[Contexto 2](../../assets/originals/975d3b480d11b4966685d79c3dd0ee925dd6f3ebdf63230ac1cfd4edc0786ca4.png)
+[Contexto 3](../../assets/originals/9ddd7fe406f703a687edcf3a66a8a2537c3fd7bf760cd9a009d805d00937ae04.png)
+[Contexto 4](../../assets/originals/f3224dbe682c703efd0283b61b66bd6c95a5930156a8d239899d257b80ab33ae.png)
+[Contexto 5](../../assets/originals/32fce684c9292081c77badd49d140940d1fde425edcba2788235cce874d1c999.png)
+[Contexto 6](../../assets/originals/016d60e0e2419552f941a08f67f9cd72f6e0df54b0e4d0a2f1311bb0b38949ce.png)
+[Contexto 7](../../assets/originals/9f902ca48097d00ebe9540fbba9fbf7a2c8d23729cd9aa4bc868c1440d9cc08e.png)
+[Contexto 8](../../assets/originals/bfadb908250bb672c11451affd2fb9ac1366669a142e926f690f67d591de17af.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/a0e5118ce93fcbb092b0c329c48cc22213ea72bdca0baff692d015bbd0574a00.png)
+
+```text
+TIMI-Jonathan, [2026.12.16 20:19]
+Espero que no futuro possa ver frequentemente todos a partilhar no grupo crescimentos e resultados reais. Ao ver-vos a progredir continuamente, também ficarei sinceramente feliz por todos!
+
+TIMI-Jonathan, [2026.12.16 20:21]
+A seguir, gostaria de partilhar convosco uma boa notícia, algo que todos têm vindo a aguardar com expectativa — as recompensas de fim de ano da TIMI de 2026!
+
+TIMI-Jonathan, [2026.12.16 20:22]
+Faltam cerca de 15 dias para o fim de 2026. No final do mês, planeio realizar para todos uma reunião especial de fim de ano, para rever o desenvolvimento da TIMI ao longo deste ano e também distinguir os parceiros que se destacaram este ano e deram contributos para o mercado.
+
+TIMI-Jonathan, [2026.12.16 20:22]
+Em 2025, a TIMI acabou de entrar num novo mercado e todo o mercado ainda estava na fase inicial. Precisávamos de expandir o mercado, construir equipas, procurar parceiros e também de lançar as bases passo a passo.
+
+TIMI-Jonathan, [2026.12.16 20:22]
+Por isso, em 2025 não criámos recompensas de fim de ano específicas.
+
+TIMI-Jonathan, [2026.12.16 20:23]
+Após o desenvolvimento deste ano, a TIMI já entrou numa nova fase de desenvolvimento. Cada vez mais parceiros se juntaram, cada vez mais pessoas começaram a assumir responsabilidades de gestão de equipa, e também muitos parceiros excelentes, através do seu próprio esforço, fizeram progressos na expansão do mercado, na formação de equipas e no desenvolvimento do negócio.
+
+TIMI-Jonathan, [2026.12.16 20:23]
+Todos estes esforços, vejo-os com os meus próprios olhos, e espero que o empenho de todos possa receber o reconhecimento que merece! Por isso, este ano planeio solicitar especialmente um lote de recompensas de fim de ano, com vagas reais de recompensa, para distinguir os talentos excelentes que se destacaram este ano.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0e5118ce93fcbb092b0c329c48cc22213ea72bdca0baff692d015bbd0574a00.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/1b8fa4098ac1012de42576fbcc47612cd359a62994d6fa4009216cad2922396d.png)
+
+```text
+TIMI-Jonathan, [2026.12.16 20:15]
+Nestes casos, alguns parceiros, através do estudo e da execução contínuos, atingiram em relativamente pouco tempo o objetivo de 2500 euros ou até mais de rendimento; outros parceiros lançaram proativamente desafios pessoais aos seus gestores e, com ações concretas, concluíram o desafio e ganharam as recompensas que lhes pertencem — um iPhone 18 ou recompensas em USDT!
+
+TIMI-Jonathan, [2026.12.16 20:17]
+Além disso, vi também que alguns parceiros de equipas de excelência lançaram já proativamente um desafio automóvel ao seu gestor, e o desafio encontra-se atualmente em curso!
+
+Aguardo com grande expectativa ver-vos concluir o desafio com êxito e conquistar o vosso próprio automóvel!
+
+TIMI-Jonathan, [2026.12.16 20:17]
+O que eu realmente espero que todos vejam não é apenas um telemóvel nem apenas um número de rendimento, mas sim a atitude de quererem aprender proativamente, definir objetivos e passarem à ação.
+
+TIMI-Jonathan, [2026.12.16 20:17]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.16 20:17]
+Vejam novamente estes três passos. São os que partilhámos anteriormente. Esperamos que todos, tendo em conta a vossa situação real, contactem proativamente o gestor para conhecer os requisitos específicos e definam um plano adequado a vocês próprios.
+
+TIMI-Jonathan, [2026.12.16 20:18]
+Se já atingiu o objetivo, esperamos que continue a esforçar-se, rumo ao próximo objetivo de rendimento, e que partilhe a sua experiência com os membros da equipa, para que eles também atinjam este nível de rendimento.
+
+TIMI-Jonathan, [2026.12.16 20:18]
+Se ainda não atingiu o objetivo de 2500 euros por mês, contacte proativamente o seu gestor ou superior para saber que condições lhe faltam e defina um plano de desenvolvimento adequado a si próprio.
+
+TIMI-Jonathan, [2026.12.16 20:19]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.16 20:19]
+Especialmente agora, a empresa está a realizar a campanha de benefícios de fim de ano. Podem aproveitar esta oportunidade para conhecer as novidades de desenvolvimento e ver que benefícios podem obter.
+
+TIMI-Jonathan, [2026.12.16 20:19]
+Espero que no futuro possa ver frequentemente todos a partilhar no grupo crescimentos e resultados reais. Ao ver-vos a progredir continuamente, também ficarei sinceramente feliz por todos!
+
+TIMI-Jonathan, [2026.12.16 20:21]
+A seguir, gostaria de partilhar convosco uma boa notícia, algo que todos têm vindo a aguardar com expectativa — as recompensas de fim de ano da TIMI de 2026!
+
+TIMI-Jonathan, [2026.12.16 20:22]
+Faltam cerca de 15 dias para o fim de 2026. No final do mês, planeio realizar para todos uma reunião especial de fim de ano, para rever o desenvolvimento da TIMI ao longo deste ano e também distinguir os parceiros que se destacaram este ano e deram contributos para o mercado.
+
+TIMI-Jonathan, [2026.12.16 20:22]
+Em 2025, a TIMI acabou de entrar num novo mercado e todo o mercado ainda estava na fase inicial. Precisávamos de expandir o mercado, construir equipas, procurar parceiros e também de lançar as bases passo a passo.
+
+TIMI-Jonathan, [2026.12.16 20:22]
+Por isso, em 2025 não criámos recompensas de fim de ano específicas.
+
+TIMI-Jonathan, [2026.12.16 20:23]
+Após o desenvolvimento deste ano, a TIMI já entrou numa nova fase de desenvolvimento. Cada vez mais parceiros se juntaram, cada vez mais pessoas começaram a assumir responsabilidades de gestão de equipa, e também muitos parceiros excelentes, através do seu próprio esforço, fizeram progressos na expansão do mercado, na formação de equipas e no desenvolvimento do negócio.
+
+TIMI-Jonathan, [2026.12.16 20:23]
+Todos estes esforços, vejo-os com os meus próprios olhos, e espero que o empenho de todos possa receber o reconhecimento que merece! Por isso, este ano planeio solicitar especialmente um lote de recompensas de fim de ano, com vagas reais de recompensa, para distinguir os talentos excelentes que se destacaram este ano.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0e5118ce93fcbb092b0c329c48cc22213ea72bdca0baff692d015bbd0574a00.png)
+[Contexto 2](../../assets/originals/63871f88e4588199f3cec2ac33dad739e348b4cdad5ce9e9508e3c61bc8c0a9c.png)
+[Contexto 3](../../assets/originals/2f7e3bcf190e373dc7abf1914b89bfb64fac5e1989977820ace5cb1c9cf0815c.png)
+[Contexto 4](../../assets/originals/75c178bd7218ff714ee491d1a07557193786ae042f1797721e69d6929cb9787d.png)
+[Contexto 5](../../assets/originals/afe22ab3551b3f1fe86f84e5a49980d6768d93c0ec68e22ec2046c7d92700bda.png)
+[Contexto 6](../../assets/originals/7320376733376e69bcf07e3494e897c5a44041216d9a15eb25024a57cb813946.png)
+[Contexto 7](../../assets/originals/aaee97eae1e421ebdf2f44e035dd766a662225191c1b30dc22ce8b1f35088b96.png)
+[Contexto 8](../../assets/originals/1b8fa4098ac1012de42576fbcc47612cd359a62994d6fa4009216cad2922396d.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/3f664359fff7c0edc9b9c672836600093382ab792db9cc4f7bb2668a0ec0eaf2.png)
+
+```text
+TIMI, [2026.12.16 19:00]
+Quanto tempo precisarias de trabalhar para ganhar 4.700 dólares?
+
+TIMI, [2026.12.16 19:00]
+Uma semana, um mês, dois meses, vários meses ou até meio ano?
+
+TIMI, [2026.12.16 19:01]
+Todos podem refletir seriamente sobre esta questão e, tendo em conta os rendimentos do vosso trabalho atual, pensar quanto tempo e esforço precisam de dedicar para conseguir juntar este montante.
+
+TIMI, [2026.12.16 19:02]
+A maioria dos parceiros tem o seu próprio emprego e, contando apenas com os rendimentos de um trabalho normal, em condições habituais, poderá precisar de dois a três meses para ganhar 4.700 dólares.
+
+TIMI, [2026.12.16 19:02]
+Isto também nos permite compreender melhor a relação entre o tempo e os rendimentos, bem como o esforço que cada pessoa precisa de fazer para alcançar os seus objetivos financeiros.
+
+TIMI, [2026.12.16 19:02]
+Mas, na TIMI, na equipa do nosso gestor Alexey, temos um parceiro que conseguiu alcançar um rendimento de 4.700 dólares em apenas 13 dias!
+
+TIMI, [2026.12.16 19:02]
+[ Vídeo ]
+
+TIMI, [2026.12.16 19:03]
+[ Vídeo ]
+
+TIMI, [2026.12.16 19:04]
+Isto significa que, em menos de meio mês, conseguiu alcançar um rendimento que muitas pessoas precisam de dois a três meses de trabalho para atingir.
+
+TIMI, [2026.12.16 19:04]
+Isto também nos mostra que a TIMI oferece mais oportunidades de desenvolvimento aos seus parceiros.
+
+TIMI, [2026.12.16 19:05]
+Para alguns parceiros com rendimentos mais elevados, 4.700 dólares podem não representar um valor significativo, podendo até considerar que esta quantia não é assim tão atrativa.
+
+TIMI, [2026.12.16 19:05]
+Mas, se conseguisses obter um rendimento de 2.175 dólares num único dia, como avaliarias um resultado destes?
+
+TIMI, [2026.12.16 19:05]
+[ Vídeo ]
+
+TIMI, [2026.12.16 19:06]
+Um parceiro da equipa do gestor Theodore conseguiu obter um rendimento de 2.175 dólares em apenas um dia!
+
+TIMI, [2026.12.16 19:06]
+Na realidade, na TIMI, todos os parceiros têm a oportunidade de alcançar este tipo de desenvolvimento e resultados financeiros.
+
+TIMI, [2026.12.16 19:07]
+O mais importante é saber se estamos dispostos a tomar a iniciativa, participar ativamente e aproveitar ao máximo a plataforma e os recursos disponibilizados pela empresa.
+
+TIMI-Jonathan, [2026.12.16 20:14]
+🔥 Este parceiro, com dois meses na TIMI, obteve 2200 USDT de rendimento num só dia.
+
+TIMI-Jonathan, [2026.12.16 20:14]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.16 20:14]
+Este parceiro juntou-se à empresa TIMI e, num só dia, alcançou um rendimento de 2330 USDT.
+
+TIMI-Jonathan, [2026.12.16 20:14]
+Podem ver estes vídeos. Há ainda muitos casos de parceiros excelentes que não vou mostrar um a um; basta que todos estejam atentos ao grupo no dia a dia para verem o seu crescimento e as suas partilhas.
+
+TIMI-Jonathan, [2026.12.16 20:15]
+Nestes casos, alguns parceiros, através do estudo e da execução contínuos, atingiram em relativamente pouco tempo o objetivo de 2500 euros ou até mais de rendimento; outros parceiros lançaram proativamente desafios pessoais aos seus gestores e, com ações concretas, concluíram o desafio e ganharam as recompensas que lhes pertencem — um iPhone 18 ou recompensas em USDT!
+
+TIMI-Jonathan, [2026.12.16 20:17]
+Além disso, vi também que alguns parceiros de equipas de excelência lançaram já proativamente um desafio automóvel ao seu gestor, e o desafio encontra-se atualmente em curso!
+
+Aguardo com grande expectativa ver-vos concluir o desafio com êxito e conquistar o vosso próprio automóvel!
+
+TIMI-Jonathan, [2026.12.16 20:17]
+O que eu realmente espero que todos vejam não é apenas um telemóvel nem apenas um número de rendimento, mas sim a atitude de quererem aprender proativamente, definir objetivos e passarem à ação.
+
+TIMI-Jonathan, [2026.12.16 20:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b8fa4098ac1012de42576fbcc47612cd359a62994d6fa4009216cad2922396d.png)
+[Contexto 2](../../assets/originals/69d46e9a2ea90b1c763b2d7bced3bab73d5d33c6ae68d17b50cf99249b12f721.png)
+[Contexto 3](../../assets/originals/5ca4f0841d79e739bbc6a657d4c50920dc1d494a3153d0d246538e3bef61d574.png)
+[Contexto 4](../../assets/originals/2229d28315f21bc25280aa850265d2b5472cd5a2ed8202b91ca38ae1f5ec7cc9.png)
+[Contexto 5](../../assets/originals/dc8aea762c0686eaba597c7d9c085732a7042707fc8c556db17d4417ec628d12.png)
+[Contexto 6](../../assets/originals/7360d3cf262119e1f809269c95afbedeb38c6e2520144276aac5baa7b752e5d6.png)
+[Contexto 7](../../assets/originals/e469c15f47571eab00cd7c19d08149168255080f9b946c4e9140f67d86fd91cf.png)
+[Contexto 8](../../assets/originals/3f664359fff7c0edc9b9c672836600093382ab792db9cc4f7bb2668a0ec0eaf2.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/acb5ed16748041bcb644d622f64df775cafc64aa0a9c09181fc8e58a20f8761f.png)
+
+```text
+carlos, [2026.12.16 18:53]
+Olá a todos! 👋😊
+Sou o Carlos 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+💵 Bónus de recompensa: 50 USDT
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30+30+30=90
+
+Agradeço especialmente ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Sérgio, [2026.12.16 18:55]
+👏🏻👏🏻
+
+Ricardo, [2026.12.16 18:55]
+👏👏👏
+
+TIMI, [2026.12.16 18:59]
+Caros parceiros, boa noite a todos!
+
+TIMI, [2026.12.16 19:00]
+Agora, peço a todos que reflitam primeiro sobre uma questão.
+
+TIMI, [2026.12.16 19:00]
+Quanto tempo precisarias de trabalhar para ganhar 4.700 dólares?
+
+TIMI, [2026.12.16 19:00]
+Uma semana, um mês, dois meses, vários meses ou até meio ano?
+
+TIMI, [2026.12.16 19:01]
+Todos podem refletir seriamente sobre esta questão e, tendo em conta os rendimentos do vosso trabalho atual, pensar quanto tempo e esforço precisam de dedicar para conseguir juntar este montante.
+
+TIMI, [2026.12.16 19:02]
+A maioria dos parceiros tem o seu próprio emprego e, contando apenas com os rendimentos de um trabalho normal, em condições habituais, poderá precisar de dois a três meses para ganhar 4.700 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/acb5ed16748041bcb644d622f64df775cafc64aa0a9c09181fc8e58a20f8761f.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/42a826f940deda79a6f1a94019690c7287e3286fb53a64fd10bd0b1e56e18fb4.png)
+
+```text
+João Victor, [2026.12.16 18:48]
+boa tarde a todos!!!!
+
+TIMI, [2026.12.16 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.16 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.16 18:49]
+🔥🔥🔥Os parceiros que tratarem da adesão à equipa presencialmente no Centro de Experiência TIMI podem ainda participar na atividade de abrir envelopes vermelhos para ganhar dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência, para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+Nini, [2026.12.16 18:49]
+.
+
+André, [2026.12.16 18:50]
+estou presente
+
+marcinha do litoral sp, [2026.12.16 18:50]
+presente
+
+Stephanie, [2026.12.16 18:51]
+boa tarde
+
+Flavia, [2026.12.16 18:51]
+Presente
+
+Carlinda, [2026.12.16 18:52]
+Já chegámos todos mas a reunião do Jonathan só começa às oito
+
+Carlinda, [2026.12.16 18:52]
+[ Foto ]
+
+Man, [2026.12.16 18:52]
+Boa tarde
+
+Micaela Meireles, [2026.12.16 18:52]
+podes usar o teu cartão de crédito
+
+Vailavai, [2026.12.16 18:52]
+Instala o OKX que é muito bom se quizeres eu mando te o convite e registas te.
+
+carlos, [2026.12.16 18:53]
+Olá a todos! 👋😊
+Sou o Carlos 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+💵 Bónus de recompensa: 50 USDT
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30+30+30=90
+
+Agradeço especialmente ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Sérgio, [2026.12.16 18:55]
+👏🏻👏🏻
+
+Ricardo, [2026.12.16 18:55]
+👏👏👏
+
+TIMI, [2026.12.16 18:59]
+Caros parceiros, boa noite a todos!
+
+TIMI, [2026.12.16 19:00]
+Agora, peço a todos que reflitam primeiro sobre uma questão.
+
+TIMI, [2026.12.16 19:00]
+Quanto tempo precisarias de trabalhar para ganhar 4.700 dólares?
+
+TIMI, [2026.12.16 19:00]
+Uma semana, um mês, dois meses, vários meses ou até meio ano?
+
+TIMI, [2026.12.16 19:01]
+Todos podem refletir seriamente sobre esta questão e, tendo em conta os rendimentos do vosso trabalho atual, pensar quanto tempo e esforço precisam de dedicar para conseguir juntar este montante.
+
+TIMI, [2026.12.16 19:02]
+A maioria dos parceiros tem o seu próprio emprego e, contando apenas com os rendimentos de um trabalho normal, em condições habituais, poderá precisar de dois a três meses para ganhar 4.700 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/acb5ed16748041bcb644d622f64df775cafc64aa0a9c09181fc8e58a20f8761f.png)
+[Contexto 2](../../assets/originals/2659bbb7966d1ce63f2064d3925d4400eac6b851d80f36b458afbee4b1f3726a.png)
+[Contexto 3](../../assets/originals/a44d9064325cd5282052bb3aeaac9f4d9627147b25054ff64da960513436db33.png)
+[Contexto 4](../../assets/originals/a8f3b8f9f4f77646a29d1ffaa349d8b7c20d452a5db9802015e612007e2ee2c6.png)
+[Contexto 5](../../assets/originals/9e9fa322b4c91eb39d4995b9baeb9905f0f824757a2bdff7c1616191a9d1307e.png)
+[Contexto 6](../../assets/originals/431b8e65cc0a8cb9482ccc2a1cefa2d77b37741b631b37bcd8c3d26829a622cb.png)
+[Contexto 7](../../assets/originals/fdf286e4e88e70a927202cd3916788b057b09fe14cb6cd8de7bb5c6268d0273a.png)
+[Contexto 8](../../assets/originals/42a826f940deda79a6f1a94019690c7287e3286fb53a64fd10bd0b1e56e18fb4.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/6757c3aa619ddf268224802c32e71806d730046db4ab303d5de5202a1000ace4.png)
+
+```text
+Andre, [2026.12.16 18:39]
+Olá a todos, eu sou André 
+
+Recrutei com sucesso o 5.º membro e fui promovido a Elite S!!
+Recebi 500$ pela promoção ! 
+Agradeço ao meu convidante e gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Daniel, [2026.12.16 18:40]
+[ Foto ]
+
+Daniel, [2026.12.16 18:42]
+Finalmente consegui trazer o meu amigo para o TIMI. Agora ele também já tem o dispositivo T4 e pode gerar rendimentos no TIMI. Ainda melhor, também pode receber primeiro 5 dias de rendimentos do dispositivo T5.
+
+Jesuine, [2026.12.16 18:42]
+Parabéns pela tua promoção a agente de nível S 👏🏻👏🏻
+
+Daniel, [2026.12.16 18:43]
+[ Foto ]
+
+Nadisonc7, [2026.12.16 18:44]
+boa tarde
+
+Nadisonc7, [2026.12.16 18:44]
+boa tarde
+
+fernando mota, [2026.12.16 18:44]
+👏
+
+TIMI--NO.08, [2026.12.16 18:46]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.16 18:46]
+🎉🎉🎉 Parabéns ao Isac por ter ajudado o seu subordinado Valtemi a ser promovido a S Elite!
+
+💰 Obteve com sucesso 200 USDT de recompensa Elite por formação de equipa! 💰
+
+Daniel, [2026.12.16 18:47]
+Olá a todos, sou o Daniel. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Vailavai, [2026.12.16 18:48]
+E tambem tem a opessão wathsp.amim tb nao conseguia o cod de verificacao e pedi no wtsp e resolveu logo
+
+João Victor, [2026.12.16 18:48]
+boa tarde a todos!!!!
+
+TIMI, [2026.12.16 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.16 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.16 18:49]
+🔥🔥🔥Os parceiros que tratarem da adesão à equipa presencialmente no Centro de Experiência TIMI podem ainda participar na atividade de abrir envelopes vermelhos para ganhar dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência, para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+Nini, [2026.12.16 18:49]
+.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42a826f940deda79a6f1a94019690c7287e3286fb53a64fd10bd0b1e56e18fb4.png)
+[Contexto 2](../../assets/originals/a50707d1a3779d3da8e90e0bd470552600570d719df433b32560560ae1383461.png)
+[Contexto 3](../../assets/originals/862a16a0b25cc6b0bad002600b31c5e5dfec36d02de51191c66dc8b30b4bc892.png)
+[Contexto 4](../../assets/originals/2e345392410c89308d8ab776a5e5cd6afbb286825c5c35bc3ee7e1858bbc474d.png)
+[Contexto 5](../../assets/originals/f0a43e1d90be3efd66477a89c3c5ce7b9e7ecea2331481d6e9d7e9500c07e11c.png)
+[Contexto 6](../../assets/originals/db4b7eef513ebd338743ed29e6903b7dd7db3435b6ae52c839a76bc861bd2eae.png)
+[Contexto 7](../../assets/originals/054bc3bdbea9188980568231499df1a3075d772d8f87180eab19db3c338023ac.png)
+[Contexto 8](../../assets/originals/6757c3aa619ddf268224802c32e71806d730046db4ab303d5de5202a1000ace4.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/d25fea4abb0badadb7a605792aef2f1fe2a0f557068ac75b6304366861e8f748.png)
+
+```text
+Diana, [2026.12.16 18:25]
+Já recebi a recompensa da comissão de convite, obrigado ao meu gestor. O meu colega também conseguiu juntar-se ao TIMI com sucesso, tornou-se parceiro TIMI e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6. O mais importante é que os rendimentos do dispositivo T6 durante estes 7 dias não são nada de pouco. 😊👍
+
+TIMI, [2026.12.16 18:26]
+[ Vídeo ]
+
+marie pierre, [2026.12.16 18:29]
+Bonsoir à tous
+
+Diana, [2026.12.16 18:30]
+[ Foto ]
+
+TIMI, [2026.12.16 18:30]
+[ Vídeo ]
+
+TIMI, [2026.12.16 18:30]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Diana, [2026.12.16 18:31]
+Olá a todos, sou a Diana. Acabei de convidar 1 colega para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu colega recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Sérgio, [2026.12.16 18:38]
+[ Foto ]
+
+Vítor, [2026.12.16 18:38]
+Olá boa noite a todos
+
+Andre, [2026.12.16 18:39]
+[ Foto ]
+
+Andre, [2026.12.16 18:39]
+Olá a todos, eu sou André 
+
+Recrutei com sucesso o 5.º membro e fui promovido a Elite S!!
+Recebi 500$ pela promoção ! 
+Agradeço ao meu convidante e gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Daniel, [2026.12.16 18:40]
+[ Foto ]
+
+Daniel, [2026.12.16 18:42]
+Finalmente consegui trazer o meu amigo para o TIMI. Agora ele também já tem o dispositivo T4 e pode gerar rendimentos no TIMI. Ainda melhor, também pode receber primeiro 5 dias de rendimentos do dispositivo T5.
+
+Jesuine, [2026.12.16 18:42]
+Parabéns pela tua promoção a agente de nível S 👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6757c3aa619ddf268224802c32e71806d730046db4ab303d5de5202a1000ace4.png)
+[Contexto 2](../../assets/originals/5093120c2407374b161c0cdbdca88b59b0a3955930fa5f8d0abf6a55a2d54236.png)
+[Contexto 3](../../assets/originals/d294057d8b6691424f98d060171ff48051452464fc5344f72254c409d95218c3.png)
+[Contexto 4](../../assets/originals/8fe91ea2fea745a9e6cb2d6256358c91e8d5b32c8e2658c10a3b93ceccd84443.png)
+[Contexto 5](../../assets/originals/77d5351bcbec1f7febc8594042a48d38c47996ac938b8e7551469a8e99df3e4f.png)
+[Contexto 6](../../assets/originals/81da077055429e3fb68f87330fd5233d229415247b699172b42d047cfa679a90.png)
+[Contexto 7](../../assets/originals/e2724cf12378902e7f1f9435dffeae6b07cd42b435d3ab86a0b044fb00f283a1.png)
+[Contexto 8](../../assets/originals/d25fea4abb0badadb7a605792aef2f1fe2a0f557068ac75b6304366861e8f748.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/400afb514fc39bd0f5f47a6cc99e689227799fad3889bce51b918511fa39a066.png)
+
+```text
+Ângelo, [2026.12.16 18:04]
+Exatamente é preciso confirmar a elegibilidade do membro o nível do equipamento e a meta da equipa e se não estiver claro perguntar primeiro ao gestor
+
+Manuel, [2026.12.16 18:07]
+Como devemos ajudar estes parceiros L1 no dia a dia
+
+Jesuine, [2026.12.16 18:10]
+Comunicar mais partilhar mais experiências e ajudá-los a resolver os problemas a tempo quando surgirem
+
+Marta, [2026.12.16 18:11]
+minha família ganhei 67 de recompensa pelo inquipamento 5 do meu filho e ele está fazer teste de 7 dias
+
+Marta, [2026.12.16 18:11]
+com enquadramento 6
+
+Marta, [2026.12.16 18:12]
+607€
+
+Marta, [2026.12.16 18:12]
+607€
+
+Ângelo, [2026.12.16 18:12]
+Também não se pode apressar os outros só para cumprir a meta cada pessoa tem a sua própria situação
+
+Sérgio, [2026.12.16 18:13]
+👏🏻👏🏻
+
+Manuel, [2026.12.16 18:15]
+Também acho que o desenvolvimento da equipa não pode depender só do número de pessoas é mais importante ver se os membros dominam realmente o método
+
+Jesuine, [2026.12.16 18:18]
+Por isso no dia a dia é preciso acompanhar o progresso deles e comunicar a tempo quando houver dificuldades assim a cooperação também corre melhor
+
+Lilly, [2026.12.16 18:21]
+Vc tem toda razão, eu fico muito frustrada e triste por isso😔
+
+Ângelo, [2026.12.16 18:21]
+No fundo o apoio à equipa não é só o bónus o mais importante é ajudar os membros a crescer todos devem primeiro conhecer as regras e depois avançar de forma estável de acordo com a situação real
+
+Diana, [2026.12.16 18:22]
+[ Foto ]
+
+Ângelo, [2026.12.16 18:23]
+[ Vídeo ]
+
+Ângelo, [2026.12.16 18:23]
+[ Vídeo ]
+
+isabelle, [2026.12.16 18:24]
+bonsoir
+
+Diana, [2026.12.16 18:25]
+Já recebi a recompensa da comissão de convite, obrigado ao meu gestor. O meu colega também conseguiu juntar-se ao TIMI com sucesso, tornou-se parceiro TIMI e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6. O mais importante é que os rendimentos do dispositivo T6 durante estes 7 dias não são nada de pouco. 😊👍
+
+TIMI, [2026.12.16 18:26]
+[ Vídeo ]
+
+marie pierre, [2026.12.16 18:29]
+Bonsoir à tous
+
+Diana, [2026.12.16 18:30]
+[ Foto ]
+
+TIMI, [2026.12.16 18:30]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d25fea4abb0badadb7a605792aef2f1fe2a0f557068ac75b6304366861e8f748.png)
+[Contexto 2](../../assets/originals/23babdf5f24b1e0ad21201806256f6bd0dd1e93e15c350ca60e141c6b241920e.png)
+[Contexto 3](../../assets/originals/39bfc8eba69fb69cc2cc3105aceb5ecc202849a9da49a4a00ababc1b09a41f75.png)
+[Contexto 4](../../assets/originals/36c8e5466688d47ab3fff579f62ec5b4895a15549bdc9a3e4bb7f4338f5fc9af.png)
+[Contexto 5](../../assets/originals/1df4f2c02acc85f2c157e36e61c403b850dd0659f094ff9bf8c3d7d84e38eaa9.png)
+[Contexto 6](../../assets/originals/5794b63991afa9939da143a06506ab6ff3c796893d21e51cfe9c229d4e17dc93.png)
+[Contexto 7](../../assets/originals/4c30dee845d6095eb7667824e053f1954c32b0899339558075655159e87a01c2.png)
+[Contexto 8](../../assets/originals/400afb514fc39bd0f5f47a6cc99e689227799fad3889bce51b918511fa39a066.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/0313b3b028edb3a64491590326fe0333035762c5d7704bda2325018422ed7cd5.png)
+
+```text
+Carlinda, [2026.12.16 17:50]
+[ Foto ]
+
+Ricardo Mric, [2026.12.16 17:51]
+[ Foto ]
+
+Ricardo Mric, [2026.12.16 17:51]
+Olá a todos! Sou o MATUKA
+
+Já consegui recrutar o 3.º membro e subi ao nível "Elite S"!
+
+Já recebi os 150 USDT de recompensa do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total de recompensas acumuladas é: 56 + 56 + 56 + 80 + 150 = 398 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer com a equipa e a seguir sempre em frente! 👏
+
+Ricardo Mric, [2026.12.16 17:51]
+🙏🙏🙏🙏
+
+Catarina, [2026.12.16 17:52]
+[ Foto ]
+
+Catarina, [2026.12.16 17:53]
+Olá a todos, sou a Catarina. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Manuel, [2026.12.16 17:55]
+Além da diferença no bónus os dois níveis têm requisitos quanto aos equipamentos comprados pelos membros
+
+Jesuine, [2026.12.16 17:58]
+Há diferença o Elite S exige que os membros comprem equipamentos T3 ou de nível superior enquanto o Elite SS exige T4 ou de nível superior
+
+Manuel, [2026.12.16 18:01]
+Então é isso parece que antes de candidatar é preciso conhecer bem cada condição
+
+Ângelo, [2026.12.16 18:04]
+Exatamente é preciso confirmar a elegibilidade do membro o nível do equipamento e a meta da equipa e se não estiver claro perguntar primeiro ao gestor
+
+Manuel, [2026.12.16 18:07]
+Como devemos ajudar estes parceiros L1 no dia a dia
+
+Jesuine, [2026.12.16 18:10]
+Comunicar mais partilhar mais experiências e ajudá-los a resolver os problemas a tempo quando surgirem
+
+Marta, [2026.12.16 18:11]
+minha família ganhei 67 de recompensa pelo inquipamento 5 do meu filho e ele está fazer teste de 7 dias
+
+Marta, [2026.12.16 18:11]
+com enquadramento 6
+
+Marta, [2026.12.16 18:12]
+607€
+
+Marta, [2026.12.16 18:12]
+607€
+
+Ângelo, [2026.12.16 18:12]
+Também não se pode apressar os outros só para cumprir a meta cada pessoa tem a sua própria situação
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/400afb514fc39bd0f5f47a6cc99e689227799fad3889bce51b918511fa39a066.png)
+[Contexto 2](../../assets/originals/85b7841bb6dc9ffc86fbf7d66592c3ac9b7d536dfd602f0f6dd5dff97997a764.png)
+[Contexto 3](../../assets/originals/cd6f430d3e688c29f10a7c5620ca46b94212a009df0a4ce7b5db9cc6558918bf.png)
+[Contexto 4](../../assets/originals/cd024ef3cd573c9620019e71fab0c032172185514ad98ee9250ae161710f5adb.png)
+[Contexto 5](../../assets/originals/e31f99e4bbe6a7a165768149684b95e827fd741f26a311a91ca13676d8af2f0d.png)
+[Contexto 6](../../assets/originals/c1dbadb5c00246dd3a07b02b390085432841ca9e95628026c77ce7558f1ccc66.png)
+[Contexto 7](../../assets/originals/5d8d437286cf85b7b65251092129bc2326dc21f6cf7aff7e47a07dd31e156aa9.png)
+[Contexto 8](../../assets/originals/0313b3b028edb3a64491590326fe0333035762c5d7704bda2325018422ed7cd5.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/eeb28f2888624172c72bf431ff3f20984d3aa30b54ff949256a94a1a615256e1.png)
+
+```text
+tathy, [2026.12.16 17:43]
+[ Foto ]
+
+tathy, [2026.12.16 17:43]
+boa tarde,reunião bem produtiva
+
+Manuel, [2026.12.16 17:45]
+Então o bónus de apoio do Elite SS é mais alto
+
+Davi Martins, [2026.12.16 17:46]
+Olá a todos! Sou a Davi.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+fernando mota, [2026.12.16 17:46]
+💪
+
+Catarina, [2026.12.16 17:47]
+[ Foto ]
+
+Ângelo, [2026.12.16 17:48]
+Sim cada membro elegível corresponde a 500 USDT e o exemplo com os cinco a cumprirem todos os requisitos totaliza 2500 USDT
+
+Ângelo, [2026.12.16 17:49]
+[ Vídeo ]
+
+Catarina, [2026.12.16 17:49]
+Finalmente consegui trazer o meu amigo para o TIMI. Ele já tem o dispositivo T4 e já pode ganhar dinheiro no TIMI. Ainda por cima, também pode receber primeiro 5 dias de rendimentos do dispositivo T5.
+
+Ângelo, [2026.12.16 17:49]
+[ Vídeo ]
+
+Carlinda, [2026.12.16 17:50]
+[ Foto ]
+
+Ricardo Mric, [2026.12.16 17:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a710183e3bdba41eb74c142dee68a9827aa1a718007e27481f90fa8eadc6be4d.png)
+[Contexto 2](../../assets/originals/0081bc22be56dd187a8e332977effb9fd4f6381d9ba3bcc31ed64fc57191562f.png)
+[Contexto 3](../../assets/originals/d8561679be25190b5f85e0f17648150241f8774fe4798bc31b4cd6d3a35efa89.png)
+[Contexto 4](../../assets/originals/ff5ab2f26534bb07ff33e27f5f537f3988e0176774d48de914fe890005387d16.png)
+[Contexto 5](../../assets/originals/48e51b718130c9a56ae1c17feddaca3208c7de8763607f20ac0d36e48e4d9e1f.png)
+[Contexto 6](../../assets/originals/70f011349d747db917cd4e07ed6221daeb81b80bcd1d8fc1ced41243a1575ea5.png)
+[Contexto 7](../../assets/originals/8589b756690cc4c20c94e1f57ed6580099ae8489335c8bf150a76cbe4a35ea94.png)
+[Contexto 8](../../assets/originals/eeb28f2888624172c72bf431ff3f20984d3aa30b54ff949256a94a1a615256e1.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/76cdd0531496bb67089b5d76c49dd7ec41cf4c8fd2cf5cad825543903ad4aa2a.png)
+
+```text
+Carlos, [2026.12.16 17:36]
+[ Foto ]
+
+Ângelo, [2026.12.16 17:37]
+Soube que o Elite S recebe um bónus de apoio de 200 USDT por cada membro L1 diretamente recrutado que cumpra os requisitos e conclua a meta
+
+Carlos, [2026.12.16 17:37]
+A comissão de convite e a comissão extra de 50% já foram creditadas. Agradeço ao TIMI e também ao meu gestor. O meu amigo também já recebeu o dispositivo T5 para gerar rendimentos no TIMI, e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Carlos, [2026.12.16 17:38]
+[ Foto ]
+
+Cosme, [2026.12.16 17:39]
+Olá boa tarde 
+Qual é o código mano
+
+Carlos, [2026.12.16 17:39]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Manuel, [2026.12.16 17:39]
+Se cinco membros concluírem a meta os bónus podem ser acumulados
+
+TIMI, [2026.12.16 17:41]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:41]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+
+Jesuine, [2026.12.16 17:42]
+De acordo com o exemplo da imagem se os cinco cumprirem todos os requisitos são 1000 USDT
+
+tathy, [2026.12.16 17:43]
+[ Foto ]
+
+tathy, [2026.12.16 17:43]
+boa tarde,reunião bem produtiva
+
+Manuel, [2026.12.16 17:45]
+Então o bónus de apoio do Elite SS é mais alto
+
+Davi Martins, [2026.12.16 17:46]
+Olá a todos! Sou a Davi.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46f81272599c0b41953e880fe3c1d5381efa8602e22c307e7089c96833cbfdfb.png)
+[Contexto 2](../../assets/originals/fc8f4a2e663f44be82aad3ee45646251230422dd66d797c80a21ab99aa5997f7.png)
+[Contexto 3](../../assets/originals/767ddc496cc4722d16be991d67bc7ef7c77792843f883f55305bcae720ad92e2.png)
+[Contexto 4](../../assets/originals/9745ee6e1c123f50e5d3ea1ca8b649e5901d40edd8e83ce3b4fe54ad390a25af.png)
+[Contexto 5](../../assets/originals/357e946b43c48845c4667f5866cb1683080866c9c53da230b4a0fb389adf97f8.png)
+[Contexto 6](../../assets/originals/41f388ec544df30fd3d1b47de8e194bca5a4407d831374f752a7d083fd9ce1f2.png)
+[Contexto 7](../../assets/originals/440d2c54cfdfbb4a1dd27b27cfa7b5b766547125c698806865e49f813570f887.png)
+[Contexto 8](../../assets/originals/76cdd0531496bb67089b5d76c49dd7ec41cf4c8fd2cf5cad825543903ad4aa2a.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/bece887cbd78728a736c8e12e65d84cca2e9e04f6ee11b79042a9b3d36973d67.png)
+
+```text
+Carlos, [2026.12.16 17:37]
+A comissão de convite e a comissão extra de 50% já foram creditadas. Agradeço ao TIMI e também ao meu gestor. O meu amigo também já recebeu o dispositivo T5 para gerar rendimentos no TIMI, e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Carlos, [2026.12.16 17:38]
+[ Foto ]
+
+Cosme, [2026.12.16 17:39]
+Olá boa tarde 
+Qual é o código mano
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bece887cbd78728a736c8e12e65d84cca2e9e04f6ee11b79042a9b3d36973d67.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/1b183e0d39b8619fc82b649bebb0467374c651ed229e25ecdbf8b4a3c1bb8baa.png)
+
+```text
+Manuel, [2026.12.16 17:23]
+Recentemente reparei que alguns parceiros L1 ainda não sabem gerir bem a sua equipa como é que os devemos ajudar
+
+Graciano, [2026.12.16 17:24]
+Ok está bem entendí
+
+TIMI, [2026.12.16 17:24]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:24]
+🎉🎉Parabéns ao Diogo pela promoção a SS Elite!
+💰 Obteve com sucesso 1000 USDT de recompensa Elite por formação de equipa! 💰
+
+Jesuine, [2026.12.16 17:25]
+Podemos primeiro perceber que dificuldades estão a enfrentar e depois partilhar a nossa experiência
+
+Ângelo, [2026.12.16 17:28]
+Isto também é o foco do plano de apoio às equipas Elite S e Elite SS não é só a promoção individual mas também ajudar os membros subordinados a crescer
+
+Ângelo, [2026.12.16 17:29]
+[ Foto ]
+
+Manuel, [2026.12.16 17:31]
+Então também é preciso ajudar os membros L1 diretamente recrutados a atingir a meta de equipa de cinco pessoas
+
+Edgar, [2026.12.16 17:32]
+eu entrei sexta feira para a TIMI,e quero muito conseguir atingir as cinco pessoas
+
+Carlinda, [2026.12.16 17:33]
+Desde que te esforces acredito que vais conseguir concluir
+
+Jesuine, [2026.12.16 17:34]
+Exatamente só quando eles conhecerem bem as regras e dominarem o método é que conseguem desenvolverse de forma independente aos poucos
+
+Edgar, [2026.12.16 17:35]
+eu sei e hei-de comseguir
+
+Ricardo, [2026.12.16 17:35]
+eu comecei ontem na TIMI e vou conseguir atingir as 5 pessoas para que a nossa família seja cada vez maior
+
+Carlos, [2026.12.16 17:36]
+[ Foto ]
+
+Ângelo, [2026.12.16 17:37]
+Soube que o Elite S recebe um bónus de apoio de 200 USDT por cada membro L1 diretamente recrutado que cumpra os requisitos e conclua a meta
+
+Carlos, [2026.12.16 17:37]
+A comissão de convite e a comissão extra de 50% já foram creditadas. Agradeço ao TIMI e também ao meu gestor. O meu amigo também já recebeu o dispositivo T5 para gerar rendimentos no TIMI, e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Carlos, [2026.12.16 17:38]
+[ Foto ]
+
+Cosme, [2026.12.16 17:39]
+Olá boa tarde 
+Qual é o código mano
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bece887cbd78728a736c8e12e65d84cca2e9e04f6ee11b79042a9b3d36973d67.png)
+[Contexto 2](../../assets/originals/3ba8dd1f138135be74259334396c20840d7146941ec909f4ddddf7f7ca562608.png)
+[Contexto 3](../../assets/originals/144c21041e2aac0b7f2e0db424ac38e21179544a868dbc0f56d3dc2a153e8dde.png)
+[Contexto 4](../../assets/originals/a6d99c16a46930abf784d93e5f0494b4ed5160823cf1ae03d3199b2a664c5d1a.png)
+[Contexto 5](../../assets/originals/78cffd7176eb06a6c077bbe1c21b051933ab105c1e0cd0fbd69d30f1010e23b0.png)
+[Contexto 6](../../assets/originals/4bf33a63119727c447b35d298762162e4ebcf107e569600cb75ab0137dde7875.png)
+[Contexto 7](../../assets/originals/d002222b164c243306a7fd5345fa4d2859fc7475a777bec0471cb461c172268d.png)
+[Contexto 8](../../assets/originals/1b183e0d39b8619fc82b649bebb0467374c651ed229e25ecdbf8b4a3c1bb8baa.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/269b2bb2535186ff2dc8627a91bbe4190c21d2f50ab04c5269e26bb37937c5f9.png)
+
+```text
+Sérgio, [2026.12.16 17:15]
+[ Foto ]
+
+Sérgio, [2026.12.16 17:15]
+Escolhe continuar e tenta
+
+Graciano, [2026.12.16 17:16]
+Esse cobra taxa, e a opção Sepa não, será que já não é possível fazer transferência?
+É tambem na opção de Levantamento já não aparece nenhuma opção, mudou mesmo muita coisa
+
+Sérgio, [2026.12.16 17:17]
+Em que país estás
+
+Graciano, [2026.12.16 17:18]
+Portugal
+
+Pri, [2026.12.16 17:18]
+[ Foto ]
+
+arycm, [2026.12.16 17:19]
+🥳🥳🥳
+
+Pri, [2026.12.16 17:19]
+[ Foto ]
+
+Pri, [2026.12.16 17:19]
+obrigada James e TIMI pelo reembolso do jantar de ontem!
+
+Sérgio, [2026.12.16 17:21]
+Depois da reformulação da Binance só se pode escolher esta opção
+
+Gustavo Loureiro, [2026.12.16 17:22]
+Carol eu não sei o que se passa com o meu OKX que manda um código para validar e nunca aparece esse código estou a usar a Binance e esta um absurdo de caro para levantar o valor
+
+Amandinha, [2026.12.16 17:22]
+o código chega no e-mail, ou via sms.
+
+TIMI, [2026.12.16 17:23]
+[ Vídeo ]
+
+Manuel, [2026.12.16 17:23]
+Recentemente reparei que alguns parceiros L1 ainda não sabem gerir bem a sua equipa como é que os devemos ajudar
+
+Graciano, [2026.12.16 17:24]
+Ok está bem entendí
+
+TIMI, [2026.12.16 17:24]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:24]
+🎉🎉Parabéns ao Diogo pela promoção a SS Elite!
+💰 Obteve com sucesso 1000 USDT de recompensa Elite por formação de equipa! 💰
+
+Jesuine, [2026.12.16 17:25]
+Podemos primeiro perceber que dificuldades estão a enfrentar e depois partilhar a nossa experiência
+
+Ângelo, [2026.12.16 17:28]
+Isto também é o foco do plano de apoio às equipas Elite S e Elite SS não é só a promoção individual mas também ajudar os membros subordinados a crescer
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b183e0d39b8619fc82b649bebb0467374c651ed229e25ecdbf8b4a3c1bb8baa.png)
+[Contexto 2](../../assets/originals/0b9986381547afe33f4de2346743cb1ee7a98aafffcb4823c9966ea77f140d23.png)
+[Contexto 3](../../assets/originals/8be267f5e452a46a91429d02526f8626e71ad870da8f938de33bb274e07952c2.png)
+[Contexto 4](../../assets/originals/4dfa35506cb8c14eb51fd63d4f43b8713c77822a13c2618beb67bf23b0b885b6.png)
+[Contexto 5](../../assets/originals/81a95afd2f4596edd626b29c7fe95ddea76a54843e46e3859aae2e8fd288891d.png)
+[Contexto 6](../../assets/originals/602db497732e72d6fc6fdba5c87cbf9fb572f917776d8262422e38aa59b78921.png)
+[Contexto 7](../../assets/originals/fe71706a631ed07b577f05b726380ca8956e882ff4821e8fc754694809da8480.png)
+[Contexto 8](../../assets/originals/269b2bb2535186ff2dc8627a91bbe4190c21d2f50ab04c5269e26bb37937c5f9.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/3a8a01b98170595ce2ff119052f7cdbce8a082e09bc369f0c5e8af98f8e06409.png)
+
+```text
+Silva, [2026.12.16 17:10]
+Mais uma conquista .o meu Quinto membro que trouxe para a família Timi . consegui alcançar um dos meus objetivos num curto espaço de tempo ! Está muito trabalho e dedicação para alcançar este objetivo tão rapidamente . Acreditem k também o podem conseguir ...trabalhem para alcançar os vossos objetivos ...acreditem e continuem a acreditar e irão lá chegar ! Deêm a conhecer as pessoas a TIMI . Queria fazer um agradecimento especial a arca dos sonhos e ao gestor @james Vick o nosso gestor é INCANSAVEL em toda a ajuda que nos dá a TODOS OS NIVEIS  ...o meu muito obrigado James Vick estou muito feliz de estar na tua equipa arca dos sonhos ! cada Vitoria nossa é uma vitória da arca dos sonhos e da Timi . um agradecimento também a toda a gente da Timi sem excessoes  porque também é graças a todos vocês k se torna mais fácil para todos atingirem os objetivos devido a existir um grande espírito de entreajuda e cooperação  ! um obrigado a todos os elementos k fazem parte da Timi
+
+Silva, [2026.12.16 17:10]
+[ Foto ]
+
+Graciano, [2026.12.16 17:10]
+Já não aparece a opção
+
+Sérgio, [2026.12.16 17:11]
+Podes partilhar a captura de ecrã e nós vamos ajudarte
+
+Graciano, [2026.12.16 17:12]
+[ Foto ]
+
+Graciano, [2026.12.16 17:12]
+[ Foto ]
+
+Graciano, [2026.12.16 17:13]
+Já não aparece a opção SEPA para ver o IBAN
+
+Sérgio, [2026.12.16 17:15]
+[ Foto ]
+
+Sérgio, [2026.12.16 17:15]
+Escolhe continuar e tenta
+
+Graciano, [2026.12.16 17:16]
+Esse cobra taxa, e a opção Sepa não, será que já não é possível fazer transferência?
+É tambem na opção de Levantamento já não aparece nenhuma opção, mudou mesmo muita coisa
+
+Sérgio, [2026.12.16 17:17]
+Em que país estás
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/269b2bb2535186ff2dc8627a91bbe4190c21d2f50ab04c5269e26bb37937c5f9.png)
+[Contexto 2](../../assets/originals/b058a73864623ddd92e4d971949547ae9c4b87c4dd37b29f15e4e228c7277689.png)
+[Contexto 3](../../assets/originals/93426d5c7b9abf1b21ae745aa302afa2a93a8ab8e389b234b5f553fc4b1d20d7.png)
+[Contexto 4](../../assets/originals/f1dec5515b81665275df647991d2c9ff5147b8abcb33a629075a1675633539ca.png)
+[Contexto 5](../../assets/originals/a56d0816ba5d874ce168497b4a9f1939a3d7db8c52ff1d57ee544a1d60cef13e.png)
+[Contexto 6](../../assets/originals/7af7e93a1a81129a32af96ed194c0913fd3bed39cd8eb0728c8cfbe136d072cc.png)
+[Contexto 7](../../assets/originals/bfdeabe1f1c99165c391a8cd031e6791e99bc2058b2a288340f3f37ad8820787.png)
+[Contexto 8](../../assets/originals/3a8a01b98170595ce2ff119052f7cdbce8a082e09bc369f0c5e8af98f8e06409.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/a2e44b5fa444a7d656866678bf4bc731d662d7b3d15b88db4617a90c674f4f99.png)
+
+```text
+Daniel Pinto, [2026.12.16 17:03]
+👏🏼👏🏼👏🏼👏🏼👏🏼
+
+LUZ, [2026.12.16 17:03]
+Olá 👋
+
+Jalo, [2026.12.16 17:04]
+Olá boa noite
+
+Rosi Soares, [2026.12.16 17:04]
+[ Foto ]
+
+Luis, [2026.12.16 17:05]
+boa noite
+
+Daniel Pinto, [2026.12.16 17:05]
+Boa noite!!
+
+Carla, [2026.12.16 17:05]
+Olá
+
+Edgar, [2026.12.16 17:06]
+boa tarde
+
+Patrícia, [2026.12.16 17:06]
+Olá! Boa tarde.
+
+murilo Teixeira, [2026.12.16 17:06]
+Obrigado pela Live
+
+Alex Novais, [2026.12.16 17:06]
+Olá a todos! 👋😊
+Sou o Alex 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de direito de utilização do T4: 30+30+30=90
+
+Agradeço especialmente ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Cunha, [2026.12.16 17:07]
+Boa tarde!
+
+Victor, [2026.12.16 17:07]
+boa tarde
+
+Marcela, [2026.12.16 17:08]
+[ Foto ]
+
+Marcela, [2026.12.16 17:09]
+hoje recebi o ganho obrigada James pelo apoio
+
+Graciano, [2026.12.16 17:10]
+Como é que se faz para depositar Euros na Binanace via SEPA(INSTANT)?
+
+Silva, [2026.12.16 17:10]
+Mais uma conquista .o meu Quinto membro que trouxe para a família Timi . consegui alcançar um dos meus objetivos num curto espaço de tempo ! Está muito trabalho e dedicação para alcançar este objetivo tão rapidamente . Acreditem k também o podem conseguir ...trabalhem para alcançar os vossos objetivos ...acreditem e continuem a acreditar e irão lá chegar ! Deêm a conhecer as pessoas a TIMI . Queria fazer um agradecimento especial a arca dos sonhos e ao gestor @james Vick o nosso gestor é INCANSAVEL em toda a ajuda que nos dá a TODOS OS NIVEIS  ...o meu muito obrigado James Vick estou muito feliz de estar na tua equipa arca dos sonhos ! cada Vitoria nossa é uma vitória da arca dos sonhos e da Timi . um agradecimento também a toda a gente da Timi sem excessoes  porque também é graças a todos vocês k se torna mais fácil para todos atingirem os objetivos devido a existir um grande espírito de entreajuda e cooperação  ! um obrigado a todos os elementos k fazem parte da Timi
+
+Silva, [2026.12.16 17:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a8a01b98170595ce2ff119052f7cdbce8a082e09bc369f0c5e8af98f8e06409.png)
+[Contexto 2](../../assets/originals/cb5b4ca3b50fb28750068c2ddd19b856ae3eea6b6f4ccf2ab6c0cc3aac812656.png)
+[Contexto 3](../../assets/originals/a2020c0c9b6caf1ad246d9bc1aae00f56dc394ef35d31e386ed865c528061333.png)
+[Contexto 4](../../assets/originals/e15f64eed41c326d00e2aa4fd05f4d429d7ea1ed4fe2d6144f287d968e598c02.png)
+[Contexto 5](../../assets/originals/95998b671cc23832070642c36f450930a3a32db19f2262cafad66f3088ed2fe7.png)
+[Contexto 6](../../assets/originals/44e04c0e2754e5a35465fbad07b98aaad0122c7f7e865d132b2656a754dbcd3a.png)
+[Contexto 7](../../assets/originals/1f67ee4c21d0fec1d13c466f86ff2190f6ef722431be2e854bf23be4bdb7491e.png)
+[Contexto 8](../../assets/originals/a2e44b5fa444a7d656866678bf4bc731d662d7b3d15b88db4617a90c674f4f99.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/d250b4e9f8221e687347479196d86d60ef42948d857298b3716df46ab0d75b9a.png)
+
+```text
+TIMI--NO.08, [2026.12.16 17:00]
+🎉🎉🎉A parceira Mónica, da região de Tomar, organizou uma sessão de formação presencial para a equipa, com mais de 25 participantes!
+
+A formação presencial não só ajuda os parceiros a compreender mais claramente o conteúdo e o modo de funcionamento do projeto, como esperamos também que mais parceiros organizem ativamente atividades semelhantes. 👏💪
+
+fernando mota, [2026.12.16 17:02]
+👍
+
+auxpi08, [2026.12.16 17:03]
+👏🏻👏🏻
+
+Daniel Pinto, [2026.12.16 17:03]
+👏🏼👏🏼👏🏼👏🏼👏🏼
+
+LUZ, [2026.12.16 17:03]
+Olá 👋
+
+Jalo, [2026.12.16 17:04]
+Olá boa noite
+
+Rosi Soares, [2026.12.16 17:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d250b4e9f8221e687347479196d86d60ef42948d857298b3716df46ab0d75b9a.png)
+
