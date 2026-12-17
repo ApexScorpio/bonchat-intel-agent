@@ -214,3 +214,197 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a083c25e40b6f9fedb28835f5e6953d947049ed355dbebabb4ea646de4066b32.png)
 [Contexto 8](../../assets/originals/b151980b732dd54a560f41e0fbf5dbd4887f94175789316a171744db2f3338d3.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/17b24e85f2020814021d17778b4ec46309a1b22993195fd45958d426cf7df025.png)
+
+```text
+Adriano, [2026.12.16 20:03]
+Olá a todos! 👋😊
+Sou o Adriano 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+Recompensa do gestor: 50 USDT
+
+O meu amigo recebeu 3 dias de direito de utilização do T4: 30+30+30=90
+
+Agradeço especialmente ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Victor De Avila, [2026.12.16 20:05]
+Parem de mandar boa noite e presente! A reunião é no outro grupo
+
+Adriano, [2026.12.16 20:06]
+[ Foto ]
+
+igor Ferreira, [2026.12.16 20:20]
+são todos burros eles não sabem ler
+
+Gabriel, [2026.12.16 20:20]
+[ Foto ]
+
+Gabriel, [2026.12.16 20:21]
+Recebido com sucesso. 💪
+
+Tania Martins, [2026.12.16 20:36]
+vocês não sabem ler?🤣 é incrível 🤣🤣🤣🤡
+
+António Gomes, [2026.12.16 20:37]
+[ Foto ]
+
+Tania Martins, [2026.12.16 20:37]
+[ Foto ]
+
+Maria Esteves, [2026.12.16 20:37]
+🎄🎄🎄🎄🎄
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 20:38]
+Vamos ver e rever as imagens, para não falharmos.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 20:39]
+A imagem acima já informa tudo.
+
+Jvieira Assistente, [2026.12.16 20:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b151980b732dd54a560f41e0fbf5dbd4887f94175789316a171744db2f3338d3.png)
+[Contexto 2](../../assets/originals/a034a14a7d8063f87690deaf7ccdb6af85e24860ee2bf606b2225b921ea92a03.png)
+[Contexto 3](../../assets/originals/421bccd20df11f24dfce51ee2bf094f9304bfb0ab501e5e748c82c804ab5c6d2.png)
+[Contexto 4](../../assets/originals/e3eaf1d28d3ed943b3687f909ce77982112c8df07fece84df1823819303a29c4.png)
+[Contexto 5](../../assets/originals/fca61561ebf7d031690ef92e6a128999566b185069c5423d981f47f3d8cbe9a5.png)
+[Contexto 6](../../assets/originals/6c082a12bd8d1e87de9012625b8ce91dc1c15c06bce81aa82ff95cc7a78c7b2f.png)
+[Contexto 7](../../assets/originals/8ddeb97949918aa87977e45018e352242f2bac6147d8b7430526397ee5a17c76.png)
+[Contexto 8](../../assets/originals/17b24e85f2020814021d17778b4ec46309a1b22993195fd45958d426cf7df025.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/99868721e093314575ec3fdda619360e0f3a8686c38f026c864bdab36865723d.png)
+
+```text
+Bruno, [2026.12.16 18:13]
+[ Foto ]
+
+Bruno, [2026.12.16 18:13]
+[ Foto ]
+
+Bruno, [2026.12.16 18:14]
+Ontem deixei escapar os ténis de fibra de carbono; hoje comprei outros produtos.
+
+Rodrigo, [2026.12.16 19:24]
+Kkkk top
+
+Vailavai, [2026.12.16 19:31]
+Sao 3 dias o que representa 72horas . Temos que ter calma  ele chega as nossas carteiras .Estamos a lidar com gente que até hoje nunca falhou ..Ja estou há varis meses e nunca falharam ...
+
+Gia ❤️🎶💚🎶❤️, [2026.12.16 19:37]
+mas as vezes é até mais que 72 horas se pedem todos a mesma hora. mas o dinheiro sempre chega certinho na nossa carteira crypto
+
+Vailavai, [2026.12.16 19:45]
+Raramente
+
+Carlos Samuel de Sousa, [2026.12.16 19:51]
+[ Foto ]
+
+Joaodelrei, [2026.12.16 19:51]
+boa noite
+
+Carlos Samuel de Sousa, [2026.12.16 19:51]
+primeiro saque da TIMI MALL.
+
+Obrigado TIMI
+
+Adriano, [2026.12.16 20:03]
+Olá a todos! 👋😊
+Sou o Adriano 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+Recompensa do gestor: 50 USDT
+
+O meu amigo recebeu 3 dias de direito de utilização do T4: 30+30+30=90
+
+Agradeço especialmente ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Victor De Avila, [2026.12.16 20:05]
+Parem de mandar boa noite e presente! A reunião é no outro grupo
+
+Adriano, [2026.12.16 20:06]
+[ Foto ]
+
+igor Ferreira, [2026.12.16 20:20]
+são todos burros eles não sabem ler
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6db22f875ee3557b760dd6c52191807a35ced88de4f220886cab714fb0d794cf.png)
+[Contexto 2](../../assets/originals/49937f6159a1fde09b9c0f588e9f625e38cdf07c622281607247fb5c9dfd61ba.png)
+[Contexto 3](../../assets/originals/a5199a9e286b0f35b7fa8c4c2a07030a7a6af2a679966dd16df21ce2da7b0831.png)
+[Contexto 4](../../assets/originals/250d80b784e134ee2c359d55ce302a03812f4ee41d41e8e2863243d77cefb506.png)
+[Contexto 5](../../assets/originals/a2c329903157383799f02f13365da4b2ef944f8048241a89075728919b6cbc59.png)
+[Contexto 6](../../assets/originals/d91a4f410d8677d71fcec454b222edd9435dbdd1553e99db57f0ea6674fb3bb8.png)
+[Contexto 7](../../assets/originals/e71897100056f1dcdf34f6d7e9b2325cfb262e265c5823786faffbecdd89dfbf.png)
+[Contexto 8](../../assets/originals/99868721e093314575ec3fdda619360e0f3a8686c38f026c864bdab36865723d.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/62a97d87dd358568ce1d22a7b17c99d3aaeb0ba59461043dd54dbc0bcb2ccfc7.png)
+
+```text
+silva, [2026.12.16 17:57]
+[ Foto ]
+
+silva, [2026.12.16 17:58]
+Ainda a espera do meu investimento
+
+TIMI Mall — Administrador, [2026.12.16 17:58]
+O processo de levantamento de fundos na loja TIMI é igual ao da TIMI Bicicletas: todos têm de aguardar 72 horas. No entanto, a taxa de levantamento de fundos na loja TIMI é de 5%, e não é necessário introduzir todos os dias o código de verificação para ativar o dispositivo. O rendimento começa a ser gerado a partir do dia seguinte à compra dos produtos da loja TIMI e, quando o ciclo terminar, pode levantar livremente o capital + o rendimento.
+
+TIMI Mall — Administrador, [2026.12.16 17:59]
+Não se preocupe: hoje à tarde ou à noite receberá certamente os fundos. Depois de receber os fundos, partilhe uma captura de ecrã no grupo. Agradecemos a sua colaboração.
+
+silva, [2026.12.16 18:01]
+Obrigado
+
+Sara, [2026.12.16 18:04]
+Obrigado
+
+Sara, [2026.12.16 18:05]
+Hoje podemos investir na timi mall?
+
+Marta, [2026.12.16 18:11]
+minha família ganhei 67 de recompensa pelo inquipamento 5 do meu filho e ele está fazer teste de 7 dias
+
+TIMI Mall — Administrador, [2026.12.16 18:12]
+Pode comprar livremente produtos da loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.16 18:12]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.16 18:12]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+Marta, [2026.12.16 18:13]
+607€
+
+Bruno, [2026.12.16 18:13]
+[ Foto ]
+
+Bruno, [2026.12.16 18:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/99868721e093314575ec3fdda619360e0f3a8686c38f026c864bdab36865723d.png)
+[Contexto 2](../../assets/originals/5de509f1a4f42639d1ce7b7d553d57e593fcc9cfa65851477e90703003d41428.png)
+[Contexto 3](../../assets/originals/0bb4acb3ea3949f012fe34bac26edaf66de88ceba4a005f4538b7e95f5621918.png)
+[Contexto 4](../../assets/originals/056efcb04805b01b32be3654f9388ef4c06143bdebe0d7df84100a766e3716f3.png)
+[Contexto 5](../../assets/originals/cd5038ad0bac47c785eef3b0530aa4a900c84606de71c66e882462cec4fd9be7.png)
+[Contexto 6](../../assets/originals/5dc21b2a7e12773ae0214569b73f3a327b9b2629117bbd13a510f4c75c7bb293.png)
+[Contexto 7](../../assets/originals/135ab53af4fdd549ee8927ae334ef724becc33fa973fcb369f215093da07e3bc.png)
+[Contexto 8](../../assets/originals/62a97d87dd358568ce1d22a7b17c99d3aaeb0ba59461043dd54dbc0bcb2ccfc7.png)
+
