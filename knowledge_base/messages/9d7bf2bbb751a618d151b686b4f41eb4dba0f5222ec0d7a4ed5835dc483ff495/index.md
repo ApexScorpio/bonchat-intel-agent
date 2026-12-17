@@ -1090,3 +1090,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fe71706a631ed07b577f05b726380ca8956e882ff4821e8fc754694809da8480.png)
 [Contexto 8](../../assets/originals/269b2bb2535186ff2dc8627a91bbe4190c21d2f50ab04c5269e26bb37937c5f9.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/3a8a01b98170595ce2ff119052f7cdbce8a082e09bc369f0c5e8af98f8e06409.png)
+
+```text
+Silva, [2026.12.16 17:10]
+Mais uma conquista .o meu Quinto membro que trouxe para a família Timi . consegui alcançar um dos meus objetivos num curto espaço de tempo ! Está muito trabalho e dedicação para alcançar este objetivo tão rapidamente . Acreditem k também o podem conseguir ...trabalhem para alcançar os vossos objetivos ...acreditem e continuem a acreditar e irão lá chegar ! Deêm a conhecer as pessoas a TIMI . Queria fazer um agradecimento especial a arca dos sonhos e ao gestor @james Vick o nosso gestor é INCANSAVEL em toda a ajuda que nos dá a TODOS OS NIVEIS  ...o meu muito obrigado James Vick estou muito feliz de estar na tua equipa arca dos sonhos ! cada Vitoria nossa é uma vitória da arca dos sonhos e da Timi . um agradecimento também a toda a gente da Timi sem excessoes  porque também é graças a todos vocês k se torna mais fácil para todos atingirem os objetivos devido a existir um grande espírito de entreajuda e cooperação  ! um obrigado a todos os elementos k fazem parte da Timi
+
+Silva, [2026.12.16 17:10]
+[ Foto ]
+
+Graciano, [2026.12.16 17:10]
+Já não aparece a opção
+
+Sérgio, [2026.12.16 17:11]
+Podes partilhar a captura de ecrã e nós vamos ajudarte
+
+Graciano, [2026.12.16 17:12]
+[ Foto ]
+
+Graciano, [2026.12.16 17:12]
+[ Foto ]
+
+Graciano, [2026.12.16 17:13]
+Já não aparece a opção SEPA para ver o IBAN
+
+Sérgio, [2026.12.16 17:15]
+[ Foto ]
+
+Sérgio, [2026.12.16 17:15]
+Escolhe continuar e tenta
+
+Graciano, [2026.12.16 17:16]
+Esse cobra taxa, e a opção Sepa não, será que já não é possível fazer transferência?
+É tambem na opção de Levantamento já não aparece nenhuma opção, mudou mesmo muita coisa
+
+Sérgio, [2026.12.16 17:17]
+Em que país estás
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/269b2bb2535186ff2dc8627a91bbe4190c21d2f50ab04c5269e26bb37937c5f9.png)
+[Contexto 2](../../assets/originals/b058a73864623ddd92e4d971949547ae9c4b87c4dd37b29f15e4e228c7277689.png)
+[Contexto 3](../../assets/originals/93426d5c7b9abf1b21ae745aa302afa2a93a8ab8e389b234b5f553fc4b1d20d7.png)
+[Contexto 4](../../assets/originals/f1dec5515b81665275df647991d2c9ff5147b8abcb33a629075a1675633539ca.png)
+[Contexto 5](../../assets/originals/a56d0816ba5d874ce168497b4a9f1939a3d7db8c52ff1d57ee544a1d60cef13e.png)
+[Contexto 6](../../assets/originals/7af7e93a1a81129a32af96ed194c0913fd3bed39cd8eb0728c8cfbe136d072cc.png)
+[Contexto 7](../../assets/originals/bfdeabe1f1c99165c391a8cd031e6791e99bc2058b2a288340f3f37ad8820787.png)
+[Contexto 8](../../assets/originals/3a8a01b98170595ce2ff119052f7cdbce8a082e09bc369f0c5e8af98f8e06409.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/a2e44b5fa444a7d656866678bf4bc731d662d7b3d15b88db4617a90c674f4f99.png)
+
+```text
+Daniel Pinto, [2026.12.16 17:03]
+👏🏼👏🏼👏🏼👏🏼👏🏼
+
+LUZ, [2026.12.16 17:03]
+Olá 👋
+
+Jalo, [2026.12.16 17:04]
+Olá boa noite
+
+Rosi Soares, [2026.12.16 17:04]
+[ Foto ]
+
+Luis, [2026.12.16 17:05]
+boa noite
+
+Daniel Pinto, [2026.12.16 17:05]
+Boa noite!!
+
+Carla, [2026.12.16 17:05]
+Olá
+
+Edgar, [2026.12.16 17:06]
+boa tarde
+
+Patrícia, [2026.12.16 17:06]
+Olá! Boa tarde.
+
+murilo Teixeira, [2026.12.16 17:06]
+Obrigado pela Live
+
+Alex Novais, [2026.12.16 17:06]
+Olá a todos! 👋😊
+Sou o Alex 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de direito de utilização do T4: 30+30+30=90
+
+Agradeço especialmente ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Cunha, [2026.12.16 17:07]
+Boa tarde!
+
+Victor, [2026.12.16 17:07]
+boa tarde
+
+Marcela, [2026.12.16 17:08]
+[ Foto ]
+
+Marcela, [2026.12.16 17:09]
+hoje recebi o ganho obrigada James pelo apoio
+
+Graciano, [2026.12.16 17:10]
+Como é que se faz para depositar Euros na Binanace via SEPA(INSTANT)?
+
+Silva, [2026.12.16 17:10]
+Mais uma conquista .o meu Quinto membro que trouxe para a família Timi . consegui alcançar um dos meus objetivos num curto espaço de tempo ! Está muito trabalho e dedicação para alcançar este objetivo tão rapidamente . Acreditem k também o podem conseguir ...trabalhem para alcançar os vossos objetivos ...acreditem e continuem a acreditar e irão lá chegar ! Deêm a conhecer as pessoas a TIMI . Queria fazer um agradecimento especial a arca dos sonhos e ao gestor @james Vick o nosso gestor é INCANSAVEL em toda a ajuda que nos dá a TODOS OS NIVEIS  ...o meu muito obrigado James Vick estou muito feliz de estar na tua equipa arca dos sonhos ! cada Vitoria nossa é uma vitória da arca dos sonhos e da Timi . um agradecimento também a toda a gente da Timi sem excessoes  porque também é graças a todos vocês k se torna mais fácil para todos atingirem os objetivos devido a existir um grande espírito de entreajuda e cooperação  ! um obrigado a todos os elementos k fazem parte da Timi
+
+Silva, [2026.12.16 17:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a8a01b98170595ce2ff119052f7cdbce8a082e09bc369f0c5e8af98f8e06409.png)
+[Contexto 2](../../assets/originals/cb5b4ca3b50fb28750068c2ddd19b856ae3eea6b6f4ccf2ab6c0cc3aac812656.png)
+[Contexto 3](../../assets/originals/a2020c0c9b6caf1ad246d9bc1aae00f56dc394ef35d31e386ed865c528061333.png)
+[Contexto 4](../../assets/originals/e15f64eed41c326d00e2aa4fd05f4d429d7ea1ed4fe2d6144f287d968e598c02.png)
+[Contexto 5](../../assets/originals/95998b671cc23832070642c36f450930a3a32db19f2262cafad66f3088ed2fe7.png)
+[Contexto 6](../../assets/originals/44e04c0e2754e5a35465fbad07b98aaad0122c7f7e865d132b2656a754dbcd3a.png)
+[Contexto 7](../../assets/originals/1f67ee4c21d0fec1d13c466f86ff2190f6ef722431be2e854bf23be4bdb7491e.png)
+[Contexto 8](../../assets/originals/a2e44b5fa444a7d656866678bf4bc731d662d7b3d15b88db4617a90c674f4f99.png)
+
