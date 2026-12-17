@@ -3651,3 +3651,211 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0955ebffe7516c7f3a807af1773830b9ed68c71fbaa9f0c9a7e409799e115291.png)
 [Contexto 8](../../assets/originals/dcddb74d12dbe0328610cc0d7a98a24bf5c44a7dd21cd3608a77540512335be1.png)
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/5c9a3958f3f54e9202e17353f1251fa18f82f24f2accec28ca8c19f51a829576.png)
+
+```text
+Sílvia Diogo, [2026.12.16 19:49]
+A reunião é no 08
+
+susana, [2026.12.16 19:50]
+[ Foto ]
+
+Vera, [2026.12.16 19:51]
+boa noite
+
+Olga Nikishova, [2026.12.16 19:52]
+boa noite
+
+Marlon Domingues, [2026.12.16 19:52]
+Boa noite parceiros Timi
+
+Dora, [2026.12.16 19:53]
+boas
+
+santos, [2026.12.16 19:53]
+Boa noite
+
+Joel ferros, [2026.12.16 19:53]
+boa noite
+
+eduarda, [2026.12.16 19:53]
+boa noite
+
+Micaela.Costa, [2026.12.16 19:53]
+boa noite
+
+Sílvia Diogo, [2026.12.16 19:53]
+[ Foto ]
+
+Nina, [2026.12.16 19:54]
+Ola,boa noite.
+
+Vargas, [2026.12.16 19:54]
+boa noite presente
+
+rodrigues, [2026.12.16 19:54]
+Boa noite
+
+Marta pereira, [2026.12.16 19:55]
+boa noite
+
+Nelson, [2026.12.16 19:55]
+presente
+
+sandra, [2026.12.16 19:55]
+Boa noite
+
+FabioPires, [2026.12.16 19:55]
+Boa noite
+
+flavio, [2026.12.16 19:56]
+boas
+
+Fraldas, [2026.12.16 19:56]
+Presente
+
+Gualter, [2026.12.16 19:56]
+Presente
+
+mendes, [2026.12.16 19:56]
+Presente
+
+Brunynho, [2026.12.16 19:56]
+Boa noite
+
+bruno silva, [2026.12.16 19:56]
+Boa noite
+
+Said Ali, [2026.12.16 19:56]
+Boa noite 🙋🚴😊 Presente
+
+Joana, [2026.12.16 19:56]
+presente
+
+Filipa pires, [2026.12.16 19:56]
+boa noite
+
+bruno silva, [2026.12.16 19:56]
+Olá
+
+benedito, [2026.12.16 19:56]
+boa noite a todos
+
+RUSU V., [2026.12.16 19:57]
+Boa noite pessoal
+
+bruno silva, [2026.12.16 19:57]
+Bruno
+
+Miguel, [2026.12.16 19:57]
+Boa noite
+
+Dani, [2026.12.16 19:57]
+Boa noite
+
+bruno silva, [2026.12.16 19:57]
+rossana
+
+Simoes, [2026.12.16 19:57]
+Boa noite a todos!
+
+silva, [2026.12.16 19:57]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dcddb74d12dbe0328610cc0d7a98a24bf5c44a7dd21cd3608a77540512335be1.png)
+[Contexto 2](../../assets/originals/16d3f2dc3c2f444242fc7e55384b1ee875d814d983e7af64cad23e89595ec265.png)
+[Contexto 3](../../assets/originals/01c7f5941a1453985684a6b21640a594798b9042ad2cd0e55f893a7f69f5a6e0.png)
+[Contexto 4](../../assets/originals/a63ea7d7a3b01b5b179e035e0a63ef4f90f2773db4bd38ada872f0d04e1d5083.png)
+[Contexto 5](../../assets/originals/331b7b3107477492f8a5c7033a6f6c1aa7506f2cb31b4a72eac80a7532651335.png)
+[Contexto 6](../../assets/originals/a93d918e9a09085ba282af8d5990472cc72fc0586111dba03f9308a9eb26c7fd.png)
+[Contexto 7](../../assets/originals/f50fd07ccea9b42a299ea76a3adddd0197ee1662d6e3ecf69d5eb483e9a3d1a6.png)
+[Contexto 8](../../assets/originals/5c9a3958f3f54e9202e17353f1251fa18f82f24f2accec28ca8c19f51a829576.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/9ded70731717ddcffd1bfea4c66ec5c8df90867287e0648fc43b6b1693dcf508.png)
+
+```text
+Sílvia Diogo, [2026.12.16 19:41]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 19:41]
+📢 Aviso importante de reunião TIMI
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá prémios de sorte em USDT durante a reunião.
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Sílvia Diogo, [2026.12.16 19:41]
+Quase na hora, não se esqueçam de avisar todos para participar.👆👆👆
+
+Kelly Borges, [2026.12.16 19:42]
+boa tarde a todos
+
+bastos, [2026.12.16 19:45]
+[ Vídeo ]
+
+bastos, [2026.12.16 19:45]
+[ Vídeo ]
+
+bastos, [2026.12.16 19:45]
+[ Vídeo ]
+
+bastos, [2026.12.16 19:45]
+[ Vídeo ]
+
+bastos, [2026.12.16 19:45]
+[ Vídeo ]
+
+bastos, [2026.12.16 19:45]
+[ Vídeo ]
+
+bastos, [2026.12.16 19:45]
+[ Vídeo ]
+
+Arruda, [2026.12.16 19:45]
+boa noite
+
+weslaine, [2026.12.16 19:48]
+os noite
+
+taci, [2026.12.16 19:48]
+Boa noite pessoal
+
+carla, [2026.12.16 19:48]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 19:49]
+A reunião é no 08
+
+susana, [2026.12.16 19:50]
+[ Foto ]
+
+Vera, [2026.12.16 19:51]
+boa noite
+
+Olga Nikishova, [2026.12.16 19:52]
+boa noite
+
+Marlon Domingues, [2026.12.16 19:52]
+Boa noite parceiros Timi
+
+Dora, [2026.12.16 19:53]
+boas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8cbfb4abd4bf992c41740c4c6800de0d7a404f125fa4de5500d075eaa545e2d4.png)
+[Contexto 2](../../assets/originals/2a6eab88be326411e028107209f46bc128da9daa85c23da0a180b7a254322673.png)
+[Contexto 3](../../assets/originals/1c06efcdc161eb902ff6344a026f7c46cadd19b7ab36b5e48dd49ce9e2f1b656.png)
+[Contexto 4](../../assets/originals/f052d5556d9cc33fdeedacc1a242cf5d49ac5fa4d55352d7ab4d0d9b29487d7d.png)
+[Contexto 5](../../assets/originals/fbf1d7e688a6ef974b46ba148bb023934a6fbcc976a9c81aad4719cbcc0e56f6.png)
+[Contexto 6](../../assets/originals/5d476ec0b5d1877db21adcbc6512f7610e5631827865d4854f4fa5ec7076da18.png)
+[Contexto 7](../../assets/originals/399d3c6e74fa68f52488b60e3ae571ef1718fe39fcc7ae2f006ed6253648dcf8.png)
+[Contexto 8](../../assets/originals/9ded70731717ddcffd1bfea4c66ec5c8df90867287e0648fc43b6b1693dcf508.png)
+
