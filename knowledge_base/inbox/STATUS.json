@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T00:01:53.000170",
+  "at": "2026-12-17T00:02:29.084129",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-16",
@@ -18,7 +18,10 @@
     },
     "Grupo de reuniões": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError",
+      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_SELECIONAR",
+      "scan_key": "f03afec848d449804b2a6bdc15218fe31606cfcc5428f082e91e9deae75d519b",
+      "frames": 1
     },
     "Parceiro sénior.": {
       "complete": false,
@@ -60,7 +63,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 102.719
+    "elapsed_seconds": 138.812
   },
   "purpose": null,
   "scope_id": null,
@@ -1514,6 +1517,12 @@
       "channel": "TIMI PORTUGAL DREAM TEAM",
       "frames": 1,
       "captured_at": "2026-12-17T00:01:45.366057"
+    },
+    {
+      "scan_key": "f03afec848d449804b2a6bdc15218fe31606cfcc5428f082e91e9deae75d519b",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-17T00:02:17.886511"
     }
   ]
 }
