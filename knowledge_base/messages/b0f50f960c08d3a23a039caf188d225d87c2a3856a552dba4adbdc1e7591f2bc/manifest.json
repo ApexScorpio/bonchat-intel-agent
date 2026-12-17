@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "scan_key": "b0f50f960c08d3a23a039caf188d225d87c2a3856a552dba4adbdc1e7591f2bc",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "target_date": "2026-12-16",
+  "scan_since": "2026-12-16",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "traversal_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-17T00:23:52.263849",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura por lotes em curso",
+    "hashes": [],
+    "native_dates": [
+      "2026-12-16"
+    ],
+    "continuity_confirmed_pairs": 0,
+    "text_source": "bonchat_native_copy",
+    "acquisition_mode": "native_selection_batch_v1"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "d20358c5b4dba5f865e44ef18c78eb3bee29e2631da5dbf4bcba8cab60b31a75",
+      "file": "blocks/d20358c5b4dba5f865e44ef18c78eb3bee29e2631da5dbf4bcba8cab60b31a75.json",
+      "raw_sha256": "645957575fbc23ede96b4f71edeee5e877ebd9348c8f5ebac6812b322cc0662c",
+      "frame_hash": "1f8eb481dcb37934d140b095bda96cbef143a01a91026e710155d0ba9f0af4c3",
+      "context_frames": [
+        "1f8eb481dcb37934d140b095bda96cbef143a01a91026e710155d0ba9f0af4c3"
+      ]
+    },
+    {
+      "block_id": "aa9bfd0f17a6dd2e7c23599cb79a05fa88d0fdbc653ef7c96286eb170c5b8f78",
+      "file": "blocks/aa9bfd0f17a6dd2e7c23599cb79a05fa88d0fdbc653ef7c96286eb170c5b8f78.json",
+      "raw_sha256": "7c4cdf0dc71a81cf0be05ebee1c3908d0179297bca0421d0dc5b0fe7d2f4aec8",
+      "frame_hash": "34dd75c743595d82480a2fed074d31ff166b6de971753c4766a9a0f3e321bb5b",
+      "context_frames": [
+        "34dd75c743595d82480a2fed074d31ff166b6de971753c4766a9a0f3e321bb5b"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "1f8eb481dcb37934d140b095bda96cbef143a01a91026e710155d0ba9f0af4c3",
+      "original_sha256": "ad880c6dac063a603210d71a2076546d6394c8e4212ae053c02130a6b0b4b926",
+      "image": "knowledge_base/assets/originals/ad880c6dac063a603210d71a2076546d6394c8e4212ae053c02130a6b0b4b926.png"
+    },
+    {
+      "frame_hash": "34dd75c743595d82480a2fed074d31ff166b6de971753c4766a9a0f3e321bb5b",
+      "original_sha256": "c2cffe72533cb670e3638953ba072faae724326254716f516ca94aa94b3031c1",
+      "image": "knowledge_base/assets/originals/c2cffe72533cb670e3638953ba072faae724326254716f516ca94aa94b3031c1.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "normal_message_copy_complete": false,
+  "complete_with_asset_exceptions": false,
+  "inherited_verified_prefix": {
+    "scan_key": "588fe8f5f5581686e4d48710218db63af8af3f31eb39cc435622def33396c06d",
+    "frames": 1,
+    "resume_proof": {
+      "dy": 257,
+      "overlap_rows": 239,
+      "equal_fraction": 1.0,
+      "reference_from_y": 160,
+      "current_from_y": 507,
+      "native_text_verified": true,
+      "pixel_overlap_verified": true,
+      "frame_hash": "1f8eb481dcb37934d140b095bda96cbef143a01a91026e710155d0ba9f0af4c3"
+    }
+  }
+}
