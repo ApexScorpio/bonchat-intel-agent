@@ -1537,3 +1537,194 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a1697cbe03999b0c8122c0407151e84c1700218e082eda2a435d2c224bd37a63.png)
 [Contexto 8](../../assets/originals/c8ffb585857a0644f5767d5bf52812a6b9fb2904b4d2e090316056868189273a.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/e02824a72c78ec160aca70a52a508a63c5cb1153475242f98e0b11a83859ef79.png)
+
+```text
+marylene, [2026.12.16 16:21]
+[ Foto ]
+
+Manuel 👑, [2026.12.16 16:21]
+[ Foto ]
+
+MayaCesar, [2026.12.16 16:22]
+obrigado timi
+
+Aynara, [2026.12.16 16:22]
+Boa tarde
+
+Estefany, [2026.12.16 16:22]
+obrigada
+
+GB25, [2026.12.16 16:23]
+boa tarde
+
+Carlinda, [2026.12.16 16:23]
+[ Foto ]
+
+Carlinda, [2026.12.16 16:23]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Fonseca, [2026.12.16 16:23]
+Boa tarde
+
+ARL &ALA&JP, [2026.12.16 16:24]
+0,32.
+
+Ângelo, [2026.12.16 16:24]
+[ Foto ]
+
+Yuca Diogo, [2026.12.16 16:25]
+Lançaram novo código de resgate?
+
+ARL &ALA&JP, [2026.12.16 16:25]
+sim
+
+marva, [2026.12.16 16:25]
+1.15
+
+ARL &ALA&JP, [2026.12.16 16:26]
+o de 13:15
+
+ARL &ALA&JP, [2026.12.16 16:26]
+esse aqui
+
+Yuca Diogo, [2026.12.16 16:27]
+Ham ok, obrigada já esgotou
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c8ffb585857a0644f5767d5bf52812a6b9fb2904b4d2e090316056868189273a.png)
+[Contexto 2](../../assets/originals/ff4dfa89e70e104ae923e8dba9f8b9fb094c598d5f07d4e0e54291d23548290c.png)
+[Contexto 3](../../assets/originals/991ae53dc0e057e8eba4bf6844337de0c8611a0262f4f4a777a8b25701df9ad8.png)
+[Contexto 4](../../assets/originals/d4b8dcb6b6a808a04eea69943058981286663b15713ee6a43b982705faaf7bc7.png)
+[Contexto 5](../../assets/originals/df90003d3ad1a3abdcf980df185d8c6b0bee3658cacb062134329aabae770336.png)
+[Contexto 6](../../assets/originals/837cf64eb5798a680fc460593d26f9453e1575a2fa8d4840fa0b172a94969f3a.png)
+[Contexto 7](../../assets/originals/8593cf5b3098266a1b461bee4052e1e25dd60ffbd6332ede0f3e2b1759db5d9d.png)
+[Contexto 8](../../assets/originals/e02824a72c78ec160aca70a52a508a63c5cb1153475242f98e0b11a83859ef79.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/47224f2409040358030e6e0aacaafaa726aa0014b8eeae498cc109faa919bf90.png)
+
+```text
+Rodrigues, [2026.12.16 16:20]
+1.21 obgrigado
+
+Alice, [2026.12.16 16:20]
+[ Foto ]
+
+Rompão, [2026.12.16 16:20]
+1.4
+
+Alice, [2026.12.16 16:20]
+[ Foto ]
+
+Livia, [2026.12.16 16:20]
+[ Foto ]
+
+ismael, [2026.12.16 16:20]
+0.17 obrigado
+
+Gusta_aguiar, [2026.12.16 16:20]
+0.91 🤑
+
+paka, [2026.12.16 16:20]
+olá a todos
+
+MI, [2026.12.16 16:20]
+[ Foto ]
+
+nuñez, [2026.12.16 16:20]
+Obrigada
+
+Esteves, [2026.12.16 16:20]
+[ Foto ]
+
+Alice, [2026.12.16 16:21]
+Olá a todos, sou a Alice. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+murilo Teixeira, [2026.12.16 16:21]
+816446
+
+marylene, [2026.12.16 16:21]
+[ Foto ]
+
+Manuel 👑, [2026.12.16 16:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e02824a72c78ec160aca70a52a508a63c5cb1153475242f98e0b11a83859ef79.png)
+[Contexto 2](../../assets/originals/9ece02890309cf22c3bbadd5f331ff89de5ad3222a3aa30628c8e676618a8939.png)
+[Contexto 3](../../assets/originals/ab332ee65afb86a5442b49b30206f42a697b99e21303110a3ab56c8d5cf69270.png)
+[Contexto 4](../../assets/originals/d5e52b4a2194d3e0368939323ea089bde01b9b0793bbeb117a8a461ae0b84fe7.png)
+[Contexto 5](../../assets/originals/7c1ab73cb609aca89b426c70c6287b9d2e1620cbee5190f4c6768db678a17c4d.png)
+[Contexto 6](../../assets/originals/c8866e27af9f78c1fe0920347c69dbc591b16cd361430a8f7a46d7fb4808e207.png)
+[Contexto 7](../../assets/originals/aa454d617ef7eb23b90b21057c9eea37c2724a151d76b2a8953637435482bb7a.png)
+[Contexto 8](../../assets/originals/47224f2409040358030e6e0aacaafaa726aa0014b8eeae498cc109faa919bf90.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/d7eacdd10fcf84fcc67e7ddfe28c4091b6efa5c5f4d73c6280bb4dc6a9b5657f.png)
+
+```text
+Ana Ferreira, [2026.12.16 16:19]
+[ Foto ]
+
+Alice, [2026.12.16 16:19]
+[ Foto ]
+
+Alice, [2026.12.16 16:19]
+Finalmente convidei o meu amigo para se juntar ao TIMI, tendo já o dispositivo T4 para gerar rendimentos no TIMI. Além disso, o meu amigo ainda pode usufruir primeiro de 5 dias de rendimentos do dispositivo T5.
+
+Aulela, [2026.12.16 16:19]
+tem razão. desculpe
+
+João Montes, [2026.12.16 16:20]
+[ Foto ]
+
+Rompão, [2026.12.16 16:20]
+[ Foto ]
+
+Rodrigues, [2026.12.16 16:20]
+1.21 obgrigado
+
+Alice, [2026.12.16 16:20]
+[ Foto ]
+
+Rompão, [2026.12.16 16:20]
+1.4
+
+Alice, [2026.12.16 16:20]
+[ Foto ]
+
+Livia, [2026.12.16 16:20]
+[ Foto ]
+
+ismael, [2026.12.16 16:20]
+0.17 obrigado
+
+Gusta_aguiar, [2026.12.16 16:20]
+0.91 🤑
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/087a2845abdb2b93bf07d28e916aa6ca2a149cf6a639df7ab6f76afa28b6718c.png)
+[Contexto 2](../../assets/originals/fda5af4154e80c374f963e309bc6b309447d0cbb8a3040986d5bce217ab5900c.png)
+[Contexto 3](../../assets/originals/81cf54afed8d579844b27c96e929cc29ae878ad31ce8d4ac2224e0be38afc141.png)
+[Contexto 4](../../assets/originals/3757907f79bdec80e98aa00b287f8e1a910955f7c2640889d976c2bbc3e42d37.png)
+[Contexto 5](../../assets/originals/6e98908d1cedc8322772606dedd26d7d975bfb8c70d30b7be2750ea8aeb0fc6c.png)
+[Contexto 6](../../assets/originals/c4ffcdba4084905fb3599db3427e7229d125c2719124997ea86172640f042731.png)
+[Contexto 7](../../assets/originals/827518593d65dc75127c9a0ab2905302c0ece08e08ae9542f757d78168faf62e.png)
+[Contexto 8](../../assets/originals/d7eacdd10fcf84fcc67e7ddfe28c4091b6efa5c5f4d73c6280bb4dc6a9b5657f.png)
+
