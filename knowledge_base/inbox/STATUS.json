@@ -1,19 +1,26 @@
 {
-  "at": "2026-12-17T01:07:33.435344",
+  "at": "2026-12-17T01:07:48.390943",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-16",
   "collector_version": 6,
   "channels": {
     "Grupo de Recompensas por Objetivos 1": {
-      "complete": false,
-      "reason": "leitura nativa por lotes",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "d5f73f8a2b7b27797035dd4ae68e020dad08a837c82e794bc56e9aa5a31d70be",
       "frames": 1,
-      "native_blocks": 1,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 13.703,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/d5f73f8a2b7b27797035dd4ae68e020dad08a837c82e794bc56e9aa5a31d70be/index.md",
+      "remote_commit": "09cebeaa0b290688b4853a1657ab564f2042287a",
+      "native_message_copy_complete": true,
+      "normal_message_copy_complete": true
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
@@ -131,7 +138,8 @@
   "scans": [
     "91a6d674f8e6f56d5780f048b341dff9c328f43651f425d172bfe74c3860540a",
     "ef2c3e6daac5c441d2b1ffc3c9d0a45f0946fbd43452317da059a521e25d80cb",
-    "878489374f1a1f7488098bccd88d215ae9e43c79e852657a8d1de7f2d05ee476"
+    "878489374f1a1f7488098bccd88d215ae9e43c79e852657a8d1de7f2d05ee476",
+    "d5f73f8a2b7b27797035dd4ae68e020dad08a837c82e794bc56e9aa5a31d70be"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -140,7 +148,7 @@
     "native_copy_seconds": 1.307,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 13.859,
+    "elapsed_seconds": 28.812,
     "native_batch_elapsed_seconds": 4.195,
     "native_batch_views": 1,
     "native_batch_messages": 2
@@ -1615,12 +1623,7 @@
       "channel": "TIMI--NO.08",
       "frames": 11,
       "captured_at": "2026-12-17T01:00:39.132242"
-    },
-    {
-      "scan_key": "d5f73f8a2b7b27797035dd4ae68e020dad08a837c82e794bc56e9aa5a31d70be",
-      "channel": "Grupo de Recompensas por Objetivos 1",
-      "frames": 1,
-      "captured_at": "2026-12-17T01:07:27.033660"
     }
-  ]
+  ],
+  "latest_native_commit": "09cebeaa0b290688b4853a1657ab564f2042287a"
 }
