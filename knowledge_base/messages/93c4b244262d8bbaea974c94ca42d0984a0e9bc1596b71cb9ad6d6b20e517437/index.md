@@ -1355,3 +1355,185 @@ Eu uso a Binance mas também sei usar a OKX
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/d1483b21e377f655392956a5165005dfff83e120b29e37257b8be0319db37641.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/098668525e98aaf7fcd1d3e978635798fc4c56ecefda90fdb2cc43693c156b78.png)
+
+```text
+Infinity, [2026.12.16 16:44]
+[ Foto ]
+
+Infinity, [2026.12.16 16:44]
+📢 Aviso importante de reunião TIMI
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá prémios de sorte em USDT durante a reunião.
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Francisca, [2026.12.16 16:44]
+[ Foto ]
+
+Francisca, [2026.12.16 16:45]
+[ Foto ]
+
+Francisca, [2026.12.16 16:45]
+Olá a todos, sou a Francisca. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+marisa, [2026.12.16 16:46]
+[ Foto ]
+
+Sara, [2026.12.16 16:50]
+Boa tarde. Qual é a conta que usam para as transações, é o Revolut ou kraken ou kraken pro?
+
+Carol, [2026.12.16 16:50]
+Eu utilizo o OKX. Muito simples e rápido
+
+TIMI, [2026.12.16 16:50]
+[ Vídeo ]
+
+Marta, [2026.12.16 16:51]
+[ Foto ]
+
+Ângelo, [2026.12.16 16:51]
+Eu uso a Binance mas também sei usar a OKX
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d1483b21e377f655392956a5165005dfff83e120b29e37257b8be0319db37641.png)
+[Contexto 2](../../assets/originals/5e510458105adda6dac9242f367fd1b3f8f2e2bebc77c1acf0c3603cbd5f55fd.png)
+[Contexto 3](../../assets/originals/fe1354da5032df5124baaf93057524e19e85ef1350c0d1021b619358584f7a4b.png)
+[Contexto 4](../../assets/originals/aeea5b754ed9dafaf091a86ed6fedefbf8e607f969c7beb7adccc86fc41b3e62.png)
+[Contexto 5](../../assets/originals/21853a7c65cd28f7c8138ee293735b15c91cc2c4c3938dd5575e40dbce6336d3.png)
+[Contexto 6](../../assets/originals/0a5e49341d7e87df15d1c2fb48660f26785353cb9726392bd472dc9740a78be0.png)
+[Contexto 7](../../assets/originals/b1aac173e443ac0515785dfdfbff1d646c21d73764cf1418160f93b9b0723818.png)
+[Contexto 8](../../assets/originals/098668525e98aaf7fcd1d3e978635798fc4c56ecefda90fdb2cc43693c156b78.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/c6d7464208ab24a7020dabf1d4f1842b63b13345cb00c28ecdae4471d7242e96.png)
+
+```text
+gomes, [2026.12.16 16:33]
+[ Foto ]
+
+Miguel, [2026.12.16 16:35]
+[ Foto ]
+
+Miguel, [2026.12.16 16:36]
+O meu amigo finalmente conseguiu juntar-se ao TIMI com sucesso, tem o dispositivo T5 para gerar rendimentos no TIMI, juntou-se à minha equipa e tornou-se parceiro. 😊👍
+
+Polly, [2026.12.16 16:37]
+boa tarde
+
+Miguel, [2026.12.16 16:37]
+[ Foto ]
+
+Miguel, [2026.12.16 16:38]
+Olá a todos, sou o Miguel. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Ildefonso, [2026.12.16 16:40]
+😂
+
+Infinity, [2026.12.16 16:44]
+[ Foto ]
+
+Infinity, [2026.12.16 16:44]
+📢 Aviso importante de reunião TIMI
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá prémios de sorte em USDT durante a reunião.
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/098668525e98aaf7fcd1d3e978635798fc4c56ecefda90fdb2cc43693c156b78.png)
+[Contexto 2](../../assets/originals/26c3beb7c84e2bf5abca5e37b79245b968560aeb1221b90eb532395ae8f80952.png)
+[Contexto 3](../../assets/originals/93319a06afbea0711f4520dc2b4766bd3d0fd5b120beaa5b305b46654833f588.png)
+[Contexto 4](../../assets/originals/6b56e77562883168e2c214538e67ccca6ea7be306ee07ff8c3a008a7025fbe15.png)
+[Contexto 5](../../assets/originals/b25db19f6efbe7b4ccf4f17510dbdd3f40bb7021e9138164374cb681155d4afd.png)
+[Contexto 6](../../assets/originals/d689bb2ce6f77d16c5779265d3fbf2f7040985d90c4dcf9cc9d174fdce93d192.png)
+[Contexto 7](../../assets/originals/55f201d91a2cbb7f1a687609ad755e5f55644b401e2d818e28693516cd605350.png)
+[Contexto 8](../../assets/originals/c6d7464208ab24a7020dabf1d4f1842b63b13345cb00c28ecdae4471d7242e96.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/c8ffb585857a0644f5767d5bf52812a6b9fb2904b4d2e090316056868189273a.png)
+
+```text
+Ângelo, [2026.12.16 16:24]
+[ Foto ]
+
+Yuca Diogo, [2026.12.16 16:25]
+Lançaram novo código de resgate?
+
+ARL &ALA&JP, [2026.12.16 16:25]
+sim
+
+marva, [2026.12.16 16:25]
+1.15
+
+ARL &ALA&JP, [2026.12.16 16:26]
+o de 13:15
+
+ARL &ALA&JP, [2026.12.16 16:26]
+esse aqui
+
+Yuca Diogo, [2026.12.16 16:27]
+Ham ok, obrigada já esgotou
+
+Juliana Fernandes, [2026.12.16 16:27]
+Boa tarde
+
+Marcia, [2026.12.16 16:27]
+[ Foto ]
+
+Leonardo, [2026.12.16 16:29]
+[ Foto ]
+
+Leonardo, [2026.12.16 16:30]
+Obrigado ao meu gestor, já recebi a recompensa do desafio. O meu gestor propôs-me um desafio e eu concluí-o hoje antecipadamente.
+
+Sobral.Rique, [2026.12.16 16:30]
+😎
+
+Yuca Diogo, [2026.12.16 16:31]
+Muitos parabéns 👏🏾
+
+Leo Olive, [2026.12.16 16:32]
+show
+
+gomes, [2026.12.16 16:33]
+[ Foto ]
+
+Miguel, [2026.12.16 16:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6dc1378bbc121cf324a45d63e1562fedfa7c42df87d07ee64fac93f5581a120.png)
+[Contexto 2](../../assets/originals/7d44ad1c04ed580631048d0fef351ef3f2096bb1ecfd2f9eb7ece022b23dd8ee.png)
+[Contexto 3](../../assets/originals/054dfa15c5f3256a0d835ee4521f3c485286b36deed09a9be6837229dd23e248.png)
+[Contexto 4](../../assets/originals/431995e46ca48751fc35b0330b80cc492bc32c150a1956f8d798574d3a806e10.png)
+[Contexto 5](../../assets/originals/cfa8ac0c97d80bad454e4f6b37f63de4d96a02080af0e12ef6d9eda64a4c14be.png)
+[Contexto 6](../../assets/originals/d6d9e38a914990aeff1dc764635ac372290261438d28fe944d142314c4a74e80.png)
+[Contexto 7](../../assets/originals/a1697cbe03999b0c8122c0407151e84c1700218e082eda2a435d2c224bd37a63.png)
+[Contexto 8](../../assets/originals/c8ffb585857a0644f5767d5bf52812a6b9fb2904b4d2e090316056868189273a.png)
+
