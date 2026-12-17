@@ -4323,3 +4323,266 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f33e06c5ba1f0341417ef1cd64317b63547432dad7790092fe9e48a04b4716fa.png)
 [Contexto 8](../../assets/originals/13df4a0a3d82980084e595b694f795b6b9c4ac5eab3ced944162ffb4a89810de.png)
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/f3ffeabedab1a699bd0437a18543c95b8430a3a521168fc8c950b91edb679be1.png)
+
+```text
+TIMI, [2026.12.16 16:03]
+Quando apresenta uma loja para cooperar com a empresa TIMI, pode receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.16 16:03]
+O proprietário da loja pode receber o direito de utilização de um dispositivo T2 durante 2 meses. Nesses 2 meses, o proprietário da loja pode ficar a conhecer as informações da empresa TIMI e, se quiser cooperar a longo prazo com a empresa TIMI, pode optar por atualizar o seu dispositivo.
+
+TIMI, [2026.12.16 16:04]
+O dispositivo T2 do seu período de experiência tem um valor de 230 USDT. Se o proprietário da loja optar por outro dispositivo, só precisa de pagar a diferença. Por exemplo: se escolher o dispositivo T4, no valor de 1300 USDT − 230 USDT = 1070 USDT, pode obter o dispositivo T4, e você também pode receber 195 USDT de recompensa de recrutamento.
+
+TIMI, [2026.12.16 16:04]
+Agora conseguem compreender que benefícios as lojas parceiras nos podem trazer, e que benefícios o proprietário da loja pode obter?
+
+Dias, [2026.12.16 16:05]
+sim
+
+Nayane, [2026.12.16 16:05]
+Sim
+
+Iolanda V., [2026.12.16 16:05]
+sim
+
+Luis, [2026.12.16 16:05]
+consigo
+
+Casto, [2026.12.16 16:05]
+sim
+
+Pedro Tiago, [2026.12.16 16:05]
+sim
+
+Ribeiro, [2026.12.16 16:05]
+sim
+
+Jamily Nascimento, [2026.12.16 16:05]
+simm
+
+Alisson Glauco, [2026.12.16 16:05]
+sim
+
+Emília, [2026.12.16 16:05]
+Sim
+
+Lucas, [2026.12.16 16:05]
+sim
+
+cida, [2026.12.16 16:05]
+Sim
+
+Dayanne H Silva, [2026.12.16 16:05]
+Sim
+
+Fabíola Mourão, [2026.12.16 16:05]
+Sim
+
+Rogerio, [2026.12.16 16:05]
+s
+
+kruz, [2026.12.16 16:05]
+sim claro
+
+Jadhy, [2026.12.16 16:05]
+sim
+
+Costa, [2026.12.16 16:05]
+sim
+
+Edgar, [2026.12.16 16:05]
+sim
+
+Castro, [2026.12.16 16:05]
+sim
+
+Braz, [2026.12.16 16:05]
+sim
+
+djalo1, [2026.12.16 16:05]
+sim
+
+Fernando, [2026.12.16 16:05]
+Boa Tarde
+
+sousa Pontes, [2026.12.16 16:05]
+Sim
+
+Calebe, [2026.12.16 16:05]
+sim
+
+Alda, [2026.12.16 16:05]
+Sim
+
+Tavares, [2026.12.16 16:05]
+sim muito bom
+
+María, [2026.12.16 16:05]
+sim
+
+nuñez, [2026.12.16 16:05]
+sim
+
+marylene, [2026.12.16 16:05]
+sim
+
+Nini, [2026.12.16 16:05]
+sim
+
+Helana, [2026.12.16 16:05]
+sim
+
+Wilson, [2026.12.16 16:05]
+Sim
+
+Sónia Leal assistente, [2026.12.16 16:05]
+Sim
+
+Aspr, [2026.12.16 16:05]
+sim
+
+deise, [2026.12.16 16:05]
+Sim
+
+Ana, [2026.12.16 16:05]
+sim
+
+CordeiroElizeu, [2026.12.16 16:05]
+sim
+
+Ana Cunha, [2026.12.16 16:05]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13df4a0a3d82980084e595b694f795b6b9c4ac5eab3ced944162ffb4a89810de.png)
+[Contexto 2](../../assets/originals/483085cd7d531285a384f88917d0c109ecb8cef4dd6574318d2f5f5d9a673aee.png)
+[Contexto 3](../../assets/originals/6cf9286caaffcf7fbe55869fe2bd2eeeca813cd3e565ad836c2a2f2742b0f883.png)
+[Contexto 4](../../assets/originals/dd750a59207357befb1300256f516233d84ec3167e1996d0e44bbc46587b3c0c.png)
+[Contexto 5](../../assets/originals/d3869e313be7cfd9725b3b20115e27240c360305dcff34b5a3da4310a4c94920.png)
+[Contexto 6](../../assets/originals/5dd31dad5fd2b7e600362a82f90521954fe391d7d71f31c498221e8264a32d5f.png)
+[Contexto 7](../../assets/originals/49889e1b480318ef8113ff03964d3facc130210f83341dc7c4c28ed5ec2e3752.png)
+[Contexto 8](../../assets/originals/f3ffeabedab1a699bd0437a18543c95b8430a3a521168fc8c950b91edb679be1.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/623b11e4166ab414e83cc6665f7abbe042d209f2c4fb639f85be1221938099d6.png)
+
+```text
+Iolanda V., [2026.12.16 16:02]
+1150
+
+Anabela Pires, [2026.12.16 16:02]
+1100
+
+figueira, [2026.12.16 16:02]
+1100
+
+Edgar, [2026.12.16 16:02]
+n sei
+
+jbezerra, [2026.12.16 16:02]
+mais 2000
+
+Gscholz, [2026.12.16 16:02]
+2000?
+
+Lorenzo, [2026.12.16 16:02]
+mais
+
+Vieira, [2026.12.16 16:02]
+1100
+
+Carla Ventura, [2026.12.16 16:02]
+1100
+
+Juvenil, [2026.12.16 16:02]
+200
+
+Rogerio, [2026.12.16 16:02]
+não sei
+
+Gustavo Gomes, [2026.12.16 16:02]
+2500
+
+Mayeuris, [2026.12.16 16:02]
+1200
+
+Jesuine, [2026.12.16 16:02]
+Estimo que já esteja quase a chegar a 1200
+
+Aspr, [2026.12.16 16:02]
+889
+
+Greice, [2026.12.16 16:02]
++900
+
+ANGELINA GOMEZ, [2026.12.16 16:02]
+Hola 👋
+
+Nini, [2026.12.16 16:02]
+não tenho certeza
+
+Luiza, [2026.12.16 16:02]
+mais de 900
+
+steve, [2026.12.16 16:02]
+2500
+
+Rogério, [2026.12.16 16:02]
+3 em Portugal e 2 no Brasil
+
+Marcelino, [2026.12.16 16:02]
+bem mais de 1000
+
+Frank, [2026.12.16 16:02]
+não sei ainda
+
+TIMI, [2026.12.16 16:02]
+[ Vídeo ]
+
+TIMI, [2026.12.16 16:03]
+Em breve ultrapassará as 1200 lojas parceiras.
+
+TIMI, [2026.12.16 16:03]
+[ Foto ]
+
+TIMI, [2026.12.16 16:03]
+O objetivo da empresa TIMI é cooperar com 3000 lojas parceiras.
+
+TIMI, [2026.12.16 16:03]
+Quando apresenta uma loja para cooperar com a empresa TIMI, pode receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.16 16:03]
+O proprietário da loja pode receber o direito de utilização de um dispositivo T2 durante 2 meses. Nesses 2 meses, o proprietário da loja pode ficar a conhecer as informações da empresa TIMI e, se quiser cooperar a longo prazo com a empresa TIMI, pode optar por atualizar o seu dispositivo.
+
+TIMI, [2026.12.16 16:04]
+O dispositivo T2 do seu período de experiência tem um valor de 230 USDT. Se o proprietário da loja optar por outro dispositivo, só precisa de pagar a diferença. Por exemplo: se escolher o dispositivo T4, no valor de 1300 USDT − 230 USDT = 1070 USDT, pode obter o dispositivo T4, e você também pode receber 195 USDT de recompensa de recrutamento.
+
+TIMI, [2026.12.16 16:04]
+Agora conseguem compreender que benefícios as lojas parceiras nos podem trazer, e que benefícios o proprietário da loja pode obter?
+
+Dias, [2026.12.16 16:05]
+sim
+
+Nayane, [2026.12.16 16:05]
+Sim
+
+Iolanda V., [2026.12.16 16:05]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3ffeabedab1a699bd0437a18543c95b8430a3a521168fc8c950b91edb679be1.png)
+[Contexto 2](../../assets/originals/4412783506c6c5c78b14058cc488941f583620214fc8492f610fc874f65d81fb.png)
+[Contexto 3](../../assets/originals/d7dc01a04e50a5cd4d257351b17ed28ea148f7280e50d9a37a93fb0c7da94374.png)
+[Contexto 4](../../assets/originals/05d6a502a1dc7ee05f4dd49afea846fcf91c252430b94524c4d5878ca790e3ac.png)
+[Contexto 5](../../assets/originals/2d0e6e5b527dab1c80ba5602b7cc679e9b02fa0ce2cdd8bcd53ab6e3f48c055c.png)
+[Contexto 6](../../assets/originals/45da4a185ac72bfaf558f40a4ef4ef3a8e1ff5b32e7b4b7406be965fbd3c8b8f.png)
+[Contexto 7](../../assets/originals/bdccbb036f244ac46678b5d42d7a05452126464f37dd0783d4cc350673cf0eaf.png)
+[Contexto 8](../../assets/originals/623b11e4166ab414e83cc6665f7abbe042d209f2c4fb639f85be1221938099d6.png)
+
