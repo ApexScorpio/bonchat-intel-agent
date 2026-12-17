@@ -3501,3 +3501,251 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0a47d1f0ebbaa099ab1f37f7fdfacd4822eedc1c8be33a9d4e8afd35ee6e6d9f.png)
 [Contexto 8](../../assets/originals/373edb4511a7a7c4129251b31178ab240f3525e121168fb6f1f3d4685f0e9fc7.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/9aca1fb5149aa42306dc02941d16ea7b3f98522ee906e98741b8486c6ba6f348.png)
+
+```text
+TIMI, [2026.12.16 16:09]
+A empresa está atualmente a realizar uma campanha de benefícios para parceiros novos e antigos. Durante o período da campanha, não só há um aumento das recompensas de recomendação, como os novos parceiros que aderirem também podem usufruir de benefícios de experiência com equipamentos de nível superior!
+
+TIMI, [2026.12.16 16:10]
+1. O referenciador recebe 50% adicionais na recompensa de recrutamento!
+
+Recrutar T3: recompensa original de 56 USDT, agora 84 USDT.
+Recrutar T4: recompensa original de 195 USDT, agora 292,5 USDT.
+Recrutar T5: recompensa original de 405 USDT, agora 607,5 USDT.
+
+TIMI, [2026.12.16 16:10]
+2. Benefício exclusivo de experiência para novos parceiros!
+
+Comprar T3: usufruir de 3 dias de experiência com o dispositivo T4.
+Comprar T4: usufruir de 5 dias de experiência com o dispositivo T5.
+Comprar T5: usufruir de 7 dias de experiência com o dispositivo T6.
+📅 Período da campanha: de 14 a 20 de dezembro
+
+TIMI, [2026.12.16 16:10]
+Esta campanha não só oferece oportunidades de experiência aos novos parceiros, como também permite aos parceiros antigos ganhar mais recompensas ao recomendarem novos amigos.
+
+TIMI, [2026.12.16 16:11]
+Esperamos que todos possam compreender bem as regras desta campanha e partilhar a informação dos benefícios com os amigos verdadeiramente interessados, para que mais pessoas fiquem a conhecer a TIMI.
+
+TIMI, [2026.12.16 16:11]
+Gostaria de perguntar a todos: se tiverem um amigo à vossa volta que queira conhecer a TIMI, irão convidá-lo primeiro a visitar uma loja parceira próxima para conhecer e, só depois, apresentar-lhe os benefícios desta campanha?
+
+Dias, [2026.12.16 16:11]
+claro
+
+Nayane, [2026.12.16 16:11]
+Com certeza
+
+rosi, [2026.12.16 16:11]
+claro
+
+Yolanda, [2026.12.16 16:11]
+sim
+
+Sobral.Rique, [2026.12.16 16:11]
+sim
+
+Daniel Gummi, [2026.12.16 16:11]
+Claro
+
+M.João, [2026.12.16 16:11]
+Sim
+
+Almeida, [2026.12.16 16:12]
+sim
+
+OLIM, [2026.12.16 16:12]
+claro
+
+jucilene, [2026.12.16 16:12]
+sim
+
+Ana Ferreira, [2026.12.16 16:12]
+sim
+
+Marcus, [2026.12.16 16:12]
+conhecer primeiro
+
+Vera, [2026.12.16 16:12]
+Primeiro apresentar a campanha
+
+Carlos, [2026.12.16 16:12]
+si claro
+
+henrique, [2026.12.16 16:12]
+Sim
+
+Pires, [2026.12.16 16:12]
+Convidá-lo a uma loja 4s
+
+Joao, [2026.12.16 16:12]
+Sim
+
+Felipe Amorim, [2026.12.16 16:12]
+sim
+
+Diogo Figueiredo, [2026.12.16 16:12]
+apresentar a empresae os benefícios
+
+Infante, [2026.12.16 16:12]
+claro
+
+Tavares, [2026.12.16 16:12]
+primeiro explicar o conceito e depois levar á loja
+
+figueira, [2026.12.16 16:12]
+primeiro apresento a campanha e depois levo a loja
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.16 16:12]
+não conseguimos. ainda não temos loja perto
+
+Marta, [2026.12.16 16:12]
+Sim
+
+mazoni, [2026.12.16 16:12]
+Sim
+
+Ângelo, [2026.12.16 16:12]
+Sim
+
+Pedro Tiago, [2026.12.16 16:12]
+apresentar na loja 😉
+
+Ray, [2026.12.16 16:12]
+apresentar primeiro e depois complementar na loja parceira
+
+Alda, [2026.12.16 16:12]
+Sim
+
+Alessandra, [2026.12.16 16:12]
+Simm
+
+Luziene Araújo, [2026.12.16 16:12]
+beleza
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/373edb4511a7a7c4129251b31178ab240f3525e121168fb6f1f3d4685f0e9fc7.png)
+[Contexto 2](../../assets/originals/329eabf81cc1db6c0462663d660f73ba9fb643da189fd9bb71fdaf682ccd0d5c.png)
+[Contexto 3](../../assets/originals/f49d4a9967c28fa08563cfeecc47adb980499fc706d5940df84734275e4e1685.png)
+[Contexto 4](../../assets/originals/bc347607cae8bbce5f6895ac2487cbf38b90efb28df5aa35437ed05bad5a7ebd.png)
+[Contexto 5](../../assets/originals/ca3160eb7addbedcdab4b50ab5c970b64b94ace814218078563bce602e27811d.png)
+[Contexto 6](../../assets/originals/79545c14a3b6d58d58e05fc6a4a69906f2b741ef57f4c22bb356b9dc6400f569.png)
+[Contexto 7](../../assets/originals/8889191a358b9e3c2018c1e9ccd961fba9eee1cb297d93d901cb7df735fce6d1.png)
+[Contexto 8](../../assets/originals/9aca1fb5149aa42306dc02941d16ea7b3f98522ee906e98741b8486c6ba6f348.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/fa0e27c508acff21bf6ee274f3aa912f0ed03157214a3996c88d3f994ffb57bf.png)
+
+```text
+Gil Guimarães, [2026.12.16 16:08]
+Nada
+
+djalo1, [2026.12.16 16:08]
+nada
+
+Simão Saraiva, [2026.12.16 16:08]
+Bastante até
+
+Isabel, [2026.12.16 16:08]
+😦
+
+Lívia Jardim, [2026.12.16 16:08]
+pouco
+
+Giullia Vida, [2026.12.16 16:08]
+Uns 200
+
+Nayane, [2026.12.16 16:08]
+Ainda mais nos dias atuais
+
+Iolanda V., [2026.12.16 16:08]
+difícil
+
+Jessica, [2026.12.16 16:08]
+nada
+
+Luiza, [2026.12.16 16:08]
+pouco
+
+ANGELINA GOMEZ, [2026.12.16 16:08]
+😢
+
+Azorianguy, [2026.12.16 16:08]
+voo abrir
+
+Selma Paz, [2026.12.16 16:08]
+Quanto mais ganhar mais polo
+
+Wilson, [2026.12.16 16:08]
+Nem perto disso
+
+Ferr.:, [2026.12.16 16:08]
+Top
+
+Correia, [2026.12.16 16:08]
+pouco
+
+Ray, [2026.12.16 16:08]
+nada
+
+Fabíola Mourão, [2026.12.16 16:08]
+Nem chega perto kkkk
+
+MJ Pires, [2026.12.16 16:08]
+nada
+
+Barbosa, [2026.12.16 16:08]
+Nada
+
+TIMI, [2026.12.16 16:08]
+Todos se juntam à TIMI porque querem ganhar um rendimento extra para melhorar a sua vida. Na nossa empresa há muitas formas de o ajudar a ganhar recompensas.
+
+TIMI, [2026.12.16 16:08]
+Por isso, após o fim da interação, pensem com atenção ou verifiquem se algum amigo à vossa volta tem uma loja. Podem convidá-lo a cooperar com a TIMI, ajudando-se a si próprios a ganhar recompensas e, ao mesmo tempo, ajudando-o também a ganhar recompensas.
+
+TIMI, [2026.12.16 16:09]
+Agora há pouco falámos do desenvolvimento das lojas parceiras TIMI. Com o aumento contínuo das lojas parceiras, também será mais conveniente para todos conhecerem os produtos localmente, experimentarem os serviços e apresentarem a TIMI aos amigos à sua volta.
+
+TIMI, [2026.12.16 16:09]
+[ Foto ]
+
+TIMI, [2026.12.16 16:09]
+A empresa está atualmente a realizar uma campanha de benefícios para parceiros novos e antigos. Durante o período da campanha, não só há um aumento das recompensas de recomendação, como os novos parceiros que aderirem também podem usufruir de benefícios de experiência com equipamentos de nível superior!
+
+TIMI, [2026.12.16 16:10]
+1. O referenciador recebe 50% adicionais na recompensa de recrutamento!
+
+Recrutar T3: recompensa original de 56 USDT, agora 84 USDT.
+Recrutar T4: recompensa original de 195 USDT, agora 292,5 USDT.
+Recrutar T5: recompensa original de 405 USDT, agora 607,5 USDT.
+
+TIMI, [2026.12.16 16:10]
+2. Benefício exclusivo de experiência para novos parceiros!
+
+Comprar T3: usufruir de 3 dias de experiência com o dispositivo T4.
+Comprar T4: usufruir de 5 dias de experiência com o dispositivo T5.
+Comprar T5: usufruir de 7 dias de experiência com o dispositivo T6.
+📅 Período da campanha: de 14 a 20 de dezembro
+
+TIMI, [2026.12.16 16:10]
+Esta campanha não só oferece oportunidades de experiência aos novos parceiros, como também permite aos parceiros antigos ganhar mais recompensas ao recomendarem novos amigos.
+
+TIMI, [2026.12.16 16:11]
+Esperamos que todos possam compreender bem as regras desta campanha e partilhar a informação dos benefícios com os amigos verdadeiramente interessados, para que mais pessoas fiquem a conhecer a TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9aca1fb5149aa42306dc02941d16ea7b3f98522ee906e98741b8486c6ba6f348.png)
+[Contexto 2](../../assets/originals/19e6abcce06b1b8fba46ee5f6cece2bdfe1dc205e302207b58f12db093989d8a.png)
+[Contexto 3](../../assets/originals/6d321f90f10e2c8b1c7e8d184fc4d425130493c7d0c33c5f9bbc9b06c1d688d7.png)
+[Contexto 4](../../assets/originals/9cdedcbb5a1d61a9d97a9dc432e54c96f730f85185e33e48a52cfc468f65bd77.png)
+[Contexto 5](../../assets/originals/ae63724fba1c30d192e6ddf6c2cf214de78b6464d42c990bf64ff485e06e71a3.png)
+[Contexto 6](../../assets/originals/8590c94a16bdeaed1e04059cb039a927e96117e5f786f6ace426d3e661b1703c.png)
+[Contexto 7](../../assets/originals/45682badd68d302358326a69dcc7105ec4eab5b717b94695d9c0d56c699e4fbe.png)
+[Contexto 8](../../assets/originals/fa0e27c508acff21bf6ee274f3aa912f0ed03157214a3996c88d3f994ffb57bf.png)
+
