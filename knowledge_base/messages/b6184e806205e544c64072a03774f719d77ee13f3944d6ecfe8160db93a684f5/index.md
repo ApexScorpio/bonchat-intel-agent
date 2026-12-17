@@ -618,3 +618,232 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e2724cf12378902e7f1f9435dffeae6b07cd42b435d3ab86a0b044fb00f283a1.png)
 [Contexto 8](../../assets/originals/d25fea4abb0badadb7a605792aef2f1fe2a0f557068ac75b6304366861e8f748.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/400afb514fc39bd0f5f47a6cc99e689227799fad3889bce51b918511fa39a066.png)
+
+```text
+Ângelo, [2026.12.16 18:04]
+Exatamente é preciso confirmar a elegibilidade do membro o nível do equipamento e a meta da equipa e se não estiver claro perguntar primeiro ao gestor
+
+Manuel, [2026.12.16 18:07]
+Como devemos ajudar estes parceiros L1 no dia a dia
+
+Jesuine, [2026.12.16 18:10]
+Comunicar mais partilhar mais experiências e ajudá-los a resolver os problemas a tempo quando surgirem
+
+Marta, [2026.12.16 18:11]
+minha família ganhei 67 de recompensa pelo inquipamento 5 do meu filho e ele está fazer teste de 7 dias
+
+Marta, [2026.12.16 18:11]
+com enquadramento 6
+
+Marta, [2026.12.16 18:12]
+607€
+
+Marta, [2026.12.16 18:12]
+607€
+
+Ângelo, [2026.12.16 18:12]
+Também não se pode apressar os outros só para cumprir a meta cada pessoa tem a sua própria situação
+
+Sérgio, [2026.12.16 18:13]
+👏🏻👏🏻
+
+Manuel, [2026.12.16 18:15]
+Também acho que o desenvolvimento da equipa não pode depender só do número de pessoas é mais importante ver se os membros dominam realmente o método
+
+Jesuine, [2026.12.16 18:18]
+Por isso no dia a dia é preciso acompanhar o progresso deles e comunicar a tempo quando houver dificuldades assim a cooperação também corre melhor
+
+Lilly, [2026.12.16 18:21]
+Vc tem toda razão, eu fico muito frustrada e triste por isso😔
+
+Ângelo, [2026.12.16 18:21]
+No fundo o apoio à equipa não é só o bónus o mais importante é ajudar os membros a crescer todos devem primeiro conhecer as regras e depois avançar de forma estável de acordo com a situação real
+
+Diana, [2026.12.16 18:22]
+[ Foto ]
+
+Ângelo, [2026.12.16 18:23]
+[ Vídeo ]
+
+Ângelo, [2026.12.16 18:23]
+[ Vídeo ]
+
+isabelle, [2026.12.16 18:24]
+bonsoir
+
+Diana, [2026.12.16 18:25]
+Já recebi a recompensa da comissão de convite, obrigado ao meu gestor. O meu colega também conseguiu juntar-se ao TIMI com sucesso, tornou-se parceiro TIMI e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6. O mais importante é que os rendimentos do dispositivo T6 durante estes 7 dias não são nada de pouco. 😊👍
+
+TIMI, [2026.12.16 18:26]
+[ Vídeo ]
+
+marie pierre, [2026.12.16 18:29]
+Bonsoir à tous
+
+Diana, [2026.12.16 18:30]
+[ Foto ]
+
+TIMI, [2026.12.16 18:30]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d25fea4abb0badadb7a605792aef2f1fe2a0f557068ac75b6304366861e8f748.png)
+[Contexto 2](../../assets/originals/23babdf5f24b1e0ad21201806256f6bd0dd1e93e15c350ca60e141c6b241920e.png)
+[Contexto 3](../../assets/originals/39bfc8eba69fb69cc2cc3105aceb5ecc202849a9da49a4a00ababc1b09a41f75.png)
+[Contexto 4](../../assets/originals/36c8e5466688d47ab3fff579f62ec5b4895a15549bdc9a3e4bb7f4338f5fc9af.png)
+[Contexto 5](../../assets/originals/1df4f2c02acc85f2c157e36e61c403b850dd0659f094ff9bf8c3d7d84e38eaa9.png)
+[Contexto 6](../../assets/originals/5794b63991afa9939da143a06506ab6ff3c796893d21e51cfe9c229d4e17dc93.png)
+[Contexto 7](../../assets/originals/4c30dee845d6095eb7667824e053f1954c32b0899339558075655159e87a01c2.png)
+[Contexto 8](../../assets/originals/400afb514fc39bd0f5f47a6cc99e689227799fad3889bce51b918511fa39a066.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/0313b3b028edb3a64491590326fe0333035762c5d7704bda2325018422ed7cd5.png)
+
+```text
+Carlinda, [2026.12.16 17:50]
+[ Foto ]
+
+Ricardo Mric, [2026.12.16 17:51]
+[ Foto ]
+
+Ricardo Mric, [2026.12.16 17:51]
+Olá a todos! Sou o MATUKA
+
+Já consegui recrutar o 3.º membro e subi ao nível "Elite S"!
+
+Já recebi os 150 USDT de recompensa do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total de recompensas acumuladas é: 56 + 56 + 56 + 80 + 150 = 398 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer com a equipa e a seguir sempre em frente! 👏
+
+Ricardo Mric, [2026.12.16 17:51]
+🙏🙏🙏🙏
+
+Catarina, [2026.12.16 17:52]
+[ Foto ]
+
+Catarina, [2026.12.16 17:53]
+Olá a todos, sou a Catarina. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Manuel, [2026.12.16 17:55]
+Além da diferença no bónus os dois níveis têm requisitos quanto aos equipamentos comprados pelos membros
+
+Jesuine, [2026.12.16 17:58]
+Há diferença o Elite S exige que os membros comprem equipamentos T3 ou de nível superior enquanto o Elite SS exige T4 ou de nível superior
+
+Manuel, [2026.12.16 18:01]
+Então é isso parece que antes de candidatar é preciso conhecer bem cada condição
+
+Ângelo, [2026.12.16 18:04]
+Exatamente é preciso confirmar a elegibilidade do membro o nível do equipamento e a meta da equipa e se não estiver claro perguntar primeiro ao gestor
+
+Manuel, [2026.12.16 18:07]
+Como devemos ajudar estes parceiros L1 no dia a dia
+
+Jesuine, [2026.12.16 18:10]
+Comunicar mais partilhar mais experiências e ajudá-los a resolver os problemas a tempo quando surgirem
+
+Marta, [2026.12.16 18:11]
+minha família ganhei 67 de recompensa pelo inquipamento 5 do meu filho e ele está fazer teste de 7 dias
+
+Marta, [2026.12.16 18:11]
+com enquadramento 6
+
+Marta, [2026.12.16 18:12]
+607€
+
+Marta, [2026.12.16 18:12]
+607€
+
+Ângelo, [2026.12.16 18:12]
+Também não se pode apressar os outros só para cumprir a meta cada pessoa tem a sua própria situação
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/400afb514fc39bd0f5f47a6cc99e689227799fad3889bce51b918511fa39a066.png)
+[Contexto 2](../../assets/originals/85b7841bb6dc9ffc86fbf7d66592c3ac9b7d536dfd602f0f6dd5dff97997a764.png)
+[Contexto 3](../../assets/originals/cd6f430d3e688c29f10a7c5620ca46b94212a009df0a4ce7b5db9cc6558918bf.png)
+[Contexto 4](../../assets/originals/cd024ef3cd573c9620019e71fab0c032172185514ad98ee9250ae161710f5adb.png)
+[Contexto 5](../../assets/originals/e31f99e4bbe6a7a165768149684b95e827fd741f26a311a91ca13676d8af2f0d.png)
+[Contexto 6](../../assets/originals/c1dbadb5c00246dd3a07b02b390085432841ca9e95628026c77ce7558f1ccc66.png)
+[Contexto 7](../../assets/originals/5d8d437286cf85b7b65251092129bc2326dc21f6cf7aff7e47a07dd31e156aa9.png)
+[Contexto 8](../../assets/originals/0313b3b028edb3a64491590326fe0333035762c5d7704bda2325018422ed7cd5.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/eeb28f2888624172c72bf431ff3f20984d3aa30b54ff949256a94a1a615256e1.png)
+
+```text
+tathy, [2026.12.16 17:43]
+[ Foto ]
+
+tathy, [2026.12.16 17:43]
+boa tarde,reunião bem produtiva
+
+Manuel, [2026.12.16 17:45]
+Então o bónus de apoio do Elite SS é mais alto
+
+Davi Martins, [2026.12.16 17:46]
+Olá a todos! Sou a Davi.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+fernando mota, [2026.12.16 17:46]
+💪
+
+Catarina, [2026.12.16 17:47]
+[ Foto ]
+
+Ângelo, [2026.12.16 17:48]
+Sim cada membro elegível corresponde a 500 USDT e o exemplo com os cinco a cumprirem todos os requisitos totaliza 2500 USDT
+
+Ângelo, [2026.12.16 17:49]
+[ Vídeo ]
+
+Catarina, [2026.12.16 17:49]
+Finalmente consegui trazer o meu amigo para o TIMI. Ele já tem o dispositivo T4 e já pode ganhar dinheiro no TIMI. Ainda por cima, também pode receber primeiro 5 dias de rendimentos do dispositivo T5.
+
+Ângelo, [2026.12.16 17:49]
+[ Vídeo ]
+
+Carlinda, [2026.12.16 17:50]
+[ Foto ]
+
+Ricardo Mric, [2026.12.16 17:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a710183e3bdba41eb74c142dee68a9827aa1a718007e27481f90fa8eadc6be4d.png)
+[Contexto 2](../../assets/originals/0081bc22be56dd187a8e332977effb9fd4f6381d9ba3bcc31ed64fc57191562f.png)
+[Contexto 3](../../assets/originals/d8561679be25190b5f85e0f17648150241f8774fe4798bc31b4cd6d3a35efa89.png)
+[Contexto 4](../../assets/originals/ff5ab2f26534bb07ff33e27f5f537f3988e0176774d48de914fe890005387d16.png)
+[Contexto 5](../../assets/originals/48e51b718130c9a56ae1c17feddaca3208c7de8763607f20ac0d36e48e4d9e1f.png)
+[Contexto 6](../../assets/originals/70f011349d747db917cd4e07ed6221daeb81b80bcd1d8fc1ced41243a1575ea5.png)
+[Contexto 7](../../assets/originals/8589b756690cc4c20c94e1f57ed6580099ae8489335c8bf150a76cbe4a35ea94.png)
+[Contexto 8](../../assets/originals/eeb28f2888624172c72bf431ff3f20984d3aa30b54ff949256a94a1a615256e1.png)
+
