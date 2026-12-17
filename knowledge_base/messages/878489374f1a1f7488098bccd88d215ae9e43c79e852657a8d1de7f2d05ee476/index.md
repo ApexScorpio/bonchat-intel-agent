@@ -5636,3 +5636,243 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8234c45040f1b1fe2003dc7504d7120e5ccb3898488ae4124acd294a65958585.png)
 [Contexto 8](../../assets/originals/7256eda0a610fc8ae040cd1fd19642b1d6f5548cc99ca8c0f6068bccf33c94a6.png)
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/a71461071d9d7f8c552ce7246ce7dd03beb68f9f979ec81e5a0de37ca08f3c12.png)
+
+```text
+Sílvia Diogo, [2026.12.16 11:17]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 11:17]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Sílvia Diogo, [2026.12.16 11:17]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 11:17]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 11:17]
+Boa notícia! Já está disponível o bónus de Natal por tempo limitado! 🎄
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima.
+Por exemplo: comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente, informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Sílvia Diogo, [2026.12.16 11:17]
+📢 Aviso importante de reunião TIMI
+
+Hora: 16 de dezembro (quarta-feira), às 20h00, hora de Portugal
+Formato: reunião online (TIMI-NO.08)
+Moderador: diretor-geral Jonathan
+
+Esta reunião é muito importante. Durante a reunião haverá sorteio de prémios em USDT.
+
+Pedimos a todos os parceiros que organizem o tempo com antecedência e informem os membros da equipa, para garantir que a informação chega a cada parceiro.
+
+De acordo com o regulamento de gestão da empresa, os parceiros que faltarem à reunião sem justificação terão 10 a 20 pontos de crédito deduzidos.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, contactem-me com antecedência.
+
+Sílvia Diogo, [2026.12.16 11:17]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+Sílvia Diogo, [2026.12.16 11:17]
+[ Foto ]
+
+Novosel, [2026.12.16 11:19]
+bom dia . Concordo !! às vezes é difícil ver informações importantes
+
+Fernando, [2026.12.16 11:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89f5c5f058cf68d252498162989a15c84d735395d8f92fb18c7da7d320357d22.png)
+[Contexto 2](../../assets/originals/58f80fda92644f743db74a595e6a0ae3e5692c5970fb5aa4b2c9bf2fbebe5621.png)
+[Contexto 3](../../assets/originals/2f4cb01be8c02262b7f5107415f89a271d0a69c6dce2da0694e01cd6325ca206.png)
+[Contexto 4](../../assets/originals/68c6bdd523bacc8f5c0a022eb67afdb2696509a3d8b1656bece50b8f5c421de2.png)
+[Contexto 5](../../assets/originals/156400b491a539e654fe247e176cbd3953f190b0085f777f94167599233d6f52.png)
+[Contexto 6](../../assets/originals/39e116ecb69e5661469df726275629369ac793b97b392559f489fc78fb6a8f57.png)
+[Contexto 7](../../assets/originals/26058dffd5f5f359074a8a4431973034eb80d44e51f16f44e963f5679a41a307.png)
+[Contexto 8](../../assets/originals/a71461071d9d7f8c552ce7246ce7dd03beb68f9f979ec81e5a0de37ca08f3c12.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/b10bf7fe14daed9022a29fe44b383f431fac10554395905dc1bf084676b4db9e.png)
+
+```text
+Sílvia Diogo, [2026.12.16 11:11]
+Novos parceiros que adquirirem o equipamento T3: poderão usufruir de 3 dias de experiência com o equipamento T4.
+
+Novos parceiros que adquirirem o equipamento T4: poderão usufruir de 5 dias de experiência com o equipamento T5.
+
+Novos parceiros que adquirirem o equipamento T5: poderão usufruir de 7 dias de experiência com o equipamento T6.
+
+Sílvia Diogo, [2026.12.16 11:11]
+Aproveitem esta oportunidade, tomem a iniciativa e unam as forças da equipa para ajudarmos a empresa a alcançar o objetivo de atingir 2% de quota de mercado!
+
+Sílvia Diogo, [2026.12.16 11:11]
+Desde que todos trabalhem em conjunto e com o mesmo objetivo, conseguiremos certamente dar mais um passo em frente!
+
+Sílvia Diogo, [2026.12.16 11:11]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 11:11]
+📢 Aviso importante de reunião TIMI
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá prémios de sorte em USDT durante a reunião.
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Sílvia Diogo, [2026.12.16 11:11]
+[ Foto ]
+
+Amadeu, [2026.12.16 11:14]
+[ Arquivo : Screenshot_20261216-121338.jpg ]
+
+Gusttavo, [2026.12.16 11:15]
+Bom dia
+
+Sousa, [2026.12.16 11:15]
+Bom dia a toda a comunidade TIMI
+
+Fernando, [2026.12.16 11:17]
+Bom dia, Família Timi.
+
+Sílvia Diogo, [2026.12.16 11:17]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 11:17]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Sílvia Diogo, [2026.12.16 11:17]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d35ce279662c8b7e519057be3ca9d7a206aac640ba640e408ae448602c3ca040.png)
+[Contexto 2](../../assets/originals/09b48dc5fde874538f779710371191bd96b8103d7b946b94fe4ac986de3f9006.png)
+[Contexto 3](../../assets/originals/29325027a905708e8ffbf5363ab011f4d80c82c917646e9a015a7325b3460c9f.png)
+[Contexto 4](../../assets/originals/794ee64f981b4113c2af88267b55554f486724caecbae3215c39af0cf18d0240.png)
+[Contexto 5](../../assets/originals/d3dfa0311c67e4bf18d1c6d601707c43daa9f5573cb6d762d86162bc8fd2c4dd.png)
+[Contexto 6](../../assets/originals/d2fdfca194574c44c1c31a7c7b3ecfebadbb7db8c4eb75fce4a8bdd75b9434ca.png)
+[Contexto 7](../../assets/originals/00048c53c3ec9d93663643807a154f4f88a122ee9040fe22cd56dc9927afd799.png)
+[Contexto 8](../../assets/originals/b10bf7fe14daed9022a29fe44b383f431fac10554395905dc1bf084676b4db9e.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/259818adb6480f6631e5e553803049470eb70a2b6849bca9c5c1191259aef57e.png)
+
+```text
+Sílvia Diogo, [2026.12.16 11:11]
+Nesta época tão especial, repleta de carinho e votos de felicidade, este não é apenas um presente, mas também uma demonstração de amor e consideração pela família.
+
+Sílvia Diogo, [2026.12.16 11:11]
+Espero que todos possam desfrutar da alegria que vos pertence nesta época natalícia e passar um Natal acolhedor e feliz junto das vossas famílias!
+
+Sílvia Diogo, [2026.12.16 11:11]
+No entanto, esta campanha por tempo limitado do MALL também revelou uma questão importante que merece a atenção de todos:
+
+Sílvia Diogo, [2026.12.16 11:11]
+Muitos parceiros não se prepararam com antecedência nem fizeram as suas compras durante os primeiros dias da campanha. Pelo contrário, ficaram à espera do último dia e só começaram a carregar saldo e a preparar as compras quando já estava a decorrer a última oportunidade de aquisição.
+
+Sílvia Diogo, [2026.12.16 11:11]
+Infelizmente, sem exceção, todos esses parceiros acabaram por perder esta oportunidade de compra por tempo limitado.
+
+Sílvia Diogo, [2026.12.16 11:11]
+Espero que todos possam aprender com esta experiência.
+
+Sílvia Diogo, [2026.12.16 11:11]
+Nas campanhas por tempo limitado, não devemos apenas prestar atenção à própria campanha, mas também preparar-nos com antecedência.
+
+Sílvia Diogo, [2026.12.16 11:11]
+As oportunidades surgem muitas vezes para quem está preparado. Se deixarmos tudo para o último momento, será muito fácil perder oportunidades que poderiam ter sido nossas.
+
+Sílvia Diogo, [2026.12.16 11:11]
+Espero que, no futuro, todos melhorem a sua capacidade de agir e planeiem com antecedência, para não voltarem a perder oportunidades por falta de preparação.
+
+Sílvia Diogo, [2026.12.16 11:11]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 11:11]
+No futuro, sempre que houver campanhas por tempo limitado no MALL, a empresa publicará os respetivos avisos em primeira mão no grupo do MALL. Peço a todos que acompanhem atentamente as mensagens do grupo, para não perderem informações sobre as campanhas nem oportunidades de compra.
+
+Sílvia Diogo, [2026.12.16 11:11]
+De seguida, peço a todos que prestem atenção à nova campanha especial de benefícios de fim de ano da TIMI, exclusiva para o mercado, que decorre de 14 a 20 de dezembro.
+
+Sílvia Diogo, [2026.12.16 11:11]
+Com o objetivo de ajudar a alcançar a meta de 2% de quota de mercado até ao final de dezembro, a empresa lançou uma campanha especial de benefícios de mercado por tempo limitado, destinada a todos os parceiros, tanto novos como atuais!
+
+Sílvia Diogo, [2026.12.16 11:11]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 11:11]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 11:11]
+1. Quem recrutar receberá um bónus adicional de 50% sobre a recompensa de recrutamento!
+
+Sílvia Diogo, [2026.12.16 11:11]
+Recrutamento de T3 — Recompensa original: 56 USDT — Nova recompensa: 84 USDT.
+
+Recrutamento de T4 — Recompensa original: 195 USDT — Nova recompensa: 292,5 USDT.
+Recrutamento de T5 — Recompensa original: 405 USDT — Nova recompensa: 607,5 USDT.
+
+Sílvia Diogo, [2026.12.16 11:11]
+2. Benefícios exclusivos para novos parceiros:
+
+Sílvia Diogo, [2026.12.16 11:11]
+Novos parceiros que adquirirem o equipamento T3: poderão usufruir de 3 dias de experiência com o equipamento T4.
+
+Novos parceiros que adquirirem o equipamento T4: poderão usufruir de 5 dias de experiência com o equipamento T5.
+
+Novos parceiros que adquirirem o equipamento T5: poderão usufruir de 7 dias de experiência com o equipamento T6.
+
+Sílvia Diogo, [2026.12.16 11:11]
+Aproveitem esta oportunidade, tomem a iniciativa e unam as forças da equipa para ajudarmos a empresa a alcançar o objetivo de atingir 2% de quota de mercado!
+
+Sílvia Diogo, [2026.12.16 11:11]
+Desde que todos trabalhem em conjunto e com o mesmo objetivo, conseguiremos certamente dar mais um passo em frente!
+
+Sílvia Diogo, [2026.12.16 11:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b10bf7fe14daed9022a29fe44b383f431fac10554395905dc1bf084676b4db9e.png)
+[Contexto 2](../../assets/originals/4cfd150b07ff1c7c816d74f64326050be7af452b58a6f9e56148dbd0a2194e6a.png)
+[Contexto 3](../../assets/originals/dc22cc4822370931a7493faed54f44411502e27e127e83694f1ad589beff3f69.png)
+[Contexto 4](../../assets/originals/3dd60b642d1e8426878b3f0d74d925fbde69d641aaf198d13d36ca9ca70fbb3e.png)
+[Contexto 5](../../assets/originals/302106f464e69757e77f1746d3e435a3731b511a5943af04f88126907e0034c2.png)
+[Contexto 6](../../assets/originals/aed38d903c8c2a45390246eb96495d218c2510b29affad296a7987b97f3203b6.png)
+[Contexto 7](../../assets/originals/7b8e9829d2a806036c0b8942ed9b68ffc2a54793d67867d97bb6bec74ab394c4.png)
+[Contexto 8](../../assets/originals/259818adb6480f6631e5e553803049470eb70a2b6849bca9c5c1191259aef57e.png)
+
