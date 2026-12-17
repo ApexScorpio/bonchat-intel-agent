@@ -5442,3 +5442,197 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/983b39b3630e7d423271c7ff4e3ef80cb2df83c1a26b9777d7e619db7475908d.png)
 [Contexto 8](../../assets/originals/aaec066f577c9a3fd069e7a646a5767d6935df9923d4506a4f740dca8940b10e.png)
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/77f1a269b39d8242c958d515a4e393c13e9b7c1aa6215e5db074aaae4f3d9f2e.png)
+
+```text
+Carolina, [2026.12.16 11:28]
+[ Foto ]
+
+Carolina, [2026.12.16 11:29]
+Olá a todos, sou a Carolina. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Natalya 🌺, [2026.12.16 11:29]
+si
+
+Delfina, [2026.12.16 11:29]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 11:30]
+Então envie mensagem ao Theodore e ele vai ajudar.
+
+Delfina, [2026.12.16 11:31]
+Obrigado à pessoa que me convidou por me ter ajudado a comprar o dispositivo T5. Também recebi o direito de utilizar o dispositivo T6 durante 7 dias.
+
+mary, [2026.12.16 11:31]
+Bom dia, equipe Timi!
+
+Natalya 🌺, [2026.12.16 11:32]
+Escreveram-me a dizer que não ia ao Bon Chat há muito tempo, mas estou aqui todos os dias.
+
+Thiago Madeira, [2026.12.16 11:34]
+Bom dia
+
+Santiago, [2026.12.16 11:36]
+[ Foto ]
+
+Santiago, [2026.12.16 11:36]
+[ Foto ]
+
+Santiago, [2026.12.16 11:36]
+Bom dia, mais um levantamento com sucesso.
+
+Jeferson, [2026.12.16 11:36]
+[ Foto ]
+
+OTEIMOSO, [2026.12.16 11:37]
+fico feliz ao ver os vossos levantamentos
+
+Ana, [2026.12.16 11:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aaec066f577c9a3fd069e7a646a5767d6935df9923d4506a4f740dca8940b10e.png)
+[Contexto 2](../../assets/originals/362231bd9a40cf2255da0de5feba01219d7a8e3cd30dba8ce4f3f913323b7d53.png)
+[Contexto 3](../../assets/originals/287c9739eb2d5459beb83c7e6901c0daec3eb06111f0381ad7382a9c0c87fa14.png)
+[Contexto 4](../../assets/originals/d1153330a5d0569c8b0b70f45a149475b96228f4d52b7405303ed138a993a1c0.png)
+[Contexto 5](../../assets/originals/d579ab592dd1159d2fbff0a8c20aefc90b2aa2e98a97e2ee9b20dd1324e02d32.png)
+[Contexto 6](../../assets/originals/2cda4fbff58369acbd8c4c17f14d15115102a8beb4525b70716e8e51ba078e55.png)
+[Contexto 7](../../assets/originals/967bfeabeb173c0d853f15aee975ad6eda906b49b46174610cfb05d03f306b89.png)
+[Contexto 8](../../assets/originals/77f1a269b39d8242c958d515a4e393c13e9b7c1aa6215e5db074aaae4f3d9f2e.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/6d9b1041d7ef5b0e0a8c7bd1768c9b16d5d32dc91da4470d32a6500d5090c5ab.png)
+
+```text
+renato, [2026.12.16 11:21]
+[ Foto ]
+
+Borralho, [2026.12.16 11:21]
+Bom dia
+
+Natalya 🌺, [2026.12.16 11:21]
+Boa tarde! Situação muito interessante, tenho uma bicicleta T4, um parceiro, não perco os encontros todos os dias, comprei o Timi Mall, mas hoje fiquei bloqueado pela bicicleta.
+
+Martins, [2026.12.16 11:22]
+554948
+
+TIMI, [2026.12.16 11:22]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:22]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+MNEVES, [2026.12.16 11:23]
+bom dia parceiros
+
+araujo, [2026.12.16 11:26]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 11:26]
+Bom dia, e responde às mensagens do Theodore?
+
+Walcenyr Trindade, [2026.12.16 11:27]
+pedalando
+
+Walcenyr Trindade, [2026.12.16 11:27]
+[ Foto ]
+
+Aline, [2026.12.16 11:27]
+🤝
+
+Carolina, [2026.12.16 11:28]
+[ Foto ]
+
+Carolina, [2026.12.16 11:29]
+Olá a todos, sou a Carolina. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Natalya 🌺, [2026.12.16 11:29]
+si
+
+Delfina, [2026.12.16 11:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/77f1a269b39d8242c958d515a4e393c13e9b7c1aa6215e5db074aaae4f3d9f2e.png)
+[Contexto 2](../../assets/originals/cc87120c0442e154270499a939a262bd6fab79ff38a61d65bfa58f705ba3235b.png)
+[Contexto 3](../../assets/originals/51ec4ec9e633b80ac5e0bd49c294779d5996ce1216611a76e8e1b3c093f44e1a.png)
+[Contexto 4](../../assets/originals/a85fbf86a48a8bbad97d3d86ba95d62bdab4f37ed52b9173d5e5c91061e0b00c.png)
+[Contexto 5](../../assets/originals/0bd0ab62862cae38922e277140e5892dd282b22d50462492d100cd1fe3cdc689.png)
+[Contexto 6](../../assets/originals/248382f91265f5a8642edcb70914d288f3c568fc5b01e70e2e22ebeb13bb70e4.png)
+[Contexto 7](../../assets/originals/56b9704a59ec34501971bb1b5c358f9649e04cd5fd0e169bf65764a100cce18e.png)
+[Contexto 8](../../assets/originals/6d9b1041d7ef5b0e0a8c7bd1768c9b16d5d32dc91da4470d32a6500d5090c5ab.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/7256eda0a610fc8ae040cd1fd19642b1d6f5548cc99ca8c0f6068bccf33c94a6.png)
+
+```text
+Sílvia Diogo, [2026.12.16 11:17]
+[ Foto ]
+
+Novosel, [2026.12.16 11:19]
+bom dia . Concordo !! às vezes é difícil ver informações importantes
+
+Fernando, [2026.12.16 11:19]
+[ Foto ]
+
+Fernando, [2026.12.16 11:20]
+[ Foto ]
+
+Fernando, [2026.12.16 11:20]
+[ Foto ]
+
+renato, [2026.12.16 11:21]
+[ Foto ]
+
+Borralho, [2026.12.16 11:21]
+Bom dia
+
+Natalya 🌺, [2026.12.16 11:21]
+Boa tarde! Situação muito interessante, tenho uma bicicleta T4, um parceiro, não perco os encontros todos os dias, comprei o Timi Mall, mas hoje fiquei bloqueado pela bicicleta.
+
+Martins, [2026.12.16 11:22]
+554948
+
+TIMI, [2026.12.16 11:22]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:22]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6d9b1041d7ef5b0e0a8c7bd1768c9b16d5d32dc91da4470d32a6500d5090c5ab.png)
+[Contexto 2](../../assets/originals/5a6b5180e277748ce6a14f46f1e3e638c33f965550cd58f5ed36ef1fd4c0d81c.png)
+[Contexto 3](../../assets/originals/a0d437726dcfc33be04a1897a1761f060f6d7b347e3317994ffcf4c22b65367a.png)
+[Contexto 4](../../assets/originals/a859cac284d3c8dc7e7ed8148a67a021ca8cb5bf6456718c3839be71b4401ff9.png)
+[Contexto 5](../../assets/originals/7b8358ccbfd08c505991dd8c14eca0a6b6f3e8d40f3efcd923364ca8e7b7ae85.png)
+[Contexto 6](../../assets/originals/f6e06bf54e90c5e22a27f1be19a234d91567b66ec2e9c136489db1277be8376d.png)
+[Contexto 7](../../assets/originals/8234c45040f1b1fe2003dc7504d7120e5ccb3898488ae4124acd294a65958585.png)
+[Contexto 8](../../assets/originals/7256eda0a610fc8ae040cd1fd19642b1d6f5548cc99ca8c0f6068bccf33c94a6.png)
+
