@@ -2137,3 +2137,252 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2178b6ad6b1fd5fd0cc4dc0ae15d8e2a8dc3223c8c951258a0f726143a81a1f9.png)
 [Contexto 8](../../assets/originals/ba6daadb5d07e086242b4d223959e348b5cb785008d7e7fb70f6cfe1b6d9c44f.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/b77d36437a4d46dbc5c000d74d9005f614aad854aed24ff4df38cbbc0a91bd9f.png)
+
+```text
+Cristiano Silva, [2026.12.16 20:43]
+ótima reunião
+
+Xiomara, [2026.12.16 20:43]
+óptimo
+
+Ricardo, [2026.12.16 20:43]
+Ótimo
+
+Tatiana, [2026.12.16 20:43]
+Claro
+
+Andrei Marjineanu, [2026.12.16 20:43]
+[ Foto ]
+
+Tania Martins, [2026.12.16 20:43]
+🍀🌷
+
+hellen, [2026.12.16 20:43]
+Reunião boa
+
+Vânia, [2026.12.16 20:43]
+com certeza
+
+Theodore, [2026.12.16 20:43]
+Todos têm de se lembrar: esta não é uma recompensa que só os agentes podem receber. Mesmo que neste momento não tenhas nada, desde que o teu desempenho seja muito bom, eu também te recomendo e ensino.
+
+Patrícia, [2026.12.16 20:44]
+Não sei bem quais serão os parceiros escolhidos desta vez, mas estou com expectativa para a reunião do fim do mês. Vou aproveitar o tempo que tenho a seguir para também tentar.
+
+Dennis Adones, [2026.12.16 20:44]
+🚀🚀🚀
+
+igor nascimento, [2026.12.16 20:44]
+Vamosss a isso
+
+costa, [2026.12.16 20:44]
+Quero agradecer à equipa TIMI pela reunião de hoje, pela partilha de conhecimentos, pelas orientações e pela motivação.👏🤝
+
+JbAlberto, [2026.12.16 20:44]
+boa reunião. já cheguei em cima da hora mas deu pra apanhar quase toda
+
+Fernanda, [2026.12.16 20:44]
+Muitos e chorudos prémios para quem se dedicou afincadamente.
+
+JbAlberto, [2026.12.16 20:44]
+obrigado
+
+Ludmila, [2026.12.16 20:44]
+Conta connosco chefe🖐
+
+Marcia, [2026.12.16 20:44]
+Com certeza!
+
+silvia marcelino, [2026.12.16 20:44]
+Boa noite, boa reunião
+
+Tania Martins, [2026.12.16 20:44]
+🍀
+
+igor nascimento, [2026.12.16 20:44]
+Ja saiu codigo ?
+
+Helenice, [2026.12.16 20:44]
+👏👏👏👏
+
+Lisandrodasilva, [2026.12.16 20:44]
+com certeza
+
+Ana Mar, [2026.12.16 20:44]
+[ Foto ]
+
+risi loja, [2026.12.16 20:44]
+Para o ano que vem são minhas essas recompensas
+
+D. Reis, [2026.12.16 20:44]
+Claro que sim theodore
+
+D. Reis, [2026.12.16 20:44]
+Vamos a isso
+
+nunes, [2026.12.16 20:44]
+Obrigado
+
+Ana Mar, [2026.12.16 20:44]
+obrigada
+
+Ion Ursu, [2026.12.16 20:44]
+Bora Patrão
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 20:45]
+Obrigado pela força Boss.
+
+Joao Ursu, [2026.12.16 20:45]
+top
+
+LenaMoreira, [2026.12.16 20:45]
+Obrigada
+
+MORETTO, [2026.12.16 20:45]
+Desta vez cheguei um poco depois mas deu pra pegar boa parte do Jhonatan falando
+
+Andrea Bispo, [2026.12.16 20:45]
+Se não conseguiram comprar este produto com benefícios, sinto pena por vocês.
+Pena?🤗
+
+Tania Martins, [2026.12.16 20:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba6daadb5d07e086242b4d223959e348b5cb785008d7e7fb70f6cfe1b6d9c44f.png)
+[Contexto 2](../../assets/originals/077177032b4cf1f43eb96ac7f29c11e89e00c4fab3a4d0f9bd0f9f1800be431c.png)
+[Contexto 3](../../assets/originals/dd5b0690a054e871b874fc8e840a7d4decedf67d118a13200e3f488548e57379.png)
+[Contexto 4](../../assets/originals/613239b1029253133bac25744f3c37c0b0bb8f0f94c32bd5a64d2974e5b63564.png)
+[Contexto 5](../../assets/originals/71841585958f388d2e23f5389e80579ec0acb275176f318aa34a16ee1ec10b87.png)
+[Contexto 6](../../assets/originals/b692c00547e45e7c9458e8e564dd6149132a9b4be8705192eef04416c325c980.png)
+[Contexto 7](../../assets/originals/cbb6a0eccf2a642d620a17e6c336855b1b3316751acaa5445a9ba10bbbe990c8.png)
+[Contexto 8](../../assets/originals/b77d36437a4d46dbc5c000d74d9005f614aad854aed24ff4df38cbbc0a91bd9f.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/bd06bd98af84c9ea533c81204eba6ac3e87a30d2c647817d09d378e4b8c02232.png)
+
+```text
+Lenia, [2026.12.16 20:43]
+Olá a todos! 👋😊
+Sou a Lénia 🎉 consegui recrutar com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite obtida desta vez: 56 USDT
+💵 50% da recompensa de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30 + 30 + 30 = 90 USDT
+
+Obrigada 🙏❤️
+
+Bica, [2026.12.16 20:43]
+Bem. Isto está ao rubro para ar reta final.
+
+micaela jimenez, [2026.12.16 20:43]
+simmm
+
+Gicu, [2026.12.16 20:43]
+obrigado
+
+renato, [2026.12.16 20:43]
+Reunião muito interessante como sempre, muitos parabéns
+
+Lisandrodasilva, [2026.12.16 20:43]
+sim
+
+Pardal, [2026.12.16 20:43]
+sim
+
+Rosa, [2026.12.16 20:43]
+obrigada
+
+Cristiano Silva, [2026.12.16 20:43]
+sim
+
+melo, [2026.12.16 20:43]
+Um sonho 🙌
+
+Richar, [2026.12.16 20:43]
+muito bom
+
+pedro, [2026.12.16 20:43]
+Boa reunião vamos por esses bonus
+
+Saraiva, [2026.12.16 20:43]
+boa reunião
+
+Manel, [2026.12.16 20:43]
+Obrigado por tudo
+
+Alexandra Salvador, [2026.12.16 20:43]
+[ Foto ]
+
+D. Reis, [2026.12.16 20:43]
+Agradeço o dia de hoje a todos os participantes a reunião foi um sucesso e consegui mais 3 pessoas já para este mês !! Vão entrar 2 t3 e um t4
+
+D. Reis, [2026.12.16 20:43]
+[ Foto ]
+
+Nadia Silva, [2026.12.16 20:43]
+sim
+
+igor nascimento, [2026.12.16 20:43]
+Simm
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 20:43]
+[ Foto ]
+
+Nadia Silva, [2026.12.16 20:43]
+obgd pele reunião
+
+nunes, [2026.12.16 20:43]
+Obrigado amigo
+
+Salomé, [2026.12.16 20:43]
+😇😇 pode ser 😉
+
+Manel, [2026.12.16 20:43]
+Com certeza
+
+Cristiano Silva, [2026.12.16 20:43]
+ótima reunião
+
+Xiomara, [2026.12.16 20:43]
+óptimo
+
+Ricardo, [2026.12.16 20:43]
+Ótimo
+
+Tatiana, [2026.12.16 20:43]
+Claro
+
+Andrei Marjineanu, [2026.12.16 20:43]
+[ Foto ]
+
+Tania Martins, [2026.12.16 20:43]
+🍀🌷
+
+hellen, [2026.12.16 20:43]
+Reunião boa
+
+Vânia, [2026.12.16 20:43]
+com certeza
+
+Theodore, [2026.12.16 20:43]
+Todos têm de se lembrar: esta não é uma recompensa que só os agentes podem receber. Mesmo que neste momento não tenhas nada, desde que o teu desempenho seja muito bom, eu também te recomendo e ensino.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f808aac71aa731b85d8b0b849fa16af9f1a6eecbca472c5f4e3a42470847fd1d.png)
+[Contexto 2](../../assets/originals/0f5495a6e5a1ac3ead27b05ef16ce628958c6b7d82e11b0fa865984c2e815b07.png)
+[Contexto 3](../../assets/originals/e93b9e29a6c8d3c0bed12e5263ee9ab7abf9968189dc247e71d45eeb5f542aef.png)
+[Contexto 4](../../assets/originals/da93bf64c3a7d7ef5b6f3940f2c5860966f16e72aeeb6f80e937928e8efef58a.png)
+[Contexto 5](../../assets/originals/5f4f600a784ad8669738ab5844aaf2c026311519a527bc6f145cc9846b38829f.png)
+[Contexto 6](../../assets/originals/c36c299492a2f985e2c7a5ccbc22bb599cda1d94dab4c652813d56520315a7b3.png)
+[Contexto 7](../../assets/originals/36e1292c77b5a2890da991d375dafbca8d7a0df4ea34c0d93b11b762e4af0d99.png)
+[Contexto 8](../../assets/originals/bd06bd98af84c9ea533c81204eba6ac3e87a30d2c647817d09d378e4b8c02232.png)
+
