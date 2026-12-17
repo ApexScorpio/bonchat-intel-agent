@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "scan_key": "9d29f338f027b535b45f5e5cd59dabdc043cc92f3ac5f7a6d0612cfffc590d89",
+  "channel": "Parceiro sénior.",
+  "target_date": "2026-12-16",
+  "scan_since": "2026-12-16",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "traversal_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-17T01:09:31.833317",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura por lotes em curso",
+    "hashes": [],
+    "native_dates": [
+      "2026-12-16"
+    ],
+    "continuity_confirmed_pairs": 0,
+    "text_source": "bonchat_native_copy",
+    "acquisition_mode": "native_selection_batch_v1"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "4c32f8df9b6b115032fa36aa6c6627f47f4ac37e447cd299cf006366eff9634d",
+      "file": "blocks/4c32f8df9b6b115032fa36aa6c6627f47f4ac37e447cd299cf006366eff9634d.json",
+      "raw_sha256": "354bf79c5ea318bd2552f763b3fa4ee77d60c3984af694125010eb66ca8dc6af",
+      "frame_hash": "286ee033bc87954076daa3988129a684b3a3f1935700135fce143ce5c4d82b04",
+      "context_frames": [
+        "286ee033bc87954076daa3988129a684b3a3f1935700135fce143ce5c4d82b04"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "286ee033bc87954076daa3988129a684b3a3f1935700135fce143ce5c4d82b04",
+      "original_sha256": "fc96f4d922998f01eed35834fa52224bb1f04b176bdbea745015e973cc7158a2",
+      "image": "knowledge_base/assets/originals/fc96f4d922998f01eed35834fa52224bb1f04b176bdbea745015e973cc7158a2.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "normal_message_copy_complete": false,
+  "complete_with_asset_exceptions": false
+}
