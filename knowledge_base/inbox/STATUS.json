@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T10:14:50.870786",
+  "at": "2026-12-17T10:18:29.324362",
   "mode": "text_only",
   "shift": "RECUPERACAO 16/12",
   "target_date": "2026-12-16",
@@ -7,20 +7,15 @@
   "channels": {
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "scan_key": "280818434dc9381d0dba8b6b8c37013ed01c3e7bb0647b575f7609c066eb84d0",
-      "frames": 115,
-      "native_blocks": 20,
+      "scan_key": "93c4b244262d8bbaea974c94ca42d0984a0e9bc1596b71cb9ad6d6b20e517437",
+      "frames": 113,
+      "native_blocks": 21,
       "native_error_count": 0,
       "native_text_complete": false,
       "native_message_copy_complete": false,
-      "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_NATIVE_MOUSE_UNCONFIRMED",
-      "draft_exported": true,
-      "native_published": true,
-      "archive": "knowledge_base/messages/280818434dc9381d0dba8b6b8c37013ed01c3e7bb0647b575f7609c066eb84d0/index.md",
-      "remote_commit": "c3d8a1e8e3f47b522d8f4d7d45673f557b41ae63"
+      "normal_message_copy_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -177,7 +172,7 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_published",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "d5f73f8a2b7b27797035dd4ae68e020dad08a837c82e794bc56e9aa5a31d70be",
@@ -193,11 +188,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 1.728,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 12.641
+    "elapsed_seconds": 56.891,
+    "native_batch_elapsed_seconds": 3.536,
+    "native_batch_views": 1,
+    "native_batch_messages": 3
   },
   "purpose": null,
   "scope_id": null,
@@ -1698,6 +1696,12 @@
       "scan_key": "280818434dc9381d0dba8b6b8c37013ed01c3e7bb0647b575f7609c066eb84d0",
       "channel": "TIMI--NO.08",
       "frames": 115,
+      "captured_at": "2026-12-17T01:00:39.132242"
+    },
+    {
+      "scan_key": "93c4b244262d8bbaea974c94ca42d0984a0e9bc1596b71cb9ad6d6b20e517437",
+      "channel": "TIMI--NO.08",
+      "frames": 113,
       "captured_at": "2026-12-17T01:00:39.132242"
     }
   ]
