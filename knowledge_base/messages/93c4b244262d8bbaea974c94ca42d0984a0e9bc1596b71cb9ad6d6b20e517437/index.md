@@ -4864,3 +4864,216 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1ab22c42b3beeaf42398278257b3b1a4c2fcba4afb83c37822c38b24bebd73b2.png)
 [Contexto 8](../../assets/originals/ff1ced761180ac23d42692670d2aebd5b1a2a94e825c4ac778a8a6230334c0b4.png)
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/d87d9a96cffd015b157b4f6124ede7fb2c021a83b294dc4226f829471be552ff.png)
+
+```text
+Jesuine, [2026.12.16 15:37]
+[ Foto ]
+
+Jesuine, [2026.12.16 15:37]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Alexandra Salvador, [2026.12.16 15:39]
+Parabéns 👏
+
+Francisco, [2026.12.16 15:39]
+quais são os os horários do número da sorte? só sei das 13h
+
+deyvison, [2026.12.16 15:39]
+10:13
+13:13
+
+herrera, [2026.12.16 15:39]
+16:13
+
+deyvison, [2026.12.16 15:44]
+número da sorte n número de rodagem
+
+deyvison, [2026.12.16 15:44]
+13:13
+10:13
+
+Carlos, [2026.12.16 15:45]
+[ Foto ]
+
+Nini, [2026.12.16 15:46]
+.
+
+Ferreira, [2026.12.16 15:47]
+Olá boa tarde
+
+Ferreira, [2026.12.16 15:47]
+Nao tenho dito nada por motivos de estar doente.
+
+Ferreira, [2026.12.16 15:47]
+Obrigado
+
+TIMI, [2026.12.16 15:48]
+[ Vídeo ]
+
+Bete, [2026.12.16 15:48]
+Boa tarde !
+
+Carlos, [2026.12.16 15:48]
+A minha convidante doces ajudou-me a comprar o dispositivo T4, o que me permitiu juntar-me ao TIMI com sucesso e tornar-me parceiro. Também posso usufruir de 5 dias de rendimentos do dispositivo T5, 63 USDT por dia. Agradeço mesmo muito à minha convidante.
+
+Ângelo, [2026.12.16 15:49]
+[ Vídeo ]
+
+Rosi Soares, [2026.12.16 15:49]
+Olá a todos, sou a Rosi.
+Hoje ajudei com sucesso a Mariana, membro da minha subequipa, a ser promovida a Elite S!
+💰 Recebi com sucesso um prémio de equipa de elite de 100 USDT! 💰
+
+Ângelo, [2026.12.16 15:50]
+[ Vídeo ]
+
+Bete, [2026.12.16 15:50]
+👏👏👏😍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff1ced761180ac23d42692670d2aebd5b1a2a94e825c4ac778a8a6230334c0b4.png)
+[Contexto 2](../../assets/originals/4b0cfd31877822afbe971650094c064acf19ebd126ee578eedd9192e2a63ed42.png)
+[Contexto 3](../../assets/originals/b57923994c5002dea87c425dee3d0ff0df7d245e2b4769632388c772255b70cc.png)
+[Contexto 4](../../assets/originals/c19f5a01320b47ce1101542955e6bf0f418923ef27bbe568426d457ba4d0f840.png)
+[Contexto 5](../../assets/originals/0ba9af99a1d8e560d32d10b260bc502a7152859671f6fe02f68230d12f65ef46.png)
+[Contexto 6](../../assets/originals/c3dcc070a4febeaf3354d6bfc2939808b51fff09e932bddbe301bb62bcc00ae1.png)
+[Contexto 7](../../assets/originals/d3be6d8b23e11c98e8eec19e4a0d8cb8dd980190d64f7cbbb74de891e9669d35.png)
+[Contexto 8](../../assets/originals/d87d9a96cffd015b157b4f6124ede7fb2c021a83b294dc4226f829471be552ff.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/97c5995ab47a9abd5219f7ddb1cfc64f007013eb0a6a2e130154426e2fc0e3cc.png)
+
+```text
+TIMI, [2026.12.16 15:27]
+[ Vídeo ]
+
+TIMI, [2026.12.16 15:27]
+[ Vídeo ]
+
+TIMI, [2026.12.16 15:27]
+[ Vídeo ]
+
+TIMI, [2026.12.16 15:27]
+Levar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT.
+Levar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+
+Carlinda, [2026.12.16 15:29]
+Assim é muito bom os pontos devem ser acumulados com seriedade no dia a dia e as reuniões de equipa não podem servir só para cumprir a presença o mais importante é resolver problemas através da aprendizagem e do intercâmbio quanto às regras sobre a proporção de rendimento e a terminação da cooperação todos devem conhecer antecipadamente os termos escritos completos para proteger os seus direitos
+
+Ângelo, [2026.12.16 15:32]
+[ Foto ]
+
+Meury, [2026.12.16 15:33]
+😍
+
+Meury, [2026.12.16 15:33]
+🫡
+
+Jessica, [2026.12.16 15:34]
+Boa
+
+Jesuine, [2026.12.16 15:37]
+[ Foto ]
+
+Jesuine, [2026.12.16 15:37]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Alexandra Salvador, [2026.12.16 15:39]
+Parabéns 👏
+
+Francisco, [2026.12.16 15:39]
+quais são os os horários do número da sorte? só sei das 13h
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b09579ad028d226322aa2d2977b08d0bf90b7dba1dbd0d27f0de6fb253cc195f.png)
+[Contexto 2](../../assets/originals/1a3bc1ca7371516a952e1bf6a60673a80fb4aad0d8c33012cd3404ebcf1d832d.png)
+[Contexto 3](../../assets/originals/57462fa8aa1290cc0483a35779181e0864f855a56d2ad81da6809a64b68dceee.png)
+[Contexto 4](../../assets/originals/071e559ec55a303428a92a9c2587c101656623fa91043f455ba8d16750214297.png)
+[Contexto 5](../../assets/originals/974222b9b8fac236c0bae3738cd764dcbdf85c95c1628fcbb1f191cf79e1ff0c.png)
+[Contexto 6](../../assets/originals/fc6913bdb673efa21946298769e1dbd5595f97af38a3d284689b68c6ec9f7d17.png)
+[Contexto 7](../../assets/originals/a89c01ecce0cb4cf533104002165040fbcada58195836c9f6ab403cb90008e1a.png)
+[Contexto 8](../../assets/originals/97c5995ab47a9abd5219f7ddb1cfc64f007013eb0a6a2e130154426e2fc0e3cc.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/1ddba95e790aa30f2fc6b33dea784340be322d54b3798a94ab1cac78da643465.png)
+
+```text
+Maria, [2026.12.16 15:16]
+Olá a todos, sou a Maria. Acabei de convidar 1 amigo para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+joceliatimi, [2026.12.16 15:17]
+[ Foto ]
+
+edmar, [2026.12.16 15:18]
+boa tarde galera timi!!
+
+Meury, [2026.12.16 15:18]
+bom dia com alegria
+
+Alice, [2026.12.16 15:20]
+[ Foto ]
+
+Sérgio, [2026.12.16 15:20]
+As reuniões de equipa também devem ser participadas ativamente não só para eu próprio conhecer as regras mas também se outros parceiros tiverem dúvidas podemos partilhar experiências e organizar melhor o trabalho em conjunto
+
+Polly, [2026.12.16 15:20]
+bom dia
+
+TIMI, [2026.12.16 15:21]
+[ Vídeo ]
+
+Alice, [2026.12.16 15:21]
+A minha convidante Maria ajudou-me a comprar o dispositivo T4, o que me permitiu juntar-me ao TIMI com sucesso e tornar-me parceiro. Também posso usufruir de 5 dias de rendimentos do dispositivo T5, 63 USDT por dia. Agradeço mesmo muito à minha convidante.
+
+António, [2026.12.16 15:25]
+Percebi os pontos são ao mesmo tempo um registo do desempenho diário e uma base que nos lembra de cumprir os requisitos da equipa a seguir vou rever os meus pontos e se houver algum problema vou confirmar com o gestor a tempo
+
+Meury, [2026.12.16 15:26]
+maravilha saber disso e isso A E
+
+TIMI, [2026.12.16 15:27]
+[ Vídeo ]
+
+TIMI, [2026.12.16 15:27]
+[ Vídeo ]
+
+TIMI, [2026.12.16 15:27]
+[ Vídeo ]
+
+TIMI, [2026.12.16 15:27]
+[ Vídeo ]
+
+TIMI, [2026.12.16 15:27]
+Levar 3 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 50 USDT.
+Levar 5 amigos para experimentarem as bicicletas partilhadas permite receber uma recompensa de 100 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/97c5995ab47a9abd5219f7ddb1cfc64f007013eb0a6a2e130154426e2fc0e3cc.png)
+[Contexto 2](../../assets/originals/43bf730be4cd4620cce20f8dc8d475ca1e6188053b7e29d17d4b0df138fc1276.png)
+[Contexto 3](../../assets/originals/91f3d60dbf17cc0c942acce893975f415a3bd4497401b13202980ae4c93a0d9a.png)
+[Contexto 4](../../assets/originals/031feb2abc2d6e4c383baf39332ee992bc1bf10aa5d8a449368b1c4a1dff21f3.png)
+[Contexto 5](../../assets/originals/059c550012cc17a41dcc77740c85d62d3e794fc678d9b94907c90a487924a6c0.png)
+[Contexto 6](../../assets/originals/911176f6a9d087243a03b887f8fcd8df24fb750c9b78394fe683ea6a59027f23.png)
+[Contexto 7](../../assets/originals/956da416112baf965a9d51b95532a3cded83d6c862bf150aea28c6eb7b91fdb1.png)
+[Contexto 8](../../assets/originals/1ddba95e790aa30f2fc6b33dea784340be322d54b3798a94ab1cac78da643465.png)
+
