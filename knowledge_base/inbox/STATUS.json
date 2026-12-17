@@ -1,359 +1,73 @@
 {
-  "at": "2026-12-16T11:37:09.054261",
+  "at": "2026-12-17T00:01:53.000170",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
-  "target_date": "2026-12-15",
+  "target_date": "2026-12-16",
   "collector_version": 6,
   "channels": {
     "Grupo de Recompensas por Objetivos 1": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
-      "group_header_verified": true,
-      "scan_key": "c63f72435393243a7f523a0ae22b7963e5d8319af1579d9f5f0d7e6d82a5d927",
-      "frames": 1,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "elapsed_seconds": 54.859,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/c63f72435393243a7f523a0ae22b7963e5d8319af1579d9f5f0d7e6d82a5d927/index.md",
-      "remote_commit": "3bb0a3fa7c59dfd98ae91351c4e6e711c5f818f1"
+      "complete": false,
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI PORTUGAL DREAM TEAM": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
-      "group_header_verified": true,
-      "scan_key": "0ef8f811f6f2ce65f1e09000f0b4fe63db8b1243d6d4299cc5c9a418bf256af5",
-      "frames": 1,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "elapsed_seconds": 17.407,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/0ef8f811f6f2ce65f1e09000f0b4fe63db8b1243d6d4299cc5c9a418bf256af5/index.md",
-      "remote_commit": "edc182c947a8810fa0f7a13d1ce615e357c59c09"
+      "complete": false,
+      "reason": "erro RuntimeError",
+      "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED",
+      "scan_key": "c27b8b5b85aec12c1b2407792b473d98861967e1486e50319065ac07bb40cbae",
+      "frames": 1
     },
     "Grupo de reuniões": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
-      "group_header_verified": true,
-      "scan_key": "892531a969649e98e18a05f32fdbe9cf9f03c5867ae2f990d96e36e97495c762",
-      "frames": 1,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "elapsed_seconds": 17.921,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/892531a969649e98e18a05f32fdbe9cf9f03c5867ae2f990d96e36e97495c762/index.md",
-      "remote_commit": "05ae6046b8393b2f64c7427e53737df67acb4141"
+      "complete": false,
+      "reason": "por ler"
     },
     "Parceiro sénior.": {
-      "complete": true,
-      "read_complete": true,
-      "traversal_complete": true,
-      "reason": "dia completo; cartões de contacto guardados como imagem (exceção aprovada)",
-      "group_header_verified": true,
-      "scan_key": "1fbbba5bfd91d8c93718235352da1633c36f00678c63793f950b4e83b55cad7b",
-      "frames": 30,
-      "native_copy_unavailable": [],
-      "native_count_gap_blocks": [
-        {
-          "block_id": "5a2da44dbaeb5ce463f263bc3f37ef27bccfc3fe533fb1017b5b086c12385abb",
-          "frame_hash": "bd9137da628c150ea6f0668d24eeb134095f45f20b60513d7eff7e63e7d4e4d9",
-          "raw_sha256": "6051c1e34c26f1f5edc60c1258082eafbb315f4a4f3a8be07dc5166ffe92f915",
-          "selected_messages": 17,
-          "copied_headers": 16
-        },
-        {
-          "block_id": "604ff7b353aa66c805450f9dd35a05856bbac7114cef9b882601920f30fbd248",
-          "frame_hash": "585dd9d505c492e08575a89a9acdf2583b6d80b684def78847848e12e5df21b2",
-          "raw_sha256": "343b817051bfec98e209284dff9d4364c5f7d62b46ef951cf32743ddb5a8066e",
-          "selected_messages": 14,
-          "copied_headers": 13
-        }
-      ],
-      "draft_exported": true,
-      "unclassified_native_gap_frames": [
-        "bd9137da628c150ea6f0668d24eeb134095f45f20b60513d7eff7e63e7d4e4d9"
-      ],
-      "native_published": true,
-      "native_text_complete": false,
-      "archive": "knowledge_base/messages/1fbbba5bfd91d8c93718235352da1633c36f00678c63793f950b4e83b55cad7b/index.md",
-      "remote_commit": "bba79f330aa4a019458639c03b6c1cca33ee3c67",
-      "native_message_copy_complete": false,
-      "normal_message_copy_complete": true,
-      "complete_with_asset_exceptions": true,
-      "asset_copy_exceptions": [
-        {
-          "kind": "contact_card",
-          "block_id": "5a2da44dbaeb5ce463f263bc3f37ef27bccfc3fe533fb1017b5b086c12385abb",
-          "raw_sha256": "6051c1e34c26f1f5edc60c1258082eafbb315f4a4f3a8be07dc5166ffe92f915",
-          "selected_messages": 17,
-          "copied_headers": 16,
-          "omitted_items": 1,
-          "approval_id": "user_contact_cards_as_images_20261216",
-          "classification": "exact_known_native_contact_ui",
-          "native_text_copied": false,
-          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
-          "rect": [
-            88,
-            76,
-            338,
-            179
-          ],
-          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
-          "frame_hash": "bd9137da628c150ea6f0668d24eeb134095f45f20b60513d7eff7e63e7d4e4d9",
-          "original_sha256": "20598f9fbedf5c8a36f7b8c1e0f9065b72526a0acbeb62b4e0b810d6fd0790a0",
-          "image": "knowledge_base/assets/originals/20598f9fbedf5c8a36f7b8c1e0f9065b72526a0acbeb62b4e0b810d6fd0790a0.png",
-          "card_pixels_sha256": "c138ae770a0e773604286e278da89cb2384663eca2d1ea60842be358dbb64189"
-        },
-        {
-          "kind": "contact_card",
-          "block_id": "604ff7b353aa66c805450f9dd35a05856bbac7114cef9b882601920f30fbd248",
-          "raw_sha256": "343b817051bfec98e209284dff9d4364c5f7d62b46ef951cf32743ddb5a8066e",
-          "selected_messages": 14,
-          "copied_headers": 13,
-          "omitted_items": 1,
-          "approval_id": "user_contact_cards_as_images_20261216",
-          "classification": "exact_known_native_contact_ui",
-          "native_text_copied": false,
-          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
-          "rect": [
-            88,
-            76,
-            338,
-            179
-          ],
-          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
-          "frame_hash": "bd9137da628c150ea6f0668d24eeb134095f45f20b60513d7eff7e63e7d4e4d9",
-          "original_sha256": "20598f9fbedf5c8a36f7b8c1e0f9065b72526a0acbeb62b4e0b810d6fd0790a0",
-          "image": "knowledge_base/assets/originals/20598f9fbedf5c8a36f7b8c1e0f9065b72526a0acbeb62b4e0b810d6fd0790a0.png",
-          "card_pixels_sha256": "c138ae770a0e773604286e278da89cb2384663eca2d1ea60842be358dbb64189"
-        }
-      ]
+      "complete": false,
+      "reason": "por ler"
     },
     "TIMI-NeWs": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
-      "group_header_verified": true,
-      "scan_key": "ca917f14ccb809cc010893c926ecc08b2cf817b731f726d1482bf9c9f341266e",
-      "frames": 30,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "elapsed_seconds": 129.282,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/ca917f14ccb809cc010893c926ecc08b2cf817b731f726d1482bf9c9f341266e/index.md",
-      "remote_commit": "e19663bbb7ba189cc40bdb4400a9bb2c54688860"
+      "complete": false,
+      "reason": "por ler"
     },
     "Theodore.Grupo de Agentes20": {
-      "complete": true,
-      "read_complete": true,
-      "traversal_complete": true,
-      "reason": "dia completo; cartões de contacto guardados como imagem (exceção aprovada)",
-      "group_header_verified": true,
-      "scan_key": "67455694086e0ef9c720e6d4ae8035c996dae078addb5bf9f7210852d1cc9f8e",
-      "frames": 36,
-      "native_copy_unavailable": [],
-      "native_count_gap_blocks": [
-        {
-          "block_id": "2913b507541febbf4fe7bc441f36cb6e4967d21f6c7f0b0f42a706e9eaa0ca40",
-          "frame_hash": "f7dbf5ea4b57a26ec9f0a83fa0ef197757d147d4bc050af6af43aca891001f61",
-          "raw_sha256": "51fd5aa2a6562204b738c91779d1f0b627921acc966a5127cfaa2c5645a24a10",
-          "selected_messages": 11,
-          "copied_headers": 10
-        }
-      ],
-      "draft_exported": true,
-      "unclassified_native_gap_frames": [],
-      "native_published": true,
-      "native_text_complete": false,
-      "archive": "knowledge_base/messages/67455694086e0ef9c720e6d4ae8035c996dae078addb5bf9f7210852d1cc9f8e/index.md",
-      "remote_commit": "3b140d81861ac8635e59cf4b1d0da449e01edc2c",
-      "native_message_copy_complete": false,
-      "normal_message_copy_complete": true,
-      "complete_with_asset_exceptions": true,
-      "asset_copy_exceptions": [
-        {
-          "kind": "contact_card",
-          "block_id": "2913b507541febbf4fe7bc441f36cb6e4967d21f6c7f0b0f42a706e9eaa0ca40",
-          "raw_sha256": "51fd5aa2a6562204b738c91779d1f0b627921acc966a5127cfaa2c5645a24a10",
-          "selected_messages": 11,
-          "copied_headers": 10,
-          "omitted_items": 1,
-          "approval_id": "user_contact_cards_as_images_20261216",
-          "classification": "exact_known_native_contact_ui",
-          "native_text_copied": false,
-          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
-          "rect": [
-            88,
-            172,
-            338,
-            275
-          ],
-          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
-          "frame_hash": "2046c843008eddf228c8bcaa8d5bd3bf1718deb4e650f455339a68382dde0376",
-          "original_sha256": "5dae7881cf58c02e24c1f3501c6759a2f63e9039695237232ab3950652977f28",
-          "image": "knowledge_base/assets/originals/5dae7881cf58c02e24c1f3501c6759a2f63e9039695237232ab3950652977f28.png",
-          "card_pixels_sha256": "c138ae770a0e773604286e278da89cb2384663eca2d1ea60842be358dbb64189"
-        }
-      ]
+      "complete": false,
+      "reason": "por ler"
     },
     "TIMI Mall": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
-      "group_header_verified": true,
-      "scan_key": "7f25b8571155b743bd03b41204684b09549da37e76ed9648eccdb37cc8b9075c",
-      "frames": 375,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "elapsed_seconds": 1552.735,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/7f25b8571155b743bd03b41204684b09549da37e76ed9648eccdb37cc8b9075c/index.md",
-      "remote_commit": "b63834597e88681401e209f3ee0e6d3d94f6f115"
+      "complete": false,
+      "reason": "por ler"
     },
     "Equipa de Agentes de Elite da TIMI": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
-      "group_header_verified": true,
-      "scan_key": "2f438514bbd36ad326089f501eb409ec5e51913c65ca740ed3d7cbc286070fe1",
-      "frames": 74,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "elapsed_seconds": 370.953,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/2f438514bbd36ad326089f501eb409ec5e51913c65ca740ed3d7cbc286070fe1/index.md",
-      "remote_commit": "b86eec140a24d1a49a5772da613c8f25e2d398e4",
-      "native_message_copy_complete": true,
-      "normal_message_copy_complete": true
+      "complete": false,
+      "reason": "por ler"
     },
     "TIMI-68": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "dia completo; cartões de contacto guardados como imagem (exceção aprovada)",
-      "group_header_verified": true,
-      "scan_key": "3cb188e0d15b62b06defb1ed2a749747948cdb5a223325b4629845be58e19673",
-      "frames": 974,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "elapsed_seconds": 2662.094,
-      "native_published": true,
-      "native_text_complete": false,
-      "archive": "knowledge_base/messages/3cb188e0d15b62b06defb1ed2a749747948cdb5a223325b4629845be58e19673/index.md",
-      "remote_commit": "073bf8b41d606550aa3e394792235fe16e042c66",
-      "native_message_copy_complete": false,
-      "normal_message_copy_complete": true,
-      "complete_with_asset_exceptions": true,
-      "asset_copy_exceptions": [
-        {
-          "kind": "contact_card",
-          "block_id": "a670c93d79e583d9cb22f57d653e89bad05a2fce5c9df2acf92bc474caee667b",
-          "raw_sha256": "4365f2375f44894e879b41ea0ecd41da58c695e5475e1231675339107c73d20f",
-          "selected_messages": 16,
-          "copied_headers": 15,
-          "omitted_items": 1,
-          "approval_id": "user_contact_cards_as_images_20261216",
-          "classification": "exact_known_native_contact_ui",
-          "native_text_copied": false,
-          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
-          "rect": [
-            88,
-            36,
-            338,
-            139
-          ],
-          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
-          "frame_hash": "4080721353f966447b627290e2c99ef5c75f9d3be0b52c77c69d66b85ebbeebe",
-          "original_sha256": "30e6857cdfb9945ac1008c1d78bae8c7218b8d2b592c70afd4a3a190327d8b02",
-          "image": "knowledge_base/assets/originals/30e6857cdfb9945ac1008c1d78bae8c7218b8d2b592c70afd4a3a190327d8b02.png",
-          "card_pixels_sha256": "d384c0d07c40e1dbdac7c415b178f90b614d49da871b1fd28782b21ba955f80b"
-        },
-        {
-          "kind": "contact_card",
-          "block_id": "6b5dd8daf4ad59c1d718c278aea2818c63d1f63ad6c1fc9c6c5b9632e28f5dc1",
-          "raw_sha256": "527d454f6d89c20fad8a1fd07de6dd2df291cf9621c2d4a6d10a621be492c188",
-          "selected_messages": 12,
-          "copied_headers": 11,
-          "omitted_items": 1,
-          "approval_id": "user_contact_cards_as_images_20261216",
-          "classification": "exact_known_native_contact_ui",
-          "native_text_copied": false,
-          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
-          "rect": [
-            88,
-            36,
-            338,
-            139
-          ],
-          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
-          "frame_hash": "4080721353f966447b627290e2c99ef5c75f9d3be0b52c77c69d66b85ebbeebe",
-          "original_sha256": "30e6857cdfb9945ac1008c1d78bae8c7218b8d2b592c70afd4a3a190327d8b02",
-          "image": "knowledge_base/assets/originals/30e6857cdfb9945ac1008c1d78bae8c7218b8d2b592c70afd4a3a190327d8b02.png",
-          "card_pixels_sha256": "d384c0d07c40e1dbdac7c415b178f90b614d49da871b1fd28782b21ba955f80b"
-        }
-      ]
+      "complete": false,
+      "reason": "por ler"
     },
     "TIMI--NO.08": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
-      "group_header_verified": true,
-      "scan_key": "69f412176b4569a6ba94acdb3fdcc7dbbfdcd868d7f38293d0ac0adaf8cd8b62",
-      "frames": 1245,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "elapsed_seconds": 5889.531,
-      "native_published": true,
-      "native_text_complete": true,
-      "archive": "knowledge_base/messages/69f412176b4569a6ba94acdb3fdcc7dbbfdcd868d7f38293d0ac0adaf8cd8b62/index.md",
-      "remote_commit": "e50fb147a2a21d4119b159c97d3324df243252e2"
+      "complete": false,
+      "reason": "por ler"
     }
   },
-  "complete": true,
-  "review_status": "native_clipboard_published",
+  "complete": false,
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
-  "scans": [
-    "c63f72435393243a7f523a0ae22b7963e5d8319af1579d9f5f0d7e6d82a5d927",
-    "0ef8f811f6f2ce65f1e09000f0b4fe63db8b1243d6d4299cc5c9a418bf256af5",
-    "892531a969649e98e18a05f32fdbe9cf9f03c5867ae2f990d96e36e97495c762",
-    "1fbbba5bfd91d8c93718235352da1633c36f00678c63793f950b4e83b55cad7b",
-    "ca917f14ccb809cc010893c926ecc08b2cf817b731f726d1482bf9c9f341266e",
-    "67455694086e0ef9c720e6d4ae8035c996dae078addb5bf9f7210852d1cc9f8e",
-    "7f25b8571155b743bd03b41204684b09549da37e76ed9648eccdb37cc8b9075c",
-    "2f438514bbd36ad326089f501eb409ec5e51913c65ca740ed3d7cbc286070fe1",
-    "69f412176b4569a6ba94acdb3fdcc7dbbfdcd868d7f38293d0ac0adaf8cd8b62",
-    "3cb188e0d15b62b06defb1ed2a749747948cdb5a223325b4629845be58e19673"
-  ],
+  "scans": [],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 63,
-    "native_copy_seconds": 108.518,
+    "native_copy_calls": 0,
+    "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 2703.047,
-    "native_batch_elapsed_seconds": 1690.077,
-    "native_batch_views": 497,
-    "native_batch_messages": 1106
+    "elapsed_seconds": 102.719
   },
   "purpose": null,
   "scope_id": null,
-  "full_calendar_day_complete": true,
+  "full_calendar_day_complete": false,
   "status_scope": "daily",
-  "normal_message_copy_complete": true,
-  "asset_exception_groups": [
-    "Parceiro sénior.",
-    "Theodore.Grupo de Agentes20",
-    "TIMI-68"
-  ],
+  "normal_message_copy_complete": false,
+  "asset_exception_groups": [],
   "pending_original_scans": [
     {
       "scan_key": "ca0f6556e3faefc425d06366ce8a722e58987a5249a3eef570b927e9251bc283",
@@ -1794,7 +1508,12 @@
       "channel": "TIMI-68",
       "frames": 530,
       "captured_at": "2026-12-16T00:31:58.220781"
+    },
+    {
+      "scan_key": "c27b8b5b85aec12c1b2407792b473d98861967e1486e50319065ac07bb40cbae",
+      "channel": "TIMI PORTUGAL DREAM TEAM",
+      "frames": 1,
+      "captured_at": "2026-12-17T00:01:45.366057"
     }
-  ],
-  "latest_native_commit": "073bf8b41d606550aa3e394792235fe16e042c66"
+  ]
 }
