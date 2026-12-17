@@ -2483,3 +2483,194 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/80fe5cf156d95eaa7c2a740f62cb607a50c4511f575fe759b3c83c8cc6933d7a.png)
 [Contexto 8](../../assets/originals/54cd3ef708fb3ee26de25bbbe3a7192f8049e1f669c8140ff6ddce6b7f42c326.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/a0ce8ae29839a1f0abf58720efc8541e635b091627a8baaa6d67a5ee939bc00d.png)
+
+```text
+Sergio Santos, [2026.12.16 16:16]
+Feito
+
+Fortunato, [2026.12.16 16:16]
+feito
+
+Samuel, [2026.12.16 16:16]
+sim
+
+Cristian, [2026.12.16 16:16]
+o futuro esta em suas mãos
+
+Gelson, [2026.12.16 16:16]
+Sim
+
+Correia, [2026.12.16 16:16]
+[ Foto ]
+
+klifton, [2026.12.16 16:16]
+verdade
+
+Filipe, [2026.12.16 16:16]
+o futuro está em suas mãos.
+
+TIMI, [2026.12.16 16:16]
+Número da sorte de hoje:  816446
+
+Número da sorte especial de hoje: xx.27=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Scila, [2026.12.16 16:16]
+[ Foto ]
+
+Wilson junior, [2026.12.16 16:16]
+[ Foto ]
+
+vania reis, [2026.12.16 16:16]
+Sim
+
+luana, [2026.12.16 16:16]
+Obriga da
+
+keily, [2026.12.16 16:16]
+Sim
+
+Azorianguy, [2026.12.16 16:16]
+certo
+
+Iolanda Gomes, [2026.12.16 16:16]
+0.54
+
+Anabela Dias, [2026.12.16 16:16]
+não consigo escrever
+
+Hernani, [2026.12.16 16:16]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/23a99266d67f516e4211c733b38a4308541458b31724f943313a441c0e7339a7.png)
+[Contexto 2](../../assets/originals/24399b195a36203ecf616dbb485c5af1a475e5a9c46faa2e2045ed33fac6af20.png)
+[Contexto 3](../../assets/originals/5038ef787daf74d75d4d6725543fff9d7aad38a2abb5c32afd8722687d96c173.png)
+[Contexto 4](../../assets/originals/670a13015481e7a7ff324e208a53749615a3d19789b2e06f5ea3b6838b3bc370.png)
+[Contexto 5](../../assets/originals/c040894d3e7d6a9f90a3f2ae4f3e72fc18a0bbe973dd45b78e04507fd09786ba.png)
+[Contexto 6](../../assets/originals/43c1f5b4cc4c8d1d6689ff61318740a475d8b252cbd6cfc460a6ab8a76e83b2e.png)
+[Contexto 7](../../assets/originals/571a75909e613802e17e11a5f8f7647b576f4b91d6c5951d7daf53c9af6bc2d4.png)
+[Contexto 8](../../assets/originals/a0ce8ae29839a1f0abf58720efc8541e635b091627a8baaa6d67a5ee939bc00d.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/ea079660e17f19a3c69652a15a1d50d7d5bf9d4ed33360a873da9c34abe913c3.png)
+
+```text
+OtaciliaSilva, [2026.12.16 16:16]
+[ Foto ]
+
+Rosélia, [2026.12.16 16:16]
+[ Foto ]
+
+Beatriz, [2026.12.16 16:16]
+Verdade
+
+Castro, [2026.12.16 16:16]
+sim
+
+Íris Fernandes, [2026.12.16 16:16]
+Vou partilhar
+
+Sónia Leal assistente, [2026.12.16 16:16]
+[ Foto ]
+
+Jessé, [2026.12.16 16:16]
+sim
+
+Ribeiro, [2026.12.16 16:16]
+o futuro esta em suas mãos
+
+Sergio Santos, [2026.12.16 16:16]
+Feito
+
+Fortunato, [2026.12.16 16:16]
+feito
+
+Samuel, [2026.12.16 16:16]
+sim
+
+Cristian, [2026.12.16 16:16]
+o futuro esta em suas mãos
+
+Gelson, [2026.12.16 16:16]
+Sim
+
+Correia, [2026.12.16 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0ce8ae29839a1f0abf58720efc8541e635b091627a8baaa6d67a5ee939bc00d.png)
+[Contexto 2](../../assets/originals/01582f6fc7f969df754cbef06183014c0442d2650defd4e03f29d21000ee17da.png)
+[Contexto 3](../../assets/originals/dded08bedd9b03f6eb623f84429d8e079b784e51f131816cd97492ea46a3f61a.png)
+[Contexto 4](../../assets/originals/77c431d6b0ada6ffcab4b111ad70357db7d4438989916c7e541a563a60bd42b3.png)
+[Contexto 5](../../assets/originals/6701c7cc24ed5a1ae9befed050bfa6872be0ee4211ecacbe579a5d8965beac09.png)
+[Contexto 6](../../assets/originals/4068eb4c9bc34d59ec4a78300dcca7232bfe639705981e46193d4d1b62665300.png)
+[Contexto 7](../../assets/originals/c824a7817e73f611f6ffa47b05b28480bba47ca50a9aefc587b87e0efc553e42.png)
+[Contexto 8](../../assets/originals/ea079660e17f19a3c69652a15a1d50d7d5bf9d4ed33360a873da9c34abe913c3.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/c24a17b20b575d488ba0014c6a78f2793847086e8f508dd5e1039606cff0094a.png)
+
+```text
+Godinho, [2026.12.16 16:16]
+[ Foto ]
+
+Nobre, [2026.12.16 16:16]
+[ Foto ]
+
+Arlinda, [2026.12.16 16:16]
+sim
+
+Marcelino, [2026.12.16 16:16]
+o futuro está em boas mão
+
+TIMI, [2026.12.16 16:16]
+Número da sorte de hoje:  816446
+
+Número da sorte especial de hoje: xx.27=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Gabriele, [2026.12.16 16:16]
+O futuro está em suas mãos
+
+keliane, [2026.12.16 16:16]
+Sim
+
+Frank, [2026.12.16 16:16]
+ok
+
+Tiago Vila Nova, [2026.12.16 16:16]
+muito obrigado
+
+Rosi Soares, [2026.12.16 16:16]
+[ Foto ]
+
+Mauro Moreira, [2026.12.16 16:16]
+muito obrigado
+
+OtaciliaSilva, [2026.12.16 16:16]
+[ Foto ]
+
+Rosélia, [2026.12.16 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4b7de4d8d70a26f80c0f222c08725122c9f033f34f3f43f8563b0342cf2945b8.png)
+[Contexto 2](../../assets/originals/ea56c9fdbde53925685230f2d1ba9ab4f6ce07697be9ea7ab2334b7f76b5e7d8.png)
+[Contexto 3](../../assets/originals/79817f248da8fa6cb67f48c83b5b811f6fc0e047d7799b72078b1e0d0f88f74d.png)
+[Contexto 4](../../assets/originals/a028ace09e62b0c423b09f128deff3197e6ea1d5bf519818e72f394baa25f103.png)
+[Contexto 5](../../assets/originals/f9efff9232017e116a775800a3524072ffa7fbdb2c702e03f30a23b9db66eaa3.png)
+[Contexto 6](../../assets/originals/538e5058c7d82dcd4d7a1423732750220faf717b9c786577ff34b3c132ac3f58.png)
+[Contexto 7](../../assets/originals/c3e9deb30619203d6ab70144e379d042353b90a6f2527e27ac55fba96d0701a8.png)
+[Contexto 8](../../assets/originals/c24a17b20b575d488ba0014c6a78f2793847086e8f508dd5e1039606cff0094a.png)
+
