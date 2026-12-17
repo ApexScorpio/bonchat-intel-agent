@@ -4339,3 +4339,286 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/23a10316a34495d78233d1eb4cb1055ffa099ca1b74a458cd083b3c8dfb7014f.png)
 [Contexto 8](../../assets/originals/09f68670e863087cd8331104f3e479e1eb54b2657fd2d38b20e8ad13c929522a.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/15d95197211add8d69ecd0565ab190fdd8fe43f97d5b758573bb8cd662bbcab6.png)
+
+```text
+Diana, [2026.12.16 18:30]
+[ Foto ]
+
+Diana, [2026.12.16 18:31]
+Olá a todos, sou a Diana. Acabei de convidar 1 colega para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu colega recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Junior Almeida, [2026.12.16 18:32]
+[ Foto ]
+
+Junior Almeida, [2026.12.16 18:33]
+Acabei de recrutar mais um L1 e ganhei 56$ mais bonus extra de 28$
+
+Junior Almeida, [2026.12.16 18:33]
+Agora falta somente mais 1 pra completar os 5 e me tornar agente Nível 1 🎉🎊☺️
+
+Andre, [2026.12.16 18:36]
+eu já consegui
+
+Andre, [2026.12.16 18:38]
+[ Foto ]
+
+Andre, [2026.12.16 18:38]
+Olá a todos, eu sou André 
+
+Recrutei com sucesso o 5.º membro e fui promovido a Elite S!!
+Recebi 500$ pela promoção ! 
+Agradeço ao meu convidante e gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Dália Da Silva, [2026.12.16 18:40]
+Olá boa noite ilustres
+
+Será que hoje temos reunião?
+
+Nadisonc7, [2026.12.16 18:44]
+boa tarde
+
+Nina, [2026.12.16 18:44]
+Boa tarde.
+
+Santiago, [2026.12.16 18:44]
+👏👏👏
+
+TIMI, [2026.12.16 18:48]
+[ Vídeo ]
+
+TIMI, [2026.12.16 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.16 18:49]
+🔥🔥🔥Os parceiros que tratarem da adesão à equipa presencialmente no Centro de Experiência TIMI podem ainda participar na atividade de abrir envelopes vermelhos para ganhar dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência, para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+roxana montes, [2026.12.16 19:00]
+Boa noite
+
+roxana montes, [2026.12.16 19:03]
+O código
+
+Xinha, [2026.12.16 19:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09f68670e863087cd8331104f3e479e1eb54b2657fd2d38b20e8ad13c929522a.png)
+[Contexto 2](../../assets/originals/f77c33ee4609b0f755946e10668ed3ab9e91b8c4a3ddc7ff87ae5da3f9e63f1b.png)
+[Contexto 3](../../assets/originals/c08790a696687a0ea156a475e31afdc8ebfa103b1547581430ed9e6038b941e0.png)
+[Contexto 4](../../assets/originals/7a0222b74deb8979db9cdb9add801c273f27ebfff1dc39a42455fe7b77ed9ca8.png)
+[Contexto 5](../../assets/originals/379feaca52db6e63eda60aa1adc66c34ec7676e4af64b6a64b17d6c54962b21e.png)
+[Contexto 6](../../assets/originals/9e8a5d20f1c2f459047f66730b6ca530ae3856b4d5e76fce905a024b1213a562.png)
+[Contexto 7](../../assets/originals/211bf9dccc85f74e04625161190b3cc0982549f2302d62a1c535165cb789100c.png)
+[Contexto 8](../../assets/originals/15d95197211add8d69ecd0565ab190fdd8fe43f97d5b758573bb8cd662bbcab6.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/b066b7c0987b3d1d4bdd503dbfe60bf2c406c7ec65e7db0a74610f9c79a1035a.png)
+
+```text
+Sílvia Diogo, [2026.12.16 17:59]
+Boa notícia! Já está disponível o bónus de Natal por tempo limitado! 🎄
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima.
+Por exemplo: comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente, informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Sílvia Diogo, [2026.12.16 17:59]
+📢 Aviso importante de reunião TIMI
+
+Hora: 16 de dezembro (quarta-feira), às 20h00, hora de Portugal
+Formato: reunião online (TIMI-NO.08)
+Moderador: diretor-geral Jonathan
+
+Esta reunião é muito importante. Durante a reunião haverá sorteio de prémios em USDT.
+
+Pedimos a todos os parceiros que organizem o tempo com antecedência e informem os membros da equipa, para garantir que a informação chega a cada parceiro.
+
+De acordo com o regulamento de gestão da empresa, os parceiros que faltarem à reunião sem justificação terão 10 a 20 pontos de crédito deduzidos.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, contactem-me com antecedência.
+
+Tânia, [2026.12.16 18:02]
+Olá a todos! 👋😊
+Sou a Tânia 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USDT
+💵 50% de bónus de recrutamento: 97,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63+63+63+63+63=315 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+Anna Patterson, [2026.12.16 18:16]
+[ Vídeo ]
+
+Anna Patterson, [2026.12.16 18:16]
+[ Vídeo ]
+
+Diana, [2026.12.16 18:22]
+[ Foto ]
+
+Diana, [2026.12.16 18:25]
+Já recebi a recompensa da comissão de convite, obrigado ao meu gestor. O meu colega também conseguiu juntar-se ao TIMI com sucesso, tornou-se parceiro TIMI e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6. O mais importante é que os rendimentos do dispositivo T6 durante estes 7 dias não são nada de pouco. 😊👍
+
+TIMI, [2026.12.16 18:26]
+[ Vídeo ]
+
+SiriusBar, [2026.12.16 18:29]
+Eu uso o Kraken ou o OKX. Há ainda a KAST... 
+https://academia-timi.netlify.app/
+Nesse link tem a informação necessária.
+
+TIMI, [2026.12.16 18:30]
+[ Vídeo ]
+
+TIMI, [2026.12.16 18:30]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Diana, [2026.12.16 18:30]
+[ Foto ]
+
+Diana, [2026.12.16 18:31]
+Olá a todos, sou a Diana. Acabei de convidar 1 colega para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu colega recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Junior Almeida, [2026.12.16 18:32]
+[ Foto ]
+
+Junior Almeida, [2026.12.16 18:33]
+Acabei de recrutar mais um L1 e ganhei 56$ mais bonus extra de 28$
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/15d95197211add8d69ecd0565ab190fdd8fe43f97d5b758573bb8cd662bbcab6.png)
+[Contexto 2](../../assets/originals/416997d6e9a5b5557180f3d722caabacc32744b5854db52acea83bb60d782d32.png)
+[Contexto 3](../../assets/originals/079243cf707c58dfca309ef4a4865695cd805d8a4fce0bd56e8fa64f545f015f.png)
+[Contexto 4](../../assets/originals/e185e5528ced34242645c9c98ec5f0b6f04e997831926bcf0e73a74e3f2af2f0.png)
+[Contexto 5](../../assets/originals/d522381cb93586955df4d76aac7608ad4a11971a1c36dea10788d3796da373b1.png)
+[Contexto 6](../../assets/originals/716141f3b51b208952e9a63fd7e4fa3ebf18e872e4ef6c8c5efb31ac57ed7e7d.png)
+[Contexto 7](../../assets/originals/e4d770fbb32a1829ba47ab7ebcd53bc153b2009f37eaa5a57fc777a61942a489.png)
+[Contexto 8](../../assets/originals/b066b7c0987b3d1d4bdd503dbfe60bf2c406c7ec65e7db0a74610f9c79a1035a.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/ae4f89491a70359b218b89dea5dc521ea2299245ba9ed39df8897a300f266c08.png)
+
+```text
+Joao, [2026.12.16 17:39]
+[ Foto ]
+
+Joao, [2026.12.16 17:39]
+Olá a todos, sou o Joao. Hoje cumpri o plano de desafio que defini com o meu gestor: aumentar a equipa em 25 pessoas em 10 dias. Por isso, recebi uma recompensa de 1000 USDT.
+
+Carlos, [2026.12.16 17:39]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.16 17:41]
+[ Vídeo ]
+
+TIMI, [2026.12.16 17:41]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+
+Sílvia Diogo, [2026.12.16 17:59]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.16 17:59]
+mais uma retirada bem sucedida
+
+Sílvia Diogo, [2026.12.16 17:59]
+🎉 Novas oportunidades, um novo começo!
+
+Arranja um momento adequado e organiza um encontro leve e agradável, convidando família, amigos e colegas a participar. Todos podem aproveitar esta oportunidade para fortalecer laços, trocar ideias, partilhar a filosofia da TIMI e dar a conhecer a mais pessoas o nosso negócio e as nossas direções de desenvolvimento.
+
+Se também quiseres organizar um encontro ou precisares de apoio para atividades, podes contactar-me a qualquer momento!
+
+Não fiques sempre à espera das oportunidades; dá o primeiro passo por iniciativa própria, começando por um simples encontro, para criar mais oportunidades de intercâmbio e desenvolvimento para a equipa! 🤝🍽
+
+Sílvia Diogo, [2026.12.16 17:59]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 17:59]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 17:59]
+Boa notícia! Já está disponível o bónus de Natal por tempo limitado! 🎄
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima.
+Por exemplo: comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente, informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Sílvia Diogo, [2026.12.16 17:59]
+📢 Aviso importante de reunião TIMI
+
+Hora: 16 de dezembro (quarta-feira), às 20h00, hora de Portugal
+Formato: reunião online (TIMI-NO.08)
+Moderador: diretor-geral Jonathan
+
+Esta reunião é muito importante. Durante a reunião haverá sorteio de prémios em USDT.
+
+Pedimos a todos os parceiros que organizem o tempo com antecedência e informem os membros da equipa, para garantir que a informação chega a cada parceiro.
+
+De acordo com o regulamento de gestão da empresa, os parceiros que faltarem à reunião sem justificação terão 10 a 20 pontos de crédito deduzidos.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, contactem-me com antecedência.
+
+Tânia, [2026.12.16 18:02]
+Olá a todos! 👋😊
+Sou a Tânia 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite recebida desta vez: 195 USDT
+💵 50% de bónus de recrutamento: 97,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63+63+63+63+63=315 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b066b7c0987b3d1d4bdd503dbfe60bf2c406c7ec65e7db0a74610f9c79a1035a.png)
+[Contexto 2](../../assets/originals/6bde7244f6a6035a48081ca42bda969510f214a4ce3b54e4fd64d812b1f94d9d.png)
+[Contexto 3](../../assets/originals/8ed81cf5ae3e5c15fd7953d91814d53d6e32b26eac6c6e05101be6c3aa3d5f34.png)
+[Contexto 4](../../assets/originals/6e32a2ccf7e0ff2f18390b18a15cdd6376e631a4223500517376f3a55dc8eb36.png)
+[Contexto 5](../../assets/originals/2275305a933c89d62918d22dad9fefde6456d8331ec091b26340ff0e32b621e5.png)
+[Contexto 6](../../assets/originals/b269f9d64a607d79599638f712d04b32e1cdee9f114b19c4c2dbb12784018705.png)
+[Contexto 7](../../assets/originals/7db773468cea6c6d81252ac5185f85d10739bd9df8fe83883a4aa0ad019635a6.png)
+[Contexto 8](../../assets/originals/ae4f89491a70359b218b89dea5dc521ea2299245ba9ed39df8897a300f266c08.png)
+
