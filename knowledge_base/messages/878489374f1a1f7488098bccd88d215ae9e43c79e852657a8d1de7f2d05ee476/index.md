@@ -2610,3 +2610,260 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a3db537066a36664c4b86dc9cee7308dc78f20a987cb2afc7d5c9b33044b01b9.png)
 [Contexto 8](../../assets/originals/f3feb0762d4f28a1ab9e6ac93dc07669837868cc02144ef12d703da8bf7231b1.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/aee3c18299f17eb861bedb8c413e2051191c7e7754746964016a0313e1fc665f.png)
+
+```text
+Olga, [2026.12.16 20:41]
+Obrigada pela reunião
+
+Tiago, [2026.12.16 20:41]
+Estes bónus são fixes demais.
+
+Vânia, [2026.12.16 20:41]
+Boa
+
+Carolina, [2026.12.16 20:41]
+boa reunião
+
+Nanda, [2026.12.16 20:41]
+Excelente!
+
+angilo, [2026.12.16 20:41]
+vais ganhar
+
+Frank, [2026.12.16 20:41]
+vamos que vamos
+
+Prudêncio, [2026.12.16 20:41]
+brilhante excelente
+
+cheila, [2026.12.16 20:41]
+Vamos por mais conquistas !!!
+
+Helenice, [2026.12.16 20:41]
+[ Foto ]
+
+isaque fernandes, [2026.12.16 20:41]
+Boa
+
+Carolina, [2026.12.16 20:41]
+boa noite
+
+Tomás Riscado, [2026.12.16 20:41]
+Obrigado boa noite
+
+Luciana Monteiro, [2026.12.16 20:41]
+muito bom
+
+Andy, [2026.12.16 20:41]
+foi muito boa reunião
+
+Odália, [2026.12.16 20:41]
+Estou aqui juntos
+
+D. Reis, [2026.12.16 20:41]
+Perceito
+
+Lopes, [2026.12.16 20:41]
+Obrigada
+
+micaela jimenez, [2026.12.16 20:41]
+Boa noite Theodore
+
+Dennis Adones, [2026.12.16 20:41]
+Ótima reunião
+
+Ferr.:, [2026.12.16 20:41]
+Conta comigo iremos fazer o possível que o meu gestor Theodore leve este  belíssimo prêmio e super merecido
+
+Prudêncio, [2026.12.16 20:41]
+[ Foto ]
+
+fil4u, [2026.12.16 20:41]
+top
+
+Natércia, [2026.12.16 20:41]
+Obrigada
+
+igor nascimento, [2026.12.16 20:41]
+Estamos todos aqui juntos
+
+deise, [2026.12.16 20:41]
+Obrigada
+
+D. Reis, [2026.12.16 20:41]
+Excelente reunião
+
+Prudêncio, [2026.12.16 20:41]
+[ Foto ]
+
+Fernandes, [2026.12.16 20:41]
+Obrigada
+
+Alexandra Salvador, [2026.12.16 20:42]
+reunião muito produtiva, obrigado Theodore
+
+Irailde, [2026.12.16 20:42]
+ótima reunião e vamos a luta.
+
+Miguel, [2026.12.16 20:42]
+Obrigado
+
+nunes, [2026.12.16 20:42]
+Estamos juntos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/14e7b9c653b87959d42d417b3137544918fe36d12d78d12a3415b915fc703fea.png)
+[Contexto 2](../../assets/originals/84e4d32dc81446f024cc94f815a5b50cce06a92f25e32789e4a6201de894ea25.png)
+[Contexto 3](../../assets/originals/48d588fbe603300fe8653ab796921f1461af23cb257dbbd8d94a540bd84c3bf7.png)
+[Contexto 4](../../assets/originals/91af25bd91ffe38c69a0a8f67e15affeeac5667a9b1d7f575db75f4609aedb13.png)
+[Contexto 5](../../assets/originals/08300207de9b7e52346b40e52a5020abd738d2e32a1d1650e96ea5c6bd865e1b.png)
+[Contexto 6](../../assets/originals/b9081a8e39678f41fbbbfb2c4e928d9a96e07f8ac65c8925c834195962ab584d.png)
+[Contexto 7](../../assets/originals/dbea026d5cef31eaa42aebfb05b6f92f0633866d6bf3823bd9e343cb9d1e0da7.png)
+[Contexto 8](../../assets/originals/aee3c18299f17eb861bedb8c413e2051191c7e7754746964016a0313e1fc665f.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/7b063851bc3b2f7e8151256c7ffe904dfcc8cbba3626a38877ae74fa26e7ac2d.png)
+
+```text
+Maria Anjos, [2026.12.16 20:41]
+boa, assim seja
+
+Sara Santos, [2026.12.16 20:41]
+perfeito
+
+karen, [2026.12.16 20:41]
+Ótimo
+
+Maria, [2026.12.16 20:41]
+Obrigado
+
+Joana, [2026.12.16 20:41]
+otima reuniao
+
+Natalya 🌺, [2026.12.16 20:41]
+Boa
+
+carla, [2026.12.16 20:41]
+Perfeito
+
+Micaela.Costa, [2026.12.16 20:41]
+boa!
+
+marinho, [2026.12.16 20:41]
+👍👍👍👍
+
+nunes, [2026.12.16 20:41]
+Obrigado
+
+Alexandra Salvador, [2026.12.16 20:41]
+conta comigo 💪💪
+
+Tatss, [2026.12.16 20:41]
+Obrigada
+
+Helio Meirim, [2026.12.16 20:41]
+perfeito
+
+Cláudia, [2026.12.16 20:41]
+Todos juntos pelo nesmo objectivo!
+
+Odália, [2026.12.16 20:41]
+Olá Timi boa noite
+
+Gabriel, [2026.12.16 20:41]
+Perfeitamente.
+
+Carlos Fernandes, [2026.12.16 20:41]
+obrigado, vamos
+
+rufinocá, [2026.12.16 20:41]
+[ Foto ]
+
+João Victor, [2026.12.16 20:41]
+ótima reunião
+
+Manel, [2026.12.16 20:41]
+Estamos juntos Theodore
+
+Victor Bravo, [2026.12.16 20:41]
+Ficou mais que perfeito 👌🏾
+
+Erico_Filho, [2026.12.16 20:41]
+Excelente reunião e excelente iniciativa da empresa em premiar gestores e líderes, orgulho de participar desta empresa
+
+Roberto, [2026.12.16 20:41]
+Obrigado
+
+Andreia B., [2026.12.16 20:41]
+Vamos a isso
+
+herik, [2026.12.16 20:41]
+Boa
+
+Prudêncio, [2026.12.16 20:41]
+obrigado pode contar comigo
+
+igor nascimento, [2026.12.16 20:41]
+Obrigado
+
+Daisy, [2026.12.16 20:41]
+Muito obrigada pela reunião e pela novidade do final do ano 🥰
+
+Anna Patterson, [2026.12.16 20:41]
+Acho que os três passos que foram explicados hoje são bastante necessários, pelo menos ficamos a saber como é que devemos começar a perceber isto.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 20:41]
+Vamos Avançar!
+
+lauri, [2026.12.16 20:41]
+Obrigado
+
+Alberto, [2026.12.16 20:41]
+Obrigada
+
+Olga, [2026.12.16 20:41]
+Obrigada pela reunião
+
+Tiago, [2026.12.16 20:41]
+Estes bónus são fixes demais.
+
+Vânia, [2026.12.16 20:41]
+Boa
+
+Carolina, [2026.12.16 20:41]
+boa reunião
+
+Nanda, [2026.12.16 20:41]
+Excelente!
+
+angilo, [2026.12.16 20:41]
+vais ganhar
+
+Frank, [2026.12.16 20:41]
+vamos que vamos
+
+Prudêncio, [2026.12.16 20:41]
+brilhante excelente
+
+cheila, [2026.12.16 20:41]
+Vamos por mais conquistas !!!
+
+Helenice, [2026.12.16 20:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aee3c18299f17eb861bedb8c413e2051191c7e7754746964016a0313e1fc665f.png)
+[Contexto 2](../../assets/originals/0d59fb9604797022fbdfbeeeda3d5287f986233107949837ae902fab660a61d6.png)
+[Contexto 3](../../assets/originals/9603a1f970fb10ba6737b5e4c02400e4b1bdb8f85d2da772c4093eb8da23f385.png)
+[Contexto 4](../../assets/originals/3c40a0a9737ae4163b9c24f8c765c4c6487ba2814b2df3bda817225ea7d61f4c.png)
+[Contexto 5](../../assets/originals/f1f2dae750e41468907cbf77902d23acfd33accfe65c10fc9c9a86e409de9266.png)
+[Contexto 6](../../assets/originals/00baf7d4d4fe8b4b9613ea1a1237522c2efb8393ee281cb6b4760aa2c3aa05cc.png)
+[Contexto 7](../../assets/originals/c4e4753bfd7ac4d389ffae1e7eb3b80a0717e294f58e710f252e041f8940fb60.png)
+[Contexto 8](../../assets/originals/7b063851bc3b2f7e8151256c7ffe904dfcc8cbba3626a38877ae74fa26e7ac2d.png)
+
