@@ -1728,3 +1728,169 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/827518593d65dc75127c9a0ab2905302c0ece08e08ae9542f757d78168faf62e.png)
 [Contexto 8](../../assets/originals/d7eacdd10fcf84fcc67e7ddfe28c4091b6efa5c5f4d73c6280bb4dc6a9b5657f.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/241112f3c59b7bf103392286d715a4d018c594d35031df726023a5ff43588bae.png)
+
+```text
+Miranda, [2026.12.16 16:19]
+[ Foto ]
+
+cida, [2026.12.16 16:19]
+[ Foto ]
+
+Rosi Soares, [2026.12.16 16:19]
+1.41 obrigado
+
+juh, [2026.12.16 16:19]
+[ Foto ]
+
+Mayeuris, [2026.12.16 16:19]
+0,16
+
+Marramaque, [2026.12.16 16:19]
+[ Arquivo : Screenshot_20261216_161716_Chrome.jpg ]
+
+TIMI, [2026.12.16 16:19]
+[ Vídeo ]
+
+Wilson, [2026.12.16 16:19]
+0,2 obrigado
+
+Ana Ferreira, [2026.12.16 16:19]
+[ Foto ]
+
+Alice, [2026.12.16 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b83ddc123aa60c144fd4181064467485713577859fd3bcb54ecacc81cdb25d12.png)
+[Contexto 2](../../assets/originals/979ae1608402125f011599bd82603d3460de369e7ec572edeac836777e254621.png)
+[Contexto 3](../../assets/originals/8e0053ebb96b1482d17cd0c1e6c7c65da34798f114585a6467ff6afcafe58ba1.png)
+[Contexto 4](../../assets/originals/81f118d2c4ce9642de5d793fd3b90b82ff175f09c8913865bac19bf9ce0369df.png)
+[Contexto 5](../../assets/originals/f88380964e576e309a55a0259f39206d2bbd9995f6075228c23c4f6209b06234.png)
+[Contexto 6](../../assets/originals/584d4de04626c1098c3383d267b178ebd6ccf75587ba37efb75db0c0b42d1e18.png)
+[Contexto 7](../../assets/originals/068adfa51747ce1a1b8043d81696d5262d7f0893ff4156f924dabc60419803cf.png)
+[Contexto 8](../../assets/originals/241112f3c59b7bf103392286d715a4d018c594d35031df726023a5ff43588bae.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/e5cbc355aa433b3d7e4da64ff92b9910bc6f928eec90e7a3540727584bd74c21.png)
+
+```text
+Iulian ghet, [2026.12.16 16:18]
+[ Foto ]
+
+Simoes1974, [2026.12.16 16:18]
+[ Foto ]
+
+Santos, [2026.12.16 16:18]
+1.25
+
+Sousa, [2026.12.16 16:18]
+1.24
+
+nobregasimoes, [2026.12.16 16:18]
+0,83€ 🙏🏼
+
+Dayanne H Silva, [2026.12.16 16:18]
+Obrigada pela reunião !
+
+Ana, [2026.12.16 16:18]
+0.34 obrigado 🙏
+
+Jessica, [2026.12.16 16:18]
+0,69
+
+djalo1, [2026.12.16 16:18]
+Obrigado 🙏🙏
+
+Denis Cabral, [2026.12.16 16:19]
+🤑🎉🥳 0,57🤑🎉
+Obrigado‼️🙏
+
+Ticiane, [2026.12.16 16:19]
+[ Foto ]
+
+Iasmin Belchior, [2026.12.16 16:19]
+1.26
+
+Miranda, [2026.12.16 16:19]
+[ Foto ]
+
+cida, [2026.12.16 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb724aa668b834db4b8650870abc451cf0d5dad21323a6cca1482827fc607d4b.png)
+[Contexto 2](../../assets/originals/b85f95a85575cb0593aeab8659ce8aaf6e621a27e9ebd620436e3241fa671e14.png)
+[Contexto 3](../../assets/originals/db05a713d4045ecdc93ff09e4752e598127d8f2845a92ce72d5bc582eb5995c1.png)
+[Contexto 4](../../assets/originals/3f89b1a4bdf26394b6c2110a7ea45eae0176a2408f87f265176c0501ec5aa2c3.png)
+[Contexto 5](../../assets/originals/bbd091a49dc0fa9efc93ac7ea9e22bcbf8697450d9430a7fff3ba6887fd2d76b.png)
+[Contexto 6](../../assets/originals/6bf3e039db2e3385a89f07ee04c07ec9adeed1384d38ea55534837de5adccf7b.png)
+[Contexto 7](../../assets/originals/9ba14363e1499b5e9ab5b6a5019d50a904cfe955c874799042f45425ff18ffa6.png)
+[Contexto 8](../../assets/originals/e5cbc355aa433b3d7e4da64ff92b9910bc6f928eec90e7a3540727584bd74c21.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/eb4082a7ac2f9f341e43cee922800f7c028c46d91766cbfdb628cebb4e91d729.png)
+
+```text
+Guilhermina, [2026.12.16 16:18]
+Obrigada
+
+henrique, [2026.12.16 16:18]
+0,22
+
+pardal, [2026.12.16 16:18]
+1.44
+
+Anabela Pires, [2026.12.16 16:18]
+0.36 obrigado 🙏
+
+maria Lourenço, [2026.12.16 16:18]
+Obrigada TIMI
+
+steve, [2026.12.16 16:18]
+0.55
+
+Sandra sousa, [2026.12.16 16:18]
+0.87- Obrigada
+
+E Neto, [2026.12.16 16:18]
+acho uma falta de respeito com as pessoas que não conseguem ver o código por causa das pessoas sem senso de empatia, deveria fechar a tela de mensagem logo k for lançado o código de resgate, só assim tds conseguem ver e receber.
+
+António Gomes, [2026.12.16 16:18]
+Grande Gustavo 💪
+
+nunes, [2026.12.16 16:18]
+Obrigado Teodoro forte abraço
+
+Mel07, [2026.12.16 16:18]
+como eu faço pra aderir os 10 usd
+
+Alice, [2026.12.16 16:18]
+[ Foto ]
+
+djalo1, [2026.12.16 16:18]
+[ Foto ]
+
+Iulian ghet, [2026.12.16 16:18]
+[ Foto ]
+
+Simoes1974, [2026.12.16 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49505ed3f259c852688724ef9e9419e14822e357f3afcbf4b4f071b0391c02ed.png)
+[Contexto 2](../../assets/originals/31618182573ff3be255d057dc94d07983ceb7afa8f0a5fa873cc673384d39eff.png)
+[Contexto 3](../../assets/originals/2fce5220b53419dab819baeb7160128bd685fd7e748834a2c3596026eebdc1c7.png)
+[Contexto 4](../../assets/originals/aa831521cd30ace32b3fc702f13eabd97f4ad56c08d6dc64bfa1b3986ebb0772.png)
+[Contexto 5](../../assets/originals/16302b5fae8d1de3238b3008de8fe3b8a1043fd4ed55948536505f99b7ff2a7a.png)
+[Contexto 6](../../assets/originals/d9a22520c5bd23797826985a3b2300ebf707bfc2122904db257b12f95c942cc4.png)
+[Contexto 7](../../assets/originals/b4bbf161711b7cc5d79058919c2436e8a3481b9e172823155f9a4fa658bfaa45.png)
+[Contexto 8](../../assets/originals/eb4082a7ac2f9f341e43cee922800f7c028c46d91766cbfdb628cebb4e91d729.png)
+
