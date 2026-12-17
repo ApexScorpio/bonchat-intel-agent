@@ -4092,3 +4092,250 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/576a577211c810f3fd1dec696e768b337dc4ffd0f18dee77ba48334cc5625056.png)
 [Contexto 8](../../assets/originals/67b3f07c68f1330235a663af899ed5d412b1644513bcdd227e952f3d95cdf745.png)
 
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/6458ab4577a7f531a6df960f1f502eb64de123dec388050233338128427e9030.png)
+
+```text
+Sílvia Diogo, [2026.12.16 19:13]
+Não estejam sempre a impor limites a vocês próprios. O mais importante é agir e persistir. Observem como os outros conseguiram alcançar os seus objetivos e pensem no que ainda podem fazer para melhorar.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Se, por enquanto, não conseguem obter estes rendimentos através do convite direto de pessoas próximas, podem alcançar o objetivo de outra forma: ajudando os membros da vossa equipa a crescer e a desenvolver-se.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Através da orientação e do apoio aos membros da tua equipa no recrutamento de novos parceiros, na formação de novos colaboradores e na melhoria dos resultados da equipa, também poderás alcançar melhores resultados no teu próprio desenvolvimento.
+
+Sílvia Diogo, [2026.12.16 19:13]
+A força de uma só pessoa é limitada, mas, quando toda a equipa trabalha em conjunto, é possível criar muito mais oportunidades.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Não te concentres apenas naquilo que podes fazer individualmente. Pensa também em como podes ajudar toda a equipa a crescer e a progredir em conjunto.
+
+Sílvia Diogo, [2026.12.16 19:13]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 19:13]
+📢 Aviso importante de reunião TIMI
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá prémios de sorte em USDT durante a reunião.
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Sílvia Diogo, [2026.12.16 19:13]
+[ Foto ]
+
+TIMI, [2026.12.16 19:14]
+[ Vídeo ]
+
+TIMI, [2026.12.16 19:14]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 19:15]
+[ Foto ]
+
+Nilza Batista, [2026.12.16 19:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd5911f84fb2be50d9d86e80fbc0ef5700055b2e1f2be2b68b203178629c84e8.png)
+[Contexto 2](../../assets/originals/282c510e126a35995bf050139502d00c0fd6c0cf72c5bf02c804cf96bf43bd97.png)
+[Contexto 3](../../assets/originals/1ea2b47a6382f86ae0f8f8180f6791cbdc2e7bbf599bf809b447132aefabd3b6.png)
+[Contexto 4](../../assets/originals/7d6c1f7e8c9ca04cbed660ca98b5d199cf2453f91460784f97f64ad4cce2f541.png)
+[Contexto 5](../../assets/originals/85bca7f5246b0126b7a4a14e6275889b93a896df9b97d0b3fa0deb0a3b38918d.png)
+[Contexto 6](../../assets/originals/e9ff210355e7c48db6a119b8d33f5b6840d59f05b75e24a42f7dad3b7799e746.png)
+[Contexto 7](../../assets/originals/3fa961e25e9a6a2c1b4c3f755b846e506305c5a046a4911b7be8011227c8b74d.png)
+[Contexto 8](../../assets/originals/6458ab4577a7f531a6df960f1f502eb64de123dec388050233338128427e9030.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/ca3f4aacf9b89cd0a974e8ba10ed8e67371cbee4a81d36e4a72fa9e80c7131eb.png)
+
+```text
+Sílvia Diogo, [2026.12.16 19:13]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 19:13]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 19:13]
+Isto significa que, em menos de meio mês, conseguiu alcançar um rendimento que muitas pessoas precisam de dois a três meses de trabalho para atingir.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Isto também nos mostra que a TIMI oferece mais oportunidades de desenvolvimento aos seus parceiros.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Para alguns parceiros com rendimentos mais elevados, 4.700 dólares podem não representar um valor significativo, podendo até considerar que esta quantia não é assim tão atrativa.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Mas, se conseguisses obter um rendimento de 2.175 dólares num único dia, como avaliarias um resultado destes?
+
+Sílvia Diogo, [2026.12.16 19:13]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 19:13]
+Um parceiro da equipa do gestor Theodore conseguiu obter um rendimento de 2.175 dólares em apenas um dia!
+
+Sílvia Diogo, [2026.12.16 19:13]
+Na realidade, na TIMI, todos os parceiros têm a oportunidade de alcançar este tipo de desenvolvimento e resultados financeiros.
+
+Sílvia Diogo, [2026.12.16 19:13]
+O mais importante é saber se estamos dispostos a tomar a iniciativa, participar ativamente e aproveitar ao máximo a plataforma e os recursos disponibilizados pela empresa.
+
+Sílvia Diogo, [2026.12.16 19:13]
+As oportunidades não pertencem apenas a uma pessoa. Desde que todos estejam dispostos a esforçar-se, cada um tem a possibilidade de alcançar melhores resultados.
+
+Sílvia Diogo, [2026.12.16 19:13]
+É possível que muitos digam: «Já convidei praticamente todas as pessoas à minha volta e, sinceramente, já nem sei quem mais posso convidar.»
+
+Sílvia Diogo, [2026.12.16 19:13]
+Mas quero dizer-vos que não devem deixar de agir só porque estão a enfrentar algumas dificuldades neste momento.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Olhem para os parceiros que conseguiram completar os desafios durante este período. Eles também começaram do zero e foram desenvolvendo as suas equipas passo a passo.
+
+Sílvia Diogo, [2026.12.16 19:13]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 19:13]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 19:13]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 19:13]
+Se eles conseguiram alcançar estes resultados, porque não havemos nós de aprender com eles, experimentar novas estratégias e continuar a superar os nossos próprios limites?
+
+Sílvia Diogo, [2026.12.16 19:13]
+Não estejam sempre a impor limites a vocês próprios. O mais importante é agir e persistir. Observem como os outros conseguiram alcançar os seus objetivos e pensem no que ainda podem fazer para melhorar.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Se, por enquanto, não conseguem obter estes rendimentos através do convite direto de pessoas próximas, podem alcançar o objetivo de outra forma: ajudando os membros da vossa equipa a crescer e a desenvolver-se.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Através da orientação e do apoio aos membros da tua equipa no recrutamento de novos parceiros, na formação de novos colaboradores e na melhoria dos resultados da equipa, também poderás alcançar melhores resultados no teu próprio desenvolvimento.
+
+Sílvia Diogo, [2026.12.16 19:13]
+A força de uma só pessoa é limitada, mas, quando toda a equipa trabalha em conjunto, é possível criar muito mais oportunidades.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Não te concentres apenas naquilo que podes fazer individualmente. Pensa também em como podes ajudar toda a equipa a crescer e a progredir em conjunto.
+
+Sílvia Diogo, [2026.12.16 19:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6458ab4577a7f531a6df960f1f502eb64de123dec388050233338128427e9030.png)
+[Contexto 2](../../assets/originals/7b568e7de7bed08947d04382885e0ee8562e638e45a4c7422b4b898e063cc505.png)
+[Contexto 3](../../assets/originals/14d2f121ca0185fc76442f7a1cf130b818e075922de9fd32ed9c2fcd65c9ee7a.png)
+[Contexto 4](../../assets/originals/a59c65f3f9fea3b603d1d9d3f05f77a2c60a98b96e7338686bec26f7653e2b60.png)
+[Contexto 5](../../assets/originals/896adda7cc4d914d24971c559a55749ca5db78aff870aa2b744a74948c6a4899.png)
+[Contexto 6](../../assets/originals/7050bb943257531e9b83903902c522c10695b52ebfc81112c8419efc3a0c3f51.png)
+[Contexto 7](../../assets/originals/9315a73e7343ed443f417a0b348bbddb242bd7effb956c214e998c474a24f441.png)
+[Contexto 8](../../assets/originals/ca3f4aacf9b89cd0a974e8ba10ed8e67371cbee4a81d36e4a72fa9e80c7131eb.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/09f68670e863087cd8331104f3e479e1eb54b2657fd2d38b20e8ad13c929522a.png)
+
+```text
+TIMI, [2026.12.16 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.16 18:49]
+🔥🔥🔥Os parceiros que tratarem da adesão à equipa presencialmente no Centro de Experiência TIMI podem ainda participar na atividade de abrir envelopes vermelhos para ganhar dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência, para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+roxana montes, [2026.12.16 19:00]
+Boa noite
+
+roxana montes, [2026.12.16 19:03]
+O código
+
+Xinha, [2026.12.16 19:03]
+[ Foto ]
+
+Ernesto Nunes, [2026.12.16 19:06]
+Boa tarde
+
+bruno silva, [2026.12.16 19:07]
+Olá boa noite
+
+Igor, [2026.12.16 19:07]
+Boa tarde
+
+roxana montes, [2026.12.16 19:07]
+Como podemos obter o código para por a moto andar
+
+Aliona, [2026.12.16 19:08]
+Ainda não saiu Rosana, mais sê coalcer coisa é nó BonChat 08
+
+Aliona, [2026.12.16 19:09]
+Desculpa Roxana escrevi rápido
+
+roxana montes, [2026.12.16 19:09]
+Obrigada ❤️
+
+Montes, [2026.12.16 19:11]
+o código?
+
+Sílvia Diogo, [2026.12.16 19:13]
+Caros parceiros, boa noite a todos!
+
+Sílvia Diogo, [2026.12.16 19:13]
+Agora, peço a todos que reflitam primeiro sobre uma questão.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Quanto tempo precisarias de trabalhar para ganhar 4.700 dólares?
+
+Sílvia Diogo, [2026.12.16 19:13]
+Uma semana, um mês, dois meses, vários meses ou até meio ano?
+
+Sílvia Diogo, [2026.12.16 19:13]
+Todos podem refletir seriamente sobre esta questão e, tendo em conta os rendimentos do vosso trabalho atual, pensar quanto tempo e esforço precisam de dedicar para conseguir juntar este montante.
+
+Sílvia Diogo, [2026.12.16 19:13]
+A maioria dos parceiros tem o seu próprio emprego e, contando apenas com os rendimentos de um trabalho normal, em condições habituais, poderá precisar de dois a três meses para ganhar 4.700 dólares.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Isto também nos permite compreender melhor a relação entre o tempo e os rendimentos, bem como o esforço que cada pessoa precisa de fazer para alcançar os seus objetivos financeiros.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Mas, na TIMI, na equipa do nosso gestor Alexey, temos um parceiro que conseguiu alcançar um rendimento de 4.700 dólares em apenas 13 dias!
+
+Sílvia Diogo, [2026.12.16 19:13]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 19:13]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 19:13]
+Isto significa que, em menos de meio mês, conseguiu alcançar um rendimento que muitas pessoas precisam de dois a três meses de trabalho para atingir.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Isto também nos mostra que a TIMI oferece mais oportunidades de desenvolvimento aos seus parceiros.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Para alguns parceiros com rendimentos mais elevados, 4.700 dólares podem não representar um valor significativo, podendo até considerar que esta quantia não é assim tão atrativa.
+
+Sílvia Diogo, [2026.12.16 19:13]
+Mas, se conseguisses obter um rendimento de 2.175 dólares num único dia, como avaliarias um resultado destes?
+
+Sílvia Diogo, [2026.12.16 19:13]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca3f4aacf9b89cd0a974e8ba10ed8e67371cbee4a81d36e4a72fa9e80c7131eb.png)
+[Contexto 2](../../assets/originals/7712da606edbd80ae9cda619bf43a6e09c13b2b36a917bbf88f415f7b8b0aa5e.png)
+[Contexto 3](../../assets/originals/7f926d683cdc84515f46581e45333e4a0f53fd5d3a560557bcfe557ed218145e.png)
+[Contexto 4](../../assets/originals/90131039282e1f8a912e430e4a98e84f6f836ccb1d3afa72690378952e952eb6.png)
+[Contexto 5](../../assets/originals/e26241bc6abb153f1539e672174eb5ef5dcf4932afa2b18e9eb188f73c7812fd.png)
+[Contexto 6](../../assets/originals/d236bf09df1c8a829503eaada8fcbdbd7a06e5e74735d2bc14e9f1eb17e1814c.png)
+[Contexto 7](../../assets/originals/23a10316a34495d78233d1eb4cb1055ffa099ca1b74a458cd083b3c8dfb7014f.png)
+[Contexto 8](../../assets/originals/09f68670e863087cd8331104f3e479e1eb54b2657fd2d38b20e8ad13c929522a.png)
+
