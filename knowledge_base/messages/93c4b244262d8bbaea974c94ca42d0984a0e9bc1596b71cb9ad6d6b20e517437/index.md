@@ -2897,3 +2897,305 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c771f5549085f3fefdb95ee84043e1776279a458de60951c39c6a3b1fb599710.png)
 [Contexto 8](../../assets/originals/069334ac7df5f0221d47cfcdaf35efe041d5b2c88bfb103448472b8fc918f3ad.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/ec55ed54aa4d55a38340ff33fa1f3a867b99a60eb6eb8dda8900f534aa459d10.png)
+
+```text
+Sandra de Sá Pereira, [2026.12.16 16:12]
+Visitar uma loja parceira. Assim veem logo o produto
+
+Renato, [2026.12.16 16:12]
+Sim
+
+Angela Sousa, [2026.12.16 16:12]
+Sim
+
+Wilson junior, [2026.12.16 16:12]
+sim
+
+Elis, [2026.12.16 16:12]
+Sim
+
+Adriano Alves, [2026.12.16 16:12]
+com certeza
+
+Sónia Leal assistente, [2026.12.16 16:12]
+Primeiro os benefícios porque aqui nas há lojas TIMI perto
+
+aldo vida boa, [2026.12.16 16:12]
+Sim
+
+Hermes, [2026.12.16 16:12]
+Depe
+
+Daniela, [2026.12.16 16:12]
+Sim
+
+Alessandra, [2026.12.16 16:12]
+sim
+
+Rogerio, [2026.12.16 16:12]
+s
+
+janaina silvino, [2026.12.16 16:12]
+Sim
+
+Fabi, [2026.12.16 16:12]
+sim
+
+nuñez, [2026.12.16 16:12]
+sim
+
+María, [2026.12.16 16:12]
+sim
+
+Thais Henrique, [2026.12.16 16:12]
+Sim
+
+Cipriano, [2026.12.16 16:12]
+Primeiro apresentar o negócio, depois às lojas
+
+Rosi Soares, [2026.12.16 16:12]
+apresento os rendimentos e levo para conhecer as lojas
+
+gigante, [2026.12.16 16:12]
+sim
+
+RenanSilva, [2026.12.16 16:12]
+sim
+
+E Neto, [2026.12.16 16:12]
+primeira timi
+
+Arliany, [2026.12.16 16:12]
+sim
+
+Samuel, [2026.12.16 16:12]
+apresentar primeiro
+
+Tiago Vila Nova, [2026.12.16 16:12]
+sim
+
+Simone Duarte, [2026.12.16 16:12]
+Sim
+
+Willian, [2026.12.16 16:12]
+sim
+
+Luiz Medeiros, [2026.12.16 16:12]
+Certamente
+
+Hermes, [2026.12.16 16:12]
+Sim
+
+Loukuras, [2026.12.16 16:12]
+sim
+
+Pinto, [2026.12.16 16:12]
+sim
+
+irina, [2026.12.16 16:12]
+Ir visitar uma loja é a melhor maneira
+
+Gabriel Freitas, [2026.12.16 16:12]
+yes
+
+Jessé, [2026.12.16 16:12]
+os dois
+
+Ana Paula, [2026.12.16 16:12]
+sim
+
+Gustavo Gomes, [2026.12.16 16:12]
+estou trabalhando seriamente nisso
+
+Sandra Rodrigues, [2026.12.16 16:12]
+Sim
+
+Fernanda, [2026.12.16 16:12]
+sim
+
+António Gomes, [2026.12.16 16:12]
+A TIMI em 1°lugar
+
+Juvenil, [2026.12.16 16:12]
+sim
+
+jhenifer, [2026.12.16 16:12]
+Sim
+
+Marcia Prietsch, [2026.12.16 16:12]
+os dois
+
+barata, [2026.12.16 16:12]
+Sim
+
+conceição Portugal, [2026.12.16 16:12]
+claro
+
+Isabel, [2026.12.16 16:12]
+Eu irei mostrar os benefícios e se quiser vamos conhecer uma loja
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/711009627d26e3b0bb624060b45b0fce19cc7f2b9baac4cac576b6a23e7a576f.png)
+[Contexto 2](../../assets/originals/9b9d8f808dde08847912c221d9f15cb5f03e9ddf5454719ab7df82119c3b8304.png)
+[Contexto 3](../../assets/originals/6f13adbb56f37e969c3503267970b3d6a3f2692a6d37d49ce28439c2391ae08b.png)
+[Contexto 4](../../assets/originals/329c3734007f03e329497a78e7d66b19fb33db3c1433f26ed8ab475afd0c030a.png)
+[Contexto 5](../../assets/originals/632ce66da5102b58e213294b27158b55cbb61584d3398c09281b37dbb9b1c7d7.png)
+[Contexto 6](../../assets/originals/d4615c78697a1b061fc67e1772ad7740977d5afdfa76374fdde0af9b1720e454.png)
+[Contexto 7](../../assets/originals/d7169eaa27f51d624a20685e781ab956b5a4e90075e67913653f168f6c44ddfe.png)
+[Contexto 8](../../assets/originals/ec55ed54aa4d55a38340ff33fa1f3a867b99a60eb6eb8dda8900f534aa459d10.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/f7d7147789ee05830e48f434973013e65ac7dbfafc9304286101851dcaa1fb30.png)
+
+```text
+Célia, [2026.12.16 16:12]
+sim
+
+Fabíola Mourão, [2026.12.16 16:12]
+Onde moramos ainda não existe loja parceira
+
+marylene, [2026.12.16 16:12]
+sim
+
+leandra, [2026.12.16 16:12]
+sim
+
+Brito, [2026.12.16 16:12]
+As lojas físicas ficam muito longe da nossa área de residência, por isso terei que falar diretamente e mostrar os resultados
+
+timiser, [2026.12.16 16:12]
+sim
+
+Ediney007, [2026.12.16 16:12]
+sim
+
+10494, [2026.12.16 16:12]
+sim
+
+Bruno, [2026.12.16 16:12]
+Sim
+
+malu, [2026.12.16 16:12]
+Sim
+
+jenny lima, [2026.12.16 16:12]
+não
+
+Max, [2026.12.16 16:12]
+no mesmo tempo
+
+Mayeuris, [2026.12.16 16:12]
+apresentar
+
+Luis, [2026.12.16 16:12]
+claro
+
+Natalya 🌺, [2026.12.16 16:12]
+Sim
+
+Nobre, [2026.12.16 16:12]
+Ao mesmo tempo
+
+Nicolas Tavares, [2026.12.16 16:12]
+Sim
+
+Scila, [2026.12.16 16:12]
+Sim
+
+Everton Aguiar, [2026.12.16 16:12]
+sempre
+
+carla, [2026.12.16 16:12]
+conserteza
+
+keliane, [2026.12.16 16:12]
+Sim
+
+faeltrader, [2026.12.16 16:12]
+Sim
+
+Mauro Moreira, [2026.12.16 16:12]
+sim
+
+Mateus, [2026.12.16 16:12]
+sim
+
+Carla Ventura, [2026.12.16 16:12]
+Sim
+
+Anabela Dias, [2026.12.16 16:12]
+sim
+
+val, [2026.12.16 16:12]
+apresentar
+
+Riquelme, [2026.12.16 16:12]
+concerteza
+
+Rita Costa, [2026.12.16 16:12]
+Sim
+
+sousa Pontes, [2026.12.16 16:12]
+Sim
+
+mariocosta, [2026.12.16 16:12]
+Sim
+
+vania reis, [2026.12.16 16:12]
+Sim
+
+jorgefig, [2026.12.16 16:12]
+sim
+
+macedo, [2026.12.16 16:12]
+sim
+
+Jesus, [2026.12.16 16:12]
+sim
+
+Sandra de Sá Pereira, [2026.12.16 16:12]
+Visitar uma loja parceira. Assim veem logo o produto
+
+Renato, [2026.12.16 16:12]
+Sim
+
+Angela Sousa, [2026.12.16 16:12]
+Sim
+
+Wilson junior, [2026.12.16 16:12]
+sim
+
+Elis, [2026.12.16 16:12]
+Sim
+
+Adriano Alves, [2026.12.16 16:12]
+com certeza
+
+Sónia Leal assistente, [2026.12.16 16:12]
+Primeiro os benefícios porque aqui nas há lojas TIMI perto
+
+aldo vida boa, [2026.12.16 16:12]
+Sim
+
+Hermes, [2026.12.16 16:12]
+Depe
+
+Daniela, [2026.12.16 16:12]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec55ed54aa4d55a38340ff33fa1f3a867b99a60eb6eb8dda8900f534aa459d10.png)
+[Contexto 2](../../assets/originals/f6ff8b52ee4132736ef2080a48712736994898b58fe7cebc5ef25559fe09f78d.png)
+[Contexto 3](../../assets/originals/14144ac421d2dfa30b165638917102bb09306e797a0dcec11a5cb3bde8a67705.png)
+[Contexto 4](../../assets/originals/a2008bdf3948d52f2bcbb5daa8a6e10844432976dc0a76b00512827935dc8fdd.png)
+[Contexto 5](../../assets/originals/a47963e50133e25a31971d566d0fe5670b88cc5b319b0a3fa115b82da375b557.png)
+[Contexto 6](../../assets/originals/8b1816626114c1e49204c368a36a7ef9d011e2c3f889803d93a8d40a5e387b43.png)
+[Contexto 7](../../assets/originals/d70d9d4b4c07a0945cd993f83fb12137b8a26bb70341bcd11fb9c3f1ca64e47c.png)
+[Contexto 8](../../assets/originals/f7d7147789ee05830e48f434973013e65ac7dbfafc9304286101851dcaa1fb30.png)
+
