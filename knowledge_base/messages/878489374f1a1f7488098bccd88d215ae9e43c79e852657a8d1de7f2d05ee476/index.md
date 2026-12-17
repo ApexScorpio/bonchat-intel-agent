@@ -4848,3 +4848,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9d97070c44b824c35b40eee984bc50fd074b0fdb7f18c7dcd2bd344533ec86d9.png)
 [Contexto 8](../../assets/originals/8d4e37a0f9301feb868ffb60669951e5f110d3d624261517e83d434ba10cec11.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/7cd088e1ff750552b3d06106eebdc10fb372dcc9ffd6b2b398ce7679a8a9604d.png)
+
+```text
+ACAC, [2026.12.16 15:06]
+O meu amigo finalmente conseguiu juntar-se ao TIMI sem problemas e tornou-se parceiro TIMI. Ele também pode usufruir de 7 dias do dispositivo T6, que rende 121 USDT por dia.
+
+TIMI, [2026.12.16 15:21]
+[ Vídeo ]
+
+TIMI, [2026.12.16 15:48]
+[ Vídeo ]
+
+Ferreira, [2026.12.16 15:49]
+Boa tarde a todos, 
+Não tenho dito nada por motivos de saúde. 
+Obrigado
+
+Miguel Dias, [2026.12.16 15:54]
+[ Arquivo : 20261216_124715.jpg ]
+
+Miguel Dias, [2026.12.16 15:54]
+[ Arquivo : 20261216_124746.jpg ]
+
+TIMI, [2026.12.16 15:58]
+[ Vídeo ]
+
+Maria, [2026.12.16 16:06]
+[ Foto ]
+
+Maria, [2026.12.16 16:07]
+Ajudei o meu colega a comprar o dispositivo T5, e ele conseguiu juntar-se ao TIMI sem problemas como parceiro. Além disso, o meu colega ainda pode usufruir do benefício de 7 dias de rendimentos do dispositivo T6.
+
+Maria, [2026.12.16 16:07]
+[ Foto ]
+
+Maria, [2026.12.16 16:08]
+Olá a todos, sou a Maria. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Yolanda Figueiredo, [2026.12.16 16:10]
+Boa tarde
+
+Yolanda Figueiredo, [2026.12.16 16:11]
+Alguém tem o código de resgate?
+
+Raiane Schlickmann, [2026.12.16 16:16]
+[ Arquivo : VID-20261216-WA0018.mp4 ]
+
+TIMI, [2026.12.16 16:19]
+[ Vídeo ]
+
+Leonardo, [2026.12.16 16:30]
+[ Foto ]
+
+Leonardo, [2026.12.16 16:30]
+Obrigado ao meu gestor, já recebi a recompensa do desafio. O meu gestor propôs-me um desafio e eu concluí-o hoje antecipadamente.
+
+Sara, [2026.12.16 16:30]
+Boa tarde. Qual é a conta que usam para as transações, é o Revolut ou kraken ou kraken pro?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d4e37a0f9301feb868ffb60669951e5f110d3d624261517e83d434ba10cec11.png)
+[Contexto 2](../../assets/originals/49d0f56ee602270c262a6903f2e853f3a3849275151550f48a9ce285956d3ce5.png)
+[Contexto 3](../../assets/originals/60bb07f27f0a2bc2fec2bfa9afc50e87d7be047779ee3c20e927273cab963fbd.png)
+[Contexto 4](../../assets/originals/87944a6da7f8f81bc61d662da75088108b0978f79b2858ddd3917a68dba4f6f8.png)
+[Contexto 5](../../assets/originals/e0267b4751328426158c4e88c3dcaf47b3ef2c696fa6923dfaafcff1d78ec2d1.png)
+[Contexto 6](../../assets/originals/011fb2213332b934a56b03a2ab8939a549253fa21374b2bff95920f268ddbead.png)
+[Contexto 7](../../assets/originals/293fbe51dc17dffd0858ec4be186f108d9cc2e4626a33263039481dd41fcba44.png)
+[Contexto 8](../../assets/originals/7cd088e1ff750552b3d06106eebdc10fb372dcc9ffd6b2b398ce7679a8a9604d.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/4e462a84cb18007eac41e6e992380347d34703be08062eccb7d439ab0eab1a90.png)
+
+```text
+Joao Ursu, [2026.12.16 13:59]
+[ Foto ]
+
+Lana, [2026.12.16 13:59]
+[ Arquivo : IMG_2839.PNG ]
+
+TIMI, [2026.12.16 14:06]
+[ Vídeo ]
+
+TIMI, [2026.12.16 14:23]
+[ Vídeo ]
+
+TIMI, [2026.12.16 14:34]
+[ Vídeo ]
+
+SiriusBar, [2026.12.16 14:51]
+[ Foto ]
+
+ACAC, [2026.12.16 15:01]
+[ Foto ]
+
+ACAC, [2026.12.16 15:03]
+Olá a todos, sou a ACAC. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+ACAC, [2026.12.16 15:05]
+[ Foto ]
+
+ACAC, [2026.12.16 15:06]
+O meu amigo finalmente conseguiu juntar-se ao TIMI sem problemas e tornou-se parceiro TIMI. Ele também pode usufruir de 7 dias do dispositivo T6, que rende 121 USDT por dia.
+
+TIMI, [2026.12.16 15:21]
+[ Vídeo ]
+
+TIMI, [2026.12.16 15:48]
+[ Vídeo ]
+
+Ferreira, [2026.12.16 15:49]
+Boa tarde a todos, 
+Não tenho dito nada por motivos de saúde. 
+Obrigado
+
+Miguel Dias, [2026.12.16 15:54]
+[ Arquivo : 20261216_124715.jpg ]
+
+Miguel Dias, [2026.12.16 15:54]
+[ Arquivo : 20261216_124746.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7cd088e1ff750552b3d06106eebdc10fb372dcc9ffd6b2b398ce7679a8a9604d.png)
+[Contexto 2](../../assets/originals/e524c0e030852bd3de9b1d175d91d50931ce0862240408b06219d8912c6c6e50.png)
+[Contexto 3](../../assets/originals/dfd224c13d98a19ff05d43fa749223cbeb3d64c1ac7a1f59be0cc0f9f0844fb9.png)
+[Contexto 4](../../assets/originals/ed0e826cdc698666d0d0fd5c86dca4683c7ef79de50bbfd6dcf959d2cfe2b548.png)
+[Contexto 5](../../assets/originals/c2390ed16d44db1fb2f1bcb9399fa114fe3459ba2834813865ddd3d1f9497a3f.png)
+[Contexto 6](../../assets/originals/c969f1b29034ca8e647ef7e715fdb33346ce2b46c081b8981a524c0b81ebac0e.png)
+[Contexto 7](../../assets/originals/b81b5ed468f5e3e3b2af34150f1a82e8bffc65e8e1c1e50d43e285ac29b16bf3.png)
+[Contexto 8](../../assets/originals/4e462a84cb18007eac41e6e992380347d34703be08062eccb7d439ab0eab1a90.png)
+
