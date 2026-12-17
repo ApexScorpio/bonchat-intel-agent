@@ -4057,3 +4057,269 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0a1bf476cb288ba6d893208c9898b92e5e6c8e48244338a5df5ff72db5fbb2ed.png)
 [Contexto 8](../../assets/originals/d818bae54ed144b6da9ba0bbb3dda90a6635e4fd022ee4afa226a8fa3eba9b79.png)
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/988727376b173302f97fc6961526904f95433ecb696f7b7870087092fa70c9aa.png)
+
+```text
+Ruben Silva, [2026.12.16 16:05]
+Afirmativo
+
+Anabela Pires, [2026.12.16 16:05]
+Sim
+
+Azorianguy, [2026.12.16 16:05]
+sim
+
+Meire, [2026.12.16 16:05]
+e vantajoso
+
+Mariana, [2026.12.16 16:05]
+sim
+
+jbezerra, [2026.12.16 16:05]
+sim
+
+Silvio, [2026.12.16 16:05]
+consigo...
+
+Jessica, [2026.12.16 16:05]
+Sim
+
+Márcio Santos, [2026.12.16 16:05]
+sim
+
+Fernanda, [2026.12.16 16:05]
+sim
+
+Lavres, [2026.12.16 16:05]
+sim
+
+Nayane, [2026.12.16 16:05]
+Entendido
+
+Greice, [2026.12.16 16:05]
+sim
+
+henrique, [2026.12.16 16:05]
+Sim
+
+E Neto, [2026.12.16 16:05]
+sim
+
+TIMI, [2026.12.16 16:05]
+Lembram-se do conteúdo da reunião de 2 de dezembro entre o diretor-geral Jonathan e todos vós?
+
+TIMI, [2026.12.16 16:05]
+[ Foto ]
+
+TIMI, [2026.12.16 16:05]
+O que a TIMI pretende construir no futuro não são apenas lojas parceiras individuais, mas sim uma aliança comercial completa de cooperação.
+
+TIMI, [2026.12.16 16:06]
+Se os restaurantes, cafés, salões de beleza, barbearias e lojas de retalho de uma rua estabelecerem cooperação com a TIMI, então teremos a oportunidade de criar uma rua comercial de cooperação pertencente à TIMI. Por isso, esperamos que todos estejam atentos aos recursos de comerciantes à sua volta.
+
+TIMI, [2026.12.16 16:06]
+O diretor-geral Jonathan manifesta a sua sinceridade pessoal: se algum parceiro conseguir, na sua própria cidade, negociar com sucesso uma rua comercial deste tipo e levar mais de 50 lojas a estabelecer cooperação com a TIMI, eu dou uma recompensa extra pessoal de 6000 dólares!
+
+TIMI, [2026.12.16 16:06]
+Por isso, vamos fazer as contas: encontrar uma loja parceira permite receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.16 16:07]
+100x50=5000USDT；
+5000USDT+6000USDT=11000USDT；
+11000-25%=8250 USDT
+8250USDT=7600 EUR
+
+TIMI, [2026.12.16 16:07]
+Então surge a questão: em Portugal, talvez ainda seja fácil ganhar 7600 EUR, mas já pensaram numa coisa? Mesmo que atualmente recebam um salário de 1000 EUR por mês, quanto dinheiro conseguem poupar para irem de férias ou viajar?
+
+Dias, [2026.12.16 16:07]
+0
+
+Braz, [2026.12.16 16:07]
+0
+
+figueira, [2026.12.16 16:07]
+nada
+
+Anabela Pires, [2026.12.16 16:07]
+Nada
+
+steve, [2026.12.16 16:07]
+0
+
+Claudinho, [2026.12.16 16:07]
+Difícil
+
+Vieira, [2026.12.16 16:07]
+0
+
+Sónia Leal assistente, [2026.12.16 16:07]
+Nada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d818bae54ed144b6da9ba0bbb3dda90a6635e4fd022ee4afa226a8fa3eba9b79.png)
+[Contexto 2](../../assets/originals/6feb67d1834b3aa20fdc63875f7dbb41ee8789f1e744e11566ac76b479b7a99d.png)
+[Contexto 3](../../assets/originals/8c2455231c4cac99681ce1280a7e8362db1d2d48bbc403455dc945723f0b6624.png)
+[Contexto 4](../../assets/originals/a483c21c287381b8073e71bccf188609cfdfe0aeadce2004613f842b99f5a9c6.png)
+[Contexto 5](../../assets/originals/0b1b95104c6c8633c02c3303252ec6c9682f41473b000a725b33f157fb5ec834.png)
+[Contexto 6](../../assets/originals/e4c16c7171c25ea32d9736328253c81d844f5c46cf9986494e84579e67279d0f.png)
+[Contexto 7](../../assets/originals/a9983633bb7435af68d8e41bd145b701dea649e0ed2bf8a9b2aafa6f4995b242.png)
+[Contexto 8](../../assets/originals/988727376b173302f97fc6961526904f95433ecb696f7b7870087092fa70c9aa.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/13df4a0a3d82980084e595b694f795b6b9c4ac5eab3ced944162ffb4a89810de.png)
+
+```text
+nuñez, [2026.12.16 16:05]
+sim
+
+marylene, [2026.12.16 16:05]
+sim
+
+Nini, [2026.12.16 16:05]
+sim
+
+Helana, [2026.12.16 16:05]
+sim
+
+Wilson, [2026.12.16 16:05]
+Sim
+
+Sónia Leal assistente, [2026.12.16 16:05]
+Sim
+
+Aspr, [2026.12.16 16:05]
+sim
+
+deise, [2026.12.16 16:05]
+Sim
+
+Ana, [2026.12.16 16:05]
+sim
+
+CordeiroElizeu, [2026.12.16 16:05]
+sim
+
+Ana Cunha, [2026.12.16 16:05]
+sim
+
+10494, [2026.12.16 16:05]
+sim
+
+Raposo, [2026.12.16 16:05]
+sim
+
+Célia, [2026.12.16 16:05]
+sim
+
+Laura, [2026.12.16 16:05]
+sim
+
+Solanje, [2026.12.16 16:05]
+Sim
+
+Carla Ventura, [2026.12.16 16:05]
+Sim
+
+Mayeuris, [2026.12.16 16:05]
+perfeito
+
+Dangelo, [2026.12.16 16:05]
+sim
+
+Meire, [2026.12.16 16:05]
+sim
+
+Selma Paz, [2026.12.16 16:05]
+Sim entendo
+
+Vieira, [2026.12.16 16:05]
+sim
+
+Angela Sousa, [2026.12.16 16:05]
+Sim
+
+Guilherme, [2026.12.16 16:05]
+Sim
+
+Mel07, [2026.12.16 16:05]
+sim
+
+Carlos, [2026.12.16 16:05]
+sim
+
+Gil Guimarães, [2026.12.16 16:05]
+Verdade
+
+Leonardo, [2026.12.16 16:05]
+sim
+
+Ludovino, [2026.12.16 16:05]
+Completamente
+
+Marilda, [2026.12.16 16:05]
+consegui
+
+ANGELINA GOMEZ, [2026.12.16 16:05]
+Sim
+
+Lucília, [2026.12.16 16:05]
+👍
+
+Emy, [2026.12.16 16:05]
+Sim
+
+erick, [2026.12.16 16:05]
+Sim
+
+MJ Pires, [2026.12.16 16:05]
+sim
+
+figueira, [2026.12.16 16:05]
+sim
+
+Ruben Silva, [2026.12.16 16:05]
+Afirmativo
+
+Anabela Pires, [2026.12.16 16:05]
+Sim
+
+Azorianguy, [2026.12.16 16:05]
+sim
+
+Meire, [2026.12.16 16:05]
+e vantajoso
+
+Mariana, [2026.12.16 16:05]
+sim
+
+jbezerra, [2026.12.16 16:05]
+sim
+
+Silvio, [2026.12.16 16:05]
+consigo...
+
+Jessica, [2026.12.16 16:05]
+Sim
+
+Márcio Santos, [2026.12.16 16:05]
+sim
+
+Fernanda, [2026.12.16 16:05]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/449a5b7ae635a757ed1bf2985ea41bcdfbed5889512123117f08253ec95a02be.png)
+[Contexto 2](../../assets/originals/932a1d6213e7dc67d8b2ddee6c24ee621003cd57653d7a064a19ab5ab353a508.png)
+[Contexto 3](../../assets/originals/ee73fc6f2ee2a3b39bcfee73b5e730cfa7728767531e1bd1ed10ebdfc0048dd8.png)
+[Contexto 4](../../assets/originals/6b71a69b37f803cc155a383a4dc3c734504409bdb3594640c889aaf1a498bbfa.png)
+[Contexto 5](../../assets/originals/a1db256985635308e3638509adc9b4509015b9e1f14c9736a382eeb78ebc06f7.png)
+[Contexto 6](../../assets/originals/ac216fe159765d3cb601a05939718382af065fe2135d0e1624138ab6e5d0a47c.png)
+[Contexto 7](../../assets/originals/f33e06c5ba1f0341417ef1cd64317b63547432dad7790092fe9e48a04b4716fa.png)
+[Contexto 8](../../assets/originals/13df4a0a3d82980084e595b694f795b6b9c4ac5eab3ced944162ffb4a89810de.png)
+
