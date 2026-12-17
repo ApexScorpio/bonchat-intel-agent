@@ -264,3 +264,154 @@ Prémio Anual de Melhor Líder do MALL: 1000 (30 pessoas)
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/1b0313f00af8e74ebd0e24e29829d93cda7d81032b3755ebd5fea6fdd96e6140.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/84bf683bef70cc80a8fa778c2795efab9cb579df5c859c297bd57d7d65ec6d6a.png)
+
+```text
+TIMI-Jonathan, [2026.12.16 20:17]
+Além disso, vi também que alguns parceiros de equipas de excelência lançaram já proativamente um desafio automóvel ao seu gestor, e o desafio encontra-se atualmente em curso!
+
+Aguardo com grande expectativa ver-vos concluir o desafio com êxito e conquistar o vosso próprio automóvel!
+
+TIMI-Jonathan, [2026.12.16 20:17]
+O que eu realmente espero que todos vejam não é apenas um telemóvel nem apenas um número de rendimento, mas sim a atitude de quererem aprender proativamente, definir objetivos e passarem à ação.
+
+TIMI-Jonathan, [2026.12.16 20:17]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.16 20:17]
+Vejam novamente estes três passos. São os que partilhámos anteriormente. Esperamos que todos, tendo em conta a vossa situação real, contactem proativamente o gestor para conhecer os requisitos específicos e definam um plano adequado a vocês próprios.
+
+TIMI-Jonathan, [2026.12.16 20:18]
+Se já atingiu o objetivo, esperamos que continue a esforçar-se, rumo ao próximo objetivo de rendimento, e que partilhe a sua experiência com os membros da equipa, para que eles também atinjam este nível de rendimento.
+
+TIMI-Jonathan, [2026.12.16 20:18]
+Se ainda não atingiu o objetivo de 2500 euros por mês, contacte proativamente o seu gestor ou superior para saber que condições lhe faltam e defina um plano de desenvolvimento adequado a si próprio.
+
+TIMI-Jonathan, [2026.12.16 20:19]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.16 20:19]
+Especialmente agora, a empresa está a realizar a campanha de benefícios de fim de ano. Podem aproveitar esta oportunidade para conhecer as novidades de desenvolvimento e ver que benefícios podem obter.
+
+TIMI-Jonathan, [2026.12.16 20:19]
+Espero que no futuro possa ver frequentemente todos a partilhar no grupo crescimentos e resultados reais. Ao ver-vos a progredir continuamente, também ficarei sinceramente feliz por todos!
+
+TIMI-Jonathan, [2026.12.16 20:21]
+A seguir, gostaria de partilhar convosco uma boa notícia, algo que todos têm vindo a aguardar com expectativa — as recompensas de fim de ano da TIMI de 2026!
+
+TIMI-Jonathan, [2026.12.16 20:22]
+Faltam cerca de 15 dias para o fim de 2026. No final do mês, planeio realizar para todos uma reunião especial de fim de ano, para rever o desenvolvimento da TIMI ao longo deste ano e também distinguir os parceiros que se destacaram este ano e deram contributos para o mercado.
+
+TIMI-Jonathan, [2026.12.16 20:22]
+Em 2025, a TIMI acabou de entrar num novo mercado e todo o mercado ainda estava na fase inicial. Precisávamos de expandir o mercado, construir equipas, procurar parceiros e também de lançar as bases passo a passo.
+
+TIMI-Jonathan, [2026.12.16 20:22]
+Por isso, em 2025 não criámos recompensas de fim de ano específicas.
+
+TIMI-Jonathan, [2026.12.16 20:23]
+Após o desenvolvimento deste ano, a TIMI já entrou numa nova fase de desenvolvimento. Cada vez mais parceiros se juntaram, cada vez mais pessoas começaram a assumir responsabilidades de gestão de equipa, e também muitos parceiros excelentes, através do seu próprio esforço, fizeram progressos na expansão do mercado, na formação de equipas e no desenvolvimento do negócio.
+
+TIMI-Jonathan, [2026.12.16 20:23]
+Todos estes esforços, vejo-os com os meus próprios olhos, e espero que o empenho de todos possa receber o reconhecimento que merece! Por isso, este ano planeio solicitar especialmente um lote de recompensas de fim de ano, com vagas reais de recompensa, para distinguir os talentos excelentes que se destacaram este ano.
+
+TIMI-Jonathan, [2026.12.16 20:26]
+Vagas para as recompensas de fim de ano de 2026:
+Vamos realizar a avaliação anual.
+Melhor Gestor do Ano: 400000 USDT
+(número de vagas a definir)
+Prémio Anual de Melhor Proatividade: 20000 (3 pessoas)
+Prémio Anual de Melhor Equipa: 8000 (5 pessoas)
+Prémio Anual de Melhor Agente: 2000 (30 pessoas)
+Prémio Anual de Melhor Líder do MALL: 1000 (30 pessoas)
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b0313f00af8e74ebd0e24e29829d93cda7d81032b3755ebd5fea6fdd96e6140.png)
+[Contexto 2](../../assets/originals/b1d8cf7a10ab5eccebd5e9d90ccc6d7974b052ef77d71465b4718d5ece6581c5.png)
+[Contexto 3](../../assets/originals/68f5e3fb97a3efcbbf1f15edc38ef2f3aad5d47f2c97b7730461dba563b57fd7.png)
+[Contexto 4](../../assets/originals/77ccc767491879c5547e4027e8e17c54bb2bd384f104dc3d8525413c35dabe24.png)
+[Contexto 5](../../assets/originals/2574513ff74905657372d882bdc4e4b3ddaa66967fd887285ae6c17c70b6977c.png)
+[Contexto 6](../../assets/originals/0b455f7ddae554bec25ebcf8a7413572c9bd7a15abebbf09faf85ed842856364.png)
+[Contexto 7](../../assets/originals/1d0741b0012627451bcb6eed7d1e38a808a423bf4b2ca9bd92cf5a596bffb138.png)
+[Contexto 8](../../assets/originals/84bf683bef70cc80a8fa778c2795efab9cb579df5c859c297bd57d7d65ec6d6a.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/83cb4876cf95661b24b919bcabd7cb76445d7c35b6a008aef858d06b7e9eaf09.png)
+
+```text
+TIMI-Jonathan, [2026.12.16 20:11]
+No futuro, todos os parceiros novos e antigos podem estar mais atentos ao MALL. Sempre que houver algum benefício, o administrador do MALL irá anunciá-lo imediatamente. Podem ficar atentos e comprar logo, para criar mais oportunidades de rendimento para vocês próprios!
+
+TIMI-Jonathan, [2026.12.16 20:11]
+Todos devem lembrar-se: a TIMI MALL é um benefício que a empresa oferece aos parceiros oficiais; quem ainda não é parceiro oficial não tem oportunidade de participar.
+
+TIMI-Jonathan, [2026.12.16 20:12]
+Na última reunião, partilhei convosco como, através de três passos, podemos trabalhar rumo ao objetivo de um rendimento mensal superior a 2500 euros.
+
+TIMI-Jonathan, [2026.12.16 20:12]
+Depois da reunião, muitos parceiros excelentes contactaram proativamente os seus gestores e, de acordo com o plano de desenvolvimento definido para a equipa, implementaram os objetivos passo a passo e também alcançaram o sucesso.
+
+TIMI-Jonathan, [2026.12.16 20:12]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.16 20:12]
+O Joaquim, de Portimão, com a orientação e o apoio do seu superior Mikael, desenvolveu com sucesso 5 membros num só dia, recebeu a recompensa total de SS Elite de 2 175 USDT e foi promovido com sucesso a agente de nível 1!
+
+TIMI-Jonathan, [2026.12.16 20:13]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.16 20:13]
+A Claudilene, de Vila Nova de Gaia, candidatou-se proativamente a um objetivo de desafio de sete dias e concluiu-o com sucesso, ganhando um iPhone 18 novo como recompensa pessoal do gestor.
+
+TIMI-Jonathan, [2026.12.16 20:13]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.16 20:13]
+A parceira Sharon, do Brasil, em apenas um mês, fez a equipa crescer de 5 para 40 pessoas, foi promovida com sucesso a agente de nível 3 e recebeu a recompensa de um iPhone 18 da Apple!
+
+TIMI-Jonathan, [2026.12.16 20:14]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.16 20:14]
+🔥 Este parceiro, com dois meses na TIMI, obteve 2200 USDT de rendimento num só dia.
+
+TIMI-Jonathan, [2026.12.16 20:14]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.16 20:14]
+Este parceiro juntou-se à empresa TIMI e, num só dia, alcançou um rendimento de 2330 USDT.
+
+TIMI-Jonathan, [2026.12.16 20:14]
+Podem ver estes vídeos. Há ainda muitos casos de parceiros excelentes que não vou mostrar um a um; basta que todos estejam atentos ao grupo no dia a dia para verem o seu crescimento e as suas partilhas.
+
+TIMI-Jonathan, [2026.12.16 20:15]
+Nestes casos, alguns parceiros, através do estudo e da execução contínuos, atingiram em relativamente pouco tempo o objetivo de 2500 euros ou até mais de rendimento; outros parceiros lançaram proativamente desafios pessoais aos seus gestores e, com ações concretas, concluíram o desafio e ganharam as recompensas que lhes pertencem — um iPhone 18 ou recompensas em USDT!
+
+TIMI-Jonathan, [2026.12.16 20:17]
+Além disso, vi também que alguns parceiros de equipas de excelência lançaram já proativamente um desafio automóvel ao seu gestor, e o desafio encontra-se atualmente em curso!
+
+Aguardo com grande expectativa ver-vos concluir o desafio com êxito e conquistar o vosso próprio automóvel!
+
+TIMI-Jonathan, [2026.12.16 20:17]
+O que eu realmente espero que todos vejam não é apenas um telemóvel nem apenas um número de rendimento, mas sim a atitude de quererem aprender proativamente, definir objetivos e passarem à ação.
+
+TIMI-Jonathan, [2026.12.16 20:17]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.16 20:17]
+Vejam novamente estes três passos. São os que partilhámos anteriormente. Esperamos que todos, tendo em conta a vossa situação real, contactem proativamente o gestor para conhecer os requisitos específicos e definam um plano adequado a vocês próprios.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/84bf683bef70cc80a8fa778c2795efab9cb579df5c859c297bd57d7d65ec6d6a.png)
+[Contexto 2](../../assets/originals/63c7e58cbcb5a5d67908a81a6ab284304ab44aafec4092f0c1d1c1651e695920.png)
+[Contexto 3](../../assets/originals/7b311342e046913978c541df426bb1e6ae1e7322429ed1547caf554c6c7eab03.png)
+[Contexto 4](../../assets/originals/763e6035b5e624ce93186ecbb76527178c8db631f3f17ce6a231c7313592e0a6.png)
+[Contexto 5](../../assets/originals/7d8fbe1e08655cbfb1650a672c6c2a3580b47698bb4426345ceb417264871b79.png)
+[Contexto 6](../../assets/originals/a3567dd323e5194afb91c5821c285c8d8952d594d00413f55743a43de4c0fd95.png)
+[Contexto 7](../../assets/originals/4a3b46312cacbf47d4a6282fc3051af8ee273ea9e3917ec254e5cf5feb004d60.png)
+[Contexto 8](../../assets/originals/83cb4876cf95661b24b919bcabd7cb76445d7c35b6a008aef858d06b7e9eaf09.png)
+
