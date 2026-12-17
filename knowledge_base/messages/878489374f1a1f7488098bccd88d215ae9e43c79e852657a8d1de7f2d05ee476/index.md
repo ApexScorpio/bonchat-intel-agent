@@ -914,3 +914,202 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7ed02e63e7fd2a5569b15027277ba787f8dcb0025f9d30afda466663aa76efe9.png)
 [Contexto 8](../../assets/originals/18a06419ef93b92989e4fd4e0dbdff836ebd97d5133d2349206b9c9cd3f8d43a.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/bfe3623e9c6d410843aa7d28ffe1eca6f05a09435e0e55e2f52f13e492477262.png)
+
+```text
+Marta pereira, [2026.12.16 21:01]
+ótima  reunião
+
+Denis Cabral, [2026.12.16 21:01]
+[ Foto ]
+
+Aguiar, [2026.12.16 21:01]
+Boa noite
+
+Aam, [2026.12.16 21:02]
+[ Foto ]
+
+Aam, [2026.12.16 21:02]
+Olá a todos, sou o Aam. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Alis, [2026.12.16 21:02]
+Boa noite, e bom descanso.
+
+maria quintinhas, [2026.12.16 21:02]
+[ Foto ]
+
+Marcia, [2026.12.16 21:02]
+achava que a reuniao era agora as 21h
+
+Telma Queiroz, [2026.12.16 21:02]
+Boa noite
+
+Denis Cabral, [2026.12.16 21:02]
+[ Foto ]
+
+Paula Silva, [2026.12.16 21:02]
+20h foi Jonathan
+
+Andrea Bispo, [2026.12.16 21:02]
+O sorteio é para todos parceiros?
+
+Telma Queiroz, [2026.12.16 21:03]
+Já houve a reunião hoje?
+
+lucio, [2026.12.16 21:03]
+sim foi 20h
+
+Agnalda, [2026.12.16 21:03]
+👍🏾
+
+Aliona, [2026.12.16 21:03]
+Eu também pensava que á reunião com Theodore sê é assim Boa noite á todos até amanhã
+
+Veronica, [2026.12.16 21:03]
+Já houve claro, do johnatan, correu bem!
+Então não assistiu? 🫪🫪
+
+Mónica Pinheiro, [2026.12.16 21:04]
+boa noite
+
+pedrini, [2026.12.16 21:04]
+😎
+
+Veronica, [2026.12.16 21:04]
+Pode ir ver novamente, é só passar para cima 😊😊😊
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18a06419ef93b92989e4fd4e0dbdff836ebd97d5133d2349206b9c9cd3f8d43a.png)
+[Contexto 2](../../assets/originals/46358184ebbcb9984942be0c8f2643f2aca6bff9eb98169459822574785cfab7.png)
+[Contexto 3](../../assets/originals/9ab8b84394164bd027f06897f82448e65ee37d292bffe9990762cb95663cf372.png)
+[Contexto 4](../../assets/originals/c1bfd4b052e1a0c739e943bd7eca44c45a42dc75d7a3e646278479fcaeece898.png)
+[Contexto 5](../../assets/originals/1ef7a8e3646ab02f99994776012c7a9b78dff7f13aaddbf60c3a747887aa9823.png)
+[Contexto 6](../../assets/originals/6b62546820ae467f0c762ea3e9dfa78c3677634f39b90db5910fd3885151ba45.png)
+[Contexto 7](../../assets/originals/6c8f967dbb385877d29634179c44dd01717bf873b902b35f8de1b1f15936ae06.png)
+[Contexto 8](../../assets/originals/bfe3623e9c6d410843aa7d28ffe1eca6f05a09435e0e55e2f52f13e492477262.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/7b1a71be6ccfa54de356b83980f708e8b696ed09acbb7f4fc630fcb01f0b4282.png)
+
+```text
+Maria, [2026.12.16 21:00]
+boa noite
+
+maria quintinhas, [2026.12.16 21:00]
+um bom carro quem não  gosta de por pedal a fundo
+
+Miguel, [2026.12.16 21:00]
+boa reunião hoje
+
+Ivanete, [2026.12.16 21:00]
+boa noite
+
+Zânia, [2026.12.16 21:00]
+boa noite
+
+maria quintinhas, [2026.12.16 21:00]
+🚗🚗🚗🚗
+
+Rosário Matoso, [2026.12.16 21:00]
+boa noite
+
+Theodore, [2026.12.16 21:00]
+Esta noite já não há reunião. Todos devem resumir bem a reunião do diretor-geral Jonathan e transmiti-la aos membros da equipa.
+
+Nataliya, [2026.12.16 21:00]
+sim
+
+Joana, [2026.12.16 21:00]
+presente
+
+Luiz, [2026.12.16 21:00]
+boa noite
+
+Lindsay Oliveira, [2026.12.16 21:00]
+Olá presente
+
+Rutinha, [2026.12.16 21:01]
+Boa noite
+
+Diego, [2026.12.16 21:01]
+presente
+
+Miguel Fernandes, [2026.12.16 21:01]
+Linda reunião de hoje, obrigad johnatan
+
+nunes, [2026.12.16 21:01]
+Sim
+
+monteiro dos reis, [2026.12.16 21:01]
+oi
+
+David, [2026.12.16 21:01]
+Boa noite
+
+Carlos Brandão, [2026.12.16 21:01]
+[ Foto ]
+
+micaela jimenez, [2026.12.16 21:01]
+boa noite
+
+Luciana Monteiro, [2026.12.16 21:01]
+está bem
+
+maria quintinhas, [2026.12.16 21:01]
+muito boa reunião
+
+Jorge Vieira, [2026.12.16 21:01]
+Alô estou com problemas para por a Bike a andar hoje diz falha de equipamento
+
+António Matias, [2026.12.16 21:01]
+OK
+
+João Batista, [2026.12.16 21:01]
+Gostei muito da reunião! Foi interessante conhecer os resultados alcançados por outros parceiros e perceber como o esforço e a iniciativa podem fazer a diferença. Acredito que devemos estar sempre atentos às oportunidades oferecidas pela TIMI e procurar melhorar cada vez mais. Estou motivado para continuar a aprender e alcançar novos objetivos.
+
+Marta pereira, [2026.12.16 21:01]
+ótima  reunião
+
+Denis Cabral, [2026.12.16 21:01]
+[ Foto ]
+
+Aguiar, [2026.12.16 21:01]
+Boa noite
+
+Aam, [2026.12.16 21:02]
+[ Foto ]
+
+Aam, [2026.12.16 21:02]
+Olá a todos, sou o Aam. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bfe3623e9c6d410843aa7d28ffe1eca6f05a09435e0e55e2f52f13e492477262.png)
+[Contexto 2](../../assets/originals/1a33984c98b7888e99e5d4661d063c394890fa1b530ac38f75c79d65ccbb48ba.png)
+[Contexto 3](../../assets/originals/5fa262467c92e03f2f5a9b4b46585d692aa197014432e2d11fbd774d2dddea5f.png)
+[Contexto 4](../../assets/originals/95e340c36f5eede7ebf91278da3709b6d423e129cd6c0fb25b5f972f81fc0add.png)
+[Contexto 5](../../assets/originals/5a6c3492e5ea6bbcc6be1eb917aa1f45805c5fc874c2a2bee1eeb9b40d7dbcb5.png)
+[Contexto 6](../../assets/originals/64c27dbd4c9ae6ac5262926d9cffa6cc5d72973f5a1ecea409a326900594d5c5.png)
+[Contexto 7](../../assets/originals/fb44638342ee6d15f9ca78617836febe57385cec9841772052a976e81cf513fb.png)
+[Contexto 8](../../assets/originals/7b1a71be6ccfa54de356b83980f708e8b696ed09acbb7f4fc630fcb01f0b4282.png)
+
