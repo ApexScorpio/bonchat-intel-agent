@@ -275,3 +275,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1a2f53b028cf8ea9a52c850372089a55d8b1d84dc986ce2e02504479f584dbba.png)
 [Contexto 8](../../assets/originals/6b47b98efad302a310b9d4511599e1eca2c2637c98c41af0b1b99cc5aa0f7d40.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/a7f25842b8ffc6087c44c0f339c9f9f36a727ee396f7409fdbbeceb9a3c5f8a5.png)
+
+```text
+Santiago, [2026.12.16 11:37]
+[ Foto ]
+
+Santiago, [2026.12.16 11:37]
+Bom dia, mais um levantamento com sucesso.
+
+CordeiroElizeu, [2026.12.16 11:43]
+Bom dia
+
+Ferr.:, [2026.12.16 12:29]
+Bom-dia
+
+Ludovino, [2026.12.16 13:42]
+[ Foto ]
+
+Ludovino, [2026.12.16 13:42]
+[ Foto ]
+
+Ludovino, [2026.12.16 13:42]
+Mais um levantamento com Sucesso
+
+Theodore, [2026.12.16 14:37]
+Boa tarde a todos!
+
+Recentemente, a carteira OKX tem apresentado bastantes restrições de utilização, o que tem causado inconvenientes nas transações diárias de alguns parceiros. Vimos agora solicitar recomendações de carteiras de criptomoedas mais práticas e estáveis.
+
+Partilhem as vossas experiências reais de utilização. A quem fizer uma recomendação bem-sucedida que, após verificação, seja adotada, será atribuída a recompensa correspondente!
+
+Agradecemos a participação ativa de todos!
+
+Micaela.Costa, [2026.12.16 14:41]
+por acaso a minha mãe está com problemas na utilização do saldo na Okx mas pensei que fosse um problema isolado
+
+Daisy, [2026.12.16 14:52]
+Boa tarde
+
+Daisy, [2026.12.16 14:52]
+👍
+
+Junior Almeida, [2026.12.16 15:39]
+Eu sempre uso a BINANCE a melhor e maior corretora
+
+Junior Almeida, [2026.12.16 15:39]
+Fácil de usar! Fácil de puxar para a conta e também tem cartão também!
+
+Carlos Brandão, [2026.12.16 15:46]
+Boa tarde , eu pessoalmente,  uso a Kraken
+
+Alice Poelke, [2026.12.16 15:46]
+Theodore tudo bem? Preciso que você insira no bonchat o casal de amigos meus que entraram através de mim
+
+Alice Poelke, [2026.12.16 15:47]
+934577421
+
+Miguel Dias, [2026.12.16 15:55]
+[ Arquivo : 20261216_124715.jpg ]
+
+Miguel Dias, [2026.12.16 15:55]
+[ Arquivo : 20261216_124746.jpg ]
+
+Raiane Schlickmann, [2026.12.16 16:17]
+[ Arquivo : VID-20261216-WA0018.mp4 ]
+
+Theodore, [2026.12.16 17:52]
+Todos já se avisaram uns aos outros sobre a reunião do Jonathan hoje às 20:00?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b47b98efad302a310b9d4511599e1eca2c2637c98c41af0b1b99cc5aa0f7d40.png)
+[Contexto 2](../../assets/originals/d378ce45da90185b570a9f98c7bd4d059181cb016772385e1bacff4440106664.png)
+[Contexto 3](../../assets/originals/3c3bab1cc9b2f70b8b4b00bc8a388d17da998e587d089e7cc4a728ea53b5218d.png)
+[Contexto 4](../../assets/originals/b8f452fbc5a72de0fde68f69da8efd8386c8da89105950d17ade4a1f3d5509a4.png)
+[Contexto 5](../../assets/originals/e59158c87aaaff530ee42d392a3ed15b63695db93f2e540031b6558cb323e5d4.png)
+[Contexto 6](../../assets/originals/c8f3b6752baa05953cb46d2265750ad97046b9a7ff4740b847e2ff6a6e96c744.png)
+[Contexto 7](../../assets/originals/cddad0bb37717e8bb4b68038420235fc0b1818a67e137c9dfd0f8453b0101c14.png)
+[Contexto 8](../../assets/originals/a7f25842b8ffc6087c44c0f339c9f9f36a727ee396f7409fdbbeceb9a3c5f8a5.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/38eef5a0749f7669d82ccc4ab78592c05ce994c66732a9afe062752b5f06d31f.png)
+
+```text
+Theodore, [2026.12.15 21:44]
+Formulário de Pedido de Reembolso de Despesas com Refeições de Grupo
+
+Nome do Requerente:
+Conta TIMI do Requerente:
+Data:
+Local:
+Número de Participantes no Jantar:
+Número de Novos Parceiros:
+Número de Pessoas a Aderir à Empresa:
+Objetivo do Jantar:
+Valor Estimado:
+
+Theodore, [2026.12.15 21:44]
+Quem precisar de organizar um jantar pode preencher diretamente e enviar-me. Também podem enviar o formulário aos membros da equipa.
+
+Rodrigo Carvalho, [2026.12.15 21:46]
+Já está nos grupos e todos cientes 👍🏻
+
+isaias, [2026.12.15 21:47]
+👏
+
+Theodore, [2026.12.15 22:08]
+[ Foto ]
+
+RBP, [2026.12.16 10:55]
+[ Foto ]
+
+RBP, [2026.12.16 10:56]
+Investimento feito 💪💪💪
+
+Santiago, [2026.12.16 11:37]
+[ Foto ]
+
+Santiago, [2026.12.16 11:37]
+[ Foto ]
+
+Santiago, [2026.12.16 11:37]
+Bom dia, mais um levantamento com sucesso.
+
+CordeiroElizeu, [2026.12.16 11:43]
+Bom dia
+
+Ferr.:, [2026.12.16 12:29]
+Bom-dia
+
+Ludovino, [2026.12.16 13:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7f25842b8ffc6087c44c0f339c9f9f36a727ee396f7409fdbbeceb9a3c5f8a5.png)
+[Contexto 2](../../assets/originals/2f3a27870acdc9e9c33e54fa12ae74adfb9bbecd8ef18c98858938992e3aa87b.png)
+[Contexto 3](../../assets/originals/cc54bceb45e8ade1608edeb88fd3654dd1889cffed62c6e46a02179f6e3970b6.png)
+[Contexto 4](../../assets/originals/10e67a96edf92aced040f4ca67d470d5348d267d3f32301014d89a90cff5eeaa.png)
+[Contexto 5](../../assets/originals/33963c47e6226c0a2380310c7c4fffb1cf8d49e2eba802e111cee1cb8d0a2657.png)
+[Contexto 6](../../assets/originals/d1e1feaeebd7b04c9c07e602e01d741c53e9a786fa13221d9ac355352a7b5396.png)
+[Contexto 7](../../assets/originals/4bd6cec8533700dcb8069c485afa14937f6389ba32a1cfebcb8f0f409095682b.png)
+[Contexto 8](../../assets/originals/38eef5a0749f7669d82ccc4ab78592c05ce994c66732a9afe062752b5f06d31f.png)
+
