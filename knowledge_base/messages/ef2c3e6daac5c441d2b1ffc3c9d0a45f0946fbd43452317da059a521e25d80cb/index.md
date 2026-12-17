@@ -591,3 +591,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e283976d276a83cff134834529f55da2c8a36afd09fded63688997d302847559.png)
 [Contexto 8](../../assets/originals/3ab823608f9a65e23b166c6790f429df8f6882a8a67d955c891c5ff2a7738293.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/b145af217b5af4a6da4c998bad8213a79aefd0ae95adfbcc37835e094df327fc.png)
+
+```text
+doces, [2026.12.16 10:56]
+Não te preocupes. Primeiro, 123456 é a tua palavra-passe inicial. Depois de a alterares, confirma se a alteração foi bem-sucedida. Não te preocupes, contacta o teu gestor, para ele te poder ajudar melhor.
+
+Luis, [2026.12.16 10:59]
+Bom dia
+
+doces, [2026.12.16 11:00]
+Podes primeiro fazer com que o teu amigo se torne parceiro TIMI. Só assim é que ele pode comprar os produtos do TIMI MALL. É esta a minha opinião.
+
+TIMI Mall — Administrador, [2026.12.16 11:01]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Quintino, [2026.12.16 11:05]
+[ Foto ]
+
+Quintino, [2026.12.16 11:05]
+[ Foto ]
+
+Quintino, [2026.12.16 11:05]
+Bom dia,
+Mais um pacote vencido e respetivo saque bem sucedido. 
+Obrigado Orion e TIMI MALL.
+
+Tavares, [2026.12.16 11:06]
+[ Foto ]
+
+Sara, [2026.12.16 11:14]
+Eu não esqueci a palavra a pass. tentei tudo e mudei a pass e mesmo assim não deu
+
+TIMI Mall — Administrador, [2026.12.16 11:18]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.16 11:18]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.16 11:19]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+Gabriel, [2026.12.16 11:19]
+Certo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ab823608f9a65e23b166c6790f429df8f6882a8a67d955c891c5ff2a7738293.png)
+[Contexto 2](../../assets/originals/c9dfe33cf4478ad718643484a633a3b170a99c5145150e3ebc4a972ea43d1054.png)
+[Contexto 3](../../assets/originals/d7f3474eea3f6f90949aa6352b43cbfa604803475f6ccc9b544a14f39e07c577.png)
+[Contexto 4](../../assets/originals/fc7bfaed946da36ab69290329c7c0e148472a5a853a6a3029e82d701cd92de20.png)
+[Contexto 5](../../assets/originals/97ee09f8581fd0e0ddbbfe81c57276443a85a8e52454eb5f81f2e3383b119b41.png)
+[Contexto 6](../../assets/originals/5a3458a593b2c7bb6c357776a4f1a9f20db893ff4424b2f31f4044b843689052.png)
+[Contexto 7](../../assets/originals/e87ab38a54593769869e40e4b6ebc2330732475f5c5e95ac1efd2d7d618b0bb2.png)
+[Contexto 8](../../assets/originals/b145af217b5af4a6da4c998bad8213a79aefd0ae95adfbcc37835e094df327fc.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/11fd6cd1fc883b270ad22ceee9bcefb32f24d32febc1a0f6aef85445c897822d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.15 23:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 23:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.15 23:07]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+Cão, [2026.12.16 10:24]
+por acaso as sapatilhas de ciclismo saíram da promoção?
+
+TIMI Mall — Administrador, [2026.12.16 10:26]
+Sim, terminou ontem à noite, após a última ronda de compras.
+
+Cão, [2026.12.16 10:26]
+existe possibilidade de novas promoções para esse anão ainda?
+
+Cão, [2026.12.16 10:26]
+tenho vários amigos com intenções em adquirir
+
+Cão, [2026.12.16 10:27]
+alguma outra promoção para que eu possa oferecer?
+
+doces, [2026.12.16 10:36]
+De momento ainda não sei se há alguma atividade de benefícios. Mas o que confirmo é que a atividade de benefícios de ontem dos ténis de desporto do TIMI MALL, em que cada parceiro podia comprar os produtos do TIMI MALL 3 vezes, já terminou.
+
+Cão, [2026.12.16 10:37]
+que pena
+
+Cão, [2026.12.16 10:38]
+tinha 3 companheiros que me comprariam as bikes e os tênis
+
+Cão, [2026.12.16 10:38]
+tive um problema no olho na segunda feira.
+não consegui terminar o cadastro deles.
+
+Sara, [2026.12.16 10:40]
+Bom dia. Não consigo investir na timi mall. Já mudei a password e mm assim diz que não dá. Coloquei a password normal 123456 a minha pass de registo e a pass q alterei ou seja a nova.   
+O que estou a fazer de mal? 
+Eu tentei no investimento de 200 e não deu. 
+Vai haver alguma hoje? Se sim qual? 
+Com quem posso falar para me ajudar?
+
+Gomes Sanca, [2026.12.16 10:53]
+Bom dia
+
+Jesuine, [2026.12.16 10:55]
+Se esqueceste a palavra passe podes contactar o gestor ou o assistente do TIMI Mall e vais receber ajuda
+
+doces, [2026.12.16 10:56]
+Não te preocupes. Primeiro, 123456 é a tua palavra-passe inicial. Depois de a alterares, confirma se a alteração foi bem-sucedida. Não te preocupes, contacta o teu gestor, para ele te poder ajudar melhor.
+
+Luis, [2026.12.16 10:59]
+Bom dia
+
+doces, [2026.12.16 11:00]
+Podes primeiro fazer com que o teu amigo se torne parceiro TIMI. Só assim é que ele pode comprar os produtos do TIMI MALL. É esta a minha opinião.
+
+TIMI Mall — Administrador, [2026.12.16 11:01]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Quintino, [2026.12.16 11:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b145af217b5af4a6da4c998bad8213a79aefd0ae95adfbcc37835e094df327fc.png)
+[Contexto 2](../../assets/originals/0ca0fdd5ae41250feaf641d6b020bfad5c155a7801dbc91f458b98c5c473d2ef.png)
+[Contexto 3](../../assets/originals/439ae6c2bbb1df154215dfa298dddcf558f4824d50c8d4aeb2c744aed5bc8158.png)
+[Contexto 4](../../assets/originals/5c7a1248fefa2789d3a116d94757a77ac10694e6e0247717bc05473f1a5469fd.png)
+[Contexto 5](../../assets/originals/c00ab70fc568e4e8e6fb46d5bb597b2a5b9d2038fa371e6786c125dec85e306c.png)
+[Contexto 6](../../assets/originals/d47a7abaec02e842846d7a816c27f6fa8c11ee1c0a3d5e5d8ccc64b54b20ef09.png)
+[Contexto 7](../../assets/originals/929320bfad921f0d8f16e6a1fc1e10fdb7253316ba0f3d311d989926efd60c19.png)
+[Contexto 8](../../assets/originals/11fd6cd1fc883b270ad22ceee9bcefb32f24d32febc1a0f6aef85445c897822d.png)
+
