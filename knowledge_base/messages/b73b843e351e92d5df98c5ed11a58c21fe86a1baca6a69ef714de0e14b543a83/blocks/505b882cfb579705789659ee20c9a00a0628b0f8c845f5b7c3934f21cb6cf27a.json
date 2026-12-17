@@ -1,0 +1,78 @@
+{
+  "raw_text": "TIMI, [2026.12.16 20:49]\r\n📅16/12/2026\r\n\r\n🎉O conteúdo da reunião do diretor-geral Jonathan já foi organizado. Esperamos que todos os parceiros façam o download e guardem atempadamente, e partilhem ativamente com os membros da equipa. Familiarizem-se com o conteúdo da reunião, dominem as regras e as formas de recompensa, para se ajudarem a ganhar mais recompensas! Pedimos a todos que aproveitem o tempo para estudar e passar à ação.\r\n\r\nTIMI, [2026.12.16 22:26]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.16 22:27]\r\n👏Este vídeo apresenta em detalhe a estratégia de desenvolvimento da TIMI nos cinco principais mercados em Portugal.\r\n\r\nAtravés deste vídeo, esperamos que todos possam compreender de forma mais completa a disposição de mercado e o modelo de cooperação da TIMI.\r\n\r\nPara conhecer uma plataforma, não basta olhar para o seu plano de desenvolvimento; é também necessário verificar cuidadosamente as suas qualificações de operação, as regras de rendimento e as garantias de fundos. Depois de verem, acredito que terão uma compreensão mais clara da TIMI!",
+  "raw_sha256": "c30756ad25574493e7c9c6c3daf272dea82f422201ad0df25ff20efadc416e12",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-16",
+      "time": "20:49",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-16",
+      "time": "22:26",
+      "offset": 437
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-16",
+      "time": "22:27",
+      "offset": 476
+    }
+  ],
+  "copy_method": "ctrl_c",
+  "copy_menu_context": "native_shortcut",
+  "copy_shortcut_elapsed_seconds": 0.029046099865809083,
+  "shortcut_headers": 3,
+  "shortcut_sequence": 187020,
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-NeWs",
+  "copied_at": "2026-12-17T01:11:17.420254",
+  "clipboard_owner_pid": 52208,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 4.315254400018603,
+      "frame_hash": "8a0648142eda8297aec092cf98e611c541b3ed07658687b66b86d38bcdd1f977"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.9447075999341905,
+  "elapsed_seconds": 6.549081499921158,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "47ab78016690f98a64abae557d70abd9bfe9956621dd304fce97943cb19b294e",
+    "after_sha256": "47ab78016690f98a64abae557d70abd9bfe9956621dd304fce97943cb19b294e"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "8a0648142eda8297aec092cf98e611c541b3ed07658687b66b86d38bcdd1f977",
+      "original_sha256": "046c475ab30a060afa2cf2c654547700acbcce99cab2fdf18174b99351990cbf"
+    }
+  ],
+  "frame_hash": "8a0648142eda8297aec092cf98e611c541b3ed07658687b66b86d38bcdd1f977",
+  "original_sha256": "046c475ab30a060afa2cf2c654547700acbcce99cab2fdf18174b99351990cbf",
+  "scan_key": "b73b843e351e92d5df98c5ed11a58c21fe86a1baca6a69ef714de0e14b543a83",
+  "block_id": "505b882cfb579705789659ee20c9a00a0628b0f8c845f5b7c3934f21cb6cf27a",
+  "context_images": [
+    {
+      "frame_hash": "8a0648142eda8297aec092cf98e611c541b3ed07658687b66b86d38bcdd1f977",
+      "original_sha256": "046c475ab30a060afa2cf2c654547700acbcce99cab2fdf18174b99351990cbf",
+      "image": "knowledge_base/assets/originals/046c475ab30a060afa2cf2c654547700acbcce99cab2fdf18174b99351990cbf.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/046c475ab30a060afa2cf2c654547700acbcce99cab2fdf18174b99351990cbf.png",
+  "context_image_kind": "conversation_screenshot"
+}
