@@ -3859,3 +3859,236 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/399d3c6e74fa68f52488b60e3ae571ef1718fe39fcc7ae2f006ed6253648dcf8.png)
 [Contexto 8](../../assets/originals/9ded70731717ddcffd1bfea4c66ec5c8df90867287e0648fc43b6b1693dcf508.png)
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/59e0cac20596c97381d06c1375b07f3564d1fe0e46344a3fc4efb8d12380c2a7.png)
+
+```text
+AntonioBarreto, [2026.12.16 19:26]
+Boa noite 🌙
+
+AntonioBarreto, [2026.12.16 19:26]
+Olá a todos, sou o António Barreto. Acabei de convidar 1 amigo para se juntar à TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Rosa, [2026.12.16 19:26]
+[ Foto ]
+
+Rosa, [2026.12.16 19:26]
+Olá a todos, sou a Rosa. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Raiane Schlickmann, [2026.12.16 19:26]
+experiência fui sorteada
+
+Jhonatan, [2026.12.16 19:28]
+ahh ok muito bom , meus parabéns
+
+maria quintinhas, [2026.12.16 19:36]
+A reunião começa dentro de meia hora. A reunião desta noite é extremamente importante. Todos devem avisar-se uns aos outros e avisar os membros da equipa para participarem ativamente na reunião.
+
+TIMI, [2026.12.16 19:37]
+[ Vídeo ]
+
+TIMI, [2026.12.16 19:37]
+Como alcançar um rendimento mensal de 2500 euros após se juntar à TIMI? — Partilha de crescimento pessoal e experiência do agente Fernando!
+
+Como é que o Fernando iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência pessoal, conhecer o seu processo de crescimento, as suas experiências e desafios, e obter daí novas reflexões e inspirações!
+
+Marisa, [2026.12.16 19:39]
+olá
+
+Guilherme, [2026.12.16 19:40]
+boa noite
+
+Anibel, [2026.12.16 19:40]
+Sou a Anibel. Hoje consegui recrutar 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite recebida desta vez: 405 USDT
+💵 50% de bónus de recrutamento: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121+121+121+121+121+121+121=847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+Sílvia Diogo, [2026.12.16 19:41]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 19:41]
+📢 Aviso importante de reunião TIMI
+Hora de Portugal: 16 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+Haverá prémios de sorte em USDT durante a reunião.
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Sílvia Diogo, [2026.12.16 19:41]
+Quase na hora, não se esqueçam de avisar todos para participar.👆👆👆
+
+Kelly Borges, [2026.12.16 19:42]
+boa tarde a todos
+
+bastos, [2026.12.16 19:45]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ded70731717ddcffd1bfea4c66ec5c8df90867287e0648fc43b6b1693dcf508.png)
+[Contexto 2](../../assets/originals/e097aec7eca928f3cbfceab7a02df3a1027f6b4b92b20ef9ec3d5b3e141f3327.png)
+[Contexto 3](../../assets/originals/e07e69d0c9c5dc14e0e6c0d80ac469acc69a0e16d7287f712013833ecdd273b6.png)
+[Contexto 4](../../assets/originals/75d6773f29becc50d4677cf392c393bd6302bef481045bbd1cef5d0ec0497f4a.png)
+[Contexto 5](../../assets/originals/fc18d7d6653fd246347d707e3a2fc6a0c1924eb1408574611ec1e86b134775a7.png)
+[Contexto 6](../../assets/originals/3f131d550e8db5ae1dfb03447f6e1d7c798ed320cb0aa9e41468dd267fa585cd.png)
+[Contexto 7](../../assets/originals/8dd01b13049f2dfcea9e5f38f8076d4c3f56f90d99d5435d6d0b97bb0077fb36.png)
+[Contexto 8](../../assets/originals/59e0cac20596c97381d06c1375b07f3564d1fe0e46344a3fc4efb8d12380c2a7.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/e965b4c99bd4f1aaa3a5e45a6d4ba638f336b7969663e36bc5cbb180e3a99854.png)
+
+```text
+Sílvia Diogo, [2026.12.16 19:21]
+🔥🔥🔥Os parceiros que tratarem da adesão à equipa presencialmente no Centro de Experiência TIMI podem ainda participar na atividade de abrir envelopes vermelhos para ganhar dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência, para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+Sílvia Diogo, [2026.12.16 19:21]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 19:21]
+❤️❤️❤️ A experiência pessoal partilhada por um parceiro, desde a adesão inicial, à atualização de equipamento, até à formação de uma equipa e à promoção bem-sucedida, cada passo registou o seu processo de crescimento.
+
+Recomendamos que todos vejam com atenção até ao fim, para conhecerem a sua experiência e o seu processo de crescimento, incluindo questões relacionadas com rendimento, segurança dos fundos e políticas de garantia pertinentes.
+
+Esperamos que esta partilha ajude todos a conhecer a TIMI de forma mais completa!
+
+TIMI, [2026.12.16 19:22]
+[ Vídeo ]
+
+TIMI, [2026.12.16 19:22]
+🎉🎉🎉Parabéns ao Daniel, membro da equipa do gestor James Vick, pela promoção a agente de nível 5.🎉🎉🎉
+
+Rosa, [2026.12.16 19:24]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.16 19:24]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.16 19:24]
+e a T7 vai que vai
+
+Itisuaitis, [2026.12.16 19:25]
+Reunião às 20h malta
+
+Rosa, [2026.12.16 19:25]
+A comissão de convite e a comissão extra de 50% já foram creditadas. Agradeço ao TIMI e também ao meu gestor. O meu amigo também já recebeu o dispositivo T5 para gerar rendimentos no TIMI, e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Jhonatan, [2026.12.16 19:25]
+t7 ? é possível
+
+AntonioBarreto, [2026.12.16 19:26]
+Boa noite 🌙
+
+AntonioBarreto, [2026.12.16 19:26]
+Olá a todos, sou o António Barreto. Acabei de convidar 1 amigo para se juntar à TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Rosa, [2026.12.16 19:26]
+[ Foto ]
+
+Rosa, [2026.12.16 19:26]
+Olá a todos, sou a Rosa. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/59e0cac20596c97381d06c1375b07f3564d1fe0e46344a3fc4efb8d12380c2a7.png)
+[Contexto 2](../../assets/originals/d9550d122e5ec5e1b5752ac80248d7eab4ac0fa3c4b589f1d0832df5c2b5326a.png)
+[Contexto 3](../../assets/originals/1e4b9da5b631ea2f4b15f76c5f0c4f4660f9698cd9699ba2248ecb9f4764ab96.png)
+[Contexto 4](../../assets/originals/f0f69e4e811a2aa3fa0c4a07714e23d2de8f41b7e98d250de22c5bda9897ba66.png)
+[Contexto 5](../../assets/originals/50490a175b39ca6d432b9ae22efa086a9919ad132b95e38c3579341d336f8c3f.png)
+[Contexto 6](../../assets/originals/1341844b7206c076c0eccfa1ef0eff429fc7448d8a4731e3bfc93b5e4f79f503.png)
+[Contexto 7](../../assets/originals/c1de12ffc0055a02edb6265c6370d745acbac8973fb1aecbc5ef7c0903f0bd96.png)
+[Contexto 8](../../assets/originals/e965b4c99bd4f1aaa3a5e45a6d4ba638f336b7969663e36bc5cbb180e3a99854.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/67b3f07c68f1330235a663af899ed5d412b1644513bcdd227e952f3d95cdf745.png)
+
+```text
+Sílvia Diogo, [2026.12.16 19:15]
+[ Foto ]
+
+Nilza Batista, [2026.12.16 19:15]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 19:15]
+[ Foto ]
+
+SiriusBar, [2026.12.16 19:18]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.16 19:21]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 19:21]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 19:21]
+🔥🔥🔥Os parceiros que tratarem da adesão à equipa presencialmente no Centro de Experiência TIMI podem ainda participar na atividade de abrir envelopes vermelhos para ganhar dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência, para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+Sílvia Diogo, [2026.12.16 19:21]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 19:21]
+❤️❤️❤️ A experiência pessoal partilhada por um parceiro, desde a adesão inicial, à atualização de equipamento, até à formação de uma equipa e à promoção bem-sucedida, cada passo registou o seu processo de crescimento.
+
+Recomendamos que todos vejam com atenção até ao fim, para conhecerem a sua experiência e o seu processo de crescimento, incluindo questões relacionadas com rendimento, segurança dos fundos e políticas de garantia pertinentes.
+
+Esperamos que esta partilha ajude todos a conhecer a TIMI de forma mais completa!
+
+TIMI, [2026.12.16 19:22]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e965b4c99bd4f1aaa3a5e45a6d4ba638f336b7969663e36bc5cbb180e3a99854.png)
+[Contexto 2](../../assets/originals/415ec961898151031cb893f1e74e534ecbe931b70ca5006965056c4be267db3d.png)
+[Contexto 3](../../assets/originals/741822bf660e52c8e3ed7cfa7cabce56fb877877fa0849ddee1c6e76e8b8a0ef.png)
+[Contexto 4](../../assets/originals/d5e5684bb461b562e8e4586f8edd5dda2e8fd5db75c3c32a35c3e33be5481f0c.png)
+[Contexto 5](../../assets/originals/e0ad0d618fd3e3c7b02e80b74c5824e12c031f90237baa6cf9f758422065fc8c.png)
+[Contexto 6](../../assets/originals/96a9fb929c333053bc762c4784f8a2ef6ffb2745f343108297b4260af3ce8172.png)
+[Contexto 7](../../assets/originals/576a577211c810f3fd1dec696e768b337dc4ffd0f18dee77ba48334cc5625056.png)
+[Contexto 8](../../assets/originals/67b3f07c68f1330235a663af899ed5d412b1644513bcdd227e952f3d95cdf745.png)
+
