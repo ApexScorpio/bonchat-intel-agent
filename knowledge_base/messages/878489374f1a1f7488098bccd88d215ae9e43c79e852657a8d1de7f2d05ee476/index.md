@@ -2386,3 +2386,227 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/36e1292c77b5a2890da991d375dafbca8d7a0df4ea34c0d93b11b762e4af0d99.png)
 [Contexto 8](../../assets/originals/bd06bd98af84c9ea533c81204eba6ac3e87a30d2c647817d09d378e4b8c02232.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/011c3a7ea024c739ddc5e613ab18e9114329c0fdcffe6f5ee2254191410df191.png)
+
+```text
+Nunes, [2026.12.16 20:42]
+Obrigado
+
+Prudêncio, [2026.12.16 20:42]
+[ Foto ]
+
+Isabel FN😍, [2026.12.16 20:42]
+vamos, vamos e vamos equipa Theodore.
+
+vargas, [2026.12.16 20:42]
+boa noite
+
+Pedro Tomas, [2026.12.16 20:42]
+reunião interessante
+
+Patinhas, [2026.12.16 20:42]
+excelente reunião!
+
+Nanda, [2026.12.16 20:42]
+Obrigada!
+
+Arlete, [2026.12.16 20:42]
+Obrigada
+
+Hélder, [2026.12.16 20:42]
+Top
+
+Antonio, [2026.12.16 20:42]
+Nice
+
+Gicu, [2026.12.16 20:42]
+[ Foto ]
+
+vargas, [2026.12.16 20:42]
+gostei muito da reunião
+
+Sara Santos, [2026.12.16 20:42]
+ótima reunião ,obrigado
+
+Paulo Ramalho, [2026.12.16 20:42]
+Obrigado
+
+Cido, [2026.12.16 20:42]
+ótima reunião
+
+Lucas Leal, [2026.12.16 20:42]
+💪💪
+
+Ferreira, [2026.12.16 20:42]
+Acho que ter este tipo de reconhecimento no fim do ano também é uma forma de incentivo para quem se esforça a sério.
+
+Novosel, [2026.12.16 20:42]
+obrigada
+
+Theodore, [2026.12.16 20:42]
+Todos querem receber uma recompensa de 20000 USDT?
+
+nunes, [2026.12.16 20:42]
+Reunião muito boa
+
+igor nascimento, [2026.12.16 20:42]
+Ja saiu o codigo de andar da mota ?
+
+Salomé, [2026.12.16 20:42]
+espero muito sinceramente que o prêmio 🏆 seja Teu. Será bem merecido 😃
+
+Pardal, [2026.12.16 20:42]
+Vamos a isso 👌
+
+Lenia, [2026.12.16 20:43]
+Olá a todos! 👋😊
+Sou a Lénia 🎉 consegui recrutar com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite obtida desta vez: 56 USDT
+💵 50% da recompensa de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30 + 30 + 30 = 90 USDT
+
+Obrigada 🙏❤️
+
+Bica, [2026.12.16 20:43]
+Bem. Isto está ao rubro para ar reta final.
+
+micaela jimenez, [2026.12.16 20:43]
+simmm
+
+Gicu, [2026.12.16 20:43]
+obrigado
+
+renato, [2026.12.16 20:43]
+Reunião muito interessante como sempre, muitos parabéns
+
+Lisandrodasilva, [2026.12.16 20:43]
+sim
+
+Pardal, [2026.12.16 20:43]
+sim
+
+Rosa, [2026.12.16 20:43]
+obrigada
+
+Cristiano Silva, [2026.12.16 20:43]
+sim
+
+melo, [2026.12.16 20:43]
+Um sonho 🙌
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc8695f18f8d6a739bfc10e0d86daafb29cc75a8cbee85a0c585ae9bc21e58f9.png)
+[Contexto 2](../../assets/originals/e3fcb47e426d6040aab466b071af00da299865b069d9dab04ff68a67841bc8ab.png)
+[Contexto 3](../../assets/originals/a5dc1d9ba432c735e100ed9f5e54d882c4220a6ae1eff4658e57c1ff20ba6f41.png)
+[Contexto 4](../../assets/originals/a9113149ea095e151897fed8577bdab09491a7ed10713cbcde048213b1b398e6.png)
+[Contexto 5](../../assets/originals/2ca4bc5b0ba912a93f523986751a6f025f9798bfa8cb0da50aa7612491c88fb8.png)
+[Contexto 6](../../assets/originals/ca3a0ac2c636555e7bbe9326de8046efd4f7a61e0d890311deda22b3a4c8172f.png)
+[Contexto 7](../../assets/originals/ec1d25da9bd98765041c48c97a6597bff0277a3d485470ad5d371a17ee82147f.png)
+[Contexto 8](../../assets/originals/011c3a7ea024c739ddc5e613ab18e9114329c0fdcffe6f5ee2254191410df191.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/f3feb0762d4f28a1ab9e6ac93dc07669837868cc02144ef12d703da8bf7231b1.png)
+
+```text
+Prudêncio, [2026.12.16 20:41]
+[ Foto ]
+
+Fernandes, [2026.12.16 20:41]
+Obrigada
+
+Alexandra Salvador, [2026.12.16 20:42]
+reunião muito produtiva, obrigado Theodore
+
+Irailde, [2026.12.16 20:42]
+ótima reunião e vamos a luta.
+
+Miguel, [2026.12.16 20:42]
+Obrigado
+
+nunes, [2026.12.16 20:42]
+Estamos juntos
+
+maria quintinhas, [2026.12.16 20:42]
+😎
+
+Nuno Soares, [2026.12.16 20:42]
+é na luta
+
+Elena Marjineanu, [2026.12.16 20:42]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.16 20:42]
+obrigado ☺️
+
+NunoF, [2026.12.16 20:42]
+👍🏻
+
+Ferr.:, [2026.12.16 20:42]
+Top
+
+Prudêncio, [2026.12.16 20:42]
+excelente mesmo reunião
+
+Elena Marjineanu, [2026.12.16 20:42]
+obrigada
+
+carla, [2026.12.16 20:42]
+Obrigada
+
+melo, [2026.12.16 20:42]
+Juntos somos mais fortes 👊
+
+Angela Sousa, [2026.12.16 20:42]
+Ótima reunião
+
+Ferr.:, [2026.12.16 20:42]
+Forte
+
+isaias, [2026.12.16 20:42]
+[ Foto ]
+
+Nanda, [2026.12.16 20:42]
+Top
+
+David, [2026.12.16 20:42]
+obrigado
+
+Nunes, [2026.12.16 20:42]
+Obrigado
+
+Prudêncio, [2026.12.16 20:42]
+[ Foto ]
+
+Isabel FN😍, [2026.12.16 20:42]
+vamos, vamos e vamos equipa Theodore.
+
+vargas, [2026.12.16 20:42]
+boa noite
+
+Pedro Tomas, [2026.12.16 20:42]
+reunião interessante
+
+Patinhas, [2026.12.16 20:42]
+excelente reunião!
+
+Nanda, [2026.12.16 20:42]
+Obrigada!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/011c3a7ea024c739ddc5e613ab18e9114329c0fdcffe6f5ee2254191410df191.png)
+[Contexto 2](../../assets/originals/38fe2d5dfb86db0570a89af54093176acec775ef20f53baa93fbfaa8e1e64172.png)
+[Contexto 3](../../assets/originals/449b52fb25cf5c2199e7f7eda8722ee7c409dec787f572e59fdec23491ccd960.png)
+[Contexto 4](../../assets/originals/f60c344ce6ab7e24383a05f4bed99eeaa5d0481a1043f87dbf0deabf7dacd849.png)
+[Contexto 5](../../assets/originals/1a0f962d787ceb38ae6ed0b1ad86b8495ea76068a434765ce7927bb1b5c8dfa4.png)
+[Contexto 6](../../assets/originals/94f01f3461c4cb4795165f562cd0b65aed7f0b72a0748bc80d42d535d960bff5.png)
+[Contexto 7](../../assets/originals/a3db537066a36664c4b86dc9cee7308dc78f20a987cb2afc7d5c9b33044b01b9.png)
+[Contexto 8](../../assets/originals/f3feb0762d4f28a1ab9e6ac93dc07669837868cc02144ef12d703da8bf7231b1.png)
+
