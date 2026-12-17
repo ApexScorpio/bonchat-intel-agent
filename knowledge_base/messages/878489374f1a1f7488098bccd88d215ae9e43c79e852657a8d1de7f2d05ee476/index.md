@@ -6070,3 +6070,275 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/152d7c0313806a134363118e52293e9e1fdec631781c84b7800f984dae7dd528.png)
 [Contexto 8](../../assets/originals/0d6c8a7a559b35db0c39be67b6107e4ed5270d7dd49b81c88632bb36dfcdc0d7.png)
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/1982203f80da9525f376ec008ac4853dca9ddf0d4f135b9a01294f118127b320.png)
+
+```text
+Marta, [2026.12.16 10:41]
+Olá a todos, sou a Marta. Acabei de convidar 1 amigo, o Inácio, para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Inácio, [2026.12.16 10:43]
+[ Foto ]
+
+Inácio, [2026.12.16 10:44]
+Agradeço à pessoa que me convidou por me ter ajudado a comprar o dispositivo T5, o que me permitiu juntar-me ao TIMI com sucesso e tornar-me parceiro TIMI. Pessoal, vejam: posso usufruir do dispositivo T6 durante 7 dias, e o T6 rende 121 USDT por dia. 😊👏👏👏
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 10:46]
+Meus parabéns
+
+Sandra de Sá Pereira, [2026.12.16 10:46]
+Parabéns
+
+FabioPires, [2026.12.16 10:50]
+Bom dia
+
+Cristiana, [2026.12.16 10:59]
+[ Foto ]
+
+Cristiana, [2026.12.16 10:59]
+Hoje comprei o dispositivo T4 para 2 amigos.
+
+Recompensa de recrutamento: 195 USDT 195 USDT
+Recompensa de 50%: 97,5 USDT 97,5 USDT
+Recompensa de promoção: 80 USDT
+Recompensa de 50% SS Elite: 500 USDT
+
+Eu obtive um total acumulado de: 1165 USDT
+
+Os meus amigos obtiveram 5 dias de direito de utilização do T5: 63x5=315 USDT
+
+Agradeço ao meu gestor e também à empresa TIMI!
+
+Alex Arrais, [2026.12.16 11:00]
+Boom Diaa !
+
+Ailine, [2026.12.16 11:02]
+bom dia
+
+Juninho, [2026.12.16 11:03]
+bom dia
+
+TIMI, [2026.12.16 11:03]
+[ Vídeo ]
+
+catia maia, [2026.12.16 11:04]
+bom dia
+
+TIMI, [2026.12.16 11:05]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:05]
+A agente Branca partilha que, após se juntar à TIMI, o seu rendimento mensal ultrapassa os 3480 USDT.
+
+Podem verificar através do vídeo de partilha dela se isso vos pode ajudar.
+
+Fonseca, [2026.12.16 11:05]
+bom dia a todos amigos
+
+TIMI, [2026.12.16 11:05]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:05]
+A agente Vanessa partilha como obter um rendimento mensal de 2500 EUR ao juntar-se à TIMI. Depois de ver o vídeo da partilha dela, acredito que todos poderão ter novas ideias e novas perspetivas.
+
+onesimo maia, [2026.12.16 11:06]
+bom dia amigos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d6c8a7a559b35db0c39be67b6107e4ed5270d7dd49b81c88632bb36dfcdc0d7.png)
+[Contexto 2](../../assets/originals/394e01c1b444553d13481dfae6ee2d1b3f68bc300525a1cca5d279ccfafe9251.png)
+[Contexto 3](../../assets/originals/b2fa4d718a2169cfe1338a92e0620a53f856775618e0a64500f55c07e74eb308.png)
+[Contexto 4](../../assets/originals/68d115b447cb510dc6c20f321a2a03d0929ee1610d1a58eb85dffcddd76b4c34.png)
+[Contexto 5](../../assets/originals/cb6637da23e8c81d25c8dceae9e7ed33cd4d784151e899b6d003bf04d251fa4d.png)
+[Contexto 6](../../assets/originals/4f1bc40a8b4bcba46bc9a73d00f582805c215f557acf1345c98f01f0f445e076.png)
+[Contexto 7](../../assets/originals/6766e41792b7aa1137d90086e0a0e2cdb07f3bbb2193b241e2b4880513b37ac3.png)
+[Contexto 8](../../assets/originals/1982203f80da9525f376ec008ac4853dca9ddf0d4f135b9a01294f118127b320.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/e395ca200c766957f4db9c20664d275fcd7adcb50099aded8ba22be0c0a433e8.png)
+
+```text
+Sandra, [2026.12.16 10:24]
+[ Foto ]
+
+Sandra, [2026.12.16 10:24]
+Hoje comprei o dispositivo T5 para o meu amigo.
+
+Recompensa de recrutamento: 405 USDT
+Recompensa de 50%: 202,5 USDT
+Recompensa de promoção: 80 USDT
+Recompensa de 50% SS Elite: 500 USDT
+
+Eu obtive um total acumulado de: 1187,5 USDT
+
+O meu amigo obteve 7 dias de direito de utilização do T6: 121x7=847 USDT
+
+Agradeço ao meu gestor e também à empresa TIMI!
+
+Costa, [2026.12.16 10:24]
+Boas notícias! Boas notícias!
+
+Parceiros novos e antigos podem receber os benefícios correspondentes!
+
+🎁 1. O referenciador pode receber 50% adicionais na recompensa de recrutamento!
+
+Recrutar T3 — recompensa original de 56 USDT — agora 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — agora 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — agora 607,5 USDT
+
+🎁 2. Benefícios para os novos parceiros:
+
+Novo parceiro que compre o dispositivo T3: pode usufruir da experiência com o dispositivo T4 durante 3 dias
+
+Novo parceiro que compre o dispositivo T4: pode usufruir da experiência com o dispositivo T5 durante 5 dias
+
+Novo parceiro que compre o dispositivo T5: pode usufruir da experiência com o dispositivo T6 durante 7 dias
+
+📅 Período da atividade: de 14 a 20 de dezembro
+
+Pedimos a todos os parceiros que partilhem atempadamente esta boa notícia com os membros da equipa e com os amigos interessados, ajudando-se mutuamente — parceiros novos e antigos — a receber os benefícios da empresa.
+
+Parceiros novos e antigos partilham os benefícios, unindo esforços para impulsionar o desenvolvimento do mercado e receber juntos o ano de 2027! ❤️
+
+Alexandra Salvador, [2026.12.16 10:30]
+Bom dia equipa TIMI. Estou a acompanhar toda a informação do grupo para evoluir.
+
+cabeça, [2026.12.16 10:36]
+bom dia
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 10:39]
+Bom dia si Alexandra!
+Já somos 2.
+
+Marta, [2026.12.16 10:39]
+[ Foto ]
+
+renato, [2026.12.16 10:40]
+Bons dias
+
+Marta, [2026.12.16 10:41]
+Olá a todos, sou a Marta. Acabei de convidar 1 amigo, o Inácio, para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Inácio, [2026.12.16 10:43]
+[ Foto ]
+
+Inácio, [2026.12.16 10:44]
+Agradeço à pessoa que me convidou por me ter ajudado a comprar o dispositivo T5, o que me permitiu juntar-me ao TIMI com sucesso e tornar-me parceiro TIMI. Pessoal, vejam: posso usufruir do dispositivo T6 durante 7 dias, e o T6 rende 121 USDT por dia. 😊👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4d13eb0518f1e8dc9ff9438f61b555a7686fbd4c9dac230471faba5f6142172f.png)
+[Contexto 2](../../assets/originals/80366d60158f69872fc8f5dfa1ee0993a659a015383582c0c2d115c32b278ab7.png)
+[Contexto 3](../../assets/originals/daa30f0fb2fdbc32afabb0dc4bc0976d836bc957785c9d8e29c3ffa640ee2dce.png)
+[Contexto 4](../../assets/originals/cd3af7877467725d2981bba5eb86ea87ca5755d25dddd42f26badf423b5f98cb.png)
+[Contexto 5](../../assets/originals/43198b7ca64561b51936b0546c829637c34b07452dad153662e6b24312989eff.png)
+[Contexto 6](../../assets/originals/a646fcd824ea88fe641d919dc645f9dc6773d2bc9fd8ee6d06e0831450c1cced.png)
+[Contexto 7](../../assets/originals/ee8306a98b028c994ec9bafaae473e29cf34985f4067c79e1c3d3740a0c7bce0.png)
+[Contexto 8](../../assets/originals/e395ca200c766957f4db9c20664d275fcd7adcb50099aded8ba22be0c0a433e8.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/221585de93273f38889b59d50c3e35ce42347275e2332f1747a751cd034d142d.png)
+
+```text
+Costa, [2026.12.16 10:09]
+[ Foto ]
+
+Costa, [2026.12.16 10:09]
+Mais um levantamento bem sucedido 💪
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 10:12]
+Olá pessoal. Estou a acompanhar toda a informação do grupo e aprendo.
+Desejo óptimo dia.
+
+flavio, [2026.12.16 10:14]
+bom dia
+
+Nezinho_fonseca, [2026.12.16 10:19]
+Já saiu código ?
+
+flavio, [2026.12.16 10:19]
+11: 20
+
+Sandra, [2026.12.16 10:24]
+[ Foto ]
+
+Sandra, [2026.12.16 10:24]
+[ Foto ]
+
+Sandra, [2026.12.16 10:24]
+[ Foto ]
+
+Sandra, [2026.12.16 10:24]
+Hoje comprei o dispositivo T5 para o meu amigo.
+
+Recompensa de recrutamento: 405 USDT
+Recompensa de 50%: 202,5 USDT
+Recompensa de promoção: 80 USDT
+Recompensa de 50% SS Elite: 500 USDT
+
+Eu obtive um total acumulado de: 1187,5 USDT
+
+O meu amigo obteve 7 dias de direito de utilização do T6: 121x7=847 USDT
+
+Agradeço ao meu gestor e também à empresa TIMI!
+
+Costa, [2026.12.16 10:24]
+Boas notícias! Boas notícias!
+
+Parceiros novos e antigos podem receber os benefícios correspondentes!
+
+🎁 1. O referenciador pode receber 50% adicionais na recompensa de recrutamento!
+
+Recrutar T3 — recompensa original de 56 USDT — agora 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — agora 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — agora 607,5 USDT
+
+🎁 2. Benefícios para os novos parceiros:
+
+Novo parceiro que compre o dispositivo T3: pode usufruir da experiência com o dispositivo T4 durante 3 dias
+
+Novo parceiro que compre o dispositivo T4: pode usufruir da experiência com o dispositivo T5 durante 5 dias
+
+Novo parceiro que compre o dispositivo T5: pode usufruir da experiência com o dispositivo T6 durante 7 dias
+
+📅 Período da atividade: de 14 a 20 de dezembro
+
+Pedimos a todos os parceiros que partilhem atempadamente esta boa notícia com os membros da equipa e com os amigos interessados, ajudando-se mutuamente — parceiros novos e antigos — a receber os benefícios da empresa.
+
+Parceiros novos e antigos partilham os benefícios, unindo esforços para impulsionar o desenvolvimento do mercado e receber juntos o ano de 2027! ❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e395ca200c766957f4db9c20664d275fcd7adcb50099aded8ba22be0c0a433e8.png)
+[Contexto 2](../../assets/originals/f96d376821e28482e2856061aa57bb584e5249a0067bc06f03b52e345a0afc45.png)
+[Contexto 3](../../assets/originals/aa8f896cb477d06851276af6d7d5a36d1a20fc32af92eba4cb6064e656c28395.png)
+[Contexto 4](../../assets/originals/72742a95be5a891e7ce24a741adf1cab029de000535c106630fddab74fb43885.png)
+[Contexto 5](../../assets/originals/c7e7727fbb570f991a1e57e9962a8ef758626b2ef5e6084c156d9accaa6d89e2.png)
+[Contexto 6](../../assets/originals/0bb4945d38355cec1f0e67e92f11c01f58a0ea497223817804f6167b4c484f56.png)
+[Contexto 7](../../assets/originals/969ccf201597131c54d1f216c857f8d4a341dda9284dbec294f742e00d4c1f82.png)
+[Contexto 8](../../assets/originals/221585de93273f38889b59d50c3e35ce42347275e2332f1747a751cd034d142d.png)
+
