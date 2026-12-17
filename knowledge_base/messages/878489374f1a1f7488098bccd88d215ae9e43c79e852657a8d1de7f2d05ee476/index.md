@@ -5876,3 +5876,197 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7b8e9829d2a806036c0b8942ed9b68ffc2a54793d67867d97bb6bec74ab394c4.png)
 [Contexto 8](../../assets/originals/259818adb6480f6631e5e553803049470eb70a2b6849bca9c5c1191259aef57e.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/4e9d81c69b35f1f38eeda6b1489d03eccb434d26cb7ebcec8f00dcc4b3359163.png)
+
+```text
+TIMI, [2026.12.16 11:09]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:09]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore!
+
+O Joaquim recrutou com sucesso 5 novos membros num só dia que escolheram o dispositivo T4, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+Gênero da Cruz, [2026.12.16 11:10]
+bom dia Timi
+
+TIMI, [2026.12.16 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:10]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Edgar montes, [2026.12.16 11:11]
+bom dia ,ainda nao saiu o código?
+
+Sílvia Diogo, [2026.12.16 11:11]
+Caros parceiros da TIMI, bom dia a todos!
+
+Sílvia Diogo, [2026.12.16 11:11]
+A campanha de ofertas por tempo limitado do MALL terminou ontem.
+
+Sílvia Diogo, [2026.12.16 11:11]
+Em primeiro lugar, vamos felicitar calorosamente os parceiros que conseguiram comprar os produtos da campanha por tempo limitado do MALL!
+
+Sílvia Diogo, [2026.12.16 11:11]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 11:11]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 11:11]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:11]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 11:11]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 11:11]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.16 11:11]
+Estes parceiros não só conquistaram um benefício para si próprios, como também prepararam antecipadamente um presente de Natal especial para as suas famílias.
+
+TIMI, [2026.12.16 11:11]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+Sílvia Diogo, [2026.12.16 11:11]
+Nesta época tão especial, repleta de carinho e votos de felicidade, este não é apenas um presente, mas também uma demonstração de amor e consideração pela família.
+
+Sílvia Diogo, [2026.12.16 11:11]
+Espero que todos possam desfrutar da alegria que vos pertence nesta época natalícia e passar um Natal acolhedor e feliz junto das vossas famílias!
+
+Sílvia Diogo, [2026.12.16 11:11]
+No entanto, esta campanha por tempo limitado do MALL também revelou uma questão importante que merece a atenção de todos:
+
+Sílvia Diogo, [2026.12.16 11:11]
+Muitos parceiros não se prepararam com antecedência nem fizeram as suas compras durante os primeiros dias da campanha. Pelo contrário, ficaram à espera do último dia e só começaram a carregar saldo e a preparar as compras quando já estava a decorrer a última oportunidade de aquisição.
+
+Sílvia Diogo, [2026.12.16 11:11]
+Infelizmente, sem exceção, todos esses parceiros acabaram por perder esta oportunidade de compra por tempo limitado.
+
+Sílvia Diogo, [2026.12.16 11:11]
+Espero que todos possam aprender com esta experiência.
+
+Sílvia Diogo, [2026.12.16 11:11]
+Nas campanhas por tempo limitado, não devemos apenas prestar atenção à própria campanha, mas também preparar-nos com antecedência.
+
+Sílvia Diogo, [2026.12.16 11:11]
+As oportunidades surgem muitas vezes para quem está preparado. Se deixarmos tudo para o último momento, será muito fácil perder oportunidades que poderiam ter sido nossas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/259818adb6480f6631e5e553803049470eb70a2b6849bca9c5c1191259aef57e.png)
+[Contexto 2](../../assets/originals/11891e3e46d45ed6a15b3192de399f4850072ab264932033e5c67c715914c215.png)
+[Contexto 3](../../assets/originals/22d779b62dc4882765a1c76cfdf875660bb4196de4af49a3b0b862df860ac1d1.png)
+[Contexto 4](../../assets/originals/2fe9a04434349781fb8474aa717e842b293f7331ce0e9404a5bbc8c17171c77c.png)
+[Contexto 5](../../assets/originals/f0234b5e1f87236555c8fd6acde282010f6a66c1c94d84ff774bb1c308ea2644.png)
+[Contexto 6](../../assets/originals/e97a2e17c13b92ddd1e61a7f3bd3902626dc80535aac00ad11cecb7c234c9133.png)
+[Contexto 7](../../assets/originals/74bb49a0e58485e019811d6b140966d324f8da523ffdce65c16e55f462fcfc79.png)
+[Contexto 8](../../assets/originals/4e9d81c69b35f1f38eeda6b1489d03eccb434d26cb7ebcec8f00dcc4b3359163.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/0d6c8a7a559b35db0c39be67b6107e4ed5270d7dd49b81c88632bb36dfcdc0d7.png)
+
+```text
+TIMI, [2026.12.16 11:05]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:05]
+A agente Branca partilha que, após se juntar à TIMI, o seu rendimento mensal ultrapassa os 3480 USDT.
+
+Podem verificar através do vídeo de partilha dela se isso vos pode ajudar.
+
+Fonseca, [2026.12.16 11:05]
+bom dia a todos amigos
+
+TIMI, [2026.12.16 11:05]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:05]
+A agente Vanessa partilha como obter um rendimento mensal de 2500 EUR ao juntar-se à TIMI. Depois de ver o vídeo da partilha dela, acredito que todos poderão ter novas ideias e novas perspetivas.
+
+onesimo maia, [2026.12.16 11:06]
+bom dia amigos
+
+Brazuna, [2026.12.16 11:06]
+Bom dia
+
+TIMI, [2026.12.16 11:06]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:06]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:07]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:07]
+📌📌📌O agente Natalino, da equipa do gestor Theodore, ganhou um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+Alex Souza Colombo, [2026.12.16 11:07]
+Bom dia
+
+juarez oliveira, [2026.12.16 11:07]
+Bom dia
+
+TIMI, [2026.12.16 11:08]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:08]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+herik, [2026.12.16 11:08]
+Bom dia
+
+TIMI, [2026.12.16 11:09]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:09]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore!
+
+O Joaquim recrutou com sucesso 5 novos membros num só dia que escolheram o dispositivo T4, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+Gênero da Cruz, [2026.12.16 11:10]
+bom dia Timi
+
+TIMI, [2026.12.16 11:10]
+[ Vídeo ]
+
+TIMI, [2026.12.16 11:10]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Edgar montes, [2026.12.16 11:11]
+bom dia ,ainda nao saiu o código?
+
+Sílvia Diogo, [2026.12.16 11:11]
+Caros parceiros da TIMI, bom dia a todos!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e9d81c69b35f1f38eeda6b1489d03eccb434d26cb7ebcec8f00dcc4b3359163.png)
+[Contexto 2](../../assets/originals/a9f40d7bc47c7852e3a30d84081bc9737d3902e9cb39dbbaef3d4096efcf9e6b.png)
+[Contexto 3](../../assets/originals/c01a70e0a3ab8546e2d41ce56afca458e012621d66c3e445d56276eb32f0d6ef.png)
+[Contexto 4](../../assets/originals/2707a32c35663e854aacf180a67fcdffbd8b6afe7611b3545671c1c18f0b0540.png)
+[Contexto 5](../../assets/originals/a01aad6f86805ef5d4809797c4fb8ebff07c1f15ced9c60723726ce71628cba7.png)
+[Contexto 6](../../assets/originals/4e2f73e17bc2c5a4cb06e84568fec6c5c487983952178ee4caf7282a19516c01.png)
+[Contexto 7](../../assets/originals/152d7c0313806a134363118e52293e9e1fdec631781c84b7800f984dae7dd528.png)
+[Contexto 8](../../assets/originals/0d6c8a7a559b35db0c39be67b6107e4ed5270d7dd49b81c88632bb36dfcdc0d7.png)
+
