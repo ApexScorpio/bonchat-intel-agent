@@ -3375,3 +3375,279 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ab239fc74b256b7ea500025012d353b2892522373f02382235b9b39d54c842e6.png)
 [Contexto 8](../../assets/originals/706bb9d610a7730f27b63c2e6de4da793ce02e8261128074d16016d60c3adf05.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/3c00a10f344fba3fb63fca8e1d17ac7dca41be2f6439f88f55cd6b9beb5d43a6.png)
+
+```text
+Adriano, [2026.12.16 20:01]
+boaaa
+
+costa, [2026.12.16 20:01]
+Boa noite.
+
+Ernesto Nunes, [2026.12.16 20:01]
+Boa noite ao pessoa e a timi
+
+Ritaf, [2026.12.16 20:01]
+Presente
+
+Costa, [2026.12.16 20:01]
+Boa noite a todos os gestores e parceiros! Eu sou o Jonathan!
+
+VivianaSilva, [2026.12.16 20:01]
+presente
+
+Andrei Marjineanu, [2026.12.16 20:01]
+[ Foto ]
+
+Amaral, [2026.12.16 20:02]
+Boa noite
+
+Silvia Marjineanu, [2026.12.16 20:02]
+[ Foto ]
+
+Ana Amaro, [2026.12.16 20:02]
+boa noite
+
+cris, [2026.12.16 20:02]
+boa tarde
+
+Kelly Nabeiro, [2026.12.16 20:02]
+Boa noite 🌃
+
+bruno silva, [2026.12.16 20:02]
+presente
+
+Manel, [2026.12.16 20:02]
+Boa noite
+
+cavalcante, [2026.12.16 20:02]
+Boa noite
+
+Adjaksom, [2026.12.16 20:02]
+Boa noite famílias
+
+flavio, [2026.12.16 20:02]
+onde vai ser a reunião
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.16 20:02]
+[ Foto ]
+
+MurilloCosta, [2026.12.16 20:02]
+Boa noite
+
+Freitas, [2026.12.16 20:02]
+boas noites
+
+Dayellen, [2026.12.16 20:02]
+Boa tarde
+
+Alciene Silva, [2026.12.16 20:02]
+Boa noite
+
+Sílvia Diogo, [2026.12.16 20:03]
+a reunião é no 08
+
+D. Reis, [2026.12.16 20:03]
+Viva, vamos então a reunião
+
+Borralho, [2026.12.16 20:03]
+Olá
+
+Anna Sofia, [2026.12.16 20:03]
+qual o código de pedalar?
+
+cheila, [2026.12.16 20:03]
+Olá
+
+Ritaf, [2026.12.16 20:03]
+[ Foto ]
+
+Theodore, [2026.12.16 20:05]
+De momento, há poucas pessoas a participar na reunião. Peço a todos que se avisem imediatamente uns aos outros e lembrem os membros da equipa para participarem pontualmente!
+
+A reunião desta noite é muito importante. O departamento administrativo vai participar durante todo o processo. Peço a todos que lhe deem grande importância e participem ativamente.
+
+Os membros que faltarem às reuniões várias vezes sem justificação terão os pontos correspondentes deduzidos, de acordo com as normas de gestão da equipa. Peço a todos os responsáveis que façam bem os avisos e a coordenação, garantindo que as informações importantes sejam transmitidas atempadamente!
+
+Costa, [2026.12.16 20:06]
+Antes de começar a reunião, vou enviar um prémio de sorte de 10.000 USDT para cada grupo!
+
+Costa, [2026.12.16 20:06]
+Código de resgate da sorte: 438346
+
+Costa, [2026.12.16 20:06]
+Muitos parceiros poderão ainda não saber que o BonChat dispõe de vários canais de servidor da TIMI, como o TIMI001, o TIMI002, bem como diversos grupos de notícias e informação e os grupos de equipa de cada gestor.
+
+Cada um pode aderir aos canais e grupos correspondentes às suas necessidades, para acompanhar atempadamente as últimas notícias da TIMI, os comunicados da empresa, as dinâmicas do mercado e as notificações da equipa, evitando perder informações importantes.
+
+Costa, [2026.12.16 20:07]
+O tempo passa tão depressa — quando nos voltamos a encontrar, já estamos em meados de dezembro. Fico sempre muito feliz por me encontrar com todos!
+
+Costa, [2026.12.16 20:07]
+Lembro-me de que, no final da última reunião, alertei especialmente todos para que estivessem atentos ao grupo de benefícios da TIMI MALL.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/706bb9d610a7730f27b63c2e6de4da793ce02e8261128074d16016d60c3adf05.png)
+[Contexto 2](../../assets/originals/56ebdd410780dcdc5a23d781e7753f76f8c1bbbfedd8ff6d22dc8bd0b88fadd8.png)
+[Contexto 3](../../assets/originals/acc112832010ad388062138f5b8bcd4e8f5a4249fc11d2df0b8ae2ebaf1211da.png)
+[Contexto 4](../../assets/originals/625592340b887f9337c1e8dbb7803a19d3f905cd03a2495158039f6db350c40d.png)
+[Contexto 5](../../assets/originals/54b9cdca57292af570ad58d6f8d62bf62fa03c0c85b4f5637ae822e6806793e4.png)
+[Contexto 6](../../assets/originals/78efe12f2761241e560a1c5ec11f5fd8cc50f070f70404ef6513a5aff02fc25f.png)
+[Contexto 7](../../assets/originals/36fe0a09bc04e6b863c377ee57487003bf9ce19fe38ea9a8f3ae6585deda9f9c.png)
+[Contexto 8](../../assets/originals/3c00a10f344fba3fb63fca8e1d17ac7dca41be2f6439f88f55cd6b9beb5d43a6.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/dcddb74d12dbe0328610cc0d7a98a24bf5c44a7dd21cd3608a77540512335be1.png)
+
+```text
+bruno silva, [2026.12.16 19:56]
+Boa noite
+
+Said Ali, [2026.12.16 19:56]
+Boa noite 🙋🚴😊 Presente
+
+Joana, [2026.12.16 19:56]
+presente
+
+Filipa pires, [2026.12.16 19:56]
+boa noite
+
+bruno silva, [2026.12.16 19:56]
+Olá
+
+benedito, [2026.12.16 19:56]
+boa noite a todos
+
+RUSU V., [2026.12.16 19:57]
+Boa noite pessoal
+
+bruno silva, [2026.12.16 19:57]
+Bruno
+
+Miguel, [2026.12.16 19:57]
+Boa noite
+
+Dani, [2026.12.16 19:57]
+Boa noite
+
+bruno silva, [2026.12.16 19:57]
+rossana
+
+Simoes, [2026.12.16 19:57]
+Boa noite a todos!
+
+silva, [2026.12.16 19:57]
+Boa noite
+
+bruno silva, [2026.12.16 19:58]
+presente
+
+Luisa, [2026.12.16 19:58]
+presente
+
+Adriana Pereira, [2026.12.16 19:58]
+boa noite a todos presente
+
+ANGELINA GOMEZ, [2026.12.16 19:58]
+🙋🏻‍♀️
+
+Maria, [2026.12.16 19:58]
+boa noite
+
+Nillander, [2026.12.16 19:58]
+Boa Noite
+
+angilo, [2026.12.16 19:58]
+boa noite
+
+dania maia, [2026.12.16 19:59]
+Presente
+
+toni, [2026.12.16 19:59]
+Boa noite
+
+Nuno, [2026.12.16 19:59]
+Olá boa noite a todos.
+
+Mikel, [2026.12.16 19:59]
+boa noite a todos
+
+bi, [2026.12.16 19:59]
+Presente
+
+Paulo Ramalho, [2026.12.16 19:59]
+presente
+
+Selma Flor., [2026.12.16 19:59]
+AS 20:00 NO GRUPO 08
+NAO FALTEM
+
+Helen Cristina, [2026.12.16 19:59]
+Boa noite
+
+bruno silva, [2026.12.16 20:00]
+Boa noite
+
+Nuno, [2026.12.16 20:00]
+Reunião 20h
+
+armelys, [2026.12.16 20:00]
+Olá boa noite
+
+Lorenzo Barili, [2026.12.16 20:00]
+boa noite
+
+Joana, [2026.12.16 20:00]
+oi
+
+Rosina, [2026.12.16 20:01]
+Boa noite a todos
+
+Arsénia Brandão, [2026.12.16 20:01]
+🤚🤚👍🏻
+
+Adriano, [2026.12.16 20:01]
+boaaa
+
+costa, [2026.12.16 20:01]
+Boa noite.
+
+Ernesto Nunes, [2026.12.16 20:01]
+Boa noite ao pessoa e a timi
+
+Ritaf, [2026.12.16 20:01]
+Presente
+
+Costa, [2026.12.16 20:01]
+Boa noite a todos os gestores e parceiros! Eu sou o Jonathan!
+
+VivianaSilva, [2026.12.16 20:01]
+presente
+
+Andrei Marjineanu, [2026.12.16 20:01]
+[ Foto ]
+
+Amaral, [2026.12.16 20:02]
+Boa noite
+
+Silvia Marjineanu, [2026.12.16 20:02]
+[ Foto ]
+
+Ana Amaro, [2026.12.16 20:02]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df464cd3257fb3453ada98bc1d923d95e76887ac32e34514c860de40ee677190.png)
+[Contexto 2](../../assets/originals/9eebd8888ac77a8efbf76ac53861e1f13f07c164a30f719b79289533a2b0c3b2.png)
+[Contexto 3](../../assets/originals/6826ccb63b91819273cf9f3d05dc1267579fb3089c38288e70c71c3b6add1f98.png)
+[Contexto 4](../../assets/originals/20eebbd54de1e4dd70edd10f483a7229d61fb55a55c740170cba8f3452260a98.png)
+[Contexto 5](../../assets/originals/0248dfe9f5104214a78ac42819b83937e8244ac8bed756c2b0d0368185a68ca1.png)
+[Contexto 6](../../assets/originals/bf44346ad35c97e7353041979006d21b27ffae6303a0179474209859ffed1304.png)
+[Contexto 7](../../assets/originals/0955ebffe7516c7f3a807af1773830b9ed68c71fbaa9f0c9a7e409799e115291.png)
+[Contexto 8](../../assets/originals/dcddb74d12dbe0328610cc0d7a98a24bf5c44a7dd21cd3608a77540512335be1.png)
+
