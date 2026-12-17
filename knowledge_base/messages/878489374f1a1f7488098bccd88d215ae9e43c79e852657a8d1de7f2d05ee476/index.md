@@ -3124,3 +3124,254 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5d4a0157ec5806c1f49a4024054796a044807b18cc26f01a6e3625b3d494fd67.png)
 [Contexto 8](../../assets/originals/d97710d87f99ca49274a3c8a1c52c2358f0f14269068aa8c552a01e70db91ec2.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/99dd237142c25bff4dc5f196c14eceb40b6e871f1ddef7993615b67147f63ab3.png)
+
+```text
+Costa, [2026.12.16 20:18]
+[ Foto ]
+
+Costa, [2026.12.16 20:18]
+Vejam novamente estes três passos. São os que partilhámos anteriormente. Esperamos que todos, tendo em conta a vossa situação real, contactem proativamente o gestor para conhecer os requisitos específicos e definam um plano adequado a vocês próprios.
+
+Costa, [2026.12.16 20:18]
+Se já atingiu o objetivo, esperamos que continue a esforçar-se, rumo ao próximo objetivo de rendimento, e que partilhe a sua experiência com os membros da equipa, para que eles também atinjam este nível de rendimento.
+
+Costa, [2026.12.16 20:18]
+Se ainda não atingiu o objetivo de 2500 euros por mês, contacte proativamente o seu gestor ou superior para saber que condições lhe faltam e defina um plano de desenvolvimento adequado a si próprio.
+
+Costa, [2026.12.16 20:19]
+[ Foto ]
+
+Costa, [2026.12.16 20:19]
+Especialmente agora, a empresa está a realizar a campanha de benefícios de fim de ano. Podem aproveitar esta oportunidade para conhecer as novidades de desenvolvimento e ver que benefícios podem obter.
+
+Costa, [2026.12.16 20:19]
+Espero que no futuro possa ver frequentemente todos a partilhar no grupo crescimentos e resultados reais. Ao ver-vos a progredir continuamente, também ficarei sinceramente feliz por todos!
+
+Costa, [2026.12.16 20:22]
+A seguir, gostaria de partilhar convosco uma boa notícia, algo que todos têm vindo a aguardar com expectativa — as recompensas de fim de ano da TIMI de 2026!
+
+Costa, [2026.12.16 20:22]
+Faltam cerca de 15 dias para o fim de 2026. No final do mês, planeio realizar para todos uma reunião especial de fim de ano, para rever o desenvolvimento da TIMI ao longo deste ano e também distinguir os parceiros que se destacaram este ano e deram contributos para o mercado.
+
+Costa, [2026.12.16 20:22]
+Em 2025, a TIMI acabou de entrar num novo mercado e todo o mercado ainda estava na fase inicial. Precisávamos de expandir o mercado, construir equipas, procurar parceiros e também de lançar as bases passo a passo.
+
+Costa, [2026.12.16 20:23]
+Por isso, em 2025 não criámos recompensas de fim de ano específicas.
+
+Costa, [2026.12.16 20:23]
+Após o desenvolvimento deste ano, a TIMI já entrou numa nova fase de desenvolvimento. Cada vez mais parceiros se juntaram, cada vez mais pessoas começaram a assumir responsabilidades de gestão de equipa, e também muitos parceiros excelentes, através do seu próprio esforço, fizeram progressos na expansão do mercado, na formação de equipas e no desenvolvimento do negócio.
+
+Costa, [2026.12.16 20:23]
+Todos estes esforços, vejo-os com os meus próprios olhos, e espero que o empenho de todos possa receber o reconhecimento que merece! Por isso, este ano planeio solicitar especialmente um lote de recompensas de fim de ano, com vagas reais de recompensa, para distinguir os talentos excelentes que se destacaram este ano.
+
+Costa, [2026.12.16 20:27]
+Vagas para as recompensas de fim de ano de 2026:
+Vamos realizar a avaliação anual.
+Melhor Gestor do Ano: 400000 USDT
+(número de vagas a definir)
+Prémio Anual de Melhor Proatividade: 20000 (3 pessoas)
+Prémio Anual de Melhor Equipa: 8000 (5 pessoas)
+Prémio Anual de Melhor Agente: 2000 (30 pessoas)
+Prémio Anual de Melhor Líder do MALL: 1000 (30 pessoas)
+
+Costa, [2026.12.16 20:27]
+Isto não é apenas uma recompensa, mas sim o reconhecimento do esforço, da dedicação e do contributo real de todos ao longo do último ano.
+
+Costa, [2026.12.16 20:28]
+A seguir, espero que cada gestor verifique cuidadosamente a sua equipa e identifique, até ao final do mês, as pessoas que verdadeiramente se dedicaram e agiram e que merecem reconhecimento.
+
+Costa, [2026.12.16 20:29]
+Não olhamos apenas para o nível de uma pessoa, nem apenas para o número de membros da equipa — mais importante ainda é o contributo que essa pessoa deu.
+
+Costa, [2026.12.16 20:30]
+Por exemplo:
+Participou ativamente na expansão do mercado e trouxe novos resultados de mercado para a TIMI?
+Formou cuidadosamente novos membros e ajudou os membros da equipa a crescer?
+Assumiu proativamente responsabilidades de gestão de equipa e ajudou a resolver problemas concretos?
+Tem boa capacidade de execução e consegue liderar a implementação das orientações de trabalho da empresa?
+Continua a contribuir no seu próprio posto de trabalho e criou valor para o desenvolvimento da equipa?
+
+Costa, [2026.12.16 20:30]
+Espero que os gestores não recomendem apenas as pessoas com resultados destacados na equipa, mas sim aqueles que estão verdadeiramente dispostos a dedicar-se, capazes de assumir responsabilidades e que merecem ser desenvolvidos a longo prazo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d97710d87f99ca49274a3c8a1c52c2358f0f14269068aa8c552a01e70db91ec2.png)
+[Contexto 2](../../assets/originals/68bad08c3a14486126ba0a14654f5cf82a0c90362052f242547ea4959d03e039.png)
+[Contexto 3](../../assets/originals/af4eeb5e836e217f0cf2b16ba299499c6e27fd4dce20c45707f43bc601e11ac5.png)
+[Contexto 4](../../assets/originals/49c452eb84051537c874895239294eb5f6fd996f59fc42835b35283af86df8ba.png)
+[Contexto 5](../../assets/originals/f48bb1cb0d8b7c09d8e7339b75ceeb637f5ec81f997d4dd566a12152066e4373.png)
+[Contexto 6](../../assets/originals/954893056acd662608f9ce05394591656534a7c5f0cd617c5138850865f3db8a.png)
+[Contexto 7](../../assets/originals/4698e029f574c2a7c352f2f9451d19c126bdf7f051e0144a7a981526e6203146.png)
+[Contexto 8](../../assets/originals/99dd237142c25bff4dc5f196c14eceb40b6e871f1ddef7993615b67147f63ab3.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/c8964bf7c18b0190c0720482cb51c3352c4d29a3b36e0e0374e15b2bb1e9bc3c.png)
+
+```text
+Costa, [2026.12.16 20:12]
+Depois da reunião, muitos parceiros excelentes contactaram proativamente os seus gestores e, de acordo com o plano de desenvolvimento definido para a equipa, implementaram os objetivos passo a passo e também alcançaram o sucesso.
+
+Costa, [2026.12.16 20:12]
+[ Vídeo ]
+
+Costa, [2026.12.16 20:12]
+O Joaquim, de Portimão, com a orientação e o apoio do seu superior Mikael, desenvolveu com sucesso 5 membros num só dia, recebeu a recompensa total de SS Elite de 2 175 USDT e foi promovido com sucesso a agente de nível 1!
+
+Costa, [2026.12.16 20:13]
+[ Vídeo ]
+
+Costa, [2026.12.16 20:13]
+A Claudilene, de Vila Nova de Gaia, candidatou-se proativamente a um objetivo de desafio de sete dias e concluiu-o com sucesso, ganhando um iPhone 18 novo como recompensa pessoal do gestor.
+
+Costa, [2026.12.16 20:13]
+[ Vídeo ]
+
+Costa, [2026.12.16 20:13]
+A parceira Sharon, do Brasil, em apenas um mês, fez a equipa crescer de 5 para 40 pessoas, foi promovida com sucesso a agente de nível 3 e recebeu a recompensa de um iPhone 18 da Apple!
+
+Costa, [2026.12.16 20:14]
+[ Vídeo ]
+
+Costa, [2026.12.16 20:14]
+🔥 Este parceiro, com dois meses na TIMI, obteve 2200 USDT de rendimento num só dia.
+
+Costa, [2026.12.16 20:14]
+[ Vídeo ]
+
+Costa, [2026.12.16 20:14]
+Este parceiro juntou-se à empresa TIMI e, num só dia, alcançou um rendimento de 2330 USDT.
+
+Costa, [2026.12.16 20:15]
+Podem ver estes vídeos. Há ainda muitos casos de parceiros excelentes que não vou mostrar um a um; basta que todos estejam atentos ao grupo no dia a dia para verem o seu crescimento e as suas partilhas.
+
+Costa, [2026.12.16 20:15]
+Nestes casos, alguns parceiros, através do estudo e da execução contínuos, atingiram em relativamente pouco tempo o objetivo de 2500 euros ou até mais de rendimento; outros parceiros lançaram proativamente desafios pessoais aos seus gestores e, com ações concretas, concluíram o desafio e ganharam as recompensas que lhes pertencem — um iPhone 18 ou recompensas em USDT!
+
+Costa, [2026.12.16 20:17]
+Além disso, vi também que alguns parceiros de equipas de excelência lançaram já proativamente um desafio automóvel ao seu gestor, e o desafio encontra-se atualmente em curso!
+
+Aguardo com grande expectativa ver-vos concluir o desafio com êxito e conquistar o vosso próprio automóvel!
+
+Costa, [2026.12.16 20:18]
+O que eu realmente espero que todos vejam não é apenas um telemóvel nem apenas um número de rendimento, mas sim a atitude de quererem aprender proativamente, definir objetivos e passarem à ação.
+
+Costa, [2026.12.16 20:18]
+[ Foto ]
+
+Costa, [2026.12.16 20:18]
+Vejam novamente estes três passos. São os que partilhámos anteriormente. Esperamos que todos, tendo em conta a vossa situação real, contactem proativamente o gestor para conhecer os requisitos específicos e definam um plano adequado a vocês próprios.
+
+Costa, [2026.12.16 20:18]
+Se já atingiu o objetivo, esperamos que continue a esforçar-se, rumo ao próximo objetivo de rendimento, e que partilhe a sua experiência com os membros da equipa, para que eles também atinjam este nível de rendimento.
+
+Costa, [2026.12.16 20:18]
+Se ainda não atingiu o objetivo de 2500 euros por mês, contacte proativamente o seu gestor ou superior para saber que condições lhe faltam e defina um plano de desenvolvimento adequado a si próprio.
+
+Costa, [2026.12.16 20:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/99dd237142c25bff4dc5f196c14eceb40b6e871f1ddef7993615b67147f63ab3.png)
+[Contexto 2](../../assets/originals/e60fe8ce22571f879bc9060d5945596e0a95d832ffad4f6447f512b50a746210.png)
+[Contexto 3](../../assets/originals/d3ceb9176969378ff528638165ad0c0bb482f204be469ecd6b3f0f3f4c3ff5ff.png)
+[Contexto 4](../../assets/originals/377f684a1ac56ff8e50457b34a2b278aae553f7be2e97e4ee8e34d97efae2705.png)
+[Contexto 5](../../assets/originals/bd9e05bfa8a339faba7144f3e0293b562c92c6abf156c350f046e75f65bf31c3.png)
+[Contexto 6](../../assets/originals/fab98d40252685e00385e69c7b38f57f1c7be381963eb951f83e86edd09376c8.png)
+[Contexto 7](../../assets/originals/529785ba4e760b5a4f1c0d93a6dc3b57bfa713f1831dfe1d2a5f8ff174614f61.png)
+[Contexto 8](../../assets/originals/c8964bf7c18b0190c0720482cb51c3352c4d29a3b36e0e0374e15b2bb1e9bc3c.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/706bb9d610a7730f27b63c2e6de4da793ce02e8261128074d16016d60c3adf05.png)
+
+```text
+Theodore, [2026.12.16 20:05]
+De momento, há poucas pessoas a participar na reunião. Peço a todos que se avisem imediatamente uns aos outros e lembrem os membros da equipa para participarem pontualmente!
+
+A reunião desta noite é muito importante. O departamento administrativo vai participar durante todo o processo. Peço a todos que lhe deem grande importância e participem ativamente.
+
+Os membros que faltarem às reuniões várias vezes sem justificação terão os pontos correspondentes deduzidos, de acordo com as normas de gestão da equipa. Peço a todos os responsáveis que façam bem os avisos e a coordenação, garantindo que as informações importantes sejam transmitidas atempadamente!
+
+Costa, [2026.12.16 20:06]
+Antes de começar a reunião, vou enviar um prémio de sorte de 10.000 USDT para cada grupo!
+
+Costa, [2026.12.16 20:06]
+Código de resgate da sorte: 438346
+
+Costa, [2026.12.16 20:06]
+Muitos parceiros poderão ainda não saber que o BonChat dispõe de vários canais de servidor da TIMI, como o TIMI001, o TIMI002, bem como diversos grupos de notícias e informação e os grupos de equipa de cada gestor.
+
+Cada um pode aderir aos canais e grupos correspondentes às suas necessidades, para acompanhar atempadamente as últimas notícias da TIMI, os comunicados da empresa, as dinâmicas do mercado e as notificações da equipa, evitando perder informações importantes.
+
+Costa, [2026.12.16 20:07]
+O tempo passa tão depressa — quando nos voltamos a encontrar, já estamos em meados de dezembro. Fico sempre muito feliz por me encontrar com todos!
+
+Costa, [2026.12.16 20:07]
+Lembro-me de que, no final da última reunião, alertei especialmente todos para que estivessem atentos ao grupo de benefícios da TIMI MALL.
+
+Costa, [2026.12.16 20:07]
+Mais tarde, o MALL lançou um produto com benefícios por tempo limitado, com um valor de participação de 600 USDT, um ciclo de projeto de 15 dias e um rendimento de 208,1 USDT.
+
+Costa, [2026.12.16 20:09]
+Já acompanharam esta atividade? Vejamos quantos parceiros conseguiram adquirir este produto de benefício com sucesso.
+
+Costa, [2026.12.16 20:10]
+Se não conseguiram comprar este produto com benefícios, sinto pena por vocês.
+
+Costa, [2026.12.16 20:10]
+Muitas vezes, todos só prestam atenção ao seu próprio equipamento de bicicletas partilhadas e negligenciam as oportunidades de rendimento dos produtos com benefícios oferecidos pela TIMI MALL.
+
+Costa, [2026.12.16 20:10]
+Porque, se fizerem vocês próprios as contas com cuidado em relação a este produto, vão descobrir que este produto equivale ao rendimento de 2 T3.
+
+Costa, [2026.12.16 20:11]
+Agora o produto já foi retirado. Só espero que todos não percam cada benefício de ganho que a empresa oferece, porque esta é uma oportunidade de terem mais um rendimento.
+
+Costa, [2026.12.16 20:11]
+[ Foto ]
+
+Costa, [2026.12.16 20:11]
+Agora este produto já foi retirado. Espero que todos se lembrem de estar atentos a rendimentos de várias fontes.
+
+Costa, [2026.12.16 20:11]
+No futuro, todos os parceiros novos e antigos podem estar mais atentos ao MALL. Sempre que houver algum benefício, o administrador do MALL irá anunciá-lo imediatamente. Podem ficar atentos e comprar logo, para criar mais oportunidades de rendimento para vocês próprios!
+
+Costa, [2026.12.16 20:12]
+Todos devem lembrar-se: a TIMI MALL é um benefício que a empresa oferece aos parceiros oficiais; quem ainda não é parceiro oficial não tem oportunidade de participar.
+
+Costa, [2026.12.16 20:12]
+Depois da reunião, muitos parceiros excelentes contactaram proativamente os seus gestores e, de acordo com o plano de desenvolvimento definido para a equipa, implementaram os objetivos passo a passo e também alcançaram o sucesso.
+
+Costa, [2026.12.16 20:12]
+[ Vídeo ]
+
+Costa, [2026.12.16 20:12]
+O Joaquim, de Portimão, com a orientação e o apoio do seu superior Mikael, desenvolveu com sucesso 5 membros num só dia, recebeu a recompensa total de SS Elite de 2 175 USDT e foi promovido com sucesso a agente de nível 1!
+
+Costa, [2026.12.16 20:13]
+[ Vídeo ]
+
+Costa, [2026.12.16 20:13]
+A Claudilene, de Vila Nova de Gaia, candidatou-se proativamente a um objetivo de desafio de sete dias e concluiu-o com sucesso, ganhando um iPhone 18 novo como recompensa pessoal do gestor.
+
+Costa, [2026.12.16 20:13]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c8964bf7c18b0190c0720482cb51c3352c4d29a3b36e0e0374e15b2bb1e9bc3c.png)
+[Contexto 2](../../assets/originals/fd4b52416de2624dc7c0764d9d4cc1afd9d6155facf265c21a53754f566453ef.png)
+[Contexto 3](../../assets/originals/619112c4dcdf25b492e2682d2323b0e9ed0f3212a4b6bc19b2ff7862a80815ea.png)
+[Contexto 4](../../assets/originals/8710afc599d9d11395ce761819461cff9479b6e22369e44b09a34ebde15f1569.png)
+[Contexto 5](../../assets/originals/243303b06d64a63223c27694f9f5bdff1c9d8a23e70200c5b0ddded97409be1c.png)
+[Contexto 6](../../assets/originals/b5fb845bbea03cd311cda7236ca528a4876becc7270f6c0bc11a569016ed9802.png)
+[Contexto 7](../../assets/originals/ab239fc74b256b7ea500025012d353b2892522373f02382235b9b39d54c842e6.png)
+[Contexto 8](../../assets/originals/706bb9d610a7730f27b63c2e6de4da793ce02e8261128074d16016d60c3adf05.png)
+
