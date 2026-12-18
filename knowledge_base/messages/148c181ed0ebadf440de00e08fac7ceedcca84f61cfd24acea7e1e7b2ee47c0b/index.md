@@ -3361,3 +3361,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0d9768c0d258c3519cf2e2bf55cf8740dff454f2e6ad224bede75e31530f5506.png)
 [Contexto 8](../../assets/originals/c9679ac84e6919253edb8fea1bdcc761f9a3343ce1e56434c88dbd8df6361cea.png)
 
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/0f4d46ddb2ed5960716d23d1f97d5c8a82788b6a860ae5dae8c26f2df5a1ecb9.png)
+
+```text
+Martins, [2026.12.17 21:39]
+vamos
+
+melo, [2026.12.17 21:39]
+Bora com tudo crescer ainda mais essa família ☘️🙌
+
+Theodore, [2026.12.17 21:39]
+👍👍👍
+
+roxana montes, [2026.12.17 21:39]
+Claro que sim
+
+Albertino Costa, [2026.12.17 21:39]
+É isso ai
+
+cintia cortes, [2026.12.17 21:39]
+🙏🏽🙏🏽
+
+jorge ssntos, [2026.12.17 21:39]
+vamos
+
+cabeça, [2026.12.17 21:39]
+👊🙏
+
+Mariana, [2026.12.17 21:39]
+boa
+
+Odália, [2026.12.17 21:39]
+Olá boa noite a to
+
+Andrea Bispo, [2026.12.17 21:39]
+👍
+
+Theodore, [2026.12.17 21:40]
+Código da sorte: 097315
+
+Dulce, [2026.12.17 21:40]
+Ioga, meditação, pilates
+
+Adaisa, [2026.12.17 21:40]
+bora lá vamos
+
+seven, [2026.12.17 21:40]
+eu gosto de falar várias línguas.  É muito bom.ja falo 7.
+
+Salomé, [2026.12.17 21:40]
+dar a volta ao mundo numa bicicleta da Timi é que é 😜
+
+Alexandre Souza - Brasil, [2026.12.17 21:40]
+😂
+
+Natalya 🌺, [2026.12.17 21:40]
+0.16
+
+Theodore, [2026.12.17 21:40]
+🙊🙊Muito fixe.
+
+Marlon Domingues, [2026.12.17 21:40]
+0.34
+
+Sónia Santos, [2026.12.17 21:40]
+😆🤣😆
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c9679ac84e6919253edb8fea1bdcc761f9a3343ce1e56434c88dbd8df6361cea.png)
+[Contexto 2](../../assets/originals/4678c7b12b710e70e65b866482c2e689009d793645699ad2177dcace0f45db52.png)
+[Contexto 3](../../assets/originals/0fb8626478adaf1321703193ea938f08a3a5bd7c81a1d628c8b94a68a7612d4c.png)
+[Contexto 4](../../assets/originals/31ae1396760c9521e14e03b1d6a8745b63b8fef64111305d18858d271a3a1f55.png)
+[Contexto 5](../../assets/originals/cf1fe531bd210c40d7e46b406e6a4c4dc44bc297610d1f5ed0e9b0f2aab4f358.png)
+[Contexto 6](../../assets/originals/60da0082772118394875886436ace66c87e030c418b5947bd4f50b0b47638f60.png)
+[Contexto 7](../../assets/originals/5977dae2e12618470bed4a2ba787c3b2d0ac883fd8a7e594e132e9ce2a06fb50.png)
+[Contexto 8](../../assets/originals/0f4d46ddb2ed5960716d23d1f97d5c8a82788b6a860ae5dae8c26f2df5a1ecb9.png)
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/dc73982240dbc35f3fb5de2112d155d4ce845b187f71b93ca6b7a8f58ce84a46.png)
+
+```text
+Sílvia Diogo, [2026.12.17 21:39]
+👏👏👏👏👏👏
+
+Gustavo Gomes, [2026.12.17 21:39]
+vamos
+
+Tiago, [2026.12.17 21:39]
+exatamente
+
+Jorgedias, [2026.12.17 21:39]
+eu estou a formar -me precisamente para dar uma volta ao mundo em autocaravana
+
+Lana, [2026.12.17 21:39]
+👍
+
+Tania Martins, [2026.12.17 21:39]
+🙏🏼🙏🏼🙏🏼🙏🏼🙏🏼
+
+Gabriel, [2026.12.17 21:39]
+Exato
+
+Erick, [2026.12.17 21:39]
+Vamos
+
+Alexandra Salvador, [2026.12.17 21:39]
+sem esse sentido a vida não vale a pena ser vivida
+
+Martins, [2026.12.17 21:39]
+vamos
+
+melo, [2026.12.17 21:39]
+Bora com tudo crescer ainda mais essa família ☘️🙌
+
+Theodore, [2026.12.17 21:39]
+👍👍👍
+
+roxana montes, [2026.12.17 21:39]
+Claro que sim
+
+Albertino Costa, [2026.12.17 21:39]
+É isso ai
+
+cintia cortes, [2026.12.17 21:39]
+🙏🏽🙏🏽
+
+jorge ssntos, [2026.12.17 21:39]
+vamos
+
+cabeça, [2026.12.17 21:39]
+👊🙏
+
+Mariana, [2026.12.17 21:39]
+boa
+
+Odália, [2026.12.17 21:39]
+Olá boa noite a to
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e09d7a8989d7bc7b23ce84d46b83f863ecefc0d81105ee5fba6cead07c182ca1.png)
+[Contexto 2](../../assets/originals/dd93fe0c612bea95dadbd8483aefe5fc95280baecab37bfb214d5d30f842bdd0.png)
+[Contexto 3](../../assets/originals/01c01f120ec4ce7191a5e5fd7246ca97bfbc11fb1ec9fdc32fd53046f3944b86.png)
+[Contexto 4](../../assets/originals/30db9bb58ff3f04a5dbc07ce50a03b37b638e9fe560f3a90393635138e542980.png)
+[Contexto 5](../../assets/originals/a0622820a29edd4a25578824a4d709b5d84be488b6982408607aefe3362804f3.png)
+[Contexto 6](../../assets/originals/44f99c56d1adb46f1c9603629886259d1db3a641ac8c166bdfb5561ac8d6775b.png)
+[Contexto 7](../../assets/originals/f01c9e8c9e03694ea0690b0844e547806e25803a5f5aaa1c476ac8f972da63ff.png)
+[Contexto 8](../../assets/originals/dc73982240dbc35f3fb5de2112d155d4ce845b187f71b93ca6b7a8f58ce84a46.png)
+
