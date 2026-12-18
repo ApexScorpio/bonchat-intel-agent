@@ -1823,3 +1823,242 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/02ae30afffd197447e56067a56e7d12ec64508121eaf57882dad4bb20b07c390.png)
 [Contexto 8](../../assets/originals/d48efc1ca7a44fa5947e9d2e53ff3db7d21216601652ed3f5db6dfa04fe8f284.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/1dd9ca4e35d5f8e172b15ec41213da19d03aba1fba3c2b0c58d7a8e83fb7f627.png)
+
+```text
+Rodrigo Carvalho, [2026.12.17 21:35]
+Quero um bom dinheiro para ir até a Inglaterra ter um churrasco na sua casa Theodore 😎
+
+Carla, [2026.12.17 21:35]
+Cinema
+
+Ferr.:, [2026.12.17 21:35]
+Kkkkkkk
+
+renato, [2026.12.17 21:35]
+Paraquedas era top
+
+MORETTO, [2026.12.17 21:35]
+Gosto de fazer exercícios como corrida na areia
+
+santos, [2026.12.17 21:35]
+eu era umas ferias
+
+costa, [2026.12.17 21:35]
+Fazer um cruzeiro 🚢
+
+Gabriel, [2026.12.17 21:35]
+Ideias interessantes
+
+Lana, [2026.12.17 21:35]
+🤪🤣🤪🤣
+
+cabeça, [2026.12.17 21:35]
+eu ajuda quem precisa os sem abrigo
+
+Ferr.:, [2026.12.17 21:35]
+[ Foto ]
+
+paulo h, [2026.12.17 21:36]
+[ Foto ]
+
+Theodore, [2026.12.17 21:36]
+Podem falar dos vossos hobbies. Os demasiado excitantes não precisam de ser ditos.
+
+Carlos Brandão, [2026.12.17 21:36]
+😜
+
+Marlon Domingues, [2026.12.17 21:36]
+👏
+
+Ferr.:, [2026.12.17 21:36]
+Artes marciais
+
+Cristiano, [2026.12.17 21:36]
+lol
+
+Denis Cabral, [2026.12.17 21:36]
+2 sonhos modestos, eu tenho:
+assistir uma aurora boreal e 
+nadar, mergulhar e abraçar uma golfinha e uma foquinha
+
+Ferr.:, [2026.12.17 21:36]
+Capoeira
+
+kaue, [2026.12.17 21:36]
+Viajar muito
+
+Frank, [2026.12.17 21:36]
+eu quero ajudar às crianças de mosanbiqui
+
+Sónia Santos, [2026.12.17 21:36]
+boxe
+
+Tania Martins, [2026.12.17 21:36]
+😍
+
+Arsénia Brandão, [2026.12.17 21:36]
+viajar
+
+Alexandra Salvador, [2026.12.17 21:36]
+😂😂😂😂😊
+
+barata, [2026.12.17 21:36]
+O meu e cozinha
+
+Victor, [2026.12.17 21:36]
+Meu hobbie é dormi, bem bom 💤
+
+renato, [2026.12.17 21:36]
+👏
+
+marinho, [2026.12.17 21:36]
+btt
+
+Marco, [2026.12.17 21:36]
+ciclismo, atletismo
+
+Cido, [2026.12.17 21:36]
+gravação 
+musical home studio
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d48efc1ca7a44fa5947e9d2e53ff3db7d21216601652ed3f5db6dfa04fe8f284.png)
+[Contexto 2](../../assets/originals/e8c3c4010c4a624a1192e794733f51a806cb74c89df1800e756c9336f04d2d1c.png)
+[Contexto 3](../../assets/originals/a50c8c8af43f3facfcc6b1e04e1948755651c3748b5eff62459e76d834e03677.png)
+[Contexto 4](../../assets/originals/69bd92aabc8aff79af205a07d9e0de231ef68440c3ddb149206cad868cd92275.png)
+[Contexto 5](../../assets/originals/6d518972f2b019f46b641779270bfda7d4620762f6dc66762157143e8ffa0b19.png)
+[Contexto 6](../../assets/originals/939f4a19c5c8ffecd9d98bd885c641316c6d1f4c0a88f39debc8766fc5f9d538.png)
+[Contexto 7](../../assets/originals/aa6061f4cc32cf84fc993aa4feec8f07d0f7cbf84550ba9ff9a5f56399b4032e.png)
+[Contexto 8](../../assets/originals/1dd9ca4e35d5f8e172b15ec41213da19d03aba1fba3c2b0c58d7a8e83fb7f627.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/e15570ab21b593763158cd9bcc2c8248e5a1f56ac0ad293ff1aa493840248642.png)
+
+```text
+Victor, [2026.12.17 21:34]
+Boa noite timi
+
+susana, [2026.12.17 21:34]
+nem pensar
+
+risi loja, [2026.12.17 21:34]
+Ahahah
+
+Jorgedias, [2026.12.17 21:34]
+🤣🤣🤣🤣
+
+Maria, [2026.12.17 21:34]
+é para sermos criativos
+
+michele, [2026.12.17 21:34]
+🤣🤣🤣
+
+Sandra sousa, [2026.12.17 21:34]
+desejo que realize seus sonhos Theodoro
+
+paulo h, [2026.12.17 21:34]
+Vamos fazer hopejump !!
+
+maria quintinhas, [2026.12.17 21:34]
+theodore se quer ver o fim da terra venha visitar o algarve  sagres e o fim da terra
+
+Gustavo Gomes, [2026.12.17 21:34]
+bung jump,   paraquedas e tal
+
+Cristina, [2026.12.17 21:34]
+Boa noite TIMI
+
+Nilza Batista, [2026.12.17 21:34]
+boa noite timi
+
+Machado, [2026.12.17 21:34]
+já eu gosto de dançar 💃🏻💃🏻💃🏻💃🏻
+
+Fernando, [2026.12.17 21:34]
+Theodore, me leva?
+
+michele, [2026.12.17 21:35]
+vamos dançar kkkkk
+
+Adaisa, [2026.12.17 21:35]
+😅😅😅😅😅😅
+
+seven, [2026.12.17 21:35]
+eu mandava muitas pessoas pro fim da terra de boa vontade😅🤣
+
+Alexandra Salvador, [2026.12.17 21:35]
+😍😍😍
+
+Gustavo Gomes, [2026.12.17 21:35]
+eu gosto de motas
+
+Theodore, [2026.12.17 21:35]
+KKK
+
+melo, [2026.12.17 21:35]
+Pular de paraquedas é top demais 😅
+
+Andrea Bispo, [2026.12.17 21:35]
+Eu também tenho o mesmo sonho. 🤔
+
+Gustavo Gomes, [2026.12.17 21:35]
+viajar de motas
+
+Carla, [2026.12.17 21:35]
+Eu ouvir musicas
+
+Lana, [2026.12.17 21:35]
+🤣🤣🤣🤣
+
+Theodore, [2026.12.17 21:35]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.17 21:35]
+Quero um bom dinheiro para ir até a Inglaterra ter um churrasco na sua casa Theodore 😎
+
+Carla, [2026.12.17 21:35]
+Cinema
+
+Ferr.:, [2026.12.17 21:35]
+Kkkkkkk
+
+renato, [2026.12.17 21:35]
+Paraquedas era top
+
+MORETTO, [2026.12.17 21:35]
+Gosto de fazer exercícios como corrida na areia
+
+santos, [2026.12.17 21:35]
+eu era umas ferias
+
+costa, [2026.12.17 21:35]
+Fazer um cruzeiro 🚢
+
+Gabriel, [2026.12.17 21:35]
+Ideias interessantes
+
+Lana, [2026.12.17 21:35]
+🤪🤣🤪🤣
+
+cabeça, [2026.12.17 21:35]
+eu ajuda quem precisa os sem abrigo
+
+Ferr.:, [2026.12.17 21:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b366bd0f7753b1739390ae2052c9cb7d0e2d5b6acb84d697112e06c67c6d3cd.png)
+[Contexto 2](../../assets/originals/1085582d1c6ca491b59d678c89d20800748bf312c877675d6a37bb7f74734e3b.png)
+[Contexto 3](../../assets/originals/25cba6302b75dd29522a0377f4cb33473306b32463dd02e6076aca2a81b4e0a9.png)
+[Contexto 4](../../assets/originals/5f3eb10f0de07f7e2671739d0be72e8dcb114ba7b9167925cdd4a05c90cb3118.png)
+[Contexto 5](../../assets/originals/82e1f91c83a9b085bf1c719549ce7911c22588549e912c390882f7aeb40e1e60.png)
+[Contexto 6](../../assets/originals/db1a1559de71bde15f8bf92477d97f7597d428d52b10beffa5ac117fb86cdb6f.png)
+[Contexto 7](../../assets/originals/bbe46d706e1b44cb2e8d59efc133547b79c74c5ad83ab989703d7f6e269ecaec.png)
+[Contexto 8](../../assets/originals/e15570ab21b593763158cd9bcc2c8248e5a1f56ac0ad293ff1aa493840248642.png)
+
