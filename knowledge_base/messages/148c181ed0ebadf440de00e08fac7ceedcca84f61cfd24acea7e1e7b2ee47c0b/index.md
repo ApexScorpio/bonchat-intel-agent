@@ -3513,3 +3513,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f01c9e8c9e03694ea0690b0844e547806e25803a5f5aaa1c476ac8f972da63ff.png)
 [Contexto 8](../../assets/originals/dc73982240dbc35f3fb5de2112d155d4ce845b187f71b93ca6b7a8f58ce84a46.png)
 
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/541928b76bcd3640250b5407f1155054ee6adf6078a2f9cb8c48c754ee5673be.png)
+
+```text
+João Batista, [2026.12.17 21:38]
+Morar sozinho
+
+Sara Santos, [2026.12.17 21:38]
+sim,claro
+
+santos, [2026.12.17 21:38]
+ajudar as crianças que ta sem comida e sem abrigo
+
+Lana, [2026.12.17 21:39]
+👍
+
+Irailde, [2026.12.17 21:39]
+O que eu gosto muito é de fazer compras.
+
+Theodore, [2026.12.17 21:39]
+Por isso, vamos ganhar bem dinheiro — pela nossa família e pelos nossos hobbies.
+
+Angela Sousa, [2026.12.17 21:39]
+Com certeza
+
+kaue, [2026.12.17 21:39]
+Poeta
+
+Dora, [2026.12.17 21:39]
+qjuerooooo
+
+Ediney007, [2026.12.17 21:39]
+com certeza
+
+OC, [2026.12.17 21:39]
+💪
+
+Sílvia Diogo, [2026.12.17 21:39]
+👏👏👏👏👏👏
+
+Gustavo Gomes, [2026.12.17 21:39]
+vamos
+
+Tiago, [2026.12.17 21:39]
+exatamente
+
+Jorgedias, [2026.12.17 21:39]
+eu estou a formar -me precisamente para dar uma volta ao mundo em autocaravana
+
+Lana, [2026.12.17 21:39]
+👍
+
+Tania Martins, [2026.12.17 21:39]
+🙏🏼🙏🏼🙏🏼🙏🏼🙏🏼
+
+Gabriel, [2026.12.17 21:39]
+Exato
+
+Erick, [2026.12.17 21:39]
+Vamos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc73982240dbc35f3fb5de2112d155d4ce845b187f71b93ca6b7a8f58ce84a46.png)
+[Contexto 2](../../assets/originals/bdd1118c1f298066449db6444a7f242dbcabfc2cfe64b6b9d0305b7181c4732c.png)
+[Contexto 3](../../assets/originals/3c4e6aaf237a596768de8204511dd32ff68d55909e93577a75ec42a697673ead.png)
+[Contexto 4](../../assets/originals/e63511e8dc49c2d3d08cf9cc7a96dcad11be0e3f412026dece2a8e38f197bfcc.png)
+[Contexto 5](../../assets/originals/241cdc3e21118a8d103c8a9def517dacd0191fe336abc1a1f693ad49f8731d01.png)
+[Contexto 6](../../assets/originals/ef6adb64a2e6ad8c8fc5fce521b995ea71dcf6fec0108b52a49d0917b7b69f24.png)
+[Contexto 7](../../assets/originals/1964600ae6d43ac45db062fee4f3656d12c3fb24874bfad92abf1a3454aa4599.png)
+[Contexto 8](../../assets/originals/541928b76bcd3640250b5407f1155054ee6adf6078a2f9cb8c48c754ee5673be.png)
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/c38173d7df29fad252157aae23cf13e4a84afcc2c34da66a61ad1587d6db15b3.png)
+
+```text
+Alis, [2026.12.17 21:38]
+quero levar meus filhos a conhecer a neve
+
+Regina Marcelo, [2026.12.17 21:38]
+viajar
+
+Theodore, [2026.12.17 21:38]
+Considero que o sentido da vida está em explorar constantemente o desconhecido e experimentar coisas novas, descobrindo o prazer da vida na exploração, apreciando o processo nas coisas que amamos e tornando cada dia pleno e com sentido.
+
+Elizângela 0linda, [2026.12.17 21:38]
+fala sobre a time em minha viajem
+
+paulo h, [2026.12.17 21:38]
+Com certeza jovem !
+
+Ferr.:, [2026.12.17 21:38]
+Sim
+
+Adaisa, [2026.12.17 21:38]
+viajar com meu marido para pais inteiro
+
+Ilto, [2026.12.17 21:38]
+aventura conhecendo novos lugares
+
+ina, [2026.12.17 21:38]
+viajar
+
+michele, [2026.12.17 21:38]
+sim
+
+João Batista, [2026.12.17 21:38]
+Morar sozinho
+
+Sara Santos, [2026.12.17 21:38]
+sim,claro
+
+santos, [2026.12.17 21:38]
+ajudar as crianças que ta sem comida e sem abrigo
+
+Lana, [2026.12.17 21:39]
+👍
+
+Irailde, [2026.12.17 21:39]
+O que eu gosto muito é de fazer compras.
+
+Theodore, [2026.12.17 21:39]
+Por isso, vamos ganhar bem dinheiro — pela nossa família e pelos nossos hobbies.
+
+Angela Sousa, [2026.12.17 21:39]
+Com certeza
+
+kaue, [2026.12.17 21:39]
+Poeta
+
+Dora, [2026.12.17 21:39]
+qjuerooooo
+
+Ediney007, [2026.12.17 21:39]
+com certeza
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/541928b76bcd3640250b5407f1155054ee6adf6078a2f9cb8c48c754ee5673be.png)
+[Contexto 2](../../assets/originals/668884d3f0ac1c1fb51ea964e3d05964bf5cb326d70b7f17df428338e0b8d2e3.png)
+[Contexto 3](../../assets/originals/62e7998d1973967c89d5c5337824a7ba4063ae6247455d5f6b7f3637002ee307.png)
+[Contexto 4](../../assets/originals/e173f77ad5523221aac2efd1f24bb6e4e67a7dff04983f3430aa808057be6e0e.png)
+[Contexto 5](../../assets/originals/340b424b129e01b6f26c3d75bd474c4cb15ee6eeba61a62947b3ff712e56940e.png)
+[Contexto 6](../../assets/originals/c4a55ab279160fda525c408913d6506867c1148ba905420272f036f57c8c64f8.png)
+[Contexto 7](../../assets/originals/7888427bfa0007b041a8a107a079f4c9c36987da6da0a7cea4c6ba5799870703.png)
+[Contexto 8](../../assets/originals/c38173d7df29fad252157aae23cf13e4a84afcc2c34da66a61ad1587d6db15b3.png)
+
