@@ -279,3 +279,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d97be097ce5f355225aef3a186fe5d6a2f9073eee68d9db50456f811e24c6176.png)
 [Contexto 8](../../assets/originals/7625249175a57f3612cf98561c1202360b806308a603e124d5beddb82fb4ce77.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/6b9d24fe771192d07bff7237f29db78a5b107825f8ae2da9379203c1607fb8a6.png)
+
+```text
+ely, [2026.12.17 22:18]
+sim
+
+Edgar, [2026.12.17 22:19]
+pois não sabem respeitar quem entra de novo e só prejudicam
+
+Meire, [2026.12.17 22:20]
+quando começarem a perder ponto aprendem
+
+Francisco, [2026.12.17 22:20]
+Então qual é a relação entre o nível de pontos e a proporção de rendimento do dispositivo
+
+Edgar, [2026.12.17 22:21]
+pois mas pra isso o gestor tem de dar um aviso sério.alias de manhã colocaram o
+um aviso e não respeitaram
+
+Silvestre Bettencourt Huerta, [2026.12.17 22:22]
+De acordo com o regulamento da imagem 70 pontos ou mais correspondem a 100% de 61 a 69 pontos correspondem a 70% de 51 a 60 pontos correspondem a 50% de 31 a 50 pontos correspondem a 30%
+
+Silvestre Bettencourt Huerta, [2026.12.17 22:22]
+[ Foto ]
+
+Rasteirinha, [2026.12.17 22:23]
+[ Vídeo ]
+
+Rasteirinha, [2026.12.17 22:23]
+Olá, hoje fui com o meu parceiro à loja/ centro de experiência da TIMI em Pinhal Novo para testar pela primeira vez um das bicicletas da TIMI.👌💯
+
+Edgar, [2026.12.17 22:23]
+como se ganha pontos?eu tenho 70 por ter entrado na timi
+
+Meire, [2026.12.17 22:24]
+tem mais de 2 semanas todos os dias fazem o pedido já era pr tem aprendido e respeitado
+
+Gustavo Saraiva, [2026.12.17 22:24]
+[ Foto ]
+
+Edgar, [2026.12.17 22:24]
+póis n devem entender portugues
+
+Gustavo Saraiva, [2026.12.17 22:25]
+Na imagem que eu compartilhei há como aumentar pontos ou ter pontos descontados
+
+Raul Carvalho, [2026.12.17 22:25]
+Abaixo de 30 pontos a imagem também indica que pode haver devolução da diferença do dispositivo e encerramento da cooperação essa regra todos precisam entender bem
+
+Francisco, [2026.12.17 22:26]
+Parece que os pontos realmente não podem ser ignorados pequenos descuidos do dia a dia também podem afetar a avaliação final
+
+Richard, [2026.12.17 22:26]
+regra interessante , bom saber delas , sou novo e busco aprender todos os dias mais , agradeço pessoal 🙂
+
+Edgar, [2026.12.17 22:26]
+existe uma formacao certo? quando e dada essa formação?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7625249175a57f3612cf98561c1202360b806308a603e124d5beddb82fb4ce77.png)
+[Contexto 2](../../assets/originals/a408695a31f91a881988dc33370c4698404aa8efd6de49620a5e695223e286ff.png)
+[Contexto 3](../../assets/originals/79f368af07c4ce5aff3769d5c17550027a91e93a0672842e3266fdd743e76a0f.png)
+[Contexto 4](../../assets/originals/eee2fca71d1238f66d1ad42fedbfb8f28fc272b32b17424ae5cc75e5caf16980.png)
+[Contexto 5](../../assets/originals/23a4e6d3200b2ce8b7587e1ccb2d66a14fec7991c1004ac814621eeae165d520.png)
+[Contexto 6](../../assets/originals/a6546bed32de5f0fa5349abd6e88dfb4f75c1c9c64817ecc222e750dae73e669.png)
+[Contexto 7](../../assets/originals/f179b4a9045e809e6818a568e2b5563257f36df02d2111302308deb4b1f60b5d.png)
+[Contexto 8](../../assets/originals/6b9d24fe771192d07bff7237f29db78a5b107825f8ae2da9379203c1607fb8a6.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/4fa41314229d71fdc10126f8f9a2ef8fdf54196ba449e335976c2b4d9fe5ed3d.png)
+
+```text
+Edgar, [2026.12.17 22:07]
+eu estou presente em todas as reuniões mas o que me incomoda e prejudica um pouco é os tantos bons dias,boas tardes e boas noites.ja colocaram um aviso de manhã pra não o fazerem continuam e quando e preciso procurar alguns informação fica difícil
+
+Odália, [2026.12.17 22:08]
+Eu já to a12 dia , quero saber como ganhar dólar
+
+Raul Carvalho, [2026.12.17 22:08]
+Ficar mais de 5 dias sem usar a ferramenta de comunicação ou mais de 48 horas sem responder ao gerente pode resultar em desconto de pontos
+
+Gustavo Saraiva, [2026.12.17 22:09]
+Não importa se você precisar de qualquer informação ou imagem você pode enviar no grupo que todos nós vamos ajudar você
+
+Gustavo Saraiva, [2026.12.17 22:09]
+Você pode entrar em contato com o seu gerente conversar com ele que ele vai ajudar você a montar um plano para ajudar você a ganhar mais renda
+
+Edgar, [2026.12.17 22:10]
+eu sei que sim,mas se o grupo foi criado pra colocar informações não e preciso estar sempre a chatear
+
+Gustavo Saraiva, [2026.12.17 22:12]
+Talvez eles só queiram provar dessa forma que passaram pelo grupo para marcar presença
+
+TIMI--NO.08, [2026.12.17 22:12]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 22:12]
+🎉🎉🎉Através do vídeo, podemos ver que este parceiro partilhou a sua experiência real tanto no desenvolvimento da equipa como no levantamento de fundos. 
+
+Uma boa capacidade de execução e uma ação proativa são a base importante para o crescimento contínuo da equipa. Esperamos que todos troquem mais experiências, aprendam proativamente e se desenvolvam em conjunto.
+
+Edgar, [2026.12.17 22:13]
+mas e o dia todo isso
+
+Bernardes, [2026.12.17 22:13]
+Confirmo que esta informação é verdadeira, pois, devido a compromissos profissionais, estive alguns dias ausente e fui penalizado pelo Theodore com a dedução de pontos.
+
+Após a resolução desses mesmo, voltei a focar-me, porque é fundamental mantemo-nos ativos na ferramenta de comunicação, acompanhar as informações partilhadas e estar conscientes da importância da participação nestas reuniões, de forma a crescer em todos os sentidos, porque aprendemos todos os dias e melhoramos todos os dias...
+
+Gustavo Saraiva, [2026.12.17 22:15]
+Nós só podemos tentar ao máximo avisar a todos para não fazer isso mas agora no geral ainda está razoável antes havia muito mais saudações
+
+Silvestre Bettencourt Huerta, [2026.12.17 22:15]
+Não participar de treinamentos não divulgar o negócio e o dispositivo ficar muito tempo sem ativação também pode afetar os pontos
+
+Helena, [2026.12.17 22:18]
+boa noite família timi
+
+Meire, [2026.12.17 22:18]
+concordo com vc eu ja perdi código por tantos bom dia, boa tarde, boa noite, sim,ok,  e muito confuso isso  parece q muitos fazem por capricho a timi e um trabalho devem ter mais respeito
+
+ely, [2026.12.17 22:18]
+sim
+
+Edgar, [2026.12.17 22:19]
+pois não sabem respeitar quem entra de novo e só prejudicam
+
+Meire, [2026.12.17 22:20]
+quando começarem a perder ponto aprendem
+
+Francisco, [2026.12.17 22:20]
+Então qual é a relação entre o nível de pontos e a proporção de rendimento do dispositivo
+
+Edgar, [2026.12.17 22:21]
+pois mas pra isso o gestor tem de dar um aviso sério.alias de manhã colocaram o
+um aviso e não respeitaram
+
+Silvestre Bettencourt Huerta, [2026.12.17 22:22]
+De acordo com o regulamento da imagem 70 pontos ou mais correspondem a 100% de 61 a 69 pontos correspondem a 70% de 51 a 60 pontos correspondem a 50% de 31 a 50 pontos correspondem a 30%
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b9d24fe771192d07bff7237f29db78a5b107825f8ae2da9379203c1607fb8a6.png)
+[Contexto 2](../../assets/originals/0416cd7a3366945ba1cdd5c2464cdfd7dbc7dd93e64c7f8aad2c5be6dd10a6db.png)
+[Contexto 3](../../assets/originals/703d3fc02d4dc2a7764315a2b8b11448173e77a68b3f55cd654d8e054b9d8a0b.png)
+[Contexto 4](../../assets/originals/4a72dd7bbafafb4d2e238be78bb2f3a8f4321ab2f845e2ea6504c6849f00fbcf.png)
+[Contexto 5](../../assets/originals/60c088229e65552bffc16abbf915aa1a6e9ea6e177ac336ca192adb7017c3890.png)
+[Contexto 6](../../assets/originals/634016d8d5990d8c52d837b32489e4783819b3ad5d24caebfa4b9f3b27dfe1e2.png)
+[Contexto 7](../../assets/originals/ae38077a792052b1aba91bf1a9ef8be3f8c1793c63fba1ddd0869e6f7b8fa124.png)
+[Contexto 8](../../assets/originals/4fa41314229d71fdc10126f8f9a2ef8fdf54196ba449e335976c2b4d9fe5ed3d.png)
+
