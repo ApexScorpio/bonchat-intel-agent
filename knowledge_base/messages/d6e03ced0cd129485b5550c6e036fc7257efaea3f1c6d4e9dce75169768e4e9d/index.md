@@ -836,3 +836,176 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/72eaa809ef9bf45bee086af839f59a3b890f08a12c1d1fb99ad1a473f06abea2.png)
 [Contexto 8](../../assets/originals/fd8bdb889ddda05658bd6a3aaabe021d0bc42586ca160f0951f850b5c10e9ba1.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/6f673a12cf4f3b83bc871ac14c008f9183b48e4f9c31a1728dd6a520bb15fc51.png)
+
+```text
+cabeça, [2026.12.17 21:42]
+[ Foto ]
+
+Marlon Domingues, [2026.12.17 21:42]
+obrigado Theodore
+
+Iuliana Sacara, [2026.12.17 21:42]
+[ Foto ]
+
+OC, [2026.12.17 21:42]
+097315
+
+Iuliana Sacara, [2026.12.17 21:42]
+tambem tenho 0.88
+
+Ilto, [2026.12.17 21:42]
+0.65
+
+Anibal, [2026.12.17 21:42]
+0,46 thanks
+
+Alexandre Souza - Brasil, [2026.12.17 21:42]
+Obrigado pela Reunião
+
+Alice, [2026.12.17 21:42]
+1 .4
+
+Suely Domingues, [2026.12.17 21:42]
+Obrigado Theodore a reunião foi ótima
+
+Theodore, [2026.12.17 21:42]
+Envia-me por mensagem privada. Podes receber uma recompensa em dinheiro de 30 dólares.
+
+Cleitin, [2026.12.17 21:42]
+Obrigado
+
+Francisca, [2026.12.17 21:43]
+[ Foto ]
+
+Paulo, [2026.12.17 21:43]
+1.01
+
+Novosel, [2026.12.17 21:43]
+0.66 obrigada
+
+jefferson neves, [2026.12.17 21:43]
+Obrigado, Theodore!
+
+roxana montes, [2026.12.17 21:43]
+0.48
+
+Marcia Souza, [2026.12.17 21:43]
+0.03
+
+Tiago, [2026.12.17 21:43]
+[ Foto ]
+
+Elizângela 0linda, [2026.12.17 21:43]
+0.44
+
+Nilza Batista, [2026.12.17 21:43]
+0.21
+
+Luciana Monteiro, [2026.12.17 21:43]
+0.07
+
+Sónia, [2026.12.17 21:43]
+Obrigada,  até amanhã
+
+Samuel, [2026.12.17 21:43]
+Obrigado pela Reunião
+
+Hugo, [2026.12.17 21:43]
+Obrigado
+
+Laura, [2026.12.17 21:43]
+Obrigado pela Reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd8bdb889ddda05658bd6a3aaabe021d0bc42586ca160f0951f850b5c10e9ba1.png)
+[Contexto 2](../../assets/originals/64e18c16c9070bd4098d365f573db7355b2086b0ed558ecaeae9b0f2a6a8dda6.png)
+[Contexto 3](../../assets/originals/f163d41b816c897bede2767a546e6a71dcecfdaad4ef67469a46c789f5f37df1.png)
+[Contexto 4](../../assets/originals/21ce84bf010353830c39e019fc824a08b58dbf45ceed746142ae934590cd9d13.png)
+[Contexto 5](../../assets/originals/5c62f0fec3ba6ee68d89ca270acf196efb9c9f3013d8ddf849e445e921e1d7a1.png)
+[Contexto 6](../../assets/originals/c666c59384a83c541514c7e04cbbdaaa3102d7b01b40792612e7b67b7ea1c55f.png)
+[Contexto 7](../../assets/originals/39624e2804bab5b3d0e023a5ef213207d0005844880d7334fcfcc4f0fd943e45.png)
+[Contexto 8](../../assets/originals/6f673a12cf4f3b83bc871ac14c008f9183b48e4f9c31a1728dd6a520bb15fc51.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/eccf6c8cc097a3d4aa30368dc7caacdd9612a3f19e0966cbeccae45c9dcf7065.png)
+
+```text
+nunes, [2026.12.17 21:42]
+[ Foto ]
+
+Nuno Soares, [2026.12.17 21:42]
+0.03
+
+Theodore, [2026.12.17 21:42]
+👍👍👍
+
+Lana, [2026.12.17 21:42]
+[ Arquivo : IMG_2872.jpg ]
+
+mariana, [2026.12.17 21:42]
+0.71 obrigada 😃
+
+Alice, [2026.12.17 21:42]
+[ Foto ]
+
+Andrea Bispo, [2026.12.17 21:42]
+0.21 obrigado.
+
+barata, [2026.12.17 21:42]
+Obrigada
+
+nunes, [2026.12.17 21:42]
+Obrigado Teodoro
+
+Gustavo Gomes, [2026.12.17 21:42]
+obrigado theodore
+
+MORETTO, [2026.12.17 21:42]
+Valeu Theodore
+
+Brito, [2026.12.17 21:42]
+🙏
+
+Irailde, [2026.12.17 21:42]
+[ Foto ]
+
+kaue, [2026.12.17 21:42]
+Boa noite
+
+Junior Almeida, [2026.12.17 21:42]
+Qual número da sorte mesmo
+
+Junior Almeida, [2026.12.17 21:42]
+88,
+
+santos, [2026.12.17 21:42]
+obrigado Theodore
+
+Denis Cabral, [2026.12.17 21:42]
+música e dança, viajar, praias com águas quentes, futebol e voley na praia, muita dança e muita música, dicoteca, disco, e claro, muitos destilados com música alta. Malibu, caipirinha, Amarguinha, St. Remy, Amarula, Mojito, enfim, beber e dançar na praia, isso tudo e comendo bastante frutas na praia
+
+cabeça, [2026.12.17 21:42]
+[ Foto ]
+
+Marlon Domingues, [2026.12.17 21:42]
+obrigado Theodore
+
+Iuliana Sacara, [2026.12.17 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f673a12cf4f3b83bc871ac14c008f9183b48e4f9c31a1728dd6a520bb15fc51.png)
+[Contexto 2](../../assets/originals/ef819b3d67b6bd8b229ee4c040827eb54ac75c482ee5c50f43e2424472afa8ee.png)
+[Contexto 3](../../assets/originals/6f610392a65304dc6f9ad3199c9f8b3a7414504148bece90ce89b90f8dd5b61a.png)
+[Contexto 4](../../assets/originals/42c1d850f2286c65c05580edf266f856135cbecbe17c91f416d28d1f7366ce84.png)
+[Contexto 5](../../assets/originals/2d6b91c649184707f3f6e94c9383f2bf1d03ec1e419329fe0097fba5b77e69f2.png)
+[Contexto 6](../../assets/originals/51a32014c92e53af89dbcd56f0318ce5c0b4eea5ff9a6c3dab86086e7ba67c39.png)
+[Contexto 7](../../assets/originals/1692cc2ddbcbd8c104753167d621214ad6020c65b8ca9eb531edd8ab9f6d051c.png)
+[Contexto 8](../../assets/originals/eccf6c8cc097a3d4aa30368dc7caacdd9612a3f19e0966cbeccae45c9dcf7065.png)
+
