@@ -2062,3 +2062,206 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bbe46d706e1b44cb2e8d59efc133547b79c74c5ad83ab989703d7f6e269ecaec.png)
 [Contexto 8](../../assets/originals/e15570ab21b593763158cd9bcc2c8248e5a1f56ac0ad293ff1aa493840248642.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/dd841ad2dc248ae1a0028cac2e2d0b89c4d62f0a7186cf9de27c4f22ea3cf548.png)
+
+```text
+Ferr.:, [2026.12.17 21:33]
+[ Foto ]
+
+joao pedro, [2026.12.17 21:33]
+sim
+
+seven, [2026.12.17 21:33]
+meu hobbie é dormir
+
+Aliona, [2026.12.17 21:33]
+Eu já não tenho hobi o meu hobi só trabalho
+
+Ferr.:, [2026.12.17 21:33]
+Show
+
+barata, [2026.12.17 21:33]
+Me leva 🙏🥰
+
+Jacyra Sebastião, [2026.12.17 21:33]
+🙏
+
+Junior Almeida, [2026.12.17 21:33]
+Vem conhecer Brasil Theodoro
+
+Max, [2026.12.17 21:33]
+com 400000 se adianta
+
+Leonor, [2026.12.17 21:33]
+Sim
+
+Sónia, [2026.12.17 21:33]
+em 80 dias?
+
+Tania Martins, [2026.12.17 21:33]
+toppp 👏🏼👏🏼👏🏼 eu faço capoeira e gosto de tiro 🙂
+
+Anna Sofia, [2026.12.17 21:33]
+sim
+
+Daisy, [2026.12.17 21:33]
+Pode começar por Portugal
+
+cintia cortes, [2026.12.17 21:33]
+Eu tenho medo de altura 🤣
+
+costa, [2026.12.17 21:33]
+Eu quero 💪
+
+melo, [2026.12.17 21:33]
+O meu é uma autocaravana, viajar o mundo todo 🍀
+
+Theodore, [2026.12.17 21:33]
+O que eu quero dizer com desportos intensos e emocionantes são desportos radicais. Não pensem em coisas disparatadas.
+
+Lana, [2026.12.17 21:33]
+Eu também, não esquece levar me também 🤣🥰
+
+Paulo Ramalho, [2026.12.17 21:33]
+mergulho adorava fazer  e paraquedismo top
+
+Ana, [2026.12.17 21:34]
+😂😂😂😂😂
+
+Victor, [2026.12.17 21:34]
+Boa noite timi
+
+susana, [2026.12.17 21:34]
+nem pensar
+
+risi loja, [2026.12.17 21:34]
+Ahahah
+
+Jorgedias, [2026.12.17 21:34]
+🤣🤣🤣🤣
+
+Maria, [2026.12.17 21:34]
+é para sermos criativos
+
+michele, [2026.12.17 21:34]
+🤣🤣🤣
+
+Sandra sousa, [2026.12.17 21:34]
+desejo que realize seus sonhos Theodoro
+
+paulo h, [2026.12.17 21:34]
+Vamos fazer hopejump !!
+
+maria quintinhas, [2026.12.17 21:34]
+theodore se quer ver o fim da terra venha visitar o algarve  sagres e o fim da terra
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/911e389859adcb9145795f5c984c3174b5295f1d7a3e95dbffe71fe18aec675a.png)
+[Contexto 2](../../assets/originals/0cddab3cd490b0a5ff6091e42b944ce7f04be3683b3624c2f9e2fd6fd3905d34.png)
+[Contexto 3](../../assets/originals/a9466354fb2a8e5217152f17d29b35d51d6936b4b6cc163d4e57d89b5517b7ae.png)
+[Contexto 4](../../assets/originals/1cb8fa604d40c17a5ccb3358edae8d21c450009b080f64f44c48211fc6059873.png)
+[Contexto 5](../../assets/originals/f6ea8206012f8e1ab3279fe4e3bedde9269e4dc1b6a5b4d6c511cac7dcad4140.png)
+[Contexto 6](../../assets/originals/64cc8fb34f880971c43332a56354773ffa2207cd709e1546a777acb9e7eafd4a.png)
+[Contexto 7](../../assets/originals/9876361a5116377d1ad7baea77bb4634b41d7ac0fd98ae3b1154596a04cd1073.png)
+[Contexto 8](../../assets/originals/dd841ad2dc248ae1a0028cac2e2d0b89c4d62f0a7186cf9de27c4f22ea3cf548.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/247f55e789e8eeb18e3d77038a8635c96214380a5fadbee90f78d157839d1a29.png)
+
+```text
+Zânia, [2026.12.17 21:32]
+sim
+
+Fernando, [2026.12.17 21:32]
+Não tem nada caro, o Real é que não vale nada.
+
+Paulo Ramalho, [2026.12.17 21:32]
+sim
+
+lopes, [2026.12.17 21:32]
+Sim
+
+Luiz, [2026.12.17 21:32]
+sim
+
+Andrea Bispo, [2026.12.17 21:32]
+Sim.  Obrigado.
+
+Tiago, [2026.12.17 21:32]
+@Theodore sim consegui tão sonhada liberdade financeira
+
+Tania Martins, [2026.12.17 21:32]
+o que fazes Theodore de desporto?
+
+Rodrigo Carvalho, [2026.12.17 21:32]
+[ Foto ]
+
+Gustavo, [2026.12.17 21:32]
+Sim
+
+Denis Cabral, [2026.12.17 21:32]
+CONHECER
+
+maria quintinhas, [2026.12.17 21:33]
+a saúde  vale mais que a furtuna toda do mundo
+
+melo, [2026.12.17 21:33]
+Gosto de esportes radicais 😅
+
+Salomé, [2026.12.17 21:33]
+[ Foto ]
+
+Ferr.:, [2026.12.17 21:33]
+Sim
+
+Adaisa, [2026.12.17 21:33]
+sim
+
+Claudia, [2026.12.17 21:33]
+sim
+
+Theodore, [2026.12.17 21:33]
+Por exemplo, escalada, paraquedismo e mergulho — gosto muito de todos. Também tenho um sonho: o meu sonho é dar a volta ao mundo.
+
+Miguel, [2026.12.17 21:33]
+Sim
+
+Alexandra Salvador, [2026.12.17 21:33]
+que tipo ?
+
+pedro, [2026.12.17 21:33]
+Claro que sim
+
+Ferr.:, [2026.12.17 21:33]
+[ Foto ]
+
+joao pedro, [2026.12.17 21:33]
+sim
+
+seven, [2026.12.17 21:33]
+meu hobbie é dormir
+
+Aliona, [2026.12.17 21:33]
+Eu já não tenho hobi o meu hobi só trabalho
+
+Ferr.:, [2026.12.17 21:33]
+Show
+
+barata, [2026.12.17 21:33]
+Me leva 🙏🥰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df2b9a301596545e4572d9e42577cdc6a346c72ac80163ea2163c8aef51a1ed2.png)
+[Contexto 2](../../assets/originals/6bf8951133c1b242892cf1fd940942d79f300daa4e398db54c48139d26dc59ec.png)
+[Contexto 3](../../assets/originals/06dcce23d3f911dd4f91c9c19519c0af14be389f042f6b48914a8139687d6c42.png)
+[Contexto 4](../../assets/originals/0e100a3ca7d89bd82a20167e619e698761d3019a04d8677842ff553678a01f3d.png)
+[Contexto 5](../../assets/originals/a5006c7b96a4d1fa6f936264a6afc18e2cbbfc6b8d52c3141ea184b4ce1bf8aa.png)
+[Contexto 6](../../assets/originals/8a160e42e93cb2cfd5053766e99a48a5c4f75be10b2ebcdb6c28fc7c55a69337.png)
+[Contexto 7](../../assets/originals/ac2f6cdcfcf20fd45311ce665c3edbdf71c6cb82b7a4c7d0e761e2fc32e02b51.png)
+[Contexto 8](../../assets/originals/247f55e789e8eeb18e3d77038a8635c96214380a5fadbee90f78d157839d1a29.png)
+
