@@ -4548,3 +4548,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b2269b35c5fb578c2093633938a6d9d47ab9bd87a5b059b23209abc1398a7643.png)
 [Contexto 8](../../assets/originals/4bacc14c784c5331879ce733f7779c1545592fa7527f5cf3b4f605096e5677d8.png)
 
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/985e4d53009529151c375fcd102aa7fb5efa7e00fea48a3bf504a668b9d597ca.png)
+
+```text
+Ferr.:, [2026.12.17 21:33]
+Sim
+
+Adaisa, [2026.12.17 21:33]
+sim
+
+Claudia, [2026.12.17 21:33]
+sim
+
+Theodore, [2026.12.17 21:33]
+Por exemplo, escalada, paraquedismo e mergulho — gosto muito de todos. Também tenho um sonho: o meu sonho é dar a volta ao mundo.
+
+Miguel, [2026.12.17 21:33]
+Sim
+
+Alexandra Salvador, [2026.12.17 21:33]
+que tipo ?
+
+pedro, [2026.12.17 21:33]
+Claro que sim
+
+Ferr.:, [2026.12.17 21:33]
+[ Foto ]
+
+joao pedro, [2026.12.17 21:33]
+sim
+
+seven, [2026.12.17 21:33]
+meu hobbie é dormir
+
+Aliona, [2026.12.17 21:33]
+Eu já não tenho hobi o meu hobi só trabalho
+
+Ferr.:, [2026.12.17 21:33]
+Show
+
+barata, [2026.12.17 21:33]
+Me leva 🙏🥰
+
+Jacyra Sebastião, [2026.12.17 21:33]
+🙏
+
+Junior Almeida, [2026.12.17 21:33]
+Vem conhecer Brasil Theodoro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a8b24da0cd45a6965eeabad4bfc16154e12eaff290cdfcc95b881a96010747f.png)
+[Contexto 2](../../assets/originals/2d37c1047abbb2f17c97ee5c50f5ca04daf27081111c0c78621331c1cc49fdf8.png)
+[Contexto 3](../../assets/originals/93eed2d1360b642d9f471d9cb70437732ad81c9b7c77235b5f07d18fc84884a7.png)
+[Contexto 4](../../assets/originals/b15b05277a57722c7bdc2357b5541ca6160a062d91b94b317dec3a866f256672.png)
+[Contexto 5](../../assets/originals/38cd6b84725093436a80afd4854e8534410abd931441f0944f224ffb072901cb.png)
+[Contexto 6](../../assets/originals/3ef84cf8ef3f132d3fd73380d529e059c21772fba93d423aee86066e15d786bc.png)
+[Contexto 7](../../assets/originals/a5b1a35d0b215e15d7eb450f45a49fa172dea67713e37a1afe69941682fc01f8.png)
+[Contexto 8](../../assets/originals/985e4d53009529151c375fcd102aa7fb5efa7e00fea48a3bf504a668b9d597ca.png)
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/48845702abbcd71c1ac6ff0161dd277536939ee17e6cdbdc27f88e2a295fdc32.png)
+
+```text
+Rodrigo Carvalho, [2026.12.17 21:32]
+[ Foto ]
+
+Gustavo, [2026.12.17 21:32]
+Sim
+
+Denis Cabral, [2026.12.17 21:32]
+CONHECER
+
+maria quintinhas, [2026.12.17 21:33]
+a saúde  vale mais que a furtuna toda do mundo
+
+melo, [2026.12.17 21:33]
+Gosto de esportes radicais 😅
+
+Salomé, [2026.12.17 21:33]
+[ Foto ]
+
+Ferr.:, [2026.12.17 21:33]
+Sim
+
+Adaisa, [2026.12.17 21:33]
+sim
+
+Claudia, [2026.12.17 21:33]
+sim
+
+Theodore, [2026.12.17 21:33]
+Por exemplo, escalada, paraquedismo e mergulho — gosto muito de todos. Também tenho um sonho: o meu sonho é dar a volta ao mundo.
+
+Miguel, [2026.12.17 21:33]
+Sim
+
+Alexandra Salvador, [2026.12.17 21:33]
+que tipo ?
+
+pedro, [2026.12.17 21:33]
+Claro que sim
+
+Ferr.:, [2026.12.17 21:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8dca5baef468e985255e28434b20347dd76b0f75ff2b1d941da36b2668be1271.png)
+[Contexto 2](../../assets/originals/1765e432d80b72d991a11162b7b143a8ca71b420643d1f0e8fb5fe950bf4860d.png)
+[Contexto 3](../../assets/originals/35bf83f11967131d868721f636c7fd4095f82e8f3e389c65bcd8817500c69be5.png)
+[Contexto 4](../../assets/originals/09c48e6c90d0dd742804714a8159ba0028bca492913a7b6c8e89c749a2e3308f.png)
+[Contexto 5](../../assets/originals/927a2d87e6016e54cb134a5ce1a57da8e30286556e69e8de26f03fd62987774c.png)
+[Contexto 6](../../assets/originals/b5734d154b3c766d41a47c133f6c9bb1cc63d3ea4e073b93f5f5d45736ad852c.png)
+[Contexto 7](../../assets/originals/c57b719039ec6c921893911c6df8463266f5a0281fe242d2f9a6028d7f4f857c.png)
+[Contexto 8](../../assets/originals/48845702abbcd71c1ac6ff0161dd277536939ee17e6cdbdc27f88e2a295fdc32.png)
+
