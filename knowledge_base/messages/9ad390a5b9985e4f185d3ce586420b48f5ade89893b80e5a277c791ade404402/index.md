@@ -5815,3 +5815,232 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0dc710978fdf324d3171d7febcb86eac3ead70451c6f9c76167e5c02dcf511ec.png)
 [Contexto 8](../../assets/originals/0c2a6da7c5b76bbbcf5ce8cdbd4e233a4d58493a5c6b27af1c412c65d0f30a51.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/29e4ee4fbd8939da327851809d288c5a84dfcda32f4a4dafd32c42f26d73c47c.png)
+
+```text
+Rogério, [2026.12.17 16:09]
+sim
+
+Iulian ghet, [2026.12.17 16:09]
+certo
+
+Rosa Santos, [2026.12.17 16:09]
+Sim
+
+TIMI, [2026.12.17 16:09]
+[ Foto ]
+
+TIMI, [2026.12.17 16:09]
+I. O recomendante recebe ainda uma recompensa extra de 50% pelo recrutamento!
+
+Recrutar T3: recompensa original de 56 USDT, agora 84 USDT.
+Recrutar T4: recompensa original de 195 USDT, agora 292,5 USDT.
+Recrutar T5: recompensa original de 405 USDT, agora 607,5 USDT.
+
+TIMI, [2026.12.17 16:10]
+II. Benefício de experiência exclusivo para novos parceiros!
+
+Compra T3: usufrui de 3 dias de experiência do dispositivo T4.
+Compra T4: usufrui de 5 dias de experiência do dispositivo T5.
+Compra T5: usufrui de 7 dias de experiência do dispositivo T6.
+📅 Período da atividade: 14 a 20 de dezembro.
+
+TIMI, [2026.12.17 16:10]
+Esperamos que todos participem ativamente, ajudando-se a si próprios a ganhar recompensas e, ao mesmo tempo, ajudando também os novos amigos a ganhar recompensas.
+
+TIMI, [2026.12.17 16:11]
+——————————————————————
+
+TIMI, [2026.12.17 16:11]
+[ Vídeo ]
+
+TIMI, [2026.12.17 16:14]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+🚲 Mobilidade verde, escolha a TIMI!
+
+Escolha as bicicletas partilhadas da TIMI e integre a proteção ambiental no seu dia a dia. Além da conveniência de deslocação, a segurança também não pode ser ignorada! Em cada viagem, use corretamente o capacete, verifique se está em bom estado e se está bem apertado, para acrescentar uma garantia de segurança a cada deslocação.
+
+💚 Mobilidade verde, começa na TIMI; condução segura, começa por usar corretamente o capacete!
+
+TIMI, [2026.12.17 16:14]
+——————————————————
+
+TIMI, [2026.12.17 16:14]
+Agora, pedimos a todos os parceiros que publiquem a imagem e o texto acima em qualquer rede social (Facebook, Instagram, YouTube, TikTok, X (Twitter)). Depois de concluírem, partilhem uma captura de ecrã no grupo.
+
+TIMI, [2026.12.17 16:14]
+Partilhar é uma obrigação básica de cada parceiro, e também uma forma importante de ampliar a influência da TIMI e impulsionar o desenvolvimento conjunto da equipa.
+
+TIMI, [2026.12.17 16:14]
+Esperamos que cada parceiro que participa nesta interação vá agora publicar algo nas redes sociais e depois partilhe uma captura de ecrã.
+
+Daqui a 3 minutos vou partilhar o número da sorte, para que todos possam receber recompensas.
+
+TIMI, [2026.12.17 16:16]
+Por favor, não enviem "OK" nem "Sim".
+Se não publicaram nas redes sociais, podem optar por publicar depois de terminar a interação; se já publicaram, são bem-vindos a partilhar a captura de ecrã.
+
+Rodrigo Carvalho, [2026.12.17 16:16]
+Postado
+
+Narciso, [2026.12.17 16:16]
+[ Foto ]
+
+Gouveia, [2026.12.17 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d77a4a2b209e7fcc5d0626f9b003ccd51d8dc83f1d33e2457322e70ce3361660.png)
+[Contexto 2](../../assets/originals/1789ef9c1c8e2c23ce7af491b9155b2f1752a2dce5a57fe397458debacd4a309.png)
+[Contexto 3](../../assets/originals/108f47a3bb2ae34fd5ce8097e786f18d2d52c2e6829fcbf63b5a5f6220b87f27.png)
+[Contexto 4](../../assets/originals/f470912b6fc5570999a114c9612bce7cfda0fef4e788c6bf94304510ba29d47a.png)
+[Contexto 5](../../assets/originals/b5ce7d3385a5c8cf8e08caf830f340ed1122406284d41c81c2cc7108a5a4826c.png)
+[Contexto 6](../../assets/originals/dd60ebfb705892ec2c68359eb1b41ae0679e73581177abee22867c156e7a101b.png)
+[Contexto 7](../../assets/originals/c484d1d0c015a0e6be71fff2b8da191770ea96c07da1e09b17242762a662618c.png)
+[Contexto 8](../../assets/originals/29e4ee4fbd8939da327851809d288c5a84dfcda32f4a4dafd32c42f26d73c47c.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/0e01e911ec78019a185f0c8c3a892617760e509d7be68aae7e049b164dbb81a8.png)
+
+```text
+Maria, [2026.12.17 16:09]
+sim
+
+Rita, [2026.12.17 16:09]
+sim
+
+Inês Barbosa, [2026.12.17 16:09]
+Sim
+
+Bernardo, [2026.12.17 16:09]
+Sim
+
+Anabela Pires, [2026.12.17 16:09]
+Sim
+
+Hugo Costa, [2026.12.17 16:09]
+sim
+
+Jo, [2026.12.17 16:09]
+sim
+
+E Neto, [2026.12.17 16:09]
+sim
+
+Suzana Dos Anjos Rodrigues, [2026.12.17 16:09]
+sim
+
+Fevia, [2026.12.17 16:09]
+Sim
+
+Elisabete Fernanda, [2026.12.17 16:09]
+sim
+
+Lucília, [2026.12.17 16:09]
+sim
+
+kelsonn, [2026.12.17 16:09]
+sim
+
+Diana Almeida, [2026.12.17 16:09]
+claro que sim, faltam poucos dias
+
+Alessandra, [2026.12.17 16:09]
+sim
+
+Mungongo, [2026.12.17 16:09]
+Ya
+
+Íris Fernandes, [2026.12.17 16:09]
+Plano perfeito para formar equipa
+
+Alexandra Salvador, [2026.12.17 16:09]
+Obrigado
+
+João Morrão, [2026.12.17 16:09]
+BOM dia caríssimo
+
+Isabel, [2026.12.17 16:09]
+sim
+
+Gustavo Gomes, [2026.12.17 16:09]
+estou trabalhando
+
+Simoes1974, [2026.12.17 16:09]
+Sim
+
+Costa, [2026.12.17 16:09]
+sim
+
+Moacir_Teodoro, [2026.12.17 16:09]
+sim
+
+ingrid, [2026.12.17 16:09]
+Sim
+
+Denis Cabral, [2026.12.17 16:09]
+sim
+
+Araújo, [2026.12.17 16:09]
+sim
+
+Mary B., [2026.12.17 16:09]
+sim
+
+Isabelly, [2026.12.17 16:09]
+Sim
+
+Rogerio, [2026.12.17 16:09]
+s
+
+Vitorino, [2026.12.17 16:09]
+sim
+
+Laura, [2026.12.17 16:09]
+sim
+
+Alisya, [2026.12.17 16:09]
+Sim
+
+ANELIZA RODRIGUES, [2026.12.17 16:09]
+Sim
+
+cida, [2026.12.17 16:09]
+Sim
+
+Rogério, [2026.12.17 16:09]
+sim
+
+Iulian ghet, [2026.12.17 16:09]
+certo
+
+Rosa Santos, [2026.12.17 16:09]
+Sim
+
+TIMI, [2026.12.17 16:09]
+[ Foto ]
+
+TIMI, [2026.12.17 16:09]
+I. O recomendante recebe ainda uma recompensa extra de 50% pelo recrutamento!
+
+Recrutar T3: recompensa original de 56 USDT, agora 84 USDT.
+Recrutar T4: recompensa original de 195 USDT, agora 292,5 USDT.
+Recrutar T5: recompensa original de 405 USDT, agora 607,5 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29e4ee4fbd8939da327851809d288c5a84dfcda32f4a4dafd32c42f26d73c47c.png)
+[Contexto 2](../../assets/originals/b65ff26e041f4af8380a05df866938bb301b6aa6b042701fb215f73e0c331064.png)
+[Contexto 3](../../assets/originals/5d050c66360909236cb07f2b756a66a357f6a6c7d29f8b54705571dee499587c.png)
+[Contexto 4](../../assets/originals/18809fc16d61403a773f25354956f919f0c09ba1a0e4f950db62bae23c7cba7a.png)
+[Contexto 5](../../assets/originals/5ee033e1c0c3083f2c89c373f67228b33eac17c778ed55ee356eaed55aa8a7dd.png)
+[Contexto 6](../../assets/originals/1f1c8750304a857b1ab1678ce561b23ac011f35822c248ddad002eacb4c44b11.png)
+[Contexto 7](../../assets/originals/e02e09737fe4ac10220366820b10d2f7c375e1b5f52fb69c0051499746d44e14.png)
+[Contexto 8](../../assets/originals/0e01e911ec78019a185f0c8c3a892617760e509d7be68aae7e049b164dbb81a8.png)
+
