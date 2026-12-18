@@ -7613,3 +7613,233 @@ Grimeneza, [2026.12.17 13:56]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/841e7c0e7e065b2ee290f0ea76d6a44aed6b9352bb0805080c77660f690d0bc7.png)
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/f9476a69e3654e778e07d2f6facb9831f2e73e18486d8258e132359bd8bd6e66.png)
+
+```text
+Raul Carvalho, [2026.12.17 13:54]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+Maylon Diniz, [2026.12.17 13:55]
+[ Foto ]
+
+Maylon Diniz, [2026.12.17 13:55]
+[ Vídeo ]
+
+Maylon Diniz, [2026.12.17 13:55]
+Olá a todos, sou o Maylon!
+
+Completei o desafio de 15 dias para novos membros, consegui recrutar um parceiro e recebi estas recompensas:
+
+🏆 Recompensa de recrutamento: 56 USDT
+🏆 Recompensa do desafio de 15 dias: 50 USDT
+🏆 Recompensa de pontos: 3 pontos
+
+Um obrigado especial aos meus amigos Jonathan e Alexey por todo o apoio e ajuda! A seguir, o meu objetivo é subir a agente, continuar a melhorar e desenvolver a minha equipa. Basta estar disposto a agir e a persistir, que há sempre oportunidade de colher os frutos do próprio esforço! 💪
+
+Grimeneza, [2026.12.17 13:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/841e7c0e7e065b2ee290f0ea76d6a44aed6b9352bb0805080c77660f690d0bc7.png)
+[Contexto 2](../../assets/originals/8987cad315efa37810fe499873a73fabca73436c3aa0ff002dfd43500a86f29a.png)
+[Contexto 3](../../assets/originals/e52a799419214305b6b9b944f55c5adfbff18c82a834e77854c8664115963e1a.png)
+[Contexto 4](../../assets/originals/53192a51397d5be84c5e7ae477d682ca6012136df63dd98dbd03c06358720df3.png)
+[Contexto 5](../../assets/originals/4d2642a0212ef2fbd43af7fb06738831e2859d369d5935d8c332df4b855d2436.png)
+[Contexto 6](../../assets/originals/b1430bb5cfb72c398e6faf7ea22494049b3a166c222928b4a2628d1b71caccb0.png)
+[Contexto 7](../../assets/originals/2abf670397837ee939713c55524dfde12ff562378a134525ef9872683e7a2c46.png)
+[Contexto 8](../../assets/originals/f9476a69e3654e778e07d2f6facb9831f2e73e18486d8258e132359bd8bd6e66.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/1c2e3a0c847f3d2f79ae5b180cd6984ded1f9a1bfd9ab0c848c948c6295a96dc.png)
+
+```text
+Heverton, [2026.12.17 13:44]
+[ Foto ]
+
+Heverton, [2026.12.17 13:44]
+ontem realizamos mais um jantar de apresentação da TIMI, duas pessoas investiram e saíram com equipamento T4 cada! vamos pra cima!
+
+Dida, [2026.12.17 13:44]
+0,71
+
+Raul Carvalho, [2026.12.17 13:46]
+Excelente 👏🏻👏🏻
+
+TIMI--NO.08, [2026.12.17 13:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 13:48]
+🎉🎉🎉 Parabéns ao Isac por ter ajudado o seu subordinado Valtemi a ser promovido a S Elite!
+
+💰 Obteve com sucesso 200 USDT de recompensa Elite por formação de equipa! 💰
+
+Rosi Soares, [2026.12.17 13:49]
+Apoiamos o excelente gestor James Vicky, o melhor 🌟
+
+Carlos Coimbra, [2026.12.17 13:49]
+[ Foto ]
+
+Carlos Coimbra, [2026.12.17 13:50]
+obrigado timi ... nunca falhou
+
+isabelle, [2026.12.17 13:51]
+bonjour
+
+TIMI, [2026.12.17 13:52]
+[ Vídeo ]
+
+TIMI, [2026.12.17 13:52]
+🎉 Desde que me juntei à TIMI, já concluí um total de 23 levantamentos! Cada chegada à conta é um registo real e também testemunha a minha experiência de participação. Todos são bem-vindos a conhecer, trocar impressões e verificar pessoalmente os registos e o processo de levantamento, para testemunharmos juntos cada passo do crescimento!
+
+Raul Carvalho, [2026.12.17 13:54]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9476a69e3654e778e07d2f6facb9831f2e73e18486d8258e132359bd8bd6e66.png)
+[Contexto 2](../../assets/originals/e6288d68a0edf62a907403f071561b06f27fdb1c466a78b0ae4992ec135b21cb.png)
+[Contexto 3](../../assets/originals/fc839a8bc89634fe4cb49591eb4d3ba36073748e21fd4829aab0629ffd9ef8f8.png)
+[Contexto 4](../../assets/originals/90ee5a7fd1d689ff23bd27eb7f40410bd21f0e06855366b42a22595a029e20da.png)
+[Contexto 5](../../assets/originals/babdf43e4500052584a226db989f37665e82a926d86348caf2bcffd22b794998.png)
+[Contexto 6](../../assets/originals/8ebc3aa6659d2d4f60c1172ee4edaaac5f0d02c632cbd16704f329968ffb3b21.png)
+[Contexto 7](../../assets/originals/48df1a1c4046fede14789457e23a61ebe51f01e7f053ec659c31bb2053707619.png)
+[Contexto 8](../../assets/originals/1c2e3a0c847f3d2f79ae5b180cd6984ded1f9a1bfd9ab0c848c948c6295a96dc.png)
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/b449a9181a77542bf516ce8d9fb3c8d6e20b9439f86f3f53440cd93a2eea1e5d.png)
+
+```text
+Infinity, [2026.12.17 13:43]
+[ Foto ]
+
+Infinity, [2026.12.17 13:43]
+[ Foto ]
+
+Infinity, [2026.12.17 13:43]
+[ Foto ]
+
+Infinity, [2026.12.17 13:43]
+[ Foto ]
+
+Heverton, [2026.12.17 13:44]
+[ Foto ]
+
+Heverton, [2026.12.17 13:44]
+[ Foto ]
+
+Heverton, [2026.12.17 13:44]
+ontem realizamos mais um jantar de apresentação da TIMI, duas pessoas investiram e saíram com equipamento T4 cada! vamos pra cima!
+
+Dida, [2026.12.17 13:44]
+0,71
+
+Raul Carvalho, [2026.12.17 13:46]
+Excelente 👏🏻👏🏻
+
+TIMI--NO.08, [2026.12.17 13:48]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ee6f1374cae9e0a146c4308cf70107f4a83d96f2a81d9360e9cf44d09381901.png)
+[Contexto 2](../../assets/originals/1563dc63a2b99bd4bd98425e9a23a65df0a481926b62488cecd42469cf194613.png)
+[Contexto 3](../../assets/originals/13a3eefedb396dea37600226e213946466a8fa1c12be730b5cddd28f3cbfd4e2.png)
+[Contexto 4](../../assets/originals/139f4fab4ef61bba6e5dab828404a90ab8cec259cb7a447c0d0d3b2976575414.png)
+[Contexto 5](../../assets/originals/9afd2c0e258392be5cd81ac7a9c0c626b7abb8a50e439bf600bb85133e834e14.png)
+[Contexto 6](../../assets/originals/b4171628ec977186525308f898fbd6787a0ff0ca8c2b23fff3624880fca58f17.png)
+[Contexto 7](../../assets/originals/3d7583f4d01990e7adfe3e3f66e141c5eb6d479b1f878d70f2d371fcd1d65d3c.png)
+[Contexto 8](../../assets/originals/b449a9181a77542bf516ce8d9fb3c8d6e20b9439f86f3f53440cd93a2eea1e5d.png)
+
