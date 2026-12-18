@@ -7024,3 +7024,196 @@ boa tarde meu primeiro saque da TIMI Mall obrigado James e Timi gratidão 🙏
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/709ce2c96f40457649d24b2aa6e25f7eb441d8403853d17d8126f140743e6bcb.png)
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/307d16b9e546117aa589f46182563aa75c4d33b4bc96cd5e61d65a8849ac8898.png)
+
+```text
+Carlos Samuel de Sousa, [2026.12.17 14:54]
+Nesta outra, já com o rendimento de pouco mais de um mês, como podem verificar, já está o valor para pagar o up grade e o meu rendimento desde o início.
+
+Carlos Samuel de Sousa, [2026.12.17 14:54]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.17 14:54]
+prontinho para o up grade
+
+Carlos Samuel de Sousa, [2026.12.17 14:54]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.17 14:54]
+A desejada aquisição de um instrumento de trabalho que gera um dos rendimentos mais importantes
+
+Carlos Samuel de Sousa, [2026.12.17 14:54]
+[ Arquivo : VID-20261217-WA0010.mp4 ]
+
+Hisa, [2026.12.17 14:54]
+[ Foto ]
+
+Hisa, [2026.12.17 14:55]
+Olá a todos, sou a Hisa. Acabei de convidar dois amigos para se juntarem ao TIMI.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+Os meus amigos receberam 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Gustavo Saraiva, [2026.12.17 14:56]
+Pode servir como referência mas ainda é preciso ver as condições do local não dá para determinar diretamente
+
+MORETTO, [2026.12.17 14:57]
+👏
+
+Edite, [2026.12.17 15:00]
+[ Foto ]
+
+Raul Carvalho, [2026.12.17 15:00]
+E a licença de publicidade o direito de uso do local e os custos também precisam ser confirmados com antecedência
+
+Edite, [2026.12.17 15:00]
+boa tarde meu primeiro saque da TIMI Mall obrigado James e Timi gratidão 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/709ce2c96f40457649d24b2aa6e25f7eb441d8403853d17d8126f140743e6bcb.png)
+[Contexto 2](../../assets/originals/1bf57a9b0705cd00e29a23fda6c35b8427e8afd99667775b50723ec7aafe1383.png)
+[Contexto 3](../../assets/originals/98402e5652d0ebbbe160191090dacd256ec49f61356231298e7448ee2722ca18.png)
+[Contexto 4](../../assets/originals/d752a61a4e3f5f98a19d82bcb0fa8f0143575caed4f6c8d9e87561545bab7422.png)
+[Contexto 5](../../assets/originals/a0a96cd89e22852efbbcd61b8b9734122d7c65637f243b85d57b596721e300c6.png)
+[Contexto 6](../../assets/originals/44cf16c4262f4498711389ae32c1e648dc6ec2030b283ee1818dcbf7329ad4a0.png)
+[Contexto 7](../../assets/originals/4172d31dd292f9b45e8e2c083c9bd2e969da77185d5dc03b177265257ded6526.png)
+[Contexto 8](../../assets/originals/307d16b9e546117aa589f46182563aa75c4d33b4bc96cd5e61d65a8849ac8898.png)
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/0fb326716c9b038d759b4de9c04b6036f1d10be8a40c98ff19b3a0012f97a081.png)
+
+```text
+TIMI, [2026.12.17 14:49]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+Karollayne, [2026.12.17 14:50]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano 🏆
+
+Duarte, [2026.12.17 14:51]
+Se já houver anúncios de outras marcas por perto isso significa que o local é mais adequado
+
+Hisa, [2026.12.17 14:51]
+[ Foto ]
+
+Hisa, [2026.12.17 14:52]
+Convidei um amigo para se juntar ao TIMI com sucesso. Ele já tem o dispositivo T4, tornou-se parceiro TIMI e ainda pode usufruir de 5 dias de rendimentos do dispositivo T5.
+
+Carlos Samuel de Sousa, [2026.12.17 14:54]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.17 14:54]
+nesta foto podem perceber os valores que tenho recebido, até ao dia em que decidi avançar para a TI 06.
+
+Carlos Samuel de Sousa, [2026.12.17 14:54]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.17 14:54]
+Nesta outra, já com o rendimento de pouco mais de um mês, como podem verificar, já está o valor para pagar o up grade e o meu rendimento desde o início.
+
+Carlos Samuel de Sousa, [2026.12.17 14:54]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.17 14:54]
+prontinho para o up grade
+
+Carlos Samuel de Sousa, [2026.12.17 14:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65acbeaa4489616f8ca99eda094621d3b927c47787be2b129de98e9f22d63207.png)
+[Contexto 2](../../assets/originals/8d2e67e4d2933846cd611b00487f3f5faa56e96cd90150128e2875c8daa6684c.png)
+[Contexto 3](../../assets/originals/089f1277c5d4a16f435714ba08f9ec59e147ca72b9fb1f86c3a5fa10fe518f68.png)
+[Contexto 4](../../assets/originals/a4235914974da2a16a9fe0ea979581c218b7d43a02d1159837c4fc1127e953b2.png)
+[Contexto 5](../../assets/originals/d261f05b8f6d081a07ba7b524bf774e09342023c025f54475e8a3cb5a3424ac4.png)
+[Contexto 6](../../assets/originals/3b2e3c27b4229aaa779741b104c685757eca350ee3d34ab5edd9ab6a6a1c46c6.png)
+[Contexto 7](../../assets/originals/79cb946523c4eaaa25c38721fda0eb8153e5121ab9dc809bcb961b2280fb4f53.png)
+[Contexto 8](../../assets/originals/0fb326716c9b038d759b4de9c04b6036f1d10be8a40c98ff19b3a0012f97a081.png)
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/a6a7fa9a4f92070ed970193236618adcdf416290485fa2578b6299675fb73df3.png)
+
+```text
+Duarte, [2026.12.17 14:30]
+Então quando encontrarmos locais adequados no dia a dia também podemos recomendá-los à empresa
+
+João silva, [2026.12.17 14:31]
+boa tarde
+
+Gustavo Saraiva, [2026.12.17 14:32]
+Claro que pode por exemplo ruas comerciais perto de shoppings ou estradas com maior fluxo de pessoas
+
+rosangela, [2026.12.17 14:36]
+Boa tarde
+
+Raul Carvalho, [2026.12.17 14:37]
+Mas não basta olhar apenas o fluxo de pessoas também é preciso observar se o outdoor é chamativo se há alguma obstrução
+
+ci, [2026.12.17 14:37]
+Oii boa tarde
+
+Duarte, [2026.12.17 14:40]
+Se encontrar um local adequado como deve ser enviado
+
+MENTE MILIONÁRIA, [2026.12.17 14:42]
+bom dia
+
+MENTE MILIONÁRIA, [2026.12.17 14:43]
+eu estou simplesmente impactado com a Timi
+
+Gustavo Saraiva, [2026.12.17 14:43]
+Pode primeiro tirar fotos do local registrar o endereço específico e o ambiente ao redor e depois entregar ao gerente para análise
+
+MENTE MILIONÁRIA, [2026.12.17 14:43]
+quanto mais estudo e converso com minha esposa a respeito fico mais animado
+
+Silva, [2026.12.17 14:45]
+[ Foto ]
+
+Raul Carvalho, [2026.12.17 14:49]
+É melhor tirar fotos de vários ângulos assim o gerente também pode entender mais claramente a situação do local
+
+TIMI, [2026.12.17 14:49]
+[ Foto ]
+
+TIMI, [2026.12.17 14:49]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+Karollayne, [2026.12.17 14:50]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano 🏆
+
+Duarte, [2026.12.17 14:51]
+Se já houver anúncios de outras marcas por perto isso significa que o local é mais adequado
+
+Hisa, [2026.12.17 14:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0fb326716c9b038d759b4de9c04b6036f1d10be8a40c98ff19b3a0012f97a081.png)
+[Contexto 2](../../assets/originals/88837b34db0b9df718def8a997a50491053cf8bbbb00d74e90046bfb4c2508e3.png)
+[Contexto 3](../../assets/originals/80f5811d9c432aea2510d6bb4ee263e2fd7123e95b81d6dd130f035556b7ce3a.png)
+[Contexto 4](../../assets/originals/13303e137b0a0147d6afbc55a7d2c2d90543ca4508eb0cf792496ea52d9c4e52.png)
+[Contexto 5](../../assets/originals/1e91bb91e0498d35f817bdc4e2f54f3beee7b73de52860e488bfd4405b3e0315.png)
+[Contexto 6](../../assets/originals/94529ae875e3ffc784b75bedfca524e5e14fc6295a6ecf658bd05728ca431960.png)
+[Contexto 7](../../assets/originals/cf51214832dfae6c194aafd945f16b268afc474885314c2273c4bf51b980c80d.png)
+[Contexto 8](../../assets/originals/a6a7fa9a4f92070ed970193236618adcdf416290485fa2578b6299675fb73df3.png)
+
