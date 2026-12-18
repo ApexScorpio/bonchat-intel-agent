@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T00:01:54.890418",
+  "at": "2026-12-18T00:02:29.311771",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-17",
@@ -28,7 +28,8 @@
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError",
+      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED"
     },
     "TIMI Mall": {
       "complete": false,
@@ -58,7 +59,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 109.0
+    "elapsed_seconds": 143.421
   },
   "purpose": null,
   "scope_id": null,
