@@ -7449,3 +7449,138 @@ Emerenciana, [2026.12.17 14:13]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/40ff259356c200af4e8596277b40468d5257b51446da7103c0a453aabdb3b6be.png)
 
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/3f86793e8b2b652d11c90c69320d15fc97342dffc70c892d0fb485ef09043372.png)
+
+```text
+MayaCesar, [2026.12.17 14:07]
+obrigado timi
+
+Juyce, [2026.12.17 14:07]
+obrigado timi
+
+Victor De Avila, [2026.12.17 14:08]
+[ Foto ]
+
+Duarte, [2026.12.17 14:09]
+Hoje vi uma foto de um anúncio externo da TIMI e senti que a divulgação offline da marca está cada vez maior
+
+Wellington, [2026.12.17 14:09]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.17 14:10]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.17 14:10]
+[ Foto ]
+
+Edu, [2026.12.17 14:10]
+[ Foto ]
+
+Gicu, [2026.12.17 14:10]
+[ Foto ]
+
+Elena Marjineanu, [2026.12.17 14:11]
+[ Foto ]
+
+Edu, [2026.12.17 14:11]
+Obrigado James 💚💚
+
+MayaCesar, [2026.12.17 14:11]
+[ Arquivo : vft7246322357270210304.jpeg ]
+
+Gustavo Saraiva, [2026.12.17 14:12]
+Sim agora além da internet e dos anúncios de televisão também é possível ver a divulgação da TIMI nas ruas
+
+Emerenciana, [2026.12.17 14:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27540175bfc8fe1f875e42b91bd91c883644e051c9e3458b7f33f1f09dd441e7.png)
+[Contexto 2](../../assets/originals/4da5041f019c4ae1ef61d3eabe2cfe1a3031a8e0edd4f2203eae320d64785bc2.png)
+[Contexto 3](../../assets/originals/0b81469ef2117af7ba596175434e0b1609db956372b3642af13a4d5e2db93b25.png)
+[Contexto 4](../../assets/originals/3cd25ac25075a03e48481272d4acec2529681c1a72b5d53f7eb968a7074d0472.png)
+[Contexto 5](../../assets/originals/c6482dae55a2ac96fde36352e62caaec1b78da831112ade19b9625ba2fe626ad.png)
+[Contexto 6](../../assets/originals/2134505874e249d58374c8a691ba4b38f7120bec9354460b1650a2bd172af5ec.png)
+[Contexto 7](../../assets/originals/dabd668d36795e481ae8e579bac0561a3f146942ac781dfc68d17070393e9a82.png)
+[Contexto 8](../../assets/originals/3f86793e8b2b652d11c90c69320d15fc97342dffc70c892d0fb485ef09043372.png)
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/480f49127dce6a0e63216bdfeb1b982389ef0c63ddc2c55ce23c6310eb428a56.png)
+
+```text
+Maylon Diniz, [2026.12.17 13:55]
+Olá a todos, sou o Maylon!
+
+Completei o desafio de 15 dias para novos membros, consegui recrutar um parceiro e recebi estas recompensas:
+
+🏆 Recompensa de recrutamento: 56 USDT
+🏆 Recompensa do desafio de 15 dias: 50 USDT
+🏆 Recompensa de pontos: 3 pontos
+
+Um obrigado especial aos meus amigos Jonathan e Alexey por todo o apoio e ajuda! A seguir, o meu objetivo é subir a agente, continuar a melhorar e desenvolver a minha equipa. Basta estar disposto a agir e a persistir, que há sempre oportunidade de colher os frutos do próprio esforço! 💪
+
+Grimeneza, [2026.12.17 13:56]
+[ Foto ]
+
+Grimeneza, [2026.12.17 13:58]
+Obrigado ao meu amigo por me ter convidado a juntar-me ao TIMI, tornando-me parceiro TIMI e podendo ganhar dinheiro no TIMI. Agora também já comprei o dispositivo T5 e ainda posso usufruir do benefício de 7 dias de rendimentos do dispositivo T6.
+
+Moon Anika, [2026.12.17 13:58]
+[ Foto ]
+
+Lazaro, [2026.12.17 13:59]
+[ Foto ]
+
+Lazaro, [2026.12.17 14:00]
+Olá, sou Lázaro,
+começando hoje...
+Com T4.
+Obrigado, vamos que vamos
+
+Moon Anika, [2026.12.17 14:00]
+Olá a todos sou a Moon Anika acabei de convidar 1 amiga a Grimeneza para se juntar ao TIMI
+
+Nível de entrada do novo membro 2700 USDT T5
+Obtido desta vez 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite 202,5 USDT
+Rendimento acumulado 607,5 USDT
+A minha amiga recebeu 7 dias de direito de utilização do T6 121 × 7 = 847 USDT
+
+Agradeço ao meu gestor pela ajuda e também agradeço à empresa TIMI
+
+Ana Cunha, [2026.12.17 14:00]
+Obrigada 0,78🙏
+
+Lourdes Br, [2026.12.17 14:06]
+obrigado timi
+
+MayaCesar, [2026.12.17 14:07]
+obrigado timi
+
+Juyce, [2026.12.17 14:07]
+obrigado timi
+
+Victor De Avila, [2026.12.17 14:08]
+[ Foto ]
+
+Duarte, [2026.12.17 14:09]
+Hoje vi uma foto de um anúncio externo da TIMI e senti que a divulgação offline da marca está cada vez maior
+
+Wellington, [2026.12.17 14:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f86793e8b2b652d11c90c69320d15fc97342dffc70c892d0fb485ef09043372.png)
+[Contexto 2](../../assets/originals/151fdfb2d1323528232bf793be29c5a06ca84822ba9fd4d4c54030a9b54ce3cb.png)
+[Contexto 3](../../assets/originals/07d40a91b99333965a05da463506fbfbed8a76b3a54ec7a34b23d19c909001ce.png)
+[Contexto 4](../../assets/originals/c204f2febe117557ea11b55dd197adee5ed1a5d5eb2d7b6872e91b3e6c5b981f.png)
+[Contexto 5](../../assets/originals/0f2d60ddfd8dcf7941b42a9d4ed58de13047256b69092f267e4042462ebd9a5e.png)
+[Contexto 6](../../assets/originals/242808bce59bab18c65bc0d89384a09ba7a98713c367ed3193e4037ce00e6b1f.png)
+[Contexto 7](../../assets/originals/36a4a1117ef1eae31e2cd922b8ca3bca2fd26a52b40393cacf40a7c013df56f1.png)
+[Contexto 8](../../assets/originals/480f49127dce6a0e63216bdfeb1b982389ef0c63ddc2c55ce23c6310eb428a56.png)
+
