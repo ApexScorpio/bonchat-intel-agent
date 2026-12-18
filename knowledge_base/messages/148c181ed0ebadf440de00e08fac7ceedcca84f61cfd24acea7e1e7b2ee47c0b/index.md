@@ -3110,3 +3110,114 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/75c90890a436aca802c032325ef05fb4b94ac0dddc1a6d437bc7f5e5f669d3cd.png)
 [Contexto 8](../../assets/originals/8b1a1036176796d1100c28a9779859260f32f0686ad446b7a84a94d639f7d8d5.png)
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/3d29a35fbdd72cfe43c912151371ceec7d8b971a78520fddc81bba9cca2a03f0.png)
+
+```text
+Sónia, [2026.12.17 21:41]
+0.80
+
+Rick, [2026.12.17 21:41]
+0.7
+
+Jorgedias, [2026.12.17 21:41]
+um dia mais tarde, claro.... primeiro conseguir trabalhar remotamente e com o dinheiro também dá Timi conseguir fazer esse feito na minha vida
+
+Pedro Azevedo, [2026.12.17 21:41]
+0.74
+
+Iuliana Sacara, [2026.12.17 21:41]
+[ Foto ]
+
+Laura, [2026.12.17 21:41]
+0,73
+
+Iuliana Sacara, [2026.12.17 21:41]
+0.88
+
+Jacyra Sebastião, [2026.12.17 21:41]
+0.41
+
+Cido, [2026.12.17 21:41]
+0.01 kkk
+
+Daisy, [2026.12.17 21:41]
+0,7
+
+Ana Silva, [2026.12.17 21:41]
+0.95
+
+Gustavo Gomes, [2026.12.17 21:41]
+esses códigos poderiam dar mais kkkk....tipo de 5 USDT pra cima
+
+Theodore, [2026.12.17 21:41]
+Hahaha, trata-te bem. Compra um veículo recreativo (autocaravana); andar de bicicleta a dar a volta ao mundo pode ser um pouco desconfortável.
+
+Gustavo Gomes, [2026.12.17 21:41]
+kkkk
+
+Jorgedias, [2026.12.17 21:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8b1a1036176796d1100c28a9779859260f32f0686ad446b7a84a94d639f7d8d5.png)
+[Contexto 2](../../assets/originals/dd7595cb92f0dd3f007eb772fa6a8a34852fdaf36d4b9747b339cf3e08074013.png)
+[Contexto 3](../../assets/originals/bf0ef83d7502f4e522b916730ff2b81675274fc2d36a34c69a04703c07de9bb7.png)
+[Contexto 4](../../assets/originals/f9c6f7032392d973fe9365c655f485a37e175b617058da6cb3615b7139b2504e.png)
+[Contexto 5](../../assets/originals/c8539228a9dddd10207065b6679284c57d5cb9142fdb25f50ded7956ac0dbcfa.png)
+[Contexto 6](../../assets/originals/b3d57b739fd0ec99b5980f61dedfbfb4756a0d35805c5c8aefd08096241afff9.png)
+[Contexto 7](../../assets/originals/43c916ce5c4fa58f174794ea4a6ae77c958207527214e49c46fbe29c87aa715c.png)
+[Contexto 8](../../assets/originals/3d29a35fbdd72cfe43c912151371ceec7d8b971a78520fddc81bba9cca2a03f0.png)
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/e62f0dbe39af9192e6e034d21c6f80b1a0fd6fdcd1d3490ce0ff16793f8c8f95.png)
+
+```text
+Said Ali, [2026.12.17 21:40]
+[ Foto ]
+
+Dulce, [2026.12.17 21:40]
+0.94
+
+Ramos, [2026.12.17 21:40]
+0.65
+
+Marlon Domingues, [2026.12.17 21:40]
+[ Foto ]
+
+António Matias, [2026.12.17 21:41]
+0.56
+
+Tiago, [2026.12.17 21:41]
+obrigado
+
+Sónia, [2026.12.17 21:41]
+0.80
+
+Rick, [2026.12.17 21:41]
+0.7
+
+Jorgedias, [2026.12.17 21:41]
+um dia mais tarde, claro.... primeiro conseguir trabalhar remotamente e com o dinheiro também dá Timi conseguir fazer esse feito na minha vida
+
+Pedro Azevedo, [2026.12.17 21:41]
+0.74
+
+Iuliana Sacara, [2026.12.17 21:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d29a35fbdd72cfe43c912151371ceec7d8b971a78520fddc81bba9cca2a03f0.png)
+[Contexto 2](../../assets/originals/840fd6829b8d7c312de3c7263edb61cc6f19c7b2c528d294778a69701a560ccb.png)
+[Contexto 3](../../assets/originals/33a4bf69defe5fccb7467bcf4756826c9b77cca0c377bfe9bd190970184d9b34.png)
+[Contexto 4](../../assets/originals/6e51165da9a5668d0de7da7845d32a901ff7718351be41f0a52705bee4d221bc.png)
+[Contexto 5](../../assets/originals/76f4cbf3d05cd7a17597ec113625cb3ebbae7ce8d788936efe263dddb778a982.png)
+[Contexto 6](../../assets/originals/2024fe1a9e7bebcdec15db63d8290c4786410d6125dd2417e88be9cebef5c254.png)
+[Contexto 7](../../assets/originals/11eebca5e2503ce7f52f10864c5a77c9fa2931f58b511798c156593316f33568.png)
+[Contexto 8](../../assets/originals/e4261d3f0cb4d2105be61565df975246a129af93ffa2159aaa102929acf964b2.png)
+[Contexto 9](../../assets/originals/e62f0dbe39af9192e6e034d21c6f80b1a0fd6fdcd1d3490ce0ff16793f8c8f95.png)
+
