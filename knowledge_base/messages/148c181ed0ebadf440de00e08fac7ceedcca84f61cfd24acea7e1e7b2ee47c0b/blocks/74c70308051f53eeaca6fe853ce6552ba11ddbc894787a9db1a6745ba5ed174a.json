@@ -1,0 +1,122 @@
+{
+  "raw_text": "Anikk, [2026.12.18 10:32]\r\nComprei o dispositivo T5 para a minha família, tornaram-se parceiros e ainda podem usufruir de 7 dias de rendimentos do dispositivo T6.\r\n\r\nAnikk, [2026.12.18 10:34]\r\nOlá a todos, sou a Ani. Acabei de convidar 1 amigo para se juntar ao TIMI.\r\n\r\nNível de entrada do novo membro: 2700 USDT (T5)\r\nObtido desta vez: 405 USDT de comissão de recrutamento\r\nRecompensa de 50% pela comissão de convite: 202,5 USDT\r\nRendimento acumulado: 607,5 USDT\r\nO meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.\r\n\r\nAgradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.\r\n\r\nFonseca, [2026.12.18 10:43]\r\nbom dia a todos\r\n\r\nonesimo maia, [2026.12.18 10:43]\r\nbom dia\r\n\r\nonesimo maia, [2026.12.18 10:44]\r\nbom dia a todos amigos\r\n\r\nSousa, [2026.12.18 10:45]\r\nBom dia a toda a equipa TIMI\r\n\r\nAlice, [2026.12.18 10:47]\r\n[ Foto ]",
+  "raw_sha256": "dea45a029317b843c60eb32d6fe3642b39f460e304615a72d05abd9c2da0e0ab",
+  "native_headers": [
+    {
+      "author": "Anikk",
+      "date": "2026-12-18",
+      "time": "10:32",
+      "offset": 0
+    },
+    {
+      "author": "Anikk",
+      "date": "2026-12-18",
+      "time": "10:34",
+      "offset": 166
+    },
+    {
+      "author": "Fonseca",
+      "date": "2026-12-18",
+      "time": "10:43",
+      "offset": 620
+    },
+    {
+      "author": "onesimo maia",
+      "date": "2026-12-18",
+      "time": "10:43",
+      "offset": 668
+    },
+    {
+      "author": "onesimo maia",
+      "date": "2026-12-18",
+      "time": "10:44",
+      "offset": 713
+    },
+    {
+      "author": "Sousa",
+      "date": "2026-12-18",
+      "time": "10:45",
+      "offset": 773
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-18",
+      "time": "10:47",
+      "offset": 832
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    570,
+    101
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-18T14:36:19.573361",
+  "clipboard_owner_pid": 57896,
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 6,
+      "visible_controls": 5,
+      "begin_elapsed_seconds": 2.5408249001484364,
+      "frame_hash": "b3c2d400b9296b8933030b7f8bd03c816f8c222af2cbdc7dc97257c01f5106aa"
+    },
+    {
+      "count": 7,
+      "retained_before_extension": 6,
+      "wheel_step": 240,
+      "advance_elapsed_seconds": 3.323365200078115,
+      "visible_controls_before": 6,
+      "selected_visible_before": 6,
+      "frame_hash": "04d0d440dbb97c01bb850998c1c244022cfaf7b21b415da5833ee786db414946",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.5325257000513375,
+  "elapsed_seconds": 10.163860999979079,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "89e074d961c3717266891837fc86a2c4b87cd8e3dffc887e992cb97f7cacd6a6",
+    "after_sha256": "89e074d961c3717266891837fc86a2c4b87cd8e3dffc887e992cb97f7cacd6a6"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "b3c2d400b9296b8933030b7f8bd03c816f8c222af2cbdc7dc97257c01f5106aa",
+      "original_sha256": "e00788da78150f2f378f10f95f8f43632727fb25c7597709af1a4428b1fa8e50"
+    },
+    {
+      "frame_hash": "04d0d440dbb97c01bb850998c1c244022cfaf7b21b415da5833ee786db414946",
+      "original_sha256": "c5b5563a92602db491bb188817f299eb49f7670861453910a98a0d1721cf2856"
+    }
+  ],
+  "frame_hash": "04d0d440dbb97c01bb850998c1c244022cfaf7b21b415da5833ee786db414946",
+  "original_sha256": "c5b5563a92602db491bb188817f299eb49f7670861453910a98a0d1721cf2856",
+  "scan_key": "148c181ed0ebadf440de00e08fac7ceedcca84f61cfd24acea7e1e7b2ee47c0b",
+  "block_id": "74c70308051f53eeaca6fe853ce6552ba11ddbc894787a9db1a6745ba5ed174a",
+  "context_images": [
+    {
+      "frame_hash": "b3c2d400b9296b8933030b7f8bd03c816f8c222af2cbdc7dc97257c01f5106aa",
+      "original_sha256": "e00788da78150f2f378f10f95f8f43632727fb25c7597709af1a4428b1fa8e50",
+      "image": "knowledge_base/assets/originals/e00788da78150f2f378f10f95f8f43632727fb25c7597709af1a4428b1fa8e50.png"
+    },
+    {
+      "frame_hash": "04d0d440dbb97c01bb850998c1c244022cfaf7b21b415da5833ee786db414946",
+      "original_sha256": "c5b5563a92602db491bb188817f299eb49f7670861453910a98a0d1721cf2856",
+      "image": "knowledge_base/assets/originals/c5b5563a92602db491bb188817f299eb49f7670861453910a98a0d1721cf2856.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/c5b5563a92602db491bb188817f299eb49f7670861453910a98a0d1721cf2856.png",
+  "context_image_kind": "conversation_screenshot"
+}
