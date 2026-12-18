@@ -8527,3 +8527,162 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bdf55a25475c52e5095925928e0d3e327572a2adbf3706876d2bd1ee4c012844.png)
 [Contexto 8](../../assets/originals/20f64f788753b9f2ccfec683584fbacbb000dc77941b4cc865e2f9f8926074cc.png)
 
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/91d79e4fef14e22824c8386b429e2d83ead6a46055d8338a6473ab6e45db51cf.png)
+
+```text
+SN, [2026.12.17 13:17]
+Alexey o melhor gestor de 2026 OBRIGADO 🙏
+
+Fábio, [2026.12.17 13:17]
+Theodore Obrigado pela ajuda prestada ate ao dia de hoje. 💪
+
+Bruno Cardoso, [2026.12.17 13:17]
+[ Foto ]
+
+Galyna, [2026.12.17 13:17]
+0.86 obrigada
+
+Simoes1974, [2026.12.17 13:17]
+Obrigado Alexey.
+Mereces ser o melhor Gestor do Ano.
+
+Binhanquerem, [2026.12.17 13:17]
+Obrigado Alexey pela confiança e por todo o apoio
+
+Douglas, [2026.12.17 13:17]
+1.23
+
+Anabela Pires, [2026.12.17 13:17]
+0.89 obrigado 🙏
+
+Markinho, [2026.12.17 13:17]
+Obrigado ao meu gestor theodore, pelas ajudas, orientações e pelo cuidado com todos que lhe pedem ajuda.
+
+Marilia, [2026.12.17 13:17]
+Obrigada James, o melhor gestor da Timi!💪
+
+Gama, [2026.12.17 13:17]
+Apoio a meu gestor Alexey na conquista prémio  de merito do ano, por ser um gestor que se preocupa sempre com os parceirosndavmuita força, ensina estratégias para angariar mos outros parceiros  em fim, ele é  o melhor gestor do ano.Obrigada Alexey pela persistência  com os seus parceiros.
+
+Edu, [2026.12.17 13:17]
+0.63🥳🥳🥳
+
+marcela, [2026.12.17 13:17]
+obrigada
+
+Adriano, [2026.12.17 13:17]
+quero agradecer 9 gestor Theodore, tudo que precisamos ele está pronto em ajudar, obrigado pela ajuda e formar minha equipe... 
+pela minha equipe você já é o vencedor de melhor gestor do ano
+
+Fábio, [2026.12.17 13:17]
+1.1🙏
+
+Israel, [2026.12.17 13:17]
+Obrigado Theodore!!! Sempre que precisamos vc está lá e tbm ter nos dado essa oportunidade única!!!! 👏🏼👏🏼👏🏼👏🏼
+
+Neguin, [2026.12.17 13:17]
+1.54 
+muito obrigado
+
+Manuel 👑, [2026.12.17 13:17]
+obrigado
+
+Rozelia, [2026.12.17 13:17]
+Obrigada Alexey pelo incentivo e apoio todos os dias.
+
+Rosa Santos, [2026.12.17 13:17]
+Obrigado Valdemar!
+
+Rodrigo Carvalho, [2026.12.17 13:17]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.17 13:17]
+[ Foto ]
+
+Ricardo, [2026.12.17 13:17]
+0.92 gratidão James
+
+caique, [2026.12.17 13:17]
+[ Foto ]
+
+Paulo Machado, [2026.12.17 13:17]
+Obrigada por tudo Alexey
+
+Lucia, [2026.12.17 13:17]
+0,66
+Obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d9e206b38cb4e6b6193957df45a657bbca119e57f5d5f56ccc27bfc7367b7e8.png)
+[Contexto 2](../../assets/originals/ee814dfb6501c1cce6c5192d2adc29129d0ae4a95a95a3679babc1dcec0a376a.png)
+[Contexto 3](../../assets/originals/a24c85d3d57e4d68a71c9fc6bca099e9af759c289bb6fe7e4efd88d503362b0c.png)
+[Contexto 4](../../assets/originals/7a3514d4c6a3020ad3bf53e9a6913d1f8875a1936bbcce5623120b9b85a57665.png)
+[Contexto 5](../../assets/originals/7d365b7e182777e710609dba50e5953a1305a330cf92c86bae8d65aead1ddd4c.png)
+[Contexto 6](../../assets/originals/024457f585909e7b2f3fd0db41873f301e67affd8a1bcf4d5da75b1909073a6f.png)
+[Contexto 7](../../assets/originals/a6a2f04cc2846bd4ed10af36359ac2a5215c5c2be16b3769a653fc3be35101be.png)
+[Contexto 8](../../assets/originals/91d79e4fef14e22824c8386b429e2d83ead6a46055d8338a6473ab6e45db51cf.png)
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/1fe9dafea910aad048765053608b9ad88275c5b629c1a1a5e3e436759655b153.png)
+
+```text
+Alisson Medeiros, [2026.12.17 13:16]
+Theodore, obrigado por toda ajuda e incentivo neste ano de 2026, que em 2027 eu consiga somar ainda mais contigo e com a TIMI.
+Obrigado FELIPE DO BRASIL, meu futuro novo gestor, você é excelente e um cara ímpar, me ajudou desde o início e me ajuda até agora. TMJ meu amigo.
+
+oliveira, [2026.12.17 13:16]
+0.69 
+Obrigado
+
+Pedro Bureman, [2026.12.17 13:16]
+[ Foto ]
+
+Marcio, [2026.12.17 13:16]
+Obrigado
+
+Edu, [2026.12.17 13:16]
+[ Foto ]
+
+Gabriel, [2026.12.17 13:16]
+[ Foto ]
+
+Rita, [2026.12.17 13:16]
+obrigada James estamos juntos!!
+
+mirianmac, [2026.12.17 13:17]
+[ Foto ]
+
+Mel07, [2026.12.17 13:17]
+gratidão alexey pelo vontade de fazer q sua equipe der certo obgd pelos conselhos os incentivos obgd por tá sempre disposto a nos ajuda em qual quer dúvida, que papai do céu continue lhe dando bastante sabedoria e entendimento e por ser nosso mentor
+
+SN, [2026.12.17 13:17]
+Alexey o melhor gestor de 2026 OBRIGADO 🙏
+
+Fábio, [2026.12.17 13:17]
+Theodore Obrigado pela ajuda prestada ate ao dia de hoje. 💪
+
+Bruno Cardoso, [2026.12.17 13:17]
+[ Foto ]
+
+Galyna, [2026.12.17 13:17]
+0.86 obrigada
+
+Simoes1974, [2026.12.17 13:17]
+Obrigado Alexey.
+Mereces ser o melhor Gestor do Ano.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91d79e4fef14e22824c8386b429e2d83ead6a46055d8338a6473ab6e45db51cf.png)
+[Contexto 2](../../assets/originals/2635764d11851a08b4ddc1cb72f5a5491976aac55accc40e5c3c6eb690deb4c4.png)
+[Contexto 3](../../assets/originals/67be943526e8918b114a71ae21198f231ba5d387a05c88c6c60e1362409501cf.png)
+[Contexto 4](../../assets/originals/71fba2409c43063d8db009ad602d2ac3121d23ad3a1ce78b080d909e06280d86.png)
+[Contexto 5](../../assets/originals/163f80c0a5a949ffc2ce564c5238bf45c348630a03c3be51eb98ee8a855fee51.png)
+[Contexto 6](../../assets/originals/36bde1490e00e98757b88e04120c8629a77fc4cf4681e5beab4c034719ff893f.png)
+[Contexto 7](../../assets/originals/ae77f21e895e3da95052b26e1cb991085cbf7c57222b3a5b1c965f256eae250a.png)
+[Contexto 8](../../assets/originals/1fe9dafea910aad048765053608b9ad88275c5b629c1a1a5e3e436759655b153.png)
+
