@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T15:18:30.088715",
+  "at": "2026-12-18T15:20:43.012967",
   "mode": "text_only",
   "shift": "RECUPERACAO_17_68_APOS_08",
   "target_date": "2026-12-17",
@@ -20,20 +20,17 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 109,
-    "native_copy_seconds": 331.918,
+    "native_copy_calls": 0,
+    "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 2780.641,
-    "native_batch_elapsed_seconds": 2399.19,
-    "native_batch_views": 605,
-    "native_batch_messages": 1256
+    "elapsed_seconds": 64.234
   },
   "purpose": null,
   "scope_id": null,
@@ -1686,6 +1683,5 @@
       "frames": 518,
       "captured_at": "2026-12-18T14:32:23.833268"
     }
-  ],
-  "latest_native_commit": "5c2c8d461652dc1b95b2eaf5d3f828eb37e9f0b3"
+  ]
 }
