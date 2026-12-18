@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T00:09:55.249405",
+  "at": "2026-12-18T00:10:24.509412",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-17",
@@ -24,7 +24,13 @@
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "leitura nativa por lotes",
+      "read_complete": false,
+      "scan_key": "ee0a449116c46c0760e0746c94bace72808634ab1664e86396bcae5976e4a00c",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "Grupo de reuniões": {
       "complete": false,
@@ -68,14 +74,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 1,
-    "native_copy_seconds": 1.499,
+    "native_copy_calls": 2,
+    "native_copy_seconds": 3.483,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 29.063,
-    "native_batch_elapsed_seconds": 4.399,
-    "native_batch_views": 1,
-    "native_batch_messages": 2
+    "elapsed_seconds": 58.313,
+    "native_batch_elapsed_seconds": 9.696,
+    "native_batch_views": 2,
+    "native_batch_messages": 5
   },
   "purpose": null,
   "scope_id": null,
@@ -1589,6 +1595,12 @@
       "channel": "TIMI--NO.08",
       "frames": 128,
       "captured_at": "2026-12-17T01:00:39.132242"
+    },
+    {
+      "scan_key": "ee0a449116c46c0760e0746c94bace72808634ab1664e86396bcae5976e4a00c",
+      "channel": "TIMI PORTUGAL DREAM TEAM",
+      "frames": 1,
+      "captured_at": "2026-12-18T00:10:16.935184"
     }
   ],
   "latest_native_commit": "9344f7f41770f2d87992d9d7c752804c3f6c5e11"
