@@ -5681,3 +5681,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dbe41df741656572f966a366a7be4e406d0591e5fdd25dcf5a2bf52c81e7ebf5.png)
 [Contexto 8](../../assets/originals/2bccec17e9987278fa6babc0dccc559d608094693028b5db96b51908d5de69d7.png)
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/794f14793fab4fdf91cd800f6d58308d609e36a6cf2c587e858d2ca44f551d05.png)
+
+```text
+sofia, [2026.12.17 16:16]
+[ Foto ]
+
+Bernardo, [2026.12.17 16:16]
+[ Foto ]
+
+Amadeu, [2026.12.17 16:16]
+[ Foto ]
+
+Almeida, [2026.12.17 16:16]
+[ Foto ]
+
+Gabriele, [2026.12.17 16:16]
+[ Foto ]
+
+CordeiroElizeu, [2026.12.17 16:16]
+[ Foto ]
+
+mariocosta, [2026.12.17 16:16]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+🚲 Mobilidade verde, escolha a TIMI!
+
+Escolha as bicicletas partilhadas da TIMI e integre a proteção ambiental no seu dia a dia. Além da conveniência de deslocação, a segurança também não pode ser ignorada! Em cada viagem, use corretamente o capacete, verifique se está em bom estado e se está bem apertado, para acrescentar uma garantia de segurança a cada deslocação.
+
+💚 Mobilidade verde, começa na TIMI; condução segura, começa por usar corretamente o capacete!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2bccec17e9987278fa6babc0dccc559d608094693028b5db96b51908d5de69d7.png)
+[Contexto 2](../../assets/originals/efc09f5fb09e8414a7045ce5cf6924d33ef8718c938b0a1a962d90de825c0872.png)
+[Contexto 3](../../assets/originals/0e9770c8bc2a9149ce8a201ddbd6bbbd5f11448a824a77c14688356c28010c12.png)
+[Contexto 4](../../assets/originals/feb5723de7a1fe7ca296b85461103cbef894504b53ddacb6a2d5a12eaf550aac.png)
+[Contexto 5](../../assets/originals/7fd30fd7417d0cb1225a56f7cdcba293324a4eef3479bd773491dd3066c3f169.png)
+[Contexto 6](../../assets/originals/3a805a7375ce11fc5a943494bca91fce86861cf018f7fe7f314bb5e8b78a24b5.png)
+[Contexto 7](../../assets/originals/a8bfb4f74d63d0d164619da7010da6e70f05641ff05ebb77f535975a533c86c3.png)
+[Contexto 8](../../assets/originals/794f14793fab4fdf91cd800f6d58308d609e36a6cf2c587e858d2ca44f551d05.png)
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/0748d68fa1e52ae34cb044521ac4f3ee4e9be557fb6a428fde9e1b5c458ac8bb.png)
+
+```text
+Pedro Soares, [2026.12.17 16:16]
+[ Foto ]
+
+Elena, [2026.12.17 16:16]
+[ Foto ]
+
+Jadhy, [2026.12.17 16:16]
+[ Foto ]
+
+Darlene, [2026.12.17 16:16]
+[ Foto ]
+
+Amadeu, [2026.12.17 16:16]
+[ Arquivo : Screenshot_20261217-171609.jpg ]
+
+Imbonquê, [2026.12.17 16:16]
+Boa tarde
+
+sofia, [2026.12.17 16:16]
+[ Foto ]
+
+Bernardo, [2026.12.17 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad8174c76a99cca708ce753d2abeeef1fdae79bb17b075ebeac2bd00002a813d.png)
+[Contexto 2](../../assets/originals/ee3ab354b3a7d7850a0e49d2fdc59288e7f87381cfe23ee466fa8996e4f45e37.png)
+[Contexto 3](../../assets/originals/c164c73ed47f061edd53ca7d44946703d511c8a41d440d596d3bc5c422fd620c.png)
+[Contexto 4](../../assets/originals/79bdc291c915fd358781da6525ab96c3f9f51c0871d763a040ebdaf2a0775c32.png)
+[Contexto 5](../../assets/originals/cd7d235be31fbf086fcf4f50818f7fb928ea5e514cb7d80ed69e397f647ca897.png)
+[Contexto 6](../../assets/originals/250973f8252f7deb4e5c6a7c89db2a5bda46795f3ce2f0263ae97dd616f64df5.png)
+[Contexto 7](../../assets/originals/f7b00cc160519e44bd6b2e10f008309bdbe90cdec39968887fb2075ebc93a14b.png)
+[Contexto 8](../../assets/originals/0748d68fa1e52ae34cb044521ac4f3ee4e9be557fb6a428fde9e1b5c458ac8bb.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/0c2a6da7c5b76bbbcf5ce8cdbd4e233a4d58493a5c6b27af1c412c65d0f30a51.png)
+
+```text
+Narciso, [2026.12.17 16:16]
+[ Foto ]
+
+Gouveia, [2026.12.17 16:16]
+[ Foto ]
+
+Fabíola Mourão, [2026.12.17 16:16]
+#TIMIPortugal
+
+Mayeuris, [2026.12.17 16:16]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+🚲 Mobilidade verde, escolha a TIMI!
+
+Escolha as bicicletas partilhadas da TIMI e integre a proteção ambiental no seu dia a dia. Além da conveniência de deslocação, a segurança também não pode ser ignorada! Em cada viagem, use corretamente o capacete, verifique se está em bom estado e se está bem apertado, para acrescentar uma garantia de segurança a cada deslocação.
+
+💚 Mobilidade verde, começa na TIMI; condução segura, começa por usar corretamente o capacete!
+
+figueira, [2026.12.17 16:16]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.17 16:16]
+[ Foto ]
+
+Diogo Salvado, [2026.12.17 16:16]
+drika
+
+Pedro Soares, [2026.12.17 16:16]
+[ Foto ]
+
+Elena, [2026.12.17 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e2ec4c6fda8c96f31bbad6e734c9d064ff6b46dc17b8e571b34c409cdf21d77f.png)
+[Contexto 2](../../assets/originals/cda6aa3ef773abc19eeb8a1496db172d204f1a7a973975629cb15cf64975e958.png)
+[Contexto 3](../../assets/originals/2b2980ea7a87c042684168036abb1555fd901ff24f6bc7b0b08154fcb80a7fbc.png)
+[Contexto 4](../../assets/originals/4dd5950e51540f41c41be9c2803af7e1a5e025f43308a105e3fa3ef0f65d7ade.png)
+[Contexto 5](../../assets/originals/85853111793904020a593dfefbbd163a7c3a421bf40f60b69c8cea7c94277473.png)
+[Contexto 6](../../assets/originals/1e10659b2769e2ac0ab703917c205bb746fde61cbdaad01f57706cebbe3434ee.png)
+[Contexto 7](../../assets/originals/0dc710978fdf324d3171d7febcb86eac3ead70451c6f9c76167e5c02dcf511ec.png)
+[Contexto 8](../../assets/originals/0c2a6da7c5b76bbbcf5ce8cdbd4e233a4d58493a5c6b27af1c412c65d0f30a51.png)
+
