@@ -8054,3 +8054,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2a10a293d9f8c3a54948a7e1fc5cb09438baf81430631914f1538ca0817f872f.png)
 [Contexto 8](../../assets/originals/7214ad05e60413b6450e7d07df8d7094eccb7b1abe656607afb43305f299f574.png)
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/4009ff020f4b5e69a124a5cc3d6cc84cdcb50c190c5e92a6124fbffd5bb4ef04.png)
+
+```text
+Nuno, [2026.12.17 13:22]
+obrigado
+
+TIMI--NO.08, [2026.12.17 13:22]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 13:22]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+murilo Teixeira, [2026.12.17 13:22]
+[ Foto ]
+
+Juyce, [2026.12.17 13:23]
+quero agradecer ao alexey por me ajudar em todas as minhas duvidas e me instruir a crescer mas e mais ...agradecida.
+
+TIMI, [2026.12.17 13:23]
+[ Vídeo ]
+
+TIMI, [2026.12.17 13:23]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.17 13:23]
+[ Vídeo ]
+
+fernando, [2026.12.17 13:24]
+JAMES VICK 
+Muito obrigado pelo profissionalismo e eficiência 
+Merece sem dúvida alguma ser premiado como MELHOR GESTOR DO ANO
+Continue sempre assim !!!👏👏👏👏
+
+Junior Almeida, [2026.12.17 13:24]
+Aliás pessoal, quantos Gestores nós temos hoje?
+
+Alessandra, [2026.12.17 13:25]
+Gratidão Theodore por ser tão prestativo e presente nos orientando a cada passo para crescermos e melhorarmos a cada dia, para fomentar esse mercado da TIME que só cresce 🚀🇧🇷🤝💰🤩
+
+Raul Carvalho, [2026.12.17 13:26]
+Acho que você pode perguntar ao seu gerente
+
+Hisa, [2026.12.17 13:27]
+[ Foto ]
+
+JSFMY2020, [2026.12.17 13:27]
+Quero agradecer ao meu gestor James Vick por estar sempre atento às minhas solicitações, pela paciência e dedicação.
+
+Obrigada por me orientar, a seguir em frente. Por tudo, sou grata! ❤️ Feliz Natal e próspero Ano novo.
+
+Branca Correia, [2026.12.17 13:27]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c92ff4e734a75e5c07129a9aa922eeef16b45c3e3f83cdc5c2f2015d46493f3.png)
+[Contexto 2](../../assets/originals/430dc8f4cc1969aecc1eac3d7c1efa71296101cc0172b713d95575ebf32b95ff.png)
+[Contexto 3](../../assets/originals/e428556fde507c907935ce59e7aa795dcdfbb21120fe814911eee845c2f41235.png)
+[Contexto 4](../../assets/originals/af6a4ab9a616a05c04824f18f58a253bc3310333369132470719941e31c309b4.png)
+[Contexto 5](../../assets/originals/0275d435c10a533cc395e8e042ba83960bd22d25b498a42dd61ddd7d70fd7dd8.png)
+[Contexto 6](../../assets/originals/d1217a41bfe178d4d9969f00330c082429b051e73b1956baf5ad7a520e0d6784.png)
+[Contexto 7](../../assets/originals/2d488a19a4e9d2c63ba5a2ff71926612fc7fbc2fd5d69a586fa0a44bf06eba9f.png)
+[Contexto 8](../../assets/originals/4009ff020f4b5e69a124a5cc3d6cc84cdcb50c190c5e92a6124fbffd5bb4ef04.png)
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/7660580bf9424c4eabdbbd2524776e95355d27a2359e12bde9e187575c95ac0c.png)
+
+```text
+Lourdes Br, [2026.12.17 13:20]
+obrigado alexey por sempre estar,disposto a nos ajudar em nossos dasafios e ser sempre muito atencioso...😍😍😍💯💯💯
+
+Rosana, [2026.12.17 13:20]
+Quero agradecer ao meu gestor Theodore pela amizade, pelo apoio, pela dedicação e por todos os ensinamentos partilhados. É muito bom poder contar com alguém que incentiva, acompanha e acredita no desenvolvimento da sua equipa. Da minha parte, terá sempre o meu apoio e reconhecimento para alcançar o título de Melhor Gestor do Ano! 🏆🌟 Que todo o seu esforço e dedicação sejam recompensados com muito sucesso. Conte comigo nesta caminhada! 💪👏
+
+Débora, [2026.12.17 13:21]
+Alexey, obrigada por todo o apoio e dedicação com nossa equipe. Sua atenção e parceria são muito importantes para todos nós. Gratidão! 
+Sem dúvida vc é o melhor gestor de 2026...
+
+murilo Teixeira, [2026.12.17 13:21]
+[ Foto ]
+
+Duarte, [2026.12.17 13:21]
+[ Foto ]
+
+Cláudio da silva, [2026.12.17 13:21]
+Quero expressar o meu apoio ao meu gestor Alexey na conquista do Prémio de Mérito do Ano, pois é um profissional que merece verdadeiramente este reconhecimento. É um gestor que se preocupa sempre com os seus parceiros, que nos dá força, motivação e confiança para continuarmos a crescer. Está sempre disponível para nos ensinar novas estratégias, orientar-nos e ajudar-nos a conquistar novos parceiros e alcançar melhores resultados.
+Alexey, obrigada pela tua dedicação, paciência, persistência e pelo empenho que demonstras diariamente com todos os teus parceiros. A tua forma de liderar faz a diferença e é uma grande inspiração para todos nós. Para mim, és sem dúvida o melhor gestor do ano! Mereces este prémio por todo o trabalho, esforço e dedicação. Muito sucesso e que continues a alcançar grandes conquistas! 👏🥂❤️
+
+Micaela Meireles, [2026.12.17 13:21]
+Quero expressar o meu sincero agradecimento ao gestor Theodore pela amizade, confiança, apoio e dedicação. Obrigada por estar presente, por partilhar os seus conhecimentos e por nos incentivar a crescer e a superar os nossos objetivos. Acredito no seu trabalho e na sua capacidade de liderança, por isso terá sempre o meu apoio nesta caminhada rumo ao reconhecimento de Melhor Gestor do Ano! 🏆🥇 Que não lhe faltem força, motivação e determinação para conquistar este merecido título. Conte comigo! 👏💪🌟
+
+Joyce, [2026.12.17 13:21]
+Quero deixar o meu agradecimento ao Gestor Alexey. Parabéns a dedicacao , o apoio, a orientacao e a disposicao em nos ajudar.
+Eu desejo que ganhe o premio do melhor Gestor do Ano.
+
+Zacarias, [2026.12.17 13:21]
+apoio o meu gestor Alexey 💪💪o melhor gestor do ano
+
+Perseverança, [2026.12.17 13:21]
+Que meu Gestor Alexey, ganhei o prêmio de melhor gestor
+
+Nuno, [2026.12.17 13:21]
+[ Arquivo : Screenshot_20261217_131840_Chrome.png ]
+
+Nuno, [2026.12.17 13:22]
+obrigado
+
+TIMI--NO.08, [2026.12.17 13:22]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 13:22]
+📌📌📌A membro da equipa do gestor Alexey, Sharon, desenvolveu a sua equipa de 5 para 40 pessoas num mês e recebeu como recompensa do Alexey um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem para desafiar a si próprios e ultrapassem continuamente os seus objetivos. Aguardamos também com expectativa que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas honras e recompensas!
+
+murilo Teixeira, [2026.12.17 13:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4009ff020f4b5e69a124a5cc3d6cc84cdcb50c190c5e92a6124fbffd5bb4ef04.png)
+[Contexto 2](../../assets/originals/f68f09a9e5f97a69eb2a39f9308cf332ce57063362933b4686995906ec6ac989.png)
+[Contexto 3](../../assets/originals/c2dd85284c5de11bdf0f9510406a4d5773a496628d9e6903f13afbd79e754ab9.png)
+[Contexto 4](../../assets/originals/9ada7cf6c862c404fa517c7bc6d36252afd45130f8f72ce74eefad81024d98a2.png)
+[Contexto 5](../../assets/originals/f69ba29565fc5adc8d2d483c7bb898b48792b690d53170c193cda589f8ca309d.png)
+[Contexto 6](../../assets/originals/c1b2ceb7b105e779e36438f611b7c54eaccf5d5047e0d9d3da0b3664d823c29a.png)
+[Contexto 7](../../assets/originals/f4ee615a73f2aef82875ad8f90bb5e7cc7f52581024c386a7e8694df7efd3e7a.png)
+[Contexto 8](../../assets/originals/7660580bf9424c4eabdbbd2524776e95355d27a2359e12bde9e187575c95ac0c.png)
+
