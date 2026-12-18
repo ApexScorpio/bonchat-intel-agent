@@ -2398,3 +2398,134 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/4e9f28d0a64b7800779c558ec60af3826c15a2c85c3e85236b614ed636c2821d.png)
 [Contexto 9](../../assets/originals/a3dd0e58ebd32e03b8d9f11fbb49afe29b81e3ef043dc4c89d1ea9e6685882ef.png)
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/a3da6b155e937bb0d9d73af7da761b5c69a4299441864ebc02c406480774af70.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.17 21:42]
+Obrigado pela Reunião
+
+Alice, [2026.12.17 21:42]
+1 .4
+
+Suely Domingues, [2026.12.17 21:42]
+Obrigado Theodore a reunião foi ótima
+
+Theodore, [2026.12.17 21:42]
+Envia-me por mensagem privada. Podes receber uma recompensa em dinheiro de 30 dólares.
+
+Cleitin, [2026.12.17 21:42]
+Obrigado
+
+Francisca, [2026.12.17 21:43]
+[ Foto ]
+
+Paulo, [2026.12.17 21:43]
+1.01
+
+Novosel, [2026.12.17 21:43]
+0.66 obrigada
+
+jefferson neves, [2026.12.17 21:43]
+Obrigado, Theodore!
+
+roxana montes, [2026.12.17 21:43]
+0.48
+
+Marcia Souza, [2026.12.17 21:43]
+0.03
+
+Tiago, [2026.12.17 21:43]
+[ Foto ]
+
+Elizângela 0linda, [2026.12.17 21:43]
+0.44
+
+Nilza Batista, [2026.12.17 21:43]
+0.21
+
+Luciana Monteiro, [2026.12.17 21:43]
+0.07
+
+Sónia, [2026.12.17 21:43]
+Obrigada,  até amanhã
+
+Samuel, [2026.12.17 21:43]
+Obrigado pela Reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ed214314665471fd0fdebcf7ebbbb212630e7afe724419845a45d82d336f3fe.png)
+[Contexto 2](../../assets/originals/02ae8fb061fae4e65aba52d0ec3cdfc7e528a9f9a05fdb7fe34423c8d77b1949.png)
+[Contexto 3](../../assets/originals/65909478280715a447d2341b6fed1cbfe36c353c9817ba66fc15e090a2e7bdd6.png)
+[Contexto 4](../../assets/originals/787f60d2da64a869201d9066d2ec02cd54b0170acd3dbaa1bbd610cb95c823cf.png)
+[Contexto 5](../../assets/originals/2bc97487b5ea9e23beac63685f7954475a4338ec74b976175ac955f45a08ec38.png)
+[Contexto 6](../../assets/originals/1937d6eb697938898dcedf14246364b488cfabf7fcc36cbfb2abfdcfb18ca3c9.png)
+[Contexto 7](../../assets/originals/a57d0d66f57251a82d3e72a92e7a5494571aeeb758642f8ba563d6fb7937db4b.png)
+[Contexto 8](../../assets/originals/a3da6b155e937bb0d9d73af7da761b5c69a4299441864ebc02c406480774af70.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/2b3ea2f0190e7081684ac82426084e011b5372a5f281d128688d50ab3b55ca20.png)
+
+```text
+cabeça, [2026.12.17 21:42]
+[ Foto ]
+
+Marlon Domingues, [2026.12.17 21:42]
+obrigado Theodore
+
+Iuliana Sacara, [2026.12.17 21:42]
+[ Foto ]
+
+OC, [2026.12.17 21:42]
+097315
+
+Iuliana Sacara, [2026.12.17 21:42]
+tambem tenho 0.88
+
+Ilto, [2026.12.17 21:42]
+0.65
+
+Anibal, [2026.12.17 21:42]
+0,46 thanks
+
+Alexandre Souza - Brasil, [2026.12.17 21:42]
+Obrigado pela Reunião
+
+Alice, [2026.12.17 21:42]
+1 .4
+
+Suely Domingues, [2026.12.17 21:42]
+Obrigado Theodore a reunião foi ótima
+
+Theodore, [2026.12.17 21:42]
+Envia-me por mensagem privada. Podes receber uma recompensa em dinheiro de 30 dólares.
+
+Cleitin, [2026.12.17 21:42]
+Obrigado
+
+Francisca, [2026.12.17 21:43]
+[ Foto ]
+
+Paulo, [2026.12.17 21:43]
+1.01
+
+Novosel, [2026.12.17 21:43]
+0.66 obrigada
+
+jefferson neves, [2026.12.17 21:43]
+Obrigado, Theodore!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/da2991fa3a1b99e59ec55fd25fd91d5d94110d8520091596fcd8157db5566d4a.png)
+[Contexto 2](../../assets/originals/42760115487bb7605f194173abdbc135eacda60661d446eb59d42a00a220aec0.png)
+[Contexto 3](../../assets/originals/67ff60ecc5ee1d2d3685438a6c5751c321807f6f262c768b3f07ef93a86b770d.png)
+[Contexto 4](../../assets/originals/64a415271a0d27fe442e753a48e74ca6ae1f0e28cd101a1e1942184b8342b996.png)
+[Contexto 5](../../assets/originals/e6ac438e6a2f9d6b9cf927b080e35b7815efd2cd124b0fbe39e8b0c8c55e5c77.png)
+[Contexto 6](../../assets/originals/5d15c23d9fa6287aac1d919e682af7e81d2feac0eae985d883ce03ebfd1c645f.png)
+[Contexto 7](../../assets/originals/417ccd254d4dbf77a4eff8a591769bc2c33e50333c05ab4b7376dd088622b42e.png)
+[Contexto 8](../../assets/originals/2b3ea2f0190e7081684ac82426084e011b5372a5f281d128688d50ab3b55ca20.png)
+
