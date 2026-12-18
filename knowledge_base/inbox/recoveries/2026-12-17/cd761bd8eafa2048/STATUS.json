@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T11:46:51.144928",
+  "at": "2026-12-18T12:04:03.081673",
   "mode": "text_only",
   "shift": "RECUPERACAO_17_08_447",
   "target_date": "2026-12-17",
@@ -7,30 +7,32 @@
   "channels": {
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "scan_key": "4b60278d9659e6258d1320459ef48a1e467c5ff4a2556b44fc72384982d9a363",
-      "frames": 976,
+      "scan_key": "78677fe7e96828d54d1c79985a37ebf026413de46c504ccca4d4b558c4bad89b",
+      "frames": 970,
       "native_blocks": 144,
       "native_error_count": 0,
       "native_text_complete": false,
       "native_message_copy_complete": false,
-      "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED"
+      "normal_message_copy_complete": false
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 1.474,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 68.547
+    "elapsed_seconds": 990.766,
+    "native_batch_elapsed_seconds": 5.549,
+    "native_batch_views": 1,
+    "native_batch_messages": 10
   },
   "purpose": null,
   "scope_id": null,
@@ -1651,6 +1653,12 @@
       "scan_key": "4b60278d9659e6258d1320459ef48a1e467c5ff4a2556b44fc72384982d9a363",
       "channel": "TIMI--NO.08",
       "frames": 978,
+      "captured_at": "2026-12-18T01:57:14.691367"
+    },
+    {
+      "scan_key": "78677fe7e96828d54d1c79985a37ebf026413de46c504ccca4d4b558c4bad89b",
+      "channel": "TIMI--NO.08",
+      "frames": 970,
       "captured_at": "2026-12-18T01:57:14.691367"
     }
   ]
