@@ -205,3 +205,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3d90181b84f27ccc9eb64e48174dc8299deeada85fe7c0ee23cde4e83c55b2fd.png)
 [Contexto 8](../../assets/originals/fb7cd1cac6e7d4ccb8778313b7ac53e0fb30372b5fc4319b0d9ac149570697d1.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/a51a9f6f1ff2ad869e74ac18f462fa5022ad21c6c8652756265cf20d60244d46.png)
+
+```text
+maria quintinhas, [2026.12.16 21:20]
+[ Foto ]
+
+Theodore, [2026.12.16 21:27]
+Prémios anuais de 2026 (número de vagas):
+Vamos realizar uma atividade de seleção anual.
+Prémio de Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio de Melhor Proatividade do Ano: 20.000 USDT (3 pessoas)
+Prémio de Melhor Equipa do Ano: 8.000 USDT (5 pessoas)
+Prémio de Melhor Agente do Ano: 2.000 USDT (30 pessoas)
+Prémio de Melhor Líder MALL do Ano: 1.000 USDT (30 pessoas)
+
+Theodore, [2026.12.16 21:27]
+Entre estas recompensas, há uma de 400.000 dólares atribuída exclusivamente aos gestores.
+
+Theodore, [2026.12.16 21:27]
+Prémio de Melhor Proatividade do Ano: 20.000 USDT (3 pessoas)
+Prémio de Melhor Equipa do Ano: 8.000 USDT (5 pessoas)
+Prémio de Melhor Agente do Ano: 2.000 USDT (30 pessoas)
+Prémio de Melhor Líder MALL do Ano: 1.000 USDT (30 pessoas)
+
+Theodore, [2026.12.16 21:27]
+Todos estes prémios acima são atribuídos a agentes e parceiros.
+
+Theodore, [2026.12.16 21:27]
+No entanto, quer se trate de prémios para gestores, agentes ou parceiros, ainda não está definido quem os vai receber no final.
+
+Theodore, [2026.12.16 21:27]
+Os próximos 15 dias serão um período crucial para a seleção dos premiados.
+
+Theodore, [2026.12.16 21:27]
+Se acharem que têm qualificações para receber estas recompensas, podem contactar-me e eu recomendo-vos para lutarem por elas.
+
+Theodore, [2026.12.16 21:27]
+Além disso, preciso que todos me apoiem na candidatura ao prémio de Melhor Gestor do Ano.
+
+Theodore, [2026.12.16 21:27]
+Independentemente de quem seja, basta que desenvolva ativamente a equipa, ajude os membros da equipa a serem promovidos a agentes ou os ajude a subir a níveis mais elevados, está a dar o seu contributo para eu conquistar o prémio de Melhor Gestor do Ano.
+
+Theodore, [2026.12.16 21:27]
+Sempre vi com os meus próprios olhos o esforço e o empenho de todos, e guardo-os sempre no coração. Não me vou esquecer de cada contributo e apoio de todos.
+
+Theodore, [2026.12.16 21:27]
+Vamos todos esforçar-nos juntos e dar o nosso melhor! Pelos objetivos de 2026, por nós próprios, pela nossa família e também pela nossa equipa, vamos dar tudo por tudo e procurar juntos alcançar melhores resultados!
+
+Theodore, [2026.12.16 21:27]
+Temos de conquistar o grande prémio.
+
+Theodore, [2026.12.16 21:27]
+[ Foto ]
+
+Theodore, [2026.12.17 10:49]
+Bom dia a todos.
+
+pedrini, [2026.12.17 10:50]
+bom dia
+
+CordeiroElizeu, [2026.12.17 10:58]
+Bom dia
+
+Esteves, [2026.12.17 10:58]
+bom dia chefe
+
+Kabi Isabel, [2026.12.17 10:59]
+👍🏾
+
+Boni, [2026.12.17 10:59]
+Bom dia
+
+Maria Esteves, [2026.12.17 11:09]
+Bom dia
+
+Nuno Ferreira TIMI, [2026.12.17 11:09]
+Um excelente  dia a todos
+
+Moura, [2026.12.17 11:17]
+Bom dia a todos!
+
+Paula Afonso, [2026.12.17 11:18]
+[ Foto ]
+
+Carlos Brandão, [2026.12.17 11:26]
+Bom diaa
+
+RBP, [2026.12.17 11:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fb7cd1cac6e7d4ccb8778313b7ac53e0fb30372b5fc4319b0d9ac149570697d1.png)
+[Contexto 2](../../assets/originals/68aec646cae18f341dba96104a43f99b11494a8ed56fbc7e0aa4a3a3f25da8fc.png)
+[Contexto 3](../../assets/originals/4feafe4f1de652580088fc11c9ec84114c589538a96b9abb28b92433ef3f2d0d.png)
+[Contexto 4](../../assets/originals/63859842e5bdb999fd6d1d77cf2764cc77cd67c8942556ff22b0b483c198bad7.png)
+[Contexto 5](../../assets/originals/c27c3447e5739cf2ec4885d0a558eeded1d9f61c98f02830fccd1a8ae3c3b6ea.png)
+[Contexto 6](../../assets/originals/24461a867737832ff5f2cec6744f6a9b8b019b1e83e7d60d132ccd063ffe582c.png)
+[Contexto 7](../../assets/originals/4302adb29a8f127615d52875f0e004682f32d46df6c2766a7ef58cb7016efd90.png)
+[Contexto 8](../../assets/originals/a51a9f6f1ff2ad869e74ac18f462fa5022ad21c6c8652756265cf20d60244d46.png)
+
