@@ -771,3 +771,148 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/a60b34db7c54e8f72afdd88edb7be02f32091a9fb457418559cb829c009aa675.png)
 [Contexto 2](../../assets/originals/709fdaf9a2e6ef0b0ef84ca9b2a233a715a78d4e8ce2e095a9dede375bc20014.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/88cfafd1bc0998f021077ba5ea4e1906afdcf1d991a9a8dd1226f00757c3bbea.png)
+
+```text
+Anikk, [2026.12.18 10:29]
+[ Foto ]
+
+Anikk, [2026.12.18 10:32]
+[ Foto ]
+
+Anikk, [2026.12.18 10:32]
+Comprei o dispositivo T5 para a minha família, tornaram-se parceiros e ainda podem usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Anikk, [2026.12.18 10:34]
+Olá a todos, sou a Ani. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/709fdaf9a2e6ef0b0ef84ca9b2a233a715a78d4e8ce2e095a9dede375bc20014.png)
+[Contexto 2](../../assets/originals/88cfafd1bc0998f021077ba5ea4e1906afdcf1d991a9a8dd1226f00757c3bbea.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/b7357643d12105c95fe75ce315c54412284630b3241ef9a3f07a9368c84b3bfb.png)
+
+```text
+Anikk, [2026.12.18 10:29]
+[ Foto ]
+
+Anikk, [2026.12.18 10:32]
+[ Foto ]
+
+Anikk, [2026.12.18 10:32]
+Comprei o dispositivo T5 para a minha família, tornaram-se parceiros e ainda podem usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Anikk, [2026.12.18 10:34]
+Olá a todos, sou a Ani. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/88cfafd1bc0998f021077ba5ea4e1906afdcf1d991a9a8dd1226f00757c3bbea.png)
+[Contexto 2](../../assets/originals/b7357643d12105c95fe75ce315c54412284630b3241ef9a3f07a9368c84b3bfb.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/a26b300b08f74b493a599072d1fc5259b8f13a3286746ba162dc784338c1014f.png)
+
+```text
+Anikk, [2026.12.18 10:29]
+[ Foto ]
+
+Anikk, [2026.12.18 10:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7357643d12105c95fe75ce315c54412284630b3241ef9a3f07a9368c84b3bfb.png)
+[Contexto 2](../../assets/originals/a26b300b08f74b493a599072d1fc5259b8f13a3286746ba162dc784338c1014f.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/4756f98f670b3060c9d751244333a701392989cfcb8be780c09b28f80a57c90d.png)
+
+```text
+Theodore, [2026.12.18 00:39]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+
+Anikk, [2026.12.18 10:29]
+[ Foto ]
+
+Anikk, [2026.12.18 10:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a26b300b08f74b493a599072d1fc5259b8f13a3286746ba162dc784338c1014f.png)
+[Contexto 2](../../assets/originals/4756f98f670b3060c9d751244333a701392989cfcb8be780c09b28f80a57c90d.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/4fffdfb0761a5f1d15ac7dbd45de29b7d658d6203bced1b433bb2e942002c432.png)
+
+```text
+Theodore, [2026.12.18 00:39]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+
+Anikk, [2026.12.18 10:29]
+[ Foto ]
+
+Anikk, [2026.12.18 10:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4756f98f670b3060c9d751244333a701392989cfcb8be780c09b28f80a57c90d.png)
+[Contexto 2](../../assets/originals/4fffdfb0761a5f1d15ac7dbd45de29b7d658d6203bced1b433bb2e942002c432.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/414a4bd4d21e9c0327cc0adf95a854cd807ef1279f7cf3c3de2da7d35936b498.png)
+
+```text
+Theodore, [2026.12.18 00:39]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+
+Anikk, [2026.12.18 10:29]
+[ Foto ]
+
+Anikk, [2026.12.18 10:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4fffdfb0761a5f1d15ac7dbd45de29b7d658d6203bced1b433bb2e942002c432.png)
+[Contexto 2](../../assets/originals/414a4bd4d21e9c0327cc0adf95a854cd807ef1279f7cf3c3de2da7d35936b498.png)
+
