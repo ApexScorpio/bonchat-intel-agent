@@ -2203,3 +2203,198 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a5048b4382ace1bf2df0d03c44b7ddd6b3666b801aff8335ef73efec3f037c50.png)
 [Contexto 8](../../assets/originals/af711421e74e04ad12c1b023cd1a2f8a2787922d35aa7018b6d5a7c99021e10a.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/524046bd6bbef72b07c6eef02d026be26ccfce4e38ba91db0ba897f454f44d9c.png)
+
+```text
+ramonsampaio, [2026.12.17 20:01]
+[ Foto ]
+
+ramonsampaio, [2026.12.17 20:02]
+[ Foto ]
+
+Silvestre Bettencourt Huerta, [2026.12.17 20:02]
+Você precisa subir para agente para poder entrar no grupo de elite
+
+ramonsampaio, [2026.12.17 20:02]
+[ Foto ]
+
+ramonsampaio, [2026.12.17 20:02]
+[ Foto ]
+
+ramonsampaio, [2026.12.17 20:02]
+Nesta semana houve um jantar em minha residência onde podemos trabalhar pontos de alinhamento bem importantes sobre como a operação funciona na prática e qual é o papel de cada parceiro dentro da estrutura além da capitação de novo parceiros para nossa querida equipa da Timi. Foi um momento produtivo para deixar claro o fluxo de trabalho, as frentes de atuação e como cada parte se conecta para gerar resultado. Vamos pra cima Timi 🦾💚🚀🚀
+
+Gabriel, [2026.12.17 20:03]
+Excelente eu também quero participar de um jantar assim
+
+Gabriel, [2026.12.17 20:03]
+É só subir para o nível de agente para poder participar do sorteio
+
+pedrini, [2026.12.17 20:04]
+boas
+
+ramonsampaio, [2026.12.17 20:04]
+vamos pra cima
+
+Silvestre Bettencourt Huerta, [2026.12.17 20:04]
+Não depois de subir para agente você precisa ajudar os membros da sua equipe a subir para agente para só então conseguir o número do sorteio
+
+joao teixeira, [2026.12.17 20:05]
+Boa noite !
+
+ionica, [2026.12.17 20:05]
+Que horas reunião?
+
+Fevia, [2026.12.17 20:05]
+Boa noite
+
+FabioPires, [2026.12.17 20:06]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/af711421e74e04ad12c1b023cd1a2f8a2787922d35aa7018b6d5a7c99021e10a.png)
+[Contexto 2](../../assets/originals/481dffb715dfb8f64890060276f49f3c780b925322b648896d5a7a6fb7d58725.png)
+[Contexto 3](../../assets/originals/8d607bbde87bc86590db095b1e68ad13f3d0888e1f69f52a80d6a50245b8c2ae.png)
+[Contexto 4](../../assets/originals/0d4f6cf02412196cd90126f15e4ebdd3a04eabeeedf9d81fa41f01fc4b10863a.png)
+[Contexto 5](../../assets/originals/dfb0b7ce256413299e99155a007b3c23837c7a0df8946f420e3ab65e6fa3a81e.png)
+[Contexto 6](../../assets/originals/5ef9d271fc38ff19cdaa102e10fb06bc8fe40686786ddaba360d6bff3f96be16.png)
+[Contexto 7](../../assets/originals/7823ef70c6b8c25e525112144002a1d01cabd3357b1298e019a59af8422e9f41.png)
+[Contexto 8](../../assets/originals/524046bd6bbef72b07c6eef02d026be26ccfce4e38ba91db0ba897f454f44d9c.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/74a4264f4b3eaff1656ac3197f2c1f9ebcb2b1ea65828faf802eab07ad5a2402.png)
+
+```text
+TIMI, [2026.12.17 19:56]
+[ Vídeo ]
+
+TIMI, [2026.12.17 19:56]
+[ Vídeo ]
+
+TIMI, [2026.12.17 19:56]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+constancia, [2026.12.17 19:59]
+boa noite a todos
+
+Gabriel, [2026.12.17 20:00]
+Parabéns a este colega por ganhar o telefone iphone 18 como é que eu posso participar neste sorteio
+
+ramonsampaio, [2026.12.17 20:01]
+[ Vídeo ]
+
+ramonsampaio, [2026.12.17 20:01]
+[ Foto ]
+
+ramonsampaio, [2026.12.17 20:01]
+[ Foto ]
+
+ramonsampaio, [2026.12.17 20:01]
+[ Foto ]
+
+ramonsampaio, [2026.12.17 20:02]
+[ Foto ]
+
+Silvestre Bettencourt Huerta, [2026.12.17 20:02]
+Você precisa subir para agente para poder entrar no grupo de elite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/524046bd6bbef72b07c6eef02d026be26ccfce4e38ba91db0ba897f454f44d9c.png)
+[Contexto 2](../../assets/originals/b1546b663763cddb07d14030eebfb1cd23930900f5d758d0a11a00657c062ce2.png)
+[Contexto 3](../../assets/originals/2189f9926aaf2d8692bba104e77f5a231e778d9cb9383aeb75892eb2db3f2b4c.png)
+[Contexto 4](../../assets/originals/d8e3dc28b5cef6d17e435ee414dd72f4b1748229308b7048cd1abf3c4fe3285f.png)
+[Contexto 5](../../assets/originals/1a795c4a8e5ae86b679b2abf31e7a02178a7c64c92223ebdf1918468ffd43d26.png)
+[Contexto 6](../../assets/originals/68d1ec62738c00b12a3ff1f32bed668e2a335471e91b544b6a3bc628571cb2b7.png)
+[Contexto 7](../../assets/originals/3000d305447eb355fa9198f6b72568c446045b63c964eedce4415e5bc766bec4.png)
+[Contexto 8](../../assets/originals/74a4264f4b3eaff1656ac3197f2c1f9ebcb2b1ea65828faf802eab07ad5a2402.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/26aec43d18ec460c0439e0b1b2c0a300595e9be9b5c5c39a13ffceb3580f8346.png)
+
+```text
+Pedro Tiago, [2026.12.17 19:48]
+[ Foto ]
+
+Pedro Tiago, [2026.12.17 19:48]
+boa tarde pessoal, quero agradecer a Timi e ao James, pelo maravilhoso dia 😉
+
+Pedro Tiago, [2026.12.17 19:49]
+[ Arquivo : VID_20261217_191140_0_COMPRESSED.mp4 ]
+
+Duarte, [2026.12.17 19:50]
+Boa noite
+
+Duarte, [2026.12.17 19:50]
+[ Foto ]
+
+arycm, [2026.12.17 19:50]
+🌼🌼🌼
+
+Gabriel, [2026.12.17 19:50]
+Parabéns pela sua promoção a agente nível S 👏🏻👏🏻
+
+Pedro Tiago, [2026.12.17 19:52]
+agradeço 😊
+
+Raul Carvalho, [2026.12.17 19:54]
+Força eu acredito que enquanto todos se esforçarem as conquistas vão muito além disso 👍🏻👍🏻
+
+Tania, [2026.12.17 19:54]
+Boa noite a todos
+
+TIMI--NO.08, [2026.12.17 19:54]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 19:54]
+🎉🎉🎉Este vídeo vai mostrar-lhe: como obter um rendimento de 2500 euros por mês ao juntar-se à TIMI? E que benefícios a empresa TIMI lhe pode trazer.
+
+Recomendamos que todos assistam atentamente ao vídeo completo para compreenderem o modo de funcionamento concreto. Só com uma compreensão plena poderão fazer a melhor escolha para vocês próprios!
+
+TIMI, [2026.12.17 19:56]
+[ Vídeo ]
+
+TIMI, [2026.12.17 19:56]
+[ Vídeo ]
+
+TIMI, [2026.12.17 19:56]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+constancia, [2026.12.17 19:59]
+boa noite a todos
+
+Gabriel, [2026.12.17 20:00]
+Parabéns a este colega por ganhar o telefone iphone 18 como é que eu posso participar neste sorteio
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74a4264f4b3eaff1656ac3197f2c1f9ebcb2b1ea65828faf802eab07ad5a2402.png)
+[Contexto 2](../../assets/originals/0b109b630d58463c81e64a005c598d183f69f89bbaa255e1a1c220879a72a587.png)
+[Contexto 3](../../assets/originals/285ddac9bcabc79773cdee3de5fbfb1430a1b053cc3b4262c6e35300a911274e.png)
+[Contexto 4](../../assets/originals/c56d9e3740b90228a58b9f44bebcc76d5ad7488aeb4792cac2ffb1116eb92b83.png)
+[Contexto 5](../../assets/originals/b276da4a5bfbb44a77d132017ce96d381757ed124afaf03ecec4ffb0c874a106.png)
+[Contexto 6](../../assets/originals/c843aa577906d3b9ef4d965b278907fac6a9906fcdce2ba655f459913b70148f.png)
+[Contexto 7](../../assets/originals/0869833abc5e487a251b9bf3dfd3f86344f80520edf4d08eac0cc80ad738a427.png)
+[Contexto 8](../../assets/originals/26aec43d18ec460c0439e0b1b2c0a300595e9be9b5c5c39a13ffceb3580f8346.png)
+
