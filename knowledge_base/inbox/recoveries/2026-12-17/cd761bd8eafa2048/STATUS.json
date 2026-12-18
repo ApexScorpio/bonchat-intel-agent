@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T14:31:40.528599",
+  "at": "2026-12-18T14:31:51.118002",
   "mode": "text_only",
   "shift": "RECUPERACAO_17_08_FIX3",
   "target_date": "2026-12-17",
@@ -24,7 +24,7 @@
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_published",
   "native_message_copy_complete": false,
   "scans": [
     "b798c79aad9344fd920da911913968ea3ae69f82d2e54df0a59b2e3984022d21"
@@ -36,7 +36,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 444.875
+    "elapsed_seconds": 455.468
   },
   "purpose": null,
   "scope_id": null,
