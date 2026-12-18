@@ -1086,3 +1086,215 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2b1c2fdc733290c710ea854fee198fe4bdff376300656ecb15817ac73a5f287b.png)
 [Contexto 8](../../assets/originals/721d571a6376f5b967fca2d4ccaca630f01ea28e8d28aba7d404f12cf373a4b7.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/f4fc48725ff6f5da7c7e266584c474eacbe42d538ed5c6be51d60fd9a81989d4.png)
+
+```text
+Jorge Santos, [2026.12.17 21:03]
+boas
+
+Edgar, [2026.12.17 21:03]
+muito mesmo
+
+Edgar, [2026.12.17 21:03]
+[ Foto ]
+
+Marquinhos95, [2026.12.17 21:03]
+Não vale a pena
+
+Keyte, [2026.12.17 21:03]
+[ Foto ]
+
+Keyte, [2026.12.17 21:03]
+Loja do Fernando
+
+Edgar, [2026.12.17 21:03]
+os gestores vao ter de fazer alguma coisa
+
+Marquinhos95, [2026.12.17 21:04]
+@Edgar mete um anúncio em Inglês
+
+Mãdah, [2026.12.17 21:04]
+A reunião estava marcada para as 20h, certo? ....mas ainda não começou , é isso?
+
+bicicleta, [2026.12.17 21:04]
+Blz hora do Brasil?
+
+Edgar, [2026.12.17 21:04]
+mesmo e mesmo assim nao adiantea
+
+Edgar, [2026.12.17 21:05]
+[ Foto ]
+
+Nayra Andrade, [2026.12.17 21:05]
+Presente
+
+Teixeira, [2026.12.17 21:05]
+Presente
+
+Silva, [2026.12.17 21:06]
+presente
+
+RRego, [2026.12.17 21:06]
+Boa noite,a TIMI não proibiu ninguém de saudar nos grupos.
+isto não é informação  da empresa TIMI
+
+Cátia, [2026.12.17 21:06]
+presente
+
+Ana Pereira, [2026.12.17 21:06]
+Presente
+
+João, [2026.12.17 21:06]
+presente
+
+Adinilson Oliveira, [2026.12.17 21:06]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/47c879e406afd20c74a4ea6eccb688cba5871392d3561c004641bf51e66767ce.png)
+[Contexto 2](../../assets/originals/a91e51ee7ce162d13ef090de467f1b5aef4584eec596e494923a2af227231034.png)
+[Contexto 3](../../assets/originals/44c00d33ce7f8410b3ba846307d674e45fab5927a5e48f5f7f9c7aa519e08055.png)
+[Contexto 4](../../assets/originals/0ac9e871ee6f870eb6bff3b457c7632b6be8625d2770024a1a3e35195b2c7db5.png)
+[Contexto 5](../../assets/originals/531f0783c7af24b1acf488005c29d3126cfca444cfb08bb4fa544f8cd1294305.png)
+[Contexto 6](../../assets/originals/c6dd6061e1cf3e3f2a3889f40020fe8493bd5b5bdb1cba58c1fd82173814490d.png)
+[Contexto 7](../../assets/originals/6c8a492ed6f6e6e57dba7a31fef7bad5139685c0bb255b1b27f1658d22eed8c1.png)
+[Contexto 8](../../assets/originals/f4fc48725ff6f5da7c7e266584c474eacbe42d538ed5c6be51d60fd9a81989d4.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/2fe3a68f75bea93f9f9702a512088f1561f536bf836f935a2d87f4c766844b3c.png)
+
+```text
+Yolanda, [2026.12.17 21:00]
+vai começar a reunião será um dos pontos que eu irei colocar
+
+Vailavai, [2026.12.17 21:00]
+Vê la se consegues por aqui  ,?!! https://my.okx.com/pt-pt/join/3L2CLTAB?utm_content=fromreferral
+
+Edgar, [2026.12.17 21:01]
+eu tbm falo
+
+Francisca, [2026.12.17 21:01]
+Comprei o dispositivo T4 para a minha família, tornaram-se parceiros e ainda podem usufruir de 5 dias de rendimentos do dispositivo T5.
+
+Francisca, [2026.12.17 21:01]
+[ Foto ]
+
+Ketiene, [2026.12.17 21:01]
+boa noite
+
+Francisca, [2026.12.17 21:02]
+Olá a todos, sou o Fra. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Debora, [2026.12.17 21:02]
+Boa noite
+
+Edgar, [2026.12.17 21:02]
+[ Foto ]
+
+Edgar, [2026.12.17 21:02]
+[ Foto ]
+
+Marquinhos95, [2026.12.17 21:02]
+Difícil demais não é?
+
+cavalcante, [2026.12.17 21:03]
+Boa noite
+
+Jorge Santos, [2026.12.17 21:03]
+boas
+
+Edgar, [2026.12.17 21:03]
+muito mesmo
+
+Edgar, [2026.12.17 21:03]
+[ Foto ]
+
+Marquinhos95, [2026.12.17 21:03]
+Não vale a pena
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd332584830ac5bb3552d8a081ac9088d78ccd471c35e9687eb5033c40ecbb20.png)
+[Contexto 2](../../assets/originals/d1180bd551494bfb8e29d40c1d881855df3166ac2423affdeae8d9d5ad40fbf4.png)
+[Contexto 3](../../assets/originals/eab5859cc0c09310e08d29ab10c42eabb2e75025ad088c8e2c27e1768bcf4749.png)
+[Contexto 4](../../assets/originals/8fec12ce0f47dc48dfc7170ee699e28d17330f2f571b9f7c0c09f2126f9c7950.png)
+[Contexto 5](../../assets/originals/9ea78566cd1ca6f2f253aff46b6656f9a4aaa5e4dac6e081d29b5c887755ba20.png)
+[Contexto 6](../../assets/originals/502b8c18e16d7f52aafff2c71e019e0fd40d1a48e676d022c83c27802e049ff7.png)
+[Contexto 7](../../assets/originals/6ded19551bdb0214b2373335685cd492eeb7c613c8df98de57555499eb78beea.png)
+[Contexto 8](../../assets/originals/2fe3a68f75bea93f9f9702a512088f1561f536bf836f935a2d87f4c766844b3c.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/f5d95a4144ba9aad1b6a559aff9b59d74022f90faf3073f26d6a7204828cefde.png)
+
+```text
+godoi, [2026.12.17 20:58]
+[ Foto ]
+
+Eduardo, [2026.12.17 20:58]
+[ Foto ]
+
+godoi, [2026.12.17 20:58]
+Olá a todos! Sou a Graziela.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 438 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Yolanda, [2026.12.17 20:59]
+os gestores têm de tomar uma providência 
+eu vim ver a reunião da tarde e não consigo ver de tantas mensagens
+
+bicicleta, [2026.12.17 20:59]
+Olá 👋 como está a reunião? Já terminou
+
+Edgar, [2026.12.17 20:59]
+pois e muita mensagem
+
+Francisca, [2026.12.17 20:59]
+[ Foto ]
+
+Yolanda, [2026.12.17 21:00]
+vai começar a reunião será um dos pontos que eu irei colocar
+
+Vailavai, [2026.12.17 21:00]
+Vê la se consegues por aqui  ,?!! https://my.okx.com/pt-pt/join/3L2CLTAB?utm_content=fromreferral
+
+Edgar, [2026.12.17 21:01]
+eu tbm falo
+
+Francisca, [2026.12.17 21:01]
+Comprei o dispositivo T4 para a minha família, tornaram-se parceiros e ainda podem usufruir de 5 dias de rendimentos do dispositivo T5.
+
+Francisca, [2026.12.17 21:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4b7f48ec5b2bb7003dbad7679bb4e3527fc67ce2d9db3b906a1cb7f3ef774182.png)
+[Contexto 2](../../assets/originals/ac74990339038667e1b1dc026298f3fd2aef4b506c16fe398c179962d5d89d6e.png)
+[Contexto 3](../../assets/originals/213b722c0b5143afb1bb0d922b639b9b168606d3e58386f42d8d877e08d6d439.png)
+[Contexto 4](../../assets/originals/26bc3c70f01a3358cfa26b09e440759b2c17818675650bfbfd4dc12d1612511c.png)
+[Contexto 5](../../assets/originals/718aede49e2c3c69beae8ce59940d17458e8ae952c125797d6a42ff522a26324.png)
+[Contexto 6](../../assets/originals/48789174741c0fb866b7640e5123c36390353ce4cfc0fd42e30c96615f6aa0d1.png)
+[Contexto 7](../../assets/originals/44116a0ba5733489395cba5a67a3b220d19afc64b963e3803579e68fca962e5f.png)
+[Contexto 8](../../assets/originals/f5d95a4144ba9aad1b6a559aff9b59d74022f90faf3073f26d6a7204828cefde.png)
+
