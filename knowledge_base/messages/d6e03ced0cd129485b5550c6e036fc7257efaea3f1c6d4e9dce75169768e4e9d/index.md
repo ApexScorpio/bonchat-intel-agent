@@ -7385,3 +7385,300 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1d03af1cf01d2de743313fbf2a3488c1b328579019c3175528143f7fc264d546.png)
 [Contexto 8](../../assets/originals/8d9250688223afbc70e13aee0efe31b875caf5fc6640a7d45d8bae53f7b0579a.png)
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/3823733e258dfb1e4951f269ee7978a85aa06ffa1db38a903537302a71aacfa8.png)
+
+```text
+Zânia, [2026.12.17 21:03]
+sim
+
+Sónia Santos, [2026.12.17 21:03]
+presente
+
+barata, [2026.12.17 21:03]
+Sim
+
+Rosilene, [2026.12.17 21:03]
+😎
+
+Liliana, [2026.12.17 21:03]
+sim
+
+Cido, [2026.12.17 21:03]
+sim
+
+Luiz, [2026.12.17 21:03]
+sim
+
+Frank, [2026.12.17 21:03]
+sim
+
+Ferr.:, [2026.12.17 21:03]
+Presente
+
+Vale, [2026.12.17 21:03]
+bora la
+
+seven, [2026.12.17 21:03]
+sim
+
+carlos bastos, [2026.12.17 21:03]
+sim
+
+soraia, [2026.12.17 21:03]
+Presente
+
+Janice Luz, [2026.12.17 21:03]
+[ Foto ]
+
+Xiomara, [2026.12.17 21:03]
+si
+
+jhordan, [2026.12.17 21:03]
+Sim
+
+bicicleta, [2026.12.17 21:03]
+Presente olá bom ver vocês tenho evoluído bastante obrigado 🙏
+
+Andrea Bispo, [2026.12.17 21:03]
+Não.
+
+Filipe, [2026.12.17 21:03]
+sikm
+
+Adib Junior, [2026.12.17 21:03]
+Sim
+
+Leonor, [2026.12.17 21:03]
+Sim
+
+Fernando, [2026.12.17 21:03]
+Jantar de final de ano.
+
+Lopes, [2026.12.17 21:04]
+sim
+
+Elisângela Gonçalves, [2026.12.17 21:04]
+sim
+
+Duarte, [2026.12.17 21:04]
+sim
+
+Telma Queiroz, [2026.12.17 21:04]
+Jantar de Natal
+
+Gustavo henrique, [2026.12.17 21:04]
+Sim
+
+Sílvia Diogo, [2026.12.17 21:04]
+organização de jantares de natal
+
+Aliona, [2026.12.17 21:04]
+estou presente
+
+Ferr.:, [2026.12.17 21:04]
+[ Foto ]
+
+Dora, [2026.12.17 21:04]
+boa noite
+
+bruno silva, [2026.12.17 21:04]
+presente
+
+Solange, [2026.12.17 21:04]
+👍
+
+melo, [2026.12.17 21:04]
+Confraternização
+
+Ramos, [2026.12.17 21:04]
+boa noite
+
+Paulo, [2026.12.17 21:04]
+Presente
+
+Lena Reis, [2026.12.17 21:04]
+sim
+
+YARA VARELA, [2026.12.17 21:04]
+Atribuição de prémios para os melhores deste ano 2026👏👏
+
+Santos, [2026.12.17 21:04]
+Boa noite
+
+Soledade, [2026.12.17 21:04]
+sim
+
+Natércia, [2026.12.17 21:04]
+Sm
+
+Rutinha, [2026.12.17 21:04]
+confraternização
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7b141e2e92973c7ced4c559054ab30f4a27f6602f218739a6eb9eb8cfe1b4274.png)
+[Contexto 2](../../assets/originals/54f70b4a5879003909596eb00b08958f9889f2de47bcdb85fdd72e8b357e56f5.png)
+[Contexto 3](../../assets/originals/ffbd0470e0e44cc5ab3b29f0b3816d216b8517632b6952e680d604711ba93378.png)
+[Contexto 4](../../assets/originals/fd522e60590e537d997caaa87281c97c2209b015a33deb7ac7f6eadfc9ca7f98.png)
+[Contexto 5](../../assets/originals/784b7c8385efad22b02a655202b6e9048f76a7732a3ce78ed3e55e87be6142af.png)
+[Contexto 6](../../assets/originals/ad240cf14920456a01ac6ad2d52bb493d1e0df480c6ad91bada1d046912c0ad7.png)
+[Contexto 7](../../assets/originals/0bb18241da0b66872db23bc9057e0b37f6e953becda688059347302690342fcf.png)
+[Contexto 8](../../assets/originals/3823733e258dfb1e4951f269ee7978a85aa06ffa1db38a903537302a71aacfa8.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/fa9e33b15b2193bd1affb7253f93041c31dc2bef4e8f385495236c4817df026d.png)
+
+```text
+nunes, [2026.12.17 21:03]
+Boas Teodoro com muita força
+
+Gênero da Cruz, [2026.12.17 21:03]
+sim
+
+Elena Marjineanu, [2026.12.17 21:03]
+sim
+
+Filipa pires, [2026.12.17 21:03]
+boa noite
+
+Elisângela Gonçalves, [2026.12.17 21:03]
+sim
+
+RBP, [2026.12.17 21:03]
+Assim de repente não....tanta informação 😅
+
+Mariana, [2026.12.17 21:03]
+são tantos assuntos tratados...
+
+Ana Mar, [2026.12.17 21:03]
+sim
+
+Andrea Bispo, [2026.12.17 21:03]
+Sou contra as armas.
+
+Alice, [2026.12.17 21:03]
+Boa noite
+
+Ediney007, [2026.12.17 21:03]
+sim
+
+Maria, [2026.12.17 21:03]
+Presente
+
+Miguel, [2026.12.17 21:03]
+Sim
+
+Maria, [2026.12.17 21:03]
+sim
+
+Diogo maia, [2026.12.17 21:03]
+Sim
+
+marinho, [2026.12.17 21:03]
+não
+
+ina, [2026.12.17 21:03]
+sim
+
+Angela Sousa, [2026.12.17 21:03]
+Sim
+
+cavalcante, [2026.12.17 21:03]
+Aim
+
+Carlos Sousa, [2026.12.17 21:03]
+presente
+
+Junior Almeida, [2026.12.17 21:03]
+Cheguei
+
+cavalcante, [2026.12.17 21:03]
+Sim
+
+Sílvia Diogo, [2026.12.17 21:03]
+organização de prémios de fim de ano
+
+Dani, [2026.12.17 21:03]
+sim
+
+cleia, [2026.12.17 21:03]
+sim
+
+Landeiro, [2026.12.17 21:03]
+sim
+
+joao pedro, [2026.12.17 21:03]
+boa noite
+
+Paulo Ramalho, [2026.12.17 21:03]
+sim
+
+Ivanete, [2026.12.17 21:03]
+sim
+
+lopes, [2026.12.17 21:03]
+Sim
+
+Elena Sirbu, [2026.12.17 21:03]
+sim
+
+Jacyra Sebastião, [2026.12.17 21:03]
+Sim 
+Jantar de Natal
+
+Liliana, [2026.12.17 21:03]
+[ Foto ]
+
+Ferr.:, [2026.12.17 21:03]
+Sim
+
+Zânia, [2026.12.17 21:03]
+sim
+
+Sónia Santos, [2026.12.17 21:03]
+presente
+
+barata, [2026.12.17 21:03]
+Sim
+
+Rosilene, [2026.12.17 21:03]
+😎
+
+Liliana, [2026.12.17 21:03]
+sim
+
+Cido, [2026.12.17 21:03]
+sim
+
+Luiz, [2026.12.17 21:03]
+sim
+
+Frank, [2026.12.17 21:03]
+sim
+
+Ferr.:, [2026.12.17 21:03]
+Presente
+
+Vale, [2026.12.17 21:03]
+bora la
+
+seven, [2026.12.17 21:03]
+sim
+
+carlos bastos, [2026.12.17 21:03]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3823733e258dfb1e4951f269ee7978a85aa06ffa1db38a903537302a71aacfa8.png)
+[Contexto 2](../../assets/originals/db4cc202601d0eb6829fe84280f86a52d7c0eaf722636354cfcfed3606ecfc5d.png)
+[Contexto 3](../../assets/originals/b942aebdaed840f77e2da2e303ce15d37742a994f30a3ee74ae0c302b3c71f33.png)
+[Contexto 4](../../assets/originals/89e6064a6c47704d351925379dfea8705f16a3129182b640673df83e95eeb201.png)
+[Contexto 5](../../assets/originals/6d0123271161d8d9f73ef813318df787dc351e9ccf00736f3830ac525683f4ce.png)
+[Contexto 6](../../assets/originals/63dda15e3ac35ad1366a0f166a6d895e682ec1abd65ec662d6788f51b43d8e77.png)
+[Contexto 7](../../assets/originals/5d8f9e4e8de2ae000541a72382f15c5e32ac5ce4fb9253f05665a7daab16e8e6.png)
+[Contexto 8](../../assets/originals/fa9e33b15b2193bd1affb7253f93041c31dc2bef4e8f385495236c4817df026d.png)
+
