@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T00:13:57.489553",
+  "at": "2026-12-18T00:14:17.106595",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-17",
@@ -68,14 +68,21 @@
       "error_code": "NATIVE_BATCH_CONTINUITY_NOT_CONFIRMED"
     },
     "TIMI-NeWs": {
-      "complete": false,
-      "reason": "leitura nativa por lotes",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "3664fb5cca30bfa0f97469eb96a14c1258f784bf695a92e66d0a1e34730a47e8",
       "frames": 22,
-      "native_blocks": 4,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 104.468,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/3664fb5cca30bfa0f97469eb96a14c1258f784bf695a92e66d0a1e34730a47e8/index.md",
+      "remote_commit": "701539f81061ebb44bcbab555dbab243f0a14274",
+      "native_message_copy_complete": true,
+      "normal_message_copy_complete": true
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -104,7 +111,8 @@
   "scans": [
     "ca28ec74cf0207233079f4e71c89bd545a7a8a9ef9258feb5e48521333671e65",
     "ee0a449116c46c0760e0746c94bace72808634ab1664e86396bcae5976e4a00c",
-    "c8021e2ac1c1991f6214b57f71502355dda94bd61289a80c13ce59cd257f6cfa"
+    "c8021e2ac1c1991f6214b57f71502355dda94bd61289a80c13ce59cd257f6cfa",
+    "3664fb5cca30bfa0f97469eb96a14c1258f784bf695a92e66d0a1e34730a47e8"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -113,7 +121,7 @@
     "native_copy_seconds": 16.845,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 271.297,
+    "elapsed_seconds": 290.907,
     "native_batch_elapsed_seconds": 99.655,
     "native_batch_views": 29,
     "native_batch_messages": 54
@@ -1636,13 +1644,7 @@
       "channel": "Parceiro sénior.",
       "frames": 3,
       "captured_at": "2026-12-18T00:11:32.320561"
-    },
-    {
-      "scan_key": "3664fb5cca30bfa0f97469eb96a14c1258f784bf695a92e66d0a1e34730a47e8",
-      "channel": "TIMI-NeWs",
-      "frames": 22,
-      "captured_at": "2026-12-18T00:12:27.934548"
     }
   ],
-  "latest_native_commit": "4a6d9bfa4f576100d91a60ce4146e59da60fc983"
+  "latest_native_commit": "701539f81061ebb44bcbab555dbab243f0a14274"
 }
