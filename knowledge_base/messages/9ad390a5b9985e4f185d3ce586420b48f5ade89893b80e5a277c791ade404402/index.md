@@ -5369,3 +5369,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c7feee591cab311cc3cdb0c2fb984ce1328b364e01f6043368e180e4509276c4.png)
 [Contexto 8](../../assets/originals/1f44b8ee45967d80372a14b230ddf23787e5f6aeaed027bed1e44da054cc4023.png)
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/d51cb7fa4ccc2778cb5f718c3b6be0434815832fe7e4e1d6b8d41fba2589d0c6.png)
+
+```text
+OLIM, [2026.12.17 16:17]
+[ Foto ]
+
+marinho, [2026.12.17 16:17]
+[ Foto ]
+
+Sandra de Sá Pereira, [2026.12.17 16:17]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+🚲 Mobilidade verde, escolha a TIMI!
+
+Escolha as bicicletas partilhadas da TIMI e integre a proteção ambiental no seu dia a dia. Além da conveniência de deslocação, a segurança também não pode ser ignorada! Em cada viagem, use corretamente o capacete, verifique se está em bom estado e se está bem apertado, para acrescentar uma garantia de segurança a cada deslocação.
+
+💚 Mobilidade verde, começa na TIMI; condução segura, começa por usar corretamente o capacete!
+
+Elena, [2026.12.17 16:17]
+[ Foto ]
+
+val, [2026.12.17 16:17]
+1.34
+Obrigada.
+
+Amadeu, [2026.12.17 16:17]
+1.01
+
+Lucília, [2026.12.17 16:17]
+[ Foto ]
+
+Gabriel, [2026.12.17 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1f44b8ee45967d80372a14b230ddf23787e5f6aeaed027bed1e44da054cc4023.png)
+[Contexto 2](../../assets/originals/11f9eefe36bca91023934c3f7e2ab084a9ff58a0532371b85ac2f036563b965a.png)
+[Contexto 3](../../assets/originals/ce8b4c5d78e8e8342bd4602fbf12920a5a22ca48fba39b1a680dbf90912381f0.png)
+[Contexto 4](../../assets/originals/db3a8de5c53cb03ea661ccef8afc8c49a4f718ddea061bf9c5f8b38d68adb276.png)
+[Contexto 5](../../assets/originals/d8dcdc477ed195b9d097ffcec455842813b2e70ad9bed348ba825d01ad3e6201.png)
+[Contexto 6](../../assets/originals/ac59a434fb7ff67805557a9d227d032565250ebc4bcfb67ae4874ddc383da685.png)
+[Contexto 7](../../assets/originals/03cc2457091d55239267f9b68913e4c4e3a7cd4e42802d0dda6be9d6f206caf5.png)
+[Contexto 8](../../assets/originals/d51cb7fa4ccc2778cb5f718c3b6be0434815832fe7e4e1d6b8d41fba2589d0c6.png)
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/114f8b0f3bcc1f1145a34cb1ab851abe52e89b81917f3e146ae583b8bea270d0.png)
+
+```text
+wesley wallas silva, [2026.12.17 16:17]
+[ Foto ]
+
+Elsa, [2026.12.17 16:17]
+[ Foto ]
+
+Galyna, [2026.12.17 16:17]
+0.43 obrigada
+
+Santos, [2026.12.17 16:17]
+0.73
+
+Conceição, [2026.12.17 16:17]
+[ Foto ]
+
+Maria Helena, [2026.12.17 16:17]
+[ Foto ]
+
+Dida, [2026.12.17 16:17]
+1.35
+
+OLIM, [2026.12.17 16:17]
+[ Foto ]
+
+marinho, [2026.12.17 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d51cb7fa4ccc2778cb5f718c3b6be0434815832fe7e4e1d6b8d41fba2589d0c6.png)
+[Contexto 2](../../assets/originals/ae6e95795aabaf1c0a1e78994706a6429528cfb1da3320781ad6462c10ab2bb7.png)
+[Contexto 3](../../assets/originals/fae1d7a0f97d91ebc738b6124b6f6c3d0e645de8fcd678d7c8cd243cc47117fe.png)
+[Contexto 4](../../assets/originals/0bdeb38b2a8e8b332add8e59207b081eb5229d7cc9b3d63dd29ad97a8d2b904c.png)
+[Contexto 5](../../assets/originals/df681ad8b98000d2aea23d283ae8533dca31fd0d83725813571839a0bae4b2ac.png)
+[Contexto 6](../../assets/originals/aa007cbfb7cbec33e099a6fd44b806e26865d814dc243c1f353b82a70e3d1fe4.png)
+[Contexto 7](../../assets/originals/8ececa5c5fa7c12b949080e026e3afa63b2b3159a6191e0932302727f8ad0eb2.png)
+[Contexto 8](../../assets/originals/114f8b0f3bcc1f1145a34cb1ab851abe52e89b81917f3e146ae583b8bea270d0.png)
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/f07ce251bb3a475f8726a1ed6f1b5347551360a7ae2baed4a5f345b342ed519d.png)
+
+```text
+Leonardo, [2026.12.17 16:17]
+[ Foto ]
+
+ingred, [2026.12.17 16:17]
+[ Foto ]
+
+Andrea, [2026.12.17 16:17]
+Obrigada 💪💪
+
+Conceição, [2026.12.17 16:17]
+[ Foto ]
+
+Alessandra, [2026.12.17 16:17]
+0,77
+
+Meire, [2026.12.17 16:17]
+[ Foto ]
+
+michele, [2026.12.17 16:17]
+1.34
+
+wesley wallas silva, [2026.12.17 16:17]
+[ Foto ]
+
+Elsa, [2026.12.17 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/114f8b0f3bcc1f1145a34cb1ab851abe52e89b81917f3e146ae583b8bea270d0.png)
+[Contexto 2](../../assets/originals/a5ab8cdb757f9df68f5444602cc46bbb831b57a8d3942a9ee5dd53b5eefd32d7.png)
+[Contexto 3](../../assets/originals/8d8575c81af0746ea2875a8ac96cc6824b4bc307c87135e1cf40153c143faf67.png)
+[Contexto 4](../../assets/originals/2d70e87334944197aa6a2ddf47faa0440d8bc374f06b4f81d7acb70eee42f941.png)
+[Contexto 5](../../assets/originals/0dd7e3f9ea0c41d07d27b0d0196ce106ab57223d4e361d1c8a3a02a12c0b4577.png)
+[Contexto 6](../../assets/originals/4ea1579eac47ba3461ce07f8546cfc50df610a4f2d3a5fd3ef02f93600fa2223.png)
+[Contexto 7](../../assets/originals/db7c74362a2cd9792fb6db788a068d7f8ee0d5431e1736ed3959e3ed1b3a53e2.png)
+[Contexto 8](../../assets/originals/f07ce251bb3a475f8726a1ed6f1b5347551360a7ae2baed4a5f345b342ed519d.png)
+
