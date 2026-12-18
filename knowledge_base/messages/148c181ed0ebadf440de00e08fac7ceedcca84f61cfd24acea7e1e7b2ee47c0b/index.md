@@ -5161,3 +5161,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e29eb87ddb32a600d0b94b867938ec27d1fd73c36e6f1c949c4dab3410724f77.png)
 [Contexto 8](../../assets/originals/5df6c3b9f07f44752b8ffce223b15a0705912c0e67262f2f2a0f14fc1996108c.png)
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/7508c9f5b58ca767de2f8d9ea025a0a92892640acc4aff3b8c03e4c0f136bfcb.png)
+
+```text
+Da Silva, [2026.12.17 21:31]
+[ Foto ]
+
+Max, [2026.12.17 21:31]
+sim
+
+nunes, [2026.12.17 21:31]
+Show
+
+Aliona, [2026.12.17 21:31]
+Com certeza
+
+cabeça, [2026.12.17 21:31]
+sim
+
+Fonseca, [2026.12.17 21:31]
+claro que sim Theodore
+
+Said Ali, [2026.12.17 21:31]
+Sim
+
+OC, [2026.12.17 21:31]
+Sim claro
+
+Rodrigo Carvalho, [2026.12.17 21:31]
+Concordo
+
+Angela Sousa, [2026.12.17 21:31]
+Simmm
+
+Suely Domingues, [2026.12.17 21:31]
+sim
+
+Marta Domingos, [2026.12.17 21:31]
+sim
+
+jhordan, [2026.12.17 21:31]
+Sim
+
+Rutinha, [2026.12.17 21:31]
+sim
+
+YARA VARELA, [2026.12.17 21:31]
+sim
+
+Freitas, [2026.12.17 21:31]
+s
+
+Alexandra Salvador, [2026.12.17 21:31]
+concordo plenamente
+
+alan, [2026.12.17 21:31]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5df6c3b9f07f44752b8ffce223b15a0705912c0e67262f2f2a0f14fc1996108c.png)
+[Contexto 2](../../assets/originals/0c74e78e1de0fe154b44aae5c8fe704269dca5ea7e40844f7e723673326ddc4f.png)
+[Contexto 3](../../assets/originals/5822551d11f60fbcad9887ebd5b50feb427f92af3592894820c8e6846975cbb1.png)
+[Contexto 4](../../assets/originals/0e1697f94299980a847de51c4c26e5c991cb9e5325e118a974c302d05b6a50b5.png)
+[Contexto 5](../../assets/originals/6be818da2a57f2eaba1ee3b24185c059525a37664d40b009fac3bf5e0747a1eb.png)
+[Contexto 6](../../assets/originals/2a23da74d8ab444a67d92174cd137d39b611f0351f9cb13fb549606b0d3ec808.png)
+[Contexto 7](../../assets/originals/0ca58fae7f7cb8c196d5eca281595909ce4a1abc4164dc437230b929854996cb.png)
+[Contexto 8](../../assets/originals/7508c9f5b58ca767de2f8d9ea025a0a92892640acc4aff3b8c03e4c0f136bfcb.png)
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/04f118e101a3b773c2040bec044d2dfe1e5b3baec981c32c76564a318f3aeee0.png)
+
+```text
+Lucília, [2026.12.17 21:31]
+sim
+
+Paulo, [2026.12.17 21:31]
+claro
+
+Daisy, [2026.12.17 21:31]
+Sim, concordo
+
+Maria, [2026.12.17 21:31]
+sim
+
+MORETTO, [2026.12.17 21:31]
+Verdade
+
+Jorgedias, [2026.12.17 21:31]
+sim
+
+abel orlando, [2026.12.17 21:31]
+Sim
+
+costa, [2026.12.17 21:31]
+Sim
+
+Sara Santos, [2026.12.17 21:31]
+sim
+
+Da Silva, [2026.12.17 21:31]
+[ Foto ]
+
+Max, [2026.12.17 21:31]
+sim
+
+nunes, [2026.12.17 21:31]
+Show
+
+Aliona, [2026.12.17 21:31]
+Com certeza
+
+cabeça, [2026.12.17 21:31]
+sim
+
+Fonseca, [2026.12.17 21:31]
+claro que sim Theodore
+
+Said Ali, [2026.12.17 21:31]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c3ca549cd38c781edcd41e65688d3a2d3a6958ccbc280e68a7626330ac1b38d.png)
+[Contexto 2](../../assets/originals/84d3c7a4b664414f24320fbfa97619546be0ce334f9de8958b997dcf5bce285d.png)
+[Contexto 3](../../assets/originals/00ba6cefd7bd1a9058a44f0d84621f338796aa59f45e28574dbc167ef98e3010.png)
+[Contexto 4](../../assets/originals/1b61b2e363ac4d38749ab6525246a3473b6e962f6fec8414fc9403e04479e1ec.png)
+[Contexto 5](../../assets/originals/275ea1b2dd569c701790fa01917c253fbff2233227d8a04480c107d248675a3e.png)
+[Contexto 6](../../assets/originals/1d97e50f4a4040cfca7b462b46f25fd1d54452d12b73cf2745d3b1e69dd52613.png)
+[Contexto 7](../../assets/originals/606f1b146840bc870c603e7461a7645c59504793aca346d0eda4bade81330ee5.png)
+[Contexto 8](../../assets/originals/04f118e101a3b773c2040bec044d2dfe1e5b3baec981c32c76564a318f3aeee0.png)
+
