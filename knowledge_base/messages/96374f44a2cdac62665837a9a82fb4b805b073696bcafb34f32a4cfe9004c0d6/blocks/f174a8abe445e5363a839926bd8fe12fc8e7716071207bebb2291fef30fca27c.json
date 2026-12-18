@@ -1,0 +1,78 @@
+{
+  "raw_text": "Carlos Brandão, [2026.12.17 22:25]\r\n[ Foto ]\r\n\r\nvitinho, [2026.12.17 22:29]\r\n[ Foto ]\r\n\r\nvitinho, [2026.12.17 22:30]\r\n100 dólares recompensa de lojista + 20 dólares das despesas obrigado Theodore ✅",
+  "raw_sha256": "8e05f8462f94ba6e1d7ea3f95f57d00774462732afcf4cee822b454c0cd861ff",
+  "native_headers": [
+    {
+      "author": "Carlos Brandão",
+      "date": "2026-12-17",
+      "time": "22:25",
+      "offset": 0
+    },
+    {
+      "author": "vitinho",
+      "date": "2026-12-17",
+      "time": "22:29",
+      "offset": 48
+    },
+    {
+      "author": "vitinho",
+      "date": "2026-12-17",
+      "time": "22:30",
+      "offset": 89
+    }
+  ],
+  "copy_method": "ctrl_c",
+  "copy_menu_context": "native_shortcut",
+  "copy_shortcut_elapsed_seconds": 0.02778360014781356,
+  "shortcut_headers": 3,
+  "shortcut_sequence": 188260,
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-18T00:14:36.416583",
+  "clipboard_owner_pid": 12640,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 2.5321197998709977,
+      "frame_hash": "9687c5076a42cd3f1469c91e32de85f96cf5d1abb8b70df97414633fb47e2f8f"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.299696800066158,
+  "elapsed_seconds": 5.119908600114286,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "5294a6eecb1acb15840edaf91e4c58055f9143f24f2128a5e2c4517ee2018f6f",
+    "after_sha256": "5294a6eecb1acb15840edaf91e4c58055f9143f24f2128a5e2c4517ee2018f6f"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "9687c5076a42cd3f1469c91e32de85f96cf5d1abb8b70df97414633fb47e2f8f",
+      "original_sha256": "bb122cc51a7901b8100d4de431507a10e9b37067e6ed67d2b7f07bb53e0b5643"
+    }
+  ],
+  "frame_hash": "9687c5076a42cd3f1469c91e32de85f96cf5d1abb8b70df97414633fb47e2f8f",
+  "original_sha256": "bb122cc51a7901b8100d4de431507a10e9b37067e6ed67d2b7f07bb53e0b5643",
+  "scan_key": "96374f44a2cdac62665837a9a82fb4b805b073696bcafb34f32a4cfe9004c0d6",
+  "block_id": "f174a8abe445e5363a839926bd8fe12fc8e7716071207bebb2291fef30fca27c",
+  "context_images": [
+    {
+      "frame_hash": "9687c5076a42cd3f1469c91e32de85f96cf5d1abb8b70df97414633fb47e2f8f",
+      "original_sha256": "bb122cc51a7901b8100d4de431507a10e9b37067e6ed67d2b7f07bb53e0b5643",
+      "image": "knowledge_base/assets/originals/bb122cc51a7901b8100d4de431507a10e9b37067e6ed67d2b7f07bb53e0b5643.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/bb122cc51a7901b8100d4de431507a10e9b37067e6ed67d2b7f07bb53e0b5643.png",
+  "context_image_kind": "conversation_screenshot"
+}
