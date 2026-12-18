@@ -4440,3 +4440,252 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/67b1df4d84b30b72508d7d270be9bbbf870614b2e68d9f596df756abac6b6baa.png)
 [Contexto 8](../../assets/originals/90f6e6c3d17d48ced8a64a7bc2272b837757901ffe67360e4a50cfd6108d2c93.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/cea4df8fd6ae64184be5f8b466f2dc29d53b6aba48535a4c9c6f922e72f120a9.png)
+
+```text
+bastos, [2026.12.17 21:22]
+[ Vídeo ]
+
+Said Ali, [2026.12.17 21:22]
+20.000Usdt
+
+Alessandro, [2026.12.17 21:22]
+1 dolar
+
+renato, [2026.12.17 21:22]
+💪💪💪
+
+Maria, [2026.12.17 21:22]
+200 dolar
+
+Junior Almeida, [2026.12.17 21:22]
+🥰🥰🥰
+
+Anna Sofia, [2026.12.17 21:22]
+tá humilde
+
+Tania Martins, [2026.12.17 21:22]
+😍
+
+Ion Ursu, [2026.12.17 21:22]
+0,01
+
+NENA, [2026.12.17 21:22]
+20mil usdt
+
+Alexandra Salvador, [2026.12.17 21:22]
+🤩🤩🤩🤩🤩🤩😘
+
+Alexandre Souza - Brasil, [2026.12.17 21:22]
+bons premios
+
+Ferr.:, [2026.12.17 21:22]
+Show
+
+Freitas, [2026.12.17 21:23]
+sim
+
+Letycia, [2026.12.17 21:23]
+show
+
+paulo h, [2026.12.17 21:23]
+50.000usdt tá ótimo
+
+Theodore, [2026.12.17 21:23]
+Há alguém que queira receber o prémio de 20000?
+
+barata, [2026.12.17 21:23]
+Cá estamos
+
+Claudia, [2026.12.17 21:23]
+eu
+
+Liliana, [2026.12.17 21:23]
+Eu
+
+Rick, [2026.12.17 21:23]
+eu
+
+FabioPires, [2026.12.17 21:23]
+Eu
+
+Paulo Ramalho, [2026.12.17 21:23]
+😱
+
+susana, [2026.12.17 21:23]
+sim
+
+Alis, [2026.12.17 21:23]
+euu
+
+Ferr.:, [2026.12.17 21:23]
+Sim 
+Eu
+
+melo, [2026.12.17 21:23]
+Euuuuuuu
+
+Martins, [2026.12.17 21:23]
+eu
+
+Paulo, [2026.12.17 21:23]
+eu
+
+Alessandro, [2026.12.17 21:23]
+eu
+
+Suely Domingues, [2026.12.17 21:23]
+Eu
+
+Arsénia Brandão, [2026.12.17 21:23]
+eu
+
+YARA VARELA, [2026.12.17 21:23]
+eu
+
+Junior Almeida, [2026.12.17 21:23]
+Eu
+
+alan, [2026.12.17 21:23]
+euu
+
+Ana Paula, [2026.12.17 21:23]
+ohhhhh eueueueur
+
+Paulo, [2026.12.17 21:23]
+Eu
+
+MORETTO, [2026.12.17 21:23]
+eu tb
+
+Calebe, [2026.12.17 21:23]
+eu
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/90f6e6c3d17d48ced8a64a7bc2272b837757901ffe67360e4a50cfd6108d2c93.png)
+[Contexto 2](../../assets/originals/7616bd417516cf7f7625575b984182fa367b38ac46cd305f21123dac1ec27d1d.png)
+[Contexto 3](../../assets/originals/9f7be8b3eb130a93eae09176561ede253735d5e935ded4addf475f20d046d497.png)
+[Contexto 4](../../assets/originals/0bac7e52194661bc672c0934f5fa0c591d9ae6a1410b38c41fe4529618d1fe2b.png)
+[Contexto 5](../../assets/originals/9f3ac9571e03d618d48a546303a90fbae0373046de72c01a0a7116aa9e77e946.png)
+[Contexto 6](../../assets/originals/4f994db7b2d0cfe6942b214a7471278bb46aa9cadf23221531c0546cfbf06110.png)
+[Contexto 7](../../assets/originals/7a674f05dcb109be54aa6ca3e175bbd77ccc1b446a9649f410f436fa0137d6a2.png)
+[Contexto 8](../../assets/originals/cea4df8fd6ae64184be5f8b466f2dc29d53b6aba48535a4c9c6f922e72f120a9.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/fca772a69db45695d91ba63638770e42afde1286899e8e4d6f7ba5481e1d8736.png)
+
+```text
+Ferr.:, [2026.12.17 21:21]
+Mkkkk
+
+Machado, [2026.12.17 21:21]
+quero comprar uma casa no campo
+
+Luciana Monteiro, [2026.12.17 21:21]
+2000
+
+Ferr.:, [2026.12.17 21:21]
+Show
+
+kawã, [2026.12.17 21:21]
+20 mil ust
+
+Anna Sofia, [2026.12.17 21:21]
+100 dólar
+
+Boy on Fleek, [2026.12.17 21:21]
+Sim, fiquei a saber hoje na Live TIMI no YouTube .. 😳😳
+
+Paulo Ramalho, [2026.12.17 21:21]
+20000
+
+Theodore, [2026.12.17 21:21]
+Prémio de Melhor Proatividade do Ano: 20.000 USDT (3 pessoas)
+Prémio de Melhor Equipa do Ano: 8.000 USDT (5 pessoas)
+Prémio de Melhor Agente do Ano: 2.000 USDT (30 pessoas)
+Prémio de Melhor Líder MALL do Ano: 1.000 USDT (30 pessoas)
+
+Tatss, [2026.12.17 21:21]
+2000
+
+Lucília, [2026.12.17 21:21]
+1000 USDT para parceiros
+
+Solange, [2026.12.17 21:21]
+😂😂😂😂
+
+Irailde, [2026.12.17 21:21]
+2000 dólares
+
+Paulo, [2026.12.17 21:21]
+10.000 dólares
+
+Jorgedias, [2026.12.17 21:21]
+para já chegava 20 mil chegava  😉 ou não 😅
+
+maria quintinhas, [2026.12.17 21:21]
+eu so quero reformar a minha casinha
+
+Paulo, [2026.12.17 21:21]
+mais de 2500 dólares mês
+
+Maria Esteves, [2026.12.17 21:21]
+Para mim tudo o que vier é bem vindo, ajuda muito
+
+Ferr.:, [2026.12.17 21:21]
+O meu está a caminho
+
+bastos, [2026.12.17 21:22]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:22]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:22]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:22]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:22]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:22]
+[ Vídeo ]
+
+Said Ali, [2026.12.17 21:22]
+20.000Usdt
+
+Alessandro, [2026.12.17 21:22]
+1 dolar
+
+renato, [2026.12.17 21:22]
+💪💪💪
+
+Maria, [2026.12.17 21:22]
+200 dolar
+
+Junior Almeida, [2026.12.17 21:22]
+🥰🥰🥰
+
+Anna Sofia, [2026.12.17 21:22]
+tá humilde
+
+Tania Martins, [2026.12.17 21:22]
+😍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cea4df8fd6ae64184be5f8b466f2dc29d53b6aba48535a4c9c6f922e72f120a9.png)
+[Contexto 2](../../assets/originals/cb738d971cba28c3de2b07c67e76e18c751b8766f12d27af2d7c9cec494812c9.png)
+[Contexto 3](../../assets/originals/095ea1779544ab36a9b8b5ff6cd1c0695acd29c024a243493c51468d342a4abf.png)
+[Contexto 4](../../assets/originals/6678976325e923a7d1b0cca28dcfa0f7bc88164518cf27cdf64839855782de0f.png)
+[Contexto 5](../../assets/originals/520752f00955810a4319a104fa32f2e16adf822c547650a9114075d846714ab7.png)
+[Contexto 6](../../assets/originals/c28935a76d4908d2a822be59463b243d13e3aee7fb615b7d4e5f9fcdfb906508.png)
+[Contexto 7](../../assets/originals/9f6d24662b7237910cc914139f5633380e99e8d0ad8edb39dcca122380c2d2b9.png)
+[Contexto 8](../../assets/originals/fca772a69db45695d91ba63638770e42afde1286899e8e4d6f7ba5481e1d8736.png)
+
