@@ -1,0 +1,84 @@
+{
+  "raw_text": "Nuno Ferreira TIMI, [2026.12.18 00:05]\r\n[ Foto ]\r\n\r\nNuno Ferreira TIMI, [2026.12.18 00:06]\r\nLevantamento bem sucedido obrigado TIMI , obrigado Theodore\r\n\r\nQuintino, [2026.12.18 00:14]\r\n[ Foto ]\r\n\r\nQuintino, [2026.12.18 00:14]\r\nLevantamento recebido. \r\nObrigado James.",
+  "raw_sha256": "97c878cbe36276a1811a3488154c07262249ea3c11ed2cb4dda3f35629b38aaf",
+  "native_headers": [
+    {
+      "author": "Nuno Ferreira TIMI",
+      "date": "2026-12-18",
+      "time": "00:05",
+      "offset": 0
+    },
+    {
+      "author": "Nuno Ferreira TIMI",
+      "date": "2026-12-18",
+      "time": "00:06",
+      "offset": 52
+    },
+    {
+      "author": "Quintino",
+      "date": "2026-12-18",
+      "time": "00:14",
+      "offset": 155
+    },
+    {
+      "author": "Quintino",
+      "date": "2026-12-18",
+      "time": "00:14",
+      "offset": 197
+    }
+  ],
+  "copy_method": "ctrl_c",
+  "copy_menu_context": "native_shortcut",
+  "copy_shortcut_elapsed_seconds": 0.02317079994827509,
+  "shortcut_headers": 4,
+  "shortcut_sequence": 188302,
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-18T00:18:07.139956",
+  "clipboard_owner_pid": 12640,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 2.596221399959177,
+      "frame_hash": "07a2325e717ce5552e7336e6c5315623ec850d8488aee919757cd0714f4e6bfc"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.4258379000239074,
+  "elapsed_seconds": 4.304630900034681,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "fe22a6143eb4d282003ebd78ef20dae9bffc84f644ea600fb9df256914ba44c6",
+    "after_sha256": "fe22a6143eb4d282003ebd78ef20dae9bffc84f644ea600fb9df256914ba44c6"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "07a2325e717ce5552e7336e6c5315623ec850d8488aee919757cd0714f4e6bfc",
+      "original_sha256": "e1c47c1ede78aa3720701a15e1e1d8a6bece01a4273787f80e31c549292c848d"
+    }
+  ],
+  "frame_hash": "07a2325e717ce5552e7336e6c5315623ec850d8488aee919757cd0714f4e6bfc",
+  "original_sha256": "e1c47c1ede78aa3720701a15e1e1d8a6bece01a4273787f80e31c549292c848d",
+  "scan_key": "c36f27a6a24b05a284ada5d38ec81e0240f7ab672f43cf36d5eca88fb03184eb",
+  "block_id": "5f50be1a62a8af346f362271dadc02c3dcebcbf6e75ca95e4e492097a13a6662",
+  "context_images": [
+    {
+      "frame_hash": "07a2325e717ce5552e7336e6c5315623ec850d8488aee919757cd0714f4e6bfc",
+      "original_sha256": "e1c47c1ede78aa3720701a15e1e1d8a6bece01a4273787f80e31c549292c848d",
+      "image": "knowledge_base/assets/originals/e1c47c1ede78aa3720701a15e1e1d8a6bece01a4273787f80e31c549292c848d.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/e1c47c1ede78aa3720701a15e1e1d8a6bece01a4273787f80e31c549292c848d.png",
+  "context_image_kind": "conversation_screenshot"
+}
