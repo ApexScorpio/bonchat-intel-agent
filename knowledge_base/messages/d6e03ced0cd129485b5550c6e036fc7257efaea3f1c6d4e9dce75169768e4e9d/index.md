@@ -339,3 +339,225 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3d0718f3f0b1c9fd14faf4ea5c1fc45d26e899ef10651ae26fb945adaa84a8b7.png)
 [Contexto 8](../../assets/originals/de92c9fb3690d7b8f0e01b8f02ed972688b64334a61ec4250e4b2141ddf982b0.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/9721dfefe51b9ec3e0ca71c181b0d2ddbce2bd9ffc0a0205109930002349638b.png)
+
+```text
+Cristina, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:56]
+🥳🎉🤑🤑🤑👏
+
+Ferr.:, [2026.12.17 21:57]
+Show
+
+Schulthza Gomes, [2026.12.17 21:59]
+Gratidão Theodore
+
+Marcus, [2026.12.17 22:00]
+Muito bom 👏🏽
+
+Dora, [2026.12.17 22:23]
+obrigado
+
+Dora, [2026.12.17 22:23]
+boa noite
+
+Carlos Brandão, [2026.12.17 22:24]
+[ Foto ]
+
+TIMI, [2026.12.17 22:26]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:26]
+📌 📌 📌 Quando escolhes pesquisar a TIMI no ChatGPT, só consegues obter algumas informações;
+quando escolhes a TIMI, o que recebes é um rendimento real.
+
+Alexandra, [2026.12.17 22:40]
+🫶🙏
+
+Sílvia Diogo, [2026.12.17 22:43]
+tem a certeza absoluta disso?
+olhe que me disseram o contrário.
+se fosse esse o caso , quando há reunião o Theodore não fazia a votação para saber quantos parceiros estão na reunião.
+
+jhordan, [2026.12.17 23:00]
+[ Foto ]
+
+jhordan, [2026.12.17 23:00]
+Levantamento concluído com sucesso
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d47f32b57e0b22caaa5997c739f79862b80396ff530eb0038545e3956e1c604f.png)
+[Contexto 2](../../assets/originals/6edf7470cd3ab2356524687041b91d331350137382a31a1b0fca58102c14397a.png)
+[Contexto 3](../../assets/originals/5fb36f29c61187235b9b0bcb006362595336e91640351ea8442ae74bc0366995.png)
+[Contexto 4](../../assets/originals/581cfaf25149ab626f5a914e14cc97a2e58eccae21a50fdb97dd3e9c063f601e.png)
+[Contexto 5](../../assets/originals/0485887ccecc9360f3820c9d1035d625b81a99086a13a36d6600abeb18896897.png)
+[Contexto 6](../../assets/originals/f3b20a4f0d7b74a4f9db7e6aeaa95cf8e5ffc0602dc22cd3dd25e26dd7fa6216.png)
+[Contexto 7](../../assets/originals/180b0af76b18a470053f5cd3d0a2ed2e85523c174a97b7b4d66d9b20ab4cef3c.png)
+[Contexto 8](../../assets/originals/9721dfefe51b9ec3e0ca71c181b0d2ddbce2bd9ffc0a0205109930002349638b.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/9ffdd6730db3c9bf282e82c86c674ccf2745ee135d1a57bc79f6ba7acc05dcea.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+0.88☺️
+
+Denis Cabral, [2026.12.17 21:48]
+[ Foto ]
+
+Theodore, [2026.12.17 21:48]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.17 21:51]
+eu já ganhei 0,01! 😝🤑🤪
+
+Alicia, [2026.12.17 21:51]
+Obrigada Theodore 🥳
+
+Denis Cabral, [2026.12.17 21:52]
+Onde ainda tem ativas estas "paredes"?
+
+Odália, [2026.12.17 21:54]
+Como faz isto
+
+Sara Santos, [2026.12.17 21:54]
+foi uma boa reunião, me ri muito das fotos cheios de dinheiros em euros, reais dólares
+
+Selma Flor., [2026.12.17 21:54]
+A maioria das pessoas que dão saudações é porque pensam que é necessário registar a presença.
+É importante dizer que o fato de estarem em linha é suficiente. O Theodore sabe que estavam logados na reunião. NÃO É NECESSÁRIO SE MANIFESTAR COM SAUDAÇÕES OU RESPONDER PRESENTE.
+😍😍
+
+Sara Santos, [2026.12.17 21:55]
+Uma boa noite a todos
+
+Selma Flor., [2026.12.17 21:55]
+Espero ter ajudado, amigos.
+
+Cristina, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:56]
+🥳🎉🤑🤑🤑👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9721dfefe51b9ec3e0ca71c181b0d2ddbce2bd9ffc0a0205109930002349638b.png)
+[Contexto 2](../../assets/originals/d5183a96a44703b56798a2485e0a66276b709cab8a5bc5ccaaad458fca6a4095.png)
+[Contexto 3](../../assets/originals/0526a8de9379c0a107345ae82989048c4ef737388a57fe883f73cae25a50de02.png)
+[Contexto 4](../../assets/originals/3d1ec4ddd1a76daa28aa785f972e2786bc3aed3c26dedbfa9bedd5039ae2bbcb.png)
+[Contexto 5](../../assets/originals/122764d6226fdaa996c54a3b021d1197e4f70dc846c7d5d7b758a451a9aa9739.png)
+[Contexto 6](../../assets/originals/719e38a6c1a9fdb6237af4240b1e9891fc5eafc8501bb61c303ffeeb390e94e9.png)
+[Contexto 7](../../assets/originals/cd85d4f6799f56084d1d42e9a19e9390f065ba0b8a87584f87bd88e484c8e1ff.png)
+[Contexto 8](../../assets/originals/9ffdd6730db3c9bf282e82c86c674ccf2745ee135d1a57bc79f6ba7acc05dcea.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/756283431e19d7335ddfa6124bb3ed4a0a7786a762711c41c22689b2489c360a.png)
+
+```text
+Adaisa, [2026.12.17 21:45]
+obrigado Theodore
+
+Marco, [2026.12.17 21:45]
+Boa noite a todos
+
+roxana montes, [2026.12.17 21:45]
+Boa noite a todos
+
+maria quintinhas, [2026.12.17 21:45]
+0.67 fiquei rica
+
+monteiro dos reis, [2026.12.17 21:45]
+boa noite
+
+Sílvia Diogo, [2026.12.17 21:45]
+boa noite a todos 🙏 
+obrigada Theodore ☺️
+
+Sónia Santos, [2026.12.17 21:45]
+boa noite para todos...obrigada Theodore
+
+João Victor, [2026.12.17 21:45]
+boa noite
+
+Denis Cabral, [2026.12.17 21:45]
+[ Foto ]
+
+Sandra sousa, [2026.12.17 21:45]
+boa noite a todos
+
+maria quintinhas, [2026.12.17 21:45]
+boa noite vou me retirar
+
+Jorgedias, [2026.12.17 21:45]
+já é melhor que eu 🤣0.07🤣
+
+Ailine, [2026.12.17 21:46]
+boa noite
+
+Sonia, [2026.12.17 21:46]
+Obrigada Theodore pela reunião.
+
+Denis Cabral, [2026.12.17 21:46]
+🤭
+
+renato, [2026.12.17 21:46]
+Obrigada 🙏
+
+Paulo, [2026.12.17 21:46]
+obrigado
+
+Fernando, [2026.12.17 21:47]
+Quero ser muito próspero para transbordar na vida de quem precisa.
+
+bruno silva, [2026.12.17 21:47]
+Qual é o número sorteado?
+
+Elly, [2026.12.17 21:47]
+🙏🙏
+
+Carlos Fernandes, [2026.12.17 21:47]
+o código já foi
+
+maria quintinhas, [2026.12.17 21:47]
+[ Foto ]
+
+Tatss, [2026.12.17 21:47]
+Obrigado!
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+0.88☺️
+
+Denis Cabral, [2026.12.17 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ffdd6730db3c9bf282e82c86c674ccf2745ee135d1a57bc79f6ba7acc05dcea.png)
+[Contexto 2](../../assets/originals/8fefe1c3e307fe409a173465e35fec4cd91522f60bf6d64d9a682fa77cd19667.png)
+[Contexto 3](../../assets/originals/4a95914c485024d8a88266a00025c9f963e4eefd0c03d95888091e72162e6910.png)
+[Contexto 4](../../assets/originals/60fd165023a1b7217bdae640941ea3e190d7bb862ff232daba8c898cb936b7a4.png)
+[Contexto 5](../../assets/originals/fe0d2b69c75aab2eb28d5aef18834e617bd777d7ee4ee130997dd7dded01e7df.png)
+[Contexto 6](../../assets/originals/f7309eaa18cdc8f3035e2332e1a3d070c679ca1eb43631ec77a386d8742682c8.png)
+[Contexto 7](../../assets/originals/a6c391df5931939c2a1d4feb12427d09d9e6fdebd0894b2f99c78202c08dd839.png)
+[Contexto 8](../../assets/originals/756283431e19d7335ddfa6124bb3ed4a0a7786a762711c41c22689b2489c360a.png)
+
