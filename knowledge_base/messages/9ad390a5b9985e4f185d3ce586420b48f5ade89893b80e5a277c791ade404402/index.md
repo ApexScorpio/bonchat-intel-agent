@@ -434,3 +434,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ae38077a792052b1aba91bf1a9ef8be3f8c1793c63fba1ddd0869e6f7b8fa124.png)
 [Contexto 8](../../assets/originals/4fa41314229d71fdc10126f8f9a2ef8fdf54196ba449e335976c2b4d9fe5ed3d.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/f871c4a13554f240a0133daba4ceb7523838367139ad5da5b0a4a9043dd70b34.png)
+
+```text
+Francisco, [2026.12.17 21:59]
+Às vezes há informações demais no grupo participar da reunião realmente facilita entender melhor os pontos principais
+
+Sofia, [2026.12.17 22:00]
+[ Foto ]
+
+Sofia, [2026.12.17 22:01]
+Ajudei o meu amigo a comprar o dispositivo T5, e ele conseguiu juntar-se ao TIMI com sucesso como parceiro TIMI, podendo ainda usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Sofia, [2026.12.17 22:02]
+[ Foto ]
+
+Raul Carvalho, [2026.12.17 22:02]
+Especialmente os novos parceiros deveriam participar mais dos treinamentos e apresentar as dúvidas assim que surgirem
+
+Sofia, [2026.12.17 22:02]
+[ Foto ]
+
+Tiago Oliveira, [2026.12.17 22:03]
+[ Foto ]
+
+Tiago Oliveira, [2026.12.17 22:03]
+esses foram meus ganhos que a timi me proporcionou
+
+Sofia, [2026.12.17 22:03]
+Olá a todos, sou a Sofia. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Francisco, [2026.12.17 22:05]
+Além de faltar às reuniões que outros comportamentos precisam de atenção especial
+
+Edgar, [2026.12.17 22:07]
+eu estou presente em todas as reuniões mas o que me incomoda e prejudica um pouco é os tantos bons dias,boas tardes e boas noites.ja colocaram um aviso de manhã pra não o fazerem continuam e quando e preciso procurar alguns informação fica difícil
+
+Odália, [2026.12.17 22:08]
+Eu já to a12 dia , quero saber como ganhar dólar
+
+Raul Carvalho, [2026.12.17 22:08]
+Ficar mais de 5 dias sem usar a ferramenta de comunicação ou mais de 48 horas sem responder ao gerente pode resultar em desconto de pontos
+
+Gustavo Saraiva, [2026.12.17 22:09]
+Não importa se você precisar de qualquer informação ou imagem você pode enviar no grupo que todos nós vamos ajudar você
+
+Gustavo Saraiva, [2026.12.17 22:09]
+Você pode entrar em contato com o seu gerente conversar com ele que ele vai ajudar você a montar um plano para ajudar você a ganhar mais renda
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4fa41314229d71fdc10126f8f9a2ef8fdf54196ba449e335976c2b4d9fe5ed3d.png)
+[Contexto 2](../../assets/originals/f1c9166e825b364e3868b130af86bc1a2c42f3c9af0aa4bd4620da1aa84974e8.png)
+[Contexto 3](../../assets/originals/2a0d45255982c371e4a15e3303492764bcdd266fc8534c0e2c12679d020073fa.png)
+[Contexto 4](../../assets/originals/c9c411411d02aefe42c8ead35f77de9b8ba359b25b5b097e149e0d578c4aba10.png)
+[Contexto 5](../../assets/originals/52641f9967181878fd12a9b16ac00ee763f7258ceb2f74ab561476ad85ca2b8a.png)
+[Contexto 6](../../assets/originals/2dd50c86cd7ab8190b24b6f9de7b8ea1c30b5c361bd0d63eea4a5344d9327c8c.png)
+[Contexto 7](../../assets/originals/c4aa6f398ca00ff1cb4607b948c2f8b4218494a54ef18ae89d7943fbf3eee6ce.png)
+[Contexto 8](../../assets/originals/f871c4a13554f240a0133daba4ceb7523838367139ad5da5b0a4a9043dd70b34.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/3e24656b6567845968ee5123c6aeb8637b3174a88d64fc3b0e43fa454b5980c2.png)
+
+```text
+Silvestre Bettencourt Huerta, [2026.12.17 21:39]
+Acho que ajudar uns aos outros é muito importante quando o trabalho em equipe vai bem muitas coisas se tornam mais tranquilas
+
+Edgar, [2026.12.17 21:41]
+e uma das grands ajudas era deixarem de enviar muitos bons dias,boas tardes,e boas noites para os novos poderem encontrar as inormaçoes que metem aqui nos grupos
+
+Francisca, [2026.12.17 21:42]
+[ Foto ]
+
+Francisca, [2026.12.17 21:42]
+[ Foto ]
+
+Tais, [2026.12.17 21:43]
+Peço desculpas pela ausência na reunião !Mas estive a trabalhar até mais tarde e não consegui comparecer no horário, mas já li todo o conteúdo
+
+NENA, [2026.12.17 21:43]
+[ Arquivo : Screenshot_2026-12-17-18-42-29-190_com.okinc.okex.gp.jpg ]
+
+NENA, [2026.12.17 21:43]
+[ Arquivo : Screenshot_2026-12-17-18-41-36-476_uni.app.UNI09E60B7.jpg ]
+
+Francisca, [2026.12.17 21:44]
+Olá a todos, sou o Fra. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+Os meus amigos receberam 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Vide, [2026.12.17 21:44]
+obrigado  mas fiz. 0*21
+
+Francisco, [2026.12.17 21:51]
+Então as reuniões de equipe do dia a dia também afetam os pontos às vezes realmente é fácil surgirem imprevistos
+
+Raul Carvalho, [2026.12.17 21:54]
+Faltar a reuniões importantes sem motivo pode descontar de 5 a 10 pontos se houver uma situação especial é melhor pedir dispensa com antecedência
+
+Silvestre Bettencourt Huerta, [2026.12.17 21:56]
+As reuniões também não servem só para controle de presença também permitem conhecer as últimas notícias os arranjos e os problemas do trabalho
+
+Soares, [2026.12.17 21:58]
+Boa noite
+
+Francisco, [2026.12.17 21:59]
+Às vezes há informações demais no grupo participar da reunião realmente facilita entender melhor os pontos principais
+
+Sofia, [2026.12.17 22:00]
+[ Foto ]
+
+Sofia, [2026.12.17 22:01]
+Ajudei o meu amigo a comprar o dispositivo T5, e ele conseguiu juntar-se ao TIMI com sucesso como parceiro TIMI, podendo ainda usufruir de 7 dias de rendimentos do dispositivo T6.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f871c4a13554f240a0133daba4ceb7523838367139ad5da5b0a4a9043dd70b34.png)
+[Contexto 2](../../assets/originals/f7901a0b0f7501b986c75e4222f8b1c9b1a5f55c6ca92c3bb7c7e4bfb1d15690.png)
+[Contexto 3](../../assets/originals/a8edc1f1f415b98664a3061ae786080db5595d0d1ca054ccaebd09c44820e864.png)
+[Contexto 4](../../assets/originals/57bd7672bf16c5c02afe919141ea5023d46f839d0f1ff6bb7b5553b33b9ceddc.png)
+[Contexto 5](../../assets/originals/904454cccd713430ebedbd8ee5f6ae1c49d5fd4b36a8e28b5e9563403ceecdf0.png)
+[Contexto 6](../../assets/originals/b07e6940a3de4f8eec0779e2bb0c5bff978aa315fc0b845958a80ae23fb8295b.png)
+[Contexto 7](../../assets/originals/3e24656b6567845968ee5123c6aeb8637b3174a88d64fc3b0e43fa454b5980c2.png)
+
