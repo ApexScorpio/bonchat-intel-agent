@@ -2777,3 +2777,215 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4453adaec3c9d360d96bcd3d96a04042ac771bd13a0e3a551aa795cae1c1cb46.png)
 [Contexto 8](../../assets/originals/e98dbb77d1b4bf9fa23cc11236110314f810c3a080ba9f6fbc1145c0fa32b5f0.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/2ba5326de9e5790725d6096154fac764f48ba25168dfc90c4db8d1fc29e8d415.png)
+
+```text
+TIMI--NO.08, [2026.12.17 19:05]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.17 19:06]
+Além disso, o TIMI tem mais planos comerciais. No futuro, estes recursos poderão ser eficazmente combinados com o mercado existente, o que irá aperfeiçoar ainda mais o serviço das estações presenciais e expandir mais cenários de aplicação no mercado.
+
+TIMI--NO.08, [2026.12.17 19:06]
+A partir destes planos, é possível constatar que a direcção futura do TIMI não se limita ao que está à vista, mas passa por explorar gradualmente o sistema de mercado presencial, criando mais possibilidades para a expansão futura dos negócios.
+
+TIMI--NO.08, [2026.12.17 19:06]
+O TIMI já foi estabelecendo gradualmente a sua própria base de negócios e o seu plano de desenvolvimento no mercado, e no futuro também deixará de se limitar, estendendo-se a mais áreas.
+
+TIMI--NO.08, [2026.12.17 19:07]
+À medida que as várias actividades avançam continuamente, a cobertura de mercado e o sistema de serviço deverão também expandir-se ainda mais, criando mais espaço para o desenvolvimento futuro. Naturalmente, enquanto parceiros, o espaço para se afirmarem também poderá ser consideravelmente alargado.
+
+TIMI--NO.08, [2026.12.17 19:07]
+Por isso, espero que não se foquem apenas nas questões imediatas, mas que aprendam também a olhar para o desenvolvimento do mercado do TIMI numa perspectiva de longo prazo.
+
+TIMI--NO.08, [2026.12.17 19:07]
+Além disso, com o Natal a aproximar-se, gostaria também de vos dizer algumas palavras do coração.
+
+TIMI--NO.08, [2026.12.17 19:08]
+Depois de um ano inteiro de trabalho árduo, todos andámos a esforçar-nos pela nossa vida, pela família e pelo futuro. Por vezes, pensamos sempre em trabalhar mais um pouco, em ganhar mais algum, para que a vida da família seja melhor, mas muitas vezes esquecemo-nos de que aquilo de que a família realmente precisa talvez não seja apenas o rendimento que levamos para casa, mas também o tempo que podemos estar ao seu lado.
+
+TIMI--NO.08, [2026.12.17 19:09]
+O Natal é uma época festiva cheia de amor e calor. Independentemente das dificuldades que tenhas passado ou das conquistas que tenhas alcançado este ano, espero que todos possam deixar temporariamente de lado a azáfama do trabalho, voltar para junto da família, partilhar uma refeição com os pais, proporcionar aos filhos uma noite calorosa e abraçar aquela pessoa que sempre vos apoiou em silêncio.
+
+TIMI--NO.08, [2026.12.17 19:10]
+O sentido de trabalharmos arduamente é precisamente esperar que, um dia, tenhamos tempo suficiente para acompanhar a família e proporcionar-lhe uma vida melhor. Por isso, ao planear o futuro, peço que não se esqueçam também de valorizar as pessoas que têm à vossa frente.
+
+TIMI--NO.08, [2026.12.17 19:10]
+Por fim, gostaria de partilhar convosco uma frase: a visão determina a direcção, a acção determina os resultados.
+
+TIMI--NO.08, [2026.12.17 19:10]
+Para cada parceiro, devemos não só reconhecer as oportunidades de desenvolvimento futuro do TIMI, mas também manter uma aprendizagem contínua, acompanhar o progresso do projecto e melhorar as nossas próprias capacidades, conhecendo o desenvolvimento futuro do TIMI através de resultados concretos.
+
+TIMI--NO.08, [2026.12.17 19:10]
+Espero que, ao mesmo tempo que recebem o ano de 2027, todos saibam também cuidar de si próprios e da família, enfrentando o futuro com um estado mais racional e positivo.
+
+TIMI--NO.08, [2026.12.17 19:10]
+Obrigado a todos!
+
+TIMI--NO.08, [2026.12.17 19:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.17 19:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f61b03a4f6c13699b83694172e4f8d93c92f80e2c8af5f9456ccdf5316d5bb3c.png)
+[Contexto 2](../../assets/originals/6e78a6233d4c7d67a3b90d2edb7938517a43baa88e67e0a08999ff09d126a8c9.png)
+[Contexto 3](../../assets/originals/4778b8d0b61030ed55e7452fff98e25c6ceb9e4a2f70d23573ae717d22823b2c.png)
+[Contexto 4](../../assets/originals/dac4e8410821360d265bb4488f183b8e986eb4f1326e686f9a9d4f23d223774b.png)
+[Contexto 5](../../assets/originals/4449bb6b5a8047f05ecc5bf0f3dbc80ad47b845df333d8312dd7db2d22338f32.png)
+[Contexto 6](../../assets/originals/eb2aa219c6403812181eef7688124b0fc5fefc577e1995a44b7e354d136cfed9.png)
+[Contexto 7](../../assets/originals/cfd1f545b659a278d980e391b7fda45b9dd36c92dd01a5f48a8f3990e93fa731.png)
+[Contexto 8](../../assets/originals/2ba5326de9e5790725d6096154fac764f48ba25168dfc90c4db8d1fc29e8d415.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/9b94f08c9b70f88e1189d313545db6e4015dd65ebaf70c9459411440403e8646.png)
+
+```text
+TIMI--NO.08, [2026.12.17 19:02]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.17 19:03]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 19:03]
+Segundo, é a organização do lançamento em Leiria.
+
+TIMI--NO.08, [2026.12.17 19:03]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.17 19:04]
+Terceiro, são os centros de experiência cuja abertura e operação estão previstas para decorrer gradualmente entre este mês e meados de Janeiro.
+
+TIMI--NO.08, [2026.12.17 19:04]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 19:04]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.17 19:04]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 19:04]
+as lojas de experiência de Portimão, Paços de Ferreira, Madeira e Lisboa estão atualmente em preparação ativa e preveem-se abrir sucessivamente depois do Natal.
+
+TIMI--NO.08, [2026.12.17 19:05]
+Quarto, é o planeamento dos lugares de estacionamento das bicicletas partilhadas TIMI.
+
+TIMI--NO.08, [2026.12.17 19:05]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.17 19:06]
+Além disso, o TIMI tem mais planos comerciais. No futuro, estes recursos poderão ser eficazmente combinados com o mercado existente, o que irá aperfeiçoar ainda mais o serviço das estações presenciais e expandir mais cenários de aplicação no mercado.
+
+TIMI--NO.08, [2026.12.17 19:06]
+A partir destes planos, é possível constatar que a direcção futura do TIMI não se limita ao que está à vista, mas passa por explorar gradualmente o sistema de mercado presencial, criando mais possibilidades para a expansão futura dos negócios.
+
+TIMI--NO.08, [2026.12.17 19:06]
+O TIMI já foi estabelecendo gradualmente a sua própria base de negócios e o seu plano de desenvolvimento no mercado, e no futuro também deixará de se limitar, estendendo-se a mais áreas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a18c1294c000191c63d93dd011d8680c74e5fa78db053c1613a3da37a5c55e9c.png)
+[Contexto 2](../../assets/originals/ef48ef99b1608aa46921e246908d8c1300fbd59453ffd68ad4965c7c32cd9ebd.png)
+[Contexto 3](../../assets/originals/77fddf45ffad9287193532912ef1a122d3806586f26656708891f451ca65023d.png)
+[Contexto 4](../../assets/originals/e9444d5f266a7b4976060a801ed02f81c31a0711cefbf88b21095d8457091940.png)
+[Contexto 5](../../assets/originals/d9d2e2102546484b74814adfe02fc54e8620280833ad1dee922bb77b61f5a7c8.png)
+[Contexto 6](../../assets/originals/b4c7502ee89fa878557ad61048392400805e897d6774fb762b6b4f0920dd6ca1.png)
+[Contexto 7](../../assets/originals/8ea8c7d374bc6f3ea1160ff887c9b97e98bb341c5a01f0b2ce07f8269bd9ba7a.png)
+[Contexto 8](../../assets/originals/9b94f08c9b70f88e1189d313545db6e4015dd65ebaf70c9459411440403e8646.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/2d8f5b81800c2532b19748abdba5d84204ea0ca84f46f44478b4988c310fda86.png)
+
+```text
+Marta, [2026.12.17 18:54]
+Olá a todos, sou a Marta. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI--NO.08, [2026.12.17 18:55]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 18:55]
+[ Vídeo ]
+
+isabelle, [2026.12.17 18:56]
+bonsoir a vous
+
+Tábata F., [2026.12.17 18:56]
+Apoiamos o gestor Alexey para conquistar o prémio de melhor gestor do ano.
+
+Silva, [2026.12.17 18:58]
+Olá a todos! Sou o silva.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite SS!
+
+Já acumulei um total de 1000 USDT em recompensas do Plano de Crescimento Elite SS.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite SS.
+
+💰 **Total de recompensas recebidas: 912.5 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto !
+
+Gabriel, [2026.12.17 18:58]
+@Marta Excelente parabéns 👏🏻👏🏻
+
+TIMI, [2026.12.17 18:58]
+[ Vídeo ]
+
+TIMI, [2026.12.17 18:58]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+TIMI--NO.08, [2026.12.17 19:00]
+Boa noite a todos os parceiros TIMI!
+
+TIMI--NO.08, [2026.12.17 19:00]
+Esta manhã falámos sobre o bónus de fim de ano e sobre como aproveitar as oportunidades de jantares presenciais e benefícios por tempo limitado para reforçar a base da equipa.
+
+TIMI--NO.08, [2026.12.17 19:00]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 19:01]
+A seguir, gostaria de partilhar convosco o planeamento de mercado futuro do TIMI. Na verdade, o desenvolvimento futuro do TIMI vai muito além do que veem atualmente. A seguir, vamos continuar a expandir-nos em torno de vários mercados.
+
+TIMI--NO.08, [2026.12.17 19:02]
+Primeiro, é o sector TIMI-MALL que todos já conhecem.
+
+TIMI--NO.08, [2026.12.17 19:02]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.17 19:03]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 19:03]
+Segundo, é a organização do lançamento em Leiria.
+
+TIMI--NO.08, [2026.12.17 19:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b94f08c9b70f88e1189d313545db6e4015dd65ebaf70c9459411440403e8646.png)
+[Contexto 2](../../assets/originals/9c349e18157daf78719650f0a71f64fbae5c95e228f1410cd207fcd0ea45cd87.png)
+[Contexto 3](../../assets/originals/4ee98c0f05bbc2eebfb559ada04913a8b43017b7229fd4186d969bb2b540ff4c.png)
+[Contexto 4](../../assets/originals/a166027911be7fc2b0b033c5fd12536bff480904ae93bd45cd8c11e206c0f50b.png)
+[Contexto 5](../../assets/originals/4beced23c85528d73b03f253b5e162802abee69c63bb78ce4304ff6b91792b9e.png)
+[Contexto 6](../../assets/originals/bc8829e8f83476e92527af470319030e0b128d28c3f2e175888ecedead4164ca.png)
+[Contexto 7](../../assets/originals/ea401aa6fc8c2990e2bfee86269f8e5b1c8004eab123da003e5a9c9834c7d24d.png)
+[Contexto 8](../../assets/originals/2d8f5b81800c2532b19748abdba5d84204ea0ca84f46f44478b4988c310fda86.png)
+
