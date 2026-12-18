@@ -469,3 +469,249 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ee03c911051f58f47662e78df4a36b246bf303b98a260787c874bd419d961ff4.png)
 [Contexto 8](../../assets/originals/0e888a5fce52c8fab868d9e565501dfd7d19226496df36356ecb7b28113654fa.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/d9a1f841252c31c6eacecf4fe030c794e1ffb3d37aba6bd03c3bae785e31d857.png)
+
+```text
+Miguel, [2026.12.17 21:44]
+obrigado
+
+Adaisa, [2026.12.17 21:45]
+obrigado Theodore
+
+Marco, [2026.12.17 21:45]
+Boa noite a todos
+
+roxana montes, [2026.12.17 21:45]
+Boa noite a todos
+
+maria quintinhas, [2026.12.17 21:45]
+0.67 fiquei rica
+
+monteiro dos reis, [2026.12.17 21:45]
+boa noite
+
+Sílvia Diogo, [2026.12.17 21:45]
+boa noite a todos 🙏 
+obrigada Theodore ☺️
+
+Sónia Santos, [2026.12.17 21:45]
+boa noite para todos...obrigada Theodore
+
+João Victor, [2026.12.17 21:45]
+boa noite
+
+Denis Cabral, [2026.12.17 21:45]
+[ Foto ]
+
+Sandra sousa, [2026.12.17 21:45]
+boa noite a todos
+
+maria quintinhas, [2026.12.17 21:45]
+boa noite vou me retirar
+
+Jorgedias, [2026.12.17 21:45]
+já é melhor que eu 🤣0.07🤣
+
+Ailine, [2026.12.17 21:46]
+boa noite
+
+Sonia, [2026.12.17 21:46]
+Obrigada Theodore pela reunião.
+
+Denis Cabral, [2026.12.17 21:46]
+🤭
+
+renato, [2026.12.17 21:46]
+Obrigada 🙏
+
+Paulo, [2026.12.17 21:46]
+obrigado
+
+Fernando, [2026.12.17 21:47]
+Quero ser muito próspero para transbordar na vida de quem precisa.
+
+bruno silva, [2026.12.17 21:47]
+Qual é o número sorteado?
+
+Elly, [2026.12.17 21:47]
+🙏🙏
+
+Carlos Fernandes, [2026.12.17 21:47]
+o código já foi
+
+maria quintinhas, [2026.12.17 21:47]
+[ Foto ]
+
+Tatss, [2026.12.17 21:47]
+Obrigado!
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+0.88☺️
+
+Denis Cabral, [2026.12.17 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0e888a5fce52c8fab868d9e565501dfd7d19226496df36356ecb7b28113654fa.png)
+[Contexto 2](../../assets/originals/bdd050ac818ae5f2a53c608bd095e149acb18fa119b90fa546745e0afe186dde.png)
+[Contexto 3](../../assets/originals/042e98c95617581ddc123cd62bb42cf7a3c4ed423c5582d6135b037d69b2b402.png)
+[Contexto 4](../../assets/originals/bc08536640c0003331f45c57131bf0e989cdeabd79b4fa951236a69dd9b7f09e.png)
+[Contexto 5](../../assets/originals/99fa857f26b2bc09506ca74f34bdd98b7ddc88fc8b212b3d88022fc2c9029564.png)
+[Contexto 6](../../assets/originals/bf819f612e5a0c74da61454fb3d75dd3f61bd5bfbb3f37e147f025505dd02cfc.png)
+[Contexto 7](../../assets/originals/6c81d9c295b1c194a135b91bb245cb80ab7f72f1da165b81ba9255105ed11fe2.png)
+[Contexto 8](../../assets/originals/d9a1f841252c31c6eacecf4fe030c794e1ffb3d37aba6bd03c3bae785e31d857.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/58799e0932c03a9ea275532547840d9b68f22ebdd7b391e51bff1ed8984ed660.png)
+
+```text
+joao pedro, [2026.12.17 21:43]
+obrigado ate amanha
+
+Dayane, [2026.12.17 21:43]
+obrigada
+
+Nuno Soares, [2026.12.17 21:43]
+obrigado pela reunião
+
+Marcia, [2026.12.17 21:43]
+obrigada
+
+Viorica, [2026.12.17 21:43]
+obrigada.um bom discanço
+
+Martins, [2026.12.17 21:43]
+obrigado
+
+maria quintinhas, [2026.12.17 21:43]
+obrigada
+
+Gabriel, [2026.12.17 21:44]
+Ótima Reunião
+
+D. Reis, [2026.12.17 21:44]
+Bom discurso
+
+Pedro Azevedo, [2026.12.17 21:44]
+obrigado
+
+Vide, [2026.12.17 21:44]
+0,71
+
+Daisy, [2026.12.17 21:44]
+Parabéns aos sortudos
+
+Tiago, [2026.12.17 21:44]
+obrigado Até amanhã boa noite a todos
+
+bruno silva, [2026.12.17 21:44]
+0.22
+
+Alexandra Salvador, [2026.12.17 21:44]
+gratidao Theodore 🙏🙏
+
+maria quintinhas, [2026.12.17 21:44]
+0.67
+
+Francisca, [2026.12.17 21:44]
+Olá a todos, sou o Fra. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+Os meus amigos receberam 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Paulo, [2026.12.17 21:44]
+Boa noite a todos, bom descanso
+
+Carlos Brandão, [2026.12.17 21:44]
+Obrigado 💪💪
+
+Aliona, [2026.12.17 21:44]
+Obrigada boa noite á todos
+
+Ilto, [2026.12.17 21:44]
+Parabéns a todos que conseguiram resgatar
+
+Natércia, [2026.12.17 21:44]
+Obrigada
+
+Salomé, [2026.12.17 21:44]
+🤣🤣🤣
+
+Olinda, [2026.12.17 21:44]
+obrigada Sr Theodore
+
+MLAurich, [2026.12.17 21:44]
+0.33 obrigado
+
+Lopes, [2026.12.17 21:44]
+Obrigada
+
+carlos bastos, [2026.12.17 21:44]
+boa noite 🌃
+
+Daisy, [2026.12.17 21:44]
+Obrigada
+
+Andrea Bispo, [2026.12.17 21:44]
+👍
+
+YARA VARELA, [2026.12.17 21:44]
+Obrigada pela reunião
+
+Adaisa, [2026.12.17 21:44]
+0.26
+
+Miguel, [2026.12.17 21:44]
+obrigado
+
+Adaisa, [2026.12.17 21:45]
+obrigado Theodore
+
+Marco, [2026.12.17 21:45]
+Boa noite a todos
+
+roxana montes, [2026.12.17 21:45]
+Boa noite a todos
+
+maria quintinhas, [2026.12.17 21:45]
+0.67 fiquei rica
+
+monteiro dos reis, [2026.12.17 21:45]
+boa noite
+
+Sílvia Diogo, [2026.12.17 21:45]
+boa noite a todos 🙏 
+obrigada Theodore ☺️
+
+Sónia Santos, [2026.12.17 21:45]
+boa noite para todos...obrigada Theodore
+
+João Victor, [2026.12.17 21:45]
+boa noite
+
+Denis Cabral, [2026.12.17 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d9a1f841252c31c6eacecf4fe030c794e1ffb3d37aba6bd03c3bae785e31d857.png)
+[Contexto 2](../../assets/originals/ffd134c39b375b264fcfe9ab318be3e8360ac2efc7a02f1b5eafe255aebe9eee.png)
+[Contexto 3](../../assets/originals/9632be05cd84b3a884acaa44afe9d50c083dba6398c52396c1e98587b2d35231.png)
+[Contexto 4](../../assets/originals/44951dc5c53976649de9e72feb77ba13d9d065d73983f5faaac1bc9ce39c174d.png)
+[Contexto 5](../../assets/originals/81e17078e98fbde9580aaf3f92b79effe4a6b3d4a33e0f18f4fd251b74d01bc4.png)
+[Contexto 6](../../assets/originals/fdc7d28619966281ff88a8b9d0cf80b9329d4b9d583dc13d9cb18b79d5052a1a.png)
+[Contexto 7](../../assets/originals/a7f64d70e1dd5f09843bd4b60fdd8b1b586d0ce4cbf352d9b35c18d3c496836c.png)
+[Contexto 8](../../assets/originals/58799e0932c03a9ea275532547840d9b68f22ebdd7b391e51bff1ed8984ed660.png)
+
