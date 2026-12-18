@@ -4689,3 +4689,255 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9f6d24662b7237910cc914139f5633380e99e8d0ad8edb39dcca122380c2d2b9.png)
 [Contexto 8](../../assets/originals/fca772a69db45695d91ba63638770e42afde1286899e8e4d6f7ba5481e1d8736.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/1e5561a8e17c0c808aa40ecec3fe4a28f2c5152b423b3466f0d40069df2cc563.png)
+
+```text
+Max, [2026.12.17 21:21]
+2000
+
+Gabriel, [2026.12.17 21:21]
+1000 era bom
+
+Alessandro, [2026.12.17 21:21]
+100
+
+marinho, [2026.12.17 21:21]
+o que vier é bom
+
+Tania Martins, [2026.12.17 21:21]
+este é real 🤣😅🙏🏼
+
+seven, [2026.12.17 21:21]
+eu vou abrir uma agência funerária. alguém quer entrar pra minha equipa.
+nunca vai à falência
+
+Alex Brandao, [2026.12.17 21:21]
+[ Foto ]
+
+Marcia, [2026.12.17 21:21]
+2000
+
+Priscila, [2026.12.17 21:21]
+1000
+
+Rick, [2026.12.17 21:21]
+20000 usdt
+
+Guilherme, [2026.12.17 21:21]
+20 mil usdt
+
+maria quintinhas, [2026.12.17 21:21]
+eu quero redormar a minha casa
+
+Fernanda, [2026.12.17 21:21]
+sim ⁶⁷
+
+Aliona, [2026.12.17 21:21]
+eu não preciso dê um camião só um pouco pára um carro
+
+Vanessa Cardoso, [2026.12.17 21:21]
+quero independência
+
+borges, [2026.12.17 21:21]
+400000
+
+Denis Cabral, [2026.12.17 21:21]
+temos que encontrar aquela carrinha 🤷‍♂️🤑
+
+Marco, [2026.12.17 21:21]
+parceiros 1000 dólares
+
+Sílvia Diogo, [2026.12.17 21:21]
+até 20000 dólares
+
+Miguel, [2026.12.17 21:21]
+20.000
+
+Antonio Cabello, [2026.12.17 21:21]
+Os prêmios e o dinheiro é para quem luta honestamente e trabalha para isso
+
+Alessandro, [2026.12.17 21:21]
+10 dolar
+
+Paulo Ramalho, [2026.12.17 21:21]
+2000
+
+Gilberto, [2026.12.17 21:21]
+20 mil usdt
+
+Tiago, [2026.12.17 21:21]
+2000 usdt
+
+Rodrigo Carvalho, [2026.12.17 21:21]
+20000$
+
+Ferr.:, [2026.12.17 21:21]
+Mkkkk
+
+Machado, [2026.12.17 21:21]
+quero comprar uma casa no campo
+
+Luciana Monteiro, [2026.12.17 21:21]
+2000
+
+Ferr.:, [2026.12.17 21:21]
+Show
+
+kawã, [2026.12.17 21:21]
+20 mil ust
+
+Anna Sofia, [2026.12.17 21:21]
+100 dólar
+
+Boy on Fleek, [2026.12.17 21:21]
+Sim, fiquei a saber hoje na Live TIMI no YouTube .. 😳😳
+
+Paulo Ramalho, [2026.12.17 21:21]
+20000
+
+Theodore, [2026.12.17 21:21]
+Prémio de Melhor Proatividade do Ano: 20.000 USDT (3 pessoas)
+Prémio de Melhor Equipa do Ano: 8.000 USDT (5 pessoas)
+Prémio de Melhor Agente do Ano: 2.000 USDT (30 pessoas)
+Prémio de Melhor Líder MALL do Ano: 1.000 USDT (30 pessoas)
+
+Tatss, [2026.12.17 21:21]
+2000
+
+Lucília, [2026.12.17 21:21]
+1000 USDT para parceiros
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fca772a69db45695d91ba63638770e42afde1286899e8e4d6f7ba5481e1d8736.png)
+[Contexto 2](../../assets/originals/8ef20a11712f618a2f665b7af842c3ca99f1218ec7d115891dc7ab6f12ee6c80.png)
+[Contexto 3](../../assets/originals/c6b6dfe0dace046caf96566dc8966589244201b35d9a9c00612789fe8804836e.png)
+[Contexto 4](../../assets/originals/a6d719c6b50b7f00046aea0122d7f4dd2f7e5581983cda8305ac9f1e5a7ddd3e.png)
+[Contexto 5](../../assets/originals/65073cd4018321b5ce877cd40e0144e36e528cbe373314bfdf78ec829152eb95.png)
+[Contexto 6](../../assets/originals/aae99d1a4bde678cb4869fca1497228b922fa9c6c972a8d92fe922236ef783c4.png)
+[Contexto 7](../../assets/originals/854dd8cc955267fa1571cd8efdadc1e0c3b4032e96f7521467367745cdf3ed6c.png)
+[Contexto 8](../../assets/originals/1e5561a8e17c0c808aa40ecec3fe4a28f2c5152b423b3466f0d40069df2cc563.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/ecfe4c0c0143d0844b88839f79c5af3479de6c7af3da702434a245a106be618b.png)
+
+```text
+Laura, [2026.12.17 21:20]
+sim
+
+Theodore, [2026.12.17 21:20]
+Digam lá: quanto dinheiro é que os parceiros podem receber?
+
+Gilberto, [2026.12.17 21:20]
+Sim, vai dividir?
+
+Sílvia Diogo, [2026.12.17 21:20]
+espero que o Theodore o ganhe 💪💪💪💪
+
+Denis Cabral, [2026.12.17 21:20]
+sim
+
+Dani, [2026.12.17 21:20]
+sim
+
+Miguel, [2026.12.17 21:20]
+Sim
+
+Tania Martins, [2026.12.17 21:20]
+[ Arquivo : VID-20261009-WA0212.mp4 ]
+
+Gustavo Gomes, [2026.12.17 21:20]
+1000
+
+Ferr.:, [2026.12.17 21:20]
+Ai
+
+Sim
+
+Ilto, [2026.12.17 21:20]
+sim
+
+Martins, [2026.12.17 21:20]
+muito
+
+Aliona, [2026.12.17 21:20]
+Eu também quero esse dinheiro comprar um carro,era bom
+
+Alexandra Salvador, [2026.12.17 21:20]
+eu queria o camião da timi cheio de dinheiro
+
+Alicia, [2026.12.17 21:20]
+2000
+
+abel orlando, [2026.12.17 21:20]
+Quero comprar uma casa
+
+Junior Almeida, [2026.12.17 21:20]
+20 mil
+
+Ferr.:, [2026.12.17 21:20]
+Kkk
+
+Ana, [2026.12.17 21:20]
+Até 20000
+
+Liliana, [2026.12.17 21:20]
+2000
+
+Theodore, [2026.12.17 21:20]
+[ Foto ]
+
+Junior Almeida, [2026.12.17 21:20]
+10 mil
+
+Olinda, [2026.12.17 21:20]
+1000
+
+Machado, [2026.12.17 21:20]
+🤣🤣🤣
+
+Ferr.:, [2026.12.17 21:20]
+400 mil USDT
+
+Ediney007, [2026.12.17 21:20]
+2000
+
+AMoreno, [2026.12.17 21:20]
+Depende do trabalho que fizer
+
+Max, [2026.12.17 21:21]
+2000
+
+Gabriel, [2026.12.17 21:21]
+1000 era bom
+
+Alessandro, [2026.12.17 21:21]
+100
+
+marinho, [2026.12.17 21:21]
+o que vier é bom
+
+Tania Martins, [2026.12.17 21:21]
+este é real 🤣😅🙏🏼
+
+seven, [2026.12.17 21:21]
+eu vou abrir uma agência funerária. alguém quer entrar pra minha equipa.
+nunca vai à falência
+
+Alex Brandao, [2026.12.17 21:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e5561a8e17c0c808aa40ecec3fe4a28f2c5152b423b3466f0d40069df2cc563.png)
+[Contexto 2](../../assets/originals/ff9b90f0db7bed6063f064ae929c93d8a13bbffb6fdf6eef6f6b1ef60b31a933.png)
+[Contexto 3](../../assets/originals/726442a72b9efaecdeb80f124b8e9186b3138e55c69e87b53defdbac8cfe2105.png)
+[Contexto 4](../../assets/originals/d3c523e8900a9617596836113f606dab035896200d20cef8730abcb8c412a32a.png)
+[Contexto 5](../../assets/originals/392ed794e80bff9b622126f84b856c9fc41018b81be96a6178ff2de8954a8691.png)
+[Contexto 6](../../assets/originals/811aad83b8b10ca27166b8be3d9fa69e892401a3ff3c4551bde3ea888ee08340.png)
+[Contexto 7](../../assets/originals/ff5e132877b06d91d516dded21d53a64ef9a7befdb07996a9a075e3edc0846da.png)
+[Contexto 8](../../assets/originals/ecfe4c0c0143d0844b88839f79c5af3479de6c7af3da702434a245a106be618b.png)
+
