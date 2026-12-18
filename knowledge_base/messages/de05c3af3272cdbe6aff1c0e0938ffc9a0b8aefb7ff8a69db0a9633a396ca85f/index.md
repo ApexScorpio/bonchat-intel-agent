@@ -2542,3 +2542,242 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/07e96551ca8a3138c6605940bd7d8d9fb9b8871cf0ac2df98372f36b84a76174.png)
 [Contexto 8](../../assets/originals/2d367f0f0a7033d44f19b58721a3d834330070dfd11fefc145abef2f51480c48.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/2ca25198b043a0ebbf2600725d5c59c7c31169d75963253998f31fcbe2f64f0f.png)
+
+```text
+Ediney007, [2026.12.17 21:31]
+sim
+
+Iuliana Sacara, [2026.12.17 21:31]
+sim
+
+Mariana, [2026.12.17 21:31]
+sim
+
+Nuno Soares, [2026.12.17 21:31]
+sim
+
+Bruno Ferreira, [2026.12.17 21:31]
+sim
+
+Lucília, [2026.12.17 21:31]
+sim
+
+Paulo, [2026.12.17 21:31]
+claro
+
+Daisy, [2026.12.17 21:31]
+Sim, concordo
+
+Maria, [2026.12.17 21:31]
+sim
+
+MORETTO, [2026.12.17 21:31]
+Verdade
+
+Jorgedias, [2026.12.17 21:31]
+sim
+
+abel orlando, [2026.12.17 21:31]
+Sim
+
+costa, [2026.12.17 21:31]
+Sim
+
+Sara Santos, [2026.12.17 21:31]
+sim
+
+Da Silva, [2026.12.17 21:31]
+[ Foto ]
+
+Max, [2026.12.17 21:31]
+sim
+
+nunes, [2026.12.17 21:31]
+Show
+
+Aliona, [2026.12.17 21:31]
+Com certeza
+
+cabeça, [2026.12.17 21:31]
+sim
+
+Fonseca, [2026.12.17 21:31]
+claro que sim Theodore
+
+Said Ali, [2026.12.17 21:31]
+Sim
+
+OC, [2026.12.17 21:31]
+Sim claro
+
+Rodrigo Carvalho, [2026.12.17 21:31]
+Concordo
+
+Angela Sousa, [2026.12.17 21:31]
+Simmm
+
+Suely Domingues, [2026.12.17 21:31]
+sim
+
+Marta Domingos, [2026.12.17 21:31]
+sim
+
+jhordan, [2026.12.17 21:31]
+Sim
+
+Rutinha, [2026.12.17 21:31]
+sim
+
+YARA VARELA, [2026.12.17 21:31]
+sim
+
+Freitas, [2026.12.17 21:31]
+s
+
+Alexandra Salvador, [2026.12.17 21:31]
+concordo plenamente
+
+alan, [2026.12.17 21:31]
+sim
+
+Irailde, [2026.12.17 21:31]
+sim
+
+Tania Martins, [2026.12.17 21:31]
+sim
+
+Marlon Domingues, [2026.12.17 21:31]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d367f0f0a7033d44f19b58721a3d834330070dfd11fefc145abef2f51480c48.png)
+[Contexto 2](../../assets/originals/ba685d389325415f0fcc145f7cea978801d5dddb264b93d3e2e858366e7396b9.png)
+[Contexto 3](../../assets/originals/cd4d486df78b7022103c657dfb7dedd44bd90dc2086134898418b9e59ecce66c.png)
+[Contexto 4](../../assets/originals/ff589d3930e5630451ceda4e8e4691a2445d729b3970239961e1e5bfe6ea95ee.png)
+[Contexto 5](../../assets/originals/a94967fbcc4a5617bc357465fbfdde597f9ddafcea922b05e31302e3bdfa0081.png)
+[Contexto 6](../../assets/originals/2307e7cdb84d19526dca1afcf6ed295e3450fa83da2fb15e33ee6e03de835720.png)
+[Contexto 7](../../assets/originals/335847f640d8e23129151675053cb84963ef4775b08744aa7a9abd52699d4dc5.png)
+[Contexto 8](../../assets/originals/2ca25198b043a0ebbf2600725d5c59c7c31169d75963253998f31fcbe2f64f0f.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/e27a68f946bacc50a824f1f33f63f30be977a399a822af9badd27aceb8c5da34.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.17 21:30]
+👍
+
+Rodrigo Carvalho, [2026.12.17 21:31]
+[ Foto ]
+
+Fonseca, [2026.12.17 21:31]
+tá tudo. muito caro
+
+Alexandra Salvador, [2026.12.17 21:31]
+😂😂😂😂😂😂😂
+
+santos, [2026.12.17 21:31]
+mesmo muito cara as rendas
+
+Tania Martins, [2026.12.17 21:31]
+😅😅😅😅
+
+Maria, [2026.12.17 21:31]
+os preços estão um completo absurdo
+
+cavalcante, [2026.12.17 21:31]
+Quero viajem para Jerusalém com tudo pago
+
+Daisy, [2026.12.17 21:31]
+Pois é
+
+Gustavo Gomes, [2026.12.17 21:31]
+por esse motivo é tão difícil ter dinheiro para investir
+
+Lana, [2026.12.17 21:31]
+Verdade
+
+Morais.H, [2026.12.17 21:31]
+não me convidas para a tua piscina ? 😅😂😂
+
+cavalcante, [2026.12.17 21:31]
+Quero churras
+
+Suely Domingues, [2026.12.17 21:31]
+Aqui no Brasil as coisas estão muito caras
+
+Theodore, [2026.12.17 21:31]
+Todos estão a esforçar-se ao máximo, seja por um carro, por uma casa ou pelo amor; no fundo, é tudo para conseguirem viver um pouco mais felizes e mais confortavelmente. Todos concordam?
+
+Tania Martins, [2026.12.17 21:31]
+🤣🤣🤣🤣🤣🤣
+
+NENA, [2026.12.17 21:31]
+eu também 🥰🥰🥰
+
+abel orlando, [2026.12.17 21:31]
+Tá tudo caro
+
+Machado, [2026.12.17 21:31]
+é mesmo verdade, então vamos agarrar esta oportunidade com todas as nossas forças
+
+Da Silva, [2026.12.17 21:31]
+🤣🤣🤣🤣🏆
+
+Ferr.:, [2026.12.17 21:31]
+Com certeza
+
+Dennis Adones, [2026.12.17 21:31]
+Simm
+
+marinho, [2026.12.17 21:31]
+sim
+
+Ediney007, [2026.12.17 21:31]
+sim
+
+Iuliana Sacara, [2026.12.17 21:31]
+sim
+
+Mariana, [2026.12.17 21:31]
+sim
+
+Nuno Soares, [2026.12.17 21:31]
+sim
+
+Bruno Ferreira, [2026.12.17 21:31]
+sim
+
+Lucília, [2026.12.17 21:31]
+sim
+
+Paulo, [2026.12.17 21:31]
+claro
+
+Daisy, [2026.12.17 21:31]
+Sim, concordo
+
+Maria, [2026.12.17 21:31]
+sim
+
+MORETTO, [2026.12.17 21:31]
+Verdade
+
+Jorgedias, [2026.12.17 21:31]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ca25198b043a0ebbf2600725d5c59c7c31169d75963253998f31fcbe2f64f0f.png)
+[Contexto 2](../../assets/originals/e5a417236deaeaa22b831f626ea643e16a478ce246bf245027b001a20126774a.png)
+[Contexto 3](../../assets/originals/310fcb3a2985d662817aa117b654fdc720882e5949bc10813760053a48a393e5.png)
+[Contexto 4](../../assets/originals/9ff74bd009482937fa3ac2968386bdf9ac3969dfb467f2236e5b5dc9bb75b274.png)
+[Contexto 5](../../assets/originals/6f00092fd4c9a3ad603130810ed0b6140f55b2bf410bba936256a0a3a400a65e.png)
+[Contexto 6](../../assets/originals/8e681e1e675cf376edeb102f5d712e95bfe10e509cb57c8f3b2341b636b5a2b3.png)
+[Contexto 7](../../assets/originals/4456807b68fa0bda08a497eae54304042e75709c3b6ccf2f9908ddbbd174a1fd.png)
+[Contexto 8](../../assets/originals/e27a68f946bacc50a824f1f33f63f30be977a399a822af9badd27aceb8c5da34.png)
+
