@@ -2781,3 +2781,239 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4456807b68fa0bda08a497eae54304042e75709c3b6ccf2f9908ddbbd174a1fd.png)
 [Contexto 8](../../assets/originals/e27a68f946bacc50a824f1f33f63f30be977a399a822af9badd27aceb8c5da34.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/f14ced6f4d64a2e388e1d405f46411bd1f5f8994d075a32d1ce84054dcc90c2a.png)
+
+```text
+Da Silva, [2026.12.17 21:29]
+🤣🤣🤣
+
+cavalcante, [2026.12.17 21:29]
+Quero 😎😎
+
+carlos bastos, [2026.12.17 21:29]
+😴
+
+Salomé, [2026.12.17 21:29]
+na equipa do Theodore existem muitas sereias 🧜‍♀️🧜‍♀️🧜‍♀️
+
+Ferr.:, [2026.12.17 21:29]
+Kkkk
+
+Alexandra Salvador, [2026.12.17 21:29]
+sinto muito orgulho de ser da sua equipa Theodore 🙏🙏🙏
+
+Ramos, [2026.12.17 21:29]
+de que zona?
+
+cintia cortes, [2026.12.17 21:29]
+O aluguel aqui em Portugal ta alto demais mais alto que o salário 🤣🤦🏽‍♀️
+
+Cristiano, [2026.12.17 21:29]
+o mostro da bela e o mostro esse não era careca
+
+Ferr.:, [2026.12.17 21:29]
+Eu sou ( Alcy Ferr.: ), e hoje pedi ao gestor Theodore um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 9 
+Objetivo do desafio: 35 
+Tempo do desafio: até o final do 2026 
+Recompensa do desafio: Aphone 18 Promax 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Rodrigo Carvalho, [2026.12.17 21:30]
+Somos os mais Bonitos
+
+Rodrigo Carvalho, [2026.12.17 21:30]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.17 21:30]
+[ Foto ]
+
+Anibal, [2026.12.17 21:30]
+é de mais as rendas
+
+Preciosa Correia, [2026.12.17 21:30]
+eu recebo o ordenado mínimo , e pago quase 700€ de aluguer
+
+Fernando, [2026.12.17 21:30]
+Eu quero um helicóptero com H.
+
+Theodore, [2026.12.17 21:30]
+Os preços e os preços das casas em Portugal são realmente muito caros, por isso todos têm de se esforçar mais e não deixar passar nenhuma oportunidade que vos possa tornar ricos. Ao longo da vida, não são muitas as oportunidades que aparecem para enriquecer.
+
+Ferr.:, [2026.12.17 21:30]
+Show
+
+Fonseca, [2026.12.17 21:30]
+é verdade
+
+Aliona, [2026.12.17 21:30]
+É verdade arenda é muito cara
+
+Denis Cabral, [2026.12.17 21:30]
+igual ao Guilherme e a mim, vc tbm é fã do Claudinho e Bochecha 🙄🤔😁
+3 zucas, é isto?
+
+Solange, [2026.12.17 21:30]
+Tá se achando, hemmmm !!!!
+
+Alexandre Souza - Brasil, [2026.12.17 21:30]
+👍
+
+Rodrigo Carvalho, [2026.12.17 21:31]
+[ Foto ]
+
+Fonseca, [2026.12.17 21:31]
+tá tudo. muito caro
+
+Alexandra Salvador, [2026.12.17 21:31]
+😂😂😂😂😂😂😂
+
+santos, [2026.12.17 21:31]
+mesmo muito cara as rendas
+
+Tania Martins, [2026.12.17 21:31]
+😅😅😅😅
+
+Maria, [2026.12.17 21:31]
+os preços estão um completo absurdo
+
+cavalcante, [2026.12.17 21:31]
+Quero viajem para Jerusalém com tudo pago
+
+Daisy, [2026.12.17 21:31]
+Pois é
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5433af8c1db37705d239f9414c61372cd36b77d47db924c6487552d5d2aad525.png)
+[Contexto 2](../../assets/originals/e62e06c9f50843653df6e5d7787efbd5e0bbd370a61bb73956373f7e2be1b022.png)
+[Contexto 3](../../assets/originals/430942bbeb3001ec2d3438de24673e4e4b34a1290979e9dd9b84fa785beac8b3.png)
+[Contexto 4](../../assets/originals/b24ad233a0a9f6fb7fec07c50fc3613505842558c3c7be29133be653de023c9c.png)
+[Contexto 5](../../assets/originals/5fc27e4f36fc0e9d031c83b9891b6f22811f62c827f29deed0420b245b959790.png)
+[Contexto 6](../../assets/originals/065a4df1fe3ef19120ee0dfbc54e99dba815bfc14d39b29b1e4350dfd827d8c6.png)
+[Contexto 7](../../assets/originals/8cdedbcae6d902700b85cd3e90a8af52a62311f239d53f6f865848e37e322a10.png)
+[Contexto 8](../../assets/originals/f14ced6f4d64a2e388e1d405f46411bd1f5f8994d075a32d1ce84054dcc90c2a.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/6f627596e42ebef67bf5f377e3ebbc695929f9385a60aa780073de30fb47b801.png)
+
+```text
+Da Silva, [2026.12.17 21:28]
+[ Foto ]
+
+Antonio, [2026.12.17 21:28]
+Sim
+
+nunes, [2026.12.17 21:28]
+Teodoro é muito chato estar de aluguer
+
+Tania Martins, [2026.12.17 21:28]
+🤣🤣🤣🤣🤣
+
+roxana montes, [2026.12.17 21:28]
+Sim
+
+Rutinha, [2026.12.17 21:28]
+No Brasil aonde moro uma casa boa 400.000
+
+Sara Santos, [2026.12.17 21:28]
+simmm
+
+Sílvia Diogo, [2026.12.17 21:28]
+sim
+
+Jacyra Sebastião, [2026.12.17 21:29]
+Sim. Muito bom 
+Adoro 🥰
+
+Marlon Domingues, [2026.12.17 21:29]
+😂
+
+Rosamila, [2026.12.17 21:29]
+sim
+
+Gabriel, [2026.12.17 21:29]
+Sim
+
+Salomé, [2026.12.17 21:29]
+🧜‍♀️
+
+Lana, [2026.12.17 21:29]
+🤣🤣🤣🤣
+
+Jorgedias, [2026.12.17 21:29]
+🤣
+
+Mariana, [2026.12.17 21:29]
+sim
+
+melo, [2026.12.17 21:29]
+A bela e a fera 😅😅
+
+Ferr.:, [2026.12.17 21:29]
+Kkk
+
+seven, [2026.12.17 21:29]
+já que é pra pedir ao pai natal.pede se em grande.
+barra de ouro
+mansão 
+ferrari
+elicopetro 
+ilha privada
+
+maria quintinhas, [2026.12.17 21:29]
+algarve e um balúrdio
+
+Tania Martins, [2026.12.17 21:29]
+,🤣🤣🤣🤣🤣🤣🤣🤣
+
+Lucília, [2026.12.17 21:29]
+😂😂
+
+Marco, [2026.12.17 21:29]
+as meninas são sempre belas
+
+Da Silva, [2026.12.17 21:29]
+🤣🤣🤣
+
+cavalcante, [2026.12.17 21:29]
+Quero 😎😎
+
+carlos bastos, [2026.12.17 21:29]
+😴
+
+Salomé, [2026.12.17 21:29]
+na equipa do Theodore existem muitas sereias 🧜‍♀️🧜‍♀️🧜‍♀️
+
+Ferr.:, [2026.12.17 21:29]
+Kkkk
+
+Alexandra Salvador, [2026.12.17 21:29]
+sinto muito orgulho de ser da sua equipa Theodore 🙏🙏🙏
+
+Ramos, [2026.12.17 21:29]
+de que zona?
+
+cintia cortes, [2026.12.17 21:29]
+O aluguel aqui em Portugal ta alto demais mais alto que o salário 🤣🤦🏽‍♀️
+
+Cristiano, [2026.12.17 21:29]
+o mostro da bela e o mostro esse não era careca
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f14ced6f4d64a2e388e1d405f46411bd1f5f8994d075a32d1ce84054dcc90c2a.png)
+[Contexto 2](../../assets/originals/dc834664ec9d47c8979c438e67b8330fdaa81d0fdfc104e8773f835b249bf05a.png)
+[Contexto 3](../../assets/originals/9a2449c7501988298909e0c96b6a76f9395feef703668f2940b4c97762ad26f9.png)
+[Contexto 4](../../assets/originals/91100b901fcc88464b64a59c66016e12ce986168958385fd1b48167afa16fd70.png)
+[Contexto 5](../../assets/originals/7fed430e50b6678b476a6805c80b084024efca7d21f970b57dbcf8ebe38d4c5f.png)
+[Contexto 6](../../assets/originals/4f90cfbbfc2b5b5d64ff9a02b27efa61fe7dc1e0fa24632cbffe9d54da366904.png)
+[Contexto 7](../../assets/originals/e3d14acfbef54f6984e26b904c537053f4d62b86de8468c6fe1385b3e254d483.png)
+[Contexto 8](../../assets/originals/6f627596e42ebef67bf5f377e3ebbc695929f9385a60aa780073de30fb47b801.png)
+
