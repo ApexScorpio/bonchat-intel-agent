@@ -3920,3 +3920,195 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5db50e44012e37d138fe0ad58a0c0990be558bcd5056e448bfa051b12ad0faf1.png)
 [Contexto 8](../../assets/originals/588692a34d2fee433ced842b9fd9f32d3ef4553b324e08ca4557bddcccbdf6e2.png)
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/ece1b6a336755f9db713e671919af1dc47b0c0f78d48bf92eac289d9ff42bb88.png)
+
+```text
+Gilberto Cunha, [2026.12.17 17:10]
+[ Foto ]
+
+Gilberto Cunha, [2026.12.17 17:10]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI--NO.08, [2026.12.17 17:10]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 17:10]
+🎉 Parabéns à excelente parceira Arlete, da equipa do gestor Alexey, pela sua promoção a Agente de Nível 4! 👏
+
+Cada promoção é o reflexo do esforço e da dedicação, mas também o início de uma nova etapa de crescimento. Esperamos que a Arlete continue a motivar a equipa e a contribuir para o progresso de todos!
+
+Esperamos também que mais parceiros tomem a iniciativa, continuem a evoluir e procurem alcançar novas conquistas em breve! 💪❤️
+
+Benguela, [2026.12.17 17:15]
+[ Foto ]
+
+Eduardo, [2026.12.17 17:15]
+[ Foto ]
+
+Junior, [2026.12.17 17:16]
+esse horário da Live de hoje pra gente do Brasil e as 19.30 ou mais sedo
+
+Aldegunda, [2026.12.17 17:18]
+[ Foto ]
+
+Aldegunda, [2026.12.17 17:19]
+Convidei o meu amigo a comprar o dispositivo T4. Para mim, dá para receber a recompensa de convite; para o meu amigo, dá para usufruir de 5 dias de rendimentos do dispositivo T5. Assim, ambos ficamos a ganhar.
+
+Gabriel, [2026.12.17 17:20]
+Outro dia quando fui comer perto de casa notei que o restaurante também tinha divulgação em parceria com a TIMI parece que a empresa está ampliando cada vez mais a promoção no mercado offline
+
+Raul Carvalho, [2026.12.17 17:22]
+Sim agora Portugal já tem mais de 1200 lojas parceiras e é possível ver a divulgação relacionada em diferentes cidades
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3e7e34f4d80681b90b32d3b8ad37d3b51ae5245b79d6df9b0317ba00cd482d0.png)
+[Contexto 2](../../assets/originals/5e6af9606532a55b377d59df2fc89990eb2f33ad98e7d3fbd9ae2364b6cc771e.png)
+[Contexto 3](../../assets/originals/b97d1e6c66f8a2a68ce3038221fba7891abc5b0d7b40ffbdbec40fb9b10d4a6f.png)
+[Contexto 4](../../assets/originals/53b7f596b8e1537b52ca4a96532e526c7e30401940eedce5c59f2d35ef89057d.png)
+[Contexto 5](../../assets/originals/1a269452e5392bac65795235eaa5b894d7a3e72baf3fcfc61abb1676171fe9a6.png)
+[Contexto 6](../../assets/originals/08f4b70e5f83fb7073041bc4398349e5b7c2401f0109e68d3f3e90c70a84987f.png)
+[Contexto 7](../../assets/originals/0f0837b79ee7738d43cfa78a0e54f6f6900f2e13472cd0fb2b29ec169e06ee22.png)
+[Contexto 8](../../assets/originals/ece1b6a336755f9db713e671919af1dc47b0c0f78d48bf92eac289d9ff42bb88.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/9e2820ade9c47e2f4746590cdf484d1eadb23aaaeef67e1b7fa910d1225b2774.png)
+
+```text
+Ray, [2026.12.17 16:49]
+[ Foto ]
+
+Antônio, [2026.12.17 16:50]
+[ Foto ]
+
+Antônio, [2026.12.17 16:52]
+Olá a todos, sou o Antônio. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+geraldo, [2026.12.17 16:57]
+boa tarde a todos, estou chegando agora na timi ainda não entendo todo projeto mas tenho esperança que em breve estarei liderando a parte que me compete, sucesso a todos 😎Geraldo beserra de souza
+
+Oliver, [2026.12.17 16:58]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano 🏆
+
+Rodrigues, [2026.12.17 17:01]
+Olá a todos! 👋😊
+Sou o Izaias 🎉 Hoje recrutei com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Bónus de comissão de convite obtido desta vez: 56 USDT
+💵 Bónus de recrutamento de 50%: 28 USDT
+
+O meu amigo recebeu 3 dias de direito de utilização do T4: 30+30+30=90 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação que me têm dado 🙏❤️
+
+TIMI--NO.08, [2026.12.17 17:05]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.17 17:05]
+Bem-vindos todas as noites às 19h30 para se juntarem a nós e explorarem mais conteúdos interessantes sobre a TIMI Na minha live você não só pode aprender técnicas para aumentar a renda mas também acompanhar todas as novidades da TIMI
+
+📌 Horário da live 17 de dezembro de 2026 quinta-feira 19h30 - 20h30
+
+Link da live https://www.youtube.com/live/a9UdVLz_8Z0?is=G9yK6E-6LQXkNBSk
+
+Link da página inicial https://www.youtube.com/@timisharinginstrucoes
+
+Gilberto Cunha, [2026.12.17 17:10]
+[ Foto ]
+
+Gilberto Cunha, [2026.12.17 17:10]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI--NO.08, [2026.12.17 17:10]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e006e69c5e8e3c7a93a0cf26fe619463440310be1fddffc5b93e0937bcd8124.png)
+[Contexto 2](../../assets/originals/58779a23e9b498a69fdd975cc122c20b6abf9563d7747a178a4a30c38adac6d6.png)
+[Contexto 3](../../assets/originals/4dfcd5d12c75399377ab2bc1051d4c9894f51629ac5dd77c5221920b71b25440.png)
+[Contexto 4](../../assets/originals/3eb0c1966a76c1352213f7dec930f140e8d2d6cc7af44042770327c99a30450f.png)
+[Contexto 5](../../assets/originals/6e7c6a1067cef75631a467f7111c85d3d6012001cf6f34e59496d99aa9434102.png)
+[Contexto 6](../../assets/originals/c7f157e1f554cda8b21763bcbba7aa89fd01dc5bc5e967fa76ab2302bae44fc6.png)
+[Contexto 7](../../assets/originals/6e2df0c2d9531901747b41fe0e2fe52fe3ba06f36fd687c288d76a260af1a91d.png)
+[Contexto 8](../../assets/originals/9e2820ade9c47e2f4746590cdf484d1eadb23aaaeef67e1b7fa910d1225b2774.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/cc18af161119a9189a03bb9bd1092db23770200e67b50646b666b75be49067b5.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.17 16:45]
+[ Foto ]
+
+Antônio, [2026.12.17 16:47]
+[ Foto ]
+
+Raul Carvalho, [2026.12.17 16:47]
+[ Vídeo ]
+
+Raul Carvalho, [2026.12.17 16:47]
+O agente Hugo partilha como obter um rendimento mensal de 2500 euros após se juntar à TIMI.
+
+Ele ensina-te através da sua experiência pessoal que só precisas de três passos. Acredito que, depois de veres o vídeo, também terás novas ideias.
+
+lima, [2026.12.17 16:49]
+[ Foto ]
+
+Antônio, [2026.12.17 16:49]
+Convidei um amigo a comprar o dispositivo T4. Assim, não só recebo a recompensa de convite, como o meu amigo também recebe 5 dias de rendimentos do dispositivo T5.
+
+Ray, [2026.12.17 16:49]
+Olá a todos, sou o Ray e hoje consegui recrutar com sucesso  o meu terceiro membro e fui promovido a "Agente Júnior S-Elite".
+
+Nível de adesão do novo membro: 560 USDT (T3)
+
+Comissão de Recrutamento: 56 USDT 
+Recompensa de Convite: 28 USDT 
+Recompensa de Promoção a Agente Júnior: 80 USDT 
+Recompensa de Promovido a Elite de Rank-S: 150 USDT
+
+Ganho desta vez: 314 USDT
+
+Agradeço a minha convidante Larissa, ao meu Gestor James Vick e à empresa TIMI.
+
+Ray, [2026.12.17 16:49]
+[ Foto ]
+
+Antônio, [2026.12.17 16:50]
+[ Foto ]
+
+Antônio, [2026.12.17 16:52]
+Olá a todos, sou o Antônio. Acabei de convidar 1 amigo que concluiu o período de experiência para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e04210f0fe6e0c1e3f89d3be79734c648265e0ecd5e81db8830fa3bd311d86c3.png)
+[Contexto 2](../../assets/originals/62bc85f433d50bab239cb09f36d4e0bb37e1bcb3ad76a5325030362a446e55ba.png)
+[Contexto 3](../../assets/originals/e4fb3c34f8ec086d35e6e21f497df3904555d0a369ea3385a61541b15d31f9ce.png)
+[Contexto 4](../../assets/originals/50be1f6636d4edc6c5dba5646de0ade08379c6ee0ca1b487c81b4a7c5250234e.png)
+[Contexto 5](../../assets/originals/106fb7cba7c40263d8fae91d236c33138ab58830534da2f6d10af93e4a0b88e7.png)
+[Contexto 6](../../assets/originals/c85afc58fe799309d59ead6d7abe1d19ef0628332f33686c8cedb64bd06f07c3.png)
+[Contexto 7](../../assets/originals/d90e65f52f41af6d69844a366a119c3f724a53215f8a5364b1f213fa94285c26.png)
+[Contexto 8](../../assets/originals/cc18af161119a9189a03bb9bd1092db23770200e67b50646b666b75be49067b5.png)
+
