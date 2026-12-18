@@ -1753,3 +1753,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/aed1efb05424d122bd545bace5f8e186e6243e6d44cda0203379ea86df250a36.png)
 [Contexto 8](../../assets/originals/e8924d6310e380c8fc1650f95a4ccd5be293d733b3682d27d19128380fb76a2c.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/6c905fcfb71519308e08b998ec74729c91b4b1f18f9feeb299a1f802725ecc55.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+0.88☺️
+
+Denis Cabral, [2026.12.17 21:48]
+[ Foto ]
+
+Theodore, [2026.12.17 21:48]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.17 21:51]
+eu já ganhei 0,01! 😝🤑🤪
+
+Alicia, [2026.12.17 21:51]
+Obrigada Theodore 🥳
+
+Denis Cabral, [2026.12.17 21:52]
+Onde ainda tem ativas estas "paredes"?
+
+Odália, [2026.12.17 21:54]
+Como faz isto
+
+Sara Santos, [2026.12.17 21:54]
+foi uma boa reunião, me ri muito das fotos cheios de dinheiros em euros, reais dólares
+
+Selma Flor., [2026.12.17 21:54]
+A maioria das pessoas que dão saudações é porque pensam que é necessário registar a presença.
+É importante dizer que o fato de estarem em linha é suficiente. O Theodore sabe que estavam logados na reunião. NÃO É NECESSÁRIO SE MANIFESTAR COM SAUDAÇÕES OU RESPONDER PRESENTE.
+😍😍
+
+Sara Santos, [2026.12.17 21:55]
+Uma boa noite a todos
+
+Selma Flor., [2026.12.17 21:55]
+Espero ter ajudado, amigos.
+
+Cristina, [2026.12.17 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e8924d6310e380c8fc1650f95a4ccd5be293d733b3682d27d19128380fb76a2c.png)
+[Contexto 2](../../assets/originals/c3ce6f14bf475a534a2a2abc4a8ab1e797ce461e82ed8b80b4bf9a29c2c2bd03.png)
+[Contexto 3](../../assets/originals/05f180a8ffe8b4b62e612edcade6e245a275d3d90a01c9fed5e15c818a944bd3.png)
+[Contexto 4](../../assets/originals/788e30b0a8b0bf8ac3a1df81de79f8f9efdcd32d4e096c06ba4cc5afeb085c3e.png)
+[Contexto 5](../../assets/originals/99073e0e481724079754fcf606599234f797f587a67c9065786b7c89a2d001f1.png)
+[Contexto 6](../../assets/originals/e879a2826e99d056cc0277af0dd7b81e5cc661501f67106256d9ea933a62ab27.png)
+[Contexto 7](../../assets/originals/f6c8c7ee469cfe6f8cc284d7c42a3b31be7004162306fe02dff105647f336179.png)
+[Contexto 8](../../assets/originals/6c905fcfb71519308e08b998ec74729c91b4b1f18f9feeb299a1f802725ecc55.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/86dfb1cbeefe5f423760301d72c6e15874580e96ca8c8ca3a68344a68975ce26.png)
+
+```text
+maria quintinhas, [2026.12.17 21:47]
+[ Foto ]
+
+Tatss, [2026.12.17 21:47]
+Obrigado!
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+0.88☺️
+
+Denis Cabral, [2026.12.17 21:48]
+[ Foto ]
+
+Theodore, [2026.12.17 21:48]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c905fcfb71519308e08b998ec74729c91b4b1f18f9feeb299a1f802725ecc55.png)
+[Contexto 2](../../assets/originals/a0620ec52f0c37ee5486cdd23b04a07122bc9a4e194190cbc4795ec24a8e3ca3.png)
+[Contexto 3](../../assets/originals/dc38c165062af9a7a4fe4e8c2bc6604de6a960726b1026fd11e6be96497e844c.png)
+[Contexto 4](../../assets/originals/1260df95f2c645646509a50ec557ae91e63ea69d779a73b3107bbf4f673b5bc8.png)
+[Contexto 5](../../assets/originals/b1eebd662c0cd072293af7c6fe1134aecc1cc11a8908acccaa5576dd41000e0f.png)
+[Contexto 6](../../assets/originals/5f74111d7186b4502698a8e15da7b665b97d3e77070d14db3a2c6d3050d5d9c2.png)
+[Contexto 7](../../assets/originals/727c4e1e04fff55b0b57779c9c6e619e575a02868cb019a6fccf203757798e8e.png)
+[Contexto 8](../../assets/originals/86dfb1cbeefe5f423760301d72c6e15874580e96ca8c8ca3a68344a68975ce26.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/16ae4b8d488d30240b8688b4ff8d1e4dd7a7741149550738cb3069486a2fc0ee.png)
+
+```text
+Denis Cabral, [2026.12.17 21:45]
+[ Foto ]
+
+Sandra sousa, [2026.12.17 21:45]
+boa noite a todos
+
+maria quintinhas, [2026.12.17 21:45]
+boa noite vou me retirar
+
+Jorgedias, [2026.12.17 21:45]
+já é melhor que eu 🤣0.07🤣
+
+Ailine, [2026.12.17 21:46]
+boa noite
+
+Sonia, [2026.12.17 21:46]
+Obrigada Theodore pela reunião.
+
+Denis Cabral, [2026.12.17 21:46]
+🤭
+
+renato, [2026.12.17 21:46]
+Obrigada 🙏
+
+Paulo, [2026.12.17 21:46]
+obrigado
+
+Fernando, [2026.12.17 21:47]
+Quero ser muito próspero para transbordar na vida de quem precisa.
+
+bruno silva, [2026.12.17 21:47]
+Qual é o número sorteado?
+
+Elly, [2026.12.17 21:47]
+🙏🙏
+
+Carlos Fernandes, [2026.12.17 21:47]
+o código já foi
+
+maria quintinhas, [2026.12.17 21:47]
+[ Foto ]
+
+Tatss, [2026.12.17 21:47]
+Obrigado!
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8dd99ed1fb8233a63bd0f24782f98b3af659aeab07b702f0f3f9ab9e26d6dc46.png)
+[Contexto 2](../../assets/originals/7c6604b4208f147584c09fffbce48ce8351fa821fb6aab00aaedc607fa94289f.png)
+[Contexto 3](../../assets/originals/3d08fcc01bc01fcf2d29dae81359aa2b372d7a7952d0be3faa5792f7115fed59.png)
+[Contexto 4](../../assets/originals/20b1d759a3610931dcdf480440af56df5cff96acbb3151da51757fadee8d387f.png)
+[Contexto 5](../../assets/originals/c690ebbeb8e6c9db6c3ce3f1906af50d08746d430cad89c187761b5fbe3d5091.png)
+[Contexto 6](../../assets/originals/f84f0506222a6adf91d5f6c0809240429baaacbaa8139890978f9440f6a42c59.png)
+[Contexto 7](../../assets/originals/44cb56f858307264d6d0068bb70b71533d27dafaf37d9f7b8a9d65df8b4b2297.png)
+[Contexto 8](../../assets/originals/16ae4b8d488d30240b8688b4ff8d1e4dd7a7741149550738cb3069486a2fc0ee.png)
+
