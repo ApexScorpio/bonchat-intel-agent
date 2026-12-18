@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T14:20:05.192539",
+  "at": "2026-12-18T14:20:16.325785",
   "mode": "text_only",
   "shift": "RECUPERACAO_17_08_FIX3",
   "target_date": "2026-12-17",
@@ -20,7 +20,7 @@
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_partial",
   "native_message_copy_complete": false,
   "scans": [],
   "text_source": "bonchat_native_copy",
@@ -30,7 +30,7 @@
     "native_copy_seconds": 10.023,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 1376.578,
+    "elapsed_seconds": 1387.719,
     "native_batch_elapsed_seconds": 142.106,
     "native_batch_views": 25,
     "native_batch_messages": 62
