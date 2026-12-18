@@ -2591,3 +2591,189 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1f3f1ba067d342a6c3562f9764c5d34b390daa61978c19bbfa61f85b6d394c3e.png)
 [Contexto 8](../../assets/originals/8401edff0312dfc860a214823e8c936e98e8ebb3b09a0c6e7992fea8ceec3609.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/f96b235f48083bc1e5349cf0f858906ffba7c0690b8f630eb05f26bd784e7949.png)
+
+```text
+TIMI, [2026.12.17 19:32]
+🎉 O parceiro Alexandre, da região de Braga, organizou um jantar presencial e convidou amigos para uma conversa cara a cara, partilhando informações relacionadas com a TIMI e a sua situação de desenvolvimento.
+
+Esperamos que todos organizem ativamente atividades de intercâmbio e partilhem experiências reais, para que a equipa cresça continuamente através da comunicação e da cooperação! 👏
+
+Helena, [2026.12.17 19:32]
+boa noite
+
+Gilberto Cunha, [2026.12.17 19:32]
+A live já começou não se esqueçam de assistir à live
+
+Madalena, [2026.12.17 19:32]
+[ Foto ]
+
+Gilberto Cunha, [2026.12.17 19:32]
+Bem-vindos todas as noites às 19h30 para se juntarem a nós e explorarem mais conteúdos interessantes sobre a TIMI Na minha live você não só pode aprender técnicas para aumentar a renda mas também acompanhar todas as novidades da TIMI
+
+📌 Horário da live 17 de dezembro de 2026 quinta-feira 19h30 - 20h30
+
+Link da live https://www.youtube.com/live/a9UdVLz_8Z0?is=G9yK6E-6LQXkNBSk
+
+Link da página inicial https://www.youtube.com/@timisharinginstrucoes
+
+Helena, [2026.12.17 19:32]
+presente
+
+PROSPERA, [2026.12.17 19:33]
+Bem-vindos todas as noites às 19h30 para se juntarem a nós e explorarem mais conteúdos interessantes sobre a TIMI Na minha live você não só pode aprender técnicas para aumentar a renda mas também acompanhar todas as novidades da TIMI
+
+📌 Horário da live 17 de dezembro de 2026 quinta-feira 19h30 - 20h30
+
+Link da live https://www.youtube.com/live/a9UdVLz_8Z0?is=G9yK6E-6LQXkNBSk
+
+Link da página inicial https://www.youtube.com/@timisharinginstrucoes
+
+PROSPERA, [2026.12.17 19:33]
+[ Foto ]
+
+Madalena, [2026.12.17 19:33]
+Convidei o meu amigo a comprar o dispositivo T5 e a juntar-se ao TIMI. Assim, não só eu recebo a recompensa de convite, como o meu amigo também recebe 6 dias de rendimentos do dispositivo T6.
+
+Emanuel Q, [2026.12.17 19:34]
+boa noite equipa TIMI
+
+Deija, [2026.12.17 19:34]
+boa noite
+
+Marcio Souza, [2026.12.17 19:34]
+[ Foto ]
+
+John ferreira, [2026.12.17 19:35]
+Boa tarde
+
+Raul Carvalho, [2026.12.17 19:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/78d059ebb39051c5fb3c7f5df520245d99bb35421c40cc3fb9a84c78836f976a.png)
+[Contexto 2](../../assets/originals/1602b291fd7aebc6cf17501c23d452bc70634b2d2e3b823fd67a1e2842216527.png)
+[Contexto 3](../../assets/originals/633ce2c5c7554e1aea9cba68fb7f245259a9bf194c4792b851167eb0637149fc.png)
+[Contexto 4](../../assets/originals/76cfce2e569885b9bb9b17cda12e05274341fcaa8809255ff4a53c8e47567c84.png)
+[Contexto 5](../../assets/originals/94ca204053965d592f95299405b5b8ecb059f3dc6f0c154f33bc8d6ac0037095.png)
+[Contexto 6](../../assets/originals/9b651a4cf6b80492663da6150c1b62f111bc97723ba7f82251701179f732ebae.png)
+[Contexto 7](../../assets/originals/a86b648e8bd157a3f7b17099834ee7f28ae1e542ec6fc3563197bb30ec3fa831.png)
+[Contexto 8](../../assets/originals/f96b235f48083bc1e5349cf0f858906ffba7c0690b8f630eb05f26bd784e7949.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/80e04614d0062878158691da7384d2029eadaf41d579e7d449b174e53ca06c0f.png)
+
+```text
+Tiago Freitas, [2026.12.17 19:31]
+[ Foto ]
+
+Tiago Freitas, [2026.12.17 19:31]
+Olá a todos! 
+Sou o Tiago e hoje adquiri o equipamento T5 por recomendação de um amigo, que me proporcionou também acesso experimental ao equipamento T6. Neste momento, estou a experimentar o T6 com entusiasmo e a acompanhar os respetivos rendimentos.
+
+Gilberto Cunha, [2026.12.17 19:31]
+[ Foto ]
+
+Gabriel, [2026.12.17 19:32]
+@Tiago Freitas Parabéns 👏🏻👏🏻
+
+TIMI, [2026.12.17 19:32]
+[ Foto ]
+
+TIMI, [2026.12.17 19:32]
+[ Foto ]
+
+TIMI, [2026.12.17 19:32]
+[ Vídeo ]
+
+TIMI, [2026.12.17 19:32]
+🎉 O parceiro Alexandre, da região de Braga, organizou um jantar presencial e convidou amigos para uma conversa cara a cara, partilhando informações relacionadas com a TIMI e a sua situação de desenvolvimento.
+
+Esperamos que todos organizem ativamente atividades de intercâmbio e partilhem experiências reais, para que a equipa cresça continuamente através da comunicação e da cooperação! 👏
+
+Helena, [2026.12.17 19:32]
+boa noite
+
+Gilberto Cunha, [2026.12.17 19:32]
+A live já começou não se esqueçam de assistir à live
+
+Madalena, [2026.12.17 19:32]
+[ Foto ]
+
+Gilberto Cunha, [2026.12.17 19:32]
+Bem-vindos todas as noites às 19h30 para se juntarem a nós e explorarem mais conteúdos interessantes sobre a TIMI Na minha live você não só pode aprender técnicas para aumentar a renda mas também acompanhar todas as novidades da TIMI
+
+📌 Horário da live 17 de dezembro de 2026 quinta-feira 19h30 - 20h30
+
+Link da live https://www.youtube.com/live/a9UdVLz_8Z0?is=G9yK6E-6LQXkNBSk
+
+Link da página inicial https://www.youtube.com/@timisharinginstrucoes
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f96b235f48083bc1e5349cf0f858906ffba7c0690b8f630eb05f26bd784e7949.png)
+[Contexto 2](../../assets/originals/f5b05f269a4540b17044d96c6bfb4a52758310c33aa160c78a2b2cf2594e2e5f.png)
+[Contexto 3](../../assets/originals/ebbb24db4d6b10705e2d7f0974f8aa155bb6499de440f085de6c55db4a630bfd.png)
+[Contexto 4](../../assets/originals/ba4fe5c69352242a7cb2847631c0ceb893f0701f38b611a3ddfd1927c9c9f513.png)
+[Contexto 5](../../assets/originals/d9a6f33726f95ac7b580183f3778af1c2fb38862afb43ead1fe4f182d1780f86.png)
+[Contexto 6](../../assets/originals/e5fbfa551314776e6bf54007d13d815604459e5d731ef4733720bb6e723370f9.png)
+[Contexto 7](../../assets/originals/526f9233ccc696542a5e8a698a6ea3fc1b0f1f19be03c5d51bc8f65318d5d7b0.png)
+[Contexto 8](../../assets/originals/80e04614d0062878158691da7384d2029eadaf41d579e7d449b174e53ca06c0f.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/e98dbb77d1b4bf9fa23cc11236110314f810c3a080ba9f6fbc1145c0fa32b5f0.png)
+
+```text
+TIMI--NO.08, [2026.12.17 19:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.17 19:20]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.17 19:20]
+Bem-vindos todas as noites às 19h30 para se juntarem a nós e explorarem mais conteúdos interessantes sobre a TIMI Na minha live você não só pode aprender técnicas para aumentar a renda mas também acompanhar todas as novidades da TIMI
+
+📌 Horário da live 17 de dezembro de 2026 quinta-feira 19h30 - 20h30
+
+Link da live https://www.youtube.com/live/a9UdVLz_8Z0?is=G9yK6E-6LQXkNBSk
+
+Link da página inicial https://www.youtube.com/@timisharinginstrucoes
+
+Silvestre Bettencourt Huerta, [2026.12.17 19:27]
+O código da noite já foi divulgado não percam
+
+Gabriel, [2026.12.17 19:28]
+Já ativei o dispositivo esta manhã
+
+Jesus, [2026.12.17 19:30]
+[ Foto ]
+
+António, [2026.12.17 19:31]
+boa noiteee
+
+Tiago Freitas, [2026.12.17 19:31]
+[ Foto ]
+
+Tiago Freitas, [2026.12.17 19:31]
+Olá a todos! 
+Sou o Tiago e hoje adquiri o equipamento T5 por recomendação de um amigo, que me proporcionou também acesso experimental ao equipamento T6. Neste momento, estou a experimentar o T6 com entusiasmo e a acompanhar os respetivos rendimentos.
+
+Gilberto Cunha, [2026.12.17 19:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/80e04614d0062878158691da7384d2029eadaf41d579e7d449b174e53ca06c0f.png)
+[Contexto 2](../../assets/originals/6187a765a9a187c29d12a7aa2d744a1d51733872ce2c05c06103cf0cc65b6df4.png)
+[Contexto 3](../../assets/originals/ff7c7f25aba671d72fc06566eb118e6728c02b4c0272dece0fb1726d6c3bdb6c.png)
+[Contexto 4](../../assets/originals/3e7f47ebe76c3fef34e5f9e8f5dbd96d62d7c58f6174b2307f12b431d2b32409.png)
+[Contexto 5](../../assets/originals/95d78bf2fc0f8eb435f0451dea1723dd0fba8f907931da24c0df174b1b943e1e.png)
+[Contexto 6](../../assets/originals/98adbff4a7678c64cfe4a6cd00bfbac8dc1ad9172e39cf51cec26708c6157e21.png)
+[Contexto 7](../../assets/originals/4453adaec3c9d360d96bcd3d96a04042ac771bd13a0e3a551aa795cae1c1cb46.png)
+[Contexto 8](../../assets/originals/e98dbb77d1b4bf9fa23cc11236110314f810c3a080ba9f6fbc1145c0fa32b5f0.png)
+
