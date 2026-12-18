@@ -2738,3 +2738,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1cc184dcc5995f1ac247d791f0826b08a73b1f13aca15a96d7631b44294872b5.png)
 [Contexto 8](../../assets/originals/f2435777486d34199199d9f408fe992a3e5efe2d485ffe39e61b0e57b9793e5a.png)
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/765e0e9f91e9973f3a417c0c47c8898e6c01cae92a47a320a97f08f169573f7a.png)
+
+```text
+santos, [2026.12.17 21:41]
+0.13
+
+Maria, [2026.12.17 21:41]
+0.47
+
+Liliana, [2026.12.17 21:41]
+obrigada
+
+António Matias, [2026.12.17 21:41]
+obrigado
+
+Robenilza, [2026.12.17 21:41]
+Obrigada
+
+Ligia, [2026.12.17 21:41]
+Obrigado Theodore
+
+Tiago, [2026.12.17 21:41]
+0,64
+
+Alis, [2026.12.17 21:41]
+0.04😞
+
+seven, [2026.12.17 21:41]
+A juliana saiu o 088 tem direito a premio theodore
+
+GB25, [2026.12.17 21:41]
+0.03 obrigado
+
+Sílvia Diogo, [2026.12.17 21:41]
+0,97
+
+Ketiene, [2026.12.17 21:41]
+0.09
+
+michele, [2026.12.17 21:41]
+0.2 😁😂
+
+barata, [2026.12.17 21:41]
+Estou rica 0, 56 🙏🥰
+
+Tiago, [2026.12.17 21:41]
+Valeu Theodore
+
+maria quintinhas, [2026.12.17 21:41]
+067
+
+Francisca, [2026.12.17 21:41]
+[ Foto ]
+
+jhordan, [2026.12.17 21:41]
+0,87 😭
+
+nunes, [2026.12.17 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f2435777486d34199199d9f408fe992a3e5efe2d485ffe39e61b0e57b9793e5a.png)
+[Contexto 2](../../assets/originals/e45c8367e62f8a6010192d35bca724a508f6d2a7630f9c5cd20b6254e55b1873.png)
+[Contexto 3](../../assets/originals/e1fc74d76592f1874a8e72004677695ea58c84befc9372d4d9046863034ed6f5.png)
+[Contexto 4](../../assets/originals/14e9a2f1acb9fdc528c27b65bcb26aab54d53d3df071cef54529596a7ba15a5e.png)
+[Contexto 5](../../assets/originals/0d43bd000117ef22ae423e5b3b85b64a340c7fc736626ab33a404ebcd6552d72.png)
+[Contexto 6](../../assets/originals/757e7d36865b9457de1db9f3f46e8397436307b9f30fa57738a09659a2bc0625.png)
+[Contexto 7](../../assets/originals/a446c2917f7c9732c0707ea17b69ac9ff672b27a5f22b41ae87b8b2565e0246b.png)
+[Contexto 8](../../assets/originals/765e0e9f91e9973f3a417c0c47c8898e6c01cae92a47a320a97f08f169573f7a.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/b4f225fa1d16fbabbf24ae5e5786195738cbde3081843fc80c6575c2b5241889.png)
+
+```text
+Albertino Costa, [2026.12.17 21:41]
+0,1 obrigado
+
+melo, [2026.12.17 21:41]
+0,41
+
+Sara Santos, [2026.12.17 21:41]
+0,05 obrigado Sr.Theodore
+
+Fernanda, [2026.12.17 21:41]
+0,81
+
+Vanessa Cardoso, [2026.12.17 21:41]
+[ Foto ]
+
+cabeça, [2026.12.17 21:41]
+0,76
+
+Rodrigo Carvalho, [2026.12.17 21:41]
+0,01 😅🤦🏻‍♂️
+
+Ediney007, [2026.12.17 21:41]
+obrigado
+
+santos, [2026.12.17 21:41]
+0.13
+
+Maria, [2026.12.17 21:41]
+0.47
+
+Liliana, [2026.12.17 21:41]
+obrigada
+
+António Matias, [2026.12.17 21:41]
+obrigado
+
+Robenilza, [2026.12.17 21:41]
+Obrigada
+
+Ligia, [2026.12.17 21:41]
+Obrigado Theodore
+
+Tiago, [2026.12.17 21:41]
+0,64
+
+Alis, [2026.12.17 21:41]
+0.04😞
+
+seven, [2026.12.17 21:41]
+A juliana saiu o 088 tem direito a premio theodore
+
+GB25, [2026.12.17 21:41]
+0.03 obrigado
+
+Sílvia Diogo, [2026.12.17 21:41]
+0,97
+
+Ketiene, [2026.12.17 21:41]
+0.09
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/765e0e9f91e9973f3a417c0c47c8898e6c01cae92a47a320a97f08f169573f7a.png)
+[Contexto 2](../../assets/originals/359e4f2d6a6f619f0ed0a9a98918e0f52257339b145b2cb4cba9370b3fa54ea5.png)
+[Contexto 3](../../assets/originals/62d4eb3854ef6f41c2f9681eaa30a6fcf1bccedd2c8bcec7cacb7551862a9a49.png)
+[Contexto 4](../../assets/originals/b2c7eed93ab9d426f46a37928dca5bbb66822e76119dbe63552d27d653e7aa1b.png)
+[Contexto 5](../../assets/originals/63fca3e6a7f9aef3e5038da9c97fd8b6c6b3d1e51e665935d57478dd6e46e4b1.png)
+[Contexto 6](../../assets/originals/ea98ad089b9b5506cbc2ab518560388d98e2efd22bb361d9976f120f35b1b339.png)
+[Contexto 7](../../assets/originals/bc21f891b552c4b50335d88a8a89721b0116f4cc4da89bb02dd344a3a6b0abec.png)
+[Contexto 8](../../assets/originals/b4f225fa1d16fbabbf24ae5e5786195738cbde3081843fc80c6575c2b5241889.png)
+
