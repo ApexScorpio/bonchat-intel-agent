@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-18T15:20:51.766198",
+  "at": "2026-12-18T16:30:19.320584",
   "mode": "text_only",
-  "shift": "RECUPERACAO_17_68_APOS_08",
+  "shift": "RECUPERACAO_17_68_BUSCA_VISUAL",
   "target_date": "2026-12-17",
   "collector_version": 6,
   "channels": {
@@ -9,18 +9,18 @@
       "complete": false,
       "reason": "erro RuntimeError",
       "read_complete": false,
-      "scan_key": "148c181ed0ebadf440de00e08fac7ceedcca84f61cfd24acea7e1e7b2ee47c0b",
+      "scan_key": "de05c3af3272cdbe6aff1c0e0938ffc9a0b8aefb7ff8a69db0a9633a396ca85f",
       "frames": 517,
       "native_blocks": 109,
       "native_error_count": 6,
       "native_text_complete": false,
       "native_message_copy_complete": false,
       "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED"
+      "error_code": "BONCHAT_NATIVE_MENU_NOT_CONFIRMED_COPIAR"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [],
   "text_source": "bonchat_native_copy",
@@ -29,8 +29,8 @@
     "native_copy_calls": 0,
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
-    "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 73.0
+    "guardian_wait_seconds": 1496.89,
+    "elapsed_seconds": 2441.171
   },
   "purpose": null,
   "scope_id": null,
