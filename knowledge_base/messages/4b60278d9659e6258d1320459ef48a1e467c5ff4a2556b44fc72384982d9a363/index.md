@@ -9425,3 +9425,235 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6c69ee366720ab746b17868e56559d49fda10bbac7eb3f86be0dfb14615b92d7.png)
 [Contexto 8](../../assets/originals/2990a73ed420527c6c18ae6ea891a3e3dbd2d71e84abd0370460253b72416947.png)
 
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/9b008dd963637a5e647fdb58d1600fd54ce112cbf658ee1278c8d30777f0654f.png)
+
+```text
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Monteiro, [2026.12.17 13:14]
+Força Alexey, melhor gestor
+
+Paula Marques, [2026.12.17 13:14]
+obrigada James por todo o apoio sempre que o questiono com dúvidas 🙏🏻🙏🏻
+
+castanheira, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Marques, [2026.12.17 13:14]
+Obrigado James!
+
+Cipriano, [2026.12.17 13:14]
+Obrigada ao meu gestor Alexey 🙏
+
+Gicu, [2026.12.17 13:14]
+Theodore e top
+
+joão miguel, [2026.12.17 13:14]
+obrigado.
+
+dani, [2026.12.17 13:14]
+obrigado pelo apoio Theodore
+
+Fernanda, [2026.12.17 13:14]
+agradeço ao meu gestor pelo incentivo diário que me dá para que eu possa progredir na timi
+
+Elisabete Fernanda, [2026.12.17 13:14]
+só tenho a agradecer ao meu gestor Alexey pelo entusiasmo e dedicação para com os liderados
+
+Íris Fernandes, [2026.12.17 13:14]
+[ Foto ]
+
+Helana, [2026.12.17 13:14]
+Obrigada Theodore por tudo!
+
+RICKI PIRI, [2026.12.17 13:14]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+Ruan, [2026.12.17 13:14]
+Theodore, muito obrigado pelo apoio e pela parceria.
+
+Andrea, [2026.12.17 13:14]
+Obrigado Theodore por todo o apoio
+
+M. Oliveira, [2026.12.17 13:14]
+Obrigada Sr. Theodore
+
+Fortunato, [2026.12.17 13:15]
+Agradeço ao James Vick por todo o apoio e incentivo no meu crescimento e conhecimento da empresa! TIMI para sempre! Muito obrigado por tudo James!
+
+Vitorino, [2026.12.17 13:15]
+obrigado Alexey por tudo apoio estou aqui 😊
+
+nikolly, [2026.12.17 13:15]
+obrigada
+
+TIMI, [2026.12.17 13:15]
+Número da sorte de hoje:  821463
+
+Número da sorte especial de hoje: xx.63=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Luciene Cardoso, [2026.12.17 13:15]
+obrigado  Theodore pelas informações e incentivo, sempre atualizado
+
+figueira, [2026.12.17 13:15]
+quero dar um grande privilégio de ter o sr Theodore como gestor
+
+Fernando B, [2026.12.17 13:15]
+Quero agradecer ao meu gestor Alexey por todo apoio a mim e minha equipe. Estamos juntos meu amigo
+
+IA, [2026.12.17 13:15]
+Melhor gestor James Vick
+
+Juvenil, [2026.12.17 13:15]
+obrigado pela oportunidade theodore
+
+Vânia, [2026.12.17 13:15]
+Obrigada Teodoro  pela oportunidade.
+
+buba, [2026.12.17 13:15]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Marta, [2026.12.17 13:15]
+Muito muito obrigada por tudo James, sempre pronto para ajudar toda a equipa! ♥️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2990a73ed420527c6c18ae6ea891a3e3dbd2d71e84abd0370460253b72416947.png)
+[Contexto 2](../../assets/originals/b15c69f35955b7f53a6326f2a8b0f4e03eee57a02e2b8a057fe83618d3cd4e62.png)
+[Contexto 3](../../assets/originals/58022317dc51965f203bfefdef4f41739794fdd3b5f093c5dc50e68c81aacc5d.png)
+[Contexto 4](../../assets/originals/7624f34ab529f03aed7e94921adf166952caf2ce3fe02003dad4874b19b961b7.png)
+[Contexto 5](../../assets/originals/dff99d1e5958a16097b1b020c192bc0b6489b6e974bf67ebe584f88050bb87e7.png)
+[Contexto 6](../../assets/originals/cefd35fbe1837b242d6ae6661dfc7d1d1821fcf2f07c4675a5781c3ade8147b3.png)
+[Contexto 7](../../assets/originals/5394834cd54d17b3ec85538c9e8551a6076a756c0d4b80c4e1f446d2aa16126f.png)
+[Contexto 8](../../assets/originals/9b008dd963637a5e647fdb58d1600fd54ce112cbf658ee1278c8d30777f0654f.png)
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/8753f5cd6609f09628430b2e8a5ca3ec52c07a467633186e4d7194cfd068dcfc.png)
+
+```text
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+IA, [2026.12.17 13:14]
+Obrigada James por mudar a minha vida para melhor
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Maria, [2026.12.17 13:14]
+agradeço ao meu gestor James pela atenção! muito grato
+
+Carol, [2026.12.17 13:14]
+Olá, Theodore! Queria só agradecer-te pelo apoio constante, pelas respostas sempre tão rápidas e pela dedicação com que acompanhas tudo. Obrigada também pela paciência e calma comigo — confesso que às vezes sinto que estou prestes a rebentar com tanta coisa e fico mesmo grata por me ouvires e ajudares.
+
+Cortez, [2026.12.17 13:14]
+Obrigado James por todo o apoio que tens dado à nossa grande equipa
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Cintia, [2026.12.17 13:14]
+Quero agradecer meu gestor pelos ensinamentos, suporte e pela oportunidade
+
+Diana, [2026.12.17 13:14]
+Alexey
+
+Carlosh3, [2026.12.17 13:14]
+Theodoro é um excelente gestor, sempre disposto a esclarecer dúvidas, compartilhar conhecimentos e orientar sua equipe. Sua experiência e dedicação fazem a diferença no dia a dia, contribuindo diretamente para o crescimento profissional de cada integrante do time. Um líder que não apenas conduz, mas também ensina e impulsiona sua equipe a alcançar novos patamares.
+
+Preciosa Correia, [2026.12.17 13:14]
+muito obrigada Theodore por tudo o 
+que aprendi , e o que consegui ensinar
+
+Gouveia, [2026.12.17 13:14]
+obrigado Alexey🙏
+
+vanessa, [2026.12.17 13:14]
+obrigada gestor Alexey pelo carinho e atenção força que junto vamos longe
+
+Fernanda, [2026.12.17 13:14]
+obrigado Theodore  boas festas
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Perseverança, [2026.12.17 13:14]
+muito obrigado alexey pela atenção por tudo que tens feito por mim.
+
+mariocosta, [2026.12.17 13:14]
+James Vick, o "teimoso" acertivo!
+
+Sacramento, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+cardoso, [2026.12.17 13:14]
+Muito obrigada Alexey, por todo o apoio desde o início e todos os incentivos! Você tem sido incrível e é ótimo está na sua equipa!
+
+Angela, [2026.12.17 13:14]
+Obrigado ao James
+
+Patrícia, [2026.12.17 13:14]
+Obrigada James e todos os membros m
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+lew, [2026.12.17 13:14]
+James Vick o melhor
+
+Leandro, [2026.12.17 13:14]
+quero agradecer imensamente ao meu gestor Theodore que sempre me ajudou e me apoiou desde o início e acreditou no meu potencial obrigado mais uma vez
+
+Cátia, [2026.12.17 13:14]
+agradeço ao Theodore por todo o apoio prestado desde que acedi à Timi. Feliz Natal para todos
+
+Cristian, [2026.12.17 13:14]
+agradeço ao gestor jJames
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Monteiro, [2026.12.17 13:14]
+Força Alexey, melhor gestor
+
+Paula Marques, [2026.12.17 13:14]
+obrigada James por todo o apoio sempre que o questiono com dúvidas 🙏🏻🙏🏻
+
+castanheira, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Marques, [2026.12.17 13:14]
+Obrigado James!
+
+Cipriano, [2026.12.17 13:14]
+Obrigada ao meu gestor Alexey 🙏
+
+Gicu, [2026.12.17 13:14]
+Theodore e top
+
+joão miguel, [2026.12.17 13:14]
+obrigado.
+
+dani, [2026.12.17 13:14]
+obrigado pelo apoio Theodore
+
+Fernanda, [2026.12.17 13:14]
+agradeço ao meu gestor pelo incentivo diário que me dá para que eu possa progredir na timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b008dd963637a5e647fdb58d1600fd54ce112cbf658ee1278c8d30777f0654f.png)
+[Contexto 2](../../assets/originals/9d282a6078564a13edc8fc2298abd724e03eb619c9435ff321d572eff7273bfc.png)
+[Contexto 3](../../assets/originals/4e95cc77d9c448bbc4830b17b959e25a1fffcae4d0206dce2b37896a2ea7a1cf.png)
+[Contexto 4](../../assets/originals/8613a8fc0d0a8222731933e81186cf6e5efc7bcf6538c582a9a1db597f21de2e.png)
+[Contexto 5](../../assets/originals/14979a8d8906df7c3aff2b186a0dd92bee238966a319543eb0a414e7edeaf8b7.png)
+[Contexto 6](../../assets/originals/379078d29d00397ca9b98ad4d154c4864800ec6b9ee5543b6d48dff6d560adb7.png)
+[Contexto 7](../../assets/originals/22fcbeb1e37bfe2d468e5d115204ff96da4cf7831772aa509870da951e1fb4bd.png)
+[Contexto 8](../../assets/originals/8753f5cd6609f09628430b2e8a5ca3ec52c07a467633186e4d7194cfd068dcfc.png)
+
