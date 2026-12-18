@@ -5165,3 +5165,242 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bf7d5be5680a39d31eea4af3db63b6bb9f6378a215e0ec5f1ac5da5a21a71dd5.png)
 [Contexto 8](../../assets/originals/e79a660844c93939c5692f77a1eb4f8059def0e315c80186f42104cfe4f530f6.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/84f9792a50ddd63c800510841d499a312f51e5798447162af4d5c4e14d62eadb.png)
+
+```text
+Brice Cunha, [2026.12.17 21:19]
+isso é muito bom.
+
+Junior Almeida, [2026.12.17 21:19]
+T7 já estarei satisfeito 🎉🤭
+
+Suely Domingues, [2026.12.17 21:19]
+Me ajuda aí Theodore
+
+Liliana, [2026.12.17 21:19]
+sim
+
+Alicia, [2026.12.17 21:19]
+Sim
+
+Cátia, [2026.12.17 21:19]
+sim
+
+seven, [2026.12.17 21:19]
+sim
+
+Nuno, [2026.12.17 21:19]
+sim
+
+Juliana, [2026.12.17 21:19]
+sim
+
+Simão, [2026.12.17 21:19]
+sim
+
+Cátia, [2026.12.17 21:19]
+sim
+
+Olinda, [2026.12.17 21:19]
+sim
+
+paulo h, [2026.12.17 21:19]
+Achei meu vale kkk
+
+Aliona, [2026.12.17 21:19]
+sim
+
+Ligia, [2026.12.17 21:19]
+sim
+
+Anna Sofia, [2026.12.17 21:19]
+sim
+
+Salomé, [2026.12.17 21:19]
+sim
+
+António Matias, [2026.12.17 21:19]
+sim
+
+Silvia Marjineanu, [2026.12.17 21:19]
+sim
+
+Gabriel, [2026.12.17 21:19]
+Certamente.
+
+monteiro dos reis, [2026.12.17 21:19]
+sim
+
+Sirlei Aparecida Silva, [2026.12.17 21:19]
+sim
+
+Suely Domingues, [2026.12.17 21:19]
+sim
+
+Ediney007, [2026.12.17 21:19]
+muito bom
+
+Nuno Soares, [2026.12.17 21:19]
+sim
+
+Lucília, [2026.12.17 21:19]
+sim
+
+Angela Sousa, [2026.12.17 21:19]
+Sim
+
+cabeça, [2026.12.17 21:19]
+si
+
+Landeiro, [2026.12.17 21:19]
+sim
+
+Daisy, [2026.12.17 21:19]
+Sim
+
+Gustavo Gomes, [2026.12.17 21:19]
+não ... mas pode dividir conosco ... agradecemos
+
+mariana, [2026.12.17 21:19]
+sim
+
+barata, [2026.12.17 21:19]
+Simmmm
+
+Rosamila, [2026.12.17 21:19]
+sim
+
+jhordan, [2026.12.17 21:19]
+Sim
+
+Liliana, [2026.12.17 21:19]
+[ Foto ]
+
+Priscila, [2026.12.17 21:19]
+Sim
+
+Andrei Marjineanu, [2026.12.17 21:19]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e79a660844c93939c5692f77a1eb4f8059def0e315c80186f42104cfe4f530f6.png)
+[Contexto 2](../../assets/originals/70ed986069878d04980918acc76b48db4f921fc8b732b7b9eff4d26436cbc606.png)
+[Contexto 3](../../assets/originals/25ca5908f47cb20af2f8994860959010f042f8cc15dea806b93e9d874d885f54.png)
+[Contexto 4](../../assets/originals/06916a4754078765d024c58f56b3592f4a52bce697ece3012322353e89b0d97c.png)
+[Contexto 5](../../assets/originals/6bacf0ed6d97c12dc8b9fb0b750115c7116560dd209c43b2e3025ffa44957809.png)
+[Contexto 6](../../assets/originals/3c3826606dfe5aa1d083e11b0e2ad1d851fb5362bd8167f7c54cc01aed6aeb2f.png)
+[Contexto 7](../../assets/originals/78cf6324adc57abf0be361923e0886ce73b2a35681b642b9420e72704b731b90.png)
+[Contexto 8](../../assets/originals/84f9792a50ddd63c800510841d499a312f51e5798447162af4d5c4e14d62eadb.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/cb5d0aeba8458fcb073720b2f3d666d78c7774d66bb7213735dbb538577b7e9e.png)
+
+```text
+Denis Cabral, [2026.12.17 21:18]
+PREPARANDO!
+
+luiza, [2026.12.17 21:18]
+manda um pouco pra mim 😝
+
+Anna Sofia, [2026.12.17 21:18]
+[ Foto ]
+
+Fernando, [2026.12.17 21:18]
+Quero uma T7.
+
+Theodore, [2026.12.17 21:18]
+Este é o nosso objetivo. Quero levar-vos a ganhar mais dinheiro.
+
+barata, [2026.12.17 21:18]
+Que nós tem dado🙏🥰
+
+Marlon Domingues, [2026.12.17 21:18]
+boa noite
+
+Marlon Domingues, [2026.12.17 21:18]
+presente
+
+Junior Almeida, [2026.12.17 21:19]
+Ai sim
+
+Ferr.:, [2026.12.17 21:19]
+Eu T10
+
+renato, [2026.12.17 21:19]
+Dinheiro é sempre bem vindo ehehe
+
+Maria Esteves, [2026.12.17 21:19]
+😂😂😂
+
+Ediney007, [2026.12.17 21:19]
+boa
+
+michele, [2026.12.17 21:19]
+e ia kkkkk
+
+maria quintinhas, [2026.12.17 21:19]
+t7
+
+Liliana, [2026.12.17 21:19]
+isso é que é falar!!!
+
+YARA VARELA, [2026.12.17 21:19]
+🙏👏👏
+
+cabeça, [2026.12.17 21:19]
+ajude aí  theodore
+
+Gabriel, [2026.12.17 21:19]
+Amém
+
+Bruno Ferreira, [2026.12.17 21:19]
+falou de investimentos, de outros grupos
+
+Theodore, [2026.12.17 21:19]
+No Natal, o gestor tem um bónus de 400 mil dólares. Todos sabem?
+
+Sandra sousa, [2026.12.17 21:19]
+dinheiro e bom
+
+Brice Cunha, [2026.12.17 21:19]
+isso é muito bom.
+
+Junior Almeida, [2026.12.17 21:19]
+T7 já estarei satisfeito 🎉🤭
+
+Suely Domingues, [2026.12.17 21:19]
+Me ajuda aí Theodore
+
+Liliana, [2026.12.17 21:19]
+sim
+
+Alicia, [2026.12.17 21:19]
+Sim
+
+Cátia, [2026.12.17 21:19]
+sim
+
+seven, [2026.12.17 21:19]
+sim
+
+Nuno, [2026.12.17 21:19]
+sim
+
+Juliana, [2026.12.17 21:19]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/84f9792a50ddd63c800510841d499a312f51e5798447162af4d5c4e14d62eadb.png)
+[Contexto 2](../../assets/originals/11aec12e0d74006398a2454184c5df7e5eac673dcc73a28bdb343c7c879e277f.png)
+[Contexto 3](../../assets/originals/9a76adb1476ff7d130568864a282103b95d9c13b7414b482dcff0b6da8785895.png)
+[Contexto 4](../../assets/originals/d7f853455df7c6a5ca59586261b4011f8e00304fa0197a7b478dd1a8e829d465.png)
+[Contexto 5](../../assets/originals/e16f5521247cddce4f35ceaa2200a580f2375379ce2a2dbeb0f807d24f30f9bc.png)
+[Contexto 6](../../assets/originals/67d9f1a987e511538868a07c777af4cec961d33e4f7a086054cf05f3f949051e.png)
+[Contexto 7](../../assets/originals/67d12df0737c18d8e54e190a4e933100cb474082bab861dace386c22a9d0d611.png)
+[Contexto 8](../../assets/originals/cb5d0aeba8458fcb073720b2f3d666d78c7774d66bb7213735dbb538577b7e9e.png)
+
