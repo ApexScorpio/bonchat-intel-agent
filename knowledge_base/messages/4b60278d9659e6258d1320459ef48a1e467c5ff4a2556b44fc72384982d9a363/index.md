@@ -8360,3 +8360,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0fa88ad3dd56fc7efee39e2cbd9c2fc8992d0647b21f74f905e8a0205a7b730d.png)
 [Contexto 8](../../assets/originals/e3c3dfbc7d29035eeb9951b23a63431bc60a0f321a5dfd32ad1d511a338d7902.png)
 
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/f1059baf9659020317d42f3cdbd44982dbe172e0628be262883c80d7ce38d5f4.png)
+
+```text
+Santos, [2026.12.17 13:17]
+0.93
+
+Joyce, [2026.12.17 13:17]
+1.48$
+
+Israel, [2026.12.17 13:17]
+Deus abençoe a todos!!! Vamos pra cima que ainda temos muito a conquistar!!!
+
+Maria, [2026.12.17 13:17]
+Quero e estou  torcendo pelo meu gestor James  para conquistar o prémio
+
+Joyce, [2026.12.17 13:17]
+Obrigada
+
+Azorianguy, [2026.12.17 13:17]
+o,97
+
+Conceição, [2026.12.17 13:17]
+0.98 
+Gratidão
+
+fonseca, [2026.12.17 13:18]
+0,98
+Obgd
+
+Patrícia, [2026.12.17 13:18]
+0,64
+
+Nathalie, [2026.12.17 13:18]
+1,01
+
+Patrícia, [2026.12.17 13:18]
+obrigada
+
+Luziene Araújo, [2026.12.17 13:18]
+[ Foto ]
+
+Inês, [2026.12.17 13:18]
+1.39
+
+Giullia Vida, [2026.12.17 13:18]
+[ Foto ]
+
+Jess, [2026.12.17 13:18]
+[ Foto ]
+
+Lucia, [2026.12.17 13:18]
+Eu apoio o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+Obrigada Alexey por todo o apoio e suporte. Gratidão
+
+Mayeuris, [2026.12.17 13:18]
+0,24 obrigada
+
+escobar, [2026.12.17 13:18]
+se se podia fazer sem o Theodore? podia, mas a qualidade e motivação desceria bruscamente!
+
+Meire, [2026.12.17 13:18]
+0.46 obrigada
+
+Araújo, [2026.12.17 13:18]
+Sr James muito eficiente no que faz
+
+carla, [2026.12.17 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3c3dfbc7d29035eeb9951b23a63431bc60a0f321a5dfd32ad1d511a338d7902.png)
+[Contexto 2](../../assets/originals/1e2a52c87d8ca9b01710ac0923b6929e63824bb48090831265693aaf14a94ac2.png)
+[Contexto 3](../../assets/originals/fd0f825121cb6520a9b703541bed16ee9449d7b43c4ce80153e1d64bb6b4b33c.png)
+[Contexto 4](../../assets/originals/2b6b8c3d810b2a8e7743f1f2c8086082233846f01bb8b045e9023ca5ffd61a79.png)
+[Contexto 5](../../assets/originals/8ab2f7174904ed7009ca4c4fc76c6245e9ee9000cffa79bd1bb3b447c15fae1f.png)
+[Contexto 6](../../assets/originals/d7c60406b12513fb85aaf697c27e641fcedc2158741f6b68e64d9e880469e6b6.png)
+[Contexto 7](../../assets/originals/8995d174861bba5e5f8686635107ad1e5de80e599897560d979bdf50005114d1.png)
+[Contexto 8](../../assets/originals/f1059baf9659020317d42f3cdbd44982dbe172e0628be262883c80d7ce38d5f4.png)
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/20f64f788753b9f2ccfec683584fbacbb000dc77941b4cc865e2f9f8926074cc.png)
+
+```text
+Rodrigo Carvalho, [2026.12.17 13:17]
+[ Foto ]
+
+Ricardo, [2026.12.17 13:17]
+0.92 gratidão James
+
+caique, [2026.12.17 13:17]
+[ Foto ]
+
+Paulo Machado, [2026.12.17 13:17]
+Obrigada por tudo Alexey
+
+Lucia, [2026.12.17 13:17]
+0,66
+Obrigada
+
+Conceição, [2026.12.17 13:17]
+Gratidão a gestor Alexey
+
+Afonso, [2026.12.17 13:17]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano
+
+Mendonca, [2026.12.17 13:17]
+Parabéns Theodore pela dedicação, paciência, orientações, disponibilidade e ajuda durante todo o processo de conhecimento e desenvolvimento na TIMI, você merece este prêmio, espero que consiga. Boas festas para todos
+
+Cla, [2026.12.17 13:17]
+Obrigado Alexey,  pois vc faz toda diferença!
+
+Pandora, [2026.12.17 13:17]
+[ Foto ]
+
+Andreia, [2026.12.17 13:17]
+Quero agradecer ao meu gestor Theodore todo o apoio, dedicação e orientação ao longo deste percurso. Obrigada por acreditar em mim, por partilhar os seus conhecimentos e por nos motivar a crescer e a superar os nossos próprios limites. A sua liderança faz a diferença e é muito bom poder aprender consigo. Que continuemos juntos a conquistar muitos objetivos! 🙏✨
+
+Azorianguy, [2026.12.17 13:17]
+[ Foto ]
+
+Santos, [2026.12.17 13:17]
+0.93
+
+Joyce, [2026.12.17 13:17]
+1.48$
+
+Israel, [2026.12.17 13:17]
+Deus abençoe a todos!!! Vamos pra cima que ainda temos muito a conquistar!!!
+
+Maria, [2026.12.17 13:17]
+Quero e estou  torcendo pelo meu gestor James  para conquistar o prémio
+
+Joyce, [2026.12.17 13:17]
+Obrigada
+
+Azorianguy, [2026.12.17 13:17]
+o,97
+
+Conceição, [2026.12.17 13:17]
+0.98 
+Gratidão
+
+fonseca, [2026.12.17 13:18]
+0,98
+Obgd
+
+Patrícia, [2026.12.17 13:18]
+0,64
+
+Nathalie, [2026.12.17 13:18]
+1,01
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e8ebfd64e46bcc50e531517dcbfd12fe1bafefc79c49c11ff0215cb5c79a7f7.png)
+[Contexto 2](../../assets/originals/afeb02376fba913b7c3ea55ae04294550b46f28bb6565add3541fabd81d4c4be.png)
+[Contexto 3](../../assets/originals/ee1b28c3357100945cb46999624c837be96dcf75afe08629c582d4875209ab03.png)
+[Contexto 4](../../assets/originals/8b36da01a50612de7a65b976f4f1452ad693eee37432ce02cb778a2882a72f6f.png)
+[Contexto 5](../../assets/originals/c917529a5ebc098fe1de3bdf0408fef5e88f01806d0309bc817d998c254ccf38.png)
+[Contexto 6](../../assets/originals/524ff7a7a743e5a32a4a68441c2a51abd0eff4d9f0b82aad11f5d2a53bb20134.png)
+[Contexto 7](../../assets/originals/bdf55a25475c52e5095925928e0d3e327572a2adbf3706876d2bd1ee4c012844.png)
+[Contexto 8](../../assets/originals/20f64f788753b9f2ccfec683584fbacbb000dc77941b4cc865e2f9f8926074cc.png)
+
