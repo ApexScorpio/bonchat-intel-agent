@@ -1818,3 +1818,180 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3913c7504f1bb6d8de80caab64e23d13410aec61538045b9c8a6f821d1aa8d33.png)
 [Contexto 8](../../assets/originals/c5a3f2985dc5a6487d326e135f58d8ecc2de2c22117af4f6bea5c38f0cd433cc.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/11716dec16e41ddf0f31b51457792e396de078b51eba4ef9083ee7ca87af1649.png)
+
+```text
+António Gomes, [2026.12.17 20:25]
+[ Foto ]
+
+costa, [2026.12.17 20:27]
+Olá boa noite.
+
+Alexandra Salvador, [2026.12.17 20:28]
+apoio 💪💪
+
+Esteves, [2026.12.17 20:29]
+Não consigo entrar na live
+
+Esteves, [2026.12.17 20:29]
+Está a dar erro
+
+Olinda, [2026.12.17 20:29]
+código da sorte: 574575
+
+Samara 🦋, [2026.12.17 20:30]
+[ Foto ]
+
+Justino, [2026.12.17 20:30]
+Então se os membros já atenderem aos requisitos a seguir ainda é preciso preparar outros documentos
+
+mariocosta, [2026.12.17 20:31]
+Código da sorte 574575
+
+Esteves, [2026.12.17 20:31]
+Obrigada 🙏🏻
+
+Dani, [2026.12.17 20:32]
+Boa noite
+
+Sandra Pina, [2026.12.17 20:32]
+[ Foto ]
+
+Hugo Costa, [2026.12.17 20:32]
+[ Foto ]
+
+CelinaG, [2026.12.17 20:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c5a3f2985dc5a6487d326e135f58d8ecc2de2c22117af4f6bea5c38f0cd433cc.png)
+[Contexto 2](../../assets/originals/c71d6ae6efa3adecc4c14d3dc36817061f5fc749200d05d95c5ff462f40b32a6.png)
+[Contexto 3](../../assets/originals/6ffef057fc2869e5296850e46033bd7c7a29e035abf2fe8427ffccf0fb12ba6a.png)
+[Contexto 4](../../assets/originals/d9495522cd0c22bacfcd405e08a0d293652a3610f71450285b6a90df284d1bd4.png)
+[Contexto 5](../../assets/originals/64ecfe25b50acc576c077908e21d84640610ee04196b0d91e9b25fa617082165.png)
+[Contexto 6](../../assets/originals/7f0e260b0c6d16df0b437fa9765171d488cc9d331dc313c6f8dfbe5fac978b2c.png)
+[Contexto 7](../../assets/originals/052182ac3b142222bc44dc7e9dd4c54bb097470944a34941436a857a6a9ae2c8.png)
+[Contexto 8](../../assets/originals/11716dec16e41ddf0f31b51457792e396de078b51eba4ef9083ee7ca87af1649.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/3a4c7007e83d8eb54366b934779c98deca9720f3ea688acc2bd8d6ac4c9577e6.png)
+
+```text
+frances, [2026.12.17 20:25]
+.👀
+
+Edgar, [2026.12.17 20:25]
+[ Foto ]
+
+António Gomes, [2026.12.17 20:25]
+[ Foto ]
+
+Edgar, [2026.12.17 20:25]
+[ Foto ]
+
+António Gomes, [2026.12.17 20:25]
+[ Foto ]
+
+costa, [2026.12.17 20:27]
+Olá boa noite.
+
+Alexandra Salvador, [2026.12.17 20:28]
+apoio 💪💪
+
+Esteves, [2026.12.17 20:29]
+Não consigo entrar na live
+
+Esteves, [2026.12.17 20:29]
+Está a dar erro
+
+Olinda, [2026.12.17 20:29]
+código da sorte: 574575
+
+Samara 🦋, [2026.12.17 20:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11716dec16e41ddf0f31b51457792e396de078b51eba4ef9083ee7ca87af1649.png)
+[Contexto 2](../../assets/originals/cf2939c72db576d3423c65b7f78765cfb62f3ab868c9de0980c18081cb124cc4.png)
+[Contexto 3](../../assets/originals/0dbc19f8d7f4cdce9218b8a9cbb6d79974ef46254309d5f3010b53800b198c6d.png)
+[Contexto 4](../../assets/originals/ef6e7e4cd1ea3b03df9b01606dafeb2462f039b16d033bec8662fb6d6fb8a59e.png)
+[Contexto 5](../../assets/originals/58cf25a50fa7327c3af6b9e4d51c2152db277058bdf1041b383d2f552782aa1b.png)
+[Contexto 6](../../assets/originals/4cf34fc4a9aed05c97da5d8b5358f6781a55103abb513e86538c56604a808c4c.png)
+[Contexto 7](../../assets/originals/8621608422cc20513085898d63a5852141977bd60a81fedc77ae4d9e59856745.png)
+[Contexto 8](../../assets/originals/3a4c7007e83d8eb54366b934779c98deca9720f3ea688acc2bd8d6ac4c9577e6.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/c42fb5b9beb3832e8d1c07f026811e635dab9544008bacc742aea230694f9d8e.png)
+
+```text
+nunes, [2026.12.17 20:17]
+top
+
+TIMI, [2026.12.17 20:17]
+[ Vídeo ]
+
+Justino, [2026.12.17 20:20]
+Recentemente notei que alguns parceiros da equipe já começaram a prestar atenção ao Elite S mas parece que todos ainda não têm muita clareza sobre os arranjos específicos após a promoção
+
+Cardoso, [2026.12.17 20:21]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+maria quintinhas, [2026.12.17 20:21]
+.
+
+Joaodelrei, [2026.12.17 20:23]
+boa noite
+
+Suzana Alcantara, [2026.12.17 20:23]
+Acho que podemos começar por entender os requisitos dos membros o Elite S precisa de 5 membros L1 diretos e cada um precisa comprar um dispositivo T3 ou de nível superior
+
+Suzana Alcantara, [2026.12.17 20:23]
+[ Foto ]
+
+Bonfim, [2026.12.17 20:23]
+Boa noite
+
+Edgar, [2026.12.17 20:23]
+[ Foto ]
+
+Juninho, [2026.12.17 20:23]
+boa noite
+
+Freitas, [2026.12.17 20:24]
+https://www.youtube.com/live/a9UdVLz_8Z0?is=k4uHA82fEtcH_OhZ
+
+Giovana, [2026.12.17 20:24]
+Boa noite
+
+Edgar, [2026.12.17 20:24]
+nao quero ser chato mas nao veem os avisos???
+
+Olinda, [2026.12.17 20:24]
+falta apenas 6 pessoas na Live para recebermos o número da sorte
+
+frances, [2026.12.17 20:25]
+.👀
+
+Edgar, [2026.12.17 20:25]
+[ Foto ]
+
+António Gomes, [2026.12.17 20:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a4c7007e83d8eb54366b934779c98deca9720f3ea688acc2bd8d6ac4c9577e6.png)
+[Contexto 2](../../assets/originals/8529029e6fcae558bf759923c6306aec916e320f7c8f73cff66cc483a168bb8f.png)
+[Contexto 3](../../assets/originals/8ceb3bcb5c31eda46a622e45f23af0205d3ff918a353a2396c03964b983fbace.png)
+[Contexto 4](../../assets/originals/03872273fca7bb8b80f326e167847313978caf09d8ab42d9ddc07edd3a7e061e.png)
+[Contexto 5](../../assets/originals/59ffa20703dd90c5691306c0c0e07a505a14fdafe5d48825cf790f52f0ff65b9.png)
+[Contexto 6](../../assets/originals/072f8be796fbae751a330aa56930742ff3c153add45f172da2a812a4e7893c43.png)
+[Contexto 7](../../assets/originals/28d0447694287ecae6673a9a5d7992583d0d97bef9e7cd2a38d8d01119ebce7e.png)
+[Contexto 8](../../assets/originals/c42fb5b9beb3832e8d1c07f026811e635dab9544008bacc742aea230694f9d8e.png)
+
