@@ -1009,3 +1009,197 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1692cc2ddbcbd8c104753167d621214ad6020c65b8ca9eb531edd8ab9f6d051c.png)
 [Contexto 8](../../assets/originals/eccf6c8cc097a3d4aa30368dc7caacdd9612a3f19e0966cbeccae45c9dcf7065.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/400abc377cb580be6925fa4259d126a13e0ab89c57031ccd3a1570913259007b.png)
+
+```text
+Vanessa Cardoso, [2026.12.17 21:41]
+[ Foto ]
+
+cabeça, [2026.12.17 21:41]
+0,76
+
+Rodrigo Carvalho, [2026.12.17 21:41]
+0,01 😅🤦🏻‍♂️
+
+Ediney007, [2026.12.17 21:41]
+obrigado
+
+santos, [2026.12.17 21:41]
+0.13
+
+Maria, [2026.12.17 21:41]
+0.47
+
+Liliana, [2026.12.17 21:41]
+obrigada
+
+António Matias, [2026.12.17 21:41]
+obrigado
+
+Robenilza, [2026.12.17 21:41]
+Obrigada
+
+Ligia, [2026.12.17 21:41]
+Obrigado Theodore
+
+Tiago, [2026.12.17 21:41]
+0,64
+
+Alis, [2026.12.17 21:41]
+0.04😞
+
+seven, [2026.12.17 21:41]
+A juliana saiu o 088 tem direito a premio theodore
+
+GB25, [2026.12.17 21:41]
+0.03 obrigado
+
+Sílvia Diogo, [2026.12.17 21:41]
+0,97
+
+Ketiene, [2026.12.17 21:41]
+0.09
+
+michele, [2026.12.17 21:41]
+0.2 😁😂
+
+barata, [2026.12.17 21:41]
+Estou rica 0, 56 🙏🥰
+
+Tiago, [2026.12.17 21:41]
+Valeu Theodore
+
+maria quintinhas, [2026.12.17 21:41]
+067
+
+Francisca, [2026.12.17 21:41]
+[ Foto ]
+
+jhordan, [2026.12.17 21:41]
+0,87 😭
+
+nunes, [2026.12.17 21:42]
+[ Foto ]
+
+Nuno Soares, [2026.12.17 21:42]
+0.03
+
+Theodore, [2026.12.17 21:42]
+👍👍👍
+
+Lana, [2026.12.17 21:42]
+[ Arquivo : IMG_2872.jpg ]
+
+mariana, [2026.12.17 21:42]
+0.71 obrigada 😃
+
+Alice, [2026.12.17 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eccf6c8cc097a3d4aa30368dc7caacdd9612a3f19e0966cbeccae45c9dcf7065.png)
+[Contexto 2](../../assets/originals/f41b692da40f5fff5bb1433dcd5dc066dae6edecd4b337180a9ecc78d59b83e7.png)
+[Contexto 3](../../assets/originals/d3a6aae40380422f30d4706917115953a120dae9160ddf8fed79f6ccd7056663.png)
+[Contexto 4](../../assets/originals/7cbb182920febf490af956f1843e4c76d6da3effa4d2e6000c822afe2c864f9a.png)
+[Contexto 5](../../assets/originals/e7ff3e2964026b2a0f0eab944b389b8a2c57625944c5b392ee2abc15d5c19ca1.png)
+[Contexto 6](../../assets/originals/80d1df1e69ea342cbd4e9ac03efbd7954871dc5e30118ce9fa69043bf91e02f6.png)
+[Contexto 7](../../assets/originals/92b978d6ea29664f1d54304746245509614bca59f30f858eb79c978fea5c2148.png)
+[Contexto 8](../../assets/originals/400abc377cb580be6925fa4259d126a13e0ab89c57031ccd3a1570913259007b.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/a6c5129f1bbfd5e3fa8765093ef1dbea04fa3a7bb69a65d10ad655d269133e99.png)
+
+```text
+carlos bastos, [2026.12.17 21:41]
+0.98
+
+Anna Sofia, [2026.12.17 21:41]
+0,59
+
+NENA, [2026.12.17 21:41]
+[ Arquivo : Screenshot_2026-12-17-18-41-06-903_uni.app.UNI09E60B7.jpg ]
+
+Amaral, [2026.12.17 21:41]
+0.85
+
+joao pedro, [2026.12.17 21:41]
+[ Foto ]
+
+Erick, [2026.12.17 21:41]
+0,31
+
+Ligia, [2026.12.17 21:41]
+0.5
+
+YARA VARELA, [2026.12.17 21:41]
+Parabéns
+
+Angela Sousa, [2026.12.17 21:41]
+0.1🫣
+
+Kátia, [2026.12.17 21:41]
+0.86
+
+Anna Sofia, [2026.12.17 21:41]
+[ Foto ]
+
+Amaral, [2026.12.17 21:41]
+Obrigado
+
+Albertino Costa, [2026.12.17 21:41]
+0,1 obrigado
+
+melo, [2026.12.17 21:41]
+0,41
+
+Sara Santos, [2026.12.17 21:41]
+0,05 obrigado Sr.Theodore
+
+Fernanda, [2026.12.17 21:41]
+0,81
+
+Vanessa Cardoso, [2026.12.17 21:41]
+[ Foto ]
+
+cabeça, [2026.12.17 21:41]
+0,76
+
+Rodrigo Carvalho, [2026.12.17 21:41]
+0,01 😅🤦🏻‍♂️
+
+Ediney007, [2026.12.17 21:41]
+obrigado
+
+santos, [2026.12.17 21:41]
+0.13
+
+Maria, [2026.12.17 21:41]
+0.47
+
+Liliana, [2026.12.17 21:41]
+obrigada
+
+António Matias, [2026.12.17 21:41]
+obrigado
+
+Robenilza, [2026.12.17 21:41]
+Obrigada
+
+Ligia, [2026.12.17 21:41]
+Obrigado Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/400abc377cb580be6925fa4259d126a13e0ab89c57031ccd3a1570913259007b.png)
+[Contexto 2](../../assets/originals/a43eef705353165aca0ee2e5b9b221f3eb3e3283ed77c8105bf968ea9d2958b3.png)
+[Contexto 3](../../assets/originals/649b52eda0d83a84a40cc573a04641d6d011b650378f57b6f400eb7ac8f39654.png)
+[Contexto 4](../../assets/originals/aad1fb6a9323e0235737d520db363c1edc3e68200c39de04c59d0371390f80d4.png)
+[Contexto 5](../../assets/originals/fed3b8323b34b3a4fa9939f05fe09bbba40d63f617fa0bb0b90206fba7661cc8.png)
+[Contexto 6](../../assets/originals/514ac1725464c7a50be6911cfdbed2856793db02fbe31928ab8382ed64d0ddb6.png)
+[Contexto 7](../../assets/originals/0c8c6d7e45d2c91a3fd0ed0dd8e4e2d57b48e58391b7509940bacd19c3738343.png)
+[Contexto 8](../../assets/originals/a6c5129f1bbfd5e3fa8765093ef1dbea04fa3a7bb69a65d10ad655d269133e99.png)
+
