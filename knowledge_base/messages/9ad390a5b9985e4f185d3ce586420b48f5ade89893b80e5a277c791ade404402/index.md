@@ -1995,3 +1995,211 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/28d0447694287ecae6673a9a5d7992583d0d97bef9e7cd2a38d8d01119ebce7e.png)
 [Contexto 8](../../assets/originals/c42fb5b9beb3832e8d1c07f026811e635dab9544008bacc742aea230694f9d8e.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/7837118769310840ff2e3ab4209b207c5125e977ad264595acc1de6d3391d31f.png)
+
+```text
+Edgar, [2026.12.17 20:13]
+[ Foto ]
+
+Richard, [2026.12.17 20:13]
+boa noite
+
+Roberto, [2026.12.17 20:14]
+Boa noite
+
+izael de paula, [2026.12.17 20:14]
+Boa noite
+
+Lenia, [2026.12.17 20:14]
+boa tarde
+
+Edgar, [2026.12.17 20:15]
+[ Foto ]
+
+Nina, [2026.12.17 20:15]
+Boa tarde!
+
+TIMI--NO.08, [2026.12.17 20:15]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 20:15]
+🎉🎉🎉A Andresa, desde que se juntou à TIMI até liderar uma equipa em constante crescimento, e desde o desenvolvimento pessoal até ao plano de abrir uma loja física no Brasil, partilha, com base na sua própria experiência, a confiança na equipa, o agradecimento a James Vick e as expectativas em relação ao desenvolvimento futuro.
+
+Esperamos que todos assistam com atenção, conheçam a sua trajetória de crescimento e reflitam também sobre como, através da aprendizagem, da comunicação e do trabalho em equipa, podem criar mais oportunidades de desenvolvimento para si próprios!
+
+Edgar, [2026.12.17 20:16]
+[ Foto ]
+
+nunes, [2026.12.17 20:17]
+top
+
+TIMI, [2026.12.17 20:17]
+[ Vídeo ]
+
+Justino, [2026.12.17 20:20]
+Recentemente notei que alguns parceiros da equipe já começaram a prestar atenção ao Elite S mas parece que todos ainda não têm muita clareza sobre os arranjos específicos após a promoção
+
+Cardoso, [2026.12.17 20:21]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+maria quintinhas, [2026.12.17 20:21]
+.
+
+Joaodelrei, [2026.12.17 20:23]
+boa noite
+
+Suzana Alcantara, [2026.12.17 20:23]
+Acho que podemos começar por entender os requisitos dos membros o Elite S precisa de 5 membros L1 diretos e cada um precisa comprar um dispositivo T3 ou de nível superior
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c42fb5b9beb3832e8d1c07f026811e635dab9544008bacc742aea230694f9d8e.png)
+[Contexto 2](../../assets/originals/a14cc6ef30e3e8986b1e05adf9460ef61ffd237116e11160e909f5c2e4d4c447.png)
+[Contexto 3](../../assets/originals/40676a730504979cbda22124785b5127533550f65ea6b45f59113ab36c5577f8.png)
+[Contexto 4](../../assets/originals/445abb69eaf2a9ba061c13a2b8fd683fe694b57eae6a687f0e15ba613761f2a3.png)
+[Contexto 5](../../assets/originals/d7cb5f207daaa0ebae54e76494cfed6596f91bc57c5b8d88f5f18b012876f9f1.png)
+[Contexto 6](../../assets/originals/cf8d0f92dc4e99b8a6cde7fc4355b388570d7621bb6d6f8644ae0b4c0effc543.png)
+[Contexto 7](../../assets/originals/b29caf1109397106a588217020d721e7b281a4960adacd88ceeca7f7ffe3e5bd.png)
+[Contexto 8](../../assets/originals/7837118769310840ff2e3ab4209b207c5125e977ad264595acc1de6d3391d31f.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/0d5544dd29bf923761e619403b4677aed8151ec02e4edf5c62c923a2565a0183.png)
+
+```text
+TIMI, [2026.12.17 20:07]
+[ Foto ]
+
+TIMI, [2026.12.17 20:07]
+[ Vídeo ]
+
+TIMI, [2026.12.17 20:07]
+[ Vídeo ]
+
+TIMI, [2026.12.17 20:07]
+[ Vídeo ]
+
+TIMI, [2026.12.17 20:07]
+🎉🎉🎉Através da atividade de test ride, todos podem experimentar pessoalmente a conveniência e o conforto das bicicletas partilhadas da TIMI, conhecer a forma de utilização das bicicletas partilhadas e, ao mesmo tempo, sentir a conveniência trazida pela mobilidade verde.
+
+Esperamos que todos participem ativamente no test ride e convidem também os amigos que vos rodeiam a experimentar, para que mais pessoas conheçam a TIMI e promovamos juntos um modo de mobilidade verde e ecológico! 🌱
+
+Bruno Ribeiro, [2026.12.17 20:09]
+ola a todos
+
+Silvestre Bettencourt Huerta, [2026.12.17 20:11]
+[ Foto ]
+
+marques, [2026.12.17 20:11]
+Boa noite
+
+Pedro Tomas, [2026.12.17 20:12]
+boa noite
+
+Cardoso, [2026.12.17 20:12]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+teixeira, [2026.12.17 20:13]
+Boa noite
+
+Carolina, [2026.12.17 20:13]
+Boa noite
+
+Edgar, [2026.12.17 20:13]
+[ Foto ]
+
+Richard, [2026.12.17 20:13]
+boa noite
+
+Roberto, [2026.12.17 20:14]
+Boa noite
+
+izael de paula, [2026.12.17 20:14]
+Boa noite
+
+Lenia, [2026.12.17 20:14]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8b9355c015f6452a5c7b294af532de6f9334fc99f89cf62ea743d25fb47c7dcd.png)
+[Contexto 2](../../assets/originals/4f210d247c4788134502f48de8b3867087660e98aabe8a91e9a1dbab9e1616e9.png)
+[Contexto 3](../../assets/originals/b7b41f9208e9586158b596b15691016d4f2bb57fe1f7d8045be0cef48faab06b.png)
+[Contexto 4](../../assets/originals/fec844f356bdb9c6d005eae6bcb3951b748ceec8e28d9fdad25b9ba845a74b4e.png)
+[Contexto 5](../../assets/originals/10b9043f794c13441337813c6ff90740783b7519e42e7555b7d8387018cffd2d.png)
+[Contexto 6](../../assets/originals/782a8f70e9038f6a9d2baaa71c418b6743f6ec221b7a8e2640ac9df6d70d7625.png)
+[Contexto 7](../../assets/originals/2c981048804a249b6a3abd0a321fbdd813df578d25a2de853c3b2d3186e7ada4.png)
+[Contexto 8](../../assets/originals/0d5544dd29bf923761e619403b4677aed8151ec02e4edf5c62c923a2565a0183.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/af711421e74e04ad12c1b023cd1a2f8a2787922d35aa7018b6d5a7c99021e10a.png)
+
+```text
+Gabriel, [2026.12.17 20:03]
+É só subir para o nível de agente para poder participar do sorteio
+
+pedrini, [2026.12.17 20:04]
+boas
+
+ramonsampaio, [2026.12.17 20:04]
+vamos pra cima
+
+Silvestre Bettencourt Huerta, [2026.12.17 20:04]
+Não depois de subir para agente você precisa ajudar os membros da sua equipe a subir para agente para só então conseguir o número do sorteio
+
+joao teixeira, [2026.12.17 20:05]
+Boa noite !
+
+ionica, [2026.12.17 20:05]
+Que horas reunião?
+
+Fevia, [2026.12.17 20:05]
+Boa noite
+
+FabioPires, [2026.12.17 20:06]
+Boa noite
+
+Raul Carvalho, [2026.12.17 20:06]
+@ionica Acho que você deve perguntar ao seu gerente muitos colegas do grupo vêm de gerentes diferentes querido
+
+Armando Saraiva, [2026.12.17 20:06]
+alguém  sabe o código de hoje?
+
+Ricardo, [2026.12.17 20:07]
+457655
+
+Fonseca, [2026.12.17 20:07]
+Boa noite
+
+Perseverança, [2026.12.17 20:07]
+[ Foto ]
+
+TIMI, [2026.12.17 20:07]
+[ Foto ]
+
+TIMI, [2026.12.17 20:07]
+[ Foto ]
+
+TIMI, [2026.12.17 20:07]
+[ Vídeo ]
+
+TIMI, [2026.12.17 20:07]
+[ Vídeo ]
+
+TIMI, [2026.12.17 20:07]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d5544dd29bf923761e619403b4677aed8151ec02e4edf5c62c923a2565a0183.png)
+[Contexto 2](../../assets/originals/e73965f501867053ce17ded4a364634f09d2fa23608d90b862c932b838009a3c.png)
+[Contexto 3](../../assets/originals/0a522cf618adb4545095ffef136a124abca400528d9f95dd37a82c65ed4a30a3.png)
+[Contexto 4](../../assets/originals/e0451d32886340d619911c6048ac310fb194048f96654ff5bd42d8692f4c07ef.png)
+[Contexto 5](../../assets/originals/7a18b8e477aff746740b026bb14f8bd341f93b4c21f1ba4c0108b25582f275c2.png)
+[Contexto 6](../../assets/originals/a331310f8eb086c9b56f33856e72e32e6cbd7eab6cefcf05b57660da45656a3e.png)
+[Contexto 7](../../assets/originals/a5048b4382ace1bf2df0d03c44b7ddd6b3666b801aff8335ef73efec3f037c50.png)
+[Contexto 8](../../assets/originals/af711421e74e04ad12c1b023cd1a2f8a2787922d35aa7018b6d5a7c99021e10a.png)
+
