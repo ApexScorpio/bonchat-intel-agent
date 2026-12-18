@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T01:41:24.344943",
+  "at": "2026-12-18T01:41:40.425758",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-17",
@@ -65,7 +65,13 @@
       "native_blocks": 1,
       "native_error_count": 0,
       "native_text_complete": false,
-      "error_code": "NATIVE_BATCH_CONTINUITY_NOT_CONFIRMED"
+      "error_code": "NATIVE_BATCH_CONTINUITY_NOT_CONFIRMED",
+      "draft_exported": true,
+      "native_published": true,
+      "archive": "knowledge_base/messages/ad7917f94182f248c797fabd95a19c37bac2801630021512aab64f9b355017f0/index.md",
+      "remote_commit": "b6c23b50c73e56833831958da65abf5b2b52f9cc",
+      "native_message_copy_complete": false,
+      "normal_message_copy_complete": false
     },
     "TIMI-NeWs": {
       "complete": true,
@@ -155,7 +161,8 @@
     "c8021e2ac1c1991f6214b57f71502355dda94bd61289a80c13ce59cd257f6cfa",
     "3664fb5cca30bfa0f97469eb96a14c1258f784bf695a92e66d0a1e34730a47e8",
     "96374f44a2cdac62665837a9a82fb4b805b073696bcafb34f32a4cfe9004c0d6",
-    "2503d991dc64a422e681b72b87e180f4c94b5b8735016973a46d8617b2e5384c"
+    "2503d991dc64a422e681b72b87e180f4c94b5b8735016973a46d8617b2e5384c",
+    "ad7917f94182f248c797fabd95a19c37bac2801630021512aab64f9b355017f0"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -164,7 +171,7 @@
     "native_copy_seconds": 228.66,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 5518.157,
+    "elapsed_seconds": 5534.235,
     "native_batch_elapsed_seconds": 4653.143,
     "native_batch_views": 1080,
     "native_batch_messages": 4008
@@ -1683,12 +1690,6 @@
       "captured_at": "2026-12-17T01:00:39.132242"
     },
     {
-      "scan_key": "ad7917f94182f248c797fabd95a19c37bac2801630021512aab64f9b355017f0",
-      "channel": "Parceiro sénior.",
-      "frames": 3,
-      "captured_at": "2026-12-18T00:11:32.320561"
-    },
-    {
       "scan_key": "b39e3eefc66b05701c1d544e7d213e5e2b0c9dd88be4471fb879b367461b47d9",
       "channel": "TIMI Mall",
       "frames": 8,
@@ -1713,5 +1714,5 @@
       "captured_at": "2026-12-18T00:55:23.493227"
     }
   ],
-  "latest_native_commit": "250f7271201188845c88505f350091b5f3d9af83"
+  "latest_native_commit": "b6c23b50c73e56833831958da65abf5b2b52f9cc"
 }
