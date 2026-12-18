@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T00:17:16.567627",
+  "at": "2026-12-18T00:17:48.391360",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-17",
@@ -103,13 +103,14 @@
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "leitura nativa por lotes",
+      "reason": "erro RuntimeError",
       "read_complete": false,
       "scan_key": "b39e3eefc66b05701c1d544e7d213e5e2b0c9dd88be4471fb879b367461b47d9",
-      "frames": 1,
+      "frames": 8,
       "native_blocks": 1,
       "native_error_count": 0,
-      "native_text_complete": false
+      "native_text_complete": false,
+      "error_code": "NATIVE_BATCH_SELECTION_LOST"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
@@ -141,7 +142,7 @@
     "native_copy_seconds": 28.002,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 470.375,
+    "elapsed_seconds": 502.204,
     "native_batch_elapsed_seconds": 227.041,
     "native_batch_views": 63,
     "native_batch_messages": 132
@@ -1668,9 +1669,9 @@
     {
       "scan_key": "b39e3eefc66b05701c1d544e7d213e5e2b0c9dd88be4471fb879b367461b47d9",
       "channel": "TIMI Mall",
-      "frames": 1,
+      "frames": 8,
       "captured_at": "2026-12-18T00:17:07.684906"
     }
   ],
-  "latest_native_commit": "8b1b05a90a1934902fd9fd27b0087c8a3d9cff95"
+  "latest_native_commit": "05932bf97167c9190ce1df6b35695a38d3b63830"
 }
