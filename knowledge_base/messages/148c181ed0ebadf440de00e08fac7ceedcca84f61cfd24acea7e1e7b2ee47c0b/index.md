@@ -5295,3 +5295,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/606f1b146840bc870c603e7461a7645c59504793aca346d0eda4bade81330ee5.png)
 [Contexto 8](../../assets/originals/04f118e101a3b773c2040bec044d2dfe1e5b3baec981c32c76564a318f3aeee0.png)
 
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/396ad71c8149a573a15ff590f4aefdbd958667bd6fe9b64e02e3af69621da0f8.png)
+
+```text
+NENA, [2026.12.17 21:31]
+eu também 🥰🥰🥰
+
+abel orlando, [2026.12.17 21:31]
+Tá tudo caro
+
+Machado, [2026.12.17 21:31]
+é mesmo verdade, então vamos agarrar esta oportunidade com todas as nossas forças
+
+Da Silva, [2026.12.17 21:31]
+🤣🤣🤣🤣🏆
+
+Ferr.:, [2026.12.17 21:31]
+Com certeza
+
+Dennis Adones, [2026.12.17 21:31]
+Simm
+
+marinho, [2026.12.17 21:31]
+sim
+
+Ediney007, [2026.12.17 21:31]
+sim
+
+Iuliana Sacara, [2026.12.17 21:31]
+sim
+
+Mariana, [2026.12.17 21:31]
+sim
+
+Nuno Soares, [2026.12.17 21:31]
+sim
+
+Bruno Ferreira, [2026.12.17 21:31]
+sim
+
+Lucília, [2026.12.17 21:31]
+sim
+
+Paulo, [2026.12.17 21:31]
+claro
+
+Daisy, [2026.12.17 21:31]
+Sim, concordo
+
+Maria, [2026.12.17 21:31]
+sim
+
+MORETTO, [2026.12.17 21:31]
+Verdade
+
+Jorgedias, [2026.12.17 21:31]
+sim
+
+abel orlando, [2026.12.17 21:31]
+Sim
+
+costa, [2026.12.17 21:31]
+Sim
+
+Sara Santos, [2026.12.17 21:31]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04f118e101a3b773c2040bec044d2dfe1e5b3baec981c32c76564a318f3aeee0.png)
+[Contexto 2](../../assets/originals/6b4e2118095ecacf68c1333b6ce8caaeaf5941abd7d5fdb4e17aadc0739affd1.png)
+[Contexto 3](../../assets/originals/5a0250c26812e317dec1af13db63c485413d894cd017259e0c3ce3cb54b13653.png)
+[Contexto 4](../../assets/originals/5a51ec9a9945ad88e0cf37bc3444679f6af83f1c36e6233b7ee7efcd290a362a.png)
+[Contexto 5](../../assets/originals/1c48a3e7e807300d37896184b6d0640077faf83da4dc696184ad7e3cf76bc98e.png)
+[Contexto 6](../../assets/originals/a86e6f22265fd6e9554735918607153aa83349938b6e43654e46dd8e175c7759.png)
+[Contexto 7](../../assets/originals/70a992662d27c972863efab7ede6521993b596ac850c52fd198a9643b21e787e.png)
+[Contexto 8](../../assets/originals/396ad71c8149a573a15ff590f4aefdbd958667bd6fe9b64e02e3af69621da0f8.png)
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/45a5e97b7d885aca6ee84f49520cdc754237dc9bbfd15e0fd3a8e5994bee0e73.png)
+
+```text
+Daisy, [2026.12.17 21:31]
+Pois é
+
+Gustavo Gomes, [2026.12.17 21:31]
+por esse motivo é tão difícil ter dinheiro para investir
+
+Lana, [2026.12.17 21:31]
+Verdade
+
+Morais.H, [2026.12.17 21:31]
+não me convidas para a tua piscina ? 😅😂😂
+
+cavalcante, [2026.12.17 21:31]
+Quero churras
+
+Suely Domingues, [2026.12.17 21:31]
+Aqui no Brasil as coisas estão muito caras
+
+Theodore, [2026.12.17 21:31]
+Todos estão a esforçar-se ao máximo, seja por um carro, por uma casa ou pelo amor; no fundo, é tudo para conseguirem viver um pouco mais felizes e mais confortavelmente. Todos concordam?
+
+Tania Martins, [2026.12.17 21:31]
+🤣🤣🤣🤣🤣🤣
+
+NENA, [2026.12.17 21:31]
+eu também 🥰🥰🥰
+
+abel orlando, [2026.12.17 21:31]
+Tá tudo caro
+
+Machado, [2026.12.17 21:31]
+é mesmo verdade, então vamos agarrar esta oportunidade com todas as nossas forças
+
+Da Silva, [2026.12.17 21:31]
+🤣🤣🤣🤣🏆
+
+Ferr.:, [2026.12.17 21:31]
+Com certeza
+
+Dennis Adones, [2026.12.17 21:31]
+Simm
+
+marinho, [2026.12.17 21:31]
+sim
+
+Ediney007, [2026.12.17 21:31]
+sim
+
+Iuliana Sacara, [2026.12.17 21:31]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/396ad71c8149a573a15ff590f4aefdbd958667bd6fe9b64e02e3af69621da0f8.png)
+[Contexto 2](../../assets/originals/28f43a24214c2c0f5ff5fd1a6d9fea5fedba992164aea31a0bbaac2c370b5737.png)
+[Contexto 3](../../assets/originals/5d5c0c73fdd0ddba814f6b306a2336e98f5158f7a9d9449149f9d54a8215867d.png)
+[Contexto 4](../../assets/originals/fbdd429354ec8df2a3deefade1a1c9c3508b79bff470965120d47eb134a06f45.png)
+[Contexto 5](../../assets/originals/72f002ec7bdd45e31dab15dfe384639cf53619dda01165ebd067c92130ab117b.png)
+[Contexto 6](../../assets/originals/566eeb659c4f5589c4d80da47c30a85d13505ffebf7e15cf640d2ce18aa84386.png)
+[Contexto 7](../../assets/originals/c5ae82c53ca90fffa492ef2d7aec9462ecb92ce8ebc0d3511ec81adc19041f63.png)
+[Contexto 8](../../assets/originals/45a5e97b7d885aca6ee84f49520cdc754237dc9bbfd15e0fd3a8e5994bee0e73.png)
+
