@@ -4126,3 +4126,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1df1b45d2112d4b853efa6a8b671e3d96836cdcef42529591ab43bd11842df52.png)
 [Contexto 8](../../assets/originals/2442a4380de19180bd269499219d0cf3c0e8c62e4fae72b0ed7969afb7832f91.png)
 
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/d94b5c2cc8fd48d1c577be34a056422be861f5d6a4102a1e07618f8124752991.png)
+
+```text
+MORETTO, [2026.12.17 21:35]
+Gosto de fazer exercícios como corrida na areia
+
+santos, [2026.12.17 21:35]
+eu era umas ferias
+
+costa, [2026.12.17 21:35]
+Fazer um cruzeiro 🚢
+
+Gabriel, [2026.12.17 21:35]
+Ideias interessantes
+
+Lana, [2026.12.17 21:35]
+🤪🤣🤪🤣
+
+cabeça, [2026.12.17 21:35]
+eu ajuda quem precisa os sem abrigo
+
+Ferr.:, [2026.12.17 21:35]
+[ Foto ]
+
+paulo h, [2026.12.17 21:36]
+[ Foto ]
+
+Theodore, [2026.12.17 21:36]
+Podem falar dos vossos hobbies. Os demasiado excitantes não precisam de ser ditos.
+
+Carlos Brandão, [2026.12.17 21:36]
+😜
+
+Marlon Domingues, [2026.12.17 21:36]
+👏
+
+Ferr.:, [2026.12.17 21:36]
+Artes marciais
+
+Cristiano, [2026.12.17 21:36]
+lol
+
+Denis Cabral, [2026.12.17 21:36]
+2 sonhos modestos, eu tenho:
+assistir uma aurora boreal e 
+nadar, mergulhar e abraçar uma golfinha e uma foquinha
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2442a4380de19180bd269499219d0cf3c0e8c62e4fae72b0ed7969afb7832f91.png)
+[Contexto 2](../../assets/originals/248d2148bfdde6456b3a437d2211bc0d8871b1da48324e5cd95023646771e041.png)
+[Contexto 3](../../assets/originals/6cccf03f6ac2ae58b5ca83a9b4bc894dd40d2dc0347178653b360267fa165614.png)
+[Contexto 4](../../assets/originals/95e6db28ca438f3c8933786f8a4a39db73c5d1fca00083ab2e720c81b6e1abb7.png)
+[Contexto 5](../../assets/originals/8f6fa6d8fa563f47e959c02ea902c693d9ed1dbfde5296d1e8d2ebf56f61c5e4.png)
+[Contexto 6](../../assets/originals/5bc3dcb2e2d8fcc920c314bbb03ed3c828fbd5bf9d8e77bb2076725709fab11e.png)
+[Contexto 7](../../assets/originals/764a20b3381f83aa5e7541386f0c1e419283dfdd4882072c6c1be866524fd2e0.png)
+[Contexto 8](../../assets/originals/d94b5c2cc8fd48d1c577be34a056422be861f5d6a4102a1e07618f8124752991.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/94c4a889d9a53e32743bcfce0a1e48e0af867058cd80a8034538c1145787228f.png)
+
+```text
+Theodore, [2026.12.17 21:35]
+KKK
+
+melo, [2026.12.17 21:35]
+Pular de paraquedas é top demais 😅
+
+Andrea Bispo, [2026.12.17 21:35]
+Eu também tenho o mesmo sonho. 🤔
+
+Gustavo Gomes, [2026.12.17 21:35]
+viajar de motas
+
+Carla, [2026.12.17 21:35]
+Eu ouvir musicas
+
+Lana, [2026.12.17 21:35]
+🤣🤣🤣🤣
+
+Theodore, [2026.12.17 21:35]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.17 21:35]
+Quero um bom dinheiro para ir até a Inglaterra ter um churrasco na sua casa Theodore 😎
+
+Carla, [2026.12.17 21:35]
+Cinema
+
+Ferr.:, [2026.12.17 21:35]
+Kkkkkkk
+
+renato, [2026.12.17 21:35]
+Paraquedas era top
+
+MORETTO, [2026.12.17 21:35]
+Gosto de fazer exercícios como corrida na areia
+
+santos, [2026.12.17 21:35]
+eu era umas ferias
+
+costa, [2026.12.17 21:35]
+Fazer um cruzeiro 🚢
+
+Gabriel, [2026.12.17 21:35]
+Ideias interessantes
+
+Lana, [2026.12.17 21:35]
+🤪🤣🤪🤣
+
+cabeça, [2026.12.17 21:35]
+eu ajuda quem precisa os sem abrigo
+
+Ferr.:, [2026.12.17 21:35]
+[ Foto ]
+
+paulo h, [2026.12.17 21:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9bda7ef1b90dd538359742e0da2a11d814c47e2608d20244ca35ff07d0a04e98.png)
+[Contexto 2](../../assets/originals/448f60ff3c365170b9143a15df042132261a76c6769ff08f0523e948c566a822.png)
+[Contexto 3](../../assets/originals/106b09e7a9aa66c5f342bea6da851501f44f68277151db7159aa9f13c6b4c4dd.png)
+[Contexto 4](../../assets/originals/350b2c52258adb51f389d956571ec5663d673497a064a28885320b4857bc95bc.png)
+[Contexto 5](../../assets/originals/7badc0e6e521f810a06a2983a2cebc6a5a2086d3755ddb99d25a8a69dcbe3032.png)
+[Contexto 6](../../assets/originals/3e71b0e8cfbc933e3e5002f55e86924b4382171448ee61d7afdf4ca0b8275d7f.png)
+[Contexto 7](../../assets/originals/6d70f933da2c1232f001565abbbc14f7e581c41bbc5b8da5b05d83272faa66ab.png)
+[Contexto 8](../../assets/originals/94c4a889d9a53e32743bcfce0a1e48e0af867058cd80a8034538c1145787228f.png)
+
