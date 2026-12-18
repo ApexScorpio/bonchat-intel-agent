@@ -5599,3 +5599,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/38034e2f13ef634c51151d6499def03ba3888800fd2943e68be798b6a5aa9500.png)
 [Contexto 8](../../assets/originals/f476eb1cc2bea205a3a4c173f59543a6bfdf3c9f31054cfb6ebb2d07e56204f9.png)
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/5465437e77a32e70401e6090b457a838eda0101ddbfc95f225ce7f2e582f461a.png)
+
+```text
+Marcia, [2026.12.17 21:16]
+[ Foto ]
+
+Liliana, [2026.12.17 21:16]
+Show me the money
+
+Gustavo Gomes, [2026.12.17 21:16]
+[ Foto ]
+
+Manuel Duarte, [2026.12.17 21:16]
+🤑
+
+Rodrigo Carvalho, [2026.12.17 21:16]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.17 21:16]
+[ Foto ]
+
+Dias, [2026.12.17 21:16]
+😂
+
+Frank, [2026.12.17 21:16]
+meu Deus!!!
+
+onesimo maia, [2026.12.17 21:16]
+hoje já arranjei um novo cliente para ser membro da timi amigos
+
+Salomé, [2026.12.17 21:16]
+💰💰💰💰
+
+seven, [2026.12.17 21:16]
+é feio mostrar o dinheiro
+
+Suely Domingues, [2026.12.17 21:16]
+Boa noite
+
+Anna Sofia, [2026.12.17 21:16]
+meu deus o que?
+
+abel orlando, [2026.12.17 21:16]
+Kkkk
+
+Anna Sofia, [2026.12.17 21:16]
+ksksksksksks
+
+Manuel Duarte, [2026.12.17 21:16]
+🤑🤑🤑🤑🤑
+
+maria quintinhas, [2026.12.17 21:16]
+dinheiro
+
+Theodore, [2026.12.17 21:16]
+Quando esta imagem é aberta, até muda de cor.
+
+Alexandra Salvador, [2026.12.17 21:17]
+não há duvidas que é,  gosto muito do Theodore
+
+Gilberto, [2026.12.17 21:17]
+Feio é não ter dinheiro
+
+Tiago, [2026.12.17 21:17]
+Hj o grupo tá muito animado
+
+Tania Martins, [2026.12.17 21:17]
+🤣
+
+Denis Cabral, [2026.12.17 21:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f476eb1cc2bea205a3a4c173f59543a6bfdf3c9f31054cfb6ebb2d07e56204f9.png)
+[Contexto 2](../../assets/originals/088da2f1413f6900c08175b381deb0a16d16f4a1cb8d52986661cc3da3262954.png)
+[Contexto 3](../../assets/originals/20905e4b33fc2311aca5f194a75c381fa21a5455c07d937d70503d9959df38cc.png)
+[Contexto 4](../../assets/originals/74704c95ae3f72a4e180d8a40be449c9e1b7a14f6690951f01b5ac5e491d8cd4.png)
+[Contexto 5](../../assets/originals/d1d8023b8dcf2f547b1487d1147d0821927e48009c22c63fefcb4e85cbbae8a2.png)
+[Contexto 6](../../assets/originals/42ce9b92c7292be010f78384eef292891a8467b0b38a9c05c3669ba4dc4b701b.png)
+[Contexto 7](../../assets/originals/a71c9e5626535129fb5c36803ea888181854afab1929d7f62346966630a6591f.png)
+[Contexto 8](../../assets/originals/5465437e77a32e70401e6090b457a838eda0101ddbfc95f225ce7f2e582f461a.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/5675fe5187402fece8ce32ff9608125ab3ca899b2a96ee5808a0d893352dfde3.png)
+
+```text
+Ediney007, [2026.12.17 21:15]
+[ Foto ]
+
+Soledade, [2026.12.17 21:15]
+Dinheiro
+
+Guilherme, [2026.12.17 21:16]
+aproveitar as campanhas
+
+Anna Sofia, [2026.12.17 21:16]
+[ Foto ]
+
+Andreia Lima, [2026.12.17 21:16]
+carro era bom 🤔
+
+Guilherme, [2026.12.17 21:16]
+DIHEIRO
+
+MORETTO, [2026.12.17 21:16]
+kkkk
+
+Maria Soares, [2026.12.17 21:16]
+premios anuais
+
+Alex Souza Colombo, [2026.12.17 21:16]
+dinheiro e consequência das nossas atitudes tomadas .
+
+Paula, [2026.12.17 21:16]
+dinheiro
+
+Junior Almeida, [2026.12.17 21:16]
+😅😅😅😅
+
+Micaela.Costa, [2026.12.17 21:16]
+que ia haver prémios de melhor gestor, agentes etc
+
+Maria Esteves, [2026.12.17 21:16]
+o melhor gestor
+
+Theodore, [2026.12.17 21:16]
+[ Foto ]
+
+jhordan, [2026.12.17 21:16]
+[ Foto ]
+
+Marcia, [2026.12.17 21:16]
+[ Foto ]
+
+Liliana, [2026.12.17 21:16]
+Show me the money
+
+Gustavo Gomes, [2026.12.17 21:16]
+[ Foto ]
+
+Manuel Duarte, [2026.12.17 21:16]
+🤑
+
+Rodrigo Carvalho, [2026.12.17 21:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f00547e1f43633ee11c096868ec2f173f1d2d40c9d2f9d6ebe5ed79714743bf.png)
+[Contexto 2](../../assets/originals/3b14fee5a458b0ad96abcb3326930851608f24d0140b606760d7c0b708646df0.png)
+[Contexto 3](../../assets/originals/e52bbf7c26d411f525b3fe75e8452699feb6cf95853e37876e7f89e4df28a7fa.png)
+[Contexto 4](../../assets/originals/37c4fc9dc410d8f49687288086ecdaa9e8092f6308d6d487424a072ba481167a.png)
+[Contexto 5](../../assets/originals/9be233b9db615887b97d67be35c3d065ee36620ee5d91bf829d8b20ea211627b.png)
+[Contexto 6](../../assets/originals/1fbaaacaa56ddc34f2e345cce166d70bc623196f15ebc88888e1f33003200cb0.png)
+[Contexto 7](../../assets/originals/fb5a3ae3a946fdaf130d55cff2a0aeb9ffd587255bea65e3da8394d0a339c667.png)
+[Contexto 8](../../assets/originals/5675fe5187402fece8ce32ff9608125ab3ca899b2a96ee5808a0d893352dfde3.png)
+
