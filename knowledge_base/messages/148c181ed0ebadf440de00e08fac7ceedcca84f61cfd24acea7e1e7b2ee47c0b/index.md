@@ -2239,3 +2239,162 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1f02061ca562b5891ee2d6fcfbb332a583695db9335a1b22b86931a373fc18d3.png)
 [Contexto 8](../../assets/originals/1ffb7fd91c57d1fa67e38f22f76681b41fd218eeebf0797709f2d7634a74cec9.png)
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/3808631fd03b8e7f462ce9efb49200556512e8c355d16b7543487f463ef8ffa1.png)
+
+```text
+Machado, [2026.12.17 21:43]
+obrigada pela reunião e pela partilha
+
+Michele, [2026.12.17 21:43]
+Obrigado pela Reunião
+
+Cristiano, [2026.12.17 21:43]
+obrigado a todos
+
+melo, [2026.12.17 21:43]
+Ótima noite para todos 🤗
+
+Mariana, [2026.12.17 21:43]
+obrigada pela reunião!
+
+Vide, [2026.12.17 21:43]
+obrigado pela  reunião
+
+sandra, [2026.12.17 21:43]
+Obrigado,Theodore
+
+abel orlando, [2026.12.17 21:43]
+Obrigado reunião
+
+santos, [2026.12.17 21:43]
+Obrigado pela reunião
+
+Michele, [2026.12.17 21:43]
+Obrigado
+
+Zuleica, [2026.12.17 21:43]
+0.88
+
+Theodore, [2026.12.17 21:43]
+[ Foto ]
+
+NENA, [2026.12.17 21:43]
+[ Arquivo : Screenshot_2026-12-17-18-42-29-190_com.okinc.okex.gp.jpg ]
+
+seven, [2026.12.17 21:43]
+até amanhã
+
+Aliona, [2026.12.17 21:43]
+Obrigada pela reunião Theodore
+
+NENA, [2026.12.17 21:43]
+[ Arquivo : Screenshot_2026-12-17-18-41-36-476_uni.app.UNI09E60B7.jpg ]
+
+joao pedro, [2026.12.17 21:43]
+obrigado ate amanha
+
+Dayane, [2026.12.17 21:43]
+obrigada
+
+Nuno Soares, [2026.12.17 21:43]
+obrigado pela reunião
+
+Marcia, [2026.12.17 21:43]
+obrigada
+
+Viorica, [2026.12.17 21:43]
+obrigada.um bom discanço
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5ea5ee754db53765f67fb419d9c2e51102e6c2007e3aeac6978c96ea462bc75.png)
+[Contexto 2](../../assets/originals/c1cf042bc1d9a8a5bc914778ad0e47cce5dbe8f908946851c14639eba9a692d4.png)
+[Contexto 3](../../assets/originals/d2eec271e7c5410c7e14d5f80314a28a3e411f1c1ec67478b137f37f014b1ced.png)
+[Contexto 4](../../assets/originals/eee77ae3bdfa3893144ea23c9222a476da9f361d4453e55e21dd084ffb961cb7.png)
+[Contexto 5](../../assets/originals/d453cc4ecbb419ff996a037e4aa47f6e074c80fd69c42b379856a8a265436338.png)
+[Contexto 6](../../assets/originals/f7729d7e0fa688354110addc2aee85899f6cd931125e50d261b9bec206e8c985.png)
+[Contexto 7](../../assets/originals/ee30f9fc82c2274dd4c2d6acf38b5813178823c035eb6624a20f0dac8fc7f861.png)
+[Contexto 8](../../assets/originals/3808631fd03b8e7f462ce9efb49200556512e8c355d16b7543487f463ef8ffa1.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/a3dd0e58ebd32e03b8d9f11fbb49afe29b81e3ef043dc4c89d1ea9e6685882ef.png)
+
+```text
+Tiago, [2026.12.17 21:43]
+[ Foto ]
+
+Elizângela 0linda, [2026.12.17 21:43]
+0.44
+
+Nilza Batista, [2026.12.17 21:43]
+0.21
+
+Luciana Monteiro, [2026.12.17 21:43]
+0.07
+
+Sónia, [2026.12.17 21:43]
+Obrigada,  até amanhã
+
+Samuel, [2026.12.17 21:43]
+Obrigado pela Reunião
+
+Hugo, [2026.12.17 21:43]
+Obrigado
+
+Laura, [2026.12.17 21:43]
+Obrigado pela Reunião
+
+Aliona, [2026.12.17 21:43]
+0.36
+
+Machado, [2026.12.17 21:43]
+obrigada pela reunião e pela partilha
+
+Michele, [2026.12.17 21:43]
+Obrigado pela Reunião
+
+Cristiano, [2026.12.17 21:43]
+obrigado a todos
+
+melo, [2026.12.17 21:43]
+Ótima noite para todos 🤗
+
+Mariana, [2026.12.17 21:43]
+obrigada pela reunião!
+
+Vide, [2026.12.17 21:43]
+obrigado pela  reunião
+
+sandra, [2026.12.17 21:43]
+Obrigado,Theodore
+
+abel orlando, [2026.12.17 21:43]
+Obrigado reunião
+
+santos, [2026.12.17 21:43]
+Obrigado pela reunião
+
+Michele, [2026.12.17 21:43]
+Obrigado
+
+Zuleica, [2026.12.17 21:43]
+0.88
+
+Theodore, [2026.12.17 21:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2bb302969a7a9013ea9c0a20a2c3a628bc476f3cd92fc06b18ee9532139b4c81.png)
+[Contexto 2](../../assets/originals/c25284f22f04c9887fd0df9750e5da2218f25967370c24b62173444e23ca65c5.png)
+[Contexto 3](../../assets/originals/126b1b99c01b79fad3a793bd1262f0a44e0a5ea2c5af13838dd728f6bb231667.png)
+[Contexto 4](../../assets/originals/15d42e4e7a4dcb1b55039bd6d26bfa7b5365fb497781b903ffc6f3cea24d6e56.png)
+[Contexto 5](../../assets/originals/5e725f5cbfdd38dd7b108977d85dd96797de60db9d3fd59cb1837779a74c2ccc.png)
+[Contexto 6](../../assets/originals/49e30ccba4e73e610f2af8d860bfc573c3dbd289964c5f6cf518f8c51cd12c2e.png)
+[Contexto 7](../../assets/originals/0e63b8a6aa7bd7674cf314cbd6887ded91cf2c74f5fed40b89fa206e3a94fb43.png)
+[Contexto 8](../../assets/originals/4e9f28d0a64b7800779c558ec60af3826c15a2c85c3e85236b614ed636c2821d.png)
+[Contexto 9](../../assets/originals/a3dd0e58ebd32e03b8d9f11fbb49afe29b81e3ef043dc4c89d1ea9e6685882ef.png)
+
