@@ -2887,3 +2887,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bc21f891b552c4b50335d88a8a89721b0116f4cc4da89bb02dd344a3a6b0abec.png)
 [Contexto 8](../../assets/originals/b4f225fa1d16fbabbf24ae5e5786195738cbde3081843fc80c6575c2b5241889.png)
 
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/1b016c9558c13c81cf9312fb8d28646a37f95dfd0887a449936c5fb3c3afa735.png)
+
+```text
+Erick, [2026.12.17 21:41]
+0,31
+
+Ligia, [2026.12.17 21:41]
+0.5
+
+YARA VARELA, [2026.12.17 21:41]
+Parabéns
+
+Angela Sousa, [2026.12.17 21:41]
+0.1🫣
+
+Kátia, [2026.12.17 21:41]
+0.86
+
+Anna Sofia, [2026.12.17 21:41]
+[ Foto ]
+
+Amaral, [2026.12.17 21:41]
+Obrigado
+
+Albertino Costa, [2026.12.17 21:41]
+0,1 obrigado
+
+melo, [2026.12.17 21:41]
+0,41
+
+Sara Santos, [2026.12.17 21:41]
+0,05 obrigado Sr.Theodore
+
+Fernanda, [2026.12.17 21:41]
+0,81
+
+Vanessa Cardoso, [2026.12.17 21:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b4f225fa1d16fbabbf24ae5e5786195738cbde3081843fc80c6575c2b5241889.png)
+[Contexto 2](../../assets/originals/67fa608168c447f6f008ec79d9a2ad210dc10399ea5537266de16891429ebb54.png)
+[Contexto 3](../../assets/originals/57b0a0527d6ed5cfe33d5be7135cd89cf1dc9a6af8976d11f49cf57dd28d730f.png)
+[Contexto 4](../../assets/originals/6b36bf13023df5ccb50014c5a8d7eda8d31eaf33926ebe62221fbb0e3a1ef6d6.png)
+[Contexto 5](../../assets/originals/b55eb3c0017ba13f087b05836fb357c6db5a9bf05d8388454a86f90dea9da7c6.png)
+[Contexto 6](../../assets/originals/e73d1f8de5b78bde275e50bb0bfec37eed8f10e06a941174efb0ef7a295cca77.png)
+[Contexto 7](../../assets/originals/2a19164d4b01f3e85d7b13ec537ba626c85a59aedd028d45b8a0e30554c8d787.png)
+[Contexto 8](../../assets/originals/1b016c9558c13c81cf9312fb8d28646a37f95dfd0887a449936c5fb3c3afa735.png)
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/99dfbf58005d04c197a6a55c64c0b961de3a9a8b38a0ef90f0d79160c5dd18ae.png)
+
+```text
+cabeça, [2026.12.17 21:41]
+0,73
+
+soraia, [2026.12.17 21:41]
+0,66
+
+carlos bastos, [2026.12.17 21:41]
+0.98
+
+Anna Sofia, [2026.12.17 21:41]
+0,59
+
+NENA, [2026.12.17 21:41]
+[ Arquivo : Screenshot_2026-12-17-18-41-06-903_uni.app.UNI09E60B7.jpg ]
+
+Amaral, [2026.12.17 21:41]
+0.85
+
+joao pedro, [2026.12.17 21:41]
+[ Foto ]
+
+Erick, [2026.12.17 21:41]
+0,31
+
+Ligia, [2026.12.17 21:41]
+0.5
+
+YARA VARELA, [2026.12.17 21:41]
+Parabéns
+
+Angela Sousa, [2026.12.17 21:41]
+0.1🫣
+
+Kátia, [2026.12.17 21:41]
+0.86
+
+Anna Sofia, [2026.12.17 21:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b016c9558c13c81cf9312fb8d28646a37f95dfd0887a449936c5fb3c3afa735.png)
+[Contexto 2](../../assets/originals/7888fe00da08548bb526ac602b5726e171860b2b8677391adef292eee7d40137.png)
+[Contexto 3](../../assets/originals/67148cdb49c7ff7b2be69fd53ed24ac7a9ee92023a68820e001a46029fa9bd64.png)
+[Contexto 4](../../assets/originals/86cba7b2782e1864669ea11c02dc79e46e079b3db522f64e9fd2e88d42ff2fee.png)
+[Contexto 5](../../assets/originals/44968747630f64f97bdffce1b5e58ea7a08080722aa0546d64f44e10f7193a79.png)
+[Contexto 6](../../assets/originals/c8a40d347ca4319a2c8ac1ff15bdee855c41569a781c49fa20e7822eff7f96f2.png)
+[Contexto 7](../../assets/originals/2093892f9ce6831251e8c7ffa4a2d8da02cd0e1ddfd2eff3511365a2f6acf19b.png)
+[Contexto 8](../../assets/originals/99dfbf58005d04c197a6a55c64c0b961de3a9a8b38a0ef90f0d79160c5dd18ae.png)
+
