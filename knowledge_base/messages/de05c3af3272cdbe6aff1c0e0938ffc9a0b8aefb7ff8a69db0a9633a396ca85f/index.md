@@ -752,3 +752,179 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f212d635035aff3945fb3e4f8a3b786019c81044bb84cb1550d558485eca944c.png)
 [Contexto 8](../../assets/originals/2f6adc746b93423e1491025dc39e520cd058ce39c2db3a639218fd22bc51569d.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/4f419a99decda78121baacedf3e7a215b88e3241c65d3c9132f7d9a95b703040.png)
+
+```text
+Denis Cabral, [2026.12.17 21:42]
+música e dança, viajar, praias com águas quentes, futebol e voley na praia, muita dança e muita música, dicoteca, disco, e claro, muitos destilados com música alta. Malibu, caipirinha, Amarguinha, St. Remy, Amarula, Mojito, enfim, beber e dançar na praia, isso tudo e comendo bastante frutas na praia
+
+cabeça, [2026.12.17 21:42]
+[ Foto ]
+
+Marlon Domingues, [2026.12.17 21:42]
+obrigado Theodore
+
+Iuliana Sacara, [2026.12.17 21:42]
+[ Foto ]
+
+OC, [2026.12.17 21:42]
+097315
+
+Iuliana Sacara, [2026.12.17 21:42]
+tambem tenho 0.88
+
+Ilto, [2026.12.17 21:42]
+0.65
+
+Anibal, [2026.12.17 21:42]
+0,46 thanks
+
+Alexandre Souza - Brasil, [2026.12.17 21:42]
+Obrigado pela Reunião
+
+Alice, [2026.12.17 21:42]
+1 .4
+
+Suely Domingues, [2026.12.17 21:42]
+Obrigado Theodore a reunião foi ótima
+
+Theodore, [2026.12.17 21:42]
+Envia-me por mensagem privada. Podes receber uma recompensa em dinheiro de 30 dólares.
+
+Cleitin, [2026.12.17 21:42]
+Obrigado
+
+Francisca, [2026.12.17 21:43]
+[ Foto ]
+
+Paulo, [2026.12.17 21:43]
+1.01
+
+Novosel, [2026.12.17 21:43]
+0.66 obrigada
+
+jefferson neves, [2026.12.17 21:43]
+Obrigado, Theodore!
+
+roxana montes, [2026.12.17 21:43]
+0.48
+
+Marcia Souza, [2026.12.17 21:43]
+0.03
+
+Tiago, [2026.12.17 21:43]
+[ Foto ]
+
+Elizângela 0linda, [2026.12.17 21:43]
+0.44
+
+Nilza Batista, [2026.12.17 21:43]
+0.21
+
+Luciana Monteiro, [2026.12.17 21:43]
+0.07
+
+Sónia, [2026.12.17 21:43]
+Obrigada,  até amanhã
+
+Samuel, [2026.12.17 21:43]
+Obrigado pela Reunião
+
+Hugo, [2026.12.17 21:43]
+Obrigado
+
+Laura, [2026.12.17 21:43]
+Obrigado pela Reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e9f65122653debacf2ee0b17a779fb5a1bfd89b09297c02ace582e126491dc57.png)
+[Contexto 2](../../assets/originals/4371c18504ad870557f8b8a6664acc2df512ac718ea8f7bc66c8d177fe2547e3.png)
+[Contexto 3](../../assets/originals/42c0c7ee26d381aa9d4d733b0b57ecce68017ba3c53d2dc6958e73193ebc9833.png)
+[Contexto 4](../../assets/originals/7d63593fbcab9578fc36975a14ce1694059578b6b07c1c957b688b4069c08b10.png)
+[Contexto 5](../../assets/originals/957d797069ca6fdb59b7dcf1c7c4a112d6957f4163332356d5dc7c2a95b533a4.png)
+[Contexto 6](../../assets/originals/4689a8fa54bdbf60805332b123ce7fac4b96cde187893bf6459531933178c5f9.png)
+[Contexto 7](../../assets/originals/2d2d1c9d37d88aaf5d8bfdcf7ba391f7a27555b0b00d5244f5e4e78202acc1be.png)
+[Contexto 8](../../assets/originals/4f419a99decda78121baacedf3e7a215b88e3241c65d3c9132f7d9a95b703040.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/991ebd8a8d8d955a396a876cb41210bfc1f65dd100ecba897d3532fa624053c8.png)
+
+```text
+nunes, [2026.12.17 21:42]
+[ Foto ]
+
+Nuno Soares, [2026.12.17 21:42]
+0.03
+
+Theodore, [2026.12.17 21:42]
+👍👍👍
+
+Lana, [2026.12.17 21:42]
+[ Arquivo : IMG_2872.jpg ]
+
+mariana, [2026.12.17 21:42]
+0.71 obrigada 😃
+
+Alice, [2026.12.17 21:42]
+[ Foto ]
+
+Andrea Bispo, [2026.12.17 21:42]
+0.21 obrigado.
+
+barata, [2026.12.17 21:42]
+Obrigada
+
+nunes, [2026.12.17 21:42]
+Obrigado Teodoro
+
+Gustavo Gomes, [2026.12.17 21:42]
+obrigado theodore
+
+MORETTO, [2026.12.17 21:42]
+Valeu Theodore
+
+Brito, [2026.12.17 21:42]
+🙏
+
+Irailde, [2026.12.17 21:42]
+[ Foto ]
+
+kaue, [2026.12.17 21:42]
+Boa noite
+
+Junior Almeida, [2026.12.17 21:42]
+Qual número da sorte mesmo
+
+Junior Almeida, [2026.12.17 21:42]
+88,
+
+santos, [2026.12.17 21:42]
+obrigado Theodore
+
+Denis Cabral, [2026.12.17 21:42]
+música e dança, viajar, praias com águas quentes, futebol e voley na praia, muita dança e muita música, dicoteca, disco, e claro, muitos destilados com música alta. Malibu, caipirinha, Amarguinha, St. Remy, Amarula, Mojito, enfim, beber e dançar na praia, isso tudo e comendo bastante frutas na praia
+
+cabeça, [2026.12.17 21:42]
+[ Foto ]
+
+Marlon Domingues, [2026.12.17 21:42]
+obrigado Theodore
+
+Iuliana Sacara, [2026.12.17 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f419a99decda78121baacedf3e7a215b88e3241c65d3c9132f7d9a95b703040.png)
+[Contexto 2](../../assets/originals/67e9ac2188e5b4ff42c222839a542d8d9690ded92ac349154ae8460efc13f7ee.png)
+[Contexto 3](../../assets/originals/4ff0116dd815ef8ad2315aa3295330963bb05865926fb70dfed8a568e391de38.png)
+[Contexto 4](../../assets/originals/d055f5b4dafda6ed644450c65843e4e09c55df7924e579713249b43942d6949f.png)
+[Contexto 5](../../assets/originals/011498a0ff5c1c6c76c572f12155e4e610089d3e24c0bb82c5e205e146809c1f.png)
+[Contexto 6](../../assets/originals/84140b61846d69a3fb124e8fd47fc41fd0074c203cf6cb0e8ca81e651e01f120.png)
+[Contexto 7](../../assets/originals/1dc5a23ce792d76d6eb3b22848800354e456e485391353b2dd24b48709b997ff.png)
+[Contexto 8](../../assets/originals/991ebd8a8d8d955a396a876cb41210bfc1f65dd100ecba897d3532fa624053c8.png)
+
