@@ -3268,3 +3268,249 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0f8d674f85167eb8adc0534a7785bb56237b16823e2c73714e1a818aa6fd079a.png)
 [Contexto 8](../../assets/originals/2468730d7aaadf9e056dd763cee4e128ab3f6cc51ee924515c38447543830127.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/659495e57b0ac977503266995daa09688279df8aa2b51839a8a197689cc6afcd.png)
+
+```text
+cintia cortes, [2026.12.17 21:26]
+Quero uma casa, n vejo a hora de sair do aluguel, um dinheiro mal pago 🥲
+
+mariana, [2026.12.17 21:26]
+😂
+
+Theodore, [2026.12.17 21:26]
+🙈🙈🙈
+
+Amaral, [2026.12.17 21:26]
+Vamos chegar lá
+
+Letycia, [2026.12.17 21:26]
+boa!!!!!
+
+Guilherme, [2026.12.17 21:26]
+Avião sem asa
+Fogueira sem brasa
+
+Samuel, [2026.12.17 21:26]
+😂😂😂😂
+
+Liliana, [2026.12.17 21:26]
+🤣🤣🤣
+
+barata, [2026.12.17 21:26]
+🙏🙏🥰
+
+Denis Cabral, [2026.12.17 21:26]
+🤑🤑🤑🤑🎉🥳🎉🤑🤑🤑
+
+Cristina, [2026.12.17 21:26]
+😂
+
+Salomé, [2026.12.17 21:27]
+🛥️🛥️🛥️🛥️
+
+Theodore, [2026.12.17 21:27]
+Quanto custa comprar uma casa?
+
+Priscila, [2026.12.17 21:27]
+😂
+
+Ferr.:, [2026.12.17 21:27]
+[ Foto ]
+
+Ana, [2026.12.17 21:27]
+😂😂😂
+
+MORETTO, [2026.12.17 21:27]
+Quero uma namorada tb rsss
+
+Alexandra Salvador, [2026.12.17 21:27]
+andamos a dormir,  temos que por mãos a obra 💪💪💪💪💪 para ver resultados
+
+Salomé, [2026.12.17 21:27]
+😂😂
+
+Rick, [2026.12.17 21:27]
+😂😂😂
+
+Freitas, [2026.12.17 21:27]
+300000
+
+Hugo, [2026.12.17 21:27]
+😂😂
+
+Aliona, [2026.12.17 21:27]
+Eu já 25anos estão alugar apartamento
+
+Tania Martins, [2026.12.17 21:27]
+sou eu assim sem o Theodore 🎵
+
+Laura, [2026.12.17 21:27]
+😂😂😂😂
+
+cabeça, [2026.12.17 21:27]
+eu preciso para um tratamento
+
+Gustavo Gomes, [2026.12.17 21:27]
+300.000
+
+Ilto, [2026.12.17 21:27]
+250 mil euros
+
+Tania Martins, [2026.12.17 21:27]
+🤣🤣🤣🤣
+
+Arsénia Brandão, [2026.12.17 21:27]
+200.000€
+
+Anibal, [2026.12.17 21:27]
+Quanto custa comprar uma casa?
+
+Michele, [2026.12.17 21:27]
+😂😂
+
+Theodore, [2026.12.17 21:27]
+Isto é demasiado difícil.
+
+Jorgedias, [2026.12.17 21:27]
+crescer na Timi e ganhando uma casa😉 ou então pelo menos 10 mil usdts por mês
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2468730d7aaadf9e056dd763cee4e128ab3f6cc51ee924515c38447543830127.png)
+[Contexto 2](../../assets/originals/a96704b417df53fcee380721950d33d0d1f3be8135f25f24e5d1d1b62ba2f04c.png)
+[Contexto 3](../../assets/originals/7770be17c2fae5f75da5f4851e0d9b8d14a80254337a5b9964f75550159ea71c.png)
+[Contexto 4](../../assets/originals/fc20a951f8df467f8321fc15727a60708662de6b1065e916afe7ff5261577d90.png)
+[Contexto 5](../../assets/originals/58d0c0340e791a7a3b0943787e2a01625b3cc91fe10f27f54d39e3d71b1294b2.png)
+[Contexto 6](../../assets/originals/a3a900315c057b062fba04030f050ccfcf7d65d9c77119b9c6ce5e0ad8a9349f.png)
+[Contexto 7](../../assets/originals/a4f11a783fc270f20cbd26280136d5d9bde48d49e25f4919058a6fe8465f2580.png)
+[Contexto 8](../../assets/originals/659495e57b0ac977503266995daa09688279df8aa2b51839a8a197689cc6afcd.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/a1fa00b9a607b269dea5d6a4a8108fc222e36f813ae2fcf70a6dfb9d3c19ea80.png)
+
+```text
+seven, [2026.12.17 21:25]
+gostei
+
+Tiago, [2026.12.17 21:25]
+kkkk
+
+YARA VARELA, [2026.12.17 21:25]
+🤣🤣🤣
+
+Alexandra Salvador, [2026.12.17 21:25]
+Que maravilha 👏👏👏👏👏
+
+Ana Paula, [2026.12.17 21:25]
+aqui no Brasil acho q vou querer o canhão
+
+Sara Santos, [2026.12.17 21:26]
+🤣🤣
+
+FabioPires, [2026.12.17 21:26]
+😂😂😂
+
+Tania Martins, [2026.12.17 21:26]
+🤣🤣🤣🤣🤣
+
+Alexandre Souza - Brasil, [2026.12.17 21:26]
+kk
+
+Claudilene, [2026.12.17 21:26]
+[ Arquivo : FB249CA3-DA27-4393-BD36-6B0FBB115EE9.png ]
+
+Sónia Santos, [2026.12.17 21:26]
+temos que trabalhar bem...
+
+Fonseca, [2026.12.17 21:26]
+sim sem dúvida
+
+Adjaksom, [2026.12.17 21:26]
+Boa noite
+
+Sílvia Diogo, [2026.12.17 21:26]
+😂😂😂😂
+
+Ferr.:, [2026.12.17 21:26]
+Eu sou ( Alcy Ferr.: ), e hoje pedi ao gestor Theodore um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 9 
+Objetivo do desafio: 35 
+Tempo do desafio: até o final do 2026 
+Recompensa do desafio: Aphone 18 Promax 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Alexandre Souza - Brasil, [2026.12.17 21:26]
+😂😂😂😂
+
+Fonseca, [2026.12.17 21:26]
+boa noite
+
+Dennis Adones, [2026.12.17 21:26]
+Kkkkkk
+
+Suely Domingues, [2026.12.17 21:26]
+Meu objetivo é crescer na TIME,e ganhar dinheiro em espécie de vc
+
+Cleitin, [2026.12.17 21:26]
+😂
+
+Adjaksom, [2026.12.17 21:26]
+Boa noite
+
+seven, [2026.12.17 21:26]
+quero uma barra de ouro de 5 quilos
+
+Welington, [2026.12.17 21:26]
+😂😂
+
+Claudilene, [2026.12.17 21:26]
+Kkkkk
+
+alan, [2026.12.17 21:26]
+hahahahahaha
+
+cintia cortes, [2026.12.17 21:26]
+Quero uma casa, n vejo a hora de sair do aluguel, um dinheiro mal pago 🥲
+
+mariana, [2026.12.17 21:26]
+😂
+
+Theodore, [2026.12.17 21:26]
+🙈🙈🙈
+
+Amaral, [2026.12.17 21:26]
+Vamos chegar lá
+
+Letycia, [2026.12.17 21:26]
+boa!!!!!
+
+Guilherme, [2026.12.17 21:26]
+Avião sem asa
+Fogueira sem brasa
+
+Samuel, [2026.12.17 21:26]
+😂😂😂😂
+
+Liliana, [2026.12.17 21:26]
+🤣🤣🤣
+
+barata, [2026.12.17 21:26]
+🙏🙏🥰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/659495e57b0ac977503266995daa09688279df8aa2b51839a8a197689cc6afcd.png)
+[Contexto 2](../../assets/originals/67509b33798fcfb89ffcd7a48bc20682959a8d1fa81652c56b1ce88c48c0b6e1.png)
+[Contexto 3](../../assets/originals/4ff9aa893437b700312b8a88769ca2bab1eaea2aef41946fa9f4c10372e0969b.png)
+[Contexto 4](../../assets/originals/9ec2c81994308b5424da58d31f9c17137c4dfbb3504284d662b6c2ba32c46dc5.png)
+[Contexto 5](../../assets/originals/fc9e23db05344327f604e841ffa101bb37322732a34ca2749b6b1aef88001f53.png)
+[Contexto 6](../../assets/originals/1cddaff72c6bcc2e7d5e09497c7d023915b314f74063497b1468bf89a09cf85e.png)
+[Contexto 7](../../assets/originals/4d31e124f91528ff7cdcc6e79c530ef5397aed8eed0cd772fb82cb7b27597e9d.png)
+[Contexto 8](../../assets/originals/a1fa00b9a607b269dea5d6a4a8108fc222e36f813ae2fcf70a6dfb9d3c19ea80.png)
+
