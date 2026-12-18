@@ -916,3 +916,166 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/4fffdfb0761a5f1d15ac7dbd45de29b7d658d6203bced1b433bb2e942002c432.png)
 [Contexto 2](../../assets/originals/414a4bd4d21e9c0327cc0adf95a854cd807ef1279f7cf3c3de2da7d35936b498.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/ad7be7ad308562f2a8a5fd339cabb38859c9b71ad90ae78297e90690ac545ac4.png)
+
+```text
+Theodore, [2026.12.18 00:39]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+
+Anikk, [2026.12.18 10:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/414a4bd4d21e9c0327cc0adf95a854cd807ef1279f7cf3c3de2da7d35936b498.png)
+[Contexto 2](../../assets/originals/ad7be7ad308562f2a8a5fd339cabb38859c9b71ad90ae78297e90690ac545ac4.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/d924dadb4ad3e814cf34877ea0c060cb3a388420e8d4fc089f07c68c4e8f60d0.png)
+
+```text
+Theodore, [2026.12.18 00:30]
+[ Foto ]
+
+Theodore, [2026.12.18 00:39]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+
+Anikk, [2026.12.18 10:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad7be7ad308562f2a8a5fd339cabb38859c9b71ad90ae78297e90690ac545ac4.png)
+[Contexto 2](../../assets/originals/d924dadb4ad3e814cf34877ea0c060cb3a388420e8d4fc089f07c68c4e8f60d0.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/f1f7a6b4337a87e156ec48380b0468cc615bba2de32914e16229fa09811b0c36.png)
+
+```text
+Theodore, [2026.12.18 00:30]
+[ Foto ]
+
+Theodore, [2026.12.18 00:39]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+
+Anikk, [2026.12.18 10:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d924dadb4ad3e814cf34877ea0c060cb3a388420e8d4fc089f07c68c4e8f60d0.png)
+[Contexto 2](../../assets/originals/f1f7a6b4337a87e156ec48380b0468cc615bba2de32914e16229fa09811b0c36.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/63886cfa4ba9776a447ebb8d14fe8c178791fb6695f17ef3986a55e0ffff5aed.png)
+
+```text
+Theodore, [2026.12.18 00:30]
+[ Foto ]
+
+Theodore, [2026.12.18 00:39]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+
+Anikk, [2026.12.18 10:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f1f7a6b4337a87e156ec48380b0468cc615bba2de32914e16229fa09811b0c36.png)
+[Contexto 2](../../assets/originals/63886cfa4ba9776a447ebb8d14fe8c178791fb6695f17ef3986a55e0ffff5aed.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/a12f79f4036709d763788c5707a186320ff0707ffd3c8de0ee7169357f65b065.png)
+
+```text
+Theodore, [2026.12.18 00:28]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+Theodore, [2026.12.18 00:30]
+[ Foto ]
+
+Theodore, [2026.12.18 00:39]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63886cfa4ba9776a447ebb8d14fe8c178791fb6695f17ef3986a55e0ffff5aed.png)
+[Contexto 2](../../assets/originals/a12f79f4036709d763788c5707a186320ff0707ffd3c8de0ee7169357f65b065.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/73d4067807ec864a28852eb68cc95e4fb8583b04e2dde0844dc211b214963a1d.png)
+
+```text
+Theodore, [2026.12.18 00:28]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+Theodore, [2026.12.18 00:30]
+[ Foto ]
+
+Theodore, [2026.12.18 00:39]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a12f79f4036709d763788c5707a186320ff0707ffd3c8de0ee7169357f65b065.png)
+[Contexto 2](../../assets/originals/73d4067807ec864a28852eb68cc95e4fb8583b04e2dde0844dc211b214963a1d.png)
+

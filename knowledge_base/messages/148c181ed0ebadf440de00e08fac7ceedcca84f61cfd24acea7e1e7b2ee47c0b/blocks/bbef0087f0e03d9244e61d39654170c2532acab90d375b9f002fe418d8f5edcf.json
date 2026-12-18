@@ -1,0 +1,98 @@
+{
+  "raw_text": "Theodore, [2026.12.18 00:30]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.18 00:39]\r\nA TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.\r\n\r\nDesta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.\r\n\r\nOs agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.\r\n\r\nAnikk, [2026.12.18 10:29]\r\n[ Foto ]",
+  "raw_sha256": "5d6d6fcb920072b17f3a04dfedf7c4b19d0bef26c28b04cbcb141f1c620f05bd",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-18",
+      "time": "00:30",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-18",
+      "time": "00:39",
+      "offset": 42
+    },
+    {
+      "author": "Anikk",
+      "date": "2026-12-18",
+      "time": "10:29",
+      "offset": 568
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    598,
+    227
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-18T14:38:33.156286",
+  "clipboard_owner_pid": 57896,
+  "selected_messages": 4,
+  "header_count_matches_selection": false,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 2.182830600067973,
+      "frame_hash": "aae4c62f7bcb59f473ca7dc46ee40047be0896c40bf7c3fa986f10b38fd52d49"
+    },
+    {
+      "count": 4,
+      "retained_before_extension": 3,
+      "wheel_step": 240,
+      "advance_elapsed_seconds": 3.085145100019872,
+      "visible_controls_before": 3,
+      "selected_visible_before": 3,
+      "frame_hash": "9c59a5025a7c162e58ea38021b61326de7101ca8328b9adb7ec324fdc8220598",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.021434099879116,
+  "elapsed_seconds": 9.008987500099465,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "078b53769713404654cb5d6255976cdc304cfb245dce61acb7ccb740927f776c",
+    "after_sha256": "078b53769713404654cb5d6255976cdc304cfb245dce61acb7ccb740927f776c"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "aae4c62f7bcb59f473ca7dc46ee40047be0896c40bf7c3fa986f10b38fd52d49",
+      "original_sha256": "ad7be7ad308562f2a8a5fd339cabb38859c9b71ad90ae78297e90690ac545ac4"
+    },
+    {
+      "frame_hash": "9c59a5025a7c162e58ea38021b61326de7101ca8328b9adb7ec324fdc8220598",
+      "original_sha256": "d924dadb4ad3e814cf34877ea0c060cb3a388420e8d4fc089f07c68c4e8f60d0"
+    }
+  ],
+  "frame_hash": "9c59a5025a7c162e58ea38021b61326de7101ca8328b9adb7ec324fdc8220598",
+  "original_sha256": "d924dadb4ad3e814cf34877ea0c060cb3a388420e8d4fc089f07c68c4e8f60d0",
+  "scan_key": "148c181ed0ebadf440de00e08fac7ceedcca84f61cfd24acea7e1e7b2ee47c0b",
+  "block_id": "bbef0087f0e03d9244e61d39654170c2532acab90d375b9f002fe418d8f5edcf",
+  "context_images": [
+    {
+      "frame_hash": "aae4c62f7bcb59f473ca7dc46ee40047be0896c40bf7c3fa986f10b38fd52d49",
+      "original_sha256": "ad7be7ad308562f2a8a5fd339cabb38859c9b71ad90ae78297e90690ac545ac4",
+      "image": "knowledge_base/assets/originals/ad7be7ad308562f2a8a5fd339cabb38859c9b71ad90ae78297e90690ac545ac4.png"
+    },
+    {
+      "frame_hash": "9c59a5025a7c162e58ea38021b61326de7101ca8328b9adb7ec324fdc8220598",
+      "original_sha256": "d924dadb4ad3e814cf34877ea0c060cb3a388420e8d4fc089f07c68c4e8f60d0",
+      "image": "knowledge_base/assets/originals/d924dadb4ad3e814cf34877ea0c060cb3a388420e8d4fc089f07c68c4e8f60d0.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/d924dadb4ad3e814cf34877ea0c060cb3a388420e8d4fc089f07c68c4e8f60d0.png",
+  "context_image_kind": "conversation_screenshot"
+}
