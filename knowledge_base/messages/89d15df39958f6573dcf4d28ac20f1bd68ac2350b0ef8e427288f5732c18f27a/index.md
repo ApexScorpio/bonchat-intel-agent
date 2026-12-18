@@ -339,3 +339,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3d0718f3f0b1c9fd14faf4ea5c1fc45d26e899ef10651ae26fb945adaa84a8b7.png)
 [Contexto 8](../../assets/originals/de92c9fb3690d7b8f0e01b8f02ed972688b64334a61ec4250e4b2141ddf982b0.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/6357ac12f3aa40e21eda3d3e26eb30fc4ef3ff2077e8c2b16f7ded85d49ead24.png)
+
+```text
+Cristina, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:56]
+🥳🎉🤑🤑🤑👏
+
+Ferr.:, [2026.12.17 21:57]
+Show
+
+Schulthza Gomes, [2026.12.17 21:59]
+Gratidão Theodore
+
+Marcus, [2026.12.17 22:00]
+Muito bom 👏🏽
+
+Dora, [2026.12.17 22:23]
+obrigado
+
+Dora, [2026.12.17 22:23]
+boa noite
+
+Carlos Brandão, [2026.12.17 22:24]
+[ Foto ]
+
+TIMI, [2026.12.17 22:26]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:26]
+📌 📌 📌 Quando escolhes pesquisar a TIMI no ChatGPT, só consegues obter algumas informações;
+quando escolhes a TIMI, o que recebes é um rendimento real.
+
+Alexandra, [2026.12.17 22:40]
+🫶🙏
+
+Sílvia Diogo, [2026.12.17 22:43]
+tem a certeza absoluta disso?
+olhe que me disseram o contrário.
+se fosse esse o caso , quando há reunião o Theodore não fazia a votação para saber quantos parceiros estão na reunião.
+
+jhordan, [2026.12.17 23:00]
+[ Foto ]
+
+jhordan, [2026.12.17 23:00]
+Levantamento concluído com sucesso
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d47f32b57e0b22caaa5997c739f79862b80396ff530eb0038545e3956e1c604f.png)
+[Contexto 2](../../assets/originals/bbed5a978b34cc15d843911a804663e07c893cb5ed7237895c392c1d0fdf24e1.png)
+[Contexto 3](../../assets/originals/78f6131a400088262f44f0dd76ae62e365fd7e9bc6e5002fac7399cb19175288.png)
+[Contexto 4](../../assets/originals/a658c9f5b7c4c651d7169af7b73c06651d4e0c91727a939a951e50f4d183a719.png)
+[Contexto 5](../../assets/originals/13ed66387dc18a12cf7d9a38176e4f1e6a432a33fb9589ebd3c33991f297c727.png)
+[Contexto 6](../../assets/originals/628cfcff95e094241053b9f67b44a267e63ec909425137355e17e4905847e706.png)
+[Contexto 7](../../assets/originals/28508ef786a1e2770a677641616388b4c8f7f897511c682aa477d85ccdea6a08.png)
+[Contexto 8](../../assets/originals/6357ac12f3aa40e21eda3d3e26eb30fc4ef3ff2077e8c2b16f7ded85d49ead24.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/0e888a5fce52c8fab868d9e565501dfd7d19226496df36356ecb7b28113654fa.png)
+
+```text
+maria quintinhas, [2026.12.17 21:47]
+[ Foto ]
+
+Tatss, [2026.12.17 21:47]
+Obrigado!
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+0.88☺️
+
+Denis Cabral, [2026.12.17 21:48]
+[ Foto ]
+
+Theodore, [2026.12.17 21:48]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.17 21:51]
+eu já ganhei 0,01! 😝🤑🤪
+
+Alicia, [2026.12.17 21:51]
+Obrigada Theodore 🥳
+
+Denis Cabral, [2026.12.17 21:52]
+Onde ainda tem ativas estas "paredes"?
+
+Odália, [2026.12.17 21:54]
+Como faz isto
+
+Sara Santos, [2026.12.17 21:54]
+foi uma boa reunião, me ri muito das fotos cheios de dinheiros em euros, reais dólares
+
+Selma Flor., [2026.12.17 21:54]
+A maioria das pessoas que dão saudações é porque pensam que é necessário registar a presença.
+É importante dizer que o fato de estarem em linha é suficiente. O Theodore sabe que estavam logados na reunião. NÃO É NECESSÁRIO SE MANIFESTAR COM SAUDAÇÕES OU RESPONDER PRESENTE.
+😍😍
+
+Sara Santos, [2026.12.17 21:55]
+Uma boa noite a todos
+
+Selma Flor., [2026.12.17 21:55]
+Espero ter ajudado, amigos.
+
+Cristina, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/90a5654c199b0115f9dc862d2d28ccf000266abe44c2b12ee2266812c73c9a3b.png)
+[Contexto 2](../../assets/originals/fcda62bc662cb159a3160b91e182520eaa73923969185b9581868e557065bbfa.png)
+[Contexto 3](../../assets/originals/22e3ec1186b5a52d1d9ba16050b6289872931bce6be55cf0489c199f513ece81.png)
+[Contexto 4](../../assets/originals/330c9a91cfb1db5c1d1fba826ff5e748155f46446cff6de33f3fb3f9a1a05611.png)
+[Contexto 5](../../assets/originals/78ea4b18353f4dd5abc382181982d722a5cf9122ddae0ede06b97d61f5178e7d.png)
+[Contexto 6](../../assets/originals/47641d607252a3c11f89616ad96d3b580b480cf73f652e92130d4287e7866e5e.png)
+[Contexto 7](../../assets/originals/ee03c911051f58f47662e78df4a36b246bf303b98a260787c874bd419d961ff4.png)
+[Contexto 8](../../assets/originals/0e888a5fce52c8fab868d9e565501dfd7d19226496df36356ecb7b28113654fa.png)
+
