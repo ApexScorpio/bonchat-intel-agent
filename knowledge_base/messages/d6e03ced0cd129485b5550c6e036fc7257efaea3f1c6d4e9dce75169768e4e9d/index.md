@@ -5404,3 +5404,198 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/67d12df0737c18d8e54e190a4e933100cb474082bab861dace386c22a9d0d611.png)
 [Contexto 8](../../assets/originals/cb5d0aeba8458fcb073720b2f3d666d78c7774d66bb7213735dbb538577b7e9e.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/5f017897099465e3f1485cf3662ba30eecbe0fc9f0fc421fcd9923abf2c1c01d.png)
+
+```text
+Theodore, [2026.12.17 21:17]
+Tira-o e distribui por todos.
+
+abel orlando, [2026.12.17 21:17]
+IA não vale kkkkk
+
+Pedro, [2026.12.17 21:17]
+😂😂😂😂
+
+rosa, [2026.12.17 21:17]
+mas ta tudo rico
+
+Aliona, [2026.12.17 21:17]
+Ontem O Jonathan disse que que vai aver prêmios pára melhor agente melhor gestor é melhor equipa
+
+Andreia Lima, [2026.12.17 21:18]
+😂
+
+Albertino Costa, [2026.12.17 21:18]
+kikkkkkk
+
+Sara Santos, [2026.12.17 21:18]
+nuito ,muito dinheiro
+
+Rosamila, [2026.12.17 21:18]
+😂
+
+Machado, [2026.12.17 21:18]
+😜
+
+Boy on Fleek, [2026.12.17 21:18]
+Isso é que era doce 😁😁👌🏾
+
+Natalya 🌺, [2026.12.17 21:18]
+[ Foto ]
+
+Alexandra Salvador, [2026.12.17 21:18]
+maravilhoso natal que tinha 😁😁😁😁
+
+Suely Domingues, [2026.12.17 21:18]
+dinheiro
+
+Juvenil, [2026.12.17 21:18]
+estou precisando disso e muito
+
+Denis Cabral, [2026.12.17 21:18]
+Estou reparando minhas férias 🤣🤑🥳
+
+Maria Esteves, [2026.12.17 21:18]
+Claro que sim. É o meu gestor, grata de coração ❤️ por toda a ajuda que me tem dado
+
+Alessandro, [2026.12.17 21:18]
+isso vale?
+
+Denis Cabral, [2026.12.17 21:18]
+PREPARANDO!
+
+luiza, [2026.12.17 21:18]
+manda um pouco pra mim 😝
+
+Anna Sofia, [2026.12.17 21:18]
+[ Foto ]
+
+Fernando, [2026.12.17 21:18]
+Quero uma T7.
+
+Theodore, [2026.12.17 21:18]
+Este é o nosso objetivo. Quero levar-vos a ganhar mais dinheiro.
+
+barata, [2026.12.17 21:18]
+Que nós tem dado🙏🥰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb5d0aeba8458fcb073720b2f3d666d78c7774d66bb7213735dbb538577b7e9e.png)
+[Contexto 2](../../assets/originals/051cfb1fc5916e088580b31de5f7305846db9d609793ab1b493684594b34ff4c.png)
+[Contexto 3](../../assets/originals/45f1fa1e6dcd61aaa7dc3ae5f6442e751364a25a20ba8d12efaefc1cfa37d671.png)
+[Contexto 4](../../assets/originals/26ebae32dd98e953b9915b235afab6e5365bebe9c0d8384f5dcc0cb0388102d1.png)
+[Contexto 5](../../assets/originals/cfccd5e7ba8fb0d5bc4beee5f2850d0facf200cea4b70d97006a7afec263f853.png)
+[Contexto 6](../../assets/originals/f9e499b42bb8767725a398275fd8e64b9dcd12c3068ac1c9531ad72783539f55.png)
+[Contexto 7](../../assets/originals/8eb4e86956d3d141f405eaf1240ca84bc21fd71fc0b0121d163c7f1d813fec25.png)
+[Contexto 8](../../assets/originals/5f017897099465e3f1485cf3662ba30eecbe0fc9f0fc421fcd9923abf2c1c01d.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/f476eb1cc2bea205a3a4c173f59543a6bfdf3c9f31054cfb6ebb2d07e56204f9.png)
+
+```text
+Anna Sofia, [2026.12.17 21:16]
+meu deus o que?
+
+abel orlando, [2026.12.17 21:16]
+Kkkk
+
+Anna Sofia, [2026.12.17 21:16]
+ksksksksksks
+
+Manuel Duarte, [2026.12.17 21:16]
+🤑🤑🤑🤑🤑
+
+maria quintinhas, [2026.12.17 21:16]
+dinheiro
+
+Theodore, [2026.12.17 21:16]
+Quando esta imagem é aberta, até muda de cor.
+
+Alexandra Salvador, [2026.12.17 21:17]
+não há duvidas que é,  gosto muito do Theodore
+
+Gilberto, [2026.12.17 21:17]
+Feio é não ter dinheiro
+
+Tiago, [2026.12.17 21:17]
+Hj o grupo tá muito animado
+
+Tania Martins, [2026.12.17 21:17]
+🤣
+
+Denis Cabral, [2026.12.17 21:17]
+[ Foto ]
+
+Sara Santos, [2026.12.17 21:17]
+dinheiro
+
+cabeça, [2026.12.17 21:17]
+tá tudo rico kkkk
+
+abel orlando, [2026.12.17 21:17]
+Forte
+
+susana, [2026.12.17 21:17]
+😁😅
+
+Gustavo Gomes, [2026.12.17 21:17]
+então sou feio pra kct kkkkk
+
+seven, [2026.12.17 21:17]
+é a tua opinião
+
+Jacyra Sebastião, [2026.12.17 21:17]
+🤣🤣🤣
+Mudaria muito melhor de cor nas nossas mãos
+
+Alexandra Salvador, [2026.12.17 21:17]
+😂😂😂😂😂😂😂😂
+
+MORETTO, [2026.12.17 21:17]
+😱😱😱😱
+
+Liliana, [2026.12.17 21:17]
+🤣🤣🤣
+
+costa, [2026.12.17 21:17]
+Compraria mais 4.   T6
+
+Theodore, [2026.12.17 21:17]
+Tira-o e distribui por todos.
+
+abel orlando, [2026.12.17 21:17]
+IA não vale kkkkk
+
+Pedro, [2026.12.17 21:17]
+😂😂😂😂
+
+rosa, [2026.12.17 21:17]
+mas ta tudo rico
+
+Aliona, [2026.12.17 21:17]
+Ontem O Jonathan disse que que vai aver prêmios pára melhor agente melhor gestor é melhor equipa
+
+Andreia Lima, [2026.12.17 21:18]
+😂
+
+Albertino Costa, [2026.12.17 21:18]
+kikkkkkk
+
+Sara Santos, [2026.12.17 21:18]
+nuito ,muito dinheiro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/76eb0e598cb76c604945d7f546480a62f0c5e7ea74b99bf4c9c0b298833098e2.png)
+[Contexto 2](../../assets/originals/4447a41dd4d56b2fe519dd28d0db8e0c36f8ab906955a31f055b6deadc4d6b2a.png)
+[Contexto 3](../../assets/originals/bfbc2cb6e4cd452cd4ba84d631c9f370b4c6a660e88be806bf916118b723c644.png)
+[Contexto 4](../../assets/originals/40afc2998ac6c8a6c8266e44e7ded51551635b451902551a8deb648068b8878d.png)
+[Contexto 5](../../assets/originals/3ddb9402794feb0b579335c4546efc47e443645b908cb6763962b90b531aa4bd.png)
+[Contexto 6](../../assets/originals/6774eb0e61c46d52a1b1f63da91054d101bfca0a663e4e04652ee41462e059e8.png)
+[Contexto 7](../../assets/originals/38034e2f13ef634c51151d6499def03ba3888800fd2943e68be798b6a5aa9500.png)
+[Contexto 8](../../assets/originals/f476eb1cc2bea205a3a4c173f59543a6bfdf3c9f31054cfb6ebb2d07e56204f9.png)
+
