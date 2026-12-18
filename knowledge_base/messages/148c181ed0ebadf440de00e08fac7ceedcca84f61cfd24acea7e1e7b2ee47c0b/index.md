@@ -3662,3 +3662,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7888427bfa0007b041a8a107a079f4c9c36987da6da0a7cea4c6ba5799870703.png)
 [Contexto 8](../../assets/originals/c38173d7df29fad252157aae23cf13e4a84afcc2c34da66a61ad1587d6db15b3.png)
 
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/cdb71b987f57f7cb098fe9c36f56dc615ed876b28ca0dc59d5d5c5bb137ff184.png)
+
+```text
+Manuel Duarte, [2026.12.17 21:37]
+dar a volta ao mundo numa Timi 🚴
+
+Machado, [2026.12.17 21:38]
+viajar também
+
+Elena Sirbu, [2026.12.17 21:38]
+viajar
+
+cintia cortes, [2026.12.17 21:38]
+Tenho amigo que salta
+
+Preciosa Correia, [2026.12.17 21:38]
+passear na praia ouvir boa música , já não tenho idade para grandes aventuras
+
+cris, [2026.12.17 21:38]
+praia é tudo de bom
+
+Rick, [2026.12.17 21:38]
+fazer tatuagens
+
+Luciana Monteiro, [2026.12.17 21:38]
+viajar muito
+
+Jacyra Sebastião, [2026.12.17 21:38]
+Até parece
+
+Nuno Soares, [2026.12.17 21:38]
+viajar
+
+Ana Mar, [2026.12.17 21:38]
+viajar
+
+maria quintinhas, [2026.12.17 21:38]
+eu gosto de faser compras kkkkkk
+
+carla, [2026.12.17 21:38]
+Ginásio toda a semana
+
+Alis, [2026.12.17 21:38]
+quero levar meus filhos a conhecer a neve
+
+Regina Marcelo, [2026.12.17 21:38]
+viajar
+
+Theodore, [2026.12.17 21:38]
+Considero que o sentido da vida está em explorar constantemente o desconhecido e experimentar coisas novas, descobrindo o prazer da vida na exploração, apreciando o processo nas coisas que amamos e tornando cada dia pleno e com sentido.
+
+Elizângela 0linda, [2026.12.17 21:38]
+fala sobre a time em minha viajem
+
+paulo h, [2026.12.17 21:38]
+Com certeza jovem !
+
+Ferr.:, [2026.12.17 21:38]
+Sim
+
+Adaisa, [2026.12.17 21:38]
+viajar com meu marido para pais inteiro
+
+Ilto, [2026.12.17 21:38]
+aventura conhecendo novos lugares
+
+ina, [2026.12.17 21:38]
+viajar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c38173d7df29fad252157aae23cf13e4a84afcc2c34da66a61ad1587d6db15b3.png)
+[Contexto 2](../../assets/originals/3d2a340d49c07df9fb55e1ceadfe1bdf7330ac5ca03205adcd59a48a4c003de4.png)
+[Contexto 3](../../assets/originals/f97d7c4ed83f7c40ad61a99713382caf5025fdd464b2c6e8fb3665ce63be0e98.png)
+[Contexto 4](../../assets/originals/e42c6e588f6e52ca477948ad17231f3dbae352cc67fa94063c64e10d59c5d989.png)
+[Contexto 5](../../assets/originals/bf0a8357de9e7108ee4e4c055d29a6030da9e800853cecc8a261d534d1e8f64b.png)
+[Contexto 6](../../assets/originals/165204f67ea569089ce8788779efdda6ce9fee1045c905b75fabcab63b32d347.png)
+[Contexto 7](../../assets/originals/85ef4874528cd0c922f4b971f33bca6813acaeef82fe9b1eef0f2740f496dfec.png)
+[Contexto 8](../../assets/originals/cdb71b987f57f7cb098fe9c36f56dc615ed876b28ca0dc59d5d5c5bb137ff184.png)
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/e03b73f2728f9d23ce62d0e52d646c1219ceb18eac88feed44e3103348812d3b.png)
+
+```text
+Minda, [2026.12.17 21:37]
+viajar
+
+Machado, [2026.12.17 21:37]
+gosto de fazer doces
+
+Arlinda, [2026.12.17 21:37]
+cozinhar
+
+Marlon Domingues, [2026.12.17 21:37]
+viajar
+
+Gouveia, [2026.12.17 21:37]
+viajar
+
+cintia cortes, [2026.12.17 21:37]
+[ Foto ]
+
+alan, [2026.12.17 21:37]
+jogar com os amigos
+
+Paulo, [2026.12.17 21:37]
+Gostaria de fazer parapente, asa delta, escalada. rapel. Também gostaria de fazer outros desportos radicais
+
+Manuel Duarte, [2026.12.17 21:37]
+dar a volta ao mundo numa Timi 🚴
+
+Machado, [2026.12.17 21:38]
+viajar também
+
+Elena Sirbu, [2026.12.17 21:38]
+viajar
+
+cintia cortes, [2026.12.17 21:38]
+Tenho amigo que salta
+
+Preciosa Correia, [2026.12.17 21:38]
+passear na praia ouvir boa música , já não tenho idade para grandes aventuras
+
+cris, [2026.12.17 21:38]
+praia é tudo de bom
+
+Rick, [2026.12.17 21:38]
+fazer tatuagens
+
+Luciana Monteiro, [2026.12.17 21:38]
+viajar muito
+
+Jacyra Sebastião, [2026.12.17 21:38]
+Até parece
+
+Nuno Soares, [2026.12.17 21:38]
+viajar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee29155907162c69e6f44ff37d378aaa6e6d6304d1e27cfd7c0e876042ee02d8.png)
+[Contexto 2](../../assets/originals/d081cd6828361505929d28844ef8d46e7f15f38e0b3b0aebd7abab46bced56d1.png)
+[Contexto 3](../../assets/originals/7887ef9451dcccdc0c1ad24bf7dba5ddb9c98ab6c30a1be3c093f8bcfada9983.png)
+[Contexto 4](../../assets/originals/8e4375c0f91784f2d98a5cd7fefa908308186c639c3266703c9b8ca9b360c5df.png)
+[Contexto 5](../../assets/originals/cf28543afd8f9b4907d9f1397b13c901828affe93005f321642b7155ef909245.png)
+[Contexto 6](../../assets/originals/21d048cc84689f25c057c8ed82c0b44a2d8c05e3f3c955f57901a371cd5c4665.png)
+[Contexto 7](../../assets/originals/fb1668479e89fbec97df02849ea2aa20fe334aa9e8b1c4f5534b8689cb87e689.png)
+[Contexto 8](../../assets/originals/e03b73f2728f9d23ce62d0e52d646c1219ceb18eac88feed44e3103348812d3b.png)
+
