@@ -345,3 +345,239 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6e7dc1aba230db5f64d9800320b449ffa03da12138888750087d74e7096b1eb9.png)
 [Contexto 8](../../assets/originals/216689a022585485333d5578de184411b0fcb680607483631eb5d49529580a76.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/877030e3f24218f447e3df06d0af88aa9199cb5f21ebbbe069c277140a17d881.png)
+
+```text
+TIMI, [2026.12.17 17:52]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+svitlana, [2026.12.17 18:10]
+[ Foto ]
+
+Rosamila, [2026.12.17 18:13]
+Eu sou Rosamila e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 33
+Objetivo do desafio:ajudar  L1 e L2
+Tempo do desafio: 15dias
+Recompensa do desafio: 1300usdt
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Neto, [2026.12.17 18:47]
+boa tarde pessoal
+
+Infante, [2026.12.17 19:10]
+Sou o Luis. Hoje pedi ao gestor um desafio de equipa. Acredito que, havendo objetivo e ação, é certo que se consegue.
+
+Número de pessoas na equipa: 3
+Objetivo do desafio: chegar a 5
+Duração do desafio: 3 dias
+Recompensa do desafio: 60 USDT
+
+Espero completar o desafio e receber a recompensa através da minha própria ação, e também espero motivar a equipa a progredir e a crescer juntos.
+
+Afonso, [2026.12.17 20:07]
+boa noite
+
+Fonseca, [2026.12.17 20:21]
+Boa noite
+
+Johnny, [2026.12.17 20:22]
+boa noite
+
+António Gomes, [2026.12.17 20:26]
+[ Foto ]
+
+António Gomes, [2026.12.17 20:26]
+[ Foto ]
+
+maria quintinhas, [2026.12.17 20:26]
+.
+
+CelinaG, [2026.12.17 20:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/216689a022585485333d5578de184411b0fcb680607483631eb5d49529580a76.png)
+[Contexto 2](../../assets/originals/d65f15004703cb7d27a1617ebd578ebbb919c7add87b1d6fa32c33a38b20668f.png)
+[Contexto 3](../../assets/originals/ff09e7955b9ab4dc65beb299315a70ecac2d2a50019decd7f481c6558dbbc092.png)
+[Contexto 4](../../assets/originals/6ec404801315de7571e9d9f760c5142b7729e462d66dc04f9126367d5a86397d.png)
+[Contexto 5](../../assets/originals/34c279d1671d228b62f7294631133042f5661ef2b7bef3f1e4a170eb4415f20c.png)
+[Contexto 6](../../assets/originals/7f003cc6b850da40776100d31ec6f3060d4a72f29ceeba41249fc18bdea1100e.png)
+[Contexto 7](../../assets/originals/ac054e9f8b91dddb6bfafd17d6ee430e0faadbc8a3c24426ac4f963cdbff2d8e.png)
+[Contexto 8](../../assets/originals/877030e3f24218f447e3df06d0af88aa9199cb5f21ebbbe069c277140a17d881.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/cd8e307f0a50be31b0b8e0423520edd39650347e1c21f32802dc13e69ada18bf.png)
+
+```text
+Jean Farias, [2026.12.17 16:20]
+[ Foto ]
+
+Jean Farias, [2026.12.17 16:20]
+Obrigado TIMI, James.
+
+Fortunato, [2026.12.17 16:22]
+[ Foto ]
+
+Fortunato, [2026.12.17 16:22]
+Obrigado TIMI e James pela minha recompensa de comissão do membro L2
+
+Oliver, [2026.12.17 16:58]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano 🏆
+
+Lucas Reis, [2026.12.17 17:33]
+Olá a todos, sou o Lucas.
+
+Hoje consegui ajudar o Thiago, membro da equipa, a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "construção de equipa de elite"! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+
+Alex Novais, [2026.12.17 17:41]
+[ Foto ]
+
+Alicia, [2026.12.17 17:47]
+Eu sou Alicia, e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 11
+Objetivo do desafio: 50 pessoas
+Tempo do desafio: 1 mês 
+Recompensa do desafio: iPhone 18 pro max 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+TIMI, [2026.12.17 17:52]
+[ Vídeo ]
+
+TIMI, [2026.12.17 17:52]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+svitlana, [2026.12.17 18:10]
+[ Foto ]
+
+Rosamila, [2026.12.17 18:13]
+Eu sou Rosamila e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 33
+Objetivo do desafio:ajudar  L1 e L2
+Tempo do desafio: 15dias
+Recompensa do desafio: 1300usdt
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/877030e3f24218f447e3df06d0af88aa9199cb5f21ebbbe069c277140a17d881.png)
+[Contexto 2](../../assets/originals/fc51f9b98c9ab298ad82e988d1ffd4f5d756f15e69433ae5e54983beb8898042.png)
+[Contexto 3](../../assets/originals/9483f90f913a3caec29d576cc942e60abc889ed31fe3fad7ec401ae85ba0b560.png)
+[Contexto 4](../../assets/originals/cd38e8e2e84122c443397aed189281a0e8efc500ed5ee70e2fa128ab58c1049c.png)
+[Contexto 5](../../assets/originals/61cb2c4210ec6a71363b12490e186abd4d25c1ac219c13cc19256e4e836d0b7c.png)
+[Contexto 6](../../assets/originals/275b337b4e4e1880ac0f018569bc1039e4475d58a026b1bc0e5dddcb55b45ffc.png)
+[Contexto 7](../../assets/originals/50f6135d66c25f6f7ac33113d7b20e43424a1bddbcdd5f62266b58826e9967b1.png)
+[Contexto 8](../../assets/originals/cd8e307f0a50be31b0b8e0423520edd39650347e1c21f32802dc13e69ada18bf.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/78bb71c28593d25928879662acf39c154079df765d9f80b0edbd64c9f67efe32.png)
+
+```text
+TIMI, [2026.12.17 15:52]
+[ Foto ]
+
+TIMI, [2026.12.17 15:52]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Costa, [2026.12.17 15:53]
+Olá a todos! 👋😊
+Sou o Ibrain 🎉 Hoje recrutei com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de entrada do novo membro: 1300 USDT (T4)
+💵 Bónus de comissão de convite obtido desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+Total acumulado: 292,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação que me têm dado 🙏❤️
+
+Bethy Rika, [2026.12.17 16:04]
+Olá a todos! Sou a Beth.
+
+Hoje, consegui ajudar o meu colega de equipa Graziela a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Alessandro, [2026.12.17 16:05]
+[ Foto ]
+
+Alessandro, [2026.12.17 16:05]
+mais um levantamento com sucesso
+
+Jean Farias, [2026.12.17 16:20]
+[ Foto ]
+
+Jean Farias, [2026.12.17 16:20]
+Obrigado TIMI, James.
+
+Fortunato, [2026.12.17 16:22]
+[ Foto ]
+
+Fortunato, [2026.12.17 16:22]
+Obrigado TIMI e James pela minha recompensa de comissão do membro L2
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/148a37369a6ccec7d15ca77c0c7e1f840274981ab992edd61c545bb5c9064ac6.png)
+[Contexto 2](../../assets/originals/3d24694a5211b03bad06780cc0da93a49e0f270eeb9e45ef84e90c7216d9ca94.png)
+[Contexto 3](../../assets/originals/8d031e7c47ec7160a765477ee575c8bead1357bda5b7f2c03ab3ef8ebfe2bb26.png)
+[Contexto 4](../../assets/originals/245e36c2e56600fa4a38ca3eef563f720f98b14c260f5b19e1c02559072e9059.png)
+[Contexto 5](../../assets/originals/6d5950e8e450245c0acc5b7a3e02835f4b954792457f6b6649aff3446292d9af.png)
+[Contexto 6](../../assets/originals/2f3a6a37c8335c45bcdd24578f3d838016fc8fa54367a07f02ad174fa5bf73e6.png)
+[Contexto 7](../../assets/originals/feda95e0831600c39c8d252a81514a4d8c0b7e00dc6cde6c37c4186673f2eba7.png)
+[Contexto 8](../../assets/originals/78bb71c28593d25928879662acf39c154079df765d9f80b0edbd64c9f67efe32.png)
+
