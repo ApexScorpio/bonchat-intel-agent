@@ -4988,3 +4988,176 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6fbb7bf5f0ab304f9c03b1706993e348cf76a22ef799e9945f1a85e2db1c0044.png)
 [Contexto 8](../../assets/originals/48d2818e4b8651a23ca94259eee1d3ee183830e6f6c777727a317c03a249373c.png)
 
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/b50fcc6b7997ba90c8cef9af19d4676a69fe778d44d6e8e803d664832fc21377.png)
+
+```text
+Marlon Domingues, [2026.12.17 21:31]
+sim
+
+Alicia, [2026.12.17 21:31]
+Claro
+
+santos, [2026.12.17 21:31]
+sim
+
+sandra, [2026.12.17 21:31]
+Sim
+
+Rick, [2026.12.17 21:32]
+sim
+
+Luísa Montenegro, [2026.12.17 21:32]
+sim
+
+Tiago, [2026.12.17 21:32]
+Sim
+
+michele, [2026.12.17 21:32]
+sim
+
+cris, [2026.12.17 21:32]
+queria reconhecer meu diploma de mestre em educação no Brasil
+
+Juvenil, [2026.12.17 21:32]
+sim
+
+Suely Domingues, [2026.12.17 21:32]
+com certeza
+
+Albertino Costa, [2026.12.17 21:32]
+sim
+
+Cleitin, [2026.12.17 21:32]
+sim
+
+Dulce, [2026.12.17 21:32]
+Sempre
+
+Ricardo, [2026.12.17 21:32]
+Sim
+
+Alessandro, [2026.12.17 21:32]
+sim
+
+Natalya 🌺, [2026.12.17 21:32]
+sim
+
+Alis, [2026.12.17 21:32]
+queremos vir melhor
+
+Samuel, [2026.12.17 21:32]
+sim
+
+kaue, [2026.12.17 21:32]
+Sim
+
+Marcos, [2026.12.17 21:32]
+sim
+
+Amaral, [2026.12.17 21:32]
+Pois
+
+Welington, [2026.12.17 21:32]
+sim
+
+Luciana Monteiro, [2026.12.17 21:32]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48d2818e4b8651a23ca94259eee1d3ee183830e6f6c777727a317c03a249373c.png)
+[Contexto 2](../../assets/originals/b3488d6be6cca6d396a50c89f9751c54b4dcfd18d2e00bca845dd975ebaa45ce.png)
+[Contexto 3](../../assets/originals/48ba2de80dc3b0f5552a4e4917b0a931ef0f25c31e87a72fda4d9d2e18be3cc4.png)
+[Contexto 4](../../assets/originals/5370179e0f5da4deb029ee5d27df0b59e6b7aff47fd032d51f61e35fb554f99e.png)
+[Contexto 5](../../assets/originals/379821ae0d9a1bdfdc6e0ce0c8724a0531b83d962a73a9d310758cdc805edb99.png)
+[Contexto 6](../../assets/originals/919b8c62e3b19c62916be3ba02f4c0ba0dec058134d538e1074776cf7f8dc288.png)
+[Contexto 7](../../assets/originals/4cbb310a0373a40f1f9b80931da5f129fbb0de1af3996fb3b5550baee8c8d276.png)
+[Contexto 8](../../assets/originals/b50fcc6b7997ba90c8cef9af19d4676a69fe778d44d6e8e803d664832fc21377.png)
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/5df6c3b9f07f44752b8ffce223b15a0705912c0e67262f2f2a0f14fc1996108c.png)
+
+```text
+Rodrigo Carvalho, [2026.12.17 21:31]
+Concordo
+
+Angela Sousa, [2026.12.17 21:31]
+Simmm
+
+Suely Domingues, [2026.12.17 21:31]
+sim
+
+Marta Domingos, [2026.12.17 21:31]
+sim
+
+jhordan, [2026.12.17 21:31]
+Sim
+
+Rutinha, [2026.12.17 21:31]
+sim
+
+YARA VARELA, [2026.12.17 21:31]
+sim
+
+Freitas, [2026.12.17 21:31]
+s
+
+Alexandra Salvador, [2026.12.17 21:31]
+concordo plenamente
+
+alan, [2026.12.17 21:31]
+sim
+
+Irailde, [2026.12.17 21:31]
+sim
+
+Tania Martins, [2026.12.17 21:31]
+sim
+
+Marlon Domingues, [2026.12.17 21:31]
+sim
+
+Alicia, [2026.12.17 21:31]
+Claro
+
+santos, [2026.12.17 21:31]
+sim
+
+sandra, [2026.12.17 21:31]
+Sim
+
+Rick, [2026.12.17 21:32]
+sim
+
+Luísa Montenegro, [2026.12.17 21:32]
+sim
+
+Tiago, [2026.12.17 21:32]
+Sim
+
+michele, [2026.12.17 21:32]
+sim
+
+cris, [2026.12.17 21:32]
+queria reconhecer meu diploma de mestre em educação no Brasil
+
+Juvenil, [2026.12.17 21:32]
+sim
+
+Suely Domingues, [2026.12.17 21:32]
+com certeza
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b50fcc6b7997ba90c8cef9af19d4676a69fe778d44d6e8e803d664832fc21377.png)
+[Contexto 2](../../assets/originals/7107cc28f3ffa84d4d3247e0d51b289db7a0a468166a465ca380909e91e8d78e.png)
+[Contexto 3](../../assets/originals/08695199fcf2a71cd86241492a9437252aa9e298d5d81e6659a177b92e6f9e52.png)
+[Contexto 4](../../assets/originals/1ecb7af6d73c339dc24b8efd8d54cac9db03bf0daec50051ba2864e7281caabb.png)
+[Contexto 5](../../assets/originals/120e393b025d0f4b39900a4b93a9ecfb877acef51db3f048ffa154fe226b6b00.png)
+[Contexto 6](../../assets/originals/8c1f8c90d1e6ba60d7e5f3545be70d6e0f2c2f01c20a7566edd43ec5d2e991ab.png)
+[Contexto 7](../../assets/originals/e29eb87ddb32a600d0b94b867938ec27d1fd73c36e6f1c949c4dab3410724f77.png)
+[Contexto 8](../../assets/originals/5df6c3b9f07f44752b8ffce223b15a0705912c0e67262f2f2a0f14fc1996108c.png)
+
