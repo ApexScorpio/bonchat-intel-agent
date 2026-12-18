@@ -3449,3 +3449,261 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/05ab10cd3aa627d20567973c442c6e60606b9130e327b2b3fdb6266a2d8ffead.png)
 [Contexto 8](../../assets/originals/9bf601064c345b1e1f980c02e302159bb948e65941452673b13b1ca5b6bf02bb.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/20b68f19cdd43f3c3cd641b6a68a9836184a42fa2d376f56cde07f83ef3a3f25.png)
+
+```text
+Gabriel, [2026.12.17 17:59]
+Antes também ouvi dizer que pode ajudar o comerciante a completar as informações no Google Maps isso é verdade
+
+Eduardo Cristovao, [2026.12.17 18:01]
+Sou o Eduardo. Hoje pedi ao gestor um desafio de equipa. Acredito que, havendo objetivo e ação, é certo que se consegue.
+
+Número de pessoas na equipa: 36
+Objetivo do desafio: 250
+Duração do desafio: 1 mês
+Recompensa do desafio: um carro de 20 000 euros
+
+Espero completar o desafio e receber a recompensa através da minha própria ação, e também espero motivar a equipa a progredir e a crescer juntos.
+
+Fonseca, [2026.12.17 18:01]
+Olá a todos! Sou a Atassizo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior Elite SS!
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa Elite SS.
+
+💰 Valor total das recompensas: 1795 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Raul Carvalho, [2026.12.17 18:02]
+Sim após obter o consentimento do comerciante é possível ajudar a completar o endereço da loja e as informações relevantes para facilitar que os clientes encontrem
+
+Raul Carvalho, [2026.12.17 18:03]
+[ Vídeo ]
+
+Raul Carvalho, [2026.12.17 18:03]
+[ Vídeo ]
+
+Raul Carvalho, [2026.12.17 18:03]
+[ Vídeo ]
+
+Silvestre Bettencourt Huerta, [2026.12.17 18:05]
+Para algumas lojas pequenas isso também é muito prático os clientes conseguem encontrar a loja com mais facilidade
+
+JÚLIO TIMI, [2026.12.17 18:06]
+@Alexey, obrigado por todo o apoio e por acreditar em mim!!
+Agradecido pelo recebimento do USDT pelo trabalho dos dias em que me empenhei
+
+gege, [2026.12.17 18:06]
+Boa tarde quem tem o link desse grupo aí para me mandar
+
+gege, [2026.12.17 18:06]
+Pfv
+
+fernando mota, [2026.12.17 18:07]
+Quero agradecer ao Diogo y ao sr. João pelo apoio por conseguir o meu primeiro objetivo en 3 días de timi ja tenho o meu primeiro sócio y agradecido ao james por esta iniciativa . Obrigado a todos
+
+Deopebela, [2026.12.17 18:07]
+boa noite
+
+fernando mota, [2026.12.17 18:07]
+[ Foto ]
+
+José, [2026.12.17 18:07]
+Mais levantamento que chegou à minha conta 😎
+
+José, [2026.12.17 18:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9bf601064c345b1e1f980c02e302159bb948e65941452673b13b1ca5b6bf02bb.png)
+[Contexto 2](../../assets/originals/9fb3af7c853bf0c3dc6510108850a920025aa9b9c8e3885b9cb8e45e3c7da39d.png)
+[Contexto 3](../../assets/originals/54eb5a924b0a57c901f2c9278a02fb5e8d43f9865e0824cb7a6d0b509715d9c9.png)
+[Contexto 4](../../assets/originals/8b04da1f0e041dd4711d4d64d7e8709012f53b490cdb6b854e360800d8c6a456.png)
+[Contexto 5](../../assets/originals/22a3bc871136a88d770ce94af095cdfb5c63769d6e82132369cfbde455034cf5.png)
+[Contexto 6](../../assets/originals/33027cc0bae10bc353d6628d940c894c352c09d7007260e15fde4876d0d78d3b.png)
+[Contexto 7](../../assets/originals/3d603a4e39a8f98dad51c5230672fc28d619211da0cbdc3997299b678798dbf0.png)
+[Contexto 8](../../assets/originals/20b68f19cdd43f3c3cd641b6a68a9836184a42fa2d376f56cde07f83ef3a3f25.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/90b046fa745c71783ff59c193fa5cfa010f133957bef69bc28e1b3658c78b2ce.png)
+
+```text
+Tiago, [2026.12.17 17:50]
+[ Foto ]
+
+Gabriel, [2026.12.17 17:51]
+Então depois que o comerciante entra na cooperação que tipo de apoio prático ele pode receber
+
+Fonseca, [2026.12.17 17:51]
+Olá a todos! 👋😊
+Sou o Atassizo 🎉 Hoje recrutei com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Bónus de comissão de convite obtido desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação que me têm dado 🙏❤️
+
+EstrelaAnibal, [2026.12.17 17:51]
+Olá meu nome é Aníbal e venho partilhar com vocês mais um levantamento bem sucedido e dizer que já está na minha conta obrigado ao Alexey à TIMI e ao meu convidador
+
+EstrelaAnibal, [2026.12.17 17:51]
+[ Foto ]
+
+Tiago, [2026.12.17 17:52]
+Olá a todos, sou o Tiag. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.17 17:52]
+[ Vídeo ]
+
+TIMI, [2026.12.17 17:52]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+Raul Carvalho, [2026.12.17 17:54]
+De acordo com a política divulgada anteriormente os donos de comerciantes que atendem aos requisitos podem receber um dispositivo T2 e dois meses de renda
+
+Silvestre Bettencourt Huerta, [2026.12.17 17:56]
+Além disso há também apoio na divulgação que também pode ajudar o comerciante a aumentar as chances de ser descoberto por clientes locais
+
+Gabriel, [2026.12.17 17:59]
+Antes também ouvi dizer que pode ajudar o comerciante a completar as informações no Google Maps isso é verdade
+
+Eduardo Cristovao, [2026.12.17 18:01]
+Sou o Eduardo. Hoje pedi ao gestor um desafio de equipa. Acredito que, havendo objetivo e ação, é certo que se consegue.
+
+Número de pessoas na equipa: 36
+Objetivo do desafio: 250
+Duração do desafio: 1 mês
+Recompensa do desafio: um carro de 20 000 euros
+
+Espero completar o desafio e receber a recompensa através da minha própria ação, e também espero motivar a equipa a progredir e a crescer juntos.
+
+Fonseca, [2026.12.17 18:01]
+Olá a todos! Sou a Atassizo.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior Elite SS!
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior Elite SS.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa Elite SS.
+
+💰 Valor total das recompensas: 1795 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/20b68f19cdd43f3c3cd641b6a68a9836184a42fa2d376f56cde07f83ef3a3f25.png)
+[Contexto 2](../../assets/originals/758ed7ecaadb73465bd360cd10a3000524c2b022a1d3e5bc5479ab4bb4ca9c82.png)
+[Contexto 3](../../assets/originals/e83bae6bff7a4ea6e12f21655ba7ce1f4619258e88e364f148bfdd05609b2c13.png)
+[Contexto 4](../../assets/originals/dc2afa765c092150af7b87f1cf91c7f2d705c8c8494a938158a1b420ca628528.png)
+[Contexto 5](../../assets/originals/065b7ca11363f180e745b2a71627792f3830f280272361371f24b1dc8096d483.png)
+[Contexto 6](../../assets/originals/2b71731d9669e4e55c90852fc52ee5116bdc6f94e0a1d885bf723671cd0eed87.png)
+[Contexto 7](../../assets/originals/939f352bbdcae6347cd79de5006b1691cd2c3870deadbe0655c00742b132d0fa.png)
+[Contexto 8](../../assets/originals/90b046fa745c71783ff59c193fa5cfa010f133957bef69bc28e1b3658c78b2ce.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/3a5c507b37579759a69465593e954d484b0b16de027c4ae0729d91c335deaaaf.png)
+
+```text
+Raul Carvalho, [2026.12.17 17:46]
+Primeiro organize as informações básicas do comerciante depois entre em contato com o gerente para confirmar as condições de solicitação e o processo de cooperação
+
+Alicia, [2026.12.17 17:46]
+Eu sou Alicia, e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 11
+Objetivo do desafio: 50 pessoas
+Tempo do desafio: 1 mês 
+Recompensa do desafio: iPhone 18 pro max 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Cardoso, [2026.12.17 17:48]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Silvestre Bettencourt Huerta, [2026.12.17 17:48]
+Certo com ambas as partes dispostas e as condições de cooperação também dentro dos requisitos só assim os próximos passos podem avançar sem problemas
+
+Sandra Pina, [2026.12.17 17:49]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.17 17:49]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 17:49]
+🎉🎉🎉Parabéns ao Adriano, que recrutou 3 pessoas e solicitou metade da recompensa SS Elite por formação de equipa, no valor de 500 USDT.
+Ao atingir 5 pessoas na equipa, pode continuar a receber mais 500 USDT de recompensa Elite por formação de equipa.
+
+Sandra Pina, [2026.12.17 17:49]
+Recebi ontem a noite a recompeença do sorteio de 5 usdt da roleta da sorte obrigado TIMI  E Gestor Theodore
+
+Reginaldo Junior, [2026.12.17 17:50]
+parabéns Adriano!
+
+Tiago, [2026.12.17 17:50]
+[ Foto ]
+
+Tiago, [2026.12.17 17:50]
+[ Foto ]
+
+Gabriel, [2026.12.17 17:51]
+Então depois que o comerciante entra na cooperação que tipo de apoio prático ele pode receber
+
+Fonseca, [2026.12.17 17:51]
+Olá a todos! 👋😊
+Sou o Atassizo 🎉 Hoje recrutei com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Bónus de comissão de convite obtido desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação que me têm dado 🙏❤️
+
+EstrelaAnibal, [2026.12.17 17:51]
+Olá meu nome é Aníbal e venho partilhar com vocês mais um levantamento bem sucedido e dizer que já está na minha conta obrigado ao Alexey à TIMI e ao meu convidador
+
+EstrelaAnibal, [2026.12.17 17:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/90b046fa745c71783ff59c193fa5cfa010f133957bef69bc28e1b3658c78b2ce.png)
+[Contexto 2](../../assets/originals/f0992e24537a6c9fe439633b4185922c7593504b837f8262f2043b9def6d33bf.png)
+[Contexto 3](../../assets/originals/4de334a23188a6089ad0e15421787b795e0eee17408e7e8247b0bcbdcf6bed8b.png)
+[Contexto 4](../../assets/originals/2bc6dd6c350cf1de8b70ede0f63737c4c3c4f755f71fbe69fbc46de52b256ca7.png)
+[Contexto 5](../../assets/originals/ae8c374f183a212d5ff0829652e0a87a8dbe6936b2c6ae490638a1bf6394afe2.png)
+[Contexto 6](../../assets/originals/8eff71d32f6037ec2ecdf5ea28bc7c9dd3c3aacda1edf7ea2cea4e26177202b0.png)
+[Contexto 7](../../assets/originals/e39c7f16033c9906d9d0aff5f1be516116aab8a783f583c0afc19a8935258648.png)
+[Contexto 8](../../assets/originals/3a5c507b37579759a69465593e954d484b0b16de027c4ae0729d91c335deaaaf.png)
+
