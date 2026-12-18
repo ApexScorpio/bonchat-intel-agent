@@ -9821,3 +9821,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/90be797ac69df112f99e59bbac62ef830c4803911f1732579ce331a031b568df.png)
 [Contexto 8](../../assets/originals/028b336c025bac7b21183f047b971f0a4af25a0ade944671ac862edd776c1dfd.png)
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/25f3714d85a13511267b296e718b67dbf1bef25a47075aff9152bc60a66dfaad.png)
+
+```text
+César Pereira, [2026.12.17 13:14]
+obrigado James
+
+Aurea, [2026.12.17 13:14]
+Que continue a ter sabedoria, força e sucesso na liderança.
+
+Rosi Soares, [2026.12.17 13:14]
+obrigado pela paciência e atenção James Vicky és um excelente gestor.❤️
+
+Julita, [2026.12.17 13:14]
+Deus te abençoe alexey
+
+MARLENE, [2026.12.17 13:14]
+Brigada Theodore!
+
+Semedo, [2026.12.17 13:14]
+[ Foto ]
+
+TIMI, [2026.12.17 13:14]
+[ Foto ]
+
+RICKI PIRI, [2026.12.17 13:14]
+[ Arquivo : IMG-20261216-WA0331.jpg ]
+
+marinho, [2026.12.17 13:14]
+obrigado Teodoro por todo o apoio
+
+Semedo, [2026.12.17 13:14]
+Alexey é o melhor gestor do ano.
+
+Maria Helena, [2026.12.17 13:14]
+obrigada ao james
+
+Almeida, [2026.12.17 13:14]
+james o melhor obrigado
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Tavares, [2026.12.17 13:14]
+Fortemente agradecido ao gestor Theodore! esteve sempre a apoiar me nas melhores e piores situações 🙏🙏🙏
+
+Tiago, [2026.12.17 13:14]
+obrigado pela as promoções de natal
+
+ismael, [2026.12.17 13:14]
+meu gestor Alexey é muito esforçado,  merece ganhar o prêmio de melhor gestor
+
+Fábio Dias, [2026.12.17 13:14]
+Obrigado Theodore por toda ajuda.
+
+Marthania, [2026.12.17 13:14]
+Estou a torcer pelo meu gestor Alexey para conquistar o prémio
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Levi, [2026.12.17 13:14]
+Obrigado Alexey, meu malvado favorito!!
+
+Yanca Miguel, [2026.12.17 13:14]
+Obrigada Theodore! Você é o mais mais!
+
+Anabela Pires, [2026.12.17 13:14]
+Obrigado, Theodore, por todo o apoio, pela paciência, pelos ensinamentos e pela confiança que tem depositado em mim. Valorizo muito tudo o que tenho aprendido consigo e continuarei a esforçar-me para evoluir e alcançar melhores resultados.
+
+Ncono, [2026.12.17 13:14]
+Apoiamos o gestor Theodore para conquistar o prémio de Melhor Gestor do Ano. Eu acredito meu gestor Theodore vai conseguir.
+
+Mário, [2026.12.17 13:14]
+obrigado Theodoro por tudo
+
+Marilda, [2026.12.17 13:14]
+Gratidão  a vc James por me fazer tentar se melhor de que sou.
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+IA, [2026.12.17 13:14]
+Obrigada James por mudar a minha vida para melhor
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Maria, [2026.12.17 13:14]
+agradeço ao meu gestor James pela atenção! muito grato
+
+Carol, [2026.12.17 13:14]
+Olá, Theodore! Queria só agradecer-te pelo apoio constante, pelas respostas sempre tão rápidas e pela dedicação com que acompanhas tudo. Obrigada também pela paciência e calma comigo — confesso que às vezes sinto que estou prestes a rebentar com tanta coisa e fico mesmo grata por me ouvires e ajudares.
+
+Cortez, [2026.12.17 13:14]
+Obrigado James por todo o apoio que tens dado à nossa grande equipa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/028b336c025bac7b21183f047b971f0a4af25a0ade944671ac862edd776c1dfd.png)
+[Contexto 2](../../assets/originals/0ff1d2f40272fd87dc4c7dda095fcc17fd6cb8ab83f83787f79f80fdb9c35241.png)
+[Contexto 3](../../assets/originals/02b5b0adfb6acc71a305a754b7583e32234e97852788a3eed10f29d7ee20eb3d.png)
+[Contexto 4](../../assets/originals/b61938306ec17cc7791365693da8bc9e5606e60288947e7ef378bfb3f5b95c04.png)
+[Contexto 5](../../assets/originals/afa385a26c52c9a01f5a2a753ec768382c32b957514f6442dd92a1847993fb01.png)
+[Contexto 6](../../assets/originals/d93d0cede5f3cd4a5ced75b1dd6f9ad921ac798d59761e55b47b8ec994aca3f0.png)
+[Contexto 7](../../assets/originals/032bc5c9bfc96ffbe4441a61e3a46522f35e19dc5e53e485ca8bc18c3dd6cae6.png)
+[Contexto 8](../../assets/originals/25f3714d85a13511267b296e718b67dbf1bef25a47075aff9152bc60a66dfaad.png)
+
