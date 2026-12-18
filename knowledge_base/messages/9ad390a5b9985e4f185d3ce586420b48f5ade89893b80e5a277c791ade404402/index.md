@@ -4709,3 +4709,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2940c03bf4beafa87ae9fa70ece93751124be5e3b4a0f425f8c1a5ed889da41b.png)
 [Contexto 8](../../assets/originals/4c56036befdc4b01b6dd3dd515404b6ae0b6f571c3f20762f34bac12915008dc.png)
 
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/cee1873906faeb95e32a01fce71e8e402ccf9639bcc325ff965111f56fd53b26.png)
+
+```text
+Anabela Pires, [2026.12.17 16:20]
+1.09 obrigada
+
+silva, [2026.12.17 16:20]
+0,98 obrigado
+
+Sabrina Oliveira, [2026.12.17 16:20]
+[ Foto ]
+
+mariocosta, [2026.12.17 16:20]
+[ Foto ]
+
+Vady, [2026.12.17 16:20]
+1,43
+
+armelys, [2026.12.17 16:20]
+[ Foto ]
+
+Fredys Barros, [2026.12.17 16:21]
+[ Foto ]
+
+Andreia B., [2026.12.17 16:21]
+0.84 obrigada ☺️
+
+Bruno Cardoso, [2026.12.17 16:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c56036befdc4b01b6dd3dd515404b6ae0b6f571c3f20762f34bac12915008dc.png)
+[Contexto 2](../../assets/originals/fa049294ccd42c2139524fd8acc2fd90deaed16d9f231ea4709f53ecadb5c216.png)
+[Contexto 3](../../assets/originals/66c45dccebcd7866064a3d2623e80aa4e9a705393b36314230c12642baffb01c.png)
+[Contexto 4](../../assets/originals/8825217dd5315e4545875dc91eb8b40e17448d77888605dc32e39eb6e74d8650.png)
+[Contexto 5](../../assets/originals/39973b13b418d0fc7b88f35f6442b70165fc1371c40b0eb7d8fee89255d2a86f.png)
+[Contexto 6](../../assets/originals/1231b8f7e4776a87277549d05faeabcfaac03b1e79195e6a9efe158b446d237c.png)
+[Contexto 7](../../assets/originals/49ce5396441a15c300e0ddc21bad9bd786ce897b885bd1409042503307e3ca70.png)
+[Contexto 8](../../assets/originals/cee1873906faeb95e32a01fce71e8e402ccf9639bcc325ff965111f56fd53b26.png)
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/bed78d6349b065d6763301230c90f0c350fcc42fc2b5f9089ed4f94bdbbf7415.png)
+
+```text
+Elsa, [2026.12.17 16:20]
+[ Foto ]
+
+mazoni, [2026.12.17 16:20]
+[ Foto ]
+
+Ricardo, [2026.12.17 16:20]
+1.12 obrigado
+
+Carla Nascimento, [2026.12.17 16:20]
+[ Foto ]
+
+Dália Da Silva, [2026.12.17 16:20]
+0,17 😁obrigada timi
+
+Andreia B., [2026.12.17 16:20]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+🚲 Mobilidade verde, escolha a TIMI!
+
+Escolha as bicicletas partilhadas da TIMI e integre a proteção ambiental no seu dia a dia. Além da conveniência de deslocação, a segurança também não pode ser ignorada! Em cada viagem, use corretamente o capacete, verifique se está em bom estado e se está bem apertado, para acrescentar uma garantia de segurança a cada deslocação.
+
+💚 Mobilidade verde, começa na TIMI; condução segura, começa por usar corretamente o capacete!
+
+Alisya, [2026.12.17 16:20]
+[ Foto ]
+
+Anabela Pires, [2026.12.17 16:20]
+1.09 obrigada
+
+silva, [2026.12.17 16:20]
+0,98 obrigado
+
+Sabrina Oliveira, [2026.12.17 16:20]
+[ Foto ]
+
+mariocosta, [2026.12.17 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cee1873906faeb95e32a01fce71e8e402ccf9639bcc325ff965111f56fd53b26.png)
+[Contexto 2](../../assets/originals/8af4c0f46b3667b4fa41db32a867a948b5acc9930d82410a85d5d80227312ea8.png)
+[Contexto 3](../../assets/originals/106143e15a1404213e086021076c3b69e531e8cd024da6b18280a4490894b8fc.png)
+[Contexto 4](../../assets/originals/7122dd6717fcd31917c5ee7b8e69cc003ef8c2384998e038370907f7c2ca8b26.png)
+[Contexto 5](../../assets/originals/b5719797b1d91a74b8821379e4fbcad08299dc2a58f8a7eaca26448c985381ed.png)
+[Contexto 6](../../assets/originals/76c7d4619c1f676f10010d0ed7c70d48bd9be029b84a1f4a42bc344da0b465ac.png)
+[Contexto 7](../../assets/originals/42bfadf1eed9eb3af9aaad94048a27b33fa7ae2b81d4291be194ebaf60ff1a0e.png)
+[Contexto 8](../../assets/originals/bed78d6349b065d6763301230c90f0c350fcc42fc2b5f9089ed4f94bdbbf7415.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/114a15f707541f5dd22b4bf25395863c5a11e5ab40b10a48db839ab9205c2bfa.png)
+
+```text
+Patrícia, [2026.12.17 16:19]
+[ Foto ]
+
+larissa, [2026.12.17 16:19]
+obg
+
+Azorianguy, [2026.12.17 16:19]
+1.41 obrigado
+
+Mónica, [2026.12.17 16:19]
+[ Foto ]
+
+Paula Marques, [2026.12.17 16:19]
+0.25
+
+Luziene Araújo, [2026.12.17 16:19]
+0.32 obrigado
+
+Oliveira, [2026.12.17 16:20]
+[ Foto ]
+
+Patrícia, [2026.12.17 16:20]
+0.58 obrigada
+
+Elsa, [2026.12.17 16:20]
+[ Foto ]
+
+mazoni, [2026.12.17 16:20]
+[ Foto ]
+
+Ricardo, [2026.12.17 16:20]
+1.12 obrigado
+
+Carla Nascimento, [2026.12.17 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bed78d6349b065d6763301230c90f0c350fcc42fc2b5f9089ed4f94bdbbf7415.png)
+[Contexto 2](../../assets/originals/1283ab400a39fc38f4aae9ac20117cc33cd963ea6b2ee45e87f97648a3ec60a0.png)
+[Contexto 3](../../assets/originals/1efeec76c5f1527f5d695c93fcd721ac5958140c40ca702f4e2fc9498cec393f.png)
+[Contexto 4](../../assets/originals/e0e8d07e2f967863fe40b499aaac00448b688b462724ca119fb0d6838068ba50.png)
+[Contexto 5](../../assets/originals/405f93b6c338365e48657fb32888544dfe03fcf4ded43c22317ca600bede45c3.png)
+[Contexto 6](../../assets/originals/d9c140ed888d4ec12bdccb1824e714f4000c62455f73ff7906fddc720191e89a.png)
+[Contexto 7](../../assets/originals/e5225524f133c27694a12969aaeed62e85090140b6c2f3dc917d228e368402f7.png)
+[Contexto 8](../../assets/originals/114a15f707541f5dd22b4bf25395863c5a11e5ab40b10a48db839ab9205c2bfa.png)
+
