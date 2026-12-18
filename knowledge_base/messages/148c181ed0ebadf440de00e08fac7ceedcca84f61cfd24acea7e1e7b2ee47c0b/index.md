@@ -3976,3 +3976,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6817cf3bc56f9be5a2ffaed3316c2e784d3c6bf4764f8aa36452616bec8934eb.png)
 [Contexto 8](../../assets/originals/7e6b73cbc81982140f7f8da823063cacf34f440a80255194477c9034f0f8b900.png)
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/3452b63e06aeb8456722296a8de65b0979ff0dbb289b9f807116067a69e9bcba.png)
+
+```text
+Frank, [2026.12.17 21:36]
+eu quero ajudar às crianças de mosanbiqui
+
+Sónia Santos, [2026.12.17 21:36]
+boxe
+
+Tania Martins, [2026.12.17 21:36]
+😍
+
+Arsénia Brandão, [2026.12.17 21:36]
+viajar
+
+Alexandra Salvador, [2026.12.17 21:36]
+😂😂😂😂😊
+
+barata, [2026.12.17 21:36]
+O meu e cozinha
+
+Victor, [2026.12.17 21:36]
+Meu hobbie é dormi, bem bom 💤
+
+renato, [2026.12.17 21:36]
+👏
+
+marinho, [2026.12.17 21:36]
+btt
+
+Marco, [2026.12.17 21:36]
+ciclismo, atletismo
+
+Cido, [2026.12.17 21:36]
+gravação 
+musical home studio
+
+Silvia Marjineanu, [2026.12.17 21:36]
+viajar
+
+Junior Almeida, [2026.12.17 21:36]
+Cantar
+
+Elizângela 0linda, [2026.12.17 21:36]
+viajar
+
+Andrei Marjineanu, [2026.12.17 21:37]
+viajar
+
+Mariana, [2026.12.17 21:37]
+uma boa noite de sono já é luxo... kkkk
+
+Boy on Fleek, [2026.12.17 21:37]
+É o que eu mais quero.. 
+o Conforto 😉👌🏾
+
+Cristiano, [2026.12.17 21:37]
+comer
+
+Tania Martins, [2026.12.17 21:37]
+capoeira 😃
+
+nunes, [2026.12.17 21:37]
+Viajar
+
+Ediney007, [2026.12.17 21:37]
+viajar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/af1f2e9f8c06c965e232cbf9f50d4d3fd832fb2c21e18038b674f199a92911a4.png)
+[Contexto 2](../../assets/originals/b7f935cfe0dc0c2887af47298779bf7984557306e1923f3febf2bf4b574e17ce.png)
+[Contexto 3](../../assets/originals/ab84b4600d2e74934f444de69d080201aac7393cca21513b8d64d3c7134023dd.png)
+[Contexto 4](../../assets/originals/c4043b99d78bc840c2d5de6b701b85cd0b630ffdefbb55bf259b0b05c6ef66cf.png)
+[Contexto 5](../../assets/originals/c9331331a81a9a0744aab39e4caac82dadacef08883b6df7b6e62414b51b33e3.png)
+[Contexto 6](../../assets/originals/14f446816e0189f52e218d59bed6168a029d36bb984967323625d37e57f38052.png)
+[Contexto 7](../../assets/originals/149a4bc616bcdcbdc88b4a7fd222c79112cd57bf14275ec549551274fdfae44a.png)
+[Contexto 8](../../assets/originals/3452b63e06aeb8456722296a8de65b0979ff0dbb289b9f807116067a69e9bcba.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/2442a4380de19180bd269499219d0cf3c0e8c62e4fae72b0ed7969afb7832f91.png)
+
+```text
+paulo h, [2026.12.17 21:36]
+[ Foto ]
+
+Theodore, [2026.12.17 21:36]
+Podem falar dos vossos hobbies. Os demasiado excitantes não precisam de ser ditos.
+
+Carlos Brandão, [2026.12.17 21:36]
+😜
+
+Marlon Domingues, [2026.12.17 21:36]
+👏
+
+Ferr.:, [2026.12.17 21:36]
+Artes marciais
+
+Cristiano, [2026.12.17 21:36]
+lol
+
+Denis Cabral, [2026.12.17 21:36]
+2 sonhos modestos, eu tenho:
+assistir uma aurora boreal e 
+nadar, mergulhar e abraçar uma golfinha e uma foquinha
+
+Ferr.:, [2026.12.17 21:36]
+Capoeira
+
+kaue, [2026.12.17 21:36]
+Viajar muito
+
+Frank, [2026.12.17 21:36]
+eu quero ajudar às crianças de mosanbiqui
+
+Sónia Santos, [2026.12.17 21:36]
+boxe
+
+Tania Martins, [2026.12.17 21:36]
+😍
+
+Arsénia Brandão, [2026.12.17 21:36]
+viajar
+
+Alexandra Salvador, [2026.12.17 21:36]
+😂😂😂😂😊
+
+barata, [2026.12.17 21:36]
+O meu e cozinha
+
+Victor, [2026.12.17 21:36]
+Meu hobbie é dormi, bem bom 💤
+
+renato, [2026.12.17 21:36]
+👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/816de7e1fd37a75debfe55c47879e6fba88fce15660bc1af59cd35102b8827dd.png)
+[Contexto 2](../../assets/originals/33dd7cbf005594396f69eca4c3def771942ae8300aad344860bcb7e05d1b68a4.png)
+[Contexto 3](../../assets/originals/ddebd7cd44dd1ea4b4d38e9efaf517eb9c1fffab3c7d0315121c55356ded47e2.png)
+[Contexto 4](../../assets/originals/53e60d4b3d6ad89a090075b86852f42db0414a4cc5cfcb5efc2e20a5ce996af7.png)
+[Contexto 5](../../assets/originals/30dec10bce267e7ba869e6dbc6f402715a04b70cdd5e857ae5335f9d444fb487.png)
+[Contexto 6](../../assets/originals/0e925a190ea82f08e81ec6243e8b2279e56d01b13ef4203b147c8fc54bfad4f1.png)
+[Contexto 7](../../assets/originals/1df1b45d2112d4b853efa6a8b671e3d96836cdcef42529591ab43bd11842df52.png)
+[Contexto 8](../../assets/originals/2442a4380de19180bd269499219d0cf3c0e8c62e4fae72b0ed7969afb7832f91.png)
+
