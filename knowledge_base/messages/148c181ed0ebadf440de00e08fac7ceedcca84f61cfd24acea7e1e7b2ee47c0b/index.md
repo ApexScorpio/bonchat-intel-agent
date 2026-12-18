@@ -1659,3 +1659,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d32dc955b37ee6c5a2f3e593ddf5ce3ab1c490c59059d8eb0ce288274e9b9b8b.png)
 [Contexto 8](../../assets/originals/1963219af4b9f7d982d639241d2513dfa3032574d9d0323e98a52c19e62cc971.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/187e960d282888f95d35457fa595969660e74e0c8bd63e89a179bda1fb00b895.png)
+
+```text
+Cristina, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:56]
+🥳🎉🤑🤑🤑👏
+
+Ferr.:, [2026.12.17 21:57]
+Show
+
+Schulthza Gomes, [2026.12.17 21:59]
+Gratidão Theodore
+
+Marcus, [2026.12.17 22:00]
+Muito bom 👏🏽
+
+Dora, [2026.12.17 22:23]
+obrigado
+
+Dora, [2026.12.17 22:23]
+boa noite
+
+Carlos Brandão, [2026.12.17 22:24]
+[ Foto ]
+
+TIMI, [2026.12.17 22:26]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1963219af4b9f7d982d639241d2513dfa3032574d9d0323e98a52c19e62cc971.png)
+[Contexto 2](../../assets/originals/573589e14e970ee892e7ccb9a83dc6b2662107b4435f8f06867a776928af281a.png)
+[Contexto 3](../../assets/originals/9d4db5c7d4082d9674085ee2e446f8f4d8f06617bd4fbcc7e99049738aff5852.png)
+[Contexto 4](../../assets/originals/3490059ac8d2baaaac041421b99589fe7a74a04ed7494211064e90eed2f43cb9.png)
+[Contexto 5](../../assets/originals/a455fdfe30ea150af2e28516bd588de9328aea4b4425343dc07ca82555d06429.png)
+[Contexto 6](../../assets/originals/46acb24bd01a3e8b92247499c2eb8ee9a947821fe904279da7356eb23836ff15.png)
+[Contexto 7](../../assets/originals/d6654db6a5a73283158554aa81f16106b776ecbbb376eaf10c4cc107dcc7e28a.png)
+[Contexto 8](../../assets/originals/187e960d282888f95d35457fa595969660e74e0c8bd63e89a179bda1fb00b895.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/e8924d6310e380c8fc1650f95a4ccd5be293d733b3682d27d19128380fb76a2c.png)
+
+```text
+Alicia, [2026.12.17 21:51]
+Obrigada Theodore 🥳
+
+Denis Cabral, [2026.12.17 21:52]
+Onde ainda tem ativas estas "paredes"?
+
+Odália, [2026.12.17 21:54]
+Como faz isto
+
+Sara Santos, [2026.12.17 21:54]
+foi uma boa reunião, me ri muito das fotos cheios de dinheiros em euros, reais dólares
+
+Selma Flor., [2026.12.17 21:54]
+A maioria das pessoas que dão saudações é porque pensam que é necessário registar a presença.
+É importante dizer que o fato de estarem em linha é suficiente. O Theodore sabe que estavam logados na reunião. NÃO É NECESSÁRIO SE MANIFESTAR COM SAUDAÇÕES OU RESPONDER PRESENTE.
+😍😍
+
+Sara Santos, [2026.12.17 21:55]
+Uma boa noite a todos
+
+Selma Flor., [2026.12.17 21:55]
+Espero ter ajudado, amigos.
+
+Cristina, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:56]
+🥳🎉🤑🤑🤑👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/187e960d282888f95d35457fa595969660e74e0c8bd63e89a179bda1fb00b895.png)
+[Contexto 2](../../assets/originals/5f5fd3387a0fa3fcbf25c54eaddb29228bf79f1df504543baa3071766b989067.png)
+[Contexto 3](../../assets/originals/7610c760ba9f5540f46a6366bb4733c45cceb64ce52aa1d36d3337585835d235.png)
+[Contexto 4](../../assets/originals/68b01682304e8fb31ed167a015966cd754bf8c119225df156b28d0e86cdbe9d1.png)
+[Contexto 5](../../assets/originals/5df454526bd3452e17fd192171cf03364b4b321a2240248f2f34be4d58c51b95.png)
+[Contexto 6](../../assets/originals/02a644926834090971d7d14a73bec9d3d55ee43d315e4c8565ffde4648f03311.png)
+[Contexto 7](../../assets/originals/aed1efb05424d122bd545bace5f8e186e6243e6d44cda0203379ea86df250a36.png)
+[Contexto 8](../../assets/originals/e8924d6310e380c8fc1650f95a4ccd5be293d733b3682d27d19128380fb76a2c.png)
+
