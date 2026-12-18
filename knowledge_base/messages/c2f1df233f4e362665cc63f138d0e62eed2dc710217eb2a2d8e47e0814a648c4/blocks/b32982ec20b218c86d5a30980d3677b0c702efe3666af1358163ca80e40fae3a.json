@@ -1,0 +1,85 @@
+{
+  "raw_text": "Juliana, [2026.12.17 19:54]\r\n[ Foto ]\r\n\r\nJuliana, [2026.12.17 19:55]\r\nmais um saque recebido com sucesso!!\r\n\r\nOsvaldo Neto, [2026.12.17 23:28]\r\nHoje a formação foi online com a equipe do Brasil.\r\n\r\nOsvaldo Neto, [2026.12.17 23:28]\r\n[ Foto ]",
+  "raw_sha256": "2f54dfdaaea94afbe9123c6ae509d95338924f5369d60b7a251f9bb2d831f7a9",
+  "native_headers": [
+    {
+      "author": "Juliana",
+      "date": "2026-12-17",
+      "time": "19:54",
+      "offset": 0
+    },
+    {
+      "author": "Juliana",
+      "date": "2026-12-17",
+      "time": "19:55",
+      "offset": 41
+    },
+    {
+      "author": "Osvaldo Neto",
+      "date": "2026-12-17",
+      "time": "23:28",
+      "offset": 110
+    },
+    {
+      "author": "Osvaldo Neto",
+      "date": "2026-12-17",
+      "time": "23:28",
+      "offset": 198
+    }
+  ],
+  "copy_method": "ctrl_c",
+  "copy_menu_context": "native_shortcut",
+  "copy_shortcut_elapsed_seconds": 0.027853599982336164,
+  "shortcut_headers": 4,
+  "shortcut_sequence": 188225,
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-18T00:11:36.802478",
+  "clipboard_owner_pid": 12640,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 2.684257300104946,
+      "frame_hash": "eb8dec57635fb167266d153e6d8de643e9d0f1fc912591c73d18c128f8d1233e"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.483377099968493,
+  "elapsed_seconds": 4.456404299940914,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "202b15e002052262b304b19c8c7dd84fa0c22b2db15178e486490e91df5781ad",
+    "after_sha256": "202b15e002052262b304b19c8c7dd84fa0c22b2db15178e486490e91df5781ad"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "eb8dec57635fb167266d153e6d8de643e9d0f1fc912591c73d18c128f8d1233e",
+      "original_sha256": "2e4d56937de36e22e72629baa25f59ff9b212d3b001307a7bfd14582d5435f42"
+    }
+  ],
+  "frame_hash": "eb8dec57635fb167266d153e6d8de643e9d0f1fc912591c73d18c128f8d1233e",
+  "original_sha256": "2e4d56937de36e22e72629baa25f59ff9b212d3b001307a7bfd14582d5435f42",
+  "scan_key": "c2f1df233f4e362665cc63f138d0e62eed2dc710217eb2a2d8e47e0814a648c4",
+  "block_id": "b32982ec20b218c86d5a30980d3677b0c702efe3666af1358163ca80e40fae3a",
+  "inherited_from_scan": "ad7917f94182f248c797fabd95a19c37bac2801630021512aab64f9b355017f0",
+  "context_images": [
+    {
+      "frame_hash": "eb8dec57635fb167266d153e6d8de643e9d0f1fc912591c73d18c128f8d1233e",
+      "original_sha256": "2e4d56937de36e22e72629baa25f59ff9b212d3b001307a7bfd14582d5435f42",
+      "image": "knowledge_base/assets/originals/2e4d56937de36e22e72629baa25f59ff9b212d3b001307a7bfd14582d5435f42.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/2e4d56937de36e22e72629baa25f59ff9b212d3b001307a7bfd14582d5435f42.png",
+  "context_image_kind": "conversation_screenshot"
+}
