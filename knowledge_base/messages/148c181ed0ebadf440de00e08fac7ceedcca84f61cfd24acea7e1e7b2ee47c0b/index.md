@@ -1528,3 +1528,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bf4fda036b011ef0b06f0b5d4a886f6c126f36c047bd66184d75ee1bbd85a94f.png)
 [Contexto 8](../../assets/originals/1403ac339e1461ab9ec4e1022fb6d4307c33c5dc54b10f1102d47bf566e0ee06.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/e3b536aa6453910c0e4c7d6afdbf24f8dedf59138e2608bf744965971274e2e2.png)
+
+```text
+jhordan, [2026.12.17 23:00]
+Levantamento concluído com sucesso
+
+fabiana, [2026.12.17 23:00]
+Boa noite
+
+Sílvia Diogo, [2026.12.17 23:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:06]
+levantamento recebido com sucesso 🙏
+Obrigada Theodore ☺️ 
+Obrigada TIMI 🙏
+
+Marisa, [2026.12.17 23:12]
+ola malta
+
+bicicleta, [2026.12.17 23:12]
+Olá
+
+Cristina, [2026.12.17 23:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49b98a1e200e6754061fef1019ecdbf6ee684718ef9eef50a164a7096eefe11f.png)
+[Contexto 2](../../assets/originals/068cf6cbb036ddcb44903cc421d8d4690d5b40f382a5e8c8a0a434e87a042868.png)
+[Contexto 3](../../assets/originals/10cfa6b6195105e53ccf78967d1f49ee13d0c1a6795395d04378506cf8a094c9.png)
+[Contexto 4](../../assets/originals/3d14fb270cff13fab20be61e9b57e80ca00c93b2dd601090d775b5a18dce1578.png)
+[Contexto 5](../../assets/originals/40089d0399a3e80d6ba5f37d8e83cfdd0a5da0ca34dad82e0d17163aa22f1960.png)
+[Contexto 6](../../assets/originals/914502cea18cd3e15341c6939c3746829368e589f9edf9390ccc7109b487dd0f.png)
+[Contexto 7](../../assets/originals/29d14a792e1ec18fb0e4f4c83aeca4a527a03a7369350d656dda43456888bc65.png)
+[Contexto 8](../../assets/originals/e3b536aa6453910c0e4c7d6afdbf24f8dedf59138e2608bf744965971274e2e2.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/1965fad04c0915e0cbcd7e1f8561199ac4e1ca597dac5ddc0badcc0da4b3aa72.png)
+
+```text
+TIMI, [2026.12.17 22:26]
+📌 📌 📌 Quando escolhes pesquisar a TIMI no ChatGPT, só consegues obter algumas informações;
+quando escolhes a TIMI, o que recebes é um rendimento real.
+
+Alexandra, [2026.12.17 22:40]
+🫶🙏
+
+Sílvia Diogo, [2026.12.17 22:43]
+tem a certeza absoluta disso?
+olhe que me disseram o contrário.
+se fosse esse o caso , quando há reunião o Theodore não fazia a votação para saber quantos parceiros estão na reunião.
+
+jhordan, [2026.12.17 23:00]
+[ Foto ]
+
+jhordan, [2026.12.17 23:00]
+Levantamento concluído com sucesso
+
+fabiana, [2026.12.17 23:00]
+Boa noite
+
+Sílvia Diogo, [2026.12.17 23:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3b536aa6453910c0e4c7d6afdbf24f8dedf59138e2608bf744965971274e2e2.png)
+[Contexto 2](../../assets/originals/76ddd76662a2e46bfe331e20acdf5ef1a1125342b430701c7f66b0234437573d.png)
+[Contexto 3](../../assets/originals/078f59208bc9996d20535b2cb445aa3a22f78c0f250b1d608bc3e6f18d3e9b76.png)
+[Contexto 4](../../assets/originals/da32505c6cc50039df9bbe4f41e826916a69ba57181df0a22cbccd43a765b575.png)
+[Contexto 5](../../assets/originals/ccd19707268ef470648c63679302d4b67ce9c6f4bfe7ff3b639d94c372406c9a.png)
+[Contexto 6](../../assets/originals/844817043c3ce7bdccb0b167e769466c468f8c7dd44eab00184a88ddd91d5f6f.png)
+[Contexto 7](../../assets/originals/3fc56bcc104578479920921f434715c60a384c8b5f000001933d165e557d8a61.png)
+[Contexto 8](../../assets/originals/1965fad04c0915e0cbcd7e1f8561199ac4e1ca597dac5ddc0badcc0da4b3aa72.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/1963219af4b9f7d982d639241d2513dfa3032574d9d0323e98a52c19e62cc971.png)
+
+```text
+Marcus, [2026.12.17 22:00]
+Muito bom 👏🏽
+
+Dora, [2026.12.17 22:23]
+obrigado
+
+Dora, [2026.12.17 22:23]
+boa noite
+
+Carlos Brandão, [2026.12.17 22:24]
+[ Foto ]
+
+TIMI, [2026.12.17 22:26]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:26]
+📌 📌 📌 Quando escolhes pesquisar a TIMI no ChatGPT, só consegues obter algumas informações;
+quando escolhes a TIMI, o que recebes é um rendimento real.
+
+Alexandra, [2026.12.17 22:40]
+🫶🙏
+
+Sílvia Diogo, [2026.12.17 22:43]
+tem a certeza absoluta disso?
+olhe que me disseram o contrário.
+se fosse esse o caso , quando há reunião o Theodore não fazia a votação para saber quantos parceiros estão na reunião.
+
+jhordan, [2026.12.17 23:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1965fad04c0915e0cbcd7e1f8561199ac4e1ca597dac5ddc0badcc0da4b3aa72.png)
+[Contexto 2](../../assets/originals/53da382528cf8b864c2d9b95d17c3a4bbeed3f23922f4a1782fcc6101be8b08c.png)
+[Contexto 3](../../assets/originals/641216ceb75d67b072e7ed1e294ce94f0d6a9ecbaa02c4e6b3d3e3d06e169420.png)
+[Contexto 4](../../assets/originals/18859783a5e3b13cc9a2e8889c730ec4c9842641b71b6d123dd129f522657e8e.png)
+[Contexto 5](../../assets/originals/016d43900516219695b7ae9292870a192f0b49ba7b8fe7d083d295302519358c.png)
+[Contexto 6](../../assets/originals/7919153346a0d3e0af88f1137b78fdab2fcf1dbf131aaa96ed6daf8897bacfeb.png)
+[Contexto 7](../../assets/originals/d32dc955b37ee6c5a2f3e593ddf5ce3ab1c490c59059d8eb0ce288274e9b9b8b.png)
+[Contexto 8](../../assets/originals/1963219af4b9f7d982d639241d2513dfa3032574d9d0323e98a52c19e62cc971.png)
+
