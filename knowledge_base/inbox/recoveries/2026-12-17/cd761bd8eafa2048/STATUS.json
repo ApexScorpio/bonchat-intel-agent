@@ -1,0 +1,1657 @@
+{
+  "at": "2026-12-18T11:38:46.033379",
+  "mode": "text_only",
+  "shift": "RECUPERACAO_17_08",
+  "target_date": "2026-12-17",
+  "collector_version": 6,
+  "channels": {
+    "TIMI--NO.08": {
+      "complete": false,
+      "reason": "grupo/conta não confirmado",
+      "read_complete": false,
+      "scan_key": "4b60278d9659e6258d1320459ef48a1e467c5ff4a2556b44fc72384982d9a363",
+      "frames": 976,
+      "native_blocks": 144,
+      "native_error_count": 0,
+      "native_text_complete": false,
+      "native_message_copy_complete": false,
+      "normal_message_copy_complete": false,
+      "error_code": "BONCHAT_SCROLL_UNCONFIRMED"
+    }
+  },
+  "complete": false,
+  "review_status": "native_clipboard_partial",
+  "native_message_copy_complete": false,
+  "scans": [],
+  "text_source": "bonchat_native_copy",
+  "coverage_policy": "exact_calendar_day_v1",
+  "performance": {
+    "native_copy_calls": 0,
+    "native_copy_seconds": 0.0,
+    "reused_frames": 0,
+    "guardian_wait_seconds": 697.844,
+    "elapsed_seconds": 763.64
+  },
+  "purpose": null,
+  "scope_id": null,
+  "full_calendar_day_complete": false,
+  "status_scope": "single_channel",
+  "normal_message_copy_complete": false,
+  "asset_exception_groups": [],
+  "pending_original_scans": [
+    {
+      "scan_key": "ca0f6556e3faefc425d06366ce8a722e58987a5249a3eef570b927e9251bc283",
+      "channel": "TIMI-NeWs",
+      "frames": 54,
+      "captured_at": "2026-12-04T17:57:49.636891"
+    },
+    {
+      "scan_key": "7b0c6376c232b050be8478e4afec6013f3df4f82c41ee68e079283ee5d217b77",
+      "channel": "TIMI PORTUGAL DREAM TEAM",
+      "frames": 3,
+      "captured_at": "2026-12-04T17:58:07.373459"
+    },
+    {
+      "scan_key": "07731e42352dd5161c5404390997a753a26df3bee10afdc7d1a0891545478e06",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 461,
+      "captured_at": "2026-12-04T18:13:17.115933"
+    },
+    {
+      "scan_key": "ecda646d7c44e1ef8281f83f56a5bfd8ed2849fc00b13d1d8d8a4cd9debb419f",
+      "channel": "TIMI--NO.08",
+      "frames": 2425,
+      "captured_at": "2026-12-05T05:29:13.651548"
+    },
+    {
+      "scan_key": "b345f89bffbbd6a0f3d6ad2b17a5742c09467b9fa15da6ad8af3629c1d9eb51c",
+      "channel": "TIMI-68",
+      "frames": 752,
+      "captured_at": "2026-12-05T09:00:28.698916"
+    },
+    {
+      "scan_key": "9b688823713b8c5037867aa73b1dfdc12202231281d105740f9fbd3668e3af34",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 109,
+      "captured_at": "2026-12-05T09:18:03.479300"
+    },
+    {
+      "scan_key": "c0c5f91ba9a4e21314fc6873eafe5da1c6ce4f43332981ffcb67c82839fdb3ec",
+      "channel": "Parceiro sénior.",
+      "frames": 22,
+      "captured_at": "2026-12-05T09:18:59.181500"
+    },
+    {
+      "scan_key": "e4c8991fba2ef6966e1600cc0a067c2eba694241e0059c139e95900e22bc9d7a",
+      "channel": "TIMI Mall",
+      "frames": 332,
+      "captured_at": "2026-12-05T09:27:25.495752"
+    },
+    {
+      "scan_key": "a0e2e69da2c3c4e2c619e3826190934f8be6ee629abfdc633d2c9750cfff6fed",
+      "channel": "TIMI-68",
+      "frames": 26,
+      "captured_at": "2026-12-05T11:54:35.737802"
+    },
+    {
+      "scan_key": "1503336480d15ea53bec0f28702fc983d8562633bb33fe967df40a017c0501d1",
+      "channel": "TIMI--NO.08",
+      "frames": 10,
+      "captured_at": "2026-12-05T11:56:03.223515"
+    },
+    {
+      "scan_key": "315ae9d44c35b1c72d28db4a7f2b1df664cf4bcd89361529a7a21d5ae9f789f8",
+      "channel": "TIMI--NO.08",
+      "frames": 115,
+      "captured_at": "2026-12-05T11:56:34.262371"
+    },
+    {
+      "scan_key": "750791bb05a918c0d0357fe1c57d5eed00be32214412f2efd1eb8ee504ca3c0e",
+      "channel": "TIMI-68",
+      "frames": 431,
+      "captured_at": "2026-12-05T12:11:13.820758"
+    },
+    {
+      "scan_key": "ed87212ec60c70a8a28c6d4292c9b13bdd76f539c34afa8bbbe140f8c7425c3d",
+      "channel": "Grupo de reuniões",
+      "frames": 18,
+      "captured_at": "2026-12-05T12:35:15.568030"
+    },
+    {
+      "scan_key": "ab16df4dc09a3eb7651474e942efb1059856e2be82339fdaef192d3f541ca32a",
+      "channel": "TIMI PORTUGAL DREAM TEAM",
+      "frames": 1,
+      "captured_at": "2026-12-05T12:36:42.751596"
+    },
+    {
+      "scan_key": "467c9513e3dd38fa0c0b537c691ef061cecb211c452000bc7e7993b82a8580f8",
+      "channel": "Parceiro sénior.",
+      "frames": 13,
+      "captured_at": "2026-12-05T12:37:00.631807"
+    },
+    {
+      "scan_key": "9d11f8c894ba81cc028bf8ecbb2b1b88c6ac443022bc7ea474e60ca5c886d00e",
+      "channel": "TIMI-NeWs",
+      "frames": 23,
+      "captured_at": "2026-12-05T12:37:46.757359"
+    },
+    {
+      "scan_key": "b8a982f101c97e31d31bda6285e4ab9aa94cd32be1b258b951e212cfc01ed1af",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 35,
+      "captured_at": "2026-12-05T12:38:57.654292"
+    },
+    {
+      "scan_key": "54eae65b08a37e6f9cd5ca8090154046cda7f6da4a87a8dc3cc49088e7369fdf",
+      "channel": "TIMI Mall",
+      "frames": 158,
+      "captured_at": "2026-12-05T12:40:34.521761"
+    },
+    {
+      "scan_key": "6d43ae28e704762bbcd53e81d91ab63b99f9478fe46d7788d8158586627ec1b6",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 166,
+      "captured_at": "2026-12-05T13:38:49.039977"
+    },
+    {
+      "scan_key": "650c3bcf8c92c65dba0e64b0b0de802cb252abd76d18213457a8d6074fc8a39c",
+      "channel": "TIMI-68",
+      "frames": 641,
+      "captured_at": "2026-12-05T13:42:28.602798"
+    },
+    {
+      "scan_key": "12dfd55d0559ee75c514f7c9d5f33d803c743e2f260202043cc56e4d7c97d367",
+      "channel": "TIMI--NO.08",
+      "frames": 1141,
+      "captured_at": "2026-12-05T14:29:28.942327"
+    },
+    {
+      "scan_key": "3395ec3e8e8eb4edacb81bc6a1fecd587f5da2747b0a31ac8762bf489d034717",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-06T00:01:17.084522"
+    },
+    {
+      "scan_key": "b921fdc3f7de91ac45a1ca0d2b39bb00cc41e8538f14a669330ba639cbb6b310",
+      "channel": "TIMI-NeWs",
+      "frames": 4,
+      "captured_at": "2026-12-06T00:01:59.385539"
+    },
+    {
+      "scan_key": "238a84db94981e119f85537f353f3bbb909fe6a92edb2c9410d8b6434ce701fd",
+      "channel": "TIMI Mall",
+      "frames": 1,
+      "captured_at": "2026-12-06T00:03:43.901796"
+    },
+    {
+      "scan_key": "ff976201f969c4a69db3bf49bdaeaa309569590d00fdcdd344dd0ce99404b06d",
+      "channel": "TIMI-68",
+      "frames": 6,
+      "captured_at": "2026-12-06T00:04:31.105225"
+    },
+    {
+      "scan_key": "c1fa29998c0cd95182f5f110a83002a06d4ff73f94f03c3e149e1294b07035a8",
+      "channel": "TIMI--NO.08",
+      "frames": 1,
+      "captured_at": "2026-12-06T00:05:00.245030"
+    },
+    {
+      "scan_key": "6da2f8236e40caae6663fb122ec9ce0d57f465f68d5d6d7ea77e02df713e8b4e",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 4,
+      "captured_at": "2026-12-06T08:49:41.470860"
+    },
+    {
+      "scan_key": "45315a9953d75a0f5d9f712f8c7081268f2624a530c39da62de2a9a0a6bb4aea",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 1,
+      "captured_at": "2026-12-06T08:56:06.989095"
+    },
+    {
+      "scan_key": "8b75dafb66c2dea8dbb846ce3d925e2b06ada51e87fe638095a8c2f4a252c69e",
+      "channel": "TIMI-NeWs",
+      "frames": 8,
+      "captured_at": "2026-12-06T17:42:03.995277"
+    },
+    {
+      "scan_key": "9ca8a4c24cf58322ad7e98ae436a730bd1f6f070a6fe67bbc3c2b0e5120cece9",
+      "channel": "Parceiro sénior.",
+      "frames": 16,
+      "captured_at": "2026-12-06T17:57:14.005374"
+    },
+    {
+      "scan_key": "23c3c6475ebce09cbf5f282d0c65e3a607bf24e9f8318b6fe5c58e55b8b1125c",
+      "channel": "TIMI-NeWs",
+      "frames": 7,
+      "captured_at": "2026-12-06T18:00:59.733550"
+    },
+    {
+      "scan_key": "dd2c7e2dd98e48708b4f3717da039cf1767732aefe7b9eccd7041fd0ddf4ffc7",
+      "channel": "TIMI-68",
+      "frames": 20,
+      "captured_at": "2026-12-06T18:10:05.952698"
+    },
+    {
+      "scan_key": "8539f6f9fe7a999ef6461b1519db393d0c7327fbd78391474ec27da27cf5e20d",
+      "channel": "TIMI-NeWs",
+      "frames": 68,
+      "captured_at": "2026-12-06T18:28:47.542504"
+    },
+    {
+      "scan_key": "c2c15a944b0f29606344d1d75b147a960a83c170c391781173f781a1dff98adc",
+      "channel": "Parceiro sénior.",
+      "frames": 4,
+      "captured_at": "2026-12-06T18:47:18.024977"
+    },
+    {
+      "scan_key": "69f15b8fa3fd9947cef4975e840b7967d35abb9ad10e8e81fbd98f1d3fd2760a",
+      "channel": "Parceiro sénior.",
+      "frames": 58,
+      "captured_at": "2026-12-06T18:50:53.450698"
+    },
+    {
+      "scan_key": "3e8db03dd0172a5e4b8125ec64b4c7acb92110d40c992b73e2bd983a4a8d02b3",
+      "channel": "TIMI-68",
+      "frames": 8,
+      "captured_at": "2026-12-06T19:44:12.376306"
+    },
+    {
+      "scan_key": "84c5b3a76e9c383f4a30e68698cd4557f52f68b3d72ee291351e0c60676a987d",
+      "channel": "TIMI-68",
+      "frames": 0,
+      "captured_at": "2026-12-06T21:34:52.310429"
+    },
+    {
+      "scan_key": "3d191808eb96f921fd7b52c30b2acf59cf42a7b38f23bba6582bdfe3d7d5efcc",
+      "channel": "TIMI-NeWs",
+      "frames": 2,
+      "captured_at": "2026-12-06T21:55:11.801602"
+    },
+    {
+      "scan_key": "813738f17977610b6b654175aed47ba048ec079384d5ea9f07e203cb7b0a6819",
+      "channel": "TIMI-NeWs",
+      "frames": 58,
+      "captured_at": "2026-12-06T23:28:03.520133"
+    },
+    {
+      "scan_key": "a62e475b6d66b1295e0fedbb59b5041090f4869e00b1113b639abbaba02ea3ab",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 388,
+      "captured_at": "2026-12-06T23:45:36.222430"
+    },
+    {
+      "scan_key": "81ea7693b2f7f3a045672ffffe228b90050bb3c691f9e24edfea5aa2d5066291",
+      "channel": "TIMI Mall",
+      "frames": 1,
+      "captured_at": "2026-12-07T00:31:21.217464"
+    },
+    {
+      "scan_key": "324a9c01f13874ffbf40904b3f47a21f6031e461f8cf5b9d781e96d09a4ca561",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 539,
+      "captured_at": "2026-12-07T00:32:06.513759"
+    },
+    {
+      "scan_key": "92329bc9bf47fd227a254a5ebcda96baa5913165d81e2413b201024b1b0ff850",
+      "channel": "Parceiro sénior.",
+      "frames": 15,
+      "captured_at": "2026-12-07T00:38:46.126429"
+    },
+    {
+      "scan_key": "c88efe7b12525fcad8be9f42cbe16130ff63435c5d8c8200e02108ceb0683359",
+      "channel": "TIMI Mall",
+      "frames": 636,
+      "captured_at": "2026-12-07T01:18:19.535751"
+    },
+    {
+      "scan_key": "957308204be79c69f5fd2ddded3ccc2d95d8b736aa0b3b6e0fc0095eafab8dda",
+      "channel": "TIMI-68",
+      "frames": 1,
+      "captured_at": "2026-12-07T02:09:09.374559"
+    },
+    {
+      "scan_key": "d7024f0675b632f57e157777eee13471cff39bf842a9a3b42555c867d1d80468",
+      "channel": "TIMI--NO.08",
+      "frames": 162,
+      "captured_at": "2026-12-07T02:09:32.934558"
+    },
+    {
+      "scan_key": "3a412eb9eae6a447f816737dd10b6f70707a2f4196832352f453f9a7e21e259c",
+      "channel": "TIMI-68",
+      "frames": 16,
+      "captured_at": "2026-12-07T06:45:04.949577"
+    },
+    {
+      "scan_key": "111d68b91e34bac64d0ce456f1fdf3a7dd0efd14aa5a8f54409a276c337c640d",
+      "channel": "Parceiro sénior.",
+      "frames": 32,
+      "captured_at": "2026-12-08T00:32:48.548704"
+    },
+    {
+      "scan_key": "7206e8d0a248b0c892abc81002e984eb9b6da3a7b0dbab4294d1f3950b404771",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 289,
+      "captured_at": "2026-12-08T00:54:06.030920"
+    },
+    {
+      "scan_key": "dd3c0fffa8292a044505d32c98d57fb1da00efb6c67480636ea040f6717af361",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 197,
+      "captured_at": "2026-12-08T02:19:40.844418"
+    },
+    {
+      "scan_key": "ddd5b50bd13d06b6e3068d758e5d9e6c17a5eeb65dd9f5cd7e55d2a74abf9729",
+      "channel": "TIMI Mall",
+      "frames": 1,
+      "captured_at": "2026-12-08T02:37:20.082140"
+    },
+    {
+      "scan_key": "b63f9ae2999c151566058963f7640ad54730a9931097bc4f297d9bb0cb495a9a",
+      "channel": "TIMI-68",
+      "frames": 426,
+      "captured_at": "2026-12-08T02:38:02.749613"
+    },
+    {
+      "scan_key": "407f85c00fd912fda7666fbe463a3b4ed1973f6e7937bd5540de2bd74e6ea81c",
+      "channel": "TIMI--NO.08",
+      "frames": 1,
+      "captured_at": "2026-12-08T04:03:48.121399"
+    },
+    {
+      "scan_key": "09732c82b22bdc937842f4606994a1e1daa2dd80a55c9eb4fa53492ec708d4fd",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 1,
+      "captured_at": "2026-12-08T04:37:18.982328"
+    },
+    {
+      "scan_key": "7f949dab20b76c2196e140882476b68c9a7eac581610722ddbd0698c1fabab72",
+      "channel": "TIMI Mall",
+      "frames": 5,
+      "captured_at": "2026-12-08T04:38:17.206855"
+    },
+    {
+      "scan_key": "c351f9eb3053912166dc3051246d1271bb3430f1692b8abf2a59d585f0914492",
+      "channel": "TIMI--NO.08",
+      "frames": 26,
+      "captured_at": "2026-12-08T04:40:12.085891"
+    },
+    {
+      "scan_key": "4488725c51d4e41da6bf03b7723688f8444dc9367a0783756b3b1ded0d0d31c3",
+      "channel": "TIMI Mall",
+      "frames": 198,
+      "captured_at": "2026-12-08T13:42:26.756477"
+    },
+    {
+      "scan_key": "f6969ab30e9d3e1651936d457d0538c532000a48066e6a14a46d00a421eabba4",
+      "channel": "TIMI-68",
+      "frames": 1,
+      "captured_at": "2026-12-08T13:51:19.042891"
+    },
+    {
+      "scan_key": "467934df1849b3b708821834d80ba94516d32bf8300c4e5c56d254b837723d13",
+      "channel": "TIMI--NO.08",
+      "frames": 274,
+      "captured_at": "2026-12-08T13:55:09.079194"
+    },
+    {
+      "scan_key": "01316bc20f454c0f73e11ca4048b11fffe63bcf1abe335c47eac7f8c38d7f45f",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 293,
+      "captured_at": "2026-12-08T17:39:15.369367"
+    },
+    {
+      "scan_key": "186c4845d5bc06c340252d43dbbb9cf3e0526ad7324423c3e329d748c435228f",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 174,
+      "captured_at": "2026-12-08T18:26:24.908665"
+    },
+    {
+      "scan_key": "2e4fa8346f7d4a6d313bb1676f93272a18d21f759bbdf82ee2c06780371cf534",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 553,
+      "captured_at": "2026-12-08T22:30:34.187102"
+    },
+    {
+      "scan_key": "801caa795a466dbc16f3bd5464b29e043a89b6a82c618786beade878815fd02c",
+      "channel": "TIMI-68",
+      "frames": 228,
+      "captured_at": "2026-12-09T03:29:27.093741"
+    },
+    {
+      "scan_key": "0bc6356b4ff6f20a7819f6eb327eaa12e0e40a10e64e88272a2ce8465904a682",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 26,
+      "captured_at": "2026-12-09T04:36:41.868790"
+    },
+    {
+      "scan_key": "00b7b0fe0f079272e96fcc4ae38a95e209add42f5c5a805b7b447e1b4395b633",
+      "channel": "TIMI Mall",
+      "frames": 286,
+      "captured_at": "2026-12-09T04:42:19.942299"
+    },
+    {
+      "scan_key": "bd8cc8668feaba0455c19fb0d4396b1f800c5226be54259ca0b25ef8d3689e0b",
+      "channel": "TIMI-68",
+      "frames": 238,
+      "captured_at": "2026-12-09T05:48:22.784126"
+    },
+    {
+      "scan_key": "b013024440da30053c2acebd02055b973d03455a5610e69907d97db0ec0b1af6",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 216,
+      "captured_at": "2026-12-09T10:21:39.908619"
+    },
+    {
+      "scan_key": "c8e0f599f4a709a92c13e26b81619e561983bf25078ff94bc4bc133b63e9304c",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 110,
+      "captured_at": "2026-12-09T12:21:03.845626"
+    },
+    {
+      "scan_key": "218a17515ddf0adad4441a9d5dc86bfbee6982f805d0aac2f7d9fcc6865d7f1e",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 419,
+      "captured_at": "2026-12-09T13:41:01.372331"
+    },
+    {
+      "scan_key": "0cb565290bbcbcdb154d9ee98879b8e84ce95c203a6646efefebc9b2fcd82922",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 152,
+      "captured_at": "2026-12-09T18:45:00.149493"
+    },
+    {
+      "scan_key": "cf34c19b3786e2aa7dd196ae5f14b7c49663bf82d1e246b98bd4b1a362ed6e60",
+      "channel": "TIMI Mall",
+      "frames": 5,
+      "captured_at": "2026-12-09T19:15:37.687935"
+    },
+    {
+      "scan_key": "85788421f6a4405c6af20987597d8a27fee8a3b047e26acb3e5da71eba64c3ce",
+      "channel": "TIMI-68",
+      "frames": 136,
+      "captured_at": "2026-12-09T19:16:41.369388"
+    },
+    {
+      "scan_key": "b7561e0bfe9eb3e4c84ecf5a858b107ed5ab7873d90afb19e644cbb03ebc9c11",
+      "channel": "TIMI--NO.08",
+      "frames": 11,
+      "captured_at": "2026-12-09T23:18:22.404281"
+    },
+    {
+      "scan_key": "5ff80f647f81add7eefaa6fb13e8e6a4d3a0a6a773fc532c4e2923c08ddeff9a",
+      "channel": "TIMI--NO.08",
+      "frames": 41,
+      "captured_at": "2026-12-10T00:24:27.443551"
+    },
+    {
+      "scan_key": "f9f59d5c8c04fa554395b17cf33db1a928d62bf7b91f4d7b73f60b1d6874527a",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 41,
+      "captured_at": "2026-12-10T12:35:03.005570"
+    },
+    {
+      "scan_key": "706104737571fc80441a0584f756d27cdb1ff0be999a30ab20f96e3c1ca2dbad",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 163,
+      "captured_at": "2026-12-10T12:36:01.077255"
+    },
+    {
+      "scan_key": "ebef459d47510656061377531b0acb3205e2de042b3bc5fbf2355922b4a582fc",
+      "channel": "TIMI Mall",
+      "frames": 181,
+      "captured_at": "2026-12-10T14:16:12.465805"
+    },
+    {
+      "scan_key": "a7ed23fbeab4e73dc2b923597810fe0cc62038f158233180da41b6762d8afdca",
+      "channel": "TIMI-68",
+      "frames": 4,
+      "captured_at": "2026-12-10T14:38:50.218549"
+    },
+    {
+      "scan_key": "4da346bde467dc306a09d32dfa395e2536740b45ca81c8aeade85232b77dfe8c",
+      "channel": "TIMI--NO.08",
+      "frames": 143,
+      "captured_at": "2026-12-10T14:40:03.417467"
+    },
+    {
+      "scan_key": "eb4be4d28d53d3be200d2fcc50d382978730565bfd3792589fa997bfbcefd769",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 204,
+      "captured_at": "2026-12-10T12:35:03.005570"
+    },
+    {
+      "scan_key": "45c226e2d5bd4ebc28f88b03d7cf9168e9c9ac19a803457b132ced2d754cc7af",
+      "channel": "TIMI-68",
+      "frames": 80,
+      "captured_at": "2026-12-10T18:00:19.061212"
+    },
+    {
+      "scan_key": "aa4f423241071733d2b1e9f2261992a62c8b6be64b2008946427be0856760225",
+      "channel": "TIMI--NO.08",
+      "frames": 48,
+      "captured_at": "2026-12-11T09:38:52.776771"
+    },
+    {
+      "scan_key": "cef7f0925e6803c6128a667f5556aad33fe76399093a4653f94f6bcda2a8727c",
+      "channel": "TIMI--NO.08",
+      "frames": 172,
+      "captured_at": "2026-12-11T09:38:52.776771"
+    },
+    {
+      "scan_key": "ee2e09d7430a42458a4a1d329d439e820765c934d3a09e95f330c779fcef5e2f",
+      "channel": "TIMI-NeWs",
+      "frames": 195,
+      "captured_at": "2026-12-11T10:13:48.724793"
+    },
+    {
+      "scan_key": "09f432cc5b8613693dad6fc72f1bd6d0a824a228e94d3fc61195c50f09bcdf0e",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 742,
+      "captured_at": "2026-12-11T10:44:06.693519"
+    },
+    {
+      "scan_key": "08ee70926d6ddf6ce257e1dd0b8fcd869aaa763a85edfb6f66844a4553f34877",
+      "channel": "TIMI Mall",
+      "frames": 4,
+      "captured_at": "2026-12-11T11:56:43.869750"
+    },
+    {
+      "scan_key": "961dcd831c63c9ce622beade17f04d1268b00b1e1beaaa89ec207995d016d63c",
+      "channel": "TIMI-68",
+      "frames": 258,
+      "captured_at": "2026-12-11T11:57:31.212905"
+    },
+    {
+      "scan_key": "8ce2b8124a7b97b8c876378c52974df97a7a9162fa139d7a36e577550f6fcbe2",
+      "channel": "TIMI--NO.08",
+      "frames": 3,
+      "captured_at": "2026-12-11T12:35:02.380862"
+    },
+    {
+      "scan_key": "ce0362af270251be869d0992ef45e7140fe6687561a4de1a3f3a58c8bf9845a6",
+      "channel": "TIMI Mall",
+      "frames": 2,
+      "captured_at": "2026-12-11T11:56:43.869750"
+    },
+    {
+      "scan_key": "6f67452c435c13c56f2a1deb41337f1113a6ee792f2f2b08828f0fbb49c9b474",
+      "channel": "TIMI Mall",
+      "frames": 4,
+      "captured_at": "2026-12-11T11:56:43.869750"
+    },
+    {
+      "scan_key": "09509e3dc6ff21e606957c8215f5238502303a6c4ee74b43b58a1ef3f937225b",
+      "channel": "TIMI Mall",
+      "frames": 162,
+      "captured_at": "2026-12-11T11:56:43.869750"
+    },
+    {
+      "scan_key": "e7dc325241a42fe39e22a96d1b739ce0776f771f5ab102d936351493c8ea2379",
+      "channel": "TIMI Mall",
+      "frames": 55,
+      "captured_at": "2026-12-11T11:56:43.869750"
+    },
+    {
+      "scan_key": "849bb49063d905d0eb5b833d2050120acb501583472593c3b92e090383b70411",
+      "channel": "TIMI-68",
+      "frames": 1,
+      "captured_at": "2026-12-11T14:31:20.192803"
+    },
+    {
+      "scan_key": "c8b145bf620c3a1be443550c39f163268fd0ee6e0cba8cc9f7e61ed72f206fdb",
+      "channel": "TIMI Mall",
+      "frames": 182,
+      "captured_at": "2026-12-11T11:56:43.869750"
+    },
+    {
+      "scan_key": "5a17d7036ba8f7d2525396463987ffa14881d360e5726b5785189e9e69040e56",
+      "channel": "TIMI Mall",
+      "frames": 96,
+      "captured_at": "2026-12-11T11:56:43.869750"
+    },
+    {
+      "scan_key": "2f974cd9f1025260b19115b3664f40dbbb779e16cfa0d8cc802ee02b7ada624e",
+      "channel": "TIMI Mall",
+      "frames": 50,
+      "captured_at": "2026-12-11T11:56:43.869750"
+    },
+    {
+      "scan_key": "64b3f0d33f44e42bf40c84f792bc88dee9b2e3e7f9ea4a9669516fa9ca15d60c",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 26,
+      "captured_at": "2026-12-11T18:50:01.934270"
+    },
+    {
+      "scan_key": "6a784b93ca52fb1d524a4fe19ae9901637d1b6ecb130f76a3db6d65315af7bef",
+      "channel": "TIMI-68",
+      "frames": 50,
+      "captured_at": "2026-12-11T18:53:46.644795"
+    },
+    {
+      "scan_key": "9c6da712127b0a6cf75a3758d8f32f7402caa82853bf16ccdc32b6a5c7c9171e",
+      "channel": "TIMI-68",
+      "frames": 55,
+      "captured_at": "2026-12-11T18:53:46.644795"
+    },
+    {
+      "scan_key": "b48fd28eb85f4ed3de3fedf5c042ca5c7a8029bed966a5fab8e459f16a5efe14",
+      "channel": "TIMI--NO.08",
+      "frames": 57,
+      "captured_at": "2026-12-11T12:35:02.380862"
+    },
+    {
+      "scan_key": "7bfc8c605a3c23a71aba0f5285a857bfdbb0f91a91a7bba5109e9ec3d8b717ac",
+      "channel": "Grupo de Recompensas por Objetivos 1",
+      "frames": 1,
+      "captured_at": "2026-12-11T22:16:38.072737"
+    },
+    {
+      "scan_key": "059c0bfa4fde5b2b4ee581f7fe5598469517ebd515a09f26d49e630cb31d5a83",
+      "channel": "TIMI PORTUGAL DREAM TEAM",
+      "frames": 1,
+      "captured_at": "2026-12-11T22:17:20.291831"
+    },
+    {
+      "scan_key": "0a055428179c6fcfd6d0b6bfd2507c540e9c4d814a7afdb0723ecc424e0fa08a",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-11T22:17:58.544523"
+    },
+    {
+      "scan_key": "ce90a7431617280faee53151f847f7252860ed21c364c28875cce13f6412445b",
+      "channel": "Parceiro sénior.",
+      "frames": 12,
+      "captured_at": "2026-12-11T22:19:18.214522"
+    },
+    {
+      "scan_key": "5166f4cec885565659ff7031ae58afe4b7d802e770c7ca7de06ea3576ab39bd7",
+      "channel": "TIMI-NeWs",
+      "frames": 43,
+      "captured_at": "2026-12-11T22:22:19.352154"
+    },
+    {
+      "scan_key": "121a1c30f820e2bee67103374cea55a765646c3e5c3b467585c945ab94acea77",
+      "channel": "TIMI-NeWs",
+      "frames": 21,
+      "captured_at": "2026-12-11T22:31:14.775465"
+    },
+    {
+      "scan_key": "7294d87456d3fa80698895da979a2dcab3778bbcba07243fe80f78fbbab5c47c",
+      "channel": "Grupo de Recompensas por Objetivos 1",
+      "frames": 1,
+      "captured_at": "2026-12-11T22:34:08.736499"
+    },
+    {
+      "scan_key": "e6ad56aa77bb843829a2ae61cddc87aca28b8a6384fe611fda9a01955dc6d3e8",
+      "channel": "TIMI PORTUGAL DREAM TEAM",
+      "frames": 1,
+      "captured_at": "2026-12-11T22:34:52.835692"
+    },
+    {
+      "scan_key": "4d3248d1992e3e270d31f1bd7bacb35de974a42d09b2076e8adc6985dfe35ed4",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-11T22:35:28.326732"
+    },
+    {
+      "scan_key": "dd3a0e09f6cdf7868b101950f2cdcfe3916c4c0a4b0d8105c47a549be56a0496",
+      "channel": "Parceiro sénior.",
+      "frames": 11,
+      "captured_at": "2026-12-11T22:36:41.340176"
+    },
+    {
+      "scan_key": "bff434ebc9cc7510f38edb800df655015a4c89431788e1867a527522494f1e56",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 101,
+      "captured_at": "2026-12-11T22:40:30.813269"
+    },
+    {
+      "scan_key": "fdd3a4dac7ad18e17f6ace3f1a328bce3ccc20127655713b7c9f1ceead844e4d",
+      "channel": "TIMI Mall",
+      "frames": 111,
+      "captured_at": "2026-12-11T22:42:02.315568"
+    },
+    {
+      "scan_key": "0883dcd17f22963fdd3f3016a54644481d4fbced51a8d57111ce29eea95581cd",
+      "channel": "TIMI Mall",
+      "frames": 131,
+      "captured_at": "2026-12-11T22:42:02.315568"
+    },
+    {
+      "scan_key": "5e5eb87839c186d961b6170b3da65787c38658935e46153823d3dd00c2b663fb",
+      "channel": "TIMI Mall",
+      "frames": 307,
+      "captured_at": "2026-12-11T22:42:02.315568"
+    },
+    {
+      "scan_key": "b66a3d2dc22e4fb4a8907b3ea8e729ea51aa0ac40c192fc9c34d986f392b93d8",
+      "channel": "TIMI Mall",
+      "frames": 143,
+      "captured_at": "2026-12-11T22:42:02.315568"
+    },
+    {
+      "scan_key": "4bd98e665d47d4803ba3f4be723719e2d8d66fb43f16e1565598f61380e828a9",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 64,
+      "captured_at": "2026-12-11T23:51:38.663869"
+    },
+    {
+      "scan_key": "79bf43abdc7c96509d7ec51c89ffe357f825c766b8508fe923809d2c12b83998",
+      "channel": "TIMI--NO.08",
+      "frames": 2,
+      "captured_at": "2026-12-12T00:02:47.618135"
+    },
+    {
+      "scan_key": "c7294414fc7ab354c21e778d1edc3f36f49eb4bc5a4e7ed654abe6dbac1dc605",
+      "channel": "TIMI Mall",
+      "frames": 608,
+      "captured_at": "2026-12-11T22:42:02.315568"
+    },
+    {
+      "scan_key": "f5f255a6f6279ced4b53a3764ad724f24cc3eabb861f3a9e4b6404e43f09e54e",
+      "channel": "TIMI-68",
+      "frames": 700,
+      "captured_at": "2026-12-12T00:52:16.869897"
+    },
+    {
+      "scan_key": "c2f9228147021b692c8481e8316aee9184577176c68ca2e3a5ea467e9859e4f7",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 488,
+      "captured_at": "2026-12-12T02:46:08.641659"
+    },
+    {
+      "scan_key": "b1adeb8fa21001a869284acec8394526b8dab0e1d5898fd3e73f178aa3912e16",
+      "channel": "TIMI Mall",
+      "frames": 294,
+      "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "d5466252e8a84f37f5d786a3a8041af1fb0dbcab5a8073ea4de226827d04a001",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 560,
+      "captured_at": "2026-12-12T05:10:24.129650"
+    },
+    {
+      "scan_key": "5195e6ea2703b13def96fe142c6b5583db7aef5cb4aed21e787cbb16c75c8358",
+      "channel": "TIMI Mall",
+      "frames": 410,
+      "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "1c775a7aacd77546e843e3cff0f34d78ed9ca916dd2e01cdc6fd4dd9bda2feae",
+      "channel": "TIMI-68",
+      "frames": 4,
+      "captured_at": "2026-12-12T09:17:25.270546"
+    },
+    {
+      "scan_key": "f73276a0189a3b703fe16230b3b64a2fccf120bb9776a7a9daaac0c29326308a",
+      "channel": "TIMI--NO.08",
+      "frames": 424,
+      "captured_at": "2026-12-12T09:18:16.289898"
+    },
+    {
+      "scan_key": "2324b5c0d74415bca34c39dcae2d3e2493f31401c65d50c5549b09ca4e945245",
+      "channel": "TIMI-68",
+      "frames": 10,
+      "captured_at": "2026-12-12T11:45:45.470606"
+    },
+    {
+      "scan_key": "1ac1483ad0f9e07dbe4cd73fc9e4b132d143e31a7c9c0939a6a8ec8e6d7b32c2",
+      "channel": "TIMI Mall",
+      "frames": 1,
+      "captured_at": "2026-12-12T11:47:52.719339"
+    },
+    {
+      "scan_key": "fd0a0a9907d00476c13160b841bfdc423880368925a122f0e930d3f46998d165",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 22,
+      "captured_at": "2026-12-12T11:50:00.591404"
+    },
+    {
+      "scan_key": "2c08f488b8717a4552f31a11b2e6791867245b3f0778140a3ecc71d42c395858",
+      "channel": "TIMI--NO.08",
+      "frames": 37,
+      "captured_at": "2026-12-12T11:53:35.294652"
+    },
+    {
+      "scan_key": "416fc55ff219c3872337e62f2ae73e3d2b9522df5722a5580f693cb354bd1675",
+      "channel": "TIMI Mall",
+      "frames": 432,
+      "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "cc0f9f9d853a4cbe03b59048fb532a92c27f3c2d32cf135080ac969e3978ff2b",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 19,
+      "captured_at": "2026-12-12T12:14:01.142858"
+    },
+    {
+      "scan_key": "2dd7342fdf886c9da57fe4455ae4ca77cff5ee95f73155d1d4b23b31eb74db3d",
+      "channel": "TIMI-68",
+      "frames": 77,
+      "captured_at": "2026-12-12T11:45:45.470606"
+    },
+    {
+      "scan_key": "fc0681fc67267e86957ea2d65e3c0fa85ecaa3ba66bd663e905d59ac4767f5b5",
+      "channel": "TIMI Mall",
+      "frames": 426,
+      "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "5db047a69a6274df52b92cb85ae39380f065e8899eb238505071858053dc9393",
+      "channel": "TIMI Mall",
+      "frames": 473,
+      "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "9e5ab48220b7bd02ba48c00d4c1e7c881e5dd6a9b028d1925a180119e3cb16ae",
+      "channel": "TIMI-68",
+      "frames": 1,
+      "captured_at": "2026-12-12T12:53:39.705889"
+    },
+    {
+      "scan_key": "27870f20be41a49a4dfe7df5a88e7dbb8bc20e917cff4554c3ccf5fe85d7dd56",
+      "channel": "TIMI Mall",
+      "frames": 54,
+      "captured_at": "2026-12-12T13:50:26.284342"
+    },
+    {
+      "scan_key": "958a166a3db2aa0d63ef9046b8f18d1a3e86187ca559311062e89d4b9b2e09f1",
+      "channel": "TIMI Mall",
+      "frames": 7,
+      "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "4aba73b611f52625872de092bf02a18543f809f11da63f79480d7fc912fae0b8",
+      "channel": "TIMI Mall",
+      "frames": 14,
+      "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "d83d585e1360dfdef024058b4c4567e2a948ed231fb8d0455816aedaaa0f940f",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 146,
+      "captured_at": "2026-12-12T05:10:24.129650"
+    },
+    {
+      "scan_key": "5fa335ca2ece8241078f93bcc3ecf1c75fe18a230ddbb290f4e93826ac4e3f0e",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 501,
+      "captured_at": "2026-12-12T05:10:24.129650"
+    },
+    {
+      "scan_key": "cb3d950bd073de12d70506c68f59bcaf677825ea35d0ba7d08c82bd9c005d5d2",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 18,
+      "captured_at": "2026-12-12T15:42:03.404049"
+    },
+    {
+      "scan_key": "790fe3bfe6d524ffe6c1e2c9a36b42e93fc160e862c82eff6039234d927d24ce",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 585,
+      "captured_at": "2026-12-12T05:10:24.129650"
+    },
+    {
+      "scan_key": "fb6d6653980d5518b7b8313bc4e2a9fa291765e37a5ec75b76ee16d7156f2bc2",
+      "channel": "TIMI Mall",
+      "frames": 68,
+      "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "d79dd90d16d5e409b113d206b7ec0ff67d6691d5d5e6fdc745645812e6b7c2ab",
+      "channel": "TIMI-68",
+      "frames": 80,
+      "captured_at": "2026-12-12T09:17:25.270546"
+    },
+    {
+      "scan_key": "6b062dd58223f444e7b9c7bdd2fb59feeb4668e577d27b55b2e06c00b13c8c24",
+      "channel": "TIMI Mall",
+      "frames": 69,
+      "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "fd3a1c162fd09084ea96e8ff0a5e65b274eb228d148cb873241541bb22ee1538",
+      "channel": "TIMI Mall",
+      "frames": 383,
+      "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "838d08416b9f824a5ac0a23615bafb4fb8183b48b530f03230b04a84767c7763",
+      "channel": "TIMI Mall",
+      "frames": 390,
+      "captured_at": "2026-12-12T04:26:33.136612"
+    },
+    {
+      "scan_key": "2e4e23f28d4930c96fd6f0aaae0ebc9aa8f5a3d2e95cc33a5bb6257232796254",
+      "channel": "TIMI-68",
+      "frames": 164,
+      "captured_at": "2026-12-12T09:17:25.270546"
+    },
+    {
+      "scan_key": "2ce1dd500c129421825d8993262b458d7b39b65c5a1c9480e1998fc55f0ea4f0",
+      "channel": "TIMI--NO.08",
+      "frames": 228,
+      "captured_at": "2026-12-12T09:18:16.289898"
+    },
+    {
+      "scan_key": "85e69730eafae6ccc74cf98fe6ead6238b04aaf530b3bb5653870289d0f5c014",
+      "channel": "TIMI-NeWs",
+      "frames": 8,
+      "captured_at": "2026-12-13T00:10:09.079086"
+    },
+    {
+      "scan_key": "09ed9aa3d71ec76993f17a48ac56fe15dda64a9d0a3505789ac28842f47c729f",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 26,
+      "captured_at": "2026-12-13T00:19:37.815508"
+    },
+    {
+      "scan_key": "5ebfb71bb5978a31a1977e0fc137c36b4569c4079e60fbc988a0f320cfbc017c",
+      "channel": "Parceiro sénior.",
+      "frames": 6,
+      "captured_at": "2026-12-13T02:07:22.183863"
+    },
+    {
+      "scan_key": "fe860dd2205503967d2157ccb2200278fa564207a93ec11e3223fef7b3fd4ca9",
+      "channel": "TIMI-NeWs",
+      "frames": 8,
+      "captured_at": "2026-12-13T02:09:27.968770"
+    },
+    {
+      "scan_key": "74859d0d5d255a7ad86c5c696051dbdf2f4365d38d86c487d0f9267a33b85170",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 4,
+      "captured_at": "2026-12-13T02:10:12.766788"
+    },
+    {
+      "scan_key": "ccdd584510fce66956b34f98d80bff04600614316d9dd84bf2afa15bb1d66a8e",
+      "channel": "TIMI Mall",
+      "frames": 5,
+      "captured_at": "2026-12-13T02:10:55.702009"
+    },
+    {
+      "scan_key": "a684e176dd84638a02d2cb0219e2f6f1278641033c9d4dd6599d4e85fc8de3c1",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 2,
+      "captured_at": "2026-12-13T02:11:43.169427"
+    },
+    {
+      "scan_key": "bfd41fbf8d123706a16cd81a834aa8dee366bf98bd45dec2a3e9e04f409d4318",
+      "channel": "Parceiro sénior.",
+      "frames": 7,
+      "captured_at": "2026-12-13T02:07:22.183863"
+    },
+    {
+      "scan_key": "070ec005dd16c6895c8142995930752d68470be0efa3923e676faaef2e982579",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 3,
+      "captured_at": "2026-12-13T02:11:43.169427"
+    },
+    {
+      "scan_key": "816fb3c777d7d13630852b2021e2a14d7213ba726aebd775c94e28df11bedda2",
+      "channel": "TIMI-68",
+      "frames": 2,
+      "captured_at": "2026-12-13T02:17:24.129270"
+    },
+    {
+      "scan_key": "c09111791b843e692a95581d98f9a65b013e430a6dced883ded97878146b3c61",
+      "channel": "TIMI--NO.08",
+      "frames": 5,
+      "captured_at": "2026-12-13T02:18:13.207291"
+    },
+    {
+      "scan_key": "6da77f1ccb4db2aad85fdfacc5dc3d521acecc55bc08cd970876f18f0ed5f7d0",
+      "channel": "Parceiro sénior.",
+      "frames": 10,
+      "captured_at": "2026-12-13T02:07:22.183863"
+    },
+    {
+      "scan_key": "aae5dc323266540eebaf30d44e8ca404aa3b9b13355439d0b73e23eba4dfb2bf",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 3,
+      "captured_at": "2026-12-13T02:11:43.169427"
+    },
+    {
+      "scan_key": "175b6b263e5ca39bb45815cc9f8e665f782c45b3af3f3413b7fb76e4c3620013",
+      "channel": "Parceiro sénior.",
+      "frames": 13,
+      "captured_at": "2026-12-13T02:07:22.183863"
+    },
+    {
+      "scan_key": "7792d5995df051d54fd86bcf81f921a6bd8f2751e98a2669fe9922e584a44dd7",
+      "channel": "TIMI-NeWs",
+      "frames": 2,
+      "captured_at": "2026-12-13T02:09:27.968770"
+    },
+    {
+      "scan_key": "f30e35599dfddc1e015f66fab8da9f9a99da538954aa7e164e014056c0f2e827",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 4,
+      "captured_at": "2026-12-13T02:11:43.169427"
+    },
+    {
+      "scan_key": "83a4ae2e092b4a648b7b30320228ce2f69e8a7f9fccc18e9927070af674fd98e",
+      "channel": "TIMI-68",
+      "frames": 2,
+      "captured_at": "2026-12-13T02:36:12.967998"
+    },
+    {
+      "scan_key": "d2271ecbf3076ee47924f98d77a78246652ea497ab558644b3c778f60a4677cf",
+      "channel": "Parceiro sénior.",
+      "frames": 19,
+      "captured_at": "2026-12-13T02:07:22.183863"
+    },
+    {
+      "scan_key": "45e942afcf9a70b670207fe1fef4cd0ef97bf3cfbd377f3f7767528f5609ab68",
+      "channel": "TIMI-NeWs",
+      "frames": 7,
+      "captured_at": "2026-12-13T02:09:27.968770"
+    },
+    {
+      "scan_key": "7aa15bd1cd358482bfa87f5d0880ad5e1810b60d0159bfec84b7b2ce6def1fcf",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 4,
+      "captured_at": "2026-12-13T02:10:12.766788"
+    },
+    {
+      "scan_key": "22b3b3273d529cc3eb3c0629a6185de637a766bd74dad4d98e2b2ecb3f0b9b3c",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 5,
+      "captured_at": "2026-12-13T02:11:43.169427"
+    },
+    {
+      "scan_key": "b38a6b6c37999ce1ae30c9dae14302930fe85a84a434f349f1ae5084d7002a49",
+      "channel": "TIMI-68",
+      "frames": 86,
+      "captured_at": "2026-12-13T02:50:32.890874"
+    },
+    {
+      "scan_key": "1d044759b5bbacd3699b8d5c28a45fa81a4b5285b2855751a878f3da17e29c49",
+      "channel": "Parceiro sénior.",
+      "frames": 30,
+      "captured_at": "2026-12-13T02:07:22.183863"
+    },
+    {
+      "scan_key": "8ccd605c99781880e568604730ee1d8dbb1a9af32c17242b41be24b8247889ab",
+      "channel": "TIMI-NeWs",
+      "frames": 8,
+      "captured_at": "2026-12-13T02:09:27.968770"
+    },
+    {
+      "scan_key": "c92e6bc14768630fda6635369f216aa1c8ecf4675419c7b9b27415cc9f52bd43",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 2,
+      "captured_at": "2026-12-13T02:10:12.766788"
+    },
+    {
+      "scan_key": "931f69960e6a034253adc054fd45dd91fae48885cbaeda6f8046d232a8c4675b",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 7,
+      "captured_at": "2026-12-13T02:10:12.766788"
+    },
+    {
+      "scan_key": "300edf727f3adf97a4a4a64c47df1f032a4a10cc7b2d32e16e5e1fb831a592d1",
+      "channel": "TIMI Mall",
+      "frames": 14,
+      "captured_at": "2026-12-13T02:10:55.702009"
+    },
+    {
+      "scan_key": "ac20f110b19e0ed6c9a885edc275dd9e9243c93cc018c3d3f57f7fce3e07df0e",
+      "channel": "TIMI Mall",
+      "frames": 23,
+      "captured_at": "2026-12-13T02:10:55.702009"
+    },
+    {
+      "scan_key": "d0aaf1da1839e716efac26b151c4bdaf01e4812a54afeb2aee6c25da7d0945af",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 25,
+      "captured_at": "2026-12-13T02:10:12.766788"
+    },
+    {
+      "scan_key": "3eb45f4db2d48cf88a793e58ff567bb1337d8347d4731870887e6d159089bd8c",
+      "channel": "TIMI Mall",
+      "frames": 25,
+      "captured_at": "2026-12-13T02:10:55.702009"
+    },
+    {
+      "scan_key": "94b2bccb5e9740e2842cfea4110ddcb9d3b5bdf2f5df0c4e0c6ce163b34eceb1",
+      "channel": "TIMI-68",
+      "frames": 122,
+      "captured_at": "2026-12-13T02:50:32.890874"
+    },
+    {
+      "scan_key": "15a4cc20cb63a98643bf62c257e7887ee7628fdb0b5bb494196cc7658b7def2c",
+      "channel": "TIMI--NO.08",
+      "frames": 10,
+      "captured_at": "2026-12-13T02:18:13.207291"
+    },
+    {
+      "scan_key": "06168c3e203d9e4b74ef94a9f26d84d68db494f4ebc6b007ac2acafe02336e85",
+      "channel": "TIMI--NO.08",
+      "frames": 186,
+      "captured_at": "2026-12-13T02:18:13.207291"
+    },
+    {
+      "scan_key": "994e1015812ceeafc2937aa44f3c0bef2e6a04b444344be0b2d4dcf17db42fe6",
+      "channel": "TIMI-68",
+      "frames": 189,
+      "captured_at": "2026-12-13T02:50:32.890874"
+    },
+    {
+      "scan_key": "cec65d40690f7b7f6d7fe98dae58f799db90f7f7d2db0821c40108704355069c",
+      "channel": "TIMI-68",
+      "frames": 194,
+      "captured_at": "2026-12-13T02:50:32.890874"
+    },
+    {
+      "scan_key": "53db67ae56b6e6548bc0a14a2416706edfc2e4d6c897ef20c14514daacb87a16",
+      "channel": "TIMI-68",
+      "frames": 498,
+      "captured_at": "2026-12-13T02:50:32.890874"
+    },
+    {
+      "scan_key": "aeeb914cfc7d1c809ede1cdd5de90e130747f7f30429a9008d0c38ca7140baf2",
+      "channel": "TIMI-68",
+      "frames": 215,
+      "captured_at": "2026-12-13T02:50:32.890874"
+    },
+    {
+      "scan_key": "328d588f5dc1d7636b927430aa016802da4296c1ce018142ab939857e18ab0a6",
+      "channel": "TIMI-68",
+      "frames": 584,
+      "captured_at": "2026-12-13T02:50:32.890874"
+    },
+    {
+      "scan_key": "7a2fdc86109289678b5c138929223fd2a746a5133e2a04c45292f52128c09e15",
+      "channel": "TIMI--NO.08",
+      "frames": 411,
+      "captured_at": "2026-12-13T02:18:13.207291"
+    },
+    {
+      "scan_key": "88ab9840e676e694270211b8dca0a4d2cb182bff0b97bbd958de6c8204eff95b",
+      "channel": "TIMI--NO.08",
+      "frames": 486,
+      "captured_at": "2026-12-13T02:18:13.207291"
+    },
+    {
+      "scan_key": "30669ef8ba52b830f1525c2ad910decac6de9283cf894bf9ce2f8e7c56f3255e",
+      "channel": "TIMI-68",
+      "frames": 583,
+      "captured_at": "2026-12-13T02:50:32.890874"
+    },
+    {
+      "scan_key": "93e6423e15b1bead5cfbb9e363763e643d5d38b42bb0d7712b86c7861b6ae1eb",
+      "channel": "TIMI-68",
+      "frames": 584,
+      "captured_at": "2026-12-13T02:50:32.890874"
+    },
+    {
+      "scan_key": "07f7ea1b0020132adac1dd90874ed21fb0652c9598c22d0eff4a4dc818b60e2d",
+      "channel": "TIMI-NeWs",
+      "frames": 1,
+      "captured_at": "2026-12-14T00:17:01.324848"
+    },
+    {
+      "scan_key": "5a6fadf46d4aa04ad22e2474f1c7da3fddd6b07dd102b2e2e7651e91399010ca",
+      "channel": "TIMI Mall",
+      "frames": 2,
+      "captured_at": "2026-12-14T00:22:04.932973"
+    },
+    {
+      "scan_key": "fe9a296622e234d3d89d06972327e57b935a5904338b1195d8c46c78a4577b85",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 49,
+      "captured_at": "2026-12-14T00:22:54.046164"
+    },
+    {
+      "scan_key": "c23dc6351f8e9f79e1f165ab743044c8f3ffb55df50f7e8770d8e10015de04ee",
+      "channel": "TIMI-68",
+      "frames": 1,
+      "captured_at": "2026-12-14T00:26:25.203725"
+    },
+    {
+      "scan_key": "277b76b8d5fff442ed70e09ccaf05b7839141b2a9610b0ba15330905d6a1d823",
+      "channel": "TIMI--NO.08",
+      "frames": 2,
+      "captured_at": "2026-12-14T00:26:46.485926"
+    },
+    {
+      "scan_key": "31ae2101c3ae50a8e8883d6b78e23049f86015f4d637fda31bd10861d9098492",
+      "channel": "TIMI-NeWs",
+      "frames": 1,
+      "captured_at": "2026-12-14T00:35:42.216178"
+    },
+    {
+      "scan_key": "70308dad014f01759daca051072ef1242a8ee9988b78a1a9a420358d38cbbeee",
+      "channel": "TIMI-68",
+      "frames": 1,
+      "captured_at": "2026-12-14T00:51:28.029005"
+    },
+    {
+      "scan_key": "abd32201adc38b11f139028bfd7f2ce44910cd2578b0cf128d296768b262ee84",
+      "channel": "TIMI--NO.08",
+      "frames": 260,
+      "captured_at": "2026-12-14T00:26:46.485926"
+    },
+    {
+      "scan_key": "bd2369827deecdf82681e29b1a93874a02a2fb9cdd97c07a89fff1988e31a38a",
+      "channel": "TIMI-NeWs",
+      "frames": 1,
+      "captured_at": "2026-12-14T01:14:26.455027"
+    },
+    {
+      "scan_key": "812c041a7771caa0a9a508b945fc729718b53773ef97111f796ef504dca09b6e",
+      "channel": "TIMI-68",
+      "frames": 1,
+      "captured_at": "2026-12-14T01:15:35.517940"
+    },
+    {
+      "scan_key": "af0400118ddf78a6bc8b9c07aa55d9f8825a8aa6176fd1af4224cc7f7caaf8b9",
+      "channel": "TIMI--NO.08",
+      "frames": 334,
+      "captured_at": "2026-12-14T00:26:46.485926"
+    },
+    {
+      "scan_key": "0de858c190e4c054bb3ebe3b2751a9d13c962436e2f67d66a0ed19e64861ffca",
+      "channel": "TIMI-68",
+      "frames": 16,
+      "captured_at": "2026-12-14T08:31:54.972866"
+    },
+    {
+      "scan_key": "98e7efd70ccf1614925853f32fa0c0fc4b8a9958ca18f49a4c97a2e94f42de51",
+      "channel": "TIMI-68",
+      "frames": 38,
+      "captured_at": "2026-12-14T08:43:09.809301"
+    },
+    {
+      "scan_key": "aa1c9d6d737f198747f9fbda7e2a28b7784405ddf9e93c611466bbbe32bcd211",
+      "channel": "TIMI--NO.08",
+      "frames": 502,
+      "captured_at": "2026-12-14T00:26:46.485926"
+    },
+    {
+      "scan_key": "3efc6cbbebd3403895b9a2cbe485cbcda84100b9231a6a1d930e5d2393d8075d",
+      "channel": "TIMI-68",
+      "frames": 611,
+      "captured_at": "2026-12-14T08:58:24.911594"
+    },
+    {
+      "scan_key": "2e89088147d17e6739960da5b521af3c15aac5d3fdf104b8b68340081c327505",
+      "channel": "TIMI--NO.08",
+      "frames": 687,
+      "captured_at": "2026-12-14T00:26:46.485926"
+    },
+    {
+      "scan_key": "7fb30e99c195fafd91889136dcd4fbb7fc5a761eaa81c244623d2b067b59b866",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 4,
+      "captured_at": "2026-12-15T00:14:40.704910"
+    },
+    {
+      "scan_key": "7f73daf43cd4abee64a5fc00ab075e3b81e4ea72369c865fc2d17f41a1555898",
+      "channel": "TIMI Mall",
+      "frames": 2,
+      "captured_at": "2026-12-15T00:15:20.303243"
+    },
+    {
+      "scan_key": "2ddd58619a5be7f9770c202be3ed6b363c13333108dbb9fa7c7d6e0296289c78",
+      "channel": "TIMI-68",
+      "frames": 2,
+      "captured_at": "2026-12-15T00:21:37.076706"
+    },
+    {
+      "scan_key": "e939b43d6a304fa557561fc3e2c1553a20d46b24f1bd8fc818f972ae9dd7bd70",
+      "channel": "TIMI--NO.08",
+      "frames": 1,
+      "captured_at": "2026-12-15T00:22:07.144728"
+    },
+    {
+      "scan_key": "e83f14ff317df2ddc688afd79bafe553cd34738816679df522a196a4e2c4873a",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 11,
+      "captured_at": "2026-12-15T00:31:35.927997"
+    },
+    {
+      "scan_key": "b538b6b15106d16c0638f3f79084f603123fac14c401e1af9789722553b64dfb",
+      "channel": "TIMI-68",
+      "frames": 40,
+      "captured_at": "2026-12-15T00:45:25.854910"
+    },
+    {
+      "scan_key": "f6f956bab0722c073dd210e94b4e9f9c56bb0c591bee49f158bfca8758cb55a1",
+      "channel": "TIMI--NO.08",
+      "frames": 17,
+      "captured_at": "2026-12-15T00:48:25.064931"
+    },
+    {
+      "scan_key": "64ad96ca0a1254b7c4a2ef323f12d8d8acffe92c3cce6ea4ab60567220d022a7",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 12,
+      "captured_at": "2026-12-15T00:31:35.927997"
+    },
+    {
+      "scan_key": "3e35691826bdcd89bae180c07b420a94d67400d16e4f08a0d2e775e0d83c5e86",
+      "channel": "TIMI-68",
+      "frames": 314,
+      "captured_at": "2026-12-15T00:45:25.854910"
+    },
+    {
+      "scan_key": "bdd4fc5a7df987da81e5b434205059341c8a063081c61a5426869e716e819269",
+      "channel": "TIMI--NO.08",
+      "frames": 157,
+      "captured_at": "2026-12-15T00:48:25.064931"
+    },
+    {
+      "scan_key": "20500d83ea57fb8a9fc109592682afe10ecb74aa3ebcf6159f0927958266169f",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 31,
+      "captured_at": "2026-12-15T00:31:35.927997"
+    },
+    {
+      "scan_key": "9392f4cca770621f29350d75d1f7293c506e2eabdfc39a04cf4f3588a7d29543",
+      "channel": "TIMI-68",
+      "frames": 46,
+      "captured_at": "2026-12-15T00:45:25.854910"
+    },
+    {
+      "scan_key": "0dfaeec4c7743dd74339e8c65c092290394080fec6bc2faea9d79a501ae92b2d",
+      "channel": "TIMI--NO.08",
+      "frames": 750,
+      "captured_at": "2026-12-15T00:48:25.064931"
+    },
+    {
+      "scan_key": "5e57f6ea2736ce538419c582af0eaf4c671d03941711eb3fcdb9504d9813f37b",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 30,
+      "captured_at": "2026-12-15T00:31:35.927997"
+    },
+    {
+      "scan_key": "37edbc93eeb327e84e6302f107348fcba6881420e7471657fe182111e67895e6",
+      "channel": "TIMI-68",
+      "frames": 318,
+      "captured_at": "2026-12-15T00:45:25.854910"
+    },
+    {
+      "scan_key": "846f8421e2723fabeafb93eba7d6810061941cef58062eabf49f935a85cccf77",
+      "channel": "TIMI-68",
+      "frames": 45,
+      "captured_at": "2026-12-15T00:45:25.854910"
+    },
+    {
+      "scan_key": "462f53870e46f57c18737e5b65a32880b4219d5a4ad98d57b073afe9d2fa7a88",
+      "channel": "TIMI--NO.08",
+      "frames": 752,
+      "captured_at": "2026-12-15T00:48:25.064931"
+    },
+    {
+      "scan_key": "3b047694285f84489549bb262132ee9543991e317bb31a0559d8bc3fdc07eaf3",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-16T00:02:02.981489"
+    },
+    {
+      "scan_key": "bcbba54abf2fd20a1f295e01629a9cec8b174a6b96b583c7e25f8921b8c44f31",
+      "channel": "Parceiro sénior.",
+      "frames": 11,
+      "captured_at": "2026-12-16T00:02:41.190932"
+    },
+    {
+      "scan_key": "5eed81a487077a47da12ed649a4020bf0e88a735d4cd936ac2765ffede56b76f",
+      "channel": "Parceiro sénior.",
+      "frames": 18,
+      "captured_at": "2026-12-16T00:02:41.190932"
+    },
+    {
+      "scan_key": "1d0e5785a8265628edcde56458e3cce04a32d3a477e553f126164dcad135d63f",
+      "channel": "Parceiro sénior.",
+      "frames": 23,
+      "captured_at": "2026-12-16T00:02:41.190932"
+    },
+    {
+      "scan_key": "0de09c1b7b963d58844c5d09501fb966ee82e9127bc9ead78a00fea42d65d6af",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 8,
+      "captured_at": "2026-12-16T00:12:07.717663"
+    },
+    {
+      "scan_key": "4ea1ae7498d25c8f8b7c1dd6618e694b218fac54c7e08650d775a58a354971da",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-16T00:22:20.300429"
+    },
+    {
+      "scan_key": "8aebd1f1d84fe67a7c793bdcdc0777959f642b07bad06f47c4eb4dccb2a3205f",
+      "channel": "TIMI-NeWs",
+      "frames": 16,
+      "captured_at": "2026-12-16T00:27:17.968316"
+    },
+    {
+      "scan_key": "bb285015b46ab33e68fc2d0ec5f0f37f4a79f8f4fc656220717f891610b997ee",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 6,
+      "captured_at": "2026-12-16T00:28:53.913492"
+    },
+    {
+      "scan_key": "7d2d8a261c43d8a7663271dc032f4f5eee7e7e132ceba97e84c07c7ba2306a75",
+      "channel": "TIMI Mall",
+      "frames": 10,
+      "captured_at": "2026-12-16T00:29:48.068265"
+    },
+    {
+      "scan_key": "3b73109ddf3b71cd7dddc090ff6b5cb01bb82bac1a3661a3a0eda63b5fbcaccd",
+      "channel": "TIMI-68",
+      "frames": 13,
+      "captured_at": "2026-12-16T00:31:58.220781"
+    },
+    {
+      "scan_key": "36b3df8365d0941102f11045cda1190bebf0a2d1f66729e8c54a20043af12c93",
+      "channel": "TIMI-NeWs",
+      "frames": 12,
+      "captured_at": "2026-12-16T00:27:17.968316"
+    },
+    {
+      "scan_key": "0e56a89477353c7be6d4ea54d2d884ed2cb1727803c8618d1a1427426a3d2f5a",
+      "channel": "Theodore.Grupo de Agentes20",
+      "frames": 26,
+      "captured_at": "2026-12-16T00:28:53.913492"
+    },
+    {
+      "scan_key": "6f200acac0b83ea2192297730e0c19c010bf05df657b7e1b97decbbd9a135318",
+      "channel": "TIMI-68",
+      "frames": 186,
+      "captured_at": "2026-12-16T00:31:58.220781"
+    },
+    {
+      "scan_key": "e6465c7cd3870a07caca35b2fad09d0f0f73d1a561c33525d624eafd149b5000",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 47,
+      "captured_at": "2026-12-16T00:12:07.717663"
+    },
+    {
+      "scan_key": "8dcdae8da30b366e472ba77766f259f07d8e41caef3cbc079a699f4246bc6d0c",
+      "channel": "TIMI-68",
+      "frames": 371,
+      "captured_at": "2026-12-16T00:31:58.220781"
+    },
+    {
+      "scan_key": "018d0fa639f6ae872030b7d4ed0ec9d6248288d3803cbf7ca51d69417a68832d",
+      "channel": "TIMI-68",
+      "frames": 530,
+      "captured_at": "2026-12-16T00:31:58.220781"
+    },
+    {
+      "scan_key": "c27b8b5b85aec12c1b2407792b473d98861967e1486e50319065ac07bb40cbae",
+      "channel": "TIMI PORTUGAL DREAM TEAM",
+      "frames": 1,
+      "captured_at": "2026-12-17T00:01:45.366057"
+    },
+    {
+      "scan_key": "f03afec848d449804b2a6bdc15218fe31606cfcc5428f082e91e9deae75d519b",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-17T00:02:17.886511"
+    },
+    {
+      "scan_key": "588fe8f5f5581686e4d48710218db63af8af3f31eb39cc435622def33396c06d",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 4,
+      "captured_at": "2026-12-17T00:23:52.263849"
+    },
+    {
+      "scan_key": "ea1cb0e7c8726ed606f556b3c8c3fbb27b81a1a01c5827304aab05aea29028b6",
+      "channel": "TIMI--NO.08",
+      "frames": 11,
+      "captured_at": "2026-12-17T01:00:39.132242"
+    },
+    {
+      "scan_key": "62d4e8921dd2e40f96084604c142a9b27874e47506050e795f91894bbe8e6840",
+      "channel": "TIMI--NO.08",
+      "frames": 25,
+      "captured_at": "2026-12-17T01:00:39.132242"
+    },
+    {
+      "scan_key": "b6184e806205e544c64072a03774f719d77ee13f3944d6ecfe8160db93a684f5",
+      "channel": "TIMI--NO.08",
+      "frames": 87,
+      "captured_at": "2026-12-17T01:00:39.132242"
+    },
+    {
+      "scan_key": "b953c58047365a5333a5c2d6ca549a9e49d66b54f630ee241643976481c81319",
+      "channel": "TIMI--NO.08",
+      "frames": 76,
+      "captured_at": "2026-12-17T01:00:39.132242"
+    },
+    {
+      "scan_key": "9d7bf2bbb751a618d151b686b4f41eb4dba0f5222ec0d7a4ed5835dc483ff495",
+      "channel": "TIMI--NO.08",
+      "frames": 108,
+      "captured_at": "2026-12-17T01:00:39.132242"
+    },
+    {
+      "scan_key": "280818434dc9381d0dba8b6b8c37013ed01c3e7bb0647b575f7609c066eb84d0",
+      "channel": "TIMI--NO.08",
+      "frames": 115,
+      "captured_at": "2026-12-17T01:00:39.132242"
+    },
+    {
+      "scan_key": "93c4b244262d8bbaea974c94ca42d0984a0e9bc1596b71cb9ad6d6b20e517437",
+      "channel": "TIMI--NO.08",
+      "frames": 461,
+      "captured_at": "2026-12-17T01:00:39.132242"
+    },
+    {
+      "scan_key": "a0df23fff39243298f091e19b70c162dcd21fd3f3be7a027792bc98c904fb4ab",
+      "channel": "TIMI--NO.08",
+      "frames": 128,
+      "captured_at": "2026-12-17T01:00:39.132242"
+    },
+    {
+      "scan_key": "ad7917f94182f248c797fabd95a19c37bac2801630021512aab64f9b355017f0",
+      "channel": "Parceiro sénior.",
+      "frames": 3,
+      "captured_at": "2026-12-18T00:11:32.320561"
+    },
+    {
+      "scan_key": "b39e3eefc66b05701c1d544e7d213e5e2b0c9dd88be4471fb879b367461b47d9",
+      "channel": "TIMI Mall",
+      "frames": 8,
+      "captured_at": "2026-12-18T00:17:07.684906"
+    },
+    {
+      "scan_key": "c36f27a6a24b05a284ada5d38ec81e0240f7ab672f43cf36d5eca88fb03184eb",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 104,
+      "captured_at": "2026-12-18T00:18:02.790164"
+    },
+    {
+      "scan_key": "de05c3af3272cdbe6aff1c0e0938ffc9a0b8aefb7ff8a69db0a9633a396ca85f",
+      "channel": "TIMI-68",
+      "frames": 289,
+      "captured_at": "2026-12-18T00:29:42.979040"
+    },
+    {
+      "scan_key": "d6e03ced0cd129485b5550c6e036fc7257efaea3f1c6d4e9dce75169768e4e9d",
+      "channel": "TIMI-68",
+      "frames": 501,
+      "captured_at": "2026-12-18T00:55:23.493227"
+    },
+    {
+      "scan_key": "f395e96a1f25e5ab950586143714b93996b9f40a7c1f94aac99ab132db0d3863",
+      "channel": "TIMI-68",
+      "frames": 2,
+      "captured_at": "2026-12-18T01:56:46.589484"
+    },
+    {
+      "scan_key": "9ad390a5b9985e4f185d3ce586420b48f5ade89893b80e5a277c791ade404402",
+      "channel": "TIMI--NO.08",
+      "frames": 741,
+      "captured_at": "2026-12-18T01:57:14.691367"
+    },
+    {
+      "scan_key": "16932eb9e952e520bbe23033b64863a1cf7589c8c1f74c3a13b284750799b1a9",
+      "channel": "TIMI--NO.08",
+      "frames": 741,
+      "captured_at": "2026-12-18T01:57:14.691367"
+    },
+    {
+      "scan_key": "52d26d34d9529a06060f9afa576357757c940672b36ccaa114446544c035f06a",
+      "channel": "TIMI--NO.08",
+      "frames": 780,
+      "captured_at": "2026-12-18T01:57:14.691367"
+    },
+    {
+      "scan_key": "f06337c44802efc2ea874590a41000dae97177e69d8f74da98f3fe5a0ad954d7",
+      "channel": "TIMI--NO.08",
+      "frames": 780,
+      "captured_at": "2026-12-18T01:57:14.691367"
+    },
+    {
+      "scan_key": "3c3f5adbcc7a4ed0d569f8a3014f25023884a98b763afcd59a164d4c87230b4a",
+      "channel": "TIMI--NO.08",
+      "frames": 780,
+      "captured_at": "2026-12-18T01:57:14.691367"
+    },
+    {
+      "scan_key": "983e25a2c70073bb1d0afbbff4927a797e6ef1c94a9b5ed01ada264074e55781",
+      "channel": "TIMI--NO.08",
+      "frames": 779,
+      "captured_at": "2026-12-18T01:57:14.691367"
+    },
+    {
+      "scan_key": "08c50d17c98993e5856ef41cb0ba919cbd2337927bd6cd872bb1982ff48afa94",
+      "channel": "TIMI--NO.08",
+      "frames": 779,
+      "captured_at": "2026-12-18T01:57:14.691367"
+    },
+    {
+      "scan_key": "a20b118a6c9ba5594cabbc857c950fc5977948708cfe813d2e28789feed14e88",
+      "channel": "TIMI-68",
+      "frames": 46,
+      "captured_at": "2026-12-18T03:19:35.285913"
+    },
+    {
+      "scan_key": "89d15df39958f6573dcf4d28ac20f1bd68ac2350b0ef8e427288f5732c18f27a",
+      "channel": "TIMI-68",
+      "frames": 46,
+      "captured_at": "2026-12-18T03:24:06.120562"
+    },
+    {
+      "scan_key": "af2b128d873738c5a5c96c233927c1c22b9d613c1bdc8ca50cbd6a95895d63b4",
+      "channel": "TIMI--NO.08",
+      "frames": 784,
+      "captured_at": "2026-12-18T01:57:14.691367"
+    },
+    {
+      "scan_key": "6105aee5ce059142ea1312e743109d8f61bddf91f72c5014f67688bb0429d7c7",
+      "channel": "TIMI--NO.08",
+      "frames": 798,
+      "captured_at": "2026-12-18T01:57:14.691367"
+    },
+    {
+      "scan_key": "4b60278d9659e6258d1320459ef48a1e467c5ff4a2556b44fc72384982d9a363",
+      "channel": "TIMI--NO.08",
+      "frames": 978,
+      "captured_at": "2026-12-18T01:57:14.691367"
+    }
+  ]
+}
