@@ -3221,3 +3221,143 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/e4261d3f0cb4d2105be61565df975246a129af93ffa2159aaa102929acf964b2.png)
 [Contexto 9](../../assets/originals/e62f0dbe39af9192e6e034d21c6f80b1a0fd6fdcd1d3490ce0ff16793f8c8f95.png)
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/46e74bae98c08b20e54cb37ee316c52d3f49520bec6e409b4ddff1b281f817c0.png)
+
+```text
+YARA VARELA, [2026.12.17 21:40]
+0.85
+
+Paulo, [2026.12.17 21:40]
+0,92
+
+Machado, [2026.12.17 21:40]
+.67
+
+Tiago, [2026.12.17 21:40]
+0.64
+
+Martins, [2026.12.17 21:40]
+0.81
+
+OC, [2026.12.17 21:40]
+0,93
+
+Suely Domingues, [2026.12.17 21:40]
+0,03
+
+Mariana, [2026.12.17 21:40]
+0.34
+
+João Batista, [2026.12.17 21:40]
+0.52
+
+Simão, [2026.12.17 21:40]
+0.68
+
+Said Ali, [2026.12.17 21:40]
+[ Foto ]
+
+Dulce, [2026.12.17 21:40]
+0.94
+
+Ramos, [2026.12.17 21:40]
+0.65
+
+Marlon Domingues, [2026.12.17 21:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e62f0dbe39af9192e6e034d21c6f80b1a0fd6fdcd1d3490ce0ff16793f8c8f95.png)
+[Contexto 2](../../assets/originals/ba793145273b7cfba271e43e9d8a094744cc75eaa6cc4e84063d30c47395cf9e.png)
+[Contexto 3](../../assets/originals/b770edfbbbfcaa7faf2c1405013fa6b997c0dd3a3b28f83a58dd0f42447823f1.png)
+[Contexto 4](../../assets/originals/ae83276ac66eed9fb6126fb713f53df7c3de2d27c7c320e162d2a467e1ff803f.png)
+[Contexto 5](../../assets/originals/db29ac8e60c72fa4b69a8a98501ee59da62d436f3cda01209e42ba0e715ce67d.png)
+[Contexto 6](../../assets/originals/30e779e9c4c4f511254f43f76aad19759525d11199ad0275fc3ca15fbd5ffd3e.png)
+[Contexto 7](../../assets/originals/a0796b51f8fc50661d24a48fc96e15bc47d39fd5d0befbbc85bb47786886044c.png)
+[Contexto 8](../../assets/originals/46e74bae98c08b20e54cb37ee316c52d3f49520bec6e409b4ddff1b281f817c0.png)
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/c9679ac84e6919253edb8fea1bdcc761f9a3343ce1e56434c88dbd8df6361cea.png)
+
+```text
+Dulce, [2026.12.17 21:40]
+Ioga, meditação, pilates
+
+Adaisa, [2026.12.17 21:40]
+bora lá vamos
+
+seven, [2026.12.17 21:40]
+eu gosto de falar várias línguas.  É muito bom.ja falo 7.
+
+Salomé, [2026.12.17 21:40]
+dar a volta ao mundo numa bicicleta da Timi é que é 😜
+
+Alexandre Souza - Brasil, [2026.12.17 21:40]
+😂
+
+Natalya 🌺, [2026.12.17 21:40]
+0.16
+
+Theodore, [2026.12.17 21:40]
+🙊🙊Muito fixe.
+
+Marlon Domingues, [2026.12.17 21:40]
+0.34
+
+Sónia Santos, [2026.12.17 21:40]
+😆🤣😆
+
+Gustavo Gomes, [2026.12.17 21:40]
+0.52
+
+Papi, [2026.12.17 21:40]
+0.07
+
+YARA VARELA, [2026.12.17 21:40]
+0.85
+
+Paulo, [2026.12.17 21:40]
+0,92
+
+Machado, [2026.12.17 21:40]
+.67
+
+Tiago, [2026.12.17 21:40]
+0.64
+
+Martins, [2026.12.17 21:40]
+0.81
+
+OC, [2026.12.17 21:40]
+0,93
+
+Suely Domingues, [2026.12.17 21:40]
+0,03
+
+Mariana, [2026.12.17 21:40]
+0.34
+
+João Batista, [2026.12.17 21:40]
+0.52
+
+Simão, [2026.12.17 21:40]
+0.68
+
+Said Ali, [2026.12.17 21:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46e74bae98c08b20e54cb37ee316c52d3f49520bec6e409b4ddff1b281f817c0.png)
+[Contexto 2](../../assets/originals/553d780d52d0c610f930e84db69ad514022924ebecf895d156b883ec885cbdeb.png)
+[Contexto 3](../../assets/originals/9c7bedbd2466c6d44b89c0fc7ec34b1da4b5953ef3dc72c0adf54a59ae35e98f.png)
+[Contexto 4](../../assets/originals/7c01a2aa9beeab0f37f3a122fa1fadbe8f516b9ea7ea0381f488bb9956a85de3.png)
+[Contexto 5](../../assets/originals/0d96ef555eab5f5ee8385f20ad8e13109f1b978cde7ee828b545e6c5a69136b4.png)
+[Contexto 6](../../assets/originals/97db2a77e2f9f75eca6efff184f709b61eaf435b11bf86a4012249cc6b94eb97.png)
+[Contexto 7](../../assets/originals/0d9768c0d258c3519cf2e2bf55cf8740dff454f2e6ad224bede75e31530f5506.png)
+[Contexto 8](../../assets/originals/c9679ac84e6919253edb8fea1bdcc761f9a3343ce1e56434c88dbd8df6361cea.png)
+
