@@ -4259,3 +4259,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6d70f933da2c1232f001565abbbc14f7e581c41bbc5b8da5b05d83272faa66ab.png)
 [Contexto 8](../../assets/originals/94c4a889d9a53e32743bcfce0a1e48e0af867058cd80a8034538c1145787228f.png)
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/e39bfc4d1f951a784c16f7190036b5f3b43f27b8b7c3bb44adef97ba6a29fdd4.png)
+
+```text
+maria quintinhas, [2026.12.17 21:34]
+theodore se quer ver o fim da terra venha visitar o algarve  sagres e o fim da terra
+
+Gustavo Gomes, [2026.12.17 21:34]
+bung jump,   paraquedas e tal
+
+Cristina, [2026.12.17 21:34]
+Boa noite TIMI
+
+Nilza Batista, [2026.12.17 21:34]
+boa noite timi
+
+Machado, [2026.12.17 21:34]
+já eu gosto de dançar 💃🏻💃🏻💃🏻💃🏻
+
+Fernando, [2026.12.17 21:34]
+Theodore, me leva?
+
+michele, [2026.12.17 21:35]
+vamos dançar kkkkk
+
+Adaisa, [2026.12.17 21:35]
+😅😅😅😅😅😅
+
+seven, [2026.12.17 21:35]
+eu mandava muitas pessoas pro fim da terra de boa vontade😅🤣
+
+Alexandra Salvador, [2026.12.17 21:35]
+😍😍😍
+
+Gustavo Gomes, [2026.12.17 21:35]
+eu gosto de motas
+
+Theodore, [2026.12.17 21:35]
+KKK
+
+melo, [2026.12.17 21:35]
+Pular de paraquedas é top demais 😅
+
+Andrea Bispo, [2026.12.17 21:35]
+Eu também tenho o mesmo sonho. 🤔
+
+Gustavo Gomes, [2026.12.17 21:35]
+viajar de motas
+
+Carla, [2026.12.17 21:35]
+Eu ouvir musicas
+
+Lana, [2026.12.17 21:35]
+🤣🤣🤣🤣
+
+Theodore, [2026.12.17 21:35]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.17 21:35]
+Quero um bom dinheiro para ir até a Inglaterra ter um churrasco na sua casa Theodore 😎
+
+Carla, [2026.12.17 21:35]
+Cinema
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3159046fab69d69ceb100218fe932f2b61b7fe3d0f79725e89cded8c76db0aca.png)
+[Contexto 2](../../assets/originals/c419b6ef234b030c38c42fe1a263945b8bd0d011b67d25dc0df70cdb20d43b18.png)
+[Contexto 3](../../assets/originals/aaa464351e71d5cd75663764ce911c30aeec70cfbbd4fbe020a0a222fcdc1859.png)
+[Contexto 4](../../assets/originals/fbb2acf3047b6722d2020758b74c4866d32907117fc765406b41f21d11437775.png)
+[Contexto 5](../../assets/originals/bf19c82803fdddc9c765428edee3c1afa719796c4595273e446a497eb13e39ca.png)
+[Contexto 6](../../assets/originals/3bc86cfbf8d7aba343c7a9df0959d7c39cd8dcdb1d32b375b04590192db1384f.png)
+[Contexto 7](../../assets/originals/d2becc82f915b257122a1547b21246f03c86d85973e3be54fd5740bf373836f7.png)
+[Contexto 8](../../assets/originals/e39bfc4d1f951a784c16f7190036b5f3b43f27b8b7c3bb44adef97ba6a29fdd4.png)
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/4e1b203bb05927fe81d6a1b347669728308e0258956ecee1b19fcdbfef035e92.png)
+
+```text
+Paulo Ramalho, [2026.12.17 21:33]
+mergulho adorava fazer  e paraquedismo top
+
+Ana, [2026.12.17 21:34]
+😂😂😂😂😂
+
+Victor, [2026.12.17 21:34]
+Boa noite timi
+
+susana, [2026.12.17 21:34]
+nem pensar
+
+risi loja, [2026.12.17 21:34]
+Ahahah
+
+Jorgedias, [2026.12.17 21:34]
+🤣🤣🤣🤣
+
+Maria, [2026.12.17 21:34]
+é para sermos criativos
+
+michele, [2026.12.17 21:34]
+🤣🤣🤣
+
+Sandra sousa, [2026.12.17 21:34]
+desejo que realize seus sonhos Theodoro
+
+paulo h, [2026.12.17 21:34]
+Vamos fazer hopejump !!
+
+maria quintinhas, [2026.12.17 21:34]
+theodore se quer ver o fim da terra venha visitar o algarve  sagres e o fim da terra
+
+Gustavo Gomes, [2026.12.17 21:34]
+bung jump,   paraquedas e tal
+
+Cristina, [2026.12.17 21:34]
+Boa noite TIMI
+
+Nilza Batista, [2026.12.17 21:34]
+boa noite timi
+
+Machado, [2026.12.17 21:34]
+já eu gosto de dançar 💃🏻💃🏻💃🏻💃🏻
+
+Fernando, [2026.12.17 21:34]
+Theodore, me leva?
+
+michele, [2026.12.17 21:35]
+vamos dançar kkkkk
+
+Adaisa, [2026.12.17 21:35]
+😅😅😅😅😅😅
+
+seven, [2026.12.17 21:35]
+eu mandava muitas pessoas pro fim da terra de boa vontade😅🤣
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e39bfc4d1f951a784c16f7190036b5f3b43f27b8b7c3bb44adef97ba6a29fdd4.png)
+[Contexto 2](../../assets/originals/7367affc19700618c4638b919e117729e9e6e249e4693124d17d88035522bc5b.png)
+[Contexto 3](../../assets/originals/1f659248dbef1517930a22577c8c87d317e1e9232a1793627db5e9c1f99ce82b.png)
+[Contexto 4](../../assets/originals/22f3eed2dcbc2d99ed5dbfc181a6e76e5fa90fc1d8b10264c535890725fad37f.png)
+[Contexto 5](../../assets/originals/89670c72ee337f4753496f0048364e0ed1979f1a441976e7b55877b032224f8f.png)
+[Contexto 6](../../assets/originals/084a0eca6accaa083ba7dc2c8232204983f8380a07bf9c14266a891e32861471.png)
+[Contexto 7](../../assets/originals/84781561310276caa819ee232af3a5c1b8b95a562a44f7a5ee1195ac65d0ad5a.png)
+[Contexto 8](../../assets/originals/4e1b203bb05927fe81d6a1b347669728308e0258956ecee1b19fcdbfef035e92.png)
+
