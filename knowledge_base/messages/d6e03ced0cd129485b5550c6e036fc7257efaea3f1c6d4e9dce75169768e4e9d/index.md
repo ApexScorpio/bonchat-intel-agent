@@ -8226,3 +8226,224 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bd096089c754611d170ac72a0f9276addddd48642b1f403cfa5bf38293ce2d87.png)
 [Contexto 8](../../assets/originals/eb28c6ccc6acd19f67bdf0ca833f5aa26121fa78694e2f64878199513481ceeb.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/782fec8d0aa856ff3bc6ddb4cbaa76ddc35f894ca234651c9755ff70637e3c39.png)
+
+```text
+renato, [2026.12.17 20:56]
+Presente
+
+Rick, [2026.12.17 20:56]
+boa noite a todos
+
+Daisy, [2026.12.17 20:56]
+👋🏻
+
+alan, [2026.12.17 20:56]
+boa noite pessoal
+
+Regina Marcelo, [2026.12.17 20:56]
+[ Foto ]
+
+Braz, [2026.12.17 20:56]
+🙋
+
+RBP, [2026.12.17 20:56]
+[ Foto ]
+
+Daisy, [2026.12.17 20:56]
+Pronta para mais uma interação
+
+Angela Sousa, [2026.12.17 20:56]
+[ Foto ]
+
+Laura, [2026.12.17 20:56]
+boa noite
+
+Anibal, [2026.12.17 20:57]
+como sempre boas carissimos.
+
+silvia marcelino, [2026.12.17 20:57]
+Boa noite
+
+Amaral, [2026.12.17 20:57]
+Boa noite pessoal
+
+kaue, [2026.12.17 20:57]
+Boa noite
+
+jorge ssntos, [2026.12.17 20:57]
+[ Foto ]
+
+Aliona, [2026.12.17 20:57]
+presente
+
+Anibal, [2026.12.17 20:57]
+prestes a começar mais uma interação!
+
+Igor, [2026.12.17 20:58]
+Presente
+
+cintia cortes, [2026.12.17 20:58]
+Boa noite eeeee
+
+Luís, [2026.12.17 20:58]
+Presente para reunião
+
+Ailine, [2026.12.17 20:58]
+boa noite presente
+
+Hugo, [2026.12.17 20:58]
+Presente
+
+Ediney007, [2026.12.17 20:58]
+boa noite
+
+Carlos, [2026.12.17 20:58]
+presente
+
+Elena, [2026.12.17 20:59]
+presente
+
+Luciana Monteiro, [2026.12.17 20:59]
+boa noite
+
+barata, [2026.12.17 20:59]
+Cá estamos🙏🥰
+
+Alis, [2026.12.17 20:59]
+🫡
+
+Ediney007, [2026.12.17 20:59]
+presente
+
+F.lopes, [2026.12.17 20:59]
+presente
+
+Ligia, [2026.12.17 20:59]
+boa noite pessoal
+
+Max, [2026.12.17 20:59]
+presente
+
+alan, [2026.12.17 20:59]
+presente para a reuniao
+
+Rick, [2026.12.17 20:59]
+presente
+
+Diego, [2026.12.17 20:59]
+Boa noite presente
+
+ina, [2026.12.17 20:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb28c6ccc6acd19f67bdf0ca833f5aa26121fa78694e2f64878199513481ceeb.png)
+[Contexto 2](../../assets/originals/c08dada2c63f2da2df1aa12b2f7b1edf4c69c65e12e1edd6ba903bca19e3df73.png)
+[Contexto 3](../../assets/originals/244844d58557c5cc385406860d849b03d3cad3ed9b69ef937ff47b0e91090bf8.png)
+[Contexto 4](../../assets/originals/8a475b4718ee3b0066056b56386740f196401a9ef6bca037313f8019f17d834e.png)
+[Contexto 5](../../assets/originals/80dc124d1cd79b700a081d3b6cfc9f5cec8d14ebb040eb11eef42ccb750c4904.png)
+[Contexto 6](../../assets/originals/74dda1566da3cbd8baf7b0fa1fd55254bb40840d9e9410602e8a0a5e70fd5b91.png)
+[Contexto 7](../../assets/originals/7deb43b1c9697b8e6d6600e5d10b86485048d6ac5133ec4b910892dd5dac48fd.png)
+[Contexto 8](../../assets/originals/782fec8d0aa856ff3bc6ddb4cbaa76ddc35f894ca234651c9755ff70637e3c39.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/6f6fad1af0c4ef1598c3a888ae828f7dade64f61dc37ffb140151b24fe7ed5bb.png)
+
+```text
+Elena Marjineanu, [2026.12.17 20:53]
+[ Foto ]
+
+cris, [2026.12.17 20:53]
+presente 🎁
+
+cris, [2026.12.17 20:53]
+boa noite
+
+Gicu, [2026.12.17 20:53]
+[ Foto ]
+
+Minda, [2026.12.17 20:53]
+Boa noite
+
+marinho, [2026.12.17 20:53]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.17 20:53]
+[ Foto ]
+
+Arlete, [2026.12.17 20:53]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.17 20:53]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.17 20:53]
+🎉🎉🎉Esperamos ver mais parceiros a partilhar vídeos em que recebem o capital e o rendimento depois de o produto com benefícios vencer, para que os outros parceiros também possam ver. Isto ajuda os novos membros a compreender que o processo de levantamento da TIMI é seguro e fiável. Cada partilha tua está a ajudar os novos membros do grupo a criar confiança; todos são também bem-vindos a partilhar ativamente os vossos registos reais de chegada dos fundos à conta!
+
+luiza, [2026.12.17 20:54]
+boa  noite
+
+Silvia Marjineanu, [2026.12.17 20:54]
+[ Foto ]
+
+Paula, [2026.12.17 20:54]
+esta campanha é excelente
+
+silva, [2026.12.17 20:54]
+presente
+
+Brito, [2026.12.17 20:54]
+[ Foto ]
+
+Telma Queiroz, [2026.12.17 20:55]
+Boa noite!🙏❤️
+
+Priscila, [2026.12.17 20:55]
+Boa noite a todos!
+
+renato, [2026.12.17 20:55]
+Boa noite a todos
+
+renato, [2026.12.17 20:56]
+Presente
+
+Rick, [2026.12.17 20:56]
+boa noite a todos
+
+Daisy, [2026.12.17 20:56]
+👋🏻
+
+alan, [2026.12.17 20:56]
+boa noite pessoal
+
+Regina Marcelo, [2026.12.17 20:56]
+[ Foto ]
+
+Braz, [2026.12.17 20:56]
+🙋
+
+RBP, [2026.12.17 20:56]
+[ Foto ]
+
+Daisy, [2026.12.17 20:56]
+Pronta para mais uma interação
+
+Angela Sousa, [2026.12.17 20:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/00220adba5564439892e891919faa8fdeaf66a79e414530b86ce756aa06d77e9.png)
+[Contexto 2](../../assets/originals/b5311d60e0ead36ade295dca8fe758162f27dc96387c9558fa12402bb202b4b5.png)
+[Contexto 3](../../assets/originals/d6b3bafc5134c4319fadb51f5d3d4dd29787a3fbf105368989776775a069f881.png)
+[Contexto 4](../../assets/originals/a34f8c60f170ac1fb5aede57ee7c39048f3e2e1019b720ee64b2451a8aeedfb2.png)
+[Contexto 5](../../assets/originals/000b79c3748a43c85386f94bc3be327a13de3f9168c401f58976acf8e0090f20.png)
+[Contexto 6](../../assets/originals/76cbb0bead43463357fefc6b2d7956bcec5c1e8107ba13c622ab9d36035642ee.png)
+[Contexto 7](../../assets/originals/ff9c0ac25ca8bcd33a06a83fb5f5f97fccc4a901f2f2d87a85d5e8f475ca183f.png)
+[Contexto 8](../../assets/originals/6f6fad1af0c4ef1598c3a888ae828f7dade64f61dc37ffb140151b24fe7ed5bb.png)
+
