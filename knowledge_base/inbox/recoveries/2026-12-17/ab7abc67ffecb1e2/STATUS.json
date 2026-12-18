@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T11:41:59.201240",
+  "at": "2026-12-18T11:44:24.787417",
   "mode": "text_only",
   "shift": "RECUPERACAO_17_68",
   "target_date": "2026-12-17",
@@ -7,7 +7,7 @@
   "channels": {
     "TIMI-68": {
       "complete": false,
-      "reason": "grupo/conta não confirmado",
+      "reason": "erro RuntimeError",
       "read_complete": false,
       "scan_key": "89d15df39958f6573dcf4d28ac20f1bd68ac2350b0ef8e427288f5732c18f27a",
       "frames": 46,
@@ -16,7 +16,7 @@
       "native_text_complete": false,
       "native_message_copy_complete": false,
       "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_NATIVE_PARTIAL_MESSAGE_NOT_CONFIRMED",
+      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED",
       "draft_exported": true,
       "native_published": true,
       "archive": "knowledge_base/messages/89d15df39958f6573dcf4d28ac20f1bd68ac2350b0ef8e427288f5732c18f27a/index.md",
@@ -24,7 +24,7 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_published",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [],
   "text_source": "bonchat_native_copy",
@@ -34,7 +34,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 22.375
+    "elapsed_seconds": 40.781
   },
   "purpose": null,
   "scope_id": null,
