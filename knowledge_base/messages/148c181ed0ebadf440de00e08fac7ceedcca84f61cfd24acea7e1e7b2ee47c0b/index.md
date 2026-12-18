@@ -401,3 +401,154 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/1e3c74fef0cbc123ee5e1d56ff6dbcfe5d9d7de2cd7e8c4d1ad727a82645e477.png)
 [Contexto 2](../../assets/originals/f039874d93a81beda543c08da8353272cfe98abdf65f170bcdf9f623a6ce325e.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/647d7189ab0173cd07e1cbd5987ddf3adffebccca5c9c72afb6f354925fe0c10.png)
+
+```text
+Alice, [2026.12.18 10:47]
+[ Foto ]
+
+Celeste, [2026.12.18 10:49]
+[ Foto ]
+
+Celeste, [2026.12.18 10:49]
+Sou a Celeste e hoje recrutei com sucesso 1 novo membro para a equipa,
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de utilização do equipamento T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Alice, [2026.12.18 10:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f039874d93a81beda543c08da8353272cfe98abdf65f170bcdf9f623a6ce325e.png)
+[Contexto 2](../../assets/originals/647d7189ab0173cd07e1cbd5987ddf3adffebccca5c9c72afb6f354925fe0c10.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/3672b255b2a836a8e545b8a0380f7f1ea55e8c23e72c2c7f30a3069b77c0cb09.png)
+
+```text
+Alice, [2026.12.18 10:47]
+[ Foto ]
+
+Celeste, [2026.12.18 10:49]
+[ Foto ]
+
+Celeste, [2026.12.18 10:49]
+Sou a Celeste e hoje recrutei com sucesso 1 novo membro para a equipa,
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de utilização do equipamento T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/647d7189ab0173cd07e1cbd5987ddf3adffebccca5c9c72afb6f354925fe0c10.png)
+[Contexto 2](../../assets/originals/3672b255b2a836a8e545b8a0380f7f1ea55e8c23e72c2c7f30a3069b77c0cb09.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/1273b5d30ba93b4e8207411d10e18f4083e252977ad355a7e68813281fe9dffc.png)
+
+```text
+Sousa, [2026.12.18 10:45]
+Bom dia a toda a equipa TIMI
+
+Alice, [2026.12.18 10:47]
+[ Foto ]
+
+Celeste, [2026.12.18 10:49]
+[ Foto ]
+
+Celeste, [2026.12.18 10:49]
+Sou a Celeste e hoje recrutei com sucesso 1 novo membro para a equipa,
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de utilização do equipamento T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3672b255b2a836a8e545b8a0380f7f1ea55e8c23e72c2c7f30a3069b77c0cb09.png)
+[Contexto 2](../../assets/originals/1273b5d30ba93b4e8207411d10e18f4083e252977ad355a7e68813281fe9dffc.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/d3a87d5ea36123b06c6b754e5ea77654339570eedccd946000009c226e447754.png)
+
+```text
+onesimo maia, [2026.12.18 10:43]
+bom dia
+
+onesimo maia, [2026.12.18 10:44]
+bom dia a todos amigos
+
+Sousa, [2026.12.18 10:45]
+Bom dia a toda a equipa TIMI
+
+Alice, [2026.12.18 10:47]
+[ Foto ]
+
+Celeste, [2026.12.18 10:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1273b5d30ba93b4e8207411d10e18f4083e252977ad355a7e68813281fe9dffc.png)
+[Contexto 2](../../assets/originals/d3a87d5ea36123b06c6b754e5ea77654339570eedccd946000009c226e447754.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/4c7085ad43b059340b6e14cf230bffda8ab74e8857fe97f46ddba1ab01049092.png)
+
+```text
+Anikk, [2026.12.18 10:34]
+Olá a todos, sou a Ani. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Fonseca, [2026.12.18 10:43]
+bom dia a todos
+
+onesimo maia, [2026.12.18 10:43]
+bom dia
+
+onesimo maia, [2026.12.18 10:44]
+bom dia a todos amigos
+
+Sousa, [2026.12.18 10:45]
+Bom dia a toda a equipa TIMI
+
+Alice, [2026.12.18 10:47]
+[ Foto ]
+
+Celeste, [2026.12.18 10:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d3a87d5ea36123b06c6b754e5ea77654339570eedccd946000009c226e447754.png)
+[Contexto 2](../../assets/originals/4c7085ad43b059340b6e14cf230bffda8ab74e8857fe97f46ddba1ab01049092.png)
+

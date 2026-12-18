@@ -1,0 +1,104 @@
+{
+  "raw_text": "Alice, [2026.12.18 10:47]\r\n[ Foto ]\r\n\r\nCeleste, [2026.12.18 10:49]\r\n[ Foto ]\r\n\r\nCeleste, [2026.12.18 10:49]\r\nSou a Celeste e hoje recrutei com sucesso 1 novo membro para a equipa,\r\n\r\n💰 Nível de adesão do novo membro: 1300 USDT (T4)\r\n💵 Comissão de convite obtida desta vez: 195 USDT\r\n💵 Bónus de recrutamento de 50%: 97,5 USDT\r\n\r\nO meu amigo recebeu 5 dias de utilização do equipamento T5: 63+63+63+63+63=315 USDT\r\n\r\nUm agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏\r\n\r\nAlice, [2026.12.18 10:49]\r\n[ Foto ]",
+  "raw_sha256": "fe7a7bb363753c494625ad1c295656fe3f4d5fa46df580d24da4d746bc0d588d",
+  "native_headers": [
+    {
+      "author": "Alice",
+      "date": "2026-12-18",
+      "time": "10:47",
+      "offset": 0
+    },
+    {
+      "author": "Celeste",
+      "date": "2026-12-18",
+      "time": "10:49",
+      "offset": 39
+    },
+    {
+      "author": "Celeste",
+      "date": "2026-12-18",
+      "time": "10:49",
+      "offset": 80
+    },
+    {
+      "author": "Alice",
+      "date": "2026-12-18",
+      "time": "10:49",
+      "offset": 509
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    717,
+    624
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-18T14:34:57.898655",
+  "clipboard_owner_pid": 57896,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 2.789292500121519,
+      "frame_hash": "1c803f931c3549698e0edd291228c5a2299113755474638171f3849ebbead5f4"
+    },
+    {
+      "count": 4,
+      "retained_before_extension": 4,
+      "wheel_step": 240,
+      "advance_elapsed_seconds": 2.745195500086993,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "93fda1930a51962954a0d1acf3bd22a613331bbfaea15a2f90cb9fe509fc8f3f",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 4.128946000011638,
+  "elapsed_seconds": 10.618745800107718,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "2c7ce6fbc0cbc82d404f4990c97ec41b288c3f5c510767539de27dabfbf306b9",
+    "after_sha256": "2c7ce6fbc0cbc82d404f4990c97ec41b288c3f5c510767539de27dabfbf306b9"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "1c803f931c3549698e0edd291228c5a2299113755474638171f3849ebbead5f4",
+      "original_sha256": "f039874d93a81beda543c08da8353272cfe98abdf65f170bcdf9f623a6ce325e"
+    },
+    {
+      "frame_hash": "93fda1930a51962954a0d1acf3bd22a613331bbfaea15a2f90cb9fe509fc8f3f",
+      "original_sha256": "647d7189ab0173cd07e1cbd5987ddf3adffebccca5c9c72afb6f354925fe0c10"
+    }
+  ],
+  "frame_hash": "93fda1930a51962954a0d1acf3bd22a613331bbfaea15a2f90cb9fe509fc8f3f",
+  "original_sha256": "647d7189ab0173cd07e1cbd5987ddf3adffebccca5c9c72afb6f354925fe0c10",
+  "scan_key": "148c181ed0ebadf440de00e08fac7ceedcca84f61cfd24acea7e1e7b2ee47c0b",
+  "block_id": "5ad27e7d1c62ee7483da62387c86d89d7e9c72d6be18f89a3bb97c011875c8aa",
+  "context_images": [
+    {
+      "frame_hash": "1c803f931c3549698e0edd291228c5a2299113755474638171f3849ebbead5f4",
+      "original_sha256": "f039874d93a81beda543c08da8353272cfe98abdf65f170bcdf9f623a6ce325e",
+      "image": "knowledge_base/assets/originals/f039874d93a81beda543c08da8353272cfe98abdf65f170bcdf9f623a6ce325e.png"
+    },
+    {
+      "frame_hash": "93fda1930a51962954a0d1acf3bd22a613331bbfaea15a2f90cb9fe509fc8f3f",
+      "original_sha256": "647d7189ab0173cd07e1cbd5987ddf3adffebccca5c9c72afb6f354925fe0c10",
+      "image": "knowledge_base/assets/originals/647d7189ab0173cd07e1cbd5987ddf3adffebccca5c9c72afb6f354925fe0c10.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/647d7189ab0173cd07e1cbd5987ddf3adffebccca5c9c72afb6f354925fe0c10.png",
+  "context_image_kind": "conversation_screenshot"
+}
