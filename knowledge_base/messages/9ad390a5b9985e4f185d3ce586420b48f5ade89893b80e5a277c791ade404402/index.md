@@ -6537,3 +6537,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f3541eebe9be7012ec32da50f012fcbfa422cbf8aef665db42259e5e1537c8da.png)
 [Contexto 8](../../assets/originals/45670fb13786e8b364d51ddf7197cabe78e26cf908d05b77acb506d53ebd06d1.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/65ef4ae3760e60759e9b297b78829c5ab17b31d21a06a1f05b434f2b09bc1c64.png)
+
+```text
+João Montes, [2026.12.17 15:58]
+[ Foto ]
+
+TIMI, [2026.12.17 15:58]
+[ Vídeo ]
+
+TIMI, [2026.12.17 15:58]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore!
+
+O Joaquim recrutou com sucesso 5 novos membros num só dia que escolheram o dispositivo T4, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+So, [2026.12.17 15:58]
+[ Foto ]
+
+Castro, [2026.12.17 15:59]
+boa tarde
+
+Edgar, [2026.12.17 15:59]
+[ Foto ]
+
+sousa Pontes, [2026.12.17 15:59]
+Boa tarde
+
+aniluna, [2026.12.17 15:59]
+boa tarde 😊
+
+figueira, [2026.12.17 15:59]
+[ Foto ]
+
+eduardo, [2026.12.17 16:00]
+Quase sextou, povo
+
+aniluna, [2026.12.17 16:00]
+boa tarde 😊
+
+Rita, [2026.12.17 16:00]
+[ Foto ]
+
+Edgar, [2026.12.17 16:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36426054df991be7cfb02556f82b8a2d12de1e480e08f3bcbb707ba8a26beaf7.png)
+[Contexto 2](../../assets/originals/a530e5b225638a7d6522d89672807e26705d49ebee5ec5ab990a6350a840d0e2.png)
+[Contexto 3](../../assets/originals/753479bbe1042ce625fe2b84c3156f7acdff73a035647055a9865f7dc0933c49.png)
+[Contexto 4](../../assets/originals/a9a62ca465a862f3095ae9ac979ec58a806de57fee6143de954aa73a9ff6ce41.png)
+[Contexto 5](../../assets/originals/f90cb9d70eda511d292ed9961db27690b767f74314b5f0ce280e44d84af1ff1c.png)
+[Contexto 6](../../assets/originals/c3fda31f79cdb420c59ba1026519e7bf6136d25fe6c062da0f25b5fea752b5ad.png)
+[Contexto 7](../../assets/originals/fa2865324b9ecdd7359a4cb8fae6cf5094850e2b8bc47f70eb837c167f4567a1.png)
+[Contexto 8](../../assets/originals/65ef4ae3760e60759e9b297b78829c5ab17b31d21a06a1f05b434f2b09bc1c64.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/f120982b810fef3a39b83dbd0117821a82e2aa3011e5d77654467babec31d5ba.png)
+
+```text
+Duarte, [2026.12.17 15:55]
+Certo é assim mesmo eu sinto que eles parecem não saber ler
+
+Nini, [2026.12.17 15:55]
+.
+
+TIMI, [2026.12.17 15:56]
+[ Vídeo ]
+
+Laura, [2026.12.17 15:57]
+boa tarde
+
+mariocosta, [2026.12.17 15:58]
+ou, mesmo com atitude de gozo mandam um "."!?
+
+João Montes, [2026.12.17 15:58]
+[ Foto ]
+
+Braz, [2026.12.17 15:58]
+☺️
+
+TIMI--NO.08, [2026.12.17 15:58]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.17 15:58]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+
+Edgar, [2026.12.17 15:58]
+se for acima vejo o aviso que foi colocado.deixar de enviar boa tarde,bom dia
+
+João Montes, [2026.12.17 15:58]
+Reembolso de jantar de grupo
+
+João Montes, [2026.12.17 15:58]
+[ Foto ]
+
+TIMI, [2026.12.17 15:58]
+[ Vídeo ]
+
+TIMI, [2026.12.17 15:58]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore!
+
+O Joaquim recrutou com sucesso 5 novos membros num só dia que escolheram o dispositivo T4, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+So, [2026.12.17 15:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65ef4ae3760e60759e9b297b78829c5ab17b31d21a06a1f05b434f2b09bc1c64.png)
+[Contexto 2](../../assets/originals/9009d509d7d3cb1ff472869755795201eb6938a282ec2291a81a20ee750617bc.png)
+[Contexto 3](../../assets/originals/dbb20ba885ed8a9041c285182748ac7c01c80dcd57f0dbf70cdda62fa846a350.png)
+[Contexto 4](../../assets/originals/2f6543ef666cd8e0efa8ff338b10891576b2a8cec8c3c3b7219ca6718746a8d3.png)
+[Contexto 5](../../assets/originals/e9b23db2c594ea5ff1b34e02e6a97606ffefe9de850a52249b5ab89f83225d19.png)
+[Contexto 6](../../assets/originals/ed52f690aa246a2f5cd510e0158baa3fb12fb4cd93b7d1d606cf41021f1ebc11.png)
+[Contexto 7](../../assets/originals/c89b4a020cdf56da17ea2fe642beedfe6a1aaedef6ef6df5e5e8d7dd2aa4ea1e.png)
+[Contexto 8](../../assets/originals/f120982b810fef3a39b83dbd0117821a82e2aa3011e5d77654467babec31d5ba.png)
+
