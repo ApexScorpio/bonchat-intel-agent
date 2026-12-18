@@ -4138,3 +4138,305 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/174b567b3d2db1f1eccb3afe085dbe62fb039e711b603daac557b732a2358c8a.png)
 [Contexto 8](../../assets/originals/11bb567112f1871470f34b7e660a73bb0184187313824d241092f7f0161520d5.png)
 
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/678fd5fdf62f46773024ebf9b44921cd853334822c0354df50d7f981c12cdca6.png)
+
+```text
+seven, [2026.12.17 21:23]
+claro todos nós.
+
+Natalya 🌺, [2026.12.17 21:23]
+Todas
+
+Gicu, [2026.12.17 21:23]
+eu
+
+Ramos, [2026.12.17 21:23]
+eu
+
+Diego Lopes, [2026.12.17 21:23]
+euuu
+
+Anibal, [2026.12.17 21:23]
+Eu com certeza
+
+Gustavo, [2026.12.17 21:23]
+Eu
+
+Letycia, [2026.12.17 21:23]
+meu sonhooo
+
+Lucília, [2026.12.17 21:23]
+😍
+
+Ilto, [2026.12.17 21:23]
+eu
+
+Filipe, [2026.12.17 21:23]
+eu
+
+Edgar Afonso, [2026.12.17 21:23]
+wu
+
+Alexandre Souza - Brasil, [2026.12.17 21:23]
+eu
+
+marinho, [2026.12.17 21:23]
+claro
+
+Olinda, [2026.12.17 21:23]
+eu
+
+luiza, [2026.12.17 21:23]
+eeeeuuuu
+
+Nuno, [2026.12.17 21:23]
+eu👍🏻
+
+michele, [2026.12.17 21:23]
+meu sonho
+
+Da Silva, [2026.12.17 21:23]
+eu
+
+Juvenil, [2026.12.17 21:23]
+não só queria como estou precisando.muito
+
+Freitas, [2026.12.17 21:23]
+claro
+
+Minda, [2026.12.17 21:23]
+e
+
+Elena Marjineanu, [2026.12.17 21:23]
+claro
+
+Irailde, [2026.12.17 21:23]
+não é nada mau.
+
+Maria, [2026.12.17 21:23]
+eu
+
+Ediney007, [2026.12.17 21:23]
+eu
+
+Marcus, [2026.12.17 21:23]
+Boa noite, vamos com tudo
+
+Edgar Afonso, [2026.12.17 21:23]
+eu
+
+joao pedro, [2026.12.17 21:23]
+eu
+
+Zuleica, [2026.12.17 21:23]
+Eu
+
+Minda, [2026.12.17 21:23]
+eu
+
+cabeça, [2026.12.17 21:23]
+eu
+
+lorena, [2026.12.17 21:23]
+eu
+
+Salomé, [2026.12.17 21:23]
+pode ser no código de resgate de hoje 💰😜
+
+Elizângela 0linda, [2026.12.17 21:23]
+eu
+
+Albertino Costa, [2026.12.17 21:23]
+eu
+
+Daisy, [2026.12.17 21:23]
+Sim. Muitos
+
+sandra, [2026.12.17 21:23]
+Eu
+
+Ketiene, [2026.12.17 21:23]
+eu
+
+Anizalda Pires, [2026.12.17 21:23]
+eu com certeza
+
+Tiago, [2026.12.17 21:23]
+eu
+
+Maceio, [2026.12.17 21:23]
+Eu
+
+Rosamila, [2026.12.17 21:23]
+euu
+
+mariana, [2026.12.17 21:23]
+eu
+
+Andrei Marjineanu, [2026.12.17 21:23]
+eu
+
+Natércia, [2026.12.17 21:23]
+Eu
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11bb567112f1871470f34b7e660a73bb0184187313824d241092f7f0161520d5.png)
+[Contexto 2](../../assets/originals/410cb142ec4dcdb963858aa0d155e1ef3c22786518977d95bf47381664e97f6e.png)
+[Contexto 3](../../assets/originals/5025610d69eddf39afbc3b739d078def5622af2891b852af543b1bc917b75e79.png)
+[Contexto 4](../../assets/originals/6ad79889a506abf1621d5e888eb447a8996cab2df83103780be3fca4dc1be9c9.png)
+[Contexto 5](../../assets/originals/c500241175909a44acfedb7b4b80dac0c9bae25579ddf98e882e6ecbf67a02c3.png)
+[Contexto 6](../../assets/originals/6718f27e3bb4b88ad87e2f409b15dcddf0d780d10506cfcd2f278d3f76375921.png)
+[Contexto 7](../../assets/originals/cddf8b67c0d78ce90b4610bffa48035e6b8aebeb7420b19041dbba4317fd870d.png)
+[Contexto 8](../../assets/originals/678fd5fdf62f46773024ebf9b44921cd853334822c0354df50d7f981c12cdca6.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/90f6e6c3d17d48ced8a64a7bc2272b837757901ffe67360e4a50cfd6108d2c93.png)
+
+```text
+Martins, [2026.12.17 21:23]
+eu
+
+Paulo, [2026.12.17 21:23]
+eu
+
+Alessandro, [2026.12.17 21:23]
+eu
+
+Suely Domingues, [2026.12.17 21:23]
+Eu
+
+Arsénia Brandão, [2026.12.17 21:23]
+eu
+
+YARA VARELA, [2026.12.17 21:23]
+eu
+
+Junior Almeida, [2026.12.17 21:23]
+Eu
+
+alan, [2026.12.17 21:23]
+euu
+
+Ana Paula, [2026.12.17 21:23]
+ohhhhh eueueueur
+
+Paulo, [2026.12.17 21:23]
+Eu
+
+MORETTO, [2026.12.17 21:23]
+eu tb
+
+Calebe, [2026.12.17 21:23]
+eu
+
+Pedro Azevedo, [2026.12.17 21:23]
+mim
+
+Paulo Ramalho, [2026.12.17 21:23]
+eu
+
+Gabriel, [2026.12.17 21:23]
+Todos
+
+F.lopes, [2026.12.17 21:23]
+eu
+
+Gustavo henrique, [2026.12.17 21:23]
+Sim
+
+abel orlando, [2026.12.17 21:23]
+Sim
+
+Jesselainy Quaresma, [2026.12.17 21:23]
+eu
+
+Tiago, [2026.12.17 21:23]
+Eu
+
+higor, [2026.12.17 21:23]
+Eu
+
+Lopes, [2026.12.17 21:23]
+Eu
+
+Elly, [2026.12.17 21:23]
+euu
+
+Aliona, [2026.12.17 21:23]
+eu também
+
+Marcos, [2026.12.17 21:23]
+eu
+
+Marco, [2026.12.17 21:23]
+todos querem
+
+Fonseca, [2026.12.17 21:23]
+boa noite a todos
+
+Sónia Santos, [2026.12.17 21:23]
+era bom
+
+Tania Martins, [2026.12.17 21:23]
+simmmmmm EUUUUUUU
+
+Paulo Ramalho, [2026.12.17 21:23]
+quero
+
+cintia cortes, [2026.12.17 21:23]
+Eu theodore 🥹
+
+Angela Sousa, [2026.12.17 21:23]
+Eu
+
+maria quintinhas, [2026.12.17 21:23]
+não  era mau
+
+seven, [2026.12.17 21:23]
+claro todos nós.
+
+Natalya 🌺, [2026.12.17 21:23]
+Todas
+
+Gicu, [2026.12.17 21:23]
+eu
+
+Ramos, [2026.12.17 21:23]
+eu
+
+Diego Lopes, [2026.12.17 21:23]
+euuu
+
+Anibal, [2026.12.17 21:23]
+Eu com certeza
+
+Gustavo, [2026.12.17 21:23]
+Eu
+
+Letycia, [2026.12.17 21:23]
+meu sonhooo
+
+Lucília, [2026.12.17 21:23]
+😍
+
+Ilto, [2026.12.17 21:23]
+eu
+
+Filipe, [2026.12.17 21:23]
+eu
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/678fd5fdf62f46773024ebf9b44921cd853334822c0354df50d7f981c12cdca6.png)
+[Contexto 2](../../assets/originals/4a370e06886640905c13426524bf7ac6e44ef474edee55fcf20be30a732e332b.png)
+[Contexto 3](../../assets/originals/9e71189cf2c17afa9b2578626ccf799158f3d6f79dd83569b6c8fe8b3ade00d2.png)
+[Contexto 4](../../assets/originals/6a64ca5369fa234feed7c435b1e4cf0036d257524f9d350ffa00c64437c2d226.png)
+[Contexto 5](../../assets/originals/1349bcb6eeb4c718eca103cea87ed5b48a16589be9b531422cb513f65d799b7b.png)
+[Contexto 6](../../assets/originals/9ee6cdac33691865df8ea7d73a5ddf7fe1acd63c8ab7306d1c729c6b2371dfee.png)
+[Contexto 7](../../assets/originals/67b1df4d84b30b72508d7d270be9bbbf870614b2e68d9f596df756abac6b6baa.png)
+[Contexto 8](../../assets/originals/90f6e6c3d17d48ced8a64a7bc2272b837757901ffe67360e4a50cfd6108d2c93.png)
+
