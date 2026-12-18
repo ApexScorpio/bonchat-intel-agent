@@ -4691,3 +4691,142 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ddb5f88c11d71faf19313c897f9cb00804a6b467f97a3cdf885b4df511541af8.png)
 [Contexto 8](../../assets/originals/85609eeb0bb9702cf796436de5ebd6c7f03c0d5d15043be01124cc22728b7c36.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/dbe41c2873a2547444b51721dc57068fe87210a29291a8a10b44700eb25156db.png)
+
+```text
+AMoreno, [2026.12.17 21:20]
+Depende do trabalho que fizer
+
+Massimiliano Grazia, [2026.12.17 21:21]
+2000
+
+Gabriel, [2026.12.17 21:21]
+1000 era bom
+
+Alessandro, [2026.12.17 21:21]
+100
+
+marinho, [2026.12.17 21:21]
+o que vier é bom
+
+Tania Martins, [2026.12.17 21:21]
+este é real 🤣😅🙏🏼
+
+seven, [2026.12.17 21:21]
+eu vou abrir uma agência funerária. alguém quer entrar pra minha equipa.
+nunca vai à falência
+
+Alex Brandao, [2026.12.17 21:21]
+[ Foto ]
+
+Marcia, [2026.12.17 21:21]
+2000
+
+Priscila, [2026.12.17 21:21]
+1000
+
+Rick, [2026.12.17 21:21]
+20000 usdt
+
+Guilherme, [2026.12.17 21:21]
+20 mil usdt
+
+maria quintinhas, [2026.12.17 21:21]
+eu quero redormar a minha casa
+
+Fernanda, [2026.12.17 21:21]
+sim ⁶⁷
+
+Aliona, [2026.12.17 21:21]
+eu não preciso dê um camião só um pouco pára um carro
+
+Vanessa Cardoso, [2026.12.17 21:21]
+quero independência
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f2cf6164bee64cf3d6bb0447db7cb71a808a7ab0e82b70796ac5da25e5c4f8c.png)
+[Contexto 2](../../assets/originals/7efb06e877d32548aaa34fb44fe2ed6e2832bc71ec5bdb7cc1a37ebf8dad75e3.png)
+[Contexto 3](../../assets/originals/1b9ae2f8b45ec966f6526d2f6b85ca0a042cf8f9dddb994efdc76a84083e0155.png)
+[Contexto 4](../../assets/originals/b69352da714f9cfac463330074f4de44d5a1221f21f0693eb7005c8bf9f3d8e2.png)
+[Contexto 5](../../assets/originals/18f1bb987d8d22a3457b67c7b2760f577793690ec4cdeffddc4fbef5fe1812be.png)
+[Contexto 6](../../assets/originals/a97a8e90e542152f7896a2d9c80dd0bda85d5ef8b19bdc41b736db02e431b4d5.png)
+[Contexto 7](../../assets/originals/d054ca29de0321fb17b7c056bcd937cdbb4c0dc054419a29a44f54509dc0e338.png)
+[Contexto 8](../../assets/originals/dbe41c2873a2547444b51721dc57068fe87210a29291a8a10b44700eb25156db.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/fb6e0c275b6ae884e43181d83ae8ef4d8cb00487e2f4b0645b400124eb2e4b18.png)
+
+```text
+abel, [2026.12.17 21:20]
+Quero comprar uma casa
+
+Junior Almeida, [2026.12.17 21:20]
+20 mil
+
+Ferr.:, [2026.12.17 21:20]
+Kkk
+
+Ana, [2026.12.17 21:20]
+Até 20000
+
+Liliana, [2026.12.17 21:20]
+2000
+
+Theodore, [2026.12.17 21:20]
+[ Foto ]
+
+Junior Almeida, [2026.12.17 21:20]
+10 mil
+
+Olinda, [2026.12.17 21:20]
+1000
+
+Machado, [2026.12.17 21:20]
+🤣🤣🤣
+
+Ferr.:, [2026.12.17 21:20]
+400 mil USDT
+
+Ediney007, [2026.12.17 21:20]
+2000
+
+AMoreno, [2026.12.17 21:20]
+Depende do trabalho que fizer
+
+Massimiliano Grazia, [2026.12.17 21:21]
+2000
+
+Gabriel, [2026.12.17 21:21]
+1000 era bom
+
+Alessandro, [2026.12.17 21:21]
+100
+
+marinho, [2026.12.17 21:21]
+o que vier é bom
+
+Tania Martins, [2026.12.17 21:21]
+este é real 🤣😅🙏🏼
+
+seven, [2026.12.17 21:21]
+eu vou abrir uma agência funerária. alguém quer entrar pra minha equipa.
+nunca vai à falência
+
+Alex Brandao, [2026.12.17 21:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dbe41c2873a2547444b51721dc57068fe87210a29291a8a10b44700eb25156db.png)
+[Contexto 2](../../assets/originals/8355ef309f54232afa5646b560fff4e5cc9f1b725994bd1a4949ea4ebe116bf0.png)
+[Contexto 3](../../assets/originals/e706b70ef41c51e6a82bfe0ad86b8d24314c533bd2e45b7049438710bc6598df.png)
+[Contexto 4](../../assets/originals/b05f14161cbdf0a1ba06cd297098160754fcede58fd2d3a0c0da39c687fae3de.png)
+[Contexto 5](../../assets/originals/aa24c958a8241c05b58e72e575b42ffa3f556908ff956574443007128b8752dd.png)
+[Contexto 6](../../assets/originals/2e3301a5165750b1ff27bc2be85c9b79d5f0b115a9f31058a3fa7a1e3a241ce2.png)
+[Contexto 7](../../assets/originals/290f2c3b1c7ebc1d3ec3f95e5e7d2970528e44ca3415a0f91236ddf83747c915.png)
+[Contexto 8](../../assets/originals/fb6e0c275b6ae884e43181d83ae8ef4d8cb00487e2f4b0645b400124eb2e4b18.png)
+
