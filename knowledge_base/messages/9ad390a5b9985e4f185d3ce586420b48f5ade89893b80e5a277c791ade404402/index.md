@@ -5503,3 +5503,181 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/db7c74362a2cd9792fb6db788a068d7f8ee0d5431e1736ed3959e3ed1b3a53e2.png)
 [Contexto 8](../../assets/originals/f07ce251bb3a475f8726a1ed6f1b5347551360a7ae2baed4a5f345b342ed519d.png)
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/2cb79acb2f13a73ab0605700a4655ef9aa8fe2f61291102b20b0d9595e1e2681.png)
+
+```text
+Azorianguy, [2026.12.17 16:17]
+[ Foto ]
+
+Alessandra, [2026.12.17 16:17]
+[ Foto ]
+
+Diogo, [2026.12.17 16:17]
+836005
+
+Marilda, [2026.12.17 16:17]
+[ Arquivo : vft8914350340517674961.mp4 ]
+
+RRego, [2026.12.17 16:17]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+🚲 Mobilidade verde, escolha a TIMI!
+
+Escolha as bicicletas partilhadas da TIMI e integre a proteção ambiental no seu dia a dia. Além da conveniência de deslocação, a segurança também não pode ser ignorada! Em cada viagem, use corretamente o capacete, verifique se está em bom estado e se está bem apertado, para acrescentar uma garantia de segurança a cada deslocação.
+
+💚 Mobilidade verde, começa na TIMI; condução segura, começa por usar corretamente o capacete!
+
+figueira, [2026.12.17 16:17]
+[ Foto ]
+
+mariocosta, [2026.12.17 16:17]
+[ Arquivo : Screenshot_20261217_161609_Facebook.jpg ]
+
+Iolanda Gomes, [2026.12.17 16:17]
+0.55
+
+Leonardo, [2026.12.17 16:17]
+[ Foto ]
+
+ingred, [2026.12.17 16:17]
+[ Foto ]
+
+Andrea, [2026.12.17 16:17]
+Obrigada 💪💪
+
+Conceição, [2026.12.17 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f07ce251bb3a475f8726a1ed6f1b5347551360a7ae2baed4a5f345b342ed519d.png)
+[Contexto 2](../../assets/originals/9b581cc8a02dc8561ef184cc2832d1b6c34896602a55a57587bfd16bc1bec06d.png)
+[Contexto 3](../../assets/originals/5c2f38ae2acd51d8fe5dbddd9b6c7ed9857d2de521e782e085dbb1bdf93ad009.png)
+[Contexto 4](../../assets/originals/3e9042159139e43c4668f861458b2e19736dabb9fd093500ca00e52383adb19b.png)
+[Contexto 5](../../assets/originals/18d946e4271bed890b386db7466351145ad136d3511f0b3cc593cd3a77a59bb5.png)
+[Contexto 6](../../assets/originals/11196e332fe0f24fad5876bc334a4eb7a1c4f6fa42f25863a0c8b23a13dd31dd.png)
+[Contexto 7](../../assets/originals/22ef619c6122df6208266a5462d4853120941b9649d223f99e4154b6f15d3785.png)
+[Contexto 8](../../assets/originals/2cb79acb2f13a73ab0605700a4655ef9aa8fe2f61291102b20b0d9595e1e2681.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/3a6896c4e5039d1983c2ddcaaad453ac4c483e777a43f2c2f8d60e9a9551815a.png)
+
+```text
+Godinho, [2026.12.17 16:17]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+🚲 Mobilidade verde, escolha a TIMI!
+
+Escolha as bicicletas partilhadas da TIMI e integre a proteção ambiental no seu dia a dia. Além da conveniência de deslocação, a segurança também não pode ser ignorada! Em cada viagem, use corretamente o capacete, verifique se está em bom estado e se está bem apertado, para acrescentar uma garantia de segurança a cada deslocação.
+
+💚 Mobilidade verde, começa na TIMI; condução segura, começa por usar corretamente o capacete!
+
+FSousa, [2026.12.17 16:17]
+[ Foto ]
+
+TIMI, [2026.12.17 16:17]
+Número da sorte de hoje:  836005
+
+Número da sorte especial de hoje: xx.63=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+nunes, [2026.12.17 16:17]
+Boa tarde família timi
+
+Rogério, [2026.12.17 16:17]
+[ Foto ]
+
+Azorianguy, [2026.12.17 16:17]
+[ Foto ]
+
+Alessandra, [2026.12.17 16:17]
+[ Foto ]
+
+Diogo, [2026.12.17 16:17]
+836005
+
+Marilda, [2026.12.17 16:17]
+[ Arquivo : vft8914350340517674961.mp4 ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2cb79acb2f13a73ab0605700a4655ef9aa8fe2f61291102b20b0d9595e1e2681.png)
+[Contexto 2](../../assets/originals/3f1db99c7a3e956dc396dba8d080b0908abc82458e79b0647c4869e7fda7a521.png)
+[Contexto 3](../../assets/originals/6bbfe80dea24bec0a19b58e00bc2d8f51b7cfdf2df516d2b72cf78d979196386.png)
+[Contexto 4](../../assets/originals/99b79d57b42046665d15b346556c0e0b19ba1ddde90b25718ccf17cdb5882514.png)
+[Contexto 5](../../assets/originals/b7c607a5dddf4668adcd2674c91356d7d51c73e95713e39e6f038988d09baa14.png)
+[Contexto 6](../../assets/originals/f562182e84fde8fca9c6827731113d502384ec1cc584ab0cb9da7c21470bb3fc.png)
+[Contexto 7](../../assets/originals/520e0f507cae8ba233121c16473ca89530e752833c8067e19d86cd271e24ab99.png)
+[Contexto 8](../../assets/originals/3a6896c4e5039d1983c2ddcaaad453ac4c483e777a43f2c2f8d60e9a9551815a.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/2bccec17e9987278fa6babc0dccc559d608094693028b5db96b51908d5de69d7.png)
+
+```text
+Gabriele, [2026.12.17 16:16]
+[ Foto ]
+
+CordeiroElizeu, [2026.12.17 16:16]
+[ Foto ]
+
+mariocosta, [2026.12.17 16:16]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+🚲 Mobilidade verde, escolha a TIMI!
+
+Escolha as bicicletas partilhadas da TIMI e integre a proteção ambiental no seu dia a dia. Além da conveniência de deslocação, a segurança também não pode ser ignorada! Em cada viagem, use corretamente o capacete, verifique se está em bom estado e se está bem apertado, para acrescentar uma garantia de segurança a cada deslocação.
+
+💚 Mobilidade verde, começa na TIMI; condução segura, começa por usar corretamente o capacete!
+
+Scila, [2026.12.17 16:16]
+[ Foto ]
+
+Beatriz, [2026.12.17 16:17]
+Boa tarde
+
+TIMI, [2026.12.17 16:17]
+Número da sorte de hoje:  836005
+
+Número da sorte especial de hoje: xx.63=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Godinho, [2026.12.17 16:17]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+🚲 Mobilidade verde, escolha a TIMI!
+
+Escolha as bicicletas partilhadas da TIMI e integre a proteção ambiental no seu dia a dia. Além da conveniência de deslocação, a segurança também não pode ser ignorada! Em cada viagem, use corretamente o capacete, verifique se está em bom estado e se está bem apertado, para acrescentar uma garantia de segurança a cada deslocação.
+
+💚 Mobilidade verde, começa na TIMI; condução segura, começa por usar corretamente o capacete!
+
+FSousa, [2026.12.17 16:17]
+[ Foto ]
+
+TIMI, [2026.12.17 16:17]
+Número da sorte de hoje:  836005
+
+Número da sorte especial de hoje: xx.63=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a6896c4e5039d1983c2ddcaaad453ac4c483e777a43f2c2f8d60e9a9551815a.png)
+[Contexto 2](../../assets/originals/f67403773afe3c1bc6b61849f63a147fb6fb30185f1b815eaddd3a3e7c44c94b.png)
+[Contexto 3](../../assets/originals/f56e670d44aa01338ae64a722de035540874addc1b89d6b79eade95451daa197.png)
+[Contexto 4](../../assets/originals/92277f141d12461e295b63438e2c44ababbca334aaad51b784f079d3f43c7faf.png)
+[Contexto 5](../../assets/originals/a2e95fed4e1010c6456206b81d49bc13e0c4a76b439567d6ac58ba139920eb44.png)
+[Contexto 6](../../assets/originals/0bee9e0ea8e3fb0884e3db015b9ba411b04c278df1aa1bad177ba9db9ca28348.png)
+[Contexto 7](../../assets/originals/dbe41df741656572f966a366a7be4e406d0591e5fdd25dcf5a2bf52c81e7ebf5.png)
+[Contexto 8](../../assets/originals/2bccec17e9987278fa6babc0dccc559d608094693028b5db96b51908d5de69d7.png)
+
