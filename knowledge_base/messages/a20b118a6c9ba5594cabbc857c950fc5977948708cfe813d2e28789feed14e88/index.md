@@ -269,3 +269,137 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/5e244f35b7905609b6ea2cb78a38e943722464f9b938cd5dd23245d907ede29f.png)
 [Contexto 2](../../assets/originals/2db814efe07727f411db91641eb48e49d7a2fe7ca1d839b92393a40b8fb1fbc5.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/de92c9fb3690d7b8f0e01b8f02ed972688b64334a61ec4250e4b2141ddf982b0.png)
+
+```text
+Sílvia Diogo, [2026.12.17 22:43]
+tem a certeza absoluta disso?
+olhe que me disseram o contrário.
+se fosse esse o caso , quando há reunião o Theodore não fazia a votação para saber quantos parceiros estão na reunião.
+
+jhordan, [2026.12.17 23:00]
+[ Foto ]
+
+jhordan, [2026.12.17 23:00]
+Levantamento concluído com sucesso
+
+fabiana, [2026.12.17 23:00]
+Boa noite
+
+Sílvia Diogo, [2026.12.17 23:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:06]
+levantamento recebido com sucesso 🙏
+Obrigada Theodore ☺️ 
+Obrigada TIMI 🙏
+
+Marisa, [2026.12.17 23:12]
+ola malta
+
+bicicleta, [2026.12.17 23:12]
+Olá
+
+Cristina, [2026.12.17 23:20]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:21]
+envie em mensagem para o Theodore 😊
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+Boa notícia! O bónus por tempo limitado já está aberto! 
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima. Por exemplo, se comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente e informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2db814efe07727f411db91641eb48e49d7a2fe7ca1d839b92393a40b8fb1fbc5.png)
+[Contexto 2](../../assets/originals/662b725dd5deef81ab8b846426870a018c1f08620a034b6c43dbe377783fb6d7.png)
+[Contexto 3](../../assets/originals/6e7867496429765f4049a6bdc03dc19818fa9e8bc32208f19c5f40ff3c7afe32.png)
+[Contexto 4](../../assets/originals/209011e8744c6c3fe9f6d9571849a132266d8bbb64a88c59c2e2eb6b58c8cf82.png)
+[Contexto 5](../../assets/originals/3ccaf82591c8ceff255a803da6070b90439646b86a43e467774a619fd194e802.png)
+[Contexto 6](../../assets/originals/ccb97a26e25f483557fb36bab6d8831fc91486871b8751d3e1a660cb6c538b98.png)
+[Contexto 7](../../assets/originals/3d0718f3f0b1c9fd14faf4ea5c1fc45d26e899ef10651ae26fb945adaa84a8b7.png)
+[Contexto 8](../../assets/originals/de92c9fb3690d7b8f0e01b8f02ed972688b64334a61ec4250e4b2141ddf982b0.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/6357ac12f3aa40e21eda3d3e26eb30fc4ef3ff2077e8c2b16f7ded85d49ead24.png)
+
+```text
+Cristina, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:56]
+🥳🎉🤑🤑🤑👏
+
+Ferr.:, [2026.12.17 21:57]
+Show
+
+Schulthza Gomes, [2026.12.17 21:59]
+Gratidão Theodore
+
+Marcus, [2026.12.17 22:00]
+Muito bom 👏🏽
+
+Dora, [2026.12.17 22:23]
+obrigado
+
+Dora, [2026.12.17 22:23]
+boa noite
+
+Carlos Brandão, [2026.12.17 22:24]
+[ Foto ]
+
+TIMI, [2026.12.17 22:26]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:26]
+📌 📌 📌 Quando escolhes pesquisar a TIMI no ChatGPT, só consegues obter algumas informações;
+quando escolhes a TIMI, o que recebes é um rendimento real.
+
+Alexandra, [2026.12.17 22:40]
+🫶🙏
+
+Sílvia Diogo, [2026.12.17 22:43]
+tem a certeza absoluta disso?
+olhe que me disseram o contrário.
+se fosse esse o caso , quando há reunião o Theodore não fazia a votação para saber quantos parceiros estão na reunião.
+
+jhordan, [2026.12.17 23:00]
+[ Foto ]
+
+jhordan, [2026.12.17 23:00]
+Levantamento concluído com sucesso
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d47f32b57e0b22caaa5997c739f79862b80396ff530eb0038545e3956e1c604f.png)
+[Contexto 2](../../assets/originals/bbed5a978b34cc15d843911a804663e07c893cb5ed7237895c392c1d0fdf24e1.png)
+[Contexto 3](../../assets/originals/b7d7a707d8486c24a26663e4e3afccee815f30d2e9d57fa179b41faed378ff97.png)
+[Contexto 4](../../assets/originals/d335afc40c43f1f98786581a6bfd25991ad47a66e8261b7dfd81e2b7ac76726c.png)
+[Contexto 5](../../assets/originals/13ed66387dc18a12cf7d9a38176e4f1e6a432a33fb9589ebd3c33991f297c727.png)
+[Contexto 6](../../assets/originals/628cfcff95e094241053b9f67b44a267e63ec909425137355e17e4905847e706.png)
+[Contexto 7](../../assets/originals/28508ef786a1e2770a677641616388b4c8f7f897511c682aa477d85ccdea6a08.png)
+[Contexto 8](../../assets/originals/6357ac12f3aa40e21eda3d3e26eb30fc4ef3ff2077e8c2b16f7ded85d49ead24.png)
+
