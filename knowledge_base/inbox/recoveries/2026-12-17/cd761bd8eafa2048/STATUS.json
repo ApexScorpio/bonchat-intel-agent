@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T11:46:40.247619",
+  "at": "2026-12-18T11:46:51.144928",
   "mode": "text_only",
   "shift": "RECUPERACAO_17_08_447",
   "target_date": "2026-12-17",
@@ -20,7 +20,7 @@
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_partial",
   "native_message_copy_complete": false,
   "scans": [],
   "text_source": "bonchat_native_copy",
@@ -30,7 +30,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 57.656
+    "elapsed_seconds": 68.547
   },
   "purpose": null,
   "scope_id": null,
