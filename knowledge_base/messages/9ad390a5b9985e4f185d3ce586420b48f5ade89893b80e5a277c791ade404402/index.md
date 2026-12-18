@@ -4260,3 +4260,162 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a9e363f375aaa6722cb33a1a4592391082b294e85b410f9d0e0f3a5556d1debd.png)
 [Contexto 8](../../assets/originals/c488c0944adc6b7a22da570bcbbde7a79afb89cb90aa76cc0556c183136919d3.png)
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/5abaaa0d9c2d78c4a4989a2f691ca58efd3d08785db20e74b2dc6a70b7dd2792.png)
+
+```text
+gigante, [2026.12.17 16:26]
+[ Foto ]
+
+Odete Santos, [2026.12.17 16:26]
+[ Foto ]
+
+Dalva stehlgens, [2026.12.17 16:26]
+meu primeiro resgate
+
+Manuela, [2026.12.17 16:27]
+[ Foto ]
+
+kaila, [2026.12.17 16:28]
+[ Foto ]
+
+Infinity, [2026.12.17 16:28]
+Espera lá, nem tinha reparado
+afinal tb ganhei 10 usdt.
+👍🏻😅🥰😍❤️
+
+Sousa, [2026.12.17 16:29]
+[ Foto ]
+
+Silvestre Bettencourt Huerta, [2026.12.17 16:29]
+kkkk você também 0.63 quase perdeu a recompensa de 10 USDT
+
+Meury, [2026.12.17 16:30]
+maravilha
+
+Pedro, [2026.12.17 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c488c0944adc6b7a22da570bcbbde7a79afb89cb90aa76cc0556c183136919d3.png)
+[Contexto 2](../../assets/originals/d77fbed7ff0845c03090773b5cd3de1bbf1c13f73023fc2af4d67a2905bdf0c5.png)
+[Contexto 3](../../assets/originals/6962fb0a8b91fc42e7205ea5ca6919ce6fb66c5e45069e4a9163a421c751f020.png)
+[Contexto 4](../../assets/originals/2e453df78a535177b609b8baa89be8085c0bbabac47e1dd5b231499e79e37439.png)
+[Contexto 5](../../assets/originals/11a441812f9ac360e79673cd8eb19fa94a66183e024fba6e6071242117cf4ca3.png)
+[Contexto 6](../../assets/originals/56cc10154f2b3a2ff56012388d5e05e5509aeedc3ebeaa468a325670dd41356e.png)
+[Contexto 7](../../assets/originals/e0df6734b0ce3ea5b21c5dc98f750ba3e6aa842298ac480d9d63dbfe8bd61ca4.png)
+[Contexto 8](../../assets/originals/5abaaa0d9c2d78c4a4989a2f691ca58efd3d08785db20e74b2dc6a70b7dd2792.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/188fbdac2fe09f624d56a3899b5ad23aaac58fbeaa225e6d60e9f328870b3e91.png)
+
+```text
+Edgar, [2026.12.17 16:25]
+[ Foto ]
+
+Tiago, [2026.12.17 16:25]
+obrigado 1.2
+
+Edgar, [2026.12.17 16:25]
+partilhado
+
+Alicia, [2026.12.17 16:25]
+Obrigada timi
+
+Ana, [2026.12.17 16:25]
+0.99 obrigado 🙏
+
+Infinity, [2026.12.17 16:25]
+[ Foto ]
+
+Infinity, [2026.12.17 16:25]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 0,63$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Iris, [2026.12.17 16:26]
+Cuida 
+1.21
+
+Dalva stehlgens, [2026.12.17 16:26]
+[ Foto ]
+
+gigante, [2026.12.17 16:26]
+[ Foto ]
+
+Odete Santos, [2026.12.17 16:26]
+[ Foto ]
+
+Dalva stehlgens, [2026.12.17 16:26]
+meu primeiro resgate
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5abaaa0d9c2d78c4a4989a2f691ca58efd3d08785db20e74b2dc6a70b7dd2792.png)
+[Contexto 2](../../assets/originals/daefa6fdf9f8015938af9b09ccebf0c305909046fd4250610705f5679d348eee.png)
+[Contexto 3](../../assets/originals/31f1727471a8e63b4b2a8a9b65dfb99b3555101a94b66d1e3eaf882749e77124.png)
+[Contexto 4](../../assets/originals/43baec9fc6e201c8d7fe40fab767ccc8781479b10fdbc337988da4e5e19e0e8c.png)
+[Contexto 5](../../assets/originals/43ace6ba1bc61a86206526cfd267878715ab4a6bbcdcc0ac312f3f25286c33e1.png)
+[Contexto 6](../../assets/originals/0c391c61cce260d1be1afaf45629d8e962ab550e6931c079d9c56580ea2ed12d.png)
+[Contexto 7](../../assets/originals/5d8a77d6baa0dff52ef20a5cb20ef3f4343feb2ded9cb101ccd2f31b0f9788d3.png)
+[Contexto 8](../../assets/originals/188fbdac2fe09f624d56a3899b5ad23aaac58fbeaa225e6d60e9f328870b3e91.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/f461c57c99310a62d5520d9a5169d3e8881f0060623a3e4ed04b00177e06aa88.png)
+
+```text
+K Ferreira, [2026.12.17 16:24]
+[ Foto ]
+
+Sandra Pereira, [2026.12.17 16:24]
+[ Foto ]
+
+Araújo, [2026.12.17 16:24]
+[ Foto ]
+
+Aurea, [2026.12.17 16:24]
+Sim
+
+Dalva stehlgens, [2026.12.17 16:24]
+sim
+
+erick, [2026.12.17 16:24]
+[ Foto ]
+
+cecilia, [2026.12.17 16:24]
+[ Foto ]
+
+Edgar, [2026.12.17 16:25]
+[ Foto ]
+
+Tiago, [2026.12.17 16:25]
+obrigado 1.2
+
+Edgar, [2026.12.17 16:25]
+partilhado
+
+Alicia, [2026.12.17 16:25]
+Obrigada timi
+
+Ana, [2026.12.17 16:25]
+0.99 obrigado 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a206e0e3c9a0bc14472253265288a726cec7ec7664ce7120fd81028c1c1f79c.png)
+[Contexto 2](../../assets/originals/aa6f2e72e20d171c1212bef6e7ddea40b992579de9fb2f062fd1292ea7e4636d.png)
+[Contexto 3](../../assets/originals/a1360fc0dedfaec55eb0327b544bd42b140f790c21266a0884670e407ab196e0.png)
+[Contexto 4](../../assets/originals/3cf4d2ca432902927a55872cb0e67f56c4c1ae5639572f2f1e241f1236fd6fb8.png)
+[Contexto 5](../../assets/originals/925d4e6a535af0c107e6c656551c9f9db093617c4ce32a2c8b0e84a46e7f5737.png)
+[Contexto 6](../../assets/originals/700007d9b8040db715251f2f406e31fa8934465b9a12003633a987b04f8095a7.png)
+[Contexto 7](../../assets/originals/ccf154dd9262da2203973ff0d9b1714e099715d96a413ab445d7d3864d3690b8.png)
+[Contexto 8](../../assets/originals/f461c57c99310a62d5520d9a5169d3e8881f0060623a3e4ed04b00177e06aa88.png)
+
