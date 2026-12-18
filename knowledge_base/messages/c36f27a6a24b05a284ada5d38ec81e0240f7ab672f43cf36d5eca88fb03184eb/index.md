@@ -581,3 +581,202 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/feda95e0831600c39c8d252a81514a4d8c0b7e00dc6cde6c37c4186673f2eba7.png)
 [Contexto 8](../../assets/originals/78bb71c28593d25928879662acf39c154079df765d9f80b0edbd64c9f67efe32.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/1070edf60cd5f7e98a010f55ef87aa714e520f789f53b0162045453cddf500cc.png)
+
+```text
+Carlos Samuel de Sousa, [2026.12.17 14:56]
+prontinho para o up grade
+
+Carlos Samuel de Sousa, [2026.12.17 14:56]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.17 14:56]
+A desejada aquisição de um instrumento de trabalho que gera um dos rendimentos mais importantes
+
+Carlos Samuel de Sousa, [2026.12.17 14:56]
+[ Arquivo : VID-20261217-WA0010.mp4 ]
+
+Edite, [2026.12.17 14:58]
+[ Foto ]
+
+Edite, [2026.12.17 14:58]
+boa tarde meu primeiro saque da TIMI Mall obrigado James e Timi gratidão 🙏
+
+Ferr.:, [2026.12.17 15:33]
+Eu sou ( Alcy Ferr.: ), e hoje pedi ao gestor Theodore um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 9 
+Objetivo do desafio: 35 
+Tempo do desafio: até o final do 2026 
+Recompensa do desafio: Aphone 18 Promax 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Mendes, [2026.12.17 15:39]
+Olá a todos! Sou o Luís.
+
+Já consegui recrutar o 3.º membro e subi ao nível "Elite S"!
+
+Já recebi os 150 USDT de recompensa do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56+195+56+80+150=537 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer com a equipa e a seguir sempre em frente! 👏
+
+TIMI, [2026.12.17 15:52]
+[ Foto ]
+
+TIMI, [2026.12.17 15:52]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/78bb71c28593d25928879662acf39c154079df765d9f80b0edbd64c9f67efe32.png)
+[Contexto 2](../../assets/originals/dbe4eb665e0e8632ff53b579a94990f386cc8f09926277c2c28bef60289feae7.png)
+[Contexto 3](../../assets/originals/3a246248e3f89b380fae51162c43f905d794b5e26c365fe4c997267e678e96d4.png)
+[Contexto 4](../../assets/originals/3e28dadf27ff94d92db92e60c9b626191c69627a2d693759ce26b1e471850c95.png)
+[Contexto 5](../../assets/originals/a285d535687f06a73d37271c3c2d963b53edbbc7a47ccf65736c99425f7f6f57.png)
+[Contexto 6](../../assets/originals/eb380240a38dfbd53958e7d61d88bb31c382e9b3b23fb35eaee59c82beef62a3.png)
+[Contexto 7](../../assets/originals/5aff2856cb26ecb28a5ec49f0c352d116d067d4578803f31422c152c76eb0050.png)
+[Contexto 8](../../assets/originals/1070edf60cd5f7e98a010f55ef87aa714e520f789f53b0162045453cddf500cc.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/91e669a058950e47e0d515fcc7ac268aedc5f32c3265f3c845f273b4d76321b8.png)
+
+```text
+Bernardino, [2026.12.17 14:22]
+[ Foto ]
+
+Bernardino, [2026.12.17 14:22]
+Mais uma retirada e uma grande ajuda para esta época! com a TIMI  temos a possibilidade de mimarmos a família e a nós também! Muito obrigado ao meu gestor Alexey e à TIMI também. Desfrutem esta época natalicia com os rendimentos da TIMI!
+
+Carlos Samuel de Sousa, [2026.12.17 14:56]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.17 14:56]
+nesta foto podem perceber os valores que tenho recebido, até ao dia em que decidi avançar para a TI 06.
+
+Carlos Samuel de Sousa, [2026.12.17 14:56]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.17 14:56]
+Nesta outra, já com o rendimento de pouco mais de um mês, como podem verificar, já está o valor para pagar o up grade e o meu rendimento desde o início.
+
+Carlos Samuel de Sousa, [2026.12.17 14:56]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.17 14:56]
+prontinho para o up grade
+
+Carlos Samuel de Sousa, [2026.12.17 14:56]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.17 14:56]
+A desejada aquisição de um instrumento de trabalho que gera um dos rendimentos mais importantes
+
+Carlos Samuel de Sousa, [2026.12.17 14:56]
+[ Arquivo : VID-20261217-WA0010.mp4 ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1070edf60cd5f7e98a010f55ef87aa714e520f789f53b0162045453cddf500cc.png)
+[Contexto 2](../../assets/originals/a268f3c07ae511cf757f8f361d3210fe5a49ae360effe5dbf4bb4880f3afe0c1.png)
+[Contexto 3](../../assets/originals/bdf45c84d2cdb8d4a1b1ce151dd708fc0bc852d3da4b7b5ad246cf7e7d8e90ad.png)
+[Contexto 4](../../assets/originals/74ee886b96ca399099136101dbc3070e2140e60a4497e6eabdd955903fd8bd8b.png)
+[Contexto 5](../../assets/originals/dd4a6d46434d71e90946eff2365a13a9bfcb0f4c7d8695ff8edab6565fbc42e4.png)
+[Contexto 6](../../assets/originals/fe7a20b3a7873aae9b8862895009bc6b9c6b9486ccb7055e376597873de5a2c7.png)
+[Contexto 7](../../assets/originals/a39d1d8f95a3356d039837e574b428428047f3f5446850bbc5ff69a377f9ac41.png)
+[Contexto 8](../../assets/originals/91e669a058950e47e0d515fcc7ac268aedc5f32c3265f3c845f273b4d76321b8.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/04cfaf0ee83195bbce8be19aaa93789b087e31f06f11aa95a645e40b660dd220.png)
+
+```text
+Rosi Soares, [2026.12.17 13:48]
+Apoiamos o excelente gestor James Vicky, o melhor 🌟
+
+Márcio, [2026.12.17 13:50]
+Quero parabenizar todos os gestores pelo esforço e dedicação ao longo deste ano. Sei que liderar uma equipe exige muita responsabilidade e compromisso.
+
+
+
+
+
+Quero parabenizar todos os gestores pelo esforço e dedicação ao longo deste ano. Sei que liderar uma equipe exige muita responsabilidade e compromisso..
+
+Márcio, [2026.12.17 13:50]
+Mas gostaria de destacar nosso gestor James Vick, que sempre faz além do que lhe é pedido. Está sempre disposto a ensinar, explicar, ajudar e acompanhar cada passo da nossa caminhada, com uma paciência enorme e incentivo constante.
+
+Márcio, [2026.12.17 13:51]
+Admiro muito sua vontade de ver nossa equipe crescer e chegar cada vez mais longe. Aqui no Brasil, nossa equipe cresce cada dia mais, graças também ao seu apoio e dedicação
+
+Márcio, [2026.12.17 13:51]
+James Vick, muito obrigada por tudo! Seu trabalho merece reconhecimento. Você já tem minha admiração e gratidão! 💚🛵
+
+Márcio, [2026.12.17 13:52]
+Apoiamos o excelente gestor James Vicky, o melhor 🌟
+
+Marcio Souza, [2026.12.17 13:52]
+estamos juntos
+
+Junior Almeida, [2026.12.17 13:53]
+[ Foto ]
+
+castanheira, [2026.12.17 13:58]
+[ Foto ]
+
+Márcio, [2026.12.17 14:08]
+O melhor 😄💚 🤝
+
+Márcio, [2026.12.17 14:09]
+Muito grato ao James Vick🙏💚
+
+Wellington, [2026.12.17 14:10]
+[ Foto ]
+
+Bernardino, [2026.12.17 14:22]
+[ Foto ]
+
+Bernardino, [2026.12.17 14:22]
+Mais uma retirada e uma grande ajuda para esta época! com a TIMI  temos a possibilidade de mimarmos a família e a nós também! Muito obrigado ao meu gestor Alexey e à TIMI também. Desfrutem esta época natalicia com os rendimentos da TIMI!
+
+Carlos Samuel de Sousa, [2026.12.17 14:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91e669a058950e47e0d515fcc7ac268aedc5f32c3265f3c845f273b4d76321b8.png)
+[Contexto 2](../../assets/originals/81a1c5f0bb4dd3e1ac4775f660b110f50438af589b2271481b775fd8bd260e58.png)
+[Contexto 3](../../assets/originals/84139450f115d7a213b6c7a36aefb6d18a08d9de1efafb04e4dfef33e087edcc.png)
+[Contexto 4](../../assets/originals/de2debef4814b25b41de1de76809f0cdd1d2d29c82d41d55682eefea6fb3c62e.png)
+[Contexto 5](../../assets/originals/d863d3f15bbe7c0f1105da831fd3bb1d42d3f9a2fae38df01169d79fab8c117d.png)
+[Contexto 6](../../assets/originals/725241dd4d72b784b785a1c0b6d99dd296f9550727e134ee40015d6e8f7411cf.png)
+[Contexto 7](../../assets/originals/c8e36af5e309bbbc75721beaf6f2209877d591e064ce04c1762f1dda0b1022f8.png)
+[Contexto 8](../../assets/originals/04cfaf0ee83195bbce8be19aaa93789b087e31f06f11aa95a645e40b660dd220.png)
+
