@@ -6673,3 +6673,233 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c89b4a020cdf56da17ea2fe642beedfe6a1aaedef6ef6df5e5e8d7dd2aa4ea1e.png)
 [Contexto 8](../../assets/originals/f120982b810fef3a39b83dbd0117821a82e2aa3011e5d77654467babec31d5ba.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/6760675e8a454aa9082d6b824a772abdf73e6d470c6be73e386f72401783e473.png)
+
+```text
+Alexandra Salvador, [2026.12.17 15:45]
+Parabéns 👏👏👏👏
+
+Raul Carvalho, [2026.12.17 15:46]
+[ Foto ]
+
+Raul Carvalho, [2026.12.17 15:46]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+vanessa, [2026.12.17 15:48]
+olá
+
+Gustavo Saraiva, [2026.12.17 15:49]
+[ Foto ]
+
+nuñez, [2026.12.17 15:52]
+boa tarde
+
+Duarte, [2026.12.17 15:52]
+Ainda há pessoas que todos os dias mandam algumas saudações no grupo
+
+Costa, [2026.12.17 15:53]
+Olá a todos! 👋😊
+Sou o Ibrain 🎉 Hoje recrutei com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de entrada do novo membro: 1300 USDT (T4)
+💵 Bónus de comissão de convite obtido desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+Total acumulado: 292,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação que me têm dado 🙏❤️
+
+Márcio, [2026.12.17 15:53]
+boa tarde
+
+zuleica, [2026.12.17 15:54]
+o pior de tudo é ver a msg acima com essa informação e logo a baixo falar boa tarde😳
+
+ACQuinaglia, [2026.12.17 15:54]
+Ontem recebi o meu primeiro levantamento no valor de 54usdt, queria agradecer ao meu Gestor Alexey, a pessoa que me indicou para essa parceria, Lucas Reis, e a Empresa Timi. Logo irei aumentar meu rendimento !!
+
+Jessica, [2026.12.17 15:54]
+😳😳😳😳😳😳😳😳😳😢😢😢
+
+Duarte, [2026.12.17 15:55]
+Certo é assim mesmo eu sinto que eles parecem não saber ler
+
+Nini, [2026.12.17 15:55]
+.
+
+TIMI, [2026.12.17 15:56]
+[ Vídeo ]
+
+Laura, [2026.12.17 15:57]
+boa tarde
+
+mariocosta, [2026.12.17 15:58]
+ou, mesmo com atitude de gozo mandam um "."!?
+
+João Montes, [2026.12.17 15:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f120982b810fef3a39b83dbd0117821a82e2aa3011e5d77654467babec31d5ba.png)
+[Contexto 2](../../assets/originals/fb390879c5e9ca90831f296d9bf0d269c7905b4e4f234ed69f5fd2a7baa5ff75.png)
+[Contexto 3](../../assets/originals/04b6e6d69a6b6fab9c33ee4038164043e96adfd46433eeb3b842c6da611d2d7e.png)
+[Contexto 4](../../assets/originals/1d7a3d9800d7233c129692c25487b0f2e9bbdb639e9c9856278253e63b3b08ee.png)
+[Contexto 5](../../assets/originals/460a8d889ae6096b90ea8505137879d27f66d9ff92971dbd8938597c1e6add0a.png)
+[Contexto 6](../../assets/originals/01542475c5defeb63b3ab4fd87af9276f7da172bd974aa76396cd387c5252ee0.png)
+[Contexto 7](../../assets/originals/02e097263269636b2ba8adbc29a48f4588ec692c30fc5b22b3e5f318e4ea73c4.png)
+[Contexto 8](../../assets/originals/6760675e8a454aa9082d6b824a772abdf73e6d470c6be73e386f72401783e473.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/4e897ba1f088c6d7c9adeb918294b7e853086d9daf38eb8f9b7c60df658551c1.png)
+
+```text
+Gustavo Saraiva, [2026.12.17 15:26]
+Certo prestar mais atenção ao ambiente ao redor no dia a dia e quando encontrar um local adequado já pode dar o feedback na hora
+
+Cláudia, [2026.12.17 15:27]
+[ Vídeo ]
+
+Raul Carvalho, [2026.12.17 15:30]
+Mas é preciso primeiro entender a situação real e depois entrar em contato com o gerente para confirmar os próximos passos
+
+Ferr.:, [2026.12.17 15:32]
+Eu sou ( Alcy Ferr.: ), e hoje pedi ao gestor Theodore um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 9 
+Objetivo do desafio: 35 
+Tempo do desafio: até o final do 2026 
+Recompensa do desafio: Aphone 18 Promax 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Duarte, [2026.12.17 15:33]
+Entendi a partir de agora também vou prestar mais atenção aos locais de divulgação por perto espero poder fornecer algumas informações úteis para a equipe
+
+TIMI, [2026.12.17 15:36]
+[ Vídeo ]
+
+TIMI, [2026.12.17 15:36]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+Mendes, [2026.12.17 15:38]
+Olá a todos! Sou o Luís.
+
+Já consegui recrutar o 3.º membro e subi ao nível "Elite S"!
+
+Já recebi os 150 USDT de recompensa do "Plano de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 56+195+56+80+150=537 USDT!
+
+Obrigado ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer com a equipa e a seguir sempre em frente! 👏
+
+paka, [2026.12.17 15:42]
+Meu grande lider e bom boss, sou muito grato por te ter como meu lider, obrigado pela atenção, paciência, esforço, dedicação em nós ajudar, e realmente sou muito grato por ter como meu e nosso bom gestor, estamos a crer que este prémio será teu a tua equipa toda estamos a torcer por ti gratidão incansável 👊👊👊
+
+TIMI, [2026.12.17 15:42]
+[ Vídeo ]
+
+TIMI, [2026.12.17 15:42]
+🔥🔥🔥Parabéns ao agente Wesley por ter participado no sorteio da sorte do grupo de elite e recebido com sucesso uma recompensa de 200 USDT!
+
+Esta recompensa é, ao mesmo tempo, um reconhecimento da participação ativa e uma conquista bem concreta. Esperamos que todos acompanhem e participem ativamente nas diversas atividades do grupo de elite, para conquistarem mais benefícios e surpresas para si próprios!
+
+Eduardo, [2026.12.17 15:44]
+parabéns garoto é isso ai
+
+Alexandra Salvador, [2026.12.17 15:45]
+Parabéns 👏👏👏👏
+
+Raul Carvalho, [2026.12.17 15:46]
+[ Foto ]
+
+Raul Carvalho, [2026.12.17 15:46]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6760675e8a454aa9082d6b824a772abdf73e6d470c6be73e386f72401783e473.png)
+[Contexto 2](../../assets/originals/d91f7ee1bafedac7bcf04bb377b6f594227593a3288fb800587274c1054e6e46.png)
+[Contexto 3](../../assets/originals/543c7f8d602cc17ac5b11358a2487cf8bb2ee1ea0e71fd0facbd5a1153d83cda.png)
+[Contexto 4](../../assets/originals/b5b204bca0dd34e7baf5956c48f784f61919761720f48b7ce07bcb277b9febff.png)
+[Contexto 5](../../assets/originals/f89db9e1469ae4b220ca326681802696ed68eeaa48f0b9c840e68553c96f08de.png)
+[Contexto 6](../../assets/originals/309b5d3218fcea84ae71353adbb799029aa70df2444e9ff1257f44bffd7fcf46.png)
+[Contexto 7](../../assets/originals/a986ea596a5a77357954360a300f990e0fbd0bddaa33f1bce8ae8b7f02b50457.png)
+[Contexto 8](../../assets/originals/4e897ba1f088c6d7c9adeb918294b7e853086d9daf38eb8f9b7c60df658551c1.png)
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/a667a4b5c7e972881160ee8e59c013500c6792d870a0b64b57a4358ebb6a7c85.png)
+
+```text
+João Montes, [2026.12.17 15:15]
+Obrigado Theodore
+
+João Montes, [2026.12.17 15:15]
+[ Foto ]
+
+João Montes, [2026.12.17 15:15]
+Reembolso de jantares da TIMI
+
+Gustavo Saraiva, [2026.12.17 15:16]
+Sim as pessoas interessadas podem escanear o código para saber mais mas é preciso garantir que o link seja preciso e válido
+
+Raul Carvalho, [2026.12.17 15:19]
+Acho que combinar o online e o offline terá um efeito melhor os dois métodos podem cooperar entre si
+
+Raul Carvalho, [2026.12.17 15:22]
+[ Foto ]
+
+Raul Carvalho, [2026.12.17 15:22]
+[ Foto ]
+
+Raul Carvalho, [2026.12.17 15:22]
+[ Foto ]
+
+Duarte, [2026.12.17 15:24]
+Assim parece que nós parceiros comuns também podemos dar uma contribuição para a divulgação da marca
+
+Gustavo Saraiva, [2026.12.17 15:26]
+Certo prestar mais atenção ao ambiente ao redor no dia a dia e quando encontrar um local adequado já pode dar o feedback na hora
+
+Cláudia, [2026.12.17 15:27]
+[ Vídeo ]
+
+Raul Carvalho, [2026.12.17 15:30]
+Mas é preciso primeiro entender a situação real e depois entrar em contato com o gerente para confirmar os próximos passos
+
+Ferr.:, [2026.12.17 15:32]
+Eu sou ( Alcy Ferr.: ), e hoje pedi ao gestor Theodore um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 9 
+Objetivo do desafio: 35 
+Tempo do desafio: até o final do 2026 
+Recompensa do desafio: Aphone 18 Promax 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e897ba1f088c6d7c9adeb918294b7e853086d9daf38eb8f9b7c60df658551c1.png)
+[Contexto 2](../../assets/originals/30a675faf30522bca9ca253eb0180c53faeb7f14d45b0a8c8e2969d7129a5f49.png)
+[Contexto 3](../../assets/originals/e0ede871b4a5b3a178aa2b44a6cd1c3a83c85bd178200e02729acc9cec7a6a14.png)
+[Contexto 4](../../assets/originals/5dada450a05613b97cd1ec0e5da102aa3ba86f4c66e2491539d8a693247a13b8.png)
+[Contexto 5](../../assets/originals/24cd391189f05ed6990b14e9314043030293a0ed8a1d05328dd1122b0ca9b7d5.png)
+[Contexto 6](../../assets/originals/9926b896cbed66a3ccb0e4a3734c2acb60cb3f84c9b59f3e397fb58b3e855f07.png)
+[Contexto 7](../../assets/originals/419bae6609c7949ff20661d205d298c5d7d2813a2aa8ea694790f3b22f96b92d.png)
+[Contexto 8](../../assets/originals/a667a4b5c7e972881160ee8e59c013500c6792d870a0b64b57a4358ebb6a7c85.png)
+
