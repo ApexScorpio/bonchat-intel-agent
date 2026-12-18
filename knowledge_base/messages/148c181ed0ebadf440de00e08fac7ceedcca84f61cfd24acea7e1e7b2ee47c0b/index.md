@@ -4816,3 +4816,175 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/07b58e50fe5898a74688fe3ee4b4ea68a7b9aec56c730976f7fe83228d0f22ee.png)
 [Contexto 8](../../assets/originals/2624622ec95c25c26533a377f0db99f449418b6a4239a842a6867cba955a47e3.png)
 
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/72d89a2255d90730af788508ecf7439ba6a493e02920f2a7a46ffb6dcff8c188.png)
+
+```text
+Jacyra Sebastião, [2026.12.17 21:32]
+Achei fofinho 🥰 essa resposta 
+Concordo 👍
+
+Cristina, [2026.12.17 21:32]
+sim
+
+cintia cortes, [2026.12.17 21:32]
+Sim verdade
+
+Filipe, [2026.12.17 21:32]
+sim
+
+Sílvia Diogo, [2026.12.17 21:32]
+verdade
+
+Da Silva, [2026.12.17 21:32]
+sim
+
+Ferr.:, [2026.12.17 21:32]
+Sim
+
+Minda, [2026.12.17 21:32]
+sim
+
+Hugo, [2026.12.17 21:32]
+sim
+
+Guilherme, [2026.12.17 21:32]
+ss
+
+Gilberto, [2026.12.17 21:32]
+Sim com certuaize
+
+Laura, [2026.12.17 21:32]
+sim
+
+Theodore, [2026.12.17 21:32]
+Também tenho muitos hobbies. Gosto de desportos intensos e emocionantes.
+
+Elisângela Gonçalves, [2026.12.17 21:32]
+sim
+
+Nuno, [2026.12.17 21:32]
+sim
+
+Michele, [2026.12.17 21:32]
+sim
+
+Ediney007, [2026.12.17 21:32]
+sim
+
+Alberto, [2026.12.17 21:32]
+certeza
+
+Maria, [2026.12.17 21:32]
+sim
+
+Liliana, [2026.12.17 21:32]
+sim
+
+Alexandre Souza - Brasil, [2026.12.17 21:32]
+sim
+
+Ivanete, [2026.12.17 21:32]
+sim
+
+Denis Cabral, [2026.12.17 21:32]
+eu só comecei acreditar depois de vpnhecer a TIMI 🤩 😇
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2624622ec95c25c26533a377f0db99f449418b6a4239a842a6867cba955a47e3.png)
+[Contexto 2](../../assets/originals/48091da474579f3570bd291fbaf711f7b878122d4f30d4b343d4689d808af23e.png)
+[Contexto 3](../../assets/originals/a8cffbfba9195ba0ecb874c202f85be4c91441178a7dfce1c6784ebb6dfa2ddc.png)
+[Contexto 4](../../assets/originals/39b87e8639169478302ac61fc2eb63bd8874bc87b06fb0a348caefcc04067cb2.png)
+[Contexto 5](../../assets/originals/ac4446018670b43c6abd08f01c0cea07fbb0ad64cee64e55a0648eaaaa92cc59.png)
+[Contexto 6](../../assets/originals/b4e90bd9ee20c1bb6bc7003c8ecafa0275181d082a0da541d0f901b76a8a853f.png)
+[Contexto 7](../../assets/originals/f79d1431a25c4c48ebd31d6f0bd7e89a5c0f5ce3f1a1a5c314b844254e56fc87.png)
+[Contexto 8](../../assets/originals/72d89a2255d90730af788508ecf7439ba6a493e02920f2a7a46ffb6dcff8c188.png)
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/48d2818e4b8651a23ca94259eee1d3ee183830e6f6c777727a317c03a249373c.png)
+
+```text
+Dulce, [2026.12.17 21:32]
+Sempre
+
+Ricardo, [2026.12.17 21:32]
+Sim
+
+Alessandro, [2026.12.17 21:32]
+sim
+
+Natalya 🌺, [2026.12.17 21:32]
+sim
+
+Alis, [2026.12.17 21:32]
+queremos vir melhor
+
+Samuel, [2026.12.17 21:32]
+sim
+
+kaue, [2026.12.17 21:32]
+Sim
+
+Marcos, [2026.12.17 21:32]
+sim
+
+Amaral, [2026.12.17 21:32]
+Pois
+
+Welington, [2026.12.17 21:32]
+sim
+
+Luciana Monteiro, [2026.12.17 21:32]
+sim
+
+kawã, [2026.12.17 21:32]
+sim
+
+bi, [2026.12.17 21:32]
+Sim
+
+Adaisa, [2026.12.17 21:32]
+certo
+
+Jacyra Sebastião, [2026.12.17 21:32]
+Achei fofinho 🥰 essa resposta 
+Concordo 👍
+
+Cristina, [2026.12.17 21:32]
+sim
+
+cintia cortes, [2026.12.17 21:32]
+Sim verdade
+
+Filipe, [2026.12.17 21:32]
+sim
+
+Sílvia Diogo, [2026.12.17 21:32]
+verdade
+
+Da Silva, [2026.12.17 21:32]
+sim
+
+Ferr.:, [2026.12.17 21:32]
+Sim
+
+Minda, [2026.12.17 21:32]
+sim
+
+Hugo, [2026.12.17 21:32]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/72d89a2255d90730af788508ecf7439ba6a493e02920f2a7a46ffb6dcff8c188.png)
+[Contexto 2](../../assets/originals/9c2a93b3340b62ef0e30921169069b607337b211293840a46fb1011ab6014dbb.png)
+[Contexto 3](../../assets/originals/e5898b75d401cb3bda9171114a3df9c6c700fba1195e59dc9b4770ed19896b0c.png)
+[Contexto 4](../../assets/originals/bc84da6aca6afcf881227333cbffbb942a28b348a7cf1854c3d29fb03b9835c6.png)
+[Contexto 5](../../assets/originals/5080f6b0100177415acfbb93df118bda7016db823f0030ed72725bdfbd3d033f.png)
+[Contexto 6](../../assets/originals/4f160fbbd172ce9860bac339e3482f333c4435948d184e554eac372358e3a309.png)
+[Contexto 7](../../assets/originals/6fbb7bf5f0ab304f9c03b1706993e348cf76a22ef799e9945f1a85e2db1c0044.png)
+[Contexto 8](../../assets/originals/48d2818e4b8651a23ca94259eee1d3ee183830e6f6c777727a317c03a249373c.png)
+
