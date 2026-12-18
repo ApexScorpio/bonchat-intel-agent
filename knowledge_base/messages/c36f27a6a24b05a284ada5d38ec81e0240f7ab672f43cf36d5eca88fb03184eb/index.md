@@ -967,3 +967,247 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/381e1f2feffd8fc8cd31b8e764839c2a018c439baa3f800fcf4363a0b5e7316c.png)
 [Contexto 8](../../assets/originals/f4a95d90e2272e22aa5a0ccd31e2ce317714327a4ea70d6886a53b8482b4b585.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/d7251608c44892140c62387413bfe9aed0c6bd588ab8ee2d411a60a575fa4394.png)
+
+```text
+Paula Afonso, [2026.12.17 11:18]
+[ Foto ]
+
+Marizita Carvalho, [2026.12.17 11:20]
+Javiera, 🙏😘
+
+Silva, [2026.12.17 11:38]
+Eu apoio o nosso gestor Alexey, sempre estaremos aqui para te ajudar, deste vez vamos com tudo 🤝
+Bora equipa, o único foguete 🚀 que dá ré é o da Alan Musk 🚀💰💰💰💰
+
+Farias, [2026.12.17 11:53]
+Bom dia!
+
+Farias, [2026.12.17 11:53]
+[ Foto ]
+
+Farias, [2026.12.17 11:53]
+Mais um saque, obrigada James e TIMI
+
+Celeste, [2026.12.17 11:59]
+Sou (Celeste) e hoje solicitei um desafio de equipa ao meu gerente.
+Acredito que, desde que haja um objetivo e ação, é certamente possível alcançá-lo.
+
+Número de pessoas na equipa: 3 pessoas
+Objetivo do desafio: 20 pessoas
+Duração do desafio: 15 dias
+Recompensa do desafio: computador portátil Apple
+
+Espero conseguir completar o desafio através das minhas próprias ações e receber a recompensa, e também espero motivar a equipa a progredir em conjunto e a crescer juntos.
+
+Castro, [2026.12.17 12:03]
+Olá a todos! Sou a Francisco.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 712.5 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Manuel, [2026.12.17 12:07]
+Apoiamos o Gestor Alexey para conquistar o prémio de Melhor Gestor do Ano. 💪💪💪💪.
+
+Rhayssa, [2026.12.17 12:10]
+[ Foto ]
+
+Rhayssa, [2026.12.17 12:10]
+Mais um levantamento concluído com sucesso! Obrigada Theodore!
+
+Inês, [2026.12.17 12:12]
+Sou (Inês) e hoje solicitei um desafio de equipa ao meu gerente.
+Acredito que, desde que haja um objetivo e ação, é certamente possível alcançá-lo.
+
+Número de pessoas na equipa: 3 pessoas
+Objetivo do desafio: 30 pessoas
+Duração do desafio: 20 dias
+Recompensa do desafio: iPhone 18
+
+Espero conseguir completar o desafio e receber a recompensa através das minhas próprias ações,
+
+isac dantas, [2026.12.17 12:16]
+Olá a todos! Sou a isac. 🎉
+
+Com o meu esforço e a colaboração dos meus colegas de equipa, consegui ajudar dois membros L1 a serem promovidos a Agentes de Nível 1, tendo também conseguido alcançar a posição de Agente de Nível 2 !
+
+Com esta promoção, recebi uma recompensa de 200 USDT e o salário dos agentes aumentou de 90 USDT para 180 USDT!
+
+Quero agradecer ao meu gerente Alexey pelo apoio. Esta conquista é não só o reconhecimento do meu esforço pessoal, mas também o resultado do crescimento de toda a equipa. 💪
+
+Espero que a minha experiência incentive mais parceiros a participarem ativamente na construção da equipa e a ajudarem outras pessoas a crescer. Com objetivos claros, ação e perseverança, todos podemos alcançar novas conquistas! 🚀
+
+isac dantas, [2026.12.17 12:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4a95d90e2272e22aa5a0ccd31e2ce317714327a4ea70d6886a53b8482b4b585.png)
+[Contexto 2](../../assets/originals/4d3fc7a618cb02054086d4802ae2781bec5517363118b011d4d152d730c19a21.png)
+[Contexto 3](../../assets/originals/73245950b9c9dbe716bada0ce368137c56c076618fa524a31c16f2d47d6098cb.png)
+[Contexto 4](../../assets/originals/2e1263216d1c7121ab2f99be543a81e3554a8028577ef9310e61e6c18e42c066.png)
+[Contexto 5](../../assets/originals/f452d5f17524426ac37e5ef6183ced831b79fff24c92e3e956c7a834d3617ec6.png)
+[Contexto 6](../../assets/originals/dd3e996fcddd5ba96bc20a2fe32d30ab1ea0624eb1873e617983da88ae0d34ee.png)
+[Contexto 7](../../assets/originals/94b4a7f6a29e69ea0104612bef1f14f232324e6b2f251735fc1e178fd1ad2406.png)
+[Contexto 8](../../assets/originals/d7251608c44892140c62387413bfe9aed0c6bd588ab8ee2d411a60a575fa4394.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/fd397f16ed41fb3274c5ffd16acfdf42c0800a783088c13cdad189bf0af01e78.png)
+
+```text
+Reydson, [2026.12.17 11:06]
+Olá a todos, sou o Reydson.
+
+Hoje consegui recrutar o 5.º membro e subi a SS Elite!
+
+Já recebi 1000 USDT do prémio do plano de crescimento SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção de agente e o prémio de equipa SS Elite.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigado ao meu convidador Marcely e ao Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Nuno Ferreira TIMI, [2026.12.17 11:10]
+Excelente dia a todos
+
+Marizita Carvalho, [2026.12.17 11:13]
+Bom dia a todos😊
+
+CONTACTO LOJA CARNAXIDE, alguém pode informar sff, gratidão😊
+
+Nuno Ferreira TIMI, [2026.12.17 11:14]
+Excelente dia a todos
+
+svitlana, [2026.12.17 11:16]
+Bom dia para todos
+
+Jvieira Assistente, [2026.12.17 11:17]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.17 11:17]
+@Marizita Carvalho
+
+Mariovic, [2026.12.17 11:18]
+Mais um levantamento recebido com sucesso!
+
+Mariovic, [2026.12.17 11:18]
+[ Foto ]
+
+Paula Afonso, [2026.12.17 11:18]
+[ Foto ]
+
+Marizita Carvalho, [2026.12.17 11:20]
+Javiera, 🙏😘
+
+Silva, [2026.12.17 11:38]
+Eu apoio o nosso gestor Alexey, sempre estaremos aqui para te ajudar, deste vez vamos com tudo 🤝
+Bora equipa, o único foguete 🚀 que dá ré é o da Alan Musk 🚀💰💰💰💰
+
+Farias, [2026.12.17 11:53]
+Bom dia!
+
+Farias, [2026.12.17 11:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d7251608c44892140c62387413bfe9aed0c6bd588ab8ee2d411a60a575fa4394.png)
+[Contexto 2](../../assets/originals/3eae94bec67aa73d5e44bce491905d5b65f0df4fcc21d0f4416a0528ecb57789.png)
+[Contexto 3](../../assets/originals/c47e08c57688808e19037473a5cc26a386f6aaa694a66b44604bed9db6d664d5.png)
+[Contexto 4](../../assets/originals/a56ed7d47aa0fa0ada9d0095c3fb90968f3ba138f78b7af4d1b785159a966cb7.png)
+[Contexto 5](../../assets/originals/54eb26aacd862cb49eedcd3bbab376535220775f3926107f30510d92190717fa.png)
+[Contexto 6](../../assets/originals/f13407455aa922450b24652da77f5bfc9b34336babfb782026dadb748937cd73.png)
+[Contexto 7](../../assets/originals/cfc1508f839d5c93f8f0e78fbdb5ed7213ef65bdecc7555d6034ef02a316219f.png)
+[Contexto 8](../../assets/originals/fd397f16ed41fb3274c5ffd16acfdf42c0800a783088c13cdad189bf0af01e78.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/5bdb618dd2f965f32a9eed4ec2d6b2415c3b27b66cc765689efe6d293ddde2ad.png)
+
+```text
+TIMI, [2026.12.17 10:53]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Costa, [2026.12.17 10:53]
+[ Foto ]
+
+Costa, [2026.12.17 10:54]
+mais uma retirada com sucesso, obrigado Alexey 💪
+
+Raquel Raimundo, [2026.12.17 10:59]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.17 11:00]
+Bora correr atrás do premio 🤝🚀💰
+
+Reydson, [2026.12.17 11:06]
+Olá a todos, sou o Reydson.
+
+Hoje consegui recrutar o 5.º membro e subi a SS Elite!
+
+Já recebi 1000 USDT do prémio do plano de crescimento SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção de agente e o prémio de equipa SS Elite.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigado ao meu convidador Marcely e ao Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Nuno Ferreira TIMI, [2026.12.17 11:10]
+Excelente dia a todos
+
+Marizita Carvalho, [2026.12.17 11:13]
+Bom dia a todos😊
+
+CONTACTO LOJA CARNAXIDE, alguém pode informar sff, gratidão😊
+
+Nuno Ferreira TIMI, [2026.12.17 11:14]
+Excelente dia a todos
+
+svitlana, [2026.12.17 11:16]
+Bom dia para todos
+
+Jvieira Assistente, [2026.12.17 11:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd397f16ed41fb3274c5ffd16acfdf42c0800a783088c13cdad189bf0af01e78.png)
+[Contexto 2](../../assets/originals/fe70a356de5e41a0f7f76bbba804be99d8cc4a2570407902548432973636e17c.png)
+[Contexto 3](../../assets/originals/94dbbd0f9b958d377862c95779d42cb92fd5e2f92daa230ca90e636845a93f73.png)
+[Contexto 4](../../assets/originals/5593c77516177eb53e6fed0f5a881567ba06553436023828643370b7d8238e66.png)
+[Contexto 5](../../assets/originals/791f3623f0b34a15fc0dfa8688686d4d7f9901363b424c562fd60c9cd1562297.png)
+[Contexto 6](../../assets/originals/d27c57338687e42c8ddc2fbd822e7f8eff38d04f96d4c8cfb5b38df485b8c05b.png)
+[Contexto 7](../../assets/originals/db2bfac893da66c9c1bb94680b6bff3e915210b27b7048afa82818e6771b75a3.png)
+[Contexto 8](../../assets/originals/5bdb618dd2f965f32a9eed4ec2d6b2415c3b27b66cc765689efe6d293ddde2ad.png)
+
