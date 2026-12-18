@@ -8686,3 +8686,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ae77f21e895e3da95052b26e1cb991085cbf7c57222b3a5b1c965f256eae250a.png)
 [Contexto 8](../../assets/originals/1fe9dafea910aad048765053608b9ad88275c5b629c1a1a5e3e436759655b153.png)
 
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/94e5cf5a852a72049d4f9772b1d7bf2c54123b49a79a287a67a26a304c39444e.png)
+
+```text
+lorena, [2026.12.17 13:16]
+obrigada
+
+Meire, [2026.12.17 13:16]
+[ Foto ]
+
+Adolfo, [2026.12.17 13:16]
+[ Foto ]
+
+Nunes, [2026.12.17 13:16]
+1.34
+
+Joyce, [2026.12.17 13:16]
+Quero agradecer meu gestor James por toda dedicação 🥰🥰🥰❤️🚀🚀🚀
+
+Nunes, [2026.12.17 13:16]
+Obrigado
+
+Nataliya, [2026.12.17 13:16]
+Obrigada Teodore pela Sua paciência
+
+Filipe, [2026.12.17 13:16]
+[ Foto ]
+
+monica abreu, [2026.12.17 13:16]
+Eu agradeço a meu gestor theodoro por sempre estar para nós e nos apoiar
+
+Amaral, [2026.12.17 13:16]
+Agradeço ao Theodore pelo apoio prestado e por mi deixar sempre atualizado a cerca do TIMI
+
+Joabe, [2026.12.17 13:16]
+17
+
+jarizete, [2026.12.17 13:16]
+Obrigada Theo pelo apoio e pela paciência que demonstrou comigo ☺️☺️👏
+
+Alisson Medeiros, [2026.12.17 13:16]
+Theodore, obrigado por toda ajuda e incentivo neste ano de 2026, que em 2027 eu consiga somar ainda mais contigo e com a TIMI.
+Obrigado FELIPE DO BRASIL, meu futuro novo gestor, você é excelente e um cara ímpar, me ajudou desde o início e me ajuda até agora. TMJ meu amigo.
+
+oliveira, [2026.12.17 13:16]
+0.69 
+Obrigado
+
+Pedro Bureman, [2026.12.17 13:16]
+[ Foto ]
+
+Marcio, [2026.12.17 13:16]
+Obrigado
+
+Edu, [2026.12.17 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1fe9dafea910aad048765053608b9ad88275c5b629c1a1a5e3e436759655b153.png)
+[Contexto 2](../../assets/originals/9d6ae4e0ee632e478e86e4184e5560499193221a32e7ed814fa383a7ad9af9ee.png)
+[Contexto 3](../../assets/originals/a7310a4a77b5311689df2a96ec776d5fdf098913c80ede9a5c83fe41f890c576.png)
+[Contexto 4](../../assets/originals/9f60c69f8dab55788cd604af7d73c6508ed98819a83f8050428a6baf431c6b27.png)
+[Contexto 5](../../assets/originals/ac6fc31118b712a471516130f3d21d39751772f2682aa878c94c27ee13a2adbf.png)
+[Contexto 6](../../assets/originals/26d4dd0ba79822cadbf890d7c171667695fe6952b336122d9a967449668afc3d.png)
+[Contexto 7](../../assets/originals/3488750e5847bf7500c776dcca34b43bb0f2e3a99c907d59c5b7472729ce5ea0.png)
+[Contexto 8](../../assets/originals/94e5cf5a852a72049d4f9772b1d7bf2c54123b49a79a287a67a26a304c39444e.png)
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/f90c9537d1b065fed3c089905432c95072962958a99bdbc4388cefc28cb40045.png)
+
+```text
+Nayane, [2026.12.17 13:16]
+Obrigada Theodore pelo apoio de sempre e por estar sempre disponível nas minhas dúvidas
+
+frances, [2026.12.17 13:16]
+[ Foto ]
+
+Pereira, [2026.12.17 13:16]
+[ Foto ]
+
+ianna, [2026.12.17 13:16]
+Obrigada Alexey, por ser o melhor gestor que poderíamos ter! Sempre solicito e nos impulsiona a buscar melhores resultados 🚀👏🏽
+
+Duarte, [2026.12.17 13:16]
+[ Foto ]
+
+Bruno Cardoso, [2026.12.17 13:16]
+Alex obg.. juntos vamos mais longe 💪
+
+lauri, [2026.12.17 13:16]
+[ Foto ]
+
+Cátia, [2026.12.17 13:16]
+0.23
+
+Iulian ghet, [2026.12.17 13:16]
+quero agradecer ao Alexey pela ajuda e espero que nos deixa desistir
+
+wuilson Mejia, [2026.12.17 13:16]
+obrigado a nosso gestor Theodore pela comprensión
+
+val, [2026.12.17 13:16]
+0.75
+Obrigada
+
+Laura, [2026.12.17 13:16]
+Alexey obrigada pela dedicação
+
+Jessica, [2026.12.17 13:16]
+Obrigado TImi pelas oportunidades de gerar renda extra para mim e minha família. Estamos juntos em 2027
+
+Alisson Medeiros, [2026.12.17 13:16]
+2026*
+
+lorena, [2026.12.17 13:16]
+obrigada
+
+Meire, [2026.12.17 13:16]
+[ Foto ]
+
+Adolfo, [2026.12.17 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/94e5cf5a852a72049d4f9772b1d7bf2c54123b49a79a287a67a26a304c39444e.png)
+[Contexto 2](../../assets/originals/b02c5ccc9cc53adae57b5b0db395625cc9529c14065e104fa6346223e67fd8fb.png)
+[Contexto 3](../../assets/originals/7251ed1a73329b2b6e7800c29417ff7e354b1a1056968d8f2fb16398b25611f0.png)
+[Contexto 4](../../assets/originals/c5cf234e3f95bc7fe6a157a8423ff493dafa8b0d9a582007f4144ca80d57dfbc.png)
+[Contexto 5](../../assets/originals/ae3c4aad977b92e7f6d296ab7a5a344c64dee63a9ffad5097756f60ff09f3f9b.png)
+[Contexto 6](../../assets/originals/d8ed4ea859f0613a6fc935e9a151008a57210eec6271a81115d72e29fc7e608f.png)
+[Contexto 7](../../assets/originals/1eda5171a5f8fa2a6b5928a74a15a412511359b770a70a3fef00f88af070713b.png)
+[Contexto 8](../../assets/originals/f90c9537d1b065fed3c089905432c95072962958a99bdbc4388cefc28cb40045.png)
+
