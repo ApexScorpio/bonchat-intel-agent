@@ -2636,3 +2636,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d4484cd080809406416b8aa6698da1553053b7a4b5d886c3dd61cb2c6820329e.png)
 [Contexto 8](../../assets/originals/9c72ef60ae4b7c78f8411274d893525f9486e6d5ea149d5acbd5325f4ed6678d.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/11ad5509c4caed2602f8abbb64fc58c9471a6b690db6d3204a87946321d56b5c.png)
+
+```text
+nunes, [2026.12.17 21:42]
+[ Foto ]
+
+Nuno Soares, [2026.12.17 21:42]
+0.03
+
+Theodore, [2026.12.17 21:42]
+👍👍👍
+
+Lana, [2026.12.17 21:42]
+[ Arquivo : IMG_2872.jpg ]
+
+mariana, [2026.12.17 21:42]
+0.71 obrigada 😃
+
+Alice, [2026.12.17 21:42]
+[ Foto ]
+
+Andrea Bispo, [2026.12.17 21:42]
+0.21 obrigado.
+
+barata, [2026.12.17 21:42]
+Obrigada
+
+nunes, [2026.12.17 21:42]
+Obrigado Teodoro
+
+Gustavo Gomes, [2026.12.17 21:42]
+obrigado theodore
+
+MORETTO, [2026.12.17 21:42]
+Valeu Theodore
+
+Brito, [2026.12.17 21:42]
+🙏
+
+Irailde, [2026.12.17 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9c72ef60ae4b7c78f8411274d893525f9486e6d5ea149d5acbd5325f4ed6678d.png)
+[Contexto 2](../../assets/originals/55e0eaab5fab2e8bd8365b55e5a2a72a5e098d00654927590f0908bb9fb917ca.png)
+[Contexto 3](../../assets/originals/0f1d0deba0e43e55521f56fbd295270cf27f368c0ceb8f25f19fea57924a2c94.png)
+[Contexto 4](../../assets/originals/ee416982f227ff75ff80324c34574cd1df0f5533dc0233eabea979f81c2d027d.png)
+[Contexto 5](../../assets/originals/a12df8cbec4bdd23073a715aa5b1b137f983c3a4e063fcf75e548fb9b76a8c86.png)
+[Contexto 6](../../assets/originals/23251ec92f0b4a1651aba8a0b79bbff49edc493eebe33195f408840d6e679ec1.png)
+[Contexto 7](../../assets/originals/44688dfda721654f98b1176e53f1d0a66c7be62805297bd93ac9b84653836063.png)
+[Contexto 8](../../assets/originals/e3d57c032f217d8d28141737a678bf53eb9e2362a9a2b1b23aeea078d1644b62.png)
+[Contexto 9](../../assets/originals/11ad5509c4caed2602f8abbb64fc58c9471a6b690db6d3204a87946321d56b5c.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/f2435777486d34199199d9f408fe992a3e5efe2d485ffe39e61b0e57b9793e5a.png)
+
+```text
+Tiago, [2026.12.17 21:41]
+Valeu Theodore
+
+maria quintinhas, [2026.12.17 21:41]
+067
+
+Francisca, [2026.12.17 21:41]
+[ Foto ]
+
+jhordan, [2026.12.17 21:41]
+0,87 😭
+
+nunes, [2026.12.17 21:42]
+[ Foto ]
+
+Nuno Soares, [2026.12.17 21:42]
+0.03
+
+Theodore, [2026.12.17 21:42]
+👍👍👍
+
+Lana, [2026.12.17 21:42]
+[ Arquivo : IMG_2872.jpg ]
+
+mariana, [2026.12.17 21:42]
+0.71 obrigada 😃
+
+Alice, [2026.12.17 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11ad5509c4caed2602f8abbb64fc58c9471a6b690db6d3204a87946321d56b5c.png)
+[Contexto 2](../../assets/originals/8ebd7d2917ada2498080e33688d6c020f1f7d4233ae466ef1ab38bd83e21702f.png)
+[Contexto 3](../../assets/originals/b25001a347e34fec27a551a41d02ac6a70983f5a02e9627b845d2fc040da7c4b.png)
+[Contexto 4](../../assets/originals/846f60d43bc33c62cd7ddc235877fd7443f04033b9e5ed9a27f9f0edaa805a89.png)
+[Contexto 5](../../assets/originals/701c483c5b407d30c026cade1cabc3271eeac9d6b456f6c6830c668fed11386e.png)
+[Contexto 6](../../assets/originals/b4790d641741ab16a6bd54cee546d690ab740de242f56be027586ce311acde56.png)
+[Contexto 7](../../assets/originals/1cc184dcc5995f1ac247d791f0826b08a73b1f13aca15a96d7631b44294872b5.png)
+[Contexto 8](../../assets/originals/f2435777486d34199199d9f408fe992a3e5efe2d485ffe39e61b0e57b9793e5a.png)
+
