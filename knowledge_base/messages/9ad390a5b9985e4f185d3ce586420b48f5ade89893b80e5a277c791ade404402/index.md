@@ -1298,3 +1298,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/44116a0ba5733489395cba5a67a3b220d19afc64b963e3803579e68fca962e5f.png)
 [Contexto 8](../../assets/originals/f5d95a4144ba9aad1b6a559aff9b59d74022f90faf3073f26d6a7204828cefde.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/1ad78a63aa4b6bc26f26595bf25ca130e6a7c401adc8b58eb551512fd21cae38.png)
+
+```text
+Yolanda, [2026.12.17 20:55]
+[ Foto ]
+
+Edgar, [2026.12.17 20:56]
+o gestor já fez o aviso de manhã se vir nesse post que lhe enviaram
+
+Yolanda, [2026.12.17 20:56]
+está mensagem já roda nos grupos a muito tempo a partir do momento que te avisam para não fazer você deve seguir as regras do grupo ou você e disléxico
+
+Cely, [2026.12.17 20:56]
+Boa  noite alguém tem o código da tarde
+
+iris, [2026.12.17 20:56]
+[ Foto ]
+
+Alis, [2026.12.17 20:57]
+[ Foto ]
+
+Cely, [2026.12.17 20:57]
+Obrigada
+
+Edgar, [2026.12.17 20:57]
+e que e o dia todo isto, eu acordo de manhã e venho ver se tem algo de novo e e só.....boa noite bom dia,boa tarde
+
+Queieoz, [2026.12.17 20:58]
+Boa noite alguém aqui no brasil teve problema para criar o OKX não sei se escrevi certo
+
+Eduardo, [2026.12.17 20:58]
+[ Foto ]
+
+godoi, [2026.12.17 20:58]
+[ Foto ]
+
+Eduardo, [2026.12.17 20:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/60ba138a453eafbe4b7a899572338b55f873273f78946c2e9dbc35f5fddd1af5.png)
+[Contexto 2](../../assets/originals/7031dbf793fb30b5ce44ceed973db7174db519238d72228eae862ebbae94854b.png)
+[Contexto 3](../../assets/originals/b8f77e3d818e717ea4d9cdf363a4209052b9d80863ce133cff62b4eec2074521.png)
+[Contexto 4](../../assets/originals/886a3d9d6af72dbafab488c6c6a13eaabc2d4bd1112d35a4a52ea28f36051da8.png)
+[Contexto 5](../../assets/originals/7359d23e600fd594d58071e8a10a814ce49a3adb99c5bb3f345af3e73b9c969c.png)
+[Contexto 6](../../assets/originals/6672e983f51e8ee5c1496b54fef7b6117275bc5bb576c47fcf6e09a400ac00df.png)
+[Contexto 7](../../assets/originals/387e7cdfd157315c174b3c3de1a2aec1dab80c5d9fff06b03a10aceb837b126f.png)
+[Contexto 8](../../assets/originals/1ad78a63aa4b6bc26f26595bf25ca130e6a7c401adc8b58eb551512fd21cae38.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/cc3970226ae296ea972eab71636732d52666781a2e16dc1f28029f677c7556df.png)
+
+```text
+Silvestre Bettencourt Huerta, [2026.12.17 20:53]
+A imagem já diz que é proibido dizer boa noite e você ainda está mandando um boa noite
+
+Tkapa, [2026.12.17 20:53]
+[ Vídeo ]
+
+Edgar, [2026.12.17 20:53]
+sem graça mesmo.eu sou novo e estou a tentar aprender com as informações sendo assim não ajudam
+
+Tkapa, [2026.12.17 20:53]
+[ Vídeo ]
+
+Tkapa, [2026.12.17 20:53]
+[ Vídeo ]
+
+Edgar, [2026.12.17 20:54]
+não teem respeito por quem estou de novo e está a aprender
+
+Yolanda, [2026.12.17 20:54]
+quando os gestores começarem a tirar pontos destas pessoas que insistem em escrever estas coisas aí irão parar
+
+Andrade, [2026.12.17 20:54]
+O nosso gestor já proibiu em nosso grupo e nos outros estas saudações, se não cumpridas terão punições, se todos fizessem o mesmo, talvez ajudaria
+
+Tkapa, [2026.12.17 20:54]
+[ Vídeo ]
+
+Jorgedias, [2026.12.17 20:54]
+há diretrizes do theodore ou do Jonathan ou alguém nesse sentido? se há acto ordem se não, não
+
+Eugénia, [2026.12.17 20:54]
+Olá a todos! 👋😊
+Sou a Eugenia 🎉 Hoje recrutei com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Bónus de comissão de convite obtido desta vez: 56 USDT
+💵 Bónus de recrutamento de 50%: 28 USDT
+
+O meu amigo recebeu 3 dias de direito de utilização do T4: 30+30+30=90 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação que me têm dado 🙏❤️
+
+Edgar, [2026.12.17 20:55]
+o gestor já fez o aviso de manhã e n adiantou
+
+Yolanda, [2026.12.17 20:55]
+[ Foto ]
+
+Edgar, [2026.12.17 20:56]
+o gestor já fez o aviso de manhã se vir nesse post que lhe enviaram
+
+Yolanda, [2026.12.17 20:56]
+está mensagem já roda nos grupos a muito tempo a partir do momento que te avisam para não fazer você deve seguir as regras do grupo ou você e disléxico
+
+Cely, [2026.12.17 20:56]
+Boa  noite alguém tem o código da tarde
+
+iris, [2026.12.17 20:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ad78a63aa4b6bc26f26595bf25ca130e6a7c401adc8b58eb551512fd21cae38.png)
+[Contexto 2](../../assets/originals/2ca73abfe94e32c7ef36b2d5eaeb9ed6baf7f2c2295baa55e158f18628194144.png)
+[Contexto 3](../../assets/originals/de6653bbced79d02f45b69f016c7a898961d17cb7c83b1e7fb7724f7b7c77989.png)
+[Contexto 4](../../assets/originals/42b997a9bcf74db272e459df8aaa084a624c45e638e05f667f68433e13b10550.png)
+[Contexto 5](../../assets/originals/213bba6a1d0db05583bd3768728b0eb4a12f9c97302527aa0995b901c93353bb.png)
+[Contexto 6](../../assets/originals/6b334d34996ecc45e0bf01732945ea9df29631b010f689e3fee999822e6ac136.png)
+[Contexto 7](../../assets/originals/5861e03b62128aed28d42f045158d7c0f9646b7929034b2b543729b9d33236be.png)
+[Contexto 8](../../assets/originals/cc3970226ae296ea972eab71636732d52666781a2e16dc1f28029f677c7556df.png)
+
