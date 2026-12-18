@@ -7217,3 +7217,121 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cf51214832dfae6c194aafd945f16b268afc474885314c2273c4bf51b980c80d.png)
 [Contexto 8](../../assets/originals/a6a7fa9a4f92070ed970193236618adcdf416290485fa2578b6299675fb73df3.png)
 
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/b707ca0c9e98870881703baf35a37d7ea64c87a00812c05be4c782d34fa2d858.png)
+
+```text
+Gustavo Saraiva, [2026.12.17 14:23]
+[ Foto ]
+
+Gustavo Saraiva, [2026.12.17 14:23]
+[ Foto ]
+
+Gustavo Saraiva, [2026.12.17 14:24]
+[ Foto ]
+
+Jose Oliveira, [2026.12.17 14:25]
+Boa Tarde Timi
+
+TIMI, [2026.12.17 14:26]
+[ Vídeo ]
+
+TIMI, [2026.12.17 14:26]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+Raul Carvalho, [2026.12.17 14:28]
+Certo e ver a mesma marca com frequência também faz com que as pessoas fiquem mais facilmente com uma impressão
+
+Elaine, [2026.12.17 14:28]
+[ Foto ]
+
+Kamila, [2026.12.17 14:30]
+Bom dia
+
+Duarte, [2026.12.17 14:30]
+Então quando encontrarmos locais adequados no dia a dia também podemos recomendá-los à empresa
+
+João silva, [2026.12.17 14:31]
+boa tarde
+
+Gustavo Saraiva, [2026.12.17 14:32]
+Claro que pode por exemplo ruas comerciais perto de shoppings ou estradas com maior fluxo de pessoas
+
+rosangela, [2026.12.17 14:36]
+Boa tarde
+
+Raul Carvalho, [2026.12.17 14:37]
+Mas não basta olhar apenas o fluxo de pessoas também é preciso observar se o outdoor é chamativo se há alguma obstrução
+
+ci, [2026.12.17 14:37]
+Oii boa tarde
+
+Duarte, [2026.12.17 14:40]
+Se encontrar um local adequado como deve ser enviado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6a7fa9a4f92070ed970193236618adcdf416290485fa2578b6299675fb73df3.png)
+[Contexto 2](../../assets/originals/f0e47d077e7c8a986cad8ab32ab6492b2c75003b0fc831123d3f7f0085a7676a.png)
+[Contexto 3](../../assets/originals/1dc187efa6f03e70b8f4393930340eadc552e7bad70e6112d4bcb9dca4f1cf47.png)
+[Contexto 4](../../assets/originals/9b1474fab0654e3535ad922de9643046dc1e390502e36afc1eceaa9f86b19df8.png)
+[Contexto 5](../../assets/originals/a74c70f3a615497ef5393d154ce0ebaf001409cd232e5eb1bc42e33677ec6f88.png)
+[Contexto 6](../../assets/originals/9e721de1ab7db4b6b53c8aff5e86423baa798ca4eda4a6e5f4d5f752b6635150.png)
+[Contexto 7](../../assets/originals/15e20d3773c2092c5eaba754d888f71149b8428d21634fe61326027ce9e0c8f8.png)
+[Contexto 8](../../assets/originals/b707ca0c9e98870881703baf35a37d7ea64c87a00812c05be4c782d34fa2d858.png)
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/7a9da0e45f81abe369d49988b9327b34b81df1cee5b32dcd0b7723a081186ba8.png)
+
+```text
+Raul Carvalho, [2026.12.17 14:16]
+Acho isso muito bom pode fazer com que mais pessoas que normalmente não prestam atenção à internet conheçam a TIMI
+
+Emerenciana, [2026.12.17 14:17]
+[ Foto ]
+
+Duarte, [2026.12.17 14:19]
+Então por que a empresa ainda continua aumentando os anúncios externos
+
+Nathalie, [2026.12.17 14:19]
+[ Foto ]
+
+Ana Cunha, [2026.12.17 14:19]
+agradeço ao meu gestor James pela atenção! muito grata
+
+Nathalie, [2026.12.17 14:20]
+Montijo
+
+Bernardino, [2026.12.17 14:21]
+[ Foto ]
+
+Bernardino, [2026.12.17 14:21]
+Mais uma retirada e uma grande ajuda para esta época! com a TIMI  temos a possibilidade de mimarmos a família e a nós também! Muito obrigado ao meu gestor Alexey e à TIMI também. Desfrutem esta época natalicia com os rendimentos da TIMI!
+
+Gustavo Saraiva, [2026.12.17 14:23]
+Porque os grupos de pessoas em diferentes regiões são diferentes mais locais adequados de divulgação podem ampliar a exposição da marca
+
+Gustavo Saraiva, [2026.12.17 14:23]
+[ Foto ]
+
+Gustavo Saraiva, [2026.12.17 14:23]
+[ Foto ]
+
+Gustavo Saraiva, [2026.12.17 14:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b707ca0c9e98870881703baf35a37d7ea64c87a00812c05be4c782d34fa2d858.png)
+[Contexto 2](../../assets/originals/d275c97571c0fb42d74135a84e6b474b3352b1f58563e22d6f2b180be1a1da3a.png)
+[Contexto 3](../../assets/originals/3cdd8a49ecee175346e71152740a5c2f30e25c52c189a2337787c1e12c60e531.png)
+[Contexto 4](../../assets/originals/b8a15879fd238153d9272c403e96c3cfa22109958feb49e8ef8058bef4c7bc20.png)
+[Contexto 5](../../assets/originals/c8ac958fcff2f999d6c3c6d6f15bc7886f20ef7e3f3572ad055f3de4e8926279.png)
+[Contexto 6](../../assets/originals/d46325eaf555b4fa393cbc2af3674e1fbc2b0db4374a709d54417fc32dfe5e8f.png)
+[Contexto 7](../../assets/originals/dd5790561c8d5679767fefd211c815649950856081f737b5fa77dfa1727f7adf.png)
+[Contexto 8](../../assets/originals/7a9da0e45f81abe369d49988b9327b34b81df1cee5b32dcd0b7723a081186ba8.png)
+
