@@ -7966,3 +7966,263 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8a617b5f1b4f2b8ec6cc83d810c58f96ec5f1b508bbf5611ef038ed9b11dfb08.png)
 [Contexto 8](../../assets/originals/415ff49cb5cc0bed9c35960462328200db85dc05ae778da920321fd9843652a0.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/db82aa7ebaedec2ad6e55b235cd3887134a06a1973b3fa1648189a4285131f41.png)
+
+```text
+Claudia, [2026.12.17 21:00]
+boa noite
+
+Tatss, [2026.12.17 21:00]
+Presente
+
+Luísa Montenegro, [2026.12.17 21:00]
+boa noite
+
+Gustavo Gomes, [2026.12.17 21:00]
+presente aqui para reunião de hoje
+
+maria quintinhas, [2026.12.17 21:00]
+.
+
+Vicente, [2026.12.17 21:00]
+Boa noite
+
+Theodore, [2026.12.17 21:00]
+Boa noite a todos. Chegou novamente o nosso momento de interação, tão intenso e emocionante.
+
+Theodore, [2026.12.17 21:01]
+Esta noite há muito poucas pessoas a participar na interação.
+
+Theodore, [2026.12.17 21:01]
+[ Foto ]
+
+Theodore, [2026.12.17 21:01]
+Enviem este GIF aos membros da vossa equipa e aos agentes superiores.
+
+Theodore, [2026.12.17 21:02]
+Todos ainda se lembram de qual foi o tema da última reunião de interação?
+
+Simão, [2026.12.17 21:02]
+não
+
+roxana montes, [2026.12.17 21:02]
+Presente
+
+Aliona, [2026.12.17 21:02]
+não
+
+Giovanna, [2026.12.17 21:02]
+presente
+
+Jorgedias, [2026.12.17 21:02]
+não
+
+Schulthza Gomes, [2026.12.17 21:02]
+presente
+
+Daisy, [2026.12.17 21:02]
+Sim
+
+Rick, [2026.12.17 21:02]
+sim
+
+Sara Santos, [2026.12.17 21:02]
+sim Sr.Theodore
+
+Claudia, [2026.12.17 21:02]
+sim
+
+Antonio Cabello, [2026.12.17 21:02]
+Não
+
+cintia cortes, [2026.12.17 21:02]
+Presente
+
+rosa, [2026.12.17 21:02]
+boa noite
+
+luiza, [2026.12.17 21:02]
+não
+
+F.lopes, [2026.12.17 21:02]
+sim
+
+cala gamito, [2026.12.17 21:02]
+Sim
+
+Landeiro, [2026.12.17 21:02]
+presente
+
+Liliana, [2026.12.17 21:02]
+[ Foto ]
+
+Jorge Santos, [2026.12.17 21:02]
+Boas
+
+alan, [2026.12.17 21:02]
+nao
+
+Iuliana Sacara, [2026.12.17 21:02]
+sim
+
+Ana Paula, [2026.12.17 21:02]
+sim
+
+Paulo, [2026.12.17 21:02]
+presente
+
+Rita, [2026.12.17 21:02]
+Presente
+
+Schulthza Gomes, [2026.12.17 21:02]
+não
+
+Braz, [2026.12.17 21:02]
+sim
+
+Gustavo, [2026.12.17 21:02]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/99fd5311ec7a474ba393ac62dd5a9a2228963d669ba441552ec5e929deef4fb8.png)
+[Contexto 2](../../assets/originals/a360ed445a8e9efb0ce38bfd0feeadc5dd020e16d8808839cdb14a647b675d62.png)
+[Contexto 3](../../assets/originals/3b1e6566e67860d34c988faf9c4610f6af7221b2373f75a9acbd7eeeed67fd71.png)
+[Contexto 4](../../assets/originals/9ea330c29d30c1cec5f12fc16eb8e182269d94d05863790fad062e93ec0bb917.png)
+[Contexto 5](../../assets/originals/c5a11e02e853612f85599bd4742948ddb6c675ac751a200d2fcb213d0e0828d1.png)
+[Contexto 6](../../assets/originals/e50ef8773e6b0fde19f5249b51f26100c3398ffb96ecbd73db3d6b5092f708d7.png)
+[Contexto 7](../../assets/originals/e83d82a80d3ee5ca48f731ba10097be520384239a690758ba957b2d30fe5a373.png)
+[Contexto 8](../../assets/originals/db82aa7ebaedec2ad6e55b235cd3887134a06a1973b3fa1648189a4285131f41.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/eb28c6ccc6acd19f67bdf0ca833f5aa26121fa78694e2f64878199513481ceeb.png)
+
+```text
+Luciana Monteiro, [2026.12.17 20:59]
+boa noite
+
+barata, [2026.12.17 20:59]
+Cá estamos🙏🥰
+
+Alis, [2026.12.17 20:59]
+🫡
+
+Ediney007, [2026.12.17 20:59]
+presente
+
+F.lopes, [2026.12.17 20:59]
+presente
+
+Ligia, [2026.12.17 20:59]
+boa noite pessoal
+
+Max, [2026.12.17 20:59]
+presente
+
+alan, [2026.12.17 20:59]
+presente para a reuniao
+
+Rick, [2026.12.17 20:59]
+presente
+
+Diego, [2026.12.17 20:59]
+Boa noite presente
+
+ina, [2026.12.17 20:59]
+[ Foto ]
+
+Adaisa, [2026.12.17 20:59]
+boa noite
+
+Sílvia Diogo, [2026.12.17 20:59]
+Boa noite !!
+
+Sandra, [2026.12.17 20:59]
+presente
+
+Said Ali, [2026.12.17 20:59]
+Boa noite 🙋😊🚴 presente
+
+YARA VARELA, [2026.12.17 20:59]
+Boa noite
+
+Martins, [2026.12.17 20:59]
+boa noite
+
+Gustavo, [2026.12.17 20:59]
+Boa noite
+
+luciana, [2026.12.17 21:00]
+boa noite
+
+Paulo Ramalho, [2026.12.17 21:00]
+presente
+
+João Victor, [2026.12.17 21:00]
+Boa noite a todos
+
+Roger, [2026.12.17 21:00]
+Boa noite
+
+Rodrigo Carvalho, [2026.12.17 21:00]
+[ Foto ]
+
+Elly, [2026.12.17 21:00]
+olá
+
+Marco, [2026.12.17 21:00]
+Boa noite
+
+Claudia, [2026.12.17 21:00]
+bos noite
+
+Pedro Azevedo, [2026.12.17 21:00]
+boa noite
+
+bruno silva, [2026.12.17 21:00]
+presente
+
+Claudia, [2026.12.17 21:00]
+boa noite
+
+Tatss, [2026.12.17 21:00]
+Presente
+
+Luísa Montenegro, [2026.12.17 21:00]
+boa noite
+
+Gustavo Gomes, [2026.12.17 21:00]
+presente aqui para reunião de hoje
+
+maria quintinhas, [2026.12.17 21:00]
+.
+
+Vicente, [2026.12.17 21:00]
+Boa noite
+
+Theodore, [2026.12.17 21:00]
+Boa noite a todos. Chegou novamente o nosso momento de interação, tão intenso e emocionante.
+
+Theodore, [2026.12.17 21:01]
+Esta noite há muito poucas pessoas a participar na interação.
+
+Theodore, [2026.12.17 21:01]
+[ Foto ]
+
+Theodore, [2026.12.17 21:01]
+Enviem este GIF aos membros da vossa equipa e aos agentes superiores.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db82aa7ebaedec2ad6e55b235cd3887134a06a1973b3fa1648189a4285131f41.png)
+[Contexto 2](../../assets/originals/204321d228a71b0c93a050e47177ef789ad523b92119c967607d724d6c83f821.png)
+[Contexto 3](../../assets/originals/610ec5e5b6cb51899def1e6facecd91a15709831e5f88562ad79795db2ef9657.png)
+[Contexto 4](../../assets/originals/536e2855d6791cba2091b49cc2861f8597af9d80ef271f26a78c59192e2a9bdc.png)
+[Contexto 5](../../assets/originals/bc22b8b9c48bf23be18b028c4a25d51a3ab6de54063315207df40ea41c5397a3.png)
+[Contexto 6](../../assets/originals/c3f1d8aa9bdacc732b369bf61aaca40fcd290ac2ff9ecfd67872c1805cbe3e67.png)
+[Contexto 7](../../assets/originals/bd096089c754611d170ac72a0f9276addddd48642b1f403cfa5bf38293ce2d87.png)
+[Contexto 8](../../assets/originals/eb28c6ccc6acd19f67bdf0ca833f5aa26121fa78694e2f64878199513481ceeb.png)
+
