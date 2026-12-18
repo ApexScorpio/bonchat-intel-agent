@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-18T11:40:35.731268",
+  "at": "2026-12-18T11:46:40.247619",
   "mode": "text_only",
-  "shift": "RECUPERACAO_17_08",
+  "shift": "RECUPERACAO_17_08_447",
   "target_date": "2026-12-17",
   "collector_version": 6,
   "channels": {
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "grupo/conta não confirmado",
+      "reason": "erro RuntimeError",
       "read_complete": false,
       "scan_key": "4b60278d9659e6258d1320459ef48a1e467c5ff4a2556b44fc72384982d9a363",
       "frames": 976,
@@ -16,11 +16,11 @@
       "native_text_complete": false,
       "native_message_copy_complete": false,
       "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_SCROLL_UNCONFIRMED"
+      "error_code": "BONCHAT_NATIVE_SEARCH_WORKER_FAILED"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [],
   "text_source": "bonchat_native_copy",
@@ -30,7 +30,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 39.735
+    "elapsed_seconds": 57.656
   },
   "purpose": null,
   "scope_id": null,
