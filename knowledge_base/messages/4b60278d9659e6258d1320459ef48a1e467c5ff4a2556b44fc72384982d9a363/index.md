@@ -7843,3 +7843,214 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3d7583f4d01990e7adfe3e3f66e141c5eb6d479b1f878d70f2d371fcd1d65d3c.png)
 [Contexto 8](../../assets/originals/b449a9181a77542bf516ce8d9fb3c8d6e20b9439f86f3f53440cd93a2eea1e5d.png)
 
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/b501a1cafa74298773da5efb12ed4bbbbe946bf2df084d880702a17c4b8aa20b.png)
+
+```text
+Escolástica, [2026.12.17 13:41]
+[ Foto ]
+
+Escolástica, [2026.12.17 13:41]
+Olá a todos, sou a Escolástica. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TM, [2026.12.17 13:42]
+[ Foto ]
+
+TM, [2026.12.17 13:42]
+saque concluído com sucesso
+
+Infinity, [2026.12.17 13:43]
+[ Foto ]
+
+Infinity, [2026.12.17 13:43]
+[ Foto ]
+
+Infinity, [2026.12.17 13:43]
+[ Foto ]
+
+Infinity, [2026.12.17 13:43]
+[ Foto ]
+
+Infinity, [2026.12.17 13:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b449a9181a77542bf516ce8d9fb3c8d6e20b9439f86f3f53440cd93a2eea1e5d.png)
+[Contexto 2](../../assets/originals/6a5498bbab4ed005a6ff218177de91501319f91c82ba62e943816583f78c2491.png)
+[Contexto 3](../../assets/originals/5f271bf6191774c25d711d1dcc25b787c04be526501cffbd022f3f00f88476bb.png)
+[Contexto 4](../../assets/originals/772de64c34d0f39f44ad61af6bcf6bdb356277df3c8b8f8f8a4d0b0da7c43bff.png)
+[Contexto 5](../../assets/originals/ee01f6142659a9d1aab4b585faf7c71d1d3e66891d75f02e242c39c71d04dfd7.png)
+[Contexto 6](../../assets/originals/dde47b0c537890d20ea3126cb7d3d6acc0c22eda772853fcc524bdbd32eecb38.png)
+[Contexto 7](../../assets/originals/8302f61e76afd21e129997f33f742bc15755872f15b556a9befc6ce7c324302d.png)
+[Contexto 8](../../assets/originals/b501a1cafa74298773da5efb12ed4bbbbe946bf2df084d880702a17c4b8aa20b.png)
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/ca9f966ebefdc8d0a246d14ba0dcccfcdc80a57581134a7c03d23314cd509c37.png)
+
+```text
+Neves, [2026.12.17 13:31]
+Estamos juntos a apoiar o gestor Alexey nesta conquista tão merecida: o prémio de Melhor Gestor do Ano! 🙏🏾💪🏾
+
+Agradecemos sinceramente todo o apoio, dedicação e acompanhamento. Juntos, somos mais fortes!
+
+iris, [2026.12.17 13:32]
+Um agradecimento especial ao Theodore por todos os gestos de carinho, atenção e generosidade. São pequenos gestos que fazem uma grande diferença e que merecem ser reconhecidos. Muito obrigada de coração!” ❤️
+
+Telmo, [2026.12.17 13:32]
+quero agradecer ao James por tudo.
+
+bruno, [2026.12.17 13:33]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+IA, [2026.12.17 13:33]
+Meu querido gestor James Vick,o melhor gestor,venho te agradecer pela oportunidade que você está me dando,por mudar a minha vida e me proporcionar a felicidade depois de quase 10 anos sendo imigrante,vou voltar para minha terra com a minha família e gerir a loja da Timi junto com minha filha Nicoly,a Timi realmente muda as vidas das pessoas,hoje está mudando a minha,sem a Timi e meu gestor James,nada disso seria possível,obrigada James Vick 🙏🥰
+
+LUZ, [2026.12.17 13:34]
+top demais, é muito bom apoiar e ser apoiado
+
+Rafael Reis, [2026.12.17 13:34]
+Se hoje somos o que somos e estamos nesse patamar é graças ao nosso excelente gestor Alexey. Cada ensinamento nos levou a alcançar patamares inimagináveis. Meus sinceros agradecimentos a você, irmão!
+
+Victor De Avila, [2026.12.17 13:36]
+[ Foto ]
+
+Quibela, [2026.12.17 13:37]
+ALEXEY 
+GESTOR DO ANO
+
+Freitas, [2026.12.17 13:37]
+Agradecer muito ao @jamesvick por todo o sucesso que tem proporcionado a mim e a toda a nossa equipa. Ele é o gerente chato de sempre mas graças a isso e toda a persistência dele faz nos evoluir e chegar aos rendimentos que todos ansiamos. Obrigado
+
+Escolástica, [2026.12.17 13:39]
+[ Foto ]
+
+Escolástica, [2026.12.17 13:40]
+Convidei o meu amigo para se juntar ao TIMI. Ele tornou-se parceiro TIMI e tem o dispositivo T4, podendo ganhar dinheiro no TIMI e ainda usufruir primeiro de 5 dias de rendimentos do dispositivo T5.
+
+Heitor, [2026.12.17 13:40]
+olá pessoal, onde ficam os centros da TIMI para auxiliar as pessoas que estao fundos para investir inicialnente?
+
+Escolástica, [2026.12.17 13:41]
+[ Foto ]
+
+Escolástica, [2026.12.17 13:41]
+Olá a todos, sou a Escolástica. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TM, [2026.12.17 13:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b501a1cafa74298773da5efb12ed4bbbbe946bf2df084d880702a17c4b8aa20b.png)
+[Contexto 2](../../assets/originals/1d261c4d59f9d1c4b358fbe7cb01da2b457467f93b1eb6b9f2a811d24637d3d5.png)
+[Contexto 3](../../assets/originals/3adff061a697f5b632d4a0d97fcc0d4b737ffb1e68f99b746a1ead42a3a2c463.png)
+[Contexto 4](../../assets/originals/8cdbc3baf5720594b5018355c053d519e084a6e49f4831e18c118181b7ead944.png)
+[Contexto 5](../../assets/originals/fef9becb72d4e5266eaa4db34e463dfc2e77cc77fc50ce8dacc65f67032500eb.png)
+[Contexto 6](../../assets/originals/1ce9490a280f9849478f56d10d6feae32758faf029bd60374b39dac8c2212902.png)
+[Contexto 7](../../assets/originals/3bd9d252b9c45c537a029596b82cc735867e0c0e3b55df2580a681d63fe4b423.png)
+[Contexto 8](../../assets/originals/ca9f966ebefdc8d0a246d14ba0dcccfcdc80a57581134a7c03d23314cd509c37.png)
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/7214ad05e60413b6450e7d07df8d7094eccb7b1abe656607afb43305f299f574.png)
+
+```text
+Hisa, [2026.12.17 13:27]
+[ Foto ]
+
+JSFMY2020, [2026.12.17 13:27]
+Quero agradecer ao meu gestor James Vick por estar sempre atento às minhas solicitações, pela paciência e dedicação.
+
+Obrigada por me orientar, a seguir em frente. Por tudo, sou grata! ❤️ Feliz Natal e próspero Ano novo.
+
+Branca Correia, [2026.12.17 13:27]
+[ Vídeo ]
+
+Hisa, [2026.12.17 13:28]
+Comprei o dispositivo T5 para o meu amigo e ele conseguiu juntar-se ao TIMI sem problemas como parceiro TIMI, para gerar rendimentos no TIMI e usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Rui, [2026.12.17 13:28]
+Eu apoio o gestor Alexey para obter o prémio de melhor gestor do ano tudo é possível .
+Obrigada Alexey por todo o apoio e suporte. Gratidão
+
+Borralho, [2026.12.17 13:28]
+[ Foto ]
+
+Hisa, [2026.12.17 13:28]
+[ Foto ]
+
+Hisa, [2026.12.17 13:29]
+Olá a todos, sou a Hisa. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Ekira, [2026.12.17 13:29]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano!🙏🏾💪🏾obrigada pelo suporte.
+
+Marquinhos95, [2026.12.17 13:30]
+Gratidão James,és o melhor
+
+keliane, [2026.12.17 13:31]
+Alexey estamos com você! Que venha 2027, porque juntos somos mais fortes e vamos longe! 
+
+Vamos pra cima ganhar essa dinâmica de melhor gestor.
+
+Neves, [2026.12.17 13:31]
+Estamos juntos a apoiar o gestor Alexey nesta conquista tão merecida: o prémio de Melhor Gestor do Ano! 🙏🏾💪🏾
+
+Agradecemos sinceramente todo o apoio, dedicação e acompanhamento. Juntos, somos mais fortes!
+
+iris, [2026.12.17 13:32]
+Um agradecimento especial ao Theodore por todos os gestos de carinho, atenção e generosidade. São pequenos gestos que fazem uma grande diferença e que merecem ser reconhecidos. Muito obrigada de coração!” ❤️
+
+Telmo, [2026.12.17 13:32]
+quero agradecer ao James por tudo.
+
+bruno, [2026.12.17 13:33]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+IA, [2026.12.17 13:33]
+Meu querido gestor James Vick,o melhor gestor,venho te agradecer pela oportunidade que você está me dando,por mudar a minha vida e me proporcionar a felicidade depois de quase 10 anos sendo imigrante,vou voltar para minha terra com a minha família e gerir a loja da Timi junto com minha filha Nicoly,a Timi realmente muda as vidas das pessoas,hoje está mudando a minha,sem a Timi e meu gestor James,nada disso seria possível,obrigada James Vick 🙏🥰
+
+LUZ, [2026.12.17 13:34]
+top demais, é muito bom apoiar e ser apoiado
+
+Rafael Reis, [2026.12.17 13:34]
+Se hoje somos o que somos e estamos nesse patamar é graças ao nosso excelente gestor Alexey. Cada ensinamento nos levou a alcançar patamares inimagináveis. Meus sinceros agradecimentos a você, irmão!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca9f966ebefdc8d0a246d14ba0dcccfcdc80a57581134a7c03d23314cd509c37.png)
+[Contexto 2](../../assets/originals/868a88600eab7287d951556392ce81672b84dccb8fc5ecace943e0b41a37111a.png)
+[Contexto 3](../../assets/originals/dc4c427a37628b60493c302d78d9dd4e2a2abb8cdb5b8695290c0a3dab8d8fa4.png)
+[Contexto 4](../../assets/originals/59e264703da97ecaf84a07793e203bbfe9838a91dc19f4cfdf593fe47bd250e0.png)
+[Contexto 5](../../assets/originals/a75559aedaf9e5787a1368cf2016c97285482dafbe4a0f528395b90810118fd8.png)
+[Contexto 6](../../assets/originals/56563cc7033f4a10493a50c9105ec2bfe4ae4d72e4d2c1966061b5176056d6a4.png)
+[Contexto 7](../../assets/originals/2a10a293d9f8c3a54948a7e1fc5cb09438baf81430631914f1538ca0817f872f.png)
+[Contexto 8](../../assets/originals/7214ad05e60413b6450e7d07df8d7094eccb7b1abe656607afb43305f299f574.png)
+
