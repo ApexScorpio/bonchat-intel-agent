@@ -8823,3 +8823,214 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1eda5171a5f8fa2a6b5928a74a15a412511359b770a70a3fef00f88af070713b.png)
 [Contexto 8](../../assets/originals/f90c9537d1b065fed3c089905432c95072962958a99bdbc4388cefc28cb40045.png)
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/3add369bd96b59957a087b4014d1e20faa1118d4362b9cc2b3a085d3ccf773f2.png)
+
+```text
+Alex Novais, [2026.12.17 13:16]
+Obrigado Timi e Alexey por ter confiado em mim. 
+Vocês confiaram em mim em um momento importante da minha vida. E está sendo lindo mudar minha maneira de ver a vida, a Timi tem me proporcionado um conforto de vida melhor. Obrigado por ser TIMI ❤️🚀🥺
+
+deise, [2026.12.17 13:16]
+1.49
+
+Rainha, [2026.12.17 13:16]
+1.47
+
+Daya, [2026.12.17 13:16]
+Gratidão por tudo,por ter conhecido meu gestor,por ele me proporcionar tudo isso,por conseguir colocar meus sonhos na vida 
+desejo imensamente q meu Gestor cresça e muito e tenha o sucesso merecido 
+Hoje vivo o q era impossível e só posso agradecer a meu gestor e a TIMI 
+muito obrigada
+
+Tiago, [2026.12.17 13:16]
+obrigado 0.67
+
+Laura, [2026.12.17 13:16]
+1,2
+
+Marcelino, [2026.12.17 13:16]
+obrigado meu Gestor James, por me apoiar incondicionalmente 🫶
+Obrigado ao meu upline por me orientar 😉
+
+figueira, [2026.12.17 13:16]
+Obrigado timi 0.47 usdt
+
+iris, [2026.12.17 13:16]
+Um agradecimento especial ao Theodore por todos os gestos de carinho, atenção e generosidade. São pequenos gestos que fazem uma grande diferença e que merecem ser reconhecidos. Muito obrigada de coração!” ❤️
+
+Andrea, [2026.12.17 13:16]
+1,31 obrigada ☺️
+
+Nàdiia Pinto 🦋, [2026.12.17 13:16]
+Obrigada ao theodore e espero que ele alcance do título de melhor  gestor de Portugal
+
+LL, [2026.12.17 13:16]
+Grato Alexey o melhor gestor de 2026
+
+Anibal, [2026.12.17 13:16]
+0.32
+
+Meire, [2026.12.17 13:16]
+gratidão Alexey por tudooo  por sempre esta disponível a ajudar sua equipa
+
+fabio ornelas, [2026.12.17 13:16]
+Obrigado
+
+Gabriela, [2026.12.17 13:16]
+821463
+
+Godinho, [2026.12.17 13:16]
+[ Foto ]
+
+Richar, [2026.12.17 13:16]
+muchas gracias al Sr Theodore por o oportunidad brindada para construir una familia timi
+
+António Freitas, [2026.12.17 13:16]
+quero agradecer ao meu gestor James toda a ajuda e disponibilidade na equipa James tu és fantástico
+
+Alessandra, [2026.12.17 13:16]
+Quero aqui agradecer ao meu gestor Alexey por todo apoio que tens me dado desde que entrei na TIMI. 
+Uma pessoa de grande coração sempre disposto a ajudar sua equipa crescer. 
+Obrigada Alexey.
+O melhor gestor do ano.
+
+marcinho, [2026.12.17 13:16]
+Muito obrigado por todo apoio e generosidade Alexey.
+conte sempre comigo.
+
+Nayane, [2026.12.17 13:16]
+Obrigada Theodore pelo apoio de sempre e por estar sempre disponível nas minhas dúvidas
+
+frances, [2026.12.17 13:16]
+[ Foto ]
+
+Pereira, [2026.12.17 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f90c9537d1b065fed3c089905432c95072962958a99bdbc4388cefc28cb40045.png)
+[Contexto 2](../../assets/originals/aa8c699ef720b34a4dc761f19b1682a7ae70295233bae6078aa08cadae363e40.png)
+[Contexto 3](../../assets/originals/7065cab61e2d5d00244adf1deee1740db9ecbde4648f2b7cee45343891e99092.png)
+[Contexto 4](../../assets/originals/f6de40b8ee5f1edc6b62e4e6354117a5d75a23c363b3edd5b508df692f8c44dc.png)
+[Contexto 5](../../assets/originals/025eeb74d7a2c38dc157a71c7dcb8031097d846dcbed7aca5db49681103ecc37.png)
+[Contexto 6](../../assets/originals/d198ad5d9704f3613cabdfcc62ab6b26c78c9835059023843f2f04b44f9d4394.png)
+[Contexto 7](../../assets/originals/0401efa71316fd3ab3f84fdbb283e008f8b7df64b0ab96fcaeff2655ead31d6b.png)
+[Contexto 8](../../assets/originals/3add369bd96b59957a087b4014d1e20faa1118d4362b9cc2b3a085d3ccf773f2.png)
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/3999f4e2bab7b94e922086891600ea86d3a1eafdd3ff68271671e95cd7233a59.png)
+
+```text
+figueira, [2026.12.17 13:15]
+[ Foto ]
+
+Jean Farias, [2026.12.17 13:15]
+Obrigado James
+
+Ramos, [2026.12.17 13:15]
+quero agradecer ao meu gestor Theodore, não só por tudo o que me ensinou dentro da TIMI, mas por todos os outros ensinamentos em relação à vida, toda a ajuda que já me prestou e por estar sempre disposto a ajudar, seguimos juntos Theodore, muito obrigado de coração
+
+brunonettoo, [2026.12.17 13:15]
+Muito obrigado a todo a TIMI por todas as oportunidades
+
+Edu, [2026.12.17 13:15]
+0.63 🥳🥳🥳🥳🥳🥳
+
+Sandra de Sá Pereira, [2026.12.17 13:15]
+0,63
+
+beto, [2026.12.17 13:15]
+Obrigado Alexey, sempre respondendo quando estou com dúvida
+
+Pedro Bureman, [2026.12.17 13:15]
+Agradeço ao meu gestor por ter me apresentado a melhor empresa timi e juntos iremos alcançar o topo rumo as estrelas pois confio nele para cresecresermos
+
+Gabriela, [2026.12.17 13:15]
+821463
+
+juh, [2026.12.17 13:15]
+0,91. obrigada
+
+kruz, [2026.12.17 13:15]
+muito obrigado @james por todo o apoio neste ano fantástico com a TIMI
+
+Massimiliano Grazia, [2026.12.17 13:15]
+Agradeço muito o meu gestor Theodore, pelo esforço, os conselhos, as informações e as motivações que recebo todos os dias por eu crescer na Timi
+
+nunes, [2026.12.17 13:15]
+obrigado pela recompensa 0.24
+
+Diogo Figueiredo, [2026.12.17 13:15]
+0,59
+
+Nicoly, [2026.12.17 13:16]
+quero agradecer meu Gestor por todo apoio, aprendizado, ensinamento ❤️
+
+murilo Teixeira, [2026.12.17 13:16]
+1.49
+
+Lucília, [2026.12.17 13:16]
+[ Foto ]
+
+Hermes, [2026.12.17 13:16]
+Obrigada Alexey pelas orientações e oportunidade 👏🏿👏🏿👏🏿
+
+mirella Pollyane, [2026.12.17 13:16]
+Bom dia
+
+mazoni, [2026.12.17 13:16]
+Agradeço ao James Vick pela atenção e cuidado comigo
+
+Diane, [2026.12.17 13:16]
+Meu gestor James, muito obrigada por tudo! Sou muito grata pela oportunidade e pela confiança. ❤️ ❤️
+
+AixaJ, [2026.12.17 13:16]
+obrigada Theodoro
+
+Ncono, [2026.12.17 13:16]
+0.06
+
+Alex Novais, [2026.12.17 13:16]
+Obrigado Timi e Alexey por ter confiado em mim. 
+Vocês confiaram em mim em um momento importante da minha vida. E está sendo lindo mudar minha maneira de ver a vida, a Timi tem me proporcionado um conforto de vida melhor. Obrigado por ser TIMI ❤️🚀🥺
+
+deise, [2026.12.17 13:16]
+1.49
+
+Rainha, [2026.12.17 13:16]
+1.47
+
+Daya, [2026.12.17 13:16]
+Gratidão por tudo,por ter conhecido meu gestor,por ele me proporcionar tudo isso,por conseguir colocar meus sonhos na vida 
+desejo imensamente q meu Gestor cresça e muito e tenha o sucesso merecido 
+Hoje vivo o q era impossível e só posso agradecer a meu gestor e a TIMI 
+muito obrigada
+
+Tiago, [2026.12.17 13:16]
+obrigado 0.67
+
+Laura, [2026.12.17 13:16]
+1,2
+
+Marcelino, [2026.12.17 13:16]
+obrigado meu Gestor James, por me apoiar incondicionalmente 🫶
+Obrigado ao meu upline por me orientar 😉
+
+figueira, [2026.12.17 13:16]
+Obrigado timi 0.47 usdt
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3add369bd96b59957a087b4014d1e20faa1118d4362b9cc2b3a085d3ccf773f2.png)
+[Contexto 2](../../assets/originals/e7888188296c6d894251a6246e44ab625a1aca1477936e623bf7ceafe2df29bb.png)
+[Contexto 3](../../assets/originals/d77e17472977d2b3487823b4bfe1a810957fb7dbd5d32f8fbfbd148194ed26aa.png)
+[Contexto 4](../../assets/originals/76795886d17eaf6247bc1df5ddd12b12640923f219b8291946cf255e4cc520d0.png)
+[Contexto 5](../../assets/originals/d3308888028df0a8ba9e910d94654b33d564c78e6b2abab46de8ecfdf4cd172a.png)
+[Contexto 6](../../assets/originals/4389103920bc1b9af1f6e9aa8816aa7f0442d727b2dfe25bf95cce572b9ff81a.png)
+[Contexto 7](../../assets/originals/ce3b479f343b5b540d3f3fbc17ba3a7927ec63632d3861d71e6d7355fd803ffd.png)
+[Contexto 8](../../assets/originals/3999f4e2bab7b94e922086891600ea86d3a1eafdd3ff68271671e95cd7233a59.png)
+
