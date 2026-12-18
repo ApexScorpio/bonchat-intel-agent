@@ -23,3 +23,319 @@ Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primei
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/54fa8ee854efe5e7a102ae5b837a7e0f19467c323ffda4dd08c89920985c8bd4.png)
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/ed2f672ee5fa2f7ac40938f6c6d394d782aeb44d1a64fe5ef5f0d3eed617b6e1.png)
+
+```text
+Theodore, [2026.12.18 00:28]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+Theodore, [2026.12.18 00:30]
+[ Foto ]
+
+Theodore, [2026.12.18 00:39]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/54fa8ee854efe5e7a102ae5b837a7e0f19467c323ffda4dd08c89920985c8bd4.png)
+[Contexto 2](../../assets/originals/ed2f672ee5fa2f7ac40938f6c6d394d782aeb44d1a64fe5ef5f0d3eed617b6e1.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/16ccd0814e76113efa732429020bd5adb8ae1ecc44636888fdc9dfcd3b25bb3e.png)
+
+```text
+Theodore, [2026.12.18 00:28]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+Theodore, [2026.12.18 00:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b36e661ef9177b6ce78d4e6caf4bbd5695394cb33c6291ebbd6d337202892e4.png)
+[Contexto 2](../../assets/originals/16ccd0814e76113efa732429020bd5adb8ae1ecc44636888fdc9dfcd3b25bb3e.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/a846299cf29deaa4a1896171cba3c9cb21491c6ac2c7f5f777ccceade16ceda6.png)
+
+```text
+Theodore, [2026.12.18 00:28]
+Boa notícia! O bónus por tempo limitado já está aberto! 
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima. Por exemplo, se comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente e informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Theodore, [2026.12.18 00:28]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+Theodore, [2026.12.18 00:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/16ccd0814e76113efa732429020bd5adb8ae1ecc44636888fdc9dfcd3b25bb3e.png)
+[Contexto 2](../../assets/originals/a846299cf29deaa4a1896171cba3c9cb21491c6ac2c7f5f777ccceade16ceda6.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/8f96d29240f8f79570ef49f4904be02dc6387f3098c0b4d4b47007364edaed77.png)
+
+```text
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+Boa notícia! O bónus por tempo limitado já está aberto! 
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima. Por exemplo, se comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente e informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Theodore, [2026.12.18 00:28]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+Theodore, [2026.12.18 00:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a846299cf29deaa4a1896171cba3c9cb21491c6ac2c7f5f777ccceade16ceda6.png)
+[Contexto 2](../../assets/originals/8f96d29240f8f79570ef49f4904be02dc6387f3098c0b4d4b47007364edaed77.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/5e244f35b7905609b6ea2cb78a38e943722464f9b938cd5dd23245d907ede29f.png)
+
+```text
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+Boa notícia! O bónus por tempo limitado já está aberto! 
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima. Por exemplo, se comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente e informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Theodore, [2026.12.18 00:28]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f96d29240f8f79570ef49f4904be02dc6387f3098c0b4d4b47007364edaed77.png)
+[Contexto 2](../../assets/originals/5e244f35b7905609b6ea2cb78a38e943722464f9b938cd5dd23245d907ede29f.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/2db814efe07727f411db91641eb48e49d7a2fe7ca1d839b92393a40b8fb1fbc5.png)
+
+```text
+Cristina, [2026.12.17 23:20]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:21]
+envie em mensagem para o Theodore 😊
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+Boa notícia! O bónus por tempo limitado já está aberto! 
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima. Por exemplo, se comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente e informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Theodore, [2026.12.18 00:28]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e244f35b7905609b6ea2cb78a38e943722464f9b938cd5dd23245d907ede29f.png)
+[Contexto 2](../../assets/originals/2db814efe07727f411db91641eb48e49d7a2fe7ca1d839b92393a40b8fb1fbc5.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/de92c9fb3690d7b8f0e01b8f02ed972688b64334a61ec4250e4b2141ddf982b0.png)
+
+```text
+Sílvia Diogo, [2026.12.17 22:43]
+tem a certeza absoluta disso?
+olhe que me disseram o contrário.
+se fosse esse o caso , quando há reunião o Theodore não fazia a votação para saber quantos parceiros estão na reunião.
+
+jhordan, [2026.12.17 23:00]
+[ Foto ]
+
+jhordan, [2026.12.17 23:00]
+Levantamento concluído com sucesso
+
+fabiana, [2026.12.17 23:00]
+Boa noite
+
+Sílvia Diogo, [2026.12.17 23:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:06]
+levantamento recebido com sucesso 🙏
+Obrigada Theodore ☺️ 
+Obrigada TIMI 🙏
+
+Marisa, [2026.12.17 23:12]
+ola malta
+
+bicicleta, [2026.12.17 23:12]
+Olá
+
+Cristina, [2026.12.17 23:20]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:21]
+envie em mensagem para o Theodore 😊
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+Boa notícia! O bónus por tempo limitado já está aberto! 
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima. Por exemplo, se comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente e informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2db814efe07727f411db91641eb48e49d7a2fe7ca1d839b92393a40b8fb1fbc5.png)
+[Contexto 2](../../assets/originals/662b725dd5deef81ab8b846426870a018c1f08620a034b6c43dbe377783fb6d7.png)
+[Contexto 3](../../assets/originals/6e7867496429765f4049a6bdc03dc19818fa9e8bc32208f19c5f40ff3c7afe32.png)
+[Contexto 4](../../assets/originals/209011e8744c6c3fe9f6d9571849a132266d8bbb64a88c59c2e2eb6b58c8cf82.png)
+[Contexto 5](../../assets/originals/3ccaf82591c8ceff255a803da6070b90439646b86a43e467774a619fd194e802.png)
+[Contexto 6](../../assets/originals/ccb97a26e25f483557fb36bab6d8831fc91486871b8751d3e1a660cb6c538b98.png)
+[Contexto 7](../../assets/originals/3d0718f3f0b1c9fd14faf4ea5c1fc45d26e899ef10651ae26fb945adaa84a8b7.png)
+[Contexto 8](../../assets/originals/de92c9fb3690d7b8f0e01b8f02ed972688b64334a61ec4250e4b2141ddf982b0.png)
+
