@@ -5760,3 +5760,180 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fb5a3ae3a946fdaf130d55cff2a0aeb9ffd587255bea65e3da8394d0a339c667.png)
 [Contexto 8](../../assets/originals/5675fe5187402fece8ce32ff9608125ab3ca899b2a96ee5808a0d893352dfde3.png)
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/df39543381a74ebd3d03209d8fa5dd6a189216043a14513eef3483be1b5e062a.png)
+
+```text
+Elizângela 0linda, [2026.12.17 21:15]
+eu quero dinheiro
+
+Angela Sousa, [2026.12.17 21:15]
+[ Foto ]
+
+Alexandra Salvador, [2026.12.17 21:15]
+[ Foto ]
+
+Maria, [2026.12.17 21:15]
+carro
+
+Braz, [2026.12.17 21:15]
+dinheiro
+
+Fernando, [2026.12.17 21:15]
+Quem será o melhor gestor para receber 400.000 USDTs.
+
+Lucília, [2026.12.17 21:15]
+Bônus anuais
+
+Jacyra Sebastião, [2026.12.17 21:15]
+🤣🤣🤣
+
+Boy on Fleek, [2026.12.17 21:15]
+Todos querem dinheiro 😆😆😆
+
+MVale, [2026.12.17 21:15]
+prêmios anuais
+bastante bons
+
+maria, [2026.12.17 21:15]
+boa noite
+
+Denis Cabral, [2026.12.17 21:15]
+o dinheiro ti dá liberdade de escolher onde e como tirar proveito
+
+Alexandra Salvador, [2026.12.17 21:15]
+[ Foto ]
+
+Guilherme, [2026.12.17 21:15]
+aproveitar as campanhas
+
+MORETTO, [2026.12.17 21:15]
+😂
+
+Ediney007, [2026.12.17 21:15]
+[ Foto ]
+
+Soledade, [2026.12.17 21:15]
+Dinheiro
+
+Guilherme, [2026.12.17 21:16]
+aproveitar as campanhas
+
+Anna Sofia, [2026.12.17 21:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5675fe5187402fece8ce32ff9608125ab3ca899b2a96ee5808a0d893352dfde3.png)
+[Contexto 2](../../assets/originals/e1a7f7a815c38e36b16db5d6f4843e4ddcd998fcf5757d12348a81edba0ef50e.png)
+[Contexto 3](../../assets/originals/35f5c216906e8ae601d68062efff5283e3c832a33552291b6fdda26004aff385.png)
+[Contexto 4](../../assets/originals/021dfc85881263036938b26f6fbd38b4932703b6516878e74467ba19cf16c4d3.png)
+[Contexto 5](../../assets/originals/8ef8e2d0daf053a36eeb096d60f1f521cbbbbdcab17fa270bb0a7c06932b7bcb.png)
+[Contexto 6](../../assets/originals/2c7433a36b376eaa05e06d472434bb97c79950bdb22dc96fd79e3728874ea76f.png)
+[Contexto 7](../../assets/originals/b2116e486ef95c7341c40c9c52c9b4ccd04f1b5445097204a7fbf28a9c9e2c70.png)
+[Contexto 8](../../assets/originals/df39543381a74ebd3d03209d8fa5dd6a189216043a14513eef3483be1b5e062a.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/76eb6a874de65bb3b3a3883758e4bb22b2c1766ed6ecaed769a04efb29c759f2.png)
+
+```text
+Gustavo henrique, [2026.12.17 21:15]
+Falou sobre os bônus de premiação de melhores do ano, falou sobre a importância do timi mall que temos que aproveitar as oportunidades
+
+Said Ali, [2026.12.17 21:15]
+Eu
+
+Alexandra Salvador, [2026.12.17 21:15]
+dinheiro
+
+Vale, [2026.12.17 21:15]
+prémios anuais timi
+
+Tiago, [2026.12.17 21:15]
+presente 🎁
+
+Cristina, [2026.12.17 21:15]
+eu
+
+Theodore, [2026.12.17 21:15]
+Alguém tem fotografias de dinheiro em espécie? Enviem algumas.
+
+Machado, [2026.12.17 21:15]
+e como objetivo ir por etapas
+
+Lucília, [2026.12.17 21:15]
+premio atribuído ao melhor gestor
+
+seven, [2026.12.17 21:15]
+na reunião do jonatas percebi que haverá no final de ano premios para a melhor equipa.melhor agente.melhor gestor entre outros
+
+Ana Paula, [2026.12.17 21:15]
+quero pagar as contas atrasadas kkkk ohh luta
+
+onesimo maia, [2026.12.17 21:15]
+boa noite amigos
+
+Albertino Costa, [2026.12.17 21:15]
+[ Foto ]
+
+Landeiro, [2026.12.17 21:15]
+o Jonathan falou dos prémios para os melhores gestores, bônus anuais
+
+Ramos, [2026.12.17 21:15]
+prémios anuais timi
+
+CarlosV, [2026.12.17 21:15]
+prêmios para os melhores
+
+Andreia Lima, [2026.12.17 21:15]
+interessante
+
+António Matias, [2026.12.17 21:15]
+tudo é bem vindo 😁
+
+Sónia Santos, [2026.12.17 21:15]
+dinheiro
+
+Papi, [2026.12.17 21:15]
+aproveitar as campanhas
+
+Luciana Monteiro, [2026.12.17 21:15]
+sim, as despesas
+
+FabioPires, [2026.12.17 21:15]
+Prémios
+
+Max, [2026.12.17 21:15]
+prêmios de fim de ano
+
+melo, [2026.12.17 21:15]
+[ Foto ]
+
+Elizângela 0linda, [2026.12.17 21:15]
+eu quero dinheiro
+
+Angela Sousa, [2026.12.17 21:15]
+[ Foto ]
+
+Alexandra Salvador, [2026.12.17 21:15]
+[ Foto ]
+
+Maria, [2026.12.17 21:15]
+carro
+
+Braz, [2026.12.17 21:15]
+dinheiro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1026f5c1555348a57fe5f326fe56b5c1d82acda03278d6d5a230c8684bc1c4a2.png)
+[Contexto 2](../../assets/originals/8089bf81a2b3c5e078026dfeb275335ae029116c930f080a0a0d31ec1ce87ce2.png)
+[Contexto 3](../../assets/originals/10c1efc00ea86437b213efc94254959424d4d17b912940152b22d05a9ddbd275.png)
+[Contexto 4](../../assets/originals/867e6fb602a2c1e3c1851fb5c32e24b06891d1a2285688c54052113a41c954b7.png)
+[Contexto 5](../../assets/originals/86ae20f2e89166067057029fbb0ad9f79c41c7060a8cc03b1131ec867a8a902b.png)
+[Contexto 6](../../assets/originals/15e93df3ee52321a608527e4572fc9c6524458bb37f0e2757cb5a14284363f82.png)
+[Contexto 7](../../assets/originals/79f33ecd1e7cd39ba378e9c757012803e2862bae66efd0f2733ebe84bb4079b0.png)
+[Contexto 8](../../assets/originals/76eb6a874de65bb3b3a3883758e4bb22b2c1766ed6ecaed769a04efb29c759f2.png)
+
