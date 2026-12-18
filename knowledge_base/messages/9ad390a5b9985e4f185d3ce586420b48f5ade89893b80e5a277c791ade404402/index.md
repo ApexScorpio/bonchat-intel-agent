@@ -3230,3 +3230,222 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a4e4e9edd85a12769902da08281648343b128514258737d069e0c14b01c92a57.png)
 [Contexto 8](../../assets/originals/b831986490ecde74426151930e2297b099f5701e679da801b8ed91004cb3e8d3.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/a019aba80893297c4260c3cbab564998db6d078081eb76452c4109f4233f9960.png)
+
+```text
+Gustavo Saraiva, [2026.12.17 18:26]
+[ Foto ]
+
+Gustavo Saraiva, [2026.12.17 18:26]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Gabriel, [2026.12.17 18:28]
+A recompensa é realmente muito generosa estou me esforçando para subir para agente nível S
+
+Raul Carvalho, [2026.12.17 18:31]
+Acho que você pode tentar o agente nível SS a recompensa é que é realmente generosa
+
+Raul Carvalho, [2026.12.17 18:32]
+[ Vídeo ]
+
+Raul Carvalho, [2026.12.17 18:32]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 18:34]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 18:34]
+🎉 Boas notícias! Boas notícias! Boas notícias!
+
+Os capacetes de ciclismo TIMI já estão oficialmente à venda em loja física! 🚴
+
+📍 Endereço da loja física: R. Dr. Quina Ferreira, 3850-273 Albergaria-a-Velha
+
+Endereço Google: https://maps.app.goo.gl/HU6DWc9aveRqGSTaA?g_st=atm
+
+Convidamos os parceiros interessados a visitar a loja física para conhecer e comprar. Use o capacete corretamente para pedalar com mais tranquilidade!
+
+Isabel FN😍, [2026.12.17 18:36]
+Olá pessoal, sou a Isabel, novata na empresa TIMI, ativei o meu equipamento ontem e estou muito feliz por fazer parte dessa grande família.
+
+João Victor, [2026.12.17 18:37]
+boa tarde a todos!!!!
+
+Raul Carvalho, [2026.12.17 18:37]
+Bemvindo à família TIMI se tiver alguma dúvida pode perguntar que nós vamos ajudar você
+
+Ferreira, [2026.12.17 18:37]
+Boa noite
+
+Diana, [2026.12.17 18:38]
+[ Foto ]
+
+Diana, [2026.12.17 18:38]
+Em Rio Tinto 😊
+
+Isabel FN😍, [2026.12.17 18:38]
+Muito obrigada 🫂
+
+Gabriel, [2026.12.17 18:39]
+Isto é em que região
+
+TIMI, [2026.12.17 18:39]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b831986490ecde74426151930e2297b099f5701e679da801b8ed91004cb3e8d3.png)
+[Contexto 2](../../assets/originals/cac148fe021ccaa4da59cd76700b905f5449679f1d0ce5c614dd01cb3a4a7884.png)
+[Contexto 3](../../assets/originals/bb195bb4e84f997af5deea08845cb039bf886b3be87644798e2465d443d2a30f.png)
+[Contexto 4](../../assets/originals/8f03eebcde2d70448c30e0cc943e5ed92b0011ced779e05c21904008bedcf366.png)
+[Contexto 5](../../assets/originals/49c42d5098f54f69741029fda6e8687f8ddf32310a6502e089eb0513e84d1b8c.png)
+[Contexto 6](../../assets/originals/3e829065a3a7fd3fc9080aa03bda5e4318917646d7029047426ee4231377a512.png)
+[Contexto 7](../../assets/originals/ce3e5a344f20752932b368737c847ef9c384912cd1794cbb33e91c570352eabe.png)
+[Contexto 8](../../assets/originals/a019aba80893297c4260c3cbab564998db6d078081eb76452c4109f4233f9960.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/6659605e226c54aeb629852da3f0cce5e9e181d4ac085e9a810f196902295e47.png)
+
+```text
+Belmira, [2026.12.17 18:17]
+[ Foto ]
+
+Raul Carvalho, [2026.12.17 18:17]
+Pode o centro de treinamento de Sintra tem a Aline para receber o centro de treinamento de São João da Madeira é responsabilidade da Liliana Leal
+
+João silva, [2026.12.17 18:18]
+boa noite
+
+Belmira, [2026.12.17 18:18]
+Olá a todos, sou a Belmira. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Silvestre Bettencourt Huerta, [2026.12.17 18:19]
+Se quiser ir presencialmente é melhor entrar em contato com o gerente com antecedência para confirmar o horário de funcionamento e os arranjos específicos
+
+Gabriel, [2026.12.17 18:21]
+Hoje aprendi bastante a partir de agora também vou prestar atenção aos comerciantes adequados por perto primeiro entender a situação depois entrar em contato com o gerente espero poder contribuir para o desenvolvimento da equipe
+
+TIMI, [2026.12.17 18:23]
+[ Foto ]
+
+TIMI, [2026.12.17 18:23]
+[ Vídeo ]
+
+TIMI, [2026.12.17 18:23]
+[ Vídeo ]
+
+TIMI, [2026.12.17 18:23]
+🎉 A parceira Solange, do Porto, organizou um jantar de equipa e convidou amigos para conversarem, partilhando a filosofia de desenvolvimento da equipa e as oportunidades de cooperação.
+
+Esperamos que todos sigam este exemplo, organizem ativamente atividades e partilhem experiências, para que mais amigos conheçam a TIMI e se desenvolvam em conjunto! 👏
+
+Gabriel, [2026.12.17 18:25]
+👏🏻👏🏻
+
+Gustavo Saraiva, [2026.12.17 18:26]
+[ Foto ]
+
+Gustavo Saraiva, [2026.12.17 18:26]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Gabriel, [2026.12.17 18:28]
+A recompensa é realmente muito generosa estou me esforçando para subir para agente nível S
+
+Raul Carvalho, [2026.12.17 18:31]
+Acho que você pode tentar o agente nível SS a recompensa é que é realmente generosa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a019aba80893297c4260c3cbab564998db6d078081eb76452c4109f4233f9960.png)
+[Contexto 2](../../assets/originals/5f7bc2c982a9de76c12af39de979de52403748e876c8aad5a6a099a54923f179.png)
+[Contexto 3](../../assets/originals/6009d6c96862a5a4562ec48cdcc08a380f18736a718024f128fdb5e16d499ba4.png)
+[Contexto 4](../../assets/originals/c8fd2bfe97700ac55d18dda2dc745e8703b85b2aaebdd1f49f7a8c0790278d6b.png)
+[Contexto 5](../../assets/originals/7c8a7d2e63bb2ece26214d5ab09b537139bb58221f14668b032a8be3c70c11d9.png)
+[Contexto 6](../../assets/originals/ed5401841cfc95ba10e592a2a848877dabc6e23eff2a32e33f1be4a5c88f9c3a.png)
+[Contexto 7](../../assets/originals/b27024fe6e18f218a132a09594ba599a47d9078b697f04ab1a2423c479122433.png)
+[Contexto 8](../../assets/originals/6659605e226c54aeb629852da3f0cce5e9e181d4ac085e9a810f196902295e47.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/9bf601064c345b1e1f980c02e302159bb948e65941452673b13b1ca5b6bf02bb.png)
+
+```text
+fernando mota, [2026.12.17 18:07]
+[ Foto ]
+
+José, [2026.12.17 18:07]
+Mais levantamento que chegou à minha conta 😎
+
+José, [2026.12.17 18:07]
+[ Foto ]
+
+Gustavo Saraiva, [2026.12.17 18:07]
+Este grupo não tem nenhum link é preciso ser convidado pelo gerente para entrar
+
+arycm, [2026.12.17 18:07]
+🥳🥳🥳🥳
+
+Gabriel, [2026.12.17 18:09]
+Então quando procuramos lojas parceiras ainda há recompensas extras
+
+Raul Carvalho, [2026.12.17 18:11]
+Sim de acordo com as regras divulgadas anteriormente encontrar uma loja que atende aos requisitos dá uma recompensa de 100 USDT encontrar dez lojas dá uma recompensa de 1000 USDT
+
+Silvestre Bettencourt Huerta, [2026.12.17 18:13]
+Mas ainda é preciso ter como base a análise real não se pode registrar comerciantes de qualquer forma só pela recompensa
+
+Gabriel, [2026.12.17 18:15]
+Entendi então se um novo parceiro quiser conhecer a TIMI presencialmente pode ir ao centro de treinamento
+
+Belmira, [2026.12.17 18:17]
+[ Foto ]
+
+Belmira, [2026.12.17 18:17]
+[ Foto ]
+
+Raul Carvalho, [2026.12.17 18:17]
+Pode o centro de treinamento de Sintra tem a Aline para receber o centro de treinamento de São João da Madeira é responsabilidade da Liliana Leal
+
+João silva, [2026.12.17 18:18]
+boa noite
+
+Belmira, [2026.12.17 18:18]
+Olá a todos, sou a Belmira. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Silvestre Bettencourt Huerta, [2026.12.17 18:19]
+Se quiser ir presencialmente é melhor entrar em contato com o gerente com antecedência para confirmar o horário de funcionamento e os arranjos específicos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6659605e226c54aeb629852da3f0cce5e9e181d4ac085e9a810f196902295e47.png)
+[Contexto 2](../../assets/originals/1b91f63a71261941da701bab4b0a479686e1e093024007e7dfb643c92c0d1e4d.png)
+[Contexto 3](../../assets/originals/f53d9d4a5d64581d0600f2d703d24605f0ed7b7edd8560a912757130c1c5f884.png)
+[Contexto 4](../../assets/originals/b92220fdacbcf2b58e84538b63c8d3a871d4665e52492d1d3595abc447e2aaf7.png)
+[Contexto 5](../../assets/originals/47f7ef25be094226883e45d949b58a83ccd0f522e456dcbd8e50e4be1602b248.png)
+[Contexto 6](../../assets/originals/ccceaf745802e3f4fa7249658ec44a0c4cc2dde21fd9b6eb84120ba38e8cbd1d.png)
+[Contexto 7](../../assets/originals/05ab10cd3aa627d20567973c442c6e60606b9130e327b2b3fdb6266a2d8ffead.png)
+[Contexto 8](../../assets/originals/9bf601064c345b1e1f980c02e302159bb948e65941452673b13b1ca5b6bf02bb.png)
+
