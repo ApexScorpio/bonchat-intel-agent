@@ -4419,3 +4419,157 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ccf154dd9262da2203973ff0d9b1714e099715d96a413ab445d7d3864d3690b8.png)
 [Contexto 8](../../assets/originals/f461c57c99310a62d5520d9a5169d3e8881f0060623a3e4ed04b00177e06aa88.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/48937482ccfcfc2084433798f0f341765791f8717c9bdee0722974ff0fa1c82a.png)
+
+```text
+Infinity, [2026.12.17 16:22]
+[ Foto ]
+
+Fortunato, [2026.12.17 16:23]
+Obrigado TIMI e James pela minha recompensa de comissão do membro L2
+
+Ingrid Barros, [2026.12.17 16:23]
+[ Foto ]
+
+Junior, [2026.12.17 16:23]
+cheguei atrasada mais ainda peguei 0.97 obrigado timi
+
+Simoes1974, [2026.12.17 16:23]
+[ Foto ]
+
+Anabela Pires, [2026.12.17 16:24]
+[ Foto ]
+
+Nataliya, [2026.12.17 16:24]
+0,92
+
+Anabela Pires, [2026.12.17 16:24]
+Partilhado
+
+K Ferreira, [2026.12.17 16:24]
+[ Foto ]
+
+Sandra Pereira, [2026.12.17 16:24]
+[ Foto ]
+
+Araújo, [2026.12.17 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f461c57c99310a62d5520d9a5169d3e8881f0060623a3e4ed04b00177e06aa88.png)
+[Contexto 2](../../assets/originals/235005ed31e0a4c9053b1ba7c9252bcb0b1e3e9b9c9cb88145804ff6cf933f67.png)
+[Contexto 3](../../assets/originals/0dfcd6c420bb3f2ff9f11850de3d21d447e6625ec7da06db95dd0e4df18a8fb9.png)
+[Contexto 4](../../assets/originals/b4b3b03b244957cc864618eee3eac8cc853f0100954454d6ad0264c2a6816fa6.png)
+[Contexto 5](../../assets/originals/4f36cf38b97a07ff747b51408953d15837211a047d2e02680a05bd792986436c.png)
+[Contexto 6](../../assets/originals/5582bb6b5bf1a2bc3465c22486213f2be408e9fe1f7eed823db2a72d63245013.png)
+[Contexto 7](../../assets/originals/139e6d9c54df2f8d11022d25dd03f994d753c6d5cdb79a19d422d986221bac45.png)
+[Contexto 8](../../assets/originals/48937482ccfcfc2084433798f0f341765791f8717c9bdee0722974ff0fa1c82a.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/173f931da0c91651bf622264a3d2901a89a4648fde243ec656b99a473c8395a1.png)
+
+```text
+fofa, [2026.12.17 16:22]
+[ Foto ]
+
+Hugo Costa, [2026.12.17 16:22]
+[ Foto ]
+
+Hugo Costa, [2026.12.17 16:22]
+obrigado
+
+Karollayne, [2026.12.17 16:22]
+[ Foto ]
+
+Infinity, [2026.12.17 16:22]
+[ Foto ]
+
+Fortunato, [2026.12.17 16:22]
+[ Foto ]
+
+fofa, [2026.12.17 16:22]
+Boa tarde
+
+Infinity, [2026.12.17 16:22]
+[ Foto ]
+
+Fortunato, [2026.12.17 16:23]
+Obrigado TIMI e James pela minha recompensa de comissão do membro L2
+
+Ingrid Barros, [2026.12.17 16:23]
+[ Foto ]
+
+Junior, [2026.12.17 16:23]
+cheguei atrasada mais ainda peguei 0.97 obrigado timi
+
+Simoes1974, [2026.12.17 16:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48937482ccfcfc2084433798f0f341765791f8717c9bdee0722974ff0fa1c82a.png)
+[Contexto 2](../../assets/originals/c26405be1071c793c3b97d28b4cac14726c5f329e4bc872c60eb0f6bb8bdfefb.png)
+[Contexto 3](../../assets/originals/4d1becaaabec86ff254ba1af569daf08a6afb51c9f4bb9bacbdf7f2139e253d7.png)
+[Contexto 4](../../assets/originals/dc57e2e27b669406c40597cf2756544761deb645255906a8e7bef861ad9ff388.png)
+[Contexto 5](../../assets/originals/209ab86a4ecbb3b67cde5256cfd4d8cbe7660ecc1cafb9f55826b74986800cfd.png)
+[Contexto 6](../../assets/originals/9ac48670c656651ef8ff7cd0d321051e4c07720d3979141405d620e7f792dd0f.png)
+[Contexto 7](../../assets/originals/63557c4e670a3b17b386e4102406537312cf0aab92a86dcf30c0abc1b304fa9d.png)
+[Contexto 8](../../assets/originals/173f931da0c91651bf622264a3d2901a89a4648fde243ec656b99a473c8395a1.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/e1ca41eafb37be63cc1ab94fbc8632da58d64bf06a14b21100ce2278a59ed571.png)
+
+```text
+Carol, [2026.12.17 16:22]
+[ Foto ]
+
+cecilia, [2026.12.17 16:22]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+🚲 Mobilidade verde, escolha a TIMI!
+
+Escolha as bicicletas partilhadas da TIMI e integre a proteção ambiental no seu dia a dia. Além da conveniência de deslocação, a segurança também não pode ser ignorada! Em cada viagem, use corretamente o capacete, verifique se está em bom estado e se está bem apertado, para acrescentar uma garantia de segurança a cada deslocação.
+
+💚 Mobilidade verde, começa na TIMI; condução segura, começa por usar corretamente o capacete!
+
+Selma Paz, [2026.12.17 16:22]
+[ Foto ]
+
+fofa, [2026.12.17 16:22]
+[ Foto ]
+
+Ferr.:, [2026.12.17 16:22]
+[ Foto ]
+
+marlene, [2026.12.17 16:22]
+boa tarde
+
+fofa, [2026.12.17 16:22]
+[ Foto ]
+
+Hugo Costa, [2026.12.17 16:22]
+[ Foto ]
+
+Hugo Costa, [2026.12.17 16:22]
+obrigado
+
+Karollayne, [2026.12.17 16:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/173f931da0c91651bf622264a3d2901a89a4648fde243ec656b99a473c8395a1.png)
+[Contexto 2](../../assets/originals/93e7d5e280c96194bc5b4ca0998866af8d9a471a855ba98738e193b7f2d653a5.png)
+[Contexto 3](../../assets/originals/4acc00588ca37dda1d6d23535f9884a11346d7f228ca1fb82dfa994dcadffe27.png)
+[Contexto 4](../../assets/originals/b790d246b6b886c5d254fe72554bfb17a2910837bba68a2df0e60c6f465fdeb9.png)
+[Contexto 5](../../assets/originals/44b57f7f5ab7389a1ef560ce2cb166ecbb0a4bed54ba3abe48f19c7f81650105.png)
+[Contexto 6](../../assets/originals/ac4a0f51101494895191110d1cd0eb005067b8d9a8854fc2a6f6ff5146a00496.png)
+[Contexto 7](../../assets/originals/02aa5a998c98812b7b68dcaa062996f71c1de0f4257a3d522f75583d5a974b3b.png)
+[Contexto 8](../../assets/originals/e1ca41eafb37be63cc1ab94fbc8632da58d64bf06a14b21100ce2278a59ed571.png)
+
