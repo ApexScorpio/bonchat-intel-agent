@@ -2529,3 +2529,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/417ccd254d4dbf77a4eff8a591769bc2c33e50333c05ab4b7376dd088622b42e.png)
 [Contexto 8](../../assets/originals/2b3ea2f0190e7081684ac82426084e011b5372a5f281d128688d50ab3b55ca20.png)
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/5fd2ab7a0d391ed9079140c85e2ceb8723c0dd52cd89f5b8da5a71b0291c052d.png)
+
+```text
+Irailde, [2026.12.17 21:42]
+[ Foto ]
+
+kaue, [2026.12.17 21:42]
+Boa noite
+
+Junior Almeida, [2026.12.17 21:42]
+Qual número da sorte mesmo
+
+Junior Almeida, [2026.12.17 21:42]
+88,
+
+santos, [2026.12.17 21:42]
+obrigado Theodore
+
+Denis Cabral, [2026.12.17 21:42]
+música e dança, viajar, praias com águas quentes, futebol e voley na praia, muita dança e muita música, dicoteca, disco, e claro, muitos destilados com música alta. Malibu, caipirinha, Amarguinha, St. Remy, Amarula, Mojito, enfim, beber e dançar na praia, isso tudo e comendo bastante frutas na praia
+
+cabeça, [2026.12.17 21:42]
+[ Foto ]
+
+Marlon Domingues, [2026.12.17 21:42]
+obrigado Theodore
+
+Iuliana Sacara, [2026.12.17 21:42]
+[ Foto ]
+
+OC, [2026.12.17 21:42]
+097315
+
+Iuliana Sacara, [2026.12.17 21:42]
+tambem tenho 0.88
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b3ea2f0190e7081684ac82426084e011b5372a5f281d128688d50ab3b55ca20.png)
+[Contexto 2](../../assets/originals/1b8c392f84b32fe60f6322dd951a10b9711d455ea5be20450c0aaf22fc5fc8bb.png)
+[Contexto 3](../../assets/originals/ed9d852b5a84a6fabb5fae954dea40de81ae40a7bdc32db1f92d4dcd44c11022.png)
+[Contexto 4](../../assets/originals/b184a96c58bec101ab021e57478c04e0484f3994efa7c4ed95a1176f4eea7cba.png)
+[Contexto 5](../../assets/originals/8acb0a5d4ba4ffc767f6a2bf6f2959020f6e2e85bb6f253422525e4eac1599df.png)
+[Contexto 6](../../assets/originals/719d8dfd76aeeaafa8007635f40d489ee75980b9672ff43c27e332ebabf6920e.png)
+[Contexto 7](../../assets/originals/daa936001305a51367679a918d096b641c0da0d9f192b1e750a9b6c608609fe6.png)
+[Contexto 8](../../assets/originals/5fd2ab7a0d391ed9079140c85e2ceb8723c0dd52cd89f5b8da5a71b0291c052d.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/9c72ef60ae4b7c78f8411274d893525f9486e6d5ea149d5acbd5325f4ed6678d.png)
+
+```text
+Alice, [2026.12.17 21:42]
+[ Foto ]
+
+Andrea Bispo, [2026.12.17 21:42]
+0.21 obrigado.
+
+barata, [2026.12.17 21:42]
+Obrigada
+
+nunes, [2026.12.17 21:42]
+Obrigado Teodoro
+
+Gustavo Gomes, [2026.12.17 21:42]
+obrigado theodore
+
+MORETTO, [2026.12.17 21:42]
+Valeu Theodore
+
+Brito, [2026.12.17 21:42]
+🙏
+
+Irailde, [2026.12.17 21:42]
+[ Foto ]
+
+kaue, [2026.12.17 21:42]
+Boa noite
+
+Junior Almeida, [2026.12.17 21:42]
+Qual número da sorte mesmo
+
+Junior Almeida, [2026.12.17 21:42]
+88,
+
+santos, [2026.12.17 21:42]
+obrigado Theodore
+
+Denis Cabral, [2026.12.17 21:42]
+música e dança, viajar, praias com águas quentes, futebol e voley na praia, muita dança e muita música, dicoteca, disco, e claro, muitos destilados com música alta. Malibu, caipirinha, Amarguinha, St. Remy, Amarula, Mojito, enfim, beber e dançar na praia, isso tudo e comendo bastante frutas na praia
+
+cabeça, [2026.12.17 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5fd2ab7a0d391ed9079140c85e2ceb8723c0dd52cd89f5b8da5a71b0291c052d.png)
+[Contexto 2](../../assets/originals/e3286e92cb54035cc1a240659b7e0b8340fccd89ee31fb2816024b7ef6fc88cf.png)
+[Contexto 3](../../assets/originals/9137e1062fd28d2fe00a572c8f258e84c25b6f17cc8636c8f177f886e0744370.png)
+[Contexto 4](../../assets/originals/16c6d512f38e9a8d2654b2c8d1e6a29f3b9a96edf7a77aa697deb7ea42f6315a.png)
+[Contexto 5](../../assets/originals/7909a1e6e11cae263ad0a0a833d2de8c11a5b20e1420a928e7935a36356e21ca.png)
+[Contexto 6](../../assets/originals/b367f3ef36894231486b653a2e742125502909e44381292beaff3c4fed1fcb7e.png)
+[Contexto 7](../../assets/originals/d4484cd080809406416b8aa6698da1553053b7a4b5d886c3dd61cb2c6820329e.png)
+[Contexto 8](../../assets/originals/9c72ef60ae4b7c78f8411274d893525f9486e6d5ea149d5acbd5325f4ed6678d.png)
+
