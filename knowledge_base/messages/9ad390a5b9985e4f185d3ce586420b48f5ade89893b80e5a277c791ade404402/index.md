@@ -2398,3 +2398,196 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0869833abc5e487a251b9bf3dfd3f86344f80520edf4d08eac0cc80ad738a427.png)
 [Contexto 8](../../assets/originals/26aec43d18ec460c0439e0b1b2c0a300595e9be9b5c5c39a13ffceb3580f8346.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/8b81a76f74af432af3219c34e6539ee1e79a3a540fdb415ee169915592c221dd.png)
+
+```text
+Raul Carvalho, [2026.12.17 19:47]
+[ Foto ]
+
+Gabriel, [2026.12.17 19:47]
+[ Foto ]
+
+Victor De Avila, [2026.12.17 19:48]
+[ Foto ]
+
+MLAurich, [2026.12.17 19:48]
+[ Foto ]
+
+MLAurich, [2026.12.17 19:48]
+deve ser este
+
+Any_123, [2026.12.17 19:48]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Pedro Tiago, [2026.12.17 19:48]
+[ Foto ]
+
+Pedro Tiago, [2026.12.17 19:48]
+boa tarde pessoal, quero agradecer a Timi e ao James, pelo maravilhoso dia 😉
+
+Pedro Tiago, [2026.12.17 19:49]
+[ Arquivo : VID_20261217_191140_0_COMPRESSED.mp4 ]
+
+Duarte, [2026.12.17 19:50]
+Boa noite
+
+Duarte, [2026.12.17 19:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/26aec43d18ec460c0439e0b1b2c0a300595e9be9b5c5c39a13ffceb3580f8346.png)
+[Contexto 2](../../assets/originals/79598e2437b739ca04f4f34d8f51eeda888a6a055287c6eb4a6c08d3cfb23701.png)
+[Contexto 3](../../assets/originals/f202df96639c13b760d832bb617a3b690df46c37f02dd808c468fb2050494d5a.png)
+[Contexto 4](../../assets/originals/1d2b9f14a7319af9793c281bd317b836bc178439d73a418291f0c404ff6a1335.png)
+[Contexto 5](../../assets/originals/3f12eba2c17e6f172b0fb3d391204ab9c8b7d2dff9855e28f57dd284931a257c.png)
+[Contexto 6](../../assets/originals/cae64c2ec94eba9efd641089aca761ad9968238e3af3ba1f494266fc1093908b.png)
+[Contexto 7](../../assets/originals/fc09276bb90c292aee2eec7dba8abb9e2c7379a842e1dd7d13f987918bf91c44.png)
+[Contexto 8](../../assets/originals/8b81a76f74af432af3219c34e6539ee1e79a3a540fdb415ee169915592c221dd.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/77f0af0f74d79370caacb989220d6a1805dcf8cef03cb5f15a009d54d8242201.png)
+
+```text
+Laura, [2026.12.17 19:39]
+[ Foto ]
+
+Guilherme Bovial, [2026.12.17 19:40]
+qual o código de hoje à noite?
+
+Miguel, [2026.12.17 19:40]
+boa noite a todos
+
+Marcia Souza, [2026.12.17 19:41]
+[ Foto ]
+
+Carvalho, [2026.12.17 19:41]
+ola boa noite a todos
+
+Landeiro, [2026.12.17 19:42]
+Olá pessoal
+
+Amadeu, [2026.12.17 19:43]
+Boa noite
+
+Olinda, [2026.12.17 19:43]
+boa noite a
+
+jose ferreira, [2026.12.17 19:43]
+Boa noite a todos
+
+Cardoso, [2026.12.17 19:44]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Marquinhos95, [2026.12.17 19:45]
+Apoiamos O James
+
+Laura, [2026.12.17 19:45]
+[ Foto ]
+
+Laura, [2026.12.17 19:45]
+[ Foto ]
+
+BM, [2026.12.17 19:45]
+Ola, sabem o codigo de agora?
+
+Laura, [2026.12.17 19:46]
+Olá a todos, sou a Laura. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Raul Carvalho, [2026.12.17 19:47]
+O código é divulgado todos os dias às 11 horas e às 19 horas
+
+Raul Carvalho, [2026.12.17 19:47]
+[ Foto ]
+
+Gabriel, [2026.12.17 19:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8b81a76f74af432af3219c34e6539ee1e79a3a540fdb415ee169915592c221dd.png)
+[Contexto 2](../../assets/originals/adf47df2b7d5b0a1d36a6c7f75f6c4c9819ea031ba5e39132b3109c7fd4052e7.png)
+[Contexto 3](../../assets/originals/8ae91196aec908084e29134521ee1388ca4320aa36b4f9e2cdb4c9ff89eb4843.png)
+[Contexto 4](../../assets/originals/49b70c3e81cc2153dfa1d7ab0b2923d549838541a4979ea47243cadc8847ab28.png)
+[Contexto 5](../../assets/originals/ebfa88587ccf6b871be701383e49501a7eb6ff2fcdcd4d0a38abf76a27d7ed62.png)
+[Contexto 6](../../assets/originals/c19e0aa8a18efec7a936da044e4f9cd7811a8a92986da80fc4d220b5f734460f.png)
+[Contexto 7](../../assets/originals/cef0c6f3244a01f89870ccd7a594462e1b003b31c76233314ecdeed68da5f629.png)
+[Contexto 8](../../assets/originals/77f0af0f74d79370caacb989220d6a1805dcf8cef03cb5f15a009d54d8242201.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/8401edff0312dfc860a214823e8c936e98e8ebb3b09a0c6e7992fea8ceec3609.png)
+
+```text
+Marcio Souza, [2026.12.17 19:34]
+[ Foto ]
+
+John ferreira, [2026.12.17 19:35]
+Boa tarde
+
+Raul Carvalho, [2026.12.17 19:35]
+[ Foto ]
+
+lucio, [2026.12.17 19:35]
+boa noite
+
+Deija, [2026.12.17 19:35]
+.
+
+Madalena, [2026.12.17 19:35]
+[ Foto ]
+
+Madalena, [2026.12.17 19:36]
+Olá a todos, sou a Madalena. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI--NO.08, [2026.12.17 19:37]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.17 19:37]
+🎉 🎉 🎉 O agente José, da equipa do gestor Theodore, participou no sorteio Elite e ganhou um iPhone 18 no valor equivalente a 2200 USDT.
+
+paka, [2026.12.17 19:37]
+Olá,  a todos guerreiros
+
+Laura, [2026.12.17 19:39]
+[ Foto ]
+
+Guilherme Bovial, [2026.12.17 19:40]
+qual o código de hoje à noite?
+
+Miguel, [2026.12.17 19:40]
+boa noite a todos
+
+Marcia Souza, [2026.12.17 19:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57bbed00ad00e29be7462b9f0533dc668c4f4e136a5d2564831f096f9b3bbdc0.png)
+[Contexto 2](../../assets/originals/e48e4f1e26f5b328cfe2e5006bef3cfe276da9cb67e60f2025ce4753a8124e49.png)
+[Contexto 3](../../assets/originals/c8e5a3516eeca3a7f8d875d9caff4d584a2569d037a2293360aaa1b3581b98e9.png)
+[Contexto 4](../../assets/originals/37a6b4f17c86108a4281dfba35f03d7c68fb9a1d269093d8258d079a5b2e6b14.png)
+[Contexto 5](../../assets/originals/89c4e19ea928eee701007f9ce45aff695846417bc5eb701625ba0ab56c05eef9.png)
+[Contexto 6](../../assets/originals/3ac9eebf433c77a0e4b172f0b39099deace9105dd4db9354c6565bad6ae352f4.png)
+[Contexto 7](../../assets/originals/1f3f1ba067d342a6c3562f9764c5d34b390daa61978c19bbfa61f85b6d394c3e.png)
+[Contexto 8](../../assets/originals/8401edff0312dfc860a214823e8c936e98e8ebb3b09a0c6e7992fea8ceec3609.png)
+
