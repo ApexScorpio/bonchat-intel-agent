@@ -4573,3 +4573,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/02aa5a998c98812b7b68dcaa062996f71c1de0f4257a3d522f75583d5a974b3b.png)
 [Contexto 8](../../assets/originals/e1ca41eafb37be63cc1ab94fbc8632da58d64bf06a14b21100ce2278a59ed571.png)
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/1d361a41488621ab22ae3c9ccfddbe59a15ee8b81fd9b34a3f19794fc191dfd2.png)
+
+```text
+Carol, [2026.12.17 16:21]
+[ Foto ]
+
+Carol, [2026.12.17 16:21]
+[ Foto ]
+
+Carol, [2026.12.17 16:22]
+[ Foto ]
+
+Carol, [2026.12.17 16:22]
+[ Foto ]
+
+Carol, [2026.12.17 16:22]
+[ Foto ]
+
+cecilia, [2026.12.17 16:22]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+🚲 Mobilidade verde, escolha a TIMI!
+
+Escolha as bicicletas partilhadas da TIMI e integre a proteção ambiental no seu dia a dia. Além da conveniência de deslocação, a segurança também não pode ser ignorada! Em cada viagem, use corretamente o capacete, verifique se está em bom estado e se está bem apertado, para acrescentar uma garantia de segurança a cada deslocação.
+
+💚 Mobilidade verde, começa na TIMI; condução segura, começa por usar corretamente o capacete!
+
+Selma Paz, [2026.12.17 16:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e1ca41eafb37be63cc1ab94fbc8632da58d64bf06a14b21100ce2278a59ed571.png)
+[Contexto 2](../../assets/originals/6c2ad51a60ab845319eb1043f98ae34474dc5cfff1feb2b0b6e427b43ffe7818.png)
+[Contexto 3](../../assets/originals/43eeb874341b2b210fbeec3af5ef85095dc8ad67529c8d3e14ba5e3928cd256d.png)
+[Contexto 4](../../assets/originals/59dde71ca701927990ebd0d2b7b6ec66ed2f4cf707ea10b3169f3d60c8a2ec92.png)
+[Contexto 5](../../assets/originals/e4c5e42dc52819fb5202fc679c1b8e61c4eb7b01efda90022e63555919e3410e.png)
+[Contexto 6](../../assets/originals/5a9ae2fb7a0299cc56ab0648bcaa59ebeaf35ab717c2e697dc50d65caf591272.png)
+[Contexto 7](../../assets/originals/a0fbcdc19c0d50d9c95d96a9eb11d0d024c092ea3d5a3ff09b1d2b8248248ddb.png)
+[Contexto 8](../../assets/originals/1d361a41488621ab22ae3c9ccfddbe59a15ee8b81fd9b34a3f19794fc191dfd2.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/81a233fda9e74246ee585b5fdb89af8f475ee6a41f3b1bc825b5a7d062cae0c2.png)
+
+```text
+Aspr, [2026.12.17 16:21]
+[ Arquivo : Screenshot_20261217_162040_WhatsApp.jpg ]
+
+Michael Conrado, [2026.12.17 16:21]
+[ Foto ]
+
+kethelen, [2026.12.17 16:21]
+[ Arquivo : IMG_2042.PNG ]
+
+Rosi Soares, [2026.12.17 16:21]
+0.72 obrigado
+
+Rozelia, [2026.12.17 16:21]
+[ Foto ]
+
+nuñez, [2026.12.17 16:21]
+[ Foto ]
+
+edmar, [2026.12.17 16:21]
+0.68
+
+Carol, [2026.12.17 16:21]
+[ Foto ]
+
+Carol, [2026.12.17 16:21]
+[ Foto ]
+
+Carol, [2026.12.17 16:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d361a41488621ab22ae3c9ccfddbe59a15ee8b81fd9b34a3f19794fc191dfd2.png)
+[Contexto 2](../../assets/originals/b2d5210a9cf4a14a9c81845181ab57df91fea94d8a1d2d2d49059c2f6cb6a490.png)
+[Contexto 3](../../assets/originals/3570c4d612506e5b00262667d1379294c2e79a5c1598e0066449083b40afd58a.png)
+[Contexto 4](../../assets/originals/f04bad97d1c104613005f092272b4bae2278f2d49766dcd1659fa2842ee6a519.png)
+[Contexto 5](../../assets/originals/0b5fca83dd98aadec0b3ba81c5f6a4dacaa1da79e6a4279746b0ccbf2af1e864.png)
+[Contexto 6](../../assets/originals/3435b4c4c9e774330ee9d617eee8a01886c5930d94f038ba16905730eaaee1c1.png)
+[Contexto 7](../../assets/originals/fa15c013f0e0a98eee22c5c8096d64f178bae7bf96bc0159d8feb3b898a92d43.png)
+[Contexto 8](../../assets/originals/81a233fda9e74246ee585b5fdb89af8f475ee6a41f3b1bc825b5a7d062cae0c2.png)
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/4c56036befdc4b01b6dd3dd515404b6ae0b6f571c3f20762f34bac12915008dc.png)
+
+```text
+Fredys Barros, [2026.12.17 16:21]
+[ Foto ]
+
+Andreia B., [2026.12.17 16:21]
+0.84 obrigada ☺️
+
+Bruno Cardoso, [2026.12.17 16:21]
+[ Foto ]
+
+Bruno Cardoso, [2026.12.17 16:21]
+[ Foto ]
+
+Marta, [2026.12.17 16:21]
+eu tenho 045
+
+Ana Paula, [2026.12.17 16:21]
+[ Foto ]
+
+Inessa, [2026.12.17 16:21]
+[ Foto ]
+
+Aspr, [2026.12.17 16:21]
+[ Arquivo : Screenshot_20261217_162040_WhatsApp.jpg ]
+
+Michael Conrado, [2026.12.17 16:21]
+[ Foto ]
+
+kethelen, [2026.12.17 16:21]
+[ Arquivo : IMG_2042.PNG ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81a233fda9e74246ee585b5fdb89af8f475ee6a41f3b1bc825b5a7d062cae0c2.png)
+[Contexto 2](../../assets/originals/cd54a480f990ef4496c7e02a0d69bbd55de03fe7b69a1cb503d501a4139183a8.png)
+[Contexto 3](../../assets/originals/3a9e021edbca831bbc2b6ea469631cdb22e07147c8f8532a28d5b88c71d62c3e.png)
+[Contexto 4](../../assets/originals/63f8b4d08a50eade725293f3a5239e1ae658f241ef5f362aa2f9b7ed33d45047.png)
+[Contexto 5](../../assets/originals/6a8be0a785c518f55bdc8d7cd694b5b07c9a695d7a891c559626c37d6c614562.png)
+[Contexto 6](../../assets/originals/60e6e46c8492f9e0248da9598c4c045c289c076500e50f714669d4f5299b9582.png)
+[Contexto 7](../../assets/originals/2940c03bf4beafa87ae9fa70ece93751124be5e3b4a0f425f8c1a5ed889da41b.png)
+[Contexto 8](../../assets/originals/4c56036befdc4b01b6dd3dd515404b6ae0b6f571c3f20762f34bac12915008dc.png)
+
