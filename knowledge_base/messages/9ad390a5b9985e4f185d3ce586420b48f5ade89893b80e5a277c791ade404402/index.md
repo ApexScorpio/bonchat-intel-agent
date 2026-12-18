@@ -6354,3 +6354,186 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5258443097965e4b4413ee74029f9c29977df269890a379cd57ca27b7fb0dada.png)
 [Contexto 8](../../assets/originals/500b0401f742f5df3896e825db053b6cf48d32f4a72a9b4b0fa69f152043f4e3.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/98c01681da8f154b979f9578d494f5111120a2ae1e4d0b474e7c54592965c453.png)
+
+```text
+TIMI, [2026.12.17 16:02]
+Prémio anual de melhor gestor: 400.000 USDT (vagas a definir)
+
+Prémio anual de melhor proatividade: 20.000 (3 pessoas)
+
+Prémio anual de melhor equipa: 8.000 (5 pessoas)
+
+Prémio anual de melhor agente: 2.000 (20 pessoas)
+
+Prémio anual de melhor liderança da MALL: 1.000 (30 pessoas)
+
+TIMI, [2026.12.17 16:03]
+Todos repararam que esta seleção não presta atenção apenas aos gestores, mas também aos agentes e líderes de equipa que se desenvolvem ativamente?
+
+TIMI, [2026.12.17 16:03]
+Então, os parceiros comuns têm oportunidade?
+
+TIMI, [2026.12.17 16:03]
+Claro, cada pessoa pode mostrar a sua capacidade através de ações concretas.
+
+TIMI, [2026.12.17 16:04]
+Por exemplo: participar ativamente em atividades de mercado, formar seriamente os novos membros, ajudar a equipa a resolver problemas, assumir proativamente responsabilidades de gestão e melhorar continuamente a capacidade de execução.
+
+TIMI, [2026.12.17 16:04]
+Todos dependem normalmente da ajuda do gestor, e o crescimento da equipa exige também o esforço conjunto de cada parceiro. Tu ajudas o gestor a expandir o mercado e a formar a equipa, e o gestor também te ajuda a melhorar as capacidades e a encontrar uma melhor direção de desenvolvimento.
+
+TIMI, [2026.12.17 16:05]
+Agora faltam cerca de 14 dias para a reunião de fim de ano no final do mês. Esperamos que todos não fiquem apenas à espera de oportunidades, mas que ajam proativamente!
+
+TIMI, [2026.12.17 16:05]
+Independentemente de teres agora apenas 1 membro na equipa ou já teres 100 membros, podes definir objetivos de desenvolvimento com base na tua situação real.
+
+TIMI, [2026.12.17 16:05]
+Após o fim da interação, todos podem contactar proativamente o seu gestor e definir um plano de desafio para os próximos 14 dias, para que o gestor veja a tua capacidade de execução, a tua capacidade de gestão de equipa e a tua contribuição real.
+
+TIMI, [2026.12.17 16:06]
+O gestor também pode, com base no desempenho real dos parceiros, recomendar ao diretor-geral Jonathan os talentos que merecem ser formados e homenageados.
+
+TIMI, [2026.12.17 16:06]
+As oportunidades têm de ser conquistadas com ação, e as honras têm de ser provadas com contribuições reais!
+
+TIMI, [2026.12.17 16:07]
+Esperamos ver, na reunião de fim de ano no final do mês, mais parceiros excelentes a receber reconhecimento, e também esperamos que em 2027 mais parceiros alcancem novo crescimento!
+
+TIMI, [2026.12.17 16:08]
+[ Foto ]
+
+TIMI, [2026.12.17 16:08]
+Todos se lembram deste benefício de 50% de recrutamento? Termina dentro de 3 dias.
+
+Fabiano, [2026.12.17 16:09]
+sim
+
+Mily, [2026.12.17 16:09]
+Sim
+
+Lisa, [2026.12.17 16:09]
+Sim
+
+Yolanda, [2026.12.17 16:09]
+sim
+
+RRego, [2026.12.17 16:09]
+sim
+
+Djamila, [2026.12.17 16:09]
+sim
+
+sergio, [2026.12.17 16:09]
+Sim
+
+Niine, [2026.12.17 16:09]
+sim
+
+Coelho, [2026.12.17 16:09]
+Sim
+
+Castro, [2026.12.17 16:09]
+sim
+
+Jamily Nascimento, [2026.12.17 16:09]
+sim
+
+Pedro Tomas, [2026.12.17 16:09]
+obrigado
+
+fernando, [2026.12.17 16:09]
+Sim
+
+Oliveira, [2026.12.17 16:09]
+dim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/500b0401f742f5df3896e825db053b6cf48d32f4a72a9b4b0fa69f152043f4e3.png)
+[Contexto 2](../../assets/originals/497c85ad085695960c6f1160a3350bf4bb813d8aa02a5237d97de75d885782b2.png)
+[Contexto 3](../../assets/originals/b11f4822c84bd1295d429de490979b09e26b9279f16acdbec2270448d6b85c71.png)
+[Contexto 4](../../assets/originals/a8f7b4dc8da31ef8f3820a3c1ea43f64be7526260abb1f875b26ab527563cdea.png)
+[Contexto 5](../../assets/originals/7ac4aff49f7e1d9b1e1e725aad93ffeb01d60db9900099e7b3d78dbc002046b1.png)
+[Contexto 6](../../assets/originals/c4d86e6a1d463665d09e7dbe52415ff3c0c1fc9786a4937b2b60c351f9dea4b2.png)
+[Contexto 7](../../assets/originals/f2c21a9b50c5a4529cdac1e2e9a698d725602507c3d5b5fde4aa8c81292f8da9.png)
+[Contexto 8](../../assets/originals/98c01681da8f154b979f9578d494f5111120a2ae1e4d0b474e7c54592965c453.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/45670fb13786e8b364d51ddf7197cabe78e26cf908d05b77acb506d53ebd06d1.png)
+
+```text
+Rita, [2026.12.17 16:00]
+[ Foto ]
+
+Edgar, [2026.12.17 16:00]
+[ Foto ]
+
+marinho, [2026.12.17 16:00]
+[ Foto ]
+
+TIMI, [2026.12.17 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Jessica, [2026.12.17 16:00]
+ooooooo credooo jente
+
+Dangelo, [2026.12.17 16:00]
+Boa tarde
+
+TIMI, [2026.12.17 16:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+TIMI, [2026.12.17 16:00]
+A reunião do diretor-geral Jonathan de ontem à noite, acredito que todos já compreenderam as importantes disposições da seleção de fim de ano da TIMI deste ano.
+
+TIMI, [2026.12.17 16:01]
+Este ano é diferente de 2025: após um ano de desenvolvimento do mercado, a TIMI já entrou numa nova fase, cada vez mais parceiros começaram a assumir responsabilidades de gestão de equipa, e também há muitos parceiros excelentes que deram contribuições para a expansão do mercado e o desenvolvimento da equipa.
+
+TIMI, [2026.12.17 16:01]
+Por isso, este ano o diretor-geral planeia especialmente solicitar um conjunto de recompensas de fim de ano para homenagear os parceiros com desempenho excelente.
+
+TIMI, [2026.12.17 16:01]
+Plano de recompensas de fim de ano de 2026:
+
+TIMI, [2026.12.17 16:02]
+Prémio anual de melhor gestor: 400.000 USDT (vagas a definir)
+
+Prémio anual de melhor proatividade: 20.000 (3 pessoas)
+
+Prémio anual de melhor equipa: 8.000 (5 pessoas)
+
+Prémio anual de melhor agente: 2.000 (20 pessoas)
+
+Prémio anual de melhor liderança da MALL: 1.000 (30 pessoas)
+
+TIMI, [2026.12.17 16:03]
+Todos repararam que esta seleção não presta atenção apenas aos gestores, mas também aos agentes e líderes de equipa que se desenvolvem ativamente?
+
+TIMI, [2026.12.17 16:03]
+Então, os parceiros comuns têm oportunidade?
+
+TIMI, [2026.12.17 16:03]
+Claro, cada pessoa pode mostrar a sua capacidade através de ações concretas.
+
+TIMI, [2026.12.17 16:04]
+Por exemplo: participar ativamente em atividades de mercado, formar seriamente os novos membros, ajudar a equipa a resolver problemas, assumir proativamente responsabilidades de gestão e melhorar continuamente a capacidade de execução.
+
+TIMI, [2026.12.17 16:04]
+Todos dependem normalmente da ajuda do gestor, e o crescimento da equipa exige também o esforço conjunto de cada parceiro. Tu ajudas o gestor a expandir o mercado e a formar a equipa, e o gestor também te ajuda a melhorar as capacidades e a encontrar uma melhor direção de desenvolvimento.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/98c01681da8f154b979f9578d494f5111120a2ae1e4d0b474e7c54592965c453.png)
+[Contexto 2](../../assets/originals/18b86c0d85c2c7141dfffcdc9b4251c048facea5d5195fb8b9b64ff1e9ca028a.png)
+[Contexto 3](../../assets/originals/0a1ca9a911e505de24ce7bb2fdde079a508860b0a1faad12e21afb1b4f1e823c.png)
+[Contexto 4](../../assets/originals/a563bbfcedb6e178f80c97a2374efd0c4bfc5cddc3d82bb679fc2c81b7138bde.png)
+[Contexto 5](../../assets/originals/4c894f94d1f666b8f565229458534d0915db4ec3776415dc0ae38018768a2f88.png)
+[Contexto 6](../../assets/originals/a9e58fdc603cfa78ea3daaf20bd253434713b2a8d5ea33fe2d0142eb109e09b0.png)
+[Contexto 7](../../assets/originals/f3541eebe9be7012ec32da50f012fcbfa422cbf8aef665db42259e5e1537c8da.png)
+[Contexto 8](../../assets/originals/45670fb13786e8b364d51ddf7197cabe78e26cf908d05b77acb506d53ebd06d1.png)
+
