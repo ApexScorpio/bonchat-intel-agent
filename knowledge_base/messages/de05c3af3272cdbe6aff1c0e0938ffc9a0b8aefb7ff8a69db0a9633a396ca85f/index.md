@@ -1307,3 +1307,251 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/18814c7fabae872d2d4ba03cced5a33889a9aa23c78bc57a9db68e6b9ad49b2d.png)
 [Contexto 8](../../assets/originals/f6685e7ecf991579af1563e91f6be52bd4b4451a20cfbea3cf924e35f1dc6681.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/3551febe7ef167f38be6de65ee54a826a9c5c282a2f9e92e7e3a5a7bcecaed74.png)
+
+```text
+Gabriel, [2026.12.17 21:39]
+Exato
+
+Erick, [2026.12.17 21:39]
+Vamos
+
+Alexandra Salvador, [2026.12.17 21:39]
+sem esse sentido a vida não vale a pena ser vivida
+
+Martins, [2026.12.17 21:39]
+vamos
+
+melo, [2026.12.17 21:39]
+Bora com tudo crescer ainda mais essa família ☘️🙌
+
+Theodore, [2026.12.17 21:39]
+👍👍👍
+
+roxana montes, [2026.12.17 21:39]
+Claro que sim
+
+Albertino Costa, [2026.12.17 21:39]
+É isso ai
+
+cintia cortes, [2026.12.17 21:39]
+🙏🏽🙏🏽
+
+jorge ssntos, [2026.12.17 21:39]
+vamos
+
+cabeça, [2026.12.17 21:39]
+👊🙏
+
+Mariana, [2026.12.17 21:39]
+boa
+
+Odália, [2026.12.17 21:39]
+Olá boa noite a to
+
+Andrea Bispo, [2026.12.17 21:39]
+👍
+
+Theodore, [2026.12.17 21:40]
+Código da sorte: 097315
+
+Dulce, [2026.12.17 21:40]
+Ioga, meditação, pilates
+
+Adaisa, [2026.12.17 21:40]
+bora lá vamos
+
+seven, [2026.12.17 21:40]
+eu gosto de falar várias línguas.  É muito bom.ja falo 7.
+
+Salomé, [2026.12.17 21:40]
+dar a volta ao mundo numa bicicleta da Timi é que é 😜
+
+Alexandre Souza - Brasil, [2026.12.17 21:40]
+😂
+
+Natalya 🌺, [2026.12.17 21:40]
+0.16
+
+Theodore, [2026.12.17 21:40]
+🙊🙊Muito fixe.
+
+Marlon Domingues, [2026.12.17 21:40]
+0.34
+
+Sónia Santos, [2026.12.17 21:40]
+😆🤣😆
+
+Gustavo Gomes, [2026.12.17 21:40]
+0.52
+
+Papi, [2026.12.17 21:40]
+0.07
+
+YARA VARELA, [2026.12.17 21:40]
+0.85
+
+Paulo, [2026.12.17 21:40]
+0,92
+
+Machado, [2026.12.17 21:40]
+.67
+
+Tiago, [2026.12.17 21:40]
+0.64
+
+Martins, [2026.12.17 21:40]
+0.81
+
+OC, [2026.12.17 21:40]
+0,93
+
+Suely Domingues, [2026.12.17 21:40]
+0,03
+
+Mariana, [2026.12.17 21:40]
+0.34
+
+João Batista, [2026.12.17 21:40]
+0.52
+
+Simão, [2026.12.17 21:40]
+0.68
+
+Said Ali, [2026.12.17 21:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f6685e7ecf991579af1563e91f6be52bd4b4451a20cfbea3cf924e35f1dc6681.png)
+[Contexto 2](../../assets/originals/3e0180c03fa27f733fca29be9cfa68e3c347b448f41612ebed90ce3043cd39c3.png)
+[Contexto 3](../../assets/originals/1bd846d49efec9284f4bbfa42c058753cace873541830c7452c89b920a222b67.png)
+[Contexto 4](../../assets/originals/c9a61f9f1c3a1c9cae5f1e39283915633dad79dd7e00022fc957bd034b47e9b7.png)
+[Contexto 5](../../assets/originals/8a844a7261b4b62ec5ac83f21a47c55f35c5936ee7577f76e2852ea517a7a029.png)
+[Contexto 6](../../assets/originals/10ebbcafa219d1d5365b1040c842dc7a1932d6b017822dfa33152b15bd2bb0ff.png)
+[Contexto 7](../../assets/originals/95cd76b5f5d0ce7ea5ff98c4b4a4c3f1eb9520d9005a97269b31afb45c64baa7.png)
+[Contexto 8](../../assets/originals/3551febe7ef167f38be6de65ee54a826a9c5c282a2f9e92e7e3a5a7bcecaed74.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/0bd579c68d90c3ae43f38b5fbbcd4cf610b8830e930589956016e24013b1a8be.png)
+
+```text
+Theodore, [2026.12.17 21:38]
+Considero que o sentido da vida está em explorar constantemente o desconhecido e experimentar coisas novas, descobrindo o prazer da vida na exploração, apreciando o processo nas coisas que amamos e tornando cada dia pleno e com sentido.
+
+Elizângela 0linda, [2026.12.17 21:38]
+fala sobre a time em minha viajem
+
+paulo h, [2026.12.17 21:38]
+Com certeza jovem !
+
+Ferr.:, [2026.12.17 21:38]
+Sim
+
+Adaisa, [2026.12.17 21:38]
+viajar com meu marido para pais inteiro
+
+Ilto, [2026.12.17 21:38]
+aventura conhecendo novos lugares
+
+ina, [2026.12.17 21:38]
+viajar
+
+michele, [2026.12.17 21:38]
+sim
+
+João Batista, [2026.12.17 21:38]
+Morar sozinho
+
+Sara Santos, [2026.12.17 21:38]
+sim,claro
+
+santos, [2026.12.17 21:38]
+ajudar as crianças que ta sem comida e sem abrigo
+
+Lana, [2026.12.17 21:39]
+👍
+
+Irailde, [2026.12.17 21:39]
+O que eu gosto muito é de fazer compras.
+
+Theodore, [2026.12.17 21:39]
+Por isso, vamos ganhar bem dinheiro — pela nossa família e pelos nossos hobbies.
+
+Angela Sousa, [2026.12.17 21:39]
+Com certeza
+
+kaue, [2026.12.17 21:39]
+Poeta
+
+Dora, [2026.12.17 21:39]
+qjuerooooo
+
+Ediney007, [2026.12.17 21:39]
+com certeza
+
+OC, [2026.12.17 21:39]
+💪
+
+Sílvia Diogo, [2026.12.17 21:39]
+👏👏👏👏👏👏
+
+Gustavo Gomes, [2026.12.17 21:39]
+vamos
+
+Tiago, [2026.12.17 21:39]
+exatamente
+
+Jorgedias, [2026.12.17 21:39]
+eu estou a formar -me precisamente para dar uma volta ao mundo em autocaravana
+
+Lana, [2026.12.17 21:39]
+👍
+
+Tania Martins, [2026.12.17 21:39]
+🙏🏼🙏🏼🙏🏼🙏🏼🙏🏼
+
+Gabriel, [2026.12.17 21:39]
+Exato
+
+Erick, [2026.12.17 21:39]
+Vamos
+
+Alexandra Salvador, [2026.12.17 21:39]
+sem esse sentido a vida não vale a pena ser vivida
+
+Martins, [2026.12.17 21:39]
+vamos
+
+melo, [2026.12.17 21:39]
+Bora com tudo crescer ainda mais essa família ☘️🙌
+
+Theodore, [2026.12.17 21:39]
+👍👍👍
+
+roxana montes, [2026.12.17 21:39]
+Claro que sim
+
+Albertino Costa, [2026.12.17 21:39]
+É isso ai
+
+cintia cortes, [2026.12.17 21:39]
+🙏🏽🙏🏽
+
+jorge ssntos, [2026.12.17 21:39]
+vamos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3551febe7ef167f38be6de65ee54a826a9c5c282a2f9e92e7e3a5a7bcecaed74.png)
+[Contexto 2](../../assets/originals/8258d8b47f56eb8cdd7992bf33219d1128cc6a9c1c91483b5463143fe689dac4.png)
+[Contexto 3](../../assets/originals/71ebd45aafb503f19bdd388e9901543729c36678ea5ae8735696717d37944b0a.png)
+[Contexto 4](../../assets/originals/1fa5b74fa890c0405446413991590dd90d7c2db49b52f5f7b3bc257d37671736.png)
+[Contexto 5](../../assets/originals/8cc63f2d9efbd4a81477bb1ce9f571004f3dca03cbc215a688726e90ac2185d1.png)
+[Contexto 6](../../assets/originals/f608d0839524573a665d8c4b5336ca7100fdf4fe55c671a751a57048eb6d0a96.png)
+[Contexto 7](../../assets/originals/8eff214a056e720e6c2bf89bf51db9165912b41448fae9ab333c49f7c032cdca.png)
+[Contexto 8](../../assets/originals/0bd579c68d90c3ae43f38b5fbbcd4cf610b8830e930589956016e24013b1a8be.png)
+
