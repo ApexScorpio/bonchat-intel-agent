@@ -8190,3 +8190,173 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f4ee615a73f2aef82875ad8f90bb5e7cc7f52581024c386a7e8694df7efd3e7a.png)
 [Contexto 8](../../assets/originals/7660580bf9424c4eabdbbd2524776e95355d27a2359e12bde9e187575c95ac0c.png)
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/e4b0d8b0178ab7214b829aacc95e6fa2d71c6837907e91f56378280dc0733c98.png)
+
+```text
+machado, [2026.12.17 13:18]
+Obrigado Alexey sem o seu apoio não teríamos chegado até aqui . Obrigada 🙏
+
+Paula Nunes, [2026.12.17 13:18]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.17 13:18]
+Obrigado Theodoro por ter entrado na minha vida você e a TiMi me deram outras perspectivas de gestão financeira graças a vocês tive muitas oportunidades melhorias na minha casa no meu trabalho no meu relacionamento graças a oportunidade você me deu por ter me chamado para entrar nessa empresa e sempre estar disponível a me ajudar e me dar conselhos muito obrigado meu amigo desejo a você tudo de bom um ótimo Natal e um próspero ano novo tudo de bom para você e que venha mais um ano todos nós juntos obrigado Theodoro meu amigo meu parceiro... nem para TIMI você também....vemmmmm
+
+Telma, [2026.12.17 13:19]
+James Vick, GRATIDÃO! Que você continue sendo esse gestor teimoso e responsável de sempre!🤭🥳👏🚀🚀🚀
+
+Fatima Carvalho, [2026.12.17 13:19]
+Agradeço ao nosso gestor Throdore pelo spoio constante, incentivo e palavras de conforto a toda a minha equipa. Obrigada Theodore caminhamos juntos rumo ao futuro e sucesso melhor gestor de Portugal.💪💪
+
+Paulo Morgado, [2026.12.17 13:19]
+1.03
+
+Ana, [2026.12.17 13:19]
+1.34 obrigado 🙏
+
+Cleo, [2026.12.17 13:19]
+1 34
+
+Sandra Pereira, [2026.12.17 13:19]
+1.25🥳
+
+Leandro Oliveira, [2026.12.17 13:19]
+Obrigado James por todo o apoio.
+
+Pedroto, [2026.12.17 13:19]
+obrigado pela entreajuda e acompanhamento
+
+mazoni, [2026.12.17 13:19]
+Gratidão James Vick insuperável
+
+Kelly, [2026.12.17 13:19]
+Meu muito obrigado ao meu gestor Theodore, seu apoio paciência, fez muita diferença na minha equipe. 🚀
+Obrigada minha equipe de Goiânia 🙏🏼🤑
+Obrigada Timi💚💚
+
+Filipe, [2026.12.17 13:19]
+[ Arquivo : RECIBO SR FILIPE SIMÃO.pdf ]
+
+Claudinho, [2026.12.17 13:19]
+Obrigado Theodore. Espero que ele alcance do título de melhor  gestor. Por seu empenho, motivação e trabalho merece.
+
+keliane, [2026.12.17 13:19]
+Alexey, parabéns pelo excelente trabalho realizado em 2026! Que nunca faltem reconhecimento, conquistas e motivos para comemorar. Obrigada pela dedicação, parceria e por todo o suporte ao longo dessa caminhada. Que 2027 seja ainda mais extraordinário, repleto de sucesso, crescimento e, claro, muita grana no bolso! 😂💰 Que venha um ano de grandes resultados e muitas vitórias. Você merece!
+E nossa equipe e vencedora.
+
+Jess, [2026.12.17 13:19]
+Eu apoio o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+Obrigada Alexey por todo o apoio e suporte. Gratidão
+
+MORETTO, [2026.12.17 13:20]
+Valeu TIMII
+
+Bubacar Camará, [2026.12.17 13:20]
+muito obrigada abraço para todos
+
+Lourdes Br, [2026.12.17 13:20]
+obrigado alexey por sempre estar,disposto a nos ajudar em nossos dasafios e ser sempre muito atencioso...😍😍😍💯💯💯
+
+Rosana, [2026.12.17 13:20]
+Quero agradecer ao meu gestor Theodore pela amizade, pelo apoio, pela dedicação e por todos os ensinamentos partilhados. É muito bom poder contar com alguém que incentiva, acompanha e acredita no desenvolvimento da sua equipa. Da minha parte, terá sempre o meu apoio e reconhecimento para alcançar o título de Melhor Gestor do Ano! 🏆🌟 Que todo o seu esforço e dedicação sejam recompensados com muito sucesso. Conte comigo nesta caminhada! 💪👏
+
+Débora, [2026.12.17 13:21]
+Alexey, obrigada por todo o apoio e dedicação com nossa equipe. Sua atenção e parceria são muito importantes para todos nós. Gratidão! 
+Sem dúvida vc é o melhor gestor de 2026...
+
+murilo Teixeira, [2026.12.17 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7660580bf9424c4eabdbbd2524776e95355d27a2359e12bde9e187575c95ac0c.png)
+[Contexto 2](../../assets/originals/334ae4d85d57b04e69c7a1b6f049bc338e68be3d2827eaf09c3213d57488fdbc.png)
+[Contexto 3](../../assets/originals/6c0ca8706689cc01fed782d7d2a84d912af08aebd2ea8599d11f45f472cb1a9a.png)
+[Contexto 4](../../assets/originals/6bd36948a74b961683b1ebdf8c88f6ed4579f12cb581f50d0d0a7729bb4fa94e.png)
+[Contexto 5](../../assets/originals/454312bbbf77e672839a3259ed6a1c517a3fce2d07719bef3519c931e5f9e450.png)
+[Contexto 6](../../assets/originals/5f3d0d055a1b28427b40030e804ca42ec43a9a442694346a539069680c92a30b.png)
+[Contexto 7](../../assets/originals/c23994359d08ecdfee43f059451c69cea41e180c12ae7d07e79255fd9022db9d.png)
+[Contexto 8](../../assets/originals/e4b0d8b0178ab7214b829aacc95e6fa2d71c6837907e91f56378280dc0733c98.png)
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/e3c3dfbc7d29035eeb9951b23a63431bc60a0f321a5dfd32ad1d511a338d7902.png)
+
+```text
+Lucia, [2026.12.17 13:18]
+Eu apoio o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+Obrigada Alexey por todo o apoio e suporte. Gratidão
+
+Mayeuris, [2026.12.17 13:18]
+0,24 obrigada
+
+escobar, [2026.12.17 13:18]
+se se podia fazer sem o Theodore? podia, mas a qualidade e motivação desceria bruscamente!
+
+Meire, [2026.12.17 13:18]
+0.46 obrigada
+
+Araújo, [2026.12.17 13:18]
+Sr James muito eficiente no que faz
+
+carla, [2026.12.17 13:18]
+[ Foto ]
+
+Luziene Araújo, [2026.12.17 13:18]
+1.03 obrigado
+
+Edite, [2026.12.17 13:18]
+muito obrigada James,por todo o apoio, gratidão 🙏
+
+Galyna, [2026.12.17 13:18]
+Quero também agradecer a todos os parceiros da minha equipa pela confiança, por se terem juntado a mim e por fazerem parte da nossa grande família TIMI. Valorizo cada um de vocês e desejo a todos muito crescimento, desenvolvimento e excelentes resultados na nossa empresa. Que todos consigam alcançar os seus objetivos!💪👌❤️❤️
+
+Nuno, [2026.12.17 13:18]
+O James vai ganhar por ser o gestor mais espetacular, o mais compreensivo, o que tem mais paciência e o que ajuda mais a sua equipa💪
+
+Araújo, [2026.12.17 13:18]
+obrigado0.5
+
+Claret, [2026.12.17 13:18]
+agradeço Theodore por acomprençao e sempre dar uma palavra de apoio e estar quando e preciso. Tudo de bom para você.
+
+Amaral, [2026.12.17 13:18]
+1.33
+
+Abel, [2026.12.17 13:18]
+parceria
+
+Ludovina Sassa, [2026.12.17 13:18]
+Quero agradecer ao meu gestor Alexey por toda a motivação e dedicação a sua equipa
+
+Conceição, [2026.12.17 13:18]
+[ Foto ]
+
+Amaral, [2026.12.17 13:18]
+agradecido
+
+carla, [2026.12.17 13:18]
+O 1.11 continua 🙏
+
+machado, [2026.12.17 13:18]
+Obrigado Alexey sem o seu apoio não teríamos chegado até aqui . Obrigada 🙏
+
+Paula Nunes, [2026.12.17 13:18]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.17 13:18]
+Obrigado Theodoro por ter entrado na minha vida você e a TiMi me deram outras perspectivas de gestão financeira graças a vocês tive muitas oportunidades melhorias na minha casa no meu trabalho no meu relacionamento graças a oportunidade você me deu por ter me chamado para entrar nessa empresa e sempre estar disponível a me ajudar e me dar conselhos muito obrigado meu amigo desejo a você tudo de bom um ótimo Natal e um próspero ano novo tudo de bom para você e que venha mais um ano todos nós juntos obrigado Theodoro meu amigo meu parceiro... nem para TIMI você também....vemmmmm
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e4b0d8b0178ab7214b829aacc95e6fa2d71c6837907e91f56378280dc0733c98.png)
+[Contexto 2](../../assets/originals/3456e195b5d4c33b186e5227e0fc51674c6cdbc63f4fc3f573713cec28d9b28a.png)
+[Contexto 3](../../assets/originals/69aeed1810649d0921fc7219584002a699d8dc343fd44fc51b3ad381a35e74d0.png)
+[Contexto 4](../../assets/originals/08d13f623631ef66eab8078c3021e753a115751dcc9561ffc75af9af26c73203.png)
+[Contexto 5](../../assets/originals/541a34ada4ca156e46788e54e2447eeed74e19e77dbd2717ae443c70a85b0ac7.png)
+[Contexto 6](../../assets/originals/b53ef4de581c254f1aff4a42ab966a900b3849560aa89cb70de3e435e8e2a4e7.png)
+[Contexto 7](../../assets/originals/0fa88ad3dd56fc7efee39e2cbd9c2fc8992d0647b21f74f905e8a0205a7b730d.png)
+[Contexto 8](../../assets/originals/e3c3dfbc7d29035eeb9951b23a63431bc60a0f321a5dfd32ad1d511a338d7902.png)
+
