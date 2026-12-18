@@ -1245,3 +1245,192 @@ Por exemplo: ao seres promovido a agente júnior, recebes um número para o sort
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/b88fe12cd77e0e681d06e1eca3bebfa57452f6c85b4826658ef8f167cb52a327.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/83a575d98e2c7a6aac73e9a3f77b4f9cb9409402ed479256941a5ba93af5ab7e.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.17 08:52]
+tens que voltar a trás e dizer que não,  nao é tua carteira
+
+MJSilva, [2026.12.17 08:58]
+[ Foto ]
+
+MJSilva, [2026.12.17 08:59]
+Muito Obrigado ao James e a TIMI pelo pagamento, é sempre bom ver o rigor que a empresa trabalha sempre 🙏
+
+Muito Obrigado James e TIMI pelo pagamento, é sempre bom ver o rigor que a empresa trabalha sempre 🙏
+
+RICKI PIRI, [2026.12.17 09:17]
+[ Arquivo : Screenshot_2026-12-16_235036.456.jpg ]
+
+RICKI PIRI, [2026.12.17 09:17]
+SIGA!!!
+
+Adinilson Oliveira, [2026.12.17 09:29]
+obrigado
+
+Wellington, [2026.12.17 09:36]
+[ Foto ]
+
+Wellington, [2026.12.17 09:36]
+mais um levantamento pela timi obrigado timi!
+
+CelinaG, [2026.12.17 10:47]
+[ Arquivo : Screenshot_2026-12-17-10-33-31-652_com.kastfinance.app.jpg ]
+
+CelinaG, [2026.12.17 10:47]
+Mto obrigada á Timi 💚 Gratidão gestor James Vick 💪🏻
+
+TIMI, [2026.12.17 10:53]
+[ Foto ]
+
+TIMI, [2026.12.17 10:53]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b88fe12cd77e0e681d06e1eca3bebfa57452f6c85b4826658ef8f167cb52a327.png)
+[Contexto 2](../../assets/originals/823686aec7452e400f010550e9b89fb586b39fed60f6cb49a534f00ea5907a82.png)
+[Contexto 3](../../assets/originals/38731bec27466abb3f72512e50b5305cdfebe27590e2d1da1299123799646620.png)
+[Contexto 4](../../assets/originals/ee16bb9a19d0da7fb34fe4adfebd9ff2e8257b1682d9cb9395ae33c402f7b687.png)
+[Contexto 5](../../assets/originals/38e6c5aae6a06ef867dc1894ddce381fc9f09dcd1041fd5b5ec38c85452dab91.png)
+[Contexto 6](../../assets/originals/ab17f3d3c13b04080846e2997f185763f21ed730675435a51144677785966197.png)
+[Contexto 7](../../assets/originals/2965f3ae2593c5d3b70136b9d326edd8636700fad41246858df07a0dc23256bf.png)
+[Contexto 8](../../assets/originals/83a575d98e2c7a6aac73e9a3f77b4f9cb9409402ed479256941a5ba93af5ab7e.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/125c837c15e2c827f1c71f5faf95561fcd04f5f7131dc1a14ef67ed5855d7c6b.png)
+
+```text
+Noleto, [2026.12.17 04:59]
+[ Foto ]
+
+Noleto, [2026.12.17 05:01]
+Bom dia mais saque recebido com sucesso, obrigado timi, e obrigado ao meu gestor Teodoro 🫡🫡💪
+
+Noleto, [2026.12.17 07:12]
+Bom dia mais saque recebido com sucesso, obrigado timi, e obrigado ao meu Gestor Theodore 🫡🫡💪
+
+Leandro, [2026.12.17 07:13]
+Bom dia agentes, tenham um ótimo dia 🙌🏼
+
+Eduardo Cristovao, [2026.12.17 07:50]
+[ Foto ]
+
+Eduardo Cristovao, [2026.12.17 07:50]
+Como não confiar na TIMI?
+
+Mais um deposito que acabei de receber, fruto dos meus investimentos.✍️✍️
+
+Adinilson Oliveira, [2026.12.17 08:25]
+bom dia,
+
+Adinilson Oliveira, [2026.12.17 08:25]
+[ Foto ]
+
+Adinilson Oliveira, [2026.12.17 08:25]
+[ Foto ]
+
+Adinilson Oliveira, [2026.12.17 08:25]
+como fizeste nestes passos, Eduardo?
+
+Liliana_Leal 🥰❤️, [2026.12.17 08:52]
+tens que voltar a trás e dizer que não,  nao é tua carteira
+
+MJSilva, [2026.12.17 08:58]
+[ Foto ]
+
+MJSilva, [2026.12.17 08:59]
+Muito Obrigado ao James e a TIMI pelo pagamento, é sempre bom ver o rigor que a empresa trabalha sempre 🙏
+
+Muito Obrigado James e TIMI pelo pagamento, é sempre bom ver o rigor que a empresa trabalha sempre 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83a575d98e2c7a6aac73e9a3f77b4f9cb9409402ed479256941a5ba93af5ab7e.png)
+[Contexto 2](../../assets/originals/ec40feb9a28d734869af34ffe877924c0aa9b941ee40da3a17d48b4f71054e39.png)
+[Contexto 3](../../assets/originals/e7ac66c2d657175bad06569e6b0d52a47f94a83dc3f9463b0e1861950eb0f490.png)
+[Contexto 4](../../assets/originals/468a0ac7cfede03f40f0983c971f4ba454dbe34266d14bad57d6281f760e9e5a.png)
+[Contexto 5](../../assets/originals/89042ab424b06f079bc5cc02a3242d065efbfe1be41e24bd19acecb99ac5affb.png)
+[Contexto 6](../../assets/originals/258fc5cddfdfe54cdc3672b79c635824560db4bfc5883253e6d70153ed471b3c.png)
+[Contexto 7](../../assets/originals/c0786d912e4506589cc147587c384faa7112406950d34cf354a720b1ca65fd5b.png)
+[Contexto 8](../../assets/originals/125c837c15e2c827f1c71f5faf95561fcd04f5f7131dc1a14ef67ed5855d7c6b.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/a4bec070db53f01b500518f3dc5743b487e682ee530b3a0a3602b7323c6e5845.png)
+
+```text
+Fortunato, [2026.12.16 23:26]
+Boa noite, obrigado TIMI e James pela minha recompensa de recrutamento de membro L2
+
+Rui Rodrigues, [2026.12.16 23:27]
+[ Foto ]
+
+Rui Rodrigues, [2026.12.16 23:27]
+Mais um saque recebido obrigado timi obrigado james
+
+Marcio Souza, [2026.12.16 23:52]
+[ Foto ]
+
+Marcio Souza, [2026.12.16 23:53]
+estou feliz demais com a Timi, agora estou recebendo muito mais
+
+Marcio Souza, [2026.12.16 23:53]
+esforço valendo  a pena
+
+Infante, [2026.12.16 23:59]
+[ Foto ]
+
+Infante, [2026.12.16 23:59]
+Boa noite agentes!
+
+Mais um pedido de levantamento efectuado com sucesso, ja se encontra na minha carteira, obrigado á Timi e ao meu Gestor Alexey. 💪👌
+
+Noleto, [2026.12.17 04:59]
+[ Foto ]
+
+Noleto, [2026.12.17 05:01]
+Bom dia mais saque recebido com sucesso, obrigado timi, e obrigado ao meu gestor Teodoro 🫡🫡💪
+
+Noleto, [2026.12.17 07:12]
+Bom dia mais saque recebido com sucesso, obrigado timi, e obrigado ao meu Gestor Theodore 🫡🫡💪
+
+Leandro, [2026.12.17 07:13]
+Bom dia agentes, tenham um ótimo dia 🙌🏼
+
+Eduardo Cristovao, [2026.12.17 07:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/125c837c15e2c827f1c71f5faf95561fcd04f5f7131dc1a14ef67ed5855d7c6b.png)
+[Contexto 2](../../assets/originals/e73933a9851e76f75eb9053ee24398a5227fbd0a7929a6d0bdd25da25fef7f05.png)
+[Contexto 3](../../assets/originals/4755bb71056d8d9ecf34c1bea3b632281cfe3295957c50bfd8ee3d4260243fc2.png)
+[Contexto 4](../../assets/originals/87f82f49d81d1ae80cc1ff732886af921c6b64eeaed6b9fc6b2eb3541637b2de.png)
+[Contexto 5](../../assets/originals/1964cd7315042aa3e5b86b7648c3c7e793d234a60e1bde5f8e71ce0b60b359fc.png)
+[Contexto 6](../../assets/originals/ed6e7775cc4eca15475206c0591a9cbac813904c0f95e8217ff63ac8b236569c.png)
+[Contexto 7](../../assets/originals/cef67c6ed649e53a7273f9bb8acaf2807d58dd9def2cc0baaac41022f58cd8dc.png)
+[Contexto 8](../../assets/originals/a4bec070db53f01b500518f3dc5743b487e682ee530b3a0a3602b7323c6e5845.png)
+
