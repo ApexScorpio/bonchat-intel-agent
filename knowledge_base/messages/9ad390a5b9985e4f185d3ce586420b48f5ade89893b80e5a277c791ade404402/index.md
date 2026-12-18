@@ -901,3 +901,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3f0767b57725741cf8d0ebe8f23ce7b6fcff63873443ea864f4c39e4b62c8039.png)
 [Contexto 8](../../assets/originals/d00cd3d8d2ae1e66953fa3f2750e727152180730e01054639ee132ea2743cac3.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/c4309508181d80bb8479428bdabb37945cf5ac678a97ae64a2cd533944c707b1.png)
+
+```text
+katheleen, [2026.12.17 21:08]
+[ Foto ]
+
+Edgar, [2026.12.17 21:08]
+o gestor do grupo colocou este aviso de manha
+
+katheleen, [2026.12.17 21:08]
+primeiro saque concluído
+
+Luciana Monteiro, [2026.12.17 21:08]
+boa noite
+
+RRego, [2026.12.17 21:09]
+isto não é da empresa TIMI.
+qual quer um pode fazer esse panfleto.
+
+Cleo, [2026.12.17 21:09]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Fernandes, [2026.12.17 21:09]
+presente
+
+iris, [2026.12.17 21:09]
+Alô
+
+Paulo formiga, [2026.12.17 21:10]
+oi
+
+Eduardo, [2026.12.17 21:10]
+[ Foto ]
+
+Edgar, [2026.12.17 21:10]
+se for ver as MSG da manhã repara que foi o gestor que colocou o aviso,agora se foi a empresa ou não isso já não sei eu sou novo na Timi,estou nos grupos a tentar aprender com a informações e só enviam boa tarde,boa noite,bom dia e isso não ajuda quem quer aprender
+
+Quaresma Vaz, [2026.12.17 21:10]
+Olá a todos! Sou a Quaresma. 🎉
+
+Com o meu esforço e a colaboração dos meus colegas de equipa, consegui ajudar dois membros L1 a serem promovidos a Agentes de Nível 2, tendo também conseguido alcançar a posição de Agente de Nível 3 !
+
+Com esta promoção, recebi uma recompensa de 400 USDT e o salário dos agentes aumentou de 180 USDT para 360 USDT!
+
+Quero agradecer ao meu gerente Alexey pelo apoio. Esta conquista é não só o reconhecimento do meu esforço pessoal, mas também o resultado do crescimento de toda a equipa. 💪
+
+Espero que a minha experiência incentive mais parceiros a participarem ativamente na construção da equipa e a ajudarem outras pessoas a crescer. Com objetivos claros, ação e perseverança, todos podemos alcançar novas conquistas! 🚀
+
+Guilherme, [2026.12.17 21:12]
+boa noite
+
+deadsix227, [2026.12.17 21:12]
+[ Foto ]
+
+deadsix227, [2026.12.17 21:12]
+bom dia timo
+
+RRego, [2026.12.17 21:13]
+quando o diretor Jonathan ou qualquer gestor quiser que não haja saudações, eles próprios dizem.
+apenas bloqueiam o chat
+
+Cristorrone, [2026.12.17 21:14]
+boa noite
+
+Rayane, [2026.12.17 21:14]
+boa noite
+
+Edgar, [2026.12.17 21:14]
+vou le dizer novamente,foi o gestor que colocou esse aviso
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d00cd3d8d2ae1e66953fa3f2750e727152180730e01054639ee132ea2743cac3.png)
+[Contexto 2](../../assets/originals/b44a856a4fd77ccbc7b82416c73a9d47250708b687e6c1a605d1e619945d5f16.png)
+[Contexto 3](../../assets/originals/b6a7389a2150aecb72127ccb3428add4aca89394c2407cf39d2b1ea2fd5ee436.png)
+[Contexto 4](../../assets/originals/38d990927267b97c24f3cc35bdc51a51ac29ff2e176d4c208c207824fa56ad55.png)
+[Contexto 5](../../assets/originals/d27452a403e97baaa58447e1256e9599c4522772d5108d88431f7c2da2634049.png)
+[Contexto 6](../../assets/originals/836915e49ece36783d1424a4d6607b9c2baff16ef534e9ebdc9d3ddb4f3ecb89.png)
+[Contexto 7](../../assets/originals/5154e4287a067d0f88ea473af8ac653fb42152d3641659fa75659e5aacbcb10b.png)
+[Contexto 8](../../assets/originals/c4309508181d80bb8479428bdabb37945cf5ac678a97ae64a2cd533944c707b1.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/721d571a6376f5b967fca2d4ccaca630f01ea28e8d28aba7d404f12cf373a4b7.png)
+
+```text
+Edgar, [2026.12.17 21:05]
+[ Foto ]
+
+Nayra Andrade, [2026.12.17 21:05]
+Presente
+
+Teixeira, [2026.12.17 21:05]
+Presente
+
+Silva, [2026.12.17 21:06]
+presente
+
+RRego, [2026.12.17 21:06]
+Boa noite,a TIMI não proibiu ninguém de saudar nos grupos.
+isto não é informação  da empresa TIMI
+
+Cátia, [2026.12.17 21:06]
+presente
+
+Ana Pereira, [2026.12.17 21:06]
+Presente
+
+João, [2026.12.17 21:06]
+presente
+
+Adinilson Oliveira, [2026.12.17 21:06]
+presente
+
+David, [2026.12.17 21:06]
+Presente
+
+Nando, [2026.12.17 21:07]
+boa noite
+
+Junior, [2026.12.17 21:07]
+presente
+
+Correia2026, [2026.12.17 21:07]
+boa noite
+
+iara isidro, [2026.12.17 21:07]
+presente
+
+Brice Cunha, [2026.12.17 21:07]
+Boa noite a todos.
+
+RRego, [2026.12.17 21:07]
+boa noite a todos
+
+Feliciano, [2026.12.17 21:07]
+boa noite
+
+Sérgio Manuel, [2026.12.17 21:07]
+boa noite
+
+Douglas Godoi, [2026.12.17 21:07]
+Boa noite
+
+Edgar, [2026.12.17 21:07]
+[ Foto ]
+
+katheleen, [2026.12.17 21:08]
+[ Foto ]
+
+Edgar, [2026.12.17 21:08]
+o gestor do grupo colocou este aviso de manha
+
+katheleen, [2026.12.17 21:08]
+primeiro saque concluído
+
+Luciana Monteiro, [2026.12.17 21:08]
+boa noite
+
+RRego, [2026.12.17 21:09]
+isto não é da empresa TIMI.
+qual quer um pode fazer esse panfleto.
+
+Cleo, [2026.12.17 21:09]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Fernandes, [2026.12.17 21:09]
+presente
+
+iris, [2026.12.17 21:09]
+Alô
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6dba17022913910f95caadcf2481bd7275f5c1e4c6b275fb87aa08f83bf9933f.png)
+[Contexto 2](../../assets/originals/acb160baba830081be60b1dc18191742fca2d095fe2343a68d3929aaefd19e58.png)
+[Contexto 3](../../assets/originals/87328364b2ddb27017258d908af5260119f710fed13eb1a25603e09ff88047a7.png)
+[Contexto 4](../../assets/originals/dfca934f4e032e1606bbddc9cb8a364150fd4878cb2612ffe175cd173bf76963.png)
+[Contexto 5](../../assets/originals/06a3d033a4b6db905f7478cda1e59aec186559e1f34dc304c9fbf4f7474813cd.png)
+[Contexto 6](../../assets/originals/ed4b21863d8d58401875878ed09ac705454b0c17e099ce5fe97c58e09771c2b6.png)
+[Contexto 7](../../assets/originals/2b1c2fdc733290c710ea854fee198fe4bdff376300656ecb15817ac73a5f287b.png)
+[Contexto 8](../../assets/originals/721d571a6376f5b967fca2d4ccaca630f01ea28e8d28aba7d404f12cf373a4b7.png)
+
