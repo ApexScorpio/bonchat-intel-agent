@@ -6816,3 +6816,283 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/adbed81bfbbd4a18bae07a5aee7d11a4351000c35501493db06d2a3b03ca52ed.png)
 [Contexto 8](../../assets/originals/a0bc078f9f0971837a388062bd62021c66879a687db4f973fea43f8883140620.png)
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/c598d3c23baa95a816cf9806b9aa999ece1c49f6be9ba0e4525b4b4cb535a345.png)
+
+```text
+Rodrigo Carvalho, [2026.12.17 21:08]
+Formulário de Pedido de Reembolso de Despesas com Refeições de Grupo
+
+Nome do Requerente:
+Conta TIMI do Requerente:
+Data:
+Local:
+Número de Participantes no Jantar:
+Número de Novos Parceiros:
+Número de Pessoas a Aderir à Empresa:
+Objetivo do Jantar:
+Valor Estimado:
+
+Manuel Duarte, [2026.12.17 21:08]
+Aqui sim
+
+Marcia Souza, [2026.12.17 21:08]
+Boa noite
+
+Jacyra Sebastião, [2026.12.17 21:08]
+Está bem
+
+Inês, [2026.12.17 21:08]
+Epa ya
+
+Ferr.:, [2026.12.17 21:08]
+Formulário de Pedido de Reembolso de Despesas com Refeições de Grupo
+
+Nome do Requerente:
+Conta TIMI do Requerente:
+Data:
+Local:
+Número de Participantes no Jantar:
+Número de Novos Parceiros:
+Número de Pessoas a Aderir à Empresa:
+Objetivo do Jantar:
+Valor Estimado:
+
+Gustavo henrique, [2026.12.17 21:08]
+Eu sim
+
+Pedro Azevedo, [2026.12.17 21:08]
+nao
+
+Marco, [2026.12.17 21:08]
+já está organizado
+
+renato, [2026.12.17 21:08]
+Não tenho dúvidas
+
+Robenilza, [2026.12.17 21:08]
+Já temos um jantar organizado
+
+Cátia, [2026.12.17 21:08]
+aqui sim
+
+Daisy, [2026.12.17 21:08]
+Sim, já estamos a organizar
+
+Elena Marjineanu, [2026.12.17 21:08]
+não
+
+Ramos, [2026.12.17 21:08]
+a organizar
+
+Salomé, [2026.12.17 21:08]
+Sim sim.
+
+Ana Paula, [2026.12.17 21:08]
+eu nao
+
+Elly, [2026.12.17 21:08]
+ok
+
+Sónia Santos, [2026.12.17 21:08]
+vai ser no domingo.  almoço  em cas e família
+
+Gabriel, [2026.12.17 21:08]
+Organizado está.
+
+Paulo, [2026.12.17 21:08]
+Já está organizado
+
+Sara Santos, [2026.12.17 21:08]
+sim,Sr.Theodore
+
+Alexandra Salvador, [2026.12.17 21:08]
+Obrigado Theodore pelas dicas 😉😉
+
+Juliana, [2026.12.17 21:08]
+ja tenho 1 organizado
+
+Gicu, [2026.12.17 21:09]
+nÃO
+
+Martins, [2026.12.17 21:09]
+nao
+
+Junior Almeida, [2026.12.17 21:09]
+Não contar piada é difícil 🤣🤭
+
+Alessandro, [2026.12.17 21:09]
+SIM
+
+Ferr.:, [2026.12.17 21:09]
+Já estou com ele
+
+Bruno Ferreira, [2026.12.17 21:09]
+presente desculpe o atraso
+
+Olinda, [2026.12.17 21:09]
+sim está planeado para sábado
+
+Theodore, [2026.12.17 21:09]
+[ Foto ]
+
+Alis, [2026.12.17 21:09]
+já estamos a organizar
+
+Luísa Montenegro, [2026.12.17 21:09]
+sim
+
+Sílvia Diogo, [2026.12.17 21:09]
+a organizar
+
+Machado, [2026.12.17 21:09]
+boa noite a todos
+
+Gustavo, [2026.12.17 21:09]
+A minha mãe vai organizar
+
+Rosamila, [2026.12.17 21:09]
+já estamos a organizar o nosso
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/98701368af9dfd774d1d434daa7f75abe78ddff7951a5868776dfdc4727cb261.png)
+[Contexto 2](../../assets/originals/6cf8d07ed69c909ee115d186b13ddada40fa883ea56944cbefd0c0e37219e14b.png)
+[Contexto 3](../../assets/originals/41e0765cd7f1193f161c2b4956efb077a4690b0d12a1b04e2108c862c9f412b9.png)
+[Contexto 4](../../assets/originals/3645899511aeeb88769a5572e66b9a19335810fff5f6f6977e7662e87747d877.png)
+[Contexto 5](../../assets/originals/7283869d797d40399175dfb73abd0abd7515ff43406e3c02511c4c9bd38e1286.png)
+[Contexto 6](../../assets/originals/aad32126113fc6e8501e1fcd466ac99388c64a6d65ff119851aba66db94263ad.png)
+[Contexto 7](../../assets/originals/44420f08da25ec2fc19b5996dabedfd173a4c0aee75de29b683b7a59b2cab950.png)
+[Contexto 8](../../assets/originals/c598d3c23baa95a816cf9806b9aa999ece1c49f6be9ba0e4525b4b4cb535a345.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/5f314d8f26573e8df50496739080709a8121fcdcdab2d66789f3c533cd8d2f87.png)
+
+```text
+Rodrigo Carvalho, [2026.12.17 21:06]
+Reunir a equipe para muito se conhecer realmente e termos um convívio mais calmo e podermos ter um descontração entre amigos reais
+
+F.lopes, [2026.12.17 21:06]
+garfo no lado esquerdo faca na mão direita, não ferir algum membro com algum dos utensílios
+
+Elly, [2026.12.17 21:06]
+preencher o formulário, e não partir nada 😂
+
+kaue, [2026.12.17 21:06]
+Solicitar autorização 
+Tirar Fotos e vídeos 
+Envio reembolso
+
+Lucymar, [2026.12.17 21:06]
+preencher o formulário e avisar o número de pessoas
+
+seven, [2026.12.17 21:06]
+depois de fazer isso tudo é lavar as mãos
+
+V_Silva, [2026.12.17 21:06]
+Boa noite 
+Preencher o formulário, fotos e video e enviar ao gestor
+
+alan, [2026.12.17 21:06]
+primeiro preencher o formulário com alguma antecedência, depois no jantar, apresentar a TIMI e registar com fotos e vídeos. No final enviar para o gestor com a factura também]
+
+catarina, [2026.12.17 21:06]
+Preencher o formulário, tirar fotos e enviar ao gestor
+
+Tiago, [2026.12.17 21:06]
+😂😂
+
+Angela Sousa, [2026.12.17 21:06]
+Preencher o formulário
+
+Alex Souza Colombo, [2026.12.17 21:06]
+formulário
+
+Sara Santos, [2026.12.17 21:06]
+sim e preencher formulário
+
+cris, [2026.12.17 21:06]
+reunir e registrar
+
+Pedro, [2026.12.17 21:07]
+interação
+
+Sílvia Diogo, [2026.12.17 21:07]
+formulário, não machucar ninguém 😂
+tirar fotos e fazer vídeos
+
+nunes, [2026.12.17 21:07]
+Pois formulário
+
+Ilto, [2026.12.17 21:07]
+interagir como novos possíveis parceiros
+
+Silvia Marjineanu, [2026.12.17 21:07]
+[ Foto ]
+
+Theodore, [2026.12.17 21:07]
+Garfo na mão esquerda, faca na mão direita.
+Não agitar para um lado e para o outro.
+Não danificar os utensílios de mesa.
+Não contar piadas.
+
+Theodore, [2026.12.17 21:08]
+O fim de semana está quase a chegar. Deixem-me ver quantas pessoas organizaram jantares ou ajudaram membros da equipa a organizá-los. Se ainda houver alguma dúvida sobre os jantares, podem dizer-me.
+
+Rodrigo Carvalho, [2026.12.17 21:08]
+Formulário de Pedido de Reembolso de Despesas com Refeições de Grupo
+
+Nome do Requerente:
+Conta TIMI do Requerente:
+Data:
+Local:
+Número de Participantes no Jantar:
+Número de Novos Parceiros:
+Número de Pessoas a Aderir à Empresa:
+Objetivo do Jantar:
+Valor Estimado:
+
+Manuel Duarte, [2026.12.17 21:08]
+Aqui sim
+
+Marcia Souza, [2026.12.17 21:08]
+Boa noite
+
+Jacyra Sebastião, [2026.12.17 21:08]
+Está bem
+
+Inês, [2026.12.17 21:08]
+Epa ya
+
+Ferr.:, [2026.12.17 21:08]
+Formulário de Pedido de Reembolso de Despesas com Refeições de Grupo
+
+Nome do Requerente:
+Conta TIMI do Requerente:
+Data:
+Local:
+Número de Participantes no Jantar:
+Número de Novos Parceiros:
+Número de Pessoas a Aderir à Empresa:
+Objetivo do Jantar:
+Valor Estimado:
+
+Gustavo henrique, [2026.12.17 21:08]
+Eu sim
+
+Pedro Azevedo, [2026.12.17 21:08]
+nao
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c598d3c23baa95a816cf9806b9aa999ece1c49f6be9ba0e4525b4b4cb535a345.png)
+[Contexto 2](../../assets/originals/45b32501f342cf9ddde25ab33f6b2e879518cd3b069269c5ce82ac36dfbaba18.png)
+[Contexto 3](../../assets/originals/18da61e58e04f18617e65d94c195b0be43da7682d3f4354e956d409b5f8d61bc.png)
+[Contexto 4](../../assets/originals/51a726fdc96b770ce3f1025543b2666c83e79ec70ee5f4028f8c3c47a6d9712d.png)
+[Contexto 5](../../assets/originals/6a56367d7e7865bf31cfff3de5e4f11147447a4f11d38816636fda1d26c89d96.png)
+[Contexto 6](../../assets/originals/404e282f53b97f398773428f5ef5e43069b75692fafeddcf590d3989acbe4ed5.png)
+[Contexto 7](../../assets/originals/62836ace59dfd2c4bf52a4d2ca687a051b5deb525c1699040c051ec123a9cef9.png)
+[Contexto 8](../../assets/originals/5f314d8f26573e8df50496739080709a8121fcdcdab2d66789f3c533cd8d2f87.png)
+
