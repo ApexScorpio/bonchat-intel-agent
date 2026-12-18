@@ -210,3 +210,194 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/7b0df97eac401ec868c03c81ba9b6c4e3bce3979b9b8dcf5ee51886704634621.png)
 [Contexto 2](../../assets/originals/604c3cb3cd38536787bfdec0b11561c290ca5a1067b4456b1f7a874ab38a8a6f.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/3b6e1985bc5fbd9e9bb8906647e22f962c55d4313416925ea0a0b57817a72df2.png)
+
+```text
+Celeste, [2026.12.18 10:49]
+Sou a Celeste e hoje recrutei com sucesso 1 novo membro para a equipa,
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de utilização do equipamento T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Alice, [2026.12.18 10:49]
+[ Foto ]
+
+Alice, [2026.12.18 10:50]
+Olá a todos, sou a Alice. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+bruno silva, [2026.12.18 10:53]
+Sem bom dia
+
+onesimo maia, [2026.12.18 10:54]
+obrigado Theodore e o meu gestor
+
+rosa, [2026.12.18 10:55]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/604c3cb3cd38536787bfdec0b11561c290ca5a1067b4456b1f7a874ab38a8a6f.png)
+[Contexto 2](../../assets/originals/3b6e1985bc5fbd9e9bb8906647e22f962c55d4313416925ea0a0b57817a72df2.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/f125f17df05bc74f552a75a4444ae77d96cd636ef9713aceb6da72839268d94f.png)
+
+```text
+Celeste, [2026.12.18 10:49]
+[ Foto ]
+
+Celeste, [2026.12.18 10:49]
+Sou a Celeste e hoje recrutei com sucesso 1 novo membro para a equipa,
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de utilização do equipamento T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Alice, [2026.12.18 10:49]
+[ Foto ]
+
+Alice, [2026.12.18 10:50]
+Olá a todos, sou a Alice. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+bruno silva, [2026.12.18 10:53]
+Sem bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b6e1985bc5fbd9e9bb8906647e22f962c55d4313416925ea0a0b57817a72df2.png)
+[Contexto 2](../../assets/originals/f125f17df05bc74f552a75a4444ae77d96cd636ef9713aceb6da72839268d94f.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/a2cbd32645532a79936baffc7052ffa00f7bc25e2974b760e4fab4e204d49a15.png)
+
+```text
+Celeste, [2026.12.18 10:49]
+[ Foto ]
+
+Celeste, [2026.12.18 10:49]
+Sou a Celeste e hoje recrutei com sucesso 1 novo membro para a equipa,
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de utilização do equipamento T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Alice, [2026.12.18 10:49]
+[ Foto ]
+
+Alice, [2026.12.18 10:50]
+Olá a todos, sou a Alice. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f125f17df05bc74f552a75a4444ae77d96cd636ef9713aceb6da72839268d94f.png)
+[Contexto 2](../../assets/originals/a2cbd32645532a79936baffc7052ffa00f7bc25e2974b760e4fab4e204d49a15.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/1e3c74fef0cbc123ee5e1d56ff6dbcfe5d9d7de2cd7e8c4d1ad727a82645e477.png)
+
+```text
+Celeste, [2026.12.18 10:49]
+[ Foto ]
+
+Celeste, [2026.12.18 10:49]
+Sou a Celeste e hoje recrutei com sucesso 1 novo membro para a equipa,
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de utilização do equipamento T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Alice, [2026.12.18 10:49]
+[ Foto ]
+
+Alice, [2026.12.18 10:50]
+Olá a todos, sou a Alice. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2cbd32645532a79936baffc7052ffa00f7bc25e2974b760e4fab4e204d49a15.png)
+[Contexto 2](../../assets/originals/1e3c74fef0cbc123ee5e1d56ff6dbcfe5d9d7de2cd7e8c4d1ad727a82645e477.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/f039874d93a81beda543c08da8353272cfe98abdf65f170bcdf9f623a6ce325e.png)
+
+```text
+Alice, [2026.12.18 10:47]
+[ Foto ]
+
+Celeste, [2026.12.18 10:49]
+[ Foto ]
+
+Celeste, [2026.12.18 10:49]
+Sou a Celeste e hoje recrutei com sucesso 1 novo membro para a equipa,
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de utilização do equipamento T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Alice, [2026.12.18 10:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e3c74fef0cbc123ee5e1d56ff6dbcfe5d9d7de2cd7e8c4d1ad727a82645e477.png)
+[Contexto 2](../../assets/originals/f039874d93a81beda543c08da8353272cfe98abdf65f170bcdf9f623a6ce325e.png)
+
