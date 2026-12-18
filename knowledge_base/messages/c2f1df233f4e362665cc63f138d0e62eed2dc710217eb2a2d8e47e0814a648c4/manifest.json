@@ -8,26 +8,34 @@
   "coverage_policy": "exact_calendar_day_v1",
   "purpose": null,
   "scope_id": null,
-  "read_complete": false,
-  "traversal_complete": false,
-  "full_calendar_day_complete": false,
+  "read_complete": true,
+  "traversal_complete": true,
+  "full_calendar_day_complete": true,
   "captured_at": "2026-12-18T00:11:32.320561",
   "coverage": {
-    "complete": false,
-    "reason": "leitura por lotes em curso",
+    "complete": true,
+    "reason": "dia completo; fronteira confirmada por copia nativa em lote",
     "hashes": [],
     "native_dates": [
       "2026-12-16",
       "2026-12-17"
     ],
-    "continuity_confirmed_pairs": 14,
+    "continuity_confirmed_pairs": 16,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1"
+    "acquisition_mode": "native_selection_batch_v1",
+    "daily_boundary": {
+      "target_date": "2026-12-17",
+      "boundary_date": "2026-12-16",
+      "boundary_time": "21:23",
+      "boundary_author": "Theodore",
+      "raw_sha256": "bbd35f2367c1cbb15ce129192ec2e23ea26cbb51488b7d53f81953fafe3559a8",
+      "source": "bonchat_native_copy"
+    }
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
-  "complete": false,
-  "native_message_copy_complete": false,
+  "complete": true,
+  "native_message_copy_complete": true,
   "blocks": [
     {
       "block_id": "b32982ec20b218c86d5a30980d3677b0c702efe3666af1358163ca80e40fae3a",
@@ -166,7 +174,7 @@
   "incomplete_native_frames": [],
   "copy_confirmations": [],
   "native_errors": [],
-  "normal_message_copy_complete": false,
+  "normal_message_copy_complete": true,
   "complete_with_asset_exceptions": false,
   "inherited_verified_prefix": {
     "scan_key": "ad7917f94182f248c797fabd95a19c37bac2801630021512aab64f9b355017f0",
