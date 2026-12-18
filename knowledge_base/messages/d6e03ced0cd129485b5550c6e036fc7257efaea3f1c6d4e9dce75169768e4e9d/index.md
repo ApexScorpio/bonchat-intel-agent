@@ -2353,3 +2353,280 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3afcda6f9f3e29e3fd7af2c2381d2a7340f55dada3d6ac41b10a8e5879a007bc.png)
 [Contexto 8](../../assets/originals/71e70b7d448432636fe428f356de8e2d2e57384006d65c519c913f04d3effc29.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/c6cfe630b0e5ca50f6666f56249d386a404c290af7765217e30fbfbb2aaad1de.png)
+
+```text
+Luciana Monteiro, [2026.12.17 21:32]
+sim
+
+kawã, [2026.12.17 21:32]
+sim
+
+bi, [2026.12.17 21:32]
+Sim
+
+Adaisa, [2026.12.17 21:32]
+certo
+
+Jacyra Sebastião, [2026.12.17 21:32]
+Achei fofinho 🥰 essa resposta 
+Concordo 👍
+
+Cristina, [2026.12.17 21:32]
+sim
+
+cintia cortes, [2026.12.17 21:32]
+Sim verdade
+
+Filipe, [2026.12.17 21:32]
+sim
+
+Sílvia Diogo, [2026.12.17 21:32]
+verdade
+
+Da Silva, [2026.12.17 21:32]
+sim
+
+Ferr.:, [2026.12.17 21:32]
+Sim
+
+Minda, [2026.12.17 21:32]
+sim
+
+Hugo, [2026.12.17 21:32]
+sim
+
+Guilherme, [2026.12.17 21:32]
+ss
+
+Gilberto, [2026.12.17 21:32]
+Sim com certuaize
+
+Laura, [2026.12.17 21:32]
+sim
+
+Theodore, [2026.12.17 21:32]
+Também tenho muitos hobbies. Gosto de desportos intensos e emocionantes.
+
+Elisângela Gonçalves, [2026.12.17 21:32]
+sim
+
+Nuno, [2026.12.17 21:32]
+sim
+
+Michele, [2026.12.17 21:32]
+sim
+
+Ediney007, [2026.12.17 21:32]
+sim
+
+Alberto, [2026.12.17 21:32]
+certeza
+
+Maria, [2026.12.17 21:32]
+sim
+
+Liliana, [2026.12.17 21:32]
+sim
+
+Alexandre Souza - Brasil, [2026.12.17 21:32]
+sim
+
+Ivanete, [2026.12.17 21:32]
+sim
+
+Denis Cabral, [2026.12.17 21:32]
+eu só comecei acreditar depois de vpnhecer a TIMI 🤩 😇
+
+Ferr.:, [2026.12.17 21:32]
+Sim
+
+Soledade, [2026.12.17 21:32]
+Sim
+
+Solange, [2026.12.17 21:32]
+Com certeza !!!!
+
+Zânia, [2026.12.17 21:32]
+sim
+
+Fernando, [2026.12.17 21:32]
+Não tem nada caro, o Real é que não vale nada.
+
+Paulo Ramalho, [2026.12.17 21:32]
+sim
+
+lopes, [2026.12.17 21:32]
+Sim
+
+Luiz, [2026.12.17 21:32]
+sim
+
+Andrea Bispo, [2026.12.17 21:32]
+Sim.  Obrigado.
+
+Tiago, [2026.12.17 21:32]
+@Theodore sim consegui tão sonhada liberdade financeira
+
+Tania Martins, [2026.12.17 21:32]
+o que fazes Theodore de desporto?
+
+Rodrigo Carvalho, [2026.12.17 21:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/33f166dba324b61985905f62459f0200fc4d0a1d065b10cca7c5a31ef2180f6d.png)
+[Contexto 2](../../assets/originals/9be72e61eda1834df287287c9727192896c8202073fd17255a9074dd7ffd5507.png)
+[Contexto 3](../../assets/originals/40c09ee75f96ba8ed18e41ecb2c73d8626a5d5e1b48a2d98a6449dffb8d65aa5.png)
+[Contexto 4](../../assets/originals/de895973ff917601f0f0d3f193bebd4cc6a84b8149064d4eb33ba409b2914ea8.png)
+[Contexto 5](../../assets/originals/961b90fdfad7d9cfcba6fca031ce71d24f7dbabbfd7937f1d8137568c722deec.png)
+[Contexto 6](../../assets/originals/2201d0de1d520b83ecf3f9319dc4f7205bb9a8bb4f64bf30ef32675a4166d26d.png)
+[Contexto 7](../../assets/originals/df6db0cbc85e7c11053c774e1e56e4665952154dcd540473305ca49b288a857b.png)
+[Contexto 8](../../assets/originals/c6cfe630b0e5ca50f6666f56249d386a404c290af7765217e30fbfbb2aaad1de.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/675f5105adacd048a96a793d853e72975fc3ecb79c06e68f6f814743f3009726.png)
+
+```text
+Suely Domingues, [2026.12.17 21:31]
+sim
+
+Marta Domingos, [2026.12.17 21:31]
+sim
+
+jhordan, [2026.12.17 21:31]
+Sim
+
+Rutinha, [2026.12.17 21:31]
+sim
+
+YARA VARELA, [2026.12.17 21:31]
+sim
+
+Freitas, [2026.12.17 21:31]
+s
+
+Alexandra Salvador, [2026.12.17 21:31]
+concordo plenamente
+
+alan, [2026.12.17 21:31]
+sim
+
+Irailde, [2026.12.17 21:31]
+sim
+
+Tania Martins, [2026.12.17 21:31]
+sim
+
+Marlon Domingues, [2026.12.17 21:31]
+sim
+
+Alicia, [2026.12.17 21:31]
+Claro
+
+santos, [2026.12.17 21:31]
+sim
+
+sandra, [2026.12.17 21:31]
+Sim
+
+Rick, [2026.12.17 21:32]
+sim
+
+Luísa Montenegro, [2026.12.17 21:32]
+sim
+
+Tiago, [2026.12.17 21:32]
+Sim
+
+michele, [2026.12.17 21:32]
+sim
+
+cris, [2026.12.17 21:32]
+queria reconhecer meu diploma de mestre em educação no Brasil
+
+Juvenil, [2026.12.17 21:32]
+sim
+
+Suely Domingues, [2026.12.17 21:32]
+com certeza
+
+Albertino Costa, [2026.12.17 21:32]
+sim
+
+Cleitin, [2026.12.17 21:32]
+sim
+
+Dulce, [2026.12.17 21:32]
+Sempre
+
+Ricardo, [2026.12.17 21:32]
+Sim
+
+Alessandro, [2026.12.17 21:32]
+sim
+
+Natalya 🌺, [2026.12.17 21:32]
+sim
+
+Alis, [2026.12.17 21:32]
+queremos vir melhor
+
+Samuel, [2026.12.17 21:32]
+sim
+
+kaue, [2026.12.17 21:32]
+Sim
+
+Marcos, [2026.12.17 21:32]
+sim
+
+Amaral, [2026.12.17 21:32]
+Pois
+
+Welington, [2026.12.17 21:32]
+sim
+
+Luciana Monteiro, [2026.12.17 21:32]
+sim
+
+kawã, [2026.12.17 21:32]
+sim
+
+bi, [2026.12.17 21:32]
+Sim
+
+Adaisa, [2026.12.17 21:32]
+certo
+
+Jacyra Sebastião, [2026.12.17 21:32]
+Achei fofinho 🥰 essa resposta 
+Concordo 👍
+
+Cristina, [2026.12.17 21:32]
+sim
+
+cintia cortes, [2026.12.17 21:32]
+Sim verdade
+
+Filipe, [2026.12.17 21:32]
+sim
+
+Sílvia Diogo, [2026.12.17 21:32]
+verdade
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eda629a8c48e01851be16103c9dbc22d4552414f920a1b7df04fbef91692eb01.png)
+[Contexto 2](../../assets/originals/67e5761aff7cc2b67e88e0290b038d0662437a398a59dce2b14c95c9869dfa24.png)
+[Contexto 3](../../assets/originals/6541cf5953931ee013b6358eece1ddf32a774c28d79d9f91a63ebedbb1474480.png)
+[Contexto 4](../../assets/originals/5edcbf590a656452e28c2cf4d5b3cd50e81bffd98c665a590f2db02cdf58d191.png)
+[Contexto 5](../../assets/originals/cccea838e72e1ecfc67943e67febbc540e179973db89feb4e74574342b0d33f4.png)
+[Contexto 6](../../assets/originals/cffa92da9c3fc04fe1deb6b4e6a7b3eb0658ee2418a119a08103bd9b132cc5aa.png)
+[Contexto 7](../../assets/originals/b983cb04f78ae61778a32a1bfc5a0e308488dea3813404512795f5d8b3119cd3.png)
+[Contexto 8](../../assets/originals/675f5105adacd048a96a793d853e72975fc3ecb79c06e68f6f814743f3009726.png)
+
