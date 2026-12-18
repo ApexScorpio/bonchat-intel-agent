@@ -1426,3 +1426,209 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5861e03b62128aed28d42f045158d7c0f9646b7929034b2b543729b9d33236be.png)
 [Contexto 8](../../assets/originals/cc3970226ae296ea972eab71636732d52666781a2e16dc1f28029f677c7556df.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/4a007914bd6f75685d23e439034ae3918a992bd9989f670314912099c1bc0929.png)
+
+```text
+iris, [2026.12.17 20:51]
+[ Foto ]
+
+Luis, [2026.12.17 20:51]
+Olá a todos! Sou a Luis.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior SS Elite!
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 872.5 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Edgar, [2026.12.17 20:51]
+[ Foto ]
+
+Jorgedias, [2026.12.17 20:52]
+boa noite
+
+Marquinhos95, [2026.12.17 20:52]
+Se postar os avisos em inglês,talvez o pessoal entenda melhor
+
+Rosélia, [2026.12.17 20:52]
+[ Foto ]
+
+Yolanda, [2026.12.17 20:52]
+este e o maior problema do grupo 
+chegar a casa entrar no bon chat e ter imensas mensagens a bloquear o telemóvel eu vou ver bom dia boa tarde boa noite
+
+Yolanda, [2026.12.17 20:52]
+sem graça
+
+Marquinhos95, [2026.12.17 20:53]
+Em Português não entendem
+
+Silvestre Bettencourt Huerta, [2026.12.17 20:53]
+A imagem já diz que é proibido dizer boa noite e você ainda está mandando um boa noite
+
+Tkapa, [2026.12.17 20:53]
+[ Vídeo ]
+
+Edgar, [2026.12.17 20:53]
+sem graça mesmo.eu sou novo e estou a tentar aprender com as informações sendo assim não ajudam
+
+Tkapa, [2026.12.17 20:53]
+[ Vídeo ]
+
+Tkapa, [2026.12.17 20:53]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc3970226ae296ea972eab71636732d52666781a2e16dc1f28029f677c7556df.png)
+[Contexto 2](../../assets/originals/c0744c580a37d6961da58823762bb3aea77bb0343777db7b30c4a2b57420cdf2.png)
+[Contexto 3](../../assets/originals/4edfef77fed2c6c5287e703ed1e0ea5151b346383d212342fbe9a836003693a6.png)
+[Contexto 4](../../assets/originals/35179b2b4c57bda6ebc81e64def612bec5eb1f540727b873ad8511af523628b9.png)
+[Contexto 5](../../assets/originals/b075b77bdcc3d93a169db2a7897629b713d4bc0b52a3d8ed05d3595ed44b9422.png)
+[Contexto 6](../../assets/originals/3fc786826bfc6fedac22fce2aedfd38674932626e1742a5399ea66cecc9f716c.png)
+[Contexto 7](../../assets/originals/43233893aa5b0958c9a4ff2e2d7a755c847876f40b1d4493da528d286e4a9769.png)
+[Contexto 8](../../assets/originals/4a007914bd6f75685d23e439034ae3918a992bd9989f670314912099c1bc0929.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/273ce15720064a65980b30c01ad94096a0a089dc0d733715f8184a285f49f8d3.png)
+
+```text
+Edgar, [2026.12.17 20:46]
+[ Foto ]
+
+Sara Santos, [2026.12.17 20:49]
+boa noite a todos
+
+wesley, [2026.12.17 20:49]
+Apoiamos o gestorAlexey para conquistar o prémio de Melhor Gestor do Ano
+
+Cristiano, [2026.12.17 20:49]
+boa noite
+
+Edgar, [2026.12.17 20:49]
+[ Foto ]
+
+Edgar, [2026.12.17 20:49]
+[ Foto ]
+
+Cristiano, [2026.12.17 20:50]
+alguém sabe qual e o código da tarde por favor
+
+Edgar, [2026.12.17 20:50]
+eu sou novo e ando a ver informaçoes e custa muito porque so tem  boa noite,bom dia.boa tarde assim e dificil para quem quer aprender
+
+Rosélia, [2026.12.17 20:50]
+Por favor leiam os avisos ao entrar no grupo
+
+Jorgedias, [2026.12.17 20:51]
+boa noite
+
+Edgar, [2026.12.17 20:51]
+ja pedi varias vezes e nao adiante
+
+iris, [2026.12.17 20:51]
+[ Foto ]
+
+Luis, [2026.12.17 20:51]
+Olá a todos! Sou a Luis.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior SS Elite!
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 872.5 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Edgar, [2026.12.17 20:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a007914bd6f75685d23e439034ae3918a992bd9989f670314912099c1bc0929.png)
+[Contexto 2](../../assets/originals/5f44cd41181b2110d40705c3833b24bce1f57f4dd957534442bf55629ba27f9e.png)
+[Contexto 3](../../assets/originals/6abcb1674d36847649d1469445f2b96389b04f5a117cedff71d33845107f07ee.png)
+[Contexto 4](../../assets/originals/e9e0e62302c429aad1dd62230a0b7d645a7fd947790b97ed3d2b928d5d7f3c4a.png)
+[Contexto 5](../../assets/originals/961bdfe7fd56bd0153ae957c2d4020d339df6130a58b796eb1a1d888849ca485.png)
+[Contexto 6](../../assets/originals/5558924ce71393739565b78ff239edb358226306a90e13c5fe7ec67ccf977516.png)
+[Contexto 7](../../assets/originals/eb2616a0adaef195d2d9c740937963fdce66d32e9aaeaa60a82eb0b97129f20b.png)
+[Contexto 8](../../assets/originals/273ce15720064a65980b30c01ad94096a0a089dc0d733715f8184a285f49f8d3.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/d4144957c439f917df353edfc24579e15e38e68f09522af979ed3d7e12de3f5c.png)
+
+```text
+Silvestre Bettencourt Huerta, [2026.12.17 20:42]
+👏🏻👏🏻
+
+Suzana Alcantara, [2026.12.17 20:42]
+[ Vídeo ]
+
+Ciso, [2026.12.17 20:42]
+boa noite
+
+Edgar, [2026.12.17 20:42]
+[ Foto ]
+
+Edgar, [2026.12.17 20:43]
+leia os avisos pf
+
+Edgar, [2026.12.17 20:44]
+eu sou novo e ando a ver informaçoes e custa muito porque so tem  boa noite,bom dia.boa tarde assim e dificil para quem quer aprender
+
+mazoni, [2026.12.17 20:45]
+Acreditamos que uma boa liderança se constrói com dedicação, compromisso, transparência e respeito por toda a equipa. Por isso, estamos juntos nesta torcida para que James Vick alcance o reconhecimento de Melhor Gestor do Ano.
+Mais do que um prémio, esta é uma oportunidade de valorizar o trabalho, fortalecer a união e mostrar que, quando caminhamos na mesma direção, todos fazemos parte das conquistas.
+Estamos juntos, confiantes e motivados! O sucesso de um é motivo de orgulho para toda a equipa! 🤝🚀
+
+Raul Carvalho, [2026.12.17 20:45]
+Já estamos acostumados se você tiver alguma dúvida pode perguntar que nós vamos ajudar você a resolver
+
+mazoni, [2026.12.17 20:46]
+👍
+
+Edgar, [2026.12.17 20:46]
+eu sei,mas se os grupos sao para se colocar infomacoes nao e +reciso estar sempre a chatear com perguntas,os membros e que teem de entender os avidos dos gestores
+
+Angela, [2026.12.17 20:46]
+boa noite !
+
+Cristina, [2026.12.17 20:46]
+[ Foto ]
+
+Edgar, [2026.12.17 20:46]
+[ Foto ]
+
+Sara Santos, [2026.12.17 20:49]
+boa noite a todos
+
+wesley, [2026.12.17 20:49]
+Apoiamos o gestorAlexey para conquistar o prémio de Melhor Gestor do Ano
+
+Cristiano, [2026.12.17 20:49]
+boa noite
+
+Edgar, [2026.12.17 20:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/273ce15720064a65980b30c01ad94096a0a089dc0d733715f8184a285f49f8d3.png)
+[Contexto 2](../../assets/originals/93c7961862160af1216bea0632c15b1b7d2417de4e422b5fde3183dcb5ea6251.png)
+[Contexto 3](../../assets/originals/2c7268ca5d03b0e7e3ce4b96c4ce6bddd65530374ee5d9827f3b19093521733e.png)
+[Contexto 4](../../assets/originals/d503f595f88091c3a2cdfd334a4fffa16491ad6785297b57c4cb61399f4fc903.png)
+[Contexto 5](../../assets/originals/230a493e369435695888e1ce83d2ab53538f731055924bbe0915ecca801ed725.png)
+[Contexto 6](../../assets/originals/c8e3e284449a1b1f3dcc8e60683450036823fdc740f7dd03d9da8295f658355c.png)
+[Contexto 7](../../assets/originals/cae08f81e7588fc045ffd262713ee05eab90017bb17129d68c91b80ab203e1e6.png)
+[Contexto 8](../../assets/originals/d4144957c439f917df353edfc24579e15e38e68f09522af979ed3d7e12de3f5c.png)
+
