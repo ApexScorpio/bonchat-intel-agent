@@ -3105,3 +3105,254 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/12f7862889b1f4847526720b03bf27f1839135b5aa9287a0d045cdff3cfc8bf4.png)
 [Contexto 8](../../assets/originals/43497edd9e2fd0ce725d2b55dcb276ef811606e24c47ca844e681357f7332daf.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/04ea6057e911e7f89f7c9ae7ed08024cbd68a26854b4cd560064fa782ac00e00.png)
+
+```text
+Ilto, [2026.12.17 21:28]
+depende do que procuras
+
+Alessandro, [2026.12.17 21:28]
+quero um pão de queijo com café
+
+Anibal, [2026.12.17 21:28]
+aqui lisboa 2300 mil
+
+Junior Almeida, [2026.12.17 21:28]
+Aqui com 300 mil reais ou 60 mil dólares
+
+Marco, [2026.12.17 21:28]
+Aqui em Cascais só 500 000 € para cima
+
+abel orlando, [2026.12.17 21:28]
+300.000€
+
+Theodore, [2026.12.17 21:28]
+A minha equipa é toda de beldades. Todos não sabem?
+
+Marlon Domingues, [2026.12.17 21:28]
+quero dinheiro para viajar
+
+renato, [2026.12.17 21:28]
+Sim
+
+Ferr.:, [2026.12.17 21:28]
+Kkkkk
+
+Jhonatan, [2026.12.17 21:28]
+casa já tenho quero é 300 mil na conta
+
+Paulo, [2026.12.17 21:28]
+400.000 dólares dá para comprar casa
+
+Alexandra Salvador, [2026.12.17 21:28]
+40000 tanto 😬😬😬
+
+Cristiano, [2026.12.17 21:28]
+com esse dinheiro todo namoradas e o que não falta lol
+
+luiza, [2026.12.17 21:28]
+preciso urgente de uma casa
+
+Da Silva, [2026.12.17 21:28]
+eu
+
+Suely Domingues, [2026.12.17 21:28]
+casa aqui em Uberlândia é 450,00000
+
+Ferr.:, [2026.12.17 21:28]
+Show
+
+cabeça, [2026.12.17 21:28]
+eu quero para um tratamento
+
+Gustavo Gomes, [2026.12.17 21:28]
+nem todos kkkkk
+
+Nuno Soares, [2026.12.17 21:28]
+sim
+
+Theodore, [2026.12.17 21:28]
+São todos carecas e beldades. Todos já viram "A Bela e o Monstro"?
+
+Priscila, [2026.12.17 21:28]
+Aqui no Brasil é milhões, e geminada ainda kkk
+
+Bruno, [2026.12.17 21:28]
+yes
+
+Daisy, [2026.12.17 21:28]
+Sim, sabemos
+
+barata, [2026.12.17 21:28]
+Eu
+
+Da Silva, [2026.12.17 21:28]
+[ Foto ]
+
+Antonio, [2026.12.17 21:28]
+Sim
+
+nunes, [2026.12.17 21:28]
+Teodoro é muito chato estar de aluguer
+
+Tania Martins, [2026.12.17 21:28]
+🤣🤣🤣🤣🤣
+
+roxana montes, [2026.12.17 21:28]
+Sim
+
+Rutinha, [2026.12.17 21:28]
+No Brasil aonde moro uma casa boa 400.000
+
+Sara Santos, [2026.12.17 21:28]
+simmm
+
+Sílvia Diogo, [2026.12.17 21:28]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/43497edd9e2fd0ce725d2b55dcb276ef811606e24c47ca844e681357f7332daf.png)
+[Contexto 2](../../assets/originals/faa836af00bd8bd848c71679b079aaa17dc2b32de74ce9faa0ee086e6404133d.png)
+[Contexto 3](../../assets/originals/b96ed23c871c6bb55f3ddb8d091d4cc8da0dbe32bc188044a2f0e5d4f26b0fb3.png)
+[Contexto 4](../../assets/originals/2b050e0dac53aee645ec953768f3572dc53c26a6474b344891c2c14bef4452df.png)
+[Contexto 5](../../assets/originals/ee4055ef37a210ce8a09e74582f53535cce0f344c76d5dc9fa546a0eadec537f.png)
+[Contexto 6](../../assets/originals/e86a1603a5efcc020c644ec0fbd16c3c70c6ccc007e19f1de3dc269a4e84acbf.png)
+[Contexto 7](../../assets/originals/6bca92acb88b4c9bbf29b7bba09e96d54fa8ecd00e030627c3c1b4acba2ba351.png)
+[Contexto 8](../../assets/originals/04ea6057e911e7f89f7c9ae7ed08024cbd68a26854b4cd560064fa782ac00e00.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/381716842bca47808db66c1a51461fb7bf1b387eb01d79dac5ff74f830c6bd3c.png)
+
+```text
+Laura, [2026.12.17 21:27]
+😂😂😂😂
+
+cabeça, [2026.12.17 21:27]
+eu preciso para um tratamento
+
+Gustavo Gomes, [2026.12.17 21:27]
+300.000
+
+Ilto, [2026.12.17 21:27]
+250 mil euros
+
+Tania Martins, [2026.12.17 21:27]
+🤣🤣🤣🤣
+
+Arsénia Brandão, [2026.12.17 21:27]
+200.000€
+
+Anibal, [2026.12.17 21:27]
+Quanto custa comprar uma casa?
+
+Michele, [2026.12.17 21:27]
+😂😂
+
+Theodore, [2026.12.17 21:27]
+Isto é demasiado difícil.
+
+Jorgedias, [2026.12.17 21:27]
+crescer na Timi e ganhando uma casa😉 ou então pelo menos 10 mil usdts por mês
+
+Ferr.:, [2026.12.17 21:27]
+580 mil
+
+Michele, [2026.12.17 21:27]
+😂
+
+Marco, [2026.12.17 21:27]
+depende da zona de Portugal
+
+maria quintinhas, [2026.12.17 21:27]
+uma casa em Portimão  e muito dinheiro
+
+seven, [2026.12.17 21:27]
+peçam saúde. as coisas materiais conquista se
+
+Angela Sousa, [2026.12.17 21:27]
+Na minha região 300 mil
+
+santos, [2026.12.17 21:27]
+300mil
+
+Rosamila, [2026.12.17 21:27]
+só?
+
+Cido, [2026.12.17 21:27]
+350€
+
+MORETTO, [2026.12.17 21:27]
+😂😂😂
+
+Tiago, [2026.12.17 21:27]
+todos temos um objetivo
+
+cintia cortes, [2026.12.17 21:27]
+Aqui em Portugal no mínimo 280 mil
+
+Alexandre Souza - Brasil, [2026.12.17 21:27]
+barato
+
+Juvenil, [2026.12.17 21:27]
+casa aqui em Uberlândia 40000 mil dá pra comprar
+
+JSoares, [2026.12.17 21:27]
+400 mil
+
+Daisy, [2026.12.17 21:27]
+😂😂
+
+Ediney007, [2026.12.17 21:27]
+isso mesmo
+
+Marcia, [2026.12.17 21:28]
+300mil euros
+
+Ilto, [2026.12.17 21:28]
+depende do que procuras
+
+Alessandro, [2026.12.17 21:28]
+quero um pão de queijo com café
+
+Anibal, [2026.12.17 21:28]
+aqui lisboa 2300 mil
+
+Junior Almeida, [2026.12.17 21:28]
+Aqui com 300 mil reais ou 60 mil dólares
+
+Marco, [2026.12.17 21:28]
+Aqui em Cascais só 500 000 € para cima
+
+abel orlando, [2026.12.17 21:28]
+300.000€
+
+Theodore, [2026.12.17 21:28]
+A minha equipa é toda de beldades. Todos não sabem?
+
+Marlon Domingues, [2026.12.17 21:28]
+quero dinheiro para viajar
+
+renato, [2026.12.17 21:28]
+Sim
+
+Ferr.:, [2026.12.17 21:28]
+Kkkkk
+
+Jhonatan, [2026.12.17 21:28]
+casa já tenho quero é 300 mil na conta
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b6b7d2c28d185488d3d7c15b434d6672537e61876c44c14db842b8c7557d673.png)
+[Contexto 2](../../assets/originals/b478ebbd15f9d92cb81f0c76115a33f6ecdfa849d45c1a509919b103febb1a6c.png)
+[Contexto 3](../../assets/originals/4a53947792e5e3289254ec0bff1fec5da60d1119e5fe9f41277170823165b584.png)
+[Contexto 4](../../assets/originals/6aeb6857dc9ff0109eedeab415ee14435903ca5d96d99139fcd9a9e43606652a.png)
+[Contexto 5](../../assets/originals/c5196fea5ce298e2446f9aad93d51bfb3cd7d927124eec002c469ed5b1bee95b.png)
+[Contexto 6](../../assets/originals/fc9a593afa6a0b4f808dc491adf5bf474d69179cf972d4e58e911c66abe26c95.png)
+[Contexto 7](../../assets/originals/fa3425fe6d34764de59362cf553899aaea9964d05b3abd2ae7510b258ead7af1.png)
+[Contexto 8](../../assets/originals/381716842bca47808db66c1a51461fb7bf1b387eb01d79dac5ff74f830c6bd3c.png)
+
