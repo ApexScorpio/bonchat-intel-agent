@@ -574,3 +574,172 @@ Capturas adicionais deste lote:
 [Contexto 6](../../assets/originals/b07e6940a3de4f8eec0779e2bb0c5bff978aa315fc0b845958a80ae23fb8295b.png)
 [Contexto 7](../../assets/originals/3e24656b6567845968ee5123c6aeb8637b3174a88d64fc3b0e43fa454b5980c2.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/8a72b48468c2342a5c3f2d914901542ad3f837269a0130d991ece0a6c231d0e3.png)
+
+```text
+Costa, [2026.12.17 21:25]
+Olá a todos! Sou a Ibrain.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 855 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Costa, [2026.12.17 21:25]
+[ Foto ]
+
+Fabio Alexandre, [2026.12.17 21:25]
+confiante tambem
+
+Fabio Alexandre, [2026.12.17 21:25]
+😜😜
+
+Francisco, [2026.12.17 21:26]
+Então completar três dias de treinamento dá quantos pontos e há outras oportunidades de ganhar pontos
+
+salvaleque, [2026.12.17 21:27]
+Boa noite
+
+Raul Carvalho, [2026.12.17 21:28]
+Completar três dias de treinamento dá 3 pontos recrutar um parceiro também dá 3 pontos subir para agente dá 5 pontos
+
+Yolanda, [2026.12.17 21:30]
+bela reunião muito obrigado gestor Theodore 
+acredito que este desafio irá mudar a minha vida
+💪
+
+Silvestre Bettencourt Huerta, [2026.12.17 21:31]
+Atualizar o próprio dispositivo ou ajudar um membro a atualizar pode dar 3 pontos e fechar uma nova parceria com uma loja também pode dar 3 pontos
+
+Yolanda, [2026.12.17 21:32]
+também e muito bom
+
+Rosa Santos, [2026.12.17 21:34]
+Pessoal check in na 35
+
+Francisco, [2026.12.17 21:34]
+Se normalmente ajudar os colegas de forma proativa esses desempenhos também serão registrados
+
+Nini, [2026.12.17 21:36]
+.
+
+Raul Carvalho, [2026.12.17 21:36]
+Sim cooperar ativamente com o gerente ajudar os colegas e apresentar sugestões eficazes tudo isso faz parte do desempenho diário
+
+Odália, [2026.12.17 21:38]
+Olá boa noite
+
+godoi, [2026.12.17 21:39]
+Olá a todos! Sou a Graziela.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 438 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Silvestre Bettencourt Huerta, [2026.12.17 21:39]
+Acho que ajudar uns aos outros é muito importante quando o trabalho em equipe vai bem muitas coisas se tornam mais tranquilas
+
+Edgar, [2026.12.17 21:41]
+e uma das grands ajudas era deixarem de enviar muitos bons dias,boas tardes,e boas noites para os novos poderem encontrar as inormaçoes que metem aqui nos grupos
+
+Francisca, [2026.12.17 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e24656b6567845968ee5123c6aeb8637b3174a88d64fc3b0e43fa454b5980c2.png)
+[Contexto 2](../../assets/originals/6921a3c5ecf6ec8ab1ffa48824f3205c6e3515e681403ae6beb63692bfce3bad.png)
+[Contexto 3](../../assets/originals/62d20910a4aabc786f3ff0395526397048664637a0d1acca07e6692dc7025f7a.png)
+[Contexto 4](../../assets/originals/d697186e60737ef775e2780e8509addc180dd027d7656588a849e90fdfa8b20e.png)
+[Contexto 5](../../assets/originals/ed8c1ba58d6c5ccfc76e44a4d26e15c908ad87e79d47f214d2fc8e4b06ca8139.png)
+[Contexto 6](../../assets/originals/e0565ca76191bccab2d9602cc989dace2bf3731947b713836c0f89c315eb4bcb.png)
+[Contexto 7](../../assets/originals/ad084e74e544162ad4c895284cf06f15e849342024118a1d33172f19ae8467f9.png)
+[Contexto 8](../../assets/originals/8a72b48468c2342a5c3f2d914901542ad3f837269a0130d991ece0a6c231d0e3.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/188c5f255d9a7e5bb0aa3460e841a205ca12e418ccd2e2890dc19bdfb23ed900.png)
+
+```text
+Lopes, [2026.12.17 21:21]
+[ Foto ]
+
+Edgar, [2026.12.17 21:21]
+nao adianta esse senor nao qier saber disso nem com preender as pessoas que entram para a timi e querem aprender
+
+bastos, [2026.12.17 21:21]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:21]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:21]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:21]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:21]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:21]
+[ Vídeo ]
+
+Silvestre Bettencourt Huerta, [2026.12.17 21:22]
+Certo participar de treinamentos recrutar novos membros e ajudar os membros da equipe a subir de nível todos dão pontos correspondentes
+
+Quaresma Vaz, [2026.12.17 21:23]
+[ Foto ]
+
+RRego, [2026.12.17 21:25]
+eu não vi nenhum comunicado, pode me enviar
+
+Costa, [2026.12.17 21:25]
+Olá a todos! Sou a Ibrain.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 855 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Costa, [2026.12.17 21:25]
+[ Foto ]
+
+Fabio Alexandre, [2026.12.17 21:25]
+confiante tambem
+
+Fabio Alexandre, [2026.12.17 21:25]
+😜😜
+
+Francisco, [2026.12.17 21:26]
+Então completar três dias de treinamento dá quantos pontos e há outras oportunidades de ganhar pontos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a72b48468c2342a5c3f2d914901542ad3f837269a0130d991ece0a6c231d0e3.png)
+[Contexto 2](../../assets/originals/ac6f5ea7e313ecab18648e70a6d78378bf6904676ab4a2d6cd84140bbdbae589.png)
+[Contexto 3](../../assets/originals/51081b1ebc9f58d163a79f8811d075c0c60e40474114de85d3ebfa7c65b0204e.png)
+[Contexto 4](../../assets/originals/f7580a5c0339e30ba8593c0cd37a80cedc84301c222655682112853e5eadd9bd.png)
+[Contexto 5](../../assets/originals/f900b567ee7f73073b974531979bf213e61d7e0d0cffe975c21a23ba8d7ec952.png)
+[Contexto 6](../../assets/originals/870b7dc6fa3c40204cc251304088ededf0967414519e639677079400be313d55.png)
+[Contexto 7](../../assets/originals/52ceeb777799c78ff29bfb4bebb2e369e091b7f3af5092f118488ba6bb736773.png)
+[Contexto 8](../../assets/originals/188c5f255d9a7e5bb0aa3460e841a205ca12e418ccd2e2890dc19bdfb23ed900.png)
+
