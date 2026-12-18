@@ -5573,3 +5573,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/73324398f98d3b4a8768ca1868d8465513562aa7070a02c21dd5b7a305c095c5.png)
 [Contexto 8](../../assets/originals/e670d796876f5c7be77d6618ef2a552ae092879367bcaae3672c8de00035cf33.png)
 
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/6929dba8fa143c7351c872494a3926927f60a0f85365ace6862dbaf4bdac12de.png)
+
+```text
+Salomé, [2026.12.17 21:29]
+na equipa do Theodore existem muitas sereias 🧜‍♀️🧜‍♀️🧜‍♀️
+
+Ferr.:, [2026.12.17 21:29]
+Kkkk
+
+Alexandra Salvador, [2026.12.17 21:29]
+sinto muito orgulho de ser da sua equipa Theodore 🙏🙏🙏
+
+Ramos, [2026.12.17 21:29]
+de que zona?
+
+cintia cortes, [2026.12.17 21:29]
+O aluguel aqui em Portugal ta alto demais mais alto que o salário 🤣🤦🏽‍♀️
+
+Cristiano, [2026.12.17 21:29]
+o mostro da bela e o mostro esse não era careca
+
+Ferr.:, [2026.12.17 21:29]
+Eu sou ( Alcy Ferr.: ), e hoje pedi ao gestor Theodore um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 9 
+Objetivo do desafio: 35 
+Tempo do desafio: até o final do 2026 
+Recompensa do desafio: Aphone 18 Promax 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Rodrigo Carvalho, [2026.12.17 21:30]
+Somos os mais Bonitos
+
+Rodrigo Carvalho, [2026.12.17 21:30]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.17 21:30]
+[ Foto ]
+
+Anibal, [2026.12.17 21:30]
+é de mais as rendas
+
+Preciosa Correia, [2026.12.17 21:30]
+eu recebo o ordenado mínimo , e pago quase 700€ de aluguer
+
+Fernando, [2026.12.17 21:30]
+Eu quero um helicóptero com H.
+
+Theodore, [2026.12.17 21:30]
+Os preços e os preços das casas em Portugal são realmente muito caros, por isso todos têm de se esforçar mais e não deixar passar nenhuma oportunidade que vos possa tornar ricos. Ao longo da vida, não são muitas as oportunidades que aparecem para enriquecer.
+
+Ferr.:, [2026.12.17 21:30]
+Show
+
+Fonseca, [2026.12.17 21:30]
+é verdade
+
+Aliona, [2026.12.17 21:30]
+É verdade arenda é muito cara
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e670d796876f5c7be77d6618ef2a552ae092879367bcaae3672c8de00035cf33.png)
+[Contexto 2](../../assets/originals/152a3edf5f3154dd196e90e88fe30709cfa83fe5288dd3caeadaaf076152e721.png)
+[Contexto 3](../../assets/originals/298fffb5c0f79a3d848841b968c7878d2118c254a0553fa58f63f3ce63de410b.png)
+[Contexto 4](../../assets/originals/d132726765ab0af136aa2dbcaa19beaf88e85fe60d8d62be7d49af9f8a68bee1.png)
+[Contexto 5](../../assets/originals/b091fb643e52fee168ea8ebfb4f9ce636c2e89024605c4aeeded658ddf8f195f.png)
+[Contexto 6](../../assets/originals/ff1c338d3ff04ab34f546efeeab538e428c3fd08051d712d269a40053cf645d5.png)
+[Contexto 7](../../assets/originals/318559d022f72929558af25a840a5b553acc800c70f1f1ba74ea33849d37ba40.png)
+[Contexto 8](../../assets/originals/6929dba8fa143c7351c872494a3926927f60a0f85365ace6862dbaf4bdac12de.png)
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/24de58afb981936e79f2f7dbb8ec03aaf6b920ead4c6a7ede936163856dc44ff.png)
+
+```text
+melo, [2026.12.17 21:29]
+A bela e a fera 😅😅
+
+Ferr.:, [2026.12.17 21:29]
+Kkk
+
+seven, [2026.12.17 21:29]
+já que é pra pedir ao pai natal.pede se em grande.
+barra de ouro
+mansão 
+ferrari
+elicopetro 
+ilha privada
+
+maria quintinhas, [2026.12.17 21:29]
+algarve e um balúrdio
+
+Tania Martins, [2026.12.17 21:29]
+,🤣🤣🤣🤣🤣🤣🤣🤣
+
+Lucília, [2026.12.17 21:29]
+😂😂
+
+Marco, [2026.12.17 21:29]
+as meninas são sempre belas
+
+Da Silva, [2026.12.17 21:29]
+🤣🤣🤣
+
+cavalcante, [2026.12.17 21:29]
+Quero 😎😎
+
+carlos bastos, [2026.12.17 21:29]
+😴
+
+Salomé, [2026.12.17 21:29]
+na equipa do Theodore existem muitas sereias 🧜‍♀️🧜‍♀️🧜‍♀️
+
+Ferr.:, [2026.12.17 21:29]
+Kkkk
+
+Alexandra Salvador, [2026.12.17 21:29]
+sinto muito orgulho de ser da sua equipa Theodore 🙏🙏🙏
+
+Ramos, [2026.12.17 21:29]
+de que zona?
+
+cintia cortes, [2026.12.17 21:29]
+O aluguel aqui em Portugal ta alto demais mais alto que o salário 🤣🤦🏽‍♀️
+
+Cristiano, [2026.12.17 21:29]
+o mostro da bela e o mostro esse não era careca
+
+Ferr.:, [2026.12.17 21:29]
+Eu sou ( Alcy Ferr.: ), e hoje pedi ao gestor Theodore um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 9 
+Objetivo do desafio: 35 
+Tempo do desafio: até o final do 2026 
+Recompensa do desafio: Aphone 18 Promax 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6929dba8fa143c7351c872494a3926927f60a0f85365ace6862dbaf4bdac12de.png)
+[Contexto 2](../../assets/originals/72a6af8e26b6fc4e2172c6a2e816b4a23741fc617b7753b06c46b69cdcfbc3ed.png)
+[Contexto 3](../../assets/originals/42c21ad2451f6e97c523170b5b1f507d5155de270fc3091e1d59f26d31000585.png)
+[Contexto 4](../../assets/originals/ced45ab1751a9f04a698653f8357d811b0e15511340720268fda53202ead8600.png)
+[Contexto 5](../../assets/originals/d1f84eaf700f768a3d9bacd49bd4a0868b3ea591d9536b4220844a2901933c72.png)
+[Contexto 6](../../assets/originals/c48e93c4f27eaf64e42c7f209e297306b7212e9e50309a0b0eb7baaca49e1ead.png)
+[Contexto 7](../../assets/originals/b4666f53955e4d47d6d5432135deaeb046f92973837d9c4286e28ed9d61348a2.png)
+[Contexto 8](../../assets/originals/24de58afb981936e79f2f7dbb8ec03aaf6b920ead4c6a7ede936163856dc44ff.png)
+
