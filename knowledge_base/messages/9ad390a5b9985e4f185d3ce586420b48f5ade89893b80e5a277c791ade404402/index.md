@@ -4112,3 +4112,151 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d90e65f52f41af6d69844a366a119c3f724a53215f8a5364b1f213fa94285c26.png)
 [Contexto 8](../../assets/originals/cc18af161119a9189a03bb9bd1092db23770200e67b50646b666b75be49067b5.png)
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/37b884873a572a3676984a0d93c7c794f3dba74be12f3884ca3434b31d9cf22b.png)
+
+```text
+Maria, [2026.12.17 16:35]
+[ Foto ]
+
+Pedro, [2026.12.17 16:35]
+Olá a todos, sou o Pedro. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Edu, [2026.12.17 16:36]
+[ Foto ]
+
+Diane, [2026.12.17 16:38]
+[ Foto ]
+
+Meury, [2026.12.17 16:38]
+[ Foto ]
+
+arycm, [2026.12.17 16:41]
+🥳🥳🥳
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.17 16:45]
+[ Foto ]
+
+Antônio, [2026.12.17 16:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc18af161119a9189a03bb9bd1092db23770200e67b50646b666b75be49067b5.png)
+[Contexto 2](../../assets/originals/cf5004e89c02bbbbb287084224376b6aeeec6192f740bbe4a9fb58ae0f5cf3bf.png)
+[Contexto 3](../../assets/originals/d27cbf6112b1f6663b67e391c08eb73fe1a327f1690827949084727673d72073.png)
+[Contexto 4](../../assets/originals/35c8d3708a08c130ef11a1e4fe72428bad32cd39bc43d16ee970a6ea8d447bc9.png)
+[Contexto 5](../../assets/originals/1efc2c2448dab1d89b8282366e854c7b729aca6332a9b9b3ebd95cde800d9a11.png)
+[Contexto 6](../../assets/originals/b592909f04f98012122f4255a77e4380539384beb5879f4d79420eb0357afdbb.png)
+[Contexto 7](../../assets/originals/933fb1db981937eca0c67b1a603ab77feecf05d1ec8656d19880e890a6fedfb2.png)
+[Contexto 8](../../assets/originals/37b884873a572a3676984a0d93c7c794f3dba74be12f3884ca3434b31d9cf22b.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/927719460fdf30559e1f9765ce71606fadeceed227ac0a409cd72ff945cee167.png)
+
+```text
+Jesus, [2026.12.17 16:32]
+[ Foto ]
+
+MayaCesar, [2026.12.17 16:33]
+pbrifado timi
+
+Bruno, [2026.12.17 16:34]
+[ Foto ]
+
+Sandra Pina, [2026.12.17 16:34]
+[ Foto ]
+
+Pedro, [2026.12.17 16:35]
+[ Foto ]
+
+Graciano, [2026.12.17 16:35]
+[ Foto ]
+
+Maria, [2026.12.17 16:35]
+[ Foto ]
+
+Pedro, [2026.12.17 16:35]
+Olá a todos, sou o Pedro. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Edu, [2026.12.17 16:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/37b884873a572a3676984a0d93c7c794f3dba74be12f3884ca3434b31d9cf22b.png)
+[Contexto 2](../../assets/originals/37da62425ccd26e8254479d582067632ec08e58e487ad31db56760a55aa3ed22.png)
+[Contexto 3](../../assets/originals/7114e6f5878bc15311880b1e8466bf2882cf3632ed8b61e37c4f88ee3167ede4.png)
+[Contexto 4](../../assets/originals/2b49acf803c60a1d9e670701960921e506b65d0d4fda1fe8474567b0bbdba700.png)
+[Contexto 5](../../assets/originals/a5f829dfc6d2172297871f6fd4da7de6902b40842488486576c72dbcb7416309.png)
+[Contexto 6](../../assets/originals/d7f78a22972bb39140e1d32baa0f596ae522ed862c170a72b6c973ffbc563292.png)
+[Contexto 7](../../assets/originals/584c190b15775887b71a4fe27f12a850f72f1e98609ac7019f57f4c565f3d03c.png)
+[Contexto 8](../../assets/originals/927719460fdf30559e1f9765ce71606fadeceed227ac0a409cd72ff945cee167.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/c488c0944adc6b7a22da570bcbbde7a79afb89cb90aa76cc0556c183136919d3.png)
+
+```text
+Sousa, [2026.12.17 16:29]
+[ Foto ]
+
+Silvestre Bettencourt Huerta, [2026.12.17 16:29]
+kkkk você também 0.63 quase perdeu a recompensa de 10 USDT
+
+Meury, [2026.12.17 16:30]
+maravilha
+
+Pedro, [2026.12.17 16:31]
+[ Foto ]
+
+Meury, [2026.12.17 16:31]
+eu nunca consigo ganhar pois e muito rápido quando expirar
+
+Alex Novais, [2026.12.17 16:31]
+[ Foto ]
+
+Alessandra, [2026.12.17 16:32]
+[ Arquivo : Captura de Tela 2026-12-17 à(s) 13.31.04.png ]
+
+Jesus, [2026.12.17 16:32]
+[ Foto ]
+
+MayaCesar, [2026.12.17 16:33]
+pbrifado timi
+
+Bruno, [2026.12.17 16:34]
+[ Foto ]
+
+Sandra Pina, [2026.12.17 16:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/927719460fdf30559e1f9765ce71606fadeceed227ac0a409cd72ff945cee167.png)
+[Contexto 2](../../assets/originals/beeac428c6a3cb9c7ecf695cc75e14f3b5aab03b47af8b177d7fd15819dd1426.png)
+[Contexto 3](../../assets/originals/6b555b94df2afbbc035ff41f2ed1ba698cdd7470824217bc7ce105a40e9237e1.png)
+[Contexto 4](../../assets/originals/9c858486a98f20225acfe84a695a952097b7db11aba324c2394a138940591773.png)
+[Contexto 5](../../assets/originals/36de5d5470c8d4552767ba7fac6b4924402c9cb93eace4911ac300e5add25d4b.png)
+[Contexto 6](../../assets/originals/1721dd3d2911059cb68f83814551d67519d88ce7f890f0a458c36cee115194ef.png)
+[Contexto 7](../../assets/originals/a9e363f375aaa6722cb33a1a4592391082b294e85b410f9d0e0f3a5556d1debd.png)
+[Contexto 8](../../assets/originals/c488c0944adc6b7a22da570bcbbde7a79afb89cb90aa76cc0556c183136919d3.png)
+
