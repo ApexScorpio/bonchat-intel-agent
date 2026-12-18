@@ -4408,3 +4408,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/84781561310276caa819ee232af3a5c1b8b95a562a44f7a5ee1195ac65d0ad5a.png)
 [Contexto 8](../../assets/originals/4e1b203bb05927fe81d6a1b347669728308e0258956ecee1b19fcdbfef035e92.png)
 
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/a9f522c9cde6eaef4e06a9d36c67050a6853b1c1586e70dfaea0e2a4cd3f78d4.png)
+
+```text
+Sónia, [2026.12.17 21:33]
+em 80 dias?
+
+Tania Martins, [2026.12.17 21:33]
+toppp 👏🏼👏🏼👏🏼 eu faço capoeira e gosto de tiro 🙂
+
+Anna Sofia, [2026.12.17 21:33]
+sim
+
+Daisy, [2026.12.17 21:33]
+Pode começar por Portugal
+
+cintia cortes, [2026.12.17 21:33]
+Eu tenho medo de altura 🤣
+
+costa, [2026.12.17 21:33]
+Eu quero 💪
+
+melo, [2026.12.17 21:33]
+O meu é uma autocaravana, viajar o mundo todo 🍀
+
+Theodore, [2026.12.17 21:33]
+O que eu quero dizer com desportos intensos e emocionantes são desportos radicais. Não pensem em coisas disparatadas.
+
+Lana, [2026.12.17 21:33]
+Eu também, não esquece levar me também 🤣🥰
+
+Paulo Ramalho, [2026.12.17 21:33]
+mergulho adorava fazer  e paraquedismo top
+
+Ana, [2026.12.17 21:34]
+😂😂😂😂😂
+
+Victor, [2026.12.17 21:34]
+Boa noite timi
+
+susana, [2026.12.17 21:34]
+nem pensar
+
+risi loja, [2026.12.17 21:34]
+Ahahah
+
+Jorgedias, [2026.12.17 21:34]
+🤣🤣🤣🤣
+
+Maria, [2026.12.17 21:34]
+é para sermos criativos
+
+michele, [2026.12.17 21:34]
+🤣🤣🤣
+
+Sandra sousa, [2026.12.17 21:34]
+desejo que realize seus sonhos Theodoro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e1b203bb05927fe81d6a1b347669728308e0258956ecee1b19fcdbfef035e92.png)
+[Contexto 2](../../assets/originals/f5035ea3d14d49f496451eccd89482e00fdae060eb4024d162adbb0cf82118c1.png)
+[Contexto 3](../../assets/originals/41f78230f8d86438fa6b1f77a825a43f3d38af3839b07c7c7add4eff64aa1dbf.png)
+[Contexto 4](../../assets/originals/48df3845a940a9cbae8d1513c348ac96db5b85d9315909e57ef1adfa50f5554a.png)
+[Contexto 5](../../assets/originals/c1917ec4ae8526ad6c5cee55919c18eec585e2d40096336fac9d758619f7539f.png)
+[Contexto 6](../../assets/originals/c2270ffd70712637db6a2426dd930cd7ef978299ed32b4b63f1b505f22b9c4e1.png)
+[Contexto 7](../../assets/originals/70c725cc9bb5cda1f16d429111b6f912aaafbdb8fc8b2ae86dceb97652ed6174.png)
+[Contexto 8](../../assets/originals/a9f522c9cde6eaef4e06a9d36c67050a6853b1c1586e70dfaea0e2a4cd3f78d4.png)
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/4bacc14c784c5331879ce733f7779c1545592fa7527f5cf3b4f605096e5677d8.png)
+
+```text
+Ferr.:, [2026.12.17 21:33]
+[ Foto ]
+
+joao pedro, [2026.12.17 21:33]
+sim
+
+seven, [2026.12.17 21:33]
+meu hobbie é dormir
+
+Aliona, [2026.12.17 21:33]
+Eu já não tenho hobi o meu hobi só trabalho
+
+Ferr.:, [2026.12.17 21:33]
+Show
+
+barata, [2026.12.17 21:33]
+Me leva 🙏🥰
+
+Jacyra Sebastião, [2026.12.17 21:33]
+🙏
+
+Junior Almeida, [2026.12.17 21:33]
+Vem conhecer Brasil Theodoro
+
+Max, [2026.12.17 21:33]
+com 400000 se adianta
+
+Leonor, [2026.12.17 21:33]
+Sim
+
+Sónia, [2026.12.17 21:33]
+em 80 dias?
+
+Tania Martins, [2026.12.17 21:33]
+toppp 👏🏼👏🏼👏🏼 eu faço capoeira e gosto de tiro 🙂
+
+Anna Sofia, [2026.12.17 21:33]
+sim
+
+Daisy, [2026.12.17 21:33]
+Pode começar por Portugal
+
+cintia cortes, [2026.12.17 21:33]
+Eu tenho medo de altura 🤣
+
+costa, [2026.12.17 21:33]
+Eu quero 💪
+
+melo, [2026.12.17 21:33]
+O meu é uma autocaravana, viajar o mundo todo 🍀
+
+Theodore, [2026.12.17 21:33]
+O que eu quero dizer com desportos intensos e emocionantes são desportos radicais. Não pensem em coisas disparatadas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9f522c9cde6eaef4e06a9d36c67050a6853b1c1586e70dfaea0e2a4cd3f78d4.png)
+[Contexto 2](../../assets/originals/539632c0823d36731856e1c13d2aea38017a75f97078ae98313980055d1a2897.png)
+[Contexto 3](../../assets/originals/d43d8a823055e48bddf00500207f477b34c542726a77a9c84e5d2a90f891694b.png)
+[Contexto 4](../../assets/originals/c5d8913bdc0e9063a724bf3d01017d7b16bfdd17d759a46550848d4139602beb.png)
+[Contexto 5](../../assets/originals/21fb82f8f446763da1114957399ec968b90b31a4e6213fa8e758f717b279a1c9.png)
+[Contexto 6](../../assets/originals/b3fa7ad390fb6d40d1126c8a4b1429b39899f36682477bea52751cb35fb3c9be.png)
+[Contexto 7](../../assets/originals/b2269b35c5fb578c2093633938a6d9d47ab9bd87a5b059b23209abc1398a7643.png)
+[Contexto 8](../../assets/originals/4bacc14c784c5331879ce733f7779c1545592fa7527f5cf3b4f605096e5677d8.png)
+
