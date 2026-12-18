@@ -7682,3 +7682,287 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5d8f9e4e8de2ae000541a72382f15c5e32ac5ce4fb9253f05665a7daab16e8e6.png)
 [Contexto 8](../../assets/originals/fa9e33b15b2193bd1affb7253f93041c31dc2bef4e8f385495236c4817df026d.png)
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/45941f1a58858a8d19b93155410a40ee7e09fb8accc3e564386e90e44cf39170.png)
+
+```text
+jhordan, [2026.12.17 21:03]
+Sim
+
+Patrício, [2026.12.17 21:03]
+Sim
+
+Marcia, [2026.12.17 21:03]
+sim
+
+Cátia, [2026.12.17 21:03]
+sim
+
+Ligia, [2026.12.17 21:03]
+sim
+
+Rodrigo Carvalho, [2026.12.17 21:03]
+[ Foto ]
+
+Alessandro, [2026.12.17 21:03]
+boa noite
+
+Alberto, [2026.12.17 21:03]
+sim
+
+Luísa Montenegro, [2026.12.17 21:03]
+não
+
+Andrei Marjineanu, [2026.12.17 21:03]
+sim
+
+Max, [2026.12.17 21:03]
+sim
+
+Fernando, [2026.12.17 21:03]
+Todos avisados.
+
+Alessandro, [2026.12.17 21:03]
+sim
+
+Nuno Soares, [2026.12.17 21:03]
+sim
+
+Natalya 🌺, [2026.12.17 21:03]
+sim
+
+Said Ali, [2026.12.17 21:03]
+Sim
+
+Laura, [2026.12.17 21:03]
+sim
+
+joao, [2026.12.17 21:03]
+sim
+
+Alis, [2026.12.17 21:03]
+sim
+
+Rodrigo Carvalho, [2026.12.17 21:03]
+[ Foto ]
+
+Gustavo Gomes, [2026.12.17 21:03]
+investimentos na mall para maximizar os rendimentos, e como ter um rendimento de 2500usdt mês
+
+Nuno, [2026.12.17 21:03]
+sim
+
+Jesselainy Quaresma, [2026.12.17 21:03]
+sim
+
+Alicia, [2026.12.17 21:03]
+Não pude acompanhar
+
+Rosamila, [2026.12.17 21:03]
+não
+
+Filipe, [2026.12.17 21:03]
+sim
+
+Gicu, [2026.12.17 21:03]
+sim
+
+AMoreno, [2026.12.17 21:03]
+Sim
+
+Jorgedias, [2026.12.17 21:03]
+já vai a algum tempo 😅
+
+Ketiene, [2026.12.17 21:03]
+sim
+
+nunes, [2026.12.17 21:03]
+Boas Teodoro com muita força
+
+Gênero da Cruz, [2026.12.17 21:03]
+sim
+
+Elena Marjineanu, [2026.12.17 21:03]
+sim
+
+Filipa pires, [2026.12.17 21:03]
+boa noite
+
+Elisângela Gonçalves, [2026.12.17 21:03]
+sim
+
+RBP, [2026.12.17 21:03]
+Assim de repente não....tanta informação 😅
+
+Mariana, [2026.12.17 21:03]
+são tantos assuntos tratados...
+
+Ana Mar, [2026.12.17 21:03]
+sim
+
+Andrea Bispo, [2026.12.17 21:03]
+Sou contra as armas.
+
+Alice, [2026.12.17 21:03]
+Boa noite
+
+Ediney007, [2026.12.17 21:03]
+sim
+
+Maria, [2026.12.17 21:03]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa9e33b15b2193bd1affb7253f93041c31dc2bef4e8f385495236c4817df026d.png)
+[Contexto 2](../../assets/originals/d09ef4610dc446296cf3fa7a5c4e38b48e0b9b3e000b696f8a80fba969fedc0b.png)
+[Contexto 3](../../assets/originals/b64be88a3bde4dae4542b0b10fe41794561e4a2b2e5bb9b868d86cf0b0f5e257.png)
+[Contexto 4](../../assets/originals/db8958efaf3fa2a9c25d4744ae5c325247e009d4105a4f323bb4e76fd5003ef1.png)
+[Contexto 5](../../assets/originals/83b1ee4ced1764c543fb09c10228db493b14c728a4c0bf62f770fcd7dba6c4d9.png)
+[Contexto 6](../../assets/originals/ac3861037ab426775a3b4bf48d2cd8711c8c267a09331c6ff609be2cb3fac421.png)
+[Contexto 7](../../assets/originals/72541a58956a73f0f88fd6a912685a3cc95fa8056d02f0f28b617477ad3f394f.png)
+[Contexto 8](../../assets/originals/45941f1a58858a8d19b93155410a40ee7e09fb8accc3e564386e90e44cf39170.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/415ff49cb5cc0bed9c35960462328200db85dc05ae778da920321fd9843652a0.png)
+
+```text
+Liliana, [2026.12.17 21:02]
+[ Foto ]
+
+Jorge Santos, [2026.12.17 21:02]
+Boas
+
+alan, [2026.12.17 21:02]
+nao
+
+Iuliana Sacara, [2026.12.17 21:02]
+sim
+
+Ana Paula, [2026.12.17 21:02]
+sim
+
+Paulo, [2026.12.17 21:02]
+presente
+
+Rita, [2026.12.17 21:02]
+Presente
+
+Schulthza Gomes, [2026.12.17 21:02]
+não
+
+Braz, [2026.12.17 21:02]
+sim
+
+Gustavo, [2026.12.17 21:02]
+Sim
+
+Anibal, [2026.12.17 21:02]
+presente
+
+luciana, [2026.12.17 21:02]
+sim
+
+Rutinha, [2026.12.17 21:02]
+sim
+
+kaue, [2026.12.17 21:02]
+Sim
+
+Edgar Afonso, [2026.12.17 21:02]
+Sim
+
+Martins, [2026.12.17 21:02]
+sim
+
+Eva Horta, [2026.12.17 21:02]
+sim
+
+cavalcante, [2026.12.17 21:02]
+Boa noite
+
+Gabriel, [2026.12.17 21:02]
+Sim
+
+Calebe, [2026.12.17 21:02]
+sim
+
+Telma Queiroz, [2026.12.17 21:02]
+Sim
+
+Elly, [2026.12.17 21:02]
+n
+
+Dora, [2026.12.17 21:02]
+sim
+
+bi, [2026.12.17 21:02]
+Não
+
+Theodore, [2026.12.17 21:02]
+[ Foto ]
+
+Pedro Azevedo, [2026.12.17 21:02]
+sim
+
+Neusa Lucia, [2026.12.17 21:02]
+presente.
+
+Pedro, [2026.12.17 21:02]
+sim
+
+Priscila, [2026.12.17 21:02]
+Sim
+
+Silvia Marjineanu, [2026.12.17 21:03]
+sim
+
+Lucília, [2026.12.17 21:03]
+sim
+
+David, [2026.12.17 21:03]
+Não
+
+jhordan, [2026.12.17 21:03]
+Sim
+
+Patrício, [2026.12.17 21:03]
+Sim
+
+Marcia, [2026.12.17 21:03]
+sim
+
+Cátia, [2026.12.17 21:03]
+sim
+
+Ligia, [2026.12.17 21:03]
+sim
+
+Rodrigo Carvalho, [2026.12.17 21:03]
+[ Foto ]
+
+Alessandro, [2026.12.17 21:03]
+boa noite
+
+Alberto, [2026.12.17 21:03]
+sim
+
+Luísa Montenegro, [2026.12.17 21:03]
+não
+
+Andrei Marjineanu, [2026.12.17 21:03]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45941f1a58858a8d19b93155410a40ee7e09fb8accc3e564386e90e44cf39170.png)
+[Contexto 2](../../assets/originals/78e494923f5967a11752a1f4f449fab7260d827655131bbea16d6231f0431508.png)
+[Contexto 3](../../assets/originals/c4e37f8f0f6bbea55479e7b108ba3eec2a73b016714a217b1ddc521feffd4467.png)
+[Contexto 4](../../assets/originals/f5be57b747f205e31b6b0dc68931333d088499431faba97cb9530ab3b04d2a17.png)
+[Contexto 5](../../assets/originals/c5ce860b44cd201ef598697ab988ac02c3721740f254b52436f9612e1881b6a1.png)
+[Contexto 6](../../assets/originals/4767e0dbe3e88de08f115638069bafe8845fe185849b1f04a61349e52033bf51.png)
+[Contexto 7](../../assets/originals/8a617b5f1b4f2b8ec6cc83d810c58f96ec5f1b508bbf5611ef038ed9b11dfb08.png)
+[Contexto 8](../../assets/originals/415ff49cb5cc0bed9c35960462328200db85dc05ae778da920321fd9843652a0.png)
+
