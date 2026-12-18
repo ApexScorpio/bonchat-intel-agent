@@ -5441,3 +5441,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c5ae82c53ca90fffa492ef2d7aec9462ecb92ce8ebc0d3511ec81adc19041f63.png)
 [Contexto 8](../../assets/originals/45a5e97b7d885aca6ee84f49520cdc754237dc9bbfd15e0fd3a8e5994bee0e73.png)
 
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/4d431e2e90086b795900eccf19a9c58fd23329f87ae00b43f8cfea889f8b38e3.png)
+
+```text
+Solange, [2026.12.17 21:30]
+Tá se achando, hemmmm !!!!
+
+Alexandre Souza - Brasil, [2026.12.17 21:30]
+👍
+
+Rodrigo Carvalho, [2026.12.17 21:31]
+[ Foto ]
+
+Fonseca, [2026.12.17 21:31]
+tá tudo. muito caro
+
+Alexandra Salvador, [2026.12.17 21:31]
+😂😂😂😂😂😂😂
+
+santos, [2026.12.17 21:31]
+mesmo muito cara as rendas
+
+Tania Martins, [2026.12.17 21:31]
+😅😅😅😅
+
+Maria, [2026.12.17 21:31]
+os preços estão um completo absurdo
+
+cavalcante, [2026.12.17 21:31]
+Quero viajem para Jerusalém com tudo pago
+
+Daisy, [2026.12.17 21:31]
+Pois é
+
+Gustavo Gomes, [2026.12.17 21:31]
+por esse motivo é tão difícil ter dinheiro para investir
+
+Lana, [2026.12.17 21:31]
+Verdade
+
+Morais.H, [2026.12.17 21:31]
+não me convidas para a tua piscina ? 😅😂😂
+
+cavalcante, [2026.12.17 21:31]
+Quero churras
+
+Suely Domingues, [2026.12.17 21:31]
+Aqui no Brasil as coisas estão muito caras
+
+Theodore, [2026.12.17 21:31]
+Todos estão a esforçar-se ao máximo, seja por um carro, por uma casa ou pelo amor; no fundo, é tudo para conseguirem viver um pouco mais felizes e mais confortavelmente. Todos concordam?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45a5e97b7d885aca6ee84f49520cdc754237dc9bbfd15e0fd3a8e5994bee0e73.png)
+[Contexto 2](../../assets/originals/e0a96bcf772b5996445877ae0175d9e47cd5130023002d83ee4b59c8d0d86f92.png)
+[Contexto 3](../../assets/originals/7a8456d9cd2a94564fad8c00bca9797b25893001e6ea115682e8ff55e8a0d30e.png)
+[Contexto 4](../../assets/originals/f678f4a543b29d97e81abcd5ab77ce9b0b66f409b87c8989cab98c373de21fcd.png)
+[Contexto 5](../../assets/originals/fbb782d4a70e249de8fe465b039c8852acfd0a118834859907ada0308424a378.png)
+[Contexto 6](../../assets/originals/6bdd094b2411c5c8fbd971345ece7d384bfdfe56712cc923962d53112d8e877c.png)
+[Contexto 7](../../assets/originals/8d57940da7c72dbd1d85608fc7d02990d5139f681afb82c98408bd544f78ff06.png)
+[Contexto 8](../../assets/originals/4d431e2e90086b795900eccf19a9c58fd23329f87ae00b43f8cfea889f8b38e3.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/e670d796876f5c7be77d6618ef2a552ae092879367bcaae3672c8de00035cf33.png)
+
+```text
+Rodrigo Carvalho, [2026.12.17 21:30]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.17 21:30]
+[ Foto ]
+
+Anibal, [2026.12.17 21:30]
+é de mais as rendas
+
+Preciosa Correia, [2026.12.17 21:30]
+eu recebo o ordenado mínimo , e pago quase 700€ de aluguer
+
+Fernando, [2026.12.17 21:30]
+Eu quero um helicóptero com H.
+
+Theodore, [2026.12.17 21:30]
+Os preços e os preços das casas em Portugal são realmente muito caros, por isso todos têm de se esforçar mais e não deixar passar nenhuma oportunidade que vos possa tornar ricos. Ao longo da vida, não são muitas as oportunidades que aparecem para enriquecer.
+
+Ferr.:, [2026.12.17 21:30]
+Show
+
+Fonseca, [2026.12.17 21:30]
+é verdade
+
+Aliona, [2026.12.17 21:30]
+É verdade arenda é muito cara
+
+Denis Cabral, [2026.12.17 21:30]
+igual ao Guilherme e a mim, vc tbm é fã do Claudinho e Bochecha 🙄🤔😁
+3 zucas, é isto?
+
+Solange, [2026.12.17 21:30]
+Tá se achando, hemmmm !!!!
+
+Alexandre Souza - Brasil, [2026.12.17 21:30]
+👍
+
+Rodrigo Carvalho, [2026.12.17 21:31]
+[ Foto ]
+
+Fonseca, [2026.12.17 21:31]
+tá tudo. muito caro
+
+Alexandra Salvador, [2026.12.17 21:31]
+😂😂😂😂😂😂😂
+
+santos, [2026.12.17 21:31]
+mesmo muito cara as rendas
+
+Tania Martins, [2026.12.17 21:31]
+😅😅😅😅
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4d431e2e90086b795900eccf19a9c58fd23329f87ae00b43f8cfea889f8b38e3.png)
+[Contexto 2](../../assets/originals/7d4ad6aef4766a534b2234afb702e4e0af1edc910dfbf3f3e4e9428210fae26e.png)
+[Contexto 3](../../assets/originals/524dad1d780d0a27f2ee9d8a136ef1669db2c65d116acd09107729d47bcf43fb.png)
+[Contexto 4](../../assets/originals/1d521289b4593affec7473c56fc8e6fa73559572b33b4adde8953579322d8f3c.png)
+[Contexto 5](../../assets/originals/c504c7b6810a11bad94dc4eb62fee0e7ac62bc597ef91bb9c51eafd6dbd26306.png)
+[Contexto 6](../../assets/originals/ea1ffe1d198fa6270ee8b96467c93101bc4ab4e9e0adf54474e5f304c0367808.png)
+[Contexto 7](../../assets/originals/73324398f98d3b4a8768ca1868d8465513562aa7070a02c21dd5b7a305c095c5.png)
+[Contexto 8](../../assets/originals/e670d796876f5c7be77d6618ef2a552ae092879367bcaae3672c8de00035cf33.png)
+
