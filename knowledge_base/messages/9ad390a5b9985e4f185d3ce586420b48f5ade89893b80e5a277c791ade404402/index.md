@@ -3707,3 +3707,216 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e39c7f16033c9906d9d0aff5f1be516116aab8a783f583c0afc19a8935258648.png)
 [Contexto 8](../../assets/originals/3a5c507b37579759a69465593e954d484b0b16de027c4ae0729d91c335deaaaf.png)
 
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/8262e79a055b37b3f9f65139193582629e4004ad8bd90114a40280cb303f6078.png)
+
+```text
+Raul Carvalho, [2026.12.17 17:37]
+[ Foto ]
+
+Infante, [2026.12.17 17:38]
+Boa tarde a todos os Agentes!
+
+Quero partilhar convosco mais um levantamento com sucesso, já está na minha conta e agradeço á Timi ao meu Recrutador Helder e ao meu Gestor Alexey. 
+
+Juntos damos a volta ao mundo
+
+Infante, [2026.12.17 17:39]
+[ Foto ]
+
+Silvestre Bettencourt Huerta, [2026.12.17 17:41]
+Mas não tenha pressa em falar de recompensas é melhor primeiro entender a situação do negócio do dono e a disposição dele para cooperar
+
+Alex Novais, [2026.12.17 17:42]
+[ Foto ]
+
+Gustavo Saraiva, [2026.12.17 17:42]
+👏🏻👏🏻
+
+Marta, [2026.12.17 17:43]
+Bom tarde Timianos! 
+Mais um levantamento bem sucedido que já está na minha conta, Obrigado á Timi e ao meu recrutador Luis Miguel e ao gestor Alexey.
+
+Marta, [2026.12.17 17:43]
+[ Foto ]
+
+Gabriel, [2026.12.17 17:43]
+Se o dono estiver interessado a seguir já pode fazer o registro diretamente
+
+Raul Carvalho, [2026.12.17 17:46]
+Primeiro organize as informações básicas do comerciante depois entre em contato com o gerente para confirmar as condições de solicitação e o processo de cooperação
+
+Alicia, [2026.12.17 17:46]
+Eu sou Alicia, e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 11
+Objetivo do desafio: 50 pessoas
+Tempo do desafio: 1 mês 
+Recompensa do desafio: iPhone 18 pro max 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Cardoso, [2026.12.17 17:48]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Silvestre Bettencourt Huerta, [2026.12.17 17:48]
+Certo com ambas as partes dispostas e as condições de cooperação também dentro dos requisitos só assim os próximos passos podem avançar sem problemas
+
+Sandra Pina, [2026.12.17 17:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a5c507b37579759a69465593e954d484b0b16de027c4ae0729d91c335deaaaf.png)
+[Contexto 2](../../assets/originals/6ce823959b7f718df03b38c5169603927ad80ab1017623cceff2fee5f697d168.png)
+[Contexto 3](../../assets/originals/c9f1c1b474c679d27c8d4e8fd7f6391c8c59d339e3f4d505226a634ef1cf238b.png)
+[Contexto 4](../../assets/originals/8e1051f18c81f0be229245c5e07ef93596a490ecd800e308f70fe850389e0362.png)
+[Contexto 5](../../assets/originals/9c23b3a39c4c3ef7a04b12970ccc69356a26d263e22d6223a1b4c6ad71ad7936.png)
+[Contexto 6](../../assets/originals/d9e72279a409d3a3968089368f56f6f70ff10e3e7ac0031025a392426dbce775.png)
+[Contexto 7](../../assets/originals/bfa0a82ff4e43540023c892aceb16ac756057b8d49afda3a9b0fff4c1b263fb4.png)
+[Contexto 8](../../assets/originals/8262e79a055b37b3f9f65139193582629e4004ad8bd90114a40280cb303f6078.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/ad7003f9df20f5bfcd3352307195f9feaf06bdec4ca9fd9b7ef628c28af4b848.png)
+
+```text
+maria quintinhas, [2026.12.17 17:27]
+.
+
+Raul Carvalho, [2026.12.17 17:29]
+Os dois métodos têm cada um sua função as lojas parceiras podem fazer a marca entrar no ambiente de vida familiar dos moradores locais
+
+Silvestre Bettencourt Huerta, [2026.12.17 17:31]
+Por exemplo restaurantes e lojas de conveniência têm clientes entrando e saindo todos os dias e também são bons canais de exibição da marca
+
+Lucas Reis, [2026.12.17 17:33]
+Olá a todos, sou o Lucas.
+
+Hoje consegui ajudar o Thiago, membro da equipa, a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "construção de equipa de elite"! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+
+Gabriel, [2026.12.17 17:33]
+Então nós parceiros comuns também podemos participar na procura de comerciantes parceiros
+
+Lu, [2026.12.17 17:36]
+[ Foto ]
+
+Lucas Reis, [2026.12.17 17:37]
+Ontem também recebi um levantamento na TIMI! 
+
+Excelente levantamento, a TIMI nunca decepciona.
+
+Lucas Reis, [2026.12.17 17:37]
+[ Foto ]
+
+Lucas Reis, [2026.12.17 17:37]
+Obrigado TIMI e Gestor Alexey, melhro do mundo ! 🚀
+
+Raul Carvalho, [2026.12.17 17:37]
+Claro que pode no dia a dia pode prestar mais atenção às lojas e restaurantes com funcionamento estável por perto
+
+Raul Carvalho, [2026.12.17 17:37]
+[ Foto ]
+
+Infante, [2026.12.17 17:38]
+Boa tarde a todos os Agentes!
+
+Quero partilhar convosco mais um levantamento com sucesso, já está na minha conta e agradeço á Timi ao meu Recrutador Helder e ao meu Gestor Alexey. 
+
+Juntos damos a volta ao mundo
+
+Infante, [2026.12.17 17:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8262e79a055b37b3f9f65139193582629e4004ad8bd90114a40280cb303f6078.png)
+[Contexto 2](../../assets/originals/7b1c5aa95887677de4035f17701b3027e8ceddaa83b04f69fff96101f78ef0a7.png)
+[Contexto 3](../../assets/originals/ce148164b9749a340f50a24668e26b777dafa4d6848aab4d59dc26fb4d684ccf.png)
+[Contexto 4](../../assets/originals/a881e7923823f7cdb140d6be06859c222ec93ab8fd75b104cfe60254e68e1dff.png)
+[Contexto 5](../../assets/originals/38604b9fef7a48850250e852e95e5e5af22b4ece3cc5d055749c6eaac25a0d8c.png)
+[Contexto 6](../../assets/originals/d09586607bc497341dbb084ba1b7704aaebfa16583e2d3eb2c8d91780f7f9243.png)
+[Contexto 7](../../assets/originals/1bae3576b839dd79deb5d01d30b3519112c59c92b117a8a064e087a4e41c4c1e.png)
+[Contexto 8](../../assets/originals/ad7003f9df20f5bfcd3352307195f9feaf06bdec4ca9fd9b7ef628c28af4b848.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/588692a34d2fee433ced842b9fd9f32d3ef4553b324e08ca4557bddcccbdf6e2.png)
+
+```text
+Aldegunda, [2026.12.17 17:18]
+[ Foto ]
+
+Aldegunda, [2026.12.17 17:19]
+Convidei o meu amigo a comprar o dispositivo T4. Para mim, dá para receber a recompensa de convite; para o meu amigo, dá para usufruir de 5 dias de rendimentos do dispositivo T5. Assim, ambos ficamos a ganhar.
+
+Gabriel, [2026.12.17 17:20]
+Outro dia quando fui comer perto de casa notei que o restaurante também tinha divulgação em parceria com a TIMI parece que a empresa está ampliando cada vez mais a promoção no mercado offline
+
+Raul Carvalho, [2026.12.17 17:22]
+Sim agora Portugal já tem mais de 1200 lojas parceiras e é possível ver a divulgação relacionada em diferentes cidades
+
+Raul Carvalho, [2026.12.17 17:22]
+Lojas parceiras endereço https://timiexhibit.com/#/news/newss
+
+Aldegunda, [2026.12.17 17:22]
+[ Foto ]
+
+Aldegunda, [2026.12.17 17:23]
+Olá a todos, sou a Aldegunda. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Maria, [2026.12.17 17:23]
+[ Foto ]
+
+Silvestre Bettencourt Huerta, [2026.12.17 17:24]
+Esse número é realmente considerável e também mostra que cada vez mais comerciantes estão começando a conhecer a TIMI
+
+Gabriel, [2026.12.17 17:26]
+Estou um pouco curioso por que a empresa dá tanta importância às lojas offline a divulgação online também não consegue fazer muitas pessoas verem
+
+maria quintinhas, [2026.12.17 17:27]
+.
+
+Raul Carvalho, [2026.12.17 17:29]
+Os dois métodos têm cada um sua função as lojas parceiras podem fazer a marca entrar no ambiente de vida familiar dos moradores locais
+
+Silvestre Bettencourt Huerta, [2026.12.17 17:31]
+Por exemplo restaurantes e lojas de conveniência têm clientes entrando e saindo todos os dias e também são bons canais de exibição da marca
+
+Lucas Reis, [2026.12.17 17:33]
+Olá a todos, sou o Lucas.
+
+Hoje consegui ajudar o Thiago, membro da equipa, a chegar ao nível "Elite S"!
+
+💰 Por isso, recebi um bónus de 100 USDT de "construção de equipa de elite"! 💰
+
+Muito obrigado pelo apoio do meu supervisor e dos colegas de equipa! Vou continuar a esforçar-me para ajudar mais membros da equipa a crescer e a progredir juntos! 👏
+
+Gabriel, [2026.12.17 17:33]
+Então nós parceiros comuns também podemos participar na procura de comerciantes parceiros
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad7003f9df20f5bfcd3352307195f9feaf06bdec4ca9fd9b7ef628c28af4b848.png)
+[Contexto 2](../../assets/originals/1e369df14c0eb10c0f0a26034a4b9b49eb810229871eefc0a65bf67f2ebf25ba.png)
+[Contexto 3](../../assets/originals/31519d4455fc116b73a4f4e7411573135973a335755727a799a79eb2eb93d909.png)
+[Contexto 4](../../assets/originals/f995101091d55b1c0697c9232403420ed8aa2625745af674bbccafaf81390a34.png)
+[Contexto 5](../../assets/originals/41aacc36678964f25c31259c7c170b7225590e84612e8cc17daac0b2bc61dc6d.png)
+[Contexto 6](../../assets/originals/9eea07d65a8a6f77f8ca3dda4d61a598e46763c03df9cbea020d3ed5f66ee4c5.png)
+[Contexto 7](../../assets/originals/5db50e44012e37d138fe0ad58a0c0990be558bcd5056e448bfa051b12ad0faf1.png)
+[Contexto 8](../../assets/originals/588692a34d2fee433ced842b9fd9f32d3ef4553b324e08ca4557bddcccbdf6e2.png)
+
