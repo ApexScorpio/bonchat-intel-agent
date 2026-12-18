@@ -6245,3 +6245,275 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7050fb359e2727dfa6c43b948f95695b619d22829f3bcd1b97c6a1fe0eea2147.png)
 [Contexto 8](../../assets/originals/ec0adf130d043c42e5995fbf2cfb7589501c81da5d7956e645e0b357b2a46ca4.png)
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/d85eec38a557afdfc160f5fdb176ce3b282bc35e817d64eafbcc04c4727b545d.png)
+
+```text
+Ediney007, [2026.12.17 21:11]
+aim
+
+Aline, [2026.12.17 21:11]
+Na minha equipa vamos ter um jantar, com cerca de quase 90 pessoas, com um convidado especial 🫢🤗
+
+Irailde, [2026.12.17 21:11]
+😍
+
+Ediney007, [2026.12.17 21:11]
+sim
+
+Ferr.:, [2026.12.17 21:11]
+O será em casa
+
+Machado, [2026.12.17 21:11]
+verdade
+
+Daisy, [2026.12.17 21:11]
+Sim
+
+Jorgedias, [2026.12.17 21:11]
+pode ser em casa?
+
+Junior Almeida, [2026.12.17 21:11]
+👏🏻👏🏻👏🏻👏🏻
+
+Theodore, [2026.12.17 21:11]
+👍
+
+Marco, [2026.12.17 21:11]
+👏👏👏👏
+
+Salomé, [2026.12.17 21:11]
+ena 😃🩷
+
+Regina Marcelo, [2026.12.17 21:12]
+já foi convida
+
+Luciana Monteiro, [2026.12.17 21:12]
+Estarei á trabalhar,  infelizmente
+
+Ferr.:, [2026.12.17 21:12]
+A minha equipa estara em casa
+
+Gustavo Gomes, [2026.12.17 21:12]
+tênis o melhor gestor .... tudo é mais facil
+
+Leonor, [2026.12.17 21:12]
+Já levei 3 negas
+
+Theodore, [2026.12.17 21:12]
+E há mais uma coisa: na reunião de ontem à noite do Jonathan, quais foram as informações importantes a que todos prestaram atenção?
+
+Theodore, [2026.12.17 21:13]
+Hoje muitos membros vieram ter comigo para definir objetivos de desafio. Uns querem telemóveis, outros querem carros.
+
+Theodore, [2026.12.17 21:13]
+Também há quem queira reembolso de despesas de viagem e quem queira recompensas em dinheiro.
+
+Ediney007, [2026.12.17 21:14]
+eu
+
+Ferr.:, [2026.12.17 21:14]
+Eu
+
+Da Silva, [2026.12.17 21:14]
+eu
+
+Jorgedias, [2026.12.17 21:14]
+eu
+
+Vanessa Cardoso, [2026.12.17 21:14]
+eu
+
+Brice Cunha, [2026.12.17 21:14]
+sim , despesas de viagem
+
+susana, [2026.12.17 21:14]
+eu
+
+Robenilza, [2026.12.17 21:14]
+Os prémios
+
+Telma Queiroz, [2026.12.17 21:14]
+Eu
+
+Max, [2026.12.17 21:14]
+dinheiro
+
+Marco, [2026.12.17 21:14]
+recompensa em dinheiro
+
+Suzi, [2026.12.17 21:14]
+eu
+
+Dora, [2026.12.17 21:14]
+eu
+
+jhordan, [2026.12.17 21:14]
+Eu
+
+Diego Lopes, [2026.12.17 21:14]
+eu
+
+Edgar Afonso, [2026.12.17 21:14]
+despesas de viagem
+
+Preciosa Correia, [2026.12.17 21:14]
+eu
+
+Machado, [2026.12.17 21:14]
+eu prefiro o dinheiro, neste momento
+
+Alexandra Salvador, [2026.12.17 21:14]
+Eu
+
+Eva Horta, [2026.12.17 21:14]
+eu quero saude
+
+Daisy, [2026.12.17 21:14]
+Boa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec0adf130d043c42e5995fbf2cfb7589501c81da5d7956e645e0b357b2a46ca4.png)
+[Contexto 2](../../assets/originals/55ae62613283620e6b039203ff98fc0edb2108197e5e8e795d1534c02506beec.png)
+[Contexto 3](../../assets/originals/fb652019312fc7dacb80f9a7ae87e2053de8e1a45c6a3cd2f5f51dc7ac8d8216.png)
+[Contexto 4](../../assets/originals/c2985e791516249d9f2661b4d2d1871045a19c08eaaeb5b1f36f586419a27032.png)
+[Contexto 5](../../assets/originals/1e76db8143ef78b61698c8cb708718a9d7e1c7ed1433f86da08281416607d6c7.png)
+[Contexto 6](../../assets/originals/d64dfe63f6a413551bdd9cb7325ff189b1d38af304da002ff9dd6bca090856ae.png)
+[Contexto 7](../../assets/originals/6454c494ae1afab3464af3d52d2288d312723a67669c79ac7d40429013a2dae9.png)
+[Contexto 8](../../assets/originals/d85eec38a557afdfc160f5fdb176ce3b282bc35e817d64eafbcc04c4727b545d.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/7476d1abd696985da3569be62119f48ded6cbf89f48e509703df5bd2d9bb3f96.png)
+
+```text
+Vanessa Cardoso, [2026.12.17 21:10]
+natal
+
+Alice, [2026.12.17 21:10]
+fiz uma vez
+
+Aline, [2026.12.17 21:10]
+E😬😂😂😂😂😂😂😂😂😂😂
+
+Papi, [2026.12.17 21:10]
+Boa noite
+
+cabeça, [2026.12.17 21:10]
+vou organizar um jantar de natal com a malta da TIMI
+
+Patricia, [2026.12.17 21:10]
+😂
+
+Landeiro, [2026.12.17 21:10]
+certo, vamos a isso
+
+Lucília, [2026.12.17 21:10]
+👍
+
+Jorgedias, [2026.12.17 21:10]
+vou tentar organizar um almoço e 1 jantar
+
+Theodore, [2026.12.17 21:10]
+O Natal é uma festa adequada para a reunião e para partilhar alegria.
+
+AntonioBarreto, [2026.12.17 21:10]
+Boa noite
+
+jorge ssntos, [2026.12.17 21:10]
+vou de férias
+
+Amaral, [2026.12.17 21:10]
+Bora lá
+
+nunes, [2026.12.17 21:10]
+Ferreira
+
+Theodore, [2026.12.17 21:11]
+Normalmente, todos podem estar ocupados com o trabalho e com a família, tendo poucas oportunidades de se sentarem para conversar calmamente.
+
+Papi, [2026.12.17 21:11]
+Ainda não consegui
+
+Brice Cunha, [2026.12.17 21:11]
+Vamos fazer acontecer Theodore.
+
+MORETTO, [2026.12.17 21:11]
+Abén
+
+Ferr.:, [2026.12.17 21:11]
+Show
+
+kawã, [2026.12.17 21:11]
+BOA NOITE
+
+Theodore, [2026.12.17 21:11]
+Por isso espero que todas as equipas aproveitem esta oportunidade para organizar um jantar de Natal descontraído e agradável.
+
+Tatss, [2026.12.17 21:11]
+Sim
+
+Edgar Afonso, [2026.12.17 21:11]
+presente e abraços
+
+Alexandra Salvador, [2026.12.17 21:11]
+e a TIMI também 😉
+
+Jacyra Sebastião, [2026.12.17 21:11]
+Obrigada
+
+Theodore, [2026.12.17 21:11]
+Não é preciso procurar um restaurante muito luxuoso nem preparar presentes muito caros; o importante é que todos se possam sentar juntos, falar de como têm passado e partilhar as experiências deste ano.
+
+mariana, [2026.12.17 21:11]
+sim obrigada
+
+kawã, [2026.12.17 21:11]
+sim
+
+Andreia Lima, [2026.12.17 21:11]
+Boa noite
+
+Ediney007, [2026.12.17 21:11]
+aim
+
+Aline, [2026.12.17 21:11]
+Na minha equipa vamos ter um jantar, com cerca de quase 90 pessoas, com um convidado especial 🫢🤗
+
+Irailde, [2026.12.17 21:11]
+😍
+
+Ediney007, [2026.12.17 21:11]
+sim
+
+Ferr.:, [2026.12.17 21:11]
+O será em casa
+
+Machado, [2026.12.17 21:11]
+verdade
+
+Daisy, [2026.12.17 21:11]
+Sim
+
+Jorgedias, [2026.12.17 21:11]
+pode ser em casa?
+
+Junior Almeida, [2026.12.17 21:11]
+👏🏻👏🏻👏🏻👏🏻
+
+Theodore, [2026.12.17 21:11]
+👍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d85eec38a557afdfc160f5fdb176ce3b282bc35e817d64eafbcc04c4727b545d.png)
+[Contexto 2](../../assets/originals/efa0857c2c71a91d5fc064098bc36e5ad1908888ea04086649211a839173cb55.png)
+[Contexto 3](../../assets/originals/8c9455a5a9da3f38782a1db7c3fcbb47c110c19abc3c0ad70c98c5df51cffc80.png)
+[Contexto 4](../../assets/originals/f0e58c2d8661370304c2a569924ffdc913c1257f7b2ee2f64ea66f9111cd37a0.png)
+[Contexto 5](../../assets/originals/26cb412389bd2189dfea1a71703a19db20c19e97b709bb569396d4387d0bfc0a.png)
+[Contexto 6](../../assets/originals/41e7a38a3658732b7f6185cd0f7abb8d8fe9a90294075a41b3ebc19b0e001936.png)
+[Contexto 7](../../assets/originals/1c913c6ccc50aa220cc49f12b814db1af36fb2167883f2d45d8ed51e329fb98c.png)
+[Contexto 8](../../assets/originals/7476d1abd696985da3569be62119f48ded6cbf89f48e509703df5bd2d9bb3f96.png)
+
