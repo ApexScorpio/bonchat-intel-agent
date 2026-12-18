@@ -7096,3 +7096,292 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/62836ace59dfd2c4bf52a4d2ca687a051b5deb525c1699040c051ec123a9cef9.png)
 [Contexto 8](../../assets/originals/5f314d8f26573e8df50496739080709a8121fcdcdab2d66789f3c533cd8d2f87.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/b51ddf406cb88af43b6c4f3149ca131af73060bc7e8d65630a394c4367913330.png)
+
+```text
+Ferr.:, [2026.12.17 21:06]
+Formulário
+
+Marcia, [2026.12.17 21:06]
+Formulário de Pedido de Reembolso de Despesas com Refeições de Grupo
+
+Nome do Requerente:
+Conta TIMI do Requerente:
+Data:
+Local:
+Número de Participantes no Jantar:
+Número de Novos Parceiros:
+Número de Pessoas a Aderir à Empresa:
+Objetivo do Jantar:
+Valor Estimado:
+
+Bruno, [2026.12.17 21:06]
+Jantar de natal para reunir a equipa num clima de alívio
+
+Anibal, [2026.12.17 21:06]
+jantar
+
+Gênero da Cruz, [2026.12.17 21:06]
+boa noite pessoal Timi
+
+Mariana, [2026.12.17 21:06]
+convidar amigos, preencher formulario, estimar o gasto no jantar, avisar ao gestor e tirar fotos durante o jantar
+
+Marco, [2026.12.17 21:06]
+preencher o formulário, tirar fotos e vídeos do jantar
+
+David, [2026.12.17 21:06]
+Preencher o formulário
+
+J.Victor, [2026.12.17 21:06]
+Preencher o formulário, fotos e video e enviar ao gestor
+
+Daisy, [2026.12.17 21:06]
+Não mexer de um lado para outro o garfo e faca
+
+Ligia, [2026.12.17 21:06]
+preencher o formulário  e não  quebrar nada
+
+Max, [2026.12.17 21:06]
+preencher o formulário, quantas pessoas e autorizaçao
+
+Gabriel, [2026.12.17 21:06]
+Tomar cuidado com a faca para nao ferir ninguem, tirar fotos e videos do momento.
+
+Irailde, [2026.12.17 21:06]
+boa noite
+
+Sara Santos, [2026.12.17 21:06]
+organização de jantar em família e amigos e fazer crescer a empresa
+
+OC, [2026.12.17 21:06]
+Preencher formulário aguardar autorização e fotos
+
+Soledade, [2026.12.17 21:06]
+preencher formulário
+
+Eva Horta, [2026.12.17 21:06]
+e não pide exeder25 por pessoa
+
+J.Victor, [2026.12.17 21:06]
+organização de jantar em família e amigos e fazer crescer a empresa
+
+Aliona, [2026.12.17 21:06]
+Organizar ou jantar dê Natal é não quebra Vose não paga pôr estrago
+
+Gustavo henrique, [2026.12.17 21:06]
+Preencher formulário, interagir com as pessoas
+
+Lucília, [2026.12.17 21:06]
+preencher o formulário
+
+Rick, [2026.12.17 21:06]
+preencher o formulario, tirar fotos e videos, enviar as fotos e videos ao gestor junto com as dispesas e claro n quebrar nada
+
+Salomé, [2026.12.17 21:06]
+primeiro preencher o formulário com alguma antecedência, depois no jantar, apresentar a TIMI e registar com fotos e vídeos. No final enviar para o gestor com a factura também
+
+Bruno, [2026.12.17 21:06]
+e não espetar garfos nem facas em ninguém
+
+Natalya 🌺, [2026.12.17 21:06]
+Preencher o formulário fotos e videos e mais parceiros
+
+Alice, [2026.12.17 21:06]
+preencher o formulário
+
+Rodrigo Carvalho, [2026.12.17 21:06]
+Reunir a equipe para muito se conhecer realmente e termos um convívio mais calmo e podermos ter um descontração entre amigos reais
+
+F.lopes, [2026.12.17 21:06]
+garfo no lado esquerdo faca na mão direita, não ferir algum membro com algum dos utensílios
+
+Elly, [2026.12.17 21:06]
+preencher o formulário, e não partir nada 😂
+
+kaue, [2026.12.17 21:06]
+Solicitar autorização 
+Tirar Fotos e vídeos 
+Envio reembolso
+
+Lucymar, [2026.12.17 21:06]
+preencher o formulário e avisar o número de pessoas
+
+seven, [2026.12.17 21:06]
+depois de fazer isso tudo é lavar as mãos
+
+V_Silva, [2026.12.17 21:06]
+Boa noite 
+Preencher o formulário, fotos e video e enviar ao gestor
+
+alan, [2026.12.17 21:06]
+primeiro preencher o formulário com alguma antecedência, depois no jantar, apresentar a TIMI e registar com fotos e vídeos. No final enviar para o gestor com a factura também]
+
+catarina, [2026.12.17 21:06]
+Preencher o formulário, tirar fotos e enviar ao gestor
+
+Tiago, [2026.12.17 21:06]
+😂😂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f314d8f26573e8df50496739080709a8121fcdcdab2d66789f3c533cd8d2f87.png)
+[Contexto 2](../../assets/originals/a5902441c02e9923ac2c43a05e3b915754345e804f69c4ef0cff0fad27aeafd3.png)
+[Contexto 3](../../assets/originals/c43dbb1049c5d10d2b42c9de9450faeeb3732fd3345ce4d03e013bcf2e3889c9.png)
+[Contexto 4](../../assets/originals/f29fcb7a602034a82f1ff362e46ff6039a851357c19887ad34b699eae5a613bf.png)
+[Contexto 5](../../assets/originals/618a9186e1ad6f9d297dedf4081e1bd558b97ac2643f27bf71b26141409ea929.png)
+[Contexto 6](../../assets/originals/6e3d453647564cac79a1d9855a10cde59ef99c804e550c7b1db9915e46ee9df8.png)
+[Contexto 7](../../assets/originals/8dddec1e1db97ab0d8437f5ababd70b466e8dc7a9e8d2a97652c157d4a26ef39.png)
+[Contexto 8](../../assets/originals/b51ddf406cb88af43b6c4f3149ca131af73060bc7e8d65630a394c4367913330.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/8d9250688223afbc70e13aee0efe31b875caf5fc6640a7d45d8bae53f7b0579a.png)
+
+```text
+Dora, [2026.12.17 21:04]
+boa noite
+
+bruno silva, [2026.12.17 21:04]
+presente
+
+Solange, [2026.12.17 21:04]
+👍
+
+melo, [2026.12.17 21:04]
+Confraternização
+
+Ramos, [2026.12.17 21:04]
+boa noite
+
+Paulo, [2026.12.17 21:04]
+Presente
+
+Lena Reis, [2026.12.17 21:04]
+sim
+
+YARA VARELA, [2026.12.17 21:04]
+Atribuição de prémios para os melhores deste ano 2026👏👏
+
+Santos, [2026.12.17 21:04]
+Boa noite
+
+Soledade, [2026.12.17 21:04]
+sim
+
+Natércia, [2026.12.17 21:04]
+Sm
+
+Rutinha, [2026.12.17 21:04]
+confraternização
+
+Jorgedias, [2026.12.17 21:04]
+ah essa do jantar de natal 😉 já me lembrei 🤣
+
+Correia2026, [2026.12.17 21:04]
+presente
+
+Theodore, [2026.12.17 21:04]
+Esta noite é a mesma rotina de sempre. Vou enviar um prémio da sorte. Quem tiver o número final 88 pode receber uma recompensa em dinheiro de 30 dólares.
+
+Theodore, [2026.12.17 21:04]
+Sim
+
+Theodore, [2026.12.17 21:05]
+Digam-me quais são as regras do jantar.
+
+Maria, [2026.12.17 21:05]
+organizar um jantar de natal pra promover interação
+
+Ana Paula, [2026.12.17 21:05]
+nao quebrar nada kkkk
+
+Daisy, [2026.12.17 21:05]
+Preencher o formulário
+
+Eva Horta, [2026.12.17 21:05]
+preecher o formulário
+
+Da Silva, [2026.12.17 21:05]
+preencher o formulário,3 fotos e 1 video
+
+Daisy, [2026.12.17 21:06]
+Não quebrar loiças
+
+Silvia Marjineanu, [2026.12.17 21:06]
+lavar as maos
+
+Gustavo Gomes, [2026.12.17 21:06]
+tem que preencher os dados do questionário de autorização da empresa , informar quantas pessoas são e aguardar a autorização do gestor
+
+Albertino Costa, [2026.12.17 21:06]
+Boa noite
+
+Preciosa Correia, [2026.12.17 21:06]
+nao balançar os talheres
+
+Jacyra Sebastião, [2026.12.17 21:06]
+Comer com garfo no lado esquerdo e faca direito, não agredir membros
+
+Eva Horta, [2026.12.17 21:06]
+1 vidio e fotos
+
+jhordan, [2026.12.17 21:06]
+Preencher o formulário
+
+Paulo, [2026.12.17 21:06]
+interacção da equipa e confraternização
+
+Ilto, [2026.12.17 21:06]
+Preencher o formulário, fotos e video e enviar ao gestor
+
+Amaral, [2026.12.17 21:06]
+Não quebrar nada
+
+Ferr.:, [2026.12.17 21:06]
+Formulário
+
+Marcia, [2026.12.17 21:06]
+Formulário de Pedido de Reembolso de Despesas com Refeições de Grupo
+
+Nome do Requerente:
+Conta TIMI do Requerente:
+Data:
+Local:
+Número de Participantes no Jantar:
+Número de Novos Parceiros:
+Número de Pessoas a Aderir à Empresa:
+Objetivo do Jantar:
+Valor Estimado:
+
+Bruno, [2026.12.17 21:06]
+Jantar de natal para reunir a equipa num clima de alívio
+
+Anibal, [2026.12.17 21:06]
+jantar
+
+Gênero da Cruz, [2026.12.17 21:06]
+boa noite pessoal Timi
+
+Mariana, [2026.12.17 21:06]
+convidar amigos, preencher formulario, estimar o gasto no jantar, avisar ao gestor e tirar fotos durante o jantar
+
+Marco, [2026.12.17 21:06]
+preencher o formulário, tirar fotos e vídeos do jantar
+
+David, [2026.12.17 21:06]
+Preencher o formulário
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b51ddf406cb88af43b6c4f3149ca131af73060bc7e8d65630a394c4367913330.png)
+[Contexto 2](../../assets/originals/7968234adf26c9bda8c348cf69a172134b51137de280a9c428f523e99c9d8c26.png)
+[Contexto 3](../../assets/originals/d366cc924450df6ca08942581c96a10d3add7f40fa900406982ace39d92637cc.png)
+[Contexto 4](../../assets/originals/0b758ceb75e376d53282934f34aa4fed68eb7f8cbec577b049f324f5a5c43b9e.png)
+[Contexto 5](../../assets/originals/5fa9bee19a06a30e4deb469bd81c643040011bf55d9c9d0a9435cc2c9ff8fae6.png)
+[Contexto 6](../../assets/originals/938caabc73aefbbfc356e3e96f36572ccf5f1c554a7671eea2b91911c3f3ef88.png)
+[Contexto 7](../../assets/originals/1d03af1cf01d2de743313fbf2a3488c1b328579019c3175528143f7fc264d546.png)
+[Contexto 8](../../assets/originals/8d9250688223afbc70e13aee0efe31b875caf5fc6640a7d45d8bae53f7b0579a.png)
+
