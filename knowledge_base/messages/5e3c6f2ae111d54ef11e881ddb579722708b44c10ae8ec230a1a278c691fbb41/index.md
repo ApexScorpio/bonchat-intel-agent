@@ -4524,3 +4524,170 @@ Paulo, [2026.12.17 21:21]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/3fd0af370d4e3d32fefbc5fed39cbe23f964cd57552864f2530d363c9b206c98.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/f5fda47bc873d622861d6da1a1890b56a9cab691d08eafdba9458aa2a04eea25.png)
+
+```text
+Sílvia Diogo, [2026.12.17 21:21]
+até 20000 dólares
+
+Miguel, [2026.12.17 21:21]
+20.000
+
+Antonio Cabello, [2026.12.17 21:21]
+Os prêmios e o dinheiro é para quem luta honestamente e trabalha para isso
+
+Alessandro, [2026.12.17 21:21]
+10 dolar
+
+Paulo Ramalho, [2026.12.17 21:21]
+2000
+
+Gilberto, [2026.12.17 21:21]
+20 mil usdt
+
+Tiago, [2026.12.17 21:21]
+2000 usdt
+
+Rodrigo Carvalho, [2026.12.17 21:21]
+20000$
+
+Ferr.:, [2026.12.17 21:21]
+Mkkkk
+
+Machado, [2026.12.17 21:21]
+quero comprar uma casa no campo
+
+Luciana Monteiro, [2026.12.17 21:21]
+2000
+
+Ferr.:, [2026.12.17 21:21]
+Show
+
+kawã, [2026.12.17 21:21]
+20 mil ust
+
+Anna Sofia, [2026.12.17 21:21]
+100 dólar
+
+Boy on Fleek, [2026.12.17 21:21]
+Sim, fiquei a saber hoje na Live TIMI no YouTube .. 😳😳
+
+Paulo Ramalho, [2026.12.17 21:21]
+20000
+
+Theodore, [2026.12.17 21:21]
+Prémio de Melhor Proatividade do Ano: 20.000 USDT (3 pessoas)
+Prémio de Melhor Equipa do Ano: 8.000 USDT (5 pessoas)
+Prémio de Melhor Agente do Ano: 2.000 USDT (30 pessoas)
+Prémio de Melhor Líder MALL do Ano: 1.000 USDT (30 pessoas)
+
+Tatss, [2026.12.17 21:21]
+2000
+
+Lucília, [2026.12.17 21:21]
+1000 USDT para parceiros
+
+Solange, [2026.12.17 21:21]
+😂😂😂😂
+
+Irailde, [2026.12.17 21:21]
+2000 dólares
+
+Paulo, [2026.12.17 21:21]
+10.000 dólares
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3fd0af370d4e3d32fefbc5fed39cbe23f964cd57552864f2530d363c9b206c98.png)
+[Contexto 2](../../assets/originals/bffcbf39e0ebaeb2977faf3eefc5e6d2f1547b1b612e27760d26a742f062c803.png)
+[Contexto 3](../../assets/originals/1a9e6b30df3777b9e49fd3d4ad3c78f6a472281eb01fd5015c75f44b48026938.png)
+[Contexto 4](../../assets/originals/b3d6e5ee1bd7d91c38781ecca6f2650a62c76bbca4e9b6dba8f40ce08fc3a282.png)
+[Contexto 5](../../assets/originals/09568ac5a3f083d1231e9924910ce022e71f85acc4c7785939fd1ea8e87044e1.png)
+[Contexto 6](../../assets/originals/0ff55c5a9f76923c47de1b6bde6e22e6fdbd521a1d0b18cdfe806a35acb103bf.png)
+[Contexto 7](../../assets/originals/44a3f0dec83d8b347056dfe6ac816b72e8d640616b99be1687c3b53e854b9e91.png)
+[Contexto 8](../../assets/originals/f5fda47bc873d622861d6da1a1890b56a9cab691d08eafdba9458aa2a04eea25.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/85609eeb0bb9702cf796436de5ebd6c7f03c0d5d15043be01124cc22728b7c36.png)
+
+```text
+Alex Brandao, [2026.12.17 21:21]
+[ Foto ]
+
+Marcia, [2026.12.17 21:21]
+2000
+
+Priscila, [2026.12.17 21:21]
+1000
+
+Rick, [2026.12.17 21:21]
+20000 usdt
+
+Guilherme, [2026.12.17 21:21]
+20 mil usdt
+
+maria quintinhas, [2026.12.17 21:21]
+eu quero redormar a minha casa
+
+Fernanda, [2026.12.17 21:21]
+sim ⁶⁷
+
+Aliona, [2026.12.17 21:21]
+eu não preciso dê um camião só um pouco pára um carro
+
+Vanessa Cardoso, [2026.12.17 21:21]
+quero independência
+
+borges, [2026.12.17 21:21]
+400000
+
+Denis Cabral, [2026.12.17 21:21]
+temos que encontrar aquela carrinha 🤷‍♂️🤑
+
+Marco, [2026.12.17 21:21]
+parceiros 1000 dólares
+
+Sílvia Diogo, [2026.12.17 21:21]
+até 20000 dólares
+
+Miguel, [2026.12.17 21:21]
+20.000
+
+Antonio Cabello, [2026.12.17 21:21]
+Os prêmios e o dinheiro é para quem luta honestamente e trabalha para isso
+
+Alessandro, [2026.12.17 21:21]
+10 dolar
+
+Paulo Ramalho, [2026.12.17 21:21]
+2000
+
+Gilberto, [2026.12.17 21:21]
+20 mil usdt
+
+Tiago, [2026.12.17 21:21]
+2000 usdt
+
+Rodrigo Carvalho, [2026.12.17 21:21]
+20000$
+
+Ferr.:, [2026.12.17 21:21]
+Mkkkk
+
+Machado, [2026.12.17 21:21]
+quero comprar uma casa no campo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5fda47bc873d622861d6da1a1890b56a9cab691d08eafdba9458aa2a04eea25.png)
+[Contexto 2](../../assets/originals/e300bb6a782098b3888ff68c62881ab64b2a53dbd2b2900f55c84886e8cc4ad8.png)
+[Contexto 3](../../assets/originals/fc736225605bcd7b8b9b5e45e18515c308281103c6371b44c6c6d3bc15496660.png)
+[Contexto 4](../../assets/originals/2937d5c2a46b1ac945a61bf229ae23b5f03aed8b6d021e9f52cc39ed075fb6c8.png)
+[Contexto 5](../../assets/originals/4ec34443e7bba41b94554c4912ae9d7d3f08f47ef25c96f69b14db6fb0641e7e.png)
+[Contexto 6](../../assets/originals/bd16e01231b7309d47627584b1c6db6a98c08945367d594b0ae8118aedc3efc6.png)
+[Contexto 7](../../assets/originals/ddb5f88c11d71faf19313c897f9cb00804a6b467f97a3cdf885b4df511541af8.png)
+[Contexto 8](../../assets/originals/85609eeb0bb9702cf796436de5ebd6c7f03c0d5d15043be01124cc22728b7c36.png)
+
