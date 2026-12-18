@@ -743,3 +743,161 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/52ceeb777799c78ff29bfb4bebb2e369e091b7f3af5092f118488ba6bb736773.png)
 [Contexto 8](../../assets/originals/188c5f255d9a7e5bb0aa3460e841a205ca12e418ccd2e2890dc19bdfb23ed900.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/d686ce7f70a3cb03dfea80f302d0f2b8da59adec6f7b136126bcef52649b8fd0.png)
+
+```text
+Yolanda, [2026.12.17 21:20]
+[ Foto ]
+
+Edgar, [2026.12.17 21:20]
+eu vejo porqie colocam informaçoes importantes para quem entra de novo e nao as ve porque e so escrito boa npite,bom dia,boa tarde
+
+Nayra Andrade, [2026.12.17 21:20]
+Também concordo 🤝👊🫵👏👏
+
+Rosélia, [2026.12.17 21:20]
+[ Foto ]
+
+Raul Carvalho, [2026.12.17 21:20]
+Na verdade muitas tarefas diárias podem dar pontos o importante é participar ativamente e concluir as tarefas com seriedade
+
+Raul Carvalho, [2026.12.17 21:21]
+[ Foto ]
+
+Carol, [2026.12.17 21:21]
+Quando entrei havia muita informação e estava espalhada por todo o lado por isso decidi fazer um guia para me ajudar a estudar a informação e a ter tudo à mão.
+
+Eu vou tentar partilhas todas as semanas pelo menos porque há sempre gente nova no grupo que pode não conhecer o manual 😊😊
+
+E podem guardar nos favoritos para quando tiveres alguém novo na equipa, podem partilhar logo o ficheiro com eles! 😉😉
+
+Carol, [2026.12.17 21:21]
+[ Arquivo : Manual Timi.pdf ]
+
+Lopes, [2026.12.17 21:21]
+[ Foto ]
+
+Edgar, [2026.12.17 21:21]
+nao adianta esse senor nao qier saber disso nem com preender as pessoas que entram para a timi e querem aprender
+
+bastos, [2026.12.17 21:21]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:21]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52dc16d4e29cefbaf5e576b71df026503ea247d828c06d3277f998ad4e1165c8.png)
+[Contexto 2](../../assets/originals/e29dabe4c32d6285b1fff90d626e52f7eec834c25f8c5b82e26ebdbc4b350c86.png)
+[Contexto 3](../../assets/originals/f513f89c184d5aefae2c5ba470870acd4deb3c7010b2f18f1b976e9ff8c5f6ee.png)
+[Contexto 4](../../assets/originals/753e7296fde391c9eaaf1b54d13b09d877f96c44a3f743a4cb7e80181b3f5567.png)
+[Contexto 5](../../assets/originals/e23a9156179b2c7ffa98a46f824b6cd415ab17796379c3074bd47032ed0bdac3.png)
+[Contexto 6](../../assets/originals/1a803c38d8fa3a2385986fb994ac38ebcc159fb86f682862e582abdd1274a580.png)
+[Contexto 7](../../assets/originals/51a165c2ff844404b56abda9918ef46c500cb674981b5be1aaeb1578776145c4.png)
+[Contexto 8](../../assets/originals/d686ce7f70a3cb03dfea80f302d0f2b8da59adec6f7b136126bcef52649b8fd0.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/d00cd3d8d2ae1e66953fa3f2750e727152180730e01054639ee132ea2743cac3.png)
+
+```text
+deadsix227, [2026.12.17 21:12]
+[ Foto ]
+
+deadsix227, [2026.12.17 21:12]
+bom dia timo
+
+RRego, [2026.12.17 21:13]
+quando o diretor Jonathan ou qualquer gestor quiser que não haja saudações, eles próprios dizem.
+apenas bloqueiam o chat
+
+Cristorrone, [2026.12.17 21:14]
+boa noite
+
+Rayane, [2026.12.17 21:14]
+boa noite
+
+Edgar, [2026.12.17 21:14]
+vou le dizer novamente,foi o gestor que colocou esse aviso
+
+Jorge Freitas, [2026.12.17 21:15]
+Boa noite
+
+Mariane, [2026.12.17 21:16]
+Presente
+
+Douglas Godoi, [2026.12.17 21:17]
+Boa noite
+
+Jessica, [2026.12.17 21:17]
+ola
+
+Eduardo, [2026.12.17 21:17]
+ola uma boa noite pra todos
+
+Cristiane, [2026.12.17 21:17]
+Olá
+
+Francisco, [2026.12.17 21:17]
+Quero saber como devo acumular pontos normalmente
+
+Carlosh3, [2026.12.17 21:18]
+boa noite a todos!
+
+RRego, [2026.12.17 21:18]
+Edgar, eu acho que não se deve dar saudações depois de começar a reunião.
+agora antes ou depois da reunião não vejo nenhum problema.
+
+miranda, [2026.12.17 21:18]
+presente
+
+diego, [2026.12.17 21:19]
+presente
+
+frances, [2026.12.17 21:19]
+.👀
+
+frances, [2026.12.17 21:19]
+good night
+
+Gustavo Saraiva, [2026.12.17 21:19]
+Em nenhum momento se pode enviar saudações esta é uma notificação do administrador
+
+Richard, [2026.12.17 21:19]
+presente
+
+joão miguel, [2026.12.17 21:19]
+presente
+
+Vítor, [2026.12.17 21:19]
+Oi
+
+frances, [2026.12.17 21:19]
+pode ser em outro idioma
+
+Yolanda, [2026.12.17 21:20]
+[ Foto ]
+
+Edgar, [2026.12.17 21:20]
+eu vejo porqie colocam informaçoes importantes para quem entra de novo e nao as ve porque e so escrito boa npite,bom dia,boa tarde
+
+Nayra Andrade, [2026.12.17 21:20]
+Também concordo 🤝👊🫵👏👏
+
+Rosélia, [2026.12.17 21:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48782669e738501995b0b5699df0de11b7205bf7bc765f616060bf196b2c6c7c.png)
+[Contexto 2](../../assets/originals/4f846d3046a7a403b49b09fc08d9f495ffacaffe1ca18fb147431a8b5df11422.png)
+[Contexto 3](../../assets/originals/adaa38324bfbe926e283514f4803c1ec4fb689a2462278885cd02fcb919e1cf5.png)
+[Contexto 4](../../assets/originals/d2e3a76b70669c51414be90b2f38c70cc95ff552543e560cb6313942e612b20f.png)
+[Contexto 5](../../assets/originals/b66ece4160fab76d825b085899496a7bf26ec24a17061b17e0ab7712b50806fe.png)
+[Contexto 6](../../assets/originals/d29c95e648d0ddffff61b435b9ccd8d35f8c0315308080ca4a9f2e4ddd4c6e27.png)
+[Contexto 7](../../assets/originals/3f0767b57725741cf8d0ebe8f23ce7b6fcff63873443ea864f4c39e4b62c8039.png)
+[Contexto 8](../../assets/originals/d00cd3d8d2ae1e66953fa3f2750e727152180730e01054639ee132ea2743cac3.png)
+
