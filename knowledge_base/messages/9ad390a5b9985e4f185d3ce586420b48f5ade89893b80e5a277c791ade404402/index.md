@@ -39,3 +39,243 @@ Pedimos a todos os parceiros que partilhem atempadamente esta boa notícia com o
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/4acbf956ec3a93a8a191e957c10e47116a820d01782494c3628cc0304cb374f1.png)
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/4f2a66ab94f66e231f4e07b3faa06f0a5a3d709cb706127408ef01deb6eba8c9.png)
+
+```text
+TIMI, [2026.12.17 22:45]
+🎉 O jantar da TIMI não é apenas um encontro acolhedor, mas também um novo ponto de partida para o intercâmbio da equipa, a partilha de experiências e o crescimento conjunto!
+
+Esperamos que todos participem ativamente, comuniquem proativamente, aprofundem o conhecimento mútuo e criem mais oportunidades de desenvolvimento na comunicação e na cooperação! 💪
+
+TIMI, [2026.12.17 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:47]
+🔥🔥🔥Através da comunicação cara a cara, partilham-se experiências, aprendem-se métodos e resolvem-se problemas, para que mais parceiros aprendam uns com os outros e progridam em conjunto. Esperamos que todos participem ativamente em atividades presenciais, partilhem proativamente experiências e, de mãos dadas, impulsionem um melhor desenvolvimento da equipa! 💪
+
+TIMI, [2026.12.17 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:48]
+🎉🎉Parabéns ao Diogo pela promoção a SS Elite!
+💰 Obteve com sucesso 1000 USDT de recompensa Elite por formação de equipa! 💰
+
+TIMI, [2026.12.17 22:48]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:48]
+🎉🎉🎉A membro da equipa do gestor Alexey, Sharon, em um mês, expandiu a equipa de 5 para 40 pessoas e recebeu do Alexey a recompensa de um iPhone 18.
+
+Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+TIMI, [2026.12.17 22:49]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:49]
+🚀🚀🚀Queres saber como alcançar um rendimento mensal superior a 2500 euros na TIMI?
+
+Através deste vídeo podes aprender que, na verdade, só precisas de completar 3 passos. Esperamos que todos possam, através da aprendizagem e da ação, obter um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.17 22:49]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:50]
+[ Foto ]
+
+TIMI, [2026.12.17 22:51]
+Boa notícia! Boa notícia!
+
+🎁 1. O recomendante pode receber uma recompensa extra de 50% pelo recrutamento!
+
+Recrutar T3 — recompensa original de 56 USDT — agora 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — agora 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — agora 607,5 USDT
+
+🎁 2. Benefícios para novos parceiros:
+
+Novo parceiro que compra o dispositivo T3: pode usufruir de experiência com o dispositivo T4 durante 3 dias
+
+Novo parceiro que compra o dispositivo T4: pode usufruir de experiência com o dispositivo T5 durante 5 dias
+
+Novo parceiro que compra o dispositivo T5: pode usufruir de experiência com o dispositivo T6 durante 7 dias
+
+📅 Período da atividade: restam 3 dias
+
+Pedimos a todos os parceiros que partilhem atempadamente esta boa notícia com os membros da equipa e com os amigos interessados que vos rodeiam, para se ajudarem uns aos outros, novos e antigos parceiros, a receber em conjunto os benefícios da empresa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4acbf956ec3a93a8a191e957c10e47116a820d01782494c3628cc0304cb374f1.png)
+[Contexto 2](../../assets/originals/2f7bc72836f4c5720665a0d7b635d0ce9189f39d549386f46dc47560147b4a2d.png)
+[Contexto 3](../../assets/originals/81b73d4cbb1dec8b79e59bdadb81c690dbe5852f3882531bdcfff440380ded46.png)
+[Contexto 4](../../assets/originals/a1ed1a834acd8ba2b01793a1aa102eed621ea8d75dec20b3c539698df320fdd7.png)
+[Contexto 5](../../assets/originals/7d072838c4ea9c56c67cb28c56cc0581d38cb060b0814a4d46519577ea8f3e0d.png)
+[Contexto 6](../../assets/originals/7c99c3d42878ae602be7a586dc0465018ad866df594154da0255175d5a001ff9.png)
+[Contexto 7](../../assets/originals/6fc1790f40ebdc79a38c1357f34b06fe2f9a3672d0f89ec4ce335a18d789f77b.png)
+[Contexto 8](../../assets/originals/4f2a66ab94f66e231f4e07b3faa06f0a5a3d709cb706127408ef01deb6eba8c9.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/a1368acb8352b78213accf5dedd57a6969e678f884c0664492042f046699ccc8.png)
+
+```text
+RM, [2026.12.17 22:29]
+[ Foto ]
+
+Rodrigo, [2026.12.17 22:29]
+a todos
+
+Francisco, [2026.12.17 22:29]
+Eu pretendo dar mais importância aos treinamentos e às reuniões de equipe daqui para frente
+
+Silvestre Bettencourt Huerta, [2026.12.17 22:30]
+Assim é muito bom os pontos precisam ser acumulados no dia a dia e as reuniões também precisam de participação séria espero que todos possam entender as regras fazer bem o seu trabalho e deixar a cooperação da equipe mais fluida
+
+TIMI, [2026.12.17 22:39]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:41]
+📌📌📌Este vídeo apresenta em detalhe as cinco principais estratégias de desenvolvimento de mercado da TIMI em Portugal.
+
+Através deste vídeo, todos poderão compreender de forma mais completa a disposição de mercado e o modelo de cooperação da TIMI.
+
+Para conhecer uma plataforma, não basta olhar para o seu plano de desenvolvimento; é também necessário verificar com seriedade as suas qualificações de operação, as regras de rendimento e as garantias dos fundos. Depois de verem o vídeo, acredito que todos terão uma compreensão mais clara da TIMI!
+
+TIMI, [2026.12.17 22:42]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:42]
+🎉 Parabéns ao parceiro Fernando, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Podem ver o conteúdo do vídeo para aprender a gerir melhor a equipa e ajudar-se a ser promovido a um nível de agente mais elevado.
+
+TIMI, [2026.12.17 22:42]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:42]
+👏👏 Ao juntar-se à TIMI há apenas dois meses, ele partilhou os seus ganhos por ter participado no desafio de equipa: conseguiu receber um iPhone 18 Pro Max no valor de 2400 euros, bem como uma recompensa de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os seus objetivos e melhorem ativamente as suas capacidades. A próxima pessoa a alcançar uma honra podes ser tu!
+
+TIMI, [2026.12.17 22:43]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:43]
+🔥🔥🔥Parabéns ao agente Natalino, da equipa do gestor Theodore, por ter ganho um cartão de experiência T7 no sorteio da sorte do grupo de elite.
+
+TIMI, [2026.12.17 22:43]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:45]
+🎉 O jantar da TIMI não é apenas um encontro acolhedor, mas também um novo ponto de partida para o intercâmbio da equipa, a partilha de experiências e o crescimento conjunto!
+
+Esperamos que todos participem ativamente, comuniquem proativamente, aprofundem o conhecimento mútuo e criem mais oportunidades de desenvolvimento na comunicação e na cooperação! 💪
+
+TIMI, [2026.12.17 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:47]
+🔥🔥🔥Através da comunicação cara a cara, partilham-se experiências, aprendem-se métodos e resolvem-se problemas, para que mais parceiros aprendam uns com os outros e progridam em conjunto. Esperamos que todos participem ativamente em atividades presenciais, partilhem proativamente experiências e, de mãos dadas, impulsionem um melhor desenvolvimento da equipa! 💪
+
+TIMI, [2026.12.17 22:48]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f2a66ab94f66e231f4e07b3faa06f0a5a3d709cb706127408ef01deb6eba8c9.png)
+[Contexto 2](../../assets/originals/e866ab2b981f919893e87e5a7db35aff8b42e1ad24315dba1f3b7e7b84bbc8de.png)
+[Contexto 3](../../assets/originals/ef4b9d7424c0551ac0b3da7e6e0eb9a051a8ee4e10bbea79446ab97a0ff1881f.png)
+[Contexto 4](../../assets/originals/53dc155d51c9eab3d69938f44c5244e9c51768cdfb9f739800c80f7771eeaa4b.png)
+[Contexto 5](../../assets/originals/c10cb086630f1d94ef9bb4285901d9a4e6147d38ae715928fc3bf4a0b12ba8df.png)
+[Contexto 6](../../assets/originals/7ab7b222bcffbc486769aed6b0d05d6bd245dadb5c44223fc71f57e9b23de41c.png)
+[Contexto 7](../../assets/originals/f6088840292ef7cd542b62a915ec4b123436e90ff4be31d28eeb440df9671e4d.png)
+[Contexto 8](../../assets/originals/a1368acb8352b78213accf5dedd57a6969e678f884c0664492042f046699ccc8.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/7625249175a57f3612cf98561c1202360b806308a603e124d5beddb82fb4ce77.png)
+
+```text
+Edgar, [2026.12.17 22:24]
+póis n devem entender portugues
+
+Gustavo Saraiva, [2026.12.17 22:25]
+Na imagem que eu compartilhei há como aumentar pontos ou ter pontos descontados
+
+Raul Carvalho, [2026.12.17 22:25]
+Abaixo de 30 pontos a imagem também indica que pode haver devolução da diferença do dispositivo e encerramento da cooperação essa regra todos precisam entender bem
+
+Francisco, [2026.12.17 22:26]
+Parece que os pontos realmente não podem ser ignorados pequenos descuidos do dia a dia também podem afetar a avaliação final
+
+Richard, [2026.12.17 22:26]
+regra interessante , bom saber delas , sou novo e busco aprender todos os dias mais , agradeço pessoal 🙂
+
+Edgar, [2026.12.17 22:26]
+existe uma formacao certo? quando e dada essa formação?
+
+TIMI, [2026.12.17 22:26]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:26]
+📌 📌 📌 Quando escolhes pesquisar a TIMI no ChatGPT, só consegues obter algumas informações;
+quando escolhes a TIMI, o que recebes é um rendimento real.
+
+Cardoso, [2026.12.17 22:27]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Paulo Jorge, [2026.12.17 22:28]
+Alexey, o melhor do ano!!!
+
+Gustavo Saraiva, [2026.12.17 22:28]
+Quando você acabou de entrar na TIMI o gerente vai convidar você para participar da reunião de treinamento de três dias se você não conseguir concluir a reunião de treinamento vai ficar sempre naquele grupo até aprender para poder entrar no próximo grupo e organizar treinamentos de equipe posteriormente também pode aumentar os pontos
+
+Silvestre Bettencourt Huerta, [2026.12.17 22:28]
+Sim cultivar o hábito de responder a tempo e participar das reuniões pontualmente vai evitar muitos transtornos
+
+Raul Carvalho, [2026.12.17 22:29]
+Todos também podem lembrar uns aos outros quando encontrarem regras que não entendem confirmar com o gerente a tempo
+
+Rodrigo, [2026.12.17 22:29]
+boa noite
+
+RM, [2026.12.17 22:29]
+[ Foto ]
+
+Rodrigo, [2026.12.17 22:29]
+a todos
+
+Francisco, [2026.12.17 22:29]
+Eu pretendo dar mais importância aos treinamentos e às reuniões de equipe daqui para frente
+
+Silvestre Bettencourt Huerta, [2026.12.17 22:30]
+Assim é muito bom os pontos precisam ser acumulados no dia a dia e as reuniões também precisam de participação séria espero que todos possam entender as regras fazer bem o seu trabalho e deixar a cooperação da equipe mais fluida
+
+TIMI, [2026.12.17 22:39]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:41]
+📌📌📌Este vídeo apresenta em detalhe as cinco principais estratégias de desenvolvimento de mercado da TIMI em Portugal.
+
+Através deste vídeo, todos poderão compreender de forma mais completa a disposição de mercado e o modelo de cooperação da TIMI.
+
+Para conhecer uma plataforma, não basta olhar para o seu plano de desenvolvimento; é também necessário verificar com seriedade as suas qualificações de operação, as regras de rendimento e as garantias dos fundos. Depois de verem o vídeo, acredito que todos terão uma compreensão mais clara da TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a1368acb8352b78213accf5dedd57a6969e678f884c0664492042f046699ccc8.png)
+[Contexto 2](../../assets/originals/11c10de1cc8d16914c042382f4b3b1beb6469c3fa6b7c3d65c0c885b96b9df63.png)
+[Contexto 3](../../assets/originals/b4af3f32f2f6d0a2522320dc20d4ff5a86f9b9722636388f60f327768dc7a66f.png)
+[Contexto 4](../../assets/originals/e31e40c357127c84e9ebf50d68a025c7d015eef15e9feaea686138342f9d3fdb.png)
+[Contexto 5](../../assets/originals/7aaf0efa9dc4d38c34a71c718d33e3b8e7d1e75f5d6b26a40822d8ffb741447e.png)
+[Contexto 6](../../assets/originals/7835d77ac9af9df78a4bb3c97404a97472f6b9a9bede8dd624b035bc0775ef55.png)
+[Contexto 7](../../assets/originals/d97be097ce5f355225aef3a186fe5d6a2f9073eee68d9db50456f811e24c6176.png)
+[Contexto 8](../../assets/originals/7625249175a57f3612cf98561c1202360b806308a603e124d5beddb82fb4ce77.png)
+
