@@ -3514,3 +3514,261 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4d31e124f91528ff7cdcc6e79c530ef5397aed8eed0cd772fb82cb7b27597e9d.png)
 [Contexto 8](../../assets/originals/a1fa00b9a607b269dea5d6a4a8108fc222e36f813ae2fcf70a6dfb9d3c19ea80.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/d47b9fa1ca008652b9d7638f9d6de3b08caf9f036242608337b3e324268adc45.png)
+
+```text
+Aline, [2026.12.17 21:25]
+Pode mandar praqui sff. Não me importo 🤗
+
+Xiomara, [2026.12.17 21:25]
+eu
+
+Fonseca, [2026.12.17 21:25]
+vamos sim
+
+Brito, [2026.12.17 21:25]
+Sssiiimmmm
+
+OC, [2026.12.17 21:25]
+Irei fazer o possível para que isso aconteça
+
+Borralho, [2026.12.17 21:25]
+Eu
+
+Fonseca, [2026.12.17 21:25]
+eu
+
+Theodore, [2026.12.17 21:25]
+A seguir, todos são bem-vindos a vir ter comigo para definir objetivos. Seja o que for que queiras, podes desafiar-me: dinheiro em espécie, telemóvel, carro, avião, canhão.
+
+Ligia, [2026.12.17 21:25]
+vamos sim
+
+Rodrigo Carvalho, [2026.12.17 21:25]
+DE MELHOR GESTOR COM CERTEZA VOCÊ GANHA MEU PATRÃO 👍🏻
+
+kaue, [2026.12.17 21:25]
+Eu
+
+Olga, [2026.12.17 21:25]
+sim
+
+Ana Paula, [2026.12.17 21:25]
+kkkkk canhão
+
+bi, [2026.12.17 21:25]
+Há alguém que não queira?
+
+Liliana, [2026.12.17 21:25]
+sim patrão
+
+Salomé, [2026.12.17 21:25]
+canhão 😂😂😂😂
+
+Dennis Adones, [2026.12.17 21:25]
+🚀🚀🚀
+
+Ferr.:, [2026.12.17 21:25]
+Eu já tenho o meu objetivo
+
+Theodore, [2026.12.17 21:25]
+O avião e o canhão são brinquedos. Não se enganem.
+
+barata, [2026.12.17 21:25]
+Eukkkkk canhão
+
+abel orlando, [2026.12.17 21:25]
+Carro
+
+Andrea Bispo, [2026.12.17 21:25]
+Como ganhar 25000E , como gerir a equipa e apoiar os parceiros,  sobre a mall,  sorbre organização de equipa, benefícios de subir de nível,  falou sobre nata e objectivo até ao fim de ano , sobre a mall e objectivos indinviduais e colectivo para 2027
+Premios de fim de ano.
+
+Cido, [2026.12.17 21:25]
+dinheiro 💰
+
+nunes, [2026.12.17 21:25]
+Reunião muito boa Teodoro
+
+Jorgedias, [2026.12.17 21:25]
+🤣🤣🤣🤣
+
+Solange, [2026.12.17 21:25]
+🤣🤣🤣🤣🤣
+
+seven, [2026.12.17 21:25]
+gostei
+
+Tiago, [2026.12.17 21:25]
+kkkk
+
+YARA VARELA, [2026.12.17 21:25]
+🤣🤣🤣
+
+Alexandra Salvador, [2026.12.17 21:25]
+Que maravilha 👏👏👏👏👏
+
+Ana Paula, [2026.12.17 21:25]
+aqui no Brasil acho q vou querer o canhão
+
+Sara Santos, [2026.12.17 21:26]
+🤣🤣
+
+FabioPires, [2026.12.17 21:26]
+😂😂😂
+
+Tania Martins, [2026.12.17 21:26]
+🤣🤣🤣🤣🤣
+
+Alexandre Souza - Brasil, [2026.12.17 21:26]
+kk
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a1fa00b9a607b269dea5d6a4a8108fc222e36f813ae2fcf70a6dfb9d3c19ea80.png)
+[Contexto 2](../../assets/originals/22e80aacadf807164d1999de854a790f893fb5487e1f77e24172a558505b2d72.png)
+[Contexto 3](../../assets/originals/3b67b74a0db59895d31c63832ba68bb447a8991b3e489adaf3d06a493413a29b.png)
+[Contexto 4](../../assets/originals/93d209d1f685bab2c7d31f2e8a5f047d167bf3c99b5aca9ac383dcd6fa8bd060.png)
+[Contexto 5](../../assets/originals/4cd88f82fe22cc8b28243c158bf1d589b885e57fa178dab9dfa455da4e4a5774.png)
+[Contexto 6](../../assets/originals/024876f43dd4d646ad59cb35491d26daf8b1dbcac18d765a4a83fd025462eafc.png)
+[Contexto 7](../../assets/originals/e29e482cebf1b758b81af9ca9281793ce84f151c13880a8380b24c91f9114481.png)
+[Contexto 8](../../assets/originals/d47b9fa1ca008652b9d7638f9d6de3b08caf9f036242608337b3e324268adc45.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/31aee9e2a343121a6b5598ea3c505eb35638b17c82fd37828c14bb13084ae1cd.png)
+
+```text
+Samuel, [2026.12.17 21:24]
+eu
+
+Diogo maia, [2026.12.17 21:24]
+Eu
+
+lopes, [2026.12.17 21:24]
+Sim
+
+Luciana Monteiro, [2026.12.17 21:24]
+eu
+
+Tania Martins, [2026.12.17 21:24]
+Denis, onde moras 🤣🤣🤣🤣🤣
+
+Welington, [2026.12.17 21:24]
+eu
+
+abel orlando, [2026.12.17 21:24]
+Theodore tem meu iban kkkkk
+
+Anna Sofia, [2026.12.17 21:24]
+euuu, quero ficar rica logo
+
+cabeça, [2026.12.17 21:24]
+eu
+
+Amaral, [2026.12.17 21:24]
+fix
+
+Alessandro, [2026.12.17 21:24]
+😩
+
+Theodore, [2026.12.17 21:24]
+Já senti o entusiasmo de todos. A nossa equipa tem de conquistar estes prémios.
+
+Said Ali, [2026.12.17 21:24]
+Eu😊🙋
+
+Cristina, [2026.12.17 21:24]
+eu
+
+Adaisa, [2026.12.17 21:24]
+eu
+
+Hugo, [2026.12.17 21:24]
+eu
+
+Ferr.:, [2026.12.17 21:24]
+Show
+
+Tatss, [2026.12.17 21:24]
+Eu
+
+Alexandra Salvador, [2026.12.17 21:24]
+E esta mesmo 🤪🤪🤪🤪🤪🤪🤪
+
+Miguel, [2026.12.17 21:24]
+É um bom valor
+
+Dennis Adones, [2026.12.17 21:24]
+Eu
+
+Laura, [2026.12.17 21:24]
+eu
+
+paulo h, [2026.12.17 21:24]
+Manda o prêmio aqui theodore kkkk
+
+Alessandro, [2026.12.17 21:24]
+😏
+
+Anizalda Pires, [2026.12.17 21:24]
+vamos sim
+
+Michele, [2026.12.17 21:24]
+eu
+
+Ediney007, [2026.12.17 21:25]
+eu
+
+Dora, [2026.12.17 21:25]
+vai dargeito de pagar contas atrasadas kkkk
+
+Fernanda, [2026.12.17 21:25]
+eu
+
+Junior Almeida, [2026.12.17 21:25]
+Estamos lutando junto contigo comandante
+
+Aline, [2026.12.17 21:25]
+Pode mandar praqui sff. Não me importo 🤗
+
+Xiomara, [2026.12.17 21:25]
+eu
+
+Fonseca, [2026.12.17 21:25]
+vamos sim
+
+Brito, [2026.12.17 21:25]
+Sssiiimmmm
+
+OC, [2026.12.17 21:25]
+Irei fazer o possível para que isso aconteça
+
+Borralho, [2026.12.17 21:25]
+Eu
+
+Fonseca, [2026.12.17 21:25]
+eu
+
+Theodore, [2026.12.17 21:25]
+A seguir, todos são bem-vindos a vir ter comigo para definir objetivos. Seja o que for que queiras, podes desafiar-me: dinheiro em espécie, telemóvel, carro, avião, canhão.
+
+Ligia, [2026.12.17 21:25]
+vamos sim
+
+Rodrigo Carvalho, [2026.12.17 21:25]
+DE MELHOR GESTOR COM CERTEZA VOCÊ GANHA MEU PATRÃO 👍🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d47b9fa1ca008652b9d7638f9d6de3b08caf9f036242608337b3e324268adc45.png)
+[Contexto 2](../../assets/originals/96b33fffb8c84194110c0760f5fdf6d412c9909f8b0a5498d6c54f8f4e67cf60.png)
+[Contexto 3](../../assets/originals/a753dc9a9fe8f53a814d5215b800ec22a03c0f5d311ca9d51f4f4b5edf73da99.png)
+[Contexto 4](../../assets/originals/9ac2a287d80945afcc57147efeb10d756857f57b99af8a7edb632a087117760a.png)
+[Contexto 5](../../assets/originals/6cbcfe22b2becf422e070ec43288621945cd353198f628e655fbfbc48dcd4dae.png)
+[Contexto 6](../../assets/originals/dc09cd8734757c24355d73ddbe77dccd0d3c7a9697497f6c59899bf0511e41e3.png)
+[Contexto 7](../../assets/originals/c07df2cc5eb730bed706d6c09a3252be047d74e259c770ded0d6daa04102d14c.png)
+[Contexto 8](../../assets/originals/31aee9e2a343121a6b5598ea3c505eb35638b17c82fd37828c14bb13084ae1cd.png)
+
