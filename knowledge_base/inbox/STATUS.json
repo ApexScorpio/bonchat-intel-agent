@@ -1,22 +1,21 @@
 {
-  "at": "2026-12-18T22:55:42.994489",
+  "at": "2026-12-18T23:35:24.879461",
   "mode": "text_only",
-  "shift": "RECUPERACAO_17_CAPTURA_RESTAURADA",
+  "shift": "RECUPERACAO_17_REALINHAMENTO_DRAG",
   "target_date": "2026-12-17",
   "collector_version": 6,
   "channels": {
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "scan_key": "fcd4292c98769a576f9da832cdf91133800dabafa704630274883c207af75991",
-      "frames": 998,
+      "scan_key": "5a06b4ddb2687dad1caac2c6fc4696a7455b327c14008c91cd8bc47e14e81d72",
+      "frames": 985,
       "native_blocks": 147,
       "native_error_count": 0,
       "native_text_complete": false,
       "native_message_copy_complete": false,
-      "normal_message_copy_complete": false,
-      "error_code": "NATIVE_BATCH_SELECTION_LOST"
+      "normal_message_copy_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -184,14 +183,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 4,
-    "native_copy_seconds": 25.23,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 2.808,
     "reused_frames": 0,
-    "guardian_wait_seconds": 8988.343,
-    "elapsed_seconds": 13074.953,
-    "native_batch_elapsed_seconds": 150.933,
-    "native_batch_views": 25,
-    "native_batch_messages": 69
+    "guardian_wait_seconds": 0.0,
+    "elapsed_seconds": 2004.875,
+    "native_batch_elapsed_seconds": 4.863,
+    "native_batch_views": 1,
+    "native_batch_messages": 10
   },
   "purpose": null,
   "scope_id": null,
@@ -1855,7 +1854,12 @@
       "channel": "TIMI--NO.08",
       "frames": 998,
       "captured_at": "2026-12-18T01:57:14.691367"
+    },
+    {
+      "scan_key": "5a06b4ddb2687dad1caac2c6fc4696a7455b327c14008c91cd8bc47e14e81d72",
+      "channel": "TIMI--NO.08",
+      "frames": 985,
+      "captured_at": "2026-12-18T01:57:14.691367"
     }
-  ],
-  "latest_native_commit": "df86d9bde393c2eb9a11a42e262cc39bcc7ad47a"
+  ]
 }
