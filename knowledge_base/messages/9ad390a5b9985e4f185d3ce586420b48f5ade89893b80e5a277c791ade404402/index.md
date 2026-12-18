@@ -1632,3 +1632,189 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cae08f81e7588fc045ffd262713ee05eab90017bb17129d68c91b80ab203e1e6.png)
 [Contexto 8](../../assets/originals/d4144957c439f917df353edfc24579e15e38e68f09522af979ed3d7e12de3f5c.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/d23ce1954a6f7fadae9e53467f6352f885433171260de65bebf2a70d5705f099.png)
+
+```text
+Edgar, [2026.12.17 20:38]
+[ Foto ]
+
+Elisa, [2026.12.17 20:39]
+qual o critério  de marcar presença  numa reunião  ou acessar o grupo.
+
+wesley, [2026.12.17 20:39]
+boa noite
+
+Edgar, [2026.12.17 20:39]
+[ Foto ]
+
+Martins, [2026.12.17 20:39]
+boa noite
+
+pedrini, [2026.12.17 20:39]
+boas noites
+
+Suzana Alcantara, [2026.12.17 20:39]
+Sim na imagem além da recompensa de promoção também está listada uma recompensa de equipe de 300 USDT além disso há comissões e recompensas de divulgação de diferentes projetos
+
+Edgar, [2026.12.17 20:40]
+[ Foto ]
+
+Edgar, [2026.12.17 20:40]
+[ Foto ]
+
+Edgar, [2026.12.17 20:40]
+pf leiam os avisos estao a prejudicar quem entrou de novo e quer ver as informaçoes
+
+Martins, [2026.12.17 20:40]
+ok
+
+Umo balde, [2026.12.17 20:40]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Silvestre Bettencourt Huerta, [2026.12.17 20:42]
+👏🏻👏🏻
+
+Suzana Alcantara, [2026.12.17 20:42]
+[ Vídeo ]
+
+Ciso, [2026.12.17 20:42]
+boa noite
+
+Edgar, [2026.12.17 20:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4144957c439f917df353edfc24579e15e38e68f09522af979ed3d7e12de3f5c.png)
+[Contexto 2](../../assets/originals/e410d24bac974625c34bd2de562c7d94fc53ce3b359c8c2693369d644502af60.png)
+[Contexto 3](../../assets/originals/cbe64e546e5ce225fe55b81524c900fc3f104e1e2945d2641dd6d66b6027130a.png)
+[Contexto 4](../../assets/originals/0923b40fe8cde652d5cfa96d0759e484f94181531bf811f2860003b992e93822.png)
+[Contexto 5](../../assets/originals/53d5400ea7fefe94a6a13e46cf5b9f6b30a35fe97e370b4e5b016cc99effddd8.png)
+[Contexto 6](../../assets/originals/8cdf71b73c54baadb2ce20fbb727b03d9862c042b7868ab134361a60bd6cc433.png)
+[Contexto 7](../../assets/originals/f0c8f13ecf1d195c4b1e8b117fed010464a9bc5204dd9454c6802e00120336c2.png)
+[Contexto 8](../../assets/originals/d23ce1954a6f7fadae9e53467f6352f885433171260de65bebf2a70d5705f099.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/5e857695d0085ec836d47d142ff45cdb98b67a2f94964a971e63a1c941d9c5b9.png)
+
+```text
+Edgar, [2026.12.17 20:33]
+[ Foto ]
+
+rosi, [2026.12.17 20:33]
+hoje tem reunião?
+
+TIMI, [2026.12.17 20:33]
+[ Vídeo ]
+
+Bubacar Camará, [2026.12.17 20:33]
+boa noite
+
+Edgar, [2026.12.17 20:34]
+[ Foto ]
+
+rosi, [2026.12.17 20:34]
+os parceiros não lêem os avisos.
+
+Massimiliano Grazia, [2026.12.17 20:34]
+tem sim, h. 21 timi068
+
+Justino, [2026.12.17 20:35]
+O que me interessa mais é se depois de subir para Elite S ainda há outras oportunidades de desenvolvimento
+
+Nina, [2026.12.17 20:35]
+Codico da sorte ,quantos segundos funciona?Para mim sempre dize esgutado.
+
+Edgar, [2026.12.17 20:35]
+tem de ser rapida a copiar e colocar
+
+Jessica, [2026.12.17 20:35]
+pois é estamos no mesmo barco
+
+Raul Carvalho, [2026.12.17 20:36]
+Não há limite de tempo é até acabar mas há muitas pessoas disputando e pode acabar em um ou dois minutos
+
+Sangenes, [2026.12.17 20:37]
+Boa noite
+
+Edgar, [2026.12.17 20:38]
+[ Foto ]
+
+Elisa, [2026.12.17 20:39]
+qual o critério  de marcar presença  numa reunião  ou acessar o grupo.
+
+wesley, [2026.12.17 20:39]
+boa noite
+
+Edgar, [2026.12.17 20:39]
+[ Foto ]
+
+Martins, [2026.12.17 20:39]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d23ce1954a6f7fadae9e53467f6352f885433171260de65bebf2a70d5705f099.png)
+[Contexto 2](../../assets/originals/26cb1faf3c2e454a4552453b6bf85551f040ad1effb97bf6133a97d6524bacaa.png)
+[Contexto 3](../../assets/originals/2042af48c6baf5de2add49cef78f242e8caa797b327b0443004835d29c1ed416.png)
+[Contexto 4](../../assets/originals/eff9ae3e6e415bdae12cf696f8870969366d6dd6a69ac6272ba6847685cb242f.png)
+[Contexto 5](../../assets/originals/2a7bb19de921440cb4e0836e265b7499da5be8209115afcd2ab09c26231c4f53.png)
+[Contexto 6](../../assets/originals/12b393896953a521b5df90deb89a8a7a6225ea659f54ddf7a33b0b848b5b3507.png)
+[Contexto 7](../../assets/originals/e3aec92a914f86fa9bfcbfb383bc41e5842b31e61aeec8d04786a5380ed7a834.png)
+[Contexto 8](../../assets/originals/5e857695d0085ec836d47d142ff45cdb98b67a2f94964a971e63a1c941d9c5b9.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/c5a3f2985dc5a6487d326e135f58d8ecc2de2c22117af4f6bea5c38f0cd433cc.png)
+
+```text
+Hugo Costa, [2026.12.17 20:32]
+[ Foto ]
+
+CelinaG, [2026.12.17 20:32]
+[ Foto ]
+
+CelinaG, [2026.12.17 20:32]
+[ Foto ]
+
+CelinaG, [2026.12.17 20:32]
+Aproveitando a Campanha de Fim de Ano 😄 Mais 1 elemento pra minha equipa, mais um parceiro Timi. Gratidão á Timi, ao meu grande gestor @James Vick, q me está sempre a cutucar 🤣 mas é pra sermos cada vez melhores 💖e ao meu líder de equipa @Ricki Piri 💪
+
+Iolanda Gomes, [2026.12.17 20:32]
+0.94
+
+Suzana Alcantara, [2026.12.17 20:32]
+É melhor primeiro organizar as informações dos membros e a situação dos dispositivos depois confirmar com o gerente o processo de análise assim é possível reduzir transtornos desnecessários
+
+marquinho, [2026.12.17 20:33]
+boa noite
+
+Edgar, [2026.12.17 20:33]
+[ Foto ]
+
+rosi, [2026.12.17 20:33]
+hoje tem reunião?
+
+TIMI, [2026.12.17 20:33]
+[ Vídeo ]
+
+Bubacar Camará, [2026.12.17 20:33]
+boa noite
+
+Edgar, [2026.12.17 20:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e857695d0085ec836d47d142ff45cdb98b67a2f94964a971e63a1c941d9c5b9.png)
+[Contexto 2](../../assets/originals/a334406f1c4adbfa88021f86229d7a80bc9b304362a2269bffa279832757c65f.png)
+[Contexto 3](../../assets/originals/4ec99f29ef938e472dc5d7802a8d83f7655f7a97b1d4339d84b0c90ab63d0a5c.png)
+[Contexto 4](../../assets/originals/c365db52e4f254b34bb9e77ba45ddfc5bb494b11fd073318bb88216188b0aefa.png)
+[Contexto 5](../../assets/originals/727fa298fe58f5b9c078735a109738ec12e91d31f885de50869ed4b78bb88301.png)
+[Contexto 6](../../assets/originals/deb53e976ff86ad4e51020fc02231f3d2636e0efc8144371190c821ad5f404e9.png)
+[Contexto 7](../../assets/originals/3913c7504f1bb6d8de80caab64e23d13410aec61538045b9c8a6f821d1aa8d33.png)
+[Contexto 8](../../assets/originals/c5a3f2985dc5a6487d326e135f58d8ecc2de2c22117af4f6bea5c38f0cd433cc.png)
+
