@@ -4667,3 +4667,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c57b719039ec6c921893911c6df8463266f5a0281fe242d2f9a6028d7f4f857c.png)
 [Contexto 8](../../assets/originals/48845702abbcd71c1ac6ff0161dd277536939ee17e6cdbdc27f88e2a295fdc32.png)
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/26c3255ceb8d1de4f2e38d0db7b6def893c9a62f234416cc8f80aec3a7239c1d.png)
+
+```text
+Soledade, [2026.12.17 21:32]
+Sim
+
+Solange, [2026.12.17 21:32]
+Com certeza !!!!
+
+Zânia, [2026.12.17 21:32]
+sim
+
+Fernando, [2026.12.17 21:32]
+Não tem nada caro, o Real é que não vale nada.
+
+Paulo Ramalho, [2026.12.17 21:32]
+sim
+
+lopes, [2026.12.17 21:32]
+Sim
+
+Luiz, [2026.12.17 21:32]
+sim
+
+Andrea Bispo, [2026.12.17 21:32]
+Sim.  Obrigado.
+
+Tiago, [2026.12.17 21:32]
+@Theodore sim consegui tão sonhada liberdade financeira
+
+Tania Martins, [2026.12.17 21:32]
+o que fazes Theodore de desporto?
+
+Rodrigo Carvalho, [2026.12.17 21:32]
+[ Foto ]
+
+Gustavo, [2026.12.17 21:32]
+Sim
+
+Denis Cabral, [2026.12.17 21:32]
+CONHECER
+
+maria quintinhas, [2026.12.17 21:33]
+a saúde  vale mais que a furtuna toda do mundo
+
+melo, [2026.12.17 21:33]
+Gosto de esportes radicais 😅
+
+Salomé, [2026.12.17 21:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a8964a6a11cbca2e39d5d6f04c3d431e310d2f61ee29bf7357f035bccaec9cf.png)
+[Contexto 2](../../assets/originals/0c804f757f9b4a8c01cd4412ff8228a8dde7863a42e102ab06a9dacfd061aee7.png)
+[Contexto 3](../../assets/originals/dfc5d8d04baf9dd350e227ccdc191e2ed8b27001b3454a0c6777b83d513fcc2e.png)
+[Contexto 4](../../assets/originals/6b01780cb3521a7ef3967ffa167e622e215643305b619d2f4099061105452d17.png)
+[Contexto 5](../../assets/originals/853d946c1f7af7fef5861abf934ea314d7f0ec6943a740cd3e3c86b49bf0eca4.png)
+[Contexto 6](../../assets/originals/a265dd35715e7568c0f43b2aa6712214354a65ff1565bc2e0a2270abe56fadaf.png)
+[Contexto 7](../../assets/originals/762529e8250f782e13ae3d6baaf65e1f5672cc63676fc5c56c69a2a71d90ce32.png)
+[Contexto 8](../../assets/originals/26c3255ceb8d1de4f2e38d0db7b6def893c9a62f234416cc8f80aec3a7239c1d.png)
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/2624622ec95c25c26533a377f0db99f449418b6a4239a842a6867cba955a47e3.png)
+
+```text
+Laura, [2026.12.17 21:32]
+sim
+
+Theodore, [2026.12.17 21:32]
+Também tenho muitos hobbies. Gosto de desportos intensos e emocionantes.
+
+Elisângela Gonçalves, [2026.12.17 21:32]
+sim
+
+Nuno, [2026.12.17 21:32]
+sim
+
+Michele, [2026.12.17 21:32]
+sim
+
+Ediney007, [2026.12.17 21:32]
+sim
+
+Alberto, [2026.12.17 21:32]
+certeza
+
+Maria, [2026.12.17 21:32]
+sim
+
+Liliana, [2026.12.17 21:32]
+sim
+
+Alexandre Souza - Brasil, [2026.12.17 21:32]
+sim
+
+Ivanete, [2026.12.17 21:32]
+sim
+
+Denis Cabral, [2026.12.17 21:32]
+eu só comecei acreditar depois de vpnhecer a TIMI 🤩 😇
+
+Ferr.:, [2026.12.17 21:32]
+Sim
+
+Soledade, [2026.12.17 21:32]
+Sim
+
+Solange, [2026.12.17 21:32]
+Com certeza !!!!
+
+Zânia, [2026.12.17 21:32]
+sim
+
+Fernando, [2026.12.17 21:32]
+Não tem nada caro, o Real é que não vale nada.
+
+Paulo Ramalho, [2026.12.17 21:32]
+sim
+
+lopes, [2026.12.17 21:32]
+Sim
+
+Luiz, [2026.12.17 21:32]
+sim
+
+Andrea Bispo, [2026.12.17 21:32]
+Sim.  Obrigado.
+
+Tiago, [2026.12.17 21:32]
+@Theodore sim consegui tão sonhada liberdade financeira
+
+Tania Martins, [2026.12.17 21:32]
+o que fazes Theodore de desporto?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/26c3255ceb8d1de4f2e38d0db7b6def893c9a62f234416cc8f80aec3a7239c1d.png)
+[Contexto 2](../../assets/originals/05b54bd9060041fc04902d700bb85b84fd25a460bdef83f2f81f32a2a4cc4b32.png)
+[Contexto 3](../../assets/originals/baca67cfd3b79aefc24b0063e70a0408987bd9cd75a1c687bdae92a423954a4a.png)
+[Contexto 4](../../assets/originals/667bd91b37f303aee128c2b613d3f0c0532298d5f502395103d13422fc0e3bb2.png)
+[Contexto 5](../../assets/originals/e828eded92e3fe41646601937215ab78374966d283962c168bbc31259d6c5f42.png)
+[Contexto 6](../../assets/originals/73bdfd3c4861e9e488ab92cf040d39f034b2e081d56ceff381df85dd3387ce0b.png)
+[Contexto 7](../../assets/originals/07b58e50fe5898a74688fe3ee4b4ea68a7b9aec56c730976f7fe83228d0f22ee.png)
+[Contexto 8](../../assets/originals/2624622ec95c25c26533a377f0db99f449418b6a4239a842a6867cba955a47e3.png)
+
