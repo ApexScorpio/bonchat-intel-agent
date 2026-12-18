@@ -14,15 +14,26 @@
   "captured_at": "2026-12-18T00:55:23.493227",
   "coverage": {
     "complete": false,
-    "reason": "leitura por lotes em curso",
+    "reason": "erro RuntimeError",
     "hashes": [],
     "native_dates": [
       "2026-12-17",
       "2026-12-18"
     ],
-    "continuity_confirmed_pairs": 554,
+    "continuity_confirmed_pairs": 555,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1"
+    "acquisition_mode": "native_selection_batch_v1",
+    "continuity_review_required": true,
+    "native_history_reset": true,
+    "unverified_continuity_edges": [
+      {
+        "previous_frame": "5be41aa75e9d52134f0feb4f446f698a92851eab6c274357ad605ca44ff6362f",
+        "current_frame": "27776343c69339dce1dbe1df59dd495dc3e98d5a247efa91cc02f485d5dc6232",
+        "kind": "native_batch_link_gap"
+      }
+    ],
+    "failed_frame_hash": "6730908fb80230aaae5dd154dccb27441a6b234461363994329a6a7a7d755c6c",
+    "resume_frame_hash": "27776343c69339dce1dbe1df59dd495dc3e98d5a247efa91cc02f485d5dc6232"
   },
   "source": "bonchat_native_copy",
   "native_text_complete": false,
@@ -3688,11 +3699,19 @@
       "frame_hash": "187cee5976d96e4873e3b51eaa70b121ae7b470d5d99c985bc721579d329dba2",
       "original_sha256": "6f6fad1af0c4ef1598c3a888ae828f7dade64f61dc37ffb140151b24fe7ed5bb",
       "image": "knowledge_base/assets/originals/6f6fad1af0c4ef1598c3a888ae828f7dade64f61dc37ffb140151b24fe7ed5bb.png"
+    },
+    {
+      "frame_hash": "6730908fb80230aaae5dd154dccb27441a6b234461363994329a6a7a7d755c6c",
+      "original_sha256": "be972cb4e3b9313747c82dec6a57be96d8d54ff87960d6dc7a2be1faab3243a8",
+      "image": "knowledge_base/assets/originals/be972cb4e3b9313747c82dec6a57be96d8d54ff87960d6dc7a2be1faab3243a8.png"
     }
   ],
-  "missing_native_frames": [],
+  "missing_native_frames": [
+    "6730908fb80230aaae5dd154dccb27441a6b234461363994329a6a7a7d755c6c"
+  ],
   "incomplete_native_frames": [
     "105f314c813bd7a83adf63c8ed1195fdad5a7f4d61639b8c6ffd5d412364d082",
+    "6730908fb80230aaae5dd154dccb27441a6b234461363994329a6a7a7d755c6c",
     "e8269885eb2207c88faae96c9ebb3adac50a8c8892f494286e862b29ae6fbbcd",
     "f7081c9b12a53669ecce9332056120e2a6ae5b1cd49fad7561e19a1757cd76cf"
   ],
