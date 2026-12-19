@@ -1018,3 +1018,101 @@ mais um levantamento com sucesso. Obrigada Theodore,  obrigada Timi
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/d6c96be9a80518912bfb54bc2e41b96a1b3fbad4367cfac48508805bfd484895.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/71b717a3d4c4efcf8e01f89ebf8bbdcf1c49efbd902f1f752d4970f322f2a61e.png)
+
+```text
+sid, [2026.12.18 01:41]
+[ Foto ]
+
+sid, [2026.12.18 01:41]
+Mais um levantamento com sucesso obrigada james Vick
+
+Arnaud, [2026.12.18 01:54]
+[ Foto ]
+
+Arnaud, [2026.12.18 01:54]
+Mais um saque com sucesso 
+Obrigado James e TIMI
+
+Niine, [2026.12.18 02:02]
+[ Foto ]
+
+Niine, [2026.12.18 02:03]
+Mais um saque realizado hoje, sou muito grata ao meu Gestor James Vick e a toda equipe Timi 🎉
+
+Saba, [2026.12.18 03:19]
+[ Foto ]
+
+João Dias, [2026.12.18 07:53]
+[ Foto ]
+
+svitlana, [2026.12.18 08:01]
+[ Foto ]
+
+svitlana, [2026.12.18 08:03]
+mais um levantamento com sucesso. Obrigada Theodore,  obrigada Timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6c96be9a80518912bfb54bc2e41b96a1b3fbad4367cfac48508805bfd484895.png)
+[Contexto 2](../../assets/originals/681cb466975c0749d0104824447b29ebcb5be3aca51f8991eeb8301754baef1b.png)
+[Contexto 3](../../assets/originals/fce10410cff0a2949b7ef2caf703e4ab471fe41c4c6be434c0731c013e94779e.png)
+[Contexto 4](../../assets/originals/aedd72281424d466ea4ff1506162b63a2bd6677808c0e85b1896b576367bd49d.png)
+[Contexto 5](../../assets/originals/4b8068ad7a936bb0253dde6c51c3076c9b08d8072b4150ed5b493507d5d8b787.png)
+[Contexto 6](../../assets/originals/c22d58efc83d7d6000369efab905607e44dbfc5ae08769e7f81e55bca63cc47c.png)
+[Contexto 7](../../assets/originals/fa06ba0e9dcdb5735f5d7be6e7dc60937de6d72d1d6c71ae882229c552e567f2.png)
+[Contexto 8](../../assets/originals/71b717a3d4c4efcf8e01f89ebf8bbdcf1c49efbd902f1f752d4970f322f2a61e.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/7daa62db980ed5504cbeb9f9f778e2ed78edee9b16a90998440a4682795435d9.png)
+
+```text
+JE Castanheira, [2026.12.18 00:02]
+[ Foto ]
+
+JE Castanheira, [2026.12.18 00:03]
+Levantamento recebido com sucesso 👍👍
+Obrigado Theodore 👌
+
+Nuno Ferreira TIMI, [2026.12.18 00:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.18 00:06]
+Levantamento bem sucedido obrigado TIMI , obrigado Theodore
+
+Quintino, [2026.12.18 00:14]
+[ Foto ]
+
+Quintino, [2026.12.18 00:14]
+Levantamento recebido. 
+Obrigado James.
+
+Julio, [2026.12.18 01:07]
+[ Foto ]
+
+Julio, [2026.12.18 01:08]
+mais 1 levantamento bem sucedido.  Obrigado ao meu gestor Theodore e á TIMI .
+
+sid, [2026.12.18 01:41]
+[ Foto ]
+
+sid, [2026.12.18 01:41]
+Mais um levantamento com sucesso obrigada james Vick
+
+Arnaud, [2026.12.18 01:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/71b717a3d4c4efcf8e01f89ebf8bbdcf1c49efbd902f1f752d4970f322f2a61e.png)
+[Contexto 2](../../assets/originals/83e310787b77b05f155b52884a1a3b71a5f4403a40d17aaf9723a581ab17db28.png)
+[Contexto 3](../../assets/originals/d4ac4fc0555e02bf5173aaee25961f34860f1e1d7a18b0db1acb5281d467b44f.png)
+[Contexto 4](../../assets/originals/d1a6d067771d948ad7687bae09a377906c0cad0442432ac89f33c72fd0862cee.png)
+[Contexto 5](../../assets/originals/f9b433e10e9d0d540485bd9f7f36f9f57d4b2f49d4562bd909167c93dd80823c.png)
+[Contexto 6](../../assets/originals/e01fd1441aa2792cb79caff9d2521b08a15b9357199fa36bb2430aa14496e14a.png)
+[Contexto 7](../../assets/originals/53eb86f092416ce6c6d70bc77a0529687e7ff59d1d3d6e7f5165a5574ac753b2.png)
+[Contexto 8](../../assets/originals/7daa62db980ed5504cbeb9f9f778e2ed78edee9b16a90998440a4682795435d9.png)
+
