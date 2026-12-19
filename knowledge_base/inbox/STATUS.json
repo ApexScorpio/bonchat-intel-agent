@@ -1,22 +1,21 @@
 {
-  "at": "2026-12-19T02:49:01.390452",
+  "at": "2026-12-19T03:00:30.164197",
   "mode": "text_only",
-  "shift": "RECUPERACAO_17_RETOMA_BIDIRECIONAL",
+  "shift": "RECUPERACAO_17_RETOMA_DOIS_SENTIDOS",
   "target_date": "2026-12-17",
   "collector_version": 6,
   "channels": {
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "scan_key": "67dc51fec9166232459ce08432169795c12bebb127acca53ed391f7374d7427f",
-      "frames": 1008,
-      "native_blocks": 152,
+      "scan_key": "6d0656a5babc17e964191c085156dad131bfa02e86fdf492d4e6a462e688544a",
+      "frames": 1009,
+      "native_blocks": 153,
       "native_error_count": 0,
       "native_text_complete": false,
       "native_message_copy_complete": false,
-      "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_NATIVE_SAVED_POSITION_NOT_CONFIRMED"
+      "normal_message_copy_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -173,7 +172,7 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "ca28ec74cf0207233079f4e71c89bd545a7a8a9ef9258feb5e48521333671e65",
@@ -189,11 +188,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 5.354,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 405.735
+    "elapsed_seconds": 567.609,
+    "native_batch_elapsed_seconds": 8.409,
+    "native_batch_views": 1,
+    "native_batch_messages": 8
   },
   "purpose": null,
   "scope_id": null,
@@ -1898,6 +1900,12 @@
       "scan_key": "67dc51fec9166232459ce08432169795c12bebb127acca53ed391f7374d7427f",
       "channel": "TIMI--NO.08",
       "frames": 1013,
+      "captured_at": "2026-12-18T01:57:14.691367"
+    },
+    {
+      "scan_key": "6d0656a5babc17e964191c085156dad131bfa02e86fdf492d4e6a462e688544a",
+      "channel": "TIMI--NO.08",
+      "frames": 1009,
       "captured_at": "2026-12-18T01:57:14.691367"
     }
   ]
