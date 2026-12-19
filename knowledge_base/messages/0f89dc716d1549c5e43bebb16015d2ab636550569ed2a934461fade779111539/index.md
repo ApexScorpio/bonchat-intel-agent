@@ -11088,3 +11088,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2d41a1ea838d47e069aa6ccff6a219194b5459252fb11be7ea80631920261969.png)
 [Contexto 8](../../assets/originals/628dd769683d458ead2ef9403d889e87c21623fc554261422bdeac636613fa66.png)
 
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/d898426eef1423f759f4b71f53bc2d8506435a17c5f4940c455794b9840a2594.png)
+
+```text
+Sílvia Diogo, [2026.12.17 11:10]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 11:10]
+Acima está a descrição das responsabilidades do parceiro; podes ler com atenção e familiarizar-te primeiro com o conteúdo da imagem.
+
+Sílvia Diogo, [2026.12.17 11:10]
+Da mesma forma, como parceiros TIMI, todos têm de ter bem clara a sua responsabilidade: não só fazer bem a sua própria expansão de mercado, mas também ajudar ativamente os subordinados a dar o arranque, apoiar a formação da equipa, replicar para a equipa as experiências de sucesso e levar os parceiros à volta a crescerem e a ganharem dinheiro juntos.
+
+Sílvia Diogo, [2026.12.17 11:10]
+As recompensas de fim de ano são o reconhecimento pelo esforço de todos ao longo do ano passado, mas a aprendizagem contínua, o aumento das capacidades e a formação de equipas são a base do nosso desenvolvimento futuro. Espero que todos façam bem o planeamento de desenvolvimento de fim de ano e recebam 2027 num melhor estado!
+
+Sílvia Diogo, [2026.12.17 11:10]
+[ Foto ]
+
+roxana montes, [2026.12.17 11:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/00a439592127246f2f114ab71b989ff328a373e25fef87ed68cb9e9629d960ec.png)
+[Contexto 2](../../assets/originals/9eb8d7934e19a0133a07b301d40757363f9112fb055a713eaaf65042bba34070.png)
+[Contexto 3](../../assets/originals/8c00b91574cd2d0098563def6ac4a7c12d969f290c3ecc6ce26808ba16e50719.png)
+[Contexto 4](../../assets/originals/8d2c5e8bbfdeecfe9745a6ea335578ac789aca1795d9a4a86a968900b555f492.png)
+[Contexto 5](../../assets/originals/b86a82c7a6fdb503a74c36b677a1f70f794b2de5a4b4eb810e22b0998127683e.png)
+[Contexto 6](../../assets/originals/0964d11a4a91be1131dd984cd4a4f327a6011e119746f9b7231748afa8b8db7f.png)
+[Contexto 7](../../assets/originals/4f50fb4206aafdd9d3704f0226e5428865eed1ec22ec10c478433d70e0c74e12.png)
+[Contexto 8](../../assets/originals/d898426eef1423f759f4b71f53bc2d8506435a17c5f4940c455794b9840a2594.png)
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/5fa4f12fcd31ca471b533c1bf22503fd4a384efe0f09aa170aa5dd77d1db2436.png)
+
+```text
+Sílvia Diogo, [2026.12.17 11:10]
+Além disso, os novos membros que aderirem ao nível T4 também podem usufruir de 5 dias de experiência com o equipamento T5. Convém saber que o T4, em 5 dias úteis, só consegue render 5×30 = 150 USDT, mas com a experiência de 5 dias do T5 conseguem render 63×5 = 315 USDT. Façam estas contas aos novos membros, assim será muito mais fácil para vocês explicarem-lhes.
+
+Sílvia Diogo, [2026.12.17 11:10]
+O período da atividade é de 14 a 20 de dezembro, e o tempo de espera não é muito. Espero que cada parceiro possa, através desta atividade de benefícios, aumentar o seu rendimento extra e alargar a base da sua equipa.
+
+Sílvia Diogo, [2026.12.17 11:10]
+Se não souberes como começar, sugiro-te que organizes um jantar e convides os teus amigos para falarem juntos sobre a TIMI. Se tiverem interesse, trazê-los à TIMI para ganharem dinheiro juntos. Também podes dar esta oportunidade de ganhar dinheiro da TIMI aos teus amigos como presente de Natal, para que não tenham de se preocupar com a vida depois do Ano Novo.
+
+Sílvia Diogo, [2026.12.17 11:10]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.17 11:10]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.17 11:10]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.17 11:10]
+O período antes do Natal é precisamente a altura de nos reunirmos com familiares e amigos; basta aproveitares esta oportunidade para lhes transmitir a informação comercial da TIMI. Não se perde o encontro de Natal e ao mesmo tempo atinge-se o objetivo, sendo algo vantajoso para ambas as partes.
+
+Sílvia Diogo, [2026.12.17 11:10]
+Se estiveres disposto, começa por listar 3 a 5 amigos que tens à tua volta. Depois de confirmares a data, o número de pessoas e o orçamento, preenche o formulário de candidatura com 5 horas de antecedência e envia-o ao teu gestor.
+
+Sílvia Diogo, [2026.12.17 11:10]
+O objetivo do jantar é proporcionar a todos um ambiente descontraído para conversarem mais, não sendo apenas um encontro social. Convida os amigos que já conhecem a TIMI e que já demonstraram vontade de saber mais, só assim é que um jantar se transforma num verdadeiro passo de crescimento. Confio que vão escolher as pessoas certas.
+
+Sílvia Diogo, [2026.12.17 11:10]
+Depois de terminar o jantar, mesmo que os amigos ainda queiram ficar na expectativa, tens também de os ajudar a registar uma conta TIMI, para que possam entrar no nosso grupo BonChat e conhecer melhor as nossas informações.
+
+Sílvia Diogo, [2026.12.17 11:10]
+Os custos do jantar podem ser totalmente suportados pela TIMI. Não precisas de fazer planos complicados nem de tratar de burocracias; só queremos que desfrutes de um encontro agradável e descontraído e, ao mesmo tempo, aproveites esta oportunidade para ganhar rendimento extra, concluir o arranque e a formação da equipa e obter mais espaço de promoção.
+
+Sílvia Diogo, [2026.12.17 11:10]
+Ao mesmo tempo, peço a todos que prestem mais atenção ao grupo TIMI MALL, para se informarem atempadamente sobre as informações das atividades publicadas pela empresa.
+
+Sílvia Diogo, [2026.12.17 11:10]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 11:10]
+Acima está a descrição das responsabilidades do parceiro; podes ler com atenção e familiarizar-te primeiro com o conteúdo da imagem.
+
+Sílvia Diogo, [2026.12.17 11:10]
+Da mesma forma, como parceiros TIMI, todos têm de ter bem clara a sua responsabilidade: não só fazer bem a sua própria expansão de mercado, mas também ajudar ativamente os subordinados a dar o arranque, apoiar a formação da equipa, replicar para a equipa as experiências de sucesso e levar os parceiros à volta a crescerem e a ganharem dinheiro juntos.
+
+Sílvia Diogo, [2026.12.17 11:10]
+As recompensas de fim de ano são o reconhecimento pelo esforço de todos ao longo do ano passado, mas a aprendizagem contínua, o aumento das capacidades e a formação de equipas são a base do nosso desenvolvimento futuro. Espero que todos façam bem o planeamento de desenvolvimento de fim de ano e recebam 2027 num melhor estado!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d898426eef1423f759f4b71f53bc2d8506435a17c5f4940c455794b9840a2594.png)
+[Contexto 2](../../assets/originals/4be778386ab41c50198cb5aa78d9e8b7a53e2977f2e795643f6d625d09b5b15d.png)
+[Contexto 3](../../assets/originals/4fd1615fcad4dc8251f63aca9f8d9a4d630c56823d56ed5ff07ebb0f70ae37ee.png)
+[Contexto 4](../../assets/originals/0073c37d3808be6a5fef4a9c667744fe642332369527db8ca625cab97c5c2027.png)
+[Contexto 5](../../assets/originals/7b4149e02f2c0f764ad7c39c50d4a8c8067d2289932f0502b125f3363937a53a.png)
+[Contexto 6](../../assets/originals/94cae6da6185f4c3af93fe6c250f636291c1f65c8a6c205aaac0f9a85d4ad952.png)
+[Contexto 7](../../assets/originals/e4b9ccc83c91cf7fe8a4e99b7002395e8d00b72513ac63f90d3c7c232865d041.png)
+[Contexto 8](../../assets/originals/5fa4f12fcd31ca471b533c1bf22503fd4a384efe0f09aa170aa5dd77d1db2436.png)
+
