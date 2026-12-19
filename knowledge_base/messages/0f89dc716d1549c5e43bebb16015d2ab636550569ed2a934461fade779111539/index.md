@@ -10168,3 +10168,160 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b5caef82f5f55f9e5c7365ceeb152d550e3958faffdd200e9edb22280871108d.png)
 [Contexto 8](../../assets/originals/5f9ef304673928a52862875e3961d6dc545a7a47a49547ee775c41c49cd72883.png)
 
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/171dc5c3cd12a0062e635b1c6ee15da6a5c08b02ed2f6091da4c6294fd1474e3.png)
+
+```text
+Escolástica, [2026.12.17 13:42]
+Olá a todos, sou a Escolástica. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Frank, [2026.12.17 13:43]
+boa tarde família TIMI
+
+Andrea Bispo, [2026.12.17 13:45]
+Recompensas de fim de ano
+🏆 Os cinco grandes prémios anuais:
+Prémio de Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio de Melhor Proatividade do Ano: 20.000 USDT (3 pessoas)
+Prémio de Melhor Equipa do Ano: 8.000 USDT (5 pessoas)
+Prémio de Melhor Agente do Ano: 2.000 USDT (30 pessoas)
+Prémio de Melhor Líder do Ano no MALL: 1.000 USDT (30 pessoas)
+
+Alex Arrais, [2026.12.17 13:45]
+Booa tarde Timi
+
+TIMI, [2026.12.17 13:52]
+[ Vídeo ]
+
+TIMI, [2026.12.17 13:52]
+🎉 Desde que me juntei à TIMI, já concluí um total de 23 levantamentos! Cada chegada à conta é um registo real e também testemunha a minha experiência de participação. Todos são bem-vindos a conhecer, trocar impressões e verificar pessoalmente os registos e o processo de levantamento, para testemunharmos juntos cada passo do crescimento!
+
+bruno silva, [2026.12.17 13:54]
+presente
+
+Marisa, [2026.12.17 13:54]
+muito bom dia
+
+Grimeneza, [2026.12.17 13:57]
+[ Foto ]
+
+Grimeneza, [2026.12.17 13:58]
+Obrigado ao meu amigo por me ter convidado a juntar-me ao TIMI, tornando-me parceiro TIMI e podendo ganhar dinheiro no TIMI. Agora também já comprei o dispositivo T5 e ainda posso usufruir do benefício de 7 dias de rendimentos do dispositivo T6.
+
+Moon Anika, [2026.12.17 13:58]
+[ Foto ]
+
+Moon Anika, [2026.12.17 13:59]
+[ Foto ]
+
+Moon Anika, [2026.12.17 14:00]
+Olá a todos sou a Moon Anika acabei de convidar 1 amiga a Grimeneza para se juntar ao TIMI
+
+Nível de entrada do novo membro 2700 USDT T5
+Obtido desta vez 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite 202,5 USDT
+Rendimento acumulado 607,5 USDT
+A minha amiga recebeu 7 dias de direito de utilização do T6 121 × 7 = 847 USDT
+
+Agradeço ao meu gestor pela ajuda e também agradeço à empresa TIMI
+
+TIMI, [2026.12.17 14:15]
+[ Vídeo ]
+
+TIMI, [2026.12.17 14:26]
+[ Vídeo ]
+
+TIMI, [2026.12.17 14:26]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f9ef304673928a52862875e3961d6dc545a7a47a49547ee775c41c49cd72883.png)
+[Contexto 2](../../assets/originals/5d189a1e892610f694e873ad238679712640bf8d704eff5534ec54a02c26b6a4.png)
+[Contexto 3](../../assets/originals/f36e52dabd8b1b6e518308db9ddf70a50bbbce9d57bb6da3615bb0c4f6d6f891.png)
+[Contexto 4](../../assets/originals/2470cc3c76a2046cc617dca04b4838a1d27717b4bef670c1286d0a69f43a5231.png)
+[Contexto 5](../../assets/originals/c42ad2f4dcfb8e690de2cae94f594ebf1268e1c9b62f69d2d9f39bf4b0a933a2.png)
+[Contexto 6](../../assets/originals/3d8f8de0ce4d89eb8ece5a88cc982f19f68df461c2f145ac4290cbc593f8343f.png)
+[Contexto 7](../../assets/originals/b3d02663dbb57013151fa286f7b5eecc754617daf34536945e0fd2ea2a81df48.png)
+[Contexto 8](../../assets/originals/171dc5c3cd12a0062e635b1c6ee15da6a5c08b02ed2f6091da4c6294fd1474e3.png)
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/2c9b763fe90f65073b5b2318ee332f76db7b8f23c0d4586d5f4fed3ed984cac8.png)
+
+```text
+rodrigo nascimento, [2026.12.17 13:28]
+[ Foto ]
+
+rodrigo nascimento, [2026.12.17 13:29]
+mais um levantamento concluído com sucesso
+
+Andreza Nascimento, [2026.12.17 13:36]
+Levantamento com sucesso
+
+Andreza Nascimento, [2026.12.17 13:36]
+[ Foto ]
+
+TIMI, [2026.12.17 13:38]
+[ Foto ]
+
+Escolástica, [2026.12.17 13:40]
+[ Foto ]
+
+Escolástica, [2026.12.17 13:40]
+Convidei o meu amigo para se juntar ao TIMI. Ele tornou-se parceiro TIMI e tem o dispositivo T4, podendo ganhar dinheiro no TIMI e ainda usufruir primeiro de 5 dias de rendimentos do dispositivo T5.
+
+Escolástica, [2026.12.17 13:41]
+[ Foto ]
+
+Escolástica, [2026.12.17 13:42]
+Olá a todos, sou a Escolástica. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Frank, [2026.12.17 13:43]
+boa tarde família TIMI
+
+Andrea Bispo, [2026.12.17 13:45]
+Recompensas de fim de ano
+🏆 Os cinco grandes prémios anuais:
+Prémio de Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio de Melhor Proatividade do Ano: 20.000 USDT (3 pessoas)
+Prémio de Melhor Equipa do Ano: 8.000 USDT (5 pessoas)
+Prémio de Melhor Agente do Ano: 2.000 USDT (30 pessoas)
+Prémio de Melhor Líder do Ano no MALL: 1.000 USDT (30 pessoas)
+
+Alex Arrais, [2026.12.17 13:45]
+Booa tarde Timi
+
+TIMI, [2026.12.17 13:52]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/171dc5c3cd12a0062e635b1c6ee15da6a5c08b02ed2f6091da4c6294fd1474e3.png)
+[Contexto 2](../../assets/originals/b7b5876f2e4cabbf0f17f74adac5b0aa8879a3a40ca3db921a6594e830e776cd.png)
+[Contexto 3](../../assets/originals/27f8a225901ffbb89a4bde45b4807adcf1b04cf017afa92311508ec0cc187659.png)
+[Contexto 4](../../assets/originals/487f8c535968b9441478d54c578fc40a84624dd05c56a5768a971e028a3b77b9.png)
+[Contexto 5](../../assets/originals/c142f47020f53b310224e94cfeb5598c7b82a1829b2bf54e4bc3af51a1fc0bc8.png)
+[Contexto 6](../../assets/originals/e8cba6e3dc06f15baab56e02dd96d2119f22723cbe5683f1ff4cba840351bf02.png)
+[Contexto 7](../../assets/originals/c1a5d65b3075ea8fd8ea825c069ea00840e965aa35b4b640ac7c8d3a01d4183d.png)
+[Contexto 8](../../assets/originals/2c9b763fe90f65073b5b2318ee332f76db7b8f23c0d4586d5f4fed3ed984cac8.png)
+
