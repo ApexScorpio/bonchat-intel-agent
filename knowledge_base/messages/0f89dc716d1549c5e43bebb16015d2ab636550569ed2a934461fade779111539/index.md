@@ -6027,3 +6027,278 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e5e6b2efd4fc5adc6edd2a76ddf8e11f1142d76ff634bcc8cc68da1fbf8c06bf.png)
 [Contexto 8](../../assets/originals/41f38a1b92a1d3fea50be797a662c98e0fea56d743b28a793aa9c72ff2363b89.png)
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/176ca6ff40cf49e3a94503ee2b291e8f4b37736fe6045e2a4154e271f19caedb.png)
+
+```text
+jhordan, [2026.12.17 21:15]
+Moto
+
+F.lopes, [2026.12.17 21:15]
+eu
+
+melo, [2026.12.17 21:15]
+Dinheiro 💰
+
+Maria, [2026.12.17 21:15]
+eu
+
+kaue, [2026.12.17 21:15]
+Eu quero é ganhar
+
+Jesselainy Quaresma, [2026.12.17 21:15]
+dinheiro
+
+abel, [2026.12.17 21:15]
+Presente
+
+cabeça, [2026.12.17 21:15]
+eu
+
+adalberto, [2026.12.17 21:15]
+acho que dinheiro
+
+Theodore, [2026.12.17 21:15]
+Alguém tem fotografias de dinheiro em espécie? Enviem algumas.
+
+lorena, [2026.12.17 21:15]
+telemóvel
+
+OC, [2026.12.17 21:15]
+Prémios para os que destacarem
+
+Antonio Cabello, [2026.12.17 21:15]
+Tomar um novo rumo, na TIMI
+
+Gustavo henrique, [2026.12.17 21:15]
+Falou sobre os bônus de premiação de melhores do ano, falou sobre a importância do timi mall que temos que aproveitar as oportunidades
+
+Said Ali, [2026.12.17 21:15]
+Eu
+
+Alexandra Salvador, [2026.12.17 21:15]
+dinheiro
+
+Vale, [2026.12.17 21:15]
+prémios anuais timi
+
+Tiago, [2026.12.17 21:15]
+presente 🎁
+
+Cristina, [2026.12.17 21:15]
+eu
+
+Theodore, [2026.12.17 21:15]
+Alguém tem fotografias de dinheiro em espécie? Enviem algumas.
+
+Machado, [2026.12.17 21:15]
+e como objetivo ir por etapas
+
+Lucília, [2026.12.17 21:15]
+premio atribuído ao melhor gestor
+
+seven, [2026.12.17 21:15]
+na reunião do jonatas percebi que haverá no final de ano premios para a melhor equipa.melhor agente.melhor gestor entre outros
+
+Ana Paula, [2026.12.17 21:15]
+quero pagar as contas atrasadas kkkk ohh luta
+
+onesimo maia, [2026.12.17 21:15]
+boa noite amigos
+
+Albertino Costa, [2026.12.17 21:15]
+[ Foto ]
+
+Landeiro, [2026.12.17 21:15]
+o Jonathan falou dos prémios para os melhores gestores, bônus anuais
+
+Ramos, [2026.12.17 21:15]
+prémios anuais timi
+
+CarlosV, [2026.12.17 21:15]
+prêmios para os melhores
+
+Andreia Lima, [2026.12.17 21:15]
+interessante
+
+António Matias, [2026.12.17 21:15]
+tudo é bem vindo 😁
+
+Sónia Santos, [2026.12.17 21:15]
+dinheiro
+
+Papi, [2026.12.17 21:15]
+aproveitar as campanhas
+
+Luciana Monteiro, [2026.12.17 21:15]
+sim, as despesas
+
+FabioPires, [2026.12.17 21:15]
+Prémios
+
+Max, [2026.12.17 21:15]
+prêmios de fim de ano
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/41f38a1b92a1d3fea50be797a662c98e0fea56d743b28a793aa9c72ff2363b89.png)
+[Contexto 2](../../assets/originals/1fcf1b4ac214d2ec4ac67c4e1567430bfce06600bd3a7bd7e94abac9c0f21ecc.png)
+[Contexto 3](../../assets/originals/1a26413980e9714c3d56a4646f7d1955779db5a3f994f4b04fd1ba91df575a5c.png)
+[Contexto 4](../../assets/originals/768c4dfff04247c372edda19ea71a99903184dfa27ea611ac51f55c3b4be9479.png)
+[Contexto 5](../../assets/originals/8bba7b9e4cd0610d21c708ba49735532f5665ee53fe1f3a6b345d10014f79a7d.png)
+[Contexto 6](../../assets/originals/3ff8b772e5efb38ffb6c901d6a7c42ce64fdf254f9f9c54d99e3aca6e19a05cc.png)
+[Contexto 7](../../assets/originals/ea396550d99a22d92458cf97cd00f24c6e8a2ee8a15cfce9b67de2447a18ea11.png)
+[Contexto 8](../../assets/originals/176ca6ff40cf49e3a94503ee2b291e8f4b37736fe6045e2a4154e271f19caedb.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/abe848c7da964fe64896697073136b3f00cb5e7a70d88abc36ae27f14d44293f.png)
+
+```text
+carla, [2026.12.17 21:14]
+Dinheiro
+
+Olinda, [2026.12.17 21:14]
+sim telemóvel
+
+Zânia, [2026.12.17 21:14]
+eu
+
+Nuno, [2026.12.17 21:14]
+eu👍🏻
+
+Jacyra Sebastião, [2026.12.17 21:14]
+recompensa em dinheiro
+
+Alis, [2026.12.17 21:14]
+eu preciso de um carro
+
+YARA VARELA, [2026.12.17 21:14]
+Prémio que será atribuído aos melhores gestores
+
+mariana, [2026.12.17 21:14]
+eu
+
+Paula, [2026.12.17 21:14]
+dinheiro
+
+Marcia, [2026.12.17 21:14]
+viagem
+
+barata, [2026.12.17 21:14]
+Vamos a isso
+
+cris, [2026.12.17 21:14]
+eu
+
+Junior Almeida, [2026.12.17 21:14]
+Eu quero um T7🤭🤭
+
+Tiago, [2026.12.17 21:14]
+Eu
+
+Ivanete, [2026.12.17 21:14]
+eu
+
+Sirlei Aparecida Silva, [2026.12.17 21:14]
+eu
+
+Rick, [2026.12.17 21:14]
+eu
+
+Dora, [2026.12.17 21:14]
+em dinheiro
+
+Boy on Fleek, [2026.12.17 21:14]
+Não é o Quim Barreiros pois não?! 🤭🤭
+
+Jorgedias, [2026.12.17 21:14]
+dinheiro. prefiro neste momento dinheiro
+
+Rutinha, [2026.12.17 21:14]
+dinheiro
+
+Natalya 🌺, [2026.12.17 21:14]
+Dinheiro
+
+Brito, [2026.12.17 21:14]
+Todos os reembolsos são bem vindos
+
+Brice Cunha, [2026.12.17 21:14]
+iPhone 18
+
+Cristiano, [2026.12.17 21:14]
+dinheiro
+
+Maria, [2026.12.17 21:14]
+eu
+
+Alberto, [2026.12.17 21:14]
+viagem
+
+Claudilene, [2026.12.17 21:14]
+Eu
+
+Liliana, [2026.12.17 21:14]
+eu
+
+alan, [2026.12.17 21:14]
+eu
+
+Gabriel, [2026.12.17 21:14]
+O dinheiro no momento seria interessante.
+
+Sílvia Diogo, [2026.12.17 21:15]
+prefiro em dinheiro
+
+nunes, [2026.12.17 21:15]
+Eu não por enquanto
+
+Iuliana Sacara, [2026.12.17 21:15]
+dinheiro
+
+jhordan, [2026.12.17 21:15]
+Moto
+
+F.lopes, [2026.12.17 21:15]
+eu
+
+melo, [2026.12.17 21:15]
+Dinheiro 💰
+
+Maria, [2026.12.17 21:15]
+eu
+
+kaue, [2026.12.17 21:15]
+Eu quero é ganhar
+
+Jesselainy Quaresma, [2026.12.17 21:15]
+dinheiro
+
+abel, [2026.12.17 21:15]
+Presente
+
+cabeça, [2026.12.17 21:15]
+eu
+
+adalberto, [2026.12.17 21:15]
+acho que dinheiro
+
+Theodore, [2026.12.17 21:15]
+Alguém tem fotografias de dinheiro em espécie? Enviem algumas.
+
+lorena, [2026.12.17 21:15]
+telemóvel
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d13231c9d74d473475b134764965c385e354c177e9feea23386a76a6b86d1009.png)
+[Contexto 2](../../assets/originals/7704f8df3e97ed38f114f150c40ab29bb1cf3e3c7ded2bfeff66e567df15a117.png)
+[Contexto 3](../../assets/originals/8f1996096f3ef98df62c0ec2701b4835a23fcffd1841765c1a3484c680791a01.png)
+[Contexto 4](../../assets/originals/55aa0626c3ae21cc0a6e0f427fe4bbd882c17e54c571bbf7def2ea8c4a4fd4d7.png)
+[Contexto 5](../../assets/originals/4bc2c1f0eb41568ca5cac5e7f6fa96b5ece4ac5be8d29dda36bea82648af4387.png)
+[Contexto 6](../../assets/originals/5ebb89468cfdfeb0648dec51db54fd796afdbee971ab5bab470cfd231888366a.png)
+[Contexto 7](../../assets/originals/3e5e6c9a914892be9193b36bbac5158a646c80cf0b99290ff920aa38c916cc9c.png)
+[Contexto 8](../../assets/originals/abe848c7da964fe64896697073136b3f00cb5e7a70d88abc36ae27f14d44293f.png)
+
