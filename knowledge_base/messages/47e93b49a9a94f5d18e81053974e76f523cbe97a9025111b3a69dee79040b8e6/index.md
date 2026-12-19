@@ -1493,3 +1493,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e7df4daaa78640c2ba8e97dc70c3c8275b5449708ddd5f2d91ae794d494e07b.png)
 [Contexto 8](../../assets/originals/ac516595c4dc24759eaa0152f1d95dd3fc2eae2e443e64deeaee10868cf919cb.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/556e7adf2cb8cb22d4e10fda2511f4e8de4a5302d9750adeebc2068b97aac501.png)
+
+```text
+Bruno, [2026.12.18 21:43]
+Boa noite, pessoal! 😊
+
+Para quem não conseguiu estar presente na reunião de hoje, deixo aqui um pequeno resumo.
+
+O Theodore falou um pouco sobre o crescimento que tivemos ao longo de 2026 e sobre a importância de definirmos novos objetivos para 2027. Reforçou que não devemos pensar apenas em aumentar as nossas equipas, mas também em acompanhar, ensinar e ajudar os nossos membros a tornarem-se mais independentes.
+
+Falou também sobre as lojas de Portimão, Madeira e Lisboa, que estão em preparação e cuja abertura está prevista para depois do Natal.
+
+Outro assunto foi o prémio anual de melhor gestor, no valor anunciado de 400 mil dólares. O Theodore disse que, caso consiga ganhar, pretende partilhar a recompensa com os membros mais ativos da equipa.
+
+Relembrou ainda que as campanhas de aumento de 50% nas recompensas de recomendação e de «Compre um e leve dois» terminam no dia 20 de dezembro. O pacote de boas-vindas da MALL também voltou a estar disponível para quem nunca o adquiriu. Não se esqueçam de verificar as condições e os riscos antes de participar.
+
+No fundo, a mensagem da reunião foi que devemos aproveitar tudo o que aprendemos este ano, definir novos objetivos para 2027 e continuar a ajudar-nos uns aos outros, porque o crescimento de uma equipa depende do trabalho de todos.
+
+Boa noite a todos! 💪
+
+Tatss, [2026.12.18 21:43]
+0.79
+
+Joel ferros, [2026.12.18 21:43]
+[ Foto ]
+
+Dayellen, [2026.12.18 21:43]
+A reunião destacou o crescimento da equipe durante 2026 e a importância de estabelecer novas metas para 2027.
+
+Foi ressaltada a necessidade de investir no aprendizado, na organização e no desenvolvimento de novos líderes, além de expandir a equipe e conquistar mais espaço no mercado.
+
+Também foram apresentadas as oportunidades de premiação anual, com destaque para o prêmio de US$ 400 mil para o melhor gestor.
+
+Por fim, foram reforçadas as promoções atuais, incluindo o bônus de indicação 50% maior, a oferta de equipamentos e o retorno do pacote de boas-vindas para novos membros.
+
+O foco principal é crescer em equipe, desenvolver habilidades e alcançar resultados cada vez melhores no próximo ano.
+
+Ligia, [2026.12.18 21:43]
+Obrigado Theodore pela reunião
+
+Ana Clara, [2026.12.18 21:43]
+0,56
+
+catia maia, [2026.12.18 21:43]
+0.8
+
+nuñez, [2026.12.18 21:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac516595c4dc24759eaa0152f1d95dd3fc2eae2e443e64deeaee10868cf919cb.png)
+[Contexto 2](../../assets/originals/2819a2b9118ef924d87ae8605ff267d415d6a90dad0fc7e012cdb85b955258c9.png)
+[Contexto 3](../../assets/originals/c5f1cb2140af304c8d2ce72ad189bf423fecac79c53ea6fbc67df03a7322656d.png)
+[Contexto 4](../../assets/originals/99cf8fb4c113766e92626f64784198349bac4df134990d4ee859447006a76178.png)
+[Contexto 5](../../assets/originals/cafc05d9837f85d86dd555ff50d92bc246d4ec1bc815b98d88d8cdf1064d2b10.png)
+[Contexto 6](../../assets/originals/cc4ad7af06bdd09ab0d00979914c4c231fcb430e9145e6104535e1398e94e1ce.png)
+[Contexto 7](../../assets/originals/2a07762982b92709c30b8f8708447c36e89d1b8c87880a8e0214a39bff16d0b0.png)
+[Contexto 8](../../assets/originals/556e7adf2cb8cb22d4e10fda2511f4e8de4a5302d9750adeebc2068b97aac501.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/608848193023725194d5abc86c1999c24c042d7544683de944a708636fdab5ae.png)
+
+```text
+joao pedro, [2026.12.18 21:43]
+[ Foto ]
+
+iara isidro, [2026.12.18 21:43]
+0.42
+
+Andreia Lima, [2026.12.18 21:43]
+Boa noite
+
+deise, [2026.12.18 21:43]
+0,45
+
+Brice Cunha, [2026.12.18 21:43]
+[ Foto ]
+
+mimi, [2026.12.18 21:43]
+Garcias 🥷🏽🍀
+
+Andreia Lima, [2026.12.18 21:43]
+0.53
+
+Papi, [2026.12.18 21:43]
+0,14
+
+Jorgedias, [2026.12.18 21:43]
+0.22
+
+Victor Bravo, [2026.12.18 21:43]
+0.94
+
+Bruno, [2026.12.18 21:43]
+Boa noite, pessoal! 😊
+
+Para quem não conseguiu estar presente na reunião de hoje, deixo aqui um pequeno resumo.
+
+O Theodore falou um pouco sobre o crescimento que tivemos ao longo de 2026 e sobre a importância de definirmos novos objetivos para 2027. Reforçou que não devemos pensar apenas em aumentar as nossas equipas, mas também em acompanhar, ensinar e ajudar os nossos membros a tornarem-se mais independentes.
+
+Falou também sobre as lojas de Portimão, Madeira e Lisboa, que estão em preparação e cuja abertura está prevista para depois do Natal.
+
+Outro assunto foi o prémio anual de melhor gestor, no valor anunciado de 400 mil dólares. O Theodore disse que, caso consiga ganhar, pretende partilhar a recompensa com os membros mais ativos da equipa.
+
+Relembrou ainda que as campanhas de aumento de 50% nas recompensas de recomendação e de «Compre um e leve dois» terminam no dia 20 de dezembro. O pacote de boas-vindas da MALL também voltou a estar disponível para quem nunca o adquiriu. Não se esqueçam de verificar as condições e os riscos antes de participar.
+
+No fundo, a mensagem da reunião foi que devemos aproveitar tudo o que aprendemos este ano, definir novos objetivos para 2027 e continuar a ajudar-nos uns aos outros, porque o crescimento de uma equipa depende do trabalho de todos.
+
+Boa noite a todos! 💪
+
+Tatss, [2026.12.18 21:43]
+0.79
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3258e8436dd9ee1dc266ceb6b80f6e8b95f814fc751bdb9d691acf364e3397fb.png)
+[Contexto 2](../../assets/originals/fe63b0dbe1c65b167371d60b9b37bc648a28d2db8570be07ba37256ea857d139.png)
+[Contexto 3](../../assets/originals/870ecd9cfc1ea381a2404d93fe39a9704d6b1cbf590c07dfe63f113b8ec76b32.png)
+[Contexto 4](../../assets/originals/220e8702cdd79988307bb5f40b0b83321b8535b91438847112b17e4131ebbfd1.png)
+[Contexto 5](../../assets/originals/e4dee5be5abf1518c6ad5bd133537a0cea875de9a9c29cc1f8582c2ba2b12268.png)
+[Contexto 6](../../assets/originals/a8b440d3d9fd8cee887b8055b75b44eda32c68ca745b33da55dc1b6d6b5c86ab.png)
+[Contexto 7](../../assets/originals/a116a0fbf245fee1ae4e8c9c3baedb3192407a2095b52ec56f0b77a2d70de5df.png)
+[Contexto 8](../../assets/originals/608848193023725194d5abc86c1999c24c042d7544683de944a708636fdab5ae.png)
+
