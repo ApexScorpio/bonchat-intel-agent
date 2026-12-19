@@ -10225,3 +10225,188 @@ Fortemente agradecido ao gestor Theodore! esteve sempre a apoiar me nas melhores
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/6258f8149f0a5cd0265a122b6c939650c32cf4a830a75ad2f4dfa464cd294cee.png)
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/d27dee8b3589cca4022c6ae2836ff06fe9dc65db94531387260577daeaab8c8c.png)
+
+```text
+lucy, [2026.12.17 13:14]
+Obrigada por tudo
+
+henrique, [2026.12.17 13:14]
+Obrigado
+
+Guilherme, [2026.12.17 13:14]
+[ Foto ]
+
+Alda, [2026.12.17 13:14]
+Obrigado
+
+Elena Marjineanu, [2026.12.17 13:14]
+obrigada theodore
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Manuel 👑, [2026.12.17 13:14]
+muito obrigado Theodore por el apoio En todo este tempo
+
+Sonia, [2026.12.17 13:14]
+Muito obrigado ao meu gestor pela sua dedicação.
+
+gigante, [2026.12.17 13:14]
+só tenho a agradecer meu gestor pela oportunidade de mudança de vida,sou muito grato a ele👏👏👏
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+caique, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano
+
+Raquel, [2026.12.17 13:14]
+obrigada
+
+Sergio Santos, [2026.12.17 13:14]
+Obrigado James Vick por tudo.
+espero que sejas o vencedor.
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Kelly, [2026.12.17 13:14]
+James Vick sempre disponível para ajudar e incentivar! 💪💪
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Claudia Carvalho, [2026.12.17 13:14]
+Theodoro o melhor gestor de todos. Ajuda em todas as questões que são pedidas e ajuda em tudo pra que possamos trabalhar. 
+Incentiva a sermos cada vez melhores e termos uma qualidade de vida melhor. 
+O melhor está por vir. 
+Obrigada 💚
+
+César Pereira, [2026.12.17 13:14]
+obrigado James
+
+Aurea, [2026.12.17 13:14]
+Que continue a ter sabedoria, força e sucesso na liderança.
+
+Rosi Soares, [2026.12.17 13:14]
+obrigado pela paciência e atenção James Vicky és um excelente gestor.❤️
+
+Julita, [2026.12.17 13:14]
+Deus te abençoe alexey
+
+MARLENE, [2026.12.17 13:14]
+Brigada Theodore!
+
+Semedo, [2026.12.17 13:14]
+[ Foto ]
+
+TIMI, [2026.12.17 13:14]
+[ Foto ]
+
+RICKI PIRI, [2026.12.17 13:14]
+[ Arquivo : IMG-20261216-WA0331.jpg ]
+
+marinho, [2026.12.17 13:14]
+obrigado Teodoro por todo o apoio
+
+Semedo, [2026.12.17 13:14]
+Alexey é o melhor gestor do ano.
+
+Maria Helena, [2026.12.17 13:14]
+obrigada ao james
+
+Almeida, [2026.12.17 13:14]
+james o melhor obrigado
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Tavares, [2026.12.17 13:14]
+Fortemente agradecido ao gestor Theodore! esteve sempre a apoiar me nas melhores e piores situações 🙏🙏🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6393c1dff46be7ea6b6d9e974347539dc3594cebb1160328b544489b2baa1be8.png)
+[Contexto 2](../../assets/originals/ed3559522843725e7438b061c585f0e806133d45f065ca984adbc8f39a3911d8.png)
+[Contexto 3](../../assets/originals/9ce3aed6f7851bbdac38b055ba12f8a36f8323f68392614dab65f7a25af5cbcf.png)
+[Contexto 4](../../assets/originals/0c403cf53840b6134d414b81bf5a5829d40aa583bf367e5026c5b8177109dd41.png)
+[Contexto 5](../../assets/originals/0b100bdc385a0efcf4495f20add23bb5786da1d8e92a1160a460c3fb87f1cac6.png)
+[Contexto 6](../../assets/originals/da61fd5cbfef78f2d7aac8b02ab117bd6a707bcf2180916e2e322fb808433d77.png)
+[Contexto 7](../../assets/originals/1ea25f59e51785993b68b27d378f3bd364ecb560675c0adfc5d9d57325265d85.png)
+[Contexto 8](../../assets/originals/d27dee8b3589cca4022c6ae2836ff06fe9dc65db94531387260577daeaab8c8c.png)
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/2bfa4fa14fbfd41952d23a777822bfb421957d29c908c78cbb08de0a7476ced2.png)
+
+```text
+Ingrid Barros, [2026.12.17 13:14]
+Obrigada alexey por toda ajuda
+
+Arliany, [2026.12.17 13:14]
+muito agradecida gestor James, pelas orientações, incentivo e paciência comigo
+
+Diogo Figueiredo, [2026.12.17 13:14]
+muito obrigado alexey pela total disponibilidade 💪
+
+Valentyna, [2026.12.17 13:14]
+Agradeço do conhecimento e ajuda
+
+Elaine, [2026.12.17 13:14]
+Alexey VC tem todo o meu apoio para teres o seu premio
+
+RM, [2026.12.17 13:14]
+Obrigado James
+
+Sofia, [2026.12.17 13:14]
+JAMES 💪🏽
+
+Natalya 🌺, [2026.12.17 13:14]
+Apoiamos o gestor Theodore para conquistar o prémio de Melhor Gestor do Ano.
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Hugo, [2026.12.17 13:14]
+obrigado
+
+Barros, [2026.12.17 13:14]
+Muito obrigada alexey,és o maior.Sempre disponível a ajudar🙏☺️☺️☺️☺️
+
+lucy, [2026.12.17 13:14]
+Obrigada por tudo
+
+henrique, [2026.12.17 13:14]
+Obrigado
+
+Guilherme, [2026.12.17 13:14]
+[ Foto ]
+
+Alda, [2026.12.17 13:14]
+Obrigado
+
+Elena Marjineanu, [2026.12.17 13:14]
+obrigada theodore
+
+Cardoso, [2026.12.17 13:14]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Manuel 👑, [2026.12.17 13:14]
+muito obrigado Theodore por el apoio En todo este tempo
+
+Sonia, [2026.12.17 13:14]
+Muito obrigado ao meu gestor pela sua dedicação.
+
+gigante, [2026.12.17 13:14]
+só tenho a agradecer meu gestor pela oportunidade de mudança de vida,sou muito grato a ele👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dfd19e092d470928d3337708f5e199fae51447338f9d47c91d101214595f69b3.png)
+[Contexto 2](../../assets/originals/cae645f8bb0a82fa6c6db01f6ed37a1aedb57edead24a2e38402bb817ead5ba2.png)
+[Contexto 3](../../assets/originals/4d66f96a3a24660c5890bcc6ceb1ed4a854c524e21e2e23a7f62bc2432fbc549.png)
+[Contexto 4](../../assets/originals/2bfa4fa14fbfd41952d23a777822bfb421957d29c908c78cbb08de0a7476ced2.png)
+

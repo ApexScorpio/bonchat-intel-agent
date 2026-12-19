@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T03:00:30.164197",
+  "at": "2026-12-19T03:01:53.191003",
   "mode": "text_only",
   "shift": "RECUPERACAO_17_RETOMA_DOIS_SENTIDOS",
   "target_date": "2026-12-17",
@@ -10,8 +10,8 @@
       "reason": "leitura nativa por lotes",
       "read_complete": false,
       "scan_key": "6d0656a5babc17e964191c085156dad131bfa02e86fdf492d4e6a462e688544a",
-      "frames": 1009,
-      "native_blocks": 153,
+      "frames": 1021,
+      "native_blocks": 155,
       "native_error_count": 0,
       "native_text_complete": false,
       "native_message_copy_complete": false,
@@ -188,14 +188,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 1,
-    "native_copy_seconds": 5.354,
+    "native_copy_calls": 3,
+    "native_copy_seconds": 13.364,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 567.609,
-    "native_batch_elapsed_seconds": 8.409,
-    "native_batch_views": 1,
-    "native_batch_messages": 8
+    "elapsed_seconds": 650.64,
+    "native_batch_elapsed_seconds": 84.641,
+    "native_batch_views": 16,
+    "native_batch_messages": 59
   },
   "purpose": null,
   "scope_id": null,
@@ -1905,8 +1905,9 @@
     {
       "scan_key": "6d0656a5babc17e964191c085156dad131bfa02e86fdf492d4e6a462e688544a",
       "channel": "TIMI--NO.08",
-      "frames": 1009,
+      "frames": 1021,
       "captured_at": "2026-12-18T01:57:14.691367"
     }
-  ]
+  ],
+  "latest_native_commit": "df22fe619af68c555172f7e26cd7b72d1fdc5597"
 }
