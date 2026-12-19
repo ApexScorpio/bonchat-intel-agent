@@ -9001,3 +9001,106 @@ Convidei o meu amigo a comprar o dispositivo T4 e a juntar-se ao TIMI. Eu recebo
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/81fa82fa9d8c6077b53e0d5da9af56b36edd7a835df4065a6860cd3164444d84.png)
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/86275d724869f2308985a65d82497dbe2fa0c61914917fbdaf59dd8c47528efb.png)
+
+```text
+João, [2026.12.18 14:55]
+[ Foto ]
+
+João, [2026.12.18 14:55]
+[ Foto ]
+
+João, [2026.12.18 14:56]
+Olá a todos, sou o João. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Leticia, [2026.12.18 14:57]
+bom
+
+María, [2026.12.18 14:58]
+As reuniões também ajudam todos a conhecer os últimos arranjos e se houver dúvidas podes colocálas atempadamente
+
+Carla Ferreira, [2026.12.18 14:59]
+[ Foto ]
+
+Carla Ferreira, [2026.12.18 15:00]
+Mais uma retirada. obrigada 😊
+
+Sofia, [2026.12.18 15:03]
+[ Foto ]
+
+Sofia, [2026.12.18 15:03]
+[ Foto ]
+
+Sofia, [2026.12.18 15:03]
+Convidei o meu amigo a comprar o dispositivo T4 e a juntar-se ao TIMI. Eu recebo a comissão de convite e a recompensa extra de 50%, e o meu amigo recebe 5 dias de rendimentos do dispositivo T5.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81fa82fa9d8c6077b53e0d5da9af56b36edd7a835df4065a6860cd3164444d84.png)
+[Contexto 2](../../assets/originals/b351ddd1b1e11ea5243ab3ed561c8311c3c83931f43b66f39e54e46005155f64.png)
+[Contexto 3](../../assets/originals/4e457567ba35b8ef2e0c0c54ee1a9540ee0051d5b01fefb9a7f7380c15e00aed.png)
+[Contexto 4](../../assets/originals/756bbbce18b00acb35ff9ea2fbb3d64950f5770090faaffaabe6978641b580d3.png)
+[Contexto 5](../../assets/originals/e995ce74f2a117bb406d391266839ca4f52b0aa4c4dd28ffab9498a873d58057.png)
+[Contexto 6](../../assets/originals/97bb29390c67d5ecaf2c19015eefb9887c3910bf416a42768b67b73bab693cd8.png)
+[Contexto 7](../../assets/originals/6132ff336a88eec43c2c8d5988561f9bf1c8136b6e572767f17b9cc9f1b11664.png)
+[Contexto 8](../../assets/originals/86275d724869f2308985a65d82497dbe2fa0c61914917fbdaf59dd8c47528efb.png)
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/648be83a02900479705ac2d44c748eab1efcd792315d5d2c853c3ac26be53e9e.png)
+
+```text
+Vicente, [2026.12.18 14:46]
+[ Foto ]
+
+María, [2026.12.18 14:46]
+Se ficares mais de 5 dias sem usar a ferramenta de comunicação também podes perder de 5 a 10 pontos e ficar mais de 48 horas sem responder às mensagens do gestor também requer atenção
+
+Carlos, [2026.12.18 14:50]
+Se por causa do trabalho estiveres ocupado e perderes uma reunião como deves proceder será melhor avisar com antecedência
+
+marco, [2026.12.18 14:53]
+[ Foto ]
+
+Dolores, [2026.12.18 14:54]
+Claro se realmente houver circunstâncias especiais deves explicar ao gestor com antecedência e não faltar às reuniões sem justificação
+
+João, [2026.12.18 14:55]
+[ Foto ]
+
+João, [2026.12.18 14:55]
+[ Foto ]
+
+João, [2026.12.18 14:56]
+Olá a todos, sou o João. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/73fd4ab0e7994dcd9f3c30808ec046e4d7cbdcb03fa851f1f5431a76ff0b208a.png)
+[Contexto 2](../../assets/originals/c389b737595ebfd2ee58f01a533f0a976a2477fcef1899fc76f6edbb3806b579.png)
+[Contexto 3](../../assets/originals/5b5c21577639ddd7f4cebb8ca8dfeb37692fea963eef972d665dd51290712bd8.png)
+[Contexto 4](../../assets/originals/116ea1ed0d4783117aa8980db6d801c6a415a1f65781980c7747afed5a61cd6f.png)
+[Contexto 5](../../assets/originals/3b0a4ddaed8f8056e86ecf32a65303c6442e2825612bdeb7ea8e60c3fef975fa.png)
+[Contexto 6](../../assets/originals/ccd1f9cf6bf9f535155e5ea89378ffe7e870ddfa95359c4757822a77f46f1e39.png)
+[Contexto 7](../../assets/originals/728c414a7013878a8663d4912ea8dc8c0c3b4e233f5fa21561d9df1b092b4b04.png)
+[Contexto 8](../../assets/originals/375fc2b92b737ec33c8dc69790d53401c45eb0270a23c3339c216bebce8a06c2.png)
+[Contexto 9](../../assets/originals/648be83a02900479705ac2d44c748eab1efcd792315d5d2c853c3ac26be53e9e.png)
+
