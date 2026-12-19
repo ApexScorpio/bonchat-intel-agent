@@ -3921,3 +3921,218 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7f6dcff7d0c3426b3cff86fcd53d5946001048a4f094710b9f8ac9ac1f2b70bd.png)
 [Contexto 8](../../assets/originals/04d73bb469b3079468c40c013557e8fde34739df73bd984f219a4fcd626c1b6c.png)
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/c0167a6051221a7e6e7f20c8d358b50b799debefb01142495752212a564c625f.png)
+
+```text
+pardal, [2026.12.18 20:01]
+presente
+
+Ricardo, [2026.12.18 20:01]
+presente
+
+Pedro Tomas, [2026.12.18 20:01]
+melhor gestor Theodore
+
+isael, [2026.12.18 20:01]
+ola
+
+Nazária, [2026.12.18 20:02]
+presente
+
+beto, [2026.12.18 20:02]
+Presente
+
+Luis, [2026.12.18 20:02]
+MELHOR GESTOR LUCENA💪🏻
+
+António, [2026.12.18 20:02]
+🎅🎅👍
+
+Costalonga, [2026.12.18 20:02]
+Melhor gestor James Vick
+
+Joao Bernardes, [2026.12.18 20:02]
+presente
+
+GILBERT RÉGIS, [2026.12.18 20:02]
+présent
+
+Mãdah, [2026.12.18 20:02]
+presente
+
+sandracaldas, [2026.12.18 20:02]
+[ Foto ]
+
+marilene, [2026.12.18 20:03]
+gestor Alexey
+
+elisabete, [2026.12.18 20:03]
+Presente
+
+jose, [2026.12.18 20:03]
+presente
+
+sofia, [2026.12.18 20:03]
+[ Foto ]
+
+josé, [2026.12.18 20:03]
+Boa noite
+
+isabelle, [2026.12.18 20:03]
+presente oui
+
+Sacramento, [2026.12.18 20:03]
+presente
+
+isabelle, [2026.12.18 20:03]
+bonsoir
+
+Guilherme, [2026.12.18 20:03]
+Gestor Alexey
+
+Guilherme, [2026.12.18 20:03]
+Melhor
+
+isael, [2026.12.18 20:03]
+presente
+
+Joyce, [2026.12.18 20:03]
+Gestor Alexey.
+
+margarida, [2026.12.18 20:04]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04d73bb469b3079468c40c013557e8fde34739df73bd984f219a4fcd626c1b6c.png)
+[Contexto 2](../../assets/originals/309df02c54e69a63d16334696cf4699c9a5aeacacddac806d7d35a01239447d9.png)
+[Contexto 3](../../assets/originals/d248fa6e17490e6532b2cd9687f97b3e5a42cf691dc5b4ca4fa6abd121f0835f.png)
+[Contexto 4](../../assets/originals/41153746f80751210a646b5a34f59fac2b84e205287c86ad76c11cc295b8c808.png)
+[Contexto 5](../../assets/originals/c3080cb3230fb5f5612ef1c145bc767ec86bde091ebd04632a1067809d095572.png)
+[Contexto 6](../../assets/originals/96b6fca8a1e39f009699eb4fdfc9896ee32578305ab22ffd38377898858befdc.png)
+[Contexto 7](../../assets/originals/49b4d3a896d55bc60303eb8db37acd1b3c34e9f27b160f98746415dfdd5413d9.png)
+[Contexto 8](../../assets/originals/c0167a6051221a7e6e7f20c8d358b50b799debefb01142495752212a564c625f.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/f37245a2676614128b68fb3a05bca6c0a2c6824ceafba6ff58a445497236cf48.png)
+
+```text
+Silva, [2026.12.18 19:59]
+presente
+
+Riquelme, [2026.12.18 19:59]
+presente
+
+Vaneide, [2026.12.18 19:59]
+presente
+
+edmar, [2026.12.18 19:59]
+presente
+
+Costa, [2026.12.18 19:59]
+Boa noite
+
+Cleo, [2026.12.18 20:00]
+Apoiamos  o gestor Alexay para ganhar o prémio de melhor Gestor do ano.
+
+Helen Cristina, [2026.12.18 20:00]
+Boa noite
+
+jose, [2026.12.18 20:00]
+presente
+
+ANELIZA RODRIGUES, [2026.12.18 20:00]
+Presente
+
+Anabela, [2026.12.18 20:00]
+[ Foto ]
+
+SiriusBar, [2026.12.18 20:00]
+[ Foto ]
+
+Luz, [2026.12.18 20:00]
+presente
+
+Julita, [2026.12.18 20:00]
+presente
+
+Anabela, [2026.12.18 20:00]
+eu já carreguei mas ainda está em analises
+
+Edgar, [2026.12.18 20:00]
+presente
+
+Carla Ventura, [2026.12.18 20:00]
+Boa noite TIMIANOS
+
+Rui, [2026.12.18 20:00]
+presente
+
+Carla Ventura, [2026.12.18 20:00]
+Presente
+
+Lawinsky, [2026.12.18 20:01]
+presente
+
+Pedro Tomas, [2026.12.18 20:01]
+presente
+
+Tony, [2026.12.18 20:01]
+presente
+
+Maria Maximiano, [2026.12.18 20:01]
+Vamos apoiar Alexey e trabalhar pra ele ganhar o premio.
+
+Pedro Tomas, [2026.12.18 20:01]
+melhor agente do Ano Santiago
+
+pardal, [2026.12.18 20:01]
+presente
+
+Ricardo, [2026.12.18 20:01]
+presente
+
+Pedro Tomas, [2026.12.18 20:01]
+melhor gestor Theodore
+
+isael, [2026.12.18 20:01]
+ola
+
+Nazária, [2026.12.18 20:02]
+presente
+
+beto, [2026.12.18 20:02]
+Presente
+
+Luis, [2026.12.18 20:02]
+MELHOR GESTOR LUCENA💪🏻
+
+António, [2026.12.18 20:02]
+🎅🎅👍
+
+Costalonga, [2026.12.18 20:02]
+Melhor gestor James Vick
+
+Joao Bernardes, [2026.12.18 20:02]
+presente
+
+GILBERT RÉGIS, [2026.12.18 20:02]
+présent
+
+Mãdah, [2026.12.18 20:02]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c0167a6051221a7e6e7f20c8d358b50b799debefb01142495752212a564c625f.png)
+[Contexto 2](../../assets/originals/80b9ec78afcbd5cee001006712f1d8d2177839200fbcc2b7be1dca18ae6530fa.png)
+[Contexto 3](../../assets/originals/5db625ac6dc482d94b5a52bcf6d645bf12a38dfb9fa5546543df8b9dca8ea7d3.png)
+[Contexto 4](../../assets/originals/3116b5ad8c5acf2ce4a435e1e50bd7e9079e7aaebce6225d34e30ee08c48d9e5.png)
+[Contexto 5](../../assets/originals/818c51c8fac4be6659dd79a3c77b5e586a6b321b856bafc51788ce8a6aa2719f.png)
+[Contexto 6](../../assets/originals/3b99d57a6acfe86ae40ab4f06f367445550514d8898fc012e83123acca93273f.png)
+[Contexto 7](../../assets/originals/279d1c36b1ae2e758a13c766cdc1ac79b7b7d0c416491df18ea67a100cc0466b.png)
+[Contexto 8](../../assets/originals/f37245a2676614128b68fb3a05bca6c0a2c6824ceafba6ff58a445497236cf48.png)
+
