@@ -6873,3 +6873,275 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/afd8f1e643e5bce01a142eac9e64ff155f38f9224b780b61d9007366669c0622.png)
 [Contexto 8](../../assets/originals/0350735f787aadf2fea5c89f49ea2ee0817c9eb84d820989857e90a8fb73c88e.png)
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/2b007229047dbed3938cbd544e77a9407b27adb2593bcc08878ce14ca1c6e940.png)
+
+```text
+Elly, [2026.12.17 21:08]
+ok
+
+Sónia Santos, [2026.12.17 21:08]
+vai ser no domingo.  almoço  em cas e família
+
+Gabriel, [2026.12.17 21:08]
+Organizado está.
+
+Paulo, [2026.12.17 21:08]
+Já está organizado
+
+Sara Santos, [2026.12.17 21:08]
+sim,Sr.Theodore
+
+Alexandra Salvador, [2026.12.17 21:08]
+Obrigado Theodore pelas dicas 😉😉
+
+Juliana, [2026.12.17 21:08]
+ja tenho 1 organizado
+
+Gicu, [2026.12.17 21:09]
+nÃO
+
+Martins, [2026.12.17 21:09]
+nao
+
+Junior Almeida, [2026.12.17 21:09]
+Não contar piada é difícil 🤣🤭
+
+Alessandro, [2026.12.17 21:09]
+SIM
+
+Ferr.:, [2026.12.17 21:09]
+Já estou com ele
+
+Bruno Ferreira, [2026.12.17 21:09]
+presente desculpe o atraso
+
+Olinda, [2026.12.17 21:09]
+sim está planeado para sábado
+
+Theodore, [2026.12.17 21:09]
+[ Foto ]
+
+Alis, [2026.12.17 21:09]
+já estamos a organizar
+
+Luísa Montenegro, [2026.12.17 21:09]
+sim
+
+Sílvia Diogo, [2026.12.17 21:09]
+a organizar
+
+Machado, [2026.12.17 21:09]
+boa noite a todos
+
+Gustavo, [2026.12.17 21:09]
+A minha mãe vai organizar
+
+Rosamila, [2026.12.17 21:09]
+já estamos a organizar o nosso
+
+Daisy, [2026.12.17 21:09]
+Para sábado
+
+jhordan, [2026.12.17 21:09]
+Sim
+
+Gênero da Cruz, [2026.12.17 21:09]
+não
+
+joao, [2026.12.17 21:09]
+aviso prévio de quantidade de pessoas e dia
+
+mariana, [2026.12.17 21:09]
+convidar amigos, preencher formulario, estimar o gasto no jantar, avisar ao gestor e tirar fotos durante o jantar
+
+Claudia, [2026.12.17 21:09]
+sim
+
+Marcos, [2026.12.17 21:09]
+não
+
+Ediney007, [2026.12.17 21:09]
+sim
+
+Solange, [2026.12.17 21:09]
+Já está sendo organizado .
+
+Ferr.:, [2026.12.17 21:09]
+Show
+
+Marta Domingos, [2026.12.17 21:09]
+boa noite desculpem o atraso
+
+Filipe, [2026.12.17 21:09]
+aim
+
+Alex Brandao, [2026.12.17 21:09]
+👀
+
+Albertino Costa, [2026.12.17 21:09]
+sim
+
+iris, [2026.12.17 21:09]
+Alô
+
+Elisângela Gonçalves, [2026.12.17 21:09]
+aim
+
+Aliona, [2026.12.17 21:09]
+Já temos nó final dê semana
+
+Andreza Nascimento, [2026.12.17 21:09]
+I’m
+
+Elisângela Gonçalves, [2026.12.17 21:09]
+sim
+
+Antonio Cabello, [2026.12.17 21:09]
+Sim
+
+Rodrigo Carvalho, [2026.12.17 21:09]
+Vou organizar após o Natal com Meus agentes nível 2 e 1...🙏🏻🙏🏻🙏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0350735f787aadf2fea5c89f49ea2ee0817c9eb84d820989857e90a8fb73c88e.png)
+[Contexto 2](../../assets/originals/6fc861fd25d82286a1f6a3b9002021009acc23e5824812470fd998190c5cfa6d.png)
+[Contexto 3](../../assets/originals/d20c32620cffa4fdcd00a0a13b795456256bb3f7149132c6bab9c8af69c41543.png)
+[Contexto 4](../../assets/originals/0683661918838f3b0cfc146d9b690dba619fac64b6d51d67c1e181444ed956d6.png)
+[Contexto 5](../../assets/originals/1eb25b8a4cd8f99195bdd5cbbedc8c32cba63efdac94f4438f7fab74d3bcdf10.png)
+[Contexto 6](../../assets/originals/99ca85356f0de4bd2bd038e6c97c22ea527edffb70f00cab8884801b880ad909.png)
+[Contexto 7](../../assets/originals/0f4c3c485240ff57b9440da8bf84a10093edabdca4a49cdacfd00cd4d25e89bd.png)
+[Contexto 8](../../assets/originals/2b007229047dbed3938cbd544e77a9407b27adb2593bcc08878ce14ca1c6e940.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/726a9f29942c3ff2ac314de9e3dd270d1a0bafede350d07d3f2db24610120c20.png)
+
+```text
+Silvia Marjineanu, [2026.12.17 21:07]
+[ Foto ]
+
+Theodore, [2026.12.17 21:07]
+Garfo na mão esquerda, faca na mão direita.
+Não agitar para um lado e para o outro.
+Não danificar os utensílios de mesa.
+Não contar piadas.
+
+Theodore, [2026.12.17 21:08]
+O fim de semana está quase a chegar. Deixem-me ver quantas pessoas organizaram jantares ou ajudaram membros da equipa a organizá-los. Se ainda houver alguma dúvida sobre os jantares, podem dizer-me.
+
+Rodrigo Carvalho, [2026.12.17 21:08]
+Formulário de Pedido de Reembolso de Despesas com Refeições de Grupo
+
+Nome do Requerente:
+Conta TIMI do Requerente:
+Data:
+Local:
+Número de Participantes no Jantar:
+Número de Novos Parceiros:
+Número de Pessoas a Aderir à Empresa:
+Objetivo do Jantar:
+Valor Estimado:
+
+Manuel Duarte, [2026.12.17 21:08]
+Aqui sim
+
+Marcia Souza, [2026.12.17 21:08]
+Boa noite
+
+Jacyra Sebastião, [2026.12.17 21:08]
+Está bem
+
+Inês, [2026.12.17 21:08]
+Epa ya
+
+Ferr.:, [2026.12.17 21:08]
+Formulário de Pedido de Reembolso de Despesas com Refeições de Grupo
+
+Nome do Requerente:
+Conta TIMI do Requerente:
+Data:
+Local:
+Número de Participantes no Jantar:
+Número de Novos Parceiros:
+Número de Pessoas a Aderir à Empresa:
+Objetivo do Jantar:
+Valor Estimado:
+
+Gustavo henrique, [2026.12.17 21:08]
+Eu sim
+
+Pedro Azevedo, [2026.12.17 21:08]
+nao
+
+Marco, [2026.12.17 21:08]
+já está organizado
+
+renato, [2026.12.17 21:08]
+Não tenho dúvidas
+
+Robenilza, [2026.12.17 21:08]
+Já temos um jantar organizado
+
+Cátia, [2026.12.17 21:08]
+aqui sim
+
+Daisy, [2026.12.17 21:08]
+Sim, já estamos a organizar
+
+Elena Marjineanu, [2026.12.17 21:08]
+não
+
+Ramos, [2026.12.17 21:08]
+a organizar
+
+Salomé, [2026.12.17 21:08]
+Sim sim.
+
+Ana Paula, [2026.12.17 21:08]
+eu nao
+
+Elly, [2026.12.17 21:08]
+ok
+
+Sónia Santos, [2026.12.17 21:08]
+vai ser no domingo.  almoço  em cas e família
+
+Gabriel, [2026.12.17 21:08]
+Organizado está.
+
+Paulo, [2026.12.17 21:08]
+Já está organizado
+
+Sara Santos, [2026.12.17 21:08]
+sim,Sr.Theodore
+
+Alexandra Salvador, [2026.12.17 21:08]
+Obrigado Theodore pelas dicas 😉😉
+
+Juliana, [2026.12.17 21:08]
+ja tenho 1 organizado
+
+Gicu, [2026.12.17 21:09]
+nÃO
+
+Martins, [2026.12.17 21:09]
+nao
+
+Junior Almeida, [2026.12.17 21:09]
+Não contar piada é difícil 🤣🤭
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b007229047dbed3938cbd544e77a9407b27adb2593bcc08878ce14ca1c6e940.png)
+[Contexto 2](../../assets/originals/6783010730cfa61c15835cceb9e81f3fe9bc75926827351e60ca476b02c1cd52.png)
+[Contexto 3](../../assets/originals/9aa0e6cf2c06d2b778c71c1b1640c7a5542ed3bae4468ac5b1583bd2f66860d5.png)
+[Contexto 4](../../assets/originals/10c4355a6f23b09b216b9a3543f5fd8e41c57b89934aeed1003193ff1b14d38b.png)
+[Contexto 5](../../assets/originals/2b34f53d38fce9ff6799525e1d7b2f36369fa5dc8a8b00e92f803e56c9b59eb0.png)
+[Contexto 6](../../assets/originals/c228f5760dd9f6cbca476cb04628c7216e60b9ab841a16a78d0d9a7739cb455a.png)
+[Contexto 7](../../assets/originals/062489acff23045fbcdd5b23a0a096bd5e7549812036f9587950c3810f99ba10.png)
+[Contexto 8](../../assets/originals/a62e37b0c933fb079fc1e7b020e98cd99f0a41f8ee0fe39392addc9f925409dd.png)
+[Contexto 9](../../assets/originals/726a9f29942c3ff2ac314de9e3dd270d1a0bafede350d07d3f2db24610120c20.png)
+
