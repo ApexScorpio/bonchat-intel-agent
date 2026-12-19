@@ -1,0 +1,68 @@
+{
+  "raw_text": "TIMI, [2026.12.18 23:17]\r\nBoa notícia! Boa notícia!\r\n\r\n🎁 1. O recomendante pode receber uma recompensa extra de 50% pelo recrutamento!\r\n\r\nRecrutar T3 — recompensa original de 56 USDT — agora 84 USDT\r\n\r\nRecrutar T4 — recompensa original de 195 USDT — agora 292,5 USDT\r\n\r\nRecrutar T5 — recompensa original de 405 USDT — agora 607,5 USDT\r\n\r\n🎁 2. Benefício para novos parceiros: comprar um nível e receber um nível de experiência;\r\n\r\nNovo parceiro que compra o dispositivo T3: pode usufruir de experiência com o dispositivo T4 durante 3 dias\r\n\r\nNovo parceiro que compra o dispositivo T4: pode usufruir de experiência com o dispositivo T5 durante 5 dias\r\n\r\nNovo parceiro que compra o dispositivo T5: pode usufruir de experiência com o dispositivo T6 durante 7 dias\r\n\r\n📅 Período da atividade: restam 2 dias\r\n\r\nPedimos a todos os parceiros que partilhem atempadamente esta boa notícia com os membros da equipa e com os amigos interessados que vos rodeiam, para se ajudarem uns aos outros, novos e antigos parceiros, a receber em conjunto os benefícios da empresa.",
+  "raw_sha256": "deaa9d6f6b4f63d254c19015bbc7c1d52c8da8485fb1cc0bd41049f9921566a4",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-18",
+      "time": "23:17",
+      "offset": 0
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    589,
+    219
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-19T04:03:57.301483",
+  "clipboard_owner_pid": 6584,
+  "selected_messages": 1,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 1,
+      "visible_controls": 1,
+      "begin_elapsed_seconds": 7.895302300108597,
+      "frame_hash": "f77edfd2073bfbc362c7cb9f3a82fda87ec83c0e92d4c86f524d029632232616"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.9680623998865485,
+  "elapsed_seconds": 11.482703799847513,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "7c332ab232df98c5f03dc719fed959443a16af1e90058015db8de670a43e51bb",
+    "after_sha256": "7c332ab232df98c5f03dc719fed959443a16af1e90058015db8de670a43e51bb"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "f77edfd2073bfbc362c7cb9f3a82fda87ec83c0e92d4c86f524d029632232616",
+      "original_sha256": "f842bc8c572e4b95399ffaac67d6b1d3f0a87e8c5e1b3f33b6d9c0904f19959d"
+    }
+  ],
+  "frame_hash": "f77edfd2073bfbc362c7cb9f3a82fda87ec83c0e92d4c86f524d029632232616",
+  "original_sha256": "f842bc8c572e4b95399ffaac67d6b1d3f0a87e8c5e1b3f33b6d9c0904f19959d",
+  "scan_key": "a8ebfde8eff3b8f61648ec8b137ed38363845b3507949eee04612f2ff50b44ee",
+  "block_id": "3dd34a2e97dada223054a349731e18511f7b3a46482ea3d1037a5239335393af",
+  "inherited_from_scan": "ebc7fa7aa14e00da2f07abe85ba1d15be640efda5309f5ddcbaa12c3763fbdcd",
+  "context_images": [
+    {
+      "frame_hash": "f77edfd2073bfbc362c7cb9f3a82fda87ec83c0e92d4c86f524d029632232616",
+      "original_sha256": "f842bc8c572e4b95399ffaac67d6b1d3f0a87e8c5e1b3f33b6d9c0904f19959d",
+      "image": "knowledge_base/assets/originals/f842bc8c572e4b95399ffaac67d6b1d3f0a87e8c5e1b3f33b6d9c0904f19959d.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/f842bc8c572e4b95399ffaac67d6b1d3f0a87e8c5e1b3f33b6d9c0904f19959d.png",
+  "context_image_kind": "conversation_screenshot"
+}
