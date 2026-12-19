@@ -9751,3 +9751,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6ed2c74c5eaa29fa238fc3910fc058ae57b43d59737d032fb674d43002160c56.png)
 [Contexto 8](../../assets/originals/5520e281fe04915760e64d0dddedce289763c364ad336c948510a5416c2ac62d.png)
 
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/1027f8aaf8e6d36d2aa2e79b1b65fc4c83537390c0b79352a343637f05aeaefc.png)
+
+```text
+Bob, [2026.12.17 16:21]
+❤️❤️❤️ A experiência pessoal partilhada por um parceiro, desde a adesão inicial, à atualização de equipamento, até à formação de uma equipa e à promoção bem-sucedida, cada passo registou o seu processo de crescimento.
+
+Recomendamos que todos vejam com atenção até ao fim, para conhecerem a sua experiência e o seu processo de crescimento, incluindo questões relacionadas com rendimento, segurança dos fundos e políticas de garantia pertinentes.
+
+Esperamos que esta partilha ajude todos a conhecer a TIMI de forma mais completa!
+
+Bob, [2026.12.17 16:21]
+🔥🔥🔥Os parceiros que tratarem da adesão à equipa presencialmente no Centro de Experiência TIMI podem ainda participar na atividade de abrir envelopes vermelhos para ganhar dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência, para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+Bob, [2026.12.17 16:22]
+Queria perguntar a todos se sabem quando é que o TIMI MALL vai lançar o próximo produto de benefício. Da última vez não consegui apanhar; desta vez quero preparar-me com antecedência. 😔
+
+João, [2026.12.17 16:33]
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63+63+63+63+63=315 USDT
+
+Agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Rita, [2026.12.17 16:44]
+[ Foto ]
+
+Rita, [2026.12.17 16:44]
+Sou a Rita e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Recompensa de recrutamento de 50%: 202,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de elite SS de 50%: 500 USDT
+
+Recompensas acumuladas: 1187,5 USDT
+
+O meu amigo obteve 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Aldegunda, [2026.12.17 17:18]
+[ Foto ]
+
+Aldegunda, [2026.12.17 17:19]
+Convidei o meu amigo a comprar o dispositivo T4. Para mim, dá para receber a recompensa de convite; para o meu amigo, dá para usufruir de 5 dias de rendimentos do dispositivo T5. Assim, ambos ficamos a ganhar.
+
+sandra, [2026.12.17 17:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5520e281fe04915760e64d0dddedce289763c364ad336c948510a5416c2ac62d.png)
+[Contexto 2](../../assets/originals/701be8836ee6979af4d658264091393cfd7ef8a75fef60f4ac2b6f73532dcfd9.png)
+[Contexto 3](../../assets/originals/a331256216ab6493db7a305fef7892948c53b4800a889439c584d29f1278bfd2.png)
+[Contexto 4](../../assets/originals/92c312ebca344a8df41ff4a8ef066da72719a9907cdaf7bc37ca0e5550f54afd.png)
+[Contexto 5](../../assets/originals/b9cb4390305e71d3f9933449e77fe377cc743181892a0280fbcadc516bada7a3.png)
+[Contexto 6](../../assets/originals/b40227ca2fa013c8cb3b352fa46763e2b54a5ac31f9a21c749fda4dd54a4adfe.png)
+[Contexto 7](../../assets/originals/b9644baf0f0ce00e0e21804fa5c22d6a53ec1df8f0720f99a07f2563a165345f.png)
+[Contexto 8](../../assets/originals/1027f8aaf8e6d36d2aa2e79b1b65fc4c83537390c0b79352a343637f05aeaefc.png)
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/ed589c034ee40aa33801286882cadfd02b24a318246735320f1d1697740315ea.png)
+
+```text
+Alessandro, [2026.12.17 16:05]
+[ Foto ]
+
+Alessandro, [2026.12.17 16:05]
+mais um levantamento com sucesso
+
+Yolanda Figueiredo, [2026.12.17 16:12]
+Boa tarde
+
+Yolanda Figueiredo, [2026.12.17 16:13]
+quem tem o código de regaste ?
+
+Andreia B., [2026.12.17 16:16]
+https://www.facebook.com/share/p/1A24WMyi41/
+
+CordeiroElizeu, [2026.12.17 16:16]
+[ Foto ]
+
+Ana Petrucci, [2026.12.17 16:19]
+836005
+
+Elly, [2026.12.17 16:19]
+olá
+
+Oliveira, [2026.12.17 16:20]
+Olá
+
+Bob, [2026.12.17 16:21]
+❤️❤️❤️ A experiência pessoal partilhada por um parceiro, desde a adesão inicial, à atualização de equipamento, até à formação de uma equipa e à promoção bem-sucedida, cada passo registou o seu processo de crescimento.
+
+Recomendamos que todos vejam com atenção até ao fim, para conhecerem a sua experiência e o seu processo de crescimento, incluindo questões relacionadas com rendimento, segurança dos fundos e políticas de garantia pertinentes.
+
+Esperamos que esta partilha ajude todos a conhecer a TIMI de forma mais completa!
+
+Bob, [2026.12.17 16:21]
+🔥🔥🔥Os parceiros que tratarem da adesão à equipa presencialmente no Centro de Experiência TIMI podem ainda participar na atividade de abrir envelopes vermelhos para ganhar dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência, para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+Bob, [2026.12.17 16:22]
+Queria perguntar a todos se sabem quando é que o TIMI MALL vai lançar o próximo produto de benefício. Da última vez não consegui apanhar; desta vez quero preparar-me com antecedência. 😔
+
+João, [2026.12.17 16:33]
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63+63+63+63+63=315 USDT
+
+Agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1027f8aaf8e6d36d2aa2e79b1b65fc4c83537390c0b79352a343637f05aeaefc.png)
+[Contexto 2](../../assets/originals/c5cb9eabec8fa70b32e1a70c5c28b904cc2c019dff46cfe35d0541e7aebd3346.png)
+[Contexto 3](../../assets/originals/ac57f389a1cf3b9a7d91fd80cde329b151340a7c737c189f1ef369e10d0f6475.png)
+[Contexto 4](../../assets/originals/9888f9aa61637d0e675e87ed9a833b4aa6f4c364011ba5bbd8b18a68bce0a098.png)
+[Contexto 5](../../assets/originals/afaeada4962b0dfd50210eef30601f4e6105818922ac1709c9cbbb1e38d6a9cc.png)
+[Contexto 6](../../assets/originals/4df4594f880ce26a7242e03b73823d90ab981076a81fad8cb9f4c4160f7013fc.png)
+[Contexto 7](../../assets/originals/24c1cf88a8df570000f1deb923b66494ef620cbde7909eb96dae84a34f13d294.png)
+[Contexto 8](../../assets/originals/ed589c034ee40aa33801286882cadfd02b24a318246735320f1d1697740315ea.png)
+
