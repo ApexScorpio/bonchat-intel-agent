@@ -4759,3 +4759,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e0f43b26370717d3f7bc569a8c413c3fc3487a2a2608122c33dd63e2aed2a90e.png)
 [Contexto 8](../../assets/originals/2d0c6ca06b74cfa50c9277b12aa49edd1fdd52c29617b984a57feb5ab06f3df1.png)
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/1c048beec2badc02f4d8f33c8b49fffcf497e56a0b7bc0cfba6c735ea703098f.png)
+
+```text
+TIMI, [2026.12.18 13:35]
+[ Vídeo ]
+
+verogarcias, [2026.12.18 13:43]
+Ainda Esta Tao dificil ainda n encontrei ninguem para comprar moto so dizem q n teem dinheiro 😒😒😒
+
+bicicleta, [2026.12.18 13:44]
+Bonjour Çava? Merciii
+
+verogarcias, [2026.12.18 13:44]
+[ Vídeo ]
+
+R Abreu, [2026.12.18 13:46]
+[ Foto ]
+
+R Abreu, [2026.12.18 13:46]
+Boa tarde de Setúbal
+
+Luís, [2026.12.18 13:47]
+[ Foto ]
+
+Luís, [2026.12.18 13:48]
+O meu amigo, por minha influência, comprou o dispositivo T4 e juntou-se ao TIMI. Eu recebo a recompensa da comissão de convite e a recompensa extra de 50% sobre a comissão, e o meu amigo também recebe 5 dias de rendimentos do dispositivo T5.
+
+Miguel, [2026.12.18 13:49]
+[ Foto ]
+
+Miguel, [2026.12.18 13:49]
+Sou o Miguel e hoje consegui recrutar com sucesso 1 novo membro para a equipa,
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Luís, [2026.12.18 13:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d0c6ca06b74cfa50c9277b12aa49edd1fdd52c29617b984a57feb5ab06f3df1.png)
+[Contexto 2](../../assets/originals/7a9563a511ce25edf400a76ec76049f356fac7406384764e03a20538e9ac0527.png)
+[Contexto 3](../../assets/originals/b12710a0e07d652cb34866d5b50c53f9bbaa7e2b370571a41f698f77e694c4e1.png)
+[Contexto 4](../../assets/originals/1cc7c45ba6d8547d9420f8e28e56791cd19b44554431cc618889f4c332c88eb3.png)
+[Contexto 5](../../assets/originals/35ca5715375d587e5d6302130918a9fa27ccf1e88527bedd1d40493d4ad75b8f.png)
+[Contexto 6](../../assets/originals/109a5badca4d24f5f275721f024498cd56753a9bb5354495dbef2a5e23fdfb18.png)
+[Contexto 7](../../assets/originals/d84313fdba68b6a5ed3017db6a5f16f8e35e3616a7c143a8aa53be64e4e20440.png)
+[Contexto 8](../../assets/originals/1c048beec2badc02f4d8f33c8b49fffcf497e56a0b7bc0cfba6c735ea703098f.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/27275c379700dbad606b1e606299b24114b2a1b78fee338624405d3bc22a5ed2.png)
+
+```text
+Carlos, [2026.12.18 13:00]
+[ Foto ]
+
+Carlos, [2026.12.18 13:00]
+Ajudei os novos membros da equipa a concluir a compra do pacote de boas-vindas para novos membros do TIMI MALL.
+
+TIMI, [2026.12.18 13:06]
+[ Vídeo ]
+
+TIMI, [2026.12.18 13:06]
+👏👏 Ao juntar-se à TIMI há apenas dois meses, ele partilhou os seus ganhos por ter participado no desafio de equipa: conseguiu receber um iPhone 18 Pro Max no valor de 2400 euros, bem como uma recompensa de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os seus objetivos e melhorem ativamente as suas capacidades. A próxima pessoa a alcançar uma honra podes ser tu!
+
+Lena Reis, [2026.12.18 13:08]
+[ Foto ]
+
+Lena Reis, [2026.12.18 13:08]
+Hoje a parceira que me convidou para a TIMI ajudou-me a comprar o pacote de boas vindas.
+
+TIMI, [2026.12.18 13:10]
+[ Vídeo ]
+
+TIMI, [2026.12.18 13:10]
+🎉🎉Parabéns ao Diogo pela promoção a SS Elite!
+💰 Obteve com sucesso 1000 USDT de recompensa Elite por formação de equipa! 💰
+
+amandaruana, [2026.12.18 13:14]
+Bom dia
+
+igor nascimento, [2026.12.18 13:18]
+Bom dia
+
+Alex Arrais, [2026.12.18 13:33]
+Bom dia
+
+TIMI, [2026.12.18 13:35]
+[ Vídeo ]
+
+verogarcias, [2026.12.18 13:43]
+Ainda Esta Tao dificil ainda n encontrei ninguem para comprar moto so dizem q n teem dinheiro 😒😒😒
+
+bicicleta, [2026.12.18 13:44]
+Bonjour Çava? Merciii
+
+verogarcias, [2026.12.18 13:44]
+[ Vídeo ]
+
+R Abreu, [2026.12.18 13:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c048beec2badc02f4d8f33c8b49fffcf497e56a0b7bc0cfba6c735ea703098f.png)
+[Contexto 2](../../assets/originals/99e420a1c1b4e6a2087fcd3931002ad578c71908b6dbf57f4ef496afb0dcb30f.png)
+[Contexto 3](../../assets/originals/ae80026c5318eb4b30d52476a165b5bf60fd7c75d595b2ac8c0bf59edc1b114d.png)
+[Contexto 4](../../assets/originals/29ea8a220b80300f45c9811ca213959b8e8adc07ac5b796286065c5056aa0073.png)
+[Contexto 5](../../assets/originals/f9ada24e539a1965ebbefb027cfed5a235e8651cbef62988184dd7311f7d4943.png)
+[Contexto 6](../../assets/originals/ec1e66450af224767d853f57a9af7efaff7295e4cfd9d3a2f9dec81d599c09ed.png)
+[Contexto 7](../../assets/originals/1e2b504ded82525989ae1df3aa17ca3f9b686e0b22a976ab9d3ca3daed7e39ed.png)
+[Contexto 8](../../assets/originals/27275c379700dbad606b1e606299b24114b2a1b78fee338624405d3bc22a5ed2.png)
+
