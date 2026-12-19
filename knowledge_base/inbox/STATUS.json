@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T03:19:49.480583",
+  "at": "2026-12-19T03:21:38.307257",
   "mode": "text_only",
   "shift": "RECUPERACAO_17_RETOMA_DOIS_SENTIDOS",
   "target_date": "2026-12-17",
@@ -12,17 +12,12 @@
       "group_header_verified": true,
       "scan_key": "6d0656a5babc17e964191c085156dad131bfa02e86fdf492d4e6a462e688544a",
       "frames": 1022,
-      "draft_exported": true,
+      "draft_exported": false,
       "boundary_review_required": false,
-      "elapsed_seconds": 228.016,
-      "native_published": true,
-      "native_text_complete": false,
-      "archive": "knowledge_base/messages/6d0656a5babc17e964191c085156dad131bfa02e86fdf492d4e6a462e688544a/index.md",
-      "remote_commit": "cb55a62e0560a8a1053f09f75c6d9fc045f42378",
-      "native_message_copy_complete": false,
-      "normal_message_copy_complete": false,
-      "native_blocks": 168,
-      "native_error_count": 0
+      "elapsed_seconds": 116.984,
+      "native_blocks": 170,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -195,14 +190,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 1,
-    "native_copy_seconds": 3.092,
+    "native_copy_calls": 3,
+    "native_copy_seconds": 10.318,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 98.266,
-    "native_batch_elapsed_seconds": 4.665,
-    "native_batch_views": 1,
-    "native_batch_messages": 9
+    "elapsed_seconds": 207.094,
+    "native_batch_elapsed_seconds": 25.118,
+    "native_batch_views": 6,
+    "native_batch_messages": 27
   },
   "purpose": null,
   "scope_id": null,
@@ -1915,5 +1910,6 @@
       "frames": 1022,
       "captured_at": "2026-12-18T01:57:14.691367"
     }
-  ]
+  ],
+  "latest_native_commit": "b5e16410491f09254c3cb016199f3fb09a186849"
 }
