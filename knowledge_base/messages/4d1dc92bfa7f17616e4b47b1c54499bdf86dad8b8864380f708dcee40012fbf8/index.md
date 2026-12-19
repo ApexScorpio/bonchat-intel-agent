@@ -11348,3 +11348,190 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1e064d26f8386487d966e0ee44ada644a62c13f6d147c555d14a559ac802c56f.png)
 [Contexto 8](../../assets/originals/9dd195e9280c55b6b3da6364518f14fbc0bf45a3fb15cc2934109e8d9831be7a.png)
 
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/aca1495c3ea93f4263683b92f825bd847acb43d66730a1636db4889966c201b8.png)
+
+```text
+TIMI, [2026.12.18 13:04]
+📌 Organização desta campanha:
+
+Período da campanha: 18 a 22 de dezembro
+
+Hora de Portugal: 12h00–13h00, 20h00–21h00
+
+Vagas diárias: 400
+
+Vagas totais da campanha: 2000
+
+Pacote de boas-vindas para novos membros: limite de uma compra por pessoa
+
+TIMI, [2026.12.18 13:04]
+Como um excelente líder de equipa, não podemos preocupar-nos apenas connosco próprios; temos também de saber cuidar e ajudar cada parceiro da equipa.
+
+TIMI, [2026.12.18 13:05]
+O crescimento de uma pessoa é um progresso; o crescimento de um grupo de pessoas é o verdadeiro progresso da equipa!
+
+TIMI, [2026.12.18 13:05]
+Esperamos que todos tenham mais paciência e mais sentido de responsabilidade, ajudem proativamente os membros da equipa a resolver problemas e cresçam em conjunto.
+
+TIMI, [2026.12.18 13:05]
+[ Foto ]
+
+TIMI, [2026.12.18 13:06]
+Hoje já é 18 de dezembro; faltam apenas 2 dias para o fim da campanha de benefícios de fim de ano da TIMI!
+
+TIMI, [2026.12.18 13:06]
+Esta campanha de benefícios tem 2 grandes vantagens.
+
+TIMI, [2026.12.18 13:06]
+Primeiro, a recompensa de recomendação desta campanha tem um aumento extra de 50%.
+
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+TIMI, [2026.12.18 13:07]
+Segundo, o benefício de experiência de dispositivo para novos parceiros foi atualizado.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+TIMI, [2026.12.18 13:08]
+Passado o dia de hoje, falta novamente menos um dia para o fim da campanha. Os parceiros que já reúnem as condições para receber a recompensa, mas ainda não contactaram o gestor para confirmar, devem tratar disso o quanto antes; não esperem até ao fim da campanha para se lembrarem.
+
+TIMI, [2026.12.18 13:08]
+Enquanto líderes de equipa, todos devem também preocupar-se proativamente com os membros da vossa equipa, transmitir atempadamente as informações da campanha, ajudá-los a compreender bem as regras da campanha e levar todos a ganhar mais recompensas em conjunto.
+
+TIMI, [2026.12.18 13:09]
+Não deixem que os membros da equipa percam a oportunidade de ganhar recompensas por a informação não ter sido transmitida a tempo.
+
+TIMI, [2026.12.18 13:10]
+Nos últimos 2 dias, esperamos que todos melhorem a capacidade de execução, concretizem os assuntos ainda não concluídos, resolvam bem as dúvidas que os parceiros ainda tenham e recebam 2027 num melhor estado! 💪
+
+TIMI, [2026.12.18 13:11]
+Por favor, quantos parceiros receberam ontem à noite os fundos que levantaram?
+
+Jamily Nascimento, [2026.12.18 13:11]
+Euuu
+
+Manzoni, [2026.12.18 13:11]
+Eu
+
+Isabel, [2026.12.18 13:11]
+👍
+
+Olinda, [2026.12.18 13:11]
+eu
+
+Neca, [2026.12.18 13:11]
+eu
+
+Tavares, [2026.12.18 13:11]
+eu recebi
+
+Victória Alves ✨, [2026.12.18 13:11]
+euu
+
+Tiago Vila Nova, [2026.12.18 13:11]
+sim
+
+ritha, [2026.12.18 13:11]
+eu
+
+bruna, [2026.12.18 13:11]
+Eu
+
+Bruno Cardoso, [2026.12.18 13:11]
+eu
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9dd195e9280c55b6b3da6364518f14fbc0bf45a3fb15cc2934109e8d9831be7a.png)
+[Contexto 2](../../assets/originals/9ba7f5d837d04b50b01d7b90dabe619dc32d7612a304bf3a9e91deda1de7f26d.png)
+[Contexto 3](../../assets/originals/2ab8ab8a94b4f6c0fe2517e5072037679272ab0d78cd647a9e41816e5fcbcd0d.png)
+[Contexto 4](../../assets/originals/9e6c89b0c3092a79c9b4a7985670216e8bcb02cc0b967a782c9ebd2e8cb23fb6.png)
+[Contexto 5](../../assets/originals/bd655e2509dacc61eb06c83d1a4da170a46eb7ec5fb069314e192506efc0ea42.png)
+[Contexto 6](../../assets/originals/d5bfe976536a466bbac6d1d15475e6a71295e653921a39f371936289dad8ab8c.png)
+[Contexto 7](../../assets/originals/d180ff074312dd7239428221b434c2700ca6905c24709f78b05b7c68d6ec5f4f.png)
+[Contexto 8](../../assets/originals/aca1495c3ea93f4263683b92f825bd847acb43d66730a1636db4889966c201b8.png)
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/59c6fef5117bd8d8270877971b95355c97845d92c6174113d6b12d4d6714028c.png)
+
+```text
+TIMI, [2026.12.18 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Fénix Infinity, [2026.12.18 13:00]
+[ Foto ]
+
+TIMI, [2026.12.18 13:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.18 13:01]
+Hoje quero falar convosco sobre o pacote de boas-vindas para novos membros da loja TIMI; há algumas regras importantes que espero que todos os parceiros compreendam bem.
+
+TIMI, [2026.12.18 13:01]
+Primeiro, quero perguntar a todos: se já compraram anteriormente o pacote de boas-vindas para novos membros da loja TIMI, ainda podem voltar a comprá-lo nesta campanha?
+
+TIMI, [2026.12.18 13:02]
+A resposta é não!
+
+TIMI, [2026.12.18 13:02]
+O pacote de boas-vindas para novos membros só pode ser comprado uma vez por cada parceiro. Se já o compraste anteriormente, deixas de ter direito a comprar este pacote de boas-vindas para novos membros desta vez.
+
+TIMI, [2026.12.18 13:02]
+Então, o que podem fazer agora os parceiros que já compraram?
+
+TIMI, [2026.12.18 13:03]
+Todos podem ajudar proativamente os parceiros da vossa equipa que ainda não compraram, explicando-lhes as vantagens da loja TIMI, para que compreendam bem e só depois decidam se querem participar.
+
+TIMI, [2026.12.18 13:03]
+Além disso, todos precisam de compreender outro ponto: os produtos com benefícios da loja TIMI não são algo que possas comprar livremente só porque tens dinheiro; são benefícios de que só podes usufruir depois de te tornares parceiro oficial da TIMI.
+
+TIMI, [2026.12.18 13:03]
+[ Foto ]
+
+TIMI, [2026.12.18 13:04]
+📌 Organização desta campanha:
+
+Período da campanha: 18 a 22 de dezembro
+
+Hora de Portugal: 12h00–13h00, 20h00–21h00
+
+Vagas diárias: 400
+
+Vagas totais da campanha: 2000
+
+Pacote de boas-vindas para novos membros: limite de uma compra por pessoa
+
+TIMI, [2026.12.18 13:04]
+Como um excelente líder de equipa, não podemos preocupar-nos apenas connosco próprios; temos também de saber cuidar e ajudar cada parceiro da equipa.
+
+TIMI, [2026.12.18 13:05]
+O crescimento de uma pessoa é um progresso; o crescimento de um grupo de pessoas é o verdadeiro progresso da equipa!
+
+TIMI, [2026.12.18 13:05]
+Esperamos que todos tenham mais paciência e mais sentido de responsabilidade, ajudem proativamente os membros da equipa a resolver problemas e cresçam em conjunto.
+
+TIMI, [2026.12.18 13:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aca1495c3ea93f4263683b92f825bd847acb43d66730a1636db4889966c201b8.png)
+[Contexto 2](../../assets/originals/1ea0269c6ecad92817a11a93e5481e6a30b3ed5f3003f0c7fa9c2e842d9f5d9d.png)
+[Contexto 3](../../assets/originals/e504abe3b637c69ef04be47b96de251b1b930bd9d1f696355c5257daabf9ef01.png)
+[Contexto 4](../../assets/originals/989c5d7b408b74f9f439a271b13d533b5798328ff2576a80ceb92d673c8fa9ec.png)
+[Contexto 5](../../assets/originals/0334e713b7b2144e2fcf8aee7fafb409505103a350b91e0f4ae0a1eeccce936a.png)
+[Contexto 6](../../assets/originals/c534fc4494f495bcbd3b1f1144b739d841470299ed11b18e1edbc143a97929cc.png)
+[Contexto 7](../../assets/originals/1dacb9ff737a09f67418c7d3021d311c826dfe0760e3ff7b899dab5c35870d78.png)
+[Contexto 8](../../assets/originals/59c6fef5117bd8d8270877971b95355c97845d92c6174113d6b12d4d6714028c.png)
+
