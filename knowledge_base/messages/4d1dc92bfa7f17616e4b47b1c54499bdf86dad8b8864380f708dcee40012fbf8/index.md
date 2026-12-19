@@ -10336,3 +10336,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bc22b460b651e412d4935f0f1aba0168cbfd1abf6f4ef63a85067b6fb84d9e65.png)
 [Contexto 8](../../assets/originals/9c192ad3ebc226a2b1870fb55786de61a788b5f5eb74d67078f2b8d846fdd630.png)
 
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/c09fa86c0eaa515497ff606b683abe56b9a3c5cdec044c0d28ce70a7fd13c281.png)
+
+```text
+ingred, [2026.12.18 13:14]
+[ Foto ]
+
+nuñez, [2026.12.18 13:14]
+[ Foto ]
+
+Lucília, [2026.12.18 13:14]
+[ Foto ]
+
+Elena, [2026.12.18 13:14]
+obrigada
+
+Jean Farias, [2026.12.18 13:14]
+.39
+
+NENA, [2026.12.18 13:14]
+[ Arquivo : Screenshot_2026-12-17-18-42-29-190_com.okinc.okex.gp.jpg ]
+
+marinho, [2026.12.18 13:14]
+[ Foto ]
+
+nuñez, [2026.12.18 13:14]
+Obrigada
+
+Ana pimpão, [2026.12.18 13:14]
+0.45
+
+Conceição, [2026.12.18 13:14]
+1.43 gratidão
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/98ec2652bbfb39f7ac4d4e729f88d2d009a19624e5c08d2df8a6763131d321b6.png)
+[Contexto 2](../../assets/originals/76808014abf27c6844f0062621f5997762ce7ad6974127c9281553e28a32c7a6.png)
+[Contexto 3](../../assets/originals/3965c7e98bed8fa51c84cc33625263a7dae37e4cb577b7f877b9d50595336a3c.png)
+[Contexto 4](../../assets/originals/d12307ca1498dd9d9c717d3e063f706824954a25ac8c89cd200256b308ce50ec.png)
+[Contexto 5](../../assets/originals/7647f23c83e872f6f7c5b27e4c74b475030c4926fcd7b3873c7912d25a39fdc0.png)
+[Contexto 6](../../assets/originals/607a1165c3902b24bc647618cf9304e0595c4efbea8d052c37251001e5333ca3.png)
+[Contexto 7](../../assets/originals/c1579349e6ba522eefba04286f16d7e7c538257028cbc4c447c7a9923011650c.png)
+[Contexto 8](../../assets/originals/c09fa86c0eaa515497ff606b683abe56b9a3c5cdec044c0d28ce70a7fd13c281.png)
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/9eb718d3ef6a7eda18a98ca843371633b162e56b0703837d6794c8d0cac440d3.png)
+
+```text
+Olga, [2026.12.18 13:14]
+[ Foto ]
+
+caique, [2026.12.18 13:14]
+347667
+
+Hernani, [2026.12.18 13:14]
+obrigado
+
+Jean Farias, [2026.12.18 13:14]
+Obrigado James
+
+kruz, [2026.12.18 13:14]
+[ Arquivo : Screenshot_2026-12-18-13-13-56-78_a3ce4680029f1b0d13f12d508f986ac5.jpg ]
+
+Marcia Souza, [2026.12.18 13:14]
+Obrigada
+
+Victória Alves ✨, [2026.12.18 13:14]
+0.05 obrigada 🫪
+
+Elena, [2026.12.18 13:14]
+[ Foto ]
+
+Ana, [2026.12.18 13:14]
+[ Foto ]
+
+Marcelino, [2026.12.18 13:14]
+0.23 obrigado
+
+ingred, [2026.12.18 13:14]
+[ Foto ]
+
+nuñez, [2026.12.18 13:14]
+[ Foto ]
+
+Lucília, [2026.12.18 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c09fa86c0eaa515497ff606b683abe56b9a3c5cdec044c0d28ce70a7fd13c281.png)
+[Contexto 2](../../assets/originals/b28f86f3a66acd85bf2c4162ac31bc2f8d98e3fb001efa070473c0311bb857d0.png)
+[Contexto 3](../../assets/originals/a71b6d739aba08795dd6fc19c58fbd4abb7e185c29f7c3790d64772506a9ceef.png)
+[Contexto 4](../../assets/originals/aa2a5b9152f7ef54b413d26695d58a9fd7f6588b0f4d0ac396f470cfb1289483.png)
+[Contexto 5](../../assets/originals/c2767912e5b00953b34a37e360a5f06f1035cf65b9f8603a0beb612e59fe575c.png)
+[Contexto 6](../../assets/originals/3cabe0b2595092ce2dc4f861fc75e572a735e72b2f4a823629e7ec8abcaace36.png)
+[Contexto 7](../../assets/originals/92e93de3eee639b85a6d73e980d5d245c4c91bda5ebca34e8e22ac26831f84b1.png)
+[Contexto 8](../../assets/originals/9eb718d3ef6a7eda18a98ca843371633b162e56b0703837d6794c8d0cac440d3.png)
+
