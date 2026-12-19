@@ -8695,3 +8695,162 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fe3f12c994e3e317c4830b2f015137a3040389122221b7df93d235a5bbfce89d.png)
 [Contexto 8](../../assets/originals/fe693c32e26841ae18ba3b0a15bc91574a032c8ae9d8cc4c4a17b6b63c18a7d2.png)
 
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/4e33adf6980c544bef4219785f6a379f0fa75a2c64103a802fca5e576193d598.png)
+
+```text
+Bob, [2026.12.17 20:12]
+📅16/12/2026
+
+🎉O conteúdo da reunião do diretor-geral Jonathan já foi organizado. Esperamos que todos os parceiros façam o download e guardem atempadamente, e partilhem ativamente com os membros da equipa. Familiarizem-se com o conteúdo da reunião, dominem as regras e as formas de recompensa, para se ajudarem a ganhar mais recompensas! Pedimos a todos que aproveitem o tempo para estudar e passar à ação.
+
+Nina, [2026.12.17 20:13]
+Boa noite!!!
+
+Carolina, [2026.12.17 20:13]
+Boa noite
+
+Roberto, [2026.12.17 20:14]
+Boa noite
+
+Correia, [2026.12.17 20:14]
+Boa noite
+
+TIMI, [2026.12.17 20:17]
+[ Vídeo ]
+
+Maria Anjos, [2026.12.17 20:22]
+boa noite
+
+maria quintinhas, [2026.12.17 20:22]
+.
+
+Samara 🦋, [2026.12.17 20:31]
+[ Foto ]
+
+Dani, [2026.12.17 20:32]
+Boa noite
+
+TIMI, [2026.12.17 20:33]
+[ Vídeo ]
+
+costa, [2026.12.17 20:35]
+ola
+
+Ciso, [2026.12.17 20:43]
+boa noite
+
+Sónia Santos, [2026.12.17 20:44]
+boa noite
+
+Marta, [2026.12.17 20:44]
+[ Foto ]
+
+Marta, [2026.12.17 20:44]
+Sou a Marta e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT
+
+O meu amigo obteve 5 dias de direito de utilização do dispositivo T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Nabiça, [2026.12.17 20:45]
+boa noite pessoal
+
+Santos, [2026.12.17 20:45]
+boa noite a todos.
+
+Angela, [2026.12.17 20:46]
+boa noite
+
+nunes, [2026.12.17 20:46]
+Boa noite família timi
+
+seven, [2026.12.17 20:47]
+boa noite langoressss
+
+jorge ssntos, [2026.12.17 20:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe693c32e26841ae18ba3b0a15bc91574a032c8ae9d8cc4c4a17b6b63c18a7d2.png)
+[Contexto 2](../../assets/originals/5c44102f3799b040ebb7b812ee3b8eb7fbd415d88fbbbb880b3f4b69a77fc499.png)
+[Contexto 3](../../assets/originals/6bfc35a044f42aa430bba8a58a8ae5e31bec61ef52e383200ae82d1fa2ffc33a.png)
+[Contexto 4](../../assets/originals/b2a2b85471266f137ea6ce42fc0f3cd0910adf8ad6d7a8f4b4f21e16fd87a252.png)
+[Contexto 5](../../assets/originals/3091caf2e24612ed2449f6e443e82c8c9eefbc06a347c2db65b755930e4300dc.png)
+[Contexto 6](../../assets/originals/01cf7f59ae16c1c03c83ab681c179f97cae0349fc921d1d156c35ba903464854.png)
+[Contexto 7](../../assets/originals/6227d6a2803a9b4c2c4d7bec75a24f83465eac23653d5f57eb5055b88f1e9529.png)
+[Contexto 8](../../assets/originals/4e33adf6980c544bef4219785f6a379f0fa75a2c64103a802fca5e576193d598.png)
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/a34c005f86a194a7751b691135a4b5dbaaff85a53af79ca48d9d6c62c1563134.png)
+
+```text
+FabioPires, [2026.12.17 20:06]
+Boa noite
+
+TIMI, [2026.12.17 20:07]
+[ Foto ]
+
+TIMI, [2026.12.17 20:07]
+[ Foto ]
+
+TIMI, [2026.12.17 20:07]
+[ Vídeo ]
+
+TIMI, [2026.12.17 20:07]
+[ Vídeo ]
+
+TIMI, [2026.12.17 20:07]
+[ Vídeo ]
+
+TIMI, [2026.12.17 20:07]
+🎉🎉🎉Através da atividade de test ride, todos podem experimentar pessoalmente a conveniência e o conforto das bicicletas partilhadas da TIMI, conhecer a forma de utilização das bicicletas partilhadas e, ao mesmo tempo, sentir a conveniência trazida pela mobilidade verde.
+
+Esperamos que todos participem ativamente no test ride e convidem também os amigos que vos rodeiam a experimentar, para que mais pessoas conheçam a TIMI e promovamos juntos um modo de mobilidade verde e ecológico! 🌱
+
+Bob, [2026.12.17 20:11]
+🎉🎉🎉Através da atividade de test ride, todos podem experimentar pessoalmente a conveniência e o conforto das bicicletas partilhadas da TIMI, conhecer a forma de utilização das bicicletas partilhadas e, ao mesmo tempo, sentir a conveniência trazida pela mobilidade verde.
+
+Esperamos que todos participem ativamente no test ride e convidem também os amigos que vos rodeiam a experimentar, para que mais pessoas conheçam a TIMI e promovamos juntos um modo de mobilidade verde e ecológico! 🌱
+
+Bob, [2026.12.17 20:12]
+📅16/12/2026
+
+🎉O conteúdo da reunião do diretor-geral Jonathan já foi organizado. Esperamos que todos os parceiros façam o download e guardem atempadamente, e partilhem ativamente com os membros da equipa. Familiarizem-se com o conteúdo da reunião, dominem as regras e as formas de recompensa, para se ajudarem a ganhar mais recompensas! Pedimos a todos que aproveitem o tempo para estudar e passar à ação.
+
+Nina, [2026.12.17 20:13]
+Boa noite!!!
+
+Carolina, [2026.12.17 20:13]
+Boa noite
+
+Roberto, [2026.12.17 20:14]
+Boa noite
+
+Correia, [2026.12.17 20:14]
+Boa noite
+
+TIMI, [2026.12.17 20:17]
+[ Vídeo ]
+
+Maria Anjos, [2026.12.17 20:22]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e33adf6980c544bef4219785f6a379f0fa75a2c64103a802fca5e576193d598.png)
+[Contexto 2](../../assets/originals/d2b905128feee06352faaca525bd78ab6eaa400cae5e5d7ef897e41e891b04e0.png)
+[Contexto 3](../../assets/originals/d2b9c5cbaef34538f761e14a51b8830406e0f398e06765ee62e26a21b219af6a.png)
+[Contexto 4](../../assets/originals/bad387f9361230b030b3cf03b06cc89f960adace1bc93e095031d69349bb64ec.png)
+[Contexto 5](../../assets/originals/c4bc2d71acfd468f6cef3bc017f4d7a28b9440eff915b8f147e8c3f66ff4f555.png)
+[Contexto 6](../../assets/originals/5f58645aa9dd6aef529190bc284ad0ecb436b214e5d5655f3e984d623ec8569d.png)
+[Contexto 7](../../assets/originals/e9b709d99eaa3c1907ed9dd6cc1115b25eef1c793b179e408879f67a483ebd38.png)
+[Contexto 8](../../assets/originals/a34c005f86a194a7751b691135a4b5dbaaff85a53af79ca48d9d6c62c1563134.png)
+
