@@ -2719,3 +2719,263 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8e1f0320a78f699687901448ad0ad4a62f2d49b61261d7737e53f2ea12d5cf89.png)
 [Contexto 8](../../assets/originals/05c054241cf75ae63d820a781f67d20be1565ce31dcda7187d2bcfb1ab004ae0.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/87f670017c7432ad38c751d9a1e945ad4d004d42599943a9c2b6510886f4f0c9.png)
+
+```text
+Patrício, [2026.12.18 20:53]
+Boa noite
+
+luciana, [2026.12.18 20:53]
+presente
+
+Paulo, [2026.12.18 20:53]
+boa noite
+
+cruz, [2026.12.18 20:53]
+presente
+
+Fatima Carvalho, [2026.12.18 20:53]
+[ Foto ]
+
+Suely Domingues, [2026.12.18 20:53]
+Boa noite Theodore e família Timi
+
+Luciana Monteiro, [2026.12.18 20:54]
+boa noite
+
+Gustavo, [2026.12.18 20:54]
+Boa noite a todos
+
+Licínio Carvalho, [2026.12.18 20:54]
+presente, boa noite
+
+Carlos, [2026.12.18 20:54]
+[ Foto ]
+
+Rick, [2026.12.18 20:54]
+[ Foto ]
+
+Rick, [2026.12.18 20:54]
+boa noite estou presente para reuniao
+
+Marco, [2026.12.18 20:54]
+Pronto pra reunião
+
+Afonso Marques, [2026.12.18 20:54]
+Boa noite
+
+santos, [2026.12.18 20:54]
+Presente
+
+J.Victor, [2026.12.18 20:54]
+presente
+
+Licínio Carvalho, [2026.12.18 20:54]
+estou pronto
+
+T.A, [2026.12.18 20:54]
+De volta
+
+jbezerra, [2026.12.18 20:54]
+presente.
+
+Tiago, [2026.12.18 20:54]
+presente
+
+Arsénia Brandão, [2026.12.18 20:54]
+🖐🖐🖐
+
+Brandao, [2026.12.18 20:54]
+Boa noite
+
+Paulo Ramalho, [2026.12.18 20:54]
+presente
+
+Lucia, [2026.12.18 20:55]
+Presente pra reunião
+
+Regivaldo, [2026.12.18 20:55]
+presente
+
+Gomes, [2026.12.18 20:55]
+presente
+
+Miranda, [2026.12.18 20:55]
+presente
+
+Joao Ferreira, [2026.12.18 20:55]
+Presente
+
+Laura, [2026.12.18 20:55]
+presente
+
+Nuno Ferreira TIMI, [2026.12.18 20:55]
+Vamos lá preparar para a reunião
+
+Marcelino, [2026.12.18 20:55]
+Boa noite
+
+Sandra, [2026.12.18 20:55]
+presente
+
+Lena Reis, [2026.12.18 20:55]
+boa noite
+
+Israel ribeiro, [2026.12.18 20:55]
+boa noite
+
+silva, [2026.12.18 20:55]
+boa noite
+
+Luiz, [2026.12.18 20:55]
+boa noite
+
+silva, [2026.12.18 20:55]
+boa noite
+
+Pedro Marques, [2026.12.18 20:55]
+Boa noite
+
+Vicente, [2026.12.18 20:55]
+Alô, presente pra reunião
+
+Zânia, [2026.12.18 20:55]
+boa noite
+
+Jorgedias, [2026.12.18 20:55]
+boa noite
+
+silva, [2026.12.18 20:56]
+presente
+
+Ligia, [2026.12.18 20:56]
+boa noite pessoal
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05c054241cf75ae63d820a781f67d20be1565ce31dcda7187d2bcfb1ab004ae0.png)
+[Contexto 2](../../assets/originals/19835d6a590ea4d1f2311c2d61cca49c0613cdf384f40437436fd9ed5e98692c.png)
+[Contexto 3](../../assets/originals/469242496c8ab35bb3f0a5c16bf7ea45af26e87989842afc26aac3db85ef830c.png)
+[Contexto 4](../../assets/originals/bb4d4838fd8fa5edcd8c44eea6dd005b705d4973324132ae09d793b751bb0edd.png)
+[Contexto 5](../../assets/originals/a1ad68f72abacd970b2fdda3616740cc23a028f6a92a27635de5df7f7fd4cc1c.png)
+[Contexto 6](../../assets/originals/522407ca17d8e49139bc9a033f513150ae68155bdb4b204ca9f19a06b300ab94.png)
+[Contexto 7](../../assets/originals/33d0108752a2a03cbef358fd46d48cf56f38ddb4710351dac7406d4bd37c7fd3.png)
+[Contexto 8](../../assets/originals/87f670017c7432ad38c751d9a1e945ad4d004d42599943a9c2b6510886f4f0c9.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/484e42fec8670fda7e9deef9124a44e54b3f1a2a8c1f8c4cefbca50b17bcedcd.png)
+
+```text
+AntonioBarreto, [2026.12.18 20:47]
+Presente
+
+Silvia Marjineanu, [2026.12.18 20:47]
+boa noite
+
+Samuel jr, [2026.12.18 20:47]
+Presente
+
+Juvenil, [2026.12.18 20:47]
+galera sem bom dia ,sem boa tarde ,sem boa noite vcs vão esperar eles punir nois com nossas falta de atençao deus e mais
+
+Andrei Marjineanu, [2026.12.18 20:48]
+presente
+
+Freitas, [2026.12.18 20:48]
+boa noite
+
+Freutas, [2026.12.18 20:48]
+boa noite
+
+Brice Cunha, [2026.12.18 20:48]
+Boa noite a todos.
+
+Martins, [2026.12.18 20:49]
+boa noite
+
+Maria Anjos, [2026.12.18 20:49]
+boa noite
+
+J.Victor, [2026.12.18 20:49]
+boa noite
+
+Elena Sirbu, [2026.12.18 20:49]
+boa noite
+
+Brito, [2026.12.18 20:50]
+[ Foto ]
+
+Joana, [2026.12.18 20:50]
+ainda não devem ter visto as regras pois não pessoal??? boa noite, boa tarde, bom dia, é de evitar não?????
+
+seven, [2026.12.18 20:51]
+bora lá a mais uma reunião langores
+
+Sara Santos, [2026.12.18 20:51]
+Boa noite a todos, presente
+
+Eva Horta, [2026.12.18 20:52]
+boa noite
+
+Braz, [2026.12.18 20:52]
+🤶
+
+Gustavo Gomes, [2026.12.18 20:52]
+presente na reunião
+
+Paula Ferreira, [2026.12.18 20:52]
+[ Foto ]
+
+santos, [2026.12.18 20:52]
+presente
+
+Henrique Apparecido, [2026.12.18 20:53]
+Presente para reunião
+
+Almas, [2026.12.18 20:53]
+[ Foto ]
+
+Patrício, [2026.12.18 20:53]
+Boa noite
+
+luciana, [2026.12.18 20:53]
+presente
+
+Paulo, [2026.12.18 20:53]
+boa noite
+
+cruz, [2026.12.18 20:53]
+presente
+
+Fatima Carvalho, [2026.12.18 20:53]
+[ Foto ]
+
+Suely Domingues, [2026.12.18 20:53]
+Boa noite Theodore e família Timi
+
+Luciana Monteiro, [2026.12.18 20:54]
+boa noite
+
+Gustavo, [2026.12.18 20:54]
+Boa noite a todos
+
+Licínio Carvalho, [2026.12.18 20:54]
+presente, boa noite
+
+Carlos, [2026.12.18 20:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa1ec9fd4ec23d9b52a2c0f842106113b3c60e8a4327161126324f83883d66e0.png)
+[Contexto 2](../../assets/originals/9010dc769bdef699832ea2c224806b3fc9dd9306e0639d8a33f09ac9b51896fa.png)
+[Contexto 3](../../assets/originals/e947cb04dc929ebda3e03bf714025ef796f551c5b2a60480d3bec9bc9bac0f2b.png)
+[Contexto 4](../../assets/originals/dca74c5fb23e0703ae303ae818dbc5f004bc0827a10c1eafaf8f9e76d067ed06.png)
+[Contexto 5](../../assets/originals/ab304e9ab6aa33ac1971815a18d16cdda897cec3f4ab04ec5435399381052697.png)
+[Contexto 6](../../assets/originals/1362226e17efa5c9a9023f770ba1d62aaab0dd67cb687d1e2633e746a0da0a11.png)
+[Contexto 7](../../assets/originals/a6a98e09d867c73bef1a616b5ff0189240f12e095c4da11158a3bfaf73bc846a.png)
+[Contexto 8](../../assets/originals/484e42fec8670fda7e9deef9124a44e54b3f1a2a8c1f8c4cefbca50b17bcedcd.png)
+
