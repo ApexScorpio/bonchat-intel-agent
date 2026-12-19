@@ -555,3 +555,160 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a041141f4e6805a2854ac281cef071d21608deb22b67563c33e8a92b721335ea.png)
 [Contexto 8](../../assets/originals/511306e6ed42734063c27bd88f04838bab2b1d731ad5efdc952f5cce435c3f99.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/542260c6d5d4c7c53dfbe3f75c330452fbdf863062f0190a0edcc98bf8791954.png)
+
+```text
+Davi, [2026.12.18 14:15]
+Olá a todos, sou o Davi.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidador Antônio, ao agente da equipa Sanley e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Fernando, [2026.12.18 14:22]
+[ Foto ]
+
+Sanley Souza, [2026.12.18 14:47]
+Olá a todos, sou o Sanley.
+
+Hoje ajudei com sucesso o membro da minha equipa, o Davi, a subir a S Elite!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de elite! 💰
+
+Hoje subi com sucesso a agente nível 3.
+💰 Recebi com sucesso 400 USDT de recompensa de formação de elite! 💰
+Recebo 360 USDT de salário de agente por mês, pagos em 120 USDT nos dias 1, 11 e 21 de cada mês
+
+svitlana, [2026.12.18 14:47]
+🔥🔥🔥💪💪💪
+
+TIMI, [2026.12.18 15:03]
+[ Foto ]
+
+TIMI, [2026.12.18 15:03]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Jvieira Assistente, [2026.12.18 15:12]
+💪💪💪💪👏👏👏🙂
+
+TIMI, [2026.12.18 15:13]
+[ Vídeo ]
+
+TIMI, [2026.12.18 15:13]
+🚀🚀🚀Um agente de nível 2 partilha contigo: como cada pessoa pode obter um rendimento superior a 3300 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/511306e6ed42734063c27bd88f04838bab2b1d731ad5efdc952f5cce435c3f99.png)
+[Contexto 2](../../assets/originals/380d652003a52e4cea0767f723507510f45d01776261911a9de8bcf5185ebc06.png)
+[Contexto 3](../../assets/originals/dad245080ecd6599395696db967ce843cb9ce10df572cd3b841d65a858ae96d2.png)
+[Contexto 4](../../assets/originals/62cf489c67319909045e6c385da24634114c0279b68f15c25e7d358249bdc931.png)
+[Contexto 5](../../assets/originals/92061f9cc6aef278708c76724d61ea471174f59612a18de59c0eca5d103f6e0a.png)
+[Contexto 6](../../assets/originals/1ad63ff85ef1117670ab8b78477aebafb529c8a2694f41db0605c14b840d5c89.png)
+[Contexto 7](../../assets/originals/7f86dd4f1f1a1e65f1f9e9313dacbb67027768002353bccf7f557a09b11173f5.png)
+[Contexto 8](../../assets/originals/542260c6d5d4c7c53dfbe3f75c330452fbdf863062f0190a0edcc98bf8791954.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/2ca7c88caffa34c816ae9e4a022c547c155aae0d445433ba71cc68330afff45f.png)
+
+```text
+RBP, [2026.12.18 12:30]
+🎉 Boa notícia! O pacote de boas-vindas para novos membros da TIMI MALL está aberto outra vez!
+Parceiros normais depositam 100 dólares, ciclo de 3 dias, recebem 125,55 dólares;
+Agentes depositam 100 dólares, ciclo de 3 dias, recebem 145,55 dólares.
+Peço a todos os agentes que informem ativamente os membros da equipa, ajudem os parceiros que ainda não participaram a conhecer as regras da atividade e o processo de compra, e façam um bom acompanhamento e apoio à equipa.
+O final do ano é uma fase importante para lutar por recompensas. Espero que todos ajam com proatividade e trabalhem juntos, para crescer com a equipa e ao mesmo tempo lutar por recompensas de fim de ano mais altas! 💪
+
+Rodolfo Guedes, [2026.12.18 12:39]
+Boa tarde,
+
+Me chamo Rodolfo Guedes e venho por meio deste agradecer ao meu gestor Alexey, por toda ajuda até hoje que resultou em eu ser promovido a Agente nível 1 e recebido as bonificações de promoção de agente nível 1 e equipa S.
+
+Um grande abraço a todos e desejo muito sucesso.
+
+Carlos Brandão, [2026.12.18 12:49]
+[ Foto ]
+
+Jeferson, [2026.12.18 13:04]
+Agradeço minha líder Raquel Raimundo pela competência e disposição em me ajudar nesta empreitada. Ela Estava jantando com a família e ao mesmo tempo me ajudando no Recrutamento.
+
+Thais, [2026.12.18 13:20]
+[ Foto ]
+
+Thais, [2026.12.18 13:20]
+obrigado James pela recompensa de apoio a equipe.
+
+Fortunato, [2026.12.18 13:20]
+[ Foto ]
+
+Fortunato, [2026.12.18 13:21]
+Obrigado James pela recompensa de apoio à equipa!
+
+Yuri Dallas, [2026.12.18 13:58]
+Olá a todos! Sou a Yuri.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 504 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Davi, [2026.12.18 14:15]
+Olá a todos, sou o Davi.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidador Antônio, ao agente da equipa Sanley e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Fernando, [2026.12.18 14:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/542260c6d5d4c7c53dfbe3f75c330452fbdf863062f0190a0edcc98bf8791954.png)
+[Contexto 2](../../assets/originals/77be7da35a1235a6d2861aaa7f3f3a697995af8072df8db408a6159c370a90d7.png)
+[Contexto 3](../../assets/originals/ceb6cb3602baa7c788d244c9e12ae8eee8f55a4b251c731b7ab5f13aed85947f.png)
+[Contexto 4](../../assets/originals/69c7b4f11b298f5dfe6daa0e101c277c70481a48e3b030967592e6585192503e.png)
+[Contexto 5](../../assets/originals/4104114129ab871db4b7d9a64aaf0aefe4d4b5e1b6b8bbeed23b6bad3bcef6cd.png)
+[Contexto 6](../../assets/originals/30424fbffe96fc8ee2fc20cdb4758e39eada1e18a171c0fe5c50d39e98ab73b2.png)
+[Contexto 7](../../assets/originals/23a2f9e4256c14cfd8694ebc9d7d33bccddd8743ba8a101d6c817d461ae1b09e.png)
+[Contexto 8](../../assets/originals/2ca7c88caffa34c816ae9e4a022c547c155aae0d445433ba71cc68330afff45f.png)
+
