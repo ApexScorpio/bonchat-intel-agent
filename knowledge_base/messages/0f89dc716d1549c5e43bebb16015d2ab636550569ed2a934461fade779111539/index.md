@@ -10604,3 +10604,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cf52fa132a5fb2eeee071dd93de058c5f54102348738df538f11ebf737da48aa.png)
 [Contexto 8](../../assets/originals/b98c71ad825923d323ff98c5ec07bc8cc39ab6ee9c11efa0fea74019a2b31035.png)
 
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/ce25fd3807d2469a5d75457343ffa7e0214c22409ba2dbc32a1bd899967db007.png)
+
+```text
+Elena Marjineanu, [2026.12.17 12:00]
+[ Foto ]
+
+Elena Marjineanu, [2026.12.17 12:00]
+[ Foto ]
+
+Elena Marjineanu, [2026.12.17 12:01]
+Bom dia alegria 
+Mais uma retirada 
+Muito obrigada ❤️
+
+TIMI, [2026.12.17 12:04]
+[ Vídeo ]
+
+Alves, [2026.12.17 12:05]
+Bom Dia a todos e muito sucesso
+
+Pedro Valente, [2026.12.17 12:13]
+[ Foto ]
+
+Rita, [2026.12.17 12:13]
+[ Foto ]
+
+Pedro Valente, [2026.12.17 12:13]
+levantamento com sucesso
+
+Rita, [2026.12.17 12:14]
+Ajudei o meu colega a comprar o dispositivo T5, e ele conseguiu juntar-se ao TIMI sem problemas como parceiro TIMI, para gerar rendimentos no TIMI e usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Rita, [2026.12.17 12:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b98c71ad825923d323ff98c5ec07bc8cc39ab6ee9c11efa0fea74019a2b31035.png)
+[Contexto 2](../../assets/originals/af9d9b01b1a16d3090eb0bd13d3908e75767de2f38fdc15985c8f35d4fc85dc7.png)
+[Contexto 3](../../assets/originals/7f39c36ab9b14bd5b3ed08300b5eb16313bac9d1804044a5903e83a10f3204e5.png)
+[Contexto 4](../../assets/originals/b6e1ddebf5828927a21e94ce8153aa80a5543a143beb025c98025c4ddc0b8046.png)
+[Contexto 5](../../assets/originals/5750f14ff709310d2dcf0db065b7eb7508ab0099af25630e81193faff766ba63.png)
+[Contexto 6](../../assets/originals/c31d27c6519196edcd3107081e5db2451c1f0bb75040931fd85ba6dc274d9e41.png)
+[Contexto 7](../../assets/originals/7ac5f41cb74730b215245b0babb517f5025aa4a7b358a6643c166765e7286b4f.png)
+[Contexto 8](../../assets/originals/ce25fd3807d2469a5d75457343ffa7e0214c22409ba2dbc32a1bd899967db007.png)
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/3c144a3cd19c777f981410404e087fcaece3eec1d00b4ee107fa8b1bbecec8e7.png)
+
+```text
+Tânia, [2026.12.17 11:52]
+Hoje comprei o dispositivo T5 para o meu amigo.
+
+Recompensa de recrutamento: 405 USDT
+Bónus de 50%: 202.5 USDT
+
+Total que recebi: 607.5 USDT
+
+O meu amigo recebeu 7 dias de utilização do T6: 121x7=847 USDT
+
+Obrigado ao meu gestor e à empresa TIMI!
+
+Rita, [2026.12.17 11:54]
+[ Foto ]
+
+Rita, [2026.12.17 11:54]
+Já preparei tudo para o meu colega, para ele se juntar ao TIMI e comprar o dispositivo T5, tornando-se parceiro TIMI.
+
+TIMI, [2026.12.17 11:55]
+[ Vídeo ]
+
+Celeste, [2026.12.17 11:58]
+Sou (Celeste) e hoje solicitei um desafio de equipa ao meu gerente.
+Acredito que, desde que haja um objetivo e ação, é certamente possível alcançá-lo.
+
+Número de pessoas na equipa: 3 pessoas
+Objetivo do desafio: 20 pessoas
+Duração do desafio: 15 dias
+Recompensa do desafio: computador portátil Apple
+
+Espero conseguir completar o desafio através das minhas próprias ações e receber a recompensa, e também espero motivar a equipa a progredir em conjunto e a crescer juntos.
+
+Elena Marjineanu, [2026.12.17 12:00]
+[ Foto ]
+
+Elena Marjineanu, [2026.12.17 12:00]
+[ Foto ]
+
+Elena Marjineanu, [2026.12.17 12:01]
+Bom dia alegria 
+Mais uma retirada 
+Muito obrigada ❤️
+
+TIMI, [2026.12.17 12:04]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce25fd3807d2469a5d75457343ffa7e0214c22409ba2dbc32a1bd899967db007.png)
+[Contexto 2](../../assets/originals/8cd7a4cbee46a6618ee227219ad89a929982a6d9471a41fe4d20202f0f347780.png)
+[Contexto 3](../../assets/originals/ee4a87f8964e4c88ac1f60611fe6da0633b8268fd7f1c44d3b17ef1d6c5a274f.png)
+[Contexto 4](../../assets/originals/7ef3530e6ac3081f2d9e4e27fc742f234d7942f1f29cb3fed6a598d3682d7508.png)
+[Contexto 5](../../assets/originals/54623faee7465c0fc940153aa89a72c2666f83532cde828b973db3d90d958235.png)
+[Contexto 6](../../assets/originals/ea76aed180cf5affa1dff7326c101573f4b0229424896031434bff469bcd043a.png)
+[Contexto 7](../../assets/originals/7a26fa8481d3a806a03cabbe84801955d9e0892ebc929bd55402eab9a20b5daf.png)
+[Contexto 8](../../assets/originals/3c144a3cd19c777f981410404e087fcaece3eec1d00b4ee107fa8b1bbecec8e7.png)
+
