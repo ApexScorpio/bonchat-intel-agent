@@ -8,26 +8,34 @@
   "coverage_policy": "exact_calendar_day_v1",
   "purpose": null,
   "scope_id": null,
-  "read_complete": false,
-  "traversal_complete": false,
-  "full_calendar_day_complete": false,
+  "read_complete": true,
+  "traversal_complete": true,
+  "full_calendar_day_complete": true,
   "captured_at": "2026-12-19T03:34:38.283792",
   "coverage": {
-    "complete": false,
-    "reason": "leitura por lotes em curso",
+    "complete": true,
+    "reason": "dia completo; fronteira confirmada por copia nativa em lote",
     "hashes": [],
     "native_dates": [
       "2026-12-17",
       "2026-12-18"
     ],
-    "continuity_confirmed_pairs": 14,
+    "continuity_confirmed_pairs": 16,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1"
+    "acquisition_mode": "native_selection_batch_v1",
+    "daily_boundary": {
+      "target_date": "2026-12-18",
+      "boundary_date": "2026-12-17",
+      "boundary_time": "23:49",
+      "boundary_author": "TIMI Mall — Administrador",
+      "raw_sha256": "5425cf64288c98e58b643aacf7e82f7737bb2f190c4294d04b8c08b2611545fc",
+      "source": "bonchat_native_copy"
+    }
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
-  "complete": false,
-  "native_message_copy_complete": false,
+  "complete": true,
+  "native_message_copy_complete": true,
   "blocks": [
     {
       "block_id": "7fe89e9c9ffcfe9e8ef4c42b84c42ed3d4fed108972a36f8757d9fedfd84c786",
@@ -166,7 +174,7 @@
   "incomplete_native_frames": [],
   "copy_confirmations": [],
   "native_errors": [],
-  "normal_message_copy_complete": false,
+  "normal_message_copy_complete": true,
   "complete_with_asset_exceptions": false,
   "inherited_verified_prefix": {
     "scan_key": "e8c4b8ec69155331910bed3ac31752f965096ba8b01e82c7e45499d43b80b389",
