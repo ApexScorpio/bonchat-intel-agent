@@ -1,144 +1,21 @@
 {
-  "at": "2026-12-19T08:22:26.755945",
+  "at": "2026-12-19T08:29:37.839434",
   "mode": "text_only",
-  "shift": "RECUPERACAO_18_PREFIXO_CARTAO_VALIDADO",
+  "shift": "RECUPERACAO_18_SCROLL_INICIAL_CORRIGIDO",
   "target_date": "2026-12-18",
   "collector_version": 6,
   "channels": {
-    "TIMI-68": {
-      "complete": true,
-      "read_complete": true,
-      "reason": "dia completo; cartões de contacto guardados como imagem (exceção aprovada)",
-      "group_header_verified": true,
-      "scan_key": "c9848b6551ad9635d182fe9d1d015ab18926675611e010bd2814a048e8c80a5d",
-      "frames": 546,
-      "draft_exported": true,
-      "boundary_review_required": false,
-      "elapsed_seconds": 1752.578,
-      "native_published": true,
+    "TIMI--NO.08": {
+      "complete": false,
+      "reason": "leitura nativa por lotes",
+      "read_complete": false,
+      "scan_key": "d57809f227e9cf6179fdf05e4c2ea5ad939811841198499b948b47eed82ffac6",
+      "frames": 44,
+      "native_blocks": 16,
+      "native_error_count": 0,
       "native_text_complete": false,
-      "archive": "knowledge_base/messages/c9848b6551ad9635d182fe9d1d015ab18926675611e010bd2814a048e8c80a5d/index.md",
-      "remote_commit": "448f93e726a6b1ffcc03dc0e463c3646c05d9695",
       "native_message_copy_complete": false,
-      "normal_message_copy_complete": true,
-      "complete_with_asset_exceptions": true,
-      "asset_copy_exceptions": [
-        {
-          "kind": "contact_card",
-          "block_id": "b519477d1726a37de8b13c06abc7fbe126b472865147ee1c6251ac3282471216",
-          "raw_sha256": "741e7d22a33b2641761ee5c2a7e5f1bf90575a87a6f06621402c9bc31c24c6a2",
-          "selected_messages": 3,
-          "copied_headers": 2,
-          "omitted_items": 1,
-          "approval_id": "user_contact_cards_as_images_20261216",
-          "classification": "exact_known_native_contact_ui",
-          "native_text_copied": false,
-          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
-          "rect": [
-            88,
-            299,
-            338,
-            402
-          ],
-          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
-          "frame_hash": "f164ed35baffd68f9a669d34288afddc1be256aec73032b15371c792076814b1",
-          "original_sha256": "369ad5b623badc6afca6426d63d6dad5649a47d8691f26fff3b5af91cd8d7d4b",
-          "image": "knowledge_base/assets/originals/369ad5b623badc6afca6426d63d6dad5649a47d8691f26fff3b5af91cd8d7d4b.png",
-          "card_pixels_sha256": "852959ec2ad3ab91b656c1251dd84c18326f1d99b74731882a091d6583ca2e1e"
-        },
-        {
-          "kind": "contact_card",
-          "block_id": "5848fc37c0bb8a7bd75aa9fff4ca5f7dd24f1b41601868ad3e558710a9675c1d",
-          "raw_sha256": "741e7d22a33b2641761ee5c2a7e5f1bf90575a87a6f06621402c9bc31c24c6a2",
-          "selected_messages": 3,
-          "copied_headers": 2,
-          "omitted_items": 1,
-          "approval_id": "user_contact_cards_as_images_20261216",
-          "classification": "exact_known_native_contact_ui",
-          "native_text_copied": false,
-          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
-          "rect": [
-            88,
-            299,
-            338,
-            402
-          ],
-          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
-          "frame_hash": "f164ed35baffd68f9a669d34288afddc1be256aec73032b15371c792076814b1",
-          "original_sha256": "369ad5b623badc6afca6426d63d6dad5649a47d8691f26fff3b5af91cd8d7d4b",
-          "image": "knowledge_base/assets/originals/369ad5b623badc6afca6426d63d6dad5649a47d8691f26fff3b5af91cd8d7d4b.png",
-          "card_pixels_sha256": "852959ec2ad3ab91b656c1251dd84c18326f1d99b74731882a091d6583ca2e1e"
-        },
-        {
-          "kind": "contact_card",
-          "block_id": "3bb4441d3273e07466d0c743648c96c49a9dfc8fac38eee5075c5b38afa70079",
-          "raw_sha256": "1ec74fa5a8478073bfc458b0b0fdf4d140884746ce387d823e70ef60fe531abe",
-          "selected_messages": 4,
-          "copied_headers": 3,
-          "omitted_items": 1,
-          "approval_id": "user_contact_cards_as_images_20261216",
-          "classification": "exact_known_native_contact_ui",
-          "native_text_copied": false,
-          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
-          "rect": [
-            88,
-            419,
-            338,
-            522
-          ],
-          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
-          "frame_hash": "87c9612d963804c4cd732d68d77f94e4b4110d729ae22dd8ba4501457f1d85a9",
-          "original_sha256": "fcfedf14f98d389d2f2a82f3166ccbbf7a367717d2011bed9f8d001a74f47365",
-          "image": "knowledge_base/assets/originals/fcfedf14f98d389d2f2a82f3166ccbbf7a367717d2011bed9f8d001a74f47365.png",
-          "card_pixels_sha256": "852959ec2ad3ab91b656c1251dd84c18326f1d99b74731882a091d6583ca2e1e"
-        },
-        {
-          "kind": "contact_card",
-          "block_id": "e819e25cfa3d029c5ee6a31512f06f7bc8f714c891587750139584940f2d7e91",
-          "raw_sha256": "828f10dee14b54cf48b994940e1592ae60e1830db22feae427a464a059588655",
-          "selected_messages": 8,
-          "copied_headers": 7,
-          "omitted_items": 1,
-          "approval_id": "user_contact_cards_as_images_20261216",
-          "classification": "exact_known_native_contact_ui",
-          "native_text_copied": false,
-          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
-          "rect": [
-            88,
-            332,
-            338,
-            435
-          ],
-          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
-          "frame_hash": "23852f17a0da9a27532ffb3e4eddfd24113ccac77d83d7e8802a506534940041",
-          "original_sha256": "391d2f9671a811079422f6fd777606b3ab55a3b89db038a5f62cbb9712ba9651",
-          "image": "knowledge_base/assets/originals/391d2f9671a811079422f6fd777606b3ab55a3b89db038a5f62cbb9712ba9651.png",
-          "card_pixels_sha256": "962cc0fc55806afb5c7886f9b42f35864c86ca53ed0081b04513ab2f9bf7aeae"
-        },
-        {
-          "kind": "contact_card",
-          "block_id": "04a54949641365ec156f24b2ad24d32893deb14244686eb94ad6bf11a8637f83",
-          "raw_sha256": "f8e68dba9aa5fde407b57d82aeec4d276c43dfe6a36b81b037838cf137ca435a",
-          "selected_messages": 8,
-          "copied_headers": 7,
-          "omitted_items": 1,
-          "approval_id": "user_contact_cards_as_images_20261216",
-          "classification": "exact_known_native_contact_ui",
-          "native_text_copied": false,
-          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
-          "rect": [
-            88,
-            572,
-            338,
-            675
-          ],
-          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
-          "frame_hash": "08018b5467a11c332e74739e766e3f45d6bff92320a7d65d64c3b3746ca9f4ac",
-          "original_sha256": "2948e67507d7e88a630071c5cd4e413b9223e96c40041b6ed60985e3890f724a",
-          "image": "knowledge_base/assets/originals/2948e67507d7e88a630071c5cd4e413b9223e96c40041b6ed60985e3890f724a.png",
-          "card_pixels_sha256": "962cc0fc55806afb5c7886f9b42f35864c86ca53ed0081b04513ab2f9bf7aeae"
-        }
-      ]
+      "normal_message_copy_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -276,28 +153,147 @@
       "native_message_copy_complete": true,
       "normal_message_copy_complete": true
     },
-    "TIMI--NO.08": {
-      "complete": false,
-      "reason": "erro RuntimeError",
-      "read_complete": false,
-      "scan_key": "038b5503f16e3ff40d08c703d118909f0088a499c7475d02844a94c810738e7c",
-      "frames": 54,
-      "native_blocks": 15,
-      "native_error_count": 0,
-      "native_text_complete": false,
-      "native_message_copy_complete": false,
-      "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_SCROLL_UNCONFIRMED",
+    "TIMI-68": {
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; cartões de contacto guardados como imagem (exceção aprovada)",
+      "group_header_verified": true,
+      "scan_key": "c9848b6551ad9635d182fe9d1d015ab18926675611e010bd2814a048e8c80a5d",
+      "frames": 546,
       "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 1752.578,
       "native_published": true,
-      "archive": "knowledge_base/messages/038b5503f16e3ff40d08c703d118909f0088a499c7475d02844a94c810738e7c/index.md",
-      "remote_commit": "e5989e12f12e0d5eccdcdd02f18ec79816a4c6d2"
+      "native_text_complete": false,
+      "archive": "knowledge_base/messages/c9848b6551ad9635d182fe9d1d015ab18926675611e010bd2814a048e8c80a5d/index.md",
+      "remote_commit": "448f93e726a6b1ffcc03dc0e463c3646c05d9695",
+      "native_message_copy_complete": false,
+      "normal_message_copy_complete": true,
+      "complete_with_asset_exceptions": true,
+      "asset_copy_exceptions": [
+        {
+          "kind": "contact_card",
+          "block_id": "b519477d1726a37de8b13c06abc7fbe126b472865147ee1c6251ac3282471216",
+          "raw_sha256": "741e7d22a33b2641761ee5c2a7e5f1bf90575a87a6f06621402c9bc31c24c6a2",
+          "selected_messages": 3,
+          "copied_headers": 2,
+          "omitted_items": 1,
+          "approval_id": "user_contact_cards_as_images_20261216",
+          "classification": "exact_known_native_contact_ui",
+          "native_text_copied": false,
+          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
+          "rect": [
+            88,
+            299,
+            338,
+            402
+          ],
+          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
+          "frame_hash": "f164ed35baffd68f9a669d34288afddc1be256aec73032b15371c792076814b1",
+          "original_sha256": "369ad5b623badc6afca6426d63d6dad5649a47d8691f26fff3b5af91cd8d7d4b",
+          "image": "knowledge_base/assets/originals/369ad5b623badc6afca6426d63d6dad5649a47d8691f26fff3b5af91cd8d7d4b.png",
+          "card_pixels_sha256": "852959ec2ad3ab91b656c1251dd84c18326f1d99b74731882a091d6583ca2e1e"
+        },
+        {
+          "kind": "contact_card",
+          "block_id": "5848fc37c0bb8a7bd75aa9fff4ca5f7dd24f1b41601868ad3e558710a9675c1d",
+          "raw_sha256": "741e7d22a33b2641761ee5c2a7e5f1bf90575a87a6f06621402c9bc31c24c6a2",
+          "selected_messages": 3,
+          "copied_headers": 2,
+          "omitted_items": 1,
+          "approval_id": "user_contact_cards_as_images_20261216",
+          "classification": "exact_known_native_contact_ui",
+          "native_text_copied": false,
+          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
+          "rect": [
+            88,
+            299,
+            338,
+            402
+          ],
+          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
+          "frame_hash": "f164ed35baffd68f9a669d34288afddc1be256aec73032b15371c792076814b1",
+          "original_sha256": "369ad5b623badc6afca6426d63d6dad5649a47d8691f26fff3b5af91cd8d7d4b",
+          "image": "knowledge_base/assets/originals/369ad5b623badc6afca6426d63d6dad5649a47d8691f26fff3b5af91cd8d7d4b.png",
+          "card_pixels_sha256": "852959ec2ad3ab91b656c1251dd84c18326f1d99b74731882a091d6583ca2e1e"
+        },
+        {
+          "kind": "contact_card",
+          "block_id": "3bb4441d3273e07466d0c743648c96c49a9dfc8fac38eee5075c5b38afa70079",
+          "raw_sha256": "1ec74fa5a8478073bfc458b0b0fdf4d140884746ce387d823e70ef60fe531abe",
+          "selected_messages": 4,
+          "copied_headers": 3,
+          "omitted_items": 1,
+          "approval_id": "user_contact_cards_as_images_20261216",
+          "classification": "exact_known_native_contact_ui",
+          "native_text_copied": false,
+          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
+          "rect": [
+            88,
+            419,
+            338,
+            522
+          ],
+          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
+          "frame_hash": "87c9612d963804c4cd732d68d77f94e4b4110d729ae22dd8ba4501457f1d85a9",
+          "original_sha256": "fcfedf14f98d389d2f2a82f3166ccbbf7a367717d2011bed9f8d001a74f47365",
+          "image": "knowledge_base/assets/originals/fcfedf14f98d389d2f2a82f3166ccbbf7a367717d2011bed9f8d001a74f47365.png",
+          "card_pixels_sha256": "852959ec2ad3ab91b656c1251dd84c18326f1d99b74731882a091d6583ca2e1e"
+        },
+        {
+          "kind": "contact_card",
+          "block_id": "e819e25cfa3d029c5ee6a31512f06f7bc8f714c891587750139584940f2d7e91",
+          "raw_sha256": "828f10dee14b54cf48b994940e1592ae60e1830db22feae427a464a059588655",
+          "selected_messages": 8,
+          "copied_headers": 7,
+          "omitted_items": 1,
+          "approval_id": "user_contact_cards_as_images_20261216",
+          "classification": "exact_known_native_contact_ui",
+          "native_text_copied": false,
+          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
+          "rect": [
+            88,
+            332,
+            338,
+            435
+          ],
+          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
+          "frame_hash": "23852f17a0da9a27532ffb3e4eddfd24113ccac77d83d7e8802a506534940041",
+          "original_sha256": "391d2f9671a811079422f6fd777606b3ab55a3b89db038a5f62cbb9712ba9651",
+          "image": "knowledge_base/assets/originals/391d2f9671a811079422f6fd777606b3ab55a3b89db038a5f62cbb9712ba9651.png",
+          "card_pixels_sha256": "962cc0fc55806afb5c7886f9b42f35864c86ca53ed0081b04513ab2f9bf7aeae"
+        },
+        {
+          "kind": "contact_card",
+          "block_id": "04a54949641365ec156f24b2ad24d32893deb14244686eb94ad6bf11a8637f83",
+          "raw_sha256": "f8e68dba9aa5fde407b57d82aeec4d276c43dfe6a36b81b037838cf137ca435a",
+          "selected_messages": 8,
+          "copied_headers": 7,
+          "omitted_items": 1,
+          "approval_id": "user_contact_cards_as_images_20261216",
+          "classification": "exact_known_native_contact_ui",
+          "native_text_copied": false,
+          "reason": "BonChat omits this contact card from native text; image retained by explicit user instruction",
+          "rect": [
+            88,
+            572,
+            338,
+            675
+          ],
+          "ui_core_sha256": "a95d6af5ce27777a45ccfd28777e9f7c77b52dc8a7e1527f8b68e23fa256e3ce",
+          "frame_hash": "08018b5467a11c332e74739e766e3f45d6bff92320a7d65d64c3b3746ca9f4ac",
+          "original_sha256": "2948e67507d7e88a630071c5cd4e413b9223e96c40041b6ed60985e3890f724a",
+          "image": "knowledge_base/assets/originals/2948e67507d7e88a630071c5cd4e413b9223e96c40041b6ed60985e3890f724a.png",
+          "card_pixels_sha256": "962cc0fc55806afb5c7886f9b42f35864c86ca53ed0081b04513ab2f9bf7aeae"
+        }
+      ]
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_published",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
+    "c9848b6551ad9635d182fe9d1d015ab18926675611e010bd2814a048e8c80a5d",
     "37e6f6a852460e9d4747a56e84aaa09cc3dc4012cdb66a4d63cc0eb0a00811d6",
     "1c7231c1ce6820b974e59c0a3cfd0c478cbe5f5de68e212284ee8a4febbca79b",
     "7d756b581ad82af97d78e671433f5375f9a9e41264c5070c1d1cba8df75cd958",
@@ -305,20 +301,19 @@
     "e2ebb83515426cf87bfcfce5860485460ae219aeb06f7d478c7d5db0227b153e",
     "235c723d84bd40671d58a0ba57c68bc03438195cff86511c938e99a9466b9c46",
     "79bf3c3264cad2b7126640b28900cdcd8c1376437fb6d02c81225eebf9f0a0a0",
-    "4fb1ae747bbb447a658014e32de0fb67d8bab23c74e38d9db0fa901e6340139e",
-    "c9848b6551ad9635d182fe9d1d015ab18926675611e010bd2814a048e8c80a5d"
+    "4fb1ae747bbb447a658014e32de0fb67d8bab23c74e38d9db0fa901e6340139e"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 31,
-    "native_copy_seconds": 129.265,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 3.227,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 1834.453,
-    "native_batch_elapsed_seconds": 1079.526,
-    "native_batch_views": 235,
-    "native_batch_messages": 355
+    "elapsed_seconds": 202.031,
+    "native_batch_elapsed_seconds": 5.646,
+    "native_batch_views": 1,
+    "native_batch_messages": 5
   },
   "purpose": null,
   "scope_id": null,
@@ -2206,7 +2201,12 @@
       "channel": "TIMI-68",
       "frames": 518,
       "captured_at": "2026-12-19T06:57:08.234374"
+    },
+    {
+      "scan_key": "d57809f227e9cf6179fdf05e4c2ea5ad939811841198499b948b47eed82ffac6",
+      "channel": "TIMI--NO.08",
+      "frames": 44,
+      "captured_at": "2026-12-19T04:03:45.532297"
     }
-  ],
-  "latest_native_commit": "448f93e726a6b1ffcc03dc0e463c3646c05d9695"
+  ]
 }
