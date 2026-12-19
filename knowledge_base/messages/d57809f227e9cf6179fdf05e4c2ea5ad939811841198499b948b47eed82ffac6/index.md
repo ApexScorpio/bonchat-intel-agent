@@ -1540,3 +1540,246 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e15c3f1f9ec2a1b8225f2fff0c44d6bda42e649a6c0685d9d8e43d95b56db540.png)
 [Contexto 8](../../assets/originals/87e2654aeedba5d5544685cc1a815c72e477863be9551cb48ea08183aeab92bf.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/34ed250ca9b81d484f1fcf0cfd4c97fec51b6b90707e0709ebc4ea88f3209943.png)
+
+```text
+Josi, [2026.12.18 21:05]
+Alguém poderia me enviar o link da reunião?
+
+Nilza Batista, [2026.12.18 21:05]
+bosta
+
+vinicius, [2026.12.18 21:05]
+Pronto
+
+Lopes, [2026.12.18 21:05]
+presente
+
+Cão, [2026.12.18 21:06]
+Boa noite turma
+
+Marcelo Rocha, [2026.12.18 21:06]
+A reunião aqui hoje é com quem?
+o James está no 010 fazendo reunião
+
+Bruno, [2026.12.18 21:06]
+boa noite
+
+Eugerio, [2026.12.18 21:06]
+Boa noite
+
+Rui, [2026.12.18 21:06]
+Olá a todos! Sou a Rui.
+
+Hoje, consegui ajudar o meu colega de equipa Joelma a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Maurícia, [2026.12.18 21:07]
+[ Foto ]
+
+Juninho, [2026.12.18 21:07]
+reunião 68
+
+Juninho, [2026.12.18 21:07]
+Teodoro
+
+VivianaSilva, [2026.12.18 21:07]
+boa noite
+
+Maurícia, [2026.12.18 21:07]
+Preparar-me para comprar amanhã o pacote de boas-vindas.
+
+Bacari, [2026.12.18 21:08]
+Boa noite a todos
+
+Rodrigo, [2026.12.18 21:08]
+boa noite a todos
+
+Cão, [2026.12.18 21:08]
+Boa noite pessoal
+
+Marquinhos95, [2026.12.18 21:08]
+Vamos a isso
+
+Andrade, [2026.12.18 21:09]
+Vamos embora. Olá a todos!
+
+angeluci, [2026.12.18 21:09]
+Olá
+
+joel, [2026.12.18 21:10]
+presente
+
+Lopes, [2026.12.18 21:10]
+alguém me pode explicar onde se vê a reunião?
+
+marina, [2026.12.18 21:10]
+Boa noite
+
+Castro, [2026.12.18 21:10]
+boa noite
+
+Graça Guerreiro, [2026.12.18 21:10]
+aqui
+
+Borges, [2026.12.18 21:10]
+Apoio o gestor Alexey para conquistar o prémio de melhor Gestor do Ano.
+
+Elly, [2026.12.18 21:10]
+ola
+
+Marcela, [2026.12.18 21:10]
+arca dos sonhos
+
+Paula, [2026.12.18 21:11]
+olá
+
+Raisley, [2026.12.18 21:12]
+boa noite
+
+Ricardo Zennonline, [2026.12.18 21:12]
+Boa noite
+
+Miguel Diallo, [2026.12.18 21:13]
+Boas
+
+Cláudio, [2026.12.18 21:13]
+Boa noite a todos, vamos todos apoiar o nosso gestor Alexe, para o mesmo conquistar o prémio do melhor gestor do ano.
+Pois o mesmo vem atualizado, e tirando todas as nossas dúvidas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/87e2654aeedba5d5544685cc1a815c72e477863be9551cb48ea08183aeab92bf.png)
+[Contexto 2](../../assets/originals/65c3bf126b5e681ce35416bc4519e29ffd0448484f36a1984eb0082aa886c37d.png)
+[Contexto 3](../../assets/originals/1d988c4cfa662572ddb20b8dae9d426d97717d75c46d45a4b1816fbb9bada5fa.png)
+[Contexto 4](../../assets/originals/400f7caed892f6efa579fb5ad5a88640532c40507d90eb24b981ee7038047b6b.png)
+[Contexto 5](../../assets/originals/3aab4c82da47e9b3234f65e04960d235200ed25ab44a99088c9f09e446c9ece6.png)
+[Contexto 6](../../assets/originals/cfd90efe98c14afe5b4eead952b5b7d9378675381f2cbfe934f44d41890f8e22.png)
+[Contexto 7](../../assets/originals/6b29a9de4395f10445624308323c6fb40e1aa6a2757345aab26379725818cf70.png)
+[Contexto 8](../../assets/originals/34ed250ca9b81d484f1fcf0cfd4c97fec51b6b90707e0709ebc4ea88f3209943.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/0c5802f6ab4dab4373368fb726443eec80af2b85df77d224c7931f70ba2a8c6c.png)
+
+```text
+Ekira, [2026.12.18 21:02]
+Presente
+
+Nicoly, [2026.12.18 21:02]
+Valor recebido por me tornar  agente Junior, obrigado a Thais por todo apoio e ao meu gestor James, obrigado timi 😍😍😍😍
+
+Francisca, [2026.12.18 21:02]
+presente
+
+Valquria, [2026.12.18 21:02]
+Boa noite
+
+Adriana santos, [2026.12.18 21:02]
+Boa noite para si também
+
+Martins, [2026.12.18 21:02]
+presente
+
+Nini, [2026.12.18 21:02]
+oi
+
+Marcos, [2026.12.18 21:02]
+olA
+
+risi loja, [2026.12.18 21:03]
+Aqui
+
+Severina, [2026.12.18 21:03]
+[ Foto ]
+
+Severina, [2026.12.18 21:03]
+[ Foto ]
+
+Nicole, [2026.12.18 21:04]
+Presente
+
+Jose Oliveira, [2026.12.18 21:04]
+presente
+
+Severina, [2026.12.18 21:04]
+Olá a todos, sou a Severina. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Ricardo, [2026.12.18 21:04]
+Presente
+
+Welington, [2026.12.18 21:04]
+presente
+
+jprm, [2026.12.18 21:04]
+Boa noite
+
+Esteves, [2026.12.18 21:04]
+boa noite
+
+taism, [2026.12.18 21:04]
+🫡
+
+Jose Oliveira, [2026.12.18 21:04]
+Boa noite, presente
+
+Guilherme, [2026.12.18 21:05]
+boas
+
+Silva, [2026.12.18 21:05]
+ola
+
+Josi, [2026.12.18 21:05]
+Alguém poderia me enviar o link da reunião?
+
+Nilza Batista, [2026.12.18 21:05]
+bosta
+
+vinicius, [2026.12.18 21:05]
+Pronto
+
+Lopes, [2026.12.18 21:05]
+presente
+
+Cão, [2026.12.18 21:06]
+Boa noite turma
+
+Marcelo Rocha, [2026.12.18 21:06]
+A reunião aqui hoje é com quem?
+o James está no 010 fazendo reunião
+
+Bruno, [2026.12.18 21:06]
+boa noite
+
+Eugerio, [2026.12.18 21:06]
+Boa noite
+
+Rui, [2026.12.18 21:06]
+Olá a todos! Sou a Rui.
+
+Hoje, consegui ajudar o meu colega de equipa Joelma a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/34ed250ca9b81d484f1fcf0cfd4c97fec51b6b90707e0709ebc4ea88f3209943.png)
+[Contexto 2](../../assets/originals/f1e812543ce36397c272a7265e1d9efb04007f1e8762660ae68e452c50176455.png)
+[Contexto 3](../../assets/originals/e5dadfa92a00ee5b74309f47e659f0a0e202f3fe5265387556d913bf0e33bc7e.png)
+[Contexto 4](../../assets/originals/6fc4711b5d5805379603c40e2dee53779c7673ec189ee221f56da79901992dbb.png)
+[Contexto 5](../../assets/originals/f69762ea6a1bef304a80192beb0722ca67d230a618a92ced22761cad5f9cb6cb.png)
+[Contexto 6](../../assets/originals/701fe03c0a9cd486ade1b53af2398e5c55eb4dc56c6e657bb8a96c7320ff4f95.png)
+[Contexto 7](../../assets/originals/ae38e5743e31b8a124c27187b8885f9270310aea91a15c39fa38a4db2e3f4e6b.png)
+[Contexto 8](../../assets/originals/0c5802f6ab4dab4373368fb726443eec80af2b85df77d224c7931f70ba2a8c6c.png)
+
