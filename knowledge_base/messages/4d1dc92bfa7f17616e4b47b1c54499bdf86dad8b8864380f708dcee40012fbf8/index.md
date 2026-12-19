@@ -11535,3 +11535,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1dacb9ff737a09f67418c7d3021d311c826dfe0760e3ff7b899dab5c35870d78.png)
 [Contexto 8](../../assets/originals/59c6fef5117bd8d8270877971b95355c97845d92c6174113d6b12d4d6714028c.png)
 
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/d8f58112874ff06ced427b423469177e3056c55f413e2bae90a11f05c81218c2.png)
+
+```text
+A.D, [2026.12.18 13:00]
+Vê este é o anúncio publicado pelo administrador
+
+FerMatos, [2026.12.18 13:00]
+[ Foto ]
+
+Fénix Infinity, [2026.12.18 13:00]
+[ Foto ]
+
+Azorianguy, [2026.12.18 13:00]
+[ Foto ]
+
+TIMI, [2026.12.18 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Fénix Infinity, [2026.12.18 13:00]
+[ Foto ]
+
+TIMI, [2026.12.18 13:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2eb5a5ea400a3668423cf5c5a23cbbb8a84c91f2fd960ef68324f5508c6508f.png)
+[Contexto 2](../../assets/originals/0eb22618f0f3df452a52d3ea5fc60ff42fc0866437ee83a3b4d5fb02c9eef44e.png)
+[Contexto 3](../../assets/originals/255c07e7f39aa2f8a548e967fc917ada20ca03f58ca4a12b84be42c77d352e4c.png)
+[Contexto 4](../../assets/originals/ed7c25b327b1c6d97230650e4af65af412b699c8d1564528bf11eefc62b07c78.png)
+[Contexto 5](../../assets/originals/2ce38eb7ff1431dbfe0fe0f06c5c9918fdac37479768457ae50774431e498365.png)
+[Contexto 6](../../assets/originals/8ab92ba1b2b23a4d93d11a87b932e77bff9069c69fc4cdbd746136a6aac9db36.png)
+[Contexto 7](../../assets/originals/7d132ffe539d860a52e7e856ce091972a564e700cfbc7880b1a57fcaa2c98a8a.png)
+[Contexto 8](../../assets/originals/d8f58112874ff06ced427b423469177e3056c55f413e2bae90a11f05c81218c2.png)
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/f436622200d3b6d72ce617e2821b51e9c72a34fca41e3b06df37a40b7182fc90.png)
+
+```text
+António Gomes, [2026.12.18 12:59]
+[ Foto ]
+
+António Gomes, [2026.12.18 12:59]
+[ Foto ]
+
+A.D, [2026.12.18 12:59]
+[ Foto ]
+
+costa, [2026.12.18 12:59]
+👏
+
+A.D, [2026.12.18 13:00]
+Vê este é o anúncio publicado pelo administrador
+
+FerMatos, [2026.12.18 13:00]
+[ Foto ]
+
+Fénix Infinity, [2026.12.18 13:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d8f58112874ff06ced427b423469177e3056c55f413e2bae90a11f05c81218c2.png)
+[Contexto 2](../../assets/originals/b9a5e374dafc1eef0a50af2271702a2af2e5d08d527e1735932ca5d31f2cbb74.png)
+[Contexto 3](../../assets/originals/1fd424e6f9f7fca43c5b5a2a673698ff717c3f118c6748cf281fc125c8bcf06e.png)
+[Contexto 4](../../assets/originals/1d5baf8d957acf09ccec8e504e6f29e9d403ff03193669c6bb23382a6590d9bb.png)
+[Contexto 5](../../assets/originals/c5a36ef0e1b9ed24d58d9ed0a52d773fceefa80cfa4aacb4c5ce1ea9c327ba84.png)
+[Contexto 6](../../assets/originals/195593051814c0fb3b1d695904cd4a195a4729a188e3f72e5f5ace1c4531fa40.png)
+[Contexto 7](../../assets/originals/3412f53943047cea02f5f4de45bdf8b0488ff7ed491715a16e11c9256d76f5e9.png)
+[Contexto 8](../../assets/originals/f436622200d3b6d72ce617e2821b51e9c72a34fca41e3b06df37a40b7182fc90.png)
+
