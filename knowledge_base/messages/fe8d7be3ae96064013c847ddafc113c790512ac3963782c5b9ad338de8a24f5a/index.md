@@ -2696,3 +2696,100 @@ Boa noite
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/c3d8efe6d62d2dd1aafcf5a7b7683eef8429125a2a200046a58ae6022b0001f3.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/f28ae78419f278580711bc075ef859ec66b68bdca754a3c9c9f0fd3b223c4572.png)
+
+```text
+Licínio Carvalho, [2026.12.18 20:31]
+boa noite
+
+vitoria, [2026.12.18 20:31]
+[ Foto ]
+
+Ana pimpão, [2026.12.18 20:31]
+Boa noite
+
+Conceicao, [2026.12.18 20:32]
+boa noite
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.18 20:32]
+[ Foto ]
+
+Eliana, [2026.12.18 20:32]
+[ Foto ]
+
+Miguel57, [2026.12.18 20:32]
+[ Foto ]
+
+Miguel57, [2026.12.18 20:32]
+Olá sou o Miguel estes consegui recrutar o meu primeiro L1 e recebi a recompensa pelo recrutamento obrigado Alexey e a timi
+
+Tiago, [2026.12.18 20:33]
+link da reunião
+
+Vady, [2026.12.18 20:34]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c3d8efe6d62d2dd1aafcf5a7b7683eef8429125a2a200046a58ae6022b0001f3.png)
+[Contexto 2](../../assets/originals/aa2abd1559f50ad489a7465eb40248800c74fd5fb65589fbcde9238be638588a.png)
+[Contexto 3](../../assets/originals/bf56ab90c43521f962071c12e70f92a36b0380e223c7c0c620bdbc8d1bad9778.png)
+[Contexto 4](../../assets/originals/d11148d6999887b82009a7f88e416add54fe76fc1ba88162c97e4ccc60c96046.png)
+[Contexto 5](../../assets/originals/f9d6f415b14914aa3858cae46e6edc2814c8686b90767470bfae5b74fe88024f.png)
+[Contexto 6](../../assets/originals/d603056bb9d8a2f13e5ccd9968bfb5759167a272177c169c05681a5fec2ef99a.png)
+[Contexto 7](../../assets/originals/1bc5702ebe08b69a3407315e99d97134e489db0b4931064bf15d565b3ef534bc.png)
+[Contexto 8](../../assets/originals/c7ec555b6b57c5c3a336af83bca9358b7d77a4db194a7334e4b379d34b3fe755.png)
+[Contexto 9](../../assets/originals/f28ae78419f278580711bc075ef859ec66b68bdca754a3c9c9f0fd3b223c4572.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/d2426bba704fbbafdab2df352c8bdb264acc718e1817ab6bc52fe4c85745d87d.png)
+
+```text
+Conceição, [2026.12.18 20:28]
+[ Foto ]
+
+Conceição, [2026.12.18 20:28]
+[ Foto ]
+
+Dida, [2026.12.18 20:29]
+[ Foto ]
+
+vitoria, [2026.12.18 20:29]
+Presente
+
+sheila, [2026.12.18 20:31]
+[ Foto ]
+
+tinoco, [2026.12.18 20:31]
+Boa noite a todos 💪👍
+
+Licínio Carvalho, [2026.12.18 20:31]
+boa noite
+
+vitoria, [2026.12.18 20:31]
+[ Foto ]
+
+Ana pimpão, [2026.12.18 20:31]
+Boa noite
+
+Conceicao, [2026.12.18 20:32]
+boa noite
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.18 20:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f28ae78419f278580711bc075ef859ec66b68bdca754a3c9c9f0fd3b223c4572.png)
+[Contexto 2](../../assets/originals/9988038219a97cc06187e83d08e18713aa031f7f36a7079319f9604a4626f89e.png)
+[Contexto 3](../../assets/originals/ad54b25b618702dad3bad041e9114d2d550c9c91136df04418c6141b7836734e.png)
+[Contexto 4](../../assets/originals/bd6f4dd63f9012545cf508b29ac4676df773c7c844cc965e7f70ba166d32f07b.png)
+[Contexto 5](../../assets/originals/dd5e215d6aa8b25b9c1a4633d486bc8cb7ee8c53db3bf1328012b70f61cf4720.png)
+[Contexto 6](../../assets/originals/255bfe4034b41fb1611afde38e747480832655b8656752d9e073b6f69c22f673.png)
+[Contexto 7](../../assets/originals/db24c019621dea65a44445a300faa212d44d5bea6c6fb6764e35683525b2d4fb.png)
+[Contexto 8](../../assets/originals/1b89caeb82fb42223da7eb747635a17c536939b5e8d74914d838fea6071e3a1f.png)
+[Contexto 9](../../assets/originals/d2426bba704fbbafdab2df352c8bdb264acc718e1817ab6bc52fe4c85745d87d.png)
+
