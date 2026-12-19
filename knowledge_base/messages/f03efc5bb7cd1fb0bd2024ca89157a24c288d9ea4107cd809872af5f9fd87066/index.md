@@ -5805,3 +5805,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2a6e0506dd7e46575a4f38089b63ff3a4a2b033356efd664ec58573df2af86fc.png)
 [Contexto 8](../../assets/originals/a4ec43f2d85080701d64891d6fe49da7080e68b1f2f9bf403dad09d6c6dc45d9.png)
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/ff7822227430ccd3f360b84a2cb5f852a3a2c75986e17f277c4a96511b42e6ad.png)
+
+```text
+Francisco, [2026.12.18 17:17]
+[ Foto ]
+
+Francisco, [2026.12.18 17:17]
+[ Foto ]
+
+A.D, [2026.12.18 17:19]
+E além disso a publicidade ao ar livre tem uma característica que é poder ser mostrada durante muito tempo ao contrário de algumas informações na internet que rapidamente são cobertas por outros conteúdos
+
+TIMI, [2026.12.18 17:21]
+[ Vídeo ]
+
+Miguel, [2026.12.18 17:22]
+Mas tenho uma dúvida se numa cidade já há bastantes anúncios da TIMI continua a ser necessário aumentar os locais de publicidade
+
+ramonsampaio, [2026.12.18 17:23]
+325935
+
+Francisco, [2026.12.18 17:24]
+Acho que depende da zona específica porque o fluxo de pessoas e o público são diferentes em locais diferentes e algumas zonas podem ainda não estar cobertas
+
+Sandra sousa, [2026.12.18 17:24]
+Olá a todos! Sou a Sandra.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+A.D, [2026.12.18 17:27]
+Exatamente a publicidade não é só procurar quantidade o mais importante é fazer a marca aparecer nos locais adequados para que as pessoas que realmente passam por lá a possam ver
+
+Stephanie, [2026.12.18 17:27]
+boa tardeTIMI
+
+Stephanie, [2026.12.18 17:27]
+o meu primeiro levantamento feito com sucesso bgd Alexey
+
+Stephanie, [2026.12.18 17:27]
+[ Foto ]
+
+Davi, [2026.12.18 17:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/141aa98fbdf6e8321fb6891a255d97dd391d425aad688317f7f51fa7408da41c.png)
+[Contexto 2](../../assets/originals/7f564375e22778d0a02f753bde98e7af66e803a956b6c469ec94e5070e6bf67a.png)
+[Contexto 3](../../assets/originals/cdc562f33d884052332b4f4ce2400ddd292f43a824fe75880c8f03aac73ef8c7.png)
+[Contexto 4](../../assets/originals/84514c541e62889a8b4e4075d4444c318894c63eff895e606e37c8071f0fd9e8.png)
+[Contexto 5](../../assets/originals/382c497fc7ea0db4a8874c48fb093d7ff3f481a5ba596691ac78b66c868280b9.png)
+[Contexto 6](../../assets/originals/19e43e0aec3f39e5f03f9ef59b4c16f39b91cb65d8a57198b8be31bca6940b77.png)
+[Contexto 7](../../assets/originals/b5fa063ae087356927d9aeb7d9bf7fa03198c5f3fb1a372acc99b3a50997ff28.png)
+[Contexto 8](../../assets/originals/ff7822227430ccd3f360b84a2cb5f852a3a2c75986e17f277c4a96511b42e6ad.png)
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/38a843901d370a472a60322915b3ec464db36bccb0c4969d201efbf160baaa46.png)
+
+```text
+Belmira, [2026.12.18 17:09]
+[ Foto ]
+
+Miguel, [2026.12.18 17:13]
+Recentemente vi algumas fotos de publicidade ao ar livre partilhadas por parceiros e reparei que a TIMI agora não só faz publicidade online como também já tem bastantes marcas a serem mostradas offline
+
+TIMI, [2026.12.18 17:14]
+[ Vídeo ]
+
+TIMI, [2026.12.18 17:14]
+[ Vídeo ]
+
+janete, [2026.12.18 17:14]
+eu aínda estou tentando aprender como operar .mais eu vou chegar lá em nome de Jesus.
+
+Francisco, [2026.12.18 17:17]
+Sim acho que a publicidade offline é muito necessária porque algumas pessoas normalmente não prestam muita atenção à internet mas todos os dias ao sair passam por diferentes zonas comerciais
+
+Francisco, [2026.12.18 17:17]
+[ Foto ]
+
+Francisco, [2026.12.18 17:17]
+[ Foto ]
+
+Francisco, [2026.12.18 17:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04858604e60acecb1c9d3079718906b46a982a42fe0003225d4b63a22ad2045c.png)
+[Contexto 2](../../assets/originals/36cfd2324768adbc1007443c1add931b2987dd3d55a07fb69d888794758312e0.png)
+[Contexto 3](../../assets/originals/4ffb1f0994ff8de2be3fd9920a3821937799ce6d6f6211d6dc15b4c25ead4a7f.png)
+[Contexto 4](../../assets/originals/ebbe091b3579070c01aa31e34a18c862e0d1cbdf00e1ca681791d8b4feabe9d1.png)
+[Contexto 5](../../assets/originals/c631c4b89631d92a348fec372bdae9027919b1c15c272ce062057e599a660ae1.png)
+[Contexto 6](../../assets/originals/6ac7ce8dcb92e7b4910eb01d865c6153763946aae4f53c3998356a1f30a3b504.png)
+[Contexto 7](../../assets/originals/f5b50d078dfe1b77f2770c06a09b502a3d6b6f28940d0166391e7a68ff185479.png)
+[Contexto 8](../../assets/originals/38a843901d370a472a60322915b3ec464db36bccb0c4969d201efbf160baaa46.png)
+
