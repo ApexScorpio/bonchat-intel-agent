@@ -1621,3 +1621,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a116a0fbf245fee1ae4e8c9c3baedb3192407a2095b52ec56f0b77a2d70de5df.png)
 [Contexto 8](../../assets/originals/608848193023725194d5abc86c1999c24c042d7544683de944a708636fdab5ae.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/b2126613235a9bac0c75243333205426eabecf76873ef7d05067a7b00f71005d.png)
+
+```text
+Theodore, [2026.12.18 21:30]
+Caros parceiros, o ano está quase a terminar. Espero que todos não se lembrem apenas dos resultados alcançados este ano, mas que pensem sobretudo no que aprenderam e em quanto cresceram ao longo deste ano.
+
+Theodore, [2026.12.18 21:30]
+No novo ano, temos de ter novos objetivos e também novas ações.
+
+Theodore, [2026.12.18 21:30]
+O esforço do passado merece ser valorizado, o crescimento de hoje merece ser mantido, e o mercado do futuro precisa de ser planeado e explorado em conjunto por nós.
+
+Theodore, [2026.12.18 21:32]
+Vamos entrar num novo começo com a experiência deste ano!
+
+Theodore, [2026.12.18 21:32]
+Obrigado a todos! A reunião desta noite termina aqui. Daqui a dez minutos vou abrir o grupo e enviar o prémio da sorte. Depois, podem fazer um resumo da reunião e partilhá-lo com os parceiros que acabaram de aderir à empresa.
+
+Theodore, [2026.12.18 21:35]
+[ Foto ]
+
+Theodore, [2026.12.18 21:42]
+Código de troca da sorte: 425527
+
+Rui Santos, [2026.12.18 21:43]
+😎
+
+joao pedro, [2026.12.18 21:43]
+[ Foto ]
+
+iara isidro, [2026.12.18 21:43]
+0.42
+
+Andreia Lima, [2026.12.18 21:43]
+Boa noite
+
+deise, [2026.12.18 21:43]
+0,45
+
+Brice Cunha, [2026.12.18 21:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/608848193023725194d5abc86c1999c24c042d7544683de944a708636fdab5ae.png)
+[Contexto 2](../../assets/originals/0de1e23d30d7088978d4282c2f86712d830086b526cebdbce26f69f366958d18.png)
+[Contexto 3](../../assets/originals/cda880dea7dabaa3e48ce07268f11929ec7de3a5604180b53677289982e31153.png)
+[Contexto 4](../../assets/originals/a03298382b2062954335bf79ae79a276eb33aa75d17f801fa0392a7fa77d79cd.png)
+[Contexto 5](../../assets/originals/9dbc3f44e318fd71461ae3cb7d51aa34c289b1f73af87ae21aec7734af45bd38.png)
+[Contexto 6](../../assets/originals/d4086b47f57fd5a068e05c4973548be3b1272fc4d901af1ce2dad85b7e2152bc.png)
+[Contexto 7](../../assets/originals/a9402088d623ebc30073cc866164ab0aaa9fed2f6266a6b4ff4d69d45bdccb20.png)
+[Contexto 8](../../assets/originals/b2126613235a9bac0c75243333205426eabecf76873ef7d05067a7b00f71005d.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/ff3ca102552f5a980c3a6587e99d469530401f98ab741250c26cd1c4c404a010.png)
+
+```text
+Theodore, [2026.12.18 21:23]
+O crescimento da quota de mercado não deve ficar apenas no slogan; é preciso que todos o concretizem passo a passo, através de estudos de mercado, apresentação de produtos, serviço à equipa e trabalho em equipa.
+
+Theodore, [2026.12.18 21:23]
+Por isso, no próximo ano já não se pode ficar apenas à espera passiva de instruções. Cada parceiro e agente deve definir para si próprio objetivos anuais claros e, ao mesmo tempo, liderar a equipa no sentido de melhorar as capacidades profissionais e o nível de serviço.
+
+Theodore, [2026.12.18 21:24]
+Além disso, no final do mês, a empresa vai realizar a seleção dos prémios anuais de 2026, com o Prémio de Melhor Gestor do Ano a chegar aos 400 mil dólares; a seleção basear-se-á principalmente na quota de mercado.
+
+Theodore, [2026.12.18 21:24]
+Espero que todos os membros da equipa ajam em conjunto, expandam ativamente o mercado, desenvolvam novos membros, formem as suas próprias equipas e me ajudem a lutar pelo primeiro lugar anual.
+
+Theodore, [2026.12.18 21:25]
+Espero receber os 400 mil dólares, para depois poder distribuir a recompensa pelos membros mais ativos da equipa.
+
+Theodore, [2026.12.18 21:25]
+Além disso, cada agente também tem prémios de final de ano. Se até ao final do mês tiveres um desempenho excelente e grandes progressos, recomendo essas pessoas ao diretor-geral para conseguir uma vaga no prémio anual.
+
+Theodore, [2026.12.18 21:26]
+Este é o nosso objetivo comum. Espero que todos unam esforços, trabalhem juntos, cresçam juntos e lutem juntos por melhores resultados!
+
+Theodore, [2026.12.18 21:26]
+Por fim, vou partilhar mais uma vez com todos a atual atividade de benefícios por tempo limitado.
+
+Theodore, [2026.12.18 21:26]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:26]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:27]
+A recompensa de recomendação aumenta 50% adicionalmente em relação ao valor original.
+
+Theodore, [2026.12.18 21:27]
+Os novos membros que comprarem equipamentos designados podem usufruir do benefício "compre um e leve dois", obtendo a oportunidade de experimentar por tempo limitado um equipamento de nível superior. Os dois benefícios são ativados em simultâneo!
+
+Theodore, [2026.12.18 21:27]
+Esta atividade vai decorrer até 20 de dezembro. Faltam apenas dois dias.
+
+Theodore, [2026.12.18 21:28]
+A contagem decrescente já começou!
+
+Theodore, [2026.12.18 21:28]
+Todos têm de aproveitar bem a oportunidade e não se arrependerem sempre depois de cada atividade terminar.
+
+Theodore, [2026.12.18 21:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:29]
+Além disso, o pacote de boas-vindas para novos membros da MALL está novamente disponível. Espero que todos aproveitem bem esta oportunidade e transmitam a informação da atividade aos membros da equipa que ainda não participaram.
+
+Theodore, [2026.12.18 21:29]
+É preciso ter em atenção que só os membros que nunca compraram o pacote de boas-vindas para novos membros da MALL é que podem participar nesta atividade. Peço a todos que conheçam antecipadamente as condições da atividade e não transmitam informações erradas.
+
+Theodore, [2026.12.18 21:30]
+Caros parceiros, o ano está quase a terminar. Espero que todos não se lembrem apenas dos resultados alcançados este ano, mas que pensem sobretudo no que aprenderam e em quanto cresceram ao longo deste ano.
+
+Theodore, [2026.12.18 21:30]
+No novo ano, temos de ter novos objetivos e também novas ações.
+
+Theodore, [2026.12.18 21:30]
+O esforço do passado merece ser valorizado, o crescimento de hoje merece ser mantido, e o mercado do futuro precisa de ser planeado e explorado em conjunto por nós.
+
+Theodore, [2026.12.18 21:32]
+Vamos entrar num novo começo com a experiência deste ano!
+
+Theodore, [2026.12.18 21:32]
+Obrigado a todos! A reunião desta noite termina aqui. Daqui a dez minutos vou abrir o grupo e enviar o prémio da sorte. Depois, podem fazer um resumo da reunião e partilhá-lo com os parceiros que acabaram de aderir à empresa.
+
+Theodore, [2026.12.18 21:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2126613235a9bac0c75243333205426eabecf76873ef7d05067a7b00f71005d.png)
+[Contexto 2](../../assets/originals/156b304cf33fdbb468c0aedf20f28f4fc5eb0845d502d2722a1be6be9847f156.png)
+[Contexto 3](../../assets/originals/2f66df26ea76d3b75bb0c221d00022b9b6f3ea701cfc8e765935cce6b59aefa9.png)
+[Contexto 4](../../assets/originals/92711e45157efe4104d116197acc9b004fe473eda6a0fcecda84598e27bd5463.png)
+[Contexto 5](../../assets/originals/4151f7c34c2f5f3ade2bfaa99c90d7106be7f8cbf5a05174edda85231a77db9d.png)
+[Contexto 6](../../assets/originals/26a4cf32322ba015a4bbd5f8387ef24f49d355f48176e909f4acdc2a27c7b4b7.png)
+[Contexto 7](../../assets/originals/71f630790bb0dee708b26f31e57838b69b99ef0e3fa6559ee1d51fbfa6e11976.png)
+[Contexto 8](../../assets/originals/ff3ca102552f5a980c3a6587e99d469530401f98ab741250c26cd1c4c404a010.png)
+
