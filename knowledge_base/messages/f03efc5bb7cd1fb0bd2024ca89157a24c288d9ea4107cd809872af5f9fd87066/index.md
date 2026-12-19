@@ -5436,3 +5436,144 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f7978d664b5c567823fee80630f8f9bd562597f6fcd274c5b30861437128e78e.png)
 [Contexto 8](../../assets/originals/60daa0968c5a6720cef7882e15c90f097a9e1db64cb56bce1ac55d756cfd383b.png)
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/0c2d18bf60a6e5c08527bdb0b44513069cb3d2e40b37fd5fca60ee8e0594a6ee.png)
+
+```text
+ss, [2026.12.18 18:00]
+[ Foto ]
+
+ss, [2026.12.18 18:01]
+O meu amigo também recebe 7 dias de rendimentos do dispositivo T6 e tornou-se parceiro oficial TIMI. Eu também recebi a recompensa da comissão de convite e a recompensa extra sobre a comissão.
+
+Francisco, [2026.12.18 18:03]
+Estes passos são todos necessários primeiro preparar bem os materiais depois o gestor confirma e só assim os arranjos seguintes ficam mais claros
+
+Ana, [2026.12.18 18:03]
+Olá a todos! Sou o Ana. 😊
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+ss, [2026.12.18 18:04]
+[ Foto ]
+
+ss, [2026.12.18 18:04]
+Olá a todos, sou a ss. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+A.D, [2026.12.18 18:05]
+Além disso o conteúdo do anúncio também é importante o texto não precisa de ser muito basta que o logótipo da marca e a informação principal estejam claros
+
+A.D, [2026.12.18 18:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/60daa0968c5a6720cef7882e15c90f097a9e1db64cb56bce1ac55d756cfd383b.png)
+[Contexto 2](../../assets/originals/ee3ced64e7d4b523fb3ac66b79bedc40b51befaacb02cc5b420fb9ec792de5bc.png)
+[Contexto 3](../../assets/originals/c375778f35c84e8f741e017de2920ff50db332a5675803e49d72bdc56b8a4662.png)
+[Contexto 4](../../assets/originals/147d7cb7efba6fde7b6a1df68e43a365ac993fc2b3e1ca516874e7d45607fc56.png)
+[Contexto 5](../../assets/originals/72ec51f11886c7fd8d5ce47c124aeaf748c0566358a1902223da42a7eeccc2eb.png)
+[Contexto 6](../../assets/originals/e5bc128828232dc3d3e66729514c921c0d58c88cdc26c7948ca0d036eabe3945.png)
+[Contexto 7](../../assets/originals/0f83b9efc179bd79540d6415c604385a580e3b9cdf49728cfce8a7d04ec0f995.png)
+[Contexto 8](../../assets/originals/0c2d18bf60a6e5c08527bdb0b44513069cb3d2e40b37fd5fca60ee8e0594a6ee.png)
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/3d4920ff8051138a50501f7d52db9949039971ba67e75928639ad056c0fe8d4d.png)
+
+```text
+Miguel, [2026.12.18 17:48]
+Então se nas proximidades já houver painéis publicitários de outras marcas isso significa que esta zona é relativamente adequada para publicidade
+
+TIMI--NO.08, [2026.12.18 17:50]
+[ Arquivo : 16122026_20261216_203745 TIMI 008.pdf ]
+
+TIMI--NO.08, [2026.12.18 17:50]
+📅16/12/2026
+
+🎉O conteúdo da reunião do diretor-geral Jonathan já foi organizado. Esperamos que todos os parceiros façam o download e guardem atempadamente, e partilhem ativamente com os membros da equipa. Familiarizem-se com o conteúdo da reunião, dominem as regras e as formas de recompensa, para se ajudarem a ganhar mais recompensas! Pedimos a todos que aproveitem o tempo para estudar e passar à ação.
+
+flavio, [2026.12.18 17:50]
+[ Foto ]
+
+flavio, [2026.12.18 17:51]
+pagamento recebido ontem, obrigado James e Leandro nosso líder em Londrina
+
+María, [2026.12.18 17:52]
+👏🏻👏🏻
+
+Francisco, [2026.12.18 17:52]
+Pode servir de referência mas não se pode tirar logo uma conclusão também é preciso ver as condições reais do local do anúncio e se é permitido colocar publicidade nova
+
+TIMI, [2026.12.18 17:54]
+[ Vídeo ]
+
+TIMI, [2026.12.18 17:54]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+A.D, [2026.12.18 17:55]
+Certo o direito de uso do espaço a licença de publicidade e os custos relevantes têm de ser confirmados com antecedência não se pode pensar só no efeito da publicidade e ignorar os procedimentos práticos
+
+TIMI, [2026.12.18 17:57]
+[ Vídeo ]
+
+TIMI, [2026.12.18 17:57]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+Miguel, [2026.12.18 17:59]
+Antes eu pensava que bastava encontrar o local e a empresa tratava logo da produção agora é que percebi que ainda é preciso passar por bastantes processos de aprovação
+
+ss, [2026.12.18 18:00]
+[ Foto ]
+
+ss, [2026.12.18 18:01]
+O meu amigo também recebe 7 dias de rendimentos do dispositivo T6 e tornou-se parceiro oficial TIMI. Eu também recebi a recompensa da comissão de convite e a recompensa extra sobre a comissão.
+
+Francisco, [2026.12.18 18:03]
+Estes passos são todos necessários primeiro preparar bem os materiais depois o gestor confirma e só assim os arranjos seguintes ficam mais claros
+
+Ana, [2026.12.18 18:03]
+Olá a todos! Sou o Ana. 😊
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/32f9c7e3178358a657837d8a12f13a87f58e5e8b4b2b50a26da47d2dd6849746.png)
+[Contexto 2](../../assets/originals/18f8a06fecb29a79f53db30c6b0667b87bde00f974c6bed72b83b2378d54c573.png)
+[Contexto 3](../../assets/originals/e4bfc787ac0ab9b2fed82b1326e33ecd2eb0bbdc8441fec2a6f0f4abc392d4fc.png)
+[Contexto 4](../../assets/originals/90d22ef261230ade758ea2954f348d9bb77f93c2bddd7d36bf2f9fe5e8eea1f1.png)
+[Contexto 5](../../assets/originals/69372eae8475cd92bd2f9e6b267af9380acbf1fbcc9cd810c46908ebb6ce570b.png)
+[Contexto 6](../../assets/originals/1a32ff5e9860c39e2f28f8527ba8aefac358ee920f2b1854dc96b671160a5622.png)
+[Contexto 7](../../assets/originals/f4e2b42dd0aefcca972e615593e46eda89ef55b6ae4900b5ec76bf5f5ea90ea9.png)
+[Contexto 8](../../assets/originals/3d4920ff8051138a50501f7d52db9949039971ba67e75928639ad056c0fe8d4d.png)
+
