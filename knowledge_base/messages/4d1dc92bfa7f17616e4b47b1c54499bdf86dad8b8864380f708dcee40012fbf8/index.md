@@ -13053,3 +13053,138 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ca3a7b03f881a3359cb342bd57355e75a7b16896053d1c044ea4ee7233bab168.png)
 [Contexto 8](../../assets/originals/cf22b04e590bf0bbc44b619790e8768931d2b54d21edc3bc5c945042729fafbe.png)
 
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/9688d4aeb2c8bbbb5b1319afb58f365bb282ebc9141d10a701ac53d78d2a245e.png)
+
+```text
+Julio, [2026.12.18 10:58]
+[ Foto ]
+
+Julio, [2026.12.18 10:59]
+mais 1 pagamento com sucesso.
+
+Elsa, [2026.12.18 10:59]
+sim, é verdade. peço desculpa por gerar confusão
+
+domingos, [2026.12.18 10:59]
+[ Foto ]
+
+domingos, [2026.12.18 10:59]
+obrigado James vick
+
+Jvieira - Assistente, [2026.12.18 10:59]
+Todos os dias úteis há mini-reunião das 11h00 às 11h15 e no final é publicado o código de activação da bicicleta
+
+Ramon sousa, [2026.12.18 10:59]
+[ Arquivo : vft4619424582979336286.jpeg ]
+
+Catarina, [2026.12.18 10:59]
+[ Foto ]
+
+Ramon sousa, [2026.12.18 10:59]
+foi mandado no grupo 35
+
+TIMI, [2026.12.18 11:00]
+Bom dia a todos os parceiros da TIMI
+
+TIMI, [2026.12.18 11:01]
+Acredito que todos já viram no grupo muitos parceiros a partilhar as suas recompensas, as suas histórias de crescimento e a sua experiência de trabalho
+
+TIMI, [2026.12.18 11:02]
+[ Vídeo ]
+
+TIMI, [2026.12.18 11:02]
+Primeiro, parabéns aos parceiros que já atingiram o objetivo com sucesso e receberam a recompensa! Cada resultado não é por acaso: por trás está o esforço, a persistência e a ajuda séria à equipa
+
+TIMI, [2026.12.18 11:03]
+Ao mesmo tempo, os parceiros que já alcançaram resultados não só fazem bem por si próprios, como também partilham a experiência de sucesso e se tornam exemplo para os outros parceiros da equipa
+
+TIMI, [2026.12.18 11:03]
+[ Vídeo ]
+
+TIMI, [2026.12.18 11:03]
+[ Vídeo ]
+
+TIMI, [2026.12.18 11:04]
+Podem trocar mais ideias e aprender mais:
+Como é que ajudam o L1 a conhecer e a apresentar melhor a TIMI?
+Como é que organizam encontros de partilha presenciais para dar a conhecer a TIMI a mais gente?
+E quando surge um problema no processo de divulgação, como é que comunicam e o resolvem?
+
+TIMI, [2026.12.18 11:04]
+Isto são experiências muito práticas e muito valiosas. Não olhamos só para o que os outros alcançaram. Mais importante ainda é aprender como é que eles fizeram, passo a passo. Partilha os métodos que funcionam, para os membros novos darem menos voltas, e para toda a equipa de elite progredir junta
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf22b04e590bf0bbc44b619790e8768931d2b54d21edc3bc5c945042729fafbe.png)
+[Contexto 2](../../assets/originals/bbb7c3d04ceeadafbf6d10f794e191223d3468092b2c4d47892a196091c9704b.png)
+[Contexto 3](../../assets/originals/a399a591ee00d2fe3d84d6d4a479cabec06ad4e9aa2fd7415a433ffb41a6f232.png)
+[Contexto 4](../../assets/originals/cdcd07119aa71969dfdaadb08d034c67c8725ffd105c47b29c2a2f43992590cc.png)
+[Contexto 5](../../assets/originals/53e9d805fcf9dd886404125ff004dd1564b53aa1c90150966c06e5e677eb4547.png)
+[Contexto 6](../../assets/originals/f9fbf1e104a912875bd3926138c90871e5b6e1b0ffdde61569d311f2cbbf0a5d.png)
+[Contexto 7](../../assets/originals/c45588ebf0ae08a3f297f3a18a9f48b9ae1ae0f196095b865bebfe272eb9dfce.png)
+[Contexto 8](../../assets/originals/9688d4aeb2c8bbbb5b1319afb58f365bb282ebc9141d10a701ac53d78d2a245e.png)
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/7e2b283431491cef301bdbb15bdfcfe74d740f7c5c08169820696e65846787e9.png)
+
+```text
+María, [2026.12.18 10:55]
+[ Foto ]
+
+conceição Portugal, [2026.12.18 10:55]
+bom dia
+
+dania maia, [2026.12.18 10:55]
+Alguém já sabe o código
+
+Elsa, [2026.12.18 10:56]
+o codigo deverá ser partilhado em breve
+
+dania maia, [2026.12.18 10:56]
+Obrigado
+
+Ramon sousa, [2026.12.18 10:56]
+Vai ter reunião, depois da reunião vai ser partilhado o código
+
+rosa, [2026.12.18 10:57]
+bom dia
+
+geraldo, [2026.12.18 10:57]
+bom dia a todos chegou o dia da alegria espero que todos tenham está mesma alegria   é o meu primeiro saque viva timi vamos que vamos geraldo beserra de souza 😎👏
+
+Elsa, [2026.12.18 10:57]
+reunião agora? a reunião de hoje é às 21h, hora de Portugal
+
+Francisco, [2026.12.18 10:58]
+Sobre este tipo de questão podes perguntar ao teu gestor porque no grupo 08 muitos colegas são de gestores diferentes por isso o horário da reunião também é diferente
+
+Nuno Ferreira TIMI, [2026.12.18 10:58]
+Força e grande abraço
+
+Julio, [2026.12.18 10:58]
+[ Foto ]
+
+Julio, [2026.12.18 10:59]
+mais 1 pagamento com sucesso.
+
+Elsa, [2026.12.18 10:59]
+sim, é verdade. peço desculpa por gerar confusão
+
+domingos, [2026.12.18 10:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9688d4aeb2c8bbbb5b1319afb58f365bb282ebc9141d10a701ac53d78d2a245e.png)
+[Contexto 2](../../assets/originals/bd2d07fcdada3417c745c29a0e3ef95f0ee283c3fcb59a3a5fac5727d00add23.png)
+[Contexto 3](../../assets/originals/4c726abec89af880d9c6fdd4b69d8e0593bfdbb65c86ec6c3d2d019a381f4bf1.png)
+[Contexto 4](../../assets/originals/292c7626d53243feef4e2977dfc8b70d7db73db97ef0caa35ca19abdc5248b8f.png)
+[Contexto 5](../../assets/originals/b36507aaceff50d90e13eb79f5e16aa8ba698fec9a9784dc9e603b9e2c3a5c1e.png)
+[Contexto 6](../../assets/originals/2d32e44008b0666424b3d1627a827cb63bd42bbbd693dcb6f9d108291a68f9f1.png)
+[Contexto 7](../../assets/originals/3ff74811552f13024966b4feb588af58188fc6fca40d49f94f2d8b7830279e62.png)
+[Contexto 8](../../assets/originals/c175e2d799f7c46fb8a53cc161e363cc9909d342fec96aa8e14f16b4ec9cee5b.png)
+[Contexto 9](../../assets/originals/7e2b283431491cef301bdbb15bdfcfe74d740f7c5c08169820696e65846787e9.png)
+
