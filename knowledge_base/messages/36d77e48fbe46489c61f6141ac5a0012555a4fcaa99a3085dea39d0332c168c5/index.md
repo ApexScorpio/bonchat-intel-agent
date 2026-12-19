@@ -4883,3 +4883,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1e2b504ded82525989ae1df3aa17ca3f9b686e0b22a976ab9d3ca3daed7e39ed.png)
 [Contexto 8](../../assets/originals/27275c379700dbad606b1e606299b24114b2a1b78fee338624405d3bc22a5ed2.png)
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/3d8dd3b26b6d4edb4ffaac3aa83c2f4385f89129b88ea492a8c1fab0bf1c5b75.png)
+
+```text
+Carlos, [2026.12.18 12:50]
+[ Foto ]
+
+Carlos, [2026.12.18 12:50]
+Ajudei dois novos membros da equipa a concluir a compra. 😊👍
+
+costa, [2026.12.18 12:59]
+👏
+
+Carlos, [2026.12.18 13:00]
+[ Foto ]
+
+Carlos, [2026.12.18 13:00]
+Ajudei os novos membros da equipa a concluir a compra do pacote de boas-vindas para novos membros do TIMI MALL.
+
+Carlos, [2026.12.18 13:00]
+[ Foto ]
+
+Carlos, [2026.12.18 13:00]
+Ajudei os novos membros da equipa a concluir a compra do pacote de boas-vindas para novos membros do TIMI MALL.
+
+TIMI, [2026.12.18 13:06]
+[ Vídeo ]
+
+TIMI, [2026.12.18 13:06]
+👏👏 Ao juntar-se à TIMI há apenas dois meses, ele partilhou os seus ganhos por ter participado no desafio de equipa: conseguiu receber um iPhone 18 Pro Max no valor de 2400 euros, bem como uma recompensa de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os seus objetivos e melhorem ativamente as suas capacidades. A próxima pessoa a alcançar uma honra podes ser tu!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27275c379700dbad606b1e606299b24114b2a1b78fee338624405d3bc22a5ed2.png)
+[Contexto 2](../../assets/originals/6c1ce3b3a523d5d74651d566d79223673062e35c9e7d10fdcf3e1c92413eace3.png)
+[Contexto 3](../../assets/originals/96488bed347a5880b52d282bd79ccfb0377b7497608901336f13438a27fb1fa2.png)
+[Contexto 4](../../assets/originals/cc04a0cc17ef5022c71a4d0e14a66359c8223f09d70d61856110cad9b0e28ef2.png)
+[Contexto 5](../../assets/originals/71d2f4ddf3533a1a3fd63025e8e914d00d2b91cbd7473acba6df31338a49bd1d.png)
+[Contexto 6](../../assets/originals/c983a657153ce10f718a1c9b32904580a583c6df0158f2d09d5057c7b9fec628.png)
+[Contexto 7](../../assets/originals/e6b2ae71ecf95ebc1a655e918217e5f7333c554934819d460edbfa776aa55ab2.png)
+[Contexto 8](../../assets/originals/3d8dd3b26b6d4edb4ffaac3aa83c2f4385f89129b88ea492a8c1fab0bf1c5b75.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/ede0a3d5993023452b754c1d3837e3fb73636bd7af62e941936811722e0d7d28.png)
+
+```text
+RBP, [2026.12.18 12:28]
+[ Foto ]
+
+RBP, [2026.12.18 12:28]
+O colete também é um bom investimento ‼️
+
+Ciso, [2026.12.18 12:38]
+boa tarde
+
+Lopes, [2026.12.18 12:46]
+boa tarde
+
+Carlos Brandão, [2026.12.18 12:47]
+[ Foto ]
+
+Amadeu, [2026.12.18 12:49]
+boa tarde
+
+Carlos, [2026.12.18 12:50]
+[ Foto ]
+
+Carlos, [2026.12.18 12:50]
+Ajudei dois novos membros da equipa a concluir a compra. 😊👍
+
+costa, [2026.12.18 12:59]
+👏
+
+Carlos, [2026.12.18 13:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/70d8b0d32bbe8e039e592c324d063ccc6903b3454e371caf75c8ecd9019ff9a7.png)
+[Contexto 2](../../assets/originals/2d62b7b286859515d13a57fbb013014688951a01bea8faad6270edda7ef23a6b.png)
+[Contexto 3](../../assets/originals/2cab1df5ad6bce0b9cc35ef98d1738dcafec55ad9fe8cb7226b8f9718fbb88c2.png)
+[Contexto 4](../../assets/originals/36a320aee559aa52825519084830328528741d508ddf00f3683a622695fea25c.png)
+[Contexto 5](../../assets/originals/3fb7e7e5a7924b6a037e1906a999a90ba71038d12fed4dd4542cd4bc72c72a02.png)
+[Contexto 6](../../assets/originals/e883adf542e406da50d3209c7b18301f295cf18065150acab424b0d6694838ca.png)
+[Contexto 7](../../assets/originals/b3641916808ce0a0f258e91ef8783f890dca89ad46944bbb4ab53216f75aa009.png)
+[Contexto 8](../../assets/originals/6692a22e14d00fa4320434abe9bd1ae6e378380b20ba83cf7ad4f1fd19be1a61.png)
+[Contexto 9](../../assets/originals/ede0a3d5993023452b754c1d3837e3fb73636bd7af62e941936811722e0d7d28.png)
+
