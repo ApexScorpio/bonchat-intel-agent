@@ -8584,3 +8584,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2cda093ba4824382389adda026323423be9c0dd66981d9d4875f810e8be1bc4c.png)
 [Contexto 8](../../assets/originals/ea3deb77b4444bf1c5dd88ced18c2082ce94560031685df817a808828dd7fd6c.png)
 
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/8125e1e70d5c7f3c7b7257728aa228d319db4bdc55338fc44d56953747b8b697.png)
+
+```text
+TIMI, [2026.12.18 15:58]
+[ Vídeo ]
+
+carla, [2026.12.18 15:58]
+[ Foto ]
+
+Custódio, [2026.12.18 15:59]
+[ Foto ]
+
+Manuel 👑, [2026.12.18 15:59]
+boaaa
+
+Fabíola Mourão, [2026.12.18 16:00]
+Excelente
+
+Custódio, [2026.12.18 16:00]
+Olá a todos, sou o Custódio. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Aurea, [2026.12.18 16:00]
+Boa tarde
+
+Braz, [2026.12.18 16:00]
+😊
+
+Heron Fontes, [2026.12.18 16:00]
+👏🏼👏🏼
+
+Carla Ventura, [2026.12.18 16:01]
+Boa tarde TIMIANOS
+
+TIMI, [2026.12.18 16:01]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+TIMI, [2026.12.18 16:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.18 16:01]
+Na noite de 16 de dezembro, na reunião do diretor-geral Jonathan, acredito que muitas pessoas participaram com atenção.
+
+TIMI, [2026.12.18 16:01]
+Não sei se, ao ouvirem o plano de recompensas de fim de ano deste ano, sentiram alguma emoção? Já pensaram que também gostariam de ser um dos homenageados?
+
+Victória Alves ✨, [2026.12.18 16:02]
+sim
+
+Carla Ventura, [2026.12.18 16:02]
+Sim
+
+Ana Clara, [2026.12.18 16:02]
+sim
+
+Leonardo, [2026.12.18 16:02]
+sim
+
+Dreds, [2026.12.18 16:02]
+sim
+
+alexandre, [2026.12.18 16:02]
+Sim
+
+Scila, [2026.12.18 16:02]
+Sim
+
+Pedro Panizzo, [2026.12.18 16:02]
+sim
+
+Susana,_leite, [2026.12.18 16:02]
+sim
+
+Violeta, [2026.12.18 16:02]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/273f6a1c6d3d74d67af534701952579a397c89de788d360d9e245e5bf9212b51.png)
+[Contexto 2](../../assets/originals/fa03e7039e889e0856a493f03259784cd8210401e56d29c4ffbc8e9dd04526cb.png)
+[Contexto 3](../../assets/originals/567559328fd3af1814f7a1391d3ea7d11e1b552560c9f887a693a9b92d56100e.png)
+[Contexto 4](../../assets/originals/44224ad97fccb29e6dd0159b2894a37879738a70e56d53371407501421934a1e.png)
+[Contexto 5](../../assets/originals/8f9296455a442c85a8fcd2c6acb8270166d1333f7c867a53314fb4adb04ffcdb.png)
+[Contexto 6](../../assets/originals/47e6e37996fa96863a349489e00dcd1a33c79dbe5b5922648bd6ca8d3dd9a352.png)
+[Contexto 7](../../assets/originals/93f93d8948859a1b75d5a09db62bfe4ca033abe88ca185be03b29776f10bedaa.png)
+[Contexto 8](../../assets/originals/8125e1e70d5c7f3c7b7257728aa228d319db4bdc55338fc44d56953747b8b697.png)
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/3b6d9d51288a74b24cce38a901aca448a1522ffc677a3dc353cc38e1b27890c2.png)
+
+```text
+Azorianguy, [2026.12.18 15:53]
+[ Foto ]
+
+Azorianguy, [2026.12.18 15:53]
+obrigado Theodore para os 10 usdt jackpot
+
+Laura, [2026.12.18 15:55]
+boa tarde
+
+TIMI--NO.08, [2026.12.18 15:57]
+[ Foto ]
+
+Ana Cunha, [2026.12.18 15:57]
+@ Olá boa tarde James ,  agradeço uma resposta. 
+Obrigada
+
+TIMI--NO.08, [2026.12.18 15:57]
+Junte-se a nós todas as noites às 19h30 para explorarmos juntos mais conteúdos interessantes sobre o TIMI! Na minha sala de transmissão ao vivo, pode aprender técnicas para aumentar os rendimentos e ficar a par de todas as novidades do TIMI.
+
+📌 Horário da transmissão ao vivo: 18 de dezembro de 2026 (sexta-feira), das 19h30 às 20h30
+
+Link da transmissão ao vivo: https://www.youtube.com/live/ZDVQy_rAHI4?is=UCBc2anA-8Rmx4Kg
+
+Link da página inicial: https://www.youtube.com/@timisharinginstrucoes
+
+TIMI, [2026.12.18 15:58]
+[ Vídeo ]
+
+carla, [2026.12.18 15:58]
+[ Foto ]
+
+Custódio, [2026.12.18 15:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8125e1e70d5c7f3c7b7257728aa228d319db4bdc55338fc44d56953747b8b697.png)
+[Contexto 2](../../assets/originals/893159de07bfabab929189bef16aa28b30387d24b3e2348ea38352d1a06f4082.png)
+[Contexto 3](../../assets/originals/0ec941963917bd76bf5c91b4a4ca262f317160ba9040d24c3d291571750738fe.png)
+[Contexto 4](../../assets/originals/dabb810beb400e331e2f43309a915162cbe9b51fa1749fee7addef5538692d03.png)
+[Contexto 5](../../assets/originals/1d0f4828f13ba387ae04e8a9400589afe51076b4ad2c933bb16b509ab22d4f04.png)
+[Contexto 6](../../assets/originals/9ccda03d13151c800f1103d988b7371d146f218fb577f329c8d887d049cee191.png)
+[Contexto 7](../../assets/originals/cabd4fcdc118ee6538938d8235b69d23c03f08fae39211dcf74fb5079b43dc13.png)
+[Contexto 8](../../assets/originals/3b6d9d51288a74b24cce38a901aca448a1522ffc677a3dc353cc38e1b27890c2.png)
+
