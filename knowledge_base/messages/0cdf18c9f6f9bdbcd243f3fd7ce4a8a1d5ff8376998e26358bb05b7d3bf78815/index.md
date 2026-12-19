@@ -7077,3 +7077,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9cd868b7665374427e8f384db467441d21d778ef769dff711dda7d7e70068e43.png)
 [Contexto 8](../../assets/originals/90539e4a5b34a9180a17cb47c9d6f28f0853d07c1f639eef5c001adfb77bad7d.png)
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/027e4f22b8cae920d5a81e2e500d17bdb09e702be30d7d8589828254f6dbc4fd.png)
+
+```text
+Tavares, [2026.12.18 16:14]
+[ Foto ]
+
+Sandra Pereira, [2026.12.18 16:14]
+Quero ajudar o meu gestor Theodore receber esta recompensa de 400000 USDT.
+
+Olga, [2026.12.18 16:14]
+ok
+
+Lisa, [2026.12.18 16:14]
+0,32
+
+irina, [2026.12.18 16:14]
+[ Foto ]
+
+Thailla, [2026.12.18 16:14]
+Ok
+
+Carlos Fonseca, [2026.12.18 16:14]
+ok
+
+Rosélia, [2026.12.18 16:14]
+[ Foto ]
+
+Ester Nunes, [2026.12.18 16:14]
+0.86
+obrigada
+
+steve, [2026.12.18 16:14]
+1.46
+
+Nàdiia Pinto 🦋, [2026.12.18 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c4f9f70f4ee237347fe17710084c3a4812e5f3c7e4cc26bddfa96e2b7b77f69.png)
+[Contexto 2](../../assets/originals/f014a206ce5ee3f915e4b5587d1e461865096913232e7227082ca02ba0b03acf.png)
+[Contexto 3](../../assets/originals/6250674b7edf2a3e3547c5e6c81a73c95f57dc7ec628f51375b72e355f4752c0.png)
+[Contexto 4](../../assets/originals/70b826a5b589ff5abc027d8ec5be6c6df5b9182e0dd5a5e4553f9d151f2dcadd.png)
+[Contexto 5](../../assets/originals/59f8c7b155760ee5c57af911686b33825819f4c349f46c711e57260b93b3535f.png)
+[Contexto 6](../../assets/originals/63ea4d19a6b128d7ca98a779e176412f9cf2ad8dfb513bc0ace9b109d576648f.png)
+[Contexto 7](../../assets/originals/1c9e74778c8453a2f0aa6f6dccd8c8aca94df6bfc3032e35df2509792119ed58.png)
+[Contexto 8](../../assets/originals/027e4f22b8cae920d5a81e2e500d17bdb09e702be30d7d8589828254f6dbc4fd.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/18283d371a9ec498bc249e84b0d30b08f884be2509cb69a15eaca4d6fba9e9f8.png)
+
+```text
+Elena, [2026.12.18 16:14]
+[ Foto ]
+
+Silvia, [2026.12.18 16:14]
+feito
+
+Alessandra, [2026.12.18 16:14]
+Ok
+
+Gabriele, [2026.12.18 16:14]
+[ Foto ]
+
+Cristiane, [2026.12.18 16:14]
+Ok
+
+Scila, [2026.12.18 16:14]
+[ Foto ]
+
+Tavares, [2026.12.18 16:14]
+[ Foto ]
+
+Sandra Pereira, [2026.12.18 16:14]
+Quero ajudar o meu gestor Theodore receber esta recompensa de 400000 USDT.
+
+Olga, [2026.12.18 16:14]
+ok
+
+Lisa, [2026.12.18 16:14]
+0,32
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/761a53010a8ee7b2f31bad7a0cb0dff7070a93e9f215fd350e538fdc10d896c6.png)
+[Contexto 2](../../assets/originals/96fca2ff10c25efca02a1ecde2095e9d80e9cd7d4c8afdadfc57950256233ea3.png)
+[Contexto 3](../../assets/originals/067351d55ee6a5028d4676e5d41022f2f959f28a5dbfac23d58b357fbf0b3826.png)
+[Contexto 4](../../assets/originals/a7464c7c7c15cd5b80163e4c9c657ef3489114798a308e71a8ff120cff3f1313.png)
+[Contexto 5](../../assets/originals/ece0ec866dcb70845cd4742c53caff6e618844fcbfdd923d39368e27d1a3e7cd.png)
+[Contexto 6](../../assets/originals/ef2cbdacfb21241e6221427819ff9080439fbc815de24049b63596fb7421b227.png)
+[Contexto 7](../../assets/originals/573e1c2285c8e08e189055cc2970a9f215e02a04749ffc5dd3dd6f5d270522af.png)
+[Contexto 8](../../assets/originals/18283d371a9ec498bc249e84b0d30b08f884be2509cb69a15eaca4d6fba9e9f8.png)
+
