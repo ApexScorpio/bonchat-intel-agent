@@ -8012,3 +8012,290 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f6bdfa049aa443db403818507fb1a2dbcc77e7f57798ec4b9530ef10ca7ccf9c.png)
 [Contexto 8](../../assets/originals/c8af19ec3532de233f3fba0dba26a5f512fd08a3c9f963553fd23bcb609bb031.png)
 
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/7e45f3251b8c6d28e9a5b77e881eebd9a47a98cc08b49f01af8a2eab570e90f4.png)
+
+```text
+Ester Nunes, [2026.12.18 16:08]
+sim
+
+leandra, [2026.12.18 16:08]
+sim
+
+David, [2026.12.18 16:08]
+sim
+
+Soraia Campos, [2026.12.18 16:08]
+sim
+
+Max, [2026.12.18 16:08]
+Sim
+
+Fabiano, [2026.12.18 16:08]
+compreendo
+
+Ana Cunha, [2026.12.18 16:08]
+claro que sim
+
+Jessica, [2026.12.18 16:08]
+Sim
+
+Heron Fontes, [2026.12.18 16:08]
+Sim
+
+val, [2026.12.18 16:08]
+sim
+
+Selma Paz, [2026.12.18 16:08]
+Certamente
+
+Nini, [2026.12.18 16:08]
+sim
+
+vanessa, [2026.12.18 16:08]
+sim
+
+Neves, [2026.12.18 16:08]
+sim
+
+Iolanda V., [2026.12.18 16:08]
+claro
+
+Andreia B., [2026.12.18 16:08]
+claro 👍
+
+RenanSilva, [2026.12.18 16:08]
+sim
+
+Jean Farias, [2026.12.18 16:08]
+sim
+
+Elsa, [2026.12.18 16:08]
+Sim
+
+ricardo, [2026.12.18 16:08]
+sim
+
+marylene, [2026.12.18 16:08]
+sim
+
+Larissa da Silva, [2026.12.18 16:08]
+sim
+
+Silvio, [2026.12.18 16:08]
+sim...
+
+João silva, [2026.12.18 16:08]
+sim
+
+Pedro Tiago, [2026.12.18 16:08]
+obviamente que sim 😉
+
+Mayeuris, [2026.12.18 16:08]
+quero sim
+
+Ana María, [2026.12.18 16:08]
+sim
+
+Angela Sousa, [2026.12.18 16:08]
+Sim
+
+Juvenil, [2026.12.18 16:08]
+sim
+
+Ruan, [2026.12.18 16:08]
+sim
+
+Ana Mafalda, [2026.12.18 16:08]
+sim
+
+Marcelino, [2026.12.18 16:08]
+sim vamos crescer juntos
+
+Carlos, [2026.12.18 16:08]
+quero ajudar
+
+nunes, [2026.12.18 16:08]
+sim vamos
+
+Tiago Vila Nova, [2026.12.18 16:08]
+com toda certeza
+
+paka, [2026.12.18 16:08]
+certo
+
+Alessandra, [2026.12.18 16:08]
+sim
+
+Scila, [2026.12.18 16:08]
+Sim
+
+sousa Pontes, [2026.12.18 16:08]
+Sim
+
+Lilly, [2026.12.18 16:08]
+Sim
+
+Nadi 88, [2026.12.18 16:08]
+sim
+
+Sousa, [2026.12.18 16:08]
+Sim
+
+Elizabete, [2026.12.18 16:08]
+sim
+
+vanessa, [2026.12.18 16:08]
+sim
+
+Marta, [2026.12.18 16:08]
+sim é importante
+
+Sandra de Sá Pereira, [2026.12.18 16:08]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2511dbfcff0d49289349058180c3a332e049f77cdd2218d8f01f98c7f784870d.png)
+[Contexto 2](../../assets/originals/4666679637467250de026cd254739594046c24ceede58b53ec703c09bcb72dbb.png)
+[Contexto 3](../../assets/originals/8656180bead181f5460d0cb1b9a11f03e889743b1f351787010218abd498add9.png)
+[Contexto 4](../../assets/originals/cd02011779a06d0aff2d5cefb2b143f53943b29eef7358a87f5c9ffb14b3cb0d.png)
+[Contexto 5](../../assets/originals/72589c0d06397b378a059c8d98fadf608e31b1403f457fbb51f4dad556e11381.png)
+[Contexto 6](../../assets/originals/8a480b80caee4797ef00e8aa507d37550caf93c984e639a5d1ddd3080d626146.png)
+[Contexto 7](../../assets/originals/19b93fa895ebb5d08763f037852668bfef3a8687e8377366a9e1e1fc0808969f.png)
+[Contexto 8](../../assets/originals/7e45f3251b8c6d28e9a5b77e881eebd9a47a98cc08b49f01af8a2eab570e90f4.png)
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/4224ea7f7295c933a3cfbe306089958b3acac89265be4b489a230265842699a7.png)
+
+```text
+TIMI, [2026.12.18 16:04]
+Mas pensem bem: dos agentes excelentes de hoje, qual deles não começou como parceiro comum?
+
+TIMI, [2026.12.18 16:05]
+Eles também foram aprendendo passo a passo e acumulando aos poucos, e só assim chegaram aos resultados de hoje.
+
+TIMI, [2026.12.18 16:05]
+Agora faltam apenas cerca de 12 dias para a reunião de fim de ano.
+
+TIMI, [2026.12.18 16:05]
+Gostaria de perguntar a todos: se vos dessem 12 dias, que tipo de progresso gostariam de alcançar?
+
+TIMI, [2026.12.18 16:06]
+Não se apressem a dizer que não conseguem; se ainda nem sequer tentaram verdadeiramente, como é que sabem qual é a dimensão da vossa capacidade?
+
+TIMI, [2026.12.18 16:06]
+Mesmo que seja apenas um pequeno progresso por dia, resolver um problema ou ajudar um parceiro a crescer, estes 12 dias tornar-se-ão também muito significativos.
+
+TIMI, [2026.12.18 16:06]
+Depois de terminar a interação de hoje, espero que todos contactem proativamente o vosso gestor, conversem seriamente sobre os objetivos de desenvolvimento para os próximos 12 dias e definam para vocês próprios um plano de desafio realista e exequível.
+
+TIMI, [2026.12.18 16:07]
+Independentemente de ter agora 1 membro na equipa ou 100 membros na equipa, todos podem esforçar-se por superar-se a si próprios com base na situação atual.
+
+TIMI, [2026.12.18 16:07]
+Todos têm de compreender: quando ajudam o vosso gestor a conquistar quota de mercado, o vosso gestor tem a oportunidade de receber a recompensa de 400000 USDT do diretor-geral Jonathan; então, será que o vosso gestor vos ajudará a ganhar recompensas?
+
+TIMI, [2026.12.18 16:07]
+Acredito que todos os parceiros compreendem esta lógica.
+
+TIMI, [2026.12.18 16:07]
+Esperamos também que todos os parceiros possam obter o reconhecimento do gestor e ser recomendados por ele ao diretor-geral Jonathan.
+
+TIMI, [2026.12.18 16:07]
+Agora, pedimos a todos os parceiros que expressem numa só frase: querem ajudar o vosso gestor a receber esta recompensa de 400000 USDT.
+
+irina, [2026.12.18 16:08]
+Im
+
+Daniel Pinto, [2026.12.18 16:08]
+Sim
+
+Candida Cabral, [2026.12.18 16:08]
+sim
+
+Djamila, [2026.12.18 16:08]
+sim
+
+Carla Ventura, [2026.12.18 16:08]
+Sim
+
+irina, [2026.12.18 16:08]
+Sim
+
+Tiago Mariano, [2026.12.18 16:08]
+sim
+
+José Gonçalves, [2026.12.18 16:08]
+sim
+
+Fabíola Mourão, [2026.12.18 16:08]
+Sim
+
+Ana Clara, [2026.12.18 16:08]
+sim
+
+Nayane, [2026.12.18 16:08]
+Sim
+
+Amadeu, [2026.12.18 16:08]
+sim, desejo muito
+
+OtaciliaSilva, [2026.12.18 16:08]
+Muito
+
+Braz, [2026.12.18 16:08]
+sim
+
+Jesus, [2026.12.18 16:08]
+sim
+
+Dayanne H Silva, [2026.12.18 16:08]
+Sim
+
+Ester Nunes, [2026.12.18 16:08]
+sim
+
+leandra, [2026.12.18 16:08]
+sim
+
+David, [2026.12.18 16:08]
+sim
+
+Soraia Campos, [2026.12.18 16:08]
+sim
+
+Max, [2026.12.18 16:08]
+Sim
+
+Fabiano, [2026.12.18 16:08]
+compreendo
+
+Ana Cunha, [2026.12.18 16:08]
+claro que sim
+
+Jessica, [2026.12.18 16:08]
+Sim
+
+Heron Fontes, [2026.12.18 16:08]
+Sim
+
+val, [2026.12.18 16:08]
+sim
+
+Selma Paz, [2026.12.18 16:08]
+Certamente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e45f3251b8c6d28e9a5b77e881eebd9a47a98cc08b49f01af8a2eab570e90f4.png)
+[Contexto 2](../../assets/originals/3ab0860966db37a96f79802415fceed363ca2fb9fa1bbff34a09088e7fe147e4.png)
+[Contexto 3](../../assets/originals/9674f5d69b4566f4487b8888a2f990548268f646cf0a8e27ff9bfd6b27322888.png)
+[Contexto 4](../../assets/originals/b59634b33c9c62b3e7d902c4a100b6f91b679c7dc694b287b22d785c9c8b5d38.png)
+[Contexto 5](../../assets/originals/a0a31421a976ac8c7df0c725340d8a0f4a76032536ce011d7f38c9f3ea21212f.png)
+[Contexto 6](../../assets/originals/661db70abeb0f6c8f000a1f53cedf493dd0fbdd1956a5d56442d3e2037cf00c4.png)
+[Contexto 7](../../assets/originals/61a66f5e6e924a3df2676286d00d6e13dd7e1c2d9db3f6113ea87f84be8ddedb.png)
+[Contexto 8](../../assets/originals/4224ea7f7295c933a3cfbe306089958b3acac89265be4b489a230265842699a7.png)
+
