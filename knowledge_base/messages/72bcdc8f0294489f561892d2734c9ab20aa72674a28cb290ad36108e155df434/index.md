@@ -3243,3 +3243,86 @@ Almeida, [2026.12.18 20:15]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/ebb4a473807b8ff1eb1214ea9f3619444be3f8f500ecb74f2c015d6b1010d03f.png)
 
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/ac7f385c0c17861ebd1625a4ecd04c8487b3b8fbc212abfc569ddfc0af31c90f.png)
+
+```text
+Conceição, [2026.12.18 20:13]
+[ Foto ]
+
+jak, [2026.12.18 20:13]
+[ Foto ]
+
+Luis, [2026.12.18 20:14]
+boa noite
+
+Ana Petrucci, [2026.12.18 20:14]
+[ Foto ]
+
+Severina, [2026.12.18 20:15]
+[ Foto ]
+
+Eduardo, [2026.12.18 20:15]
+https://www.youtube.com/live/ZDVQy_rAHI4?is=PZerH1YRqfBLPnS3
+
+castanheira, [2026.12.18 20:15]
+[ Foto ]
+
+Almeida, [2026.12.18 20:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ebb4a473807b8ff1eb1214ea9f3619444be3f8f500ecb74f2c015d6b1010d03f.png)
+[Contexto 2](../../assets/originals/d15c23171f0e53a8c59753ab0c4321e360429d54ee07486208be761f1b379bc7.png)
+[Contexto 3](../../assets/originals/8fdc186884c9da50394847faa78d13a1e187eb06af93e53fdb90591c5764dc5e.png)
+[Contexto 4](../../assets/originals/7903d5db8f6f199b1e8eb15ac9dbadb3a3fabec36183a7f848f1e23624360ec4.png)
+[Contexto 5](../../assets/originals/5efde50f6cdd46076f6837eaf165ebe01a87527581e8825fcba09db30b7b4a48.png)
+[Contexto 6](../../assets/originals/a19b83290e669c2b46d1b6fe7b776cbaa0f490e323bec52f56e3c9a5f32fad6c.png)
+[Contexto 7](../../assets/originals/17160c9f4d0abb2fef10ed48d9be9f52e453448ba555769930995aea14c553a9.png)
+[Contexto 8](../../assets/originals/ac7f385c0c17861ebd1625a4ecd04c8487b3b8fbc212abfc569ddfc0af31c90f.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/d76b9d118d89238cee4fea9fabeff8b2185a6080c6936dd57a2be32c9518d799.png)
+
+```text
+Pedro, [2026.12.18 20:13]
+[ Foto ]
+
+Helena, [2026.12.18 20:13]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.18 20:13]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.18 20:13]
+[ Foto ]
+
+Zaqueu Lucio, [2026.12.18 20:13]
+[ Foto ]
+
+Conceição, [2026.12.18 20:13]
+[ Foto ]
+
+jak, [2026.12.18 20:13]
+[ Foto ]
+
+Luis, [2026.12.18 20:14]
+boa noite
+
+Ana Petrucci, [2026.12.18 20:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac7f385c0c17861ebd1625a4ecd04c8487b3b8fbc212abfc569ddfc0af31c90f.png)
+[Contexto 2](../../assets/originals/68d85a93c732a15b201833320493ffdf9055946114a449528cc4d322b83de80c.png)
+[Contexto 3](../../assets/originals/2a75dd039779f955e02981848225f6f397313b71c86097297db9f80b8bbdaa68.png)
+[Contexto 4](../../assets/originals/3079e9afb2fa5173536b36345166eb21fa77132810fe7adbbfb551e8adff1992.png)
+[Contexto 5](../../assets/originals/89a7757152705584815edec68733e070e08fa77e2c78d7553b6371a53fdafb02.png)
+[Contexto 6](../../assets/originals/4a41fd5e9246f412abff14b7a35fad5d60377a28783dfd9b24d2a3dc25f45ff5.png)
+[Contexto 7](../../assets/originals/f244a0acbf3295c56810fcb3f4bf54761c6763f45ce65a2ecc0a58f5b8c784de.png)
+[Contexto 8](../../assets/originals/d76b9d118d89238cee4fea9fabeff8b2185a6080c6936dd57a2be32c9518d799.png)
+
