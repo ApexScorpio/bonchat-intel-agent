@@ -4124,3 +4124,123 @@ TIMI, [2026.12.18 17:53]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/83217e8c9c8aeb44e6275ac371ea288c3f1de1d2ba31b4b94a68de2b8876ae29.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/b9f33d0a11aaa49938436668ae40a9ae984ad8d282bb59bf7cae4d0bd510cd49.png)
+
+```text
+Sílvia Diogo, [2026.12.18 17:08]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.18 17:08]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.18 17:08]
+Loja de roupa NO.1210
+
+Nome: jeffin barbearia - Timi NO.1210
+
+Endereço Google: https://maps.app.goo.gl/7gUeJYWskxHadSGYA?g_st=aw
+
+Região: Brasil
+
+Belmira, [2026.12.18 17:09]
+[ Foto ]
+
+TIMI, [2026.12.18 17:14]
+[ Vídeo ]
+
+TIMI, [2026.12.18 17:14]
+[ Vídeo ]
+
+TIMI, [2026.12.18 17:21]
+[ Vídeo ]
+
+SiriusBar, [2026.12.18 17:28]
+[ Foto ]
+
+SiriusBar, [2026.12.18 17:28]
+Vamos aproveitar
+
+TIMI, [2026.12.18 17:53]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83217e8c9c8aeb44e6275ac371ea288c3f1de1d2ba31b4b94a68de2b8876ae29.png)
+[Contexto 2](../../assets/originals/fa5e5441d05d91def21d5b3d52a7b31c8000668b4412f22632daaf4c9a59dc40.png)
+[Contexto 3](../../assets/originals/23077da2e21d99f7823cae9a91c193fb7a0b574758ed56578c0a78f555382efd.png)
+[Contexto 4](../../assets/originals/f8537f82b2538f80c313f6b951f0d3d9fe7590e7c63e390b2662a2311dfc1fc9.png)
+[Contexto 5](../../assets/originals/8eddf3fc04dba6c34587f387ffe52f660c64ebea8cd5fabce227df456138d51f.png)
+[Contexto 6](../../assets/originals/2d6b051f34e54b58848b4f5a75ae2117c70a661bce41a353cfd9a490eec99936.png)
+[Contexto 7](../../assets/originals/3e18787df22681692ff416fdc8c0937172d96b2bd6b8711da2564d1f27d7ac00.png)
+[Contexto 8](../../assets/originals/b9f33d0a11aaa49938436668ae40a9ae984ad8d282bb59bf7cae4d0bd510cd49.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/c51928fbf539fbc9afeed6e875caf0565e8a146ca435928a24a301c7e097df7e.png)
+
+```text
+António, [2026.12.18 17:00]
+Sou o António e hoje consegui recrutar com sucesso 1 novo membro para a equipa,
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+António, [2026.12.18 17:00]
+[ Foto ]
+
+Inácio, [2026.12.18 17:03]
+[ Foto ]
+
+Inácio, [2026.12.18 17:03]
+Recebi a comissão de convite e a comissão extra de 50%, e o meu amigo também recebe 5 dias de rendimentos do dispositivo T5. O meu amigo também já se tornou parceiro oficial TIMI.
+
+Inácio, [2026.12.18 17:05]
+[ Foto ]
+
+Inácio, [2026.12.18 17:07]
+Olá a todos, sou o Inácio. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sílvia Diogo, [2026.12.18 17:08]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.18 17:08]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.18 17:08]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.18 17:08]
+Loja de roupa NO.1210
+
+Nome: jeffin barbearia - Timi NO.1210
+
+Endereço Google: https://maps.app.goo.gl/7gUeJYWskxHadSGYA?g_st=aw
+
+Região: Brasil
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b9f33d0a11aaa49938436668ae40a9ae984ad8d282bb59bf7cae4d0bd510cd49.png)
+[Contexto 2](../../assets/originals/c85427835a6f578de5eb990c253b9b0eabe279e70017a01e4a4d41dc1a868afa.png)
+[Contexto 3](../../assets/originals/04b372c2279790c117686d235f6bffea6db3c13a74194478fd7b88a1f41581c1.png)
+[Contexto 4](../../assets/originals/dcb4f97b062869362d573f91049a251ddd6d91e86ec12b2529bfb36f22e71036.png)
+[Contexto 5](../../assets/originals/7c2022be5c3cc1d4983f8f48d9d1c656a8c5b5ebeeff1009b32d1f2dd50f4f86.png)
+[Contexto 6](../../assets/originals/c3befe60727bd5bd3168f277428b1bf22a301e0f65b266154eb8b8ee1584348f.png)
+[Contexto 7](../../assets/originals/c3afc7a1c11217072135978fec5b1a9f1c4a90737ce768844b9693899e02248b.png)
+[Contexto 8](../../assets/originals/c51928fbf539fbc9afeed6e875caf0565e8a146ca435928a24a301c7e097df7e.png)
+
