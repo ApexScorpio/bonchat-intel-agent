@@ -10642,3 +10642,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4146f34ca10b1841fdb7e2cc9d170054edc61a85e7d64aed28ef58eb3a4323d2.png)
 [Contexto 8](../../assets/originals/256a4f18b04c0437f83cbccff6f6660b1813e32c4fabe3f8bd5814a990bfc8f8.png)
 
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/12e0f7b50bb9624a7018299875a75cfb88d125982c9eb8916faa7aa63e5c2899.png)
+
+```text
+Tiago Vila Nova, [2026.12.18 13:13]
+[ Foto ]
+
+Emanoelle, [2026.12.18 13:13]
+[ Foto ]
+
+Kamila, [2026.12.18 13:13]
+Bom dia
+
+OtaciliaSilva, [2026.12.18 13:13]
+[ Foto ]
+
+Nayane, [2026.12.18 13:13]
+Ainda não levantei 
+Vou realizar um hoje
+
+Érika, [2026.12.18 13:13]
+[ Foto ]
+
+vanessa, [2026.12.18 13:13]
+eu ainda ñ fiz meu levantamento
+
+Nayane, [2026.12.18 13:13]
+O primeiro será hoje
+
+TIMI, [2026.12.18 13:13]
+Número da sorte de hoje:  347667
+
+Número da sorte especial de hoje: xx.67=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d209643d6ee8fa4c475aa6a6c5f0cd6613b87cdb792eb45d31c93fab4db3e7fe.png)
+[Contexto 2](../../assets/originals/82edf4e45eeab8c274d4e4a58659f6d8c71c1d5c4aaeccb7c2beaf51685048ea.png)
+[Contexto 3](../../assets/originals/8b11f7eebc3733ef70569a0664fd8303ee06f419b75657d2885a68bf71184dfb.png)
+[Contexto 4](../../assets/originals/224abea550eb9055127331fb21d101b0fc2bdf13c2af3c107cfd8e76d16a8591.png)
+[Contexto 5](../../assets/originals/0a2327f391082635b20e8d1ba55d9e1682e2c8b39b4279678feb9e8c90490f83.png)
+[Contexto 6](../../assets/originals/cb8dbd8b6143b0b4d7d0abca7871b7c744f09750edb9c009ba3b4a813adbec5e.png)
+[Contexto 7](../../assets/originals/bbf5dca97c0811642e92fa4453b293d073c5ff391020800f681f9f885d33f966.png)
+[Contexto 8](../../assets/originals/12e0f7b50bb9624a7018299875a75cfb88d125982c9eb8916faa7aa63e5c2899.png)
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/a7c1f520642c15b3aabfacbf0f28e36b2c12186f894ff0e29032a230843f228c.png)
+
+```text
+Dinis, [2026.12.18 13:13]
+[ Foto ]
+
+Jamily Nascimento, [2026.12.18 13:13]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.18 13:13]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.18 13:13]
+Recebo á noite
+
+Tiago Vila Nova, [2026.12.18 13:13]
+[ Foto ]
+
+Emanoelle, [2026.12.18 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c2ebe52daf669c0949457f809dc66b0fcf4a83534f2fd24eafdb412cb8ef1c7f.png)
+[Contexto 2](../../assets/originals/3e2ee1923d68236e17939d6aa47b23b2e78d7b95b55a670642d42050037f9c65.png)
+[Contexto 3](../../assets/originals/3526bd3fd9a295b976778fe86be417e096cfc7d392a5f6dd013168ab843efcda.png)
+[Contexto 4](../../assets/originals/2476309e1fd594df223f0c485fd4aae542a2af1e92b7a4b6321727a4b462c679.png)
+[Contexto 5](../../assets/originals/d6e009b8e30821602f44c92b8d0b12d46c8e1e26e78425d22d24988a1e93d245.png)
+[Contexto 6](../../assets/originals/abb052ee58043e62c075860acbe4d8be9cfc6c910c693a8a8ab48700e08ccb44.png)
+[Contexto 7](../../assets/originals/da60a733ec80d6227a3e6fbf2a25b3be2fce9f8b309544ba6346087e04ae0eca.png)
+[Contexto 8](../../assets/originals/493dfc2d0dcb1d4eb83caaf9235a85e63ae1c606ca9db8528aa5e141e841b765.png)
+[Contexto 9](../../assets/originals/a7c1f520642c15b3aabfacbf0f28e36b2c12186f894ff0e29032a230843f228c.png)
+
