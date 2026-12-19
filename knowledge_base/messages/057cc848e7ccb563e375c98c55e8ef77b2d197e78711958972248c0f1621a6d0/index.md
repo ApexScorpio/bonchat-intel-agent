@@ -181,3 +181,76 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6273c735588ee17da9d7c398db9c08a33132b7132d216902785f17f16498d48a.png)
 [Contexto 8](../../assets/originals/21943c29edf77ad9b6723e8bb59c3cd403eadb3b266a89dd2305abc3f2622fe5.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/4fe016b7d0b1e636f4efccab786ba492fdcf9fbdf94056d8b41cd221f98bb5aa.png)
+
+```text
+Juliana, [2026.12.17 19:55]
+mais um saque recebido com sucesso!!
+
+Osvaldo Neto, [2026.12.17 23:28]
+Hoje a formação foi online com a equipe do Brasil.
+
+Osvaldo Neto, [2026.12.17 23:28]
+[ Foto ]
+
+Theodore, [2026.12.18 01:12]
+[ Foto ]
+
+Theodore, [2026.12.18 01:12]
+🎉 Boa notícia! O pacote de boas-vindas para novos membros da TIMI MALL está aberto outra vez!
+Parceiros normais depositam 100 dólares, ciclo de 3 dias, recebem 125,55 dólares;
+Agentes depositam 100 dólares, ciclo de 3 dias, recebem 145,55 dólares.
+Peço a todos os agentes que informem ativamente os membros da equipa, ajudem os parceiros que ainda não participaram a conhecer as regras da atividade e o processo de compra, e façam um bom acompanhamento e apoio à equipa.
+O final do ano é uma fase importante para lutar por recompensas. Espero que todos ajam com proatividade e trabalhem juntos, para crescer com a equipa e ao mesmo tempo lutar por recompensas de fim de ano mais altas! 💪
+
+Bica, [2026.12.18 10:06]
+👍
+
+Inês Duarte, [2026.12.18 10:23]
+🎊💪🏻💪🏻
+
+Nuno Ferreira TIMI, [2026.12.18 10:23]
+[ Foto ]
+
+Theodore, [2026.12.18 12:13]
+Os membros que já tenham comprado o Pacote de Boas-Vindas na MALL não podem voltar a comprá-lo. Senhores, têm de transmitir esta informação aos novos membros.
+
+RBP, [2026.12.18 12:27]
+O colete também é um bom investimento ‼️
+
+Mathew, [2026.12.18 12:28]
+Vou investir agora
+
+RBP, [2026.12.18 12:28]
+[ Foto ]
+
+Mathew, [2026.12.18 13:15]
+Ja está
+
+Esteves, [2026.12.18 14:58]
+boas, estou esperar pelas 19h
+
+Eduardo Viegas, [2026.12.18 15:13]
+Eu sou Eduardo Viegas, e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 120
+Objetivo do desafio: alcançar as 360 pessoas em 1 mês 
+Tempo do desafio: 1 mês 
+Recompensa do desafio: carro de 27 mil€
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21943c29edf77ad9b6723e8bb59c3cd403eadb3b266a89dd2305abc3f2622fe5.png)
+[Contexto 2](../../assets/originals/990b07588f0df42889aba2ed5ca894c3f1bf40cfde2a3c76f47192b5e7e018bc.png)
+[Contexto 3](../../assets/originals/0a0d9bfb99f56cd16b15ddeb23944a2e63f41123bd8ed4103cbd45d5d027382f.png)
+[Contexto 4](../../assets/originals/824accd20f6ec7a4972415bf7c8b994ce24d5fb18820132f0f4cdea5a3b8720d.png)
+[Contexto 5](../../assets/originals/fb6469f97b5817ca4f446a75d1f77a4848c57fbbc347c18b09285029286a9cf6.png)
+[Contexto 6](../../assets/originals/f5e21031a3846480cb379019e91f0a52d519e1f3941683d7151d4902be1f3b6c.png)
+[Contexto 7](../../assets/originals/a88031901b55160c47bf7518ae333b2d0de4bafd39eb63e87cf219719e7d621a.png)
+[Contexto 8](../../assets/originals/4fe016b7d0b1e636f4efccab786ba492fdcf9fbdf94056d8b41cd221f98bb5aa.png)
+
