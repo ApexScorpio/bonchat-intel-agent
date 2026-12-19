@@ -3703,3 +3703,221 @@ presentee
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/5d371213f18e15564c495df3ff37188660e406f00e183a0d3405180f11b2be9e.png)
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/3d5237930f82d1a1fe4d793f3e0bb477f08448bbbcc8b94ebf6f637417e5c80b.png)
+
+```text
+Jessica, [2026.12.18 20:05]
+[ Foto ]
+
+isael, [2026.12.18 20:05]
+Olá presente
+
+Brys177, [2026.12.18 20:05]
+Presente
+
+Dida, [2026.12.18 20:05]
+Presente
+
+CordeiroElizeu, [2026.12.18 20:05]
+presidente
+
+Josi, [2026.12.18 20:05]
+presente
+
+Hingridy, [2026.12.18 20:05]
+presente
+
+Joana Assistente, [2026.12.18 20:06]
+[ Foto ]
+
+wesley, [2026.12.18 20:06]
+presente
+
+santos, [2026.12.18 20:06]
+presente
+
+MayaCesar, [2026.12.18 20:06]
+[ Foto ]
+
+MayaCesar, [2026.12.18 20:06]
+alexey e o melhor
+
+Pedro, [2026.12.18 20:06]
+Presente
+
+Ester, [2026.12.18 20:06]
+presente
+
+Sousa, [2026.12.18 20:06]
+presente
+
+cris, [2026.12.18 20:06]
+boa noite
+
+constancia, [2026.12.18 20:06]
+presente
+
+miguel, [2026.12.18 20:06]
+Presente
+
+Juyce, [2026.12.18 20:06]
+alexey o melhor de 2026
+
+Aldo1x2, [2026.12.18 20:07]
+presente
+
+Edgar, [2026.12.18 20:07]
+presente
+
+joao teixeira, [2026.12.18 20:07]
+Presente
+
+edmar, [2026.12.18 20:07]
+presente
+
+Dinis, [2026.12.18 20:07]
+presente
+
+Iolanda Gomes, [2026.12.18 20:07]
+presente
+
+Perpétua, [2026.12.18 20:07]
+[ Foto ]
+
+Gloria, [2026.12.18 20:07]
+presentee
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d371213f18e15564c495df3ff37188660e406f00e183a0d3405180f11b2be9e.png)
+[Contexto 2](../../assets/originals/eb5cf64575f091b821ee0c35d408fb3dddbed68088a4a2d9d1be1064cc8983e2.png)
+[Contexto 3](../../assets/originals/8a0e984ad3218a6c0d80e47cc48a8a5edb1fb909c5ece03b9a41cb4ef55a8ca7.png)
+[Contexto 4](../../assets/originals/0bc9c7e566bae83056a22dcdac6b8ca42b320e935f1f06e56e04d380eb427e66.png)
+[Contexto 5](../../assets/originals/410c6834cd0013730658962faa2e50a1db73d060727f3149b476a782e98e6c3a.png)
+[Contexto 6](../../assets/originals/c8da7d6352bfb99919b3db9fda2cf150615aa30c0e42354a0534784557b14d11.png)
+[Contexto 7](../../assets/originals/4fb89eeb163195f8e565279b77ac9b50e38119149b05eccc0c74d55a5766e665.png)
+[Contexto 8](../../assets/originals/3d5237930f82d1a1fe4d793f3e0bb477f08448bbbcc8b94ebf6f637417e5c80b.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/04d73bb469b3079468c40c013557e8fde34739df73bd984f219a4fcd626c1b6c.png)
+
+```text
+sofia, [2026.12.18 20:03]
+[ Foto ]
+
+josé, [2026.12.18 20:03]
+Boa noite
+
+isabelle, [2026.12.18 20:03]
+presente oui
+
+Sacramento, [2026.12.18 20:03]
+presente
+
+isabelle, [2026.12.18 20:03]
+bonsoir
+
+Guilherme, [2026.12.18 20:03]
+Gestor Alexey
+
+Guilherme, [2026.12.18 20:03]
+Melhor
+
+isael, [2026.12.18 20:03]
+presente
+
+Joyce, [2026.12.18 20:03]
+Gestor Alexey.
+
+margarida, [2026.12.18 20:04]
+Presente
+
+Lourdes Br, [2026.12.18 20:04]
+boA NOITE
+
+Joelma, [2026.12.18 20:04]
+Gestor Alexey melhor
+
+Diana, [2026.12.18 20:04]
+boa noite
+
+Silva, [2026.12.18 20:04]
+Presente
+
+Manela, [2026.12.18 20:04]
+Boa noite
+
+Carlos Nazaré, [2026.12.18 20:04]
+boa noite
+
+paulo, [2026.12.18 20:04]
+Boa noite
+
+Rick, [2026.12.18 20:04]
+boa noite
+
+Licita, [2026.12.18 20:04]
+Present
+
+Paulo Gabriel, [2026.12.18 20:04]
+Boa noite
+
+lucas henrique, [2026.12.18 20:04]
+Vamos time
+
+Borges, [2026.12.18 20:04]
+presente
+
+pedro sousa, [2026.12.18 20:04]
+Boa noite
+
+Selma Paz, [2026.12.18 20:04]
+Alexey o melhor🤝
+
+Sonia, [2026.12.18 20:05]
+presente
+
+GILBERT RÉGIS, [2026.12.18 20:05]
+présent
+
+conceição Portugal, [2026.12.18 20:05]
+Gestor alexey e o melhor
+
+Rick, [2026.12.18 20:05]
+[ Foto ]
+
+Rick, [2026.12.18 20:05]
+presente
+
+Jessica, [2026.12.18 20:05]
+[ Foto ]
+
+isael, [2026.12.18 20:05]
+Olá presente
+
+Brys177, [2026.12.18 20:05]
+Presente
+
+Dida, [2026.12.18 20:05]
+Presente
+
+CordeiroElizeu, [2026.12.18 20:05]
+presidente
+
+Josi, [2026.12.18 20:05]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1795ecb6feb9eb3ef3dc32ed178b5c889ea96ca8e889bd2d04ce70673e8affb4.png)
+[Contexto 2](../../assets/originals/3f4e8693864d8825c563f682e8f874c1710e3f8a96f5cb0e201324c73ceb897a.png)
+[Contexto 3](../../assets/originals/c320b538e2784d03f74ac0bbfcd2ef9e84232c1167dd7d53800350c9b85f9293.png)
+[Contexto 4](../../assets/originals/547996adff027f7ae42e05a1531b9b3dc47404a85e423080bddda6243bade2db.png)
+[Contexto 5](../../assets/originals/3ed2f2bbe30e42894b61182b996ec62a01fe0768a4ff1b564e62a8ae92b92233.png)
+[Contexto 6](../../assets/originals/0a231c9b899068f355a7e58789e3a79916af2683706857229f1fe3432dff1489.png)
+[Contexto 7](../../assets/originals/7f6dcff7d0c3426b3cff86fcd53d5946001048a4f094710b9f8ac9ac1f2b70bd.png)
+[Contexto 8](../../assets/originals/04d73bb469b3079468c40c013557e8fde34739df73bd984f219a4fcd626c1b6c.png)
+
