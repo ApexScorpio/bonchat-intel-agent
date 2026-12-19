@@ -207,3 +207,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/71617b01f934eed693c89faa936d6fb10d7f867531b304ee0c63c8a7ee92c0a3.png)
 [Contexto 8](../../assets/originals/53b1162e6625f5579ae3f36a2e54873fec2f326130171b0b1f55b4a65fae0f20.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/7176a92cfd37f43331638d9de1538270bc03eea8fb1cbaee2dcad77b369d148f.png)
+
+```text
+Rui, [2026.12.18 21:07]
+Olá a todos! Sou a Rui.
+
+Hoje, consegui ajudar o meu colega de equipa Joelma a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+maria quintinhas, [2026.12.18 21:09]
+.
+
+Inês, [2026.12.18 21:20]
+finalmente virei a gente
+
+Felipe TIMI 🇧🇷, [2026.12.18 21:20]
+Seja bem vinda, sogra!
+
+Markinho, [2026.12.18 21:21]
+Parabéns 👏🏾👏🏾
+
+Fernando, [2026.12.18 21:39]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.18 21:39]
+[ Foto ]
+
+Fernando, [2026.12.18 21:40]
+💪💪💪💪💪💪💪💪💪💪
+
+Lazara Duarte, [2026.12.18 21:42]
+[ Foto ]
+
+Junior Almeida, [2026.12.18 21:48]
+[ Foto ]
+
+Arlete, [2026.12.18 21:49]
+Parabéns 👏👏👏👏👏
+
+Arlete, [2026.12.18 21:49]
+Parabéns 👏👏👏👏 e muito sucesso na empresa Timi.
+
+Maria Santos, [2026.12.18 21:50]
+Olá a todos! Sou a Maria.
+
+Hoje, consegui ajudar o meu colega de equipa Perseverança a alcançar a promoção a SS Elite!
+
+💰 Também recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Yolanda, [2026.12.18 22:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/309ecc24028cfd54e95a33ac6cc36c03906b3c96d580a39f2a1504f6a024e670.png)
+[Contexto 2](../../assets/originals/d6ea45a7fcf81f23bf7f76635f53024441aa06326b411b0b66a626f4d3ee5549.png)
+[Contexto 3](../../assets/originals/09fb6192e3ac1eda8c1d1b887423aef44616133abd1cb7663f903581be0aab73.png)
+[Contexto 4](../../assets/originals/f34a4ae311637e6d067c53e215ce9812302623ce748bdafde6d9df7b9dcaa395.png)
+[Contexto 5](../../assets/originals/0794eccfbce3b3a7d434651a0bc95a2ed55164e657be59706b87abbf32d81708.png)
+[Contexto 6](../../assets/originals/ae04e570f8c33a91d82b08f8dfd3780337b00c6bb62f23b04c28c4d509cd6051.png)
+[Contexto 7](../../assets/originals/cfac567adad27fb58cb4b432153332cc311bd7a8f91cda1d9ed6ae9360b60a8c.png)
+[Contexto 8](../../assets/originals/7176a92cfd37f43331638d9de1538270bc03eea8fb1cbaee2dcad77b369d148f.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/a10caaaed57aee6b3af332f87ca6d95ef0fb74d248a22c0d3d55fb0a88a46096.png)
+
+```text
+Almeida, [2026.12.18 20:12]
+[ Foto ]
+
+Cleitin, [2026.12.18 20:21]
+[ Foto ]
+
+Cleitin, [2026.12.18 20:21]
+mais um levantamento concluido, obrigado theodore
+
+Neto, [2026.12.18 20:31]
+boa noite
+
+Yama, [2026.12.18 20:32]
+Boa noite
+
+Manuel, [2026.12.18 20:33]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.18 20:35]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.18 20:35]
+mais um levantamento realizado, obrigado thedore
+
+luis dias, [2026.12.18 20:35]
+boa noite
+
+Yolanda, [2026.12.18 20:36]
+a live do Davidson me tirou várias dúvidas me esclareceu algo sobre a Timi na qual eu tinha dúvidas... ele trata todos pelo nome  e diz sempre que ninguém faz perguntas estupidas todas as perguntas são esclarecedoras e uma live que estou sempre e estarei enquanto fizer parte da Timi 💪
+aconselho todos novos parceiros a verem a live
+
+Alexandre Souza - Brasil, [2026.12.18 20:38]
+poderia me passar o link da live?
+
+Yolanda, [2026.12.18 20:40]
+a live já terminou mas sempre que tem aparece o link no grupo antes do código da bicicleta às 19hrs
+aconselho a ver 
+muito esclarecedor
+
+Gabi, [2026.12.18 20:58]
+Boa tarde
+
+Oliveira, [2026.12.18 21:02]
+Boa noite
+
+Rui, [2026.12.18 21:07]
+Olá a todos! Sou a Rui.
+
+Hoje, consegui ajudar o meu colega de equipa Joelma a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+maria quintinhas, [2026.12.18 21:09]
+.
+
+Inês, [2026.12.18 21:20]
+finalmente virei a gente
+
+Felipe TIMI 🇧🇷, [2026.12.18 21:20]
+Seja bem vinda, sogra!
+
+Markinho, [2026.12.18 21:21]
+Parabéns 👏🏾👏🏾
+
+Fernando, [2026.12.18 21:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7176a92cfd37f43331638d9de1538270bc03eea8fb1cbaee2dcad77b369d148f.png)
+[Contexto 2](../../assets/originals/80a99ddffe77f06090301c9a0a96c6d6d666fd7c031d7c1806c41a433edb0605.png)
+[Contexto 3](../../assets/originals/47757741c8b95fbfcf078af40ef3c46d912d7e4bd6ae6867d1bd7a5207d766d5.png)
+[Contexto 4](../../assets/originals/ab20cd76b05229bdeb54481f3a05ead1ca6c93e46736631539464c9b15f4818a.png)
+[Contexto 5](../../assets/originals/033de18c3f8295a61c25e6a5083b22e05efd6dc66271353a3bcc7a667cf87244.png)
+[Contexto 6](../../assets/originals/7048bba187703b2aec98b07460ef80ebe3f7a99db4ce2eb2c9ceb2757fac046f.png)
+[Contexto 7](../../assets/originals/b58b111dfeefa43cc999cb8c09729f3d8565b7f9229f2cdf7f8bc280af1a6c69.png)
+[Contexto 8](../../assets/originals/a10caaaed57aee6b3af332f87ca6d95ef0fb74d248a22c0d3d55fb0a88a46096.png)
+
