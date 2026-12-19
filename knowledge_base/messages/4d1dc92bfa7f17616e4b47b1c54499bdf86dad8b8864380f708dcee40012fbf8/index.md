@@ -12835,3 +12835,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f2785dc1179747f7521cd6e340c2a2f6b4b5ec66159d538ab18d216dd852ad07.png)
 [Contexto 8](../../assets/originals/438cb286c8c937d0aa0743e4d562ad1b682b7714f3e4568760030362fe8bc66f.png)
 
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/8ce5eecd2161c9ec650af46120e4e5a22e7fa6e4bef5dc53fe9b8f19c32f0225.png)
+
+```text
+aniluna, [2026.12.18 11:27]
+[ Foto ]
+
+Nuno Ferreira, [2026.12.18 11:28]
+[ Foto ]
+
+vania reis, [2026.12.18 11:28]
+Não tou a encontrar
+
+Pri, [2026.12.18 11:28]
+[ Foto ]
+
+Pri, [2026.12.18 11:28]
+mais um saque concluído Obrigada James Vick e TIMI !
+
+Emanuel Q, [2026.12.18 11:29]
+Bom dia família TIMI
+
+TIMI Mall — Administrador, [2026.12.18 11:29]
+🚀🚀🚀 Atenção, parceiros: faltam 30 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/438cb286c8c937d0aa0743e4d562ad1b682b7714f3e4568760030362fe8bc66f.png)
+[Contexto 2](../../assets/originals/732255983605edefcd0c4ef1e101230ac75dbe0c741db722a37304ee543cfdaa.png)
+[Contexto 3](../../assets/originals/361705b6194406b0d21393ba59385c914d021022b7ab750e0bbd391c9138eafe.png)
+[Contexto 4](../../assets/originals/28f2faf92a08b11fe1ab732735fb468b625fa45922c7a929fa2bf76d7d878cfb.png)
+[Contexto 5](../../assets/originals/977c2d7385307fc2c36a16759f0da26654228d5a7d8a4716f0c125331dc44e05.png)
+[Contexto 6](../../assets/originals/a9de6812f7aa943dd1620ada2c272768cb70fe9ee6660dedc57e0dfc61c9ae7a.png)
+[Contexto 7](../../assets/originals/12afcaf851efbd8c845ac502386a85a0762bb13e2ead8650c7d91c2683f3483b.png)
+[Contexto 8](../../assets/originals/8ce5eecd2161c9ec650af46120e4e5a22e7fa6e4bef5dc53fe9b8f19c32f0225.png)
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/ee4dfe50fcd01ffba04166a442ed5465b187d88386939e8410b9a62b0f55348a.png)
+
+```text
+Yolanda, [2026.12.18 11:24]
+[ Foto ]
+
+Yolanda, [2026.12.18 11:24]
+quero agradecer ao meu gestor Theodore e a minha agente Liliana Leal por toda a ajuda atingi o nível de agente júnior ganhei a minha recompensa e entrei para o grupo de elite com o meu número para disputar o sorteio em grande tudo isso com muito trabalho e muita dedicação...eu sei que ainda não terminou e o início mas pretendo muito atingir o meu objetivo.
+
+María, [2026.12.18 11:25]
+Vou emprestar dinheiro ao L1 para comprar este novo pacote de boasvindas
+
+Eduardo, [2026.12.18 11:25]
+[ Foto ]
+
+Silva, [2026.12.18 11:26]
+Bom dia
+
+aniluna, [2026.12.18 11:27]
+[ Foto ]
+
+Nuno Ferreira, [2026.12.18 11:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ce5eecd2161c9ec650af46120e4e5a22e7fa6e4bef5dc53fe9b8f19c32f0225.png)
+[Contexto 2](../../assets/originals/c690265f6df40c926cc6d8899126aa3c71c20063583f89665ed7a8fc59cabdb0.png)
+[Contexto 3](../../assets/originals/bf7e46b4c3f931163b1f4f9f330c65e37337b2b100e3204bbd3f0917593d7421.png)
+[Contexto 4](../../assets/originals/c229c07eb680116e2047459693c25e526b82eb9afd28d3d6c2d8513c2657c013.png)
+[Contexto 5](../../assets/originals/a644486847f13d810df000402e9147b4299f21e3e7a34381d8da891d450b7c70.png)
+[Contexto 6](../../assets/originals/df7726ea2234aa50d2d62a20a5d615e96b357fba0a4497d2d57727841e8364d9.png)
+[Contexto 7](../../assets/originals/071fc69a6f31bf5fbd05e689140dbb57648929e0ebae86fb74c0bc21e466069c.png)
+[Contexto 8](../../assets/originals/ee4dfe50fcd01ffba04166a442ed5465b187d88386939e8410b9a62b0f55348a.png)
+
