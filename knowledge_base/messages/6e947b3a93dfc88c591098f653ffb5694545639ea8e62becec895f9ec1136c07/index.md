@@ -628,3 +628,115 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a5c477087200c287956a747eb13bb86dd1bac7288a85cb077f9dcf9424e16fb1.png)
 [Contexto 8](../../assets/originals/be0194b877483d4ba044629dca6841e0ca55aa40259ac0f9d5707cfe9eb376a1.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/c8e1a59160b1b80e702f42a5b974d3962aa96ee0a7494757de5d0fd52503b67f.png)
+
+```text
+marinho, [2026.12.18 21:44]
+[ Foto ]
+
+franklin costa, [2026.12.18 21:45]
+Boa noite a todos
+Esgotado 😥
+
+Isabel, [2026.12.18 21:45]
+Boa reunião!
+A reunião de hoje serviu para relembrar que existem formas de ganhar uma boa renda com TIMI. Vimos testemunhos de pessoas a ganhar 2500€ por mês e está ao alcance de muitos nós!
+Uma delas é promover o crescimento da equipa com formações onde todos aprendem.
+
+Outra novidade é o crescimento de mais lojas 4S em construção ( Lisboa, ilha da Madeira, Portimão).
+Vimos também as campanhas de comodoro 50% extra e do investimento na TIMI mall para novos membros.
+
+Cabe a nós aproveitarmos todas oportunidades que a TIMI tem a dar.
+
+Amaral, [2026.12.18 21:45]
+Boa noite
+
+Andreia Lima, [2026.12.18 21:45]
+Boa noite a todos, boa reunião
+
+Sara Santos, [2026.12.18 21:45]
+sim,🫡🫡
+
+cabeça, [2026.12.18 21:45]
+0,09
+
+Rosana Julio, [2026.12.18 21:45]
+0.4
+
+Juninho, [2026.12.18 21:45]
+nunca consegui fazer código da sorte
+
+Paula, [2026.12.18 21:45]
+bom descanso
+
+jociel soares, [2026.12.18 21:45]
+obrigado  Theodore  pela reunião, e parabéns  por ser o melhor gestor.
+
+Bruno, [2026.12.18 21:45]
+não 😘
+
+Suely Domingues, [2026.12.18 21:45]
+Obrigado Theodore resgatei 0,26
+
+Olinda, [2026.12.18 21:45]
+Boa noite a todos
+
+abel, [2026.12.18 21:45]
+Boa noite a todos
+
+Rodrigues, [2026.12.18 21:45]
+0.61 obrigado
+
+Marcia Souza, [2026.12.18 21:45]
+Obrigada
+
+susana, [2026.12.18 21:46]
+obrigada ☺️
+
+Margarida, [2026.12.18 21:46]
+mais uma vez , obrigada Theodore 
+ boa noite
+
+laudylene, [2026.12.18 21:46]
+obrigado e boa noite
+
+Miranda, [2026.12.18 21:46]
+obrigado
+
+Juninho, [2026.12.18 21:46]
+nunca consegui fazer código da sorte
+
+Lopes, [2026.12.18 21:46]
+0.86
+
+Sara Santos, [2026.12.18 21:46]
+obrigado, boa noite eu resgatei 0,61
+
+WLSP, [2026.12.18 21:46]
+O,15
+
+Lopes, [2026.12.18 21:46]
+0.62 obrigado
+
+Sandra sousa, [2026.12.18 21:46]
+obrigado
+
+Gaspar, [2026.12.18 21:46]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.18 21:46]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7764d9f4cbdcffce73fe852811777affab741d29c9ded44e92e0ca455c19e11f.png)
+[Contexto 2](../../assets/originals/9a8e72f4f2db5fa57124595a08d330838d70affe1b140e2d1e85e577478901e3.png)
+[Contexto 3](../../assets/originals/6acf4b1236748aa76eb379744b54f35f8b13ce27c9e1dd080e7e9f03105eb458.png)
+[Contexto 4](../../assets/originals/5f9f3ee164b50fde6d19cac20faf92c9323d68fd295710264c1ebf044c1b5131.png)
+[Contexto 5](../../assets/originals/3204196ba6a23c23922e6867de2dd6d7b1ca4a44bfc06db53769506eec1712d9.png)
+[Contexto 6](../../assets/originals/7d2d91b7034f58044437f237c374d54be7e2dda39fbe1f35eb5a51a3a314a1f7.png)
+[Contexto 7](../../assets/originals/f73ebd980b8902eed5319639ca7d8d70aa3b1f6027c507e7b69713268da80501.png)
+[Contexto 8](../../assets/originals/c8e1a59160b1b80e702f42a5b974d3962aa96ee0a7494757de5d0fd52503b67f.png)
+
