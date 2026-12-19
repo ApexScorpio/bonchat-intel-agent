@@ -9676,3 +9676,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/db03545708a7be17bad89559283d3d2ee008fae3a6ba73cb45433e872a8d59ca.png)
 [Contexto 8](../../assets/originals/605e141d7f0945ce84014a0f7fb9752e8561e71f223b76b9916d3dad8c8a8d1d.png)
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/5c0ae748f7c39f6e3f52d0cc0709d149dc192a5f8c69c2874f64bb344337213f.png)
+
+```text
+Vítor Garcia, [2026.12.18 13:17]
+1.42
+
+Preciosa Correia, [2026.12.18 13:17]
+[ Foto ]
+
+igor, [2026.12.18 13:17]
+tem q tirar o número 67 exato para receber?
+
+Preciosa Correia, [2026.12.18 13:17]
+[ Foto ]
+
+Hermes, [2026.12.18 13:17]
+347667
+
+jak, [2026.12.18 13:18]
+oobrigado TiMi
+
+jak, [2026.12.18 13:18]
+1.2
+
+paka, [2026.12.18 13:18]
+Há muito obrigado igor🥳
+
+mariocosta, [2026.12.18 13:18]
+Certo!
+
+MORETTO, [2026.12.18 13:18]
+Valeu TIMIIII
+
+marylene, [2026.12.18 13:18]
+[ Foto ]
+
+Pedro Tomas, [2026.12.18 13:18]
+[ Foto ]
+
+Alessandra, [2026.12.18 13:18]
+[ Arquivo : IMG_0164.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/605e141d7f0945ce84014a0f7fb9752e8561e71f223b76b9916d3dad8c8a8d1d.png)
+[Contexto 2](../../assets/originals/60b0ba0f49f7df73509ebbd740567c7328d1c9209efe0a0bfd274b553497b37a.png)
+[Contexto 3](../../assets/originals/a462c384bd1cf0ea11253393394d4627d8585d73dff46c236e5d40c37bc4e7e0.png)
+[Contexto 4](../../assets/originals/eeb84455ad783e16490cfc822356e6d7c1bc1ce38c50737ced4168104df0ed4d.png)
+[Contexto 5](../../assets/originals/a7b66e6ecd9c24118cd4503e6b491c4290bb9d95b97254d35121d4759b7ae6e0.png)
+[Contexto 6](../../assets/originals/c4c3f9c6f1eaaa2dfb28bfe076be6a0778df18e40f576e2d635ddf02eee1a68e.png)
+[Contexto 7](../../assets/originals/4745148a21caed729bd72ab67af8db0ff469f41e9c48a8380bf43e9c88740999.png)
+[Contexto 8](../../assets/originals/5c0ae748f7c39f6e3f52d0cc0709d149dc192a5f8c69c2874f64bb344337213f.png)
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/75365b26201fd3d2b434c62d3e7357e9f96f1e90610ec17e1a57e8aba5a4b677.png)
+
+```text
+kawã, [2026.12.18 13:16]
+[ Foto ]
+
+Ana Cunha, [2026.12.18 13:16]
+Obrigada 0,58
+
+Ana pimpão, [2026.12.18 13:16]
+0.59
+
+Joelma, [2026.12.18 13:16]
+1,42 Obrigada a TiMi e ao meu Gesto Jemes
+
+Azorianguy, [2026.12.18 13:17]
+[ Foto ]
+
+Azorianguy, [2026.12.18 13:17]
+jackpot
+
+Eug, [2026.12.18 13:17]
+[ Foto ]
+
+Sandra Rodrigues, [2026.12.18 13:17]
+0.18
+
+Leopoldino, [2026.12.18 13:17]
+Eu
+
+Vítor Garcia, [2026.12.18 13:17]
+1.42
+
+Preciosa Correia, [2026.12.18 13:17]
+[ Foto ]
+
+igor, [2026.12.18 13:17]
+tem q tirar o número 67 exato para receber?
+
+Preciosa Correia, [2026.12.18 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c0ae748f7c39f6e3f52d0cc0709d149dc192a5f8c69c2874f64bb344337213f.png)
+[Contexto 2](../../assets/originals/6152142f72abc05517cebbe740589a73150a7557a4687542cd46a05c60678a36.png)
+[Contexto 3](../../assets/originals/65b0da9f79ea482079ebc7fff79f95aec5a8f4f4f529a6ed998c5e58618e92fc.png)
+[Contexto 4](../../assets/originals/e165c773f51f919d2ee94a6bdbe22850f14193501198552045cb261ead38c3fc.png)
+[Contexto 5](../../assets/originals/b72139f3ee91e2552df57e264f6e76324d1e634383992b1521893ca6711ac13e.png)
+[Contexto 6](../../assets/originals/5564c79116f292bf6d85712b73021e158b31dcbadeb3bedb996a9100674cff48.png)
+[Contexto 7](../../assets/originals/035df559eefe823100a93d68b4a3eeb8389b60827c120a8e23d78af600e5bb9c.png)
+[Contexto 8](../../assets/originals/75365b26201fd3d2b434c62d3e7357e9f96f1e90610ec17e1a57e8aba5a4b677.png)
+
