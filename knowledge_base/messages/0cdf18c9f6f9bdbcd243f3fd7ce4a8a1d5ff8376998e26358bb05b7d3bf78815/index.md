@@ -7552,3 +7552,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7a83b9622f2da3dd0fc1b2fcce4a44bdebf8b33f7917334961fcddb6bb76ffe9.png)
 [Contexto 8](../../assets/originals/39a80707f4c668d4e7abbafcf81512ad4352f024941ba37da1b33ddb08ad0dea.png)
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/b77241aca3ed936b19033142bfdbc9c2685c1e28724290d4aecf25754eceb295.png)
+
+```text
+Marthania, [2026.12.18 16:13]
+[ Foto ]
+
+BleteMirik, [2026.12.18 16:13]
+ok
+
+nikolly, [2026.12.18 16:13]
+ok
+
+ekira, [2026.12.18 16:13]
+Ok
+
+Sónia Leal assistente, [2026.12.18 16:13]
+[ Foto ]
+
+jhenifer, [2026.12.18 16:13]
+Ok
+
+Angela Sousa, [2026.12.18 16:13]
+Ok
+
+Reis, [2026.12.18 16:13]
+ok
+
+keliane, [2026.12.18 16:13]
+Ok
+
+Beatriz, [2026.12.18 16:13]
+Tá bom
+
+Edu, [2026.12.18 16:13]
+[ Foto ]
+
+vanessa, [2026.12.18 16:13]
+ok
+
+Luís, [2026.12.18 16:13]
+Ok
+
+Aurea, [2026.12.18 16:13]
+Ok
+
+Herson Loth, [2026.12.18 16:13]
+ok
+
+Carlos Sampaio, [2026.12.18 16:13]
+Ok
+
+Arliany, [2026.12.18 16:13]
+ok
+
+Ana Petrucci, [2026.12.18 16:13]
+feito
+
+nunes, [2026.12.18 16:13]
+feito
+
+Quintino, [2026.12.18 16:13]
+ok
+
+Paulinha, [2026.12.18 16:13]
+ok
+
+Elsa, [2026.12.18 16:13]
+Jó
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/39a80707f4c668d4e7abbafcf81512ad4352f024941ba37da1b33ddb08ad0dea.png)
+[Contexto 2](../../assets/originals/93c603ffbd6b9580eb92bab5e8bd8d9611ee8ff458d182bc726d8692953ecc61.png)
+[Contexto 3](../../assets/originals/e56d4611328363178f005bea474fb5bedb142ac638b392ffafe83ec11adf7b69.png)
+[Contexto 4](../../assets/originals/458b913935972a273f7f1903468a186a44a15f0bd9387afddeae5d3094bf7cd1.png)
+[Contexto 5](../../assets/originals/20c938f459246eacb1fd99d3010de0793188d541f8bd8b6653041c9e7b88d739.png)
+[Contexto 6](../../assets/originals/880637e95059f27f23d92735c9202b33eac663853942d0fcac9708aedd09e9c3.png)
+[Contexto 7](../../assets/originals/f09f902b0acec635544110a6665189611fc5a460dccce4843cd42a8802eed20c.png)
+[Contexto 8](../../assets/originals/b77241aca3ed936b19033142bfdbc9c2685c1e28724290d4aecf25754eceb295.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/f04cf943a2699b24131c1bb0b64367a842350391b7306b3ed13b392cfbe586f7.png)
+
+```text
+TIMI, [2026.12.18 16:09]
+[ Foto ]
+
+TIMI, [2026.12.18 16:09]
+Pacote de boas-vindas para novos membros: cada parceiro só pode comprá-lo uma vez. Se já o comprou anteriormente, deixa de ter direito a comprar este pacote de boas-vindas.
+
+TIMI, [2026.12.18 16:09]
+Se já comprou o pacote de boas-vindas para novos membros, pode agora ajudar proativamente os parceiros da sua equipa que ainda não o compraram, explicando-lhes as vantagens da loja TIMI e ajudando-os a ganhar este rendimento.
+
+TIMI, [2026.12.18 16:09]
+Em segundo lugar, todos precisam também de compreender um ponto: os produtos com benefícios da loja TIMI não podem ser comprados livremente só porque se tem dinheiro; são benefícios de que só se pode usufruir depois de se tornar parceiro oficial da TIMI.
+
+TIMI, [2026.12.18 16:10]
+📌 Organização desta atividade:
+
+Período da atividade: de 18 a 22 de dezembro
+
+Hora de Portugal: 12h00–13h00, 20h00–21h00
+
+Vagas diárias: 200 ao meio-dia e 200 à noite
+
+Total de vagas da atividade: 2000
+
+Pacote de boas-vindas para novos membros: limitado a uma compra por pessoa
+
+TIMI, [2026.12.18 16:11]
+Como excelente líder de equipa, não podemos concentrar-nos apenas em nós próprios; temos de saber cuidar e ajudar cada parceiro da equipa.
+
+TIMI, [2026.12.18 16:11]
+O crescimento de uma pessoa é progresso; o crescimento de um grupo de pessoas é o verdadeiro progresso da equipa!
+
+TIMI, [2026.12.18 16:11]
+Após o fim da interação, esperamos que cada agente consulte as informações dos membros da sua equipa para ver quais parceiros ainda não compraram o pacote de boas-vindas para novos membros, e que todos os ajudem ativamente.
+
+TIMI, [2026.12.18 16:11]
+Os parceiros comuns gastam 100 USDT para comprar o pacote de boas-vindas para novos membros; ao fim de 3 dias, podem levantar o capital de 100 USDT + 25 USDT de rendimento, num total de 125 USDT.
+
+TIMI, [2026.12.18 16:11]
+Se for agente e gastar 100 USDT para comprar o pacote de boas-vindas para novos membros, ao fim de 3 dias receberá o capital de 100 USDT + 45 USDT de rendimento, num total de 145 USDT.
+
+TIMI, [2026.12.18 16:12]
+A sugestão do administrador da loja TIMI a todos é que depositem antecipadamente fundos suficientes na vossa conta da loja TIMI, para que seja mais fácil concluir a compra com sucesso quando esta começar. Esperamos que cada agente ajude os seus subordinados a tratar bem deste assunto.
+
+TIMI, [2026.12.18 16:12]
+Agora, pedimos a cada parceiro que clique no link da transmissão em direto, entre na sala e envie a frase: "Mobilidade verde — escolha TIMI".
+
+https://youtube.com/@timiecomov?si=owWriL4Axt5RdSou
+
+Lisley Silva, [2026.12.18 16:13]
+Ok
+
+Gustavo Gomes, [2026.12.18 16:13]
+ok
+
+Marthania, [2026.12.18 16:13]
+[ Foto ]
+
+BleteMirik, [2026.12.18 16:13]
+ok
+
+nikolly, [2026.12.18 16:13]
+ok
+
+ekira, [2026.12.18 16:13]
+Ok
+
+Sónia Leal assistente, [2026.12.18 16:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/974b1d5e0456da4c30ca828ef9039b91bdf8a9f0aef987bb5fe8b6570585f000.png)
+[Contexto 2](../../assets/originals/28194af1164025916192c1ef54f39f12b6b03d735391e9e8a944f52b525bc760.png)
+[Contexto 3](../../assets/originals/c3a90caf2d868f3ee11ff3f1b93076c31b859dcbe3a664df9fa547eb45b0ac1a.png)
+[Contexto 4](../../assets/originals/301c067ce8800dbbc4af2658e925594ab7dde564bac1677df1c7e605bde29180.png)
+[Contexto 5](../../assets/originals/1678c958e939ccecd23829ee3e85058c512e68d881f738729ef5a8f694d59ed0.png)
+[Contexto 6](../../assets/originals/92af343df97850e49dc2f791b153ec525b335208225aade82911329c0bce0404.png)
+[Contexto 7](../../assets/originals/6d6a50e43b2228957b1283a060f1b683526c32f16f5450679f24d04300e29707.png)
+[Contexto 8](../../assets/originals/f04cf943a2699b24131c1bb0b64367a842350391b7306b3ed13b392cfbe586f7.png)
+
