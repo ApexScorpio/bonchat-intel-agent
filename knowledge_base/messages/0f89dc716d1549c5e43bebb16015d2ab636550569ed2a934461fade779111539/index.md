@@ -5763,3 +5763,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1095887111818f40a156eed766ac59bc4f715f5c45369929de55778faea3efe0.png)
 [Contexto 8](../../assets/originals/c6eaa1d1033feccff17e68fbc618b97ead3e08d7f98dbfd05432ca448e9b23b0.png)
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/fdfcfa609a2f009d8b01d587ed1b6cbb1c0f3a7067beacf6d47ec7284b2efacb.png)
+
+```text
+jhordan, [2026.12.17 21:16]
+[ Foto ]
+
+Marcia, [2026.12.17 21:16]
+[ Foto ]
+
+Liliana, [2026.12.17 21:16]
+Show me the money
+
+Gustavo Gomes, [2026.12.17 21:16]
+[ Foto ]
+
+Manuel Duarte, [2026.12.17 21:16]
+🤑
+
+Rodrigo Carvalho, [2026.12.17 21:16]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.17 21:16]
+[ Foto ]
+
+Dias, [2026.12.17 21:16]
+😂
+
+Frank, [2026.12.17 21:16]
+meu Deus!!!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c6eaa1d1033feccff17e68fbc618b97ead3e08d7f98dbfd05432ca448e9b23b0.png)
+[Contexto 2](../../assets/originals/a62542dd19045216f6ec7ef4546489d352235157c5e64e94f8d276c30e8a274b.png)
+[Contexto 3](../../assets/originals/859a02ae6170ee1b88be8c1037bc39986c04d11b22e1ae3ca83064d7387c7a86.png)
+[Contexto 4](../../assets/originals/a3f0f50bde71e11349d99af30e6a220e4ffde032a487514b82252b55fbbb926f.png)
+[Contexto 5](../../assets/originals/a32290b02e6db9836ee254fa61541d7b59f5dbd9c4353282e86d16b708674896.png)
+[Contexto 6](../../assets/originals/471e669dff22da8d564096ee7c210ab1af4c06693acc2c1e52b60db83800d8ba.png)
+[Contexto 7](../../assets/originals/9d19004758437772f1fc8a5bea3675076c345be4ccca4677da2907f8d8aa5461.png)
+[Contexto 8](../../assets/originals/fdfcfa609a2f009d8b01d587ed1b6cbb1c0f3a7067beacf6d47ec7284b2efacb.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/463151dc208517dda85c77badd512e32995cce658b8030a53dad471ed92ed4ff.png)
+
+```text
+Ediney007, [2026.12.17 21:15]
+[ Foto ]
+
+Soledade, [2026.12.17 21:15]
+Dinheiro
+
+Guilherme, [2026.12.17 21:16]
+aproveitar as campanhas
+
+Anna Sofia, [2026.12.17 21:16]
+[ Foto ]
+
+Andreia Lima, [2026.12.17 21:16]
+carro era bom 🤔
+
+Guilherme, [2026.12.17 21:16]
+DIHEIRO
+
+MORETTO, [2026.12.17 21:16]
+kkkk
+
+Maria Soares, [2026.12.17 21:16]
+premios anuais
+
+Alex Souza Colombo, [2026.12.17 21:16]
+dinheiro e consequência das nossas atitudes tomadas .
+
+Paula, [2026.12.17 21:16]
+dinheiro
+
+Junior Almeida, [2026.12.17 21:16]
+😅😅😅😅
+
+Micaela.Costa, [2026.12.17 21:16]
+que ia haver prémios de melhor gestor, agentes etc
+
+Maria Esteves, [2026.12.17 21:16]
+o melhor gestor
+
+Theodore, [2026.12.17 21:16]
+[ Foto ]
+
+jhordan, [2026.12.17 21:16]
+[ Foto ]
+
+Marcia, [2026.12.17 21:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fdfcfa609a2f009d8b01d587ed1b6cbb1c0f3a7067beacf6d47ec7284b2efacb.png)
+[Contexto 2](../../assets/originals/bb6ab93662c369b7bb9b68eddba71346f50b24cdc297387bef6963cb8d7a9b6f.png)
+[Contexto 3](../../assets/originals/0ed33b4227b7af5d2a1a68ef4d613148cbe5d070a6c8e56cef984a13b95eaccd.png)
+[Contexto 4](../../assets/originals/19d0c41fd4d204bb0c4540a5c8168558e3607cef7681cbd79565b970421175c7.png)
+[Contexto 5](../../assets/originals/fdf872e7f2282b4cc4d79fb5d2bec8f2654021aaf1a98dc30e4e76d43e989cba.png)
+[Contexto 6](../../assets/originals/50fd12409ec525ce4c5a603ba70b06043e12a939ca741a31d43ed3e84c4f54ff.png)
+[Contexto 7](../../assets/originals/a1e4d312406ebc3474cb819dec8c9f546cd1e5bb40c9187a57fcf1051ffe7429.png)
+[Contexto 8](../../assets/originals/463151dc208517dda85c77badd512e32995cce658b8030a53dad471ed92ed4ff.png)
+
