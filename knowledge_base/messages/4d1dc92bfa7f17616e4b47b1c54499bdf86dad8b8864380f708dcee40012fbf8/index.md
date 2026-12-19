@@ -12125,3 +12125,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/84e61ab2b5b75c4b1698e2c28394bc2d8e8b2497205d50443533bdd457ad79b7.png)
 [Contexto 8](../../assets/originals/525b7ec0d55c90869ec64ef392324f9ddcdf25ca866f21c692b4045fce02944d.png)
 
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/a559ee444e48d0cbace36bf5cd60eab2dbf581bab589f63f60759b5af726191a.png)
+
+```text
+Carlos, [2026.12.18 12:03]
+[ Foto ]
+
+Carlos, [2026.12.18 12:03]
+Já começou e já ajudei o meu amigo a comprar uma
+
+Nuno Rebelo, [2026.12.18 12:04]
+olá TIMI'S 💫🪬🍀✨️
+
+Larissa da Silva, [2026.12.18 12:05]
+Olá..eu vi algumas pessoas comprando o equipamento pelo klarma. como faz isso?
+
+Renata Garcia, [2026.12.18 12:06]
+[ Foto ]
+
+A.D, [2026.12.18 12:06]
+Podes perguntar ao teu gestor
+
+Inês, [2026.12.18 12:06]
+bom dia
+
+Larissa da Silva, [2026.12.18 12:06]
+obrigada
+
+TIMI--NO.08, [2026.12.18 12:08]
+[ Vídeo ]
+
+Victória Alves ✨, [2026.12.18 12:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.18 12:08]
+🚀🚀🚀O parceiro Nuno, da região do Porto, organizou com sucesso um jantar com mais de 15 participantes.
+
+Esperamos que todos possam também agir proativamente, começar por partilhar com os amigos que vos rodeiam e acumular experiência em cada intercâmbio, criando novas oportunidades de desenvolvimento! 👏
+
+Victória Alves ✨, [2026.12.18 12:08]
+Olá Timi 💗
+
+noelia, [2026.12.18 12:08]
+Olá Timi
+
+Gabriel, [2026.12.18 12:09]
+Apoiamos o gestor Alexey para conquistar o premio de melhor Gestor do ano.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/26dc802c109dca43b08a851468a5a61fbd94d97a0260370086e2cffdc514f107.png)
+[Contexto 2](../../assets/originals/9efaeb9a0463cc3293f6d6d4c86c5207cccc925faa17aa8c60bb477529774936.png)
+[Contexto 3](../../assets/originals/19cdb2443c971687846fcb173e9de03981b0a601c492fd61e9f40aa2829c7e7f.png)
+[Contexto 4](../../assets/originals/4b4eeba6d7e117d57ab4f21095bfbf6728a2295422b4d864ba8883f39ba2b4b6.png)
+[Contexto 5](../../assets/originals/f9585eda2ac56e65468e9ff11bb592466f2d8cf30eeecf82dd5d976ab02ffdd0.png)
+[Contexto 6](../../assets/originals/5200dc6ca62eb6e7cfa57f21fe6d27f29635db7d945010bb4ab19e2040f5d20c.png)
+[Contexto 7](../../assets/originals/a217eee7d07d84cb62c328a229aee50253942350f96424dedd36ae5c31bee955.png)
+[Contexto 8](../../assets/originals/a559ee444e48d0cbace36bf5cd60eab2dbf581bab589f63f60759b5af726191a.png)
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/3fb5871a54ef4e9bd7656992a22a5c583a1ce1952656e6e23553dcaacc12d0db.png)
+
+```text
+fabi, [2026.12.18 12:03]
+Apoiamos o gestor Alexey para conquistar o premio de melhor Gestor do ano. Bom dia
+
+RRego, [2026.12.18 12:03]
+[ Foto ]
+
+Mena, [2026.12.18 12:03]
+[ Foto ]
+
+Mena, [2026.12.18 12:03]
+Mais um, obrigada timi
+
+Carla Ferreira, [2026.12.18 12:03]
+Alexey é o melhor gestor do Ano!
+
+RRego, [2026.12.18 12:03]
+mais um saque concluído com sucesso. obrigado James e TIMI
+
+Carlos, [2026.12.18 12:03]
+[ Foto ]
+
+Carlos, [2026.12.18 12:03]
+Já começou e já ajudei o meu amigo a comprar uma
+
+Nuno Rebelo, [2026.12.18 12:04]
+olá TIMI'S 💫🪬🍀✨️
+
+Larissa da Silva, [2026.12.18 12:05]
+Olá..eu vi algumas pessoas comprando o equipamento pelo klarma. como faz isso?
+
+Renata Garcia, [2026.12.18 12:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c088b6f1f6436e211ac1db177badd426fe13815a3f0584687bfa767e680ceaed.png)
+[Contexto 2](../../assets/originals/567175d040f3e895c902b6dc513a5e4310e2fdd8b804967e1f1935cf39bbcd72.png)
+[Contexto 3](../../assets/originals/cd31bbebbe0be3614d56fda9344a283af73243c05a9c9bc6973e74ea83db3861.png)
+[Contexto 4](../../assets/originals/cbc797caf464a12c286ee49fbc8db5e609adfe96ceb6ea16f67a408b377084b5.png)
+[Contexto 5](../../assets/originals/87063d914e48f3e28a4e103544b77efa676cdec3f1846b78e8b944835faf7305.png)
+[Contexto 6](../../assets/originals/85211a08bcd61135fa2aa28d94b65523ddd74b296470cc7133710500778645b7.png)
+[Contexto 7](../../assets/originals/c490490c883c36b51d2208d7787bab555817049521e0da71b9448e70537c9418.png)
+[Contexto 8](../../assets/originals/3fb5871a54ef4e9bd7656992a22a5c583a1ce1952656e6e23553dcaacc12d0db.png)
+
