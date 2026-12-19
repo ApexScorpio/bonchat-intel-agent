@@ -1,0 +1,4865 @@
+# TIMI-68
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/fa7a249759eec01774440a1616a39de084de81f401959166415c2902205556d6.png)
+
+```text
+Cristina, [2026.12.17 23:20]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:21]
+envie em mensagem para o Theodore 😊
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+Boa notícia! O bónus por tempo limitado já está aberto! 
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima. Por exemplo, se comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente e informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Theodore, [2026.12.18 00:28]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/336bdb752a41eade6463d9af98b231a76e7b826159a852b4fcf3885d512926f6.png)
+[Contexto 2](../../assets/originals/fa7a249759eec01774440a1616a39de084de81f401959166415c2902205556d6.png)
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/bbee827838e15a5fee4e769e032c9d828e5470d4f85a6910f12ae3d133459fe6.png)
+
+```text
+Sílvia Diogo, [2026.12.17 22:43]
+tem a certeza absoluta disso?
+olhe que me disseram o contrário.
+se fosse esse o caso , quando há reunião o Theodore não fazia a votação para saber quantos parceiros estão na reunião.
+
+jhordan, [2026.12.17 23:00]
+[ Foto ]
+
+jhordan, [2026.12.17 23:00]
+Levantamento concluído com sucesso
+
+fabiana, [2026.12.17 23:00]
+Boa noite
+
+Sílvia Diogo, [2026.12.17 23:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:06]
+levantamento recebido com sucesso 🙏
+Obrigada Theodore ☺️ 
+Obrigada TIMI 🙏
+
+Marisa, [2026.12.17 23:12]
+ola malta
+
+bicicleta, [2026.12.17 23:12]
+Olá
+
+Cristina, [2026.12.17 23:20]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:21]
+envie em mensagem para o Theodore 😊
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+Boa notícia! O bónus por tempo limitado já está aberto! 
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima. Por exemplo, se comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente e informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa7a249759eec01774440a1616a39de084de81f401959166415c2902205556d6.png)
+[Contexto 2](../../assets/originals/7dcc79aef6fde1264dbdd2cdfbcd48ecc5d07f70c2bf49cf29ada2eda7b022a1.png)
+[Contexto 3](../../assets/originals/e93eb93fc679ce2b6f0645f030d17e17b6d25f81123fe79af257e317016157a1.png)
+[Contexto 4](../../assets/originals/b9aaacf4334ecfdbea868026c17848739564975af3fc70808374b8035904f52c.png)
+[Contexto 5](../../assets/originals/a403197cfd9927a4ce56b5cefdad3ddd947cc998d632acec58ab8f58006a7337.png)
+[Contexto 6](../../assets/originals/25a9b2da070cfb8abde570492658261982292e154f752500909c33d0bd4fae43.png)
+[Contexto 7](../../assets/originals/183344818d8fc0ef267083521491962e9794e9761f08c07ab8e14444e3f9af74.png)
+[Contexto 8](../../assets/originals/bbee827838e15a5fee4e769e032c9d828e5470d4f85a6910f12ae3d133459fe6.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/fe3e4d14a2a403a8ddce8c848927405c918e42dcd1ddccdfe357fab3fabcbff1.png)
+
+```text
+Cristina, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:56]
+🥳🎉🤑🤑🤑👏
+
+Ferr.:, [2026.12.17 21:57]
+Show
+
+Schulthza Gomes, [2026.12.17 21:59]
+Gratidão Theodore
+
+Marcus, [2026.12.17 22:00]
+Muito bom 👏🏽
+
+Dora, [2026.12.17 22:23]
+obrigado
+
+Dora, [2026.12.17 22:23]
+boa noite
+
+Carlos Brandão, [2026.12.17 22:24]
+[ Foto ]
+
+TIMI, [2026.12.17 22:26]
+[ Vídeo ]
+
+TIMI, [2026.12.17 22:26]
+📌 📌 📌 Quando escolhes pesquisar a TIMI no ChatGPT, só consegues obter algumas informações;
+quando escolhes a TIMI, o que recebes é um rendimento real.
+
+Alexandra, [2026.12.17 22:40]
+🫶🙏
+
+Sílvia Diogo, [2026.12.17 22:43]
+tem a certeza absoluta disso?
+olhe que me disseram o contrário.
+se fosse esse o caso , quando há reunião o Theodore não fazia a votação para saber quantos parceiros estão na reunião.
+
+jhordan, [2026.12.17 23:00]
+[ Foto ]
+
+jhordan, [2026.12.17 23:00]
+Levantamento concluído com sucesso
+
+fabiana, [2026.12.17 23:00]
+Boa noite
+
+Sílvia Diogo, [2026.12.17 23:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bbee827838e15a5fee4e769e032c9d828e5470d4f85a6910f12ae3d133459fe6.png)
+[Contexto 2](../../assets/originals/f42cd24b42a4ae29b5d0d371b3af88a8c28536e4503843bc15ea87bf008ac7b7.png)
+[Contexto 3](../../assets/originals/9cd7bdc8ec2b7a640c3e39b0ec2dfe58e1866f9c16ba167c0615d92bc52cfa09.png)
+[Contexto 4](../../assets/originals/7c7efc1801cc3ff6f470b15dd2f31cdd1ffe659bfbef26019438ca4ff0abb213.png)
+[Contexto 5](../../assets/originals/841724b7c3c7e17a60c20f07d4c400fb65f962fb24e9dcab4a1290264148d511.png)
+[Contexto 6](../../assets/originals/659f3c133b528b19800942991b7657b1cda45302ea7e9a732e53a2f8e2f8250d.png)
+[Contexto 7](../../assets/originals/814df385aa7fa6f494ae038a10fd0b3bcce24a4e3bfce64fe902a282a5a65299.png)
+[Contexto 8](../../assets/originals/fe3e4d14a2a403a8ddce8c848927405c918e42dcd1ddccdfe357fab3fabcbff1.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/e56bbb74d7c7bf6419925725846581e33c0262f4675ba21721d00ba9380a142a.png)
+
+```text
+Tatss, [2026.12.17 21:47]
+Obrigado!
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+0.88☺️
+
+Denis Cabral, [2026.12.17 21:48]
+[ Foto ]
+
+Theodore, [2026.12.17 21:48]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.17 21:51]
+eu já ganhei 0,01! 😝🤑🤪
+
+Alicia, [2026.12.17 21:51]
+Obrigada Theodore 🥳
+
+Denis Cabral, [2026.12.17 21:52]
+Onde ainda tem ativas estas "paredes"?
+
+Odália, [2026.12.17 21:54]
+Como faz isto
+
+Sara Santos, [2026.12.17 21:54]
+foi uma boa reunião, me ri muito das fotos cheios de dinheiros em euros, reais dólares
+
+Selma Flor., [2026.12.17 21:54]
+A maioria das pessoas que dão saudações é porque pensam que é necessário registar a presença.
+É importante dizer que o fato de estarem em linha é suficiente. O Theodore sabe que estavam logados na reunião. NÃO É NECESSÁRIO SE MANIFESTAR COM SAUDAÇÕES OU RESPONDER PRESENTE.
+😍😍
+
+Sara Santos, [2026.12.17 21:55]
+Uma boa noite a todos
+
+Selma Flor., [2026.12.17 21:55]
+Espero ter ajudado, amigos.
+
+Cristina, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:55]
+[ Foto ]
+
+Denis Cabral, [2026.12.17 21:56]
+🥳🎉🤑🤑🤑👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe3e4d14a2a403a8ddce8c848927405c918e42dcd1ddccdfe357fab3fabcbff1.png)
+[Contexto 2](../../assets/originals/550a4493a69bb102282c812ad3a3277f589bd7c5d0bce0112605576897f193f7.png)
+[Contexto 3](../../assets/originals/d945b88c62593e93678f66d1fe878dbcb8d0188a6abfb57f2433cfceb10a0b55.png)
+[Contexto 4](../../assets/originals/1a73e08db47b43df6f40b339f207195ba9c61431457c34e939500ae849724fd4.png)
+[Contexto 5](../../assets/originals/567a05e15a0acd53cecdea72301168e592a6932fb2653154165389451162f5f3.png)
+[Contexto 6](../../assets/originals/7056e6dfb64772ea4cc496fe85f86d544b8d7a2f5ec3aa82757736f8ab003722.png)
+[Contexto 7](../../assets/originals/96be0e25f68109947d3b817dbd9867e48c8ff9bac516b0c83ea1354611427191.png)
+[Contexto 8](../../assets/originals/e56bbb74d7c7bf6419925725846581e33c0262f4675ba21721d00ba9380a142a.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/be908a722893e9b7ae1b63394c041a3277276da2e191d69d34303ddcd8fb1ffc.png)
+
+```text
+Adaisa, [2026.12.17 21:45]
+obrigado Theodore
+
+Marco, [2026.12.17 21:45]
+Boa noite a todos
+
+roxana montes, [2026.12.17 21:45]
+Boa noite a todos
+
+maria quintinhas, [2026.12.17 21:45]
+0.67 fiquei rica
+
+monteiro dos reis, [2026.12.17 21:45]
+boa noite
+
+Sílvia Diogo, [2026.12.17 21:45]
+boa noite a todos 🙏 
+obrigada Theodore ☺️
+
+Sónia Santos, [2026.12.17 21:45]
+boa noite para todos...obrigada Theodore
+
+João Victor, [2026.12.17 21:45]
+boa noite
+
+Denis Cabral, [2026.12.17 21:45]
+[ Foto ]
+
+Sandra sousa, [2026.12.17 21:45]
+boa noite a todos
+
+maria quintinhas, [2026.12.17 21:45]
+boa noite vou me retirar
+
+Jorgedias, [2026.12.17 21:45]
+já é melhor que eu 🤣0.07🤣
+
+Ailine, [2026.12.17 21:46]
+boa noite
+
+Sonia, [2026.12.17 21:46]
+Obrigada Theodore pela reunião.
+
+Denis Cabral, [2026.12.17 21:46]
+🤭
+
+renato, [2026.12.17 21:46]
+Obrigada 🙏
+
+Paulo, [2026.12.17 21:46]
+obrigado
+
+Fernando, [2026.12.17 21:47]
+Quero ser muito próspero para transbordar na vida de quem precisa.
+
+bruno silva, [2026.12.17 21:47]
+Qual é o número sorteado?
+
+Elly, [2026.12.17 21:47]
+🙏🙏
+
+Carlos Fernandes, [2026.12.17 21:47]
+o código já foi
+
+maria quintinhas, [2026.12.17 21:47]
+[ Foto ]
+
+Tatss, [2026.12.17 21:47]
+Obrigado!
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.17 21:47]
+0.88☺️
+
+Denis Cabral, [2026.12.17 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e56bbb74d7c7bf6419925725846581e33c0262f4675ba21721d00ba9380a142a.png)
+[Contexto 2](../../assets/originals/b12b3dff3b8fa4cb91489a3d9df74a7f13a9b461edebbdcfbcfb7d7336720f67.png)
+[Contexto 3](../../assets/originals/fd78d75db24c10e0fdd85aa32394cec3925d15ddeecd81eddf4102116c679cd7.png)
+[Contexto 4](../../assets/originals/352f665715a30ca8ea29ea6a2f4aa9fa02650a395343c360fc807ed6902e0c7e.png)
+[Contexto 5](../../assets/originals/404b64a8c3b30ecc3bd76405cb46f635da5d1ee61cad2694007f81179d907aca.png)
+[Contexto 6](../../assets/originals/25de39053356edd9a9cfd9f025c4f29ff0b3ef8a1c161cacbd9c8e72307d5898.png)
+[Contexto 7](../../assets/originals/ceb38463e8554d06237140c2cd47e08ce030e813f62d8700e87d44e51e5099f4.png)
+[Contexto 8](../../assets/originals/be908a722893e9b7ae1b63394c041a3277276da2e191d69d34303ddcd8fb1ffc.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/e7f700008e9a1a766fe8fbfdad50e7866874f9a9a2fe9317ed2d6572bef54f87.png)
+
+```text
+Dayane, [2026.12.17 21:43]
+obrigada
+
+Nuno Soares, [2026.12.17 21:43]
+obrigado pela reunião
+
+Marcia, [2026.12.17 21:43]
+obrigada
+
+Viorica, [2026.12.17 21:43]
+obrigada.um bom discanço
+
+Martins, [2026.12.17 21:43]
+obrigado
+
+maria quintinhas, [2026.12.17 21:43]
+obrigada
+
+Gabriel, [2026.12.17 21:44]
+Ótima Reunião
+
+D. Reis, [2026.12.17 21:44]
+Bom discurso
+
+Pedro Azevedo, [2026.12.17 21:44]
+obrigado
+
+Vide, [2026.12.17 21:44]
+0,71
+
+Daisy, [2026.12.17 21:44]
+Parabéns aos sortudos
+
+Tiago, [2026.12.17 21:44]
+obrigado Até amanhã boa noite a todos
+
+bruno silva, [2026.12.17 21:44]
+0.22
+
+Alexandra Salvador, [2026.12.17 21:44]
+gratidao Theodore 🙏🙏
+
+maria quintinhas, [2026.12.17 21:44]
+0.67
+
+Francisca, [2026.12.17 21:44]
+Olá a todos, sou o Fra. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+Os meus amigos receberam 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Paulo, [2026.12.17 21:44]
+Boa noite a todos, bom descanso
+
+Carlos Brandão, [2026.12.17 21:44]
+Obrigado 💪💪
+
+Aliona, [2026.12.17 21:44]
+Obrigada boa noite á todos
+
+Ilto, [2026.12.17 21:44]
+Parabéns a todos que conseguiram resgatar
+
+Natércia, [2026.12.17 21:44]
+Obrigada
+
+Salomé, [2026.12.17 21:44]
+🤣🤣🤣
+
+Olinda, [2026.12.17 21:44]
+obrigada Sr Theodore
+
+MLAurich, [2026.12.17 21:44]
+0.33 obrigado
+
+Lopes, [2026.12.17 21:44]
+Obrigada
+
+carlos bastos, [2026.12.17 21:44]
+boa noite 🌃
+
+Daisy, [2026.12.17 21:44]
+Obrigada
+
+Andrea Bispo, [2026.12.17 21:44]
+👍
+
+YARA VARELA, [2026.12.17 21:44]
+Obrigada pela reunião
+
+Adaisa, [2026.12.17 21:44]
+0.26
+
+Miguel, [2026.12.17 21:44]
+obrigado
+
+Adaisa, [2026.12.17 21:45]
+obrigado Theodore
+
+Marco, [2026.12.17 21:45]
+Boa noite a todos
+
+roxana montes, [2026.12.17 21:45]
+Boa noite a todos
+
+maria quintinhas, [2026.12.17 21:45]
+0.67 fiquei rica
+
+monteiro dos reis, [2026.12.17 21:45]
+boa noite
+
+Sílvia Diogo, [2026.12.17 21:45]
+boa noite a todos 🙏 
+obrigada Theodore ☺️
+
+Sónia Santos, [2026.12.17 21:45]
+boa noite para todos...obrigada Theodore
+
+João Victor, [2026.12.17 21:45]
+boa noite
+
+Denis Cabral, [2026.12.17 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/be908a722893e9b7ae1b63394c041a3277276da2e191d69d34303ddcd8fb1ffc.png)
+[Contexto 2](../../assets/originals/1586df7e9a87dd132208a2453e3eb79a94d967598f8ac0ce64d299522cdf0f20.png)
+[Contexto 3](../../assets/originals/1147e544abd8c8b155287cbb2d5f42a47c2871112c2144e548f41534d8822436.png)
+[Contexto 4](../../assets/originals/fe485fd687bf7a656cd8a148df305f8ed9565d977a2a06a24eb100aef8b091ed.png)
+[Contexto 5](../../assets/originals/8043911fb43c4f731876a7be0e4e5b7fea404a261f1e5df9a70220a70f251fed.png)
+[Contexto 6](../../assets/originals/81ec63d624d15c82c5fa51cb87393c8401a435a4500813720cbf74ec83de1f65.png)
+[Contexto 7](../../assets/originals/b65e9132a639b29f0083812390e1b1ba37822f0e183ac8707fd97ef5548f2726.png)
+[Contexto 8](../../assets/originals/e7f700008e9a1a766fe8fbfdad50e7866874f9a9a2fe9317ed2d6572bef54f87.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/2f6adc746b93423e1491025dc39e520cd058ce39c2db3a639218fd22bc51569d.png)
+
+```text
+Tiago, [2026.12.17 21:43]
+[ Foto ]
+
+Elizângela 0linda, [2026.12.17 21:43]
+0.44
+
+Nilza Batista, [2026.12.17 21:43]
+0.21
+
+Luciana Monteiro, [2026.12.17 21:43]
+0.07
+
+Sónia, [2026.12.17 21:43]
+Obrigada,  até amanhã
+
+Samuel, [2026.12.17 21:43]
+Obrigado pela Reunião
+
+Hugo, [2026.12.17 21:43]
+Obrigado
+
+Laura, [2026.12.17 21:43]
+Obrigado pela Reunião
+
+Aliona, [2026.12.17 21:43]
+0.36
+
+Machado, [2026.12.17 21:43]
+obrigada pela reunião e pela partilha
+
+Michele, [2026.12.17 21:43]
+Obrigado pela Reunião
+
+Cristiano, [2026.12.17 21:43]
+obrigado a todos
+
+melo, [2026.12.17 21:43]
+Ótima noite para todos 🤗
+
+Mariana, [2026.12.17 21:43]
+obrigada pela reunião!
+
+Vide, [2026.12.17 21:43]
+obrigado pela  reunião
+
+sandra, [2026.12.17 21:43]
+Obrigado,Theodore
+
+abel orlando, [2026.12.17 21:43]
+Obrigado reunião
+
+santos, [2026.12.17 21:43]
+Obrigado pela reunião
+
+Michele, [2026.12.17 21:43]
+Obrigado
+
+Zuleica, [2026.12.17 21:43]
+0.88
+
+Theodore, [2026.12.17 21:43]
+[ Foto ]
+
+NENA, [2026.12.17 21:43]
+[ Arquivo : Screenshot_2026-12-17-18-42-29-190_com.okinc.okex.gp.jpg ]
+
+seven, [2026.12.17 21:43]
+até amanhã
+
+Aliona, [2026.12.17 21:43]
+Obrigada pela reunião Theodore
+
+NENA, [2026.12.17 21:43]
+[ Arquivo : Screenshot_2026-12-17-18-41-36-476_uni.app.UNI09E60B7.jpg ]
+
+joao pedro, [2026.12.17 21:43]
+obrigado ate amanha
+
+Dayane, [2026.12.17 21:43]
+obrigada
+
+Nuno Soares, [2026.12.17 21:43]
+obrigado pela reunião
+
+Marcia, [2026.12.17 21:43]
+obrigada
+
+Viorica, [2026.12.17 21:43]
+obrigada.um bom discanço
+
+Martins, [2026.12.17 21:43]
+obrigado
+
+maria quintinhas, [2026.12.17 21:43]
+obrigada
+
+Gabriel, [2026.12.17 21:44]
+Ótima Reunião
+
+D. Reis, [2026.12.17 21:44]
+Bom discurso
+
+Pedro Azevedo, [2026.12.17 21:44]
+obrigado
+
+Vide, [2026.12.17 21:44]
+0,71
+
+Daisy, [2026.12.17 21:44]
+Parabéns aos sortudos
+
+Tiago, [2026.12.17 21:44]
+obrigado Até amanhã boa noite a todos
+
+bruno silva, [2026.12.17 21:44]
+0.22
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7f700008e9a1a766fe8fbfdad50e7866874f9a9a2fe9317ed2d6572bef54f87.png)
+[Contexto 2](../../assets/originals/119d43f2865d9280b9a1cb1cce7d001dd7df20b32ecd34785e505079d59f26c5.png)
+[Contexto 3](../../assets/originals/d9ac923374cd51ea08109767068ef6433b7288cebeba9c21a45cec912518ff12.png)
+[Contexto 4](../../assets/originals/dff57b4ea926926be8921dd19f2b64251faa866457e38da703373d390b319220.png)
+[Contexto 5](../../assets/originals/496c848791ff3dc99e2cdb1aa2f5fdd88bd14e4e46e00d3ca1541c8e40db26ef.png)
+[Contexto 6](../../assets/originals/62d47352a2fcc22b26b463467ed387cf07adcbd75f07b8670e2e9088d06bf55a.png)
+[Contexto 7](../../assets/originals/f212d635035aff3945fb3e4f8a3b786019c81044bb84cb1550d558485eca944c.png)
+[Contexto 8](../../assets/originals/2f6adc746b93423e1491025dc39e520cd058ce39c2db3a639218fd22bc51569d.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/4f419a99decda78121baacedf3e7a215b88e3241c65d3c9132f7d9a95b703040.png)
+
+```text
+Denis Cabral, [2026.12.17 21:42]
+música e dança, viajar, praias com águas quentes, futebol e voley na praia, muita dança e muita música, dicoteca, disco, e claro, muitos destilados com música alta. Malibu, caipirinha, Amarguinha, St. Remy, Amarula, Mojito, enfim, beber e dançar na praia, isso tudo e comendo bastante frutas na praia
+
+cabeça, [2026.12.17 21:42]
+[ Foto ]
+
+Marlon Domingues, [2026.12.17 21:42]
+obrigado Theodore
+
+Iuliana Sacara, [2026.12.17 21:42]
+[ Foto ]
+
+OC, [2026.12.17 21:42]
+097315
+
+Iuliana Sacara, [2026.12.17 21:42]
+tambem tenho 0.88
+
+Ilto, [2026.12.17 21:42]
+0.65
+
+Anibal, [2026.12.17 21:42]
+0,46 thanks
+
+Alexandre Souza - Brasil, [2026.12.17 21:42]
+Obrigado pela Reunião
+
+Alice, [2026.12.17 21:42]
+1 .4
+
+Suely Domingues, [2026.12.17 21:42]
+Obrigado Theodore a reunião foi ótima
+
+Theodore, [2026.12.17 21:42]
+Envia-me por mensagem privada. Podes receber uma recompensa em dinheiro de 30 dólares.
+
+Cleitin, [2026.12.17 21:42]
+Obrigado
+
+Francisca, [2026.12.17 21:43]
+[ Foto ]
+
+Paulo, [2026.12.17 21:43]
+1.01
+
+Novosel, [2026.12.17 21:43]
+0.66 obrigada
+
+jefferson neves, [2026.12.17 21:43]
+Obrigado, Theodore!
+
+roxana montes, [2026.12.17 21:43]
+0.48
+
+Marcia Souza, [2026.12.17 21:43]
+0.03
+
+Tiago, [2026.12.17 21:43]
+[ Foto ]
+
+Elizângela 0linda, [2026.12.17 21:43]
+0.44
+
+Nilza Batista, [2026.12.17 21:43]
+0.21
+
+Luciana Monteiro, [2026.12.17 21:43]
+0.07
+
+Sónia, [2026.12.17 21:43]
+Obrigada,  até amanhã
+
+Samuel, [2026.12.17 21:43]
+Obrigado pela Reunião
+
+Hugo, [2026.12.17 21:43]
+Obrigado
+
+Laura, [2026.12.17 21:43]
+Obrigado pela Reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e9f65122653debacf2ee0b17a779fb5a1bfd89b09297c02ace582e126491dc57.png)
+[Contexto 2](../../assets/originals/4371c18504ad870557f8b8a6664acc2df512ac718ea8f7bc66c8d177fe2547e3.png)
+[Contexto 3](../../assets/originals/42c0c7ee26d381aa9d4d733b0b57ecce68017ba3c53d2dc6958e73193ebc9833.png)
+[Contexto 4](../../assets/originals/7d63593fbcab9578fc36975a14ce1694059578b6b07c1c957b688b4069c08b10.png)
+[Contexto 5](../../assets/originals/957d797069ca6fdb59b7dcf1c7c4a112d6957f4163332356d5dc7c2a95b533a4.png)
+[Contexto 6](../../assets/originals/4689a8fa54bdbf60805332b123ce7fac4b96cde187893bf6459531933178c5f9.png)
+[Contexto 7](../../assets/originals/2d2d1c9d37d88aaf5d8bfdcf7ba391f7a27555b0b00d5244f5e4e78202acc1be.png)
+[Contexto 8](../../assets/originals/4f419a99decda78121baacedf3e7a215b88e3241c65d3c9132f7d9a95b703040.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/991ebd8a8d8d955a396a876cb41210bfc1f65dd100ecba897d3532fa624053c8.png)
+
+```text
+nunes, [2026.12.17 21:42]
+[ Foto ]
+
+Nuno Soares, [2026.12.17 21:42]
+0.03
+
+Theodore, [2026.12.17 21:42]
+👍👍👍
+
+Lana, [2026.12.17 21:42]
+[ Arquivo : IMG_2872.jpg ]
+
+mariana, [2026.12.17 21:42]
+0.71 obrigada 😃
+
+Alice, [2026.12.17 21:42]
+[ Foto ]
+
+Andrea Bispo, [2026.12.17 21:42]
+0.21 obrigado.
+
+barata, [2026.12.17 21:42]
+Obrigada
+
+nunes, [2026.12.17 21:42]
+Obrigado Teodoro
+
+Gustavo Gomes, [2026.12.17 21:42]
+obrigado theodore
+
+MORETTO, [2026.12.17 21:42]
+Valeu Theodore
+
+Brito, [2026.12.17 21:42]
+🙏
+
+Irailde, [2026.12.17 21:42]
+[ Foto ]
+
+kaue, [2026.12.17 21:42]
+Boa noite
+
+Junior Almeida, [2026.12.17 21:42]
+Qual número da sorte mesmo
+
+Junior Almeida, [2026.12.17 21:42]
+88,
+
+santos, [2026.12.17 21:42]
+obrigado Theodore
+
+Denis Cabral, [2026.12.17 21:42]
+música e dança, viajar, praias com águas quentes, futebol e voley na praia, muita dança e muita música, dicoteca, disco, e claro, muitos destilados com música alta. Malibu, caipirinha, Amarguinha, St. Remy, Amarula, Mojito, enfim, beber e dançar na praia, isso tudo e comendo bastante frutas na praia
+
+cabeça, [2026.12.17 21:42]
+[ Foto ]
+
+Marlon Domingues, [2026.12.17 21:42]
+obrigado Theodore
+
+Iuliana Sacara, [2026.12.17 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f419a99decda78121baacedf3e7a215b88e3241c65d3c9132f7d9a95b703040.png)
+[Contexto 2](../../assets/originals/67e9ac2188e5b4ff42c222839a542d8d9690ded92ac349154ae8460efc13f7ee.png)
+[Contexto 3](../../assets/originals/4ff0116dd815ef8ad2315aa3295330963bb05865926fb70dfed8a568e391de38.png)
+[Contexto 4](../../assets/originals/d055f5b4dafda6ed644450c65843e4e09c55df7924e579713249b43942d6949f.png)
+[Contexto 5](../../assets/originals/011498a0ff5c1c6c76c572f12155e4e610089d3e24c0bb82c5e205e146809c1f.png)
+[Contexto 6](../../assets/originals/84140b61846d69a3fb124e8fd47fc41fd0074c203cf6cb0e8ca81e651e01f120.png)
+[Contexto 7](../../assets/originals/1dc5a23ce792d76d6eb3b22848800354e456e485391353b2dd24b48709b997ff.png)
+[Contexto 8](../../assets/originals/991ebd8a8d8d955a396a876cb41210bfc1f65dd100ecba897d3532fa624053c8.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/2b78ed2f50e6d6b8d0e8cf8f5f15916511b633d59c101d33db7f92af762116fb.png)
+
+```text
+Vanessa Cardoso, [2026.12.17 21:41]
+[ Foto ]
+
+cabeça, [2026.12.17 21:41]
+0,76
+
+Rodrigo Carvalho, [2026.12.17 21:41]
+0,01 😅🤦🏻‍♂️
+
+Ediney007, [2026.12.17 21:41]
+obrigado
+
+santos, [2026.12.17 21:41]
+0.13
+
+Maria, [2026.12.17 21:41]
+0.47
+
+Liliana, [2026.12.17 21:41]
+obrigada
+
+António Matias, [2026.12.17 21:41]
+obrigado
+
+Robenilza, [2026.12.17 21:41]
+Obrigada
+
+Ligia, [2026.12.17 21:41]
+Obrigado Theodore
+
+Tiago, [2026.12.17 21:41]
+0,64
+
+Alis, [2026.12.17 21:41]
+0.04😞
+
+seven, [2026.12.17 21:41]
+A juliana saiu o 088 tem direito a premio theodore
+
+GB25, [2026.12.17 21:41]
+0.03 obrigado
+
+Sílvia Diogo, [2026.12.17 21:41]
+0,97
+
+Ketiene, [2026.12.17 21:41]
+0.09
+
+michele, [2026.12.17 21:41]
+0.2 😁😂
+
+barata, [2026.12.17 21:41]
+Estou rica 0, 56 🙏🥰
+
+Tiago, [2026.12.17 21:41]
+Valeu Theodore
+
+maria quintinhas, [2026.12.17 21:41]
+067
+
+Francisca, [2026.12.17 21:41]
+[ Foto ]
+
+jhordan, [2026.12.17 21:41]
+0,87 😭
+
+nunes, [2026.12.17 21:42]
+[ Foto ]
+
+Nuno Soares, [2026.12.17 21:42]
+0.03
+
+Theodore, [2026.12.17 21:42]
+👍👍👍
+
+Lana, [2026.12.17 21:42]
+[ Arquivo : IMG_2872.jpg ]
+
+mariana, [2026.12.17 21:42]
+0.71 obrigada 😃
+
+Alice, [2026.12.17 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/991ebd8a8d8d955a396a876cb41210bfc1f65dd100ecba897d3532fa624053c8.png)
+[Contexto 2](../../assets/originals/0e459b286de6163aa0d29c14db3b8c282517bb15dc0d3d6ef34482ac63ae3843.png)
+[Contexto 3](../../assets/originals/2c804fdffe0681279db8974d4198808fab8f33397e4159abcfdef2d33abf4b63.png)
+[Contexto 4](../../assets/originals/d14709bc9170be2af0a096709641c77cb2f2065cf6c499fdcd44ef2a385dbc42.png)
+[Contexto 5](../../assets/originals/eab4e946633d3db22a6bce99b3dc64d0a6ef1af2d4c5a0db3df519d3e554f9f7.png)
+[Contexto 6](../../assets/originals/a1a9cdd4a57e5c0d2c3fb2da11b31ae7f4dd425eb26ba2568dab7408c2e436ac.png)
+[Contexto 7](../../assets/originals/44b74c96fd2ad8efdcbb98f88e23ea6e86ba4a1821c35570359e49eb7965dc71.png)
+[Contexto 8](../../assets/originals/2b78ed2f50e6d6b8d0e8cf8f5f15916511b633d59c101d33db7f92af762116fb.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/26a7978caed111493cbf80c5525f6d01712dc4a291f6fce50f7d13f65a701511.png)
+
+```text
+carlos bastos, [2026.12.17 21:41]
+0.98
+
+Anna Sofia, [2026.12.17 21:41]
+0,59
+
+NENA, [2026.12.17 21:41]
+[ Arquivo : Screenshot_2026-12-17-18-41-06-903_uni.app.UNI09E60B7.jpg ]
+
+Amaral, [2026.12.17 21:41]
+0.85
+
+joao pedro, [2026.12.17 21:41]
+[ Foto ]
+
+Erick, [2026.12.17 21:41]
+0,31
+
+Ligia, [2026.12.17 21:41]
+0.5
+
+YARA VARELA, [2026.12.17 21:41]
+Parabéns
+
+Angela Sousa, [2026.12.17 21:41]
+0.1🫣
+
+Kátia, [2026.12.17 21:41]
+0.86
+
+Anna Sofia, [2026.12.17 21:41]
+[ Foto ]
+
+Amaral, [2026.12.17 21:41]
+Obrigado
+
+Albertino Costa, [2026.12.17 21:41]
+0,1 obrigado
+
+melo, [2026.12.17 21:41]
+0,41
+
+Sara Santos, [2026.12.17 21:41]
+0,05 obrigado Sr.Theodore
+
+Fernanda, [2026.12.17 21:41]
+0,81
+
+Vanessa Cardoso, [2026.12.17 21:41]
+[ Foto ]
+
+cabeça, [2026.12.17 21:41]
+0,76
+
+Rodrigo Carvalho, [2026.12.17 21:41]
+0,01 😅🤦🏻‍♂️
+
+Ediney007, [2026.12.17 21:41]
+obrigado
+
+santos, [2026.12.17 21:41]
+0.13
+
+Maria, [2026.12.17 21:41]
+0.47
+
+Liliana, [2026.12.17 21:41]
+obrigada
+
+António Matias, [2026.12.17 21:41]
+obrigado
+
+Robenilza, [2026.12.17 21:41]
+Obrigada
+
+Ligia, [2026.12.17 21:41]
+Obrigado Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b78ed2f50e6d6b8d0e8cf8f5f15916511b633d59c101d33db7f92af762116fb.png)
+[Contexto 2](../../assets/originals/a1cde18beaca7710389967137dc20cfbc121b07bbcfd03f9a4f20f9ac6b0d0c3.png)
+[Contexto 3](../../assets/originals/7df1e4f8687d3e2b38f69fe3ae7af32021d78b7e996f6f615b0a969a3276d64a.png)
+[Contexto 4](../../assets/originals/ed6df149aab8c3a76737994ec46bbdd5f5177f2e879afa304bfc18b7b55634ed.png)
+[Contexto 5](../../assets/originals/01f0892bba4a1a8bb05cbb4e3baf5c45171c69efe2b6ab22830e5dc436ded905.png)
+[Contexto 6](../../assets/originals/285cebeaa58711e03a66f27261d2d0efaecd24b9cc81343a34a6ceade335c8ac.png)
+[Contexto 7](../../assets/originals/06c7862617f69174e095d6264a5ba2b3bb5f316c74ab7d00a4b2e4360c055421.png)
+[Contexto 8](../../assets/originals/26a7978caed111493cbf80c5525f6d01712dc4a291f6fce50f7d13f65a701511.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/cdd5efb06aed9d50e33a08c99c81e37c6c240da90f57043b30a4b820bab809f3.png)
+
+```text
+Iuliana Sacara, [2026.12.17 21:41]
+[ Foto ]
+
+Laura, [2026.12.17 21:41]
+0,73
+
+Iuliana Sacara, [2026.12.17 21:41]
+0.88
+
+Jacyra Sebastião, [2026.12.17 21:41]
+0.41
+
+Cido, [2026.12.17 21:41]
+0.01 kkk
+
+Daisy, [2026.12.17 21:41]
+0,7
+
+Ana Silva, [2026.12.17 21:41]
+0.95
+
+Gustavo Gomes, [2026.12.17 21:41]
+esses códigos poderiam dar mais kkkk....tipo de 5 USDT pra cima
+
+Theodore, [2026.12.17 21:41]
+Hahaha, trata-te bem. Compra um veículo recreativo (autocaravana); andar de bicicleta a dar a volta ao mundo pode ser um pouco desconfortável.
+
+Gustavo Gomes, [2026.12.17 21:41]
+kkkk
+
+Jorgedias, [2026.12.17 21:41]
+[ Foto ]
+
+alan, [2026.12.17 21:41]
+0.91
+
+cris, [2026.12.17 21:41]
+0.13
+
+renato, [2026.12.17 21:41]
+0.20
+
+Gustavo Gomes, [2026.12.17 21:41]
+seria ótimo
+
+Said Ali, [2026.12.17 21:41]
+Obrigada Theodore 👏🙋😊
+
+maria quintinhas, [2026.12.17 21:41]
+[ Foto ]
+
+cabeça, [2026.12.17 21:41]
+0,73
+
+soraia, [2026.12.17 21:41]
+0,66
+
+carlos bastos, [2026.12.17 21:41]
+0.98
+
+Anna Sofia, [2026.12.17 21:41]
+0,59
+
+NENA, [2026.12.17 21:41]
+[ Arquivo : Screenshot_2026-12-17-18-41-06-903_uni.app.UNI09E60B7.jpg ]
+
+Amaral, [2026.12.17 21:41]
+0.85
+
+joao pedro, [2026.12.17 21:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/26a7978caed111493cbf80c5525f6d01712dc4a291f6fce50f7d13f65a701511.png)
+[Contexto 2](../../assets/originals/a9d8e3da40927833c23d635584f79238117a8470c386aa4ecac7d5005d59be39.png)
+[Contexto 3](../../assets/originals/814e6d15fa91f6ee963a87859f9f83f6285300a82f2b69eaf90ce9c9da6aff71.png)
+[Contexto 4](../../assets/originals/c331f8f0d4084346b346694c6b35cb45f6faf49e2b1655cca7caa4c0f3ac35f1.png)
+[Contexto 5](../../assets/originals/6467aab4751054053ad92fe19a5531075edc25b8b3b6e36218c37065404199e4.png)
+[Contexto 6](../../assets/originals/819c0cdb8511043cb32121a7ab4ec820bf3336d7379c193e1ffba5699c6f5314.png)
+[Contexto 7](../../assets/originals/68b8f2ee81b85efc62de66061c9cd9c76ae4ac180b3aa7d83e42d932304af5ae.png)
+[Contexto 8](../../assets/originals/cdd5efb06aed9d50e33a08c99c81e37c6c240da90f57043b30a4b820bab809f3.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/f6685e7ecf991579af1563e91f6be52bd4b4451a20cfbea3cf924e35f1dc6681.png)
+
+```text
+Machado, [2026.12.17 21:40]
+.67
+
+Tiago, [2026.12.17 21:40]
+0.64
+
+Martins, [2026.12.17 21:40]
+0.81
+
+OC, [2026.12.17 21:40]
+0,93
+
+Suely Domingues, [2026.12.17 21:40]
+0,03
+
+Mariana, [2026.12.17 21:40]
+0.34
+
+João Batista, [2026.12.17 21:40]
+0.52
+
+Simão, [2026.12.17 21:40]
+0.68
+
+Said Ali, [2026.12.17 21:40]
+[ Foto ]
+
+Dulce, [2026.12.17 21:40]
+0.94
+
+Ramos, [2026.12.17 21:40]
+0.65
+
+Marlon Domingues, [2026.12.17 21:40]
+[ Foto ]
+
+António Matias, [2026.12.17 21:41]
+0.56
+
+Tiago, [2026.12.17 21:41]
+obrigado
+
+Sónia, [2026.12.17 21:41]
+0.80
+
+Rick, [2026.12.17 21:41]
+0.7
+
+Jorgedias, [2026.12.17 21:41]
+um dia mais tarde, claro.... primeiro conseguir trabalhar remotamente e com o dinheiro também dá Timi conseguir fazer esse feito na minha vida
+
+Pedro Azevedo, [2026.12.17 21:41]
+0.74
+
+Iuliana Sacara, [2026.12.17 21:41]
+[ Foto ]
+
+Laura, [2026.12.17 21:41]
+0,73
+
+Iuliana Sacara, [2026.12.17 21:41]
+0.88
+
+Jacyra Sebastião, [2026.12.17 21:41]
+0.41
+
+Cido, [2026.12.17 21:41]
+0.01 kkk
+
+Daisy, [2026.12.17 21:41]
+0,7
+
+Ana Silva, [2026.12.17 21:41]
+0.95
+
+Gustavo Gomes, [2026.12.17 21:41]
+esses códigos poderiam dar mais kkkk....tipo de 5 USDT pra cima
+
+Theodore, [2026.12.17 21:41]
+Hahaha, trata-te bem. Compra um veículo recreativo (autocaravana); andar de bicicleta a dar a volta ao mundo pode ser um pouco desconfortável.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cdd5efb06aed9d50e33a08c99c81e37c6c240da90f57043b30a4b820bab809f3.png)
+[Contexto 2](../../assets/originals/20c60c4bec8b20c4649aa848233ec8458a712b0ff12ea3179a907442f7fe4986.png)
+[Contexto 3](../../assets/originals/9feabf43fdb4fa47a6144cd66541448b3cd8495ac85ef0476940a28d1930087f.png)
+[Contexto 4](../../assets/originals/ba273ebbb33f36916c64fbb34f45e6663fc65343c40700a8aca5c4c2de17c596.png)
+[Contexto 5](../../assets/originals/6bfabbe3722c1168ff5a8f6737f657579f4beba09c5969ddaa46ab51b5c845ae.png)
+[Contexto 6](../../assets/originals/f1ab08faa45aa635dbe5a091b4fc86e2679e78030f3582c7ed1abd660aef500b.png)
+[Contexto 7](../../assets/originals/18814c7fabae872d2d4ba03cced5a33889a9aa23c78bc57a9db68e6b9ad49b2d.png)
+[Contexto 8](../../assets/originals/f6685e7ecf991579af1563e91f6be52bd4b4451a20cfbea3cf924e35f1dc6681.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/3551febe7ef167f38be6de65ee54a826a9c5c282a2f9e92e7e3a5a7bcecaed74.png)
+
+```text
+Gabriel, [2026.12.17 21:39]
+Exato
+
+Erick, [2026.12.17 21:39]
+Vamos
+
+Alexandra Salvador, [2026.12.17 21:39]
+sem esse sentido a vida não vale a pena ser vivida
+
+Martins, [2026.12.17 21:39]
+vamos
+
+melo, [2026.12.17 21:39]
+Bora com tudo crescer ainda mais essa família ☘️🙌
+
+Theodore, [2026.12.17 21:39]
+👍👍👍
+
+roxana montes, [2026.12.17 21:39]
+Claro que sim
+
+Albertino Costa, [2026.12.17 21:39]
+É isso ai
+
+cintia cortes, [2026.12.17 21:39]
+🙏🏽🙏🏽
+
+jorge ssntos, [2026.12.17 21:39]
+vamos
+
+cabeça, [2026.12.17 21:39]
+👊🙏
+
+Mariana, [2026.12.17 21:39]
+boa
+
+Odália, [2026.12.17 21:39]
+Olá boa noite a to
+
+Andrea Bispo, [2026.12.17 21:39]
+👍
+
+Theodore, [2026.12.17 21:40]
+Código da sorte: 097315
+
+Dulce, [2026.12.17 21:40]
+Ioga, meditação, pilates
+
+Adaisa, [2026.12.17 21:40]
+bora lá vamos
+
+seven, [2026.12.17 21:40]
+eu gosto de falar várias línguas.  É muito bom.ja falo 7.
+
+Salomé, [2026.12.17 21:40]
+dar a volta ao mundo numa bicicleta da Timi é que é 😜
+
+Alexandre Souza - Brasil, [2026.12.17 21:40]
+😂
+
+Natalya 🌺, [2026.12.17 21:40]
+0.16
+
+Theodore, [2026.12.17 21:40]
+🙊🙊Muito fixe.
+
+Marlon Domingues, [2026.12.17 21:40]
+0.34
+
+Sónia Santos, [2026.12.17 21:40]
+😆🤣😆
+
+Gustavo Gomes, [2026.12.17 21:40]
+0.52
+
+Papi, [2026.12.17 21:40]
+0.07
+
+YARA VARELA, [2026.12.17 21:40]
+0.85
+
+Paulo, [2026.12.17 21:40]
+0,92
+
+Machado, [2026.12.17 21:40]
+.67
+
+Tiago, [2026.12.17 21:40]
+0.64
+
+Martins, [2026.12.17 21:40]
+0.81
+
+OC, [2026.12.17 21:40]
+0,93
+
+Suely Domingues, [2026.12.17 21:40]
+0,03
+
+Mariana, [2026.12.17 21:40]
+0.34
+
+João Batista, [2026.12.17 21:40]
+0.52
+
+Simão, [2026.12.17 21:40]
+0.68
+
+Said Ali, [2026.12.17 21:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f6685e7ecf991579af1563e91f6be52bd4b4451a20cfbea3cf924e35f1dc6681.png)
+[Contexto 2](../../assets/originals/3e0180c03fa27f733fca29be9cfa68e3c347b448f41612ebed90ce3043cd39c3.png)
+[Contexto 3](../../assets/originals/1bd846d49efec9284f4bbfa42c058753cace873541830c7452c89b920a222b67.png)
+[Contexto 4](../../assets/originals/c9a61f9f1c3a1c9cae5f1e39283915633dad79dd7e00022fc957bd034b47e9b7.png)
+[Contexto 5](../../assets/originals/8a844a7261b4b62ec5ac83f21a47c55f35c5936ee7577f76e2852ea517a7a029.png)
+[Contexto 6](../../assets/originals/10ebbcafa219d1d5365b1040c842dc7a1932d6b017822dfa33152b15bd2bb0ff.png)
+[Contexto 7](../../assets/originals/95cd76b5f5d0ce7ea5ff98c4b4a4c3f1eb9520d9005a97269b31afb45c64baa7.png)
+[Contexto 8](../../assets/originals/3551febe7ef167f38be6de65ee54a826a9c5c282a2f9e92e7e3a5a7bcecaed74.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/0bd579c68d90c3ae43f38b5fbbcd4cf610b8830e930589956016e24013b1a8be.png)
+
+```text
+Theodore, [2026.12.17 21:38]
+Considero que o sentido da vida está em explorar constantemente o desconhecido e experimentar coisas novas, descobrindo o prazer da vida na exploração, apreciando o processo nas coisas que amamos e tornando cada dia pleno e com sentido.
+
+Elizângela 0linda, [2026.12.17 21:38]
+fala sobre a time em minha viajem
+
+paulo h, [2026.12.17 21:38]
+Com certeza jovem !
+
+Ferr.:, [2026.12.17 21:38]
+Sim
+
+Adaisa, [2026.12.17 21:38]
+viajar com meu marido para pais inteiro
+
+Ilto, [2026.12.17 21:38]
+aventura conhecendo novos lugares
+
+ina, [2026.12.17 21:38]
+viajar
+
+michele, [2026.12.17 21:38]
+sim
+
+João Batista, [2026.12.17 21:38]
+Morar sozinho
+
+Sara Santos, [2026.12.17 21:38]
+sim,claro
+
+santos, [2026.12.17 21:38]
+ajudar as crianças que ta sem comida e sem abrigo
+
+Lana, [2026.12.17 21:39]
+👍
+
+Irailde, [2026.12.17 21:39]
+O que eu gosto muito é de fazer compras.
+
+Theodore, [2026.12.17 21:39]
+Por isso, vamos ganhar bem dinheiro — pela nossa família e pelos nossos hobbies.
+
+Angela Sousa, [2026.12.17 21:39]
+Com certeza
+
+kaue, [2026.12.17 21:39]
+Poeta
+
+Dora, [2026.12.17 21:39]
+qjuerooooo
+
+Ediney007, [2026.12.17 21:39]
+com certeza
+
+OC, [2026.12.17 21:39]
+💪
+
+Sílvia Diogo, [2026.12.17 21:39]
+👏👏👏👏👏👏
+
+Gustavo Gomes, [2026.12.17 21:39]
+vamos
+
+Tiago, [2026.12.17 21:39]
+exatamente
+
+Jorgedias, [2026.12.17 21:39]
+eu estou a formar -me precisamente para dar uma volta ao mundo em autocaravana
+
+Lana, [2026.12.17 21:39]
+👍
+
+Tania Martins, [2026.12.17 21:39]
+🙏🏼🙏🏼🙏🏼🙏🏼🙏🏼
+
+Gabriel, [2026.12.17 21:39]
+Exato
+
+Erick, [2026.12.17 21:39]
+Vamos
+
+Alexandra Salvador, [2026.12.17 21:39]
+sem esse sentido a vida não vale a pena ser vivida
+
+Martins, [2026.12.17 21:39]
+vamos
+
+melo, [2026.12.17 21:39]
+Bora com tudo crescer ainda mais essa família ☘️🙌
+
+Theodore, [2026.12.17 21:39]
+👍👍👍
+
+roxana montes, [2026.12.17 21:39]
+Claro que sim
+
+Albertino Costa, [2026.12.17 21:39]
+É isso ai
+
+cintia cortes, [2026.12.17 21:39]
+🙏🏽🙏🏽
+
+jorge ssntos, [2026.12.17 21:39]
+vamos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3551febe7ef167f38be6de65ee54a826a9c5c282a2f9e92e7e3a5a7bcecaed74.png)
+[Contexto 2](../../assets/originals/8258d8b47f56eb8cdd7992bf33219d1128cc6a9c1c91483b5463143fe689dac4.png)
+[Contexto 3](../../assets/originals/71ebd45aafb503f19bdd388e9901543729c36678ea5ae8735696717d37944b0a.png)
+[Contexto 4](../../assets/originals/1fa5b74fa890c0405446413991590dd90d7c2db49b52f5f7b3bc257d37671736.png)
+[Contexto 5](../../assets/originals/8cc63f2d9efbd4a81477bb1ce9f571004f3dca03cbc215a688726e90ac2185d1.png)
+[Contexto 6](../../assets/originals/f608d0839524573a665d8c4b5336ca7100fdf4fe55c671a751a57048eb6d0a96.png)
+[Contexto 7](../../assets/originals/8eff214a056e720e6c2bf89bf51db9165912b41448fae9ab333c49f7c032cdca.png)
+[Contexto 8](../../assets/originals/0bd579c68d90c3ae43f38b5fbbcd4cf610b8830e930589956016e24013b1a8be.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/946b7d699d11ac9ba62865e80f7b428702b87c063a034d0b09f6119257c58c7d.png)
+
+```text
+Ligia, [2026.12.17 21:37]
+viajar
+
+melo, [2026.12.17 21:37]
+Viajar
+
+Zuleica, [2026.12.17 21:37]
+viajar
+
+Suely Domingues, [2026.12.17 21:37]
+Amo praia
+
+Alessandro, [2026.12.17 21:37]
+solta pipa
+
+Minda, [2026.12.17 21:37]
+viajar
+
+Machado, [2026.12.17 21:37]
+gosto de fazer doces
+
+Arlinda, [2026.12.17 21:37]
+cozinhar
+
+Marlon Domingues, [2026.12.17 21:37]
+viajar
+
+Gouveia, [2026.12.17 21:37]
+viajar
+
+cintia cortes, [2026.12.17 21:37]
+[ Foto ]
+
+alan, [2026.12.17 21:37]
+jogar com os amigos
+
+Paulo, [2026.12.17 21:37]
+Gostaria de fazer parapente, asa delta, escalada. rapel. Também gostaria de fazer outros desportos radicais
+
+Manuel Duarte, [2026.12.17 21:37]
+dar a volta ao mundo numa Timi 🚴
+
+Machado, [2026.12.17 21:38]
+viajar também
+
+Elena Sirbu, [2026.12.17 21:38]
+viajar
+
+cintia cortes, [2026.12.17 21:38]
+Tenho amigo que salta
+
+Preciosa Correia, [2026.12.17 21:38]
+passear na praia ouvir boa música , já não tenho idade para grandes aventuras
+
+cris, [2026.12.17 21:38]
+praia é tudo de bom
+
+Rick, [2026.12.17 21:38]
+fazer tatuagens
+
+Luciana Monteiro, [2026.12.17 21:38]
+viajar muito
+
+Jacyra Sebastião, [2026.12.17 21:38]
+Até parece
+
+Nuno Soares, [2026.12.17 21:38]
+viajar
+
+Ana Mar, [2026.12.17 21:38]
+viajar
+
+maria quintinhas, [2026.12.17 21:38]
+eu gosto de faser compras kkkkkk
+
+carla, [2026.12.17 21:38]
+Ginásio toda a semana
+
+Alis, [2026.12.17 21:38]
+quero levar meus filhos a conhecer a neve
+
+Regina Marcelo, [2026.12.17 21:38]
+viajar
+
+Theodore, [2026.12.17 21:38]
+Considero que o sentido da vida está em explorar constantemente o desconhecido e experimentar coisas novas, descobrindo o prazer da vida na exploração, apreciando o processo nas coisas que amamos e tornando cada dia pleno e com sentido.
+
+Elizângela 0linda, [2026.12.17 21:38]
+fala sobre a time em minha viajem
+
+paulo h, [2026.12.17 21:38]
+Com certeza jovem !
+
+Ferr.:, [2026.12.17 21:38]
+Sim
+
+Adaisa, [2026.12.17 21:38]
+viajar com meu marido para pais inteiro
+
+Ilto, [2026.12.17 21:38]
+aventura conhecendo novos lugares
+
+ina, [2026.12.17 21:38]
+viajar
+
+michele, [2026.12.17 21:38]
+sim
+
+João Batista, [2026.12.17 21:38]
+Morar sozinho
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0bd579c68d90c3ae43f38b5fbbcd4cf610b8830e930589956016e24013b1a8be.png)
+[Contexto 2](../../assets/originals/3c2a49655202dcb88e409b96fb8f9d1e35448ad3e31b3f7f8ae849e07d20ea6d.png)
+[Contexto 3](../../assets/originals/ead90e1857945ceab70904f5926474a949b232acee5cc6c79d44e5789a77bd3d.png)
+[Contexto 4](../../assets/originals/56e982b13b5e45704bfc634ada28365e5a809797eb0356b79c2335963bd4cff0.png)
+[Contexto 5](../../assets/originals/208294ed8b1bad89d40f9b7c3acb1c3cb9906f23c2a49035e35ac76a18cba0bb.png)
+[Contexto 6](../../assets/originals/e9d5825005f597aeae6f6da105b9a41f5d4841d5e014a9416ae0829bbdf8d025.png)
+[Contexto 7](../../assets/originals/e36545cc835b08635a6c49e6d0c0af473656c6810f1107ad8d711c3745a06c77.png)
+[Contexto 8](../../assets/originals/946b7d699d11ac9ba62865e80f7b428702b87c063a034d0b09f6119257c58c7d.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/d48efc1ca7a44fa5947e9d2e53ff3db7d21216601652ed3f5db6dfa04fe8f284.png)
+
+```text
+Tania Martins, [2026.12.17 21:36]
+😍
+
+Arsénia Brandão, [2026.12.17 21:36]
+viajar
+
+Alexandra Salvador, [2026.12.17 21:36]
+😂😂😂😂😊
+
+barata, [2026.12.17 21:36]
+O meu e cozinha
+
+Victor, [2026.12.17 21:36]
+Meu hobbie é dormi, bem bom 💤
+
+renato, [2026.12.17 21:36]
+👏
+
+marinho, [2026.12.17 21:36]
+btt
+
+Marco, [2026.12.17 21:36]
+ciclismo, atletismo
+
+Cido, [2026.12.17 21:36]
+gravação 
+musical home studio
+
+Silvia Marjineanu, [2026.12.17 21:36]
+viajar
+
+Junior Almeida, [2026.12.17 21:36]
+Cantar
+
+Elizângela 0linda, [2026.12.17 21:36]
+viajar
+
+Andrei Marjineanu, [2026.12.17 21:37]
+viajar
+
+Mariana, [2026.12.17 21:37]
+uma boa noite de sono já é luxo... kkkk
+
+Boy on Fleek, [2026.12.17 21:37]
+É o que eu mais quero.. 
+o Conforto 😉👌🏾
+
+Cristiano, [2026.12.17 21:37]
+comer
+
+Tania Martins, [2026.12.17 21:37]
+capoeira 😃
+
+nunes, [2026.12.17 21:37]
+Viajar
+
+Ediney007, [2026.12.17 21:37]
+viajar
+
+Ferr.:, [2026.12.17 21:37]
+Conta grana 💰
+
+Suely Domingues, [2026.12.17 21:37]
+Gosto de ajudar pessoas, viajar
+
+barata, [2026.12.17 21:37]
+Cozinhar
+
+Gicu, [2026.12.17 21:37]
+viajar
+
+Sílvia Diogo, [2026.12.17 21:37]
+o meu hobbies é mais terapêutico, faço tricô e crochê 🥰
+
+Miguel Brandão, [2026.12.17 21:37]
+Viajar
+
+Alexandra Salvador, [2026.12.17 21:37]
+fazer caminhada na praia
+
+Elena Marjineanu, [2026.12.17 21:37]
+viajar
+
+Tiago, [2026.12.17 21:37]
+viajar pra Dubai
+
+Gabriel, [2026.12.17 21:37]
+Concordo
+
+Angela Sousa, [2026.12.17 21:37]
+Meu hobbie é trabalhar e depois dormir bem kkk
+
+Ligia, [2026.12.17 21:37]
+viajar
+
+melo, [2026.12.17 21:37]
+Viajar
+
+Zuleica, [2026.12.17 21:37]
+viajar
+
+Suely Domingues, [2026.12.17 21:37]
+Amo praia
+
+Alessandro, [2026.12.17 21:37]
+solta pipa
+
+Minda, [2026.12.17 21:37]
+viajar
+
+Machado, [2026.12.17 21:37]
+gosto de fazer doces
+
+Arlinda, [2026.12.17 21:37]
+cozinhar
+
+Marlon Domingues, [2026.12.17 21:37]
+viajar
+
+Gouveia, [2026.12.17 21:37]
+viajar
+
+cintia cortes, [2026.12.17 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/946b7d699d11ac9ba62865e80f7b428702b87c063a034d0b09f6119257c58c7d.png)
+[Contexto 2](../../assets/originals/6efe5f5de18e4f3f1e89373cc99e20da72f7853b82b4ad35a63d4de61e48e187.png)
+[Contexto 3](../../assets/originals/79d96d3e5c038b26fc3c6d1878702e5b2f7125d2ccbb691b1655b17dceaf388f.png)
+[Contexto 4](../../assets/originals/a9ed9ef103fdef22de6183838ea83bd8f2edf3132e490a3496b65b955400c176.png)
+[Contexto 5](../../assets/originals/2d733d20cf5057743f355d295fca57fd24637a7e002a129cde640a539245aa61.png)
+[Contexto 6](../../assets/originals/214fcb93e6be4a5b6b10f682d435644d8a74fe20f8875ce9406457ab140e5eb0.png)
+[Contexto 7](../../assets/originals/02ae30afffd197447e56067a56e7d12ec64508121eaf57882dad4bb20b07c390.png)
+[Contexto 8](../../assets/originals/d48efc1ca7a44fa5947e9d2e53ff3db7d21216601652ed3f5db6dfa04fe8f284.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/1dd9ca4e35d5f8e172b15ec41213da19d03aba1fba3c2b0c58d7a8e83fb7f627.png)
+
+```text
+Rodrigo Carvalho, [2026.12.17 21:35]
+Quero um bom dinheiro para ir até a Inglaterra ter um churrasco na sua casa Theodore 😎
+
+Carla, [2026.12.17 21:35]
+Cinema
+
+Ferr.:, [2026.12.17 21:35]
+Kkkkkkk
+
+renato, [2026.12.17 21:35]
+Paraquedas era top
+
+MORETTO, [2026.12.17 21:35]
+Gosto de fazer exercícios como corrida na areia
+
+santos, [2026.12.17 21:35]
+eu era umas ferias
+
+costa, [2026.12.17 21:35]
+Fazer um cruzeiro 🚢
+
+Gabriel, [2026.12.17 21:35]
+Ideias interessantes
+
+Lana, [2026.12.17 21:35]
+🤪🤣🤪🤣
+
+cabeça, [2026.12.17 21:35]
+eu ajuda quem precisa os sem abrigo
+
+Ferr.:, [2026.12.17 21:35]
+[ Foto ]
+
+paulo h, [2026.12.17 21:36]
+[ Foto ]
+
+Theodore, [2026.12.17 21:36]
+Podem falar dos vossos hobbies. Os demasiado excitantes não precisam de ser ditos.
+
+Carlos Brandão, [2026.12.17 21:36]
+😜
+
+Marlon Domingues, [2026.12.17 21:36]
+👏
+
+Ferr.:, [2026.12.17 21:36]
+Artes marciais
+
+Cristiano, [2026.12.17 21:36]
+lol
+
+Denis Cabral, [2026.12.17 21:36]
+2 sonhos modestos, eu tenho:
+assistir uma aurora boreal e 
+nadar, mergulhar e abraçar uma golfinha e uma foquinha
+
+Ferr.:, [2026.12.17 21:36]
+Capoeira
+
+kaue, [2026.12.17 21:36]
+Viajar muito
+
+Frank, [2026.12.17 21:36]
+eu quero ajudar às crianças de mosanbiqui
+
+Sónia Santos, [2026.12.17 21:36]
+boxe
+
+Tania Martins, [2026.12.17 21:36]
+😍
+
+Arsénia Brandão, [2026.12.17 21:36]
+viajar
+
+Alexandra Salvador, [2026.12.17 21:36]
+😂😂😂😂😊
+
+barata, [2026.12.17 21:36]
+O meu e cozinha
+
+Victor, [2026.12.17 21:36]
+Meu hobbie é dormi, bem bom 💤
+
+renato, [2026.12.17 21:36]
+👏
+
+marinho, [2026.12.17 21:36]
+btt
+
+Marco, [2026.12.17 21:36]
+ciclismo, atletismo
+
+Cido, [2026.12.17 21:36]
+gravação 
+musical home studio
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d48efc1ca7a44fa5947e9d2e53ff3db7d21216601652ed3f5db6dfa04fe8f284.png)
+[Contexto 2](../../assets/originals/e8c3c4010c4a624a1192e794733f51a806cb74c89df1800e756c9336f04d2d1c.png)
+[Contexto 3](../../assets/originals/a50c8c8af43f3facfcc6b1e04e1948755651c3748b5eff62459e76d834e03677.png)
+[Contexto 4](../../assets/originals/69bd92aabc8aff79af205a07d9e0de231ef68440c3ddb149206cad868cd92275.png)
+[Contexto 5](../../assets/originals/6d518972f2b019f46b641779270bfda7d4620762f6dc66762157143e8ffa0b19.png)
+[Contexto 6](../../assets/originals/939f4a19c5c8ffecd9d98bd885c641316c6d1f4c0a88f39debc8766fc5f9d538.png)
+[Contexto 7](../../assets/originals/aa6061f4cc32cf84fc993aa4feec8f07d0f7cbf84550ba9ff9a5f56399b4032e.png)
+[Contexto 8](../../assets/originals/1dd9ca4e35d5f8e172b15ec41213da19d03aba1fba3c2b0c58d7a8e83fb7f627.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/e15570ab21b593763158cd9bcc2c8248e5a1f56ac0ad293ff1aa493840248642.png)
+
+```text
+Victor, [2026.12.17 21:34]
+Boa noite timi
+
+susana, [2026.12.17 21:34]
+nem pensar
+
+risi loja, [2026.12.17 21:34]
+Ahahah
+
+Jorgedias, [2026.12.17 21:34]
+🤣🤣🤣🤣
+
+Maria, [2026.12.17 21:34]
+é para sermos criativos
+
+michele, [2026.12.17 21:34]
+🤣🤣🤣
+
+Sandra sousa, [2026.12.17 21:34]
+desejo que realize seus sonhos Theodoro
+
+paulo h, [2026.12.17 21:34]
+Vamos fazer hopejump !!
+
+maria quintinhas, [2026.12.17 21:34]
+theodore se quer ver o fim da terra venha visitar o algarve  sagres e o fim da terra
+
+Gustavo Gomes, [2026.12.17 21:34]
+bung jump,   paraquedas e tal
+
+Cristina, [2026.12.17 21:34]
+Boa noite TIMI
+
+Nilza Batista, [2026.12.17 21:34]
+boa noite timi
+
+Machado, [2026.12.17 21:34]
+já eu gosto de dançar 💃🏻💃🏻💃🏻💃🏻
+
+Fernando, [2026.12.17 21:34]
+Theodore, me leva?
+
+michele, [2026.12.17 21:35]
+vamos dançar kkkkk
+
+Adaisa, [2026.12.17 21:35]
+😅😅😅😅😅😅
+
+seven, [2026.12.17 21:35]
+eu mandava muitas pessoas pro fim da terra de boa vontade😅🤣
+
+Alexandra Salvador, [2026.12.17 21:35]
+😍😍😍
+
+Gustavo Gomes, [2026.12.17 21:35]
+eu gosto de motas
+
+Theodore, [2026.12.17 21:35]
+KKK
+
+melo, [2026.12.17 21:35]
+Pular de paraquedas é top demais 😅
+
+Andrea Bispo, [2026.12.17 21:35]
+Eu também tenho o mesmo sonho. 🤔
+
+Gustavo Gomes, [2026.12.17 21:35]
+viajar de motas
+
+Carla, [2026.12.17 21:35]
+Eu ouvir musicas
+
+Lana, [2026.12.17 21:35]
+🤣🤣🤣🤣
+
+Theodore, [2026.12.17 21:35]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.17 21:35]
+Quero um bom dinheiro para ir até a Inglaterra ter um churrasco na sua casa Theodore 😎
+
+Carla, [2026.12.17 21:35]
+Cinema
+
+Ferr.:, [2026.12.17 21:35]
+Kkkkkkk
+
+renato, [2026.12.17 21:35]
+Paraquedas era top
+
+MORETTO, [2026.12.17 21:35]
+Gosto de fazer exercícios como corrida na areia
+
+santos, [2026.12.17 21:35]
+eu era umas ferias
+
+costa, [2026.12.17 21:35]
+Fazer um cruzeiro 🚢
+
+Gabriel, [2026.12.17 21:35]
+Ideias interessantes
+
+Lana, [2026.12.17 21:35]
+🤪🤣🤪🤣
+
+cabeça, [2026.12.17 21:35]
+eu ajuda quem precisa os sem abrigo
+
+Ferr.:, [2026.12.17 21:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b366bd0f7753b1739390ae2052c9cb7d0e2d5b6acb84d697112e06c67c6d3cd.png)
+[Contexto 2](../../assets/originals/1085582d1c6ca491b59d678c89d20800748bf312c877675d6a37bb7f74734e3b.png)
+[Contexto 3](../../assets/originals/25cba6302b75dd29522a0377f4cb33473306b32463dd02e6076aca2a81b4e0a9.png)
+[Contexto 4](../../assets/originals/5f3eb10f0de07f7e2671739d0be72e8dcb114ba7b9167925cdd4a05c90cb3118.png)
+[Contexto 5](../../assets/originals/82e1f91c83a9b085bf1c719549ce7911c22588549e912c390882f7aeb40e1e60.png)
+[Contexto 6](../../assets/originals/db1a1559de71bde15f8bf92477d97f7597d428d52b10beffa5ac117fb86cdb6f.png)
+[Contexto 7](../../assets/originals/bbe46d706e1b44cb2e8d59efc133547b79c74c5ad83ab989703d7f6e269ecaec.png)
+[Contexto 8](../../assets/originals/e15570ab21b593763158cd9bcc2c8248e5a1f56ac0ad293ff1aa493840248642.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/dd841ad2dc248ae1a0028cac2e2d0b89c4d62f0a7186cf9de27c4f22ea3cf548.png)
+
+```text
+Ferr.:, [2026.12.17 21:33]
+[ Foto ]
+
+joao pedro, [2026.12.17 21:33]
+sim
+
+seven, [2026.12.17 21:33]
+meu hobbie é dormir
+
+Aliona, [2026.12.17 21:33]
+Eu já não tenho hobi o meu hobi só trabalho
+
+Ferr.:, [2026.12.17 21:33]
+Show
+
+barata, [2026.12.17 21:33]
+Me leva 🙏🥰
+
+Jacyra Sebastião, [2026.12.17 21:33]
+🙏
+
+Junior Almeida, [2026.12.17 21:33]
+Vem conhecer Brasil Theodoro
+
+Max, [2026.12.17 21:33]
+com 400000 se adianta
+
+Leonor, [2026.12.17 21:33]
+Sim
+
+Sónia, [2026.12.17 21:33]
+em 80 dias?
+
+Tania Martins, [2026.12.17 21:33]
+toppp 👏🏼👏🏼👏🏼 eu faço capoeira e gosto de tiro 🙂
+
+Anna Sofia, [2026.12.17 21:33]
+sim
+
+Daisy, [2026.12.17 21:33]
+Pode começar por Portugal
+
+cintia cortes, [2026.12.17 21:33]
+Eu tenho medo de altura 🤣
+
+costa, [2026.12.17 21:33]
+Eu quero 💪
+
+melo, [2026.12.17 21:33]
+O meu é uma autocaravana, viajar o mundo todo 🍀
+
+Theodore, [2026.12.17 21:33]
+O que eu quero dizer com desportos intensos e emocionantes são desportos radicais. Não pensem em coisas disparatadas.
+
+Lana, [2026.12.17 21:33]
+Eu também, não esquece levar me também 🤣🥰
+
+Paulo Ramalho, [2026.12.17 21:33]
+mergulho adorava fazer  e paraquedismo top
+
+Ana, [2026.12.17 21:34]
+😂😂😂😂😂
+
+Victor, [2026.12.17 21:34]
+Boa noite timi
+
+susana, [2026.12.17 21:34]
+nem pensar
+
+risi loja, [2026.12.17 21:34]
+Ahahah
+
+Jorgedias, [2026.12.17 21:34]
+🤣🤣🤣🤣
+
+Maria, [2026.12.17 21:34]
+é para sermos criativos
+
+michele, [2026.12.17 21:34]
+🤣🤣🤣
+
+Sandra sousa, [2026.12.17 21:34]
+desejo que realize seus sonhos Theodoro
+
+paulo h, [2026.12.17 21:34]
+Vamos fazer hopejump !!
+
+maria quintinhas, [2026.12.17 21:34]
+theodore se quer ver o fim da terra venha visitar o algarve  sagres e o fim da terra
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/911e389859adcb9145795f5c984c3174b5295f1d7a3e95dbffe71fe18aec675a.png)
+[Contexto 2](../../assets/originals/0cddab3cd490b0a5ff6091e42b944ce7f04be3683b3624c2f9e2fd6fd3905d34.png)
+[Contexto 3](../../assets/originals/a9466354fb2a8e5217152f17d29b35d51d6936b4b6cc163d4e57d89b5517b7ae.png)
+[Contexto 4](../../assets/originals/1cb8fa604d40c17a5ccb3358edae8d21c450009b080f64f44c48211fc6059873.png)
+[Contexto 5](../../assets/originals/f6ea8206012f8e1ab3279fe4e3bedde9269e4dc1b6a5b4d6c511cac7dcad4140.png)
+[Contexto 6](../../assets/originals/64cc8fb34f880971c43332a56354773ffa2207cd709e1546a777acb9e7eafd4a.png)
+[Contexto 7](../../assets/originals/9876361a5116377d1ad7baea77bb4634b41d7ac0fd98ae3b1154596a04cd1073.png)
+[Contexto 8](../../assets/originals/dd841ad2dc248ae1a0028cac2e2d0b89c4d62f0a7186cf9de27c4f22ea3cf548.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/247f55e789e8eeb18e3d77038a8635c96214380a5fadbee90f78d157839d1a29.png)
+
+```text
+Zânia, [2026.12.17 21:32]
+sim
+
+Fernando, [2026.12.17 21:32]
+Não tem nada caro, o Real é que não vale nada.
+
+Paulo Ramalho, [2026.12.17 21:32]
+sim
+
+lopes, [2026.12.17 21:32]
+Sim
+
+Luiz, [2026.12.17 21:32]
+sim
+
+Andrea Bispo, [2026.12.17 21:32]
+Sim.  Obrigado.
+
+Tiago, [2026.12.17 21:32]
+@Theodore sim consegui tão sonhada liberdade financeira
+
+Tania Martins, [2026.12.17 21:32]
+o que fazes Theodore de desporto?
+
+Rodrigo Carvalho, [2026.12.17 21:32]
+[ Foto ]
+
+Gustavo, [2026.12.17 21:32]
+Sim
+
+Denis Cabral, [2026.12.17 21:32]
+CONHECER
+
+maria quintinhas, [2026.12.17 21:33]
+a saúde  vale mais que a furtuna toda do mundo
+
+melo, [2026.12.17 21:33]
+Gosto de esportes radicais 😅
+
+Salomé, [2026.12.17 21:33]
+[ Foto ]
+
+Ferr.:, [2026.12.17 21:33]
+Sim
+
+Adaisa, [2026.12.17 21:33]
+sim
+
+Claudia, [2026.12.17 21:33]
+sim
+
+Theodore, [2026.12.17 21:33]
+Por exemplo, escalada, paraquedismo e mergulho — gosto muito de todos. Também tenho um sonho: o meu sonho é dar a volta ao mundo.
+
+Miguel, [2026.12.17 21:33]
+Sim
+
+Alexandra Salvador, [2026.12.17 21:33]
+que tipo ?
+
+pedro, [2026.12.17 21:33]
+Claro que sim
+
+Ferr.:, [2026.12.17 21:33]
+[ Foto ]
+
+joao pedro, [2026.12.17 21:33]
+sim
+
+seven, [2026.12.17 21:33]
+meu hobbie é dormir
+
+Aliona, [2026.12.17 21:33]
+Eu já não tenho hobi o meu hobi só trabalho
+
+Ferr.:, [2026.12.17 21:33]
+Show
+
+barata, [2026.12.17 21:33]
+Me leva 🙏🥰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df2b9a301596545e4572d9e42577cdc6a346c72ac80163ea2163c8aef51a1ed2.png)
+[Contexto 2](../../assets/originals/6bf8951133c1b242892cf1fd940942d79f300daa4e398db54c48139d26dc59ec.png)
+[Contexto 3](../../assets/originals/06dcce23d3f911dd4f91c9c19519c0af14be389f042f6b48914a8139687d6c42.png)
+[Contexto 4](../../assets/originals/0e100a3ca7d89bd82a20167e619e698761d3019a04d8677842ff553678a01f3d.png)
+[Contexto 5](../../assets/originals/a5006c7b96a4d1fa6f936264a6afc18e2cbbfc6b8d52c3141ea184b4ce1bf8aa.png)
+[Contexto 6](../../assets/originals/8a160e42e93cb2cfd5053766e99a48a5c4f75be10b2ebcdb6c28fc7c55a69337.png)
+[Contexto 7](../../assets/originals/ac2f6cdcfcf20fd45311ce665c3edbdf71c6cb82b7a4c7d0e761e2fc32e02b51.png)
+[Contexto 8](../../assets/originals/247f55e789e8eeb18e3d77038a8635c96214380a5fadbee90f78d157839d1a29.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/30d559951117fec3017bf2c27b046bf1d3ceb380c0ebe3cd57b20f45084b9521.png)
+
+```text
+Luciana Monteiro, [2026.12.17 21:32]
+sim
+
+kawã, [2026.12.17 21:32]
+sim
+
+bi, [2026.12.17 21:32]
+Sim
+
+Adaisa, [2026.12.17 21:32]
+certo
+
+Jacyra Sebastião, [2026.12.17 21:32]
+Achei fofinho 🥰 essa resposta 
+Concordo 👍
+
+Cristina, [2026.12.17 21:32]
+sim
+
+cintia cortes, [2026.12.17 21:32]
+Sim verdade
+
+Filipe, [2026.12.17 21:32]
+sim
+
+Sílvia Diogo, [2026.12.17 21:32]
+verdade
+
+Da Silva, [2026.12.17 21:32]
+sim
+
+Ferr.:, [2026.12.17 21:32]
+Sim
+
+Minda, [2026.12.17 21:32]
+sim
+
+Hugo, [2026.12.17 21:32]
+sim
+
+Guilherme, [2026.12.17 21:32]
+ss
+
+Gilberto, [2026.12.17 21:32]
+Sim com certuaize
+
+Laura, [2026.12.17 21:32]
+sim
+
+Theodore, [2026.12.17 21:32]
+Também tenho muitos hobbies. Gosto de desportos intensos e emocionantes.
+
+Elisângela Gonçalves, [2026.12.17 21:32]
+sim
+
+Nuno, [2026.12.17 21:32]
+sim
+
+Michele, [2026.12.17 21:32]
+sim
+
+Ediney007, [2026.12.17 21:32]
+sim
+
+Alberto, [2026.12.17 21:32]
+certeza
+
+Maria, [2026.12.17 21:32]
+sim
+
+Liliana, [2026.12.17 21:32]
+sim
+
+Alexandre Souza - Brasil, [2026.12.17 21:32]
+sim
+
+Ivanete, [2026.12.17 21:32]
+sim
+
+Denis Cabral, [2026.12.17 21:32]
+eu só comecei acreditar depois de vpnhecer a TIMI 🤩 😇
+
+Ferr.:, [2026.12.17 21:32]
+Sim
+
+Soledade, [2026.12.17 21:32]
+Sim
+
+Solange, [2026.12.17 21:32]
+Com certeza !!!!
+
+Zânia, [2026.12.17 21:32]
+sim
+
+Fernando, [2026.12.17 21:32]
+Não tem nada caro, o Real é que não vale nada.
+
+Paulo Ramalho, [2026.12.17 21:32]
+sim
+
+lopes, [2026.12.17 21:32]
+Sim
+
+Luiz, [2026.12.17 21:32]
+sim
+
+Andrea Bispo, [2026.12.17 21:32]
+Sim.  Obrigado.
+
+Tiago, [2026.12.17 21:32]
+@Theodore sim consegui tão sonhada liberdade financeira
+
+Tania Martins, [2026.12.17 21:32]
+o que fazes Theodore de desporto?
+
+Rodrigo Carvalho, [2026.12.17 21:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/be49867a11b65ff093144c4713cce42c3f794a35818d33c9f5911854447308a2.png)
+[Contexto 2](../../assets/originals/88edec75cb895faa804019b51eeedb49c4471f2b727018da69b9a29a95939f63.png)
+[Contexto 3](../../assets/originals/9b8beef32538e2f024c16fbe59b625f639e2dca2db571fc53f3b376db0d0909c.png)
+[Contexto 4](../../assets/originals/042d672aa2cd5382159f7291d6696bb70b55743c8afb5c9593d84df8cc131557.png)
+[Contexto 5](../../assets/originals/c219435e5e28b2abf83526fbee639ff106fd23de665f8affb4f334a8c14bef93.png)
+[Contexto 6](../../assets/originals/90295331980dcf64553aaa79dde0baa9af1fe2577dcef73101863ff666502540.png)
+[Contexto 7](../../assets/originals/59845f4f2dc38353420500bdf85ff1f64562d4bec8d90d777361bc0421a55661.png)
+[Contexto 8](../../assets/originals/30d559951117fec3017bf2c27b046bf1d3ceb380c0ebe3cd57b20f45084b9521.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/2d367f0f0a7033d44f19b58721a3d834330070dfd11fefc145abef2f51480c48.png)
+
+```text
+Suely Domingues, [2026.12.17 21:31]
+sim
+
+Marta Domingos, [2026.12.17 21:31]
+sim
+
+jhordan, [2026.12.17 21:31]
+Sim
+
+Rutinha, [2026.12.17 21:31]
+sim
+
+YARA VARELA, [2026.12.17 21:31]
+sim
+
+Freitas, [2026.12.17 21:31]
+s
+
+Alexandra Salvador, [2026.12.17 21:31]
+concordo plenamente
+
+alan, [2026.12.17 21:31]
+sim
+
+Irailde, [2026.12.17 21:31]
+sim
+
+Tania Martins, [2026.12.17 21:31]
+sim
+
+Marlon Domingues, [2026.12.17 21:31]
+sim
+
+Alicia, [2026.12.17 21:31]
+Claro
+
+santos, [2026.12.17 21:31]
+sim
+
+sandra, [2026.12.17 21:31]
+Sim
+
+Rick, [2026.12.17 21:32]
+sim
+
+Luísa Montenegro, [2026.12.17 21:32]
+sim
+
+Tiago, [2026.12.17 21:32]
+Sim
+
+michele, [2026.12.17 21:32]
+sim
+
+cris, [2026.12.17 21:32]
+queria reconhecer meu diploma de mestre em educação no Brasil
+
+Juvenil, [2026.12.17 21:32]
+sim
+
+Suely Domingues, [2026.12.17 21:32]
+com certeza
+
+Albertino Costa, [2026.12.17 21:32]
+sim
+
+Cleitin, [2026.12.17 21:32]
+sim
+
+Dulce, [2026.12.17 21:32]
+Sempre
+
+Ricardo, [2026.12.17 21:32]
+Sim
+
+Alessandro, [2026.12.17 21:32]
+sim
+
+Natalya 🌺, [2026.12.17 21:32]
+sim
+
+Alis, [2026.12.17 21:32]
+queremos vir melhor
+
+Samuel, [2026.12.17 21:32]
+sim
+
+kaue, [2026.12.17 21:32]
+Sim
+
+Marcos, [2026.12.17 21:32]
+sim
+
+Amaral, [2026.12.17 21:32]
+Pois
+
+Welington, [2026.12.17 21:32]
+sim
+
+Luciana Monteiro, [2026.12.17 21:32]
+sim
+
+kawã, [2026.12.17 21:32]
+sim
+
+bi, [2026.12.17 21:32]
+Sim
+
+Adaisa, [2026.12.17 21:32]
+certo
+
+Jacyra Sebastião, [2026.12.17 21:32]
+Achei fofinho 🥰 essa resposta 
+Concordo 👍
+
+Cristina, [2026.12.17 21:32]
+sim
+
+cintia cortes, [2026.12.17 21:32]
+Sim verdade
+
+Filipe, [2026.12.17 21:32]
+sim
+
+Sílvia Diogo, [2026.12.17 21:32]
+verdade
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30d559951117fec3017bf2c27b046bf1d3ceb380c0ebe3cd57b20f45084b9521.png)
+[Contexto 2](../../assets/originals/0d02b57a9ee7e7e5c54560ae460fb398c5e3a010249b0dab44cbe64e43f492f8.png)
+[Contexto 3](../../assets/originals/099f94c457ca01aa955f563e3d9883b3cb0020ae1aee0575d0a6e7f39a541de7.png)
+[Contexto 4](../../assets/originals/1f8fc50f780b1a018709771aead5191e9bca50cccde663a6ba1987467606faf1.png)
+[Contexto 5](../../assets/originals/6594ac1e48805b4037ffb7663d6007635af8fea4c3d2e029f78defc6c64afe33.png)
+[Contexto 6](../../assets/originals/9058c35fba88ecb810c48182efabe89b4ee76b2d8af8e260bfebd27740bceb98.png)
+[Contexto 7](../../assets/originals/07e96551ca8a3138c6605940bd7d8d9fb9b8871cf0ac2df98372f36b84a76174.png)
+[Contexto 8](../../assets/originals/2d367f0f0a7033d44f19b58721a3d834330070dfd11fefc145abef2f51480c48.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/2ca25198b043a0ebbf2600725d5c59c7c31169d75963253998f31fcbe2f64f0f.png)
+
+```text
+Ediney007, [2026.12.17 21:31]
+sim
+
+Iuliana Sacara, [2026.12.17 21:31]
+sim
+
+Mariana, [2026.12.17 21:31]
+sim
+
+Nuno Soares, [2026.12.17 21:31]
+sim
+
+Bruno Ferreira, [2026.12.17 21:31]
+sim
+
+Lucília, [2026.12.17 21:31]
+sim
+
+Paulo, [2026.12.17 21:31]
+claro
+
+Daisy, [2026.12.17 21:31]
+Sim, concordo
+
+Maria, [2026.12.17 21:31]
+sim
+
+MORETTO, [2026.12.17 21:31]
+Verdade
+
+Jorgedias, [2026.12.17 21:31]
+sim
+
+abel orlando, [2026.12.17 21:31]
+Sim
+
+costa, [2026.12.17 21:31]
+Sim
+
+Sara Santos, [2026.12.17 21:31]
+sim
+
+Da Silva, [2026.12.17 21:31]
+[ Foto ]
+
+Max, [2026.12.17 21:31]
+sim
+
+nunes, [2026.12.17 21:31]
+Show
+
+Aliona, [2026.12.17 21:31]
+Com certeza
+
+cabeça, [2026.12.17 21:31]
+sim
+
+Fonseca, [2026.12.17 21:31]
+claro que sim Theodore
+
+Said Ali, [2026.12.17 21:31]
+Sim
+
+OC, [2026.12.17 21:31]
+Sim claro
+
+Rodrigo Carvalho, [2026.12.17 21:31]
+Concordo
+
+Angela Sousa, [2026.12.17 21:31]
+Simmm
+
+Suely Domingues, [2026.12.17 21:31]
+sim
+
+Marta Domingos, [2026.12.17 21:31]
+sim
+
+jhordan, [2026.12.17 21:31]
+Sim
+
+Rutinha, [2026.12.17 21:31]
+sim
+
+YARA VARELA, [2026.12.17 21:31]
+sim
+
+Freitas, [2026.12.17 21:31]
+s
+
+Alexandra Salvador, [2026.12.17 21:31]
+concordo plenamente
+
+alan, [2026.12.17 21:31]
+sim
+
+Irailde, [2026.12.17 21:31]
+sim
+
+Tania Martins, [2026.12.17 21:31]
+sim
+
+Marlon Domingues, [2026.12.17 21:31]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d367f0f0a7033d44f19b58721a3d834330070dfd11fefc145abef2f51480c48.png)
+[Contexto 2](../../assets/originals/ba685d389325415f0fcc145f7cea978801d5dddb264b93d3e2e858366e7396b9.png)
+[Contexto 3](../../assets/originals/cd4d486df78b7022103c657dfb7dedd44bd90dc2086134898418b9e59ecce66c.png)
+[Contexto 4](../../assets/originals/ff589d3930e5630451ceda4e8e4691a2445d729b3970239961e1e5bfe6ea95ee.png)
+[Contexto 5](../../assets/originals/a94967fbcc4a5617bc357465fbfdde597f9ddafcea922b05e31302e3bdfa0081.png)
+[Contexto 6](../../assets/originals/2307e7cdb84d19526dca1afcf6ed295e3450fa83da2fb15e33ee6e03de835720.png)
+[Contexto 7](../../assets/originals/335847f640d8e23129151675053cb84963ef4775b08744aa7a9abd52699d4dc5.png)
+[Contexto 8](../../assets/originals/2ca25198b043a0ebbf2600725d5c59c7c31169d75963253998f31fcbe2f64f0f.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/e27a68f946bacc50a824f1f33f63f30be977a399a822af9badd27aceb8c5da34.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.17 21:30]
+👍
+
+Rodrigo Carvalho, [2026.12.17 21:31]
+[ Foto ]
+
+Fonseca, [2026.12.17 21:31]
+tá tudo. muito caro
+
+Alexandra Salvador, [2026.12.17 21:31]
+😂😂😂😂😂😂😂
+
+santos, [2026.12.17 21:31]
+mesmo muito cara as rendas
+
+Tania Martins, [2026.12.17 21:31]
+😅😅😅😅
+
+Maria, [2026.12.17 21:31]
+os preços estão um completo absurdo
+
+cavalcante, [2026.12.17 21:31]
+Quero viajem para Jerusalém com tudo pago
+
+Daisy, [2026.12.17 21:31]
+Pois é
+
+Gustavo Gomes, [2026.12.17 21:31]
+por esse motivo é tão difícil ter dinheiro para investir
+
+Lana, [2026.12.17 21:31]
+Verdade
+
+Morais.H, [2026.12.17 21:31]
+não me convidas para a tua piscina ? 😅😂😂
+
+cavalcante, [2026.12.17 21:31]
+Quero churras
+
+Suely Domingues, [2026.12.17 21:31]
+Aqui no Brasil as coisas estão muito caras
+
+Theodore, [2026.12.17 21:31]
+Todos estão a esforçar-se ao máximo, seja por um carro, por uma casa ou pelo amor; no fundo, é tudo para conseguirem viver um pouco mais felizes e mais confortavelmente. Todos concordam?
+
+Tania Martins, [2026.12.17 21:31]
+🤣🤣🤣🤣🤣🤣
+
+NENA, [2026.12.17 21:31]
+eu também 🥰🥰🥰
+
+abel orlando, [2026.12.17 21:31]
+Tá tudo caro
+
+Machado, [2026.12.17 21:31]
+é mesmo verdade, então vamos agarrar esta oportunidade com todas as nossas forças
+
+Da Silva, [2026.12.17 21:31]
+🤣🤣🤣🤣🏆
+
+Ferr.:, [2026.12.17 21:31]
+Com certeza
+
+Dennis Adones, [2026.12.17 21:31]
+Simm
+
+marinho, [2026.12.17 21:31]
+sim
+
+Ediney007, [2026.12.17 21:31]
+sim
+
+Iuliana Sacara, [2026.12.17 21:31]
+sim
+
+Mariana, [2026.12.17 21:31]
+sim
+
+Nuno Soares, [2026.12.17 21:31]
+sim
+
+Bruno Ferreira, [2026.12.17 21:31]
+sim
+
+Lucília, [2026.12.17 21:31]
+sim
+
+Paulo, [2026.12.17 21:31]
+claro
+
+Daisy, [2026.12.17 21:31]
+Sim, concordo
+
+Maria, [2026.12.17 21:31]
+sim
+
+MORETTO, [2026.12.17 21:31]
+Verdade
+
+Jorgedias, [2026.12.17 21:31]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ca25198b043a0ebbf2600725d5c59c7c31169d75963253998f31fcbe2f64f0f.png)
+[Contexto 2](../../assets/originals/e5a417236deaeaa22b831f626ea643e16a478ce246bf245027b001a20126774a.png)
+[Contexto 3](../../assets/originals/310fcb3a2985d662817aa117b654fdc720882e5949bc10813760053a48a393e5.png)
+[Contexto 4](../../assets/originals/9ff74bd009482937fa3ac2968386bdf9ac3969dfb467f2236e5b5dc9bb75b274.png)
+[Contexto 5](../../assets/originals/6f00092fd4c9a3ad603130810ed0b6140f55b2bf410bba936256a0a3a400a65e.png)
+[Contexto 6](../../assets/originals/8e681e1e675cf376edeb102f5d712e95bfe10e509cb57c8f3b2341b636b5a2b3.png)
+[Contexto 7](../../assets/originals/4456807b68fa0bda08a497eae54304042e75709c3b6ccf2f9908ddbbd174a1fd.png)
+[Contexto 8](../../assets/originals/e27a68f946bacc50a824f1f33f63f30be977a399a822af9badd27aceb8c5da34.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/f14ced6f4d64a2e388e1d405f46411bd1f5f8994d075a32d1ce84054dcc90c2a.png)
+
+```text
+Da Silva, [2026.12.17 21:29]
+🤣🤣🤣
+
+cavalcante, [2026.12.17 21:29]
+Quero 😎😎
+
+carlos bastos, [2026.12.17 21:29]
+😴
+
+Salomé, [2026.12.17 21:29]
+na equipa do Theodore existem muitas sereias 🧜‍♀️🧜‍♀️🧜‍♀️
+
+Ferr.:, [2026.12.17 21:29]
+Kkkk
+
+Alexandra Salvador, [2026.12.17 21:29]
+sinto muito orgulho de ser da sua equipa Theodore 🙏🙏🙏
+
+Ramos, [2026.12.17 21:29]
+de que zona?
+
+cintia cortes, [2026.12.17 21:29]
+O aluguel aqui em Portugal ta alto demais mais alto que o salário 🤣🤦🏽‍♀️
+
+Cristiano, [2026.12.17 21:29]
+o mostro da bela e o mostro esse não era careca
+
+Ferr.:, [2026.12.17 21:29]
+Eu sou ( Alcy Ferr.: ), e hoje pedi ao gestor Theodore um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 9 
+Objetivo do desafio: 35 
+Tempo do desafio: até o final do 2026 
+Recompensa do desafio: Aphone 18 Promax 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Rodrigo Carvalho, [2026.12.17 21:30]
+Somos os mais Bonitos
+
+Rodrigo Carvalho, [2026.12.17 21:30]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.17 21:30]
+[ Foto ]
+
+Anibal, [2026.12.17 21:30]
+é de mais as rendas
+
+Preciosa Correia, [2026.12.17 21:30]
+eu recebo o ordenado mínimo , e pago quase 700€ de aluguer
+
+Fernando, [2026.12.17 21:30]
+Eu quero um helicóptero com H.
+
+Theodore, [2026.12.17 21:30]
+Os preços e os preços das casas em Portugal são realmente muito caros, por isso todos têm de se esforçar mais e não deixar passar nenhuma oportunidade que vos possa tornar ricos. Ao longo da vida, não são muitas as oportunidades que aparecem para enriquecer.
+
+Ferr.:, [2026.12.17 21:30]
+Show
+
+Fonseca, [2026.12.17 21:30]
+é verdade
+
+Aliona, [2026.12.17 21:30]
+É verdade arenda é muito cara
+
+Denis Cabral, [2026.12.17 21:30]
+igual ao Guilherme e a mim, vc tbm é fã do Claudinho e Bochecha 🙄🤔😁
+3 zucas, é isto?
+
+Solange, [2026.12.17 21:30]
+Tá se achando, hemmmm !!!!
+
+Alexandre Souza - Brasil, [2026.12.17 21:30]
+👍
+
+Rodrigo Carvalho, [2026.12.17 21:31]
+[ Foto ]
+
+Fonseca, [2026.12.17 21:31]
+tá tudo. muito caro
+
+Alexandra Salvador, [2026.12.17 21:31]
+😂😂😂😂😂😂😂
+
+santos, [2026.12.17 21:31]
+mesmo muito cara as rendas
+
+Tania Martins, [2026.12.17 21:31]
+😅😅😅😅
+
+Maria, [2026.12.17 21:31]
+os preços estão um completo absurdo
+
+cavalcante, [2026.12.17 21:31]
+Quero viajem para Jerusalém com tudo pago
+
+Daisy, [2026.12.17 21:31]
+Pois é
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5433af8c1db37705d239f9414c61372cd36b77d47db924c6487552d5d2aad525.png)
+[Contexto 2](../../assets/originals/e62e06c9f50843653df6e5d7787efbd5e0bbd370a61bb73956373f7e2be1b022.png)
+[Contexto 3](../../assets/originals/430942bbeb3001ec2d3438de24673e4e4b34a1290979e9dd9b84fa785beac8b3.png)
+[Contexto 4](../../assets/originals/b24ad233a0a9f6fb7fec07c50fc3613505842558c3c7be29133be653de023c9c.png)
+[Contexto 5](../../assets/originals/5fc27e4f36fc0e9d031c83b9891b6f22811f62c827f29deed0420b245b959790.png)
+[Contexto 6](../../assets/originals/065a4df1fe3ef19120ee0dfbc54e99dba815bfc14d39b29b1e4350dfd827d8c6.png)
+[Contexto 7](../../assets/originals/8cdedbcae6d902700b85cd3e90a8af52a62311f239d53f6f865848e37e322a10.png)
+[Contexto 8](../../assets/originals/f14ced6f4d64a2e388e1d405f46411bd1f5f8994d075a32d1ce84054dcc90c2a.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/6f627596e42ebef67bf5f377e3ebbc695929f9385a60aa780073de30fb47b801.png)
+
+```text
+Da Silva, [2026.12.17 21:28]
+[ Foto ]
+
+Antonio, [2026.12.17 21:28]
+Sim
+
+nunes, [2026.12.17 21:28]
+Teodoro é muito chato estar de aluguer
+
+Tania Martins, [2026.12.17 21:28]
+🤣🤣🤣🤣🤣
+
+roxana montes, [2026.12.17 21:28]
+Sim
+
+Rutinha, [2026.12.17 21:28]
+No Brasil aonde moro uma casa boa 400.000
+
+Sara Santos, [2026.12.17 21:28]
+simmm
+
+Sílvia Diogo, [2026.12.17 21:28]
+sim
+
+Jacyra Sebastião, [2026.12.17 21:29]
+Sim. Muito bom 
+Adoro 🥰
+
+Marlon Domingues, [2026.12.17 21:29]
+😂
+
+Rosamila, [2026.12.17 21:29]
+sim
+
+Gabriel, [2026.12.17 21:29]
+Sim
+
+Salomé, [2026.12.17 21:29]
+🧜‍♀️
+
+Lana, [2026.12.17 21:29]
+🤣🤣🤣🤣
+
+Jorgedias, [2026.12.17 21:29]
+🤣
+
+Mariana, [2026.12.17 21:29]
+sim
+
+melo, [2026.12.17 21:29]
+A bela e a fera 😅😅
+
+Ferr.:, [2026.12.17 21:29]
+Kkk
+
+seven, [2026.12.17 21:29]
+já que é pra pedir ao pai natal.pede se em grande.
+barra de ouro
+mansão 
+ferrari
+elicopetro 
+ilha privada
+
+maria quintinhas, [2026.12.17 21:29]
+algarve e um balúrdio
+
+Tania Martins, [2026.12.17 21:29]
+,🤣🤣🤣🤣🤣🤣🤣🤣
+
+Lucília, [2026.12.17 21:29]
+😂😂
+
+Marco, [2026.12.17 21:29]
+as meninas são sempre belas
+
+Da Silva, [2026.12.17 21:29]
+🤣🤣🤣
+
+cavalcante, [2026.12.17 21:29]
+Quero 😎😎
+
+carlos bastos, [2026.12.17 21:29]
+😴
+
+Salomé, [2026.12.17 21:29]
+na equipa do Theodore existem muitas sereias 🧜‍♀️🧜‍♀️🧜‍♀️
+
+Ferr.:, [2026.12.17 21:29]
+Kkkk
+
+Alexandra Salvador, [2026.12.17 21:29]
+sinto muito orgulho de ser da sua equipa Theodore 🙏🙏🙏
+
+Ramos, [2026.12.17 21:29]
+de que zona?
+
+cintia cortes, [2026.12.17 21:29]
+O aluguel aqui em Portugal ta alto demais mais alto que o salário 🤣🤦🏽‍♀️
+
+Cristiano, [2026.12.17 21:29]
+o mostro da bela e o mostro esse não era careca
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f14ced6f4d64a2e388e1d405f46411bd1f5f8994d075a32d1ce84054dcc90c2a.png)
+[Contexto 2](../../assets/originals/dc834664ec9d47c8979c438e67b8330fdaa81d0fdfc104e8773f835b249bf05a.png)
+[Contexto 3](../../assets/originals/9a2449c7501988298909e0c96b6a76f9395feef703668f2940b4c97762ad26f9.png)
+[Contexto 4](../../assets/originals/91100b901fcc88464b64a59c66016e12ce986168958385fd1b48167afa16fd70.png)
+[Contexto 5](../../assets/originals/7fed430e50b6678b476a6805c80b084024efca7d21f970b57dbcf8ebe38d4c5f.png)
+[Contexto 6](../../assets/originals/4f90cfbbfc2b5b5d64ff9a02b27efa61fe7dc1e0fa24632cbffe9d54da366904.png)
+[Contexto 7](../../assets/originals/e3d14acfbef54f6984e26b904c537053f4d62b86de8468c6fe1385b3e254d483.png)
+[Contexto 8](../../assets/originals/6f627596e42ebef67bf5f377e3ebbc695929f9385a60aa780073de30fb47b801.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/61e7eb4202a453665383d883c9c76972abed81350cf8ef60e761b445bf09bca8.png)
+
+```text
+Ilto, [2026.12.17 21:28]
+depende do que procuras
+
+Alessandro, [2026.12.17 21:28]
+quero um pão de queijo com café
+
+Anibal, [2026.12.17 21:28]
+aqui lisboa 2300 mil
+
+Junior Almeida, [2026.12.17 21:28]
+Aqui com 300 mil reais ou 60 mil dólares
+
+Marco, [2026.12.17 21:28]
+Aqui em Cascais só 500 000 € para cima
+
+abel orlando, [2026.12.17 21:28]
+300.000€
+
+Theodore, [2026.12.17 21:28]
+A minha equipa é toda de beldades. Todos não sabem?
+
+Marlon Domingues, [2026.12.17 21:28]
+quero dinheiro para viajar
+
+renato, [2026.12.17 21:28]
+Sim
+
+Ferr.:, [2026.12.17 21:28]
+Kkkkk
+
+Jhonatan, [2026.12.17 21:28]
+casa já tenho quero é 300 mil na conta
+
+Paulo, [2026.12.17 21:28]
+400.000 dólares dá para comprar casa
+
+Alexandra Salvador, [2026.12.17 21:28]
+40000 tanto 😬😬😬
+
+Cristiano, [2026.12.17 21:28]
+com esse dinheiro todo namoradas e o que não falta lol
+
+luiza, [2026.12.17 21:28]
+preciso urgente de uma casa
+
+Da Silva, [2026.12.17 21:28]
+eu
+
+Suely Domingues, [2026.12.17 21:28]
+casa aqui em Uberlândia é 450,00000
+
+Ferr.:, [2026.12.17 21:28]
+Show
+
+cabeça, [2026.12.17 21:28]
+eu quero para um tratamento
+
+Gustavo Gomes, [2026.12.17 21:28]
+nem todos kkkkk
+
+Nuno Soares, [2026.12.17 21:28]
+sim
+
+Theodore, [2026.12.17 21:28]
+São todos carecas e beldades. Todos já viram "A Bela e o Monstro"?
+
+Priscila, [2026.12.17 21:28]
+Aqui no Brasil é milhões, e geminada ainda kkk
+
+Bruno, [2026.12.17 21:28]
+yes
+
+Daisy, [2026.12.17 21:28]
+Sim, sabemos
+
+barata, [2026.12.17 21:28]
+Eu
+
+Da Silva, [2026.12.17 21:28]
+[ Foto ]
+
+Antonio, [2026.12.17 21:28]
+Sim
+
+nunes, [2026.12.17 21:28]
+Teodoro é muito chato estar de aluguer
+
+Tania Martins, [2026.12.17 21:28]
+🤣🤣🤣🤣🤣
+
+roxana montes, [2026.12.17 21:28]
+Sim
+
+Rutinha, [2026.12.17 21:28]
+No Brasil aonde moro uma casa boa 400.000
+
+Sara Santos, [2026.12.17 21:28]
+simmm
+
+Sílvia Diogo, [2026.12.17 21:28]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f627596e42ebef67bf5f377e3ebbc695929f9385a60aa780073de30fb47b801.png)
+[Contexto 2](../../assets/originals/7c6efa99d6624dafa9f64a6b185be5e39c0d20ff00d44d64ca7f88ff37175371.png)
+[Contexto 3](../../assets/originals/0773cf3a44475931f548b5055239f39f2ed42ec9f56ff41817d11e4e0e2bde82.png)
+[Contexto 4](../../assets/originals/0036581084bae74379453fc30937256c1c3ff6e66ff879b9695598048b7d41d2.png)
+[Contexto 5](../../assets/originals/5868a1999a20878a5a701e42b521a365f6fd6e8d362b6fc7f3cf1d78c37f6c0e.png)
+[Contexto 6](../../assets/originals/2dc7d99a6f777be5b4fa17eaeb6069463b12c9075539ba23929b7303b560d682.png)
+[Contexto 7](../../assets/originals/873240c35274dc23932ff5efa66e642ac74d593fb72a0765cd5b909d6ed11a3d.png)
+[Contexto 8](../../assets/originals/61e7eb4202a453665383d883c9c76972abed81350cf8ef60e761b445bf09bca8.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/2468730d7aaadf9e056dd763cee4e128ab3f6cc51ee924515c38447543830127.png)
+
+```text
+Laura, [2026.12.17 21:27]
+😂😂😂😂
+
+cabeça, [2026.12.17 21:27]
+eu preciso para um tratamento
+
+Gustavo Gomes, [2026.12.17 21:27]
+300.000
+
+Ilto, [2026.12.17 21:27]
+250 mil euros
+
+Tania Martins, [2026.12.17 21:27]
+🤣🤣🤣🤣
+
+Arsénia Brandão, [2026.12.17 21:27]
+200.000€
+
+Anibal, [2026.12.17 21:27]
+Quanto custa comprar uma casa?
+
+Michele, [2026.12.17 21:27]
+😂😂
+
+Theodore, [2026.12.17 21:27]
+Isto é demasiado difícil.
+
+Jorgedias, [2026.12.17 21:27]
+crescer na Timi e ganhando uma casa😉 ou então pelo menos 10 mil usdts por mês
+
+Ferr.:, [2026.12.17 21:27]
+580 mil
+
+Michele, [2026.12.17 21:27]
+😂
+
+Marco, [2026.12.17 21:27]
+depende da zona de Portugal
+
+maria quintinhas, [2026.12.17 21:27]
+uma casa em Portimão  e muito dinheiro
+
+seven, [2026.12.17 21:27]
+peçam saúde. as coisas materiais conquista se
+
+Angela Sousa, [2026.12.17 21:27]
+Na minha região 300 mil
+
+santos, [2026.12.17 21:27]
+300mil
+
+Rosamila, [2026.12.17 21:27]
+só?
+
+Cido, [2026.12.17 21:27]
+350€
+
+MORETTO, [2026.12.17 21:27]
+😂😂😂
+
+Tiago, [2026.12.17 21:27]
+todos temos um objetivo
+
+cintia cortes, [2026.12.17 21:27]
+Aqui em Portugal no mínimo 280 mil
+
+Alexandre Souza - Brasil, [2026.12.17 21:27]
+barato
+
+Juvenil, [2026.12.17 21:27]
+casa aqui em Uberlândia 40000 mil dá pra comprar
+
+JSoares, [2026.12.17 21:27]
+400 mil
+
+Daisy, [2026.12.17 21:27]
+😂😂
+
+Ediney007, [2026.12.17 21:27]
+isso mesmo
+
+Marcia, [2026.12.17 21:28]
+300mil euros
+
+Ilto, [2026.12.17 21:28]
+depende do que procuras
+
+Alessandro, [2026.12.17 21:28]
+quero um pão de queijo com café
+
+Anibal, [2026.12.17 21:28]
+aqui lisboa 2300 mil
+
+Junior Almeida, [2026.12.17 21:28]
+Aqui com 300 mil reais ou 60 mil dólares
+
+Marco, [2026.12.17 21:28]
+Aqui em Cascais só 500 000 € para cima
+
+abel orlando, [2026.12.17 21:28]
+300.000€
+
+Theodore, [2026.12.17 21:28]
+A minha equipa é toda de beldades. Todos não sabem?
+
+Marlon Domingues, [2026.12.17 21:28]
+quero dinheiro para viajar
+
+renato, [2026.12.17 21:28]
+Sim
+
+Ferr.:, [2026.12.17 21:28]
+Kkkkk
+
+Jhonatan, [2026.12.17 21:28]
+casa já tenho quero é 300 mil na conta
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/61e7eb4202a453665383d883c9c76972abed81350cf8ef60e761b445bf09bca8.png)
+[Contexto 2](../../assets/originals/41ccc6734dd21822eb4d75fe3b9f6b248b5789e8aaa4e6f872564f9a7435462f.png)
+[Contexto 3](../../assets/originals/cc23069490b45f5938deee0deb71faaae48d233a32cd3b7985c67bcfebd57a79.png)
+[Contexto 4](../../assets/originals/9d76d10b1d75f9020b92a441f4bba0d8dca4baa2dba6d7ab1ed3dc7dc7928d8d.png)
+[Contexto 5](../../assets/originals/f07eb3e78aa3650cf778d185b0b1d8b280236e2e272fa9256861cd9de5b5d4b1.png)
+[Contexto 6](../../assets/originals/66fe118d5cf6fe8569defb022eef0ad91502e43f1c74f90cbce8affab711d62e.png)
+[Contexto 7](../../assets/originals/0f8d674f85167eb8adc0534a7785bb56237b16823e2c73714e1a818aa6fd079a.png)
+[Contexto 8](../../assets/originals/2468730d7aaadf9e056dd763cee4e128ab3f6cc51ee924515c38447543830127.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/659495e57b0ac977503266995daa09688279df8aa2b51839a8a197689cc6afcd.png)
+
+```text
+cintia cortes, [2026.12.17 21:26]
+Quero uma casa, n vejo a hora de sair do aluguel, um dinheiro mal pago 🥲
+
+mariana, [2026.12.17 21:26]
+😂
+
+Theodore, [2026.12.17 21:26]
+🙈🙈🙈
+
+Amaral, [2026.12.17 21:26]
+Vamos chegar lá
+
+Letycia, [2026.12.17 21:26]
+boa!!!!!
+
+Guilherme, [2026.12.17 21:26]
+Avião sem asa
+Fogueira sem brasa
+
+Samuel, [2026.12.17 21:26]
+😂😂😂😂
+
+Liliana, [2026.12.17 21:26]
+🤣🤣🤣
+
+barata, [2026.12.17 21:26]
+🙏🙏🥰
+
+Denis Cabral, [2026.12.17 21:26]
+🤑🤑🤑🤑🎉🥳🎉🤑🤑🤑
+
+Cristina, [2026.12.17 21:26]
+😂
+
+Salomé, [2026.12.17 21:27]
+🛥️🛥️🛥️🛥️
+
+Theodore, [2026.12.17 21:27]
+Quanto custa comprar uma casa?
+
+Priscila, [2026.12.17 21:27]
+😂
+
+Ferr.:, [2026.12.17 21:27]
+[ Foto ]
+
+Ana, [2026.12.17 21:27]
+😂😂😂
+
+MORETTO, [2026.12.17 21:27]
+Quero uma namorada tb rsss
+
+Alexandra Salvador, [2026.12.17 21:27]
+andamos a dormir,  temos que por mãos a obra 💪💪💪💪💪 para ver resultados
+
+Salomé, [2026.12.17 21:27]
+😂😂
+
+Rick, [2026.12.17 21:27]
+😂😂😂
+
+Freitas, [2026.12.17 21:27]
+300000
+
+Hugo, [2026.12.17 21:27]
+😂😂
+
+Aliona, [2026.12.17 21:27]
+Eu já 25anos estão alugar apartamento
+
+Tania Martins, [2026.12.17 21:27]
+sou eu assim sem o Theodore 🎵
+
+Laura, [2026.12.17 21:27]
+😂😂😂😂
+
+cabeça, [2026.12.17 21:27]
+eu preciso para um tratamento
+
+Gustavo Gomes, [2026.12.17 21:27]
+300.000
+
+Ilto, [2026.12.17 21:27]
+250 mil euros
+
+Tania Martins, [2026.12.17 21:27]
+🤣🤣🤣🤣
+
+Arsénia Brandão, [2026.12.17 21:27]
+200.000€
+
+Anibal, [2026.12.17 21:27]
+Quanto custa comprar uma casa?
+
+Michele, [2026.12.17 21:27]
+😂😂
+
+Theodore, [2026.12.17 21:27]
+Isto é demasiado difícil.
+
+Jorgedias, [2026.12.17 21:27]
+crescer na Timi e ganhando uma casa😉 ou então pelo menos 10 mil usdts por mês
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2468730d7aaadf9e056dd763cee4e128ab3f6cc51ee924515c38447543830127.png)
+[Contexto 2](../../assets/originals/a96704b417df53fcee380721950d33d0d1f3be8135f25f24e5d1d1b62ba2f04c.png)
+[Contexto 3](../../assets/originals/7770be17c2fae5f75da5f4851e0d9b8d14a80254337a5b9964f75550159ea71c.png)
+[Contexto 4](../../assets/originals/fc20a951f8df467f8321fc15727a60708662de6b1065e916afe7ff5261577d90.png)
+[Contexto 5](../../assets/originals/58d0c0340e791a7a3b0943787e2a01625b3cc91fe10f27f54d39e3d71b1294b2.png)
+[Contexto 6](../../assets/originals/a3a900315c057b062fba04030f050ccfcf7d65d9c77119b9c6ce5e0ad8a9349f.png)
+[Contexto 7](../../assets/originals/a4f11a783fc270f20cbd26280136d5d9bde48d49e25f4919058a6fe8465f2580.png)
+[Contexto 8](../../assets/originals/659495e57b0ac977503266995daa09688279df8aa2b51839a8a197689cc6afcd.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/a1fa00b9a607b269dea5d6a4a8108fc222e36f813ae2fcf70a6dfb9d3c19ea80.png)
+
+```text
+seven, [2026.12.17 21:25]
+gostei
+
+Tiago, [2026.12.17 21:25]
+kkkk
+
+YARA VARELA, [2026.12.17 21:25]
+🤣🤣🤣
+
+Alexandra Salvador, [2026.12.17 21:25]
+Que maravilha 👏👏👏👏👏
+
+Ana Paula, [2026.12.17 21:25]
+aqui no Brasil acho q vou querer o canhão
+
+Sara Santos, [2026.12.17 21:26]
+🤣🤣
+
+FabioPires, [2026.12.17 21:26]
+😂😂😂
+
+Tania Martins, [2026.12.17 21:26]
+🤣🤣🤣🤣🤣
+
+Alexandre Souza - Brasil, [2026.12.17 21:26]
+kk
+
+Claudilene, [2026.12.17 21:26]
+[ Arquivo : FB249CA3-DA27-4393-BD36-6B0FBB115EE9.png ]
+
+Sónia Santos, [2026.12.17 21:26]
+temos que trabalhar bem...
+
+Fonseca, [2026.12.17 21:26]
+sim sem dúvida
+
+Adjaksom, [2026.12.17 21:26]
+Boa noite
+
+Sílvia Diogo, [2026.12.17 21:26]
+😂😂😂😂
+
+Ferr.:, [2026.12.17 21:26]
+Eu sou ( Alcy Ferr.: ), e hoje pedi ao gestor Theodore um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 9 
+Objetivo do desafio: 35 
+Tempo do desafio: até o final do 2026 
+Recompensa do desafio: Aphone 18 Promax 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Alexandre Souza - Brasil, [2026.12.17 21:26]
+😂😂😂😂
+
+Fonseca, [2026.12.17 21:26]
+boa noite
+
+Dennis Adones, [2026.12.17 21:26]
+Kkkkkk
+
+Suely Domingues, [2026.12.17 21:26]
+Meu objetivo é crescer na TIME,e ganhar dinheiro em espécie de vc
+
+Cleitin, [2026.12.17 21:26]
+😂
+
+Adjaksom, [2026.12.17 21:26]
+Boa noite
+
+seven, [2026.12.17 21:26]
+quero uma barra de ouro de 5 quilos
+
+Welington, [2026.12.17 21:26]
+😂😂
+
+Claudilene, [2026.12.17 21:26]
+Kkkkk
+
+alan, [2026.12.17 21:26]
+hahahahahaha
+
+cintia cortes, [2026.12.17 21:26]
+Quero uma casa, n vejo a hora de sair do aluguel, um dinheiro mal pago 🥲
+
+mariana, [2026.12.17 21:26]
+😂
+
+Theodore, [2026.12.17 21:26]
+🙈🙈🙈
+
+Amaral, [2026.12.17 21:26]
+Vamos chegar lá
+
+Letycia, [2026.12.17 21:26]
+boa!!!!!
+
+Guilherme, [2026.12.17 21:26]
+Avião sem asa
+Fogueira sem brasa
+
+Samuel, [2026.12.17 21:26]
+😂😂😂😂
+
+Liliana, [2026.12.17 21:26]
+🤣🤣🤣
+
+barata, [2026.12.17 21:26]
+🙏🙏🥰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/659495e57b0ac977503266995daa09688279df8aa2b51839a8a197689cc6afcd.png)
+[Contexto 2](../../assets/originals/67509b33798fcfb89ffcd7a48bc20682959a8d1fa81652c56b1ce88c48c0b6e1.png)
+[Contexto 3](../../assets/originals/4ff9aa893437b700312b8a88769ca2bab1eaea2aef41946fa9f4c10372e0969b.png)
+[Contexto 4](../../assets/originals/9ec2c81994308b5424da58d31f9c17137c4dfbb3504284d662b6c2ba32c46dc5.png)
+[Contexto 5](../../assets/originals/fc9e23db05344327f604e841ffa101bb37322732a34ca2749b6b1aef88001f53.png)
+[Contexto 6](../../assets/originals/1cddaff72c6bcc2e7d5e09497c7d023915b314f74063497b1468bf89a09cf85e.png)
+[Contexto 7](../../assets/originals/4d31e124f91528ff7cdcc6e79c530ef5397aed8eed0cd772fb82cb7b27597e9d.png)
+[Contexto 8](../../assets/originals/a1fa00b9a607b269dea5d6a4a8108fc222e36f813ae2fcf70a6dfb9d3c19ea80.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/d47b9fa1ca008652b9d7638f9d6de3b08caf9f036242608337b3e324268adc45.png)
+
+```text
+Aline, [2026.12.17 21:25]
+Pode mandar praqui sff. Não me importo 🤗
+
+Xiomara, [2026.12.17 21:25]
+eu
+
+Fonseca, [2026.12.17 21:25]
+vamos sim
+
+Brito, [2026.12.17 21:25]
+Sssiiimmmm
+
+OC, [2026.12.17 21:25]
+Irei fazer o possível para que isso aconteça
+
+Borralho, [2026.12.17 21:25]
+Eu
+
+Fonseca, [2026.12.17 21:25]
+eu
+
+Theodore, [2026.12.17 21:25]
+A seguir, todos são bem-vindos a vir ter comigo para definir objetivos. Seja o que for que queiras, podes desafiar-me: dinheiro em espécie, telemóvel, carro, avião, canhão.
+
+Ligia, [2026.12.17 21:25]
+vamos sim
+
+Rodrigo Carvalho, [2026.12.17 21:25]
+DE MELHOR GESTOR COM CERTEZA VOCÊ GANHA MEU PATRÃO 👍🏻
+
+kaue, [2026.12.17 21:25]
+Eu
+
+Olga, [2026.12.17 21:25]
+sim
+
+Ana Paula, [2026.12.17 21:25]
+kkkkk canhão
+
+bi, [2026.12.17 21:25]
+Há alguém que não queira?
+
+Liliana, [2026.12.17 21:25]
+sim patrão
+
+Salomé, [2026.12.17 21:25]
+canhão 😂😂😂😂
+
+Dennis Adones, [2026.12.17 21:25]
+🚀🚀🚀
+
+Ferr.:, [2026.12.17 21:25]
+Eu já tenho o meu objetivo
+
+Theodore, [2026.12.17 21:25]
+O avião e o canhão são brinquedos. Não se enganem.
+
+barata, [2026.12.17 21:25]
+Eukkkkk canhão
+
+abel orlando, [2026.12.17 21:25]
+Carro
+
+Andrea Bispo, [2026.12.17 21:25]
+Como ganhar 25000E , como gerir a equipa e apoiar os parceiros,  sobre a mall,  sorbre organização de equipa, benefícios de subir de nível,  falou sobre nata e objectivo até ao fim de ano , sobre a mall e objectivos indinviduais e colectivo para 2027
+Premios de fim de ano.
+
+Cido, [2026.12.17 21:25]
+dinheiro 💰
+
+nunes, [2026.12.17 21:25]
+Reunião muito boa Teodoro
+
+Jorgedias, [2026.12.17 21:25]
+🤣🤣🤣🤣
+
+Solange, [2026.12.17 21:25]
+🤣🤣🤣🤣🤣
+
+seven, [2026.12.17 21:25]
+gostei
+
+Tiago, [2026.12.17 21:25]
+kkkk
+
+YARA VARELA, [2026.12.17 21:25]
+🤣🤣🤣
+
+Alexandra Salvador, [2026.12.17 21:25]
+Que maravilha 👏👏👏👏👏
+
+Ana Paula, [2026.12.17 21:25]
+aqui no Brasil acho q vou querer o canhão
+
+Sara Santos, [2026.12.17 21:26]
+🤣🤣
+
+FabioPires, [2026.12.17 21:26]
+😂😂😂
+
+Tania Martins, [2026.12.17 21:26]
+🤣🤣🤣🤣🤣
+
+Alexandre Souza - Brasil, [2026.12.17 21:26]
+kk
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a1fa00b9a607b269dea5d6a4a8108fc222e36f813ae2fcf70a6dfb9d3c19ea80.png)
+[Contexto 2](../../assets/originals/22e80aacadf807164d1999de854a790f893fb5487e1f77e24172a558505b2d72.png)
+[Contexto 3](../../assets/originals/3b67b74a0db59895d31c63832ba68bb447a8991b3e489adaf3d06a493413a29b.png)
+[Contexto 4](../../assets/originals/93d209d1f685bab2c7d31f2e8a5f047d167bf3c99b5aca9ac383dcd6fa8bd060.png)
+[Contexto 5](../../assets/originals/4cd88f82fe22cc8b28243c158bf1d589b885e57fa178dab9dfa455da4e4a5774.png)
+[Contexto 6](../../assets/originals/024876f43dd4d646ad59cb35491d26daf8b1dbcac18d765a4a83fd025462eafc.png)
+[Contexto 7](../../assets/originals/e29e482cebf1b758b81af9ca9281793ce84f151c13880a8380b24c91f9114481.png)
+[Contexto 8](../../assets/originals/d47b9fa1ca008652b9d7638f9d6de3b08caf9f036242608337b3e324268adc45.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/31aee9e2a343121a6b5598ea3c505eb35638b17c82fd37828c14bb13084ae1cd.png)
+
+```text
+Samuel, [2026.12.17 21:24]
+eu
+
+Diogo maia, [2026.12.17 21:24]
+Eu
+
+lopes, [2026.12.17 21:24]
+Sim
+
+Luciana Monteiro, [2026.12.17 21:24]
+eu
+
+Tania Martins, [2026.12.17 21:24]
+Denis, onde moras 🤣🤣🤣🤣🤣
+
+Welington, [2026.12.17 21:24]
+eu
+
+abel orlando, [2026.12.17 21:24]
+Theodore tem meu iban kkkkk
+
+Anna Sofia, [2026.12.17 21:24]
+euuu, quero ficar rica logo
+
+cabeça, [2026.12.17 21:24]
+eu
+
+Amaral, [2026.12.17 21:24]
+fix
+
+Alessandro, [2026.12.17 21:24]
+😩
+
+Theodore, [2026.12.17 21:24]
+Já senti o entusiasmo de todos. A nossa equipa tem de conquistar estes prémios.
+
+Said Ali, [2026.12.17 21:24]
+Eu😊🙋
+
+Cristina, [2026.12.17 21:24]
+eu
+
+Adaisa, [2026.12.17 21:24]
+eu
+
+Hugo, [2026.12.17 21:24]
+eu
+
+Ferr.:, [2026.12.17 21:24]
+Show
+
+Tatss, [2026.12.17 21:24]
+Eu
+
+Alexandra Salvador, [2026.12.17 21:24]
+E esta mesmo 🤪🤪🤪🤪🤪🤪🤪
+
+Miguel, [2026.12.17 21:24]
+É um bom valor
+
+Dennis Adones, [2026.12.17 21:24]
+Eu
+
+Laura, [2026.12.17 21:24]
+eu
+
+paulo h, [2026.12.17 21:24]
+Manda o prêmio aqui theodore kkkk
+
+Alessandro, [2026.12.17 21:24]
+😏
+
+Anizalda Pires, [2026.12.17 21:24]
+vamos sim
+
+Michele, [2026.12.17 21:24]
+eu
+
+Ediney007, [2026.12.17 21:25]
+eu
+
+Dora, [2026.12.17 21:25]
+vai dargeito de pagar contas atrasadas kkkk
+
+Fernanda, [2026.12.17 21:25]
+eu
+
+Junior Almeida, [2026.12.17 21:25]
+Estamos lutando junto contigo comandante
+
+Aline, [2026.12.17 21:25]
+Pode mandar praqui sff. Não me importo 🤗
+
+Xiomara, [2026.12.17 21:25]
+eu
+
+Fonseca, [2026.12.17 21:25]
+vamos sim
+
+Brito, [2026.12.17 21:25]
+Sssiiimmmm
+
+OC, [2026.12.17 21:25]
+Irei fazer o possível para que isso aconteça
+
+Borralho, [2026.12.17 21:25]
+Eu
+
+Fonseca, [2026.12.17 21:25]
+eu
+
+Theodore, [2026.12.17 21:25]
+A seguir, todos são bem-vindos a vir ter comigo para definir objetivos. Seja o que for que queiras, podes desafiar-me: dinheiro em espécie, telemóvel, carro, avião, canhão.
+
+Ligia, [2026.12.17 21:25]
+vamos sim
+
+Rodrigo Carvalho, [2026.12.17 21:25]
+DE MELHOR GESTOR COM CERTEZA VOCÊ GANHA MEU PATRÃO 👍🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d47b9fa1ca008652b9d7638f9d6de3b08caf9f036242608337b3e324268adc45.png)
+[Contexto 2](../../assets/originals/96b33fffb8c84194110c0760f5fdf6d412c9909f8b0a5498d6c54f8f4e67cf60.png)
+[Contexto 3](../../assets/originals/a753dc9a9fe8f53a814d5215b800ec22a03c0f5d311ca9d51f4f4b5edf73da99.png)
+[Contexto 4](../../assets/originals/9ac2a287d80945afcc57147efeb10d756857f57b99af8a7edb632a087117760a.png)
+[Contexto 5](../../assets/originals/6cbcfe22b2becf422e070ec43288621945cd353198f628e655fbfbc48dcd4dae.png)
+[Contexto 6](../../assets/originals/dc09cd8734757c24355d73ddbe77dccd0d3c7a9697497f6c59899bf0511e41e3.png)
+[Contexto 7](../../assets/originals/c07df2cc5eb730bed706d6c09a3252be047d74e259c770ded0d6daa04102d14c.png)
+[Contexto 8](../../assets/originals/31aee9e2a343121a6b5598ea3c505eb35638b17c82fd37828c14bb13084ae1cd.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/da237c8bbc0752a8c17e675adbe22057493ff39e31ce8de12a002b6b813521e3.png)
+
+```text
+Regina Marcelo, [2026.12.17 21:24]
+eu
+
+Luiz, [2026.12.17 21:24]
+euuu
+
+Marcus, [2026.12.17 21:24]
+Eu
+
+Fonseca, [2026.12.17 21:24]
+eu
+
+Marcia, [2026.12.17 21:24]
+eu
+
+Alexandre Souza - Brasil, [2026.12.17 21:24]
+eu
+
+Sílvia Diogo, [2026.12.17 21:24]
+dava um jeitão
+
+Cido, [2026.12.17 21:24]
+eu
+
+Fonseca, [2026.12.17 21:24]
+eu
+
+Marcos, [2026.12.17 21:24]
+eu
+
+carlos bastos, [2026.12.17 21:24]
+eu
+
+Miguel, [2026.12.17 21:24]
+eu
+
+Dulce, [2026.12.17 21:24]
+Eu
+
+Denis Cabral, [2026.12.17 21:24]
+[ Foto ]
+
+Paula, [2026.12.17 21:24]
+eu
+
+Tiago, [2026.12.17 21:24]
+vou convidar mais membro
+
+osmar junior, [2026.12.17 21:24]
+agora
+
+Filipe, [2026.12.17 21:24]
+eu
+
+Fernando, [2026.12.17 21:24]
+Eu.
+
+sandra, [2026.12.17 21:24]
+Eu
+
+Cleitin, [2026.12.17 21:24]
+eu
+
+Denis Cabral, [2026.12.17 21:24]
+eu tbm
+
+Salomé, [2026.12.17 21:24]
+😜😜😜
+
+Ferr.:, [2026.12.17 21:24]
+Top
+
+Paulo, [2026.12.17 21:24]
+pode ser
+
+Alexandra Salvador, [2026.12.17 21:24]
+gostava de a ver
+
+Samuel, [2026.12.17 21:24]
+eu
+
+Diogo maia, [2026.12.17 21:24]
+Eu
+
+lopes, [2026.12.17 21:24]
+Sim
+
+Luciana Monteiro, [2026.12.17 21:24]
+eu
+
+Tania Martins, [2026.12.17 21:24]
+Denis, onde moras 🤣🤣🤣🤣🤣
+
+Welington, [2026.12.17 21:24]
+eu
+
+abel orlando, [2026.12.17 21:24]
+Theodore tem meu iban kkkkk
+
+Anna Sofia, [2026.12.17 21:24]
+euuu, quero ficar rica logo
+
+cabeça, [2026.12.17 21:24]
+eu
+
+Amaral, [2026.12.17 21:24]
+fix
+
+Alessandro, [2026.12.17 21:24]
+😩
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31aee9e2a343121a6b5598ea3c505eb35638b17c82fd37828c14bb13084ae1cd.png)
+[Contexto 2](../../assets/originals/c3a0141643f56a7c78301ccf3caaadbdce82cf00121e82be143dd6f802631ec9.png)
+[Contexto 3](../../assets/originals/1147cd1b134644a0fa8ef59a765f95f57c0c40ec3d8e8012974cc5a26a87048c.png)
+[Contexto 4](../../assets/originals/ee748df1bae316164ab9e722812589105070b2cf25673ab65dc42890181a777e.png)
+[Contexto 5](../../assets/originals/7f8a1b112ed3b3d89f3bef0c26945cccdb7f6086d4c9fed6798e611ef3368810.png)
+[Contexto 6](../../assets/originals/a3077c3199323f8fca9cab5728fdd679a4dd2a18996ea227b090a914eb0c141f.png)
+[Contexto 7](../../assets/originals/dffa1e16c4bfc31baac11e8caf48220a843537bd931fa384513d186a3d32ddf3.png)
+[Contexto 8](../../assets/originals/da237c8bbc0752a8c17e675adbe22057493ff39e31ce8de12a002b6b813521e3.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/d186ec12bb4ae5abe8713883db02ab3c9d3a4d38bf8bf64e11e2b2d22376aa8c.png)
+
+```text
+Salomé, [2026.12.17 21:23]
+pode ser no código de resgate de hoje 💰😜
+
+Elizângela 0linda, [2026.12.17 21:23]
+eu
+
+Albertino Costa, [2026.12.17 21:23]
+eu
+
+Daisy, [2026.12.17 21:23]
+Sim. Muitos
+
+sandra, [2026.12.17 21:23]
+Eu
+
+Ketiene, [2026.12.17 21:23]
+eu
+
+Anizalda Pires, [2026.12.17 21:23]
+eu com certeza
+
+Tiago, [2026.12.17 21:23]
+eu
+
+Maceio, [2026.12.17 21:23]
+Eu
+
+Rosamila, [2026.12.17 21:23]
+euu
+
+mariana, [2026.12.17 21:23]
+eu
+
+Andrei Marjineanu, [2026.12.17 21:23]
+eu
+
+Natércia, [2026.12.17 21:23]
+Eu
+
+Junior Almeida, [2026.12.17 21:23]
+Sonho de consumo pra comprar meus equipamentos de show 🤩🤩
+
+Preciosa Correia, [2026.12.17 21:23]
+eu ,fazia muito cheito
+
+abel orlando, [2026.12.17 21:23]
+Eu
+
+Tania Martins, [2026.12.17 21:23]
+🤣
+
+Rutinha, [2026.12.17 21:23]
+seria muito bom receber este prêmio
+
+lopes, [2026.12.17 21:23]
+Não era mau
+
+Alessandro, [2026.12.17 21:23]
+😵
+
+Brice Cunha, [2026.12.17 21:23]
+eu também
+
+Juliana, [2026.12.17 21:23]
+quem não? rs
+
+Miguel, [2026.12.17 21:23]
+Eu
+
+Ivanete, [2026.12.17 21:23]
+euuuu
+
+Silvia Marjineanu, [2026.12.17 21:23]
+gostava
+
+Paula, [2026.12.17 21:23]
+eu
+
+Fonseca, [2026.12.17 21:23]
+eu
+
+Elena Sirbu, [2026.12.17 21:23]
+eu
+
+Fonseca, [2026.12.17 21:23]
+eu
+
+luciana, [2026.12.17 21:23]
+eu
+
+Zânia, [2026.12.17 21:23]
+euuu
+
+Ana Mar, [2026.12.17 21:23]
+EU
+
+paulo h, [2026.12.17 21:23]
+Eu theodore manda ae no pix
+
+Max, [2026.12.17 21:23]
+eu
+
+Regina Marcelo, [2026.12.17 21:24]
+eu
+
+Luiz, [2026.12.17 21:24]
+euuu
+
+Marcus, [2026.12.17 21:24]
+Eu
+
+Fonseca, [2026.12.17 21:24]
+eu
+
+Marcia, [2026.12.17 21:24]
+eu
+
+Alexandre Souza - Brasil, [2026.12.17 21:24]
+eu
+
+Sílvia Diogo, [2026.12.17 21:24]
+dava um jeitão
+
+Cido, [2026.12.17 21:24]
+eu
+
+Fonseca, [2026.12.17 21:24]
+eu
+
+Marcos, [2026.12.17 21:24]
+eu
+
+carlos bastos, [2026.12.17 21:24]
+eu
+
+Miguel, [2026.12.17 21:24]
+eu
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/da237c8bbc0752a8c17e675adbe22057493ff39e31ce8de12a002b6b813521e3.png)
+[Contexto 2](../../assets/originals/2a07d958934c7e9887efc3ceb215a2c99f6fc8d30dac2ee78c26108afdf356c9.png)
+[Contexto 3](../../assets/originals/a4032e869015b1758e67cb733767d2694d1c54191b53ce19dcff71471e141aed.png)
+[Contexto 4](../../assets/originals/596d7c808a25527a6ece51ab136bb580f0230a268932381a4787ffb758a908fc.png)
+[Contexto 5](../../assets/originals/e860a775b302c21714cef39dd0706a08cdf58ad829ab89d75dc7ca208f927f0f.png)
+[Contexto 6](../../assets/originals/48bd0717c04f05abf7d61d6f65ca6ac2663a2dca87a480cd52ad4da931bce58d.png)
+[Contexto 7](../../assets/originals/af1c9af3245a99a03805be6644436dc45d50b59d609492a571fb7f37cc4f8498.png)
+[Contexto 8](../../assets/originals/d186ec12bb4ae5abe8713883db02ab3c9d3a4d38bf8bf64e11e2b2d22376aa8c.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/9892b3945623de8aece82c4ede9ba99dd8bb5fc8a16811ec3488e139c1e3b919.png)
+
+```text
+seven, [2026.12.17 21:23]
+claro todos nós.
+
+Natalya 🌺, [2026.12.17 21:23]
+Todas
+
+Gicu, [2026.12.17 21:23]
+eu
+
+Ramos, [2026.12.17 21:23]
+eu
+
+Diego Lopes, [2026.12.17 21:23]
+euuu
+
+Anibal, [2026.12.17 21:23]
+Eu com certeza
+
+Gustavo, [2026.12.17 21:23]
+Eu
+
+Letycia, [2026.12.17 21:23]
+meu sonhooo
+
+Lucília, [2026.12.17 21:23]
+😍
+
+Ilto, [2026.12.17 21:23]
+eu
+
+Filipe, [2026.12.17 21:23]
+eu
+
+Edgar Afonso, [2026.12.17 21:23]
+wu
+
+Alexandre Souza - Brasil, [2026.12.17 21:23]
+eu
+
+marinho, [2026.12.17 21:23]
+claro
+
+Olinda, [2026.12.17 21:23]
+eu
+
+luiza, [2026.12.17 21:23]
+eeeeuuuu
+
+Nuno, [2026.12.17 21:23]
+eu👍🏻
+
+michele, [2026.12.17 21:23]
+meu sonho
+
+Da Silva, [2026.12.17 21:23]
+eu
+
+Juvenil, [2026.12.17 21:23]
+não só queria como estou precisando.muito
+
+Freitas, [2026.12.17 21:23]
+claro
+
+Minda, [2026.12.17 21:23]
+e
+
+Elena Marjineanu, [2026.12.17 21:23]
+claro
+
+Irailde, [2026.12.17 21:23]
+não é nada mau.
+
+Maria, [2026.12.17 21:23]
+eu
+
+Ediney007, [2026.12.17 21:23]
+eu
+
+Marcus, [2026.12.17 21:23]
+Boa noite, vamos com tudo
+
+Edgar Afonso, [2026.12.17 21:23]
+eu
+
+joao pedro, [2026.12.17 21:23]
+eu
+
+Zuleica, [2026.12.17 21:23]
+Eu
+
+Minda, [2026.12.17 21:23]
+eu
+
+cabeça, [2026.12.17 21:23]
+eu
+
+lorena, [2026.12.17 21:23]
+eu
+
+Salomé, [2026.12.17 21:23]
+pode ser no código de resgate de hoje 💰😜
+
+Elizângela 0linda, [2026.12.17 21:23]
+eu
+
+Albertino Costa, [2026.12.17 21:23]
+eu
+
+Daisy, [2026.12.17 21:23]
+Sim. Muitos
+
+sandra, [2026.12.17 21:23]
+Eu
+
+Ketiene, [2026.12.17 21:23]
+eu
+
+Anizalda Pires, [2026.12.17 21:23]
+eu com certeza
+
+Tiago, [2026.12.17 21:23]
+eu
+
+Maceio, [2026.12.17 21:23]
+Eu
+
+Rosamila, [2026.12.17 21:23]
+euu
+
+mariana, [2026.12.17 21:23]
+eu
+
+Andrei Marjineanu, [2026.12.17 21:23]
+eu
+
+Natércia, [2026.12.17 21:23]
+Eu
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d186ec12bb4ae5abe8713883db02ab3c9d3a4d38bf8bf64e11e2b2d22376aa8c.png)
+[Contexto 2](../../assets/originals/0a29a47b29daaeb3d067a813a519996a28e68765abdd01e926d3555c89b359ae.png)
+[Contexto 3](../../assets/originals/d674a21d6b4a6c9daeddaefb2d581861c3de73a7b811ba44d658f2929f1a8ccc.png)
+[Contexto 4](../../assets/originals/88857029791e639a3060e6e2bff984be9fea3715c96186de311f6ba95e0bb996.png)
+[Contexto 5](../../assets/originals/1acc726b5807a5662433c80549c3af06b003c9b32942d16df50394ada539ef4a.png)
+[Contexto 6](../../assets/originals/77022805e822950f7f7520f0c9d31c8bf59bfd8541bde19fc8c2109e8ebded19.png)
+[Contexto 7](../../assets/originals/a5a02171e19b7971a504ec1c1127adccb4b77309a366b13bdd2dbcd5a088d890.png)
+[Contexto 8](../../assets/originals/9892b3945623de8aece82c4ede9ba99dd8bb5fc8a16811ec3488e139c1e3b919.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/0b3179cb28fb039def2a47caf318b9fa303e5fe77ba218729beaba3ea414f05d.png)
+
+```text
+Martins, [2026.12.17 21:23]
+eu
+
+Paulo, [2026.12.17 21:23]
+eu
+
+Alessandro, [2026.12.17 21:23]
+eu
+
+Suely Domingues, [2026.12.17 21:23]
+Eu
+
+Arsénia Brandão, [2026.12.17 21:23]
+eu
+
+YARA VARELA, [2026.12.17 21:23]
+eu
+
+Junior Almeida, [2026.12.17 21:23]
+Eu
+
+alan, [2026.12.17 21:23]
+euu
+
+Ana Paula, [2026.12.17 21:23]
+ohhhhh eueueueur
+
+Paulo, [2026.12.17 21:23]
+Eu
+
+MORETTO, [2026.12.17 21:23]
+eu tb
+
+Calebe, [2026.12.17 21:23]
+eu
+
+Pedro Azevedo, [2026.12.17 21:23]
+mim
+
+Paulo Ramalho, [2026.12.17 21:23]
+eu
+
+Gabriel, [2026.12.17 21:23]
+Todos
+
+F.lopes, [2026.12.17 21:23]
+eu
+
+Gustavo henrique, [2026.12.17 21:23]
+Sim
+
+abel orlando, [2026.12.17 21:23]
+Sim
+
+Jesselainy Quaresma, [2026.12.17 21:23]
+eu
+
+Tiago, [2026.12.17 21:23]
+Eu
+
+higor, [2026.12.17 21:23]
+Eu
+
+Lopes, [2026.12.17 21:23]
+Eu
+
+Elly, [2026.12.17 21:23]
+euu
+
+Aliona, [2026.12.17 21:23]
+eu também
+
+Marcos, [2026.12.17 21:23]
+eu
+
+Marco, [2026.12.17 21:23]
+todos querem
+
+Fonseca, [2026.12.17 21:23]
+boa noite a todos
+
+Sónia Santos, [2026.12.17 21:23]
+era bom
+
+Tania Martins, [2026.12.17 21:23]
+simmmmmm EUUUUUUU
+
+Paulo Ramalho, [2026.12.17 21:23]
+quero
+
+cintia cortes, [2026.12.17 21:23]
+Eu theodore 🥹
+
+Angela Sousa, [2026.12.17 21:23]
+Eu
+
+maria quintinhas, [2026.12.17 21:23]
+não  era mau
+
+seven, [2026.12.17 21:23]
+claro todos nós.
+
+Natalya 🌺, [2026.12.17 21:23]
+Todas
+
+Gicu, [2026.12.17 21:23]
+eu
+
+Ramos, [2026.12.17 21:23]
+eu
+
+Diego Lopes, [2026.12.17 21:23]
+euuu
+
+Anibal, [2026.12.17 21:23]
+Eu com certeza
+
+Gustavo, [2026.12.17 21:23]
+Eu
+
+Letycia, [2026.12.17 21:23]
+meu sonhooo
+
+Lucília, [2026.12.17 21:23]
+😍
+
+Ilto, [2026.12.17 21:23]
+eu
+
+Filipe, [2026.12.17 21:23]
+eu
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9892b3945623de8aece82c4ede9ba99dd8bb5fc8a16811ec3488e139c1e3b919.png)
+[Contexto 2](../../assets/originals/d0c8ac717785f850c6bb073bec1bab50293ebcab575fd9f6a21c98580fee4fbd.png)
+[Contexto 3](../../assets/originals/e2004d6515022c7bf2bc3461a8851c73b1525c8b8adfcf88ed1104a6eecf688f.png)
+[Contexto 4](../../assets/originals/7baea139d3811dbac207b65e26119543ae359852e5e563b7aef3238a9f8a3da7.png)
+[Contexto 5](../../assets/originals/13186d7cfe87aa6d066f2e98e6992d45d79f4e5ddeaf3a894610a2e65e889a48.png)
+[Contexto 6](../../assets/originals/0453d0e587186ecba4491d53d64af4c20bfaf7e0b803cc6aa363f7f740af18b0.png)
+[Contexto 7](../../assets/originals/d9625b821aa6be3c4eacc1c8ca9cb951f402a50a4bba45d7a1f3841a6f9b6afa.png)
+[Contexto 8](../../assets/originals/0b3179cb28fb039def2a47caf318b9fa303e5fe77ba218729beaba3ea414f05d.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/99e231793a3bdb8dee52b86e45e933a58487b40f16eb4540179b9d5dfa67c425.png)
+
+```text
+bastos, [2026.12.17 21:22]
+[ Vídeo ]
+
+Said Ali, [2026.12.17 21:22]
+20.000Usdt
+
+Alessandro, [2026.12.17 21:22]
+1 dolar
+
+renato, [2026.12.17 21:22]
+💪💪💪
+
+Maria, [2026.12.17 21:22]
+200 dolar
+
+Junior Almeida, [2026.12.17 21:22]
+🥰🥰🥰
+
+Anna Sofia, [2026.12.17 21:22]
+tá humilde
+
+Tania Martins, [2026.12.17 21:22]
+😍
+
+Ion Ursu, [2026.12.17 21:22]
+0,01
+
+NENA, [2026.12.17 21:22]
+20mil usdt
+
+Alexandra Salvador, [2026.12.17 21:22]
+🤩🤩🤩🤩🤩🤩😘
+
+Alexandre Souza - Brasil, [2026.12.17 21:22]
+bons premios
+
+Ferr.:, [2026.12.17 21:22]
+Show
+
+Freitas, [2026.12.17 21:23]
+sim
+
+Letycia, [2026.12.17 21:23]
+show
+
+paulo h, [2026.12.17 21:23]
+50.000usdt tá ótimo
+
+Theodore, [2026.12.17 21:23]
+Há alguém que queira receber o prémio de 20000?
+
+barata, [2026.12.17 21:23]
+Cá estamos
+
+Claudia, [2026.12.17 21:23]
+eu
+
+Liliana, [2026.12.17 21:23]
+Eu
+
+Rick, [2026.12.17 21:23]
+eu
+
+FabioPires, [2026.12.17 21:23]
+Eu
+
+Paulo Ramalho, [2026.12.17 21:23]
+😱
+
+susana, [2026.12.17 21:23]
+sim
+
+Alis, [2026.12.17 21:23]
+euu
+
+Ferr.:, [2026.12.17 21:23]
+Sim 
+Eu
+
+melo, [2026.12.17 21:23]
+Euuuuuuu
+
+Martins, [2026.12.17 21:23]
+eu
+
+Paulo, [2026.12.17 21:23]
+eu
+
+Alessandro, [2026.12.17 21:23]
+eu
+
+Suely Domingues, [2026.12.17 21:23]
+Eu
+
+Arsénia Brandão, [2026.12.17 21:23]
+eu
+
+YARA VARELA, [2026.12.17 21:23]
+eu
+
+Junior Almeida, [2026.12.17 21:23]
+Eu
+
+alan, [2026.12.17 21:23]
+euu
+
+Ana Paula, [2026.12.17 21:23]
+ohhhhh eueueueur
+
+Paulo, [2026.12.17 21:23]
+Eu
+
+MORETTO, [2026.12.17 21:23]
+eu tb
+
+Calebe, [2026.12.17 21:23]
+eu
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b3179cb28fb039def2a47caf318b9fa303e5fe77ba218729beaba3ea414f05d.png)
+[Contexto 2](../../assets/originals/5d927ac84ee0a8b678610a966222888f3cff069b379aaa2b3c07b4aaa52fa33f.png)
+[Contexto 3](../../assets/originals/bc6033734bc5e32c5b73c13052be4b75048eaa77c38acfd6deebd16f5eadddc9.png)
+[Contexto 4](../../assets/originals/ab79cd73ff95ec528c3a33804f30f68dfa51b74d891e63d527ad6f24b27fa8f2.png)
+[Contexto 5](../../assets/originals/9d00dd4713082946e02dd747fee4c7c30fb134ae210737d5b92a51fb5351dab7.png)
+[Contexto 6](../../assets/originals/2cf7a59a070e2e69ce7f29ff4ebcd7a5d99b779543e4c3278b25852d78649d74.png)
+[Contexto 7](../../assets/originals/3809849c7249eefa1068c84c7c7f8fee9ba91b30c0b684fd1e39c1baa91c9a16.png)
+[Contexto 8](../../assets/originals/99e231793a3bdb8dee52b86e45e933a58487b40f16eb4540179b9d5dfa67c425.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/cd8fdc8572cc89d018064bda9ee1066ddf3e1efc4505fe93ef76755f0c70cea9.png)
+
+```text
+Rodrigo Carvalho, [2026.12.17 21:21]
+20000$
+
+Ferr.:, [2026.12.17 21:21]
+Mkkkk
+
+Machado, [2026.12.17 21:21]
+quero comprar uma casa no campo
+
+Luciana Monteiro, [2026.12.17 21:21]
+2000
+
+Ferr.:, [2026.12.17 21:21]
+Show
+
+kawã, [2026.12.17 21:21]
+20 mil ust
+
+Anna Sofia, [2026.12.17 21:21]
+100 dólar
+
+Boy on Fleek, [2026.12.17 21:21]
+Sim, fiquei a saber hoje na Live TIMI no YouTube .. 😳😳
+
+Paulo Ramalho, [2026.12.17 21:21]
+20000
+
+Theodore, [2026.12.17 21:21]
+Prémio de Melhor Proatividade do Ano: 20.000 USDT (3 pessoas)
+Prémio de Melhor Equipa do Ano: 8.000 USDT (5 pessoas)
+Prémio de Melhor Agente do Ano: 2.000 USDT (30 pessoas)
+Prémio de Melhor Líder MALL do Ano: 1.000 USDT (30 pessoas)
+
+Tatss, [2026.12.17 21:21]
+2000
+
+Lucília, [2026.12.17 21:21]
+1000 USDT para parceiros
+
+Solange, [2026.12.17 21:21]
+😂😂😂😂
+
+Irailde, [2026.12.17 21:21]
+2000 dólares
+
+Paulo, [2026.12.17 21:21]
+10.000 dólares
+
+Jorgedias, [2026.12.17 21:21]
+para já chegava 20 mil chegava  😉 ou não 😅
+
+maria quintinhas, [2026.12.17 21:21]
+eu so quero reformar a minha casinha
+
+Paulo, [2026.12.17 21:21]
+mais de 2500 dólares mês
+
+Maria Esteves, [2026.12.17 21:21]
+Para mim tudo o que vier é bem vindo, ajuda muito
+
+Ferr.:, [2026.12.17 21:21]
+O meu está a caminho
+
+bastos, [2026.12.17 21:22]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:22]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:22]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:22]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:22]
+[ Vídeo ]
+
+bastos, [2026.12.17 21:22]
+[ Vídeo ]
+
+Said Ali, [2026.12.17 21:22]
+20.000Usdt
+
+Alessandro, [2026.12.17 21:22]
+1 dolar
+
+renato, [2026.12.17 21:22]
+💪💪💪
+
+Maria, [2026.12.17 21:22]
+200 dolar
+
+Junior Almeida, [2026.12.17 21:22]
+🥰🥰🥰
+
+Anna Sofia, [2026.12.17 21:22]
+tá humilde
+
+Tania Martins, [2026.12.17 21:22]
+😍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/99e231793a3bdb8dee52b86e45e933a58487b40f16eb4540179b9d5dfa67c425.png)
+[Contexto 2](../../assets/originals/afe6aee00dd01e82acfc1d86c528c86b427e24645165072dd9428d05d99c84df.png)
+[Contexto 3](../../assets/originals/4f0c2841c1f6c8b88aa6296fd0a6bf038417740ba26869c36056de7601fee160.png)
+[Contexto 4](../../assets/originals/eff1208d0a4e15052d6a971954924468a40c6500069a2d3a156bc0fa6993ace1.png)
+[Contexto 5](../../assets/originals/5f507201666c383eb1295d056ec2dec5d1a48059fffb85d6c89af41f51b61e7f.png)
+[Contexto 6](../../assets/originals/b79d7743faeae7a275c5dd62569a747e14099947c801fc49aa3d57de07236d41.png)
+[Contexto 7](../../assets/originals/3348776d6c76a1c2cd03ca14728602de906fc1aa72544d84a3a7a66c0854bee8.png)
+[Contexto 8](../../assets/originals/cd8fdc8572cc89d018064bda9ee1066ddf3e1efc4505fe93ef76755f0c70cea9.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/3fd0af370d4e3d32fefbc5fed39cbe23f964cd57552864f2530d363c9b206c98.png)
+
+```text
+Boy on Fleek, [2026.12.17 21:21]
+Sim, fiquei a saber hoje na Live TIMI no YouTube .. 😳😳
+
+Paulo Ramalho, [2026.12.17 21:21]
+20000
+
+Theodore, [2026.12.17 21:21]
+Prémio de Melhor Proatividade do Ano: 20.000 USDT (3 pessoas)
+Prémio de Melhor Equipa do Ano: 8.000 USDT (5 pessoas)
+Prémio de Melhor Agente do Ano: 2.000 USDT (30 pessoas)
+Prémio de Melhor Líder MALL do Ano: 1.000 USDT (30 pessoas)
+
+Tatss, [2026.12.17 21:21]
+2000
+
+Lucília, [2026.12.17 21:21]
+1000 USDT para parceiros
+
+Solange, [2026.12.17 21:21]
+😂😂😂😂
+
+Irailde, [2026.12.17 21:21]
+2000 dólares
+
+Paulo, [2026.12.17 21:21]
+10.000 dólares
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3fd0af370d4e3d32fefbc5fed39cbe23f964cd57552864f2530d363c9b206c98.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/f5fda47bc873d622861d6da1a1890b56a9cab691d08eafdba9458aa2a04eea25.png)
+
+```text
+Sílvia Diogo, [2026.12.17 21:21]
+até 20000 dólares
+
+Miguel, [2026.12.17 21:21]
+20.000
+
+Antonio Cabello, [2026.12.17 21:21]
+Os prêmios e o dinheiro é para quem luta honestamente e trabalha para isso
+
+Alessandro, [2026.12.17 21:21]
+10 dolar
+
+Paulo Ramalho, [2026.12.17 21:21]
+2000
+
+Gilberto, [2026.12.17 21:21]
+20 mil usdt
+
+Tiago, [2026.12.17 21:21]
+2000 usdt
+
+Rodrigo Carvalho, [2026.12.17 21:21]
+20000$
+
+Ferr.:, [2026.12.17 21:21]
+Mkkkk
+
+Machado, [2026.12.17 21:21]
+quero comprar uma casa no campo
+
+Luciana Monteiro, [2026.12.17 21:21]
+2000
+
+Ferr.:, [2026.12.17 21:21]
+Show
+
+kawã, [2026.12.17 21:21]
+20 mil ust
+
+Anna Sofia, [2026.12.17 21:21]
+100 dólar
+
+Boy on Fleek, [2026.12.17 21:21]
+Sim, fiquei a saber hoje na Live TIMI no YouTube .. 😳😳
+
+Paulo Ramalho, [2026.12.17 21:21]
+20000
+
+Theodore, [2026.12.17 21:21]
+Prémio de Melhor Proatividade do Ano: 20.000 USDT (3 pessoas)
+Prémio de Melhor Equipa do Ano: 8.000 USDT (5 pessoas)
+Prémio de Melhor Agente do Ano: 2.000 USDT (30 pessoas)
+Prémio de Melhor Líder MALL do Ano: 1.000 USDT (30 pessoas)
+
+Tatss, [2026.12.17 21:21]
+2000
+
+Lucília, [2026.12.17 21:21]
+1000 USDT para parceiros
+
+Solange, [2026.12.17 21:21]
+😂😂😂😂
+
+Irailde, [2026.12.17 21:21]
+2000 dólares
+
+Paulo, [2026.12.17 21:21]
+10.000 dólares
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3fd0af370d4e3d32fefbc5fed39cbe23f964cd57552864f2530d363c9b206c98.png)
+[Contexto 2](../../assets/originals/bffcbf39e0ebaeb2977faf3eefc5e6d2f1547b1b612e27760d26a742f062c803.png)
+[Contexto 3](../../assets/originals/1a9e6b30df3777b9e49fd3d4ad3c78f6a472281eb01fd5015c75f44b48026938.png)
+[Contexto 4](../../assets/originals/b3d6e5ee1bd7d91c38781ecca6f2650a62c76bbca4e9b6dba8f40ce08fc3a282.png)
+[Contexto 5](../../assets/originals/09568ac5a3f083d1231e9924910ce022e71f85acc4c7785939fd1ea8e87044e1.png)
+[Contexto 6](../../assets/originals/0ff55c5a9f76923c47de1b6bde6e22e6fdbd521a1d0b18cdfe806a35acb103bf.png)
+[Contexto 7](../../assets/originals/44a3f0dec83d8b347056dfe6ac816b72e8d640616b99be1687c3b53e854b9e91.png)
+[Contexto 8](../../assets/originals/f5fda47bc873d622861d6da1a1890b56a9cab691d08eafdba9458aa2a04eea25.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/85609eeb0bb9702cf796436de5ebd6c7f03c0d5d15043be01124cc22728b7c36.png)
+
+```text
+Alex Brandao, [2026.12.17 21:21]
+[ Foto ]
+
+Marcia, [2026.12.17 21:21]
+2000
+
+Priscila, [2026.12.17 21:21]
+1000
+
+Rick, [2026.12.17 21:21]
+20000 usdt
+
+Guilherme, [2026.12.17 21:21]
+20 mil usdt
+
+maria quintinhas, [2026.12.17 21:21]
+eu quero redormar a minha casa
+
+Fernanda, [2026.12.17 21:21]
+sim ⁶⁷
+
+Aliona, [2026.12.17 21:21]
+eu não preciso dê um camião só um pouco pára um carro
+
+Vanessa Cardoso, [2026.12.17 21:21]
+quero independência
+
+borges, [2026.12.17 21:21]
+400000
+
+Denis Cabral, [2026.12.17 21:21]
+temos que encontrar aquela carrinha 🤷‍♂️🤑
+
+Marco, [2026.12.17 21:21]
+parceiros 1000 dólares
+
+Sílvia Diogo, [2026.12.17 21:21]
+até 20000 dólares
+
+Miguel, [2026.12.17 21:21]
+20.000
+
+Antonio Cabello, [2026.12.17 21:21]
+Os prêmios e o dinheiro é para quem luta honestamente e trabalha para isso
+
+Alessandro, [2026.12.17 21:21]
+10 dolar
+
+Paulo Ramalho, [2026.12.17 21:21]
+2000
+
+Gilberto, [2026.12.17 21:21]
+20 mil usdt
+
+Tiago, [2026.12.17 21:21]
+2000 usdt
+
+Rodrigo Carvalho, [2026.12.17 21:21]
+20000$
+
+Ferr.:, [2026.12.17 21:21]
+Mkkkk
+
+Machado, [2026.12.17 21:21]
+quero comprar uma casa no campo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5fda47bc873d622861d6da1a1890b56a9cab691d08eafdba9458aa2a04eea25.png)
+[Contexto 2](../../assets/originals/e300bb6a782098b3888ff68c62881ab64b2a53dbd2b2900f55c84886e8cc4ad8.png)
+[Contexto 3](../../assets/originals/fc736225605bcd7b8b9b5e45e18515c308281103c6371b44c6c6d3bc15496660.png)
+[Contexto 4](../../assets/originals/2937d5c2a46b1ac945a61bf229ae23b5f03aed8b6d021e9f52cc39ed075fb6c8.png)
+[Contexto 5](../../assets/originals/4ec34443e7bba41b94554c4912ae9d7d3f08f47ef25c96f69b14db6fb0641e7e.png)
+[Contexto 6](../../assets/originals/bd16e01231b7309d47627584b1c6db6a98c08945367d594b0ae8118aedc3efc6.png)
+[Contexto 7](../../assets/originals/ddb5f88c11d71faf19313c897f9cb00804a6b467f97a3cdf885b4df511541af8.png)
+[Contexto 8](../../assets/originals/85609eeb0bb9702cf796436de5ebd6c7f03c0d5d15043be01124cc22728b7c36.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/dbe41c2873a2547444b51721dc57068fe87210a29291a8a10b44700eb25156db.png)
+
+```text
+AMoreno, [2026.12.17 21:20]
+Depende do trabalho que fizer
+
+Massimiliano Grazia, [2026.12.17 21:21]
+2000
+
+Gabriel, [2026.12.17 21:21]
+1000 era bom
+
+Alessandro, [2026.12.17 21:21]
+100
+
+marinho, [2026.12.17 21:21]
+o que vier é bom
+
+Tania Martins, [2026.12.17 21:21]
+este é real 🤣😅🙏🏼
+
+seven, [2026.12.17 21:21]
+eu vou abrir uma agência funerária. alguém quer entrar pra minha equipa.
+nunca vai à falência
+
+Alex Brandao, [2026.12.17 21:21]
+[ Foto ]
+
+Marcia, [2026.12.17 21:21]
+2000
+
+Priscila, [2026.12.17 21:21]
+1000
+
+Rick, [2026.12.17 21:21]
+20000 usdt
+
+Guilherme, [2026.12.17 21:21]
+20 mil usdt
+
+maria quintinhas, [2026.12.17 21:21]
+eu quero redormar a minha casa
+
+Fernanda, [2026.12.17 21:21]
+sim ⁶⁷
+
+Aliona, [2026.12.17 21:21]
+eu não preciso dê um camião só um pouco pára um carro
+
+Vanessa Cardoso, [2026.12.17 21:21]
+quero independência
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f2cf6164bee64cf3d6bb0447db7cb71a808a7ab0e82b70796ac5da25e5c4f8c.png)
+[Contexto 2](../../assets/originals/7efb06e877d32548aaa34fb44fe2ed6e2832bc71ec5bdb7cc1a37ebf8dad75e3.png)
+[Contexto 3](../../assets/originals/1b9ae2f8b45ec966f6526d2f6b85ca0a042cf8f9dddb994efdc76a84083e0155.png)
+[Contexto 4](../../assets/originals/b69352da714f9cfac463330074f4de44d5a1221f21f0693eb7005c8bf9f3d8e2.png)
+[Contexto 5](../../assets/originals/18f1bb987d8d22a3457b67c7b2760f577793690ec4cdeffddc4fbef5fe1812be.png)
+[Contexto 6](../../assets/originals/a97a8e90e542152f7896a2d9c80dd0bda85d5ef8b19bdc41b736db02e431b4d5.png)
+[Contexto 7](../../assets/originals/d054ca29de0321fb17b7c056bcd937cdbb4c0dc054419a29a44f54509dc0e338.png)
+[Contexto 8](../../assets/originals/dbe41c2873a2547444b51721dc57068fe87210a29291a8a10b44700eb25156db.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/fb6e0c275b6ae884e43181d83ae8ef4d8cb00487e2f4b0645b400124eb2e4b18.png)
+
+```text
+abel, [2026.12.17 21:20]
+Quero comprar uma casa
+
+Junior Almeida, [2026.12.17 21:20]
+20 mil
+
+Ferr.:, [2026.12.17 21:20]
+Kkk
+
+Ana, [2026.12.17 21:20]
+Até 20000
+
+Liliana, [2026.12.17 21:20]
+2000
+
+Theodore, [2026.12.17 21:20]
+[ Foto ]
+
+Junior Almeida, [2026.12.17 21:20]
+10 mil
+
+Olinda, [2026.12.17 21:20]
+1000
+
+Machado, [2026.12.17 21:20]
+🤣🤣🤣
+
+Ferr.:, [2026.12.17 21:20]
+400 mil USDT
+
+Ediney007, [2026.12.17 21:20]
+2000
+
+AMoreno, [2026.12.17 21:20]
+Depende do trabalho que fizer
+
+Massimiliano Grazia, [2026.12.17 21:21]
+2000
+
+Gabriel, [2026.12.17 21:21]
+1000 era bom
+
+Alessandro, [2026.12.17 21:21]
+100
+
+marinho, [2026.12.17 21:21]
+o que vier é bom
+
+Tania Martins, [2026.12.17 21:21]
+este é real 🤣😅🙏🏼
+
+seven, [2026.12.17 21:21]
+eu vou abrir uma agência funerária. alguém quer entrar pra minha equipa.
+nunca vai à falência
+
+Alex Brandao, [2026.12.17 21:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dbe41c2873a2547444b51721dc57068fe87210a29291a8a10b44700eb25156db.png)
+[Contexto 2](../../assets/originals/8355ef309f54232afa5646b560fff4e5cc9f1b725994bd1a4949ea4ebe116bf0.png)
+[Contexto 3](../../assets/originals/e706b70ef41c51e6a82bfe0ad86b8d24314c533bd2e45b7049438710bc6598df.png)
+[Contexto 4](../../assets/originals/b05f14161cbdf0a1ba06cd297098160754fcede58fd2d3a0c0da39c687fae3de.png)
+[Contexto 5](../../assets/originals/aa24c958a8241c05b58e72e575b42ffa3f556908ff956574443007128b8752dd.png)
+[Contexto 6](../../assets/originals/2e3301a5165750b1ff27bc2be85c9b79d5f0b115a9f31058a3fa7a1e3a241ce2.png)
+[Contexto 7](../../assets/originals/290f2c3b1c7ebc1d3ec3f95e5e7d2970528e44ca3415a0f91236ddf83747c915.png)
+[Contexto 8](../../assets/originals/fb6e0c275b6ae884e43181d83ae8ef4d8cb00487e2f4b0645b400124eb2e4b18.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/5e8b69edb05ef34c2a6ad3e1a31771086135749d8ea9d23ddf3da6635f305024.png)
+
+```text
+Liliana, [2026.12.17 21:20]
+2000
+
+Theodore, [2026.12.17 21:20]
+[ Foto ]
+
+Junior Almeida, [2026.12.17 21:20]
+10 mil
+
+Olinda, [2026.12.17 21:20]
+1000
+
+Machado, [2026.12.17 21:20]
+🤣🤣🤣
+
+Ferr.:, [2026.12.17 21:20]
+400 mil USDT
+
+Ediney007, [2026.12.17 21:20]
+2000
+
+AMoreno, [2026.12.17 21:20]
+Depende do trabalho que fizer
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e8b69edb05ef34c2a6ad3e1a31771086135749d8ea9d23ddf3da6635f305024.png)
+
