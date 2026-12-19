@@ -4726,3 +4726,184 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/16621fe37ac078a77ac6ab17ab1eeb9661fd36cb5df786bc6f54f1094aa9f7ef.png)
 [Contexto 8](../../assets/originals/2ac3ce2d2010cc1a4b436c97ba3c736374cdbeda91399dc1655c80761f1cab84.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/d4d3966bcba4b56cac4edc5a6987c1d7f56e3767cb91111601774f1231f960a7.png)
+
+```text
+Belmira, [2026.12.18 19:26]
+[ Foto ]
+
+Belmira, [2026.12.18 19:26]
+[ Foto ]
+
+vargas, [2026.12.18 19:26]
+boa noite
+
+Odália, [2026.12.18 19:26]
+Olá
+
+Belmira, [2026.12.18 19:27]
+Olá a todos, sou a Belmira. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+debora, [2026.12.18 19:27]
+boa noite
+
+igorimoveismaceio, [2026.12.18 19:28]
+Olå
+
+Ana pimpão, [2026.12.18 19:28]
+boa noite
+
+Aguiar, [2026.12.18 19:28]
+Boa
+
+Filipe, [2026.12.18 19:29]
+Boa noite
+
+Jauad, [2026.12.18 19:29]
+boa noite
+
+TIMI Mall — Administrador, [2026.12.18 19:29]
+🚀🚀🚀 Atenção, parceiros: faltam 30 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Vítor, [2026.12.18 19:29]
+Boa noite qual é o código da noite
+
+Vítor, [2026.12.18 19:29]
+Para rolar a bicicleta
+
+Rosangela, [2026.12.18 19:30]
+Boa noite
+
+Missicley Oliveira, [2026.12.18 19:30]
+Boa noite
+
+Pandora, [2026.12.18 19:30]
+968785
+
+Vítor, [2026.12.18 19:30]
+Obrigada
+
+Pandora, [2026.12.18 19:30]
+acho que é esse
+
+Chiara Paz, [2026.12.18 19:30]
+A live está a rodar para alguém?
+
+Furtado, [2026.12.18 19:30]
+[ Foto ]
+
+juliocastro, [2026.12.18 19:31]
+Boa a noite a todos
+
+Djú, [2026.12.18 19:32]
+boa noite
+
+Vanda, [2026.12.18 19:32]
+Boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ac3ce2d2010cc1a4b436c97ba3c736374cdbeda91399dc1655c80761f1cab84.png)
+[Contexto 2](../../assets/originals/fb92c13cbce0c5043473a066c4c0f4168af28210830c33ea9739f110c211fc65.png)
+[Contexto 3](../../assets/originals/9f1abffd1b256ba647ff63502ed5d4f1f10d46a7207aa4d5e36f0d2d90cfcfe4.png)
+[Contexto 4](../../assets/originals/106a80707ab9139524612d25218fc5158aeb481bbf32a1ac969835a8142ad984.png)
+[Contexto 5](../../assets/originals/496b8fd1c23146a930ff4a1bb2934f9c17676f4c4abafbb8c76121224c808f7a.png)
+[Contexto 6](../../assets/originals/7fb67fd71be0691ac6cfd93c0760d233f1f065637e9e3a2ba510423a766084e7.png)
+[Contexto 7](../../assets/originals/74ba1d360897abf0d90dc8ed240b01e5db1b9b5a616e794c9bb9154597638810.png)
+[Contexto 8](../../assets/originals/d4d3966bcba4b56cac4edc5a6987c1d7f56e3767cb91111601774f1231f960a7.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/c9226bf59270edb6940ce2ac34099316b36cdd48d3f15cdf9383006889908fca.png)
+
+```text
+TIMI, [2026.12.18 19:11]
+3.º passo: informa-te ativamente sobre o modelo de negócio da TIMI MALL, as condições de participação e as regras concretas de rendimento, e alarga ainda mais os teus canais de participação em rendimento extra.
+
+Através da combinação destes três aspetos  construção de equipa, planeamento de equipamento e expansão de outros negócios , constrói um plano mais completo para o teu desenvolvimento a longo prazo.
+
+TIMI, [2026.12.18 19:11]
+Vocês têm de agarrar as oportunidades de apoio ao mercado da empresa, mas também planear de forma racional o vosso investimento, construir a equipa com os pés no chão e expandir o mercado real
+
+TIMI, [2026.12.18 19:11]
+A oportunidade não pertence só a quem entrou primeiro. Também pertence a quem está disposto a aprender, a agir e a trabalhar a longo prazo
+
+TIMI, [2026.12.18 19:12]
+Cada parceiro deve informar-se bem sobre as políticas da atividade e, consoante a sua própria situação, definir um plano de desenvolvimento claro
+
+TIMI, [2026.12.18 19:12]
+Vamos fazer bem a construção da equipa, expandir o mercado e aumentar a influência da marca TIMI, todos juntos
+
+TIMI, [2026.12.18 19:12]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.18 19:14]
+[ Foto ]
+
+TIMI, [2026.12.18 19:14]
+🚀🚀🚀 Atenção, parceiros: faltam 45 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+TIMI--NO.08, [2026.12.18 19:16]
+Junte-se a nós todas as noites às 19h30 para explorar mais conteúdos fantásticos sobre a TIMI Na minha live não só podes aprender técnicas para aumentar os rendimentos como também ficar a par de todas as novidades da TIMI
+
+📌 Horário da live 18 de dezembro de 2026 (sexta-feira) 19h30 - 20h30
+
+Link da live https://www.youtube.com/live/ZDVQy_rAHI4?is=UCBc2anA-8Rmx4Kg
+
+Link da página principal https://www.youtube.com/@timisharinginstrucoes
+
+Belmira, [2026.12.18 19:26]
+[ Foto ]
+
+Belmira, [2026.12.18 19:26]
+[ Foto ]
+
+vargas, [2026.12.18 19:26]
+boa noite
+
+Odália, [2026.12.18 19:26]
+Olá
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/619146162767356817cdb179eae79983ac81249c7897abf1d3c54359f99aa36c.png)
+[Contexto 2](../../assets/originals/852f7de3baa0bb197dbb14a4d4ce04d57274fbf84dbc01611ad7a2f3f4509c1d.png)
+[Contexto 3](../../assets/originals/6229550939f791e060d7b993fadaa26a08362290d5fb3bbd0ebfe62619a93319.png)
+[Contexto 4](../../assets/originals/24f401f06a9ad8f7645f71b93116684f27edcdb527e539358881f4d8b6723792.png)
+[Contexto 5](../../assets/originals/a5ff260826743be56af1aa2a0bf28fa0f0a5bd22b80d4ec6664d026d92cffad7.png)
+[Contexto 6](../../assets/originals/d412f17d5fc1d0295288e42c0c558e3135d981ed045bb0d432518269d0a44641.png)
+[Contexto 7](../../assets/originals/6dafee4602dff03244ca855fa86e7a92b251f4160734421158d83c6720f57685.png)
+[Contexto 8](../../assets/originals/c9226bf59270edb6940ce2ac34099316b36cdd48d3f15cdf9383006889908fca.png)
+
