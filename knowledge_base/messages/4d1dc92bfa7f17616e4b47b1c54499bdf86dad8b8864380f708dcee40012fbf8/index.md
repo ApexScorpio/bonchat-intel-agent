@@ -10885,3 +10885,209 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/25077ecac8649ddd3c9cc7dda98b57a5359f27fca171a68f31a685d7c37d35e8.png)
 [Contexto 8](../../assets/originals/e9ca87dc3a93fa907cbc3ec63809ca1d14310d5425354f2add2dc6216a27d9be.png)
 
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/3c689794d6f50d71fc2c5e9a3b8dd40e3d537b64afb0336d5e3908ce3ca2878e.png)
+
+```text
+Jessica, [2026.12.18 13:11]
+Ainda
+
+Edgar, [2026.12.18 13:11]
+👍
+
+Junior Almeida, [2026.12.18 13:11]
+Eu
+
+Angela Sousa, [2026.12.18 13:11]
+Eu
+
+Neves, [2026.12.18 13:11]
+sim
+
+Nuno Vieira, [2026.12.18 13:11]
+obrigado TIMI
+
+Esteves, [2026.12.18 13:11]
+Eu
+
+Carlos Fonseca, [2026.12.18 13:11]
+não levantei
+
+almada, [2026.12.18 13:11]
+só faço hoje
+
+macedo, [2026.12.18 13:11]
+eu nao
+
+Teresa, [2026.12.18 13:11]
+eu levanto hoje
+
+Sara 🇧🇷, [2026.12.18 13:11]
+[ Foto ]
+
+Gina Horta, [2026.12.18 13:11]
+Eu
+
+costa, [2026.12.18 13:11]
+bom dia
+
+Esteves, [2026.12.18 13:11]
+Eu recebi
+
+Antonio Jimenez, [2026.12.18 13:11]
+eu
+
+jose, [2026.12.18 13:11]
+eu
+
+Fénix Infinity, [2026.12.18 13:11]
+Eu nunca quis levantar porque quero juntar.
+
+Jean Farias, [2026.12.18 13:11]
+não levantei
+
+nunes, [2026.12.18 13:11]
+Eu não
+
+carina almada, [2026.12.18 13:11]
+sim
+
+Meire, [2026.12.18 13:11]
+nao levantei estou ajuntando pr comprar a t4
+
+Dinis, [2026.12.18 13:11]
+eu
+
+Nuno Rebelo, [2026.12.18 13:11]
+eu
+
+Marcelino, [2026.12.18 13:11]
+não levantei
+
+Esteves, [2026.12.18 13:11]
+[ Foto ]
+
+TIMI, [2026.12.18 13:11]
+Podes partilhar no grupo o teu registo de levantamentos recentes da TIMI, para os membros novos verem? Partilha a captura de ecrã do dinheiro a entrar na carteira no grupo. Isto ajuda os membros novos a perceber que os levantamentos da TIMI são seguros. Cada partilha tua ajuda os membros novos do grupo.
+
+IA, [2026.12.18 13:12]
+[ Foto ]
+
+Ferr.:, [2026.12.18 13:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a07f2d4979e9490f92b0c36b6ef3ccd9f5bfb64cced153020b8a21354035d677.png)
+[Contexto 2](../../assets/originals/fab666d45db10fe3dcea7df26956179aa4be96e6a43d1e5174b3ba7fefcbdb24.png)
+[Contexto 3](../../assets/originals/c40b48ebecd61e8e315973f824bed2d8fe6a8808175d6ca3fbd7d3db635146e7.png)
+[Contexto 4](../../assets/originals/1a0c9ef7a25251e3d300150b476b8d48013dc7d5faa9ae65f314b2808d139afa.png)
+[Contexto 5](../../assets/originals/0162062de4360b727944a5e70240cd3ec9da88de2ad49f12d5d92f173ac02607.png)
+[Contexto 6](../../assets/originals/cd60bca46f1276dd9d00397bfd6206e756d4ac2cf8ba54eae442d4f42767fdcc.png)
+[Contexto 7](../../assets/originals/1cbe437992d152b40eb31cb1489bf0d6b0ca617ef559943b97f86a2cf42bd10b.png)
+[Contexto 8](../../assets/originals/3c689794d6f50d71fc2c5e9a3b8dd40e3d537b64afb0336d5e3908ce3ca2878e.png)
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/bf8bb12641dafcc002c52007fe1decf8cad798e8d928071555ed60566d1febec.png)
+
+```text
+Cláudio da silva, [2026.12.18 13:11]
+[ Foto ]
+
+Maria, [2026.12.18 13:11]
+eu
+
+Dias, [2026.12.18 13:11]
+nao levantei
+
+OLIM, [2026.12.18 13:11]
+👍
+
+jarizete, [2026.12.18 13:11]
+[ Foto ]
+
+Antonio, [2026.12.18 13:11]
+bom dia
+
+ana clara, [2026.12.18 13:11]
+Ainda não fiz
+
+Adriana santos, [2026.12.18 13:11]
+Eu recebi quarta à noite .
+
+Lucília, [2026.12.18 13:11]
+eu não
+
+Fevia, [2026.12.18 13:11]
+Bom dia
+
+Patrícia, [2026.12.18 13:11]
+eu
+
+Maria Esteves, [2026.12.18 13:11]
+Eu recebi
+
+María, [2026.12.18 13:11]
+sim
+
+Frank, [2026.12.18 13:11]
+eu
+
+Jessica, [2026.12.18 13:11]
+simmm
+
+Rosi Soares, [2026.12.18 13:11]
+não levantei
+
+Genuino, [2026.12.18 13:11]
+Eu
+
+John ferreira, [2026.12.18 13:11]
+Eu também
+
+Jessica, [2026.12.18 13:11]
+Ainda
+
+Edgar, [2026.12.18 13:11]
+👍
+
+Junior Almeida, [2026.12.18 13:11]
+Eu
+
+Angela Sousa, [2026.12.18 13:11]
+Eu
+
+Neves, [2026.12.18 13:11]
+sim
+
+Nuno Vieira, [2026.12.18 13:11]
+obrigado TIMI
+
+Esteves, [2026.12.18 13:11]
+Eu
+
+Carlos Fonseca, [2026.12.18 13:11]
+não levantei
+
+almada, [2026.12.18 13:11]
+só faço hoje
+
+macedo, [2026.12.18 13:11]
+eu nao
+
+Teresa, [2026.12.18 13:11]
+eu levanto hoje
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c689794d6f50d71fc2c5e9a3b8dd40e3d537b64afb0336d5e3908ce3ca2878e.png)
+[Contexto 2](../../assets/originals/64a12c754559a7289c566542ea89ca0d3a37ce14ee239586f1c2588fb4a6b1f0.png)
+[Contexto 3](../../assets/originals/08d1bea95fbddc372415515b0d92b0a1a28bdf36bd34d93fbecbca1ba87658f8.png)
+[Contexto 4](../../assets/originals/9c78d8c62b99e74063b3e0b24b81b24396d9f610777a839fd1762231086e2e58.png)
+[Contexto 5](../../assets/originals/810cf48f79acada0f349fbd7839ca6174dfad54937c9fd044c168e4ea06cd60a.png)
+[Contexto 6](../../assets/originals/f25cebbca9182a6c4e0a92f33d96aed469a6e09c40f1d5ffde3f87feb31c1251.png)
+[Contexto 7](../../assets/originals/58f2d19f8de1c4ed99aac1cb46b7c8236f1600ff678f20bcdb2e5305dbd821e3.png)
+[Contexto 8](../../assets/originals/bf8bb12641dafcc002c52007fe1decf8cad798e8d928071555ed60566d1febec.png)
+
