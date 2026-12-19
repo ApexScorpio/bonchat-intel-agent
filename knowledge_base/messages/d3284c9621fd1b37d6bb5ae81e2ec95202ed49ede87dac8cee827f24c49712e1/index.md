@@ -3148,3 +3148,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bb5a34eace12aa652d3abe7b5e28fccf11d4b84d70797e626c68172a8f058fce.png)
 [Contexto 8](../../assets/originals/3af756309d5fb3a1e4952430697add7259cad942c263477a10dff70d330c0556.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/aa2ad8b610368409d3913d16ba02cb32facbaba714355a9cce82a87f91d23da4.png)
+
+```text
+Conceição, [2026.12.18 20:15]
+[ Foto ]
+
+Joaquim, [2026.12.18 20:15]
+[ Foto ]
+
+Manela, [2026.12.18 20:16]
+presente
+
+Rodrigo Nunes, [2026.12.18 20:16]
+[ Foto ]
+
+Pedro, [2026.12.18 20:16]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.18 20:16]
+presente
+
+Patricia Lima dos Santos, [2026.12.18 20:16]
+Presente
+
+Kelly Melo, [2026.12.18 20:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3af756309d5fb3a1e4952430697add7259cad942c263477a10dff70d330c0556.png)
+[Contexto 2](../../assets/originals/d26c372127c51a81aefcca519882ec66ec93ae6322fa5b0b0a37e8e9a3485bc4.png)
+[Contexto 3](../../assets/originals/3366256131859ea478396116b4cd4aa2e2e7400c3572315b39612d2de4aadd52.png)
+[Contexto 4](../../assets/originals/3c0fba8d478c5f2c9f558e2743f0a63ba176b34c2fa99fde17f67d5bcc781b25.png)
+[Contexto 5](../../assets/originals/021b282feeb632f8350bbc58c51b9f09756c36d4041c481327dbc6791080af6e.png)
+[Contexto 6](../../assets/originals/77a26361f815e7dd676f1c12c8d76f1a7c67deb97fd1a513ce9ba28960229cfe.png)
+[Contexto 7](../../assets/originals/6732a6924bc4fe3e28644b127245947c3e1e844583775c1c6b57381d1d1cde31.png)
+[Contexto 8](../../assets/originals/aa2ad8b610368409d3913d16ba02cb32facbaba714355a9cce82a87f91d23da4.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/ac2a2fa084d4140ae84edc3a71a0674566fc30056b5f1c63aa81ed8ce79ecbed.png)
+
+```text
+castanheira, [2026.12.18 20:15]
+[ Foto ]
+
+Almeida, [2026.12.18 20:15]
+[ Foto ]
+
+Joana Assistente, [2026.12.18 20:15]
+[ Foto ]
+
+Conceição, [2026.12.18 20:15]
+[ Foto ]
+
+Joaquim, [2026.12.18 20:15]
+[ Foto ]
+
+Manela, [2026.12.18 20:16]
+presente
+
+Rodrigo Nunes, [2026.12.18 20:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa2ad8b610368409d3913d16ba02cb32facbaba714355a9cce82a87f91d23da4.png)
+[Contexto 2](../../assets/originals/4eb88b1d33273c596c75639256fb02cc1357841f87b0d33bc0687159f34361a7.png)
+[Contexto 3](../../assets/originals/2fe55fc4e89965511ae492b4fa301e84366560e406489c8041ca073fb920bf81.png)
+[Contexto 4](../../assets/originals/778fdb5fb6ff01a1461ced20bc04dd386ed1b1964ee9762df6cd4ec5bc65b0de.png)
+[Contexto 5](../../assets/originals/be21163dc53eff04f03b287dfaa187be786c585b3da60d2a0fb2c4d9abe93abc.png)
+[Contexto 6](../../assets/originals/ab49412079399ecf45cb653c04beee97aa6ef8482e654104dfff0ed7db5a1f30.png)
+[Contexto 7](../../assets/originals/60fc1358f1f9722f61b1fac99b4d2a54411a360ef08f0ed950bff7a16a706804.png)
+[Contexto 8](../../assets/originals/ac2a2fa084d4140ae84edc3a71a0674566fc30056b5f1c63aa81ed8ce79ecbed.png)
+
