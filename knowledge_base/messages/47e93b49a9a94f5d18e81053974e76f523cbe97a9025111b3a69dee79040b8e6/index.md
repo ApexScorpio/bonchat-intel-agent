@@ -1360,3 +1360,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f2db722fc74d82e23f5e5213a828d83aa108170781535d09f56a6581f0f850b7.png)
 [Contexto 8](../../assets/originals/e2f816fcfe29920555dffff6cd8e329e529a7a281616578f8605d621098ffc4b.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/317c48584e870cd2e3416cce3920d4b42e0b4217be4794a098f9b86cb547fc6f.png)
+
+```text
+Said Ali, [2026.12.18 21:43]
+[ Foto ]
+
+amandaruana, [2026.12.18 21:43]
+0,70
+
+Priscila, [2026.12.18 21:43]
+0,82 obg
+
+Geovanna, [2026.12.18 21:43]
+Olá boa tarde
+
+Suely Domingues, [2026.12.18 21:43]
+[ Foto ]
+
+Leticia, [2026.12.18 21:43]
+0,72 obrigado
+
+Jessica, [2026.12.18 21:43]
+[ Foto ]
+
+Lucas Leal, [2026.12.18 21:43]
+0.24
+
+Daisy, [2026.12.18 21:43]
+0,16 obrigada
+
+Tatss, [2026.12.18 21:43]
+Obrigada!
+
+Novosel, [2026.12.18 21:43]
+obrigada . 1.02 😃😃
+
+amandaruana, [2026.12.18 21:43]
+Boa noite
+
+heliodoro, [2026.12.18 21:43]
+0.48
+
+Joel ferros, [2026.12.18 21:43]
+obrigado boa reunião
+
+Cabrita, [2026.12.18 21:43]
+0.44
+
+Andrea, [2026.12.18 21:43]
+Obrigada theodore
+
+serifo Keita, [2026.12.18 21:43]
+reunião de hoje foi muito bom demais valeu Teodoro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e2f816fcfe29920555dffff6cd8e329e529a7a281616578f8605d621098ffc4b.png)
+[Contexto 2](../../assets/originals/b64ac70b1efb4e4a06d763fa10a23fbe64748bc86e0a5cd3e1e1d3395de023bf.png)
+[Contexto 3](../../assets/originals/525a12d61bf5bd0bcd9d7b39310937734f431c7dece0e98f3e012449550189a2.png)
+[Contexto 4](../../assets/originals/083a9677e0bcff4d557514d48cc5aa8e69ee3befec0d8e12453abd3cf32c92c3.png)
+[Contexto 5](../../assets/originals/73ff1fff35a1179388c36d8f88f7c9925c9068c3f49550714d67043b12b573bc.png)
+[Contexto 6](../../assets/originals/58695eb8f19a5636dc7176585237a12b210aa242db38487675f529f2f4d7dc89.png)
+[Contexto 7](../../assets/originals/00e7dc594ca854f42ed5fd7ed9e4dfdf32d9444a7dfca9e0e7826e845f82acb2.png)
+[Contexto 8](../../assets/originals/317c48584e870cd2e3416cce3920d4b42e0b4217be4794a098f9b86cb547fc6f.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/ac516595c4dc24759eaa0152f1d95dd3fc2eae2e443e64deeaee10868cf919cb.png)
+
+```text
+Dayellen, [2026.12.18 21:43]
+A reunião destacou o crescimento da equipe durante 2026 e a importância de estabelecer novas metas para 2027.
+
+Foi ressaltada a necessidade de investir no aprendizado, na organização e no desenvolvimento de novos líderes, além de expandir a equipe e conquistar mais espaço no mercado.
+
+Também foram apresentadas as oportunidades de premiação anual, com destaque para o prêmio de US$ 400 mil para o melhor gestor.
+
+Por fim, foram reforçadas as promoções atuais, incluindo o bônus de indicação 50% maior, a oferta de equipamentos e o retorno do pacote de boas-vindas para novos membros.
+
+O foco principal é crescer em equipe, desenvolver habilidades e alcançar resultados cada vez melhores no próximo ano.
+
+Ligia, [2026.12.18 21:43]
+Obrigado Theodore pela reunião
+
+Ana Clara, [2026.12.18 21:43]
+0,56
+
+catia maia, [2026.12.18 21:43]
+0.8
+
+nuñez, [2026.12.18 21:43]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.18 21:43]
+0,82 obrigado Theodore
+
+Andreia Lima, [2026.12.18 21:43]
+obrigada
+
+Nuno Soares, [2026.12.18 21:43]
+0.77
+
+jhordan, [2026.12.18 21:43]
+1,03
+
+Said Ali, [2026.12.18 21:43]
+[ Foto ]
+
+amandaruana, [2026.12.18 21:43]
+0,70
+
+Priscila, [2026.12.18 21:43]
+0,82 obg
+
+Geovanna, [2026.12.18 21:43]
+Olá boa tarde
+
+Suely Domingues, [2026.12.18 21:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bca6a75ec23edf3337ae82acc730e9bbf350c28c690c385d6b5ef918ce7a5b20.png)
+[Contexto 2](../../assets/originals/08a5af51a0bc87917adeddb609cd84783939188322bd54ae6e0b5aeab2aec821.png)
+[Contexto 3](../../assets/originals/ce3d9423337afa257efa0fdfaf05ebcaf99fefd6f5e805c89c42d5ac248d83f3.png)
+[Contexto 4](../../assets/originals/a8d28d030e2e7bbea840cd7ec6dadb2708ef09548906f979892ce11aa4558b57.png)
+[Contexto 5](../../assets/originals/9348d57c0a8185bd56f8d1642dee54c59eb7eb45354f4fd159229d00c9dcab9d.png)
+[Contexto 6](../../assets/originals/32f3920a87aec0c4b74c651250ccd9871f02e6a21518ff8ea6f2b58c139f66bf.png)
+[Contexto 7](../../assets/originals/0e7df4daaa78640c2ba8e97dc70c3c8275b5449708ddd5f2d91ae794d494e07b.png)
+[Contexto 8](../../assets/originals/ac516595c4dc24759eaa0152f1d95dd3fc2eae2e443e64deeaee10868cf919cb.png)
+
