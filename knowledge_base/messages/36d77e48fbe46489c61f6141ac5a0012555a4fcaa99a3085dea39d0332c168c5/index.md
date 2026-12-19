@@ -4374,3 +4374,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2d592925bccb31251d727d6908bcd56c5226470065042901662d441abd1cd4c6.png)
 [Contexto 8](../../assets/originals/c6b91a3eeddd6229f070f6952c7d216a471b77e8a5bfeec175d1f15b47b531fb.png)
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/abea7f8b1de7f5081c6542aacd1658e50aa3b8b081c2762d28e629e638f43621.png)
+
+```text
+Oliveira, [2026.12.18 15:01]
+[ Foto ]
+
+Martim, [2026.12.18 15:08]
+[ Foto ]
+
+Martim, [2026.12.18 15:08]
+Ajudei mais 1 novo membro da equipa a carregar a conta e a preparar-se para comprar o pacote de boas-vindas às 20h00.
+
+TIMI, [2026.12.18 15:13]
+[ Vídeo ]
+
+TIMI, [2026.12.18 15:13]
+🚀🚀🚀Um agente de nível 2 partilha contigo: como cada pessoa pode obter um rendimento superior a 3300 USDT.
+
+costa, [2026.12.18 15:16]
+Boa tarde grupo , tem loja em Coimbra !!!
+
+Norberto, [2026.12.18 15:33]
+[ Foto ]
+
+ocumxbhe, [2026.12.18 15:33]
+presente
+
+Jacinto, [2026.12.18 15:35]
+Convidei um amigo a comprar o dispositivo T4 e ele juntou-se ao TIMI sem problemas. Eu tenho a comissão de convite e a recompensa extra de 50%, e o meu amigo tem 5 dias de rendimentos do dispositivo T5.
+
+Jacinto, [2026.12.18 15:36]
+[ Foto ]
+
+Jacinto, [2026.12.18 15:37]
+Olá a todos, sou o Jacinto. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.18 15:57]
+[ Vídeo ]
+
+carla, [2026.12.18 15:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c6b91a3eeddd6229f070f6952c7d216a471b77e8a5bfeec175d1f15b47b531fb.png)
+[Contexto 2](../../assets/originals/5daa04ba196e148b60bb97cea8fd094e062f941e41e94d7c15a2434e3ca780b2.png)
+[Contexto 3](../../assets/originals/f3b2fedfbfb9bc296c854d9988db1a467823fd6c0b6e485ca8376a99b6ee08dd.png)
+[Contexto 4](../../assets/originals/b1cbc405b399e91df222b445328ee0fe37133afeb24a3c834654aba3970ced37.png)
+[Contexto 5](../../assets/originals/b2de61e34d072284c752fec56054b37672b868f9e73aaa22e0a6bff349314694.png)
+[Contexto 6](../../assets/originals/8ba1131e428c61f4156fe153b9adb1c80d21a4266e7bcd9cee51f2f0acdf0c46.png)
+[Contexto 7](../../assets/originals/d1a05209aa4ed06151adfa84c920051977aae782d6f1a798e6bac58dee2459da.png)
+[Contexto 8](../../assets/originals/abea7f8b1de7f5081c6542aacd1658e50aa3b8b081c2762d28e629e638f43621.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/e16df5bbc91194596bdf2bb7e1f7b796fda30d8d2d1101a62c73cdffe0dab7e5.png)
+
+```text
+Duarte, [2026.12.18 14:24]
+Boa tarde
+
+Vicente, [2026.12.18 14:46]
+[ Foto ]
+
+Oliveira, [2026.12.18 14:59]
+Boa tarde, espero que estejam bem. Tenho uma questão: entrei a convite da minha filha para aproveitar a promoção disponível até dia 20. Na activação da bicicleta diz 60$, no entanto, recebi 13$. Não deveriam ser os 30$ visto que está T4?
+
+Oliveira, [2026.12.18 15:01]
+[ Foto ]
+
+Oliveira, [2026.12.18 15:01]
+[ Foto ]
+
+Martim, [2026.12.18 15:08]
+[ Foto ]
+
+Martim, [2026.12.18 15:08]
+Ajudei mais 1 novo membro da equipa a carregar a conta e a preparar-se para comprar o pacote de boas-vindas às 20h00.
+
+TIMI, [2026.12.18 15:13]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abea7f8b1de7f5081c6542aacd1658e50aa3b8b081c2762d28e629e638f43621.png)
+[Contexto 2](../../assets/originals/350308b4486e854d6c1b528893a26b84a4976250f70f329eb0b241a1bc8c1281.png)
+[Contexto 3](../../assets/originals/53897cd1c651280bc6bd7aa08455dcc5adf732a4d4214fd6b0e304fd42d656e6.png)
+[Contexto 4](../../assets/originals/11672710b4735aabcfd9361747f30acc327c4b45668503f46fc771600394983c.png)
+[Contexto 5](../../assets/originals/d86b4e9ba24c89fdb9ff5243c60dc5543155e5f4c4a1483ec9274be9c4522cda.png)
+[Contexto 6](../../assets/originals/1418e1ef74b58072a524becf698b0cc556f32d961179a42b0280714667cbf5ad.png)
+[Contexto 7](../../assets/originals/bc3fbf02a9c8d44f92d0bcfc11f92c205d3632b419ba0bf4d9236148901d8f43.png)
+[Contexto 8](../../assets/originals/e16df5bbc91194596bdf2bb7e1f7b796fda30d8d2d1101a62c73cdffe0dab7e5.png)
+
