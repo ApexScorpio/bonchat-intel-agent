@@ -8470,3 +8470,228 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ca209e547fb9abcc43eea5cca07b75bbc91fb5ce060ca3e37c4bac4233c9d612.png)
 [Contexto 8](../../assets/originals/de1e9a37a7a033db19d26780734353e2a78a24b2b4c840d7f29962d544c9ffb0.png)
 
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/0d5dc666f4801a493db1ac2ad9783c498cabc152cbd8e5e7ec33b37b8330b72b.png)
+
+```text
+António Matias, [2026.12.17 20:52]
+boa noite a todos
+
+Rodrigo Carvalho, [2026.12.17 20:52]
+[ Foto ]
+
+Xiomara, [2026.12.17 20:52]
+Hola 🚴
+
+Rodrigo Carvalho, [2026.12.17 20:52]
+Boa noite 😉
+
+Paula, [2026.12.17 20:52]
+sim
+
+Elena Sirbu, [2026.12.17 20:52]
+[ Foto ]
+
+carla, [2026.12.17 20:53]
+[ Foto ]
+
+Elena Marjineanu, [2026.12.17 20:53]
+[ Foto ]
+
+cris, [2026.12.17 20:53]
+presente 🎁
+
+cris, [2026.12.17 20:53]
+boa noite
+
+Gicu, [2026.12.17 20:53]
+[ Foto ]
+
+Minda, [2026.12.17 20:53]
+Boa noite
+
+marinho, [2026.12.17 20:53]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.17 20:53]
+[ Foto ]
+
+Arlete, [2026.12.17 20:53]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.17 20:53]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.17 20:53]
+🎉🎉🎉Esperamos ver mais parceiros a partilhar vídeos em que recebem o capital e o rendimento depois de o produto com benefícios vencer, para que os outros parceiros também possam ver. Isto ajuda os novos membros a compreender que o processo de levantamento da TIMI é seguro e fiável. Cada partilha tua está a ajudar os novos membros do grupo a criar confiança; todos são também bem-vindos a partilhar ativamente os vossos registos reais de chegada dos fundos à conta!
+
+luiza, [2026.12.17 20:54]
+boa  noite
+
+Silvia Marjineanu, [2026.12.17 20:54]
+[ Foto ]
+
+Paula, [2026.12.17 20:54]
+esta campanha é excelente
+
+silva, [2026.12.17 20:54]
+presente
+
+Brito, [2026.12.17 20:54]
+[ Foto ]
+
+Telma Queiroz, [2026.12.17 20:55]
+Boa noite!🙏❤️
+
+Priscila, [2026.12.17 20:55]
+Boa noite a todos!
+
+renato, [2026.12.17 20:55]
+Boa noite a todos
+
+renato, [2026.12.17 20:56]
+Presente
+
+Rick, [2026.12.17 20:56]
+boa noite a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/378f5f9298674a13bc010cacb9e12dbd396aeeedb07feb80c88a83b87d62a575.png)
+[Contexto 2](../../assets/originals/ce9febecfd793e97caa3b8d3199987a55c9a467e452dce3a8db1dfee477f6039.png)
+[Contexto 3](../../assets/originals/367e111641859643ebd7200cbc470905075e8fdd1c73a8d4ff3494bca57960b8.png)
+[Contexto 4](../../assets/originals/00ae6578aab64d2b8cc6f79a83ecd6af2052fe6a11c6ad7c4f71afd64ab18a65.png)
+[Contexto 5](../../assets/originals/4f8108746d0b63d8e4668bd8efe95dda1d78b8949335d15df9eb5f60775f3f38.png)
+[Contexto 6](../../assets/originals/c56d9b54d33dd8a4d23fbe8f38f84eb5556ee9b4ba9342021ebcf81f0d62b205.png)
+[Contexto 7](../../assets/originals/f5bac31a1bbfae5b634a8333ac6fbda48b27853ab0d0e6cc8360596ac27f4dfd.png)
+[Contexto 8](../../assets/originals/8102a7d188f26a7916c3fb10fe3aa195753182e08989ac3165d2c4fcad5642b4.png)
+[Contexto 9](../../assets/originals/0d5dc666f4801a493db1ac2ad9783c498cabc152cbd8e5e7ec33b37b8330b72b.png)
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/fe693c32e26841ae18ba3b0a15bc91574a032c8ae9d8cc4c4a17b6b63c18a7d2.png)
+
+```text
+Marta, [2026.12.17 20:44]
+Sou a Marta e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT
+
+O meu amigo obteve 5 dias de direito de utilização do dispositivo T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Nabiça, [2026.12.17 20:45]
+boa noite pessoal
+
+Santos, [2026.12.17 20:45]
+boa noite a todos.
+
+Angela, [2026.12.17 20:46]
+boa noite
+
+nunes, [2026.12.17 20:46]
+Boa noite família timi
+
+seven, [2026.12.17 20:47]
+boa noite langoressss
+
+jorge ssntos, [2026.12.17 20:47]
+[ Foto ]
+
+jorge ssntos, [2026.12.17 20:48]
+boa noite equipa
+
+Micaela.Costa, [2026.12.17 20:48]
+boa noite. 
+presente para a reuniao
+
+Sara Santos, [2026.12.17 20:48]
+boa noite
+
+Dora, [2026.12.17 20:48]
+boa noite equipa
+
+Gustavo Gomes, [2026.12.17 20:48]
+presente para reunião
+
+Sara Santos, [2026.12.17 20:48]
+presente
+
+nunes, [2026.12.17 20:48]
+Eu também estou preparado
+
+Nuno Soares, [2026.12.17 20:49]
+presente
+
+Vera, [2026.12.17 20:49]
+boa noite
+
+honorio, [2026.12.17 20:49]
+Presente
+
+Juvenil, [2026.12.17 20:50]
+ok
+
+santos, [2026.12.17 20:50]
+Presente
+
+Luciana Monteiro, [2026.12.17 20:50]
+boa noite
+
+Jorgedias, [2026.12.17 20:51]
+boa noite
+
+molina, [2026.12.17 20:51]
+boa noite
+
+Adib Junior, [2026.12.17 20:51]
+Boa noite a todos
+
+Pinto, [2026.12.17 20:51]
+boa noite
+
+castelejo, [2026.12.17 20:51]
+present
+
+Ana Mar, [2026.12.17 20:51]
+[ Foto ]
+
+António Matias, [2026.12.17 20:52]
+boa noite a todos
+
+Rodrigo Carvalho, [2026.12.17 20:52]
+[ Foto ]
+
+Xiomara, [2026.12.17 20:52]
+Hola 🚴
+
+Rodrigo Carvalho, [2026.12.17 20:52]
+Boa noite 😉
+
+Paula, [2026.12.17 20:52]
+sim
+
+Elena Sirbu, [2026.12.17 20:52]
+[ Foto ]
+
+carla, [2026.12.17 20:53]
+[ Foto ]
+
+Elena Marjineanu, [2026.12.17 20:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9adb7111e1914f3d30c8e3c80badbdfe8a4b49b620a25978ffa5f89564596c76.png)
+[Contexto 2](../../assets/originals/26e10030e485a8e74a45caf79e648bbf008477b40ec925dfc1b13407f84e13f6.png)
+[Contexto 3](../../assets/originals/06608e81552b753c651939d9352874efcbeb86d55cd45342899a461807c5dc25.png)
+[Contexto 4](../../assets/originals/0f6de327363b9833cfacb270f9e0ccb34c4bebd87d83f6b4c147e1cf584f717e.png)
+[Contexto 5](../../assets/originals/72ad13a446dd0700d3f7bfe125753b4fbdb4cf2d417619dc2e2e6647f73f6d89.png)
+[Contexto 6](../../assets/originals/a62641f0f1f6ef8820a5df9c6db995d8d1d2889405e8d9bfa3de6b9aa03993af.png)
+[Contexto 7](../../assets/originals/fe3f12c994e3e317c4830b2f015137a3040389122221b7df93d235a5bbfce89d.png)
+[Contexto 8](../../assets/originals/fe693c32e26841ae18ba3b0a15bc91574a032c8ae9d8cc4c4a17b6b63c18a7d2.png)
+
