@@ -12741,3 +12741,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/01fc90eca681cb29d8ecc38d03cb57298b92d5b4a4bd643da2646b2755b03fd2.png)
 [Contexto 8](../../assets/originals/5e7ec6860909eb170262857de98b86eb663fbb842144d078bd549c60e3060111.png)
 
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/345ae5e843d63e6bb74943bcabf39f3f79e4abc228a325c6ed3ae816de621492.png)
+
+```text
+Luziene Araújo, [2026.12.18 11:30]
+[ Foto ]
+
+María, [2026.12.18 11:30]
+[ Foto ]
+
+María, [2026.12.18 11:31]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Nidia, [2026.12.18 11:31]
+Olá. Acabei de adquirir o meu equipamento e tornar-me oficialmente parceira da Timi 🙂
+
+Queria agradecer ao meu recrutador José por toda a ajuda.
+
+Nidia, [2026.12.18 11:31]
+[ Foto ]
+
+Marizita Carvalho, [2026.12.18 11:31]
+[ Foto ]
+
+Marizita Carvalho, [2026.12.18 11:31]
+Bom dia James, gratidão pela quantia recebida, por um parceiro da minha equipa ter nomeado um parceiro.
+Agradeço ao António Cordeiro que tão pacientemente dirigiu este processo de nomeação à distância ( pois este meu parceiro é de Lisboa ) tb agradeço ao meu parceiro e lhe desejo entrada com o pé direito 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e7ec6860909eb170262857de98b86eb663fbb842144d078bd549c60e3060111.png)
+[Contexto 2](../../assets/originals/03e2cb0e43c9e759433f7b6ea6c1ae2f08c15ed02c287629daad1497138b4c11.png)
+[Contexto 3](../../assets/originals/506a44fdc708beeeea388a1e708a7e894f117610e3a4172e5a0a833cdcf9cb18.png)
+[Contexto 4](../../assets/originals/fdd18e7770e8f36e6c2545aaac054252ba03cd42908213218a243e01953d43fd.png)
+[Contexto 5](../../assets/originals/868f31ad88bdec40e4bc09d3029f640d5bba329d03832ca125548f88996e0d16.png)
+[Contexto 6](../../assets/originals/334a0e37137c1064504d5aa5c233bf698f21187870139f8238151d15aff71984.png)
+[Contexto 7](../../assets/originals/cfdb60f74f7670b96a238a8939d419efe59a4dc137161849649755e6285eff4a.png)
+[Contexto 8](../../assets/originals/345ae5e843d63e6bb74943bcabf39f3f79e4abc228a325c6ed3ae816de621492.png)
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/438cb286c8c937d0aa0743e4d562ad1b682b7714f3e4568760030362fe8bc66f.png)
+
+```text
+Pri, [2026.12.18 11:28]
+[ Foto ]
+
+Pri, [2026.12.18 11:28]
+mais um saque concluído Obrigada James Vick e TIMI !
+
+Emanuel Q, [2026.12.18 11:29]
+Bom dia família TIMI
+
+TIMI Mall — Administrador, [2026.12.18 11:29]
+🚀🚀🚀 Atenção, parceiros: faltam 30 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Johnatan, [2026.12.18 11:29]
+[ Foto ]
+
+Johnatan, [2026.12.18 11:30]
+Meu primeiro saque, graças ao meu gestor James e minha agente Aline que me apresentou a timi
+
+Barreira, [2026.12.18 11:30]
+374754
+
+Luziene Araújo, [2026.12.18 11:30]
+[ Foto ]
+
+María, [2026.12.18 11:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d30d18a1516a93ac48aab770e30368a9ef2bc35a3e656de887835cd774b4f1be.png)
+[Contexto 2](../../assets/originals/ed2c41d08ef2fc67eac9d3fb32cb1444d6c46f5e0f9c727d30875056fa5e5c93.png)
+[Contexto 3](../../assets/originals/219d72e1ac33f65299a9a4584530868f4b90e206569d569a70caad89d838b0a4.png)
+[Contexto 4](../../assets/originals/4662d592d11e5b05b75b31a9c0983505f6da581749aad086d36ddf58da14cad3.png)
+[Contexto 5](../../assets/originals/67f48176265a562093e7a6c44a785f1722b7f89fccef41834c56e90914d22d6e.png)
+[Contexto 6](../../assets/originals/d5646a1b28a840f28bb4871c5585ed924f2cb21ba97c8dc62216c2478052a13b.png)
+[Contexto 7](../../assets/originals/f2785dc1179747f7521cd6e340c2a2f6b4b5ec66159d538ab18d216dd852ad07.png)
+[Contexto 8](../../assets/originals/438cb286c8c937d0aa0743e4d562ad1b682b7714f3e4568760030362fe8bc66f.png)
+
