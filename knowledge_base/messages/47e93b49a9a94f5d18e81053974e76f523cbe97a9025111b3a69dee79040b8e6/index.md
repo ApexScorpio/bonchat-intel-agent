@@ -982,3 +982,165 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/baf307d18fa7454f6410bed60b3e08a6814fd15d72772e949c845f30be5c8a99.png)
 [Contexto 8](../../assets/originals/25bc5a0c2bce1e348dccf2116135d912daf585a5de8f9650eb45bac0f23208eb.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/38d2770598b3e32da3a5e72c4e2968083098066edb1e2a67916fa12ec3a1b8ac.png)
+
+```text
+Francisca Neto, [2026.12.18 21:44]
+0.71
+
+Margarida, [2026.12.18 21:44]
+0.31
+
+Sílvia Diogo, [2026.12.18 21:44]
+0,83 obrigada Theodore
+
+Rui Santos, [2026.12.18 21:44]
+30 segundos deu esgotado
+
+Lenia, [2026.12.18 21:44]
+🤞🏼💰
+
+Andrea, [2026.12.18 21:44]
+La reunión óptima 💪💪
+
+Sónia Santos, [2026.12.18 21:44]
+obrigada Theodore
+
+Guilherme, [2026.12.18 21:44]
+,26
+
+Fernandes, [2026.12.18 21:44]
+Obrigada!!
+
+António Matias, [2026.12.18 21:44]
+excelente
+
+Olga, [2026.12.18 21:44]
+0,53
+
+Samuel jr, [2026.12.18 21:44]
+Excelente reunião
+
+Marlon BRASIL, [2026.12.18 21:44]
+[ Foto ]
+
+mimi, [2026.12.18 21:44]
+🥷🏽buenas noches 🍀
+
+Sonia, [2026.12.18 21:44]
+👍
+
+Luciana Monteiro, [2026.12.18 21:44]
+[ Foto ]
+
+Pedro Valente, [2026.12.18 21:44]
+[ Foto ]
+
+Sara, [2026.12.18 21:44]
+👏🏻👏🏻👏🏻
+
+Luise, [2026.12.18 21:44]
+0.20
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/25bc5a0c2bce1e348dccf2116135d912daf585a5de8f9650eb45bac0f23208eb.png)
+[Contexto 2](../../assets/originals/9c95bb61b0c0d5b50d3945d7feb24e0b0c7db5effc9755eabc9d36752cd41834.png)
+[Contexto 3](../../assets/originals/cf400ebe88ef32db74dafc5740fc71c61993a1004f11d0a5e9f364d6bbb6f761.png)
+[Contexto 4](../../assets/originals/8e4dbdfd0bf7851d38d2f77ac026cdc8811961b261347cbe05e4168e09622a78.png)
+[Contexto 5](../../assets/originals/683bcfb17cd76d9c62fa916d8fe6f8efd63b0dab2531bffa413886ff2bc87950.png)
+[Contexto 6](../../assets/originals/b219be92cbe7138a6959128026694a91213229173a6a5bfc59fcbf2460cc2b4b.png)
+[Contexto 7](../../assets/originals/5c7637d7faea5b443be9fa88fb5cb6ab31abe0516a4d88dacf1312d088c8b8ed.png)
+[Contexto 8](../../assets/originals/38d2770598b3e32da3a5e72c4e2968083098066edb1e2a67916fa12ec3a1b8ac.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/70bf028516ba9b4f202b7eccad2a64286de6f6458e0e0f84cdd3d0c3cdaaa67e.png)
+
+```text
+dania maia, [2026.12.18 21:44]
+[ Foto ]
+
+Paula, [2026.12.18 21:44]
+0,29
+
+Joyce, [2026.12.18 21:44]
+obrigad0
+
+mimi, [2026.12.18 21:44]
+Let’s goo🍀🍀🍀🍀🍀🍀
+
+abel, [2026.12.18 21:44]
+[ Foto ]
+
+Sónia Santos, [2026.12.18 21:44]
+0.74
+
+Geovanna, [2026.12.18 21:44]
+Obrigado Timi
+
+sandra, [2026.12.18 21:44]
+[ Foto ]
+
+J.Victor, [2026.12.18 21:44]
+Boa noite, boa reunião!
+Temos que crescer com a TIMI através da formação e aproveitar as campanhas em vigor 👏🏾
+
+Amaral, [2026.12.18 21:44]
+[ Arquivo : Screenshot_2026-12-18-21-43-41-199_uni.app.UNI09E60B7.jpg ]
+
+agomedes, [2026.12.18 21:44]
+0,72 obrigado theodore
+
+Carlos Fernandes, [2026.12.18 21:44]
+0,27
+
+Francisca Neto, [2026.12.18 21:44]
+0.71
+
+Margarida, [2026.12.18 21:44]
+0.31
+
+Sílvia Diogo, [2026.12.18 21:44]
+0,83 obrigada Theodore
+
+Rui Santos, [2026.12.18 21:44]
+30 segundos deu esgotado
+
+Lenia, [2026.12.18 21:44]
+🤞🏼💰
+
+Andrea, [2026.12.18 21:44]
+La reunión óptima 💪💪
+
+Sónia Santos, [2026.12.18 21:44]
+obrigada Theodore
+
+Guilherme, [2026.12.18 21:44]
+,26
+
+Fernandes, [2026.12.18 21:44]
+Obrigada!!
+
+António Matias, [2026.12.18 21:44]
+excelente
+
+Olga, [2026.12.18 21:44]
+0,53
+
+Samuel jr, [2026.12.18 21:44]
+Excelente reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/38d2770598b3e32da3a5e72c4e2968083098066edb1e2a67916fa12ec3a1b8ac.png)
+[Contexto 2](../../assets/originals/c25a831b332b59807aad6c8bf84a373100c189a0680490bc7255e85757d4b0dc.png)
+[Contexto 3](../../assets/originals/b2a303e1f121980a4cd05fae603821e4f9c7fe4113bac05bd38244e29fb9e069.png)
+[Contexto 4](../../assets/originals/b59598a3343ac8a87a683437278353cd41eb9948c9a83b177a986c7f3896aefe.png)
+[Contexto 5](../../assets/originals/2913b67d8bad55788d174844cf1c76dc4319b24c1b62691f9d580d125d734448.png)
+[Contexto 6](../../assets/originals/813c8ee1ede663e8e042486b60cb74386759976b4ed5b5e38332815c9c03c092.png)
+[Contexto 7](../../assets/originals/6974c5f3c99d7e9a0f94fe19a966935214b8ee057cd6a9e7e5342fdb0e14015c.png)
+[Contexto 8](../../assets/originals/70bf028516ba9b4f202b7eccad2a64286de6f6458e0e0f84cdd3d0c3cdaaa67e.png)
+
