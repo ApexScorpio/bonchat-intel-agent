@@ -10437,3 +10437,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/92e93de3eee639b85a6d73e980d5d245c4c91bda5ebca34e8e22ac26831f84b1.png)
 [Contexto 8](../../assets/originals/9eb718d3ef6a7eda18a98ca843371633b162e56b0703837d6794c8d0cac440d3.png)
 
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/c8789b5a09e670674d49ba92303f773db90dd1da3fd3cf1c0e310dfcba0ad1d7.png)
+
+```text
+Elisangela, [2026.12.18 13:13]
+[ Foto ]
+
+Junior Almeida, [2026.12.18 13:13]
+[ Foto ]
+
+Francisco, [2026.12.18 13:13]
+eu fiz hoje
+
+carina almada, [2026.12.18 13:13]
+[ Foto ]
+
+Ester Nunes, [2026.12.18 13:13]
+1.13
+obrigada
+
+Lisa, [2026.12.18 13:13]
+1,32 obg
+
+Greice, [2026.12.18 13:14]
+1.3
+
+Iolanda Gomes, [2026.12.18 13:14]
+0.66
+
+Nascimento, [2026.12.18 13:14]
+0.98
+
+Balde, [2026.12.18 13:14]
+1.46
+
+LuisMagalhaes, [2026.12.18 13:14]
+[ Foto ]
+
+almada, [2026.12.18 13:14]
+1.14 obrigado
+
+Olga, [2026.12.18 13:14]
+[ Foto ]
+
+caique, [2026.12.18 13:14]
+347667
+
+Hernani, [2026.12.18 13:14]
+obrigado
+
+Jean Farias, [2026.12.18 13:14]
+Obrigado James
+
+kruz, [2026.12.18 13:14]
+[ Arquivo : Screenshot_2026-12-18-13-13-56-78_a3ce4680029f1b0d13f12d508f986ac5.jpg ]
+
+Marcia Souza, [2026.12.18 13:14]
+Obrigada
+
+Victória Alves ✨, [2026.12.18 13:14]
+0.05 obrigada 🫪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9eb718d3ef6a7eda18a98ca843371633b162e56b0703837d6794c8d0cac440d3.png)
+[Contexto 2](../../assets/originals/0c2a19fc0a10f508bf0da0f6e43879f5c3e9756fa85a599d1d6f782c879a7227.png)
+[Contexto 3](../../assets/originals/5283da5a744aceea7ae03efcccc60175127f151c204366b8f7a3e1ae165c9cc1.png)
+[Contexto 4](../../assets/originals/ec7ff8e6552ba8eda81e2f4801847963208ed424d031b2df9336caf94bb6821d.png)
+[Contexto 5](../../assets/originals/5b03bd5c14aa487b2dede234b36b50fb1c257928c648825f33c6accb47fcbfff.png)
+[Contexto 6](../../assets/originals/e46aea274e0d5fd9317e5fc4264d2167270cd595d79ebe0e1607e6c0d8824e13.png)
+[Contexto 7](../../assets/originals/e27159c13c512835568b554621277dc46482f9a40ca322b6cfbd20721b91fe18.png)
+[Contexto 8](../../assets/originals/c8789b5a09e670674d49ba92303f773db90dd1da3fd3cf1c0e310dfcba0ad1d7.png)
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/517880d15375f7bc909411b9ababbb3278cac93c56f78bcb4f793d25bc3d4db8.png)
+
+```text
+Jesus, [2026.12.18 13:13]
+[ Foto ]
+
+Azorianguy, [2026.12.18 13:13]
+so um dos pobres
+
+Fénix Infinity, [2026.12.18 13:13]
+Eu não costumo levantar porque quero juntar
+
+Guilherme, [2026.12.18 13:13]
+[ Foto ]
+
+TIMI, [2026.12.18 13:13]
+Número da sorte de hoje:  347667
+
+Número da sorte especial de hoje: xx.67=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Elisangela, [2026.12.18 13:13]
+[ Foto ]
+
+Junior Almeida, [2026.12.18 13:13]
+[ Foto ]
+
+Francisco, [2026.12.18 13:13]
+eu fiz hoje
+
+carina almada, [2026.12.18 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a95df0a57152b25d442279707d82c7e867304777da83e917008767f7eaa09848.png)
+[Contexto 2](../../assets/originals/8d617d5ba8615e77b89769f7070ef10c488f8a6a73062dc0d74e05f780e44a30.png)
+[Contexto 3](../../assets/originals/f343492117fca4942c16034f60ad9f807ec9e6339dc4e9d30256855e3a60cbb3.png)
+[Contexto 4](../../assets/originals/850b4cda0c9829d194ab326c162ded52efbcffbd44610aa99299dcf3717e588f.png)
+[Contexto 5](../../assets/originals/57dccc31d48e1ca72296a072a5fd310b73a544f65f887f3acfd206d4cc9bde15.png)
+[Contexto 6](../../assets/originals/fc73af4e9b52072a13983904eeb2e370dd40b0e9d9741212a20ef2d4ee29cd3d.png)
+[Contexto 7](../../assets/originals/a5b9b95c4999155fa25bbc2f641236d5361c497c1e83b2263f207a4ff89cae23.png)
+[Contexto 8](../../assets/originals/517880d15375f7bc909411b9ababbb3278cac93c56f78bcb4f793d25bc3d4db8.png)
+
