@@ -12473,3 +12473,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1e0b07855285da992c2c1577676b23c6a12a08421d6d6e830c0fc2a8de36be42.png)
 [Contexto 8](../../assets/originals/9deb3a0958b2524a8e81262c3dad31b7658585873f072fe1555a3464f2c91b89.png)
 
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/e789754cd802aaabc22943fcecda50f8617839ee6bedba1027b9c9a60e8f1d83.png)
+
+```text
+TIMI--NO.08, [2026.12.18 11:41]
+👏Este vídeo apresenta em detalhe a estratégia de desenvolvimento da TIMI nos cinco principais mercados em Portugal.
+
+Através deste vídeo, esperamos que todos possam compreender de forma mais completa a disposição de mercado e o modelo de cooperação da TIMI.
+
+Para conhecer uma plataforma, não basta olhar para o seu plano de desenvolvimento; é também necessário verificar cuidadosamente as suas qualificações de operação, as regras de rendimento e as garantias de fundos. Depois de verem, acredito que terão uma compreensão mais clara da TIMI!
+
+henrique, [2026.12.18 11:41]
+Muito obrigado🙌🏽
+
+henrique, [2026.12.18 11:41]
+[ Arquivo : IMG_2469.PNG ]
+
+Carlos, [2026.12.18 11:43]
+Obrigado pelo aviso do administrador já estou preparado 😜
+
+Silva, [2026.12.18 11:44]
+obrigado
+
+Magalhães, [2026.12.18 11:44]
+Bom dia família TIMI código por favor
+
+Larissa da Silva, [2026.12.18 11:45]
+374754
+
+Nayra Andrade, [2026.12.18 11:45]
+Bom dia família timi
+
+LuisMagalhaes, [2026.12.18 11:45]
+[ Foto ]
+
+LuisMagalhaes, [2026.12.18 11:45]
+Bom dia,
+Ontem foi concluído mais um saque com sucesso.
+Muito obrigado ao JAMES e a TIMI
+
+Carlos, [2026.12.18 11:45]
+[ Foto ]
+
+María, [2026.12.18 11:46]
+O código vai ser divulgado de segunda a sexta-feira às 11 horas e às 19 horas
+
+Eduardo, [2026.12.18 11:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9deb3a0958b2524a8e81262c3dad31b7658585873f072fe1555a3464f2c91b89.png)
+[Contexto 2](../../assets/originals/c7af7c40af2cdc9e86a46958b0e23c1955a7831dd15362176b66a55ce4204825.png)
+[Contexto 3](../../assets/originals/10cf097e9baaacd67082dbd5a5d7b00f8618b3d55404e44c7bd0c9ba684b4115.png)
+[Contexto 4](../../assets/originals/41add670cecaade71b18975502494450d193cae2df6cd6828af84143ed641651.png)
+[Contexto 5](../../assets/originals/cb69f045012345118fc63aa76a59630c1be526cb41487ee8f5e12287e796401b.png)
+[Contexto 6](../../assets/originals/9ffe6804cbc13871c71077b886d3c4ec77ca3b00874e07ab5b2418702cf122b6.png)
+[Contexto 7](../../assets/originals/02c6c65d6dbf88a9542aa0b2df469c089ea61e27e9724790381f1eb162b52481.png)
+[Contexto 8](../../assets/originals/e789754cd802aaabc22943fcecda50f8617839ee6bedba1027b9c9a60e8f1d83.png)
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/4ecd0e91da3a26293ebb654ede785427b23b016073ccea4bca8c00ab8a7a90e9.png)
+
+```text
+Beckham Das Neves, [2026.12.18 11:38]
+Bom dia família TIMI
+
+Sara, [2026.12.18 11:38]
+Convidei um amigo a comprar o dispositivo T5 e a juntar-se ao TIMI. Assim, não só eu recebo a recompensa da comissão de convite, como o meu amigo também recebe 7 dias de rendimentos do dispositivo T6.
+
+Amado, [2026.12.18 11:38]
+bom dia
+
+Thailla, [2026.12.18 11:38]
+Bom dia
+
+Sara, [2026.12.18 11:38]
+[ Foto ]
+
+Andreia B., [2026.12.18 11:39]
+https://www.facebook.com/share/1dJz6ptopx/
+
+TIMI Mall — Administrador, [2026.12.18 11:39]
+🚀🚀🚀 Atenção, parceiros: faltam 20 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+marcus, [2026.12.18 11:39]
+Bom dia!!!
+ A todos feliz sexta-feira
+
+Sara, [2026.12.18 11:39]
+Olá a todos, sou a Sara. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI--NO.08, [2026.12.18 11:41]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 11:41]
+👏Este vídeo apresenta em detalhe a estratégia de desenvolvimento da TIMI nos cinco principais mercados em Portugal.
+
+Através deste vídeo, esperamos que todos possam compreender de forma mais completa a disposição de mercado e o modelo de cooperação da TIMI.
+
+Para conhecer uma plataforma, não basta olhar para o seu plano de desenvolvimento; é também necessário verificar cuidadosamente as suas qualificações de operação, as regras de rendimento e as garantias de fundos. Depois de verem, acredito que terão uma compreensão mais clara da TIMI!
+
+henrique, [2026.12.18 11:41]
+Muito obrigado🙌🏽
+
+henrique, [2026.12.18 11:41]
+[ Arquivo : IMG_2469.PNG ]
+
+Carlos, [2026.12.18 11:43]
+Obrigado pelo aviso do administrador já estou preparado 😜
+
+Silva, [2026.12.18 11:44]
+obrigado
+
+Magalhães, [2026.12.18 11:44]
+Bom dia família TIMI código por favor
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e789754cd802aaabc22943fcecda50f8617839ee6bedba1027b9c9a60e8f1d83.png)
+[Contexto 2](../../assets/originals/bbdbbf9f6f217274b62d026546c39acbec675f29370d9953b0ebf4724f9cab8c.png)
+[Contexto 3](../../assets/originals/8dfe7eb0d89c9b4b67d859adf0f53002e03eed890fc017dc81b19b01820d9d55.png)
+[Contexto 4](../../assets/originals/86c12659ddd80d5bb483de2b7abfbffb8c7765d62c4cc4e2555818646d868770.png)
+[Contexto 5](../../assets/originals/01aafa13a5a6c8702f0ed1fef88e7f41e13e89a7053b264ca7b5949e5fc50fcc.png)
+[Contexto 6](../../assets/originals/53ca375f1bd62527fe3cbab528b1c0d199909ef7beb0a606660c3cbcd8017a3c.png)
+[Contexto 7](../../assets/originals/1667d521307edc374b56617dffb827feea993365df9aa4faeb177281cda52699.png)
+[Contexto 8](../../assets/originals/4ecd0e91da3a26293ebb654ede785427b23b016073ccea4bca8c00ab8a7a90e9.png)
+
