@@ -6038,3 +6038,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/81c8a98204aed5607add25bfbacbc68062c553bcd319933e4ffadd2a1bc4c320.png)
 [Contexto 8](../../assets/originals/52104c5fd5e486ff37ffb0a60d412d4472cfd0766bb0b2c78bf2652b7d7c578c.png)
 
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/c06392a54791fe776c1d72c46bbd40ee8433a09f76e0137c439f2b6eef25de54.png)
+
+```text
+Victor De Avila, [2026.12.18 16:30]
+[ Foto ]
+
+Moura, [2026.12.18 16:30]
+💪💪💪
+
+carla, [2026.12.18 16:31]
+Eu também apoio 💪🚴‍♀️
+
+Aldegunda, [2026.12.18 16:32]
+[ Foto ]
+
+Gilberto, [2026.12.18 16:32]
+Sempre
+
+Aldegunda, [2026.12.18 16:33]
+O meu amigo, por minha sugestão, comprou o dispositivo T4 e juntou-se ao TIMI. Assim, eu recebo a comissão de convite e a comissão extra de 50%, e o meu amigo também recebe 5 dias de rendimentos do dispositivo T5.
+
+Aldegunda, [2026.12.18 16:34]
+[ Foto ]
+
+Aldegunda, [2026.12.18 16:35]
+Olá a todos, sou a Aldegunda. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Davi, [2026.12.18 16:36]
+boa tarde
+
+matheus, [2026.12.18 16:41]
+Boa tarde
+
+TIMI--NO.08, [2026.12.18 16:42]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 16:42]
+🚀🚀🚀O parceiro Nuno, da região do Porto, organizou com sucesso um jantar com mais de 15 participantes.
+
+Esperamos que todos possam também agir proativamente, começar por partilhar com os amigos que vos rodeiam e acumular experiência em cada intercâmbio, criando novas oportunidades de desenvolvimento! 👏
+
+María, [2026.12.18 16:44]
+[ Foto ]
+
+María, [2026.12.18 16:44]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Talitha Kezia, [2026.12.18 16:45]
+boa tarde
+
+TIMI--NO.08, [2026.12.18 16:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 16:48]
+🎉🎉🎉O parceiro Ricardo, do estado de Pernambuco, organizou com sucesso um jantar com mais de 70 participantes.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e progridam em conjunto! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52104c5fd5e486ff37ffb0a60d412d4472cfd0766bb0b2c78bf2652b7d7c578c.png)
+[Contexto 2](../../assets/originals/08102ba0164deb0bf34e291309aaca6b004e7d37ecf05d411830ec28b5a2c85b.png)
+[Contexto 3](../../assets/originals/8736404e1c7b0c419f68a7d9950d35e53e40880c23d2416588a35187b5607863.png)
+[Contexto 4](../../assets/originals/5619930c1c463c20a446b36d2d4ebb39ba45d58d11a2577b547371111833cd49.png)
+[Contexto 5](../../assets/originals/30952271c0058f22eb5a29d67702e7f5638bdf08053a0031ada9dba064efcbd1.png)
+[Contexto 6](../../assets/originals/205c8ab5ea9d654463ec293349ba8a5116c04b916f6b98ebbd0cb357396cd230.png)
+[Contexto 7](../../assets/originals/68f79a00ac09ab08a16ffab10ec639250c2f0f0a81ab257f1461c9d76885e2e8.png)
+[Contexto 8](../../assets/originals/c06392a54791fe776c1d72c46bbd40ee8433a09f76e0137c439f2b6eef25de54.png)
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/2ea9f6143370d99e8e84574e6c96bc26cb0c1da46828d9266a45d7d02005888e.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.18 16:28]
+[ Foto ]
+
+A.D, [2026.12.18 16:28]
+O Davison só vai começar a transmissão às 19h30
+
+Carlos Cruz, [2026.12.18 16:28]
+Boa tarde
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.18 16:29]
+Copiado.
+
+Rasaq, [2026.12.18 16:29]
+boa tarde
+
+TIMI--NO.08, [2026.12.18 16:29]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 16:29]
+🚀🚀🚀Um agente de nível 2 partilha contigo: como cada pessoa pode obter um rendimento superior a 3300 USDT.
+
+Paula Nunes, [2026.12.18 16:30]
+[ Foto ]
+
+Victor De Avila, [2026.12.18 16:30]
+[ Foto ]
+
+Moura, [2026.12.18 16:30]
+💪💪💪
+
+carla, [2026.12.18 16:31]
+Eu também apoio 💪🚴‍♀️
+
+Aldegunda, [2026.12.18 16:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c06392a54791fe776c1d72c46bbd40ee8433a09f76e0137c439f2b6eef25de54.png)
+[Contexto 2](../../assets/originals/8241e3a3a266eff2886c037e5f907108fd844f48dee8ae188e4249942c41c48f.png)
+[Contexto 3](../../assets/originals/64d7cc19b3e41f911b0cb48f5359d99bec7009121669a5cfaca3f8319b030114.png)
+[Contexto 4](../../assets/originals/399b4e0a928f119da813cde484c5df495118cf252df54e358ad49b714a946d55.png)
+[Contexto 5](../../assets/originals/bb0e64000000e26a343211cc28e9bda77bf2a0853ca10a2e9b63175ad4ea6866.png)
+[Contexto 6](../../assets/originals/42d18e52d370ac112c1b5d328f7371ef1d40b0aa98b8ac943946ad2ece181298.png)
+[Contexto 7](../../assets/originals/1cc9367444fa451f959840d0ca81b8f96bce4863eb35735c637e4ba26be31da7.png)
+[Contexto 8](../../assets/originals/2ea9f6143370d99e8e84574e6c96bc26cb0c1da46828d9266a45d7d02005888e.png)
+
