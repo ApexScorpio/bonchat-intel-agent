@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T00:17:17.204282",
+  "at": "2026-12-19T00:19:34.147531",
   "mode": "text_only",
   "shift": "RECUPERACAO_17_ANIMACAO_NATIVA",
   "target_date": "2026-12-17",
@@ -7,7 +7,7 @@
   "channels": {
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "grupo/conta não confirmado",
       "read_complete": false,
       "scan_key": "34a6fbdd7f096354e9b5257767813e335d6301aeb855df9dab9bc6a132d32ae7",
       "frames": 1008,
@@ -188,7 +188,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 1085.984
+    "elapsed_seconds": 66.922
   },
   "purpose": null,
   "scope_id": null,
