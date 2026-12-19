@@ -5933,3 +5933,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/66ba06c746973c9fe2cd59cbf0180aa669ba69b7077d9b1967ff24f6557d9ab4.png)
 [Contexto 8](../../assets/originals/2948e67507d7e88a630071c5cd4e413b9223e96c40041b6ed60985e3890f724a.png)
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/5cade069cf9963d58f62350cf56dbdb99befdc114c487f1ec57530a9ebf38f4c.png)
+
+```text
+Sílvia Diogo, [2026.12.17 23:21]
+envie em mensagem para o Theodore 😊
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+Boa notícia! O bónus por tempo limitado já está aberto! 
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima. Por exemplo, se comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente e informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Theodore, [2026.12.18 00:28]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+Theodore, [2026.12.18 00:30]
+[ Foto ]
+
+Theodore, [2026.12.18 00:39]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2948e67507d7e88a630071c5cd4e413b9223e96c40041b6ed60985e3890f724a.png)
+[Contexto 2](../../assets/originals/2fc38153fa6da126cbadaef1946af6a247e43e14aaf111fda3302b4b48d3bf50.png)
+[Contexto 3](../../assets/originals/d283de8883f953d23fc8dbb0dc57656fae29fa349096861a965e8ba7b549e566.png)
+[Contexto 4](../../assets/originals/1dd2b84f05e0333885189c6bfe0cae0c2f6a610f0575e3d3aa7b08cc6ce715a1.png)
+[Contexto 5](../../assets/originals/77147601b8df43fb7edae4839186e71f2ee78c2f1273701df3444345e90bbb03.png)
+[Contexto 6](../../assets/originals/154158b48ceea743dffb21e992cbde999e975ed76125a0c829d84452d6b49b23.png)
+[Contexto 7](../../assets/originals/dd14abf48c592e9a9fa4542a82f26e8dca2fbe762e95ca45926a4cc179a482fc.png)
+[Contexto 8](../../assets/originals/5cade069cf9963d58f62350cf56dbdb99befdc114c487f1ec57530a9ebf38f4c.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/4a376a1bdc2f7888d3818e6e36869246d967577bc3c4ab1ec91702f9fcf0181d.png)
+
+```text
+Sílvia Diogo, [2026.12.17 23:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:06]
+levantamento recebido com sucesso 🙏
+Obrigada Theodore ☺️ 
+Obrigada TIMI 🙏
+
+Marisa, [2026.12.17 23:12]
+ola malta
+
+bicicleta, [2026.12.17 23:12]
+Olá
+
+Cristina, [2026.12.17 23:20]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 23:21]
+envie em mensagem para o Theodore 😊
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+[ Vídeo ]
+
+Theodore, [2026.12.18 00:28]
+Boa notícia! O bónus por tempo limitado já está aberto! 
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima. Por exemplo, se comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente e informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5cade069cf9963d58f62350cf56dbdb99befdc114c487f1ec57530a9ebf38f4c.png)
+[Contexto 2](../../assets/originals/79509a0d569e2953b555fd96c27bd4476fa14c2b9d43ecfe3afdf4d7303e476a.png)
+[Contexto 3](../../assets/originals/b43572ea1dc060f8446ea0ef33ab0d489185241999cfd8a482e746b32acabe05.png)
+[Contexto 4](../../assets/originals/3c1510329b379d80035e78fc67c97bd9f5e9ebec09a4ecc28385a9c50e7849c6.png)
+[Contexto 5](../../assets/originals/f783d4f181d0ae5bb1b9babf88196bf659fc1255be8491330be164d0a50c5e6a.png)
+[Contexto 6](../../assets/originals/a151b323e1384fcbb0e3be672d59c1385240f273da37368ba6669a7cc78fc60f.png)
+[Contexto 7](../../assets/originals/4c8ef34852f8029ad35da05ffaf5e35fcc35486b44f594bccb413ba9e3bd5709.png)
+[Contexto 8](../../assets/originals/4a376a1bdc2f7888d3818e6e36869246d967577bc3c4ab1ec91702f9fcf0181d.png)
+
