@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "scan_key": "544f6eb96b04063d124b0b59b3af100b3137bfe8c9a4c7bf697f1a6c518170a7",
+  "channel": "TIMI-68",
+  "target_date": "2026-12-18",
+  "scan_since": "2026-12-18",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "traversal_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-19T05:08:58.000013",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura por lotes em curso",
+    "hashes": [],
+    "native_dates": [
+      "2026-12-18"
+    ],
+    "continuity_confirmed_pairs": 0,
+    "text_source": "bonchat_native_copy",
+    "acquisition_mode": "native_selection_batch_v1"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": false,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "e384f8f3e99f5eb9eca93fa8023547e3578b42aad06224033a8117cde7c8fb89",
+      "file": "blocks/e384f8f3e99f5eb9eca93fa8023547e3578b42aad06224033a8117cde7c8fb89.json",
+      "raw_sha256": "741e7d22a33b2641761ee5c2a7e5f1bf90575a87a6f06621402c9bc31c24c6a2",
+      "frame_hash": "4519c4dc9fd1e3943459d551ba9f85219542ee6342c08beadcc2153377ce2906",
+      "context_frames": [
+        "4519c4dc9fd1e3943459d551ba9f85219542ee6342c08beadcc2153377ce2906"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "4519c4dc9fd1e3943459d551ba9f85219542ee6342c08beadcc2153377ce2906",
+      "original_sha256": "18184155db6c2581b3e41f0f4a742606533969f4ef5e0fa41d4061b838ea35d9",
+      "image": "knowledge_base/assets/originals/18184155db6c2581b3e41f0f4a742606533969f4ef5e0fa41d4061b838ea35d9.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [
+    "4519c4dc9fd1e3943459d551ba9f85219542ee6342c08beadcc2153377ce2906"
+  ],
+  "copy_confirmations": [],
+  "native_errors": [
+    {
+      "frame_hash": "4519c4dc9fd1e3943459d551ba9f85219542ee6342c08beadcc2153377ce2906",
+      "error_type": "NativeCopyGap",
+      "reason": "BONCHAT_NATIVE_SELECTION_HEADER_COUNT_MISMATCH",
+      "selected_messages": 3,
+      "copied_headers": 2,
+      "acquisition_continued": true
+    }
+  ],
+  "normal_message_copy_complete": false,
+  "complete_with_asset_exceptions": false
+}

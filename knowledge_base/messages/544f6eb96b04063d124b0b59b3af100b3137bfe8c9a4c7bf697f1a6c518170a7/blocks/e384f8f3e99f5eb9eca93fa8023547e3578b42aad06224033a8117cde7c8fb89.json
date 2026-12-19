@@ -1,0 +1,73 @@
+{
+  "raw_text": "Theodore, [2026.12.18 23:13]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.18 23:13]\r\nA TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.\r\n\r\nDesta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.\r\n\r\nOs agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.",
+  "raw_sha256": "741e7d22a33b2641761ee5c2a7e5f1bf90575a87a6f06621402c9bc31c24c6a2",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-18",
+      "time": "23:13",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-18",
+      "time": "23:13",
+      "offset": 42
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    598,
+    445
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-19T05:09:12.326371",
+  "clipboard_owner_pid": 6584,
+  "selected_messages": 3,
+  "header_count_matches_selection": false,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 8.450295999879017,
+      "frame_hash": "4519c4dc9fd1e3943459d551ba9f85219542ee6342c08beadcc2153377ce2906"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 4.332859500078484,
+  "elapsed_seconds": 13.565786899998784,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "4b17e95b839a59fe4ab377ee750f17d192368a6d052efda1fdfd150308bb3d3d",
+    "after_sha256": "4b17e95b839a59fe4ab377ee750f17d192368a6d052efda1fdfd150308bb3d3d"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "4519c4dc9fd1e3943459d551ba9f85219542ee6342c08beadcc2153377ce2906",
+      "original_sha256": "18184155db6c2581b3e41f0f4a742606533969f4ef5e0fa41d4061b838ea35d9"
+    }
+  ],
+  "frame_hash": "4519c4dc9fd1e3943459d551ba9f85219542ee6342c08beadcc2153377ce2906",
+  "original_sha256": "18184155db6c2581b3e41f0f4a742606533969f4ef5e0fa41d4061b838ea35d9",
+  "scan_key": "544f6eb96b04063d124b0b59b3af100b3137bfe8c9a4c7bf697f1a6c518170a7",
+  "block_id": "e384f8f3e99f5eb9eca93fa8023547e3578b42aad06224033a8117cde7c8fb89",
+  "context_images": [
+    {
+      "frame_hash": "4519c4dc9fd1e3943459d551ba9f85219542ee6342c08beadcc2153377ce2906",
+      "original_sha256": "18184155db6c2581b3e41f0f4a742606533969f4ef5e0fa41d4061b838ea35d9",
+      "image": "knowledge_base/assets/originals/18184155db6c2581b3e41f0f4a742606533969f4ef5e0fa41d4061b838ea35d9.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/18184155db6c2581b3e41f0f4a742606533969f4ef5e0fa41d4061b838ea35d9.png",
+  "context_image_kind": "conversation_screenshot"
+}
