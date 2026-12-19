@@ -3602,3 +3602,185 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/774595d37f84f00d55cf6c1e3ceed6302e1dadc8361c13d9d2785425b8b045d6.png)
 [Contexto 8](../../assets/originals/ba2f6e40605a6660f14528fba60abd8e4722020e0bdae233c4ee3dbb7e2563ee.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/6b822c5955304615db69f042b6de14610e4575b64dfeff4dfb1307af5898994c.png)
+
+```text
+ana martins, [2026.12.18 19:14]
+Olá a todos! 👋😊
+Sou a Elisângela 🎉 Hoje recrutei com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T5)
+💵 Bónus de comissão de convite obtido desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de gestor: 100 USDT
+Total acumulado: 195+97,5+100=392,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Alexey ao meu líder Manuel e a empresa TIMI pelo apoio e orientação que me têm dado 🙏❤️.
+Gratidão 🙏.
+
+ana martins, [2026.12.18 19:14]
+Boa noite a todos os parceiros
+
+ana martins, [2026.12.18 19:14]
+Quero partilhar convosco três pontos principais:
+
+ana martins, [2026.12.18 19:14]
+A situação atual do desenvolvimento da TIMI no mercado português.
+As políticas de apoio ao mercado por tempo limitado que a empresa lançou recentemente.
+Como os parceiros podem, através da construção de equipa e do desenvolvimento do negócio, aumentar ainda mais o seu rendimento
+
+ana martins, [2026.12.18 19:14]
+1. A TIMI está a construir ativamente o mercado português.
+Caros parceiros, acredito que todos conseguem ver que a TIMI está a desenvolver-se de forma contínua no mercado português.
+
+ana martins, [2026.12.18 19:14]
+[ Foto ]
+
+ana martins, [2026.12.18 19:14]
+[ Foto ]
+
+ana martins, [2026.12.18 19:14]
+Desde a construção contínua dos centros de experiência, à expansão gradual das lojas parceiras, até à divulgação no mercado com painéis publicitários offline, a empresa está a impulsionar, passo a passo, a implementação e o desenvolvimento da TIMI no mercado local
+
+ana martins, [2026.12.18 19:14]
+Estes investimentos não são simples publicidade. É mesmo construir mercado, expandir mercado e aumentar a influência da marca
+
+ana martins, [2026.12.18 19:14]
+[ Foto ]
+
+ana martins, [2026.12.18 19:14]
+Porque é que a empresa está a investir ativamente na construção do mercado offline?
+
+ana martins, [2026.12.18 19:14]
+Porque sabemos bem que, para um mercado ter desenvolvimento a longo prazo, não basta só a divulgação online.
+
+Precisamos de fazer mais consumidores locais conhecerem a TIMI, perceberem a TIMI e experimentarem a TIMI, para construir aos poucos a confiança do mercado e aumentar a influência da marca.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba2f6e40605a6660f14528fba60abd8e4722020e0bdae233c4ee3dbb7e2563ee.png)
+[Contexto 2](../../assets/originals/d9b02032e72431adf22ee97216029edb9dfcfb13edef9591d455659cbe72b34d.png)
+[Contexto 3](../../assets/originals/277a4ec206bb0ea93d86d7745e03fc533d2e26bd86b797135bba4fe97979a540.png)
+[Contexto 4](../../assets/originals/7a1f0554793076cae265d83ec4f4636060cca008f696ed9430d1d5e45850abe4.png)
+[Contexto 5](../../assets/originals/fdf3ba73fd47812fabceed06d89f6808ddb56fc17d2bee67e722ff206dc712a7.png)
+[Contexto 6](../../assets/originals/99bf4e7e2e196b885a01acd3df2d38248b023ea6b602537d61e906114cbbfdd7.png)
+[Contexto 7](../../assets/originals/dccafd4f750aaf4dba6ee538a8f01b1016ba9761bee0894db7795f3cf1ea5464.png)
+[Contexto 8](../../assets/originals/6b822c5955304615db69f042b6de14610e4575b64dfeff4dfb1307af5898994c.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/f506b3fbaa71004ea3a471f9529aa65c8b8aa5b1268df4a00df4b7e697287f06.png)
+
+```text
+Delfina, [2026.12.18 19:08]
+[ Foto ]
+
+Edgar montes, [2026.12.18 19:09]
+Olá a todos, eu sou Edgar Montes
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite SS
+
+Já recebi 100USDT USDT do prémio do plano de crescimento de Elite Ss
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite Ss).
+
+💰 Total desta recompensa:2175USDT!
+
+Agradeço ao meu convidante Mónica e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Daniel Maia, [2026.12.18 19:10]
+qual o código?
+
+Joyce, [2026.12.18 19:11]
+ja saiu o codico
+
+Nataliya, [2026.12.18 19:11]
+Boa tarde!
+
+Daniel Maia, [2026.12.18 19:11]
+qual o código?
+
+debora, [2026.12.18 19:12]
+boa noite
+
+Sangenes, [2026.12.18 19:13]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.18 19:14]
+🚀🚀🚀 Atenção, parceiros: faltam 45 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+ana martins, [2026.12.18 19:14]
+🎊 🎊 🎊 O local do evento de lançamento de produtos da TIMI hoje está extremamente animado. Muitos parceiros enviaram fotos fantásticas das suas experiências pessoais com as bicicletas partilhadas e dos testes aos capacetes de ciclismo. Cada foto transmite o entusiasmo e a alegria de todos!
+
+❤️ Vamos continuar a partilhar os momentos fantásticos do local, transmitindo este entusiasmo e felicidade a mais parceiros!
+
+ana martins, [2026.12.18 19:14]
+[ Vídeo ]
+
+ana martins, [2026.12.18 19:14]
+🎉🎉Parabéns à parceira Maria por ter participado no terceiro evento de lançamento de produtos da TIMI,
+
+👏👏e por ter ganho o grande prémio no sorteio da sorte realizado no local: uma televisão.
+
+ana martins, [2026.12.18 19:14]
+Esta apresentação foi mesmo fantástica 👏🏻👏🏻
+
+ana martins, [2026.12.18 19:14]
+Sim exatamente e na altura havia mais de mil colegas no local
+
+ana martins, [2026.12.18 19:14]
+Olá a todos! 👋😊
+Sou a Elisângela 🎉 Hoje recrutei com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T5)
+💵 Bónus de comissão de convite obtido desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de gestor: 100 USDT
+Total acumulado: 195+97,5+100=392,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Alexey ao meu líder Manuel e a empresa TIMI pelo apoio e orientação que me têm dado 🙏❤️.
+Gratidão 🙏.
+
+ana martins, [2026.12.18 19:14]
+Boa noite a todos os parceiros
+
+ana martins, [2026.12.18 19:14]
+Quero partilhar convosco três pontos principais:
+
+ana martins, [2026.12.18 19:14]
+A situação atual do desenvolvimento da TIMI no mercado português.
+As políticas de apoio ao mercado por tempo limitado que a empresa lançou recentemente.
+Como os parceiros podem, através da construção de equipa e do desenvolvimento do negócio, aumentar ainda mais o seu rendimento
+
+ana martins, [2026.12.18 19:14]
+1. A TIMI está a construir ativamente o mercado português.
+Caros parceiros, acredito que todos conseguem ver que a TIMI está a desenvolver-se de forma contínua no mercado português.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b822c5955304615db69f042b6de14610e4575b64dfeff4dfb1307af5898994c.png)
+[Contexto 2](../../assets/originals/506c1bf58c118638a4540d811f4a7752ba6fe9780406102085f4aa47897925f4.png)
+[Contexto 3](../../assets/originals/71d1228a9dccba852024e0b52999b4535190e83997dfcc2faa28eb8869a77bb8.png)
+[Contexto 4](../../assets/originals/828eef86546d35796e652ffc71497ed70c521ef8445750477c759ae78180707d.png)
+[Contexto 5](../../assets/originals/379962a83b4f083226da898670f65f756da6e24f703ff30400badba35160ea87.png)
+[Contexto 6](../../assets/originals/e583d01c0c6ac8d94ee5153614ae46440cb0c65ba614f2b611df9f9ba80f3861.png)
+[Contexto 7](../../assets/originals/47fd1da74ce4e808f73e4a925fd86c6e85c85c5d1d91a210f916536f1e87898b.png)
+[Contexto 8](../../assets/originals/f506b3fbaa71004ea3a471f9529aa65c8b8aa5b1268df4a00df4b7e697287f06.png)
+
