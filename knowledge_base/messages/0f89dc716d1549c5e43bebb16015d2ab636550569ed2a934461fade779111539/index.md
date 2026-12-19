@@ -10000,3 +10000,171 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/69ecd1a1fac23a8c615b9c315994079648443c81738b99386eadfb5014039266.png)
 [Contexto 8](../../assets/originals/60bddaffd75bf5a1ec07873d4b063f29add832f4e645721e2c1d036d0d05d3bd.png)
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/237d1ba55a08df5fd60c6bf56f4849184493620c1abae1aaf2f6e0b79cf61809.png)
+
+```text
+bruno silva, [2026.12.17 14:59]
+É uma maravilha.
+
+Bob, [2026.12.17 15:05]
+[ Foto ]
+
+Bob, [2026.12.17 15:06]
+mais um levantamento bem.sussedido
+
+carla, [2026.12.17 15:08]
+Theodore, muito obrigada pelo apoio, carinho, dedicação! Sempre presente para ajudar e dar oportunidade para sermos melhores humanos e colaboradores pela TIMI 🚴‍♀️💪
+
+carla, [2026.12.17 15:08]
+[ Foto ]
+
+Frederica, [2026.12.17 15:09]
+[ Foto ]
+
+Frederica, [2026.12.17 15:10]
+um almoço entre amigas pago pela Timi e mais uma parceira que vai entrar 🙏🏼🙏🏼
+
+Alexandre Souza - Brasil, [2026.12.17 15:14]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.17 15:14]
+reembolso de jantares em grupo
+
+João Batista, [2026.12.17 15:20]
+[ Foto ]
+
+João Batista, [2026.12.17 15:20]
+Recompensa por convidar L1
+
+João Batista, [2026.12.17 15:20]
+Obrigado Theodore
+
+Ferr.:, [2026.12.17 15:33]
+Eu sou ( Alcy Ferr.: ), e hoje pedi ao gestor Theodore um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 9 
+Objetivo do desafio: 35 
+Tempo do desafio: até o final do 2026 
+Recompensa do desafio: Aphone 18 Promax 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+TIMI, [2026.12.17 15:36]
+[ Vídeo ]
+
+TIMI, [2026.12.17 15:36]
+🎉🎉🎉Parabéns ao agente José por ter ganho uma recompensa de 100 USDT no sorteio da sorte.
+
+Fiquem atentos às informações do grupo de elite: nos dias 1, 11 e 21 de cada mês, às 20h00, há um sorteio de recompensas de sorte em transmissão em direto. Talvez o próximo seja tu.
+
+TIMI, [2026.12.17 15:42]
+[ Vídeo ]
+
+TIMI, [2026.12.17 15:42]
+🔥🔥🔥Parabéns ao agente Wesley por ter participado no sorteio da sorte do grupo de elite e recebido com sucesso uma recompensa de 200 USDT!
+
+Esta recompensa é, ao mesmo tempo, um reconhecimento da participação ativa e uma conquista bem concreta. Esperamos que todos acompanhem e participem ativamente nas diversas atividades do grupo de elite, para conquistarem mais benefícios e surpresas para si próprios!
+
+Alexandra Salvador, [2026.12.17 15:45]
+Parabéns 👏👏👏
+
+TIMI, [2026.12.17 15:56]
+[ Vídeo ]
+
+Anibal, [2026.12.17 15:56]
+parabens
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/60bddaffd75bf5a1ec07873d4b063f29add832f4e645721e2c1d036d0d05d3bd.png)
+[Contexto 2](../../assets/originals/5f58cb8f345c146774c0d56388a294e5164bcc7197237b443c9669259ed10c3b.png)
+[Contexto 3](../../assets/originals/20a592a26dc8ca807f1379434cd02521c5ee1e26b65509513506ee284905042c.png)
+[Contexto 4](../../assets/originals/90d40445e19e5b4f017bf6b89ae3390048384122903e633e9ac96dc71fbaf503.png)
+[Contexto 5](../../assets/originals/2060d4d0b16be0e90940be9e2fb64286054fd8b64fc3e192b00598c5f34d70e1.png)
+[Contexto 6](../../assets/originals/64e1cde67456626858f924cdae897bb567f4c72ace43467049dfae86ce753ebf.png)
+[Contexto 7](../../assets/originals/1940f4f5d65010de8d426454b6b482bee41b7ea9605abed322d070870bde1922.png)
+[Contexto 8](../../assets/originals/237d1ba55a08df5fd60c6bf56f4849184493620c1abae1aaf2f6e0b79cf61809.png)
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/5f9ef304673928a52862875e3961d6dc545a7a47a49547ee775c41c49cd72883.png)
+
+```text
+Moon Anika, [2026.12.17 14:00]
+Olá a todos sou a Moon Anika acabei de convidar 1 amiga a Grimeneza para se juntar ao TIMI
+
+Nível de entrada do novo membro 2700 USDT T5
+Obtido desta vez 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite 202,5 USDT
+Rendimento acumulado 607,5 USDT
+A minha amiga recebeu 7 dias de direito de utilização do T6 121 × 7 = 847 USDT
+
+Agradeço ao meu gestor pela ajuda e também agradeço à empresa TIMI
+
+TIMI, [2026.12.17 14:15]
+[ Vídeo ]
+
+TIMI, [2026.12.17 14:26]
+[ Vídeo ]
+
+TIMI, [2026.12.17 14:26]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+João silva, [2026.12.17 14:31]
+boa tarde
+
+Ana, [2026.12.17 14:41]
+Sou a Ana e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97.5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63+63+63+63+63=315 USDT
+
+Agradeço especialmente ao meu gerente Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+TIMI, [2026.12.17 14:49]
+[ Foto ]
+
+TIMI, [2026.12.17 14:49]
+🚀🚀🚀Cada crédito de rendimento é um registo real do esforço dos parceiros na participação na TIMI.
+
+É uma coisa que dá gosto ver quando todos vão recebendo os seus rendimentos. Cada levantamento bem-sucedido representa um esforço e uma dedicação que foram recompensados.
+
+Agradeço a confiança e a perseverança de cada parceiro, e espero também que todos continuem a partilhar as vossas conquistas reais. 💚
+
+bruno silva, [2026.12.17 14:59]
+É uma maravilha.
+
+Bob, [2026.12.17 15:05]
+[ Foto ]
+
+Bob, [2026.12.17 15:06]
+mais um levantamento bem.sussedido
+
+carla, [2026.12.17 15:08]
+Theodore, muito obrigada pelo apoio, carinho, dedicação! Sempre presente para ajudar e dar oportunidade para sermos melhores humanos e colaboradores pela TIMI 🚴‍♀️💪
+
+carla, [2026.12.17 15:08]
+[ Foto ]
+
+Frederica, [2026.12.17 15:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fdd38bca0e19e63ce69fa48e425b5eb462ed183c380339cb5fcff0a91b2a5333.png)
+[Contexto 2](../../assets/originals/1ee9105f70f2d415c179df62746bc844c1bdc609706d7f1b0ed0d48dbfcdae44.png)
+[Contexto 3](../../assets/originals/34e08544bf90e03a8d3993f6afd36a794f08948aa4610129aa87d7535be78a3a.png)
+[Contexto 4](../../assets/originals/d1eece8ec49fe2af1abbe2e16a3d66791210c2691439351703376f38dd205749.png)
+[Contexto 5](../../assets/originals/308490b2aa8eb6b021e91777cdc5c53ef0e7cb8fb3587d064cd430bc40a0e7c7.png)
+[Contexto 6](../../assets/originals/aec59ed8eb8376c64fecb8654841e5c6cd52f004f7773ae16749783d83c41703.png)
+[Contexto 7](../../assets/originals/b5caef82f5f55f9e5c7365ceeb152d550e3958faffdd200e9edb22280871108d.png)
+[Contexto 8](../../assets/originals/5f9ef304673928a52862875e3961d6dc545a7a47a49547ee775c41c49cd72883.png)
+
