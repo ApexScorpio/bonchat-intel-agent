@@ -1028,3 +1028,159 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c4b47f1be6693e969a1bbbcd250ad75778d9ed579cc0439979c24fe9cb5e0e16.png)
 [Contexto 8](../../assets/originals/85550cedf6da16db8f406fa92604fd782060fa801cb57e4d28690061ebf82a05.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/5b6eceaa569270607fbe079f0d674ad7413ee44097d281ba448e9311d26c0c4d.png)
+
+```text
+Luise, [2026.12.18 21:37]
+Boa
+
+Anunciada, [2026.12.18 21:37]
+[ Vídeo ]
+
+Julia Lima, [2026.12.18 21:39]
+Boas
+
+Fabiano, [2026.12.18 21:39]
+[ Foto ]
+
+Barreto, [2026.12.18 21:39]
+Boa noite
+
+Fabiano, [2026.12.18 21:39]
+mais um levantamento
+
+Armando, [2026.12.18 21:39]
+BOA NOITE
+
+mirella Pollyane, [2026.12.18 21:39]
+Boa noite
+
+Fabiano, [2026.12.18 21:39]
+obrigado James, obrigado TIME 💚
+
+Edgar, [2026.12.18 21:39]
+obrigado james
+
+Cunha, [2026.12.18 21:40]
+Boa noite
+
+Daniel Tavares, [2026.12.18 21:40]
+🙌🏻🙌🏻
+
+Juninho, [2026.12.18 21:40]
+boa noite thedoro
+
+Sandra sousa, [2026.12.18 21:40]
+[ Foto ]
+
+Farina, [2026.12.18 21:40]
+Boa noite
+
+João Olívio, [2026.12.18 21:40]
+Olá boa noite
+
+sobral, [2026.12.18 21:40]
+[ Foto ]
+
+Gilmar tj, [2026.12.18 21:40]
+Olá Boa tarde no Brasil
+
+santos, [2026.12.18 21:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85550cedf6da16db8f406fa92604fd782060fa801cb57e4d28690061ebf82a05.png)
+[Contexto 2](../../assets/originals/d8130bfb229a3957ff1bd0aefc500344b805b0b4ff29063331e94ed366adcc92.png)
+[Contexto 3](../../assets/originals/e855d6e35b5f516d836016290f2c13ba90546600104ba5c4a8448159208c882f.png)
+[Contexto 4](../../assets/originals/2af103bf54b1c6fc386d9c404f6b28c2aac299cb0443319294bd8f11b59d54ef.png)
+[Contexto 5](../../assets/originals/f12a7a838f716d4da19595bc18d9dd19d68df2f46fdf08346968deeec6d6153c.png)
+[Contexto 6](../../assets/originals/151703b1e69236ae8e0caa621feb27164cb0708ea083568adeb3e753c7bf924f.png)
+[Contexto 7](../../assets/originals/5a4918dae7dda3e13e5ecdfff41d944ff739450f2437496e1ed0ce47d2eabee9.png)
+[Contexto 8](../../assets/originals/5b6eceaa569270607fbe079f0d674ad7413ee44097d281ba448e9311d26c0c4d.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/f2c0d222e20974613afb45ce90f355483ae6842a7f415707706dc50f1610bd79.png)
+
+```text
+Clenilda Fagundes, [2026.12.18 21:33]
+Obrigada
+
+barata, [2026.12.18 21:34]
+Um excelente reunião!! Obrigada Theodore 🥲🙏
+
+Mariane, [2026.12.18 21:34]
+🙋🏻‍♀️
+
+Silva, [2026.12.18 21:35]
+excelente reunião Theodore
+
+Nataliya, [2026.12.18 21:35]
+Reunião fui ótimo! Obrigada Theodore!
+
+Gleyce, [2026.12.18 21:35]
+Não existe
+
+Juninho, [2026.12.18 21:35]
+foi ótimo sou novo mas tou gostando muito
+
+Eduardo, [2026.12.18 21:35]
+reunião excelente
+
+Naldo Souza, [2026.12.18 21:35]
+👏👏👏
+
+Shina, [2026.12.18 21:35]
+Boa reunião
+
+Fernando, [2026.12.18 21:35]
+[ Vídeo ]
+
+Fernando, [2026.12.18 21:35]
+Bom dia caros parceiros!
+venho neste momento dar uma satisfação em respeito a todos. Os empréstimos sofreram uma interrupção sem tempo determinado! O vídeo é sobre este assunto, mas não deixem de ir as lojas para irem buscar ajuda. Forte abraço a todos e até brev
+
+Ivoneide, [2026.12.18 21:35]
+esclarecedora, e motivacional
+
+Elly, [2026.12.18 21:36]
+boa reunião uma ótima reflexão
+
+Garcia, [2026.12.18 21:36]
+[ Foto ]
+
+Garcia, [2026.12.18 21:36]
+obrigado alexey obrigado timi mais um levantamento com sucesso!!🥳🥳
+
+Silva, [2026.12.18 21:37]
+boa reunião
+
+pereiraI, [2026.12.18 21:37]
+alô
+
+Luise, [2026.12.18 21:37]
+Boa
+
+Anunciada, [2026.12.18 21:37]
+[ Vídeo ]
+
+Julia Lima, [2026.12.18 21:39]
+Boas
+
+Fabiano, [2026.12.18 21:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b6eceaa569270607fbe079f0d674ad7413ee44097d281ba448e9311d26c0c4d.png)
+[Contexto 2](../../assets/originals/fb7c4c7bcd6bd2994d5da2aad178ae8ffb512db5c787424d673af03952aff758.png)
+[Contexto 3](../../assets/originals/0cd320c90cdf40c8b1f6644774f374eec67655504ef7af512510e546ba5b5186.png)
+[Contexto 4](../../assets/originals/7c5b6e8baa220d52ec48ce3763e3fac559726c896fe4b263b1a12575d89bc95d.png)
+[Contexto 5](../../assets/originals/97b3127368b1b262b7bc2c2ffe5c3e6b271961f27f26e0d365e1b8c10a186295.png)
+[Contexto 6](../../assets/originals/9f723c9268d658ba0a88c23f4e8781761bbc5ded3d4feb98cb73063b6eaabf2f.png)
+[Contexto 7](../../assets/originals/d9bd56b9b3165d4cbaaecf64000fbb7b8cb465b08116843b82693d193033f1be.png)
+[Contexto 8](../../assets/originals/f2c0d222e20974613afb45ce90f355483ae6842a7f415707706dc50f1610bd79.png)
+
