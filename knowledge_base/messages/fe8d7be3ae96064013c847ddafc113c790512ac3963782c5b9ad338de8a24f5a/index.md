@@ -2870,3 +2870,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/47fbd2be3d6c70c46d2551f1a953b1c2a0fb433e08097ed40a2480bc84208d32.png)
 [Contexto 8](../../assets/originals/4e47ed94b806b80a1ba6213d7e7cae2f33ffcb7596c2ba0000d28f65dca8624d.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/dfd99684a914f6f14c8582ae18ba9ad150e2e995f8eadf5a5b31f9186901da65.png)
+
+```text
+Valentyn, [2026.12.18 20:23]
+[ Foto ]
+
+Perseverança, [2026.12.18 20:23]
+[ Foto ]
+
+Pedro, [2026.12.18 20:23]
+🙄
+
+Roberto, [2026.12.18 20:24]
+[ Foto ]
+
+Custódio, [2026.12.18 20:24]
+[ Foto ]
+
+António Costa, [2026.12.18 20:24]
+só tolerância de ponto
+
+Custódio, [2026.12.18 20:24]
+[ Foto ]
+
+Joaosousa, [2026.12.18 20:24]
+Boa noite
+
+GILBERT RÉGIS, [2026.12.18 20:25]
+boa noite a todos
+
+Sanchez, [2026.12.18 20:27]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e47ed94b806b80a1ba6213d7e7cae2f33ffcb7596c2ba0000d28f65dca8624d.png)
+[Contexto 2](../../assets/originals/c1af3d597d266f2913bfa06596cd06f733151b4487ae677df3d46f519a6546d8.png)
+[Contexto 3](../../assets/originals/55d368a56f687369ca347251ca739bad0e62af57a3facc52d438ef0d93a48be9.png)
+[Contexto 4](../../assets/originals/5df482927fa2ec7dfcf2a7864855481c8bc4298c3674ad7c304a4de59cfcbf2b.png)
+[Contexto 5](../../assets/originals/217494c54232332ad1caea32ce016047c368cf925eea1d2226e9239815d9c7de.png)
+[Contexto 6](../../assets/originals/d818a272a929e0b539ddc0a27bef71b47a23fd42a2ec25d6a42dff504ccabcea.png)
+[Contexto 7](../../assets/originals/1529398834396dca75cb980e2d942b36fdd3352609aa6ec461b80489db69d166.png)
+[Contexto 8](../../assets/originals/8e17a177fcd1fc3c5d2bbb3f0e22935861615bd0e2032dc01b4a943da68ba70c.png)
+[Contexto 9](../../assets/originals/dfd99684a914f6f14c8582ae18ba9ad150e2e995f8eadf5a5b31f9186901da65.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/20ba8488489a30437b813a8da7acfde44697b9f8da19ee11b6f41d736a980f7b.png)
+
+```text
+R M M B, [2026.12.18 20:21]
+thanks 🖖🏻
+
+MayaCesar, [2026.12.18 20:21]
+[ Foto ]
+
+A.D, [2026.12.18 20:22]
+[ Foto ]
+
+Miguel57, [2026.12.18 20:22]
+[ Foto ]
+
+castanheira, [2026.12.18 20:22]
+não é feriado haverá somente tolerância de ponte em Portugal
+
+carlos, [2026.12.18 20:22]
+Melhor gestor de 2026 Alexey
+
+Elaine, [2026.12.18 20:22]
+Boa pergunta
+
+Valentyn, [2026.12.18 20:23]
+[ Foto ]
+
+Perseverança, [2026.12.18 20:23]
+[ Foto ]
+
+Pedro, [2026.12.18 20:23]
+🙄
+
+Roberto, [2026.12.18 20:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dfd99684a914f6f14c8582ae18ba9ad150e2e995f8eadf5a5b31f9186901da65.png)
+[Contexto 2](../../assets/originals/e00567e569b2cff33a64eeae336ed5675bb5530bfcc5a9f7ccb1b57793b3cf38.png)
+[Contexto 3](../../assets/originals/7ee90d80e6d257267def6fc6a0c3494ac8b795273bbe8f440edc4c7f12fca814.png)
+[Contexto 4](../../assets/originals/0956f25c9d514038a79218aa2f9c9feb0b316c331ab7a96f458c814a258111bf.png)
+[Contexto 5](../../assets/originals/6e4c51230b08c5a2149f96005c1ee9968656df609145704ab7b8a52b2d5fd8a3.png)
+[Contexto 6](../../assets/originals/656e6e519e8c84ccd53fd03b62cfdd8d316a4c8e6230711e95968f5d9f2bae5e.png)
+[Contexto 7](../../assets/originals/6d35865072a9c7d03c27ac49f262052bb142f1b5f849f0279599735b7e057fe3.png)
+[Contexto 8](../../assets/originals/20ba8488489a30437b813a8da7acfde44697b9f8da19ee11b6f41d736a980f7b.png)
+
