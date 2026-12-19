@@ -9329,3 +9329,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/82b8f1b153d9120f724d09229fbb7687004f3ae1fa7be327a19a4c5d9fda9c2e.png)
 [Contexto 8](../../assets/originals/628a33431e117595bf45f58a46c3cabe70efd491255ca679e945931066168067.png)
 
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/71276a343f2afa6bfdad5b910c6bbd7e6785be719e263e60690304ae6e15635c.png)
+
+```text
+Sílvia Diogo, [2026.12.17 18:56]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 18:56]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.17 18:56]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 18:56]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.17 18:56]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.17 18:56]
+🎉 A parceira Solange, do Porto, organizou um jantar de equipa e convidou amigos para conversarem, partilhando a filosofia de desenvolvimento da equipa e as oportunidades de cooperação.
+
+Esperamos que todos sigam este exemplo, organizem ativamente atividades e partilhem experiências, para que mais amigos conheçam a TIMI e se desenvolvam em conjunto! 👏
+
+Sílvia Diogo, [2026.12.17 18:56]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.17 18:56]
+🎉🎉🎉Através do vídeo, podemos ver que este parceiro partilhou a sua experiência real tanto no desenvolvimento da equipa como no levantamento de fundos. 
+
+Uma boa capacidade de execução e uma ação proativa são a base importante para o crescimento contínuo da equipa. Esperamos que todos troquem mais experiências, aprendam proativamente e se desenvolvam em conjunto.
+
+Pedro, [2026.12.17 18:56]
+Sou o Pedro e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Recompensa de recrutamento de 50%: 202,5 USDT
+
+O meu amigo obteve 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+TIMI, [2026.12.17 18:58]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/628a33431e117595bf45f58a46c3cabe70efd491255ca679e945931066168067.png)
+[Contexto 2](../../assets/originals/267de9d547b76ed12656e3c4f37339a1e0a55eecddb7162a87a5e74f2839b906.png)
+[Contexto 3](../../assets/originals/6ed9c64983b651414a3f085171d480dc02136647e5a5462ada668686e4283885.png)
+[Contexto 4](../../assets/originals/2cc88c861be8f589e62130686cb45f221ea31ebfed1d7162aabfa24678e16737.png)
+[Contexto 5](../../assets/originals/00c5d479ff2ab346c76f2f7594228986b59e427493f23a909ed6ced5c4632f94.png)
+[Contexto 6](../../assets/originals/f8ad025751631effedbea7a64de7b526e1dc86f4808845eb5807242ef3aa143a.png)
+[Contexto 7](../../assets/originals/a07e9857c5df9f288916b358c4b4477bd4f83dc6991a8332fdb30f68368ad6c9.png)
+[Contexto 8](../../assets/originals/71276a343f2afa6bfdad5b910c6bbd7e6785be719e263e60690304ae6e15635c.png)
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/25b2c85963d7c78e3467a37ac62572e44340ad6d37b818e6f43db218a411dc83.png)
+
+```text
+TIMI, [2026.12.17 18:23]
+🎉 A parceira Solange, do Porto, organizou um jantar de equipa e convidou amigos para conversarem, partilhando a filosofia de desenvolvimento da equipa e as oportunidades de cooperação.
+
+Esperamos que todos sigam este exemplo, organizem ativamente atividades e partilhem experiências, para que mais amigos conheçam a TIMI e se desenvolvam em conjunto! 👏
+
+leo mendes, [2026.12.17 18:27]
+ola
+
+leo mendes, [2026.12.17 18:28]
+boa noite timi
+
+TIMI, [2026.12.17 18:39]
+[ Vídeo ]
+
+TIMI, [2026.12.17 18:39]
+🎉🎉🎉Através do vídeo, podemos ver que este parceiro partilhou a sua experiência real tanto no desenvolvimento da equipa como no levantamento de fundos. 
+
+Uma boa capacidade de execução e uma ação proativa são a base importante para o crescimento contínuo da equipa. Esperamos que todos troquem mais experiências, aprendam proativamente e se desenvolvam em conjunto.
+
+Catarina, [2026.12.17 18:48]
+Sou a Catarina e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT
+
+O meu amigo obteve 5 dias de direito de utilização do dispositivo T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+TIMI, [2026.12.17 18:52]
+[ Vídeo ]
+
+TIMI, [2026.12.17 18:52]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+Marta, [2026.12.17 18:53]
+[ Foto ]
+
+TIMI, [2026.12.17 18:53]
+[ Vídeo ]
+
+Marta, [2026.12.17 18:54]
+Olá a todos, sou a Marta. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sílvia Diogo, [2026.12.17 18:56]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 18:56]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.17 18:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/26a972bbf9349fb9054ff8359ff8cec49cdcf334daf127ff3a363d8ef87b2f6b.png)
+[Contexto 2](../../assets/originals/1f4ec5dac0aea18198732b0712a8cf35babb2efd5a37e4fe253c57d66df518d2.png)
+[Contexto 3](../../assets/originals/a0b2a32078e7b836015084ef4a22c083e8f74d481fed7597bd29c2f09ca7c15d.png)
+[Contexto 4](../../assets/originals/c44ab0d2ad0bceeaf10cd05ea8e6d77e1aec21a8812fbbe5f3197212d5261bcd.png)
+[Contexto 5](../../assets/originals/9e8446035e779c31f33d357831b77ba97a252f66c7704dff3e76dce7bb36c16f.png)
+[Contexto 6](../../assets/originals/eb565254b519195250c387c9335ef716c19c83334bc42f6c0f20b153707bd026.png)
+[Contexto 7](../../assets/originals/c75537ec9007afafc169e119bfb66d3a6ab337e141496901f2db5f5b7283432a.png)
+[Contexto 8](../../assets/originals/25b2c85963d7c78e3467a37ac62572e44340ad6d37b818e6f43db218a411dc83.png)
+
