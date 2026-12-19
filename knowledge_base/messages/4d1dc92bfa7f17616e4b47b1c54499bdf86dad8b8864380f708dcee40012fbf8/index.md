@@ -9563,3 +9563,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4e2dd6475b8dd87811454394959521995530097df8f66171b781ec78342e5c66.png)
 [Contexto 8](../../assets/originals/54e8a35251e6687ac56608f9dd23ec70f3b0be8b64d7b4aac629e3e5beb5de57.png)
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/f08881d5157b349c9c73fd51001534a57e4d6a4b8afae68ded3939a105f2a607.png)
+
+```text
+Fortunato, [2026.12.18 13:21]
+[ Foto ]
+
+Fortunato, [2026.12.18 13:21]
+Obrigado James pela recompensa de apoio à equipa!
+
+fonseca, [2026.12.18 13:22]
+0,56
+Graçias
+
+Oleg26, [2026.12.18 13:23]
+[ Foto ]
+
+Oleg26, [2026.12.18 13:23]
+[ Foto ]
+
+Oleg26, [2026.12.18 13:23]
+obrigado James/TIMI
+
+nunes, [2026.12.18 13:24]
+Mulher to bom Teodoro obrigado
+
+TIMI--NO.08, [2026.12.18 13:25]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 13:25]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Juvenal Djú, [2026.12.18 13:26]
+Boa tarde irmãos!
+
+María, [2026.12.18 13:29]
+[ Foto ]
+
+María, [2026.12.18 13:29]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/855faa0c3ae90837668a3faf7a33f9f3554161a688887f5c50f0d3dc05b6ecc3.png)
+[Contexto 2](../../assets/originals/1c6cbdb04eb3a799330d4518e6d769c750706e4049246ec11e5b6e3f6480eaf1.png)
+[Contexto 3](../../assets/originals/39cfdca4ddb8013e331dc1df133da4dfa3710d17c9e96614d7be1135ed633e57.png)
+[Contexto 4](../../assets/originals/7f89e17a8e10c5af6897082c4a56764f19845e8702cc00201ca653fca10e2a7e.png)
+[Contexto 5](../../assets/originals/783ea5388e5c98cc964034ac0c5c3c64b4fdadb2932d87587cdc5386bc250137.png)
+[Contexto 6](../../assets/originals/fc5217ed7088aee4435b3c9a3fba2d39cceed887273144ee4253e0118d6f07a2.png)
+[Contexto 7](../../assets/originals/7342982239656b24d444d8a67dd29a8e471c97a5cfe3f539fa7bcd63fb1a4acf.png)
+[Contexto 8](../../assets/originals/f08881d5157b349c9c73fd51001534a57e4d6a4b8afae68ded3939a105f2a607.png)
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/605e141d7f0945ce84014a0f7fb9752e8561e71f223b76b9916d3dad8c8a8d1d.png)
+
+```text
+marylene, [2026.12.18 13:18]
+[ Foto ]
+
+Pedro Tomas, [2026.12.18 13:18]
+[ Foto ]
+
+Alessandra, [2026.12.18 13:18]
+[ Arquivo : IMG_0164.jpg ]
+
+Thais, [2026.12.18 13:19]
+[ Foto ]
+
+Gouveia, [2026.12.18 13:19]
+0,01😭
+
+Thais, [2026.12.18 13:20]
+obrigado James pela recompensa de apoio a equipe.
+
+Dida, [2026.12.18 13:20]
+0.36
+
+marcela, [2026.12.18 13:20]
+1.36
+
+Fénix Infinity, [2026.12.18 13:21]
+[ Foto ]
+
+Fortunato, [2026.12.18 13:21]
+[ Foto ]
+
+Fortunato, [2026.12.18 13:21]
+Obrigado James pela recompensa de apoio à equipa!
+
+fonseca, [2026.12.18 13:22]
+0,56
+Graçias
+
+Oleg26, [2026.12.18 13:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c2bb77121e190d73b38dcdf0bcc896d1595d8542e6ca4d90c8fa21cbcacae544.png)
+[Contexto 2](../../assets/originals/da331a94f88909fb58c7c9a814d74628e4c45a884966536e43e3e45e4c9649e0.png)
+[Contexto 3](../../assets/originals/07585da78627774aa31e2de905ef424248c4a24fe520af870baaeebc7b965f4c.png)
+[Contexto 4](../../assets/originals/38cf9a6840a753000d55efdf5f9b78592cef9afb905d4e2890c4be24e0bee8e7.png)
+[Contexto 5](../../assets/originals/8fae286d8e19e726c2667b67034defc1f9466573f27b26aed731b4ff5adb31a0.png)
+[Contexto 6](../../assets/originals/fa47da2581781309232e4b6be4cd33a0fb4b3a939ca564c88d1dd20a95a3a8ef.png)
+[Contexto 7](../../assets/originals/db03545708a7be17bad89559283d3d2ee008fae3a6ba73cb45433e872a8d59ca.png)
+[Contexto 8](../../assets/originals/605e141d7f0945ce84014a0f7fb9752e8561e71f223b76b9916d3dad8c8a8d1d.png)
+
