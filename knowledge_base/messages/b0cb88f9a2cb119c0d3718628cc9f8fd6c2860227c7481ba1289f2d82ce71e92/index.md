@@ -8730,3 +8730,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cabd4fcdc118ee6538938d8235b69d23c03f08fae39211dcf74fb5079b43dc13.png)
 [Contexto 8](../../assets/originals/3b6d9d51288a74b24cce38a901aca448a1522ffc677a3dc353cc38e1b27890c2.png)
 
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/c5701b70be5875e11805988f291a71e2a96f9ef6bc861b1d195cec0fe1b0cd3c.png)
+
+```text
+Jacinto, [2026.12.18 15:36]
+[ Foto ]
+
+Jacinto, [2026.12.18 15:37]
+Olá a todos, sou o Jacinto. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+vanessa, [2026.12.18 15:44]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.👏👏👏
+
+Ediney007, [2026.12.18 15:44]
+boa tarde
+
+Custódio, [2026.12.18 15:49]
+[ Foto ]
+
+Selma Paz, [2026.12.18 15:50]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.👏👏👏
+
+Jessica, [2026.12.18 15:53]
+Apoiamos o gestor Alexey para conquistar o prémio de melhor gestor do ano
+
+Azorianguy, [2026.12.18 15:53]
+[ Foto ]
+
+Azorianguy, [2026.12.18 15:53]
+obrigado Theodore para os 10 usdt jackpot
+
+Laura, [2026.12.18 15:55]
+boa tarde
+
+TIMI--NO.08, [2026.12.18 15:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac4bcfd488d9dc69d22985a457da1f706f873afdfb30ac04187007c596f798d9.png)
+[Contexto 2](../../assets/originals/ecfb30945df19e1d96f7e1f108955f8489db24ea6a37d3dcda7c42687b1bc8c6.png)
+[Contexto 3](../../assets/originals/4c8672785a55bc6ae1d2b6bfce41d6a0e7eb25c1c669acc1e81e4b9790f2f9c6.png)
+[Contexto 4](../../assets/originals/d6363552c445d63b4cb4c6e1fd77cf96dd7fd6863dea8ae1f8298799c856d050.png)
+[Contexto 5](../../assets/originals/ea8619a5c940d10f71943b5938c72c13f7750a899f595fdc296b653eacacdf61.png)
+[Contexto 6](../../assets/originals/fff56e099c5cf799589f89c62b74c09c5c787f7ac5d556fdd4c74c4e588ecbc3.png)
+[Contexto 7](../../assets/originals/98cd58a139ef9ceacd2f34bdcb8edab9c234bfc5f8cd585568261b57a3a7c7e6.png)
+[Contexto 8](../../assets/originals/c5701b70be5875e11805988f291a71e2a96f9ef6bc861b1d195cec0fe1b0cd3c.png)
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/4ca2fbcef74b35028fd78b898cb469b0fde85fa629f5af8521072c6ffc9ee43c.png)
+
+```text
+Francisco, [2026.12.18 15:30]
+Força acredito que se te esforçares consegues fazêlo
+
+María, [2026.12.18 15:31]
+Se descobrires dúvidas no registo de pontos deves contactar o gestor atempadamente para verificar e ao mesmo tempo guardar os registos relevantes e também deves conhecer as regras escritas completas
+
+Carlos, [2026.12.18 15:32]
+Hoje finalmente percebi o essencial do sistema de pontos a seguir vou dar mais importância ao desempenho diário e também vou lembrar os colegas da equipa de aprender ativamente e conhecer a tempo os seus pontos e direitos
+
+Edgar, [2026.12.18 15:32]
+sim eu não desisto.
+
+Norberto, [2026.12.18 15:33]
+[ Foto ]
+
+Jacinto, [2026.12.18 15:33]
+[ Foto ]
+
+Jacinto, [2026.12.18 15:35]
+Convidei um amigo a comprar o dispositivo T4 e ele juntou-se ao TIMI sem problemas. Eu tenho a comissão de convite e a recompensa extra de 50%, e o meu amigo tem 5 dias de rendimentos do dispositivo T5.
+
+Jacinto, [2026.12.18 15:36]
+[ Foto ]
+
+Jacinto, [2026.12.18 15:37]
+Olá a todos, sou o Jacinto. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+vanessa, [2026.12.18 15:44]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.👏👏👏
+
+Ediney007, [2026.12.18 15:44]
+boa tarde
+
+Custódio, [2026.12.18 15:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c5701b70be5875e11805988f291a71e2a96f9ef6bc861b1d195cec0fe1b0cd3c.png)
+[Contexto 2](../../assets/originals/b5413633c60a6e3033fcdacff67564c436a817d6305f5e922301606ce23277fe.png)
+[Contexto 3](../../assets/originals/0eb8261c2353614aa9e95151edacdbe68478edf6f69cbe614485320cec60b5e1.png)
+[Contexto 4](../../assets/originals/5b3ef7ae3db0c341989947c4933b6dde53defc3bb69a7d134312063ea2fb5b07.png)
+[Contexto 5](../../assets/originals/d62f8c773e3f67ee402647b9c8b113f197c1e21aeaaefb321260f1af4a71a855.png)
+[Contexto 6](../../assets/originals/6932e3d7e35cf29c4d3729d58eee4b05f9d141745590455123294a25395f3c85.png)
+[Contexto 7](../../assets/originals/44aac17ef105b0c61a170db1feb9f5c7927c12c36409b4c2fae7ec5f76590fde.png)
+[Contexto 8](../../assets/originals/4ca2fbcef74b35028fd78b898cb469b0fde85fa629f5af8521072c6ffc9ee43c.png)
+
