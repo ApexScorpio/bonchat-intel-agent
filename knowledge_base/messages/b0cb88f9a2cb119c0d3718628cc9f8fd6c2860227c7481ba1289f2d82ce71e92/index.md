@@ -8847,3 +8847,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/44aac17ef105b0c61a170db1feb9f5c7927c12c36409b4c2fae7ec5f76590fde.png)
 [Contexto 8](../../assets/originals/4ca2fbcef74b35028fd78b898cb469b0fde85fa629f5af8521072c6ffc9ee43c.png)
 
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/71ac65e0b998e08cf81ff57861f4ee62848270084ee3ad55eb02b2c17da5bce1.png)
+
+```text
+Martim, [2026.12.18 15:08]
+[ Foto ]
+
+Martim, [2026.12.18 15:08]
+Ajudei mais 1 novo membro da equipa a carregar a conta e a preparar-se para comprar o pacote de boas-vindas às 20h00.
+
+María, [2026.12.18 15:11]
+Além disso não participar na formação ou não promover o negócio também pode causar dedução de pontos e contactar outros parceiros sem autorização pode deduzir de 5 a 10 pontos
+
+TIMI, [2026.12.18 15:13]
+[ Vídeo ]
+
+TIMI, [2026.12.18 15:13]
+🚀🚀🚀Um agente de nível 2 partilha contigo: como cada pessoa pode obter um rendimento superior a 3300 USDT.
+
+Carlos, [2026.12.18 15:14]
+Afinal os detalhes do dia a dia também são tão importantes então quando os pontos atingem padrões diferentes como é que a percentagem de rendimento muda
+
+Dolores, [2026.12.18 15:17]
+70 pontos ou mais correspondem a 100% da percentagem de rendimento do equipamento 61 a 69 pontos correspondem a 70% e 51 a 60 pontos correspondem a 50%
+
+María, [2026.12.18 15:20]
+31 a 50 pontos correspondem a 30% e se ficar abaixo de 30 pontos o regulamento indica que o diferencial do equipamento será devolvido e a cooperação será terminada
+
+Edgar, [2026.12.18 15:23]
+eu entrei para a TIMI faz hoje uma semana,tenho 70 pontos e ainda não consegui inscrever ninguém da para perder pontos?
+
+Tomás, [2026.12.18 15:23]
+70 pontos ou mais correspondem a 100% da percentagem de rendimento do equipamento 61 a 69 pontos correspondem a 70% e 51 a 60 pontos correspondem a 50%
+
+Francisco, [2026.12.18 15:25]
+Não
+
+Carlos, [2026.12.18 15:26]
+Então como devemos gerir os nossos pontos no dia a dia para evitar esquecimentos ou problemas
+
+Edgar, [2026.12.18 15:27]
+eu tenho estado nas reuniões todas,e tenho falado com amigos mas pra já não consegui arranjar ninguém,não está ser fácil.mas não desisto nem baixo os braços
+
+Jose Oliveira, [2026.12.18 15:28]
+Boa Tarde
+
+Dolores, [2026.12.18 15:29]
+Recomendase consultar regularmente o registo de pontos participar na formação e nas reuniões a horas e também responder às mensagens de trabalho atempadamente
+
+Francisco, [2026.12.18 15:30]
+Força acredito que se te esforçares consegues fazêlo
+
+María, [2026.12.18 15:31]
+Se descobrires dúvidas no registo de pontos deves contactar o gestor atempadamente para verificar e ao mesmo tempo guardar os registos relevantes e também deves conhecer as regras escritas completas
+
+Carlos, [2026.12.18 15:32]
+Hoje finalmente percebi o essencial do sistema de pontos a seguir vou dar mais importância ao desempenho diário e também vou lembrar os colegas da equipa de aprender ativamente e conhecer a tempo os seus pontos e direitos
+
+Edgar, [2026.12.18 15:32]
+sim eu não desisto.
+
+Norberto, [2026.12.18 15:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ca2fbcef74b35028fd78b898cb469b0fde85fa629f5af8521072c6ffc9ee43c.png)
+[Contexto 2](../../assets/originals/2a8076f3a07696c8a6b8a572d26cdfa59cbff113c7c3fde7746091925b5a580d.png)
+[Contexto 3](../../assets/originals/5d9f29ca300e8898a8a628480d19c886dd86c95469615e8e8ac14ff4817b740c.png)
+[Contexto 4](../../assets/originals/57bf4e2776913a8632ac98533a7ce080a219775a39161b1bf70dbcc5e9c3130b.png)
+[Contexto 5](../../assets/originals/2d63d8bc2e363959985b7f5870bad9a4cfd6182b2a4cd76b077ecb58e160c790.png)
+[Contexto 6](../../assets/originals/46c47c5986c3da3189e3f26a8f353427dd07331ae3fded6ddf77777d6fa62f6b.png)
+[Contexto 7](../../assets/originals/a4f4eb253deb69dc5e380b4b4f5cf4f7330c6195057a6e6a2e8c492ba94155b1.png)
+[Contexto 8](../../assets/originals/71ac65e0b998e08cf81ff57861f4ee62848270084ee3ad55eb02b2c17da5bce1.png)
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/1941fd7fb3e1834132aa237d8847c26589062dc4f8d472686d83b1da45ed2cbe.png)
+
+```text
+Sofia, [2026.12.18 15:03]
+[ Foto ]
+
+Sofia, [2026.12.18 15:03]
+[ Foto ]
+
+Sofia, [2026.12.18 15:03]
+Convidei o meu amigo a comprar o dispositivo T4 e a juntar-se ao TIMI. Eu recebo a comissão de convite e a recompensa extra de 50%, e o meu amigo recebe 5 dias de rendimentos do dispositivo T5.
+
+Sofia, [2026.12.18 15:05]
+[ Foto ]
+
+Sofia, [2026.12.18 15:05]
+Olá a todos, sou a Sofia. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.·
+
+Carlos, [2026.12.18 15:05]
+Além das reuniões e da comunicação que outras regras há a ter em atenção na gestão de equipamentos
+
+Arlete, [2026.12.18 15:05]
+Bom dia
+
+Dolores, [2026.12.18 15:08]
+O equipamento de bicicletas partilhadas se ficar 3 a 5 vezes seguidas sem ativação pode deduzir de 3 a 10 pontos e o estado do equipamento também deve ser verificado regularmente
+
+Martim, [2026.12.18 15:08]
+[ Foto ]
+
+Martim, [2026.12.18 15:08]
+Ajudei mais 1 novo membro da equipa a carregar a conta e a preparar-se para comprar o pacote de boas-vindas às 20h00.
+
+María, [2026.12.18 15:11]
+Além disso não participar na formação ou não promover o negócio também pode causar dedução de pontos e contactar outros parceiros sem autorização pode deduzir de 5 a 10 pontos
+
+TIMI, [2026.12.18 15:13]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/71ac65e0b998e08cf81ff57861f4ee62848270084ee3ad55eb02b2c17da5bce1.png)
+[Contexto 2](../../assets/originals/0a4535aae92fecd3997c481b900291fa63826409c7761044c1c0c15b7b3ce825.png)
+[Contexto 3](../../assets/originals/cdbc2dd9965e7dbceb79ab8280e9a48d0b269a1939f297fd1bc1be14f2a7ba03.png)
+[Contexto 4](../../assets/originals/18481d53a576dce2866cb8f271e646994f811d73f1c6ccbebc7a1634562927d5.png)
+[Contexto 5](../../assets/originals/145ed3262ef59c2bcc4b472ac1c62fb4c6dae2524104473acbf2d368b132b1c4.png)
+[Contexto 6](../../assets/originals/04aad25e24d07b780b11723cac20a4a91903f72a1f9e2a930638ad5a505be9a9.png)
+[Contexto 7](../../assets/originals/59e318988891d606356337d3b8092142b6db54592e10688ac96564bda8e58563.png)
+[Contexto 8](../../assets/originals/1941fd7fb3e1834132aa237d8847c26589062dc4f8d472686d83b1da45ed2cbe.png)
+
