@@ -1373,3 +1373,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6d67bb78e5214ebc3989a002156a59923741bc3e058e635787877ea718264876.png)
 [Contexto 8](../../assets/originals/7d5ffdacbcdde77c39d5a3a7cad8cb53d20d483de9a95a684f4d2938c20643c1.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/d4efe9f8cd0e4c07b9ddaa9141dd320f2cc7ac3ce0fe8e7558f4656b7e0a8d6d.png)
+
+```text
+gkajx, [2026.12.18 21:19]
+[ Foto ]
+
+gkajx, [2026.12.18 21:19]
+A comissão de convite e a comissão extra de 50% já foram recebidas. O meu amigo também tem 5 dias de rendimentos do dispositivo T5 e tornou-se parceiro oficial TIMI.
+
+miguel, [2026.12.18 21:20]
+Olá
+
+Victor De Avila, [2026.12.18 21:20]
+[ Foto ]
+
+Queieoz, [2026.12.18 21:20]
+Desculpem o atraso mas estou aqui lendo o que foi passado na reunião
+
+nicole, [2026.12.18 21:21]
+Boa noite
+
+gkajx, [2026.12.18 21:21]
+[ Foto ]
+
+Jacyra, [2026.12.18 21:21]
+Presente
+
+nunes, [2026.12.18 21:21]
+presente
+
+gkajx, [2026.12.18 21:21]
+Olá a todos, sou a gkajx. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Ivana Zeidan, [2026.12.18 21:22]
+[ Foto ]
+
+TIMI, [2026.12.18 21:22]
+[ Vídeo ]
+
+Ivana Zeidan, [2026.12.18 21:22]
+Meus últimos saques da TIMI!
+Obrigada ao meu gestor, James Vick 
+💚💚💚
+
+Fernanda, [2026.12.18 21:22]
+estou  muito mas não  like para entrar na reuniao de hoje Theodore
+
+Luis Domingos, [2026.12.18 21:22]
+Olá boa noite, presente
+
+Luis Domingos, [2026.12.18 21:24]
+Olá  sr theodore
+
+PLK2, [2026.12.18 21:24]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d5ffdacbcdde77c39d5a3a7cad8cb53d20d483de9a95a684f4d2938c20643c1.png)
+[Contexto 2](../../assets/originals/a321e0722a233dcc3ddd9386236c83cd5a5618898b2d23be34c16fb67aa544ba.png)
+[Contexto 3](../../assets/originals/c5f825baf6b0c199584b3109a76781bb5d6a5a80f9ca96d04309bcfa55234710.png)
+[Contexto 4](../../assets/originals/9fab30e16f4f0410ccdb5d7a568e354ef528326e6a1686db1fc1f60910acd5d6.png)
+[Contexto 5](../../assets/originals/7ecea1f34812a381aef1f600bd04f1cadd39682f4dd3e8955e18a4339355c770.png)
+[Contexto 6](../../assets/originals/5eb6106dd8d3058ff94198bf5a760876f6f5d08b4d9128f144b72607047a386e.png)
+[Contexto 7](../../assets/originals/87a15e7361bf116cd2a1ad08af96324d6853e3000176dcb8d668d9b2263db344.png)
+[Contexto 8](../../assets/originals/d4efe9f8cd0e4c07b9ddaa9141dd320f2cc7ac3ce0fe8e7558f4656b7e0a8d6d.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/87e2654aeedba5d5544685cc1a815c72e477863be9551cb48ea08183aeab92bf.png)
+
+```text
+Graça Guerreiro, [2026.12.18 21:10]
+aqui
+
+Borges, [2026.12.18 21:10]
+Apoio o gestor Alexey para conquistar o prémio de melhor Gestor do Ano.
+
+Elly, [2026.12.18 21:10]
+ola
+
+Marcela, [2026.12.18 21:10]
+arca dos sonhos
+
+Paula, [2026.12.18 21:11]
+olá
+
+Raisley, [2026.12.18 21:12]
+boa noite
+
+Ricardo Zennonline, [2026.12.18 21:12]
+Boa noite
+
+Miguel Diallo, [2026.12.18 21:13]
+Boas
+
+Cláudio, [2026.12.18 21:13]
+Boa noite a todos, vamos todos apoiar o nosso gestor Alexe, para o mesmo conquistar o prémio do melhor gestor do ano.
+Pois o mesmo vem atualizado, e tirando todas as nossas dúvidas.
+
+Patricia, [2026.12.18 21:13]
+boa noite
+
+Aynara, [2026.12.18 21:14]
+Boa noite 
+gente linda
+
+Carolina, [2026.12.18 21:14]
+boa noite
+
+Roberto, [2026.12.18 21:14]
+Boa noite
+
+Joanilda Xavier, [2026.12.18 21:15]
+Boa noite
+
+Vítor, [2026.12.18 21:15]
+Boa noite
+
+Almeida, [2026.12.18 21:16]
+avante
+
+Gama, [2026.12.18 21:16]
+Boa noite a todos, sugiro que o Diretor Jonathan gizesse um comunicado a informar que esta situação do Bom dia, Boa noite, presente etc, etc, já devia parar, estamos todos fartos de ouvir isto todos os dias. A solução devia ser;  todos os que enviassem saudações  deviam ser PENALIZADOS COM DIMINUIÇÃO DE PONTO. Assim iam todos desistir de enviar saudações. Obrigada
+
+TIMI, [2026.12.18 21:17]
+[ Vídeo ]
+
+TIMI, [2026.12.18 21:17]
+[ Vídeo ]
+
+Ivoneide, [2026.12.18 21:19]
+presente
+
+gkajx, [2026.12.18 21:19]
+[ Foto ]
+
+gkajx, [2026.12.18 21:19]
+A comissão de convite e a comissão extra de 50% já foram recebidas. O meu amigo também tem 5 dias de rendimentos do dispositivo T5 e tornou-se parceiro oficial TIMI.
+
+miguel, [2026.12.18 21:20]
+Olá
+
+Victor De Avila, [2026.12.18 21:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a338bd063a7be338bba47206766b6c982e7f8a946ceb13188cbaf3c57de8e7fa.png)
+[Contexto 2](../../assets/originals/ce8138e1cb8f6c1657b29d924c15a58a8d8c091a5cbd2d02ee66791bbd922f21.png)
+[Contexto 3](../../assets/originals/fa53be55040f36df6157b185d2f3db0aa4b4f4aa208a1daf30ba182dae7eb977.png)
+[Contexto 4](../../assets/originals/65ab0f8b986588ca9615d34a0954938206d52250282aacfbfae3cf002b395fde.png)
+[Contexto 5](../../assets/originals/8dae1ea9158c1c32cddb5525385e1633e0aaee1ab03acd33e16506048313904d.png)
+[Contexto 6](../../assets/originals/bfed233cf0df25f4fea38a24a2401d2968f26e7eb65db3181ab2596f44a4fe98.png)
+[Contexto 7](../../assets/originals/e15c3f1f9ec2a1b8225f2fff0c44d6bda42e649a6c0685d9d8e43d95b56db540.png)
+[Contexto 8](../../assets/originals/87e2654aeedba5d5544685cc1a815c72e477863be9551cb48ea08183aeab92bf.png)
+
