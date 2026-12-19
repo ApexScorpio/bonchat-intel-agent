@@ -12918,3 +12918,138 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/071fc69a6f31bf5fbd05e689140dbb57648929e0ebae86fb74c0bc21e466069c.png)
 [Contexto 8](../../assets/originals/ee4dfe50fcd01ffba04166a442ed5465b187d88386939e8410b9a62b0f55348a.png)
 
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/3f6dc1fe71f0c526aee67fb01a27b93886b506a134e03acb60d6f0835726f720.png)
+
+```text
+TIMI, [2026.12.18 11:09]
+Os benefícios e rendimentos da TIMI estão sempre lá. As oportunidades estão sempre abertas a quem tem capacidade de ação. Basta estares disposto a dar o primeiro passo, a participar ativamente e a agarrar as oportunidades, e tens hipótese de colher os teus próprios resultados
+
+TIMI, [2026.12.18 11:10]
+[ Foto ]
+
+TIMI, [2026.12.18 11:19]
+🚀🚀🚀 Atenção, parceiros: faltam 40 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+José, [2026.12.18 11:24]
+Olá a todos! 👋😊
+Sou o José 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de entrada do novo membro: 2700 USDT (T5)
+💵 Comissão de convite recebida desta vez: 405 USD
+💵 Bónus de recrutamento de 50%: 202.5 USDT
+Ganho total de hoje: 405+202.5=607.5 USDT
+Um agradecimento especial ao meu gerente Alexey e à TIMI pelo apoio e orientação 🙏❤️
+
+José, [2026.12.18 11:24]
+[ Foto ]
+
+Yolanda, [2026.12.18 11:24]
+[ Foto ]
+
+Yolanda, [2026.12.18 11:24]
+quero agradecer ao meu gestor Theodore e a minha agente Liliana Leal por toda a ajuda atingi o nível de agente júnior ganhei a minha recompensa e entrei para o grupo de elite com o meu número para disputar o sorteio em grande tudo isso com muito trabalho e muita dedicação...eu sei que ainda não terminou e o início mas pretendo muito atingir o meu objetivo.
+
+María, [2026.12.18 11:25]
+Vou emprestar dinheiro ao L1 para comprar este novo pacote de boasvindas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee4dfe50fcd01ffba04166a442ed5465b187d88386939e8410b9a62b0f55348a.png)
+[Contexto 2](../../assets/originals/397847997d0d3dc280579c665b72fcaa68de01a4b304f69520e267db6e8901ba.png)
+[Contexto 3](../../assets/originals/c38d85830de98248e82e66ca72c3deb449b3f7f27478edc3b80fb02791b490b2.png)
+[Contexto 4](../../assets/originals/bd26a2fc47420e58e05d46b1c460f832ac30a7547a512de544dcc3f111a50cf3.png)
+[Contexto 5](../../assets/originals/4d169eeed16469d285bf76aa33f16e3966f6083f70ae5dd23e15fc2eb0d80296.png)
+[Contexto 6](../../assets/originals/4c6d7dbe921a87fb918ba2e839e2e7e2efb77d8f42038bd4fa6410cae1bb2f8a.png)
+[Contexto 7](../../assets/originals/5c69a51780e026a1871c87de54f891826c4b9411a799ff021ecac09688ab3e40.png)
+[Contexto 8](../../assets/originals/3f6dc1fe71f0c526aee67fb01a27b93886b506a134e03acb60d6f0835726f720.png)
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/cf22b04e590bf0bbc44b619790e8768931d2b54d21edc3bc5c945042729fafbe.png)
+
+```text
+TIMI, [2026.12.18 11:03]
+Ao mesmo tempo, os parceiros que já alcançaram resultados não só fazem bem por si próprios, como também partilham a experiência de sucesso e se tornam exemplo para os outros parceiros da equipa
+
+TIMI, [2026.12.18 11:03]
+[ Vídeo ]
+
+TIMI, [2026.12.18 11:03]
+[ Vídeo ]
+
+TIMI, [2026.12.18 11:04]
+Podem trocar mais ideias e aprender mais:
+Como é que ajudam o L1 a conhecer e a apresentar melhor a TIMI?
+Como é que organizam encontros de partilha presenciais para dar a conhecer a TIMI a mais gente?
+E quando surge um problema no processo de divulgação, como é que comunicam e o resolvem?
+
+TIMI, [2026.12.18 11:04]
+Isto são experiências muito práticas e muito valiosas. Não olhamos só para o que os outros alcançaram. Mais importante ainda é aprender como é que eles fizeram, passo a passo. Partilha os métodos que funcionam, para os membros novos darem menos voltas, e para toda a equipa de elite progredir junta
+
+TIMI, [2026.12.18 11:05]
+Claro. Para os parceiros que ainda não atingiram o objetivo, o que temos de fazer é ver bem como está a nossa execução
+
+TIMI, [2026.12.18 11:06]
+A oportunidade é igual para todos. Todos podem ganhar mais na empresa TIMI.
+
+TIMI, [2026.12.18 11:07]
+Além disso, também quero lembrar-vos: como parceiros da TIMI, o nosso rendimento não deve ficar só pela ativação diária das bicicletas
+
+TIMI, [2026.12.18 11:08]
+[ Vídeo ]
+
+TIMI, [2026.12.18 11:08]
+[ Vídeo ]
+
+TIMI, [2026.12.18 11:08]
+Além do rendimento das bicicletas, também podemos expandir mais o nosso espaço de desenvolvimento através da expansão de mercado, da TIMI Mall e de outras oportunidades de recompensas extra que a TIMI oferece
+
+TIMI, [2026.12.18 11:08]
+[ Vídeo ]
+
+TIMI, [2026.12.18 11:09]
+As 3 direções básicas que o diretor-geral Jonathan mencionou na reunião para atingir um rendimento mensal de 2500 euros:
+
+TIMI, [2026.12.18 11:09]
+[ Vídeo ]
+
+TIMI, [2026.12.18 11:09]
+Os benefícios e rendimentos da TIMI estão sempre lá. As oportunidades estão sempre abertas a quem tem capacidade de ação. Basta estares disposto a dar o primeiro passo, a participar ativamente e a agarrar as oportunidades, e tens hipótese de colher os teus próprios resultados
+
+TIMI, [2026.12.18 11:10]
+[ Foto ]
+
+TIMI, [2026.12.18 11:19]
+🚀🚀🚀 Atenção, parceiros: faltam 40 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/55e2d8e5968fe50cd981bbd4e71012eff50b2527ffa0399d0139a536b3f55a04.png)
+[Contexto 2](../../assets/originals/6f2556429374668bf2bf50ee13bb6116b4ca11f54b078fe5ec0b213221b381a9.png)
+[Contexto 3](../../assets/originals/8710cf6806a29f4387bc731479431c62436f69d0ff979351bd685f84f18a68f6.png)
+[Contexto 4](../../assets/originals/2dd70a50a61543145c1cdd582d47ccd1bc604283e14d7c13c70324f6e171217a.png)
+[Contexto 5](../../assets/originals/22d418fee15726c8b039840b7a2c3bf322e5ae3272cc01c0ce76847d9a422640.png)
+[Contexto 6](../../assets/originals/1140eb86f46ea3f085be0e87687db6b61f39929dd505ee61774195ef4f12d99f.png)
+[Contexto 7](../../assets/originals/ca3a7b03f881a3359cb342bd57355e75a7b16896053d1c044ea4ee7233bab168.png)
+[Contexto 8](../../assets/originals/cf22b04e590bf0bbc44b619790e8768931d2b54d21edc3bc5c945042729fafbe.png)
+
