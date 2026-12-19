@@ -631,3 +631,117 @@ A comissão de convite e a comissão extra de 50% já estão na minha conta TIMI
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/b755088b3c01853f5595ea94c03fc1696233ebc42d87ccc5bfc88e16eafbf5c4.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/145367908dd59b26acd9de0be1b7df5a9ac5a87c3ac1578c072fcc4e7db8ca01.png)
+
+```text
+Leonor, [2026.12.18 21:56]
+[ Foto ]
+
+Jessica, [2026.12.18 21:58]
+eu apoio meu gestor Alexey. a vitória é sua Alexey.
+
+Yolanda, [2026.12.18 21:58]
+eu apoio o meu gestor Theodore 
+a vitória e sua Theodore 
+a sua equipa te apoia
+
+Hugo Valério Assistente, [2026.12.18 21:59]
+[ Foto ]
+
+Victor De Avila, [2026.12.18 21:59]
+[ Foto ]
+
+Gloria, [2026.12.18 21:59]
+presente
+
+Gloria, [2026.12.18 22:00]
+Alexey, gestor do ano o prêmio é seu!
+
+Stéphanie, [2026.12.18 22:03]
+Olá a todos! Sou a Stephanie.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+gkajx, [2026.12.18 22:04]
+[ Vídeo ]
+
+gkajx, [2026.12.18 22:04]
+🚀🚀🚀O parceiro Nuno, da região do Porto, organizou com sucesso um jantar com mais de 15 participantes.
+
+Esperamos que todos possam também agir proativamente, começar por partilhar com os amigos que vos rodeiam e acumular experiência em cada intercâmbio, criando novas oportunidades de desenvolvimento! 👏
+
+Vanessa, [2026.12.18 22:05]
+eu apoio meu gestor Alexey. a vitória é sua Alexey.
+
+shoukatali, [2026.12.18 22:07]
+sim
+
+emli, [2026.12.18 22:09]
+[ Foto ]
+
+emli, [2026.12.18 22:10]
+A comissão de convite e a comissão extra de 50% já estão na minha conta TIMI. O meu amigo também tem 5 dias de rendimentos do dispositivo T5 e tornou-se parceiro oficial TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b755088b3c01853f5595ea94c03fc1696233ebc42d87ccc5bfc88e16eafbf5c4.png)
+[Contexto 2](../../assets/originals/4bda12c017f51e2e89a1461e0696256424264c940ac89549e39c22b1cfb9177b.png)
+[Contexto 3](../../assets/originals/6ac487d1018731cd314cee08b45980d75c981a730dd074717ae373358ed7bcff.png)
+[Contexto 4](../../assets/originals/de009e95085675561d7aa5d5342d3a6d5c61e8ffc22e6b151af57d18283e9fec.png)
+[Contexto 5](../../assets/originals/42f4e4f4213645c3cfdc9f5f3bc66f83fe620b23a5a51f2beb752c8d680e553a.png)
+[Contexto 6](../../assets/originals/12dc1c01ec69fddb5e333fc3cb6d7f04271af093025f6c67854cb8fe35d8a4e8.png)
+[Contexto 7](../../assets/originals/96dcbb550ed17e28f6cc245c21c14643f4f85a0e8318d1484befc169bf317ddd.png)
+[Contexto 8](../../assets/originals/145367908dd59b26acd9de0be1b7df5a9ac5a87c3ac1578c072fcc4e7db8ca01.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/b50e0e292c503a22d202331aff00c3f99f4cf67379b43f4dd25147476e27bd96.png)
+
+```text
+marilene, [2026.12.18 21:54]
+Alexey, gestor do ano o prêmio é seu!
+
+susana, [2026.12.18 21:55]
+[ Foto ]
+
+susana, [2026.12.18 21:55]
+eu tive o 0,68
+
+PROSPERA, [2026.12.18 21:55]
+[ Foto ]
+
+Leonor, [2026.12.18 21:56]
+[ Foto ]
+
+Jessica, [2026.12.18 21:58]
+eu apoio meu gestor Alexey. a vitória é sua Alexey.
+
+Yolanda, [2026.12.18 21:58]
+eu apoio o meu gestor Theodore 
+a vitória e sua Theodore 
+a sua equipa te apoia
+
+Hugo Valério Assistente, [2026.12.18 21:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/145367908dd59b26acd9de0be1b7df5a9ac5a87c3ac1578c072fcc4e7db8ca01.png)
+[Contexto 2](../../assets/originals/424efff6aaa902a69a3734327c3461752f7528b1cffb277457c84436a4cc424f.png)
+[Contexto 3](../../assets/originals/13c651e7bc71450f65a8f71c900ac1c93c0ecef807be1e89d4f81b29a5222527.png)
+[Contexto 4](../../assets/originals/d1c71c21eced895384c6d418e2f2f6336ed4f2ddce45abf25da2a89890ebd27f.png)
+[Contexto 5](../../assets/originals/483a26c1e7fcf147b5a61fc888a2519a21d14befb833f28fe40791f44de4f252.png)
+[Contexto 6](../../assets/originals/11a24b919ef0d8c8de59cc46f2d4ab7924d0038a9c7a8578f6254baae612a27a.png)
+[Contexto 7](../../assets/originals/0d3cb4c1ba49d0f8b87b537a060e3551f6905d2fe536c18ff38e430567f53d04.png)
+[Contexto 8](../../assets/originals/b50e0e292c503a22d202331aff00c3f99f4cf67379b43f4dd25147476e27bd96.png)
+
