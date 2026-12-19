@@ -13555,3 +13555,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5556aa658c58850797f74b4e081a0e2fe42f9d833c8779b7631eb917a3664d17.png)
 [Contexto 8](../../assets/originals/a7c25cd935567550d455feb020ee089e30bbd4518787ce68a9e8c650c9db4a71.png)
 
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/6e977d141c67fada416fe4d029f563f5fcc33db802d3b290ff6fbad463999f8b.png)
+
+```text
+Bruno, [2026.12.18 10:19]
+[ Foto ]
+
+Francisco, [2026.12.18 10:19]
+Cada levantamento só podes receber depois de esperar mais de 72 horas
+
+Francisco, [2026.12.18 10:20]
+[ Vídeo ]
+
+Bruno, [2026.12.18 10:20]
+Olá a todos, sou o Bruno. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Eduardo, [2026.12.18 10:20]
+[ Foto ]
+
+Francisco, [2026.12.18 10:20]
+[ Vídeo ]
+
+Gilberta, [2026.12.18 10:21]
+🙏
+
+Nuno Ferreira TIMI, [2026.12.18 10:22]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.18 10:22]
+Mais uma cobrança com sucesso
+
+Fénix Infinity, [2026.12.18 10:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7c25cd935567550d455feb020ee089e30bbd4518787ce68a9e8c650c9db4a71.png)
+[Contexto 2](../../assets/originals/fadb5a47c0410967a8f809636347a60fe9ed0da2687eee9e8a2827cd3232646d.png)
+[Contexto 3](../../assets/originals/f9bd9606d5464d6ee2ccad5f9685a0b53cdb66830c3f89fe19672f64515e71dd.png)
+[Contexto 4](../../assets/originals/eabf46d84e463884fc45ea602887861e92600b803831dffaf06cac4df61e35f9.png)
+[Contexto 5](../../assets/originals/db68371ac8fd8882ae26c1ced477cbde688684ff6274fcaf12b42343f702a50f.png)
+[Contexto 6](../../assets/originals/b43b903abb288fd142b366fa88a3b059fe9537c38fcce039abedd32691a73b8e.png)
+[Contexto 7](../../assets/originals/5e966d30f215260c8e7b2e1bc2353bc4015859ea58f0eb607502f2eb304735ae.png)
+[Contexto 8](../../assets/originals/6e977d141c67fada416fe4d029f563f5fcc33db802d3b290ff6fbad463999f8b.png)
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/79f743c167bc5b84ad1411f3935e742bca4afa0321679d121841b278c8345c34.png)
+
+```text
+Carlos, [2026.12.18 10:17]
+Quando é que o levantamento de terçafeira vai ser recebido
+
+Bruno, [2026.12.18 10:17]
+[ Foto ]
+
+María, [2026.12.18 10:18]
+Não te preocupes com o levantamento de terçafeira vais receber o pagamento pontualmente dentro de alguns dias depois das 22 horas
+
+Bruno, [2026.12.18 10:18]
+Convidei o meu amigo a comprar o dispositivo T5 e a juntar-se ao TIMI. Assim, não só eu recebo a recompensa da comissão de convite, como o meu amigo também recebe 7 dias de rendimentos do dispositivo T6.
+
+María, [2026.12.18 10:18]
+[ Foto ]
+
+Bruno, [2026.12.18 10:19]
+[ Foto ]
+
+Francisco, [2026.12.18 10:19]
+Cada levantamento só podes receber depois de esperar mais de 72 horas
+
+Francisco, [2026.12.18 10:20]
+[ Vídeo ]
+
+Bruno, [2026.12.18 10:20]
+Olá a todos, sou o Bruno. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6e977d141c67fada416fe4d029f563f5fcc33db802d3b290ff6fbad463999f8b.png)
+[Contexto 2](../../assets/originals/2864b9a9a04fc11443869ac18871061dbc6c2f092a654b9c320247d899a0b6bd.png)
+[Contexto 3](../../assets/originals/8b176c7722b60d22f4b19914cf219d2fc9022936290e56d68b250e8eb96c5477.png)
+[Contexto 4](../../assets/originals/f325c870966be3449a133609d2ef47671014484cc40df00c0ffa27384a65687f.png)
+[Contexto 5](../../assets/originals/3b635c0e991d9cc318ea33aa18c1816e6af0b09d966802a13a63cf465df9067d.png)
+[Contexto 6](../../assets/originals/4bc15c431f403e0d60cea63240f479707e6e631c9704c94500717c0225106cc9.png)
+[Contexto 7](../../assets/originals/e71a76d70b638a02d7f8353ad1a4a29c54b61ccf65bf5f4a5b7e37d4ae560f09.png)
+[Contexto 8](../../assets/originals/79f743c167bc5b84ad1411f3935e742bca4afa0321679d121841b278c8345c34.png)
+
