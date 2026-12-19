@@ -11186,3 +11186,147 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e4b9ccc83c91cf7fe8a4e99b7002395e8d00b72513ac63f90d3c7c232865d041.png)
 [Contexto 8](../../assets/originals/5fa4f12fcd31ca471b533c1bf22503fd4a384efe0f09aa170aa5dd77d1db2436.png)
 
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/d110643dfc1f8062fe7db58eb6073695d46cfcf0902452a03a769cc9b7a1a87f.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.17 11:08]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.17 11:08]
+Ontem convidei 1 amigo para entrar na TIMI, e pude arrecadar essa quantia:
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.17 11:08]
+[ Foto ]
+
+Cátia, [2026.12.17 11:10]
+bom dia 🌹
+
+Sílvia Diogo, [2026.12.17 11:10]
+Caros parceiros TIMI, bom dia a todos!
+
+Sílvia Diogo, [2026.12.17 11:10]
+[ Arquivo : 16122026_20261216_203745 TIMI 008.pdf ]
+
+Sílvia Diogo, [2026.12.17 11:10]
+Acredito que já todos conhecem o conteúdo da reunião do diretor-geral de ontem à noite, ou seja, o plano de seleção dos prémios de fim de ano de 2026.
+
+Sílvia Diogo, [2026.12.17 11:10]
+Recompensas de fim de ano
+🏆 Os cinco grandes prémios anuais:
+Prémio de Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio de Melhor Proatividade do Ano: 20.000 USDT (3 pessoas)
+Prémio de Melhor Equipa do Ano: 8.000 USDT (5 pessoas)
+Prémio de Melhor Agente do Ano: 2.000 USDT (30 pessoas)
+Prémio de Melhor Líder do Ano no MALL: 1.000 USDT (30 pessoas)
+
+Sílvia Diogo, [2026.12.17 11:10]
+Esta seleção de fim de ano não dá apenas atenção aos resultados individuais dos parceiros, mas valoriza ainda mais a contribuição real de todos na expansão do mercado, na formação e na gestão das equipas. Quer sejas agente quer sejas um parceiro comum, todos têm oportunidade de mostrar a sua capacidade.
+
+Sílvia Diogo, [2026.12.17 11:10]
+Faltam cerca de duas semanas para o fim de 2026; espero que todos planeiem bem o tempo que falta, façam bem o seu próprio trabalho e, ao mesmo tempo, ajudem os membros da equipa a crescer juntos.
+
+Sílvia Diogo, [2026.12.17 11:10]
+Além disso, para atingir a meta faseada de 2% de quota de mercado até ao final de dezembro, está atualmente em curso uma atividade por tempo limitado.
+
+Sílvia Diogo, [2026.12.17 11:10]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.17 11:10]
+Por exemplo, se hoje recrutares um T4, a recompensa de recrutamento original é de 195 USDT; com o extra de 50% que te é acrescentado, recebes um total de 292,5 USDT, ou seja, mais 97,5 USDT.
+
+Sílvia Diogo, [2026.12.17 11:10]
+Além disso, os novos membros que aderirem ao nível T4 também podem usufruir de 5 dias de experiência com o equipamento T5. Convém saber que o T4, em 5 dias úteis, só consegue render 5×30 = 150 USDT, mas com a experiência de 5 dias do T5 conseguem render 63×5 = 315 USDT. Façam estas contas aos novos membros, assim será muito mais fácil para vocês explicarem-lhes.
+
+Sílvia Diogo, [2026.12.17 11:10]
+O período da atividade é de 14 a 20 de dezembro, e o tempo de espera não é muito. Espero que cada parceiro possa, através desta atividade de benefícios, aumentar o seu rendimento extra e alargar a base da sua equipa.
+
+Sílvia Diogo, [2026.12.17 11:10]
+Se não souberes como começar, sugiro-te que organizes um jantar e convides os teus amigos para falarem juntos sobre a TIMI. Se tiverem interesse, trazê-los à TIMI para ganharem dinheiro juntos. Também podes dar esta oportunidade de ganhar dinheiro da TIMI aos teus amigos como presente de Natal, para que não tenham de se preocupar com a vida depois do Ano Novo.
+
+Sílvia Diogo, [2026.12.17 11:10]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.17 11:10]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5fa4f12fcd31ca471b533c1bf22503fd4a384efe0f09aa170aa5dd77d1db2436.png)
+[Contexto 2](../../assets/originals/b13308764ee801b60aec3199548f17825d88014d9f9edf9e86845d35065af509.png)
+[Contexto 3](../../assets/originals/9b80ab4931be3599ffd22997f356723f148b98c57019033f08cc3ea00bc0d6cb.png)
+[Contexto 4](../../assets/originals/706de18c653d7e5e7e8a187fcb978d5cf41f9c54e6096b1f4f9a54de14ef8c3d.png)
+[Contexto 5](../../assets/originals/d6d12646a3b72fbeeaf9937e3f21ae25c3f12e076f6397890a5fa98951cbb364.png)
+[Contexto 6](../../assets/originals/fd2cb5973520d53cae99aeb81b30ca6b3dbde0fd13c5a36d1fa7c3c273f635c6.png)
+[Contexto 7](../../assets/originals/0c9a1a6b98d155bf273a54254747e59b423bc60b06c4f883ccf69334984b92da.png)
+[Contexto 8](../../assets/originals/d110643dfc1f8062fe7db58eb6073695d46cfcf0902452a03a769cc9b7a1a87f.png)
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/a78a2e92590159be32e8b1ec694f4ab301428117c4211c768a5dd3a6b516ba23.png)
+
+```text
+TIMI, [2026.12.17 10:58]
+[ Arquivo : 16122026_20261216_203745 TIMI 008.pdf ]
+
+TIMI, [2026.12.17 10:58]
+📅16/12/2026
+
+🎉O conteúdo da reunião do diretor-geral Jonathan já foi organizado. Esperamos que todos os parceiros façam o download e guardem atempadamente, e partilhem ativamente com os membros da equipa. Familiarizem-se com o conteúdo da reunião, dominem as regras e as formas de recompensa, para se ajudarem a ganhar mais recompensas! Pedimos a todos que aproveitem o tempo para estudar e passar à ação.
+
+bruno silva, [2026.12.17 10:58]
+Obrigado
+
+Felisberto, [2026.12.17 11:05]
+bom dia hoje não há código
+
+Braz, [2026.12.17 11:05]
+obrigada
+
+roxana montes, [2026.12.17 11:06]
+Bom dia hoje não à código porque?
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.17 11:06]
+Olá a todos! Fala o Ayrton, membro recente do Team Theodore, e gostaria de compartilhar convosco os meus ganhos de desse que entrei na TIMI. 
+Anexo a baixo a imagem.
+
+rosa, [2026.12.17 11:07]
+bom dia
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.17 11:07]
+[ Foto ]
+
+Fernando, [2026.12.17 11:07]
+Bom dia, Família Timi.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.17 11:08]
+Ontem convidei 1 amigo para entrar na TIMI, e pude arrecadar essa quantia:
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.17 11:08]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.17 11:08]
+Olá a todos! Fala o Ayrton, membro recente do Team Theodore, e gostaria de compartilhar convosco os meus ganhos de desse que entrei na TIMI. 
+Anexo a baixo a imagem.
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.17 11:08]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.17 11:08]
+Ontem convidei 1 amigo para entrar na TIMI, e pude arrecadar essa quantia:
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.17 11:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f9c8eafdad6cd635844441dcebf3b36871496a409273dca979e87c5b22c4610.png)
+[Contexto 2](../../assets/originals/67fe0aacc208841262cbeb50d0e36ea5e3d87afd60146b5267f183f69e8be4f4.png)
+[Contexto 3](../../assets/originals/fc7b8863c893d7496d6345522ebe9ba48b513eeca9f5d14bcb11e91a78e59ea4.png)
+[Contexto 4](../../assets/originals/5c4e962d9f1e1adf56058ad3f37a3b509a494342ce11f1cab0bb3977fb86bb5a.png)
+[Contexto 5](../../assets/originals/aae3b4b3f14d8043d90a9ca0f831d4870cb07524292444548085a03e07447f70.png)
+[Contexto 6](../../assets/originals/f07dad2cf4c2932c7f24e896e957c33c0f1c8ffb74fa9a21426d730f6769253d.png)
+[Contexto 7](../../assets/originals/e117dcffc0f23d391b727466e638e7175a946cdf102093688f6a080b6cfe1b76.png)
+[Contexto 8](../../assets/originals/a78a2e92590159be32e8b1ec694f4ab301428117c4211c768a5dd3a6b516ba23.png)
+
