@@ -9884,3 +9884,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b7f632f178b3fecc18423b246868118adf840e68728e3580c4c7b4be3be4104e.png)
 [Contexto 8](../../assets/originals/ac270b2ffb6cab340632606a2968201d1eeea1695a6adc694642156a8c33709d.png)
 
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/3a5bb2799c4f278cc3f764028c87ee7b45bb75c57bfff2e37747977377dce97b.png)
+
+```text
+Manuel 👑, [2026.12.18 13:16]
+0,47
+
+Nàdiia Pinto 🦋, [2026.12.18 13:16]
+[ Foto ]
+
+Nàdiia Pinto 🦋, [2026.12.18 13:16]
+Obrigada Timi
+
+Rosi Soares, [2026.12.18 13:16]
+0.80 obrigado
+
+Cátia, [2026.12.18 13:16]
+[ Foto ]
+
+Ana pimpão, [2026.12.18 13:16]
+0.92
+
+oliveira, [2026.12.18 13:16]
+Boa tarde
+
+Douglas, [2026.12.18 13:16]
+0.98
+
+nunes, [2026.12.18 13:16]
+[ Foto ]
+
+Alex Novais, [2026.12.18 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac270b2ffb6cab340632606a2968201d1eeea1695a6adc694642156a8c33709d.png)
+[Contexto 2](../../assets/originals/5ebf50cfa8513ce370dbd9b8a7952e0630c917fe49b840a8b03dcd6dd03dfa96.png)
+[Contexto 3](../../assets/originals/0296eacd7d1319e30c73d3627c5ebf58aba0c18a92bfa10560a454f37ef423a0.png)
+[Contexto 4](../../assets/originals/0a19e9b7726d89541e9a62ddd94a33ca7081b8c93d2930156566195f52eb7f09.png)
+[Contexto 5](../../assets/originals/f6943365af625dcc222b10117aab998bbf508414d7024985452cfc710ced79d7.png)
+[Contexto 6](../../assets/originals/37c18ac8ab919f6804087908bbdd2ee8dc3883d01f24680c223945602f3a0e76.png)
+[Contexto 7](../../assets/originals/9304b23e3ee0fa62a302328b0c6c39cb57f7460b45157826fe17e3be4ad4175c.png)
+[Contexto 8](../../assets/originals/3a5bb2799c4f278cc3f764028c87ee7b45bb75c57bfff2e37747977377dce97b.png)
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/df6024401d2effa6d7b5648d348de3344017c78dcd0399fc15a2b0cfcb698736.png)
+
+```text
+Esteves, [2026.12.18 13:15]
+[ Foto ]
+
+OLIM, [2026.12.18 13:15]
+0.34
+
+Alex Novais, [2026.12.18 13:15]
+[ Foto ]
+
+Karla, [2026.12.18 13:15]
+1.31, obrigada
+
+Silvia, [2026.12.18 13:15]
+1,45
+
+juh, [2026.12.18 13:15]
+0,65
+
+Luziene Araújo, [2026.12.18 13:15]
+0.59 obrigado
+
+Gia ❤️🎶💚🎶❤️, [2026.12.18 13:15]
+347667
+
+costa, [2026.12.18 13:15]
+1,39💪
+
+Carlos Fernandes, [2026.12.18 13:15]
+eu
+
+Ana pimpão, [2026.12.18 13:16]
+1.36
+
+lorena, [2026.12.18 13:16]
+obrigada
+
+Frank, [2026.12.18 13:16]
+[ Foto ]
+
+Manuel 👑, [2026.12.18 13:16]
+0,47
+
+Nàdiia Pinto 🦋, [2026.12.18 13:16]
+[ Foto ]
+
+Nàdiia Pinto 🦋, [2026.12.18 13:16]
+Obrigada Timi
+
+Rosi Soares, [2026.12.18 13:16]
+0.80 obrigado
+
+Cátia, [2026.12.18 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a5bb2799c4f278cc3f764028c87ee7b45bb75c57bfff2e37747977377dce97b.png)
+[Contexto 2](../../assets/originals/1939f179fa775e89c70133148393dae61530261d3811efd9db8a42a4f32a690e.png)
+[Contexto 3](../../assets/originals/008a5025d856bc351a33eb9df425d85f8529fda165cb1d769e1541676b974c7b.png)
+[Contexto 4](../../assets/originals/a6a0d7bf7e5ad5a3fcd5f84368edc48396db625d759a2d0d8b1205672504c4d6.png)
+[Contexto 5](../../assets/originals/50387887c85a13b7198babe00719d26e11553e36778b6844c0526a47b7673f43.png)
+[Contexto 6](../../assets/originals/a2926bf6fa7c1f4d08a71a3b05d43b43db7f1f7dd64714c4c3b83d66d7773587.png)
+[Contexto 7](../../assets/originals/a50d87a51e79856f8a7835b1ea1b17b8e04b18618fd7e948bd5890e9034757f9.png)
+[Contexto 8](../../assets/originals/df6024401d2effa6d7b5648d348de3344017c78dcd0399fc15a2b0cfcb698736.png)
+
