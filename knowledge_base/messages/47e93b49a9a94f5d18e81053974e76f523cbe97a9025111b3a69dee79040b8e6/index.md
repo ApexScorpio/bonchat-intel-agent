@@ -3457,3 +3457,148 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/65bb529c3ca707e47ad52ed854d4aaf38ff54570bea8b429ae452b2c9b778c42.png)
 [Contexto 8](../../assets/originals/cd078f201d046f1eaf5da883b5bcb3fd076d37c964644e241da51cf91b02656e.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/96fa8719c6c9d3a875961ba04c01eb02a04c978c7d1bdcac1c53dcbe2467ce97.png)
+
+```text
+ana martins, [2026.12.18 19:15]
+Então, para cada parceiro que quer ter um desenvolvimento a longo prazo na TIMI, o que é que deve fazer a seguir?
+
+ana martins, [2026.12.18 19:15]
+[ Vídeo ]
+
+ana martins, [2026.12.18 19:15]
+[ Vídeo ]
+
+ana martins, [2026.12.18 19:15]
+1. passo: montar uma equipa de 5 pessoas e tentar subir a agente nível 1. Receber mais rendimento.
+
+ana martins, [2026.12.18 19:15]
+2. passo: subir para o equipamento T6
+
+Consoante a tua situação real e o teu plano de negócio, informa-te sobre os direitos, custos e regras de retorno correspondentes aos diferentes níveis de equipamento, e planeia de forma racional o upgrade do equipamento
+
+ana martins, [2026.12.18 19:15]
+3.º passo: informa-te ativamente sobre o modelo de negócio da TIMI MALL, as condições de participação e as regras concretas de rendimento, e alarga ainda mais os teus canais de participação em rendimento extra.
+
+Através da combinação destes três aspetos  construção de equipa, planeamento de equipamento e expansão de outros negócios , constrói um plano mais completo para o teu desenvolvimento a longo prazo.
+
+ana martins, [2026.12.18 19:15]
+Vocês têm de agarrar as oportunidades de apoio ao mercado da empresa, mas também planear de forma racional o vosso investimento, construir a equipa com os pés no chão e expandir o mercado real
+
+ana martins, [2026.12.18 19:15]
+A oportunidade não pertence só a quem entrou primeiro. Também pertence a quem está disposto a aprender, a agir e a trabalhar a longo prazo
+
+ana martins, [2026.12.18 19:15]
+Cada parceiro deve informar-se bem sobre as políticas da atividade e, consoante a sua própria situação, definir um plano de desenvolvimento claro
+
+ana martins, [2026.12.18 19:15]
+Vamos fazer bem a construção da equipa, expandir o mercado e aumentar a influência da marca TIMI, todos juntos
+
+ana martins, [2026.12.18 19:15]
+[ Foto ]
+
+silva, [2026.12.18 19:15]
+Boa noite
+
+Belmira, [2026.12.18 19:26]
+[ Foto ]
+
+Odália, [2026.12.18 19:26]
+Olá
+
+Belmira, [2026.12.18 19:27]
+[ Foto ]
+
+Belmira, [2026.12.18 19:27]
+Olá a todos, sou a Belmira. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd078f201d046f1eaf5da883b5bcb3fd076d37c964644e241da51cf91b02656e.png)
+[Contexto 2](../../assets/originals/e07393f0ea6747767b7176a06a066e5995d513bfa9d28f278307ea3c01bb3e6f.png)
+[Contexto 3](../../assets/originals/abf374d506d4850c014af70801d736e218ab572189c0ebb09c67d711e79687aa.png)
+[Contexto 4](../../assets/originals/3f11730015ace169d98d0fb77e799db0ffe214cd4bdeb6c2dc304e0e882b8dc8.png)
+[Contexto 5](../../assets/originals/28593c57435f50bbd57cc4e01066370c72a12b4afe0009b980c984a3044eed92.png)
+[Contexto 6](../../assets/originals/c6b2e7e216b3cce1f7e495c8485e73b3fce36178b613cee2e53b0abaac7625f6.png)
+[Contexto 7](../../assets/originals/72ae645ac3999dc0979c942c44e65c4675ca484ce7a330d20be7869ec1b6db2a.png)
+[Contexto 8](../../assets/originals/96fa8719c6c9d3a875961ba04c01eb02a04c978c7d1bdcac1c53dcbe2467ce97.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/ba2f6e40605a6660f14528fba60abd8e4722020e0bdae233c4ee3dbb7e2563ee.png)
+
+```text
+ana martins, [2026.12.18 19:14]
+Estes investimentos não são simples publicidade. É mesmo construir mercado, expandir mercado e aumentar a influência da marca
+
+ana martins, [2026.12.18 19:14]
+[ Foto ]
+
+ana martins, [2026.12.18 19:14]
+Porque é que a empresa está a investir ativamente na construção do mercado offline?
+
+ana martins, [2026.12.18 19:14]
+Porque sabemos bem que, para um mercado ter desenvolvimento a longo prazo, não basta só a divulgação online.
+
+Precisamos de fazer mais consumidores locais conhecerem a TIMI, perceberem a TIMI e experimentarem a TIMI, para construir aos poucos a confiança do mercado e aumentar a influência da marca.
+
+ana martins, [2026.12.18 19:14]
+Ao mesmo tempo, a empresa também espera que, através da construção do mercado, os parceiros que participam consigam mais oportunidades de desenvolvimento e partilhem, segundo o mecanismo de parceria correspondente, os rendimentos que o desenvolvimento do mercado traz.
+
+ana martins, [2026.12.18 19:14]
+[ Vídeo ]
+
+ana martins, [2026.12.18 19:14]
+Para acelerar o processo de desenvolvimento do mercado português e impulsionar-nos no sentido de atingir a meta de 2% de quota de mercado até ao fim de dezembro, a empresa lançou especialmente uma série de atividades de benefícios de mercado por tempo limitado, tanto para parceiros novos como antigos.
+
+ana martins, [2026.12.18 19:14]
+[ Foto ]
+
+ana martins, [2026.12.18 19:14]
+Para os parceiros que expandem ativamente a equipa e desenvolvem novos parceiros, a empresa oferece 50% extra de recompensa de recrutamento.
+
+Isto quer dizer que, ao mesmo tempo que desenvolvem a equipa, também podem receber uma recompensa extra de apoio.
+
+ana martins, [2026.12.18 19:15]
+Os parceiros que entram novos podem receber qualificação para experimentar um equipamento um nível acima.
+
+Os parceiros que entrarem na TIMI durante esta atividade podem, consoante o nível do equipamento que comprarem, receber qualificação para experimentar um equipamento um nível acima.
+
+ana martins, [2026.12.18 19:15]
+Então, para cada parceiro que quer ter um desenvolvimento a longo prazo na TIMI, o que é que deve fazer a seguir?
+
+ana martins, [2026.12.18 19:15]
+[ Vídeo ]
+
+ana martins, [2026.12.18 19:15]
+[ Vídeo ]
+
+ana martins, [2026.12.18 19:15]
+1. passo: montar uma equipa de 5 pessoas e tentar subir a agente nível 1. Receber mais rendimento.
+
+ana martins, [2026.12.18 19:15]
+2. passo: subir para o equipamento T6
+
+Consoante a tua situação real e o teu plano de negócio, informa-te sobre os direitos, custos e regras de retorno correspondentes aos diferentes níveis de equipamento, e planeia de forma racional o upgrade do equipamento
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96fa8719c6c9d3a875961ba04c01eb02a04c978c7d1bdcac1c53dcbe2467ce97.png)
+[Contexto 2](../../assets/originals/b720210fd36b9008b3f40e3cbf465970e06f40e8c36b45170ee1526bab629d19.png)
+[Contexto 3](../../assets/originals/1c751f08f8fd9464002591487ad3d72dbdd0f32d1129c943d8fbebcd67e299b2.png)
+[Contexto 4](../../assets/originals/7eb3f675a2b00dc6cd9a3ff3c781c7576619d66ed62251123a97c2dd44eff256.png)
+[Contexto 5](../../assets/originals/6e51cac7a3a1dc0da04f17b3dfc902dc421ae19a7070ff5a0ac06ce0f4d8fa34.png)
+[Contexto 6](../../assets/originals/b90813720d89b8e34699906a5ba175cfad82466be795c966e19b4bc9013390d8.png)
+[Contexto 7](../../assets/originals/774595d37f84f00d55cf6c1e3ceed6302e1dadc8361c13d9d2785425b8b045d6.png)
+[Contexto 8](../../assets/originals/ba2f6e40605a6660f14528fba60abd8e4722020e0bdae233c4ee3dbb7e2563ee.png)
+
