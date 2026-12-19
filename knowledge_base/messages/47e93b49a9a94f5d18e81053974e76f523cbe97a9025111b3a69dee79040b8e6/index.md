@@ -614,3 +614,212 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f7e32fecc1c9289b665e5aed55f6be136949119f97b4809a0442918b6b2cc28a.png)
 [Contexto 8](../../assets/originals/a5c477087200c287956a747eb13bb86dd1bac7288a85cb077f9dcf9424e16fb1.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/57b3293dbcc9c78068e3a50638a351e14a123db387f0523952778cc6ed1a4f01.png)
+
+```text
+marinho, [2026.12.18 21:44]
+[ Foto ]
+
+franklin costa, [2026.12.18 21:45]
+Boa noite a todos
+Esgotado 😥
+
+Isabel, [2026.12.18 21:45]
+Boa reunião!
+A reunião de hoje serviu para relembrar que existem formas de ganhar uma boa renda com TIMI. Vimos testemunhos de pessoas a ganhar 2500€ por mês e está ao alcance de muitos nós!
+Uma delas é promover o crescimento da equipa com formações onde todos aprendem.
+
+Outra novidade é o crescimento de mais lojas 4S em construção ( Lisboa, ilha da Madeira, Portimão).
+Vimos também as campanhas de comodoro 50% extra e do investimento na TIMI mall para novos membros.
+
+Cabe a nós aproveitarmos todas oportunidades que a TIMI tem a dar.
+
+Amaral, [2026.12.18 21:45]
+Boa noite
+
+Andreia Lima, [2026.12.18 21:45]
+Boa noite a todos, boa reunião
+
+Sara Santos, [2026.12.18 21:45]
+sim,🫡🫡
+
+cabeça, [2026.12.18 21:45]
+0,09
+
+Rosana Julio, [2026.12.18 21:45]
+0.4
+
+Juninho, [2026.12.18 21:45]
+nunca consegui fazer código da sorte
+
+Paula, [2026.12.18 21:45]
+bom descanso
+
+jociel soares, [2026.12.18 21:45]
+obrigado  Theodore  pela reunião, e parabéns  por ser o melhor gestor.
+
+Bruno, [2026.12.18 21:45]
+não 😘
+
+Suely Domingues, [2026.12.18 21:45]
+Obrigado Theodore resgatei 0,26
+
+Olinda, [2026.12.18 21:45]
+Boa noite a todos
+
+abel, [2026.12.18 21:45]
+Boa noite a todos
+
+Rodrigues, [2026.12.18 21:45]
+0.61 obrigado
+
+Marcia Souza, [2026.12.18 21:45]
+Obrigada
+
+susana, [2026.12.18 21:46]
+obrigada ☺️
+
+Margarida, [2026.12.18 21:46]
+mais uma vez , obrigada Theodore 
+ boa noite
+
+laudylene, [2026.12.18 21:46]
+obrigado e boa noite
+
+Miranda, [2026.12.18 21:46]
+obrigado
+
+Juninho, [2026.12.18 21:46]
+nunca consegui fazer código da sorte
+
+Lopes, [2026.12.18 21:46]
+0.86
+
+Sara Santos, [2026.12.18 21:46]
+obrigado, boa noite eu resgatei 0,61
+
+WLSP, [2026.12.18 21:46]
+O,15
+
+Lopes, [2026.12.18 21:46]
+0.62 obrigado
+
+Sandra sousa, [2026.12.18 21:46]
+obrigado
+
+Gaspar, [2026.12.18 21:46]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.18 21:46]
+obrigado
+
+Laura Melo, [2026.12.18 21:46]
+Obrigada pela reunião
+
+M. Fernanda Fernandes, [2026.12.18 21:46]
+Esgotado🙏🏽
+
+Cleitin, [2026.12.18 21:46]
+obrigado
+
+Miguel, [2026.12.18 21:46]
+obrigado
+
+Samuel, [2026.12.18 21:46]
+obrigado
+
+vera, [2026.12.18 21:46]
+obrigado boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a5c477087200c287956a747eb13bb86dd1bac7288a85cb077f9dcf9424e16fb1.png)
+[Contexto 2](../../assets/originals/be0194b877483d4ba044629dca6841e0ca55aa40259ac0f9d5707cfe9eb376a1.png)
+[Contexto 3](../../assets/originals/9a8e72f4f2db5fa57124595a08d330838d70affe1b140e2d1e85e577478901e3.png)
+[Contexto 4](../../assets/originals/6acf4b1236748aa76eb379744b54f35f8b13ce27c9e1dd080e7e9f03105eb458.png)
+[Contexto 5](../../assets/originals/5f9f3ee164b50fde6d19cac20faf92c9323d68fd295710264c1ebf044c1b5131.png)
+[Contexto 6](../../assets/originals/3204196ba6a23c23922e6867de2dd6d7b1ca4a44bfc06db53769506eec1712d9.png)
+[Contexto 7](../../assets/originals/7d2d91b7034f58044437f237c374d54be7e2dda39fbe1f35eb5a51a3a314a1f7.png)
+[Contexto 8](../../assets/originals/57b3293dbcc9c78068e3a50638a351e14a123db387f0523952778cc6ed1a4f01.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/6692792a92fb391b859fabbb332a582c0b7db173fa5fcd78faebb91055db6c60.png)
+
+```text
+Sara, [2026.12.18 21:44]
+[ Foto ]
+
+nunes, [2026.12.18 21:44]
+Obrigado Teodoro boa noite
+
+Amaral, [2026.12.18 21:44]
+0.26
+
+YARA VARELA, [2026.12.18 21:44]
+0.93 obrigada
+
+joao pedro, [2026.12.18 21:44]
+obrigado boa noite a todos
+
+maria, [2026.12.18 21:44]
+boa noite
+
+Anna Sofia, [2026.12.18 21:44]
+[ Foto ]
+
+Fernando, [2026.12.18 21:44]
+Não devemos ter como objetivo, apenas os próprios ganhos, mas sim o da equipe como um todo.
+Se houver a preocupação de fazer todos crescerem, nós automaticamente cresceremos juntos.
+Incentivarmos os membros a participarem sempre das novidades proporcionadas pela empresa, que farão seus ganhos crescerem enormemente e também aos outros.
+Percebam, fazerem o máximo que puderem neste momento, visando o 1°lugar para o nosso gestor, implicará na possibilidade de ganho extra bastante considerável para nós também.
+Abra
+
+fil4u, [2026.12.18 21:44]
+0.30
+
+Zuleica, [2026.12.18 21:44]
+0,4
+
+marinho, [2026.12.18 21:44]
+[ Foto ]
+
+franklin costa, [2026.12.18 21:45]
+Boa noite a todos
+Esgotado 😥
+
+Isabel, [2026.12.18 21:45]
+Boa reunião!
+A reunião de hoje serviu para relembrar que existem formas de ganhar uma boa renda com TIMI. Vimos testemunhos de pessoas a ganhar 2500€ por mês e está ao alcance de muitos nós!
+Uma delas é promover o crescimento da equipa com formações onde todos aprendem.
+
+Outra novidade é o crescimento de mais lojas 4S em construção ( Lisboa, ilha da Madeira, Portimão).
+Vimos também as campanhas de comodoro 50% extra e do investimento na TIMI mall para novos membros.
+
+Cabe a nós aproveitarmos todas oportunidades que a TIMI tem a dar.
+
+Amaral, [2026.12.18 21:45]
+Boa noite
+
+Andreia Lima, [2026.12.18 21:45]
+Boa noite a todos, boa reunião
+
+Sara Santos, [2026.12.18 21:45]
+sim,🫡🫡
+
+cabeça, [2026.12.18 21:45]
+0,09
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57b3293dbcc9c78068e3a50638a351e14a123db387f0523952778cc6ed1a4f01.png)
+[Contexto 2](../../assets/originals/b16875d71b9f7bee124bd19112d12b5e63a639920d8c6e660ec78f4a35165d62.png)
+[Contexto 3](../../assets/originals/d658d0258a61df1b90b0506f90c52ad710a62b6375119300fc209eabdcb7f646.png)
+[Contexto 4](../../assets/originals/7f1e38358718ada48878e3caf8d54087fc61b47db3c353ebc4a0058c1abd9a61.png)
+[Contexto 5](../../assets/originals/00c15ca847fbd05c8909f93a5aab73f6af71f68192a441b2244be154021ed7e3.png)
+[Contexto 6](../../assets/originals/0665e652c691fde27c2a8a7427a57e608534dc8de65c4966fd69091268f30c89.png)
+[Contexto 7](../../assets/originals/3ce74d5a06781f834916bb8a906af48f2c79131fbbedd0bd054d7a05107575cd.png)
+[Contexto 8](../../assets/originals/6692792a92fb391b859fabbb332a582c0b7db173fa5fcd78faebb91055db6c60.png)
+
