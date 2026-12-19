@@ -410,3 +410,221 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/c077a821290de2345ca566e816d0cf2fad9fc327ae5243c3eff6e687f25fce93.png)
 [Contexto 9](../../assets/originals/17882d0c658af2939123e9b4c61a958d7d7145aa224404608a36d60339940e30.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/4c1c27296e2526e88f91f0287bc434bd0cc39d3b7a52b95495d1a25d10a8b3ec.png)
+
+```text
+Agnalda, [2026.12.18 21:47]
+obrigada chefe
+
+maria quintinhas, [2026.12.18 21:47]
+boa noite
+
+Iwurgue, [2026.12.18 21:47]
+sempre em prontidão para benefícios de todos. obrigado
+
+Radu, [2026.12.18 21:48]
+👍
+
+Muniz, [2026.12.18 21:48]
+boaaaa
+
+Juninho, [2026.12.18 21:48]
+A reunião destacou o crescimento da equipe durante 2026 e a importância de estabelecer novas metas para 2027.
+
+Foi ressaltada a necessidade de investir no aprendizado, na organização e no desenvolvimento de novos líderes, além de expandir a equipe e conquistar mais espaço no mercado.
+
+Também foram apresentadas as oportunidades de premiação anual, com destaque para o prêmio de US$ 400 mil para o melhor gestor.
+
+Por fim, foram reforçadas as promoções atuais, incluindo o bônus de indicação 50% maior, a oferta de equipamentos e o retorno do pacote de boas-vindas para novos membros.
+
+O foco principal é crescer em equipe, desenvolver habilidades e alcançar resultados cada vez melhores no próximo ano.
+
+isaque fernandes, [2026.12.18 21:48]
+ótima reunião 
+
+boa noite a todos
+
+Gaspar, [2026.12.18 21:48]
+[ Foto ]
+
+Cristiano, [2026.12.18 21:48]
+boa noite obrigado
+
+PC Cosmetics - Paula Cristina, [2026.12.18 21:48]
+obrigado Theodore pela reunião
+
+juvina, [2026.12.18 21:49]
+Boa noite obrigado
+
+diego, [2026.12.18 21:49]
+[ Foto ]
+
+diego, [2026.12.18 21:49]
+obrigado Theodore
+
+Gaspar, [2026.12.18 21:49]
+Olá a todos, sou o Gaspar. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Cunha, [2026.12.18 21:50]
+Obrigado pela informação
+
+João Olívio, [2026.12.18 21:50]
+boa noite
+
+luana, [2026.12.18 21:50]
+Gostei muito da reunião de hoje, Theodore! Foi muito bom conhecer melhor os resultados alcançados em 2026 e entender os planos e objetivos para 2027. Achei muito interessante a proposta de acompanhar e capacitar os membros para que todos possam crescer e conquistar sua independência. Também fiquei animada com os projetos das novas lojas e as oportunidades apresentadas. Acredito que temos muito a aprender e construir juntos. Que venha 2027, com muito crescimento e conquistas para todos nós! 🚀💪
+
+Jorgedias, [2026.12.18 21:50]
+obrigado pela reunião Theodore! grande abraço
+
+Maria Esteves, [2026.12.18 21:51]
+Obrigado pela informação partilhada na reunião
+
+Sandra sousa, [2026.12.18 21:52]
+gostei muito da reunião
+
+Alexandra Salvador, [2026.12.18 21:52]
+[ Foto ]
+
+Ana Viegas, [2026.12.18 21:52]
+Boa noite a todos. 
+A reunião hoje foi muito boa. O rendimento que se pode atingir na TIMI pode ser de 2.500€/mês.
+Realçam-se as novas lojas 4S em expansão (Lisboa, Madeira e Portimão), a campanha com 50% extra e o investimento na TIMI Mall para quem entra agora. Obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/22b133399c959b79952d6c8e347688b9e7b353ccd326761223be8ac267d37229.png)
+[Contexto 2](../../assets/originals/e88a564e38b3dbecb9546ef19f512045c5098a80ec991650e2eb5a3e50c835c5.png)
+[Contexto 3](../../assets/originals/1a8a82783f51bedfeae3ff58b4a2934730c8869a67ed6519a042be17581fb856.png)
+[Contexto 4](../../assets/originals/40d7251531fc35a1119233dd653dfb0615dd67e8193481aa9824531844755ad1.png)
+[Contexto 5](../../assets/originals/ba9e50e9696196a153c80570eb1c2491a96cfdc6341840280ab307fcfdb87f66.png)
+[Contexto 6](../../assets/originals/d93d1fb8778ad65542f218718524c479cc20afc75fac27aaf53f36f4c1100bac.png)
+[Contexto 7](../../assets/originals/f1a4190f28b5df6ad505f3d2cdb4cdc1c9d4435486879f75ae6bc778e375d58c.png)
+[Contexto 8](../../assets/originals/4c1c27296e2526e88f91f0287bc434bd0cc39d3b7a52b95495d1a25d10a8b3ec.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/be0194b877483d4ba044629dca6841e0ca55aa40259ac0f9d5707cfe9eb376a1.png)
+
+```text
+WLSP, [2026.12.18 21:46]
+O,15
+
+Lopes, [2026.12.18 21:46]
+0.62 obrigado
+
+Sandra sousa, [2026.12.18 21:46]
+obrigado
+
+Gaspar, [2026.12.18 21:46]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.18 21:46]
+obrigado
+
+Laura Melo, [2026.12.18 21:46]
+Obrigada pela reunião
+
+M. Fernanda Fernandes, [2026.12.18 21:46]
+Esgotado🙏🏽
+
+Cleitin, [2026.12.18 21:46]
+obrigado
+
+Miguel, [2026.12.18 21:46]
+obrigado
+
+Samuel, [2026.12.18 21:46]
+obrigado
+
+vera, [2026.12.18 21:46]
+obrigado boa noite
+
+Welington, [2026.12.18 21:46]
+obrigado
+
+Michele, [2026.12.18 21:46]
+obrigado
+
+cala gamito, [2026.12.18 21:46]
+Obrigada  pela reunião
+
+Hugo, [2026.12.18 21:46]
+obrigado
+
+Cristina, [2026.12.18 21:46]
+obrigado
+
+Wesley, [2026.12.18 21:47]
+0.03
+
+Agnalda, [2026.12.18 21:47]
+0.61
+
+Dulce, [2026.12.18 21:47]
+Excelente reunião hoje! Ficou claro que o potencial de rendimento na TIMI é real vimos exemplos de quem já alcança os 2.500€/mês e passa muito por fazer crescer a equipa através de formações partilhadas.
+​Destacam-se também as novas lojas 4S em expansão (Lisboa, Madeira e Portimão), a campanha de comodoro com 50% extra e as oportunidades de investimento na TIMI Mall para quem entra agora.
+Agora é agarrar o momento!
+
+MORETTO, [2026.12.18 21:47]
+Valeu Theodore
+
+Taylor, [2026.12.18 21:47]
+Obrigado
+
+Fernando Sá, [2026.12.18 21:47]
+👍
+
+maria quintinhas, [2026.12.18 21:47]
+.
+
+Marco, [2026.12.18 21:47]
+Obrigado Theodore
+
+Agnalda, [2026.12.18 21:47]
+obrigada chefe
+
+maria quintinhas, [2026.12.18 21:47]
+boa noite
+
+Iwurgue, [2026.12.18 21:47]
+sempre em prontidão para benefícios de todos. obrigado
+
+Radu, [2026.12.18 21:48]
+👍
+
+Muniz, [2026.12.18 21:48]
+boaaaa
+
+Juninho, [2026.12.18 21:48]
+A reunião destacou o crescimento da equipe durante 2026 e a importância de estabelecer novas metas para 2027.
+
+Foi ressaltada a necessidade de investir no aprendizado, na organização e no desenvolvimento de novos líderes, além de expandir a equipe e conquistar mais espaço no mercado.
+
+Também foram apresentadas as oportunidades de premiação anual, com destaque para o prêmio de US$ 400 mil para o melhor gestor.
+
+Por fim, foram reforçadas as promoções atuais, incluindo o bônus de indicação 50% maior, a oferta de equipamentos e o retorno do pacote de boas-vindas para novos membros.
+
+O foco principal é crescer em equipe, desenvolver habilidades e alcançar resultados cada vez melhores no próximo ano.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c1c27296e2526e88f91f0287bc434bd0cc39d3b7a52b95495d1a25d10a8b3ec.png)
+[Contexto 2](../../assets/originals/f121b2d92289831fb0f63af4f2d47a8e5dd90e524c4dd715db505ea4a61ecabd.png)
+[Contexto 3](../../assets/originals/da9bac92ee1bd43f6dd7e3d009dffdb874f97a12b047bd13887eab0fbd6e4952.png)
+[Contexto 4](../../assets/originals/8568d572919d659fc6f1a170ca8e16e42a6e5f211cb2f660829f821ccf723df1.png)
+[Contexto 5](../../assets/originals/a7d89a0a465cb756426ae7aa340570345d21f13c9841ec726d75b8db8c51b945.png)
+[Contexto 6](../../assets/originals/f7e32fecc1c9289b665e5aed55f6be136949119f97b4809a0442918b6b2cc28a.png)
+[Contexto 7](../../assets/originals/a5c477087200c287956a747eb13bb86dd1bac7288a85cb077f9dcf9424e16fb1.png)
+[Contexto 8](../../assets/originals/be0194b877483d4ba044629dca6841e0ca55aa40259ac0f9d5707cfe9eb376a1.png)
+
