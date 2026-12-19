@@ -5016,3 +5016,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/38c84497042a49d79bb5e8743160f05ed4b61a2e5a532ef7afaef680ea084485.png)
 [Contexto 8](../../assets/originals/4aaa346ce96ad732283954a8e79de5da3e0b6bbaa907574d9044ce2fa8947ba8.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/7fd8fd76374337294ddd6926d9551f0a314a70eab4cec0c8fec50671b73a25d9.png)
+
+```text
+Maria, [2026.12.17 21:20]
+sim
+
+MVale, [2026.12.17 21:20]
+sim
+
+Guilherme, [2026.12.17 21:20]
+[ Foto ]
+
+sandra, [2026.12.17 21:20]
+Sim
+
+Nuno, [2026.12.17 21:20]
+sim e é para dividir 👍🏻
+
+Maria Soares, [2026.12.17 21:20]
+sim
+
+Elena Sirbu, [2026.12.17 21:20]
+sim
+
+Paulo, [2026.12.17 21:20]
+Sim
+
+Ana Mar, [2026.12.17 21:20]
+sim
+
+Regina Marcelo, [2026.12.17 21:20]
+sim
+
+Dias, [2026.12.17 21:20]
+👍
+
+Laura, [2026.12.17 21:20]
+sim
+
+Theodore, [2026.12.17 21:20]
+Digam lá: quanto dinheiro é que os parceiros podem receber?
+
+Gilberto, [2026.12.17 21:20]
+Sim, vai dividir?
+
+Sílvia Diogo, [2026.12.17 21:20]
+espero que o Theodore o ganhe 💪💪💪💪
+
+Denis Cabral, [2026.12.17 21:20]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4aaa346ce96ad732283954a8e79de5da3e0b6bbaa907574d9044ce2fa8947ba8.png)
+[Contexto 2](../../assets/originals/ec50e7b88d57cd69320c843996f08ea385096119d8777fa9578ff5eb75cd2a1d.png)
+[Contexto 3](../../assets/originals/e8942b45568f2e2f32f04d8f8b27604a38d90119ff5a9cd004ce30f791acc64f.png)
+[Contexto 4](../../assets/originals/e4a51316523da249d45499915f2ad64057b06e9f4678c372b8c20f40d02af791.png)
+[Contexto 5](../../assets/originals/8ee28f04505f813951c8c7adde97781bdc790df3949d391584d31daff65c2000.png)
+[Contexto 6](../../assets/originals/5246516024192b4e6cbb6de4d480e751a4ef6872ee5f131ab9fafe6af0e62d95.png)
+[Contexto 7](../../assets/originals/b058a5a76ddd0576b352d89b9f7cf8c5ddcb0395b63778e4670c574cb7d70465.png)
+[Contexto 8](../../assets/originals/7fd8fd76374337294ddd6926d9551f0a314a70eab4cec0c8fec50671b73a25d9.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/743a73d875d4e18d8b8dc4aeaa5897b0262e5742bfb47b967f288797b3b9ff7d.png)
+
+```text
+Alex Brandao, [2026.12.17 21:20]
+[ Foto ]
+
+Tania Martins, [2026.12.17 21:20]
+sim
+
+Said Ali, [2026.12.17 21:20]
+Sim
+
+CarlosV, [2026.12.17 21:20]
+sim
+
+Preciosa Correia, [2026.12.17 21:20]
+dim
+
+Ferr.:, [2026.12.17 21:20]
+Será do meu gestor Theodore sem dúvida alguma
+
+Fernando, [2026.12.17 21:20]
+Sei e é você quem vai ganhar!
+
+Marta Domingos, [2026.12.17 21:20]
+a campanha que esta a decorrer
+
+Elena Marjineanu, [2026.12.17 21:20]
+sim
+
+FabioPires, [2026.12.17 21:20]
+Sim
+
+Maria, [2026.12.17 21:20]
+sim
+
+MVale, [2026.12.17 21:20]
+sim
+
+Guilherme, [2026.12.17 21:20]
+[ Foto ]
+
+sandra, [2026.12.17 21:20]
+Sim
+
+Nuno, [2026.12.17 21:20]
+sim e é para dividir 👍🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc51c3d50f72afc4175b44227d9c99883c3ce9d09bbb60ef647606d175aa2b00.png)
+[Contexto 2](../../assets/originals/b6f3084a0458fba469f131fe99cc9172586a32441b5235a5e4af8a2439c1c056.png)
+[Contexto 3](../../assets/originals/96642c805ed5310568c5e2292ca2bac574e954fe97135c64bac912acaa435e9b.png)
+[Contexto 4](../../assets/originals/6e4f49b5beabb8619cf1ba6b0eff43388b0a334ce9bd28a7b3e4e68acca9e777.png)
+[Contexto 5](../../assets/originals/8dfdffd9b7efbc84028f66365b2051d465ef3b6dc0862804fd0798c81779bb1a.png)
+[Contexto 6](../../assets/originals/174e2fffb3e38809a113bd78f6487e08bdb44523ce7d18218d4de422d8b69fae.png)
+[Contexto 7](../../assets/originals/ba3709060c1d32de319fa93d10d5eb759c32f2533447e64bfcf19a0399a5b47b.png)
+[Contexto 8](../../assets/originals/743a73d875d4e18d8b8dc4aeaa5897b0262e5742bfb47b967f288797b3b9ff7d.png)
+
