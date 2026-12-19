@@ -4863,3 +4863,156 @@ Depende do trabalho que fizer
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/5e8b69edb05ef34c2a6ad3e1a31771086135749d8ea9d23ddf3da6635f305024.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/83f0e9bc415e6b98411118a056a6f19f188df30accedee1c0e0b150ff8f09f41.png)
+
+```text
+Gustavo Gomes, [2026.12.17 21:20]
+1000
+
+Ferr.:, [2026.12.17 21:20]
+Ai
+
+Sim
+
+Ilto, [2026.12.17 21:20]
+sim
+
+Martins, [2026.12.17 21:20]
+muito
+
+Aliona, [2026.12.17 21:20]
+Eu também quero esse dinheiro comprar um carro,era bom
+
+Alexandra Salvador, [2026.12.17 21:20]
+eu queria o camião da timi cheio de dinheiro
+
+Alicia, [2026.12.17 21:20]
+2000
+
+abel, [2026.12.17 21:20]
+Quero comprar uma casa
+
+Junior Almeida, [2026.12.17 21:20]
+20 mil
+
+Ferr.:, [2026.12.17 21:20]
+Kkk
+
+Ana, [2026.12.17 21:20]
+Até 20000
+
+Liliana, [2026.12.17 21:20]
+2000
+
+Theodore, [2026.12.17 21:20]
+[ Foto ]
+
+Junior Almeida, [2026.12.17 21:20]
+10 mil
+
+Olinda, [2026.12.17 21:20]
+1000
+
+Machado, [2026.12.17 21:20]
+🤣🤣🤣
+
+Ferr.:, [2026.12.17 21:20]
+400 mil USDT
+
+Ediney007, [2026.12.17 21:20]
+2000
+
+AMoreno, [2026.12.17 21:20]
+Depende do trabalho que fizer
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e8b69edb05ef34c2a6ad3e1a31771086135749d8ea9d23ddf3da6635f305024.png)
+[Contexto 2](../../assets/originals/739dea0e44d3c3b8736e77f6169b2cc4da5acb93ea0c2eea04ac7f9db75936d6.png)
+[Contexto 3](../../assets/originals/f0e83eaca08b8eb83b1dc5f08075aec0a81542aed482f35fc7296dd35c4ffe36.png)
+[Contexto 4](../../assets/originals/c85735763fcc248bf6a943582137237c1cbcb11aded23c34d2d6f70c29378897.png)
+[Contexto 5](../../assets/originals/d46c0f308ab2984093a3ff98a70a03afabdb4ed0a3a6c20535fa3ab5bee9a10b.png)
+[Contexto 6](../../assets/originals/949a8801a0bb1010faee1b4601eb9f1bd163e3077da85c897aaa478665ded43b.png)
+[Contexto 7](../../assets/originals/caf1f1397ae7f86f43eee5a8bfdb232309456bc08207977dd7772e3873bb161d.png)
+[Contexto 8](../../assets/originals/83f0e9bc415e6b98411118a056a6f19f188df30accedee1c0e0b150ff8f09f41.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/4aaa346ce96ad732283954a8e79de5da3e0b6bbaa907574d9044ce2fa8947ba8.png)
+
+```text
+Ana Mar, [2026.12.17 21:20]
+sim
+
+Regina Marcelo, [2026.12.17 21:20]
+sim
+
+Dias, [2026.12.17 21:20]
+👍
+
+Laura, [2026.12.17 21:20]
+sim
+
+Theodore, [2026.12.17 21:20]
+Digam lá: quanto dinheiro é que os parceiros podem receber?
+
+Gilberto, [2026.12.17 21:20]
+Sim, vai dividir?
+
+Sílvia Diogo, [2026.12.17 21:20]
+espero que o Theodore o ganhe 💪💪💪💪
+
+Denis Cabral, [2026.12.17 21:20]
+sim
+
+Dani, [2026.12.17 21:20]
+sim
+
+Miguel, [2026.12.17 21:20]
+Sim
+
+Tania Martins, [2026.12.17 21:20]
+[ Arquivo : VID-20261009-WA0212.mp4 ]
+
+Gustavo Gomes, [2026.12.17 21:20]
+1000
+
+Ferr.:, [2026.12.17 21:20]
+Ai
+
+Sim
+
+Ilto, [2026.12.17 21:20]
+sim
+
+Martins, [2026.12.17 21:20]
+muito
+
+Aliona, [2026.12.17 21:20]
+Eu também quero esse dinheiro comprar um carro,era bom
+
+Alexandra Salvador, [2026.12.17 21:20]
+eu queria o camião da timi cheio de dinheiro
+
+Alicia, [2026.12.17 21:20]
+2000
+
+abel, [2026.12.17 21:20]
+Quero comprar uma casa
+
+Junior Almeida, [2026.12.17 21:20]
+20 mil
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c3de8bfd594f4e1c7a5f4fb27c08e90d04fa5eb40aeb6aafead642b375fed2b8.png)
+[Contexto 2](../../assets/originals/71eb44bc42cbe88d0541f26c15c958c69e04fce39db85f561474b986eeaf46ab.png)
+[Contexto 3](../../assets/originals/8c57658055bd0d4fcda9b7da59ebec13fe09b2f4e530c899b6e4c8942ac755cf.png)
+[Contexto 4](../../assets/originals/13bb84971f9b56ef6c727766908e4c027c381598694dfb35ad54f1ec1fb85ae9.png)
+[Contexto 5](../../assets/originals/c87dd7106e61975b306027f5ce93f6715e14682f3daf49e6bd16a1520a74a923.png)
+[Contexto 6](../../assets/originals/c927e9444fc82793a1578826f1ed3a743a9e9460e57858664b9e5cea6b66a247.png)
+[Contexto 7](../../assets/originals/38c84497042a49d79bb5e8743160f05ed4b61a2e5a532ef7afaef680ea084485.png)
+[Contexto 8](../../assets/originals/4aaa346ce96ad732283954a8e79de5da3e0b6bbaa907574d9044ce2fa8947ba8.png)
+
