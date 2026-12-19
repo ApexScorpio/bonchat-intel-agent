@@ -823,3 +823,162 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3ce74d5a06781f834916bb8a906af48f2c79131fbbedd0bd054d7a05107575cd.png)
 [Contexto 8](../../assets/originals/6692792a92fb391b859fabbb332a582c0b7db173fa5fcd78faebb91055db6c60.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/174cb15de0f6c840e004b85b35f9ea478c90d0964de415ade75818f2b6fe1f58.png)
+
+```text
+nicollas, [2026.12.18 21:44]
+0,42
+
+Lopes, [2026.12.18 21:44]
+[ Foto ]
+
+Cabrita, [2026.12.18 21:44]
+obrigado Theodore 
+boa noite
+
+Jorgedias, [2026.12.18 21:44]
+Resumo: A reunião destacou o crescimento da equipa em 2026 e a necessidade de definir novas metas para 2027. As prioridades são investir em aprendizagem, organização e novos líderes, e expandir a equipa para ganhar mercado. Foi apresentado o prémio anual de US$ 400 mil para o melhor gestor. Mantêm-se as promoções atuais: bónus de indicação 50% maior, oferta de equipamentos e regresso do pacote de boas-vindas. O foco é crescer em equipa e melhorar os resultados no próximo ano.
+
+Versão ainda mais curta (para mensagem):
+
+Reunião de balanço de 2026 e metas para 2027: vamos apostar em formação, liderança e crescimento da equipa. Há um prémio de US$ 400 mil para o melhor gestor, bónus de indicação 50% maior, equipamentos e o pacote de boas-vindas de volta.
+
+Galya, [2026.12.18 21:44]
+0.73
+
+Sara Santos, [2026.12.18 21:44]
+[ Foto ]
+
+Sara, [2026.12.18 21:44]
+[ Foto ]
+
+nunes, [2026.12.18 21:44]
+Obrigado Teodoro boa noite
+
+Amaral, [2026.12.18 21:44]
+0.26
+
+YARA VARELA, [2026.12.18 21:44]
+0.93 obrigada
+
+joao pedro, [2026.12.18 21:44]
+obrigado boa noite a todos
+
+maria, [2026.12.18 21:44]
+boa noite
+
+Anna Sofia, [2026.12.18 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6692792a92fb391b859fabbb332a582c0b7db173fa5fcd78faebb91055db6c60.png)
+[Contexto 2](../../assets/originals/afb2479d70e4c191ea323901e933e23e6bef2e5dc77c7f64059047dc3ee4499a.png)
+[Contexto 3](../../assets/originals/6f0ffb413030262235aa23e5731a8597c7c66434e368dcf01c713333d69ea176.png)
+[Contexto 4](../../assets/originals/d4115b299d849305b3cb73331d3ffbf3016c440e9c574e4081ba98282e809ab4.png)
+[Contexto 5](../../assets/originals/8bca796512a25ad68fb8f9b459445d7af829a5a237ee320ea82deef26bebde65.png)
+[Contexto 6](../../assets/originals/81f9f44d533cf66600113dbeb8d6db30ec7a68b11658dee6424084204ebfd72b.png)
+[Contexto 7](../../assets/originals/0305110e76cd364e78e957ecc8fe46a245236500b641255e395e0138bb076268.png)
+[Contexto 8](../../assets/originals/174cb15de0f6c840e004b85b35f9ea478c90d0964de415ade75818f2b6fe1f58.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/25bc5a0c2bce1e348dccf2116135d912daf585a5de8f9650eb45bac0f23208eb.png)
+
+```text
+Luciana Monteiro, [2026.12.18 21:44]
+[ Foto ]
+
+Pedro Valente, [2026.12.18 21:44]
+[ Foto ]
+
+Sara, [2026.12.18 21:44]
+👏🏻👏🏻👏🏻
+
+Luise, [2026.12.18 21:44]
+0.20
+
+sandra, [2026.12.18 21:44]
+72
+
+Nataliya, [2026.12.18 21:44]
+0,92
+
+Olga, [2026.12.18 21:44]
+Obrigada pela reunião
+
+pereiraI, [2026.12.18 21:44]
+alo
+
+Andrea Bispo, [2026.12.18 21:44]
+0.7 🙏
+
+sandra, [2026.12.18 21:44]
+Obrigada Theodore
+
+MarcoGaspar, [2026.12.18 21:44]
+0.97
+
+Sara, [2026.12.18 21:44]
+obg Theadoro 👍🏻
+
+Daisy, [2026.12.18 21:44]
+Obrigada pela reunião
+
+Dália Da Silva, [2026.12.18 21:44]
+0,39
+
+nunes, [2026.12.18 21:44]
+[ Foto ]
+
+Nilza Batista, [2026.12.18 21:44]
+o,69
+
+J.Victor, [2026.12.18 21:44]
+0.3
+
+Joana, [2026.12.18 21:44]
+boa noite a todos
+
+Alicia, [2026.12.18 21:44]
+Obrigada Theodore
+
+Mendes, [2026.12.18 21:44]
+boa noite a todos
+
+jociel soares, [2026.12.18 21:44]
+0,77
+
+Schulthza Gomes, [2026.12.18 21:44]
+Obrigada Theodore 💪🚴‍♀️
+
+nicollas, [2026.12.18 21:44]
+0,42
+
+Lopes, [2026.12.18 21:44]
+[ Foto ]
+
+Cabrita, [2026.12.18 21:44]
+obrigado Theodore 
+boa noite
+
+Jorgedias, [2026.12.18 21:44]
+Resumo: A reunião destacou o crescimento da equipa em 2026 e a necessidade de definir novas metas para 2027. As prioridades são investir em aprendizagem, organização e novos líderes, e expandir a equipa para ganhar mercado. Foi apresentado o prémio anual de US$ 400 mil para o melhor gestor. Mantêm-se as promoções atuais: bónus de indicação 50% maior, oferta de equipamentos e regresso do pacote de boas-vindas. O foco é crescer em equipa e melhorar os resultados no próximo ano.
+
+Versão ainda mais curta (para mensagem):
+
+Reunião de balanço de 2026 e metas para 2027: vamos apostar em formação, liderança e crescimento da equipa. Há um prémio de US$ 400 mil para o melhor gestor, bónus de indicação 50% maior, equipamentos e o pacote de boas-vindas de volta.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/174cb15de0f6c840e004b85b35f9ea478c90d0964de415ade75818f2b6fe1f58.png)
+[Contexto 2](../../assets/originals/c4cd1f34a6a944e72e053977e3534e60e01532119be20a02230086840464ccda.png)
+[Contexto 3](../../assets/originals/5955b0a98213c36964ae49c0fe77a2881c608ee242fdc2001f73761768288d52.png)
+[Contexto 4](../../assets/originals/0582434585da3a284f8f8309f2e718c226537bb05a6ff18ff8e6148342d41505.png)
+[Contexto 5](../../assets/originals/8064c1b99cd7b72eedf44244156dd24541941ae87248589b7a0079b2b219312c.png)
+[Contexto 6](../../assets/originals/9d46a2556f0d0440135a2e509d946e494d16b058e5769398c6b3ae64349d66d9.png)
+[Contexto 7](../../assets/originals/baf307d18fa7454f6410bed60b3e08a6814fd15d72772e949c845f30be5c8a99.png)
+[Contexto 8](../../assets/originals/25bc5a0c2bce1e348dccf2116135d912daf585a5de8f9650eb45bac0f23208eb.png)
+
