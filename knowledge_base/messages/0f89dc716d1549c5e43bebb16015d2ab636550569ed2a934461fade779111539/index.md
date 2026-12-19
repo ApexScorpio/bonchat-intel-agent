@@ -10325,3 +10325,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c1a5d65b3075ea8fd8ea825c069ea00840e965aa35b4b640ac7c8d3a01d4183d.png)
 [Contexto 8](../../assets/originals/2c9b763fe90f65073b5b2318ee332f76db7b8f23c0d4586d5f4fed3ed984cac8.png)
 
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/5d67c36fc15995c08fb67144581b04c62fb5a95297e5a71962cf8042008c3272.png)
+
+```text
+ana martins, [2026.12.17 13:06]
+👏Este vídeo apresenta em detalhe a estratégia de desenvolvimento da TIMI nos cinco principais mercados em Portugal.
+
+Através deste vídeo, esperamos que todos possam compreender de forma mais completa a disposição de mercado e o modelo de cooperação da TIMI.
+
+Para conhecer uma plataforma, não basta olhar para o seu plano de desenvolvimento; é também necessário verificar cuidadosamente as suas qualificações de operação, as regras de rendimento e as garantias de fundos. Depois de verem, acredito que terão uma compreensão mais clara da TIMI!
+
+ana martins, [2026.12.17 13:06]
+[ Vídeo ]
+
+ana martins, [2026.12.17 13:06]
+O agente Hugo partilha como obter um rendimento mensal de 2500 euros após se juntar à TIMI.
+
+Ele ensina-te através da sua experiência pessoal que só precisas de três passos. Acredito que, depois de veres o vídeo, também terás novas ideias.
+
+TIMI, [2026.12.17 13:13]
+[ Vídeo ]
+
+TIMI, [2026.12.17 13:13]
+A agente Vanessa partilha como obter um rendimento mensal de 2500 EUR ao juntar-se à TIMI. Depois de ver o vídeo da partilha dela, acredito que todos poderão ter novas ideias e novas perspetivas.
+
+TIMI, [2026.12.17 13:13]
+[ Vídeo ]
+
+TIMI, [2026.12.17 13:13]
+🌟🌟A agente Gisele partilha como obter um rendimento mensal de 2500 euros após se juntar à TIMI.
+
+Manuela, [2026.12.17 13:14]
+Obrigado theodore e obrigado timi
+
+TIMI, [2026.12.17 13:23]
+[ Vídeo ]
+
+TIMI, [2026.12.17 13:23]
+🎉🎉🎉A excelente parceira Rhayssa foi promovida a Elite SS e recebeu 1000 USDT de recompensa de formação da equipa de elite.
+
+A Rhayssa ajudou 2 membros subordinados a serem promovidos a Elite S, e recebeu 400 USDT de recompensa de formação da equipa de elite.
+
+TIMI, [2026.12.17 13:23]
+[ Vídeo ]
+
+renato, [2026.12.17 13:27]
+Boas tardes
+
+Rutinha, [2026.12.17 13:27]
+Boa tarde
+
+rodrigo nascimento, [2026.12.17 13:28]
+[ Foto ]
+
+rodrigo nascimento, [2026.12.17 13:29]
+mais um levantamento concluído com sucesso
+
+Andreza Nascimento, [2026.12.17 13:36]
+Levantamento com sucesso
+
+Andreza Nascimento, [2026.12.17 13:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2c9b763fe90f65073b5b2318ee332f76db7b8f23c0d4586d5f4fed3ed984cac8.png)
+[Contexto 2](../../assets/originals/acd4ff4877c9cdd29aba6674d3164c95ee26c23351a6c309ed483adec9733615.png)
+[Contexto 3](../../assets/originals/bb01c0743fa41b98c5cc0cceb12e23bfca4e10519fb64d40f110ec53f449c451.png)
+[Contexto 4](../../assets/originals/c0aa226a17e43dab0fe2c9276b2b7733e4d31b8f26f6497f540810d5264dd368.png)
+[Contexto 5](../../assets/originals/47c48d3c89b7951b5689a8169f05c08c139a7b36a00d766fced6319bc1ba5e87.png)
+[Contexto 6](../../assets/originals/2e53bdfd01f8f042f0dac5dca75ae4c0dd81d8b6b64b3aeb665a6815a9f7a496.png)
+[Contexto 7](../../assets/originals/06da62db50e554bc37cfc2b5523f38dc0fec055c239392db4882f1a3a361dc17.png)
+[Contexto 8](../../assets/originals/5d67c36fc15995c08fb67144581b04c62fb5a95297e5a71962cf8042008c3272.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/a75b02a8c79cc0646462f92f5aa5ec4aebc2309392ef9b45828d3c61ddb829d9.png)
+
+```text
+Nini, [2026.12.17 12:58]
+.
+
+Silva, [2026.12.17 12:59]
+bom dia
+
+Grazielle Chaves, [2026.12.17 13:03]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.17 13:03]
+Bom dia, hoje obtive mais uma retirada feita com sucesso
+
+Grazielle Chaves, [2026.12.17 13:03]
+Obrigado Theodore e obrigado timi
+
+TIMI, [2026.12.17 13:04]
+[ Vídeo ]
+
+TIMI, [2026.12.17 13:04]
+O João partilha que, ao juntar-se à TIMI, só são necessários três passos para obter um rendimento mensal de 2500 EUR.
+
+Claudilene, [2026.12.17 13:04]
+[ Foto ]
+
+Ciso, [2026.12.17 13:04]
+boa tarde
+
+Claudilene, [2026.12.17 13:05]
+Mais um levantamento concluído
+
+Claudilene, [2026.12.17 13:05]
+Com sucesso
+
+Rui Santos, [2026.12.17 13:06]
+grande João
+
+ana martins, [2026.12.17 13:06]
+[ Vídeo ]
+
+ana martins, [2026.12.17 13:06]
+👏Este vídeo apresenta em detalhe a estratégia de desenvolvimento da TIMI nos cinco principais mercados em Portugal.
+
+Através deste vídeo, esperamos que todos possam compreender de forma mais completa a disposição de mercado e o modelo de cooperação da TIMI.
+
+Para conhecer uma plataforma, não basta olhar para o seu plano de desenvolvimento; é também necessário verificar cuidadosamente as suas qualificações de operação, as regras de rendimento e as garantias de fundos. Depois de verem, acredito que terão uma compreensão mais clara da TIMI!
+
+ana martins, [2026.12.17 13:06]
+[ Vídeo ]
+
+ana martins, [2026.12.17 13:06]
+O agente Hugo partilha como obter um rendimento mensal de 2500 euros após se juntar à TIMI.
+
+Ele ensina-te através da sua experiência pessoal que só precisas de três passos. Acredito que, depois de veres o vídeo, também terás novas ideias.
+
+TIMI, [2026.12.17 13:13]
+[ Vídeo ]
+
+TIMI, [2026.12.17 13:13]
+A agente Vanessa partilha como obter um rendimento mensal de 2500 EUR ao juntar-se à TIMI. Depois de ver o vídeo da partilha dela, acredito que todos poderão ter novas ideias e novas perspetivas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d67c36fc15995c08fb67144581b04c62fb5a95297e5a71962cf8042008c3272.png)
+[Contexto 2](../../assets/originals/889f7cc471eed629267a5e8169fc7acbe7521092af343e1ca37c6c6a57b7b0ce.png)
+[Contexto 3](../../assets/originals/71b81879d8bcca1b17fd15069fcd9b14be91b5316c0d0bc47e41f61a0128e292.png)
+[Contexto 4](../../assets/originals/248169e802cb8a5bf6b4002d7a54f55671f2c87bdf8894cc4181b6e85a47ce52.png)
+[Contexto 5](../../assets/originals/21a3df03e6a58b9f1e633702143aa8d4f065f818ce698aad32342fe3245423a9.png)
+[Contexto 6](../../assets/originals/25700b7bc98754aaefa2f866574e0cde75e5ff92959aa85dc0b75252d85c31d1.png)
+[Contexto 7](../../assets/originals/7ce9a03adceb83c9b319bed2635b739fed7c22d0e4436e2f4c301b5122e24b00.png)
+[Contexto 8](../../assets/originals/a75b02a8c79cc0646462f92f5aa5ec4aebc2309392ef9b45828d3c61ddb829d9.png)
+
