@@ -8854,3 +8854,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e9b709d99eaa3c1907ed9dd6cc1115b25eef1c793b179e408879f67a483ebd38.png)
 [Contexto 8](../../assets/originals/a34c005f86a194a7751b691135a4b5dbaaff85a53af79ca48d9d6c62c1563134.png)
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/cf8e445a33e74439bd79b613d922491db1484174df43245cad6e19ea30005acc.png)
+
+```text
+Juliana, [2026.12.17 19:55]
+[ Foto ]
+
+Juliana, [2026.12.17 19:55]
+mais um saque recebido com sucesso!!! ❤️
+
+TIMI, [2026.12.17 19:56]
+[ Vídeo ]
+
+TIMI, [2026.12.17 19:56]
+[ Vídeo ]
+
+TIMI, [2026.12.17 19:56]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+Mariana Santos, [2026.12.17 19:58]
+[ Foto ]
+
+Mariana Santos, [2026.12.17 19:58]
+Mais um levantamento bem sucedido 👏🏼
+
+silva, [2026.12.17 20:02]
+Boa noite
+
+Guilherme silva, [2026.12.17 20:02]
+💸
+
+FabioPires, [2026.12.17 20:06]
+Boa noite
+
+TIMI, [2026.12.17 20:07]
+[ Foto ]
+
+TIMI, [2026.12.17 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a34c005f86a194a7751b691135a4b5dbaaff85a53af79ca48d9d6c62c1563134.png)
+[Contexto 2](../../assets/originals/b9dc44d734706ba36b83475eb1eeb23b1768dedec4d26bf2ba9fc2c1ad8a4eda.png)
+[Contexto 3](../../assets/originals/a680abc4ea5ce048e5a77999f5bbb4d41bc43d08bb34fe7b418f372ee8274f43.png)
+[Contexto 4](../../assets/originals/b4e293980bfb036b8bafe6de6f41d5d8ab44141985bc4b22c075358a79c734be.png)
+[Contexto 5](../../assets/originals/70766bc6168ea3e829fbdfffd3ae4d11c639acf1936494339c8f20dd6ac7f20d.png)
+[Contexto 6](../../assets/originals/e4005e1b84e60dd7911805efb2178602a968caf4c7a3a3ad78db67f31ba663df.png)
+[Contexto 7](../../assets/originals/15e9a2deaeb3219c8c9d76ab1e33c7e913ad9fc1bef4eaca222fec8eefcf91b8.png)
+[Contexto 8](../../assets/originals/cf8e445a33e74439bd79b613d922491db1484174df43245cad6e19ea30005acc.png)
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/26d3e85e6714fbc8a5c55cdfe1c5828d71b95a2ce83479f4a40e02d11c8a8248.png)
+
+```text
+Madalena, [2026.12.17 19:35]
+[ Foto ]
+
+Madalena, [2026.12.17 19:36]
+Olá a todos, sou a Madalena. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Duarte, [2026.12.17 19:50]
+[ Foto ]
+
+Andreia, [2026.12.17 19:53]
+[ Foto ]
+
+Andreia, [2026.12.17 19:53]
+Sou a Andreia e hoje recrutei com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão dos novos membros: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT + 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT + 97,5 USDT
+Bónus de promoção: 80 USDT
+Recompensa de elite SS de 50%: 500 USDT
+
+Recompensas acumuladas: 1165 USDT
+
+O meu amigo obteve 5 dias de direito de utilização do dispositivo T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Juliana, [2026.12.17 19:55]
+[ Foto ]
+
+Juliana, [2026.12.17 19:55]
+mais um saque recebido com sucesso!!! ❤️
+
+TIMI, [2026.12.17 19:56]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/692797196b3be727745302e4a8d1f4770ed16faeb029127c007d9829d9d90e10.png)
+[Contexto 2](../../assets/originals/19eaa57edcf336e6208b00835f21cc5134cfbaac6381a70f411f9d5f6e8edfd5.png)
+[Contexto 3](../../assets/originals/5a8ae7b0c5234d774f0a5f7986c8c013c42982bdf4c0f0d8ad20f685682a2991.png)
+[Contexto 4](../../assets/originals/48e0d9b0b970c56f08e1e1f536eb82b9ba9802e8dca542629f97c162d25af4e4.png)
+[Contexto 5](../../assets/originals/e88f5e54b40217c44501756d29adf57b6bcf450ea56262881b0d45373eb73469.png)
+[Contexto 6](../../assets/originals/1c851edc7e25fd5ded619eda8e2868e34134cc9efef829954422fe0d104602c9.png)
+[Contexto 7](../../assets/originals/f0d3ef7c8e6b77975190215dc62df8ca8d8886c2e0aa8af8c36132dc52eb9f2e.png)
+[Contexto 8](../../assets/originals/26d3e85e6714fbc8a5c55cdfe1c5828d71b95a2ce83479f4a40e02d11c8a8248.png)
+
