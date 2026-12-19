@@ -2987,3 +2987,164 @@ MayaCesar, [2026.12.18 20:21]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/19d3dfdd03877ae4242a9c6089dd7aea7983e48e2826c483ed9ca74118576833.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/0396d3dd88f9557707917667e654ad28848c6b981fef0a9587cb9e57706f23b1.png)
+
+```text
+valerio Rosario Vaz, [2026.12.18 20:17]
+[ Foto ]
+
+letycia, [2026.12.18 20:17]
+Presente
+
+valerio Rosario Vaz, [2026.12.18 20:17]
+A live está a decorrer muito bem!!!!
+
+ana, [2026.12.18 20:17]
+Diz senha inválida
+
+R M M B, [2026.12.18 20:17]
+boa noite, no dia nas próximas duas semanas os dias em que não ativamos o equipamento são 24, 25 e 31 de dezembro, e 1 de janeiro? ou só 25 de dezembro e 1 de janeiro?
+obrigado
+
+Jessica, [2026.12.18 20:17]
+Presente
+
+Marquinhos95, [2026.12.18 20:17]
+Presente
+
+VivianaSilva, [2026.12.18 20:17]
+boa noite
+
+Fabi, [2026.12.18 20:17]
+presente
+
+Telma, [2026.12.18 20:18]
+Presente
+
+RM, [2026.12.18 20:18]
+dia 24 e 31 é feriado onde?
+
+ana, [2026.12.18 20:18]
+???
+
+Pedro, [2026.12.18 20:18]
+Não. São apenas os feriados nacionais 25 e 1 de janeiro, penso eu.
+
+Yolanda, [2026.12.18 20:18]
+a live do Davidson no you tube tera número da sorte ele está a falar sobre apresentação da Timi 
+muito muito boa
+
+R M M B, [2026.12.18 20:18]
+foi essa a pergunta?
+
+erick, [2026.12.18 20:18]
+968785
+
+R M M B, [2026.12.18 20:18]
+também não tenho a certeza
+
+Francisco, [2026.12.18 20:19]
+[ Foto ]
+
+Pedro, [2026.12.18 20:19]
+Acredito que sejam apenas estes dois dias 🙏🏽
+
+R M M B, [2026.12.18 20:21]
+thanks 🖖🏻
+
+MayaCesar, [2026.12.18 20:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/19d3dfdd03877ae4242a9c6089dd7aea7983e48e2826c483ed9ca74118576833.png)
+[Contexto 2](../../assets/originals/390d02339b9a7a113dd081a6ec22a590f952b1ceacce556f7c007c43cb39a826.png)
+[Contexto 3](../../assets/originals/8f481ca5ffe8b2b768fc9834e542943b92a29b5405faf9ac2f22860e223c1174.png)
+[Contexto 4](../../assets/originals/8879e1178c2e9e2a7fdf4f64484c4a5adcbd763727523bc5b9e2b95abcf33814.png)
+[Contexto 5](../../assets/originals/d67a36e4ebab0b21c175717cf7de282e8a7c884969489f0f183c4c07488ceb4b.png)
+[Contexto 6](../../assets/originals/b9178708ab86ac41c6f95243bf54ab9cc806ce42434c5f1dcd8f3cfd75f4aab7.png)
+[Contexto 7](../../assets/originals/8dc15901df1f00b458c5ea60720a6b54951e9630eeab3309d2ddedff215e3520.png)
+[Contexto 8](../../assets/originals/0396d3dd88f9557707917667e654ad28848c6b981fef0a9587cb9e57706f23b1.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/3af756309d5fb3a1e4952430697add7259cad942c263477a10dff70d330c0556.png)
+
+```text
+Pedro, [2026.12.18 20:16]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.18 20:16]
+presente
+
+Patricia Lima dos Santos, [2026.12.18 20:16]
+Presente
+
+Kelly Melo, [2026.12.18 20:16]
+[ Foto ]
+
+Kelly Melo, [2026.12.18 20:16]
+A live está muito boa
+
+E Neto, [2026.12.18 20:16]
+pewse
+
+Kelly Melo, [2026.12.18 20:16]
+Bora participar
+
+Marcio, [2026.12.18 20:16]
+Presente
+
+E Neto, [2026.12.18 20:16]
+presente
+
+Alberto, [2026.12.18 20:16]
+Presente
+
+Vanda, [2026.12.18 20:17]
+Alexey  melhor gestor
+
+António Costa, [2026.12.18 20:17]
+[ Foto ]
+
+ana, [2026.12.18 20:17]
+Boa noite o código da noite não estou a conseguir meter
+
+valerio Rosario Vaz, [2026.12.18 20:17]
+[ Foto ]
+
+letycia, [2026.12.18 20:17]
+Presente
+
+valerio Rosario Vaz, [2026.12.18 20:17]
+A live está a decorrer muito bem!!!!
+
+ana, [2026.12.18 20:17]
+Diz senha inválida
+
+R M M B, [2026.12.18 20:17]
+boa noite, no dia nas próximas duas semanas os dias em que não ativamos o equipamento são 24, 25 e 31 de dezembro, e 1 de janeiro? ou só 25 de dezembro e 1 de janeiro?
+obrigado
+
+Jessica, [2026.12.18 20:17]
+Presente
+
+Marquinhos95, [2026.12.18 20:17]
+Presente
+
+VivianaSilva, [2026.12.18 20:17]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0396d3dd88f9557707917667e654ad28848c6b981fef0a9587cb9e57706f23b1.png)
+[Contexto 2](../../assets/originals/625d6bb967c8169dda355217be74faa9633656e77222f1ffc8bfe2f117ad7216.png)
+[Contexto 3](../../assets/originals/c09833d6cc0a0f851ce6410de0fce0f73ffb7578f42a308013b27c827a0c3380.png)
+[Contexto 4](../../assets/originals/efd65f898f9ae0ff4a1c27f8d7805b1d04344463504145b63a88dec4ae85372b.png)
+[Contexto 5](../../assets/originals/31a491496fc80f09e7fd577175a760806b7afcbfaa7c06a6f6fb332769e4dfd1.png)
+[Contexto 6](../../assets/originals/20d768d86687bb805ced873ca786d0588d016f2af536be182f95c381e0b8771b.png)
+[Contexto 7](../../assets/originals/bb5a34eace12aa652d3abe7b5e28fccf11d4b84d70797e626c68172a8f058fce.png)
+[Contexto 8](../../assets/originals/3af756309d5fb3a1e4952430697add7259cad942c263477a10dff70d330c0556.png)
+
