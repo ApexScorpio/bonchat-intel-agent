@@ -36,3 +36,148 @@ Pedimos a todos os parceiros que partilhem atempadamente esta boa notícia com o
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/f842bc8c572e4b95399ffaac67d6b1d3f0a87e8c5e1b3f33b6d9c0904f19959d.png)
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/68539ee7b8c55b5d345626fb1deba6bef181f7a61247c1442be24dbe5b1cc2cb.png)
+
+```text
+TIMI, [2026.12.18 23:16]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.18 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.18 23:16]
+A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+TIMI, [2026.12.18 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.18 23:16]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.18 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.18 23:16]
+[ Foto ]
+
+TIMI, [2026.12.18 23:17]
+Boa notícia! Boa notícia!
+
+🎁 1. O recomendante pode receber uma recompensa extra de 50% pelo recrutamento!
+
+Recrutar T3 — recompensa original de 56 USDT — agora 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — agora 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — agora 607,5 USDT
+
+🎁 2. Benefício para novos parceiros: comprar um nível e receber um nível de experiência;
+
+Novo parceiro que compra o dispositivo T3: pode usufruir de experiência com o dispositivo T4 durante 3 dias
+
+Novo parceiro que compra o dispositivo T4: pode usufruir de experiência com o dispositivo T5 durante 5 dias
+
+Novo parceiro que compra o dispositivo T5: pode usufruir de experiência com o dispositivo T6 durante 7 dias
+
+📅 Período da atividade: restam 2 dias
+
+Pedimos a todos os parceiros que partilhem atempadamente esta boa notícia com os membros da equipa e com os amigos interessados que vos rodeiam, para se ajudarem uns aos outros, novos e antigos parceiros, a receber em conjunto os benefícios da empresa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f842bc8c572e4b95399ffaac67d6b1d3f0a87e8c5e1b3f33b6d9c0904f19959d.png)
+[Contexto 2](../../assets/originals/6631196e2831193322ff0cdc1d1c71633f9874badfd2c0d594a7812979bf4c7f.png)
+[Contexto 3](../../assets/originals/2ba946125e9f175cc03d965d8dddaeb2e743cefaf0654c0242a52f802f5ac4a5.png)
+[Contexto 4](../../assets/originals/341deb38cb4c1be29610f3a1579699245be063a8ed8d37b247cce2402fee804d.png)
+[Contexto 5](../../assets/originals/5702304deb66a307ad0905f8ec8599b8c3731b9cd6b527eeb329e9f13c9654d7.png)
+[Contexto 6](../../assets/originals/f9e09167ba775004309238495691a7ef87e902f10bdafe29b570ab9d81cf47f6.png)
+[Contexto 7](../../assets/originals/75f0f7e0aa778c046a083f95a07274cfc4d5c7d4613c3c6d841629f79238cb6c.png)
+[Contexto 8](../../assets/originals/68539ee7b8c55b5d345626fb1deba6bef181f7a61247c1442be24dbe5b1cc2cb.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/2c5f1147014da33496bf8f63af98cf1632dc25137f1d16a43974f874e9a02c03.png)
+
+```text
+ACAC, [2026.12.18 22:29]
+Olá a todos, sou a ACAC. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.18 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.18 23:16]
+🎊🎊🎊A parceira Nicole, do Brasil, mostra-vos antecipadamente a disposição do novo Centro de Experiência TIMI!
+
+Vamos aguardar juntos com expectativa a inauguração do Centro de Experiência e convidar mais parceiros a entrar na TIMI e experimentar pessoalmente o encanto da mobilidade verde!
+
+TIMI, [2026.12.18 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.18 23:16]
+🚀🚀🚀Um agente de nível 2 partilha contigo: como cada pessoa pode obter um rendimento superior a 3300 USDT.
+
+TIMI, [2026.12.18 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.18 23:16]
+🚀🚀🚀Que tipo de garantias te pode trazer juntar-te à TIMI?
+
+TIMI, [2026.12.18 23:16]
+[ Foto ]
+
+TIMI, [2026.12.18 23:16]
+🎉 A excelente agente Elisabete, da região de Fátima, organizou com sucesso um jantar de equipa com mais de 100 participantes!
+
+O jantar de equipa não só fortalece os laços entre os membros e reforça a confiança mútua, como também une a força da equipa. Esperamos que mais agentes organizem ativamente este tipo de atividades, para que a equipa crie sintonia através do intercâmbio e cresça em conjunto na união e na colaboração! 🚀
+
+TIMI, [2026.12.18 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.18 23:16]
+🎉🎉🎉O parceiro Ricardo, do estado de Pernambuco, organizou com sucesso um jantar com mais de 70 participantes.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e progridam em conjunto! 👏
+
+TIMI, [2026.12.18 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.18 23:16]
+🔥 🔥 🔥Parabéns à Ana pela promoção a Elite SS!🔥 🔥 
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.18 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.18 23:16]
+A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+TIMI, [2026.12.18 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.18 23:16]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/201d7d77aeed94343a7884f5ce5e45b7d085f7a51f560cfca715d63440f7473c.png)
+[Contexto 2](../../assets/originals/2d98844517625618bef3bf78e2727bd41d1947adfba8279ca44d7fe1c0a924d1.png)
+[Contexto 3](../../assets/originals/38d1982e0aa676fb2f76c441b9a5ffcc1494e78007d825a4981d0a0ff659c671.png)
+[Contexto 4](../../assets/originals/950f000b5597c0364ba8eac060bb7d83818f9dc51b5e1e39a41c2521842beabb.png)
+[Contexto 5](../../assets/originals/e1bfe5f656a6f209fdfce2693abfcfcf82d18b23c32cda90e7b469c32ab39a5c.png)
+[Contexto 6](../../assets/originals/5bb6056456a56c6bbab051853e85ee0997d6db2610f2b0abe1981f6792ad6ccd.png)
+[Contexto 7](../../assets/originals/95602c0e4f4480da832877551ea85a569f63121dbbcb477740363a57c11609e7.png)
+[Contexto 8](../../assets/originals/2c5f1147014da33496bf8f63af98cf1632dc25137f1d16a43974f874e9a02c03.png)
+
