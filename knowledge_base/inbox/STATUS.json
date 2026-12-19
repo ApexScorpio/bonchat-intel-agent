@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T03:01:53.191003",
+  "at": "2026-12-19T03:03:30.442043",
   "mode": "text_only",
   "shift": "RECUPERACAO_17_RETOMA_DOIS_SENTIDOS",
   "target_date": "2026-12-17",
@@ -7,15 +7,17 @@
   "channels": {
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "leitura nativa por lotes",
       "read_complete": false,
+      "reason": "leitura nativa por lotes",
+      "group_header_verified": true,
       "scan_key": "6d0656a5babc17e964191c085156dad131bfa02e86fdf492d4e6a462e688544a",
-      "frames": 1021,
-      "native_blocks": 155,
+      "frames": 1022,
+      "draft_exported": false,
+      "boundary_review_required": false,
+      "elapsed_seconds": 650.407,
+      "native_blocks": 156,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "native_message_copy_complete": false,
-      "normal_message_copy_complete": false
+      "native_text_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -188,14 +190,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 3,
-    "native_copy_seconds": 13.364,
+    "native_copy_calls": 4,
+    "native_copy_seconds": 16.898,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 650.64,
-    "native_batch_elapsed_seconds": 84.641,
-    "native_batch_views": 16,
-    "native_batch_messages": 59
+    "elapsed_seconds": 747.89,
+    "native_batch_elapsed_seconds": 90.343,
+    "native_batch_views": 17,
+    "native_batch_messages": 68
   },
   "purpose": null,
   "scope_id": null,
@@ -1905,9 +1907,9 @@
     {
       "scan_key": "6d0656a5babc17e964191c085156dad131bfa02e86fdf492d4e6a462e688544a",
       "channel": "TIMI--NO.08",
-      "frames": 1021,
+      "frames": 1022,
       "captured_at": "2026-12-18T01:57:14.691367"
     }
   ],
-  "latest_native_commit": "df22fe619af68c555172f7e26cd7b72d1fdc5597"
+  "latest_native_commit": "e8c09962bebb74880f0cea1e86f10e3a5f47a8e9"
 }
