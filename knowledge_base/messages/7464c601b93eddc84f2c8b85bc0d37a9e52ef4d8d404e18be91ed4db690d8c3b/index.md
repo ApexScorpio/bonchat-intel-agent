@@ -11661,3 +11661,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6d6c9dd73e30675747e428a8906b6458c2c514b7ff8e34957a1cc42c69bf817c.png)
 [Contexto 8](../../assets/originals/87fd773af31e3f976718668f7e722a7c9bdc602aef7900776e4e7358bb1ce969.png)
 
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/a29839a376d6f2277b5137e338048a49aece28a03b1d712e8760dcf6aae98a57.png)
+
+```text
+Susanna, [2026.12.17 10:25]
+[ Foto ]
+
+Theodore, [2026.12.17 10:27]
+[ Vídeo ]
+
+Theodore, [2026.12.17 10:27]
+[ Vídeo ]
+
+Theodore, [2026.12.17 10:27]
+[ Vídeo ]
+
+cabeça, [2026.12.17 10:28]
+bom dia
+
+Susanna, [2026.12.17 10:28]
+[ Foto ]
+
+Susanna, [2026.12.17 10:29]
+Olá a todos, sou a Susanna. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Francisco, [2026.12.17 10:31]
+[ Vídeo ]
+
+Francisco, [2026.12.17 10:31]
+[ Vídeo ]
+
+TIMI, [2026.12.17 10:32]
+[ Vídeo ]
+
+TIMI, [2026.12.17 10:32]
+O agente Hugo partilha como obter um rendimento mensal de 2500 euros após se juntar à TIMI.
+
+Ele ensina-te através da sua experiência pessoal que só precisas de três passos. Acredito que, depois de veres o vídeo, também terás novas ideias.
+
+Martim, [2026.12.17 10:34]
+[ Foto ]
+
+Martim, [2026.12.17 10:34]
+O meu levantamento já caiu na conta, vou usar este dinheiro para comprar um par de sapatos ao meu filho.
+
+TIMI, [2026.12.17 10:35]
+[ Vídeo ]
+
+TIMI, [2026.12.17 10:35]
+👏Este vídeo apresenta em detalhe a estratégia de desenvolvimento da TIMI nos cinco principais mercados em Portugal.
+
+Através deste vídeo, esperamos que todos possam compreender de forma mais completa a disposição de mercado e o modelo de cooperação da TIMI.
+
+Para conhecer uma plataforma, não basta olhar para o seu plano de desenvolvimento; é também necessário verificar cuidadosamente as suas qualificações de operação, as regras de rendimento e as garantias de fundos. Depois de verem, acredito que terão uma compreensão mais clara da TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8fd18006564d4807dc6ce3dc78c93dec639ca7fa3a200d47210d7097988197c6.png)
+[Contexto 2](../../assets/originals/3d0d4ba400efccbb7c65a30453fde7020dd2ece4f5f2fa002471b67f869dd9a8.png)
+[Contexto 3](../../assets/originals/93f9b36e72da49f445a38354696f722e1ec6cf7c59a0e2c72ed1135c476ff28d.png)
+[Contexto 4](../../assets/originals/058ac6247199aec0676c9103ffd9bd030823c33cb0ae6d319362b5f8318993f5.png)
+[Contexto 5](../../assets/originals/8986ff379faeb4028314c95572917dae42abff15f6d34f4def4c1b5c5e42b4d3.png)
+[Contexto 6](../../assets/originals/da065b19ea277f708f647101d966492739db997567e887f39fdb835b0e51a1c8.png)
+[Contexto 7](../../assets/originals/bd3139b12f038acd84510dea2cc384879d6c7849bcb82084c9bbe2b537a51066.png)
+[Contexto 8](../../assets/originals/a29839a376d6f2277b5137e338048a49aece28a03b1d712e8760dcf6aae98a57.png)
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/1a7c6f15694e995818d10f633b6cc3436d1daabecc1429ac22fcb4e79c8452cb.png)
+
+```text
+Cristiana, [2026.12.17 10:24]
+[ Foto ]
+
+Cristiana, [2026.12.17 10:24]
+[ Foto ]
+
+Cristiana, [2026.12.17 10:24]
+[ Foto ]
+
+Cristiana, [2026.12.17 10:24]
+[ Foto ]
+
+Cristiana, [2026.12.17 10:24]
+Hoje comprei o dispositivo T5 para o meu amigo.
+
+Recompensa de recrutamento: 405 USDT
+Bónus de 50%: 202.5 USDT
+
+Total que recebi: 607.5 USDT
+
+O meu amigo recebeu 7 dias de utilização do T6: 121x7=847 USDT
+
+Obrigado ao meu gestor e à empresa TIMI!
+
+Susanna, [2026.12.17 10:25]
+Finalmente consegui convidar o meu amigo para se juntar ao TIMI ele tem o dispositivo T4 pode ganhar dinheiro no TIMI e ainda usufrui primeiro de 5 dias de rendimentos do dispositivo T5
+
+Susanna, [2026.12.17 10:25]
+[ Foto ]
+
+Theodore, [2026.12.17 10:27]
+[ Vídeo ]
+
+Theodore, [2026.12.17 10:27]
+[ Vídeo ]
+
+Theodore, [2026.12.17 10:27]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a29839a376d6f2277b5137e338048a49aece28a03b1d712e8760dcf6aae98a57.png)
+[Contexto 2](../../assets/originals/c7706076c35128609e15864ed3fc669c3d614b0444089bac9efb065441464b94.png)
+[Contexto 3](../../assets/originals/70f1fb97a5972012dd57f3892138e94fbf6761cf8a91a83516d111983dc7277d.png)
+[Contexto 4](../../assets/originals/54bc4a292c449945dfca1adb68ce454f4ee3f919c726ccdd7b55d2f5013f571a.png)
+[Contexto 5](../../assets/originals/0a380cde6b26868da685e4ee4f4190c05a4ab57fb1bbe6ac1e9fa788d8affd58.png)
+[Contexto 6](../../assets/originals/c9b76bde55b7f666eb1fc0f0301cd6814e32acb07ad88653a5a9537adc96f73b.png)
+[Contexto 7](../../assets/originals/4f3fd89249346b6af0860f0fb2382c8dd6f77e7a3c90a2364e83b69a9271aa4b.png)
+[Contexto 8](../../assets/originals/1a7c6f15694e995818d10f633b6cc3436d1daabecc1429ac22fcb4e79c8452cb.png)
+
