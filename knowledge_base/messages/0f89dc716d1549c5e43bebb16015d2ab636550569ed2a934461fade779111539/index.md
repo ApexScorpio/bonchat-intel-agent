@@ -10976,3 +10976,115 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d8616aea1645dddaf1dac9051ede69d66be0004a988b9451ccce11441813124d.png)
 [Contexto 8](../../assets/originals/4adf8c9a146bce0bfba823cedf35cd758493f9f3bf6e29d2c53abed9995c5a54.png)
 
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/b3822154b5b29ffb1cfa0253c3da80d771eacc51203c552f63841bb0c41d7372.png)
+
+```text
+Paula Afonso, [2026.12.17 11:18]
+[ Foto ]
+
+Emanuel Q, [2026.12.17 11:18]
+Bom dia família TIMI
+
+MNEVES, [2026.12.17 11:21]
+bom dia parceiros
+
+Silva, [2026.12.17 11:22]
+bom dia família
+
+jorge ssntos, [2026.12.17 11:22]
+bom dia Timi
+
+Lenia, [2026.12.17 11:23]
+bom dia
+
+Lenia, [2026.12.17 11:23]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.17 11:23]
+[ Foto ]
+
+Simon Gerard, [2026.12.17 11:27]
+bom dia
+
+TIMI, [2026.12.17 11:28]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.17 11:28]
+[ Foto ]
+
+Guilherme, [2026.12.17 11:29]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1f965c031ceef9773e2f2ee56a31444d21e67ad03d2b1ee63a0eec208fe0396b.png)
+[Contexto 2](../../assets/originals/34f3f7c871dab04e6fa91474ece49167c753fbdf049e513b4f31000a33989ce8.png)
+[Contexto 3](../../assets/originals/edb6c38fcb13f5ac4c4ee38f188d8823d06c64c37423339ad91aedfe1bce4d04.png)
+[Contexto 4](../../assets/originals/1390b2610cdc593e8c5cb794675911b2f32ac7cf4f405e0765f8fbc523ed2fe7.png)
+[Contexto 5](../../assets/originals/521b3bf9537e8f656cbee654eda60291234248db65c31e7e54624faa48817924.png)
+[Contexto 6](../../assets/originals/a0cb7f841174e8c1dc324af2830a4a13ab0edf846263fa60cfb856f6bada239a.png)
+[Contexto 7](../../assets/originals/b1f683d114c3fcdf3acf92e4b790597f5bac9a1bed5f57f26ef590e9e46cee67.png)
+[Contexto 8](../../assets/originals/b3822154b5b29ffb1cfa0253c3da80d771eacc51203c552f63841bb0c41d7372.png)
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/628dd769683d458ead2ef9403d889e87c21623fc554261422bdeac636613fa66.png)
+
+```text
+Sílvia Diogo, [2026.12.17 11:10]
+[ Foto ]
+
+roxana montes, [2026.12.17 11:12]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.17 11:13]
+bom dia , se é uma afirmação está errada. há código sim. por favor tenha mais cuidado a escrever as mensagens pois pode induzir em erro outros parceiros.
+obrigada
+
+Sílvia Diogo, [2026.12.17 11:14]
+há sim e já foi divulgado.
+obrigada
+
+Nuno Ferreira TIMI, [2026.12.17 11:15]
+Excelente dia a todos
+
+pinheiro, [2026.12.17 11:16]
+bom dia
+
+Jorge Vieira, [2026.12.17 11:18]
+Bonjour
+
+Paula Afonso, [2026.12.17 11:18]
+[ Foto ]
+
+Emanuel Q, [2026.12.17 11:18]
+Bom dia família TIMI
+
+MNEVES, [2026.12.17 11:21]
+bom dia parceiros
+
+Silva, [2026.12.17 11:22]
+bom dia família
+
+jorge ssntos, [2026.12.17 11:22]
+bom dia Timi
+
+Lenia, [2026.12.17 11:23]
+bom dia
+
+Lenia, [2026.12.17 11:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b3822154b5b29ffb1cfa0253c3da80d771eacc51203c552f63841bb0c41d7372.png)
+[Contexto 2](../../assets/originals/2597281a8f8b8f2b7426f9a78ef4b7a9a1e4d8fca2f7bc78b37e7144c6187d0f.png)
+[Contexto 3](../../assets/originals/24c032e07a99f5ea96ce14f10f4a8af34780ec7365baafb3679050efdc5ef345.png)
+[Contexto 4](../../assets/originals/c23f37b317a52484e1296b0aa405d544df953ab70a1a9aeba285edd5b5221a59.png)
+[Contexto 5](../../assets/originals/3229dc606998f61ff71d0d3f2b3b3e24c04a01119a87122e8e4e09a09e5de1df.png)
+[Contexto 6](../../assets/originals/fbdff0a241b8821984b267cdb0a2c3223019f4a559e92ce2e613429701a8dd2e.png)
+[Contexto 7](../../assets/originals/2d41a1ea838d47e069aa6ccff6a219194b5459252fb11be7ea80631920261969.png)
+[Contexto 8](../../assets/originals/628dd769683d458ead2ef9403d889e87c21623fc554261422bdeac636613fa66.png)
+
