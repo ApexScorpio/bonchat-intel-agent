@@ -1184,3 +1184,192 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d9bd56b9b3165d4cbaaecf64000fbb7b8cb465b08116843b82693d193033f1be.png)
 [Contexto 8](../../assets/originals/f2c0d222e20974613afb45ce90f355483ae6842a7f415707706dc50f1610bd79.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/8d27b6d971c8085621bc0e0349d9e86c7fcb743f31e267dfb017b6cb160ec5f6.png)
+
+```text
+Tiago Oliveira, [2026.12.18 21:30]
+[ Foto ]
+
+Victor De Avila, [2026.12.18 21:30]
+[ Foto ]
+
+Clenilda Fagundes, [2026.12.18 21:30]
+Boa noite
+
+Silva, [2026.12.18 21:31]
+boa noite a todos
+
+Clenilda Fagundes, [2026.12.18 21:31]
+Alguém tem o código da noite por favor
+
+Ana Romão, [2026.12.18 21:31]
+boa noite
+
+marcus, [2026.12.18 21:31]
+Boa noite 
+A todos
+
+MrPereira, [2026.12.18 21:31]
+bom fim de semana a todos
+
+Ivoneide, [2026.12.18 21:31]
+🙏
+
+Martim Morais, [2026.12.18 21:32]
+boa noite a todos
+
+Peixoto, [2026.12.18 21:32]
+agradeço e retribuo
+
+Natalie, [2026.12.18 21:32]
+[ Vídeo ]
+
+Natalie, [2026.12.18 21:32]
+🎊🎊🎊A parceira Nicole, do Brasil, mostra-vos antecipadamente a disposição do novo Centro de Experiência TIMI!
+
+Vamos aguardar juntos com expectativa a inauguração do Centro de Experiência e convidar mais parceiros a entrar na TIMI e experimentar pessoalmente o encanto da mobilidade verde!
+
+António Gomes, [2026.12.18 21:32]
+Tamires, Andreza e Nicoly 👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼
+
+James Vick 🚀400.000 USDT
+
+MariaCeleste, [2026.12.18 21:33]
+968785
+
+MariaCeleste, [2026.12.18 21:33]
+Esse e o código da noite
+
+Clenilda Fagundes, [2026.12.18 21:33]
+Obrigada
+
+barata, [2026.12.18 21:34]
+Um excelente reunião!! Obrigada Theodore 🥲🙏
+
+Mariane, [2026.12.18 21:34]
+🙋🏻‍♀️
+
+Silva, [2026.12.18 21:35]
+excelente reunião Theodore
+
+Nataliya, [2026.12.18 21:35]
+Reunião fui ótimo! Obrigada Theodore!
+
+Gleyce, [2026.12.18 21:35]
+Não existe
+
+Juninho, [2026.12.18 21:35]
+foi ótimo sou novo mas tou gostando muito
+
+Eduardo, [2026.12.18 21:35]
+reunião excelente
+
+Naldo Souza, [2026.12.18 21:35]
+👏👏👏
+
+Shina, [2026.12.18 21:35]
+Boa reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f2c0d222e20974613afb45ce90f355483ae6842a7f415707706dc50f1610bd79.png)
+[Contexto 2](../../assets/originals/43f613b524a6154544277ac49d7f28dd4aeb808c93f3d48ac6bfbc5e041cf6f9.png)
+[Contexto 3](../../assets/originals/34b947a9dffe630a45967e4a96ba3f5aa4025cb0568b133a4bf933b742e7b689.png)
+[Contexto 4](../../assets/originals/26e42e08db95955df3f04e109aa99be888fedab442015b98c1d7c8c2e4178a8d.png)
+[Contexto 5](../../assets/originals/2af422eba59ece58ba0dfba09d67d628c4307e44633061461aca6b2e1bb6367a.png)
+[Contexto 6](../../assets/originals/5d960a8484476d334e796cd7f20c383354b516017f5a5c3796fbd1c799271e4e.png)
+[Contexto 7](../../assets/originals/5216fc2daffb71e1dca06e2e6ce2a5478ee6455898fc5c1ca41e2024c5a57017.png)
+[Contexto 8](../../assets/originals/8d27b6d971c8085621bc0e0349d9e86c7fcb743f31e267dfb017b6cb160ec5f6.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/7d5ffdacbcdde77c39d5a3a7cad8cb53d20d483de9a95a684f4d2938c20643c1.png)
+
+```text
+Ivana Zeidan, [2026.12.18 21:22]
+[ Foto ]
+
+TIMI, [2026.12.18 21:22]
+[ Vídeo ]
+
+Ivana Zeidan, [2026.12.18 21:22]
+Meus últimos saques da TIMI!
+Obrigada ao meu gestor, James Vick 
+💚💚💚
+
+Fernanda, [2026.12.18 21:22]
+estou  muito mas não  like para entrar na reuniao de hoje Theodore
+
+Luis Domingos, [2026.12.18 21:22]
+Olá boa noite, presente
+
+Luis Domingos, [2026.12.18 21:24]
+Olá  sr theodore
+
+PLK2, [2026.12.18 21:24]
+presente
+
+silva, [2026.12.18 21:24]
+boa noite
+
+Natalie, [2026.12.18 21:24]
+[ Foto ]
+
+Natalie, [2026.12.18 21:24]
+Ajudei os novos membros da equipa a preparar tudo com antecedência para comprarem amanhã, às 12h00, o pacote de boas-vindas.
+
+Tatss, [2026.12.18 21:25]
+Presente
+
+Alexandra Salvador, [2026.12.18 21:25]
+💪💪💪💪
+
+MrPereira, [2026.12.18 21:27]
+excelente, estamos presente
+
+timoteo, [2026.12.18 21:27]
+Boa noite
+
+gkajx, [2026.12.18 21:27]
+[ Vídeo ]
+
+Cida, [2026.12.18 21:27]
+Boa noite
+
+Peixoto, [2026.12.18 21:28]
+presente
+
+samir, [2026.12.18 21:29]
+olá
+
+Lopez, [2026.12.18 21:29]
+Presente
+
+MrPereira, [2026.12.18 21:29]
+apostos
+
+Soares, [2026.12.18 21:29]
+Boa noite
+
+Psilva, [2026.12.18 21:30]
+👊
+
+Tiago Oliveira, [2026.12.18 21:30]
+[ Foto ]
+
+Victor De Avila, [2026.12.18 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5044a415488fd3c8903b6f3fa8fa6d55021b812d1b7959452901b49fe160dd9a.png)
+[Contexto 2](../../assets/originals/ac3e1247d57b5f021cc52f8044340af231e985174e6dbfc4b4182d6f7622793f.png)
+[Contexto 3](../../assets/originals/96917d60bd3c8a01c632aef21ff40d722bdc5b51e4ff3d8a2f5e480d13587d74.png)
+[Contexto 4](../../assets/originals/de0118b517548102ed5221aa9f3abcf9d3b78173729a12bdcc4bffde5ded8126.png)
+[Contexto 5](../../assets/originals/f203ce838b37d40c2bbe38203909106984243d47389d60127067626bd2f9b04d.png)
+[Contexto 6](../../assets/originals/3116d837e43f5346af7705d90c2a6b23b8223f33b9b4a79e4b28614a3cdef6cf.png)
+[Contexto 7](../../assets/originals/6d67bb78e5214ebc3989a002156a59923741bc3e058e635787877ea718264876.png)
+[Contexto 8](../../assets/originals/7d5ffdacbcdde77c39d5a3a7cad8cb53d20d483de9a95a684f4d2938c20643c1.png)
+
