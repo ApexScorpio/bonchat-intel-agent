@@ -5913,3 +5913,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f5b50d078dfe1b77f2770c06a09b502a3d6b6f28940d0166391e7a68ff185479.png)
 [Contexto 8](../../assets/originals/38a843901d370a472a60322915b3ec464db36bccb0c4969d201efbf160baaa46.png)
 
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/fc57982a9fb4868e8295564c3214f097bddf4f1f7987160b12034bf1723d6f53.png)
+
+```text
+Dolores, [2026.12.18 16:56]
+Fizeste muito bem mas a próxima compra começa às 20 horas da noite
+
+Inácio, [2026.12.18 17:03]
+[ Foto ]
+
+Inácio, [2026.12.18 17:03]
+Recebi a comissão de convite e a comissão extra de 50%, e o meu amigo também recebe 5 dias de rendimentos do dispositivo T5. O meu amigo também já se tornou parceiro oficial TIMI.
+
+Ulquiorra, [2026.12.18 17:03]
+Boa tarde! Alguém sabe me dizer se hoje tem alguma reunião?
+
+Inácio, [2026.12.18 17:05]
+[ Foto ]
+
+António Gomes, [2026.12.18 17:06]
+As reuniões normalmente são:
+
+segunda, quarta e sexta no grupo ARCA dos SONHOS.010 as 21:00
+
+Ulquiorra, [2026.12.18 17:06]
+Mt obrigado
+
+Inácio, [2026.12.18 17:07]
+Olá a todos, sou o Inácio. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT. 
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+João Victor, [2026.12.18 17:07]
+boa tarde a todos!!!!!
+
+María, [2026.12.18 17:08]
+Podes perguntar ao teu gestor porque no grupo muitos colegas são de gestores diferentes por isso o horário das reuniões é diferente
+
+Belmira, [2026.12.18 17:09]
+[ Foto ]
+
+Miguel, [2026.12.18 17:13]
+Recentemente vi algumas fotos de publicidade ao ar livre partilhadas por parceiros e reparei que a TIMI agora não só faz publicidade online como também já tem bastantes marcas a serem mostradas offline
+
+TIMI, [2026.12.18 17:14]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d595750289ef670b8d257967f7ea5a6ad1b12d43d7f01cde42bf8fdd0c22981e.png)
+[Contexto 2](../../assets/originals/0583c2e26a78d518466c47ef4e0c42cb7d99443886b15f5043ef2fb53d739e01.png)
+[Contexto 3](../../assets/originals/4a99a93d3f6a353f51a43843b6ba192d4737d200df4041f30a02ca7b0afe7b85.png)
+[Contexto 4](../../assets/originals/4638d78cc94c05df19232e8685b49250302df35f90b89273a2c7cb322cd4f512.png)
+[Contexto 5](../../assets/originals/01eecbde7ec09733eef9adc73f064acea5f7df4d5e8d742ed7314201c0faff14.png)
+[Contexto 6](../../assets/originals/426e816ad38dce73a3deb2225f027dda81b76d80ceddde885d638f9ad5350239.png)
+[Contexto 7](../../assets/originals/07ae823b43ee7e8b2274fdcfa2447c49c8650c3815b8cfad06ba307e0cb68632.png)
+[Contexto 8](../../assets/originals/874fe896103cceed65244123110a6d6f53bd1b97892c22a377384165504fc611.png)
+[Contexto 9](../../assets/originals/fc57982a9fb4868e8295564c3214f097bddf4f1f7987160b12034bf1723d6f53.png)
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/52104c5fd5e486ff37ffb0a60d412d4472cfd0766bb0b2c78bf2652b7d7c578c.png)
+
+```text
+María, [2026.12.18 16:44]
+[ Foto ]
+
+María, [2026.12.18 16:44]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Talitha Kezia, [2026.12.18 16:45]
+boa tarde
+
+TIMI--NO.08, [2026.12.18 16:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 16:48]
+🎉🎉🎉O parceiro Ricardo, do estado de Pernambuco, organizou com sucesso um jantar com mais de 70 participantes.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e progridam em conjunto! 👏
+
+Carlos, [2026.12.18 16:50]
+Um jantar mesmo bom eu sempre quis participar neste tipo de jantar de formação e reunião presencial
+
+María, [2026.12.18 16:52]
+Podes falar com o teu gestor e se perto de onde moras se organizar este tipo de jantar de formação e reunião podes pedir-lhe para te arranjar forma de participares
+
+Custódio, [2026.12.18 16:54]
+[ Foto ]
+
+Custódio, [2026.12.18 16:54]
+Está tudo pronto.
+
+Dolores, [2026.12.18 16:56]
+Fizeste muito bem mas a próxima compra começa às 20 horas da noite
+
+Inácio, [2026.12.18 17:03]
+[ Foto ]
+
+Inácio, [2026.12.18 17:03]
+Recebi a comissão de convite e a comissão extra de 50%, e o meu amigo também recebe 5 dias de rendimentos do dispositivo T5. O meu amigo também já se tornou parceiro oficial TIMI.
+
+Ulquiorra, [2026.12.18 17:03]
+Boa tarde! Alguém sabe me dizer se hoje tem alguma reunião?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc57982a9fb4868e8295564c3214f097bddf4f1f7987160b12034bf1723d6f53.png)
+[Contexto 2](../../assets/originals/af5992c1eccbdc67209a7e4a0a6f9f2f2abae79d1caa5f07d69417d1feb8fee2.png)
+[Contexto 3](../../assets/originals/fe86cc59d99a1a4706e1324f124ce9f2f1a35875b8c598f4d6023b583e8f6215.png)
+[Contexto 4](../../assets/originals/0cbd7f7b28fe75401e113bc46a780907d4d535c394b0ce559e8797a618322a2b.png)
+[Contexto 5](../../assets/originals/5a68c168c17b05a0b4fcad492f09fb210b0fb461ad2032041ccebab8162bd761.png)
+[Contexto 6](../../assets/originals/bf13b3fb4832867ca95ef3c7557fd0cca610b969c285281a5d25d3164537b0e1.png)
+[Contexto 7](../../assets/originals/81c8a98204aed5607add25bfbacbc68062c553bcd319933e4ffadd2a1bc4c320.png)
+[Contexto 8](../../assets/originals/52104c5fd5e486ff37ffb0a60d412d4472cfd0766bb0b2c78bf2652b7d7c578c.png)
+
