@@ -7737,3 +7737,278 @@ Se já comprou o pacote de boas-vindas para novos membros, pode agora ajudar pro
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/0c8f48d8b98500e4db6dd5786b146c0cd8b3898f581342b2e964019476919447.png)
 
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/6d1a0cfadf1cb5f11fef6b189887cced34ca36f60b4d2847b6e93c9fa03069ec.png)
+
+```text
+Ediney007, [2026.12.18 16:08]
+sim
+
+Ana, [2026.12.18 16:08]
+Sim
+
+conceição Portugal, [2026.12.18 16:08]
+sim
+
+Arthur, [2026.12.18 16:08]
+sim
+
+Marianne Leal, [2026.12.18 16:08]
+Quero ajudar o meu gestor James a receber esta recompensa de 400000 USDT.
+
+Cristiane, [2026.12.18 16:08]
+Sim
+
+Rosi Soares, [2026.12.18 16:08]
+sim
+
+Sónia Leal assistente, [2026.12.18 16:08]
+Sim
+
+nunes, [2026.12.18 16:08]
+siga siga
+
+Mota, [2026.12.18 16:08]
+sim
+
+Vieira, [2026.12.18 16:08]
+sim
+
+Alisya, [2026.12.18 16:08]
+Sim
+
+Patricia A, [2026.12.18 16:08]
+claro que sim
+
+Miguel, [2026.12.18 16:08]
+ajudando ele, ajudamos a nos tambem
+
+Richard, [2026.12.18 16:08]
+sim
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.18 16:08]
+THEODORE MELHOR GESTOR!!!
+
+Costa, [2026.12.18 16:08]
+sim
+
+Gustavo Gomes, [2026.12.18 16:08]
+estou trabalhando arduamente para ajudar meu gestor a crescer e ganhar seus reconhecimentos mais que justos
+
+Jamily Nascimento, [2026.12.18 16:08]
+Vou estar apoiando sempre no que eu puder para nosso Gestor James vencer💚💚
+
+Victória Alves ✨, [2026.12.18 16:08]
+sim
+
+Bernardo, [2026.12.18 16:08]
+estou a lutar para colocar 1 pessoa na minha equipa
+
+João Morrão, [2026.12.18 16:08]
+sim ele merece, força JAMES Vick
+
+vanessa, [2026.12.18 16:08]
+e importante
+
+E Neto, [2026.12.18 16:08]
+sim
+
+Lazaro, [2026.12.18 16:08]
+sim
+
+Lilian, [2026.12.18 16:08]
+Sim
+
+marinho, [2026.12.18 16:08]
+concerteza
+
+Célia, [2026.12.18 16:08]
+sim
+
+steve, [2026.12.18 16:08]
+SIM
+
+Cris, [2026.12.18 16:08]
+sim
+
+nunes, [2026.12.18 16:08]
+alexey melhor gestor
+
+TIMI, [2026.12.18 16:08]
+Muito obrigado a todos pela interação. Vou submeter as vossas informações aos vossos gestores; acredito que eles ficarão muito contentes. Ao mesmo tempo, espero que todos passem à ação ativamente, porque os vossos gestores também certamente quererão ajudar-vos. Se não agirem, como é que os vossos gestores vos poderão ajudar?
+
+TIMI, [2026.12.18 16:08]
+Alguém recebeu a informação de que a loja TIMI já permite comprar o pacote de boas-vindas para novos membros?
+
+TIMI, [2026.12.18 16:09]
+[ Foto ]
+
+TIMI, [2026.12.18 16:09]
+Pacote de boas-vindas para novos membros: cada parceiro só pode comprá-lo uma vez. Se já o comprou anteriormente, deixa de ter direito a comprar este pacote de boas-vindas.
+
+TIMI, [2026.12.18 16:09]
+Se já comprou o pacote de boas-vindas para novos membros, pode agora ajudar proativamente os parceiros da sua equipa que ainda não o compraram, explicando-lhes as vantagens da loja TIMI e ajudando-os a ganhar este rendimento.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c8f48d8b98500e4db6dd5786b146c0cd8b3898f581342b2e964019476919447.png)
+[Contexto 2](../../assets/originals/27d4997282f6adf589f34d000da5aee9a6b319647c12c17185922342f2fdffc3.png)
+[Contexto 3](../../assets/originals/27d19bbe43b8582909631e1fbbc0b08ef29776738a287e671cd891f6eabe2297.png)
+[Contexto 4](../../assets/originals/38dec780bfa19509f12839816b973649d7ffec2bae0c020e55595f6fa9c3cdb2.png)
+[Contexto 5](../../assets/originals/74e0c16038a5df57fc7ce91654d75b0bc174d6d8daebf93028c4023f4368cc35.png)
+[Contexto 6](../../assets/originals/7680d26777efbe55f5780335423acf8e6aba58ec4fcd0384c446c23401bfbd9e.png)
+[Contexto 7](../../assets/originals/34ac540cb8a4936a92c82fe2bd7de844259fe90960b487b01ef01c0c957090cf.png)
+[Contexto 8](../../assets/originals/6d1a0cfadf1cb5f11fef6b189887cced34ca36f60b4d2847b6e93c9fa03069ec.png)
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/c8af19ec3532de233f3fba0dba26a5f512fd08a3c9f963553fd23bcb609bb031.png)
+
+```text
+Alessandra, [2026.12.18 16:08]
+sim
+
+Scila, [2026.12.18 16:08]
+Sim
+
+sousa Pontes, [2026.12.18 16:08]
+Sim
+
+Lilly, [2026.12.18 16:08]
+Sim
+
+Nadi 88, [2026.12.18 16:08]
+sim
+
+Sousa, [2026.12.18 16:08]
+Sim
+
+Elizabete, [2026.12.18 16:08]
+sim
+
+vanessa, [2026.12.18 16:08]
+sim
+
+Marta, [2026.12.18 16:08]
+sim é importante
+
+Sandra de Sá Pereira, [2026.12.18 16:08]
+Sim
+
+nikolly, [2026.12.18 16:08]
+claro
+
+Ruben Silva, [2026.12.18 16:08]
+Prémios para os grandes
+
+Hermes, [2026.12.18 16:08]
+Sim
+
+mariocosta, [2026.12.18 16:08]
+Sim
+
+Vanessa Cardoso, [2026.12.18 16:08]
+sim
+
+Carlos Fonseca, [2026.12.18 16:08]
+sim
+
+Edgar, [2026.12.18 16:08]
+sim
+
+Manuel 👑, [2026.12.18 16:08]
+sim
+
+Dreds, [2026.12.18 16:08]
+sim
+
+Bruno Ferreira, [2026.12.18 16:08]
+sim
+
+Hernani, [2026.12.18 16:08]
+sim
+
+Godinho, [2026.12.18 16:08]
+quero ajudar
+
+Violeta, [2026.12.18 16:08]
+certamente
+
+Rodrigues, [2026.12.18 16:08]
+Sim
+
+Stéphanie, [2026.12.18 16:08]
+e vou ajudar
+
+Meire, [2026.12.18 16:08]
+com certeza
+
+Paula Ferreira, [2026.12.18 16:08]
+Quero sim, pois ele também me ajuda
+
+mickael ribeiro, [2026.12.18 16:08]
+Sim
+
+Fernanda, [2026.12.18 16:08]
+sim
+
+MORETTO, [2026.12.18 16:08]
+Yess
+
+Tavares, [2026.12.18 16:08]
+farei todo o possível para isso acontecer 🙏
+
+Junior, [2026.12.18 16:08]
+sim
+
+Marta Domingos, [2026.12.18 16:08]
+sim
+
+Patrícia, [2026.12.18 16:08]
+sim
+
+Lisa, [2026.12.18 16:08]
+Sim
+
+Ediney007, [2026.12.18 16:08]
+sim
+
+Ana, [2026.12.18 16:08]
+Sim
+
+conceição Portugal, [2026.12.18 16:08]
+sim
+
+Arthur, [2026.12.18 16:08]
+sim
+
+Marianne Leal, [2026.12.18 16:08]
+Quero ajudar o meu gestor James a receber esta recompensa de 400000 USDT.
+
+Cristiane, [2026.12.18 16:08]
+Sim
+
+Rosi Soares, [2026.12.18 16:08]
+sim
+
+Sónia Leal assistente, [2026.12.18 16:08]
+Sim
+
+nunes, [2026.12.18 16:08]
+siga siga
+
+Mota, [2026.12.18 16:08]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8220b20f71bfe37914ea2c5a7f5fdf81f291c0820ae20e46e29d08b979ba66a1.png)
+[Contexto 2](../../assets/originals/9e74eb152d1dc26b48fa288061b8750b33003482491e5c910aab71faa9b7eb28.png)
+[Contexto 3](../../assets/originals/cf4b286c8e59811f656347f58b4b7ca54baa9caead35f7d3e8e9fecf915bdf91.png)
+[Contexto 4](../../assets/originals/510badf9e542e864386873e80c5b1dba2cf1d040b9fa47f618b03e16f060f40c.png)
+[Contexto 5](../../assets/originals/396a2a59ec228c858166a6f8d856e3c2fb5f77a93167e2eaa4f99ab4f5218f85.png)
+[Contexto 6](../../assets/originals/1cbf364b01770267e8e67b57d7bee86f602312142b38302026805272d5806cb6.png)
+[Contexto 7](../../assets/originals/f6bdfa049aa443db403818507fb1a2dbcc77e7f57798ec4b9530ef10ca7ccf9c.png)
+[Contexto 8](../../assets/originals/c8af19ec3532de233f3fba0dba26a5f512fd08a3c9f963553fd23bcb609bb031.png)
+
