@@ -2283,3 +2283,283 @@ nem qualquer saudação
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/02725ff6367760666fa64d37c0d95b76fb0347de0bd1fc2e7b478438b87cc81f.png)
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/cdfbca937335d8b06f4a23c8f6ac2be236f09cc118da613d654ffb072017082d.png)
+
+```text
+silva, [2026.12.18 20:56]
+boa noite
+
+Gustavo, [2026.12.18 20:56]
+presente
+
+Marcelo Rocha, [2026.12.18 20:56]
+presente
+
+Beatriz, [2026.12.18 20:56]
+Presente
+
+Amadeu, [2026.12.18 20:56]
+presente
+
+Nando, [2026.12.18 20:56]
+boa noite
+
+João Montes, [2026.12.18 20:56]
+Presente
+
+Hele, [2026.12.18 20:56]
+Presente
+
+João Montes, [2026.12.18 20:56]
+Boa noite
+
+maria, [2026.12.18 20:56]
+Presente
+
+Nquintas, [2026.12.18 20:56]
+Presente
+
+Amado, [2026.12.18 20:56]
+Boa noite
+
+nunes, [2026.12.18 20:56]
+Presente
+
+Ricardo, [2026.12.18 20:56]
+presente para a reunião
+
+Hugo Pereira, [2026.12.18 20:56]
+boa noite
+
+cecilia, [2026.12.18 20:56]
+presente
+
+Manuel 👑, [2026.12.18 20:57]
+presente
+
+Marcela, [2026.12.18 20:57]
+NAO PRECISA MANDA PRESENTE
+
+Luciana Rocha, [2026.12.18 20:57]
+Boa noite, presente!
+
+Marcela, [2026.12.18 20:57]
+nem boa noite
+
+Duarte, [2026.12.18 20:57]
+Boa noite
+
+Esteves, [2026.12.18 20:57]
+Presente
+
+Marcela, [2026.12.18 20:57]
+NAO PRECISA MANDA PRESENTE
+
+Marcela, [2026.12.18 20:57]
+NAO PRECISA MANDA PRESENTE
+
+Marcela, [2026.12.18 20:57]
+NAO PRECISA MANDA PRESENTE
+
+Marcela, [2026.12.18 20:57]
+NAO PRECISA MANDA PRESENTE
+
+Marcela, [2026.12.18 20:57]
+NAO PRECISA MANDA PRESENTE
+
+Roque, [2026.12.18 20:57]
+Boa noite
+
+Marcela, [2026.12.18 20:57]
+NAO PRECISA MANDA PRESENTE
+nem qualquer saudação
+
+Fernando, [2026.12.18 20:57]
+Nem bom dia, boa tarde ou boa noite. Difícil de entender!
+
+Silva, [2026.12.18 20:57]
+ola
+
+Algarvio29, [2026.12.18 20:57]
+Estou presente na reunião
+
+João Montes, [2026.12.18 20:58]
+Presente
+
+Marcela, [2026.12.18 20:58]
+NAO PRECISA MANDA PRESENTE
+nem qualquer saudação
+
+Marcela, [2026.12.18 20:58]
+NAO PRECISA MANDA PRESENTE
+nem qualquer saudação
+
+Anna, [2026.12.18 20:58]
+Gente pelo amor de Deus
+
+Marcela, [2026.12.18 20:58]
+NAO PRECISA MANDA PRESENTE
+nem qualquer saudação
+
+Anna, [2026.12.18 20:58]
+Vocês sabem ler ?
+
+Marcela, [2026.12.18 20:58]
+NAO PRECISA MANDA PRESENTE
+nem qualquer saudação
+
+Algarvio29, [2026.12.18 20:58]
+Ok
+
+Marcela, [2026.12.18 20:58]
+NAO PRECISA MANDA PRESENTE
+nem qualquer saudação
+
+Cláudia, [2026.12.18 20:58]
+Boa Noite !
+
+Marcela, [2026.12.18 20:58]
+NAO PRECISA MANDA PRESENTE
+nem qualquer saudação
+
+Marcela, [2026.12.18 20:58]
+NAO PRECISA MANDA PRESENTE
+nem qualquer saudação
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02725ff6367760666fa64d37c0d95b76fb0347de0bd1fc2e7b478438b87cc81f.png)
+[Contexto 2](../../assets/originals/9fd894d08ef047aca66f619e34ab367892c6362c9cdc4b4c30b24f7dddb593ce.png)
+[Contexto 3](../../assets/originals/ad4f70fcc78108a4c2a1cbfe4815deda37192eeda67f32ef08fbb378b2fd5937.png)
+[Contexto 4](../../assets/originals/fcbd158f9cc148c600fff0f63e657ea9aee1c57eb405ded40afa8d7376c3ebb8.png)
+[Contexto 5](../../assets/originals/48bbad77f69566ef1d8501a3f0c73c275e0195f3490031098122dd2a683e0c0d.png)
+[Contexto 6](../../assets/originals/229dec7cd1b41f51201467578fcdddca140a93efe7a5c77c64fe5996db651d65.png)
+[Contexto 7](../../assets/originals/9f229ac74a61473cb6f4527d069dbe07940cfe98018765c415bedd9a31566132.png)
+[Contexto 8](../../assets/originals/cdfbca937335d8b06f4a23c8f6ac2be236f09cc118da613d654ffb072017082d.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/27c91284dda33b91fa220e8a7da68b80024cbd3555bdaebea3547406523f1d25.png)
+
+```text
+Ciso, [2026.12.18 20:47]
+boa noite
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.18 20:47]
+Obrigado Felipe Santos por estar sempre nos apoiando em tudo o tempo todo e por fazer a TIMI crescer tão rápido aqui no Brasil!
+
+noelia, [2026.12.18 20:48]
+boa noite
+
+luciana, [2026.12.18 20:48]
+Foi proibido mensagens de saudações no grupo,não conseguimos acompanhar as mensagens importantes,porque tem sempre muitas mensagens de bom dia,boa tarde e boa noite.
+
+Elyud, [2026.12.18 20:48]
+Boa noite a todos, alguém sabe do código das 19 ás 22?
+
+Elyud, [2026.12.18 20:48]
+Não consigo ver
+
+vaw, [2026.12.18 20:49]
+boa noite Galeraa
+
+vaw, [2026.12.18 20:49]
+por gentileza o código da tarde
+
+Eduardo, [2026.12.18 20:49]
+uma ótima noite pra todos
+
+Andressa, [2026.12.18 20:49]
+968785
+
+vaw, [2026.12.18 20:49]
+muito obrigado Andressa 😁🙋🏻‍♂️☝️🌎💫🙏😉🫡
+
+Jose Oliveira, [2026.12.18 20:50]
+não está a baixar
+
+Elyud, [2026.12.18 20:50]
+Obrigado
+
+Santiago, [2026.12.18 20:50]
+[ Foto ]
+
+Dolores, [2026.12.18 20:51]
+[ Vídeo ]
+
+Dolores, [2026.12.18 20:52]
+[ Vídeo ]
+
+Evy, [2026.12.18 20:53]
+Boa noite!!!
+
+Jose Oliveira, [2026.12.18 20:53]
+Parabéns
+
+Antunes, [2026.12.18 20:53]
+Presente
+
+Lisa, [2026.12.18 20:54]
+Presente
+
+Selma Paz, [2026.12.18 20:55]
+Estou aqui 🍀
+
+karlaGui, [2026.12.18 20:55]
+Aqui👌
+
+SiriusBar, [2026.12.18 20:55]
+Presente para mais uma bela reunião..
+
+Loureiro, [2026.12.18 20:56]
+Presente
+
+carlos, [2026.12.18 20:56]
+presente
+
+silva, [2026.12.18 20:56]
+boa noite
+
+Gustavo, [2026.12.18 20:56]
+presente
+
+Marcelo Rocha, [2026.12.18 20:56]
+presente
+
+Beatriz, [2026.12.18 20:56]
+Presente
+
+Amadeu, [2026.12.18 20:56]
+presente
+
+Nando, [2026.12.18 20:56]
+boa noite
+
+João Montes, [2026.12.18 20:56]
+Presente
+
+Hele, [2026.12.18 20:56]
+Presente
+
+João Montes, [2026.12.18 20:56]
+Boa noite
+
+maria, [2026.12.18 20:56]
+Presente
+
+Nquintas, [2026.12.18 20:56]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5457a0f5fc87490b6297f07e03c7ad467e269e5007e7f9be4420a249b7dcadf6.png)
+[Contexto 2](../../assets/originals/8acaf495d401a368c86daf2cd40ce6a887324c10bbd12e7ca5b0f2d180ca317b.png)
+[Contexto 3](../../assets/originals/d48eef89342ce76e33a9c272d2e6f328119b36b8078821b1a7c919ecc886ec1f.png)
+[Contexto 4](../../assets/originals/205443809d6fe986549f21c8135cfee01117047c770fbb4b51b15a7158f372ca.png)
+[Contexto 5](../../assets/originals/41d5d275e2ef8cd61f046973e87801b6fe483b5dada6a07a479b3868c7d9b538.png)
+[Contexto 6](../../assets/originals/3fcdd4d3f8398d2658eeba4249ae7156ceb84afc61ac5a4a6908afd1d2b9858a.png)
+[Contexto 7](../../assets/originals/3598b1e8836a05d84ff5b265680501fa695a3c2819d31340c0b4a872330674d6.png)
+[Contexto 8](../../assets/originals/27c91284dda33b91fa220e8a7da68b80024cbd3555bdaebea3547406523f1d25.png)
+
