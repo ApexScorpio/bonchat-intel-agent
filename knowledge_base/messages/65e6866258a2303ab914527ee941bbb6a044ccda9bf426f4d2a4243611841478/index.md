@@ -831,3 +831,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fe46e1c6d19efa705d921afbe7fdc83dbfe2e0af4325878a7d53e0e320bda031.png)
 [Contexto 8](../../assets/originals/e908bf5fe3b6bf62d2b6a951788863af42713f4cb2528e60380cfc0a38a3d4da.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/f001392dcd86f5d4351af0f4fd0be9c81a0f9160962c675010d34ffab8e728e6.png)
+
+```text
+Nuno Ferreira, [2026.12.18 11:14]
+[ Foto ]
+
+IA, [2026.12.18 11:15]
+[ Foto ]
+
+IA, [2026.12.18 11:15]
+Bom dia,grata por mais um levantamento bem sucedido,obrigada a Timi e ao meu gestor James por me proporcionar essa grandeza 🤝🥰
+
+ritha, [2026.12.18 11:17]
+[ Foto ]
+
+ritha, [2026.12.18 11:17]
+saque realizado com sucesso 🚀 obrigada James, obrigada Timi
+
+Yolanda, [2026.12.18 11:25]
+quero agradecer ao meu gestor Theodore e a minha agente Liliana Leal por toda a ajuda atingi o nível de agente júnior ganhei a minha recompensa e entrei para o grupo de elite com o meu número para disputar o sorteio em grande tudo isso com muito trabalho e muita dedicação...eu sei que ainda não terminou e o início mas pretendo muito atingir o meu objetivo.
+
+Yolanda, [2026.12.18 11:25]
+[ Foto ]
+
+Pri, [2026.12.18 11:26]
+[ Foto ]
+
+Pri, [2026.12.18 11:26]
+mais um saque concluído obrigada James Vick e TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e908bf5fe3b6bf62d2b6a951788863af42713f4cb2528e60380cfc0a38a3d4da.png)
+[Contexto 2](../../assets/originals/b270d64eadb4480265ff203ff6d4bb8786b45251617d62477ce494fe178b3742.png)
+[Contexto 3](../../assets/originals/dcbaa10e9136eb1d72c8d48058adf020a2c5e7c9cb1d52063aa2f8ad71338189.png)
+[Contexto 4](../../assets/originals/b9746820a3cc89d5a0b89b7dc7ce78fb3bd2a2c7c673c0d06edbbcc52795e772.png)
+[Contexto 5](../../assets/originals/0345dd5dc0732071a1411e8747ce636b6f4ed595036d4d6dd464041033156971.png)
+[Contexto 6](../../assets/originals/957c5b95389850edc699202bd6b34dc7f30112fa282dad58e05a33f55cdae83f.png)
+[Contexto 7](../../assets/originals/fcaf24d78a5ab198961b060b780afb69771b34578ea530856158b932e251d68c.png)
+[Contexto 8](../../assets/originals/f001392dcd86f5d4351af0f4fd0be9c81a0f9160962c675010d34ffab8e728e6.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/755a2bab8bff5458735787478be31ab1c15e74bbb46d5a62aa17f54977279c78.png)
+
+```text
+Gouveia, [2026.12.18 09:18]
+[ Foto ]
+
+Fortunato, [2026.12.18 09:20]
+[ Foto ]
+
+Fortunato, [2026.12.18 09:21]
+Bom dia  todos, mais uma recompensa recebida pelo recrutamento de mais um membro L2. Obrigado TIMI! Obrigado James!
+
+Fernando, [2026.12.18 09:35]
+😎👏👏👏👏
+
+Lazara Duarte, [2026.12.18 10:06]
+👏🏻👏🏻👏🏻
+
+Julio, [2026.12.18 10:28]
+[ Foto ]
+
+CordeiroElizeu, [2026.12.18 10:28]
+Bom dia
+
+CordeiroElizeu, [2026.12.18 10:28]
+[ Arquivo : vft4915092502962803959.jpeg ]
+
+Raquel Raimundo, [2026.12.18 10:35]
+Olá a todos! Sou a Raquel.
+
+Hoje, consegui ajudar o meu colega de equipa Jeferson a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰Olá a todos! Sou a Raquel.
+
+Hoje, consegui ajudar o meu colega de equipa Jeferson a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Robson Fuschini, [2026.12.18 10:51]
+[ Foto ]
+
+Robson Fuschini, [2026.12.18 10:51]
+Pagamento recebido com sucesso!
+
+Obrigado James e toda equipe TIMI! 🇧🇷
+
+Nuno Ferreira, [2026.12.18 11:14]
+[ Foto ]
+
+IA, [2026.12.18 11:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e42258d1efdebb59475dfdc0aa3dc218f10d586fcfbc8889964af3624ade36a1.png)
+[Contexto 2](../../assets/originals/87f427846ba2c03453927700ad98da8b40999c36999ec451b8ba211e6329afa1.png)
+[Contexto 3](../../assets/originals/5f5fd117757d637d65bfda97e97ac9698abbbec2f573801b88276a8a79b78c59.png)
+[Contexto 4](../../assets/originals/1a37df801c7b6b85bc909d59faeb0122edea538347ff78da9af77d630af51f6b.png)
+[Contexto 5](../../assets/originals/1cf021ab3617a2b7f43c61ad24a0b6fff96335d053a891bd03d7fbed19f08674.png)
+[Contexto 6](../../assets/originals/5ebb6309adf00b6b35c338ba18c23bc82aedad24444b817836a67a9f5ec20deb.png)
+[Contexto 7](../../assets/originals/5df5ad553e2ab2961ef4e8c623185c13d9110bfcb7bcbbf704f4ec56421aee15.png)
+[Contexto 8](../../assets/originals/755a2bab8bff5458735787478be31ab1c15e74bbb46d5a62aa17f54977279c78.png)
+
