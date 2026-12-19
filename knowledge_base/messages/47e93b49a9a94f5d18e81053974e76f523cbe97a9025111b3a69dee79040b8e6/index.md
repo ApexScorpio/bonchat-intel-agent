@@ -3146,3 +3146,166 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/943bbe865a734d5aac44b1a0b3312454911789c748110b2092e709e89cffb854.png)
 [Contexto 8](../../assets/originals/1b75511fe7200f579fd11ff4c9dd71a1b58bced021f8b3977fbb44b60817a665.png)
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/f2388f54d5e0d1f8b5ee31c5f0e2aba9602bb511d010e6092c77cddcf336428d.png)
+
+```text
+Perpétua, [2026.12.18 20:07]
+[ Foto ]
+
+Sousa, [2026.12.18 20:08]
+Presente!
+
+thiagopetrucci, [2026.12.18 20:08]
+[ Foto ]
+
+Rutinha, [2026.12.18 20:11]
+Boa noite
+
+Jhonatan, [2026.12.18 20:11]
+ah reunião aqui ?'
+
+Adrielle, [2026.12.18 20:12]
+Boa noite
+
+Sílvia Diogo, [2026.12.18 20:13]
+[ Vídeo ]
+
+Paula Silva, [2026.12.18 20:14]
+presente
+
+Sílvia Diogo, [2026.12.18 20:14]
+sim às 21h00
+
+Algarvio29, [2026.12.18 20:14]
+Reunião hoje as 21 ??
+
+Sílvia Diogo, [2026.12.18 20:14]
+sim
+
+Leonor, [2026.12.18 20:15]
+presente
+
+angelo, [2026.12.18 20:15]
+presente
+
+Neusa Lucia, [2026.12.18 20:18]
+Boa noite.
+
+Algarvio29, [2026.12.18 20:18]
+Presente
+
+VivianaSilva, [2026.12.18 20:19]
+boa noite
+
+VivianaSilva, [2026.12.18 20:19]
+presente
+
+Oscar Miguel, [2026.12.18 20:20]
+presente
+
+BB, [2026.12.18 20:20]
+[ Foto ]
+
+ocumxbhe, [2026.12.18 20:20]
+presente
+
+Custódio, [2026.12.18 20:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b75511fe7200f579fd11ff4c9dd71a1b58bced021f8b3977fbb44b60817a665.png)
+[Contexto 2](../../assets/originals/8a5d78618888cd043b2287d21a96d26a4ea759f7f1096eef683aab07c26880ef.png)
+[Contexto 3](../../assets/originals/09da20bcfa94b79b0e5ea414fd1058d4f3f1070eaf6e6d9c907a9c429566229b.png)
+[Contexto 4](../../assets/originals/17751be2221e25e37aa73f8e34fd87361809b5972b3df7d23bf281e8c7796d44.png)
+[Contexto 5](../../assets/originals/41379b850e05b2b3694e13d12b0d48d5de6f945360235667b16d1beb7d1bbfe7.png)
+[Contexto 6](../../assets/originals/a2c79e6624dfb972777b669235bf87187fab1b916be4b0f3e2539aa8dcd40167.png)
+[Contexto 7](../../assets/originals/0df7fb6c32fbfd7261d6355df72d45bbc7a8b82cae39349580830fa313ff1338.png)
+[Contexto 8](../../assets/originals/f2388f54d5e0d1f8b5ee31c5f0e2aba9602bb511d010e6092c77cddcf336428d.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/fac50fd9ba02c4d37c2b19ca8e3b09b3cff83d0f575d49b79f7dd38a978242ae.png)
+
+```text
+bastos, [2026.12.18 19:45]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:45]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:45]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:45]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:45]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:45]
+[ Vídeo ]
+
+Davi, [2026.12.18 19:46]
+Boa noite
+
+Arlete, [2026.12.18 19:47]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.18 19:50]
+🚀🚀🚀 Atenção, parceiros: faltam 10 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Guilherme, [2026.12.18 19:52]
+boa noite
+
+sofia, [2026.12.18 19:53]
+boa noite
+
+kawã, [2026.12.18 19:54]
+presente
+
+roxana montes, [2026.12.18 20:01]
+Presente
+
+Pedro Tomas, [2026.12.18 20:03]
+presente
+
+Regivaldo, [2026.12.18 20:03]
+presente
+
+Carlos Nazaré, [2026.12.18 20:03]
+presente
+
+Perpétua, [2026.12.18 20:07]
+[ Foto ]
+
+Sousa, [2026.12.18 20:08]
+Presente!
+
+thiagopetrucci, [2026.12.18 20:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d51b2004bf360203161b460f329f96647377894d102558c37930151e879d495a.png)
+[Contexto 2](../../assets/originals/48e4d0218f984b3487301f581e1b7455722784bae626c00ad9434020ba133cff.png)
+[Contexto 3](../../assets/originals/29e5d2bfc719e0c41f7e8fb9fb0531faf57ba61e48ba8d439067769a0e0f2188.png)
+[Contexto 4](../../assets/originals/eed203a7952f81c9c4b5b8a4d1b3a7477d360c8a20c254c79b78bf5c8d36ff29.png)
+[Contexto 5](../../assets/originals/f3a7e53fd48190da9e768be97f5b2422da0baf3740540480a9b53bd842027c7c.png)
+[Contexto 6](../../assets/originals/0fc145fd38bce002bf08cd536760b6de6b61f81698c5266855b002b16b7a573f.png)
+[Contexto 7](../../assets/originals/32aac92c0175ef468df5a4c0bcfa4caebd7c0b060ed0b064a11161506223f9eb.png)
+[Contexto 8](../../assets/originals/fac50fd9ba02c4d37c2b19ca8e3b09b3cff83d0f575d49b79f7dd38a978242ae.png)
+
