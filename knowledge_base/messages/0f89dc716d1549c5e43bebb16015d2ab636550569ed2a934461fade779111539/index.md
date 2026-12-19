@@ -10876,3 +10876,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4ebf51e0fb96c56981091f918abb331317fb1129dace992eb1bebee1fa74b8b8.png)
 [Contexto 8](../../assets/originals/3e10e06cc6297c2dfcfff8947ca5d5d1f4d5d29adb2a591cd9e32b668f4bd130.png)
 
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/5eb41d75e58e99a2354ea5c5b91bd6ac332727255d4229b1c46de6d043596945.png)
+
+```text
+TIMI, [2026.12.17 11:31]
+[ Foto ]
+
+TIMI, [2026.12.17 11:31]
+[ Foto ]
+
+TIMI, [2026.12.17 11:31]
+[ Foto ]
+
+TIMI, [2026.12.17 11:31]
+[ Foto ]
+
+TIMI, [2026.12.17 11:31]
+[ Foto ]
+
+TIMI, [2026.12.17 11:31]
+📌📌📌Por favor, todos os parceiros verifiquem as vossas contas e confirmem se receberam os fundos ontem à noite. Se já chegaram, partilhem uma captura de ecrã no grupo, para que mais parceiros possam testemunhar em conjunto a chegada real dos fundos. Agradecemos a colaboração de todos!
+
+Borralho, [2026.12.17 11:32]
+Bom dia
+
+Sílvia Diogo, [2026.12.17 11:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/33b121d8341bfaaf3b7910b42e08e16f5b934cea25d4a4d9c1ede99ed92c2f98.png)
+[Contexto 2](../../assets/originals/6ee2c28422ab23222accfbd29ae4bc1eb553e787e52f5d2d788f5d90128a2220.png)
+[Contexto 3](../../assets/originals/d519afddeaec7826f278373a5fb1d8c132fb7c03a7b16826ef949af099accc5a.png)
+[Contexto 4](../../assets/originals/485c16362e07a8ef9566e151be7b132cb4354a911b0ddf85fcd4d2dbd15e4db2.png)
+[Contexto 5](../../assets/originals/44968ada5ec2da6a6b6d77bbce2bdf5ee2c8836486154a6b81bb767088366797.png)
+[Contexto 6](../../assets/originals/90c576f7fe6d05b19037e972a6c4e276fcbaf02aa8600db691ad0c460cc41866.png)
+[Contexto 7](../../assets/originals/fa386b1883321f4f8907fd0aab62f38ba440f8253817849acd0eb3e92e49de7e.png)
+[Contexto 8](../../assets/originals/5eb41d75e58e99a2354ea5c5b91bd6ac332727255d4229b1c46de6d043596945.png)
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/4adf8c9a146bce0bfba823cedf35cd758493f9f3bf6e29d2c53abed9995c5a54.png)
+
+```text
+TIMI, [2026.12.17 11:28]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.17 11:28]
+[ Foto ]
+
+Guilherme, [2026.12.17 11:29]
+bom dia
+
+Bob, [2026.12.17 11:30]
+📅16/12/2026
+
+🎉O conteúdo da reunião do diretor-geral Jonathan já foi organizado. Esperamos que todos os parceiros façam o download e guardem atempadamente, e partilhem ativamente com os membros da equipa. Familiarizem-se com o conteúdo da reunião, dominem as regras e as formas de recompensa, para se ajudarem a ganhar mais recompensas! Pedimos a todos que aproveitem o tempo para estudar e passar à ação.
+
+MurilloCosta, [2026.12.17 11:30]
+Bora bora galera
+
+Bob, [2026.12.17 11:30]
+❤️❤️❤️ A experiência pessoal partilhada por um parceiro, desde a adesão inicial, à atualização de equipamento, até à formação de uma equipa e à promoção bem-sucedida, cada passo registou o seu processo de crescimento.
+
+Recomendamos que todos vejam com atenção até ao fim, para conhecerem a sua experiência e o seu processo de crescimento, incluindo questões relacionadas com rendimento, segurança dos fundos e políticas de garantia pertinentes.
+
+Esperamos que esta partilha ajude todos a conhecer a TIMI de forma mais completa!
+
+MurilloCosta, [2026.12.17 11:30]
+Gastar o real
+
+MurilloCosta, [2026.12.17 11:30]
+Que ganhou na timi kkkk
+
+Bob, [2026.12.17 11:30]
+🔥🔥🔥Os parceiros que tratarem da adesão à equipa presencialmente no Centro de Experiência TIMI podem ainda participar na atividade de abrir envelopes vermelhos para ganhar dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência, para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+TIMI, [2026.12.17 11:31]
+[ Foto ]
+
+TIMI, [2026.12.17 11:31]
+[ Foto ]
+
+TIMI, [2026.12.17 11:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5eb41d75e58e99a2354ea5c5b91bd6ac332727255d4229b1c46de6d043596945.png)
+[Contexto 2](../../assets/originals/52c16c4149b99fa14fc59e5dc1065a91841e3f96f59bd1ed3717abab99108dad.png)
+[Contexto 3](../../assets/originals/6f2627cf02f64c2aea49670eb7f5fad4cc3074a9efc0cab0ebe694891283ee0a.png)
+[Contexto 4](../../assets/originals/ac9e70a7a7e70004470c90ec95ea4ac808d86844e8114b36c11573d7989a0d8a.png)
+[Contexto 5](../../assets/originals/73eccb85233465dc6f2c53a7221d73e6efb7e0f0f0da465a1fd22358e7c42823.png)
+[Contexto 6](../../assets/originals/19e4e73b8da614d1a58d543f754ecd1840328d233603020e7201b97d86cbde9f.png)
+[Contexto 7](../../assets/originals/d8616aea1645dddaf1dac9051ede69d66be0004a988b9451ccce11441813124d.png)
+[Contexto 8](../../assets/originals/4adf8c9a146bce0bfba823cedf35cd758493f9f3bf6e29d2c53abed9995c5a54.png)
+
