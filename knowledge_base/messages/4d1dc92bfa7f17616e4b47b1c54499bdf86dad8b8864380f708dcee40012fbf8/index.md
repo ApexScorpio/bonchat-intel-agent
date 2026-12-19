@@ -9786,3 +9786,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/035df559eefe823100a93d68b4a3eeb8389b60827c120a8e23d78af600e5bb9c.png)
 [Contexto 8](../../assets/originals/75365b26201fd3d2b434c62d3e7357e9f96f1e90610ec17e1a57e8aba5a4b677.png)
 
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/78807aee35195d7cc4ba282cc0294597ab09c6c89a7a1546a21b08e5e3247a19.png)
+
+```text
+cleia, [2026.12.18 13:16]
+[ Foto ]
+
+Ediney007, [2026.12.18 13:16]
+boa tarde
+
+Ildefonso, [2026.12.18 13:16]
+0.82
+
+Genuino, [2026.12.18 13:16]
+1,04
+
+Godinho, [2026.12.18 13:16]
+[ Foto ]
+
+Ana Leticia, [2026.12.18 13:16]
+0.83
+
+paka, [2026.12.18 13:16]
+Resgastei 0,56 ganhar recompensa pelo último número ser o número 6?
+
+kawã, [2026.12.18 13:16]
+[ Foto ]
+
+Ana Cunha, [2026.12.18 13:16]
+Obrigada 0,58
+
+Ana pimpão, [2026.12.18 13:16]
+0.59
+
+Joelma, [2026.12.18 13:16]
+1,42 Obrigada a TiMi e ao meu Gesto Jemes
+
+Azorianguy, [2026.12.18 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/75365b26201fd3d2b434c62d3e7357e9f96f1e90610ec17e1a57e8aba5a4b677.png)
+[Contexto 2](../../assets/originals/fec5aa55c9594fa006cf0b6ef9e14104860fd5eefce3c078ad02a1b57c449c78.png)
+[Contexto 3](../../assets/originals/ed4b7c8ee0b8c74a74f559ca08a22f2075ec4595f8fc657b52d24f6cb832df19.png)
+[Contexto 4](../../assets/originals/827155f5066ca1e8d2044ce43707758b17b9b77f11fcba201b0872248eb2984d.png)
+[Contexto 5](../../assets/originals/aa9142684002e78d09e3dcb61bc613b949a85d3dbb668db3cbaa3c832e93fcf3.png)
+[Contexto 6](../../assets/originals/7080d237393cff1c435e19b4bfb151fffbfd48f5d927226ecbafc3caa21c4f54.png)
+[Contexto 7](../../assets/originals/12b887d9b02b86ec5f4425a6dd025a3d7f8effab816871d82eb8dbe59eea4d2c.png)
+[Contexto 8](../../assets/originals/78807aee35195d7cc4ba282cc0294597ab09c6c89a7a1546a21b08e5e3247a19.png)
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/ac270b2ffb6cab340632606a2968201d1eeea1695a6adc694642156a8c33709d.png)
+
+```text
+Douglas, [2026.12.18 13:16]
+0.98
+
+nunes, [2026.12.18 13:16]
+[ Foto ]
+
+Alex Novais, [2026.12.18 13:16]
+[ Foto ]
+
+nunes, [2026.12.18 13:16]
+Obrigado Teodoro
+
+edmar, [2026.12.18 13:16]
+códico 347667
+
+cleia, [2026.12.18 13:16]
+[ Foto ]
+
+Ediney007, [2026.12.18 13:16]
+boa tarde
+
+Ildefonso, [2026.12.18 13:16]
+0.82
+
+Genuino, [2026.12.18 13:16]
+1,04
+
+Godinho, [2026.12.18 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2659facda726c2d6a8646c9970d7d8566103fbf5edceb8bba1de50f574da4cd5.png)
+[Contexto 2](../../assets/originals/69330a3bebc2f43038b6296fc115290f40533783ac44ed9dea37959270378a9d.png)
+[Contexto 3](../../assets/originals/233edb7ebec0be7633d3da518d8effe9da42f12eb75048a5b1daa3be3700ce82.png)
+[Contexto 4](../../assets/originals/cd6f35a2be82243c31662eea20b14a801cd76cdba9dd444f70cf8c6d0d9a280f.png)
+[Contexto 5](../../assets/originals/319d435a4863f8fc7f43ca02bf817a00a7db8be254c9f46097fd8ab0c99a8eb0.png)
+[Contexto 6](../../assets/originals/c7c5b68cbfaa64ec486c0444e89a30f49522dae4d7060923c0cf4d4c0e9ebf81.png)
+[Contexto 7](../../assets/originals/b7f632f178b3fecc18423b246868118adf840e68728e3580c4c7b4be3be4104e.png)
+[Contexto 8](../../assets/originals/ac270b2ffb6cab340632606a2968201d1eeea1695a6adc694642156a8c33709d.png)
+
