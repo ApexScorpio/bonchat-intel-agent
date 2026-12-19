@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T04:31:35.632847",
+  "at": "2026-12-19T04:33:30.180612",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-18",
@@ -109,14 +109,13 @@
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "scan_key": "e8c4b8ec69155331910bed3ac31752f965096ba8b01e82c7e45499d43b80b389",
-      "frames": 1,
-      "native_blocks": 1,
+      "scan_key": "79bf3c3264cad2b7126640b28900cdcd8c1376437fb6d02c81225eebf9f0a0a0",
+      "frames": 2,
+      "native_blocks": 2,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "BONCHAT_NATIVE_CHECKBOX_SELECTION_NOT_CONFIRMED"
+      "native_text_complete": false
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": true,
@@ -185,14 +184,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 11,
-    "native_copy_seconds": 57.1,
+    "native_copy_calls": 12,
+    "native_copy_seconds": 61.742,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 623.047,
-    "native_batch_elapsed_seconds": 291.484,
-    "native_batch_views": 47,
-    "native_batch_messages": 104
+    "elapsed_seconds": 737.594,
+    "native_batch_elapsed_seconds": 298.854,
+    "native_batch_views": 48,
+    "native_batch_messages": 107
   },
   "purpose": null,
   "scope_id": null,
@@ -1982,6 +1981,12 @@
       "channel": "TIMI-NeWs",
       "frames": 11,
       "captured_at": "2026-12-19T04:25:47.255372"
+    },
+    {
+      "scan_key": "79bf3c3264cad2b7126640b28900cdcd8c1376437fb6d02c81225eebf9f0a0a0",
+      "channel": "TIMI Mall",
+      "frames": 2,
+      "captured_at": "2026-12-19T03:34:38.283792"
     }
   ],
   "latest_native_commit": "61a2fbfb81ca5c0603eb073f4d3aa2e8986856dd"
