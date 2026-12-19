@@ -4907,3 +4907,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6dafee4602dff03244ca855fa86e7a92b251f4160734421158d83c6720f57685.png)
 [Contexto 8](../../assets/originals/c9226bf59270edb6940ce2ac34099316b36cdd48d3f15cdf9383006889908fca.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/8e6d8e524a5cf2ac3c7cddf9c038edb46aadec7b8eb836d3d6504672604ab055.png)
+
+```text
+TIMI, [2026.12.18 19:04]
+Ao mesmo tempo, a empresa também espera que, através da construção do mercado, os parceiros que participam consigam mais oportunidades de desenvolvimento e partilhem, segundo o mecanismo de parceria correspondente, os rendimentos que o desenvolvimento do mercado traz.
+
+TIMI, [2026.12.18 19:04]
+[ Vídeo ]
+
+TIMI, [2026.12.18 19:05]
+Para acelerar o processo de desenvolvimento do mercado português e impulsionar-nos no sentido de atingir a meta de 2% de quota de mercado até ao fim de dezembro, a empresa lançou especialmente uma série de atividades de benefícios de mercado por tempo limitado, tanto para parceiros novos como antigos.
+
+TIMI, [2026.12.18 19:08]
+[ Foto ]
+
+TIMI, [2026.12.18 19:08]
+Para os parceiros que expandem ativamente a equipa e desenvolvem novos parceiros, a empresa oferece 50% extra de recompensa de recrutamento.
+
+Isto quer dizer que, ao mesmo tempo que desenvolvem a equipa, também podem receber uma recompensa extra de apoio.
+
+TIMI, [2026.12.18 19:08]
+Os parceiros que entram novos podem receber qualificação para experimentar um equipamento um nível acima.
+
+Os parceiros que entrarem na TIMI durante esta atividade podem, consoante o nível do equipamento que comprarem, receber qualificação para experimentar um equipamento um nível acima.
+
+TIMI, [2026.12.18 19:09]
+Então, para cada parceiro que quer ter um desenvolvimento a longo prazo na TIMI, o que é que deve fazer a seguir?
+
+TIMI, [2026.12.18 19:09]
+[ Vídeo ]
+
+TIMI, [2026.12.18 19:09]
+[ Vídeo ]
+
+TIMI, [2026.12.18 19:10]
+1. passo: montar uma equipa de 5 pessoas e tentar subir a agente nível 1. Receber mais rendimento.
+
+TIMI, [2026.12.18 19:10]
+2. passo: subir para o equipamento T6
+
+Consoante a tua situação real e o teu plano de negócio, informa-te sobre os direitos, custos e regras de retorno correspondentes aos diferentes níveis de equipamento, e planeia de forma racional o upgrade do equipamento
+
+TIMI, [2026.12.18 19:11]
+3.º passo: informa-te ativamente sobre o modelo de negócio da TIMI MALL, as condições de participação e as regras concretas de rendimento, e alarga ainda mais os teus canais de participação em rendimento extra.
+
+Através da combinação destes três aspetos  construção de equipa, planeamento de equipamento e expansão de outros negócios , constrói um plano mais completo para o teu desenvolvimento a longo prazo.
+
+TIMI, [2026.12.18 19:11]
+Vocês têm de agarrar as oportunidades de apoio ao mercado da empresa, mas também planear de forma racional o vosso investimento, construir a equipa com os pés no chão e expandir o mercado real
+
+TIMI, [2026.12.18 19:11]
+A oportunidade não pertence só a quem entrou primeiro. Também pertence a quem está disposto a aprender, a agir e a trabalhar a longo prazo
+
+TIMI, [2026.12.18 19:12]
+Cada parceiro deve informar-se bem sobre as políticas da atividade e, consoante a sua própria situação, definir um plano de desenvolvimento claro
+
+TIMI, [2026.12.18 19:12]
+Vamos fazer bem a construção da equipa, expandir o mercado e aumentar a influência da marca TIMI, todos juntos
+
+TIMI, [2026.12.18 19:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c9226bf59270edb6940ce2ac34099316b36cdd48d3f15cdf9383006889908fca.png)
+[Contexto 2](../../assets/originals/f67dec35fadf0ab58a1601c9969d33cc1f6b10613bb4fcb4ceaff109425e7afb.png)
+[Contexto 3](../../assets/originals/16a8327004e6f269fa8e8965f559e7fbfba770a1b38790d6c854ad4db19524df.png)
+[Contexto 4](../../assets/originals/90f760c7562840d476c43262b5ee492cf090b617898af8fd4ac73bd37fc4e145.png)
+[Contexto 5](../../assets/originals/bf8ed83b2f10307e3d71d9f5263fa54e9e30ba0483ef918aec1a5644421abe1d.png)
+[Contexto 6](../../assets/originals/9f50223bac91452bac2a081575654b9990bdeedd8c3efacf6cd1027bdd573300.png)
+[Contexto 7](../../assets/originals/6b7c640e7879ae850a07635ed7bebf49eeeda6440e7c7c2612fcbd8ca45dc7dc.png)
+[Contexto 8](../../assets/originals/8e6d8e524a5cf2ac3c7cddf9c038edb46aadec7b8eb836d3d6504672604ab055.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/8810d5c098b694325352562329b29653fbb50612e6b154538d056d73dc458394.png)
+
+```text
+TIMI, [2026.12.18 19:02]
+[ Foto ]
+
+TIMI, [2026.12.18 19:02]
+Desde a construção contínua dos centros de experiência, à expansão gradual das lojas parceiras, até à divulgação no mercado com painéis publicitários offline, a empresa está a impulsionar, passo a passo, a implementação e o desenvolvimento da TIMI no mercado local
+
+TIMI, [2026.12.18 19:02]
+Estes investimentos não são simples publicidade. É mesmo construir mercado, expandir mercado e aumentar a influência da marca
+
+TIMI, [2026.12.18 19:02]
+[ Foto ]
+
+TIMI, [2026.12.18 19:03]
+Porque é que a empresa está a investir ativamente na construção do mercado offline?
+
+TIMI, [2026.12.18 19:03]
+Porque sabemos bem que, para um mercado ter desenvolvimento a longo prazo, não basta só a divulgação online.
+
+Precisamos de fazer mais consumidores locais conhecerem a TIMI, perceberem a TIMI e experimentarem a TIMI, para construir aos poucos a confiança do mercado e aumentar a influência da marca.
+
+TIMI, [2026.12.18 19:04]
+Ao mesmo tempo, a empresa também espera que, através da construção do mercado, os parceiros que participam consigam mais oportunidades de desenvolvimento e partilhem, segundo o mecanismo de parceria correspondente, os rendimentos que o desenvolvimento do mercado traz.
+
+TIMI, [2026.12.18 19:04]
+[ Vídeo ]
+
+TIMI, [2026.12.18 19:05]
+Para acelerar o processo de desenvolvimento do mercado português e impulsionar-nos no sentido de atingir a meta de 2% de quota de mercado até ao fim de dezembro, a empresa lançou especialmente uma série de atividades de benefícios de mercado por tempo limitado, tanto para parceiros novos como antigos.
+
+TIMI, [2026.12.18 19:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8e6d8e524a5cf2ac3c7cddf9c038edb46aadec7b8eb836d3d6504672604ab055.png)
+[Contexto 2](../../assets/originals/818f62d5c405d559a7b673b9b091616bae96d8f7f0e2594ef0f3f28b3d9dc02f.png)
+[Contexto 3](../../assets/originals/698c8cc2e1906d5a7f67f5890f8790fbe60565063e4a62a4ddd9a9aa83145d75.png)
+[Contexto 4](../../assets/originals/84732dad9850b678ffebe978a037e98b7171f086d529032679c6ff21bef7c338.png)
+[Contexto 5](../../assets/originals/5558bbb4a2f8e30c95d816f9ea6c62b72e10bd547b44bf70399a56fba5775e2c.png)
+[Contexto 6](../../assets/originals/d00cbcf515c8b79bb6575a51331c5d5a562aff224c92422912e3e9a24fde14aa.png)
+[Contexto 7](../../assets/originals/95f6c493674db1e030e6bd50a6c608fa44e51e3b617e70c6a71826be8c62659c.png)
+[Contexto 8](../../assets/originals/8810d5c098b694325352562329b29653fbb50612e6b154538d056d73dc458394.png)
+
