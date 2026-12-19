@@ -5048,3 +5048,167 @@ Desde a construção contínua dos centros de experiência, à expansão gradual
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/a28af3762aa920824416912a2b8bcad2d8422135253db5ad051f26f7b4198170.png)
 
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/5d5090f7c66d38dfce32fe3d57ea4efda5e4e8c2f06eeab181e77f7551192921.png)
+
+```text
+María, [2026.12.18 18:55]
+[ Foto ]
+
+María, [2026.12.18 18:55]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Maria Maximiano, [2026.12.18 18:56]
+boa noite a  Familia TIMI
+
+PROSPERA, [2026.12.18 18:57]
+Kkk
+
+PROSPERA, [2026.12.18 18:57]
+Ai que coisa linda
+
+PROSPERA, [2026.12.18 18:58]
+Aqui na timi farei a diferença, e vcs vão ver.
+
+PROSPERA, [2026.12.18 18:58]
+Eu fico impactada com cada postagem
+
+Francisco, [2026.12.18 18:58]
+Não viste a notificação publicada pelo administrador
+
+PROSPERA, [2026.12.18 18:58]
+Sou do Brasil
+
+PROSPERA, [2026.12.18 18:58]
+E estou com
+Tudo aqui
+
+María, [2026.12.18 18:59]
+Aguardo a tua atuação
+
+PROSPERA, [2026.12.18 18:59]
+Espere e verá
+
+PROSPERA, [2026.12.18 18:59]
+Feliz demais por estar aqui com vcs
+
+PROSPERA, [2026.12.18 18:59]
+Obg pelo aguardo maria
+
+TIMI, [2026.12.18 19:00]
+Boa noite a todos os parceiros
+
+TIMI, [2026.12.18 19:01]
+Quero partilhar convosco três pontos principais:
+
+TIMI, [2026.12.18 19:01]
+A situação atual do desenvolvimento da TIMI no mercado português.
+As políticas de apoio ao mercado por tempo limitado que a empresa lançou recentemente.
+Como os parceiros podem, através da construção de equipa e do desenvolvimento do negócio, aumentar ainda mais o seu rendimento
+
+TIMI, [2026.12.18 19:01]
+1. A TIMI está a construir ativamente o mercado português.
+Caros parceiros, acredito que todos conseguem ver que a TIMI está a desenvolver-se de forma contínua no mercado português.
+
+TIMI, [2026.12.18 19:01]
+[ Foto ]
+
+TIMI, [2026.12.18 19:02]
+[ Foto ]
+
+TIMI, [2026.12.18 19:02]
+Desde a construção contínua dos centros de experiência, à expansão gradual das lojas parceiras, até à divulgação no mercado com painéis publicitários offline, a empresa está a impulsionar, passo a passo, a implementação e o desenvolvimento da TIMI no mercado local
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a28af3762aa920824416912a2b8bcad2d8422135253db5ad051f26f7b4198170.png)
+[Contexto 2](../../assets/originals/6182aea7331e2e8346f2ad789e4527e1964b4e5b60fd298e4225df52de625cbf.png)
+[Contexto 3](../../assets/originals/9614b2373e5e000f8db635a39bba76b2f058fd3aef46deaa54b6e833cf35a952.png)
+[Contexto 4](../../assets/originals/0ad95034efb9ee91cf60ba1c5583b5ad043fd5c212470f517e37e373527765ed.png)
+[Contexto 5](../../assets/originals/84de070cf72517680823a47ae9f53c14c58ba417f345a5e315c67608be4070a0.png)
+[Contexto 6](../../assets/originals/44c2a74e11ee3112aed5880a40d76120499384e36d1902125322348d264f30ac.png)
+[Contexto 7](../../assets/originals/84a5697dd8184025306ddd28785827b9395a18cb44a31bd1f380deaad9be6ee4.png)
+[Contexto 8](../../assets/originals/5d5090f7c66d38dfce32fe3d57ea4efda5e4e8c2f06eeab181e77f7551192921.png)
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/42c628f51c665b07c3d7993fc6b72346b923860f9ccfd82748eb698d6fc11193.png)
+
+```text
+Alisson, [2026.12.18 18:37]
+[ Foto ]
+
+Luerne, [2026.12.18 18:39]
+Boa noite.
+
+TIMI, [2026.12.18 18:42]
+[ Foto ]
+
+TIMI, [2026.12.18 18:42]
+🎊 🎊 🎊 O local do evento de lançamento de produtos da TIMI hoje está extremamente animado. Muitos parceiros enviaram fotos fantásticas das suas experiências pessoais com as bicicletas partilhadas e dos testes aos capacetes de ciclismo. Cada foto transmite o entusiasmo e a alegria de todos!
+
+❤️ Vamos continuar a partilhar os momentos fantásticos do local, transmitindo este entusiasmo e felicidade a mais parceiros!
+
+TIMI, [2026.12.18 18:47]
+[ Vídeo ]
+
+TIMI, [2026.12.18 18:47]
+🎉🎉Parabéns à parceira Maria por ter participado no terceiro evento de lançamento de produtos da TIMI,
+
+👏👏e por ter ganho o grande prémio no sorteio da sorte realizado no local: uma televisão.
+
+Miguel, [2026.12.18 18:49]
+Esta apresentação foi mesmo fantástica 👏🏻👏🏻
+
+María, [2026.12.18 18:50]
+Sim exatamente e na altura havia mais de mil colegas no local
+
+Manuel, [2026.12.18 18:50]
+Olá a todos! 👋😊
+Sou a Elisângela 🎉 Hoje recrutei com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T5)
+💵 Bónus de comissão de convite obtido desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de gestor: 100 USDT
+Total acumulado: 195+97,5+100=392,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Alexey ao meu líder Manuel e a empresa TIMI pelo apoio e orientação que me têm dado 🙏❤️.
+Gratidão 🙏.
+
+Dolores, [2026.12.18 18:53]
+Parabéns por teres adicionado um novo membro à tua equipa 👏🏻👏🏻
+
+João Dias, [2026.12.18 18:54]
+[ Vídeo ]
+
+María, [2026.12.18 18:55]
+[ Foto ]
+
+María, [2026.12.18 18:55]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Maria Maximiano, [2026.12.18 18:56]
+boa noite a  Familia TIMI
+
+PROSPERA, [2026.12.18 18:57]
+Kkk
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1233a2dd6c7e7bba37bf24fa641faff2a290155005904ad29e3b873ff3e70f79.png)
+[Contexto 2](../../assets/originals/26f5fd5afd8ce8d5187074712873c122a48d895badc91360dc755dfa63d2c26c.png)
+[Contexto 3](../../assets/originals/b382e88da6014cfbc202ab01e891084bc24b639d49428144bd745f5676426fdc.png)
+[Contexto 4](../../assets/originals/077d37dc3832381bb2a1d3859f6488622f7806e08171c98e6839d2a4702748b2.png)
+[Contexto 5](../../assets/originals/62ef8fe23c3bbcaf1adce83d9af0cc280ac8eee9acbfa2987ea7cf7fef2893ed.png)
+[Contexto 6](../../assets/originals/7026c652b546958edafcb178c1aaa173db63b3f6f1a26b051e5f0abe40e82a63.png)
+[Contexto 7](../../assets/originals/9e504151e2699c435b0fb49e57f868ed30247428c46a4e0e019d73bf1e0d5876.png)
+[Contexto 8](../../assets/originals/42c628f51c665b07c3d7993fc6b72346b923860f9ccfd82748eb698d6fc11193.png)
+
