@@ -12620,3 +12620,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1667d521307edc374b56617dffb827feea993365df9aa4faeb177281cda52699.png)
 [Contexto 8](../../assets/originals/4ecd0e91da3a26293ebb654ede785427b23b016073ccea4bca8c00ab8a7a90e9.png)
 
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/ce25f7e133b9c97fd0c67b729f6a9518fc46ce2f6860f912403a2e182ca71ddf.png)
+
+```text
+Sol, [2026.12.18 11:35]
+[ Foto ]
+
+Olinda, [2026.12.18 11:35]
+[ Foto ]
+
+Sara, [2026.12.18 11:36]
+[ Foto ]
+
+Sara, [2026.12.18 11:36]
+[ Foto ]
+
+TIMI, [2026.12.18 11:37]
+[ Vídeo ]
+
+TIMI, [2026.12.18 11:37]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Sergio Almeida, [2026.12.18 11:37]
+374754
+
+Inacio, [2026.12.18 11:37]
+Bom dia _ força
+
+kerollen Ramos, [2026.12.18 11:37]
+Bom dia
+
+Cardoso, [2026.12.18 11:37]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Beckham Das Neves, [2026.12.18 11:38]
+Bom dia família TIMI
+
+Sara, [2026.12.18 11:38]
+Convidei um amigo a comprar o dispositivo T5 e a juntar-se ao TIMI. Assim, não só eu recebo a recompensa da comissão de convite, como o meu amigo também recebe 7 dias de rendimentos do dispositivo T6.
+
+Amado, [2026.12.18 11:38]
+bom dia
+
+Thailla, [2026.12.18 11:38]
+Bom dia
+
+Sara, [2026.12.18 11:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ecd0e91da3a26293ebb654ede785427b23b016073ccea4bca8c00ab8a7a90e9.png)
+[Contexto 2](../../assets/originals/99636cb7624a5779c31dfe9a9193169bb164feb0983975fd7722edfa4014ec2c.png)
+[Contexto 3](../../assets/originals/bd0e18f7dde0cfeb15ffeb93e81804d8af1eee0fc13198f2f92b6ab10b7e43fd.png)
+[Contexto 4](../../assets/originals/4967b51449a0d9fdfc50493ec70954a6cf27ec2f866220c0b744100a4226c625.png)
+[Contexto 5](../../assets/originals/34a1b89c99f724fa11912940a4dc99bfdd4f4103160342d1d1fadee7405126bb.png)
+[Contexto 6](../../assets/originals/58df724f46b5d958098550cf7b6d2321db80f2d4bf43aaaa3da292c28b3544fb.png)
+[Contexto 7](../../assets/originals/7d88673f6d312c2cadc4986c5cf0af490f865858cd917300a1186503dd4c8b1b.png)
+[Contexto 8](../../assets/originals/ce25f7e133b9c97fd0c67b729f6a9518fc46ce2f6860f912403a2e182ca71ddf.png)
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/5e7ec6860909eb170262857de98b86eb663fbb842144d078bd549c60e3060111.png)
+
+```text
+Nidia, [2026.12.18 11:31]
+[ Foto ]
+
+Marizita Carvalho, [2026.12.18 11:31]
+[ Foto ]
+
+Marizita Carvalho, [2026.12.18 11:31]
+Bom dia James, gratidão pela quantia recebida, por um parceiro da minha equipa ter nomeado um parceiro.
+Agradeço ao António Cordeiro que tão pacientemente dirigiu este processo de nomeação à distância ( pois este meu parceiro é de Lisboa ) tb agradeço ao meu parceiro e lhe desejo entrada com o pé direito 🙏
+
+TIMI, [2026.12.18 11:33]
+[ Vídeo ]
+
+TIMI, [2026.12.18 11:33]
+🎉🎉🎉O parceiro Ricardo, do estado de Pernambuco, organizou com sucesso um jantar com mais de 70 participantes.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e progridam em conjunto! 👏
+
+Carlos, [2026.12.18 11:33]
+👏🏻👏🏻
+
+Olinda, [2026.12.18 11:34]
+Olá a todos! 👋😊
+Sou a Olinda 🎉 Hoje recrutei com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Bónus de comissão de convite obtido desta vez: 56 USDT
+💵 Bónus de recrutamento de 50%: 28 USDT
+
+O meu amigo recebeu 3 dias de direito de utilização do T4: 30+30+30=90 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação que me têm dado 🙏❤️
+
+Sol, [2026.12.18 11:35]
+[ Foto ]
+
+Olinda, [2026.12.18 11:35]
+[ Foto ]
+
+Sara, [2026.12.18 11:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce25f7e133b9c97fd0c67b729f6a9518fc46ce2f6860f912403a2e182ca71ddf.png)
+[Contexto 2](../../assets/originals/77204c03b94a961a5023d1244e34c571601dd323861e8ed136d44b841ac7609f.png)
+[Contexto 3](../../assets/originals/decbeb20ff60be2f03ed70bcbfc1d97bc3ca5e09f96e3dc08a98569c0c2ce6a1.png)
+[Contexto 4](../../assets/originals/c3fdfcfe3d0f83bc45acf1b19da95410f4f0a68f8d39e41ee4ad3e5d035a121f.png)
+[Contexto 5](../../assets/originals/03dfc6515e59ab32ec0fe62c5266b2bb2c2a7f7cd227fdcc59f325d599cec45f.png)
+[Contexto 6](../../assets/originals/c2ec6cdb7afc2816f2391d9ede5c1db64fd510043eccc574755927fb905438ca.png)
+[Contexto 7](../../assets/originals/01fc90eca681cb29d8ecc38d03cb57298b92d5b4a4bd643da2646b2755b03fd2.png)
+[Contexto 8](../../assets/originals/5e7ec6860909eb170262857de98b86eb663fbb842144d078bd549c60e3060111.png)
+
