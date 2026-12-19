@@ -5336,3 +5336,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a999f54853ab7a7144a07cff8158edac42495a167b2429f0755925c46bd46a81.png)
 [Contexto 8](../../assets/originals/53e574cf04670303cf3f2f3f9bfe281b7143cab8d3952b291e64df7cd4413e1e.png)
 
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/b16c9c157a016413296548deaae21d636c80be15240a8023a5c65449887a9ef5.png)
+
+```text
+A.D, [2026.12.18 18:06]
+[ Foto ]
+
+Aldegunda, [2026.12.18 18:07]
+[ Foto ]
+
+Miguel, [2026.12.18 18:10]
+Acho que também se pode estar atento à situação real depois da exposição do anúncio por exemplo se os residentes das proximidades repararam nele e se alguém perguntou ativamente por informações relacionadas
+
+Francisco, [2026.12.18 18:13]
+Esta sugestão é boa recolher feedback real pode ajudar a equipa a perceber o efeito da publicidade e também pode servir de referência para escolher outros locais no futuro
+
+Meury, [2026.12.18 18:14]
+🏆🫡
+
+A.D, [2026.12.18 18:16]
+A publicidade online também não pode ser ignorada se alguém conhecer a TIMI através de publicidade ao ar livre pode ser encaminhado para conhecer informações exatas através dos canais oficiais
+
+Miguel, [2026.12.18 18:21]
+Mas também não podemos recomendar locais de forma arbitrária só para cumprir a tarefa de publicidade encontrar recursos verdadeiramente adequados é que faz sentido
+
+A.D, [2026.12.18 18:27]
+Sim cada um pode começar pelas pequenas coisas à sua volta estar atento ao ambiente de mercado partilhar informações valiosas e consultar o gestor atempadamente quando encontrar processos que não percebe bem
+
+David, [2026.12.18 18:28]
+Boa noite
+
+Delfina, [2026.12.18 18:30]
+[ Foto ]
+
+Delfina, [2026.12.18 18:30]
+[ Foto ]
+
+Miguel, [2026.12.18 18:30]
+A discussão de hoje fez-me perceber que a publicidade ao ar livre não é só produção e instalação precisa também de avaliação preliminar gestão posterior e feedback real a seguir também vou estar mais atento ao ambiente de publicidade da minha cidade para dar à equipa algumas sugestões verdadeiramente valiosas
+
+Ana, [2026.12.18 18:31]
+O meu amigo convidou o seu primeiro membro para a TIMI onde este fez a compra de um dispositivo T3, com isso obtive a comissão de 11,2 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/53e574cf04670303cf3f2f3f9bfe281b7143cab8d3952b291e64df7cd4413e1e.png)
+[Contexto 2](../../assets/originals/2c710d97c0999c44ea48eb08564797814a84cd047e9e421a754e1e1177646652.png)
+[Contexto 3](../../assets/originals/9cc142c65f97c90f735e57ded13c3ea92ca7f6d8c98f88740e2b8315d868a56d.png)
+[Contexto 4](../../assets/originals/80f28984bd11918e7123a4448b6e1c19a3bca6fe5082aeea5abf4d02e7c916dc.png)
+[Contexto 5](../../assets/originals/93fbc41899bfe28c30fc0cc6a32d1e5fd2e34dc53035e9662b15321b0dc9edfa.png)
+[Contexto 6](../../assets/originals/7cbabd10a251a92d84fd3eabd69d0b68a2e26486e6c464672483954e222c7539.png)
+[Contexto 7](../../assets/originals/38b19ef68dba3e6ca510063ff9cac702012d970684277fb581a7715c1d7a4f4a.png)
+[Contexto 8](../../assets/originals/b16c9c157a016413296548deaae21d636c80be15240a8023a5c65449887a9ef5.png)
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/60daa0968c5a6720cef7882e15c90f097a9e1db64cb56bce1ac55d756cfd383b.png)
+
+```text
+ss, [2026.12.18 18:04]
+Olá a todos, sou a ss. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+A.D, [2026.12.18 18:05]
+Além disso o conteúdo do anúncio também é importante o texto não precisa de ser muito basta que o logótipo da marca e a informação principal estejam claros
+
+A.D, [2026.12.18 18:05]
+[ Foto ]
+
+A.D, [2026.12.18 18:06]
+[ Foto ]
+
+A.D, [2026.12.18 18:06]
+[ Foto ]
+
+Aldegunda, [2026.12.18 18:07]
+[ Foto ]
+
+Miguel, [2026.12.18 18:10]
+Acho que também se pode estar atento à situação real depois da exposição do anúncio por exemplo se os residentes das proximidades repararam nele e se alguém perguntou ativamente por informações relacionadas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b16c9c157a016413296548deaae21d636c80be15240a8023a5c65449887a9ef5.png)
+[Contexto 2](../../assets/originals/f8b4a4ace7bf8d4e61a58580268ae6e731bcacf8fa40afc035db42de92daa461.png)
+[Contexto 3](../../assets/originals/55a5312f984208e3cac1b35ceda3ffd9167567ef648beece6564650f85c3baa8.png)
+[Contexto 4](../../assets/originals/13fe7a16a42d1d61776fe1d481ddeef1337c72fbfce649da14ddbd6ed2e71017.png)
+[Contexto 5](../../assets/originals/016f37d717f4412e78917536727b2fc9089534d6e6811fb39eb5a12c4ef06beb.png)
+[Contexto 6](../../assets/originals/ac3ce9684090f9e40a546d8008fcc916b18f49a7abbd704816b2254bce34deb4.png)
+[Contexto 7](../../assets/originals/f7978d664b5c567823fee80630f8f9bd562597f6fcd274c5b30861437128e78e.png)
+[Contexto 8](../../assets/originals/60daa0968c5a6720cef7882e15c90f097a9e1db64cb56bce1ac55d756cfd383b.png)
+
