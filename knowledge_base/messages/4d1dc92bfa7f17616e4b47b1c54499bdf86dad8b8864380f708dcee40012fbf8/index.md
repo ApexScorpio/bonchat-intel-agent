@@ -10799,3 +10799,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fd77abf04b179a0f2a7b801c9a4a1c7ff2e5dc24214050846fb0d3c43afb6464.png)
 [Contexto 8](../../assets/originals/e19dbe24eba7b0f9d80be5c4c65c1f807e3a180c6ac1d9d749c6388540bd540c.png)
 
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/74e7a5cc99ddff12579f35a04a12cbe60239a77492033987c80f6a683e34875a.png)
+
+```text
+Olga, [2026.12.18 13:12]
+ok
+
+Gouveia, [2026.12.18 13:12]
+[ Foto ]
+
+Beatriz, [2026.12.18 13:12]
+Bom dia
+
+Ana Paula, [2026.12.18 13:12]
+Eu recebi, e já envia a captura
+
+ritha, [2026.12.18 13:12]
+[ Foto ]
+
+jociano lopes, [2026.12.18 13:12]
+[ Foto ]
+
+Susana leal Assistente, [2026.12.18 13:12]
+Vou receber á noite 😊
+
+Nuno Ferreira TIMI, [2026.12.18 13:12]
+[ Foto ]
+
+Reji🇧🇷🌹, [2026.12.18 13:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e19dbe24eba7b0f9d80be5c4c65c1f807e3a180c6ac1d9d749c6388540bd540c.png)
+[Contexto 2](../../assets/originals/258a93643de1ef6ea76d5c0ba1a7ef2f8db18db414b3852e475d80d0748478a7.png)
+[Contexto 3](../../assets/originals/7dbead0acad70b74c1a42214f3a899e98d339378169fce41af78728949c28df5.png)
+[Contexto 4](../../assets/originals/bf4d00f482ac57a8d51b90a54bd5c70941290268430fe1ab393a70891731f5a4.png)
+[Contexto 5](../../assets/originals/10e63d4497c242844c40a7e69d6dff81fb14bb9b2e2e076b6298c9b81dc8f37c.png)
+[Contexto 6](../../assets/originals/b20ab8d54a85ad4e4e7199f7ccd765cf56ac51e080135d9dacef5b41bd66e91f.png)
+[Contexto 7](../../assets/originals/7ba8ac7de54f2ebb411c0c3576cf969c90c8f3f2a3ce8585abb2a2a1ffd2b641.png)
+[Contexto 8](../../assets/originals/74e7a5cc99ddff12579f35a04a12cbe60239a77492033987c80f6a683e34875a.png)
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/e9ca87dc3a93fa907cbc3ec63809ca1d14310d5425354f2add2dc6216a27d9be.png)
+
+```text
+IA, [2026.12.18 13:12]
+[ Foto ]
+
+Ferr.:, [2026.12.18 13:12]
+[ Foto ]
+
+Ferr.:, [2026.12.18 13:12]
+Eu
+
+marie pierre, [2026.12.18 13:12]
+Bonjour 👋
+
+Gouveia, [2026.12.18 13:12]
+[ Foto ]
+
+Olga, [2026.12.18 13:12]
+ok
+
+Gouveia, [2026.12.18 13:12]
+[ Foto ]
+
+Beatriz, [2026.12.18 13:12]
+Bom dia
+
+Ana Paula, [2026.12.18 13:12]
+Eu recebi, e já envia a captura
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/269a5bea804c7ec7907224e70323dd61c8e00eb600a9c93569acf6df046379ed.png)
+[Contexto 2](../../assets/originals/bca0f211271a40f885824e9a2a57a58ff528b739b89f79f08e2358b15b18a728.png)
+[Contexto 3](../../assets/originals/2878cabc4d9802ffce4e338ca2ff6d74fbb4af172146facb8c0a7065690501c0.png)
+[Contexto 4](../../assets/originals/fef7fcce7f107b26d873731af0fb1a42475b3d114426fb19ecdd40e95d1dbc75.png)
+[Contexto 5](../../assets/originals/9a3db99a44c4e36763aadf7ddad64d3907987a78d1bc9511cbe56923da6b3b76.png)
+[Contexto 6](../../assets/originals/94d2806f8204ef15a7a6e737d7594dcba20ad5912027bf0e3c7de2cf6407fdea.png)
+[Contexto 7](../../assets/originals/25077ecac8649ddd3c9cc7dda98b57a5359f27fca171a68f31a685d7c37d35e8.png)
+[Contexto 8](../../assets/originals/e9ca87dc3a93fa907cbc3ec63809ca1d14310d5425354f2add2dc6216a27d9be.png)
+
