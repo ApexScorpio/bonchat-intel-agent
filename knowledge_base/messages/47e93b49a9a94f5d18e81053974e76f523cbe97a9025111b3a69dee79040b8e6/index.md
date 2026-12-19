@@ -1925,3 +1925,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d3776f335a6f2ade821473c9bdd55a1fe400406e1cf2581d4230c640a664d297.png)
 [Contexto 8](../../assets/originals/7fd608f188015379935eb4f1e7f2b8f9d25b8d0dfd8ed04f7b85218143f9b324.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/e63b584474f7dd356a890d887adfbabc3e4a93bad6145ae5bffd426dffa225d9.png)
+
+```text
+Theodore, [2026.12.18 21:02]
+
+
+Theodore, [2026.12.18 21:03]
+Quem não participou na reunião: avisem-se uns aos outros. Ultimamente têm aderido muitos membros novos à empresa e eles podem ainda não estar bem familiarizados com o horário das reuniões; é preciso dizer-lhes.
+
+Theodore, [2026.12.18 21:04]
+O tempo passa depressa; num instante, 2026 já entrou na sua fase final. Faltam poucos dias para o Natal e está cada vez mais perto o novo ano.
+
+Theodore, [2026.12.18 21:04]
+No final de cada ano, devemos parar para fazer um balanço: que progressos alcançámos este ano? Que mudanças ocorreram na equipa? Que objetivos ainda não foram cumpridos?
+
+Theodore, [2026.12.18 21:04]
+Esta noite, quero aproveitar esta oportunidade para falar seriamente com todos sobre o crescimento do último ano, o trabalho que a equipa está atualmente a desenvolver e como devemos planear 2027.
+
+Theodore, [2026.12.18 21:05]
+Porque espero que todos não vejam apenas as oportunidades imediatas, mas que tenham também bem claro o rumo do desenvolvimento futuro.
+
+Theodore, [2026.12.18 21:05]
+O esforço do último ano é a base, mas a expansão do mercado, o crescimento da equipa e a promoção pessoal no próximo ano são os pontos em que temos de nos concentrar em conjunto a seguir.
+
+Theodore, [2026.12.18 21:06]
+Recordando quando acabámos de conhecer a TIMI, muitos parceiros não estavam familiarizados com a plataforma, os equipamentos nem o desenvolvimento da equipa.
+
+Theodore, [2026.12.18 21:06]
+Alguns não sabiam como apresentar, outros não se atreviam a comunicar proativamente e havia ainda quem não tivesse claro em que direção deveria esforçar-se no futuro.
+
+Theodore, [2026.12.18 21:07]
+Mas, depois deste período de aprendizagem e prática, vimos muitas mudanças.
+
+Theodore, [2026.12.18 21:07]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:07]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:08]
+Alguns parceiros, através de esforço contínuo, conseguem agora obter mais de 2.500 euros de rendimento fixo por mês;
+
+Theodore, [2026.12.18 21:08]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:08]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:08]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:08]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:09]
+Há membros que já conseguiram, num só dia, um resultado de 2.175 dólares;
+
+Theodore, [2026.12.18 21:11]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:11]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:11]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:11]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7fd608f188015379935eb4f1e7f2b8f9d25b8d0dfd8ed04f7b85218143f9b324.png)
+[Contexto 2](../../assets/originals/c12605036c0fb202dfafd2971f04ddb79bfbf2f87f599d6c47d393e59e9a7d94.png)
+[Contexto 3](../../assets/originals/38cfc0d6564e458742fab0ec46ce44d40f58de9b46c485994aaa323adfc87f8d.png)
+[Contexto 4](../../assets/originals/210fcd450d93f7d970a4a1cbcf16305aae766ce48a885676ca6e43cfac5155a4.png)
+[Contexto 5](../../assets/originals/6618ea1498b1fda791992f13648429d75053f7f6044daece273d3e5686935a8a.png)
+[Contexto 6](../../assets/originals/05eb09c5281afdb62267bf8f7dd7d02726bd2c5659fa033181a16481f03f1b6f.png)
+[Contexto 7](../../assets/originals/7debc5375fd19f26fb4a45c5b21513b1288ca58553a229fe81006bed93b4018c.png)
+[Contexto 8](../../assets/originals/e63b584474f7dd356a890d887adfbabc3e4a93bad6145ae5bffd426dffa225d9.png)
+
