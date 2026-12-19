@@ -5193,3 +5193,138 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3514db1708f01e42ace8a0b804eee64ac4ce6b41fbbdc1db7e376f300f9fd196.png)
 [Contexto 8](../../assets/originals/2990c83d30afae04376eb9586e1aabd1916d0e3cd7d3867583a1488cf18aa8ca.png)
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/17935d429bcd8f5177ba6ac9eac5df72738d818302b592a35e3784c32c7ab6fa.png)
+
+```text
+Carlos, [2026.12.18 11:46]
+Ajudei o meu amigo a comprar o dispositivo T4, e ele conseguiu juntar-se ao TIMI com sucesso como parceiro TIMI, podendo ainda usufruir de 5 dias de rendimentos do dispositivo T5.
+
+Carlos, [2026.12.18 11:47]
+[ Foto ]
+
+Carlos, [2026.12.18 11:48]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI Mall — Administrador, [2026.12.18 11:49]
+🚀🚀🚀 Atenção, parceiros: faltam 10 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Mário Santos, [2026.12.18 11:50]
+Bom dia
+
+Emanuel Bastos, [2026.12.18 11:52]
+bom dia
+
+Carlos, [2026.12.18 11:53]
+[ Foto ]
+
+Carlos, [2026.12.18 11:53]
+Já carreguei as contas de 3 membros da equipa. Às 12h00 em ponto, começamos a comprar.
+
+TIMI Mall — Administrador, [2026.12.18 11:55]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2990c83d30afae04376eb9586e1aabd1916d0e3cd7d3867583a1488cf18aa8ca.png)
+[Contexto 2](../../assets/originals/ff93d575fdaea87181cec7745428c9c621a1973e5e40c245f57f83baddcbc893.png)
+[Contexto 3](../../assets/originals/5e8f3a0fa2c3033c19ed582e6706daeeeb02379426d0d4a9fe8b1b51f959217c.png)
+[Contexto 4](../../assets/originals/c0052d2b2bbec30452c47c108833a99efb3b5be7ed824447458c7b2fe2acc342.png)
+[Contexto 5](../../assets/originals/d4d3be0d48c1d0dd1bcfc507c2d5eda15531ecee40d599675db62e724f86af31.png)
+[Contexto 6](../../assets/originals/c0306a6cf917367abdc62287570c912d356eef3102a411a5d8c42028717c6c68.png)
+[Contexto 7](../../assets/originals/ab246afabf43b1c37794abec615849a750272e1491b3aeb39b376f3f59d9af35.png)
+[Contexto 8](../../assets/originals/17935d429bcd8f5177ba6ac9eac5df72738d818302b592a35e3784c32c7ab6fa.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/5f64740136f8a12b74ea707d3f40d7ef02a98e2a466514663253fa84abadec91.png)
+
+```text
+Carlos, [2026.12.18 11:43]
+[ Foto ]
+
+Carlos, [2026.12.18 11:43]
+Hoje já carreguei as contas dos 4 novos membros da equipa. Assim que der 12h00, começamos logo a comprar.
+
+nicollas, [2026.12.18 11:43]
+Bom dia timi, como vcs estão?
+
+Walcenyr Trindade, [2026.12.18 11:43]
+Bons dias
+
+Walcenyr Trindade, [2026.12.18 11:44]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.18 11:46]
+374754
+
+Carlos, [2026.12.18 11:46]
+[ Foto ]
+
+Carlos, [2026.12.18 11:46]
+Ajudei o meu amigo a comprar o dispositivo T4, e ele conseguiu juntar-se ao TIMI com sucesso como parceiro TIMI, podendo ainda usufruir de 5 dias de rendimentos do dispositivo T5.
+
+Carlos, [2026.12.18 11:47]
+[ Foto ]
+
+Carlos, [2026.12.18 11:48]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI Mall — Administrador, [2026.12.18 11:49]
+🚀🚀🚀 Atenção, parceiros: faltam 10 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/17935d429bcd8f5177ba6ac9eac5df72738d818302b592a35e3784c32c7ab6fa.png)
+[Contexto 2](../../assets/originals/164ac68e53b32cfd98b30fd76fe3c6a9a4b523588fcd97826cc7b724705ac67a.png)
+[Contexto 3](../../assets/originals/ed1918fe5d12501b605bde7b5317c9189d14dcd2a446988f4c8e33135d8c7fc3.png)
+[Contexto 4](../../assets/originals/8ca2575d811eaff0822909b0377b6fa46085567867e6a07e34bb185ad20282c3.png)
+[Contexto 5](../../assets/originals/abad1da20a342a4ea23285da8e43e018e973d6e02c9546488ce3e29b65a67786.png)
+[Contexto 6](../../assets/originals/bcbc1be24614fde4684288043c80e437e41072470342dcf3a8b52ccdbcfb23b1.png)
+[Contexto 7](../../assets/originals/93d2b3314a0ca10ceb84bb5d50289f1c9f153015ca156873346fe2fcfa7c3509.png)
+[Contexto 8](../../assets/originals/5f64740136f8a12b74ea707d3f40d7ef02a98e2a466514663253fa84abadec91.png)
+
