@@ -7173,3 +7173,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/573e1c2285c8e08e189055cc2970a9f215e02a04749ffc5dd3dd6f5d270522af.png)
 [Contexto 8](../../assets/originals/18283d371a9ec498bc249e84b0d30b08f884be2509cb69a15eaca4d6fba9e9f8.png)
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/75b4998e05817aaa7bb2cefef5e0af8a9e492f975575527c7ac986381fc3bd6e.png)
+
+```text
+TIMI, [2026.12.18 16:14]
+Número da sorte de hoje:  325935
+
+Número da sorte especial de hoje: xx.67=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Ncono, [2026.12.18 16:14]
+[ Foto ]
+
+Dinis, [2026.12.18 16:14]
+ok
+
+nunes, [2026.12.18 16:14]
+Ok
+
+Jesus, [2026.12.18 16:14]
+ok
+
+Elena, [2026.12.18 16:14]
+[ Foto ]
+
+Silvia, [2026.12.18 16:14]
+feito
+
+Alessandra, [2026.12.18 16:14]
+Ok
+
+Gabriele, [2026.12.18 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18283d371a9ec498bc249e84b0d30b08f884be2509cb69a15eaca4d6fba9e9f8.png)
+[Contexto 2](../../assets/originals/2a7d2612195938c953372f84f082120cde46a641a7e36b744e56f178be93d4b2.png)
+[Contexto 3](../../assets/originals/67ff0a46c60c4b7695c081bec1bd12171ccc1dd8942dab979e95eb41302e425d.png)
+[Contexto 4](../../assets/originals/d12cd08f7a154b6e1dc158e6c52b5e7c21ad3275cc328cc0a45c3be8a06d5106.png)
+[Contexto 5](../../assets/originals/f10f81ac6116a646627780af1c34a5cf8d81b5f9832dcfa4a222010f15f4df9c.png)
+[Contexto 6](../../assets/originals/593e462b2a5f0703b6797718d6deecb656f85252f5ce9c09ad41987a0fc52091.png)
+[Contexto 7](../../assets/originals/6c89f61f55c5255b97984ddf14db9f404ec4bef48ab872ff4f50b119711aa4bd.png)
+[Contexto 8](../../assets/originals/75b4998e05817aaa7bb2cefef5e0af8a9e492f975575527c7ac986381fc3bd6e.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/7151274ff47d2a68e685aedb47450bd80a0ccf59a1c9610d891f9f95df9e9447.png)
+
+```text
+Meire, [2026.12.18 16:13]
+[ Foto ]
+
+escobar, [2026.12.18 16:13]
+okidoki
+
+TIMI, [2026.12.18 16:13]
+Número da sorte de hoje:  325935
+
+Número da sorte especial de hoje: xx.67=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Nayane, [2026.12.18 16:13]
+Ok
+
+Hingridy, [2026.12.18 16:13]
+[ Foto ]
+
+Junior, [2026.12.18 16:13]
+ok
+
+Lana, [2026.12.18 16:13]
+ок
+
+Juvenil, [2026.12.18 16:13]
+feito
+
+Marta Domingos, [2026.12.18 16:13]
+ja esta
+
+João Morrão, [2026.12.18 16:13]
+feito
+
+joão miguel, [2026.12.18 16:13]
+ok.
+
+santos, [2026.12.18 16:13]
+feito
+
+TIMI, [2026.12.18 16:14]
+Número da sorte de hoje:  325935
+
+Número da sorte especial de hoje: xx.67=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Ncono, [2026.12.18 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/75b4998e05817aaa7bb2cefef5e0af8a9e492f975575527c7ac986381fc3bd6e.png)
+[Contexto 2](../../assets/originals/3f82163d5f269f8288cc1c8e0bea17e23f778d777b30fe10e332dda2346a11db.png)
+[Contexto 3](../../assets/originals/fc29554684fdf261e97df1d35bfe50028653b2727c9c38680e6c226aa0dd4054.png)
+[Contexto 4](../../assets/originals/96721f34b32857f1f205fd239aa191481ec7a95efeeb58ffe6199aa8f4403471.png)
+[Contexto 5](../../assets/originals/26b12693b12f6881f02af0265a915811fb653bc1645123646ffc87d27bdbcb7c.png)
+[Contexto 6](../../assets/originals/a6b8df1f88112a33730cc05b135d94a1cb0d2cdcae0f7fb1223e2a3a6e732160.png)
+[Contexto 7](../../assets/originals/befdd18b59788ebb87f70ca309682d8304d8d20ec0e48c84fc451fef1d82eac9.png)
+[Contexto 8](../../assets/originals/7151274ff47d2a68e685aedb47450bd80a0ccf59a1c9610d891f9f95df9e9447.png)
+
