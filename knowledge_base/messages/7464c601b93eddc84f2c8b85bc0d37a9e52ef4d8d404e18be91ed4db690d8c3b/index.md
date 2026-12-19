@@ -11791,3 +11791,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4f3fd89249346b6af0860f0fb2382c8dd6f77e7a3c90a2364e83b69a9271aa4b.png)
 [Contexto 8](../../assets/originals/1a7c6f15694e995818d10f633b6cc3436d1daabecc1429ac22fcb4e79c8452cb.png)
 
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/b817ced1bd68a61cc209dbad11c0eedf0c795d222392b8d78d30b03fb067858a.png)
+
+```text
+Theodore, [2026.12.17 00:31]
+Boa notícia! O bónus por tempo limitado já está aberto! 
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima. Por exemplo, se comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente e informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Theodore, [2026.12.17 00:31]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+Amadeu, [2026.12.17 10:13]
+bom dia
+
+Cristiana, [2026.12.17 10:24]
+[ Foto ]
+
+Cristiana, [2026.12.17 10:24]
+[ Foto ]
+
+Cristiana, [2026.12.17 10:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a7c6f15694e995818d10f633b6cc3436d1daabecc1429ac22fcb4e79c8452cb.png)
+[Contexto 2](../../assets/originals/ea97b854ddf2ae16b37669488ee5cb8eb2c9e1c42cbf519058f52bc3c331151a.png)
+[Contexto 3](../../assets/originals/30a7758e374b1d22d1e11d944c70361cb69c1d8f6e1e5a0300b320ec24e1915e.png)
+[Contexto 4](../../assets/originals/007afb4cbf45dae09f01d475ee667730fcf20198e9fe8387a43c3b1032608617.png)
+[Contexto 5](../../assets/originals/d514f7e1e38144d6e4cbfe83444617d6b5814432285e27511696f95a9b9b620b.png)
+[Contexto 6](../../assets/originals/e4dd57cf6d0153b1575b7cce6c92ad0cdac37e84c39ab17bbe8fa49b18612b47.png)
+[Contexto 7](../../assets/originals/f66690ffa2788184fd3bc0cdce565015f09e757105b85357519f2bbfeff54079.png)
+[Contexto 8](../../assets/originals/b817ced1bd68a61cc209dbad11c0eedf0c795d222392b8d78d30b03fb067858a.png)
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/c1769faa2aa12afe4bcd15733c728f306e7b63789cbd3e0dcd68d4a4b4166ecb.png)
+
+```text
+Miguel, [2026.12.16 23:36]
+[ Foto ]
+
+Miguel, [2026.12.16 23:36]
+[ Foto ]
+
+Miguel, [2026.12.16 23:36]
+[ Foto ]
+
+Miguel, [2026.12.16 23:37]
+Reembolso dos 200 pontos
+
+Theodore, [2026.12.16 23:54]
+[ Vídeo ]
+
+Theodore, [2026.12.16 23:54]
+[ Vídeo ]
+
+Theodore, [2026.12.17 00:31]
+Boa notícia! O bónus por tempo limitado já está aberto! 
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima. Por exemplo, se comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente e informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Theodore, [2026.12.17 00:31]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+Amadeu, [2026.12.17 10:13]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b817ced1bd68a61cc209dbad11c0eedf0c795d222392b8d78d30b03fb067858a.png)
+[Contexto 2](../../assets/originals/0ddb6a5686729b542481f3899f5b43c2a5f452e769049da32c16514779f91fd9.png)
+[Contexto 3](../../assets/originals/6b5972c1edec80a47d0072f67cb5b6195ee6a9bc793c3b8fef944fe3b317a4c8.png)
+[Contexto 4](../../assets/originals/bd5e1ecdb815ebab6804758adf44f31e7230e3dcbeb7b9753babf3f00eee0288.png)
+[Contexto 5](../../assets/originals/93beae28a329d9a1451aad6c9dd40ac9eb2783f178afd68ec302c73e3275e798.png)
+[Contexto 6](../../assets/originals/f9de5ef2f392538b5d9959ba6da0b566ac34a42c9f30a875f881267334bf7731.png)
+[Contexto 7](../../assets/originals/583e381371572858d38cc6a534d1687143fe821802ca04ebd53a0298630eb36c.png)
+[Contexto 8](../../assets/originals/c1769faa2aa12afe4bcd15733c728f306e7b63789cbd3e0dcd68d4a4b4166ecb.png)
+
