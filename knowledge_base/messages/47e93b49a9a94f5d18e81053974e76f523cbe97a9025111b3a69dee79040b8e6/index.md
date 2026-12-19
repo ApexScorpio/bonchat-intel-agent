@@ -3950,3 +3950,112 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/e9264c734791244b8be7c4e67f2ef0ce14fbb232dc9eaac02404361d18e47092.png)
 [Contexto 9](../../assets/originals/ab57511ea87b634e2681fdf82c4942f401f2ca69709f758c824973537f493f31.png)
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/71bd33b738e928e471127484bd7d442448a8a9f9513c62f7962d5405738936c5.png)
+
+```text
+Delfina, [2026.12.18 18:30]
+[ Foto ]
+
+Delfina, [2026.12.18 18:30]
+[ Foto ]
+
+Delfina, [2026.12.18 18:31]
+Olá a todos, sou a Delfina. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+SERGIOSILVA, [2026.12.18 18:32]
+👍
+
+TIMI, [2026.12.18 18:42]
+[ Foto ]
+
+TIMI, [2026.12.18 18:42]
+🎊 🎊 🎊 O local do evento de lançamento de produtos da TIMI hoje está extremamente animado. Muitos parceiros enviaram fotos fantásticas das suas experiências pessoais com as bicicletas partilhadas e dos testes aos capacetes de ciclismo. Cada foto transmite o entusiasmo e a alegria de todos!
+
+❤️ Vamos continuar a partilhar os momentos fantásticos do local, transmitindo este entusiasmo e felicidade a mais parceiros!
+
+Sophie, [2026.12.18 18:42]
+[ Foto ]
+
+Sophie, [2026.12.18 18:43]
+Obrigada Théodore 👏🏼
+
+Fernando, [2026.12.18 18:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab57511ea87b634e2681fdf82c4942f401f2ca69709f758c824973537f493f31.png)
+[Contexto 2](../../assets/originals/b77c93c89d0debbd30a9db3cfde5f381b6c9ca931754686b5636b3dc2044a422.png)
+[Contexto 3](../../assets/originals/d38fdd595a796051d1fd7fec430baf7eba5558bd18c5ad939025bc331dfdf624.png)
+[Contexto 4](../../assets/originals/6d912ba1bd94316474f3628047b81a4dfdbba999ddef3cea023ae0b63343d3f7.png)
+[Contexto 5](../../assets/originals/e3493b477c3f3373376aa397bf35227d82414d07086efce08cadc77520aaffb2.png)
+[Contexto 6](../../assets/originals/86bd013bc0c5112413128adb9a26246606dc0adc3abef0a78d57da1ff5b62d99.png)
+[Contexto 7](../../assets/originals/30514666f84ba7c0942e14c9fe001f7521e390c1df72688a1b7a41728526f1a4.png)
+[Contexto 8](../../assets/originals/71bd33b738e928e471127484bd7d442448a8a9f9513c62f7962d5405738936c5.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/428da7031c6136ce791478aac9a075971dcaaffc18b2492cc6b72f776966b015.png)
+
+```text
+Cristiana, [2026.12.18 18:04]
+Sou a Cristiana e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Recompensa de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Theodore, [2026.12.18 18:04]
+📢 Aviso de reunião TIMI-68
+
+Hoje às 21:00, hora de Portugal, vamos realizar uma reunião importante no grupo TIMI-68, para explicar a direção de desenvolvimento da empresa e as políticas de benefícios correspondentes.
+
+🎁 A reunião também tem preparado um prémio de sorte em USDT, uma surpresa que não podes perder!
+
+Pedimos que compareças a horas e avises os membros da equipa.
+
+Aldegunda, [2026.12.18 18:07]
+[ Foto ]
+
+Delfina, [2026.12.18 18:30]
+[ Foto ]
+
+Delfina, [2026.12.18 18:30]
+[ Foto ]
+
+Delfina, [2026.12.18 18:31]
+Olá a todos, sou a Delfina. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/71bd33b738e928e471127484bd7d442448a8a9f9513c62f7962d5405738936c5.png)
+[Contexto 2](../../assets/originals/6c0a8f9955a58478c26aae2c16b0c6431a07c5ce22e3a8f2621a6050c9ea6912.png)
+[Contexto 3](../../assets/originals/5dd4c72d4fcc5185d94b12f25f734be142116370f9bb576b73de532e661c5aaa.png)
+[Contexto 4](../../assets/originals/9247a2008ac4bebd529676b4f65647c1cce6601e2e49c980b781300bf1b65df2.png)
+[Contexto 5](../../assets/originals/f5208815d8c53d2a8c8b0e22c6bac2c858e1b9a9b8b13dc2edffcfc7577b1c36.png)
+[Contexto 6](../../assets/originals/fb3f31fc78bcab904bd3c29b65d8538ec8bd706b0444e37aaca815e34ccd76d3.png)
+[Contexto 7](../../assets/originals/abd6da580ec124bc5aba9902d090e25f5944c75a9da6eb06ef7d7ea7433070de.png)
+[Contexto 8](../../assets/originals/428da7031c6136ce791478aac9a075971dcaaffc18b2492cc6b72f776966b015.png)
+
