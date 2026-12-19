@@ -5577,3 +5577,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f4e2b42dd0aefcca972e615593e46eda89ef55b6ae4900b5ec76bf5f5ea90ea9.png)
 [Contexto 8](../../assets/originals/3d4920ff8051138a50501f7d52db9949039971ba67e75928639ad056c0fe8d4d.png)
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/bb03c2d83e7ca39f7d91db6573de962de8cc2eb18ff11cc19128dd1f4bb26863.png)
+
+```text
+Bacari, [2026.12.18 17:43]
+[ Foto ]
+
+David, [2026.12.18 17:43]
+[ Foto ]
+
+David, [2026.12.18 17:43]
+hoje recrutei o meu parceiro e recebi a recompensa pelo recrutamento logo no mesmo instante!
+Obrigado TIMI
+E Obrigado JAMES VICK
+
+Bacari, [2026.12.18 17:43]
+Muito obrigado James pelo compensa
+
+Victor De Avila, [2026.12.18 17:45]
+[ Foto ]
+
+A.D, [2026.12.18 17:45]
+Mas é melhor tirar as fotos de ângulos diferentes para que o gestor possa perceber a situação no local e também facilitar a avaliação posterior sobre se vale a pena uma análise mais aprofundada
+
+Lilly, [2026.12.18 17:46]
+Verdade
+
+Miguel, [2026.12.18 17:48]
+Então se nas proximidades já houver painéis publicitários de outras marcas isso significa que esta zona é relativamente adequada para publicidade
+
+TIMI--NO.08, [2026.12.18 17:50]
+[ Arquivo : 16122026_20261216_203745 TIMI 008.pdf ]
+
+TIMI--NO.08, [2026.12.18 17:50]
+📅16/12/2026
+
+🎉O conteúdo da reunião do diretor-geral Jonathan já foi organizado. Esperamos que todos os parceiros façam o download e guardem atempadamente, e partilhem ativamente com os membros da equipa. Familiarizem-se com o conteúdo da reunião, dominem as regras e as formas de recompensa, para se ajudarem a ganhar mais recompensas! Pedimos a todos que aproveitem o tempo para estudar e passar à ação.
+
+flavio, [2026.12.18 17:50]
+[ Foto ]
+
+flavio, [2026.12.18 17:51]
+pagamento recebido ontem, obrigado James e Leandro nosso líder em Londrina
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/391080e072c3f5161030207de8ce5acf50d7b1585e435d504fea9a6420d0f00d.png)
+[Contexto 2](../../assets/originals/bdb8e5cb76986794596a01f6d0317b4b364cb948d114de940da4e408b36227a6.png)
+[Contexto 3](../../assets/originals/8d00377d0aa8852f352a514b376850359f2b394e89b5c326ef01e7f4b5c80deb.png)
+[Contexto 4](../../assets/originals/4c473db1a2173a3dfb6fa190097fe75fb62373de39218865f73ebf03af3ea368.png)
+[Contexto 5](../../assets/originals/10b653d2a68bdab3edbee12edfa7a96706b7d908163838bf276ed5b6d735746d.png)
+[Contexto 6](../../assets/originals/9ea4b7b4f442019c0fa9c9ec810413181f2c6c3846ed34910850fe2cf26c415b.png)
+[Contexto 7](../../assets/originals/503bcce30350cc4c30368947cacb38cba3e7a28fab0150acc9e8edf81b6b4675.png)
+[Contexto 8](../../assets/originals/bb03c2d83e7ca39f7d91db6573de962de8cc2eb18ff11cc19128dd1f4bb26863.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/1509a9babd2d632a8edb1bcdb4081d77918c3aef3507904781dd732c3ea8316c.png)
+
+```text
+Davi, [2026.12.18 17:38]
+[ Foto ]
+
+Davi, [2026.12.18 17:38]
+Já preparei as contas TIMI MALL dos novos membros da equipa.
+
+Miguel, [2026.12.18 17:40]
+Assim visto a avaliação preliminar é mais complicada do que eu pensava será que nós parceiros comuns também podemos participar na procura destes locais
+
+Miss Cunha, [2026.12.18 17:40]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Balde, [2026.12.18 17:42]
+[ Foto ]
+
+Francisco, [2026.12.18 17:42]
+Claro que podes prestar mais atenção quando sais à rua e se encontrares uma zona de publicidade adequada podes tirar fotos registar e organizar a localização específica
+
+Balde, [2026.12.18 17:42]
+Obrigado James pelos recompensa
+
+Bacari, [2026.12.18 17:43]
+[ Foto ]
+
+David, [2026.12.18 17:43]
+[ Foto ]
+
+David, [2026.12.18 17:43]
+hoje recrutei o meu parceiro e recebi a recompensa pelo recrutamento logo no mesmo instante!
+Obrigado TIMI
+E Obrigado JAMES VICK
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ccae1678786d1f127a8d9e57076acd8fe9e70db2e1000f7af9df24f6e2a496a.png)
+[Contexto 2](../../assets/originals/6e1eeb10c7bbcd4925db127e9019df01f0faa76619ec2eb7c75974eb88ccfd7b.png)
+[Contexto 3](../../assets/originals/7d16c77242fd5d8a6e8b517b5f13fd0e23d165f0e717035aad242aae2318ee34.png)
+[Contexto 4](../../assets/originals/0d30dd72150526a1f36fca8e1f3dca2ed79a9b3dbc4e17f9bc8723ccb0d51e10.png)
+[Contexto 5](../../assets/originals/c23eb0412170b1cb5cc19aaa1d55f49e139edd72ad45032343c9c2749bd362aa.png)
+[Contexto 6](../../assets/originals/d4c78af61722517c3112cf615183ac14b4959237eebe771039c62aa96aba5683.png)
+[Contexto 7](../../assets/originals/cdb8c0f1a5cb8f95ca952551dcd5a5c43472289b2cbbf7c5ee1f19779929688f.png)
+[Contexto 8](../../assets/originals/1509a9babd2d632a8edb1bcdb4081d77918c3aef3507904781dd732c3ea8316c.png)
+
