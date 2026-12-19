@@ -4175,3 +4175,285 @@ presente
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/0fc5e3da034b7347df84a25b2bcb42976ad735cd0ee703c93d380b2d0097c05d.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/9e6c6d3c586b749d7711d4f78f6c8a1a28fbcc58862a9206471c48d2b4fb4d1c.png)
+
+```text
+Gilberto, [2026.12.18 19:54]
+Presente
+
+jose, [2026.12.18 19:55]
+presente
+
+Mara 🌸, [2026.12.18 19:55]
+Boa noite
+
+Issac Velozo, [2026.12.18 19:55]
+Presente
+
+LEOSIILVALS, [2026.12.18 19:55]
+Presente
+
+Arlindo jr, [2026.12.18 19:55]
+presente
+
+Andressa, [2026.12.18 19:55]
+Presente
+
+paulinha, [2026.12.18 19:55]
+Boa noite
+
+karina, [2026.12.18 19:55]
+presente
+
+Tiago, [2026.12.18 19:56]
+presente
+
+Costa, [2026.12.18 19:56]
+presente
+
+Humberto Apolinario, [2026.12.18 19:56]
+presente
+
+Sara, [2026.12.18 19:56]
+boa noite
+
+Iwurgue, [2026.12.18 19:56]
+presente
+
+Beatriz Vieira, [2026.12.18 19:57]
+Presente
+
+liliana, [2026.12.18 19:57]
+Boa noite
+
+Santos, [2026.12.18 19:57]
+Presente
+
+Tiago Mariano, [2026.12.18 19:57]
+opa
+
+Bruno Ribeiro, [2026.12.18 19:57]
+presente
+
+Francisca, [2026.12.18 19:57]
+presente
+
+Hingridy, [2026.12.18 19:58]
+ola
+
+JaimeP, [2026.12.18 19:58]
+presente
+
+MatheusG, [2026.12.18 19:58]
+Presente
+
+Ricardo, [2026.12.18 19:58]
+presente para a reunião
+
+Vanda, [2026.12.18 19:58]
+presente
+
+Marquinhos95, [2026.12.18 19:58]
+Presente
+
+Thiago, [2026.12.18 19:58]
+Boa noite presente
+
+josé, [2026.12.18 19:58]
+Presente
+
+camelia, [2026.12.18 19:58]
+presente
+
+Miguel Diallo, [2026.12.18 19:59]
+Presente
+
+Gouveia, [2026.12.18 19:59]
+presente
+
+Ekira, [2026.12.18 19:59]
+Presente
+
+Raposo, [2026.12.18 19:59]
+presente
+
+luis, [2026.12.18 19:59]
+presente
+
+Darame, [2026.12.18 19:59]
+Presente
+
+Gouveia, [2026.12.18 19:59]
+reunião no grupo 19.
+
+Bruno, [2026.12.18 19:59]
+presente
+
+Lavres, [2026.12.18 19:59]
+presente
+
+Fonseca, [2026.12.18 19:59]
+Presente
+
+Luis, [2026.12.18 19:59]
+presente
+
+Paulo Gabriel, [2026.12.18 19:59]
+Presente
+
+marcinho, [2026.12.18 19:59]
+presente
+
+Silva, [2026.12.18 19:59]
+presente
+
+Riquelme, [2026.12.18 19:59]
+presente
+
+Vaneide, [2026.12.18 19:59]
+presente
+
+edmar, [2026.12.18 19:59]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0fc5e3da034b7347df84a25b2bcb42976ad735cd0ee703c93d380b2d0097c05d.png)
+[Contexto 2](../../assets/originals/97c277f031ab35203b255c3f08e26dd38e0fe8efb1458f9834fc3d4a51c3722c.png)
+[Contexto 3](../../assets/originals/0fbcf21ac2aadef85e94b7496aaa6a479fdbde9f9951350c122066d27604f168.png)
+[Contexto 4](../../assets/originals/cd4df59bce9b490ec92f4b50e17f7303f9906315c277988eabd06d1b6c4e1050.png)
+[Contexto 5](../../assets/originals/2fc7d74317deb90cede85085d1d5b22c4d38eaf2a6ba91c0eb8c4e74785339aa.png)
+[Contexto 6](../../assets/originals/bfaa3de8f93f3af743d5e9fbd101162bdd50ca96d4634a118bb63b6cee61e0d4.png)
+[Contexto 7](../../assets/originals/1b0b40ea156c73b7e0b330fcb6f8a1198bcb3db90d8e08a4043c6e4dacf483f8.png)
+[Contexto 8](../../assets/originals/9e6c6d3c586b749d7711d4f78f6c8a1a28fbcc58862a9206471c48d2b4fb4d1c.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/420b5de071f617a22702afdc5ada7a55ee7bfdbe650dc86dee0f4e2228e0efd5.png)
+
+```text
+Yolanda, [2026.12.18 19:48]
+alguém sabe me dizer quantas bicicletas a Timi tem??
+
+TIMI Mall — Administrador, [2026.12.18 19:50]
+🚀🚀🚀 Atenção, parceiros: faltam 10 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+pereira, [2026.12.18 19:50]
+Em fevereiro de 2026 foi divulgado um primeiro lote de 20 bicicletas partilhadas distribuídas por cidades como Porto, Lisboa, Braga, Aveiro, Leiria, Marinha Grande, Águeda, Tavira, Agualva e Nova Pinar;
+
+Yolanda, [2026.12.18 19:51]
+muito obrigado
+
+Guilherme, [2026.12.18 19:52]
+boa noite
+
+Gabriel Lucas, [2026.12.18 19:52]
+Boa noite
+
+Cristorrone, [2026.12.18 19:52]
+boa noite
+
+sofia, [2026.12.18 19:52]
+boa noite
+
+Cunha, [2026.12.18 19:52]
+boa noite
+
+Arlete, [2026.12.18 19:53]
+Boa noite
+
+karina, [2026.12.18 19:53]
+boa noite
+
+João Batista, [2026.12.18 19:53]
+Presente
+
+Maria Maximiano, [2026.12.18 19:53]
+Boa noite
+
+kawã, [2026.12.18 19:54]
+presente
+
+Ildefonso, [2026.12.18 19:54]
+boas noites
+
+Sara, [2026.12.18 19:54]
+boa noite
+
+Lopes, [2026.12.18 19:54]
+boa noite
+
+TIMI Mall — Administrador, [2026.12.18 19:54]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Gilberto, [2026.12.18 19:54]
+Presente
+
+jose, [2026.12.18 19:55]
+presente
+
+Mara 🌸, [2026.12.18 19:55]
+Boa noite
+
+Issac Velozo, [2026.12.18 19:55]
+Presente
+
+LEOSIILVALS, [2026.12.18 19:55]
+Presente
+
+Arlindo jr, [2026.12.18 19:55]
+presente
+
+Andressa, [2026.12.18 19:55]
+Presente
+
+paulinha, [2026.12.18 19:55]
+Boa noite
+
+karina, [2026.12.18 19:55]
+presente
+
+Tiago, [2026.12.18 19:56]
+presente
+
+Costa, [2026.12.18 19:56]
+presente
+
+Humberto Apolinario, [2026.12.18 19:56]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e6c6d3c586b749d7711d4f78f6c8a1a28fbcc58862a9206471c48d2b4fb4d1c.png)
+[Contexto 2](../../assets/originals/504eb7fc118e1a96b9e0f96056c7f6797f9d240411d6e8ea605e243bc19d787f.png)
+[Contexto 3](../../assets/originals/15faf8da92911b14e0ac0c7985a02dbfe6f8043fae39e8facb4e2e1c7835ab72.png)
+[Contexto 4](../../assets/originals/23065961cea9d495c5212687fbde55e70b9fa778916eb76464a6661985c5745f.png)
+[Contexto 5](../../assets/originals/3cfe63e3cec867f626d4d5de39099186be575bcda4ec740a2b1e4dfbecd8c6fb.png)
+[Contexto 6](../../assets/originals/0cdc17a8152d17c6815838ed68981d5e92877fe7473d7928ea0015cd878991b8.png)
+[Contexto 7](../../assets/originals/20d2de0d1612443f204c8cbc884651b488c3e14e5b9d11df3daa9289e6fe35b7.png)
+[Contexto 8](../../assets/originals/420b5de071f617a22702afdc5ada7a55ee7bfdbe650dc86dee0f4e2228e0efd5.png)
+
