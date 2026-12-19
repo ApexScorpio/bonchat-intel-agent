@@ -5870,3 +5870,160 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a1e4d312406ebc3474cb819dec8c9f546cd1e5bb40c9187a57fcf1051ffe7429.png)
 [Contexto 8](../../assets/originals/463151dc208517dda85c77badd512e32995cce658b8030a53dad471ed92ed4ff.png)
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/0cfab2216226aa07e98d8f94aa34a4c840731bda52a90c39e1928b0206208e72.png)
+
+```text
+Alexandra Salvador, [2026.12.17 21:15]
+[ Foto ]
+
+Maria, [2026.12.17 21:15]
+carro
+
+Braz, [2026.12.17 21:15]
+dinheiro
+
+Fernando, [2026.12.17 21:15]
+Quem será o melhor gestor para receber 400.000 USDTs.
+
+Lucília, [2026.12.17 21:15]
+Bônus anuais
+
+Jacyra Sebastião, [2026.12.17 21:15]
+🤣🤣🤣
+
+Boy on Fleek, [2026.12.17 21:15]
+Todos querem dinheiro 😆😆😆
+
+MVale, [2026.12.17 21:15]
+prêmios anuais
+bastante bons
+
+maria, [2026.12.17 21:15]
+boa noite
+
+Denis Cabral, [2026.12.17 21:15]
+o dinheiro ti dá liberdade de escolher onde e como tirar proveito
+
+Alexandra Salvador, [2026.12.17 21:15]
+[ Foto ]
+
+Guilherme, [2026.12.17 21:15]
+aproveitar as campanhas
+
+MORETTO, [2026.12.17 21:15]
+😂
+
+Ediney007, [2026.12.17 21:15]
+[ Foto ]
+
+Soledade, [2026.12.17 21:15]
+Dinheiro
+
+Guilherme, [2026.12.17 21:16]
+aproveitar as campanhas
+
+Anna Sofia, [2026.12.17 21:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/32c05daba26b5a8f2300f1d312e64259fc52114f7c7d7d503b2e9656659f2422.png)
+[Contexto 2](../../assets/originals/18864480a335bce063bb2e712a9dc5ac9b6ba837d058e8ee00557b74f9a37589.png)
+[Contexto 3](../../assets/originals/0ff77919521595f4657396fc3b5f98b71f8900891d61d0636bcb2727a32a8060.png)
+[Contexto 4](../../assets/originals/20e824714b4fd4d5bcc7f6c1280d1f4e79c8d6d9bc0aa9f3a96662fc607a7339.png)
+[Contexto 5](../../assets/originals/ba6f99b6c335ce123294f0ea922c5b0686b032761259aafe36ca9dcdb48b2380.png)
+[Contexto 6](../../assets/originals/fc09979dd99edf38f0c4433821ae3d3f2d523ca124427ba8f775fa27689dfc94.png)
+[Contexto 7](../../assets/originals/e8de24142ab51ba40e579e67f1c24b0d5ad41fda2bc8bf9899f347176d744ea0.png)
+[Contexto 8](../../assets/originals/0cfab2216226aa07e98d8f94aa34a4c840731bda52a90c39e1928b0206208e72.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/41f38a1b92a1d3fea50be797a662c98e0fea56d743b28a793aa9c72ff2363b89.png)
+
+```text
+Albertino Costa, [2026.12.17 21:15]
+[ Foto ]
+
+Landeiro, [2026.12.17 21:15]
+o Jonathan falou dos prémios para os melhores gestores, bônus anuais
+
+Ramos, [2026.12.17 21:15]
+prémios anuais timi
+
+CarlosV, [2026.12.17 21:15]
+prêmios para os melhores
+
+Andreia Lima, [2026.12.17 21:15]
+interessante
+
+António Matias, [2026.12.17 21:15]
+tudo é bem vindo 😁
+
+Sónia Santos, [2026.12.17 21:15]
+dinheiro
+
+Papi, [2026.12.17 21:15]
+aproveitar as campanhas
+
+Luciana Monteiro, [2026.12.17 21:15]
+sim, as despesas
+
+FabioPires, [2026.12.17 21:15]
+Prémios
+
+Max, [2026.12.17 21:15]
+prêmios de fim de ano
+
+melo, [2026.12.17 21:15]
+[ Foto ]
+
+Elizângela 0linda, [2026.12.17 21:15]
+eu quero dinheiro
+
+Angela Sousa, [2026.12.17 21:15]
+[ Foto ]
+
+Alexandra Salvador, [2026.12.17 21:15]
+[ Foto ]
+
+Maria, [2026.12.17 21:15]
+carro
+
+Braz, [2026.12.17 21:15]
+dinheiro
+
+Fernando, [2026.12.17 21:15]
+Quem será o melhor gestor para receber 400.000 USDTs.
+
+Lucília, [2026.12.17 21:15]
+Bônus anuais
+
+Jacyra Sebastião, [2026.12.17 21:15]
+🤣🤣🤣
+
+Boy on Fleek, [2026.12.17 21:15]
+Todos querem dinheiro 😆😆😆
+
+MVale, [2026.12.17 21:15]
+prêmios anuais
+bastante bons
+
+maria, [2026.12.17 21:15]
+boa noite
+
+Denis Cabral, [2026.12.17 21:15]
+o dinheiro ti dá liberdade de escolher onde e como tirar proveito
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0cfab2216226aa07e98d8f94aa34a4c840731bda52a90c39e1928b0206208e72.png)
+[Contexto 2](../../assets/originals/1eb02f230dc50da2330a6ae9983c15a75a898b6cde44299ba066e75426eef518.png)
+[Contexto 3](../../assets/originals/99c41e1342793242df4e907d45baad0032c510a317ec077887c67dbb6980984f.png)
+[Contexto 4](../../assets/originals/cf2f3e46c712f51763ff1bcfba5736d9facb7d0149cf35c4ded40e9af49f10a1.png)
+[Contexto 5](../../assets/originals/c139314ea5aeb0418a0a0ab2ca34fe21918031be3768a5d65bbfbee480be81d5.png)
+[Contexto 6](../../assets/originals/6f2b43b8b9f3a0bd1bad5ce22d30dd4dfbea15d1d4d95e5180f0a4e6f7350ebc.png)
+[Contexto 7](../../assets/originals/e5e6b2efd4fc5adc6edd2a76ddf8e11f1142d76ff634bcc8cc68da1fbf8c06bf.png)
+[Contexto 8](../../assets/originals/41f38a1b92a1d3fea50be797a662c98e0fea56d743b28a793aa9c72ff2363b89.png)
+
