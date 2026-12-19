@@ -6302,3 +6302,281 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3e5e6c9a914892be9193b36bbac5158a646c80cf0b99290ff920aa38c916cc9c.png)
 [Contexto 8](../../assets/originals/abe848c7da964fe64896697073136b3f00cb5e7a70d88abc36ae27f14d44293f.png)
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/87eec3ff7bfc1d467ff1977c7df8e7d5280462e611077c4a4732c48c436aee38.png)
+
+```text
+Theodore, [2026.12.17 21:12]
+E há mais uma coisa: na reunião de ontem à noite do Jonathan, quais foram as informações importantes a que todos prestaram atenção?
+
+Theodore, [2026.12.17 21:13]
+Hoje muitos membros vieram ter comigo para definir objetivos de desafio. Uns querem telemóveis, outros querem carros.
+
+Theodore, [2026.12.17 21:13]
+Também há quem queira reembolso de despesas de viagem e quem queira recompensas em dinheiro.
+
+Ediney007, [2026.12.17 21:14]
+eu
+
+Ferr.:, [2026.12.17 21:14]
+Eu
+
+Da Silva, [2026.12.17 21:14]
+eu
+
+Jorgedias, [2026.12.17 21:14]
+eu
+
+Vanessa Cardoso, [2026.12.17 21:14]
+eu
+
+Brice Cunha, [2026.12.17 21:14]
+sim , despesas de viagem
+
+susana, [2026.12.17 21:14]
+eu
+
+Robenilza, [2026.12.17 21:14]
+Os prémios
+
+Telma Queiroz, [2026.12.17 21:14]
+Eu
+
+Max, [2026.12.17 21:14]
+dinheiro
+
+Marco, [2026.12.17 21:14]
+recompensa em dinheiro
+
+Suzi, [2026.12.17 21:14]
+eu
+
+Dora, [2026.12.17 21:14]
+eu
+
+jhordan, [2026.12.17 21:14]
+Eu
+
+Diego Lopes, [2026.12.17 21:14]
+eu
+
+Edgar Afonso, [2026.12.17 21:14]
+despesas de viagem
+
+Preciosa Correia, [2026.12.17 21:14]
+eu
+
+Machado, [2026.12.17 21:14]
+eu prefiro o dinheiro, neste momento
+
+Alexandra Salvador, [2026.12.17 21:14]
+Eu
+
+Eva Horta, [2026.12.17 21:14]
+eu quero saude
+
+Daisy, [2026.12.17 21:14]
+Boa
+
+Albertino Costa, [2026.12.17 21:14]
+eu
+
+Sandra sousa, [2026.12.17 21:14]
+eu
+
+Luiz, [2026.12.17 21:14]
+eu
+
+Aliona, [2026.12.17 21:14]
+Eu
+
+luiza, [2026.12.17 21:14]
+eu prefiro em dinheiro
+
+Letycia, [2026.12.17 21:14]
+eu
+
+Gustavo Gomes, [2026.12.17 21:14]
+Jhonatan ofereceu uma premiação para gestor , agente , parceiros que se destacam ... com valores interessantes
+
+sandra, [2026.12.17 21:14]
+Eu
+
+Ilto, [2026.12.17 21:14]
+presentes
+
+carla, [2026.12.17 21:14]
+Dinheiro
+
+Olinda, [2026.12.17 21:14]
+sim telemóvel
+
+Zânia, [2026.12.17 21:14]
+eu
+
+Nuno, [2026.12.17 21:14]
+eu👍🏻
+
+Jacyra Sebastião, [2026.12.17 21:14]
+recompensa em dinheiro
+
+Alis, [2026.12.17 21:14]
+eu preciso de um carro
+
+YARA VARELA, [2026.12.17 21:14]
+Prémio que será atribuído aos melhores gestores
+
+mariana, [2026.12.17 21:14]
+eu
+
+Paula, [2026.12.17 21:14]
+dinheiro
+
+Marcia, [2026.12.17 21:14]
+viagem
+
+barata, [2026.12.17 21:14]
+Vamos a isso
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abe848c7da964fe64896697073136b3f00cb5e7a70d88abc36ae27f14d44293f.png)
+[Contexto 2](../../assets/originals/a90de0b479f3c43ff442716be27a153f92ed2cd7dac97bb0b90c31a7f49a9ddd.png)
+[Contexto 3](../../assets/originals/ea0fecb0bd8a57c7dd673ab7fce526e0c94b8a03dc564a6d9e1f4ef19cc5f9be.png)
+[Contexto 4](../../assets/originals/be4dafb4fdf447f3d6f46c110a880859e3262da26d7e93736f21e34f8ae9baaf.png)
+[Contexto 5](../../assets/originals/aabeb9a749dee400c2ddc9646a990b6c00544707804371d9dc24d7b2c7a839ab.png)
+[Contexto 6](../../assets/originals/9fdcf4b1b3be613e9fc74e1f4dd19ae61ad0ff826f17e1b1088da73222828fd6.png)
+[Contexto 7](../../assets/originals/39ad0412df943fd7d9ba34c5378d17c143e8b2d07e57d96032cf32d7fc11de0b.png)
+[Contexto 8](../../assets/originals/87eec3ff7bfc1d467ff1977c7df8e7d5280462e611077c4a4732c48c436aee38.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/bddf1d59d8c2aba148aaa60352c3a3d98a79a9bcdcaeadc66dd744d89155b717.png)
+
+```text
+Ferr.:, [2026.12.17 21:11]
+Show
+
+kawã, [2026.12.17 21:11]
+BOA NOITE
+
+Theodore, [2026.12.17 21:11]
+Por isso espero que todas as equipas aproveitem esta oportunidade para organizar um jantar de Natal descontraído e agradável.
+
+Tatss, [2026.12.17 21:11]
+Sim
+
+Edgar Afonso, [2026.12.17 21:11]
+presente e abraços
+
+Alexandra Salvador, [2026.12.17 21:11]
+e a TIMI também 😉
+
+Jacyra Sebastião, [2026.12.17 21:11]
+Obrigada
+
+Theodore, [2026.12.17 21:11]
+Não é preciso procurar um restaurante muito luxuoso nem preparar presentes muito caros; o importante é que todos se possam sentar juntos, falar de como têm passado e partilhar as experiências deste ano.
+
+mariana, [2026.12.17 21:11]
+sim obrigada
+
+kawã, [2026.12.17 21:11]
+sim
+
+Andreia Lima, [2026.12.17 21:11]
+Boa noite
+
+Ediney007, [2026.12.17 21:11]
+aim
+
+Aline, [2026.12.17 21:11]
+Na minha equipa vamos ter um jantar, com cerca de quase 90 pessoas, com um convidado especial 🫢🤗
+
+Irailde, [2026.12.17 21:11]
+😍
+
+Ediney007, [2026.12.17 21:11]
+sim
+
+Ferr.:, [2026.12.17 21:11]
+O será em casa
+
+Machado, [2026.12.17 21:11]
+verdade
+
+Daisy, [2026.12.17 21:11]
+Sim
+
+Jorgedias, [2026.12.17 21:11]
+pode ser em casa?
+
+Junior Almeida, [2026.12.17 21:11]
+👏🏻👏🏻👏🏻👏🏻
+
+Theodore, [2026.12.17 21:11]
+👍
+
+Marco, [2026.12.17 21:11]
+👏👏👏👏
+
+Salomé, [2026.12.17 21:11]
+ena 😃🩷
+
+Regina Marcelo, [2026.12.17 21:12]
+já foi convida
+
+Luciana Monteiro, [2026.12.17 21:12]
+Estarei á trabalhar,  infelizmente
+
+Ferr.:, [2026.12.17 21:12]
+A minha equipa estara em casa
+
+Gustavo Gomes, [2026.12.17 21:12]
+tênis o melhor gestor .... tudo é mais facil
+
+Leonor, [2026.12.17 21:12]
+Já levei 3 negas
+
+Theodore, [2026.12.17 21:12]
+E há mais uma coisa: na reunião de ontem à noite do Jonathan, quais foram as informações importantes a que todos prestaram atenção?
+
+Theodore, [2026.12.17 21:13]
+Hoje muitos membros vieram ter comigo para definir objetivos de desafio. Uns querem telemóveis, outros querem carros.
+
+Theodore, [2026.12.17 21:13]
+Também há quem queira reembolso de despesas de viagem e quem queira recompensas em dinheiro.
+
+Ediney007, [2026.12.17 21:14]
+eu
+
+Ferr.:, [2026.12.17 21:14]
+Eu
+
+Da Silva, [2026.12.17 21:14]
+eu
+
+Jorgedias, [2026.12.17 21:14]
+eu
+
+Vanessa Cardoso, [2026.12.17 21:14]
+eu
+
+Brice Cunha, [2026.12.17 21:14]
+sim , despesas de viagem
+
+susana, [2026.12.17 21:14]
+eu
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/87eec3ff7bfc1d467ff1977c7df8e7d5280462e611077c4a4732c48c436aee38.png)
+[Contexto 2](../../assets/originals/45ce869bf80a02f9fe419500df0f21f87d4131d569226cf80c794f14263b7c15.png)
+[Contexto 3](../../assets/originals/60f15d8db744111b28ed6adcd7c4ab313c0e211688158abe9098e3be3d064805.png)
+[Contexto 4](../../assets/originals/d23c421c2b5a053d92ab95a75a09be249ba483d2eec454fbc200184ab7ef94b8.png)
+[Contexto 5](../../assets/originals/2af9d38b9613961f7db6e9b190adccf0ef82bb8128eec117522e6716e837cf68.png)
+[Contexto 6](../../assets/originals/345bec206d089fbe043dacce6ea40051ac5984405271a41a0313dc1d4ba63fcc.png)
+[Contexto 7](../../assets/originals/451b3075dae30482fce837a99ca143b30c6653cb7edfa0771cd7caeaeaead7ba.png)
+[Contexto 8](../../assets/originals/bddf1d59d8c2aba148aaa60352c3a3d98a79a9bcdcaeadc66dd744d89155b717.png)
+
