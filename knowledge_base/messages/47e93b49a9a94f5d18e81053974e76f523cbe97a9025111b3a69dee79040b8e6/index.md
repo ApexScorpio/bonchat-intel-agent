@@ -2338,3 +2338,224 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/c85ae146aaa037ac60e3fddde3a7ed9703573527434db29b2616b2c04ddcca99.png)
 [Contexto 9](../../assets/originals/679d61c500025ac6bc14e8a4bef4354fce8f70eaa3f280faeea2361648ecda2f.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/59c58c0603735a8b4a51cf6841f8f1ec9275be820838ffe5ea3e4fbf71f571cf.png)
+
+```text
+Marcos, [2026.12.18 20:57]
+boa noite
+
+Duarte, [2026.12.18 20:57]
+Boa noite
+
+Pedro Azevedo, [2026.12.18 20:57]
+presente
+
+Diego, [2026.12.18 20:57]
+presente
+
+Alessandro, [2026.12.18 20:57]
+boa noite
+
+Marlon, [2026.12.18 20:57]
+presente
+
+cintia cortes, [2026.12.18 20:57]
+Tou aqui
+
+Algarvio29, [2026.12.18 20:57]
+Presente
+
+Juninho, [2026.12.18 20:57]
+presente
+
+Elena, [2026.12.18 20:57]
+presente boa noite
+
+Luísa Montenegro, [2026.12.18 20:57]
+ba noite
+
+nuno, [2026.12.18 20:57]
+presente
+
+Sílvia Diogo, [2026.12.18 20:57]
+Excelente reunião da Agente Marisa Pereira e do Agente Rui Santos
+
+Tania Martins, [2026.12.18 20:57]
+boa noite malta, prontinha para a reunião 😊
+
+Wesley, [2026.12.18 20:57]
+presente
+
+Claudia, [2026.12.18 20:57]
+boa noite
+
+honorio, [2026.12.18 20:57]
+Presente
+
+Trizy, [2026.12.18 20:57]
+Boa noite! 💪🏻
+
+João Montes, [2026.12.18 20:57]
+Presente
+
+Alessandro, [2026.12.18 20:57]
+ops
+
+Marlon BRASIL, [2026.12.18 20:57]
+boa noite
+
+Sirlei Aparecida Silva, [2026.12.18 20:57]
+boa noite
+
+Marlon BRASIL, [2026.12.18 20:58]
+presente
+
+Iwurgue, [2026.12.18 20:58]
+presente
+
+Luís, [2026.12.18 20:58]
+boa noite presente
+
+Joel ferros, [2026.12.18 20:58]
+presente
+
+Martins, [2026.12.18 20:58]
+😎
+
+Leticia, [2026.12.18 20:58]
+Boa noite
+
+armelys, [2026.12.18 20:58]
+Presente
+
+Baron, [2026.12.18 20:58]
+Boa noite
+
+marcos, [2026.12.18 20:58]
+boa noite
+
+Carlos, [2026.12.18 20:58]
+[ Foto ]
+
+Juninho, [2026.12.18 20:58]
+boa noite presente
+
+maria galopim, [2026.12.18 20:58]
+boa noite theodore
+
+Rutinha, [2026.12.18 20:58]
+Boa noite
+
+Igor, [2026.12.18 20:58]
+presente
+
+Telma Queiroz, [2026.12.18 20:58]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/679d61c500025ac6bc14e8a4bef4354fce8f70eaa3f280faeea2361648ecda2f.png)
+[Contexto 2](../../assets/originals/4fded16c13a99727d91ef2d0b846504e1d7e5e719845f463a804f7bd6bbc4fb0.png)
+[Contexto 3](../../assets/originals/68a8fa1262ed05f8ff9f2024b8eb30d5cc374de1f158931453a7f6394e608175.png)
+[Contexto 4](../../assets/originals/30493d04632e797a3c42715534c2aedd0025a4ca2b84d0a8b3ffb84731a49266.png)
+[Contexto 5](../../assets/originals/dc25e6db9ddc3939b74186dc16c0a7840d4f4844add44632beffc1972faef94b.png)
+[Contexto 6](../../assets/originals/73251189ae11809a8ab3a7465aa9f1f7df36e038e2caa0c707b9368bc0c3ef92.png)
+[Contexto 7](../../assets/originals/da55efa49ffe7523199d67e97c4149a5aa4f018ccb05ad9f9e83f758cc58d02f.png)
+[Contexto 8](../../assets/originals/59c58c0603735a8b4a51cf6841f8f1ec9275be820838ffe5ea3e4fbf71f571cf.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/8cd9d87f2429421e2c6e4715c68236c227a25d2aa110542a37feb0839b104101.png)
+
+```text
+carla, [2026.12.18 20:56]
+[ Foto ]
+
+António Matias, [2026.12.18 20:56]
+boa noite
+
+Sílvia Diogo, [2026.12.18 20:56]
+[ Foto ]
+
+Joana, [2026.12.18 20:56]
+boa!!! 😊😊
+
+Nuno Soares, [2026.12.18 20:56]
+presente
+
+dania maia, [2026.12.18 20:56]
+Boa noite a todos
+
+silva, [2026.12.18 20:56]
+presente
+
+Aliona, [2026.12.18 20:56]
+Boa noite presente
+
+Filipe, [2026.12.18 20:56]
+boa noite
+
+Amadeu, [2026.12.18 20:56]
+presente
+
+João Montes, [2026.12.18 20:57]
+Boa noite
+
+Inês Duarte, [2026.12.18 20:57]
+Boa noite
+
+SERGIOSILVA, [2026.12.18 20:57]
+[ Foto ]
+
+silva, [2026.12.18 20:57]
+boa noite colegas Timi
+
+João Montes, [2026.12.18 20:57]
+Presente
+
+Marcos, [2026.12.18 20:57]
+boa noite
+
+Duarte, [2026.12.18 20:57]
+Boa noite
+
+Pedro Azevedo, [2026.12.18 20:57]
+presente
+
+Diego, [2026.12.18 20:57]
+presente
+
+Alessandro, [2026.12.18 20:57]
+boa noite
+
+Marlon, [2026.12.18 20:57]
+presente
+
+cintia cortes, [2026.12.18 20:57]
+Tou aqui
+
+Algarvio29, [2026.12.18 20:57]
+Presente
+
+Juninho, [2026.12.18 20:57]
+presente
+
+Elena, [2026.12.18 20:57]
+presente boa noite
+
+Luísa Montenegro, [2026.12.18 20:57]
+ba noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/59c58c0603735a8b4a51cf6841f8f1ec9275be820838ffe5ea3e4fbf71f571cf.png)
+[Contexto 2](../../assets/originals/683b913c06d6d5600a13a2e7c049c680a7d92dc4bbfe61ccbc6c2155fe9055f5.png)
+[Contexto 3](../../assets/originals/53fa421969554f937810e2b5e8b9fabc7b2be441de36afbe215b9fd5914b543d.png)
+[Contexto 4](../../assets/originals/31254f2f73affc4d32bf5a599e3b8caf8638aa7ec0616a0dd48ab95365970d24.png)
+[Contexto 5](../../assets/originals/8cd688c763fae2f56186af52197722797078cda91e580d6e922ba64581697271.png)
+[Contexto 6](../../assets/originals/0e166528cf0ef545bccf2e4c41cd7380defed19e497506ad7061104c9044e1ac.png)
+[Contexto 7](../../assets/originals/5dbf648ec74b357aff1a58436a6547d6060b394042e8918fbb401aa24694c4e0.png)
+[Contexto 8](../../assets/originals/8cd9d87f2429421e2c6e4715c68236c227a25d2aa110542a37feb0839b104101.png)
+
