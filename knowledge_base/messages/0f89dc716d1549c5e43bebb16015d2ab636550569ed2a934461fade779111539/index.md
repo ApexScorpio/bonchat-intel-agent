@@ -9077,3 +9077,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/215c5e92d0e149994d78031351dda371658c695eae0845f0634bb87bb78721c9.png)
 [Contexto 8](../../assets/originals/831047998f7af7934b2ed6847078282d87356782872732484ee363b30534acb3.png)
 
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/57633c8a72f0235bcfc419a5c9bcbcf63a6a063aea8e43e7df8054a94396eaef.png)
+
+```text
+Miguel Libanio, [2026.12.17 19:11]
+O TIMI já foi estabelecendo gradualmente a sua própria base de negócios e o seu plano de desenvolvimento no mercado, e no futuro também deixará de se limitar, estendendo-se a mais áreas.
+
+Miguel Libanio, [2026.12.17 19:11]
+À medida que as várias actividades avançam continuamente, a cobertura de mercado e o sistema de serviço deverão também expandir-se ainda mais, criando mais espaço para o desenvolvimento futuro. Naturalmente, enquanto parceiros, o espaço para se afirmarem também poderá ser consideravelmente alargado.
+
+Miguel Libanio, [2026.12.17 19:11]
+Por isso, espero que não se foquem apenas nas questões imediatas, mas que aprendam também a olhar para o desenvolvimento do mercado do TIMI numa perspectiva de longo prazo.
+
+Miguel Libanio, [2026.12.17 19:11]
+Além disso, com o Natal a aproximar-se, gostaria também de vos dizer algumas palavras do coração.
+
+Miguel Libanio, [2026.12.17 19:11]
+Depois de um ano inteiro de trabalho árduo, todos andámos a esforçar-nos pela nossa vida, pela família e pelo futuro. Por vezes, pensamos sempre em trabalhar mais um pouco, em ganhar mais algum, para que a vida da família seja melhor, mas muitas vezes esquecemo-nos de que aquilo de que a família realmente precisa talvez não seja apenas o rendimento que levamos para casa, mas também o tempo que podemos estar ao seu lado.
+
+Miguel Libanio, [2026.12.17 19:11]
+O Natal é uma época festiva cheia de amor e calor. Independentemente das dificuldades que tenhas passado ou das conquistas que tenhas alcançado este ano, espero que todos possam deixar temporariamente de lado a azáfama do trabalho, voltar para junto da família, partilhar uma refeição com os pais, proporcionar aos filhos uma noite calorosa e abraçar aquela pessoa que sempre vos apoiou em silêncio.
+
+Miguel Libanio, [2026.12.17 19:11]
+O sentido de trabalharmos arduamente é precisamente esperar que, um dia, tenhamos tempo suficiente para acompanhar a família e proporcionar-lhe uma vida melhor. Por isso, ao planear o futuro, peço que não se esqueçam também de valorizar as pessoas que têm à vossa frente.
+
+Miguel Libanio, [2026.12.17 19:11]
+Por fim, gostaria de partilhar convosco uma frase: a visão determina a direcção, a acção determina os resultados.
+
+Miguel Libanio, [2026.12.17 19:11]
+Para cada parceiro, devemos não só reconhecer as oportunidades de desenvolvimento futuro do TIMI, mas também manter uma aprendizagem contínua, acompanhar o progresso do projecto e melhorar as nossas próprias capacidades, conhecendo o desenvolvimento futuro do TIMI através de resultados concretos.
+
+Miguel Libanio, [2026.12.17 19:11]
+Espero que, ao mesmo tempo que recebem o ano de 2027, todos saibam também cuidar de si próprios e da família, enfrentando o futuro com um estado mais racional e positivo.
+
+Miguel Libanio, [2026.12.17 19:11]
+Obrigado a todos!
+
+Miguel Libanio, [2026.12.17 19:11]
+[ Foto ]
+
+TIMI, [2026.12.17 19:12]
+[ Vídeo ]
+
+TIMI, [2026.12.17 19:12]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.17 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.17 19:13]
+Desde que se juntou à TIMI até alcançar um rendimento mensal de 2500 euros — partilha de experiência pessoal da agente Arlete!
+
+Como é que ela iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência, conhecer o seu processo de crescimento, o esforço que investiu e os desafios que enfrentou, para tirarmos inspiração daí.
+
+celia, [2026.12.17 19:13]
+boa noite
+
+Ediney007, [2026.12.17 19:15]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/831047998f7af7934b2ed6847078282d87356782872732484ee363b30534acb3.png)
+[Contexto 2](../../assets/originals/99b70f908f8491b08fd1bc4d107324ebd527953d16a5912850bc7926dce72224.png)
+[Contexto 3](../../assets/originals/0003513cca55c13fb822e71017b9abdbf2aceaf6a0b19297e132ae84a6aed112.png)
+[Contexto 4](../../assets/originals/fe98efb2befc9d84abbb6becb7fb9144c5777d264e76cb09dd09282fcdf81f30.png)
+[Contexto 5](../../assets/originals/0a10579519993236e75c69086d53c987b4d87db4447a59672ad3d473a727f46a.png)
+[Contexto 6](../../assets/originals/4846eeeb1b5187c6659fe86bdbd091f6df97f26c2da66f146cf4dc70e6377aa9.png)
+[Contexto 7](../../assets/originals/d4bf10e6f082770e94e96cafd44ff07b4fdccdc3d9fc42bcaec4bea829c9f1e2.png)
+[Contexto 8](../../assets/originals/57633c8a72f0235bcfc419a5c9bcbcf63a6a063aea8e43e7df8054a94396eaef.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/4a07881f08f43e2fe73529f110cb6ad1614389ce066db18a81ac9d9d33ceb033.png)
+
+```text
+Miguel Libanio, [2026.12.17 19:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.17 19:11]
+[ Foto ]
+
+Miguel Libanio, [2026.12.17 19:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.17 19:11]
+as lojas de experiência de Portimão, Paços de Ferreira, Madeira e Lisboa estão atualmente em preparação ativa e preveem-se abrir sucessivamente depois do Natal.
+
+Miguel Libanio, [2026.12.17 19:11]
+Quarto, é o planeamento dos lugares de estacionamento das bicicletas partilhadas TIMI.
+
+Miguel Libanio, [2026.12.17 19:11]
+[ Foto ]
+
+Miguel Libanio, [2026.12.17 19:11]
+Além disso, o TIMI tem mais planos comerciais. No futuro, estes recursos poderão ser eficazmente combinados com o mercado existente, o que irá aperfeiçoar ainda mais o serviço das estações presenciais e expandir mais cenários de aplicação no mercado.
+
+Miguel Libanio, [2026.12.17 19:11]
+A partir destes planos, é possível constatar que a direcção futura do TIMI não se limita ao que está à vista, mas passa por explorar gradualmente o sistema de mercado presencial, criando mais possibilidades para a expansão futura dos negócios.
+
+Miguel Libanio, [2026.12.17 19:11]
+O TIMI já foi estabelecendo gradualmente a sua própria base de negócios e o seu plano de desenvolvimento no mercado, e no futuro também deixará de se limitar, estendendo-se a mais áreas.
+
+Miguel Libanio, [2026.12.17 19:11]
+À medida que as várias actividades avançam continuamente, a cobertura de mercado e o sistema de serviço deverão também expandir-se ainda mais, criando mais espaço para o desenvolvimento futuro. Naturalmente, enquanto parceiros, o espaço para se afirmarem também poderá ser consideravelmente alargado.
+
+Miguel Libanio, [2026.12.17 19:11]
+Por isso, espero que não se foquem apenas nas questões imediatas, mas que aprendam também a olhar para o desenvolvimento do mercado do TIMI numa perspectiva de longo prazo.
+
+Miguel Libanio, [2026.12.17 19:11]
+Além disso, com o Natal a aproximar-se, gostaria também de vos dizer algumas palavras do coração.
+
+Miguel Libanio, [2026.12.17 19:11]
+Depois de um ano inteiro de trabalho árduo, todos andámos a esforçar-nos pela nossa vida, pela família e pelo futuro. Por vezes, pensamos sempre em trabalhar mais um pouco, em ganhar mais algum, para que a vida da família seja melhor, mas muitas vezes esquecemo-nos de que aquilo de que a família realmente precisa talvez não seja apenas o rendimento que levamos para casa, mas também o tempo que podemos estar ao seu lado.
+
+Miguel Libanio, [2026.12.17 19:11]
+O Natal é uma época festiva cheia de amor e calor. Independentemente das dificuldades que tenhas passado ou das conquistas que tenhas alcançado este ano, espero que todos possam deixar temporariamente de lado a azáfama do trabalho, voltar para junto da família, partilhar uma refeição com os pais, proporcionar aos filhos uma noite calorosa e abraçar aquela pessoa que sempre vos apoiou em silêncio.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57633c8a72f0235bcfc419a5c9bcbcf63a6a063aea8e43e7df8054a94396eaef.png)
+[Contexto 2](../../assets/originals/752843c72efa78aa6f12c6bf2ca4b447fce904c81f73f5855d06b2e4a59b93ab.png)
+[Contexto 3](../../assets/originals/ba800c2087eb29ec8dce02996d06d8f51e126f3fe1c5926c471e68361a2b94c3.png)
+[Contexto 4](../../assets/originals/7493832c5872f6d4856f2eeb201430e4270104c8dd533f3b008261e683b1b4d6.png)
+[Contexto 5](../../assets/originals/ca49ad906edde1f613ab54472d23d9ac01028f3940d8f9e985c83ff3eb907c92.png)
+[Contexto 6](../../assets/originals/bfec61b267427d3060fdfadc2d34f36bcf23a3da83b9626702d5e374371beaa7.png)
+[Contexto 7](../../assets/originals/61743dac1e7f08ee18f769688049c6de8c1959cd03842293e9ea88de0a3d0514.png)
+[Contexto 8](../../assets/originals/4a07881f08f43e2fe73529f110cb6ad1614389ce066db18a81ac9d9d33ceb033.png)
+
