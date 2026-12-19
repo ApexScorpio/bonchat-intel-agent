@@ -10799,3 +10799,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4bc216b81aab1060590bbc8c4729587f7b8657b89c001b8368e66ac9d13889fa.png)
 [Contexto 8](../../assets/originals/b315d9391c2dea9f86a5e8d34638ae67f323589c9083377d6474bcc8112e7529.png)
 
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/eb27f4c940e83684fa0d7f2b00a1f601171c97140b1f287e3e9738b8954c8e2e.png)
+
+```text
+Fernando, [2026.12.17 11:34]
+[ Foto ]
+
+Fernando, [2026.12.17 11:35]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.17 11:35]
+Apoiamos o gestor Thedoro a conquistar o premio de melhor Gestor do ano.
+
+So, [2026.12.17 11:40]
+[ Foto ]
+
+Snejana, [2026.12.17 11:41]
+[ Foto ]
+
+Gicu, [2026.12.17 11:49]
+[ Foto ]
+
+Gicu, [2026.12.17 11:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b315d9391c2dea9f86a5e8d34638ae67f323589c9083377d6474bcc8112e7529.png)
+[Contexto 2](../../assets/originals/2608f53a3602af4f9e14bfd70fb4c7b99f928cf59c85f88b05fdcdeec5c53afb.png)
+[Contexto 3](../../assets/originals/0682d321975c80cdb206981ec52de05201631ce482e0656a8a80fe2a075bd5cf.png)
+[Contexto 4](../../assets/originals/c416cca09bf709af9f30e12ca7b50068dfc21d77ad4e4c6d66c6a444b91cc66c.png)
+[Contexto 5](../../assets/originals/469744da5d5fe9ade0e8844887e753c964c5b798f6754654afd58f2675555bb4.png)
+[Contexto 6](../../assets/originals/97fec59e227b52c88acbcb1e8de5258f68c1fccfa64d581a2055b10d955ae4ca.png)
+[Contexto 7](../../assets/originals/fd72a463d51ee93efe7bf72bfeb3e2930fbbd4dff42d5774a961bd22d96a6bda.png)
+[Contexto 8](../../assets/originals/eb27f4c940e83684fa0d7f2b00a1f601171c97140b1f287e3e9738b8954c8e2e.png)
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/3e10e06cc6297c2dfcfff8947ca5d5d1f4d5d29adb2a591cd9e32b668f4bd130.png)
+
+```text
+TIMI, [2026.12.17 11:31]
+[ Foto ]
+
+TIMI, [2026.12.17 11:31]
+📌📌📌Por favor, todos os parceiros verifiquem as vossas contas e confirmem se receberam os fundos ontem à noite. Se já chegaram, partilhem uma captura de ecrã no grupo, para que mais parceiros possam testemunhar em conjunto a chegada real dos fundos. Agradecemos a colaboração de todos!
+
+Borralho, [2026.12.17 11:32]
+Bom dia
+
+Sílvia Diogo, [2026.12.17 11:33]
+[ Foto ]
+
+Fernando, [2026.12.17 11:34]
+[ Foto ]
+
+Fernando, [2026.12.17 11:35]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.17 11:35]
+Apoiamos o gestor Thedoro a conquistar o premio de melhor Gestor do ano.
+
+So, [2026.12.17 11:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb27f4c940e83684fa0d7f2b00a1f601171c97140b1f287e3e9738b8954c8e2e.png)
+[Contexto 2](../../assets/originals/a3ada657041ff3ba9a34f47789da63d87504ef0eb04c14b982922434745fd16f.png)
+[Contexto 3](../../assets/originals/15a00d05add16a79585f2c3acad96f2a1c6c908b1f93651d18d67761ca43510c.png)
+[Contexto 4](../../assets/originals/8d4eb654fb2b12c92d4e852bb5ef29fea5377fec7106d30d384f86646a8f7154.png)
+[Contexto 5](../../assets/originals/a8b83e7942a9ea773ba889423df40f9741c567bae9f53eb6b25e9260d4182f70.png)
+[Contexto 6](../../assets/originals/7fb0adb8c6b14e38e359c87a1a8d5d10b1ead26474d29ee0b0c2f28512b11c77.png)
+[Contexto 7](../../assets/originals/4ebf51e0fb96c56981091f918abb331317fb1129dace992eb1bebee1fa74b8b8.png)
+[Contexto 8](../../assets/originals/3e10e06cc6297c2dfcfff8947ca5d5d1f4d5d29adb2a591cd9e32b668f4bd130.png)
+
