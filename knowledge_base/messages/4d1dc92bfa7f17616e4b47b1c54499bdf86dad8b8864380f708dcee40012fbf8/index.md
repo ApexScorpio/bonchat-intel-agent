@@ -10558,3 +10558,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a5b9b95c4999155fa25bbc2f641236d5361c497c1e83b2263f207a4ff89cae23.png)
 [Contexto 8](../../assets/originals/517880d15375f7bc909411b9ababbb3278cac93c56f78bcb4f793d25bc3d4db8.png)
 
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/5e3b5ca07009e645b2004a32d8276b64f79e4fa9daff148b1302e5401b31f178.png)
+
+```text
+Tavares, [2026.12.18 13:13]
+[ Foto ]
+
+Semedo, [2026.12.18 13:13]
+[ Foto ]
+
+Bruno Ferreira, [2026.12.18 13:13]
+ainda não levantei
+
+Claudio, [2026.12.18 13:13]
+Eu levanto fim do mês
+
+Jesus, [2026.12.18 13:13]
+[ Foto ]
+
+Azorianguy, [2026.12.18 13:13]
+so um dos pobres
+
+Fénix Infinity, [2026.12.18 13:13]
+Eu não costumo levantar porque quero juntar
+
+Guilherme, [2026.12.18 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/517880d15375f7bc909411b9ababbb3278cac93c56f78bcb4f793d25bc3d4db8.png)
+[Contexto 2](../../assets/originals/ccbe0a8cf0276869d5c1b3285d7cf749e428aff0c325551f7ba052a49e942017.png)
+[Contexto 3](../../assets/originals/c301f1efde7b57a4c6a69c87a914da10d5f4e58a5d8f201c7adc63be9f8f7586.png)
+[Contexto 4](../../assets/originals/bee3d90040582a85915557e835a1844368b87cc68da7c4610fc7151e56283cf4.png)
+[Contexto 5](../../assets/originals/54bf6a009d4f7d25e9aa9cabab095828421f3a9ae6c7f8a2b079d4afa1b84b26.png)
+[Contexto 6](../../assets/originals/ad609642666daefb4aa3949e920b5a4b7ed8bf17ae45524e54fc340abe79cd48.png)
+[Contexto 7](../../assets/originals/e9cd4f94b07a8220331cc2aae9c0b60c45b28fb4f89d77b6ad465ebbfb4a76eb.png)
+[Contexto 8](../../assets/originals/5e3b5ca07009e645b2004a32d8276b64f79e4fa9daff148b1302e5401b31f178.png)
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/256a4f18b04c0437f83cbccff6f6660b1813e32c4fabe3f8bd5814a990bfc8f8.png)
+
+```text
+Érika, [2026.12.18 13:13]
+[ Foto ]
+
+vanessa, [2026.12.18 13:13]
+eu ainda ñ fiz meu levantamento
+
+Nayane, [2026.12.18 13:13]
+O primeiro será hoje
+
+TIMI, [2026.12.18 13:13]
+Número da sorte de hoje:  347667
+
+Número da sorte especial de hoje: xx.67=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Moacir_Teodoro, [2026.12.18 13:13]
+[ Foto ]
+
+Semedo, [2026.12.18 13:13]
+[ Foto ]
+
+Tavares, [2026.12.18 13:13]
+[ Foto ]
+
+Semedo, [2026.12.18 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e3b5ca07009e645b2004a32d8276b64f79e4fa9daff148b1302e5401b31f178.png)
+[Contexto 2](../../assets/originals/d89f50a185c705d5d49c264a1ea35815bd4b8c958818559c47ad2e4f0c3ece11.png)
+[Contexto 3](../../assets/originals/458fb23a4784737457cace5f0bcc692838e9c27fae52d2f26c8a22a5a0bdd078.png)
+[Contexto 4](../../assets/originals/eeffd869d4eebd922e25ff5d34afda6970d0d0dc42686bf2c3219b3804d10828.png)
+[Contexto 5](../../assets/originals/f8782af7118e47101a296d7698b7bed7005ccc238134c63076402c1100011e0c.png)
+[Contexto 6](../../assets/originals/c444e38c846d479fb5aa2a47b41d28f5eb5f6e00662f3be974073327369dd1dc.png)
+[Contexto 7](../../assets/originals/4146f34ca10b1841fdb7e2cc9d170054edc61a85e7d64aed28ef58eb3a4323d2.png)
+[Contexto 8](../../assets/originals/256a4f18b04c0437f83cbccff6f6660b1813e32c4fabe3f8bd5814a990bfc8f8.png)
+
