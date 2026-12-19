@@ -9104,3 +9104,124 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/375fc2b92b737ec33c8dc69790d53401c45eb0270a23c3339c216bebce8a06c2.png)
 [Contexto 9](../../assets/originals/648be83a02900479705ac2d44c748eab1efcd792315d5d2c853c3ac26be53e9e.png)
 
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/b7ba9e265f21bcd1b8dc380ba0de8e6218d594ab9b735dddd047aca1d3e3bccf.png)
+
+```text
+Dolores, [2026.12.18 14:32]
+[ Foto ]
+
+María, [2026.12.18 14:35]
+Ajudar colegas de forma proativa colaborar com o gestor e apresentar sugestões eficazes também conta como bom desempenho
+
+A.D, [2026.12.18 14:36]
+[ Vídeo ]
+
+A.D, [2026.12.18 14:36]
+[ Vídeo ]
+
+Carlos, [2026.12.18 14:39]
+Além dos itens de pontuação quais são os comportamentos diários que facilmente causam dedução de pontos quero saber com antecedência
+
+Ermelinda, [2026.12.18 14:41]
+[ Foto ]
+
+Ermelinda, [2026.12.18 14:43]
+[ Foto ]
+
+Dolores, [2026.12.18 14:43]
+Faltar sem justificação a reuniões importantes pode deduzir de 5 a 10 pontos por isso todos devem organizar o tempo com antecedência
+
+Ermelinda, [2026.12.18 14:43]
+Olá a todos, sou a Ermelinda. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Vicente, [2026.12.18 14:46]
+[ Foto ]
+
+María, [2026.12.18 14:46]
+Se ficares mais de 5 dias sem usar a ferramenta de comunicação também podes perder de 5 a 10 pontos e ficar mais de 48 horas sem responder às mensagens do gestor também requer atenção
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f78e102cf3cda34eceeed8998751b5f905660c2463879b64a82dad6c9a95dcb1.png)
+[Contexto 2](../../assets/originals/c46c6cf21a375085b97ace302368324b0857f392e144f420cf763222c8a08532.png)
+[Contexto 3](../../assets/originals/978f0a9784d7dce2b8019e3efa5c98f2593a9c0e2973a896866bee2a5439f20a.png)
+[Contexto 4](../../assets/originals/aa4bb12fa7f24c01aafe3fd4795b533338af2e583517bc564ff1546cbf7aa280.png)
+[Contexto 5](../../assets/originals/072042a1d621f41717996dd53dd82425c600cd312111fc4fb3b0c6ba87d83738.png)
+[Contexto 6](../../assets/originals/48255d21adeb77cecca888b6839fc646b002ef0569c924e5c5bb114ed93505f2.png)
+[Contexto 7](../../assets/originals/31f077e837f14cf7c87f0dc4c233013449aa6474fbc8a50fc60ffbcb5e06fcea.png)
+[Contexto 8](../../assets/originals/655e9111a5906895e6f61d964bfff6e1a288d5ce3b55145de459974a2ec85645.png)
+[Contexto 9](../../assets/originals/b7ba9e265f21bcd1b8dc380ba0de8e6218d594ab9b735dddd047aca1d3e3bccf.png)
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/5e703f2dfb8cf38de111e83709035968253e274b4f883ecf20c47f8643ec52f3.png)
+
+```text
+Dolores, [2026.12.18 14:19]
+Sim atualizar o teu próprio equipamento ou ajudar membros a atualizar equipamentos dá 3 pontos
+
+João, [2026.12.18 14:19]
+[ Foto ]
+
+João, [2026.12.18 14:21]
+Olá a todos, sou o João. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+silva, [2026.12.18 14:21]
+Boa tarde
+
+Fernando, [2026.12.18 14:21]
+[ Foto ]
+
+María, [2026.12.18 14:24]
+Se ajudares um membro L1 a subir a agente também podes ganhar 5 pontos e isso também faz parte do trabalho em equipa
+
+Duarte, [2026.12.18 14:24]
+Boa tarde
+
+Carlos, [2026.12.18 14:28]
+Então encontrar lojas parceiras também conta como item de pontuação quais são os requisitos específicos
+
+Dolores, [2026.12.18 14:31]
+Conseguir fechar uma nova loja parceira dá 3 pontos mas primeiro é preciso confirmar que o comerciante tem mesmo vontade de colaborar
+
+Dolores, [2026.12.18 14:32]
+[ Foto ]
+
+María, [2026.12.18 14:35]
+Ajudar colegas de forma proativa colaborar com o gestor e apresentar sugestões eficazes também conta como bom desempenho
+
+A.D, [2026.12.18 14:36]
+[ Vídeo ]
+
+A.D, [2026.12.18 14:36]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e75fb110e1d1dc80199604e61b507df95b0fcd7cb5170e9b4d94bbaeae8b6d55.png)
+[Contexto 2](../../assets/originals/dad9997235009980b7d8aff0402b436172cb10bd8d2d41775064767d6d8e4a17.png)
+[Contexto 3](../../assets/originals/a989acad8e2430e3645b411997a57e85bf76773f3e04b0cbd446bc5ad000b435.png)
+[Contexto 4](../../assets/originals/be9cc348b85a6a1d4e550d1921f096ceee9edfa1d82f05d67da20a783dfc950f.png)
+[Contexto 5](../../assets/originals/e3ef2fed08bd4637e64540bbc222da7efa6fb0798db2220a9385c2e998a2f38e.png)
+[Contexto 6](../../assets/originals/93324bd29579976f5fa4cd5f036720972b420519a5f71325e704eaef4d55010a.png)
+[Contexto 7](../../assets/originals/64ad0c00f4e4751242a5f3f1253964c768447ecf7515418947b5a76e006201bb.png)
+[Contexto 8](../../assets/originals/5e703f2dfb8cf38de111e83709035968253e274b4f883ecf20c47f8643ec52f3.png)
+
