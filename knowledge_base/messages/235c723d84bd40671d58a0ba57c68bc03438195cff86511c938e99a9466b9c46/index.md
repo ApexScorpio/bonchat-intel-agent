@@ -388,3 +388,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4f557553d710c0e6f331bb46c8866c9418a91be69045477422bfe954b1f920f2.png)
 [Contexto 8](../../assets/originals/e1d577f06811f361ddfad2827118fa858ff51af9bb52af6a85eda25e3d4b5754.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/6e65f9bc17d6c63470b5ea66aede537e865fce7a580a9a64cc6ea6725a3254f1.png)
+
+```text
+Carlos Brandão, [2026.12.17 22:25]
+[ Foto ]
+
+vitinho, [2026.12.17 22:29]
+[ Foto ]
+
+vitinho, [2026.12.17 22:30]
+100 dólares recompensa de lojista + 20 dólares das despesas obrigado Theodore ✅
+
+Theodore, [2026.12.18 01:12]
+[ Foto ]
+
+Theodore, [2026.12.18 01:12]
+🎉 Boa notícia! O pacote de boas-vindas para novos membros da TIMI MALL está aberto outra vez!
+Parceiros normais depositam 100 dólares, ciclo de 3 dias, recebem 125,55 dólares;
+Agentes depositam 100 dólares, ciclo de 3 dias, recebem 145,55 dólares.
+Peço a todos os agentes que informem ativamente os membros da equipa, ajudem os parceiros que ainda não participaram a conhecer as regras da atividade e o processo de compra, e façam um bom acompanhamento e apoio à equipa.
+O final do ano é uma fase importante para lutar por recompensas. Espero que todos ajam com proatividade e trabalhem juntos, para crescer com a equipa e ao mesmo tempo lutar por recompensas de fim de ano mais altas! 💪
+
+CordeiroElizeu, [2026.12.18 10:29]
+Bom dia equipa
+
+Mónica Pinheiro, [2026.12.18 10:30]
+bom dia
+
+pedrini, [2026.12.18 11:00]
+bom dia 😎
+
+MurilloCosta, [2026.12.18 11:01]
+Bom dia
+
+Brice Cunha, [2026.12.18 11:02]
+Olá a todos.
+
+CordeiroElizeu, [2026.12.18 11:08]
+Dia maravilhoso para nós de muito Sucesso e conquistas! Pra cima! TIMI
+
+Theodore, [2026.12.18 11:36]
+Bom dia a todos! Há uma questão a que devem prestar atenção: os membros que já tenham comprado o Pacote de Boas-Vindas na MALL não poderão voltar a adquiri-lo.
+
+Daisy, [2026.12.18 11:41]
+Bom dia
+
+Kabi Isabel, [2026.12.18 11:41]
+Ok.
+Bom dia
+
+Daisy, [2026.12.18 11:41]
+Certo, patrão 🫡
+
+Lopes, [2026.12.18 11:56]
+Bom dia
+
+Nuno Rebelo, [2026.12.18 12:05]
+olá agentes TIMI'S 💫🪬🍀✨️
+
+Theodore, [2026.12.18 12:13]
+Os membros que já tenham comprado o Pacote de Boas-Vindas na MALL não podem voltar a comprá-lo. Senhores, têm de transmitir esta informação aos novos membros.
+
+Maria Esteves, [2026.12.18 12:14]
+Sim, essa parte está esclarecida
+
+Ferr.:, [2026.12.18 12:23]
+👍👍👍
+
+Andre, [2026.12.18 12:25]
+já adquiri chefe
+
+Claudio, [2026.12.18 12:25]
+Anotado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66f280a35c99e86dc673aefdefe7ac1d9174097669a27bdec8ca84e32178eed5.png)
+[Contexto 2](../../assets/originals/022d8373b7a70a244773b47495c3476b1ee1c2dcaaf06f1560b4000754807b93.png)
+[Contexto 3](../../assets/originals/7ab86f93273d4ce28bfc2c630a3c9c23ecef6d6fb9a3ef10194d28a2079da291.png)
+[Contexto 4](../../assets/originals/190e2cd5455ec22a8262fdb5b50a2f9b630898b22cdfced3be8fd0c46e4756fd.png)
+[Contexto 5](../../assets/originals/efb39986a856ebbb6fcbfa10f11618038e0b7371822387f3d7e033b33c9d39ea.png)
+[Contexto 6](../../assets/originals/0b20d40a27e746560b69d8094d909255eb900c12da63a062fe7ee3b5e95b43fd.png)
+[Contexto 7](../../assets/originals/fa36657c20245ba5fe02ef5441876b717294bc4a08a240ea734fe79a7a2b7f62.png)
+[Contexto 8](../../assets/originals/6e65f9bc17d6c63470b5ea66aede537e865fce7a580a9a64cc6ea6725a3254f1.png)
+
