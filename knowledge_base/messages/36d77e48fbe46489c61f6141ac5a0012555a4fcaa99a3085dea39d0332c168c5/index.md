@@ -4477,3 +4477,144 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bc3fbf02a9c8d44f92d0bcfc11f92c205d3632b419ba0bf4d9236148901d8f43.png)
 [Contexto 8](../../assets/originals/e16df5bbc91194596bdf2bb7e1f7b796fda30d8d2d1101a62c73cdffe0dab7e5.png)
 
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/c3826154ec5058261375e8d388b7742db44414e466a726f239ef1a71770e8f64.png)
+
+```text
+ana martins, [2026.12.18 14:24]
+[ Vídeo ]
+
+ana martins, [2026.12.18 14:24]
+[ Vídeo ]
+
+ana martins, [2026.12.18 14:24]
+🎉🎉🎉O parceiro Ricardo, do estado de Pernambuco, organizou com sucesso um jantar com mais de 70 participantes.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e progridam em conjunto! 👏
+
+ana martins, [2026.12.18 14:24]
+[ Vídeo ]
+
+ana martins, [2026.12.18 14:24]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+ana martins, [2026.12.18 14:24]
+[ Vídeo ]
+
+ana martins, [2026.12.18 14:24]
+🚀🚀🚀O parceiro Nuno, da região do Porto, organizou com sucesso um jantar com mais de 15 participantes.
+
+Esperamos que todos possam também agir proativamente, começar por partilhar com os amigos que vos rodeiam e acumular experiência em cada intercâmbio, criando novas oportunidades de desenvolvimento! 👏
+
+ana martins, [2026.12.18 14:24]
+[ Foto ]
+
+ana martins, [2026.12.18 14:24]
+Loja de petiscos NO.1157
+
+Nome: Timi-no 1157 Rubacão do Wando
+
+Link do Google: https://maps.app.goo.gl/gMCtnYyudRSQXver8?g_st=iw
+
+Região: Brasil
+
+Duarte, [2026.12.18 14:24]
+Boa tarde
+
+Vicente, [2026.12.18 14:46]
+[ Foto ]
+
+Oliveira, [2026.12.18 14:59]
+Boa tarde, espero que estejam bem. Tenho uma questão: entrei a convite da minha filha para aproveitar a promoção disponível até dia 20. Na activação da bicicleta diz 60$, no entanto, recebi 13$. Não deveriam ser os 30$ visto que está T4?
+
+Oliveira, [2026.12.18 15:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e16df5bbc91194596bdf2bb7e1f7b796fda30d8d2d1101a62c73cdffe0dab7e5.png)
+[Contexto 2](../../assets/originals/16a0a6c00a3c3a92d32d4740083eb34c9142d70e71f9e21afe977edf0dcbf907.png)
+[Contexto 3](../../assets/originals/cacd120e8988caffbad44bc2dd8ecc6d2e421c867c74d0b85b1080a0717cf157.png)
+[Contexto 4](../../assets/originals/48c0a41f7f8e635dfafd37349ce014aee59592481fbb0fd74e1367cf3b4f8a38.png)
+[Contexto 5](../../assets/originals/9735f03110ad4a071b493634bacce91986c783040f147654dce6a748512506e9.png)
+[Contexto 6](../../assets/originals/5cd6c18b20f49a80297bfda8bcbb1611e589e29e9c8111301d52feb3530d2887.png)
+[Contexto 7](../../assets/originals/49d3c300255098d1f343f00b74e73c62e3219898bb48c5ca4ae3d10abe104559.png)
+[Contexto 8](../../assets/originals/c3826154ec5058261375e8d388b7742db44414e466a726f239ef1a71770e8f64.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/c24e657e76d4c34a4f5b41ca9afb19b7272518bc564f5497422690dd612e12a9.png)
+
+```text
+Sílvia Diogo, [2026.12.18 13:52]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.18 13:52]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+
+João, [2026.12.18 14:17]
+[ Foto ]
+
+João, [2026.12.18 14:18]
+Convidei o meu amigo a comprar o dispositivo T4 e ele conseguiu juntar-se ao TIMI sem problemas. Do meu lado, tenho a recompensa da comissão de convite e a recompensa extra de 50% sobre a comissão; do lado do meu amigo, tem 5 dias de rendimentos do dispositivo T5.
+
+João, [2026.12.18 14:19]
+[ Foto ]
+
+João, [2026.12.18 14:20]
+Olá a todos, sou o João. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+silva, [2026.12.18 14:21]
+Boa tarde
+
+ana martins, [2026.12.18 14:24]
+[ Vídeo ]
+
+ana martins, [2026.12.18 14:24]
+[ Vídeo ]
+
+ana martins, [2026.12.18 14:24]
+[ Vídeo ]
+
+ana martins, [2026.12.18 14:24]
+🎉🎉🎉O parceiro Ricardo, do estado de Pernambuco, organizou com sucesso um jantar com mais de 70 participantes.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e progridam em conjunto! 👏
+
+ana martins, [2026.12.18 14:24]
+[ Vídeo ]
+
+ana martins, [2026.12.18 14:24]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+ana martins, [2026.12.18 14:24]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c3826154ec5058261375e8d388b7742db44414e466a726f239ef1a71770e8f64.png)
+[Contexto 2](../../assets/originals/a2a64eaaf08448fb185845dcaa403b189b925ee99a70c2784941c64fdea4f47a.png)
+[Contexto 3](../../assets/originals/60750fd3f47deff9e8e3ef931ea3c36da5b85550947e0719e6da305ce92ffe5f.png)
+[Contexto 4](../../assets/originals/17f02a04bfa49fd16c2649223502166631763662d0dc272096fc9a0be1e1725d.png)
+[Contexto 5](../../assets/originals/ef43154b63fd9a816dcd42927736e59ecbfbfb593220b7b65514d1805f5ce447.png)
+[Contexto 6](../../assets/originals/bc6b626e26a9cc52b61bdc096549890afecc55816526bdd4e40b7b804ed02185.png)
+[Contexto 7](../../assets/originals/f1c32f065bd0e663bfe38b4f5e9e9724510551ad3c3fba7b7d155e9a5dee7699.png)
+[Contexto 8](../../assets/originals/c24e657e76d4c34a4f5b41ca9afb19b7272518bc564f5497422690dd612e12a9.png)
+
