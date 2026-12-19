@@ -9465,3 +9465,159 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c75537ec9007afafc169e119bfb66d3a6ab337e141496901f2db5f5b7283432a.png)
 [Contexto 8](../../assets/originals/25b2c85963d7c78e3467a37ac62572e44340ad6d37b818e6f43db218a411dc83.png)
 
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/c8a540d042a1feb7eef549723927bbe2585caa991a14410893c80c62a119cbcf.png)
+
+```text
+Bob, [2026.12.17 18:13]
+📅16/12/2026
+
+🎉O conteúdo da reunião do diretor-geral Jonathan já foi organizado. Esperamos que todos os parceiros façam o download e guardem atempadamente, e partilhem ativamente com os membros da equipa. Familiarizem-se com o conteúdo da reunião, dominem as regras e as formas de recompensa, para se ajudarem a ganhar mais recompensas! Pedimos a todos que aproveitem o tempo para estudar e passar à ação.
+
+Rosamila, [2026.12.17 18:13]
+Eu sou Rosamila e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 33
+Objetivo do desafio:ajudar  L1 e L2
+Tempo do desafio: 15dias
+Recompensa do desafio: 1300usdt
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Bob, [2026.12.17 18:13]
+❤️❤️❤️ A experiência pessoal partilhada por um parceiro, desde a adesão inicial, à atualização de equipamento, até à formação de uma equipa e à promoção bem-sucedida, cada passo registou o seu processo de crescimento.
+
+Recomendamos que todos vejam com atenção até ao fim, para conhecerem a sua experiência e o seu processo de crescimento, incluindo questões relacionadas com rendimento, segurança dos fundos e políticas de garantia pertinentes.
+
+Esperamos que esta partilha ajude todos a conhecer a TIMI de forma mais completa!
+
+Bob, [2026.12.17 18:13]
+🔥🔥🔥Os parceiros que tratarem da adesão à equipa presencialmente no Centro de Experiência TIMI podem ainda participar na atividade de abrir envelopes vermelhos para ganhar dinheiro! 💰
+
+Convidamos todos a trazer os amigos e visitar juntos o Centro de Experiência, para conhecer e experimentar pessoalmente as atividades no local; há mais surpresas à vossa espera! ❤️
+
+João silva, [2026.12.17 18:18]
+boa noite
+
+TIMI, [2026.12.17 18:23]
+[ Foto ]
+
+TIMI, [2026.12.17 18:23]
+[ Vídeo ]
+
+TIMI, [2026.12.17 18:23]
+[ Vídeo ]
+
+TIMI, [2026.12.17 18:23]
+🎉 A parceira Solange, do Porto, organizou um jantar de equipa e convidou amigos para conversarem, partilhando a filosofia de desenvolvimento da equipa e as oportunidades de cooperação.
+
+Esperamos que todos sigam este exemplo, organizem ativamente atividades e partilhem experiências, para que mais amigos conheçam a TIMI e se desenvolvam em conjunto! 👏
+
+leo mendes, [2026.12.17 18:27]
+ola
+
+leo mendes, [2026.12.17 18:28]
+boa noite timi
+
+TIMI, [2026.12.17 18:39]
+[ Vídeo ]
+
+TIMI, [2026.12.17 18:39]
+🎉🎉🎉Através do vídeo, podemos ver que este parceiro partilhou a sua experiência real tanto no desenvolvimento da equipa como no levantamento de fundos. 
+
+Uma boa capacidade de execução e uma ação proativa são a base importante para o crescimento contínuo da equipa. Esperamos que todos troquem mais experiências, aprendam proativamente e se desenvolvam em conjunto.
+
+Catarina, [2026.12.17 18:48]
+Sou a Catarina e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT
+
+O meu amigo obteve 5 dias de direito de utilização do dispositivo T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/25b2c85963d7c78e3467a37ac62572e44340ad6d37b818e6f43db218a411dc83.png)
+[Contexto 2](../../assets/originals/ffb60ca67063e5de0ec2bee3f391101cfb17b16a5c956f75eda7c83be7f10926.png)
+[Contexto 3](../../assets/originals/06185e825f0fefd42d8b3fb0ffdec6183c63626afdbf6a013bd79fc954914449.png)
+[Contexto 4](../../assets/originals/9085cfff1ca394c95bf3ef4e212402c3a85e0813eb2fd7aa6b626b4dc9017dee.png)
+[Contexto 5](../../assets/originals/258f651e726efe5e96964656e2408f951b15c38f4c40db32bd0bc9c4aec71b3a.png)
+[Contexto 6](../../assets/originals/1466857ff719bafa600fb83d2b84957f6a3ced4bd498433cfc782cccb88f20a9.png)
+[Contexto 7](../../assets/originals/edf346c5cb8f6c5509e163a39182c48e91f5a0c5ea27561010722395dcaec75d.png)
+[Contexto 8](../../assets/originals/c8a540d042a1feb7eef549723927bbe2585caa991a14410893c80c62a119cbcf.png)
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/9619cfc0c1fccf7b8f8bbfc86f550a49e8c36e40e96874a979f1abac236955f2.png)
+
+```text
+Tiago, [2026.12.17 17:50]
+[ Foto ]
+
+Tiago, [2026.12.17 17:50]
+[ Foto ]
+
+Tiago, [2026.12.17 17:52]
+Olá a todos, sou o Tiag. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.17 17:52]
+[ Vídeo ]
+
+TIMI, [2026.12.17 17:52]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+Bob, [2026.12.17 18:13]
+📅16/12/2026
+
+🎉O conteúdo da reunião do diretor-geral Jonathan já foi organizado. Esperamos que todos os parceiros façam o download e guardem atempadamente, e partilhem ativamente com os membros da equipa. Familiarizem-se com o conteúdo da reunião, dominem as regras e as formas de recompensa, para se ajudarem a ganhar mais recompensas! Pedimos a todos que aproveitem o tempo para estudar e passar à ação.
+
+Rosamila, [2026.12.17 18:13]
+Eu sou Rosamila e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 33
+Objetivo do desafio:ajudar  L1 e L2
+Tempo do desafio: 15dias
+Recompensa do desafio: 1300usdt
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Bob, [2026.12.17 18:13]
+❤️❤️❤️ A experiência pessoal partilhada por um parceiro, desde a adesão inicial, à atualização de equipamento, até à formação de uma equipa e à promoção bem-sucedida, cada passo registou o seu processo de crescimento.
+
+Recomendamos que todos vejam com atenção até ao fim, para conhecerem a sua experiência e o seu processo de crescimento, incluindo questões relacionadas com rendimento, segurança dos fundos e políticas de garantia pertinentes.
+
+Esperamos que esta partilha ajude todos a conhecer a TIMI de forma mais completa!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c8a540d042a1feb7eef549723927bbe2585caa991a14410893c80c62a119cbcf.png)
+[Contexto 2](../../assets/originals/32056103ce137a945aa0e0999da89b947ddfbd163a3bec1d034702e3839663e4.png)
+[Contexto 3](../../assets/originals/62ac47f7cc8f28a95e8ab482aeca18513e651ac8d64859cf92cd96f5c9011910.png)
+[Contexto 4](../../assets/originals/6aeb9aaa248dd5957f3d66bc0ae6b2e2c55e518408c0f15c90fd563a02ccf493.png)
+[Contexto 5](../../assets/originals/b60dc5252a8e950b0b636adc12ff0ee40d26528ab449efb64150387bca65dca6.png)
+[Contexto 6](../../assets/originals/ccb9e2f253dcc4bdf16c1e29f9c7f64308f07accb55ac0b857e252068764ceba.png)
+[Contexto 7](../../assets/originals/818a17f7c7dbf5ab79df38f8d7560bacba31e75c7250520645742cbd2e6d3a5a.png)
+[Contexto 8](../../assets/originals/9619cfc0c1fccf7b8f8bbfc86f550a49e8c36e40e96874a979f1abac236955f2.png)
+
