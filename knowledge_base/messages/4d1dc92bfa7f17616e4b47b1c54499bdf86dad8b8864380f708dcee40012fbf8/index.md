@@ -11921,3 +11921,102 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/6467ee2efffab39eae6865ca4be972219067cbe4005a79772bcef481437f0cfa.png)
 [Contexto 9](../../assets/originals/e3587f446852e7d9e4d2a0a1af0d69f9c2ce34ea6b8cf011b481e6d39b9fb03b.png)
 
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/c063105d453f6572eefc70aa912ff9b89bf71a4f32beab38edbfe765a17c118c.png)
+
+```text
+Castro, [2026.12.18 12:18]
+boas
+
+TIMI--NO.08, [2026.12.18 12:19]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 12:19]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Manuel, [2026.12.18 12:21]
+[ Foto ]
+
+A.D, [2026.12.18 12:22]
+[ Foto ]
+
+A.D, [2026.12.18 12:22]
+Emprestei 100 USDT ao meu membro de equipa para comprar o pacote de boasvindas
+
+Manuel, [2026.12.18 12:22]
+Convidei um amigo a comprar o dispositivo T5 e a juntar-se ao TIMI. Assim, não só recebo a recompensa da comissão de convite, como também uma recompensa extra de 50% sobre a comissão, e o meu amigo ainda recebe 7 dias de rendimentos do dispositivo T6.
+
+priscila, [2026.12.18 12:23]
+[ Foto ]
+
+Manuel, [2026.12.18 12:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/54dee3e09f066faeeefefcb13bbd0316e0e4467f2c2d9aca855a0e8d98fbacb3.png)
+[Contexto 2](../../assets/originals/3fe90c9f0585e106e3bfda48e53688429ada6d2fe50b6ece18646bc2b1f2e793.png)
+[Contexto 3](../../assets/originals/b3c553e2f59ce16939fa873599e3bae598ac3d52032b8bff817352d0e6998afa.png)
+[Contexto 4](../../assets/originals/854255eaaab3b067efc678fdc413ce128b8cb3833b4c013d4f9200c44686837e.png)
+[Contexto 5](../../assets/originals/f4c5cef6f789922393fa4effd14af5f1e21e5b3befaa8c37703569a68671886e.png)
+[Contexto 6](../../assets/originals/bb5ce0bb2991805367c84ce9199eba0ee13ce93eee782faa2df0ecc2c677e523.png)
+[Contexto 7](../../assets/originals/038f2f9b7490c7a0b98e8fbe831aac4f8949f562f8969d9d6d6f631d0b70c730.png)
+[Contexto 8](../../assets/originals/c063105d453f6572eefc70aa912ff9b89bf71a4f32beab38edbfe765a17c118c.png)
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/a0972e1b924540c6c7c2d8083cb6573d52f9d16e79dcb0fc6ddd931d851b77c5.png)
+
+```text
+Carlos, [2026.12.18 12:15]
+[ Foto ]
+
+Carlos, [2026.12.18 12:15]
+Os novos membros da equipa já compraram. 😊👍
+
+lei, [2026.12.18 12:15]
+bom dia
+
+melo, [2026.12.18 12:16]
+Eu já 😁
+
+Leandro P, [2026.12.18 12:16]
+[ Foto ]
+
+Leandro P, [2026.12.18 12:17]
+saques concluídos com sucesso
+
+domingos, [2026.12.18 12:17]
+[ Foto ]
+
+João silva, [2026.12.18 12:18]
+boa tarde
+
+Castro, [2026.12.18 12:18]
+boas
+
+TIMI--NO.08, [2026.12.18 12:19]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 12:19]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Manuel, [2026.12.18 12:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c063105d453f6572eefc70aa912ff9b89bf71a4f32beab38edbfe765a17c118c.png)
+[Contexto 2](../../assets/originals/11261199af26eb3deae9ca5f129b90a258c8b50413a1454bafb7ceaa84615637.png)
+[Contexto 3](../../assets/originals/1562204db102b6c019939438b2a787c87496be76dd021a6e15c29d35dc3550cc.png)
+[Contexto 4](../../assets/originals/a54b6b7bbafdd2137c7c3a0791795444e9e9490a4abae2df3a5ee64245a27677.png)
+[Contexto 5](../../assets/originals/d9de864a8c971176d5bb80728b4a5dd84ec052435f5719585d04fa6b8a82c1ea.png)
+[Contexto 6](../../assets/originals/ba229b777c4043a43a1c08e0420c33ac15ff3d1bf60e6dea99af18397d64bc56.png)
+[Contexto 7](../../assets/originals/26c0b5c9376f477d452ea9fc9e756c3d3263408a14a3eb78e2f771864f4302f5.png)
+[Contexto 8](../../assets/originals/a0972e1b924540c6c7c2d8083cb6573d52f9d16e79dcb0fc6ddd931d851b77c5.png)
+
