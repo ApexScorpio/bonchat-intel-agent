@@ -4457,3 +4457,141 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/20d2de0d1612443f204c8cbc884651b488c3e14e5b9d11df3daa9289e6fe35b7.png)
 [Contexto 8](../../assets/originals/420b5de071f617a22702afdc5ada7a55ee7bfdbe650dc86dee0f4e2228e0efd5.png)
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/8f359844854f6276df4ac83f1642d4663cb24d6bfba6f7c2505c7c9a34a8beea.png)
+
+```text
+Perpétua, [2026.12.18 19:43]
+[ Foto ]
+
+bastos, [2026.12.18 19:44]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:44]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:44]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:44]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:44]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:44]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:44]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:44]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:44]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:44]
+[ Vídeo ]
+
+Yolanda, [2026.12.18 19:48]
+alguém sabe me dizer quantas bicicletas a Timi tem??
+
+TIMI Mall — Administrador, [2026.12.18 19:50]
+🚀🚀🚀 Atenção, parceiros: faltam 10 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+pereira, [2026.12.18 19:50]
+Em fevereiro de 2026 foi divulgado um primeiro lote de 20 bicicletas partilhadas distribuídas por cidades como Porto, Lisboa, Braga, Aveiro, Leiria, Marinha Grande, Águeda, Tavira, Agualva e Nova Pinar;
+
+Yolanda, [2026.12.18 19:51]
+muito obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/420b5de071f617a22702afdc5ada7a55ee7bfdbe650dc86dee0f4e2228e0efd5.png)
+[Contexto 2](../../assets/originals/9d71ed301580b277e7ee5a54381a83eb5a8e3126f9d195b36066118b3101bdb3.png)
+[Contexto 3](../../assets/originals/6f444a60cd847a93497075c0a35b071a252112d83c9dd22aa97926071e699e30.png)
+[Contexto 4](../../assets/originals/e9a58cc02f05db62da8dbda5ec09bedc532c9619b74eaa711a1dba4a9a1999cd.png)
+[Contexto 5](../../assets/originals/fe591c60a2af46621549fe47c60ebc245a068fdd1f37fb05c4755bd639626fd2.png)
+[Contexto 6](../../assets/originals/224d483b60278a08fc4e3a53313bbafe95de448275cc80b99b7cfb213e0d3ff3.png)
+[Contexto 7](../../assets/originals/c10005b5a5bff3256bff1b4ff15734d3b9a6af21cd76d7568d152f008d0ae086.png)
+[Contexto 8](../../assets/originals/8f359844854f6276df4ac83f1642d4663cb24d6bfba6f7c2505c7c9a34a8beea.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/7bbfe756f9acf979f688e10e3e0c078f62bdaa9b47a54ee46a509083a4c760cb.png)
+
+```text
+Jessica, [2026.12.18 19:38]
+[ Foto ]
+
+sara, [2026.12.18 19:38]
+boa noite
+
+TIMI Mall — Administrador, [2026.12.18 19:40]
+🚀🚀🚀 Atenção, parceiros: faltam 20 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Vaneide, [2026.12.18 19:40]
+Boa noite time
+
+Aldo1x2, [2026.12.18 19:40]
+boa noite
+
+silva, [2026.12.18 19:41]
+boa noite timi
+
+Isabel Nobre, [2026.12.18 19:41]
+Boa noite
+
+Joel ferros, [2026.12.18 19:42]
+boa noite
+
+Yuri Dallas, [2026.12.18 19:43]
+Boa noite
+
+Perpétua, [2026.12.18 19:43]
+[ Foto ]
+
+bastos, [2026.12.18 19:44]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:44]
+[ Vídeo ]
+
+bastos, [2026.12.18 19:44]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f359844854f6276df4ac83f1642d4663cb24d6bfba6f7c2505c7c9a34a8beea.png)
+[Contexto 2](../../assets/originals/4184d34838b1b3562fad78592c6a140efb86cd09203b9a94eed1d81cbdfef403.png)
+[Contexto 3](../../assets/originals/9f95eefe7653b06d653db174b62e12ca6adf2f5d75d9a22bee2be9599f8651ea.png)
+[Contexto 4](../../assets/originals/861f080a2d0f4f5b5f8c5890fe4b2dee3e3f0d5aa0c334729a7dfb8c12fe69f9.png)
+[Contexto 5](../../assets/originals/0cabb121fe4979d60c1ac9617ca3158fa7c61d1f480dd4548be43151352644f4.png)
+[Contexto 6](../../assets/originals/e22c2afd94eff6f5f3679684e20c193597aecb29d0ab53567ddbd4e0940ac18f.png)
+[Contexto 7](../../assets/originals/48fd63aff61e2779364bc16372f85d83b4669cbe5eda77d13324dbc1f9e53a97.png)
+[Contexto 8](../../assets/originals/7bbfe756f9acf979f688e10e3e0c078f62bdaa9b47a54ee46a509083a4c760cb.png)
+
