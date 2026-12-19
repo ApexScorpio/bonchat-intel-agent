@@ -6580,3 +6580,296 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/451b3075dae30482fce837a99ca143b30c6653cb7edfa0771cd7caeaeaead7ba.png)
 [Contexto 8](../../assets/originals/bddf1d59d8c2aba148aaa60352c3a3d98a79a9bcdcaeadc66dd744d89155b717.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/ad061689a26c459622022e5c03469296d21e2236c53cad77401649d65d3d3297.png)
+
+```text
+costa, [2026.12.17 21:10]
+Estou organizando para sábado
+
+ina, [2026.12.17 21:10]
+ainda não
+
+Braz, [2026.12.17 21:10]
+não
+
+Luiz, [2026.12.17 21:10]
+não
+
+Theodore, [2026.12.17 21:10]
+Isto é apenas um jantar simples. Todos têm de se esforçar por organizar. Não vos pedi para irem jantar ao mar, por isso acho que não é assim tão difícil.😄
+
+Dora, [2026.12.17 21:10]
+boa eu gostaria
+
+Pedro, [2026.12.17 21:10]
+ok
+
+lopes, [2026.12.17 21:10]
+Vou tentar
+
+jhordan, [2026.12.17 21:10]
+Sim
+
+Irailde, [2026.12.17 21:10]
+Vou organizar depois do natal.
+
+Denis Cabral, [2026.12.17 21:10]
+Fiz 3 convites e só 1 confirmou 🤷‍♂️🤦‍♂️
+
+Pedro Duarte, [2026.12.17 21:10]
+boa noite
+
+Ferr.:, [2026.12.17 21:10]
+Sim
+
+AMoreno, [2026.12.17 21:10]
+A fazer compras para a ceia de natal
+
+Vanessa Cardoso, [2026.12.17 21:10]
+natal
+
+Alice, [2026.12.17 21:10]
+fiz uma vez
+
+Aline, [2026.12.17 21:10]
+E😬😂😂😂😂😂😂😂😂😂😂
+
+Papi, [2026.12.17 21:10]
+Boa noite
+
+cabeça, [2026.12.17 21:10]
+vou organizar um jantar de natal com a malta da TIMI
+
+Patricia, [2026.12.17 21:10]
+😂
+
+Landeiro, [2026.12.17 21:10]
+certo, vamos a isso
+
+Lucília, [2026.12.17 21:10]
+👍
+
+Jorgedias, [2026.12.17 21:10]
+vou tentar organizar um almoço e 1 jantar
+
+Theodore, [2026.12.17 21:10]
+O Natal é uma festa adequada para a reunião e para partilhar alegria.
+
+AntonioBarreto, [2026.12.17 21:10]
+Boa noite
+
+jorge ssntos, [2026.12.17 21:10]
+vou de férias
+
+Amaral, [2026.12.17 21:10]
+Bora lá
+
+nunes, [2026.12.17 21:10]
+Ferreira
+
+Theodore, [2026.12.17 21:11]
+Normalmente, todos podem estar ocupados com o trabalho e com a família, tendo poucas oportunidades de se sentarem para conversar calmamente.
+
+Papi, [2026.12.17 21:11]
+Ainda não consegui
+
+Brice Cunha, [2026.12.17 21:11]
+Vamos fazer acontecer Theodore.
+
+MORETTO, [2026.12.17 21:11]
+Abén
+
+Ferr.:, [2026.12.17 21:11]
+Show
+
+kawã, [2026.12.17 21:11]
+BOA NOITE
+
+Theodore, [2026.12.17 21:11]
+Por isso espero que todas as equipas aproveitem esta oportunidade para organizar um jantar de Natal descontraído e agradável.
+
+Tatss, [2026.12.17 21:11]
+Sim
+
+Edgar Afonso, [2026.12.17 21:11]
+presente e abraços
+
+Alexandra Salvador, [2026.12.17 21:11]
+e a TIMI também 😉
+
+Jacyra Sebastião, [2026.12.17 21:11]
+Obrigada
+
+Theodore, [2026.12.17 21:11]
+Não é preciso procurar um restaurante muito luxuoso nem preparar presentes muito caros; o importante é que todos se possam sentar juntos, falar de como têm passado e partilhar as experiências deste ano.
+
+mariana, [2026.12.17 21:11]
+sim obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bddf1d59d8c2aba148aaa60352c3a3d98a79a9bcdcaeadc66dd744d89155b717.png)
+[Contexto 2](../../assets/originals/ec88b4185131461838dc7fbc7b4e5db266ffa31196416f83a201de0941b93b71.png)
+[Contexto 3](../../assets/originals/bb961e04c6d831905c9aabe08bdd2883ce00a49cc3b7cf8c213424d83a1bb405.png)
+[Contexto 4](../../assets/originals/3b6a12bdb64de52f1e196a3b9e4c86c217b4e950cac5bfd52c953472eee9b881.png)
+[Contexto 5](../../assets/originals/948ac9d3d6f9e69fab079910253fcf3f950ce9a6ed43782cdd34f7a5dfd6a392.png)
+[Contexto 6](../../assets/originals/221d5f06125535027fb3134d87a361350768f8f83adb10fbfdd3132ce5a97de5.png)
+[Contexto 7](../../assets/originals/fe57ad5d0f5fd32ab36024c5d898bd1f0951f766893be6f1f9348942252e16c2.png)
+[Contexto 8](../../assets/originals/ad061689a26c459622022e5c03469296d21e2236c53cad77401649d65d3d3297.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/0350735f787aadf2fea5c89f49ea2ee0817c9eb84d820989857e90a8fb73c88e.png)
+
+```text
+Ferr.:, [2026.12.17 21:09]
+Show
+
+Marta Domingos, [2026.12.17 21:09]
+boa noite desculpem o atraso
+
+Filipe, [2026.12.17 21:09]
+aim
+
+Alex Brandao, [2026.12.17 21:09]
+👀
+
+Albertino Costa, [2026.12.17 21:09]
+sim
+
+iris, [2026.12.17 21:09]
+Alô
+
+Elisângela Gonçalves, [2026.12.17 21:09]
+aim
+
+Aliona, [2026.12.17 21:09]
+Já temos nó final dê semana
+
+Andreza Nascimento, [2026.12.17 21:09]
+I’m
+
+Elisângela Gonçalves, [2026.12.17 21:09]
+sim
+
+Antonio Cabello, [2026.12.17 21:09]
+Sim
+
+Rodrigo Carvalho, [2026.12.17 21:09]
+Vou organizar após o Natal com Meus agentes nível 2 e 1...🙏🏻🙏🏻🙏🏻
+
+Andreza Nascimento, [2026.12.17 21:09]
+Sim
+
+Tavares Lourenço, [2026.12.17 21:09]
+Boa noite
+
+RBP, [2026.12.17 21:09]
+Porque não podemos dizer piadas 😅@Theodore
+
+Preciosa Correia, [2026.12.17 21:09]
+tenho um organizador para sábado
+
+alan, [2026.12.17 21:09]
+sim
+
+Zuleica, [2026.12.17 21:09]
+sim
+
+Silvia Marjineanu, [2026.12.17 21:09]
+A organizar
+
+Maria, [2026.12.17 21:09]
+não
+
+Fernando, [2026.12.17 21:09]
+Convidar um membro com pouco entendimento para colocá-lo a par de tudo..
+
+Rick, [2026.12.17 21:09]
+sim
+
+nunes, [2026.12.17 21:09]
+Vou falar com meu agente
+
+Rutinha, [2026.12.17 21:09]
+Estamos organizando pra este final de semana
+
+Brice Cunha, [2026.12.17 21:09]
+No sábado vai ser um grande evento.
+
+Miguel, [2026.12.17 21:09]
+Vou estar a trabalhar,, não vou conseguir infelizmente
+
+Kátia, [2026.12.17 21:09]
+👀
+
+Cristiano, [2026.12.17 21:09]
+tenho de perguntar a minha equipa
+
+AntonioBarreto, [2026.12.17 21:09]
+Sim
+
+Andrea Bispo, [2026.12.17 21:09]
+Não colocar o pe na mesa. 🤔
+
+Ivanete, [2026.12.17 21:09]
+estou organizando
+
+Elena Sirbu, [2026.12.17 21:09]
+não
+
+Ana Mar, [2026.12.17 21:09]
+não
+
+Zânia, [2026.12.17 21:10]
+sim
+
+Ferr.:, [2026.12.17 21:10]
+Sim
+
+costa, [2026.12.17 21:10]
+Estou organizando para sábado
+
+ina, [2026.12.17 21:10]
+ainda não
+
+Braz, [2026.12.17 21:10]
+não
+
+Luiz, [2026.12.17 21:10]
+não
+
+Theodore, [2026.12.17 21:10]
+Isto é apenas um jantar simples. Todos têm de se esforçar por organizar. Não vos pedi para irem jantar ao mar, por isso acho que não é assim tão difícil.😄
+
+Dora, [2026.12.17 21:10]
+boa eu gostaria
+
+Pedro, [2026.12.17 21:10]
+ok
+
+lopes, [2026.12.17 21:10]
+Vou tentar
+
+jhordan, [2026.12.17 21:10]
+Sim
+
+Irailde, [2026.12.17 21:10]
+Vou organizar depois do natal.
+
+Denis Cabral, [2026.12.17 21:10]
+Fiz 3 convites e só 1 confirmou 🤷‍♂️🤦‍♂️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/15d36baaa42310f4d4e203cd83a6670bce8dcf117cf87fdb7f5b9fc6a36bbf73.png)
+[Contexto 2](../../assets/originals/97c3c01b3a55bc18a2255993c48f5be69c2752f46db96065536925fcf56901d1.png)
+[Contexto 3](../../assets/originals/0c3d920d06a5c3a4497768de8bdcc7635a1dee9e2b8f80d92c3812d8f2959fc8.png)
+[Contexto 4](../../assets/originals/be90e113c3f40a1a799d93262d03a853315133196661bb239406bd3913fc3e0b.png)
+[Contexto 5](../../assets/originals/6513075fba45e24122e37bc6f3128692b134fbcbf3003aa242f80cfd4ecc93ee.png)
+[Contexto 6](../../assets/originals/cef21e2ea90967b04be45b0d40c67496134fd412e834942e94bf6e239e6ca226.png)
+[Contexto 7](../../assets/originals/afd8f1e643e5bce01a142eac9e64ff155f38f9224b780b61d9007366669c0622.png)
+[Contexto 8](../../assets/originals/0350735f787aadf2fea5c89f49ea2ee0817c9eb84d820989857e90a8fb73c88e.png)
+
