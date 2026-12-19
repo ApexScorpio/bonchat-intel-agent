@@ -13324,3 +13324,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f80c08d3eec0cbe986515937512c5a639e7668083053e2d0933a27172c3e34c0.png)
 [Contexto 8](../../assets/originals/b3815c910bba45843f669129d404af1a1a8bb070a5f9f76ae87b2098901d67e2.png)
 
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/49799925de8e87652c4d08d38f35c1d63aa90221140cd6bba703103fdaab4c8d.png)
+
+```text
+jarizete, [2026.12.18 10:33]
+[ Foto ]
+
+jarizete, [2026.12.18 10:33]
+Primeiro saque concluído
+
+Anikk, [2026.12.18 10:34]
+Olá a todos, sou a Ani. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Fernando, [2026.12.18 10:34]
+[ Vídeo ]
+
+Fernando, [2026.12.18 10:34]
+Bom dia caros parceiros!
+venho neste momento dar uma satisfação em respeito a todos. Os empréstimos sofreram uma interrupção sem tempo determinado! O vídeo é sobre este assunto, mas não deixem de ir as lojas para irem buscar ajuda. Forte abraço a todos e até breve!
+
+A.D, [2026.12.18 10:35]
+🙏🏻🙏🏻
+
+Raquel Raimundo, [2026.12.18 10:36]
+Olá a todos! Sou a Raquel.
+
+Hoje, consegui ajudar o meu colega de equipa Jeferson a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+lucio, [2026.12.18 10:37]
+bom dia
+
+Maria erisdalva, [2026.12.18 10:38]
+Bom dia
+
+Amadeu, [2026.12.18 10:38]
+Bom dia 🌻
+
+Francisco, [2026.12.18 10:38]
+Tu és mesmo fantástica Raquel 👏🏻👏🏻
+
+Eduardo, [2026.12.18 10:39]
+um excelente dia pra todos os membros da TIMI quê Deus nós abençoe nós todos
+
+Fernando, [2026.12.18 10:42]
+😎👏👏👏👏
+
+TIMI--NO.08, [2026.12.18 10:43]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 10:43]
+O agente Hugo partilha como obter um rendimento mensal de 2500 euros após se juntar à TIMI.
+
+Ele ensina-te através da sua experiência pessoal que só precisas de três passos. Acredito que, depois de veres o vídeo, também terás novas ideias.
+
+Lili, [2026.12.18 10:43]
+[ Foto ]
+
+Lili, [2026.12.18 10:43]
+Ajudei um membro da minha equipe a convidar um amigo, e ganhei 11usdt de recompensa.
+Obrigada meu gestor James pelo apoio.
+
+Giovana, [2026.12.18 10:43]
+Bom dia
+
+António, [2026.12.18 10:44]
+bom dia
+
+María, [2026.12.18 10:45]
+Excelente parece que a tua equipa está a desenvolver-se muito bem 👍🏻👍🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b3815c910bba45843f669129d404af1a1a8bb070a5f9f76ae87b2098901d67e2.png)
+[Contexto 2](../../assets/originals/b13849130e8cb812bebd3e9e1febc01e21f686470c9585143bee83851217a301.png)
+[Contexto 3](../../assets/originals/5f6030f7d3d9f31281770e203c52dc81106994e14fd2d64da448408c8b235678.png)
+[Contexto 4](../../assets/originals/bebcab6771832a6dcb9b3a3721258c0640c86075e85111618355f78f9d99bfe7.png)
+[Contexto 5](../../assets/originals/92a3be5b0cdfff76e22aad9a68f200cea2fbaec15576c901e01e9644614d2fd9.png)
+[Contexto 6](../../assets/originals/f6f6601ff2465ab2f09fc72ced8a81fcccd05c719ba41aef9a67f70d53145083.png)
+[Contexto 7](../../assets/originals/8eaaf529ec19520acbdab9c09d942cfca1bc663f17c852f300718e94adcd7bc3.png)
+[Contexto 8](../../assets/originals/49799925de8e87652c4d08d38f35c1d63aa90221140cd6bba703103fdaab4c8d.png)
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/414026d4b1e87687a345ac87853a181da3fed32ff1735f9f74544b35d66c23c8.png)
+
+```text
+Antonio Luis, [2026.12.18 10:31]
+[ Foto ]
+
+Antonio Luis, [2026.12.18 10:31]
+[ Foto ]
+
+Antonio Luis, [2026.12.18 10:31]
+Recuperei
+
+Anikk, [2026.12.18 10:31]
+[ Foto ]
+
+Anikk, [2026.12.18 10:32]
+Comprei o dispositivo T5 para a minha família, tornaram-se parceiros e ainda podem usufruir de 7 dias de rendimentos do dispositivo T6.
+
+jarizete, [2026.12.18 10:33]
+[ Foto ]
+
+jarizete, [2026.12.18 10:33]
+Primeiro saque concluído
+
+Anikk, [2026.12.18 10:34]
+Olá a todos, sou a Ani. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Fernando, [2026.12.18 10:34]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49799925de8e87652c4d08d38f35c1d63aa90221140cd6bba703103fdaab4c8d.png)
+[Contexto 2](../../assets/originals/6845ca4d011b82b3aa97f6ea2bcb23b84a486bcbc4474c50f861ff0bf28506aa.png)
+[Contexto 3](../../assets/originals/0e2583de578124f265d756ac28682f52b7692537b11b845b48ffbb97d14c10d3.png)
+[Contexto 4](../../assets/originals/16d169f0cf9310eff08693b1ffc3fcdde95711f5925c2c5dda409da2a228111e.png)
+[Contexto 5](../../assets/originals/013f31c016de194b1dd8781cc4eb823cbb2ecabd66dbf7d51e14fd78e6f01ad7.png)
+[Contexto 6](../../assets/originals/2492b7eb943e56bf01de1b80fea156fcbacc1590f823c9f1f139dee50ade7a14.png)
+[Contexto 7](../../assets/originals/584ab9c6d84ee21ccefc78a48661c475a9fa97663e10dc403e2b031c5cbe0ab5.png)
+[Contexto 8](../../assets/originals/414026d4b1e87687a345ac87853a181da3fed32ff1735f9f74544b35d66c23c8.png)
+
