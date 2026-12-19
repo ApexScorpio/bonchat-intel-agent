@@ -10714,3 +10714,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7a26fa8481d3a806a03cabbe84801955d9e0892ebc929bd55402eab9a20b5daf.png)
 [Contexto 8](../../assets/originals/3c144a3cd19c777f981410404e087fcaece3eec1d00b4ee107fa8b1bbecec8e7.png)
 
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/3c28b3cb0a0a5c95fc35dc2df79b0eebc8bfdfd34dc8367d2d6ce21f7315885c.png)
+
+```text
+Gicu, [2026.12.17 11:52]
+mais uma retirada bem susedida
+obridado Theodore
+
+Tânia, [2026.12.17 11:52]
+[ Foto ]
+
+Tânia, [2026.12.17 11:52]
+[ Foto ]
+
+Tânia, [2026.12.17 11:52]
+[ Foto ]
+
+Tânia, [2026.12.17 11:52]
+Hoje comprei o dispositivo T5 para o meu amigo.
+
+Recompensa de recrutamento: 405 USDT
+Bónus de 50%: 202.5 USDT
+
+Total que recebi: 607.5 USDT
+
+O meu amigo recebeu 7 dias de utilização do T6: 121x7=847 USDT
+
+Obrigado ao meu gestor e à empresa TIMI!
+
+Rita, [2026.12.17 11:54]
+[ Foto ]
+
+Rita, [2026.12.17 11:54]
+Já preparei tudo para o meu colega, para ele se juntar ao TIMI e comprar o dispositivo T5, tornando-se parceiro TIMI.
+
+TIMI, [2026.12.17 11:55]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c144a3cd19c777f981410404e087fcaece3eec1d00b4ee107fa8b1bbecec8e7.png)
+[Contexto 2](../../assets/originals/b25ba334ccd1fee86a9fda4acabdd0b99fc570491b8d6e282cf90de6e84ee312.png)
+[Contexto 3](../../assets/originals/1ada75a51c624f7ff9e0a33717197c99121ccb0bb749b4d67677981c8f6d38da.png)
+[Contexto 4](../../assets/originals/4a18037a729ee8edcd8d09cf160cf3161fc0f7a26ab0c1448690338bfef365f9.png)
+[Contexto 5](../../assets/originals/ea9465dc7e7f4664d68ebbde3d449aa02367d10b89c0bae930303a4f330c7501.png)
+[Contexto 6](../../assets/originals/2d11d3bf2e6209f06d4449e724b4a50ba77910e32bc3e407d9e81aae692a197f.png)
+[Contexto 7](../../assets/originals/faf0c70c4b52a114767a55c0f4bf848550dbb0928b4a4dbb4796abd2fb4942ac.png)
+[Contexto 8](../../assets/originals/3c28b3cb0a0a5c95fc35dc2df79b0eebc8bfdfd34dc8367d2d6ce21f7315885c.png)
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/b315d9391c2dea9f86a5e8d34638ae67f323589c9083377d6474bcc8112e7529.png)
+
+```text
+Gicu, [2026.12.17 11:49]
+[ Foto ]
+
+Gicu, [2026.12.17 11:49]
+[ Foto ]
+
+carla, [2026.12.17 11:50]
+[ Foto ]
+
+Gicu, [2026.12.17 11:52]
+mais uma retirada bem susedida
+obridado Theodore
+
+Tânia, [2026.12.17 11:52]
+[ Foto ]
+
+Tânia, [2026.12.17 11:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c28b3cb0a0a5c95fc35dc2df79b0eebc8bfdfd34dc8367d2d6ce21f7315885c.png)
+[Contexto 2](../../assets/originals/8043befabaedd830c301a1ac25d9ae3125021ced0d4c72006a5fbfc4d551dc26.png)
+[Contexto 3](../../assets/originals/ff6a446cd6c48ac023a3fb990db1e37b63fab945f2199cfa8936d84dfe5e5c13.png)
+[Contexto 4](../../assets/originals/e1a9a7b57afe3d8400b0c2bb024b951ade37e1a8e9a28646baf20d31e53b5328.png)
+[Contexto 5](../../assets/originals/a0c0b5c778ed293b34f2c3af8c56088e626450f4ba20c3436a9f599b166d9386.png)
+[Contexto 6](../../assets/originals/8f5f9cf0765644771d2923bc769d8cfddcd2926d28e668876e5c9ffbce74b7cb.png)
+[Contexto 7](../../assets/originals/4bc216b81aab1060590bbc8c4729587f7b8657b89c001b8368e66ac9d13889fa.png)
+[Contexto 8](../../assets/originals/b315d9391c2dea9f86a5e8d34638ae67f323589c9083377d6474bcc8112e7529.png)
+
