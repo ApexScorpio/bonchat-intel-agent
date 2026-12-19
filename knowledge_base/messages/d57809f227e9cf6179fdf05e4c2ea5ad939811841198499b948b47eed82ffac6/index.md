@@ -900,3 +900,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8919eda92053c256740dd9a67456e058476ffa08719d46083ca8b24f7cd6076b.png)
 [Contexto 8](../../assets/originals/d82bc2305e4414d2ff97ee9262e637b28aaac9ac5947188ea77d5da1ea7e52f7.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/54a439c247d8fe55a63d6f503937384612b2c24da1e66aca49b8c0a8b4c4c9d4.png)
+
+```text
+Ana cristina, [2026.12.18 21:44]
+não estou conseguindo enviar msg pro grupo 13
+
+Luerne, [2026.12.18 21:44]
+Olá
+
+Luerne, [2026.12.18 21:45]
+Também não consigo.
+
+mariocosta, [2026.12.18 21:45]
+Força James Vick! O MELHOR GESTOR DO ANO
+
+Conceição, [2026.12.18 21:45]
+Estamos na reunião
+
+Nghabo, [2026.12.18 21:45]
+mesmo acontece comigo
+
+Miguel Diallo, [2026.12.18 21:45]
+[ Foto ]
+
+markinn, [2026.12.18 21:45]
+boa noite a todos
+
+Ana Maria Victor, [2026.12.18 21:45]
+Sonipa
+
+Dalva stehlgens, [2026.12.18 21:46]
+Alexey disse daqui 10 minutos ele abrirá
+
+Renata Garcia, [2026.12.18 21:46]
+[ Foto ]
+
+Conceição, [2026.12.18 21:46]
+E o chat está desligado
+
+Ivoneide, [2026.12.18 21:46]
+tá fechado o grupo
+
+Gaspar, [2026.12.18 21:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c906f49413d0dff3d9406a2614db75aad5ab33bce5e6507cbdeb7ac5b6fbfa1.png)
+[Contexto 2](../../assets/originals/29ded4ae13fd283a2d57f2b7281b600b579a814d0ec151b33775a4ebece21533.png)
+[Contexto 3](../../assets/originals/4bb21d8af8db0984e9e37f1a5d38a5e6c669c2e78505c5f4142648be98aabea7.png)
+[Contexto 4](../../assets/originals/80d119ba5a56c72d9f222f9a5148ff97d70aa76b432a7695b5bbcccd11de031d.png)
+[Contexto 5](../../assets/originals/710ba4156a0b9d6838b622e77f315c3208c0fa03135836d1eb792f82df7fa1bb.png)
+[Contexto 6](../../assets/originals/fea5fd1e390de0447cc9c85ecbd3786b264406394f35890e208b72a61afa32b2.png)
+[Contexto 7](../../assets/originals/1b2b1b68148a0cbd5802307b7a9064cdfcb54fd7d00fc29cc1192bbb6866c049.png)
+[Contexto 8](../../assets/originals/54a439c247d8fe55a63d6f503937384612b2c24da1e66aca49b8c0a8b4c4c9d4.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/85550cedf6da16db8f406fa92604fd782060fa801cb57e4d28690061ebf82a05.png)
+
+```text
+João Olívio, [2026.12.18 21:40]
+Olá boa noite
+
+sobral, [2026.12.18 21:40]
+[ Foto ]
+
+Gilmar tj, [2026.12.18 21:40]
+Olá Boa tarde no Brasil
+
+santos, [2026.12.18 21:41]
+[ Foto ]
+
+Natalie, [2026.12.18 21:41]
+[ Vídeo ]
+
+luciana, [2026.12.18 21:41]
+Oiii
+
+Branca Correia, [2026.12.18 21:42]
+👏👏👏
+
+Licita, [2026.12.18 21:42]
+Boa noite
+
+Geovanna, [2026.12.18 21:43]
+Boa noite
+
+Luis, [2026.12.18 21:44]
+boas
+
+LUZ, [2026.12.18 21:44]
+🔝
+
+Ana cristina, [2026.12.18 21:44]
+não estou conseguindo enviar msg pro grupo 13
+
+Luerne, [2026.12.18 21:44]
+Olá
+
+Luerne, [2026.12.18 21:45]
+Também não consigo.
+
+mariocosta, [2026.12.18 21:45]
+Força James Vick! O MELHOR GESTOR DO ANO
+
+Conceição, [2026.12.18 21:45]
+Estamos na reunião
+
+Nghabo, [2026.12.18 21:45]
+mesmo acontece comigo
+
+Miguel Diallo, [2026.12.18 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/54a439c247d8fe55a63d6f503937384612b2c24da1e66aca49b8c0a8b4c4c9d4.png)
+[Contexto 2](../../assets/originals/f5b7e0a0aadbd69e5fdda744d8b757df3c57c7482e275dfad6f6bb660fa01a7a.png)
+[Contexto 3](../../assets/originals/680a82674e6ee91783ffe263b64a5990c6dbcde7527263d47c104c634ed2a8aa.png)
+[Contexto 4](../../assets/originals/7d5aee712349f79f8a0ec5e52734d3bd5a339ba49bce3c76f62fef9dbfe42c30.png)
+[Contexto 5](../../assets/originals/9c4206d59314cd6bdf8f58a4860a9943c25fd12de3f9c1da00e35a0de9517461.png)
+[Contexto 6](../../assets/originals/e7a500373fdb55c94e25feec88006eed87ad82a43bd48e25f51cbfda6556085c.png)
+[Contexto 7](../../assets/originals/c4b47f1be6693e969a1bbbcd250ad75778d9ed579cc0439979c24fe9cb5e0e16.png)
+[Contexto 8](../../assets/originals/85550cedf6da16db8f406fa92604fd782060fa801cb57e4d28690061ebf82a05.png)
+
