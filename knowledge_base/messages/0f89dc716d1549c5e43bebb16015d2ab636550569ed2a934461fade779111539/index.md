@@ -7404,3 +7404,282 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e64b7592773152c2fee4cd68aed39bb9b92f6bbf33ef5a74124765922c0faf1.png)
 [Contexto 8](../../assets/originals/58fe6e0d69b5d2dabee4587a084aaf4931ff1f28ac06846555b8d3684ce5cefe.png)
 
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/72f798f91639eb940fe0a82e1698566fad05bca2ee3d57d95a8f39ede1f25ee8.png)
+
+```text
+Adib Junior, [2026.12.17 21:03]
+Sim
+
+Leonor, [2026.12.17 21:03]
+Sim
+
+Fernando, [2026.12.17 21:03]
+Jantar de final de ano.
+
+Lopes, [2026.12.17 21:04]
+sim
+
+Elisângela Gonçalves, [2026.12.17 21:04]
+sim
+
+Duarte, [2026.12.17 21:04]
+sim
+
+Telma Queiroz, [2026.12.17 21:04]
+Jantar de Natal
+
+Gustavo henrique, [2026.12.17 21:04]
+Sim
+
+Sílvia Diogo, [2026.12.17 21:04]
+organização de jantares de natal
+
+Aliona, [2026.12.17 21:04]
+estou presente
+
+Ferr.:, [2026.12.17 21:04]
+[ Foto ]
+
+Dora, [2026.12.17 21:04]
+boa noite
+
+bruno silva, [2026.12.17 21:04]
+presente
+
+Solange, [2026.12.17 21:04]
+👍
+
+melo, [2026.12.17 21:04]
+Confraternização
+
+Ramos, [2026.12.17 21:04]
+boa noite
+
+Paulo, [2026.12.17 21:04]
+Presente
+
+Lena Reis, [2026.12.17 21:04]
+sim
+
+YARA VARELA, [2026.12.17 21:04]
+Atribuição de prémios para os melhores deste ano 2026👏👏
+
+Santos, [2026.12.17 21:04]
+Boa noite
+
+Soledade, [2026.12.17 21:04]
+sim
+
+Natércia, [2026.12.17 21:04]
+Sm
+
+Rutinha, [2026.12.17 21:04]
+confraternização
+
+Jorgedias, [2026.12.17 21:04]
+ah essa do jantar de natal 😉 já me lembrei 🤣
+
+Correia2026, [2026.12.17 21:04]
+presente
+
+Theodore, [2026.12.17 21:04]
+Esta noite é a mesma rotina de sempre. Vou enviar um prémio da sorte. Quem tiver o número final 88 pode receber uma recompensa em dinheiro de 30 dólares.
+
+Theodore, [2026.12.17 21:04]
+Sim
+
+Theodore, [2026.12.17 21:05]
+Digam-me quais são as regras do jantar.
+
+Maria, [2026.12.17 21:05]
+organizar um jantar de natal pra promover interação
+
+Ana Paula, [2026.12.17 21:05]
+nao quebrar nada kkkk
+
+Daisy, [2026.12.17 21:05]
+Preencher o formulário
+
+Eva Horta, [2026.12.17 21:05]
+preecher o formulário
+
+Da Silva, [2026.12.17 21:05]
+preencher o formulário,3 fotos e 1 video
+
+Daisy, [2026.12.17 21:06]
+Não quebrar loiças
+
+Silvia Marjineanu, [2026.12.17 21:06]
+lavar as maos
+
+Gustavo Gomes, [2026.12.17 21:06]
+tem que preencher os dados do questionário de autorização da empresa , informar quantas pessoas são e aguardar a autorização do gestor
+
+Albertino Costa, [2026.12.17 21:06]
+Boa noite
+
+Preciosa Correia, [2026.12.17 21:06]
+nao balançar os talheres
+
+Jacyra Sebastião, [2026.12.17 21:06]
+Comer com garfo no lado esquerdo e faca direito, não agredir membros
+
+Eva Horta, [2026.12.17 21:06]
+1 vidio e fotos
+
+jhordan, [2026.12.17 21:06]
+Preencher o formulário
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc46e50d4ea46c438d3348106f0da2d8cfe95f8227f8f98b044e3dd6d29ef3c7.png)
+[Contexto 2](../../assets/originals/79ad5b3f82783f37ca1620acc2961209f6511974fc32156363d70905a1e40e4a.png)
+[Contexto 3](../../assets/originals/738cb60514f1a7e12b173c370ca2c72732e84122ea848582db4bdaab748f7db7.png)
+[Contexto 4](../../assets/originals/c7b3e6c0161374f29ea147b814a919b5f7ac1a1de4889c6969eb2417e855ef88.png)
+[Contexto 5](../../assets/originals/39c830d34dd1fe584557abd2405440bc5ab593d27c1a45ee2f183c23af1d8fc2.png)
+[Contexto 6](../../assets/originals/a32937de0cc0165e47217f4eb1e40c2eb78af5d9065a85a78991e8b4bd3cf7b1.png)
+[Contexto 7](../../assets/originals/614d5cb529bc57db10dbb8a78eb23f44e228331ef3dee338d62422c960568e3b.png)
+[Contexto 8](../../assets/originals/72f798f91639eb940fe0a82e1698566fad05bca2ee3d57d95a8f39ede1f25ee8.png)
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/3747d9944e5b4edd3434887a784e8a6a2929562f2669d730d59d89634678102a.png)
+
+```text
+Sílvia Diogo, [2026.12.17 21:03]
+organização de prémios de fim de ano
+
+Dani, [2026.12.17 21:03]
+sim
+
+cleia, [2026.12.17 21:03]
+sim
+
+Landeiro, [2026.12.17 21:03]
+sim
+
+joao pedro, [2026.12.17 21:03]
+boa noite
+
+Paulo Ramalho, [2026.12.17 21:03]
+sim
+
+Ivanete, [2026.12.17 21:03]
+sim
+
+lopes, [2026.12.17 21:03]
+Sim
+
+Elena Sirbu, [2026.12.17 21:03]
+sim
+
+Jacyra Sebastião, [2026.12.17 21:03]
+Sim 
+Jantar de Natal
+
+Liliana, [2026.12.17 21:03]
+[ Foto ]
+
+Ferr.:, [2026.12.17 21:03]
+Sim
+
+Zânia, [2026.12.17 21:03]
+sim
+
+Sónia Santos, [2026.12.17 21:03]
+presente
+
+barata, [2026.12.17 21:03]
+Sim
+
+Rosilene, [2026.12.17 21:03]
+😎
+
+Liliana, [2026.12.17 21:03]
+sim
+
+Cido, [2026.12.17 21:03]
+sim
+
+Luiz, [2026.12.17 21:03]
+sim
+
+Frank, [2026.12.17 21:03]
+sim
+
+Ferr.:, [2026.12.17 21:03]
+Presente
+
+Vale, [2026.12.17 21:03]
+bora la
+
+seven, [2026.12.17 21:03]
+sim
+
+carlos bastos, [2026.12.17 21:03]
+sim
+
+soraia, [2026.12.17 21:03]
+Presente
+
+Janice Luz, [2026.12.17 21:03]
+[ Foto ]
+
+Xiomara, [2026.12.17 21:03]
+si
+
+jhordan, [2026.12.17 21:03]
+Sim
+
+bicicleta, [2026.12.17 21:03]
+Presente olá bom ver vocês tenho evoluído bastante obrigado 🙏
+
+Andrea Bispo, [2026.12.17 21:03]
+Não.
+
+Filipe, [2026.12.17 21:03]
+sikm
+
+Adib Junior, [2026.12.17 21:03]
+Sim
+
+Leonor, [2026.12.17 21:03]
+Sim
+
+Fernando, [2026.12.17 21:03]
+Jantar de final de ano.
+
+Lopes, [2026.12.17 21:04]
+sim
+
+Elisângela Gonçalves, [2026.12.17 21:04]
+sim
+
+Duarte, [2026.12.17 21:04]
+sim
+
+Telma Queiroz, [2026.12.17 21:04]
+Jantar de Natal
+
+Gustavo henrique, [2026.12.17 21:04]
+Sim
+
+Sílvia Diogo, [2026.12.17 21:04]
+organização de jantares de natal
+
+Aliona, [2026.12.17 21:04]
+estou presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/72f798f91639eb940fe0a82e1698566fad05bca2ee3d57d95a8f39ede1f25ee8.png)
+[Contexto 2](../../assets/originals/735a63138411b63ba7c9da63a527e1e4156d6d55b1c25ce9ae5f286599ec6fe5.png)
+[Contexto 3](../../assets/originals/ebf12fa1a8a72e8a2aaf748f11fbc92e561f8bb71a5367d240b65a14b3f63d8f.png)
+[Contexto 4](../../assets/originals/ba152e5f0ce76c700862cee6a49ec8adf1d6f2f467c0d5941b8c9a222f08902b.png)
+[Contexto 5](../../assets/originals/fba7930321cf4b77470a218e56ad87629876ae3f3cbd7c5dfdd8b53238b3d91b.png)
+[Contexto 6](../../assets/originals/f2fea1911aa50b3d8556a1e44f71d85321d6405d6f5c96cb8ca34c293b1a236e.png)
+[Contexto 7](../../assets/originals/0922b3fe84d75a1edab05f94be3bb40b5794c82b3bf2457e599b326115ee14b2.png)
+[Contexto 8](../../assets/originals/3747d9944e5b4edd3434887a784e8a6a2929562f2669d730d59d89634678102a.png)
+
