@@ -6469,3 +6469,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6fc8e5b848a68314d30840c439a3c12705cf023c021502a71b013e049a18eb64.png)
 [Contexto 8](../../assets/originals/b88d63cc5b199d9df22f11a49fe0d37e6e1a1b1e3785edef2db8d6d8c65329ec.png)
 
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/ed07c044f5ceb8c61db27cca17a51d565cabf3fb59a58c0b56c0188240f184e8.png)
+
+```text
+barata, [2026.12.18 16:16]
+[ Foto ]
+
+Rosi Soares, [2026.12.18 16:16]
+0.41 obrigado
+
+Marta, [2026.12.18 16:16]
+eu ganhei 1,55
+
+henrique, [2026.12.18 16:17]
+1.03
+
+marylene, [2026.12.18 16:17]
+[ Foto ]
+
+Iulian ghet, [2026.12.18 16:17]
+[ Foto ]
+
+Silva, [2026.12.18 16:17]
+1,32
+
+Junior, [2026.12.18 16:17]
+obrigado 1.24
+
+carla, [2026.12.18 16:17]
+alguém pode fala do código
+
+Leandro, [2026.12.18 16:17]
+[ Foto ]
+
+Fernando Caetano, [2026.12.18 16:17]
+Sim
+
+Leandro, [2026.12.18 16:17]
+Obrigado
+
+Patricia A, [2026.12.18 16:17]
+325935
+
+Cris, [2026.12.18 16:17]
+Número da sorte de hoje:  325935
+
+Número da sorte especial de hoje: xx.67=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/757670764fd23aeccc1dcbd1a875a3a747a4d9a0041dd46b8cdcc7a769c16cc5.png)
+[Contexto 2](../../assets/originals/77811bbe7de8144d8453f0a2d0f68418effafafa9980c5976bacaf3922deff39.png)
+[Contexto 3](../../assets/originals/181491f7fc3a916f4e55294c040e639d8e617b64c8813746c0090e64381fe9fe.png)
+[Contexto 4](../../assets/originals/f2f8cf333f498b3dffcb1f63b868e5211285508fa1e3044f6d6cb9712d2d761b.png)
+[Contexto 5](../../assets/originals/5cc6dc5e3b73e60ee2012e6d92d50adc6ea62e9acf9deeffd00708ebf119a2e3.png)
+[Contexto 6](../../assets/originals/d69f60cbf1c5d624951e6315f094def4d545fc78961dee7aded82bf1e019c19b.png)
+[Contexto 7](../../assets/originals/e061b0706d1a60e97149793be592711bd14357ac6f314c5964ccdeb8277b9693.png)
+[Contexto 8](../../assets/originals/ed07c044f5ceb8c61db27cca17a51d565cabf3fb59a58c0b56c0188240f184e8.png)
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/1d8d16e694f9775cdf8df29b3b192387bd9bbbe6ae61c7c7094da9cb6d19ffdf.png)
+
+```text
+Braz, [2026.12.18 16:16]
+1.11
+obrigada
+
+costa, [2026.12.18 16:16]
+[ Foto ]
+
+Eduardo, [2026.12.18 16:16]
+[ Foto ]
+
+Ana Cunha, [2026.12.18 16:16]
+Obrigada  0,8
+
+barata, [2026.12.18 16:16]
+[ Foto ]
+
+Rosi Soares, [2026.12.18 16:16]
+0.41 obrigado
+
+Marta, [2026.12.18 16:16]
+eu ganhei 1,55
+
+henrique, [2026.12.18 16:17]
+1.03
+
+marylene, [2026.12.18 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ed07c044f5ceb8c61db27cca17a51d565cabf3fb59a58c0b56c0188240f184e8.png)
+[Contexto 2](../../assets/originals/1f922b1093eff224b115076325681694c6f57c57822753fb73536494affd2e2a.png)
+[Contexto 3](../../assets/originals/d2e00c910e8881cbeb6f3a07314034bda334bed50694569580b67230090eeb96.png)
+[Contexto 4](../../assets/originals/6b8dd4e26cf57ca86800961c6ba7f546e3cf22642f4cf3562e9e85a0c7727228.png)
+[Contexto 5](../../assets/originals/858b521b8b6b286fa640d73d175af8e4b473b745c1634dd3e0d184b2636c71df.png)
+[Contexto 6](../../assets/originals/03734e3e84005f7575cd6dff3855f04751703b98ce34e03ca11ab64922f41a48.png)
+[Contexto 7](../../assets/originals/71a54c14ec8ca083187d587ce93fec62ba518e8f5f4cec947a321e11d3cbf73c.png)
+[Contexto 8](../../assets/originals/1d8d16e694f9775cdf8df29b3b192387bd9bbbe6ae61c7c7094da9cb6d19ffdf.png)
+
