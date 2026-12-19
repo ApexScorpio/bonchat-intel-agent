@@ -5080,3 +5080,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4db07ec25776891c5f4243fcab6e3987f8ec61f43c104143360b7a9448d88e5b.png)
 [Contexto 8](../../assets/originals/f7834fdc71ee20821a950244fd1f0cb1bb7b9d93ba1381c739998949c477e4ca.png)
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/63efb73aa964c7f2fa0d395e9e1b0bbc9cdffb97588795abc3c9bd7d08d591ac.png)
+
+```text
+Andre Azevedo, [2026.12.18 12:06]
+[ Foto ]
+
+Alves, [2026.12.18 12:07]
+Bom dia a todos 😉
+
+Fernando, [2026.12.18 12:10]
+[ Foto ]
+
+Fernando, [2026.12.18 12:10]
+[ Foto ]
+
+Fernando, [2026.12.18 12:11]
+Bom dia , Família Timi. Um excelente final de semana.
+
+TIMI Mall — Administrador, [2026.12.18 12:13]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.18 12:13]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 30% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Carlos, [2026.12.18 12:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f7834fdc71ee20821a950244fd1f0cb1bb7b9d93ba1381c739998949c477e4ca.png)
+[Contexto 2](../../assets/originals/f944e7ff7a0feddf26d8b4c36266299ea839b27e9c76c11b17a7ff20f9615fb4.png)
+[Contexto 3](../../assets/originals/8638cb3ee043150ffade1337a34f97c0766812be46810d2b6997313a6c601b13.png)
+[Contexto 4](../../assets/originals/c886d6ebf87ffc4ae45cb9060aad0ae32c18b046a23167bc6e350320ec1c4c58.png)
+[Contexto 5](../../assets/originals/53b4285eb606c35bf39abdf9391c59959d822339bfd7aa32e4dedb83afd0273c.png)
+[Contexto 6](../../assets/originals/931eff6df460068b60761c4f9b45cda9f07de8f3f6888a496e3f7268b6134876.png)
+[Contexto 7](../../assets/originals/8eaa6900fb1f109dae06aebbfc4e904a69daa0b6191b7f6b7b56984b9e08db4c.png)
+[Contexto 8](../../assets/originals/63efb73aa964c7f2fa0d395e9e1b0bbc9cdffb97588795abc3c9bd7d08d591ac.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/2990c83d30afae04376eb9586e1aabd1916d0e3cd7d3867583a1488cf18aa8ca.png)
+
+```text
+Carlos, [2026.12.18 11:53]
+[ Foto ]
+
+Carlos, [2026.12.18 11:53]
+Já carreguei as contas de 3 membros da equipa. Às 12h00 em ponto, começamos a comprar.
+
+TIMI Mall — Administrador, [2026.12.18 11:55]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Bia, [2026.12.18 11:55]
+[ Foto ]
+
+João pedroso, [2026.12.18 11:56]
+Bom dia
+
+TIMI Mall — Administrador, [2026.12.18 12:00]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI começou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a ganhar recompensas.
+
+Nataliya Voroshylova, [2026.12.18 12:02]
+🎉 Boa notícia! O pacote de boas-vindas para novos membros da TIMI MALL está aberto outra vez!
+Parceiros normais depositam 100 dólares, ciclo de 3 dias, recebem 125,55 dólares;
+Agentes depositam 100 dólares, ciclo de 3 dias, recebem 145,55 dólares.
+Peço a todos os agentes que informem ativamente os membros da equipa, ajudem os parceiros que ainda não participaram a conhecer as regras da atividade e o processo de compra, e façam um bom acompanhamento e apoio à equipa.
+O final do ano é uma fase importante para lutar por recompensas. Espero que todos ajam com proatividade e trabalhem juntos, para crescer com a equipa e ao mesmo tempo lutar por recompensas de fim de ano mais altas! 💪
+
+Nuno Rebelo, [2026.12.18 12:04]
+olá TIMI'S 💫🪬🍀✨️
+
+Andre Azevedo, [2026.12.18 12:06]
+[ Foto ]
+
+Alves, [2026.12.18 12:07]
+Bom dia a todos 😉
+
+Fernando, [2026.12.18 12:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63efb73aa964c7f2fa0d395e9e1b0bbc9cdffb97588795abc3c9bd7d08d591ac.png)
+[Contexto 2](../../assets/originals/59674b59fa992b45c9d4e735361d4b1591a12cc486a9a7ca526600ba60bc6c65.png)
+[Contexto 3](../../assets/originals/e29d75260e3f64af3f12212f6d0792f12003eee0217e9fa1d6136c8fa7cd9719.png)
+[Contexto 4](../../assets/originals/0988eb66e3fc0f73147de769179cb772b1d2d2f70dce6a83ae0123c34f4f4042.png)
+[Contexto 5](../../assets/originals/7f83a1ef524ef9193ebb0331f9061abb6758ee073d96f85d553257b1dec65c6d.png)
+[Contexto 6](../../assets/originals/f60ff9724749e01da1b48acd3fcd5989a0a69e8ac7f4f635cdacb0b59e468ceb.png)
+[Contexto 7](../../assets/originals/3514db1708f01e42ace8a0b804eee64ac4ce6b41fbbdc1db7e376f300f9fd196.png)
+[Contexto 8](../../assets/originals/2990c83d30afae04376eb9586e1aabd1916d0e3cd7d3867583a1488cf18aa8ca.png)
+
