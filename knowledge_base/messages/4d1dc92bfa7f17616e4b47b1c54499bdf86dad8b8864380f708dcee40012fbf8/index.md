@@ -13467,3 +13467,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/584ab9c6d84ee21ccefc78a48661c475a9fa97663e10dc403e2b031c5cbe0ab5.png)
 [Contexto 8](../../assets/originals/414026d4b1e87687a345ac87853a181da3fed32ff1735f9f74544b35d66c23c8.png)
 
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/3d9ea7e78bb00d1be217cd14d5132d685f0f85e72522c6d9d67fd409f0b8698a.png)
+
+```text
+Anikk, [2026.12.18 10:29]
+[ Foto ]
+
+Francisco, [2026.12.18 10:30]
+[ Vídeo ]
+
+Francisco, [2026.12.18 10:30]
+[ Vídeo ]
+
+Antonio Luis, [2026.12.18 10:31]
+[ Foto ]
+
+Antonio Luis, [2026.12.18 10:31]
+[ Foto ]
+
+Antonio Luis, [2026.12.18 10:31]
+[ Foto ]
+
+Antonio Luis, [2026.12.18 10:31]
+Recuperei
+
+Anikk, [2026.12.18 10:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/414026d4b1e87687a345ac87853a181da3fed32ff1735f9f74544b35d66c23c8.png)
+[Contexto 2](../../assets/originals/c553e400fec69d1edbd5e5f5d996c0f3df68db0131404ee4a20e6e11724db6fc.png)
+[Contexto 3](../../assets/originals/13f2aa61c5f763477a8f5cc6fb70051a67587f73f85eae15d9c2e5cbef978fd3.png)
+[Contexto 4](../../assets/originals/7216479a242fdace50af554f6d7e789c77e504806bdd025e82bc091cb902ca97.png)
+[Contexto 5](../../assets/originals/79b95360c4a8af699d420dd39ba8e821fa9602ea9260ebe14da34d7fb5d45f9c.png)
+[Contexto 6](../../assets/originals/c69b187ac04d014241aee93ea5524cbe7898503a1582fdd7cb6711fee474c3a8.png)
+[Contexto 7](../../assets/originals/26d877d363a5a9d38546f8e486b5e8e735e33a839094cce61e583a616a61c14e.png)
+[Contexto 8](../../assets/originals/3d9ea7e78bb00d1be217cd14d5132d685f0f85e72522c6d9d67fd409f0b8698a.png)
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/a7c25cd935567550d455feb020ee089e30bbd4518787ce68a9e8c650c9db4a71.png)
+
+```text
+Gilberta, [2026.12.18 10:21]
+🙏
+
+Nuno Ferreira TIMI, [2026.12.18 10:22]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.18 10:22]
+Mais uma cobrança com sucesso
+
+Fénix Infinity, [2026.12.18 10:24]
+[ Foto ]
+
+Fénix Infinity, [2026.12.18 10:24]
+🎉Boas notícias! Boas notícias!
+
+O TIMI MALL volta a abrir o pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros e que nunca participaram em atividades de benefícios do MALL não devem perder esta oportunidade!
+
+Conteúdo desta atividade do pacote de boas-vindas para novos membros:
+• Parceiros comuns: investir 100 dólares, durante 3 dias, ganhar 125,55 dólares.
+• Exclusivo para agentes: investir 100 dólares, durante 3 dias, ganhar 145,55 dólares.
+
+Os parceiros que nunca participaram na compra de benefícios do MALL podem agora fazer a sua compra.
+
+Ildefonso, [2026.12.18 10:27]
+bom dia
+
+Anikk, [2026.12.18 10:29]
+[ Foto ]
+
+Francisco, [2026.12.18 10:30]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a18247f2043f8bada8aec42eff238154f294f82b4b6249a7f4b9302e3889440.png)
+[Contexto 2](../../assets/originals/6025ca4d1c8ccd338e137bdcdbac8f306e8cc9eff2bd63985902c3101bfe4969.png)
+[Contexto 3](../../assets/originals/e4cb37cbd300b6180b41423fcdb4e79d23bd4033935d9ce1cc17c32e34540880.png)
+[Contexto 4](../../assets/originals/10c2d2950bed057db68d8ca5b679cdba287655585160cf0cb0cf8c0912762865.png)
+[Contexto 5](../../assets/originals/415f9dc05d56f94332141a1ed10b6faf1752e1cce417806c20c321fa2eca4b8e.png)
+[Contexto 6](../../assets/originals/908c26739769ca561150d590ac102419dae663fca99c883dc4964dfe50e4b8fb.png)
+[Contexto 7](../../assets/originals/5556aa658c58850797f74b4e081a0e2fe42f9d833c8779b7631eb917a3664d17.png)
+[Contexto 8](../../assets/originals/a7c25cd935567550d455feb020ee089e30bbd4518787ce68a9e8c650c9db4a71.png)
+
