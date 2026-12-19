@@ -9225,3 +9225,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/64ad0c00f4e4751242a5f3f1253964c768447ecf7515418947b5a76e006201bb.png)
 [Contexto 8](../../assets/originals/5e703f2dfb8cf38de111e83709035968253e274b4f883ecf20c47f8643ec52f3.png)
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/e3edd8d31ffb0e462b7c732bc44ff091329a1becc6dcaf1705199f0d6fb5b393.png)
+
+```text
+Sofia, [2026.12.18 14:10]
+[ Foto ]
+
+Sofia, [2026.12.18 14:10]
+Os novos membros da equipa já estão prontos para comprar o pacote de boas-vindas às 20h00.
+
+Maria Clara, [2026.12.18 14:10]
+obrigado James , poor mais um reembolso bem sucedido 💚🚀
+
+Dolores, [2026.12.18 14:11]
+Participar na formação é uma delas completar três dias de formação e passar na avaliação dá 3 pontos
+
+María, [2026.12.18 14:14]
+Além disso recrutar um novo parceiro dá 3 pontos e subir a L1 ou a um nível superior dá 5 pontos
+
+Carlos, [2026.12.18 14:17]
+Se ajudares membros da equipa a atualizar equipamentos ou a ajudar na promoção deles também podes ganhar pontos
+
+João, [2026.12.18 14:17]
+[ Foto ]
+
+João, [2026.12.18 14:18]
+Convidei o meu amigo a comprar o dispositivo T4 e ele conseguiu juntar-se ao TIMI sem problemas. Do meu lado, tenho a recompensa da comissão de convite e a recompensa extra de 50% sobre a comissão; do lado do meu amigo, tem 5 dias de rendimentos do dispositivo T5.
+
+Dolores, [2026.12.18 14:19]
+Sim atualizar o teu próprio equipamento ou ajudar membros a atualizar equipamentos dá 3 pontos
+
+João, [2026.12.18 14:19]
+[ Foto ]
+
+João, [2026.12.18 14:21]
+Olá a todos, sou o João. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+silva, [2026.12.18 14:21]
+Boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e703f2dfb8cf38de111e83709035968253e274b4f883ecf20c47f8643ec52f3.png)
+[Contexto 2](../../assets/originals/db57ce56aed716dccbc6881bffcdda3a45b6fa24ed084a7f69ad372a9e5bb0b4.png)
+[Contexto 3](../../assets/originals/11ddd206925645cd446b24956b6a17ce7c4d728065c54c3eef6e6eedc0e4ba59.png)
+[Contexto 4](../../assets/originals/3d1f34d6aa7e8e756e13cb86944c3a077dc12d076de00011b7b2c55de2d75b30.png)
+[Contexto 5](../../assets/originals/0ffbf98d5ee675b3bbbb4d54979f8648bb121a1c9c825a223b821d05b13d2b8d.png)
+[Contexto 6](../../assets/originals/f0a0fcd1bc8d759a64cb10ef410b80e9048ec7ea21674980ef4fe85b1eb0a0dc.png)
+[Contexto 7](../../assets/originals/59144cc0083b9a2da81b14db4b060576e8523c6ca22d496d1d9c3f0958156310.png)
+[Contexto 8](../../assets/originals/e3edd8d31ffb0e462b7c732bc44ff091329a1becc6dcaf1705199f0d6fb5b393.png)
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/63c37c6a07845021e59983aff27553d3d2ede657b2fabd25dcd087167c73fdab.png)
+
+```text
+Francisco, [2026.12.18 13:54]
+[ Foto ]
+
+murilo Teixeira, [2026.12.18 13:56]
+[ Foto ]
+
+Velosa, [2026.12.18 14:00]
+Bom dia
+
+Valvira, [2026.12.18 14:01]
+🥳🥳🥳
+
+Lili, [2026.12.18 14:06]
+Número da sorte de hoje:  347667
+
+Número da sorte especial de hoje: xx.67=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Esteves, [2026.12.18 14:06]
+374754
+
+Carlos, [2026.12.18 14:08]
+Voltei a ver as regras de pontos e descobri que há muitos detalhes lá dentro como é que se costuma acumular pontos
+
+Maria Clara, [2026.12.18 14:10]
+[ Foto ]
+
+Sofia, [2026.12.18 14:10]
+[ Foto ]
+
+Sofia, [2026.12.18 14:10]
+Os novos membros da equipa já estão prontos para comprar o pacote de boas-vindas às 20h00.
+
+Maria Clara, [2026.12.18 14:10]
+obrigado James , poor mais um reembolso bem sucedido 💚🚀
+
+Dolores, [2026.12.18 14:11]
+Participar na formação é uma delas completar três dias de formação e passar na avaliação dá 3 pontos
+
+María, [2026.12.18 14:14]
+Além disso recrutar um novo parceiro dá 3 pontos e subir a L1 ou a um nível superior dá 5 pontos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ffacf9c4a9d0a1c9a951029c84556bd8e4a03f0473beb9850ea8c8cf009760f4.png)
+[Contexto 2](../../assets/originals/af2cb8b47c2110ac61c054a3063c0f316699f89fddf5dc8641cbdde9c274a063.png)
+[Contexto 3](../../assets/originals/66a2b88f77d41d986406a45faec154ecc5db3585940a1d2e5111d8baeceb43d8.png)
+[Contexto 4](../../assets/originals/e7599471b875647e1f3167d418c62ecf6c50d4032922381627c8df8a7a3f3c2d.png)
+[Contexto 5](../../assets/originals/96a956abd7298165a7477abad9440589df6cd2e11776e4cd2b86f788c7e57fd2.png)
+[Contexto 6](../../assets/originals/b7ea089e8903d0788063de52ee842ae08e83cfceb375bbd902820c3182356d48.png)
+[Contexto 7](../../assets/originals/969a058e527b958d6392166264621bf691e539b866e906e24a9113c388c72d45.png)
+[Contexto 8](../../assets/originals/63c37c6a07845021e59983aff27553d3d2ede657b2fabd25dcd087167c73fdab.png)
+
