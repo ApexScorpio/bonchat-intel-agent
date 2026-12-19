@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T05:02:19.689353",
+  "at": "2026-12-19T05:02:42.459331",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-18",
@@ -152,7 +152,11 @@
       "native_text_complete": false,
       "native_message_copy_complete": false,
       "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
+      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY",
+      "draft_exported": true,
+      "native_published": true,
+      "archive": "knowledge_base/messages/b608683a4ebbd3ba78168506cdd19649ac9b8305ddd7b02614606dada4e067b6/index.md",
+      "remote_commit": "a1a61a203fa66d13d1b0c263e5e10b727817c353"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -179,7 +183,8 @@
     "e2ebb83515426cf87bfcfce5860485460ae219aeb06f7d478c7d5db0227b153e",
     "235c723d84bd40671d58a0ba57c68bc03438195cff86511c938e99a9466b9c46",
     "79bf3c3264cad2b7126640b28900cdcd8c1376437fb6d02c81225eebf9f0a0a0",
-    "4fb1ae747bbb447a658014e32de0fb67d8bab23c74e38d9db0fa901e6340139e"
+    "4fb1ae747bbb447a658014e32de0fb67d8bab23c74e38d9db0fa901e6340139e",
+    "b608683a4ebbd3ba78168506cdd19649ac9b8305ddd7b02614606dada4e067b6"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -188,7 +193,7 @@
     "native_copy_seconds": 22.284,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 409.765,
+    "elapsed_seconds": 432.531,
     "native_batch_elapsed_seconds": 39.712,
     "native_batch_views": 4,
     "native_batch_messages": 14
@@ -2019,12 +2024,6 @@
       "captured_at": "2026-12-19T04:55:58.150334"
     },
     {
-      "scan_key": "b608683a4ebbd3ba78168506cdd19649ac9b8305ddd7b02614606dada4e067b6",
-      "channel": "TIMI-68",
-      "frames": 6,
-      "captured_at": "2026-12-19T04:56:52.384364"
-    },
-    {
       "scan_key": "c30b9593df116041ff360ed32796fe563d1cf07d74558863b3fca5c38ebd6796",
       "channel": "TIMI--NO.08",
       "frames": 51,
@@ -2037,5 +2036,5 @@
       "captured_at": "2026-12-19T04:03:45.532297"
     }
   ],
-  "latest_native_commit": "e385f5f7d3f0597132d900427a19a486e0dd3415"
+  "latest_native_commit": "a1a61a203fa66d13d1b0c263e5e10b727817c353"
 }
