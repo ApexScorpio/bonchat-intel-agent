@@ -10725,3 +10725,77 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/493dfc2d0dcb1d4eb83caaf9235a85e63ae1c606ca9db8528aa5e141e841b765.png)
 [Contexto 9](../../assets/originals/a7c1f520642c15b3aabfacbf0f28e36b2c12186f894ff0e29032a230843f228c.png)
 
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/34153562591c4baad524b2d6ee83bc713b054a954a03cb45e9ab2800147998e1.png)
+
+```text
+RICKI PIRI, [2026.12.18 13:13]
+[ Arquivo : Screenshot_2026-12-16_235036.456.jpg ]
+
+Jessica, [2026.12.18 13:13]
+[ Foto ]
+
+Joyce, [2026.12.18 13:13]
+[ Foto ]
+
+Graziele, [2026.12.18 13:13]
+[ Foto ]
+
+Dinis, [2026.12.18 13:13]
+[ Foto ]
+
+Jamily Nascimento, [2026.12.18 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1454b7058fe4d4eb11d2ffe294a45438d507f6a6d1144fba5a0053eb225fdf25.png)
+[Contexto 2](../../assets/originals/071f370e4bf4112dd403f38279887a9d0989b5b0ab17dbad924ea194ff8377b3.png)
+[Contexto 3](../../assets/originals/6a101555f97145de900a841ba1c200d4b82b52975a19db66624b56158897dac6.png)
+[Contexto 4](../../assets/originals/8f58059d6d834be803e424f99db3e48d2c7fc793ff4f9ea1b81be187a6b2e011.png)
+[Contexto 5](../../assets/originals/6ac87c87ef3bd6013fc3624d6e18f8f98f3a05c12d120483cab717e401a86b5a.png)
+[Contexto 6](../../assets/originals/b2beafb8232b13dadf6e81ff6ba6557f177f37ad556081dc19cc5fac94f4ce08.png)
+[Contexto 7](../../assets/originals/b63c5c506c247a06e299821de1c0dd0c2e67806646c24cd51cbe9be04426dee1.png)
+[Contexto 8](../../assets/originals/34153562591c4baad524b2d6ee83bc713b054a954a03cb45e9ab2800147998e1.png)
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/e19dbe24eba7b0f9d80be5c4c65c1f807e3a180c6ac1d9d749c6388540bd540c.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.18 13:12]
+[ Foto ]
+
+Reji🇧🇷🌹, [2026.12.18 13:12]
+[ Foto ]
+
+marylene, [2026.12.18 13:12]
+bonjour
+
+Anabela Pires, [2026.12.18 13:13]
+[ Foto ]
+
+Josefina, [2026.12.18 13:13]
+Não levantei
+
+RICKI PIRI, [2026.12.18 13:13]
+[ Arquivo : Screenshot_2026-12-16_235036.456.jpg ]
+
+Jessica, [2026.12.18 13:13]
+[ Foto ]
+
+Joyce, [2026.12.18 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/34153562591c4baad524b2d6ee83bc713b054a954a03cb45e9ab2800147998e1.png)
+[Contexto 2](../../assets/originals/ded3b7d326174a0dbb47e7435ac09e5bb845309cbb0bbaeb2c80d11962581004.png)
+[Contexto 3](../../assets/originals/70b5a4d73beed5c2d1b0a88a36ca56b50dd457702fb74ea1a296182d5cc37aa3.png)
+[Contexto 4](../../assets/originals/873270b055caaf75d50671601f564db724c6ce8d224fc47f2005f70b73804e4b.png)
+[Contexto 5](../../assets/originals/98fb04a227570f81c64a954f6c24c38f55c873476d8db6a72fca5d1d77516603.png)
+[Contexto 6](../../assets/originals/1ec5d170468309b0bf925b880b848a501c38e305a1d518734f8d7b5939bc717e.png)
+[Contexto 7](../../assets/originals/fd77abf04b179a0f2a7b801c9a4a1c7ff2e5dc24214050846fb0d3c43afb6464.png)
+[Contexto 8](../../assets/originals/e19dbe24eba7b0f9d80be5c4c65c1f807e3a180c6ac1d9d749c6388540bd540c.png)
+
