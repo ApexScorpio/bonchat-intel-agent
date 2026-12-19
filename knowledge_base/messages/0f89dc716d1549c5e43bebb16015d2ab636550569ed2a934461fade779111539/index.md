@@ -9207,3 +9207,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/61743dac1e7f08ee18f769688049c6de8c1959cd03842293e9ea88de0a3d0514.png)
 [Contexto 8](../../assets/originals/4a07881f08f43e2fe73529f110cb6ad1614389ce066db18a81ac9d9d33ceb033.png)
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/8e1e36dadc118970075b897aa3ec6dd2eb562aeea5702bebdd2d5253ea8421c3.png)
+
+```text
+Miguel Libanio, [2026.12.17 19:11]
+[ Foto ]
+
+Miguel Libanio, [2026.12.17 19:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.17 19:11]
+Segundo, é a organização do lançamento em Leiria.
+
+Miguel Libanio, [2026.12.17 19:11]
+[ Foto ]
+
+Miguel Libanio, [2026.12.17 19:11]
+Terceiro, são os centros de experiência cuja abertura e operação estão previstas para decorrer gradualmente entre este mês e meados de Janeiro.
+
+Miguel Libanio, [2026.12.17 19:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.17 19:11]
+[ Foto ]
+
+Miguel Libanio, [2026.12.17 19:11]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a07881f08f43e2fe73529f110cb6ad1614389ce066db18a81ac9d9d33ceb033.png)
+[Contexto 2](../../assets/originals/6e6225ed0b66c13adff467b22ce4a25972c0990206451f1c2626e1cb424f23c4.png)
+[Contexto 3](../../assets/originals/b285b8bd447e88baea6f84b583000ab167951d8f330d5b837c6097db69105240.png)
+[Contexto 4](../../assets/originals/b9bfac34f8df1b4bc8dd2b15613d5e75670ad95aaed354c84bc31e500d8b6714.png)
+[Contexto 5](../../assets/originals/7991e3d9891f8c742467759fa2d5cb163c932d7998a43349056a980ddd57192f.png)
+[Contexto 6](../../assets/originals/572310c26a9a556f1272ca89a8187b665a5f68745b836e8aafce9efcde40dd07.png)
+[Contexto 7](../../assets/originals/69c1a09348772a91b4dad728fee1e2a45a00f1600adc415b9c01168a2bfec6db.png)
+[Contexto 8](../../assets/originals/8e1e36dadc118970075b897aa3ec6dd2eb562aeea5702bebdd2d5253ea8421c3.png)
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/628a33431e117595bf45f58a46c3cabe70efd491255ca679e945931066168067.png)
+
+```text
+Sílvia Diogo, [2026.12.17 18:56]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.17 18:56]
+🎉🎉🎉Através do vídeo, podemos ver que este parceiro partilhou a sua experiência real tanto no desenvolvimento da equipa como no levantamento de fundos. 
+
+Uma boa capacidade de execução e uma ação proativa são a base importante para o crescimento contínuo da equipa. Esperamos que todos troquem mais experiências, aprendam proativamente e se desenvolvam em conjunto.
+
+Pedro, [2026.12.17 18:56]
+Sou o Pedro e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Recompensa de recrutamento de 50%: 202,5 USDT
+
+O meu amigo obteve 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+TIMI, [2026.12.17 18:58]
+[ Vídeo ]
+
+TIMI, [2026.12.17 18:58]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+CordeiroElizeu, [2026.12.17 19:04]
+Boa tarde
+
+CordeiroElizeu, [2026.12.17 19:04]
+algum tempo o código da noite
+
+bruno silva, [2026.12.17 19:06]
+Olá
+
+Licínio Carvalho, [2026.12.17 19:09]
+Olá 🫂
+
+Miguel Libanio, [2026.12.17 19:11]
+Boa noite a todos os parceiros TIMI!
+
+Miguel Libanio, [2026.12.17 19:11]
+Esta manhã falámos sobre o bónus de fim de ano e sobre como aproveitar as oportunidades de jantares presenciais e benefícios por tempo limitado para reforçar a base da equipa.
+
+Miguel Libanio, [2026.12.17 19:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.17 19:11]
+A seguir, gostaria de partilhar convosco o planeamento de mercado futuro do TIMI. Na verdade, o desenvolvimento futuro do TIMI vai muito além do que veem atualmente. A seguir, vamos continuar a expandir-nos em torno de vários mercados.
+
+Miguel Libanio, [2026.12.17 19:11]
+Primeiro, é o sector TIMI-MALL que todos já conhecem.
+
+Miguel Libanio, [2026.12.17 19:11]
+[ Foto ]
+
+Miguel Libanio, [2026.12.17 19:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.17 19:11]
+Segundo, é a organização do lançamento em Leiria.
+
+Miguel Libanio, [2026.12.17 19:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/50d597905005b895d0dc3b924504f6e8a7dacb580a2f748526f8dd8eb3976725.png)
+[Contexto 2](../../assets/originals/e2fde47e16f6521c1ab8593b651e5ec993f14e640761c47dd70eb47816f386c3.png)
+[Contexto 3](../../assets/originals/2555cabedd845f828cc9f6acf218887f5ccb1220712999d707b20d1420463997.png)
+[Contexto 4](../../assets/originals/c2f4dec13216baa42445aee881ce12ffc8cac842c20e045be795685133493f96.png)
+[Contexto 5](../../assets/originals/c636262c88af2e6ab5fdc981f0b1852f63d52469a9a29a6640d59b90efeb2e51.png)
+[Contexto 6](../../assets/originals/84524b6568f73eb69dfd312027898eda090a2a80deb0b8b632e781acce5a131e.png)
+[Contexto 7](../../assets/originals/82b8f1b153d9120f724d09229fbb7687004f3ae1fa7be327a19a4c5d9fda9c2e.png)
+[Contexto 8](../../assets/originals/628a33431e117595bf45f58a46c3cabe70efd491255ca679e945931066168067.png)
+
