@@ -8974,3 +8974,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f0d3ef7c8e6b77975190215dc62df8ca8d8886c2e0aa8af8c36132dc52eb9f2e.png)
 [Contexto 8](../../assets/originals/26d3e85e6714fbc8a5c55cdfe1c5828d71b95a2ce83479f4a40e02d11c8a8248.png)
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/c9cae882e0a01a981c4932b4c1e3914fccae9bb27c64f5d336e71b0167be6a8a.png)
+
+```text
+TIMI, [2026.12.17 19:32]
+[ Foto ]
+
+TIMI, [2026.12.17 19:32]
+[ Vídeo ]
+
+TIMI, [2026.12.17 19:32]
+🎉 O parceiro Alexandre, da região de Braga, organizou um jantar presencial e convidou amigos para uma conversa cara a cara, partilhando informações relacionadas com a TIMI e a sua situação de desenvolvimento.
+
+Esperamos que todos organizem ativamente atividades de intercâmbio e partilhem experiências reais, para que a equipa cresça continuamente através da comunicação e da cooperação! 👏
+
+Madalena, [2026.12.17 19:32]
+[ Foto ]
+
+Madalena, [2026.12.17 19:33]
+Convidei o meu amigo a comprar o dispositivo T5 e a juntar-se ao TIMI. Assim, não só eu recebo a recompensa de convite, como o meu amigo também recebe 6 dias de rendimentos do dispositivo T6.
+
+Madalena, [2026.12.17 19:35]
+[ Foto ]
+
+Madalena, [2026.12.17 19:36]
+Olá a todos, sou a Madalena. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Duarte, [2026.12.17 19:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/26d3e85e6714fbc8a5c55cdfe1c5828d71b95a2ce83479f4a40e02d11c8a8248.png)
+[Contexto 2](../../assets/originals/f3726f88cdf4d4b98ebc1879d6b9eae79de28e1afe80a2f28297693c50e804c4.png)
+[Contexto 3](../../assets/originals/34132357f3c4710bddd838d31716ce78b710448477f877fe6e7a6caeca9170c7.png)
+[Contexto 4](../../assets/originals/5c1b53f9d91d13e8dce4fa16a6f4bf4b58f2ee24cb1de468023c25b2bbe53be6.png)
+[Contexto 5](../../assets/originals/cacfcfc06be96f935f78faf8daad9005fedabfcf5ba86ba64253de8d02aa4342.png)
+[Contexto 6](../../assets/originals/9b5aef973e1c67fa9adc7b49bdcc96547ded2a89c3e6307ff7bdff3b86c19ed3.png)
+[Contexto 7](../../assets/originals/cefe6c483b8e8cb7c47d07bbb5212e4fb063db350c318424805182550d4ad694.png)
+[Contexto 8](../../assets/originals/c9cae882e0a01a981c4932b4c1e3914fccae9bb27c64f5d336e71b0167be6a8a.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/831047998f7af7934b2ed6847078282d87356782872732484ee363b30534acb3.png)
+
+```text
+TIMI, [2026.12.17 19:12]
+[ Vídeo ]
+
+TIMI, [2026.12.17 19:12]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.17 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.17 19:13]
+Desde que se juntou à TIMI até alcançar um rendimento mensal de 2500 euros — partilha de experiência pessoal da agente Arlete!
+
+Como é que ela iniciou o seu caminho de desenvolvimento e como alcançou, passo a passo, o crescimento do seu rendimento? Vamos ouvir a sua experiência, conhecer o seu processo de crescimento, o esforço que investiu e os desafios que enfrentou, para tirarmos inspiração daí.
+
+celia, [2026.12.17 19:13]
+boa noite
+
+Ediney007, [2026.12.17 19:15]
+boa noite
+
+Fonseca, [2026.12.17 19:27]
+boa noite a todos
+
+TIMI, [2026.12.17 19:32]
+[ Foto ]
+
+TIMI, [2026.12.17 19:32]
+[ Foto ]
+
+TIMI, [2026.12.17 19:32]
+[ Vídeo ]
+
+TIMI, [2026.12.17 19:32]
+🎉 O parceiro Alexandre, da região de Braga, organizou um jantar presencial e convidou amigos para uma conversa cara a cara, partilhando informações relacionadas com a TIMI e a sua situação de desenvolvimento.
+
+Esperamos que todos organizem ativamente atividades de intercâmbio e partilhem experiências reais, para que a equipa cresça continuamente através da comunicação e da cooperação! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c9cae882e0a01a981c4932b4c1e3914fccae9bb27c64f5d336e71b0167be6a8a.png)
+[Contexto 2](../../assets/originals/66a65f0a430a24e480a98991081f72ea127c647b13902f5cb6a9ad75d9c89761.png)
+[Contexto 3](../../assets/originals/61c717791cf3e8db55d3df909dff60849bd13d2da8ebd61b537248804bae9b8b.png)
+[Contexto 4](../../assets/originals/7c6ee7972c92516639ba20781148316bc65f433d649193b49a621c93436c170d.png)
+[Contexto 5](../../assets/originals/21632267015246dae2fd8752bf8b74940e222d6b0321b9e343bd8535d103b708.png)
+[Contexto 6](../../assets/originals/3b3f62ea443e1acd21146652e8fb6afca564472995fa8f0dc5bb70fc51ef03d9.png)
+[Contexto 7](../../assets/originals/215c5e92d0e149994d78031351dda371658c695eae0845f0634bb87bb78721c9.png)
+[Contexto 8](../../assets/originals/831047998f7af7934b2ed6847078282d87356782872732484ee363b30534acb3.png)
+
