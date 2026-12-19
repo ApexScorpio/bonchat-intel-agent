@@ -712,3 +712,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/23a2f9e4256c14cfd8694ebc9d7d33bccddd8743ba8a101d6c817d461ae1b09e.png)
 [Contexto 8](../../assets/originals/2ca7c88caffa34c816ae9e4a022c547c155aae0d445433ba71cc68330afff45f.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/0bbe3e4e3f40161c306c1bfe92d970473bc5e88ebc143f3f94b3090510b46b71.png)
+
+```text
+Julio, [2026.12.18 12:18]
+[ Foto ]
+
+domingos, [2026.12.18 12:18]
+[ Foto ]
+
+Leandro P, [2026.12.18 12:18]
+[ Foto ]
+
+Leandro P, [2026.12.18 12:18]
+saques concluídos com sucesso
+
+Jeferson, [2026.12.18 12:26]
+Olá a todos! Sou a Jeferson.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior SS Elite!
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 1480 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+RBP, [2026.12.18 12:30]
+[ Foto ]
+
+RBP, [2026.12.18 12:30]
+O colete também é um bom investimento ‼️
+
+RBP, [2026.12.18 12:30]
+🎉 Boa notícia! O pacote de boas-vindas para novos membros da TIMI MALL está aberto outra vez!
+Parceiros normais depositam 100 dólares, ciclo de 3 dias, recebem 125,55 dólares;
+Agentes depositam 100 dólares, ciclo de 3 dias, recebem 145,55 dólares.
+Peço a todos os agentes que informem ativamente os membros da equipa, ajudem os parceiros que ainda não participaram a conhecer as regras da atividade e o processo de compra, e façam um bom acompanhamento e apoio à equipa.
+O final do ano é uma fase importante para lutar por recompensas. Espero que todos ajam com proatividade e trabalhem juntos, para crescer com a equipa e ao mesmo tempo lutar por recompensas de fim de ano mais altas! 💪
+
+Rodolfo Guedes, [2026.12.18 12:39]
+Boa tarde,
+
+Me chamo Rodolfo Guedes e venho por meio deste agradecer ao meu gestor Alexey, por toda ajuda até hoje que resultou em eu ser promovido a Agente nível 1 e recebido as bonificações de promoção de agente nível 1 e equipa S.
+
+Um grande abraço a todos e desejo muito sucesso.
+
+Carlos Brandão, [2026.12.18 12:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ca7c88caffa34c816ae9e4a022c547c155aae0d445433ba71cc68330afff45f.png)
+[Contexto 2](../../assets/originals/61c494dcee6ba855633eba604551dfcd2daa81e7967be60ada15fb7fad1e59b5.png)
+[Contexto 3](../../assets/originals/01194536b543ffe3a6acf21d6023f0735c97c21783533e70f3f318fedeca0908.png)
+[Contexto 4](../../assets/originals/2e69b4e9d5b1ee124cb218c28ad9f5a8ccd78cdeedc06db990f2d7dd40b9eb16.png)
+[Contexto 5](../../assets/originals/6f0a799fc1151f5cc11d16779a8e5765cb5277d9d85c1f09e3237032fbd8b64d.png)
+[Contexto 6](../../assets/originals/fd55607d2eef17958ee625b33c381da231928b41b3632bbc68bed80b1b7ecebb.png)
+[Contexto 7](../../assets/originals/58feeef7c66c9054ff6e61d5d164f4db6222d167c52698c62bc118c6091e5035.png)
+[Contexto 8](../../assets/originals/0bbe3e4e3f40161c306c1bfe92d970473bc5e88ebc143f3f94b3090510b46b71.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/e908bf5fe3b6bf62d2b6a951788863af42713f4cb2528e60380cfc0a38a3d4da.png)
+
+```text
+Yolanda, [2026.12.18 11:25]
+[ Foto ]
+
+Pri, [2026.12.18 11:26]
+[ Foto ]
+
+Pri, [2026.12.18 11:26]
+mais um saque concluído obrigada James Vick e TIMI
+
+Marizita Carvalho, [2026.12.18 11:32]
+[ Foto ]
+
+Marizita Carvalho, [2026.12.18 11:32]
+Bom dia James, gratidão pela quantia recebida, por um parceiro da minha equipa ter nomeado um parceiro.
+Agradeço ao António Cordeiro que tão pacientemente dirigiu este processo de nomeação à distância ( pois este meu parceiro é de Lisboa ) tb agradeço ao meu parceiro e lhe desejo entrada com o pé direito 🙏
+
+TIMI, [2026.12.18 11:33]
+[ Vídeo ]
+
+TIMI, [2026.12.18 11:33]
+🎉🎉🎉O parceiro Ricardo, do estado de Pernambuco, organizou com sucesso um jantar com mais de 70 participantes.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e progridam em conjunto! 👏
+
+Nuno Rebelo, [2026.12.18 12:05]
+olá agentes TIMI'S 💫🪬🍀✨️
+
+Perseverança, [2026.12.18 12:08]
+ola
+
+Julio, [2026.12.18 12:18]
+[ Foto ]
+
+domingos, [2026.12.18 12:18]
+[ Foto ]
+
+Leandro P, [2026.12.18 12:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0bbe3e4e3f40161c306c1bfe92d970473bc5e88ebc143f3f94b3090510b46b71.png)
+[Contexto 2](../../assets/originals/7d5f6e3fb3e6117c1c216945276eeb323760c19327b1a61c1bb577f94811255d.png)
+[Contexto 3](../../assets/originals/cf22b1b2f9dbc65ed4133f8aa51938bdd6b12ce91dece3ef9fbbe29482926917.png)
+[Contexto 4](../../assets/originals/61e5621a018acb9703601704b5c7e5363f5a7ac6dcaad38e3a978662c91a34ec.png)
+[Contexto 5](../../assets/originals/08f8be82c00041a477a07463f59e351ec79b22d513b0fd0518c42597547536eb.png)
+[Contexto 6](../../assets/originals/aef964f1af576b2567103f38acb4c863857b30653b762e04e9ad9bf4e94c4ee0.png)
+[Contexto 7](../../assets/originals/fe46e1c6d19efa705d921afbe7fdc83dbfe2e0af4325878a7d53e0e320bda031.png)
+[Contexto 8](../../assets/originals/e908bf5fe3b6bf62d2b6a951788863af42713f4cb2528e60380cfc0a38a3d4da.png)
+
