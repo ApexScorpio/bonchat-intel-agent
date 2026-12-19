@@ -2007,3 +2007,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7debc5375fd19f26fb4a45c5b21513b1288ca58553a229fe81006bed93b4018c.png)
 [Contexto 8](../../assets/originals/e63b584474f7dd356a890d887adfbabc3e4a93bad6145ae5bffd426dffa225d9.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/56dd0c715cd995ceb1e12dd4bdff667f1311bddb05f458d923b174d5e382a44e.png)
+
+```text
+MLAurich, [2026.12.18 20:59]
+[ Foto ]
+
+Rogéria mendes, [2026.12.18 21:00]
+boa noite
+
+Joana, [2026.12.18 21:00]
+podes crer
+
+costa, [2026.12.18 21:00]
+Olá boa noite.
+
+Ale, [2026.12.18 21:00]
+boa noite
+
+Olga, [2026.12.18 21:00]
+boa noite
+
+Nuno, [2026.12.18 21:00]
+presente
+
+kaue, [2026.12.18 21:00]
+Boa noite
+
+Sónia Santos, [2026.12.18 21:00]
+boa noite
+
+Dangelo, [2026.12.18 21:00]
+Boa Noite
+
+weslaine, [2026.12.18 21:00]
+bia noite
+
+Santana Raposo, [2026.12.18 21:00]
+presente
+
+RBP, [2026.12.18 21:00]
+[ Foto ]
+
+Roger, [2026.12.18 21:00]
+Boa noite a todos
+
+dania maia, [2026.12.18 21:00]
+Boa noite
+
+MLAurich, [2026.12.18 21:00]
+[ Foto ]
+
+Iuliana Sacara, [2026.12.18 21:00]
+olá
+
+Tatss, [2026.12.18 21:00]
+Presente
+
+Theodore, [2026.12.18 21:00]
+Boa noite a todos os parceiros!
+
+Theodore, [2026.12.18 21:01]
+A mesma rotina de sempre: começamos pela votação e depois temos a reunião. Depois de a reunião terminar, envio o prémio da sorte. Quem tiver o número final 68 pode vir comprar uma peça de roupa no valor de 60 dólares; eu reembolso.
+
+Theodore, [2026.12.18 21:02]
+
+
+Theodore, [2026.12.18 21:03]
+Quem não participou na reunião: avisem-se uns aos outros. Ultimamente têm aderido muitos membros novos à empresa e eles podem ainda não estar bem familiarizados com o horário das reuniões; é preciso dizer-lhes.
+
+Theodore, [2026.12.18 21:04]
+O tempo passa depressa; num instante, 2026 já entrou na sua fase final. Faltam poucos dias para o Natal e está cada vez mais perto o novo ano.
+
+Theodore, [2026.12.18 21:04]
+No final de cada ano, devemos parar para fazer um balanço: que progressos alcançámos este ano? Que mudanças ocorreram na equipa? Que objetivos ainda não foram cumpridos?
+
+Theodore, [2026.12.18 21:04]
+Esta noite, quero aproveitar esta oportunidade para falar seriamente com todos sobre o crescimento do último ano, o trabalho que a equipa está atualmente a desenvolver e como devemos planear 2027.
+
+Theodore, [2026.12.18 21:05]
+Porque espero que todos não vejam apenas as oportunidades imediatas, mas que tenham também bem claro o rumo do desenvolvimento futuro.
+
+Theodore, [2026.12.18 21:05]
+O esforço do último ano é a base, mas a expansão do mercado, o crescimento da equipa e a promoção pessoal no próximo ano são os pontos em que temos de nos concentrar em conjunto a seguir.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e63b584474f7dd356a890d887adfbabc3e4a93bad6145ae5bffd426dffa225d9.png)
+[Contexto 2](../../assets/originals/7a757ddce132287c3110777ebb9c743379578bc5fb7ebe03883767d3b26e81de.png)
+[Contexto 3](../../assets/originals/71449952b7750b3ed515e6f6ac9a4c2906acb066a850767671cf054f6b16f210.png)
+[Contexto 4](../../assets/originals/4b6b36e8b3a58f6df5eff3ca80c3ee909d4ce58cc393ce4226d6993b5b816ebd.png)
+[Contexto 5](../../assets/originals/f25fbd4d5c317ed5d31d37008fabd8cd868d1654291a67cee0037877c1c9f3e8.png)
+[Contexto 6](../../assets/originals/60906446c3584097cd6177067f50eed15a4cc6f048ec7fc2c995039cc6beac5c.png)
+[Contexto 7](../../assets/originals/29b3d4342eb5f2acffbd4d3c167ece2086b0d96171e0d8fa956ef231d17fe792.png)
+[Contexto 8](../../assets/originals/56dd0c715cd995ceb1e12dd4bdff667f1311bddb05f458d923b174d5e382a44e.png)
+
