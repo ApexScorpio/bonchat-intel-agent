@@ -1144,3 +1144,219 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6974c5f3c99d7e9a0f94fe19a966935214b8ee057cd6a9e7e5342fdb0e14015c.png)
 [Contexto 8](../../assets/originals/70bf028516ba9b4f202b7eccad2a64286de6f6458e0e0f84cdd3d0c3cdaaa67e.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/a393a85f2520b3e55c3c0bba554471eb1e1757fbe9cbad35fe6d2208f433fd14.png)
+
+```text
+Jesselainy Quaresma, [2026.12.18 21:43]
+[ Foto ]
+
+susana, [2026.12.18 21:43]
+tive o 0,68
+
+heliodoro, [2026.12.18 21:43]
+obrigado
+
+Alexandra Salvador, [2026.12.18 21:43]
+grata Theodore 0,29
+
+Sara, [2026.12.18 21:43]
+obg Theadoro 0.38
+
+nuñez, [2026.12.18 21:43]
+Obrigada
+
+Paulo, [2026.12.18 21:43]
+1.07
+
+abel, [2026.12.18 21:43]
+0.43
+
+iara isidro, [2026.12.18 21:43]
+obrigado .
+
+Jessica, [2026.12.18 21:43]
+obrigado Theodore
+
+Dulce, [2026.12.18 21:43]
+0.81
+
+Samuel jr, [2026.12.18 21:43]
+0 22
+
+Carla Góis, [2026.12.18 21:43]
+Boa noite, boa reunião!
+Temos que crescer com a TIMI através da formação e aproveitar as campanhas em vigor 👏🏾
+
+Lenia, [2026.12.18 21:43]
+obrigada Theodore 😉
+
+Cláudia, [2026.12.18 21:43]
+0,46 Obrigada!
+
+mimi, [2026.12.18 21:43]
+0,7🍀🍀🥷🏽
+
+Rosamila, [2026.12.18 21:43]
+0.78
+
+Tiago, [2026.12.18 21:43]
+obrigado
+
+Laura, [2026.12.18 21:43]
+1,07
+
+Ligia, [2026.12.18 21:43]
+0.27
+
+Geovanna, [2026.12.18 21:43]
+Obrigado Theodore
+
+luana, [2026.12.18 21:43]
+Obrigada ! 0,88 é excelente reunião
+
+Sara, [2026.12.18 21:44]
+obg excelente reunião
+
+SERGIOSILVA, [2026.12.18 21:44]
+👏👏👏👏
+
+Carlos Brandão, [2026.12.18 21:44]
+0,65
+
+dania maia, [2026.12.18 21:44]
+[ Foto ]
+
+Paula, [2026.12.18 21:44]
+0,29
+
+Joyce, [2026.12.18 21:44]
+obrigad0
+
+mimi, [2026.12.18 21:44]
+Let’s goo🍀🍀🍀🍀🍀🍀
+
+abel, [2026.12.18 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/70bf028516ba9b4f202b7eccad2a64286de6f6458e0e0f84cdd3d0c3cdaaa67e.png)
+[Contexto 2](../../assets/originals/b3790460dd27dcae5e5799e586066a8a9ab78d0a2203c063f8068592d5221dc5.png)
+[Contexto 3](../../assets/originals/a2bea685c88f82298fd25770e2a6c4db405bf02f828c3fb98fa58fab1fe5514d.png)
+[Contexto 4](../../assets/originals/01806576b01261f3ddca0a52391a55e41a0196f136aad3cc105a261a2bb43356.png)
+[Contexto 5](../../assets/originals/12bf9975ce722990a6b3ed761ce430e185cb990c57a05d466b790a672b496151.png)
+[Contexto 6](../../assets/originals/38df3ff3acc333d5c878e7b5fce096c5854cbd111a977a5b8a9256a97f2e5e75.png)
+[Contexto 7](../../assets/originals/2e70ce22fd2343b13c67e7e123f10fbc0e393a7140d9a52727d6031875d45862.png)
+[Contexto 8](../../assets/originals/a393a85f2520b3e55c3c0bba554471eb1e1757fbe9cbad35fe6d2208f433fd14.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/e2f816fcfe29920555dffff6cd8e329e529a7a281616578f8605d621098ffc4b.png)
+
+```text
+Jessica, [2026.12.18 21:43]
+[ Foto ]
+
+Lucas Leal, [2026.12.18 21:43]
+0.24
+
+Daisy, [2026.12.18 21:43]
+0,16 obrigada
+
+Tatss, [2026.12.18 21:43]
+Obrigada!
+
+Novosel, [2026.12.18 21:43]
+obrigada . 1.02 😃😃
+
+amandaruana, [2026.12.18 21:43]
+Boa noite
+
+heliodoro, [2026.12.18 21:43]
+0.48
+
+Joel ferros, [2026.12.18 21:43]
+obrigado boa reunião
+
+Cabrita, [2026.12.18 21:43]
+0.44
+
+Andrea, [2026.12.18 21:43]
+Obrigada theodore
+
+serifo Keita, [2026.12.18 21:43]
+reunião de hoje foi muito bom demais valeu Teodoro
+
+Armando, [2026.12.18 21:43]
+0.19
+
+susana, [2026.12.18 21:43]
+[ Foto ]
+
+fabiana, [2026.12.18 21:43]
+0.47
+
+Rogéria mendes, [2026.12.18 21:43]
+boa noite a todos
+
+Schulthza Gomes, [2026.12.18 21:43]
+0.57
+
+Priscila, [2026.12.18 21:43]
+👏🏽👏🏽👏🏽
+
+Said Ali, [2026.12.18 21:43]
+Obrigada Theodore 🙋👏
+
+Joyce, [2026.12.18 21:43]
+0 57
+
+Elly, [2026.12.18 21:43]
+boaaa👌🙏🤝🤝
+
+Jesselainy Quaresma, [2026.12.18 21:43]
+[ Foto ]
+
+susana, [2026.12.18 21:43]
+tive o 0,68
+
+heliodoro, [2026.12.18 21:43]
+obrigado
+
+Alexandra Salvador, [2026.12.18 21:43]
+grata Theodore 0,29
+
+Sara, [2026.12.18 21:43]
+obg Theadoro 0.38
+
+nuñez, [2026.12.18 21:43]
+Obrigada
+
+Paulo, [2026.12.18 21:43]
+1.07
+
+abel, [2026.12.18 21:43]
+0.43
+
+iara isidro, [2026.12.18 21:43]
+obrigado .
+
+Jessica, [2026.12.18 21:43]
+obrigado Theodore
+
+Dulce, [2026.12.18 21:43]
+0.81
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a393a85f2520b3e55c3c0bba554471eb1e1757fbe9cbad35fe6d2208f433fd14.png)
+[Contexto 2](../../assets/originals/f3410c07012336ce5d2301a392a050c7a37dfab1784bceccf1cf6ef7ca469476.png)
+[Contexto 3](../../assets/originals/47bc967887446e66f73f22885f5a0747aba2b230c3d5de37b7e13ee665839d84.png)
+[Contexto 4](../../assets/originals/183875f52ff71057d32a4ad3ae1f814caaed28eb997068f957a4e609c2c02e20.png)
+[Contexto 5](../../assets/originals/2c301faf18305b2a15399670deba9d04e858257a771d513cc4284a340fa37dbd.png)
+[Contexto 6](../../assets/originals/ddd31dd6bace504be2c481fd388c7b4085c7cd4cdbe4bec27a2bb63af84fd55b.png)
+[Contexto 7](../../assets/originals/f2db722fc74d82e23f5e5213a828d83aa108170781535d09f56a6581f0f850b7.png)
+[Contexto 8](../../assets/originals/e2f816fcfe29920555dffff6cd8e329e529a7a281616578f8605d621098ffc4b.png)
+
