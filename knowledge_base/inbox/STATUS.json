@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T04:49:17.458846",
+  "at": "2026-12-19T04:49:40.318484",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-18",
@@ -152,7 +152,11 @@
       "native_text_complete": false,
       "native_message_copy_complete": false,
       "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
+      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY",
+      "draft_exported": true,
+      "native_published": true,
+      "archive": "knowledge_base/messages/c904a103215d76115e7cf682d3fceadf766f329ef7c0bee88a5710b1dbe48795/index.md",
+      "remote_commit": "a45285416667eb26570f5e95540affbb7ea2a030"
     },
     "TIMI--NO.08": {
       "complete": false,
@@ -179,7 +183,8 @@
     "1c7231c1ce6820b974e59c0a3cfd0c478cbe5f5de68e212284ee8a4febbca79b",
     "057cc848e7ccb563e375c98c55e8ef77b2d197e78711958972248c0f1621a6d0",
     "e2ebb83515426cf87bfcfce5860485460ae219aeb06f7d478c7d5db0227b153e",
-    "79bf3c3264cad2b7126640b28900cdcd8c1376437fb6d02c81225eebf9f0a0a0"
+    "79bf3c3264cad2b7126640b28900cdcd8c1376437fb6d02c81225eebf9f0a0a0",
+    "c904a103215d76115e7cf682d3fceadf766f329ef7c0bee88a5710b1dbe48795"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -188,7 +193,7 @@
     "native_copy_seconds": 138.874,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 1684.875,
+    "elapsed_seconds": 1707.734,
     "native_batch_elapsed_seconds": 731.586,
     "native_batch_views": 126,
     "native_batch_messages": 292
@@ -1995,12 +2000,6 @@
       "captured_at": "2026-12-19T04:43:13.566355"
     },
     {
-      "scan_key": "c904a103215d76115e7cf682d3fceadf766f329ef7c0bee88a5710b1dbe48795",
-      "channel": "TIMI-68",
-      "frames": 6,
-      "captured_at": "2026-12-19T04:44:01.762074"
-    },
-    {
       "scan_key": "509121e5546bff7c53042b48af671f561f2c04cf3697c27833697925c7d6fc8e",
       "channel": "TIMI--NO.08",
       "frames": 49,
@@ -2013,5 +2012,5 @@
       "captured_at": "2026-12-19T04:03:45.532297"
     }
   ],
-  "latest_native_commit": "31a81fdd1e1a38c9fd1a008233c338d1f60ebde7"
+  "latest_native_commit": "a45285416667eb26570f5e95540affbb7ea2a030"
 }
