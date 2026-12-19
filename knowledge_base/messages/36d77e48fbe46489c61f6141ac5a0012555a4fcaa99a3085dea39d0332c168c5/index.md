@@ -4975,3 +4975,108 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/6692a22e14d00fa4320434abe9bd1ae6e378380b20ba83cf7ad4f1fd19be1a61.png)
 [Contexto 9](../../assets/originals/ede0a3d5993023452b754c1d3837e3fb73636bd7af62e941936811722e0d7d28.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/f4d64347f572b9e18d0081aabeda355742931163f0c45a2b991610484d61efe1.png)
+
+```text
+Carlos, [2026.12.18 12:15]
+[ Foto ]
+
+Carlos, [2026.12.18 12:15]
+Os novos membros da equipa já compraram. 😊👍
+
+João silva, [2026.12.18 12:18]
+boa tarde
+
+Manuel, [2026.12.18 12:21]
+[ Foto ]
+
+Manuel, [2026.12.18 12:22]
+Convidei um amigo a comprar o dispositivo T5 e a juntar-se ao TIMI. Assim, não só recebo a recompensa da comissão de convite, como também uma recompensa extra de 50% sobre a comissão, e o meu amigo ainda recebe 7 dias de rendimentos do dispositivo T6.
+
+Manuel, [2026.12.18 12:24]
+[ Foto ]
+
+abel, [2026.12.18 12:24]
+Bom dia
+
+Manuel, [2026.12.18 12:25]
+Olá a todos, sou o Manuel. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+RBP, [2026.12.18 12:28]
+[ Foto ]
+
+RBP, [2026.12.18 12:28]
+O colete também é um bom investimento ‼️
+
+Ciso, [2026.12.18 12:38]
+boa tarde
+
+Lopes, [2026.12.18 12:46]
+boa tarde
+
+Carlos Brandão, [2026.12.18 12:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ede0a3d5993023452b754c1d3837e3fb73636bd7af62e941936811722e0d7d28.png)
+[Contexto 2](../../assets/originals/4674527d486f7e62b99e8fbe99a395aa7c8ef87457fe4a16c647e9b909ddd7dc.png)
+[Contexto 3](../../assets/originals/62529d1089adefcfab47bdf3d0427abf37ed76c8ec5ac6eea8ce64a3e5d3aa04.png)
+[Contexto 4](../../assets/originals/02e8e0be902590be35052110a0ca9661994bcbb12ea43d992b489106dbad7fb3.png)
+[Contexto 5](../../assets/originals/9a40bf82c7296e0e23a9405a694d9a99fa29068f1613ffec3a61226a5d6960dd.png)
+[Contexto 6](../../assets/originals/f2b4646c695368c2e129b5680847ee9c6e45e0b990c0a81300112d9db12e9661.png)
+[Contexto 7](../../assets/originals/19483875d462b42972bd9ea4f98db75c6ad8c604a17fe4dc3cc73456e1b2ddd4.png)
+[Contexto 8](../../assets/originals/f4d64347f572b9e18d0081aabeda355742931163f0c45a2b991610484d61efe1.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/f7834fdc71ee20821a950244fd1f0cb1bb7b9d93ba1381c739998949c477e4ca.png)
+
+```text
+Fernando, [2026.12.18 12:11]
+Bom dia , Família Timi. Um excelente final de semana.
+
+TIMI Mall — Administrador, [2026.12.18 12:13]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.18 12:13]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 30% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Carlos, [2026.12.18 12:15]
+[ Foto ]
+
+Carlos, [2026.12.18 12:15]
+[ Foto ]
+
+Carlos, [2026.12.18 12:15]
+Os novos membros da equipa já compraram. 😊👍
+
+João silva, [2026.12.18 12:18]
+boa tarde
+
+Manuel, [2026.12.18 12:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4d64347f572b9e18d0081aabeda355742931163f0c45a2b991610484d61efe1.png)
+[Contexto 2](../../assets/originals/f5025ccc0a83b9cceb8cee0f2885f82d6b6ade91ff446da3a25390dc106a7330.png)
+[Contexto 3](../../assets/originals/11eae0e61d3788419d2f2a998d8f2c118fc26ec14fb6e13182f605d258253a91.png)
+[Contexto 4](../../assets/originals/c5d3e4a032d950ebe2cb76dae788c9977dfd3ae7ebd0ed8deef86ade60cf64b1.png)
+[Contexto 5](../../assets/originals/5f8311328a9ae254d057fd156c1a5e8b352db874f96b43d551ba6d9d37763bbb.png)
+[Contexto 6](../../assets/originals/bc7cfa9baf45419e73d331fd4ce45779ac56da2bbc6230d1054f671a9232c309.png)
+[Contexto 7](../../assets/originals/4db07ec25776891c5f4243fcab6e3987f8ec61f43c104143360b7a9448d88e5b.png)
+[Contexto 8](../../assets/originals/f7834fdc71ee20821a950244fd1f0cb1bb7b9d93ba1381c739998949c477e4ca.png)
+
