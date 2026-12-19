@@ -6316,3 +6316,156 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/343e59adf67e1a3638aa9eff5ec4863d860b76b4b68a518842e4fde84c219f4d.png)
 [Contexto 8](../../assets/originals/d753a64cf410c09e214d33e866819acc565095112de523ef9c41170f0adeb8c7.png)
 
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/dd21e7d59d2ccad12f352a948f8f00aa380dbcad4ad776f1281995b4a7720b8a.png)
+
+```text
+Hugo Costa, [2026.12.18 16:18]
+[ Foto ]
+
+Hugo Costa, [2026.12.18 16:18]
+obrigado
+
+carla, [2026.12.18 16:18]
+obg
+
+carla, [2026.12.18 16:18]
+pra que as pessoas respondem ok?
+
+Eduardo, [2026.12.18 16:19]
+0,75
+
+carla, [2026.12.18 16:19]
+asim atrapalha as outras que querem pegar o código
+
+Belmira, [2026.12.18 16:19]
+[ Foto ]
+
+Sandra Pereira, [2026.12.18 16:19]
+[ Foto ]
+
+Eduardo, [2026.12.18 16:19]
+verdade
+
+Belmira, [2026.12.18 16:19]
+Convidei um amigo a comprar o dispositivo T5 e a juntar-se ao TIMI. Assim, não só recebo a recompensa da comissão de convite, como também a recompensa extra de 50% sobre a comissão, e o meu amigo ainda recebe 7 dias de rendimentos do dispositivo T6.
+
+Algarvio29, [2026.12.18 16:19]
+Ora boas
+
+FSousa, [2026.12.18 16:20]
+obrigada
+
+carla, [2026.12.18 16:20]
+as pessoas esquecem do coletivo
+
+Belmira, [2026.12.18 16:21]
+[ Foto ]
+
+Bruna, [2026.12.18 16:21]
+boa tarde
+
+ekira, [2026.12.18 16:21]
+Obrigada
+
+Belmira, [2026.12.18 16:21]
+Olá a todos, sou a Belmira. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d753a64cf410c09e214d33e866819acc565095112de523ef9c41170f0adeb8c7.png)
+[Contexto 2](../../assets/originals/9d6912fad89f6aa14b86575e796b68cabcaae03736890a1488e94df253fa1395.png)
+[Contexto 3](../../assets/originals/7fcfe651b813007a5b203ccf7b4eeadede74974fd5526402d4aa859192dcc947.png)
+[Contexto 4](../../assets/originals/4ccdaf14393732f4fcd732fca765a82a0492de4e184304f659af1c3bd06b6ad9.png)
+[Contexto 5](../../assets/originals/e05ef6523c3eed8a5264173a35abe1764812575f7188c91c03086f3d5a786dd0.png)
+[Contexto 6](../../assets/originals/898dfeac305e42bf7e6bbd004e0c2542a8672f65c6ae2e43a36a390c4e536673.png)
+[Contexto 7](../../assets/originals/e00ceaad23a007af09b2a7f6c48946b46b05cefa4c54f5a04d2879da9d69b304.png)
+[Contexto 8](../../assets/originals/dd21e7d59d2ccad12f352a948f8f00aa380dbcad4ad776f1281995b4a7720b8a.png)
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/b88d63cc5b199d9df22f11a49fe0d37e6e1a1b1e3785edef2db8d6d8c65329ec.png)
+
+```text
+Leandro, [2026.12.18 16:17]
+[ Foto ]
+
+Fernando Caetano, [2026.12.18 16:17]
+Sim
+
+Leandro, [2026.12.18 16:17]
+Obrigado
+
+Patricia A, [2026.12.18 16:17]
+325935
+
+Cris, [2026.12.18 16:17]
+Número da sorte de hoje:  325935
+
+Número da sorte especial de hoje: xx.67=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+ingred, [2026.12.18 16:17]
+[ Foto ]
+
+Armanda, [2026.12.18 16:17]
+sim
+
+Ana Mafalda, [2026.12.18 16:17]
+325935
+
+Galyna, [2026.12.18 16:17]
+1.55 obrigada
+
+Borralho, [2026.12.18 16:18]
+1.23
+Obrigada
+
+amandaruana, [2026.12.18 16:18]
+0.71
+
+amandaruana, [2026.12.18 16:18]
+Obrigada
+
+Silva, [2026.12.18 16:18]
+0.64 obrigado
+
+Hugo Costa, [2026.12.18 16:18]
+[ Foto ]
+
+Hugo Costa, [2026.12.18 16:18]
+obrigado
+
+carla, [2026.12.18 16:18]
+obg
+
+carla, [2026.12.18 16:18]
+pra que as pessoas respondem ok?
+
+Eduardo, [2026.12.18 16:19]
+0,75
+
+carla, [2026.12.18 16:19]
+asim atrapalha as outras que querem pegar o código
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dd21e7d59d2ccad12f352a948f8f00aa380dbcad4ad776f1281995b4a7720b8a.png)
+[Contexto 2](../../assets/originals/005b7a6ebad500398e6d7114325559805231cd378dc084ba066dd692b73554d0.png)
+[Contexto 3](../../assets/originals/3ab190223b0b0c99e5f2e60bb2b817dedc52d2ef7273cc16944fb64f7cb5402d.png)
+[Contexto 4](../../assets/originals/ad7f96aeac8fef4aa9247e1971d78fc79602138907953e835ff4fbb6f81021a3.png)
+[Contexto 5](../../assets/originals/c6385640d0fb5528f2dc67bac4e04c8e2b3b39218e3063227908740d969eac6b.png)
+[Contexto 6](../../assets/originals/76d4e29931aba589bd78386dcbaa7b2329f706a1d4df3ae84e4275975ff18bdc.png)
+[Contexto 7](../../assets/originals/6fc8e5b848a68314d30840c439a3c12705cf023c021502a71b013e049a18eb64.png)
+[Contexto 8](../../assets/originals/b88d63cc5b199d9df22f11a49fe0d37e6e1a1b1e3785edef2db8d6d8c65329ec.png)
+
