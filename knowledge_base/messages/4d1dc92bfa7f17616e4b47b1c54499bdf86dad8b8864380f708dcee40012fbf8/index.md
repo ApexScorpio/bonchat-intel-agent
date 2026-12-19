@@ -11091,3 +11091,260 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/58f2d19f8de1c4ed99aac1cb46b7c8236f1600ff678f20bcdb2e5305dbd821e3.png)
 [Contexto 8](../../assets/originals/bf8bb12641dafcc002c52007fe1decf8cad798e8d928071555ed60566d1febec.png)
 
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/10837a3463124b1454f8307faa9f77e9d50d4d75e83342cffdd589680b775527.png)
+
+```text
+figueira, [2026.12.18 13:11]
+nao levantei
+
+Dayanne H Silva, [2026.12.18 13:11]
+Eu
+
+Rita, [2026.12.18 13:11]
+eu
+
+j.lopes, [2026.12.18 13:11]
+eu
+
+marcela, [2026.12.18 13:11]
+eu
+
+Elizabete, [2026.12.18 13:11]
+Eu
+
+Ana B. Coelho, [2026.12.18 13:11]
+Eu
+
+Gabriele, [2026.12.18 13:11]
+muitoss
+
+Sofia Pinto, [2026.12.18 13:11]
+Eu
+
+Mily, [2026.12.18 13:11]
+Eu não
+
+Greice, [2026.12.18 13:11]
+eu
+
+quaresma, [2026.12.18 13:11]
+sim
+
+Tyele, [2026.12.18 13:11]
+Eu
+
+jociano lopes, [2026.12.18 13:11]
+eu
+
+Jamily Nascimento, [2026.12.18 13:11]
+Obrigada Timi 🙌
+
+Preciosa Correia, [2026.12.18 13:11]
+eu
+
+joão miguel, [2026.12.18 13:11]
+eu
+
+quaresma, [2026.12.18 13:11]
+eu
+
+Sergio Santos, [2026.12.18 13:11]
+eu
+
+Araújo, [2026.12.18 13:11]
+eu
+
+Bete, [2026.12.18 13:11]
+bom dia!
+
+Olga, [2026.12.18 13:11]
+sim
+
+ingred, [2026.12.18 13:11]
+Eu
+
+Iolanda V., [2026.12.18 13:11]
+sim
+
+mello, [2026.12.18 13:11]
+sim
+
+Tatyna, [2026.12.18 13:11]
+eu
+
+Ester Nunes, [2026.12.18 13:11]
+N fiz levantamento
+
+lew, [2026.12.18 13:11]
+eu
+
+Hermes, [2026.12.18 13:11]
+Ainda
+
+Pedro Soares, [2026.12.18 13:11]
+Eu
+
+silva, [2026.12.18 13:11]
+eu
+
+Cláudio da silva, [2026.12.18 13:11]
+[ Foto ]
+
+Maria, [2026.12.18 13:11]
+eu
+
+Dias, [2026.12.18 13:11]
+nao levantei
+
+OLIM, [2026.12.18 13:11]
+👍
+
+jarizete, [2026.12.18 13:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4d13f851c8384c02f1f58ef961c841e297a91c3bf04eeb473fc716dd790c337.png)
+[Contexto 2](../../assets/originals/4d24730aa0483262472df3aa99110c53ab600f01d0703af620f94c11ef23ac7f.png)
+[Contexto 3](../../assets/originals/13dbd371dce18e6a49f26fd0392ce63dfacbc934fb431d2e8aaa811abf01a908.png)
+[Contexto 4](../../assets/originals/537890aa4b9602175c4ca383baedccefef3a688054bda94e3b7947efbe8f6b94.png)
+[Contexto 5](../../assets/originals/9e1b96f6c30e63159706428a9fd680d3926cce52a527550a7ed51760e1a0fd35.png)
+[Contexto 6](../../assets/originals/d861ff2b0f2e897f9dd27a56065657a06c7fc41ee98b723f8534c8202ad3cdb9.png)
+[Contexto 7](../../assets/originals/06945a7f94a4745339ce69091427622ace725e544caad0e4af8ae085135a84d1.png)
+[Contexto 8](../../assets/originals/10837a3463124b1454f8307faa9f77e9d50d4d75e83342cffdd589680b775527.png)
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/9dd195e9280c55b6b3da6364518f14fbc0bf45a3fb15cc2934109e8d9831be7a.png)
+
+```text
+Manzoni, [2026.12.18 13:11]
+Eu
+
+Isabel, [2026.12.18 13:11]
+👍
+
+Olinda, [2026.12.18 13:11]
+eu
+
+Neca, [2026.12.18 13:11]
+eu
+
+Tavares, [2026.12.18 13:11]
+eu recebi
+
+Victória Alves ✨, [2026.12.18 13:11]
+euu
+
+Tiago Vila Nova, [2026.12.18 13:11]
+sim
+
+ritha, [2026.12.18 13:11]
+eu
+
+bruna, [2026.12.18 13:11]
+Eu
+
+Bruno Cardoso, [2026.12.18 13:11]
+eu
+
+Ulquiorra, [2026.12.18 13:11]
+🙋🏻‍♂️
+
+Nuno Ferreira TIMI, [2026.12.18 13:11]
+[ Foto ]
+
+jarizete, [2026.12.18 13:11]
+Eu
+
+aninha, [2026.12.18 13:11]
+Euu
+
+Marilda, [2026.12.18 13:11]
+eu
+
+marcela, [2026.12.18 13:11]
+ru
+
+Vaneide, [2026.12.18 13:11]
+eu
+
+jhenifer, [2026.12.18 13:11]
+Sim
+
+buba, [2026.12.18 13:11]
+eu
+
+Joyce, [2026.12.18 13:11]
+Eu
+
+Iolanda Gomes, [2026.12.18 13:11]
+eu
+
+Gouveia, [2026.12.18 13:11]
+eu
+
+Jesus, [2026.12.18 13:11]
+eu
+
+Santos, [2026.12.18 13:11]
+Eu
+
+Sara 🇧🇷, [2026.12.18 13:11]
+eu
+
+Eunice, [2026.12.18 13:11]
+eu
+
+Patricia A, [2026.12.18 13:11]
+recebo hoje
+
+OC, [2026.12.18 13:11]
+Eu
+
+Bernardo, [2026.12.18 13:11]
+eu
+
+figueira, [2026.12.18 13:11]
+nao levantei
+
+Dayanne H Silva, [2026.12.18 13:11]
+Eu
+
+Rita, [2026.12.18 13:11]
+eu
+
+j.lopes, [2026.12.18 13:11]
+eu
+
+marcela, [2026.12.18 13:11]
+eu
+
+Elizabete, [2026.12.18 13:11]
+Eu
+
+Ana B. Coelho, [2026.12.18 13:11]
+Eu
+
+Gabriele, [2026.12.18 13:11]
+muitoss
+
+Sofia Pinto, [2026.12.18 13:11]
+Eu
+
+Mily, [2026.12.18 13:11]
+Eu não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/941dbbb489d691c8f3d3b23cb3f05877e4bbb9e14fd13a869ce94c44110512dc.png)
+[Contexto 2](../../assets/originals/76c7ef241fb754eda00f5f4479536976284d19642044f0a8b7d262d626563d00.png)
+[Contexto 3](../../assets/originals/cb8a8be75788c4549da525ec453ebcb8e5ab434750f38bbdebc8ae0ef9a786b0.png)
+[Contexto 4](../../assets/originals/4f59650436779d043a7d762bf4082286dd4693c82c5004f2008a2cab96b16882.png)
+[Contexto 5](../../assets/originals/d09c3a00f213266b5cda6fcfe31e18f40c50ed8803aa691e88ba3f4baa0c2ba7.png)
+[Contexto 6](../../assets/originals/8e7ead4797cf8e18a52516ba93fd2765e97a9428cf7e3e88590e92119928bb80.png)
+[Contexto 7](../../assets/originals/1e064d26f8386487d966e0ee44ada644a62c13f6d147c555d14a559ac802c56f.png)
+[Contexto 8](../../assets/originals/9dd195e9280c55b6b3da6364518f14fbc0bf45a3fb15cc2934109e8d9831be7a.png)
+
