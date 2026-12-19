@@ -745,3 +745,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0d3cb4c1ba49d0f8b87b537a060e3551f6905d2fe536c18ff38e430567f53d04.png)
 [Contexto 8](../../assets/originals/b50e0e292c503a22d202331aff00c3f99f4cf67379b43f4dd25147476e27bd96.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/1b9b303470f73fdb410e974ea2d9f69ef4ceef06f5433e2fa61e3789c86b7d42.png)
+
+```text
+Nicoly, [2026.12.18 21:48]
+o que é isso
+
+Gaspar, [2026.12.18 21:48]
+[ Foto ]
+
+Debora Silva, [2026.12.18 21:49]
+Alexey melhor gestor 🔝.
+
+Natalia, [2026.12.18 21:49]
+[ Foto ]
+
+Epinto, [2026.12.18 21:49]
+😎
+
+Gaspar, [2026.12.18 21:49]
+Olá a todos, sou o Gaspar. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Natalia, [2026.12.18 21:49]
+Teodore melhor 👍
+
+Ana cristina, [2026.12.18 21:49]
+alexey apoio total
+
+Maria Santos, [2026.12.18 21:49]
+Olá a todos! Sou a Maria.
+
+Hoje, consegui ajudar o meu colega de equipa Perseverança a alcançar a promoção a SS Elite!
+
+💰 Também recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite! 💰
+
+Jalo, [2026.12.18 21:50]
+Ola boa noite
+
+Gaspar, [2026.12.18 21:51]
+Olá a todos, sou o Gaspar. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Anjos, [2026.12.18 21:53]
+Presente
+
+alcilene, [2026.12.18 21:53]
+ola
+
+marilene, [2026.12.18 21:53]
+Alexey envia um vídeo para eu postar nas redes sociais
+
+Grace, [2026.12.18 21:54]
+Olá
+
+Isabel Duarte, [2026.12.18 21:54]
+ola
+
+Denise, [2026.12.18 21:54]
+boa noite a todos
+
+marilene, [2026.12.18 21:54]
+Alexey, gestor do ano o prêmio é seu!
+
+susana, [2026.12.18 21:55]
+[ Foto ]
+
+susana, [2026.12.18 21:55]
+eu tive o 0,68
+
+PROSPERA, [2026.12.18 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b50e0e292c503a22d202331aff00c3f99f4cf67379b43f4dd25147476e27bd96.png)
+[Contexto 2](../../assets/originals/6c98eccb915b7dd611010214f4ee0ce88914de1b0b6a493aeeb3a064b7f4cf83.png)
+[Contexto 3](../../assets/originals/200115ed223f70e695a5c4d89cb7fbaa4d2ed551cc9c35f559db59c215dbbb90.png)
+[Contexto 4](../../assets/originals/c7f6fb482681b4f5e91e636a095731ce7f9c1749333e62d6f29d8086d852ec76.png)
+[Contexto 5](../../assets/originals/7703effc27c3c11cca12cbbf0ed10c31062c85a6a28cb2e13b3dc1a99ad3ec78.png)
+[Contexto 6](../../assets/originals/6791513c7fd8a76389c5d720f081b20fa2b8ff2b79cc3909cfa9ae5c5f507c12.png)
+[Contexto 7](../../assets/originals/a0fecad31be659838d9baebeaffed875f626bc36ccf390a8f71ac0bac4f2fc62.png)
+[Contexto 8](../../assets/originals/cd9b821694f90854d5b725eb6be9807232ad524d3833c258c24090513bf9133e.png)
+[Contexto 9](../../assets/originals/1b9b303470f73fdb410e974ea2d9f69ef4ceef06f5433e2fa61e3789c86b7d42.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/d82bc2305e4414d2ff97ee9262e637b28aaac9ac5947188ea77d5da1ea7e52f7.png)
+
+```text
+Renata Garcia, [2026.12.18 21:46]
+[ Foto ]
+
+Conceição, [2026.12.18 21:46]
+E o chat está desligado
+
+Ivoneide, [2026.12.18 21:46]
+tá fechado o grupo
+
+Gaspar, [2026.12.18 21:46]
+[ Foto ]
+
+Alda, [2026.12.18 21:46]
+[ Foto ]
+
+Ivoneide, [2026.12.18 21:46]
+ele tá quase liberando lá
+
+summer, [2026.12.18 21:46]
+968785
+
+Fernando Sá, [2026.12.18 21:47]
+👍
+
+Muniz, [2026.12.18 21:48]
+boaa
+
+Nicoly, [2026.12.18 21:48]
+o que é isso
+
+Gaspar, [2026.12.18 21:48]
+[ Foto ]
+
+Debora Silva, [2026.12.18 21:49]
+Alexey melhor gestor 🔝.
+
+Natalia, [2026.12.18 21:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b9b303470f73fdb410e974ea2d9f69ef4ceef06f5433e2fa61e3789c86b7d42.png)
+[Contexto 2](../../assets/originals/4360786dc419f1023a84fce10ddc5d7b917a2ebb33316bf643c36bd04604912f.png)
+[Contexto 3](../../assets/originals/4925d6227580f493f2c3c2cbc7f2ac773674111518f93f5a2203d35862c2366a.png)
+[Contexto 4](../../assets/originals/0fe61f9f3c4338576e7ec396e2c3b2e634d708bd3d2f0899c57a68b573fe507b.png)
+[Contexto 5](../../assets/originals/579f8855822e519c15d289d167f3d5fa09362d56ce24c2f56d89eaf4e53d5c48.png)
+[Contexto 6](../../assets/originals/5364670ad9cb4b3a761c985eef62e4f0541f8df6c6a91d6eb05d5ffca454204a.png)
+[Contexto 7](../../assets/originals/8919eda92053c256740dd9a67456e058476ffa08719d46083ca8b24f7cd6076b.png)
+[Contexto 8](../../assets/originals/d82bc2305e4414d2ff97ee9262e637b28aaac9ac5947188ea77d5da1ea7e52f7.png)
+
