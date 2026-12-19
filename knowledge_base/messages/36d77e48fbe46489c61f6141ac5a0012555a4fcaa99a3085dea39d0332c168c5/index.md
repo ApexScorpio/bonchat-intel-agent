@@ -4618,3 +4618,144 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f1c32f065bd0e663bfe38b4f5e9e9724510551ad3c3fba7b7d155e9a5dee7699.png)
 [Contexto 8](../../assets/originals/c24e657e76d4c34a4f5b41ca9afb19b7272518bc564f5497422690dd612e12a9.png)
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/741bcb0916a7813093b931cb432dd3f3b29328869a85727240238c54bf5faa73.png)
+
+```text
+Sílvia Diogo, [2026.12.18 13:52]
+Boa notícia! O bónus por tempo limitado já está aberto! 
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima. Por exemplo, se comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente e informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Sílvia Diogo, [2026.12.18 13:52]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+Sílvia Diogo, [2026.12.18 13:52]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.18 13:52]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+
+João, [2026.12.18 14:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c24e657e76d4c34a4f5b41ca9afb19b7272518bc564f5497422690dd612e12a9.png)
+[Contexto 2](../../assets/originals/6116119c5e9f234ba550ea44df91f7b7b77a26c77d96b908365c08b3c197525d.png)
+[Contexto 3](../../assets/originals/da5bacfc5f803d36ed28ae4db07d4faa2d2a107436d60df8a3bed1c58a4fe370.png)
+[Contexto 4](../../assets/originals/dca0f29899dffecbefee063ad1372a97aceade7a4f747c586db8b2a0cb7edb79.png)
+[Contexto 5](../../assets/originals/67a659de61f9cd22a1a95ada3ba411d9b2c975821fda2b642b20ae2aaeed72be.png)
+[Contexto 6](../../assets/originals/1e695d5a9b6f41c898768097501533ca443a843bf103af1de2f104fabdc35ac4.png)
+[Contexto 7](../../assets/originals/e4ae564e36e8c5972faf1b74b427c85a62b568ffb2e86529ff084a33b7bd44ed.png)
+[Contexto 8](../../assets/originals/741bcb0916a7813093b931cb432dd3f3b29328869a85727240238c54bf5faa73.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/2d0c6ca06b74cfa50c9277b12aa49edd1fdd52c29617b984a57feb5ab06f3df1.png)
+
+```text
+Luís, [2026.12.18 13:48]
+O meu amigo, por minha influência, comprou o dispositivo T4 e juntou-se ao TIMI. Eu recebo a recompensa da comissão de convite e a recompensa extra de 50% sobre a comissão, e o meu amigo também recebe 5 dias de rendimentos do dispositivo T5.
+
+Miguel, [2026.12.18 13:49]
+[ Foto ]
+
+Miguel, [2026.12.18 13:49]
+Sou o Miguel e hoje consegui recrutar com sucesso 1 novo membro para a equipa,
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Luís, [2026.12.18 13:49]
+[ Foto ]
+
+Luís, [2026.12.18 13:50]
+Olá a todos, sou o Luís. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sílvia Diogo, [2026.12.18 13:52]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.18 13:52]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.18 13:52]
+Boa notícia! O bónus por tempo limitado já está aberto! 
+
+Primeiro: a comissão de recrutamento aumenta 50%.
+
+Segundo: depois de o novo parceiro aderir, pode experimentar o equipamento de um nível acima. Por exemplo, se comprar T4, pode experimentar o equipamento T5 durante 5 dias, e em 5 dias pode receber 63 × 5 = 315 USDT.
+
+Partilhem a informação da campanha atempadamente e informem os membros da equipa e os amigos interessados sobre os detalhes da campanha e as regras de participação.
+
+❤️ O bónus está aberto por tempo limitado, vamos todos partilhar esta oportunidade e receber 2027. Período da campanha: de 14 a 20 de dezembro.
+
+Sílvia Diogo, [2026.12.18 13:52]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+Sílvia Diogo, [2026.12.18 13:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/741bcb0916a7813093b931cb432dd3f3b29328869a85727240238c54bf5faa73.png)
+[Contexto 2](../../assets/originals/199e5f2db8e91f06ef1d45e36558591886cd3abeb731e3730ac89dad19ed416b.png)
+[Contexto 3](../../assets/originals/d578b9369f804ea9aa9f3b50cfdaba54a9b370a70b00582a25112438b086cad0.png)
+[Contexto 4](../../assets/originals/19d470a312f78189d35880c74a519ff32c484f0be266ac3d07234d345ee4ed67.png)
+[Contexto 5](../../assets/originals/56e04fecd2ae56914f040230c676e8a82486128e1eac57f0de9bd6cb97c4f897.png)
+[Contexto 6](../../assets/originals/69b1d9063d9f471dfcfd88c056ddd18b2057fb7993987e380ffb3669ca4367ce.png)
+[Contexto 7](../../assets/originals/e0f43b26370717d3f7bc569a8c413c3fc3487a2a2608122c33dd63e2aed2a90e.png)
+[Contexto 8](../../assets/originals/2d0c6ca06b74cfa50c9277b12aa49edd1fdd52c29617b984a57feb5ab06f3df1.png)
+
