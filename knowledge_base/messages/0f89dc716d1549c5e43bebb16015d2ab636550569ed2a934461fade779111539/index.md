@@ -5583,3 +5583,183 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ebc3a4cbcb841d2f9f298e2fe5aebc47192cacdefbb97c0697e4ec490636ae05.png)
 [Contexto 8](../../assets/originals/1e4bae0618037259098a96e3a5eb6240864630c1cba1b294f2b60e9450001ab3.png)
 
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/904bb5ee25f61487c424c40cf36814fab4a3b9b6b1ee7b9bc1c826c7fe619cb9.png)
+
+```text
+Denis Cabral, [2026.12.17 21:17]
+[ Foto ]
+
+Sara Santos, [2026.12.17 21:17]
+dinheiro
+
+cabeça, [2026.12.17 21:17]
+tá tudo rico kkkk
+
+abel, [2026.12.17 21:17]
+Forte
+
+susana, [2026.12.17 21:17]
+😁😅
+
+Gustavo Gomes, [2026.12.17 21:17]
+então sou feio pra kct kkkkk
+
+seven, [2026.12.17 21:17]
+é a tua opinião
+
+Jacyra Sebastião, [2026.12.17 21:17]
+🤣🤣🤣
+Mudaria muito melhor de cor nas nossas mãos
+
+Alexandra Salvador, [2026.12.17 21:17]
+😂😂😂😂😂😂😂😂
+
+MORETTO, [2026.12.17 21:17]
+😱😱😱😱
+
+Liliana, [2026.12.17 21:17]
+🤣🤣🤣
+
+costa, [2026.12.17 21:17]
+Compraria mais 4.   T6
+
+Theodore, [2026.12.17 21:17]
+Tira-o e distribui por todos.
+
+abel, [2026.12.17 21:17]
+IA não vale kkkkk
+
+Pedro, [2026.12.17 21:17]
+😂😂😂😂
+
+rosa, [2026.12.17 21:17]
+mas ta tudo rico
+
+Aliona, [2026.12.17 21:17]
+Ontem O Jonathan disse que que vai aver prêmios pára melhor agente melhor gestor é melhor equipa
+
+Andreia Lima, [2026.12.17 21:18]
+😂
+
+Albertino Costa, [2026.12.17 21:18]
+kikkkkkk
+
+Sara Santos, [2026.12.17 21:18]
+nuito ,muito dinheiro
+
+Rosamila, [2026.12.17 21:18]
+😂
+
+Machado, [2026.12.17 21:18]
+😜
+
+Boy on Fleek, [2026.12.17 21:18]
+Isso é que era doce 😁😁👌🏾
+
+Natalya 🌺, [2026.12.17 21:18]
+[ Foto ]
+
+Alexandra Salvador, [2026.12.17 21:18]
+maravilhoso natal que tinha 😁😁😁😁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e4bae0618037259098a96e3a5eb6240864630c1cba1b294f2b60e9450001ab3.png)
+[Contexto 2](../../assets/originals/b7d31b46b0e97d1641b043fb43bbc797c749682bd8d350ed84648221c6e6a0d0.png)
+[Contexto 3](../../assets/originals/61bacab20f2f9e9d065d05489afab75bff8a2ea7745be96c421b846900f933bb.png)
+[Contexto 4](../../assets/originals/5ea9978ec7ee77a27c964741e8f7d3a503100c240b6a5e6a5f05abb91c1c4cf8.png)
+[Contexto 5](../../assets/originals/ce52484187706a007873ba09a66e176607f4a65c61f55241a49a671e08015e28.png)
+[Contexto 6](../../assets/originals/83e156dade4050f4ebdc9a95f7febca7a4b8c05aab0f3aa400ac2a9e303b52bc.png)
+[Contexto 7](../../assets/originals/5e81521683f48369cc52f045a5995985019cb63697309e804f60f9cb1b56df0b.png)
+[Contexto 8](../../assets/originals/904bb5ee25f61487c424c40cf36814fab4a3b9b6b1ee7b9bc1c826c7fe619cb9.png)
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/c6eaa1d1033feccff17e68fbc618b97ead3e08d7f98dbfd05432ca448e9b23b0.png)
+
+```text
+Rodrigo Carvalho, [2026.12.17 21:16]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.17 21:16]
+[ Foto ]
+
+Dias, [2026.12.17 21:16]
+😂
+
+Frank, [2026.12.17 21:16]
+meu Deus!!!
+
+onesimo maia, [2026.12.17 21:16]
+hoje já arranjei um novo cliente para ser membro da timi amigos
+
+Salomé, [2026.12.17 21:16]
+💰💰💰💰
+
+seven, [2026.12.17 21:16]
+é feio mostrar o dinheiro
+
+Suely Domingues, [2026.12.17 21:16]
+Boa noite
+
+Anna Sofia, [2026.12.17 21:16]
+meu deus o que?
+
+abel, [2026.12.17 21:16]
+Kkkk
+
+Anna Sofia, [2026.12.17 21:16]
+ksksksksksks
+
+Manuel Duarte, [2026.12.17 21:16]
+🤑🤑🤑🤑🤑
+
+maria quintinhas, [2026.12.17 21:16]
+dinheiro
+
+Theodore, [2026.12.17 21:16]
+Quando esta imagem é aberta, até muda de cor.
+
+Alexandra Salvador, [2026.12.17 21:17]
+não há duvidas que é,  gosto muito do Theodore
+
+Gilberto, [2026.12.17 21:17]
+Feio é não ter dinheiro
+
+Tiago, [2026.12.17 21:17]
+Hj o grupo tá muito animado
+
+Tania Martins, [2026.12.17 21:17]
+🤣
+
+Denis Cabral, [2026.12.17 21:17]
+[ Foto ]
+
+Sara Santos, [2026.12.17 21:17]
+dinheiro
+
+cabeça, [2026.12.17 21:17]
+tá tudo rico kkkk
+
+abel, [2026.12.17 21:17]
+Forte
+
+susana, [2026.12.17 21:17]
+😁😅
+
+Gustavo Gomes, [2026.12.17 21:17]
+então sou feio pra kct kkkkk
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/461f5175b89dabf4841f9cd6cc0497b7fc4c44878849e64d0c884d48e6d00029.png)
+[Contexto 2](../../assets/originals/12fda7095a64b94398b524b20099812532f5c1aac1c4629547a8cc77cb12e09b.png)
+[Contexto 3](../../assets/originals/3792017b7be0e7c8541eaf20397fe7591c34b97869a56882d3f7f8e5adbc1e7c.png)
+[Contexto 4](../../assets/originals/749bfcce51a22b8235f6d7116ea51f0013b4fb591805455a22f14a0a25e5b736.png)
+[Contexto 5](../../assets/originals/289bf0752212a58231f0b6960b4c589a25f01e9a573ee22edd878cb333c33dc9.png)
+[Contexto 6](../../assets/originals/3d08407227d183842a9e5a015bcaf56effcc7914e5f7ce7ffcc5ab146ffe715e.png)
+[Contexto 7](../../assets/originals/1095887111818f40a156eed766ac59bc4f715f5c45369929de55778faea3efe0.png)
+[Contexto 8](../../assets/originals/c6eaa1d1033feccff17e68fbc618b97ead3e08d7f98dbfd05432ca448e9b23b0.png)
+
