@@ -5328,3 +5328,171 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/93d2b3314a0ca10ceb84bb5d50289f1c9f153015ca156873346fe2fcfa7c3509.png)
 [Contexto 8](../../assets/originals/5f64740136f8a12b74ea707d3f40d7ef02a98e2a466514663253fa84abadec91.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/b2eb00e8c49aa1015387000ab831bf9ca99f31af4c001ac321645b56cb11d1d0.png)
+
+```text
+Márcia Pereira, [2026.12.18 11:34]
+[ Vídeo ]
+
+Márcia Pereira, [2026.12.18 11:34]
+As 3 direções básicas que o diretor-geral Jonathan mencionou na reunião para atingir um rendimento mensal de 2500 euros:
+
+Márcia Pereira, [2026.12.18 11:34]
+[ Vídeo ]
+
+Márcia Pereira, [2026.12.18 11:34]
+Os benefícios e rendimentos da TIMI estão sempre lá. As oportunidades estão sempre abertas a quem tem capacidade de ação. Basta estares disposto a dar o primeiro passo, a participar ativamente e a agarrar as oportunidades, e tens hipótese de colher os teus próprios resultados
+
+Márcia Pereira, [2026.12.18 11:34]
+[ Foto ]
+
+Márcia Pereira, [2026.12.18 11:34]
+🚀🚀🚀 Atenção, parceiros: faltam 40 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI, [2026.12.18 11:36]
+[ Vídeo ]
+
+TIMI, [2026.12.18 11:36]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+kerollen Ramos, [2026.12.18 11:37]
+Bom dia
+
+TIMI Mall — Administrador, [2026.12.18 11:39]
+🚀🚀🚀 Atenção, parceiros: faltam 20 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Carlos, [2026.12.18 11:43]
+[ Foto ]
+
+Carlos, [2026.12.18 11:43]
+Hoje já carreguei as contas dos 4 novos membros da equipa. Assim que der 12h00, começamos logo a comprar.
+
+nicollas, [2026.12.18 11:43]
+Bom dia timi, como vcs estão?
+
+Walcenyr Trindade, [2026.12.18 11:43]
+Bons dias
+
+Walcenyr Trindade, [2026.12.18 11:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f64740136f8a12b74ea707d3f40d7ef02a98e2a466514663253fa84abadec91.png)
+[Contexto 2](../../assets/originals/88054d28847b0ecfb0f7c5659cd58437399e82a2e67d3ddc67cfa03b18ac36ab.png)
+[Contexto 3](../../assets/originals/bf9d1836e82da3f9290a18ed17cfb1e47ae11c8528cf4a912e032c0badbbbade.png)
+[Contexto 4](../../assets/originals/43afad8aaf6d0c01f9a86e004eec4eb1ac545668094ad7b2f28fd043c2dca5c9.png)
+[Contexto 5](../../assets/originals/b4a3907342e3dd50073edd92dfe3436a11d02a93f43afea78e4bcee5d4959da1.png)
+[Contexto 6](../../assets/originals/398a9d4f72fef9a787caad7c603b425c5a8a691d4d9989662283eafb188ff07d.png)
+[Contexto 7](../../assets/originals/8bc5639a79790fce6c39f1e40c212e9fca41a059d13236e6d32f8f44dccb4183.png)
+[Contexto 8](../../assets/originals/b2eb00e8c49aa1015387000ab831bf9ca99f31af4c001ac321645b56cb11d1d0.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/a524982af20fc1db92bffe0c94666e57a2b58a2ecc8f4ac99826d1c440c6da58.png)
+
+```text
+TIMI, [2026.12.18 11:33]
+🎉🎉🎉O parceiro Ricardo, do estado de Pernambuco, organizou com sucesso um jantar com mais de 70 participantes.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e progridam em conjunto! 👏
+
+Thiago Madeira, [2026.12.18 11:33]
+Bom dia
+
+Márcia Pereira, [2026.12.18 11:34]
+Bom dia a todos os parceiros da TIMI
+
+Márcia Pereira, [2026.12.18 11:34]
+Acredito que todos já viram no grupo muitos parceiros a partilhar as suas recompensas, as suas histórias de crescimento e a sua experiência de trabalho
+
+Márcia Pereira, [2026.12.18 11:34]
+[ Vídeo ]
+
+Márcia Pereira, [2026.12.18 11:34]
+Primeiro, parabéns aos parceiros que já atingiram o objetivo com sucesso e receberam a recompensa! Cada resultado não é por acaso: por trás está o esforço, a persistência e a ajuda séria à equipa
+
+Márcia Pereira, [2026.12.18 11:34]
+Ao mesmo tempo, os parceiros que já alcançaram resultados não só fazem bem por si próprios, como também partilham a experiência de sucesso e se tornam exemplo para os outros parceiros da equipa
+
+Márcia Pereira, [2026.12.18 11:34]
+[ Vídeo ]
+
+Márcia Pereira, [2026.12.18 11:34]
+[ Vídeo ]
+
+Márcia Pereira, [2026.12.18 11:34]
+Podem trocar mais ideias e aprender mais:
+Como é que ajudam o L1 a conhecer e a apresentar melhor a TIMI?
+Como é que organizam encontros de partilha presenciais para dar a conhecer a TIMI a mais gente?
+E quando surge um problema no processo de divulgação, como é que comunicam e o resolvem?
+
+Márcia Pereira, [2026.12.18 11:34]
+Isto são experiências muito práticas e muito valiosas. Não olhamos só para o que os outros alcançaram. Mais importante ainda é aprender como é que eles fizeram, passo a passo. Partilha os métodos que funcionam, para os membros novos darem menos voltas, e para toda a equipa de elite progredir junta
+
+Márcia Pereira, [2026.12.18 11:34]
+Claro. Para os parceiros que ainda não atingiram o objetivo, o que temos de fazer é ver bem como está a nossa execução
+
+Márcia Pereira, [2026.12.18 11:34]
+A oportunidade é igual para todos. Todos podem ganhar mais na empresa TIMI.
+
+Márcia Pereira, [2026.12.18 11:34]
+Além disso, também quero lembrar-vos: como parceiros da TIMI, o nosso rendimento não deve ficar só pela ativação diária das bicicletas
+
+Márcia Pereira, [2026.12.18 11:34]
+[ Vídeo ]
+
+Márcia Pereira, [2026.12.18 11:34]
+[ Vídeo ]
+
+Márcia Pereira, [2026.12.18 11:34]
+Além do rendimento das bicicletas, também podemos expandir mais o nosso espaço de desenvolvimento através da expansão de mercado, da TIMI Mall e de outras oportunidades de recompensas extra que a TIMI oferece
+
+Márcia Pereira, [2026.12.18 11:34]
+[ Vídeo ]
+
+Márcia Pereira, [2026.12.18 11:34]
+As 3 direções básicas que o diretor-geral Jonathan mencionou na reunião para atingir um rendimento mensal de 2500 euros:
+
+Márcia Pereira, [2026.12.18 11:34]
+[ Vídeo ]
+
+Márcia Pereira, [2026.12.18 11:34]
+Os benefícios e rendimentos da TIMI estão sempre lá. As oportunidades estão sempre abertas a quem tem capacidade de ação. Basta estares disposto a dar o primeiro passo, a participar ativamente e a agarrar as oportunidades, e tens hipótese de colher os teus próprios resultados
+
+Márcia Pereira, [2026.12.18 11:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2eb00e8c49aa1015387000ab831bf9ca99f31af4c001ac321645b56cb11d1d0.png)
+[Contexto 2](../../assets/originals/c1ea9a348c7b66e59e9025a0974241a8ca194713abfa653eec74ca4ea3e7a0d5.png)
+[Contexto 3](../../assets/originals/d44756374f7d0841d4dd382ada51c1981f165c74243a052dbe588be810e7e65f.png)
+[Contexto 4](../../assets/originals/068266447c0509f8818d7b7787beb2a19fbb5ed9bf30be15f968d6ae8a88365c.png)
+[Contexto 5](../../assets/originals/c4a434e4af94b96ad40cefb5749d49411c8e7307b248beb0e829549f7c573b07.png)
+[Contexto 6](../../assets/originals/3f62b349e48bb4ed339cd0999d8aef305bf34718bb92da1afa51254bd51adee2.png)
+[Contexto 7](../../assets/originals/ffddfdd37966604d65af15cd8488916e053e0671be59e82be14b700d87a26843.png)
+[Contexto 8](../../assets/originals/a524982af20fc1db92bffe0c94666e57a2b58a2ecc8f4ac99826d1c440c6da58.png)
+
