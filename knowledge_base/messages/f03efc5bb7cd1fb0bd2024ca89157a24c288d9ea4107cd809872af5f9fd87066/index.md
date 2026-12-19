@@ -6171,3 +6171,148 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1cc9367444fa451f959840d0ca81b8f96bce4863eb35735c637e4ba26be31da7.png)
 [Contexto 8](../../assets/originals/2ea9f6143370d99e8e84574e6c96bc26cb0c1da46828d9266a45d7d02005888e.png)
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/1f2d4ed01f5aee54e3569874773a11d34fc9825e76390dce29ef2f566134081e.png)
+
+```text
+Edgar, [2026.12.18 16:26]
+o pior ainda e mandarem sempre bom dia,boa tarde,e boa noite
+
+Jesus, [2026.12.18 16:27]
+[ Foto ]
+
+luizlima, [2026.12.18 16:27]
+[ Foto ]
+
+luizlima, [2026.12.18 16:27]
+boa tarde!!!
+
+Ildefonso, [2026.12.18 16:27]
+oi
+
+Agata, [2026.12.18 16:27]
+🤣🤣🤣🤣🤣🤣
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.18 16:27]
+Já esgotou faz tempo.
+
+mariocosta, [2026.12.18 16:27]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.18 16:28]
+[ Foto ]
+
+A.D, [2026.12.18 16:28]
+O Davison só vai começar a transmissão às 19h30
+
+Carlos Cruz, [2026.12.18 16:28]
+Boa tarde
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.18 16:29]
+Copiado.
+
+Rasaq, [2026.12.18 16:29]
+boa tarde
+
+TIMI--NO.08, [2026.12.18 16:29]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 16:29]
+🚀🚀🚀Um agente de nível 2 partilha contigo: como cada pessoa pode obter um rendimento superior a 3300 USDT.
+
+Paula Nunes, [2026.12.18 16:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ea9f6143370d99e8e84574e6c96bc26cb0c1da46828d9266a45d7d02005888e.png)
+[Contexto 2](../../assets/originals/2fb873a10e056ee73773df450627889d816bf2879a55226b0484d1af8ba437ff.png)
+[Contexto 3](../../assets/originals/b718f42e75b83feb5424de565033f6b40eb227e0d002cfaa7b19e9ff3286b84c.png)
+[Contexto 4](../../assets/originals/66f3e42283bee081b5d12e8a3ec052c000e56ec12b1af91edc963ccb96bd7137.png)
+[Contexto 5](../../assets/originals/771f1d2e4136b5fff7449195380356e2432c3131ced4010968270f3be9b55626.png)
+[Contexto 6](../../assets/originals/ebeba9c5717c2b5cd6b804ca2452ff4b716a5fb0f648e1bede66016683a10259.png)
+[Contexto 7](../../assets/originals/0dc541fd811a5ace0ae60ff65c1a5e88b170860c584fd10fc4c5ecc1e17579ba.png)
+[Contexto 8](../../assets/originals/1f2d4ed01f5aee54e3569874773a11d34fc9825e76390dce29ef2f566134081e.png)
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/d753a64cf410c09e214d33e866819acc565095112de523ef9c41170f0adeb8c7.png)
+
+```text
+Algarvio29, [2026.12.18 16:19]
+Ora boas
+
+FSousa, [2026.12.18 16:20]
+obrigada
+
+carla, [2026.12.18 16:20]
+as pessoas esquecem do coletivo
+
+Belmira, [2026.12.18 16:21]
+[ Foto ]
+
+Bruna, [2026.12.18 16:21]
+boa tarde
+
+ekira, [2026.12.18 16:21]
+Obrigada
+
+Belmira, [2026.12.18 16:21]
+Olá a todos, sou a Belmira. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Lilly, [2026.12.18 16:23]
+Verdade
+
+Custódio, [2026.12.18 16:23]
+[ Foto ]
+
+Daniel Pinto, [2026.12.18 16:24]
+0.27
+
+Sobral.Rique, [2026.12.18 16:25]
+pra quer ficar postando o valor pago ?
+
+Sobral.Rique, [2026.12.18 16:25]
+aff
+
+Sobral.Rique, [2026.12.18 16:25]
+atrapalha demais a gente pegar o código
+
+Agata, [2026.12.18 16:25]
+eu também não entendo estes pessoas
+
+Sobral.Rique, [2026.12.18 16:25]
+tipo isso lá no grupo ja foi falado
+
+Sobral.Rique, [2026.12.18 16:26]
+deve ser carência
+
+Edgar, [2026.12.18 16:26]
+o pior ainda e mandarem sempre bom dia,boa tarde,e boa noite
+
+Jesus, [2026.12.18 16:27]
+[ Foto ]
+
+luizlima, [2026.12.18 16:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1f2d4ed01f5aee54e3569874773a11d34fc9825e76390dce29ef2f566134081e.png)
+[Contexto 2](../../assets/originals/d988ba27fd84d2893e9df3dd318e3435c403afb6a06af14f02d2431b0ab844f0.png)
+[Contexto 3](../../assets/originals/70c303e5dc19d8ec88af43e204b3d97151a508db2fbe3c3f74d733a586959c7d.png)
+[Contexto 4](../../assets/originals/67298487a714b6d109c17c3ed90c4e4f1e473ca2e71acf774c506538421a7cb3.png)
+[Contexto 5](../../assets/originals/b907f8efa9eeb00974ae9945ab55baca83be56c5b29ca2255d91df0406400b15.png)
+[Contexto 6](../../assets/originals/abb429aa4b272b61ee54aec65903ef01e6e8d1cc33c31370767707a54c80cedc.png)
+[Contexto 7](../../assets/originals/343e59adf67e1a3638aa9eff5ec4863d860b76b4b68a518842e4fde84c219f4d.png)
+[Contexto 8](../../assets/originals/d753a64cf410c09e214d33e866819acc565095112de523ef9c41170f0adeb8c7.png)
+
