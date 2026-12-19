@@ -9449,3 +9449,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4de1de6d938f6883b4542d51cc8ccc0564f0b555c8780c52677861df1fa8c698.png)
 [Contexto 8](../../assets/originals/36d3c5a5434d754a8df52946458a2a2bad6e1036698a06c3c6d13166b018603d.png)
 
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/9c9501fbc93353e1880738c8444cb14008a39e9e044bf47e0ea763cb1738f03d.png)
+
+```text
+Rhayssa, [2026.12.18 13:33]
+[ Foto ]
+
+Rhayssa, [2026.12.18 13:34]
+Ajudei o meu amigo a comprar o dispositivo T5, e ele conseguiu juntar-se ao TIMI com sucesso como parceiro TIMI, podendo ainda usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Rhayssa, [2026.12.18 13:34]
+Ajudei o meu amigo a comprar o dispositivo T5, e ele conseguiu juntar-se ao TIMI com sucesso como parceiro TIMI, podendo ainda usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Fonseca, [2026.12.18 13:34]
+boa tarde
+
+TIMI, [2026.12.18 13:35]
+[ Vídeo ]
+
+Rhayssa, [2026.12.18 13:37]
+[ Foto ]
+
+Rhayssa, [2026.12.18 13:39]
+Olá a todos, sou a Rhayssa. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Juvenal Djú, [2026.12.18 13:39]
+força ✊
+
+verogarcias, [2026.12.18 13:45]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 13:45]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 13:45]
+🎉🎉🎉Através do vídeo, podemos ver que este parceiro partilhou a sua experiência real tanto no desenvolvimento da equipa como no levantamento de fundos. 
+
+Uma boa capacidade de execução e uma ação proativa são a base importante para o crescimento contínuo da equipa. Esperamos que todos troquem mais experiências, aprendam proativamente e se desenvolvam em conjunto.
+
+Gonçalo, [2026.12.18 13:46]
+Ajudei o meu amigo a preparar tudo para comprar o pacote de boas-vindas às 20h00.
+
+R Abreu, [2026.12.18 13:46]
+Boa tarde de Setúbal
+
+R Abreu, [2026.12.18 13:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36d3c5a5434d754a8df52946458a2a2bad6e1036698a06c3c6d13166b018603d.png)
+[Contexto 2](../../assets/originals/299249616817ba4eb3c42984c75203ad32983d5924118bf1df9a2f0607babc3d.png)
+[Contexto 3](../../assets/originals/841bddf0f8c8efcf0b80449201dff09418dc57e011fd637ff7806c8761075b7c.png)
+[Contexto 4](../../assets/originals/844e9e8e882f8760250902d10bf7a18a45825177a79d5f8a58ff6536d91635ba.png)
+[Contexto 5](../../assets/originals/cc6d631b4bc0ad305fb6268cfa0f5d1d3a6a6254d3f1b64c32ed05e76f128093.png)
+[Contexto 6](../../assets/originals/5199aca1deca9cec6cb64da79caacb561b69b01ab269f52d412bbb118925d418.png)
+[Contexto 7](../../assets/originals/b99019fbc0d523906b2ede2f68dd3cb63fc273bff52de08522a5102949e4e992.png)
+[Contexto 8](../../assets/originals/9c9501fbc93353e1880738c8444cb14008a39e9e044bf47e0ea763cb1738f03d.png)
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/54e8a35251e6687ac56608f9dd23ec70f3b0be8b64d7b4aac629e3e5beb5de57.png)
+
+```text
+Juvenal Djú, [2026.12.18 13:26]
+Boa tarde irmãos!
+
+María, [2026.12.18 13:29]
+[ Foto ]
+
+María, [2026.12.18 13:29]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+tinoco, [2026.12.18 13:30]
+0,63 
+Obrigado
+
+Jvieira - Assistente, [2026.12.18 13:33]
+[ Foto ]
+
+Rhayssa, [2026.12.18 13:33]
+[ Foto ]
+
+Rhayssa, [2026.12.18 13:34]
+Ajudei o meu amigo a comprar o dispositivo T5, e ele conseguiu juntar-se ao TIMI com sucesso como parceiro TIMI, podendo ainda usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Rhayssa, [2026.12.18 13:34]
+Ajudei o meu amigo a comprar o dispositivo T5, e ele conseguiu juntar-se ao TIMI com sucesso como parceiro TIMI, podendo ainda usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Fonseca, [2026.12.18 13:34]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63868406f88fb22d53674b4243c07ed6152ac0df9c58808f7ea827aaece70ec0.png)
+[Contexto 2](../../assets/originals/5ee565f521c1e4d9d732fbe2d343b9b39464f98da48277769d745556690b7ddf.png)
+[Contexto 3](../../assets/originals/2447405beb4a9e0cb31ba1284ee4acdb26a96f95d28f29b47d788fa5584bd4be.png)
+[Contexto 4](../../assets/originals/d89d4f950e5031e387c8a027b8f7556b669b948099039490f3c0283e65799134.png)
+[Contexto 5](../../assets/originals/cca8d0d45f228bddecc412dd50c8e3c7403dbf38e9cb63532a89260e4e1932b9.png)
+[Contexto 6](../../assets/originals/47d4c310891c98e790299595d5778fe60b434c77f1c3843be82aa82b8273d996.png)
+[Contexto 7](../../assets/originals/4e2dd6475b8dd87811454394959521995530097df8f66171b781ec78342e5c66.png)
+[Contexto 8](../../assets/originals/54e8a35251e6687ac56608f9dd23ec70f3b0be8b64d7b4aac629e3e5beb5de57.png)
+
