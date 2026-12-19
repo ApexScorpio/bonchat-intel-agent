@@ -1819,3 +1819,254 @@ presente
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/ea56b949a30604dc24e586709ce7ad8dd47f04efb613487f73421f9deed9ee71.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/0c430dff396c17cea28bca5847cc6fda2b7e6b65d8b85fe32075966f751f1194.png)
+
+```text
+Jadhy, [2026.12.18 21:00]
+presente
+
+Simone, [2026.12.18 21:00]
+Boa noite
+
+deise, [2026.12.18 21:00]
+Boa noite
+
+juvina, [2026.12.18 21:00]
+Boa noite
+
+pedro, [2026.12.18 21:00]
+Oi
+
+Marcelo Rocha, [2026.12.18 21:00]
+Bora galera da TIMI
+
+carlos, [2026.12.18 21:01]
+Boa noite
+
+juvina, [2026.12.18 21:01]
+Presente
+
+Mateus, [2026.12.18 21:01]
+presente
+
+BleteMirik, [2026.12.18 21:01]
+boa noite
+
+Oliveira, [2026.12.18 21:01]
+Boa noite
+
+Filipe duarte, [2026.12.18 21:01]
+boa noite
+
+Silva, [2026.12.18 21:01]
+presente
+
+Oliveira, [2026.12.18 21:01]
+Presente
+
+Maria Ferreira, [2026.12.18 21:01]
+Presente.
+
+Magalhães, [2026.12.18 21:01]
+Boa noite
+
+Anunciada, [2026.12.18 21:01]
+[ Foto ]
+
+Jean Farias, [2026.12.18 21:01]
+presente
+
+Anunciada, [2026.12.18 21:01]
+Também já carreguei a conta dos meus familiares. Amanhã, ao meio-dia (12h00), compram o pacote de boas-vindas.
+
+André, [2026.12.18 21:01]
+Presente.
+
+João, [2026.12.18 21:01]
+presente
+
+Tavares Lourenço, [2026.12.18 21:01]
+Boa noite
+
+Marcelo Rocha, [2026.12.18 21:01]
+Sextou com a TIMI
+
+Djamila, [2026.12.18 21:01]
+Boa noite
+
+Miguel Diallo, [2026.12.18 21:01]
+Boa noite!
+
+Paulo, [2026.12.18 21:01]
+presente
+
+Antonio, [2026.12.18 21:01]
+Oi
+
+Douglas Camilo, [2026.12.18 21:01]
+presente
+
+Graça Guerreiro, [2026.12.18 21:01]
+cheguei
+
+Thamiris, [2026.12.18 21:02]
+ola
+
+Sara Santos, [2026.12.18 21:02]
+Boa noite
+
+Rosi Barbosa, [2026.12.18 21:02]
+boa noite
+
+Cleusa, [2026.12.18 21:02]
+Presente
+
+Edgar, [2026.12.18 21:02]
+PF parem de enviar boa noite,presente....estão a encher o grupo com coisas que não fazem diferença e fazer com que as coisas importantes se percam neste meio
+
+João, [2026.12.18 21:02]
+presente
+
+Ekira, [2026.12.18 21:02]
+Presente
+
+Nicoly, [2026.12.18 21:02]
+Valor recebido por me tornar  agente Junior, obrigado a Thais por todo apoio e ao meu gestor James, obrigado timi 😍😍😍😍
+
+Francisca, [2026.12.18 21:02]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea56b949a30604dc24e586709ce7ad8dd47f04efb613487f73421f9deed9ee71.png)
+[Contexto 2](../../assets/originals/f03d784322ce13611a62b05300826e077a7d16b3dfabffb21d1bd773447d493a.png)
+[Contexto 3](../../assets/originals/e61de2286e9e81f9b638a0fd538f6bee0658fcd99e036500d32b524be965536e.png)
+[Contexto 4](../../assets/originals/18b585e46cc8cdfbf8cfdeee78402703764d22ca75364520a33b47eb97f68a3f.png)
+[Contexto 5](../../assets/originals/34e26b984f8309b00cfe2455c5d10fdf84e9ec1dda580ace96158b4db3b7594c.png)
+[Contexto 6](../../assets/originals/54c6d9567af6a48306a6adcf6b8b8f087486e642c036fc727b00885cb7fe1a38.png)
+[Contexto 7](../../assets/originals/44ff175f6c3012e0b158f9fae116aeea1946ca9414a6507511403c09bbd59d0e.png)
+[Contexto 8](../../assets/originals/0c430dff396c17cea28bca5847cc6fda2b7e6b65d8b85fe32075966f751f1194.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/710a6b25adfba440badf71a8accbf24d7ebe475cd68b5dff5c71ab2237e13eb8.png)
+
+```text
+Adriana santos, [2026.12.18 20:59]
+[ Foto ]
+
+Adriana santos, [2026.12.18 20:59]
+Presente
+
+Marquinhos95, [2026.12.18 20:59]
+Presente
+
+Faber, [2026.12.18 20:59]
+🚲🚲☀️
+
+iris, [2026.12.18 20:59]
+Boa noite
+
+ekira, [2026.12.18 20:59]
+Presente
+
+Gia ❤️🎶💚🎶❤️, [2026.12.18 20:59]
+por um bom noite vieram tantas que não é preciso...
+
+Silva, [2026.12.18 20:59]
+oki
+
+Marcela, [2026.12.18 20:59]
+pelo visto sim, pessoal não entende
+
+Nicoly, [2026.12.18 20:59]
+[ Foto ]
+
+Juninho, [2026.12.18 20:59]
+Em fevereiro de 2026 foi divulgado um primeiro lote de 20 bicicletas partilhadas distribuídas por cidades como Porto, Lisboa, Braga, Aveiro, Leiria, Marinha Grande, Águeda, Tavira, Agualva e Nova Pinar;
+
+Ana Romão, [2026.12.18 21:00]
+presente
+
+Simone, [2026.12.18 21:00]
+[ Arquivo : Screenshot_2026-12-18-17-09-56-451_uni.app.UNI09E60B7.jpg ]
+
+Maria, [2026.12.18 21:00]
+Presente
+
+SiriusBar, [2026.12.18 21:00]
+👍
+
+Leandro, [2026.12.18 21:00]
+😊
+
+Costa, [2026.12.18 21:00]
+Presente
+
+josé, [2026.12.18 21:00]
+Presente
+
+Nicoly, [2026.12.18 21:00]
+obrigada James pelas recompensas de agente Junior 🩷😍
+
+Castro, [2026.12.18 21:00]
+boa noite
+
+Priscila, [2026.12.18 21:00]
+Presente
+
+Marcelo Rocha, [2026.12.18 21:00]
+Boa noite
+
+Andremira, [2026.12.18 21:00]
+Presente
+
+Jadhy, [2026.12.18 21:00]
+presente
+
+Simone, [2026.12.18 21:00]
+Boa noite
+
+deise, [2026.12.18 21:00]
+Boa noite
+
+juvina, [2026.12.18 21:00]
+Boa noite
+
+pedro, [2026.12.18 21:00]
+Oi
+
+Marcelo Rocha, [2026.12.18 21:00]
+Bora galera da TIMI
+
+carlos, [2026.12.18 21:01]
+Boa noite
+
+juvina, [2026.12.18 21:01]
+Presente
+
+Mateus, [2026.12.18 21:01]
+presente
+
+BleteMirik, [2026.12.18 21:01]
+boa noite
+
+Oliveira, [2026.12.18 21:01]
+Boa noite
+
+Filipe duarte, [2026.12.18 21:01]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46effa62671d259ea84dd03fb8a2c54c9eed30c1753d7b6e455a23b7b07eeca5.png)
+[Contexto 2](../../assets/originals/eedcee58d50f592aabe0b8004dc10292df3a4d46d17cdd45d4237bba72c24f25.png)
+[Contexto 3](../../assets/originals/0d9817d68a535c997798ac4945a400131eb0ece33ae1c7a095cdd794035ed60e.png)
+[Contexto 4](../../assets/originals/76f8ced2e86a184f996e196b52fcbe726df5ee01d6b1c7cef1ae3cb55f0b3098.png)
+[Contexto 5](../../assets/originals/75dcb3a9003b7769b8e239e5790ecc98760b59f5701bc9c73161a401f69c8e6e.png)
+[Contexto 6](../../assets/originals/9c302622122423d98c9be7d33e6cc05f4165a050f0aefb6546d39b7f1774d964.png)
+[Contexto 7](../../assets/originals/986d5d5b540a680aab92f8a4d65882c49a6b0982b7303474a9d76d0bdb2ad9d0.png)
+[Contexto 8](../../assets/originals/710a6b25adfba440badf71a8accbf24d7ebe475cd68b5dff5c71ab2237e13eb8.png)
+
