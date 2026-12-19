@@ -3784,3 +3784,169 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/47fd1da74ce4e808f73e4a925fd86c6e85c85c5d1d91a210f916536f1e87898b.png)
 [Contexto 8](../../assets/originals/f506b3fbaa71004ea3a471f9529aa65c8b8aa5b1268df4a00df4b7e697287f06.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/317ed23ab8b556bf31eadc3921694107b7d9e3c83afca0a493de851d18d4c9ec.png)
+
+```text
+Bica, [2026.12.18 18:58]
+[ Foto ]
+
+bruno silva, [2026.12.18 19:01]
+Sem boa tarde
+
+Bruno Silva, [2026.12.18 19:03]
+sem boa tarde
+
+bruno silva, [2026.12.18 19:03]
+Já saiu o código
+
+igor nascimento, [2026.12.18 19:03]
+Boas
+
+TIMI, [2026.12.18 19:05]
+[ Vídeo ]
+
+TIMI, [2026.12.18 19:05]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+Edgar montes, [2026.12.18 19:06]
+Olá a todos, eu sou Edgar Montes
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite SS
+
+Já recebi 100USDT USDT do prémio do plano de crescimento de Elite Ss
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite Ss).
+
+💰 Total desta recompensa:1120 USDT!
+
+Agradeço ao meu convidante Mónica e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.18 19:06]
+[ Vídeo ]
+
+TIMI, [2026.12.18 19:06]
+🌟🌟A agente Pedro partilha como obter um rendimento mensal de 2500 euros após se juntar à TIMI.
+
+TIMI, [2026.12.18 19:07]
+[ Vídeo ]
+
+TIMI, [2026.12.18 19:07]
+🎊🎊🎊A parceira Nicole, do Brasil, mostra-vos antecipadamente a disposição do novo Centro de Experiência TIMI!
+
+Vamos aguardar juntos com expectativa a inauguração do Centro de Experiência e convidar mais parceiros a entrar na TIMI e experimentar pessoalmente o encanto da mobilidade verde!
+
+Delfina, [2026.12.18 19:08]
+[ Foto ]
+
+Edgar montes, [2026.12.18 19:09]
+Olá a todos, eu sou Edgar Montes
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite SS
+
+Já recebi 100USDT USDT do prémio do plano de crescimento de Elite Ss
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite Ss).
+
+💰 Total desta recompensa:2175USDT!
+
+Agradeço ao meu convidante Mónica e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Daniel Maia, [2026.12.18 19:10]
+qual o código?
+
+Joyce, [2026.12.18 19:11]
+ja saiu o codico
+
+Nataliya, [2026.12.18 19:11]
+Boa tarde!
+
+Daniel Maia, [2026.12.18 19:11]
+qual o código?
+
+debora, [2026.12.18 19:12]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f506b3fbaa71004ea3a471f9529aa65c8b8aa5b1268df4a00df4b7e697287f06.png)
+[Contexto 2](../../assets/originals/f4956ad76596107ca733288723443193ac325e0335eaeb5e9e4cd124e5e002d2.png)
+[Contexto 3](../../assets/originals/a07586ade83378c741a9247a6332981538cab20a65f9fe97e922b9236c1a854f.png)
+[Contexto 4](../../assets/originals/909fdb549bde7a94f0a9e80ca4bca3a4da25436d13d8ff52e3425d84bfbc6dbc.png)
+[Contexto 5](../../assets/originals/d4f05d033664a192b7b1f362b168599c857ad63bde5eca93aae9980e00686485.png)
+[Contexto 6](../../assets/originals/48888c85a249edb2b987a4917c6ae7595dec66d74a19e34869485f81b4b29bf7.png)
+[Contexto 7](../../assets/originals/06993ea303281131c60d2d2477a83e8dc4a6b751510066795e00c6ef34367c14.png)
+[Contexto 8](../../assets/originals/317ed23ab8b556bf31eadc3921694107b7d9e3c83afca0a493de851d18d4c9ec.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/ab57511ea87b634e2681fdf82c4942f401f2ca69709f758c824973537f493f31.png)
+
+```text
+Sophie, [2026.12.18 18:42]
+[ Foto ]
+
+Sophie, [2026.12.18 18:43]
+Obrigada Théodore 👏🏼
+
+Fernando, [2026.12.18 18:57]
+[ Foto ]
+
+Fernando, [2026.12.18 18:57]
+Sou o Fernando e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202.5 USDT
+
+O meu amigo recebeu o direito de utilização do dispositivo T6 durante 7 dias: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Bica, [2026.12.18 18:58]
+[ Foto ]
+
+bruno silva, [2026.12.18 19:01]
+Sem boa tarde
+
+Bruno Silva, [2026.12.18 19:03]
+sem boa tarde
+
+bruno silva, [2026.12.18 19:03]
+Já saiu o código
+
+igor nascimento, [2026.12.18 19:03]
+Boas
+
+TIMI, [2026.12.18 19:05]
+[ Vídeo ]
+
+TIMI, [2026.12.18 19:05]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+Edgar montes, [2026.12.18 19:06]
+Olá a todos, eu sou Edgar Montes
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite SS
+
+Já recebi 100USDT USDT do prémio do plano de crescimento de Elite Ss
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite Ss).
+
+💰 Total desta recompensa:1120 USDT!
+
+Agradeço ao meu convidante Mónica e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/317ed23ab8b556bf31eadc3921694107b7d9e3c83afca0a493de851d18d4c9ec.png)
+[Contexto 2](../../assets/originals/38babcc1b37cf7117c5fa83c41c5990bef41f0d63c98f616e7f5899a36af2952.png)
+[Contexto 3](../../assets/originals/9ea4e5f171b8f9494eeff0f51cbb1d00e1826f6273893c3ecead7fee609e9537.png)
+[Contexto 4](../../assets/originals/ac8b3fcdfeca6714b98c636695f419f0172a801029f2f49112cb8422d41ed028.png)
+[Contexto 5](../../assets/originals/ea2cbf271450b14e95b777d4eff06be6ff8127c7aa3a6f89244a00853eaf2402.png)
+[Contexto 6](../../assets/originals/8246d4dba49c38f636c4c34927d216bcc63cdfa11bc243e632eb328b44485ac8.png)
+[Contexto 7](../../assets/originals/d72abcf80a2fadbbeb798c1b06853f5835942b7d0df439d2146382e3ab72ad63.png)
+[Contexto 8](../../assets/originals/e9264c734791244b8be7c4e67f2ef0ce14fbb232dc9eaac02404361d18e47092.png)
+[Contexto 9](../../assets/originals/ab57511ea87b634e2681fdf82c4942f401f2ca69709f758c824973537f493f31.png)
+
