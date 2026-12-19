@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "scan_key": "1c7231c1ce6820b974e59c0a3cfd0c478cbe5f5de68e212284ee8a4febbca79b",
+  "channel": "TIMI PORTUGAL DREAM TEAM",
+  "target_date": "2026-12-18",
+  "scan_since": "2026-12-18",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "traversal_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-19T04:21:36.430899",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura por lotes em curso",
+    "hashes": [],
+    "native_dates": [
+      "2026-12-14",
+      "2026-12-15"
+    ],
+    "continuity_confirmed_pairs": 0,
+    "text_source": "bonchat_native_copy",
+    "acquisition_mode": "native_selection_batch_v1"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "6f126006ebaff5f2366b81fe6549cfa694153e5d10ba1a1f42033e2e3d98ff5c",
+      "file": "blocks/6f126006ebaff5f2366b81fe6549cfa694153e5d10ba1a1f42033e2e3d98ff5c.json",
+      "raw_sha256": "991b41f58c01b4137885f5900941af05468530d0408e318f41c60b2b7037820a",
+      "frame_hash": "7484f9484683d4e6325f4ae141e90c9f4c9e1c71ad4e11f9999508624c5e6b02",
+      "context_frames": [
+        "7484f9484683d4e6325f4ae141e90c9f4c9e1c71ad4e11f9999508624c5e6b02"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "7484f9484683d4e6325f4ae141e90c9f4c9e1c71ad4e11f9999508624c5e6b02",
+      "original_sha256": "9fbf1fd9f4f42a29103fac66618dc51d3df1bdd949981c9f015efaceed0b1f86",
+      "image": "knowledge_base/assets/originals/9fbf1fd9f4f42a29103fac66618dc51d3df1bdd949981c9f015efaceed0b1f86.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "normal_message_copy_complete": false,
+  "complete_with_asset_exceptions": false
+}
