@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T03:30:41.533927",
+  "at": "2026-12-19T03:31:59.193153",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-18",
@@ -62,8 +62,8 @@
       "reason": "leitura nativa por lotes",
       "read_complete": false,
       "scan_key": "235c723d84bd40671d58a0ba57c68bc03438195cff86511c938e99a9466b9c46",
-      "frames": 1,
-      "native_blocks": 1,
+      "frames": 10,
+      "native_blocks": 4,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -94,14 +94,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 3,
-    "native_copy_seconds": 11.263,
+    "native_copy_calls": 6,
+    "native_copy_seconds": 23.17,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 483.734,
-    "native_batch_elapsed_seconds": 29.547,
-    "native_batch_views": 3,
-    "native_batch_messages": 11
+    "elapsed_seconds": 561.39,
+    "native_batch_elapsed_seconds": 97.645,
+    "native_batch_views": 15,
+    "native_batch_messages": 43
   },
   "purpose": null,
   "scope_id": null,
@@ -1829,9 +1829,9 @@
     {
       "scan_key": "235c723d84bd40671d58a0ba57c68bc03438195cff86511c938e99a9466b9c46",
       "channel": "Theodore.Grupo de Agentes20",
-      "frames": 1,
+      "frames": 10,
       "captured_at": "2026-12-19T03:30:29.956616"
     }
   ],
-  "latest_native_commit": "6e2ffe0ddcc3da017fc2ba0d5d88c065b1c06b9e"
+  "latest_native_commit": "a1787437314e83ba3a85bc70858d6a0e3e24f2c1"
 }
