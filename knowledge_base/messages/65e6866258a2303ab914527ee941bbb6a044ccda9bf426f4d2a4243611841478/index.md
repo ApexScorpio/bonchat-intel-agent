@@ -356,3 +356,202 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b58b111dfeefa43cc999cb8c09729f3d8565b7f9229f2cdf7f8bc280af1a6c69.png)
 [Contexto 8](../../assets/originals/a10caaaed57aee6b3af332f87ca6d95ef0fb74d248a22c0d3d55fb0a88a46096.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/b6c1cf4cf0646d2fcd0254b9d28409e1390a1f92e6553674f03e8db6c9db0983.png)
+
+```text
+Jose, [2026.12.18 18:33]
+Olá a todos! 👋😊
+Sou o José 🎉 Hoje recrutei com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Recompensa de comissão por convite obtida desta vez: 56 USDT
+💵 Bónus de recrutamento de 50%: 28 USDT
+
+O meu amigo obteve 3 dias de acesso T4: 30+30+30=90 USDT
+
+Agradeço especialmente ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+FabioPires, [2026.12.18 18:45]
+Boa noite
+
+Leandro, [2026.12.18 18:50]
+[ Foto ]
+
+Leandro, [2026.12.18 18:50]
+mais um levantamento concluído com sucesso , obrigado Timi obrigado meu Gestor James 💚🔥🚀
+
+João Dias, [2026.12.18 18:57]
+[ Vídeo ]
+
+Josiane Borba, [2026.12.18 18:57]
+Olá a todos! Sou a Josiane.
+
+Hoje, consegui ajudar o meu colega de equipa Paulo a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+TIMI, [2026.12.18 19:07]
+[ Vídeo ]
+
+TIMI, [2026.12.18 19:07]
+🎊🎊🎊A parceira Nicole, do Brasil, mostra-vos antecipadamente a disposição do novo Centro de Experiência TIMI!
+
+Vamos aguardar juntos com expectativa a inauguração do Centro de Experiência e convidar mais parceiros a entrar na TIMI e experimentar pessoalmente o encanto da mobilidade verde!
+
+Junior Almeida, [2026.12.18 19:33]
+Olá a todos, eu sou Júnior Almeida do Brasil
+
+E Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 120$ USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 56$ + 38$ + 120$ + 150$ USDT!
+Total de: 354$
+Estou muito feliz e contente pois tenho pouco mais de 1 mês na TIMI e obviamente agradeço ao meu convidante e Líder Santiago, Pr Frank e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Junior Almeida, [2026.12.18 19:33]
+[ Vídeo ]
+
+Iris, [2026.12.18 19:52]
+Arrasou
+
+Iris, [2026.12.18 19:53]
+Arrasou
+
+Bomfim, [2026.12.18 20:12]
+Boa tarde
+
+Almeida, [2026.12.18 20:12]
+[ Foto ]
+
+Cleitin, [2026.12.18 20:21]
+[ Foto ]
+
+Cleitin, [2026.12.18 20:21]
+mais um levantamento concluido, obrigado theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c3433d75337435c0fff0ab4b382e4ba3e6b04997da70c59aa2568f8c96037550.png)
+[Contexto 2](../../assets/originals/d217fd4dcba4d374449c7754878141632324897c68633cbab9cbd694d7178ede.png)
+[Contexto 3](../../assets/originals/83b144283796b4fe127f9707fe22938e17172d9cb092cc5b75b3b606542cf320.png)
+[Contexto 4](../../assets/originals/24d7a83b351d947aaf4c090c8012ba25ab0ad50a1883000b8f11973cd3a38aea.png)
+[Contexto 5](../../assets/originals/e394ade0a6ab63e5ddf65dae2bf375486a919735e52dc81e7779a3bcd6e11b9e.png)
+[Contexto 6](../../assets/originals/528fcc8a1bcd1cdf8b774bb381f568e6fd36359daf4d6c1f8f8c9bae2f72f4f3.png)
+[Contexto 7](../../assets/originals/ea3359d41b096093d6b40971ca226757ed1dc45567e07c81ecc4785d9ad38fd9.png)
+[Contexto 8](../../assets/originals/b6c1cf4cf0646d2fcd0254b9d28409e1390a1f92e6553674f03e8db6c9db0983.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/511306e6ed42734063c27bd88f04838bab2b1d731ad5efdc952f5cce435c3f99.png)
+
+```text
+TIMI, [2026.12.18 15:03]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Jvieira Assistente, [2026.12.18 15:12]
+💪💪💪💪👏👏👏🙂
+
+TIMI, [2026.12.18 15:13]
+[ Vídeo ]
+
+TIMI, [2026.12.18 15:13]
+🚀🚀🚀Um agente de nível 2 partilha contigo: como cada pessoa pode obter um rendimento superior a 3300 USDT.
+
+Fernando Domingos, [2026.12.18 15:29]
+Olá a todos, sou o Fernando.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado à minha convidadora Branca e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Karen, [2026.12.18 15:46]
+[ Foto ]
+
+Karen, [2026.12.18 15:46]
+Boa tarde,
+Mais um saque recebido ontem à noite.
+Muito obrigado James e a  TIMI.
+
+Celsius, [2026.12.18 16:23]
+Olá a todos! Sou a Celsius.
+
+Hoje, consegui ajudar o meu colega de equipa Yuri a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Diego, [2026.12.18 17:27]
+Boa tarde pessoal!
+Theodore, preciso de sua ajuda! Te chamei no telegram
+
+Jose, [2026.12.18 18:33]
+Olá a todos! 👋😊
+Sou o José 🎉 Hoje recrutei com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Recompensa de comissão por convite obtida desta vez: 56 USDT
+💵 Bónus de recrutamento de 50%: 28 USDT
+
+O meu amigo obteve 3 dias de acesso T4: 30+30+30=90 USDT
+
+Agradeço especialmente ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+FabioPires, [2026.12.18 18:45]
+Boa noite
+
+Leandro, [2026.12.18 18:50]
+[ Foto ]
+
+Leandro, [2026.12.18 18:50]
+mais um levantamento concluído com sucesso , obrigado Timi obrigado meu Gestor James 💚🔥🚀
+
+João Dias, [2026.12.18 18:57]
+[ Vídeo ]
+
+Josiane Borba, [2026.12.18 18:57]
+Olá a todos! Sou a Josiane.
+
+Hoje, consegui ajudar o meu colega de equipa Paulo a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6c1cf4cf0646d2fcd0254b9d28409e1390a1f92e6553674f03e8db6c9db0983.png)
+[Contexto 2](../../assets/originals/ca2c64cbb596067f5f443f56b160f6696ee1c0648b3261466fd53ea6f9ff8311.png)
+[Contexto 3](../../assets/originals/2c07912253d0d3397ed10b0da0bc9d6e3d217c0bdd3d0570033b403897abaef3.png)
+[Contexto 4](../../assets/originals/719338df0fdbf5992847d673f4abb83261b36055b5a850134ec7c89274737a5b.png)
+[Contexto 5](../../assets/originals/6e658859f6d526b7e02de571b2fc9e8c499dc84aaa4edb37230779bc6b8a3e3f.png)
+[Contexto 6](../../assets/originals/e5390b881830d35c8aed54bd4286366688dc2db86fd63fc509bf71cd2a8044c8.png)
+[Contexto 7](../../assets/originals/a041141f4e6805a2854ac281cef071d21608deb22b67563c33e8a92b721335ea.png)
+[Contexto 8](../../assets/originals/511306e6ed42734063c27bd88f04838bab2b1d731ad5efdc952f5cce435c3f99.png)
+
