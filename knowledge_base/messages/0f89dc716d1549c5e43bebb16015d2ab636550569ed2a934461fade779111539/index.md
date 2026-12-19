@@ -5244,3 +5244,136 @@ sim
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/a83160a39b23f9ea17845b39fed6892cd731576c5b34f44c339f81825c3c24ef.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/cf6aabd8eeb59bfba374e746ca22f7b7591ad0394cba2098c48d731b6be13d61.png)
+
+```text
+Cátia, [2026.12.17 21:19]
+sim
+
+Olinda, [2026.12.17 21:19]
+sim
+
+paulo h, [2026.12.17 21:19]
+Achei meu vale kkk
+
+Aliona, [2026.12.17 21:19]
+sim
+
+Ligia, [2026.12.17 21:19]
+sim
+
+Anna Sofia, [2026.12.17 21:19]
+sim
+
+Salomé, [2026.12.17 21:19]
+sim
+
+António Matias, [2026.12.17 21:19]
+sim
+
+Silvia Marjineanu, [2026.12.17 21:19]
+sim
+
+Gabriel, [2026.12.17 21:19]
+Certamente.
+
+monteiro dos reis, [2026.12.17 21:19]
+sim
+
+Sirlei Aparecida Silva, [2026.12.17 21:19]
+sim
+
+Suely Domingues, [2026.12.17 21:19]
+sim
+
+Ediney007, [2026.12.17 21:19]
+muito bom
+
+Nuno Soares, [2026.12.17 21:19]
+sim
+
+Lucília, [2026.12.17 21:19]
+sim
+
+Angela Sousa, [2026.12.17 21:19]
+Sim
+
+cabeça, [2026.12.17 21:19]
+si
+
+Landeiro, [2026.12.17 21:19]
+sim
+
+Daisy, [2026.12.17 21:19]
+Sim
+
+Gustavo Gomes, [2026.12.17 21:19]
+não ... mas pode dividir conosco ... agradecemos
+
+mariana, [2026.12.17 21:19]
+sim
+
+barata, [2026.12.17 21:19]
+Simmmm
+
+Rosamila, [2026.12.17 21:19]
+sim
+
+jhordan, [2026.12.17 21:19]
+Sim
+
+Liliana, [2026.12.17 21:19]
+[ Foto ]
+
+Priscila, [2026.12.17 21:19]
+Sim
+
+Andrei Marjineanu, [2026.12.17 21:19]
+sim
+
+Guilherme, [2026.12.17 21:19]
+sim
+
+Rick, [2026.12.17 21:19]
+sim
+
+Gênero da Cruz, [2026.12.17 21:19]
+sim
+
+Tiago, [2026.12.17 21:19]
+sim
+
+Sílvia Diogo, [2026.12.17 21:19]
+sim
+
+carlos bastos, [2026.12.17 21:19]
+sim
+
+Marta Domingos, [2026.12.17 21:19]
+ele falou de prémios, mais grupos de bon chat , investimentos
+
+alan, [2026.12.17 21:19]
+sim
+
+Gustavo, [2026.12.17 21:19]
+Sim
+
+abel, [2026.12.17 21:19]
+Eu quero esses 400.000 dólares kkkkk
+
+Minda, [2026.12.17 21:19]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a83160a39b23f9ea17845b39fed6892cd731576c5b34f44c339f81825c3c24ef.png)
+[Contexto 2](../../assets/originals/d618ec4bc8a449c21bdf3836e4cb58e8524cbc67182dd4698d98bdc8ab611cbc.png)
+[Contexto 3](../../assets/originals/4bcb303e47c0003bdbc0ae77efb61c762b6ff74bdfab7cb8bfa04367be60f79d.png)
+[Contexto 4](../../assets/originals/92156ceaaecc693dc2cdeb527c66ec7651fd26405c3babe4ca98970804f991c2.png)
+[Contexto 5](../../assets/originals/93ff437f9de97f6911f18007532091c3a3d6e712f4ed36f75061699668115548.png)
+[Contexto 6](../../assets/originals/e17016ade85ad19445a0b1a542a57dbb00ada9fc5c53947467e2df9bb14ea9d9.png)
+[Contexto 7](../../assets/originals/73e5e84a0ddd0b299aba4efb4d34f3506f95115abb5bed7461b6b5ca4e1d1b15.png)
+[Contexto 8](../../assets/originals/cf6aabd8eeb59bfba374e746ca22f7b7591ad0394cba2098c48d731b6be13d61.png)
+
