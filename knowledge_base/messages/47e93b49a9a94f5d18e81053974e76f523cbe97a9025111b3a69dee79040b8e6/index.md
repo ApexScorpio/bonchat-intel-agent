@@ -1764,3 +1764,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/71f630790bb0dee708b26f31e57838b69b99ef0e3fa6559ee1d51fbfa6e11976.png)
 [Contexto 8](../../assets/originals/ff3ca102552f5a980c3a6587e99d469530401f98ab741250c26cd1c4c404a010.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/bec084d47c0bdfdd1d95c5ee912fe88214dcafd2d973c50814f4c5e36f512dff.png)
+
+```text
+Theodore, [2026.12.18 21:18]
+Terceiro, a capacidade de planeamento. Definir objetivos por etapas de acordo com a própria situação real e ter claro o que se deve aprender e melhorar no passo seguinte.
+
+Theodore, [2026.12.18 21:18]
+O sentido do plano de crescimento de elite é ajudar os parceiros com vontade a melhorar gradualmente estas capacidades, para que mais membros passem de participantes comuns a elementos centrais da equipa capazes de assumir responsabilidades de forma independente.
+
+Theodore, [2026.12.18 21:19]
+Espero que todos não se foquem apenas nas recompensas imediatas, mas que deem ainda mais importância ao vosso crescimento a longo prazo.
+
+Theodore, [2026.12.18 21:19]
+Atualmente, estamos a avançar principalmente em três direções.
+
+Theodore, [2026.12.18 21:19]
+Primeiro, ajudar os novos membros a conhecerem verdadeiramente a equipa. Não se trata apenas de convidar novos membros a aderir, mas também de os ajudar a conhecer as informações da plataforma, os procedimentos de operação, as despesas relevantes e o processo de reembolso, para que decidam de forma autónoma depois de compreenderem tudo bem.
+
+Theodore, [2026.12.18 21:20]
+Segundo, reforçar a formação e a gestão da equipa. Cada responsável deve adquirir gradualmente a capacidade de organizar intercâmbios, resolver problemas e ajudar os membros de forma independente.
+
+Theodore, [2026.12.18 21:20]
+Terceiro, impulsionar a construção de mais lojas de experiência presenciais. As lojas de experiência de Portimão, da Ilha da Madeira e de Lisboa estão em preparação ativa e preveem-se abrir sucessivamente depois do Natal.
+
+Theodore, [2026.12.18 21:21]
+[ Foto ]
+
+Theodore, [2026.12.18 21:21]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:21]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:22]
+No futuro, estes locais também poderão proporcionar mais facilidades para a apresentação de produtos, formação e intercâmbios presenciais.
+
+Theodore, [2026.12.18 21:22]
+Espero que todos possam participar ativamente nestes trabalhos e também que o plano de crescimento de elite possa ajudar mais parceiros a ter oportunidades de aprendizagem e prática.
+
+Theodore, [2026.12.18 21:22]
+Então, em que direção devemos esforçar-nos no próximo ano?
+
+Theodore, [2026.12.18 21:23]
+No próximo ano, o nosso foco não será apenas manter a equipa atual, mas também expandir ainda mais o mercado e procurar conquistar uma maior quota de mercado.
+
+Theodore, [2026.12.18 21:23]
+O crescimento da quota de mercado não deve ficar apenas no slogan; é preciso que todos o concretizem passo a passo, através de estudos de mercado, apresentação de produtos, serviço à equipa e trabalho em equipa.
+
+Theodore, [2026.12.18 21:23]
+Por isso, no próximo ano já não se pode ficar apenas à espera passiva de instruções. Cada parceiro e agente deve definir para si próprio objetivos anuais claros e, ao mesmo tempo, liderar a equipa no sentido de melhorar as capacidades profissionais e o nível de serviço.
+
+Theodore, [2026.12.18 21:24]
+Além disso, no final do mês, a empresa vai realizar a seleção dos prémios anuais de 2026, com o Prémio de Melhor Gestor do Ano a chegar aos 400 mil dólares; a seleção basear-se-á principalmente na quota de mercado.
+
+Theodore, [2026.12.18 21:24]
+Espero que todos os membros da equipa ajam em conjunto, expandam ativamente o mercado, desenvolvam novos membros, formem as suas próprias equipas e me ajudem a lutar pelo primeiro lugar anual.
+
+Theodore, [2026.12.18 21:25]
+Espero receber os 400 mil dólares, para depois poder distribuir a recompensa pelos membros mais ativos da equipa.
+
+Theodore, [2026.12.18 21:25]
+Além disso, cada agente também tem prémios de final de ano. Se até ao final do mês tiveres um desempenho excelente e grandes progressos, recomendo essas pessoas ao diretor-geral para conseguir uma vaga no prémio anual.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff3ca102552f5a980c3a6587e99d469530401f98ab741250c26cd1c4c404a010.png)
+[Contexto 2](../../assets/originals/6e907e6bea663d172674972a2769c829aed079f3fe0e92c59efded738483a183.png)
+[Contexto 3](../../assets/originals/963dbfc946539afb6804e69bf2c68e53fcb8b00a4b4bf561874302c50e89e490.png)
+[Contexto 4](../../assets/originals/beff965245daaf5d5a1b1613ae56401df9664e0d8a481bd6304d6fcc6af96d85.png)
+[Contexto 5](../../assets/originals/21fb8dde6254d974972e7527d02499822f4cd5124e0509d31476121f6277abce.png)
+[Contexto 6](../../assets/originals/417f2b9e9e1919dd5125e877b4d2aa1a323ecd7de7ee063fda8c89ba3b692a3e.png)
+[Contexto 7](../../assets/originals/163851f60074bc84134bc7d527ac313b738a9939d9e8ea557dfe2abe0f89bd77.png)
+[Contexto 8](../../assets/originals/bec084d47c0bdfdd1d95c5ee912fe88214dcafd2d973c50814f4c5e36f512dff.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/7fd608f188015379935eb4f1e7f2b8f9d25b8d0dfd8ed04f7b85218143f9b324.png)
+
+```text
+Theodore, [2026.12.18 21:11]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:11]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:11]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:11]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:12]
+Há também parceiros que, ao definirem objetivos pessoais, acabaram por receber o presente que sempre quiseram.
+
+Theodore, [2026.12.18 21:12]
+Estas experiências tocaram-me muito.
+
+Theodore, [2026.12.18 21:13]
+Cada pessoa tem um ponto de partida diferente e objetivos diferentes. Uns esperam aumentar os rendimentos, outros desejam melhorar a vida, e há ainda quem queira, através do seu próprio esforço, dar uma surpresa à família.
+
+Theodore, [2026.12.18 21:14]
+Não devemos ver apenas os resultados alcançados pelos outros; devemos sobretudo aprender com a experiência acumulada e o esforço que eles dedicaram ao longo do processo.
+
+Theodore, [2026.12.18 21:14]
+O que realmente importa é definires para ti próprio um objetivo claro e, através da aprendizagem e da ação, melhorares continuamente.
+
+Theodore, [2026.12.18 21:15]
+Foi também isto que hoje quis especialmente salientar — o plano de crescimento de elite.
+
+Theodore, [2026.12.18 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:16]
+Espero que todos não entendam o desenvolvimento da equipa de forma simples como convidar novos membros, aumentar o número de pessoas e concluir promoções.
+
+Theodore, [2026.12.18 21:16]
+Um membro verdadeiramente excelente precisa de possuir três capacidades:
+
+Theodore, [2026.12.18 21:16]
+Primeiro, a capacidade de aprendizagem. Conhecer bem as informações da empresa, os produtos e as regras relevantes, e ser capaz de responder de forma independente às perguntas dos membros.
+
+Theodore, [2026.12.18 21:17]
+Segundo, a capacidade de gestão. Aprender a organizar formações, transmitir informações importantes, ajudar os novos membros a integrarem-se na equipa e assumir as responsabilidades que lhes competem.
+
+Theodore, [2026.12.18 21:17]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:17]
+[ Vídeo ]
+
+Theodore, [2026.12.18 21:18]
+Terceiro, a capacidade de planeamento. Definir objetivos por etapas de acordo com a própria situação real e ter claro o que se deve aprender e melhorar no passo seguinte.
+
+Theodore, [2026.12.18 21:18]
+O sentido do plano de crescimento de elite é ajudar os parceiros com vontade a melhorar gradualmente estas capacidades, para que mais membros passem de participantes comuns a elementos centrais da equipa capazes de assumir responsabilidades de forma independente.
+
+Theodore, [2026.12.18 21:19]
+Espero que todos não se foquem apenas nas recompensas imediatas, mas que deem ainda mais importância ao vosso crescimento a longo prazo.
+
+Theodore, [2026.12.18 21:19]
+Atualmente, estamos a avançar principalmente em três direções.
+
+Theodore, [2026.12.18 21:19]
+Primeiro, ajudar os novos membros a conhecerem verdadeiramente a equipa. Não se trata apenas de convidar novos membros a aderir, mas também de os ajudar a conhecer as informações da plataforma, os procedimentos de operação, as despesas relevantes e o processo de reembolso, para que decidam de forma autónoma depois de compreenderem tudo bem.
+
+Theodore, [2026.12.18 21:20]
+Segundo, reforçar a formação e a gestão da equipa. Cada responsável deve adquirir gradualmente a capacidade de organizar intercâmbios, resolver problemas e ajudar os membros de forma independente.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bec084d47c0bdfdd1d95c5ee912fe88214dcafd2d973c50814f4c5e36f512dff.png)
+[Contexto 2](../../assets/originals/8dcfc3909eb817ab569a1bf896a6aca5e87128aa62084479cf44e830ac01f39d.png)
+[Contexto 3](../../assets/originals/58e82e35cd67a1a0d05d1c9d1db8529f9dd61b2afc182691bd41db5fec172d7c.png)
+[Contexto 4](../../assets/originals/1ea251fb1c92c8051307d1081485e352eed49c4b12ef109f2b714e4874913a5d.png)
+[Contexto 5](../../assets/originals/8d60e7d4a828973d6fecd86f4d84894d1f6c583189a8af5d4ec1758adae388e9.png)
+[Contexto 6](../../assets/originals/8d5cd1ec70ca1025689ea6590f48f0e7e40bd539bc353b94526b00381a671fbe.png)
+[Contexto 7](../../assets/originals/d3776f335a6f2ade821473c9bdd55a1fe400406e1cf2581d4230c640a664d297.png)
+[Contexto 8](../../assets/originals/7fd608f188015379935eb4f1e7f2b8f9d25b8d0dfd8ed04f7b85218143f9b324.png)
+
