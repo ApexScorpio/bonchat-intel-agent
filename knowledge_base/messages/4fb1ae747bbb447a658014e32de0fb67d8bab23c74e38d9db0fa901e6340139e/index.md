@@ -1116,3 +1116,68 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/53eb86f092416ce6c6d70bc77a0529687e7ff59d1d3d6e7f5165a5574ac753b2.png)
 [Contexto 8](../../assets/originals/7daa62db980ed5504cbeb9f9f778e2ed78edee9b16a90998440a4682795435d9.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/faf6ccd31cfe3772c12e1b68921580b6cb5217cb2d06f8e65f313cd839b6ced8.png)
+
+```text
+Pedro Soares, [2026.12.17 23:06]
+[ Foto ]
+
+Julio, [2026.12.17 23:30]
+Olá a todos, sou o Julio. Hoje consegui recrutar com sucesso o 3.º novo membro para aderir e fui promovido a agente júnior.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Ganho desta vez: 56 dólares de comissão de convite
+Recompensa de promoção: 80 dólares
+Recompensa adicional: 28 dólares
+Recompensa de Elite S: 150 dólares
+
+Total de hoje: 56+80+28+150=314 dólares
+
+Obrigado ao meu convidador Luís, obrigado ao meu gestor Theodore, obrigado à empresa TIMI.
+
+Sousa, [2026.12.17 23:30]
+Olá a todos! Sou a Nik. 🎉
+
+Com o meu esforço e a colaboração dos meus colegas de equipa, consegui ajudar dois membros L1 a serem promovidos a Agentes de Nível 1, tendo também conseguido alcançar a posição de Agente de Nível 2 !
+
+Com esta promoção, recebi uma recompensa de 200 USDT e o salário dos agentes aumentou de 90 USDT para 180 USDT!
+
+Quero agradecer ao meu gerente Alexey pelo apoio. Esta conquista é não só o reconhecimento do meu esforço pessoal, mas também o resultado do crescimento de toda a equipa. 💪
+
+Espero que a minha experiência incentive mais parceiros a participarem ativamente na construção da equipa e a ajudarem outras pessoas a crescer. Com objetivos claros, ação e perseverança, todos podemos alcançar novas conquistas! 🚀
+
+silva, [2026.12.17 23:31]
+obrigado pela ajuda, imensamente agradecido
+
+Wagner, [2026.12.17 23:53]
+[ Foto ]
+
+Wagner, [2026.12.17 23:54]
+mais um levantamento realizado com sucesso obrigado TIMI, obrigado Theodore
+
+JE Castanheira, [2026.12.18 00:02]
+[ Foto ]
+
+JE Castanheira, [2026.12.18 00:03]
+Levantamento recebido com sucesso 👍👍
+Obrigado Theodore 👌
+
+Nuno Ferreira TIMI, [2026.12.18 00:05]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.18 00:06]
+Levantamento bem sucedido obrigado TIMI , obrigado Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7daa62db980ed5504cbeb9f9f778e2ed78edee9b16a90998440a4682795435d9.png)
+[Contexto 2](../../assets/originals/f9b63ec27cf026422229d1faf78c0f15435e4fd2c356a5efe56bec8514dae810.png)
+[Contexto 3](../../assets/originals/fc3222c22cf8cf2180dff7f63b5178d3bf12a90d98255fe388f4d95d353125a9.png)
+[Contexto 4](../../assets/originals/f2d8e2945b9d2a17a53ec2e86f2ad21fe96cb84cd375274bdea4c8cf54a05756.png)
+[Contexto 5](../../assets/originals/cd7e52eb8982b95bd699a4eb88d1caf85d2bcbce36c5fdd84f2ce5a07799984a.png)
+[Contexto 6](../../assets/originals/fbe8567e2e91ea31f0605eb196afd2b87c5528ddf1f2b1310d4356533674c58f.png)
+[Contexto 7](../../assets/originals/99a1795dd86e0f737c6218e78e33b1f4c4399f7886dc70924294a0baf5180907.png)
+[Contexto 8](../../assets/originals/faf6ccd31cfe3772c12e1b68921580b6cb5217cb2d06f8e65f313cd839b6ced8.png)
+
