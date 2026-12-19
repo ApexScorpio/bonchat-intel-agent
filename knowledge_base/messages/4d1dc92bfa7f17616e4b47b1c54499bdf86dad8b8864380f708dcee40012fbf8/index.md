@@ -11609,3 +11609,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3412f53943047cea02f5f4de45bdf8b0488ff7ed491715a16e11c9256d76f5e9.png)
 [Contexto 8](../../assets/originals/f436622200d3b6d72ce617e2821b51e9c72a34fca41e3b06df37a40b7182fc90.png)
 
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/6c52be0c5d7aa496e68fd59e365d0cc4b4e378fa5d43b149d8b1aeaf6d0f2de0.png)
+
+```text
+Jessica, [2026.12.18 12:56]
+[ Foto ]
+
+Lopes, [2026.12.18 12:56]
+boa tarde
+
+Antonieta, [2026.12.18 12:56]
+😂😂😂😂
+
+Bonfim, [2026.12.18 12:56]
+presente
+
+Luz, [2026.12.18 12:57]
+presente
+
+Lopes, [2026.12.18 12:57]
+ui peço desculpa
+
+Manuel 👑, [2026.12.18 12:57]
+presente
+
+ingrid, [2026.12.18 12:57]
+Presente
+
+Juvenil, [2026.12.18 12:57]
+meu deus ninguém lê não !!!!
+
+Lopes, [2026.12.18 12:57]
+presente
+
+Vieira, [2026.12.18 12:57]
+precente
+
+mariocosta, [2026.12.18 12:57]
+[ Arquivo : vft2014766419136599010.jpg ]
+
+Laura, [2026.12.18 12:57]
+presente
+
+Maria, [2026.12.18 12:57]
+presente
+
+Braz, [2026.12.18 12:58]
+🧑‍🎄
+
+Amadeu, [2026.12.18 12:58]
+presente
+
+paka, [2026.12.18 12:58]
+Olá, a todos guerreiros TIMI boa tarde e boa sexta feira para todos 🥳🥳
+
+Edu, [2026.12.18 12:58]
+A isso chama se... perder o tempo! O dia que digam... vamos descontar usdcs por cada bom dia... aí sim a coisa muda 🤦‍♂️🤷‍♂️😂
+
+Nuno Rebelo, [2026.12.18 12:58]
+😎😄
+
+janete, [2026.12.18 12:59]
+bom dia a todos do grupo mim chamou Janete sou nova no grupo ainda tô mim adaptando.
+
+Jessica, [2026.12.18 12:59]
+pois é, falaste bem
+
+António Gomes, [2026.12.18 12:59]
+[ Foto ]
+
+António Gomes, [2026.12.18 12:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1be833dc3e0d9624cbcae1b52f5055a244a43771456c5420854520cf8d25419c.png)
+[Contexto 2](../../assets/originals/53e4dbe517f910831f640c2ce0bee28d7f72d21708bea2aeb7b29af90088055a.png)
+[Contexto 3](../../assets/originals/b6a897188642da6003245dbe4de5c1b23d2c2363d0dff3bad07780e6f18ec90b.png)
+[Contexto 4](../../assets/originals/090d85645aa5f0f0ee0886992fc3749fc7b7660e8b9dd719056500fc32d6ee2f.png)
+[Contexto 5](../../assets/originals/186d1d0a453a4848e33b7d5a28633f9e81472a9f89f630ca14c86bca22edf7c9.png)
+[Contexto 6](../../assets/originals/b4078960d5dd6977ae2518f60d6f11a2e34a2f30bd0935445958e4ad04315f28.png)
+[Contexto 7](../../assets/originals/5da8b8e907741b9b6aaacd5ff12f43f5099050144a18458ec67de1a9dc4f759f.png)
+[Contexto 8](../../assets/originals/6c52be0c5d7aa496e68fd59e365d0cc4b4e378fa5d43b149d8b1aeaf6d0f2de0.png)
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/fa70b36be0bfa95c6be424d2c965967f4072462b61f2b8051f9db976dbcb467c.png)
+
+```text
+Carlos Brandão, [2026.12.18 12:49]
+[ Foto ]
+
+Carlos, [2026.12.18 12:49]
+[ Foto ]
+
+Carlos, [2026.12.18 12:49]
+Ajudei dois novos membros da equipa a concluir a compra. 😊👍
+
+Francisco, [2026.12.18 12:50]
+[ Vídeo ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.18 12:53]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano 🎉🎊🎈
+
+FerMatos, [2026.12.18 12:54]
+[ Foto ]
+
+djalo1, [2026.12.18 12:55]
+boa tarde
+
+nunes, [2026.12.18 12:55]
+Boas
+
+MBarber, [2026.12.18 12:55]
+Presente
+
+Vaneide, [2026.12.18 12:56]
+presente
+
+Dayanne H Silva, [2026.12.18 12:56]
+Presente
+
+Jessica, [2026.12.18 12:56]
+[ Foto ]
+
+Lopes, [2026.12.18 12:56]
+boa tarde
+
+Antonieta, [2026.12.18 12:56]
+😂😂😂😂
+
+Bonfim, [2026.12.18 12:56]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c52be0c5d7aa496e68fd59e365d0cc4b4e378fa5d43b149d8b1aeaf6d0f2de0.png)
+[Contexto 2](../../assets/originals/94c22b6c6a3c1a043854fef93b02414de22a48cf5ae49d53565840f34902e117.png)
+[Contexto 3](../../assets/originals/5aa49e1ebd07fb89ad8faa07f2d1bc70559beb8a34aa1581ca09f59e7c15f635.png)
+[Contexto 4](../../assets/originals/38eb1f5f1bf605d7e949706bd0b127308a31b7be2beca05fe9f50908b2928eb7.png)
+[Contexto 5](../../assets/originals/04ebea3c8cca1f5eb5ed9e50d90be34ab3d84e7556b485e313ed34fde7ae6a4a.png)
+[Contexto 6](../../assets/originals/a69678374296f1edb9fadec6e7cbc0eab58a367212d2d04a051d4430d51dc209.png)
+[Contexto 7](../../assets/originals/41e6110388d09d42275416adda28b300c1afd2d4cea5df140cd11db6366b1207.png)
+[Contexto 8](../../assets/originals/fa70b36be0bfa95c6be424d2c965967f4072462b61f2b8051f9db976dbcb467c.png)
+
