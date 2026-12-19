@@ -11755,3 +11755,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/41e6110388d09d42275416adda28b300c1afd2d4cea5df140cd11db6366b1207.png)
 [Contexto 8](../../assets/originals/fa70b36be0bfa95c6be424d2c965967f4072462b61f2b8051f9db976dbcb467c.png)
 
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/8de37821a9314422e03f2f492a56a0b19d6f5b7dd389aeb08c898242f69a124e.png)
+
+```text
+TIMI--NO.08, [2026.12.18 12:41]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 12:41]
+❤️❤️❤️ A experiência pessoal partilhada por um parceiro, desde a adesão inicial, à atualização de equipamento, até à formação de uma equipa e à promoção bem-sucedida, cada passo registou o seu processo de crescimento.
+
+Recomendamos que todos vejam com atenção até ao fim, para conhecerem a sua experiência e o seu processo de crescimento, incluindo questões relacionadas com rendimento, segurança dos fundos e políticas de garantia pertinentes.
+
+Esperamos que esta partilha ajude todos a conhecer a TIMI de forma mais completa!
+
+Dolores, [2026.12.18 12:45]
+[ Foto ]
+
+Dolores, [2026.12.18 12:45]
+Ajuda ao novato na compra concluída
+
+Francisco, [2026.12.18 12:49]
+[ Vídeo ]
+
+Carlos Brandão, [2026.12.18 12:49]
+[ Foto ]
+
+Carlos, [2026.12.18 12:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa70b36be0bfa95c6be424d2c965967f4072462b61f2b8051f9db976dbcb467c.png)
+[Contexto 2](../../assets/originals/b6e4330b15e97636a644e446bf69bc70c7726be884e0d4339b1836485d3cb6b5.png)
+[Contexto 3](../../assets/originals/75a0a2fad6a50b89e28c4320a514dba03aa3056a57116ed4f9c2fda0bdaa9ffd.png)
+[Contexto 4](../../assets/originals/2735d679620d321f23c420eeb179ce46b443b0c132d633ca3eec4c9629d3a3bb.png)
+[Contexto 5](../../assets/originals/50392280e908a903262b2163fef1be284db2d78a3f009c9a39208405377204ed.png)
+[Contexto 6](../../assets/originals/21a83956e1a9fd4747665e22b63fcaadf2184095529f7fff5b3bd08fcc85ad3a.png)
+[Contexto 7](../../assets/originals/af450ea96e3bc3a94aaf90d0b5240fad70f877d34734f2c2f06d5934d212110c.png)
+[Contexto 8](../../assets/originals/8de37821a9314422e03f2f492a56a0b19d6f5b7dd389aeb08c898242f69a124e.png)
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/a8dffa938fa8f6616093979173811f335ecbee231a86ee352c1ec4ce200db94d.png)
+
+```text
+TIMI--NO.08, [2026.12.18 12:28]
+[ Arquivo : 16122026_20261216_203745 TIMI 008.pdf ]
+
+TIMI--NO.08, [2026.12.18 12:28]
+📅16/12/2026
+
+🎉O conteúdo da reunião do diretor-geral Jonathan já foi organizado. Esperamos que todos os parceiros façam o download e guardem atempadamente, e partilhem ativamente com os membros da equipa. Familiarizem-se com o conteúdo da reunião, dominem as regras e as formas de recompensa, para se ajudarem a ganhar mais recompensas! Pedimos a todos que aproveitem o tempo para estudar e passar à ação.
+
+Silvio, [2026.12.18 12:33]
+374754
+
+Sara, [2026.12.18 12:33]
+[ Foto ]
+
+Ciso, [2026.12.18 12:38]
+boa tarde
+
+Bruno, [2026.12.18 12:39]
+Mais um levantamento recebido 👌
+
+Bruno, [2026.12.18 12:39]
+[ Foto ]
+
+Carlos, [2026.12.18 12:40]
+Parabéns por teres recebido um bom pagamento 👏🏻👏🏻
+
+TIMI--NO.08, [2026.12.18 12:41]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 12:41]
+❤️❤️❤️ A experiência pessoal partilhada por um parceiro, desde a adesão inicial, à atualização de equipamento, até à formação de uma equipa e à promoção bem-sucedida, cada passo registou o seu processo de crescimento.
+
+Recomendamos que todos vejam com atenção até ao fim, para conhecerem a sua experiência e o seu processo de crescimento, incluindo questões relacionadas com rendimento, segurança dos fundos e políticas de garantia pertinentes.
+
+Esperamos que esta partilha ajude todos a conhecer a TIMI de forma mais completa!
+
+Dolores, [2026.12.18 12:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8de37821a9314422e03f2f492a56a0b19d6f5b7dd389aeb08c898242f69a124e.png)
+[Contexto 2](../../assets/originals/3bf3e13f3fa3fbd661449dccb2fc2fc9bbb45ad8e94426bfe9721730606e2c0e.png)
+[Contexto 3](../../assets/originals/2c1f5f5907e2e693c1ce4f6145dfa7dbb5997bf044247ea73be4c372bffe0065.png)
+[Contexto 4](../../assets/originals/50cdd75d4afdd919bea6fc0962c1d1fcdf284df507a12899eafb5643f66857b6.png)
+[Contexto 5](../../assets/originals/35361ffc423fba60860b55a139f52d9d54d1db40812a0b5a864edb37874ae1e8.png)
+[Contexto 6](../../assets/originals/21529fe59fd6c8a8e7003e2829cbeb58771567690ec1120bfd420a5a418acb89.png)
+[Contexto 7](../../assets/originals/c5f79825ad0ef72be9453da497387c9df6d45d7e8c2753dceb80fa597f62dedf.png)
+[Contexto 8](../../assets/originals/a8dffa938fa8f6616093979173811f335ecbee231a86ee352c1ec4ce200db94d.png)
+
