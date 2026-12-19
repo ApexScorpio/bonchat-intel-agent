@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T02:35:20.269597",
+  "at": "2026-12-19T02:35:31.176583",
   "mode": "text_only",
   "shift": "RECUPERACAO_17_CONTROLOS_NATIVOS",
   "target_date": "2026-12-17",
@@ -173,7 +173,7 @@
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_partial",
   "native_message_copy_complete": false,
   "scans": [
     "7464c601b93eddc84f2c8b85bc0d37a9e52ef4d8d404e18be91ed4db690d8c3b",
@@ -193,7 +193,7 @@
     "native_copy_seconds": 8.163,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 2262.016,
+    "elapsed_seconds": 2272.922,
     "native_batch_elapsed_seconds": 12.461,
     "native_batch_views": 2,
     "native_batch_messages": 19
