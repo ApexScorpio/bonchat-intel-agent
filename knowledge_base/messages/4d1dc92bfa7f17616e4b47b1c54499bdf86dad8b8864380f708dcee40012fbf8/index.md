@@ -13660,3 +13660,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e71a76d70b638a02d7f8353ad1a4a29c54b61ccf65bf5f4a5b7e37d4ae560f09.png)
 [Contexto 8](../../assets/originals/79f743c167bc5b84ad1411f3935e742bca4afa0321679d121841b278c8345c34.png)
 
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/a8df6d09c50fc667046ce978286b759f4b40012b7bcfb3629d38d649f5824a66.png)
+
+```text
+Dolores, [2026.12.18 10:07]
+[ Foto ]
+
+Dolores, [2026.12.18 10:07]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI--NO.08, [2026.12.18 10:09]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.18 10:10]
+🎉🎉🎉Através do vídeo, podemos ver que este parceiro partilhou a sua experiência real tanto no desenvolvimento da equipa como no levantamento de fundos. 
+
+Uma boa capacidade de execução e uma ação proativa são a base importante para o crescimento contínuo da equipa. Esperamos que todos troquem mais experiências, aprendam proativamente e se desenvolvam em conjunto.
+
+Luzinete, [2026.12.18 10:14]
+Bom diaaaa
+
+dju, [2026.12.18 10:15]
+Bom dia
+
+Lopes, [2026.12.18 10:15]
+bom dia
+
+Eduardo, [2026.12.18 10:15]
+uma ótima sexta feira pra todos os membros da TIMI que Deus abençoe cada um
+
+Rafael, [2026.12.18 10:15]
+bom dia familia uma excelente sexta feira para todos vocês 🙌💪
+
+Luerne, [2026.12.18 10:16]
+Bom dia timi.
+
+Francisco, [2026.12.18 10:17]
+[ Foto ]
+
+Carlos, [2026.12.18 10:17]
+Quando é que o levantamento de terçafeira vai ser recebido
+
+Bruno, [2026.12.18 10:17]
+[ Foto ]
+
+María, [2026.12.18 10:18]
+Não te preocupes com o levantamento de terçafeira vais receber o pagamento pontualmente dentro de alguns dias depois das 22 horas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79f743c167bc5b84ad1411f3935e742bca4afa0321679d121841b278c8345c34.png)
+[Contexto 2](../../assets/originals/173c4f2b9a8e87ddef7aaa44a2a49980b3632646f22d4c7564b4ae87c48d4c2b.png)
+[Contexto 3](../../assets/originals/04ada34fc4df04a256187ce4d4e4617954aa49caeb73532e8f4a83d19011f7ba.png)
+[Contexto 4](../../assets/originals/6bed07451af616dca8fbd7d908bdc4a0fa0c4b2be8eb6ceb70853d8497d4407f.png)
+[Contexto 5](../../assets/originals/55ebc916b81990294ab7c7f44117b1c4173ff50824a0358432b4113e6fb431f0.png)
+[Contexto 6](../../assets/originals/20b0f4859bad8db1cefe7abf26914a3f141d1b86374d1dfdbad172eed5154acd.png)
+[Contexto 7](../../assets/originals/0b7c432d66da0b11c6338b635e8b1e8670ff97525ed166ce8249dedd24b22820.png)
+[Contexto 8](../../assets/originals/a8df6d09c50fc667046ce978286b759f4b40012b7bcfb3629d38d649f5824a66.png)
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/a799e779553d6389566fa2635962a379521793934a61602f6e41162030882f05.png)
+
+```text
+TIMI, [2026.12.17 22:50]
+[ Foto ]
+
+TIMI, [2026.12.17 22:51]
+Boa notícia! Boa notícia!
+
+🎁 1. O recomendante pode receber uma recompensa extra de 50% pelo recrutamento!
+
+Recrutar T3 — recompensa original de 56 USDT — agora 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — agora 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — agora 607,5 USDT
+
+🎁 2. Benefícios para novos parceiros:
+
+Novo parceiro que compra o dispositivo T3: pode usufruir de experiência com o dispositivo T4 durante 3 dias
+
+Novo parceiro que compra o dispositivo T4: pode usufruir de experiência com o dispositivo T5 durante 5 dias
+
+Novo parceiro que compra o dispositivo T5: pode usufruir de experiência com o dispositivo T6 durante 7 dias
+
+📅 Período da atividade: restam 3 dias
+
+Pedimos a todos os parceiros que partilhem atempadamente esta boa notícia com os membros da equipa e com os amigos interessados que vos rodeiam, para se ajudarem uns aos outros, novos e antigos parceiros, a receber em conjunto os benefícios da empresa.
+
+Dolores, [2026.12.18 10:07]
+[ Foto ]
+
+Dolores, [2026.12.18 10:07]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI--NO.08, [2026.12.18 10:09]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/324f4c50a2a623f80254c7a016d721dec606b0a4196197b665ad5dc3254d7918.png)
+[Contexto 2](../../assets/originals/82cf132432b1068fd64456e655be7899031254f94452495e715204b398d29e35.png)
+[Contexto 3](../../assets/originals/dce3f43520d3ba3aa888d2f274ef3190285fd88c4df6c017d022e4007f7d9895.png)
+[Contexto 4](../../assets/originals/4935c23244fc5954abe5ff63911fcd67fc31b29b59560524865979ed548c7cd5.png)
+[Contexto 5](../../assets/originals/ebda8bb711073c98ce62dbe23380bc81ccccbb237420e079868cbc90e8af81ea.png)
+[Contexto 6](../../assets/originals/541f13f6ec22522d53a92bc8d79d089242184a2719c8515d289a9c19cbd78520.png)
+[Contexto 7](../../assets/originals/2c6002643cccba5997d9752661ddf4fcc15bfb4351ec194398a122e8bee54b03.png)
+[Contexto 8](../../assets/originals/a799e779553d6389566fa2635962a379521793934a61602f6e41162030882f05.png)
+
