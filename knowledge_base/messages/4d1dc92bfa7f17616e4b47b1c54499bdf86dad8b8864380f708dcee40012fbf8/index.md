@@ -12020,3 +12020,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/26c0b5c9376f477d452ea9fc9e756c3d3263408a14a3eb78e2f771864f4302f5.png)
 [Contexto 8](../../assets/originals/a0972e1b924540c6c7c2d8083cb6573d52f9d16e79dcb0fc6ddd931d851b77c5.png)
 
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/5f46d63d7ed0b1c07a2f7ffae0dff56e042dbbb9da680312fc064c4546853b53.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.18 12:13]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.18 12:13]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 30% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Pereira, [2026.12.18 12:14]
+[ Foto ]
+
+Pereira, [2026.12.18 12:14]
+boa tarde
+
+Carlos, [2026.12.18 12:15]
+[ Foto ]
+
+Carlos, [2026.12.18 12:15]
+[ Foto ]
+
+Carlos, [2026.12.18 12:15]
+Os novos membros da equipa já compraram. 😊👍
+
+lei, [2026.12.18 12:15]
+bom dia
+
+melo, [2026.12.18 12:16]
+Eu já 😁
+
+Leandro P, [2026.12.18 12:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0972e1b924540c6c7c2d8083cb6573d52f9d16e79dcb0fc6ddd931d851b77c5.png)
+[Contexto 2](../../assets/originals/052c6aeea7fe2770f77f290ff63e1563670951e51398b64a4b52c761a118f6bc.png)
+[Contexto 3](../../assets/originals/9b824994a79a0fada200fa36e2220add982b0990501b14f945386bddef7c8153.png)
+[Contexto 4](../../assets/originals/947a2c8475821a3f2512998390902470346a8fa871e8ab645d641b938b8e9812.png)
+[Contexto 5](../../assets/originals/b953a8bbb4c48ba3cd7ecda10dec85480adc5b9f901cc958ff15e10a714c9178.png)
+[Contexto 6](../../assets/originals/5b4ce4fbb95d0b4e00c590957b34bbaf546a1f62193dae2f269eb3a92f3836d0.png)
+[Contexto 7](../../assets/originals/6d3b43f17346c29c985f76d9cee35046d4c9750b32322f815d17e540ad8e826f.png)
+[Contexto 8](../../assets/originals/eb4db581f04bd040a98130df0196bd06837d965ffb30d9d2fb65c24beea66355.png)
+[Contexto 9](../../assets/originals/5f46d63d7ed0b1c07a2f7ffae0dff56e042dbbb9da680312fc064c4546853b53.png)
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/525b7ec0d55c90869ec64ef392324f9ddcdf25ca866f21c692b4045fce02944d.png)
+
+```text
+Victória Alves ✨, [2026.12.18 12:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.18 12:08]
+🚀🚀🚀O parceiro Nuno, da região do Porto, organizou com sucesso um jantar com mais de 15 participantes.
+
+Esperamos que todos possam também agir proativamente, começar por partilhar com os amigos que vos rodeiam e acumular experiência em cada intercâmbio, criando novas oportunidades de desenvolvimento! 👏
+
+Victória Alves ✨, [2026.12.18 12:08]
+Olá Timi 💗
+
+noelia, [2026.12.18 12:08]
+Olá Timi
+
+Gabriel, [2026.12.18 12:09]
+Apoiamos o gestor Alexey para conquistar o premio de melhor Gestor do ano.
+
+anonimodo_L, [2026.12.18 12:10]
+Hey
+
+marilene, [2026.12.18 12:11]
+Apoiamos o gestor Alexey para a conquista do prêmio de melhor Gestor do ano🇧🇷
+
+Gama, [2026.12.18 12:11]
+[ Foto ]
+
+isabelle, [2026.12.18 12:12]
+bonjour a vous
+
+TIMI Mall — Administrador, [2026.12.18 12:13]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.18 12:13]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 30% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Pereira, [2026.12.18 12:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f46d63d7ed0b1c07a2f7ffae0dff56e042dbbb9da680312fc064c4546853b53.png)
+[Contexto 2](../../assets/originals/07315bddf31d4ea76d75c6823ec2f66ccd4962fbf3d7f6c44a821fc641be840b.png)
+[Contexto 3](../../assets/originals/df1cbbcc221d9ae2c1f60886d28f7d7a2d8c979a14f065570df654ce25a8fc0d.png)
+[Contexto 4](../../assets/originals/7a461d6a5bf5f9754ec8cd6ec0e89e643b84cad08584bc3f9208a41e337db61d.png)
+[Contexto 5](../../assets/originals/a60f39f7e582a85b348ddab909bb08337b92aa87fd672ef85de30dc43395499b.png)
+[Contexto 6](../../assets/originals/f4101394323458430bafa2c91c15f479fb0f87b2109c9b4036a417a9cecd1326.png)
+[Contexto 7](../../assets/originals/84e61ab2b5b75c4b1698e2c28394bc2d8e8b2497205d50443533bdd457ad79b7.png)
+[Contexto 8](../../assets/originals/525b7ec0d55c90869ec64ef392324f9ddcdf25ca866f21c692b4045fce02944d.png)
+
