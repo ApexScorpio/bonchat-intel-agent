@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T05:02:42.459331",
+  "at": "2026-12-19T05:03:10.094356",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-18",
@@ -169,7 +169,11 @@
       "native_text_complete": false,
       "native_message_copy_complete": false,
       "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
+      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY",
+      "draft_exported": true,
+      "native_published": true,
+      "archive": "knowledge_base/messages/d8029dc64f72bcbec05fa424920f2cf7a57f65eb795c75120587af68b52a9157/index.md",
+      "remote_commit": "ab55e8cfe4b16e39ed9da6190b30354955e42efd"
     }
   },
   "complete": false,
@@ -184,7 +188,8 @@
     "235c723d84bd40671d58a0ba57c68bc03438195cff86511c938e99a9466b9c46",
     "79bf3c3264cad2b7126640b28900cdcd8c1376437fb6d02c81225eebf9f0a0a0",
     "4fb1ae747bbb447a658014e32de0fb67d8bab23c74e38d9db0fa901e6340139e",
-    "b608683a4ebbd3ba78168506cdd19649ac9b8305ddd7b02614606dada4e067b6"
+    "b608683a4ebbd3ba78168506cdd19649ac9b8305ddd7b02614606dada4e067b6",
+    "d8029dc64f72bcbec05fa424920f2cf7a57f65eb795c75120587af68b52a9157"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -193,7 +198,7 @@
     "native_copy_seconds": 22.284,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 432.531,
+    "elapsed_seconds": 460.172,
     "native_batch_elapsed_seconds": 39.712,
     "native_batch_views": 4,
     "native_batch_messages": 14
@@ -2028,13 +2033,7 @@
       "channel": "TIMI--NO.08",
       "frames": 51,
       "captured_at": "2026-12-19T04:03:45.532297"
-    },
-    {
-      "scan_key": "d8029dc64f72bcbec05fa424920f2cf7a57f65eb795c75120587af68b52a9157",
-      "channel": "TIMI--NO.08",
-      "frames": 52,
-      "captured_at": "2026-12-19T04:03:45.532297"
     }
   ],
-  "latest_native_commit": "a1a61a203fa66d13d1b0c263e5e10b727817c353"
+  "latest_native_commit": "ab55e8cfe4b16e39ed9da6190b30354955e42efd"
 }
