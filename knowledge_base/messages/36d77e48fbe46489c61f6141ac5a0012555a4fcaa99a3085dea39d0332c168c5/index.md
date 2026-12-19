@@ -5496,3 +5496,189 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ffddfdd37966604d65af15cd8488916e053e0671be59e82be14b700d87a26843.png)
 [Contexto 8](../../assets/originals/a524982af20fc1db92bffe0c94666e57a2b58a2ecc8f4ac99826d1c440c6da58.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/42772ce3251c6fedae30bfa71626fd53080663028899d81832bbfc3186900027.png)
+
+```text
+Marcus, [2026.12.18 11:15]
+[ Foto ]
+
+Pedro Valente, [2026.12.18 11:15]
+[ Foto ]
+
+Dias, [2026.12.18 11:19]
+Olá a todos
+
+TIMI Mall — Administrador, [2026.12.18 11:19]
+🚀🚀🚀 Atenção, parceiros: faltam 40 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+MNEVES, [2026.12.18 11:21]
+Bom dia parceiros
+
+Carvalho, [2026.12.18 11:22]
+bom dia
+
+renato, [2026.12.18 11:25]
+Bons dias
+
+TIMI Mall — Administrador, [2026.12.18 11:29]
+🚀🚀🚀 Atenção, parceiros: faltam 30 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI, [2026.12.18 11:33]
+[ Vídeo ]
+
+TIMI, [2026.12.18 11:33]
+🎉🎉🎉O parceiro Ricardo, do estado de Pernambuco, organizou com sucesso um jantar com mais de 70 participantes.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e progridam em conjunto! 👏
+
+Thiago Madeira, [2026.12.18 11:33]
+Bom dia
+
+Márcia Pereira, [2026.12.18 11:34]
+Bom dia a todos os parceiros da TIMI
+
+Márcia Pereira, [2026.12.18 11:34]
+Acredito que todos já viram no grupo muitos parceiros a partilhar as suas recompensas, as suas histórias de crescimento e a sua experiência de trabalho
+
+Márcia Pereira, [2026.12.18 11:34]
+[ Vídeo ]
+
+Márcia Pereira, [2026.12.18 11:34]
+Primeiro, parabéns aos parceiros que já atingiram o objetivo com sucesso e receberam a recompensa! Cada resultado não é por acaso: por trás está o esforço, a persistência e a ajuda séria à equipa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc283c61120a030855adf7a73f8d9fbaf5beebbd00ec6f5d23f77ced046e729c.png)
+[Contexto 2](../../assets/originals/9700bbbf390e82d279ccdb7af387e50b14e2623785c17ae27c21ac11f76c10af.png)
+[Contexto 3](../../assets/originals/0f53d68e13b78264de74dc4bcd41ad955d36ce69c28c500dec6e5ed381f6b8fe.png)
+[Contexto 4](../../assets/originals/28e02ffda58d76cdad225cc8301f1c858bb45bb81c45b2c82351f45acc83c51d.png)
+[Contexto 5](../../assets/originals/b9756ac5bd1032c5a8883a8b8d79bf5291a30b52859b81c2c73b88411c80b03a.png)
+[Contexto 6](../../assets/originals/9d08586781fb17cb7cedd6f525433703012142f6412beed37cb413fefa332643.png)
+[Contexto 7](../../assets/originals/8d36e25bf9b1872ba0ccc00e422272dfafea055778f0b26cc2626f1e19da8a55.png)
+[Contexto 8](../../assets/originals/42772ce3251c6fedae30bfa71626fd53080663028899d81832bbfc3186900027.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/1d0dc549caa4a86ff137e54c062d5049ecc48d1b940cb2497fae6524609fe775.png)
+
+```text
+TIMI, [2026.12.18 11:02]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+roxana montes, [2026.12.18 11:02]
+O código já saio
+
+Beatriz, [2026.12.18 11:03]
+O codigo das 11? Sff
+
+dania maia, [2026.12.18 11:05]
+Bom dia já 11:05 e código  ?
+
+Fonseca, [2026.12.18 11:07]
+também não sei o código
+
+Brazuna, [2026.12.18 11:07]
+O código sai um pouco mais tarde
+
+Gênero da Cruz, [2026.12.18 11:07]
+bom dia
+
+Carlos Brandão, [2026.12.18 11:08]
+Bom dia, 
+Se acompanharem , neste momento,o grupo TIMI--NO.08 verão que está a passar uma mini reunião, de caráter informativo. E após a reunião é que o código será liberado.
+
+Tatss, [2026.12.18 11:08]
+Bom dia
+
+Ailine, [2026.12.18 11:09]
+bom dia
+
+bruno, [2026.12.18 11:09]
+Bom dia a
+
+ina, [2026.12.18 11:09]
+Bom dia
+
+Guilherme, [2026.12.18 11:10]
+BOM DIA
+
+Sousa, [2026.12.18 11:10]
+Bom dia
+
+Fonseca, [2026.12.18 11:10]
+bom dia amigos
+
+Geovanna, [2026.12.18 11:10]
+Bom dia
+
+Vide, [2026.12.18 11:11]
+bom dia
+
+diego, [2026.12.18 11:12]
+Bom-dia timi
+
+Ana Goreti, [2026.12.18 11:12]
+Olá a todos
+
+kawã, [2026.12.18 11:12]
+bom dia
+
+weslaine, [2026.12.18 11:13]
+bom dia
+
+Jorge Vieira, [2026.12.18 11:14]
+Bonjour
+
+lucio, [2026.12.18 11:14]
+então não há código?
+
+bruno silva, [2026.12.18 11:14]
+Bom dia, já saiu o código?
+
+Olga, [2026.12.18 11:15]
+que numero de código f.favor?
+
+soraia, [2026.12.18 11:15]
+Bom dia 374754
+
+Olga, [2026.12.18 11:15]
+Obrigada
+
+Marcus, [2026.12.18 11:15]
+[ Foto ]
+
+Pedro Valente, [2026.12.18 11:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42772ce3251c6fedae30bfa71626fd53080663028899d81832bbfc3186900027.png)
+[Contexto 2](../../assets/originals/6a1936e80f653e6bc7b46873bc9b45b1ad4f8a450022d9774a708285c07fd306.png)
+[Contexto 3](../../assets/originals/cb145c18752d4f084f4156cfcf5b3a378173939748e2a0611d21d5cacf2a7f22.png)
+[Contexto 4](../../assets/originals/4aebdc7198e99513c4b9371eb5410e982acbc4667923ed330a151ffdbfec7f2a.png)
+[Contexto 5](../../assets/originals/8a5b2d5ba123bdbb38f37824be8801fe3b3f467a3e62786d51a42e6b114922bd.png)
+[Contexto 6](../../assets/originals/d56b69837dfa5eb2a99fdb69aa07ae4e2aa61cfcb5de0e38387d6dc57056f385.png)
+[Contexto 7](../../assets/originals/a91cce0b3a3724d7e9de725ff5375c43a306df4fc8842b91ac8af8e3fc722096.png)
+[Contexto 8](../../assets/originals/1d0dc549caa4a86ff137e54c062d5049ecc48d1b940cb2497fae6524609fe775.png)
+
