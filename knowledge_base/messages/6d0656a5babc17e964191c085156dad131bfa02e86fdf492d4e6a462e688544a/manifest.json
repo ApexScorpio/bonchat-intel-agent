@@ -14,12 +14,12 @@
   "captured_at": "2026-12-18T01:57:14.691367",
   "coverage": {
     "complete": false,
-    "reason": "scroll em ciclo; lote nativo preservado, leitura parcial",
+    "reason": "leitura por lotes em curso",
     "hashes": [],
     "native_dates": [
       "2026-12-17"
     ],
-    "continuity_confirmed_pairs": 4,
+    "continuity_confirmed_pairs": 0,
     "text_source": "bonchat_native_copy",
     "acquisition_mode": "native_selection_batch_v1"
   },
@@ -2395,6 +2395,15 @@
         "4d1baf3fdb6fa74d5a5491eeccf571ef249d3b3c7a1e669d79e9335a1755f5ad",
         "d4fd299ca072afa263b795014204b0093fb2bbc43f5b6a4a46a3f9d1294a716a",
         "d88e00b89222a3483784da4bfc004b5521f4e44cdd323362266999b6e9d9cd26"
+      ]
+    },
+    {
+      "block_id": "859e25b150174f90834c10616b137f9eeac3a9476a433e4e0adb1faa7ea2e52e",
+      "file": "blocks/859e25b150174f90834c10616b137f9eeac3a9476a433e4e0adb1faa7ea2e52e.json",
+      "raw_sha256": "9383925a90aa2a410e68680eccc04fb94558b614e7be1e191226f991bdae36ce",
+      "frame_hash": "70d43cb563720093ac077cbe44525dba8dbf1c623fbc786d5765b2b8cdb5b567",
+      "context_frames": [
+        "70d43cb563720093ac077cbe44525dba8dbf1c623fbc786d5765b2b8cdb5b567"
       ]
     },
     {
