@@ -5681,3 +5681,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cdb8c0f1a5cb8f95ca952551dcd5a5c43472289b2cbbf7c5ee1f19779929688f.png)
 [Contexto 8](../../assets/originals/1509a9babd2d632a8edb1bcdb4081d77918c3aef3507904781dd732c3ea8316c.png)
 
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/92df095a677d51980e83c4093da831bca67e73efb35d32268350c7a2cc1368f1.png)
+
+```text
+SiriusBar, [2026.12.18 17:29]
+[ Foto ]
+
+SiriusBar, [2026.12.18 17:29]
+Últimos dias para aproveitar..
+
+Davi, [2026.12.18 17:30]
+[ Foto ]
+
+Miguel, [2026.12.18 17:30]
+Então como é que julgamos se um local é adequado para publicidade ao ar livre não podemos simplesmente ver um espaço vazio e achar que já dá para instalar
+
+Davi, [2026.12.18 17:31]
+Olá a todos, sou o Davi. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Miranda, [2026.12.18 17:31]
+Olá a todos! 👋😊
+Sou a Cândida 🎉 Hoje recrutei com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Recompensa de comissão por convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+💵 Bónus de gestor: 100 USDT
+
+O meu amigo obteve 5 dias de acesso T5: 63+63+63+63+63=315 USDT
+
+Agradeço especialmente ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Miranda, [2026.12.18 17:31]
+[ Foto ]
+
+Francisco, [2026.12.18 17:33]
+Claro que não se pode julgar assim primeiro é preciso observar o ambiente à volta por exemplo se há instalações comerciais nas proximidades se a estrada é movimentada e se a linha de visão é facilmente obstruída
+
+A.D, [2026.12.18 17:36]
+Também é preciso considerar o ângulo de exposição do painel publicitário se as pessoas que passam não conseguirem ver bem mesmo que o local seja bom o efeito da publicidade também pode ser afetado
+
+Davi, [2026.12.18 17:38]
+[ Foto ]
+
+Davi, [2026.12.18 17:38]
+Já preparei as contas TIMI MALL dos novos membros da equipa.
+
+Miguel, [2026.12.18 17:40]
+Assim visto a avaliação preliminar é mais complicada do que eu pensava será que nós parceiros comuns também podemos participar na procura destes locais
+
+Miss Cunha, [2026.12.18 17:40]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Balde, [2026.12.18 17:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1509a9babd2d632a8edb1bcdb4081d77918c3aef3507904781dd732c3ea8316c.png)
+[Contexto 2](../../assets/originals/fb3724def14e9037010d8ea908065b8d2fe9b30711d33598700a0d900268ca33.png)
+[Contexto 3](../../assets/originals/0f68e6ba110f1b118e5f54cd16a078a89c27eeede6cc5c3ac08160c2d4208d1f.png)
+[Contexto 4](../../assets/originals/fff8dfc7fed78f9c6ba9cf90e2e315ed21956906653000b6e9a6781d4add9360.png)
+[Contexto 5](../../assets/originals/e8bd17b0ebefd79f9e82ac223b983bceedcb28ab67ea328c281cf52741327ca5.png)
+[Contexto 6](../../assets/originals/403866e81d981d962f8570511a9fcb655bde3be80921cf6609bfcc25c095efc1.png)
+[Contexto 7](../../assets/originals/f48e0d173c912029573c9345d1f5a9e30a3fb037f7aa383c6c8cc64a056212ce.png)
+[Contexto 8](../../assets/originals/92df095a677d51980e83c4093da831bca67e73efb35d32268350c7a2cc1368f1.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/a4ec43f2d85080701d64891d6fe49da7080e68b1f2f9bf403dad09d6c6dc45d9.png)
+
+```text
+Stephanie, [2026.12.18 17:27]
+[ Foto ]
+
+Davi, [2026.12.18 17:28]
+[ Foto ]
+
+Davi, [2026.12.18 17:29]
+A comissão de convite e a comissão extra de 50% já chegaram. O meu amigo também tem 5 dias de rendimentos do dispositivo T5 e tornou-se parceiro oficial TIMI.
+
+SiriusBar, [2026.12.18 17:29]
+[ Foto ]
+
+SiriusBar, [2026.12.18 17:29]
+Últimos dias para aproveitar..
+
+Davi, [2026.12.18 17:30]
+[ Foto ]
+
+Miguel, [2026.12.18 17:30]
+Então como é que julgamos se um local é adequado para publicidade ao ar livre não podemos simplesmente ver um espaço vazio e achar que já dá para instalar
+
+Davi, [2026.12.18 17:31]
+Olá a todos, sou o Davi. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92df095a677d51980e83c4093da831bca67e73efb35d32268350c7a2cc1368f1.png)
+[Contexto 2](../../assets/originals/23d718d137e52d16fb3431f0bcdb37bda061938d1355c0e48681dff2d7a08429.png)
+[Contexto 3](../../assets/originals/3f2179d0ba32f336ffd43fc7d2b2fa0b3cbea5381b3fc3686c5ac017e715f8e6.png)
+[Contexto 4](../../assets/originals/39b5317323839023aa098632e8f2628ae46e48f0720421edfcf89545271818c7.png)
+[Contexto 5](../../assets/originals/7b3dbabee9d11556fc573f2014790fe1159355cad064bcd640f693ea3e271624.png)
+[Contexto 6](../../assets/originals/61165b639ee556bf98bfc05a68041e68f639ef9f007ceb33d4ba54a0948b2a24.png)
+[Contexto 7](../../assets/originals/2a6e0506dd7e46575a4f38089b63ff3a4a2b033356efd664ec58573df2af86fc.png)
+[Contexto 8](../../assets/originals/a4ec43f2d85080701d64891d6fe49da7080e68b1f2f9bf403dad09d6c6dc45d9.png)
+
