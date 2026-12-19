@@ -6575,3 +6575,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/71a54c14ec8ca083187d587ce93fec62ba518e8f5f4cec947a321e11d3cbf73c.png)
 [Contexto 8](../../assets/originals/1d8d16e694f9775cdf8df29b3b192387bd9bbbe6ae61c7c7094da9cb6d19ffdf.png)
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/4818254f90712493ca5c69ab3edb245bacd1a9a49f4b36ccd1d757161749849a.png)
+
+```text
+Iolanda Gomes, [2026.12.18 16:16]
+[ Foto ]
+
+Aldegunda, [2026.12.18 16:16]
+[ Foto ]
+
+Neusa, [2026.12.18 16:16]
+1.07
+
+Mary B., [2026.12.18 16:16]
+1 46
+
+vanessa, [2026.12.18 16:16]
+[ Foto ]
+
+mirianmac, [2026.12.18 16:16]
+1,43 obrigada!!
+
+Braz, [2026.12.18 16:16]
+1.11
+obrigada
+
+costa, [2026.12.18 16:16]
+[ Foto ]
+
+Eduardo, [2026.12.18 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d8d16e694f9775cdf8df29b3b192387bd9bbbe6ae61c7c7094da9cb6d19ffdf.png)
+[Contexto 2](../../assets/originals/ce4ba9ce7c9307946a05e91772f8c898befc83ea0ec6efc49e4ce1e969b6a194.png)
+[Contexto 3](../../assets/originals/1daacedd95c82a1b975a96015259608a609345a480ece75819b931ad206aa420.png)
+[Contexto 4](../../assets/originals/e4ed7f6dd12afed6056eb5b4b6e2e017a59dff506fdc066e67417c9f062555df.png)
+[Contexto 5](../../assets/originals/f0f7c0694715f17b1c9837a0d3de8aa7d42d929636b35540c5ad767deb3ad18c.png)
+[Contexto 6](../../assets/originals/0c0778fffa1ad9e29028bd80f2b376bb6cf5b996759a0de74e4bc52a143a1a28.png)
+[Contexto 7](../../assets/originals/6d21c1e0493556519de94c3508ca246e507cf8a5f484a592e0c99b943247e2da.png)
+[Contexto 8](../../assets/originals/4818254f90712493ca5c69ab3edb245bacd1a9a49f4b36ccd1d757161749849a.png)
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/d853c9567378b07e6195c74d1bdd5fa7d58df0aff3268bfe492620e052e96881.png)
+
+```text
+vanessa, [2026.12.18 16:16]
+1,34
+
+Marta, [2026.12.18 16:16]
+[ Foto ]
+
+nunes, [2026.12.18 16:16]
+Obrigado Teodoro
+
+Marcos H fonseca silva, [2026.12.18 16:16]
+Obrigado!
+
+melo, [2026.12.18 16:16]
+[ Foto ]
+
+Thailla, [2026.12.18 16:16]
+1.45 👏🏻
+
+Iolanda Gomes, [2026.12.18 16:16]
+[ Foto ]
+
+Aldegunda, [2026.12.18 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4818254f90712493ca5c69ab3edb245bacd1a9a49f4b36ccd1d757161749849a.png)
+[Contexto 2](../../assets/originals/8a026dbba98f9a5cd14fb22c752482900a3bb1b8d17a0fef6c5af6b61e85cae6.png)
+[Contexto 3](../../assets/originals/188659187203e8ee686e68c817d2fb09f9e22b847f096daf5aa6710b9ace2c4a.png)
+[Contexto 4](../../assets/originals/9d7217118f8f50f1c624081d87c4c4e10562a1561834ef0e901168d45287094b.png)
+[Contexto 5](../../assets/originals/95812fab9c7ce06b1f64e8c680b58b3f4286a009d667e4670b2b594e498da121.png)
+[Contexto 6](../../assets/originals/fcbc669027ede3ae2328e88a24524ed4b59f90b75b62ccc88c91d374b2e7472d.png)
+[Contexto 7](../../assets/originals/989fabbad1ca5d3b41052c6236b34f6d5f52b795bb0316c95379535e91ef8f5b.png)
+[Contexto 8](../../assets/originals/d853c9567378b07e6195c74d1bdd5fa7d58df0aff3268bfe492620e052e96881.png)
+
