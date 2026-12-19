@@ -1,10 +1,22 @@
 {
-  "at": "2026-12-19T05:16:24.445180",
+  "at": "2026-12-19T06:57:21.484785",
   "mode": "text_only",
-  "shift": "FECHO DIARIO (00:00)",
+  "shift": "RECUPERACAO_18_LOADER_NATIVO",
   "target_date": "2026-12-18",
   "collector_version": 6,
   "channels": {
+    "TIMI-68": {
+      "complete": false,
+      "reason": "leitura nativa por lotes",
+      "read_complete": false,
+      "scan_key": "47e93b49a9a94f5d18e81053974e76f523cbe97a9025111b3a69dee79040b8e6",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 1,
+      "native_text_complete": false,
+      "native_message_copy_complete": false,
+      "normal_message_copy_complete": false
+    },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
       "read_complete": true,
@@ -141,23 +153,6 @@
       "native_message_copy_complete": true,
       "normal_message_copy_complete": true
     },
-    "TIMI-68": {
-      "complete": false,
-      "reason": "erro RuntimeError",
-      "read_complete": false,
-      "scan_key": "43bab808fd1fd91f0fcfab98881ffa2d7226344ee0d4ccf66cf3c758611dba4f",
-      "frames": 6,
-      "native_blocks": 1,
-      "native_error_count": 1,
-      "native_text_complete": false,
-      "native_message_copy_complete": false,
-      "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY",
-      "draft_exported": true,
-      "native_published": true,
-      "archive": "knowledge_base/messages/43bab808fd1fd91f0fcfab98881ffa2d7226344ee0d4ccf66cf3c758611dba4f/index.md",
-      "remote_commit": "ecad762f2585ba93fc23ff66cea4ee1c7cd08c90"
-    },
     "TIMI--NO.08": {
       "complete": false,
       "reason": "erro RuntimeError",
@@ -177,7 +172,7 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_published",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "37e6f6a852460e9d4747a56e84aaa09cc3dc4012cdb66a4d63cc0eb0a00811d6",
@@ -187,21 +182,19 @@
     "e2ebb83515426cf87bfcfce5860485460ae219aeb06f7d478c7d5db0227b153e",
     "235c723d84bd40671d58a0ba57c68bc03438195cff86511c938e99a9466b9c46",
     "79bf3c3264cad2b7126640b28900cdcd8c1376437fb6d02c81225eebf9f0a0a0",
-    "4fb1ae747bbb447a658014e32de0fb67d8bab23c74e38d9db0fa901e6340139e",
-    "43bab808fd1fd91f0fcfab98881ffa2d7226344ee0d4ccf66cf3c758611dba4f",
-    "038b5503f16e3ff40d08c703d118909f0088a499c7475d02844a94c810738e7c"
+    "4fb1ae747bbb447a658014e32de0fb67d8bab23c74e38d9db0fa901e6340139e"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 4,
-    "native_copy_seconds": 21.783,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 2.783,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 472.64,
-    "native_batch_elapsed_seconds": 39.079,
-    "native_batch_views": 4,
-    "native_batch_messages": 14
+    "elapsed_seconds": 99.062,
+    "native_batch_elapsed_seconds": 9.438,
+    "native_batch_views": 1,
+    "native_batch_messages": 2
   },
   "purpose": null,
   "scope_id": null,
@@ -2053,11 +2046,28 @@
       "captured_at": "2026-12-19T05:08:58.000013"
     },
     {
+      "scan_key": "43bab808fd1fd91f0fcfab98881ffa2d7226344ee0d4ccf66cf3c758611dba4f",
+      "channel": "TIMI-68",
+      "frames": 6,
+      "captured_at": "2026-12-19T05:09:52.546767"
+    },
+    {
       "scan_key": "6bb749cbe2eb23521ec5fc52ceccdba355a2e5ef1ff26727bfbc6e854c85c55e",
       "channel": "TIMI--NO.08",
       "frames": 53,
       "captured_at": "2026-12-19T04:03:45.532297"
+    },
+    {
+      "scan_key": "038b5503f16e3ff40d08c703d118909f0088a499c7475d02844a94c810738e7c",
+      "channel": "TIMI--NO.08",
+      "frames": 54,
+      "captured_at": "2026-12-19T04:03:45.532297"
+    },
+    {
+      "scan_key": "47e93b49a9a94f5d18e81053974e76f523cbe97a9025111b3a69dee79040b8e6",
+      "channel": "TIMI-68",
+      "frames": 1,
+      "captured_at": "2026-12-19T06:57:08.234374"
     }
-  ],
-  "latest_native_commit": "e5989e12f12e0d5eccdcdd02f18ec79816a4c6d2"
+  ]
 }
