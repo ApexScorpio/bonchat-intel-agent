@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T00:16:45.318799",
+  "at": "2026-12-19T00:17:17.204282",
   "mode": "text_only",
   "shift": "RECUPERACAO_17_ANIMACAO_NATIVA",
   "target_date": "2026-12-17",
@@ -156,7 +156,7 @@
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "grupo/conta não confirmado",
       "read_complete": false,
       "scan_key": "5e3c6f2ae111d54ef11e881ddb579722708b44c10ae8ec230a1a278c691fbb41",
       "frames": 315,
@@ -169,7 +169,7 @@
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_partial",
   "native_message_copy_complete": false,
   "scans": [
     "ca28ec74cf0207233079f4e71c89bd545a7a8a9ef9258feb5e48521333671e65",
@@ -188,7 +188,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 1054.093
+    "elapsed_seconds": 1085.984
   },
   "purpose": null,
   "scope_id": null,
