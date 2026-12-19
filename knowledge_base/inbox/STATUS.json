@@ -1,21 +1,26 @@
 {
-  "at": "2026-12-19T01:53:32.543647",
+  "at": "2026-12-19T01:54:13.523300",
   "mode": "text_only",
   "shift": "RECUPERACAO_17_ADAPTATIVA",
   "target_date": "2026-12-17",
   "collector_version": 6,
   "channels": {
     "TIMI-68": {
-      "complete": false,
-      "reason": "leitura nativa por lotes",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "7464c601b93eddc84f2c8b85bc0d37a9e52ef4d8d404e18be91ed4db690d8c3b",
       "frames": 933,
-      "native_blocks": 132,
-      "native_error_count": 0,
-      "native_text_complete": false,
-      "native_message_copy_complete": false,
-      "normal_message_copy_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 4064.954,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/7464c601b93eddc84f2c8b85bc0d37a9e52ef4d8d404e18be91ed4db690d8c3b/index.md",
+      "remote_commit": "14ef74807964f41eb3865a8baa31d89c178a2080",
+      "native_message_copy_complete": true,
+      "normal_message_copy_complete": true
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -178,7 +183,8 @@
     "3664fb5cca30bfa0f97469eb96a14c1258f784bf695a92e66d0a1e34730a47e8",
     "96374f44a2cdac62665837a9a82fb4b805b073696bcafb34f32a4cfe9004c0d6",
     "42a181e17d6cab0c97e8c8c799603a5ce4fff6228c12c2789423872b959b1557",
-    "2503d991dc64a422e681b72b87e180f4c94b5b8735016973a46d8617b2e5384c"
+    "2503d991dc64a422e681b72b87e180f4c94b5b8735016973a46d8617b2e5384c",
+    "7464c601b93eddc84f2c8b85bc0d37a9e52ef4d8d404e18be91ed4db690d8c3b"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -187,7 +193,7 @@
     "native_copy_seconds": 293.658,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 4065.203,
+    "elapsed_seconds": 4106.188,
     "native_batch_elapsed_seconds": 2709.364,
     "native_batch_views": 647,
     "native_batch_messages": 1601
@@ -1884,13 +1890,7 @@
       "channel": "TIMI-68",
       "frames": 891,
       "captured_at": "2026-12-18T00:29:42.979040"
-    },
-    {
-      "scan_key": "7464c601b93eddc84f2c8b85bc0d37a9e52ef4d8d404e18be91ed4db690d8c3b",
-      "channel": "TIMI-68",
-      "frames": 933,
-      "captured_at": "2026-12-18T00:29:42.979040"
     }
   ],
-  "latest_native_commit": "18e3c70e2de6b03c9694cda42edcfad2c96c6e62"
+  "latest_native_commit": "14ef74807964f41eb3865a8baa31d89c178a2080"
 }
