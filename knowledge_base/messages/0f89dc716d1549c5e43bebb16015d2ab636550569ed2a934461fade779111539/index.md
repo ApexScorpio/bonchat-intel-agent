@@ -10476,3 +10476,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7ce9a03adceb83c9b319bed2635b739fed7c22d0e4436e2f4c301b5122e24b00.png)
 [Contexto 8](../../assets/originals/a75b02a8c79cc0646462f92f5aa5ec4aebc2309392ef9b45828d3c61ddb829d9.png)
 
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/7b0b072e035ec80227748ce64f700f0b6cb5cd9cfa84ece51597b13c175b20d1.png)
+
+```text
+TIMI, [2026.12.17 12:47]
+[ Vídeo ]
+
+Pedro Esteves, [2026.12.17 12:48]
+boas
+
+William, [2026.12.17 12:48]
+[ Foto ]
+
+William, [2026.12.17 12:48]
+Bom dia a todos
+
+Lenia, [2026.12.17 12:50]
+[ Foto ]
+
+Lenia, [2026.12.17 12:50]
+bom dia 😊
+
+Sílvia Diogo, [2026.12.17 12:53]
+[ Foto ]
+
+Nini, [2026.12.17 12:58]
+.
+
+Silva, [2026.12.17 12:59]
+bom dia
+
+Grazielle Chaves, [2026.12.17 13:03]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.17 13:03]
+Bom dia, hoje obtive mais uma retirada feita com sucesso
+
+Grazielle Chaves, [2026.12.17 13:03]
+Obrigado Theodore e obrigado timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a75b02a8c79cc0646462f92f5aa5ec4aebc2309392ef9b45828d3c61ddb829d9.png)
+[Contexto 2](../../assets/originals/5f082330914143a787081f77bd109879547e1eadea21589eeb97ad88bbf4fcb9.png)
+[Contexto 3](../../assets/originals/f7aec49f20677b8712bae96ac2d4e5bc50180148ad2d5472a624e0cafe33d7fb.png)
+[Contexto 4](../../assets/originals/1d7b72f81cecba664c54b7992c7eb1307e99962bbc468ed9631dbb5ad500a47c.png)
+[Contexto 5](../../assets/originals/e5fb920c491bdbc7d9d84894e22445280a74f91dd585db123715fc77bce70d1b.png)
+[Contexto 6](../../assets/originals/d4cb489c2ed5a7619ae84d86a0ba0c1702de74e525dc00dccc75dc889488d06a.png)
+[Contexto 7](../../assets/originals/756193728cdc825f153e24d831541c80e1050e7cae286ef53595af249cd3ba12.png)
+[Contexto 8](../../assets/originals/fe55c49da0f078bd3c316f07a60c80afb26ca93b83d466397c3ab82400be6eae.png)
+[Contexto 9](../../assets/originals/7b0b072e035ec80227748ce64f700f0b6cb5cd9cfa84ece51597b13c175b20d1.png)
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/b98c71ad825923d323ff98c5ec07bc8cc39ab6ee9c11efa0fea74019a2b31035.png)
+
+```text
+Rita, [2026.12.17 12:13]
+[ Foto ]
+
+Pedro Valente, [2026.12.17 12:13]
+levantamento com sucesso
+
+Rita, [2026.12.17 12:14]
+Ajudei o meu colega a comprar o dispositivo T5, e ele conseguiu juntar-se ao TIMI sem problemas como parceiro TIMI, para gerar rendimentos no TIMI e usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Rita, [2026.12.17 12:16]
+[ Foto ]
+
+Rita, [2026.12.17 12:16]
+Olá a todos, sou a Rita. Acabei de convidar 1 colega para se juntar ao TIMI e tornar-se membro da minha equipa.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu colega recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+diego, [2026.12.17 12:20]
+Bom-dia timi
+
+diego, [2026.12.17 12:21]
+parabéns
+
+kerollen Ramos, [2026.12.17 12:30]
+Bom dia
+
+Juninho, [2026.12.17 12:31]
+bom dia
+
+Rick, [2026.12.17 12:37]
+[ Foto ]
+
+Rick, [2026.12.17 12:37]
+levantamento bem sucedido
+
+Guilherme, [2026.12.17 12:44]
+boas
+
+TIMI, [2026.12.17 12:47]
+[ Vídeo ]
+
+Pedro Esteves, [2026.12.17 12:48]
+boas
+
+William, [2026.12.17 12:48]
+[ Foto ]
+
+William, [2026.12.17 12:48]
+Bom dia a todos
+
+Lenia, [2026.12.17 12:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7b0b072e035ec80227748ce64f700f0b6cb5cd9cfa84ece51597b13c175b20d1.png)
+[Contexto 2](../../assets/originals/c1a07fd610e3de56bdb4c2e1fa049fb5a28de8b1b8d7e3f4c75adb7570ac285d.png)
+[Contexto 3](../../assets/originals/94ba3a22980da2d4c3901cdedbf3c7778a1eb8b5bcf5f3e73665f4310de9cba5.png)
+[Contexto 4](../../assets/originals/8e571cad5c17d67d256ff963990014f33d6c45e5310d9b8cd468ec626db569db.png)
+[Contexto 5](../../assets/originals/86912cf7cb0955d88b4df37406b10a8a3ec6dc9c82c0782b6c536f59ef62715a.png)
+[Contexto 6](../../assets/originals/9f41505896d66d8b65f5c0ba043c988bb45ee7d552da0fa02512af097c209f4b.png)
+[Contexto 7](../../assets/originals/cf52fa132a5fb2eeee071dd93de058c5f54102348738df538f11ebf737da48aa.png)
+[Contexto 8](../../assets/originals/b98c71ad825923d323ff98c5ec07bc8cc39ab6ee9c11efa0fea74019a2b31035.png)
+
