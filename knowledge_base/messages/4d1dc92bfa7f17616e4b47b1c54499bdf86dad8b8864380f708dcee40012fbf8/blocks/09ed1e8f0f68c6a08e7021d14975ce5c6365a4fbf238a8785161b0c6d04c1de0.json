@@ -1,0 +1,122 @@
+{
+  "raw_text": "Marcela, [2026.12.18 20:58]\r\nNAO PRECISA MANDA PRESENTE\r\nnem qualquer saudação\r\n\r\nAnna, [2026.12.18 20:58]\r\nGente pelo amor de Deus\r\n\r\nMarcela, [2026.12.18 20:58]\r\nNAO PRECISA MANDA PRESENTE\r\nnem qualquer saudação\r\n\r\nAnna, [2026.12.18 20:58]\r\nVocês sabem ler ?\r\n\r\nMarcela, [2026.12.18 20:58]\r\nNAO PRECISA MANDA PRESENTE\r\nnem qualquer saudação\r\n\r\nAlgarvio29, [2026.12.18 20:58]\r\nOk\r\n\r\nMarcela, [2026.12.18 20:58]\r\nNAO PRECISA MANDA PRESENTE\r\nnem qualquer saudação\r\n\r\nCláudia, [2026.12.18 20:58]\r\nBoa Noite !\r\n\r\nMarcela, [2026.12.18 20:58]\r\nNAO PRECISA MANDA PRESENTE\r\nnem qualquer saudação\r\n\r\nMarcela, [2026.12.18 20:58]\r\nNAO PRECISA MANDA PRESENTE\r\nnem qualquer saudação",
+  "raw_sha256": "6f28351a889d7418049d6343e1665a75ce37fd8fe1398fadd4fe0e8955561e53",
+  "native_headers": [
+    {
+      "author": "Marcela",
+      "date": "2026-12-18",
+      "time": "20:58",
+      "offset": 0
+    },
+    {
+      "author": "Anna",
+      "date": "2026-12-18",
+      "time": "20:58",
+      "offset": 82
+    },
+    {
+      "author": "Marcela",
+      "date": "2026-12-18",
+      "time": "20:58",
+      "offset": 135
+    },
+    {
+      "author": "Anna",
+      "date": "2026-12-18",
+      "time": "20:58",
+      "offset": 217
+    },
+    {
+      "author": "Marcela",
+      "date": "2026-12-18",
+      "time": "20:58",
+      "offset": 264
+    },
+    {
+      "author": "Algarvio29",
+      "date": "2026-12-18",
+      "time": "20:58",
+      "offset": 346
+    },
+    {
+      "author": "Marcela",
+      "date": "2026-12-18",
+      "time": "20:58",
+      "offset": 384
+    },
+    {
+      "author": "Cláudia",
+      "date": "2026-12-18",
+      "time": "20:58",
+      "offset": 466
+    },
+    {
+      "author": "Marcela",
+      "date": "2026-12-18",
+      "time": "20:58",
+      "offset": 510
+    },
+    {
+      "author": "Marcela",
+      "date": "2026-12-18",
+      "time": "20:58",
+      "offset": 592
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    613,
+    214
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-19T08:45:08.233796",
+  "clipboard_owner_pid": 56676,
+  "selected_messages": 10,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 10,
+      "visible_controls": 9,
+      "begin_elapsed_seconds": 1.8465098000597209,
+      "frame_hash": "99e810a6a078f2f21b5ff534b3c45c276f20f9ec8fd0fd7254217e50b0adf12f"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.8550460999831557,
+  "elapsed_seconds": 6.3999178998637944,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "1a498b858593e7755f845921f6d3893fc18465ba100dead6547d499fcf8d0467",
+    "after_sha256": "1a498b858593e7755f845921f6d3893fc18465ba100dead6547d499fcf8d0467"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "99e810a6a078f2f21b5ff534b3c45c276f20f9ec8fd0fd7254217e50b0adf12f",
+      "original_sha256": "02725ff6367760666fa64d37c0d95b76fb0347de0bd1fc2e7b478438b87cc81f"
+    }
+  ],
+  "frame_hash": "99e810a6a078f2f21b5ff534b3c45c276f20f9ec8fd0fd7254217e50b0adf12f",
+  "original_sha256": "02725ff6367760666fa64d37c0d95b76fb0347de0bd1fc2e7b478438b87cc81f",
+  "scan_key": "4d1dc92bfa7f17616e4b47b1c54499bdf86dad8b8864380f708dcee40012fbf8",
+  "block_id": "09ed1e8f0f68c6a08e7021d14975ce5c6365a4fbf238a8785161b0c6d04c1de0",
+  "inherited_from_scan": "b0cb88f9a2cb119c0d3718628cc9f8fd6c2860227c7481ba1289f2d82ce71e92",
+  "context_images": [
+    {
+      "frame_hash": "99e810a6a078f2f21b5ff534b3c45c276f20f9ec8fd0fd7254217e50b0adf12f",
+      "original_sha256": "02725ff6367760666fa64d37c0d95b76fb0347de0bd1fc2e7b478438b87cc81f",
+      "image": "knowledge_base/assets/originals/02725ff6367760666fa64d37c0d95b76fb0347de0bd1fc2e7b478438b87cc81f.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/02725ff6367760666fa64d37c0d95b76fb0347de0bd1fc2e7b478438b87cc81f.png",
+  "context_image_kind": "conversation_screenshot"
+}
