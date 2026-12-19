@@ -4244,3 +4244,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c3afc7a1c11217072135978fec5b1a9f1c4a90737ce768844b9693899e02248b.png)
 [Contexto 8](../../assets/originals/c51928fbf539fbc9afeed6e875caf0565e8a146ca435928a24a301c7e097df7e.png)
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/b3fc20dd4ad73873ecce28ccc47233a91015b5174a29388160f18b8b62982a01.png)
+
+```text
+Belmira, [2026.12.18 16:20]
+Convidei um amigo a comprar o dispositivo T5 e a juntar-se ao TIMI. Assim, não só recebo a recompensa da comissão de convite, como também a recompensa extra de 50% sobre a comissão, e o meu amigo ainda recebe 7 dias de rendimentos do dispositivo T6.
+
+Belmira, [2026.12.18 16:21]
+[ Foto ]
+
+Belmira, [2026.12.18 16:21]
+Olá a todos, sou a Belmira. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Custódio, [2026.12.18 16:23]
+[ Foto ]
+
+Custódio, [2026.12.18 16:54]
+[ Foto ]
+
+Custódio, [2026.12.18 16:54]
+Está tudo pronto.
+
+António, [2026.12.18 17:00]
+Sou o António e hoje consegui recrutar com sucesso 1 novo membro para a equipa,
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+António, [2026.12.18 17:00]
+[ Foto ]
+
+Inácio, [2026.12.18 17:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c51928fbf539fbc9afeed6e875caf0565e8a146ca435928a24a301c7e097df7e.png)
+[Contexto 2](../../assets/originals/b5ea3cb2b65dac7a30382dc771862246805138251e5aba0818ba671f16769ce0.png)
+[Contexto 3](../../assets/originals/8304c70ffcc2153039bc5499f5091dec8089a3c2f89e1dcfab7ec7474d0435a4.png)
+[Contexto 4](../../assets/originals/fe16378b73363dbec7664f24b8a1de8c4f5f0e34367ad91e1ffb2e419440b618.png)
+[Contexto 5](../../assets/originals/3a61a799f575920ed91177cffc30a235ce26d3d6c581408d203bfa216c334f07.png)
+[Contexto 6](../../assets/originals/4d574ee24f5c0caca9b9f5e019cfc463bd778a65d9060253d99234836b462b18.png)
+[Contexto 7](../../assets/originals/f4476fdd8a25b996db4c8887aeac724b27cf6e919374bd21e83401e03b4cb935.png)
+[Contexto 8](../../assets/originals/b3fc20dd4ad73873ecce28ccc47233a91015b5174a29388160f18b8b62982a01.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/c6b91a3eeddd6229f070f6952c7d216a471b77e8a5bfeec175d1f15b47b531fb.png)
+
+```text
+Jacinto, [2026.12.18 15:37]
+Olá a todos, sou o Jacinto. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.18 15:57]
+[ Vídeo ]
+
+carla, [2026.12.18 15:59]
+[ Foto ]
+
+TIMI, [2026.12.18 16:01]
+[ Vídeo ]
+
+joão miguel, [2026.12.18 16:09]
+boas
+
+TIMI, [2026.12.18 16:11]
+[ Vídeo ]
+
+TIMI, [2026.12.18 16:11]
+[ Vídeo ]
+
+Algarvio29, [2026.12.18 16:20]
+Ora boas
+
+Belmira, [2026.12.18 16:20]
+[ Foto ]
+
+Belmira, [2026.12.18 16:20]
+Convidei um amigo a comprar o dispositivo T5 e a juntar-se ao TIMI. Assim, não só recebo a recompensa da comissão de convite, como também a recompensa extra de 50% sobre a comissão, e o meu amigo ainda recebe 7 dias de rendimentos do dispositivo T6.
+
+Belmira, [2026.12.18 16:21]
+[ Foto ]
+
+Belmira, [2026.12.18 16:21]
+Olá a todos, sou a Belmira. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Custódio, [2026.12.18 16:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b3fc20dd4ad73873ecce28ccc47233a91015b5174a29388160f18b8b62982a01.png)
+[Contexto 2](../../assets/originals/6c9684dd4ba2e0a7cec0ae04d7ba48f0e3696994f6149f3aad1f4b177f20a7e0.png)
+[Contexto 3](../../assets/originals/418ec66790d98dd728f3807ff414fe790f473d8761c5496c56fed2540c0deb0f.png)
+[Contexto 4](../../assets/originals/47d1515750c49a6ae714d2b52af2939ce7d08b264dcdeac6dd533e60c3b7311f.png)
+[Contexto 5](../../assets/originals/7da529a0ff7bb2168d84964fea79e4f028b0c2c1db135d72fd1f67bba6a42c51.png)
+[Contexto 6](../../assets/originals/f473552740e05f3f4e413e05df6a7cfa9f0cc03e838d480b16a7da017aac8bb1.png)
+[Contexto 7](../../assets/originals/2d592925bccb31251d727d6908bcd56c5226470065042901662d441abd1cd4c6.png)
+[Contexto 8](../../assets/originals/c6b91a3eeddd6229f070f6952c7d216a471b77e8a5bfeec175d1f15b47b531fb.png)
+
