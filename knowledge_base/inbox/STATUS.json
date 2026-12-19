@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T04:49:40.318484",
+  "at": "2026-12-19T04:50:07.729891",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-18",
@@ -169,7 +169,11 @@
       "native_text_complete": false,
       "native_message_copy_complete": false,
       "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
+      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY",
+      "draft_exported": true,
+      "native_published": true,
+      "archive": "knowledge_base/messages/c000bc647eb2fb6dba484c74ae80cc59d5fe770659da9fdc492c55f101eea102/index.md",
+      "remote_commit": "096ccdc06b48e323b6e3ff71781b59e906c93b8e"
     }
   },
   "complete": false,
@@ -184,7 +188,8 @@
     "057cc848e7ccb563e375c98c55e8ef77b2d197e78711958972248c0f1621a6d0",
     "e2ebb83515426cf87bfcfce5860485460ae219aeb06f7d478c7d5db0227b153e",
     "79bf3c3264cad2b7126640b28900cdcd8c1376437fb6d02c81225eebf9f0a0a0",
-    "c904a103215d76115e7cf682d3fceadf766f329ef7c0bee88a5710b1dbe48795"
+    "c904a103215d76115e7cf682d3fceadf766f329ef7c0bee88a5710b1dbe48795",
+    "c000bc647eb2fb6dba484c74ae80cc59d5fe770659da9fdc492c55f101eea102"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -193,7 +198,7 @@
     "native_copy_seconds": 138.874,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 1707.734,
+    "elapsed_seconds": 1735.141,
     "native_batch_elapsed_seconds": 731.586,
     "native_batch_views": 126,
     "native_batch_messages": 292
@@ -2004,13 +2009,7 @@
       "channel": "TIMI--NO.08",
       "frames": 49,
       "captured_at": "2026-12-19T04:03:45.532297"
-    },
-    {
-      "scan_key": "c000bc647eb2fb6dba484c74ae80cc59d5fe770659da9fdc492c55f101eea102",
-      "channel": "TIMI--NO.08",
-      "frames": 50,
-      "captured_at": "2026-12-19T04:03:45.532297"
     }
   ],
-  "latest_native_commit": "a45285416667eb26570f5e95540affbb7ea2a030"
+  "latest_native_commit": "096ccdc06b48e323b6e3ff71781b59e906c93b8e"
 }
