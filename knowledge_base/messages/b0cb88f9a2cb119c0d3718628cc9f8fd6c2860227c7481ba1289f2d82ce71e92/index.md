@@ -8299,3 +8299,288 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/61a66f5e6e924a3df2676286d00d6e13dd7e1c2d9db3f6113ea87f84be8ddedb.png)
 [Contexto 8](../../assets/originals/4224ea7f7295c933a3cfbe306089958b3acac89265be4b489a230265842699a7.png)
 
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/11d41f437428791946c4a1453589eaebb6c2ec14dd9f10a1eee2f42daa73348a.png)
+
+```text
+ANGELINA GOMEZ, [2026.12.18 16:02]
+😎
+
+Dayanne H Silva, [2026.12.18 16:02]
+Sim
+
+Djamila, [2026.12.18 16:02]
+sim
+
+Angela Sousa, [2026.12.18 16:02]
+Sim
+
+MORETTO, [2026.12.18 16:02]
+sim
+
+tom, [2026.12.18 16:02]
+sim
+
+Fabiano, [2026.12.18 16:02]
+sim
+
+Iolanda V., [2026.12.18 16:02]
+sim
+
+Marquinhos95, [2026.12.18 16:02]
+Sim
+
+Amadeu, [2026.12.18 16:02]
+sim
+
+Vaneide, [2026.12.18 16:02]
+sim
+
+Conceição, [2026.12.18 16:02]
+Sim
+
+Jefferson, [2026.12.18 16:02]
+excelente!
+
+Azorianguy, [2026.12.18 16:02]
+sim
+
+Fernanda, [2026.12.18 16:02]
+som
+
+Jesus, [2026.12.18 16:02]
+sim
+
+Maria Esteves, [2026.12.18 16:02]
+Sim
+
+ANELIZA RODRIGUES, [2026.12.18 16:02]
+Sim
+
+Edu, [2026.12.18 16:02]
+sim
+
+Rainha, [2026.12.18 16:02]
+Sim
+
+Andreia B., [2026.12.18 16:02]
+sim
+
+Ana María, [2026.12.18 16:02]
+sim
+
+Alessandra, [2026.12.18 16:02]
+sim
+
+TIMI, [2026.12.18 16:02]
+Este ano é diferente de 2025. Após um ano de desenvolvimento, cada vez mais parceiros começaram a ter a sua própria equipa, e também vimos muitos parceiros que antes não tinham experiência de gestão a crescer passo a passo até se tornarem excelentes líderes de equipa.
+
+TIMI, [2026.12.18 16:02]
+Foi precisamente devido ao esforço e à dedicação de todos ao longo deste ano que o diretor-geral Jonathan planeou especialmente solicitar um lote de recompensas de fim de ano para distinguir os parceiros excelentes.
+
+TIMI, [2026.12.18 16:03]
+Plano de recompensas de fim de ano de 2026:
+
+Prémio Anual de Melhor Gestor: 400 000 USDT (número de vagas a definir)
+
+Prémio Anual de Melhor Proatividade: 20 000 USDT (3 pessoas)
+
+Prémio Anual de Melhor Equipa: 8 000 USDT (5 pessoas)
+
+Prémio Anual de Melhor Agente: 2 000 USDT (20 pessoas)
+
+Prémio Anual de Melhor Líder do MALL: 1 000 USDT (30 pessoas)
+
+TIMI, [2026.12.18 16:03]
+Já repararam que esta avaliação de fim de ano não se concentra apenas nos gestores, mas também nos agentes, nos líderes de equipa e nos parceiros comuns que se destacaram pela sua proatividade?
+
+TIMI, [2026.12.18 16:04]
+Talvez alguns parceiros pensem que a sua equipa tem poucos elementos, que se juntaram há pouco tempo e que ainda há uma grande diferença em relação aos agentes excelentes.
+
+TIMI, [2026.12.18 16:04]
+Mas pensem bem: dos agentes excelentes de hoje, qual deles não começou como parceiro comum?
+
+TIMI, [2026.12.18 16:05]
+Eles também foram aprendendo passo a passo e acumulando aos poucos, e só assim chegaram aos resultados de hoje.
+
+TIMI, [2026.12.18 16:05]
+Agora faltam apenas cerca de 12 dias para a reunião de fim de ano.
+
+TIMI, [2026.12.18 16:05]
+Gostaria de perguntar a todos: se vos dessem 12 dias, que tipo de progresso gostariam de alcançar?
+
+TIMI, [2026.12.18 16:06]
+Não se apressem a dizer que não conseguem; se ainda nem sequer tentaram verdadeiramente, como é que sabem qual é a dimensão da vossa capacidade?
+
+TIMI, [2026.12.18 16:06]
+Mesmo que seja apenas um pequeno progresso por dia, resolver um problema ou ajudar um parceiro a crescer, estes 12 dias tornar-se-ão também muito significativos.
+
+TIMI, [2026.12.18 16:06]
+Depois de terminar a interação de hoje, espero que todos contactem proativamente o vosso gestor, conversem seriamente sobre os objetivos de desenvolvimento para os próximos 12 dias e definam para vocês próprios um plano de desafio realista e exequível.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4224ea7f7295c933a3cfbe306089958b3acac89265be4b489a230265842699a7.png)
+[Contexto 2](../../assets/originals/42e8389dd79102edfb8227e94f3165b8155a02a2fa2f085c8d91174d649c1c0d.png)
+[Contexto 3](../../assets/originals/b46b5191663023ecd36e229e6c3374ae0be49b5c53371916c22540e40ad6c7bb.png)
+[Contexto 4](../../assets/originals/126078db874968533446f19c8ce6df4bc4d551da74021d3fd13a3005a9ac0e7b.png)
+[Contexto 5](../../assets/originals/3614fd15607c1d2cd6ec0a7ff5f7a618456736c059eb80e81fa19690d66702e6.png)
+[Contexto 6](../../assets/originals/11f2e12f41c538af0bdc1c29ea4f493c1a3fd774855b538e1694279481efa07f.png)
+[Contexto 7](../../assets/originals/0eeddf0bfd09eaf1b12a8429f8720d94e570b5ca0b0494ead6f62b4070d16d9e.png)
+[Contexto 8](../../assets/originals/11d41f437428791946c4a1453589eaebb6c2ec14dd9f10a1eee2f42daa73348a.png)
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/ea3deb77b4444bf1c5dd88ced18c2082ce94560031685df817a808828dd7fd6c.png)
+
+```text
+Victória Alves ✨, [2026.12.18 16:02]
+sim
+
+Carla Ventura, [2026.12.18 16:02]
+Sim
+
+Ana Clara, [2026.12.18 16:02]
+sim
+
+Leonardo, [2026.12.18 16:02]
+sim
+
+Dreds, [2026.12.18 16:02]
+sim
+
+alexandre, [2026.12.18 16:02]
+Sim
+
+Scila, [2026.12.18 16:02]
+Sim
+
+Pedro Panizzo, [2026.12.18 16:02]
+sim
+
+Susana,_leite, [2026.12.18 16:02]
+sim
+
+Violeta, [2026.12.18 16:02]
+sim
+
+carla, [2026.12.18 16:02]
+Sim
+
+vanessa, [2026.12.18 16:02]
+sim
+
+marylene, [2026.12.18 16:02]
+sim
+
+Nini, [2026.12.18 16:02]
+sim
+
+Braz, [2026.12.18 16:02]
+sim
+
+Thiago lima, [2026.12.18 16:02]
+sim
+
+Lilian, [2026.12.18 16:02]
+Sim
+
+Fernandes, [2026.12.18 16:02]
+sim
+
+Chiara Paz, [2026.12.18 16:02]
+Sim
+
+conceição Portugal, [2026.12.18 16:02]
+sim
+
+Tavares, [2026.12.18 16:02]
+seria maravilhoso
+
+Ana Cunha, [2026.12.18 16:02]
+sim
+
+Manuel 👑, [2026.12.18 16:02]
+sim
+
+figueira, [2026.12.18 16:02]
+sim
+
+mariocosta, [2026.12.18 16:02]
+Sim
+
+Laura, [2026.12.18 16:02]
+sim
+
+adriana, [2026.12.18 16:02]
+sim
+
+kelsonn, [2026.12.18 16:02]
+sim
+
+melo, [2026.12.18 16:02]
+Claro
+
+Pedro Tiago, [2026.12.18 16:02]
+sim
+
+RRego, [2026.12.18 16:02]
+claro
+
+marinho, [2026.12.18 16:02]
+muito
+
+Ediney007, [2026.12.18 16:02]
+sim
+
+Junior, [2026.12.18 16:02]
+sim
+
+Edgar, [2026.12.18 16:02]
+sim
+
+ANGELINA GOMEZ, [2026.12.18 16:02]
+😎
+
+Dayanne H Silva, [2026.12.18 16:02]
+Sim
+
+Djamila, [2026.12.18 16:02]
+sim
+
+Angela Sousa, [2026.12.18 16:02]
+Sim
+
+MORETTO, [2026.12.18 16:02]
+sim
+
+tom, [2026.12.18 16:02]
+sim
+
+Fabiano, [2026.12.18 16:02]
+sim
+
+Iolanda V., [2026.12.18 16:02]
+sim
+
+Marquinhos95, [2026.12.18 16:02]
+Sim
+
+Amadeu, [2026.12.18 16:02]
+sim
+
+Vaneide, [2026.12.18 16:02]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11d41f437428791946c4a1453589eaebb6c2ec14dd9f10a1eee2f42daa73348a.png)
+[Contexto 2](../../assets/originals/51b45bd872b830f0c73ac893e773ce6e23e652821a5b57d608e809071a677b3e.png)
+[Contexto 3](../../assets/originals/13c651c41a390f1776eff173e30334930610fbe81c693cf1bb1683bedea1211f.png)
+[Contexto 4](../../assets/originals/c7c75c1db1e3895dfdc1a9a03f3a750abfb461c0b16d8e2d41b65c8526ecada7.png)
+[Contexto 5](../../assets/originals/eed1f24e39b9779c8987fea571473b829fb71a59d1f5565a33a6075a81b5ff02.png)
+[Contexto 6](../../assets/originals/950359763c3e388e82518e1f2885474ea5e69c73519a9a6f90e79acbe4ce7adb.png)
+[Contexto 7](../../assets/originals/2cda093ba4824382389adda026323423be9c0dd66981d9d4875f810e8be1bc4c.png)
+[Contexto 8](../../assets/originals/ea3deb77b4444bf1c5dd88ced18c2082ce94560031685df817a808828dd7fd6c.png)
+
