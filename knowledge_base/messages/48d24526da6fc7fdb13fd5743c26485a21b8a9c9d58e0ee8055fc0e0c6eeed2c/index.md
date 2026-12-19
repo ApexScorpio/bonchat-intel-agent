@@ -4595,3 +4595,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/48fd63aff61e2779364bc16372f85d83b4669cbe5eda77d13324dbc1f9e53a97.png)
 [Contexto 8](../../assets/originals/7bbfe756f9acf979f688e10e3e0c078f62bdaa9b47a54ee46a509083a4c760cb.png)
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/644ebc7e2e04c5e9643e18dd61fff24628d8b0545cf6fa2d51d0f5f8d948e891.png)
+
+```text
+Junior Almeida, [2026.12.18 19:32]
+[ Vídeo ]
+
+Paquete, [2026.12.18 19:33]
+Parem de enviar mensagens de saudações
+
+Charles Viana, [2026.12.18 19:33]
+[ Foto ]
+
+Barbosa, [2026.12.18 19:34]
+Boa noite
+
+Cardoso, [2026.12.18 19:34]
+Boa noite a todos
+
+Junior Almeida, [2026.12.18 19:35]
+Gestores, tem a Nicole que é Londrina PR - Brasil, gostaria de contato dela, minha família é toda de Lá e meus amigos também. Posso enviar eles para a loja para facilitar conexão! 
+Podem por favor passar o contato da proprietária da loja?
+
+Carolina, [2026.12.18 19:37]
+Olá a todos! 👋😊
+Sou a Carolina 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de entrada do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USD
+💵 Bónus de recrutamento de 50%: 28 USDT
+Ganho total de hoje: 56+28=84 USDT
+Um agradecimento especial ao meu gerente Alexey e à TIMI pelo apoio e orientação 🙏❤️
+
+Ivoneide, [2026.12.18 19:37]
+positivo,o bom final de tarde
+
+BB, [2026.12.18 19:38]
+[ Foto ]
+
+Juninho, [2026.12.18 19:38]
+boa noite
+
+Jessica, [2026.12.18 19:38]
+[ Foto ]
+
+sara, [2026.12.18 19:38]
+boa noite
+
+TIMI Mall — Administrador, [2026.12.18 19:40]
+🚀🚀🚀 Atenção, parceiros: faltam 20 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7bbfe756f9acf979f688e10e3e0c078f62bdaa9b47a54ee46a509083a4c760cb.png)
+[Contexto 2](../../assets/originals/c4c0a5753c4ea0c6cec03b4176fca5db433a4a51418efcff2d9bdef04520fb8d.png)
+[Contexto 3](../../assets/originals/d7257194ff65489ad36cacf1060af16e793316b54900b364bd33d954ebefdf75.png)
+[Contexto 4](../../assets/originals/3a0e0760b5ab4de4bd55ede1a99c3bdd6092ad6ab7817dece7124dcf827506ec.png)
+[Contexto 5](../../assets/originals/9db5178bf5e73d65ad3ca3ac89f5fee8843ffbc54e8564ab208e8102fc485560.png)
+[Contexto 6](../../assets/originals/c1e81ce32222c3a672626569988541384778571e1c50bee8891a3b0d70f60376.png)
+[Contexto 7](../../assets/originals/be31ca8cc2ee795c5338ebd6d949402145aa31daa2255ba6b05402077a103d86.png)
+[Contexto 8](../../assets/originals/33a0a41161b1517cece4637e62345f8fec789e370555664238da050e6265cd9d.png)
+[Contexto 9](../../assets/originals/644ebc7e2e04c5e9643e18dd61fff24628d8b0545cf6fa2d51d0f5f8d948e891.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/2ac3ce2d2010cc1a4b436c97ba3c736374cdbeda91399dc1655c80761f1cab84.png)
+
+```text
+Chiara Paz, [2026.12.18 19:30]
+A live está a rodar para alguém?
+
+Furtado, [2026.12.18 19:30]
+[ Foto ]
+
+juliocastro, [2026.12.18 19:31]
+Boa a noite a todos
+
+Djú, [2026.12.18 19:32]
+boa noite
+
+Vanda, [2026.12.18 19:32]
+Boa tarde
+
+Junior Almeida, [2026.12.18 19:32]
+Olá a todos, eu sou Júnior Almeida do Brasil
+
+E Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite S!
+
+Já recebi 120$ USDT do prémio do plano de crescimento de Elite S.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite S.
+
+💰 Total desta recompensa: 56$ + 38$ + 120$ + 150$ USDT!
+Total de: 354$
+Estou muito feliz e contente pois tenho pouco mais de 1 mês na TIMI e obviamente agradeço ao meu convidante e Líder Santiago, Pr Frank e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Junior Almeida, [2026.12.18 19:32]
+[ Vídeo ]
+
+Paquete, [2026.12.18 19:33]
+Parem de enviar mensagens de saudações
+
+Charles Viana, [2026.12.18 19:33]
+[ Foto ]
+
+Barbosa, [2026.12.18 19:34]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/644ebc7e2e04c5e9643e18dd61fff24628d8b0545cf6fa2d51d0f5f8d948e891.png)
+[Contexto 2](../../assets/originals/f33fb4aea9b1ac2df4b91a694aaf0192cffc05af9c20309670bfc8f3ec863174.png)
+[Contexto 3](../../assets/originals/414f2500b6ba524df448082cc665ca5c428edf2dfd7a75b129280e2d2e7ee64e.png)
+[Contexto 4](../../assets/originals/5b51ee2530dc938a71f3651187e90c71125dd6198696aa7506cc88e9870d826d.png)
+[Contexto 5](../../assets/originals/6668a424a3008bc69b0028511d9887028c1e9aded116dd6881f8d00db38b76c1.png)
+[Contexto 6](../../assets/originals/38ee0351366e2fec0b9d6b728ec50884677346217b51f49726cbfda39a2a54c8.png)
+[Contexto 7](../../assets/originals/16621fe37ac078a77ac6ab17ab1eeb9661fd36cb5df786bc6f54f1094aa9f7ef.png)
+[Contexto 8](../../assets/originals/2ac3ce2d2010cc1a4b436c97ba3c736374cdbeda91399dc1655c80761f1cab84.png)
+
