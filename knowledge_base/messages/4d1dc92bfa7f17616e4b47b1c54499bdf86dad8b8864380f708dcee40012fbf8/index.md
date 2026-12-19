@@ -11851,3 +11851,73 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c5f79825ad0ef72be9453da497387c9df6d45d7e8c2753dceb80fa597f62dedf.png)
 [Contexto 8](../../assets/originals/a8dffa938fa8f6616093979173811f335ecbee231a86ee352c1ec4ce200db94d.png)
 
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/e3587f446852e7d9e4d2a0a1af0d69f9c2ce34ea6b8cf011b481e6d39b9fb03b.png)
+
+```text
+Manuel, [2026.12.18 12:22]
+Convidei um amigo a comprar o dispositivo T5 e a juntar-se ao TIMI. Assim, não só recebo a recompensa da comissão de convite, como também uma recompensa extra de 50% sobre a comissão, e o meu amigo ainda recebe 7 dias de rendimentos do dispositivo T6.
+
+priscila, [2026.12.18 12:23]
+[ Foto ]
+
+Manuel, [2026.12.18 12:23]
+[ Foto ]
+
+Eugénio, [2026.12.18 12:24]
+[ Foto ]
+
+Eugénio, [2026.12.18 12:25]
+Mais um membro... obrigado James
+
+Jeferson, [2026.12.18 12:25]
+Olá a todos! Sou a Jeferson.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior SS Elite!
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 1480 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Manuel, [2026.12.18 12:25]
+Olá a todos, sou o Manuel. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI--NO.08, [2026.12.18 12:28]
+[ Arquivo : 16122026_20261216_203745 TIMI 008.pdf ]
+
+TIMI--NO.08, [2026.12.18 12:28]
+📅16/12/2026
+
+🎉O conteúdo da reunião do diretor-geral Jonathan já foi organizado. Esperamos que todos os parceiros façam o download e guardem atempadamente, e partilhem ativamente com os membros da equipa. Familiarizem-se com o conteúdo da reunião, dominem as regras e as formas de recompensa, para se ajudarem a ganhar mais recompensas! Pedimos a todos que aproveitem o tempo para estudar e passar à ação.
+
+Silvio, [2026.12.18 12:33]
+374754
+
+Sara, [2026.12.18 12:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8dffa938fa8f6616093979173811f335ecbee231a86ee352c1ec4ce200db94d.png)
+[Contexto 2](../../assets/originals/1558a570fd19649f746de94d7093be4184dc860501269d7dc506f30dc1a0a538.png)
+[Contexto 3](../../assets/originals/f52d9a7f3bde2dad5b10389dd4d4565d1a9039c7c93478d029b9ebf74a7f6a4b.png)
+[Contexto 4](../../assets/originals/e80c1bd7c28a0b622d961ee7b7298c4558d2aa31a64313e888374b5da5ba70f7.png)
+[Contexto 5](../../assets/originals/7fb9fa94d9ecfad74a191b3fc6a9c3d18734ee37faf8bec4e4ddd768707c613a.png)
+[Contexto 6](../../assets/originals/d7b20a42b2177e3872720e83f2caae1f5a4705a44eb463642a6942e6ecc460ab.png)
+[Contexto 7](../../assets/originals/d922b861665c92f41aeebaf8a5552a8df69ff4edb35840bf32f75d937855f070.png)
+[Contexto 8](../../assets/originals/6467ee2efffab39eae6865ca4be972219067cbe4005a79772bcef481437f0cfa.png)
+[Contexto 9](../../assets/originals/e3587f446852e7d9e4d2a0a1af0d69f9c2ce34ea6b8cf011b481e6d39b9fb03b.png)
+
