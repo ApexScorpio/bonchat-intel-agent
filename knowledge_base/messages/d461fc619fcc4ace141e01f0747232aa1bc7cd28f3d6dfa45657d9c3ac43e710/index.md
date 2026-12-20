@@ -514,3 +514,178 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d7a512cd527eb6bec1ccb18424651947bb06655db53141fd2c8b74c17e916e8b.png)
 [Contexto 8](../../assets/originals/521c58089c770db6ec77307410219704cff85d5d1d40b50705e9d6bae2091144.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/4dc68cd0cf3df6590f824e380552838eb938a876f14f2ff73b9a96d99dbe1639.png)
+
+```text
+Daisy, [2026.12.19 21:45]
+👍
+
+Mily, [2026.12.19 21:46]
+Ok
+
+Leandro, [2026.12.19 21:46]
+guarda chuva
+
+Tiago, [2026.12.19 21:46]
+ok
+
+João Batista, [2026.12.19 21:46]
+certo
+
+Andreia Lima, [2026.12.19 21:46]
+[ Foto ]
+
+Aliona, [2026.12.19 21:46]
+Eu tenho essa fruta nó campo é muito bom sê chama pêra melão
+
+Leandro, [2026.12.19 21:46]
+sombra
+
+maria quintinhas, [2026.12.19 21:46]
+ok
+
+Sara, [2026.12.19 21:46]
+[ Foto ]
+
+Ramos, [2026.12.19 21:46]
+combinado
+
+Andrea Bispo, [2026.12.19 21:46]
+👍
+
+Sara, [2026.12.19 21:46]
+obg Theadoro 👍🏻
+
+Aliona, [2026.12.19 21:46]
+Obrigada Theodore até amanhã
+
+Pedro Azevedo, [2026.12.19 21:47]
+obrigado 🙏
+
+Denis Cabral, [2026.12.19 21:47]
+Onde, Eva?
+aqui em Carcavelos desabou um temporal com água e até barulho 😳 🌧🌧🌧
+
+Martins, [2026.12.19 21:47]
+obrigado theodore até amanhã a todos 😎
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ec001ec8f214be95ec3c626c34de89ad457611d80d522a08bc3179b71281f00.png)
+[Contexto 2](../../assets/originals/9823c2d2372be09a718abdef1599210aa7b776aa054a04e72cf28542c49872cd.png)
+[Contexto 3](../../assets/originals/ca94d04dc54e65c0f8fbe379c8c1cd697f34a7a7dccaa228eeab0fabbbd70f76.png)
+[Contexto 4](../../assets/originals/5f317c549ed23f641e339e3053254f42f1a71dffc083d71b5e004d4f6e2e9d3b.png)
+[Contexto 5](../../assets/originals/77cbf52ef944d84c34f43ef8ce3a1e72f7415f62805656536aa93992e3404e50.png)
+[Contexto 6](../../assets/originals/96e7defe287386acde633a0c537acf4dae0353efab6578fc49a7a6e91a3a16a6.png)
+[Contexto 7](../../assets/originals/f19e1eea694ab3f7350bbbf99d1a4b508a83e7904d7b1019e2b7e67c654aa08e.png)
+[Contexto 8](../../assets/originals/4dc68cd0cf3df6590f824e380552838eb938a876f14f2ff73b9a96d99dbe1639.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/16f7f64e38e67a77cc85c81ef1cc3ec6317898f7239bff01b75a10e00357be9f.png)
+
+```text
+Nuno Alexandre, [2026.12.19 21:43]
+sim
+
+simone, [2026.12.19 21:43]
+sim
+
+Daisy, [2026.12.19 21:44]
+Sim, eu serei o primeiro lugar amanhã 🤭
+
+Sandra, [2026.12.19 21:44]
+pitaia e pêssego
+
+Sara, [2026.12.19 21:44]
+👍🏻👍🏻👍🏻
+
+fernanda, [2026.12.19 21:44]
+sim
+
+Lorenzo, [2026.12.19 21:44]
+simmm
+
+Denis Cabral, [2026.12.19 21:44]
+siiiim!
+
+Mari, [2026.12.19 21:44]
+sim
+
+Sonia, [2026.12.19 21:44]
+Sim
+
+Carlos, [2026.12.19 21:44]
+👍
+
+Sara, [2026.12.19 21:44]
+pêssego pitaya
+
+maria quintinhas, [2026.12.19 21:44]
+ja a cabou a reunião
+
+maria quintinhas, [2026.12.19 21:44]
+[ Foto ]
+
+Eva Horta, [2026.12.19 21:45]
+💣
+
+Martins, [2026.12.19 21:45]
+maracuja
+
+Eva Horta, [2026.12.19 21:45]
+☔️
+
+Juvenil, [2026.12.19 21:45]
+acho que sim ele não mandou o codigo
+
+Denis Cabral, [2026.12.19 21:45]
+$$$IIIIM!
+
+seven, [2026.12.19 21:45]
+qual é coisa qual é ela
+que entra na água e não se molha?
+
+Sonia, [2026.12.19 21:45]
+Carlitos, Carlitos!!!!!
+
+Theodore, [2026.12.19 21:45]
+Podem ir preparando algumas imagens. Amanhã à noite adivinhamos todos juntos.
+
+maria quintinhas, [2026.12.19 21:45]
+esta fruta e 2 em 1 não  acredito  que não  concem
+
+Carlos, [2026.12.19 21:45]
+😅😂😂😂😂
+
+Daisy, [2026.12.19 21:45]
+👍
+
+Mily, [2026.12.19 21:46]
+Ok
+
+Leandro, [2026.12.19 21:46]
+guarda chuva
+
+Tiago, [2026.12.19 21:46]
+ok
+
+João Batista, [2026.12.19 21:46]
+certo
+
+Andreia Lima, [2026.12.19 21:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4dc68cd0cf3df6590f824e380552838eb938a876f14f2ff73b9a96d99dbe1639.png)
+[Contexto 2](../../assets/originals/8a38a77a371f89d1c52533dd5fce4c127bada1ddedd6e6245c6228d0fa7365e4.png)
+[Contexto 3](../../assets/originals/13a58f8fd0f68c0e80fc2a21fdcd2992f706ba7452b02ed88e482155ab39efe6.png)
+[Contexto 4](../../assets/originals/b1ae29d172649c6a30c4941a359bcdbfb00d9d63c76cae81a78cf1fa82fce68d.png)
+[Contexto 5](../../assets/originals/f4e85128ca3420b2c839a32047834d0403e53f9db79b31b975f2c86137cc1bc4.png)
+[Contexto 6](../../assets/originals/53ba7bb703ba18ed8a9c8aa9b08db0069091658e54b3a188cb5cd910a3b7191a.png)
+[Contexto 7](../../assets/originals/fccbbc4e674e97bf6f57b9558d1d9dc948202225b0c6ea55eec68da71cb7222a.png)
+[Contexto 8](../../assets/originals/16f7f64e38e67a77cc85c81ef1cc3ec6317898f7239bff01b75a10e00357be9f.png)
+
