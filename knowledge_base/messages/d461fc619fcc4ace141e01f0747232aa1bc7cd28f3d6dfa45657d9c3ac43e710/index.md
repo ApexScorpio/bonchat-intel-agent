@@ -4503,3 +4503,281 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/31814cb66e2dba7e6bb84c63bb3968605f675ce9fa4506ad50b455ea68f3ee87.png)
 [Contexto 8](../../assets/originals/283e7573a4a1e1611d5f7cdf2a6ad9ee01617090656a6eaa8c9c04fccbdf8b1d.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/bcd7cfe73bcbcaa66cbc961d5180c94577fd513a16267fe4ebe54a5f251d74a5.png)
+
+```text
+João Batista, [2026.12.19 21:17]
+Eu
+
+Gonçalo, [2026.12.19 21:17]
+Pitaia
+
+Arlinda, [2026.12.19 21:17]
+quase todos
+
+Rick, [2026.12.19 21:17]
+eu
+
+Miguel Libanio, [2026.12.19 21:17]
+Todos
+
+mimi, [2026.12.19 21:17]
+Eu
+
+Henriques Ferreira, [2026.12.19 21:17]
+eu
+
+Marco, [2026.12.19 21:17]
+todos
+
+Suely Domingues, [2026.12.19 21:17]
+todos
+
+Liliana, [2026.12.19 21:17]
+sim
+
+Carlos, [2026.12.19 21:17]
+😂😂😂😂
+
+RBP, [2026.12.19 21:17]
+Só laranja 😅
+
+Márcia Pereira, [2026.12.19 21:17]
+Eu 😅
+
+Gustavo Gomes, [2026.12.19 21:17]
+se for maçã sim
+
+Guilherme, [2026.12.19 21:17]
+EU
+
+carla, [2026.12.19 21:17]
+Todos kk
+
+Joana, [2026.12.19 21:17]
+eu
+
+costa, [2026.12.19 21:17]
+Toda malta
+
+Suely Domingues, [2026.12.19 21:17]
+Eu
+
+Salomé, [2026.12.19 21:17]
+ganhamos todos
+
+Theodore, [2026.12.19 21:17]
+[ Foto ]
+
+cala gamito, [2026.12.19 21:17]
+todos
+
+Sara, [2026.12.19 21:17]
+pitaia
+
+mimi, [2026.12.19 21:17]
+Todos
+
+maria quintinhas, [2026.12.19 21:17]
+eu fui a primeira a diser pitaya
+
+Raiane Schlickmann, [2026.12.19 21:17]
+eu
+
+Olinda, [2026.12.19 21:17]
+todos
+
+Denis Cabral, [2026.12.19 21:17]
+zero doletas 🤭😝
+
+Andrea Bispo, [2026.12.19 21:17]
+Kivinana.🤔
+
+Sara, [2026.12.19 21:18]
+kkk
+
+Gisele, [2026.12.19 21:18]
+todos 😅
+
+Samuel jr, [2026.12.19 21:18]
+nós kk
+
+Elizângela 0linda, [2026.12.19 21:18]
+iPhone maçã
+
+Marcia, [2026.12.19 21:18]
+15 dolares na conta
+
+mimi, [2026.12.19 21:18]
+Eu todos
+
+Pinto, [2026.12.19 21:18]
+simmmmmm
+
+Noleto, [2026.12.19 21:18]
+Hj todo mundo tá rico kkk
+
+Denis Cabral, [2026.12.19 21:18]
+isso mesmo 🙌
+
+Sara, [2026.12.19 21:18]
+tudos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/283e7573a4a1e1611d5f7cdf2a6ad9ee01617090656a6eaa8c9c04fccbdf8b1d.png)
+[Contexto 2](../../assets/originals/f6758bf4855adf4eef86f27ae472d07f13ece31f446f3787282c8ec65cd47575.png)
+[Contexto 3](../../assets/originals/38b16ac0bdddb52cbad7bed0e394d2ae64f736a93d9e5e68b61bda27411d3345.png)
+[Contexto 4](../../assets/originals/44fc04b2562dbbbda68ae3a8ba8dab0e268383f68255334e7b35bb783468a1d4.png)
+[Contexto 5](../../assets/originals/ce4a700faddd4fa60348bd4981912d83625153fe027c05b62807110aaaee0871.png)
+[Contexto 6](../../assets/originals/4934b2087117ce3e423813633a8282137e6a3301791f1a35ade3b5ea3bed3457.png)
+[Contexto 7](../../assets/originals/450d15a399781887b19db08595f8725030427677e1df306009c5d1497bb5a53a.png)
+[Contexto 8](../../assets/originals/bcd7cfe73bcbcaa66cbc961d5180c94577fd513a16267fe4ebe54a5f251d74a5.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/efec4e433c35af99dee7e078d50f9485a6aa7358dcb599d11083b2dea771996a.png)
+
+```text
+Alex Souza Colombo, [2026.12.19 21:17]
+pitaya
+
+matos, [2026.12.19 21:17]
+pitais
+
+moreira, [2026.12.19 21:17]
+Pitaia
+
+cabeça, [2026.12.19 21:17]
+maçã
+
+Gisele, [2026.12.19 21:17]
+😂
+
+Tatarovska, [2026.12.19 21:17]
+pitaya crusade com maçã 🤣
+
+matos, [2026.12.19 21:17]
+pitaia
+
+mimi, [2026.12.19 21:17]
+PITAIA
+
+jociel soares, [2026.12.19 21:17]
+pitaya
+
+Denis Cabral, [2026.12.19 21:17]
+fico com isso tbm. 🤪
+
+roxana montes, [2026.12.19 21:17]
+Maçã por fora e pitaia por dentro
+
+OC, [2026.12.19 21:17]
+😂
+
+Theodore, [2026.12.19 21:17]
+Alguém ganhou o prémio?😄😄
+
+santos, [2026.12.19 21:17]
+laranja kk
+
+Vanessa Cardoso, [2026.12.19 21:17]
+todos
+
+Raiane Schlickmann, [2026.12.19 21:17]
+pitaia
+
+ANGELINA GOMEZ, [2026.12.19 21:17]
+Eu
+
+Tania Martins, [2026.12.19 21:17]
+eu
+
+oliveira, [2026.12.19 21:17]
+eu
+
+Carol Batista, [2026.12.19 21:17]
+sim
+
+Noleto, [2026.12.19 21:17]
+Kkkk
+
+Marcia, [2026.12.19 21:17]
+so vc
+
+Gilberto, [2026.12.19 21:17]
+Eu
+
+Carlos, [2026.12.19 21:17]
+EU
+
+matos, [2026.12.19 21:17]
+laranja
+
+Jacqueline, [2026.12.19 21:17]
+Eu
+
+cabeça, [2026.12.19 21:17]
+maçã e por dentro furnou pitaia kkkk
+
+Fabiana, [2026.12.19 21:17]
+sim
+
+kawã, [2026.12.19 21:17]
+EU
+
+Richar, [2026.12.19 21:17]
+todos
+
+Salomé, [2026.12.19 21:17]
+assim não vale 🤣
+
+Leandro, [2026.12.19 21:17]
+eu
+
+João Batista, [2026.12.19 21:17]
+Eu
+
+Gonçalo, [2026.12.19 21:17]
+Pitaia
+
+Arlinda, [2026.12.19 21:17]
+quase todos
+
+Rick, [2026.12.19 21:17]
+eu
+
+Miguel Libanio, [2026.12.19 21:17]
+Todos
+
+mimi, [2026.12.19 21:17]
+Eu
+
+Henriques Ferreira, [2026.12.19 21:17]
+eu
+
+Marco, [2026.12.19 21:17]
+todos
+
+Suely Domingues, [2026.12.19 21:17]
+todos
+
+Liliana, [2026.12.19 21:17]
+sim
+
+Carlos, [2026.12.19 21:17]
+😂😂😂😂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bcd7cfe73bcbcaa66cbc961d5180c94577fd513a16267fe4ebe54a5f251d74a5.png)
+[Contexto 2](../../assets/originals/b086d2969eb59c51f88266dba5b2e32f58126e1faf4897a9e80bb8db1ae5b788.png)
+[Contexto 3](../../assets/originals/99ac63dfbfdd9ea8c56a4b0d7fb87ee74e80ef9947bed8e15890dcc1c3749a58.png)
+[Contexto 4](../../assets/originals/d89b9391e28e2abc581a32d4a7198ba287ce4277377801ee85a0acc23515135f.png)
+[Contexto 5](../../assets/originals/3a5733100ccfa3298b6f7c49212dd6cde0fcfd39d04bec4bbff2d24230874457.png)
+[Contexto 6](../../assets/originals/c38babbea18884f18082daa4e67d4d31940be7f15b37ec4b48f4d48dafff363c.png)
+[Contexto 7](../../assets/originals/075b32b61330235e88def62dd70f5e57976bc7e206e1ba722a4dbb1c390266a3.png)
+[Contexto 8](../../assets/originals/efec4e433c35af99dee7e078d50f9485a6aa7358dcb599d11083b2dea771996a.png)
+
