@@ -9905,3 +9905,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/48322eef6da6c9afbc580e50318f1c6d0056d57407797b2d8ac0901c4fd609ef.png)
 [Contexto 8](../../assets/originals/3535d34902de61c3ab2707786650038c6a3dcffac5362c52182d4ce251ffdcec.png)
 
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/957cd9b59a40fe675f7450e24f63b48368bf7bad8c53138039ce8468629062fe.png)
+
+```text
+Grigoras, [2026.12.19 10:52]
+mais um levantamento com sucesso 
+Obrigada Timi 😉
+
+Inácio, [2026.12.19 10:56]
+[ Foto ]
+
+Inácio, [2026.12.19 10:56]
+[ Foto ]
+
+Inácio, [2026.12.19 10:56]
+O meu amigo também tem 7 dias de rendimentos do dispositivo T6 e tornou-se parceiro oficial TIMI. Também já recebi a minha comissão de convite e a comissão extra de 50%.
+
+Inácio, [2026.12.19 10:57]
+[ Foto ]
+
+Inácio, [2026.12.19 10:58]
+Olá a todos, sou o Inácio. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Nelson, [2026.12.19 10:58]
+[ Foto ]
+
+Nelson, [2026.12.19 10:58]
+Sou o Nelson e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202.5 USDT
+
+O meu amigo recebeu o direito de utilização do dispositivo T6 durante 7 dias: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+TIMI, [2026.12.19 10:59]
+[ Vídeo ]
+
+TIMI, [2026.12.19 10:59]
+👏👏👏A Sharon, membro da equipa do gestor Alexey, fez a equipa crescer de 5 para 40 pessoas num mês e recebeu do Alexey a recompensa de um iPhone 18.
+
+TIMI, [2026.12.19 11:05]
+[ Vídeo ]
+
+TIMI, [2026.12.19 11:05]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3535d34902de61c3ab2707786650038c6a3dcffac5362c52182d4ce251ffdcec.png)
+[Contexto 2](../../assets/originals/e2da7fa7523452f03e9b346fc227085df94110d1e3ddd3341e86a2c37e4992a8.png)
+[Contexto 3](../../assets/originals/0bc3f677a4db265d77b43800420255922c47e9916a90653c18d7681bbacc4935.png)
+[Contexto 4](../../assets/originals/ce1738751b75d9952dd1768df35b4dd4a5df85f36b9761b75567e18b3dcbf3bc.png)
+[Contexto 5](../../assets/originals/13bc7e44be431f51e2eeb6d325974bcc719b3eb90b6fd41ac551f4d65a393f00.png)
+[Contexto 6](../../assets/originals/01714847d4620d4900e4d777143244f9bba31be04025d72b7ca3e203ca03a948.png)
+[Contexto 7](../../assets/originals/199393b7ed2f2506947729b783d7da1571cae15f064d55f856c63ef7adcee5e8.png)
+[Contexto 8](../../assets/originals/957cd9b59a40fe675f7450e24f63b48368bf7bad8c53138039ce8468629062fe.png)
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/01f0915fdc6606164a60347312ed579d13ac1bd1bd0739cc2ef57ba87e320f7b.png)
+
+```text
+Jhonatan, [2026.12.19 10:43]
+[ Foto ]
+
+Jhonatan, [2026.12.19 10:44]
+bom dia a todos sem dúvidas a melhor empresa ! obrigado Timi por mais um levantamento... vamos 🙏
+
+Jhonatan, [2026.12.19 10:47]
+meu primeiro levantamento com uma T6 .. 2027 vai vir com tudo ! vamos amigos , inúmeras pessoas já possuem esse rendimento mensal , quero deixar claro todos podem ! e está oportunidade está pertinho de ser alcançada!
+
+Eva Horta, [2026.12.19 10:48]
+[ Foto ]
+
+Placido, [2026.12.19 10:49]
+Mais um sábado e domingo de felicidades🙂😉 Bom dia de descanso, ou não ✅😂🚴🏽‍♀️🚴🏻‍♀️🚴🏼‍♂️🚴🏼‍♂️💪💪🏻💪🏼💪🏽💪🏾💪🏿 Vamos com  "TIMI" 👌🏽👌🏽🎉🎉🎉🎉🎉🎉🎉🎉🎉 BOAS FESTAS! 🥂🥂🥂🥂🎉🎉🎉🎉🎉🎉🎉🎉😉🤠
+
+TIMI, [2026.12.19 10:52]
+[ Vídeo ]
+
+TIMI, [2026.12.19 10:52]
+A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+Aliona, [2026.12.19 10:52]
+Bom dia Plácido BOAS FESTAS pára todos voseis
+
+Grigoras, [2026.12.19 10:52]
+[ Foto ]
+
+Grigoras, [2026.12.19 10:52]
+mais um levantamento com sucesso 
+Obrigada Timi 😉
+
+Inácio, [2026.12.19 10:56]
+[ Foto ]
+
+Inácio, [2026.12.19 10:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/957cd9b59a40fe675f7450e24f63b48368bf7bad8c53138039ce8468629062fe.png)
+[Contexto 2](../../assets/originals/2dfd842ed42787c1e4043025f2c36b0a3123daba3b84a81ca4b6f0345b45c248.png)
+[Contexto 3](../../assets/originals/58582227663fe9e784f152b03457f972c7df92154bf2d32d49ec58a3d378d699.png)
+[Contexto 4](../../assets/originals/a211c908f857a7410e3802574d18349eb0aed01c75529e5e75c321fa1312d76b.png)
+[Contexto 5](../../assets/originals/9ae53a74f90ed32b6aa70273be83404690013d6add370f89f947faca07f6059a.png)
+[Contexto 6](../../assets/originals/fec12f2919db73a10aac45e99189afc7d3293b2ccd50289159c8fa20fd7f170d.png)
+[Contexto 7](../../assets/originals/f9ce37c15a5c1b2e82c3c2b6f3031e8d218bc5e45b6cbbfdb8853a319ede3137.png)
+[Contexto 8](../../assets/originals/01f0915fdc6606164a60347312ed579d13ac1bd1bd0739cc2ef57ba87e320f7b.png)
+
