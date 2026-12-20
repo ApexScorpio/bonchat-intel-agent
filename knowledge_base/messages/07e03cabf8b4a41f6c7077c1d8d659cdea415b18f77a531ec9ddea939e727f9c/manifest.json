@@ -8,27 +8,35 @@
   "coverage_policy": "exact_calendar_day_v1",
   "purpose": null,
   "scope_id": null,
-  "read_complete": false,
-  "traversal_complete": false,
-  "full_calendar_day_complete": false,
+  "read_complete": true,
+  "traversal_complete": true,
+  "full_calendar_day_complete": true,
   "captured_at": "2026-12-20T07:02:22.803110",
   "coverage": {
-    "complete": false,
-    "reason": "leitura por lotes em curso",
+    "complete": true,
+    "reason": "dia completo; fronteira confirmada por copia nativa em lote",
     "hashes": [],
     "native_dates": [
       "2026-12-18",
       "2026-12-19",
       "2026-12-20"
     ],
-    "continuity_confirmed_pairs": 32,
+    "continuity_confirmed_pairs": 34,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1"
+    "acquisition_mode": "native_selection_batch_v1",
+    "daily_boundary": {
+      "target_date": "2026-12-19",
+      "boundary_date": "2026-12-18",
+      "boundary_time": "20:52",
+      "boundary_author": "Marisa Ferreira",
+      "raw_sha256": "d54333060f0df8fcabde243823d6d125644384b2ea349051b52cc5efdee2b2ec",
+      "source": "bonchat_native_copy"
+    }
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
-  "complete": false,
-  "native_message_copy_complete": false,
+  "complete": true,
+  "native_message_copy_complete": true,
   "blocks": [
     {
       "block_id": "e89d5031c5402556bec13e456029fa94b967f5bfaabf9a146d9504994655f945",
@@ -270,6 +278,6 @@
   "incomplete_native_frames": [],
   "copy_confirmations": [],
   "native_errors": [],
-  "normal_message_copy_complete": false,
+  "normal_message_copy_complete": true,
   "complete_with_asset_exceptions": false
 }
