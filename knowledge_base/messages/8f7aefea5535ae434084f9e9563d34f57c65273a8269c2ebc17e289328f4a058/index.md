@@ -8043,3 +8043,131 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/59a4a342c52a7b5e838eaa2bc5b070cc1d34fd7eaf743585d08886944bef3a31.png)
 [Contexto 9](../../assets/originals/5f03193ff44e58737c905b75cd735df89b2d0136a7c647c89b9ed151a939ac29.png)
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/280ac9c91d9e38f12b47026db157d611c7f118eafde6ee19eee4517848a643f1.png)
+
+```text
+Nicoly, [2026.12.19 11:45]
+Olá a todos! Sou o Nicoly.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 354 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Nicoly, [2026.12.19 11:45]
+[ Foto ]
+
+Túlio Vaz, [2026.12.19 11:46]
+@Nicoly Parabéns pela tua promoção a agente de nível S 👏🏻👏🏻
+
+Erick, [2026.12.19 11:46]
+[ Foto ]
+
+Nicoly, [2026.12.19 11:46]
+obrigada 🙏🏽
+
+Nicoly, [2026.12.19 11:47]
+Quero agradecer também a Thais também por ter me dado todo apoio que nessa caminha, que me ajudou a cada segundo em cada pergunta para tirar minhas dúvidas. Sempre estando ao meu lado ❤️ @Thais
+
+Célia, [2026.12.19 11:47]
+Parabéns parabéns 👏🏻👏🏻
+
+Nicoly, [2026.12.19 11:47]
+obrigada 🙏🏽
+
+fernando mota, [2026.12.19 11:48]
+Olá a todos! Sou o Mota.
+
+Consegui recrutar o meu 3.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de150 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 837.5 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+Timi-252-gabinete massagem, [2026.12.19 11:49]
+Bom dia
+
+PROSPERA, [2026.12.19 11:49]
+[ Foto ]
+
+Infante, [2026.12.19 11:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f03193ff44e58737c905b75cd735df89b2d0136a7c647c89b9ed151a939ac29.png)
+[Contexto 2](../../assets/originals/0adfc7ace1cf0341f10bb710eb416a7f621579c76238c883f703158bab63e4bb.png)
+[Contexto 3](../../assets/originals/7e728d6b9f03572cde0b7210cf641c70e2f266d2528d64c3380e6fa7d3c4b539.png)
+[Contexto 4](../../assets/originals/e5a6f702750a10df42c88d4e79e92c4342d75fbac298e3c43d53be41de00bbab.png)
+[Contexto 5](../../assets/originals/1026a657858fd010673a1ac088ada319dcd383fd89296ac3f8b828052f52e1ea.png)
+[Contexto 6](../../assets/originals/45426f649a6161be97162a5520ffd44a4150c8534e90e32aa5f36f260dcc010f.png)
+[Contexto 7](../../assets/originals/78f571350b6a1c3cdbf08ca2e4eca4f7e900eae568614e21ba4923995f3677f5.png)
+[Contexto 8](../../assets/originals/280ac9c91d9e38f12b47026db157d611c7f118eafde6ee19eee4517848a643f1.png)
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/ecb67b87e99c8690e52cd1830bd2e6e40ffaf369f4a9fcfd3e4bcccb525b51e9.png)
+
+```text
+Barbosa, [2026.12.19 11:42]
+Bm dia
+
+Erick, [2026.12.19 11:44]
+[ Foto ]
+
+Erick, [2026.12.19 11:44]
+[ Foto ]
+
+Erick, [2026.12.19 11:44]
+A comissão de convite e a comissão extra de 50% já foram recebidas. O meu amigo também tem 5 dias de rendimentos do dispositivo T5 e tornou-se parceiro oficial TIMI.
+
+TIMI--NO.08, [2026.12.19 11:44]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 11:44]
+🎉🎉🎉Parabéns ao Adriano, que recrutou 3 pessoas e solicitou metade da recompensa SS Elite por formação de equipa, no valor de 500 USDT.
+Ao atingir 5 pessoas na equipa, pode continuar a receber mais 500 USDT de recompensa Elite por formação de equipa.
+
+Nicoly, [2026.12.19 11:45]
+Olá a todos! Sou o Nicoly.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 354 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Nicoly, [2026.12.19 11:45]
+[ Foto ]
+
+Túlio Vaz, [2026.12.19 11:46]
+@Nicoly Parabéns pela tua promoção a agente de nível S 👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7fad1330acd124daaf5820e8f19c99cc740fa64410ce3eccf00b85e35e11d550.png)
+[Contexto 2](../../assets/originals/cf0db6eaae9d2943713b29357ee60b7204c3ff77e60049505da0f86ada0715e9.png)
+[Contexto 3](../../assets/originals/43f9f6d6c519ac25eff01c70cc7cd20fb7f6455f23188bc77fb3e0231316d94d.png)
+[Contexto 4](../../assets/originals/327d2d76fd460b60b9ea3b8891260b7ece202021618e7a854a333a367454ed31.png)
+[Contexto 5](../../assets/originals/7ccc221ae7db0c19377c456bbc24a50cc7bbc63244f1692e1e334541f28cf706.png)
+[Contexto 6](../../assets/originals/70d4fcab91d69eca822de39af75fc86711f1956065841f1c460f43cdede72194.png)
+[Contexto 7](../../assets/originals/1a6cbbd708ec645c93a3f0cbb17f30693d7fa0b485a7a7891872cecd12c5afee.png)
+[Contexto 8](../../assets/originals/ecb67b87e99c8690e52cd1830bd2e6e40ffaf369f4a9fcfd3e4bcccb525b51e9.png)
+
