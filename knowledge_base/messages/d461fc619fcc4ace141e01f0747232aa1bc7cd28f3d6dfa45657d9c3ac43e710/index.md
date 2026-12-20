@@ -4288,3 +4288,218 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4d1680c1c8d5ac842f7a709f5d9c3e1c6cfec80c6a04bcf02e74f5ba4d38f662.png)
 [Contexto 8](../../assets/originals/65653d66ecfeecfa73dc468eeb62aa286ec12bed41b6c3ab95accafb4bbb5f8f.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/7e60f3d2e7b1572177b6443250e1f6f71e17802db532c5a15daf6f6a5e86381e.png)
+
+```text
+Theodore, [2026.12.19 21:19]
+Todos adivinharam mal, mas não se preocupem. Da próxima vez vou encontrar imagens mais difíceis.
+
+Lorenzo, [2026.12.19 21:19]
+cerejas
+
+Tatarovska, [2026.12.19 21:19]
+então, o esforço também vale 😉
+
+Tania Martins, [2026.12.19 21:19]
+🤣🤣🤣🤣🤣🤣
+
+Carlos, [2026.12.19 21:19]
+😂😂😂😂
+
+Ilto, [2026.12.19 21:19]
+😂😂😂
+
+Jacyra Sebastião, [2026.12.19 21:19]
+Goiaba
+
+RBP, [2026.12.19 21:19]
+Laranja acertou muita gente
+
+Sara, [2026.12.19 21:19]
+kkkk
+
+Agnalda, [2026.12.19 21:19]
+😂😂😂🤣
+
+Marcia, [2026.12.19 21:19]
+ixxi kkk
+
+Gisele, [2026.12.19 21:19]
+🤣🤣
+
+Schulthza Gomes, [2026.12.19 21:19]
+😅😅😅
+
+ANGELINA GOMEZ, [2026.12.19 21:19]
+😎
+
+costa, [2026.12.19 21:19]
+Jabuticaba
+
+Pinto, [2026.12.19 21:19]
+😎
+
+mimi, [2026.12.19 21:19]
+Tranquil 🥷🏽
+
+Andrea Bispo, [2026.12.19 21:19]
+Uva.
+
+cintia cortes, [2026.12.19 21:19]
+Tá diferente estas frutas
+
+Amadeu, [2026.12.19 21:19]
+melancia 🍉
+
+joao pedro, [2026.12.19 21:19]
+não consigo enviar imaguens
+
+Gisele, [2026.12.19 21:19]
+bomba
+
+FabioPires, [2026.12.19 21:19]
+😂😂😂
+
+Alex Souza Colombo, [2026.12.19 21:19]
+[ Foto ]
+
+Jacqueline, [2026.12.19 21:19]
+[ Foto ]
+
+Angela Sousa, [2026.12.19 21:19]
+😜
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65653d66ecfeecfa73dc468eeb62aa286ec12bed41b6c3ab95accafb4bbb5f8f.png)
+[Contexto 2](../../assets/originals/862b8580b5ea3a8e6fc97d5c7f1a229485d11d8c287644e3c0e4a4e1a6d23504.png)
+[Contexto 3](../../assets/originals/e656f5c9e53c353d4b771759500065aeda1c98e92f218a49ab08df927b53e419.png)
+[Contexto 4](../../assets/originals/c94046399a5c249e70173a1701d32bf816dd2f9e4beec471d048949c04570a32.png)
+[Contexto 5](../../assets/originals/3e580f53dd1bdaabc20a66da133c6dc0a83e42645b132c25bdce719d5887eadf.png)
+[Contexto 6](../../assets/originals/a2a274e60ec49ace5c4967d63994e50c7a3470ba19cc062fed2b399485e4639b.png)
+[Contexto 7](../../assets/originals/f14d82442f8d3e67aa08ea65935eb0a4dba134e32341be0c4e0f14c01159b3e0.png)
+[Contexto 8](../../assets/originals/7e60f3d2e7b1572177b6443250e1f6f71e17802db532c5a15daf6f6a5e86381e.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/283e7573a4a1e1611d5f7cdf2a6ad9ee01617090656a6eaa8c9c04fccbdf8b1d.png)
+
+```text
+Sara, [2026.12.19 21:18]
+kkk
+
+Gisele, [2026.12.19 21:18]
+todos 😅
+
+Samuel jr, [2026.12.19 21:18]
+nós kk
+
+Elizângela 0linda, [2026.12.19 21:18]
+iPhone maçã
+
+Marcia, [2026.12.19 21:18]
+15 dolares na conta
+
+mimi, [2026.12.19 21:18]
+Eu todos
+
+Pinto, [2026.12.19 21:18]
+simmmmmm
+
+Noleto, [2026.12.19 21:18]
+Hj todo mundo tá rico kkk
+
+Denis Cabral, [2026.12.19 21:18]
+isso mesmo 🙌
+
+Sara, [2026.12.19 21:18]
+tudos
+
+Rick, [2026.12.19 21:18]
+euju
+
+Sara, [2026.12.19 21:18]
+kkk
+
+Theodore, [2026.12.19 21:18]
+Podem enviar imagens para adivinharmos todos juntos.
+
+Angela Sousa, [2026.12.19 21:18]
+Eu não
+
+RBP, [2026.12.19 21:18]
+NINGUÉM ACERTOU OS 3
+
+luiza, [2026.12.19 21:18]
+não tô entendendo nada😂
+
+Ferr.:, [2026.12.19 21:18]
+Kkkkk
+
+Jacyra Sebastião, [2026.12.19 21:18]
+🤣🤣🤣🤣
+
+Gisele, [2026.12.19 21:18]
+🤣🤣
+
+Wesley, [2026.12.19 21:18]
+eu não
+
+Sara, [2026.12.19 21:18]
+🫣🤣
+
+Gilberto, [2026.12.19 21:18]
+[ Foto ]
+
+cintia cortes, [2026.12.19 21:18]
+As frutas estão diferentes theodore 🤣🤦🏽‍♀️
+
+Andrea Bispo, [2026.12.19 21:18]
+Todos
+
+barata, [2026.12.19 21:18]
+Laranja
+
+moreira, [2026.12.19 21:18]
+Vamos mesmo ganhar dólares? 😂
+
+Arlinda, [2026.12.19 21:18]
+somos duas
+
+Theodore, [2026.12.19 21:19]
+Todos adivinharam mal, mas não se preocupem. Da próxima vez vou encontrar imagens mais difíceis.
+
+Lorenzo, [2026.12.19 21:19]
+cerejas
+
+Tatarovska, [2026.12.19 21:19]
+então, o esforço também vale 😉
+
+Tania Martins, [2026.12.19 21:19]
+🤣🤣🤣🤣🤣🤣
+
+Carlos, [2026.12.19 21:19]
+😂😂😂😂
+
+Ilto, [2026.12.19 21:19]
+😂😂😂
+
+Jacyra Sebastião, [2026.12.19 21:19]
+Goiaba
+
+RBP, [2026.12.19 21:19]
+Laranja acertou muita gente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e60f3d2e7b1572177b6443250e1f6f71e17802db532c5a15daf6f6a5e86381e.png)
+[Contexto 2](../../assets/originals/2f153ea7a926a2236e0acd2126b450699170d1d1131ce007cb90742e53e89fc2.png)
+[Contexto 3](../../assets/originals/2ee3d08403192ec01755cf2867a1dad5294584f5801a36ecae94ff5d3641e8cd.png)
+[Contexto 4](../../assets/originals/2c8813473eaac155d9337c8ce890fc81cb759790b69afaeb7aa50a344381d5fa.png)
+[Contexto 5](../../assets/originals/29ecb929511b2e746cdad460dd111b4bc27d24fd91ab1844169d200160670e4b.png)
+[Contexto 6](../../assets/originals/6aa22cc916d56a1b1811fd68de317ad8ad7a196bd20f873cf4e8dcb427fb1c4e.png)
+[Contexto 7](../../assets/originals/31814cb66e2dba7e6bb84c63bb3968605f675ce9fa4506ad50b455ea68f3ee87.png)
+[Contexto 8](../../assets/originals/283e7573a4a1e1611d5f7cdf2a6ad9ee01617090656a6eaa8c9c04fccbdf8b1d.png)
+
