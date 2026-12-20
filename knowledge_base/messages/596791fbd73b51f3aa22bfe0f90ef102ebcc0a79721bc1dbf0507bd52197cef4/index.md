@@ -913,3 +913,176 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7b433347bd2ca8435650872e235aeb4eb69bb24a4ac50c20099682ee2007c0ab.png)
 [Contexto 8](../../assets/originals/9629ce1733d64d5f5b99f095159f4bfb2ad5ef4b6a6c7682718d9ce86418314b.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/79bfd0a96c7eebb752e9e1d9d1106e4b31eda95f67783574609f8d5fdf30acf6.png)
+
+```text
+Issac Velozo, [2026.12.19 20:51]
+Presente
+
+Vitorino, [2026.12.19 20:52]
+presente
+
+Amadeu, [2026.12.19 20:52]
+presente
+
+ligiapaulo, [2026.12.19 20:55]
+boa noite
+
+menezes, [2026.12.19 20:55]
+Boa noite a Todos sou ivo recrutei hoje com Sucesso 3 novos membros e subi para a categoria  elite S recebi os meus bonos e recompensas totalizando o valor de 482 USDT.
+Os mesmos agradecimentos a minha orientadora aos meus covidados e ao meu Gestor Alex
+
+Yolanda, [2026.12.19 20:56]
+[ Foto ]
+
+Soares, [2026.12.19 20:56]
+Boa noite
+
+Sara Moreira, [2026.12.19 21:00]
+presente
+
+costa, [2026.12.19 21:00]
+Presente
+
+Laura, [2026.12.19 21:00]
+presente
+
+diego, [2026.12.19 21:01]
+presente
+
+Jesus, [2026.12.19 21:01]
+presente
+
+Grace, [2026.12.19 21:01]
+Presente
+
+Eduardo, [2026.12.19 21:01]
+presente
+
+Paula Silva, [2026.12.19 21:01]
+presente
+
+Eva Horta, [2026.12.19 21:01]
+boa noite
+
+cris, [2026.12.19 21:01]
+boa noite
+
+costa, [2026.12.19 21:01]
+Presente
+
+Edgar, [2026.12.19 21:01]
+[ Foto ]
+
+Balde, [2026.12.19 21:01]
+Boa noite gentes
+
+Angela Sousa, [2026.12.19 21:01]
+[ Foto ]
+
+David, [2026.12.19 21:01]
+Boa noite
+
+Gloria, [2026.12.19 21:01]
+aqui
+
+Guilherme, [2026.12.19 21:01]
+[ Foto ]
+
+Fénix Infinity, [2026.12.19 21:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ba01b40f9153bc5d02f7c0656c9e73e90da8c4243e352c755cde8b7b42f44d3.png)
+[Contexto 2](../../assets/originals/af4d0b2c079755016d13371b124a1e384c166a7957aa055eee0cac272396e89f.png)
+[Contexto 3](../../assets/originals/89f8fa192555412041bfacf7da5ba632c2e14a1172dc879b01fb5a43335c561f.png)
+[Contexto 4](../../assets/originals/48c9926f80bc1a3db4fd8fd6dc5d664a51d58eb34a5569ddbaa6ed0211ced338.png)
+[Contexto 5](../../assets/originals/a98aaa160f08fb54c379b197b104a17023f0957249f044b0d616e9ea5d21c3aa.png)
+[Contexto 6](../../assets/originals/dc6974ccde7226ab91323f631eba77565961ad6df7171732e8156fa79be55956.png)
+[Contexto 7](../../assets/originals/dc3df320040db82eb1207eec78e49c1562cfc129e013eaa99e4a7140cb404c1b.png)
+[Contexto 8](../../assets/originals/79bfd0a96c7eebb752e9e1d9d1106e4b31eda95f67783574609f8d5fdf30acf6.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/b8dc4c3b6848ba8064e7e45725c4ec399abd6993689cb65f18ff3b805c713ff6.png)
+
+```text
+TIMI--NO.08, [2026.12.19 20:42]
+✅✅✅🎉🎉🎉
+Raquel, agente de nível 3 da equipa do Alexey, organizou e realizou com sucesso um encontro presencial no Porto, com um total de 30 participantes!
+
+Isto não só demonstra a excelente capacidade de organização e execução da Raquel, como também reflete o bom ambiente da equipa, de expansão ativa e comunicação proativa.
+
+Diogo, [2026.12.19 20:46]
+[ Foto ]
+
+Diogo, [2026.12.19 20:47]
+Depois de o meu amigo se juntar ao TIMI como parceiro, comprou o dispositivo T4 e ainda pode usufruir de 5 dias de rendimentos do dispositivo T5. Ele ficou muito contente.
+
+Guilherme, [2026.12.19 20:48]
+bom noite
+
+Gilberto, [2026.12.19 20:48]
+Presente
+
+Yolanda, [2026.12.19 20:48]
+[ Foto ]
+
+Diogo, [2026.12.19 20:49]
+[ Foto ]
+
+Diogo, [2026.12.19 20:49]
+Olá a todos, sou o Diogo. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+João Batista, [2026.12.19 20:50]
+Presente
+
+kawã, [2026.12.19 20:50]
+boa noite
+
+Eduardo, [2026.12.19 20:50]
+presente
+
+Issac Velozo, [2026.12.19 20:51]
+Presente
+
+Vitorino, [2026.12.19 20:52]
+presente
+
+Amadeu, [2026.12.19 20:52]
+presente
+
+ligiapaulo, [2026.12.19 20:55]
+boa noite
+
+menezes, [2026.12.19 20:55]
+Boa noite a Todos sou ivo recrutei hoje com Sucesso 3 novos membros e subi para a categoria  elite S recebi os meus bonos e recompensas totalizando o valor de 482 USDT.
+Os mesmos agradecimentos a minha orientadora aos meus covidados e ao meu Gestor Alex
+
+Yolanda, [2026.12.19 20:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79bfd0a96c7eebb752e9e1d9d1106e4b31eda95f67783574609f8d5fdf30acf6.png)
+[Contexto 2](../../assets/originals/68d8cf5ec1433e31cc96853e3a2c8e42f9635ce2e5381541cbffd2608bf1ca64.png)
+[Contexto 3](../../assets/originals/1402ef4a8cda4a04eb4ce0797c12a053ffea444d9d850b2564f2823fc751f3b7.png)
+[Contexto 4](../../assets/originals/1ab107d4e1c2038bceb05111eb9b724d1c2e8a63dcecf0147109a06804ef3f26.png)
+[Contexto 5](../../assets/originals/ec4472fc954e9c9484919848a7b128d27fd610ad050cdd29deef64eff0d8a98d.png)
+[Contexto 6](../../assets/originals/1c351df57d3fea4cf7d46caf17b8521df7607bc9ac67f6e18fa671ce6b9af14d.png)
+[Contexto 7](../../assets/originals/e9c8801fd4813e7d50eb4e9cd8eb8b82d804c2edd2cf4745e81fe0b7b1d90a45.png)
+[Contexto 8](../../assets/originals/05b7c195f7f9b527d1017e2aec7c3b9fd9d8fbee1025679f23115e486e414565.png)
+[Contexto 9](../../assets/originals/09f7be8480ae6162685b323ac240b7000bef72ae12b18fb3abe3c1ac4080042b.png)
+[Contexto 10](../../assets/originals/b8dc4c3b6848ba8064e7e45725c4ec399abd6993689cb65f18ff3b805c713ff6.png)
+
