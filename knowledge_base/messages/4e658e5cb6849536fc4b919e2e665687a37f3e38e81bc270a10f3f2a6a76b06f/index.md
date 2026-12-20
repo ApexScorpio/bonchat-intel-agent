@@ -343,3 +343,53 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ce274977e88d22cfef3f8cf391670d8c14bb742af4a19cb052e04340da8b88e3.png)
 [Contexto 8](../../assets/originals/30f075900caaac7b8758d6e4699d56c1f8d4aa5bf00465aeb98979c116127004.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/07a6361c926c77e0b3d7d7e05b6012cc90243597640f9928b1ced3d525126f85.png)
+
+```text
+TIMI, [2026.12.18 19:06]
+🎊🎊🎊A parceira Nicole, do Brasil, mostra-vos antecipadamente a disposição do novo Centro de Experiência TIMI!
+
+Vamos aguardar juntos com expectativa a inauguração do Centro de Experiência e convidar mais parceiros a entrar na TIMI e experimentar pessoalmente o encanto da mobilidade verde!
+
+TIMI, [2026.12.18 19:45]
+[ Vídeo ]
+
+TIMI, [2026.12.18 22:28]
+[ Vídeo ]
+
+TIMI, [2026.12.18 22:30]
+👏👏👏A excelente agente Marisa, da região de Portimão, organizou com sucesso uma reunião de desenvolvimento de agentes de equipa com mais de 80 participantes! Uma equipa excelente não dispensa ação proativa e crescimento conjunto.
+
+Esperamos que mais parceiros aprendam com a Marisa, melhorem continuamente a capacidade de liderança e liderem a equipa para um novo patamar!
+
+TIMI, [2026.12.19 14:21]
+[ Foto ]
+
+TIMI, [2026.12.19 14:24]
+[ Vídeo ]
+
+TIMI, [2026.12.19 14:24]
+Através do jantar, todos podem conhecer a TIMI de forma mais aprofundada, partilhar experiências e reforçar a confiança numa conversa descontraída, explorando em conjunto novas direções para o desenvolvimento da equipa!
+
+TIMI, [2026.12.19 14:25]
+[ Foto ]
+
+TIMI, [2026.12.19 14:25]
+[ Foto ]
+
+TIMI, [2026.12.19 14:26]
+✨✨O Natal está quase a chegar! Já estão todos preparados para oferecer presentes de Natal aos vossos amigos? 🎄🎁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30f075900caaac7b8758d6e4699d56c1f8d4aa5bf00465aeb98979c116127004.png)
+[Contexto 2](../../assets/originals/19a183f443ed01341f411474205a90a835b1e2a951d4a1dabc2957423a439959.png)
+[Contexto 3](../../assets/originals/0afb93cd18461283a6f0aafc793da5e38a80bb766c1bf183fb677ade32ff85b3.png)
+[Contexto 4](../../assets/originals/51302f7bc4d3969a26399a7364d94d8e42bde4b0bb6a526f4f0de1d3368ce8cf.png)
+[Contexto 5](../../assets/originals/48b359580385e66abba4332016c435fb2b9966188f98cb69e26155039a819117.png)
+[Contexto 6](../../assets/originals/95a353b33cff3ae905486297de1f28bc0f23d158438f0675455d835e299428fc.png)
+[Contexto 7](../../assets/originals/0ab151e4e4de03c4f0ace4ac7ee237458a9f165bb7497e6694217f6e9660cdf0.png)
+[Contexto 8](../../assets/originals/07a6361c926c77e0b3d7d7e05b6012cc90243597640f9928b1ced3d525126f85.png)
+
