@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T14:20:30.620069",
+  "at": "2026-12-20T14:21:47.087033",
   "mode": "text_only",
   "shift": "RECUPERACAO_19",
   "target_date": "2026-12-19",
@@ -7,7 +7,7 @@
   "channels": {
     "Grupo de reuniões": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "grupo/conta não confirmado",
       "error_code": "NATIVE_RESTART_LATEST_NOT_CONFIRMED",
       "scan_key": "341243a89180b5f253149230c26814953cb234496d6f84d46126ff2a6a028c27",
       "frames": 1,
@@ -260,7 +260,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 30.781
+    "elapsed_seconds": 30.625
   },
   "purpose": null,
   "scope_id": null,
