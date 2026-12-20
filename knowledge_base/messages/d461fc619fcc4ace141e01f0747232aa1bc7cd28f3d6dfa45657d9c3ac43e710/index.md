@@ -9660,3 +9660,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a6c2c62e8200e0e9e89337852fb041547386a3af6c0519bfbbbb2d403ef22562.png)
 [Contexto 8](../../assets/originals/f92dc460bca17fe800b37873ef181b980826a1ee59f569031648f84e300fa2a2.png)
 
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/4875da0c10760f8b3ca91073e9e6d2ccd643a366726623faa741f476c91c5ed3.png)
+
+```text
+Inácio, [2026.12.19 12:01]
+[ Foto ]
+
+Belmira, [2026.12.19 12:06]
+[ Foto ]
+
+Alexandra, [2026.12.19 12:20]
+Apoiamos o Theodore o MELHOR GESTOR DA TIMI
+
+Haian, [2026.12.19 12:23]
+[ Foto ]
+
+Ana Petrucci, [2026.12.19 12:23]
+Theodore, melhor gestor da TIMI.
+
+Ciso, [2026.12.19 12:27]
+boa tarde
+
+marinho, [2026.12.19 12:29]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.19 12:34]
+bom dia pessoal Timi
+
+silva, [2026.12.19 12:34]
+bom dia
+
+Nuno Rebelo, [2026.12.19 12:49]
+Bom dia e bom fim de semana TIMI'S ✨🪬🍀💫
+
+diego, [2026.12.19 12:50]
+Bom-dia timi
+
+Braz, [2026.12.19 12:51]
+😉
+
+Ferr.:, [2026.12.19 12:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f92dc460bca17fe800b37873ef181b980826a1ee59f569031648f84e300fa2a2.png)
+[Contexto 2](../../assets/originals/c26309e7f1ce462a55482eb96ec7f87debfb68aab5811fceb2682c3aa74c85bd.png)
+[Contexto 3](../../assets/originals/21909d3a4d535ede95c16ea74b8efd97fe6ea087d8021ea462f01d6264f574e9.png)
+[Contexto 4](../../assets/originals/12b6cc5698faeabf87eac21cd39b85b422bdcec778c7b0b195af1a03c4476878.png)
+[Contexto 5](../../assets/originals/fc137bf1dd44e700329818323b4660404fbc530df54366bef67438470d680358.png)
+[Contexto 6](../../assets/originals/62efd2365c48ac514af633ef1c798c1b97d3a6360c6bfa530b886d04f78a8935.png)
+[Contexto 7](../../assets/originals/b1f525e096628225d6e656cac7571f1832b1d64f6bd493ed895db9b4d5a274e1.png)
+[Contexto 8](../../assets/originals/4875da0c10760f8b3ca91073e9e6d2ccd643a366726623faa741f476c91c5ed3.png)
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/3852096c7cb54334a2e20aa54a1702a9139ed6c37943f8027936508f0028da8d.png)
+
+```text
+Inácio, [2026.12.19 11:36]
+[ Foto ]
+
+renato, [2026.12.19 11:40]
+Bom fim de semana a todos
+
+Paulo, [2026.12.19 11:43]
+[ Foto ]
+
+Paulo, [2026.12.19 11:43]
+Mais um levantamento bem sucedido
+
+TIMI Mall — Administrador, [2026.12.19 11:51]
+🚀🚀🚀 Atenção, parceiros: faltam 9 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI Mall — Administrador, [2026.12.19 12:00]
+🚀🚀🚀 Atenção, parceiros: o período de compra da loja TIMI começou oficialmente.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Inácio, [2026.12.19 12:01]
+[ Foto ]
+
+Belmira, [2026.12.19 12:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4875da0c10760f8b3ca91073e9e6d2ccd643a366726623faa741f476c91c5ed3.png)
+[Contexto 2](../../assets/originals/119ca3fea8b7fd22a6608e110936963e66528e295d93dc1b4787e61475d8c707.png)
+[Contexto 3](../../assets/originals/df34b7f802b41c7d2d089c729445c03ab10581d97ff5189fd3f0451b02dfcc4a.png)
+[Contexto 4](../../assets/originals/5da611c9bf3dff122bb3fb0d4abbda32385dfc2c96452b702d57482a3efabf4e.png)
+[Contexto 5](../../assets/originals/89daaa1f5a5fb634da806060ed8d10ee7765de485a7a1bb0f6af3bfc66df5c53.png)
+[Contexto 6](../../assets/originals/1ada3f39c10b1430026c7bbda2420a28ed7fa1cc92829db6ad93c4c303c58328.png)
+[Contexto 7](../../assets/originals/2dbc3ef111df647d55e341a111b927633f2cdf45f9167d9196d356b5ebd10105.png)
+[Contexto 8](../../assets/originals/3852096c7cb54334a2e20aa54a1702a9139ed6c37943f8027936508f0028da8d.png)
+
