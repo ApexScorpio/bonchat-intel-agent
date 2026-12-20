@@ -1589,3 +1589,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/003fa4bff06cb70daab88a5fdb9d3fd7f4992d3eb38263a25981618d7ef25352.png)
 [Contexto 8](../../assets/originals/243cccd89377fa91b1a729bac53bfd67fbeba27b99837a6248241f663d02e7cc.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/c0e795cd71160054fd6f3a6ba23124e35f6d7bd3aa557070578e7ebcca3be88f.png)
+
+```text
+Ana, [2026.12.19 20:04]
+[ Foto ]
+
+Edgar, [2026.12.19 20:04]
+[ Foto ]
+
+Darcylene, [2026.12.19 20:04]
+Presente
+
+Rosana Sousa, [2026.12.19 20:04]
+[ Foto ]
+
+Ferr.:, [2026.12.19 20:04]
+Presente
+
+Helena, [2026.12.19 20:04]
+[ Foto ]
+
+Túlio Vaz, [2026.12.19 20:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4c5eaf17a5c0a3827aa061c7cebb6b0e0bd01eb85062fea3fbd3930446f647b.png)
+[Contexto 2](../../assets/originals/b03679b64a7535e21176b01de1309ce272b63ce4dcae7f5ea8a40311beec50da.png)
+[Contexto 3](../../assets/originals/8e6f2c29ce7f018deb8c43039b0724fc8e35ce91bc5b7136675aee610a525e97.png)
+[Contexto 4](../../assets/originals/9b4a7a77c6757d2ab5aaf6f18d9f024b27de27b8cd81d451b959a000348a130e.png)
+[Contexto 5](../../assets/originals/197d4b3a76d77c4079fa91f9d7abe282c23d2f08c8e9a6e18b3f7858dfc21dae.png)
+[Contexto 6](../../assets/originals/3f6b7887a2b6830a7fc8734504239f149308d353692edb23d594a895fa651adc.png)
+[Contexto 7](../../assets/originals/61944dd2b8d6b25483102aada929ca258be24c4578c53d6909df72a4592af7cd.png)
+[Contexto 8](../../assets/originals/c0e795cd71160054fd6f3a6ba23124e35f6d7bd3aa557070578e7ebcca3be88f.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/a3cc3ccdc60519def126aa963249f8d019f90e4dbcf14a0130eab703cd527b68.png)
+
+```text
+taci, [2026.12.19 20:03]
+Presente
+
+Ediney007, [2026.12.19 20:03]
+presente
+
+Joel ferros, [2026.12.19 20:03]
+boa noite
+
+Cabonguê, [2026.12.19 20:03]
+Presente
+
+Rodrigo, [2026.12.19 20:03]
+Bora aproveitar as promoções pra conseguir parceiros pra timi galera
+
+Sandra Filipa, [2026.12.19 20:03]
+[ Foto ]
+
+Miguel Santos, [2026.12.19 20:04]
+[ Foto ]
+
+Edgar, [2026.12.19 20:04]
+[ Arquivo : vft3511166105013528005.jpeg ]
+
+edmar, [2026.12.19 20:04]
+present
+
+Ana, [2026.12.19 20:04]
+[ Foto ]
+
+Edgar, [2026.12.19 20:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ce730f67238b4ebf389056ba43fc568b776971bc0d1851e7a772b0d6ea678ef.png)
+[Contexto 2](../../assets/originals/51ff98d7b31386ea74d002a435504428135823bcbaa425e05eeefdc97b9d0f8e.png)
+[Contexto 3](../../assets/originals/56df5f0d77b6bda3d3663c9c1ae99370c3792bcd84369f276324349e2c70c1f7.png)
+[Contexto 4](../../assets/originals/9ddb215562d5a56adc24b082f0fef518206d61d9309b0026f50799dcd37097db.png)
+[Contexto 5](../../assets/originals/573e0e14b83d09880fd87d02956194d6fae7018c1a663565b4d5a02300cf4932.png)
+[Contexto 6](../../assets/originals/689f965ab2af94997189bd6ffa7c1729f07d4da8bee101c7bab013034f74c603.png)
+[Contexto 7](../../assets/originals/b60d385c642fc41b4409bb346a7624c4e51f8176d5b73c342bc54c6069cb9fc3.png)
+[Contexto 8](../../assets/originals/a3cc3ccdc60519def126aa963249f8d019f90e4dbcf14a0130eab703cd527b68.png)
+
