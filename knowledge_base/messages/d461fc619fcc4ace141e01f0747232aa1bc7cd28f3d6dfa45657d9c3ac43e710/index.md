@@ -4157,3 +4157,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5293b154e7630c745c1046fa65b75ff3d63cede4a5ac308b766808439626e043.png)
 [Contexto 8](../../assets/originals/0a7be071622ea1cd7ec2ae2e3f56c37b61d33ff71e04eb7e35157232309e0ef6.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/64f614cc91427870e167b88cbf30c5812004ac136f99578b75e03e970a0d8ca2.png)
+
+```text
+Pinto, [2026.12.19 21:20]
+Adoro
+
+Miguel Libanio, [2026.12.19 21:20]
+[ Foto ]
+
+Vale, [2026.12.19 21:20]
+castanha
+
+Theodore, [2026.12.19 21:20]
+É cebola?
+
+maria quintinhas, [2026.12.19 21:20]
+pera
+
+ligiapaulo, [2026.12.19 21:20]
+pera
+
+Daisy, [2026.12.19 21:20]
+[ Foto ]
+
+Daisy, [2026.12.19 21:20]
+Que fruta é essa?
+
+Andrea Bispo, [2026.12.19 21:20]
+🤣🤣🤣
+
+Ligia, [2026.12.19 21:20]
+pera
+
+santos, [2026.12.19 21:20]
+pera
+
+Vale, [2026.12.19 21:20]
+castanha
+
+carla, [2026.12.19 21:20]
+Kkk
+
+Manuel Duarte, [2026.12.19 21:20]
+castanha
+
+Theodore, [2026.12.19 21:20]
+Isto é fruta.
+
+Roque, [2026.12.19 21:20]
+pera
+
+Tiago, [2026.12.19 21:20]
+Safu
+
+costa, [2026.12.19 21:20]
+Nectarina
+
+cabeça, [2026.12.19 21:20]
+porfavor hoje não tá bem
+
+Leandro, [2026.12.19 21:20]
+beringela
+
+Ilto, [2026.12.19 21:20]
+safu
+
+Lorenzo, [2026.12.19 21:20]
+berenjenas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a7be071622ea1cd7ec2ae2e3f56c37b61d33ff71e04eb7e35157232309e0ef6.png)
+[Contexto 2](../../assets/originals/c0f07968301a2b4b0c47f5cbef5591358f1d9a4be59fb86802afb8125d513095.png)
+[Contexto 3](../../assets/originals/2bf54d52cf8c3d4e4cda369838667604d70804e96c2cfe4592d882300c6d243d.png)
+[Contexto 4](../../assets/originals/f093b7cb760f4c042b643555b58ef4c61ce1fb0e86a8be1aefa98c7b2f508d55.png)
+[Contexto 5](../../assets/originals/ce1e48c7b87796c6d297cca40f5bdb44425a2863981e11698284fc930cb4e52c.png)
+[Contexto 6](../../assets/originals/b0793c6208758b2775b8771484906d066adc13b6cb1f6cb71e71692903133c86.png)
+[Contexto 7](../../assets/originals/da12971d9f41423c4fb955b2485508f391e1f27db9809d5009cb23e4e67d489f.png)
+[Contexto 8](../../assets/originals/64f614cc91427870e167b88cbf30c5812004ac136f99578b75e03e970a0d8ca2.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/65653d66ecfeecfa73dc468eeb62aa286ec12bed41b6c3ab95accafb4bbb5f8f.png)
+
+```text
+Alex Souza Colombo, [2026.12.19 21:19]
+[ Foto ]
+
+Jacqueline, [2026.12.19 21:19]
+[ Foto ]
+
+Angela Sousa, [2026.12.19 21:19]
+😜
+
+kerollen Ramos, [2026.12.19 21:19]
+Kkkk
+
+Raiane Schlickmann, [2026.12.19 21:20]
+eu coloquei melão mas pode ser uma uva
+
+Salomé, [2026.12.19 21:20]
+[ Foto ]
+
+Lucília, [2026.12.19 21:20]
+Uma verdadeira salada de fruta
+
+Pinto, [2026.12.19 21:20]
+Adoro
+
+Miguel Libanio, [2026.12.19 21:20]
+[ Foto ]
+
+Vale, [2026.12.19 21:20]
+castanha
+
+Theodore, [2026.12.19 21:20]
+É cebola?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/64f614cc91427870e167b88cbf30c5812004ac136f99578b75e03e970a0d8ca2.png)
+[Contexto 2](../../assets/originals/236499a9267fd4bd07a2270986472bff796cd42ac5d7dfe2eeb4d60a93a6ffce.png)
+[Contexto 3](../../assets/originals/8609775ebd29e9c278ffd0f6a0332971060b03797bdeb3372713d32bcbeb3481.png)
+[Contexto 4](../../assets/originals/84b959de0232a11ff02b91c1f7d24d72aad8955a73e515c3dd0f6c7c2e1d219a.png)
+[Contexto 5](../../assets/originals/cac4793c254d6b08e105b504271cd6049eb143f8481ac94ad1e699894739637c.png)
+[Contexto 6](../../assets/originals/8dd2d5d7e67a40eb4173fa3c08decfc020d1d1bbd899757e082632b6f1b79bed.png)
+[Contexto 7](../../assets/originals/4d1680c1c8d5ac842f7a709f5d9c3e1c6cfec80c6a04bcf02e74f5ba4d38f662.png)
+[Contexto 8](../../assets/originals/65653d66ecfeecfa73dc468eeb62aa286ec12bed41b6c3ab95accafb4bbb5f8f.png)
+
