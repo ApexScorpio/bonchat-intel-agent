@@ -5544,3 +5544,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/30f9aa4aface9f2e137f4e667b1101d9b2d8ce702ed8ac508d198a202ddb03ca.png)
 [Contexto 8](../../assets/originals/9d7afdb4c946d66d975798813bc0c27a29b1db6d44a60f4c27049c1ef409b05d.png)
 
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/8af37586550fef10bd9001f3a95b40675d809b4ed24e46b6e2a11c438af884c2.png)
+
+```text
+Lisa, [2026.12.19 13:32]
+[ Foto ]
+
+Lisa, [2026.12.19 13:32]
+Cod esgotado
+
+mariocosta, [2026.12.19 13:32]
+Os meus sentidos pêsames para toda a família!
+
+Juvenil, [2026.12.19 13:33]
+meus sentimentos
+
+Nadisonc7, [2026.12.19 13:34]
+bom dia
+
+vania reis, [2026.12.19 13:34]
+Sim
+
+carlos, [2026.12.19 13:35]
+[ Foto ]
+
+carlos, [2026.12.19 13:35]
+Mais uma retirada com sucesso. Obrigado equipa e obrigado Alexey.
+
+Túlio Vaz, [2026.12.19 13:35]
+Sim todos os dias é tudo agarrado muito depressa
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9d7afdb4c946d66d975798813bc0c27a29b1db6d44a60f4c27049c1ef409b05d.png)
+[Contexto 2](../../assets/originals/aefa606b31f630ea739d2f44e39f6b62bb47b5fa4221edc695b993d1e7285990.png)
+[Contexto 3](../../assets/originals/10e6694fa0a8528a06e45ffe6c9c24e9bbe10fc6fb3b1d59f694363e20d6e981.png)
+[Contexto 4](../../assets/originals/3902727674118fad38ab7cf3b4ea9cb8171568cddde3627331f7f21fd66a92d3.png)
+[Contexto 5](../../assets/originals/5ab4d4737b7d37b8b63d8e85e6ca3d1d5cb97e9d3f7ff2ac11804ce2ef484f88.png)
+[Contexto 6](../../assets/originals/37a7d99d2de054d9007b20d5b6fed4310504aaad3d24eb6da5808c830fd31a22.png)
+[Contexto 7](../../assets/originals/3d4ac10ff21e899155eaaf8c666596669af8ccf5ff1b67669d9755a7e65ac564.png)
+[Contexto 8](../../assets/originals/8af37586550fef10bd9001f3a95b40675d809b4ed24e46b6e2a11c438af884c2.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/c07020941ee1a595d6c6c72cc4f863dbd12552b03c69ff980085879b0a7ebd55.png)
+
+```text
+Rozelia, [2026.12.19 13:27]
+[ Foto ]
+
+Alex Novais, [2026.12.19 13:27]
+[ Foto ]
+
+Ricardo, [2026.12.19 13:28]
+os meus sentimentos a toda a família
+
+Lucy MArie, [2026.12.19 13:28]
+Que bonito
+
+Adriana Correia, [2026.12.19 13:28]
+bom dia
+
+Miguel Santos, [2026.12.19 13:30]
+[ Vídeo ]
+
+Miguel Santos, [2026.12.19 13:30]
+[ Vídeo ]
+
+Hugo Costa, [2026.12.19 13:30]
+Meus sentimentos a toda a família😥
+
+Lisa, [2026.12.19 13:32]
+[ Foto ]
+
+Lisa, [2026.12.19 13:32]
+Cod esgotado
+
+mariocosta, [2026.12.19 13:32]
+Os meus sentidos pêsames para toda a família!
+
+Juvenil, [2026.12.19 13:33]
+meus sentimentos
+
+Nadisonc7, [2026.12.19 13:34]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d7e1b9173dbadee4722ff8cf10b1e06f0ef536dd10d7b18956f53818d96ed7e.png)
+[Contexto 2](../../assets/originals/1c58de780d047895c2bcdee9d3fc881172e9e375bfee2df5904dc76f0e93c1d0.png)
+[Contexto 3](../../assets/originals/ddebcfdcbc6d0c43e098c439950d1d93be979b0fa7465c3a721d56da5895a37f.png)
+[Contexto 4](../../assets/originals/3c897aabdac6a27cbc72ab6b5888ef62140c25664faaa08e76824a1948415181.png)
+[Contexto 5](../../assets/originals/c4867d46b9dbdb4e804cd6dcd79a989b33d32535f6a1d19c37d62960124e6e25.png)
+[Contexto 6](../../assets/originals/7e4831ed137a2757ec16aecf86a8e5034f888c17f5307e52c5e5070d309c04f6.png)
+[Contexto 7](../../assets/originals/271b2e60312acf96a02b94f62b0378966d3f8480b09cd8e84937e5f7fc81e0ef.png)
+[Contexto 8](../../assets/originals/c07020941ee1a595d6c6c72cc4f863dbd12552b03c69ff980085879b0a7ebd55.png)
+
