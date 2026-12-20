@@ -3918,3 +3918,242 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/45daabcae45c795b96e002a24a2cfb0a3db4391e9c857a95137211771afee485.png)
 [Contexto 8](../../assets/originals/6554070d17697f1a9fb19d9c31153cb56d94607cd14bef3dc86b6aa2eb259501.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/857c173cdbdbc77c07c70663eefa0c1bca875667965ca822d94e0a5eba76b934.png)
+
+```text
+Martins, [2026.12.19 21:21]
+manga
+
+kerollen Ramos, [2026.12.19 21:21]
+Abóbora?
+
+armelys, [2026.12.19 21:21]
+Uma uva
+
+Mónica Pinheiro, [2026.12.19 21:21]
+😂😂😂
+
+Vanessa Cardoso, [2026.12.19 21:21]
+meloa
+
+Tatss, [2026.12.19 21:21]
+Manga
+
+Jacqueline, [2026.12.19 21:21]
+😂😂
+
+Sara, [2026.12.19 21:21]
+pêra
+
+Sara, [2026.12.19 21:21]
+pêra
+
+mimi, [2026.12.19 21:21]
+Whatttt😂😂
+
+Gisele, [2026.12.19 21:21]
+jaboticaba
+
+Sara, [2026.12.19 21:21]
+🍐
+
+cabeça, [2026.12.19 21:21]
+oferesa a todos nós
+
+Sara, [2026.12.19 21:21]
+🍐
+
+Theodore, [2026.12.19 21:21]
+Batata.
+
+Vera, [2026.12.19 21:21]
+pera
+
+kerollen Ramos, [2026.12.19 21:21]
+Pêra
+
+Andrea Bispo, [2026.12.19 21:21]
+pera.
+
+Miguel Libanio, [2026.12.19 21:21]
+ERRADO MALTA
+
+Vanessa Cardoso, [2026.12.19 21:21]
+todos temos que ter um miminho
+
+Daisy, [2026.12.19 21:21]
+Não
+
+cintia cortes, [2026.12.19 21:21]
+🍐 🍐
+
+matos, [2026.12.19 21:21]
+peraa
+
+Sara, [2026.12.19 21:21]
+pera
+
+Gilberto, [2026.12.19 21:21]
+[ Foto ]
+
+cintia cortes, [2026.12.19 21:21]
+Pera 🍐
+
+mimi, [2026.12.19 21:21]
+😂😂😂🤣🤣
+
+Daisy, [2026.12.19 21:21]
+Não
+
+ligiapaulo, [2026.12.19 21:21]
+cereja
+
+Fábio, [2026.12.19 21:21]
+cerejas
+
+matos, [2026.12.19 21:21]
+cerejas
+
+Miguel Libanio, [2026.12.19 21:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6554070d17697f1a9fb19d9c31153cb56d94607cd14bef3dc86b6aa2eb259501.png)
+[Contexto 2](../../assets/originals/6f58e1cae2bb643b098b39d0bc77cc9c29fc134315589904dfe429c4144a4db1.png)
+[Contexto 3](../../assets/originals/e8ea32faf4079cd8f809abe1fee1adcbfd831acc1e6f1de96b2eba5a048fddc8.png)
+[Contexto 4](../../assets/originals/ee5caa67ad15c9ddd1b20fe7be45542d24332a25cd2ab3bf7cfd4aa4b39fab80.png)
+[Contexto 5](../../assets/originals/b996a9ee41159d8b40a18ea94b0d127898e18051334313f9f663b0d345da2eec.png)
+[Contexto 6](../../assets/originals/0cfec6f5f907ab9817ddbbf57816b513afc0231c5008decb2c83edb001a395e3.png)
+[Contexto 7](../../assets/originals/b8d595f7cd6233a93568e3685a209904758a4e2af53c9263d06951809b08ac53.png)
+[Contexto 8](../../assets/originals/857c173cdbdbc77c07c70663eefa0c1bca875667965ca822d94e0a5eba76b934.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/0a7be071622ea1cd7ec2ae2e3f56c37b61d33ff71e04eb7e35157232309e0ef6.png)
+
+```text
+Theodore, [2026.12.19 21:20]
+Isto é fruta.
+
+Roque, [2026.12.19 21:20]
+pera
+
+Tiago, [2026.12.19 21:20]
+Safu
+
+costa, [2026.12.19 21:20]
+Nectarina
+
+cabeça, [2026.12.19 21:20]
+porfavor hoje não tá bem
+
+Leandro, [2026.12.19 21:20]
+beringela
+
+Ilto, [2026.12.19 21:20]
+safu
+
+Lorenzo, [2026.12.19 21:20]
+berenjenas
+
+monteiro dos reis, [2026.12.19 21:20]
+cebola
+
+Gustavo Gomes, [2026.12.19 21:20]
+pera
+
+Dália Da Silva, [2026.12.19 21:20]
+cafú
+
+Pedro Azevedo, [2026.12.19 21:20]
+tomate
+
+Ramos, [2026.12.19 21:20]
+queres é levar uma pera🤣
+
+cala gamito, [2026.12.19 21:20]
+pera
+
+cintia cortes, [2026.12.19 21:20]
+Peira
+
+Theodore, [2026.12.19 21:20]
+Dá o dinheiro. Adivinhei bem.
+
+maria quintinhas, [2026.12.19 21:20]
+pera
+
+Salomé, [2026.12.19 21:20]
+🤣🤣 castanha
+
+Miguel Libanio, [2026.12.19 21:20]
+Qual fruta Theodore?😂
+
+Pinto, [2026.12.19 21:20]
+comi hoje muita
+
+Noleto, [2026.12.19 21:20]
+Farinha kkk
+
+mimi, [2026.12.19 21:20]
+Jajaja🤣🤣🤣😂
+
+Gustavo Gomes, [2026.12.19 21:20]
+sim é fruta
+
+Tania Martins, [2026.12.19 21:21]
+🤣🤣🤣🤣🤣🤣🤣🤣🤣👏🏼👏🏼👏🏼👏🏼👏🏼🤣🤣🤣🤣🤣🤣🤣🤣
+
+Juvenil, [2026.12.19 21:21]
+agora sim uma pera
+
+Ilto, [2026.12.19 21:21]
+acertei, Daisy 5 usd para mim?
+
+Martins, [2026.12.19 21:21]
+manga
+
+kerollen Ramos, [2026.12.19 21:21]
+Abóbora?
+
+armelys, [2026.12.19 21:21]
+Uma uva
+
+Mónica Pinheiro, [2026.12.19 21:21]
+😂😂😂
+
+Vanessa Cardoso, [2026.12.19 21:21]
+meloa
+
+Tatss, [2026.12.19 21:21]
+Manga
+
+Jacqueline, [2026.12.19 21:21]
+😂😂
+
+Sara, [2026.12.19 21:21]
+pêra
+
+Sara, [2026.12.19 21:21]
+pêra
+
+mimi, [2026.12.19 21:21]
+Whatttt😂😂
+
+Gisele, [2026.12.19 21:21]
+jaboticaba
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/857c173cdbdbc77c07c70663eefa0c1bca875667965ca822d94e0a5eba76b934.png)
+[Contexto 2](../../assets/originals/4fe0aaad6f3bc51e7ac9841d5f501cfc6eccf491c5980f0613ac5c5756ba3f9f.png)
+[Contexto 3](../../assets/originals/a573fd3318bb49a39c72b91ab95c5c93f61a4e7b960c2921c957752aace2eefa.png)
+[Contexto 4](../../assets/originals/4257ed1001c7a79e42d2a935a78c8b96d587734aa3ad754a64b1a21bce555dab.png)
+[Contexto 5](../../assets/originals/c1235dfb65a08d282db3a2d19283360531339e8c86e2028c97af088a4c28b7b0.png)
+[Contexto 6](../../assets/originals/b752b9278e702cc172c370991a7da27b9ae4c071670cf3174c48d04d5734e366.png)
+[Contexto 7](../../assets/originals/5293b154e7630c745c1046fa65b75ff3d63cede4a5ac308b766808439626e043.png)
+[Contexto 8](../../assets/originals/0a7be071622ea1cd7ec2ae2e3f56c37b61d33ff71e04eb7e35157232309e0ef6.png)
+
