@@ -356,3 +356,160 @@ Obrigada ☺️
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/ea372c34f48373cd2fa717a6bf8fb619aced0b3d0f661eb0e5d52f42455011fc.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/41d03574ac560c555a38c7173ad082033154b7b33a60cd7c296bce8256a0f209.png)
+
+```text
+TIMI--NO.08, [2026.12.19 20:28]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.19 20:28]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 20:28]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 20:28]
+✅✅✅🎉🎉🎉
+Gisele, agente de nível 3 da equipa do Alexey, organizou e realizou com sucesso um encontro presencial no Porto, com um total de 30 participantes!
+
+Isto não só demonstra a excelente capacidade de organização e execução da Gisele, como também reflete o bom ambiente da equipa, de expansão ativa e comunicação proativa.
+
+Morais.H, [2026.12.19 20:28]
+Eu sou o Morais, e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 69
+Objetivo do desafio: 100
+Tempo do desafio: 31 dezembro 
+Recompensa do desafio: Xiaomi 18 Pro Max 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Vanessa, [2026.12.19 20:31]
+Olá a todos! Sou a Vanessa.
+
+Hoje, consegui ajudar o meu colega de equipa Ivo  Menezes a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+TIMI, [2026.12.19 20:34]
+[ Vídeo ]
+
+TIMI, [2026.12.19 20:34]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+TIMI--NO.08, [2026.12.19 20:42]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.19 20:42]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 20:42]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 20:42]
+✅✅✅🎉🎉🎉
+Raquel, agente de nível 3 da equipa do Alexey, organizou e realizou com sucesso um encontro presencial no Porto, com um total de 30 participantes!
+
+Isto não só demonstra a excelente capacidade de organização e execução da Raquel, como também reflete o bom ambiente da equipa, de expansão ativa e comunicação proativa.
+
+menezes, [2026.12.19 20:54]
+Boa noite a Todos sou ivo recrutei hoje com Sucesso 3 novos membros e subi para a categoria  elite S recebi os meus bonos e recompensas totalizando o valor de 482 USDT.
+Os mesmos agradecimentos a minha orientadora aos meus covidados e ao meu Gestor Alex
+
+Carlos, [2026.12.19 20:59]
+boa noite, esta semana recrutei mais um novo membro t5
+
+Kelly Melo, [2026.12.19 21:05]
+Obrigada ☺️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea372c34f48373cd2fa717a6bf8fb619aced0b3d0f661eb0e5d52f42455011fc.png)
+[Contexto 2](../../assets/originals/1cc47f9862ea331557e37be64ea3328a68357ed245c82dea6eeeda62e5ccb877.png)
+[Contexto 3](../../assets/originals/9b81b5c3112d442b345a899de87f9410550f67329a401f482ae7c6fc5c62af54.png)
+[Contexto 4](../../assets/originals/c28bcc9c972985ceb4f97371afb106eb9f67a1ef638246d054b46956a46a242d.png)
+[Contexto 5](../../assets/originals/2405e103220ae3461e917e5b0345ef0c1b9720750eb1f8707bdc506243511bf3.png)
+[Contexto 6](../../assets/originals/90cba73e419f9ca42c0166927f95934abd43f5b81bc6f388cb337e37baa285d8.png)
+[Contexto 7](../../assets/originals/90638efbcd1e8f8e9b1a6b65b5deeaa9f92e8b138ab554e485feca3e2eaa3c94.png)
+[Contexto 8](../../assets/originals/41d03574ac560c555a38c7173ad082033154b7b33a60cd7c296bce8256a0f209.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/41cb882fff7bd7fdd60175ceb59185f3a528995442d0ffc400db74096e5234fe.png)
+
+```text
+Márcio Santos, [2026.12.19 19:44]
+[ Foto ]
+
+iris, [2026.12.19 19:46]
+[ Foto ]
+
+Kelly Melo, [2026.12.19 19:59]
+Como que sei qual é o meu número ?
+
+Yolanda, [2026.12.19 20:01]
+o gestor Theodore e quem envia o número
+
+Lima, [2026.12.19 20:17]
+Olá!
+
+Lima, [2026.12.19 20:18]
+Olá a todos, sou o Gabriel.
+
+Hoje recrutei com sucesso o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento S Elite, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado ao meu convidador Rafael e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Roberta, [2026.12.19 20:20]
+Olá a todos, sou a Roberta.
+
+Hoje recrutei com sucesso o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento S Elite, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigada à minha convidadora Clarice e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+FabioPires, [2026.12.19 20:22]
+Boa noite
+
+TIMI--NO.08, [2026.12.19 20:28]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.19 20:28]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 20:28]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 20:28]
+✅✅✅🎉🎉🎉
+Gisele, agente de nível 3 da equipa do Alexey, organizou e realizou com sucesso um encontro presencial no Porto, com um total de 30 participantes!
+
+Isto não só demonstra a excelente capacidade de organização e execução da Gisele, como também reflete o bom ambiente da equipa, de expansão ativa e comunicação proativa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/41d03574ac560c555a38c7173ad082033154b7b33a60cd7c296bce8256a0f209.png)
+[Contexto 2](../../assets/originals/5efb7c5e70465ae8c38dbb3a5e78843c1f453243822a0f75aa7ccac6e2f6eb70.png)
+[Contexto 3](../../assets/originals/b1b3499fe4a5445504d67ab4ebb9a89c565920a30abc5abbff139f84702da633.png)
+[Contexto 4](../../assets/originals/c4b54ee4b85be642b99288a919f68317359d1894758ffd8ba106497ac29be230.png)
+[Contexto 5](../../assets/originals/863c3e6321a95dc18e00ba23be6c5a7ebc6f238f133181ac3556ac9ed3ae9551.png)
+[Contexto 6](../../assets/originals/8c202ef177165fecfec003ffff0102989a0c0bf7924a76a6c669018250cf1204.png)
+[Contexto 7](../../assets/originals/cf8b0f7388b6751485110b896422fb2671b6266d0fde500ba299ab6ba0878986.png)
+[Contexto 8](../../assets/originals/41cb882fff7bd7fdd60175ceb59185f3a528995442d0ffc400db74096e5234fe.png)
+
