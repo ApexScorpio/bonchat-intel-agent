@@ -1770,3 +1770,115 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fe324860f428d6ab3a4cc03a26fcec6f9893900ea37936c3402347ca26994483.png)
 [Contexto 8](../../assets/originals/e7aa312284f841144839c678bc93dba1b1ce11d572d45b59f106ebce1f662c78.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/92d1d6077e05bed705f308e54afb3547944dca2e9c5f840f1468df61ceb5f626.png)
+
+```text
+Gabriel, [2026.12.19 12:21]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 12:22]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 12:22]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 91.35% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Alexandra, [2026.12.19 12:22]
+Apoiamos o Theodore MELHOR GESTOR da TIMI 👏👏👏
+
+Haian, [2026.12.19 12:22]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 12:22]
+Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Anabela, [2026.12.19 12:23]
+nos não podemos comprar os parceiros da timi
+
+mimi, [2026.12.19 12:23]
+Por favor, há alguém que saiba como resolver o problema da senha de investimento? Continua sem funcionar e preciso de ajuda para conseguir aceder. Pode ajudar-me, por favor?
+
+Anabela, [2026.12.19 12:24]
+[ Foto ]
+
+Anabela, [2026.12.19 12:25]
+isto é para parceiros da timi e para novos também
+
+TIMI Mall — Administrador, [2026.12.19 12:26]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 12:26]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+Pedimos a todos que contactem antecipadamente o vosso convidante ou o vosso gestor e preparem fundos suficientes, para evitarem perder o horário de compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a38586310b5d27fca7eca66e210b3c257f435937c5f6b60f55925d575a9ea7e9.png)
+[Contexto 2](../../assets/originals/ef402e7d1d4bdd695c5a1c5fe3d618fe6e735d3c0056c16873ca604d23c238dc.png)
+[Contexto 3](../../assets/originals/125442ea4638f362d4e0a14a40ffd5125a539fcf54b239cc1c0490ab91cb1eb4.png)
+[Contexto 4](../../assets/originals/3bf41fb51453312e952d07e275847be4fb4672622182e0da1ea931e657dd77ca.png)
+[Contexto 5](../../assets/originals/c670d155b1cb1e7e3db703430d20654314670e3912de751b887014723f5ae52f.png)
+[Contexto 6](../../assets/originals/3e0e07eb07f8eb1b0398f7806892e47d7c9c5bec60d8933e21f6690e67cf2f3e.png)
+[Contexto 7](../../assets/originals/f2abdba7b3e509444b2db837e3bd1501cc7c9782d9d4e2a046a29028faa7c405.png)
+[Contexto 8](../../assets/originals/92d1d6077e05bed705f308e54afb3547944dca2e9c5f840f1468df61ceb5f626.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/7fd7a8fc59a3f90d632dbeaca8b103edc03ae0f23ff277ad4542fd64998c4e99.png)
+
+```text
+Fernando, [2026.12.19 12:16]
+[ Foto ]
+
+Fernando, [2026.12.19 12:16]
+Ajudei 2 pessoas L1 a concluir a compra com sucesso.
+
+LLIMA, [2026.12.19 12:17]
+ja reiniciei a timi mall mas não consigo concluir o investimento
+
+juliana, [2026.12.19 12:17]
+👏👏👏👏👏
+
+LLIMA, [2026.12.19 12:17]
+Por favor qual o contato da gestora Millie?
+
+Anabela, [2026.12.19 12:18]
+[ Foto ]
+
+Miguel Santos, [2026.12.19 12:18]
+[ Foto ]
+
+Fernando, [2026.12.19 12:19]
+[ Foto ]
+
+mariocosta, [2026.12.19 12:20]
+Apoio o gestor James Vick, para conquistar o prémio de Melhor Gestor do Ano!.
+
+Gabriel, [2026.12.19 12:21]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 12:22]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 12:22]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 91.35% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92d1d6077e05bed705f308e54afb3547944dca2e9c5f840f1468df61ceb5f626.png)
+[Contexto 2](../../assets/originals/f8771d5a93a8a927d182fce9ea7f2594604934f66af3e30ff3d473c49dcb3156.png)
+[Contexto 3](../../assets/originals/53c9069ec0e23ba3bf044e4a0119759fa38fc929d9af8ecd9ffe03e647b5b0ce.png)
+[Contexto 4](../../assets/originals/b26966b360f1f942f322e1c23f80512a962b3d0f856deb5b01bf18cd74ff979e.png)
+[Contexto 5](../../assets/originals/9f2235275e553026c49c3229f0b254c43a40dcdcb9f664dd03eea0de7ddede9d.png)
+[Contexto 6](../../assets/originals/8299b0c9a65bcedea61a4860e9824df163283c3882b3f00522021d0208308a8f.png)
+[Contexto 7](../../assets/originals/d339a6878277c4f828cac9afcfc01397c495741a6a7bc130db9d98916a1a45ff.png)
+[Contexto 8](../../assets/originals/7fd7a8fc59a3f90d632dbeaca8b103edc03ae0f23ff277ad4542fd64998c4e99.png)
+
