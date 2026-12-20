@@ -5360,3 +5360,296 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f1bc0ae73b003db0a5ef777e11bcbf8fd374ea30d1197fd859444bc063adf5ca.png)
 [Contexto 8](../../assets/originals/9c33c7cbc538c30fc07f98061528f8c71edaaeeb5eb0e040689042db1e8cd252.png)
 
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/17a3b81af2e0871a90e6f8ef1e48609b1fb0e320322dc3fc8c45419f8ca3b08c.png)
+
+```text
+Alex Souza Colombo, [2026.12.19 21:14]
+maçã
+
+Sara, [2026.12.19 21:14]
+maçã
+
+Carlos Brandão, [2026.12.19 21:14]
+manga
+
+Dulce, [2026.12.19 21:14]
+Maçã
+
+carla, [2026.12.19 21:14]
+Maçã
+
+maria quintinhas, [2026.12.19 21:14]
+Maçã
+
+Suely Domingues, [2026.12.19 21:14]
+maçã
+
+Andrea Bispo, [2026.12.19 21:15]
+Kiwi com casaca de banana.
+
+Gilberto, [2026.12.19 21:15]
+MElão
+
+Vanessa Cardoso, [2026.12.19 21:15]
+pera
+
+Fernanda, [2026.12.19 21:15]
+maçã
+
+Sara, [2026.12.19 21:15]
+maca
+
+Dália Da Silva, [2026.12.19 21:15]
+maça
+
+Olinda, [2026.12.19 21:15]
+maçã
+
+Tania Martins, [2026.12.19 21:15]
+iPhone 🤣🤣🤣🤣🤣🤣🤣🤣🤣
+
+Pinto, [2026.12.19 21:15]
+maçã a fruta do pecado
+
+Gilberto, [2026.12.19 21:15]
+Tomate
+
+Laura, [2026.12.19 21:15]
+maçã
+
+Stianeth, [2026.12.19 21:15]
+maçã
+
+Angela Sousa, [2026.12.19 21:15]
+Maçã
+
+Juvenil, [2026.12.19 21:15]
+maça
+
+Jorge Santos, [2026.12.19 21:15]
+banawi😅
+
+Martins, [2026.12.19 21:15]
+pera
+
+Lucas, [2026.12.19 21:15]
+maca
+
+Sara, [2026.12.19 21:15]
+maçã
+
+Nuno Alexandre, [2026.12.19 21:15]
+maçã
+
+Lucília, [2026.12.19 21:15]
+Maçã
+
+Bruna, [2026.12.19 21:15]
+Maca
+
+Ramos, [2026.12.19 21:15]
+maçã
+
+Santana, [2026.12.19 21:15]
+maçã
+
+Ligia, [2026.12.19 21:15]
+maçã
+
+Agnalda, [2026.12.19 21:15]
+maçã
+
+Bruno, [2026.12.19 21:15]
+macay
+
+João Batista, [2026.12.19 21:15]
+maçã
+
+joao pedro, [2026.12.19 21:15]
+maça
+
+Henriques Ferreira, [2026.12.19 21:15]
+maçã
+
+Sara, [2026.12.19 21:15]
+maçã
+
+João Batista, [2026.12.19 21:15]
+tomate
+
+João Victor, [2026.12.19 21:15]
+Melancia
+
+mimi, [2026.12.19 21:15]
+maçã
+
+cris, [2026.12.19 21:15]
+maçã
+
+Raiane Schlickmann, [2026.12.19 21:15]
+maçã
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9c33c7cbc538c30fc07f98061528f8c71edaaeeb5eb0e040689042db1e8cd252.png)
+[Contexto 2](../../assets/originals/602a719ad420ea2e795998e461e6111cc5ca7071201cfd780c4fd3aebef00a31.png)
+[Contexto 3](../../assets/originals/a71df7391366fba4ff2ec2d7f158ed0c0167e0517a50943dc9275f6ec5f3f77f.png)
+[Contexto 4](../../assets/originals/12f1a1fe3f839d8b72cb010587eea15a42eb227e1c5e78a22546a34d55bd9ace.png)
+[Contexto 5](../../assets/originals/ce9b0f2cc2e921d19c29bc9b8e609080a8208ae715bf7f39b6c4a3fef60bfd04.png)
+[Contexto 6](../../assets/originals/aa25fb3d3ae80f2763d217c98373f55b6e1e6d14bf43f21160240cdd9350e144.png)
+[Contexto 7](../../assets/originals/42b34bef8fc082f69e7b92b5f0fb2b09207f0f5eb9f5f4e27f5dc2ea0b2171e0.png)
+[Contexto 8](../../assets/originals/17a3b81af2e0871a90e6f8ef1e48609b1fb0e320322dc3fc8c45419f8ca3b08c.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/2561a4f1c4099dab01c16b08ed8b8bde60767fc5d6610cea1a4bf2b8cbae369b.png)
+
+```text
+Fábio, [2026.12.19 21:14]
+Maça
+
+Fabiana, [2026.12.19 21:14]
+maçã
+
+Cátia, [2026.12.19 21:14]
+maçã
+
+oliveira, [2026.12.19 21:14]
+maçã
+
+Guilherme, [2026.12.19 21:14]
+MAÇA
+
+MORETTO, [2026.12.19 21:14]
+Maçã
+
+Amadeu, [2026.12.19 21:14]
+abóbora
+
+mimi, [2026.12.19 21:14]
+Jajajajajajja🤧🤣
+
+Carlos, [2026.12.19 21:14]
+maçã
+
+Marcia Souza, [2026.12.19 21:14]
+Maçã
+
+Ferr.:, [2026.12.19 21:14]
+Maçã
+
+Wesley, [2026.12.19 21:14]
+maçã
+
+cala gamito, [2026.12.19 21:14]
+maçã
+
+Marco, [2026.12.19 21:14]
+maçã
+
+Morais.H, [2026.12.19 21:14]
+maça limao
+
+Leandro, [2026.12.19 21:14]
+maçã
+
+Miguel Libanio, [2026.12.19 21:14]
+Maçã
+
+Gustavo Gomes, [2026.12.19 21:14]
+maçã
+
+Samuel jr, [2026.12.19 21:14]
+maçã
+
+Sara, [2026.12.19 21:14]
+maçã
+
+Gilberto, [2026.12.19 21:14]
+Maça
+
+Cido, [2026.12.19 21:14]
+maçã
+
+Jorgedias, [2026.12.19 21:14]
+maçã
+
+Alberto, [2026.12.19 21:14]
+Maçã
+
+Pedro Azevedo, [2026.12.19 21:14]
+tomate
+
+monteiro dos reis, [2026.12.19 21:14]
+banana
+
+kawã, [2026.12.19 21:14]
+MAÇÃ
+
+Manuel Duarte, [2026.12.19 21:14]
+maçã
+
+luiza, [2026.12.19 21:14]
+maçã
+
+Eva Horta, [2026.12.19 21:14]
+maçã
+
+Tatarovska, [2026.12.19 21:14]
+maçã
+
+Theodore, [2026.12.19 21:14]
+Quem acertar recebe 5 dólares.
+
+silvia marcelino, [2026.12.19 21:14]
+Maçã
+
+RBP, [2026.12.19 21:14]
+Maçã
+
+ANGELINA GOMEZ, [2026.12.19 21:14]
+Maçã
+
+Alex Souza Colombo, [2026.12.19 21:14]
+maçã
+
+Sara, [2026.12.19 21:14]
+maçã
+
+Carlos Brandão, [2026.12.19 21:14]
+manga
+
+Dulce, [2026.12.19 21:14]
+Maçã
+
+carla, [2026.12.19 21:14]
+Maçã
+
+maria quintinhas, [2026.12.19 21:14]
+Maçã
+
+Suely Domingues, [2026.12.19 21:14]
+maçã
+
+Andrea Bispo, [2026.12.19 21:15]
+Kiwi com casaca de banana.
+
+Gilberto, [2026.12.19 21:15]
+MElão
+
+Vanessa Cardoso, [2026.12.19 21:15]
+pera
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4b03528354a19bd37973f6f1d30b06e48e65599b443b34a77fa56dd53270e359.png)
+[Contexto 2](../../assets/originals/fe04b33738898e07e653080e505e341f6531fcda729871e0e08d79373a702101.png)
+[Contexto 3](../../assets/originals/8c3cdf5c0bbab90da79b0e0956708f3cd7d543142fb368171ace9f51edc49f33.png)
+[Contexto 4](../../assets/originals/e24fcce677152c3234cf834498156a7d4ed13bf8c3e1493cc4d7c81e78d5b135.png)
+[Contexto 5](../../assets/originals/25406675f27ed80bd45b1319cab47a258877cf002a414af98e39a8793cfa1c32.png)
+[Contexto 6](../../assets/originals/40f88bda88d34b4c44bb98082f330b28326ff31f729515df8c6acbb5bf61a912.png)
+[Contexto 7](../../assets/originals/2ef9f2176a9c840af8453f25ed425d4920834e22d9ede9c3e825ffa3b3feb6b0.png)
+[Contexto 8](../../assets/originals/2561a4f1c4099dab01c16b08ed8b8bde60767fc5d6610cea1a4bf2b8cbae369b.png)
+
