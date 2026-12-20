@@ -1756,3 +1756,236 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1882a4887cf3b6f1bd93310e1aaca82cb70d36092d81f47795c075993d344277.png)
 [Contexto 8](../../assets/originals/262a40fa5d773f3701f8de7b37f3d087d3ce88685701077b55b454efd2a8b185.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/e375a6ad3f2116f724344f617dc14bc794db55823395225cc2a03aee774360ed.png)
+
+```text
+Andrea Bispo, [2026.12.19 21:33]
+Ficar ofegante,  dificuldades em respirar.
+
+João Victor, [2026.12.19 21:33]
+Opa
+
+matos, [2026.12.19 21:33]
+👍🏼
+
+Samuel jr, [2026.12.19 21:33]
+Bom demais
+
+Tatarovska, [2026.12.19 21:33]
+isso e que era
+
+João Batista, [2026.12.19 21:33]
+Boa
+
+Gisele, [2026.12.19 21:33]
+👏
+
+Jorgedias, [2026.12.19 21:33]
+boa
+
+Mily, [2026.12.19 21:33]
+Boa
+
+YARA VARELA, [2026.12.19 21:33]
+🙏🙏🙏👏👏👏
+
+Marcia, [2026.12.19 21:33]
+😍😍😍
+
+cabeça, [2026.12.19 21:33]
+,💪
+
+Agnalda, [2026.12.19 21:33]
+😂😂
+
+Tiago, [2026.12.19 21:33]
+top
+
+OC, [2026.12.19 21:33]
+Siga…
+
+roxana montes, [2026.12.19 21:33]
+Boa 👍
+
+Paolo, [2026.12.19 21:33]
+Muito bom
+
+Ion Ursu, [2026.12.19 21:33]
+boa
+
+Lorenzo, [2026.12.19 21:33]
+Bom
+
+Miguel Libanio, [2026.12.19 21:33]
+Obrigado
+
+Carlos Fernandes, [2026.12.19 21:33]
+eu quero 5
+
+Omar, [2026.12.19 21:33]
+Boa
+
+Angela Sousa, [2026.12.19 21:33]
+🤝👏👏👏
+
+Salomé, [2026.12.19 21:33]
+obrigada ☺️
+
+barata, [2026.12.19 21:33]
+Obrigada
+
+Joao Ursu, [2026.12.19 21:33]
+top
+
+Richar, [2026.12.19 21:33]
+muito bom
+
+Sara, [2026.12.19 21:33]
+💪🏻💪🏻💪🏻yes
+
+carla, [2026.12.19 21:33]
+Boa 🚴‍♀️
+
+mimi, [2026.12.19 21:33]
+Okayyy manger 🥷🏽
+
+Nuno Soares, [2026.12.19 21:33]
+bem bom
+
+cintia cortes, [2026.12.19 21:33]
+👏👏
+
+Jacyra Sebastião, [2026.12.19 21:33]
+🥰🥰
+
+thiagopetrucci, [2026.12.19 21:33]
+Ai sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/262a40fa5d773f3701f8de7b37f3d087d3ce88685701077b55b454efd2a8b185.png)
+[Contexto 2](../../assets/originals/f4843dc6db7265f8d0c95cb3cf4cc25c97f32862528ea34b3210c7d01328dc57.png)
+[Contexto 3](../../assets/originals/a61ed3bb7a1ee99414f0980c952f539a580154409d135387edbc39f79b5f773b.png)
+[Contexto 4](../../assets/originals/8b55c0b623e6b750da4112bd35ab29e04c6ad3b830c8fd6e9c41b09ed5330dc7.png)
+[Contexto 5](../../assets/originals/a36b09218f8208aeab0f7675c491732fca3fd7b25396b5910feb452576b3d6da.png)
+[Contexto 6](../../assets/originals/6ab65e0a96507d14140182a75697073c3c3ba3a0d7818753998a878e42d02b0b.png)
+[Contexto 7](../../assets/originals/1ab6d04cfc5639953685f640b5428aa7458e00a1449639cc9416bc99d7997937.png)
+[Contexto 8](../../assets/originals/e375a6ad3f2116f724344f617dc14bc794db55823395225cc2a03aee774360ed.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/a30df2bea820b6ff84e6359357213fa7ab2540ef250c25f9253b88df57ed65e2.png)
+
+```text
+Dias, [2026.12.19 21:32]
+jantam
+
+Salomé, [2026.12.19 21:32]
+USDT para todos 🍁
+
+Carlos Fernandes, [2026.12.19 21:32]
+isto é um sacrilégio.
+
+Marcia, [2026.12.19 21:32]
+pontos para todos
+
+Nadia Silva, [2026.12.19 21:32]
+pente
+
+mimi, [2026.12.19 21:32]
+🥰😊
+
+Salomé, [2026.12.19 21:32]
+piolhos
+
+santos, [2026.12.19 21:32]
+depois de correr fica sem ar ..arfar
+
+cabeça, [2026.12.19 21:32]
+🍺🍺🍺🍺🍺
+
+Mily, [2026.12.19 21:32]
+😄
+
+Sara, [2026.12.19 21:32]
+tudos concordo
+
+Daisy, [2026.12.19 21:32]
+Sim, envia Theodore😁
+
+matos, [2026.12.19 21:33]
+😂
+
+Sara, [2026.12.19 21:33]
+concordo
+
+Dália Da Silva, [2026.12.19 21:33]
+dançar
+
+mimi, [2026.12.19 21:33]
+Yo sí 😂💸
+
+Pedro Azevedo, [2026.12.19 21:33]
+todos os presentes merecem 10 usdc 🤣🤣🤣 theodore vai á falencia assim amigo
+
+Marco, [2026.12.19 21:33]
+pente
+
+carla, [2026.12.19 21:33]
+Envia 🤗🫣
+
+Theodore, [2026.12.19 21:33]
+As reuniões interativas todas as noites: vamos descontrair-nos um pouco e jogar uns jogos. Todos os que participarem esta noite recebem 2 pontos de recompensa.
+
+cabeça, [2026.12.19 21:33]
+tbm concordo
+
+Gonçalo, [2026.12.19 21:33]
+Dança
+
+Salomé, [2026.12.19 21:33]
+Theodore, uns pontinhos para todos também
+
+Vanessa Cardoso, [2026.12.19 21:33]
+estou cá
+
+Gilberto, [2026.12.19 21:33]
+Aeeeeeee
+
+Andrea Bispo, [2026.12.19 21:33]
+Ficar ofegante,  dificuldades em respirar.
+
+João Victor, [2026.12.19 21:33]
+Opa
+
+matos, [2026.12.19 21:33]
+👍🏼
+
+Samuel jr, [2026.12.19 21:33]
+Bom demais
+
+Tatarovska, [2026.12.19 21:33]
+isso e que era
+
+João Batista, [2026.12.19 21:33]
+Boa
+
+Gisele, [2026.12.19 21:33]
+👏
+
+Jorgedias, [2026.12.19 21:33]
+boa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e375a6ad3f2116f724344f617dc14bc794db55823395225cc2a03aee774360ed.png)
+[Contexto 2](../../assets/originals/d51e53f706335b63a81bc559dc80c7ed7ea66c8c153e455fc72a427812059099.png)
+[Contexto 3](../../assets/originals/3efa4e67dd95e387a88ce1e170654c375a28eaaa9e5618aacecd9eb9385608d0.png)
+[Contexto 4](../../assets/originals/e2e28d3c4b1978a88227c9b9f85dc7937b58a070e7123b0822c425cb999ee54d.png)
+[Contexto 5](../../assets/originals/24a5abc74ccc8891f65381e159253ccd5e8557a33b143031bd312d153b1b3fee.png)
+[Contexto 6](../../assets/originals/b854e2c9050ad3951c02f165fdb0c8328ed9930727c734c9da99be3f3cd8810f.png)
+[Contexto 7](../../assets/originals/8df7d750bbdca223b34f9075ba167c1f4c2f05e5e256a1052f89af201ad39108.png)
+[Contexto 8](../../assets/originals/a30df2bea820b6ff84e6359357213fa7ab2540ef250c25f9253b88df57ed65e2.png)
+
