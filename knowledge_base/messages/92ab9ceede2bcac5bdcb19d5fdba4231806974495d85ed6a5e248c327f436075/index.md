@@ -795,3 +795,114 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ad7c7d5a78ea49a152e9a06168f9b8c8597c98d16bba7d6eb17a966c35baf667.png)
 [Contexto 8](../../assets/originals/a24ef89be579625309bba22a57d18fc262d8b2b4a3880091a65111585a42cdd5.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/00bec9b9432aeac1722553fe34d33d7fef32554b7c88357c02caaaf83e7c5a48.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.19 20:10]
+Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+MiGo, [2026.12.19 20:10]
+[ Foto ]
+
+MiGo, [2026.12.19 20:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:10]
+Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.19 20:10]
+Sim.
+
+Gabriel, [2026.12.19 20:10]
+[ Foto ]
+
+Yuli, [2026.12.19 20:11]
+yo nunca e comprado
+
+Psilva, [2026.12.19 20:11]
+pois, mas dá senha de transação errada
+
+TIMI Mall — Administrador, [2026.12.19 20:11]
+Atenção, todos: se nunca compraram o pacote de boas-vindas para novos membros de 100 USDT, mas já compraram outros produtos, podem agora contactar o vosso gestor; ele ajudar-vos-á a comprar o pacote de boas-vindas. Só precisam de ter 100 USDT preparados.
+
+TIMI Mall — Administrador, [2026.12.19 20:11]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Psilva, [2026.12.19 20:12]
+obrigado.
+
+Salvador, [2026.12.19 20:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a24ef89be579625309bba22a57d18fc262d8b2b4a3880091a65111585a42cdd5.png)
+[Contexto 2](../../assets/originals/77c4cd3329a838a3c3410321d6aecadf5386db119446e16b357ca12a88536ebc.png)
+[Contexto 3](../../assets/originals/48a07274896ce313e03f724c3d35117b46acda9bdec351e7f7c0eb08d7cc4f0a.png)
+[Contexto 4](../../assets/originals/1ee7e338cdfda90d986456d4eb835c95a6423e037d505ce09cc3131f1f0d73fa.png)
+[Contexto 5](../../assets/originals/e7e64b4f32d2060f5b2ab2867c2b4cc4b12cd08e84df9008e707dd35ecd237ba.png)
+[Contexto 6](../../assets/originals/a71f300041b1a3b53da49286b42463f2cd818b718f9e37c08e669388240e5348.png)
+[Contexto 7](../../assets/originals/ec62afe84e670df3da243f46afaa84c96b0064a24cb728ae69b3ccc0c7692f51.png)
+[Contexto 8](../../assets/originals/00bec9b9432aeac1722553fe34d33d7fef32554b7c88357c02caaaf83e7c5a48.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/ebf0569dc4a1b1a83b7f87537ba48a7c24ae73fb7448b64b1dce4cd7d57c20d4.png)
+
+```text
+Rasteirinha, [2026.12.19 20:07]
+[ Foto ]
+
+Psilva, [2026.12.19 20:08]
+a senha de transação e 123456,certo!?
+
+Rasteirinha, [2026.12.19 20:08]
+Olá não estou a conseguir investir no pacote boas vindas, alguém sabe porquê?
+
+Yuli, [2026.12.19 20:08]
+a mi no me deja comprar
+
+Psilva, [2026.12.19 20:08]
+também não estou
+
+Miguel Santos, [2026.12.19 20:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:09]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 42% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.19 20:09]
+Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Rasteirinha, [2026.12.19 20:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:10]
+Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+MiGo, [2026.12.19 20:10]
+[ Foto ]
+
+MiGo, [2026.12.19 20:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/00bec9b9432aeac1722553fe34d33d7fef32554b7c88357c02caaaf83e7c5a48.png)
+[Contexto 2](../../assets/originals/bf37d9f2b068bb0dd1468ff716fd926a9dbd42f6f46f48f626a70b6596986ca8.png)
+[Contexto 3](../../assets/originals/2607131429ae0a994d44d155f648c1eb1a0b1e20691d9e6675497ecf9e5f0d48.png)
+[Contexto 4](../../assets/originals/dcf65920502a391839df68060569b204e7e71f27dcb277832686c7ca64abcae0.png)
+[Contexto 5](../../assets/originals/ce2626774326a90b4884ab16da389fd5d79d7ee8b11bee45ad3daa2d17d4e2f2.png)
+[Contexto 6](../../assets/originals/8c80a5c14a17d21dfff03f014e3ebed5ffddac982822b752833ce601634f0650.png)
+[Contexto 7](../../assets/originals/bfd8065b39a01c11fac0cd7d3dd4cfe074085521293eb6072933e1eea54e818a.png)
+[Contexto 8](../../assets/originals/ebf0569dc4a1b1a83b7f87537ba48a7c24ae73fb7448b64b1dce4cd7d57c20d4.png)
+
