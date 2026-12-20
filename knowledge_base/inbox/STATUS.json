@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T10:52:28.576630",
+  "at": "2026-12-20T10:53:56.134150",
   "mode": "text_only",
   "shift": "RECUPERACAO_19_LISTA_PRONTA",
   "target_date": "2026-12-19",
@@ -43,7 +43,7 @@
       "complete": false,
       "reason": "erro RuntimeError",
       "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED",
-      "scan_key": "91bcaf278d042c69dc99f7def0f6ed0d7b113e18981107a121270d48aba0e160",
+      "scan_key": "341243a89180b5f253149230c26814953cb234496d6f84d46126ff2a6a028c27",
       "frames": 1,
       "read_complete": false
     },
@@ -240,7 +240,7 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "499ae588412029eb4a9921edf503a87c4043940a68a30418c215c818e70b89f9",
@@ -260,7 +260,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 49.406
+    "elapsed_seconds": 17.359
   },
   "purpose": null,
   "scope_id": null,
@@ -2262,6 +2262,12 @@
       "channel": "Grupo de reuniões",
       "frames": 1,
       "captured_at": "2026-12-20T10:52:07.409039"
+    },
+    {
+      "scan_key": "341243a89180b5f253149230c26814953cb234496d6f84d46126ff2a6a028c27",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-20T10:53:45.708041"
     }
   ]
 }
