@@ -10029,3 +10029,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f9ce37c15a5c1b2e82c3c2b6f3031e8d218bc5e45b6cbbfdb8853a319ede3137.png)
 [Contexto 8](../../assets/originals/01f0915fdc6606164a60347312ed579d13ac1bd1bd0739cc2ef57ba87e320f7b.png)
 
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/926b29d7467f05d4326692afe89188d4a353817e48f85dfa769a6d76c821f91e.png)
+
+```text
+Abreu, [2026.12.19 10:25]
+[ Foto ]
+
+Abreu, [2026.12.19 10:25]
+Mais um levantamento bem sucedido
+
+Amadeu, [2026.12.19 10:32]
+Bom dia 🌼
+
+Luisa, [2026.12.19 10:35]
+ola bom dia
+
+mary, [2026.12.19 10:41]
+Olá, bom dia, bênçãos, equipe Timi
+
+Theodore, [2026.12.19 10:43]
+[ Vídeo ]
+
+Theodore, [2026.12.19 10:43]
+[ Vídeo ]
+
+Theodore, [2026.12.19 10:43]
+[ Vídeo ]
+
+Jhonatan, [2026.12.19 10:43]
+[ Foto ]
+
+Jhonatan, [2026.12.19 10:43]
+[ Foto ]
+
+Jhonatan, [2026.12.19 10:44]
+bom dia a todos sem dúvidas a melhor empresa ! obrigado Timi por mais um levantamento... vamos 🙏
+
+Jhonatan, [2026.12.19 10:47]
+meu primeiro levantamento com uma T6 .. 2027 vai vir com tudo ! vamos amigos , inúmeras pessoas já possuem esse rendimento mensal , quero deixar claro todos podem ! e está oportunidade está pertinho de ser alcançada!
+
+Eva Horta, [2026.12.19 10:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01f0915fdc6606164a60347312ed579d13ac1bd1bd0739cc2ef57ba87e320f7b.png)
+[Contexto 2](../../assets/originals/4e24ca94ea97e3bf09cabe29f0b0e1ab590ba77e515d317528430ab4e29a8857.png)
+[Contexto 3](../../assets/originals/0ace396c000197924ef5dec2a87fa8a4cfdeb60494bce537aea582a4de0d5362.png)
+[Contexto 4](../../assets/originals/19eaf6a363ea3e2a12d4984d3923860554eda8a94c32ce4a5f397bff1cb6bd53.png)
+[Contexto 5](../../assets/originals/c156180c20d60a4e00c0bfede240ea9b2b79f1f69e323f6b8361a8d9b5300624.png)
+[Contexto 6](../../assets/originals/b59d57d9da7c7770f2196592def5ea3f21fc8e11dd2572a74d98cc31d80ca9d9.png)
+[Contexto 7](../../assets/originals/a87515920dd3fa1ecc88f5fd4e93ef76528b27c0e5dd20208544feefacf4e988.png)
+[Contexto 8](../../assets/originals/926b29d7467f05d4326692afe89188d4a353817e48f85dfa769a6d76c821f91e.png)
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/6ae6dc3de3e68c224927d770751f721fd2ce02732a508448024af72d4652b9cd.png)
+
+```text
+Theodore, [2026.12.18 23:12]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+Theodore, [2026.12.18 23:13]
+[ Foto ]
+
+Theodore, [2026.12.18 23:13]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+
+Ferr.:, [2026.12.19 10:20]
+Sábado ótimo a todos
+
+TIMI, [2026.12.19 10:24]
+[ Vídeo ]
+
+TIMI, [2026.12.19 10:24]
+🎉🎉🎉O parceiro da equipa do Alexey concluiu o desafio: a equipa passou de 35 para 70 pessoas. Depois de atingir o objetivo, o Alexey recompensou-o com um iPhone 18.
+
+Esperamos que todos possam aprender com ele e definir o seu próprio plano de desafio, para ganhar os presentes de que gostam.
+
+Abreu, [2026.12.19 10:25]
+[ Foto ]
+
+Abreu, [2026.12.19 10:25]
+Mais um levantamento bem sucedido
+
+Amadeu, [2026.12.19 10:32]
+Bom dia 🌼
+
+Luisa, [2026.12.19 10:35]
+ola bom dia
+
+mary, [2026.12.19 10:41]
+Olá, bom dia, bênçãos, equipe Timi
+
+Theodore, [2026.12.19 10:43]
+[ Vídeo ]
+
+Theodore, [2026.12.19 10:43]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/926b29d7467f05d4326692afe89188d4a353817e48f85dfa769a6d76c821f91e.png)
+[Contexto 2](../../assets/originals/c455a182e5778a0bad32b694c20a0438f4f3906fee2cc57f84a1205e80d0bfd7.png)
+[Contexto 3](../../assets/originals/527d637e485d43b60c3f1b276e977bcf111f264d9e5eeebcb97291a3310ba84a.png)
+[Contexto 4](../../assets/originals/63193bbd53a60128d675a8dfdc2c618b756466ac41619719b50e94288c331caa.png)
+[Contexto 5](../../assets/originals/6ad8f6c2b62aaa6514d5c9d615b211e405ad501660fc2d842c043070e8cce3b0.png)
+[Contexto 6](../../assets/originals/5da7d710fb3f448a8b2732080f599810f925dcdb686e6d0041f0e801fe5298c2.png)
+[Contexto 7](../../assets/originals/040a424065cb9eb4e3418226cf1b6023f0e24467c2e9fe2303fb00241dbe2ffc.png)
+[Contexto 8](../../assets/originals/6ae6dc3de3e68c224927d770751f721fd2ce02732a508448024af72d4652b9cd.png)
+
