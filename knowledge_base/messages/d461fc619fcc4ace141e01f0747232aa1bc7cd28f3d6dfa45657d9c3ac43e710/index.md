@@ -9293,3 +9293,129 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/6aba3465b2dfcb623d04d61a5bc7a70a62df48f623d117aa97c6b8e08527b508.png)
 [Contexto 9](../../assets/originals/faa99b5b97369e4370e4288084d1d304961a4698ebeee2e14478d35399467a5f.png)
 
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/3a2919c8b8d839b991c0140808b44d2732901c57a1032e781e59effda64653d9.png)
+
+```text
+Délio, [2026.12.19 14:37]
+Olá boa tarde
+
+Madalena, [2026.12.19 14:51]
+[ Foto ]
+
+António Matias, [2026.12.19 14:52]
+[ Foto ]
+
+Madalena, [2026.12.19 14:52]
+Sou a Madalena e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63+63+63+63+63=315 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+António Matias, [2026.12.19 14:53]
+obrigado a toda equipe da TIMI e ao meu grande gestor Theodore fiz o meu primeiro levantamento
+
+bruno silva, [2026.12.19 15:03]
+presente
+
+TIMI, [2026.12.19 15:09]
+[ Vídeo ]
+
+TIMI, [2026.12.19 15:09]
+📌📌📌Depois de te juntares à TIMI, ser promovido a agente traz-te direitos de agente e também permite melhorar a gestão de equipa, a comunicação e a coordenação e a capacidade de organização, acumulando mais experiência para o teu crescimento pessoal. Mais importante ainda, o nosso rendimento aumenta significativamente.
+
+D. Reis, [2026.12.19 15:24]
+Eu sou o Diogo Reis, e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 16
+Objetivo do desafio: 36 pessoas na equipa
+Tempo do desafio: fim do mês. 
+Recompensa do desafio: 1000 dólares 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+TIMI, [2026.12.19 15:25]
+[ Foto ]
+
+TIMI, [2026.12.19 15:25]
+📢 ESTÃO TODOS CONVIDADOS A PARTICIPAR DA NOSSA LIVE! 🚀
+
+Venham acompanhar, aprender, esclarecer dúvidas e ficar por dentro das novidades da TIMI!
+🎁 Participe e tenha também a possibilidade de ganhar bônus de resgate!
+📅 Segunda, quarta, sexta e sábado
+⏰ Às 16h05
+📺 Acesse nosso canal:
+https://youtube.com/@timiecomov?si=LmkaDVjAsMDr89NX
+💚 Contamos com a participação de todos! Compartilhe e convide seus parceiros!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/faa99b5b97369e4370e4288084d1d304961a4698ebeee2e14478d35399467a5f.png)
+[Contexto 2](../../assets/originals/3142416f21d246203ac4a0b2a549c442e1b18e1b9bc969e0b705e903186c1030.png)
+[Contexto 3](../../assets/originals/aa70c023b956bc06a9d88cc9595d16975bab96e7ff2ebe974508f28497a47326.png)
+[Contexto 4](../../assets/originals/bdb1c239e69f6b2056e3c8b3a69510d0528befdcbd1fb99e761906fed755558f.png)
+[Contexto 5](../../assets/originals/5e15cfdb513069680d1ae77c19246260ef7bb63e0728c35da6d887acd07b315d.png)
+[Contexto 6](../../assets/originals/928b464049c6264700f6fa63ebdc776cabd1120195833a23a0234e6567fd5517.png)
+[Contexto 7](../../assets/originals/37749a6af55d3c1227e4842b84b7b36a312c7898c7dbd0ce90e18c7fd3058208.png)
+[Contexto 8](../../assets/originals/3a2919c8b8d839b991c0140808b44d2732901c57a1032e781e59effda64653d9.png)
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/b1bca3e97867d798f6107c5cadb10176569fb7afecf27fe88fe2be2c7e42530e.png)
+
+```text
+TIMI, [2026.12.19 14:27]
+[ Foto ]
+
+TIMI, [2026.12.19 14:27]
+✨✨O Natal está quase a chegar! Já estão todos preparados para oferecer presentes de Natal aos vossos amigos? 🎄🎁
+
+Ilto, [2026.12.19 14:36]
+[ Foto ]
+
+Sara, [2026.12.19 14:36]
+[ Foto ]
+
+Sara, [2026.12.19 14:36]
+Sou a Sara e hoje recrutei com sucesso 3 novos membros para a equipa.
+
+💰 Nível de adesão dos novos membros: 560 USDT (T3)
+💵 Comissão de convite obtida desta vez: 56 USDT 56 USDT 56 USDT
+💵 Bónus de recrutamento de 50%: 28 USDT 28 USDT 28 USDT
+Bónus de promoção: 80 USDT
+Bónus de promoção: 120 USDT
+Bónus S Elite: 300 USDT
+
+Total acumulado: 752 USDT
+
+Os meus amigos receberam o direito de utilização do dispositivo T4 durante 3 dias: 30+30+30=90 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Délio, [2026.12.19 14:37]
+Olá boa tarde
+
+Madalena, [2026.12.19 14:51]
+[ Foto ]
+
+António Matias, [2026.12.19 14:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a2919c8b8d839b991c0140808b44d2732901c57a1032e781e59effda64653d9.png)
+[Contexto 2](../../assets/originals/af140c707c17b64497405ea008a048fc3d23a4ab587348f2034e696e1c488547.png)
+[Contexto 3](../../assets/originals/466b3e6400899ab8087b96a246edfb59679fdf88d339c097f7e32cc42a5a2bad.png)
+[Contexto 4](../../assets/originals/8a5694b138db211c9bb24484c3b1e5941a3f1ffff3f6876c02a54636cc2f270d.png)
+[Contexto 5](../../assets/originals/3ca374fffe9df4e5ad6878eade817bc8c6b15dbaa3b7830be97a3ecc307e8d1f.png)
+[Contexto 6](../../assets/originals/a529cc1f78187448d5ac254a4b04626ce4c9e0c55ed543c8077a365769d7821c.png)
+[Contexto 7](../../assets/originals/80823a8529f1e8886b655b15ec803c88c860b019c91c1d4ca75862188213137b.png)
+[Contexto 8](../../assets/originals/b1bca3e97867d798f6107c5cadb10176569fb7afecf27fe88fe2be2c7e42530e.png)
+
