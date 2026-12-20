@@ -1945,3 +1945,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/21f34869bcaffa58fcbd530bdf5ce82226511ccf7d509ff9f78fe5d027581f2b.png)
 [Contexto 8](../../assets/originals/88cdfb9c86fed916d1ef616c071620519194ab696d9034861af8a1586ac11850.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/8881b784074607125925c08f74fd03511cc696d5b51f98fe3d8eac4b16610e6c.png)
+
+```text
+Lanoria, [2026.12.19 19:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 19:29]
+🚀🚀🚀 Atenção, parceiros: faltam 30 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Pedro Tomas, [2026.12.19 19:29]
+[ Foto ]
+
+Pedro Tomas, [2026.12.19 19:29]
+[ Foto ]
+
+Pedro Tomas, [2026.12.19 19:29]
+Olá a todos! Sou a Pedro Tomás.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigado ao meu Líder Santiago e gestor Theodore! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Selma Paz, [2026.12.19 19:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/88cdfb9c86fed916d1ef616c071620519194ab696d9034861af8a1586ac11850.png)
+[Contexto 2](../../assets/originals/cc0ea8c6a7f400a76c60c15b5d00c51c99e6bf4d76f0180f1ff406391fc67473.png)
+[Contexto 3](../../assets/originals/22cb925de65f2527d357831cd24f5db4fffe58ec336ad2e1fd0273978a9e30ea.png)
+[Contexto 4](../../assets/originals/76fadad22ad3f8dbf69d27994c511d8b087fb14382dcc3860beca29a510267a8.png)
+[Contexto 5](../../assets/originals/50545902cc858b91db06227d0b2cfc5809dcc1035d58516d0549e30fb0ff78fc.png)
+[Contexto 6](../../assets/originals/4067a73ae2770a1073dcc58a81c4f91e4353f946c280f62bd82e13391d07dc8a.png)
+[Contexto 7](../../assets/originals/407bbfdab61653a25afb1fd4d0d1f38143139b771a327e721851001daeafeec3.png)
+[Contexto 8](../../assets/originals/8881b784074607125925c08f74fd03511cc696d5b51f98fe3d8eac4b16610e6c.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/16953b1f4f53d2fd3889dc916d11a85bc0eb40df1f480a660506bb28aaf192fc.png)
+
+```text
+Pinto, [2026.12.19 19:28]
+[ Foto ]
+
+Pinto, [2026.12.19 19:28]
+Olá a todos, sou o Álvaro. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+iris, [2026.12.19 19:28]
+[ Foto ]
+
+Lanoria, [2026.12.19 19:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 19:29]
+🚀🚀🚀 Atenção, parceiros: faltam 30 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Pedro Tomas, [2026.12.19 19:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8881b784074607125925c08f74fd03511cc696d5b51f98fe3d8eac4b16610e6c.png)
+[Contexto 2](../../assets/originals/76fdcc548ab02f71564af5d2a5dbf24fa18882fefdd653a6e476bd83e66b766e.png)
+[Contexto 3](../../assets/originals/9e0e1ae7abc31eb1a964ce0e0d39ac7ac179309c5eebb2d4c10eea0b79ce1386.png)
+[Contexto 4](../../assets/originals/81ad5e3c334846a77c05898102c7c328e091ded0769d581b18d7c0511913387d.png)
+[Contexto 5](../../assets/originals/c48b18438edbe0e158c94b071dc8972827cb28a93f28a5e71ff519d4065c1cb3.png)
+[Contexto 6](../../assets/originals/5f889c9814a1f38c420210d0c8a4ba7355ae317521f5c62d7bd16bf5be683025.png)
+[Contexto 7](../../assets/originals/6fd7da555f50798dad58f0b2a0e35a40ebcdac1dc339f2ccb06357152a61fac1.png)
+[Contexto 8](../../assets/originals/16953b1f4f53d2fd3889dc916d11a85bc0eb40df1f480a660506bb28aaf192fc.png)
+
