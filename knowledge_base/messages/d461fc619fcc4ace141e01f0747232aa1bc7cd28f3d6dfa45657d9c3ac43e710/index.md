@@ -9419,3 +9419,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/80823a8529f1e8886b655b15ec803c88c860b019c91c1d4ca75862188213137b.png)
 [Contexto 8](../../assets/originals/b1bca3e97867d798f6107c5cadb10176569fb7afecf27fe88fe2be2c7e42530e.png)
 
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/bcd1094fa003fb193567b3e44de3a93851cb2619564e3e9f70eb5480c2c84fa4.png)
+
+```text
+Miguel, [2026.12.19 14:17]
+[ Foto ]
+
+Miguel, [2026.12.19 14:17]
+Mais um levantamento de t6 concluído
+
+TIMI, [2026.12.19 14:25]
+[ Foto ]
+
+TIMI, [2026.12.19 14:25]
+[ Vídeo ]
+
+TIMI, [2026.12.19 14:25]
+Através do jantar, todos podem conhecer a TIMI de forma mais aprofundada, partilhar experiências e reforçar a confiança numa conversa descontraída, explorando em conjunto novas direções para o desenvolvimento da equipa!
+
+TIMI, [2026.12.19 14:27]
+[ Foto ]
+
+TIMI, [2026.12.19 14:27]
+[ Foto ]
+
+TIMI, [2026.12.19 14:27]
+✨✨O Natal está quase a chegar! Já estão todos preparados para oferecer presentes de Natal aos vossos amigos? 🎄🎁
+
+Ilto, [2026.12.19 14:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d99acc1646a61157167f3b0e9222132694c6a08a75ff1dc6a34cfdf464deb12.png)
+[Contexto 2](../../assets/originals/ee4f661f6c91c1d6b0200e3a83e5984f0d1a17a8df920a888223f49685920584.png)
+[Contexto 3](../../assets/originals/a1efdc93bb8aa89efc724748a509f246ae54c4b8710f6175ad4a581734f5acc5.png)
+[Contexto 4](../../assets/originals/5d2c6f37894f81c68ea217c088daf09537ce1d5d4bb6c29ffbb27de8d0326a71.png)
+[Contexto 5](../../assets/originals/19fb47befb6d4a6538c459476ecfa5796973edc88b8b5863fd4090371a0f47be.png)
+[Contexto 6](../../assets/originals/e8a32df090139ea78e401bb2eee70f6205aaba1f7772d01be28ed997ebba1228.png)
+[Contexto 7](../../assets/originals/745a6786b5ca199e52e399889f86c37937157f7a3d423805e42b04b21299c7cf.png)
+[Contexto 8](../../assets/originals/bcd1094fa003fb193567b3e44de3a93851cb2619564e3e9f70eb5480c2c84fa4.png)
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/594eb89dbe13c4e203fcf8c560ec578137114d39066e0ee016fd30cbb97d55b9.png)
+
+```text
+Aldegunda, [2026.12.19 13:17]
+Olá a todos, sou a Aldegunda. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Nadisonc7, [2026.12.19 13:34]
+bom dia
+
+bruno silva, [2026.12.19 13:35]
+Sem bom dia
+
+Carlos, [2026.12.19 13:41]
+[ Foto ]
+
+mirita, [2026.12.19 13:51]
+boa tarde
+
+Juninho, [2026.12.19 14:09]
+boa tarde
+
+Carlos Fernandes, [2026.12.19 14:14]
+Olá a todos, eu sou Carlos Fernandes 
+
+Recrutei com sucesso o 5.º membro e fui promovido a Elite agente nível1!
+Já recebi 1000 USDT do prémio do plano de crescimento de Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite nível 1
+
+💰 Total desta recompensa:  1120 USDT!
+
+Agradeço ao meu convidando Joel e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Miguel, [2026.12.19 14:17]
+[ Foto ]
+
+Miguel, [2026.12.19 14:17]
+Mais um levantamento de t6 concluído
+
+TIMI, [2026.12.19 14:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/163470ccc9d97853da6ba575cb9cfed4732436edba649002067bf068c1f93744.png)
+[Contexto 2](../../assets/originals/f0e6e13018589d22e8b99b2a534ed93c21076abb115b5f9d64baeead2a66d3e9.png)
+[Contexto 3](../../assets/originals/74c66d9bb4cbd2f373cba0f4f001f8879f1ec6befd390a04a3973e43d8e65495.png)
+[Contexto 4](../../assets/originals/d47e8f40d6682f12638e6789bf87b892ada076bcd564fd7e237d2543d0550ecc.png)
+[Contexto 5](../../assets/originals/267033c004bde1c104df051e8f3e958f89c07083ff31749f7d19056ce6bf8e68.png)
+[Contexto 6](../../assets/originals/821e4c9c9e3f22e2a845da8659f0adc3548427c91b4d55eccd96ec97baf97b4d.png)
+[Contexto 7](../../assets/originals/114505f632ba16d1440810df8ab077b3c399ae9e5fab5cc4dbddf5f9fb286b31.png)
+[Contexto 8](../../assets/originals/594eb89dbe13c4e203fcf8c560ec578137114d39066e0ee016fd30cbb97d55b9.png)
+
