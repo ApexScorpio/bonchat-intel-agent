@@ -5925,3 +5925,287 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bf4f5a55d26c68185c7281bc836fe6755fae179bf706eb0d78257564f646c9e2.png)
 [Contexto 8](../../assets/originals/db36ecb9175f1f04327a51a3b4f42e4b9166240336940b5868356ba3dd4cae6a.png)
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/6a85b04637f6b653d64f3c494f7965445d5e19e7e7cc8734cf47280690122b13.png)
+
+```text
+Duarte, [2026.12.19 21:13]
+banana
+
+Sara, [2026.12.19 21:13]
+banana
+
+Patrício, [2026.12.19 21:13]
+Banana
+
+Nayane, [2026.12.19 21:13]
+Banana
+
+Fernanda, [2026.12.19 21:13]
+banana
+
+NENA, [2026.12.19 21:13]
+banana
+
+Sara, [2026.12.19 21:13]
+🍌
+
+Agnalda, [2026.12.19 21:13]
+banana
+
+flavio, [2026.12.19 21:13]
+banana
+
+costa, [2026.12.19 21:13]
+Laranjas
+
+Jacyra Sebastião, [2026.12.19 21:13]
+Banana 🍌
+
+Angela Sousa, [2026.12.19 21:13]
+Banana
+
+Sara, [2026.12.19 21:13]
+banana
+
+Theodore, [2026.12.19 21:13]
+[ Foto ]
+
+Theodore, [2026.12.19 21:13]
+Isto é kiwi.
+
+António Matias, [2026.12.19 21:13]
+cenoura
+
+Arlinda, [2026.12.19 21:13]
+banana
+
+Dália Da Silva, [2026.12.19 21:13]
+banana
+
+Ilto, [2026.12.19 21:13]
+alguém  pode dizer de que país  é  essa laranja com casca de melancia?
+
+Ferr.:, [2026.12.19 21:13]
+Banana
+
+Raiane Schlickmann, [2026.12.19 21:13]
+kiwi
+
+Leonor, [2026.12.19 21:13]
+Banana
+
+maria quintinhas, [2026.12.19 21:13]
+kivi
+
+Joana, [2026.12.19 21:13]
+laranja
+
+Sara, [2026.12.19 21:13]
+🤣
+
+Angela Sousa, [2026.12.19 21:13]
+Kiwi
+
+ANGELINA GOMEZ, [2026.12.19 21:13]
+Ganhe
+
+Alex Souza Colombo, [2026.12.19 21:14]
+banana
+
+Ligia, [2026.12.19 21:14]
+banana
+
+Andrea Bispo, [2026.12.19 21:14]
+Kiwi
+
+Sara, [2026.12.19 21:14]
+kiwi
+
+carla, [2026.12.19 21:14]
+🤣
+
+Ramos, [2026.12.19 21:14]
+banana
+
+Salomé, [2026.12.19 21:14]
+opá 😂😂😂
+
+Santana, [2026.12.19 21:14]
+banana
+
+Fábio, [2026.12.19 21:14]
+Malagueta
+
+MORETTO, [2026.12.19 21:14]
+😂😂
+
+Vanessa Cardoso, [2026.12.19 21:14]
+já ganhei
+
+cintia cortes, [2026.12.19 21:14]
+Banana
+
+mimi, [2026.12.19 21:14]
+Kivi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db36ecb9175f1f04327a51a3b4f42e4b9166240336940b5868356ba3dd4cae6a.png)
+[Contexto 2](../../assets/originals/eda17bf5129e2c430bcabbba1a4d63ee699813dfaea90cfa1619daea13a43d0f.png)
+[Contexto 3](../../assets/originals/b65ed4b553d29eef3f5d876ba5b2287431f3d67d86faf69bd5397b3ae3c1013a.png)
+[Contexto 4](../../assets/originals/709bc3ff3f6b7fc153c2bed9c3df977eeb8f8feb83906817bb93612c6457fb8e.png)
+[Contexto 5](../../assets/originals/77316254f79571135cf0b16e6a029b00cfb248fb962b0e517a3c4b6832ec2cf6.png)
+[Contexto 6](../../assets/originals/d187e036ac96bb3dc3d98cfa79417d456833f61fa5dea90c01feed206897bf1e.png)
+[Contexto 7](../../assets/originals/893ab317df0c1bc280ce7465104d696b8232953a979575983649159bd59440ab.png)
+[Contexto 8](../../assets/originals/6a85b04637f6b653d64f3c494f7965445d5e19e7e7cc8734cf47280690122b13.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/6350230f62d69dfb0110e663e52f8ef98669705d9669f7a25f7ee521881dca00.png)
+
+```text
+Ramos, [2026.12.19 21:13]
+banana
+
+Nuno Soares, [2026.12.19 21:13]
+banana
+
+Pinto, [2026.12.19 21:13]
+Banana
+
+Miguel Libanio, [2026.12.19 21:13]
+Banana
+
+Dulce, [2026.12.19 21:13]
+Banana
+
+santos, [2026.12.19 21:13]
+banana
+
+Eva Horta, [2026.12.19 21:13]
+banana
+
+João Batista, [2026.12.19 21:13]
+banana
+
+Andrea Bispo, [2026.12.19 21:13]
+Banana
+
+ANGELINA GOMEZ, [2026.12.19 21:13]
+Banana plátano
+
+Carlos, [2026.12.19 21:13]
+CAMBUR
+
+Yuli, [2026.12.19 21:13]
+banana
+
+Lucília, [2026.12.19 21:13]
+banana 🍌
+
+Miguel, [2026.12.19 21:13]
+Laranja
+
+Marco, [2026.12.19 21:13]
+banana
+
+carla, [2026.12.19 21:13]
+Banana
+
+Emília, [2026.12.19 21:13]
+Banana
+
+cris, [2026.12.19 21:13]
+larancia
+
+Daisy, [2026.12.19 21:13]
+Banana
+
+kawã, [2026.12.19 21:13]
+MAÇÃ
+
+moreira, [2026.12.19 21:13]
+Banana
+
+Olinda, [2026.12.19 21:13]
+banana
+
+Wesley, [2026.12.19 21:13]
+banana
+
+João Victor, [2026.12.19 21:13]
+maçã
+
+João Batista, [2026.12.19 21:13]
+banana
+
+Manuel Duarte, [2026.12.19 21:13]
+banana
+
+Laura, [2026.12.19 21:13]
+banana
+
+RBP, [2026.12.19 21:13]
+Banana
+
+Sara, [2026.12.19 21:13]
+banana
+
+Cido, [2026.12.19 21:13]
+banana
+
+Salomé, [2026.12.19 21:13]
+banana 🍌
+
+Alberto, [2026.12.19 21:13]
+Banana
+
+Miguel, [2026.12.19 21:13]
+Banana
+
+Duarte, [2026.12.19 21:13]
+banana
+
+Sara, [2026.12.19 21:13]
+banana
+
+Patrício, [2026.12.19 21:13]
+Banana
+
+Nayane, [2026.12.19 21:13]
+Banana
+
+Fernanda, [2026.12.19 21:13]
+banana
+
+NENA, [2026.12.19 21:13]
+banana
+
+Sara, [2026.12.19 21:13]
+🍌
+
+Agnalda, [2026.12.19 21:13]
+banana
+
+flavio, [2026.12.19 21:13]
+banana
+
+costa, [2026.12.19 21:13]
+Laranjas
+
+Jacyra Sebastião, [2026.12.19 21:13]
+Banana 🍌
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6a85b04637f6b653d64f3c494f7965445d5e19e7e7cc8734cf47280690122b13.png)
+[Contexto 2](../../assets/originals/9511409681486e256fc4d498355168f105a2c4aa606d4fef1e9ba97b70ec9649.png)
+[Contexto 3](../../assets/originals/2d1438bc4e18133fbbee503da452e6ac0d90fb079ba82f6a93ebbc158ffc97a6.png)
+[Contexto 4](../../assets/originals/0e86194f1a8e9912c23e171dd5fc9e9ce784133de9e1fa15dff3fb4be56de00a.png)
+[Contexto 5](../../assets/originals/fb21cf945bd6e1f4046edfd0f9406cf6b7889aadc543fbc04f3cddedc712ca3a.png)
+[Contexto 6](../../assets/originals/0dc5d00bf53f1d20204b62b7a6d32765a1c7ae6963578ccfdd85336515b5d586.png)
+[Contexto 7](../../assets/originals/6cd05eaa720b62492db47eef2a86f7a5d9cf102a42eab8ac410ecae7c0d37602.png)
+[Contexto 8](../../assets/originals/6350230f62d69dfb0110e663e52f8ef98669705d9669f7a25f7ee521881dca00.png)
+
