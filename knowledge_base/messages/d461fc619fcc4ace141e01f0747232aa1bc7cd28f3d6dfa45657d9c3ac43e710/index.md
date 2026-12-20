@@ -6460,3 +6460,269 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/21fbefb3f437879fce1077649156f02d2ff2f11c9feb45dc625d7d58f744dcca.png)
 [Contexto 8](../../assets/originals/ae22dd6514e23413d002d490b126487b2992c4db9fd37f68d7d3d3c448ce4b5e.png)
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/1999b12451ef48430816788c0b0030e84eea0b206ec0649737b456dd533b94bf.png)
+
+```text
+Fábio, [2026.12.19 21:12]
+Maracujá
+
+cris, [2026.12.19 21:12]
+Lara ja
+
+Sara, [2026.12.19 21:12]
+maracujá
+
+barata, [2026.12.19 21:12]
+Tangerina
+
+carla, [2026.12.19 21:12]
+Laranja
+
+Sara, [2026.12.19 21:12]
+maracujá
+
+monteiro dos reis, [2026.12.19 21:12]
+meloa
+
+joao pedro, [2026.12.19 21:12]
+bananas
+
+Theodore, [2026.12.19 21:12]
+[ Foto ]
+
+Elizângela 0linda, [2026.12.19 21:12]
+goiaba
+
+barata, [2026.12.19 21:12]
+Laranja
+
+Eva Horta, [2026.12.19 21:12]
+tomate
+
+Amadeu, [2026.12.19 21:12]
+laranja 🍊
+
+Miguel, [2026.12.19 21:12]
+Laranja
+
+RBP, [2026.12.19 21:12]
+Laranja 🍊
+
+Sónia, [2026.12.19 21:12]
+tomate
+
+lopes, [2026.12.19 21:12]
+Laranja
+
+Theodore, [2026.12.19 21:12]
+Quem adivinhou laranja, venha ter comigo para receber os 5 dólares.😄
+
+Sara, [2026.12.19 21:12]
+tomate tomate
+
+Carlos, [2026.12.19 21:12]
+????
+
+Sónia Santos, [2026.12.19 21:12]
+boa noite
+
+Miguel Libanio, [2026.12.19 21:12]
+😂😂
+
+kawã, [2026.12.19 21:12]
+LARANJA
+
+Ramos, [2026.12.19 21:12]
+maracujá
+
+ANGELINA GOMEZ, [2026.12.19 21:12]
+Ganhe
+
+Elizângela 0linda, [2026.12.19 21:12]
+maracujá
+
+Gilberto, [2026.12.19 21:12]
+Essa laranja é engraçada
+
+OC, [2026.12.19 21:12]
+Tomate
+
+Sara, [2026.12.19 21:12]
+laranja
+
+Sónia, [2026.12.19 21:12]
+tomate
+
+Laura, [2026.12.19 21:12]
+melão ou meloa
+
+Andrea Bispo, [2026.12.19 21:12]
+laranja.
+
+Theodore, [2026.12.19 21:12]
+[ Foto ]
+
+Mónica Pinheiro, [2026.12.19 21:12]
+🤣🤣🤣
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae22dd6514e23413d002d490b126487b2992c4db9fd37f68d7d3d3c448ce4b5e.png)
+[Contexto 2](../../assets/originals/5758796c2d117142fda97e9d428ed1d95a6835c7b679d65b09445e9a3a80a3b6.png)
+[Contexto 3](../../assets/originals/35d3ee8f8f440af8a0c68edb517c24e056e5d8a9af49662f177caffbab31d98e.png)
+[Contexto 4](../../assets/originals/0d3558da4a7f39e428e658278b836cd1420f57e81801f74a40e31cfaed6533d6.png)
+[Contexto 5](../../assets/originals/3dfe19b38033eec99bd69c552b0e4b2745f807ad87fa59133c53913d78e98c9f.png)
+[Contexto 6](../../assets/originals/2c0936c982e558f12ff52401bf9eaabca7b4d8373d87d5d5b05a6078cc6fe4b7.png)
+[Contexto 7](../../assets/originals/d1e448e4c51cfcb69197e5d843fc12a54c69763f09ff21cca6c14562499b2039.png)
+[Contexto 8](../../assets/originals/1999b12451ef48430816788c0b0030e84eea0b206ec0649737b456dd533b94bf.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/ae180f66a482e7261d47958d92773cf63051cdb40099ba1f393bc944688b6d80.png)
+
+```text
+cris, [2026.12.19 21:11]
+🍊
+
+Henriques Ferreira, [2026.12.19 21:11]
+laranja
+
+João Batista, [2026.12.19 21:11]
+Laranja
+
+Marco, [2026.12.19 21:11]
+melancia
+
+maria quintinhas, [2026.12.19 21:11]
+parece abobora
+
+kawã, [2026.12.19 21:11]
+LARANJA
+
+Samuel jr, [2026.12.19 21:11]
+Goiaba
+
+Bruno, [2026.12.19 21:11]
+melancia
+
+Manuel Duarte, [2026.12.19 21:11]
+melancia
+
+Dália Da Silva, [2026.12.19 21:11]
+maboque
+
+simone, [2026.12.19 21:12]
+melancia
+
+Gustavo Gomes, [2026.12.19 21:12]
+gosto de todos
+
+António Matias, [2026.12.19 21:12]
+maracujá
+
+Nuno Alexandre, [2026.12.19 21:12]
+tomate
+
+joao pedro, [2026.12.19 21:12]
+sim claro
+
+armelys, [2026.12.19 21:12]
+Melão
+
+Zuleica, [2026.12.19 21:12]
+Melancia
+
+Sara, [2026.12.19 21:12]
+tomate
+
+mimi, [2026.12.19 21:12]
+🍊
+
+Lucas, [2026.12.19 21:12]
+mangostao
+
+Lucília, [2026.12.19 21:12]
+melão 🍈
+
+Jacyra Sebastião, [2026.12.19 21:12]
+Laranja 🍊
+
+João Victor, [2026.12.19 21:12]
+melão
+
+Sara, [2026.12.19 21:12]
+tomate
+
+Natércia, [2026.12.19 21:12]
+uva
+
+Olinda, [2026.12.19 21:12]
+meloa
+
+luiza, [2026.12.19 21:12]
+mirtilo
+
+Theodore, [2026.12.19 21:12]
+👍👍
+
+Marlon BRASIL, [2026.12.19 21:12]
+laranja
+
+cala gamito, [2026.12.19 21:12]
+tomate
+
+Lorenzo, [2026.12.19 21:12]
+morango
+
+Liliana, [2026.12.19 21:12]
+laranja
+
+Miguel, [2026.12.19 21:12]
+Laranja
+
+Gisele, [2026.12.19 21:12]
+melancia
+
+costa, [2026.12.19 21:12]
+Boa
+
+Fábio, [2026.12.19 21:12]
+Maracujá
+
+cris, [2026.12.19 21:12]
+Lara ja
+
+Sara, [2026.12.19 21:12]
+maracujá
+
+barata, [2026.12.19 21:12]
+Tangerina
+
+carla, [2026.12.19 21:12]
+Laranja
+
+Sara, [2026.12.19 21:12]
+maracujá
+
+monteiro dos reis, [2026.12.19 21:12]
+meloa
+
+joao pedro, [2026.12.19 21:12]
+bananas
+
+Theodore, [2026.12.19 21:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1999b12451ef48430816788c0b0030e84eea0b206ec0649737b456dd533b94bf.png)
+[Contexto 2](../../assets/originals/597b6161a1db4a5c03619d08f41badf85282bb8ac0b5f1c4f216673d6de5aef9.png)
+[Contexto 3](../../assets/originals/ce5d319a49bdb193ebbd1b11c6ddcdf800ad54793cb46da0818534054e289bdf.png)
+[Contexto 4](../../assets/originals/56418b26a6e61cf203da7b1107a2888f8e82b957accfc1fd18d452de3e05870d.png)
+[Contexto 5](../../assets/originals/d5a07162f7a5d1ac0ef26756e7e0833a9fdfcfdb76963bd04411ed864d1e35a7.png)
+[Contexto 6](../../assets/originals/62bcd0552c62941ac669f345584a08758ed86d2ae8f74d86f47162e0fb43ca5b.png)
+[Contexto 7](../../assets/originals/66243c9526bfaa255016dd50df770328c2710068ed992c58a8691f158167d2d3.png)
+[Contexto 8](../../assets/originals/ae180f66a482e7261d47958d92773cf63051cdb40099ba1f393bc944688b6d80.png)
+
