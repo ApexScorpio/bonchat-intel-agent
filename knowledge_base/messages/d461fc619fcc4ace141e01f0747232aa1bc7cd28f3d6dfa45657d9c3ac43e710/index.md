@@ -6726,3 +6726,281 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/66243c9526bfaa255016dd50df770328c2710068ed992c58a8691f158167d2d3.png)
 [Contexto 8](../../assets/originals/ae180f66a482e7261d47958d92773cf63051cdb40099ba1f393bc944688b6d80.png)
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/34ff158bb977f2a102d2b81a86b1f93339661bfb60a45e5a6efa8053c7a4e6ec.png)
+
+```text
+costa, [2026.12.19 21:11]
+Limão
+
+Marcia, [2026.12.19 21:11]
+maça
+
+armelys, [2026.12.19 21:11]
+Laranja
+
+Vanessa Cardoso, [2026.12.19 21:11]
+manga
+
+Nuno Soares, [2026.12.19 21:11]
+meloa
+
+Alex Souza Colombo, [2026.12.19 21:11]
+laranja
+
+luiza, [2026.12.19 21:11]
+uva
+
+Leandro, [2026.12.19 21:11]
+laranja
+
+Stianeth, [2026.12.19 21:11]
+laranja
+
+Fabiana, [2026.12.19 21:11]
+laranja
+
+Elizângela 0linda, [2026.12.19 21:11]
+laranja 🍊
+
+Angela Sousa, [2026.12.19 21:11]
+Melancia
+
+Fernanda, [2026.12.19 21:11]
+maçã
+
+Lopes, [2026.12.19 21:11]
+maçã
+
+Pinto, [2026.12.19 21:11]
+laranja
+
+OC, [2026.12.19 21:11]
+Laranja
+
+santos, [2026.12.19 21:11]
+laranja
+
+Sandra sousa, [2026.12.19 21:11]
+laranja
+
+barata, [2026.12.19 21:11]
+Limão
+
+ANGELINA GOMEZ, [2026.12.19 21:11]
+Patilla
+
+Tatss, [2026.12.19 21:11]
+Ananás
+
+MORETTO, [2026.12.19 21:11]
+tangerina
+
+cintia cortes, [2026.12.19 21:11]
+Laranja
+
+Vady, [2026.12.19 21:11]
+Melancia
+
+Lorenzo, [2026.12.19 21:11]
+fresa
+
+Martins, [2026.12.19 21:11]
+melancio
+
+Cido, [2026.12.19 21:11]
+melancia redonda
+
+Angela Sousa, [2026.12.19 21:11]
+Mamão
+
+Nuno Alexandre, [2026.12.19 21:11]
+tangerina
+
+Ediney007, [2026.12.19 21:11]
+uva
+
+Noleto, [2026.12.19 21:11]
+🍊
+
+Gilberto, [2026.12.19 21:11]
+Laranja
+
+Guilherme, [2026.12.19 21:11]
+LARANJA
+
+mimi, [2026.12.19 21:11]
+Laranja
+
+cris, [2026.12.19 21:11]
+🍊
+
+Henriques Ferreira, [2026.12.19 21:11]
+laranja
+
+João Batista, [2026.12.19 21:11]
+Laranja
+
+Marco, [2026.12.19 21:11]
+melancia
+
+maria quintinhas, [2026.12.19 21:11]
+parece abobora
+
+kawã, [2026.12.19 21:11]
+LARANJA
+
+Samuel jr, [2026.12.19 21:11]
+Goiaba
+
+Bruno, [2026.12.19 21:11]
+melancia
+
+Manuel Duarte, [2026.12.19 21:11]
+melancia
+
+Dália Da Silva, [2026.12.19 21:11]
+maboque
+
+simone, [2026.12.19 21:12]
+melancia
+
+Gustavo Gomes, [2026.12.19 21:12]
+gosto de todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae180f66a482e7261d47958d92773cf63051cdb40099ba1f393bc944688b6d80.png)
+[Contexto 2](../../assets/originals/238cd4e2725baa3a1a560aaf5a8a56804cf671b4c620546869a6239bf4c4146d.png)
+[Contexto 3](../../assets/originals/49499d4d54e82681f0c0a3120cf8dd5d509a78bd55875ff3f46748916f9fe3a6.png)
+[Contexto 4](../../assets/originals/9414094932e23c630cdb15497140bfcead07168326f2ec7a68b36528849a00a4.png)
+[Contexto 5](../../assets/originals/396c0ee46fc062e786a9c213da7cef9f44e2ae72e932f880dc6aebfb7285c26c.png)
+[Contexto 6](../../assets/originals/b56e0e9155f9bd6f8ad09356a97d25779e8785bff0e4cd9481d874067e1278c2.png)
+[Contexto 7](../../assets/originals/93354f4813bfdbcfa5356fd277458c98c9f0de9a800b15593a75d8d8227d8507.png)
+[Contexto 8](../../assets/originals/34ff158bb977f2a102d2b81a86b1f93339661bfb60a45e5a6efa8053c7a4e6ec.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/d3b1af0a4f4be97690db14d52db44aef9ea5a36f0b3e88107d773ae277b04ef6.png)
+
+```text
+Carlos Brandão, [2026.12.19 21:10]
+[ Foto ]
+
+Carlos, [2026.12.19 21:10]
+da nossa equipa vamos jantar terça feira
+
+Sara, [2026.12.19 21:10]
+ok chefe agora podemos organizar um jantar de natal para dar a conhecer as pessoas a timi que a acha?
+
+Henriques Ferreira, [2026.12.19 21:10]
+verdade
+
+Theodore, [2026.12.19 21:10]
+[ Foto ]
+
+Ilto, [2026.12.19 21:11]
+😍
+
+Theodore, [2026.12.19 21:11]
+Adivinhem todos que fruta é esta. Quem acertar recebe 5 dólares de recompensa.
+
+Jorge Santos, [2026.12.19 21:11]
+boas
+
+luiza, [2026.12.19 21:11]
+laranja
+
+Mónica Pinheiro, [2026.12.19 21:11]
+laranja
+
+Suely Domingues, [2026.12.19 21:11]
+maçã
+
+Diamantino, [2026.12.19 21:11]
+laranja
+
+Miguel Libanio, [2026.12.19 21:11]
+Laranja
+
+Alberto, [2026.12.19 21:11]
+Laranja
+
+Carlos, [2026.12.19 21:11]
+maracucha
+
+Salomé, [2026.12.19 21:11]
+🍊?
+
+Rick, [2026.12.19 21:11]
+laranja
+
+Pedro Azevedo, [2026.12.19 21:11]
+melao
+
+Santana, [2026.12.19 21:11]
+laranja
+
+Dulce, [2026.12.19 21:11]
+Laranja
+
+Carlos Brandão, [2026.12.19 21:11]
+maracujá
+
+Sara, [2026.12.19 21:11]
+tomate
+
+Daisy, [2026.12.19 21:11]
+Melão
+
+Cátia, [2026.12.19 21:11]
+laranja
+
+Suely Domingues, [2026.12.19 21:11]
+laranja
+
+costa, [2026.12.19 21:11]
+Limão
+
+Marcia, [2026.12.19 21:11]
+maça
+
+armelys, [2026.12.19 21:11]
+Laranja
+
+Vanessa Cardoso, [2026.12.19 21:11]
+manga
+
+Nuno Soares, [2026.12.19 21:11]
+meloa
+
+Alex Souza Colombo, [2026.12.19 21:11]
+laranja
+
+luiza, [2026.12.19 21:11]
+uva
+
+Leandro, [2026.12.19 21:11]
+laranja
+
+Stianeth, [2026.12.19 21:11]
+laranja
+
+Fabiana, [2026.12.19 21:11]
+laranja
+
+Elizângela 0linda, [2026.12.19 21:11]
+laranja 🍊
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b9b3ba1d0c316a5f173e9016abc55744368d0061ed809b4882db953ae64c0c94.png)
+[Contexto 2](../../assets/originals/139ae8639b8acb10ac84098ea3a9ed2a9ccb1c728624b4a796aaef356334a150.png)
+[Contexto 3](../../assets/originals/0aaa4b3055f309167584699420931b99b9cadfd242a5482a16ec8c46c972e021.png)
+[Contexto 4](../../assets/originals/6bb19d745e7bfdfb0cee62126718c8280cf9c5504dd142def79aec25d5226b8b.png)
+[Contexto 5](../../assets/originals/79d7842f8c5f3f5c98eb81f6e5139de8cc6fef58ac25b65f54e9425749731068.png)
+[Contexto 6](../../assets/originals/413ed923d1a03bafba705eff5b2f13a15795fd7fa7b3e7c5e971c4f600328943.png)
+[Contexto 7](../../assets/originals/c1addfb7726258c292b797a0b922f6dbacf213f712675414efa42271f2e7d772.png)
+[Contexto 8](../../assets/originals/d3b1af0a4f4be97690db14d52db44aef9ea5a36f0b3e88107d773ae277b04ef6.png)
+
