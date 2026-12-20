@@ -6688,3 +6688,269 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8b5ecdb9f7063bbb1da558516f3c3a88f5b7d42cb5686353c5062f73723564c1.png)
 [Contexto 8](../../assets/originals/1b808e7d324f6b592898ea43f6b5eb9f96727d304059407dada5f7a02c8c5839.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/0d2372ac84e841a9d7e85b4817193c6c6dc34c605c1261478d04a6d9392d9f3a.png)
+
+```text
+Edu, [2026.12.19 13:09]
+eu
+
+barata, [2026.12.19 13:09]
+Eu tenho um excelente Agenteno FERR
+
+myrella, [2026.12.19 13:09]
+Prefiro ajudar
+
+Agnalda, [2026.12.19 13:09]
+prefiro ajudar
+
+Gustavo Gomes, [2026.12.19 13:09]
+estou trabalhando nisto
+
+marinho, [2026.12.19 13:09]
+prefiro ajudar
+
+Hugo C., [2026.12.19 13:09]
+Ajudar se for possível todos
+
+Ana Cunha, [2026.12.19 13:09]
+lógico ajudar os membros da minha equipa
+
+Kelly Melo, [2026.12.19 13:09]
+Ajudar
+
+Lorenzo, [2026.12.19 13:09]
+ok
+
+Almeida, [2026.12.19 13:09]
+Ajudar
+
+Mariana, [2026.12.19 13:09]
+ajudar
+
+Reis, [2026.12.19 13:09]
+ok
+
+Iolanda V., [2026.12.19 13:09]
+eu
+
+Eduardo, [2026.12.19 13:09]
+perfeito
+
+Antonio, [2026.12.19 13:09]
+Ajudar
+
+Bertha Perez Machiz, [2026.12.19 13:09]
+sim
+
+MJ Pires, [2026.12.19 13:09]
+ajudar
+
+Simoes1974, [2026.12.19 13:09]
+Prefiro ajudar.
+
+Marques, [2026.12.19 13:09]
+Eu estou ajudando os parceiros da minha equipe
+
+jhenifer, [2026.12.19 13:09]
+Ajudar
+
+Maria, [2026.12.19 13:09]
+ajudar
+
+Luiza, [2026.12.19 13:09]
+ajudar
+
+Pedro Soares, [2026.12.19 13:09]
+Ajudar
+
+Jesus, [2026.12.19 13:09]
+eu né
+
+Telma, [2026.12.19 13:09]
+ajudar com certeza
+
+Jessica, [2026.12.19 13:09]
+sim
+
+OLIM, [2026.12.19 13:09]
+ayudar
+
+RenanSilva, [2026.12.19 13:09]
+ajudar
+
+Ferr.:, [2026.12.19 13:09]
+Perfeito
+
+Marcia, [2026.12.19 13:09]
+ajudar
+
+Fernanda, [2026.12.19 13:09]
+ok
+
+Luciana, [2026.12.19 13:09]
+Prefiro
+
+TIMI, [2026.12.19 13:10]
+Por isso, após o fim da interação, vão com atenção ver as informações dos membros da vossa equipa. Não esperem que outra pessoa vos tire a recompensa de apoio da equipa para só então se lembrarem de que os membros da vossa equipa precisam de ajuda.
+
+TIMI, [2026.12.19 13:10]
+Há ainda uma informação muito importante que espero que todos se lembrem bem.
+
+TIMI, [2026.12.19 13:10]
+[ Foto ]
+
+TIMI, [2026.12.19 13:10]
+Hoje já é 19 de dezembro. A campanha de benefícios de fim de ano da TIMI só tem amanhã, o último dia, antes de terminar!
+
+TIMI, [2026.12.19 13:11]
+Esta campanha de benefícios tem 2 grandes vantagens.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b808e7d324f6b592898ea43f6b5eb9f96727d304059407dada5f7a02c8c5839.png)
+[Contexto 2](../../assets/originals/ae91a9ec6e69fe5fb82dece3f23dcb961076ce475433986a3649a228ef2610a6.png)
+[Contexto 3](../../assets/originals/ae054857ce91e104f91afef47fc416772d34e0076931edd4faccfdd1e58ae2ec.png)
+[Contexto 4](../../assets/originals/0500472a908134dee10a9a1349fa99204902d783e5b41394f394e9c7ead1c9a2.png)
+[Contexto 5](../../assets/originals/dd58d65e09fbb8ccf172e74491bff502b6bf9f864c53ae000124f42ec57b2e93.png)
+[Contexto 6](../../assets/originals/cb24b48855877d0705c1db2a04f7df0440edbf519a22c732418b560376ba27b9.png)
+[Contexto 7](../../assets/originals/3cc0f9ff1cf78547a848457baae5780d8fd061e0090111027c581f0d810e8e8f.png)
+[Contexto 8](../../assets/originals/0d2372ac84e841a9d7e85b4817193c6c6dc34c605c1261478d04a6d9392d9f3a.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/bf9f22420fa22daf731b2156cbaf8a82750f91bb03e433476db21382f2aa420f.png)
+
+```text
+TIMI, [2026.12.19 13:07]
+Se ajudar G, quando G continuar a recrutar um parceiro com dispositivo T4 ou superior, G poderá ser promovido a SS Elite, G poderá receber 1000 USDT de recompensa, e você poderá receber 500 USDT de recompensa de apoio.
+
+TIMI, [2026.12.19 13:08]
+[ Foto ]
+
+TIMI, [2026.12.19 13:08]
+Mas todos têm de ter muita atenção: tal como no conteúdo da imagem que marquei, se não quiserem ajudar os membros da vossa equipa, qualquer outra pessoa pode ajudá-los livremente. Independentemente de quem os ajudar, essa pessoa pode receber a recompensa de apoio.
+
+TIMI, [2026.12.19 13:08]
+As informações acima são sobre a recompensa de apoio por formação de equipa Elite. Prefere ajudar os membros da sua equipa ou prefere que sejam outras pessoas a ajudar os membros da sua equipa?
+
+Dias, [2026.12.19 13:09]
+eu
+
+Salvador Costa, [2026.12.19 13:09]
+Ok
+
+Lucas, [2026.12.19 13:09]
+eu ajudar
+
+Carlos, [2026.12.19 13:09]
+prefiro ajudar eu
+
+Joana, [2026.12.19 13:09]
+Ajudar eu
+
+fernando, [2026.12.19 13:09]
+Ajudo eu
+
+Patricia A, [2026.12.19 13:09]
+prefiro ser eu a ajudar
+
+Neves, [2026.12.19 13:09]
+ajudar a minha equipa
+
+Cristina, [2026.12.19 13:09]
+prefiro ajudar
+
+Jessica, [2026.12.19 13:09]
+Ok
+
+Jadhy, [2026.12.19 13:09]
+eu msm
+
+Cristiane, [2026.12.19 13:09]
+Sim
+
+Beatriz, [2026.12.19 13:09]
+Ajudo
+
+Andreyli, [2026.12.19 13:09]
+eu prefero ajudar a meu equipa
+
+Yolanda, [2026.12.19 13:09]
+okay
+
+Manzoni, [2026.12.19 13:09]
+Ajuda
+
+Angela Sousa, [2026.12.19 13:09]
+Quando eu tiver equipa sim ajudarei outras equipas
+
+keliane, [2026.12.19 13:09]
+Eu
+
+António Gomes, [2026.12.19 13:09]
+ajudar os membros da MINHA equipa
+
+Sally, [2026.12.19 13:09]
+ajuda equipa
+
+ramonsampaio, [2026.12.19 13:09]
+ajuda
+
+Mirik, [2026.12.19 13:09]
+prefiro
+
+Sergio Santos, [2026.12.19 13:09]
+ajudar
+
+Vânia, [2026.12.19 13:09]
+Prefiro eu a ajudar
+
+MayaCesar, [2026.12.19 13:09]
+ajudar
+
+Edu, [2026.12.19 13:09]
+eu
+
+barata, [2026.12.19 13:09]
+Eu tenho um excelente Agenteno FERR
+
+myrella, [2026.12.19 13:09]
+Prefiro ajudar
+
+Agnalda, [2026.12.19 13:09]
+prefiro ajudar
+
+Gustavo Gomes, [2026.12.19 13:09]
+estou trabalhando nisto
+
+marinho, [2026.12.19 13:09]
+prefiro ajudar
+
+Hugo C., [2026.12.19 13:09]
+Ajudar se for possível todos
+
+Ana Cunha, [2026.12.19 13:09]
+lógico ajudar os membros da minha equipa
+
+Kelly Melo, [2026.12.19 13:09]
+Ajudar
+
+Lorenzo, [2026.12.19 13:09]
+ok
+
+Almeida, [2026.12.19 13:09]
+Ajudar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d2372ac84e841a9d7e85b4817193c6c6dc34c605c1261478d04a6d9392d9f3a.png)
+[Contexto 2](../../assets/originals/fa56ebe2202f29ee6ef08595eda8f773ea78247d0dd70cb0132607fe8a9f090f.png)
+[Contexto 3](../../assets/originals/e90219d4f4f10af13e2275ce2f38184c39c8c0b5a690fcf79618a857a11497fc.png)
+[Contexto 4](../../assets/originals/c40a89764f65991bd377232f09ee1fa6edb839101affbc282dde8e159a13ce87.png)
+[Contexto 5](../../assets/originals/d71dca8653ffb61de71f4751a9f43dea8680e4942a5d352bee526b3457b532a9.png)
+[Contexto 6](../../assets/originals/24754c236431eda19d8a58e665e9bfe297f5de1e2f792a01ab590e7aeb71cf90.png)
+[Contexto 7](../../assets/originals/b82f8ac95abd81d3621f62934abdedf0a28974762bbddde283709c75614c0304.png)
+[Contexto 8](../../assets/originals/bf9f22420fa22daf731b2156cbaf8a82750f91bb03e433476db21382f2aa420f.png)
+
