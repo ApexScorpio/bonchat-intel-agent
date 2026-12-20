@@ -3004,3 +3004,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/64f4995604124748052351d915c6892ebe7b88215aa1fcc1231b29c68a0d242a.png)
 [Contexto 8](../../assets/originals/6e4b0a55cdbd371878cffa211fd0a30d7dd9a8c0764b09e723a9bc613b43339d.png)
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/8b486fde12cf2db02506ec9c943eb6470409514ed93405ba9f5675bab3df4b29.png)
+
+```text
+Diogo, [2026.12.19 16:47]
+[ Foto ]
+
+Armanda, [2026.12.19 16:47]
+[ Foto ]
+
+mariocosta, [2026.12.19 16:47]
+[ Foto ]
+
+Diogo, [2026.12.19 16:47]
+Se preparar tudo com antecedência, acho que às 20h00 de certeza que consigo comprar o pacote de boas-vindas. 😊
+
+TIMI, [2026.12.19 16:48]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:48]
+🚀🚀🚀A agente Yanca, do Brasil, organizou um jantar de equipa com mais de 20 pessoas e, através da comunicação cara a cara, deu a conhecer a TIMI a mais amigos.
+
+Esperamos que todos possam também organizar ativamente encontros semelhantes, partilhar experiências, reforçar o intercâmbio e promover o crescimento conjunto da equipa!
+
+Telma, [2026.12.19 16:53]
+Meus sinceros sentimentos aos familiares e amigos dessa nossa irmã.   Que Deus a Tenha!🙏
+
+TIMI, [2026.12.19 16:55]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:55]
+[ Vídeo ]
+
+Salvador, [2026.12.19 16:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6e4b0a55cdbd371878cffa211fd0a30d7dd9a8c0764b09e723a9bc613b43339d.png)
+[Contexto 2](../../assets/originals/74bd15ad4f22713461559b3c0187706bbc325c24b464029d26d3cf49a5982e98.png)
+[Contexto 3](../../assets/originals/aeeff00328d2040dc996359ec40a5905e74344ff194dd76055cf80c48f691966.png)
+[Contexto 4](../../assets/originals/4fb092326802f555c9315b2dd8531c885bf9371709c8c139ff46fd983fc7a431.png)
+[Contexto 5](../../assets/originals/d3b66074d25a143693c254208cd74a76459b656bb1bd78af627bdfccfa85553d.png)
+[Contexto 6](../../assets/originals/81acdf9ea566907a3264e46104726e04d7fb04cb8747ad5584f948355d7dde1c.png)
+[Contexto 7](../../assets/originals/61f3ac1a07608eecd8fb8703fae2f30fbca61d906ffeb95bbb38edcfdeee0d31.png)
+[Contexto 8](../../assets/originals/8b486fde12cf2db02506ec9c943eb6470409514ed93405ba9f5675bab3df4b29.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/584885fa647487f5186bb981055fd73f3db0dd440f163c5b0190b4cf9e174436.png)
+
+```text
+Tiago, [2026.12.19 16:38]
+[ Foto ]
+
+Dafne Dantas, [2026.12.19 16:39]
+Obrigada 😍
+
+Dafne Dantas, [2026.12.19 16:39]
+[ Foto ]
+
+Tiago, [2026.12.19 16:40]
+Finalmente consegui ajudar o meu amigo a ter o dispositivo T4 com sucesso e a juntar-se ao TIMI como parceiro, e ele ainda pode usufruir de 5 dias de rendimentos do dispositivo T5. Além da comissão de convite que me é devida, ainda recebo uma recompensa extra de 50% sobre a comissão.
+
+Tiago, [2026.12.19 16:41]
+[ Foto ]
+
+Tiago, [2026.12.19 16:42]
+Olá a todos, sou o Tiago. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Diogo, [2026.12.19 16:47]
+[ Foto ]
+
+Armanda, [2026.12.19 16:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8f97939a03ad8d57362bdb2d1d0f3fb1e630162186a5d1582f9333dbbdc7008.png)
+[Contexto 2](../../assets/originals/36de7b9bbe62cfa08295bb82a54ae55d5384f6371fb85b5afa198f710d2b7aeb.png)
+[Contexto 3](../../assets/originals/107ac4cfe9ee6cabc5f044a8130ac5afaf07a1643db18ea684bbbeaadc27ce6e.png)
+[Contexto 4](../../assets/originals/266b37ec7b8c576caf8888a6ac72a32f5ae442c0ee88d2abd4a62add898e04da.png)
+[Contexto 5](../../assets/originals/10f82537f83cc6ea8cbc5643e70d0e87d100a0ea36f21444abd54c463965f768.png)
+[Contexto 6](../../assets/originals/dc042d8bb4e4263e7da5fb7fb510fef09e947cb3f67b6bf6429a82f74dc005b4.png)
+[Contexto 7](../../assets/originals/6b02e7b4a1fa123bc877b7da14ef03cf2dc944ecfd28b632277119077a8035b8.png)
+[Contexto 8](../../assets/originals/584885fa647487f5186bb981055fd73f3db0dd440f163c5b0190b4cf9e174436.png)
+
