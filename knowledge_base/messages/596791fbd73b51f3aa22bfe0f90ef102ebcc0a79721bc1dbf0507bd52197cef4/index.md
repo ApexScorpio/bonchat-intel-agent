@@ -4747,3 +4747,145 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8fa70f049cbb15ab51089b8baf9b092e409181b1fd373bc8cb67feae98b1b41c.png)
 [Contexto 8](../../assets/originals/1c645afd3c371a99050baaa69be917b61da49b03ac9e6f71f26b9ae46e50f9e2.png)
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/a762e54b55db4e2aa8f1838565d1aca618abdb57ef22ff9c6ebc46f95c7787c2.png)
+
+```text
+Lucy MArie, [2026.12.19 15:19]
+[ Foto ]
+
+Lucy MArie, [2026.12.19 15:19]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Célia, [2026.12.19 15:20]
+A ouvir-vos também fico com muita vontade de participar na próxima atividade espero que haja mais oportunidades de troca como esta para todos se conhecerem e aprenderem e crescerem juntos
+
+TIMI--NO.08, [2026.12.19 15:21]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 15:21]
+🚀🚀🚀O excelente agente Paulo partilha consigo o facto de já ter acumulado mais de 10000 USDT de rendimento desde que se juntou à TIMI. Podem aprender com a forma como ele ganha rendimento.
+
+larissa, [2026.12.19 15:22]
+[ Foto ]
+
+larissa, [2026.12.19 15:22]
+Obg James Vick e a empresa TIMI pela recompensa de comissão de recrutamento de 1 L2❤️
+
+Cardoso, [2026.12.19 15:24]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+D. Reis, [2026.12.19 15:25]
+Eu sou o Diogo Reis, e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 16
+Objetivo do desafio: 36 pessoas na equipa
+Tempo do desafio: fim do mês. 
+Recompensa do desafio: 1000 dólares 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+TIMI, [2026.12.19 15:25]
+[ Foto ]
+
+TIMI, [2026.12.19 15:25]
+📢 ESTÃO TODOS CONVIDADOS A PARTICIPAR DA NOSSA LIVE! 🚀
+
+Venham acompanhar, aprender, esclarecer dúvidas e ficar por dentro das novidades da TIMI!
+🎁 Participe e tenha também a possibilidade de ganhar bônus de resgate!
+📅 Segunda, quarta, sexta e sábado
+⏰ Às 16h05
+📺 Acesse nosso canal:
+https://youtube.com/@timiecomov?si=LmkaDVjAsMDr89NX
+💚 Contamos com a participação de todos! Compartilhe e convide seus parceiros!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c645afd3c371a99050baaa69be917b61da49b03ac9e6f71f26b9ae46e50f9e2.png)
+[Contexto 2](../../assets/originals/ed8d37a62507f71b4b30ffd2c94b861cb4adaf0ea9fecfae284040d0221202d2.png)
+[Contexto 3](../../assets/originals/36611d798a04ceea412c8c01a4de63b31e5b5321454e4364f8b4a91498a301da.png)
+[Contexto 4](../../assets/originals/909841e2f31b7843fe5bd1923ac028f1a605945d185e8798252abfda1d77daee.png)
+[Contexto 5](../../assets/originals/bd0fa1f79f94543976324589c82a5e3e64be5bff3e4feaa91504b4f4ff6b7bfd.png)
+[Contexto 6](../../assets/originals/e392af33c2c383a9479d5dd533d99d6354ebe75ca92f58d34a11c8c5b53a1d92.png)
+[Contexto 7](../../assets/originals/bf757d6adac48c9a0e2f4785e2818c1ab79f206eb9ae22d3ca2f4f14f166afc2.png)
+[Contexto 8](../../assets/originals/a762e54b55db4e2aa8f1838565d1aca618abdb57ef22ff9c6ebc46f95c7787c2.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/44d71ff50765b095b74572b69b8d9b5d76aa11c47ef70b4758765be7cbeaa200.png)
+
+```text
+ss, [2026.12.19 14:59]
+[ Foto ]
+
+Elaine, [2026.12.19 15:01]
+Estou a prestigiar o evento da parceira Raquel Raimundo!
+
+Elaine, [2026.12.19 15:01]
+[ Vídeo ]
+
+Elaine, [2026.12.19 15:01]
+Integração entre as equipas deixa a TIMI mais forte!
+
+Sonia, [2026.12.19 15:02]
+bom dia
+
+Célia, [2026.12.19 15:02]
+Também reparei que todos usam roupa do TIMI parece haver um grande espírito de equipa
+
+Sol, [2026.12.19 15:02]
+top demais  💚💚
+
+Sol, [2026.12.19 15:03]
+Estou de olho em uma blusa de agente em breve usarei 🥰
+
+Célia, [2026.12.19 15:04]
+😍👏🏻👏🏻
+
+Túlio Vaz, [2026.12.19 15:06]
+Uma imagem uniforme é realmente boa e também faz todos sentirem um sentido de pertença ao coletivo
+
+TIMI, [2026.12.19 15:09]
+[ Vídeo ]
+
+Miguel Santos, [2026.12.19 15:09]
+Mas mais importante do que a roupa é a entreajuda e o apoio entre os parceiros
+
+TIMI, [2026.12.19 15:09]
+📌📌📌Depois de te juntares à TIMI, ser promovido a agente traz-te direitos de agente e também permite melhorar a gestão de equipa, a comunicação e a coordenação e a capacidade de organização, acumulando mais experiência para o teu crescimento pessoal. Mais importante ainda, o nosso rendimento aumenta significativamente.
+
+Célia, [2026.12.19 15:12]
+Depois de a atividade terminar podemos partilhar o que aprendemos com os outros parceiros
+
+Miguel Santos, [2026.12.19 15:16]
+Claro que sim organiza os pontos principais e partilha no grupo para todos aprenderem juntos
+
+Túlio Vaz, [2026.12.19 15:18]
+Assim quem não esteve presente também fica a conhecer o conteúdo da atividade e todos progredimos juntos
+
+Lucy MArie, [2026.12.19 15:19]
+[ Foto ]
+
+Lucy MArie, [2026.12.19 15:19]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Célia, [2026.12.19 15:20]
+A ouvir-vos também fico com muita vontade de participar na próxima atividade espero que haja mais oportunidades de troca como esta para todos se conhecerem e aprenderem e crescerem juntos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/443a7194f9e51d76673227d2f60978a81b7ef0870d5a99603d49c04e965d2cba.png)
+[Contexto 2](../../assets/originals/08b2414ed97b05590149600f9f09e9df32ad35d96c091859856e60fcf8c5dde8.png)
+[Contexto 3](../../assets/originals/bd921351e236a1584a07c9e1a8a023e7f98c5059bd8420c814311885647a5507.png)
+[Contexto 4](../../assets/originals/854429aa8aee1f44008352a4cd074fe2d40b0a03a3940c816d2a4c0405e18acd.png)
+[Contexto 5](../../assets/originals/1a32cc85c09a97872183cba6df87691bace5da647aef0f4ca3c05bd9f91f259a.png)
+[Contexto 6](../../assets/originals/bf3095e73064a5628da9fd828efee72aeb2803eac4852d46d709731f51876b4d.png)
+[Contexto 7](../../assets/originals/a2365978ac4120e59d1fc4ef4eb209cc9d3982d71a3dadc44cb3dce612886592.png)
+[Contexto 8](../../assets/originals/44d71ff50765b095b74572b69b8d9b5d76aa11c47ef70b4758765be7cbeaa200.png)
+
