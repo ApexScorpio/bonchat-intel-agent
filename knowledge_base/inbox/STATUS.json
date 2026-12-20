@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T06:50:31.246111",
+  "at": "2026-12-20T06:51:09.417804",
   "mode": "text_only",
   "shift": "RECUPERACAO_19_LISTA_PRONTA",
   "target_date": "2026-12-19",
@@ -41,7 +41,10 @@
     },
     "Grupo de reuniões": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError",
+      "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED",
+      "scan_key": "3d2966e305bb56fecdba7767222fa248e227de8dffc321789a351d8b1d66ff3e",
+      "frames": 1
     },
     "Parceiro sénior.": {
       "complete": false,
@@ -86,7 +89,7 @@
     "native_copy_seconds": 7.908,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 125.562,
+    "elapsed_seconds": 163.734,
     "native_batch_elapsed_seconds": 29.705,
     "native_batch_views": 2,
     "native_batch_messages": 5
@@ -2047,6 +2050,12 @@
       "channel": "TIMI--NO.08",
       "frames": 844,
       "captured_at": "2026-12-19T04:03:45.532297"
+    },
+    {
+      "scan_key": "3d2966e305bb56fecdba7767222fa248e227de8dffc321789a351d8b1d66ff3e",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-20T06:51:00.274481"
     }
   ],
   "latest_native_commit": "852eeadd2f0f3b3c6e7ab326c35ce4b1ae3a27e1"
