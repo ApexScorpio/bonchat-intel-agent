@@ -7348,3 +7348,233 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e4a7d8309a092feac203424cafa014a759f4bf86e44f94f85d764e85018b6aa9.png)
 [Contexto 8](../../assets/originals/41abbd426f07aef0c99cd652ee2b90767b77312771905b408c5040ab1be7183b.png)
 
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/5331e6bc5f6d56686a7b479aad9c7998167db8945dbdc0882f3d8846e584e5f9.png)
+
+```text
+Jacyra Sebastião, [2026.12.19 21:04]
+Credo , isso n
+
+Theodore, [2026.12.19 21:04]
+Todos já têm bem claro as atividades recentes.
+
+Daisy, [2026.12.19 21:04]
+O de rato 🐭
+
+Miguel Libanio, [2026.12.19 21:04]
+Isso era bom, á muito tempo não há dinâmica com pontos
+
+Liliana, [2026.12.19 21:04]
+boa noite
+
+Gustavo Gomes, [2026.12.19 21:04]
+temos sim
+
+Guilherme, [2026.12.19 21:04]
+de rato
+
+Max, [2026.12.19 21:04]
+sim
+
+Angela Sousa, [2026.12.19 21:04]
+[ Foto ]
+
+Joana, [2026.12.19 21:04]
+sim sim
+
+Lucas, [2026.12.19 21:04]
+sim
+
+Mónica Pinheiro, [2026.12.19 21:04]
+sim
+
+Sónia, [2026.12.19 21:04]
+Boa noite
+
+Gustavo Gomes, [2026.12.19 21:04]
+e estamos chegando perto do final de mais uma campanha
+
+cris, [2026.12.19 21:04]
+sim
+
+Marlon BRASIL, [2026.12.19 21:04]
+sim
+
+Arlinda, [2026.12.19 21:04]
+kkkk choringuieeee
+
+Elizângela 0linda, [2026.12.19 21:04]
+sim
+
+Mónica Pinheiro, [2026.12.19 21:04]
+sim
+
+Rick, [2026.12.19 21:04]
+sim
+
+Denis Cabral, [2026.12.19 21:04]
+sim
+
+Marcia, [2026.12.19 21:04]
+sim
+
+Gilberto, [2026.12.19 21:04]
+Sim com certeza
+
+mimi, [2026.12.19 21:04]
+Simmm
+
+Jacyra Sebastião, [2026.12.19 21:04]
+🤣🤣🤣🤣
+
+Fabiana, [2026.12.19 21:04]
+Boa noite,sim
+
+Paula Silva, [2026.12.19 21:04]
+sim
+
+Guilherme, [2026.12.19 21:04]
+sim
+
+Vady, [2026.12.19 21:04]
+Boa noite
+
+Angela Sousa, [2026.12.19 21:05]
+Sim
+
+Duarte, [2026.12.19 21:05]
+sim
+
+Tatss, [2026.12.19 21:05]
+Sim
+
+Daisy, [2026.12.19 21:05]
+Sim
+
+Sara, [2026.12.19 21:05]
+boa noite
+
+kawã, [2026.12.19 21:05]
+sim
+
+luiza, [2026.12.19 21:05]
+sim
+
+Suely Domingues, [2026.12.19 21:05]
+sim
+
+Dulce, [2026.12.19 21:05]
+Sim
+
+maria quintinhas, [2026.12.19 21:05]
+boa noite
+
+Zenilda, [2026.12.19 21:05]
+Sim
+
+Carlos Brandão, [2026.12.19 21:05]
+😂😂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/41abbd426f07aef0c99cd652ee2b90767b77312771905b408c5040ab1be7183b.png)
+[Contexto 2](../../assets/originals/330e2c41ff5adce5ee38c7661f37d0d043b0006a6a4cb674fb74aa8f02ebbac7.png)
+[Contexto 3](../../assets/originals/4d49a2a72d240ebab36ba8906a6f4e0920501a0cd6b696cd53c942d3791d9a20.png)
+[Contexto 4](../../assets/originals/0adabde5c38dfdb37035e1968986bc8e8db301968ef65f5d20e9d59ed2541af1.png)
+[Contexto 5](../../assets/originals/b38de44d7cbdbdc3c822324f10cd1336847a0f5dfe3d819628dec3d742999b29.png)
+[Contexto 6](../../assets/originals/60daf9ec98b0ba62e24effd7d80e79a11f1b65de8d9838f213c25c7a6806d054.png)
+[Contexto 7](../../assets/originals/9d84afe077acdd8ddd233438652cfd0021d0cac210b097b820ab6f905a07d37f.png)
+[Contexto 8](../../assets/originals/5331e6bc5f6d56686a7b479aad9c7998167db8945dbdc0882f3d8846e584e5f9.png)
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/391db26389d8eee9accea796335b42aea1b54314e0bc2fe40ffa74fa1d359366.png)
+
+```text
+Marlon BRASIL, [2026.12.19 21:02]
+boa noite Theodore
+
+mimi, [2026.12.19 21:02]
+Presente 🥷🏽
+
+ANGELINA GOMEZ, [2026.12.19 21:02]
+Hola 👋
+
+Carlos, [2026.12.19 21:03]
+👍
+
+Henriques Ferreira, [2026.12.19 21:03]
+holaaa
+
+Boy on Fleek, [2026.12.19 21:03]
+[ Foto ]
+
+Ramos, [2026.12.19 21:03]
+umas perguntas com pontos
+
+luiza, [2026.12.19 21:03]
+boa noite
+
+ANGELINA GOMEZ, [2026.12.19 21:03]
+🙋🏻‍♀️
+
+Henriques Ferreira, [2026.12.19 21:03]
+😘
+
+ANGELINA GOMEZ, [2026.12.19 21:03]
+🙋🏻‍♀️
+
+Daisy, [2026.12.19 21:04]
+O de rato 🐭
+
+Zuleica, [2026.12.19 21:04]
+boa Noite
+
+Elizângela 0linda, [2026.12.19 21:04]
+boa noite
+
+Gilberto, [2026.12.19 21:04]
+Ache os erros
+
+correia, [2026.12.19 21:04]
+[ Foto ]
+
+Jacyra Sebastião, [2026.12.19 21:04]
+Credo , isso n
+
+Theodore, [2026.12.19 21:04]
+Todos já têm bem claro as atividades recentes.
+
+Daisy, [2026.12.19 21:04]
+O de rato 🐭
+
+Miguel Libanio, [2026.12.19 21:04]
+Isso era bom, á muito tempo não há dinâmica com pontos
+
+Liliana, [2026.12.19 21:04]
+boa noite
+
+Gustavo Gomes, [2026.12.19 21:04]
+temos sim
+
+Guilherme, [2026.12.19 21:04]
+de rato
+
+Max, [2026.12.19 21:04]
+sim
+
+Angela Sousa, [2026.12.19 21:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f1ea8f61019618e24bb70037498d227208ae32d4ef3f782a3b208f368165778d.png)
+[Contexto 2](../../assets/originals/94c07959e3a53170310f4607e18f95fa6d62996583c21ca9723744afefe07876.png)
+[Contexto 3](../../assets/originals/074a9eef410765aa1f17793d25f6332e26ef0c4c1cfecc59245eba287bacc058.png)
+[Contexto 4](../../assets/originals/b3fc6d20b96dec24d12c6d565299f3663772d2d526669e18500e3c292d17735c.png)
+[Contexto 5](../../assets/originals/26137b7cebd1c43ef8de1b4d7142be9f225a158d9ea48654370aaa01a2c09592.png)
+[Contexto 6](../../assets/originals/969205b7e4a926f6d805362cb4a6e5b5c84fd62f994515805b9fb37f6aa671b1.png)
+[Contexto 7](../../assets/originals/4cbe94fdccce1ba05acb0e80367db913cd7353584c1e45218e92b9e265372237.png)
+[Contexto 8](../../assets/originals/391db26389d8eee9accea796335b42aea1b54314e0bc2fe40ffa74fa1d359366.png)
+
