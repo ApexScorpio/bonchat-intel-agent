@@ -1369,3 +1369,72 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/78c0d04f3e0c5602d4678d462e0b02396d900cb08dabb1512269e831ce6c512b.png)
 [Contexto 8](../../assets/originals/1dab6ffbc320973c16c778b0e6415251c7cb4a285471cdb6f6c0c49a58735290.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/4151f1ccdc9d7e0b973cc9a5468d4419226ae28dc4fdd25959fe4f5526fd7059.png)
+
+```text
+Helena, [2026.12.19 20:18]
+[ Foto ]
+
+Eduardo, [2026.12.19 20:18]
+[ Foto ]
+
+Marcio, [2026.12.19 20:19]
+[ Foto ]
+
+Marcio, [2026.12.19 20:19]
+recrutei um amigo para o T3 e ganhei a recompensa de 56 USDTs + 28 USDTs de bônus! 
+obrigado James!!!
+
+Callifo, [2026.12.19 20:20]
+[ Foto ]
+
+avilina, [2026.12.19 20:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28aae56961588cc8307d885fbd26f99a3b605b19033e1d7cd8f597e0031ec605.png)
+[Contexto 2](../../assets/originals/35f92e484cdea574d7cbbbbca90cc49027fde5031542c106288700d52de1a3b2.png)
+[Contexto 3](../../assets/originals/b643c36e53f8d55b3d2762941173747a957743739ce0af3aa25e676f4faf09b0.png)
+[Contexto 4](../../assets/originals/cf85dd4c0a65805f6912fb55ea3dbb8e33fd594952b7f8ff54eed8d01eab8b0d.png)
+[Contexto 5](../../assets/originals/9f83561b1dd2589b04b198147eabb9e51e0ac6dd4fd3db71af1785fd5b873eb2.png)
+[Contexto 6](../../assets/originals/a5508a63800a55a77badbd3d5398e1fb278f971406a31006a2b37843d2eb07ca.png)
+[Contexto 7](../../assets/originals/2dceb6edf30c695b8bdcf497a55cbd5dd3bb5e15bfd4adda4773b0dc2eab696d.png)
+[Contexto 8](../../assets/originals/4151f1ccdc9d7e0b973cc9a5468d4419226ae28dc4fdd25959fe4f5526fd7059.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/df175e6c2f87622764678e5d82bc310fd40ce252c68195d1d2e4f60627a23972.png)
+
+```text
+Emília, [2026.12.19 20:13]
+[ Foto ]
+
+mimi, [2026.12.19 20:13]
+[ Foto ]
+
+Martim, [2026.12.19 20:14]
+[ Foto ]
+
+Dolores, [2026.12.19 20:16]
+[ Foto ]
+
+Helena, [2026.12.19 20:18]
+[ Foto ]
+
+Eduardo, [2026.12.19 20:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6d730a307a5218f60745e30f914bb3d7ce1ea080bff5f6233141d30d9e0153f1.png)
+[Contexto 2](../../assets/originals/3ee1bca91bcbe44c93e51422636f96e788b428c3a7aca645282188bea8a70f7b.png)
+[Contexto 3](../../assets/originals/88a737ca070394edb005d91bd563bbf4c989f36fce2ea30f4a3237554294c9c2.png)
+[Contexto 4](../../assets/originals/25e32ea811178a82887a90f77a135f32f52df9f54c2bab67bb2e629d06868f5b.png)
+[Contexto 5](../../assets/originals/f895c17fb2bc5f516627c05d55844df13bef2fccdd338e22a86b280c0afb6f95.png)
+[Contexto 6](../../assets/originals/af84a3fb4fc56ec48db9986351a46e769c7ef3d1096b9a1e1352782a4e60e0c7.png)
+[Contexto 7](../../assets/originals/b098b5fcfe62e92d2ba54ea0de5b41b4dead68ae4ae0f10fd5e888ad897bd03f.png)
+[Contexto 8](../../assets/originals/df175e6c2f87622764678e5d82bc310fd40ce252c68195d1d2e4f60627a23972.png)
+
