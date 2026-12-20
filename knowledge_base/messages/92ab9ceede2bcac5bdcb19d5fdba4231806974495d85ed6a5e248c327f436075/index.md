@@ -693,3 +693,105 @@ As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o temp
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/adb2866a06b5fa8909e0b1e6eb9738a7f1d8e058ca83e83dde445b8d3bebaf3e.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/bb41dfcc0a80f96f30068fa5d310d68642aaa68014c597b79174d049810cc459.png)
+
+```text
+Emília, [2026.12.19 20:13]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.19 20:13]
+não estou conseguindo comprar o colete reflexivo
+
+Yuli, [2026.12.19 20:14]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.19 20:14]
+alguém sabe por que não estou conseguindo comprar?
+
+Martim, [2026.12.19 20:14]
+[ Foto ]
+
+Costa, [2026.12.19 20:16]
+[ Foto ]
+
+Dolores, [2026.12.19 20:16]
+[ Foto ]
+
+Costa, [2026.12.19 20:17]
+Sempre a somar, mais um investimento no pacote de boas vindas
+
+TIMI Mall — Administrador, [2026.12.19 20:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:17]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 62% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/adb2866a06b5fa8909e0b1e6eb9738a7f1d8e058ca83e83dde445b8d3bebaf3e.png)
+[Contexto 2](../../assets/originals/07e16842862e559ab14e10af226284584d385f392bbe06650334a140ea8dd5b0.png)
+[Contexto 3](../../assets/originals/e0b07631b04711919abc4da58022fde05d90906eeb70909f4354e01d79a86d23.png)
+[Contexto 4](../../assets/originals/c60678d1850ccb19eb1b3dbfa01aebaec293260ebbb598d35d4acd87ad31982d.png)
+[Contexto 5](../../assets/originals/e05496cbf5274a91c4d044998a86b68c5fdf378284665ccd72a611dc18a7ae7c.png)
+[Contexto 6](../../assets/originals/e867c42ca4ebc3a47fd808f84f285ed802851eaf89139a8f9eaabe33fe69cf0c.png)
+[Contexto 7](../../assets/originals/5cd2cc53a629b6c225161d25712cabb381dc1629bca44f83f154fdbb2d2f1e86.png)
+[Contexto 8](../../assets/originals/bb41dfcc0a80f96f30068fa5d310d68642aaa68014c597b79174d049810cc459.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/a24ef89be579625309bba22a57d18fc262d8b2b4a3880091a65111585a42cdd5.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.19 20:11]
+Atenção, todos: se nunca compraram o pacote de boas-vindas para novos membros de 100 USDT, mas já compraram outros produtos, podem agora contactar o vosso gestor; ele ajudar-vos-á a comprar o pacote de boas-vindas. Só precisam de ter 100 USDT preparados.
+
+TIMI Mall — Administrador, [2026.12.19 20:11]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Psilva, [2026.12.19 20:12]
+obrigado.
+
+Salvador, [2026.12.19 20:12]
+[ Foto ]
+
+Salvador, [2026.12.19 20:13]
+[ Foto ]
+
+Odália, [2026.12.19 20:13]
+Olá
+
+mimi, [2026.12.19 20:13]
+[ Foto ]
+
+Emília, [2026.12.19 20:13]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.19 20:13]
+não estou conseguindo comprar o colete reflexivo
+
+Yuli, [2026.12.19 20:14]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.19 20:14]
+alguém sabe por que não estou conseguindo comprar?
+
+Martim, [2026.12.19 20:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb41dfcc0a80f96f30068fa5d310d68642aaa68014c597b79174d049810cc459.png)
+[Contexto 2](../../assets/originals/b7c2117b5ffdfcd7ed7df36f0c8d7f74b44f019410a746177da295dfc15b279f.png)
+[Contexto 3](../../assets/originals/fb30c4b5964ef4fc937106ed7e5c7b7dba7250f0f92a1fccffd64411d1173646.png)
+[Contexto 4](../../assets/originals/d68ea6814fd82bda9c42eb3b10430e0ce258c336097ae81880a47a808966d278.png)
+[Contexto 5](../../assets/originals/cd7f121e4d074c089ccee63fad7af859f5df7e10cb74329ff9726d1510c650b1.png)
+[Contexto 6](../../assets/originals/cd770c1c1cff7b32b3de6f0fbb5108e83793522f390d1658ccca55b505faec0f.png)
+[Contexto 7](../../assets/originals/ad7c7d5a78ea49a152e9a06168f9b8c8597c98d16bba7d6eb17a966c35baf667.png)
+[Contexto 8](../../assets/originals/a24ef89be579625309bba22a57d18fc262d8b2b4a3880091a65111585a42cdd5.png)
+
