@@ -2742,3 +2742,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cc72af9a3bcfcb10482190ab03be2e7ed5c35d4e5724a260e63fb4ae227ab698.png)
 [Contexto 8](../../assets/originals/eaa278fa50ec41557c2af855f43a213dd28b960ce32acc7b7c73a1ea52b6e740.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/5d8de8eee8e9113ad80da87e9b68fb41cfa4d4a8dad028be4d1500110c4f6a28.png)
+
+```text
+MiGo, [2026.12.19 17:44]
+[ Foto ]
+
+Joaodelrei, [2026.12.19 17:45]
+boa noite
+
+MiGo, [2026.12.19 17:45]
+Olá a todos, sou o MiGo. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Lazara Duarte, [2026.12.19 17:48]
+[ Foto ]
+
+TIMI, [2026.12.19 17:54]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:54]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+Carla Sabroso, [2026.12.19 17:56]
+boa tarde
+
+PADRINHO, [2026.12.19 17:56]
+É verdade 847 brutos tirando 25%  sao prai 625 limpos
+
+pnoqq, [2026.12.19 18:01]
+[ Foto ]
+
+Valentyn, [2026.12.19 18:03]
+[ Foto ]
+
+Conceição, [2026.12.19 18:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eaa278fa50ec41557c2af855f43a213dd28b960ce32acc7b7c73a1ea52b6e740.png)
+[Contexto 2](../../assets/originals/41fe3e6df7ff5434459d4508f1967ce58393df424dd7c46b4d102c8e494d5b76.png)
+[Contexto 3](../../assets/originals/3bc845a43d45a675c1aefa8b5f662e71815c9ab0fe3452f94dbb3ae58cea2b6f.png)
+[Contexto 4](../../assets/originals/d472a92e2be381dbbf76d1718be5372fa29f37c659f328a124f0d8e56be866d6.png)
+[Contexto 5](../../assets/originals/a8e445deee2e50c3a38343dd7bbffb680062101316d210a2544c3e6e22ba5eb4.png)
+[Contexto 6](../../assets/originals/d6c938f74b1d2b019df9aea281217d036e1a057266b86f13aef8f30b24017798.png)
+[Contexto 7](../../assets/originals/18af36079efaf916e79c12c820986a195252a648279e27465a3c477acbb46ac6.png)
+[Contexto 8](../../assets/originals/5d8de8eee8e9113ad80da87e9b68fb41cfa4d4a8dad028be4d1500110c4f6a28.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/de0cc691e98ad51cd8a76351cabd8ba3b34a38f5fbd2b63c7529de5b81c743fa.png)
+
+```text
+Sonia, [2026.12.19 17:25]
+[ Foto ]
+
+TIMI, [2026.12.19 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:27]
+Quando leva 3 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 50 USDT.
+Quando leva 5 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 100 USDT.
+
+Edilson, [2026.12.19 17:29]
+Olá a todos! Sou a Edilson.
+
+Hoje, consegui ajudar o meu colega de equipa Suzimary a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+MiGo, [2026.12.19 17:40]
+[ Foto ]
+
+MiGo, [2026.12.19 17:42]
+O meu amigo juntou-se ao TIMI sem problemas e também comprou o dispositivo T5, tornando-se parceiro TIMI. Ele está ainda mais entusiasmado do que eu, porque também recebeu 7 dias de rendimentos do dispositivo T6.
+
+MiGo, [2026.12.19 17:43]
+[ Foto ]
+
+MiGo, [2026.12.19 17:44]
+[ Foto ]
+
+Joaodelrei, [2026.12.19 17:45]
+boa noite
+
+MiGo, [2026.12.19 17:45]
+Olá a todos, sou o MiGo. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Lazara Duarte, [2026.12.19 17:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d8de8eee8e9113ad80da87e9b68fb41cfa4d4a8dad028be4d1500110c4f6a28.png)
+[Contexto 2](../../assets/originals/3b629d7754bfc7f5c72542877bfe18546cc9e6db82bbc9bc946d4f3defd9d049.png)
+[Contexto 3](../../assets/originals/5aeec1abd5acc45b526221bbabab42bb4a98a33cf87ab858481b86b19a644833.png)
+[Contexto 4](../../assets/originals/bb17390659348bedb4d0b8b38e11e68888fd2117ac179219dd7f57f8fd398319.png)
+[Contexto 5](../../assets/originals/744be8fb7902970ead502e7b260c549c91766d3fa369b8e352fdbac2f8f90c61.png)
+[Contexto 6](../../assets/originals/2154ba5671bd89adf09add34ab378d157c7782b85f4c90e2addd3e9a3048f49d.png)
+[Contexto 7](../../assets/originals/473e37ecfccc952e78dbefe1c060ce05fa33f74204d6ea1065521ba36f7cd66d.png)
+[Contexto 8](../../assets/originals/de0cc691e98ad51cd8a76351cabd8ba3b34a38f5fbd2b63c7529de5b81c743fa.png)
+
