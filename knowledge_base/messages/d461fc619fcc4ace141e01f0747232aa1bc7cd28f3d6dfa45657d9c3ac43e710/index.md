@@ -2246,3 +2246,206 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1bc29f906585c265e7ff0bab3c06d897972f14f4a5074c2d4ac5ca84e30dc108.png)
 [Contexto 8](../../assets/originals/8f17c3f87c9cb4620f696d1a724676fc280941fe207e742aa8e97571a53cdaa8.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/7774ec982237e4d7afa16dd40ddff67efbccf438d3589bb90d6f2cb4dd319daa.png)
+
+```text
+Anya, [2026.12.19 21:29]
+[ Foto ]
+
+Juvenil, [2026.12.19 21:29]
+mistura de pitaia com pêssego kkkkk
+
+Laura, [2026.12.19 21:29]
+lágrimas
+
+Gustavo Gomes, [2026.12.19 21:29]
+lagrimas
+
+Theodore, [2026.12.19 21:29]
+Que coisa pode fazer duas pessoas suarem ao mesmo tempo e também deixá-las a arfar?
+
+Andrea Bispo, [2026.12.19 21:29]
+TIMI
+
+Miguel Libanio, [2026.12.19 21:29]
+Para passar pró outro lado
+
+Sílvia Diogo, [2026.12.19 21:29]
+para chegar ao outro lado
+
+Leandro, [2026.12.19 21:29]
+pra passar do outro lado
+
+seven, [2026.12.19 21:29]
+ninguém sabe quando 1+1 é 3 ?
+
+maria quintinhas, [2026.12.19 21:29]
+a fruta que eu pus e duas frutas numa so
+
+Salomé, [2026.12.19 21:29]
+correr?
+
+Martins, [2026.12.19 21:29]
+andar de bike da timi
+
+thiagopetrucci, [2026.12.19 21:29]
+👀
+
+Theodore, [2026.12.19 21:29]
+Dançar.
+
+Alberto, [2026.12.19 21:30]
+Andar de bicicleta Timi
+
+Mily, [2026.12.19 21:30]
+Correr
+
+Gustavo Gomes, [2026.12.19 21:30]
+sexo
+
+carolina, [2026.12.19 21:30]
+Dança
+
+Salomé, [2026.12.19 21:30]
+boa Silvia. Theodore, dá 190 USDT à Sílvia
+
+Vanessa Cardoso, [2026.12.19 21:30]
+Tem dentes, mas não morde.
+Tem costas, mas não tem barriga.
+Passa o dia a arrumar a cabeça dos outros,
+mas nunca pensa em nada
+
+Theodore, [2026.12.19 21:30]
+[ Foto ]
+
+Omar, [2026.12.19 21:30]
+Correr
+
+Sara, [2026.12.19 21:30]
+dançar
+
+Leandro, [2026.12.19 21:30]
+quando a conta tá errada
+
+Francisca Neto, [2026.12.19 21:30]
+cebola
+
+Andrea Bispo, [2026.12.19 21:30]
+Sauna.
+
+Guilherme silva, [2026.12.19 21:30]
+correŕ
+
+Joana, [2026.12.19 21:30]
+😂😂😂🪩🪩🪩
+
+Sara, [2026.12.19 21:30]
+dançar 🪩
+
+monteiro dos reis, [2026.12.19 21:30]
+sexo
+
+Mily, [2026.12.19 21:30]
+Andar en bicicleta
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f17c3f87c9cb4620f696d1a724676fc280941fe207e742aa8e97571a53cdaa8.png)
+[Contexto 2](../../assets/originals/ac36eb2484a85227a2f7738ba889d431df4de6c68692108972545b5bf6522852.png)
+[Contexto 3](../../assets/originals/266e55de195e53a5bffb158a1df7be38fc624698b03be34c2018db4646e79e8c.png)
+[Contexto 4](../../assets/originals/830036c5a1c97a372bb6b602b2cfff9d49948dbf24c13ba6ded251cdd7c8d05b.png)
+[Contexto 5](../../assets/originals/b657a4f63ddccaaef2c2b4265b2124de244d2abdf227255b4ac28ae214fee722.png)
+[Contexto 6](../../assets/originals/a33e29fee8682f13895e0f150f18fa2f579aadbe7b9fe55fd691f92fa3a3f985.png)
+[Contexto 7](../../assets/originals/490c37d4f0cbc81ebaad155718e1a574d3dc81e1974a25e91ebc40091056bc8d.png)
+[Contexto 8](../../assets/originals/7774ec982237e4d7afa16dd40ddff67efbccf438d3589bb90d6f2cb4dd319daa.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/8ecef0e085346f176133da4001ec73514cfbb08982451d09c077623a37c77694.png)
+
+```text
+cabeça, [2026.12.19 21:28]
+[ Foto ]
+
+Fabiana, [2026.12.19 21:28]
+tamarino
+
+Suely Domingues, [2026.12.19 21:28]
+Alcachofra
+
+Jacyra Sebastião, [2026.12.19 21:28]
+Batota 🤣🤣
+
+Sónia, [2026.12.19 21:28]
+lágrima
+
+Vanessa Cardoso, [2026.12.19 21:28]
+lágrima
+
+Rhayssa, [2026.12.19 21:28]
+Lágrima
+
+Sílvia Diogo, [2026.12.19 21:28]
+ananás
+
+Marco, [2026.12.19 21:28]
+👏👏👏👏
+
+matos, [2026.12.19 21:28]
+lágrima
+
+Gilberto, [2026.12.19 21:28]
+👏👏👏👏
+
+barata, [2026.12.19 21:29]
+Jerimun
+
+Preciosa Correia, [2026.12.19 21:29]
+lágrimas
+
+Denis Cabral, [2026.12.19 21:29]
+pé de TIMI‼️😝🤑
+
+Sílvia Diogo, [2026.12.19 21:29]
+lágrimas
+
+matos, [2026.12.19 21:29]
+@Theodore
+
+Salomé, [2026.12.19 21:29]
+porque razão uma galinha atravessa a estrada?
+
+Anya, [2026.12.19 21:29]
+[ Foto ]
+
+Juvenil, [2026.12.19 21:29]
+mistura de pitaia com pêssego kkkkk
+
+Laura, [2026.12.19 21:29]
+lágrimas
+
+Gustavo Gomes, [2026.12.19 21:29]
+lagrimas
+
+Theodore, [2026.12.19 21:29]
+Que coisa pode fazer duas pessoas suarem ao mesmo tempo e também deixá-las a arfar?
+
+Andrea Bispo, [2026.12.19 21:29]
+TIMI
+
+Miguel Libanio, [2026.12.19 21:29]
+Para passar pró outro lado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7774ec982237e4d7afa16dd40ddff67efbccf438d3589bb90d6f2cb4dd319daa.png)
+[Contexto 2](../../assets/originals/ded1319c3062af1b0be748d4141bc7f858e5d90928e18b77fcc82fad7e1e6b93.png)
+[Contexto 3](../../assets/originals/0a53231073879871980837e6a31163183fb8805e36c9eb87af3d28784c2839c9.png)
+[Contexto 4](../../assets/originals/1c94e61d1588628e5ade106fb04f35cdc30128cb257be5662552ac5d6a698e7a.png)
+[Contexto 5](../../assets/originals/5c0930265dc12f607405a2100f04cdd9095959882422bc035c94107c6e7b67c4.png)
+[Contexto 6](../../assets/originals/94ac9103557a47849f1d7e7030400ad021a70cf71edf00289b3d81e439e88f67.png)
+[Contexto 7](../../assets/originals/2fce322bce6a80364bdce6dbcbc461b224a896e371c75b2e7662b1fcf512f61e.png)
+[Contexto 8](../../assets/originals/8ecef0e085346f176133da4001ec73514cfbb08982451d09c077623a37c77694.png)
+
