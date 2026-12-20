@@ -8292,3 +8292,142 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d312da4556cb95b3a7f0663392c4c61f9396b7dd4d4e9742e01dac14cd471f1a.png)
 [Contexto 8](../../assets/originals/7abf19826696f42bbe1b23eda30f35e2d288a5cef7c3815a09d2693da42ae399.png)
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/5d503dde1ca6a8d524e0b1a248b632fe9cf47569ac580cd95a3c0fd01998ed6f.png)
+
+```text
+Filipe, [2026.12.19 11:26]
+[ Foto ]
+
+Filipe, [2026.12.19 11:27]
+recompensa de 250 usdt.
+obrigado James Vick 🙏
+
+Max, [2026.12.19 11:27]
+[ Foto ]
+
+Max, [2026.12.19 11:27]
+saque recebido
+
+Paulinho Couto, [2026.12.19 11:28]
+@Max Parabéns por teres recebido um bom levantamento 👏🏻👏🏻
+
+Max, [2026.12.19 11:28]
+obrigado
+
+Wilson, [2026.12.19 11:29]
+Parabéns
+
+Jorginho, [2026.12.19 11:29]
+Obrigado James pelas recompensas 🙏🏽
+
+Max, [2026.12.19 11:29]
+um mês de ordenado😂😂😂
+
+Jorginho, [2026.12.19 11:29]
+[ Foto ]
+
+Célia, [2026.12.19 11:31]
+Porque é que recebeste uma recompensa de convite de 100 USDT
+
+Jhonatan, [2026.12.19 11:31]
+[ Foto ]
+
+Jhonatan, [2026.12.19 11:31]
+levantamento super concluído , obrigado Timi
+
+Célia, [2026.12.19 11:32]
+Meu Deus levantaste 2396 USDT de uma só vez
+
+Bacari, [2026.12.19 11:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e69fd2e3968e0c4dbc1065d40680c237b071e96b380727d98bc42de1f05bd033.png)
+[Contexto 2](../../assets/originals/96162f48d1c8c8ea8ce83be24b65b992e4e7720689df6c2708d956b36524c936.png)
+[Contexto 3](../../assets/originals/a8122589cbd68473e9b8528c761d1bad52b2faeeae3564b78ee50788b13904f3.png)
+[Contexto 4](../../assets/originals/914e90286a5f14cdf31004931e1e0a994859f0a31cd31ebe6d51b8238db75a3e.png)
+[Contexto 5](../../assets/originals/8135f3de9cff3176e41ba53ada7cd3c566f816d1b621b477a59a86700a593d12.png)
+[Contexto 6](../../assets/originals/064562a79d8b9e328482ebab010227f59539a1bfcb5e44ea9a17020c354b203b.png)
+[Contexto 7](../../assets/originals/df41d905a76a09219afcdee71414b7bc3c750e829401840e88c5227c7a5f46ff.png)
+[Contexto 8](../../assets/originals/5d503dde1ca6a8d524e0b1a248b632fe9cf47569ac580cd95a3c0fd01998ed6f.png)
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/7961e1809e03918ca702b13cbecb3c2cd2c7ae7fcdabef0156d6207e6baec7f6.png)
+
+```text
+António Gomes, [2026.12.19 11:09]
+[ Foto ]
+
+Wilson, [2026.12.19 11:10]
+Ok
+
+Túlio Vaz, [2026.12.19 11:12]
+Isto é apenas no grupo TIMI Mall não inclui todos os grupos
+
+Lucy MArie, [2026.12.19 11:14]
+[ Vídeo ]
+
+Lucy MArie, [2026.12.19 11:14]
+O evento termina daqui a dois dias os colegas que ainda não participaram devem apressarse
+
+edmar, [2026.12.19 11:16]
+ja recrutei 1parceiro estou recrutando outro .Com ajuda do meu lider Marquinho
+
+Miguel Santos, [2026.12.19 11:17]
+Excelente desejo-te sucesso 👏🏻👏🏻
+
+edmar, [2026.12.19 11:17]
+OBRIGADO!
+
+TIMI--NO.08, [2026.12.19 11:17]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 11:17]
+🎉🎉🎉A parceira Mónica, da região de Tomar, organizou uma sessão de formação presencial para a equipa, com mais de 25 participantes!
+
+A formação presencial não só ajuda os parceiros a compreender mais claramente o conteúdo e o modo de funcionamento do projeto, como esperamos também que mais parceiros organizem ativamente atividades semelhantes. 👏💪
+
+António Gomes, [2026.12.19 11:21]
+[ Foto ]
+
+António Gomes, [2026.12.19 11:24]
+Recompensa de 100 USDT de suporte elite! ❤️
+Obrigado TIMI, obrigado James Vick! 👏🏼
+
+Filipe, [2026.12.19 11:26]
+[ Foto ]
+
+Filipe, [2026.12.19 11:27]
+recompensa de 250 usdt.
+obrigado James Vick 🙏
+
+Max, [2026.12.19 11:27]
+[ Foto ]
+
+Max, [2026.12.19 11:27]
+saque recebido
+
+Paulinho Couto, [2026.12.19 11:28]
+@Max Parabéns por teres recebido um bom levantamento 👏🏻👏🏻
+
+Max, [2026.12.19 11:28]
+obrigado
+
+Wilson, [2026.12.19 11:29]
+Parabéns
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d595cc803e73d0da20b7cf8949d90faf10983166e054b3bba702d3c16844a3a.png)
+[Contexto 2](../../assets/originals/eee3f62ab49b5cc6b3ca219a5e1f08dfbdcf2e3a586cdc2bc2ccc00c54762226.png)
+[Contexto 3](../../assets/originals/510940f3675cb5ac56c6033abb8737eda6320405e4c0e45d99f6c95a12f97260.png)
+[Contexto 4](../../assets/originals/ae993e98d62a3caebb2f9ef5b47be70c8a10f8e3018a04e859d8c16ea5d04c7e.png)
+[Contexto 5](../../assets/originals/5f5589098cf7d48a5663c397ece55b82872eb1110a1128b125d666e993ba12c1.png)
+[Contexto 6](../../assets/originals/40725e751e6644dc4acd19515d8ae7ec1351ab6902bbe9ce38cabc4106ebae58.png)
+[Contexto 7](../../assets/originals/770572f1bac4818d250805073cce976c499121666c60b5ee0d1b7534a67d0760.png)
+[Contexto 8](../../assets/originals/7961e1809e03918ca702b13cbecb3c2cd2c7ae7fcdabef0156d6207e6baec7f6.png)
+
