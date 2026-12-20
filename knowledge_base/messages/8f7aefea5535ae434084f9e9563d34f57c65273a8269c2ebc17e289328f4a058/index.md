@@ -8431,3 +8431,171 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/770572f1bac4818d250805073cce976c499121666c60b5ee0d1b7534a67d0760.png)
 [Contexto 8](../../assets/originals/7961e1809e03918ca702b13cbecb3c2cd2c7ae7fcdabef0156d6207e6baec7f6.png)
 
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/23bb31b80380c5c4b5c38fbbd3feba171e0faf04fce53d2809969d2689d249ab.png)
+
+```text
+Miguel Santos, [2026.12.19 11:09]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+Wilson, [2026.12.19 11:09]
+Bom dia
+
+António Gomes, [2026.12.19 11:09]
+[ Foto ]
+
+António Gomes, [2026.12.19 11:09]
+[ Foto ]
+
+Wilson, [2026.12.19 11:10]
+Ok
+
+Túlio Vaz, [2026.12.19 11:12]
+Isto é apenas no grupo TIMI Mall não inclui todos os grupos
+
+Lucy MArie, [2026.12.19 11:14]
+[ Vídeo ]
+
+Lucy MArie, [2026.12.19 11:14]
+O evento termina daqui a dois dias os colegas que ainda não participaram devem apressarse
+
+edmar, [2026.12.19 11:16]
+ja recrutei 1parceiro estou recrutando outro .Com ajuda do meu lider Marquinho
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6e94d7c6ab3f5bdab339ba6eec5adefb82feebb97d3d17b851a76ba99a1c15e7.png)
+[Contexto 2](../../assets/originals/ccd2f973f3a0cce541bfe24aa62b45ac4208131afd8496e84d0a7f24bee1e32f.png)
+[Contexto 3](../../assets/originals/c542b90123efe6332cf0dc4aa228c790c767643de20ee17975782a8965b0e9b1.png)
+[Contexto 4](../../assets/originals/9558418796500e1a95ffb9b44e291328ec7f9d557826f7a645dc943965379e6f.png)
+[Contexto 5](../../assets/originals/abc77802d88f0b5375ff4d532bf0c02da6e37ede28d1da8adad42bff2f0ee862.png)
+[Contexto 6](../../assets/originals/1ea1676842765fda81b83941002e133ab6d52d4b27be264996ca25c320a80a2b.png)
+[Contexto 7](../../assets/originals/0b844ed0cbe6cbf71eabcf999aeed0bb04b40eaedc6fb8ec948330dfbd9517e9.png)
+[Contexto 8](../../assets/originals/23bb31b80380c5c4b5c38fbbd3feba171e0faf04fce53d2809969d2689d249ab.png)
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/b0c18e4aed3a8f2963859f68ecac7096621b5e69e5149ab888743efe09e7191d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.19 11:08]
+🚀🚀🚀 Atenção, parceiros: faltam 50 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Miguel Santos, [2026.12.19 11:09]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+Wilson, [2026.12.19 11:09]
+Bom dia
+
+António Gomes, [2026.12.19 11:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/efe0d3de77bccec3fc5e1d4ada077f10b621daab137114a0632d9ea8b968c444.png)
+[Contexto 2](../../assets/originals/d4f8bcdce38169fd99cb2b7ce1d0f0c39d9e88f9e6dba5582931b228a2dfdad8.png)
+[Contexto 3](../../assets/originals/0f4297c0517b27dd297470d8c3a3125518a7683d15d39837e17327cdf90cd642.png)
+[Contexto 4](../../assets/originals/a9b2d53ea0ae86c418a6f3bd6f1f713ba018fa97283c426b8fbc2c6d6755eadb.png)
+[Contexto 5](../../assets/originals/f6ba6ca4b352dc96f74ec94715b2b5d5522e08cd9cf630bfcb43a83e7a74db7a.png)
+[Contexto 6](../../assets/originals/760eceab4836c45a49d5bab6fd549fc610995d6d4445a2edb3ef49d8ec80aefb.png)
+[Contexto 7](../../assets/originals/470fb1e72bc371b0d38cd8b72584137ac422bca9b5744d2785f09d684e00d5b1.png)
+[Contexto 8](../../assets/originals/b0c18e4aed3a8f2963859f68ecac7096621b5e69e5149ab888743efe09e7191d.png)
+
