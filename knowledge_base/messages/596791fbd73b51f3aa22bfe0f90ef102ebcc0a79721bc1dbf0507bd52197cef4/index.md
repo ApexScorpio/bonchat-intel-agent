@@ -5669,3 +5669,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/271b2e60312acf96a02b94f62b0378966d3f8480b09cd8e84937e5f7fc81e0ef.png)
 [Contexto 8](../../assets/originals/c07020941ee1a595d6c6c72cc4f863dbd12552b03c69ff980085879b0a7ebd55.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/33db1d2d99809e60d8e8d7573358cbcf1217eb7d33feb06df358f49d4e7f2e96.png)
+
+```text
+Brys177, [2026.12.19 13:23]
+Boa tarde
+
+Juliana Fernandes, [2026.12.19 13:23]
+Meus sentimentos a família e amigos. Força .
+
+Dafne Dantas, [2026.12.19 13:24]
+[ Foto ]
+
+Adriano, [2026.12.19 13:24]
+Meus sentimentos a família
+
+Marcio, [2026.12.19 13:24]
+recrutei meu primeiro parceiro para o T3 e recebi 50 USDTs como recompensa. obrigado James!!
+
+Miguel Santos, [2026.12.19 13:24]
+Os meus sentimentos
+
+Alexandra Salvador, [2026.12.19 13:25]
+os meus sentimentos
+
+Lucy MArie, [2026.12.19 13:26]
+[ Foto ]
+
+Lucy MArie, [2026.12.19 13:26]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Iolanda V., [2026.12.19 13:26]
+os meus sentidos pêsames para toda a família
+
+Rozelia, [2026.12.19 13:27]
+[ Foto ]
+
+Alex Novais, [2026.12.19 13:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c07020941ee1a595d6c6c72cc4f863dbd12552b03c69ff980085879b0a7ebd55.png)
+[Contexto 2](../../assets/originals/579793ad80416ddcfd8c7226664d6e0915f3fd7977f10ffb8b986ccf71500e7e.png)
+[Contexto 3](../../assets/originals/ecfd93c539799a43701802034cf9488063b397d41268afab57374a319a7bae6a.png)
+[Contexto 4](../../assets/originals/f9bd074e54dc631df6502f7f8479e93c296c3d00f4744bae1712cc8176c3ce9a.png)
+[Contexto 5](../../assets/originals/4d2c191f3c14ce18c33f3bb1c7db5785260cf9059baaa4f19427c4a47f9977ff.png)
+[Contexto 6](../../assets/originals/c3bc8e21e96534b675eb3ef9549e9ac2237a5922151621a222c17b0a1836ab3d.png)
+[Contexto 7](../../assets/originals/acc4209d946ffbeecb516c3350eeea2425a77d4868d50e12bb9cf9cb0805e924.png)
+[Contexto 8](../../assets/originals/d38894f319af804be8f593ef99d2f96813904a55e3caffb029e373f8ce449a45.png)
+[Contexto 9](../../assets/originals/33db1d2d99809e60d8e8d7573358cbcf1217eb7d33feb06df358f49d4e7f2e96.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/0be50a4305c841bee624c675b9b337d6beefcc3f0c1c62f8d5d099628ae0a127.png)
+
+```text
+priscila, [2026.12.19 13:19]
+[ Foto ]
+
+priscila, [2026.12.19 13:19]
+Obrigada
+
+Telma, [2026.12.19 13:19]
+tem que ter 19 nos dígitos final
+
+costa, [2026.12.19 13:19]
+🤝
+
+nunes, [2026.12.19 13:19]
+Gostei temos que aprender
+
+Azorianguy, [2026.12.19 13:19]
+o.23
+
+Azorianguy, [2026.12.19 13:20]
+💯
+
+Adolfo, [2026.12.19 13:20]
+obrigado,Telma
+
+joao Dakosta, [2026.12.19 13:20]
+A nossa equipa está de luto. Faleceu a nossa parceira Paula. Parceira TIMI24. Obrigado por todos os bons momentos que passamos juntos e que proporcionaste com tantas noites de diversão. Não é um adeus mas sim um até breve. 🙏🙏🙏
+
+joao Dakosta, [2026.12.19 13:20]
+[ Foto ]
+
+Juliana Fernandes, [2026.12.19 13:21]
+Boa tarde
+
+Vera, [2026.12.19 13:21]
+Os meus sentimentos para toda a família e amigos da mesma. Muita força nesta hora difícil.
+
+Elisa, [2026.12.19 13:22]
+Apoio meu gestor Alexey
+
+joao Dakosta, [2026.12.19 13:22]
+🙏🙏🙏
+
+Brys177, [2026.12.19 13:23]
+Boa tarde
+
+Juliana Fernandes, [2026.12.19 13:23]
+Meus sentimentos a família e amigos. Força .
+
+Dafne Dantas, [2026.12.19 13:24]
+[ Foto ]
+
+Adriano, [2026.12.19 13:24]
+Meus sentimentos a família
+
+Marcio, [2026.12.19 13:24]
+recrutei meu primeiro parceiro para o T3 e recebi 50 USDTs como recompensa. obrigado James!!
+
+Miguel Santos, [2026.12.19 13:24]
+Os meus sentimentos
+
+Alexandra Salvador, [2026.12.19 13:25]
+os meus sentimentos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/33db1d2d99809e60d8e8d7573358cbcf1217eb7d33feb06df358f49d4e7f2e96.png)
+[Contexto 2](../../assets/originals/0ec6c4341f483862405cb13ff27e7913b9f93a4fb0a5cad4daa1868c17df6bfd.png)
+[Contexto 3](../../assets/originals/16769b522b46e79afe3e101343024a37eae949a0646af6a0bc14160150f58586.png)
+[Contexto 4](../../assets/originals/fae977405b56a70d289da1298895f417078dc93910979c012b8edf84ea1db0d3.png)
+[Contexto 5](../../assets/originals/fe4b40e436babb8cf90eefeea505bf134c9be6494f80fe78d6e5567267f51733.png)
+[Contexto 6](../../assets/originals/a66f5bade4772bbd2b83b0739ed106ba8e89cd0db6ec96933cbd253636bee2a9.png)
+[Contexto 7](../../assets/originals/983f40541f8f5fa601cda0c604b9f8e810e12c1ef69ff83f22f0e370866bbc13.png)
+[Contexto 8](../../assets/originals/0be50a4305c841bee624c675b9b337d6beefcc3f0c1c62f8d5d099628ae0a127.png)
+
