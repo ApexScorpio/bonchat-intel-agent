@@ -800,3 +800,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/65418f1235377a1448a8ef3ca511966d415a9b975918d46bc5422b3263d3c200.png)
 [Contexto 8](../../assets/originals/ffb3cdc7119338626c03f97d293fdf7120c27e5b0f00680039c023f18ce66a17.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/abad7026c96c451388a430e761cf8659bbad536fea36377cd233ffa03b8f7615.png)
+
+```text
+TIMI, [2026.12.19 15:11]
+[ Foto ]
+
+TIMI, [2026.12.19 15:11]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Santiago, [2026.12.19 15:41]
+[ Foto ]
+
+Santiago, [2026.12.19 15:41]
+[ Foto ]
+
+Santiago, [2026.12.19 15:41]
+Mais um levantamento com sucesso
+
+Julio, [2026.12.19 15:47]
+[ Vídeo ]
+
+jeff, [2026.12.19 16:00]
+[ Foto ]
+
+jeff, [2026.12.19 16:00]
+Obrigado James
+
+Lanoria, [2026.12.19 16:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ffb3cdc7119338626c03f97d293fdf7120c27e5b0f00680039c023f18ce66a17.png)
+[Contexto 2](../../assets/originals/482903de30aae50fa9b7b4957201a0933b0ada2e1bba88a2c2eea05e88fe5b45.png)
+[Contexto 3](../../assets/originals/8fc631063d979469028a187f013a7acac5a085fef48038842e7ae20390dce171.png)
+[Contexto 4](../../assets/originals/1554df309d27800e26db9b60d3812d6e7146c25c274f153bdc4bac420799bd37.png)
+[Contexto 5](../../assets/originals/5bde81476211c3abbc698a15f9c919a7a5f8d3a974ba9431f6f56c340205179b.png)
+[Contexto 6](../../assets/originals/a333da9979842e076aa83d8a5bc145da7104f09e3fa68bb3bd742a7260930bd8.png)
+[Contexto 7](../../assets/originals/9c90b71ef6c5a25f1d8d4489e7b7ba5f0237026c6f47bd80cf212e1dc343e0f0.png)
+[Contexto 8](../../assets/originals/abad7026c96c451388a430e761cf8659bbad536fea36377cd233ffa03b8f7615.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/b1d6fb7620d7042216fc84f54fa022d989c0474c4cc954ccaaea3459501b8fca.png)
+
+```text
+Ferr.:, [2026.12.19 12:59]
+[ Foto ]
+
+Branca Correia, [2026.12.19 13:01]
+Olá a todos, sou a Branca.
+
+Hoje ajudei com sucesso o membro da minha equipa, a Dan, a subir a S Elite!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de elite! 💰
+
+Alex Novais, [2026.12.19 13:29]
+[ Foto ]
+
+keliane, [2026.12.19 13:46]
+Gostei
+
+Elaine, [2026.12.19 15:03]
+Estou a prestigiar o evento da parceira Raquel Raimundo!
+
+Elaine, [2026.12.19 15:03]
+[ Vídeo ]
+
+TIMI, [2026.12.19 15:09]
+[ Vídeo ]
+
+TIMI, [2026.12.19 15:09]
+📌📌📌Depois de te juntares à TIMI, ser promovido a agente traz-te direitos de agente e também permite melhorar a gestão de equipa, a comunicação e a coordenação e a capacidade de organização, acumulando mais experiência para o teu crescimento pessoal. Mais importante ainda, o nosso rendimento aumenta significativamente.
+
+TIMI, [2026.12.19 15:11]
+[ Foto ]
+
+TIMI, [2026.12.19 15:11]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 3 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 72 prémios de sorte!
+
+📅 Duração da atividade: de 11 de dezembro até às 23h59 do dia 20 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Santiago, [2026.12.19 15:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abad7026c96c451388a430e761cf8659bbad536fea36377cd233ffa03b8f7615.png)
+[Contexto 2](../../assets/originals/28406d9572d5dfa5d51ebd4732fdb8d18f1c3e32a83437056ecefb55f15025b4.png)
+[Contexto 3](../../assets/originals/78e7c85b2d500b4a38a147566caaa103ca4aeb537e8a7e8cbf6b0e0a40933ce6.png)
+[Contexto 4](../../assets/originals/fc9edbee2d71ebab15c71438f314dee8393663fb52f1655572e768f4d7c7abc3.png)
+[Contexto 5](../../assets/originals/be2bd57a5647beea68cb2c31d7a3261df62147734d8212268a592892da559dbc.png)
+[Contexto 6](../../assets/originals/5f5aa9e9c7fa021a9111e236db01204f273651255048c667729a25b7b397afbe.png)
+[Contexto 7](../../assets/originals/75e88820961c73d409606282ed85111893744a95305046a2c049b70dc648d8bc.png)
+[Contexto 8](../../assets/originals/b1d6fb7620d7042216fc84f54fa022d989c0474c4cc954ccaaea3459501b8fca.png)
+
