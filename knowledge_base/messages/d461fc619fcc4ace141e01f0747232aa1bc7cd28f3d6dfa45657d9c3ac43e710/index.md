@@ -689,3 +689,273 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fccbbc4e674e97bf6f57b9558d1d9dc948202225b0c6ea55eec68da71cb7222a.png)
 [Contexto 8](../../assets/originals/16f7f64e38e67a77cc85c81ef1cc3ec6317898f7239bff01b75a10e00357be9f.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/23593e3bb6b552f2e491df0b47476b93e91ac25e50dcdccd19fe27f14221917b.png)
+
+```text
+Nuno Soares, [2026.12.19 21:43]
+sim
+
+Martins, [2026.12.19 21:43]
+sim
+
+Williams, [2026.12.19 21:43]
+sim
+
+Sílvia Diogo, [2026.12.19 21:43]
+simmmm
+
+seven, [2026.12.19 21:43]
+é pitaya
+
+Juvenil, [2026.12.19 21:43]
+sim
+
+thiagopetrucci, [2026.12.19 21:43]
+Sim
+
+Cido, [2026.12.19 21:43]
+simmm
+
+Joana, [2026.12.19 21:43]
+sim
+
+Agnalda, [2026.12.19 21:43]
+sim
+
+Miguel Libanio, [2026.12.19 21:43]
+Sim
+
+Samuel jr, [2026.12.19 21:43]
+ok
+
+Rick, [2026.12.19 21:43]
+siiim
+
+Lucas, [2026.12.19 21:43]
+sim
+
+Miguel, [2026.12.19 21:43]
+Sim
+
+Laura, [2026.12.19 21:43]
+sim
+
+Papi, [2026.12.19 21:43]
+sim
+
+Tania Martins, [2026.12.19 21:43]
+sim
+
+Alicia, [2026.12.19 21:43]
+Sim
+
+Lana, [2026.12.19 21:43]
+Sim
+
+Natércia, [2026.12.19 21:43]
+sim
+
+Tatss, [2026.12.19 21:43]
+Sim
+
+seven, [2026.12.19 21:43]
+sim.lembro
+
+Sara, [2026.12.19 21:43]
+sim
+
+Lopes, [2026.12.19 21:43]
+sim
+
+ANGELINA GOMEZ, [2026.12.19 21:43]
+Sim
+
+Patrício, [2026.12.19 21:43]
+I sim
+
+Denis Cabral, [2026.12.19 21:43]
+[ Foto ]
+
+João Olívio, [2026.12.19 21:43]
+sim
+
+Nuno Alexandre, [2026.12.19 21:43]
+sim
+
+simone, [2026.12.19 21:43]
+sim
+
+Daisy, [2026.12.19 21:44]
+Sim, eu serei o primeiro lugar amanhã 🤭
+
+Sandra, [2026.12.19 21:44]
+pitaia e pêssego
+
+Sara, [2026.12.19 21:44]
+👍🏻👍🏻👍🏻
+
+fernanda, [2026.12.19 21:44]
+sim
+
+Lorenzo, [2026.12.19 21:44]
+simmm
+
+Denis Cabral, [2026.12.19 21:44]
+siiiim!
+
+Mari, [2026.12.19 21:44]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/486d551ae986ec20d7f3a660294b454d275d0c3d76281b9e216de34dbb46e195.png)
+[Contexto 2](../../assets/originals/bf62e2f9e08e483c0f96e885f9a19f15d0541de4a07cc6c4651f1a94924e14e4.png)
+[Contexto 3](../../assets/originals/187ccd3182056d25e78bb897cb03a0ba287b4573db08649bc403a0fd0e529f25.png)
+[Contexto 4](../../assets/originals/64a6a9777ad4fda8f12c744a8272c71b6c48f2713946851651570c10a0a116d5.png)
+[Contexto 5](../../assets/originals/5fdf8a02fe6aad9b88c7bd8bf946641ee8176e1a37a7e36becc02a4508f4d448.png)
+[Contexto 6](../../assets/originals/860471b30c1dfc7f41da250a9f3701a3dd07e5a9069308708897256ae8a2bdc1.png)
+[Contexto 7](../../assets/originals/6557563ed11e2c70c81daffbd44a5695c40364e54deaf08028e3df9d36f1920c.png)
+[Contexto 8](../../assets/originals/23593e3bb6b552f2e491df0b47476b93e91ac25e50dcdccd19fe27f14221917b.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/1c80d7ccd90da08975cef4a35ec36d7eea391da08d1c597a0f5ed453c00eb913.png)
+
+```text
+YARA VARELA, [2026.12.19 21:42]
+pitaiz
+
+Andrea Bispo, [2026.12.19 21:42]
+??
+
+Marta Domingos, [2026.12.19 21:42]
+boa interação muito top
+
+carolina, [2026.12.19 21:42]
+Não
+
+YARA VARELA, [2026.12.19 21:42]
+pitaia
+
+Theodore, [2026.12.19 21:42]
+😄😄
+
+Eva Horta, [2026.12.19 21:42]
+o Theodore foi se vestir de pai Natal
+
+OC, [2026.12.19 21:42]
+😂
+
+Denis Cabral, [2026.12.19 21:42]
+Já estava com saudades dos pontos.
+À propósito, hoje comecei arquitetar meu resgate do nível 2 (120, Usdt) 🎉 🥳
+
+Leandro, [2026.12.19 21:42]
+pitaia
+
+Andrea Bispo, [2026.12.19 21:42]
+Não.
+
+Aliona, [2026.12.19 21:42]
+Ainda não
+
+Sílvia Diogo, [2026.12.19 21:42]
+é a tal história de em Portugal uma palavra ter significados diferentes 😅😅😅😂😂
+
+Sandra, [2026.12.19 21:43]
+então não a resposta
+
+Marta Domingos, [2026.12.19 21:43]
+essa fruta é uma delícia papaia amo
+
+Leandro, [2026.12.19 21:43]
+pêssego
+
+Theodore, [2026.12.19 21:43]
+Amanhã à noite é o sorteio. Todos se lembram?
+
+carolina, [2026.12.19 21:43]
+Sim
+
+Richar, [2026.12.19 21:43]
+sim
+
+Aliona, [2026.12.19 21:43]
+Sim
+
+Pedro Azevedo, [2026.12.19 21:43]
+sim
+
+Eva Horta, [2026.12.19 21:43]
+sim
+
+Carlos, [2026.12.19 21:43]
+sim
+
+Tiago, [2026.12.19 21:43]
+sim
+
+Angela Sousa, [2026.12.19 21:43]
+Simmm
+
+Sara, [2026.12.19 21:43]
+sim
+
+Fábio, [2026.12.19 21:43]
+sim
+
+costa, [2026.12.19 21:43]
+Ok
+
+maria quintinhas, [2026.12.19 21:43]
+sim
+
+Mily, [2026.12.19 21:43]
+Sim.
+
+Nuno Soares, [2026.12.19 21:43]
+sim
+
+Martins, [2026.12.19 21:43]
+sim
+
+Williams, [2026.12.19 21:43]
+sim
+
+Sílvia Diogo, [2026.12.19 21:43]
+simmmm
+
+seven, [2026.12.19 21:43]
+é pitaya
+
+Juvenil, [2026.12.19 21:43]
+sim
+
+thiagopetrucci, [2026.12.19 21:43]
+Sim
+
+Cido, [2026.12.19 21:43]
+simmm
+
+Joana, [2026.12.19 21:43]
+sim
+
+Agnalda, [2026.12.19 21:43]
+sim
+
+Miguel Libanio, [2026.12.19 21:43]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/23593e3bb6b552f2e491df0b47476b93e91ac25e50dcdccd19fe27f14221917b.png)
+[Contexto 2](../../assets/originals/0ec8c00fca61a5ad7b356a8a0512ad46b13523b8680adfa121757fb685267df4.png)
+[Contexto 3](../../assets/originals/7ba24c1620094770a2b789216fe75b39cd50f74b7d1ec9cec0bf247c0edf7c96.png)
+[Contexto 4](../../assets/originals/d53abbe2cb73b81c53465080563556ac0c988b73add2fdf61adc255a2f9de4ad.png)
+[Contexto 5](../../assets/originals/00d833abfa300615cc6b8a603d82bce68779a91f3ad26db554356e2258840e70.png)
+[Contexto 6](../../assets/originals/57a83f07c0f7a42df682033343c40230a29a1bcd6b720ffbae26875faa0768b0.png)
+[Contexto 7](../../assets/originals/d6d979249fe2ca0d7f92135dfeea1aa8f2e6be9c6afccadba0c7ea7556b8d89f.png)
+[Contexto 8](../../assets/originals/1c80d7ccd90da08975cef4a35ec36d7eea391da08d1c597a0f5ed453c00eb913.png)
+
