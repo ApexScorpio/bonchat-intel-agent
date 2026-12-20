@@ -5434,3 +5434,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b816ece13439f5c482eb63b96b8554cad3d235423139545a5c0d0336054ddf37.png)
 [Contexto 8](../../assets/originals/09208548387afa30e0fbcf01719cf71e30d43b2a52944dca42161a6b255c31f5.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/0ca67147126ac8e3622871b21811c8a10e83a4e0f1a5313f95ad5f67a43ae9f3.png)
+
+```text
+Freitas, [2026.12.19 13:41]
+[ Foto ]
+
+Célia, [2026.12.19 13:46]
+Parabéns 👏🏻👏🏻
+
+victor, [2026.12.19 13:46]
+boa tarde
+
+Fernando, [2026.12.19 13:48]
+[ Foto ]
+
+Fernando, [2026.12.19 13:48]
+[ Foto ]
+
+Fernando, [2026.12.19 13:48]
+Olá a todos, sou o Fernando. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+mirita, [2026.12.19 13:50]
+boa tarde
+
+António Gomes, [2026.12.19 13:52]
+[ Foto ]
+
+Edgar, [2026.12.19 13:57]
+não adiante porque vão continuar a colocar bom dia,boa tarde,boa noite.nao respeitam principalmente os membros novos que estão aqui pra ver as informações
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09208548387afa30e0fbcf01719cf71e30d43b2a52944dca42161a6b255c31f5.png)
+[Contexto 2](../../assets/originals/4c9d9cfc8f9fa439cd4cdd5e850e6d1fd6c7b941e9cb8427b5ae427ddf3bec03.png)
+[Contexto 3](../../assets/originals/c4b0c517af3d4018d4d8c9024708f5264d1e926f258001e06fd866d2fbe0875a.png)
+[Contexto 4](../../assets/originals/da2d4f4fe3598e615c1cfaf400190b1e090215bbc8639faa0c13d0bcb001e135.png)
+[Contexto 5](../../assets/originals/f0d708ffe0611b7fd6844dd86c587157afad4ce8b2f32bc116877764b2767c10.png)
+[Contexto 6](../../assets/originals/3ec5acf3eeb8cbec5357d78d975896e79e5e2d19ede4ae741b6524e7dfff84b8.png)
+[Contexto 7](../../assets/originals/61acfea16af90557c9a7f8de20ea4a75e38723da3ccd6ba82827cad2ce8d84b9.png)
+[Contexto 8](../../assets/originals/0ca67147126ac8e3622871b21811c8a10e83a4e0f1a5313f95ad5f67a43ae9f3.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/9d7afdb4c946d66d975798813bc0c27a29b1db6d44a60f4c27049c1ef409b05d.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+[ Vídeo ]
+
+Liliana_Leal 🥰❤️, [2026.12.19 13:36]
+A loja de formação de São João da madeira sempre em movimento,  com formações e teste ride
+
+Lucy MArie, [2026.12.19 13:38]
+Todos os dias há muita animação e isso fará com que mais novos membros conheçam o TIMI  👏🏻👏🏻
+
+Freitas, [2026.12.19 13:40]
+Fui promovido a agente Júnior 💪 
+Recebi 230 USDT de bônus pelos meus objetivos. Feliz pelo meu pequeno percurso mas que continuarei a trabalhar por mais. Como objetivo pessoal estabeleci uma meta até ao final  do ano chegar a agente nível 1 e assim dar o meu contributo para que o meu gerente James consiga ser o melhor e consiga também a sua merecida recompensa. Bora juntos por mais
+
+Carlos, [2026.12.19 13:40]
+[ Foto ]
+
+Freitas, [2026.12.19 13:41]
+[ Foto ]
+
+Célia, [2026.12.19 13:46]
+Parabéns 👏🏻👏🏻
+
+victor, [2026.12.19 13:46]
+boa tarde
+
+Fernando, [2026.12.19 13:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27860a20770bea3029dcb4f110c0e8b9155ebb6b73d8e7973b6c771a98e459b0.png)
+[Contexto 2](../../assets/originals/5ceed24e126d749d4fc7ffbaf865667d3db6be0f48608280589f7072517fd5fa.png)
+[Contexto 3](../../assets/originals/c524d2c9f36d0c3d4e8a62a3b5a2e132cce6236e0d5f0608186a70331affdff8.png)
+[Contexto 4](../../assets/originals/3cb5b08a03431bce0974bbac27d68adf8def793659be45fb383cdd37948f973b.png)
+[Contexto 5](../../assets/originals/589e0834cd0b98f3f1d5bd8fc8065e1eeafe64a9644a7f20c6569e8154f58ab8.png)
+[Contexto 6](../../assets/originals/bd639e8d05f195b24e7467a7bc998bbbaf079c7ea534a60260a63af307ae4555.png)
+[Contexto 7](../../assets/originals/30f9aa4aface9f2e137f4e667b1101d9b2d8ce702ed8ac508d198a202ddb03ca.png)
+[Contexto 8](../../assets/originals/9d7afdb4c946d66d975798813bc0c27a29b1db6d44a60f4c27049c1ef409b05d.png)
+
