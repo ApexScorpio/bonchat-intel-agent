@@ -7147,3 +7147,204 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/af96392a62316cafe449396a5bbb3d4d833e57f6d8746eee8d9dd69a36468d9c.png)
 [Contexto 8](../../assets/originals/cd21e008e4fb4b04da256a8a4e0f4a6223e3bdd2d055f9bc0067e95042b78b90.png)
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/5c3bb7cfdc7f0013596a306550b0f9dc2da5b34d520fd8444bbed1b2ad4a01e2.png)
+
+```text
+João Batista, [2026.12.19 21:06]
+Gostei
+
+Rhayssa, [2026.12.19 21:07]
+Tenho feito frequentemente como sabe! 🤗
+
+Rhayssa, [2026.12.19 21:07]
+E tem sido um sucesso
+
+Gilberto, [2026.12.19 21:07]
+Vou fazer mais
+
+Tiago, [2026.12.19 21:07]
+Boa noite
+
+Kfks, [2026.12.19 21:07]
+[ Foto ]
+
+Miguel Libanio, [2026.12.19 21:07]
+Temos um marcado prá semana
+
+Diego Lopes, [2026.12.19 21:07]
+Estou num jantar neste exato momento (divulgação e formação TIMI) :)
+
+AMoreno, [2026.12.19 21:07]
+Eu vou começar a fazer
+
+Vanessa Cardoso, [2026.12.19 21:07]
+👏👏👏👏
+
+maria quintinhas, [2026.12.19 21:08]
+[ Foto ]
+
+Ilto, [2026.12.19 21:08]
+Estou no jantar equipa de Sintra
+
+Alice, [2026.12.19 21:08]
+Boa noite
+
+Theodore, [2026.12.19 21:08]
+Muitos parceiros do grupo têm a sua própria equipa. Espero que todos organizem ativamente jantares e reuniões. Se faltarem fundos, podem dizer-me; posso pagar primeiro. O importante é desenvolver a equipa e permitir que vocês ganhem dinheiro.
+
+Telma Queiroz, [2026.12.19 21:08]
+Boa noite!😴
+
+Gustavo Gomes, [2026.12.19 21:08]
+eu estou elaborando uma reunião próximo do natal ... talvez um jantar aqui em casa
+
+Joana, [2026.12.19 21:08]
+ok
+
+Sara, [2026.12.19 21:09]
+ok
+
+carla, [2026.12.19 21:09]
+[ Foto ]
+
+maria quintinhas, [2026.12.19 21:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd21e008e4fb4b04da256a8a4e0f4a6223e3bdd2d055f9bc0067e95042b78b90.png)
+[Contexto 2](../../assets/originals/c1f75973e07ae86d4722d355f8101a3f9afee26accae817af15aec1570194165.png)
+[Contexto 3](../../assets/originals/1970ad45d4672583f73aeed81d560f313420a2599def6672360d63c897f5c71e.png)
+[Contexto 4](../../assets/originals/9644946e8e40c09604b9fe78138ffdb61513933bddcf3b92b4e762cf7bc28575.png)
+[Contexto 5](../../assets/originals/22e957aede69cda9dc6262b54800dd65b3e8bddf379bcb41f503c7327949b3ea.png)
+[Contexto 6](../../assets/originals/7aab5004c938ede0ef7fb45032475f60faf86722793a5c77e20e6100182ab00b.png)
+[Contexto 7](../../assets/originals/e907badae2c0cbef6efd277d9699f86c369ed2f189c481c954181db1a45207c4.png)
+[Contexto 8](../../assets/originals/5c3bb7cfdc7f0013596a306550b0f9dc2da5b34d520fd8444bbed1b2ad4a01e2.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/41abbd426f07aef0c99cd652ee2b90767b77312771905b408c5040ab1be7183b.png)
+
+```text
+Duarte, [2026.12.19 21:05]
+sim
+
+Tatss, [2026.12.19 21:05]
+Sim
+
+Daisy, [2026.12.19 21:05]
+Sim
+
+Sara, [2026.12.19 21:05]
+boa noite
+
+kawã, [2026.12.19 21:05]
+sim
+
+luiza, [2026.12.19 21:05]
+sim
+
+Suely Domingues, [2026.12.19 21:05]
+sim
+
+Dulce, [2026.12.19 21:05]
+Sim
+
+maria quintinhas, [2026.12.19 21:05]
+boa noite
+
+Zenilda, [2026.12.19 21:05]
+Sim
+
+Carlos Brandão, [2026.12.19 21:05]
+😂😂
+
+Ediney007, [2026.12.19 21:05]
+sim
+
+ligiapaulo, [2026.12.19 21:05]
+sim
+
+Gilberto, [2026.12.19 21:05]
+Ache os 7 erros nas duas fotos da TIMI
+
+Carol Batista, [2026.12.19 21:05]
+nao
+
+Andrea, [2026.12.19 21:05]
+Sim
+
+Theodore, [2026.12.19 21:05]
+Isto é bom.
+
+Rick, [2026.12.19 21:05]
+boa
+
+Sara, [2026.12.19 21:05]
+boa noite
+
+maria quintinhas, [2026.12.19 21:06]
+sim
+
+Leandro, [2026.12.19 21:06]
+sim
+
+Laura, [2026.12.19 21:06]
+boa noite
+
+AntonioBarreto, [2026.12.19 21:06]
+Presente
+
+Theodore, [2026.12.19 21:06]
+Ultimamente os nossos jantares têm diminuído. Digam-me qual é a razão.😳
+
+Rick, [2026.12.19 21:06]
+valendo pontos ?
+
+sandra, [2026.12.19 21:06]
+Boa noite
+
+Andrea Bispo, [2026.12.19 21:06]
+Acredito que o aviso refere-se  antes das reuniões. 
+Hoje sendo reuniõe de dinâmica é normal cumprimentos entre parceiros.
+
+Duarte, [2026.12.19 21:06]
+Boas
+
+Mónica Pinheiro, [2026.12.19 21:06]
+estamos ocupados a comprar equipamentos 😅
+
+Suely Domingues, [2026.12.19 21:06]
+Vc escreve um número e nos temos adivinhar
+
+João Batista, [2026.12.19 21:06]
+Gostei
+
+Rhayssa, [2026.12.19 21:07]
+Tenho feito frequentemente como sabe! 🤗
+
+Rhayssa, [2026.12.19 21:07]
+E tem sido um sucesso
+
+Gilberto, [2026.12.19 21:07]
+Vou fazer mais
+
+Tiago, [2026.12.19 21:07]
+Boa noite
+
+Kfks, [2026.12.19 21:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c3bb7cfdc7f0013596a306550b0f9dc2da5b34d520fd8444bbed1b2ad4a01e2.png)
+[Contexto 2](../../assets/originals/d9369a99caf5453b2bd8d511757302f5dc35fae0be01b8ec794d97f5a8fff46d.png)
+[Contexto 3](../../assets/originals/22f4d53af345bb4b438e3540877b84b4e55c47b6e297ea9d531a5d762275cce6.png)
+[Contexto 4](../../assets/originals/82c9387b2401126e5114be6d1bd13277205026ad66737d9e5a31e71855e296dc.png)
+[Contexto 5](../../assets/originals/b8d2c153700f7441af05e6e6d55115751f3a7b1f2eaca39b01594f5552942761.png)
+[Contexto 6](../../assets/originals/99cf857f03dc051f43774da45710596cc095ae0f0aacc393ac2b167ba4063e6c.png)
+[Contexto 7](../../assets/originals/e4a7d8309a092feac203424cafa014a759f4bf86e44f94f85d764e85018b6aa9.png)
+[Contexto 8](../../assets/originals/41abbd426f07aef0c99cd652ee2b90767b77312771905b408c5040ab1be7183b.png)
+
