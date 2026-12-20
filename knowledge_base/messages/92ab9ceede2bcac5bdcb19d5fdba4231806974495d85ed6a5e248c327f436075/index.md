@@ -1620,3 +1620,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/116f4d3203fafe7f5ddac1d659e23141b465dce18c8170dfb9a22ab09fe288ea.png)
 [Contexto 8](../../assets/originals/796412fc2cdfb98ebb2d7983b4310ffdb62ebd467cbcb57c10a68a07fa186d9f.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/55c3074acbdace07306b763f5ed108e5415809932f58e5aa2bcab348e0a80d0f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.19 12:40]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Belmira, [2026.12.19 12:41]
+O meu amigo não conseguiu comprar o pacote de boas-vindas. O que é que podemos fazer?
+
+TIMI Mall — Administrador, [2026.12.19 12:42]
+Pode ajudá-los a preparar os fundos e aguardar hoje às 20h00 para voltar a participar na compra.
+
+TIMI Mall — Administrador, [2026.12.19 12:42]
+As vagas de hoje ao meio-dia já terminaram. Aguarde hoje às 20h00 para voltar a participar na compra.
+
+ivone manjate, [2026.12.19 12:44]
+Timi grande família
+
+Nuno Rebelo, [2026.12.19 12:50]
+Bom dia e bom fim de semana TIMI'S ✨🪬🍀💫
+
+TIMI Mall — Administrador, [2026.12.19 12:57]
+[ Vídeo ]
+
+Valdemira, [2026.12.19 12:57]
+Bom dia e Bom fim de semana
+
+Ferr.:, [2026.12.19 12:58]
+[ Foto ]
+
+Brenno, [2026.12.19 13:01]
+hoje nao é possível investir na timi mall?
+
+Brenno, [2026.12.19 13:01]
+[ Foto ]
+
+Brenno, [2026.12.19 13:01]
+da erro para mim
+
+Gia ❤️🎶💚🎶❤️, [2026.12.19 13:05]
+só fui aberto das 12 as 13h,  200 vagas
+
+Gia ❤️🎶💚🎶❤️, [2026.12.19 13:05]
+@Brenno abre outra vez as 20h
+
+Pedro, [2026.12.19 13:20]
+boa tarde a todos para mim também esta a dar erro
+
+TIMI Mall — Administrador, [2026.12.19 13:21]
+Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.19 13:22]
+📌📌📌Atenção, parceiros: se já investiram noutros produtos da loja TIMI, mas nunca compraram o pacote de boas-vindas para novos membros, podem agora contactar o vosso gestor; ele ajudar-vos-á a comprar este pacote de boas-vindas.
+
+Simone, [2026.12.19 13:29]
+Uma dúvida, 
+
+eu fiz compra das sapatilhas, no dia que vence a aplicação o valor é liberado automaticamente ou teremos que fazer a solicitação????
+
+Nadisonc7, [2026.12.19 13:34]
+bom dia
+
+LLIMA, [2026.12.19 13:39]
+alguem tem aquela imagem com a explicação dos pacotes de investimento? valores e quanto cada um rende
+
+Freitas, [2026.12.19 13:40]
+Fui promovido a agente Júnior 💪 
+Recebi 230 USDT de bônus pelos meus objetivos. Feliz pelo meu pequeno percurso mas que continuarei a trabalhar por mais. Como objetivo pessoal estabeleci uma meta até ao final  do ano chegar a agente nível 1 e assim dar o meu contributo para que o meu gerente James consiga ser o melhor e consiga também a sua merecida recompensa. Bora juntos por mais
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/796412fc2cdfb98ebb2d7983b4310ffdb62ebd467cbcb57c10a68a07fa186d9f.png)
+[Contexto 2](../../assets/originals/240037f20a33db955d0ce3b74880a0c175ffc84d8464cb19aa9802b7baaeaec9.png)
+[Contexto 3](../../assets/originals/d283f82f24efd062a088e03b2429e0ed355c559d4116217948d19e807284eb74.png)
+[Contexto 4](../../assets/originals/577b0d92bf79da43660f00c4c748ca32e05e6a129f26ee8a07cec3aaeb8fcf0f.png)
+[Contexto 5](../../assets/originals/beca989c117e350b794c49d2dab0e1762a08da3d0acc4d02d30a625c6e92bbc5.png)
+[Contexto 6](../../assets/originals/804577856519d48a4cf56deb4fe07d2f22c1dce7769503d8c4f3b110d9115635.png)
+[Contexto 7](../../assets/originals/5085a1123fe1f0034ee2f4d98049041dcb6cf86cd4c43569cc8dae0723b5015b.png)
+[Contexto 8](../../assets/originals/55c3074acbdace07306b763f5ed108e5415809932f58e5aa2bcab348e0a80d0f.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/e7aa312284f841144839c678bc93dba1b1ce11d572d45b59f106ebce1f662c78.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.19 12:26]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 12:26]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+Pedimos a todos que contactem antecipadamente o vosso convidante ou o vosso gestor e preparem fundos suficientes, para evitarem perder o horário de compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.19 12:26]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+mimi, [2026.12.19 12:29]
+Obrigada, agradeço muito! ❤️
+
+Jaime, [2026.12.19 12:31]
+·O prazo de compra de vagas já terminou? Estou a ajudar os membros da minha equipa a depositar fundos e, dentro em pouco, poderão efetuar a compra.
+
+Pereira, [2026.12.19 12:32]
+[ Foto ]
+
+silva, [2026.12.19 12:34]
+bom dia
+
+Pedro Vieira, [2026.12.19 12:38]
+[ Foto ]
+
+Pedro Vieira, [2026.12.19 12:38]
+nao consigo comprar 😔
+
+TIMI Mall — Administrador, [2026.12.19 12:40]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Belmira, [2026.12.19 12:41]
+O meu amigo não conseguiu comprar o pacote de boas-vindas. O que é que podemos fazer?
+
+TIMI Mall — Administrador, [2026.12.19 12:42]
+Pode ajudá-los a preparar os fundos e aguardar hoje às 20h00 para voltar a participar na compra.
+
+TIMI Mall — Administrador, [2026.12.19 12:42]
+As vagas de hoje ao meio-dia já terminaram. Aguarde hoje às 20h00 para voltar a participar na compra.
+
+ivone manjate, [2026.12.19 12:44]
+Timi grande família
+
+Nuno Rebelo, [2026.12.19 12:50]
+Bom dia e bom fim de semana TIMI'S ✨🪬🍀💫
+
+TIMI Mall — Administrador, [2026.12.19 12:57]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/55c3074acbdace07306b763f5ed108e5415809932f58e5aa2bcab348e0a80d0f.png)
+[Contexto 2](../../assets/originals/7627ed41dd2c76e8d7e8c7769b08c1a2fdf924277649fd1b4465a44a2dd7d098.png)
+[Contexto 3](../../assets/originals/cba99a7ccf5881b3f939e816876b24fa1dde1f302667edbce0031e1d1c21e9df.png)
+[Contexto 4](../../assets/originals/e807ff8ef15985d44e50e0ec463e99070dd5ae66f3a3d22e0f904ecbd4a2846d.png)
+[Contexto 5](../../assets/originals/cd84c22d60ced5d1ae2c833e2f38e56cb1c4b3070c0d8343b4326174ab228a5b.png)
+[Contexto 6](../../assets/originals/e6d051094a7e1a6cdbd2ec572a08694c65aeb829c235f7c7f8ed24b457571efd.png)
+[Contexto 7](../../assets/originals/fe324860f428d6ab3a4cc03a26fcec6f9893900ea37936c3402347ca26994483.png)
+[Contexto 8](../../assets/originals/e7aa312284f841144839c678bc93dba1b1ce11d572d45b59f106ebce1f662c78.png)
+
