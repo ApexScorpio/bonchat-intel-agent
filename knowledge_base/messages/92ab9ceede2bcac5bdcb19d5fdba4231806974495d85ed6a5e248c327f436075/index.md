@@ -470,3 +470,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/72ad4e6d5a22a2f11c981cda4b95312d0c71ea6111678a1eea958b213da3783d.png)
 [Contexto 8](../../assets/originals/f4f8073ebebf48846c3bdfbb0d9c988923a9a1a6fe90030536788cc413ebe922.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/79c2f9ed6bc8909e47b93249ac7513253367abb3d42fcbbe09652ce623a47d48.png)
+
+```text
+Sandra Serra, [2026.12.19 20:26]
+[ Foto ]
+
+Edmar, [2026.12.19 20:26]
+Não consigo investir
+
+Miguel Santos, [2026.12.19 20:27]
+[ Foto ]
+
+Miguel Santos, [2026.12.19 20:27]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:27]
+A sua palavra-passe de transação está errada.
+
+Edmar, [2026.12.19 20:28]
+Qual é a passe
+
+TIMI Mall — Administrador, [2026.12.19 20:28]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Gomes Sanca, [2026.12.19 20:29]
+Boa noite
+
+Edmar, [2026.12.19 20:29]
+Já consegui
+
+doces, [2026.12.19 20:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:29]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 92% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Natalie, [2026.12.19 20:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4f8073ebebf48846c3bdfbb0d9c988923a9a1a6fe90030536788cc413ebe922.png)
+[Contexto 2](../../assets/originals/5f9527732ce8d5dd11d0433a8d57e452e3681391393a5e54090deb077bf2a8de.png)
+[Contexto 3](../../assets/originals/3644d0a8327c7092eafebd2c744a9d90538c685956fb4b19b9e430e270cec9f4.png)
+[Contexto 4](../../assets/originals/76c665209c85601096209ba930c2972f585246fcdfd3938a9c5cd069bc457680.png)
+[Contexto 5](../../assets/originals/ecb9d418ba70bad3eb0c44c4fd7bd9011757ea439f97fa69215bd28289f94cc0.png)
+[Contexto 6](../../assets/originals/f53e1d6779faaa7c7b8e73440daa1862a655e04730d2c13bb5f6c1170bee9435.png)
+[Contexto 7](../../assets/originals/09ab70ba988379eece08cbcfec97a342da071dbad979e38e5f296926c6ccf2bb.png)
+[Contexto 8](../../assets/originals/79c2f9ed6bc8909e47b93249ac7513253367abb3d42fcbbe09652ce623a47d48.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/c702e4c810ce4b14891b8b98cefbdbd0e59611ac2e736fbfc9f632313d17995e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.19 20:26]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:26]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 84% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.19 20:26]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:26]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 84% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Edmar, [2026.12.19 20:26]
+[ Foto ]
+
+Sandra Serra, [2026.12.19 20:26]
+[ Foto ]
+
+Edmar, [2026.12.19 20:26]
+Não consigo investir
+
+Miguel Santos, [2026.12.19 20:27]
+[ Foto ]
+
+Miguel Santos, [2026.12.19 20:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79c2f9ed6bc8909e47b93249ac7513253367abb3d42fcbbe09652ce623a47d48.png)
+[Contexto 2](../../assets/originals/ffeac1232caae636898a22f1ab95f3cfcdee2fc3bcb839115faf79cdb653489a.png)
+[Contexto 3](../../assets/originals/487cc98b884bc8199136c7edf075968da314517ecaad795aa881798a9e731015.png)
+[Contexto 4](../../assets/originals/95ff2f18543caabe9c123219228cfedc39a5c0560efaf668303eeec9741595ad.png)
+[Contexto 5](../../assets/originals/6b4515857c13147f04a82e2da8365e95c4f6513b9d33a575e2fab2d1dbabd849.png)
+[Contexto 6](../../assets/originals/36e357e994e9227ab5c3130437df7f8d50fc76812a85dd7208a77eddc5348579.png)
+[Contexto 7](../../assets/originals/fb0061795eb5966f180b963b2b12c4d7eb8bf120854cb709ac19ee5605d9ff07.png)
+[Contexto 8](../../assets/originals/c702e4c810ce4b14891b8b98cefbdbd0e59611ac2e736fbfc9f632313d17995e.png)
+
