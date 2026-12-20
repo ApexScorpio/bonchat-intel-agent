@@ -1079,3 +1079,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f3e2c890afd5ac33cd6d95f0f7485b68228abc85f333201510f8422c6c43eb22.png)
 [Contexto 8](../../assets/originals/072a07774077262e7b3232d9314c32f362b078e1734b6aaeb6e4f80c2e0d8bdc.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/23b2490fd069a03cf3ec3ee363bfdece0f94ab54f8a4176cb6504cffb7cb3c49.png)
+
+```text
+Yolanda, [2026.12.19 10:49]
+[ Foto ]
+
+TIMI, [2026.12.19 10:52]
+[ Vídeo ]
+
+TIMI, [2026.12.19 10:52]
+A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+Grigoras, [2026.12.19 10:53]
+[ Foto ]
+
+Grigoras, [2026.12.19 10:53]
+mais um levantamento com sucesso 
+Obrigada Timi 😉
+
+Infante, [2026.12.19 10:59]
+Bom dia malta!
+
+Infante, [2026.12.19 10:59]
+[ Foto ]
+
+TIMI, [2026.12.19 10:59]
+[ Vídeo ]
+
+TIMI, [2026.12.19 10:59]
+👏👏👏A Sharon, membro da equipa do gestor Alexey, fez a equipa crescer de 5 para 40 pessoas num mês e recebeu do Alexey a recompensa de um iPhone 18.
+
+TIMI, [2026.12.19 11:05]
+[ Vídeo ]
+
+TIMI, [2026.12.19 11:05]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+Yolanda, [2026.12.19 11:05]
+[ Foto ]
+
+Yolanda, [2026.12.19 11:05]
+gestor Theodore 
+melhor gestor de 2026
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/072a07774077262e7b3232d9314c32f362b078e1734b6aaeb6e4f80c2e0d8bdc.png)
+[Contexto 2](../../assets/originals/524ee1881958e11d6071625efecb64acb5ba514c230888975f904f1f64149d83.png)
+[Contexto 3](../../assets/originals/3ac5a2b42462c8dbeeffec9378ca2808b6ffffbd1d176b78ef35cef76f4567ef.png)
+[Contexto 4](../../assets/originals/7b5130677839e945fc72b54fdc1a94d21e39c0fe6743f6ed55d21d1bfdee9081.png)
+[Contexto 5](../../assets/originals/95979972f785890ed1e2c9f0112ea9677629fdc412968eefd27cee2d6011585c.png)
+[Contexto 6](../../assets/originals/19ed683d83a468760b20acc0a43d09d18d96596eebc69770635836853fe1565d.png)
+[Contexto 7](../../assets/originals/5ebf5ab8cd320f0d49b2184994e46b5f5d67ef915c51cb875a903d3600b2d266.png)
+[Contexto 8](../../assets/originals/23b2490fd069a03cf3ec3ee363bfdece0f94ab54f8a4176cb6504cffb7cb3c49.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/b4c8490ecebc8925b3c141c942536bbc13f35fb1a8bbaadaf7596ddde8cc165e.png)
+
+```text
+Thais Henrique, [2026.12.19 07:18]
+Olá a todos! Sou a Thais.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+João Dias, [2026.12.19 09:50]
+[ Arquivo : 2026-12-18-175121167.mp4 ]
+
+Ferr.:, [2026.12.19 09:51]
+Bom-dia
+
+João Dias, [2026.12.19 09:52]
+[ Vídeo ]
+
+Ferr.:, [2026.12.19 09:52]
+Olá
+
+Nuno Ferreira TIMI, [2026.12.19 09:57]
+Bom dia TIMI
+
+Perseverança, [2026.12.19 10:00]
+bom dia
+
+Abreu, [2026.12.19 10:02]
+[ Foto ]
+
+Abreu, [2026.12.19 10:02]
+Mais um levantamento bem secedido
+
+Pedro, [2026.12.19 10:14]
+Bom dia 🤠
+
+Jerónimo, [2026.12.19 10:47]
+[ Foto ]
+
+Jerónimo, [2026.12.19 10:47]
+mais um recebimento, tudo certinho como sempre
+
+Yolanda, [2026.12.19 10:49]
+[ Foto ]
+
+TIMI, [2026.12.19 10:52]
+[ Vídeo ]
+
+TIMI, [2026.12.19 10:52]
+A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+Grigoras, [2026.12.19 10:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/23b2490fd069a03cf3ec3ee363bfdece0f94ab54f8a4176cb6504cffb7cb3c49.png)
+[Contexto 2](../../assets/originals/78c7b9d4b442b868f43403c32302f44cff06f6d0c432fbd213c7ddebdf997c80.png)
+[Contexto 3](../../assets/originals/63f091402098438ce8cbfe1146d09b9fbdfba56d685190d881be08f0e030f17c.png)
+[Contexto 4](../../assets/originals/02be60cc90c8931946652c6923b8069ade84520dacc1160f29be3ccd00615562.png)
+[Contexto 5](../../assets/originals/5c40c0f0e32295cbdae172b2f2cdaaf32b4a4c49f67a049af6b8cbcbd1b4074a.png)
+[Contexto 6](../../assets/originals/dba63a6afa0637a0a0fc4fade8706f4c4e76cd09c5bc5d4b7217823c902b0c0d.png)
+[Contexto 7](../../assets/originals/4aef107611bbe6bd67713e5108f319f64343828fe8d72edd894c99b390ca8efd.png)
+[Contexto 8](../../assets/originals/b4c8490ecebc8925b3c141c942536bbc13f35fb1a8bbaadaf7596ddde8cc165e.png)
+
