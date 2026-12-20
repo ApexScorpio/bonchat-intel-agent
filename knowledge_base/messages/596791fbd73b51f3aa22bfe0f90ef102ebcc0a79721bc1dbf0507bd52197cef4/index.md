@@ -3100,3 +3100,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6b02e7b4a1fa123bc877b7da14ef03cf2dc944ecfd28b632277119077a8035b8.png)
 [Contexto 8](../../assets/originals/584885fa647487f5186bb981055fd73f3db0dd440f163c5b0190b4cf9e174436.png)
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/dc3a596395bcd843d61e2dbc18803e82740b825f051073e668bf90c90f5b162d.png)
+
+```text
+Miguel Santos, [2026.12.19 16:36]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.19 16:36]
+algum erro aconteceu
+
+Vanessa Cardoso, [2026.12.19 16:36]
+pelo que vejo não sou a única que não o viu
+
+Stianeth, [2026.12.19 16:36]
+o código saiu às 16.13h
+
+Marcia, [2026.12.19 16:36]
+[ Foto ]
+
+Sérgio, [2026.12.19 16:37]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.19 16:37]
+só agora me apareceu a conversa
+
+Sérgio, [2026.12.19 16:37]
+O meu amigo já está pronto para comprar o pacote de boas-vindas do TIMI MALL às 20h00.
+
+Vanessa Cardoso, [2026.12.19 16:37]
+só tinha as 16.4 e as 16.17
+
+Lucy MArie, [2026.12.19 16:38]
+@Vanessa Cardoso Vê esta imagem da conta está bem
+
+Tiago, [2026.12.19 16:38]
+[ Foto ]
+
+Dafne Dantas, [2026.12.19 16:39]
+Obrigada 😍
+
+Dafne Dantas, [2026.12.19 16:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/584885fa647487f5186bb981055fd73f3db0dd440f163c5b0190b4cf9e174436.png)
+[Contexto 2](../../assets/originals/ab18a573f8e4bfc21d83b6b1c768121a9b430038e3ecce007a7a93ddd8fab018.png)
+[Contexto 3](../../assets/originals/94984a7be6f6b0f7a04a175f97f98383da3524ab1cf0e7d5acf7ee22cc22ec84.png)
+[Contexto 4](../../assets/originals/cc203e8bad9be8a6b91ec15b626c736220bb3d5c14d3f9d1fe479afc7fd2b781.png)
+[Contexto 5](../../assets/originals/f0e9c41680fa544daf016357923a02b0a416010401719ae000d7252b75cc3c07.png)
+[Contexto 6](../../assets/originals/6a45d11d19f045490de38ec7467a2651bce505cff9b95b534728db334770da57.png)
+[Contexto 7](../../assets/originals/c13db29eb639a290ce2fbd06b328cc32489c9254cdffa6e9fc8175cd55f1ac5b.png)
+[Contexto 8](../../assets/originals/dc3a596395bcd843d61e2dbc18803e82740b825f051073e668bf90c90f5b162d.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/97c86bf6fa23a6296f1b597185b95620ef63a7512c6b6e188aa840a7ef84d1df.png)
+
+```text
+Vanessa Cardoso, [2026.12.19 16:31]
+esse código não pode ser de agora até pk milhares enviam logo print
+
+Vanessa Cardoso, [2026.12.19 16:32]
+já puxei a conversa e nada
+
+Rosana Sousa, [2026.12.19 16:33]
+Agora mesmo que o encontres já não serve porque já está esgotado
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+🚀🚀🚀Convidamos todos os parceiros a visitar, aprender e trocar ideias no Centro de Experiência TIMI. No local, podem conhecer a equipa e as regras de participação; os parceiros que reúnam as condições da atividade têm ainda a oportunidade de participar na atividade de abrir envelopes e ganhar dinheiro em espécie. Convidamos também todos a trazer amigos interessados para conhecer e experimentar juntos!
+
+Vanessa Cardoso, [2026.12.19 16:33]
+pk não foi enviado
+
+Vanessa Cardoso, [2026.12.19 16:34]
+o código?
+
+maria quintinhas, [2026.12.19 16:34]
+o da tarde
+
+maria quintinhas, [2026.12.19 16:34]
+so as 7horas
+
+maria quintinhas, [2026.12.19 16:35]
+as19
+
+Vanessa Cardoso, [2026.12.19 16:35]
+código de resgate
+
+Stianeth, [2026.12.19 16:35]
+já foi
+
+Stianeth, [2026.12.19 16:35]
+já esgotou
+
+Vanessa Cardoso, [2026.12.19 16:35]
+eu nem vi ele a enviar
+
+Miguel Santos, [2026.12.19 16:35]
+O código de resgate já está esgotado só podes participar amanhã às 13 horas
+
+Miguel Santos, [2026.12.19 16:36]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.19 16:36]
+algum erro aconteceu
+
+Vanessa Cardoso, [2026.12.19 16:36]
+pelo que vejo não sou a única que não o viu
+
+Stianeth, [2026.12.19 16:36]
+o código saiu às 16.13h
+
+Marcia, [2026.12.19 16:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d7d29ce1770545076364922a0c2fed020825b43b067509437b87c790544f0692.png)
+[Contexto 2](../../assets/originals/e48d0f447a3f7912f16fc31d00c47f73a055ce04f2c82dfcfaf094e5789f15b0.png)
+[Contexto 3](../../assets/originals/db28a9d4866ca7dc43853d4238dcf999569e68939afb7078045b6c99aa5525d9.png)
+[Contexto 4](../../assets/originals/a4fe951cbce627ebb9dd6ea22cc2822cb5426fcfed18a3990fe656e553b347dc.png)
+[Contexto 5](../../assets/originals/5a497b9b923c4646338c7f915e3899882441f2ccaf91fbe31164004a6f6c4df4.png)
+[Contexto 6](../../assets/originals/20f9d8471f6e1d71db58b25defb36d8e8570cc187c444de64a6f5c72170372d3.png)
+[Contexto 7](../../assets/originals/cc23fd2d78b8f0b3660fecc78957ede24ff0e8bdf3f6288bc46a0c1913f4ab94.png)
+[Contexto 8](../../assets/originals/97c86bf6fa23a6296f1b597185b95620ef63a7512c6b6e188aa840a7ef84d1df.png)
+
