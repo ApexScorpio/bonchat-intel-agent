@@ -5923,3 +5923,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/088bbee0de2c4af8fd22f2f68dc4cd12e0a66b9ce99b25fdc4da95c8975cbac3.png)
 [Contexto 8](../../assets/originals/cf080603fae1d05cebfa33b6e36250bbbcac175a3ff2f64c25bf4f88411d30bb.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/12030e040bbc502e778d924ee37f067f58d1b02264981fa03df2d8444016bac3.png)
+
+```text
+Fabinhosp, [2026.12.19 13:16]
+[ Foto ]
+
+Eduardo, [2026.12.19 13:16]
+[ Foto ]
+
+Inês, [2026.12.19 13:16]
+0.63
+
+Jessica, [2026.12.19 13:16]
+0,04 
+Obrigado TImi
+
+u41933 maria, [2026.12.19 13:16]
+o que há para vender na TIMi
+
+Adolfo, [2026.12.19 13:16]
+[ Foto ]
+
+figueira, [2026.12.19 13:16]
+[ Foto ]
+
+Micaela Meireles, [2026.12.19 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf080603fae1d05cebfa33b6e36250bbbcac175a3ff2f64c25bf4f88411d30bb.png)
+[Contexto 2](../../assets/originals/2366bd7ee9c1ece0ebc6e7beb16cb0b61fab8ff20785b1ef10156381473546f2.png)
+[Contexto 3](../../assets/originals/b2e62aeb2233d05780cf60af1b56b69e0642dce1819f85de54d5d2284e631566.png)
+[Contexto 4](../../assets/originals/93407df337b7113a5cffadd4983bd8e0769e65d3c917d15377cae06fe38bcedd.png)
+[Contexto 5](../../assets/originals/6d645c17e7e4e810f92c6c5250c608019dd27376d68be3360c0abd72f4607cb4.png)
+[Contexto 6](../../assets/originals/f6cebb01d89100d595b155e2a87a839846d3c3a37cb755424fb821ae017e6eb4.png)
+[Contexto 7](../../assets/originals/d4d7f5b72761c1648654f36aaae4630509e640bb0be236ad62865108656911f9.png)
+[Contexto 8](../../assets/originals/f3bb979998686f4e183065edbc84d9410bca647ad5111abbf4a206a7c9737aa4.png)
+[Contexto 9](../../assets/originals/12030e040bbc502e778d924ee37f067f58d1b02264981fa03df2d8444016bac3.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/82f685612095422ec6adb58e6a65f7a2227b3872d72ecd8ec9abc9bed6dd2ac6.png)
+
+```text
+costa, [2026.12.19 13:16]
+[ Foto ]
+
+Yolanda Figueiredo, [2026.12.19 13:16]
+Grata Sally
+
+marylene, [2026.12.19 13:16]
+[ Foto ]
+
+Dalva stehlgens, [2026.12.19 13:16]
+[ Foto ]
+
+Fabinhosp, [2026.12.19 13:16]
+[ Foto ]
+
+Eduardo, [2026.12.19 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/12030e040bbc502e778d924ee37f067f58d1b02264981fa03df2d8444016bac3.png)
+[Contexto 2](../../assets/originals/95b2f249d0958cd008b42d89cbdabf90e534fda1bfc83d2a793146a49f8edd78.png)
+[Contexto 3](../../assets/originals/c88a4120b4172bb0fe27ccb92452112c3795963414843a3e974c9a5a5448da1d.png)
+[Contexto 4](../../assets/originals/695c9b7d949db02619a877d0448184bc315f871a234e6794897a3d648b8c580d.png)
+[Contexto 5](../../assets/originals/e501eb24c59428ae34ae744e9f782ffb2b9d4f90371812e9937a1dc5e894e427.png)
+[Contexto 6](../../assets/originals/9c788c98cbc5a60b8eac37a04a864c463fe28dee1da1b6a686f175dc7c527517.png)
+[Contexto 7](../../assets/originals/0c65f10c79715efe104edde2487e2dc3f35c651ab6b6df163e32f9be7871d1d3.png)
+[Contexto 8](../../assets/originals/82f685612095422ec6adb58e6a65f7a2227b3872d72ecd8ec9abc9bed6dd2ac6.png)
+
