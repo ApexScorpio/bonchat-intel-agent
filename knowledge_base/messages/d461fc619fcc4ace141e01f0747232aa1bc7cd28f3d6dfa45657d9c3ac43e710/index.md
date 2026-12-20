@@ -1479,3 +1479,280 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f849c1e99436b50e28de649dde294a61b8938ed35d94e6579a6196d758d6ed2b.png)
 [Contexto 8](../../assets/originals/b101aa0e787337b7b8c8b3752b0bfdb4af426d5d355541a9ac97d1b04485809b.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/065b8df30ae3a7365a6106597d3d9b2e1c0581b5c7f119d9689bbe50be6a89fe.png)
+
+```text
+Tatss, [2026.12.19 21:34]
+Obrigada
+
+mimi, [2026.12.19 21:34]
+Superstar 🍀🍀🍀
+
+Claudilene, [2026.12.19 21:34]
+Assim é bom
+
+Elizângela 0linda, [2026.12.19 21:34]
+obg
+
+Laura, [2026.12.19 21:34]
+obrigada
+
+António Matias, [2026.12.19 21:34]
+😃😃😃
+
+Gonçalo, [2026.12.19 21:34]
+Obrigado
+
+Sara, [2026.12.19 21:34]
+👏🏻👏🏻👏🏻
+
+Dangelo, [2026.12.19 21:34]
+obrigado
+
+Sílvia Diogo, [2026.12.19 21:34]
+obrigada Theodore ☺️
+
+Leandro, [2026.12.19 21:34]
+um presente pra quem e novato
+
+Andrea Bispo, [2026.12.19 21:34]
+Obrigado.!💪🙏
+
+Sara, [2026.12.19 21:34]
+obrigada
+
+carla, [2026.12.19 21:34]
+Obrigada
+
+Zenilda, [2026.12.19 21:34]
+Top
+
+mimi, [2026.12.19 21:34]
+Garcias 🌱🌱🍀🍀🍀🍀
+
+Joana, [2026.12.19 21:34]
+obrigada
+
+Pedro Azevedo, [2026.12.19 21:34]
+ai sim pontos é bom demais 2 pontos mais perto do byd
+
+Gisele, [2026.12.19 21:34]
+top demais
+
+Olinda, [2026.12.19 21:34]
+obrigada Sr Theodore
+
+Guilherme silva, [2026.12.19 21:34]
+tp10
+
+seven, [2026.12.19 21:34]
+bora lá a mais adivinhas
+
+Boy on Fleek, [2026.12.19 21:34]
+Boaaaa 😉👌🏾
+
+carolina, [2026.12.19 21:34]
+Obrigada
+
+Andrea, [2026.12.19 21:34]
+Bora lá
+
+matos, [2026.12.19 21:34]
+obrigada SR Theodore
+
+Angela Sousa, [2026.12.19 21:34]
+Cadê os pontos não ganhei
+
+cabeça, [2026.12.19 21:34]
+adoro quando nos descontraimos todos juntos
+
+Sílvia Diogo, [2026.12.19 21:34]
+😂😂😂😂😂 pois pois
+
+NENA, [2026.12.19 21:34]
+ótima reunião
+
+Aliona, [2026.12.19 21:34]
+Arfar é respirar muito rápido
+
+Natércia, [2026.12.19 21:34]
+Obrigada
+
+Denis Cabral, [2026.12.19 21:34]
+ACHO QUE O THEODORE NÃO SABE 🤔
+
+fernanda, [2026.12.19 21:34]
+❤️❤️obrigada Theodore
+
+Gilberto, [2026.12.19 21:34]
+Ainda não recebi os pontos
+
+Sara, [2026.12.19 21:34]
+bora bora mais perguntas ☺️☺️☺️
+
+santos, [2026.12.19 21:34]
+Obrigado s.r Theodore
+
+mimi, [2026.12.19 21:34]
+Thank YOU MAnger🥷🏽
+
+João Batista, [2026.12.19 21:35]
+Ainda não recebi os pontos
+
+Andreia, [2026.12.19 21:35]
+Vamos todos ganhar 2 pontos
+
+Salomé, [2026.12.19 21:35]
+estás a fazer um bom trabalho 😃
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01db11849d52d024afa21d609fadebfabc5d6ea631ec441eea3b2a5ce23c934d.png)
+[Contexto 2](../../assets/originals/2adb2ac7a759ec520008169323794753bd8abc730dd9651d8614acd39480b2e8.png)
+[Contexto 3](../../assets/originals/a0f9e13f242c595cefcf9659e9c536748ff7a0040e417e3b3577257c99c4531c.png)
+[Contexto 4](../../assets/originals/767df84244b638c56f411f0fface583fe8d36247493120965ce5f6b7a0c01717.png)
+[Contexto 5](../../assets/originals/02f5a9d400d2b6edfd97c0904c790e3bdab3dccc0eb74ce0ef8a41d8e75d49c8.png)
+[Contexto 6](../../assets/originals/267931c8881bd2a8ee73335e7d7ba0492b935122aaaadafd1b4db36c023eefcb.png)
+[Contexto 7](../../assets/originals/2aa1f956c2389cb1e762f897d6e768bf2eab45e97b759e5d2eb60de476d39e66.png)
+[Contexto 8](../../assets/originals/065b8df30ae3a7365a6106597d3d9b2e1c0581b5c7f119d9689bbe50be6a89fe.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/262a40fa5d773f3701f8de7b37f3d087d3ce88685701077b55b454efd2a8b185.png)
+
+```text
+Joao Ursu, [2026.12.19 21:33]
+top
+
+Richar, [2026.12.19 21:33]
+muito bom
+
+Sara, [2026.12.19 21:33]
+💪🏻💪🏻💪🏻yes
+
+carla, [2026.12.19 21:33]
+Boa 🚴‍♀️
+
+mimi, [2026.12.19 21:33]
+Okayyy manger 🥷🏽
+
+Nuno Soares, [2026.12.19 21:33]
+bem bom
+
+cintia cortes, [2026.12.19 21:33]
+👏👏
+
+Jacyra Sebastião, [2026.12.19 21:33]
+🥰🥰
+
+thiagopetrucci, [2026.12.19 21:33]
+Ai sim
+
+Sara, [2026.12.19 21:33]
+obg
+
+Fábio, [2026.12.19 21:33]
+👍
+
+monteiro dos reis, [2026.12.19 21:33]
+👍
+
+Manuel Duarte, [2026.12.19 21:33]
+obrigado Amigo
+
+Juvenil, [2026.12.19 21:33]
+top
+
+Dulce, [2026.12.19 21:34]
+Obrigada
+
+Dias, [2026.12.19 21:34]
+festejamos
+
+Lana, [2026.12.19 21:34]
+Super
+
+Sara, [2026.12.19 21:34]
+👍🏻👍🏻👍🏻
+
+Lucas, [2026.12.19 21:34]
+👏🏾
+
+NENA, [2026.12.19 21:34]
+😊
+
+Denis Cabral, [2026.12.19 21:34]
+ok, tks! 🤪
+hj no supermercado aprendi o que é "pera".
+logicamente, que não a fruta. 🤭 😁
+
+Carlos, [2026.12.19 21:34]
+Obrigado
+
+Eva Horta, [2026.12.19 21:34]
+😘
+
+Vale, [2026.12.19 21:34]
+booooaaaa!!!
+
+Emília, [2026.12.19 21:34]
+Obrigadaaa!!!
+
+Beatriz, [2026.12.19 21:34]
+Muito bom
+
+Dangelo, [2026.12.19 21:34]
+boaaa
+
+Ramos, [2026.12.19 21:34]
+obrigado patrão
+
+ANGELINA GOMEZ, [2026.12.19 21:34]
+😍
+
+Tatss, [2026.12.19 21:34]
+Obrigada
+
+mimi, [2026.12.19 21:34]
+Superstar 🍀🍀🍀
+
+Claudilene, [2026.12.19 21:34]
+Assim é bom
+
+Elizângela 0linda, [2026.12.19 21:34]
+obg
+
+Laura, [2026.12.19 21:34]
+obrigada
+
+António Matias, [2026.12.19 21:34]
+😃😃😃
+
+Gonçalo, [2026.12.19 21:34]
+Obrigado
+
+Sara, [2026.12.19 21:34]
+👏🏻👏🏻👏🏻
+
+Dangelo, [2026.12.19 21:34]
+obrigado
+
+Sílvia Diogo, [2026.12.19 21:34]
+obrigada Theodore ☺️
+
+Leandro, [2026.12.19 21:34]
+um presente pra quem e novato
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/065b8df30ae3a7365a6106597d3d9b2e1c0581b5c7f119d9689bbe50be6a89fe.png)
+[Contexto 2](../../assets/originals/d43b83c62c24210ee957553f5850e952db32c508b6b4977fb6d5249b74e5aa8f.png)
+[Contexto 3](../../assets/originals/d245e40c44d2ab74fbf09d5b06ceaee81ccf7bd1dcf430d9ca3c457f33f38bc6.png)
+[Contexto 4](../../assets/originals/ab1203074e4f4cd702525460d01dda6895887c224d11e8ba9a8726e4945cdede.png)
+[Contexto 5](../../assets/originals/2df5910c52c66742bee4f7fd799db7efa17d556d22035b727bf08fc27d0fcb2d.png)
+[Contexto 6](../../assets/originals/3cb3cef0811281fc06598982d522c6e8c7576090cd9ed3db76ca815c7879b9d3.png)
+[Contexto 7](../../assets/originals/1882a4887cf3b6f1bd93310e1aaca82cb70d36092d81f47795c075993d344277.png)
+[Contexto 8](../../assets/originals/262a40fa5d773f3701f8de7b37f3d087d3ce88685701077b55b454efd2a8b185.png)
+
