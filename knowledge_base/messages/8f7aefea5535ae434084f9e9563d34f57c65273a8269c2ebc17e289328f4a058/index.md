@@ -6954,3 +6954,242 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b82f8ac95abd81d3621f62934abdedf0a28974762bbddde283709c75614c0304.png)
 [Contexto 8](../../assets/originals/bf9f22420fa22daf731b2156cbaf8a82750f91bb03e433476db21382f2aa420f.png)
 
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/632fd48d2525e636b46f2cfbe3327ec333e30f471986b8ec6148eaba5b9f6a35.png)
+
+```text
+marinho, [2026.12.19 13:06]
+sim
+
+melo, [2026.12.19 13:06]
+Ótimo
+
+ANELIZA RODRIGUES, [2026.12.19 13:06]
+Sim
+
+Agnalda, [2026.12.19 13:06]
+sim
+
+Luciana, [2026.12.19 13:06]
+Sim
+
+Djamila, [2026.12.19 13:06]
+ok
+
+Vânia, [2026.12.19 13:06]
+sim
+
+Andy, [2026.12.19 13:06]
+ok
+
+António Gomes, [2026.12.19 13:06]
+🚀🚀🚀
+
+Leticia, [2026.12.19 13:06]
+Sim
+
+João Morrão, [2026.12.19 13:06]
+BOM dia
+
+Maria, [2026.12.19 13:06]
+sim
+
+Bruno Ferreira, [2026.12.19 13:06]
+sim
+
+MORETTO, [2026.12.19 13:06]
+sim
+
+marylene, [2026.12.19 13:07]
+sim
+
+E Neto, [2026.12.19 13:07]
+sim
+
+TIMI, [2026.12.19 13:07]
+[ Foto ]
+
+TIMI, [2026.12.19 13:07]
+Se agora for responsável de uma equipa, pode consultar as informações dos membros da sua equipa, como no conteúdo desta imagem. A pode ajudar B: se B recrutar um parceiro com dispositivo T3 ou superior, B poderá ser promovido a S Elite e receber 300 USDT de recompensa, e você poderá receber 200 USDT de recompensa de apoio.
+
+TIMI, [2026.12.19 13:07]
+[ Foto ]
+
+TIMI, [2026.12.19 13:07]
+Se ajudar G, quando G continuar a recrutar um parceiro com dispositivo T4 ou superior, G poderá ser promovido a SS Elite, G poderá receber 1000 USDT de recompensa, e você poderá receber 500 USDT de recompensa de apoio.
+
+TIMI, [2026.12.19 13:08]
+[ Foto ]
+
+TIMI, [2026.12.19 13:08]
+Mas todos têm de ter muita atenção: tal como no conteúdo da imagem que marquei, se não quiserem ajudar os membros da vossa equipa, qualquer outra pessoa pode ajudá-los livremente. Independentemente de quem os ajudar, essa pessoa pode receber a recompensa de apoio.
+
+TIMI, [2026.12.19 13:08]
+As informações acima são sobre a recompensa de apoio por formação de equipa Elite. Prefere ajudar os membros da sua equipa ou prefere que sejam outras pessoas a ajudar os membros da sua equipa?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf9f22420fa22daf731b2156cbaf8a82750f91bb03e433476db21382f2aa420f.png)
+[Contexto 2](../../assets/originals/eae68dca2fadcaa0eb3e062b3f9563ca05e7af5ff96295933db0a992905cec32.png)
+[Contexto 3](../../assets/originals/48dee57d04a087d5f2e1d5d501c1c73f5e5677b50b8c5b51898a421d943a9ff5.png)
+[Contexto 4](../../assets/originals/0036d7367b494e6f2d4068a6d44ab53b6424fb48fe38b917b0b9db1b5b2b61ec.png)
+[Contexto 5](../../assets/originals/e2a6350489af3961641fa45775af9b8b4531a6b9c026b26640a4394f3db0ebc8.png)
+[Contexto 6](../../assets/originals/8d70953f0717c00b2968246dbb5f28142f97eb2d26b35e22df0a1b360d4a8b91.png)
+[Contexto 7](../../assets/originals/e24d2dcbad2613e9392b3316f5be24e5aefc6a104b349a90b22796914f826cd2.png)
+[Contexto 8](../../assets/originals/632fd48d2525e636b46f2cfbe3327ec333e30f471986b8ec6148eaba5b9f6a35.png)
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/695bf5915a0f346a93f665793a90e49beeec6e37f32d54f26fbdf6b6d3d2326a.png)
+
+```text
+TIMI, [2026.12.19 13:06]
+As informações acima são as recompensas que podem ser obtidas ao ser promovido a S Elite e SS Elite. Todos conseguem compreender?
+
+Jadhy, [2026.12.19 13:06]
+sim
+
+Patricia A, [2026.12.19 13:06]
+sim
+
+MJ Pires, [2026.12.19 13:06]
+sim
+
+César Pereira, [2026.12.19 13:06]
+sim
+
+Dafne Dantas, [2026.12.19 13:06]
+Sim
+
+Max, [2026.12.19 13:06]
+sim
+
+Fabinhosp, [2026.12.19 13:06]
+Sim
+
+Iolanda V., [2026.12.19 13:06]
+sim
+
+Jessica, [2026.12.19 13:06]
+sim
+
+João silva, [2026.12.19 13:06]
+sim
+
+Rafaela, [2026.12.19 13:06]
+Sim
+
+Gustavo Gomes, [2026.12.19 13:06]
+top
+
+figueira, [2026.12.19 13:06]
+sim
+
+Yolanda, [2026.12.19 13:06]
+sim
+
+Dias, [2026.12.19 13:06]
+sim
+
+Suelen, [2026.12.19 13:06]
+sim
+
+Araújo, [2026.12.19 13:06]
+sim
+
+Ana Cunha, [2026.12.19 13:06]
+sim
+
+Rodrigo Carvalho, [2026.12.19 13:06]
+Sim
+
+Neves, [2026.12.19 13:06]
+sim
+
+lorena, [2026.12.19 13:06]
+sim
+
+Angela Sousa, [2026.12.19 13:06]
+Sim
+
+mariocosta, [2026.12.19 13:06]
+Sim
+
+joão miguel, [2026.12.19 13:06]
+sim
+
+António Gomes, [2026.12.19 13:06]
+SIM
+
+Larisa, [2026.12.19 13:06]
+sim
+
+marie pierre, [2026.12.19 13:06]
+Oui
+
+Telma, [2026.12.19 13:06]
+ok
+
+Bruno Ribeiro, [2026.12.19 13:06]
+Sim
+
+Silva, [2026.12.19 13:06]
+sim
+
+Omar, [2026.12.19 13:06]
+Yes
+
+Braz, [2026.12.19 13:06]
+sim
+
+jhenifer, [2026.12.19 13:06]
+Sim
+
+Mariana, [2026.12.19 13:06]
+sim
+
+marinho, [2026.12.19 13:06]
+sim
+
+melo, [2026.12.19 13:06]
+Ótimo
+
+ANELIZA RODRIGUES, [2026.12.19 13:06]
+Sim
+
+Agnalda, [2026.12.19 13:06]
+sim
+
+Luciana, [2026.12.19 13:06]
+Sim
+
+Djamila, [2026.12.19 13:06]
+ok
+
+Vânia, [2026.12.19 13:06]
+sim
+
+Andy, [2026.12.19 13:06]
+ok
+
+António Gomes, [2026.12.19 13:06]
+🚀🚀🚀
+
+Leticia, [2026.12.19 13:06]
+Sim
+
+João Morrão, [2026.12.19 13:06]
+BOM dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/632fd48d2525e636b46f2cfbe3327ec333e30f471986b8ec6148eaba5b9f6a35.png)
+[Contexto 2](../../assets/originals/57b08890a5808e9d033508eeb718f7eb56ba4099f7770e78166b12a5d71e3b92.png)
+[Contexto 3](../../assets/originals/44eee56cde80d57338df2108ed3ad8c716df4d940f6c1630d3b63a3949319b09.png)
+[Contexto 4](../../assets/originals/3eeef087bdee280f535c6271e8164a8c137d1d64349a6832fec7fcefd1ae4394.png)
+[Contexto 5](../../assets/originals/b66b83ce5dceb9eddf86a2cd1e521e1438b10f9c0912b5a3aaeca3139fa0c9c7.png)
+[Contexto 6](../../assets/originals/0660b55e697fd282a343ef015c3adc116f7773885b449dd7938328f3b90988de.png)
+[Contexto 7](../../assets/originals/e2ac0f59f74db6307541362a89da4fd0dfbdcd0f574aa680daa18619f2dc33a7.png)
+[Contexto 8](../../assets/originals/695bf5915a0f346a93f665793a90e49beeec6e37f32d54f26fbdf6b6d3d2326a.png)
+
