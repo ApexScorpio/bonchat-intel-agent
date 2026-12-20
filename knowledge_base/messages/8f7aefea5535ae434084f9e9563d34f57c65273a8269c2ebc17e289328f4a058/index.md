@@ -6470,3 +6470,120 @@ não recebi
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/6a94dbde8a8c9dce719079433b1f6855e7138bad812aa241649ad36e729614be.png)
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/a951141148eb437ad7854c5621e18295cdd60fc69dc74a3fbe5d070aee7774b3.png)
+
+```text
+João Morrão, [2026.12.19 13:13]
+[ Foto ]
+
+Yolanda, [2026.12.19 13:13]
+[ Foto ]
+
+Cristina, [2026.12.19 13:13]
+[ Foto ]
+
+figueira, [2026.12.19 13:13]
+Eu nao fix levantamento
+
+Fabiano, [2026.12.19 13:13]
+[ Foto ]
+
+Mungongo, [2026.12.19 13:13]
+Eu não te ho
+
+joao, [2026.12.19 13:13]
+Não recebi
+
+Galyna, [2026.12.19 13:13]
+sim
+
+nunes, [2026.12.19 13:13]
+Muito bom amigo
+
+Ediney007, [2026.12.19 13:13]
+não recebi não
+
+Rosi Soares, [2026.12.19 13:13]
+ainda não recebi
+
+Dias, [2026.12.19 13:14]
+nao soli itei
+
+henrique, [2026.12.19 13:14]
+[ Arquivo : Captura de Tela 2026-12-19 à(s) 10.13.34.png ]
+
+Jacyra Sebastião, [2026.12.19 13:14]
+Não recebi nada
+
+godoi, [2026.12.19 13:14]
+Qual o código
+
+Selma Paz, [2026.12.19 13:14]
+Não recebi
+
+Mirik, [2026.12.19 13:14]
+ainda não
+
+TIMI, [2026.12.19 13:14]
+Número da sorte de hoje:  432519
+
+Número da sorte especial de hoje: xx.19=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+BleteMirik, [2026.12.19 13:14]
+não recebi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2928e61ad504c63a57b624a5a9ff044aa26f6022e151fd76a0b7c1ad72596146.png)
+[Contexto 2](../../assets/originals/846df5193b328f38bc41d73b42a1a8fb56bfeffbad56d0d27f67285008cdc777.png)
+[Contexto 3](../../assets/originals/8d085012b7c4dfa07bdca6906b0b87e17206cec598ce93bb1a776d478e328b67.png)
+[Contexto 4](../../assets/originals/64c769b6b76dcfb960e986af0922405f430fac926ac3430be631b4121de182ea.png)
+[Contexto 5](../../assets/originals/0ac1b8a0170ddd5934456357465b0292f84db6f880f0a44777d546df961f2cd6.png)
+[Contexto 6](../../assets/originals/e7d2c787f28e4a5c3c2b6c2d9e8fecc931ad430f0109cd67802405f6cefffde3.png)
+[Contexto 7](../../assets/originals/7ee7b0b88526d31280a7cf46a10f62ab5cd40b44c5cc9468fcb556c7df51f993.png)
+[Contexto 8](../../assets/originals/a951141148eb437ad7854c5621e18295cdd60fc69dc74a3fbe5d070aee7774b3.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/ad59611690994f0f733a618e11cb76e615e3567b3f08fa30adc4243ad968d1cc.png)
+
+```text
+Branca Correia, [2026.12.19 13:13]
+[ Foto ]
+
+Carol, [2026.12.19 13:13]
+[ Foto ]
+
+Sara 🇧🇷, [2026.12.19 13:13]
+[ Foto ]
+
+Sandra de Sá Pereira, [2026.12.19 13:13]
+Eu não recebi
+
+Azorianguy, [2026.12.19 13:13]
+[ Foto ]
+
+João Morrão, [2026.12.19 13:13]
+[ Foto ]
+
+Yolanda, [2026.12.19 13:13]
+[ Foto ]
+
+Cristina, [2026.12.19 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a951141148eb437ad7854c5621e18295cdd60fc69dc74a3fbe5d070aee7774b3.png)
+[Contexto 2](../../assets/originals/a780c085c9aaba9d61ad8633ce657b6eb35f001712b231bf73f3c9a0d64c670e.png)
+[Contexto 3](../../assets/originals/c9806395d43a972c9c90bc5c64d2949213ed39536bf2f5437c43070426b35141.png)
+[Contexto 4](../../assets/originals/d5ee86089ec870d69741c44f252fc07d1f9abdce35806a6d0cd1cebe19909759.png)
+[Contexto 5](../../assets/originals/e5520311e12de668d59f2f0aa2758e9f2212e9359a43bae24392e39a48341af2.png)
+[Contexto 6](../../assets/originals/99afe20de1479c66b01f57032ade089a98eaba94d985d09ab3efda1b93554df4.png)
+[Contexto 7](../../assets/originals/5fd163afc0e865741bf3cf553f7cc5486d45a480f672db268a956b6d46ed4859.png)
+[Contexto 8](../../assets/originals/ad59611690994f0f733a618e11cb76e615e3567b3f08fa30adc4243ad968d1cc.png)
+
