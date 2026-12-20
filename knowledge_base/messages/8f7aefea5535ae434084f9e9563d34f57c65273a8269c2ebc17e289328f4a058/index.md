@@ -7520,3 +7520,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/db52c1ae499abb122b6d2b1a58f5484ac83a296dbe9f79a434064ed7ce59c5cc.png)
 [Contexto 8](../../assets/originals/5cf1a79637738dba67f8611a9cd4e00dfe94940608ed33a8c0184a170e8eced2.png)
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/a1d17a1b033dfe5096d472cfb8aaf33be5114d21763c542505706600019a1966.png)
+
+```text
+Marquinhos95, [2026.12.19 12:43]
+Apoiamos James Vick
+
+murilo Teixeira, [2026.12.19 12:44]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.19 12:45]
+[ Foto ]
+
+Perseverança, [2026.12.19 12:45]
+Olá a todos! Sou a Perseverança.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior SS Elite!
+
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 872.5 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Célia, [2026.12.19 12:49]
+Parabéns 👏🏻👏🏻
+
+Nuno Rebelo, [2026.12.19 12:50]
+Bom dia e bom fim de semana TIMI'S ✨🪬🍀💫
+
+diego, [2026.12.19 12:50]
+Bom-dia timi
+
+Pedro, [2026.12.19 12:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5cf1a79637738dba67f8611a9cd4e00dfe94940608ed33a8c0184a170e8eced2.png)
+[Contexto 2](../../assets/originals/b3ca666ad959cb6c67fd10ccb2ba9d618fccc3710238f203dff37e81aa019223.png)
+[Contexto 3](../../assets/originals/cbba2e9c7a864e04a800086080f83636ce9b231bc7a96c07b9b81e3db0323120.png)
+[Contexto 4](../../assets/originals/975ea2a42c73e00278cc212ad2de8bc7bc64510a2ac9a9d2964a663764c22378.png)
+[Contexto 5](../../assets/originals/82a7e62995f0ca6ba657fe5a4a6ce0ba0b320d54422c824747bcfc0078efae3a.png)
+[Contexto 6](../../assets/originals/8642e6728778e050f6d0292df5721fb67874a52eb2baccc338a78c8239264e84.png)
+[Contexto 7](../../assets/originals/cdc19871653e5e443dec8486209cc4efbe13f19c327f1041d3ad19078f7ad8f0.png)
+[Contexto 8](../../assets/originals/a1d17a1b033dfe5096d472cfb8aaf33be5114d21763c542505706600019a1966.png)
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/aa8267e803c00a9ea401bc5c6986f4f73e7c7c9fd5aaa7cc77d4c0571dd9a13a.png)
+
+```text
+Dafne Dantas, [2026.12.19 12:34]
+[ Foto ]
+
+Almeida, [2026.12.19 12:35]
+Bom dia a todos
+
+Ribeiro, [2026.12.19 12:37]
+Olá a todos! Sou o E R
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite SS!
+
+Já acumulei um total de 1000 USDT em recompensas do Plano de Crescimento Elite SS.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite SS.
+
+💰 **Total de recompensas recebidas: 912.5 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Cattini, [2026.12.19 12:39]
+Bom dia ☘!
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano. 💥
+
+Ribeiro, [2026.12.19 12:42]
+Bom dia 🌞. Apoiamos o gestor James Vick a conquistar o prêmio de Gestor do ano 🏆🎖️
+
+ivone manjate, [2026.12.19 12:42]
+bom dia
+
+Infante, [2026.12.19 12:42]
+[ Foto ]
+
+Marquinhos95, [2026.12.19 12:43]
+Apoiamos James Vick
+
+murilo Teixeira, [2026.12.19 12:44]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.19 12:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a1d17a1b033dfe5096d472cfb8aaf33be5114d21763c542505706600019a1966.png)
+[Contexto 2](../../assets/originals/2010a851c8776ae700ba096a1dfe02972209ec42322bd50bc4ee8dbebe9ac413.png)
+[Contexto 3](../../assets/originals/7b19b2a29a9b9690a4647e78b80f25fd38d732c058653b3a68f2f3579a300b88.png)
+[Contexto 4](../../assets/originals/1b2cb48b520f2236722385e3c80e0bf6097f0566870788dd14c4577a2607e64b.png)
+[Contexto 5](../../assets/originals/de0358d2ef3ad95f8ab01847a38f20c7301e24a9c047b4a94d1ec575d547a469.png)
+[Contexto 6](../../assets/originals/d9574c3566c039208fddc89c9894af6e10fcf994667c6b17c9b93ee6e187de95.png)
+[Contexto 7](../../assets/originals/a2d1a63af0bd201edd9c136ffcdd75c204dbe48608f637b974d7c42bc0d2dc30.png)
+[Contexto 8](../../assets/originals/aa8267e803c00a9ea401bc5c6986f4f73e7c7c9fd5aaa7cc77d4c0571dd9a13a.png)
+
