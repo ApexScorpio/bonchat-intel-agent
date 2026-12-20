@@ -9216,3 +9216,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/57f34fdbe86f93cc136e38a55c71334ac1b78a661c8c2be312495d446eb0f977.png)
 [Contexto 8](../../assets/originals/6f972e8042390007b749c21f99ffc6a2ef28abd34991e2364a20d8fad21b15ab.png)
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/fd9293bfb1afb47a06f3cff573871c1fc4d405e2680cd2995aa41138118f5c32.png)
+
+```text
+Carlos Brandão, [2026.12.19 15:32]
+[ Foto ]
+
+Carlos Brandão, [2026.12.19 15:33]
+[ Foto ]
+
+Carlos Brandão, [2026.12.19 15:33]
+[ Foto ]
+
+Santiago, [2026.12.19 15:39]
+[ Foto ]
+
+Santiago, [2026.12.19 15:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f972e8042390007b749c21f99ffc6a2ef28abd34991e2364a20d8fad21b15ab.png)
+[Contexto 2](../../assets/originals/9bd6ee61ec1d71446702451645e3fa20972eeae77368c52d3ae34485a8431599.png)
+[Contexto 3](../../assets/originals/6880de5a5b0c2c817a6e427167c6af7bd0e6e372f5247fee098f35cbb3f481bb.png)
+[Contexto 4](../../assets/originals/7efca8e11a6e957cf5bdd5de0b5d6a6db3295e89e66e71d6750998c758db6c86.png)
+[Contexto 5](../../assets/originals/8601b013aba2c2742ea475986a533d5aa4dbe62eb39912efed8b6dbf3073a364.png)
+[Contexto 6](../../assets/originals/40fc4c6d2b22ba09ddca0d3eefc76d37d2b3d0a3ef98e01804e659acd0617265.png)
+[Contexto 7](../../assets/originals/bde5555687ac6a2426b3503731eca56b59d8586422f8820b8221790b4f22b198.png)
+[Contexto 8](../../assets/originals/fd9293bfb1afb47a06f3cff573871c1fc4d405e2680cd2995aa41138118f5c32.png)
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/faa99b5b97369e4370e4288084d1d304961a4698ebeee2e14478d35399467a5f.png)
+
+```text
+TIMI, [2026.12.19 15:25]
+[ Foto ]
+
+TIMI, [2026.12.19 15:25]
+📢 ESTÃO TODOS CONVIDADOS A PARTICIPAR DA NOSSA LIVE! 🚀
+
+Venham acompanhar, aprender, esclarecer dúvidas e ficar por dentro das novidades da TIMI!
+🎁 Participe e tenha também a possibilidade de ganhar bônus de resgate!
+📅 Segunda, quarta, sexta e sábado
+⏰ Às 16h05
+📺 Acesse nosso canal:
+https://youtube.com/@timiecomov?si=LmkaDVjAsMDr89NX
+💚 Contamos com a participação de todos! Compartilhe e convide seus parceiros!
+
+Carlos Brandão, [2026.12.19 15:26]
+Boa tarde a todos
+
+Carlos Brandão, [2026.12.19 15:27]
+[ Foto ]
+
+Aldegunda, [2026.12.19 15:31]
+[ Foto ]
+
+Carlos Brandão, [2026.12.19 15:32]
+[ Foto ]
+
+Carlos Brandão, [2026.12.19 15:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c728e0f58c4b949ed7edf0d39d324f0871c3df592d353764ce14b9e5b49da96d.png)
+[Contexto 2](../../assets/originals/d0651257aafb76104e10a24b2306bf281aec3d0685a8e043707540de5db91974.png)
+[Contexto 3](../../assets/originals/0bc3307aaafafd86893f04799f0a2d400943ae26a762d68024ce0794d06aa9fa.png)
+[Contexto 4](../../assets/originals/1d59f6c5854965655c5149819612c122091d3102877c6b4e62c3e3bc5c40f87c.png)
+[Contexto 5](../../assets/originals/4df172016fdda3d0238b7423cd8d72ed986d05aab2d28fccd53adbb341e13f4c.png)
+[Contexto 6](../../assets/originals/d23afdf7885ff37f324c988f07a82479367f07b14a6cc1af670ddfedc70faf47.png)
+[Contexto 7](../../assets/originals/02b073f571f4c8de15c3219fc212d6a1f57ca41de371ad93d0c1ef61f1a80e56.png)
+[Contexto 8](../../assets/originals/6aba3465b2dfcb623d04d61a5bc7a70a62df48f623d117aa97c6b8e08527b508.png)
+[Contexto 9](../../assets/originals/faa99b5b97369e4370e4288084d1d304961a4698ebeee2e14478d35399467a5f.png)
+
