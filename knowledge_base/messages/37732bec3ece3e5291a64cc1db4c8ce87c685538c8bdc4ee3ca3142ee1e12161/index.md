@@ -590,3 +590,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/05853e2bd090566d67391f31fb14983172188de7e6fbd8d483047d89aafa4eae.png)
 [Contexto 8](../../assets/originals/7d0c92262aab3489dcd1a0c3f1565955cb0bc4b56fcabcf881cef2c38d1cea0f.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/4197ba141c2ce88d30ab3e177438532a2b4d6d434a48840caf893c9e4bc1cbb1.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.19 18:26]
+[ Foto ]
+
+Nicoly Breve, [2026.12.19 18:55]
+Muito feliz com a minha equipe! Obrigada James e Timi🇧🇷💚
+
+Nicoly Breve, [2026.12.19 18:55]
+[ Foto ]
+
+Quintino, [2026.12.19 19:02]
+[ Foto ]
+
+Quintino, [2026.12.19 19:02]
+Obrigado James pelas recompensas do Gestor.
+
+Yolanda, [2026.12.19 19:06]
+[ Foto ]
+
+svitlana, [2026.12.19 19:08]
+[ Foto ]
+
+castanheira, [2026.12.19 19:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d0c92262aab3489dcd1a0c3f1565955cb0bc4b56fcabcf881cef2c38d1cea0f.png)
+[Contexto 2](../../assets/originals/4dc3efe5340b99f4a44192dd2acd575a01a161a9cd8d79e7f7390cbd43dde494.png)
+[Contexto 3](../../assets/originals/490f9df70a46d1ce1014a8f6e0cf09a0213ce722404b9cb5296bb78a71e14b9f.png)
+[Contexto 4](../../assets/originals/a25bdbc3922a3e3ec6bf5c731641e8962714402f1046bae392d7a69b9546cf5b.png)
+[Contexto 5](../../assets/originals/419094f8431eba968b66d043354e9d6ceff96afa7b5a60d02751eeb83647b3b4.png)
+[Contexto 6](../../assets/originals/00fd94558d099b81f0745f61c32b1722e18636d2b868266f03a1feb202afaaf5.png)
+[Contexto 7](../../assets/originals/67561dd0b834f5757a92976e07ec0b434d08921f9a1a008547c36fe9a46b882f.png)
+[Contexto 8](../../assets/originals/4197ba141c2ce88d30ab3e177438532a2b4d6d434a48840caf893c9e4bc1cbb1.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/40fdec85528a0e3d54077bab380633392a281dd7effbe61f135c609e014a3a6f.png)
+
+```text
+Infante, [2026.12.19 18:12]
+[ Foto ]
+
+Yolanda, [2026.12.19 18:15]
+[ Foto ]
+
+Yolanda, [2026.12.19 18:15]
+hoje em uma formação uma loja parceira comprou de imediato a T3
+quero agradecer a minha agente @liliana e ao meu gestor Theodore pela ajuda
+
+Lucena, [2026.12.19 18:17]
+[ Foto ]
+
+Bruna de Lima, [2026.12.19 18:24]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.19 18:26]
+[ Foto ]
+
+Nicoly Breve, [2026.12.19 18:55]
+Muito feliz com a minha equipe! Obrigada James e Timi🇧🇷💚
+
+Nicoly Breve, [2026.12.19 18:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4197ba141c2ce88d30ab3e177438532a2b4d6d434a48840caf893c9e4bc1cbb1.png)
+[Contexto 2](../../assets/originals/f6f61fbef6973d5cd3bd829b4f4ac93f892b51d1c941fc4dfce0e7a0d3534ebd.png)
+[Contexto 3](../../assets/originals/761f85a3e663ccbc25ad2a0e64aa6723c6d039a0b4be55ee2eed501d691d5e89.png)
+[Contexto 4](../../assets/originals/c429ba57df16cc0ec67d98cd2901f208f68cc18df9c9a1410c90a0433e71bb05.png)
+[Contexto 5](../../assets/originals/406f583fbe69c8ebba790b0e734c49653efe5a2953f0139ee63b9cbafcd9c01a.png)
+[Contexto 6](../../assets/originals/283b0d6f37e1ab0ad37ee7ff6780370dfba896b2e2f2ed38eb469763349cf4c3.png)
+[Contexto 7](../../assets/originals/1a5b08bad1bc34e34374fcc941be2fbdd75341b52d8ae89608212e4dd4b944b5.png)
+[Contexto 8](../../assets/originals/40fdec85528a0e3d54077bab380633392a281dd7effbe61f135c609e014a3a6f.png)
+
