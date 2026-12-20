@@ -1979,3 +1979,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6e5cc6ced6410734f746c63492ce2b30fb6e693c88fa0cb51d40c8bd0bd26bce.png)
 [Contexto 8](../../assets/originals/1e419b3e053dfaa11ffc285c6953543a553e7d84185744e73b3815592b92c07d.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/c8c811bc150282c0e303cb4614939a2535c5a0b75ab6c8f298050386035289b8.png)
+
+```text
+Lucy MArie, [2026.12.19 12:09]
+[ Foto ]
+
+renato, [2026.12.19 12:10]
+[ Foto ]
+
+Jvieira - Assistente, [2026.12.19 12:10]
+Reinicie a app TIMI Mall.
+Se continuar a não dar, envie mensagem à gestora Millie...
+
+TIMI Mall — Administrador, [2026.12.19 12:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 12:10]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 39.40% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Fernando, [2026.12.19 12:10]
+[ Foto ]
+
+Sofia, [2026.12.19 12:11]
+[ Foto ]
+
+luciana, [2026.12.19 12:12]
+Estou tentando investir,tenho os 100usdc na timi mall ,mais quando coloco pra investir não dá,dos que tenho saldo insuficiente
+
+Andréia, [2026.12.19 12:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e419b3e053dfaa11ffc285c6953543a553e7d84185744e73b3815592b92c07d.png)
+[Contexto 2](../../assets/originals/227941af43c35233fd912dd5dcff1776a4db26b4f3a09772c3ab4a2e35e983f3.png)
+[Contexto 3](../../assets/originals/47cf1e28b55cc136e3e3278705f93a01ef50c4a637e9213a8b9317fe97c0b022.png)
+[Contexto 4](../../assets/originals/7c84848527b558046d91169dfe4ae28b163a10146892e12a9784e9620e99744b.png)
+[Contexto 5](../../assets/originals/c5369acd087c9fc0baaafb7888c09dfcba793914076673c557dd2cd15d3f1de5.png)
+[Contexto 6](../../assets/originals/783701322ce554fc1f7927c89ba96f29b56ca044983b41e6dbaf827bcd5daf4a.png)
+[Contexto 7](../../assets/originals/2f411c7fd734034f166049199d5d9598da08561f7c084ef2551b7a1498d15325.png)
+[Contexto 8](../../assets/originals/c8c811bc150282c0e303cb4614939a2535c5a0b75ab6c8f298050386035289b8.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/257ba59a1c7ce950f5f3fceedc6401507fd4500797c17b9090e31dfe83de5d49.png)
+
+```text
+LLIMA, [2026.12.19 12:08]
+[ Foto ]
+
+LLIMA, [2026.12.19 12:08]
+o pacote de boas vindas aparece para mim, mas não consigo comprar
+
+Neca, [2026.12.19 12:08]
+estou na mesma situação
+
+Aldegunda, [2026.12.19 12:09]
+[ Foto ]
+
+Fernando, [2026.12.19 12:09]
+[ Foto ]
+
+Lucy MArie, [2026.12.19 12:09]
+[ Foto ]
+
+Lucy MArie, [2026.12.19 12:09]
+[ Foto ]
+
+renato, [2026.12.19 12:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc2c0d6bea6785cab85bd3cd633e214964eeba635acf9b39a63d0a1a7aa4aa8f.png)
+[Contexto 2](../../assets/originals/629c6c367b09552a9d1c7faaaaa88e2e4b4e2efcb29bcf99aa4b7515d0d28e09.png)
+[Contexto 3](../../assets/originals/a42320aaacf6d1bf7b169998e616ea22aebf32fce758a8a82e53cc1d92ff9adc.png)
+[Contexto 4](../../assets/originals/ff7e6a3f461de4f8769806603c0b30cdc5867b7e48698b3b14976c0313cb8925.png)
+[Contexto 5](../../assets/originals/adf2b3ad4af195e04938ebb059c7662802dee9af2dc71779025ead677cd02ddc.png)
+[Contexto 6](../../assets/originals/896e8b8b3ed8f9ae3c92939ff917c1baf863c396b0bfd80173c8d42f4be3d012.png)
+[Contexto 7](../../assets/originals/9f2eb335da87d5ae66bb84849b1ead02cc3b0ac0a611f308d63034962afa1958.png)
+[Contexto 8](../../assets/originals/257ba59a1c7ce950f5f3fceedc6401507fd4500797c17b9090e31dfe83de5d49.png)
+
