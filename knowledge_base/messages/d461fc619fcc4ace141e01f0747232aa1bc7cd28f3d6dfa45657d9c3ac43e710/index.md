@@ -5653,3 +5653,275 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2ef9f2176a9c840af8453f25ed425d4920834e22d9ede9c3e825ffa3b3feb6b0.png)
 [Contexto 8](../../assets/originals/2561a4f1c4099dab01c16b08ed8b8bde60767fc5d6610cea1a4bf2b8cbae369b.png)
 
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/275bf8b53f3a22e2fcdc7688eeb2719092d2dddbbbd10fa81dbc0d764b986ed9.png)
+
+```text
+Sonia, [2026.12.19 21:14]
+Laranja
+
+moreira, [2026.12.19 21:14]
+Laranja
+
+Cláudia, [2026.12.19 21:14]
+banana
+
+Suely Domingues, [2026.12.19 21:14]
+kiwi
+
+Tatarovska, [2026.12.19 21:14]
+kiwi em banana
+
+Miguel Libanio, [2026.12.19 21:14]
+😂
+
+Marcia Souza, [2026.12.19 21:14]
+Banana
+
+Sara, [2026.12.19 21:14]
+🥝
+
+mimi, [2026.12.19 21:14]
+Kiwi
+
+cabeça, [2026.12.19 21:14]
+banana
+
+Suely Domingues, [2026.12.19 21:14]
+banana
+
+maria quintinhas, [2026.12.19 21:14]
+kkkkk
+
+Sara, [2026.12.19 21:14]
+banana
+
+Leonor, [2026.12.19 21:14]
+Laranja
+
+Daisy, [2026.12.19 21:14]
+Que país produz esse kiwi?
+
+Sara, [2026.12.19 21:14]
+🤣
+
+cabeça, [2026.12.19 21:14]
+kivi
+
+Tatarovska, [2026.12.19 21:14]
+🤣
+
+Richar, [2026.12.19 21:14]
+jijiji
+
+Elizângela 0linda, [2026.12.19 21:14]
+melão
+
+Theodore, [2026.12.19 21:14]
+[ Foto ]
+
+Vanessa Cardoso, [2026.12.19 21:14]
+assim não tem piada
+
+Alice, [2026.12.19 21:14]
+banana
+
+Jorgedias, [2026.12.19 21:14]
+🤣
+
+cabeça, [2026.12.19 21:14]
+maçã
+
+Joana, [2026.12.19 21:14]
+maçã
+
+Rick, [2026.12.19 21:14]
+maçã
+
+Miguel Libanio, [2026.12.19 21:14]
+Maçã
+
+Salomé, [2026.12.19 21:14]
+maçã
+
+ANGELINA GOMEZ, [2026.12.19 21:14]
+Kiwi-banana
+
+Fábio, [2026.12.19 21:14]
+Maça
+
+Fabiana, [2026.12.19 21:14]
+maçã
+
+Cátia, [2026.12.19 21:14]
+maçã
+
+oliveira, [2026.12.19 21:14]
+maçã
+
+Guilherme, [2026.12.19 21:14]
+MAÇA
+
+MORETTO, [2026.12.19 21:14]
+Maçã
+
+Amadeu, [2026.12.19 21:14]
+abóbora
+
+mimi, [2026.12.19 21:14]
+Jajajajajajja🤧🤣
+
+Carlos, [2026.12.19 21:14]
+maçã
+
+Marcia Souza, [2026.12.19 21:14]
+Maçã
+
+Ferr.:, [2026.12.19 21:14]
+Maçã
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2401ba06f97be916cb6b52692fc540685853a300121b0d4751141f95a5fd0f85.png)
+[Contexto 2](../../assets/originals/fdde36cccbbe4e2ebaaaa96129e49707b5da261b8ee16c476d94bebb6b3901eb.png)
+[Contexto 3](../../assets/originals/5640ea2c98a807fc96e46da2cd80e0be5a5bfb22ffd98ed672a52ccc37eb916f.png)
+[Contexto 4](../../assets/originals/49b6f21565d6db9dd6597648c03c9a81379e16200207fcb1f4152bb36d00a9c1.png)
+[Contexto 5](../../assets/originals/dd1b4328d2363cb65a485aae5afeaa679ca94c31ce401c1ba39dbebd9c99a6fe.png)
+[Contexto 6](../../assets/originals/593c8e6e99a7cfbf25278e6af246fa1b21278ddf1c879393943fd93f98372232.png)
+[Contexto 7](../../assets/originals/88eb35b94f79738be8a1310549e57784668861a5e45d78ad5f3c6c626a9b7fe1.png)
+[Contexto 8](../../assets/originals/275bf8b53f3a22e2fcdc7688eeb2719092d2dddbbbd10fa81dbc0d764b986ed9.png)
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/db36ecb9175f1f04327a51a3b4f42e4b9166240336940b5868356ba3dd4cae6a.png)
+
+```text
+carla, [2026.12.19 21:14]
+🤣
+
+Ramos, [2026.12.19 21:14]
+banana
+
+Salomé, [2026.12.19 21:14]
+opá 😂😂😂
+
+Santana, [2026.12.19 21:14]
+banana
+
+Fábio, [2026.12.19 21:14]
+Malagueta
+
+MORETTO, [2026.12.19 21:14]
+😂😂
+
+Vanessa Cardoso, [2026.12.19 21:14]
+já ganhei
+
+cintia cortes, [2026.12.19 21:14]
+Banana
+
+mimi, [2026.12.19 21:14]
+Kivi
+
+RBP, [2026.12.19 21:14]
+Rato 😅
+
+Theodore, [2026.12.19 21:14]
+[ Foto ]
+
+Joana, [2026.12.19 21:14]
+banana
+
+Sara, [2026.12.19 21:14]
+kiwi
+
+Marcia, [2026.12.19 21:14]
+😂😂😂
+
+santos, [2026.12.19 21:14]
+kiwi
+
+Juvenil, [2026.12.19 21:14]
+laranja
+
+Pinto, [2026.12.19 21:14]
+banana com sabor a kiwi???
+
+Richar, [2026.12.19 21:14]
+banana (cambur)
+
+cala gamito, [2026.12.19 21:14]
+kiwi
+
+Leandro, [2026.12.19 21:14]
+bananai
+
+Ramos, [2026.12.19 21:14]
+fantuchada
+
+Sara, [2026.12.19 21:14]
+kiwi
+
+Tania Martins, [2026.12.19 21:14]
+banana kiwi 🤣
+
+Carlos Brandão, [2026.12.19 21:14]
+🤣🤣🤣
+
+Dália Da Silva, [2026.12.19 21:14]
+kiwui
+
+OC, [2026.12.19 21:14]
+Banana
+
+lopes, [2026.12.19 21:14]
+Banana
+
+David, [2026.12.19 21:14]
+banana
+
+Sonia, [2026.12.19 21:14]
+Laranja
+
+moreira, [2026.12.19 21:14]
+Laranja
+
+Cláudia, [2026.12.19 21:14]
+banana
+
+Suely Domingues, [2026.12.19 21:14]
+kiwi
+
+Tatarovska, [2026.12.19 21:14]
+kiwi em banana
+
+Miguel Libanio, [2026.12.19 21:14]
+😂
+
+Marcia Souza, [2026.12.19 21:14]
+Banana
+
+Sara, [2026.12.19 21:14]
+🥝
+
+mimi, [2026.12.19 21:14]
+Kiwi
+
+cabeça, [2026.12.19 21:14]
+banana
+
+Suely Domingues, [2026.12.19 21:14]
+banana
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/275bf8b53f3a22e2fcdc7688eeb2719092d2dddbbbd10fa81dbc0d764b986ed9.png)
+[Contexto 2](../../assets/originals/d3a830616097c8da4c63c36b5b8c4163a5643645a7265a1dbdc64cc1aeedcade.png)
+[Contexto 3](../../assets/originals/36d21e69575c90cb9920ffcc5c97f79b7e6c23d87ccdb2e4fe2873d641cfe8ac.png)
+[Contexto 4](../../assets/originals/0c5d9435ded085fdbd31d1c9ef8f9e821f3ef2f4e4d682ff62b8c20c8ac72b36.png)
+[Contexto 5](../../assets/originals/d4bfc54cb2d877931e8e1a33718aeec436547c22bf9052bf85d0679058972585.png)
+[Contexto 6](../../assets/originals/1ad9cb1877dd3a9cb3aaec5c2dfa5afe0d4deeeac3aae4bfed32e950878a952d.png)
+[Contexto 7](../../assets/originals/bf4f5a55d26c68185c7281bc836fe6755fae179bf706eb0d78257564f646c9e2.png)
+[Contexto 8](../../assets/originals/db36ecb9175f1f04327a51a3b4f42e4b9166240336940b5868356ba3dd4cae6a.png)
+
