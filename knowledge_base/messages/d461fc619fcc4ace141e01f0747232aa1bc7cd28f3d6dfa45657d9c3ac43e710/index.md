@@ -3455,3 +3455,239 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/65b0376714491956cbc9346bc057539d73c197071f92fbfdcc7cc0cd82989c5e.png)
 [Contexto 8](../../assets/originals/ebaff44e5897d359fe8b1382910e8811695db0d49916dd117155a52986027555.png)
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/be142351b865ab6f5760bb9343c237fb216d7e451b0ee8fd3fb31782bcad3fb4.png)
+
+```text
+Jacyra Sebastião, [2026.12.19 21:23]
+🤣🤣🤣🤣🤣🤣🤣🤣
+
+Guilherme, [2026.12.19 21:23]
+MELANCIA
+
+YARA VARELA, [2026.12.19 21:23]
+melancia
+
+Sara, [2026.12.19 21:23]
+abacate 🥑
+
+Marlon BRASIL, [2026.12.19 21:23]
+melancia
+
+Samuel jr, [2026.12.19 21:23]
+melancia
+
+Rick, [2026.12.19 21:23]
+mélãncia
+
+Gustavo Gomes, [2026.12.19 21:23]
+poxa assim nunca vamos acertar nada
+
+Tiago, [2026.12.19 21:23]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.19 21:23]
+😂😂😂 Theodore ganhou
+
+Guilherme, [2026.12.19 21:23]
+ceraja
+
+joao pedro, [2026.12.19 21:23]
+melacia
+
+Suely Domingues, [2026.12.19 21:23]
+melancia 🍉
+
+luiza, [2026.12.19 21:23]
+misericórdia! que confusão
+
+Daisy, [2026.12.19 21:23]
+Já está na conta verifica 😂
+
+Guilherme, [2026.12.19 21:23]
+abacate[
+
+Eva Horta, [2026.12.19 21:23]
+medronho
+
+Leandro, [2026.12.19 21:23]
+lichia
+
+Theodore, [2026.12.19 21:23]
+KKK
+
+Roque, [2026.12.19 21:23]
+medronho
+
+Dália Da Silva, [2026.12.19 21:23]
+lichia
+
+Sandra sousa, [2026.12.19 21:23]
+lichia
+
+matos, [2026.12.19 21:23]
+lichia
+
+Juvenil, [2026.12.19 21:23]
+lichia
+
+Sara, [2026.12.19 21:23]
+🤣🫣
+
+Tiago, [2026.12.19 21:23]
+kjj
+
+Roque, [2026.12.19 21:23]
+lichia
+
+Rhayssa, [2026.12.19 21:23]
+Medronho
+
+ligiapaulo, [2026.12.19 21:23]
+medronho
+
+Gisele, [2026.12.19 21:23]
+😁
+
+Laura, [2026.12.19 21:24]
+medronho
+
+Ligia, [2026.12.19 21:24]
+lichia
+
+Vanessa Cardoso, [2026.12.19 21:24]
+amora
+
+Dulce, [2026.12.19 21:24]
+Medronho
+
+roxana montes, [2026.12.19 21:24]
+🍐 pera
+
+Tatarovska, [2026.12.19 21:24]
+lichia
+
+Joana, [2026.12.19 21:24]
+lichia
+
+Fernanda, [2026.12.19 21:24]
+pera
+
+matos, [2026.12.19 21:24]
+😂
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ebaff44e5897d359fe8b1382910e8811695db0d49916dd117155a52986027555.png)
+[Contexto 2](../../assets/originals/2372e76128afd2382bf302eefded7f5be09b588f13ca0ef71ea84fae9d2ecc69.png)
+[Contexto 3](../../assets/originals/aac78e96d3044851d94826e4fa767dfc8e52b62ae8acd329b3408ed2bbaa1a7c.png)
+[Contexto 4](../../assets/originals/e1e705a6582ea3490aa6184d45a2a54ce8c411def6963a687d27d8963a9f857d.png)
+[Contexto 5](../../assets/originals/f9a2b03e85f494b547fda379d57b9284baff3856bcdf0ed987ab45127d46fcc8.png)
+[Contexto 6](../../assets/originals/85e165e95312d60c629e2ac4718e2fcd4aceb9e34d736763c4795c8c2b6c53d7.png)
+[Contexto 7](../../assets/originals/4b043b27ad5a58ac1cd9c72763d356d377451aeafb033c70c7cd3726ebaa1350.png)
+[Contexto 8](../../assets/originals/be142351b865ab6f5760bb9343c237fb216d7e451b0ee8fd3fb31782bcad3fb4.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/d35c9efeade333b1e9705f0e9d3e5cffe804f29c8952e8258615c707d7c1672c.png)
+
+```text
+Jacyra Sebastião, [2026.12.19 21:22]
+Cereja
+
+MORETTO, [2026.12.19 21:22]
+cereja rsss
+
+Dália Da Silva, [2026.12.19 21:22]
+abacate
+
+mimi, [2026.12.19 21:22]
+abacate
+
+kerollen Ramos, [2026.12.19 21:22]
+Abacate
+
+Theodore, [2026.12.19 21:22]
+😄😄
+
+Patrícia, [2026.12.19 21:22]
+toranja
+
+cris, [2026.12.19 21:22]
+kkkkkk perdida sem entender nada
+
+Sara, [2026.12.19 21:22]
+abacate
+
+Sílvia Diogo, [2026.12.19 21:22]
+banana
+
+Andrea Bispo, [2026.12.19 21:22]
+Abacate
+
+Sara, [2026.12.19 21:22]
+abacate
+
+Gilberto, [2026.12.19 21:22]
+[ Foto ]
+
+Schulthza Gomes, [2026.12.19 21:22]
+😁😁
+
+Sara, [2026.12.19 21:22]
+abacate 🥑🥑🥑🥑
+
+maria quintinhas, [2026.12.19 21:22]
+melan
+
+luiza, [2026.12.19 21:22]
+melancia
+
+Lorenzo, [2026.12.19 21:23]
+melancia
+
+Max, [2026.12.19 21:23]
+eu nem respondo😂😂😂
+
+santos, [2026.12.19 21:23]
+melancia
+
+Jacyra Sebastião, [2026.12.19 21:23]
+🤣🤣🤣🤣🤣🤣🤣🤣
+
+Guilherme, [2026.12.19 21:23]
+MELANCIA
+
+YARA VARELA, [2026.12.19 21:23]
+melancia
+
+Sara, [2026.12.19 21:23]
+abacate 🥑
+
+Marlon BRASIL, [2026.12.19 21:23]
+melancia
+
+Samuel jr, [2026.12.19 21:23]
+melancia
+
+Rick, [2026.12.19 21:23]
+mélãncia
+
+Gustavo Gomes, [2026.12.19 21:23]
+poxa assim nunca vamos acertar nada
+
+Tiago, [2026.12.19 21:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/be142351b865ab6f5760bb9343c237fb216d7e451b0ee8fd3fb31782bcad3fb4.png)
+[Contexto 2](../../assets/originals/e49a37901953938ce115ecfa0fd54ec772a148d9bc94eeb15f64f9759313ab5c.png)
+[Contexto 3](../../assets/originals/aef8e00d517c1edeffa3358afb4533c444d58696bda68908b83b9b9a9f532149.png)
+[Contexto 4](../../assets/originals/36910b1e0a9cbfc109bc04d3602f9a059271bef516da0a7c50f3234eeadf17e3.png)
+[Contexto 5](../../assets/originals/4e0012667ee4ae000280fee260e9018dc7e1352a04f1efdec3b6b2de16071a4f.png)
+[Contexto 6](../../assets/originals/9e3a97c98ee0a81798e8610d2f0ac10b80e032a2fe91b535a39e388b1a4bb0c5.png)
+[Contexto 7](../../assets/originals/3aa94afb426246ffa2e4be1785d460f06cfcadeb463e8a77dd05f8de3e723e94.png)
+[Contexto 8](../../assets/originals/d35c9efeade333b1e9705f0e9d3e5cffe804f29c8952e8258615c707d7c1672c.png)
+
