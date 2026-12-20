@@ -331,3 +331,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/947174ff149c461fb472443bd177dc97eacdf846f064a4650de4c1b034a8f9f7.png)
 [Contexto 8](../../assets/originals/797b053cd3111f71fb2398b3e6452f729c06106696ee8d7c413ab4bc7284e0af.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/6d234eec18b4881c52b216c1e0a05dba00df9ba664620b2e90109e08d4cfb58b.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.19 22:15]
+[ Foto ]
+
+Melissa, [2026.12.19 22:16]
+Olá a todos, sou a Melissa. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Natalie, [2026.12.19 22:18]
+[ Foto ]
+
+Natalie, [2026.12.19 22:18]
+[ Vídeo ]
+
+Natalie, [2026.12.19 22:18]
+[ Vídeo ]
+
+Natalie, [2026.12.19 22:18]
+✅✅✅🎉🎉🎉
+A Raquel, agente de nível 3 da equipa do Alexey, organizou e realizou com sucesso um encontro presencial em Lisboa, com a participação de 30 pessoas!
+
+Isto não só demonstra a excelente capacidade de organização e execução da Raquel, como também reflete o ambiente positivo e dinâmico da equipa — todos estão a expandir ativamente o negócio e a manter uma comunicação próxima.
+
+Lopes, [2026.12.19 22:18]
+boa noite
+
+alicealvescosta1010@gmail.com, [2026.12.19 22:19]
+Boa noite
+
+Manuela, [2026.12.19 22:21]
+Olá boa noite
+
+Yadav, [2026.12.19 22:21]
+[ Foto ]
+
+viana, [2026.12.19 22:22]
+Boa noite a todos
+
+Natalie, [2026.12.19 22:23]
+[ Vídeo ]
+
+Natalie, [2026.12.19 22:23]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/797b053cd3111f71fb2398b3e6452f729c06106696ee8d7c413ab4bc7284e0af.png)
+[Contexto 2](../../assets/originals/e6b391425a60b25fbf9eb9e0ce03be02d93837d0ef05af92dd1299b49827ae60.png)
+[Contexto 3](../../assets/originals/2cec1ee637cc39bfe7b4392d1e95cb2f4dda08e069236a417ccda117e64abae4.png)
+[Contexto 4](../../assets/originals/6782406ce0844629013b2b3f26c57eb8c1d5be26ecb02ebc40e815deb11db84c.png)
+[Contexto 5](../../assets/originals/78a2503de80246ae9f91b30eb2e182cf7211a8cd140f68c83b11c75eeaf5559b.png)
+[Contexto 6](../../assets/originals/cff77f5f05653361e082444c56c1c40c70f410597f82d766f55eab294a158ef4.png)
+[Contexto 7](../../assets/originals/b07e4548a93798e0ac005dc59a2b7918a638119ba01cb108776e6e3065f2043c.png)
+[Contexto 8](../../assets/originals/6d234eec18b4881c52b216c1e0a05dba00df9ba664620b2e90109e08d4cfb58b.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/4b63e0a0bb2736e637a2fca7750482ebd4d4eaabcef54997fbfaba9c3d15d0a6.png)
+
+```text
+Melissa, [2026.12.19 22:10]
+[ Foto ]
+
+Melissa, [2026.12.19 22:13]
+Consegui convidar o meu amigo para se juntar ao TIMI como parceiro. Ele tem o dispositivo T4, gera rendimentos e ainda recebeu o benefício de 5 dias de rendimentos do dispositivo T5.
+
+Fernando, [2026.12.19 22:13]
+❤️
+
+Fernando, [2026.12.19 22:13]
+[ Foto ]
+
+Melissa, [2026.12.19 22:14]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.19 22:15]
+[ Foto ]
+
+Melissa, [2026.12.19 22:16]
+Olá a todos, sou a Melissa. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Natalie, [2026.12.19 22:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/101fddb99fc2fffb8dd216808cb5f8c5e26d2f4fd4997d719e7196717d163202.png)
+[Contexto 2](../../assets/originals/1c5ba24871ee79d2a121680a2478967986119906319a00135a27f327147ebbc7.png)
+[Contexto 3](../../assets/originals/b9345c95786c0c0efb88fbb765304c2251a8729c76f2f58b72d9df00ac2bafac.png)
+[Contexto 4](../../assets/originals/5862cb3d3e7cfbc36d99dc21c6540a03166462a7c7a5769dfd0b393daa9b69ed.png)
+[Contexto 5](../../assets/originals/9ac28acd70e8e41d5e58f49119696cabe03b2477be6aeea5428cad251af0b6ca.png)
+[Contexto 6](../../assets/originals/637a2d42ed6637f8d3695860f652f81f03c3041487cf42af289c324505cbcedf.png)
+[Contexto 7](../../assets/originals/e3a9d2d9cd8a8e4c2740605d0e9c0b6de322a86af8469e39269854f5eadd9c9b.png)
+[Contexto 8](../../assets/originals/4b63e0a0bb2736e637a2fca7750482ebd4d4eaabcef54997fbfaba9c3d15d0a6.png)
+
