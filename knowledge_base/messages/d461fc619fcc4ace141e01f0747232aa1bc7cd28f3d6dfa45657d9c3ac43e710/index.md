@@ -6209,3 +6209,254 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6cd05eaa720b62492db47eef2a86f7a5d9cf102a42eab8ac410ecae7c0d37602.png)
 [Contexto 8](../../assets/originals/6350230f62d69dfb0110e663e52f8ef98669705d9669f7a25f7ee521881dca00.png)
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/9795f2ff67ae85d722a204c6db6c2066ad846841ab48fdb32cbcbb979b9b4e19.png)
+
+```text
+Carlos, [2026.12.19 21:13]
+banana
+
+Fabiana, [2026.12.19 21:13]
+banana
+
+Raiane Schlickmann, [2026.12.19 21:13]
+melão
+
+Rick, [2026.12.19 21:13]
+banana
+
+Lucas, [2026.12.19 21:13]
+banana
+
+Theodore, [2026.12.19 21:13]
+Adivinhem todos o que é isto. Quem acertar recebe 10 dólares de recompensa.
+
+cris, [2026.12.19 21:13]
+kkkkk
+
+Martins, [2026.12.19 21:13]
+banana
+
+Max, [2026.12.19 21:13]
+banana
+
+Sara, [2026.12.19 21:13]
+laranja
+
+maria quintinhas, [2026.12.19 21:13]
+banana
+
+cala gamito, [2026.12.19 21:13]
+banana
+
+Henriques Ferreira, [2026.12.19 21:13]
+banana
+
+Cátia, [2026.12.19 21:13]
+banana
+
+Amadeu, [2026.12.19 21:13]
+banana
+
+j.lopes, [2026.12.19 21:13]
+banana
+
+Sara, [2026.12.19 21:13]
+laranja
+
+Samuel jr, [2026.12.19 21:13]
+banana
+
+João Olívio, [2026.12.19 21:13]
+boa noite
+
+Da Silva, [2026.12.19 21:13]
+banana
+
+Gilberto, [2026.12.19 21:13]
+Banana
+
+Marcia, [2026.12.19 21:13]
+banana
+
+Nuno Alexandre, [2026.12.19 21:13]
+banana
+
+Nayane, [2026.12.19 21:13]
+Laranja
+
+Sara, [2026.12.19 21:13]
+laranja
+
+mimi, [2026.12.19 21:13]
+Bananas 🍌
+
+monteiro dos reis, [2026.12.19 21:13]
+banana
+
+Leandro, [2026.12.19 21:13]
+banana
+
+Guilherme, [2026.12.19 21:13]
+MAÇÃ
+
+Cido, [2026.12.19 21:13]
+essa laranja parece uma melancia kkk
+
+Agnalda, [2026.12.19 21:13]
+¿????
+
+Ramos, [2026.12.19 21:13]
+banana
+
+Nuno Soares, [2026.12.19 21:13]
+banana
+
+Pinto, [2026.12.19 21:13]
+Banana
+
+Miguel Libanio, [2026.12.19 21:13]
+Banana
+
+Dulce, [2026.12.19 21:13]
+Banana
+
+santos, [2026.12.19 21:13]
+banana
+
+Eva Horta, [2026.12.19 21:13]
+banana
+
+João Batista, [2026.12.19 21:13]
+banana
+
+Andrea Bispo, [2026.12.19 21:13]
+Banana
+
+ANGELINA GOMEZ, [2026.12.19 21:13]
+Banana plátano
+
+Carlos, [2026.12.19 21:13]
+CAMBUR
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c755930ff6b68aef3870d9fd328ad5d5ad9fbce68ee98f12605d7f99d9eb4e1.png)
+[Contexto 2](../../assets/originals/4300411f501b5e7934b94d3eac2f1d246d5d464be13805410540d6b88efdbb1f.png)
+[Contexto 3](../../assets/originals/c891b56de5de68d171857963ec1d6e7dbe98b49311042218e584f5f52d69be91.png)
+[Contexto 4](../../assets/originals/606ad40b826af7a49806cffd8d61f6204c3ddfdbea7192e4a3a8475478c13fe4.png)
+[Contexto 5](../../assets/originals/fff67a4101290d05a230a38d3c4df9cbf50d7e2061be6cc44af469c73d06028f.png)
+[Contexto 6](../../assets/originals/feee8553df9f462be6f0a8b7cfb743353f599323a1c626560b44fda3dbfc5f91.png)
+[Contexto 7](../../assets/originals/fa1956534261f97d4f0ef4b2ba0b02634813aae0ee9da3bfcad72ff03153a61b.png)
+[Contexto 8](../../assets/originals/9795f2ff67ae85d722a204c6db6c2066ad846841ab48fdb32cbcbb979b9b4e19.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/ae22dd6514e23413d002d490b126487b2992c4db9fd37f68d7d3d3c448ce4b5e.png)
+
+```text
+Sónia, [2026.12.19 21:12]
+tomate
+
+Laura, [2026.12.19 21:12]
+melão ou meloa
+
+Andrea Bispo, [2026.12.19 21:12]
+laranja.
+
+Theodore, [2026.12.19 21:12]
+[ Foto ]
+
+Mónica Pinheiro, [2026.12.19 21:12]
+🤣🤣🤣
+
+Guilherme, [2026.12.19 21:12]
+LARANJA DE MAIS
+
+Sara, [2026.12.19 21:12]
+laranja
+
+Marcia, [2026.12.19 21:12]
+😂😂😂
+
+Bruna, [2026.12.19 21:13]
+Laranja
+
+Sara, [2026.12.19 21:13]
+laranja 🍊
+
+Henriques Ferreira, [2026.12.19 21:13]
+como ? por chat?
+
+Liliana, [2026.12.19 21:13]
+banana
+
+Pedro Azevedo, [2026.12.19 21:13]
+banana
+
+oliveira, [2026.12.19 21:13]
+banana
+
+cris, [2026.12.19 21:13]
+laranja com melancia
+
+Alice, [2026.12.19 21:13]
+ameixas
+
+Vanessa Cardoso, [2026.12.19 21:13]
+banana
+
+Morais.H, [2026.12.19 21:13]
+banana
+
+MORETTO, [2026.12.19 21:13]
+Banana
+
+Sónia, [2026.12.19 21:13]
+banana
+
+Daisy, [2026.12.19 21:13]
+Não conheço esta laranja
+
+Gisele, [2026.12.19 21:13]
+banana
+
+Carlos Brandão, [2026.12.19 21:13]
+banana
+
+Carlos, [2026.12.19 21:13]
+banana
+
+Fabiana, [2026.12.19 21:13]
+banana
+
+Raiane Schlickmann, [2026.12.19 21:13]
+melão
+
+Rick, [2026.12.19 21:13]
+banana
+
+Lucas, [2026.12.19 21:13]
+banana
+
+Theodore, [2026.12.19 21:13]
+Adivinhem todos o que é isto. Quem acertar recebe 10 dólares de recompensa.
+
+cris, [2026.12.19 21:13]
+kkkkk
+
+Martins, [2026.12.19 21:13]
+banana
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e4d8aad382d08f03e8368c1a0116136229a6ca738274f7b2ba47bc7ef7867ad.png)
+[Contexto 2](../../assets/originals/726389ad4fe65785f52348e947f0a3a8e6c8aa39e20baad8355cba8944ecfab9.png)
+[Contexto 3](../../assets/originals/adf731400ae0da52090b0a23feb7432934b8e62ba8e8477abc1c025d92cd8060.png)
+[Contexto 4](../../assets/originals/b1b54365b7766ef96378e5d814099468873cbbafeee13b5241e5821cca815808.png)
+[Contexto 5](../../assets/originals/6a4538c59a89cd9a301ded193204e9c32a42748e3527785a9f01f7b6c7c4f77f.png)
+[Contexto 6](../../assets/originals/1e6df4f7e4c0505f6888de03a2e15c89dc4f3c1826e2b6a453dc805b3eda145c.png)
+[Contexto 7](../../assets/originals/21fbefb3f437879fce1077649156f02d2ff2f11c9feb45dc625d7d58f744dcca.png)
+[Contexto 8](../../assets/originals/ae22dd6514e23413d002d490b126487b2992c4db9fd37f68d7d3d3c448ce4b5e.png)
+
