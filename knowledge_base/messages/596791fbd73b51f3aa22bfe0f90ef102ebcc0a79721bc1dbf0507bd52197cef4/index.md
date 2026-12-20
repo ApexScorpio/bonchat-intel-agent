@@ -4889,3 +4889,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a2365978ac4120e59d1fc4ef4eb209cc9d3982d71a3dadc44cb3dce612886592.png)
 [Contexto 8](../../assets/originals/44d71ff50765b095b74572b69b8d9b5d76aa11c47ef70b4758765be7cbeaa200.png)
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/df9b5c70af5fc97ffdaa543a18fe859c6e1caa6388f547ee16c41653ac197009.png)
+
+```text
+carlos, [2026.12.19 14:46]
+[ Foto ]
+
+Túlio Vaz, [2026.12.19 14:47]
+Exatamente quando houver dúvidas é só colocálas todos discutimos em conjunto e o resultado é melhor
+
+carlos, [2026.12.19 14:47]
+[ Foto ]
+
+Miguel Santos, [2026.12.19 14:50]
+E depois de nos conhecermos pessoalmente ficamos mais familiarizados e a comunicação no grupo no futuro também será mais natural
+
+Célia, [2026.12.19 14:54]
+E se houver parceiros que vivam longe e não possam estar presentes o que se faz
+
+nunes, [2026.12.19 14:56]
+Boa tarde
+
+Túlio Vaz, [2026.12.19 14:56]
+Não faz mal podem aprender através do grupo e colocar as dúvidas ao gestor na hora
+
+nunes, [2026.12.19 14:56]
+muito top esses
+
+Miguel Santos, [2026.12.19 14:59]
+O importante é continuar a aprender tanto online como presencialmente há sempre ganhos
+
+ss, [2026.12.19 14:59]
+[ Foto ]
+
+Elaine, [2026.12.19 15:01]
+Estou a prestigiar o evento da parceira Raquel Raimundo!
+
+Elaine, [2026.12.19 15:01]
+[ Vídeo ]
+
+Elaine, [2026.12.19 15:01]
+Integração entre as equipas deixa a TIMI mais forte!
+
+Sonia, [2026.12.19 15:02]
+bom dia
+
+Célia, [2026.12.19 15:02]
+Também reparei que todos usam roupa do TIMI parece haver um grande espírito de equipa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/44d71ff50765b095b74572b69b8d9b5d76aa11c47ef70b4758765be7cbeaa200.png)
+[Contexto 2](../../assets/originals/39ba561f94b168c308b597701c7683f34d3471c9574c939469f807c29ddd889e.png)
+[Contexto 3](../../assets/originals/1a74e66369136800aab0c9e3204399baacc3c7fd53281e9f2fdacb5e8c23caa0.png)
+[Contexto 4](../../assets/originals/5fe14a5b410ab21cc8831bf004bac09f984cd84f192230cb8cbce3ae0e2c49c7.png)
+[Contexto 5](../../assets/originals/b04fa7cd87e808bbe55a7211b03f88f670ad48ff095a85f5563505f4ff914dbf.png)
+[Contexto 6](../../assets/originals/defada5449df100cd6edaa81b156f0d55d7049557a47b5c7a775dffee010b14c.png)
+[Contexto 7](../../assets/originals/3b093b3e91b93e15c8ea6c6a08624bfdf9ea7149c885d81d56e763c03849f114.png)
+[Contexto 8](../../assets/originals/df9b5c70af5fc97ffdaa543a18fe859c6e1caa6388f547ee16c41653ac197009.png)
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/a448ba33037be4ac0dc04991cf34f8b59900d460408c956864dc9e4681f27431.png)
+
+```text
+carlos, [2026.12.19 14:46]
+[ Foto ]
+
+carlos, [2026.12.19 14:46]
+[ Foto ]
+
+carlos, [2026.12.19 14:46]
+[ Foto ]
+
+carlos, [2026.12.19 14:46]
+[ Foto ]
+
+Túlio Vaz, [2026.12.19 14:47]
+Exatamente quando houver dúvidas é só colocálas todos discutimos em conjunto e o resultado é melhor
+
+carlos, [2026.12.19 14:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df9b5c70af5fc97ffdaa543a18fe859c6e1caa6388f547ee16c41653ac197009.png)
+[Contexto 2](../../assets/originals/db8c3ff303179bad533a3a7f942fffdfbf62063aed2b8e9e28f33ac2a289387e.png)
+[Contexto 3](../../assets/originals/b9a6e8acfbe714115100f6ca0936e105269acea77b53a579d8fbf96a94010d6a.png)
+[Contexto 4](../../assets/originals/52a640ba6592a42f814b12644c0700e16b587f4ada2aa27c7b4797ecb401e77c.png)
+[Contexto 5](../../assets/originals/692fb23a229893ff899d13c45a35043249acd5852a658ce6fd2954c966364a60.png)
+[Contexto 6](../../assets/originals/8ce67949bf493580f9f07dcda972a6efc9902624b672847aa131162a8912060a.png)
+[Contexto 7](../../assets/originals/744715522c82073f1ba636cce2933e0a08a6dbd605f6f4cb2672d6fbdae05a35.png)
+[Contexto 8](../../assets/originals/a448ba33037be4ac0dc04991cf34f8b59900d460408c956864dc9e4681f27431.png)
+
