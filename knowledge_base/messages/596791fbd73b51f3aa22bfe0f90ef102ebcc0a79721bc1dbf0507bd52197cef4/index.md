@@ -3721,3 +3721,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c86b0b3cf48d93864f3e1aee2c5269fdbee286bba09062b55156b89e456d09e0.png)
 [Contexto 8](../../assets/originals/b99f6fe62f9c4eb1972f1e0d0009c0070242d6470243fd6a3fbf324084839a1e.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/d93a49b04103bd3d97e24a5b92a89a957786b64dd60b6be730888ee987c7a74f.png)
+
+```text
+Graziele, [2026.12.19 16:13]
+[ Foto ]
+
+nunes, [2026.12.19 16:13]
+obrigado pela recompensa timi
+
+nunes, [2026.12.19 16:13]
+Força pessoa al não se pode parar
+
+Lucy MArie, [2026.12.19 16:13]
+[ Foto ]
+
+Gabriela, [2026.12.19 16:13]
+105324
+
+Correia, [2026.12.19 16:13]
+tirei 0.19
+
+Laura, [2026.12.19 16:13]
+0,79
+
+Santos, [2026.12.19 16:13]
+0.07
+
+Tiago, [2026.12.19 16:13]
+0.37
+
+Ana Cunha, [2026.12.19 16:13]
+Obrigada 0,51
+
+Túlio Vaz, [2026.12.19 16:13]
+[ Foto ]
+
+Aniger, [2026.12.19 16:13]
+0,04
+
+Correia, [2026.12.19 16:13]
+[ Foto ]
+
+Rosi Soares, [2026.12.19 16:13]
+0.72 obrigado
+
+melo, [2026.12.19 16:13]
+0’01 😬
+
+Jaime, [2026.12.19 16:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b99f6fe62f9c4eb1972f1e0d0009c0070242d6470243fd6a3fbf324084839a1e.png)
+[Contexto 2](../../assets/originals/3e967418104b95d1b0740a3ac2cf6ac09ed6286aa0ed6519df1632cd0846cb9f.png)
+[Contexto 3](../../assets/originals/1701d295a212fc3aa69a5090c614487dcd2bd4261c6943e38c7ac06f6cbd7a7b.png)
+[Contexto 4](../../assets/originals/94c2f68cbc7b29ae5c30dfd55ab728af3ed370230882026b7fb042b2b4aff37e.png)
+[Contexto 5](../../assets/originals/d7843f7f6a8e7a0eef87f52b845ebf2dc62f719a9ae45b6c79d53310b510d91d.png)
+[Contexto 6](../../assets/originals/9ec2b6493e3cbce47253358564216d055e4149345b03e28c8fd022e46ec5348f.png)
+[Contexto 7](../../assets/originals/fffbfe74a743e982285f099f7fadf2648eee34cacd0aa2dae3e2b596e8554156.png)
+[Contexto 8](../../assets/originals/d93a49b04103bd3d97e24a5b92a89a957786b64dd60b6be730888ee987c7a74f.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/92f51b4746ed6eb92cd5d980dfa93b4fe569c035c5aeb024315988f134dd8f07.png)
+
+```text
+Victória Alves ✨, [2026.12.19 16:12]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.19 16:12]
+105324
+
+Gabriela, [2026.12.19 16:12]
+105324
+
+Wilson, [2026.12.19 16:12]
+Ok
+
+Oliveira, [2026.12.19 16:12]
+0.08
+
+Correia, [2026.12.19 16:12]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.19 16:13]
+0.65 obrigada 💗
+
+Graziele, [2026.12.19 16:13]
+[ Foto ]
+
+nunes, [2026.12.19 16:13]
+obrigado pela recompensa timi
+
+nunes, [2026.12.19 16:13]
+Força pessoa al não se pode parar
+
+Lucy MArie, [2026.12.19 16:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d29b8ab2bb03edb7bf2bc7cf629b7d9819f41ec220b01c3f64e1405e68fd6978.png)
+[Contexto 2](../../assets/originals/58333aecb5026eb4b03a30578e7ffd45973f5dee449db004de6bdf6381ea39b2.png)
+[Contexto 3](../../assets/originals/d61433f8aee11794f9ae83a8fa78320fec6594608a9ed71e17b7c8aa8fefb0cd.png)
+[Contexto 4](../../assets/originals/425724c223694ee31aae1023d61e3f41329cdafc849ee46c924320add90ead20.png)
+[Contexto 5](../../assets/originals/39ea2af3759da0e164aff2646fbeaeee21571ab2adb02f2f6a3be56810ac331f.png)
+[Contexto 6](../../assets/originals/d53d7d80d65d68d653308ed572870fd106719339ae80a16e75b0680baf774815.png)
+[Contexto 7](../../assets/originals/3781dbf8de23dc079803e9c3f6a244de2e9786c6cfd8c9f6e702a87d81b905b9.png)
+[Contexto 8](../../assets/originals/92f51b4746ed6eb92cd5d980dfa93b4fe569c035c5aeb024315988f134dd8f07.png)
+
