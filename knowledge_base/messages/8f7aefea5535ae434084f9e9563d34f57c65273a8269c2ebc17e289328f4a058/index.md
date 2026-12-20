@@ -8887,3 +8887,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eff7bdbe52936e9003558cdab5f6f1a65679044d5a9983b093c3151eb870e491.png)
 [Contexto 8](../../assets/originals/341b3825506878396f9f1c6a5c62033a951ac3ce25b0c7523ff14bac712e2d0b.png)
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/59eb49769f48924f56186f3704f49712dac0b749377179bf6dff709db8b058ce.png)
+
+```text
+TIMI--NO.08, [2026.12.19 10:33]
+🧑‍💼 Gestor de Mercado todos os dias das 10h00 às 23h00
+
+🛎 Equipa Oficial todos os dias das 10h00 às 23h00
+
+👩‍💻 Apoio ao Cliente TIMI online 24 horas por dia de segunda a domingo
+
+📲 Conta oficial da equipa no BonChat Administrator
+
+🌍 Conta do Representante Oficial Europeu da TIMI no BonChat Jonathan01
+
+Para garantir um ambiente tranquilo durante a noite o grupo permanecerá em silêncio Todas as interações e respostas serão retomadas às 10h00 do dia seguinte
+
+Segue-se a lista de links oficiais da TIMI
+
+Designação social TIMI Sharing Technology Co Ltd
+Designação abreviada TIMI
+
+Site oficial da TIMI https://timivav.com
+
+Site oficial de consulta da licença MSB dos Estados Unidos https://www.fincen.gov/msb-state-selector
+Número da empresa TIMI 31000310065469
+
+Site oficial de consulta do Governo do Estado da Califórnia dos Estados Unidos https://bizfileonline.sos.ca.gov/search/business
+
+Site oficial de consulta do Governo de Hong Kong https://www.e-services.cr.gov.hk/
+
+Pesquisa TIMI SHARING TECHNOLOGY CO LTD
+
+Parceria de publicidade exterior da TIMI https://tinyurl.com/TIMI-Outdoorda
+
+Centro de experiência presencial da TIMI https://tinyurl.com/TIMI-Experience-Center
+
+Lojas parceiras da TIMI https://timivav.com/#/news/newss
+
+TIMI PDF https://9847232.top/
+
+TIMI Antifraude https://timiim.com/
+
+TIMI A Voz Da Confiança https://timiuss.com
+
+Media oficial da TIMI X Twitter https://x.com/TIMISHARED?s=20
+
+YouTube oficial da TIMI www.youtube.com/@TIMI-y9y
+
+Pesquisa no Google TIMI Sharing Technology Co Ltd
+
+Davi, [2026.12.19 10:33]
+exatamente... eu fiz o levantamento na terça e caiu na sexta-feira
+
+Luisa, [2026.12.19 10:34]
+ola bom dia
+
+Miguel Santos, [2026.12.19 10:35]
+Exatamente o TIMI é sempre muito pontual nunca atrasa o levantamento de ninguém
+
+Haian, [2026.12.19 10:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/341b3825506878396f9f1c6a5c62033a951ac3ce25b0c7523ff14bac712e2d0b.png)
+[Contexto 2](../../assets/originals/5daa314759419c32043eab27ed94783f912034e8b161e7fa8e150e16e78e5045.png)
+[Contexto 3](../../assets/originals/b3a7b51ae1657f02b2e34f47259ba132c57f1e913e313c6f72e7a9151dd0735d.png)
+[Contexto 4](../../assets/originals/09f66b4f9cdafd7d06b3d604259d97df62e6a8a47ea76e50e876a85d7f63839b.png)
+[Contexto 5](../../assets/originals/197a877b098050eeb015b017cc084cfba52aaf12efbda82a8ec33068d10d9d1d.png)
+[Contexto 6](../../assets/originals/fc1ca23ce0ee77d396bb300d5f971e3a1df1e2da031aba25c8a9bc6b2b5b1b09.png)
+[Contexto 7](../../assets/originals/62e4405543bbf1851544240654225c4d8a048c8dd3ac9ad69441f79ee4551bee.png)
+[Contexto 8](../../assets/originals/59eb49769f48924f56186f3704f49712dac0b749377179bf6dff709db8b058ce.png)
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/ad9966eb51b4baa23f57ea9dcb67c02af88d3c5dc0279d7f23154b8fae933a5e.png)
+
+```text
+ss, [2026.12.19 10:26]
+Olá a todos, sou a ss. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Miguel Santos, [2026.12.19 10:27]
+[ Vídeo ]
+
+REMO, [2026.12.19 10:27]
+bom dia
+
+Célia, [2026.12.19 10:29]
+Obrigado a todos pela ajuda eu nunca consigo lembrarme do horário do levantamento
+
+Paulinho Couto, [2026.12.19 10:32]
+De nada ficamos todos muito contentes por te poder ajudar
+
+Amadeu, [2026.12.19 10:32]
+Bom dia
+
+Paulinho Couto, [2026.12.19 10:32]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.19 10:33]
+🧑‍💼 Gestor de Mercado todos os dias das 10h00 às 23h00
+
+🛎 Equipa Oficial todos os dias das 10h00 às 23h00
+
+👩‍💻 Apoio ao Cliente TIMI online 24 horas por dia de segunda a domingo
+
+📲 Conta oficial da equipa no BonChat Administrator
+
+🌍 Conta do Representante Oficial Europeu da TIMI no BonChat Jonathan01
+
+Para garantir um ambiente tranquilo durante a noite o grupo permanecerá em silêncio Todas as interações e respostas serão retomadas às 10h00 do dia seguinte
+
+Segue-se a lista de links oficiais da TIMI
+
+Designação social TIMI Sharing Technology Co Ltd
+Designação abreviada TIMI
+
+Site oficial da TIMI https://timivav.com
+
+Site oficial de consulta da licença MSB dos Estados Unidos https://www.fincen.gov/msb-state-selector
+Número da empresa TIMI 31000310065469
+
+Site oficial de consulta do Governo do Estado da Califórnia dos Estados Unidos https://bizfileonline.sos.ca.gov/search/business
+
+Site oficial de consulta do Governo de Hong Kong https://www.e-services.cr.gov.hk/
+
+Pesquisa TIMI SHARING TECHNOLOGY CO LTD
+
+Parceria de publicidade exterior da TIMI https://tinyurl.com/TIMI-Outdoorda
+
+Centro de experiência presencial da TIMI https://tinyurl.com/TIMI-Experience-Center
+
+Lojas parceiras da TIMI https://timivav.com/#/news/newss
+
+TIMI PDF https://9847232.top/
+
+TIMI Antifraude https://timiim.com/
+
+TIMI A Voz Da Confiança https://timiuss.com
+
+Media oficial da TIMI X Twitter https://x.com/TIMISHARED?s=20
+
+YouTube oficial da TIMI www.youtube.com/@TIMI-y9y
+
+Pesquisa no Google TIMI Sharing Technology Co Ltd
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/59eb49769f48924f56186f3704f49712dac0b749377179bf6dff709db8b058ce.png)
+[Contexto 2](../../assets/originals/a0219123416c8c28fff590367974f90e601466c07238d9725021804b26e19650.png)
+[Contexto 3](../../assets/originals/9bc47454135546f0be8fa1d7c1fa2ccce378722398b97855fd86f447f659188e.png)
+[Contexto 4](../../assets/originals/bd91db217db3e556c67712d86cf107afde8f30a2ba02c38c4797657cb40a9a66.png)
+[Contexto 5](../../assets/originals/749b9dd21d9cf57ea39f2f19e469c18f5b18aeadaab355ba8c453eef35057937.png)
+[Contexto 6](../../assets/originals/087387ddd558ad8723ca8563bbb7941b646a0a7e4f3c7b042a6a27500ff9a0b2.png)
+[Contexto 7](../../assets/originals/07156345b53a8067aade09d71ff47170a1ed742d25782374994e9e54defc1475.png)
+[Contexto 8](../../assets/originals/ad9966eb51b4baa23f57ea9dcb67c02af88d3c5dc0279d7f23154b8fae933a5e.png)
+
