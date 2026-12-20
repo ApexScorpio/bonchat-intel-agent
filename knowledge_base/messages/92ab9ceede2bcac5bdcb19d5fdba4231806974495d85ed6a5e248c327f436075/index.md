@@ -2065,3 +2065,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9f2eb335da87d5ae66bb84849b1ead02cc3b0ac0a611f308d63034962afa1958.png)
 [Contexto 8](../../assets/originals/257ba59a1c7ce950f5f3fceedc6401507fd4500797c17b9090e31dfe83de5d49.png)
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/d97571d863a79b59057000af94ea449602d9cfb21907c69a737fae709a2d2e5c.png)
+
+```text
+luciana, [2026.12.19 12:04]
+[ Foto ]
+
+Túlio Vaz, [2026.12.19 12:05]
+[ Foto ]
+
+Belmira, [2026.12.19 12:05]
+[ Foto ]
+
+vieira, [2026.12.19 12:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 12:05]
+Precisa de ter 100 USDT preparados para poder comprar este pacote de boas-vindas para novos membros.
+
+Miguel Santos, [2026.12.19 12:06]
+[ Foto ]
+
+Neca, [2026.12.19 12:08]
+Este pacote de boas vindas é apenas para novos parceiros?
+
+LLIMA, [2026.12.19 12:08]
+[ Foto ]
+
+LLIMA, [2026.12.19 12:08]
+o pacote de boas vindas aparece para mim, mas não consigo comprar
+
+Neca, [2026.12.19 12:08]
+estou na mesma situação
+
+Aldegunda, [2026.12.19 12:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d9ec69015321bc78da43e2eda7ea695267d7351f2ce3c973ac246cbc2f7328c9.png)
+[Contexto 2](../../assets/originals/81082a20a107706519ce40b98c40dbc10d628d2b450ce9539ebb628421b1a246.png)
+[Contexto 3](../../assets/originals/a4896c4065df635998e8fce93d2ec316776849fb5ac7b2d39834109d3d123683.png)
+[Contexto 4](../../assets/originals/a250db047be4e19b3d31ddc293212c4115d7cea565e69e1a37441b971882cd9f.png)
+[Contexto 5](../../assets/originals/2bc0e7b963fafc5339cf4b8d7a3fdab55f474726a32c31aa1f2e50de9669560a.png)
+[Contexto 6](../../assets/originals/5829b26f91df1a97179ae8271f1888d966a15c9ed6f340f6a72dd74aee831fa0.png)
+[Contexto 7](../../assets/originals/7bc2edfdca895875c71d5dee859c08b5fa5250a8aaa4c9022dfff4b0485ed3ca.png)
+[Contexto 8](../../assets/originals/d97571d863a79b59057000af94ea449602d9cfb21907c69a737fae709a2d2e5c.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/43ac960a31b018510348a37827a695e3f376d9f5ded7517f4082a109ae72d28a.png)
+
+```text
+Inácio, [2026.12.19 12:01]
+[ Foto ]
+
+Brice Cunha, [2026.12.19 12:02]
+sou agente, porque que é 125.5?
+
+Paulinho Couto, [2026.12.19 12:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 12:03]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 12:03]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 18.76% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+luciana, [2026.12.19 12:04]
+Não consigo
+Comprar o pacote de boas vindas
+
+luciana, [2026.12.19 12:04]
+[ Foto ]
+
+Túlio Vaz, [2026.12.19 12:05]
+[ Foto ]
+
+Belmira, [2026.12.19 12:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d97571d863a79b59057000af94ea449602d9cfb21907c69a737fae709a2d2e5c.png)
+[Contexto 2](../../assets/originals/936e87713848194e0195c58752953a050aa23c6ae77d803414af6cbb295f51a1.png)
+[Contexto 3](../../assets/originals/7f483bf53c42ed0a7a5e05ce19c1929e8aade9954954d5460fc5b48e86302878.png)
+[Contexto 4](../../assets/originals/9b490f8626e0bff758c8893bb1603b2a5f87a9c952bd89c3e33c9fc0bd3cf694.png)
+[Contexto 5](../../assets/originals/f423d273ab9ee89b4552a704110dc12a3f55900a55064e06edd2ec8d61413626.png)
+[Contexto 6](../../assets/originals/933aaf3894ef21a117f680d1738bdcab5967ca18b4c64d9e58224589694718cb.png)
+[Contexto 7](../../assets/originals/e4365f66de6154a92970d39488ee011f963651486d070ca0542d78b7307338da.png)
+[Contexto 8](../../assets/originals/43ac960a31b018510348a37827a695e3f376d9f5ded7517f4082a109ae72d28a.png)
+
