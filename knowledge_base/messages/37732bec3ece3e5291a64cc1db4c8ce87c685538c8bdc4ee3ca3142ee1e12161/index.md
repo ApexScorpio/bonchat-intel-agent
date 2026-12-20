@@ -934,3 +934,148 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/75e88820961c73d409606282ed85111893744a95305046a2c049b70dc648d8bc.png)
 [Contexto 8](../../assets/originals/b1d6fb7620d7042216fc84f54fa022d989c0474c4cc954ccaaea3459501b8fca.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/d4ca0a4401a8eb295a4c9d81b1f81e0d680d9eab45395b4b819f12599206dca1.png)
+
+```text
+sampaio, [2026.12.19 11:32]
+[ Foto ]
+
+Gisele, [2026.12.19 12:13]
+Olá a todos! Sou a Gisele.
+
+Hoje, consegui ajudar o meu colega de equipa Thais a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Gisele, [2026.12.19 12:13]
+[ Foto ]
+
+Davi Martins, [2026.12.19 12:28]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano. 💥
+
+Moura, [2026.12.19 12:43]
+Apoiamos o gestor Theodore para conquistar o prémio de Melhor Gestor do Ano! 💪💪💪
+
+Perseverança, [2026.12.19 12:44]
+Olá a todos! Sou a Perseverança.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior SS Elite!
+
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 872.5 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+志丹, [2026.12.19 12:47]
+Olá a todos, sou o Dan.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado à minha convidadora Branca e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Branca Correia, [2026.12.19 12:49]
+👏👏👏
+
+Nuno Rebelo, [2026.12.19 12:50]
+Bom dia e bom fim de semana TIMI'S ✨🪬🍀💫
+
+Ferr.:, [2026.12.19 12:59]
+[ Foto ]
+
+Branca Correia, [2026.12.19 13:01]
+Olá a todos, sou a Branca.
+
+Hoje ajudei com sucesso o membro da minha equipa, a Dan, a subir a S Elite!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de elite! 💰
+
+Alex Novais, [2026.12.19 13:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b1d6fb7620d7042216fc84f54fa022d989c0474c4cc954ccaaea3459501b8fca.png)
+[Contexto 2](../../assets/originals/e80401251b09fce29fb8c34c1372f577ec67d045b43e52e187186cec26977ea5.png)
+[Contexto 3](../../assets/originals/1681ea5d26f5117f014cdca1e283a1a809705a1005a648ff4f1520654f101a19.png)
+[Contexto 4](../../assets/originals/d9081cfde641c7aa6f2f779102751c89278c5b6f9176e152b996b12cedb10607.png)
+[Contexto 5](../../assets/originals/affde9207882ea1fe6b05b968a6c7dc76320c3c00c28dd264567e3df6a2aa84e.png)
+[Contexto 6](../../assets/originals/901b8dd77522e4bce35bc10f4c9a87f55402df620f1db612bced1d0337b83899.png)
+[Contexto 7](../../assets/originals/3fe483083a8cd248c9b4a42550231c9d2954968fbaaa390401050433956fc7b2.png)
+[Contexto 8](../../assets/originals/d4ca0a4401a8eb295a4c9d81b1f81e0d680d9eab45395b4b819f12599206dca1.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/072a07774077262e7b3232d9314c32f362b078e1734b6aaeb6e4f80c2e0d8bdc.png)
+
+```text
+TIMI, [2026.12.19 11:05]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+Yolanda, [2026.12.19 11:05]
+[ Foto ]
+
+Yolanda, [2026.12.19 11:05]
+gestor Theodore 
+melhor gestor de 2026
+
+TIMI, [2026.12.19 11:06]
+[ Vídeo ]
+
+TIMI, [2026.12.19 11:06]
+🎉 🎉 🎉 O agente José, da equipa do gestor Theodore, participou no sorteio Elite e ganhou um iPhone 18 no valor equivalente a 2200 USDT.
+
+António Gomes, [2026.12.19 11:21]
+Recompensa de 100 USDT de suporte elite! ❤️
+Obrigado James, obrigado James Vick! 👏🏼
+
+António Gomes, [2026.12.19 11:21]
+[ Foto ]
+
+Thais, [2026.12.19 11:23]
+[ Foto ]
+
+Thais, [2026.12.19 11:23]
+Recompensa de 100 USDT de suporte elite! 
+Obrigado James❤️🥰
+
+gilliardsoares, [2026.12.19 11:25]
+[ Foto ]
+
+sampaio, [2026.12.19 11:32]
+[ Foto ]
+
+Gisele, [2026.12.19 12:13]
+Olá a todos! Sou a Gisele.
+
+Hoje, consegui ajudar o meu colega de equipa Thais a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Gisele, [2026.12.19 12:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4ca0a4401a8eb295a4c9d81b1f81e0d680d9eab45395b4b819f12599206dca1.png)
+[Contexto 2](../../assets/originals/7ace2fca3859739ceb931d2a1536b52b4bc482e005bb9dcd61fb00f7dc7fa7cd.png)
+[Contexto 3](../../assets/originals/66bbb869faf55266d8a7743bfe1c9f620d3a1787a128b9d9c599fd7c1291f40f.png)
+[Contexto 4](../../assets/originals/c2530fef73958a027e15991e25ecc15b2c4fee700f381a016bc04eb8bcf0cb38.png)
+[Contexto 5](../../assets/originals/84455e6151f5785ac5ef902c639ad872de6c9103e123dc9fa7bc5fdf9378e513.png)
+[Contexto 6](../../assets/originals/edf17738b5edc2fdb34bfd8058f7a642de4f7a43bec7bd6a2dc30035072f90c3.png)
+[Contexto 7](../../assets/originals/f3e2c890afd5ac33cd6d95f0f7485b68228abc85f333201510f8422c6c43eb22.png)
+[Contexto 8](../../assets/originals/072a07774077262e7b3232d9314c32f362b078e1734b6aaeb6e4f80c2e0d8bdc.png)
+
