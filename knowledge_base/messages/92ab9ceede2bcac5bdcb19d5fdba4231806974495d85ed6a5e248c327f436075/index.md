@@ -1000,3 +1000,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a98d615da17e742b461cc6ca0ff815cfe968fb9162fa1168e6c12622c4611b3a.png)
 [Contexto 8](../../assets/originals/653111ccf270f097e8cdfb2382e884573921bd1fe4887c94946a1532fda68e3b.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/0f5cd4bc5630f0246b7a8c0e2a43ab9872b3c8fb1839bda6605929df8fa0b38c.png)
+
+```text
+Cristina, [2026.12.19 20:01]
+[ Foto ]
+
+Rodrigo, [2026.12.19 20:01]
+Isso que é bonito
+
+Cristina, [2026.12.19 20:02]
+Investido com sucesso. Com ajuda do agente Nuno Ferreira
+
+Lucy MArie, [2026.12.19 20:02]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.19 20:02]
+❤️
+
+Patrícia Nogueira Timi, [2026.12.19 20:03]
+[ Foto ]
+
+Ana, [2026.12.19 20:03]
+[ Foto ]
+
+Sandra Filipa, [2026.12.19 20:03]
+[ Foto ]
+
+Miguel Santos, [2026.12.19 20:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/653111ccf270f097e8cdfb2382e884573921bd1fe4887c94946a1532fda68e3b.png)
+[Contexto 2](../../assets/originals/afc00652322d29acea694b46286874ccfdbb5dbf7b2173f8d216074f8fcf5cc6.png)
+[Contexto 3](../../assets/originals/8ec4e69be1be020b7573e3a0aef30cd65eab945b8f715d611973d439ad45b54c.png)
+[Contexto 4](../../assets/originals/db2990c567c8fc1111e3da05f9b323507103eb055a53b830b94d17d1008ab2da.png)
+[Contexto 5](../../assets/originals/eb3d5f82a6b5f06ea3e6bc6465a10d36171b2fb273fbed05abb261b12911c1ac.png)
+[Contexto 6](../../assets/originals/8ceb7eb1a50c82f35eb29329cdff97f1ba0848bc72c84282071f87097db4b2ec.png)
+[Contexto 7](../../assets/originals/f333a43770e6101fe31ede2fcbb937742d605a137e64fbc8e59533ff1306e677.png)
+[Contexto 8](../../assets/originals/0f5cd4bc5630f0246b7a8c0e2a43ab9872b3c8fb1839bda6605929df8fa0b38c.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/64e05eaf9822b38f2bdd6eaaf82bad31f6ab82d4ebf4a572471b89d78e1601fe.png)
+
+```text
+MiGo, [2026.12.19 19:36]
+Também já carreguei a conta da minha família. Daqui a pouco, às 20h00, compram o pacote de boas-vindas.
+
+TIMI Mall — Administrador, [2026.12.19 19:44]
+🚀🚀🚀 Atenção, parceiros: faltam 15 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+iris, [2026.12.19 19:46]
+[ Foto ]
+
+Lazara Duarte, [2026.12.19 19:50]
+Meu TIMi Mall não está abrindo,  mais alguém?
+
+TIMI Mall — Administrador, [2026.12.19 19:54]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+TIMI Mall — Administrador, [2026.12.19 19:56]
+timiykq.com 
+timicsn.com 
+timidsw.com 
+timiltz.com 
+
+
+Por favor, copia este link e abre-o no navegador do teu telemóvel; não cliques diretamente para entrar.
+
+TIMI Mall — Administrador, [2026.12.19 20:00]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+Cristina, [2026.12.19 20:01]
+[ Foto ]
+
+Rodrigo, [2026.12.19 20:01]
+Isso que é bonito
+
+Cristina, [2026.12.19 20:02]
+Investido com sucesso. Com ajuda do agente Nuno Ferreira
+
+Lucy MArie, [2026.12.19 20:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0f5cd4bc5630f0246b7a8c0e2a43ab9872b3c8fb1839bda6605929df8fa0b38c.png)
+[Contexto 2](../../assets/originals/9ae0d1753dd3326a74d76cb73e2ab22d8ad04b79c64e8db7d779958ac1a915c4.png)
+[Contexto 3](../../assets/originals/9b6db2b97353d5e1f1d4c4a61b147f5ca810d67ade1b99c658bcf175760a87ee.png)
+[Contexto 4](../../assets/originals/fe3c1277e745f04234d9026ec61134f63f466422f7ae16c0d8611a8fbb647dc6.png)
+[Contexto 5](../../assets/originals/369659cf6d016ea146412e3756bbd1d2673fb111b98a2c489a16c552f699ce93.png)
+[Contexto 6](../../assets/originals/a6fbf95bc31f8d86dd4738bd0e39a02529d6d5d98eb07b647c99b83c77fcb774.png)
+[Contexto 7](../../assets/originals/a8c200fa343169a15d0330e1f6527f1f6193adef4237417bd070cdfad4c4990e.png)
+[Contexto 8](../../assets/originals/64e05eaf9822b38f2bdd6eaaf82bad31f6ab82d4ebf4a572471b89d78e1601fe.png)
+
