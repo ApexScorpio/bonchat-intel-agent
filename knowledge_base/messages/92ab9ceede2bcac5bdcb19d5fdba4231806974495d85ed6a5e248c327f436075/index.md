@@ -1882,3 +1882,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d339a6878277c4f828cac9afcfc01397c495741a6a7bc130db9d98916a1a45ff.png)
 [Contexto 8](../../assets/originals/7fd7a8fc59a3f90d632dbeaca8b103edc03ae0f23ff277ad4542fd64998c4e99.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/6306ea5577d31c37cb27e3ae39921a051f7b75a093d99f431f72331eb3e15b2a.png)
+
+```text
+Gabriel, [2026.12.19 12:14]
+[ Foto ]
+
+luciana, [2026.12.19 12:15]
+Estou tentando investir,tenho os 100usdc na timi mall ,mais quando coloco pra investir não dá,dos que tenho saldo insuficiente
+
+Erick, [2026.12.19 12:15]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 12:16]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 12:16]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 68.12% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+Fernando, [2026.12.19 12:16]
+[ Foto ]
+
+Fernando, [2026.12.19 12:16]
+[ Foto ]
+
+Fernando, [2026.12.19 12:16]
+Ajudei 2 pessoas L1 a concluir a compra com sucesso.
+
+LLIMA, [2026.12.19 12:17]
+ja reiniciei a timi mall mas não consigo concluir o investimento
+
+juliana, [2026.12.19 12:17]
+👏👏👏👏👏
+
+LLIMA, [2026.12.19 12:17]
+Por favor qual o contato da gestora Millie?
+
+Anabela, [2026.12.19 12:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7fd7a8fc59a3f90d632dbeaca8b103edc03ae0f23ff277ad4542fd64998c4e99.png)
+[Contexto 2](../../assets/originals/8f7a662845687cccb5de1ad6fed681f3ce85d9a8f3893d5228c1ed5d98c110df.png)
+[Contexto 3](../../assets/originals/ccae7b3e6cfe2000b1e4334e406ce1c825d60c633fadf57bd6c58528caa389d6.png)
+[Contexto 4](../../assets/originals/176036d93fff734298190304baa3d66b788b56f2615cbe664591c61fc7ebcf93.png)
+[Contexto 5](../../assets/originals/abb861234899f28b10cd95216ad997eae7df5ec2a5f96d8aa62769f51eae1e6f.png)
+[Contexto 6](../../assets/originals/69fa2766021cdabaccce62e944955d63e647c01ef3c208e6ab664c7cf2dcbef3.png)
+[Contexto 7](../../assets/originals/5ee89fc3a2f30f87f2ca0e8bf90b33b9271540bfc47e60ae281a70980407e357.png)
+[Contexto 8](../../assets/originals/6306ea5577d31c37cb27e3ae39921a051f7b75a093d99f431f72331eb3e15b2a.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/1e419b3e053dfaa11ffc285c6953543a553e7d84185744e73b3815592b92c07d.png)
+
+```text
+Sofia, [2026.12.19 12:11]
+[ Foto ]
+
+luciana, [2026.12.19 12:12]
+Estou tentando investir,tenho os 100usdc na timi mall ,mais quando coloco pra investir não dá,dos que tenho saldo insuficiente
+
+Andréia, [2026.12.19 12:13]
+[ Foto ]
+
+Andréia, [2026.12.19 12:13]
+[ Foto ]
+
+Célia, [2026.12.19 12:13]
+[ Foto ]
+
+Gabriel, [2026.12.19 12:14]
+[ Foto ]
+
+luciana, [2026.12.19 12:15]
+Estou tentando investir,tenho os 100usdc na timi mall ,mais quando coloco pra investir não dá,dos que tenho saldo insuficiente
+
+Erick, [2026.12.19 12:15]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 12:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3db96dae52913992cda6f4dd34afc3c1134c37e63b9746f9d1cee704e554af26.png)
+[Contexto 2](../../assets/originals/a1b7b1155c1fb28b4e307725e002e5fcc3effffefef6b82b4058e492e3f360db.png)
+[Contexto 3](../../assets/originals/c4d96921f4f54e15d496e329d9783ad9d6828ce6c02bb05eb540d5abbc818879.png)
+[Contexto 4](../../assets/originals/20d3c9ea5bc2efa6084025683c06763ed96e268f8af1ba887419fd586e74d004.png)
+[Contexto 5](../../assets/originals/a61b8dfdb1e8e2dba88aba081a80e283b91406d0464a005cfe8bafd21c86987a.png)
+[Contexto 6](../../assets/originals/2b09e09ee200dce08436a764d86581d86a0ed8280a57ff4b37e3f4b564ef643b.png)
+[Contexto 7](../../assets/originals/6e5cc6ced6410734f746c63492ce2b30fb6e693c88fa0cb51d40c8bd0bd26bce.png)
+[Contexto 8](../../assets/originals/1e419b3e053dfaa11ffc285c6953543a553e7d84185744e73b3815592b92c07d.png)
+
