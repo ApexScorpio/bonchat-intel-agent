@@ -1194,3 +1194,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/341c60d9ac734b8567535f16ef0600ccf4b359fa7543e80b18108eba4f97d53a.png)
 [Contexto 8](../../assets/originals/5547d5dc0db15f29c647f9fe893fdb1f05bde89a5d4156f9fd1eb558bf9841c8.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/28fc2761e91b8f8777704dd63bfefa503dff601f7ce5ecf2c1e78b1923311448.png)
+
+```text
+Natalie, [2026.12.19 20:31]
+[ Foto ]
+
+Bermudo, [2026.12.19 20:31]
+[ Foto ]
+
+Vanessa, [2026.12.19 20:32]
+Olá a todos! Sou a Vanessa.
+
+Hoje, consegui ajudar o meu colega de equipa Ivo  Menezes a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+TIMI, [2026.12.19 20:34]
+[ Vídeo ]
+
+TIMI, [2026.12.19 20:34]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+Natalie, [2026.12.19 20:40]
+[ Foto ]
+
+Natalie, [2026.12.19 20:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5547d5dc0db15f29c647f9fe893fdb1f05bde89a5d4156f9fd1eb558bf9841c8.png)
+[Contexto 2](../../assets/originals/834ff683afe0cc290c398ddf5ce541128d629e4aa816724ec1d966557fa8a5e2.png)
+[Contexto 3](../../assets/originals/f64cce978f13aacbf3bcf0a136bc70a55418934d3f2221c9ef01b539bb7131c2.png)
+[Contexto 4](../../assets/originals/a7acbd48be844b00a35e8e4af22bd636dc5183bda899b2bae99be22a6ff55d78.png)
+[Contexto 5](../../assets/originals/ca249d3640181318fa6d3df8fea2a6dd0988838200e1eb7be36307ff1f0885e0.png)
+[Contexto 6](../../assets/originals/57b2eeda6dde9915198a63c1ac18a3f187d60a0c810e9d427ece4e849f0e071c.png)
+[Contexto 7](../../assets/originals/b47182588df714c5ecdd96759750fc294cbc201a66d5b68fdea1976c4bbea29c.png)
+[Contexto 8](../../assets/originals/28fc2761e91b8f8777704dd63bfefa503dff601f7ce5ecf2c1e78b1923311448.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/0e76480ea824d1f9fcfe8cc5ce76eb4ed7cd50c4049c796fd07434d166d8bac7.png)
+
+```text
+Pedro Cunha, [2026.12.19 20:26]
+[ Foto ]
+
+Pedro Cunha, [2026.12.19 20:27]
+Após a recruta de 2 L2
+
+Pedro Cunha, [2026.12.19 20:27]
+Recebi com sucesso a recompensa de suporte de elite
+
+TIMI--NO.08, [2026.12.19 20:28]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.19 20:28]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 20:28]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 20:28]
+✅✅✅🎉🎉🎉
+Gisele, agente de nível 3 da equipa do Alexey, organizou e realizou com sucesso um encontro presencial no Porto, com um total de 30 participantes!
+
+Isto não só demonstra a excelente capacidade de organização e execução da Gisele, como também reflete o bom ambiente da equipa, de expansão ativa e comunicação proativa.
+
+doces, [2026.12.19 20:29]
+[ Foto ]
+
+Natalie, [2026.12.19 20:31]
+[ Foto ]
+
+Bermudo, [2026.12.19 20:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb334ed4b4da51605016fd31b3b794ae15ae0576e04ae1eeadd431574b118529.png)
+[Contexto 2](../../assets/originals/2e9d203f5149396dcab275b28a0edb9732c6f612dac18d0c4407cae3c190b6ed.png)
+[Contexto 3](../../assets/originals/0ec4a581e7c12a32c072ed806c669a7bef0bbda242b39b102d039ad4a3f64009.png)
+[Contexto 4](../../assets/originals/46b43f76a901775fa7a0ff4187dafaaf1475ea8dde18927636a56ae507c359e1.png)
+[Contexto 5](../../assets/originals/3b4de9f972e6e9ede42645674efbe6964cb1dc860d27f07a33c4eee7d0a22c71.png)
+[Contexto 6](../../assets/originals/f80c1837fd69b780fbcbf4f5d442368b8074fb1b0c13833875c4790e3314a028.png)
+[Contexto 7](../../assets/originals/bc44e09b53fc7c783bae8b8e4ba8005423a40be665db495c9439bcde24d3cb62.png)
+[Contexto 8](../../assets/originals/0e76480ea824d1f9fcfe8cc5ce76eb4ed7cd50c4049c796fd07434d166d8bac7.png)
+
