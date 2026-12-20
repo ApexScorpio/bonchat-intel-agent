@@ -3279,3 +3279,179 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dbd8b52bbdac8c9eeffe388b3718688318faf8f8b30a550a0b14d0c935192885.png)
 [Contexto 8](../../assets/originals/cc3e22acb245d13821522ef043fdd10701c15c9f2f8b9717a8d68dad68a6394a.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/0e7b2d3e4d200ce9776d8b8df9aea5e813da7197af84a4156b5c9ac349971dee.png)
+
+```text
+fernanda, [2026.12.19 21:24]
+[ Foto ]
+
+Suely Domingues, [2026.12.19 21:24]
+morango 🍓
+
+Sílvia Diogo, [2026.12.19 21:24]
+bora
+
+ANGELINA GOMEZ, [2026.12.19 21:24]
+Morango
+
+pereira, [2026.12.19 21:24]
+Morango
+
+Jacyra Sebastião, [2026.12.19 21:24]
+Morango 🍓
+
+seven, [2026.12.19 21:24]
+abacate roxo
+
+mimi, [2026.12.19 21:24]
+morango
+
+AntonioBarreto, [2026.12.19 21:24]
+Morango 🍓
+
+monteiro dos reis, [2026.12.19 21:24]
+morango
+
+Andrea Bispo, [2026.12.19 21:24]
+lichia
+
+Jacyra Sebastião, [2026.12.19 21:24]
+Deve ser uva
+
+Tatarovska, [2026.12.19 21:24]
+morango
+
+Vady, [2026.12.19 21:24]
+[ Foto ]
+
+Lucília, [2026.12.19 21:24]
+👍
+
+Denis Cabral, [2026.12.19 21:24]
+[ Foto ]
+
+Gilberto, [2026.12.19 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0a0dc7eab5ba0d30a61136c06c517f698df22952cd840d658e2a5d2ffb2d22f.png)
+[Contexto 2](../../assets/originals/04a869ada1bd5986995176b784f897324ce7d5094ca47d2da2536edadbec4c13.png)
+[Contexto 3](../../assets/originals/c4d01f49632e3501cba2c09978c588000bd590b80e046d23477c6e88cb9dff23.png)
+[Contexto 4](../../assets/originals/54f90119cbe37a1770356919b49b2b9515e561528a8a3385e607f9ef333a90ac.png)
+[Contexto 5](../../assets/originals/fa7701c97d4e389a801c15d7fb6d40a1489156c2ae871434280bb2ddc950e602.png)
+[Contexto 6](../../assets/originals/69edd37d41a147165d30f4cd8f8365f1315d0e5f825ba8b9889c785a19124ee1.png)
+[Contexto 7](../../assets/originals/40d68a7c2a735863b90b71f7c0bcab6bfb932d8e1ed5a5ce8fbc9f0111a98bc5.png)
+[Contexto 8](../../assets/originals/0e7b2d3e4d200ce9776d8b8df9aea5e813da7197af84a4156b5c9ac349971dee.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/ebaff44e5897d359fe8b1382910e8811695db0d49916dd117155a52986027555.png)
+
+```text
+Rhayssa, [2026.12.19 21:23]
+Medronho
+
+ligiapaulo, [2026.12.19 21:23]
+medronho
+
+Gisele, [2026.12.19 21:23]
+😁
+
+Laura, [2026.12.19 21:24]
+medronho
+
+Ligia, [2026.12.19 21:24]
+lichia
+
+Vanessa Cardoso, [2026.12.19 21:24]
+amora
+
+Dulce, [2026.12.19 21:24]
+Medronho
+
+roxana montes, [2026.12.19 21:24]
+🍐 pera
+
+Tatarovska, [2026.12.19 21:24]
+lichia
+
+Joana, [2026.12.19 21:24]
+lichia
+
+Fernanda, [2026.12.19 21:24]
+pera
+
+matos, [2026.12.19 21:24]
+😂
+
+Theodore, [2026.12.19 21:24]
+Vamos jogar às adivinhas.
+
+Sílvia Diogo, [2026.12.19 21:24]
+medronho
+
+Andrea Bispo, [2026.12.19 21:24]
+Acerola ou cereja.
+
+Gilberto, [2026.12.19 21:24]
+[ Foto ]
+
+Lana, [2026.12.19 21:24]
+☺️
+
+luiza, [2026.12.19 21:24]
+morango
+
+Fábio, [2026.12.19 21:24]
+bora!
+
+Marlon BRASIL, [2026.12.19 21:24]
+morango
+
+Joana, [2026.12.19 21:24]
+bora
+
+Wesley, [2026.12.19 21:24]
+goiabada
+
+Dália Da Silva, [2026.12.19 21:24]
+vamos
+
+matos, [2026.12.19 21:24]
+morango
+
+Dulce, [2026.12.19 21:24]
+Morango
+
+fernanda, [2026.12.19 21:24]
+[ Foto ]
+
+Suely Domingues, [2026.12.19 21:24]
+morango 🍓
+
+Sílvia Diogo, [2026.12.19 21:24]
+bora
+
+ANGELINA GOMEZ, [2026.12.19 21:24]
+Morango
+
+pereira, [2026.12.19 21:24]
+Morango
+
+Jacyra Sebastião, [2026.12.19 21:24]
+Morango 🍓
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe7fdddf438bfca3de7031999278fb0d795c2cbcfa3b3b65aa94198fa48fa34d.png)
+[Contexto 2](../../assets/originals/8a04c77ac639f2e8ee1d4d9d83086b709f048121a651828cfc31a49ac31552b7.png)
+[Contexto 3](../../assets/originals/519fc71c4a2fb24964878d725a268bb26030d32305fcb642d33413b0f7e08e2b.png)
+[Contexto 4](../../assets/originals/53d65525819a8d33341958f8fb11e762af8577f7801c3b10edfbee0efe97d6b4.png)
+[Contexto 5](../../assets/originals/026b635b00606d575812109db83f4683f2f506f4c9d77b7ea271fffeead025a8.png)
+[Contexto 6](../../assets/originals/dff1f102040e9b230ff496d818ff7cabb426c3d3e0cc0adbe17141550a87d999.png)
+[Contexto 7](../../assets/originals/65b0376714491956cbc9346bc057539d73c197071f92fbfdcc7cc0cd82989c5e.png)
+[Contexto 8](../../assets/originals/ebaff44e5897d359fe8b1382910e8811695db0d49916dd117155a52986027555.png)
+
