@@ -363,3 +363,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0f6abf16ba0f4a8c3002cfdea5a4613ecdfc0b0c2eaded95e16611ca19f74f48.png)
 [Contexto 8](../../assets/originals/f18e014251d4ddc61b2c605b0d9ca7af80d4355d29a5c1fdbdd787561e16efd4.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/6dbab0c73b9962015bd5160457b6cee8028c525dad2034b785c72f8c8acbbbdd.png)
+
+```text
+seven, [2026.12.19 21:48]
+até amanhã langores
+
+Denis Cabral, [2026.12.19 21:48]
+🙌
+
+seven, [2026.12.19 21:48]
+[ Foto ]
+
+Andrea Bispo, [2026.12.19 21:49]
+Mantenha em segurança querida.
+
+maria quintinhas, [2026.12.19 21:49]
+o que e iso langoures
+
+Lana, [2026.12.19 21:49]
+🍎
+
+seven, [2026.12.19 21:49]
+😆😆😆
+
+Sílvia Diogo, [2026.12.19 21:49]
+😂😂😂😂😂😂
+
+Aliona, [2026.12.19 21:49]
+Eu conheço essa fruta quintinhas é pêra melão e muito boa
+
+Lana, [2026.12.19 21:50]
+🍐
+
+Eva Horta, [2026.12.19 21:50]
+Onde, Eva?
+aqui em Carcavelos desabou um temporal com água e até barulho 😳 🌧🌧🌧 no Algarve
+
+seven, [2026.12.19 21:50]
+langores quer dizer pessoal
+
+Aatrox, [2026.12.19 21:51]
+[ Foto ]
+
+Snejana, [2026.12.19 21:51]
+🍓
+
+Denis Cabral, [2026.12.19 21:51]
+[ Foto ]
+
+Denis Cabral, [2026.12.19 21:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3a361b2cf617cf446c30070a90bf4efb4a9e3c238cb011b91546e52df674bab.png)
+[Contexto 2](../../assets/originals/b842cedbc347d8a598b2bb27b26346490294b7d70c0e3ed22f096d301dd89a8c.png)
+[Contexto 3](../../assets/originals/ee844c201c8aa4c2fd90db29b034b4c8a5a5bc814f14d84cef7559b54b94f1c9.png)
+[Contexto 4](../../assets/originals/0899be34a0dda2c9fcbff9dda2390012b2f236c76c5e524bc3b4a7df4ce603b1.png)
+[Contexto 5](../../assets/originals/79ace1eae761a26f45e36d69acfe1a2126e3afeb57c4f018a1c0e547e0590c2d.png)
+[Contexto 6](../../assets/originals/3c43bb6baf6a142daf68ce893407e2f3598016047e7b01bf5acd383855f6ba5c.png)
+[Contexto 7](../../assets/originals/80b183eec54a60bd48e15178d591fd942d31c54861986e3003bcba053a8a46db.png)
+[Contexto 8](../../assets/originals/6dbab0c73b9962015bd5160457b6cee8028c525dad2034b785c72f8c8acbbbdd.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/521c58089c770db6ec77307410219704cff85d5d1d40b50705e9d6bae2091144.png)
+
+```text
+Sara, [2026.12.19 21:46]
+[ Foto ]
+
+Ramos, [2026.12.19 21:46]
+combinado
+
+Andrea Bispo, [2026.12.19 21:46]
+👍
+
+Sara, [2026.12.19 21:46]
+obg Theadoro 👍🏻
+
+Aliona, [2026.12.19 21:46]
+Obrigada Theodore até amanhã
+
+Pedro Azevedo, [2026.12.19 21:47]
+obrigado 🙏
+
+Denis Cabral, [2026.12.19 21:47]
+Onde, Eva?
+aqui em Carcavelos desabou um temporal com água e até barulho 😳 🌧🌧🌧
+
+Martins, [2026.12.19 21:47]
+obrigado theodore até amanhã a todos 😎
+
+Mari, [2026.12.19 21:47]
+👏👏
+
+maria quintinhas, [2026.12.19 21:47]
+[ Foto ]
+
+Denis Cabral, [2026.12.19 21:48]
+Acabaram as frutas do Theodore e a chuva se foi. 🤷‍♂️
+
+Leandro, [2026.12.19 21:48]
+boa noite até amanhã
+
+maria quintinhas, [2026.12.19 21:48]
+kkkkk
+
+Richar, [2026.12.19 21:48]
+😂😂
+
+serrano, [2026.12.19 21:48]
+boas noite até amanhã
+
+maria quintinhas, [2026.12.19 21:48]
+😂😂😂😂
+
+catia, [2026.12.19 21:48]
+boa noite ate amanha
+
+maria quintinhas, [2026.12.19 21:48]
+boa noite
+
+seven, [2026.12.19 21:48]
+até amanhã langores
+
+Denis Cabral, [2026.12.19 21:48]
+🙌
+
+seven, [2026.12.19 21:48]
+[ Foto ]
+
+Andrea Bispo, [2026.12.19 21:49]
+Mantenha em segurança querida.
+
+maria quintinhas, [2026.12.19 21:49]
+o que e iso langoures
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3bcc52ad74e5240e96af7740d0b7b767742ce863279a414bf7b5470216cdba47.png)
+[Contexto 2](../../assets/originals/061aa53896f7a66cced7f031790a59e24686f50c15a4edb8312b760f93876b8f.png)
+[Contexto 3](../../assets/originals/494802045e7ef6249936a5c6ee84a9bb6223ac476039d2829aa44ff9479a5588.png)
+[Contexto 4](../../assets/originals/583da902a691cddfbf137eb05970e0384910f1b88b2f6a8d302e340c36160bf4.png)
+[Contexto 5](../../assets/originals/bb1cb681af5f7a99aaa6aed0210fc661437204f3e3c3d445233df52b2e726012.png)
+[Contexto 6](../../assets/originals/94e42712f3a3d3eb8b4b492fc66fad0ca1391153111ccd42d9e197f22fa1b9e6.png)
+[Contexto 7](../../assets/originals/d7a512cd527eb6bec1ccb18424651947bb06655db53141fd2c8b74c17e916e8b.png)
+[Contexto 8](../../assets/originals/521c58089c770db6ec77307410219704cff85d5d1d40b50705e9d6bae2091144.png)
+
