@@ -1,0 +1,85 @@
+{
+  "raw_text": "TIMI--NO.08, [2026.12.19 22:34]\r\n[ Foto ]\r\n\r\nTIMI--NO.08, [2026.12.19 22:34]\r\n[ Vídeo ]\r\n\r\nTIMI--NO.08, [2026.12.19 22:34]\r\n[ Vídeo ]\r\n\r\nTIMI--NO.08, [2026.12.19 22:34]\r\n✅✅✅🎉🎉🎉\r\nO Quimberto, agente de nível 2 da equipa do Alexey, organizou e realizou com sucesso um encontro presencial em Bragança, com a participação de 30 pessoas!\r\n\r\nEste evento demonstrou plenamente a excelente capacidade de organização, execução e espírito de colaboração em equipa do Quimberto, e também proporcionou aos participantes a oportunidade de comunicar presencialmente, aprender e conhecer o TIMI.",
+  "raw_sha256": "5f65c3c7c11d14c8255a524f6b2cf89d7536d4318679525a57b092f3c3e5fdcc",
+  "native_headers": [
+    {
+      "author": "TIMI--NO.08",
+      "date": "2026-12-19",
+      "time": "22:34",
+      "offset": 0
+    },
+    {
+      "author": "TIMI--NO.08",
+      "date": "2026-12-19",
+      "time": "22:34",
+      "offset": 45
+    },
+    {
+      "author": "TIMI--NO.08",
+      "date": "2026-12-19",
+      "time": "22:34",
+      "offset": 91
+    },
+    {
+      "author": "TIMI--NO.08",
+      "date": "2026-12-19",
+      "time": "22:34",
+      "offset": 137
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    573,
+    614
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-NeWs",
+  "copied_at": "2026-12-20T06:55:44.818975",
+  "clipboard_owner_pid": 53636,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 5.10335629992187,
+      "frame_hash": "7b53ef31579d44741aa7975ba598f4fa3cf07b30b473b0339092baa139a764fd"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.2907406999729574,
+  "elapsed_seconds": 8.917570199817419,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "baf0764e5a0aa73aa33db00de9798d1ef8f1a1e03d49270770492a7dc5b57543",
+    "after_sha256": "baf0764e5a0aa73aa33db00de9798d1ef8f1a1e03d49270770492a7dc5b57543"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "7b53ef31579d44741aa7975ba598f4fa3cf07b30b473b0339092baa139a764fd",
+      "original_sha256": "785e85c636a557ede8ad0793a824a5aaf792bc61a69f4dbaeeffbb60f4f73842"
+    }
+  ],
+  "frame_hash": "7b53ef31579d44741aa7975ba598f4fa3cf07b30b473b0339092baa139a764fd",
+  "original_sha256": "785e85c636a557ede8ad0793a824a5aaf792bc61a69f4dbaeeffbb60f4f73842",
+  "scan_key": "4e658e5cb6849536fc4b919e2e665687a37f3e38e81bc270a10f3f2a6a76b06f",
+  "block_id": "d457f1621ac39e6ea3bc44bd95fffa4b94a31980b3d01cd91e79546038938649",
+  "context_images": [
+    {
+      "frame_hash": "7b53ef31579d44741aa7975ba598f4fa3cf07b30b473b0339092baa139a764fd",
+      "original_sha256": "785e85c636a557ede8ad0793a824a5aaf792bc61a69f4dbaeeffbb60f4f73842",
+      "image": "knowledge_base/assets/originals/785e85c636a557ede8ad0793a824a5aaf792bc61a69f4dbaeeffbb60f4f73842.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/785e85c636a557ede8ad0793a824a5aaf792bc61a69f4dbaeeffbb60f4f73842.png",
+  "context_image_kind": "conversation_screenshot"
+}
