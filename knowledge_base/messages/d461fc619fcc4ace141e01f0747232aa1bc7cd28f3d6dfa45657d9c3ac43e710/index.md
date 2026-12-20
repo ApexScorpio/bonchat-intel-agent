@@ -8998,3 +8998,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/afe7616e054b6559c360cfc1266eab1e6e7ef24f46725e8a56067c6e2a4778f4.png)
 [Contexto 8](../../assets/originals/3f43c1831d58df2c9e165b8586258ccc9eb5ac7f6162998109b3f06ea4082470.png)
 
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/1441cad5d3b7bc78f33018fa6dd9dde48c5363f9c31939fe3a18e80a3ec81e7c.png)
+
+```text
+ana martins, [2026.12.19 16:28]
+[ Vídeo ]
+
+ana martins, [2026.12.19 16:28]
+📌📌📌Depois de te juntares à TIMI, ser promovido a agente traz-te direitos de agente e também permite melhorar a gestão de equipa, a comunicação e a coordenação e a capacidade de organização, acumulando mais experiência para o teu crescimento pessoal. Mais importante ainda, o nosso rendimento aumenta significativamente.
+
+ana martins, [2026.12.19 16:28]
+[ Foto ]
+
+ana martins, [2026.12.19 16:28]
+📢 ESTÃO TODOS CONVIDADOS A PARTICIPAR DA NOSSA LIVE! 🚀
+
+Venham acompanhar, aprender, esclarecer dúvidas e ficar por dentro das novidades da TIMI!
+🎁 Participe e tenha também a possibilidade de ganhar bônus de resgate!
+📅 Segunda, quarta, sexta e sábado
+⏰ Às 16h05
+📺 Acesse nosso canal:
+https://youtube.com/@timiecomov?si=LmkaDVjAsMDr89NX
+💚 Contamos com a participação de todos! Compartilhe e convide seus parceiros!
+
+maria quintinhas, [2026.12.19 16:30]
+[ Foto ]
+
+maria quintinhas, [2026.12.19 16:30]
+mais um levantamento com suceso
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+🚀🚀🚀Convidamos todos os parceiros a visitar, aprender e trocar ideias no Centro de Experiência TIMI. No local, podem conhecer a equipa e as regras de participação; os parceiros que reúnam as condições da atividade têm ainda a oportunidade de participar na atividade de abrir envelopes e ganhar dinheiro em espécie. Convidamos também todos a trazer amigos interessados para conhecer e experimentar juntos!
+
+Diogo, [2026.12.19 16:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f43c1831d58df2c9e165b8586258ccc9eb5ac7f6162998109b3f06ea4082470.png)
+[Contexto 2](../../assets/originals/37f78e6d4c1a28c21cbd4bd3e84f899b80ebf664db0444689ed0c8425c99b752.png)
+[Contexto 3](../../assets/originals/f7634f6659a51d0de5e7e02e0352d5f13ec4b4b2d6247d89a42991005aa7b31e.png)
+[Contexto 4](../../assets/originals/a8780f91579fe53762fa405da51ee709f5e33915f8aa6ba2b7595d9e007553b0.png)
+[Contexto 5](../../assets/originals/21a0c7f0eaed09e85a53aad2effdc4b30c3ec4d97cf0c4109cfa4b59271c220c.png)
+[Contexto 6](../../assets/originals/6847ac442a668d7c6b3424d3453be5415597cbbf334083b50afc3e2a89e1a2cb.png)
+[Contexto 7](../../assets/originals/d9f5e30a58c5485dbcf9257dd895c9384dd8638e1445b8603818e27f41090e09.png)
+[Contexto 8](../../assets/originals/1441cad5d3b7bc78f33018fa6dd9dde48c5363f9c31939fe3a18e80a3ec81e7c.png)
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/3368f2263723c3fdc96a357695c323ba48be04b813a955a08306f101084b4855.png)
+
+```text
+ana martins, [2026.12.19 16:28]
+[ Foto ]
+
+ana martins, [2026.12.19 16:28]
+[ Vídeo ]
+
+ana martins, [2026.12.19 16:28]
+Através do jantar, todos podem conhecer a TIMI de forma mais aprofundada, partilhar experiências e reforçar a confiança numa conversa descontraída, explorando em conjunto novas direções para o desenvolvimento da equipa!
+
+ana martins, [2026.12.19 16:28]
+[ Foto ]
+
+ana martins, [2026.12.19 16:28]
+[ Foto ]
+
+ana martins, [2026.12.19 16:28]
+✨✨O Natal está quase a chegar! Já estão todos preparados para oferecer presentes de Natal aos vossos amigos? 🎄🎁
+
+ana martins, [2026.12.19 16:28]
+[ Vídeo ]
+
+ana martins, [2026.12.19 16:28]
+📌📌📌Depois de te juntares à TIMI, ser promovido a agente traz-te direitos de agente e também permite melhorar a gestão de equipa, a comunicação e a coordenação e a capacidade de organização, acumulando mais experiência para o teu crescimento pessoal. Mais importante ainda, o nosso rendimento aumenta significativamente.
+
+ana martins, [2026.12.19 16:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1441cad5d3b7bc78f33018fa6dd9dde48c5363f9c31939fe3a18e80a3ec81e7c.png)
+[Contexto 2](../../assets/originals/eef4db008d773676828985a00bebf78a119ad0fa51ef7ab47892bea47136c487.png)
+[Contexto 3](../../assets/originals/d242131f369370711390992ec1cb82f32005979efc0e997e66296cefa4f9e3db.png)
+[Contexto 4](../../assets/originals/2ccba4aa0dc4e7e8b00007b486057180c34ab788f1f4558b2667c233e3f040a0.png)
+[Contexto 5](../../assets/originals/01ad40702c07d66dbbb2979727271ebea5ae23cf9242805170cf36fff8493636.png)
+[Contexto 6](../../assets/originals/6122267b666dfeb61c39ad37b875cc25df4b45018cac6690574f38bdd27e10a3.png)
+[Contexto 7](../../assets/originals/ad78451bdccc48b257dd2da7fd1d517982b066461c8f872cb54a4e62dba1b5b3.png)
+[Contexto 8](../../assets/originals/3368f2263723c3fdc96a357695c323ba48be04b813a955a08306f101084b4855.png)
+
