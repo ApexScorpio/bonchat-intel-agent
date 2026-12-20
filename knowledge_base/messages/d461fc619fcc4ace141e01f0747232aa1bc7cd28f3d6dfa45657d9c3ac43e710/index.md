@@ -8435,3 +8435,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/284e8d68f9270d6f5eb2f9ec38ab599b9d813d05e7e7a268077a97027189bf3b.png)
 [Contexto 8](../../assets/originals/51aee6beeab860d78f1acae2cccc7d6063644a31c1dced446cde7b7376f7a21c.png)
 
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/4bc9dffcd98cccbd8c79f6e6d810032571641cc8f0e954511c73a96c94b1a9bd.png)
+
+```text
+TIMI, [2026.12.19 18:49]
+A excelente parceira Ivana organizou uma atividade de ❤️❤️❤️caridade dirigida às crianças carenciadas do Brasil.❤️❤️❤️
+
+Esta atividade não só levou ajuda concreta e calor às crianças, como também demonstrou o espírito dos parceiros da TIMI de assumir ativamente a responsabilidade social e de transmitir amor através de ações. Esperamos que mais parceiros prestem atenção e participem em atividades de caridade e bem-estar público, para que cada gesto de bondade se transforme numa força que ajuda os outros e retribui à sociedade!
+
+TIMI Mall — Administrador, [2026.12.19 18:59]
+🚀🚀🚀 Atenção, parceiros: faltam 1 horas para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Andrea Bispo, [2026.12.19 19:00]
+👏👏👏♥️
+
+pnoqq, [2026.12.19 19:16]
+[ Foto ]
+
+pnoqq, [2026.12.19 19:16]
+O meu amigo também já está pronto para comprar o pacote de boas-vindas às 20h00.
+
+Sandra Filipa, [2026.12.19 19:19]
+[ Foto ]
+
+Sandra Filipa, [2026.12.19 19:21]
+Convidei o meu colega a comprar o dispositivo T5 e a juntar-se ao TIMI, e ele ainda recebeu 7 dias de rendimentos do dispositivo T6. O meu amigo ficou muito contente, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+Sandra Filipa, [2026.12.19 19:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51aee6beeab860d78f1acae2cccc7d6063644a31c1dced446cde7b7376f7a21c.png)
+[Contexto 2](../../assets/originals/e59b5e936d32eb37df32be0fffaea723e74c08c27b2889f4d6bd949d15ef11bd.png)
+[Contexto 3](../../assets/originals/4e6e7c14bc266098d8c63dff41f080ca8443415277adc88cca7cfc883c1d3e76.png)
+[Contexto 4](../../assets/originals/36e9a2a6966122f471da1057f0dd47effa581b0743b8a71a7779d0f4ec8f9d14.png)
+[Contexto 5](../../assets/originals/e665815bc38df3a06434379b496d1272fe1f4e54e7caa653f643a49502a7236a.png)
+[Contexto 6](../../assets/originals/55f92b4caa2b0b2165e2f26999fceb367576cbc5f7a4b948fa8dff6a339f26ae.png)
+[Contexto 7](../../assets/originals/5cb45df803fb18686a5c161d4d392961af76b4366a10aaa18e1046ec73b04ac6.png)
+[Contexto 8](../../assets/originals/4bc9dffcd98cccbd8c79f6e6d810032571641cc8f0e954511c73a96c94b1a9bd.png)
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/e77986c21d39e5061524d83041e027bee4252958155edc9abc385f86e2cddea3.png)
+
+```text
+Mary, [2026.12.19 18:48]
+[ Foto ]
+
+Mary, [2026.12.19 18:48]
+Também já preparei tudo antecipadamente para a minha família comprar o pacote de boas-vindas às 20h00.
+
+Mariana Santos, [2026.12.19 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:49]
+[ Foto ]
+
+TIMI, [2026.12.19 18:49]
+[ Foto ]
+
+TIMI, [2026.12.19 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:49]
+A excelente parceira Ivana organizou uma atividade de ❤️❤️❤️caridade dirigida às crianças carenciadas do Brasil.❤️❤️❤️
+
+Esta atividade não só levou ajuda concreta e calor às crianças, como também demonstrou o espírito dos parceiros da TIMI de assumir ativamente a responsabilidade social e de transmitir amor através de ações. Esperamos que mais parceiros prestem atenção e participem em atividades de caridade e bem-estar público, para que cada gesto de bondade se transforme numa força que ajuda os outros e retribui à sociedade!
+
+TIMI Mall — Administrador, [2026.12.19 18:59]
+🚀🚀🚀 Atenção, parceiros: faltam 1 horas para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Andrea Bispo, [2026.12.19 19:00]
+👏👏👏♥️
+
+pnoqq, [2026.12.19 19:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4bc9dffcd98cccbd8c79f6e6d810032571641cc8f0e954511c73a96c94b1a9bd.png)
+[Contexto 2](../../assets/originals/ada92e346fe82988549743e9a57330b8c35922b0c71bbeeda3c54fd4ceccbcc4.png)
+[Contexto 3](../../assets/originals/feb4409e0336534ce5e6bcb54f029fa298784e2f976774d126739c23e005b66d.png)
+[Contexto 4](../../assets/originals/0c7196f6e4c379e603d224950df06bd862ef696f3919f9f91309981e61d72913.png)
+[Contexto 5](../../assets/originals/7518a2c95b4726b8a60460c7202babc72f2fa0fab154205c1f40f5e2af891448.png)
+[Contexto 6](../../assets/originals/b956f60328ea41e8fc076e5648d4647feed737f41c429d172ff74ea5b5653534.png)
+[Contexto 7](../../assets/originals/88b38734ba021109f77238b953918e4f1b026c0701a75dc6320a2ea62842c0a6.png)
+[Contexto 8](../../assets/originals/e77986c21d39e5061524d83041e027bee4252958155edc9abc385f86e2cddea3.png)
+
