@@ -4781,3 +4781,303 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/075b32b61330235e88def62dd70f5e57976bc7e206e1ba722a4dbb1c390266a3.png)
 [Contexto 8](../../assets/originals/efec4e433c35af99dee7e078d50f9485a6aa7358dcb599d11083b2dea771996a.png)
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/19ad958ccd7f2688c45d82a2273d0e43cf360751215039e01720fece46692061.png)
+
+```text
+cintia cortes, [2026.12.19 21:16]
+Pitaia diferente 🤣
+
+MORETTO, [2026.12.19 21:16]
+parece romã
+
+Sandra sousa, [2026.12.19 21:16]
+pitaia
+
+Eva Horta, [2026.12.19 21:16]
+pitaya com casca de maçã
+
+Miguel Libanio, [2026.12.19 21:16]
+Pitaia
+
+Andrea Bispo, [2026.12.19 21:16]
+maçã
+
+Sara, [2026.12.19 21:16]
+pitia
+
+Alberto, [2026.12.19 21:16]
+Pitada
+
+kawã, [2026.12.19 21:16]
+PITAIA
+
+Pedro Tomas, [2026.12.19 21:16]
+pitaya
+
+Sara, [2026.12.19 21:16]
+pitaia
+
+Alice, [2026.12.19 21:16]
+pitaia
+
+Ramos, [2026.12.19 21:16]
+ta engraçado hoje theodore
+
+kawã, [2026.12.19 21:16]
+PAPAIA
+
+santos, [2026.12.19 21:16]
+pitaia
+
+Dália Da Silva, [2026.12.19 21:16]
+pitaia
+
+Santana, [2026.12.19 21:16]
+pitaya
+
+Gonçalo, [2026.12.19 21:16]
+Pitaia
+
+Rick, [2026.12.19 21:16]
+pitaya
+
+Lucas, [2026.12.19 21:16]
+WTF 😒
+
+mimi, [2026.12.19 21:16]
+PITAIA
+
+joao pedro, [2026.12.19 21:16]
+pitaya
+
+Márcia Pereira, [2026.12.19 21:16]
+Pitaya
+
+Tiago, [2026.12.19 21:16]
+😂😂😂
+
+Gilberto, [2026.12.19 21:16]
+Pitaia
+
+Jacyra Sebastião, [2026.12.19 21:16]
+Essa pitaia está meio enganosa 🤣🤣🤣🤣
+
+Gustavo Gomes, [2026.12.19 21:16]
+desculpa ... no meio pode ser pitaia ... mas por fora é maçã
+
+luiza, [2026.12.19 21:16]
+pitaya camuflada de maçã
+
+Theodore, [2026.12.19 21:16]
+KKK
+
+Sara, [2026.12.19 21:16]
+🤣🤣MT engraçado
+
+Juvenil, [2026.12.19 21:17]
+pitaia kkkk
+
+Tatss, [2026.12.19 21:17]
+Maçã
+
+Rhayssa, [2026.12.19 21:17]
+Pitaya
+
+Alex Souza Colombo, [2026.12.19 21:17]
+pitaya
+
+matos, [2026.12.19 21:17]
+pitais
+
+moreira, [2026.12.19 21:17]
+Pitaia
+
+cabeça, [2026.12.19 21:17]
+maçã
+
+Gisele, [2026.12.19 21:17]
+😂
+
+Tatarovska, [2026.12.19 21:17]
+pitaya crusade com maçã 🤣
+
+matos, [2026.12.19 21:17]
+pitaia
+
+mimi, [2026.12.19 21:17]
+PITAIA
+
+jociel soares, [2026.12.19 21:17]
+pitaya
+
+Denis Cabral, [2026.12.19 21:17]
+fico com isso tbm. 🤪
+
+roxana montes, [2026.12.19 21:17]
+Maçã por fora e pitaia por dentro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/efec4e433c35af99dee7e078d50f9485a6aa7358dcb599d11083b2dea771996a.png)
+[Contexto 2](../../assets/originals/0acb30901d20af2a7687be4a8016b4ae369c7df723e831c9ffda1a86e9f23d20.png)
+[Contexto 3](../../assets/originals/1808fdad178d6d09f7fa13a32c01eeb9542e4214baa756656c5fed67e8616342.png)
+[Contexto 4](../../assets/originals/580a608266c3679f2e4117ffc65ff51e6bae9840483235545ff9e09345e7e822.png)
+[Contexto 5](../../assets/originals/fd8e71e956209ea6f80285b5b2678c7775c915a545ff03bd1eb02be7d35c9397.png)
+[Contexto 6](../../assets/originals/88910c69ed461ad8066333f548883f99911b871fea73f3d2155a4cb5575f0441.png)
+[Contexto 7](../../assets/originals/f29ad6ed10eed11e491de0452f230fb0c1283c37946f993ee418649fb2176a9b.png)
+[Contexto 8](../../assets/originals/19ad958ccd7f2688c45d82a2273d0e43cf360751215039e01720fece46692061.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/abfce5391d3435d0124c13bf4c5d4cbfadfa10adc8310d7668f6b10ef2c46b21.png)
+
+```text
+Sara, [2026.12.19 21:16]
+pitaia
+
+Marcia Souza, [2026.12.19 21:16]
+Pitaia
+
+costa, [2026.12.19 21:16]
+Kkk
+
+Leandro, [2026.12.19 21:16]
+pitaia
+
+Sara, [2026.12.19 21:16]
+pitaia
+
+Tania Martins, [2026.12.19 21:16]
+maçã pitaya
+
+Denis Cabral, [2026.12.19 21:16]
+laranja ou melaranja. 🙄
+talvez melancia ou larancia. 🤔
+
+Joana, [2026.12.19 21:16]
+maçã pitaya
+
+Samuel jr, [2026.12.19 21:16]
+pitaia
+
+Angela Sousa, [2026.12.19 21:16]
+Pitada
+
+cala gamito, [2026.12.19 21:16]
+pitaia
+
+Suely Domingues, [2026.12.19 21:16]
+pitaia
+
+Cido, [2026.12.19 21:16]
+pitaia
+
+luiza, [2026.12.19 21:16]
+pitaya
+
+Salomé, [2026.12.19 21:16]
+🤣🤣
+
+Tatarovska, [2026.12.19 21:16]
+maçã e dragon fruit
+
+Ediney007, [2026.12.19 21:16]
+maça
+
+ANGELINA GOMEZ, [2026.12.19 21:16]
+Pitaos
+
+cris, [2026.12.19 21:16]
+pitayacom maçã
+
+OC, [2026.12.19 21:16]
+Pitada
+
+Sara, [2026.12.19 21:16]
+pitia
+
+Tiago, [2026.12.19 21:16]
+Pitaia
+
+cabeça, [2026.12.19 21:16]
+pitaia
+
+Gisele, [2026.12.19 21:16]
+pitaia
+
+Márcia Pereira, [2026.12.19 21:16]
+Pitada
+
+RBP, [2026.12.19 21:16]
+Ah tah
+
+Laura, [2026.12.19 21:16]
+pitay
+
+ANGELINA GOMEZ, [2026.12.19 21:16]
+Pitaia
+
+Sara, [2026.12.19 21:16]
+pitaia
+
+Vanessa Cardoso, [2026.12.19 21:16]
+pitaia
+
+Marcia, [2026.12.19 21:16]
+ganhamos 15 dolares
+
+Ligia, [2026.12.19 21:16]
+pitaia
+
+Sara, [2026.12.19 21:16]
+pitaia
+
+cintia cortes, [2026.12.19 21:16]
+Pitaia diferente 🤣
+
+MORETTO, [2026.12.19 21:16]
+parece romã
+
+Sandra sousa, [2026.12.19 21:16]
+pitaia
+
+Eva Horta, [2026.12.19 21:16]
+pitaya com casca de maçã
+
+Miguel Libanio, [2026.12.19 21:16]
+Pitaia
+
+Andrea Bispo, [2026.12.19 21:16]
+maçã
+
+Sara, [2026.12.19 21:16]
+pitia
+
+Alberto, [2026.12.19 21:16]
+Pitada
+
+kawã, [2026.12.19 21:16]
+PITAIA
+
+Pedro Tomas, [2026.12.19 21:16]
+pitaya
+
+Sara, [2026.12.19 21:16]
+pitaia
+
+Alice, [2026.12.19 21:16]
+pitaia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/19ad958ccd7f2688c45d82a2273d0e43cf360751215039e01720fece46692061.png)
+[Contexto 2](../../assets/originals/cafe59a34387de35555f6841bb5b9574c2730c86ba3e39861cb951f116722376.png)
+[Contexto 3](../../assets/originals/22cca772a40df62500b04a28c15abe381aff94795a7a7bb8c848c79aa90fe42b.png)
+[Contexto 4](../../assets/originals/9af19afc0947fd2bd4c9601495059b61e4e0faa84eb364013a65ec14db89c027.png)
+[Contexto 5](../../assets/originals/cb78a5b483b7a12a38907a3cee59f321cf1592f052bc5694a7051aebf4074ea7.png)
+[Contexto 6](../../assets/originals/f8ba2ec1af6c47d470cce04da3b315e79557e7398bfe2a4bceed3217b7ad8ab2.png)
+[Contexto 7](../../assets/originals/8141869dc6abe7821ab54665be6a61686c9f644eb58d08351f882453001c66b9.png)
+[Contexto 8](../../assets/originals/abfce5391d3435d0124c13bf4c5d4cbfadfa10adc8310d7668f6b10ef2c46b21.png)
+
