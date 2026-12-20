@@ -1833,3 +1833,115 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d0cd76bd301c15df4245c53d888f31812c5ed96c1d9721377a1487e263a14623.png)
 [Contexto 8](../../assets/originals/e96b1c5fbf826a763b626a46fd7b49dfead0129decd094ee81dbcd4c6a368760.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/d48163da219c2e32f775c8f4d1126dd2258e941a0425c1c6f139b23bc510ee07.png)
+
+```text
+MiGo, [2026.12.19 19:35]
+[ Foto ]
+
+MiGo, [2026.12.19 19:36]
+Também já carreguei a conta da minha família. Daqui a pouco, às 20h00, compram o pacote de boas-vindas.
+
+Miguel, [2026.12.19 19:42]
+Os membros da equipa já estão prontos para comprar o pacote de boas-vindas às 20h00. 👏👏👏👏👏👏
+
+Márcio Santos, [2026.12.19 19:43]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 19:44]
+🚀🚀🚀 Atenção, parceiros: faltam 15 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+iris, [2026.12.19 19:46]
+[ Arquivo : 20261219_194437.mp4 ]
+
+doces, [2026.12.19 19:47]
+[ Vídeo ]
+
+doces, [2026.12.19 19:47]
+❤️❤️❤️A excelente parceira Ivana organizou uma atividade de caridade dirigida às crianças carenciadas do Brasil.❤️❤️❤️
+
+Esta atividade não só levou ajuda concreta e calor às crianças, como também demonstrou o espírito dos parceiros da TIMI de assumir ativamente a responsabilidade social e de transmitir amor através de ações. Esperamos que mais parceiros prestem atenção e participem em atividades de caridade e bem-estar público, para que cada gesto de bondade se transforme numa força que ajuda os outros e retribui à sociedade!
+
+Pedro Tomas, [2026.12.19 19:47]
+muito obrigado, ele é o melhor Gestor do ano
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e96b1c5fbf826a763b626a46fd7b49dfead0129decd094ee81dbcd4c6a368760.png)
+[Contexto 2](../../assets/originals/a18031d1411a21981575e76d6ac21acc2a0cc0449a763ddd9cadb86122d97e32.png)
+[Contexto 3](../../assets/originals/a83bd7361af740029d902499de66025cd2cb2b54b8e5fe2fd82c47153a95168b.png)
+[Contexto 4](../../assets/originals/4c3f2671eb6b6b60ac8194ece02fb3de6529068ac8afcd26b58dcee5274b19e0.png)
+[Contexto 5](../../assets/originals/12ad9de44ecce12d9817e782f537e21801a1187b149d19580e0e2a4152ad928c.png)
+[Contexto 6](../../assets/originals/b8415ab45cb424ea1b7e0b5379e5c651a0ecc0dbc356d8eec3f251bbb0a83fd1.png)
+[Contexto 7](../../assets/originals/0c2a85159db45b73c8a40d02e4c61fdabbd6ad53e6c47930675db1996b0f6b90.png)
+[Contexto 8](../../assets/originals/d48163da219c2e32f775c8f4d1126dd2258e941a0425c1c6f139b23bc510ee07.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/88cdfb9c86fed916d1ef616c071620519194ab696d9034861af8a1586ac11850.png)
+
+```text
+Pedro Tomas, [2026.12.19 19:29]
+Olá a todos! Sou a Pedro Tomás.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigado ao meu Líder Santiago e gestor Theodore! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Selma Paz, [2026.12.19 19:30]
+[ Foto ]
+
+Natalia, [2026.12.19 19:31]
+[ Foto ]
+
+Natalia, [2026.12.19 19:31]
+Na minha opinião, o Theodore merece ganhar este prémio porque é um líder que sabe motivar, apoiar e unir as pessoas. Está sempre presente, transmite confiança e demonstra dedicação ao que faz. Para mim, ser um bom gestor não é apenas alcançar resultados, mas também saber valorizar as pessoas e ajudá-las a crescer. E é isso que vejo no Theodore. Por tudo isso, considero que merece ser reconhecido como o Melhor Gestor do Ano! 👏🏆❤️
+
+Lanoria, [2026.12.19 19:34]
+❤️❤️❤️
+
+Lanoria, [2026.12.19 19:34]
+[ Foto ]
+
+MiGo, [2026.12.19 19:35]
+[ Foto ]
+
+MiGo, [2026.12.19 19:36]
+Também já carreguei a conta da minha família. Daqui a pouco, às 20h00, compram o pacote de boas-vindas.
+
+Miguel, [2026.12.19 19:42]
+Os membros da equipa já estão prontos para comprar o pacote de boas-vindas às 20h00. 👏👏👏👏👏👏
+
+Márcio Santos, [2026.12.19 19:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e53e9078d4bb1325b4023744fbedae7615dad9b6dfd3d4326d79144f3a304e51.png)
+[Contexto 2](../../assets/originals/23909112455e16653fffdcf479e71a8b672dd8387fd09979aee38f7233cf0152.png)
+[Contexto 3](../../assets/originals/568b67182b55404f0dee8a151cf59a728fb847e9eae0ca8267ae5613b3a69ce9.png)
+[Contexto 4](../../assets/originals/f054c223aad2ae70f9bee0683c54bbbbe9c95ddc6cd680ae45c830c96fc298a2.png)
+[Contexto 5](../../assets/originals/2587ba79813dad5f93882d5aadf7049cc14d161ae826afc49f685b1373254247.png)
+[Contexto 6](../../assets/originals/f61143b716f60965dfbafb8bad5c765ed9539e45f2158b19eac4a0e28c8401de.png)
+[Contexto 7](../../assets/originals/21f34869bcaffa58fcbd530bdf5ce82226511ccf7d509ff9f78fe5d027581f2b.png)
+[Contexto 8](../../assets/originals/88cdfb9c86fed916d1ef616c071620519194ab696d9034861af8a1586ac11850.png)
+
