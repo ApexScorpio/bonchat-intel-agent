@@ -7309,3 +7309,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3bb5f810f2f350f9576b30c7be11db6843a8ca540d25ab8c6485b825fc735b7e.png)
 [Contexto 8](../../assets/originals/3ee52b8b166c98539368e9021f99039612c99373833e7d26ab5063b2a6b58e13.png)
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/a37628bf8c66ab876903fa1d0127a22ee3535f69913ae9edbdab4c000b818595.png)
+
+```text
+Jessica, [2026.12.19 13:01]
+boa tarde
+
+Lucas, [2026.12.19 13:01]
+boa tarde
+
+TIMI, [2026.12.19 13:01]
+Hoje e amanhã, muitos parceiros estarão provavelmente em casa a descansar, certo? Mas também sei que haverá certamente muitos parceiros a aproveitar o fim de semana para se ajudarem a ganhar um rendimento extra. Agora vou partilhar convosco algumas formas.
+
+TIMI, [2026.12.19 13:02]
+Primeiro, podemos aproveitar o fim de semana para levar os nossos amigos ou os novos membros da equipa a visitar o Centro de Experiência TIMI mais próximo ou, através dos contactos fornecidos pelo gestor, encontrar-nos com outras equipas que têm bicicletas, para experimentar as bicicletas partilhadas.
+
+TIMI, [2026.12.19 13:02]
+[ Foto ]
+
+TIMI, [2026.12.19 13:02]
+Quando leva 3 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 50 USDT.
+Quando leva 5 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.19 13:04]
+[ Foto ]
+
+TIMI, [2026.12.19 13:04]
+[ Foto ]
+
+TIMI, [2026.12.19 13:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f17e0e4187084155657858428194116418a82fe30bc9bd83fc95d3f791559038.png)
+[Contexto 2](../../assets/originals/05daba2f34ac422f0a5ee092792a10c95ce2a76c131bceaf2a0f32f528fb433d.png)
+[Contexto 3](../../assets/originals/823787eacf39dcab576f3a83896d801b3986ab0ec21a7ab6864d4bfbc79fbaaf.png)
+[Contexto 4](../../assets/originals/8042ab0ce618a3ae7b0c6afcf814937e8462686c1a40d0d79e4ca3a2847f3d30.png)
+[Contexto 5](../../assets/originals/f55191f2d711c1f63b0380b284e545861202a3f0bd0567dea65e031d70382699.png)
+[Contexto 6](../../assets/originals/015432d5db0da0aba7a3a1b01b72c96e98a82c81e77c5b57a817d73752233095.png)
+[Contexto 7](../../assets/originals/30c36c10408ee184b9cbba199431c1d138eb1c5535eb08ece28147a92f7b28a8.png)
+[Contexto 8](../../assets/originals/a37628bf8c66ab876903fa1d0127a22ee3535f69913ae9edbdab4c000b818595.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/d64bcb7d73bb13769db4102950038da76b0c51155834831bb059d096ca069140.png)
+
+```text
+Hugo Valério Assistente, [2026.12.19 12:59]
+[ Foto ]
+
+Vaneide, [2026.12.19 12:59]
+parabéns
+
+Sandra Pereira, [2026.12.19 12:59]
+[ Foto ]
+
+Marilda, [2026.12.19 13:00]
+Apoio o gestor James Vick, para conquistar o prémio de Melhor Gestor do Ano!. 🏆🎖️💪
+
+Dias, [2026.12.19 13:00]
+[ Foto ]
+
+TIMI, [2026.12.19 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+TIMI, [2026.12.19 13:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️
+
+Yolanda, [2026.12.19 13:01]
+gestor Theodore em grande
+
+Jessica, [2026.12.19 13:01]
+boa tarde
+
+Lucas, [2026.12.19 13:01]
+boa tarde
+
+TIMI, [2026.12.19 13:01]
+Hoje e amanhã, muitos parceiros estarão provavelmente em casa a descansar, certo? Mas também sei que haverá certamente muitos parceiros a aproveitar o fim de semana para se ajudarem a ganhar um rendimento extra. Agora vou partilhar convosco algumas formas.
+
+TIMI, [2026.12.19 13:02]
+Primeiro, podemos aproveitar o fim de semana para levar os nossos amigos ou os novos membros da equipa a visitar o Centro de Experiência TIMI mais próximo ou, através dos contactos fornecidos pelo gestor, encontrar-nos com outras equipas que têm bicicletas, para experimentar as bicicletas partilhadas.
+
+TIMI, [2026.12.19 13:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a37628bf8c66ab876903fa1d0127a22ee3535f69913ae9edbdab4c000b818595.png)
+[Contexto 2](../../assets/originals/bf660c54095cefd7fd86c6ecb4051076a5797a43da5008f38ecbb0302ebacc0e.png)
+[Contexto 3](../../assets/originals/a274ba62fe63d5e9a1c85231103f2b376dde618ac974a08fedf026a331cfb45c.png)
+[Contexto 4](../../assets/originals/309fe68be70567c3c3badc0d0d1426ef797971eeb734d3e366b0e70178cfe379.png)
+[Contexto 5](../../assets/originals/8a65670321837ee0f6d0c186e6463ded5be8f85b4843085f23b6e0609a0a8725.png)
+[Contexto 6](../../assets/originals/43e4957cccd8860922d1c7addaa18f3caccde62eb2fc841fea8f9edfd29e2f3e.png)
+[Contexto 7](../../assets/originals/e8ecc0c3a463a28b7536dd1bc2f7bb434954888cdf6d654dae635d4415088ea5.png)
+[Contexto 8](../../assets/originals/d64bcb7d73bb13769db4102950038da76b0c51155834831bb059d096ca069140.png)
+
