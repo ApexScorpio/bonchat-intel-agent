@@ -164,3 +164,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/03b682d4b4c3b16c9a192141b8bd845a9d532c4baada63f931cc92f44358fab3.png)
 [Contexto 8](../../assets/originals/ece0414912b9b93b75d8894fe5caccd7d9da41acd168d9cec27fbef624999f6f.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/635ba7e4d295b75805cb089d364f7bcf1a2d01891d0454518370f9cb69040ed1.png)
+
+```text
+tiagoleal, [2026.12.19 22:59]
+[ Foto ]
+
+Brice Cunha, [2026.12.19 23:02]
+[ Foto ]
+
+Bernardes, [2026.12.19 23:03]
+Opa
+
+tiagoleal, [2026.12.19 23:03]
+[ Foto ]
+
+tiagoleal, [2026.12.19 23:03]
+Aqui está forte
+
+Bica, [2026.12.19 23:05]
+[ Foto ]
+
+Bica, [2026.12.19 23:05]
+Hoje troquei os meus pontos por artigos de roupa. Obrigado Theodore.
+
+Manuela, [2026.12.19 23:10]
+Como obteu esses pontos ?
+
+Carlos, [2026.12.19 23:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ef506fd60f65f3488bfe8e04fdc4c1168d46678bc014937dddf6b3b6e4a236a.png)
+[Contexto 2](../../assets/originals/c0244de520757dd300a0c4efa45efde7db1fdcf3c3a3ce6ff2a13c8632aadebf.png)
+[Contexto 3](../../assets/originals/557531766e9d56fc23eb8e8cdced41d53777216c002722cc5f22a0b790f610a5.png)
+[Contexto 4](../../assets/originals/9991e3fc3ca03f378885325294e717a24c5a7eec41b69191155dbeb3c0756685.png)
+[Contexto 5](../../assets/originals/fbaf0ce4a44cc8549ee1014a184fe664093f8e7fc7dff701fcb994e747bb7541.png)
+[Contexto 6](../../assets/originals/2469084cf750328e5629fdf4b285cb6a7b42e7292960670e416ade59f1c79b07.png)
+[Contexto 7](../../assets/originals/3b09659fd907f79c2d41e2c4861a66f8da4a3990761506635e0e11106fe5dcea.png)
+[Contexto 8](../../assets/originals/635ba7e4d295b75805cb089d364f7bcf1a2d01891d0454518370f9cb69040ed1.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/1de74f638de5367ebfb4375606e2947c30e0d19890709e472edde38e5205148e.png)
+
+```text
+Denis Cabral, [2026.12.19 22:04]
+[ Foto ]
+
+Denis Cabral, [2026.12.19 22:04]
+[ Foto ]
+
+Denis Cabral, [2026.12.19 22:04]
+[ Foto ]
+
+vera, [2026.12.19 22:59]
+mais um levantamento com sucesso, obrigado theodore
+
+tiagoleal, [2026.12.19 22:59]
+[ Foto ]
+
+Brice Cunha, [2026.12.19 23:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/635ba7e4d295b75805cb089d364f7bcf1a2d01891d0454518370f9cb69040ed1.png)
+[Contexto 2](../../assets/originals/75de491b4358f0df32707acfa9765ebc5bd849e0fae352cf9c99cd689738d3d7.png)
+[Contexto 3](../../assets/originals/267c6d684a37f8025b45d70c24450696a16eca2275660e210b1c8dd5af0b2394.png)
+[Contexto 4](../../assets/originals/6d553f4aab1ba08b882833953e777da5d83e9e8fa73ae010be78044aa507643f.png)
+[Contexto 5](../../assets/originals/de7781536af2f354af5906e611a72541b194710ee9af395ce38a40007b6c1e36.png)
+[Contexto 6](../../assets/originals/3f65eedff7f41d155d0d90c130df12d52eeeec55ea6005fd4780f0c338f923c5.png)
+[Contexto 7](../../assets/originals/c64a63ee45f8bd69a85fdeb38338ca9d0e02207196fb14f952993a358925d420.png)
+[Contexto 8](../../assets/originals/1de74f638de5367ebfb4375606e2947c30e0d19890709e472edde38e5205148e.png)
+
