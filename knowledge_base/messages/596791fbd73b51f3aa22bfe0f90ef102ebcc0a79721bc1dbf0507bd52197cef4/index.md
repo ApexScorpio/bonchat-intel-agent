@@ -4269,3 +4269,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4c97fb14b9b1fcf6236b6b726fd5fb091eebc55af47adad0694f36eee871b0a0.png)
 [Contexto 8](../../assets/originals/6e0f843f2316584d9151021daa04c9ce778c9ac16e652048c3860f1af25ccae5.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/cb6254960ecfc95057a3a92997db20b84f025343e4682c164ba528454850a89f.png)
+
+```text
+TIMI, [2026.12.19 16:04]
+A TIMI irá colaborar com os sistemas de pagamento locais. Depois de o utilizador digitalizar o código para pedalar, o sistema calculará automaticamente o aluguer com base no tempo de viagem, e o utilizador poderá concluir o pagamento através do método de pagamento associado.
+
+TIMI, [2026.12.19 16:04]
+（Tomando como exemplo o mercado chinês, após alugar com sucesso uma bicicleta partilhada TIMI, o sistema começa imediatamente a contar o tempo e cobra o aluguer à taxa de 6 a 10 yuan RMB por hora.）
+
+TIMI, [2026.12.19 16:05]
+Cidades diferentes podem estabelecer tarifas diferentes de acordo com as condições do mercado local; o preço final será o anunciado localmente.
+
+TIMI, [2026.12.19 16:06]
+[ Foto ]
+
+TIMI, [2026.12.19 16:06]
+[ Foto ]
+
+TIMI, [2026.12.19 16:06]
+Atualmente, o mercado português da TIMI encontra-se na fase de promoção. À medida que os equipamentos forem sendo colocados, a empresa continuará também a realizar atividades de experiência para os cidadãos, para que mais pessoas possam experimentar pessoalmente as bicicletas partilhadas TIMI.
+
+TIMI, [2026.12.19 16:07]
+É também por isso que a nossa empresa tem sempre incentivado todos a levar os amigos que têm por perto a experimentar as nossas bicicletas partilhadas, para que mais pessoas conheçam a TIMI, compreendam a TIMI e se familiarizem com a TIMI.
+
+TIMI, [2026.12.19 16:07]
+[ Foto ]
+
+TIMI, [2026.12.19 16:07]
+Quando leva 3 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 50 USDT.
+Quando leva 5 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.19 16:08]
+Por fim, há ainda uma informação muito importante que espero que todos se lembrem bem.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6e0f843f2316584d9151021daa04c9ce778c9ac16e652048c3860f1af25ccae5.png)
+[Contexto 2](../../assets/originals/a8768b723c6b3cf34c713eede4e0e433c63504cc6a28191161d057a6f3c48e71.png)
+[Contexto 3](../../assets/originals/cdc8c90c60f2035834e3d9c11ffbf0b23dbb000974a1f75e474388bf34ba690e.png)
+[Contexto 4](../../assets/originals/097c5790d322a1fa5e9b204fbf4c2a5595db17fd88ef0b2a98586dd3e7f6ccd6.png)
+[Contexto 5](../../assets/originals/f3eaf968835b9816702e8ff09052f6ff7b8de8608cedef9eaa584c7e35f99052.png)
+[Contexto 6](../../assets/originals/8c29cb13bc6dab4cd7126950cdf73904c74bd1f649d82cbbea46e8bbe65fc89a.png)
+[Contexto 7](../../assets/originals/c421d23d1478093f81215a5c520cfa23f9bfc5562a1ba42a0dcd10f70d6c8a83.png)
+[Contexto 8](../../assets/originals/cb6254960ecfc95057a3a92997db20b84f025343e4682c164ba528454850a89f.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/abbbbc6ab31c73410d638dfba23ecefccc3a64965ac007e2fdcc5abd83368199.png)
+
+```text
+TIMI, [2026.12.19 16:02]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:02]
+Basta abrir a APP TIMI e digitalizar o código QR da bicicleta partilhada para desbloquear rapidamente a bicicleta.
+
+TIMI, [2026.12.19 16:03]
+Depois de terminar a viagem, estacione a bicicleta na zona designada e, na APP, toque em "terminar viagem" para concluir a devolução da bicicleta.
+
+TIMI, [2026.12.19 16:03]
+Todo o processo é simples e prático; quer seja para ir trabalhar, fazer compras ou viajar, resolve facilmente as necessidades de deslocação de curta distância.
+
+TIMI, [2026.12.19 16:03]
+Como encontrar uma bicicleta partilhada TIMI?
+
+TIMI, [2026.12.19 16:03]
+[ Foto ]
+
+TIMI, [2026.12.19 16:03]
+[ Foto ]
+
+TIMI, [2026.12.19 16:03]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:04]
+À medida que as bicicletas partilhadas TIMI forem sendo colocadas nas várias cidades de Portugal, os utilizadores podem consultar na APP TIMI a localização das bicicletas próximas e também podem dirigir-se às lojas parceiras TIMI para conhecer e experimentar os produtos.
+
+TIMI, [2026.12.19 16:04]
+Com o desenvolvimento contínuo do mercado, no futuro as bicicletas partilhadas TIMI cobrirão mais cidades, oferecendo aos residentes locais e aos turistas serviços de deslocação mais convenientes e ecológicos.
+
+TIMI, [2026.12.19 16:04]
+Como são cobradas as bicicletas partilhadas TIMI?
+
+TIMI, [2026.12.19 16:04]
+A TIMI irá colaborar com os sistemas de pagamento locais. Depois de o utilizador digitalizar o código para pedalar, o sistema calculará automaticamente o aluguer com base no tempo de viagem, e o utilizador poderá concluir o pagamento através do método de pagamento associado.
+
+TIMI, [2026.12.19 16:04]
+（Tomando como exemplo o mercado chinês, após alugar com sucesso uma bicicleta partilhada TIMI, o sistema começa imediatamente a contar o tempo e cobra o aluguer à taxa de 6 a 10 yuan RMB por hora.）
+
+TIMI, [2026.12.19 16:05]
+Cidades diferentes podem estabelecer tarifas diferentes de acordo com as condições do mercado local; o preço final será o anunciado localmente.
+
+TIMI, [2026.12.19 16:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb6254960ecfc95057a3a92997db20b84f025343e4682c164ba528454850a89f.png)
+[Contexto 2](../../assets/originals/bab276570652bc46a2feb29d13f0d7f16eec9c07abc482d276b8cb0500679b34.png)
+[Contexto 3](../../assets/originals/2f97fe8e4c7f9ebd522a6ae2e75170465a8e70a8c7205ee626bf4f0db902a0ee.png)
+[Contexto 4](../../assets/originals/c154dccde895e053fbeb817507ca344cb0f4de3b36873acaabbbe2fb953ad182.png)
+[Contexto 5](../../assets/originals/937cee4100bcd380bce42f3aec71279fe8590fa7fbe424966b9fe200f0f74c72.png)
+[Contexto 6](../../assets/originals/0613e28bcfa331bac67184915faa79a6d5d4042e66a070ffab8f8ad79658c1fb.png)
+[Contexto 7](../../assets/originals/b38b45d7923dad8247b91f859b5c5dc76c1c313f02e34078718c20c29dd08cb4.png)
+[Contexto 8](../../assets/originals/abbbbc6ab31c73410d638dfba23ecefccc3a64965ac007e2fdcc5abd83368199.png)
+
