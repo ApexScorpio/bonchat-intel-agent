@@ -1989,3 +1989,260 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8df7d750bbdca223b34f9075ba167c1f4c2f05e5e256a1052f89af201ad39108.png)
 [Contexto 8](../../assets/originals/a30df2bea820b6ff84e6359357213fa7ab2540ef250c25f9253b88df57ed65e2.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/dcdad35111f1e14f0be7fba6a31dee29ddb0eabbfe83db1d9df3f52c537c28d6.png)
+
+```text
+Tatarovska, [2026.12.19 21:31]
+eu também não sei o que arfar?
+
+barata, [2026.12.19 21:31]
+Cansado
+
+maria quintinhas, [2026.12.19 21:31]
+duas pesoas juntas podem faser varias coisas
+
+Elizângela 0linda, [2026.12.19 21:31]
+trabalhar kk
+
+Rhayssa, [2026.12.19 21:31]
+Pente
+
+matos, [2026.12.19 21:31]
+@Theodore
+
+Salomé, [2026.12.19 21:31]
+👍🍀👍
+
+Pedro Azevedo, [2026.12.19 21:31]
+ficar com falta de ar, respirar fundo
+
+Nuno Alexandre, [2026.12.19 21:31]
+alho?
+
+Sandra, [2026.12.19 21:31]
+escova
+
+Tatarovska, [2026.12.19 21:31]
+andar numa bicicleta da Timi 😻
+
+Suely Domingues, [2026.12.19 21:31]
+para chegar do outro lado
+
+Sílvia Diogo, [2026.12.19 21:31]
+obrigada Salomé 😅🥰
+
+lopes, [2026.12.19 21:31]
+Dançar
+
+cintia cortes, [2026.12.19 21:31]
+Manda resposta Theodore n sei 🤣
+
+Armando, [2026.12.19 21:31]
+Boas
+
+Suely Domingues, [2026.12.19 21:31]
+exercícios
+
+Vanessa Cardoso, [2026.12.19 21:31]
+👍
+
+Sonia, [2026.12.19 21:31]
+Eu
+
+Theodore, [2026.12.19 21:31]
+Calma.
+
+cabeça, [2026.12.19 21:31]
+vou dançar até cair
+
+Gisele, [2026.12.19 21:32]
+😅
+
+Suely Domingues, [2026.12.19 21:32]
+jogos
+
+Elizângela 0linda, [2026.12.19 21:32]
+alho kk
+
+Boy on Fleek, [2026.12.19 21:32]
+😂😂
+
+mimi, [2026.12.19 21:32]
+😂🤣🤣🤣
+
+Sara, [2026.12.19 21:32]
+🤣🤣🤣😅
+
+Jacyra Sebastião, [2026.12.19 21:32]
+Vinho 🤣
+
+Dias, [2026.12.19 21:32]
+jantam
+
+Salomé, [2026.12.19 21:32]
+USDT para todos 🍁
+
+Carlos Fernandes, [2026.12.19 21:32]
+isto é um sacrilégio.
+
+Marcia, [2026.12.19 21:32]
+pontos para todos
+
+Nadia Silva, [2026.12.19 21:32]
+pente
+
+mimi, [2026.12.19 21:32]
+🥰😊
+
+Salomé, [2026.12.19 21:32]
+piolhos
+
+santos, [2026.12.19 21:32]
+depois de correr fica sem ar ..arfar
+
+cabeça, [2026.12.19 21:32]
+🍺🍺🍺🍺🍺
+
+Mily, [2026.12.19 21:32]
+😄
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a30df2bea820b6ff84e6359357213fa7ab2540ef250c25f9253b88df57ed65e2.png)
+[Contexto 2](../../assets/originals/3a52bd9c5d0065c2d19c57a44ea58f37619f5b735330637f292cb118680ca19f.png)
+[Contexto 3](../../assets/originals/f38e96404b640563d3f36ffe7738db92bf2700b49f7f9095c20aa851e869d599.png)
+[Contexto 4](../../assets/originals/65eaee3e50ce361e4f002e00c94fca2bf6136b505aa92cd3faccf13a4f19cb36.png)
+[Contexto 5](../../assets/originals/1bd289a9ed5be61607c4203bacf6af611d5b2812c608e7fa68bb92aba68177b1.png)
+[Contexto 6](../../assets/originals/17f1bf45d238409685e76bd996364ada94269637a4785b6e94de1efce18daa89.png)
+[Contexto 7](../../assets/originals/1d7ea83614299a68e5056748abb3eba052bdc7b3704e1bf37aa0cb2216a7268f.png)
+[Contexto 8](../../assets/originals/dcdad35111f1e14f0be7fba6a31dee29ddb0eabbfe83db1d9df3f52c537c28d6.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/8f17c3f87c9cb4620f696d1a724676fc280941fe207e742aa8e97571a53cdaa8.png)
+
+```text
+Omar, [2026.12.19 21:30]
+Correr
+
+Sara, [2026.12.19 21:30]
+dançar
+
+Leandro, [2026.12.19 21:30]
+quando a conta tá errada
+
+Francisca Neto, [2026.12.19 21:30]
+cebola
+
+Andrea Bispo, [2026.12.19 21:30]
+Sauna.
+
+Guilherme silva, [2026.12.19 21:30]
+correŕ
+
+Joana, [2026.12.19 21:30]
+😂😂😂🪩🪩🪩
+
+Sara, [2026.12.19 21:30]
+dançar 🪩
+
+monteiro dos reis, [2026.12.19 21:30]
+sexo
+
+Mily, [2026.12.19 21:30]
+Andar en bicicleta
+
+santos, [2026.12.19 21:30]
+dançar
+
+seven, [2026.12.19 21:30]
+certo
+
+Miguel Libanio, [2026.12.19 21:30]
+😏
+
+YARA VARELA, [2026.12.19 21:30]
+dançar
+
+matos, [2026.12.19 21:30]
+dançar
+
+Rick, [2026.12.19 21:30]
+ish
+
+Lorenzo, [2026.12.19 21:30]
+comer
+
+cintia cortes, [2026.12.19 21:30]
+Não kkkkkk
+
+Sara, [2026.12.19 21:30]
+dançar 🪩🪩🪩🪩🪩
+
+Elizângela 0linda, [2026.12.19 21:30]
+dança
+
+Dias, [2026.12.19 21:30]
+união
+
+Rhayssa, [2026.12.19 21:30]
+Correr
+
+Denis Cabral, [2026.12.19 21:30]
+o que é arfar? 🧐🤔🙄
+
+mimi, [2026.12.19 21:31]
+Dançar
+
+Salomé, [2026.12.19 21:31]
+yessss
+
+Omar, [2026.12.19 21:31]
+Andar en bicicleta
+
+matos, [2026.12.19 21:31]
+dançar?
+
+Laura, [2026.12.19 21:31]
+dançar
+
+Tatarovska, [2026.12.19 21:31]
+eu também não sei o que arfar?
+
+barata, [2026.12.19 21:31]
+Cansado
+
+maria quintinhas, [2026.12.19 21:31]
+duas pesoas juntas podem faser varias coisas
+
+Elizângela 0linda, [2026.12.19 21:31]
+trabalhar kk
+
+Rhayssa, [2026.12.19 21:31]
+Pente
+
+matos, [2026.12.19 21:31]
+@Theodore
+
+Salomé, [2026.12.19 21:31]
+👍🍀👍
+
+Pedro Azevedo, [2026.12.19 21:31]
+ficar com falta de ar, respirar fundo
+
+Nuno Alexandre, [2026.12.19 21:31]
+alho?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dcdad35111f1e14f0be7fba6a31dee29ddb0eabbfe83db1d9df3f52c537c28d6.png)
+[Contexto 2](../../assets/originals/7a871655e819010fc68ca04893a64f1d1d59a03ae0f211f854f2da2ff26f89a6.png)
+[Contexto 3](../../assets/originals/42db0c5aa29dad79a71e137014b0f422f0fe09f7cd910d5095021809f532f088.png)
+[Contexto 4](../../assets/originals/7a54f19c6f4def551e9e2edaabb4b7bb123bcdfbaa4ab575c588cee1ef51b84f.png)
+[Contexto 5](../../assets/originals/13ea2032c648d2c9a80db10f214472b961a8d4254da5b9cee6a69898ccd7e500.png)
+[Contexto 6](../../assets/originals/7cd8f77323f920e5e9585dd81bb89676663540f3d017ee708f743e15a76adbf1.png)
+[Contexto 7](../../assets/originals/1bc29f906585c265e7ff0bab3c06d897972f14f4a5074c2d4ac5ca84e30dc108.png)
+[Contexto 8](../../assets/originals/8f17c3f87c9cb4620f696d1a724676fc280941fe207e742aa8e97571a53cdaa8.png)
+
