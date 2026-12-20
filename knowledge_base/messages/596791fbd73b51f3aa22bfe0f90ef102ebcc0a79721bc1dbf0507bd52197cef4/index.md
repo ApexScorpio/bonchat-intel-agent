@@ -2311,3 +2311,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9ae5c34857b508c991bf4761b0cf6ceb16f452a0b0c1db95b594fee334135903.png)
 [Contexto 8](../../assets/originals/f55fff90e16b47e2ec641ea1e815702c7a40b8c4054c9b6b64beff7ba51b2442.png)
 
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/c0fc93c6567e376c0dfb31ea8be820bf6afbc350ccf92c087aea36f79d01377f.png)
+
+```text
+Leonor, [2026.12.19 18:58]
+[ Foto ]
+
+Leonor, [2026.12.19 18:58]
+[ Foto ]
+
+Leonor, [2026.12.19 18:58]
+Também comprei o dispositivo T4 para a minha família, para se juntar ao TIMI.
+
+Leonor, [2026.12.19 18:59]
+[ Foto ]
+
+Leonor, [2026.12.19 18:59]
+Olá a todos, sou a Leonor. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI Mall — Administrador, [2026.12.19 18:59]
+🚀🚀🚀 Atenção, parceiros: faltam 1 horas para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Valentyn, [2026.12.19 19:00]
+[ Foto ]
+
+João Dias, [2026.12.19 19:03]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f55fff90e16b47e2ec641ea1e815702c7a40b8c4054c9b6b64beff7ba51b2442.png)
+[Contexto 2](../../assets/originals/f4b9d7db754075a22ec1a71665cbfb4f54e8e5115f3020aabb99ef1e8fbb544c.png)
+[Contexto 3](../../assets/originals/a1f7a2b6bc1b96080695fbd3578eeabd4a6dbd39a758e6daa6e32055e874c421.png)
+[Contexto 4](../../assets/originals/96363630b5d2ac6dd70bd42cca192bf8d7e595a0e4d0d5ef8a34dc17390d2974.png)
+[Contexto 5](../../assets/originals/b5b94c85615437f5327ddcea392c770f7e52fc0fbe105a3bc495135e218048f5.png)
+[Contexto 6](../../assets/originals/4d5cf2d03f8fe51f50f772ff824ef87ea6e1c0f3897487b8cba9c4baa81e9682.png)
+[Contexto 7](../../assets/originals/fadab8173384cae7f533b9235483c499e69d0cb707b6d4807de02ff52ba7e482.png)
+[Contexto 8](../../assets/originals/c0fc93c6567e376c0dfb31ea8be820bf6afbc350ccf92c087aea36f79d01377f.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/a70118cfcefedd945ff68cdfd8fba08cf1bd07e8d6d1cb85a47524cd7b1a195b.png)
+
+```text
+Bruno Rodrigues, [2026.12.19 18:51]
+[ Foto ]
+
+Bruno Rodrigues, [2026.12.19 18:51]
+queria agradecer o James
+
+Bruno Rodrigues, [2026.12.19 18:51]
+uma troca nos pontos uma bolsa de viagens
+
+Bruno Rodrigues, [2026.12.19 18:51]
+grande
+
+spagolla, [2026.12.19 18:52]
+🇧🇷Hoje recrutei dois membros para minha equipa, e estou muito feliz, obrigado james e timi pelo apoio e incentivo.💚🚀🇧🇷
+
+spagolla, [2026.12.19 18:52]
+[ Foto ]
+
+Nicoly Breve, [2026.12.19 18:55]
+Muito feliz com a minha equipe! Obrigada James e Timi🇧🇷💚
+
+Nicoly Breve, [2026.12.19 18:55]
+[ Foto ]
+
+Leonor, [2026.12.19 18:58]
+[ Foto ]
+
+Leonor, [2026.12.19 18:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/252c1a59d82bb8ad1cdc8cac039ca547657b1b7fa71627c6c81a1a122a486b37.png)
+[Contexto 2](../../assets/originals/b64c8f4535d1eb59d2748253f6d138367ace087af3806c1bd2d46665b9a7db1a.png)
+[Contexto 3](../../assets/originals/65d32ec58720c04653efb8d199092bf766d952d38ddb1e10a22babc82c3c6722.png)
+[Contexto 4](../../assets/originals/e4453f54fca1b8174e3fdbd06a0cab9b93aaffdbfe3d69cab32c477ee92bf27e.png)
+[Contexto 5](../../assets/originals/b7f9797c94bd5edb2241b57b6577ce020677311a272a811d7929a67434938da0.png)
+[Contexto 6](../../assets/originals/9020a4d2be263d92946cc3ecc1404c29071cf8474e350a1c439f2038649d1d38.png)
+[Contexto 7](../../assets/originals/c7062912fc904e2e1be000e3b0f1cafc517ee534d6624b9d8ef608fa2fb41aa1.png)
+[Contexto 8](../../assets/originals/a70118cfcefedd945ff68cdfd8fba08cf1bd07e8d6d1cb85a47524cd7b1a195b.png)
+
