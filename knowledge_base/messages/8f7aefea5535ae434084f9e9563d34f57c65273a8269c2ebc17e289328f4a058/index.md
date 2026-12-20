@@ -8758,3 +8758,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ccca86c1e27b3ab7f96db9b0d4890e30b6b3bac0e2d28f3b3f9883cfcebd6ccd.png)
 [Contexto 8](../../assets/originals/5de9b6cf2a3a2f67b5b1694ccca5932ea7ccc7e411eb201da3bc7820cd632ee2.png)
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/8875c6d025142955827943f44b3ef97cb5e2a9e4402ae3933b37c48ba1c55fc4.png)
+
+```text
+Yolanda, [2026.12.19 10:49]
+[ Foto ]
+
+Placido, [2026.12.19 10:49]
+Mais um sábado e domingo de felicidades🙂😉 Bom dia de descanso, ou não ✅😂🚴🏽‍♀️🚴🏻‍♀️🚴🏼‍♂️🚴🏼‍♂️💪💪🏻💪🏼💪🏽💪🏾💪🏿 Vamos com  "TIMI" 👌🏽👌🏽🎉🎉🎉🎉🎉🎉🎉🎉🎉 BOAS FESTAS! 🥂🥂🥂🥂🎉🎉🎉🎉🎉🎉🎉🎉😉🤠
+
+vanessa, [2026.12.19 10:51]
+[ Arquivo : Screenshot_20261219_074901_TIMI.jpg ]
+
+vanessa, [2026.12.19 10:52]
+mas um revantamento concluído obrigado timi, obrigado Theodore
+
+Grigoras, [2026.12.19 10:52]
+[ Foto ]
+
+TIMI, [2026.12.19 10:52]
+[ Vídeo ]
+
+TIMI, [2026.12.19 10:52]
+A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+Grigoras, [2026.12.19 10:52]
+mais um levantamento com sucesso 
+Obrigada Timi 😉
+
+sequeira, [2026.12.19 10:52]
+estamos quase lá boas festas a todos os parceiros 🎁🪅🎄
+
+Célia, [2026.12.19 10:55]
+@Grigoras Parabéns por teres recebido o levantamento eu só vou receber o meu depois das 22 horas 👏🏻👏🏻
+
+Inácio, [2026.12.19 10:55]
+[ Foto ]
+
+Inácio, [2026.12.19 10:55]
+[ Foto ]
+
+Inácio, [2026.12.19 10:56]
+O meu amigo também tem 7 dias de rendimentos do dispositivo T6 e tornou-se parceiro oficial TIMI. Também já recebi a minha comissão de convite e a comissão extra de 50%.
+
+Inácio, [2026.12.19 10:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d8bd6bf33e4d4cc427661ce986b6abf3610ea0ffc873ce93db9e9ea095eedd9.png)
+[Contexto 2](../../assets/originals/80740875a20207e65a7dd8aa3205cf1b424596bd2bb1c601734ebebd9dfe8e0d.png)
+[Contexto 3](../../assets/originals/a02ef4f47645b4744934f6e8d35750eab5c377bb3c6dede95bf7b07e09f2a038.png)
+[Contexto 4](../../assets/originals/aec661e46c450697fa9ac546a95261d2171c087177ce8a7f05b778e63903097d.png)
+[Contexto 5](../../assets/originals/1bd321a538c4d470cd3eb7c1674475eedbc6e30804351fc072ad6ca260c40b40.png)
+[Contexto 6](../../assets/originals/c87af91788d558f16b3479429c7601993744c228dfa024c362e66c6f49834f7f.png)
+[Contexto 7](../../assets/originals/c86635763b7bae2e2ad5579250e6602acecccd8f7b58c7ae24a796959d5bf3d0.png)
+[Contexto 8](../../assets/originals/8875c6d025142955827943f44b3ef97cb5e2a9e4402ae3933b37c48ba1c55fc4.png)
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/341b3825506878396f9f1c6a5c62033a951ac3ce25b0c7523ff14bac712e2d0b.png)
+
+```text
+Davi, [2026.12.19 10:33]
+exatamente... eu fiz o levantamento na terça e caiu na sexta-feira
+
+Luisa, [2026.12.19 10:34]
+ola bom dia
+
+Miguel Santos, [2026.12.19 10:35]
+Exatamente o TIMI é sempre muito pontual nunca atrasa o levantamento de ninguém
+
+Haian, [2026.12.19 10:35]
+[ Foto ]
+
+Haian, [2026.12.19 10:35]
+Já carreguei a conta TIMI MALL do amigo que se juntou agora. Às 12h00 já pode comprar.
+
+TIMI--NO.08, [2026.12.19 10:38]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 10:38]
+🚀🚀🚀Parabéns à parceira Mirlene, da equipa do gestor Alexey, que recrutou 5 amigos num só dia para se juntarem à equipa. A Mirlene foi promovida a agente de nível 1 e obteve um total acumulado de 920 USDT em recompensas.
+
+Silva, [2026.12.19 10:38]
+Bom dia
+
+mary, [2026.12.19 10:40]
+Olá, bom dia, bênçãos, equipe Timi
+
+Célia, [2026.12.19 10:40]
+Ele fez isso parabéns quando eu receber o levantamento também vou partilhar no grupo
+
+Paulinho Couto, [2026.12.19 10:43]
+Sempre que recebemos um levantamento podemos partilhar no grupo para que os novos membros vejam que os nossos levantamentos no TIMI são sempre pontuais
+
+Pedro Soares, [2026.12.19 10:45]
+[ Foto ]
+
+Francisco, [2026.12.19 10:46]
+bom dia
+
+Yolanda, [2026.12.19 10:49]
+[ Foto ]
+
+Placido, [2026.12.19 10:49]
+Mais um sábado e domingo de felicidades🙂😉 Bom dia de descanso, ou não ✅😂🚴🏽‍♀️🚴🏻‍♀️🚴🏼‍♂️🚴🏼‍♂️💪💪🏻💪🏼💪🏽💪🏾💪🏿 Vamos com  "TIMI" 👌🏽👌🏽🎉🎉🎉🎉🎉🎉🎉🎉🎉 BOAS FESTAS! 🥂🥂🥂🥂🎉🎉🎉🎉🎉🎉🎉🎉😉🤠
+
+vanessa, [2026.12.19 10:51]
+[ Arquivo : Screenshot_20261219_074901_TIMI.jpg ]
+
+vanessa, [2026.12.19 10:52]
+mas um revantamento concluído obrigado timi, obrigado Theodore
+
+Grigoras, [2026.12.19 10:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8875c6d025142955827943f44b3ef97cb5e2a9e4402ae3933b37c48ba1c55fc4.png)
+[Contexto 2](../../assets/originals/0cbe1eaf558a4c94cc43938c02fbebfcf9f6d90323f81c752270abd62a5f5dfe.png)
+[Contexto 3](../../assets/originals/56a800b969993b4b0b80db634becbaf74674233603f1522ebaa47a379b453ff6.png)
+[Contexto 4](../../assets/originals/0da7bbc80da08bcbae5927129bd25c99fcf5e2ae46c6dac042a3dba2225b64bf.png)
+[Contexto 5](../../assets/originals/53b0a6470cbc60e752085c362cd6555e607c6fa148ea320b9dee5f19eb16618d.png)
+[Contexto 6](../../assets/originals/92e25e19f0d03f86da5d90b519713ab786040436d53265647aa781452e4705f3.png)
+[Contexto 7](../../assets/originals/eff7bdbe52936e9003558cdab5f6f1a65679044d5a9983b093c3151eb870e491.png)
+[Contexto 8](../../assets/originals/341b3825506878396f9f1c6a5c62033a951ac3ce25b0c7523ff14bac712e2d0b.png)
+
