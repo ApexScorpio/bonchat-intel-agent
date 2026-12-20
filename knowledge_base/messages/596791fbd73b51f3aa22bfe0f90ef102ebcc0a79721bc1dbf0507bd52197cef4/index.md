@@ -1506,3 +1506,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f5dd29115d39731b1ef896e1d8a92a3e8d7ad8ecb3e47c95c3b521613e1cb421.png)
 [Contexto 8](../../assets/originals/c7e5ec638e700caa7da1da3c797699be955d6a4d60f8922f39e3bae6b9882f32.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/4a0c70520b1117634b869bea74596d55343b57f55493423b52a8ffe1a45aafe2.png)
+
+```text
+Cristina, [2026.12.19 20:07]
+[ Foto ]
+
+Edmar, [2026.12.19 20:07]
+Qual é a senha de transação?
+
+Patrícia Nogueira Timi, [2026.12.19 20:07]
+123456
+
+Pri, [2026.12.19 20:08]
+[ Foto ]
+
+CostaIvo, [2026.12.19 20:08]
+[ Vídeo ]
+
+CostaIvo, [2026.12.19 20:08]
+Histórico de levantamentos desde a minha entrada em Agosto
+
+Miguel Santos, [2026.12.19 20:09]
+[ Foto ]
+
+CostaIvo, [2026.12.19 20:09]
+[ Vídeo ]
+
+CostaIvo, [2026.12.19 20:09]
+Histórico de levantamentos desde a minha entrada em Agosto
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/198e13c999a73b9b1fd14a4d46234c8dc3c9246b4662ec0c9ae869588f866790.png)
+[Contexto 2](../../assets/originals/27bd512b04a056f72b2630481bf5b8588128fb2469392c9a6b4d4840f29e2b0c.png)
+[Contexto 3](../../assets/originals/6e1f0cd6f758edcb1116543c60d3a5dadd0033602eb112fe6427ccfbdaab7b99.png)
+[Contexto 4](../../assets/originals/9af5dca08d0c157b518128eb430e5b4fba583cb4aaa43aedc565f4be36b66866.png)
+[Contexto 5](../../assets/originals/6ad905f14c23cf963bbdc4d5dbf4764027f8568e9ae20e744a8bcae4b21d3de0.png)
+[Contexto 6](../../assets/originals/5bb37293135d1a995c134544d4a9999b0d4f63350073d70d002879f9c1bbeaee.png)
+[Contexto 7](../../assets/originals/6dad35d575bb58058c788345e19bee9eadd95457321d6e55f6c4478d46c3261a.png)
+[Contexto 8](../../assets/originals/4a0c70520b1117634b869bea74596d55343b57f55493423b52a8ffe1a45aafe2.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/243cccd89377fa91b1a729bac53bfd67fbeba27b99837a6248241f663d02e7cc.png)
+
+```text
+Helena, [2026.12.19 20:04]
+[ Foto ]
+
+Túlio Vaz, [2026.12.19 20:06]
+[ Foto ]
+
+Diogo, [2026.12.19 20:07]
+[ Foto ]
+
+oliveira, [2026.12.19 20:07]
+Present
+
+Cristina, [2026.12.19 20:07]
+[ Foto ]
+
+Edmar, [2026.12.19 20:07]
+Qual é a senha de transação?
+
+Patrícia Nogueira Timi, [2026.12.19 20:07]
+123456
+
+Pri, [2026.12.19 20:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a3ae4b31194af43c9144a9ca29c547ded7bdd01ca31adaf337fc66864c9011b.png)
+[Contexto 2](../../assets/originals/9fd1af80faefe9c75630bb1744e0218d0aecbe8f20f77e0c4ed775a920aedcd3.png)
+[Contexto 3](../../assets/originals/c139c1b206acb0124f289d34e8486b8d73b3ffce30b5af54ddd3464119bd8ce0.png)
+[Contexto 4](../../assets/originals/1991f2f65c83727f9daf8b2f43528fb98e6ac3861a4dea772ebdab0fbbecdfa1.png)
+[Contexto 5](../../assets/originals/a645356e522b4add5af5c8d26d37c8ddbffc9cee6267d8f598795a8af27e024c.png)
+[Contexto 6](../../assets/originals/8a42a7c539878048824aaf0f619cd28fc32681952b217323cb899c18b0dd8365.png)
+[Contexto 7](../../assets/originals/003fa4bff06cb70daab88a5fdb9d3fd7f4992d3eb38263a25981618d7ef25352.png)
+[Contexto 8](../../assets/originals/243cccd89377fa91b1a729bac53bfd67fbeba27b99837a6248241f663d02e7cc.png)
+
