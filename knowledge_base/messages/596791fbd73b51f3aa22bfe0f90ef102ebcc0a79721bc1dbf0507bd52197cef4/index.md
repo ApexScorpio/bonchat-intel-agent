@@ -5106,3 +5106,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9fa623ce50d9eea0dd75a249f215916dfba3ca45f8e2b4344a057acdf589842b.png)
 [Contexto 8](../../assets/originals/d868e5c57f65f8c17fb57b11239e6d100c1ef7759e3a79c330b2f205bdf3d485.png)
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/c32b74e118f5181107b750c8ad42c7fb7f7d894d37c817de82948a6f38bdd1d6.png)
+
+```text
+TIMI, [2026.12.19 14:27]
+[ Foto ]
+
+TIMI, [2026.12.19 14:27]
+✨✨O Natal está quase a chegar! Já estão todos preparados para oferecer presentes de Natal aos vossos amigos? 🎄🎁
+
+Lucy MArie, [2026.12.19 14:28]
+😍👏🏻👏🏻
+
+Haian, [2026.12.19 14:28]
+[ Foto ]
+
+Francisca, [2026.12.19 14:28]
+Alexey, quero deixar aqui minha mensagem de apoio e confiança para você em 2027! Que este novo ano seja de muitas conquistas, crescimento e sucesso. Conte com meu apoio, minha dedicação e minha parceria nessa caminhada. Que possamos crescer juntos, superar desafios e alcançar grandes objetivos. Estamos juntos nessa jornada! Que 2027 seja um ano de grandes vitórias! 🙏🚀🤝
+
+Miguel Santos, [2026.12.19 14:29]
+Quando entrei também tinha muitas dúvidas ter alguém a explicar no local torna mesmo mais fácil de entender
+
+Meury, [2026.12.19 14:29]
+👏
+
+gkajx, [2026.12.19 14:31]
+[ Foto ]
+
+Célia, [2026.12.19 14:31]
+Então os membros antigos também precisam de participar ou é principalmente dirigido aos novos
+
+gkajx, [2026.12.19 14:32]
+A comissão de convite e a comissão extra de 50% já foram recebidas. O meu amigo tem 5 dias de rendimentos do dispositivo T5 e tornou-se parceiro oficial TIMI.
+
+gkajx, [2026.12.19 14:32]
+[ Foto ]
+
+Ivoneide, [2026.12.19 14:33]
+ola
+
+Túlio Vaz, [2026.12.19 14:34]
+Claro que também é preciso cada pessoa tem experiências diferentes e a troca também permite aprender coisas novas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d868e5c57f65f8c17fb57b11239e6d100c1ef7759e3a79c330b2f205bdf3d485.png)
+[Contexto 2](../../assets/originals/28ab1775cca30b25113273e52e8a4eb0027cfefa466f4c4dd1158d1f965985e3.png)
+[Contexto 3](../../assets/originals/b9fd203000dcb885ca7d11fce25dd22081451437e173d65354dcb77017019545.png)
+[Contexto 4](../../assets/originals/188dc4a4af7d7ba88e2bf230a6c2ff9c91798786240acd2a0724e37296cbf100.png)
+[Contexto 5](../../assets/originals/8cc137f37b092906bb81365e3cb3f97d09da7d636e9c95b9893e8a115a7dee6c.png)
+[Contexto 6](../../assets/originals/7b97eda7c78b18ec4fbd259f0ba44e3843e88b7e763a86ff5055db3095c3f8ee.png)
+[Contexto 7](../../assets/originals/8ad518818e2766467a63f5411d99f6dba134f8242623786480720116c589ab8d.png)
+[Contexto 8](../../assets/originals/c32b74e118f5181107b750c8ad42c7fb7f7d894d37c817de82948a6f38bdd1d6.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/8ba724605d27f61c911bb49eaf915ca0ec3853c8286e6b1eb83ad5391a137255.png)
+
+```text
+Conceição, [2026.12.19 14:26]
+[ Foto ]
+
+Galyna, [2026.12.19 14:26]
+Boa tarede a todos!
+Partilho o meu mais recente comprovativo de levantamento! 💸
+No dia 15 de dezembro pedi o levantamento de 129 USDT e, no dia 18 de dezembro às 22:50, recebi 96,75 USDT na minha carteira (já com o desconto da taxa padrão de 25%).
+Chegou tudo dentro do prazo, sem atrasos e sem perdas inesperadas — exatamente como prometido. Obrigada, Timi! Seguimos em frente! 🚀⤵️⤵️
+
+Galyna, [2026.12.19 14:26]
+[ Foto ]
+
+TIMI, [2026.12.19 14:27]
+[ Foto ]
+
+TIMI, [2026.12.19 14:27]
+[ Foto ]
+
+TIMI, [2026.12.19 14:27]
+✨✨O Natal está quase a chegar! Já estão todos preparados para oferecer presentes de Natal aos vossos amigos? 🎄🎁
+
+Lucy MArie, [2026.12.19 14:28]
+😍👏🏻👏🏻
+
+Haian, [2026.12.19 14:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0f2f14c635bee8c9f51baeddf89cd5f28f59df8b830e7ce70119fbd4df0b55fd.png)
+[Contexto 2](../../assets/originals/039e1748c5cfd4e9c516c517fb6b42fe56a50f42ebe7cd32ba232ecf8f210614.png)
+[Contexto 3](../../assets/originals/8e2482917184173809ad5c689b023d5b7998a6b7aaf8228fa30d315713f2784b.png)
+[Contexto 4](../../assets/originals/a7a94e328599b1d6d4d060feb757d8e6fc8f64b54c2f95c053cf9fbbc16b0e72.png)
+[Contexto 5](../../assets/originals/9896246de77d781968b1b1d7aae7906312afadb1c33a94638508d228e60226f3.png)
+[Contexto 6](../../assets/originals/19f05380da1761402c1af1a6eb983e697e7de1930fb9365d259d9dd0f566051f.png)
+[Contexto 7](../../assets/originals/9cc1725ef6adbd3e3b5b580033e7606817a6789d945cc384c80dfd97000bae2d.png)
+[Contexto 8](../../assets/originals/8ba724605d27f61c911bb49eaf915ca0ec3853c8286e6b1eb83ad5391a137255.png)
+
