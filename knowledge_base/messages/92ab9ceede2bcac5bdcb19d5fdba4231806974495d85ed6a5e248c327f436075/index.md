@@ -2302,3 +2302,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a60d0011b0e7fdead1cb227c8af21d52dd5a155de7efa674e81d5030f12994a5.png)
 [Contexto 8](../../assets/originals/dff8dec43de0850f2cd78095b0cc1dfb2d8353dee58bd0e11872278dd4052c5c.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/5101b632cb812a8fce45bb2a0aa2f393dd1bb0357b8232c1c4594037bfa483fa.png)
+
+```text
+Haian, [2026.12.19 10:35]
+Já carreguei a conta TIMI MALL do amigo que se juntou agora. Às 12h00 já pode comprar.
+
+Pedro Vieira, [2026.12.19 10:41]
+posso comprar o pacote de boas vindas no fim de semana?
+
+TIMI Mall — Administrador, [2026.12.19 10:45]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 10:46]
+A vantagem da loja TIMI é que não é preciso distinguir entre fim de semana e dia útil: depois de concluíres a compra, só precisas de esperar que o ciclo do produto termine para poderes levantar o capital + o rendimento.
+
+Mihaela ghet, [2026.12.19 10:48]
+[ Foto ]
+
+Mihaela ghet, [2026.12.19 10:48]
+Olá, já fiz mais um investimento na Timi Mall
+
+Placido, [2026.12.19 10:49]
+Mais um sábado e domingo de felicidades🙂😉 Bom dia de descanso, ou não ✅😂🚴🏽‍♀️🚴🏻‍♀️🚴🏼‍♂️🚴🏼‍♂️💪💪🏻💪🏼💪🏽💪🏾💪🏿 Vamos com  "TIMI" 👌🏽👌🏽🎉🎉🎉🎉🎉🎉🎉🎉🎉 BOAS FESTAS! 🥂🥂🥂🥂🎉🎉🎉🎉🎉🎉🎉🎉😉🤠
+
+Jaime, [2026.12.19 10:50]
+[ Foto ]
+
+Erick, [2026.12.19 11:00]
+[ Foto ]
+
+Leopoldino, [2026.12.19 11:01]
+Bom dia
+
+TIMI Mall — Administrador, [2026.12.19 11:08]
+🚀🚀🚀 Atenção, parceiros: faltam 50 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Inácio, [2026.12.19 11:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dff8dec43de0850f2cd78095b0cc1dfb2d8353dee58bd0e11872278dd4052c5c.png)
+[Contexto 2](../../assets/originals/bf3f15d09b9ba4a532f7b4a6d2f0b6520e1182c930dfab62dd10c02551f90180.png)
+[Contexto 3](../../assets/originals/8de31ff44685b87e0b0756f7e9535adf93fe738ab7491ea427c32a4246308ae6.png)
+[Contexto 4](../../assets/originals/4aec774eed66d75c0f9a55e5294e36832e9bae59e8501985257307536659536a.png)
+[Contexto 5](../../assets/originals/9df2668af838767ca248191fc4168ae67e3830584b28d04e4e4e3c75bd69e262.png)
+[Contexto 6](../../assets/originals/34353353fe473c32737efcb50079f16593d81c77822baf27e8ee71ff89917f34.png)
+[Contexto 7](../../assets/originals/4b22c27988663a0abacb34b43d381d4cf1edb672b2949912f84ad1274b84fa65.png)
+[Contexto 8](../../assets/originals/5101b632cb812a8fce45bb2a0aa2f393dd1bb0357b8232c1c4594037bfa483fa.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/098067cca413c794ea26de1719e1876027f2aa36c7751a83eadb9ee89c3dbd3c.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.18 23:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.18 23:06]
+🎉Boas notícias! 🎉Boas notícias!
+
+O TIMI MALL volta a abrir o pacote de boas-vindas para novos membros. Os parceiros que ainda não receberam o pacote de boas-vindas e que ainda não participaram nas atividades de benefícios do MALL não devem perder esta oportunidade!
+
+Conteúdo desta atividade do pacote de boas-vindas:
+• Parceiros normais: invistam 100 dólares, durante 3 dias, e ganhem 125.55 dólares.
+• Exclusivo para agentes: invistam 100 dólares, durante 3 dias, e ganhem 145.55 dólares.
+
+Os parceiros que ainda não participaram na compra de benefícios do MALL podem agora fazê-lo.
+
+Lillian, [2026.12.19 10:16]
+[ Foto ]
+
+Lillian, [2026.12.19 10:17]
+Já carreguei as contas dos novos membros da equipa. Assim que der 12h00, compram o pacote de boas-vindas. 👍😊
+
+José Gonçalves, [2026.12.19 10:25]
+[ Foto ]
+
+José Gonçalves, [2026.12.19 10:25]
+Este é o meu novo investimento na TIMI MALL para ajudar o Alexey.
+
+Odália, [2026.12.19 10:30]
+Ainda não fiz nenhum
+
+Odália, [2026.12.19 10:30]
+Quero aprender a trabalhar com a Timi
+
+Haian, [2026.12.19 10:34]
+[ Foto ]
+
+Haian, [2026.12.19 10:35]
+Já carreguei a conta TIMI MALL do amigo que se juntou agora. Às 12h00 já pode comprar.
+
+Pedro Vieira, [2026.12.19 10:41]
+posso comprar o pacote de boas vindas no fim de semana?
+
+TIMI Mall — Administrador, [2026.12.19 10:45]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 10:46]
+A vantagem da loja TIMI é que não é preciso distinguir entre fim de semana e dia útil: depois de concluíres a compra, só precisas de esperar que o ciclo do produto termine para poderes levantar o capital + o rendimento.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5101b632cb812a8fce45bb2a0aa2f393dd1bb0357b8232c1c4594037bfa483fa.png)
+[Contexto 2](../../assets/originals/bae74bbcf1d06c7cbeac9c871cdae9383d760f733ebe603d461244ce179de04a.png)
+[Contexto 3](../../assets/originals/f67659d8ae3de4ab9d6dda75325d3bb47c1cc17764bf742e81a2af798b4feb97.png)
+[Contexto 4](../../assets/originals/bce16296b86ff1600704ef4e16433399fc61335e672cdcafe4d87ba6955852a5.png)
+[Contexto 5](../../assets/originals/2083ce25289a3aa44bda41292346684e9165a1fe66f44bf938c7fe1398c28c8d.png)
+[Contexto 6](../../assets/originals/35f9041f29f080ac0bbcb278e57eca817f1e4f3e1ee486ac3bf43ee18119ff48.png)
+[Contexto 7](../../assets/originals/ceebea677d8d83b423538bbaa9036cd8bd46b04fe8b47d4a69747f0befd18c64.png)
+[Contexto 8](../../assets/originals/098067cca413c794ea26de1719e1876027f2aa36c7751a83eadb9ee89c3dbd3c.png)
+
