@@ -3240,3 +3240,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cc23fd2d78b8f0b3660fecc78957ede24ff0e8bdf3f6288bc46a0c1913f4ab94.png)
 [Contexto 8](../../assets/originals/97c86bf6fa23a6296f1b597185b95620ef63a7512c6b6e188aa840a7ef84d1df.png)
 
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/3e4ba8e5a04f90d2a2a13cfbc1d314c632350511c430b51df69ad619236ca2d3.png)
+
+```text
+PADRINHO, [2026.12.19 16:22]
+Número da sorte de hoje:  105324
+
+Número da sorte especial de hoje: xx.19=10 USDT
+
+PADRINHO, [2026.12.19 16:24]
+Número da sorte de hoje:  105324
+
+Número da sorte especial de hoje: xx.19=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00
+
+Rosana Sousa, [2026.12.19 16:24]
+👏🏻👏🏻
+
+Gomes Sanca, [2026.12.19 16:25]
+Boa tarde
+
+Gomes Sanca, [2026.12.19 16:25]
+[ Foto ]
+
+Gomes Sanca, [2026.12.19 16:26]
+Consegui mais um amigo para TIMI
+
+risi loja, [2026.12.19 16:26]
+Esgotado sem ninguém postar que estranho ahahah
+
+Edgar, [2026.12.19 16:27]
+sem ninguém postar como assim?
+
+Miguel Santos, [2026.12.19 16:27]
+Excelente parabéns à tua equipa pelo novo membro 👏🏻👏🏻
+
+Vanessa Cardoso, [2026.12.19 16:28]
+esgotado
+
+Valentyn, [2026.12.19 16:28]
+[ Foto ]
+
+Freitas, [2026.12.19 16:28]
+Suba a conversa no chat e vai ver como postaram. Mas é muita gente a escrever que sobe e as pessoas nem conseguem ver
+
+Vanessa Cardoso, [2026.12.19 16:28]
+uma falha de certeza
+
+Túlio Vaz, [2026.12.19 16:29]
+Exatamente é isso mesmo
+
+Vanessa Cardoso, [2026.12.19 16:29]
+não enviou o código
+
+Vanessa Cardoso, [2026.12.19 16:30]
+esse código foi o da 13
+
+Edgar, [2026.12.19 16:30]
+mas isso o grupo n tem culpa,quem está na reunião vê o código porque eu copiei logo mal foi lançado
+
+Miguel Santos, [2026.12.19 16:31]
+Exatamente o código de resgate quando é publicado depressa é empurrado para cima pelas mensagens por isso quando o vemos temos de o copiar logo
+
+Vanessa Cardoso, [2026.12.19 16:31]
+esse código não pode ser de agora até pk milhares enviam logo print
+
+Vanessa Cardoso, [2026.12.19 16:32]
+já puxei a conversa e nada
+
+Rosana Sousa, [2026.12.19 16:33]
+Agora mesmo que o encontres já não serve porque já está esgotado
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/97c86bf6fa23a6296f1b597185b95620ef63a7512c6b6e188aa840a7ef84d1df.png)
+[Contexto 2](../../assets/originals/e0474ddc4770f009c78d7d9e2886fe75ccf471899e7fe010a12d6b093110b805.png)
+[Contexto 3](../../assets/originals/5737e0f173297a637d29bcefdcf5627a54c6a448fee3d9773ad6ac1047f17d18.png)
+[Contexto 4](../../assets/originals/9c97f697f295bc2fddcf194de7262c75f9e0096ce2f3a257f0a03cb099eda3d5.png)
+[Contexto 5](../../assets/originals/14ced4818e176096880a35a923838ab09b092fdf679578bebad2e59d34203780.png)
+[Contexto 6](../../assets/originals/f3b742296528812167e19596a46db991d58d610d89b4982755a13c217e023741.png)
+[Contexto 7](../../assets/originals/d38c2936a7f61937636c4821fc6f01e18414be2bac0fee96577558e9472747b1.png)
+[Contexto 8](../../assets/originals/3e4ba8e5a04f90d2a2a13cfbc1d314c632350511c430b51df69ad619236ca2d3.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/b50ab62c69d987e43084f959fd839d369c3c72676ddd8b31547a163c9365c713.png)
+
+```text
+mariocosta, [2026.12.19 16:18]
+[ Foto ]
+
+mariocosta, [2026.12.19 16:18]
+[ Foto ]
+
+PADRINHO, [2026.12.19 16:18]
+tiras um print e manda ao teu gestor tens premio de 10 usdt
+
+PADRINHO, [2026.12.19 16:19]
+Tens 10 usdt tira print e manda ao gestor
+
+Jesus, [2026.12.19 16:19]
+[ Foto ]
+
+Marta, [2026.12.19 16:20]
+[ Foto ]
+
+PADRINHO, [2026.12.19 16:22]
+Número da sorte de hoje:  105324
+
+Número da sorte especial de hoje: xx.19=10 USDT
+
+PADRINHO, [2026.12.19 16:24]
+Número da sorte de hoje:  105324
+
+Número da sorte especial de hoje: xx.19=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00
+
+Rosana Sousa, [2026.12.19 16:24]
+👏🏻👏🏻
+
+Gomes Sanca, [2026.12.19 16:25]
+Boa tarde
+
+Gomes Sanca, [2026.12.19 16:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e4ba8e5a04f90d2a2a13cfbc1d314c632350511c430b51df69ad619236ca2d3.png)
+[Contexto 2](../../assets/originals/0a448366915daf5c903083f2e571f182f641b998f0f6f8520961ef1f4209ec7f.png)
+[Contexto 3](../../assets/originals/fabcaefeb5a85ce79d1a2fd5e19212f13a70ec272c2f4e649d6a528dcc9690b1.png)
+[Contexto 4](../../assets/originals/11b2faa74fadbddf85682d3e3d3fccc1f2ea064fffe3227743aeee82f28b587a.png)
+[Contexto 5](../../assets/originals/f6243a4e9e1c2b883b84734c088e809a73b48e14c8523f4ebd23c9d475de7f28.png)
+[Contexto 6](../../assets/originals/494efa4f403d03398308437494263266fc3f9dcb010a87665a52c4e8aa0dc1dd.png)
+[Contexto 7](../../assets/originals/d9cb520bfc66a2c085d7c6735c3e0801d6e64b3541eb3c799358bdaa1d92a180.png)
+[Contexto 8](../../assets/originals/b50ab62c69d987e43084f959fd839d369c3c72676ddd8b31547a163c9365c713.png)
+
