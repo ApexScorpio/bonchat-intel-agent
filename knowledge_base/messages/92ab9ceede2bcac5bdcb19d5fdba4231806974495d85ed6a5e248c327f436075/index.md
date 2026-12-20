@@ -671,3 +671,25 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4ae203280619c249a720589feb853521b0551d8e56defd324c7f3ed57d702b3e.png)
 [Contexto 8](../../assets/originals/a4ffd07a608d91ebffebddecd9273072aecfca50f44c07019051ae9f2f645d08.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/adb2866a06b5fa8909e0b1e6eb9738a7f1d8e058ca83e83dde445b8d3bebaf3e.png)
+
+```text
+Costa, [2026.12.19 20:17]
+Sempre a somar, mais um investimento no pacote de boas vindas
+
+TIMI Mall — Administrador, [2026.12.19 20:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:17]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 62% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/adb2866a06b5fa8909e0b1e6eb9738a7f1d8e058ca83e83dde445b8d3bebaf3e.png)
+

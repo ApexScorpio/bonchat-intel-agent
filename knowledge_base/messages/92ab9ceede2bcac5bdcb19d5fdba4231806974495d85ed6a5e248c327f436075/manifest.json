@@ -14,16 +14,14 @@
   "captured_at": "2026-12-20T07:05:52.827605",
   "coverage": {
     "complete": false,
-    "reason": "erro ValueError",
+    "reason": "leitura por lotes em curso",
     "hashes": [],
     "native_dates": [
       "2026-12-19"
     ],
-    "continuity_confirmed_pairs": 80,
+    "continuity_confirmed_pairs": 0,
     "text_source": "bonchat_native_copy",
-    "acquisition_mode": "native_selection_batch_v1",
-    "failed_frame_hash": "14b6e21752750ce9e09ca3be268edc76305b6cf0db3a7790453d3b75e57f8e46",
-    "resume_frame_hash": "14b6e21752750ce9e09ca3be268edc76305b6cf0db3a7790453d3b75e57f8e46"
+    "acquisition_mode": "native_selection_batch_v1"
   },
   "source": "bonchat_native_copy",
   "native_text_complete": true,
@@ -197,6 +195,15 @@
         "7dfaa80325b3506ef3c7d1df4dc417d645c1c7546ac3a00802e39128728f4893",
         "0a56669dfb51544719c10c7f05846b9ea5133e826bbc46e237f7e0f9977af705",
         "14b6e21752750ce9e09ca3be268edc76305b6cf0db3a7790453d3b75e57f8e46"
+      ]
+    },
+    {
+      "block_id": "90b40d87a616112614e7ac820dc135388f23160b3d850c361271249ff2e4de5b",
+      "file": "blocks/90b40d87a616112614e7ac820dc135388f23160b3d850c361271249ff2e4de5b.json",
+      "raw_sha256": "b5619e2c55536317b52a4ab6b63d0d007f0456d7c5428898fb27eb798b29a363",
+      "frame_hash": "9ba974a42a3aa2eb6b0256e4cf40745e2e57f7da0e68245a1ecfee4aba429456",
+      "context_frames": [
+        "9ba974a42a3aa2eb6b0256e4cf40745e2e57f7da0e68245a1ecfee4aba429456"
       ]
     }
   ],
@@ -565,6 +572,11 @@
       "frame_hash": "14b6e21752750ce9e09ca3be268edc76305b6cf0db3a7790453d3b75e57f8e46",
       "original_sha256": "a4ffd07a608d91ebffebddecd9273072aecfca50f44c07019051ae9f2f645d08",
       "image": "knowledge_base/assets/originals/a4ffd07a608d91ebffebddecd9273072aecfca50f44c07019051ae9f2f645d08.png"
+    },
+    {
+      "frame_hash": "9ba974a42a3aa2eb6b0256e4cf40745e2e57f7da0e68245a1ecfee4aba429456",
+      "original_sha256": "adb2866a06b5fa8909e0b1e6eb9738a7f1d8e058ca83e83dde445b8d3bebaf3e",
+      "image": "knowledge_base/assets/originals/adb2866a06b5fa8909e0b1e6eb9738a7f1d8e058ca83e83dde445b8d3bebaf3e.png"
     }
   ],
   "missing_native_frames": [],
