@@ -5310,3 +5310,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/47080c42f88c87304a7df45809799f5666d605d2b8762ccbde65ae774c0babf9.png)
 [Contexto 8](../../assets/originals/a85d168bfd2130ebff6d97a7f0450476b1f2e499553ea0f89e222cec9629b77b.png)
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/0c685d1f775b08eab91bc69111720e217f9a916fbc15e4a6f5be8f2abf674f71.png)
+
+```text
+Túlio Vaz, [2026.12.19 14:09]
+Sim todos reunidos a trocar ideias e a aprender o ambiente parece muito bom
+
+Túlio Vaz, [2026.12.19 14:09]
+[ Foto ]
+
+Túlio Vaz, [2026.12.19 14:09]
+[ Foto ]
+
+Túlio Vaz, [2026.12.19 14:09]
+[ Foto ]
+
+Miguel Santos, [2026.12.19 14:12]
+Poder encontrar parceiros de diferentes lugares é realmente raro normalmente todos comunicamos no grupo
+
+Meire, [2026.12.19 14:12]
+ALEXEY VAI NO PV POR FAVOR PRECISO DE AJUDA
+
+Célia, [2026.12.19 14:15]
+Porque é que ainda se organizam atividades presenciais específicas aprender no grupo não é também muito prático
+
+Túlio Vaz, [2026.12.19 14:18]
+O grupo embora seja prático mas alguns assuntos explicados cara a cara ficam mais claros
+
+João Morrão, [2026.12.19 14:18]
+0.01
+
+Rui, [2026.12.19 14:18]
+Boa tarde
+
+Maria Maximiano, [2026.12.19 14:19]
+Boa tarde a todos
+
+Jorge Vieira, [2026.12.19 14:21]
+Bonjour
+
+Miguel Santos, [2026.12.19 14:21]
+E além disso todos podem partilhar experiências e os problemas que surgem no local também podem ser colocados na hora
+
+António Gomes, [2026.12.19 14:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a85d168bfd2130ebff6d97a7f0450476b1f2e499553ea0f89e222cec9629b77b.png)
+[Contexto 2](../../assets/originals/01e879d820e967fcf553173e20da813ec71d6f047b46e1227ea3cea68684fdde.png)
+[Contexto 3](../../assets/originals/149c8abe568eed430f244cf7d3a4ef1238552577f8007982ceaa3d3469172fa4.png)
+[Contexto 4](../../assets/originals/3cbf82057ebf5900e4bda484165d222cbbbc56c9dd0f52eb04aaa7eb2c8d2b93.png)
+[Contexto 5](../../assets/originals/5a14c9088a4a17aa6dde7133288dc1b5f2afc31956187ae021f5eb7581ad05df.png)
+[Contexto 6](../../assets/originals/3e3324a7b1253ea42c35527020a87b22e881b1f2b5ea155cf60cf247504e981e.png)
+[Contexto 7](../../assets/originals/14526db60578fec01db73a5a7851fbe7c7524073df67f54bc07b110c77594aef.png)
+[Contexto 8](../../assets/originals/0c685d1f775b08eab91bc69111720e217f9a916fbc15e4a6f5be8f2abf674f71.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/09208548387afa30e0fbcf01719cf71e30d43b2a52944dca42161a6b255c31f5.png)
+
+```text
+Fernando, [2026.12.19 13:48]
+Olá a todos, sou o Fernando. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+mirita, [2026.12.19 13:50]
+boa tarde
+
+António Gomes, [2026.12.19 13:52]
+[ Foto ]
+
+Edgar, [2026.12.19 13:57]
+não adiante porque vão continuar a colocar bom dia,boa tarde,boa noite.nao respeitam principalmente os membros novos que estão aqui pra ver as informações
+
+viana, [2026.12.19 13:57]
+Bom dia
+
+Lucy MArie, [2026.12.19 14:01]
+Não reconheces as palavras da imagem acima
+
+Lucy MArie, [2026.12.19 14:02]
+[ Foto ]
+
+Sol, [2026.12.19 14:03]
+sim ele já tem esse título 💚💚💚
+
+Ivoneide, [2026.12.19 14:03]
+bom dia
+
+Célia, [2026.12.19 14:05]
+Tenho visto que muitos colegas da TIMI têm organizado encontros presenciais recentemente
+
+Sol, [2026.12.19 14:08]
+Sim isso é muito bom,reuni se para compartilhar a TIMI com outras pessoas, amanhã estarei entre amigas para compartilhar a TIMI
+
+Túlio Vaz, [2026.12.19 14:09]
+Sim todos reunidos a trocar ideias e a aprender o ambiente parece muito bom
+
+Túlio Vaz, [2026.12.19 14:09]
+[ Foto ]
+
+Túlio Vaz, [2026.12.19 14:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c685d1f775b08eab91bc69111720e217f9a916fbc15e4a6f5be8f2abf674f71.png)
+[Contexto 2](../../assets/originals/9219c40830dd9b5908e3c724fc110e49ed93b703711761497b9ff1e8973f64d5.png)
+[Contexto 3](../../assets/originals/19ee9dfde5963790f58fd60ffad49b6be82c20a4aa2b565c62f8a8745275baed.png)
+[Contexto 4](../../assets/originals/e8ee66041841c04f346dffe85423410fd613eaedb7bf3fc7d667ad2cb5f4a245.png)
+[Contexto 5](../../assets/originals/f420254f9a20593e9fc1d3b7103a0a59bd266d2ee08beece24876035c2afbb8e.png)
+[Contexto 6](../../assets/originals/1d000b7f980b11b52f39024ff47fd24455fe647d74720d7aecc60f4f432a9169.png)
+[Contexto 7](../../assets/originals/b816ece13439f5c482eb63b96b8554cad3d235423139545a5c0d0336054ddf37.png)
+[Contexto 8](../../assets/originals/09208548387afa30e0fbcf01719cf71e30d43b2a52944dca42161a6b255c31f5.png)
+
