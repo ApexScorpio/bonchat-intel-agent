@@ -178,3 +178,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f07f92fea4b54ce6f9558f3d40f63103c445361132a03470928aaac884227023.png)
 [Contexto 8](../../assets/originals/53723951de43e91f1c0fe4662c1e99f8934673c0373585477b8a993866c6400b.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/34219013a2d490b9452208cef26d0df863c421e4e2cfe1dfc0d064ee85db1312.png)
+
+```text
+Pailam Kakdn, [2026.12.19 21:09]
+[ Foto ]
+
+Pailam Kakdn, [2026.12.19 21:26]
+[ Foto ]
+
+juliana, [2026.12.19 21:37]
+👏👏👏👏👏
+
+Gia ❤️🎶💚🎶❤️, [2026.12.19 21:41]
+existe sim esta opção.  mas usa usdc polygon.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.19 21:41]
+ensinei meu parceiro a usar a conta revolut para Timi e Timi mall
+
+OLIM, [2026.12.19 21:43]
+abre uma conta no coinbase e facil  de usar e podes comprar pagar transferências
+
+Gia ❤️🎶💚🎶❤️, [2026.12.19 21:45]
+O revolut já tem isso e dá comprar vender receber e enviar. é da usar o saldo que temos aí.
+
+Costa, [2026.12.19 21:46]
+É só trocar a moeda na carteira da TIMI MALL…
+
+Costa, [2026.12.19 21:47]
+Lá também tem a opção de depositar ou levantar USDC na rede polygon
+
+Rui Santos, [2026.12.19 21:47]
+cuidado que muitas Revolut não recebem nem USDT NEM USDC DESDE JUNHO, E novas contas da Revolut abertas em Março também não recebem
+
+Gia ❤️🎶💚🎶❤️, [2026.12.19 21:49]
+usdt e um problema para todas as redes em Portugal.  usdc polygon não. ainda está semana meu parceiro usou para receber usdc da Timi Mall e Timi. 
+mas sim Revolut não é para todos fácil de usar se não conheces bem a aplicação
+
+Gia ❤️🎶💚🎶❤️, [2026.12.19 21:50]
+igual no oks dizem melhor escolher Tr20 invés de usdc  polygon
+
+Gia ❤️🎶💚🎶❤️, [2026.12.19 21:51]
+Na Binance já tem quase um ano que usdt está fora de negócio. 
+e desde o Julho não podemos depositar euros na conta, só crypto moeda ( menos usdt, claro)
+
+Costa, [2026.12.19 21:55]
+Só dei a minha opinião, porque eu faço dessa maneira, depósito e levanto da Revolut para a TIMI MALL e vice versa na moeda USDC e na rede polygon e não tenho queixas…
+Mas, também concordo que para novos usuários da Revolut as condições podem ser diferentes
+
+Costa, [2026.12.19 21:55]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.19 21:58]
+eu acho que para alguns é mais difícil porque o Menu de Revolut é diferente das outras carteiras crypto. mas treinando da certo é é bem seguro.
+
+Miguel Santos, [2026.12.19 21:59]
+👏🏻👏🏻
+
+Gia ❤️🎶💚🎶❤️, [2026.12.19 22:01]
+Da minha conta Millennium já desapareceu dinheiro, já foram feitos pagamentos para certas aplicações que eu não comprei o dei acordo. nclusive o banco deu conta antes de eu reclamar e me bloquearam o cartão e me enviaram outro. 
+dá revolut não sai nem 1 euro sem a minha amprenta!
+
+Jhonatan, [2026.12.19 22:05]
+eu recebo da Timi em USDT na binance
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ea658005a368b5f339fca0d1166fbf536d5bec098a7c797fdd27bbc86a2fcee.png)
+[Contexto 2](../../assets/originals/6212bc8979648fb39c9d6cc5a6b1dfc8deda564d35b7b7aca03c04e02300b9de.png)
+[Contexto 3](../../assets/originals/e18aa9f90df2a1202b98797477cf1d3059659b225e5f6b5e3196994194a61a65.png)
+[Contexto 4](../../assets/originals/fa0fb9c1c2bad42f2f8268352da3c5bec1d67c7071c558c81e019ef4ddd5c4c8.png)
+[Contexto 5](../../assets/originals/ec14d7ee1f6e31fac9e8d797cd13034f12c087f2e6d0f163d8385b9d34d0aa9d.png)
+[Contexto 6](../../assets/originals/1ca0d6e14e2f864f807236f3f9e2bcf3d345fd6aa597a65e57e2314d3dcdb8b6.png)
+[Contexto 7](../../assets/originals/164c4df2fd2c238df824a41ceee16b55266f02c4ec7abe2eaa4a5ad96793dfd2.png)
+[Contexto 8](../../assets/originals/34219013a2d490b9452208cef26d0df863c421e4e2cfe1dfc0d064ee85db1312.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/e22658c68aadf9f641bc7b90d0267d1c6ef1e11225b4edd71cecc9b5523e1331.png)
+
+```text
+Nghabo, [2026.12.19 20:44]
+não estou conseguindo enviar o dinheiro de revolut para TIME MALL alguém pode me ajudar fvr...
+
+Manuela, [2026.12.19 20:49]
+Alguém pode me dizer pra onde se transferir o dinheiro da timi pra se poder levantar ?
+
+Boy on Fleek, [2026.12.19 20:51]
+Ola de novo, espero que esteja bem 😊
+eu não estou a conseguir comprar o Pacote de boas vindas 😅
+da última que teve esta pacote de boas vindas eu comprei, mas desta vez nao 😅
+
+Mily, [2026.12.19 20:52]
+Precisa primeiro de enviar da Revolut para a OKX para converter em USDT e, só depois, pode enviar da OKX para a TIMI MALL.
+
+Nghabo, [2026.12.19 20:53]
+meu okx não está a funcionar.
+
+Infante, [2026.12.19 20:54]
+Eu não negoceio com USDT só USDC
+
+TIMI Mall — Administrador, [2026.12.19 20:54]
+Cada pessoa só pode comprar uma vez.
+
+Natalie, [2026.12.19 20:55]
+[ Foto ]
+
+Natalie, [2026.12.19 20:55]
+Também há membros da minha equipa que não conseguiram comprar o pacote de boas-vindas. Vou preparar primeiro tudo para eles.
+
+Infante, [2026.12.19 20:55]
+Na minha Revolut não existe a opção de receber nem enviar nem negociar em USDT
+
+TIMI Mall — Administrador, [2026.12.19 20:55]
+Pode contactar o seu referenciador ou o assistente da loja do seu gestor. Vou agora ajudar a notificar o assistente da loja do seu gestor; só precisa de ir ver as mensagens dele.
+
+Micaela Meireles, [2026.12.19 20:56]
+USDC rede Polygon
+
+Infante, [2026.12.19 20:56]
+exatamente
+
+Micaela Meireles, [2026.12.19 20:56]
+usa essa
+
+Infante, [2026.12.19 20:56]
+Claro
+
+Pailam Kakdn, [2026.12.19 21:09]
+[ Foto ]
+
+Pailam Kakdn, [2026.12.19 21:26]
+[ Foto ]
+
+juliana, [2026.12.19 21:37]
+👏👏👏👏👏
+
+Gia ❤️🎶💚🎶❤️, [2026.12.19 21:41]
+existe sim esta opção.  mas usa usdc polygon.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/34219013a2d490b9452208cef26d0df863c421e4e2cfe1dfc0d064ee85db1312.png)
+[Contexto 2](../../assets/originals/27f1ef3b4813dbb5f97f864e305775febc254316d2007d60f5558205ba9fc453.png)
+[Contexto 3](../../assets/originals/0a07eb4aac64b5cd13bc8aefcc8fdcd92f4ce0ea2a31ad59f08579ea81d95349.png)
+[Contexto 4](../../assets/originals/265486fb7ca9f0c71a3f5150d1123615fdf9f0608cdf515957c9569d43dc9183.png)
+[Contexto 5](../../assets/originals/3eb6d39cada668a0af470b7ab9bd3ab0785d163e9e1d83865cac4d9fa724fce0.png)
+[Contexto 6](../../assets/originals/b9886f00a917807fb0e60d845870785e8cb0467084c0d26087bf16b26330a01a.png)
+[Contexto 7](../../assets/originals/e40e50559f2fe766c56519be940e59262660a1dc2cdde04d9745ff10610494d3.png)
+[Contexto 8](../../assets/originals/e22658c68aadf9f641bc7b90d0267d1c6ef1e11225b4edd71cecc9b5523e1331.png)
+
