@@ -2195,3 +2195,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/53051b5b2a8f72fe62aadfca48ca96b54f955b0722922d3f627df6b9e55f4af6.png)
 [Contexto 8](../../assets/originals/c06d2718af1696175a3b1759f29003ce2b7cc65e4cda87df3a903760d8e6c36b.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/3f35ffa9bf4a303337064b261f0d07d4d87ff7843a629584b0d341cdbb194f51.png)
+
+```text
+Almeida, [2026.12.19 19:07]
+[ Foto ]
+
+castanheira, [2026.12.19 19:08]
+[ Foto ]
+
+Yolanda, [2026.12.19 19:10]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.19 19:11]
+[ Foto ]
+
+António, [2026.12.19 19:12]
+boa noite
+
+sirlene, [2026.12.19 19:12]
+Olá a todos! 👋😊
+Sou a Sirlene🎉 Hoje consegui recrutar com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Recompensa de comissão de convite obtida desta vez: 195 USDT
+💵 50% de recompensa de recrutamento: 97,5 USDT
+Total acumulado: 292,5
+
+O meu amigo obteve 5 dias de direito de utilização do T5: 63 + 63 + 63 + 63 + 63 = 315 USDT
+
+Agradecimento especial ao meu gestor Alexey e ao apoio e orientação da empresa TIMI 🙏❤️
+
+Ray, [2026.12.19 19:12]
+Olá a todos! Sou o RAY.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 354 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c06d2718af1696175a3b1759f29003ce2b7cc65e4cda87df3a903760d8e6c36b.png)
+[Contexto 2](../../assets/originals/9f53b82deab369310320f426b54c55993a38d65ae37fe72ebbbc6ae442d1998c.png)
+[Contexto 3](../../assets/originals/35319d0af46c851001fb6dde31e4eeb77caab32a54b0d5172c183d503dc4af17.png)
+[Contexto 4](../../assets/originals/7f07153420ddc53946a1a186d7e3945d342542e77544dc2a5333a5f430c80e7a.png)
+[Contexto 5](../../assets/originals/fa6153d53a9bc8e3aa498b5d480d8375486229a3ed239368aeef286b1df5a8b2.png)
+[Contexto 6](../../assets/originals/946428383e1f7b0de89250940faded79532466188b400c31b6d9cc25a9ab5ab0.png)
+[Contexto 7](../../assets/originals/dad64af90757eed7c822d9ba35baf47585266c39008450029a5b7dff6bc6cf46.png)
+[Contexto 8](../../assets/originals/3f35ffa9bf4a303337064b261f0d07d4d87ff7843a629584b0d341cdbb194f51.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/f55fff90e16b47e2ec641ea1e815702c7a40b8c4054c9b6b64beff7ba51b2442.png)
+
+```text
+Leonor, [2026.12.19 18:59]
+Olá a todos, sou a Leonor. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI Mall — Administrador, [2026.12.19 18:59]
+🚀🚀🚀 Atenção, parceiros: faltam 1 horas para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Valentyn, [2026.12.19 19:00]
+[ Foto ]
+
+João Dias, [2026.12.19 19:03]
+[ Vídeo ]
+
+António Costa, [2026.12.19 19:05]
+[ Foto ]
+
+Lemis, [2026.12.19 19:05]
+verdade
+
+Almeida, [2026.12.19 19:07]
+[ Foto ]
+
+castanheira, [2026.12.19 19:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c7725b92c2e41430730cb44ce54eeee627cd842b22593b5de546ba7766b14166.png)
+[Contexto 2](../../assets/originals/7e9e443eb384f7449d3ddff95e87a9f2e2abedbc3c5381dd3f8c863f4a483b31.png)
+[Contexto 3](../../assets/originals/a23b5ae10fc1142ee5af030ff2703d5107ea86f1fad096b8718e3752e7de62d1.png)
+[Contexto 4](../../assets/originals/bc9d800ce4213f550acffc399a8895be84e72fe0097d916743f6297da6f72ec8.png)
+[Contexto 5](../../assets/originals/e953c277979da8e5ae12cffc1d5ac55bcc1315466a7e7c1ee9d421f82e54c22a.png)
+[Contexto 6](../../assets/originals/322cfee7f189dc3b0ff5315b169271b341d0ebd8acf6c936acd417a5ec55f38d.png)
+[Contexto 7](../../assets/originals/9ae5c34857b508c991bf4761b0cf6ceb16f452a0b0c1db95b594fee334135903.png)
+[Contexto 8](../../assets/originals/f55fff90e16b47e2ec641ea1e815702c7a40b8c4054c9b6b64beff7ba51b2442.png)
+
