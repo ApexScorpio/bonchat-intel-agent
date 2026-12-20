@@ -9178,3 +9178,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/75122ca2515312e0720de191e7f295ea8a76d8d6811d2050e28fc9f29a4bc608.png)
 [Contexto 8](../../assets/originals/eba3a5c5e30d51668b50d09a172cc437a2ca753db73988d18153b7fd61bc5c89.png)
 
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/0b1468f2831a09f8f79dfb12a2d2375002b69361e40de972de6ce542892c699a.png)
+
+```text
+Lucy MArie, [2026.12.19 10:13]
+[ Vídeo ]
+
+Lucy MArie, [2026.12.19 10:13]
+[ Vídeo ]
+
+marylene, [2026.12.19 10:15]
+bonjour
+
+Edu, [2026.12.19 10:16]
+ontem consegui recrutar o meu 2° parceiro... e gostava de agradecer ao Antonio que foi quem me integrou na Timi e ao meu querido Gestor o James Vick por todo o apoio e paciência que me teem  transmitido🙏💪💚
+
+Lillian, [2026.12.19 10:17]
+[ Foto ]
+
+Lillian, [2026.12.19 10:17]
+Já carreguei as contas dos novos membros da equipa. Assim que der 12h00, compram o pacote de boas-vindas. 👍😊
+
+Carlos, [2026.12.19 10:18]
+Olá a todos, sou Carlos . Acabei de ajudar 1 amigo para ingressar um novo parveiro na  TIMI.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Comissão de recrutamento obtida desta vez: 56 USDT
+Recompensa de 50% pela comissão de convite: 28 USDT
+Rendimento de hoje até agora: 84 USDT
+O meu amigo recebeu 3 dias de direito de utilização do T4: 30× 3 = 90 USDT.
+
+Agradeço ao meu gestor ALEXEY pela ajuda; e também agradeço à empresa TIMI.
+
+Paulinho Couto, [2026.12.19 10:19]
+[ Foto ]
+
+Paulinho Couto, [2026.12.19 10:19]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Túlio Vaz, [2026.12.19 10:21]
+@Carlos Parabéns à tua equipa pelo novo membro 👏🏻👏🏻
+
+ss, [2026.12.19 10:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e9c06631d9b8fc3ec6caf3e643032d26e423797c11bc3fab07855770f83d1c2f.png)
+[Contexto 2](../../assets/originals/e331b863c859a44aee7b928549d9b5e393ae3d2fbe56e56d22bd1a56d44f67ff.png)
+[Contexto 3](../../assets/originals/f61bb2d55028e49dce8b2ff8cc96382962ad5564ee3d3df9d781c1bcf43142e1.png)
+[Contexto 4](../../assets/originals/f3cd77a0b68dfbdad3d2f87c83385671fcd8aea44429921649fde4fd57778334.png)
+[Contexto 5](../../assets/originals/8cde636f007bd20e4309adf5f6709a465079d516bde826cefbfd25fafaffb911.png)
+[Contexto 6](../../assets/originals/dbde19f4774da1b578e079c20fe3c5d701323df699bf3374338127b6821f5c60.png)
+[Contexto 7](../../assets/originals/16a1cb9d4404c49188c67a087abcb505d88a8e646d35b040b3d1bd6e8c71aa3f.png)
+[Contexto 8](../../assets/originals/0b1468f2831a09f8f79dfb12a2d2375002b69361e40de972de6ce542892c699a.png)
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/1291883c0e5b0c656c037e9daf861cad0ce7de09ffd0823455fab2f1d8496677.png)
+
+```text
+TIMI, [2026.12.18 23:17]
+Boa notícia! Boa notícia!
+
+🎁 1. O recomendante pode receber uma recompensa extra de 50% pelo recrutamento!
+
+Recrutar T3 — recompensa original de 56 USDT — agora 84 USDT
+
+Recrutar T4 — recompensa original de 195 USDT — agora 292,5 USDT
+
+Recrutar T5 — recompensa original de 405 USDT — agora 607,5 USDT
+
+🎁 2. Benefício para novos parceiros: comprar um nível e receber um nível de experiência;
+
+Novo parceiro que compra o dispositivo T3: pode usufruir de experiência com o dispositivo T4 durante 3 dias
+
+Novo parceiro que compra o dispositivo T4: pode usufruir de experiência com o dispositivo T5 durante 5 dias
+
+Novo parceiro que compra o dispositivo T5: pode usufruir de experiência com o dispositivo T6 durante 7 dias
+
+📅 Período da atividade: restam 2 dias
+
+Pedimos a todos os parceiros que partilhem atempadamente esta boa notícia com os membros da equipa e com os amigos interessados que vos rodeiam, para se ajudarem uns aos outros, novos e antigos parceiros, a receber em conjunto os benefícios da empresa.
+
+isabelle, [2026.12.19 10:07]
+bonjour
+
+Freitas, [2026.12.19 10:10]
+Olá a todos, sou Bruno Freitas. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 560 USDT (T3)
+Comissão de recrutamento obtida desta vez: 56 USDT
+Recompensa de 50% pela comissão de convite: 28 USDT
+Rendimento de hoje até agora: 84 USDT
+O meu amigo recebeu 3 dias de direito de utilização do T4: 30× 3 = 90 USDT.
+
+Agradeço ao meu gestor James Vick pela ajuda; e também agradeço à empresa TIMI.
+
+Eduardo, [2026.12.19 10:10]
+um excelente dia pra todos nós
+
+Edu, [2026.12.19 10:12]
+[ Foto ]
+
+jociano lopes, [2026.12.19 10:12]
+Bom dia
+
+Lucy MArie, [2026.12.19 10:13]
+[ Vídeo ]
+
+Lucy MArie, [2026.12.19 10:13]
+[ Vídeo ]
+
+marylene, [2026.12.19 10:15]
+bonjour
+
+Edu, [2026.12.19 10:16]
+ontem consegui recrutar o meu 2° parceiro... e gostava de agradecer ao Antonio que foi quem me integrou na Timi e ao meu querido Gestor o James Vick por todo o apoio e paciência que me teem  transmitido🙏💪💚
+
+Lillian, [2026.12.19 10:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b1468f2831a09f8f79dfb12a2d2375002b69361e40de972de6ce542892c699a.png)
+[Contexto 2](../../assets/originals/04d3aad280e37226aaba16526f614138b8d17e5ddbbd4a4b9aa2e2aef6d18262.png)
+[Contexto 3](../../assets/originals/3ec8dcec6468996226ec954dd504c1bab0dcafcd5cb0a2c02737d6559d20ddb2.png)
+[Contexto 4](../../assets/originals/fe5e2effc3982742f1ed83ca186c4c0988ccfa5cfa757bb6bcfbee43d3b5d4f0.png)
+[Contexto 5](../../assets/originals/8f42767dbf2bc7b2fd545eb82880f68840796d267bdccda9a92548907938025a.png)
+[Contexto 6](../../assets/originals/e310ddd1a41a2792030001b93f60d83a1a7ed0e22332553e405623e9468b1639.png)
+[Contexto 7](../../assets/originals/098c6c310e2376618771a5195fdc28ed06c913e49559345c7cfd5e61c34aa841.png)
+[Contexto 8](../../assets/originals/1291883c0e5b0c656c037e9daf861cad0ce7de09ffd0823455fab2f1d8496677.png)
+
