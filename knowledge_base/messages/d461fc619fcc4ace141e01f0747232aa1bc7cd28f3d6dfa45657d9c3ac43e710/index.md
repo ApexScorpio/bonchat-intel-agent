@@ -10159,3 +10159,148 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/040a424065cb9eb4e3418226cf1b6023f0e24467c2e9fe2303fb00241dbe2ffc.png)
 [Contexto 8](../../assets/originals/6ae6dc3de3e68c224927d770751f721fd2ce02732a508448024af72d4652b9cd.png)
 
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/76759d14cf2f5f2a9dcd38a7bbb7d318f3a2b759e49f75a9580ec4997265d697.png)
+
+```text
+Theodore, [2026.12.18 23:12]
+[ Vídeo ]
+
+Theodore, [2026.12.18 23:12]
+[ Vídeo ]
+
+Theodore, [2026.12.18 23:12]
+🎉 Boa notícia! A campanha de bónus por tempo limitado tem apenas 2 dias restantes!
+
+Esta campanha tem dois grandes benefícios:
+
+Primeiro: a comissão de recrutamento aumenta 50%! Convida novos parceiros e recebe uma recompensa de recrutamento mais alta.
+
+Segundo: experiência de 5 dias com equipamento de um nível acima! Por exemplo, se comprares T4, podes experimentar o equipamento T5 durante 5 dias, a 63 USDT por dia, num total de 315 USDT em 5 dias (sujeito às regras da campanha).
+
+Período da campanha: 14 a 20 de dezembro
+
+Aproveitem os últimos dois dias, partilhem atempadamente os detalhes da campanha e as regras de participação, para que mais parceiros fiquem a conhecer a campanha!
+
+❤️ Vamos todos agarrar esta oportunidade e receber 2027!
+
+Theodore, [2026.12.18 23:12]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+Theodore, [2026.12.18 23:13]
+[ Foto ]
+
+Theodore, [2026.12.18 23:13]
+A TIMI MALL lançou outra vez um pacote de boas-vindas para novos membros. Os parceiros que ainda não levantaram o pacote de boas-vindas para novos membros, adicionem a minha assistente da TIMI MALL, Millie.
+
+Desta vez o pacote de boas-vindas para novos membros é diferente do anterior. Desta vez, 100 dólares em 3 dias podem render 125,55 dólares.
+
+Os agentes, ao levantarem o pacote de boas-vindas para novos membros pela primeira vez, investem 100 dólares e podem ganhar 145,55 dólares.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ae6dc3de3e68c224927d770751f721fd2ce02732a508448024af72d4652b9cd.png)
+[Contexto 2](../../assets/originals/ab440039af128800c5936e8d65a96aef37dcd0b8d5bd191fd5126c119b8cebf0.png)
+[Contexto 3](../../assets/originals/2f54c0fe52e23b957417b94ebdd971fd8bed3cf765ec004cb65ab75ea446015f.png)
+[Contexto 4](../../assets/originals/467ee383040783bec9759992c70d886923b87a1d61084e5dcd006a5fd5af7527.png)
+[Contexto 5](../../assets/originals/6bbf7ba5bc0ecef6b13d648bfc925d2b799c33b6d09d894fa8ea54d37d349649.png)
+[Contexto 6](../../assets/originals/b6e61d33b59e57a85c19083f7c8ab2f0e6778a0aeab16cc5b2f38dfb5e957033.png)
+[Contexto 7](../../assets/originals/bb96ece327055c9aef5560487b4a805ed7fd69c59c2c1a3eb8f5784bd6f43ad7.png)
+[Contexto 8](../../assets/originals/76759d14cf2f5f2a9dcd38a7bbb7d318f3a2b759e49f75a9580ec4997265d697.png)
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/ce38ccdcd350ab5e490a1bf11dbe089447b82f96942d4e118fe8f91cb842a4a5.png)
+
+```text
+ACAC, [2026.12.18 22:28]
+A comissão de convite e a comissão extra de 50% já chegaram. O meu amigo também tem 5 dias de rendimentos do dispositivo T5 e tornou-se parceiro oficial TIMI, a gerar rendimentos no TIMI.
+
+ACAC, [2026.12.18 22:29]
+[ Foto ]
+
+ACAC, [2026.12.18 22:29]
+Olá a todos, sou a ACAC. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Victor Bravo, [2026.12.18 22:31]
+A reunião destacou o crescimento da equipa em 2026 e a necessidade de definir novas metas para 2027. As prioridades são investir em aprendizagem, organização e novos líderes, e expandir a equipa para ganhar mercado. Foi apresentado o prémio anual de US$ 400 mil para o melhor gestor. Mantêm-se as promoções atuais: bónus de indicação 50% maior, oferta de equipamentos e regresso do pacote de boas-vindas. O foco é crescer em equipa e melhorar os resultados no próximo ano.
+
+Versão ainda mais curta (para mensagem):
+
+Reunião de balanço de 2026 e metas para 2027: vamos apostar em formação, liderança e crescimento da equipa. Há um prémio de US$ 400 mil para o melhor gestor, bónus de indicação 50% maior, equipamentos e o pacote de boas-vindas de volta.
+
+Aguiar, [2026.12.18 22:33]
+Boa noite  TIMI
+
+pinto, [2026.12.18 22:46]
+boa noite alguem me consegue dar o código da noite
+
+António, [2026.12.18 22:48]
+[ Foto ]
+
+António, [2026.12.18 22:48]
+Sou o António e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202.5 USDT
+
+O meu amigo recebeu o direito de utilização do dispositivo T6 durante 7 dias: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Theodore, [2026.12.18 23:12]
+[ Vídeo ]
+
+Theodore, [2026.12.18 23:12]
+[ Vídeo ]
+
+Theodore, [2026.12.18 23:12]
+🎉 Boa notícia! A campanha de bónus por tempo limitado tem apenas 2 dias restantes!
+
+Esta campanha tem dois grandes benefícios:
+
+Primeiro: a comissão de recrutamento aumenta 50%! Convida novos parceiros e recebe uma recompensa de recrutamento mais alta.
+
+Segundo: experiência de 5 dias com equipamento de um nível acima! Por exemplo, se comprares T4, podes experimentar o equipamento T5 durante 5 dias, a 63 USDT por dia, num total de 315 USDT em 5 dias (sujeito às regras da campanha).
+
+Período da campanha: 14 a 20 de dezembro
+
+Aproveitem os últimos dois dias, partilhem atempadamente os detalhes da campanha e as regras de participação, para que mais parceiros fiquem a conhecer a campanha!
+
+❤️ Vamos todos agarrar esta oportunidade e receber 2027!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/76759d14cf2f5f2a9dcd38a7bbb7d318f3a2b759e49f75a9580ec4997265d697.png)
+[Contexto 2](../../assets/originals/a7b3a35d4e04cb3c284152960c6d26e3dac5a2a7660b0451a781f8a3b6c8ebdd.png)
+[Contexto 3](../../assets/originals/ad1382b14c625580530f94ca0dff849d231af274755e3796e5725716b5282876.png)
+[Contexto 4](../../assets/originals/fd9f24335034de546cd4b84dd55bfff0d92fbaf34686b31db53ac5fbf0a78a96.png)
+[Contexto 5](../../assets/originals/429d182b2c6032e4da2c674d140b9d8b205ac15dcef754833942f2eee7f143a6.png)
+[Contexto 6](../../assets/originals/64a5257430c72aab1538b2b7b1898989762bcec32caed6590bfb50929932c7f6.png)
+[Contexto 7](../../assets/originals/01a08b036def2304f423321de7ad0c29811fb7a971b7068e86ca791d6c6a8ac6.png)
+[Contexto 8](../../assets/originals/ce38ccdcd350ab5e490a1bf11dbe089447b82f96942d4e118fe8f91cb842a4a5.png)
+
