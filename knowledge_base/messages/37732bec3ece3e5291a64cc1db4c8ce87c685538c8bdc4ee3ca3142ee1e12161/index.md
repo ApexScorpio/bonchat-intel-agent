@@ -671,3 +671,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1a5b08bad1bc34e34374fcc941be2fbdd75341b52d8ae89608212e4dd4b944b5.png)
 [Contexto 8](../../assets/originals/40fdec85528a0e3d54077bab380633392a281dd7effbe61f135c609e014a3a6f.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/b879ac4ed72deae3001a281031d9544b8d55ce8cef0cebb1f31a1dce87d45343.png)
+
+```text
+Quintino, [2026.12.19 16:36]
+[ Foto ]
+
+Quintino, [2026.12.19 16:36]
+Obrigado James pela recompensa do Gestor.
+
+TIMI, [2026.12.19 16:48]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:48]
+🚀🚀🚀A agente Yanca, do Brasil, organizou um jantar de equipa com mais de 20 pessoas e, através da comunicação cara a cara, deu a conhecer a TIMI a mais amigos.
+
+Esperamos que todos possam também organizar ativamente encontros semelhantes, partilhar experiências, reforçar o intercâmbio e promover o crescimento conjunto da equipa!
+
+viegas, [2026.12.19 17:18]
+Muito bom
+
+Edilson, [2026.12.19 17:29]
+Olá a todos! Sou a Edilson.
+
+Hoje, consegui ajudar o meu colega de equipa Suzimary a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+João Dias, [2026.12.19 17:36]
+[ Vídeo ]
+
+suzi, [2026.12.19 17:43]
+Suzimary, partilha esta informação em todos os grupos, incluindo o grupo de agentes da empresa Equipa de Agentes de Elite da TIMI.
+
+Lazara Duarte, [2026.12.19 17:49]
+[ Foto ]
+
+Lazara Duarte, [2026.12.19 17:49]
+Levantamento recebido com sucesso 🤑
+
+TIMI, [2026.12.19 17:54]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:54]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+Infante, [2026.12.19 18:12]
+[ Foto ]
+
+Yolanda, [2026.12.19 18:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/40fdec85528a0e3d54077bab380633392a281dd7effbe61f135c609e014a3a6f.png)
+[Contexto 2](../../assets/originals/4041ea931a455210a72f785996b4e672bbf4373c9a37518fd9a1f96fb88c7163.png)
+[Contexto 3](../../assets/originals/1a51bd8db3b366ae98e74caf6f9fec917182ff18ef271aac8ff729c46ffbe4f5.png)
+[Contexto 4](../../assets/originals/d6912ff2707a8642aa3d378168d2864fe578f2808712b4217142fa7f23fe6b87.png)
+[Contexto 5](../../assets/originals/ff7999f3d20a6517effc8a067e0f4db2a9c682b6f55c81d14e106fcb8bde9fbe.png)
+[Contexto 6](../../assets/originals/97374323b0cad850177dd954ae5e63100c7864ba49adc385ad319ec7b3147cf1.png)
+[Contexto 7](../../assets/originals/53a3d63c13f505636caa619711282292d10f6fe933abf2f96825383a957d726b.png)
+[Contexto 8](../../assets/originals/b879ac4ed72deae3001a281031d9544b8d55ce8cef0cebb1f31a1dce87d45343.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/ffb3cdc7119338626c03f97d293fdf7120c27e5b0f00680039c023f18ce66a17.png)
+
+```text
+Julio, [2026.12.19 15:47]
+[ Vídeo ]
+
+jeff, [2026.12.19 16:00]
+[ Foto ]
+
+jeff, [2026.12.19 16:00]
+Obrigado James
+
+Lanoria, [2026.12.19 16:13]
+[ Foto ]
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+🚀🚀🚀Convidamos todos os parceiros a visitar, aprender e trocar ideias no Centro de Experiência TIMI. No local, podem conhecer a equipa e as regras de participação; os parceiros que reúnam as condições da atividade têm ainda a oportunidade de participar na atividade de abrir envelopes e ganhar dinheiro em espécie. Convidamos também todos a trazer amigos interessados para conhecer e experimentar juntos!
+
+Quintino, [2026.12.19 16:36]
+[ Foto ]
+
+Quintino, [2026.12.19 16:36]
+Obrigado James pela recompensa do Gestor.
+
+TIMI, [2026.12.19 16:48]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:48]
+🚀🚀🚀A agente Yanca, do Brasil, organizou um jantar de equipa com mais de 20 pessoas e, através da comunicação cara a cara, deu a conhecer a TIMI a mais amigos.
+
+Esperamos que todos possam também organizar ativamente encontros semelhantes, partilhar experiências, reforçar o intercâmbio e promover o crescimento conjunto da equipa!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b879ac4ed72deae3001a281031d9544b8d55ce8cef0cebb1f31a1dce87d45343.png)
+[Contexto 2](../../assets/originals/5355748faf788ebe5188ead7f1c84a9bda634a12f6e5533dfcfe4fba2efe0dbb.png)
+[Contexto 3](../../assets/originals/515eb7a64aee66c5103930ed2241e67af4cfd613a0b15bfd012bb7fdc5487aac.png)
+[Contexto 4](../../assets/originals/e5a6867fec7448954869c89841c252a0335dbbd02c54bf9e0560eed51bac46fb.png)
+[Contexto 5](../../assets/originals/4cb95da9a58a5d8c76d53695d52fc267de146fc7b70ed6e715d327e0980e15c2.png)
+[Contexto 6](../../assets/originals/68b489e07486097eb8984aed8946a1fdebe72bd10b9d75eb2d55db2411950237.png)
+[Contexto 7](../../assets/originals/65418f1235377a1448a8ef3ca511966d415a9b975918d46bc5422b3263d3c200.png)
+[Contexto 8](../../assets/originals/ffb3cdc7119338626c03f97d293fdf7120c27e5b0f00680039c023f18ce66a17.png)
+
