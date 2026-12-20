@@ -4654,3 +4654,96 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/1c17002fd6ef4ece7497956c99b4db3ef0910540f660842e514d8f9d95056c5e.png)
 [Contexto 9](../../assets/originals/125f8d53a9a7f9d25a280a1e4df05886a65617db4e83a2c30a1e2c27cf619060.png)
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/c69f7f044b26a394573dc080d4e8449cd0732ad781aae3c8f60d030c5fd622aa.png)
+
+```text
+Aldegunda, [2026.12.19 15:31]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.19 15:34]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.19 15:34]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+
+Fernando, [2026.12.19 15:40]
+[ Foto ]
+
+Erick, [2026.12.19 15:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/125f8d53a9a7f9d25a280a1e4df05886a65617db4e83a2c30a1e2c27cf619060.png)
+[Contexto 2](../../assets/originals/7fbb050bb6634d5a23aef6a0b8ecc8325c4a774691579f8653ec9fa2aa0080fb.png)
+[Contexto 3](../../assets/originals/c0cc16e2f9e0096e67a4448a11e3a8cd5097d9516e865a15b762cb090618dd2e.png)
+[Contexto 4](../../assets/originals/74ab1db31c7eadefc9f4403b2de03cc48c866a0e2c6b650258d4ee7197ae2030.png)
+[Contexto 5](../../assets/originals/9e3070450e3f769b5040489ba0687d872b615c51f33917efdbc118be4f228f95.png)
+[Contexto 6](../../assets/originals/8b97c08c8d3da9eeca323be92b6f40a28df026b6ddf926bb84964326555f4625.png)
+[Contexto 7](../../assets/originals/7471b93c94d8051b8fd5f85becc4bb70796fa7265c0a7f1c3c581afe801f70db.png)
+[Contexto 8](../../assets/originals/c69f7f044b26a394573dc080d4e8449cd0732ad781aae3c8f60d030c5fd622aa.png)
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/1c645afd3c371a99050baaa69be917b61da49b03ac9e6f71f26b9ae46e50f9e2.png)
+
+```text
+D. Reis, [2026.12.19 15:25]
+Eu sou o Diogo Reis, e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 16
+Objetivo do desafio: 36 pessoas na equipa
+Tempo do desafio: fim do mês. 
+Recompensa do desafio: 1000 dólares 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+TIMI, [2026.12.19 15:25]
+[ Foto ]
+
+TIMI, [2026.12.19 15:25]
+📢 ESTÃO TODOS CONVIDADOS A PARTICIPAR DA NOSSA LIVE! 🚀
+
+Venham acompanhar, aprender, esclarecer dúvidas e ficar por dentro das novidades da TIMI!
+🎁 Participe e tenha também a possibilidade de ganhar bônus de resgate!
+📅 Segunda, quarta, sexta e sábado
+⏰ Às 16h05
+📺 Acesse nosso canal:
+https://youtube.com/@timiecomov?si=LmkaDVjAsMDr89NX
+💚 Contamos com a participação de todos! Compartilhe e convide seus parceiros!
+
+Nata, [2026.12.19 15:26]
+[ Foto ]
+
+Aldegunda, [2026.12.19 15:31]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.19 15:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5a5866cd8692306a64f244cd8db014ef45b7cee2d1ac6445f805423997a591e.png)
+[Contexto 2](../../assets/originals/f89fdb574ba7d71ae98a267a1ace6b74c996ddf287b7836e2b05d7faa4523256.png)
+[Contexto 3](../../assets/originals/7aa9137f649c8b29f780feebc0815d488c808a4e221ec49b2620f62a8f54cc72.png)
+[Contexto 4](../../assets/originals/3fd3102727ba129448c90a82611ceb0ae343a95e833f9f4323b68662884bf5f5.png)
+[Contexto 5](../../assets/originals/8945f7acd319ed389b3b92e868c22e74f0924e8a87ff85e73b3b3e73bf43bc98.png)
+[Contexto 6](../../assets/originals/65c9a66f61ab7c0fb5c4b0644fb6022169bb26270ef277b84e6c891445b59d1e.png)
+[Contexto 7](../../assets/originals/8fa70f049cbb15ab51089b8baf9b092e409181b1fd373bc8cb67feae98b1b41c.png)
+[Contexto 8](../../assets/originals/1c645afd3c371a99050baaa69be917b61da49b03ac9e6f71f26b9ae46e50f9e2.png)
+
