@@ -4984,3 +4984,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/744715522c82073f1ba636cce2933e0a08a6dbd605f6f4cb2672d6fbdae05a35.png)
 [Contexto 8](../../assets/originals/a448ba33037be4ac0dc04991cf34f8b59900d460408c956864dc9e4681f27431.png)
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/866cd06ed6485e43bae5a74831d8d928c29ccc9844ad34473892e269a65ae683.png)
+
+```text
+Sol, [2026.12.19 14:44]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+carlos, [2026.12.19 14:46]
+[ Foto ]
+
+carlos, [2026.12.19 14:46]
+[ Foto ]
+
+carlos, [2026.12.19 14:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a448ba33037be4ac0dc04991cf34f8b59900d460408c956864dc9e4681f27431.png)
+[Contexto 2](../../assets/originals/aa193e4a575b19b7b43b5fcc0b74762adcad6393dbfa28df6a3d974349cef78e.png)
+[Contexto 3](../../assets/originals/47833e7a3afafb7a960c1c9d3eaa6f823c1f20f78f12d62f4fa7a200855425ce.png)
+[Contexto 4](../../assets/originals/98908d5f5a580fe6277fdb0183461384ffe461aec86213a83a8269160d11267b.png)
+[Contexto 5](../../assets/originals/c27063fad1f6e8ee9a557d59d41ef68660f269b6bbd9572175bac00655a891d8.png)
+[Contexto 6](../../assets/originals/36e31f25f4c2dd5d47e90aaee49d6ca0778db475c0bb54de9715edaecd6f30bb.png)
+[Contexto 7](../../assets/originals/836cdcafa66b18f29f600881db399117312722bfc13ad2696b75462003cd9f3e.png)
+[Contexto 8](../../assets/originals/866cd06ed6485e43bae5a74831d8d928c29ccc9844ad34473892e269a65ae683.png)
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/d868e5c57f65f8c17fb57b11239e6d100c1ef7759e3a79c330b2f205bdf3d485.png)
+
+```text
+gkajx, [2026.12.19 14:31]
+[ Foto ]
+
+Célia, [2026.12.19 14:31]
+Então os membros antigos também precisam de participar ou é principalmente dirigido aos novos
+
+gkajx, [2026.12.19 14:32]
+A comissão de convite e a comissão extra de 50% já foram recebidas. O meu amigo tem 5 dias de rendimentos do dispositivo T5 e tornou-se parceiro oficial TIMI.
+
+gkajx, [2026.12.19 14:32]
+[ Foto ]
+
+Ivoneide, [2026.12.19 14:33]
+ola
+
+Túlio Vaz, [2026.12.19 14:34]
+Claro que também é preciso cada pessoa tem experiências diferentes e a troca também permite aprender coisas novas
+
+Ana pimpão, [2026.12.19 14:34]
+Boa tarde
+
+gkajx, [2026.12.19 14:34]
+Olá a todos sou a gkajx acabei de convidar 1 amigo para se juntar ao TIMI
+
+Nível de adesão do novo membro 1300 USDT T4
+Comissão de recrutamento obtida desta vez 195 USDT
+Recompensa de 50% pela comissão de convite 97,5 USDT
+Rendimento de hoje até agora 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5 63 × 5 = 315 USDT
+
+Agradeço ao meu gestor pela ajuda e também agradeço à empresa TIMI
+
+Miguel Santos, [2026.12.19 14:36]
+Os membros antigos também podem partilhar experiências e ajudar os novos a evitar alguns desvios
+
+Jose Oliveira, [2026.12.19 14:41]
+Boa Tarde
+
+Célia, [2026.12.19 14:43]
+Assim visto as atividades presenciais não são só ouvir também são todos a aprender uns com os outros
+
+maria quintinhas, [2026.12.19 14:44]
+.
+
+Sol, [2026.12.19 14:44]
+Caros parceiros, de seguida divulgo os prémios de final de ano TIMI 2026:
+
+Prémio Melhor Gestor do Ano: 400.000 USDT (número de vagas a definir)
+Prémio Melhor Proatividade do Ano: 20.000 USDT (3 nomeados)
+Prémio Melhor Equipa do Ano: 8.000 USDT (5 nomeados)
+Prémio Melhor Agente do Ano: 2.000 USDT (30 nomeados)
+Prémio Melhor Líder MALL do Ano: 1.000 USDT (30 nomeados)
+
+Nota especial: o prémio de 400.000 USDT de Melhor Gestor é atribuído exclusivamente a gestores; os outros quatro prémios destinam-se a agentes e parceiros.
+
+Neste momento, as listas de vencedores de todos os prémios ainda não estão definidas. Os próximos 15 dias são o período decisivo para lutar pelos prémios. Se achas que tens capacidade para ganhar um prémio, podes contactar-me diretamente, que eu recomendo-te e apoio-te na candidatura.
+
+Ao mesmo tempo, também espero que apoiem ativamente a minha candidatura ao Prémio Melhor Gestor do Ano. Seja recrutar novos membros, formar agentes ou ajudar os membros da equipa a subir de nível, tudo isso são contribuições importantes para o desenvolvimento da equipa. Cada esforço e apoio vosso, eu vejo e guardo.
+
+Últimos 15 dias, vamos agir com determinação, lutar pela nossa própria honra, por nós, pela família, pela equipa, dar tudo!
+
+carlos, [2026.12.19 14:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/866cd06ed6485e43bae5a74831d8d928c29ccc9844ad34473892e269a65ae683.png)
+[Contexto 2](../../assets/originals/a136f8289e54992bc277f26552a333cd83e5e26080eec087aa50823560803375.png)
+[Contexto 3](../../assets/originals/7366d041adb5b797d914c14b0bba086004d53f97fb7aef8db642fe7f9fc8db34.png)
+[Contexto 4](../../assets/originals/b49cb287bc12176198905667ca7d059665982d53a7916c01dd27783e146344e3.png)
+[Contexto 5](../../assets/originals/fbc38cd3af9d32d50a3d65ce4716d52d2767c586cc72dbedc4bea30f4ea1e680.png)
+[Contexto 6](../../assets/originals/7f75d23d54374d026e8d785ddbc7f76e35dd932ed8432a09fdc49c65e5e96653.png)
+[Contexto 7](../../assets/originals/9fa623ce50d9eea0dd75a249f215916dfba3ca45f8e2b4344a057acdf589842b.png)
+[Contexto 8](../../assets/originals/d868e5c57f65f8c17fb57b11239e6d100c1ef7759e3a79c330b2f205bdf3d485.png)
+
