@@ -9773,3 +9773,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2dbc3ef111df647d55e341a111b927633f2cdf45f9167d9196d356b5ebd10105.png)
 [Contexto 8](../../assets/originals/3852096c7cb54334a2e20aa54a1702a9139ed6c37943f8027936508f0028da8d.png)
 
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/c0df4b236f8bf3d8177366794ad75a6abb83fd5dd68aad10601c69d6ce8537b7.png)
+
+```text
+TIMI, [2026.12.19 11:06]
+🎉 🎉 🎉 O agente José, da equipa do gestor Theodore, participou no sorteio Elite e ganhou um iPhone 18 no valor equivalente a 2200 USDT.
+
+TIMI Mall — Administrador, [2026.12.19 11:08]
+🚀🚀🚀 Atenção, parceiros: faltam 50 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Ailine, [2026.12.19 11:21]
+bom dia
+
+Max, [2026.12.19 11:27]
+[ Foto ]
+
+Max, [2026.12.19 11:28]
+saque recebido
+
+TIMI Mall — Administrador, [2026.12.19 11:36]
+🚀🚀🚀 Atenção, parceiros: faltam 25 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Inácio, [2026.12.19 11:36]
+[ Foto ]
+
+renato, [2026.12.19 11:40]
+Bom fim de semana a todos
+
+Paulo, [2026.12.19 11:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3852096c7cb54334a2e20aa54a1702a9139ed6c37943f8027936508f0028da8d.png)
+[Contexto 2](../../assets/originals/7a468467561f92c9ed09b74160e1e3dd152a7296e2e7e6bbde5c9c738643cb80.png)
+[Contexto 3](../../assets/originals/b2ad7a760386310c4d9be0b44c6bfc62e5c6b85d448c7cadb3b819c253e1b20a.png)
+[Contexto 4](../../assets/originals/942b6e687f39fa4d35363dc9bbfe4f301def889b89a3a7f6438fa8506eb06d46.png)
+[Contexto 5](../../assets/originals/72050f433d19e163b948c77e74bb00fbfdbee9bc52f0f0db148d324cf6727a10.png)
+[Contexto 6](../../assets/originals/8432bdf9a8c06ece6c9549bbc634780d98400cb77c8c2f303361f3f474665664.png)
+[Contexto 7](../../assets/originals/258d7803309155cc2c580f9bb6f991db64ac5a1f6979b67770f236d6dc7cce98.png)
+[Contexto 8](../../assets/originals/c0df4b236f8bf3d8177366794ad75a6abb83fd5dd68aad10601c69d6ce8537b7.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/3535d34902de61c3ab2707786650038c6a3dcffac5362c52182d4ce251ffdcec.png)
+
+```text
+Nelson, [2026.12.19 10:58]
+Sou o Nelson e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202.5 USDT
+
+O meu amigo recebeu o direito de utilização do dispositivo T6 durante 7 dias: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+TIMI, [2026.12.19 10:59]
+[ Vídeo ]
+
+TIMI, [2026.12.19 10:59]
+👏👏👏A Sharon, membro da equipa do gestor Alexey, fez a equipa crescer de 5 para 40 pessoas num mês e recebeu do Alexey a recompensa de um iPhone 18.
+
+TIMI, [2026.12.19 11:05]
+[ Vídeo ]
+
+TIMI, [2026.12.19 11:05]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+Gouveia, [2026.12.19 11:05]
+[ Foto ]
+
+TIMI, [2026.12.19 11:06]
+[ Vídeo ]
+
+TIMI, [2026.12.19 11:06]
+🎉 🎉 🎉 O agente José, da equipa do gestor Theodore, participou no sorteio Elite e ganhou um iPhone 18 no valor equivalente a 2200 USDT.
+
+TIMI Mall — Administrador, [2026.12.19 11:08]
+🚀🚀🚀 Atenção, parceiros: faltam 50 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Ailine, [2026.12.19 11:21]
+bom dia
+
+Max, [2026.12.19 11:27]
+[ Foto ]
+
+Max, [2026.12.19 11:28]
+saque recebido
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c0df4b236f8bf3d8177366794ad75a6abb83fd5dd68aad10601c69d6ce8537b7.png)
+[Contexto 2](../../assets/originals/ab68f7ae67f6a2ee41a815826cc95cbb0b7b809afe7e671b3bf3e2503db20488.png)
+[Contexto 3](../../assets/originals/a9070980f946d4b27b2da94ddfb0e741154132231c1e341f25d991ed65e9ce85.png)
+[Contexto 4](../../assets/originals/2a4b8b48d957541904481e1301c38f47800f574e45ca7d048849a46fabca5843.png)
+[Contexto 5](../../assets/originals/b0ea1a1da56b23e277cf491d5fec99e92035da72a92d0e2a3acfdd50aca5e60e.png)
+[Contexto 6](../../assets/originals/48f0a7a0cae992a5a39985e3847be02f321f1c55f5a7450021319a1dadbd716e.png)
+[Contexto 7](../../assets/originals/48322eef6da6c9afbc580e50318f1c6d0056d57407797b2d8ac0901c4fd609ef.png)
+[Contexto 8](../../assets/originals/3535d34902de61c3ab2707786650038c6a3dcffac5362c52182d4ce251ffdcec.png)
+
