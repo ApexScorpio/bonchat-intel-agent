@@ -959,3 +959,247 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d6d979249fe2ca0d7f92135dfeea1aa8f2e6be9c6afccadba0c7ea7556b8d89f.png)
 [Contexto 8](../../assets/originals/1c80d7ccd90da08975cef4a35ec36d7eea391da08d1c597a0f5ed453c00eb913.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/ff11fc50327d25b27da6a66cc0f58ab01f795b5e78be918febe1113807b89ad5.png)
+
+```text
+ANGELINA GOMEZ, [2026.12.19 21:39]
+Totalmente 👍🏼
+
+Sandra sousa, [2026.12.19 21:39]
+boa noite a todos
+
+Suely Domingues, [2026.12.19 21:39]
+Obrigado Theodore a reunião foi muito descontraída eu amei
+
+Sara, [2026.12.19 21:39]
+já será que já acabou a reunião
+
+joao pedro, [2026.12.19 21:39]
+boa noite a todos
+
+Mari, [2026.12.19 21:39]
+Bom
+
+cris, [2026.12.19 21:39]
+boa noite
+
+YARA VARELA, [2026.12.19 21:40]
+Boa noite
+
+maria quintinhas, [2026.12.19 21:40]
+onde esta o theodore não  nos deu boa noite
+
+Andrea Bispo, [2026.12.19 21:40]
+Escova de cabeça,  pente. 🤔
+
+Tatss, [2026.12.19 21:40]
+Boa noite
+
+Sara, [2026.12.19 21:40]
+theadoro onde anda você
+
+Theodore, [2026.12.19 21:41]
+😄😄
+
+maria quintinhas, [2026.12.19 21:41]
+theodore
+
+roxana montes, [2026.12.19 21:41]
+Acho que já não tá em linha
+
+Sara, [2026.12.19 21:41]
+😄😄😄
+
+Richar, [2026.12.19 21:41]
+tá a procura de outra fruta
+
+Elena, [2026.12.19 21:41]
+Pois é verdade
+
+Carlos Fernandes, [2026.12.19 21:41]
+ele ainda anda por aí
+
+Agnalda, [2026.12.19 21:41]
+🤣🤣🤣🤣
+
+roxana montes, [2026.12.19 21:41]
+Tá aí sim 👍
+
+João Olívio, [2026.12.19 21:41]
+boa noite theodore
+
+Fábio, [2026.12.19 21:42]
+Agora para ser a cereja em cima do bolo, era um numero da sorte de 10usdt
+
+Andrea Bispo, [2026.12.19 21:42]
+[ Foto ]
+
+Theodore, [2026.12.19 21:42]
+Ainda não se fartaram de jogar?
+
+YARA VARELA, [2026.12.19 21:42]
+pitaiz
+
+Andrea Bispo, [2026.12.19 21:42]
+??
+
+Marta Domingos, [2026.12.19 21:42]
+boa interação muito top
+
+carolina, [2026.12.19 21:42]
+Não
+
+YARA VARELA, [2026.12.19 21:42]
+pitaia
+
+Theodore, [2026.12.19 21:42]
+😄😄
+
+Eva Horta, [2026.12.19 21:42]
+o Theodore foi se vestir de pai Natal
+
+OC, [2026.12.19 21:42]
+😂
+
+Denis Cabral, [2026.12.19 21:42]
+Já estava com saudades dos pontos.
+À propósito, hoje comecei arquitetar meu resgate do nível 2 (120, Usdt) 🎉 🥳
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c80d7ccd90da08975cef4a35ec36d7eea391da08d1c597a0f5ed453c00eb913.png)
+[Contexto 2](../../assets/originals/ee9d7a7a7da6d3d39bb0e892554e478508f92a78dc0d3fd68ca137158989dbfc.png)
+[Contexto 3](../../assets/originals/e428eac32951faeb3e64b1a9cb03568fce06e7a757163afdd14434506f716066.png)
+[Contexto 4](../../assets/originals/bc038d7cdce4c9485132b6ab4e513aafa199d5b31ff0e2bdcb26e485298db5d6.png)
+[Contexto 5](../../assets/originals/6f93139227a2ed4cd7bc82c865c1d9456eac44e4483866d813d14ae591760f97.png)
+[Contexto 6](../../assets/originals/a975d1d20eef301eaaa1afaa5dd8bf5c326cd4763d440fe0548e5c879a30ca56.png)
+[Contexto 7](../../assets/originals/82e4aaf6fcde1a769e7f29c80270f202c78d6c4f0dcf852308b2cb671005f83a.png)
+[Contexto 8](../../assets/originals/ff11fc50327d25b27da6a66cc0f58ab01f795b5e78be918febe1113807b89ad5.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/ea43bd572838e9d4ba2baf97d7f7c8baf9dd46bc7384a27f0debe000b01c3a47.png)
+
+```text
+seven, [2026.12.19 21:37]
+certo
+
+jociel soares, [2026.12.19 21:37]
+todo mundo errando os nomes das frutas
+
+maria quintinhas, [2026.12.19 21:37]
+foi divertido
+
+Alicia, [2026.12.19 21:37]
+Obrigada Theodore
+
+Mari, [2026.12.19 21:37]
+Kkk
+
+Alicia, [2026.12.19 21:38]
+Você é muito divertido
+
+Denis Cabral, [2026.12.19 21:38]
+🤣 nem em besteiras eu "alcancei".
+Vhamei im Sr., mostreilhe onde li e ele me esclareceu 🤷‍♂️😁
+
+Manuel Duarte, [2026.12.19 21:38]
+será o quê? 😷😷
+
+seven, [2026.12.19 21:38]
+pincel
+
+Nadia Silva, [2026.12.19 21:38]
+Obrigado Theodore
+
+João Victor, [2026.12.19 21:38]
+Obrigado
+
+Sara, [2026.12.19 21:38]
+fui MT divertido os jogos de hoje 😃
+
+Pedro Azevedo, [2026.12.19 21:38]
+ninguem percebe nada de frutas kkkk
+
+Mily, [2026.12.19 21:38]
+[ Foto ]
+
+cabeça, [2026.12.19 21:38]
+gostei hoje da reunião foi muito divertido
+
+Carlos Fernandes, [2026.12.19 21:38]
+🆘
+
+jociel soares, [2026.12.19 21:38]
+kkkk,
+
+Andrea Bispo, [2026.12.19 21:38]
+🤣🤣👆🤔
+
+Sandra sousa, [2026.12.19 21:38]
+foi legal
+
+costa, [2026.12.19 21:38]
+Foi divertido 🤣
+
+António Matias, [2026.12.19 21:38]
+obrigado pela interatividade boa noite a todos
+
+cabeça, [2026.12.19 21:38]
+estás frutas forom muito raras kkkk
+
+seven, [2026.12.19 21:38]
+esparguete
+
+Salomé, [2026.12.19 21:39]
+🤣🤣🤣🤣🤣
+
+Dias, [2026.12.19 21:39]
+Mas foi divertido
+
+cintia cortes, [2026.12.19 21:39]
+🤣🤣🤣
+
+Boy on Fleek, [2026.12.19 21:39]
+Estou completamente de acordo contigo 😉👌🏾
+
+ANGELINA GOMEZ, [2026.12.19 21:39]
+Totalmente 👍🏼
+
+Sandra sousa, [2026.12.19 21:39]
+boa noite a todos
+
+Suely Domingues, [2026.12.19 21:39]
+Obrigado Theodore a reunião foi muito descontraída eu amei
+
+Sara, [2026.12.19 21:39]
+já será que já acabou a reunião
+
+joao pedro, [2026.12.19 21:39]
+boa noite a todos
+
+Mari, [2026.12.19 21:39]
+Bom
+
+cris, [2026.12.19 21:39]
+boa noite
+
+YARA VARELA, [2026.12.19 21:40]
+Boa noite
+
+maria quintinhas, [2026.12.19 21:40]
+onde esta o theodore não  nos deu boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff11fc50327d25b27da6a66cc0f58ab01f795b5e78be918febe1113807b89ad5.png)
+[Contexto 2](../../assets/originals/774913dd8736df86659a03ee88f4c65a9559fd8297f7225591771cda6361ee84.png)
+[Contexto 3](../../assets/originals/fb328b915595223d05b0aaf45b4086558bb8deecf2df3df996f50e92a0fa6716.png)
+[Contexto 4](../../assets/originals/5c6439461ddc32cdc6499023467690a8f59c068e1f79d249c828ed498a9981f8.png)
+[Contexto 5](../../assets/originals/854fafe78d957f2254cca04e9b38c9b61fdea59906a9325709eeb02ba58563d8.png)
+[Contexto 6](../../assets/originals/8ed7c3b5d70919914516588ada41e137cd26c9b1a9612fa80e595a08cd353e1e.png)
+[Contexto 7](../../assets/originals/5f23c79d1cdbb55af6be7a9b4f0c13bbe628757f151789b1f3248708e35dc803.png)
+[Contexto 8](../../assets/originals/ea43bd572838e9d4ba2baf97d7f7c8baf9dd46bc7384a27f0debe000b01c3a47.png)
+
