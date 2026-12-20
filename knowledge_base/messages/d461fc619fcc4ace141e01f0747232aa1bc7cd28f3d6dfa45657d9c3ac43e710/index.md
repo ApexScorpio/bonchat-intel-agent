@@ -1203,3 +1203,279 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5f23c79d1cdbb55af6be7a9b4f0c13bbe628757f151789b1f3248708e35dc803.png)
 [Contexto 8](../../assets/originals/ea43bd572838e9d4ba2baf97d7f7c8baf9dd46bc7384a27f0debe000b01c3a47.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/a6bf26eee2f7f81a974d73e163bd9ec26c0c98dc8fa30791bfd49632800b790e.png)
+
+```text
+Angela Sousa, [2026.12.19 21:35]
+Até agora nada de pontos
+
+Dias, [2026.12.19 21:36]
+obrigado Theodore, foi muito bom
+
+Gustavo Gomes, [2026.12.19 21:36]
+podia mandar um número da sorte
+
+Sílvia Diogo, [2026.12.19 21:36]
+verdade 😂😂😂😂
+
+Patrício, [2026.12.19 21:36]
+🍺
+
+cala gamito, [2026.12.19 21:36]
+Obrigada
+
+Mari, [2026.12.19 21:36]
+🥳
+
+Jorge Santos, [2026.12.19 21:36]
+👏
+
+carla, [2026.12.19 21:36]
+Estou ansiosa por ver os pontos 🤭💪
+
+Manuel Duarte, [2026.12.19 21:36]
+👏👏👏👏
+
+barata, [2026.12.19 21:36]
+Obrigada por este momento
+
+Carlos Fernandes, [2026.12.19 21:36]
+ainda não recebi os meus
+
+Gisele, [2026.12.19 21:36]
+🤣🤣
+
+Rick, [2026.12.19 21:36]
+som codiguin hj ?
+
+Pedro Azevedo, [2026.12.19 21:36]
+foi fixe gostei da atv
+
+Edgar montes, [2026.12.19 21:36]
+presente
+
+seven, [2026.12.19 21:37]
+entra seco e teso
+sai murcho e molhado 
+o que sou?
+
+Juvenil, [2026.12.19 21:37]
+hoje não tem cogigo
+
+Omar, [2026.12.19 21:37]
+O número da sorteo és ??????
+
+Eva Horta, [2026.12.19 21:37]
+pinga  pinga e não é  leite
+o que é
+
+Miguel Libanio, [2026.12.19 21:37]
+Já acabou?
+
+cintia cortes, [2026.12.19 21:37]
+Hoje ri demais com essas frutas diferentes do Theodore 😂🤣😂🤣😂🤣
+
+jociel soares, [2026.12.19 21:37]
+obrigado, Theodore, gostei dessa interatividade.
+
+joel, [2026.12.19 21:37]
+🤣🤣🤣🤣
+
+Daisy, [2026.12.19 21:37]
+😮😳
+
+Rosilene, [2026.12.19 21:37]
+Macarrão
+
+carla, [2026.12.19 21:37]
+Eu também 😝🤣
+
+Martins, [2026.12.19 21:37]
+foi top hoje
+
+Sónia, [2026.12.19 21:37]
+chá
+
+seven, [2026.12.19 21:37]
+certo
+
+jociel soares, [2026.12.19 21:37]
+todo mundo errando os nomes das frutas
+
+maria quintinhas, [2026.12.19 21:37]
+foi divertido
+
+Alicia, [2026.12.19 21:37]
+Obrigada Theodore
+
+Mari, [2026.12.19 21:37]
+Kkk
+
+Alicia, [2026.12.19 21:38]
+Você é muito divertido
+
+Denis Cabral, [2026.12.19 21:38]
+🤣 nem em besteiras eu "alcancei".
+Vhamei im Sr., mostreilhe onde li e ele me esclareceu 🤷‍♂️😁
+
+Manuel Duarte, [2026.12.19 21:38]
+será o quê? 😷😷
+
+seven, [2026.12.19 21:38]
+pincel
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea43bd572838e9d4ba2baf97d7f7c8baf9dd46bc7384a27f0debe000b01c3a47.png)
+[Contexto 2](../../assets/originals/cde2a4a7d859f0f89edaac82297a134ba605a1492993fc6afec410f9de9da033.png)
+[Contexto 3](../../assets/originals/cd0eb97c64f7a7a3e479c742a648ac7880218eb141c1835d7f062a7a8a1cd787.png)
+[Contexto 4](../../assets/originals/8365b94e8d08afb45310682aee203aa71624fdb1cd97bb723b23edccd702293d.png)
+[Contexto 5](../../assets/originals/5ae8f5725df83643f19437e9c111140589723c73dbf0e7c0e745396ec0bac31a.png)
+[Contexto 6](../../assets/originals/6eed8108baa6bfd8778c89fec2654b14391ca4d4bf95a99f23b7c773f585e9a9.png)
+[Contexto 7](../../assets/originals/c829f1a264327507add65bd5045558dccdc1f7c548e95a51c03e1e63e1740052.png)
+[Contexto 8](../../assets/originals/a6bf26eee2f7f81a974d73e163bd9ec26c0c98dc8fa30791bfd49632800b790e.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/b101aa0e787337b7b8c8b3752b0bfdb4af426d5d355541a9ac97d1b04485809b.png)
+
+```text
+Denis Cabral, [2026.12.19 21:34]
+ACHO QUE O THEODORE NÃO SABE 🤔
+
+fernanda, [2026.12.19 21:34]
+❤️❤️obrigada Theodore
+
+Gilberto, [2026.12.19 21:34]
+Ainda não recebi os pontos
+
+Sara, [2026.12.19 21:34]
+bora bora mais perguntas ☺️☺️☺️
+
+santos, [2026.12.19 21:34]
+Obrigado s.r Theodore
+
+mimi, [2026.12.19 21:34]
+Thank YOU MAnger🥷🏽
+
+João Batista, [2026.12.19 21:35]
+Ainda não recebi os pontos
+
+Andreia, [2026.12.19 21:35]
+Vamos todos ganhar 2 pontos
+
+Salomé, [2026.12.19 21:35]
+estás a fazer um bom trabalho 😃
+
+Lucília, [2026.12.19 21:35]
+muito bom, obrigado
+
+cabeça, [2026.12.19 21:35]
+obrigado 🫂 theodore
+
+Lopes, [2026.12.19 21:35]
+Obrigada
+
+NENA, [2026.12.19 21:35]
+👏👏👏👏👏
+
+Suely Domingues, [2026.12.19 21:35]
+Top
+
+Sara, [2026.12.19 21:35]
+obg chefe theadoro
+
+Tatarovska, [2026.12.19 21:35]
+mas que bom
+
+Miguel, [2026.12.19 21:35]
+Obrigado
+
+Martins, [2026.12.19 21:35]
+😎
+
+Marco, [2026.12.19 21:35]
+Boa Theodore, foi o máximo hoje
+
+Tavares Lourenço, [2026.12.19 21:35]
+Obrigada
+
+Sara, [2026.12.19 21:35]
+obg
+
+Cido, [2026.12.19 21:35]
+não recebi kkk
+
+Ana María, [2026.12.19 21:35]
+obrigado
+
+Tatarovska, [2026.12.19 21:35]
+obrigada 😸
+
+Nuno Alexandre, [2026.12.19 21:35]
+Excelente Theodore🌟🌟🌟
+
+Marcia, [2026.12.19 21:35]
+obrigada
+
+Salomé, [2026.12.19 21:35]
+o Theodore hoje não dorme a dar pontos a tanta gente 😜😜😜
+
+Carlos, [2026.12.19 21:35]
+faz falta um bocado de esparcimiento
+
+Denis Cabral, [2026.12.19 21:35]
+🙌
+
+Dália Da Silva, [2026.12.19 21:35]
+Bravo Theodore, com 100 pontos posso ter o presente em compras para o Natal ?
+
+Mily, [2026.12.19 21:35]
+Mais já acabou?
+
+Sónia, [2026.12.19 21:35]
+Obrigada Theodore
+
+Angela Sousa, [2026.12.19 21:35]
+Até agora nada de pontos
+
+Dias, [2026.12.19 21:36]
+obrigado Theodore, foi muito bom
+
+Gustavo Gomes, [2026.12.19 21:36]
+podia mandar um número da sorte
+
+Sílvia Diogo, [2026.12.19 21:36]
+verdade 😂😂😂😂
+
+Patrício, [2026.12.19 21:36]
+🍺
+
+cala gamito, [2026.12.19 21:36]
+Obrigada
+
+Mari, [2026.12.19 21:36]
+🥳
+
+Jorge Santos, [2026.12.19 21:36]
+👏
+
+carla, [2026.12.19 21:36]
+Estou ansiosa por ver os pontos 🤭💪
+
+Manuel Duarte, [2026.12.19 21:36]
+👏👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6bf26eee2f7f81a974d73e163bd9ec26c0c98dc8fa30791bfd49632800b790e.png)
+[Contexto 2](../../assets/originals/1d46c83f5e04e86a0e1ba6d9db6635e8154d5abeee6b8a6036a81555204fe255.png)
+[Contexto 3](../../assets/originals/72dc0e387fc6d594e49546f83c4a9f99c25f76d74969544dc68d40b6cd2c94ff.png)
+[Contexto 4](../../assets/originals/44b30f95760daabaea40dfb69c81849d269bc37d6a8bc17be6a20715ee269a18.png)
+[Contexto 5](../../assets/originals/d9cf09663ba9da6809097e57de937aad5a6c3e1bf7f54ca9ca5be7ce60ea7944.png)
+[Contexto 6](../../assets/originals/951d32e8dba0cdcdcf70226376d96c1aff7b01160e7b42ad6eed113d5487efea.png)
+[Contexto 7](../../assets/originals/f849c1e99436b50e28de649dde294a61b8938ed35d94e6579a6196d758d6ed2b.png)
+[Contexto 8](../../assets/originals/b101aa0e787337b7b8c8b3752b0bfdb4af426d5d355541a9ac97d1b04485809b.png)
+
