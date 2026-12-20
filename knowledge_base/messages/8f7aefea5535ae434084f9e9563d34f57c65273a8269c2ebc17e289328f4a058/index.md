@@ -7849,3 +7849,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3f0aaa916366d23041ea1fd646473279abd7dee3d4c5aba4f67c805e79aa2888.png)
 [Contexto 8](../../assets/originals/15f0e233cc44929af4b18067bb5aff70199ef597b16a018011e7ffad7ccfb32b.png)
 
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/8b25dd295181720753f194ea8d1a85ace1ae0b854c4d731273e36a5c247e5789.png)
+
+```text
+Túlio Vaz, [2026.12.19 12:05]
+[ Foto ]
+
+Belmira, [2026.12.19 12:05]
+[ Foto ]
+
+Miguel Santos, [2026.12.19 12:06]
+[ Foto ]
+
+Neca, [2026.12.19 12:07]
+Este pacote de boas vindas é só para novos parceiros?
+
+marques, [2026.12.19 12:09]
+Bom dia a todos
+
+Aldegunda, [2026.12.19 12:09]
+[ Foto ]
+
+Lucy MArie, [2026.12.19 12:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/15f0e233cc44929af4b18067bb5aff70199ef597b16a018011e7ffad7ccfb32b.png)
+[Contexto 2](../../assets/originals/af175e60b96308bc84cc993bad4d940a6ad38de6ef26885dd55ae50527d85f91.png)
+[Contexto 3](../../assets/originals/715246ee6f5685b4af051ed1cdf3f67b5ceaea7362a1dad9ce33932c51cf3004.png)
+[Contexto 4](../../assets/originals/4ecea4d19f1e344d55de1808eb73c727591f37ba80415393543c5c686c9c1132.png)
+[Contexto 5](../../assets/originals/d3e49c9a6071b810bda27cbaab51c5b1b549a417339bb25dae58e3b40df64f00.png)
+[Contexto 6](../../assets/originals/202e68d909df45907d577cc5caf2490a088bab661bd705ec059e86cf36a1e1b4.png)
+[Contexto 7](../../assets/originals/367f12cc24908eb6185234eec477024b39bf65ae10d795232229c5ed48d6def9.png)
+[Contexto 8](../../assets/originals/8b25dd295181720753f194ea8d1a85ace1ae0b854c4d731273e36a5c247e5789.png)
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/a7bda6a1a1277291ec54333c24e7cdfd67e611f63b92f9b55153b786b310b69b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.19 12:00]
+🚀🚀🚀 Atenção, parceiros: o período de compra da loja TIMI começou oficialmente.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Inácio, [2026.12.19 12:01]
+[ Foto ]
+
+marcus, [2026.12.19 12:02]
+[ Foto ]
+
+Dylan M70🇪🇬, [2026.12.19 12:04]
+[ Foto ]
+
+Túlio Vaz, [2026.12.19 12:05]
+[ Foto ]
+
+Belmira, [2026.12.19 12:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cfe34fee90c95db9d0f5411273cd21c23d81f93452945ab438825ef896f11b51.png)
+[Contexto 2](../../assets/originals/22cc0f7df3736b7ba7621054d85c7982b1836e536d54ae510858623df4326022.png)
+[Contexto 3](../../assets/originals/b54a9665eeadaab944d2859dec3d3e0b534af1c1b2ae0f7cfe9e0111fb8e42b5.png)
+[Contexto 4](../../assets/originals/f160b22f474f882b71a7309d0123b73d0ad6ccf5486c36bc0f047270ff8eb478.png)
+[Contexto 5](../../assets/originals/a5eb58e89210e5d3477a7b00a9ce0b8c1aa284984c4386d12963bab33d90404f.png)
+[Contexto 6](../../assets/originals/de2202c5eb56601030ee13785197b5a5fc95def8a7c2a73002ac24b7e38d8682.png)
+[Contexto 7](../../assets/originals/1efcf7b0ca0eb39a00518ee5003d71295977884676ccca0da342b57ceb11c4a3.png)
+[Contexto 8](../../assets/originals/a7bda6a1a1277291ec54333c24e7cdfd67e611f63b92f9b55153b786b310b69b.png)
+
