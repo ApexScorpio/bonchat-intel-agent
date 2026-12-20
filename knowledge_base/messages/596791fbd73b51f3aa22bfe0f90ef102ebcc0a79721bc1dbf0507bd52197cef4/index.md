@@ -667,3 +667,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/907fcc7a0e4828ee4d10c9ea6bafdb92d6739926de157b9b5126dc3752bd59ee.png)
 [Contexto 8](../../assets/originals/d534da6b7744be6db3a1086db30ba65a8e9e9f0b85b5011447c5b7d2000b0479.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/78aceec7cf4524f8ddede6d55943402719d2cc9735ca573665ed22b37ad4a8a9.png)
+
+```text
+Natalie, [2026.12.19 21:20]
+[ Vídeo ]
+
+Natalie, [2026.12.19 21:21]
+[ Vídeo ]
+
+Natalie, [2026.12.19 21:21]
+✅✅✅🎉🎉🎉
+A Raquel, agente de nível 3 da equipa do Alexey, organizou e realizou com sucesso um encontro presencial em Lisboa, com a participação de 30 pessoas!
+
+Isto não só demonstra a excelente capacidade de organização e execução da Raquel, como também reflete o ambiente positivo e dinâmico da equipa — todos estão a expandir ativamente o negócio e a manter uma comunicação próxima.
+
+Anya, [2026.12.19 21:29]
+[ Foto ]
+
+Anya, [2026.12.19 21:30]
+[ Foto ]
+
+Anya, [2026.12.19 21:30]
+Olá a todos, sou a Anya. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+ss, [2026.12.19 21:32]
+👍👍👍👏👏👏👏👏👏👏
+
+Arlete, [2026.12.19 21:33]
+[ Vídeo ]
+
+Arlete, [2026.12.19 21:34]
+Parabéns 👏👏👏👏 a minha L1 de Excelência Gisele do Porto, juntamente com tua Equipa , estou muito orgulhosa de Você Garota.
+
+Borralho, [2026.12.19 21:35]
+Boa noite
+
+Patrícia, [2026.12.19 21:36]
+Grande exemplo a seguir.
+
+juliana, [2026.12.19 21:36]
+👏👏👏👏👏👏👏
+
+isabela, [2026.12.19 21:37]
+Parabéns Edu 👏👏👏👏
+
+Ismael Monteiro, [2026.12.19 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d534da6b7744be6db3a1086db30ba65a8e9e9f0b85b5011447c5b7d2000b0479.png)
+[Contexto 2](../../assets/originals/e5196baef762f64497873c822664816b717a2297c181ade30875b69b23729a15.png)
+[Contexto 3](../../assets/originals/8510c84bbcec2d75b961e7af3bb794512e12be6c10bd42b182dcd62106aa35f8.png)
+[Contexto 4](../../assets/originals/320470665e7840a52ac4d9bdb6e09c85985ea1afcb14dfa7370d42415f7862d8.png)
+[Contexto 5](../../assets/originals/cbc46d4154e400732b6e466d2f62905ac0a1925b121870dbe04e357084a40885.png)
+[Contexto 6](../../assets/originals/0afd083db043f71d1e113630fe5e24b6d6034c04bc2e5fcd322950192e285769.png)
+[Contexto 7](../../assets/originals/c3c7303d707764d00fbf3526b4654fb5e5faab07aa6b23b56a7bbc0ab251582d.png)
+[Contexto 8](../../assets/originals/78aceec7cf4524f8ddede6d55943402719d2cc9735ca573665ed22b37ad4a8a9.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/8af0c6c287acfa78c34140cb024655ac65797f224f13e1027537aa9f3346ad78.png)
+
+```text
+Kfks, [2026.12.19 21:07]
+[ Foto ]
+
+fofa, [2026.12.19 21:07]
+[ Foto ]
+
+Balde, [2026.12.19 21:08]
+Aguem já tem o código de sorteio
+
+Edgar, [2026.12.19 21:11]
+🤣🤣
+
+Jorge Santos, [2026.12.19 21:11]
+boas
+
+Eduardo, [2026.12.19 21:11]
+não saiu ainda
+
+Kfks, [2026.12.19 21:20]
+[ Foto ]
+
+Natalie, [2026.12.19 21:20]
+[ Vídeo ]
+
+Natalie, [2026.12.19 21:21]
+[ Vídeo ]
+
+Natalie, [2026.12.19 21:21]
+✅✅✅🎉🎉🎉
+A Raquel, agente de nível 3 da equipa do Alexey, organizou e realizou com sucesso um encontro presencial em Lisboa, com a participação de 30 pessoas!
+
+Isto não só demonstra a excelente capacidade de organização e execução da Raquel, como também reflete o ambiente positivo e dinâmico da equipa — todos estão a expandir ativamente o negócio e a manter uma comunicação próxima.
+
+Anya, [2026.12.19 21:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/78aceec7cf4524f8ddede6d55943402719d2cc9735ca573665ed22b37ad4a8a9.png)
+[Contexto 2](../../assets/originals/4dca2c682f9327c8bbd4a72d9e9f36a6184a911740640935657f3a17ea1a2d22.png)
+[Contexto 3](../../assets/originals/cdfb7daf6b91b21480a54020c839dc16df5c1d6fbd8641c407eb0982fa186c14.png)
+[Contexto 4](../../assets/originals/f5708ffbed352bdbf8c01e77dd1bd0a2dc1cb2e4967179448f361d26cc9f33d9.png)
+[Contexto 5](../../assets/originals/3d2cb6774e387db5e3193e5821e3f4558fd1b6d0cfda5d30a688fe6cf6779b8d.png)
+[Contexto 6](../../assets/originals/329d0a001cb3c66ae4e240722ac8bdf342d4ad6e44ac123b8ebf2fca8f6811d7.png)
+[Contexto 7](../../assets/originals/dd68db6c159cc9a47f30029123ea9aee36ce64b1b26ba44abb52ed3cff06bfa3.png)
+[Contexto 8](../../assets/originals/8af0c6c287acfa78c34140cb024655ac65797f224f13e1027537aa9f3346ad78.png)
+
