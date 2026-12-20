@@ -241,3 +241,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c64a63ee45f8bd69a85fdeb38338ca9d0e02207196fb14f952993a358925d420.png)
 [Contexto 8](../../assets/originals/1de74f638de5367ebfb4375606e2947c30e0d19890709e472edde38e5205148e.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/f5c3514aa5a960645ce62ed7cff0eacb45aeb6a432069043312c4cd97fdf21f3.png)
+
+```text
+Andrea Bispo, [2026.12.19 21:55]
+[ Foto ]
+
+Aatrox, [2026.12.19 21:55]
+[ Foto ]
+
+Richar, [2026.12.19 21:55]
+🫵
+
+Aatrox, [2026.12.19 21:56]
+Olá a todos, sou o Aatrox. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sonia, [2026.12.19 22:00]
+Maracujá.
+
+Natalie, [2026.12.19 22:01]
+[ Vídeo ]
+
+Natalie, [2026.12.19 22:01]
+🔥Partilha de parceiros: juntar-se à TIMI e ganhar 2500 euros por mês exige apenas 3 passos,
+
+enquanto na vida real, para atingir um rendimento mensal de 2100 euros, é preciso trabalhar 30–35 anos.
+
+Através do conteúdo deste vídeo, o que é que todos vão escolher?
+
+Denis Cabral, [2026.12.19 22:04]
+[ Foto ]
+
+Denis Cabral, [2026.12.19 22:04]
+[ Foto ]
+
+Denis Cabral, [2026.12.19 22:04]
+[ Foto ]
+
+Denis Cabral, [2026.12.19 22:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1de74f638de5367ebfb4375606e2947c30e0d19890709e472edde38e5205148e.png)
+[Contexto 2](../../assets/originals/e473f80159c0d8c3b980cc1e6a1c1a9569c5edbc3fae88d770f9e4008464a7c6.png)
+[Contexto 3](../../assets/originals/51a8c72d7d7c90aa4eea2baf604d80831b577f55fb7691655acc68d3f03b0f9f.png)
+[Contexto 4](../../assets/originals/9c47f2fa8b2e33dd789a1d5254e8dc8a90b7283d7a198ba97cc8adbde8869841.png)
+[Contexto 5](../../assets/originals/51ba260b4b68991a8aa03c32f36b0f5637d44e8451635f77aa97f92a99f22f2d.png)
+[Contexto 6](../../assets/originals/441024e5e04f147b6f1fdd2d972f6cdc7902d8b4ab27ede959d644aa5f82b007.png)
+[Contexto 7](../../assets/originals/bf563da65f131efdf28336266ca618cb916291b93deacd2529f60506b720bdf1.png)
+[Contexto 8](../../assets/originals/f5c3514aa5a960645ce62ed7cff0eacb45aeb6a432069043312c4cd97fdf21f3.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/f18e014251d4ddc61b2c605b0d9ca7af80d4355d29a5c1fdbdd787561e16efd4.png)
+
+```text
+Denis Cabral, [2026.12.19 21:51]
+[ Foto ]
+
+Denis Cabral, [2026.12.19 21:51]
+[ Foto ]
+
+Aatrox, [2026.12.19 21:52]
+Consegui convidar o meu amigo para se juntar ao TIMI como parceiro TIMI. Ele tem o dispositivo T4 para gerar rendimentos no TIMI e ainda recebeu o benefício de 5 dias de rendimentos do dispositivo T5.
+
+Andrea Bispo, [2026.12.19 21:52]
+👏👏👏👏
+
+Denis Cabral, [2026.12.19 21:53]
+abusei hj, 😬 o trabalho me chama. 🙌
+Boa noite!
+
+Denis Cabral, [2026.12.19 21:54]
+😉
+
+Andrea Bispo, [2026.12.19 21:54]
+Bom trabalho. 🙏
+
+Andrea Bispo, [2026.12.19 21:55]
+[ Foto ]
+
+Aatrox, [2026.12.19 21:55]
+[ Foto ]
+
+Richar, [2026.12.19 21:55]
+🫵
+
+Aatrox, [2026.12.19 21:56]
+Olá a todos, sou o Aatrox. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sonia, [2026.12.19 22:00]
+Maracujá.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5c3514aa5a960645ce62ed7cff0eacb45aeb6a432069043312c4cd97fdf21f3.png)
+[Contexto 2](../../assets/originals/4707d80647f2d7681c6006cf84be5feacc4f6d57ec0bce8710c063e42ccaaa0c.png)
+[Contexto 3](../../assets/originals/9fb043d45bb22be3483b9ea3b86b26dd72facf4bc3fc82f2a785c28facfeca2d.png)
+[Contexto 4](../../assets/originals/5b386f36eb63d1da7a8dbbf3ac3463f8dda6e2f610879bd2e09151af3bd31017.png)
+[Contexto 5](../../assets/originals/85eaf2ac3b1520b9f9912de7c8df3ecd65f329538e5e722a5b30113ebd22b968.png)
+[Contexto 6](../../assets/originals/16e47ca879ac8dcd773c245ceb8cc025103288952e6abdb5c2e25211ab00f06a.png)
+[Contexto 7](../../assets/originals/0f6abf16ba0f4a8c3002cfdea5a4613ecdfc0b0c2eaded95e16611ca19f74f48.png)
+[Contexto 8](../../assets/originals/f18e014251d4ddc61b2c605b0d9ca7af80d4355d29a5c1fdbdd787561e16efd4.png)
+
