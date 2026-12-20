@@ -5081,3 +5081,282 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8141869dc6abe7821ab54665be6a61686c9f644eb58d08351f882453001c66b9.png)
 [Contexto 8](../../assets/originals/abfce5391d3435d0124c13bf4c5d4cbfadfa10adc8310d7668f6b10ef2c46b21.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/a40a91e3896324174fe4d439af24096181dcab23fb1ee1e48ea27b9dfb2edc76.png)
+
+```text
+santos, [2026.12.19 21:15]
+maçã
+
+Sara, [2026.12.19 21:15]
+melancia 🍉
+
+flavio, [2026.12.19 21:15]
+maçã
+
+Daisy, [2026.12.19 21:15]
+Jaca
+
+Márcia Pereira, [2026.12.19 21:15]
+Maçã
+
+mimi, [2026.12.19 21:15]
+Apple 🍏
+
+Marcia, [2026.12.19 21:15]
+pera
+
+Noleto, [2026.12.19 21:15]
+Pera
+
+Salomé, [2026.12.19 21:15]
+Theodore, até agora são 15 dólares a cada um...de certeza que queres continuar?! 😂😂
+
+Miguel, [2026.12.19 21:15]
+Maçã
+
+Sara, [2026.12.19 21:15]
+🤣
+
+matos, [2026.12.19 21:15]
+maça
+
+Nuno Soares, [2026.12.19 21:15]
+maçã
+
+Tiago, [2026.12.19 21:15]
+Banana
+
+Arlinda, [2026.12.19 21:15]
+maçã
+
+Jacyra Sebastião, [2026.12.19 21:15]
+Maçã
+
+Ramos, [2026.12.19 21:16]
+abacate
+
+carla, [2026.12.19 21:16]
+Eu também 🤭
+
+Vady, [2026.12.19 21:16]
+Maçã
+
+Carlos, [2026.12.19 21:16]
+😂😂😂
+
+Theodore, [2026.12.19 21:16]
+[ Foto ]
+
+Jacqueline, [2026.12.19 21:16]
+Maçã
+
+David, [2026.12.19 21:16]
+maça
+
+Theodore, [2026.12.19 21:16]
+Isto é pitaia.
+
+Lorenzo, [2026.12.19 21:16]
+manga
+
+Carlos, [2026.12.19 21:16]
+????
+
+mimi, [2026.12.19 21:16]
+Maçã
+
+maria quintinhas, [2026.12.19 21:16]
+pitaya
+
+Sara, [2026.12.19 21:16]
+pitaia
+
+Marcia Souza, [2026.12.19 21:16]
+Pitaia
+
+costa, [2026.12.19 21:16]
+Kkk
+
+Leandro, [2026.12.19 21:16]
+pitaia
+
+Sara, [2026.12.19 21:16]
+pitaia
+
+Tania Martins, [2026.12.19 21:16]
+maçã pitaya
+
+Denis Cabral, [2026.12.19 21:16]
+laranja ou melaranja. 🙄
+talvez melancia ou larancia. 🤔
+
+Joana, [2026.12.19 21:16]
+maçã pitaya
+
+Samuel jr, [2026.12.19 21:16]
+pitaia
+
+Angela Sousa, [2026.12.19 21:16]
+Pitada
+
+cala gamito, [2026.12.19 21:16]
+pitaia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abfce5391d3435d0124c13bf4c5d4cbfadfa10adc8310d7668f6b10ef2c46b21.png)
+[Contexto 2](../../assets/originals/f8384a1e696e9eaaa6894192b455b7d5bd8669fe4ac2012d0d4adc54a22e5d2b.png)
+[Contexto 3](../../assets/originals/719b8b1c8534f8e4e716e055447a85fbbc7aa5e5f9e85c8713577ed6066c4ac2.png)
+[Contexto 4](../../assets/originals/fff1e33db9fc1325494226d4c9bc76bec3b9b95026e2425511495df0bbcffd35.png)
+[Contexto 5](../../assets/originals/4702c87985374c648ffb273b765127a026f884ccf91b284fa3afff4f3cf247f2.png)
+[Contexto 6](../../assets/originals/cc89834aec10bf59c443b903b623733558902fcc34106a5e58aefec2489742b2.png)
+[Contexto 7](../../assets/originals/15508871451d1ad157be9243b3d3bd8d330633e1c8dbd956ce9a7fcff4e7214e.png)
+[Contexto 8](../../assets/originals/a40a91e3896324174fe4d439af24096181dcab23fb1ee1e48ea27b9dfb2edc76.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/9c33c7cbc538c30fc07f98061528f8c71edaaeeb5eb0e040689042db1e8cd252.png)
+
+```text
+Agnalda, [2026.12.19 21:15]
+maçã
+
+Bruno, [2026.12.19 21:15]
+macay
+
+João Batista, [2026.12.19 21:15]
+maçã
+
+joao pedro, [2026.12.19 21:15]
+maça
+
+Henriques Ferreira, [2026.12.19 21:15]
+maçã
+
+Sara, [2026.12.19 21:15]
+maçã
+
+João Batista, [2026.12.19 21:15]
+tomate
+
+João Victor, [2026.12.19 21:15]
+Melancia
+
+mimi, [2026.12.19 21:15]
+maçã
+
+cris, [2026.12.19 21:15]
+maçã
+
+Raiane Schlickmann, [2026.12.19 21:15]
+maçã
+
+João Batista, [2026.12.19 21:15]
+melão
+
+Bruna, [2026.12.19 21:15]
+Apple
+
+Miguel Libanio, [2026.12.19 21:15]
+É um iPhone
+
+cintia cortes, [2026.12.19 21:15]
+Maçã
+
+Bruno, [2026.12.19 21:15]
+maçã
+
+António Matias, [2026.12.19 21:15]
+maçã
+
+OC, [2026.12.19 21:15]
+Maçã
+
+Miguel Libanio, [2026.12.19 21:15]
+Maçã haha
+
+moreira, [2026.12.19 21:15]
+Maçã
+
+Gisele, [2026.12.19 21:15]
+boa
+
+Rhayssa, [2026.12.19 21:15]
+Maçã
+
+Tatarovska, [2026.12.19 21:15]
+apple 🍎
+
+maria quintinhas, [2026.12.19 21:15]
+isto e uma brincadeira
+
+roxana montes, [2026.12.19 21:15]
+Laranja
+
+lopes, [2026.12.19 21:15]
+Maçã
+
+RBP, [2026.12.19 21:15]
+Apple
+
+Sara, [2026.12.19 21:15]
+🍉
+
+João Batista, [2026.12.19 21:15]
+Abacaxi
+
+Richar, [2026.12.19 21:15]
+Maçã (manzana)
+
+Leonor, [2026.12.19 21:15]
+Maçã
+
+jociel soares, [2026.12.19 21:15]
+laranja
+
+Ferr.:, [2026.12.19 21:15]
+Kkkkk
+
+santos, [2026.12.19 21:15]
+maçã
+
+Sara, [2026.12.19 21:15]
+melancia 🍉
+
+flavio, [2026.12.19 21:15]
+maçã
+
+Daisy, [2026.12.19 21:15]
+Jaca
+
+Márcia Pereira, [2026.12.19 21:15]
+Maçã
+
+mimi, [2026.12.19 21:15]
+Apple 🍏
+
+Marcia, [2026.12.19 21:15]
+pera
+
+Noleto, [2026.12.19 21:15]
+Pera
+
+Salomé, [2026.12.19 21:15]
+Theodore, até agora são 15 dólares a cada um...de certeza que queres continuar?! 😂😂
+
+Miguel, [2026.12.19 21:15]
+Maçã
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92d91108ef9a57484587c0a08a3145f8a35c790bf35eb9058e03a3a3ce27c78e.png)
+[Contexto 2](../../assets/originals/1336cc29dfbb1b294ab69fe7957136ec3a876c4910e70696887a86a04f21de9a.png)
+[Contexto 3](../../assets/originals/ae27f9128074a1b71d56fb77323ae85653defd705827a9923a933f9a66b2be74.png)
+[Contexto 4](../../assets/originals/6762bffd3085abf78174e82b0b5de7be01ab28a62cd6d181a8851bacc174b0c6.png)
+[Contexto 5](../../assets/originals/ac95736a05a1c81cfbc8632245fd8f3dc9ec6332a04ba547c081c1c90d942409.png)
+[Contexto 6](../../assets/originals/cd968ed184a5c71425b27972cc97da0a97be328de4400fdd5643639ea703ea56.png)
+[Contexto 7](../../assets/originals/f1bc0ae73b003db0a5ef777e11bcbf8fd374ea30d1197fd859444bc063adf5ca.png)
+[Contexto 8](../../assets/originals/9c33c7cbc538c30fc07f98061528f8c71edaaeeb5eb0e040689042db1e8cd252.png)
+
