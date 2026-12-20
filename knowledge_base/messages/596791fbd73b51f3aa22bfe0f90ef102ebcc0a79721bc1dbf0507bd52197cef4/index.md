@@ -542,3 +542,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a9da64393016f4aacba76943d54a03a1be4239ae013d8eb1c52cca6f5666b4f0.png)
 [Contexto 8](../../assets/originals/bd44196d886d1998d5755457d924dd2cc066c9d68261e30eadc37198354568a6.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/0235837dcc3a07549151b33e3742dc3df711fef945df64a1c274acd752d39952.png)
+
+```text
+Natalia, [2026.12.19 21:48]
+[ Foto ]
+
+Aatrox, [2026.12.19 21:50]
+[ Foto ]
+
+Aatrox, [2026.12.19 21:52]
+Consegui convidar o meu amigo para se juntar ao TIMI como parceiro TIMI. Ele tem o dispositivo T4 para gerar rendimentos no TIMI e ainda recebeu o benefício de 5 dias de rendimentos do dispositivo T5.
+
+Sandra Soares / LavyBela, [2026.12.19 21:54]
+Boa noite TIMI
+
+Aatrox, [2026.12.19 21:55]
+[ Foto ]
+
+Aatrox, [2026.12.19 21:56]
+Olá a todos, sou o Aatrox. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Marcelo Santos, [2026.12.19 21:59]
+boa noite
+
+fahig, [2026.12.19 22:00]
+[ Foto ]
+
+fahig, [2026.12.19 22:00]
+obrigado James obrigado timi
+
+Natalie, [2026.12.19 22:01]
+[ Vídeo ]
+
+Natalie, [2026.12.19 22:01]
+🔥Partilha de parceiros: juntar-se à TIMI e ganhar 2500 euros por mês exige apenas 3 passos,
+
+enquanto na vida real, para atingir um rendimento mensal de 2100 euros, é preciso trabalhar 30–35 anos.
+
+Através do conteúdo deste vídeo, o que é que todos vão escolher?
+
+conceiçao vicente, [2026.12.19 22:02]
+[ Foto ]
+
+conceiçao vicente, [2026.12.19 22:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f749dca609cc5841f78bf78243806bff5687bb3d0a01597427933938d5c5e24.png)
+[Contexto 2](../../assets/originals/9ca06f7cef9758008101832ab95bbc0eebbcb2daf816689b26148ae6e09cee1d.png)
+[Contexto 3](../../assets/originals/e50d2e3988c55a281e311c29b63fbe5e01851046bb8cccb644022ef2bc5549d1.png)
+[Contexto 4](../../assets/originals/91c686f3847cb4430b236b9490cc2c88dd75f17675524b1d3b2adc4bb118ad82.png)
+[Contexto 5](../../assets/originals/40717be67f16d7b03deedaa206cfd1dee418427e0fa4c49560f10f760783e34a.png)
+[Contexto 6](../../assets/originals/5cf06c3c9dbb68270e4168bf7d0ce3f9dbc7e230ac09c77c6de565511a3aa200.png)
+[Contexto 7](../../assets/originals/0111b1f407dafc42ac29923c422dc9b7b09da37561a4ed8e9cf187ebcc0e4719.png)
+[Contexto 8](../../assets/originals/0235837dcc3a07549151b33e3742dc3df711fef945df64a1c274acd752d39952.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/d534da6b7744be6db3a1086db30ba65a8e9e9f0b85b5011447c5b7d2000b0479.png)
+
+```text
+Arlete, [2026.12.19 21:34]
+Parabéns 👏👏👏👏 a minha L1 de Excelência Gisele do Porto, juntamente com tua Equipa , estou muito orgulhosa de Você Garota.
+
+Borralho, [2026.12.19 21:35]
+Boa noite
+
+Patrícia, [2026.12.19 21:36]
+Grande exemplo a seguir.
+
+juliana, [2026.12.19 21:36]
+👏👏👏👏👏👏👏
+
+isabela, [2026.12.19 21:37]
+Parabéns Edu 👏👏👏👏
+
+Ismael Monteiro, [2026.12.19 21:37]
+[ Foto ]
+
+Lucy MArie, [2026.12.19 21:37]
+[ Vídeo ]
+
+Lucy MArie, [2026.12.19 21:38]
+[ Vídeo ]
+
+nunes, [2026.12.19 21:40]
+top
+
+Sol, [2026.12.19 21:44]
+Agora não perco uma live do Gustavo sabendo dos dias e horários obg 💚
+
+Kfks, [2026.12.19 21:47]
+É verdade. Isto ajuda-nos muito.
+
+Natalia, [2026.12.19 21:48]
+[ Foto ]
+
+Aatrox, [2026.12.19 21:50]
+[ Foto ]
+
+Aatrox, [2026.12.19 21:52]
+Consegui convidar o meu amigo para se juntar ao TIMI como parceiro TIMI. Ele tem o dispositivo T4 para gerar rendimentos no TIMI e ainda recebeu o benefício de 5 dias de rendimentos do dispositivo T5.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4554f38417b554658db7dcd5bcb140a16bec88d56e20c7899923564d13b0297f.png)
+[Contexto 2](../../assets/originals/be4bae0fd0eca9b5abcc5ce0437d66a8e1a4074344127c1836a3678aeeb8c99a.png)
+[Contexto 3](../../assets/originals/a784127e6f1d6bd19fde8bd426c41f8c532f1a3f3e5d8f322de79e3d8dde27e5.png)
+[Contexto 4](../../assets/originals/91e934d585bc56c3e19e11860556d5f25d139aec5a8353ce90f3fc1b2324f2c0.png)
+[Contexto 5](../../assets/originals/bafeb9eb7fb8ad9fa6e67164b3210c6f4a31bb9347ecc70875e8124bc14475b6.png)
+[Contexto 6](../../assets/originals/8baa737f41ac21c5ee0d9c08ec905f815708a48f74739cc7cbabb95de97700b2.png)
+[Contexto 7](../../assets/originals/907fcc7a0e4828ee4d10c9ea6bafdb92d6739926de157b9b5126dc3752bd59ee.png)
+[Contexto 8](../../assets/originals/d534da6b7744be6db3a1086db30ba65a8e9e9f0b85b5011447c5b7d2000b0479.png)
+
