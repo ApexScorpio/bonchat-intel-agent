@@ -2449,3 +2449,184 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2fce322bce6a80364bdce6dbcbc461b224a896e371c75b2e7662b1fcf512f61e.png)
 [Contexto 8](../../assets/originals/8ecef0e085346f176133da4001ec73514cfbb08982451d09c077623a37c77694.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/ad66639534393e9c0bca2a4bef96a14555fdf2f67a4b1af35ab99e5733fc012a.png)
+
+```text
+Pedro Azevedo, [2026.12.19 21:28]
+[ Foto ]
+
+cintia cortes, [2026.12.19 21:28]
+[ Foto ]
+
+matos, [2026.12.19 21:28]
+rede
+
+Miguel, [2026.12.19 21:28]
+bicicleta
+
+cintia cortes, [2026.12.19 21:28]
+Theodore que fruta é esta vamos vê se vc adivinha ?
+
+seven, [2026.12.19 21:28]
+quando é que 1+1 dá 3?
+
+Gilberto, [2026.12.19 21:28]
+O que é, o que é?
+
+Clara e salgada
+Cabe em um olho e pesa uma tonelada
+Tem sabor de mar
+Pode ser discreta
+Inquilina da dor
+Morada predileta
+Na calada ela vem
+Refém da vingança
+Irmã do desespero
+Rival da esperança
+
+joel, [2026.12.19 21:28]
+Ananás
+
+Pedro Azevedo, [2026.12.19 21:28]
+[ Foto ]
+
+Denis Cabral, [2026.12.19 21:28]
+👽
+
+Guilherme, [2026.12.19 21:28]
+racionais
+
+Marco, [2026.12.19 21:28]
+👏👏👏👏
+
+Pedro Azevedo, [2026.12.19 21:28]
+pessego
+
+cabeça, [2026.12.19 21:28]
+[ Foto ]
+
+Fabiana, [2026.12.19 21:28]
+tamarino
+
+Suely Domingues, [2026.12.19 21:28]
+Alcachofra
+
+Jacyra Sebastião, [2026.12.19 21:28]
+Batota 🤣🤣
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0fc85dde82b1608eec2eb40b1029f1040b5701c8f8d49c88a02a5bd0660d27f6.png)
+[Contexto 2](../../assets/originals/7f1a22272a880c81f051a127d8471422de6dcd0f543caa02a9fbd44b8888a240.png)
+[Contexto 3](../../assets/originals/295198f1dc59a43f306be79ee760ee8f8c6c0bfe6cd31ab72a5478b6ffe67adc.png)
+[Contexto 4](../../assets/originals/dde9977f1be101be3b46477252207cd73cb0f1723caf32a59a8e627fa7150080.png)
+[Contexto 5](../../assets/originals/0b0e9fa16c9fb5b8a19b0e75c7b41b9edde82cba7d3c5eab127fcb09807e4a8c.png)
+[Contexto 6](../../assets/originals/b628bbb240fea622887e533aa708965fac58174191e5ddf385b72bb0c7af20f5.png)
+[Contexto 7](../../assets/originals/c8e45a913560b3384c2a3d05529506f66fe1ba78cd0a4e6a9eb7cca3ae14cffa.png)
+[Contexto 8](../../assets/originals/ad66639534393e9c0bca2a4bef96a14555fdf2f67a4b1af35ab99e5733fc012a.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/14f33dd16f23209a7d1a6dff30047e7283da656df0e1c89db722c30741162abc.png)
+
+```text
+Manuel Duarte, [2026.12.19 21:27]
+rede
+
+António Matias, [2026.12.19 21:27]
+nome
+
+Leonor, [2026.12.19 21:27]
+Nome
+
+thiagopetrucci, [2026.12.19 21:27]
+Fizeste um otimo trabalho 😄😄
+
+jociel soares, [2026.12.19 21:27]
+abacaxi
+
+Andrea Bispo, [2026.12.19 21:27]
+Maracuja?
+
+carla, [2026.12.19 21:27]
+Abacaxi
+
+Sara, [2026.12.19 21:27]
+nome
+
+Vanessa Cardoso, [2026.12.19 21:27]
+rede
+
+Pedro Azevedo, [2026.12.19 21:27]
+[ Foto ]
+
+mimi, [2026.12.19 21:27]
+Abacaxi
+
+Rhayssa, [2026.12.19 21:27]
+Rede
+
+Sónia, [2026.12.19 21:27]
+rede
+
+Lopes, [2026.12.19 21:27]
+bicicleta
+
+matos, [2026.12.19 21:27]
+então Theodore quem ganhou ?
+
+carolina, [2026.12.19 21:27]
+Rede
+
+mimi, [2026.12.19 21:27]
+Rede
+
+Jacyra Sebastião, [2026.12.19 21:27]
+Pitaia
+
+Natércia, [2026.12.19 21:27]
+Bicicleta
+
+joel, [2026.12.19 21:27]
+Presente
+
+Dias, [2026.12.19 21:27]
+amendoim
+
+santos, [2026.12.19 21:28]
+rede
+
+Marco, [2026.12.19 21:28]
+👏👏👏👏
+
+Pedro Azevedo, [2026.12.19 21:28]
+[ Foto ]
+
+cintia cortes, [2026.12.19 21:28]
+[ Foto ]
+
+matos, [2026.12.19 21:28]
+rede
+
+Miguel, [2026.12.19 21:28]
+bicicleta
+
+cintia cortes, [2026.12.19 21:28]
+Theodore que fruta é esta vamos vê se vc adivinha ?
+
+seven, [2026.12.19 21:28]
+quando é que 1+1 dá 3?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad66639534393e9c0bca2a4bef96a14555fdf2f67a4b1af35ab99e5733fc012a.png)
+[Contexto 2](../../assets/originals/4b02bce4889393cd8bf1665783ef12db62d3c958fa24634fa70e04a8f4cb4988.png)
+[Contexto 3](../../assets/originals/011d64b30ce3d47af7e4628e1b2e797596d3b63d17dd3ffa830d715622e17dd9.png)
+[Contexto 4](../../assets/originals/0b3006600a0518a9906849d33b2883c5d955b21b2879b4af1dade52f8807cca9.png)
+[Contexto 5](../../assets/originals/5c00ab4aa4de42e9c2fc9c02e6a202caf4e81b35b45be5fce0d3094def6509a8.png)
+[Contexto 6](../../assets/originals/61f4d9f85211d91b51dde2e6adb13a798ba66b6639960aa61ec1037ce4c2d945.png)
+[Contexto 7](../../assets/originals/715b18f3e947fee6c584c8a0638498d0dc991593af3c9457af03eefb81e567cb.png)
+[Contexto 8](../../assets/originals/14f33dd16f23209a7d1a6dff30047e7283da656df0e1c89db722c30741162abc.png)
+
