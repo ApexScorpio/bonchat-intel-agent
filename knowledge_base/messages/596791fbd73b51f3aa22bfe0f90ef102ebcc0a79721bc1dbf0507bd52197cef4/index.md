@@ -4377,3 +4377,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b38b45d7923dad8247b91f859b5c5dc76c1c313f02e34078718c20c29dd08cb4.png)
 [Contexto 8](../../assets/originals/abbbbc6ab31c73410d638dfba23ecefccc3a64965ac007e2fdcc5abd83368199.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/f7e034281a6a98dfe1530c6e9e0101b027c68f33ece7e9d2565161552b26698c.png)
+
+```text
+Paula Nunes, [2026.12.19 16:00]
+[ Foto ]
+
+Mel07, [2026.12.19 16:00]
+boa tarde
+
+Geny, [2026.12.19 16:01]
+olá
+
+TIMI, [2026.12.19 16:01]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+figueira, [2026.12.19 16:01]
+[ Foto ]
+
+TIMI, [2026.12.19 16:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.19 16:01]
+Hoje vamos interagir sobre algumas questões relacionadas com as bicicletas partilhadas.
+
+TIMI, [2026.12.19 16:01]
+Alguém sabe como alugar uma bicicleta partilhada TIMI?
+
+TIMI, [2026.12.19 16:02]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:02]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:02]
+Basta abrir a APP TIMI e digitalizar o código QR da bicicleta partilhada para desbloquear rapidamente a bicicleta.
+
+TIMI, [2026.12.19 16:03]
+Depois de terminar a viagem, estacione a bicicleta na zona designada e, na APP, toque em "terminar viagem" para concluir a devolução da bicicleta.
+
+TIMI, [2026.12.19 16:03]
+Todo o processo é simples e prático; quer seja para ir trabalhar, fazer compras ou viajar, resolve facilmente as necessidades de deslocação de curta distância.
+
+TIMI, [2026.12.19 16:03]
+Como encontrar uma bicicleta partilhada TIMI?
+
+TIMI, [2026.12.19 16:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abbbbc6ab31c73410d638dfba23ecefccc3a64965ac007e2fdcc5abd83368199.png)
+[Contexto 2](../../assets/originals/2dc3685267073b73a80e8996d08c07d5de800cbbe96ed86662f90ef4b64907d6.png)
+[Contexto 3](../../assets/originals/308fd9e9b008772a2e5727592502811154bdbadaf6d0f9f6b8b55d7057ec5f32.png)
+[Contexto 4](../../assets/originals/06c46753706fccf0b31168aba5846b0831f4a931467acaa7f760ad35cce62eaf.png)
+[Contexto 5](../../assets/originals/f15eef842e3bca19870c98230e79657300fea4e0663d9c291993360db3572d71.png)
+[Contexto 6](../../assets/originals/9bc8baaba5d3e404df9b714c128fc95d7d506df77be4d658094c130d34437b4f.png)
+[Contexto 7](../../assets/originals/aba9b8417694e65ea13081a243de8998e279e1428cbcb2369a16dfe025192ae9.png)
+[Contexto 8](../../assets/originals/f7e034281a6a98dfe1530c6e9e0101b027c68f33ece7e9d2565161552b26698c.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/e7715256b597e3fb5fbdf622d9c71f911feaf5f5bec0d5a8dd2e212a8ae63cff.png)
+
+```text
+Juvenil, [2026.12.19 15:57]
+integraçao digo
+
+vera rodregues, [2026.12.19 15:58]
+bom fim de semanana
+
+Amadeu, [2026.12.19 15:58]
+boa tarde
+
+camelia, [2026.12.19 15:58]
+boa tarde
+
+Lavres, [2026.12.19 15:58]
+boa tarde
+
+Raposo, [2026.12.19 15:58]
+boa tarde
+
+Francisco, [2026.12.19 15:58]
+boa tarde
+
+Eug, [2026.12.19 15:58]
+boa tarde
+
+Dias, [2026.12.19 15:59]
+CONTINUAM COM O BOA TARDE AINDA?????
+
+carla, [2026.12.19 15:59]
+[ Foto ]
+
+PADRINHO, [2026.12.19 15:59]
+[ Foto ]
+
+Angela Sousa, [2026.12.19 15:59]
+[ Foto ]
+
+Amadeu, [2026.12.19 15:59]
+😂🤣
+
+Paula Nunes, [2026.12.19 16:00]
+[ Foto ]
+
+Mel07, [2026.12.19 16:00]
+boa tarde
+
+Geny, [2026.12.19 16:01]
+olá
+
+TIMI, [2026.12.19 16:01]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4afa311bd999131065edb938b8f3d86c521080067164787c378e2b26b42bba7b.png)
+[Contexto 2](../../assets/originals/b2627138b94810678d0d880d2a85a554068f9446478c0908625c0ba70d30c1d6.png)
+[Contexto 3](../../assets/originals/b6c5fc2401fe1d536bf1aec3cb32b1373cc7d9dc0aa2a1412fbcb818b720f524.png)
+[Contexto 4](../../assets/originals/a4060df9e92d63bfe9e0237afcba7ffee92008b670478bfbe7e10d5ac6c2519d.png)
+[Contexto 5](../../assets/originals/9241bd7a0745f8582c39d70dda39514aee17e94efc4e3c33aa4fb02088ecb319.png)
+[Contexto 6](../../assets/originals/6b441c018bf06feafd796c66dae168805d0e93863dc208a0b0e89db5c2bb833c.png)
+[Contexto 7](../../assets/originals/09f0bd810d1cccab737ff3fb7e7743ea5a6336d2645d9177a7b45be540944e5b.png)
+[Contexto 8](../../assets/originals/e7715256b597e3fb5fbdf622d9c71f911feaf5f5bec0d5a8dd2e212a8ae63cff.png)
+
