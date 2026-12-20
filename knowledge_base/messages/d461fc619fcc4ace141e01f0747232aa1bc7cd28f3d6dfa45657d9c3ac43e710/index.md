@@ -7814,3 +7814,250 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/274fb40459800c1eb13811ed5666adc60cadc521f83e11457e83cbb54d70ff4b.png)
 [Contexto 8](../../assets/originals/c09b61c64e5768794ca3a91d876a3d27259a74e9ab984a9c3c0c0b4a4cdf4f53.png)
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/854fea807435ac34a8d8dfa4278a81a68eddad8e197ba38fd8733a5ee1a499ba.png)
+
+```text
+Daisy, [2026.12.19 20:54]
+Olá 👋🏻
+
+Marlon BRASIL, [2026.12.19 20:54]
+👏👏
+
+Marlon BRASIL, [2026.12.19 20:54]
+boa noite parceiros Timi
+
+Marlon BRASIL, [2026.12.19 20:54]
+presente para reunião
+
+joao pedro, [2026.12.19 20:55]
+boa noite
+
+Jorgedias, [2026.12.19 20:55]
+boa noite
+
+Mónica Pinheiro, [2026.12.19 20:55]
+boa noite presente na reunião
+
+Nayane, [2026.12.19 20:55]
+Presente
+
+santos, [2026.12.19 20:56]
+presente
+
+Noleto, [2026.12.19 20:56]
+Boa noite
+
+Micaela.Costa, [2026.12.19 20:56]
+boa noite. presente
+
+António Matias, [2026.12.19 20:56]
+boa noite
+
+Nuno Soares, [2026.12.19 20:56]
+presente
+
+Henriques Ferreira, [2026.12.19 20:56]
+Olá
+
+Dora, [2026.12.19 20:56]
+presente
+
+Rodrigo Carvalho, [2026.12.19 20:56]
+[ Foto ]
+
+ligiapaulo, [2026.12.19 20:57]
+boa noite
+
+Vera, [2026.12.19 20:57]
+boa noite!
+
+Amadeu, [2026.12.19 20:57]
+presente
+
+Eliete, [2026.12.19 20:57]
+olá boa noite
+
+Anthony, [2026.12.19 20:57]
+boa noite
+
+mimi, [2026.12.19 20:58]
+Buenas
+
+simone, [2026.12.19 20:58]
+presente
+
+Adriano, [2026.12.19 20:58]
+bosaaa
+
+Rick, [2026.12.19 20:58]
+boa noite a todos
+
+Suely Domingues, [2026.12.19 20:58]
+Boa noite Theodore e família Timi
+
+Pedro Azevedo, [2026.12.19 20:58]
+[ Foto ]
+
+samir, [2026.12.19 20:58]
+boas
+
+cintia cortes, [2026.12.19 20:58]
+Boa noite
+
+Ligia, [2026.12.19 20:58]
+boa noite pessoal
+
+Leandro, [2026.12.19 20:58]
+boa noite
+
+Sara, [2026.12.19 20:58]
+boa noite
+
+Rick, [2026.12.19 20:59]
+[ Foto ]
+
+Elizângela 0linda, [2026.12.19 20:59]
+boa noite
+
+Da Silva, [2026.12.19 20:59]
+boa noite
+
+Gustavo Gomes, [2026.12.19 20:59]
+presente pra reunião
+
+Marcia, [2026.12.19 20:59]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac1abf9197caa711e1763f92ac30248a590dbd4cdad1b276fb6527340485b699.png)
+[Contexto 2](../../assets/originals/5897e397cc86ce77866fef6b0eea59aa3772b7547bc5cde647968966c7b3ac58.png)
+[Contexto 3](../../assets/originals/9cf385fee8981f72c0452524e2cc5ceabe1bd304c382abd40dc4e26070a1abe3.png)
+[Contexto 4](../../assets/originals/64cdfecf11754f8526cbb337e69c4e673d47d3d6f48eab8238ac327f2a27e525.png)
+[Contexto 5](../../assets/originals/42babb378da4805fddc7a4bab42667c66c58bb9147d9e74133b02bfc351395b1.png)
+[Contexto 6](../../assets/originals/0b44962bf91925582e5d7d384e9e9c35a49e14fc27802fd37b0202ec3d319bf5.png)
+[Contexto 7](../../assets/originals/bff1572104f1ea2b94eb5336e4a5d4c4684070b14650baabc1088c9027fe886a.png)
+[Contexto 8](../../assets/originals/854fea807435ac34a8d8dfa4278a81a68eddad8e197ba38fd8733a5ee1a499ba.png)
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/7124b15f9dc4857a938bf861e8bd9f8536cb73be4b80d96a8bbdd1dfe3a37fb0.png)
+
+```text
+TIMI--NO.08, [2026.12.19 20:42]
+✅✅✅🎉🎉🎉
+Raquel, agente de nível 3 da equipa do Alexey, organizou e realizou com sucesso um encontro presencial no Porto, com um total de 30 participantes!
+
+Isto não só demonstra a excelente capacidade de organização e execução da Raquel, como também reflete o bom ambiente da equipa, de expansão ativa e comunicação proativa.
+
+Diogo, [2026.12.19 20:46]
+[ Foto ]
+
+Diogo, [2026.12.19 20:47]
+Depois de o meu amigo se juntar ao TIMI como parceiro, comprou o dispositivo T4 e ainda pode usufruir de 5 dias de rendimentos do dispositivo T5. Ele ficou muito contente.
+
+Guilherme, [2026.12.19 20:48]
+bom noite
+
+Gilberto, [2026.12.19 20:48]
+Presente
+
+Diogo, [2026.12.19 20:49]
+[ Foto ]
+
+Diogo, [2026.12.19 20:49]
+Olá a todos, sou o Diogo. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Alex Souza Colombo, [2026.12.19 20:49]
+Bom noite
+
+João Batista, [2026.12.19 20:50]
+Presente
+
+kawã, [2026.12.19 20:50]
+boa noite
+
+kawã, [2026.12.19 20:50]
+Presente
+
+Issac Velozo, [2026.12.19 20:51]
+Presente
+
+roxana montes, [2026.12.19 20:51]
+Boa presente
+
+Dangelo, [2026.12.19 20:52]
+Boa noite
+
+José, [2026.12.19 20:52]
+[ Foto ]
+
+Alberto, [2026.12.19 20:52]
+Presente
+
+José, [2026.12.19 20:52]
+Sou o José e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Recompensa de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Santana, [2026.12.19 20:52]
+Boas
+
+Daisy, [2026.12.19 20:54]
+Olá 👋🏻
+
+Marlon BRASIL, [2026.12.19 20:54]
+👏👏
+
+Marlon BRASIL, [2026.12.19 20:54]
+boa noite parceiros Timi
+
+Marlon BRASIL, [2026.12.19 20:54]
+presente para reunião
+
+joao pedro, [2026.12.19 20:55]
+boa noite
+
+Jorgedias, [2026.12.19 20:55]
+boa noite
+
+Mónica Pinheiro, [2026.12.19 20:55]
+boa noite presente na reunião
+
+Nayane, [2026.12.19 20:55]
+Presente
+
+santos, [2026.12.19 20:56]
+presente
+
+Noleto, [2026.12.19 20:56]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5abe8659248d1da0439764f75724f13be1e2cd5fb96739b99b8eb1bcc7ea776f.png)
+[Contexto 2](../../assets/originals/0cb2d7ea87d92ee391a035187e687388187d71069e1074493996310c8d6277ef.png)
+[Contexto 3](../../assets/originals/b25b82374d9e160fccfc0facd41195f5f2c0e1f9f1f5a35cbcb0f45201bb277e.png)
+[Contexto 4](../../assets/originals/030ec80a445fd5d82f795bc7b6b49fdf72ce4021994f6ad4e3a44d8c73e4471e.png)
+[Contexto 5](../../assets/originals/276f6f3a7371e09cabd99b7df24aa9136ed04573930f491992e004306841bba0.png)
+[Contexto 6](../../assets/originals/e0790ef702ead5c07e9d7e58034a0a327fb0a10cf6f15e39c9b4374888609a8f.png)
+[Contexto 7](../../assets/originals/8dd1472bf422b1ff1d9933e75fae76b7d49e3d9f0292ccfadffe9b68835bccb0.png)
+[Contexto 8](../../assets/originals/410b8afd0afc7ae39543d8908d9ec289e41f4d3c5d55179fa87386b13bc8ff7a.png)
+[Contexto 9](../../assets/originals/7124b15f9dc4857a938bf861e8bd9f8536cb73be4b80d96a8bbdd1dfe3a37fb0.png)
+
