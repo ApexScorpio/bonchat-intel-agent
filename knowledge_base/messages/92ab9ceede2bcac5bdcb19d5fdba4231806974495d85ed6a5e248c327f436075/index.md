@@ -1389,3 +1389,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d32c20132f537f5d8574f4b7d8eeadd96c7dbc17a4c6f00855fad024402c474e.png)
 [Contexto 8](../../assets/originals/7bbc2c4b142423f2732730c5c02f7a0ede954f0ed528180696c8d9dd5bdc9bec.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/b5a7d0749392c9784c05c9d4a2a6994aae71c339d4953584a6760937c1c04968.png)
+
+```text
+António Gomes, [2026.12.19 16:27]
+[ Foto ]
+
+Sérgio, [2026.12.19 16:36]
+[ Foto ]
+
+Sérgio, [2026.12.19 16:37]
+O meu amigo já está pronto para comprar o pacote de boas-vindas do TIMI MALL às 20h00.
+
+Diogo, [2026.12.19 16:47]
+[ Foto ]
+
+Diogo, [2026.12.19 16:48]
+Se preparar tudo com antecedência, acho que às 20h00 de certeza que consigo comprar o pacote de boas-vindas. 😊
+
+Tavares, [2026.12.19 16:56]
+[ Foto ]
+
+Silva, [2026.12.19 17:03]
+Boa tarde
+
+teixeira, [2026.12.19 17:04]
+boa tarde!!!!
+
+Sandra Filipa, [2026.12.19 17:06]
+[ Foto ]
+
+Sandra Filipa, [2026.12.19 17:06]
+Também já preparei a conta TIMI MALL da minha família para comprar o pacote de boas-vindas.
+
+Madalena, [2026.12.19 17:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7bbc2c4b142423f2732730c5c02f7a0ede954f0ed528180696c8d9dd5bdc9bec.png)
+[Contexto 2](../../assets/originals/c6941510ec006f29de4b9c4b55fba27fed3809e637a56fa2d5cb394f2028aef3.png)
+[Contexto 3](../../assets/originals/417e186e4091a2de39e8ba18450d5b88ad9c9789b5572bd2e8abc12d0d43a1d2.png)
+[Contexto 4](../../assets/originals/a75326b03c748d3fbefb9d0ec1011ac3886fe6f326bbbd365229ec0e5826cf26.png)
+[Contexto 5](../../assets/originals/f70339b5cdb1c47a27a41725b016efb329ddf8e10de618957eeafb1432c5fb06.png)
+[Contexto 6](../../assets/originals/8bb28695c20b254d86bd017afa802e41c9098e53300101192451f72e8d832122.png)
+[Contexto 7](../../assets/originals/c158925ab2095cb9b9eec27211081cd61a4767f4e02d5fb49f83fc1f74fd27f2.png)
+[Contexto 8](../../assets/originals/b5a7d0749392c9784c05c9d4a2a6994aae71c339d4953584a6760937c1c04968.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/b528372ce1b5ac45a349f2fd208b46f94dea19dfee39e195e4add9203ed93e76.png)
+
+```text
+Miguel Santos, [2026.12.19 15:01]
+[ Foto ]
+
+Miguel Santos, [2026.12.19 15:02]
+Esta atividade é de 100 USDT
+
+Carlos, [2026.12.19 15:02]
+Sim. Podes primeiro dar uma vista de olhos ao conteúdo desta imagem para te familiarizares e também podes contactar o teu assistente do TIMI MALL para te ajudar.
+
+Jaime, [2026.12.19 15:22]
+[ Vídeo ]
+
+Rosana Sousa, [2026.12.19 15:44]
+[ Foto ]
+
+Rosana Sousa, [2026.12.19 15:46]
+Já ajudei os membros da equipa a concluir uma recarga de 100 USDT
+
+Hugo, [2026.12.19 15:52]
+👏
+
+Marta, [2026.12.19 16:20]
+[ Foto ]
+
+Felipe, [2026.12.19 16:20]
+[ Foto ]
+
+António Gomes, [2026.12.19 16:27]
+[ Foto ]
+
+Sérgio, [2026.12.19 16:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ad9e61e91dd6f2916d55f6d899a56c0141107556912a2572d2020929018837c.png)
+[Contexto 2](../../assets/originals/4c7ab5cfd414e649b7e4983a5761e296d7f14bf8179c6fd787f954bcecd876d4.png)
+[Contexto 3](../../assets/originals/5aed9c6c1a7d038534dc5554e04b9731df987112aaf8175501d55282194cce7a.png)
+[Contexto 4](../../assets/originals/dbcf9a12c9f021c3270c45825180941a2bd6991da575b69dd174eb9a5a20166a.png)
+[Contexto 5](../../assets/originals/a807e5a8f3664df99ebb0d03929b8e4ba97de253e359ef43ac6898f8b76493a3.png)
+[Contexto 6](../../assets/originals/7d99412b53f3ba1410ab5befe9533b5fed31c4feb0214f650f091942bbe8b894.png)
+[Contexto 7](../../assets/originals/f2fdac3ebfe64b6140d9c81b4df172586b44f703b69ad6438b7ba62dc4d81b5a.png)
+[Contexto 8](../../assets/originals/b528372ce1b5ac45a349f2fd208b46f94dea19dfee39e195e4add9203ed93e76.png)
+
