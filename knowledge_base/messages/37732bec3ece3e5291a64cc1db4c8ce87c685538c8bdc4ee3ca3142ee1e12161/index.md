@@ -1212,3 +1212,68 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4aef107611bbe6bd67713e5108f319f64343828fe8d72edd894c99b390ca8efd.png)
 [Contexto 8](../../assets/originals/b4c8490ecebc8925b3c141c942536bbc13f35fb1a8bbaadaf7596ddde8cc165e.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/3606984cccc001a62d26b563fcf353c6401263e03da868e283a2c868e930e103.png)
+
+```text
+Lazara Duarte, [2026.12.18 23:36]
+[ Foto ]
+
+Pedro Soares, [2026.12.19 00:04]
+[ Foto ]
+
+Geny, [2026.12.19 00:37]
+[ Foto ]
+
+Castro, [2026.12.19 01:32]
+[ Vídeo ]
+
+Rafael Reis, [2026.12.19 02:47]
+[ Foto ]
+
+Rafael Reis, [2026.12.19 02:47]
+Mais um levantamento concluído! Obrigado, TIMI e ALEXEY!
+
+isac dantas, [2026.12.19 03:07]
+parabéns sucesso
+
+Thais Henrique, [2026.12.19 07:18]
+Olá a todos! Sou a Thais.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+João Dias, [2026.12.19 09:50]
+[ Arquivo : 2026-12-18-175121167.mp4 ]
+
+Ferr.:, [2026.12.19 09:51]
+Bom-dia
+
+João Dias, [2026.12.19 09:52]
+[ Vídeo ]
+
+Ferr.:, [2026.12.19 09:52]
+Olá
+
+Nuno Ferreira TIMI, [2026.12.19 09:57]
+Bom dia TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b4c8490ecebc8925b3c141c942536bbc13f35fb1a8bbaadaf7596ddde8cc165e.png)
+[Contexto 2](../../assets/originals/fc4f34c2760eefa49290c3c34b23ebd3a26dbbd7da9e8d91b628344e7bda6761.png)
+[Contexto 3](../../assets/originals/1eca3957d099d196f58bc0c128b1b9f12aebf614c919fc45fbdec8cfce1ea085.png)
+[Contexto 4](../../assets/originals/fe0644c219cf6c91b291ccbb374c79a60dc9ebcd43e4b497b04093d4f948aed5.png)
+[Contexto 5](../../assets/originals/1c5fb28258c827247941549fbb7e2beaef00b874634c514560e5b2d262e59ca9.png)
+[Contexto 6](../../assets/originals/9b2953011213c031568cb420df7a19ff4ec34b79139a9ae3f2b92aacdd83aceb.png)
+[Contexto 7](../../assets/originals/d1fdc499bdca160e122f920bcb7e078ed3517dac0a87c5f1ed13f50be53132bb.png)
+[Contexto 8](../../assets/originals/3606984cccc001a62d26b563fcf353c6401263e03da868e283a2c868e930e103.png)
+
