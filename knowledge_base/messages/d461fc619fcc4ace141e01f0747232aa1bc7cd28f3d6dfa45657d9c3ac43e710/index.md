@@ -8184,3 +8184,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c483658f8da6f29621b78e39399368f667d986f8c36f9465b792256c1c7fc0ec.png)
 [Contexto 8](../../assets/originals/6c5441748f2e04033d13678a8bd08ba21107c456cd6f21f556c6219b83d13c85.png)
 
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/eac30caa50d770f9760c49f1c885810eb154b92a0c35345c821da14c31c2588a.png)
+
+```text
+Diogo, [2026.12.19 20:07]
+[ Foto ]
+
+Yuli, [2026.12.19 20:08]
+alguien puede ayudarme que no me deja comprar en Timi mall. me pone que la contraseña para comprar no es
+
+mimi, [2026.12.19 20:13]
+[ Foto ]
+
+FabioPires, [2026.12.19 20:22]
+Boa noite
+
+Ricardo, [2026.12.19 20:22]
+[ Foto ]
+
+Ricardo, [2026.12.19 20:23]
+Obrigado ao meu gestor Theodore por mais este levantamento efetuado com sucesso! Grato também aos meus agentes pelo apoio constante.
+
+roxana montes, [2026.12.19 20:26]
+Boa noite como estou na timi a dois dias gostaria de saber se a reunião hoje 💕
+
+Aliona, [2026.12.19 20:28]
+Boa noite Roxana sê calhar como sempre às 21h com Theodore
+
+roxana montes, [2026.12.19 20:28]
+Obrigada 🙏
+
+TIMI--NO.08, [2026.12.19 20:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c5441748f2e04033d13678a8bd08ba21107c456cd6f21f556c6219b83d13c85.png)
+[Contexto 2](../../assets/originals/9dcdd0d711538ca31963997faac5774d871f7e663609d4bfe79ed934395d35f5.png)
+[Contexto 3](../../assets/originals/b25e2a0856e3e9f33cda76e59d1a3ac85753f253b672ac6fac78892719bdc05b.png)
+[Contexto 4](../../assets/originals/64f86ad6d1cb56439ac64025f2d80a3a9c5b3ee2f1045fffadfdb792debb6adc.png)
+[Contexto 5](../../assets/originals/110eaaf550887596934ea9b0f8ee847a62dd543ecbf849e917f5f280c505ffaa.png)
+[Contexto 6](../../assets/originals/9b3cc20ab197d5206f51b65ebcd8a79842d22cb32e19c1131f8956e4c75bea30.png)
+[Contexto 7](../../assets/originals/f8ffafc682bf3cb5d579b6e5470e52a6c2c0366dea60f44c5a2bdfaa7eef2095.png)
+[Contexto 8](../../assets/originals/eac30caa50d770f9760c49f1c885810eb154b92a0c35345c821da14c31c2588a.png)
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/853e5b0486a5d6f04822dbc16aad12e7f40825b6c3df8dcb8c255fab6c784ed3.png)
+
+```text
+verogarcias, [2026.12.19 19:55]
+Estou me prepared
+
+TIMI Mall — Administrador, [2026.12.19 19:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+Ediney007, [2026.12.19 20:02]
+boa noite
+
+Sandra Filipa, [2026.12.19 20:03]
+[ Foto ]
+
+Cristina, [2026.12.19 20:06]
+[ Foto ]
+
+Diogo, [2026.12.19 20:07]
+[ Foto ]
+
+Yuli, [2026.12.19 20:08]
+alguien puede ayudarme que no me deja comprar en Timi mall. me pone que la contraseña para comprar no es
+
+mimi, [2026.12.19 20:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca2bf43a3cb2321458a4d8810801f3091cc1ed06d27aaed8477cd21d3b35cd22.png)
+[Contexto 2](../../assets/originals/2bea3cd5adc3d33dfeab19a0ed99bb571ad221dcf4d98bfc538f6ca369109483.png)
+[Contexto 3](../../assets/originals/69f5f8c959136d9bda4b62ea9fb305805b3bf603a42afbcad4bb942b415835cc.png)
+[Contexto 4](../../assets/originals/180876180283f5ea1d2fb0fb67631e4bed492494428da2c3cf4b9ba870de2aab.png)
+[Contexto 5](../../assets/originals/52d308cf78d68507c447ced46e631fbf023f49c6f47ff0acdfc23d0457c6e6f7.png)
+[Contexto 6](../../assets/originals/537c65e9513903fa55534f4fb86830f9c294bb2badb71b10abfe9115fcfe15ca.png)
+[Contexto 7](../../assets/originals/67fe6e7ff53d2bde7ff9264387fc924f1f86ee627de3b3ad4d482989bb3230c2.png)
+[Contexto 8](../../assets/originals/853e5b0486a5d6f04822dbc16aad12e7f40825b6c3df8dcb8c255fab6c784ed3.png)
+
