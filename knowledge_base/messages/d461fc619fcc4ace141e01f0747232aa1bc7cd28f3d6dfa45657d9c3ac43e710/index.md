@@ -8770,3 +8770,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/581640ef83abfe5faa687d029f6526bc32fd42f5434236fcc5f2b3fb3f3be950.png)
 [Contexto 8](../../assets/originals/f9472be501ade4e8cc996fdd8888e968512b8217e680299051f62c5bd446f2de.png)
 
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/4f7cbd00cd3b8a14a8b0e95106cb6f85eebb3ee313e26735ac93430a89c91c38.png)
+
+```text
+TIMI, [2026.12.19 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:27]
+Quando leva 3 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 50 USDT.
+Quando leva 5 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.19 17:53]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:53]
+📅 No dia 1, 11 e 21 de cada mês, o grupo de elite realiza uma transmissão em direto de um sorteio da sorte;
+
+Em cada edição, há parceiros que ganham as recompensas que desejam;
+🥇 iPhone 18
+🌟 Televisão
+🌟 Experiência T7
+💵 Recompensas em dinheiro
+
+Esperamos ver mais parceiros a participar; e também esperamos que a próxima pessoa a ganhar o grande prémio sejas tu!
+
+pnoqq, [2026.12.19 18:01]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 18:01]
+🚀🚀🚀 Atenção, parceiros: faltam 2 horas para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Otávio, [2026.12.19 18:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9472be501ade4e8cc996fdd8888e968512b8217e680299051f62c5bd446f2de.png)
+[Contexto 2](../../assets/originals/060e806c78c67a1a4a80d3b699d2143962c61c713c097a3f229c64f1f78b6360.png)
+[Contexto 3](../../assets/originals/8d8cc6e193b58f2dcdb3271e89ef13c873437334f62d6f2f0c203b492bcca3d1.png)
+[Contexto 4](../../assets/originals/d6e2715814e054e6978f88d46660ef5a43d8da025439c568711158d185447a48.png)
+[Contexto 5](../../assets/originals/e74d072a91ede32f390a9bb0eead446505fe95f2d60f9cdc9e191913c148445f.png)
+[Contexto 6](../../assets/originals/ead57be4aa6efcd9d67f77a5c82caeb1c3d08daefa386cdde134dfa621c642cd.png)
+[Contexto 7](../../assets/originals/29f934adf9b4743771d5432fe62f11c7e18ffce8aa1d4ba754980e91d83b9c77.png)
+[Contexto 8](../../assets/originals/4f7cbd00cd3b8a14a8b0e95106cb6f85eebb3ee313e26735ac93430a89c91c38.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/e807743650eadf2fdcfc9aac659ceb87b2dc5ad104b9c1b9d23d2d590154af1c.png)
+
+```text
+barata, [2026.12.19 17:10]
+[ Foto ]
+
+barata, [2026.12.19 17:10]
+Vamos de timi
+
+Felipe, [2026.12.19 17:15]
+[ Foto ]
+
+Felipe, [2026.12.19 17:15]
+Sou o Felipe e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Recompensa de recrutamento de 50%: 202,5 USDT
+Recompensa de promoção: 80 USDT
+Recompensa Elite SS de 50%: 500 USDT
+
+Total acumulado de recompensas: 1187,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Emanuel Q, [2026.12.19 17:21]
+Bom resto de fim de semana... A PEDALAR COM A NOSSA TIMI
+
+TIMI, [2026.12.19 17:22]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:27]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:27]
+Quando leva 3 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 50 USDT.
+Quando leva 5 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 100 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f7cbd00cd3b8a14a8b0e95106cb6f85eebb3ee313e26735ac93430a89c91c38.png)
+[Contexto 2](../../assets/originals/f3e0e984fc42bab330ec0c72ea90b36cb8e6de1b043acd90d02d56aca34c77a5.png)
+[Contexto 3](../../assets/originals/70658278e0820a8588d03f8ccfe51b381b5ccb9c3a3a8cc2418e11c31f3badb9.png)
+[Contexto 4](../../assets/originals/30cd73f4733838d5fd2547216214e5c7ba4200723fdd05383e0a987e1823a34b.png)
+[Contexto 5](../../assets/originals/5d24eb078e5d6193795573892ddf39cc5080695e168197a82e22c1287c2e7223.png)
+[Contexto 6](../../assets/originals/a28e872039bfaa54d4065b8b753e687563dbeb75f087117285cbd524ce983276.png)
+[Contexto 7](../../assets/originals/119221c7bcf8d8b4db35e944358b989293ffda8f61c5d2fc9258bf50ccf40298.png)
+[Contexto 8](../../assets/originals/e807743650eadf2fdcfc9aac659ceb87b2dc5ad104b9c1b9d23d2d590154af1c.png)
+
