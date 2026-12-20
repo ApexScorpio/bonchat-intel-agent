@@ -5803,3 +5803,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/983f40541f8f5fa601cda0c604b9f8e810e12c1ef69ff83f22f0e370866bbc13.png)
 [Contexto 8](../../assets/originals/0be50a4305c841bee624c675b9b337d6beefcc3f0c1c62f8d5d099628ae0a127.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/f4880bbd032e73c839fab250f666686a0b5b39a064e35465041f776c18bdc932.png)
+
+```text
+Aldegunda, [2026.12.19 13:17]
+Olá a todos, sou a Aldegunda. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Alessandra, [2026.12.19 13:17]
+0,76🥳🤝
+
+Adolfo, [2026.12.19 13:17]
+Boa tarde a todos. 0,39 dá direito a algum valor do número da sorte especial? obrigado!!!
+
+Paula Nunes, [2026.12.19 13:18]
+[ Foto ]
+
+tinoco, [2026.12.19 13:18]
+Boa tarde gente
+
+Simone, [2026.12.19 13:18]
+1.07 obrigada James Vick
+
+Josue Neto, [2026.12.19 13:18]
+[ Foto ]
+
+cristina, [2026.12.19 13:18]
+resgatado 1,08
+
+priscila, [2026.12.19 13:19]
+[ Foto ]
+
+priscila, [2026.12.19 13:19]
+Obrigada
+
+Telma, [2026.12.19 13:19]
+tem que ter 19 nos dígitos final
+
+costa, [2026.12.19 13:19]
+🤝
+
+nunes, [2026.12.19 13:19]
+Gostei temos que aprender
+
+Azorianguy, [2026.12.19 13:19]
+o.23
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0be50a4305c841bee624c675b9b337d6beefcc3f0c1c62f8d5d099628ae0a127.png)
+[Contexto 2](../../assets/originals/34fe58b1908100c117cb6455a2090b23c59a37406469a9f218371d7803411bd4.png)
+[Contexto 3](../../assets/originals/885a6dca72ac146475ebfae7c2916c1a29c2fb90b1009d04b70eaae5c867f25a.png)
+[Contexto 4](../../assets/originals/af8af1023088e9105690d0364a53646856f6ab551ab309201107026efe7d17f3.png)
+[Contexto 5](../../assets/originals/c54526ab991d708c3cecf205dfe932a94f2d3ad958b791eb1947ed545542a801.png)
+[Contexto 6](../../assets/originals/2c8ad3e7796ead5bebf704df511dac5af845bf60110b0579d875edc1d2dc269f.png)
+[Contexto 7](../../assets/originals/f61bdab1b2b1ff38598ab66f511ddb80e508ba65be514bf648e56b9d1209d89e.png)
+[Contexto 8](../../assets/originals/f4880bbd032e73c839fab250f666686a0b5b39a064e35465041f776c18bdc932.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/cf080603fae1d05cebfa33b6e36250bbbcac175a3ff2f64c25bf4f88411d30bb.png)
+
+```text
+figueira, [2026.12.19 13:16]
+[ Foto ]
+
+Micaela Meireles, [2026.12.19 13:16]
+[ Foto ]
+
+Micaela Meireles, [2026.12.19 13:16]
+Obrigada administrador
+
+Sally, [2026.12.19 13:17]
+😘
+
+Loff Barbosa, [2026.12.19 13:17]
+[ Foto ]
+
+Silva, [2026.12.19 13:17]
+obrigado
+
+Aldegunda, [2026.12.19 13:17]
+Olá a todos, sou a Aldegunda. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Alessandra, [2026.12.19 13:17]
+0,76🥳🤝
+
+Adolfo, [2026.12.19 13:17]
+Boa tarde a todos. 0,39 dá direito a algum valor do número da sorte especial? obrigado!!!
+
+Paula Nunes, [2026.12.19 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4880bbd032e73c839fab250f666686a0b5b39a064e35465041f776c18bdc932.png)
+[Contexto 2](../../assets/originals/2dd3ddeb0d0f22f9141a153cabc512fa9c6defa83c8a6e0ac02cf2655280a364.png)
+[Contexto 3](../../assets/originals/ff80562b44499a9e82182d2d4c9a800b9091f31d69e0cef265f27da19406e886.png)
+[Contexto 4](../../assets/originals/6c60029aa2a5424e5eaea6000ce9aa36e8cacdc16a3f39a7ab1980f0de862f7b.png)
+[Contexto 5](../../assets/originals/ae12410f64c142dc3ded65911a42d2c5492234730b79651ff09f226b4b133cf5.png)
+[Contexto 6](../../assets/originals/33ab68be876ffb813914495e5425a0167271039a93e423e9ec86ff226d64f58a.png)
+[Contexto 7](../../assets/originals/088bbee0de2c4af8fd22f2f68dc4cd12e0a66b9ce99b25fdc4da95c8975cbac3.png)
+[Contexto 8](../../assets/originals/cf080603fae1d05cebfa33b6e36250bbbcac175a3ff2f64c25bf4f88411d30bb.png)
+
