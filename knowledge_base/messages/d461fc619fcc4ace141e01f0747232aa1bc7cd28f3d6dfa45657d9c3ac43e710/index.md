@@ -8550,3 +8550,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/88b38734ba021109f77238b953918e4f1b026c0701a75dc6320a2ea62842c0a6.png)
 [Contexto 8](../../assets/originals/e77986c21d39e5061524d83041e027bee4252958155edc9abc385f86e2cddea3.png)
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/2df5900748bede91bc17ed6ce8fe64ce0071927e62fb9bd9ff362247b71e2338.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.19 18:26]
+[ Foto ]
+
+Boni, [2026.12.19 18:28]
+[ Foto ]
+
+TIMI, [2026.12.19 18:31]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:31]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:31]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:31]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:31]
+🔥 🔥 🔥 Quando leva 3 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 50 USDT.
+🔥 🔥 🔥 Quando leva 5 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 100 USDT.
+
+Mary, [2026.12.19 18:48]
+[ Foto ]
+
+Mary, [2026.12.19 18:48]
+Também já preparei tudo antecipadamente para a minha família comprar o pacote de boas-vindas às 20h00.
+
+Mariana Santos, [2026.12.19 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e77986c21d39e5061524d83041e027bee4252958155edc9abc385f86e2cddea3.png)
+[Contexto 2](../../assets/originals/402a7d0b59a8ed414306ccd9b5ef96135dac0131fc64961f8fc406fffd3393db.png)
+[Contexto 3](../../assets/originals/30fd1808696e1509a3536b20413698445c6c9ce38839607c78ea3c16dbb63e56.png)
+[Contexto 4](../../assets/originals/212c654d2d2519a64a903fc60b9c55217d5c1a6e0061e1781d7472b102487b51.png)
+[Contexto 5](../../assets/originals/4295506d71bbdb87b2461e53330891e8152c04d9e03efbde803e86c8000705aa.png)
+[Contexto 6](../../assets/originals/e5edb09aebcfed510401bb2a592029c5415d505fbe3c15df91bdb27f77f4a00e.png)
+[Contexto 7](../../assets/originals/6b1659c6345622b0bb799de86b395ae88666412e4509e377b50e8cce57fc5ecd.png)
+[Contexto 8](../../assets/originals/2df5900748bede91bc17ed6ce8fe64ce0071927e62fb9bd9ff362247b71e2338.png)
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/101d05b466448be336cc2ca5bb9e1e9dc3349bd65bf01a63ea4a129510add2eb.png)
+
+```text
+TIMI, [2026.12.19 18:20]
+[ Foto ]
+
+TIMI, [2026.12.19 18:20]
+🚀🚀🚀Convidamos todos os parceiros a visitar, aprender e trocar ideias no Centro de Experiência TIMI. No local, podem conhecer a equipa e as regras de participação; os parceiros que reúnam as condições da atividade têm ainda a oportunidade de participar na atividade de abrir envelopes e ganhar dinheiro em espécie. Convidamos também todos a trazer amigos interessados para conhecer e experimentar juntos!
+
+Miguel, [2026.12.19 18:26]
+[ Foto ]
+
+Miguel, [2026.12.19 18:26]
+As contas TIMI MALL dos novos membros da equipa já estão preparadas com antecedência. Às 20h00, compram o pacote de boas-vindas.
+
+Nuno Ferreira TIMI, [2026.12.19 18:26]
+[ Foto ]
+
+Boni, [2026.12.19 18:28]
+[ Foto ]
+
+TIMI, [2026.12.19 18:31]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2df5900748bede91bc17ed6ce8fe64ce0071927e62fb9bd9ff362247b71e2338.png)
+[Contexto 2](../../assets/originals/3ad636439e1484efb7e970c5ba24f0168329cea6a1f8766c8f6e245b96173557.png)
+[Contexto 3](../../assets/originals/7f314cbca6b0927a3fff9789faf80bce77f54bbdaa90c19624befe2c22830db9.png)
+[Contexto 4](../../assets/originals/00ecbbf7133cb6ab7c9b09998614ed1c9b9ee4e70fff287dee4c11b45f42ee77.png)
+[Contexto 5](../../assets/originals/05dd7b74053342bf40946b44960a4cdebbb518e477811f70a26e0b196b5ecb0d.png)
+[Contexto 6](../../assets/originals/e814594ae76f7307876950d845f0b9014c9bf7839c7b6cab6297aca581a5c19c.png)
+[Contexto 7](../../assets/originals/008df34287cf99d19811ca8472e5507f0d300bd4d45ff5bafa8a23b9d80dfd8c.png)
+[Contexto 8](../../assets/originals/101d05b466448be336cc2ca5bb9e1e9dc3349bd65bf01a63ea4a129510add2eb.png)
+
