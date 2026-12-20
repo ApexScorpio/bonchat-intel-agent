@@ -3067,3 +3067,215 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bf090de4f9c7590bff144f66c5b5c5a9bd2da31ced3ac2a9fadd30a4a15c07df.png)
 [Contexto 8](../../assets/originals/f502d48e16b1a7dcfb286729bf9f83ee2bc0f21553bbac1ada85ed9c7dc25fcb.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/38dc7866652661aa46961fbaee9b73fbede3cd7e54eee64c0e274f77bc09d1d5.png)
+
+```text
+Andrea Bispo, [2026.12.19 21:25]
+pera.
+
+Lopes, [2026.12.19 21:25]
+Nome
+
+Ligia, [2026.12.19 21:25]
+nome
+
+mimi, [2026.12.19 21:25]
+abacaxi 🍍
+
+luiza, [2026.12.19 21:25]
+o nome
+
+Jacyra Sebastião, [2026.12.19 21:25]
+Pêssego
+
+Henriques Ferreira, [2026.12.19 21:25]
+nome
+
+Tavares Lourenço, [2026.12.19 21:25]
+nome
+
+Jorgedias, [2026.12.19 21:25]
+abacaxi
+
+Marlon BRASIL, [2026.12.19 21:25]
+abacaxi
+
+João Batista, [2026.12.19 21:25]
+Nome
+
+Amadeu, [2026.12.19 21:25]
+meu nome
+
+Gonçalo, [2026.12.19 21:25]
+Lichia
+
+Marcia, [2026.12.19 21:25]
+nome
+
+Dulce, [2026.12.19 21:25]
+O nome.
+
+j.lopes, [2026.12.19 21:25]
+o nome
+
+Fábio, [2026.12.19 21:25]
+Nome
+
+Suely Domingues, [2026.12.19 21:25]
+o nome
+
+Ligia, [2026.12.19 21:25]
+meu nome
+
+Tiago, [2026.12.19 21:25]
+nome
+
+Marlon BRASIL, [2026.12.19 21:25]
+meu nome
+
+Guilherme, [2026.12.19 21:25]
+name
+
+João Victor, [2026.12.19 21:25]
+Nome
+
+mimi, [2026.12.19 21:25]
+Nome
+
+Leandro, [2026.12.19 21:25]
+chinelo
+
+Angela Sousa, [2026.12.19 21:25]
+O nome
+
+Sara, [2026.12.19 21:25]
+nome
+
+Joana, [2026.12.19 21:25]
+nome
+
+Rick, [2026.12.19 21:25]
+nome
+
+Lucas, [2026.12.19 21:25]
+carregador do tlmv 😂😂😂
+
+Sónia, [2026.12.19 21:25]
+o nosso nome
+
+seven, [2026.12.19 21:25]
+nome
+
+Marco, [2026.12.19 21:25]
+nome
+
+Papi, [2026.12.19 21:25]
+o nome
+
+Sara, [2026.12.19 21:25]
+nome
+
+Rick, [2026.12.19 21:25]
+nomeeeee
+
+cintia cortes, [2026.12.19 21:25]
+Que Fruta está Theodore??
+
+matos, [2026.12.19 21:25]
+o nome
+
+Tatarovska, [2026.12.19 21:25]
+o meu nome 🤣
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f502d48e16b1a7dcfb286729bf9f83ee2bc0f21553bbac1ada85ed9c7dc25fcb.png)
+[Contexto 2](../../assets/originals/b47c016539ac8484ddb15169599f8655592fe53ac50cee0e0c9ebfc919ede71d.png)
+[Contexto 3](../../assets/originals/780b67b8f1ff546b32b30521ba13456e9def4ab37668e1d4f2badb6f7e278a7c.png)
+[Contexto 4](../../assets/originals/21cb4e18a18f6aaf2a10ebf4ee838bcacb8182a45ae1c3c8768e466a261b1e98.png)
+[Contexto 5](../../assets/originals/c3fc7264e2607225199abb3f0df73c6f4c05b46b0618ac9110f9727de3b5e61a.png)
+[Contexto 6](../../assets/originals/36ed2b2c588fc56ecd0c23b04815ea78e14ca9fe1c486a6ba15270c4d36d13a7.png)
+[Contexto 7](../../assets/originals/6abe47940e8280a870cf7b24da460394a4aed8fcb6ed03b5d9f58b0a4c806cbd.png)
+[Contexto 8](../../assets/originals/38dc7866652661aa46961fbaee9b73fbede3cd7e54eee64c0e274f77bc09d1d5.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/cc3e22acb245d13821522ef043fdd10701c15c9f2f8b9717a8d68dad68a6394a.png)
+
+```text
+Denis Cabral, [2026.12.19 21:24]
+[ Foto ]
+
+Gilberto, [2026.12.19 21:24]
+[ Foto ]
+
+cintia cortes, [2026.12.19 21:25]
+[ Foto ]
+
+Sara, [2026.12.19 21:25]
+🥑
+
+Theodore, [2026.12.19 21:25]
+O que é que te pertence, mas que os outros usam mais vezes do que tu?
+
+seven, [2026.12.19 21:25]
+lichias
+
+Sara, [2026.12.19 21:25]
+abacate
+
+Suely Domingues, [2026.12.19 21:25]
+abacaxi 🍍
+
+Gilberto, [2026.12.19 21:25]
+Nome
+
+Manuel Duarte, [2026.12.19 21:25]
+nome
+
+Samuel jr, [2026.12.19 21:25]
+abacaxi
+
+Andrea Bispo, [2026.12.19 21:25]
+pera.
+
+Lopes, [2026.12.19 21:25]
+Nome
+
+Ligia, [2026.12.19 21:25]
+nome
+
+mimi, [2026.12.19 21:25]
+abacaxi 🍍
+
+luiza, [2026.12.19 21:25]
+o nome
+
+Jacyra Sebastião, [2026.12.19 21:25]
+Pêssego
+
+Henriques Ferreira, [2026.12.19 21:25]
+nome
+
+Tavares Lourenço, [2026.12.19 21:25]
+nome
+
+Jorgedias, [2026.12.19 21:25]
+abacaxi
+
+Marlon BRASIL, [2026.12.19 21:25]
+abacaxi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/38dc7866652661aa46961fbaee9b73fbede3cd7e54eee64c0e274f77bc09d1d5.png)
+[Contexto 2](../../assets/originals/bcd3ce374c96e8d459a8982a7cf6326e172d800caa04463404a583c6c5ee90db.png)
+[Contexto 3](../../assets/originals/a6e16d2b74d6d998e7871dabe6f049dcf1c0b0f25989ff61e77d25985b507f07.png)
+[Contexto 4](../../assets/originals/8b2f8c8133f13ce64115c5d763ab73fe094b2874bffea3d3854a8332d040a616.png)
+[Contexto 5](../../assets/originals/7c17d867fdea75754e3199edb081465d0657b653028773c097ee2842c020d912.png)
+[Contexto 6](../../assets/originals/b846c523909064fac5e1db734593720cd7733a602d39eb22f758d84e3a5019c2.png)
+[Contexto 7](../../assets/originals/dbd8b52bbdac8c9eeffe388b3718688318faf8f8b30a550a0b14d0c935192885.png)
+[Contexto 8](../../assets/originals/cc3e22acb245d13821522ef043fdd10701c15c9f2f8b9717a8d68dad68a6394a.png)
+
