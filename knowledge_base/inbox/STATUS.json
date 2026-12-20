@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T14:20:18.974882",
+  "at": "2026-12-20T14:20:30.620069",
   "mode": "text_only",
   "shift": "RECUPERACAO_19",
   "target_date": "2026-12-19",
@@ -240,7 +240,7 @@
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_partial",
   "native_message_copy_complete": false,
   "scans": [
     "499ae588412029eb4a9921edf503a87c4043940a68a30418c215c818e70b89f9",
@@ -260,7 +260,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 19.141
+    "elapsed_seconds": 30.781
   },
   "purpose": null,
   "scope_id": null,
