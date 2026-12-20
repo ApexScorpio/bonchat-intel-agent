@@ -8061,3 +8061,126 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/410b8afd0afc7ae39543d8908d9ec289e41f4d3c5d55179fa87386b13bc8ff7a.png)
 [Contexto 9](../../assets/originals/7124b15f9dc4857a938bf861e8bd9f8536cb73be4b80d96a8bbdd1dfe3a37fb0.png)
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/8625b50e342503ac78f8fa657732332be18241701c6dfb6246bf1f7b3576d170.png)
+
+```text
+Andrea Bispo, [2026.12.19 20:29]
+[ Foto ]
+
+Schulthza Gomes, [2026.12.19 20:29]
+Boa noite! Família TIMI 🚴‍♀️💪
+
+TIMI, [2026.12.19 20:34]
+[ Vídeo ]
+
+TIMI, [2026.12.19 20:34]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+TIMI--NO.08, [2026.12.19 20:42]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.19 20:42]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 20:42]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 20:42]
+✅✅✅🎉🎉🎉
+Raquel, agente de nível 3 da equipa do Alexey, organizou e realizou com sucesso um encontro presencial no Porto, com um total de 30 participantes!
+
+Isto não só demonstra a excelente capacidade de organização e execução da Raquel, como também reflete o bom ambiente da equipa, de expansão ativa e comunicação proativa.
+
+Diogo, [2026.12.19 20:46]
+[ Foto ]
+
+Diogo, [2026.12.19 20:47]
+Depois de o meu amigo se juntar ao TIMI como parceiro, comprou o dispositivo T4 e ainda pode usufruir de 5 dias de rendimentos do dispositivo T5. Ele ficou muito contente.
+
+Guilherme, [2026.12.19 20:48]
+bom noite
+
+Gilberto, [2026.12.19 20:48]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7124b15f9dc4857a938bf861e8bd9f8536cb73be4b80d96a8bbdd1dfe3a37fb0.png)
+[Contexto 2](../../assets/originals/ce116f47bbd8a8876025e36b28b7936d890e42b67dd1fd5f1447e3a18f574982.png)
+[Contexto 3](../../assets/originals/3045fcb291802261b514ce798dc34f73351805d3be891abf7aa86b60dafa3980.png)
+[Contexto 4](../../assets/originals/4187e2ccddc308fbf74f17aeca8ba72f2c267e4f859e50802a88b2715385f375.png)
+[Contexto 5](../../assets/originals/abae252252c8b60a81ec9a30a078f7f7c6dcc2a702257a3bda442b938767d670.png)
+[Contexto 6](../../assets/originals/0e3b4b588acfd63e70c49503bf08f8e8bb9a7e0dbaaeceb182458f261dd02e82.png)
+[Contexto 7](../../assets/originals/7899c5697782ca6e7969b3925c25a6984ed5cb71b4736e232fb66ecb78cf83e3.png)
+[Contexto 8](../../assets/originals/8625b50e342503ac78f8fa657732332be18241701c6dfb6246bf1f7b3576d170.png)
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/6c5441748f2e04033d13678a8bd08ba21107c456cd6f21f556c6219b83d13c85.png)
+
+```text
+Ricardo, [2026.12.19 20:23]
+Obrigado ao meu gestor Theodore por mais este levantamento efetuado com sucesso! Grato também aos meus agentes pelo apoio constante.
+
+roxana montes, [2026.12.19 20:26]
+Boa noite como estou na timi a dois dias gostaria de saber se a reunião hoje 💕
+
+Aliona, [2026.12.19 20:28]
+Boa noite Roxana sê calhar como sempre às 21h com Theodore
+
+roxana montes, [2026.12.19 20:28]
+Obrigada 🙏
+
+TIMI--NO.08, [2026.12.19 20:28]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.19 20:28]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 20:28]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 20:28]
+✅✅✅🎉🎉🎉
+Gisele, agente de nível 3 da equipa do Alexey, organizou e realizou com sucesso um encontro presencial no Porto, com um total de 30 participantes!
+
+Isto não só demonstra a excelente capacidade de organização e execução da Gisele, como também reflete o bom ambiente da equipa, de expansão ativa e comunicação proativa.
+
+João Olívio, [2026.12.19 20:28]
+Olá boa noite
+
+roxana montes, [2026.12.19 20:29]
+Boa noite
+
+roxana montes, [2026.12.19 20:29]
+Boa noite Roxana sê calhar como sempre às 21h com Theodore
+
+Andrea Bispo, [2026.12.19 20:29]
+[ Foto ]
+
+Schulthza Gomes, [2026.12.19 20:29]
+Boa noite! Família TIMI 🚴‍♀️💪
+
+TIMI, [2026.12.19 20:34]
+[ Vídeo ]
+
+TIMI, [2026.12.19 20:34]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea0afb010c4b3fd0e1d23b5aa149bbabb30c0ca960367327d3ea9ad5dc52e16f.png)
+[Contexto 2](../../assets/originals/c305ceb6d04855fb009385e7a6e4c1102f5e0f15ec00713ded00dcf208f22d9b.png)
+[Contexto 3](../../assets/originals/e053546ea250ae4e64924f1df56534145e7664d0072b1cf8be6bfcd9b8f15605.png)
+[Contexto 4](../../assets/originals/454fd0a887f5b51ca7b1d2528ad76ec390f3c4660f449221b82cea6e080f24a2.png)
+[Contexto 5](../../assets/originals/0f38234fc51e6751c7506578e12bfe4a13ca2d59946b087e395551ab13da90ed.png)
+[Contexto 6](../../assets/originals/3e98bba42de9f0fd621258b78b4cc10cb8b92704b1ac0e6f6d4e64ed1cfad330.png)
+[Contexto 7](../../assets/originals/c483658f8da6f29621b78e39399368f667d986f8c36f9465b792256c1c7fc0ec.png)
+[Contexto 8](../../assets/originals/6c5441748f2e04033d13678a8bd08ba21107c456cd6f21f556c6219b83d13c85.png)
+
