@@ -8637,3 +8637,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/008df34287cf99d19811ca8472e5507f0d300bd4d45ff5bafa8a23b9d80dfd8c.png)
 [Contexto 8](../../assets/originals/101d05b466448be336cc2ca5bb9e1e9dc3349bd65bf01a63ea4a129510add2eb.png)
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/3f04dfaf4df7a76ad60967896ab8e031a0a578f05b5d84e29cb9b73c58d9a59d.png)
+
+```text
+Mary, [2026.12.19 18:08]
+[ Foto ]
+
+Mary, [2026.12.19 18:10]
+O meu amigo ficou muito contente. Depois de se juntar ao TIMI como parceiro, comprou o dispositivo T4 e ainda pode usufruir de 5 dias de rendimentos do dispositivo T5.
+
+Mary, [2026.12.19 18:11]
+[ Foto ]
+
+Mary, [2026.12.19 18:12]
+Olá a todos, sou a Mary. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Cátia, [2026.12.19 18:12]
+Boa tarde a todos
+
+Regivaldo, [2026.12.19 18:14]
+boa tarde a todos
+
+TIMI, [2026.12.19 18:20]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:20]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:20]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:20]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:20]
+[ Foto ]
+
+TIMI, [2026.12.19 18:20]
+🚀🚀🚀Convidamos todos os parceiros a visitar, aprender e trocar ideias no Centro de Experiência TIMI. No local, podem conhecer a equipa e as regras de participação; os parceiros que reúnam as condições da atividade têm ainda a oportunidade de participar na atividade de abrir envelopes e ganhar dinheiro em espécie. Convidamos também todos a trazer amigos interessados para conhecer e experimentar juntos!
+
+Miguel, [2026.12.19 18:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce61e3922a88a7ca591763055d05bcc46ddde193861c56a10607028a5577f9cf.png)
+[Contexto 2](../../assets/originals/8c1e048c8867c29f9119def3762cba3986056420225c84e15a65db71f1c3e750.png)
+[Contexto 3](../../assets/originals/363a884bd629a7136e8327ed248fd97f516dd15da20b3cee23db1ce65ba071a1.png)
+[Contexto 4](../../assets/originals/0fed1c3915b040f712f9200ed9f5faeff429e6527c8847014507a0cc5c062e52.png)
+[Contexto 5](../../assets/originals/03179a7c3ca17854a6534d6c7c7559147fd8315f5e2d223b629bd6193f1ffd83.png)
+[Contexto 6](../../assets/originals/fb6d2aae3b77685c2d22bdbb72aad6941622e4901669a51eb8eb4860b81fc4ce.png)
+[Contexto 7](../../assets/originals/4e4bf77358b39267ccfef0fd9797f00ff94ec016963d3abcc89c2df27ee54913.png)
+[Contexto 8](../../assets/originals/3f04dfaf4df7a76ad60967896ab8e031a0a578f05b5d84e29cb9b73c58d9a59d.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/f9472be501ade4e8cc996fdd8888e968512b8217e680299051f62c5bd446f2de.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.19 18:01]
+🚀🚀🚀 Atenção, parceiros: faltam 2 horas para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Otávio, [2026.12.19 18:06]
+[ Foto ]
+
+Otávio, [2026.12.19 18:07]
+Sou o Otávio e hoje recrutei com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão dos novos membros: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT + 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT + 97,5 USDT
+Recompensa de promoção: 80 USDT
+Recompensa Elite SS de 50%: 500 USDT
+Total acumulado obtido: 1165 USDT
+
+Os meus amigos receberam 5 dias de direito de utilização do dispositivo T5: 63 + 63 + 63 + 63 + 63 = 315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Mary, [2026.12.19 18:08]
+[ Foto ]
+
+Mary, [2026.12.19 18:08]
+[ Foto ]
+
+Mary, [2026.12.19 18:10]
+O meu amigo ficou muito contente. Depois de se juntar ao TIMI como parceiro, comprou o dispositivo T4 e ainda pode usufruir de 5 dias de rendimentos do dispositivo T5.
+
+Mary, [2026.12.19 18:11]
+[ Foto ]
+
+Mary, [2026.12.19 18:12]
+Olá a todos, sou a Mary. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f04dfaf4df7a76ad60967896ab8e031a0a578f05b5d84e29cb9b73c58d9a59d.png)
+[Contexto 2](../../assets/originals/45eab60233c2b268ff0a9b018e402e07229913b73db4ba3a763226e466266e10.png)
+[Contexto 3](../../assets/originals/830c82085ab4999d86e5a68b43d2180229c5b4712d2096a80a80d031f102bdd1.png)
+[Contexto 4](../../assets/originals/014c086b5208847b50671458899df86ac0f1842a6bbf35e8ec791e545078a044.png)
+[Contexto 5](../../assets/originals/22f0a778404c51bb938a19eac5f5d0565e41f094beb0aa0ed592643381aecb6b.png)
+[Contexto 6](../../assets/originals/ce91e27cb91d0d598bba42665e96325b1508cc26a56b7822e051fcb4c2932ccb.png)
+[Contexto 7](../../assets/originals/581640ef83abfe5faa687d029f6526bc32fd42f5434236fcc5f2b3fb3f3be950.png)
+[Contexto 8](../../assets/originals/f9472be501ade4e8cc996fdd8888e968512b8217e680299051f62c5bd446f2de.png)
+
