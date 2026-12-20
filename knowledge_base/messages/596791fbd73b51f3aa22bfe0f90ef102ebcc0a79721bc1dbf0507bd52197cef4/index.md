@@ -5204,3 +5204,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9cc1725ef6adbd3e3b5b580033e7606817a6789d945cc384c80dfd97000bae2d.png)
 [Contexto 8](../../assets/originals/8ba724605d27f61c911bb49eaf915ca0ec3853c8286e6b1eb83ad5391a137255.png)
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/3b93a04c27b0fb349ab02be9b72fe6028a7f979699bf1d8725fbd5d8ab9aee2a.png)
+
+```text
+Branca Correia, [2026.12.19 14:23]
+😢😢😢
+Os meus sinceros sentimentos à família e amigos
+
+Célia, [2026.12.19 14:23]
+Então para os novos membros que acabaram de entrar que ajuda traz participar neste tipo de atividade
+
+António Gomes, [2026.12.19 14:24]
+Os meus pesames. Força e coragem para toda a familia e amigos.
+
+TIMI, [2026.12.19 14:25]
+[ Foto ]
+
+TIMI, [2026.12.19 14:25]
+[ Vídeo ]
+
+TIMI, [2026.12.19 14:25]
+Através do jantar, todos podem conhecer a TIMI de forma mais aprofundada, partilhar experiências e reforçar a confiança numa conversa descontraída, explorando em conjunto novas direções para o desenvolvimento da equipa!
+
+Túlio Vaz, [2026.12.19 14:25]
+Os novos membros podem ficar a conhecer as regras básicas e o funcionamento e também familiarizar-se mais depressa com a equipa
+
+António, [2026.12.19 14:25]
+boa tarde
+
+Conceição, [2026.12.19 14:26]
+[ Foto ]
+
+Galyna, [2026.12.19 14:26]
+Boa tarede a todos!
+Partilho o meu mais recente comprovativo de levantamento! 💸
+No dia 15 de dezembro pedi o levantamento de 129 USDT e, no dia 18 de dezembro às 22:50, recebi 96,75 USDT na minha carteira (já com o desconto da taxa padrão de 25%).
+Chegou tudo dentro do prazo, sem atrasos e sem perdas inesperadas — exatamente como prometido. Obrigada, Timi! Seguimos em frente! 🚀⤵️⤵️
+
+Galyna, [2026.12.19 14:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ba724605d27f61c911bb49eaf915ca0ec3853c8286e6b1eb83ad5391a137255.png)
+[Contexto 2](../../assets/originals/0b5ff7d4250ae29328108d6da49101c4cb06de9e51a35d53aa2855f2233d98e1.png)
+[Contexto 3](../../assets/originals/bf7b074deb5ef5d8d2d5860bc57fcea807f2682415e49dac8cf5ef83b969fb5f.png)
+[Contexto 4](../../assets/originals/ad9516b68f34d0a9795d9490a7f64a33a48382538ef03d8b1166487c70ae44d5.png)
+[Contexto 5](../../assets/originals/21e211f06ec14c45d961c44292410c7ace26b68f7bd894d434e6a67a633872a6.png)
+[Contexto 6](../../assets/originals/dc5a0f4af02e70fee39dab0ba270e743dadbbcce00f8f0d3e2faaf0b32a6e731.png)
+[Contexto 7](../../assets/originals/1269a0a8d332602378ed8abc28d7b23b02861b0f9d2d3b40d2f6eaed82cc5f0d.png)
+[Contexto 8](../../assets/originals/3b93a04c27b0fb349ab02be9b72fe6028a7f979699bf1d8725fbd5d8ab9aee2a.png)
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/a85d168bfd2130ebff6d97a7f0450476b1f2e499553ea0f89e222cec9629b77b.png)
+
+```text
+João Morrão, [2026.12.19 14:18]
+0.01
+
+Rui, [2026.12.19 14:18]
+Boa tarde
+
+Maria Maximiano, [2026.12.19 14:19]
+Boa tarde a todos
+
+Jorge Vieira, [2026.12.19 14:21]
+Bonjour
+
+Miguel Santos, [2026.12.19 14:21]
+E além disso todos podem partilhar experiências e os problemas que surgem no local também podem ser colocados na hora
+
+António Gomes, [2026.12.19 14:21]
+[ Foto ]
+
+Edgar, [2026.12.19 14:21]
+👏👏👏👏👏👏👏
+
+Fernandes, [2026.12.19 14:23]
+[ Foto ]
+
+Branca Correia, [2026.12.19 14:23]
+😢😢😢
+Os meus sinceros sentimentos à família e amigos
+
+Célia, [2026.12.19 14:23]
+Então para os novos membros que acabaram de entrar que ajuda traz participar neste tipo de atividade
+
+António Gomes, [2026.12.19 14:24]
+Os meus pesames. Força e coragem para toda a familia e amigos.
+
+TIMI, [2026.12.19 14:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b93a04c27b0fb349ab02be9b72fe6028a7f979699bf1d8725fbd5d8ab9aee2a.png)
+[Contexto 2](../../assets/originals/fdbf8e22f4c04af107016d3c3e5f309d742bed98ad20a1066cddc59567e6097e.png)
+[Contexto 3](../../assets/originals/fb441cb5d06ff3fdc8600c09224849ea647e28450579df502f0f44dab5bbfcaf.png)
+[Contexto 4](../../assets/originals/ab417a15131d792dd00b77996820967022b0b0cded8d5c4c9d6d6d623f676d1c.png)
+[Contexto 5](../../assets/originals/4fdc458ee690d8d3ea568c30ebb9464630240a3a4102c4b7f9637f28701f907b.png)
+[Contexto 6](../../assets/originals/6d6c7b1ec730be4a6cd14d14d0b7577ae1cf62d4072ec9b1c12289191ab42547.png)
+[Contexto 7](../../assets/originals/47080c42f88c87304a7df45809799f5666d605d2b8762ccbde65ae774c0babf9.png)
+[Contexto 8](../../assets/originals/a85d168bfd2130ebff6d97a7f0450476b1f2e499553ea0f89e222cec9629b77b.png)
+
