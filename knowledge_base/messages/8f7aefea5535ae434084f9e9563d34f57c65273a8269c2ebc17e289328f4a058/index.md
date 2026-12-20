@@ -7193,3 +7193,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e2ac0f59f74db6307541362a89da4fd0dfbdcd0f574aa680daa18619f2dc33a7.png)
 [Contexto 8](../../assets/originals/695bf5915a0f346a93f665793a90e49beeec6e37f32d54f26fbdf6b6d3d2326a.png)
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/4f8126d3f1e5e127f081b068d82cc272d87396dcee456a455cc6cc3be9d0654e.png)
+
+```text
+TIMI, [2026.12.19 13:04]
+[ Foto ]
+
+TIMI, [2026.12.19 13:04]
+Se, depois de conhecerem as informações da empresa TIMI no Centro de Experiência, os seus amigos quiserem juntar-se à sua equipa para ganhar dinheiro a longo prazo, podem também comprar equipamentos no local no Centro de Experiência e assim participar na atividade de abrir envelopes para receber prémios em dinheiro.
+
+TIMI, [2026.12.19 13:04]
+[ Foto ]
+
+TIMI, [2026.12.19 13:04]
+Se a sua equipa tiver agora 2 membros com dispositivos T3 ou superiores, pode aproveitar este fim de semana para levar os seus novos amigos ao Centro de Experiência para conhecerem as informações da empresa TIMI. Se o seu amigo escolher o dispositivo T3, pode solicitar ao seu gestor metade da recompensa S Elite por formação de equipa, no valor de 150 USDT.
+
+TIMI, [2026.12.19 13:05]
+[ Foto ]
+
+TIMI, [2026.12.19 13:05]
+Se a sua equipa tiver agora 2 membros com dispositivos T4 ou superiores, pode aproveitar este fim de semana para levar os seus novos amigos ao Centro de Experiência para conhecerem as informações da empresa TIMI. Se o seu amigo escolher o dispositivo T4 ou T5, pode solicitar ao seu gestor metade da recompensa SS Elite por formação de equipa, no valor de 500 USDT.
+
+TIMI, [2026.12.19 13:05]
+[ Foto ]
+
+TIMI, [2026.12.19 13:05]
+Quando a sua equipa acumular 5 dispositivos T3, pode continuar a receber uma recompensa de 150 USDT, porque atinge a recompensa total de S Elite por formação de equipa de 300 USDT.
+
+TIMI, [2026.12.19 13:05]
+[ Foto ]
+
+TIMI, [2026.12.19 13:05]
+Quando a sua equipa acumular 5 dispositivos T4, pode continuar a receber uma recompensa de 500 USDT, porque atinge a recompensa total de SS Elite por formação de equipa de 1000 USDT.
+
+TIMI, [2026.12.19 13:06]
+As informações acima são as recompensas que podem ser obtidas ao ser promovido a S Elite e SS Elite. Todos conseguem compreender?
+
+Jadhy, [2026.12.19 13:06]
+sim
+
+Patricia A, [2026.12.19 13:06]
+sim
+
+MJ Pires, [2026.12.19 13:06]
+sim
+
+César Pereira, [2026.12.19 13:06]
+sim
+
+Dafne Dantas, [2026.12.19 13:06]
+Sim
+
+Max, [2026.12.19 13:06]
+sim
+
+Fabinhosp, [2026.12.19 13:06]
+Sim
+
+Iolanda V., [2026.12.19 13:06]
+sim
+
+Jessica, [2026.12.19 13:06]
+sim
+
+João silva, [2026.12.19 13:06]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/695bf5915a0f346a93f665793a90e49beeec6e37f32d54f26fbdf6b6d3d2326a.png)
+[Contexto 2](../../assets/originals/d613715d553dab3cdd2740e171c3775077e444f347eb2d3c363428c49a902a68.png)
+[Contexto 3](../../assets/originals/97582c64efde0af95f1988f000f5e1ebf351475c14d5f976c5a86918e15a71b3.png)
+[Contexto 4](../../assets/originals/8a6858edb1d6d2ab5c4ef47179c265ff6daa30c5247c9238354b31f2ac9e7f82.png)
+[Contexto 5](../../assets/originals/e99242df2f08a3ecdbc213c7674192c7b21a4b6b36b66d3e424c61a47f608762.png)
+[Contexto 6](../../assets/originals/e5e7a17762f581bf707451ad3d9f5eaf9be9e487b26739a0fc955a859acf5738.png)
+[Contexto 7](../../assets/originals/77fe1a54af98614cae3854e5fd5b393eaddaab4b4a8db0880fb64764761dace7.png)
+[Contexto 8](../../assets/originals/4f8126d3f1e5e127f081b068d82cc272d87396dcee456a455cc6cc3be9d0654e.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/3ee52b8b166c98539368e9021f99039612c99373833e7d26ab5063b2a6b58e13.png)
+
+```text
+TIMI, [2026.12.19 13:04]
+[ Foto ]
+
+TIMI, [2026.12.19 13:04]
+[ Foto ]
+
+TIMI, [2026.12.19 13:04]
+[ Foto ]
+
+TIMI, [2026.12.19 13:04]
+[ Foto ]
+
+TIMI, [2026.12.19 13:04]
+Se, depois de conhecerem as informações da empresa TIMI no Centro de Experiência, os seus amigos quiserem juntar-se à sua equipa para ganhar dinheiro a longo prazo, podem também comprar equipamentos no local no Centro de Experiência e assim participar na atividade de abrir envelopes para receber prémios em dinheiro.
+
+TIMI, [2026.12.19 13:04]
+[ Foto ]
+
+TIMI, [2026.12.19 13:04]
+Se a sua equipa tiver agora 2 membros com dispositivos T3 ou superiores, pode aproveitar este fim de semana para levar os seus novos amigos ao Centro de Experiência para conhecerem as informações da empresa TIMI. Se o seu amigo escolher o dispositivo T3, pode solicitar ao seu gestor metade da recompensa S Elite por formação de equipa, no valor de 150 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f8126d3f1e5e127f081b068d82cc272d87396dcee456a455cc6cc3be9d0654e.png)
+[Contexto 2](../../assets/originals/70e3d6f15c28c42afcf4d0a279e300d5d1176b37b83f3802bf6422a50c8306cd.png)
+[Contexto 3](../../assets/originals/4b219869d34cefd14237fbd3389c97ab63e8a88a9dde1f14a4b9556fd518f9ef.png)
+[Contexto 4](../../assets/originals/a5272ab1276d9535e7ee51857c01928bf336d17d3fbbd1a10de72f1413b8e0aa.png)
+[Contexto 5](../../assets/originals/9416aa0f4a38974b4f7bf14a9f1b9a5e417ac7c04d55698bd3f0442204fbe9ac.png)
+[Contexto 6](../../assets/originals/10b7fe9de18f4f2a5fdcb0260eba88bc21b5d3e7e930a2931e0bf91af0e02b09.png)
+[Contexto 7](../../assets/originals/3bb5f810f2f350f9576b30c7be11db6843a8ca540d25ab8c6485b825fc735b7e.png)
+[Contexto 8](../../assets/originals/3ee52b8b166c98539368e9021f99039612c99373833e7d26ab5063b2a6b58e13.png)
+
