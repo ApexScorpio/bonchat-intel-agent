@@ -201,3 +201,130 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fa8fefb730dee5b3b69522d0128871fd7ddb7451ef7a1d1451d91173f29d9c25.png)
 [Contexto 8](../../assets/originals/35330f96266c07742fc410fa874c4a510502dfa5e567beb54df244a32004a588.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/fdf5d4de243e71e85a43e2af959274870136d176b820ed8fb2d8213b556a3afc.png)
+
+```text
+conceiçao vicente, [2026.12.19 22:01]
+[ Foto ]
+
+conceiçao vicente, [2026.12.19 22:01]
+[ Vídeo ]
+
+conceiçao vicente, [2026.12.19 22:01]
+[ Foto ]
+
+Elaine, [2026.12.19 22:06]
+Hoje, minha amiga comprou equipamento T4 e me tornei agente SS!!!
+
+Elaine, [2026.12.19 22:06]
+[ Vídeo ]
+
+Elaine, [2026.12.19 22:06]
+[ Vídeo ]
+
+Elaine, [2026.12.19 22:07]
+[ Vídeo ]
+
+Vanessa, [2026.12.19 22:08]
+Parabens Ivo , o céu é o limite! Estarei aqui para te ajudar sempre 😎
+
+Fernando, [2026.12.19 22:15]
+😎😍❤️👏👏👏👏
+
+Fernando, [2026.12.19 22:15]
+👏👏👏👏❤️
+
+Fernando, [2026.12.19 22:15]
+[ Foto ]
+
+Maria Moitinho, [2026.12.19 22:22]
+Olá a todos, sou a Maria.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigada à minha convidadora Larissa, ao agente da minha equipa Thiago e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+TIMI, [2026.12.19 22:23]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/35330f96266c07742fc410fa874c4a510502dfa5e567beb54df244a32004a588.png)
+[Contexto 2](../../assets/originals/1b599b031250c0a5bfe97ff39c18638bfdc7e1e72cbce92861a46c3c40935164.png)
+[Contexto 3](../../assets/originals/7b05a4179de773f27bf9249dc4dd5cfc4148b9eb262a4db99aed8e851413a04f.png)
+[Contexto 4](../../assets/originals/6e9a5e1344cdde40e4dcda721af07e06c1931a70c8198cc82ad816dca165b2c5.png)
+[Contexto 5](../../assets/originals/686974139624901405b5f5d198470d94af98caec2cb53e264d55a220c43819f5.png)
+[Contexto 6](../../assets/originals/40a6d8a382afef12dc3f9e2107db09ceb521f8cf2e984fdd35294ad95a1f610d.png)
+[Contexto 7](../../assets/originals/22de606ab330e33ffed8042c0956bc5305d82f9c188ede7e102e8e394b3fb7ec.png)
+[Contexto 8](../../assets/originals/fdf5d4de243e71e85a43e2af959274870136d176b820ed8fb2d8213b556a3afc.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/2d6b20c4a2a7c8bd0b5e024bf9ea523ea562c5bd7ec1de9f84670e4bb784d610.png)
+
+```text
+TIMI--NO.08, [2026.12.19 20:42]
+✅✅✅🎉🎉🎉
+Raquel, agente de nível 3 da equipa do Alexey, organizou e realizou com sucesso um encontro presencial no Porto, com um total de 30 participantes!
+
+Isto não só demonstra a excelente capacidade de organização e execução da Raquel, como também reflete o bom ambiente da equipa, de expansão ativa e comunicação proativa.
+
+menezes, [2026.12.19 20:54]
+Boa noite a Todos sou ivo recrutei hoje com Sucesso 3 novos membros e subi para a categoria  elite S recebi os meus bonos e recompensas totalizando o valor de 482 USDT.
+Os mesmos agradecimentos a minha orientadora aos meus covidados e ao meu Gestor Alex
+
+Carlos, [2026.12.19 20:59]
+boa noite, esta semana recrutei mais um novo membro t5
+
+Kelly Melo, [2026.12.19 21:05]
+Obrigada ☺️
+
+TIMI, [2026.12.19 21:44]
+📢 Aviso de reunião de elite organizada pelo diretor-geral Jonathan
+
+Hora da reunião: 21 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Joao, [2026.12.19 21:46]
+[ Foto ]
+
+Joao, [2026.12.19 21:46]
+Boa noite sou o João
+E hoje recrutei o meu 3 parceiro com equipamento T4 subi assim a agente inicial
+
+conceiçao vicente, [2026.12.19 22:01]
+[ Foto ]
+
+conceiçao vicente, [2026.12.19 22:01]
+[ Foto ]
+
+conceiçao vicente, [2026.12.19 22:01]
+[ Vídeo ]
+
+conceiçao vicente, [2026.12.19 22:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fdf5d4de243e71e85a43e2af959274870136d176b820ed8fb2d8213b556a3afc.png)
+[Contexto 2](../../assets/originals/d3c069b4339ef0a3fe88afef0aa9fe0a9e313b00a58b8eb028a8d8b92225900a.png)
+[Contexto 3](../../assets/originals/d2d524d25badb85512876ef84e386823a26ab4182a72b3b9c8b19c953f38714b.png)
+[Contexto 4](../../assets/originals/49d198065be23a75c00d484182c5aa7024a4a824ff518c365a960971da5ccd82.png)
+[Contexto 5](../../assets/originals/39c4807c48189955a2a51f17cc60b2c268580f469cd9bbea7b63bc85a1f43669.png)
+[Contexto 6](../../assets/originals/32a83eae049528c45e8216f58cfdcd8e18f0a1c29f4382561e5c07281f41bff9.png)
+[Contexto 7](../../assets/originals/ec2d8ca2ad8ff789ac0595693c5b428056a0796707e5891c7d0d163ef375c65c.png)
+[Contexto 8](../../assets/originals/2d6b20c4a2a7c8bd0b5e024bf9ea523ea562c5bd7ec1de9f84670e4bb784d610.png)
+
