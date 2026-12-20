@@ -3691,3 +3691,230 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3aa94afb426246ffa2e4be1785d460f06cfcadeb463e8a77dd05f8de3e723e94.png)
 [Contexto 8](../../assets/originals/d35c9efeade333b1e9705f0e9d3e5cffe804f29c8952e8258615c707d7c1672c.png)
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/a9f40b7ba2824a252e2b1835ab8f5efa7ea878246f2428ce0116f72c7d017ade.png)
+
+```text
+Miguel Libanio, [2026.12.19 21:22]
+É uma abacate
+
+Theodore, [2026.12.19 21:22]
+Melancia.
+
+Sara, [2026.12.19 21:22]
+abacate
+
+Guilherme, [2026.12.19 21:22]
+CEREJA]
+
+Pedro Azevedo, [2026.12.19 21:22]
+melao
+
+luiza, [2026.12.19 21:22]
+dolar
+
+Mónica Pinheiro, [2026.12.19 21:22]
+cereja
+
+matos, [2026.12.19 21:22]
+abacate
+
+Dias, [2026.12.19 21:22]
+boa noite
+
+Laura, [2026.12.19 21:22]
+safou
+
+Sara, [2026.12.19 21:22]
+abacate
+
+ANGELINA GOMEZ, [2026.12.19 21:22]
+Cerejas
+
+YARA VARELA, [2026.12.19 21:22]
+abacate
+
+carla, [2026.12.19 21:22]
+Abacate
+
+Vale, [2026.12.19 21:22]
+abacate
+
+monteiro dos reis, [2026.12.19 21:22]
+azeitonas
+
+santos, [2026.12.19 21:22]
+batata doce
+
+Suely Domingues, [2026.12.19 21:22]
+abacate
+
+Carlos, [2026.12.19 21:22]
+😂😂😂
+
+Dias, [2026.12.19 21:22]
+chocolate
+
+Sara, [2026.12.19 21:22]
+abacate
+
+Salomé, [2026.12.19 21:22]
+🍍
+
+Denis Cabral, [2026.12.19 21:22]
+[ Foto ]
+
+Jacyra Sebastião, [2026.12.19 21:22]
+Cereja
+
+MORETTO, [2026.12.19 21:22]
+cereja rsss
+
+Dália Da Silva, [2026.12.19 21:22]
+abacate
+
+mimi, [2026.12.19 21:22]
+abacate
+
+kerollen Ramos, [2026.12.19 21:22]
+Abacate
+
+Theodore, [2026.12.19 21:22]
+😄😄
+
+Patrícia, [2026.12.19 21:22]
+toranja
+
+cris, [2026.12.19 21:22]
+kkkkkk perdida sem entender nada
+
+Sara, [2026.12.19 21:22]
+abacate
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d35c9efeade333b1e9705f0e9d3e5cffe804f29c8952e8258615c707d7c1672c.png)
+[Contexto 2](../../assets/originals/80b3d69769db054aa8da64758d4af9736d5ca9e8fd3b70c694d01a6f978e318f.png)
+[Contexto 3](../../assets/originals/d4f3b8c4cf5017101aac401cbb066af4c6338dd91d1203ddd0e4445a09b7e36c.png)
+[Contexto 4](../../assets/originals/b6f3c6e22e37f9b32f4dc1afd258c9dc2b500b5f58ebcfcecdb4a4e0acc74009.png)
+[Contexto 5](../../assets/originals/1792bddf3cc7c8b313074a5fb2bc0668bfd98230d34c90a0ebef307af45e4ca2.png)
+[Contexto 6](../../assets/originals/cd290c4a5e862c293deb4053fc67c3ca9ff1810725b1669ad1beeed54684dc0f.png)
+[Contexto 7](../../assets/originals/32e71baa666e31c3b837e3a6985e552a9022ebf13a42c9effbefbae6aa3edbd0.png)
+[Contexto 8](../../assets/originals/a9f40b7ba2824a252e2b1835ab8f5efa7ea878246f2428ce0116f72c7d017ade.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/6554070d17697f1a9fb19d9c31153cb56d94607cd14bef3dc86b6aa2eb259501.png)
+
+```text
+cintia cortes, [2026.12.19 21:21]
+Pera 🍐
+
+mimi, [2026.12.19 21:21]
+😂😂😂🤣🤣
+
+Daisy, [2026.12.19 21:21]
+Não
+
+ligiapaulo, [2026.12.19 21:21]
+cereja
+
+Fábio, [2026.12.19 21:21]
+cerejas
+
+matos, [2026.12.19 21:21]
+cerejas
+
+Miguel Libanio, [2026.12.19 21:21]
+[ Foto ]
+
+maria quintinhas, [2026.12.19 21:21]
+parece maracujá
+
+Vale, [2026.12.19 21:21]
+cerejas
+
+Gisele, [2026.12.19 21:21]
+cereja
+
+luiza, [2026.12.19 21:21]
+cereja
+
+ANGELINA GOMEZ, [2026.12.19 21:21]
+Abacate
+
+Nuno Soares, [2026.12.19 21:21]
+cerejas
+
+Roque, [2026.12.19 21:21]
+abacate
+
+Sara, [2026.12.19 21:21]
+🥑
+
+Angela Sousa, [2026.12.19 21:21]
+[ Foto ]
+
+luiza, [2026.12.19 21:21]
+abacate
+
+cabeça, [2026.12.19 21:21]
+abacate
+
+Sara, [2026.12.19 21:21]
+abacate
+
+Leandro, [2026.12.19 21:21]
+abacate
+
+Samuel jr, [2026.12.19 21:22]
+abacate
+
+Suely Domingues, [2026.12.19 21:22]
+cereja
+
+Sandra sousa, [2026.12.19 21:22]
+abacate
+
+Miguel Libanio, [2026.12.19 21:22]
+É uma abacate
+
+Theodore, [2026.12.19 21:22]
+Melancia.
+
+Sara, [2026.12.19 21:22]
+abacate
+
+Guilherme, [2026.12.19 21:22]
+CEREJA]
+
+Pedro Azevedo, [2026.12.19 21:22]
+melao
+
+luiza, [2026.12.19 21:22]
+dolar
+
+Mónica Pinheiro, [2026.12.19 21:22]
+cereja
+
+matos, [2026.12.19 21:22]
+abacate
+
+Dias, [2026.12.19 21:22]
+boa noite
+
+Laura, [2026.12.19 21:22]
+safou
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9f40b7ba2824a252e2b1835ab8f5efa7ea878246f2428ce0116f72c7d017ade.png)
+[Contexto 2](../../assets/originals/e64bc1407f6c0c1c378bdb1fc0f198c0757b948a7c2ccab968fc91d64a9c299a.png)
+[Contexto 3](../../assets/originals/fcad22e95c9976f0226833d18acf7860c42fae56e430bec0a2a54a365256941a.png)
+[Contexto 4](../../assets/originals/06445d0be6c321ed1225652c005a70c2170b80e8a2ad2d84e1df2cc124d05ff9.png)
+[Contexto 5](../../assets/originals/4bcc46a82444b1f3e723be01128a1c6f2c1bde59e539aaf2c6734aae250018cf.png)
+[Contexto 6](../../assets/originals/c26f6944013ea3299da8a2bdf05281a5fd4ea538dde8e7280ad094128da44b77.png)
+[Contexto 7](../../assets/originals/45daabcae45c795b96e002a24a2cfb0a3db4391e9c857a95137211771afee485.png)
+[Contexto 8](../../assets/originals/6554070d17697f1a9fb19d9c31153cb56d94607cd14bef3dc86b6aa2eb259501.png)
+
