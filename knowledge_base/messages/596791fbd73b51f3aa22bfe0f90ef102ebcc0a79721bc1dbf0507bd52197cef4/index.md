@@ -3389,3 +3389,145 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d9cb520bfc66a2c085d7c6735c3e0801d6e64b3541eb3c799358bdaa1d92a180.png)
 [Contexto 8](../../assets/originals/b50ab62c69d987e43084f959fd839d369c3c72676ddd8b31547a163c9365c713.png)
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/ac7f5e3cbfe854b59ce0c014b2b9505fcb84b789c2865281eccac42c6c287797.png)
+
+```text
+Carlos, [2026.12.19 16:14]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.19 16:14]
+1.04
+
+Ana, [2026.12.19 16:15]
+0.1 obrigado 🙏
+
+tinoco, [2026.12.19 16:15]
+Obrigado vamos
+
+erick, [2026.12.19 16:15]
+1.2
+
+Reji🇧🇷🌹, [2026.12.19 16:15]
+obrigada
+
+Carlos, [2026.12.19 16:15]
+Consegui convidar o meu amigo para se juntar ao TIMI como parceiro TIMI, e ele ainda usufrui de 5 dias de rendimentos do dispositivo T5.
+
+Eduardo, [2026.12.19 16:15]
+0,4 obrigado
+
+keliane, [2026.12.19 16:15]
+Ok
+
+Ray, [2026.12.19 16:15]
+0.54
+
+Carlos, [2026.12.19 16:16]
+[ Foto ]
+
+Victor De Avila, [2026.12.19 16:17]
+[ Foto ]
+
+Ricardo, [2026.12.19 16:17]
+[ Foto ]
+
+Carlos, [2026.12.19 16:17]
+Olá a todos, sou o Carlos. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de adesão dos novos membros: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+Os meus amigos receberam 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+mariocosta, [2026.12.19 16:18]
+[ Foto ]
+
+mariocosta, [2026.12.19 16:18]
+[ Foto ]
+
+PADRINHO, [2026.12.19 16:18]
+tiras um print e manda ao teu gestor tens premio de 10 usdt
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ae518cbc0077d66ea2763130d8d267a85d17a1dede60b65d20930c2de59a238.png)
+[Contexto 2](../../assets/originals/a357b3a8d61355fb3ce7cbf694b712b9769d7f307e87f8183c2ccd17f01b1fbc.png)
+[Contexto 3](../../assets/originals/f7bbd8388e4bad1cc2ba3a7aa2ded9469c3b97fad652edfd5300b404efb47d92.png)
+[Contexto 4](../../assets/originals/44860e74f87b482dafd70f4444bc537545eecb1758060be58913ea23278ca063.png)
+[Contexto 5](../../assets/originals/a0ef33dd12e9264f059ccb70fbf2d91e9dcee212b848bc3e3eeed077bc557e69.png)
+[Contexto 6](../../assets/originals/1d9417e5373a86ca880b340771b1f6fb7aa4e77701da3f084faeae1fd5ee013a.png)
+[Contexto 7](../../assets/originals/8723b0618148ea635b358eeed258aa755abd70966d2b5831631906abf9f8fc6a.png)
+[Contexto 8](../../assets/originals/ac7f5e3cbfe854b59ce0c014b2b9505fcb84b789c2865281eccac42c6c287797.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/7997876089fdff13820308279ef0f88a7a40c5a537adad97f44cef876051d031.png)
+
+```text
+Lenia, [2026.12.19 16:14]
+[ Foto ]
+
+Godinho, [2026.12.19 16:14]
+[ Foto ]
+
+Edgar, [2026.12.19 16:14]
+[ Arquivo : Screenshot_2026-12-19-16-14-17-150_uni.app.UNI09E60B7.jpg ]
+
+ekira, [2026.12.19 16:14]
+Obrigada
+
+Fábio, [2026.12.19 16:14]
+1.03
+
+Correia, [2026.12.19 16:14]
+tirei o número extra 0.19
+
+Fábio, [2026.12.19 16:14]
+🙏
+
+tinoco, [2026.12.19 16:14]
+[ Foto ]
+
+Carlos, [2026.12.19 16:14]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.19 16:14]
+1.04
+
+Ana, [2026.12.19 16:15]
+0.1 obrigado 🙏
+
+tinoco, [2026.12.19 16:15]
+Obrigado vamos
+
+erick, [2026.12.19 16:15]
+1.2
+
+Reji🇧🇷🌹, [2026.12.19 16:15]
+obrigada
+
+Carlos, [2026.12.19 16:15]
+Consegui convidar o meu amigo para se juntar ao TIMI como parceiro TIMI, e ele ainda usufrui de 5 dias de rendimentos do dispositivo T5.
+
+Eduardo, [2026.12.19 16:15]
+0,4 obrigado
+
+keliane, [2026.12.19 16:15]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac7f5e3cbfe854b59ce0c014b2b9505fcb84b789c2865281eccac42c6c287797.png)
+[Contexto 2](../../assets/originals/428ea5608287012da717fa4ae8045f10c6eca6092d5fb884a0f6cdaba23a49ad.png)
+[Contexto 3](../../assets/originals/eac022e99ed431731d0110cc5beb6d61ca34855691dc79b29e147899f4040178.png)
+[Contexto 4](../../assets/originals/d54d0859a97f086d68acf7f5466797602f2f166f38e303cb52d1fa3dc7c76b91.png)
+[Contexto 5](../../assets/originals/0d6b6254bbd1cd8e0a6407902ce5c54f10429d691aeb58e776e778cb19f02f22.png)
+[Contexto 6](../../assets/originals/49c61d25090a5df048136615c4cbc9936fd0c5cfb1f771f53ddbbfe008470c53.png)
+[Contexto 7](../../assets/originals/64dedfb28b836ffa7f9b1541744069c88a6dc6aeebf856c7aa2daecd21febdc8.png)
+[Contexto 8](../../assets/originals/7997876089fdff13820308279ef0f88a7a40c5a537adad97f44cef876051d031.png)
+
