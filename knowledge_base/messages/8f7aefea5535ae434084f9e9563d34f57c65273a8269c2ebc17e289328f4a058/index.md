@@ -6587,3 +6587,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5fd163afc0e865741bf3cf553f7cc5486d45a480f672db268a956b6d46ed4859.png)
 [Contexto 8](../../assets/originals/ad59611690994f0f733a618e11cb76e615e3567b3f08fa30adc4243ad968d1cc.png)
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/e12f6e26792d6ee8ab54509ff3fbcf0a407aaf4a11a49e0ebd670fb2eb9670f4.png)
+
+```text
+Cla, [2026.12.19 13:13]
+[ Foto ]
+
+Jadhy, [2026.12.19 13:13]
+[ Foto ]
+
+Godinho, [2026.12.19 13:13]
+[ Foto ]
+
+Branca Correia, [2026.12.19 13:13]
+[ Foto ]
+
+Carol, [2026.12.19 13:13]
+[ Foto ]
+
+Sara 🇧🇷, [2026.12.19 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa1257b0fe3917fdb1e8fde6953627520ec49e4f70a85c4a6cca528d5ba110a3.png)
+[Contexto 2](../../assets/originals/4132299be28d3ea3006f63a3e18d81f069b02d9d5a21a43c71eb5e653aed39c2.png)
+[Contexto 3](../../assets/originals/a9a80f967e2bf895fb02de99ed504f36f9ea75649e1d302fe97e828331db9726.png)
+[Contexto 4](../../assets/originals/cfc7f6716a314b77e5b7639b2eae507a964622e733db68816463ac1cd8898f6c.png)
+[Contexto 5](../../assets/originals/836df120f24e4a566fff252050e47aa00384b93006de59699e0272a3e34330bc.png)
+[Contexto 6](../../assets/originals/ea92cb92861ae72763e3dada8d1ab17ff86445e539313615b1f65d697df36f3b.png)
+[Contexto 7](../../assets/originals/cf5894739af52b2e7b37e26452dad48176f9533b624b4e32c53aee61c2312c42.png)
+[Contexto 8](../../assets/originals/e12f6e26792d6ee8ab54509ff3fbcf0a407aaf4a11a49e0ebd670fb2eb9670f4.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/1b808e7d324f6b592898ea43f6b5eb9f96727d304059407dada5f7a02c8c5839.png)
+
+```text
+TIMI, [2026.12.19 13:10]
+Há ainda uma informação muito importante que espero que todos se lembrem bem.
+
+TIMI, [2026.12.19 13:10]
+[ Foto ]
+
+TIMI, [2026.12.19 13:10]
+Hoje já é 19 de dezembro. A campanha de benefícios de fim de ano da TIMI só tem amanhã, o último dia, antes de terminar!
+
+TIMI, [2026.12.19 13:11]
+Esta campanha de benefícios tem 2 grandes vantagens.
+
+TIMI, [2026.12.19 13:11]
+Primeiro, a recompensa de recomendação desta campanha tem um aumento adicional de 50%.
+
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+TIMI, [2026.12.19 13:11]
+Segundo, os novos parceiros usufruem do benefício de "comprar um nível e receber um nível acima".
+
+Comprar o dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+
+Comprar o dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+
+Comprar o dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+TIMI, [2026.12.19 13:12]
+Com o fim do dia de hoje, falta mais um dia para o fim da campanha. Os parceiros que já reúnem as condições para receber a recompensa mas ainda não contactaram o gestor para confirmar devem tratar disso o mais depressa possível, para não se lembrarem só quando a campanha terminar.
+
+TIMI, [2026.12.19 13:12]
+Como líderes de equipa, todos devem também preocupar-se proativamente com os membros da sua equipa, transmitir atempadamente as informações da campanha, ajudá-los a compreender claramente as regras da campanha e levar todos a ganhar mais recompensas.
+
+TIMI, [2026.12.19 13:12]
+————————————
+
+TIMI, [2026.12.19 13:12]
+Ontem à noite, que parceiros receberam fundos na conta TIMI?
+
+TIMI, [2026.12.19 13:12]
+Agora, verifiquem a vossa conta de recebimento e partilhem uma captura de ecrã. Obrigado pela colaboração.
+
+Cla, [2026.12.19 13:13]
+[ Foto ]
+
+Jadhy, [2026.12.19 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e12f6e26792d6ee8ab54509ff3fbcf0a407aaf4a11a49e0ebd670fb2eb9670f4.png)
+[Contexto 2](../../assets/originals/817e37f3f0f401b6dc64c91f3c78fb2e36a11c8b5955aa2a02e28fc7f9bb1021.png)
+[Contexto 3](../../assets/originals/f170c1ca8164392f3b30988d6f3a0691ad9db83f88fa1254301605c5aca5ec78.png)
+[Contexto 4](../../assets/originals/2977a3d7d0c49fb97a5a62ec0592e9500a9f5cd475481d64c0141137265e5b73.png)
+[Contexto 5](../../assets/originals/7a4cea2304567d2a9d6fb956d24f96d8205dd10765133b5eae95c43a4b3bc836.png)
+[Contexto 6](../../assets/originals/2d5bdff11ed0e5b4b0574224a81d644aa0bdfd1913ca4cd8c2199b20fa161fd8.png)
+[Contexto 7](../../assets/originals/8b5ecdb9f7063bbb1da558516f3c3a88f5b7d42cb5686353c5062f73723564c1.png)
+[Contexto 8](../../assets/originals/1b808e7d324f6b592898ea43f6b5eb9f96727d304059407dada5f7a02c8c5839.png)
+
