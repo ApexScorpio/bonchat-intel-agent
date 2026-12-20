@@ -1487,3 +1487,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f2fdac3ebfe64b6140d9c81b4df172586b44f703b69ad6438b7ba62dc4d81b5a.png)
 [Contexto 8](../../assets/originals/b528372ce1b5ac45a349f2fd208b46f94dea19dfee39e195e4add9203ed93e76.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/3b341189ad513d261ab89565fe790e6435ee05e8dcae3ff1650a4587be9e4cb9.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.19 14:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 14:21]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+Haian, [2026.12.19 14:27]
+[ Foto ]
+
+Yolanda, [2026.12.19 14:40]
+qual os valores para novos membros na Timi mall
+
+ss, [2026.12.19 14:59]
+[ Foto ]
+
+Renato, [2026.12.19 14:59]
+Boas notícias! Boas notícias!
+
+A TIMI MALL voltou a disponibilizar o pacote de boas-vindas para novos membros! Os parceiros que ainda não receberam o pacote de boas-vindas e que nunca participaram nas campanhas de benefícios da MALL não devem perder esta oportunidade!
+
+Detalhes da campanha do pacote de boas-vindas:
+
+- Parceiros comuns: Investimento de 100 USDT, durante 3 dias, com um retorno de 125,55 USDT.
+- Exclusivo para agentes: Investimento de 100 USDT, durante 3 dias, com um retorno de 145,55 USDT.
+
+Os parceiros que ainda não participaram em nenhuma campanha de ofertas da MALL já podem aproveitar esta oportunidade e garantir o seu pacote!
+
+Julio, [2026.12.19 14:59]
+125 usdt
+
+gkajx, [2026.12.19 14:59]
+Com 100 USDT já podes comprar o pacote de boas-vindas para novos membros do TIMI MALL.
+
+Miguel Santos, [2026.12.19 15:01]
+[ Foto ]
+
+Miguel Santos, [2026.12.19 15:02]
+Esta atividade é de 100 USDT
+
+Carlos, [2026.12.19 15:02]
+Sim. Podes primeiro dar uma vista de olhos ao conteúdo desta imagem para te familiarizares e também podes contactar o teu assistente do TIMI MALL para te ajudar.
+
+Jaime, [2026.12.19 15:22]
+[ Vídeo ]
+
+Rosana Sousa, [2026.12.19 15:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b528372ce1b5ac45a349f2fd208b46f94dea19dfee39e195e4add9203ed93e76.png)
+[Contexto 2](../../assets/originals/5f621a8f3c95b32579a2a532af916c868bb9e0c78cd17fbfff40343d509680f5.png)
+[Contexto 3](../../assets/originals/3cb90ca929584fd204230d5c53099862da011223863c13963943fcf7589da340.png)
+[Contexto 4](../../assets/originals/b0babf6b351d929cf215b83ed5c084601eee2979a8145d8aa4cda8d7f3bbae26.png)
+[Contexto 5](../../assets/originals/c744c1c8902b1e0b2a00fa9a6647841f62ea64d2c4d8ffae3d70685f65cd250b.png)
+[Contexto 6](../../assets/originals/da4cabcbb0e46b16fe4f1a51aaf1dd7ab07204d5bbf41187a91f509ff77647b1.png)
+[Contexto 7](../../assets/originals/c78fdaa67153e20d8de9290f1f31176f243bb000439f344ca6fa07bedd450eec.png)
+[Contexto 8](../../assets/originals/3b341189ad513d261ab89565fe790e6435ee05e8dcae3ff1650a4587be9e4cb9.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/796412fc2cdfb98ebb2d7983b4310ffdb62ebd467cbcb57c10a68a07fa186d9f.png)
+
+```text
+Pedro, [2026.12.19 13:20]
+boa tarde a todos para mim também esta a dar erro
+
+TIMI Mall — Administrador, [2026.12.19 13:21]
+Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.19 13:22]
+📌📌📌Atenção, parceiros: se já investiram noutros produtos da loja TIMI, mas nunca compraram o pacote de boas-vindas para novos membros, podem agora contactar o vosso gestor; ele ajudar-vos-á a comprar este pacote de boas-vindas.
+
+Simone, [2026.12.19 13:29]
+Uma dúvida, 
+
+eu fiz compra das sapatilhas, no dia que vence a aplicação o valor é liberado automaticamente ou teremos que fazer a solicitação????
+
+Nadisonc7, [2026.12.19 13:34]
+bom dia
+
+LLIMA, [2026.12.19 13:39]
+alguem tem aquela imagem com a explicação dos pacotes de investimento? valores e quanto cada um rende
+
+Freitas, [2026.12.19 13:40]
+Fui promovido a agente Júnior 💪 
+Recebi 230 USDT de bônus pelos meus objetivos. Feliz pelo meu pequeno percurso mas que continuarei a trabalhar por mais. Como objetivo pessoal estabeleci uma meta até ao final  do ano chegar a agente nível 1 e assim dar o meu contributo para que o meu gerente James consiga ser o melhor e consiga também a sua merecida recompensa. Bora juntos por mais
+
+Carlos, [2026.12.19 13:40]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.19 13:48]
+o catálogo não tenho, mas se quiser o link, eu envio
+
+LLIMA, [2026.12.19 13:49]
+obrigado
+
+ARL &ALA&JP, [2026.12.19 13:50]
+no site você acessa e ver os pacotes disponíveis, tempo de rendimentos e quanto rende cada um deles
+
+TIMI Mall — Administrador, [2026.12.19 14:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 14:21]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+Haian, [2026.12.19 14:27]
+[ Foto ]
+
+Yolanda, [2026.12.19 14:40]
+qual os valores para novos membros na Timi mall
+
+ss, [2026.12.19 14:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b341189ad513d261ab89565fe790e6435ee05e8dcae3ff1650a4587be9e4cb9.png)
+[Contexto 2](../../assets/originals/a9f178837f2397d0ac79640c89c3da59b2a51bac9ba5a582faca181df1133110.png)
+[Contexto 3](../../assets/originals/77181a5eb933bcf5f7a76767c47034f70aa763a64daeeff3cb4dea23ef1feba3.png)
+[Contexto 4](../../assets/originals/56cce535299b6f8dbc8ca75d1d5a5eeeb7f8210412aba283189d7a6743507ee9.png)
+[Contexto 5](../../assets/originals/69f2d2ff0fe1d4900b32ba13c41b578418d300018e1be1b7ae570665354c07fa.png)
+[Contexto 6](../../assets/originals/7e9d4eb0865916b38fd0401c736b191cdd4382969e8493e5b8a1ceb171b3e59b.png)
+[Contexto 7](../../assets/originals/116f4d3203fafe7f5ddac1d659e23141b465dce18c8170dfb9a22ab09fe288ea.png)
+[Contexto 8](../../assets/originals/796412fc2cdfb98ebb2d7983b4310ffdb62ebd467cbcb57c10a68a07fa186d9f.png)
+
