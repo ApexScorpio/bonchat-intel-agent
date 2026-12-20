@@ -1,10 +1,18 @@
 {
-  "at": "2026-12-20T10:54:06.587228",
+  "at": "2026-12-20T14:04:47.228757",
   "mode": "text_only",
-  "shift": "RECUPERACAO_19_LISTA_PRONTA",
+  "shift": "RECUPERACAO_19",
   "target_date": "2026-12-19",
   "collector_version": 6,
   "channels": {
+    "Grupo de reuniões": {
+      "complete": false,
+      "reason": "grupo/conta não confirmado",
+      "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED",
+      "scan_key": "341243a89180b5f253149230c26814953cb234496d6f84d46126ff2a6a028c27",
+      "frames": 1,
+      "read_complete": false
+    },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
       "read_complete": true,
@@ -38,14 +46,6 @@
       "remote_commit": "852eeadd2f0f3b3c6e7ab326c35ce4b1ae3a27e1",
       "native_message_copy_complete": true,
       "normal_message_copy_complete": true
-    },
-    "Grupo de reuniões": {
-      "complete": false,
-      "reason": "erro RuntimeError",
-      "error_code": "NATIVE_BATCH_GROUP_NOT_CONFIRMED",
-      "scan_key": "341243a89180b5f253149230c26814953cb234496d6f84d46126ff2a6a028c27",
-      "frames": 1,
-      "read_complete": false
     },
     "Parceiro sénior.": {
       "complete": true,
@@ -260,7 +260,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 27.812
+    "elapsed_seconds": 38.985
   },
   "purpose": null,
   "scope_id": null,
