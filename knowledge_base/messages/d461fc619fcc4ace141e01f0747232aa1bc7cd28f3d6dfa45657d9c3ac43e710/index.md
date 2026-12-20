@@ -7004,3 +7004,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c1addfb7726258c292b797a0b922f6dbacf213f712675414efa42271f2e7d772.png)
 [Contexto 8](../../assets/originals/d3b1af0a4f4be97690db14d52db44aef9ea5a36f0b3e88107d773ae277b04ef6.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/6d595c9e480fc44d9085948d02489253b9506712ede0979c2b7aec0876c83071.png)
+
+```text
+Rhayssa, [2026.12.19 21:09]
+Certo chefe! 🫡
+
+Max, [2026.12.19 21:09]
+👍
+
+Daisy, [2026.12.19 21:09]
+👍
+
+Lorenzo, [2026.12.19 21:09]
+ok
+
+barata, [2026.12.19 21:09]
+Vamos a isso
+
+João Olívio, [2026.12.19 21:09]
+boa noite
+
+OC, [2026.12.19 21:09]
+Bora
+
+Carlos Brandão, [2026.12.19 21:09]
+❤️❤️
+
+Theodore, [2026.12.19 21:09]
+Ultimamente a nossa equipa ganhou muitos membros novos. Eles talvez ainda não saibam como funcionam os jantares. Todos têm de organizar e dinamizá-los.
+
+Jacyra Sebastião, [2026.12.19 21:09]
+Sim , certo
+
+armelys, [2026.12.19 21:10]
+Boa noite
+
+Max, [2026.12.19 21:10]
+sim
+
+maria quintinhas, [2026.12.19 21:10]
+claro que sim
+
+Denis Cabral, [2026.12.19 21:10]
+[ Foto ]
+
+Daisy, [2026.12.19 21:10]
+Estamos neste momento no jantar da equipa
+
+Carlos Brandão, [2026.12.19 21:10]
+[ Foto ]
+
+Carlos, [2026.12.19 21:10]
+da nossa equipa vamos jantar terça feira
+
+Sara, [2026.12.19 21:10]
+ok chefe agora podemos organizar um jantar de natal para dar a conhecer as pessoas a timi que a acha?
+
+Henriques Ferreira, [2026.12.19 21:10]
+verdade
+
+Theodore, [2026.12.19 21:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d3b1af0a4f4be97690db14d52db44aef9ea5a36f0b3e88107d773ae277b04ef6.png)
+[Contexto 2](../../assets/originals/0e200afad81dfe9c4e5a7d6679af4b7493f0f3c6e91111ec0295a252bf2cd32c.png)
+[Contexto 3](../../assets/originals/f4513f5e21648adc4fa39dc57ea1c6312b8f1b152579e0b072c2388217a01af8.png)
+[Contexto 4](../../assets/originals/80d7c40c1e09f9ec6d66aeee8a0ec63cf5a31b23c406286479129d8a305d5cc1.png)
+[Contexto 5](../../assets/originals/32668a8b8fa5b2bc6d84a30071d7d3e77a945840555408b2af0c041b4be00276.png)
+[Contexto 6](../../assets/originals/adcbea321a62a12145f6b23b69e54d8257612749aabf760752cfce5ea79d4cd5.png)
+[Contexto 7](../../assets/originals/733ca9f0435c03d958a0b8818b2f6888a22de51385ad37b6a36dd6f29eed7c53.png)
+[Contexto 8](../../assets/originals/6d595c9e480fc44d9085948d02489253b9506712ede0979c2b7aec0876c83071.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/cd21e008e4fb4b04da256a8a4e0f4a6223e3bdd2d055f9bc0067e95042b78b90.png)
+
+```text
+Joana, [2026.12.19 21:08]
+ok
+
+Sara, [2026.12.19 21:09]
+ok
+
+carla, [2026.12.19 21:09]
+[ Foto ]
+
+maria quintinhas, [2026.12.19 21:09]
+[ Foto ]
+
+Theodore, [2026.12.19 21:09]
+[ Foto ]
+
+Leandro, [2026.12.19 21:09]
+ok
+
+matos, [2026.12.19 21:09]
+boa noite família
+
+Rhayssa, [2026.12.19 21:09]
+Certo chefe! 🫡
+
+Max, [2026.12.19 21:09]
+👍
+
+Daisy, [2026.12.19 21:09]
+👍
+
+Lorenzo, [2026.12.19 21:09]
+ok
+
+barata, [2026.12.19 21:09]
+Vamos a isso
+
+João Olívio, [2026.12.19 21:09]
+boa noite
+
+OC, [2026.12.19 21:09]
+Bora
+
+Carlos Brandão, [2026.12.19 21:09]
+❤️❤️
+
+Theodore, [2026.12.19 21:09]
+Ultimamente a nossa equipa ganhou muitos membros novos. Eles talvez ainda não saibam como funcionam os jantares. Todos têm de organizar e dinamizá-los.
+
+Jacyra Sebastião, [2026.12.19 21:09]
+Sim , certo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6d595c9e480fc44d9085948d02489253b9506712ede0979c2b7aec0876c83071.png)
+[Contexto 2](../../assets/originals/a5ab4c42bbe0c8b70de53a1ea21a467d998ef9ec0c89c41df00a1b30feb04fd0.png)
+[Contexto 3](../../assets/originals/fa7261fab914ca0c010ab3f8f3add47ce69c0880fcefec33758241ec7822da0f.png)
+[Contexto 4](../../assets/originals/634c34cb2d011ed23a9bcdbd28a3b9c1a04d83a1be7f3c4549ec29ff31543628.png)
+[Contexto 5](../../assets/originals/dbeb217644d0a980f8304216281583c1f2d43c59b56d62772cac51dded9b44ad.png)
+[Contexto 6](../../assets/originals/7c758e6f378252118081dfb674d8f078933ef8f42e3d4acd5c9399817a9dbb65.png)
+[Contexto 7](../../assets/originals/af96392a62316cafe449396a5bbb3d4d833e57f6d8746eee8d9dd69a36468d9c.png)
+[Contexto 8](../../assets/originals/cd21e008e4fb4b04da256a8a4e0f4a6223e3bdd2d055f9bc0067e95042b78b90.png)
+
