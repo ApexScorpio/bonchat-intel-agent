@@ -1286,3 +1286,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bc44e09b53fc7c783bae8b8e4ba8005423a40be665db495c9439bcde24d3cb62.png)
 [Contexto 8](../../assets/originals/0e76480ea824d1f9fcfe8cc5ce76eb4ed7cd50c4049c796fd07434d166d8bac7.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/e3549f6f1ceccd47d7d7f4c2d94b96f4d089d10a3ef4edf8c7dbee0b54b2b9a8.png)
+
+```text
+Túlio Vaz, [2026.12.19 20:23]
+[ Foto ]
+
+Costa, [2026.12.19 20:23]
+Ganhar juntos 🙏🏾
+
+Valentyn, [2026.12.19 20:24]
+[ Foto ]
+
+Edmar, [2026.12.19 20:25]
+[ Foto ]
+
+Edmar, [2026.12.19 20:25]
+N consigo investir
+
+Pedro Cunha, [2026.12.19 20:26]
+[ Foto ]
+
+Pedro Cunha, [2026.12.19 20:27]
+Após a recruta de 2 L2
+
+Pedro Cunha, [2026.12.19 20:27]
+Recebi com sucesso a recompensa de suporte de elite
+
+TIMI--NO.08, [2026.12.19 20:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0e76480ea824d1f9fcfe8cc5ce76eb4ed7cd50c4049c796fd07434d166d8bac7.png)
+[Contexto 2](../../assets/originals/39667084ba59dcb272adbde4b2cd8206cadd74cd94f57f36d6c20aaaea485a43.png)
+[Contexto 3](../../assets/originals/e940a0861a01bc11c8fc25c9a5a538fcf149743df9b915e5d99ad28cf444d1a5.png)
+[Contexto 4](../../assets/originals/6cbf5ae0e1801d16eb07f42aa79e84d132805729061e9173ef18510c1f8096b0.png)
+[Contexto 5](../../assets/originals/ba59acc201e1bd9221ec746d18655e5a1101d67cde50de9334a292b573bf3218.png)
+[Contexto 6](../../assets/originals/0b145c9244f4e7b3696d9a710aac96886087d8b816b3e0ca1fba61ba4554d798.png)
+[Contexto 7](../../assets/originals/4f57318a6d2f6aae282d1d39f10ef7c4dd606cd6b4a7369ded71a173e10e739e.png)
+[Contexto 8](../../assets/originals/e3549f6f1ceccd47d7d7f4c2d94b96f4d089d10a3ef4edf8c7dbee0b54b2b9a8.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/1dab6ffbc320973c16c778b0e6415251c7cb4a285471cdb6f6c0c49a58735290.png)
+
+```text
+Callifo, [2026.12.19 20:20]
+[ Foto ]
+
+avilina, [2026.12.19 20:21]
+[ Foto ]
+
+FabioPires, [2026.12.19 20:22]
+Boa noite
+
+Costa, [2026.12.19 20:22]
+[ Foto ]
+
+Túlio Vaz, [2026.12.19 20:23]
+[ Foto ]
+
+Costa, [2026.12.19 20:23]
+Ganhar juntos 🙏🏾
+
+Valentyn, [2026.12.19 20:24]
+[ Foto ]
+
+Edmar, [2026.12.19 20:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b3a00d35bc00c937e2c7e4de084029dc522b6fdf3555e89f21410b935cab8bc.png)
+[Contexto 2](../../assets/originals/3c1505de37d17d506df21694b87cff27861ea41716c2aaff3cbf447aabf586ff.png)
+[Contexto 3](../../assets/originals/2b40b22d9a485b9f2cecf6fa3fa4c11fbb80609fa61b34de9cb42f14e758f6de.png)
+[Contexto 4](../../assets/originals/970abbfb1d5d76f1f37ae414421eb259094601a8f6c468ee2cbd39f6d2a37a52.png)
+[Contexto 5](../../assets/originals/e47f68b0d37cc011ad481b65c4a509be05ba3b7661248ea1dd5e8c93894f8e94.png)
+[Contexto 6](../../assets/originals/f8fd2d916ee4af5dfa79030638a269c483897c9939213aeb6a39cb186386e068.png)
+[Contexto 7](../../assets/originals/78c0d04f3e0c5602d4678d462e0b02396d900cb08dabb1512269e831ce6c512b.png)
+[Contexto 8](../../assets/originals/1dab6ffbc320973c16c778b0e6415251c7cb4a285471cdb6f6c0c49a58735290.png)
+
