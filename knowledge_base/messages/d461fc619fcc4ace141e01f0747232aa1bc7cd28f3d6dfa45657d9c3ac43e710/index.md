@@ -2824,3 +2824,246 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cc5939ce044974dd962eedc172a1544b66e5e1c65fca67647455ec8d5f031b74.png)
 [Contexto 8](../../assets/originals/6b8a742ccf82c5632b3485c82336dc39f0fb48763333e3d71968c5787b79a1b3.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/53a9eb4b1030a54b2b80710dd5b1af67a778b75dd6db08936703930618478c43.png)
+
+```text
+Sílvia Diogo, [2026.12.19 21:25]
+o nome
+
+matos, [2026.12.19 21:25]
+a língua
+
+Sara, [2026.12.19 21:25]
+meu nome
+
+Jacyra Sebastião, [2026.12.19 21:25]
+🤣🤣
+
+matos, [2026.12.19 21:25]
+a língua
+
+Miguel, [2026.12.19 21:25]
+meu nome
+
+matos, [2026.12.19 21:25]
+a língua
+
+Andrea Bispo, [2026.12.19 21:26]
+Nome.
+
+matos, [2026.12.19 21:26]
+a língua
+
+santos, [2026.12.19 21:26]
+a língua
+
+Vanessa Cardoso, [2026.12.19 21:26]
+nome
+
+carolina, [2026.12.19 21:26]
+Nome
+
+Agnalda, [2026.12.19 21:26]
+pêssego
+
+Lorenzo, [2026.12.19 21:26]
+fiz
+
+Rhayssa, [2026.12.19 21:26]
+Nome
+
+Nuno Alexandre, [2026.12.19 21:26]
+nome
+
+j.lopes, [2026.12.19 21:26]
+bicicleta
+
+Vale, [2026.12.19 21:26]
+que é, o que é: Tem coroa mas não é rei, tem escamas mas não é peixe?
+
+Amadeu, [2026.12.19 21:26]
+abacaxi 🍍
+
+Cido, [2026.12.19 21:26]
+abacaxi
+
+cabeça, [2026.12.19 21:26]
+porfavor vamos ficar todos malucos
+
+costa, [2026.12.19 21:26]
+Abacaxi
+
+Suely Domingues, [2026.12.19 21:26]
+meu nome
+
+Miguel Libanio, [2026.12.19 21:26]
+Ananás
+
+Miguel, [2026.12.19 21:26]
+Nome
+
+cintia cortes, [2026.12.19 21:26]
+[ Foto ]
+
+Ligia, [2026.12.19 21:26]
+abacaxi
+
+Richar, [2026.12.19 21:26]
+[ Foto ]
+
+Angela Sousa, [2026.12.19 21:26]
+Abacaxi
+
+pereira, [2026.12.19 21:26]
+Ana Ali
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b8a742ccf82c5632b3485c82336dc39f0fb48763333e3d71968c5787b79a1b3.png)
+[Contexto 2](../../assets/originals/b0140bca41274d9acadb7560d05fbef9bd55e847c5df9ec8e0d61e3649553735.png)
+[Contexto 3](../../assets/originals/6dd8c03d693ec8b9722f87e51b1bc004f9c47bd58e044b9abb5ad6741c348a0e.png)
+[Contexto 4](../../assets/originals/b711ba56999e8377c1b01c403fd7992f22d31752051ebf375727041c85d818e7.png)
+[Contexto 5](../../assets/originals/007b2ac14dc6f61fd866c705095142cba09298c658ed5f9729d24f3cf852186f.png)
+[Contexto 6](../../assets/originals/d6a96f96b95ff21a62097d30e7843a50820fe6642fc34df1cf39c66d5e27a340.png)
+[Contexto 7](../../assets/originals/b71f2978d979a26afa4b1b7f22f96703d8a9db57f41217ec7ff8ed3b52835833.png)
+[Contexto 8](../../assets/originals/53a9eb4b1030a54b2b80710dd5b1af67a778b75dd6db08936703930618478c43.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/f502d48e16b1a7dcfb286729bf9f83ee2bc0f21553bbac1ada85ed9c7dc25fcb.png)
+
+```text
+Sónia, [2026.12.19 21:25]
+o nosso nome
+
+seven, [2026.12.19 21:25]
+nome
+
+Marco, [2026.12.19 21:25]
+nome
+
+Papi, [2026.12.19 21:25]
+o nome
+
+Sara, [2026.12.19 21:25]
+nome
+
+Rick, [2026.12.19 21:25]
+nomeeeee
+
+cintia cortes, [2026.12.19 21:25]
+Que Fruta está Theodore??
+
+matos, [2026.12.19 21:25]
+o nome
+
+Tatarovska, [2026.12.19 21:25]
+o meu nome 🤣
+
+Salomé, [2026.12.19 21:25]
+nome
+
+Edgar montes, [2026.12.19 21:25]
+Nome
+
+Dália Da Silva, [2026.12.19 21:25]
+meu nome
+
+Guilherme, [2026.12.19 21:25]
+havaiana
+
+Olinda, [2026.12.19 21:25]
+nome
+
+Natércia, [2026.12.19 21:25]
+meu nome
+
+Miguel Libanio, [2026.12.19 21:25]
+Nome
+
+Sara, [2026.12.19 21:25]
+nome
+
+Jorgedias, [2026.12.19 21:25]
+nome
+
+Eva Horta, [2026.12.19 21:25]
+Theodore dois redondos e um comprido no meio das pernas e metido 
+o qie é? quero a resposta
+
+matos, [2026.12.19 21:25]
+a língua
+
+lopes, [2026.12.19 21:25]
+Nome
+
+mimi, [2026.12.19 21:25]
+Nomeeee
+
+Dias, [2026.12.19 21:25]
+beterraba
+
+Sara, [2026.12.19 21:25]
+nome
+
+ligiapaulo, [2026.12.19 21:25]
+nome
+
+Sara, [2026.12.19 21:25]
+nome
+
+Jacqueline, [2026.12.19 21:25]
+Meu nome
+
+monteiro dos reis, [2026.12.19 21:25]
+nome
+
+matos, [2026.12.19 21:25]
+a língua
+
+Lucília, [2026.12.19 21:25]
+o nome
+
+barata, [2026.12.19 21:25]
+Meu nome
+
+Sílvia Diogo, [2026.12.19 21:25]
+o nome
+
+matos, [2026.12.19 21:25]
+a língua
+
+Sara, [2026.12.19 21:25]
+meu nome
+
+Jacyra Sebastião, [2026.12.19 21:25]
+🤣🤣
+
+matos, [2026.12.19 21:25]
+a língua
+
+Miguel, [2026.12.19 21:25]
+meu nome
+
+matos, [2026.12.19 21:25]
+a língua
+
+Andrea Bispo, [2026.12.19 21:26]
+Nome.
+
+matos, [2026.12.19 21:26]
+a língua
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/53a9eb4b1030a54b2b80710dd5b1af67a778b75dd6db08936703930618478c43.png)
+[Contexto 2](../../assets/originals/aa8da9b87f46f25f25272ae1e1dbdec62b216d24522f486f396aef3d0da4ff37.png)
+[Contexto 3](../../assets/originals/29e2efc2b461b111e0f16f43d1c622f7dc1a6d3fd72c6faa9948421f878cc751.png)
+[Contexto 4](../../assets/originals/eefbe4e64db4ca2b4f8d23cf7da31f2463294e68cfce047ea35a82a60d86ff16.png)
+[Contexto 5](../../assets/originals/bdeb0508d43d4874ce6a48a36c27f70185b581fdb0af49e98b1b4e737031030c.png)
+[Contexto 6](../../assets/originals/a2116e17cfbb13613b9e4b9e4f0f271379e294866b29243e5be9e80db261b787.png)
+[Contexto 7](../../assets/originals/bf090de4f9c7590bff144f66c5b5c5a9bd2da31ced3ac2a9fadd30a4a15c07df.png)
+[Contexto 8](../../assets/originals/f502d48e16b1a7dcfb286729bf9f83ee2bc0f21553bbac1ada85ed9c7dc25fcb.png)
+
