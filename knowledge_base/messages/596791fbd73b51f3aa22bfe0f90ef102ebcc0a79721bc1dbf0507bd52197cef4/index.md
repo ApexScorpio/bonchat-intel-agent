@@ -2053,3 +2053,145 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6fd7da555f50798dad58f0b2a0e35a40ebcdac1dc339f2ccb06357152a61fac1.png)
 [Contexto 8](../../assets/originals/16953b1f4f53d2fd3889dc916d11a85bc0eb40df1f480a660506bb28aaf192fc.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/5f0e5cdea78d5bb0de383df1a9caec03fe804f2290449f26209903ff6a998eec.png)
+
+```text
+Sandra Filipa, [2026.12.19 19:19]
+[ Foto ]
+
+Sandra Filipa, [2026.12.19 19:21]
+Convidei o meu colega a comprar o dispositivo T5 e a juntar-se ao TIMI, e ele ainda recebeu 7 dias de rendimentos do dispositivo T6. O meu amigo ficou muito contente, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+sirlene, [2026.12.19 19:21]
+Olá a todos! 👋😊
+Sou a Sirlene🎉 Hoje consegui recrutar com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Recompensa de comissão de convite obtida desta vez: 195 USDT
+💵 50% de recompensa de recrutamento: 97,5 USDT
+Total acumulado: 292,5
+
+O meu amigo obteve 5 dias de direito de utilização do T5: 63 + 63 + 63 + 63 + 63 = 315 USDT
+
+Agradecimento especial ao meu gestor Alexey e ao apoio e orientação da empresa TIMI 🙏❤️
+
+Sandra Filipa, [2026.12.19 19:24]
+[ Foto ]
+
+Sandra Filipa, [2026.12.19 19:25]
+Olá a todos, sou a Sandra Filipa. Acabei de convidar 1 colega para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu colega recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Cardoso, [2026.12.19 19:26]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Dhyne, [2026.12.19 19:27]
+oii, o código das 16:00hrs pega aqui?
+
+Pinto, [2026.12.19 19:28]
+[ Foto ]
+
+Pinto, [2026.12.19 19:28]
+Olá a todos, sou o Álvaro. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+iris, [2026.12.19 19:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e782164cc9ca63ae7f83055a58b98e16e7510eb8b96663073a0568ee36b25663.png)
+[Contexto 2](../../assets/originals/8223d4409aaa0b43fcde2cb1d69ec288ebb1e031bf8661a2df9ff9920f4988bb.png)
+[Contexto 3](../../assets/originals/1af3b10503eac3d5fdb00e9ccadeb73b46ad9cdcceaa67030f492e757666c4c2.png)
+[Contexto 4](../../assets/originals/440c12170722a6fb7c5752be32acdf567a17f7508f59fe27919459344ff87483.png)
+[Contexto 5](../../assets/originals/56c61898b5fd8d5401395e18d3f0d9ead08c5a689c10160a95f83ececd33f909.png)
+[Contexto 6](../../assets/originals/efd64965a5138e22209c46855312e8331e30a93be29eca5eb827ea6c49a74fe6.png)
+[Contexto 7](../../assets/originals/d84368bc2fdc78da6e09f43c20524577a1fe35c5fd89844d47b525b3157390ef.png)
+[Contexto 8](../../assets/originals/5f0e5cdea78d5bb0de383df1a9caec03fe804f2290449f26209903ff6a998eec.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/c06d2718af1696175a3b1759f29003ce2b7cc65e4cda87df3a903760d8e6c36b.png)
+
+```text
+António, [2026.12.19 19:12]
+boa noite
+
+sirlene, [2026.12.19 19:12]
+Olá a todos! 👋😊
+Sou a Sirlene🎉 Hoje consegui recrutar com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Recompensa de comissão de convite obtida desta vez: 195 USDT
+💵 50% de recompensa de recrutamento: 97,5 USDT
+Total acumulado: 292,5
+
+O meu amigo obteve 5 dias de direito de utilização do T5: 63 + 63 + 63 + 63 + 63 = 315 USDT
+
+Agradecimento especial ao meu gestor Alexey e ao apoio e orientação da empresa TIMI 🙏❤️
+
+Ray, [2026.12.19 19:12]
+Olá a todos! Sou o RAY.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 354 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+pnoqq, [2026.12.19 19:16]
+[ Foto ]
+
+pnoqq, [2026.12.19 19:16]
+O meu amigo também já está pronto para comprar o pacote de boas-vindas às 20h00.
+
+Sandra Filipa, [2026.12.19 19:19]
+[ Foto ]
+
+Sandra Filipa, [2026.12.19 19:21]
+Convidei o meu colega a comprar o dispositivo T5 e a juntar-se ao TIMI, e ele ainda recebeu 7 dias de rendimentos do dispositivo T6. O meu amigo ficou muito contente, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+sirlene, [2026.12.19 19:21]
+Olá a todos! 👋😊
+Sou a Sirlene🎉 Hoje consegui recrutar com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Recompensa de comissão de convite obtida desta vez: 195 USDT
+💵 50% de recompensa de recrutamento: 97,5 USDT
+Total acumulado: 292,5
+
+O meu amigo obteve 5 dias de direito de utilização do T5: 63 + 63 + 63 + 63 + 63 = 315 USDT
+
+Agradecimento especial ao meu gestor Alexey e ao apoio e orientação da empresa TIMI 🙏❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f0e5cdea78d5bb0de383df1a9caec03fe804f2290449f26209903ff6a998eec.png)
+[Contexto 2](../../assets/originals/dc8c5b4f29d7f755b8a66b936ee68b4fe9a07e639c82ed17ffd6893a94a8e1dc.png)
+[Contexto 3](../../assets/originals/e7f0f9855824671a42023a172a7461d259930117a472aa645f240ee9128d8de6.png)
+[Contexto 4](../../assets/originals/f1e3e505609f5235a160226be6dc1f048148a6d9c8970888e277cc3ac735fc86.png)
+[Contexto 5](../../assets/originals/d8a8e113bab64f41cd0fb8b3077b099c24ec57ec1fd1417d9bebfc829b6ab57d.png)
+[Contexto 6](../../assets/originals/22d2fc66e36d5277a63d03ddd8a6361d2eb596e608b8d9176ce121f83f88cad9.png)
+[Contexto 7](../../assets/originals/53051b5b2a8f72fe62aadfca48ca96b54f955b0722922d3f627df6b9e55f4af6.png)
+[Contexto 8](../../assets/originals/c06d2718af1696175a3b1759f29003ce2b7cc65e4cda87df3a903760d8e6c36b.png)
+
