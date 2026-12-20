@@ -8898,3 +8898,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/119221c7bcf8d8b4db35e944358b989293ffda8f61c5d2fc9258bf50ccf40298.png)
 [Contexto 8](../../assets/originals/e807743650eadf2fdcfc9aac659ceb87b2dc5ad104b9c1b9d23d2d590154af1c.png)
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/f47cb389744f19ed9908945463e3395e45284119bfcbc765c4c3dfebee5bf0f0.png)
+
+```text
+TIMI, [2026.12.19 16:55]
+[ Vídeo ]
+
+Sandra Filipa, [2026.12.19 17:07]
+[ Foto ]
+
+Sandra Filipa, [2026.12.19 17:07]
+Também já preparei a conta TIMI MALL da minha família para comprar o pacote de boas-vindas.
+
+Edmilson, [2026.12.19 17:08]
+[ Foto ]
+
+TIMI, [2026.12.19 17:09]
+[ Vídeo ]
+
+TIMI, [2026.12.19 17:09]
+[ Vídeo ]
+
+barata, [2026.12.19 17:10]
+[ Foto ]
+
+barata, [2026.12.19 17:10]
+Vamos de timi
+
+Felipe, [2026.12.19 17:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/474177b990fe965097ceb6b02ce6bdc64d3d972547701b9a9b4410a2625916bf.png)
+[Contexto 2](../../assets/originals/8958bd57c63f7a9c7e90fcc75bff3e8c59bc700dcee0598bf65f56fdd8c9c91b.png)
+[Contexto 3](../../assets/originals/c6b5e3ee915bb40fa39de8065fd44e514de457681089cc09c5cc10005ef34550.png)
+[Contexto 4](../../assets/originals/dbf98f2e53494f64108fce729e732a34320d65ef833ee6b50ec34b1f3c689057.png)
+[Contexto 5](../../assets/originals/97c0a682a32a515d24ba08b00f9fbbe477bbc71ce96491106883873435c14303.png)
+[Contexto 6](../../assets/originals/750def7be37f4587320435c7e4e4aeab0fb15058d90c5bf70ed4ece9987b1ea6.png)
+[Contexto 7](../../assets/originals/87b366f01ea62c9f017527a4e1d0ba71afa344df31445ef2a0f2a3e7906ef0f6.png)
+[Contexto 8](../../assets/originals/f47cb389744f19ed9908945463e3395e45284119bfcbc765c4c3dfebee5bf0f0.png)
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/3f43c1831d58df2c9e165b8586258ccc9eb5ac7f6162998109b3f06ea4082470.png)
+
+```text
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:33]
+🚀🚀🚀Convidamos todos os parceiros a visitar, aprender e trocar ideias no Centro de Experiência TIMI. No local, podem conhecer a equipa e as regras de participação; os parceiros que reúnam as condições da atividade têm ainda a oportunidade de participar na atividade de abrir envelopes e ganhar dinheiro em espécie. Convidamos também todos a trazer amigos interessados para conhecer e experimentar juntos!
+
+Diogo, [2026.12.19 16:47]
+[ Foto ]
+
+Diogo, [2026.12.19 16:48]
+Se preparar tudo com antecedência, acho que às 20h00 de certeza que consigo comprar o pacote de boas-vindas. 😊
+
+TIMI, [2026.12.19 16:48]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:48]
+🚀🚀🚀A agente Yanca, do Brasil, organizou um jantar de equipa com mais de 20 pessoas e, através da comunicação cara a cara, deu a conhecer a TIMI a mais amigos.
+
+Esperamos que todos possam também organizar ativamente encontros semelhantes, partilhar experiências, reforçar o intercâmbio e promover o crescimento conjunto da equipa!
+
+TIMI, [2026.12.19 16:55]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:55]
+[ Vídeo ]
+
+Sandra Filipa, [2026.12.19 17:07]
+[ Foto ]
+
+Sandra Filipa, [2026.12.19 17:07]
+Também já preparei a conta TIMI MALL da minha família para comprar o pacote de boas-vindas.
+
+Edmilson, [2026.12.19 17:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f47cb389744f19ed9908945463e3395e45284119bfcbc765c4c3dfebee5bf0f0.png)
+[Contexto 2](../../assets/originals/23d6860c4315e624a6c73b242548669b68f851b20c95d24ff5aeb66ce0d50a26.png)
+[Contexto 3](../../assets/originals/c089ea5c85e4c0bb8cdb725348e324119d5b0d5290623a2f5bbc0fbd599b94fb.png)
+[Contexto 4](../../assets/originals/79bb4e24cab14364150dd6383dec9e5a0d7ec3737eb19fbe6c92cd31e447a2f2.png)
+[Contexto 5](../../assets/originals/1775c8bdae61afff55fbc0134b0e492983a9cdbf7ca918d70a7185c5304f17fa.png)
+[Contexto 6](../../assets/originals/b56016cd24f2df42efbef2ff8405d7d0e5b9776af14bb50f89ab8e439c3b18f3.png)
+[Contexto 7](../../assets/originals/afe7616e054b6559c360cfc1266eab1e6e7ef24f46725e8a56067c6e2a4778f4.png)
+[Contexto 8](../../assets/originals/3f43c1831d58df2c9e165b8586258ccc9eb5ac7f6162998109b3f06ea4082470.png)
+
