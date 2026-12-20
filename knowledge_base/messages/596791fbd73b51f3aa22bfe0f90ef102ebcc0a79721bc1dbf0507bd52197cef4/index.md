@@ -2416,3 +2416,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c7062912fc904e2e1be000e3b0f1cafc517ee534d6624b9d8ef608fa2fb41aa1.png)
 [Contexto 8](../../assets/originals/a70118cfcefedd945ff68cdfd8fba08cf1bd07e8d6d1cb85a47524cd7b1a195b.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/077c8e2c74368a9774bf30871533ed3587981fde444f650387aba5b7d4a049a6.png)
+
+```text
+TIMI, [2026.12.19 18:49]
+[ Foto ]
+
+TIMI, [2026.12.19 18:49]
+[ Foto ]
+
+TIMI, [2026.12.19 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:49]
+A excelente parceira Ivana organizou uma atividade de ❤️❤️❤️caridade dirigida às crianças carenciadas do Brasil.❤️❤️❤️
+
+Esta atividade não só levou ajuda concreta e calor às crianças, como também demonstrou o espírito dos parceiros da TIMI de assumir ativamente a responsabilidade social e de transmitir amor através de ações. Esperamos que mais parceiros prestem atenção e participem em atividades de caridade e bem-estar público, para que cada gesto de bondade se transforme numa força que ajuda os outros e retribui à sociedade!
+
+Juvenal Djú, [2026.12.19 18:49]
+força
+
+Bruno Rodrigues, [2026.12.19 18:51]
+[ Foto ]
+
+Bruno Rodrigues, [2026.12.19 18:51]
+queria agradecer o James
+
+Bruno Rodrigues, [2026.12.19 18:51]
+uma troca nos pontos uma bolsa de viagens
+
+Bruno Rodrigues, [2026.12.19 18:51]
+grande
+
+spagolla, [2026.12.19 18:52]
+🇧🇷Hoje recrutei dois membros para minha equipa, e estou muito feliz, obrigado james e timi pelo apoio e incentivo.💚🚀🇧🇷
+
+spagolla, [2026.12.19 18:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/47cd9ac07cba26a176ecae6b257c9529ad0f2d28e3b8ef5ef5aa916d1c91cccb.png)
+[Contexto 2](../../assets/originals/b3edc22e765d9c9c96c4b72531c7f31370f13136c9dc73c02b3146a033f9b6ed.png)
+[Contexto 3](../../assets/originals/b470e42499533283427b858c32e2d121c4cf722431f721e66c143c7f5e0c75b4.png)
+[Contexto 4](../../assets/originals/5a52277908a533dc9e17bd341a87bcc422265df2fcd84724b27dd5e609504aef.png)
+[Contexto 5](../../assets/originals/b719c03a6635a0120ae078570eb6004a6341cc0f4ca51e5c1b36eddcf87f0ada.png)
+[Contexto 6](../../assets/originals/59a56aef31acf359a5c5d0560c2e0606af25fc5c0ddcef30b265ae4c6caf8977.png)
+[Contexto 7](../../assets/originals/5b4c057a07157bcf27d5e997bff11b308bc3d86bf90a6c23ecb59c40acbfe9f4.png)
+[Contexto 8](../../assets/originals/077c8e2c74368a9774bf30871533ed3587981fde444f650387aba5b7d4a049a6.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/25dabbd3f112ec60b3a36f273a1c5c1c1f3a0512cff382b482b61489d969f0bb.png)
+
+```text
+Tiago, [2026.12.19 18:34]
+[ Foto ]
+
+geraldo, [2026.12.19 18:40]
+boa tarde a todos  que o senhor nosso Deus abençoe grandemente a cada um de nós para  conquistar nossa saúde financeira nesta empresa que tem um projeto maravilhoso viva a timi vamos que vamos geraldo beserra de souza 😎👏
+
+Juvenal Djú, [2026.12.19 18:46]
+Boa tarde
+
+Selma Paz, [2026.12.19 18:47]
+Reunião com a equipe da gis
+
+Mary, [2026.12.19 18:48]
+[ Foto ]
+
+Mary, [2026.12.19 18:48]
+Também já preparei tudo antecipadamente para a minha família comprar o pacote de boas-vindas às 20h00.
+
+Selma Paz, [2026.12.19 18:48]
+Da Gisele hoje foi de muito proveito e aprendizagem.. obrigada Nora, Gisele e Eliana.. tmj🙏
+
+Mariana Santos, [2026.12.19 18:49]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:49]
+[ Foto ]
+
+TIMI, [2026.12.19 18:49]
+[ Foto ]
+
+TIMI, [2026.12.19 18:49]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/077c8e2c74368a9774bf30871533ed3587981fde444f650387aba5b7d4a049a6.png)
+[Contexto 2](../../assets/originals/64a61c32cd775ce69d49821ce33e19de68f9b9cca6357246df03d54713815dc4.png)
+[Contexto 3](../../assets/originals/b97c0e69d751bd3a8b6850dd5e8030f7ed4b4a0020cb96faf5cf562145ba9f7d.png)
+[Contexto 4](../../assets/originals/ab118fcba4db4c301a5611d8471f99f46cd35c41e14fe4b555bed05bde8c40c3.png)
+[Contexto 5](../../assets/originals/048c81c7ed4f8dc453231d58654ab15bdeeb96d0f4006fc87de756599ae617d1.png)
+[Contexto 6](../../assets/originals/200b599607bad208c5f9ac453d7a6321dd2cc314391d0947f4302c9d3629c20c.png)
+[Contexto 7](../../assets/originals/6ce9c067bfb8f06be78adeb8ad94a8c05ed4b75518ac61879797ef0d8d84542e.png)
+[Contexto 8](../../assets/originals/25dabbd3f112ec60b3a36f273a1c5c1c1f3a0512cff382b482b61489d969f0bb.png)
+
