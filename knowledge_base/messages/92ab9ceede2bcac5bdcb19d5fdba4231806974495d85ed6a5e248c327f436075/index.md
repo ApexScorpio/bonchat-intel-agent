@@ -330,3 +330,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e40e50559f2fe766c56519be940e59262660a1dc2cdde04d9745ff10610494d3.png)
 [Contexto 8](../../assets/originals/e22658c68aadf9f641bc7b90d0267d1c6ef1e11225b4edd71cecc9b5523e1331.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/2e11d26e2dcefe638b575092f7e3b693b7b2e0f83fe2f66e77fbeb84680c8143.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.19 20:31]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:31]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar amanhã ao meio-dia, às 12h00, para voltar a participar na compra.
+
+Anaísa Diogo, [2026.12.19 20:32]
+Está bem.
+
+Pedro, [2026.12.19 20:32]
+Estou a ajudar os membros da minha equipa a depositar fundos.
+
+Andrade, [2026.12.19 20:32]
+Boa noite, comprei as luvas de ciclismo e já acabou o período e tenho o valor para saque. Agora quero comprar o capacete que custa 500USDT. Posso manter o valor e depositar o valor que falta para os 500USDT? Ou seja, tenho 229,50 e para fazer os 500 faltam 270,5 que seria o valor a depositar. Isto é possível?
+
+TIMI Mall — Administrador, [2026.12.19 20:32]
+Sim.
+
+Andrade, [2026.12.19 20:34]
+Como faço, depósito apenas os 270,50 correto?
+
+Tomás, [2026.12.19 20:34]
+Estou a ajudar o meu amigo a comprar, mas ao introduzir a palavra-passe de transação aparece a indicação de que já não é possível comprar. Alguém me pode ajudar?
+
+TIMI Mall — Administrador, [2026.12.19 20:35]
+As vagas desta ronda de compras já terminaram. Aguarde amanhã ao meio-dia, às 12h00, para voltar a participar na compra.
+
+Andrade, [2026.12.19 20:35]
+Como tenho lá 229,5 deposito apenas 270,50 correto?
+
+TIMI Mall — Administrador, [2026.12.19 20:36]
+Correto. Mas o meu conselho é que deposite 272 USDT, para evitar que problemas de taxas deixem a sua conta com menos de 500 USDT.
+
+TIMI Mall — Administrador, [2026.12.19 20:36]
+Pode depositar mais 1–2 USDT; os fundos em excesso continuam na sua conta, por isso também não precisa de se preocupar.
+
+TIMI Mall — Administrador, [2026.12.19 20:37]
+As vagas desta ronda de compras já terminaram. Aguarde amanhã ao meio-dia, às 12h00, para voltar a participar na compra.
+
+Diamantino, [2026.12.19 20:37]
+Dá mesma forma que carregou o valor para comprar as luvas, agora carrega com o valor que falta.
+
+Tomás, [2026.12.19 20:37]
+Está bem, entendi. Embora o meu amigo esteja muito descontente, vou acompanhá-lo amanhã ao meio-dia para continuar a participar na compra.
+
+Andrade, [2026.12.19 20:38]
+Muito obrigado
+
+TIMI Mall — Administrador, [2026.12.19 20:38]
+📌 📌 📌 Atenção, todos: se nunca compraram o pacote de boas-vindas para novos membros de 100 USDT, mas já compraram outros produtos, podem agora contactar o vosso gestor; ele ajudar-vos-á a solicitar uma vaga para comprar o pacote de boas-vindas. Só precisam de ter 100 USDT preparados.
+
+Nghabo, [2026.12.19 20:44]
+não estou conseguindo enviar o dinheiro de revolut para TIME MALL alguém pode me ajudar fvr...
+
+Manuela, [2026.12.19 20:49]
+Alguém pode me dizer pra onde se transferir o dinheiro da timi pra se poder levantar ?
+
+Boy on Fleek, [2026.12.19 20:51]
+Ola de novo, espero que esteja bem 😊
+eu não estou a conseguir comprar o Pacote de boas vindas 😅
+da última que teve esta pacote de boas vindas eu comprei, mas desta vez nao 😅
+
+Mily, [2026.12.19 20:52]
+Precisa primeiro de enviar da Revolut para a OKX para converter em USDT e, só depois, pode enviar da OKX para a TIMI MALL.
+
+Nghabo, [2026.12.19 20:53]
+meu okx não está a funcionar.
+
+Infante, [2026.12.19 20:54]
+Eu não negoceio com USDT só USDC
+
+TIMI Mall — Administrador, [2026.12.19 20:54]
+Cada pessoa só pode comprar uma vez.
+
+Natalie, [2026.12.19 20:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e22658c68aadf9f641bc7b90d0267d1c6ef1e11225b4edd71cecc9b5523e1331.png)
+[Contexto 2](../../assets/originals/0b0c403e2a3dbe7fa860a384ddc9b6b8a62c52d8830e7f5f504276904471c4a3.png)
+[Contexto 3](../../assets/originals/fb21fcd12ce993fd5d6439d952b4a91eb621f44c842fe83e8f4ee08332622dea.png)
+[Contexto 4](../../assets/originals/b8675f4458a2f5307075a51143ac28550ab8a5035c5527c42f0b710a2c5a9ef5.png)
+[Contexto 5](../../assets/originals/9505e82e3485e3c0469805451232f02ac2734e39cc95b1393e240978d5e7fe8b.png)
+[Contexto 6](../../assets/originals/c6f7d150b209c6627cf411bc20c712e5c11fd45720e70f5668672bfb325570e8.png)
+[Contexto 7](../../assets/originals/224dad520288df2d58938e14e38ee77364aa7b7187304938c3d808e210543eab.png)
+[Contexto 8](../../assets/originals/2e11d26e2dcefe638b575092f7e3b693b7b2e0f83fe2f66e77fbeb84680c8143.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/f4f8073ebebf48846c3bdfbb0d9c988923a9a1a6fe90030536788cc413ebe922.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.19 20:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:29]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 92% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Natalie, [2026.12.19 20:30]
+[ Foto ]
+
+Richar, [2026.12.19 20:30]
+[ Foto ]
+
+Bermudo, [2026.12.19 20:31]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:31]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.19 20:31]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar amanhã ao meio-dia, às 12h00, para voltar a participar na compra.
+
+Anaísa Diogo, [2026.12.19 20:32]
+Está bem.
+
+Pedro, [2026.12.19 20:32]
+Estou a ajudar os membros da minha equipa a depositar fundos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eedc58af01edd4c0cb79c16206744988d3c2cea6f6b2dbf3bc175d31858caf73.png)
+[Contexto 2](../../assets/originals/9f67460a1f6c458ee00126f94b45c991f9ec905d90cd95cdd6c353928bab1ae4.png)
+[Contexto 3](../../assets/originals/519b2469b931a0495421cba43f775a06dcc002c07c9c641d215773665cbc4710.png)
+[Contexto 4](../../assets/originals/f126f6bfb302029c5f38807ed843d7f8cb74c30298c378b667568bfed83a0bff.png)
+[Contexto 5](../../assets/originals/dc7be4c286029f275f2e26717001dd291b97864f18aca544db52bda9eef9b2fe.png)
+[Contexto 6](../../assets/originals/538d100dbf5a48092708fc6e6e5a2e1c2881c36512610a61fc7855a4ca2c86d7.png)
+[Contexto 7](../../assets/originals/72ad4e6d5a22a2f11c981cda4b95312d0c71ea6111678a1eea958b213da3783d.png)
+[Contexto 8](../../assets/originals/f4f8073ebebf48846c3bdfbb0d9c988923a9a1a6fe90030536788cc413ebe922.png)
+
