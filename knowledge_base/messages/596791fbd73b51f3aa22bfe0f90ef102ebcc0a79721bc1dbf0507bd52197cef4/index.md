@@ -2519,3 +2519,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6ce9c067bfb8f06be78adeb8ad94a8c05ed4b75518ac61879797ef0d8d84542e.png)
 [Contexto 8](../../assets/originals/25dabbd3f112ec60b3a36f273a1c5c1c1f3a0512cff382b482b61489d969f0bb.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/464c138211c665ca990f1b3067922268fb81a6cc6ea6abf6a3a4b5a2b85ecb66.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.19 18:26]
+[ Foto ]
+
+Davi, [2026.12.19 18:26]
+boa noite
+
+Boni, [2026.12.19 18:27]
+[ Foto ]
+
+TIMI, [2026.12.19 18:31]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:31]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:31]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:31]
+[ Vídeo ]
+
+TIMI, [2026.12.19 18:31]
+🔥 🔥 🔥 Quando leva 3 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 50 USDT.
+🔥 🔥 🔥 Quando leva 5 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 100 USDT.
+
+Jorge Freitas, [2026.12.19 18:32]
+Boa noite
+
+Tiago, [2026.12.19 18:34]
+[ Foto ]
+
+geraldo, [2026.12.19 18:40]
+boa tarde a todos  que o senhor nosso Deus abençoe grandemente a cada um de nós para  conquistar nossa saúde financeira nesta empresa que tem um projeto maravilhoso viva a timi vamos que vamos geraldo beserra de souza 😎👏
+
+Juvenal Djú, [2026.12.19 18:46]
+Boa tarde
+
+Selma Paz, [2026.12.19 18:47]
+Reunião com a equipe da gis
+
+Mary, [2026.12.19 18:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09e16176b29490c766d484a7ff22bc31753453bd7438f2bf76c549a6afc89529.png)
+[Contexto 2](../../assets/originals/8ce3ad5727515d10c39d28822a22e293ad2e4d71b2383db61037426e136e5b03.png)
+[Contexto 3](../../assets/originals/85344d3c9cd9346780a1db9c7f25c605de466f88c7704a1b5c62c6a69541adfc.png)
+[Contexto 4](../../assets/originals/3befba649a6bea2f984a8da7dd7ccd8fe4d60cf7ec528c8b839718abd8a43a34.png)
+[Contexto 5](../../assets/originals/c2a83cb7912987a648d1d131cc6a883cb3bf0c05ded3b1e2a422a456eef4d2f4.png)
+[Contexto 6](../../assets/originals/9ef3700cff2e4af5d46d46845cd755d62c89f357fc271eac1ba1bf6f7768ccb7.png)
+[Contexto 7](../../assets/originals/a18ac7b183c933d7fa0eacbdfffd72d9f62614dac640d538b4ebc3556029720d.png)
+[Contexto 8](../../assets/originals/464c138211c665ca990f1b3067922268fb81a6cc6ea6abf6a3a4b5a2b85ecb66.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/5ebc4c7d288c4a9dd251ab6011e6f2891dc7a77d3b479456a57b5e7839aeb7d4.png)
+
+```text
+TIMI, [2026.12.19 18:21]
+[ Foto ]
+
+TIMI, [2026.12.19 18:21]
+🚀🚀🚀Convidamos todos os parceiros a visitar, aprender e trocar ideias no Centro de Experiência TIMI. No local, podem conhecer a equipa e as regras de participação; os parceiros que reúnam as condições da atividade têm ainda a oportunidade de participar na atividade de abrir envelopes e ganhar dinheiro em espécie. Convidamos também todos a trazer amigos interessados para conhecer e experimentar juntos!
+
+Miguel, [2026.12.19 18:26]
+[ Foto ]
+
+Miguel, [2026.12.19 18:26]
+As contas TIMI MALL dos novos membros da equipa já estão preparadas com antecedência. Às 20h00, compram o pacote de boas-vindas.
+
+Nuno Ferreira TIMI, [2026.12.19 18:26]
+[ Foto ]
+
+Davi, [2026.12.19 18:26]
+boa noite
+
+Boni, [2026.12.19 18:27]
+[ Foto ]
+
+TIMI, [2026.12.19 18:31]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/464c138211c665ca990f1b3067922268fb81a6cc6ea6abf6a3a4b5a2b85ecb66.png)
+[Contexto 2](../../assets/originals/1002627fa259af99f108a9693dec355f741914be04bc17c4c062dc88a04075d5.png)
+[Contexto 3](../../assets/originals/528c0dcd3918fd68f9e11449e4f9cf793d5db056afb85f135d7b0cd12e34bbfd.png)
+[Contexto 4](../../assets/originals/a8f5e1be7f6e3ba8921e2c0f974728aa204a44df1be72cac7232fa32c57c6cb9.png)
+[Contexto 5](../../assets/originals/bd571eabc6b41a0f707e50b03eef1a482c70be5d4a2ef473c403fecc9ae49ba4.png)
+[Contexto 6](../../assets/originals/69653eba0c1d68ea0fc09ba96b2f2ca4fdaa3c3d13fc354fcd5b5239e16c9ba4.png)
+[Contexto 7](../../assets/originals/01f4069dca3fb59e00b767bd6f131690bdeef950d6a5cd1341f5658ed30734ea.png)
+[Contexto 8](../../assets/originals/5ebc4c7d288c4a9dd251ab6011e6f2891dc7a77d3b479456a57b5e7839aeb7d4.png)
+
