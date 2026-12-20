@@ -4083,3 +4083,189 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/24b530dd587e1527ba300be0dc432da07342ac9f9ea336fc1118be6128bdc7f9.png)
 [Contexto 8](../../assets/originals/797bcf5324d8b1976190682dffcf2f088921077eac2e533f1a879d8454af0264.png)
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/55d30f423b3553d312a006ef964505b0000ac6471275b7b18cdda64c87b52100.png)
+
+```text
+TIMI, [2026.12.19 16:09]
+Com o fim do dia de hoje, falta mais um dia para o fim da campanha. Os parceiros que já reúnem as condições para receber a recompensa mas ainda não contactaram o gestor para confirmar devem tratar disso o mais depressa possível, para não se lembrarem só quando a campanha terminar.
+
+TIMI, [2026.12.19 16:10]
+Como líderes de equipa, todos devem também preocupar-se proativamente com os membros da sua equipa, transmitir atempadamente as informações da campanha, ajudá-los a compreender claramente as regras da campanha e levar todos a ganhar mais recompensas.
+
+TIMI, [2026.12.19 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:11]
+[ Foto ]
+
+TIMI, [2026.12.19 16:11]
+📢 ESTÃO TODOS CONVIDADOS A PARTICIPAR DA NOSSA LIVE! 🚀
+
+Venham acompanhar, aprender, esclarecer dúvidas e ficar por dentro das novidades da TIMI!
+🎁 Participe e tenha também a possibilidade de ganhar bônus de resgate!
+📅 Segunda, quarta, sexta e sábado
+⏰ Às 16h05
+📺 Acesse nosso canal:
+https://youtube.com/@timiecomov?si=LmkaDVjAsMDr89NX
+💚 Contamos com a participação de todos! Compartilhe e convide seus parceiros!
+
+Manzoni, [2026.12.19 16:11]
+Sim
+
+Nicoly, [2026.12.19 16:11]
+obrigada pela reunião
+
+Sandra de Sá Pereira, [2026.12.19 16:11]
+Ok
+
+Carlos, [2026.12.19 16:12]
+claro
+
+Mayeuris, [2026.12.19 16:12]
+Obrigada
+
+Mirik, [2026.12.19 16:12]
+ok
+
+Bruno Cardoso, [2026.12.19 16:12]
+ok
+
+Patricia A, [2026.12.19 16:12]
+obrigada
+
+sousa Pontes, [2026.12.19 16:12]
+Sim
+
+António Gomes, [2026.12.19 16:12]
+Boa
+
+Beatriz, [2026.12.19 16:12]
+Tá
+
+Dias, [2026.12.19 16:12]
+feito
+
+Francisco, [2026.12.19 16:12]
+sim
+
+marie pierre, [2026.12.19 16:12]
+Ok
+
+pedrini, [2026.12.19 16:12]
+ok
+
+dianelys, [2026.12.19 16:12]
+muito obrigado
+
+Paulinha, [2026.12.19 16:12]
+ok
+
+Jessica, [2026.12.19 16:12]
+obrigada
+
+Eduardo, [2026.12.19 16:12]
+sim
+
+Micaela Meireles, [2026.12.19 16:12]
+ok
+
+K Ferreira, [2026.12.19 16:12]
+Certo
+
+Tiago Vila Nova, [2026.12.19 16:12]
+sim claro
+
+Edgar, [2026.12.19 16:12]
+ok obrigado
+
+Gilberto, [2026.12.19 16:12]
+Com certeza
+
+ANELIZA RODRIGUES, [2026.12.19 16:12]
+Ok
+
+Eduardo, [2026.12.19 16:12]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/797bcf5324d8b1976190682dffcf2f088921077eac2e533f1a879d8454af0264.png)
+[Contexto 2](../../assets/originals/e2a24c1899584ca25c7c355d06ca5cd354cd3b01ced96c20c00c604620a3f2b9.png)
+[Contexto 3](../../assets/originals/f97deba25734096bd62c837eac83079b41e76398cb8ee274edb891bad4d7165f.png)
+[Contexto 4](../../assets/originals/e80abe89fa7288937c2c8a43036903b0383b49e2cd02c130dc4193c81664c7ff.png)
+[Contexto 5](../../assets/originals/98b45c4950ebaadeaf9f961c3cde57e56dfcc48605bb506c1a2b3a0f41deb4e8.png)
+[Contexto 6](../../assets/originals/1c97cbe35b2cb6c7ac964d62a904dd2ce3c8f22a8d78a99599ef5755f671ac5e.png)
+[Contexto 7](../../assets/originals/687c10f42c136e7113eacefdf3cc1dd204e49fe529d0fbe512a81d1db576ca9d.png)
+[Contexto 8](../../assets/originals/6030a2c3ad8c277c3474721ed7f355b2f7db00d653613bd6d524356174e21e70.png)
+[Contexto 9](../../assets/originals/55d30f423b3553d312a006ef964505b0000ac6471275b7b18cdda64c87b52100.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/6e0f843f2316584d9151021daa04c9ce778c9ac16e652048c3860f1af25ccae5.png)
+
+```text
+TIMI, [2026.12.19 16:07]
+É também por isso que a nossa empresa tem sempre incentivado todos a levar os amigos que têm por perto a experimentar as nossas bicicletas partilhadas, para que mais pessoas conheçam a TIMI, compreendam a TIMI e se familiarizem com a TIMI.
+
+TIMI, [2026.12.19 16:07]
+[ Foto ]
+
+TIMI, [2026.12.19 16:07]
+Quando leva 3 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 50 USDT.
+Quando leva 5 amigos para experimentar as bicicletas partilhadas, pode receber uma recompensa de 100 USDT.
+
+TIMI, [2026.12.19 16:08]
+Por fim, há ainda uma informação muito importante que espero que todos se lembrem bem.
+
+TIMI, [2026.12.19 16:08]
+Hoje já é 19 de dezembro. A campanha de benefícios de fim de ano da TIMI só tem amanhã, o último dia, antes de terminar!
+
+TIMI, [2026.12.19 16:08]
+Esta campanha de benefícios tem 2 grandes vantagens.
+
+TIMI, [2026.12.19 16:08]
+[ Foto ]
+
+TIMI, [2026.12.19 16:09]
+Primeiro, a recompensa de recomendação desta campanha tem um aumento adicional de 50%.
+
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+TIMI, [2026.12.19 16:09]
+Segundo, os novos parceiros usufruem do benefício de "comprar um nível e receber um nível acima".
+
+Comprar o dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+
+Comprar o dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+
+Comprar o dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+TIMI, [2026.12.19 16:09]
+Com o fim do dia de hoje, falta mais um dia para o fim da campanha. Os parceiros que já reúnem as condições para receber a recompensa mas ainda não contactaram o gestor para confirmar devem tratar disso o mais depressa possível, para não se lembrarem só quando a campanha terminar.
+
+TIMI, [2026.12.19 16:10]
+Como líderes de equipa, todos devem também preocupar-se proativamente com os membros da sua equipa, transmitir atempadamente as informações da campanha, ajudá-los a compreender claramente as regras da campanha e levar todos a ganhar mais recompensas.
+
+TIMI, [2026.12.19 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.19 16:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/55d30f423b3553d312a006ef964505b0000ac6471275b7b18cdda64c87b52100.png)
+[Contexto 2](../../assets/originals/68d00518f41c79358ee8c497700fa7072dd33b036476b3603919679d699e6fa4.png)
+[Contexto 3](../../assets/originals/381d88bfe6954e6ee3629dba8289b8896616f3298eb4de703c04e5da1370e307.png)
+[Contexto 4](../../assets/originals/ec45a3e86e5bafa4bfca0dc2dfa8bf554a4324f0c6a106b18f8bcf86405549ea.png)
+[Contexto 5](../../assets/originals/f98fd6e1aebbf6eb0551eb52784d77a69d9f7202dc2e8decdd827f49748cd007.png)
+[Contexto 6](../../assets/originals/1879cf521683a082f007663e79cd69db706787c76e374c970c4419da56628a91.png)
+[Contexto 7](../../assets/originals/4c97fb14b9b1fcf6236b6b726fd5fb091eebc55af47adad0694f36eee871b0a0.png)
+[Contexto 8](../../assets/originals/6e0f843f2316584d9151021daa04c9ce778c9ac16e652048c3860f1af25ccae5.png)
+
