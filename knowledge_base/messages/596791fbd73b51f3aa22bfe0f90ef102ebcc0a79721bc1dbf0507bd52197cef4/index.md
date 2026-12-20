@@ -447,3 +447,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e3a9d2d9cd8a8e4c2740605d0e9c0b6de322a86af8469e39269854f5eadd9c9b.png)
 [Contexto 8](../../assets/originals/4b63e0a0bb2736e637a2fca7750482ebd4d4eaabcef54997fbfaba9c3d15d0a6.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/4206f059363ec52fe3cb2b5c2861665eed9d0b23c32cbce97f5fbd50a055646a.png)
+
+```text
+conceiçao vicente, [2026.12.19 22:02]
+[ Foto ]
+
+Elaine, [2026.12.19 22:02]
+Hoje, minha amiga comprou equipamento T4 e me tornei agente SS!!!
+
+Evy, [2026.12.19 22:02]
+Parabéns!!
+
+Elaine, [2026.12.19 22:03]
+[ Vídeo ]
+
+Elaine, [2026.12.19 22:04]
+[ Vídeo ]
+
+Elaine, [2026.12.19 22:04]
+[ Vídeo ]
+
+Fábio Dias, [2026.12.19 22:04]
+[ Foto ]
+
+Yolanda, [2026.12.19 22:06]
+[ Foto ]
+
+Melissa, [2026.12.19 22:10]
+[ Foto ]
+
+Melissa, [2026.12.19 22:13]
+Consegui convidar o meu amigo para se juntar ao TIMI como parceiro. Ele tem o dispositivo T4, gera rendimentos e ainda recebeu o benefício de 5 dias de rendimentos do dispositivo T5.
+
+Fernando, [2026.12.19 22:13]
+❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/03c0d4acfb58fb02abda2dac98465fcf56e32e35dd11b48f1e2991b95c11d6e9.png)
+[Contexto 2](../../assets/originals/8ab82c58e9cb5c7ec88fe1c329aac1062694adaeb493f1c485f3267da894fa0c.png)
+[Contexto 3](../../assets/originals/9ae3e289fa81f6a989482b29fb17afd0aa01ff1c513f3598def508e6cdf7b6b9.png)
+[Contexto 4](../../assets/originals/ee1a28bbb5935f867b0d24b9052671106e4526529e6411bac646feac3a5fcb99.png)
+[Contexto 5](../../assets/originals/33aa36838e18b21f7d037889c95669d182882d9eefa1954c453afbe79177984b.png)
+[Contexto 6](../../assets/originals/32007bb159c27553334383d0419b719eb48692d6dacf77630f90f1ef0b4d2064.png)
+[Contexto 7](../../assets/originals/55e8e7c2b917fe861b919ee08a3331dc6d8a66c57261b4323c4d038a6a0d4158.png)
+[Contexto 8](../../assets/originals/4206f059363ec52fe3cb2b5c2861665eed9d0b23c32cbce97f5fbd50a055646a.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/bd44196d886d1998d5755457d924dd2cc066c9d68261e30eadc37198354568a6.png)
+
+```text
+conceiçao vicente, [2026.12.19 22:02]
+[ Foto ]
+
+conceiçao vicente, [2026.12.19 22:02]
+[ Foto ]
+
+Elaine, [2026.12.19 22:02]
+[ Vídeo ]
+
+conceiçao vicente, [2026.12.19 22:02]
+[ Vídeo ]
+
+conceiçao vicente, [2026.12.19 22:02]
+[ Foto ]
+
+Elaine, [2026.12.19 22:02]
+Hoje, minha amiga comprou equipamento T4 e me tornei agente SS!!!
+
+Evy, [2026.12.19 22:02]
+Parabéns!!
+
+Elaine, [2026.12.19 22:03]
+[ Vídeo ]
+
+Elaine, [2026.12.19 22:04]
+[ Vídeo ]
+
+Elaine, [2026.12.19 22:04]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4206f059363ec52fe3cb2b5c2861665eed9d0b23c32cbce97f5fbd50a055646a.png)
+[Contexto 2](../../assets/originals/c9c40d4fb08a7f0da11c6a3056f223e5b374fe1c8f78707dbf72edfe7b3bab1c.png)
+[Contexto 3](../../assets/originals/db6f3c9db8101e0715254f5cdb5bdc82854b8495899e5113bb041f0bda17a85a.png)
+[Contexto 4](../../assets/originals/be6a7bfac57edb95c7f08ae2b42f42558483d07d3f9cefcc36d62273e5e7bfd7.png)
+[Contexto 5](../../assets/originals/75d5176b77099884354feca9830d7fafc7896db25539b1e69eb9a554fbc58ee7.png)
+[Contexto 6](../../assets/originals/a5e7776d7e5419f7c1ccbf4e0064059260054d2fcf0cce4d9f1f273e20ddfb2e.png)
+[Contexto 7](../../assets/originals/a9da64393016f4aacba76943d54a03a1be4239ae013d8eb1c52cca6f5666b4f0.png)
+[Contexto 8](../../assets/originals/bd44196d886d1998d5755457d924dd2cc066c9d68261e30eadc37198354568a6.png)
+
