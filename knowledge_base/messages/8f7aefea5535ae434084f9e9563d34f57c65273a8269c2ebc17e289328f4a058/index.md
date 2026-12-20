@@ -7408,3 +7408,115 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e8ecc0c3a463a28b7536dd1bc2f7bb434954888cdf6d654dae635d4415088ea5.png)
 [Contexto 8](../../assets/originals/d64bcb7d73bb13769db4102950038da76b0c51155834831bb059d096ca069140.png)
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/cefe860fafb3149b8caa5fa68e94404ae556458594707a6a954986a955a342d5.png)
+
+```text
+Yolanda, [2026.12.19 12:56]
+[ Foto ]
+
+barata, [2026.12.19 12:57]
+Boa tarde!!! E ótimo final de semana 🙏🥰
+
+Ferr.:, [2026.12.19 12:57]
+[ Foto ]
+
+Susana leal Assistente, [2026.12.19 12:58]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.19 12:59]
+[ Foto ]
+
+Vaneide, [2026.12.19 12:59]
+parabéns
+
+Sandra Pereira, [2026.12.19 12:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d64bcb7d73bb13769db4102950038da76b0c51155834831bb059d096ca069140.png)
+[Contexto 2](../../assets/originals/efe046a265eb028d1edea182f2451e3ad44022622fda8b13bf4701ae919d5b9a.png)
+[Contexto 3](../../assets/originals/4f44c90d516b55b2e46319b7651c74e5ef4fed723e4bd5cff7bfcf61bb9cd7de.png)
+[Contexto 4](../../assets/originals/b90f716d0b4ffc44ba148b79a9445e752fb5de8c758ca9a884f8ba3a36949d30.png)
+[Contexto 5](../../assets/originals/e692ee582dd86464e7083568913e32576186db70094435e527fff83b0d088970.png)
+[Contexto 6](../../assets/originals/d64a3b2c9d5584011b3b1eb06836cf8484b84c84cb18d6d45b8fea6329e6f19a.png)
+[Contexto 7](../../assets/originals/884044d068653e9ca380583661463880613cff70908f415315442a555e108802.png)
+[Contexto 8](../../assets/originals/cefe860fafb3149b8caa5fa68e94404ae556458594707a6a954986a955a342d5.png)
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/5cf1a79637738dba67f8611a9cd4e00dfe94940608ed33a8c0184a170e8eced2.png)
+
+```text
+Perseverança, [2026.12.19 12:45]
+Olá a todos! Sou a Perseverança.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior SS Elite!
+
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 872.5 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Célia, [2026.12.19 12:49]
+Parabéns 👏🏻👏🏻
+
+Nuno Rebelo, [2026.12.19 12:50]
+Bom dia e bom fim de semana TIMI'S ✨🪬🍀💫
+
+diego, [2026.12.19 12:50]
+Bom-dia timi
+
+Pedro, [2026.12.19 12:51]
+[ Foto ]
+
+Pedro, [2026.12.19 12:51]
+Bom dia TIMI
+
+Lillian, [2026.12.19 12:52]
+[ Vídeo ]
+
+Ricardo Mric, [2026.12.19 12:52]
+Vamos
+
+Ricardo Mric, [2026.12.19 12:52]
+E premio e nosso
+
+Lisa, [2026.12.19 12:52]
+Bom dia
+
+Lillian, [2026.12.19 12:55]
+Ajudei o meu amigo a comprar o dispositivo T3 com sucesso, e ele juntou-se ao TIMI como parceiro TIMI.
+
+Reji🇧🇷🌹, [2026.12.19 12:55]
+bom dia
+
+djalo1, [2026.12.19 12:56]
+bom dia
+
+Yolanda, [2026.12.19 12:56]
+[ Foto ]
+
+barata, [2026.12.19 12:57]
+Boa tarde!!! E ótimo final de semana 🙏🥰
+
+Ferr.:, [2026.12.19 12:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/76d8a1349996555f2867e8d8b233ce33668203101a16837b2e6826914f77d8d0.png)
+[Contexto 2](../../assets/originals/8437ddf022168942337895c454f47528cc4bcca78b4b4b6c1235c98411b9d9b0.png)
+[Contexto 3](../../assets/originals/a57b525f25eda717dc04702205d7820fce6494cd78d487babaa3b382853d68b0.png)
+[Contexto 4](../../assets/originals/87a4be778c893c43733b89278da72fd69e142faa25b007ba732fdc2bcdb8b507.png)
+[Contexto 5](../../assets/originals/5f8e816cbcc62f10985bb9063018e37bef9c47cdbb3eb202bec4b33ed36a4371.png)
+[Contexto 6](../../assets/originals/ee0ec05118a7a9d1fc57398a5c4e1b8ba444175465fc470a1753bc7ab405b674.png)
+[Contexto 7](../../assets/originals/db52c1ae499abb122b6d2b1a58f5484ac83a296dbe9f79a434064ed7ce59c5cc.png)
+[Contexto 8](../../assets/originals/5cf1a79637738dba67f8611a9cd4e00dfe94940608ed33a8c0184a170e8eced2.png)
+
