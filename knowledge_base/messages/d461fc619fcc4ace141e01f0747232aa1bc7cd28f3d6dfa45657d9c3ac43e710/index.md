@@ -9525,3 +9525,138 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/114505f632ba16d1440810df8ab077b3c399ae9e5fab5cc4dbddf5f9fb286b31.png)
 [Contexto 8](../../assets/originals/594eb89dbe13c4e203fcf8c560ec578137114d39066e0ee016fd30cbb97d55b9.png)
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/657bf1e84fc185679ba98b8246e2e7ebbcb7b9f89437d96f08dea420d721db32.png)
+
+```text
+Yolanda Figueiredo, [2026.12.19 13:12]
+Quem pode enviar o codigo de regaste  ?
+
+sandra, [2026.12.19 13:13]
+Eu sou (Sandra ), e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa:11
+Objetivo do desafio:35
+Tempo do desafio:15 dias 
+Recompensa do desafio:1649€
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Aldegunda, [2026.12.19 13:13]
+[ Foto ]
+
+Aldegunda, [2026.12.19 13:14]
+O meu amigo também tem 7 dias de rendimentos do dispositivo T6 e tornou-se parceiro oficial TIMI. A comissão de convite e a comissão extra de 50%.
+
+João silva, [2026.12.19 13:14]
+boa tarde
+
+Aldegunda, [2026.12.19 13:15]
+[ Foto ]
+
+Dennis Adones, [2026.12.19 13:15]
+BOM DIA A TODOS!
+Olá eu sou o Dennis, tenho o equipamento T3, ontem eu fiz o meu primeiro jantar junto com meu superior, e conseguimos uma parceria com uma loja parceira. Sou muito grato a TIMI pela oportunidade que ela está me dando👏🏾
+
+Dennis Adones, [2026.12.19 13:15]
+[ Foto ]
+
+Aldegunda, [2026.12.19 13:17]
+Olá a todos, sou a Aldegunda. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Nadisonc7, [2026.12.19 13:34]
+bom dia
+
+bruno silva, [2026.12.19 13:35]
+Sem bom dia
+
+Carlos, [2026.12.19 13:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/594eb89dbe13c4e203fcf8c560ec578137114d39066e0ee016fd30cbb97d55b9.png)
+[Contexto 2](../../assets/originals/50c0346c3f9491b86bf3fb0ef730f658bf386060bb5ff080c72bcecf5536ad9d.png)
+[Contexto 3](../../assets/originals/fff43cfb4351154fd90cc100fb085ef6210efb38dda8657bbefa87744f7e2cc8.png)
+[Contexto 4](../../assets/originals/4764d943f12c5afb634b2d67c84e789231b6a6a7afc1296982d0f33f8f5c4823.png)
+[Contexto 5](../../assets/originals/9a5d323a2fdb08ef42fd02742f1e7d9e3926474dcdf77981e202f9fc06531ecd.png)
+[Contexto 6](../../assets/originals/bc88fc6281fb3141d10fad08de4b232175609a8ab6476d81175c7b5f9e49676a.png)
+[Contexto 7](../../assets/originals/e34b4edf188b148490d712a2df13c51e743c68519156cfb6a11000f6c4db40a9.png)
+[Contexto 8](../../assets/originals/657bf1e84fc185679ba98b8246e2e7ebbcb7b9f89437d96f08dea420d721db32.png)
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/f92dc460bca17fe800b37873ef181b980826a1ee59f569031648f84e300fa2a2.png)
+
+```text
+marinho, [2026.12.19 12:29]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.19 12:34]
+bom dia pessoal Timi
+
+silva, [2026.12.19 12:34]
+bom dia
+
+Nuno Rebelo, [2026.12.19 12:49]
+Bom dia e bom fim de semana TIMI'S ✨🪬🍀💫
+
+diego, [2026.12.19 12:50]
+Bom-dia timi
+
+Braz, [2026.12.19 12:51]
+😉
+
+Ferr.:, [2026.12.19 12:58]
+[ Foto ]
+
+Carlos, [2026.12.19 13:03]
+[ Foto ]
+
+Ferreira, [2026.12.19 13:06]
+Bom dia
+
+Sandra de Sá Pereira, [2026.12.19 13:09]
+[ Foto ]
+
+Yolanda Figueiredo, [2026.12.19 13:11]
+Boa tarde
+
+Yolanda Figueiredo, [2026.12.19 13:12]
+Quem pode enviar o codigo de regaste  ?
+
+sandra, [2026.12.19 13:13]
+Eu sou (Sandra ), e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa:11
+Objetivo do desafio:35
+Tempo do desafio:15 dias 
+Recompensa do desafio:1649€
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Aldegunda, [2026.12.19 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/657bf1e84fc185679ba98b8246e2e7ebbcb7b9f89437d96f08dea420d721db32.png)
+[Contexto 2](../../assets/originals/4d77907b50e050e9de60e9c7bf008f546e8ccb1cbe8c407edd04a5f59cfd8e14.png)
+[Contexto 3](../../assets/originals/b52cbbbdfd5508cf061fd0a511bc4f031b24e1976e20e544e9465d7a42402358.png)
+[Contexto 4](../../assets/originals/4a51e767f3096c7d3091cb44dc330b78d2d69086debbdfc5c36cebad576e82d9.png)
+[Contexto 5](../../assets/originals/cf09145663515803e74f42cb8b91e829b2e97ff8d155c39eaa75f5bcb94a9da9.png)
+[Contexto 6](../../assets/originals/2104323f8c95062dc4048762fb0492e3dfb14ca63f46db4744d83cfcee12c1e3.png)
+[Contexto 7](../../assets/originals/a6c2c62e8200e0e9e89337852fb041547386a3af6c0519bfbbbb2d403ef22562.png)
+[Contexto 8](../../assets/originals/f92dc460bca17fe800b37873ef181b980826a1ee59f569031648f84e300fa2a2.png)
+
