@@ -788,3 +788,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dd68db6c159cc9a47f30029123ea9aee36ce64b1b26ba44abb52ed3cff06bfa3.png)
 [Contexto 8](../../assets/originals/8af0c6c287acfa78c34140cb024655ac65797f224f13e1027537aa9f3346ad78.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/e214dc4040053ba1ae85b5f9ad5aada6abff604a9db38fdc8e8b52cadb5cb3f3.png)
+
+```text
+John ferreira, [2026.12.19 21:02]
+Ok
+
+carlos, [2026.12.19 21:03]
+ok
+
+Sara, [2026.12.19 21:03]
+boa noite
+
+Guilherme, [2026.12.19 21:03]
+[ Foto ]
+
+Edgar, [2026.12.19 21:03]
+[ Foto ]
+
+Maicon, [2026.12.19 21:03]
+boa noite
+
+correia, [2026.12.19 21:04]
+[ Foto ]
+
+Natalie, [2026.12.19 21:04]
+[ Vídeo ]
+
+Natalie, [2026.12.19 21:04]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+Tatss, [2026.12.19 21:04]
+Presente
+
+Carol, [2026.12.19 21:07]
+Quando entrei havia muita informação e estava espalhada por todo o lado por isso decidi fazer um guia para me ajudar a estudar a informação e a ter tudo à mão.
+
+Eu vou tentar partilhas todas as semanas pelo menos porque há sempre gente nova no grupo que pode não conhecer o manual 😊😊
+
+E podem guardar nos favoritos para quando tiveres alguém novo na equipa, podem partilhar logo o ficheiro com eles! 😉😉
+
+Carol, [2026.12.19 21:07]
+[ Arquivo : Manual Timi.pdf ]
+
+Kfks, [2026.12.19 21:07]
+[ Foto ]
+
+fofa, [2026.12.19 21:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ae11916c7a854e9f1dbb331e7c9058f7f6519b26b2fd59d09626d8f4828e09e.png)
+[Contexto 2](../../assets/originals/efb33538a1cf8c58f7550f09b8f818cd1275d64c3d3693a13ac1d97ff970b392.png)
+[Contexto 3](../../assets/originals/76cda11150b8822bf1c1a79745b85506e56d0bbe6411486adfe26eac36737d2d.png)
+[Contexto 4](../../assets/originals/cee47d40c360ef7bde18ca00ea5b06b0694a70f71d71124454d22fa98ee861e4.png)
+[Contexto 5](../../assets/originals/16576e56f1a8755da6423c9eda1fbcc2d4f6ec126a17f57c7b2cd0d06b7f32ef.png)
+[Contexto 6](../../assets/originals/930eea202aba655c78e04b89f7b5e16afbb94c49fedcb35eaf834a932acca3e6.png)
+[Contexto 7](../../assets/originals/907632142dd2c3ace47189fbbae1c60bd85ddea4675ad43d34d0b7c04df8664a.png)
+[Contexto 8](../../assets/originals/e214dc4040053ba1ae85b5f9ad5aada6abff604a9db38fdc8e8b52cadb5cb3f3.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/9629ce1733d64d5f5b99f095159f4bfb2ad5ef4b6a6c7682718d9ce86418314b.png)
+
+```text
+Balde, [2026.12.19 21:01]
+Boa noite gentes
+
+Angela Sousa, [2026.12.19 21:01]
+[ Foto ]
+
+David, [2026.12.19 21:01]
+Boa noite
+
+Gloria, [2026.12.19 21:01]
+aqui
+
+Guilherme, [2026.12.19 21:01]
+[ Foto ]
+
+Fénix Infinity, [2026.12.19 21:01]
+[ Foto ]
+
+roxana montes, [2026.12.19 21:02]
+Presente
+
+Tkapa, [2026.12.19 21:02]
+[ Foto ]
+
+João Olívio, [2026.12.19 21:02]
+boa noite
+
+Carlos Oliveira, [2026.12.19 21:02]
+presente
+
+John ferreira, [2026.12.19 21:02]
+Ok
+
+carlos, [2026.12.19 21:03]
+ok
+
+Sara, [2026.12.19 21:03]
+boa noite
+
+Guilherme, [2026.12.19 21:03]
+[ Foto ]
+
+Edgar, [2026.12.19 21:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e594ac81da809f2cfcb7ad822f5e6bed7a651a56897d5be3b46fe1b1f817711b.png)
+[Contexto 2](../../assets/originals/55446de3c08cfeb711a61e82966c6e2f0c750fd9f08290f5193e228d5d2b11d7.png)
+[Contexto 3](../../assets/originals/614a3dc24ee2ec9066dd214a11f2c67985b0f850fc554e996fe9ed5ba7ebd004.png)
+[Contexto 4](../../assets/originals/8348dfb43ca1dd65ea5bf35ab1c9b82f2a56b02a997e5eb5b6ccdd55fb7c220a.png)
+[Contexto 5](../../assets/originals/2562f1411f876e37d70c1cbaed77d9feda2cc21672a2ee5a5a2c872f11c6da69.png)
+[Contexto 6](../../assets/originals/f5ee19cabadb96844a1e89a1b3beaf887667d94aac423382a5fd1203bddda9b0.png)
+[Contexto 7](../../assets/originals/7b433347bd2ca8435650872e235aeb4eb69bb24a4ac50c20099682ee2007c0ab.png)
+[Contexto 8](../../assets/originals/9629ce1733d64d5f5b99f095159f4bfb2ad5ef4b6a6c7682718d9ce86418314b.png)
+
