@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "scan_key": "499ae588412029eb4a9921edf503a87c4043940a68a30418c215c818e70b89f9",
+  "channel": "Grupo de Recompensas por Objetivos 1",
+  "target_date": "2026-12-19",
+  "scan_since": "2026-12-19",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "traversal_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-20T06:48:35.141687",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura por lotes em curso",
+    "hashes": [],
+    "native_dates": [
+      "2026-10-08",
+      "2026-10-20"
+    ],
+    "continuity_confirmed_pairs": 0,
+    "text_source": "bonchat_native_copy",
+    "acquisition_mode": "native_selection_batch_v1"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "dfb95a9ddb9c69a644331ceb49725c26dfb4c44879bbbd43bc17a30b27ff3a18",
+      "file": "blocks/dfb95a9ddb9c69a644331ceb49725c26dfb4c44879bbbd43bc17a30b27ff3a18.json",
+      "raw_sha256": "01ab458f4bb3156fc222d73c2fec9949dcdf7cbbf57aeffd6d77a225d164c331",
+      "frame_hash": "424bf953621b9f776ada202879131e5f0c275cb792ccf97b304736cfbf6e95bd",
+      "context_frames": [
+        "424bf953621b9f776ada202879131e5f0c275cb792ccf97b304736cfbf6e95bd"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "424bf953621b9f776ada202879131e5f0c275cb792ccf97b304736cfbf6e95bd",
+      "original_sha256": "a2e91beaf0295f629e3d5caf95553309112eb8df8f702855639b8cd8638d8af1",
+      "image": "knowledge_base/assets/originals/a2e91beaf0295f629e3d5caf95553309112eb8df8f702855639b8cd8638d8af1.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "normal_message_copy_complete": false,
+  "complete_with_asset_exceptions": false
+}
