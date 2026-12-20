@@ -9054,3 +9054,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/07156345b53a8067aade09d71ff47170a1ed742d25782374994e9e54defc1475.png)
 [Contexto 8](../../assets/originals/ad9966eb51b4baa23f57ea9dcb67c02af88d3c5dc0279d7f23154b8fae933a5e.png)
 
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/d4ecfbecb1dfc83a46f4746a2cf931cdab6c3951cbe3ee3cbf167848978d966a.png)
+
+```text
+ss, [2026.12.19 10:23]
+[ Foto ]
+
+Paulinho Couto, [2026.12.19 10:23]
+Não te preocupes se o teu levantamento é de quartafeira então vais recebê-lo depois das 22 horas de segunda-feira
+
+TIMI, [2026.12.19 10:24]
+[ Vídeo ]
+
+TIMI, [2026.12.19 10:24]
+🎉🎉🎉O parceiro da equipa do Alexey concluiu o desafio: a equipa passou de 35 para 70 pessoas. Depois de atingir o objetivo, o Alexey recompensou-o com um iPhone 18.
+
+Esperamos que todos possam aprender com ele e definir o seu próprio plano de desafio, para ganhar os presentes de que gostam.
+
+Miguel Santos, [2026.12.19 10:25]
+Cada levantamento tem de esperar mais de 72 horas para ser recebido se o teu levantamento for de quarta-feira então será recebido depois das 22 horas de segunda-feira porque o fim de semana não é dia útil por isso não conta
+
+Abreu, [2026.12.19 10:25]
+[ Foto ]
+
+Abreu, [2026.12.19 10:25]
+Mais um levantamento bem sucedido
+
+Miguel Santos, [2026.12.19 10:25]
+[ Vídeo ]
+
+ss, [2026.12.19 10:26]
+Olá a todos, sou a ss. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Miguel Santos, [2026.12.19 10:27]
+[ Vídeo ]
+
+REMO, [2026.12.19 10:27]
+bom dia
+
+Célia, [2026.12.19 10:29]
+Obrigado a todos pela ajuda eu nunca consigo lembrarme do horário do levantamento
+
+Paulinho Couto, [2026.12.19 10:32]
+De nada ficamos todos muito contentes por te poder ajudar
+
+Amadeu, [2026.12.19 10:32]
+Bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad9966eb51b4baa23f57ea9dcb67c02af88d3c5dc0279d7f23154b8fae933a5e.png)
+[Contexto 2](../../assets/originals/2c7b5de63935c4d95f52e59e11f10a3639290c4a34d4544241d931dd62f04306.png)
+[Contexto 3](../../assets/originals/27416ce3b9d58976cfaa211828f2c0f3daebcca2120f1ef56bb6109036868c9b.png)
+[Contexto 4](../../assets/originals/40f229ce1aa2d8634b8af0e724104a31cbd1fb67fd6c92346d014eb68407db2c.png)
+[Contexto 5](../../assets/originals/a57e6e85b840923e69af5d2e5fc6e5efea6abb2234f247850c07f57316b7fab7.png)
+[Contexto 6](../../assets/originals/5a7b2d05aa992b0872c28eba42efbad6ff23dd93746e450e6f84a3afb9e5d61d.png)
+[Contexto 7](../../assets/originals/52e4a806a6519d1f35ac46d344eefb49ae4a6dfd67905cb940c61f42e17c2e56.png)
+[Contexto 8](../../assets/originals/d4ecfbecb1dfc83a46f4746a2cf931cdab6c3951cbe3ee3cbf167848978d966a.png)
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/eba3a5c5e30d51668b50d09a172cc437a2ca753db73988d18153b7fd61bc5c89.png)
+
+```text
+Paulinho Couto, [2026.12.19 10:19]
+[ Foto ]
+
+Paulinho Couto, [2026.12.19 10:19]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Túlio Vaz, [2026.12.19 10:21]
+@Carlos Parabéns à tua equipa pelo novo membro 👏🏻👏🏻
+
+ss, [2026.12.19 10:21]
+[ Foto ]
+
+Célia, [2026.12.19 10:22]
+Alguém sabe quando é que o levantamento de quarta-feira será recebido
+
+Ferr.:, [2026.12.19 10:22]
+Geralmente são 72 horas
+
+ss, [2026.12.19 10:22]
+A comissão de convite e a comissão extra de 50% já foram recebidas. O meu amigo também tem 7 dias de rendimentos do dispositivo T6 e tornou-se parceiro oficial TIMI.
+
+ss, [2026.12.19 10:23]
+[ Foto ]
+
+Paulinho Couto, [2026.12.19 10:23]
+Não te preocupes se o teu levantamento é de quartafeira então vais recebê-lo depois das 22 horas de segunda-feira
+
+TIMI, [2026.12.19 10:24]
+[ Vídeo ]
+
+TIMI, [2026.12.19 10:24]
+🎉🎉🎉O parceiro da equipa do Alexey concluiu o desafio: a equipa passou de 35 para 70 pessoas. Depois de atingir o objetivo, o Alexey recompensou-o com um iPhone 18.
+
+Esperamos que todos possam aprender com ele e definir o seu próprio plano de desafio, para ganhar os presentes de que gostam.
+
+Miguel Santos, [2026.12.19 10:25]
+Cada levantamento tem de esperar mais de 72 horas para ser recebido se o teu levantamento for de quarta-feira então será recebido depois das 22 horas de segunda-feira porque o fim de semana não é dia útil por isso não conta
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4ecfbecb1dfc83a46f4746a2cf931cdab6c3951cbe3ee3cbf167848978d966a.png)
+[Contexto 2](../../assets/originals/baa51260f1bf21dbaada1929f4fd9a52a8762fdec764fbbf3a8ec8489d2f0c19.png)
+[Contexto 3](../../assets/originals/92c36b9cb9aa1414b1834eb99e2699784b8d2cf7889f9e4b38324a4cd6e8fd33.png)
+[Contexto 4](../../assets/originals/b39e248864bf086e2e5c2319fe56a5687715118753f6355fd970736c4ca0e982.png)
+[Contexto 5](../../assets/originals/d1eb8938a4ee2d5b1b5c6f9e92c209e1559c5281920cef702629f307f2fd38ff.png)
+[Contexto 6](../../assets/originals/0b2fae7966b0155a0fd790114b6eebd492bef7b7f9f641c45d921dd3be9f8df0.png)
+[Contexto 7](../../assets/originals/75122ca2515312e0720de191e7f295ea8a76d8d6811d2050e28fc9f29a4bc608.png)
+[Contexto 8](../../assets/originals/eba3a5c5e30d51668b50d09a172cc437a2ca753db73988d18153b7fd61bc5c89.png)
+
