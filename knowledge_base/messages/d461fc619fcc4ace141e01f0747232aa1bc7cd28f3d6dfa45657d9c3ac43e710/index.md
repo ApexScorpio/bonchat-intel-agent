@@ -2630,3 +2630,197 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/715b18f3e947fee6c584c8a0638498d0dc991593af3c9457af03eefb81e567cb.png)
 [Contexto 8](../../assets/originals/14f33dd16f23209a7d1a6dff30047e7283da656df0e1c89db722c30741162abc.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/50923ea87c47edb653609218b389aa9c9b5a56d064010f5991485133bf64cd79.png)
+
+```text
+Arlinda, [2026.12.19 21:26]
+Apelido
+
+Rhayssa, [2026.12.19 21:26]
+Ananás
+
+Carlos, [2026.12.19 21:26]
+MAMON
+
+pereira, [2026.12.19 21:26]
+Abacaxi 🫩
+
+Salomé, [2026.12.19 21:26]
+🤣🤣🤣🍍🍍
+
+Gisele, [2026.12.19 21:26]
+abacaxi
+
+Guilherme silva, [2026.12.19 21:27]
+nome
+
+carolina, [2026.12.19 21:27]
+Abacaxi
+
+carla, [2026.12.19 21:27]
+Nome
+
+mimi, [2026.12.19 21:27]
+Nome
+
+Marco, [2026.12.19 21:27]
+O que é que quanto menos buracos tem, mais roto está
+
+Sandra sousa, [2026.12.19 21:27]
+abacaxi 🍍
+
+maria quintinhas, [2026.12.19 21:27]
+esta fruta qual e
+
+Sara, [2026.12.19 21:27]
+abacaxi
+
+Francisca Neto, [2026.12.19 21:27]
+cebola
+
+Richar, [2026.12.19 21:27]
+🫵
+
+Denis Cabral, [2026.12.19 21:27]
+[ Foto ]
+
+Manuel Duarte, [2026.12.19 21:27]
+rede
+
+António Matias, [2026.12.19 21:27]
+nome
+
+Leonor, [2026.12.19 21:27]
+Nome
+
+thiagopetrucci, [2026.12.19 21:27]
+Fizeste um otimo trabalho 😄😄
+
+jociel soares, [2026.12.19 21:27]
+abacaxi
+
+Andrea Bispo, [2026.12.19 21:27]
+Maracuja?
+
+carla, [2026.12.19 21:27]
+Abacaxi
+
+Sara, [2026.12.19 21:27]
+nome
+
+Vanessa Cardoso, [2026.12.19 21:27]
+rede
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf3119e28a27e1510123283408207ed5c32d649e1d824f7499278ddc4cfe037a.png)
+[Contexto 2](../../assets/originals/1cc70444402af27f6fd185dedfd13f589adf718c0c3b2eef780d7434abae1710.png)
+[Contexto 3](../../assets/originals/5061f4ba1aa9ac343703cc8679ffad69212843b0b01a04d4b1ad3816294d017b.png)
+[Contexto 4](../../assets/originals/dd8dad28a966d72b55e5938849ef2ae2d9b63a5ad0d535c67957ebf275135892.png)
+[Contexto 5](../../assets/originals/25c3176ed05dd0704ccfe332ad1f0d9687e093c2892b73a57dee04abcab89ca6.png)
+[Contexto 6](../../assets/originals/c323244bd0e5c9cbe2ea4e59db6df799d307d413c0965ad409f71f279517f38f.png)
+[Contexto 7](../../assets/originals/38adfcc6c7222c836de2d8f5ed277bbf71a7c97503a62343faa00e55d01754a7.png)
+[Contexto 8](../../assets/originals/50923ea87c47edb653609218b389aa9c9b5a56d064010f5991485133bf64cd79.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/6b8a742ccf82c5632b3485c82336dc39f0fb48763333e3d71968c5787b79a1b3.png)
+
+```text
+cintia cortes, [2026.12.19 21:26]
+[ Foto ]
+
+Ligia, [2026.12.19 21:26]
+abacaxi
+
+Richar, [2026.12.19 21:26]
+[ Foto ]
+
+Angela Sousa, [2026.12.19 21:26]
+Abacaxi
+
+pereira, [2026.12.19 21:26]
+Ana Ali
+
+Manuel Duarte, [2026.12.19 21:26]
+ananás
+
+Marlon BRASIL, [2026.12.19 21:26]
+abacaxi
+
+Lorenzo, [2026.12.19 21:26]
+piña
+
+Theodore, [2026.12.19 21:26]
+Avião.
+
+maria quintinhas, [2026.12.19 21:26]
+[ Foto ]
+
+Laura, [2026.12.19 21:26]
+ananás
+
+Jacyra Sebastião, [2026.12.19 21:26]
+Ananás
+
+Leandro, [2026.12.19 21:26]
+abacaxi
+
+Francisca Neto, [2026.12.19 21:26]
+ananas
+
+Vanessa Cardoso, [2026.12.19 21:26]
+ananás
+
+cintia cortes, [2026.12.19 21:26]
+Que fruta Theodore ?
+
+Jacqueline, [2026.12.19 21:26]
+Abacaxi
+
+seven, [2026.12.19 21:26]
+abacaxi
+
+Andrea Bispo, [2026.12.19 21:26]
+Abacaxi.
+
+Sara, [2026.12.19 21:26]
+ananas
+
+Dulce, [2026.12.19 21:26]
+Ananás
+
+Arlinda, [2026.12.19 21:26]
+Apelido
+
+Rhayssa, [2026.12.19 21:26]
+Ananás
+
+Carlos, [2026.12.19 21:26]
+MAMON
+
+pereira, [2026.12.19 21:26]
+Abacaxi 🫩
+
+Salomé, [2026.12.19 21:26]
+🤣🤣🤣🍍🍍
+
+Gisele, [2026.12.19 21:26]
+abacaxi
+
+Guilherme silva, [2026.12.19 21:27]
+nome
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e7d6c9996ceb8f695313470a53a0a5df732d9597a3bc996a76be8432cd9faf4.png)
+[Contexto 2](../../assets/originals/6424f97217c9126cf30085926238de3eee56823d10fce8aa1b41288a3c5ecdea.png)
+[Contexto 3](../../assets/originals/ff768c770f32e50fee994c42bf21af3bf7beee52e4568bba6c201ceb7a24abb5.png)
+[Contexto 4](../../assets/originals/f9a6aa2c6137a9dc6e80621ca3a1a5ee10e1ea3b9225039723a78b6c3cf823f8.png)
+[Contexto 5](../../assets/originals/f7d8b91776194b5f8907109f4e6f6d16eba60cd7f2db9ca07b278ff936eae25d.png)
+[Contexto 6](../../assets/originals/5d39c56ab0cf30c9e2fc3f5dca6e2d9dcbb5e3761d94b6beff9cf00aaf94936f.png)
+[Contexto 7](../../assets/originals/cc5939ce044974dd962eedc172a1544b66e5e1c65fca67647455ec8d5f031b74.png)
+[Contexto 8](../../assets/originals/6b8a742ccf82c5632b3485c82336dc39f0fb48763333e3d71968c5787b79a1b3.png)
+
