@@ -7628,3 +7628,144 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a2d1a63af0bd201edd9c136ffcdd75c204dbe48608f637b974d7c42bc0d2dc30.png)
 [Contexto 8](../../assets/originals/aa8267e803c00a9ea401bc5c6986f4f73e7c7c9fd5aaa7cc77d4c0571dd9a13a.png)
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/b569b53d16fbbfd225c85e53f36cebaadfea4510891d1a3347579f7508c0e2a3.png)
+
+```text
+TIMI--NO.08, [2026.12.19 12:28]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore!
+
+O Joaquim recrutou com sucesso 5 novos membros num só dia que escolheram o dispositivo T4, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+sirlene, [2026.12.19 12:29]
+bom dia Alexey!  conte comigo pra receber seu prêmio 👏🏻👏🏻👏🏻
+
+Suyanne, [2026.12.19 12:32]
+bom dia Alexey!  conte comigo pra receber seu prêmio 👏🏻👏🏻👏🏻
+
+Miguel Santos, [2026.12.19 12:32]
+[ Foto ]
+
+Miguel Santos, [2026.12.19 12:32]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+silva, [2026.12.19 12:33]
+bom dia
+
+Gênero da Cruz, [2026.12.19 12:33]
+bom dia pessoal Timi
+
+TIMI--NO.08, [2026.12.19 12:34]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 12:34]
+🎉 Boas notícias! Boas notícias! Boas notícias!
+
+Os capacetes de ciclismo TIMI já estão oficialmente à venda em loja física! 🚴
+
+📍 Endereço da loja física: R. Dr. Quina Ferreira, 3850-273 Albergaria-a-Velha
+
+Endereço Google: https://maps.app.goo.gl/HU6DWc9aveRqGSTaA?g_st=atm
+
+Convidamos os parceiros interessados a visitar a loja física para conhecer e comprar. Use o capacete corretamente para pedalar com mais tranquilidade!
+
+Dafne Dantas, [2026.12.19 12:34]
+[ Foto ]
+
+Almeida, [2026.12.19 12:35]
+Bom dia a todos
+
+Ribeiro, [2026.12.19 12:37]
+Olá a todos! Sou o E R
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite SS!
+
+Já acumulei um total de 1000 USDT em recompensas do Plano de Crescimento Elite SS.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite SS.
+
+💰 **Total de recompensas recebidas: 912.5 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/314fc1af54f175098a49c28c2b7f50543bcb9b13a9275ee2a1bdc0aaac5865a8.png)
+[Contexto 2](../../assets/originals/8cccbbebec51d304a69507962c2e63f7aadfe51525b94435ea8b975b88d5ac9a.png)
+[Contexto 3](../../assets/originals/37cdd0c5528d318ed565d281d11a3350918020125ecd012b43c65b13ad485d0b.png)
+[Contexto 4](../../assets/originals/8f07af2796233e32aecb18f658c6e2ec3ef534c0f70aa99d5ee7601d19d05794.png)
+[Contexto 5](../../assets/originals/8ab833e225f4374ffa7dec28b3942a6d34386511701b2f53730345c0d0c32159.png)
+[Contexto 6](../../assets/originals/f582484fa30cb68c22ef1f4669322716b63af52d22723654faa97bbeca8711f5.png)
+[Contexto 7](../../assets/originals/06600044a190b82c9304f4c061ff84393af05202d9416ec31e8f2c58dee8bf95.png)
+[Contexto 8](../../assets/originals/b569b53d16fbbfd225c85e53f36cebaadfea4510891d1a3347579f7508c0e2a3.png)
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/dd95a9f65c6d74c07e847494feb5591b9e324e3d3c0fd2f9b8261715d7f5ca0a.png)
+
+```text
+Fernando, [2026.12.19 12:19]
+[ Foto ]
+
+mariocosta, [2026.12.19 12:19]
+Apoio o gestor James Vick, para conquistar o prémio de Melhor Gestor do Ano!.
+
+Soares, [2026.12.19 12:20]
+[ Foto ]
+
+Soares, [2026.12.19 12:22]
+Apoio o gestor Alexey, para conquistar o prêmio de Melhor Gestor do Ano!
+
+Ediney007, [2026.12.19 12:23]
+boa tarde
+
+Wilson, [2026.12.19 12:25]
+Alguém pode me ajudar.fiquei sem internet pois estou na estrada, em viagem,  e não consegui o código para fazer a bicicleta andar
+
+Freitas, [2026.12.19 12:25]
+Hoje os equipamentos não rolam.
+
+Miguel Santos, [2026.12.19 12:26]
+Hoje é fim de semana e não há código para ativar o dispositivo
+
+Wilson, [2026.12.19 12:26]
+Ok. Muito obrigado. Pensei que hoje é sexta. Rsrsrs
+
+Ciso, [2026.12.19 12:27]
+boa tarde
+
+TIMI--NO.08, [2026.12.19 12:28]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.19 12:28]
+🎉 Parabéns ao excelente parceiro Joaquim, da equipa do gestor Theodore!
+
+O Joaquim recrutou com sucesso 5 novos membros num só dia que escolheram o dispositivo T4, obtendo um total acumulado de 2 175 USDT em recompensas! 👏
+
+Esperamos que mais parceiros aprendam proativamente e, ao ajudarem os novos parceiros a conhecer o projeto, melhorem continuamente as suas capacidades de gestão e comunicação de equipa, criando em conjunto melhores resultados! 💪❤️
+
+sirlene, [2026.12.19 12:29]
+bom dia Alexey!  conte comigo pra receber seu prêmio 👏🏻👏🏻👏🏻
+
+Suyanne, [2026.12.19 12:32]
+bom dia Alexey!  conte comigo pra receber seu prêmio 👏🏻👏🏻👏🏻
+
+Miguel Santos, [2026.12.19 12:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b569b53d16fbbfd225c85e53f36cebaadfea4510891d1a3347579f7508c0e2a3.png)
+[Contexto 2](../../assets/originals/97ec271003161b653098277906361a74e0dd10906a7931cb29e389bf07a930b9.png)
+[Contexto 3](../../assets/originals/fd3d3b093f4d6caa252eb49b777bbccb94077adc290ed516df7c21fcd40604a1.png)
+[Contexto 4](../../assets/originals/9ad13d3b633fcc7ffacd6f66a48943b32da6f0b541637a791b33da23d51d9f54.png)
+[Contexto 5](../../assets/originals/4e66444d2d2a29335a868b8a072a45fc193c8914a96e8922392e2bfd2e6e1f6e.png)
+[Contexto 6](../../assets/originals/5d45c28accfd877463f63fe9163877b48e760adb689c376361c0e646e9e68e6a.png)
+[Contexto 7](../../assets/originals/73062632a4fe0ff7be3da9305ab17373714102b529339fb21415761c87be05af.png)
+[Contexto 8](../../assets/originals/dd95a9f65c6d74c07e847494feb5591b9e324e3d3c0fd2f9b8261715d7f5ca0a.png)
+
