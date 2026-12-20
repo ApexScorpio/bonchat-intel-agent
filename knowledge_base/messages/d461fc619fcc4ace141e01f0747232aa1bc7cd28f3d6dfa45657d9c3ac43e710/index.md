@@ -8279,3 +8279,159 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/67fe6e7ff53d2bde7ff9264387fc924f1f86ee627de3b3ad4d482989bb3230c2.png)
 [Contexto 8](../../assets/originals/853e5b0486a5d6f04822dbc16aad12e7f40825b6c3df8dcb8c255fab6c784ed3.png)
 
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/455c1870add8bb319d70b3eab83a18eb5cdee58c41ea31114ae7eda54f7c5c9a.png)
+
+```text
+Pedro Tomas, [2026.12.19 19:30]
+[ Foto ]
+
+Pedro Tomas, [2026.12.19 19:30]
+[ Foto ]
+
+Pedro Tomas, [2026.12.19 19:30]
+Olá a todos! Sou a Pedro Tomás.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigado ao meu Líder Santiago e gestor Theodore! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI Mall — Administrador, [2026.12.19 19:44]
+🚀🚀🚀 Atenção, parceiros: faltam 15 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+TIMI Mall — Administrador, [2026.12.19 19:54]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+verogarcias, [2026.12.19 19:55]
+Estou me prepared
+
+TIMI Mall — Administrador, [2026.12.19 19:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+Ediney007, [2026.12.19 20:02]
+boa noite
+
+Sandra Filipa, [2026.12.19 20:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/853e5b0486a5d6f04822dbc16aad12e7f40825b6c3df8dcb8c255fab6c784ed3.png)
+[Contexto 2](../../assets/originals/3e4226e0d5a3843c2fa1df2a6aa6e2d2707460930a1d9a7c24accdfa500a02af.png)
+[Contexto 3](../../assets/originals/52cfd02d3bfc378b95e0aa1baf207cfc8a4664d1660985c807b955a7ad91ac96.png)
+[Contexto 4](../../assets/originals/1d1f251a84be4a346f62669c60710a7f8b21371b995fc1ed4dcc71d21d70ef66.png)
+[Contexto 5](../../assets/originals/c26395678aba6ef13343a774b8d345414f65e5bbec8d562155ed5bf3c6dd72e6.png)
+[Contexto 6](../../assets/originals/84d00a810e2614e2632c984f498a3c7b7a18ba4384d24ec3f2bf250180fe29fb.png)
+[Contexto 7](../../assets/originals/31402f991f840bc9c7d5da6eda37e329ea6e20a6f4438c3e23c5f945e8f4034d.png)
+[Contexto 8](../../assets/originals/455c1870add8bb319d70b3eab83a18eb5cdee58c41ea31114ae7eda54f7c5c9a.png)
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/51aee6beeab860d78f1acae2cccc7d6063644a31c1dced446cde7b7376f7a21c.png)
+
+```text
+Sandra Filipa, [2026.12.19 19:19]
+[ Foto ]
+
+Sandra Filipa, [2026.12.19 19:21]
+Convidei o meu colega a comprar o dispositivo T5 e a juntar-se ao TIMI, e ele ainda recebeu 7 dias de rendimentos do dispositivo T6. O meu amigo ficou muito contente, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+Sandra Filipa, [2026.12.19 19:24]
+[ Foto ]
+
+Sandra Filipa, [2026.12.19 19:25]
+Olá a todos, sou a Sandra Filipa. Acabei de convidar 1 colega para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu colega recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Andrea Bispo, [2026.12.19 19:28]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.19 19:29]
+🚀🚀🚀 Atenção, parceiros: faltam 30 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Pedro Tomas, [2026.12.19 19:30]
+[ Foto ]
+
+Pedro Tomas, [2026.12.19 19:30]
+[ Foto ]
+
+Pedro Tomas, [2026.12.19 19:30]
+Olá a todos! Sou a Pedro Tomás.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigado ao meu Líder Santiago e gestor Theodore! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/455c1870add8bb319d70b3eab83a18eb5cdee58c41ea31114ae7eda54f7c5c9a.png)
+[Contexto 2](../../assets/originals/3a697505b3f4fd391e3f383416dc38e4ff294efdc0117c25a5436f9b3f90aa06.png)
+[Contexto 3](../../assets/originals/7750f608e83741b91318a223311bb6b2df41a9201d7beaadde66470b501e264a.png)
+[Contexto 4](../../assets/originals/809cebffbb0a2fe51208f05c181e78bdb4e93782b9eb46b1f768c1b5fe9504f3.png)
+[Contexto 5](../../assets/originals/7211f387a6710c300ae49492acc3f5e114b3948096f2cff0f11af9247079567e.png)
+[Contexto 6](../../assets/originals/1aade21b624adb1789e40961f8f52d9a4fb917384d44471ab3682461fef58219.png)
+[Contexto 7](../../assets/originals/284e8d68f9270d6f5eb2f9ec38ab599b9d813d05e7e7a268077a97027189bf3b.png)
+[Contexto 8](../../assets/originals/51aee6beeab860d78f1acae2cccc7d6063644a31c1dced446cde7b7376f7a21c.png)
+
