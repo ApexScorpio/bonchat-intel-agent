@@ -7251,3 +7251,208 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/f997998ad65df9704696870ae6ccb8e0e53a1d976aea16b3e1a97a31d6bf3c24.png)
 [Contexto 2](../../assets/originals/22b1d015e9c8fb69e11cb4d600e110b7d2196de45a2c1fdd9f8f92e95e5d2353.png)
 
+## Bloco 320
+
+[Imagem de contexto](../../assets/originals/e0fa2fe610cfceff23053f35da49e32d5a2b0093b4dcd8f8baa7be50df467e7b.png)
+
+```text
+Ana, [2026.12.21 16:17]
+0.37 obrigado 🙏
+
+Alberto, [2026.12.21 16:17]
+[ Foto ]
+
+Simoes1974, [2026.12.21 16:17]
+[ Arquivo : Screenshot_20261221_161659_Facebook.jpg ]
+
+Eduardo, [2026.12.21 16:17]
+ok
+
+MayaCesar, [2026.12.21 16:17]
+obrigado timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/22b1d015e9c8fb69e11cb4d600e110b7d2196de45a2c1fdd9f8f92e95e5d2353.png)
+[Contexto 2](../../assets/originals/e0fa2fe610cfceff23053f35da49e32d5a2b0093b4dcd8f8baa7be50df467e7b.png)
+
+## Bloco 321
+
+[Imagem de contexto](../../assets/originals/3c64b9fbe9218e6ecf3ccd3e6d04b54d931b13a0519d7d31b33867eb03be238a.png)
+
+```text
+Hugo Costa, [2026.12.21 16:16]
+[ Foto ]
+
+Fernandes, [2026.12.21 16:17]
+eu ganhei ta certo nao é
+
+Luziene Araújo, [2026.12.21 16:17]
+1.49 obrigado
+
+nunes, [2026.12.21 16:17]
+Boa tarde pessoal temos chegar longe neste negócio fantástico
+
+Ana, [2026.12.21 16:17]
+0.37 obrigado 🙏
+
+Alberto, [2026.12.21 16:17]
+[ Foto ]
+
+Simoes1974, [2026.12.21 16:17]
+[ Arquivo : Screenshot_20261221_161659_Facebook.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e0fa2fe610cfceff23053f35da49e32d5a2b0093b4dcd8f8baa7be50df467e7b.png)
+[Contexto 2](../../assets/originals/3c64b9fbe9218e6ecf3ccd3e6d04b54d931b13a0519d7d31b33867eb03be238a.png)
+
+## Bloco 322
+
+[Imagem de contexto](../../assets/originals/b10c13d9558d9497209dd78b309fb0809d9d150ea422179f9d128a3815e5ff17.png)
+
+```text
+Hugo Costa, [2026.12.21 16:16]
+[ Foto ]
+
+Fernandes, [2026.12.21 16:17]
+eu ganhei ta certo nao é
+
+Luziene Araújo, [2026.12.21 16:17]
+1.49 obrigado
+
+nunes, [2026.12.21 16:17]
+Boa tarde pessoal temos chegar longe neste negócio fantástico
+
+Ana, [2026.12.21 16:17]
+0.37 obrigado 🙏
+
+Alberto, [2026.12.21 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c64b9fbe9218e6ecf3ccd3e6d04b54d931b13a0519d7d31b33867eb03be238a.png)
+[Contexto 2](../../assets/originals/b10c13d9558d9497209dd78b309fb0809d9d150ea422179f9d128a3815e5ff17.png)
+
+## Bloco 323
+
+[Imagem de contexto](../../assets/originals/7c08979c03846cdc41c7f88b791e2e3379dc954542d7878566301e543b111423.png)
+
+```text
+Hugo Costa, [2026.12.21 16:16]
+[ Foto ]
+
+Fernandes, [2026.12.21 16:17]
+eu ganhei ta certo nao é
+
+Luziene Araújo, [2026.12.21 16:17]
+1.49 obrigado
+
+nunes, [2026.12.21 16:17]
+Boa tarde pessoal temos chegar longe neste negócio fantástico
+
+Ana, [2026.12.21 16:17]
+0.37 obrigado 🙏
+
+Alberto, [2026.12.21 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b10c13d9558d9497209dd78b309fb0809d9d150ea422179f9d128a3815e5ff17.png)
+[Contexto 2](../../assets/originals/7c08979c03846cdc41c7f88b791e2e3379dc954542d7878566301e543b111423.png)
+
+## Bloco 324
+
+[Imagem de contexto](../../assets/originals/f6a6df0d45bb8e38e37a8367f470e852d0b88e4895ca9098d67624a718ce9550.png)
+
+```text
+Hermes, [2026.12.21 16:16]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+Hugo Costa, [2026.12.21 16:16]
+[ Foto ]
+
+Fernandes, [2026.12.21 16:17]
+eu ganhei ta certo nao é
+
+Luziene Araújo, [2026.12.21 16:17]
+1.49 obrigado
+
+nunes, [2026.12.21 16:17]
+Boa tarde pessoal temos chegar longe neste negócio fantástico
+
+Ana, [2026.12.21 16:17]
+0.37 obrigado 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c08979c03846cdc41c7f88b791e2e3379dc954542d7878566301e543b111423.png)
+[Contexto 2](../../assets/originals/f6a6df0d45bb8e38e37a8367f470e852d0b88e4895ca9098d67624a718ce9550.png)
+
+## Bloco 325
+
+[Imagem de contexto](../../assets/originals/0884df1e7b9b25c203f6c6c8b91ab2b33ea126b28c93f874e777bd8ed16daafe.png)
+
+```text
+iza emidio, [2026.12.21 16:16]
+hoje me dei bem 1.39
+
+RICKI PIRI, [2026.12.21 16:16]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+Dalva stehlgens, [2026.12.21 16:16]
+1,42
+
+Ana pimpão, [2026.12.21 16:16]
+0.56
+
+Hermes, [2026.12.21 16:16]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+Hugo Costa, [2026.12.21 16:16]
+[ Foto ]
+
+Fernandes, [2026.12.21 16:17]
+eu ganhei ta certo nao é
+
+Luziene Araújo, [2026.12.21 16:17]
+1.49 obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2557571c01075f76fcf966c662da46549ec5b4e33a8f08d704e849afe043dc77.png)
+[Contexto 2](../../assets/originals/0884df1e7b9b25c203f6c6c8b91ab2b33ea126b28c93f874e777bd8ed16daafe.png)
+
+## Bloco 326
+
+[Imagem de contexto](../../assets/originals/bb118fcb47610673755654f13d29f95fd45c6397b17f60b5c68028d48cd04f8d.png)
+
+```text
+Lucia, [2026.12.21 16:16]
+[ Foto ]
+
+iza emidio, [2026.12.21 16:16]
+hoje me dei bem 1.39
+
+RICKI PIRI, [2026.12.21 16:16]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+Dalva stehlgens, [2026.12.21 16:16]
+1,42
+
+Ana pimpão, [2026.12.21 16:16]
+0.56
+
+Hermes, [2026.12.21 16:16]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+Hugo Costa, [2026.12.21 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0884df1e7b9b25c203f6c6c8b91ab2b33ea126b28c93f874e777bd8ed16daafe.png)
+[Contexto 2](../../assets/originals/bb118fcb47610673755654f13d29f95fd45c6397b17f60b5c68028d48cd04f8d.png)
+
