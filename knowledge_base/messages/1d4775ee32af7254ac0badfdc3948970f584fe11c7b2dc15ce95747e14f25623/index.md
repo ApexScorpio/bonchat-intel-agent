@@ -7695,3 +7695,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/894d1c25d83d9c6259c6bb16832327d07a629ea933eaa6bbeba36e3be17bdcaf.png)
 [Contexto 8](../../assets/originals/325a1da169b1f5b7fb3524dc90669b3a506f31e83a7c0e74dbd815f2644d9512.png)
 
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/dbb9d0935c63620a44f15ad82ebc54783879e6c91968c5af431f89034b7d571f.png)
+
+```text
+Aline, [2026.12.20 13:02]
+[ Foto ]
+
+Aline, [2026.12.20 13:02]
+[ Foto ]
+
+Aline, [2026.12.20 13:02]
+[ Foto ]
+
+Aline, [2026.12.20 13:04]
+Ontem foi uma noite muito especial! ❤️
+
+Organizei um jantar que reuniu quase 90 pessoas, num ambiente de convívio, partilha e união, onde tivemos também a presença ilustre do nosso Embaixador Oficial da TIMI, Francisco Roberto.
+
+Foi uma oportunidade fantástica para juntar parceiros e muitos dos seus convidados, pessoas que tiveram a oportunidade de conhecer um pouco melhor a TIMI, os seus projetos e as oportunidades que a empresa oferece.
+
+Tivemos o privilégio de ouvir algumas palavras motivadoras do Francisco Roberto, que certamente vieram acrescentar ainda mais valor a esta noite, despertando curiosidade, interesse e vontade de conhecer melhor este projeto.
+
+Agora, o nosso objetivo é dar continuidade a este primeiro contacto! Queremos que todos aqueles que estiveram presentes, que ouviram falar da TIMI com tanto interesse e que ficaram curiosos com esta oportunidade, possam dar o próximo passo e, quem sabe, tornar-se também membros desta grande família.
+
+Porque cada encontro pode ser o início de uma nova oportunidade, cada conversa pode abrir uma porta e cada pessoa pode fazer parte de algo maior!
+
+A TIMI cresce com pessoas, com união e com oportunidades. E esta noite foi mais uma prova disso! 💚🖤💛
+
+#TIMI #TIMISharingTechnology #JantarDeEquipa #CrescemosJuntos #NovasOportunidades
+
+Aline, [2026.12.20 13:06]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/325a1da169b1f5b7fb3524dc90669b3a506f31e83a7c0e74dbd815f2644d9512.png)
+[Contexto 2](../../assets/originals/806be4c358f72006a77614a5f2146a2c21bb5b6ac521d63c38c83516dd8f4d39.png)
+[Contexto 3](../../assets/originals/2164267a20320a720dfae9ced087e0e346cae10ae7698384613d826eff66ef46.png)
+[Contexto 4](../../assets/originals/f8645d064c1007e9d1dfc9764cfe9e1d1ddb98581c4fefc9a0e48df111ca03bc.png)
+[Contexto 5](../../assets/originals/920e88a7bfa3921dbf387a8cc0cd0bf0491741c8c7b208911c30a4fa9aa54b84.png)
+[Contexto 6](../../assets/originals/d52349986d6e929a01a0b97f445a4b504a1e773b5eef1ab51f6df984c3163708.png)
+[Contexto 7](../../assets/originals/ca510977381ce6fb50334ff072ac9cc64a5cbbb13fdbbfb2cbba93d3f1a007ee.png)
+[Contexto 8](../../assets/originals/dbb9d0935c63620a44f15ad82ebc54783879e6c91968c5af431f89034b7d571f.png)
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/4f7df56c3a392003f48c76a4715ee3fe2b729011573f477e995a9e4c7f5a51d3.png)
+
+```text
+Aline, [2026.12.20 13:02]
+[ Foto ]
+
+Aline, [2026.12.20 13:02]
+[ Foto ]
+
+Aline, [2026.12.20 13:02]
+[ Foto ]
+
+Aline, [2026.12.20 13:02]
+[ Foto ]
+
+Aline, [2026.12.20 13:02]
+[ Foto ]
+
+Aline, [2026.12.20 13:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dbb9d0935c63620a44f15ad82ebc54783879e6c91968c5af431f89034b7d571f.png)
+[Contexto 2](../../assets/originals/aa84f8477917b9220ac80cec11ebeb2c9b6e2acfe1759a83262facfc80f03e5e.png)
+[Contexto 3](../../assets/originals/dfcfa29e68e66a27546983520ca23cf99ced3946bfcab67f991fea7f1c8b41fc.png)
+[Contexto 4](../../assets/originals/32ab92e0829a27f22209932c5b79aabc1197091f3fd44ddc34891568c20c9971.png)
+[Contexto 5](../../assets/originals/ce2f5099d2ef503b88c5f59cee515879d4267d43a1f10dcd4966020f618db737.png)
+[Contexto 6](../../assets/originals/8e43f062e63c8d6877f9aeed47719f329a24009e526a95de24da4257819fbad4.png)
+[Contexto 7](../../assets/originals/70686a90a576b85f1f27bd074fc0a764da703f132d0321c6bc82c5004c15d421.png)
+[Contexto 8](../../assets/originals/4f7df56c3a392003f48c76a4715ee3fe2b729011573f477e995a9e4c7f5a51d3.png)
+
