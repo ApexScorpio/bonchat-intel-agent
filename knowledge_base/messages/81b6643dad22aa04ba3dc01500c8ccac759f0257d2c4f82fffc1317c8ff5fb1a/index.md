@@ -10936,3 +10936,136 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/ef66695a728430477c03c89a90de768ae424fb953e7588b9fe9ec703724e4ccc.png)
 [Contexto 2](../../assets/originals/98d718f2a6d830add26f65da78ebd70f80c8bb9e0943f06551cbde478e12695f.png)
 
+## Bloco 467
+
+[Imagem de contexto](../../assets/originals/bb85b8102566cca6a19cc2595b11b1e9a44cb0595620fdaeb911bf63b12d2148.png)
+
+```text
+Sónia Leal assistente, [2026.12.21 16:12]
+[ Foto ]
+
+Natalia, [2026.12.21 16:12]
+[ Foto ]
+
+Rosélia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/98d718f2a6d830add26f65da78ebd70f80c8bb9e0943f06551cbde478e12695f.png)
+[Contexto 2](../../assets/originals/bb85b8102566cca6a19cc2595b11b1e9a44cb0595620fdaeb911bf63b12d2148.png)
+
+## Bloco 468
+
+[Imagem de contexto](../../assets/originals/e998cefdb008eba4b94f77ae35538fb9fb0de8a0ad11949f5cec8d0f6ecb9b3b.png)
+
+```text
+Anabela Pires, [2026.12.21 16:12]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.21 16:12]
+[ Foto ]
+
+Natalia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb85b8102566cca6a19cc2595b11b1e9a44cb0595620fdaeb911bf63b12d2148.png)
+[Contexto 2](../../assets/originals/e998cefdb008eba4b94f77ae35538fb9fb0de8a0ad11949f5cec8d0f6ecb9b3b.png)
+
+## Bloco 469
+
+[Imagem de contexto](../../assets/originals/ad6779f40a0c16fb1d912119ccb5abe64621e1053bf42d44b33808ac74635317.png)
+
+```text
+Anabela Pires, [2026.12.21 16:12]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.21 16:12]
+[ Foto ]
+
+Natalia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e998cefdb008eba4b94f77ae35538fb9fb0de8a0ad11949f5cec8d0f6ecb9b3b.png)
+[Contexto 2](../../assets/originals/ad6779f40a0c16fb1d912119ccb5abe64621e1053bf42d44b33808ac74635317.png)
+
+## Bloco 470
+
+[Imagem de contexto](../../assets/originals/6ddc068d97fa3766337cc1633497d1c8df4fc79224540b39c31afa484c736843.png)
+
+```text
+Tavares, [2026.12.21 16:12]
+[ Foto ]
+
+Anabela Pires, [2026.12.21 16:12]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad6779f40a0c16fb1d912119ccb5abe64621e1053bf42d44b33808ac74635317.png)
+[Contexto 2](../../assets/originals/6ddc068d97fa3766337cc1633497d1c8df4fc79224540b39c31afa484c736843.png)
+
+## Bloco 471
+
+[Imagem de contexto](../../assets/originals/c20b08fb69dc55b8cdfb6bc5f760ce12df6bfde1271da1919fef9973cfb9a210.png)
+
+```text
+Tavares, [2026.12.21 16:12]
+[ Foto ]
+
+Anabela Pires, [2026.12.21 16:12]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ddc068d97fa3766337cc1633497d1c8df4fc79224540b39c31afa484c736843.png)
+[Contexto 2](../../assets/originals/c20b08fb69dc55b8cdfb6bc5f760ce12df6bfde1271da1919fef9973cfb9a210.png)
+
+## Bloco 472
+
+[Imagem de contexto](../../assets/originals/212851a099ada6c9278c6023d3288ab3a6c0232c74ac576494bb57f79d41a32c.png)
+
+```text
+Neusa, [2026.12.21 16:12]
+[ Foto ]
+
+Tavares, [2026.12.21 16:12]
+[ Foto ]
+
+Anabela Pires, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c20b08fb69dc55b8cdfb6bc5f760ce12df6bfde1271da1919fef9973cfb9a210.png)
+[Contexto 2](../../assets/originals/212851a099ada6c9278c6023d3288ab3a6c0232c74ac576494bb57f79d41a32c.png)
+
+## Bloco 473
+
+[Imagem de contexto](../../assets/originals/2e18b6d07b9e48621326e87249878487fe96e8ed29d9dbc12ecb2901491dc8e7.png)
+
+```text
+Neusa, [2026.12.21 16:12]
+[ Foto ]
+
+Tavares, [2026.12.21 16:12]
+[ Foto ]
+
+Anabela Pires, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/212851a099ada6c9278c6023d3288ab3a6c0232c74ac576494bb57f79d41a32c.png)
+[Contexto 2](../../assets/originals/2e18b6d07b9e48621326e87249878487fe96e8ed29d9dbc12ecb2901491dc8e7.png)
+
