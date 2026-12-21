@@ -6895,3 +6895,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1ca640ac413117afd06df0022deaaedfa189c339e002cfa7baf8115440db6921.png)
 [Contexto 8](../../assets/originals/3867aa70aaac0b33bf24718a1474fc5a5a7777235bbb12cf3e3b87bdefef08ed.png)
 
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/8b740fdb2ffe03f978301bfd6beb34cf4c6cd23538e9a76cd9a53afa93c2e777.png)
+
+```text
+Carla, [2026.12.20 15:12]
+[ Vídeo ]
+
+Maria, [2026.12.20 15:20]
+[ Foto ]
+
+Maria, [2026.12.20 15:20]
+Ajudei mais uma vez os novos membros da equipa a carregar as contas com antecedência, para se prepararem para comprar o pacote de boas-vindas às 20h00. 😊
+
+Carlos, [2026.12.20 15:30]
+[ Foto ]
+
+Carlos, [2026.12.20 15:30]
+Também já ajudei os membros da equipa a preparar 100 USDT nas respetivas contas TIMI MALL.
+
+Sílvia Diogo, [2026.12.20 15:39]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.20 15:39]
+🎉🎉🎉Os encontros presenciais não só promovem o intercâmbio de experiências, como também reforçam a confiança e a coesão da equipa, ajudando os parceiros a crescer em conjunto.
+
+Incentivamos todos os parceiros a organizar ativamente este tipo de atividades de intercâmbio presenciais, começando por pequenos encontros, partilhando experiências, ouvindo uns aos outros e progredindo em conjunto. Que cada encontro seja um novo ponto de partida para o crescimento da equipa!
+
+Sílvia Diogo, [2026.12.20 15:39]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc13b89d8f333d130a0f00f57a911764150d0cf9f0cfb08f92bff0a3ec357147.png)
+[Contexto 2](../../assets/originals/8cd760cf9401f8d2f7aa7d4a049063ae217bab3b2e0cc28720f2e8e9fd9bd9fe.png)
+[Contexto 3](../../assets/originals/2e22636f76360296d24e88203271c0afb479ad2670ab8d086bdeb4625f804386.png)
+[Contexto 4](../../assets/originals/0fab796470e3137d41e5b65c8698f8370977f8aa43cbc301f504602d9b1be2a5.png)
+[Contexto 5](../../assets/originals/3fee9ed1f06633cb2438f1c10bd940b8d6a9b4776aa3f3d9f688b8c59c2b77a3.png)
+[Contexto 6](../../assets/originals/20d8509793c8d413edb6eff28bddbcea3fb35595a232c8a246f6163515e9ddfe.png)
+[Contexto 7](../../assets/originals/abe829923bafffc1baa2a85f9b75cfc18fe8758133f64af2af0eb60b5420ea2b.png)
+[Contexto 8](../../assets/originals/8b740fdb2ffe03f978301bfd6beb34cf4c6cd23538e9a76cd9a53afa93c2e777.png)
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/eacaab87751d7a67f0375e8ca26d14fd2f512af9189ae263a808b243505edc2a.png)
+
+```text
+MarianA, [2026.12.20 14:52]
+[ Foto ]
+
+MarianA, [2026.12.20 14:53]
+Carreguei 100 USDT na conta TIMI MALL da minha família. Às 20h00 também vou comprar o pacote de boas-vindas para eles.
+
+Rutinha, [2026.12.20 15:02]
+Boa tarde
+
+Arlete, [2026.12.20 15:02]
+Boa Tarde
+
+TIMI, [2026.12.20 15:02]
+[ Foto ]
+
+TIMI, [2026.12.20 15:02]
+⏳ Contagem decrescente da campanha de benefícios: restam 9 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+bruno silva, [2026.12.20 15:04]
+Boa Tarde
+
+Firmino, [2026.12.20 15:08]
+[ Foto ]
+
+Firmino, [2026.12.20 15:08]
+Sou o Firmino e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Recompensa de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Carla, [2026.12.20 15:12]
+[ Vídeo ]
+
+Maria, [2026.12.20 15:20]
+[ Foto ]
+
+Maria, [2026.12.20 15:20]
+Ajudei mais uma vez os novos membros da equipa a carregar as contas com antecedência, para se prepararem para comprar o pacote de boas-vindas às 20h00. 😊
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8b740fdb2ffe03f978301bfd6beb34cf4c6cd23538e9a76cd9a53afa93c2e777.png)
+[Contexto 2](../../assets/originals/40ace4ecbd808119ba72d45f7e2ebf13cce628fb96c8de839c9094fcecb42471.png)
+[Contexto 3](../../assets/originals/10767d8a118cfd463f4d8e4e398909028b68f6a7b141ee465ba15a494b12e253.png)
+[Contexto 4](../../assets/originals/459d7562b6b33affe9841394247636889f444f2c8525016ee9bf9478799c092c.png)
+[Contexto 5](../../assets/originals/892e3dbf658176237979f598a5c885ef20300da4d38f2d66f26349bdfae7deaf.png)
+[Contexto 6](../../assets/originals/ebba5c246db340915a83a3f9b84992a7550b6b1dd94f9baba61bbce6b7734e4c.png)
+[Contexto 7](../../assets/originals/fc1cc99fda1edb1683fd2f381b59fc40797aa38f67c25498ad2b78c4db068faa.png)
+[Contexto 8](../../assets/originals/eacaab87751d7a67f0375e8ca26d14fd2f512af9189ae263a808b243505edc2a.png)
+
