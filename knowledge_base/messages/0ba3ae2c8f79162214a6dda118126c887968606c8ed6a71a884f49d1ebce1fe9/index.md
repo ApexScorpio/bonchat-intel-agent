@@ -22835,3 +22835,219 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/ad2a36ba4c70242055a675894ea26a38360767bf68c84c3db84baaa8ca9eabb7.png)
 [Contexto 2](../../assets/originals/52e05dae485e83069969dd22eb48de9d8f20fdb8b08b62b81fcc0d72936a7108.png)
 
+## Bloco 877
+
+[Imagem de contexto](../../assets/originals/2361ecf7d81c8752af8b45e8fcfad3650ace1d61a0aea44f1fce4ae0b3f08c37.png)
+
+```text
+Olga, [2026.12.21 13:12]
+ok
+
+Francisco, [2026.12.21 13:12]
+[ Foto ]
+
+Diane, [2026.12.21 13:12]
+Ok
+
+Marcia, [2026.12.21 13:12]
+ok
+
+Carlos, [2026.12.21 13:12]
+ok
+
+Jessica, [2026.12.21 13:12]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52e05dae485e83069969dd22eb48de9d8f20fdb8b08b62b81fcc0d72936a7108.png)
+[Contexto 2](../../assets/originals/2361ecf7d81c8752af8b45e8fcfad3650ace1d61a0aea44f1fce4ae0b3f08c37.png)
+
+## Bloco 878
+
+[Imagem de contexto](../../assets/originals/b470be4e2895d50d798f7042f9d7089f5aecab4383b9de5cc37ce01ed4a0622b.png)
+
+```text
+jhenifer, [2026.12.21 13:12]
+Ok
+
+Rosi Soares, [2026.12.21 13:12]
+obrigado
+
+Cido, [2026.12.21 13:12]
+ok
+
+Eduardo, [2026.12.21 13:12]
+ok
+
+pereira, [2026.12.21 13:12]
+Ok
+
+Olga, [2026.12.21 13:12]
+ok
+
+Francisco, [2026.12.21 13:12]
+[ Foto ]
+
+Diane, [2026.12.21 13:12]
+Ok
+
+Marcia, [2026.12.21 13:12]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2361ecf7d81c8752af8b45e8fcfad3650ace1d61a0aea44f1fce4ae0b3f08c37.png)
+[Contexto 2](../../assets/originals/b470be4e2895d50d798f7042f9d7089f5aecab4383b9de5cc37ce01ed4a0622b.png)
+
+## Bloco 879
+
+[Imagem de contexto](../../assets/originals/be4b536b69c6d7a096f0ff85a0d026f0117429ea376bec4124627a164cd8a466.png)
+
+```text
+Dias, [2026.12.21 13:12]
+ok
+
+MayaCesar, [2026.12.21 13:12]
+ok
+
+Manzoni, [2026.12.21 13:12]
+Ok
+
+Vieira, [2026.12.21 13:12]
+ok
+
+vanessa, [2026.12.21 13:12]
+ok
+
+jhenifer, [2026.12.21 13:12]
+Ok
+
+Rosi Soares, [2026.12.21 13:12]
+obrigado
+
+Cido, [2026.12.21 13:12]
+ok
+
+Eduardo, [2026.12.21 13:12]
+ok
+
+pereira, [2026.12.21 13:12]
+Ok
+
+Olga, [2026.12.21 13:12]
+ok
+
+Francisco, [2026.12.21 13:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b470be4e2895d50d798f7042f9d7089f5aecab4383b9de5cc37ce01ed4a0622b.png)
+[Contexto 2](../../assets/originals/be4b536b69c6d7a096f0ff85a0d026f0117429ea376bec4124627a164cd8a466.png)
+
+## Bloco 880
+
+[Imagem de contexto](../../assets/originals/f683fd3c4f3643ebe2ed221abb8fb2741138c75fffc6ce3fdd907869099e2d1f.png)
+
+```text
+TIMI, [2026.12.21 13:12]
+[ Foto ]
+
+TIMI, [2026.12.21 13:12]
+Hoje à noite, às 20h00, pedimos a todos os responsáveis de equipa e agentes que participem pontualmente na reunião do grupo de elite. Vamos aguardar juntos para ver que parceiros vão receber os grandes prémios da sorte esta noite; o número total de prémios é 72.
+
+Ana pimpão, [2026.12.21 13:12]
+ok
+
+Dias, [2026.12.21 13:12]
+ok
+
+MayaCesar, [2026.12.21 13:12]
+ok
+
+Manzoni, [2026.12.21 13:12]
+Ok
+
+Vieira, [2026.12.21 13:12]
+ok
+
+vanessa, [2026.12.21 13:12]
+ok
+
+jhenifer, [2026.12.21 13:12]
+Ok
+
+Rosi Soares, [2026.12.21 13:12]
+obrigado
+
+Cido, [2026.12.21 13:12]
+ok
+
+Eduardo, [2026.12.21 13:12]
+ok
+
+pereira, [2026.12.21 13:12]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/be4b536b69c6d7a096f0ff85a0d026f0117429ea376bec4124627a164cd8a466.png)
+[Contexto 2](../../assets/originals/f683fd3c4f3643ebe2ed221abb8fb2741138c75fffc6ce3fdd907869099e2d1f.png)
+
+## Bloco 881
+
+[Imagem de contexto](../../assets/originals/59d3d051cd8a5872a2dec6fa7a980ecae604b0c1749229213df2843e88cab272.png)
+
+```text
+TIMI, [2026.12.21 13:12]
+[ Foto ]
+
+TIMI, [2026.12.21 13:12]
+Hoje à noite, às 20h00, pedimos a todos os responsáveis de equipa e agentes que participem pontualmente na reunião do grupo de elite. Vamos aguardar juntos para ver que parceiros vão receber os grandes prémios da sorte esta noite; o número total de prémios é 72.
+
+Ana pimpão, [2026.12.21 13:12]
+ok
+
+Dias, [2026.12.21 13:12]
+ok
+
+MayaCesar, [2026.12.21 13:12]
+ok
+
+Manzoni, [2026.12.21 13:12]
+Ok
+
+Vieira, [2026.12.21 13:12]
+ok
+
+vanessa, [2026.12.21 13:12]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f683fd3c4f3643ebe2ed221abb8fb2741138c75fffc6ce3fdd907869099e2d1f.png)
+[Contexto 2](../../assets/originals/59d3d051cd8a5872a2dec6fa7a980ecae604b0c1749229213df2843e88cab272.png)
+
+## Bloco 882
+
+[Imagem de contexto](../../assets/originals/427b184aa8436d5f79bf57a4041579138beecc966213512b875090b04622ae8f.png)
+
+```text
+TIMI, [2026.12.21 13:11]
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+TIMI, [2026.12.21 13:12]
+[ Foto ]
+
+TIMI, [2026.12.21 13:12]
+Hoje à noite, às 20h00, pedimos a todos os responsáveis de equipa e agentes que participem pontualmente na reunião do grupo de elite. Vamos aguardar juntos para ver que parceiros vão receber os grandes prémios da sorte esta noite; o número total de prémios é 72.
+
+Ana pimpão, [2026.12.21 13:12]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/59d3d051cd8a5872a2dec6fa7a980ecae604b0c1749229213df2843e88cab272.png)
+[Contexto 2](../../assets/originals/427b184aa8436d5f79bf57a4041579138beecc966213512b875090b04622ae8f.png)
+
