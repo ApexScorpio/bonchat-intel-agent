@@ -129,3 +129,91 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/a5818c0b7ebe75a7a06d21b1e81ba89a90b779749a855a504f6e08be6a9cb800.png)
 [Contexto 2](../../assets/originals/c4d4a845399da3495b04fd97f965f1005f5d34760183111b4773b0ae2f8286ea.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/8eaf8fdfaa05ee0aec45c76a56051205d847e8f446fa33c0b980302317709486.png)
+
+```text
+Junior Almeida, [2026.12.21 03:39]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 03:39]
+Estou muito feliz pela Meta Alcançada
+
+RICKI PIRI, [2026.12.21 05:08]
+[ Arquivo : VID-20261220-WA0265.mp4 ]
+
+RICKI PIRI, [2026.12.21 05:08]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+Gustavo Loureiro, [2026.12.21 07:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/351315caa0e8a68c0faac52b82567ac1ef4256dd2ed88c39f9b4a28065928181.png)
+[Contexto 2](../../assets/originals/8eaf8fdfaa05ee0aec45c76a56051205d847e8f446fa33c0b980302317709486.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/aa0eeea395b965fc0ca01710f64d843b288357d5c11227d457c4685c08b0ef19.png)
+
+```text
+Junior Almeida, [2026.12.21 03:39]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 03:39]
+Estou muito feliz pela Meta Alcançada
+
+RICKI PIRI, [2026.12.21 05:08]
+[ Arquivo : VID-20261220-WA0265.mp4 ]
+
+RICKI PIRI, [2026.12.21 05:08]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8eaf8fdfaa05ee0aec45c76a56051205d847e8f446fa33c0b980302317709486.png)
+[Contexto 2](../../assets/originals/aa0eeea395b965fc0ca01710f64d843b288357d5c11227d457c4685c08b0ef19.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/b8ef4390620a8181fb2cb76cabc3ac24146c4e9b2621bae80e6cfc0adb459859.png)
+
+```text
+isac dantas, [2026.12.21 03:09]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 03:39]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 03:39]
+Estou muito feliz pela Meta Alcançada
+
+RICKI PIRI, [2026.12.21 05:08]
+[ Arquivo : VID-20261220-WA0265.mp4 ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/41b6994c2b4bca41563199fc51090914a4f9991b612283897c7a1e7a429e7d25.png)
+[Contexto 2](../../assets/originals/b8ef4390620a8181fb2cb76cabc3ac24146c4e9b2621bae80e6cfc0adb459859.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/f43700d31b6c4841d0d8db042f8c8c0ec3ab573ebfd800d68672fe13871e4b52.png)
+
+```text
+Markinho, [2026.12.21 00:47]
+[ Foto ]
+
+isac dantas, [2026.12.21 03:09]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 03:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8ef4390620a8181fb2cb76cabc3ac24146c4e9b2621bae80e6cfc0adb459859.png)
+[Contexto 2](../../assets/originals/f43700d31b6c4841d0d8db042f8c8c0ec3ab573ebfd800d68672fe13871e4b52.png)
+
