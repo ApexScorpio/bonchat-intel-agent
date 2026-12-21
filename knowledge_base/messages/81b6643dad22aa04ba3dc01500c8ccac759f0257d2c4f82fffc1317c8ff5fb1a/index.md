@@ -14050,3 +14050,208 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/8e4d943050b31a1c98f979b0e2c8cf964a8a60129bc7e61e0ad00aa614588f5f.png)
 [Contexto 2](../../assets/originals/07e67aad879668d17532b59586ef74cb3ac0f541b7a53c95d76e0524b945e6b7.png)
 
+## Bloco 574
+
+[Imagem de contexto](../../assets/originals/95425929c2b7b54b0048fbcd3e02dc3c93448406dadef8bb2b64885e7db11e08.png)
+
+```text
+Joana Victória💎, [2026.12.21 15:21]
+A Raquel Raimundo  é  uma excelente Líder  de equipa  e foca -se sempre  nas formações  TIMI  . 
+O Fernando têm  sido um grande apoio para resolver situações  que vão  surgindo  .
+Financeiros. ( Novos Parceiros)
+Informáticos. 
+‼️CENTRO FORMAÇÃO  ‼️
+Responsável  Fernando 
+
+Endereço:R. Amélia Rey Colaço 50C, 2790-017 Carnaxide,   
+
+Endereço Google:https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Lisboa.
+
+Anibel, [2026.12.21 15:22]
+👏👏
+
+Aguilar, [2026.12.21 15:28]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.21 15:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c105d0d4f9292546b5e3efea8ccc209075896f910696760fab2a8ee39ed2a119.png)
+[Contexto 2](../../assets/originals/95425929c2b7b54b0048fbcd3e02dc3c93448406dadef8bb2b64885e7db11e08.png)
+
+## Bloco 575
+
+[Imagem de contexto](../../assets/originals/402efe74d9ec3c69bf8dd7da8ffe671b458532466b3f04f3e624d0a5746dbc2a.png)
+
+```text
+Sol, [2026.12.21 15:21]
+obrigada querido 💚💚
+
+Joana Victória💎, [2026.12.21 15:21]
+A Raquel Raimundo  é  uma excelente Líder  de equipa  e foca -se sempre  nas formações  TIMI  . 
+O Fernando têm  sido um grande apoio para resolver situações  que vão  surgindo  .
+Financeiros. ( Novos Parceiros)
+Informáticos. 
+‼️CENTRO FORMAÇÃO  ‼️
+Responsável  Fernando 
+
+Endereço:R. Amélia Rey Colaço 50C, 2790-017 Carnaxide,   
+
+Endereço Google:https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Lisboa.
+
+Anibel, [2026.12.21 15:22]
+👏👏
+
+Aguilar, [2026.12.21 15:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/95425929c2b7b54b0048fbcd3e02dc3c93448406dadef8bb2b64885e7db11e08.png)
+[Contexto 2](../../assets/originals/402efe74d9ec3c69bf8dd7da8ffe671b458532466b3f04f3e624d0a5746dbc2a.png)
+
+## Bloco 576
+
+[Imagem de contexto](../../assets/originals/6f32472821ebf150f0601b061f573691c7789b62442d559d3d781912d659b91d.png)
+
+```text
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+
+rosangela, [2026.12.21 15:20]
+Bom dia gente ✨
+
+Daniel, [2026.12.21 15:20]
+✅✅
+
+Sol, [2026.12.21 15:21]
+obrigada querido 💚💚
+
+Joana Victória💎, [2026.12.21 15:21]
+A Raquel Raimundo  é  uma excelente Líder  de equipa  e foca -se sempre  nas formações  TIMI  . 
+O Fernando têm  sido um grande apoio para resolver situações  que vão  surgindo  .
+Financeiros. ( Novos Parceiros)
+Informáticos. 
+‼️CENTRO FORMAÇÃO  ‼️
+Responsável  Fernando 
+
+Endereço:R. Amélia Rey Colaço 50C, 2790-017 Carnaxide,   
+
+Endereço Google:https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Lisboa.
+
+Anibel, [2026.12.21 15:22]
+👏👏
+
+Aguilar, [2026.12.21 15:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/402efe74d9ec3c69bf8dd7da8ffe671b458532466b3f04f3e624d0a5746dbc2a.png)
+[Contexto 2](../../assets/originals/6f32472821ebf150f0601b061f573691c7789b62442d559d3d781912d659b91d.png)
+
+## Bloco 577
+
+[Imagem de contexto](../../assets/originals/37a2edf1f6b7445f806cff61e326e287dcae156e38fb85e910652d0e60e017ac.png)
+
+```text
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+
+rosangela, [2026.12.21 15:20]
+Bom dia gente ✨
+
+Daniel, [2026.12.21 15:20]
+✅✅
+
+Sol, [2026.12.21 15:21]
+obrigada querido 💚💚
+
+Joana Victória💎, [2026.12.21 15:21]
+A Raquel Raimundo  é  uma excelente Líder  de equipa  e foca -se sempre  nas formações  TIMI  . 
+O Fernando têm  sido um grande apoio para resolver situações  que vão  surgindo  .
+Financeiros. ( Novos Parceiros)
+Informáticos. 
+‼️CENTRO FORMAÇÃO  ‼️
+Responsável  Fernando 
+
+Endereço:R. Amélia Rey Colaço 50C, 2790-017 Carnaxide,   
+
+Endereço Google:https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Lisboa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/94f4b34217916f6658038a924c9c2680de4a411bd00ef0d156421e304d059072.png)
+[Contexto 2](../../assets/originals/37a2edf1f6b7445f806cff61e326e287dcae156e38fb85e910652d0e60e017ac.png)
+
+## Bloco 578
+
+[Imagem de contexto](../../assets/originals/133b1abcb2336eb08f613f16a0eebc476e7ababbafc64a6e7d1790c654275d7c.png)
+
+```text
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+
+rosangela, [2026.12.21 15:20]
+Bom dia gente ✨
+
+Daniel, [2026.12.21 15:20]
+✅✅
+
+Sol, [2026.12.21 15:21]
+obrigada querido 💚💚
+
+Joana Victória💎, [2026.12.21 15:21]
+A Raquel Raimundo  é  uma excelente Líder  de equipa  e foca -se sempre  nas formações  TIMI  . 
+O Fernando têm  sido um grande apoio para resolver situações  que vão  surgindo  .
+Financeiros. ( Novos Parceiros)
+Informáticos. 
+‼️CENTRO FORMAÇÃO  ‼️
+Responsável  Fernando 
+
+Endereço:R. Amélia Rey Colaço 50C, 2790-017 Carnaxide,   
+
+Endereço Google:https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Lisboa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abfbc03e83a96522ab8661715405421ad8dd8eddb8b2c487de0bca8d0c579dff.png)
+[Contexto 2](../../assets/originals/133b1abcb2336eb08f613f16a0eebc476e7ababbafc64a6e7d1790c654275d7c.png)
+
+## Bloco 579
+
+[Imagem de contexto](../../assets/originals/61d56cf1b4eb2d07cee0a28f9876568cb1badedc517d3ee1f8b60ea311732a17.png)
+
+```text
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+
+rosangela, [2026.12.21 15:20]
+Bom dia gente ✨
+
+Daniel, [2026.12.21 15:20]
+✅✅
+
+Sol, [2026.12.21 15:21]
+obrigada querido 💚💚
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/133b1abcb2336eb08f613f16a0eebc476e7ababbafc64a6e7d1790c654275d7c.png)
+[Contexto 2](../../assets/originals/61d56cf1b4eb2d07cee0a28f9876568cb1badedc517d3ee1f8b60ea311732a17.png)
+
