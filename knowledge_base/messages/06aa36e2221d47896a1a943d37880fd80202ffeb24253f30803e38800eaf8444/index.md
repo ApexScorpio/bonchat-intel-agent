@@ -9145,3 +9145,84 @@ Partilhem as informações da campanha com os amigos que precisam e organizem be
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/ee525134cebfb235de54ffee6126207754ce3367d33ee3e5ffb6cbe43f7cb95b.png)
 
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/4deb88948b035c6829881f124e41f975b4445257bafa51034d32782349a5fbaf.png)
+
+```text
+Theodore, [2026.12.19 23:57]
+🚨 Último dia! A campanha de bónus por tempo limitado está quase a acabar!
+
+🎁 Comissão de recrutamento aumenta 50%!
+🎁 O novo parceiro que aderir pode experimentar o equipamento de um nível acima durante 5 dias. Por exemplo, se comprar T4, pode experimentar o T5 e receber até 315 USDT em 5 dias!
+
+📢 A oportunidade é hoje! Partilha já a informação da campanha, avisa os membros da equipa e os amigos interessados e agarra a última oportunidade de participar!
+
+❤️ Se deixares passar hoje, só na próxima! Aproveita o último dia, recebe o bónus por tempo limitado e entra em 2027 com tudo!
+
+⏰ A campanha termina a 20 de dezembro, acaba hoje!
+
+bruno silva, [2026.12.20 10:11]
+presente
+
+Anna Patterson, [2026.12.20 10:13]
+Bom dia
+
+Délio, [2026.12.20 10:13]
+Bom dia
+
+Ferreira, [2026.12.20 10:14]
+Hoje é o último dia para ganharmos o bónus extra de 50% por convite.
+
+TIMI Mall — Administrador, [2026.12.20 10:15]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 45 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Gray Mercer, [2026.12.20 10:17]
+[ Foto ]
+
+seidi, [2026.12.20 10:19]
+bom dia
+
+Martim, [2026.12.20 10:19]
+Logo vou tomar café com uma amiga, ela vai comprar o T4 e entrar na minha equipa. Assim ambos ficamos com os benefícios e ganhamos mais.
+
+Martim, [2026.12.20 10:21]
+[ Vídeo ]
+
+Martim, [2026.12.20 10:21]
+[ Vídeo ]
+
+TIMI, [2026.12.20 10:22]
+[ Foto ]
+
+TIMI, [2026.12.20 10:22]
+⏳ Contagem decrescente da campanha de benefícios: restam 14 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee525134cebfb235de54ffee6126207754ce3367d33ee3e5ffb6cbe43f7cb95b.png)
+[Contexto 2](../../assets/originals/629301c0dd8948e849617df3e61a921c0aa1604843b5c7af5142cddbdadce5da.png)
+[Contexto 3](../../assets/originals/a94402ecd37186389a47f52908f07ac50a5ec766bf8190b85ac4c7191cf6659c.png)
+[Contexto 4](../../assets/originals/2e567217a50af881e54ae03f67b77d6fe6675f0a4f13a1d472fdcb6ed3402d51.png)
+[Contexto 5](../../assets/originals/595523fa925f50327f94297b5a56dda0395fe038c9ac05d122bd650dab8b4102.png)
+[Contexto 6](../../assets/originals/f0859102e860d143cf6f7e9d4ac4ecb0f2260755c350d3d9d6991ec4b43664b9.png)
+[Contexto 7](../../assets/originals/006b9b5a8b10999eb48ac0c190b7bbd097a388eb5bcbdc2ce78795d21c95fa57.png)
+[Contexto 8](../../assets/originals/4deb88948b035c6829881f124e41f975b4445257bafa51034d32782349a5fbaf.png)
+
