@@ -156,3 +156,113 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/5944d767d6df169d39f1e2450969903047bfea42a55fe4f7c5b6841d3be40c98.png)
 [Contexto 2](../../assets/originals/f06317adfc2d36faa7731d993214d03c14a79b65248215749345ffc705c67d38.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/ef938c08bc30867e1c131faa91c3e784a958a9ca6c2fc666bd38611abfdfea57.png)
+
+```text
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f06317adfc2d36faa7731d993214d03c14a79b65248215749345ffc705c67d38.png)
+[Contexto 2](../../assets/originals/ef938c08bc30867e1c131faa91c3e784a958a9ca6c2fc666bd38611abfdfea57.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/443c542f09e78dd2d9277b34b1840d0595d8d899808b66aee1156b8a378cb280.png)
+
+```text
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef938c08bc30867e1c131faa91c3e784a958a9ca6c2fc666bd38611abfdfea57.png)
+[Contexto 2](../../assets/originals/443c542f09e78dd2d9277b34b1840d0595d8d899808b66aee1156b8a378cb280.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/980e6fa9165157b48f9be2bcec1dc61c9a70f1b2f791090e4ddd5771ebc03f4b.png)
+
+```text
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/443c542f09e78dd2d9277b34b1840d0595d8d899808b66aee1156b8a378cb280.png)
+[Contexto 2](../../assets/originals/980e6fa9165157b48f9be2bcec1dc61c9a70f1b2f791090e4ddd5771ebc03f4b.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/13e35129ad5571eafb8df3cfae95d6e1252db181d325fad6104cd798e0a2e64d.png)
+
+```text
+pnoqq, [2026.12.21 12:23]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/980e6fa9165157b48f9be2bcec1dc61c9a70f1b2f791090e4ddd5771ebc03f4b.png)
+[Contexto 2](../../assets/originals/13e35129ad5571eafb8df3cfae95d6e1252db181d325fad6104cd798e0a2e64d.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/d40a5323b0416fa1ec775bd9f3f1870a37a9308f250c2031b5f58342aee909ab.png)
+
+```text
+Bob, [2026.12.21 12:21]
+[ Foto ]
+
+pnoqq, [2026.12.21 12:23]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13e35129ad5571eafb8df3cfae95d6e1252db181d325fad6104cd798e0a2e64d.png)
+[Contexto 2](../../assets/originals/d40a5323b0416fa1ec775bd9f3f1870a37a9308f250c2031b5f58342aee909ab.png)
+
