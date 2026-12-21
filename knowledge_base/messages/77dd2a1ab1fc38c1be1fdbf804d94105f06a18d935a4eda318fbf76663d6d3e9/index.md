@@ -1211,3 +1211,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c5b841f5451af1c13fddce10624a0a876ebf1dacacb394adbf3508a4e07f1ae7.png)
 [Contexto 8](../../assets/originals/b93a2a700eacc6f3d75dcba0eb5e7dd19727a42e9530efec3a2713570893e5e9.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/bcf4149f4e48cee96ea860b33b13e91bc59d1b744219727341b917d8e78b4a67.png)
+
+```text
+Andreia, [2026.12.20 17:52]
+[ Foto ]
+
+Andreia, [2026.12.20 17:52]
+[ Foto ]
+
+Rodolf Monteiro, [2026.12.20 18:14]
+Olá a todos! 👋😊
+Sou o Rodolfo🎉 Hoje consegui recrutar 1 novo membro para a equipa e promovê-lo a agente🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite obtida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30+30+30=90 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+Esteves, [2026.12.20 18:19]
+Olá a todos! Sou a Catarina. 🎉
+
+Com o meu esforço e a colaboração dos meus colegas de equipa, consegui ajudar dois membros L1 a serem promovidos a Agentes de Nível 1, tendo também conseguido alcançar a posição de Agente de Nível 2!
+
+Com esta promoção, recebi uma recompensa de 200 USDT e o salário dos agentes aumentou de 90 USDT para 180 USDT!
+
+Quero agradecer ao meu gerente Alexey pelo apoio. Esta conquista é não só o reconhecimento do meu esforço pessoal, mas também o resultado do crescimento de toda a equipa. 💪
+
+Espero que a minha experiência incentive mais parceiros a participarem ativamente na construção da equipa e a ajudarem outras pessoas a crescer. Com objetivos claros, ação e perseverança, todos podemos alcançar novas conquistas! 🚀
+
+Rui Rodrigues, [2026.12.20 18:37]
+[ Foto ]
+
+Íris Fernandes, [2026.12.20 18:38]
+[ Foto ]
+
+Íris Fernandes, [2026.12.20 18:39]
+💪🏼
+
+RICKI PIRI, [2026.12.20 18:40]
+😎💰💰💰😎
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b93a2a700eacc6f3d75dcba0eb5e7dd19727a42e9530efec3a2713570893e5e9.png)
+[Contexto 2](../../assets/originals/2dfd42357b64da9654f55f188210219cacffcf8f4b742a884b3ad967035ed9bf.png)
+[Contexto 3](../../assets/originals/94690c9c83e7b6bf0a732593996c4a29e9417fc5e2ef47c6004f3bef38633af7.png)
+[Contexto 4](../../assets/originals/812a7d6186d96f3eb48efd5637951ea4d34238d524cf658251618ea1227f40f7.png)
+[Contexto 5](../../assets/originals/723b9dd5b306013ffd491a1821039efd2169bfac65fc95ebf8f1b58153b29783.png)
+[Contexto 6](../../assets/originals/071f1e4d3d8a80e7b34d516ca8fc057480892cc542b8229ec0f47dc111e6a6e5.png)
+[Contexto 7](../../assets/originals/79833800197a6ff62ba46d6b6341934bbad89d1168ca7cff74e4b115a0d45722.png)
+[Contexto 8](../../assets/originals/bcf4149f4e48cee96ea860b33b13e91bc59d1b744219727341b917d8e78b4a67.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/13d8f0aec1d14e9588287e0c65535830ca3a516290a1ed597c801e9c44cc1658.png)
+
+```text
+Moises Luz, [2026.12.20 16:28]
+Olá a todos! Sou a Moisés. 🎉
+
+Com o meu esforço e a colaboração dos meus colegas de equipa, consegui ajudar dois membros L1 a serem promovidos a Agentes de Nível 1, tendo também conseguido alcançar a posição de Agente de Nível 2!
+
+Com esta promoção, recebi uma recompensa de 200 USDT e o salário dos agentes aumentou de 90 USDT para 180 USDT!
+
+Quero agradecer ao meu gerente Alexey pelo apoio. Esta conquista é não só o reconhecimento do meu esforço pessoal, mas também o resultado do crescimento de toda a equipa. 💪
+
+Espero que a minha experiência incentive mais parceiros a participarem ativamente na construção da equipa e a ajudarem outras pessoas a crescer. Com objetivos claros, ação e perseverança, todos podemos alcançar novas conquistas! 🚀
+
+TIMI, [2026.12.20 16:32]
+[ Vídeo ]
+
+TIMI, [2026.12.20 16:32]
+🔥 🔥 🔥 Desde a expansão de lojas parceiras até à participação em atividades relacionadas com a Record Europa, que disposição de mercado tem a TIMI para o futuro?
+
+A Raquel e os seus parceiros partilharam na entrevista o percurso de desenvolvimento da TIMI, bem como o planeamento de mercado para 2027 e 2028.
+
+Que desenvolvimentos futuros merecem a nossa expectativa? Depois de verem esta entrevista com atenção, acredito que terão uma compreensão mais profunda da direção de desenvolvimento da TIMI!
+
+Andreia, [2026.12.20 17:52]
+[ Foto ]
+
+Andreia, [2026.12.20 17:52]
+[ Foto ]
+
+Andreia, [2026.12.20 17:52]
+[ Foto ]
+
+Andreia, [2026.12.20 17:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f2034e2d800f9a3b449f0163f263b9134200b0697358ea7b52c23d68e5dfac4.png)
+[Contexto 2](../../assets/originals/c91367e51fa4ebdcb1d21bf3fc81e9630ed6bd8978e51bcde8e454435d1287d1.png)
+[Contexto 3](../../assets/originals/9ee02c38ac38fb3c3ef8f8feda17996bf684289f4273f27d26da89ec77db73ca.png)
+[Contexto 4](../../assets/originals/177d594a3beaeacd2b5be363e83dd51e70ef6b9c05f06fe2781cb6eb02036e5a.png)
+[Contexto 5](../../assets/originals/a0e2a5e27868fcd6766025d455d8ea840e5021c178b0670e1bb997aba493dee2.png)
+[Contexto 6](../../assets/originals/3361d74872518e4080169b987f71bacd6bdaec11a17295120997e0815cd5a029.png)
+[Contexto 7](../../assets/originals/b3397984fe3f44857b2ffe53388a28e67d243ec2b56277ae548f15f8251db17e.png)
+[Contexto 8](../../assets/originals/13d8f0aec1d14e9588287e0c65535830ca3a516290a1ed597c801e9c44cc1658.png)
+
