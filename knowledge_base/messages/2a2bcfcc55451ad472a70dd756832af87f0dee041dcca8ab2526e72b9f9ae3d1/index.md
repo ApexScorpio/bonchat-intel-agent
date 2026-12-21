@@ -1600,3 +1600,98 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/06071e40b7dbd98d9799bb9cf5beb8ecd67bc353ab781856fb914d4007a44a89.png)
 [Contexto 2](../../assets/originals/a945b6e9bf77a973931a066d3c9c00a7ac920731896c23ac596b8c5636e65d64.png)
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/a4fb5bbbad6730bc11caf6a5041d0959d42db6f936033b0fa24846bffd6ee912.png)
+
+```text
+Patrícia, [2026.12.21 13:16]
+[ Foto ]
+
+Manzoni, [2026.12.21 13:16]
+0,05 obrigado
+
+NadiyaR, [2026.12.21 13:16]
+[ Foto ]
+
+nunes, [2026.12.21 13:16]
+Vamos com força equipa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4171a82a50ebb0b277bda3fd247ee182cb2d6f2f15ec18bd05510facfab44a6b.png)
+[Contexto 2](../../assets/originals/a4fb5bbbad6730bc11caf6a5041d0959d42db6f936033b0fa24846bffd6ee912.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/5076d187fc07b249dd7879e93c094ad397fe1b2ea83150a9a1babb07e3ef75b5.png)
+
+```text
+Patrícia, [2026.12.21 13:16]
+[ Foto ]
+
+Patrícia, [2026.12.21 13:16]
+[ Foto ]
+
+Manzoni, [2026.12.21 13:16]
+0,05 obrigado
+
+NadiyaR, [2026.12.21 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/301d5d0199ee70e36ebe9064218c034d2eb95e48d28db6b181b13ab09eb6f0f2.png)
+[Contexto 2](../../assets/originals/5076d187fc07b249dd7879e93c094ad397fe1b2ea83150a9a1babb07e3ef75b5.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/9193913f8f7b66ed0e8f7ce868436637cd55e51d5964f4a6043c94e00081e236.png)
+
+```text
+Patrícia, [2026.12.21 13:16]
+[ Foto ]
+
+Patrícia, [2026.12.21 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5076d187fc07b249dd7879e93c094ad397fe1b2ea83150a9a1babb07e3ef75b5.png)
+[Contexto 2](../../assets/originals/9193913f8f7b66ed0e8f7ce868436637cd55e51d5964f4a6043c94e00081e236.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/95abd703aa79b2c9e19d188164f845bf050837d3a77a7b31a879e9fa908b1194.png)
+
+```text
+Patrícia, [2026.12.21 13:16]
+[ Foto ]
+
+Patrícia, [2026.12.21 13:16]
+[ Foto ]
+
+Patrícia, [2026.12.21 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9193913f8f7b66ed0e8f7ce868436637cd55e51d5964f4a6043c94e00081e236.png)
+[Contexto 2](../../assets/originals/95abd703aa79b2c9e19d188164f845bf050837d3a77a7b31a879e9fa908b1194.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/8c1c713368792123d897084de63602b415ac33c5a483419af73646e4e6d0d476.png)
+
+```text
+Patrícia, [2026.12.21 13:16]
+[ Foto ]
+
+Patrícia, [2026.12.21 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/95abd703aa79b2c9e19d188164f845bf050837d3a77a7b31a879e9fa908b1194.png)
+[Contexto 2](../../assets/originals/8c1c713368792123d897084de63602b415ac33c5a483419af73646e4e6d0d476.png)
+
