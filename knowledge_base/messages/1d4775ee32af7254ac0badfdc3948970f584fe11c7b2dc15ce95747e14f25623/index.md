@@ -8381,3 +8381,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/222238ea9bf39207252da8a4315b606402d8c00716b8c531211eed360baaa18f.png)
 [Contexto 8](../../assets/originals/e5ffd4f9fbe0ff375cd74b606788ae3b5b53dfb89aca7c0cb8fc59182410b186.png)
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/d04000c6c617ba75ef636739881bd82efc308a47d98a857daeb3adea69ab30b5.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.20 11:55]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Sara Santos, [2026.12.20 11:56]
+Bom dia a todos
+
+TIMI Mall — Administrador, [2026.12.20 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI começou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a ganhar recompensas.
+
+maria quintinhas, [2026.12.20 12:10]
+Bom dia! Bom fim de semana! Hoje é o último dia da atividade por tempo limitado. Aproveita bem para desenvolver a tua equipa e transmite esta informação aos membros da equipa.
+
+Ricardo Santos, [2026.12.20 12:11]
+[ Foto ]
+
+Andrea Bispo, [2026.12.20 12:14]
+👍
+
+Andrea Bispo, [2026.12.20 12:15]
+👏👏👍
+
+Andrea Bispo, [2026.12.20 12:17]
+👍
+
+maria quintinhas, [2026.12.20 12:18]
+.
+
+MarianA, [2026.12.20 12:20]
+[ Foto ]
+
+MarianA, [2026.12.20 12:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a56351f642274c73b54c4e34b6efef86d8369dfbcabe62a634a67c05d686fcfe.png)
+[Contexto 2](../../assets/originals/7c77ac1a0fab3861ba636e568f7db2d40a9eef8bf6ce0e7592c44cbd9e9d5b62.png)
+[Contexto 3](../../assets/originals/a7e22d7db019ab756a7f181a91ff7d67ec7f9d77038c44af507c04eb49542985.png)
+[Contexto 4](../../assets/originals/ca1ae54c4816fefaf06287d0e73adef2d178cd83588e63b948d7375ede55041a.png)
+[Contexto 5](../../assets/originals/e7a653dc8848adb54cfa48634c11ad61b7f1af1b2abecb059aef4738a836d1f9.png)
+[Contexto 6](../../assets/originals/b356ce1823af1baf41be5fde4a66f19587658741f1f42d6bf4024ce726b3f000.png)
+[Contexto 7](../../assets/originals/d0800d7cad49a76327670b5b25d44043a9912450ebec87d6b0f8ddbafe76dfa5.png)
+[Contexto 8](../../assets/originals/d04000c6c617ba75ef636739881bd82efc308a47d98a857daeb3adea69ab30b5.png)
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/32c437bcc03b96e4e7122a52edf1918f310685e2e3a9c0dfbb51713313fc6dff.png)
+
+```text
+MarianA, [2026.12.20 11:53]
+[ Foto ]
+
+MarianA, [2026.12.20 11:54]
+[ Foto ]
+
+MarianA, [2026.12.20 11:54]
+Olá a todos, sou a MarianA. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Andrea Bispo, [2026.12.20 11:54]
+[ Foto ]
+
+renato, [2026.12.20 11:55]
+Bom domingo a todos 🙏🙏🙏
+
+TIMI Mall — Administrador, [2026.12.20 11:55]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Sara Santos, [2026.12.20 11:56]
+Bom dia a todos
+
+TIMI Mall — Administrador, [2026.12.20 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI começou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d04000c6c617ba75ef636739881bd82efc308a47d98a857daeb3adea69ab30b5.png)
+[Contexto 2](../../assets/originals/1fe0e6b41041d49646e0d6a0be5ff397179d00a37678ea1dde4da3477666f8f4.png)
+[Contexto 3](../../assets/originals/de331e1bc913de5600f3082b7aa0f118e2cdee4936a0cd94793e9b94fc9878d7.png)
+[Contexto 4](../../assets/originals/34e3cf38c66195a2e5350dd7191a7ef1aba471290bca73cf10fba0a7eea0aabe.png)
+[Contexto 5](../../assets/originals/b383b96152b6bf420510f9ba8e42731b1c94e21629b5486ed8918d03285cc647.png)
+[Contexto 6](../../assets/originals/20939bb6a4a06b2d67e125f2ac84d96ae180210cfef435e25e8f625aff0d091b.png)
+[Contexto 7](../../assets/originals/00d2a940fa0bce810e7a145f8ecddfefe5f5ac5438a7aede7da0e35a08dad452.png)
+[Contexto 8](../../assets/originals/32c437bcc03b96e4e7122a52edf1918f310685e2e3a9c0dfbb51713313fc6dff.png)
+
