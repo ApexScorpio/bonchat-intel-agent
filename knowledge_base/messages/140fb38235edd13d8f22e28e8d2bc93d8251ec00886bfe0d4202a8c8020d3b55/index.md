@@ -405,3 +405,156 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/93972eda8624adb2aafc5d2ffa36843d3d968c15b487e1df197af6ed429b314d.png)
 [Contexto 2](../../assets/originals/01767cb192449ca3552b5d92dec2578f82a90c2f52a597be4717f9c2f84200cc.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/e04a1c8eba78fd7abad4d9bbecfa62f5554d617a91db6b850d67dcd45c4548bf.png)
+
+```text
+Tiago, [2026.12.21 12:17]
+[ Vídeo ]
+
+rodrigues, [2026.12.21 12:17]
+Obrigado pela ajuda não me está aparecer penso que alguma falha ou por ainda não estar ativo tento no das 19 obrigado pelo apoio e ajuda
+
+MORETTO, [2026.12.21 12:18]
+👍👍👍
+
+Tiago, [2026.12.21 12:19]
+Agora já não há período de experiência. Precisas de comprar o equipamento para o poderes iniciar.
+
+Bob, [2026.12.21 12:20]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Bob, [2026.12.21 12:20]
+🎉🎉🎉Através da comunicação presencial e da partilha de experiências, ajudar os membros da equipa a esclarecer dúvidas, melhorar capacidades e definir claramente a direção de desenvolvimento, reforçando ao mesmo tempo a coesão e a confiança da equipa.
+
+Esperamos que mais parceiros organizem ativamente reuniões presenciais e ajudem os membros da equipa com a sua própria experiência, para que a equipa cresça na comunicação e alcance melhores resultados na ação! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01767cb192449ca3552b5d92dec2578f82a90c2f52a597be4717f9c2f84200cc.png)
+[Contexto 2](../../assets/originals/e04a1c8eba78fd7abad4d9bbecfa62f5554d617a91db6b850d67dcd45c4548bf.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/6dcbb1cc0f554f7e8c6b427b16ad1fee00e9d5ae0ed7f80818af18f03ab0bf36.png)
+
+```text
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Nadisonc7, [2026.12.21 12:16]
+bom dia
+
+Tiago, [2026.12.21 12:17]
+[ Vídeo ]
+
+rodrigues, [2026.12.21 12:17]
+Obrigado pela ajuda não me está aparecer penso que alguma falha ou por ainda não estar ativo tento no das 19 obrigado pelo apoio e ajuda
+
+MORETTO, [2026.12.21 12:18]
+👍👍👍
+
+Tiago, [2026.12.21 12:19]
+Agora já não há período de experiência. Precisas de comprar o equipamento para o poderes iniciar.
+
+Bob, [2026.12.21 12:20]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e04a1c8eba78fd7abad4d9bbecfa62f5554d617a91db6b850d67dcd45c4548bf.png)
+[Contexto 2](../../assets/originals/6dcbb1cc0f554f7e8c6b427b16ad1fee00e9d5ae0ed7f80818af18f03ab0bf36.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/f5caa3e0f0b3ba0bd020cd15b9c147d76104a973bf641cb29e5a49e8cf87ea00.png)
+
+```text
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Nadisonc7, [2026.12.21 12:16]
+bom dia
+
+Tiago, [2026.12.21 12:17]
+[ Vídeo ]
+
+rodrigues, [2026.12.21 12:17]
+Obrigado pela ajuda não me está aparecer penso que alguma falha ou por ainda não estar ativo tento no das 19 obrigado pelo apoio e ajuda
+
+MORETTO, [2026.12.21 12:18]
+👍👍👍
+
+Tiago, [2026.12.21 12:19]
+Agora já não há período de experiência. Precisas de comprar o equipamento para o poderes iniciar.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6dcbb1cc0f554f7e8c6b427b16ad1fee00e9d5ae0ed7f80818af18f03ab0bf36.png)
+[Contexto 2](../../assets/originals/f5caa3e0f0b3ba0bd020cd15b9c147d76104a973bf641cb29e5a49e8cf87ea00.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/f782c726b2fed564d76fe42aefc8570e50cde8a5beb8f4137533d79c027888d7.png)
+
+```text
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Nadisonc7, [2026.12.21 12:16]
+bom dia
+
+Tiago, [2026.12.21 12:17]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5caa3e0f0b3ba0bd020cd15b9c147d76104a973bf641cb29e5a49e8cf87ea00.png)
+[Contexto 2](../../assets/originals/f782c726b2fed564d76fe42aefc8570e50cde8a5beb8f4137533d79c027888d7.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/1a81afa6f6f40212068b1c297655021dcd4db31f7572572598d276b1521852a5.png)
+
+```text
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Nadisonc7, [2026.12.21 12:16]
+bom dia
+
+Tiago, [2026.12.21 12:17]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f782c726b2fed564d76fe42aefc8570e50cde8a5beb8f4137533d79c027888d7.png)
+[Contexto 2](../../assets/originals/1a81afa6f6f40212068b1c297655021dcd4db31f7572572598d276b1521852a5.png)
+
