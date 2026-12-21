@@ -8514,3 +8514,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/00d2a940fa0bce810e7a145f8ecddfefe5f5ac5438a7aede7da0e35a08dad452.png)
 [Contexto 8](../../assets/originals/32c437bcc03b96e4e7122a52edf1918f310685e2e3a9c0dfbb51713313fc6dff.png)
 
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/8fd724a436af5153e06c10b19f159b0854a48bf97cf30d469ee61a535fc568b2.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.20 11:31]
+🚀🚀🚀 Atenção, parceiros: faltam 30 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Andrea Bispo, [2026.12.20 11:31]
+👍👏👏👍👆🍾🙏
+
+Andrea Bispo, [2026.12.20 11:39]
+Sim. 
+Cada um conforme  que pode.
+
+Andrea Bispo, [2026.12.20 11:40]
+[ Foto ]
+
+Nadisonc7, [2026.12.20 11:43]
+bom dia
+
+TIMI Mall — Administrador, [2026.12.20 11:45]
+🚀🚀🚀 Atenção, parceiros: faltam 15 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+MarianA, [2026.12.20 11:53]
+[ Foto ]
+
+MarianA, [2026.12.20 11:54]
+[ Foto ]
+
+MarianA, [2026.12.20 11:54]
+Olá a todos, sou a MarianA. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d1dab84b07ec1f600bab5cf77d3e2d38185d660c8cc34ebd007ca16beb45ceb9.png)
+[Contexto 2](../../assets/originals/d47e0acf20524006b88522fabd83a38b6426175cf07ac70a5ad3f693e339ae61.png)
+[Contexto 3](../../assets/originals/ef3a27aa9aaddc12a539d57da9499e5d8e420bc223cbd76e07a3d9004d135acc.png)
+[Contexto 4](../../assets/originals/1a3185ee75a27d14dd7b16787b48325936a375d8d6db059d02ecf54b684840e3.png)
+[Contexto 5](../../assets/originals/0cbb15b4208ed22e2c18f53815bc77728df41ce1dceed2d8bd599b9b089c0466.png)
+[Contexto 6](../../assets/originals/399a0976dc26a4b1fb896d39a1eee8985d156e43d8c24f24b3277c520eb5c54d.png)
+[Contexto 7](../../assets/originals/679d53f7fcff26fdb055cdac07a13602c5348bac4d1074a489860eb4411b9915.png)
+[Contexto 8](../../assets/originals/8fd724a436af5153e06c10b19f159b0854a48bf97cf30d469ee61a535fc568b2.png)
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/b28368fc37374f1e2d3bd54fe60480c5224bb6067eba848f12c882f0562e23b0.png)
+
+```text
+Andrea Bispo, [2026.12.20 11:27]
+[ Foto ]
+
+Solange, [2026.12.20 11:29]
+[ Vídeo ]
+
+Solange, [2026.12.20 11:29]
+[ Foto ]
+
+Solange, [2026.12.20 11:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 11:31]
+🚀🚀🚀 Atenção, parceiros: faltam 30 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Andrea Bispo, [2026.12.20 11:31]
+👍👏👏👍👆🍾🙏
+
+Andrea Bispo, [2026.12.20 11:39]
+Sim. 
+Cada um conforme  que pode.
+
+Andrea Bispo, [2026.12.20 11:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8fd724a436af5153e06c10b19f159b0854a48bf97cf30d469ee61a535fc568b2.png)
+[Contexto 2](../../assets/originals/66a0be691e24ed8b3052a8ea2d20e725da2e8592de850660a78d62bbeab2aa73.png)
+[Contexto 3](../../assets/originals/c60852b7a0d8f58ba46ebc1b2afbb40dd1a191207388a2114fb8fa5e6847ec7a.png)
+[Contexto 4](../../assets/originals/5559694864e8cf2ee2f3a45c14a0bca762083913f14a499a09f370b607b742d2.png)
+[Contexto 5](../../assets/originals/a4b7b85430771a0c02827babf06a59692b3b735fb6d6384f515de44ee85a9364.png)
+[Contexto 6](../../assets/originals/5dcaee71c70ab44b6073b1d728e243108b6511eddbda92a90841acf2a5331e77.png)
+[Contexto 7](../../assets/originals/cd420838159527e14e9fe745edc8435b272d94231b354ef65d49a33182d10c9f.png)
+[Contexto 8](../../assets/originals/b28368fc37374f1e2d3bd54fe60480c5224bb6067eba848f12c882f0562e23b0.png)
+
