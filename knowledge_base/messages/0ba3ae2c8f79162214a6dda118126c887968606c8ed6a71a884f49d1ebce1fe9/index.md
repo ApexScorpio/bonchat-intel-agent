@@ -17670,3 +17670,220 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/3440f7a6a9ba3f6282a657e936f5aedbd3a805a25aff8baa865fd917adc0a79d.png)
 [Contexto 2](../../assets/originals/f291a905344d146ecc9fb3954cb2a1b73f9978b594bc092304b49d7aa8375f12.png)
 
+## Bloco 698
+
+[Imagem de contexto](../../assets/originals/f7a0ce1a3b13085ee3d7d4b2cabf411f281bb80eb5a8241bd56e3eb6fced7dfb.png)
+
+```text
+Silva, [2026.12.21 13:25]
+[ Foto ]
+
+MrFrias, [2026.12.21 13:26]
+Time Alexey
+
+Sandra Pina, [2026.12.21 13:26]
+Agradecida senhor Theodore e TIMi pela recompensa 10usdt ganhos ontem a noite pelo check in da semana passada
+
+Sandra Pina, [2026.12.21 13:26]
+[ Foto ]
+
+Fredgomes, [2026.12.21 13:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f291a905344d146ecc9fb3954cb2a1b73f9978b594bc092304b49d7aa8375f12.png)
+[Contexto 2](../../assets/originals/f7a0ce1a3b13085ee3d7d4b2cabf411f281bb80eb5a8241bd56e3eb6fced7dfb.png)
+
+## Bloco 699
+
+[Imagem de contexto](../../assets/originals/53da6b2d4b0518c87301d0201905995e082686f40acc5138d7d35ad4007bf8fb.png)
+
+```text
+Silva, [2026.12.21 13:25]
+[ Foto ]
+
+MrFrias, [2026.12.21 13:26]
+Time Alexey
+
+Sandra Pina, [2026.12.21 13:26]
+Agradecida senhor Theodore e TIMi pela recompensa 10usdt ganhos ontem a noite pelo check in da semana passada
+
+Sandra Pina, [2026.12.21 13:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f7a0ce1a3b13085ee3d7d4b2cabf411f281bb80eb5a8241bd56e3eb6fced7dfb.png)
+[Contexto 2](../../assets/originals/53da6b2d4b0518c87301d0201905995e082686f40acc5138d7d35ad4007bf8fb.png)
+
+## Bloco 700
+
+[Imagem de contexto](../../assets/originals/7f71ab7889b885007014c9b79c59ede9966c412b31e8736bf411d459b9ff8a4e.png)
+
+```text
+Silva, [2026.12.21 13:25]
+[ Foto ]
+
+MrFrias, [2026.12.21 13:26]
+Time Alexey
+
+Sandra Pina, [2026.12.21 13:26]
+Agradecida senhor Theodore e TIMi pela recompensa 10usdt ganhos ontem a noite pelo check in da semana passada
+
+Sandra Pina, [2026.12.21 13:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/53da6b2d4b0518c87301d0201905995e082686f40acc5138d7d35ad4007bf8fb.png)
+[Contexto 2](../../assets/originals/7f71ab7889b885007014c9b79c59ede9966c412b31e8736bf411d459b9ff8a4e.png)
+
+## Bloco 701
+
+[Imagem de contexto](../../assets/originals/8a6f355b665ec2bdaed71c099ad09e4c562d7be8f758183aca7e000003533f43.png)
+
+```text
+TIMI, [2026.12.21 13:25]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:25]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Silva, [2026.12.21 13:25]
+[ Foto ]
+
+MrFrias, [2026.12.21 13:26]
+Time Alexey
+
+Sandra Pina, [2026.12.21 13:26]
+Agradecida senhor Theodore e TIMi pela recompensa 10usdt ganhos ontem a noite pelo check in da semana passada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe8a03b91b5bbc0422146f20f14547f89b5b200cb184cf9c512026447a8b27e2.png)
+[Contexto 2](../../assets/originals/8a6f355b665ec2bdaed71c099ad09e4c562d7be8f758183aca7e000003533f43.png)
+
+## Bloco 702
+
+[Imagem de contexto](../../assets/originals/4962b5d6634fb2ec998ead4f090b434f29368b79817b32e2fce71fee001f6154.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:24]
+Boa tarde Gente linda.
+Por exemplo hoje era o 68
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+TIMI, [2026.12.21 13:25]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:25]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Silva, [2026.12.21 13:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a6f355b665ec2bdaed71c099ad09e4c562d7be8f758183aca7e000003533f43.png)
+[Contexto 2](../../assets/originals/4962b5d6634fb2ec998ead4f090b434f29368b79817b32e2fce71fee001f6154.png)
+
+## Bloco 703
+
+[Imagem de contexto](../../assets/originals/8a85efbd55f0d2735336a4e449d1662760745e54a036b7faa2683c8dbd6ff4f7.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:24]
+Boa tarde Gente linda.
+Por exemplo hoje era o 68
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+TIMI, [2026.12.21 13:25]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:25]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Silva, [2026.12.21 13:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4962b5d6634fb2ec998ead4f090b434f29368b79817b32e2fce71fee001f6154.png)
+[Contexto 2](../../assets/originals/8a85efbd55f0d2735336a4e449d1662760745e54a036b7faa2683c8dbd6ff4f7.png)
+
+## Bloco 704
+
+[Imagem de contexto](../../assets/originals/9ed0a580a9847556e701ba7a714033eda1d6f5f4d39ba009baeef4fba893a14d.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:24]
+Boa tarde Gente linda.
+Por exemplo hoje era o 68
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+TIMI, [2026.12.21 13:25]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:25]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Silva, [2026.12.21 13:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a85efbd55f0d2735336a4e449d1662760745e54a036b7faa2683c8dbd6ff4f7.png)
+[Contexto 2](../../assets/originals/9ed0a580a9847556e701ba7a714033eda1d6f5f4d39ba009baeef4fba893a14d.png)
+
