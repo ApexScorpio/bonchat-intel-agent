@@ -10027,3 +10027,51 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/32ac20b451aaf6c03fd31aa0e3a1f509bc8a5ccb31ee82b6d5cee522cac7b552.png)
 [Contexto 2](../../assets/originals/bb0656975ee2c70697ebcaaf3682fa609644234613a998a2053793aff0f88ee9.png)
 
+## Bloco 423
+
+[Imagem de contexto](../../assets/originals/b0369e8d0f3ca39e5ad49285b6cd8e357d6f348b426fb08651c77648a1810eec.png)
+
+```text
+Dezirre, [2026.12.21 16:12]
+[ Foto ]
+
+Lisa, [2026.12.21 16:12]
+Boa tarde
+
+TIMI, [2026.12.21 16:12]
+[ Foto ]
+
+TIMI, [2026.12.21 16:12]
+📢 ESTÃO TODOS CONVIDADOS A PARTICIPAR DA NOSSA LIVE! 🚀
+
+Venham acompanhar, aprender, esclarecer dúvidas e ficar por dentro das novidades da TIMI!
+🎁 Participe e tenha também a possibilidade de ganhar bônus de resgate!
+📅 Segunda, quarta, sexta e sábado
+⏰ Às 16h05
+📺 Acesse nosso canal:
+https://youtube.com/@timiecomov?si=LmkaDVjAsMDr89NX
+💚 Contamos com a participação de todos! Compartilhe e convide seus parceiros!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb0656975ee2c70697ebcaaf3682fa609644234613a998a2053793aff0f88ee9.png)
+[Contexto 2](../../assets/originals/b0369e8d0f3ca39e5ad49285b6cd8e357d6f348b426fb08651c77648a1810eec.png)
+
+## Bloco 424
+
+[Imagem de contexto](../../assets/originals/b636f82b6d2e7544bcc288b4be4da1d2c0bb4fd67cee4f7449672a91b21d961c.png)
+
+```text
+Dezirre, [2026.12.21 16:12]
+[ Foto ]
+
+Lisa, [2026.12.21 16:12]
+Boa tarde
+
+TIMI, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b636f82b6d2e7544bcc288b4be4da1d2c0bb4fd67cee4f7449672a91b21d961c.png)
+

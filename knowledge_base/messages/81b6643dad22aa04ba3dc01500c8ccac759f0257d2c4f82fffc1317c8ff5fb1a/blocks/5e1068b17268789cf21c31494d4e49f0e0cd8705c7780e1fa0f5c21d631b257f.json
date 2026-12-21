@@ -1,0 +1,105 @@
+{
+  "raw_text": "Dezirre, [2026.12.21 16:12]\r\n[ Foto ]\r\n\r\nLisa, [2026.12.21 16:12]\r\nBoa tarde\r\n\r\nTIMI, [2026.12.21 16:12]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.21 16:12]\r\n📢 ESTÃO TODOS CONVIDADOS A PARTICIPAR DA NOSSA LIVE! 🚀\r\n\r\nVenham acompanhar, aprender, esclarecer dúvidas e ficar por dentro das novidades da TIMI!\r\n🎁 Participe e tenha também a possibilidade de ganhar bônus de resgate!\r\n📅 Segunda, quarta, sexta e sábado\r\n⏰ Às 16h05\r\n📺 Acesse nosso canal:\r\nhttps://youtube.com/@timiecomov?si=LmkaDVjAsMDr89NX\r\n💚 Contamos com a participação de todos! Compartilhe e convide seus parceiros!",
+  "raw_sha256": "3546b4854674bad6646fda542110b49c2b4fdbb696f1ffefa855ca45d539853f",
+  "native_headers": [
+    {
+      "author": "Dezirre",
+      "date": "2026-12-21",
+      "time": "16:12",
+      "offset": 0
+    },
+    {
+      "author": "Lisa",
+      "date": "2026-12-21",
+      "time": "16:12",
+      "offset": 41
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-21",
+      "time": "16:12",
+      "offset": 80
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-21",
+      "time": "16:12",
+      "offset": 118
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    560,
+    452
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T19:09:55.878721",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.3210962999146432,
+      "frame_hash": "8ccf305c771359bb7b73db4dd63beb234b4dedaecd542e0c478e73f24d05ba1c"
+    },
+    {
+      "count": 4,
+      "retained_before_extension": 3,
+      "wheel_step": 600,
+      "wheel_cap": 600,
+      "advance_elapsed_seconds": 2.064292300026864,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "afb68b5989a4819f49dd1ed084a40900be9f407480e095634504580acc2986a4",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.654634900158271,
+  "elapsed_seconds": 6.735449000028893,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "4c6b463e8467e463028d26a33ea3d161cc34cf3b7382f0d007cb54f0de024e2d",
+    "after_sha256": "4c6b463e8467e463028d26a33ea3d161cc34cf3b7382f0d007cb54f0de024e2d"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "8ccf305c771359bb7b73db4dd63beb234b4dedaecd542e0c478e73f24d05ba1c",
+      "original_sha256": "bb0656975ee2c70697ebcaaf3682fa609644234613a998a2053793aff0f88ee9"
+    },
+    {
+      "frame_hash": "afb68b5989a4819f49dd1ed084a40900be9f407480e095634504580acc2986a4",
+      "original_sha256": "b0369e8d0f3ca39e5ad49285b6cd8e357d6f348b426fb08651c77648a1810eec"
+    }
+  ],
+  "frame_hash": "afb68b5989a4819f49dd1ed084a40900be9f407480e095634504580acc2986a4",
+  "original_sha256": "b0369e8d0f3ca39e5ad49285b6cd8e357d6f348b426fb08651c77648a1810eec",
+  "scan_key": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "block_id": "5e1068b17268789cf21c31494d4e49f0e0cd8705c7780e1fa0f5c21d631b257f",
+  "context_images": [
+    {
+      "frame_hash": "8ccf305c771359bb7b73db4dd63beb234b4dedaecd542e0c478e73f24d05ba1c",
+      "original_sha256": "bb0656975ee2c70697ebcaaf3682fa609644234613a998a2053793aff0f88ee9",
+      "image": "knowledge_base/assets/originals/bb0656975ee2c70697ebcaaf3682fa609644234613a998a2053793aff0f88ee9.png"
+    },
+    {
+      "frame_hash": "afb68b5989a4819f49dd1ed084a40900be9f407480e095634504580acc2986a4",
+      "original_sha256": "b0369e8d0f3ca39e5ad49285b6cd8e357d6f348b426fb08651c77648a1810eec",
+      "image": "knowledge_base/assets/originals/b0369e8d0f3ca39e5ad49285b6cd8e357d6f348b426fb08651c77648a1810eec.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/b0369e8d0f3ca39e5ad49285b6cd8e357d6f348b426fb08651c77648a1810eec.png",
+  "context_image_kind": "conversation_screenshot"
+}
