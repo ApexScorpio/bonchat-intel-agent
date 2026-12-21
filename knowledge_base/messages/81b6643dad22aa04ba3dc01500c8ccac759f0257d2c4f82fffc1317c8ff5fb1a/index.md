@@ -3384,3 +3384,172 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/8315dedd6c9ed362afde0a5e236e3f2f0e49a5f7e9936595ac8c310fa873dd92.png)
 [Contexto 2](../../assets/originals/304a442bc08eb9a587dfbddff324df17d53287b29650e39a358f77def977b1c0.png)
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/710e23a54e3f6a62c0878b93347bce5fe633925101508d7e81fa325d16ca3c5e.png)
+
+```text
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 16:58]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+KMBS, [2026.12.21 16:58]
+Olá a todos! Sou o kevellyn.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 354 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+TIMI BRASIL 🇧🇷✨ Gratidão!!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7307f36dfef7b3c02276c6a830c4b02e684dd18627675f60d9a1b924d71c934a.png)
+[Contexto 2](../../assets/originals/710e23a54e3f6a62c0878b93347bce5fe633925101508d7e81fa325d16ca3c5e.png)
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/472812e45c95a6ae00680fab6b87f720b0f2b295c52d4c889db855ef7c0de8c2.png)
+
+```text
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 16:58]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+KMBS, [2026.12.21 16:58]
+Olá a todos! Sou o kevellyn.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 354 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+TIMI BRASIL 🇧🇷✨ Gratidão!!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/710e23a54e3f6a62c0878b93347bce5fe633925101508d7e81fa325d16ca3c5e.png)
+[Contexto 2](../../assets/originals/472812e45c95a6ae00680fab6b87f720b0f2b295c52d4c889db855ef7c0de8c2.png)
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/e466857cd1e038eec55913995a230d58ea0a10c34ee1e94e64bfb6d7d0b9a353.png)
+
+```text
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 16:58]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+KMBS, [2026.12.21 16:58]
+Olá a todos! Sou o kevellyn.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 354 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+TIMI BRASIL 🇧🇷✨ Gratidão!!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/472812e45c95a6ae00680fab6b87f720b0f2b295c52d4c889db855ef7c0de8c2.png)
+[Contexto 2](../../assets/originals/e466857cd1e038eec55913995a230d58ea0a10c34ee1e94e64bfb6d7d0b9a353.png)
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/83e92e6eff50177ab0c091ceec9d9c7f4f7ff077d00948c5ab107719b96929fd.png)
+
+```text
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e466857cd1e038eec55913995a230d58ea0a10c34ee1e94e64bfb6d7d0b9a353.png)
+[Contexto 2](../../assets/originals/83e92e6eff50177ab0c091ceec9d9c7f4f7ff077d00948c5ab107719b96929fd.png)
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/1bbb625fa50ee904cc02873a07319f8438304a95517ca72d8d176eb8fc2daaf0.png)
+
+```text
+Paula, [2026.12.21 16:57]
+[ Foto ]
+
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f2133d075d283dce1c9de100a5deb66a8b30ed1cb8472aaee1434154c04d34fd.png)
+[Contexto 2](../../assets/originals/1bbb625fa50ee904cc02873a07319f8438304a95517ca72d8d176eb8fc2daaf0.png)
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/1d76590b7eb4980bb7bccbd9d4a5dbeeb2cd20da758fd83571de2055f353d1d9.png)
+
+```text
+Paula, [2026.12.21 16:57]
+[ Foto ]
+
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c7c2d49dd7705cdb858c945e64e726ec9a25d6eb9198f1aaf2ed50141cf4dae.png)
+[Contexto 2](../../assets/originals/1d76590b7eb4980bb7bccbd9d4a5dbeeb2cd20da758fd83571de2055f353d1d9.png)
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/7ec6fb9e16483367c0de7bf8e44fef3e81c6bc95f38fec1ba36013f09951bd6a.png)
+
+```text
+Rosi Soares, [2026.12.21 16:56]
+[ Foto ]
+
+Rosi Soares, [2026.12.21 16:57]
+salário na conta! Obrigado James e TIMI.
+
+Paula, [2026.12.21 16:57]
+[ Foto ]
+
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d76590b7eb4980bb7bccbd9d4a5dbeeb2cd20da758fd83571de2055f353d1d9.png)
+[Contexto 2](../../assets/originals/7ec6fb9e16483367c0de7bf8e44fef3e81c6bc95f38fec1ba36013f09951bd6a.png)
+
