@@ -8257,3 +8257,62 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ebc2f13caf6ee5c5cb4fb547ac2c8a8ce2aee1ecc07a25efd610994c5562daf8.png)
 [Contexto 8](../../assets/originals/b9a7d7297166de1a03084fd0a0412dfc5d3f97caf47cd6258962d8832e4f27ad.png)
 
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/c9950d6b39448061468e9df48f30ba3f3dd65bdeb5403d9104b330134e3dc623.png)
+
+```text
+Miguel, [2026.12.20 12:30]
+[ Foto ]
+
+Tiago, [2026.12.20 12:45]
+[ Foto ]
+
+Tiago, [2026.12.20 12:46]
+[ Foto ]
+
+Tiago, [2026.12.20 12:47]
+Consegui convidar o meu amigo para se juntar ao TIMI como parceiro. Ele tem o dispositivo T5, gera rendimentos e ainda recebeu o benefício de 7 dias de rendimentos do dispositivo T6.
+
+Tiago, [2026.12.20 12:48]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.20 12:50]
+boa tarde pessoal Timi
+
+Tiago, [2026.12.20 12:50]
+Olá a todos, sou o Tiago. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.20 12:57]
+[ Foto ]
+
+TIMI, [2026.12.20 12:57]
+⏳ Contagem decrescente da campanha de benefícios: restam 11 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b9a7d7297166de1a03084fd0a0412dfc5d3f97caf47cd6258962d8832e4f27ad.png)
+[Contexto 2](../../assets/originals/e7a2a3cd543c2a7b87966439f044b017b49a5e2f19a2a827ec55056748e904a8.png)
+[Contexto 3](../../assets/originals/0beea722a8f39144164d5f099d6fd862aaa29a04739f65ed01bfcc3b32845b7a.png)
+[Contexto 4](../../assets/originals/95a11d384a36bd2eb653ee289b785f8eab2819c69813983a37018b1f104851e6.png)
+[Contexto 5](../../assets/originals/09671875732a4ec55abef3feeaca739afead3f1e60a2c96d6adbde17f429e90c.png)
+[Contexto 6](../../assets/originals/8639ec44164ab7007acb35b1594440533acd9b583352d130d90ae5815a78cc84.png)
+[Contexto 7](../../assets/originals/bfe4b87562e415c902f1e5eebc5d0ed7326d3fcbcc0a46edb0f7a8709ce7e093.png)
+[Contexto 8](../../assets/originals/c9950d6b39448061468e9df48f30ba3f3dd65bdeb5403d9104b330134e3dc623.png)
+
