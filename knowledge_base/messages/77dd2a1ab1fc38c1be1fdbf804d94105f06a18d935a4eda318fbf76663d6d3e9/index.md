@@ -812,3 +812,242 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/41564d94514c1989206a4b5228c24b324f73b6b628a00ccc490f8c0a2b39abbc.png)
 [Contexto 8](../../assets/originals/73f312d2d0938c0d41bbc741d7962a1304a77a54ee585ac678bbb1e455b29d18.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/51c0366235329f79b1d62e603eaa7111c796b93f64cc938eb564a2ccc89b348a.png)
+
+```text
+Aline, [2026.12.20 21:46]
+[ Vídeo ]
+
+Aline, [2026.12.20 21:46]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 21:48]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 21:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.20 21:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.20 21:48]
+✅✅✅🎉🎉🎉
+
+TIMI — Rua Comercial: Mobilidade Verde, Criando o Futuro Juntos!
+
+📍 Brasil · Estado da Paraíba · João Pessoa
+📍 Mercado Público de Mangabeira
+
+A TIMI estabeleceu uma parceria com os comerciantes locais, com o objetivo de aumentar ainda mais a notoriedade da marca, criar mais oportunidades de divulgação e intercâmbio para os comerciantes locais e impulsionar o desenvolvimento conjunto do comércio da região.
+
+Através da promoção da marca, da partilha de recursos e do apoio mútuo entre os comerciantes, ajudamos os parceiros comerciais a aumentar a sua visibilidade, atrair mais clientes e explorar novas oportunidades de cooperação comercial.
+
+Acreditamos sempre que uma cooperação verdadeiramente valiosa se baseia na integridade, na transparência, no apoio mútuo e no benefício recíproco.
+
+🤝 De mãos dadas com os comerciantes locais, exploramos juntos novas oportunidades de desenvolvimento e injetamos mais vitalidade no comércio local!
+
+🚀 TIMI, fazendo com que a cooperação crie mais possibilidades!
+
+Yolanda, [2026.12.20 21:50]
+[ Foto ]
+
+DasNeves, [2026.12.20 21:56]
+Olá a todos! Sou a Homilzio.
+
+Hoje, consegui ajudar o meu colega de equipa Flávia a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b99ca8346f99befe10ad9f1fd0f22e1c6972b7008da423af6d374e16a53e706e.png)
+[Contexto 2](../../assets/originals/af03903033e1142e3b1d5a7f8cd121c3b142ef117fcf80b5f0baeca5414d460a.png)
+[Contexto 3](../../assets/originals/766c882ac318d009d3d9eb4f23a7d2aa9130528036bf8917ebfd98f6e0c73172.png)
+[Contexto 4](../../assets/originals/5682131652dc239d1b8c9934eca8a2d810ecb7e4acec9e5dd6a15a398d3ac8e4.png)
+[Contexto 5](../../assets/originals/05f61daebc1c6a50519144014be6dbe89d80eac8ea06f7b8e76422f90150f4f2.png)
+[Contexto 6](../../assets/originals/175144c42b74575d8b9a6d9de79f921a08800183cdf0ba459448adc0dc23ad54.png)
+[Contexto 7](../../assets/originals/12b11cfb817cfbed932cbfae2456a067b0cd56613d21d415adcc4b7fea40fab6.png)
+[Contexto 8](../../assets/originals/27630fc6e7a0bcf3890253acb1ce072af6c963c7726c63363d6bd44555c19c1b.png)
+[Contexto 9](../../assets/originals/51c0366235329f79b1d62e603eaa7111c796b93f64cc938eb564a2ccc89b348a.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/1350085e103dd69857a2abf8d9a9c0fa16d7101298a8e0fa4d3490704e0c36ad.png)
+
+```text
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Jeferson, [2026.12.20 21:30]
+Olá a todos! 👋😊
+Sou o Jeferson🎉 Hoje consegui recrutar 1 novo membro para a equipa🚀📈
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 50% de bónus de recrutamento: 202,5 USDT
+Total acumulado: 607,5
+
+O meu amigo recebeu 7 dias de acesso ao T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+Elaine, [2026.12.20 21:34]
+[ Vídeo ]
+
+Elaine, [2026.12.20 21:34]
+Mais um novo parceiro TIMI. Mesmo a distância, consegui ajudar meu L1, o Fábio, que está em Rio das Ostras.
+
+Aline, [2026.12.20 21:46]
+[ Vídeo ]
+
+Aline, [2026.12.20 21:46]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51c0366235329f79b1d62e603eaa7111c796b93f64cc938eb564a2ccc89b348a.png)
+[Contexto 2](../../assets/originals/7a61048fbfbb05a443629e9d265347700c2d395f2e00d6ef0bd793381a1dc499.png)
+[Contexto 3](../../assets/originals/7238f718d13e22c910a109676ae11053b9a0cbf1b6efcc1aa5b91df677f21c03.png)
+[Contexto 4](../../assets/originals/d83512747b7613a252149453dee0cdb5495734b135539b505836129113d7edd1.png)
+[Contexto 5](../../assets/originals/e11920d94ad2f47c8713487337871b2909b698330321a2b06e768b9ee272e457.png)
+[Contexto 6](../../assets/originals/323da3f4877e944b92d21447e6ed4818969594afb71730b620094b64bc2551a9.png)
+[Contexto 7](../../assets/originals/542062897a2a3311b1391df509afe0cca18a4d6b4907c69a5b9dbf6bd7b53ccf.png)
+[Contexto 8](../../assets/originals/1350085e103dd69857a2abf8d9a9c0fa16d7101298a8e0fa4d3490704e0c36ad.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/ce2aea13f5236c66662cc5f420a29618fa575eada62257f919cf9c25d12f5d42.png)
+
+```text
+lucy, [2026.12.20 20:13]
+[ Foto ]
+
+lucy, [2026.12.20 20:13]
+Olá a todos! Sou a Lucy. 🎉
+
+Com o meu esforço e a colaboração dos meus colegas de equipa, consegui ajudar um membro L1 a ser promovido a Agente Júnior.
+
+Com esta promoção, recebi uma recompensa de 100 USDT.
+
+Quero agradecer ao meu Gestor Alexey pelo apoio. 
+A Joana Victória pelo apoio incondicional 🫂
+Esta conquista não é só o reconhecimento do meu esforço pessoal, mas também o resultado do crescimento de toda a equipa. 💪🏽
+
+Lanes, [2026.12.20 20:45]
+Olá a todos, sou o Fagner.
+
+Hoje recrutei com sucesso o 5.º membro e subi a SS Elite!
+
+Já recebi 1000 USDT de recompensa do plano de crescimento SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa SS Elite.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigado à minha convidadora Rebecca e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Carlos, [2026.12.20 21:24]
+boa noiteeee, esta semana mais um novo membro. mais perto de subir. obrigado a todos
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d96043752c792f165eb65f7ea99e69bce9778222248cee43205c9ee4cadeb55b.png)
+[Contexto 2](../../assets/originals/5fe44e02e66968ff5fd4db2dc293be131fd3460f8548c2e258c67518a4a73490.png)
+[Contexto 3](../../assets/originals/c47f15346470c3b62549ecaa00cfcfc89a66d8de614bf85e65808ceb11a9bd7f.png)
+[Contexto 4](../../assets/originals/df221efcae60ec047aac51d1e8fee45564f45fed6a7f3cbf7f0ffbf54349d568.png)
+[Contexto 5](../../assets/originals/66c286e10c14a3ab419a1acb4d04196e2e047adea6d00bc592d6364f3e57f53d.png)
+[Contexto 6](../../assets/originals/57f60c5d17e59746df31a4a5e1e2bcea3a72a25d9105c564a9615a5bdf4985e9.png)
+[Contexto 7](../../assets/originals/58c9d15127fc6de6c2ce6f944b9bb0b2423c610d1404c4a788e27f89a437b0c7.png)
+[Contexto 8](../../assets/originals/ce2aea13f5236c66662cc5f420a29618fa575eada62257f919cf9c25d12f5d42.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/32fb0ee81c8afed8a200d21633b1b905e8eecb2f1c54565c642d8951cd213e4f.png)
+
+```text
+Hugo Costa, [2026.12.20 19:28]
+[ Foto ]
+
+Fernando, [2026.12.20 19:31]
+[ Foto ]
+
+Gustavo Loureiro, [2026.12.20 19:31]
+[ Foto ]
+
+Fernando, [2026.12.20 19:32]
+Parabéns Marcelo! só sucesso 😎
+
+Silva, [2026.12.20 19:34]
+Obrigado meu amigo, TMJ
+👊
+
+Fernando, [2026.12.20 19:39]
+😎👏👏👏💪💪
+
+OLIM, [2026.12.20 20:07]
+ola alguém  tem o link  do youtub
+
+Elaine, [2026.12.20 20:11]
+Já é um sucesso! Brasil vamos pedalar com consciência e deixar a TIMI realizar todos os nossos sonhos!
+
+lucy, [2026.12.20 20:13]
+[ Foto ]
+
+lucy, [2026.12.20 20:13]
+Olá a todos! Sou a Lucy. 🎉
+
+Com o meu esforço e a colaboração dos meus colegas de equipa, consegui ajudar um membro L1 a ser promovido a Agente Júnior.
+
+Com esta promoção, recebi uma recompensa de 100 USDT.
+
+Quero agradecer ao meu Gestor Alexey pelo apoio. 
+A Joana Victória pelo apoio incondicional 🫂
+Esta conquista não é só o reconhecimento do meu esforço pessoal, mas também o resultado do crescimento de toda a equipa. 💪🏽
+
+Lanes, [2026.12.20 20:45]
+Olá a todos, sou o Fagner.
+
+Hoje recrutei com sucesso o 5.º membro e subi a SS Elite!
+
+Já recebi 1000 USDT de recompensa do plano de crescimento SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa SS Elite.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigado à minha convidadora Rebecca e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce2aea13f5236c66662cc5f420a29618fa575eada62257f919cf9c25d12f5d42.png)
+[Contexto 2](../../assets/originals/7167ec95752336fac5e215ca3d601038ab9a08f047f8ef4c74388deb39cfdbbb.png)
+[Contexto 3](../../assets/originals/d6fd8ccbb44dbbef6875b2a8fd70d1af358c5fa12daf01767bd28c601393909d.png)
+[Contexto 4](../../assets/originals/67ea06294caebb4b39358f831f3cd57575c8ea34381f0c009d111d3810417727.png)
+[Contexto 5](../../assets/originals/c4854cdef20afb8680e476c044516098cb15c8af7ba8b5c880205a55511475b9.png)
+[Contexto 6](../../assets/originals/a4578758ffe54a5402fc85b053d29ef3dffd416d7447545306790255b99cb887.png)
+[Contexto 7](../../assets/originals/27871406872fba8104448bf10f202c923b8d0753f5378d4e4aa00be88538e295.png)
+[Contexto 8](../../assets/originals/32fb0ee81c8afed8a200d21633b1b905e8eecb2f1c54565c642d8951cd213e4f.png)
+
