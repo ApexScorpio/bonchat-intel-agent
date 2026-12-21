@@ -8757,3 +8757,111 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/85510fb95cf13250dd5590b491cfb6bea1bf52f9c4e9b3ab6a65654fc6ed2232.png)
 [Contexto 9](../../assets/originals/fe02dae184324e6ff8182b54d5a088fef1c9f8fea8dd3a75640682dc805d66c6.png)
 
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/cccdda6f309c0318e229ec7e25211ae37e86a3861fd8c7e041f0180dde8b352f.png)
+
+```text
+Sílvia Diogo, [2026.12.20 11:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.20 11:05]
+⏳ Contagem decrescente da campanha de benefícios: restam 14 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Sílvia Diogo, [2026.12.20 11:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.20 11:05]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.20 11:05]
+[ Foto ]
+
+Andrea Bispo, [2026.12.20 11:11]
+Bom dia linda !.
+🙏
+Poi's..🤔🤗
+
+Carlos Brandão, [2026.12.20 11:11]
+Bom diaa a todos, ótimo domingo
+
+Carlos Brandão, [2026.12.20 11:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe02dae184324e6ff8182b54d5a088fef1c9f8fea8dd3a75640682dc805d66c6.png)
+[Contexto 2](../../assets/originals/2c3aece3cb55c83f14fd4c85607f10f9067e9e5e9b8e788543da7fd8c349981f.png)
+[Contexto 3](../../assets/originals/ebeca8e27a6706e4f91c1d0f40c269023ed6ee2b84593862c2cb5b475aa11a20.png)
+[Contexto 4](../../assets/originals/0bec2f1adae1383123e480b95bcb32e72ebce471042dbaa455359c897add4633.png)
+[Contexto 5](../../assets/originals/7006bdf23cf32e3898acebe6d44fd0285b826721b8374cae945530effc89a39b.png)
+[Contexto 6](../../assets/originals/626f971b6c2d320739c89b142854772a267196d68a7f7d5f7de7ac59f8a6b8de.png)
+[Contexto 7](../../assets/originals/ed8444b86c444d2ad938214c9b25381e0a9e937b60d8d05754bdee9f0db30635.png)
+[Contexto 8](../../assets/originals/cccdda6f309c0318e229ec7e25211ae37e86a3861fd8c7e041f0180dde8b352f.png)
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/cf5df943aa2e2470d1dba4a990e0fffddc12a4f9994e586864366578d226b2ef.png)
+
+```text
+Sílvia Diogo, [2026.12.20 11:05]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.20 11:05]
+🔥Partilha de parceiros: juntar-se à TIMI e ganhar 2500 euros por mês exige apenas 3 passos,
+
+enquanto na vida real, para atingir um rendimento mensal de 2100 euros, é preciso trabalhar 30–35 anos.
+
+Através do conteúdo deste vídeo, o que é que todos vão escolher?
+
+Sílvia Diogo, [2026.12.20 11:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.20 11:05]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.20 11:05]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.20 11:05]
+✅✅✅🎉🎉🎉
+O Quimberto, agente de nível 2 da equipa do Alexey, organizou e realizou com sucesso um encontro presencial em Bragança, com a participação de 30 pessoas!
+
+Este evento demonstrou plenamente a excelente capacidade de organização, execução e espírito de colaboração em equipa do Quimberto, e também proporcionou aos participantes a oportunidade de comunicar presencialmente, aprender e conhecer o TIMI.
+
+Sílvia Diogo, [2026.12.20 11:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.20 11:05]
+⏳ Contagem decrescente da campanha de benefícios: restam 14 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Sílvia Diogo, [2026.12.20 11:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cccdda6f309c0318e229ec7e25211ae37e86a3861fd8c7e041f0180dde8b352f.png)
+[Contexto 2](../../assets/originals/40a065318af57868fa13e495b549eb1fe5869fafa93457c1b82ad61e7f1c49e3.png)
+[Contexto 3](../../assets/originals/31f34e307522cac45f16922171c06b7bccf807548f345e2de4007646e5e19b77.png)
+[Contexto 4](../../assets/originals/d468fdb3129414a8981b34cb1bb5b4da61b1eeaf40720b51e45d64fac3b61337.png)
+[Contexto 5](../../assets/originals/48681df39f8b6b7fd3c2dba5f527c28ce81282478db76908f7a6e004dfe6e2cb.png)
+[Contexto 6](../../assets/originals/29df73fff437702560e41e5db04f9c9f326f31ae5ce6da2385e67f616817a1a4.png)
+[Contexto 7](../../assets/originals/76fef152116c21bb1837daf5d7d13a4e582de68df49abdb7bd0b233958ec6d7d.png)
+[Contexto 8](../../assets/originals/cf5df943aa2e2470d1dba4a990e0fffddc12a4f9994e586864366578d226b2ef.png)
+
