@@ -10794,3 +10794,145 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/b9dd1085dd9871c07616cb0c7d49b524fc67f0b9e9086e75dff79ecbde573839.png)
 [Contexto 2](../../assets/originals/023a41102355895e78d1199763a4ffa0e155635d788b7258b50e2770002f3fcf.png)
 
+## Bloco 460
+
+[Imagem de contexto](../../assets/originals/768014f0a240aad6b022394e0a35f913d50f67ca9113cd10ec8624ae31179b8e.png)
+
+```text
+Dino Silva, [2026.12.21 16:12]
+[ Foto ]
+
+Marcia, [2026.12.21 16:12]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/023a41102355895e78d1199763a4ffa0e155635d788b7258b50e2770002f3fcf.png)
+[Contexto 2](../../assets/originals/768014f0a240aad6b022394e0a35f913d50f67ca9113cd10ec8624ae31179b8e.png)
+
+## Bloco 461
+
+[Imagem de contexto](../../assets/originals/ffe4d22bf948321e200e3c0d1f1ffa1b39817c31ece46757231a974c6b6e3b96.png)
+
+```text
+Ivoneide, [2026.12.21 16:12]
+ok
+
+Dino Silva, [2026.12.21 16:12]
+[ Foto ]
+
+Marcia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/768014f0a240aad6b022394e0a35f913d50f67ca9113cd10ec8624ae31179b8e.png)
+[Contexto 2](../../assets/originals/ffe4d22bf948321e200e3c0d1f1ffa1b39817c31ece46757231a974c6b6e3b96.png)
+
+## Bloco 462
+
+[Imagem de contexto](../../assets/originals/26e682dc7597fdbe01b9d8ae74aa1f17ae83a3febc0dae0b4016d14c06f0dc51.png)
+
+```text
+Rosélia, [2026.12.21 16:12]
+[ Foto ]
+
+Ivoneide, [2026.12.21 16:12]
+ok
+
+Dino Silva, [2026.12.21 16:12]
+[ Foto ]
+
+Marcia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ffe4d22bf948321e200e3c0d1f1ffa1b39817c31ece46757231a974c6b6e3b96.png)
+[Contexto 2](../../assets/originals/26e682dc7597fdbe01b9d8ae74aa1f17ae83a3febc0dae0b4016d14c06f0dc51.png)
+
+## Bloco 463
+
+[Imagem de contexto](../../assets/originals/e67c95a615185774d87aced17d93b098f450710103fde6769de88c944835276e.png)
+
+```text
+Rosélia, [2026.12.21 16:12]
+[ Foto ]
+
+Ivoneide, [2026.12.21 16:12]
+ok
+
+Dino Silva, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/26e682dc7597fdbe01b9d8ae74aa1f17ae83a3febc0dae0b4016d14c06f0dc51.png)
+[Contexto 2](../../assets/originals/e67c95a615185774d87aced17d93b098f450710103fde6769de88c944835276e.png)
+
+## Bloco 464
+
+[Imagem de contexto](../../assets/originals/3d3258a768fce02af46bbeb71bdc889693c0d8773e61195a1e6aafe1d3248242.png)
+
+```text
+Natalia, [2026.12.21 16:12]
+[ Foto ]
+
+Rosélia, [2026.12.21 16:12]
+[ Foto ]
+
+Ivoneide, [2026.12.21 16:12]
+ok
+
+Dino Silva, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e67c95a615185774d87aced17d93b098f450710103fde6769de88c944835276e.png)
+[Contexto 2](../../assets/originals/3d3258a768fce02af46bbeb71bdc889693c0d8773e61195a1e6aafe1d3248242.png)
+
+## Bloco 465
+
+[Imagem de contexto](../../assets/originals/ef66695a728430477c03c89a90de768ae424fb953e7588b9fe9ec703724e4ccc.png)
+
+```text
+Natalia, [2026.12.21 16:12]
+[ Foto ]
+
+Rosélia, [2026.12.21 16:12]
+[ Foto ]
+
+Ivoneide, [2026.12.21 16:12]
+ok
+
+Dino Silva, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d3258a768fce02af46bbeb71bdc889693c0d8773e61195a1e6aafe1d3248242.png)
+[Contexto 2](../../assets/originals/ef66695a728430477c03c89a90de768ae424fb953e7588b9fe9ec703724e4ccc.png)
+
+## Bloco 466
+
+[Imagem de contexto](../../assets/originals/98d718f2a6d830add26f65da78ebd70f80c8bb9e0943f06551cbde478e12695f.png)
+
+```text
+Sónia Leal assistente, [2026.12.21 16:12]
+[ Foto ]
+
+Natalia, [2026.12.21 16:12]
+[ Foto ]
+
+Rosélia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef66695a728430477c03c89a90de768ae424fb953e7588b9fe9ec703724e4ccc.png)
+[Contexto 2](../../assets/originals/98d718f2a6d830add26f65da78ebd70f80c8bb9e0943f06551cbde478e12695f.png)
+
