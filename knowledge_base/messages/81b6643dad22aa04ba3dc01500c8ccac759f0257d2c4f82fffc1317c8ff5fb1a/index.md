@@ -15133,3 +15133,164 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/f9c07cdfc79fc1731f8fea8f45b428bcb7f456ae2aa09ef2d9078eab7c29c72e.png)
 [Contexto 2](../../assets/originals/74e18f38ba59e79f88ae9b0ef88d9455cd578e968d31ce273c28fa72587acca9.png)
 
+## Bloco 605
+
+[Imagem de contexto](../../assets/originals/90853fae00c8a29235bbaaf685f6ab61cedb42caf5b752fb5a96d886e27df86b.png)
+
+```text
+Olivia, [2026.12.21 14:49]
+[ Foto ]
+
+Olivia, [2026.12.21 14:49]
+Os membros da equipa também já estão prontos para comprar às 20h00
+
+Joana Victória💎, [2026.12.21 14:50]
+[ Vídeo ]
+
+Joana Victória💎, [2026.12.21 14:50]
+Houve pessoas que resolveram fazer parte da TIMI  depois da reunião  . 
+Sempre  com o apoio do Fernando e da  Emanoelle. 
+🌟🌟🌟🌟🌟
+Cento de Formação  Carnaxide.
+
+Fátima Pires, [2026.12.21 14:50]
+Fantástico Joana 👏🏻👏🏻
+
+luis dias, [2026.12.21 14:52]
+👏👏👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74e18f38ba59e79f88ae9b0ef88d9455cd578e968d31ce273c28fa72587acca9.png)
+[Contexto 2](../../assets/originals/90853fae00c8a29235bbaaf685f6ab61cedb42caf5b752fb5a96d886e27df86b.png)
+
+## Bloco 606
+
+[Imagem de contexto](../../assets/originals/2a4b788bec9c75b80275ee9ed84f7892fbef35fdc20498b09a0076b159099e0c.png)
+
+```text
+Ana Luísa Santos, [2026.12.21 14:48]
+[ Foto ]
+
+Olivia, [2026.12.21 14:49]
+[ Foto ]
+
+Olivia, [2026.12.21 14:49]
+Os membros da equipa também já estão prontos para comprar às 20h00
+
+Joana Victória💎, [2026.12.21 14:50]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/90853fae00c8a29235bbaaf685f6ab61cedb42caf5b752fb5a96d886e27df86b.png)
+[Contexto 2](../../assets/originals/2a4b788bec9c75b80275ee9ed84f7892fbef35fdc20498b09a0076b159099e0c.png)
+
+## Bloco 607
+
+[Imagem de contexto](../../assets/originals/914b8527874b65a656188873391377ae8a52e4f9f35cb3d374a8a0238f9aaddc.png)
+
+```text
+Ana Luísa Santos, [2026.12.21 14:48]
+[ Foto ]
+
+Olivia, [2026.12.21 14:49]
+[ Foto ]
+
+Olivia, [2026.12.21 14:49]
+Os membros da equipa também já estão prontos para comprar às 20h00
+
+Joana Victória💎, [2026.12.21 14:50]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/810782dff7d6ff857faaa5c7f89ce9507305f802c311fa87caee77e71514952b.png)
+[Contexto 2](../../assets/originals/914b8527874b65a656188873391377ae8a52e4f9f35cb3d374a8a0238f9aaddc.png)
+
+## Bloco 608
+
+[Imagem de contexto](../../assets/originals/e15addf88ecd3b8e5448513cf22eeb31af389e19a0bd70d2c3b851df88503bc1.png)
+
+```text
+Eduardo, [2026.12.21 14:44]
+muito bom parceiros TIMI
+
+Ana Luísa Santos, [2026.12.21 14:48]
+[ Foto ]
+
+Olivia, [2026.12.21 14:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/914b8527874b65a656188873391377ae8a52e4f9f35cb3d374a8a0238f9aaddc.png)
+[Contexto 2](../../assets/originals/e15addf88ecd3b8e5448513cf22eeb31af389e19a0bd70d2c3b851df88503bc1.png)
+
+## Bloco 609
+
+[Imagem de contexto](../../assets/originals/888f64a96f8db8866a56d341aaff45ff3c1683a60b7ccf1d2b90bc6e5ce2e5c8.png)
+
+```text
+Joana Victória💎, [2026.12.21 14:41]
+[ Vídeo ]
+
+Ângelo, [2026.12.21 14:42]
+👏🏻👏🏻
+
+Eduardo, [2026.12.21 14:44]
+muito bom parceiros TIMI
+
+Ana Luísa Santos, [2026.12.21 14:48]
+[ Foto ]
+
+Olivia, [2026.12.21 14:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e15addf88ecd3b8e5448513cf22eeb31af389e19a0bd70d2c3b851df88503bc1.png)
+[Contexto 2](../../assets/originals/888f64a96f8db8866a56d341aaff45ff3c1683a60b7ccf1d2b90bc6e5ce2e5c8.png)
+
+## Bloco 610
+
+[Imagem de contexto](../../assets/originals/18d8e43704af5dcaae19eafc17ccc605cf42e93b28cc410aff51228e6d9342b7.png)
+
+```text
+Joana Victória💎, [2026.12.21 14:41]
+Bom dia Parceiros TIMI.
+
+Na reunião  organizada   pela  Raquel Raimundo, eu e vários parceiros da minha equipa tivemos o prazer de ser convidados a participar. 
+Foi um momento muito especial, cheio de união, partilha e boa energia.
+
+A Raquel fez um balanço muito positivo e com muito orgulho do desempenho da sua equipa durante o ano de 2026 .
+ Reconhecendo  o esforço e dedicação  que cada um colocou neste projeto.
+
+O Fernando, com a sua  visão empresarial anunciou que está a desenvolver um novo modelo de financiamento para a aquisição de equipamentos TIMI, que irá apresentar brevemente. 
+Uma novidade que será  uma mais valia para os parceiros e a TIMI.  
+
+No final, como estamos nesta época tão mágica de Natal, todos recebemos pequenas lembranças, oferecidas com muito carinho. 
+
+Foi uma reunião verdadeiramente especial, que nos deixou o coração cheio e ainda mais unidos como equipa.
+
+Obrigada Raquel 🥰
+Obrigado Fernando / Centro Formação  Carnaxide.
+Na TIMI estamos sempre a evoluir . 💎
+
+Joana Victória💎, [2026.12.21 14:41]
+[ Vídeo ]
+
+Ângelo, [2026.12.21 14:42]
+👏🏻👏🏻
+
+Eduardo, [2026.12.21 14:44]
+muito bom parceiros TIMI
+
+Ana Luísa Santos, [2026.12.21 14:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8fcafd2e2e880fe7da52a677e3ce8a3a2b3d399eba7927894013a3f7607d9a99.png)
+[Contexto 2](../../assets/originals/18d8e43704af5dcaae19eafc17ccc605cf42e93b28cc410aff51228e6d9342b7.png)
+
