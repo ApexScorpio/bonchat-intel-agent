@@ -8513,3 +8513,98 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/42716a8f324e8802ae2ab236fbcfb8f08a6ea27960254205d266fef4442ca784.png)
 [Contexto 2](../../assets/originals/3016666f26138bf17c0df88e6ffec2f002748db3ac2a0095ae2b498bd624c449.png)
 
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/3d640c77344a49b0e1c7e728b5363e2839a7cb7638e79c5fc314210c5746fbc0.png)
+
+```text
+nunes, [2026.12.21 16:14]
+[ Foto ]
+
+Rosa Santos, [2026.12.21 16:15]
+456807
+
+ARL &ALA&JP, [2026.12.21 16:15]
+[ Foto ]
+
+nunes, [2026.12.21 16:15]
+Boa obrigado Teodoro
+
+Hingridy, [2026.12.21 16:15]
+1,15
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ea0eed570f208d4a896cac3707c7a76d520fe45188daa3c551d254b82b0bc0f.png)
+[Contexto 2](../../assets/originals/42a020cd6c75795e57e7a0a3846177be18ac11c13a2bde44b7c365706c4caf16.png)
+[Contexto 3](../../assets/originals/3d640c77344a49b0e1c7e728b5363e2839a7cb7638e79c5fc314210c5746fbc0.png)
+
+## Bloco 370
+
+[Imagem de contexto](../../assets/originals/c1cc1f10ddf2b884b225e2b9f75790de2b899886b87feebb56fb80ab7394e3dd.png)
+
+```text
+nunes, [2026.12.21 16:14]
+[ Foto ]
+
+Rosa Santos, [2026.12.21 16:15]
+456807
+
+ARL &ALA&JP, [2026.12.21 16:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d640c77344a49b0e1c7e728b5363e2839a7cb7638e79c5fc314210c5746fbc0.png)
+[Contexto 2](../../assets/originals/c1cc1f10ddf2b884b225e2b9f75790de2b899886b87feebb56fb80ab7394e3dd.png)
+
+## Bloco 371
+
+[Imagem de contexto](../../assets/originals/71ed738b7d5fd2002df6cc9e888d8f1796d61f378cf6ada152f2b0ee22a05acc.png)
+
+```text
+vania reis, [2026.12.21 16:14]
+[ Foto ]
+
+Laura, [2026.12.21 16:14]
+1,56
+
+marcinho, [2026.12.21 16:14]
+obrigado
+
+nunes, [2026.12.21 16:14]
+[ Foto ]
+
+Rosa Santos, [2026.12.21 16:15]
+456807
+
+ARL &ALA&JP, [2026.12.21 16:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c1cc1f10ddf2b884b225e2b9f75790de2b899886b87feebb56fb80ab7394e3dd.png)
+[Contexto 2](../../assets/originals/71ed738b7d5fd2002df6cc9e888d8f1796d61f378cf6ada152f2b0ee22a05acc.png)
+
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/a10919c9cf7a4cc46cadf0fe6821578f283164be8d3bb7f7513ba3245c9a536d.png)
+
+```text
+vania reis, [2026.12.21 16:14]
+[ Foto ]
+
+Laura, [2026.12.21 16:14]
+1,56
+
+marcinho, [2026.12.21 16:14]
+obrigado
+
+nunes, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/71ed738b7d5fd2002df6cc9e888d8f1796d61f378cf6ada152f2b0ee22a05acc.png)
+[Contexto 2](../../assets/originals/a10919c9cf7a4cc46cadf0fe6821578f283164be8d3bb7f7513ba3245c9a536d.png)
+

@@ -1,0 +1,105 @@
+{
+  "raw_text": "vania reis, [2026.12.21 16:14]\r\n[ Foto ]\r\n\r\nLaura, [2026.12.21 16:14]\r\n1,56\r\n\r\nmarcinho, [2026.12.21 16:14]\r\nobrigado\r\n\r\nnunes, [2026.12.21 16:14]\r\n[ Foto ]",
+  "raw_sha256": "b206e08d01507538191a3c2ed9402243276734e4d75f79405e0b23d547dc9e87",
+  "native_headers": [
+    {
+      "author": "vania reis",
+      "date": "2026-12-21",
+      "time": "16:14",
+      "offset": 0
+    },
+    {
+      "author": "Laura",
+      "date": "2026-12-21",
+      "time": "16:14",
+      "offset": 44
+    },
+    {
+      "author": "marcinho",
+      "date": "2026-12-21",
+      "time": "16:14",
+      "offset": 79
+    },
+    {
+      "author": "nunes",
+      "date": "2026-12-21",
+      "time": "16:14",
+      "offset": 121
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    542,
+    493
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T19:00:27.978645",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 1.3117229000199586,
+      "frame_hash": "d0b81e1f22c29171c41965302fffdd64e3d1b18c37665f93a64daa78f730cd49"
+    },
+    {
+      "count": 4,
+      "retained_before_extension": 4,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 2.357581499963999,
+      "visible_controls_before": 3,
+      "selected_visible_before": 3,
+      "frame_hash": "3c15de6758d8dae098cdc2148b24eff68f9eeb2251658638276111fe0a26b592",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.7858587000519037,
+  "elapsed_seconds": 7.762524000136182,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "e41be7f0f4db71171cefe77836dad96516ba07ab1b52bdcd9ffb16d08be2ef0d",
+    "after_sha256": "e41be7f0f4db71171cefe77836dad96516ba07ab1b52bdcd9ffb16d08be2ef0d"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "d0b81e1f22c29171c41965302fffdd64e3d1b18c37665f93a64daa78f730cd49",
+      "original_sha256": "71ed738b7d5fd2002df6cc9e888d8f1796d61f378cf6ada152f2b0ee22a05acc"
+    },
+    {
+      "frame_hash": "3c15de6758d8dae098cdc2148b24eff68f9eeb2251658638276111fe0a26b592",
+      "original_sha256": "a10919c9cf7a4cc46cadf0fe6821578f283164be8d3bb7f7513ba3245c9a536d"
+    }
+  ],
+  "frame_hash": "3c15de6758d8dae098cdc2148b24eff68f9eeb2251658638276111fe0a26b592",
+  "original_sha256": "a10919c9cf7a4cc46cadf0fe6821578f283164be8d3bb7f7513ba3245c9a536d",
+  "scan_key": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "block_id": "b29e1c7b9ab93d6232fb58a5cc71b83e54f89112cf307786ff464fadd74a086e",
+  "context_images": [
+    {
+      "frame_hash": "d0b81e1f22c29171c41965302fffdd64e3d1b18c37665f93a64daa78f730cd49",
+      "original_sha256": "71ed738b7d5fd2002df6cc9e888d8f1796d61f378cf6ada152f2b0ee22a05acc",
+      "image": "knowledge_base/assets/originals/71ed738b7d5fd2002df6cc9e888d8f1796d61f378cf6ada152f2b0ee22a05acc.png"
+    },
+    {
+      "frame_hash": "3c15de6758d8dae098cdc2148b24eff68f9eeb2251658638276111fe0a26b592",
+      "original_sha256": "a10919c9cf7a4cc46cadf0fe6821578f283164be8d3bb7f7513ba3245c9a536d",
+      "image": "knowledge_base/assets/originals/a10919c9cf7a4cc46cadf0fe6821578f283164be8d3bb7f7513ba3245c9a536d.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/a10919c9cf7a4cc46cadf0fe6821578f283164be8d3bb7f7513ba3245c9a536d.png",
+  "context_image_kind": "conversation_screenshot"
+}
