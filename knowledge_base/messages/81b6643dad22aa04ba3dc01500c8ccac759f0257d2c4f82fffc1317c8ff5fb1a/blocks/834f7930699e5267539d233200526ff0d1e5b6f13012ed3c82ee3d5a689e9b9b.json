@@ -1,0 +1,111 @@
+{
+  "raw_text": "Santos, [2026.12.21 17:27]\r\n[ Foto ]\r\n\r\nFátima Pires, [2026.12.21 17:28]\r\nMas também é preciso considerar o espaço de estacionamento e as condições das estradas não se pode olhar só para o fluxo de pessoas\r\n\r\nJoaquim, [2026.12.21 17:28]\r\n[ Foto ]\r\n\r\nizael de paula, [2026.12.21 17:28]\r\nBoa noite\r\n\r\nReis, [2026.12.21 17:31]\r\n[ Foto ]",
+  "raw_sha256": "367d75cf2a688ba2a93a98c5005584e7b210c1bb2247994f935e05f83f2624dc",
+  "native_headers": [
+    {
+      "author": "Santos",
+      "date": "2026-12-21",
+      "time": "17:27",
+      "offset": 0
+    },
+    {
+      "author": "Fátima Pires",
+      "date": "2026-12-21",
+      "time": "17:28",
+      "offset": 40
+    },
+    {
+      "author": "Joaquim",
+      "date": "2026-12-21",
+      "time": "17:28",
+      "offset": 209
+    },
+    {
+      "author": "izael de paula",
+      "date": "2026-12-21",
+      "time": "17:28",
+      "offset": 250
+    },
+    {
+      "author": "Reis",
+      "date": "2026-12-21",
+      "time": "17:31",
+      "offset": 299
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    537,
+    353
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:20:59.708982",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 2.0945484000258148,
+      "frame_hash": "b7b911cc19e994239ae3e8e00bb17a152b11f166575fd3ff348b3f1a6c388d7c"
+    },
+    {
+      "count": 5,
+      "retained_before_extension": 3,
+      "wheel_step": 600,
+      "wheel_cap": 600,
+      "advance_elapsed_seconds": 2.379192299908027,
+      "visible_controls_before": 2,
+      "selected_visible_before": 1,
+      "frame_hash": "a54cf5e493c8003e4b95e6ec082882c0392aaa6d8ac3a9ec4bebe54e91229dbe",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.7152204997837543,
+  "elapsed_seconds": 8.313867199933156,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "3343b0109338d75db75640c352643215e59fcb6bbcff7055cc434b2e87b62f3c",
+    "after_sha256": "3343b0109338d75db75640c352643215e59fcb6bbcff7055cc434b2e87b62f3c"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "b7b911cc19e994239ae3e8e00bb17a152b11f166575fd3ff348b3f1a6c388d7c",
+      "original_sha256": "5b55ce4a802f0046c827348832c47ba7b89f1e356e3b3d145648d009ea51d43c"
+    },
+    {
+      "frame_hash": "a54cf5e493c8003e4b95e6ec082882c0392aaa6d8ac3a9ec4bebe54e91229dbe",
+      "original_sha256": "d1ba5a33b15c7b6ce687f70052f4e31dc59931c2fd4ef75ba062a4e9585df7c1"
+    }
+  ],
+  "frame_hash": "a54cf5e493c8003e4b95e6ec082882c0392aaa6d8ac3a9ec4bebe54e91229dbe",
+  "original_sha256": "d1ba5a33b15c7b6ce687f70052f4e31dc59931c2fd4ef75ba062a4e9585df7c1",
+  "scan_key": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "block_id": "834f7930699e5267539d233200526ff0d1e5b6f13012ed3c82ee3d5a689e9b9b",
+  "context_images": [
+    {
+      "frame_hash": "b7b911cc19e994239ae3e8e00bb17a152b11f166575fd3ff348b3f1a6c388d7c",
+      "original_sha256": "5b55ce4a802f0046c827348832c47ba7b89f1e356e3b3d145648d009ea51d43c",
+      "image": "knowledge_base/assets/originals/5b55ce4a802f0046c827348832c47ba7b89f1e356e3b3d145648d009ea51d43c.png"
+    },
+    {
+      "frame_hash": "a54cf5e493c8003e4b95e6ec082882c0392aaa6d8ac3a9ec4bebe54e91229dbe",
+      "original_sha256": "d1ba5a33b15c7b6ce687f70052f4e31dc59931c2fd4ef75ba062a4e9585df7c1",
+      "image": "knowledge_base/assets/originals/d1ba5a33b15c7b6ce687f70052f4e31dc59931c2fd4ef75ba062a4e9585df7c1.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/d1ba5a33b15c7b6ce687f70052f4e31dc59931c2fd4ef75ba062a4e9585df7c1.png",
+  "context_image_kind": "conversation_screenshot"
+}

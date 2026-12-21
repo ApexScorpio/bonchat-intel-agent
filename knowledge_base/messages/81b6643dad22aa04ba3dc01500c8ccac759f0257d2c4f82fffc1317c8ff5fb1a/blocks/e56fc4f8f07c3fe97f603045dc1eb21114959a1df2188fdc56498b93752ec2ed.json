@@ -1,0 +1,99 @@
+{
+  "raw_text": "Santos, [2026.12.21 17:27]\r\n[ Foto ]\r\n\r\nFátima Pires, [2026.12.21 17:28]\r\nMas também é preciso considerar o espaço de estacionamento e as condições das estradas não se pode olhar só para o fluxo de pessoas\r\n\r\nJoaquim, [2026.12.21 17:28]\r\n[ Foto ]",
+  "raw_sha256": "32a38a017907ff894478d6feaa17210ff7579cf72eba19edcf01140f76b71d4e",
+  "native_headers": [
+    {
+      "author": "Santos",
+      "date": "2026-12-21",
+      "time": "17:27",
+      "offset": 0
+    },
+    {
+      "author": "Fátima Pires",
+      "date": "2026-12-21",
+      "time": "17:28",
+      "offset": 40
+    },
+    {
+      "author": "Joaquim",
+      "date": "2026-12-21",
+      "time": "17:28",
+      "offset": 209
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    537,
+    473
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:21:08.468517",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.1888751999940723,
+      "frame_hash": "a54cf5e493c8003e4b95e6ec082882c0392aaa6d8ac3a9ec4bebe54e91229dbe"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 3,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 1.8881232999265194,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "78d9ab3bece401d7c1afc0a18ffb72a3bf164a0015d72b818374e1ad2cf3e3ae",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.68600059999153,
+  "elapsed_seconds": 6.428961900062859,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "3286a2cec5fd19b4d95cac03b0f65014147b8f46cf8da28201fc66f3bc42dc2e",
+    "after_sha256": "3286a2cec5fd19b4d95cac03b0f65014147b8f46cf8da28201fc66f3bc42dc2e"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "a54cf5e493c8003e4b95e6ec082882c0392aaa6d8ac3a9ec4bebe54e91229dbe",
+      "original_sha256": "d1ba5a33b15c7b6ce687f70052f4e31dc59931c2fd4ef75ba062a4e9585df7c1"
+    },
+    {
+      "frame_hash": "78d9ab3bece401d7c1afc0a18ffb72a3bf164a0015d72b818374e1ad2cf3e3ae",
+      "original_sha256": "e0c79504fa58cad845973ac64493eb316eb5d5e92df53516bee20f2f9730694c"
+    }
+  ],
+  "frame_hash": "78d9ab3bece401d7c1afc0a18ffb72a3bf164a0015d72b818374e1ad2cf3e3ae",
+  "original_sha256": "e0c79504fa58cad845973ac64493eb316eb5d5e92df53516bee20f2f9730694c",
+  "scan_key": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "block_id": "e56fc4f8f07c3fe97f603045dc1eb21114959a1df2188fdc56498b93752ec2ed",
+  "context_images": [
+    {
+      "frame_hash": "a54cf5e493c8003e4b95e6ec082882c0392aaa6d8ac3a9ec4bebe54e91229dbe",
+      "original_sha256": "d1ba5a33b15c7b6ce687f70052f4e31dc59931c2fd4ef75ba062a4e9585df7c1",
+      "image": "knowledge_base/assets/originals/d1ba5a33b15c7b6ce687f70052f4e31dc59931c2fd4ef75ba062a4e9585df7c1.png"
+    },
+    {
+      "frame_hash": "78d9ab3bece401d7c1afc0a18ffb72a3bf164a0015d72b818374e1ad2cf3e3ae",
+      "original_sha256": "e0c79504fa58cad845973ac64493eb316eb5d5e92df53516bee20f2f9730694c",
+      "image": "knowledge_base/assets/originals/e0c79504fa58cad845973ac64493eb316eb5d5e92df53516bee20f2f9730694c.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/e0c79504fa58cad845973ac64493eb316eb5d5e92df53516bee20f2f9730694c.png",
+  "context_image_kind": "conversation_screenshot"
+}

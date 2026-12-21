@@ -2551,3 +2551,175 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/ee1e81ee7a6cba9a21babbdf83476248390cc29affa5f5e840c82fa271af8427.png)
 [Contexto 2](../../assets/originals/ded0a0022b8c50a981c4e598c401ea9c08bd5806d2713a4ea0ba5f9c903204dc.png)
 
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/d1ba5a33b15c7b6ce687f70052f4e31dc59931c2fd4ef75ba062a4e9585df7c1.png)
+
+```text
+Santos, [2026.12.21 17:27]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:28]
+Mas também é preciso considerar o espaço de estacionamento e as condições das estradas não se pode olhar só para o fluxo de pessoas
+
+Joaquim, [2026.12.21 17:28]
+[ Foto ]
+
+izael de paula, [2026.12.21 17:28]
+Boa noite
+
+Reis, [2026.12.21 17:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b55ce4a802f0046c827348832c47ba7b89f1e356e3b3d145648d009ea51d43c.png)
+[Contexto 2](../../assets/originals/d1ba5a33b15c7b6ce687f70052f4e31dc59931c2fd4ef75ba062a4e9585df7c1.png)
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/e0c79504fa58cad845973ac64493eb316eb5d5e92df53516bee20f2f9730694c.png)
+
+```text
+Santos, [2026.12.21 17:27]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:28]
+Mas também é preciso considerar o espaço de estacionamento e as condições das estradas não se pode olhar só para o fluxo de pessoas
+
+Joaquim, [2026.12.21 17:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d1ba5a33b15c7b6ce687f70052f4e31dc59931c2fd4ef75ba062a4e9585df7c1.png)
+[Contexto 2](../../assets/originals/e0c79504fa58cad845973ac64493eb316eb5d5e92df53516bee20f2f9730694c.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/b4d126d715987db6badd098acbbf7ae8bfbeb8c9aacd2d350c59fb08c2747dce.png)
+
+```text
+Santos, [2026.12.21 17:27]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:28]
+Mas também é preciso considerar o espaço de estacionamento e as condições das estradas não se pode olhar só para o fluxo de pessoas
+
+Joaquim, [2026.12.21 17:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e0c79504fa58cad845973ac64493eb316eb5d5e92df53516bee20f2f9730694c.png)
+[Contexto 2](../../assets/originals/b4d126d715987db6badd098acbbf7ae8bfbeb8c9aacd2d350c59fb08c2747dce.png)
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/bb47599a86f112ab4c1848f1c7034209dfb657db13e2e89a51d6528ab6792494.png)
+
+```text
+Sérgio, [2026.12.21 17:25]
+Podes primeiro dar atenção às ruas comerciais às zonas de atividades públicas e aos pontos de transbordo de transportes esses locais podem ter mais procura de deslocações
+
+Santos, [2026.12.21 17:27]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:28]
+Mas também é preciso considerar o espaço de estacionamento e as condições das estradas não se pode olhar só para o fluxo de pessoas
+
+Joaquim, [2026.12.21 17:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b4d126d715987db6badd098acbbf7ae8bfbeb8c9aacd2d350c59fb08c2747dce.png)
+[Contexto 2](../../assets/originals/bb47599a86f112ab4c1848f1c7034209dfb657db13e2e89a51d6528ab6792494.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/52e32b8c04d5d8f1e9dce958a85161a9a69b2f3de71f02d6eb39a5a2f333531b.png)
+
+```text
+miss, [2026.12.21 17:21]
+Que locais dessa zona são mais adequados para promover a bicicleta partilhada
+
+Paula, [2026.12.21 17:25]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:25]
+Podes primeiro dar atenção às ruas comerciais às zonas de atividades públicas e aos pontos de transbordo de transportes esses locais podem ter mais procura de deslocações
+
+Santos, [2026.12.21 17:27]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:28]
+Mas também é preciso considerar o espaço de estacionamento e as condições das estradas não se pode olhar só para o fluxo de pessoas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb47599a86f112ab4c1848f1c7034209dfb657db13e2e89a51d6528ab6792494.png)
+[Contexto 2](../../assets/originals/52e32b8c04d5d8f1e9dce958a85161a9a69b2f3de71f02d6eb39a5a2f333531b.png)
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/dca2264baa2dd9cb8e261ad8a63b2e0bb4ab5237ff81361c6ae9cd4162e623f8.png)
+
+```text
+ritha, [2026.12.21 17:21]
+[ Foto ]
+
+Sandra Santos, [2026.12.21 17:21]
+Boa tarde
+
+ritha, [2026.12.21 17:21]
+salário de agente recebido, obrigada James , obrigada Timi 🚀
+
+miss, [2026.12.21 17:21]
+Que locais dessa zona são mais adequados para promover a bicicleta partilhada
+
+Paula, [2026.12.21 17:25]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:25]
+Podes primeiro dar atenção às ruas comerciais às zonas de atividades públicas e aos pontos de transbordo de transportes esses locais podem ter mais procura de deslocações
+
+Santos, [2026.12.21 17:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52e32b8c04d5d8f1e9dce958a85161a9a69b2f3de71f02d6eb39a5a2f333531b.png)
+[Contexto 2](../../assets/originals/dca2264baa2dd9cb8e261ad8a63b2e0bb4ab5237ff81361c6ae9cd4162e623f8.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/a39dcefdf1cef7fe2f7544fbfeba580977fc11b303a89a66df522cbe1b424768.png)
+
+```text
+ismael, [2026.12.21 17:19]
+[ Foto ]
+
+ritha, [2026.12.21 17:21]
+[ Foto ]
+
+Sandra Santos, [2026.12.21 17:21]
+Boa tarde
+
+ritha, [2026.12.21 17:21]
+salário de agente recebido, obrigada James , obrigada Timi 🚀
+
+miss, [2026.12.21 17:21]
+Que locais dessa zona são mais adequados para promover a bicicleta partilhada
+
+Paula, [2026.12.21 17:25]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:25]
+Podes primeiro dar atenção às ruas comerciais às zonas de atividades públicas e aos pontos de transbordo de transportes esses locais podem ter mais procura de deslocações
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dca2264baa2dd9cb8e261ad8a63b2e0bb4ab5237ff81361c6ae9cd4162e623f8.png)
+[Contexto 2](../../assets/originals/a39dcefdf1cef7fe2f7544fbfeba580977fc11b303a89a66df522cbe1b424768.png)
+
