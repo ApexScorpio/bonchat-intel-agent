@@ -2995,3 +2995,136 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/6706b6af842bb6b1965a97ebf8736cea1f3ba22bc08e71c8627df109c2db05b9.png)
 [Contexto 2](../../assets/originals/6d18c7bbf6ffeff1c08fb7ea1ad81cacfa5020692b088fa0ce0b6c16c1887ed3.png)
 
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/918cb9702645b37763075b6b6899ce79cb1f887b20c9b5dc3b5e8d73386284dd.png)
+
+```text
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+
+nunes, [2026.12.21 13:14]
+Obrigado Teodoro felicidades
+
+Vieira, [2026.12.21 13:14]
+1.07 obrigada
+
+coelho, [2026.12.21 13:14]
+Obrigada
+
+Hanna, [2026.12.21 13:14]
+1,58
+Obrigada
+
+Galyna, [2026.12.21 13:14]
+0.62 obrigada
+
+Moraes, [2026.12.21 13:14]
+Ok
+
+fMiambo01, [2026.12.21 13:14]
+1.53 Obrigado
+
+Fátima Pires, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6d18c7bbf6ffeff1c08fb7ea1ad81cacfa5020692b088fa0ce0b6c16c1887ed3.png)
+[Contexto 2](../../assets/originals/918cb9702645b37763075b6b6899ce79cb1f887b20c9b5dc3b5e8d73386284dd.png)
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/f9fecacbbaa42664587b357afd326eabdf357bc3d25fe8e23f0b0d8dda1dfb71.png)
+
+```text
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+
+nunes, [2026.12.21 13:14]
+Obrigado Teodoro felicidades
+
+Vieira, [2026.12.21 13:14]
+1.07 obrigada
+
+coelho, [2026.12.21 13:14]
+Obrigada
+
+Hanna, [2026.12.21 13:14]
+1,58
+Obrigada
+
+Galyna, [2026.12.21 13:14]
+0.62 obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/918cb9702645b37763075b6b6899ce79cb1f887b20c9b5dc3b5e8d73386284dd.png)
+[Contexto 2](../../assets/originals/f9fecacbbaa42664587b357afd326eabdf357bc3d25fe8e23f0b0d8dda1dfb71.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/d194e86c88d681b047aa5abe2b286d911b264a6ef9bb30c9923a55eded4a6ceb.png)
+
+```text
+Bethy Rika, [2026.12.21 13:14]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+
+nunes, [2026.12.21 13:14]
+Obrigado Teodoro felicidades
+
+Vieira, [2026.12.21 13:14]
+1.07 obrigada
+
+coelho, [2026.12.21 13:14]
+Obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66146ef6bd073fa05d010aeb1c37fd28cf223fe5bbc9866447cd3af3fcfac107.png)
+[Contexto 2](../../assets/originals/d194e86c88d681b047aa5abe2b286d911b264a6ef9bb30c9923a55eded4a6ceb.png)
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/282ec8ca8486719c9434b7a33be6a42d78d7f70f3dfa35e2ae45b7726b7ef489.png)
+
+```text
+Bethy Rika, [2026.12.21 13:14]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+
+nunes, [2026.12.21 13:14]
+Obrigado Teodoro felicidades
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c8a6263363b15071609c5b387fb32844654bbd05186c7681d2252088bde65a11.png)
+[Contexto 2](../../assets/originals/282ec8ca8486719c9434b7a33be6a42d78d7f70f3dfa35e2ae45b7726b7ef489.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/f3ece6830228d6155aad794133950dbf070be714a23bbdcd48c838bb7331fea7.png)
+
+```text
+Godinho, [2026.12.21 13:14]
+[ Foto ]
+
+Fernandes, [2026.12.21 13:14]
+obrigada TIMI
+
+Bethy Rika, [2026.12.21 13:14]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/282ec8ca8486719c9434b7a33be6a42d78d7f70f3dfa35e2ae45b7726b7ef489.png)
+[Contexto 2](../../assets/originals/f3ece6830228d6155aad794133950dbf070be714a23bbdcd48c838bb7331fea7.png)
+
