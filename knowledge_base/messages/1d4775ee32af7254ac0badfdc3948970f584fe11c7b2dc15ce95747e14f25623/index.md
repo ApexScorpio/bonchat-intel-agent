@@ -8170,3 +8170,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4e571b4ee31c2174b2c284f7a340e93b754e205545dca8a174d7f9ecacd8a997.png)
 [Contexto 8](../../assets/originals/25ce399dd01654b42725e4627d17cd464b19479cea8fd299e47786c1b0eec881.png)
 
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/d6ef5821f7209811f6c14e02e9cae409a05bb4ef0aee4a86263208e055f6d0f4.png)
+
+```text
+Aline, [2026.12.20 13:01]
+[ Foto ]
+
+Aline, [2026.12.20 13:01]
+[ Foto ]
+
+Aline, [2026.12.20 13:01]
+[ Foto ]
+
+Aline, [2026.12.20 13:01]
+[ Foto ]
+
+Aline, [2026.12.20 13:01]
+[ Foto ]
+
+Aline, [2026.12.20 13:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/25ce399dd01654b42725e4627d17cd464b19479cea8fd299e47786c1b0eec881.png)
+[Contexto 2](../../assets/originals/4ca15a7b6882e7e9fc703c2abb4538726038ab1a1062355d9205d229d4c81181.png)
+[Contexto 3](../../assets/originals/6831cd5de9419e622f71870eecc8616ef05197ee0cf2172cd8147d735e8f70be.png)
+[Contexto 4](../../assets/originals/30c4bf901b105a5b55a4affa69aca21acffe04f53f2d3419436bb80e76e1663d.png)
+[Contexto 5](../../assets/originals/a3fb9022e278f4bfee91b353b5c7fbc3cc15168223cac850e368aa2e5d501e3b.png)
+[Contexto 6](../../assets/originals/f64c8c0ef566332436b74510fe9f95bb42e28602c56922702194784df8efd3c6.png)
+[Contexto 7](../../assets/originals/903d69f5e09d50b054c50b86b2e73ade6a6d913efad6e2e030fbe353967379ad.png)
+[Contexto 8](../../assets/originals/d6ef5821f7209811f6c14e02e9cae409a05bb4ef0aee4a86263208e055f6d0f4.png)
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/b9a7d7297166de1a03084fd0a0412dfc5d3f97caf47cd6258962d8832e4f27ad.png)
+
+```text
+Tiago, [2026.12.20 12:50]
+Olá a todos, sou o Tiago. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.20 12:57]
+[ Foto ]
+
+TIMI, [2026.12.20 12:57]
+⏳ Contagem decrescente da campanha de benefícios: restam 11 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+diego, [2026.12.20 12:58]
+Bom-dia timi
+
+Aline, [2026.12.20 13:01]
+[ Foto ]
+
+Aline, [2026.12.20 13:01]
+[ Foto ]
+
+Aline, [2026.12.20 13:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6ef5821f7209811f6c14e02e9cae409a05bb4ef0aee4a86263208e055f6d0f4.png)
+[Contexto 2](../../assets/originals/928d7abd723cec9d3b5c962684e835df5eaf33d50271996b318f74613476d6c4.png)
+[Contexto 3](../../assets/originals/4b15d4274e48e76337d7b901c565549c6962c14113d650a21c2391f5f1647953.png)
+[Contexto 4](../../assets/originals/e86f90a35aa83fb7f8e32921ffa08242f8c0d2728002dd45c51f0499525b16a7.png)
+[Contexto 5](../../assets/originals/d54d65c5f1977a565a88518255a928982e6310b348ab9b4e8b879af847a9b359.png)
+[Contexto 6](../../assets/originals/d5716106fbc5e0a2866e66a22b4351a6bf4969b82f87c655caf39bdec83bafaa.png)
+[Contexto 7](../../assets/originals/ebc2f13caf6ee5c5cb4fb547ac2c8a8ce2aee1ecc07a25efd610994c5562daf8.png)
+[Contexto 8](../../assets/originals/b9a7d7297166de1a03084fd0a0412dfc5d3f97caf47cd6258962d8832e4f27ad.png)
+
