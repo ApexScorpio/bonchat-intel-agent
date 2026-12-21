@@ -6462,3 +6462,154 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/e6fad6d9d6105b5bb753ffa2ccab7d0aef1dc6fd91d50dfe2fe1f34a4e57bc2a.png)
 [Contexto 2](../../assets/originals/f1a5b22c94ceaf3653b6ffe8cc666341c1a10466ef51e57bc03dd0d01b36da17.png)
 
+## Bloco 284
+
+[Imagem de contexto](../../assets/originals/4ed23aeee374735acb192cb8af1381c81ed4bed4f7f2e8594d82b229f7223310.png)
+
+```text
+João Montes, [2026.12.21 16:22]
+Agradeço ao Theodore por realizar mais um reembolso de um café obrigado 🙏🏻
+
+edmar, [2026.12.21 16:22]
+[ Foto ]
+
+costa, [2026.12.21 16:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f1a5b22c94ceaf3653b6ffe8cc666341c1a10466ef51e57bc03dd0d01b36da17.png)
+[Contexto 2](../../assets/originals/4ed23aeee374735acb192cb8af1381c81ed4bed4f7f2e8594d82b229f7223310.png)
+
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/2063a3c64654e807f7e45e90f1fbecf136eb277c7acf9c85178e2f76efb8f1a9.png)
+
+```text
+João Montes, [2026.12.21 16:21]
+[ Foto ]
+
+carlos, [2026.12.21 16:21]
+Mas o final foi 07?
+
+João Montes, [2026.12.21 16:22]
+Agradeço ao Theodore por realizar mais um reembolso de um café obrigado 🙏🏻
+
+edmar, [2026.12.21 16:22]
+[ Foto ]
+
+costa, [2026.12.21 16:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ed23aeee374735acb192cb8af1381c81ed4bed4f7f2e8594d82b229f7223310.png)
+[Contexto 2](../../assets/originals/2063a3c64654e807f7e45e90f1fbecf136eb277c7acf9c85178e2f76efb8f1a9.png)
+
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/c02488ae10c36ac1e3761d7d91f2c1c76ca23ddf23a5ba5bbd5509abe59b871f.png)
+
+```text
+Cleiton Lourenço, [2026.12.21 16:20]
+[ Foto ]
+
+João Montes, [2026.12.21 16:21]
+[ Foto ]
+
+carlos, [2026.12.21 16:21]
+Mas o final foi 07?
+
+João Montes, [2026.12.21 16:22]
+Agradeço ao Theodore por realizar mais um reembolso de um café obrigado 🙏🏻
+
+edmar, [2026.12.21 16:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2063a3c64654e807f7e45e90f1fbecf136eb277c7acf9c85178e2f76efb8f1a9.png)
+[Contexto 2](../../assets/originals/c02488ae10c36ac1e3761d7d91f2c1c76ca23ddf23a5ba5bbd5509abe59b871f.png)
+
+## Bloco 287
+
+[Imagem de contexto](../../assets/originals/83edd70747757552797a9da25ec2ef1bf9f2b79a10a98eb0113a607602722673.png)
+
+```text
+Cleiton Lourenço, [2026.12.21 16:20]
+[ Foto ]
+
+João Montes, [2026.12.21 16:21]
+[ Foto ]
+
+carlos, [2026.12.21 16:21]
+Mas o final foi 07?
+
+João Montes, [2026.12.21 16:22]
+Agradeço ao Theodore por realizar mais um reembolso de um café obrigado 🙏🏻
+
+edmar, [2026.12.21 16:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/40d67d5a233fdaf4943f3422aee689df50dbc698633c0e320d0eab0e34894bbb.png)
+[Contexto 2](../../assets/originals/83edd70747757552797a9da25ec2ef1bf9f2b79a10a98eb0113a607602722673.png)
+
+## Bloco 288
+
+[Imagem de contexto](../../assets/originals/4863f1fd83fe793c8072409705ab7fa12b9023c3358cbe423176f60d3e9ed45d.png)
+
+```text
+Marie, [2026.12.21 16:20]
+[ Foto ]
+
+Cleiton Lourenço, [2026.12.21 16:20]
+[ Foto ]
+
+João Montes, [2026.12.21 16:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83edd70747757552797a9da25ec2ef1bf9f2b79a10a98eb0113a607602722673.png)
+[Contexto 2](../../assets/originals/4863f1fd83fe793c8072409705ab7fa12b9023c3358cbe423176f60d3e9ed45d.png)
+
+## Bloco 289
+
+[Imagem de contexto](../../assets/originals/65932926bec04abe342faa8596e73a3fa09086385cd87d2d636949b99f17f51c.png)
+
+```text
+Marie, [2026.12.21 16:20]
+[ Foto ]
+
+Cleiton Lourenço, [2026.12.21 16:20]
+[ Foto ]
+
+João Montes, [2026.12.21 16:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4863f1fd83fe793c8072409705ab7fa12b9023c3358cbe423176f60d3e9ed45d.png)
+[Contexto 2](../../assets/originals/65932926bec04abe342faa8596e73a3fa09086385cd87d2d636949b99f17f51c.png)
+
+## Bloco 290
+
+[Imagem de contexto](../../assets/originals/35b4b9ecc6cd9d74bb378ad0b5504d077edc9b034e5e0c30c0a4fdb5418e1825.png)
+
+```text
+Cleo, [2026.12.21 16:20]
+[ Foto ]
+
+Marie, [2026.12.21 16:20]
+[ Foto ]
+
+Cleiton Lourenço, [2026.12.21 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65932926bec04abe342faa8596e73a3fa09086385cd87d2d636949b99f17f51c.png)
+[Contexto 2](../../assets/originals/35b4b9ecc6cd9d74bb378ad0b5504d077edc9b034e5e0c30c0a4fdb5418e1825.png)
+
