@@ -421,3 +421,183 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/622a7cdf145638a0b517caaac499939101f6077c647934c3034f8455b7a338ad.png)
 [Contexto 9](../../assets/originals/bc6bc6141df56d03ff4be1e90c6f3b1ecdf51363a42ac9db2230592b411b25f1.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/9d15effb480f3f4039023b574f7c43c43a1740382cefae97b276e2b8eae30378.png)
+
+```text
+TIMI--NO.08, [2026.12.20 22:08]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.20 22:08]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.20 22:08]
+✅✅✅🎉🎉🎉
+
+TIMI — Rua Comercial: Mobilidade Verde, Criando o Futuro Juntos!
+
+📍 Brasil · Estado da Paraíba · João Pessoa
+📍 Mercado Público de Mangabeira
+
+A TIMI estabeleceu uma parceria com os comerciantes locais, com o objetivo de aumentar ainda mais a notoriedade da marca, criar mais oportunidades de divulgação e intercâmbio para os comerciantes locais e impulsionar o desenvolvimento conjunto do comércio da região.
+
+Através da promoção da marca, da partilha de recursos e do apoio mútuo entre os comerciantes, ajudamos os parceiros comerciais a aumentar a sua visibilidade, atrair mais clientes e explorar novas oportunidades de cooperação comercial.
+
+Acreditamos sempre que uma cooperação verdadeiramente valiosa se baseia na integridade, na transparência, no apoio mútuo e no benefício recíproco.
+
+🤝 De mãos dadas com os comerciantes locais, exploramos juntos novas oportunidades de desenvolvimento e injetamos mais vitalidade no comércio local!
+
+🚀 TIMI, fazendo com que a cooperação crie mais possibilidades!
+
+Fénix Infinity, [2026.12.20 22:08]
+isso mesmo 👍🏻😉😘
+
+António, [2026.12.20 22:09]
+Meu Deus isto é realmente fantástico 👏🏻👏🏻
+
+Sol, [2026.12.20 22:10]
+Magnífico 🙌🙌
+
+TIMI--NO.08, [2026.12.20 22:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 22:12]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 22:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc6bc6141df56d03ff4be1e90c6f3b1ecdf51363a42ac9db2230592b411b25f1.png)
+[Contexto 2](../../assets/originals/32d5fafa904110f104166559f207e03a345110d9c7224051858156c63015b3ec.png)
+[Contexto 3](../../assets/originals/3c8df0a83bfb514779c6a5b8282e2a781222ba0261ff9085d73cb2eebf1cfa72.png)
+[Contexto 4](../../assets/originals/7811710d4a33bdfb9291f1cc99e0703ac4d771c5fb5244422717612479991716.png)
+[Contexto 5](../../assets/originals/04702db4d0a987b8170e675abc6c29d2384762d62d1c0486ccbb5a9c49acbf7c.png)
+[Contexto 6](../../assets/originals/94a42ef7e9f98a60f26ee594358c86216afc7775e1f5d4bc13d7e0ee0a951a22.png)
+[Contexto 7](../../assets/originals/3ff522b878476ea10d649dcca9c675957b95a2af20489753cdf7a4a27ed037f9.png)
+[Contexto 8](../../assets/originals/9d15effb480f3f4039023b574f7c43c43a1740382cefae97b276e2b8eae30378.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/8f27d03d356e32388a8f796a76013b7480df7c396610e2bee7ec1fd97e5a87d2.png)
+
+```text
+Kfks, [2026.12.20 22:06]
+Olá a todos, sou o Kfks. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Aline, [2026.12.20 22:06]
+[ Foto ]
+
+Emilia Verão, [2026.12.20 22:06]
+Sim, sei que não há , sou de Portugal era apenas para saber
+
+Aline, [2026.12.20 22:06]
+[ Vídeo ]
+
+Cátia, [2026.12.20 22:07]
+Sem problema ficamos muito contentes por poder ajudarte
+
+Matias, [2026.12.20 22:07]
+Olá a todos! Sou a Nuno.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior SS Elite!
+
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 1772.5 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI--NO.08, [2026.12.20 22:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 22:08]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.20 22:08]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.20 22:08]
+✅✅✅🎉🎉🎉
+
+TIMI — Rua Comercial: Mobilidade Verde, Criando o Futuro Juntos!
+
+📍 Brasil · Estado da Paraíba · João Pessoa
+📍 Mercado Público de Mangabeira
+
+A TIMI estabeleceu uma parceria com os comerciantes locais, com o objetivo de aumentar ainda mais a notoriedade da marca, criar mais oportunidades de divulgação e intercâmbio para os comerciantes locais e impulsionar o desenvolvimento conjunto do comércio da região.
+
+Através da promoção da marca, da partilha de recursos e do apoio mútuo entre os comerciantes, ajudamos os parceiros comerciais a aumentar a sua visibilidade, atrair mais clientes e explorar novas oportunidades de cooperação comercial.
+
+Acreditamos sempre que uma cooperação verdadeiramente valiosa se baseia na integridade, na transparência, no apoio mútuo e no benefício recíproco.
+
+🤝 De mãos dadas com os comerciantes locais, exploramos juntos novas oportunidades de desenvolvimento e injetamos mais vitalidade no comércio local!
+
+🚀 TIMI, fazendo com que a cooperação crie mais possibilidades!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9d15effb480f3f4039023b574f7c43c43a1740382cefae97b276e2b8eae30378.png)
+[Contexto 2](../../assets/originals/b5d53ced5483849030f0f58c82a2ae541d2c4fcfe4ae0ddf427e225cdb7d4939.png)
+[Contexto 3](../../assets/originals/3e26c03a82909f13b176647a090f28d5be7e0202a6d906a918edd76263654f3c.png)
+[Contexto 4](../../assets/originals/62305af670a15f06d9efce1d1b15781fe2125b7b418b40aec3301a559d10e3ac.png)
+[Contexto 5](../../assets/originals/f9807d4c2ba2d7e6c7fc6d0db358cbbc147c51d9aa70eb8d6e83650475415fa7.png)
+[Contexto 6](../../assets/originals/9dfa39331eb8afd8abbfe13e22db7e1bea91b48fa3380aac2df9b4f963adddd6.png)
+[Contexto 7](../../assets/originals/e72b2f2e21c0f2ac9230c0ac5d82cb0fbebdd9e4e206bc0820afe8dfe67acdf8.png)
+[Contexto 8](../../assets/originals/8f27d03d356e32388a8f796a76013b7480df7c396610e2bee7ec1fd97e5a87d2.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/6bfd711aa3186a131cc966b978ed04073f6c9204a0a1bf022eda8cb3a9f765ff.png)
+
+```text
+Aline, [2026.12.20 22:06]
+[ Foto ]
+
+Aline, [2026.12.20 22:06]
+[ Foto ]
+
+Aline, [2026.12.20 22:06]
+[ Foto ]
+
+Kfks, [2026.12.20 22:06]
+Olá a todos, sou o Kfks. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Aline, [2026.12.20 22:06]
+[ Foto ]
+
+Emilia Verão, [2026.12.20 22:06]
+Sim, sei que não há , sou de Portugal era apenas para saber
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f27d03d356e32388a8f796a76013b7480df7c396610e2bee7ec1fd97e5a87d2.png)
+[Contexto 2](../../assets/originals/b5bf7435eb026d3fa521bfd210a6ff5fb62e369179641c0617b5d114e58afb5e.png)
+[Contexto 3](../../assets/originals/3ee39a8b2a52be613f516524f396c475f69d9fbf3f1e317ad05cb51188a7cdf6.png)
+[Contexto 4](../../assets/originals/7f9d0a61f5f4f25a814cde1eb3ea4dbfb721b1a545bf2a7ac83cd232db08b441.png)
+[Contexto 5](../../assets/originals/9490970afa34802576fa2b5d0fff00ab9e79ffabb8cf5f0218ba1995ae3d088a.png)
+[Contexto 6](../../assets/originals/6f41a2c81b47de29f858f0bc532b4b23cbadb20c062b783eedb87ef37db52e7b.png)
+[Contexto 7](../../assets/originals/aface67d537d063c5c7f283d69adf68cdfec1921d2375c0014413b22899a8c7c.png)
+[Contexto 8](../../assets/originals/6bfd711aa3186a131cc966b978ed04073f6c9204a0a1bf022eda8cb3a9f765ff.png)
+
