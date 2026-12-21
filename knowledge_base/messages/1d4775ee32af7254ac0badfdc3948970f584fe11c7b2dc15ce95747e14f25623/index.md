@@ -8865,3 +8865,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/76fef152116c21bb1837daf5d7d13a4e582de68df49abdb7bd0b233958ec6d7d.png)
 [Contexto 8](../../assets/originals/cf5df943aa2e2470d1dba4a990e0fffddc12a4f9994e586864366578d226b2ef.png)
 
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/ae9639ce0df03e3e3f633ec366a1b1501ea7d427496f4cf387b850a6bf3bbca1.png)
+
+```text
+Carlos, [2026.12.20 10:52]
+[ Vídeo ]
+
+Andrea Bispo, [2026.12.20 10:52]
+👍
+
+Elias, [2026.12.20 10:57]
+[ Foto ]
+
+Elias, [2026.12.20 10:57]
+Sou o Elias e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Recompensa de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Sílvia Diogo, [2026.12.20 11:02]
+aí o malandreco do armário 🫣🫣
+
+TIMI Mall — Administrador, [2026.12.20 11:03]
+🚀🚀🚀 Atenção, parceiros: falta 1 hora para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Sílvia Diogo, [2026.12.20 11:04]
+🚀🚀🚀 Atenção, parceiros: falta 1 hora para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+MarianA, [2026.12.20 11:04]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.20 11:05]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.20 11:05]
+🔥Partilha de parceiros: juntar-se à TIMI e ganhar 2500 euros por mês exige apenas 3 passos,
+
+enquanto na vida real, para atingir um rendimento mensal de 2100 euros, é preciso trabalhar 30–35 anos.
+
+Através do conteúdo deste vídeo, o que é que todos vão escolher?
+
+Sílvia Diogo, [2026.12.20 11:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf5df943aa2e2470d1dba4a990e0fffddc12a4f9994e586864366578d226b2ef.png)
+[Contexto 2](../../assets/originals/58ba16ba31eba762c92da78b13bf28fe262027af5472074f0263c2013d69b8c9.png)
+[Contexto 3](../../assets/originals/1bc26f043ba16f23e9b97fbea70fa1eb98071cc6d4df86e0d7e02c5de6590909.png)
+[Contexto 4](../../assets/originals/9364bae71d30ab67bda07b3c72052058d95910ed4495552280e07f651390ee85.png)
+[Contexto 5](../../assets/originals/232ea4b8fa3bca3a6fe1d3a54d8017f9b9d1f0517f9f7afde0eccd76455d0d30.png)
+[Contexto 6](../../assets/originals/41a81a2cc5527b9f8e12fca12dbcdab568ac28f1d1b76a85b616a5c799119402.png)
+[Contexto 7](../../assets/originals/c03d324fb9286548d2b125e8bbfbafbf78aab77af741bc56ff5e85fbe2cf2711.png)
+[Contexto 8](../../assets/originals/a0c13fa40a1303b742a3191eb33cd6cf1fb31b9478e9efe943a9b264f9cd22e4.png)
+[Contexto 9](../../assets/originals/8ce4d7f86285858b1a434b4f995602f0138a769a7f0e9f8bc74dc7146a3f0053.png)
+[Contexto 10](../../assets/originals/ae9639ce0df03e3e3f633ec366a1b1501ea7d427496f4cf387b850a6bf3bbca1.png)
+
