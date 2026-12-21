@@ -1210,3 +1210,326 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/cbdc2aaf4e6170c4f8b8fc1e5ed900a052a8f25125f56125937e2a96dc585e4c.png)
 [Contexto 2](../../assets/originals/0506572d00dba561c5e8caa94051b636ba76f303def5021bafb8d05936d1e0dd.png)
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/c27c2a3fc88dd64f8b9f4c35ab5eba59d8ddcf2ce843fe8d712df3fe1ebdeaf6.png)
+
+```text
+maria quintinhas, [2026.12.21 17:53]
+boas
+
+Alrimar, [2026.12.21 17:53]
+[ Foto ]
+
+Alrimar, [2026.12.21 17:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/56efc54decc93c2e0adbeeb275a8f7b836a81a4da07aee5cfdc465a7fdbf4c84.png)
+[Contexto 2](../../assets/originals/c27c2a3fc88dd64f8b9f4c35ab5eba59d8ddcf2ce843fe8d712df3fe1ebdeaf6.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/d80de1d232c6927c72a697d5d3a4674e5611533acd0d7d78346c62428bf8ae7d.png)
+
+```text
+Josi, [2026.12.21 17:51]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 17:53]
+boas
+
+Alrimar, [2026.12.21 17:53]
+[ Foto ]
+
+Alrimar, [2026.12.21 17:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c27c2a3fc88dd64f8b9f4c35ab5eba59d8ddcf2ce843fe8d712df3fe1ebdeaf6.png)
+[Contexto 2](../../assets/originals/d80de1d232c6927c72a697d5d3a4674e5611533acd0d7d78346c62428bf8ae7d.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/75bd82a2cbd86de456a6b1b1dbca451e976ae2b476c33fc3ff6c44d115e6cc85.png)
+
+```text
+Josi, [2026.12.21 17:51]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 17:53]
+boas
+
+Alrimar, [2026.12.21 17:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d80de1d232c6927c72a697d5d3a4674e5611533acd0d7d78346c62428bf8ae7d.png)
+[Contexto 2](../../assets/originals/75bd82a2cbd86de456a6b1b1dbca451e976ae2b476c33fc3ff6c44d115e6cc85.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/3959d11733fdc6a74f5d21b83ed41d86ca43a7ce6a8d8654e4713014d5e640fa.png)
+
+```text
+dasilva, [2026.12.21 17:50]
+[ Foto ]
+
+Josi, [2026.12.21 17:51]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 17:53]
+boas
+
+Alrimar, [2026.12.21 17:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/75bd82a2cbd86de456a6b1b1dbca451e976ae2b476c33fc3ff6c44d115e6cc85.png)
+[Contexto 2](../../assets/originals/3959d11733fdc6a74f5d21b83ed41d86ca43a7ce6a8d8654e4713014d5e640fa.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/6649292db70ce668c542db7496b44c2bbc0abe5f81ecaf295363b6f79a41bd48.png)
+
+```text
+dasilva, [2026.12.21 17:50]
+[ Foto ]
+
+Josi, [2026.12.21 17:51]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 17:53]
+boas
+
+Alrimar, [2026.12.21 17:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3959d11733fdc6a74f5d21b83ed41d86ca43a7ce6a8d8654e4713014d5e640fa.png)
+[Contexto 2](../../assets/originals/6649292db70ce668c542db7496b44c2bbc0abe5f81ecaf295363b6f79a41bd48.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/179aaa2864fd727293ff9a8720199031fc3a442bbc0024d51a610a2ff72e4230.png)
+
+```text
+Marlize, [2026.12.21 17:49]
+[ Arquivo : IMG-20261221-WA0006(1).jpg ]
+
+dasilva, [2026.12.21 17:50]
+[ Foto ]
+
+Josi, [2026.12.21 17:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6649292db70ce668c542db7496b44c2bbc0abe5f81ecaf295363b6f79a41bd48.png)
+[Contexto 2](../../assets/originals/179aaa2864fd727293ff9a8720199031fc3a442bbc0024d51a610a2ff72e4230.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/f33b569ceeef5b050a5c3be50510bbbd9f65f205c2417b77567509b4644e127e.png)
+
+```text
+larissa, [2026.12.21 17:49]
+[ Foto ]
+
+larissa, [2026.12.21 17:49]
+Obg James e TIMI pelo pagamento do salário de agente nível 2 ❤️
+
+Fátima Pires, [2026.12.21 17:50]
+Acho que convidar os amigos para experimentar juntos é mais interessante assim podem conhecer o produto e também partilhar as impressões de utilização
+
+Marlize, [2026.12.21 17:49]
+[ Arquivo : IMG-20261221-WA0006(1).jpg ]
+
+dasilva, [2026.12.21 17:50]
+[ Foto ]
+
+Josi, [2026.12.21 17:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/179aaa2864fd727293ff9a8720199031fc3a442bbc0024d51a610a2ff72e4230.png)
+[Contexto 2](../../assets/originals/f33b569ceeef5b050a5c3be50510bbbd9f65f205c2417b77567509b4644e127e.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/c176bdfdf873b14c05a06984362b43bb1b69aa97ace7c9d91411a24bd5a9e969.png)
+
+```text
+larissa, [2026.12.21 17:49]
+[ Foto ]
+
+larissa, [2026.12.21 17:49]
+Obg James e TIMI pelo pagamento do salário de agente nível 2 ❤️
+
+Fátima Pires, [2026.12.21 17:50]
+Acho que convidar os amigos para experimentar juntos é mais interessante assim podem conhecer o produto e também partilhar as impressões de utilização
+
+Marlize, [2026.12.21 17:49]
+[ Arquivo : IMG-20261221-WA0006(1).jpg ]
+
+dasilva, [2026.12.21 17:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f33b569ceeef5b050a5c3be50510bbbd9f65f205c2417b77567509b4644e127e.png)
+[Contexto 2](../../assets/originals/c176bdfdf873b14c05a06984362b43bb1b69aa97ace7c9d91411a24bd5a9e969.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/e54d894840ed030c3f81e0daf41e42baeed93a8e391988f5294db27a98bfefc1.png)
+
+```text
+larissa, [2026.12.21 17:49]
+[ Foto ]
+
+larissa, [2026.12.21 17:49]
+Obg James e TIMI pelo pagamento do salário de agente nível 2 ❤️
+
+Fátima Pires, [2026.12.21 17:50]
+Acho que convidar os amigos para experimentar juntos é mais interessante assim podem conhecer o produto e também partilhar as impressões de utilização
+
+Marlize, [2026.12.21 17:49]
+[ Arquivo : IMG-20261221-WA0006(1).jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c176bdfdf873b14c05a06984362b43bb1b69aa97ace7c9d91411a24bd5a9e969.png)
+[Contexto 2](../../assets/originals/e54d894840ed030c3f81e0daf41e42baeed93a8e391988f5294db27a98bfefc1.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/cf5e17365b3dbf7d122f0b717264a4b83600ecb49b8438aadc60ce832702ed59.png)
+
+```text
+Antonieta, [2026.12.21 17:49]
+[ Foto ]
+
+Ivoneide, [2026.12.21 17:49]
+logo estarei a mostrar meus ganhos
+
+Ferr.:, [2026.12.21 17:49]
+Top
+
+larissa, [2026.12.21 17:49]
+[ Foto ]
+
+larissa, [2026.12.21 17:49]
+Obg James e TIMI pelo pagamento do salário de agente nível 2 ❤️
+
+Fátima Pires, [2026.12.21 17:50]
+Acho que convidar os amigos para experimentar juntos é mais interessante assim podem conhecer o produto e também partilhar as impressões de utilização
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e54d894840ed030c3f81e0daf41e42baeed93a8e391988f5294db27a98bfefc1.png)
+[Contexto 2](../../assets/originals/cf5e17365b3dbf7d122f0b717264a4b83600ecb49b8438aadc60ce832702ed59.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/2d95333dd7b3bd9dace9d5fa9ebd174d00f76f5ef60b587d7bc579a7dbd9e887.png)
+
+```text
+Antonieta, [2026.12.21 17:49]
+[ Foto ]
+
+Ivoneide, [2026.12.21 17:49]
+logo estarei a mostrar meus ganhos
+
+Ferr.:, [2026.12.21 17:49]
+Top
+
+larissa, [2026.12.21 17:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf5e17365b3dbf7d122f0b717264a4b83600ecb49b8438aadc60ce832702ed59.png)
+[Contexto 2](../../assets/originals/2d95333dd7b3bd9dace9d5fa9ebd174d00f76f5ef60b587d7bc579a7dbd9e887.png)
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/f0459540c319364b05e156fbddc92e3b9bfe1239d1c15a64f1a27ad76f5b3f76.png)
+
+```text
+Antonieta, [2026.12.21 17:49]
+[ Foto ]
+
+Ivoneide, [2026.12.21 17:49]
+logo estarei a mostrar meus ganhos
+
+Ferr.:, [2026.12.21 17:49]
+Top
+
+larissa, [2026.12.21 17:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/efddb3f8ea2af3a3592f0a8b92bf3de632f1117e6126f7f3b4755465a248f3f9.png)
+[Contexto 2](../../assets/originals/f0459540c319364b05e156fbddc92e3b9bfe1239d1c15a64f1a27ad76f5b3f76.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/52c141c11e33dd94c1945709bb14195f64bfd68c5239b8b9960b38e111016cb3.png)
+
+```text
+D. Reis, [2026.12.21 17:46]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:47]
+Claro que sim podes primeiro partilhar com os amigos a notícia da chegada das bicicletas ao Brasil para eles saberem
+
+Marlize, [2026.12.21 17:48]
+[ Arquivo : IMG-20261221-WA0007.jpg ]
+
+Antonieta, [2026.12.21 17:49]
+[ Foto ]
+
+Ivoneide, [2026.12.21 17:49]
+logo estarei a mostrar meus ganhos
+
+Ferr.:, [2026.12.21 17:49]
+Top
+
+larissa, [2026.12.21 17:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0459540c319364b05e156fbddc92e3b9bfe1239d1c15a64f1a27ad76f5b3f76.png)
+[Contexto 2](../../assets/originals/52c141c11e33dd94c1945709bb14195f64bfd68c5239b8b9960b38e111016cb3.png)
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/da48f3362f6f7a52fb375e1bea9b0fccaa752acab265fb201d939489130226b3.png)
+
+```text
+D. Reis, [2026.12.21 17:46]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:47]
+Claro que sim podes primeiro partilhar com os amigos a notícia da chegada das bicicletas ao Brasil para eles saberem
+
+Marlize, [2026.12.21 17:48]
+[ Arquivo : IMG-20261221-WA0007.jpg ]
+
+Antonieta, [2026.12.21 17:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52c141c11e33dd94c1945709bb14195f64bfd68c5239b8b9960b38e111016cb3.png)
+[Contexto 2](../../assets/originals/da48f3362f6f7a52fb375e1bea9b0fccaa752acab265fb201d939489130226b3.png)
+
