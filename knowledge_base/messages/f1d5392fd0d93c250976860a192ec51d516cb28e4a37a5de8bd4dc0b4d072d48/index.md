@@ -461,3 +461,87 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/9329e5e35c98a05aa31a67b7094dfef998720e0884c84f7d73461b888714e18a.png)
 [Contexto 2](../../assets/originals/d58ec4324a6aac2a9920e1f97ec32eb9214eb805c7937f99eadde55cea0517fc.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/96fa0139a52cb0e7bf33490b01d4a8fa41f99d366f0347498d38a9d6a506a11a.png)
+
+```text
+gela, [2026.12.21 10:40]
+[ Foto ]
+
+gela, [2026.12.21 10:40]
+Também já preparei tudo para a minha família comprar às 12h00.
+
+Galyna, [2026.12.21 10:47]
+Obrigada
+
+sirlene, [2026.12.21 10:48]
+bom dia com alegria!que notícia boa 👏🏻👏🏻quero deixar aqui nessa manhã minha alegria e gratidão a meu líder Manoel ( Arlete) por ter me apresentado essa empresa tão maravilhosa que veio pra ser um divisor de águas na minha vida 🙏 e quero agradecer  imensamente ao meu gestor Alexey por estar me apoiando e incentivando a subir e crescer não só  na TIMI, mas na minha vida pessoal pois através de suas palavras , reuniões, tenho aprendido muito,  deixo aqui minha gratidão e apoio para que você Alexey seja escolhido o melhor gestor do ano 🏆🏅🗼
+
+Kelly Borges, [2026.12.21 11:05]
+Bom dia a todos
+
+luis dias, [2026.12.21 11:06]
+bom dia
+
+Dicla, [2026.12.21 11:08]
+Olá bom dia
+
+Carlos H Seixas, [2026.12.21 11:11]
+Bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b09f8965e05fd1383dd1af8cccda7379f6985abd501b827be6cb3533dbfd5a7c.png)
+[Contexto 2](../../assets/originals/96fa0139a52cb0e7bf33490b01d4a8fa41f99d366f0347498d38a9d6a506a11a.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/aca6a8abb7557c04f611e0c2fa339ac5104af4b4753e9b96695c8992befec968.png)
+
+```text
+Julia Lima, [2026.12.21 10:26]
+Olá
+
+gela, [2026.12.21 10:40]
+[ Foto ]
+
+gela, [2026.12.21 10:40]
+Também já preparei tudo para a minha família comprar às 12h00.
+
+Galyna, [2026.12.21 10:47]
+Obrigada
+
+sirlene, [2026.12.21 10:48]
+bom dia com alegria!que notícia boa 👏🏻👏🏻quero deixar aqui nessa manhã minha alegria e gratidão a meu líder Manoel ( Arlete) por ter me apresentado essa empresa tão maravilhosa que veio pra ser um divisor de águas na minha vida 🙏 e quero agradecer  imensamente ao meu gestor Alexey por estar me apoiando e incentivando a subir e crescer não só  na TIMI, mas na minha vida pessoal pois através de suas palavras , reuniões, tenho aprendido muito,  deixo aqui minha gratidão e apoio para que você Alexey seja escolhido o melhor gestor do ano 🏆🏅🗼
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96fa0139a52cb0e7bf33490b01d4a8fa41f99d366f0347498d38a9d6a506a11a.png)
+[Contexto 2](../../assets/originals/aca6a8abb7557c04f611e0c2fa339ac5104af4b4753e9b96695c8992befec968.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/f98ac044b837cf6f0a63d3ddd5c2c07683977e56b1f2de9222b66c6480ec30b7.png)
+
+```text
+Ângelo, [2026.12.21 10:17]
+[ Foto ]
+
+Julia Lima, [2026.12.21 10:26]
+Olá
+
+gela, [2026.12.21 10:40]
+[ Foto ]
+
+gela, [2026.12.21 10:40]
+Também já preparei tudo para a minha família comprar às 12h00.
+
+Galyna, [2026.12.21 10:47]
+Obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aca6a8abb7557c04f611e0c2fa339ac5104af4b4753e9b96695c8992befec968.png)
+[Contexto 2](../../assets/originals/f98ac044b837cf6f0a63d3ddd5c2c07683977e56b1f2de9222b66c6480ec30b7.png)
+
