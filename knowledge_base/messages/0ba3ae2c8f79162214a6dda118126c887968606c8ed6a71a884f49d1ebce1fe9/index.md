@@ -19433,3 +19433,168 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/8e6938d3891348c5a5092c03a97fc56c4923fe91233a7f70f6530d48c03bcbd5.png)
 [Contexto 2](../../assets/originals/71d32478be5422bb8241c77d27f5d1f7f17db01997db2c70805b4cd22d502307.png)
 
+## Bloco 766
+
+[Imagem de contexto](../../assets/originals/3b19467c2c066673af5b64bcb85a0ad1c1354206831eaeed5b4d94872d89bd12.png)
+
+```text
+Nicoly Breve, [2026.12.21 13:16]
+[ Foto ]
+
+marcia, [2026.12.21 13:16]
+0.65
+
+Juyce, [2026.12.21 13:16]
+s
+
+joaoLabre, [2026.12.21 13:16]
+0,52
+
+Ana, [2026.12.21 13:16]
+0.29 obrigado 🙏
+
+Patrícia, [2026.12.21 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/71d32478be5422bb8241c77d27f5d1f7f17db01997db2c70805b4cd22d502307.png)
+[Contexto 2](../../assets/originals/3b19467c2c066673af5b64bcb85a0ad1c1354206831eaeed5b4d94872d89bd12.png)
+
+## Bloco 767
+
+[Imagem de contexto](../../assets/originals/e543b2483add27b94bfc0fc7e25cf7a42df13302ed88910b841d94b32b4b06a7.png)
+
+```text
+Nicoly Breve, [2026.12.21 13:16]
+[ Foto ]
+
+marcia, [2026.12.21 13:16]
+0.65
+
+Juyce, [2026.12.21 13:16]
+s
+
+joaoLabre, [2026.12.21 13:16]
+0,52
+
+Ana, [2026.12.21 13:16]
+0.29 obrigado 🙏
+
+Patrícia, [2026.12.21 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b19467c2c066673af5b64bcb85a0ad1c1354206831eaeed5b4d94872d89bd12.png)
+[Contexto 2](../../assets/originals/e543b2483add27b94bfc0fc7e25cf7a42df13302ed88910b841d94b32b4b06a7.png)
+
+## Bloco 768
+
+[Imagem de contexto](../../assets/originals/0c7963aa93e2d8a3132dcdedcf462cf2951cafb2c10183d2e6945551f4c639a9.png)
+
+```text
+Juyce, [2026.12.21 13:16]
+obrigado timi
+
+mayron freitas, [2026.12.21 13:16]
+1.12 obgda TIMI👏🏻
+
+Nicoly Breve, [2026.12.21 13:16]
+[ Foto ]
+
+marcia, [2026.12.21 13:16]
+0.65
+
+Juyce, [2026.12.21 13:16]
+s
+
+joaoLabre, [2026.12.21 13:16]
+0,52
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d5c46883843f5b71ef43839b491856610d462a26dccf702fb77d90feb7518d21.png)
+[Contexto 2](../../assets/originals/0c7963aa93e2d8a3132dcdedcf462cf2951cafb2c10183d2e6945551f4c639a9.png)
+
+## Bloco 769
+
+[Imagem de contexto](../../assets/originals/c8386f9c1dd0c230825d663f4c3c158fa9c6c5b08cc85370b3493280618f9537.png)
+
+```text
+Semedo, [2026.12.21 13:16]
+[ Foto ]
+
+Patrícia, [2026.12.21 13:16]
+1.51 obrigada
+
+Juyce, [2026.12.21 13:16]
+obrigado timi
+
+mayron freitas, [2026.12.21 13:16]
+1.12 obgda TIMI👏🏻
+
+Nicoly Breve, [2026.12.21 13:16]
+[ Foto ]
+
+marcia, [2026.12.21 13:16]
+0.65
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1cad070a048ca59ed5b17b8ec4f940d8aa2cb00bb49abd442bcdef6c6875b270.png)
+[Contexto 2](../../assets/originals/c8386f9c1dd0c230825d663f4c3c158fa9c6c5b08cc85370b3493280618f9537.png)
+
+## Bloco 770
+
+[Imagem de contexto](../../assets/originals/42b420559aafe5d0ddd46b974997df14cfb1b1f3f6a39f59ea311d34eb7bc6fb.png)
+
+```text
+Semedo, [2026.12.21 13:16]
+[ Foto ]
+
+Patrícia, [2026.12.21 13:16]
+1.51 obrigada
+
+Juyce, [2026.12.21 13:16]
+obrigado timi
+
+mayron freitas, [2026.12.21 13:16]
+1.12 obgda TIMI👏🏻
+
+Nicoly Breve, [2026.12.21 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c8386f9c1dd0c230825d663f4c3c158fa9c6c5b08cc85370b3493280618f9537.png)
+[Contexto 2](../../assets/originals/42b420559aafe5d0ddd46b974997df14cfb1b1f3f6a39f59ea311d34eb7bc6fb.png)
+
+## Bloco 771
+
+[Imagem de contexto](../../assets/originals/61ce709017fdc298aca582961c448a8d3a23f16388021e5330e3246e0fc392d5.png)
+
+```text
+fonseca, [2026.12.21 13:16]
+1.49 obrigado
+
+Semedo, [2026.12.21 13:16]
+[ Foto ]
+
+Patrícia, [2026.12.21 13:16]
+1.51 obrigada
+
+Juyce, [2026.12.21 13:16]
+obrigado timi
+
+mayron freitas, [2026.12.21 13:16]
+1.12 obgda TIMI👏🏻
+
+Nicoly Breve, [2026.12.21 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42b420559aafe5d0ddd46b974997df14cfb1b1f3f6a39f59ea311d34eb7bc6fb.png)
+[Contexto 2](../../assets/originals/61ce709017fdc298aca582961c448a8d3a23f16388021e5330e3246e0fc392d5.png)
+
