@@ -21345,3 +21345,202 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/6adfdb0c118ffd6d28785856484be0d9bce506a0e07be5b04476620a5f22c9e1.png)
 [Contexto 2](../../assets/originals/5e41af280a48cf5accaaaed371a69410729978001fd2cfe6814b9236127f6bf2.png)
 
+## Bloco 841
+
+[Imagem de contexto](../../assets/originals/d33ae3b337c1917e0a5d559d88c0ccf3279e81a5ab117d2750dbdb3a89f75126.png)
+
+```text
+Nadi 88, [2026.12.21 13:13]
+016
+
+Leticia, [2026.12.21 13:13]
+1.25 obrigado
+
+Raul, [2026.12.21 13:13]
+Muito obrigado
+
+juh, [2026.12.21 13:13]
+0.1
+
+nathy, [2026.12.21 13:14]
+0.76 obrigada
+
+Silva, [2026.12.21 13:14]
+o códico não existe
+
+Raul, [2026.12.21 13:14]
+1.5
+
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+
+melo, [2026.12.21 13:14]
+0,03
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2e8534dd5d8e07c39d864a3156b126617d9c80c1739a6d15f1322039dd90591f.png)
+[Contexto 2](../../assets/originals/d33ae3b337c1917e0a5d559d88c0ccf3279e81a5ab117d2750dbdb3a89f75126.png)
+
+## Bloco 842
+
+[Imagem de contexto](../../assets/originals/ea32310ebe2bdb6f23c66378f5c43f69851b2bc2b9a596af410f67a5801632f8.png)
+
+```text
+nunes, [2026.12.21 13:13]
+[ Foto ]
+
+nunes, [2026.12.21 13:13]
+obrigado pela recompensa Timi
+
+Nadi 88, [2026.12.21 13:13]
+016
+
+Leticia, [2026.12.21 13:13]
+1.25 obrigado
+
+Raul, [2026.12.21 13:13]
+Muito obrigado
+
+juh, [2026.12.21 13:13]
+0.1
+
+nathy, [2026.12.21 13:14]
+0.76 obrigada
+
+Silva, [2026.12.21 13:14]
+o códico não existe
+
+Raul, [2026.12.21 13:14]
+1.5
+
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d33ae3b337c1917e0a5d559d88c0ccf3279e81a5ab117d2750dbdb3a89f75126.png)
+[Contexto 2](../../assets/originals/ea32310ebe2bdb6f23c66378f5c43f69851b2bc2b9a596af410f67a5801632f8.png)
+
+## Bloco 843
+
+[Imagem de contexto](../../assets/originals/0aeeea03409e72af42e9fb2d9e8755a2d5411f1ef4c66e619e55ec399fdae9cd.png)
+
+```text
+Graziele, [2026.12.21 13:13]
+[ Foto ]
+
+nunes, [2026.12.21 13:13]
+[ Foto ]
+
+nunes, [2026.12.21 13:13]
+obrigado pela recompensa Timi
+
+Nadi 88, [2026.12.21 13:13]
+016
+
+Leticia, [2026.12.21 13:13]
+1.25 obrigado
+
+Raul, [2026.12.21 13:13]
+Muito obrigado
+
+juh, [2026.12.21 13:13]
+0.1
+
+nathy, [2026.12.21 13:14]
+0.76 obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9c7f8f6dcb1de3b67ab9bf9ac21081acbe6e3d4b20de3c49c647a05ffb3b6e7.png)
+[Contexto 2](../../assets/originals/0aeeea03409e72af42e9fb2d9e8755a2d5411f1ef4c66e619e55ec399fdae9cd.png)
+
+## Bloco 844
+
+[Imagem de contexto](../../assets/originals/89366511f366fa34fcef89be28ce589329e47618a8100a363a649fb07a06fb8d.png)
+
+```text
+Graziele, [2026.12.21 13:13]
+[ Foto ]
+
+nunes, [2026.12.21 13:13]
+[ Foto ]
+
+nunes, [2026.12.21 13:13]
+obrigado pela recompensa Timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7174004ffab688d2ad846951ba09d366c728f273610edf164c86584f9322510c.png)
+[Contexto 2](../../assets/originals/89366511f366fa34fcef89be28ce589329e47618a8100a363a649fb07a06fb8d.png)
+
+## Bloco 845
+
+[Imagem de contexto](../../assets/originals/e7785382b1a2ffdd7c06dde7dfdc91cb65863c4bf45d576df281d67800c8a855.png)
+
+```text
+João silva, [2026.12.21 13:13]
+boa tarde
+
+Meire, [2026.12.21 13:13]
+0.4
+
+Graziele, [2026.12.21 13:13]
+[ Foto ]
+
+nunes, [2026.12.21 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89366511f366fa34fcef89be28ce589329e47618a8100a363a649fb07a06fb8d.png)
+[Contexto 2](../../assets/originals/e7785382b1a2ffdd7c06dde7dfdc91cb65863c4bf45d576df281d67800c8a855.png)
+
+## Bloco 846
+
+[Imagem de contexto](../../assets/originals/2d992d0aba3b1cc1d4fdbf480adaff338dd6a13d2a086ec66a4068f6ee015f89.png)
+
+```text
+Lucília, [2026.12.21 13:13]
+[ Foto ]
+
+João silva, [2026.12.21 13:13]
+boa tarde
+
+Meire, [2026.12.21 13:13]
+0.4
+
+Graziele, [2026.12.21 13:13]
+[ Foto ]
+
+nunes, [2026.12.21 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7785382b1a2ffdd7c06dde7dfdc91cb65863c4bf45d576df281d67800c8a855.png)
+[Contexto 2](../../assets/originals/2d992d0aba3b1cc1d4fdbf480adaff338dd6a13d2a086ec66a4068f6ee015f89.png)
+
+## Bloco 847
+
+[Imagem de contexto](../../assets/originals/a5218cf8ccb9efa24fb4c753df8ddc5e4fa3c29e5684d32a6776fbc5d923f456.png)
+
+```text
+Lucília, [2026.12.21 13:13]
+[ Foto ]
+
+João silva, [2026.12.21 13:13]
+boa tarde
+
+Meire, [2026.12.21 13:13]
+0.4
+
+Graziele, [2026.12.21 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d992d0aba3b1cc1d4fdbf480adaff338dd6a13d2a086ec66a4068f6ee015f89.png)
+[Contexto 2](../../assets/originals/a5218cf8ccb9efa24fb4c753df8ddc5e4fa3c29e5684d32a6776fbc5d923f456.png)
+
