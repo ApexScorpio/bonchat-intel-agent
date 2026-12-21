@@ -4184,3 +4184,166 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/13cdbc800b44de493b23be2294e2aa2884eda5f365fcefd017211e66767f28e7.png)
 [Contexto 2](../../assets/originals/224aaa2fc515faef8affa95dacf90b0e8fd52872c6eddbd4797e22e1576230f4.png)
 
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/07485da8f582c1b44b3c45c8bce0658f8923ff6eaa9c172ba2f2e6474cce37d4.png)
+
+```text
+Pri, [2026.12.21 16:47]
+[ Foto ]
+
+Ray, [2026.12.21 16:48]
+[ Foto ]
+
+Ray, [2026.12.21 16:48]
+Obrigado James Vick pelo meu primeiro salário como Agente de nível 1.
+
+luckmorais, [2026.12.21 16:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/224aaa2fc515faef8affa95dacf90b0e8fd52872c6eddbd4797e22e1576230f4.png)
+[Contexto 2](../../assets/originals/07485da8f582c1b44b3c45c8bce0658f8923ff6eaa9c172ba2f2e6474cce37d4.png)
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/ea7eef57c86f4eb1cfd2676184ae7021d98712e78fca77905253c563ff6ae172.png)
+
+```text
+Pri, [2026.12.21 16:47]
+[ Foto ]
+
+Ray, [2026.12.21 16:48]
+[ Foto ]
+
+Ray, [2026.12.21 16:48]
+Obrigado James Vick pelo meu primeiro salário como Agente de nível 1.
+
+luckmorais, [2026.12.21 16:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/07485da8f582c1b44b3c45c8bce0658f8923ff6eaa9c172ba2f2e6474cce37d4.png)
+[Contexto 2](../../assets/originals/ea7eef57c86f4eb1cfd2676184ae7021d98712e78fca77905253c563ff6ae172.png)
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/c2a9ae60c39f73201a5e449aab6a38a02fb59697d66791f1498f449a82603b90.png)
+
+```text
+Pri, [2026.12.21 16:47]
+[ Foto ]
+
+Pri, [2026.12.21 16:47]
+[ Foto ]
+
+Ray, [2026.12.21 16:48]
+[ Foto ]
+
+Ray, [2026.12.21 16:48]
+Obrigado James Vick pelo meu primeiro salário como Agente de nível 1.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea7eef57c86f4eb1cfd2676184ae7021d98712e78fca77905253c563ff6ae172.png)
+[Contexto 2](../../assets/originals/c2a9ae60c39f73201a5e449aab6a38a02fb59697d66791f1498f449a82603b90.png)
+
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/bfee2df408c85358a32fe8cc297fc57dc7df0be2ba2b4bcde40b8bd499d205ab.png)
+
+```text
+Pri, [2026.12.21 16:47]
+[ Foto ]
+
+Pri, [2026.12.21 16:47]
+[ Foto ]
+
+Ray, [2026.12.21 16:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c2a9ae60c39f73201a5e449aab6a38a02fb59697d66791f1498f449a82603b90.png)
+[Contexto 2](../../assets/originals/bfee2df408c85358a32fe8cc297fc57dc7df0be2ba2b4bcde40b8bd499d205ab.png)
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/7109e70110f3b400fbb46e8716316f097e77854d97f87697e04d42a209f740bc.png)
+
+```text
+Andreia Lima, [2026.12.21 16:46]
+Apoiamos o gestor alexey para conquistar o prêmio de melhor gestor do Ano
+
+Pri, [2026.12.21 16:47]
+[ Foto ]
+
+Pri, [2026.12.21 16:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bfee2df408c85358a32fe8cc297fc57dc7df0be2ba2b4bcde40b8bd499d205ab.png)
+[Contexto 2](../../assets/originals/7109e70110f3b400fbb46e8716316f097e77854d97f87697e04d42a209f740bc.png)
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/5280932ec869f83ef06c8e8729a0737e6532b2576aa22e52cf1c1a924c9abff4.png)
+
+```text
+TIMI--NO.08, [2026.12.21 16:46]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 16:46]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+Andreia Lima, [2026.12.21 16:46]
+Apoiamos o gestor alexey para conquistar o prêmio de melhor gestor do Ano
+
+Pri, [2026.12.21 16:47]
+[ Foto ]
+
+Pri, [2026.12.21 16:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7109e70110f3b400fbb46e8716316f097e77854d97f87697e04d42a209f740bc.png)
+[Contexto 2](../../assets/originals/5280932ec869f83ef06c8e8729a0737e6532b2576aa22e52cf1c1a924c9abff4.png)
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/ed175c2cfafd986b5678ec620a3a9a9c33a042957fc1d9d91a0c0c27f154ed6b.png)
+
+```text
+Maria Maximiano, [2026.12.21 16:43]
+Vamos apoiar o Alexey
+
+Deb, [2026.12.21 16:44]
+@Alexey
+
+Deb, [2026.12.21 16:44]
+privado por favor
+
+Rodrigo, [2026.12.21 16:45]
+Top
+
+TIMI--NO.08, [2026.12.21 16:46]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 16:46]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+Andreia Lima, [2026.12.21 16:46]
+Apoiamos o gestor alexey para conquistar o prêmio de melhor gestor do Ano
+
+Pri, [2026.12.21 16:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5280932ec869f83ef06c8e8729a0737e6532b2576aa22e52cf1c1a924c9abff4.png)
+[Contexto 2](../../assets/originals/ed175c2cfafd986b5678ec620a3a9a9c33a042957fc1d9d91a0c0c27f154ed6b.png)
+
