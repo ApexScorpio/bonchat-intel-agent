@@ -295,3 +295,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7c1f606238e4ae4ac4a44260d5b76ced03c0fcdaf270bd571598754dd03a8bfe.png)
 [Contexto 8](../../assets/originals/baedb91951e6c229a6846713b9d12c796fcd371ccb99cdcadb52e59b2b70721f.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/07a42bf7490225feca8f0ecec58b1744084b93f9df386088304d97858bac68da.png)
+
+```text
+TIMI, [2026.12.20 13:21]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:21]
+👏👏👏Em apenas 5 meses, convidou diretamente 8 parceiros, mas a equipa cresceu até quase 270 pessoas! Como é que ele conseguiu?
+
+🚀🚀🚀O que realmente vale a pena aprender não é apenas o crescimento do número de membros da equipa, mas sim a sua forma de pensar e os métodos que utiliza para ajudar os parceiros a crescer.
+
+🔥🔥🔥Esperamos que todos vejam com atenção esta partilha; talvez encontrem nela uma direção de desenvolvimento de equipa adequada para vocês!
+
+TIMI, [2026.12.20 13:28]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:28]
+🔔A escolha de uma pessoa pode tornar-se o ponto de partida para o crescimento de uma equipa?
+
+🔥Desde o primeiro passo, passando pela definição de objetivos de longo prazo, até ao desenvolvimento profissional em diferentes fases, este parceiro partilhou as suas experiências e reflexões.
+
+📌Sugerimos que vejam este vídeo com paciência; acreditamos que as experiências partilhadas vos poderão trazer novas inspirações e ajudar-vos a planear o futuro com mais clareza!
+
+TIMI, [2026.12.20 13:32]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:32]
+❗️Quando as pessoas à vossa volta não vos compreendem, ou até questionam as vossas escolhas, como é que lidam com isso?
+
+👏O Francisco partilhou, com base na sua própria experiência, como lidar com opiniões diferentes, respeitar as escolhas de cada um e a importância de os membros da equipa se ajudarem mutuariamente.
+
+📌Que experiências dignas de reflexão partilhou ele? Acreditamos que, depois de verem este vídeo com atenção, terão uma perceção diferente!
+
+TIMI, [2026.12.20 13:32]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:32]
+🥇🥇🥇Ao juntar-se à TIMI há menos de 6 meses, o total acumulado na conta do Rafael já se aproxima dos 26.000 dólares. O que incluem exatamente estes valores?
+
+🔥🔥🔥Desde a conta pessoal e o histórico de levantamentos até à gestão de fundos e à atualização de dispositivos, ele partilhou a sua experiência e a sua forma de pensar sobre o crescimento.
+
+🎉🎉🎉Não prestem atenção apenas aos números; procurem também compreender o processo por trás dos números. Ver este vídeo com atenção poderá trazer-vos novas inspirações!
+
+TIMI, [2026.12.20 15:32]
+[ Vídeo ]
+
+TIMI, [2026.12.20 16:32]
+[ Vídeo ]
+
+TIMI, [2026.12.20 16:32]
+🔥 🔥 🔥 Desde a expansão de lojas parceiras até à participação em atividades relacionadas com a Record Europa, que disposição de mercado tem a TIMI para o futuro?
+
+A Raquel e os seus parceiros partilharam na entrevista o percurso de desenvolvimento da TIMI, bem como o planeamento de mercado para 2027 e 2028.
+
+Que desenvolvimentos futuros merecem a nossa expectativa? Depois de verem esta entrevista com atenção, acredito que terão uma compreensão mais profunda da direção de desenvolvimento da TIMI!
+
+TIMI, [2026.12.20 16:56]
+[ Vídeo ]
+
+TIMI, [2026.12.20 16:56]
+[ Vídeo ]
+
+TIMI, [2026.12.20 16:57]
+[ Vídeo ]
+
+TIMI, [2026.12.20 16:57]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/baedb91951e6c229a6846713b9d12c796fcd371ccb99cdcadb52e59b2b70721f.png)
+[Contexto 2](../../assets/originals/845dff68816c6d7935db2a129098ee386dcc2b855426cba78bc1db748a9052cd.png)
+[Contexto 3](../../assets/originals/1b627475fd22a9b0da0329ac7bfd0bc615cacf05e1150c660e2c0476f94a8145.png)
+[Contexto 4](../../assets/originals/c30d1ad710be35227687bf9eaacb66bddcaf47434343590911ea6d0e1879b9ce.png)
+[Contexto 5](../../assets/originals/cf8a8f6436cad1dc45aa16177a2e72c000eba4a67a97fdb6547378328dc28f74.png)
+[Contexto 6](../../assets/originals/ba8f8eb4ddf521bc68b16e753624204f2f97a4e88b5009c7099577cec27059a7.png)
+[Contexto 7](../../assets/originals/65ef2c4a48ad19a601fc0e7f82ca679e327c7b90c3a783a1e9c50144b51e5f63.png)
+[Contexto 8](../../assets/originals/07a42bf7490225feca8f0ecec58b1744084b93f9df386088304d97858bac68da.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/e479eec51496506139a4d472692d3e834c695efd7631b8fd47de21ec3c12b9b9.png)
+
+```text
+TIMI, [2026.12.20 10:52]
+[ Foto ]
+
+TIMI, [2026.12.20 11:04]
+[ Foto ]
+
+TIMI, [2026.12.20 11:10]
+[ Foto ]
+
+TIMI, [2026.12.20 11:12]
+🎉🎉🎉Os encontros presenciais não só promovem o intercâmbio de experiências, como também reforçam a confiança e a coesão da equipa, ajudando os parceiros a crescer em conjunto.
+
+Incentivamos todos os parceiros a organizar ativamente este tipo de atividades de intercâmbio presenciais, começando por pequenos encontros, partilhando experiências, ouvindo uns aos outros e progredindo em conjunto. Que cada encontro seja um novo ponto de partida para o crescimento da equipa!
+
+TIMI, [2026.12.20 11:13]
+[ Vídeo ]
+
+TIMI, [2026.12.20 11:15]
+❤️❤️❤️Jantar acolhedor da equipa TIMI: fortalecer amizades e planear o desenvolvimento em conjunto!
+
+Esperamos que mais parceiros organizem ativamente encontros presenciais como este, começando por um simples jantar, para que todos se conheçam melhor e a equipa cresça continuamente através do intercâmbio!
+
+TIMI, [2026.12.20 13:21]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:21]
+👏👏👏Em apenas 5 meses, convidou diretamente 8 parceiros, mas a equipa cresceu até quase 270 pessoas! Como é que ele conseguiu?
+
+🚀🚀🚀O que realmente vale a pena aprender não é apenas o crescimento do número de membros da equipa, mas sim a sua forma de pensar e os métodos que utiliza para ajudar os parceiros a crescer.
+
+🔥🔥🔥Esperamos que todos vejam com atenção esta partilha; talvez encontrem nela uma direção de desenvolvimento de equipa adequada para vocês!
+
+TIMI, [2026.12.20 13:28]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:28]
+🔔A escolha de uma pessoa pode tornar-se o ponto de partida para o crescimento de uma equipa?
+
+🔥Desde o primeiro passo, passando pela definição de objetivos de longo prazo, até ao desenvolvimento profissional em diferentes fases, este parceiro partilhou as suas experiências e reflexões.
+
+📌Sugerimos que vejam este vídeo com paciência; acreditamos que as experiências partilhadas vos poderão trazer novas inspirações e ajudar-vos a planear o futuro com mais clareza!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/07a42bf7490225feca8f0ecec58b1744084b93f9df386088304d97858bac68da.png)
+[Contexto 2](../../assets/originals/fa4a673146b054c5b2bfdd7746256db16eb9301f5d8d836406c7bd29c34b57fd.png)
+[Contexto 3](../../assets/originals/f767146aa57e90de7d99d5b1d5a9f647107ffb3ac6501edf5b32669b7d041be1.png)
+[Contexto 4](../../assets/originals/9fb2755f2b8c95f393d75ed109d26da818efddd3d0bafa5096d5cfe4ba2d42d6.png)
+[Contexto 5](../../assets/originals/c577b25227047c14b3a4ab5cbc3d7e44f64fc1b9c126cf1c7d050a12065fa38f.png)
+[Contexto 6](../../assets/originals/d20af4aa9ca61b68d33c8aecd28333bd93af7349b23c40bc8e5058b5820748b0.png)
+[Contexto 7](../../assets/originals/b8813c48bcdd6b57e111084897429e8b8d0d0faeb495306d703559a53e3bd60c.png)
+[Contexto 8](../../assets/originals/83d02eb6e472e69d94258b6e22c710f52d37cc33cc9aefb616d5a2fe79deae0f.png)
+[Contexto 9](../../assets/originals/e479eec51496506139a4d472692d3e834c695efd7631b8fd47de21ec3c12b9b9.png)
+
