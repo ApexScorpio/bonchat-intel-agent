@@ -10268,3 +10268,135 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/482d5ff00f939c0591cceb347e53a914a3af060da702e77e6a35feb78ad6ef03.png)
 [Contexto 2](../../assets/originals/dececb9e9d7ad5de2543db05c5a70c5ed09fdf7627539a2bcb7b0283c3cb6ef1.png)
 
+## Bloco 435
+
+[Imagem de contexto](../../assets/originals/d2cbc48bbe6a23364379f565be7012c0f6beb6ec3d5c9c31049046487ddb02d5.png)
+
+```text
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Luziene Araújo, [2026.12.21 16:12]
+Boa tarde
+
+Mayeuris, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dececb9e9d7ad5de2543db05c5a70c5ed09fdf7627539a2bcb7b0283c3cb6ef1.png)
+[Contexto 2](../../assets/originals/d2cbc48bbe6a23364379f565be7012c0f6beb6ec3d5c9c31049046487ddb02d5.png)
+
+## Bloco 436
+
+[Imagem de contexto](../../assets/originals/ea671e99cd0c12edd45c1f39928ee233dddb2273c517e1ba5f277df75773f96d.png)
+
+```text
+Scila, [2026.12.21 16:12]
+[ Vídeo ]
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Luziene Araújo, [2026.12.21 16:12]
+Boa tarde
+
+Mayeuris, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d2cbc48bbe6a23364379f565be7012c0f6beb6ec3d5c9c31049046487ddb02d5.png)
+[Contexto 2](../../assets/originals/ea671e99cd0c12edd45c1f39928ee233dddb2273c517e1ba5f277df75773f96d.png)
+
+## Bloco 437
+
+[Imagem de contexto](../../assets/originals/cfa50be92842e034ac7ff7a67b722672afd6ff50dd475b38f69e6c71eec37889.png)
+
+```text
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Scila, [2026.12.21 16:12]
+[ Vídeo ]
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Luziene Araújo, [2026.12.21 16:12]
+Boa tarde
+
+Mayeuris, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea671e99cd0c12edd45c1f39928ee233dddb2273c517e1ba5f277df75773f96d.png)
+[Contexto 2](../../assets/originals/cfa50be92842e034ac7ff7a67b722672afd6ff50dd475b38f69e6c71eec37889.png)
+
+## Bloco 438
+
+[Imagem de contexto](../../assets/originals/b0ed105bcce1ede41d06ae852b0663f2c0def5d5e6c4ccde60afdb720e515553.png)
+
+```text
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Scila, [2026.12.21 16:12]
+[ Vídeo ]
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cfa50be92842e034ac7ff7a67b722672afd6ff50dd475b38f69e6c71eec37889.png)
+[Contexto 2](../../assets/originals/b0ed105bcce1ede41d06ae852b0663f2c0def5d5e6c4ccde60afdb720e515553.png)
+
+## Bloco 439
+
+[Imagem de contexto](../../assets/originals/3d9c97f369dc2216ec4961abd5632f5fc878d70415dd04e9e025794610bf15f7.png)
+
+```text
+Francisco, [2026.12.21 16:12]
+oi
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Scila, [2026.12.21 16:12]
+[ Vídeo ]
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b0ed105bcce1ede41d06ae852b0663f2c0def5d5e6c4ccde60afdb720e515553.png)
+[Contexto 2](../../assets/originals/3d9c97f369dc2216ec4961abd5632f5fc878d70415dd04e9e025794610bf15f7.png)
+
+## Bloco 440
+
+[Imagem de contexto](../../assets/originals/f9ed0ccd942c89092369da59c29cf8eaeb32aeee1db085d4c35f86a96b54abab.png)
+
+```text
+Azorianguy, [2026.12.21 16:12]
+[ Foto ]
+
+Francisco, [2026.12.21 16:12]
+oi
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Scila, [2026.12.21 16:12]
+[ Vídeo ]
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d9c97f369dc2216ec4961abd5632f5fc878d70415dd04e9e025794610bf15f7.png)
+[Contexto 2](../../assets/originals/f9ed0ccd942c89092369da59c29cf8eaeb32aeee1db085d4c35f86a96b54abab.png)
+
