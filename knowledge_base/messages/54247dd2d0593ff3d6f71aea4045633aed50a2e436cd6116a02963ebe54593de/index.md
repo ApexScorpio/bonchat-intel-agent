@@ -833,3 +833,174 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/67cc8f94478fbf4f1536acf49f3d9aaf90281537b1017486160afea0c7f902af.png)
 [Contexto 8](../../assets/originals/9a56373da540b52caa6a5ec5744af7a71f4b4c77d152fc4f7e32395e13d684b0.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/b33e3210e8ad14d47c5566975992968719e967eb5e6537d4ab69fcb3ca0cc151.png)
+
+```text
+TIMI--NO.08, [2026.12.20 21:48]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 21:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.20 21:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.20 21:48]
+✅✅✅🎉🎉🎉
+
+TIMI — Rua Comercial: Mobilidade Verde, Criando o Futuro Juntos!
+
+📍 Brasil · Estado da Paraíba · João Pessoa
+📍 Mercado Público de Mangabeira
+
+A TIMI estabeleceu uma parceria com os comerciantes locais, com o objetivo de aumentar ainda mais a notoriedade da marca, criar mais oportunidades de divulgação e intercâmbio para os comerciantes locais e impulsionar o desenvolvimento conjunto do comércio da região.
+
+Através da promoção da marca, da partilha de recursos e do apoio mútuo entre os comerciantes, ajudamos os parceiros comerciais a aumentar a sua visibilidade, atrair mais clientes e explorar novas oportunidades de cooperação comercial.
+
+Acreditamos sempre que uma cooperação verdadeiramente valiosa se baseia na integridade, na transparência, no apoio mútuo e no benefício recíproco.
+
+🤝 De mãos dadas com os comerciantes locais, exploramos juntos novas oportunidades de desenvolvimento e injetamos mais vitalidade no comércio local!
+
+🚀 TIMI, fazendo com que a cooperação crie mais possibilidades!
+
+Fénix Infinity, [2026.12.20 21:49]
+😘
+
+Yolanda, [2026.12.20 21:49]
+[ Foto ]
+
+Costa, [2026.12.20 21:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9a5fb32126a78de0cb06b1e2d673cc6199d4adf228253e09e869d9b1911f3b6c.png)
+[Contexto 2](../../assets/originals/f82d491a95a494f553298878f6d0051c9ad845d0ddf1143b67fafcd4cb6a8c6e.png)
+[Contexto 3](../../assets/originals/c8065ed576717a04c74156ea1f3f4f962882ee3ab322758db478c5aa3d88f85f.png)
+[Contexto 4](../../assets/originals/b5ae7d2511749270dc12586f6a1383d8f0742fcee30b841f7d4037e01bfccaf4.png)
+[Contexto 5](../../assets/originals/d158224fa4a002708692d57ead58254a5733ff83ec88a0da36bba1a93267cbc3.png)
+[Contexto 6](../../assets/originals/6667f0464538ac7c8a082750ff5f8ae1137d48d586870276409ef0d444fc615e.png)
+[Contexto 7](../../assets/originals/bf0138b7880569c53519fbbeef9c5fbd56461da530d9e9d23ec2152315ba4c03.png)
+[Contexto 8](../../assets/originals/b33e3210e8ad14d47c5566975992968719e967eb5e6537d4ab69fcb3ca0cc151.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/9329182a399a1e55ae20d0933c3bb4bddba1e4aa03875762fd87f23017a2e995.png)
+
+```text
+simoes, [2026.12.20 21:43]
+Olá a todos, sou o Fabio!
+
+Completei o desafio de 15 dias para novos membros, consegui recrutar um parceiro e recebi estas recompensas:
+
+🏆 Recompensa de recrutamento: 56 USDT
+🏆 Recompensa do desafio de 15 dias: 50 USDT
+🏆Recompensa da atividade: 28 USDT
+🏆 Recompensa de pontos: 3 pontos
+
+Um obrigado especial aos meus amigos Jonathan e Alexey por todo o apoio e ajuda! A seguir, o meu objetivo é subir a agente, continuar a melhorar e desenvolver a minha equipa. Basta estar disposto a agir e a persistir, que há sempre oportunidade de colher os frutos do próprio esforço! 💪
+
+Salvador, [2026.12.20 21:44]
+É realmente uma alegria ver as primeiras bicicletas da TIMI a chegar a Sorocaba no Brasil este é um início que merece ser celebrado e também espero que todos os parceiros envolvidos continuem a esforçar-se para que mais residentes locais conheçam e experimentem as bicicletas partilhadas
+
+Aline, [2026.12.20 21:45]
+[ Vídeo ]
+
+Aline, [2026.12.20 21:45]
+[ Foto ]
+
+Marcelino, [2026.12.20 21:47]
+so pela placa já não vou ver as tuas lives. 😊😆😂😜🫶
+
+TIMI--NO.08, [2026.12.20 21:48]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 21:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.20 21:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.20 21:48]
+✅✅✅🎉🎉🎉
+
+TIMI — Rua Comercial: Mobilidade Verde, Criando o Futuro Juntos!
+
+📍 Brasil · Estado da Paraíba · João Pessoa
+📍 Mercado Público de Mangabeira
+
+A TIMI estabeleceu uma parceria com os comerciantes locais, com o objetivo de aumentar ainda mais a notoriedade da marca, criar mais oportunidades de divulgação e intercâmbio para os comerciantes locais e impulsionar o desenvolvimento conjunto do comércio da região.
+
+Através da promoção da marca, da partilha de recursos e do apoio mútuo entre os comerciantes, ajudamos os parceiros comerciais a aumentar a sua visibilidade, atrair mais clientes e explorar novas oportunidades de cooperação comercial.
+
+Acreditamos sempre que uma cooperação verdadeiramente valiosa se baseia na integridade, na transparência, no apoio mútuo e no benefício recíproco.
+
+🤝 De mãos dadas com os comerciantes locais, exploramos juntos novas oportunidades de desenvolvimento e injetamos mais vitalidade no comércio local!
+
+🚀 TIMI, fazendo com que a cooperação crie mais possibilidades!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b33e3210e8ad14d47c5566975992968719e967eb5e6537d4ab69fcb3ca0cc151.png)
+[Contexto 2](../../assets/originals/ab800977bd77ad0b922a2c21669b17fd7da9c3ab68672de3508e627ff759d807.png)
+[Contexto 3](../../assets/originals/7fb82215c7c16e527f1ea985b4e49afe50093e59a790dd87eec8bd0273382ea0.png)
+[Contexto 4](../../assets/originals/d7617bbccedfdc55561fd31be0fa287b1db5df75359f457c8ee95f095eff8271.png)
+[Contexto 5](../../assets/originals/3456e8f8f188480ab3ac87a6a500ccbfa6b62a00f3c8e0474a05bd39a88835c9.png)
+[Contexto 6](../../assets/originals/4dbb3fd8f701429b10a6b3d4c2b04ae52f29d3eb007d1cc2df6d002b8f1438d4.png)
+[Contexto 7](../../assets/originals/dc44cc6e7b4f4fa187fef2c1d36a4efd14f27fda86a1a5f1c3c5a4bca0bd3bde.png)
+[Contexto 8](../../assets/originals/9329182a399a1e55ae20d0933c3bb4bddba1e4aa03875762fd87f23017a2e995.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/a99503f0a89b69881f6e54ddeb28f4cf3d125d96ce69ad9f74a745af113d379d.png)
+
+```text
+Patrícia, [2026.12.20 21:39]
+[ Foto ]
+
+Sandra, [2026.12.20 21:40]
+Exatamente a seguir ainda é preciso que a empresa e os parceiros locais colaborem em conjunto e avancem passo a passo
+
+Cida, [2026.12.20 21:40]
+É verdade! Uma benção para o nosso país 👏👏👏👏👏👏👏👏
+
+Fénix Infinity, [2026.12.20 21:40]
+[ Foto ]
+
+Patrícia, [2026.12.20 21:41]
+Vivaaaaa, 💪🏾💪🏾💪🏾💪🏾💪🏾
+
+Cátia, [2026.12.20 21:43]
+Espero que tudo corra bem daqui para a frente e também aguardo com expectativa ver mais cidades brasileiras a receber gradualmente as bicicletas da TIMI
+
+simoes, [2026.12.20 21:43]
+Olá a todos, sou o Fabio!
+
+Completei o desafio de 15 dias para novos membros, consegui recrutar um parceiro e recebi estas recompensas:
+
+🏆 Recompensa de recrutamento: 56 USDT
+🏆 Recompensa do desafio de 15 dias: 50 USDT
+🏆Recompensa da atividade: 28 USDT
+🏆 Recompensa de pontos: 3 pontos
+
+Um obrigado especial aos meus amigos Jonathan e Alexey por todo o apoio e ajuda! A seguir, o meu objetivo é subir a agente, continuar a melhorar e desenvolver a minha equipa. Basta estar disposto a agir e a persistir, que há sempre oportunidade de colher os frutos do próprio esforço! 💪
+
+Salvador, [2026.12.20 21:44]
+É realmente uma alegria ver as primeiras bicicletas da TIMI a chegar a Sorocaba no Brasil este é um início que merece ser celebrado e também espero que todos os parceiros envolvidos continuem a esforçar-se para que mais residentes locais conheçam e experimentem as bicicletas partilhadas
+
+Aline, [2026.12.20 21:45]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9329182a399a1e55ae20d0933c3bb4bddba1e4aa03875762fd87f23017a2e995.png)
+[Contexto 2](../../assets/originals/8f0753065f308b1cbdec0d8cac67d3aabec79ea2f9276ab2f1b58072522f363b.png)
+[Contexto 3](../../assets/originals/db827225d26fa59461e12a326f421b40a16b8770d36af737f73eb0a24bab426c.png)
+[Contexto 4](../../assets/originals/17de00af75640d14293da6556faf34cf42fd4fe76109bfab4506c0d8e00d7cff.png)
+[Contexto 5](../../assets/originals/de9b2ef24d8dd5dbc31d0b442c257cb4c9cff34940d292c00e41a1341cde5ce5.png)
+[Contexto 6](../../assets/originals/f30b466bc25baf830add9c11bec6e72f2da852a184cd87b1d80e73ca94a6069f.png)
+[Contexto 7](../../assets/originals/39447e2a51c795c64d3ebd5ce568a8474b737e0bff220f4d314c784fe97010ba.png)
+[Contexto 8](../../assets/originals/a99503f0a89b69881f6e54ddeb28f4cf3d125d96ce69ad9f74a745af113d379d.png)
+
