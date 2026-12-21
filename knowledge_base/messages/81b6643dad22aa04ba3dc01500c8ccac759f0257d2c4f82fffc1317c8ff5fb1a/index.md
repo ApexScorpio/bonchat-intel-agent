@@ -476,3 +476,155 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/01af9f943b96dcab5019e9650e15bbf88564eacf2540d89e3cd8874e0e373e8e.png)
 [Contexto 2](../../assets/originals/93740f94ff9e2f5d7c1898fd8bdc06c1e60156685afd78df1727affee0b982c5.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/e81340a351753e30b0909feedd645114628213207a9e0c23f1c94c83229c100a.png)
+
+```text
+Sol, [2026.12.21 17:58]
+[ Foto ]
+
+adson, [2026.12.21 17:58]
+[ Foto ]
+
+adson, [2026.12.21 17:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93740f94ff9e2f5d7c1898fd8bdc06c1e60156685afd78df1727affee0b982c5.png)
+[Contexto 2](../../assets/originals/e81340a351753e30b0909feedd645114628213207a9e0c23f1c94c83229c100a.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/2e946d478931ff1eff3d83b75b288e6580b312ba7b1533a84f39c0d51f43ca72.png)
+
+```text
+Sol, [2026.12.21 17:58]
+[ Foto ]
+
+adson, [2026.12.21 17:58]
+[ Foto ]
+
+adson, [2026.12.21 17:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e81340a351753e30b0909feedd645114628213207a9e0c23f1c94c83229c100a.png)
+[Contexto 2](../../assets/originals/2e946d478931ff1eff3d83b75b288e6580b312ba7b1533a84f39c0d51f43ca72.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/ae65cf6344b6c846b111c7eb41efd1170695c25e7daecd852a27c80dea790ce8.png)
+
+```text
+Lora, [2026.12.21 17:58]
+[ Foto ]
+
+Sol, [2026.12.21 17:58]
+[ Foto ]
+
+adson, [2026.12.21 17:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2e946d478931ff1eff3d83b75b288e6580b312ba7b1533a84f39c0d51f43ca72.png)
+[Contexto 2](../../assets/originals/ae65cf6344b6c846b111c7eb41efd1170695c25e7daecd852a27c80dea790ce8.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/9ad2d3ccf61f9111c3e114b4f5ff318716b58f68dd77915149b646ecbe8be7a6.png)
+
+```text
+Lora, [2026.12.21 17:58]
+[ Foto ]
+
+Sol, [2026.12.21 17:58]
+[ Foto ]
+
+adson, [2026.12.21 17:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae65cf6344b6c846b111c7eb41efd1170695c25e7daecd852a27c80dea790ce8.png)
+[Contexto 2](../../assets/originals/9ad2d3ccf61f9111c3e114b4f5ff318716b58f68dd77915149b646ecbe8be7a6.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/d945c15d235349a2775336f58472ba365a5c55888a431f05b57e911d8caab03c.png)
+
+```text
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Lora, [2026.12.21 17:58]
+[ Foto ]
+
+Sol, [2026.12.21 17:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2424acc1b7f0b9f22a3fe6f07adf6fb73a2818bdd7d2cdbb93dde6df85d5595d.png)
+[Contexto 2](../../assets/originals/d945c15d235349a2775336f58472ba365a5c55888a431f05b57e911d8caab03c.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/7f9d5774613b85d1ff84d0763c2953977122f68553a3ccb0e23037c4db5e4614.png)
+
+```text
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Lora, [2026.12.21 17:58]
+[ Foto ]
+
+Sol, [2026.12.21 17:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5df2a93c258f055e5c03e1805b9ca4d091f0c662f5af4b5714b93c20148fc799.png)
+[Contexto 2](../../assets/originals/7f9d5774613b85d1ff84d0763c2953977122f68553a3ccb0e23037c4db5e4614.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/9d06ca4583b7ae9640af5e856d705d48f82418663c9a6f1937103a6d8978f682.png)
+
+```text
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Lora, [2026.12.21 17:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f9d5774613b85d1ff84d0763c2953977122f68553a3ccb0e23037c4db5e4614.png)
+[Contexto 2](../../assets/originals/9d06ca4583b7ae9640af5e856d705d48f82418663c9a6f1937103a6d8978f682.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/c5a9cb4391521e297296daf35afee3ab6ee08413d87f922afcf1015877b21c9f.png)
+
+```text
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Lora, [2026.12.21 17:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2efb10910033b16ff049fe5d50ad7d05374ed8bac8c2218b7a950a5afd77984e.png)
+[Contexto 2](../../assets/originals/c5a9cb4391521e297296daf35afee3ab6ee08413d87f922afcf1015877b21c9f.png)
+
