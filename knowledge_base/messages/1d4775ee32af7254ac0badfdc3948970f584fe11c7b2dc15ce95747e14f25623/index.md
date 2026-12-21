@@ -6209,3 +6209,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c581edc2b168f504567d1440cbcf15fe89f9f6652743db40723e8bdda76732aa.png)
 [Contexto 8](../../assets/originals/cd6ceaeb413bdc4b6c0e04d6798f0255aa7970aee66f0ca4d658e83b4a516849.png)
 
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/d8bcfae760f13fb3e8c28ef979e04307d32ecbb51c4612d776484ed46a2a2259.png)
+
+```text
+Andreia, [2026.12.20 17:51]
+[ Foto ]
+
+Andreia, [2026.12.20 17:51]
+[ Foto ]
+
+Andreia, [2026.12.20 17:51]
+[ Foto ]
+
+Andreia, [2026.12.20 17:51]
+[ Foto ]
+
+Fredgomes, [2026.12.20 17:59]
+[ Foto ]
+
+Fredgomes, [2026.12.20 17:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6bef6f6793b210db6a2f0b346178223d529f3d4dc641d3c3555620d28387ea8.png)
+[Contexto 2](../../assets/originals/2a4054ee52f2cbeba4b9300da208747b4bf46c6e2b5a6a072bb5f17b2426b8f6.png)
+[Contexto 3](../../assets/originals/18bd8b5c7ab6c54d2b398d78360bab71f0b6248cdb8c31d6a30f5318a8c3f7fa.png)
+[Contexto 4](../../assets/originals/82c61275df3be1a42d48c61cfb93986166d4eb88a63ee7bf10e9ab55fcb5c9e9.png)
+[Contexto 5](../../assets/originals/1056a42308637c7628a07813750ce9b1f81cb63c3e5bcb90ca7e26a5a0020d40.png)
+[Contexto 6](../../assets/originals/562a787329c8478d31fcbc862f2f0fa6b7b1c741f140aad4ab0b855657ebd00c.png)
+[Contexto 7](../../assets/originals/2036e8ebda5e152a0e7e8f43b3e8482029aba44c0c2991e42baccc84044e9752.png)
+[Contexto 8](../../assets/originals/d8bcfae760f13fb3e8c28ef979e04307d32ecbb51c4612d776484ed46a2a2259.png)
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/edb6c7cba977b5c793df908be48e29969ab55c3b19c275b3028467b9ad2fda25.png)
+
+```text
+jociel soares, [2026.12.20 17:42]
+[ Foto ]
+
+Maria, [2026.12.20 17:42]
+Olá a todos, sou a Maria. Acabei de convidar 1 amigo e 1 familiar para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus convidados receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+jociel soares, [2026.12.20 17:42]
+[ Foto ]
+
+jociel soares, [2026.12.20 17:43]
+[ Vídeo ]
+
+Andreia, [2026.12.20 17:51]
+[ Foto ]
+
+Andreia, [2026.12.20 17:51]
+[ Foto ]
+
+Andreia, [2026.12.20 17:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d8bcfae760f13fb3e8c28ef979e04307d32ecbb51c4612d776484ed46a2a2259.png)
+[Contexto 2](../../assets/originals/c2ba7e2e9cd0170c10dc6b79a91da8685c8d0ed1b836737e892be3a4c77b579a.png)
+[Contexto 3](../../assets/originals/6277ef41847e53b75bc024da4e791d5b49a0f71fbc926075b6aa884e5ffdbf5a.png)
+[Contexto 4](../../assets/originals/7cca43966a4947dc06d8f34bd32fab19afed8eeb33261e181cf1036299379d47.png)
+[Contexto 5](../../assets/originals/0cf7512abc3f61f18a0b1ee1cd3ab815e8118bc955b0ab9fc0c1d1dca5844223.png)
+[Contexto 6](../../assets/originals/f05ec6d87f80135a7cf287208c9726216ccffff9ed353e67f30bc71046541a16.png)
+[Contexto 7](../../assets/originals/2beef5aad9206307a804b664658ead29fe13e064d83116f8ce93d128b8c70fa8.png)
+[Contexto 8](../../assets/originals/edb6c7cba977b5c793df908be48e29969ab55c3b19c275b3028467b9ad2fda25.png)
+
