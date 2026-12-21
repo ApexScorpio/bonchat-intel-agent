@@ -2163,3 +2163,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/883ef79cc472bbd446fe1440f3f29bd3f43a0e8374b35c42e16134b84cf42f97.png)
 [Contexto 8](../../assets/originals/ddc29b56b7c0f4b88fd8efb02900b9161c7e1a25000a7cdab48759b89ca321cd.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/da5446106f6d00916ae61608caa1ea75dd42eaa04f2f73d917fb57adcd3fbeb9.png)
+
+```text
+Fernandes, [2026.12.20 13:23]
+[ Foto ]
+
+Dionisia, [2026.12.20 13:24]
+Apoiamos o Gestor Alexey para conquistar o prémio de Melhor Gestor do Ano, ele merece💪🏽
+
+JE Castanheira, [2026.12.20 13:25]
+[ Foto ]
+
+Aline, [2026.12.20 13:27]
+[ Foto ]
+
+Aline, [2026.12.20 13:27]
+[ Foto ]
+
+Aline, [2026.12.20 13:27]
+[ Foto ]
+
+Aline, [2026.12.20 13:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/157b817ad8a82935ceeef2b7482e36c5721efa327597405083019525a1c7f60c.png)
+[Contexto 2](../../assets/originals/53c66f6136fe02c2c53f1ae3f1d6525d8acc5bd4735c88814228eb1f4ed56a44.png)
+[Contexto 3](../../assets/originals/5dc73b610b2b3a5f449280d5e291fce09e7195e57b4d2c202e1d37eea1f480d8.png)
+[Contexto 4](../../assets/originals/dd6c31187ec00f1b82c34547d8e36213e032956c20ffdf70c99f20b888cb2c3d.png)
+[Contexto 5](../../assets/originals/baedd2995ba48bf8003773ac27ea14003f3ab024b6d6034fa7b335b293cff676.png)
+[Contexto 6](../../assets/originals/aa5ce0a24567b743bc17778e63e85e32cdada767d07655c943346c6e37de06ab.png)
+[Contexto 7](../../assets/originals/a69889063e1745bfc25430dc56b072c5ef31d1d79aeb0a04ae1c1b18b1830d37.png)
+[Contexto 8](../../assets/originals/da5446106f6d00916ae61608caa1ea75dd42eaa04f2f73d917fb57adcd3fbeb9.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/4b95272bb60acf91e8302207784d55dc164aec969f9a844505335444e53e71d2.png)
+
+```text
+Susana leal Assistente, [2026.12.20 13:06]
+[ Foto ]
+
+Rosi Soares, [2026.12.20 13:19]
+[ Foto ]
+
+Rosi Soares, [2026.12.20 13:19]
+James Vick o melhor gestor 💟
+
+TIMI, [2026.12.20 13:21]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:21]
+👏👏👏Em apenas 5 meses, convidou diretamente 8 parceiros, mas a equipa cresceu até quase 270 pessoas! Como é que ele conseguiu?
+
+🚀🚀🚀O que realmente vale a pena aprender não é apenas o crescimento do número de membros da equipa, mas sim a sua forma de pensar e os métodos que utiliza para ajudar os parceiros a crescer.
+
+🔥🔥🔥Esperamos que todos vejam com atenção esta partilha; talvez encontrem nela uma direção de desenvolvimento de equipa adequada para vocês!
+
+Fernando Caetano, [2026.12.20 13:22]
+Olá a todos, sou o Fernando.
+
+Hoje recrutei com sucesso o 5.º membro e subi a SS Elite!
+
+Já recebi 1000 USDT de recompensa do plano de crescimento SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa SS Elite.
+
+💰 Total desta recompensa: 2175 USDT!
+
+Obrigado à minha convidadora Brenda e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Fernandes, [2026.12.20 13:23]
+[ Foto ]
+
+Dionisia, [2026.12.20 13:24]
+Apoiamos o Gestor Alexey para conquistar o prémio de Melhor Gestor do Ano, ele merece💪🏽
+
+JE Castanheira, [2026.12.20 13:25]
+[ Foto ]
+
+Aline, [2026.12.20 13:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/da5446106f6d00916ae61608caa1ea75dd42eaa04f2f73d917fb57adcd3fbeb9.png)
+[Contexto 2](../../assets/originals/982336aafe453e156c308db8b2b55e0e82b6d45a840d31bde4327fbe2dec95df.png)
+[Contexto 3](../../assets/originals/c9389d66268c59e277e8fc895c70ddae0d1c92ef531e4e78a8a62061d0c2f880.png)
+[Contexto 4](../../assets/originals/bf7b60f426a17caec574af6e3cd0d73c8b26323228389d05c2375ffe7a0fa1e3.png)
+[Contexto 5](../../assets/originals/e7f527634726fa8475ca0bb25af043f2729d3d33eb4dcf52216ad1a882a29c28.png)
+[Contexto 6](../../assets/originals/5746d0ad86888aef10d6cbd7729b390f2bc96de2be7651c8870d76b9cb9a1282.png)
+[Contexto 7](../../assets/originals/a38d203096ace593eb7afae19fef731559a4d6af24f714e31ae6a99884d461a8.png)
+[Contexto 8](../../assets/originals/4b95272bb60acf91e8302207784d55dc164aec969f9a844505335444e53e71d2.png)
+
