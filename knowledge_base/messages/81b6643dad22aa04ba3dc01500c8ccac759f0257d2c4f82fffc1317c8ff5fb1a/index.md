@@ -3858,3 +3858,169 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/c834fd47ec2aad1623b7a290c88558e69cbc74a3b5a8a90ffada965cb9426b6e.png)
 [Contexto 2](../../assets/originals/ed31d17984c26885ad10e6fcb920ac222dd1d31f53066b97d1e12be3c31bd2c7.png)
 
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/92986ddced1fae5f628011de751f8f6c225488ef134fd1885353a74a71fef457.png)
+
+```text
+anny gabrielly, [2026.12.21 16:51]
+[ Foto ]
+
+Edgar, [2026.12.21 16:53]
+[ Foto ]
+
+Edgar, [2026.12.21 16:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31576672993890006515bcaee9718c3b07bb8a6ee02c7e82f2de56b62a34a974.png)
+[Contexto 2](../../assets/originals/92986ddced1fae5f628011de751f8f6c225488ef134fd1885353a74a71fef457.png)
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/5b19002ce3911665c5bc238b41928e92a0e9bade865b955dc211645874b0ad5c.png)
+
+```text
+anny gabrielly, [2026.12.21 16:51]
+[ Foto ]
+
+Edgar, [2026.12.21 16:53]
+[ Foto ]
+
+Edgar, [2026.12.21 16:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92986ddced1fae5f628011de751f8f6c225488ef134fd1885353a74a71fef457.png)
+[Contexto 2](../../assets/originals/5b19002ce3911665c5bc238b41928e92a0e9bade865b955dc211645874b0ad5c.png)
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/4e4f3b5a4eea33f9cfaf278402dcd393f1f6b456caeb22a8b78bc21187ee08a1.png)
+
+```text
+gela, [2026.12.21 16:51]
+[ Foto ]
+
+anny gabrielly, [2026.12.21 16:51]
+[ Foto ]
+
+Edgar, [2026.12.21 16:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b19002ce3911665c5bc238b41928e92a0e9bade865b955dc211645874b0ad5c.png)
+[Contexto 2](../../assets/originals/4e4f3b5a4eea33f9cfaf278402dcd393f1f6b456caeb22a8b78bc21187ee08a1.png)
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/88c4ddec19bd186aeaf7f25122c8ce5dff8cccb11dd05858cb9908ea2b63407e.png)
+
+```text
+TIMI, [2026.12.21 16:50]
+[ Vídeo ]
+
+TIMI, [2026.12.21 16:50]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+gela, [2026.12.21 16:51]
+[ Foto ]
+
+anny gabrielly, [2026.12.21 16:51]
+[ Foto ]
+
+Edgar, [2026.12.21 16:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e4f3b5a4eea33f9cfaf278402dcd393f1f6b456caeb22a8b78bc21187ee08a1.png)
+[Contexto 2](../../assets/originals/88c4ddec19bd186aeaf7f25122c8ce5dff8cccb11dd05858cb9908ea2b63407e.png)
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/1db0f65010a41b487e411809f75eb223cee987bd22e7673e4069c18d58ebea19.png)
+
+```text
+Luciana, [2026.12.21 16:49]
+[ Arquivo : IMG_2341.PNG ]
+
+gela, [2026.12.21 16:50]
+Ajudei o meu amigo a comprar o dispositivo T5, e ele conseguiu juntar-se ao TIMI sem problemas como parceiro. Ele também pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu ainda recebo uma recompensa extra de 50% sobre a comissão. 😊
+
+TIMI, [2026.12.21 16:50]
+[ Vídeo ]
+
+TIMI, [2026.12.21 16:50]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+gela, [2026.12.21 16:51]
+[ Foto ]
+
+anny gabrielly, [2026.12.21 16:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e2333cac61656e49d3576316264c2507240688f0329a806a87990277b4e0d872.png)
+[Contexto 2](../../assets/originals/1db0f65010a41b487e411809f75eb223cee987bd22e7673e4069c18d58ebea19.png)
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/91c98fe9342b712acdb3c6bad0bc00112f0a69dd3f18c18a49e88755b44de100.png)
+
+```text
+gela, [2026.12.21 16:48]
+[ Foto ]
+
+Jessé, [2026.12.21 16:48]
+[ Vídeo ]
+
+Luciana, [2026.12.21 16:49]
+[ Arquivo : IMG_2341.PNG ]
+
+gela, [2026.12.21 16:50]
+Ajudei o meu amigo a comprar o dispositivo T5, e ele conseguiu juntar-se ao TIMI sem problemas como parceiro. Ele também pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu ainda recebo uma recompensa extra de 50% sobre a comissão. 😊
+
+TIMI, [2026.12.21 16:50]
+[ Vídeo ]
+
+TIMI, [2026.12.21 16:50]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+gela, [2026.12.21 16:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5763020bb26dd37e1981efb9b62d875ffcfdf3fbd79c8393606c30778c8c2bd2.png)
+[Contexto 2](../../assets/originals/91c98fe9342b712acdb3c6bad0bc00112f0a69dd3f18c18a49e88755b44de100.png)
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/e396d2d827a7dda8f02b8cb36f0e1828220fc5e2f9b755380b96ed1837fc7ba6.png)
+
+```text
+gela, [2026.12.21 16:48]
+[ Foto ]
+
+Jessé, [2026.12.21 16:48]
+[ Vídeo ]
+
+Luciana, [2026.12.21 16:49]
+[ Arquivo : IMG_2341.PNG ]
+
+gela, [2026.12.21 16:50]
+Ajudei o meu amigo a comprar o dispositivo T5, e ele conseguiu juntar-se ao TIMI sem problemas como parceiro. Ele também pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu ainda recebo uma recompensa extra de 50% sobre a comissão. 😊
+
+TIMI, [2026.12.21 16:50]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91c98fe9342b712acdb3c6bad0bc00112f0a69dd3f18c18a49e88755b44de100.png)
+[Contexto 2](../../assets/originals/e396d2d827a7dda8f02b8cb36f0e1828220fc5e2f9b755380b96ed1837fc7ba6.png)
+
