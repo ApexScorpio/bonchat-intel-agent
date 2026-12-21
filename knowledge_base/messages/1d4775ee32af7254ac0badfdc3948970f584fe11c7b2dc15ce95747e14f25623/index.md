@@ -5089,3 +5089,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5aee69e66a3091acbcc26cc9696433f449cf034b26f191d05d5e068d4de58d18.png)
 [Contexto 8](../../assets/originals/91ffbbb039c6e1beef8de86e54a2cfd9195a3bd151b7c08ffa0ae9c8f652d144.png)
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/82188dd280f9b03fdad75173594822e1347c7a83fd64996b692d716956c7d368.png)
+
+```text
+TIMI, [2026.12.20 20:37]
+[ Foto ]
+
+TIMI, [2026.12.20 20:37]
+[ Foto ]
+
+TIMI, [2026.12.20 20:37]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+maria quintinhas, [2026.12.20 20:48]
+.
+
+Micaela.Costa, [2026.12.20 20:51]
+boa noite!!!
+
+João Olívio, [2026.12.20 20:51]
+boa noite
+
+FabioPires, [2026.12.20 20:52]
+Boa noite a todos
+
+FabioPires, [2026.12.20 20:52]
+[ Foto ]
+
+iris, [2026.12.20 20:52]
+Boa noite
+
+mary, [2026.12.20 20:52]
+presente
+
+Jorgedias, [2026.12.20 20:52]
+boa noite
+
+Irailde, [2026.12.20 20:53]
+Boa noite a todos.
+
+Bruno, [2026.12.20 20:53]
+boa noite
+
+Pedro Duarte, [2026.12.20 20:53]
+boa noite
+
+Luisa, [2026.12.20 20:53]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91ffbbb039c6e1beef8de86e54a2cfd9195a3bd151b7c08ffa0ae9c8f652d144.png)
+[Contexto 2](../../assets/originals/f026d5d8fd1ccf7f25f05a6b2d4cf695b8fdd7214fb9371cd6259bf15b0c8957.png)
+[Contexto 3](../../assets/originals/58c1163ad286ef534d075c4aee1a346638d2cfb8a8fe453839e7323ab40f7bc4.png)
+[Contexto 4](../../assets/originals/da3984f92f5e1b4d050c8524bbe1e8584e8ea6cd2a01f3b36240cf1870854ce3.png)
+[Contexto 5](../../assets/originals/e8c0cf1c74e91dff110bff32d4c379702b9fcad6c0865d55edbba7aa05aa67ac.png)
+[Contexto 6](../../assets/originals/4be0203e10d8c4569f82696d8ab895189fd0d2a64fdd9f953b49e5f5844af47f.png)
+[Contexto 7](../../assets/originals/1e5753c863f28e722b29cb2dd90dcfc96be745d05dceec60aea10934dfc21f8d.png)
+[Contexto 8](../../assets/originals/82188dd280f9b03fdad75173594822e1347c7a83fd64996b692d716956c7d368.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/a955b9a1d2c9159ae9313dd3ea3600807123d31fa159aa5b46ba99402b84197a.png)
+
+```text
+Mari, [2026.12.20 20:26]
+Boa noite
+
+maria quintinhas, [2026.12.20 20:27]
+[ Foto ]
+
+barata, [2026.12.20 20:30]
+Boa noite
+
+Ediney007, [2026.12.20 20:31]
+boa noite
+
+TIMI, [2026.12.20 20:37]
+[ Vídeo ]
+
+TIMI, [2026.12.20 20:37]
+[ Vídeo ]
+
+TIMI, [2026.12.20 20:37]
+[ Vídeo ]
+
+TIMI, [2026.12.20 20:37]
+[ Foto ]
+
+TIMI, [2026.12.20 20:37]
+[ Foto ]
+
+TIMI, [2026.12.20 20:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e5272a7d095c37ab477ff5d8f3a27564cfeba2b7a8956b3823fe6b6d20a1ff0.png)
+[Contexto 2](../../assets/originals/1eb1aaa00a25d2768ab4c0d96f00c459632bdb5f3425123551cfb07330f2f68a.png)
+[Contexto 3](../../assets/originals/7d977862f428688c645d00aa48c1b53a2d8e8f07cf30cd0a0fb4bde8479d5dec.png)
+[Contexto 4](../../assets/originals/08889fb894932ed777f48dd7698ff2935af5517cf7afdeeafacf5986f5f77eac.png)
+[Contexto 5](../../assets/originals/7fa3d533a2d4749e0952ef44a8054f84a51f81e7db0055c6f092f16727eaca09.png)
+[Contexto 6](../../assets/originals/4f21b1c8ffb8dcb29b14173f3fe96709358eb0ba49df8d52f0d1a878b1ade6e2.png)
+[Contexto 7](../../assets/originals/036bf7f972e5cee552645f63cb40b4706242c6865324cf765cc7ca6d086eaf2b.png)
+[Contexto 8](../../assets/originals/a955b9a1d2c9159ae9313dd3ea3600807123d31fa159aa5b46ba99402b84197a.png)
+
