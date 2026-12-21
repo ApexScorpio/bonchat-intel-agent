@@ -1,0 +1,100 @@
+{
+  "raw_text": "Bob, [2026.12.21 12:20]\r\n🎉🎉🎉Através da comunicação presencial e da partilha de experiências, ajudar os membros da equipa a esclarecer dúvidas, melhorar capacidades e definir claramente a direção de desenvolvimento, reforçando ao mesmo tempo a coesão e a confiança da equipa.\r\n\r\nEsperamos que mais parceiros organizem ativamente reuniões presenciais e ajudem os membros da equipa com a sua própria experiência, para que a equipa cresça na comunicação e alcance melhores resultados na ação! 🚀\r\n\r\nBob, [2026.12.21 12:21]\r\n[ Foto ]\r\n\r\npnoqq, [2026.12.21 12:23]\r\n[ Foto ]",
+  "raw_sha256": "f9eb5c6f3dfb4cc6609ed2f2cf12ea13fc130a58d5b0cf80dfde0543c00b9e61",
+  "native_headers": [
+    {
+      "author": "Bob",
+      "date": "2026-12-21",
+      "time": "12:20",
+      "offset": 0
+    },
+    {
+      "author": "Bob",
+      "date": "2026-12-21",
+      "time": "12:21",
+      "offset": 494
+    },
+    {
+      "author": "pnoqq",
+      "date": "2026-12-21",
+      "time": "12:23",
+      "offset": 531
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    689,
+    184
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-21T12:39:45.355957",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "begin_elapsed_seconds": 2.1474260999821126,
+      "frame_hash": "c65480becaef807bc3ceec3d52e5df763885563809537bb09e9917505447bbbe"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 2,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 2.967093100072816,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "2699a4ddcdc21bbc16cb1a7480cb7c0dc58bcc85dd11bffbba81c08989d3d1b4",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.863676399923861,
+  "elapsed_seconds": 9.903116300003603,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "afc0e380666232e39f6a4ef6c2329885b1dd31ea7441c2bbed7764ec44200dc9",
+    "after_sha256": "afc0e380666232e39f6a4ef6c2329885b1dd31ea7441c2bbed7764ec44200dc9"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "c65480becaef807bc3ceec3d52e5df763885563809537bb09e9917505447bbbe",
+      "original_sha256": "172de66c62ff15c69ef7dbbc9844e0c4ba76722cb8fbea426fc6fe2596e90bc6"
+    },
+    {
+      "frame_hash": "2699a4ddcdc21bbc16cb1a7480cb7c0dc58bcc85dd11bffbba81c08989d3d1b4",
+      "original_sha256": "01514d0e40fb4961108c9dbbba259dcfcd61e17602aea6d615012feb800ea086"
+    }
+  ],
+  "frame_hash": "2699a4ddcdc21bbc16cb1a7480cb7c0dc58bcc85dd11bffbba81c08989d3d1b4",
+  "original_sha256": "01514d0e40fb4961108c9dbbba259dcfcd61e17602aea6d615012feb800ea086",
+  "scan_key": "998fc63d7e02429945082664d00124d6eeb302a9d7098ceed743e9c574574313",
+  "block_id": "7ff3ba71cb1e5a524bea30d168227b606347c87898b1b72cc3be1e53bc11561c",
+  "inherited_from_scan": "140fb38235edd13d8f22e28e8d2bc93d8251ec00886bfe0d4202a8c8020d3b55",
+  "context_images": [
+    {
+      "frame_hash": "c65480becaef807bc3ceec3d52e5df763885563809537bb09e9917505447bbbe",
+      "original_sha256": "172de66c62ff15c69ef7dbbc9844e0c4ba76722cb8fbea426fc6fe2596e90bc6",
+      "image": "knowledge_base/assets/originals/172de66c62ff15c69ef7dbbc9844e0c4ba76722cb8fbea426fc6fe2596e90bc6.png"
+    },
+    {
+      "frame_hash": "2699a4ddcdc21bbc16cb1a7480cb7c0dc58bcc85dd11bffbba81c08989d3d1b4",
+      "original_sha256": "01514d0e40fb4961108c9dbbba259dcfcd61e17602aea6d615012feb800ea086",
+      "image": "knowledge_base/assets/originals/01514d0e40fb4961108c9dbbba259dcfcd61e17602aea6d615012feb800ea086.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/01514d0e40fb4961108c9dbbba259dcfcd61e17602aea6d615012feb800ea086.png",
+  "context_image_kind": "conversation_screenshot"
+}
