@@ -4024,3 +4024,163 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/91c98fe9342b712acdb3c6bad0bc00112f0a69dd3f18c18a49e88755b44de100.png)
 [Contexto 2](../../assets/originals/e396d2d827a7dda8f02b8cb36f0e1828220fc5e2f9b755380b96ed1837fc7ba6.png)
 
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/3557466dda1fa857b9e2215dd42060778ed2eef519bde5c4c66d531cbae7741b.png)
+
+```text
+Pri, [2026.12.21 16:48]
+obrigada James Vick pelo salário!
+
+gela, [2026.12.21 16:48]
+[ Foto ]
+
+Jessé, [2026.12.21 16:48]
+[ Vídeo ]
+
+Luciana, [2026.12.21 16:49]
+[ Arquivo : IMG_2341.PNG ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6936fb877a2e7f8579ae24d1fe493d16e83c24d40521066125fe119c19f71cd0.png)
+[Contexto 2](../../assets/originals/3557466dda1fa857b9e2215dd42060778ed2eef519bde5c4c66d531cbae7741b.png)
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/6dff6ac3695cbf0e16707c79aaa354abaf10943f4d0bb1bdd4dfd9cdc8567753.png)
+
+```text
+Ana Paula, [2026.12.21 16:48]
+[ Foto ]
+
+luckmorais, [2026.12.21 16:48]
+Salário e comissões na conta, obrigado James
+
+Pri, [2026.12.21 16:48]
+obrigada James Vick pelo salário!
+
+gela, [2026.12.21 16:48]
+[ Foto ]
+
+Jessé, [2026.12.21 16:48]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b17c5d755c33f55b86e6c2b1cb969a3b5c69792b194e8402e5c38e5414a4f16f.png)
+[Contexto 2](../../assets/originals/6dff6ac3695cbf0e16707c79aaa354abaf10943f4d0bb1bdd4dfd9cdc8567753.png)
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/8c9fd6498fc379e2d976f951db802061403fb8afed257764f895c5deb4e9ad96.png)
+
+```text
+Ana Paula, [2026.12.21 16:48]
+[ Foto ]
+
+luckmorais, [2026.12.21 16:48]
+Salário e comissões na conta, obrigado James
+
+Pri, [2026.12.21 16:48]
+obrigada James Vick pelo salário!
+
+gela, [2026.12.21 16:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6dff6ac3695cbf0e16707c79aaa354abaf10943f4d0bb1bdd4dfd9cdc8567753.png)
+[Contexto 2](../../assets/originals/8c9fd6498fc379e2d976f951db802061403fb8afed257764f895c5deb4e9ad96.png)
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/5d4eb10420501dadda4414a7cf2e8fe59573cddc367097a3fa36abd64d5cccdd.png)
+
+```text
+luckmorais, [2026.12.21 16:48]
+[ Foto ]
+
+Ana Paula, [2026.12.21 16:48]
+[ Foto ]
+
+luckmorais, [2026.12.21 16:48]
+Salário e comissões na conta, obrigado James
+
+Pri, [2026.12.21 16:48]
+obrigada James Vick pelo salário!
+
+gela, [2026.12.21 16:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c9fd6498fc379e2d976f951db802061403fb8afed257764f895c5deb4e9ad96.png)
+[Contexto 2](../../assets/originals/5d4eb10420501dadda4414a7cf2e8fe59573cddc367097a3fa36abd64d5cccdd.png)
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/362443907d132a18eb63ae651391b09ad3090afef5e7c7b0eb1be4915e6d10e8.png)
+
+```text
+luckmorais, [2026.12.21 16:48]
+[ Foto ]
+
+Ana Paula, [2026.12.21 16:48]
+[ Foto ]
+
+luckmorais, [2026.12.21 16:48]
+Salário e comissões na conta, obrigado James
+
+Pri, [2026.12.21 16:48]
+obrigada James Vick pelo salário!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d4eb10420501dadda4414a7cf2e8fe59573cddc367097a3fa36abd64d5cccdd.png)
+[Contexto 2](../../assets/originals/362443907d132a18eb63ae651391b09ad3090afef5e7c7b0eb1be4915e6d10e8.png)
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/13cdbc800b44de493b23be2294e2aa2884eda5f365fcefd017211e66767f28e7.png)
+
+```text
+Ray, [2026.12.21 16:48]
+Obrigado James Vick pelo meu primeiro salário como Agente de nível 1.
+
+luckmorais, [2026.12.21 16:48]
+[ Foto ]
+
+Ana Paula, [2026.12.21 16:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/362443907d132a18eb63ae651391b09ad3090afef5e7c7b0eb1be4915e6d10e8.png)
+[Contexto 2](../../assets/originals/13cdbc800b44de493b23be2294e2aa2884eda5f365fcefd017211e66767f28e7.png)
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/224aaa2fc515faef8affa95dacf90b0e8fd52872c6eddbd4797e22e1576230f4.png)
+
+```text
+Pri, [2026.12.21 16:47]
+[ Foto ]
+
+Ray, [2026.12.21 16:48]
+[ Foto ]
+
+Ray, [2026.12.21 16:48]
+Obrigado James Vick pelo meu primeiro salário como Agente de nível 1.
+
+luckmorais, [2026.12.21 16:48]
+[ Foto ]
+
+Ana Paula, [2026.12.21 16:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13cdbc800b44de493b23be2294e2aa2884eda5f365fcefd017211e66767f28e7.png)
+[Contexto 2](../../assets/originals/224aaa2fc515faef8affa95dacf90b0e8fd52872c6eddbd4797e22e1576230f4.png)
+
