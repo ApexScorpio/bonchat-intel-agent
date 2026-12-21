@@ -1134,3 +1134,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9154bf61d5db3ffc49f2a1d26bd0c0c82a17a04d70d50cb07cdbacc50bac8ab6.png)
 [Contexto 8](../../assets/originals/af919e19d3f13c9e54cd3ccc1b20a06478e9a6a77db60c0fc9adc2b7443a3081.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/5f0564e119c52e4712c7b3a8a6561c1c791d93ce5b943c81a36a2cef1f5fa814.png)
+
+```text
+Marcio Souza, [2026.12.20 18:55]
+[ Foto ]
+
+Marcio Souza, [2026.12.20 18:55]
+[ Foto ]
+
+Marcio Souza, [2026.12.20 18:55]
+[ Foto ]
+
+Marcio Souza, [2026.12.20 18:55]
+[ Foto ]
+
+Marcio Souza, [2026.12.20 18:55]
+[ Foto ]
+
+Marcio Souza, [2026.12.20 18:55]
+boas notícias, chegaram as bicicletas no Brasil 😍
+
+Arlete, [2026.12.20 19:02]
+quero notícias maravilhosas ☺️ parabéns a todos da Equipa do Brasil você é estão de parabéns 👏👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4db0c1f9d1761e4710bb22a38c6c8dd3c897bb1fe61562280c00ca7ba37097be.png)
+[Contexto 2](../../assets/originals/a705302ac4592d4aab9b7c9e9384f92a38e24791f5722eecc9ead9f327553b7c.png)
+[Contexto 3](../../assets/originals/e9a6bfcd21c1c05a9e9858c9e8e2a701f3264c3c18c1d43178a74e3fc8ed1a0d.png)
+[Contexto 4](../../assets/originals/91a911be9fcc62ade0b0a1b91b7b8ba3de61810f52c83423462dc90f226c8cd2.png)
+[Contexto 5](../../assets/originals/220b96d4878b061754af1645aed936f3a4690406172f2c3a1b9ff727074cfa0f.png)
+[Contexto 6](../../assets/originals/36eb5ae653be74e502814650e1bae5028b1e80168000bd3001d0e2f4fe917609.png)
+[Contexto 7](../../assets/originals/a672ed10c4a0d3c769f2277271d3f0af2216921af34b0273305a38b55b4f6fc9.png)
+[Contexto 8](../../assets/originals/5f0564e119c52e4712c7b3a8a6561c1c791d93ce5b943c81a36a2cef1f5fa814.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/b93a2a700eacc6f3d75dcba0eb5e7dd19727a42e9530efec3a2713570893e5e9.png)
+
+```text
+Rui Rodrigues, [2026.12.20 18:37]
+[ Foto ]
+
+Íris Fernandes, [2026.12.20 18:38]
+[ Foto ]
+
+Íris Fernandes, [2026.12.20 18:39]
+💪🏼
+
+RICKI PIRI, [2026.12.20 18:40]
+😎💰💰💰😎
+
+Marcio Souza, [2026.12.20 18:55]
+[ Foto ]
+
+Marcio Souza, [2026.12.20 18:55]
+[ Foto ]
+
+Marcio Souza, [2026.12.20 18:55]
+[ Foto ]
+
+Marcio Souza, [2026.12.20 18:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/473864dc3d50dcfaf0516513496f6684f878e7b6d32a98818311d11454b8a93c.png)
+[Contexto 2](../../assets/originals/179bc43b3a8b9b3ac6baa0ce22189847b7a648ea227d7cdcda44ac9065ef1a4d.png)
+[Contexto 3](../../assets/originals/2735d30aec1dbe2189d5e1b197ea72ae4f4e6baa504ca3dead72ce8af65fd740.png)
+[Contexto 4](../../assets/originals/c48dff820fec2d30fddb23e4b31348e899e10f752b0c3f76142639368c02f78b.png)
+[Contexto 5](../../assets/originals/2d67fcd0ec7f6c79fd294598071c9269739371750902dc42a73510e85638fcc0.png)
+[Contexto 6](../../assets/originals/fc2e2b794d2011fb921d65685e13dae4cd7681a1c884a1ec48e2cbdbd958fc0a.png)
+[Contexto 7](../../assets/originals/c5b841f5451af1c13fddce10624a0a876ebf1dacacb394adbf3508a4e07f1ae7.png)
+[Contexto 8](../../assets/originals/b93a2a700eacc6f3d75dcba0eb5e7dd19727a42e9530efec3a2713570893e5e9.png)
+
