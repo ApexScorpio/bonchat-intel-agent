@@ -2049,3 +2049,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/67a6f195c9ebf7caa4fd102e9cc029c312b5608f796ba46f29cd1abbcf92918b.png)
 [Contexto 8](../../assets/originals/a4ec51d46f30e8edcd1c5948e6c249979018894829cf5faee0661f9f70a1896d.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/80fb45b634a5bf9960484c85fe5adc76c56063d0ad75598071d441c93002c3b9.png)
+
+```text
+Kfks, [2026.12.20 17:28]
+[ Foto ]
+
+Kfks, [2026.12.20 17:29]
+Está tudo pronto. 😊
+
+TIMI Mall — Administrador, [2026.12.20 18:14]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 45 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Simoes1974, [2026.12.20 18:18]
+[ Foto ]
+
+Simoes1974, [2026.12.20 18:18]
+[ Foto ]
+
+Odália, [2026.12.20 18:19]
+Parabéns
+
+Carla, [2026.12.20 18:25]
+[ Foto ]
+
+luis dias, [2026.12.20 18:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4ec51d46f30e8edcd1c5948e6c249979018894829cf5faee0661f9f70a1896d.png)
+[Contexto 2](../../assets/originals/b4fa0b1e276246f6452bc27e7487feb313901e2859bf86a8e0dc2ea8859a7fe4.png)
+[Contexto 3](../../assets/originals/e7562b69b80f4af4f89dcc464d6cc133f0824084072cc3e91d8e4a31823c490b.png)
+[Contexto 4](../../assets/originals/2c3f5c79930d30b321a372ffb7eefe5580741a40e8449e67ceedd39cff1633f2.png)
+[Contexto 5](../../assets/originals/be6ae8ca5d370dde53175fa2cf6d20961f91fabd46f2bbb0214925cff51b5230.png)
+[Contexto 6](../../assets/originals/55bf43f3883205248d9f2e098e67e366fe665b95e897b742d9c588a2b1678c90.png)
+[Contexto 7](../../assets/originals/47c446a41b31799833c62e93b021ac0286463f6da596bad91ce771bc73dbfb40.png)
+[Contexto 8](../../assets/originals/80fb45b634a5bf9960484c85fe5adc76c56063d0ad75598071d441c93002c3b9.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/5f2f4739ad89bede0875bffbfa14e3b314aebdf2376e6681c29235225c98b2c9.png)
+
+```text
+António Gomes, [2026.12.20 16:47]
+[ Foto ]
+
+Graziele, [2026.12.20 16:52]
+Olá a todos! Sou a Graziele.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Bruno, [2026.12.20 16:53]
+[ Foto ]
+
+Haian, [2026.12.20 17:11]
+[ Foto ]
+
+Kfks, [2026.12.20 17:28]
+[ Foto ]
+
+Kfks, [2026.12.20 17:29]
+Está tudo pronto. 😊
+
+TIMI Mall — Administrador, [2026.12.20 18:14]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 45 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/260800a275e9457660f1f40fbf3881e40d5aa2aa7ffb0131f10528e32f9bfae7.png)
+[Contexto 2](../../assets/originals/f802ff3926adba32c300f8f779bba274e9c3a385520486fa50ec7585f78fe590.png)
+[Contexto 3](../../assets/originals/b0b2424546d476d61ccf29a51feb0cf6f615231891721965298989518fa52fdf.png)
+[Contexto 4](../../assets/originals/81fdfb457becbbe1c1be5b0ace0f5a6c0587c47cfb01b82931ad8efacb5cb856.png)
+[Contexto 5](../../assets/originals/05ae03becce55b8951ea57ad89becfd95fe0b096a745b378e482893f97f203aa.png)
+[Contexto 6](../../assets/originals/adee89fe04ad70af3f00ba7ffb339ec294b542177c66cbd5d6bd4bc043183b94.png)
+[Contexto 7](../../assets/originals/e1e4545980a0d8f1382e52198c7273784028cf7bc22779ce1bda3465b9815947.png)
+[Contexto 8](../../assets/originals/5f2f4739ad89bede0875bffbfa14e3b314aebdf2376e6681c29235225c98b2c9.png)
+
