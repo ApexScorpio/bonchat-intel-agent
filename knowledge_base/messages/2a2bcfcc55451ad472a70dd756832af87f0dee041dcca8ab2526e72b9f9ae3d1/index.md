@@ -487,3 +487,145 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/bba68d288841d7cf86fa22ee88e8df40fda83e5a512c658aae5f394ec816c503.png)
 [Contexto 2](../../assets/originals/0788f71e88d205da516421e538b1d383d59ad213ff386258f9ec003c9ddb9920.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/1b5e006155af1451c324be6ec6f3fabf43ddc17d327b172e7bc0c14daf61099e.png)
+
+```text
+Diogo Salvado, [2026.12.21 13:23]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:24]
+Boa tarde Gente linda.
+Por exemplo hoje era o 68
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0788f71e88d205da516421e538b1d383d59ad213ff386258f9ec003c9ddb9920.png)
+[Contexto 2](../../assets/originals/1b5e006155af1451c324be6ec6f3fabf43ddc17d327b172e7bc0c14daf61099e.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/1e415b81dc9fc1b996dd8d1f2f1f4bc3c6f9b2baefe00a4c5c1f6261db7f690a.png)
+
+```text
+Junior Almeida, [2026.12.21 13:21]
+[ Foto ]
+
+Ana pimpão, [2026.12.21 13:22]
+1.44
+
+Diogo Salvado, [2026.12.21 13:23]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:24]
+Boa tarde Gente linda.
+Por exemplo hoje era o 68
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b5e006155af1451c324be6ec6f3fabf43ddc17d327b172e7bc0c14daf61099e.png)
+[Contexto 2](../../assets/originals/1e415b81dc9fc1b996dd8d1f2f1f4bc3c6f9b2baefe00a4c5c1f6261db7f690a.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/0797d8c7ab014830a5d5dbacdb6731f2f1ade143b7caf7590514c9352ef97088.png)
+
+```text
+Junior Almeida, [2026.12.21 13:21]
+[ Foto ]
+
+Ana pimpão, [2026.12.21 13:22]
+1.44
+
+Diogo Salvado, [2026.12.21 13:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e415b81dc9fc1b996dd8d1f2f1f4bc3c6f9b2baefe00a4c5c1f6261db7f690a.png)
+[Contexto 2](../../assets/originals/0797d8c7ab014830a5d5dbacdb6731f2f1ade143b7caf7590514c9352ef97088.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/c743a81c2cb1064eeb4c2de9dea5d2081501e3b354e2507729493a855d8410ba.png)
+
+```text
+Junior Almeida, [2026.12.21 13:21]
+[ Foto ]
+
+Ana pimpão, [2026.12.21 13:22]
+1.44
+
+Diogo Salvado, [2026.12.21 13:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0797d8c7ab014830a5d5dbacdb6731f2f1ade143b7caf7590514c9352ef97088.png)
+[Contexto 2](../../assets/originals/c743a81c2cb1064eeb4c2de9dea5d2081501e3b354e2507729493a855d8410ba.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/844fffd1793d4f3476fc61c10c9ce745f58fee37c65ca42d83433f47bffbba38.png)
+
+```text
+Gilberto, [2026.12.21 13:21]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:21]
+igual 🤣😅
+
+Juvenil, [2026.12.21 13:21]
+esse código hoje não entrou está dando erro
+
+Junior Almeida, [2026.12.21 13:21]
+[ Foto ]
+
+Ana pimpão, [2026.12.21 13:22]
+1.44
+
+Diogo Salvado, [2026.12.21 13:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c743a81c2cb1064eeb4c2de9dea5d2081501e3b354e2507729493a855d8410ba.png)
+[Contexto 2](../../assets/originals/844fffd1793d4f3476fc61c10c9ce745f58fee37c65ca42d83433f47bffbba38.png)
+
