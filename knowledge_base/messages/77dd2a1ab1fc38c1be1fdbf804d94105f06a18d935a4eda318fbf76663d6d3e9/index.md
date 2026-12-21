@@ -464,3 +464,149 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/a8a17b4519e8d535284cbf1158fac4e220418124a9184c9404bba3740b2e5e82.png)
 [Contexto 2](../../assets/originals/bddfcd16daf07a060db647975c96c2b6f9400d0bd0e6e8535796ac32748a91bb.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/409eefe1670e7085c4ebc0395f87c80a8692202828fb0ccc410dd1231b185357.png)
+
+```text
+Jessé, [2026.12.20 23:04]
+a atitude de reunir orientada por meu gestor Alexey e upline Wellington, trouxe e sempre trazem excelentes resultados
+
+gelcripto, [2026.12.20 23:26]
+[ Foto ]
+
+gelcripto, [2026.12.20 23:27]
+por ajudar um membro a cadastrar 2 T3 abaixo e chegar a agente 1
+
+Almeida, [2026.12.20 23:56]
+Olá a todos! 👋😊
+Sou o Bruno🎉 Hoje consegui recrutar 1 novo membro para a equipa e promovê-lo a agente🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite obtida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30+30+30=90 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+Almeida, [2026.12.20 23:56]
+[ Foto ]
+
+debora, [2026.12.20 23:58]
+👏👏👏👏👏❤️
+
+mm19leonardosantos@etap.pt, [2026.12.20 23:58]
+[ Foto ]
+
+mm19leonardosantos@etap.pt, [2026.12.20 23:58]
+Ao domingo também é possível lucrar com a timi
+
+melo, [2026.12.21 00:04]
+Olá a todos! 👋😊
+Sou o Ricardo recrutei com sucesso mais 1 novo membro para a equipa , agora tendo 3 membros na minha equipa já sou agente junior  🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Recompensa de comissão por convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+
+O novo membro obteve 5 dias de acesso T5: 63+63+63+63+63=315 USDT
+
+Agradeço especialmente ao meu gestor Alexey, ao meu agente e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Emilia Verão, [2026.12.21 00:07]
+Olá a todos! Sou a Emília.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 354 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bddfcd16daf07a060db647975c96c2b6f9400d0bd0e6e8535796ac32748a91bb.png)
+[Contexto 2](../../assets/originals/bf8b2a57e9d1a10084bf1d6ef69e2be0f46661d025584846e7a01a1abe0d88c8.png)
+[Contexto 3](../../assets/originals/63149f931e1e5ca4407e05c0e0be22804d65324d826b59c6372fa50a0cb36b4b.png)
+[Contexto 4](../../assets/originals/819bc4f2ffce1d0d3f65505a21854b2df4eccd3eba0d2a6db4910a5cff6ba4f4.png)
+[Contexto 5](../../assets/originals/07130403092dc6de1f88d060b688b6884639f80d8ead5c35cfa58eed49548ee8.png)
+[Contexto 6](../../assets/originals/a3912cb207f840e7d65744a72a53356e44cb584b69942b31c01924656e0ffccb.png)
+[Contexto 7](../../assets/originals/329f8aaae9debc96ff656d9a86854702a9fb7cc64e388eb0fd393541958d41fe.png)
+[Contexto 8](../../assets/originals/409eefe1670e7085c4ebc0395f87c80a8692202828fb0ccc410dd1231b185357.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/b7ef009d47e1780eb884a27624029eab1c2db137dc6050df9d4d16cc953992b4.png)
+
+```text
+sirlene, [2026.12.20 22:53]
+Olá a todos! 👋😊
+Sou a Sirlene🎉 Hoje consegui recrutar 1 novo membro para a equipa🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 50% de bónus de recrutamento: 97,5 USDT
+
+O meu amigo recebeu 5 dias de acesso ao T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+Eliana, [2026.12.20 22:56]
+[ Foto ]
+
+Jeferson, [2026.12.20 23:01]
+Olá a todos! 👋😊
+Sou o Jeferson de Sousa 🎉 Hoje consegui recrutar 1 novo membro para a equipa e promovê-lo a agente🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite obtida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+💵 Bónus de progressão: 120 USDT
+Total acumulado: 204
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30+30+30=90 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+Jeferson, [2026.12.20 23:01]
+[ Foto ]
+
+Jessé, [2026.12.20 23:02]
+[ Foto ]
+
+Jessé, [2026.12.20 23:04]
+a atitude de reunir orientada por meu gestor Alexey e upline Wellington, trouxe e sempre trazem excelentes resultados
+
+gelcripto, [2026.12.20 23:26]
+[ Foto ]
+
+gelcripto, [2026.12.20 23:27]
+por ajudar um membro a cadastrar 2 T3 abaixo e chegar a agente 1
+
+Almeida, [2026.12.20 23:56]
+Olá a todos! 👋😊
+Sou o Bruno🎉 Hoje consegui recrutar 1 novo membro para a equipa e promovê-lo a agente🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite obtida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30+30+30=90 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/409eefe1670e7085c4ebc0395f87c80a8692202828fb0ccc410dd1231b185357.png)
+[Contexto 2](../../assets/originals/b6a5b31bb6860ae91b2273e5d4ad7eb048f58b35f660e5ff2f22d4264255a937.png)
+[Contexto 3](../../assets/originals/cc7425ec2002b367131fbbba0f74196ce63ad1f002e1b6fa0cbbe918026b9fcb.png)
+[Contexto 4](../../assets/originals/2d69559100d3fbb1a02eeb82f7807af053933a5ab14fbbc5fe080aabf590437a.png)
+[Contexto 5](../../assets/originals/5a08889d49fd33f0373e0cea26e123099f33ea09532da223d2b2dd935461aabb.png)
+[Contexto 6](../../assets/originals/4ca45a442444eb4eb3096c381d752ada506f6144b75eb372d6c8e07247bc1ccd.png)
+[Contexto 7](../../assets/originals/859d457163740bbc85eea2da975d3a7a2db25732a14747259e6cee356c2f7b02.png)
+[Contexto 8](../../assets/originals/b7ef009d47e1780eb884a27624029eab1c2db137dc6050df9d4d16cc953992b4.png)
+
