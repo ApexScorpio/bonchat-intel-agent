@@ -1051,3 +1051,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/27871406872fba8104448bf10f202c923b8d0753f5378d4e4aa00be88538e295.png)
 [Contexto 8](../../assets/originals/32fb0ee81c8afed8a200d21633b1b905e8eecb2f1c54565c642d8951cd213e4f.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/8ead07af744ded3f20d97a9fb2b83800e0a83c19a74e1f922fb7bdd7f4082c2e.png)
+
+```text
+Ana, [2026.12.20 19:11]
+[ Vídeo ]
+
+Edite, [2026.12.20 19:13]
+[ Foto ]
+
+Isis, [2026.12.20 19:23]
+[ Foto ]
+
+Silva, [2026.12.20 19:25]
+[ Foto ]
+
+Hugo Costa, [2026.12.20 19:28]
+[ Foto ]
+
+Fernando, [2026.12.20 19:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9d2b160011e504fd016276119079cdcc868a9d2c4fc1494ccef65340e1daf1c.png)
+[Contexto 2](../../assets/originals/6c1ac8f61eaa29f5301ab82024a1446fd864550839a11f023e6204e12c47c148.png)
+[Contexto 3](../../assets/originals/1fff26abfafe45889f1129fcaebb6e14767d409cf70d6d2ea3f2eb4ac2319772.png)
+[Contexto 4](../../assets/originals/67f4cdc757ee7aae0bb93b9f4e805c6d7e1c0e3793e38309bf208b7f51e6779c.png)
+[Contexto 5](../../assets/originals/b9411b9dd7484b1a214c313db89583995e9d1ee2d5b0c329640b9b2d0699bfb9.png)
+[Contexto 6](../../assets/originals/4d97a9abdc355463240aca50e13d504939bb1d05666503ff9098c15db56ced7f.png)
+[Contexto 7](../../assets/originals/c05f61752fd54377639acb9fa3f74d581cda82bbcbb3938f45f0ba90cb9093cc.png)
+[Contexto 8](../../assets/originals/8ead07af744ded3f20d97a9fb2b83800e0a83c19a74e1f922fb7bdd7f4082c2e.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/af919e19d3f13c9e54cd3ccc1b20a06478e9a6a77db60c0fc9adc2b7443a3081.png)
+
+```text
+Marcio Souza, [2026.12.20 18:55]
+[ Foto ]
+
+Marcio Souza, [2026.12.20 18:55]
+[ Foto ]
+
+Marcio Souza, [2026.12.20 18:55]
+boas notícias, chegaram as bicicletas no Brasil 😍
+
+Arlete, [2026.12.20 19:02]
+quero notícias maravilhosas ☺️ parabéns a todos da Equipa do Brasil você é estão de parabéns 👏👏👏👏
+
+Edite, [2026.12.20 19:08]
+[ Foto ]
+
+Ana, [2026.12.20 19:11]
+Hoje estamos participando em uma grande festa de Natal da TIMI! Que festa maravilhosa!!! Muitas pessoas conhecendo a empresa e entrando para as equipas!! Muito Obrigado ao nosso querido gestor Theodore 💚💚💚
+
+Ana, [2026.12.20 19:11]
+[ Foto ]
+
+Ana, [2026.12.20 19:11]
+[ Vídeo ]
+
+Ana, [2026.12.20 19:11]
+[ Vídeo ]
+
+Edite, [2026.12.20 19:13]
+[ Foto ]
+
+Isis, [2026.12.20 19:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ead07af744ded3f20d97a9fb2b83800e0a83c19a74e1f922fb7bdd7f4082c2e.png)
+[Contexto 2](../../assets/originals/226b927ce5802aefc0dbe2762a614030b2a922429fec95fa8705759bf5062dd7.png)
+[Contexto 3](../../assets/originals/f7c50b3654bf6cf7627055d989777eb5f5f5493cc63998c6d0cee7fb8f135b67.png)
+[Contexto 4](../../assets/originals/c39d201ca9a902625d5aa6ae86138cad74f1ca27bf8046f4c72d359b92888472.png)
+[Contexto 5](../../assets/originals/0d67e498bd23b311c7d51f5d240d6b846835965d7e735fccc08e59a7a59f3c1b.png)
+[Contexto 6](../../assets/originals/6ddb47b8234ee9e926d104ca6475a200380f86daba54f79d6e9121d0eac3c8c8.png)
+[Contexto 7](../../assets/originals/9154bf61d5db3ffc49f2a1d26bd0c0c82a17a04d70d50cb07cdbacc50bac8ab6.png)
+[Contexto 8](../../assets/originals/af919e19d3f13c9e54cd3ccc1b20a06478e9a6a77db60c0fc9adc2b7443a3081.png)
+
