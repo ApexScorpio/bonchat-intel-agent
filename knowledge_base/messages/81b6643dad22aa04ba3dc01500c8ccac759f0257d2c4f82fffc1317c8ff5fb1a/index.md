@@ -4990,3 +4990,167 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/ea7f9d8aaa06f9d569d40a186435b3ab3df0ee2f287ad6869977162bf6099566.png)
 [Contexto 2](../../assets/originals/a6c249f9559ef69ba4de3977ff9644d59b63cb999dbb374ee9e36885f0311095.png)
 
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/331c7b1feaa957fcecc92417734dad9da017c81ff35608f6d70bb791f1377880.png)
+
+```text
+PADRINHO, [2026.12.21 16:31]
+Ando atento ao sorteio  e antes de pedir a alguem faco o favor de retificar e ver para nao andar a dizer aos outros nao sei o numero.
+
+Zuleica, [2026.12.21 16:32]
+[ Foto ]
+
+JÚLIO TIMI, [2026.12.21 16:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6c249f9559ef69ba4de3977ff9644d59b63cb999dbb374ee9e36885f0311095.png)
+[Contexto 2](../../assets/originals/331c7b1feaa957fcecc92417734dad9da017c81ff35608f6d70bb791f1377880.png)
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/7f41fd3de3e49a6ebc2cd14cdfea65983b244f30faab42a6835887168875247a.png)
+
+```text
+Camila, [2026.12.21 16:31]
+[ Foto ]
+
+PADRINHO, [2026.12.21 16:31]
+Ando atento ao sorteio  e antes de pedir a alguem faco o favor de retificar e ver para nao andar a dizer aos outros nao sei o numero.
+
+Zuleica, [2026.12.21 16:32]
+[ Foto ]
+
+JÚLIO TIMI, [2026.12.21 16:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/331c7b1feaa957fcecc92417734dad9da017c81ff35608f6d70bb791f1377880.png)
+[Contexto 2](../../assets/originals/7f41fd3de3e49a6ebc2cd14cdfea65983b244f30faab42a6835887168875247a.png)
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/3c0a716e77531f97fd06815d9ca69c08565c1a576878ca2e2bd200cca0d60066.png)
+
+```text
+Camila, [2026.12.21 16:31]
+[ Foto ]
+
+PADRINHO, [2026.12.21 16:31]
+Ando atento ao sorteio  e antes de pedir a alguem faco o favor de retificar e ver para nao andar a dizer aos outros nao sei o numero.
+
+Zuleica, [2026.12.21 16:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f41fd3de3e49a6ebc2cd14cdfea65983b244f30faab42a6835887168875247a.png)
+[Contexto 2](../../assets/originals/3c0a716e77531f97fd06815d9ca69c08565c1a576878ca2e2bd200cca0d60066.png)
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/e51898822862d686161caf3b2ad6cc0ba9071f039814065f516e5fcb9a126faf.png)
+
+```text
+Camila, [2026.12.21 16:31]
+[ Foto ]
+
+PADRINHO, [2026.12.21 16:31]
+Ando atento ao sorteio  e antes de pedir a alguem faco o favor de retificar e ver para nao andar a dizer aos outros nao sei o numero.
+
+Zuleica, [2026.12.21 16:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c0a716e77531f97fd06815d9ca69c08565c1a576878ca2e2bd200cca0d60066.png)
+[Contexto 2](../../assets/originals/e51898822862d686161caf3b2ad6cc0ba9071f039814065f516e5fcb9a126faf.png)
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/28ccea1a6eb12540dad9ec3a818938ce20ed91449be3d18df9cf5127e07b3d5b.png)
+
+```text
+Infante, [2026.12.21 16:31]
+[ Foto ]
+
+miss, [2026.12.21 16:31]
+Meu Deus o salário de agente de nível 4 é mesmo muito generoso 😍👏🏻👏🏻
+
+Camila, [2026.12.21 16:31]
+[ Foto ]
+
+PADRINHO, [2026.12.21 16:31]
+Ando atento ao sorteio  e antes de pedir a alguem faco o favor de retificar e ver para nao andar a dizer aos outros nao sei o numero.
+
+Zuleica, [2026.12.21 16:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e51898822862d686161caf3b2ad6cc0ba9071f039814065f516e5fcb9a126faf.png)
+[Contexto 2](../../assets/originals/28ccea1a6eb12540dad9ec3a818938ce20ed91449be3d18df9cf5127e07b3d5b.png)
+
+## Bloco 221
+
+[Imagem de contexto](../../assets/originals/4a623827fcec4476679c25ec98511bd1b3174eaa327fcde5fdd257f11b52545d.png)
+
+```text
+Infante, [2026.12.21 16:31]
+[ Foto ]
+
+miss, [2026.12.21 16:31]
+Meu Deus o salário de agente de nível 4 é mesmo muito generoso 😍👏🏻👏🏻
+
+Camila, [2026.12.21 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28ccea1a6eb12540dad9ec3a818938ce20ed91449be3d18df9cf5127e07b3d5b.png)
+[Contexto 2](../../assets/originals/4a623827fcec4476679c25ec98511bd1b3174eaa327fcde5fdd257f11b52545d.png)
+
+## Bloco 222
+
+[Imagem de contexto](../../assets/originals/8b5748c7797452aad4b31b23a46f78837442188480861c30be507ec6cff66c9d.png)
+
+```text
+Infante, [2026.12.21 16:31]
+[ Foto ]
+
+miss, [2026.12.21 16:31]
+Meu Deus o salário de agente de nível 4 é mesmo muito generoso 😍👏🏻👏🏻
+
+Camila, [2026.12.21 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a623827fcec4476679c25ec98511bd1b3174eaa327fcde5fdd257f11b52545d.png)
+[Contexto 2](../../assets/originals/8b5748c7797452aad4b31b23a46f78837442188480861c30be507ec6cff66c9d.png)
+
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/9248d4089f79eab746ccde39dda3ac32481415fd048a644f8bc728e13298b8bd.png)
+
+```text
+João Dias, [2026.12.21 16:30]
+[ Foto ]
+
+Infante, [2026.12.21 16:31]
+[ Foto ]
+
+miss, [2026.12.21 16:31]
+Meu Deus o salário de agente de nível 4 é mesmo muito generoso 😍👏🏻👏🏻
+
+Camila, [2026.12.21 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8b5748c7797452aad4b31b23a46f78837442188480861c30be507ec6cff66c9d.png)
+[Contexto 2](../../assets/originals/9248d4089f79eab746ccde39dda3ac32481415fd048a644f8bc728e13298b8bd.png)
+
