@@ -17205,3 +17205,163 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/e8f320c710225b0fd8e954164fdf9aeba9d44204cb14e7573d93ed3a059dfc80.png)
 [Contexto 2](../../assets/originals/18afc533a96d012cecb31571cccf5c550917ae7a9bfabd110231dd21a10ce608.png)
 
+## Bloco 677
+
+[Imagem de contexto](../../assets/originals/4818564c1af74682294f736b6b2b1c7fe4572e1eb7917fa633068d5b90c7d076.png)
+
+```text
+Paula Nunes, [2026.12.21 13:37]
+[ Foto ]
+
+Juliana, [2026.12.21 13:37]
+muito obrigada
+
+TIMI, [2026.12.21 13:37]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:37]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+Lanoria, [2026.12.21 13:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18afc533a96d012cecb31571cccf5c550917ae7a9bfabd110231dd21a10ce608.png)
+[Contexto 2](../../assets/originals/4818564c1af74682294f736b6b2b1c7fe4572e1eb7917fa633068d5b90c7d076.png)
+
+## Bloco 678
+
+[Imagem de contexto](../../assets/originals/3731a7646a58895ec611b83d52cbaabb63ec399e4d460e0653f9bf200314d00d.png)
+
+```text
+Juliana, [2026.12.21 13:37]
+não está indo também, vou ficar mais atenta
+
+Paula Nunes, [2026.12.21 13:37]
+[ Foto ]
+
+Juliana, [2026.12.21 13:37]
+muito obrigada
+
+TIMI, [2026.12.21 13:37]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b1a0f52d25e9681b17be42446f2b329af749c902a575c8b023d201b426a23428.png)
+[Contexto 2](../../assets/originals/3731a7646a58895ec611b83d52cbaabb63ec399e4d460e0653f9bf200314d00d.png)
+
+## Bloco 679
+
+[Imagem de contexto](../../assets/originals/dc6671e26c243dd716ef4e1ca77874822831b69367ea491be3e086dd56f6cfd8.png)
+
+```text
+PLK2, [2026.12.21 13:35]
+[ Foto ]
+
+iris, [2026.12.21 13:36]
+Parabéns ganhou 10 usdt.
+
+Juliana, [2026.12.21 13:37]
+não está indo também, vou ficar mais atenta
+
+Paula Nunes, [2026.12.21 13:37]
+[ Foto ]
+
+Juliana, [2026.12.21 13:37]
+muito obrigada
+
+TIMI, [2026.12.21 13:37]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3731a7646a58895ec611b83d52cbaabb63ec399e4d460e0653f9bf200314d00d.png)
+[Contexto 2](../../assets/originals/dc6671e26c243dd716ef4e1ca77874822831b69367ea491be3e086dd56f6cfd8.png)
+
+## Bloco 680
+
+[Imagem de contexto](../../assets/originals/f497a8f7ae089367bc2508519f064f4f1fe9a0b46d7df5151257e4c4daf6e42e.png)
+
+```text
+PLK2, [2026.12.21 13:35]
+[ Foto ]
+
+iris, [2026.12.21 13:36]
+Parabéns ganhou 10 usdt.
+
+Juliana, [2026.12.21 13:37]
+não está indo também, vou ficar mais atenta
+
+Paula Nunes, [2026.12.21 13:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc6671e26c243dd716ef4e1ca77874822831b69367ea491be3e086dd56f6cfd8.png)
+[Contexto 2](../../assets/originals/f497a8f7ae089367bc2508519f064f4f1fe9a0b46d7df5151257e4c4daf6e42e.png)
+
+## Bloco 681
+
+[Imagem de contexto](../../assets/originals/aaeedcb4defbeb2f8e80990f81e9f15195c6eb6336210cbb12f444314d45d93f.png)
+
+```text
+PLK2, [2026.12.21 13:35]
+[ Foto ]
+
+iris, [2026.12.21 13:36]
+Parabéns ganhou 10 usdt.
+
+Juliana, [2026.12.21 13:37]
+não está indo também, vou ficar mais atenta
+
+Paula Nunes, [2026.12.21 13:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f497a8f7ae089367bc2508519f064f4f1fe9a0b46d7df5151257e4c4daf6e42e.png)
+[Contexto 2](../../assets/originals/aaeedcb4defbeb2f8e80990f81e9f15195c6eb6336210cbb12f444314d45d93f.png)
+
+## Bloco 682
+
+[Imagem de contexto](../../assets/originals/617d0dc5dc133bb93bdc9362421d15fc4a323dc0eef0c97c42b6c8e634e3da6f.png)
+
+```text
+tinoco, [2026.12.21 13:35]
+[ Foto ]
+
+PLK2, [2026.12.21 13:35]
+[ Foto ]
+
+iris, [2026.12.21 13:36]
+Parabéns ganhou 10 usdt.
+
+Juliana, [2026.12.21 13:37]
+não está indo também, vou ficar mais atenta
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/255c43c3e1d4b68eeee40619f736b37f9d86e6a74d158ffcd0e25cb014399199.png)
+[Contexto 2](../../assets/originals/617d0dc5dc133bb93bdc9362421d15fc4a323dc0eef0c97c42b6c8e634e3da6f.png)
+
+## Bloco 683
+
+[Imagem de contexto](../../assets/originals/dfb2cb28cc56e56623263b488b88505277d9d81a4d8a8336c1dd35bd4abe36f9.png)
+
+```text
+tinoco, [2026.12.21 13:35]
+[ Foto ]
+
+PLK2, [2026.12.21 13:35]
+[ Foto ]
+
+iris, [2026.12.21 13:36]
+Parabéns ganhou 10 usdt.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/617d0dc5dc133bb93bdc9362421d15fc4a323dc0eef0c97c42b6c8e634e3da6f.png)
+[Contexto 2](../../assets/originals/dfb2cb28cc56e56623263b488b88505277d9d81a4d8a8336c1dd35bd4abe36f9.png)
+
