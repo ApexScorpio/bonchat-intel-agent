@@ -117,3 +117,373 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/7ad6935dea103e65a9271c64bf4afeef1d665a7fff02c0994c65f87bb731f915.png)
 [Contexto 2](../../assets/originals/e966ff164a40a2478b35f49e8ecc8a9fdd7be89e6fa54b58558eee997e6ddec5.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/cd9adac4416f34ca1759d8313ef2b6c52c1abc2dc228fc74bac276cc76be1704.png)
+
+```text
+TIMI, [2026.12.21 13:25]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Silva, [2026.12.21 13:25]
+[ Foto ]
+
+MrFrias, [2026.12.21 13:26]
+Time Alexey
+
+Sandra Pina, [2026.12.21 13:26]
+Agradecida senhor Theodore e TIMi pela recompensa 10usdt ganhos ontem a noite pelo check in da semana passada
+
+Sandra Pina, [2026.12.21 13:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e966ff164a40a2478b35f49e8ecc8a9fdd7be89e6fa54b58558eee997e6ddec5.png)
+[Contexto 2](../../assets/originals/cd9adac4416f34ca1759d8313ef2b6c52c1abc2dc228fc74bac276cc76be1704.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/769bc06adbf836faa2f1474ac875e8c046bc77ceceff269272211931c469bac6.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:24]
+Boa tarde Gente linda.
+Por exemplo hoje era o 68
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+TIMI, [2026.12.21 13:25]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:25]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Silva, [2026.12.21 13:25]
+[ Foto ]
+
+MrFrias, [2026.12.21 13:26]
+Time Alexey
+
+Sandra Pina, [2026.12.21 13:26]
+Agradecida senhor Theodore e TIMi pela recompensa 10usdt ganhos ontem a noite pelo check in da semana passada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd9adac4416f34ca1759d8313ef2b6c52c1abc2dc228fc74bac276cc76be1704.png)
+[Contexto 2](../../assets/originals/769bc06adbf836faa2f1474ac875e8c046bc77ceceff269272211931c469bac6.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/b7f96de5c2c4f4bb234f163b058b649f442a39a981d50bdb7d21a2f5d82fdf0e.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:24]
+Boa tarde Gente linda.
+Por exemplo hoje era o 68
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+TIMI, [2026.12.21 13:25]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:25]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Silva, [2026.12.21 13:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/769bc06adbf836faa2f1474ac875e8c046bc77ceceff269272211931c469bac6.png)
+[Contexto 2](../../assets/originals/b7f96de5c2c4f4bb234f163b058b649f442a39a981d50bdb7d21a2f5d82fdf0e.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/581d534fe6d7418767ebcef0ae67ad8c64de1732970fc7fd6db0d6336e32300d.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:24]
+Boa tarde Gente linda.
+Por exemplo hoje era o 68
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+TIMI, [2026.12.21 13:25]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:25]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Silva, [2026.12.21 13:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7f96de5c2c4f4bb234f163b058b649f442a39a981d50bdb7d21a2f5d82fdf0e.png)
+[Contexto 2](../../assets/originals/581d534fe6d7418767ebcef0ae67ad8c64de1732970fc7fd6db0d6336e32300d.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/304fe24f52ce1dbaf98e80cc79bfa1196073dfc10b0d9c06c6af7541c31f12de.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:24]
+Boa tarde Gente linda.
+Por exemplo hoje era o 68
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+TIMI, [2026.12.21 13:25]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:25]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/581d534fe6d7418767ebcef0ae67ad8c64de1732970fc7fd6db0d6336e32300d.png)
+[Contexto 2](../../assets/originals/304fe24f52ce1dbaf98e80cc79bfa1196073dfc10b0d9c06c6af7541c31f12de.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/c17e17bf3bf78c0c3ed2e6aa10c61b8d1a59ab41197e0e92c26cb43c80c122e9.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:24]
+Boa tarde Gente linda.
+Por exemplo hoje era o 68
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+TIMI, [2026.12.21 13:25]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/304fe24f52ce1dbaf98e80cc79bfa1196073dfc10b0d9c06c6af7541c31f12de.png)
+[Contexto 2](../../assets/originals/c17e17bf3bf78c0c3ed2e6aa10c61b8d1a59ab41197e0e92c26cb43c80c122e9.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/7f5ca8a52117893f8d0eedc9143f66191c9ba4a090e55e6370c27ae5aaca0662.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:24]
+Boa tarde Gente linda.
+Por exemplo hoje era o 68
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+TIMI, [2026.12.21 13:25]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c17e17bf3bf78c0c3ed2e6aa10c61b8d1a59ab41197e0e92c26cb43c80c122e9.png)
+[Contexto 2](../../assets/originals/7f5ca8a52117893f8d0eedc9143f66191c9ba4a090e55e6370c27ae5aaca0662.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/fd70940b28c7e4db084e8eb8193ba4b3df2c9ee57315c2ee2fb970500532d5ca.png)
+
+```text
+Diogo Salvado, [2026.12.21 13:23]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:24]
+Boa tarde Gente linda.
+Por exemplo hoje era o 68
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+TIMI, [2026.12.21 13:25]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f5ca8a52117893f8d0eedc9143f66191c9ba4a090e55e6370c27ae5aaca0662.png)
+[Contexto 2](../../assets/originals/fd70940b28c7e4db084e8eb8193ba4b3df2c9ee57315c2ee2fb970500532d5ca.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/bba68d288841d7cf86fa22ee88e8df40fda83e5a512c658aae5f394ec816c503.png)
+
+```text
+Diogo Salvado, [2026.12.21 13:23]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:24]
+Boa tarde Gente linda.
+Por exemplo hoje era o 68
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd70940b28c7e4db084e8eb8193ba4b3df2c9ee57315c2ee2fb970500532d5ca.png)
+[Contexto 2](../../assets/originals/bba68d288841d7cf86fa22ee88e8df40fda83e5a512c658aae5f394ec816c503.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/0788f71e88d205da516421e538b1d383d59ad213ff386258f9ec003c9ddb9920.png)
+
+```text
+Diogo Salvado, [2026.12.21 13:23]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:24]
+Boa tarde Gente linda.
+Por exemplo hoje era o 68
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bba68d288841d7cf86fa22ee88e8df40fda83e5a512c658aae5f394ec816c503.png)
+[Contexto 2](../../assets/originals/0788f71e88d205da516421e538b1d383d59ad213ff386258f9ec003c9ddb9920.png)
+
