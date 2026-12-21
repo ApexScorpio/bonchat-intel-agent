@@ -904,3 +904,72 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/054394ee026e54f267a50d0022eb89770edf59df678fc951e37f93b53db0b8be.png)
 [Contexto 8](../../assets/originals/13fd9309b83f65a02848ffbe0fff6f84d0a8ce8295191ecd0d8a452ecbde98e5.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/83606792a1757197169ab4d938dfc09b50bf350d97a447c0547e41f96bedcad7.png)
+
+```text
+Neia, [2026.12.20 21:32]
+Olá a todos! 👋😊 Sou a Maria 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de entrada do novo membro: 2700 USDT (T5)
+💵 Comissão de convite recebida desta vez: 405 USD
+💵 50% da recompensa de recrutamento: 202.5 USDT
+Ganho total de hoje: 405+202.5=607.5
+Um obrigado especial ao meu gestor Alexey, e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Infinity, [2026.12.20 21:35]
+[ Foto ]
+
+Andrea Bispo, [2026.12.20 21:37]
+[ Foto ]
+
+juliana, [2026.12.20 21:53]
+👏👏👏👏👏
+
+Luids, [2026.12.20 22:02]
+estou recrutando parceiro ela esqueceu a senha do app TIMI como realizar o reset
+
+Vailavai, [2026.12.20 22:05]
+Tem que pedir ao gestor para abrir a plataforma e depois volta a colocar nova senha
+
+Goncalves, [2026.12.20 22:15]
+Olá a todos! Sou a Nuno.
+
+Hoje, consegui ajudar o meu colega de equipa Nuno a alcançar a promoção a SS Elite!
+
+💰 Também recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite SS! 💰
+
+Sofia, [2026.12.20 22:16]
+[ Foto ]
+
+Andre, [2026.12.20 22:29]
+Olá a todos! 👋😊
+
+Sou o Adriano! 🎉 Hoje consegui recrutar um novo membro para a minha equipa. 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Recompensa de recrutamento: 195 USDT
+💵 Recompensa adicional de 50% pelo recrutamento: 97,5 USDT
+💵 Recompensa do gestor: 100 USDT
+
+💰 Total de recompensas: 195 + 97,5 + 100 = 392,5 USDT
+
+O meu amigo recebeu também o direito de utilizar o equipamento T5 durante 5 dias: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Um agradecimento especial ao meu gestor, Alexey, e à empresa TIMI por todo o apoio e orientação! 🙏❤️
+
+Andre, [2026.12.20 22:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13fd9309b83f65a02848ffbe0fff6f84d0a8ce8295191ecd0d8a452ecbde98e5.png)
+[Contexto 2](../../assets/originals/3b93aa2a1a5238f1eeaa6521240b6ef972988baf0fa8ed6abd75281f36031689.png)
+[Contexto 3](../../assets/originals/620658eb42ea3c04b552387604894fdc6582b2daeaf8d823f907907d4b4b34b5.png)
+[Contexto 4](../../assets/originals/3e9d5233d874de7557e95c79f9248358b62d5cdada4b5e8f04a926a49819f636.png)
+[Contexto 5](../../assets/originals/b10264a2fe5eddc79b0116d520b0f2223486e68150d22ce4a5835a320339b075.png)
+[Contexto 6](../../assets/originals/b75727937f3875e3eec69d377467f7ea6965daa83bc2bd0154237cac6a98aeda.png)
+[Contexto 7](../../assets/originals/f677a99219342ae531d90bf8d93a103a679576fc19f1c966be83265f02e6c992.png)
+[Contexto 8](../../assets/originals/83606792a1757197169ab4d938dfc09b50bf350d97a447c0547e41f96bedcad7.png)
+
