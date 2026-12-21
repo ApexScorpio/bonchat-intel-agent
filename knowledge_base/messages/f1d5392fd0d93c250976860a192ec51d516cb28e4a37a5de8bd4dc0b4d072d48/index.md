@@ -2806,3 +2806,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/60009e0e1f33fa3b50f94495ee21854f2de76b1017234ee6000ed9110d30532a.png)
 [Contexto 8](../../assets/originals/0769812e37daea187842b5f935d75437a17a5cbf2ce55898f66e33001b4cc43b.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/7a4b8ef63e0ad67b82fc50f2796a9a016747cb96a67c19fd39a991ba22358de1.png)
+
+```text
+Ricardo Santos, [2026.12.20 12:11]
+[ Foto ]
+
+Jose Antonio, [2026.12.20 12:12]
+[ Foto ]
+
+Jose Antonio, [2026.12.20 12:12]
+[ Foto ]
+
+Rodrigo, [2026.12.20 12:12]
+Pra cima
+
+TIMI Mall — Administrador, [2026.12.20 12:12]
+Se nunca compraste o pacote de boas-vindas para novos membros de 100 USDT, então agora já podes comprar este pacote de boas-vindas para novos membros. Só precisas de contactar o teu gestor; ele ajudar-te-á a solicitar uma vaga.
+
+Tasiano, [2026.12.20 12:13]
+[ Foto ]
+
+Carmine, [2026.12.20 12:15]
+no meu aparece que não é possível comprar
+
+Carmine, [2026.12.20 12:15]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 12:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0769812e37daea187842b5f935d75437a17a5cbf2ce55898f66e33001b4cc43b.png)
+[Contexto 2](../../assets/originals/d6f37fe6675c5e48bf241bc5b89307907286414b5bce2d233e23c60fa9fc9cd6.png)
+[Contexto 3](../../assets/originals/524c02aa6bcb5bb96e88bb85ba3f60932d52e38ac3a49a4714417858e90a44ce.png)
+[Contexto 4](../../assets/originals/b728d692e76ef298658291b18ff9f93bcebeab77138a4b35a07e3dcbe2f1562c.png)
+[Contexto 5](../../assets/originals/7392467a99c8fc36879a012961257a01f0f0559ce72ced9c36f8e45c4bf2e3e1.png)
+[Contexto 6](../../assets/originals/d3ca9850d54f60f910b72998b6e42beb7413f013a934694b427ab7f709cda6f8.png)
+[Contexto 7](../../assets/originals/b8764f8d3be09d536b696957f5be369eef6b66be9c53c553b88a4c376e8ad897.png)
+[Contexto 8](../../assets/originals/635cb5c54d1d59cc121cd727114d8fb6f4c4581aa313a30cc4d3aeec6bfc9567.png)
+[Contexto 9](../../assets/originals/7a4b8ef63e0ad67b82fc50f2796a9a016747cb96a67c19fd39a991ba22358de1.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/511b5d4677181c1bc2fdd9e60bde081fd61c28912345211074cfee9d3156c7a7.png)
+
+```text
+Sandra, [2026.12.20 12:09]
+[ Foto ]
+
+Sandra, [2026.12.20 12:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 12:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 12:10]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 36.67% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Sandra, [2026.12.20 12:10]
+Hoje é o último dia da atividade ajudei 4 membros L1 a comprar o pacote de novo membro
+
+Daniela Quintino, [2026.12.20 12:10]
+quem comprou os sapatos de ciclismo consegue comprar este pacote de boas vindas?
+
+Ricardo Santos, [2026.12.20 12:11]
+[ Foto ]
+
+Jose Antonio, [2026.12.20 12:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a4b8ef63e0ad67b82fc50f2796a9a016747cb96a67c19fd39a991ba22358de1.png)
+[Contexto 2](../../assets/originals/d677d42db2c46af99130451a558933f90aaf7e921c737be95433ed4e2a9943c3.png)
+[Contexto 3](../../assets/originals/5f3db6cf1c16ce72dfb7c54444922b61be150e44521ae4a74020e7620160883e.png)
+[Contexto 4](../../assets/originals/1122463afcd68a1b388db243fff803d8753572396d0bc0d2e5c08287e367f2fc.png)
+[Contexto 5](../../assets/originals/2582d2e4d56509cf9a0d5a2977483953f38941335ef7fde2b4915adc1e3b2c6e.png)
+[Contexto 6](../../assets/originals/fa2c7df55ea822180e1bfd37627bd7769232e48fa092cbe65f5c6fbd4b32b264.png)
+[Contexto 7](../../assets/originals/14f2a17c1a3a52799a0bd2f60a6d3293568aa0071662f80e1fae2fc1fcf4d168.png)
+[Contexto 8](../../assets/originals/511b5d4677181c1bc2fdd9e60bde081fd61c28912345211074cfee9d3156c7a7.png)
+
