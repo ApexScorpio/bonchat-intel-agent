@@ -5154,3 +5154,180 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/8b5748c7797452aad4b31b23a46f78837442188480861c30be507ec6cff66c9d.png)
 [Contexto 2](../../assets/originals/9248d4089f79eab746ccde39dda3ac32481415fd048a644f8bc728e13298b8bd.png)
 
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/b7e062a1ec112256d666a8685854e3fbf7c163667dc3a4e0dee4961bad303ffb.png)
+
+```text
+João Dias, [2026.12.21 16:30]
+[ Foto ]
+
+Infante, [2026.12.21 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f6d50db03c6dde46ea95d30385f326f4a9c684ecc7ed3c1d05148a4561725767.png)
+[Contexto 2](../../assets/originals/b7e062a1ec112256d666a8685854e3fbf7c163667dc3a4e0dee4961bad303ffb.png)
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/8946bf15c11cd64542d5bc1f6c110106b85c84bb1e749afb215b7ce3cd97d6c8.png)
+
+```text
+Marie, [2026.12.21 16:30]
+[ Foto ]
+
+Moura, [2026.12.21 16:30]
+Salário recebido!
+Muito obrigado, Theodore!
+
+João Dias, [2026.12.21 16:30]
+[ Foto ]
+
+Infante, [2026.12.21 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7e062a1ec112256d666a8685854e3fbf7c163667dc3a4e0dee4961bad303ffb.png)
+[Contexto 2](../../assets/originals/8946bf15c11cd64542d5bc1f6c110106b85c84bb1e749afb215b7ce3cd97d6c8.png)
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/d5de52a894ba41569a337e6d694a11335ffb430d413003bb859d7af713811747.png)
+
+```text
+Marie, [2026.12.21 16:30]
+[ Foto ]
+
+Moura, [2026.12.21 16:30]
+Salário recebido!
+Muito obrigado, Theodore!
+
+João Dias, [2026.12.21 16:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8946bf15c11cd64542d5bc1f6c110106b85c84bb1e749afb215b7ce3cd97d6c8.png)
+[Contexto 2](../../assets/originals/d5de52a894ba41569a337e6d694a11335ffb430d413003bb859d7af713811747.png)
+
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/710e9cd15e9f1dbe60c99242131dd0912d71ebf4635da751d2c9f76152275b3d.png)
+
+```text
+auxpi08, [2026.12.21 16:30]
+Sim
+
+Marie, [2026.12.21 16:30]
+[ Foto ]
+
+Moura, [2026.12.21 16:30]
+Salário recebido!
+Muito obrigado, Theodore!
+
+João Dias, [2026.12.21 16:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d5de52a894ba41569a337e6d694a11335ffb430d413003bb859d7af713811747.png)
+[Contexto 2](../../assets/originals/710e9cd15e9f1dbe60c99242131dd0912d71ebf4635da751d2c9f76152275b3d.png)
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/585771ac427573661c78baf27ba62a9a5c526b4bb9374f3a7785fd7d5e40b49b.png)
+
+```text
+Dai, [2026.12.21 16:30]
+[ Foto ]
+
+Moura, [2026.12.21 16:30]
+[ Foto ]
+
+auxpi08, [2026.12.21 16:30]
+Sim
+
+Marie, [2026.12.21 16:30]
+[ Foto ]
+
+Moura, [2026.12.21 16:30]
+Salário recebido!
+Muito obrigado, Theodore!
+
+João Dias, [2026.12.21 16:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/710e9cd15e9f1dbe60c99242131dd0912d71ebf4635da751d2c9f76152275b3d.png)
+[Contexto 2](../../assets/originals/585771ac427573661c78baf27ba62a9a5c526b4bb9374f3a7785fd7d5e40b49b.png)
+
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/84b6322e01e4fca849f3c294816bb9895c846cf7f61f1463c88a676707dbb479.png)
+
+```text
+Dai, [2026.12.21 16:30]
+[ Foto ]
+
+Moura, [2026.12.21 16:30]
+[ Foto ]
+
+auxpi08, [2026.12.21 16:30]
+Sim
+
+Marie, [2026.12.21 16:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/585771ac427573661c78baf27ba62a9a5c526b4bb9374f3a7785fd7d5e40b49b.png)
+[Contexto 2](../../assets/originals/84b6322e01e4fca849f3c294816bb9895c846cf7f61f1463c88a676707dbb479.png)
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/6c4f027ca770f7dab6dffc36fc56451777a19204fa408bbebcce3bcc96705b6c.png)
+
+```text
+Dai, [2026.12.21 16:30]
+[ Foto ]
+
+Moura, [2026.12.21 16:30]
+[ Foto ]
+
+auxpi08, [2026.12.21 16:30]
+Sim
+
+Marie, [2026.12.21 16:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/84b6322e01e4fca849f3c294816bb9895c846cf7f61f1463c88a676707dbb479.png)
+[Contexto 2](../../assets/originals/6c4f027ca770f7dab6dffc36fc56451777a19204fa408bbebcce3bcc96705b6c.png)
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/7518472cae980ce8fa0df5123d23be12dec72bfd95b3276b105c252ee07a1022.png)
+
+```text
+Dai, [2026.12.21 16:30]
+[ Foto ]
+
+Moura, [2026.12.21 16:30]
+[ Foto ]
+
+auxpi08, [2026.12.21 16:30]
+Sim
+
+Marie, [2026.12.21 16:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c4f027ca770f7dab6dffc36fc56451777a19204fa408bbebcce3bcc96705b6c.png)
+[Contexto 2](../../assets/originals/7518472cae980ce8fa0df5123d23be12dec72bfd95b3276b105c252ee07a1022.png)
+
