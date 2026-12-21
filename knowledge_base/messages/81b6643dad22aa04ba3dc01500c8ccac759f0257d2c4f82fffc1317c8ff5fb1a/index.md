@@ -12220,3 +12220,252 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/f8c4b4c46786796886baf1450302c6fabd4d8e2eedd1767d99e1a228e8874ca9.png)
 [Contexto 2](../../assets/originals/e66b0cc2f8d75b2e21ff70801de5feb44bb6112dba6ca8cd14aba6ef8203cfaa.png)
 
+## Bloco 504
+
+[Imagem de contexto](../../assets/originals/7ed5da459805f2dcadbc60a7f9707fc5bd542c5d9e09c91c28980788616a2267.png)
+
+```text
+TIMI, [2026.12.21 16:04]
+Se for líder de equipa e já tiver comprado o pacote de boas-vindas para novos membros, pode agora ajudar proativamente os membros da equipa a conhecer as regras da atividade, as condições de compra e a forma de cálculo do rendimento, ajudando todos a comprar este pacote de boas-vindas para novos membros.
+
+TIMI, [2026.12.21 16:04]
+Alguém sabe qual é a diferença entre parceiros comuns e agentes neste pacote de boas-vindas para novos membros?
+
+Santos, [2026.12.21 16:05]
+sim
+
+Marianne Leal, [2026.12.21 16:05]
+Os agentes recebem um rendimento maior
+
+Tavares, [2026.12.21 16:05]
+125/145 usdt
+
+michele, [2026.12.21 16:05]
+sim
+
+Dias, [2026.12.21 16:05]
+claro
+
+Andreia B., [2026.12.21 16:05]
+sim
+
+Marilda, [2026.12.21 16:05]
+45 usdt
+
+jhenifer, [2026.12.21 16:05]
+Sim
+
+Ingrid Barros, [2026.12.21 16:05]
+Sim
+
+Edgar, [2026.12.21 16:05]
+sim
+
+Fénix Infinity, [2026.12.21 16:05]
+sim
+
+Ana pimpão, [2026.12.21 16:05]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1da981370d5ae704b463ab24b8837f8fd3c6f7dd6c21b3ea397accda865c8d02.png)
+[Contexto 2](../../assets/originals/7ed5da459805f2dcadbc60a7f9707fc5bd542c5d9e09c91c28980788616a2267.png)
+
+## Bloco 505
+
+[Imagem de contexto](../../assets/originals/8869c357830ef8e2a1361d1249a358f0409f5637ffba13178d08a07d3e395ac9.png)
+
+```text
+TIMI, [2026.12.21 16:02]
+Então, o que tem de especial o pacote de boas-vindas para novos membros no valor de 100 USDT?
+
+TIMI, [2026.12.21 16:03]
+Esta é uma atividade de compra limitada aberta apenas aos parceiros oficiais da TIMI; não é algo que qualquer pessoa possa comprar livremente só por ter fundos. Cada parceiro que reúna as condições só pode comprar uma vez.
+
+TIMI, [2026.12.21 16:03]
+Se já comprou anteriormente outros produtos da loja TIMI, mas ainda não comprou nenhum pacote de boas-vindas para novos membros, pode contactar o seu gestor; ele ajudar-vos-á a solicitar a qualificação de compra.
+
+TIMI, [2026.12.21 16:04]
+Se for líder de equipa e já tiver comprado o pacote de boas-vindas para novos membros, pode agora ajudar proativamente os membros da equipa a conhecer as regras da atividade, as condições de compra e a forma de cálculo do rendimento, ajudando todos a comprar este pacote de boas-vindas para novos membros.
+
+TIMI, [2026.12.21 16:04]
+Alguém sabe qual é a diferença entre parceiros comuns e agentes neste pacote de boas-vindas para novos membros?
+
+Santos, [2026.12.21 16:05]
+sim
+
+Marianne Leal, [2026.12.21 16:05]
+Os agentes recebem um rendimento maior
+
+Tavares, [2026.12.21 16:05]
+125/145 usdt
+
+michele, [2026.12.21 16:05]
+sim
+
+Dias, [2026.12.21 16:05]
+claro
+
+Andreia B., [2026.12.21 16:05]
+sim
+
+Marilda, [2026.12.21 16:05]
+45 usdt
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ed5da459805f2dcadbc60a7f9707fc5bd542c5d9e09c91c28980788616a2267.png)
+[Contexto 2](../../assets/originals/8869c357830ef8e2a1361d1249a358f0409f5637ffba13178d08a07d3e395ac9.png)
+
+## Bloco 506
+
+[Imagem de contexto](../../assets/originals/d64d44e6a50271e578396f6b5fd2c6d9b4951fef45d2fcf8ae5ac64464661700.png)
+
+```text
+TIMI, [2026.12.21 16:01]
+Segundo: taxa de levantamento
+A taxa de levantamento da loja TIMI é de 5%.
+
+TIMI, [2026.12.21 16:02]
+Terceiro: rendimento ao fim de semana
+Ao sábado e ao domingo, o rendimento também é calculado de acordo com as regras de rendimento do produto correspondente.
+
+TIMI, [2026.12.21 16:02]
+Quarto: mecanismo de comissão de convite
+Os membros registados através do seu link de convite geram uma comissão de convite de 10% por cada encomenda de compra de produto da loja que cumpra os requisitos.
+
+TIMI, [2026.12.21 16:02]
+Então, o que tem de especial o pacote de boas-vindas para novos membros no valor de 100 USDT?
+
+TIMI, [2026.12.21 16:03]
+Esta é uma atividade de compra limitada aberta apenas aos parceiros oficiais da TIMI; não é algo que qualquer pessoa possa comprar livremente só por ter fundos. Cada parceiro que reúna as condições só pode comprar uma vez.
+
+TIMI, [2026.12.21 16:03]
+Se já comprou anteriormente outros produtos da loja TIMI, mas ainda não comprou nenhum pacote de boas-vindas para novos membros, pode contactar o seu gestor; ele ajudar-vos-á a solicitar a qualificação de compra.
+
+TIMI, [2026.12.21 16:04]
+Se for líder de equipa e já tiver comprado o pacote de boas-vindas para novos membros, pode agora ajudar proativamente os membros da equipa a conhecer as regras da atividade, as condições de compra e a forma de cálculo do rendimento, ajudando todos a comprar este pacote de boas-vindas para novos membros.
+
+TIMI, [2026.12.21 16:04]
+Alguém sabe qual é a diferença entre parceiros comuns e agentes neste pacote de boas-vindas para novos membros?
+
+Santos, [2026.12.21 16:05]
+sim
+
+Marianne Leal, [2026.12.21 16:05]
+Os agentes recebem um rendimento maior
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8869c357830ef8e2a1361d1249a358f0409f5637ffba13178d08a07d3e395ac9.png)
+[Contexto 2](../../assets/originals/d64d44e6a50271e578396f6b5fd2c6d9b4951fef45d2fcf8ae5ac64464661700.png)
+
+## Bloco 507
+
+[Imagem de contexto](../../assets/originals/705dd96a35b544f6f6792ac563b8a7bd61c7bf13ed8d16ea2d7ceb6570e78112.png)
+
+```text
+TIMI, [2026.12.21 16:01]
+Hoje gostaria de partilhar mais detalhadamente convosco o conteúdo da atividade da TIMI MALL e as condições de participação no pacote de boas-vindas para novos membros.
+
+TIMI, [2026.12.21 16:01]
+Acredito que ainda há alguns parceiros que não conhecem suficientemente a loja TIMI. Então, vamos primeiro ver as quatro características divulgadas pela loja.
+
+TIMI, [2026.12.21 16:01]
+Primeiro: operação simples
+Depois de comprar o produto, durante o ciclo definido para o produto, não é necessário realizar operações diárias nem introduzir qualquer código.
+
+TIMI, [2026.12.21 16:01]
+Segundo: taxa de levantamento
+A taxa de levantamento da loja TIMI é de 5%.
+
+TIMI, [2026.12.21 16:02]
+Terceiro: rendimento ao fim de semana
+Ao sábado e ao domingo, o rendimento também é calculado de acordo com as regras de rendimento do produto correspondente.
+
+TIMI, [2026.12.21 16:02]
+Quarto: mecanismo de comissão de convite
+Os membros registados através do seu link de convite geram uma comissão de convite de 10% por cada encomenda de compra de produto da loja que cumpra os requisitos.
+
+TIMI, [2026.12.21 16:02]
+Então, o que tem de especial o pacote de boas-vindas para novos membros no valor de 100 USDT?
+
+TIMI, [2026.12.21 16:03]
+Esta é uma atividade de compra limitada aberta apenas aos parceiros oficiais da TIMI; não é algo que qualquer pessoa possa comprar livremente só por ter fundos. Cada parceiro que reúna as condições só pode comprar uma vez.
+
+TIMI, [2026.12.21 16:03]
+Se já comprou anteriormente outros produtos da loja TIMI, mas ainda não comprou nenhum pacote de boas-vindas para novos membros, pode contactar o seu gestor; ele ajudar-vos-á a solicitar a qualificação de compra.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/47bc6c43e9466b0327768610d6ba4b8246b21b7bf93938e5616f231e038a23f5.png)
+[Contexto 2](../../assets/originals/705dd96a35b544f6f6792ac563b8a7bd61c7bf13ed8d16ea2d7ceb6570e78112.png)
+
+## Bloco 508
+
+[Imagem de contexto](../../assets/originals/8347c69acd2001b636307e450836fce07e2838bab9193edbc976c2d8278c2e0f.png)
+
+```text
+Simoes1974, [2026.12.21 16:00]
+[ Foto ]
+
+TIMI, [2026.12.21 16:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.21 16:01]
+Hoje gostaria de partilhar mais detalhadamente convosco o conteúdo da atividade da TIMI MALL e as condições de participação no pacote de boas-vindas para novos membros.
+
+TIMI, [2026.12.21 16:01]
+Acredito que ainda há alguns parceiros que não conhecem suficientemente a loja TIMI. Então, vamos primeiro ver as quatro características divulgadas pela loja.
+
+TIMI, [2026.12.21 16:01]
+Primeiro: operação simples
+Depois de comprar o produto, durante o ciclo definido para o produto, não é necessário realizar operações diárias nem introduzir qualquer código.
+
+TIMI, [2026.12.21 16:01]
+Segundo: taxa de levantamento
+A taxa de levantamento da loja TIMI é de 5%.
+
+TIMI, [2026.12.21 16:02]
+Terceiro: rendimento ao fim de semana
+Ao sábado e ao domingo, o rendimento também é calculado de acordo com as regras de rendimento do produto correspondente.
+
+TIMI, [2026.12.21 16:02]
+Quarto: mecanismo de comissão de convite
+Os membros registados através do seu link de convite geram uma comissão de convite de 10% por cada encomenda de compra de produto da loja que cumpra os requisitos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/523374cea91c15ecbe9558ea4124e228cdb2c146ce9b1452217cab43c4f31bb0.png)
+[Contexto 2](../../assets/originals/8347c69acd2001b636307e450836fce07e2838bab9193edbc976c2d8278c2e0f.png)
+
+## Bloco 509
+
+[Imagem de contexto](../../assets/originals/4a7815007af1c63a3bafff2373487f74d11f5cc04c2f5fa916f88535fc8fa233.png)
+
+```text
+Cardoso, [2026.12.21 16:00]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Simoes1974, [2026.12.21 16:00]
+[ Foto ]
+
+TIMI, [2026.12.21 16:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.21 16:01]
+Hoje gostaria de partilhar mais detalhadamente convosco o conteúdo da atividade da TIMI MALL e as condições de participação no pacote de boas-vindas para novos membros.
+
+TIMI, [2026.12.21 16:01]
+Acredito que ainda há alguns parceiros que não conhecem suficientemente a loja TIMI. Então, vamos primeiro ver as quatro características divulgadas pela loja.
+
+TIMI, [2026.12.21 16:01]
+Primeiro: operação simples
+Depois de comprar o produto, durante o ciclo definido para o produto, não é necessário realizar operações diárias nem introduzir qualquer código.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd20652ba613d36bc7a9183a65382369318764f35a2c40bb76821e462932d173.png)
+[Contexto 2](../../assets/originals/4a7815007af1c63a3bafff2373487f74d11f5cc04c2f5fa916f88535fc8fa233.png)
+
