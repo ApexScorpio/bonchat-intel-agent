@@ -4422,3 +4422,289 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b544fbd1e03c556675717a93d5d6cbec6afdeaa5ae5bd20e3bf87c8cf16aaa31.png)
 [Contexto 8](../../assets/originals/1921740cd87eb2cc40783bcc6657869dd6f3c2fe05c120e9a73b4bbe29f60d05.png)
 
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/e854fa1818c524a546cc24e5d3e19f6a17583c25847582e8467e626d04bd85ae.png)
+
+```text
+Márcia Pereira, [2026.12.20 21:03]
+TIMI001
+TIMI002
+TIMI003
+TIMI004
+TIMI005
+TIMI006
+TIMI007
+TIMI008
+TIMI009
+TIMI010
+TIMI011
+TIMI012
+TIMI013
+TIMI014
+TIMI015
+TIMI016
+TIMI017
+TIMI018
+TIMI019
+TIMI020
+TIMI021
+TIMI022
+TIMI023
+TIMI024
+TIMI025
+TIMI026
+TIMI027
+TIMI028
+TIMI029
+TIMI030
+TIMI031
+TIMI032
+TIMI033
+TIMI034
+TIMI035
+TIMI036
+TIMI037
+TIMI038
+TIMI039
+TIMI040
+TIMI041
+TIMI042
+TIMI043
+TIMI044
+TIMI045
+TIMI046
+TIMI047
+TIMI048
+TIMI049
+TIMI050
+TIMI051
+TIMI052
+TIMI053
+TIMI054
+TIMI055
+TIMI056
+TIMI057
+TIMI058
+TIMI059
+TIMI060
+TIMI061
+TIMI062
+TIMI063
+TIMI064
+TIMI065
+TIMI066
+TIMI067
+TIMI068
+TIMI069
+TIMI070
+TIMI071
+TIMI072
+TIMI073
+TIMI074
+TIMI075
+TIMI076
+TIMI077
+TIMI078
+TIMI079
+TIMI080
+TIMI081
+TIMI082
+TIMI083
+TIMI083
+TIMI084
+TIMI085
+TIMI086
+TIMI087
+TIMI088
+TIMI089
+TIMI090
+TIMI091
+TIMI092
+TIMI093
+TIMI094
+TIMI095
+TIMI096
+TIMI097
+TIMI098
+TIMI099
+TIMI100
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1921740cd87eb2cc40783bcc6657869dd6f3c2fe05c120e9a73b4bbe29f60d05.png)
+[Contexto 2](../../assets/originals/3f0e72f595741acf362a44b02350be3d683295cfa7afd0d0d9793c14453a9045.png)
+[Contexto 3](../../assets/originals/a2a8c0f7d91edb8f021ae11421d8670dde6df96fea98e03aad92c9911fcdcc49.png)
+[Contexto 4](../../assets/originals/95070517e1fdc7f12e687486cea0996481482bda40845587afc8ba034fe97581.png)
+[Contexto 5](../../assets/originals/9af106154722edaee382319a30b6ef291e7fb6aba33ff6f48f29edd978838f1b.png)
+[Contexto 6](../../assets/originals/8a34c02936d677aa035c6248a53a16ecdaef574360ddae2e387ae5b7cec39c1d.png)
+[Contexto 7](../../assets/originals/3e8221701cadd236fb1a78d2e3a0cae514234bc66153678f5b83073f53610c0c.png)
+[Contexto 8](../../assets/originals/e854fa1818c524a546cc24e5d3e19f6a17583c25847582e8467e626d04bd85ae.png)
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/d16b28bc5e1417380c3468ba0d85d48c9c5d473be4c48e465111df661a488731.png)
+
+```text
+Santos, [2026.12.20 21:00]
+boa noite
+
+Ligia, [2026.12.20 21:00]
+boa noite pessoal
+
+Bruno Silva, [2026.12.20 21:00]
+👍
+
+João Olívio, [2026.12.20 21:00]
+boa noite
+
+Aliona, [2026.12.20 21:00]
+Boa noite pessoal
+
+Bruno Silva, [2026.12.20 21:00]
+olá
+
+Sílvia Diogo, [2026.12.20 21:00]
+Não se esqueçam, atenção às indicações que a Márcia dá.
+E a como é para escrever o número a escolher para este ser válido.
+E mais uma coisa se o número que escolherem ser escolhido por outro parceiro, por favor avisar este para escolher outro.
+Boa sorte a todos 🍀
+
+Diogo Castanheira, [2026.12.20 21:00]
+oi
+
+cintia cortes, [2026.12.20 21:00]
+Boa noite
+
+joao pedro, [2026.12.20 21:01]
+Boa noite
+
+Márcia Pereira, [2026.12.20 21:01]
+boa noite
+
+Márcia Pereira, [2026.12.20 21:02]
+para quem não me conhece eu sou a Márcia a Assistente do theodore
+
+Márcia Pereira, [2026.12.20 21:02]
+apresento me pois daqui vez temos pessoal novo
+
+Márcia Pereira, [2026.12.20 21:02]
+hoje é domingo, temos mais uma roda da sorte
+
+Márcia Pereira, [2026.12.20 21:03]
+relembrado aqui os numeros e como é que têm que escrever corretamente
+
+Márcia Pereira, [2026.12.20 21:03]
+TIMI001
+TIMI002
+TIMI003
+TIMI004
+TIMI005
+TIMI006
+TIMI007
+TIMI008
+TIMI009
+TIMI010
+TIMI011
+TIMI012
+TIMI013
+TIMI014
+TIMI015
+TIMI016
+TIMI017
+TIMI018
+TIMI019
+TIMI020
+TIMI021
+TIMI022
+TIMI023
+TIMI024
+TIMI025
+TIMI026
+TIMI027
+TIMI028
+TIMI029
+TIMI030
+TIMI031
+TIMI032
+TIMI033
+TIMI034
+TIMI035
+TIMI036
+TIMI037
+TIMI038
+TIMI039
+TIMI040
+TIMI041
+TIMI042
+TIMI043
+TIMI044
+TIMI045
+TIMI046
+TIMI047
+TIMI048
+TIMI049
+TIMI050
+TIMI051
+TIMI052
+TIMI053
+TIMI054
+TIMI055
+TIMI056
+TIMI057
+TIMI058
+TIMI059
+TIMI060
+TIMI061
+TIMI062
+TIMI063
+TIMI064
+TIMI065
+TIMI066
+TIMI067
+TIMI068
+TIMI069
+TIMI070
+TIMI071
+TIMI072
+TIMI073
+TIMI074
+TIMI075
+TIMI076
+TIMI077
+TIMI078
+TIMI079
+TIMI080
+TIMI081
+TIMI082
+TIMI083
+TIMI083
+TIMI084
+TIMI085
+TIMI086
+TIMI087
+TIMI088
+TIMI089
+TIMI090
+TIMI091
+TIMI092
+TIMI093
+TIMI094
+TIMI095
+TIMI096
+TIMI097
+TIMI098
+TIMI099
+TIMI100
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e854fa1818c524a546cc24e5d3e19f6a17583c25847582e8467e626d04bd85ae.png)
+[Contexto 2](../../assets/originals/33046fe0aa3518decb718e2caa8f7910e4549ff860c3edf66d26b1c0b5d98fc1.png)
+[Contexto 3](../../assets/originals/904f454b2bad25493fdbfd2a2a078bf356a3d57b0f6e1c2fdbd8b78be533d3a5.png)
+[Contexto 4](../../assets/originals/126bc7a5e9fc30586729658b343c9aec76799dc3c4fe4de80dcfdc8c57972177.png)
+[Contexto 5](../../assets/originals/ccdbcd859ae7e621b2a5e074925200aa0529f71fc715243c55ba4143a44dea6b.png)
+[Contexto 6](../../assets/originals/a2a9c7a5ed0744ddb4674706f65c219ae3d71bb98148336bbc177d55b2b09d4c.png)
+[Contexto 7](../../assets/originals/dcc38c74c7583fbb27dfbd408d353a26046b02c6b37d324343a0c8a630b41bbd.png)
+[Contexto 8](../../assets/originals/d16b28bc5e1417380c3468ba0d85d48c9c5d473be4c48e465111df661a488731.png)
+
