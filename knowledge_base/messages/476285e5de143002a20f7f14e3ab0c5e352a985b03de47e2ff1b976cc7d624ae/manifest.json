@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "scan_key": "476285e5de143002a20f7f14e3ab0c5e352a985b03de47e2ff1b976cc7d624ae",
+  "channel": "Grupo de reuniões",
+  "target_date": "2026-12-20",
+  "scan_since": "2026-12-20",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "traversal_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-21T09:50:12.122789",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura por lotes em curso",
+    "hashes": [],
+    "native_dates": [
+      "2026-09-16"
+    ],
+    "continuity_confirmed_pairs": 0,
+    "text_source": "bonchat_native_copy",
+    "acquisition_mode": "native_selection_batch_v1"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "2247b27b2ee9ca8444341f0cb4368b946a9c4b82c7231424006d441582371e6b",
+      "file": "blocks/2247b27b2ee9ca8444341f0cb4368b946a9c4b82c7231424006d441582371e6b.json",
+      "raw_sha256": "31a1365d7be7f9ae445c62e72d2978cd11ec1001116b2462575a452b54ac3aa4",
+      "frame_hash": "2a0f393214ca94fe604c1522c928ca1567fd5c26595325fc12b239e3c57c0155",
+      "context_frames": [
+        "2a0f393214ca94fe604c1522c928ca1567fd5c26595325fc12b239e3c57c0155"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "2a0f393214ca94fe604c1522c928ca1567fd5c26595325fc12b239e3c57c0155",
+      "original_sha256": "cf4d31568208a803b8e619b1de2f928bc1416d1afbd7e8265c5e7d5562523d4a",
+      "image": "knowledge_base/assets/originals/cf4d31568208a803b8e619b1de2f928bc1416d1afbd7e8265c5e7d5562523d4a.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "normal_message_copy_complete": false,
+  "complete_with_asset_exceptions": false
+}
