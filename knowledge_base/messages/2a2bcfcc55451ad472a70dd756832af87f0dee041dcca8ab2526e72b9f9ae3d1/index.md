@@ -2764,3 +2764,104 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/3043f89a4a2f7ecc708efb8d3548a7c273903dc78fe45eeedc82ea973d98afce.png)
 [Contexto 2](../../assets/originals/79e03b33511c6e37c2bf51cd0f53bf2fcd02ed9d7bbeffd48556c63fdd130702.png)
 
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/f474fdc054ed8647a2323ec7ca4b798a4e57a80f135c4b9faaf24498fe0a421c.png)
+
+```text
+nunes, [2026.12.21 13:14]
+[ Foto ]
+
+Fábio, [2026.12.21 13:14]
+1.29🙏
+
+Filipe, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79e03b33511c6e37c2bf51cd0f53bf2fcd02ed9d7bbeffd48556c63fdd130702.png)
+[Contexto 2](../../assets/originals/f474fdc054ed8647a2323ec7ca4b798a4e57a80f135c4b9faaf24498fe0a421c.png)
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/6e40ab49c1f4e3e11cdf263bc12782ebfc5d90a05bfb6cb2bf9476ef0ffb25b3.png)
+
+```text
+marylene, [2026.12.21 13:14]
+[ Foto ]
+
+nunes, [2026.12.21 13:14]
+[ Foto ]
+
+Fábio, [2026.12.21 13:14]
+1.29🙏
+
+Filipe, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f474fdc054ed8647a2323ec7ca4b798a4e57a80f135c4b9faaf24498fe0a421c.png)
+[Contexto 2](../../assets/originals/6e40ab49c1f4e3e11cdf263bc12782ebfc5d90a05bfb6cb2bf9476ef0ffb25b3.png)
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/956d5e64b3a0f0835672b0aefd7949e02d25332255a81094e30d03d3afbe21b2.png)
+
+```text
+marylene, [2026.12.21 13:14]
+[ Foto ]
+
+nunes, [2026.12.21 13:14]
+[ Foto ]
+
+Fábio, [2026.12.21 13:14]
+1.29🙏
+
+Filipe, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6e40ab49c1f4e3e11cdf263bc12782ebfc5d90a05bfb6cb2bf9476ef0ffb25b3.png)
+[Contexto 2](../../assets/originals/956d5e64b3a0f0835672b0aefd7949e02d25332255a81094e30d03d3afbe21b2.png)
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/3883d59b345da644ff65d49a207dac1d5cc6f29a75604ad1d2d6437e39c0f064.png)
+
+```text
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+
+marylene, [2026.12.21 13:14]
+[ Foto ]
+
+nunes, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/956d5e64b3a0f0835672b0aefd7949e02d25332255a81094e30d03d3afbe21b2.png)
+[Contexto 2](../../assets/originals/3883d59b345da644ff65d49a207dac1d5cc6f29a75604ad1d2d6437e39c0f064.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/9f7d3a3794fcedbdb8b7af5605544328c084bf5ec7fa11d4562da31b53012fd8.png)
+
+```text
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+
+marylene, [2026.12.21 13:14]
+[ Foto ]
+
+nunes, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3883d59b345da644ff65d49a207dac1d5cc6f29a75604ad1d2d6437e39c0f064.png)
+[Contexto 2](../../assets/originals/9f7d3a3794fcedbdb8b7af5605544328c084bf5ec7fa11d4562da31b53012fd8.png)
+
