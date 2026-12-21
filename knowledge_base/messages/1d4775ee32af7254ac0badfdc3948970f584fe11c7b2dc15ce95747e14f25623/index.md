@@ -6580,3 +6580,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/de33413ee1c3f10fceb1163ee633f29ebcc573cee01f1075c6ccb96887d52a66.png)
 [Contexto 8](../../assets/originals/5bfcc9da7360d4f50c0857b7f8637c53475ac7aef66c1e336cc673e29d23e407.png)
 
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/57bc907018cb9a3c421f6688b861ff0eae41c742c73f17195b36a11c45236886.png)
+
+```text
+TIMI, [2026.12.20 16:27]
+[ Vídeo ]
+
+TIMI, [2026.12.20 16:27]
+[ Vídeo ]
+
+Carla, [2026.12.20 16:31]
+[ Foto ]
+
+Carla, [2026.12.20 16:32]
+O meu amigo comprou o dispositivo T4, tornou-se parceiro TIMI e ainda vai receber 5 dias de rendimentos do dispositivo T5.
+
+TIMI, [2026.12.20 16:33]
+[ Vídeo ]
+
+TIMI, [2026.12.20 16:33]
+🔥 🔥 🔥 Desde a expansão de lojas parceiras até à participação em atividades relacionadas com a Record Europa, que disposição de mercado tem a TIMI para o futuro?
+
+A Raquel e os seus parceiros partilharam na entrevista o percurso de desenvolvimento da TIMI, bem como o planeamento de mercado para 2027 e 2028.
+
+Que desenvolvimentos futuros merecem a nossa expectativa? Depois de verem esta entrevista com atenção, acredito que terão uma compreensão mais profunda da direção de desenvolvimento da TIMI!
+
+Carla, [2026.12.20 16:33]
+[ Foto ]
+
+Carla, [2026.12.20 16:34]
+[ Foto ]
+
+Laura, [2026.12.20 16:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5bfcc9da7360d4f50c0857b7f8637c53475ac7aef66c1e336cc673e29d23e407.png)
+[Contexto 2](../../assets/originals/78184a5119b4c4061d2f7b66e3076684a76a661519882b58f3bb002346c9564c.png)
+[Contexto 3](../../assets/originals/311cb149e6f488b899727a742abdedc4443bd58fcf10e849d6bca884f580551d.png)
+[Contexto 4](../../assets/originals/e152bb220d55718eef5a351094557bc851c00e442c0ab8445f87741feba0a0e7.png)
+[Contexto 5](../../assets/originals/f5f2b20f82e791a5fc1156f19d9de1f9ef8c02b9febaad03c8a47d3ab06f2925.png)
+[Contexto 6](../../assets/originals/e217bef2d1e16a8301c382bd7887b41d20ff460d02e763ba2badf05af2b47647.png)
+[Contexto 7](../../assets/originals/78280962cf881e4e7edb01bf01d250b9a727b2988911a92f68799889b5e04ec3.png)
+[Contexto 8](../../assets/originals/57bc907018cb9a3c421f6688b861ff0eae41c742c73f17195b36a11c45236886.png)
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/f67d9d548e424ea1ce7d3844e1c06a0ab5af2eff2ce5295384342f2e731833bd.png)
+
+```text
+Laura, [2026.12.20 16:14]
+[ Foto ]
+
+Laura, [2026.12.20 16:14]
+[ Foto ]
+
+Laura, [2026.12.20 16:15]
+Olá a todos, sou a Laura. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Madalena, [2026.12.20 16:17]
+[ Foto ]
+
+marinho, [2026.12.20 16:21]
+[ Foto ]
+
+TIMI, [2026.12.20 16:27]
+[ Vídeo ]
+
+TIMI, [2026.12.20 16:27]
+[ Vídeo ]
+
+Carla, [2026.12.20 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57bc907018cb9a3c421f6688b861ff0eae41c742c73f17195b36a11c45236886.png)
+[Contexto 2](../../assets/originals/10434571cb847e7a715953abdcca447fa2f87f27b00bdc6d64e41e460580053e.png)
+[Contexto 3](../../assets/originals/8f16c1c7f93c1802ffe24ee60501174f232a98bcd1e7867ad29e47e9f28c2940.png)
+[Contexto 4](../../assets/originals/adbd337a01558a603bdc1484f8e49b0288014a9ae9752e4b02c4a6ed9eb21ee0.png)
+[Contexto 5](../../assets/originals/0d5ca5ae1db0ede57cabddcf67dfda921648305c17a6572336c1b337842f1367.png)
+[Contexto 6](../../assets/originals/b9952c267b7797f6778b4a82d211a7ea15ff456e1eb960a22d1fac4d28f54864.png)
+[Contexto 7](../../assets/originals/f09446989d9ced83c6989a8337dc9235cdeb25f27f3959c940afb4e8c08f6593.png)
+[Contexto 8](../../assets/originals/f67d9d548e424ea1ce7d3844e1c06a0ab5af2eff2ce5295384342f2e731833bd.png)
+
