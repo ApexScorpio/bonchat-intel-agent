@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-21T12:26:35.548378",
+  "at": "2026-12-21T12:27:46.120078",
   "mode": "text_only",
   "shift": "RECUPERACAO_20_12_ESPERA",
   "target_date": "2026-12-20",
@@ -10,8 +10,8 @@
       "reason": "leitura nativa por lotes",
       "read_complete": false,
       "scan_key": "f1d5392fd0d93c250976860a192ec51d516cb28e4a37a5de8bd4dc0b4d072d48",
-      "frames": 300,
-      "native_blocks": 61,
+      "frames": 315,
+      "native_blocks": 63,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -158,14 +158,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 61,
-    "native_copy_seconds": 375.304,
+    "native_copy_calls": 63,
+    "native_copy_seconds": 381.075,
     "reused_frames": 0,
     "guardian_wait_seconds": 1187.125,
-    "elapsed_seconds": 4000.985,
-    "native_batch_elapsed_seconds": 2190.832,
-    "native_batch_views": 338,
-    "native_batch_messages": 477
+    "elapsed_seconds": 4071.547,
+    "native_batch_elapsed_seconds": 2254.373,
+    "native_batch_views": 354,
+    "native_batch_messages": 493
   },
   "purpose": null,
   "scope_id": null,
@@ -2229,9 +2229,9 @@
     {
       "scan_key": "f1d5392fd0d93c250976860a192ec51d516cb28e4a37a5de8bd4dc0b4d072d48",
       "channel": "TIMI Mall",
-      "frames": 300,
+      "frames": 315,
       "captured_at": "2026-12-21T11:44:32.109059"
     }
   ],
-  "latest_native_commit": "71426414f5b42b4a2c0f22cd652d18eeac46028c"
+  "latest_native_commit": "250144e3e1068ceccbdc9041ec0454642469f541"
 }
