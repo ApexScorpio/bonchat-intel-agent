@@ -5342,3 +5342,83 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/e5bda889b93d5addbb39c07abec4525fdb4ff37e181bb0c1028f1316fefc1add.png)
 [Contexto 10](../../assets/originals/604c95b280f29b73e1b36061a1f0102bf94fa711ca1eda8b683de85e8fd1709b.png)
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/812bbe1a04c188edc46756a62c1c6533e1ec3c8c65b3c942d6ce77beea49d37a.png)
+
+```text
+TIMI, [2026.12.20 20:12]
+[ Foto ]
+
+TIMI, [2026.12.20 20:12]
+[ Foto ]
+
+TIMI, [2026.12.20 20:12]
+[ Foto ]
+
+TIMI, [2026.12.20 20:12]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.20 20:12]
+[ Foto ]
+
+TIMI, [2026.12.20 20:12]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7c8660dacfacce8fbe8525b9d3381e59847393955e420d4683e00acfac5cbbe.png)
+[Contexto 2](../../assets/originals/c3fd30a97c3bec23da71f89bf95ecf96dd6375f84ce4d582bc3cc622727ea495.png)
+[Contexto 3](../../assets/originals/d3ec2d884972a336142e5d16459ad35a1bf4dc08f6f2a2fa7c29784aaa5137e1.png)
+[Contexto 4](../../assets/originals/03061940a10eedb7fe326a8bc2a654f53d86c8c83fde3aaa940f2dc18ee7c083.png)
+[Contexto 5](../../assets/originals/e4a2fdbe8948e2e03e531a19b88669c1ba8218811ef41e9a0959e41fe4b512ce.png)
+[Contexto 6](../../assets/originals/f560a33876bcbae0bd7af815e4149535c3418d88c03cf48485e54558a7746026.png)
+[Contexto 7](../../assets/originals/0fa2527ac2201897041b0ea2c93e5cbb9b6013969edcfffeacd494cd43877389.png)
+[Contexto 8](../../assets/originals/812bbe1a04c188edc46756a62c1c6533e1ec3c8c65b3c942d6ce77beea49d37a.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/a2e2bf41676433bba331b90b4b2fd82c62290a55898db50993f2d122a13f5c32.png)
+
+```text
+TIMI, [2026.12.20 20:08]
+[ Vídeo ]
+
+TIMI, [2026.12.20 20:08]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+Maria, [2026.12.20 20:11]
+[ Foto ]
+
+TIMI, [2026.12.20 20:12]
+[ Foto ]
+
+TIMI, [2026.12.20 20:12]
+[ Foto ]
+
+TIMI, [2026.12.20 20:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/812bbe1a04c188edc46756a62c1c6533e1ec3c8c65b3c942d6ce77beea49d37a.png)
+[Contexto 2](../../assets/originals/37f30e98bfda0f3bed485755ee88831d5ca29f8f53b4c394e3f40d1658f4b524.png)
+[Contexto 3](../../assets/originals/77b8ea9e79cc017dd141baf3a4de99494d49b260090b801744108a85f47d2892.png)
+[Contexto 4](../../assets/originals/7c04b44d66ef98cfa98c4c7703b7a109a3507991dbfc0be9a148129579e71ccd.png)
+[Contexto 5](../../assets/originals/95f04cb1a6ed9ac9413011553e8f5cc47a5aae6e31a90e355baec8be82cbe193.png)
+[Contexto 6](../../assets/originals/f3258a6585705acd5fe43858b255fa64ecbd892d65a9d9f706e91051bbbc42a9.png)
+[Contexto 7](../../assets/originals/c1064692a1206f27995c9fc7513a86bf4f8899ec9163db80b3e9941ba5dd66ff.png)
+[Contexto 8](../../assets/originals/a2e2bf41676433bba331b90b4b2fd82c62290a55898db50993f2d122a13f5c32.png)
+
