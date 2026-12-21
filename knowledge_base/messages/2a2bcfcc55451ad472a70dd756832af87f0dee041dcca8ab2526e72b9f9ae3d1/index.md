@@ -767,3 +767,116 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/29662655cbe22b79d7be09651ccc19b4f11642c7f1f4efd19175639934676829.png)
 [Contexto 2](../../assets/originals/a0d810b01320755c69f21e227d15a0b3fc9e9beebbcedb303c9ae6abfd00d0ea.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/0d38a402346de4ae1e43a84e42c1a409258a09b96668a0a264f633ae535e9ccd.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:21]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:21]
+0,05
+
+Ramos, [2026.12.21 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/564d4cb877822a266f12a04899280f8c5059547983f9acc5cf115a9b14daaa27.png)
+[Contexto 2](../../assets/originals/0d38a402346de4ae1e43a84e42c1a409258a09b96668a0a264f633ae535e9ccd.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/efa331a1f72d3c3588745add29f59c126ad3557c934d669d1116ee7d40f89081.png)
+
+```text
+Rosélia, [2026.12.21 13:20]
+[ Foto ]
+
+ira, [2026.12.21 13:20]
+peguei 1,12 obrigada
+
+Fénix Infinity, [2026.12.21 13:21]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:21]
+0,05
+
+Ramos, [2026.12.21 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/76cbe99a58ec2839c9dc99a1d8fdba5de5b460d130e4f93ecab5dd420a00217d.png)
+[Contexto 2](../../assets/originals/efa331a1f72d3c3588745add29f59c126ad3557c934d669d1116ee7d40f89081.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/3d6491c20e50d7e72936093338a04557c76cad96ed6bae813827ff5df25bd815.png)
+
+```text
+Rosélia, [2026.12.21 13:20]
+[ Foto ]
+
+ira, [2026.12.21 13:20]
+peguei 1,12 obrigada
+
+Fénix Infinity, [2026.12.21 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/efa331a1f72d3c3588745add29f59c126ad3557c934d669d1116ee7d40f89081.png)
+[Contexto 2](../../assets/originals/3d6491c20e50d7e72936093338a04557c76cad96ed6bae813827ff5df25bd815.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/09da02d623bf04b867952b9c85214f627bb6900d32c9c1827caed56ef350f5ab.png)
+
+```text
+Rosélia, [2026.12.21 13:20]
+[ Foto ]
+
+ira, [2026.12.21 13:20]
+peguei 1,12 obrigada
+
+Fénix Infinity, [2026.12.21 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0096fec31243825780b048bd40e7088474508c3e4332f8624e6a5dd34efc3174.png)
+[Contexto 2](../../assets/originals/09da02d623bf04b867952b9c85214f627bb6900d32c9c1827caed56ef350f5ab.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/5b50bde2852e1fdeadf4cc28c0f24ab149b097d949e53f2813f7c2e477eeb956.png)
+
+```text
+YuliaChu, [2026.12.21 13:19]
+[ Foto ]
+
+Ana pimpão, [2026.12.21 13:19]
+1.5
+
+Junior, [2026.12.21 13:20]
+peguei 1.24 obrigado
+
+Eduardo, [2026.12.21 13:20]
+1,39 obrigado TIMI
+
+Rosélia, [2026.12.21 13:20]
+[ Foto ]
+
+ira, [2026.12.21 13:20]
+peguei 1,12 obrigada
+
+Fénix Infinity, [2026.12.21 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09da02d623bf04b867952b9c85214f627bb6900d32c9c1827caed56ef350f5ab.png)
+[Contexto 2](../../assets/originals/5b50bde2852e1fdeadf4cc28c0f24ab149b097d949e53f2813f7c2e477eeb956.png)
+
