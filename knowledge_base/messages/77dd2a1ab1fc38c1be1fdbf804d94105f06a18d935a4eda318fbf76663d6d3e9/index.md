@@ -610,3 +610,205 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/859d457163740bbc85eea2da975d3a7a2db25732a14747259e6cee356c2f7b02.png)
 [Contexto 8](../../assets/originals/b7ef009d47e1780eb884a27624029eab1c2db137dc6050df9d4d16cc953992b4.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/b408bb85afc28ec770dd83b12df4d1c31b761bb13ed72f768b49cfe19b032636.png)
+
+```text
+Matias, [2026.12.20 22:12]
+Olá a todos! Sou a Nuno.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior SS Elite!
+
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 1772.5 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Goncalves, [2026.12.20 22:15]
+Olá a todos! Sou a Nuno.
+
+Hoje, consegui ajudar o meu colega de equipa Nuno a alcançar a promoção a SS Elite!
+
+💰 Também recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite SS! 💰
+
+Pedro Pêgo, [2026.12.20 22:29]
+Olá a todos, sou o Pedro.
+
+Hoje recrutei com sucesso o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento S Elite, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado à minha convidadora Débora e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Rui, [2026.12.20 22:36]
+Olá a todos! 👋😊
+
+Sou o Rui! 🎉 Hoje consegui recrutar um novo membro para a minha equipa. 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Recompensa de recrutamento: 56 USDT
+💵 Recompensa adicional de 50% pelo recrutamento: 28 USDT
+
+💰 Total de recompensas: 84 USDT
+
+O meu amigo recebeu também o direito de utilizar o equipamento T4 durante 3 dias: 30 + 30 + 30 = 90 USDT.
+
+Um agradecimento especial ao meu gestor, Alexey, e à empresa TIMI por todo o apoio e orientação! 🙏❤️
+
+Rui, [2026.12.20 22:36]
+[ Foto ]
+
+Jeferson, [2026.12.20 22:38]
+Olá a todos! 👋😊
+Sou o Jeferson🎉 Hoje consegui recrutar 1 novo membro para a equipa🚀📈
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 50% de bónus de recrutamento: 202,5 USDT
+Total acumulado: 607,5
+
+O meu amigo recebeu 7 dias de acesso ao T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+Jessé, [2026.12.20 22:48]
+[ Vídeo ]
+
+sirlene, [2026.12.20 22:53]
+Olá a todos! 👋😊
+Sou a Sirlene🎉 Hoje consegui recrutar 1 novo membro para a equipa🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 50% de bónus de recrutamento: 97,5 USDT
+
+O meu amigo recebeu 5 dias de acesso ao T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+Eliana, [2026.12.20 22:56]
+[ Foto ]
+
+Jeferson, [2026.12.20 23:01]
+Olá a todos! 👋😊
+Sou o Jeferson de Sousa 🎉 Hoje consegui recrutar 1 novo membro para a equipa e promovê-lo a agente🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite obtida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+💵 Bónus de progressão: 120 USDT
+Total acumulado: 204
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30+30+30=90 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7ef009d47e1780eb884a27624029eab1c2db137dc6050df9d4d16cc953992b4.png)
+[Contexto 2](../../assets/originals/91e5837631f4edff45e7e9cef15ad35a93345df85e7fc27791d1bad0bcf0449d.png)
+[Contexto 3](../../assets/originals/8f5f862384a13bd517b7c59698e52ec9a1c06567c33bc5d0b154d5fcc240a5da.png)
+[Contexto 4](../../assets/originals/e9776eceadd1a3d4d5595a4e0ed678f97d2a1217515294b9b0fb7ee820a5993f.png)
+[Contexto 5](../../assets/originals/65cd101583cbb0eaf14598043c91f8e123253f27209523c0abe113df89cc1237.png)
+[Contexto 6](../../assets/originals/b99c1f3870edee11a8681c6f376a81bd08dfcd095fb39f1f6d7c323d78f17838.png)
+[Contexto 7](../../assets/originals/da4e179a910a57ea2850aee375b932a7af2d4a4f2612b16b36366fec71bcbef1.png)
+[Contexto 8](../../assets/originals/b408bb85afc28ec770dd83b12df4d1c31b761bb13ed72f768b49cfe19b032636.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/73f312d2d0938c0d41bbc741d7962a1304a77a54ee585ac678bbb1e455b29d18.png)
+
+```text
+Yolanda, [2026.12.20 21:50]
+[ Foto ]
+
+DasNeves, [2026.12.20 21:56]
+Olá a todos! Sou a Homilzio.
+
+Hoje, consegui ajudar o meu colega de equipa Flávia a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Flávia Mestre, [2026.12.20 21:56]
+Olá a todos! Sou a Flávia.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Inessa, [2026.12.20 21:57]
+¡Hola a todos! 🎉
+
+¡Soy Inessa!
+
+Gracias a mi esfuerzo, al trabajo en equipo y a la colaboración con mi gestor Theodore, así como al apoyo de mi agente Lilia (Loja 298) y de mi agente Yuliia, he conseguido alcanzar un nuevo objetivo: ¡mi promoción al nivel de Junior Agent! 🏆
+
+Quiero agradecer de corazón a mi gestor Theodore y a todo mi equipo por su gran trabajo, su apoyo constante y su confianza.
+
+Esta promoción representa un paso muy importante para mí y demuestra que, con esfuerzo, colaboración y un buen equipo, podemos alcanzar grandes objetivos.
+
+¡Esto es solo el comienzo! ¡Seguimos creciendo juntos! 💪❤️
+
+Graziele, [2026.12.20 22:00]
+[ Foto ]
+
+Matias, [2026.12.20 22:12]
+Olá a todos! Sou a Nuno.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior SS Elite!
+
+
+Já recebi a recompensa de 500 USDT do Plano de Crescimento Júnior SS Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa SS Elite.
+
+💰 Valor total das recompensas: 1772.5 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Goncalves, [2026.12.20 22:15]
+Olá a todos! Sou a Nuno.
+
+Hoje, consegui ajudar o meu colega de equipa Nuno a alcançar a promoção a SS Elite!
+
+💰 Também recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite SS! 💰
+
+Pedro Pêgo, [2026.12.20 22:29]
+Olá a todos, sou o Pedro.
+
+Hoje recrutei com sucesso o 3.º membro e subi a agente júnior.
+
+Já recebi 50% da recompensa do plano de crescimento S Elite, 150 USDT.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 314 USDT!
+
+Obrigado à minha convidadora Débora e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b408bb85afc28ec770dd83b12df4d1c31b761bb13ed72f768b49cfe19b032636.png)
+[Contexto 2](../../assets/originals/0c76cf78a74a2f8d8812caf7bf8a45b69c47b59103f2a9e40f3c0fdffb5f8f68.png)
+[Contexto 3](../../assets/originals/4e7b4fb5d76406c3d6c0f9106e728fbb70f48c9c73198b6b56ed9a8315c5662b.png)
+[Contexto 4](../../assets/originals/cc0f9339d1e8d7b95474bab40a90a9df00ce174eb0f4eba33ecc72b1b53a0121.png)
+[Contexto 5](../../assets/originals/8d4d0934b22d0ffdcbc4c7349d5a2b35c590f05f57fc783f647f16fd1f4293d9.png)
+[Contexto 6](../../assets/originals/f975e0c37986bc5ff2cc0c95f2059ff48afcc28189f69c931f1b44926bf6d669.png)
+[Contexto 7](../../assets/originals/41564d94514c1989206a4b5228c24b324f73b6b628a00ccc490f8c0a2b39abbc.png)
+[Contexto 8](../../assets/originals/73f312d2d0938c0d41bbc741d7962a1304a77a54ee585ac678bbb1e455b29d18.png)
+
