@@ -8729,3 +8729,128 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/80c0060e4365484ab996d13272a5f46c3076e7d11c52a9de812fd11fdb6d0179.png)
 [Contexto 2](../../assets/originals/c449b30378c73e741e2a58c2be9d0483bcfa8c427f162a19995700accc1357ae.png)
 
+## Bloco 377
+
+[Imagem de contexto](../../assets/originals/e83913ee0aad81d8c98e06eb095bece23ab4197b49a9de0d1f933dd73abc21cd.png)
+
+```text
+Rafaela Gonçalves, [2026.12.21 16:14]
+[ Foto ]
+
+ramonsampaio, [2026.12.21 16:14]
+obrigado timi
+
+priscila, [2026.12.21 16:14]
+[ Vídeo ]
+
+marcia, [2026.12.21 16:14]
+1.12
+
+Francisco, [2026.12.21 16:14]
+1,27 obrigado
+
+Graziele, [2026.12.21 16:14]
+[ Foto ]
+
+Stéphanie, [2026.12.21 16:14]
+chama o gestor, tens direito a 10usdt
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2c86cdad5a643fde57faec2245fb1c629f4b2632d537c85a209938822ec4e18b.png)
+[Contexto 2](../../assets/originals/e83913ee0aad81d8c98e06eb095bece23ab4197b49a9de0d1f933dd73abc21cd.png)
+
+## Bloco 378
+
+[Imagem de contexto](../../assets/originals/cbae3da44f3e88970fdbd9fdd8b38abb47754044676a3e04a430f3484f0e35e9.png)
+
+```text
+Rafaela Gonçalves, [2026.12.21 16:14]
+[ Foto ]
+
+ramonsampaio, [2026.12.21 16:14]
+obrigado timi
+
+priscila, [2026.12.21 16:14]
+[ Vídeo ]
+
+marcia, [2026.12.21 16:14]
+1.12
+
+Francisco, [2026.12.21 16:14]
+1,27 obrigado
+
+Graziele, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e83913ee0aad81d8c98e06eb095bece23ab4197b49a9de0d1f933dd73abc21cd.png)
+[Contexto 2](../../assets/originals/cbae3da44f3e88970fdbd9fdd8b38abb47754044676a3e04a430f3484f0e35e9.png)
+
+## Bloco 379
+
+[Imagem de contexto](../../assets/originals/85eac10b241b810bde3b59f2eca879ab60b31029e8ab64b27ad6085de5b7fddc.png)
+
+```text
+Victor De Avila, [2026.12.21 16:14]
+[ Foto ]
+
+Rafaela Gonçalves, [2026.12.21 16:14]
+[ Foto ]
+
+ramonsampaio, [2026.12.21 16:14]
+obrigado timi
+
+priscila, [2026.12.21 16:14]
+[ Vídeo ]
+
+marcia, [2026.12.21 16:14]
+1.12
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cbae3da44f3e88970fdbd9fdd8b38abb47754044676a3e04a430f3484f0e35e9.png)
+[Contexto 2](../../assets/originals/85eac10b241b810bde3b59f2eca879ab60b31029e8ab64b27ad6085de5b7fddc.png)
+
+## Bloco 380
+
+[Imagem de contexto](../../assets/originals/05dd14b934e49afd6276b812717c17bd3909847675ea5a54fc86825181d46a6f.png)
+
+```text
+Victor De Avila, [2026.12.21 16:14]
+[ Foto ]
+
+Rafaela Gonçalves, [2026.12.21 16:14]
+[ Foto ]
+
+ramonsampaio, [2026.12.21 16:14]
+obrigado timi
+
+priscila, [2026.12.21 16:14]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85eac10b241b810bde3b59f2eca879ab60b31029e8ab64b27ad6085de5b7fddc.png)
+[Contexto 2](../../assets/originals/05dd14b934e49afd6276b812717c17bd3909847675ea5a54fc86825181d46a6f.png)
+
+## Bloco 381
+
+[Imagem de contexto](../../assets/originals/aaeb2ab7ecd5bd18e20de0adcf35573925cd67ffe5487e329e70f933bba195f8.png)
+
+```text
+amaralguiamaral@gmail.com, [2026.12.21 16:14]
+Como faço para receber os 10uwdt ?
+
+Victor De Avila, [2026.12.21 16:14]
+[ Foto ]
+
+Rafaela Gonçalves, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ff2da8184e266eb759ce7c5f98c7072d32b921288cc78704fffed421f75535c.png)
+[Contexto 2](../../assets/originals/aaeb2ab7ecd5bd18e20de0adcf35573925cd67ffe5487e329e70f933bba195f8.png)
+
