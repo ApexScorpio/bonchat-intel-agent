@@ -11284,3 +11284,232 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/539071b6846d29d5cac9546fa69162ab1b2126b6c3e79b8cdbfb981319ee8aaa.png)
 [Contexto 2](../../assets/originals/eb4f11d13dec7b38a3c00bd374ca648ab9b6c61eafd6d77f0131395f7823dcab.png)
 
+## Bloco 485
+
+[Imagem de contexto](../../assets/originals/031f886e81df8e022b762c09220098481080e9532e189b8125d9a203a9aba709.png)
+
+```text
+TIMI, [2026.12.21 16:11]
+Por favor, não enviem apenas "Sim" nem "OK".
+Se já publicaram nas redes sociais, partilhem a captura de ecrã.
+Se ainda não publicaram nas redes sociais, esperamos que, após o fim da interação, todos possam ir publicar nas redes sociais.
+
+Pedro Soares, [2026.12.21 16:12]
+[ Foto ]
+
+Narciso, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb4f11d13dec7b38a3c00bd374ca648ab9b6c61eafd6d77f0131395f7823dcab.png)
+[Contexto 2](../../assets/originals/031f886e81df8e022b762c09220098481080e9532e189b8125d9a203a9aba709.png)
+
+## Bloco 486
+
+[Imagem de contexto](../../assets/originals/d276f5383e9b1cc2ffdfe71616c28cd7c1da2358cd6a5a269bec32f07f876a52.png)
+
+```text
+TIMI, [2026.12.21 16:09]
+Porque é que pedi várias vezes a todos que publicassem nas redes sociais? Porque precisamos que mais pessoas vejam a TIMI e conheçam as bicicletas partilhadas TIMI.
+
+TIMI, [2026.12.21 16:09]
+Esperamos que cada parceiro que participa na interação de hoje publique uma publicação nas redes sociais.
+
+TIMI, [2026.12.21 16:09]
+Vou aguardar 3 minutos e enviar os números da sorte, para que todos possam receber as recompensas em USDT.
+
+TIMI, [2026.12.21 16:11]
+Por favor, não enviem apenas "Sim" nem "OK".
+Se já publicaram nas redes sociais, partilhem a captura de ecrã.
+Se ainda não publicaram nas redes sociais, esperamos que, após o fim da interação, todos possam ir publicar nas redes sociais.
+
+Pedro Soares, [2026.12.21 16:12]
+[ Foto ]
+
+Narciso, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/031f886e81df8e022b762c09220098481080e9532e189b8125d9a203a9aba709.png)
+[Contexto 2](../../assets/originals/d276f5383e9b1cc2ffdfe71616c28cd7c1da2358cd6a5a269bec32f07f876a52.png)
+
+## Bloco 487
+
+[Imagem de contexto](../../assets/originals/6a20fd627b4fd7791deb7f023830a11c71f1b597315c687bf58c62b07764248a.png)
+
+```text
+TIMI, [2026.12.21 16:08]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+
+Pedalada verde, escolha TIMI!
+
+Mobilidade de baixo carbono, começa em cada pedalada; deslocação segura, começa por usar corretamente o capacete.
+
+A TIMI promove um modo de deslocação ecológico, seguro e civilizado. Um pequeno capacete de ciclismo representa mais uma garantia de segurança e mais tranquilidade.
+Faça da segurança um hábito e da pedalada verde um estilo de vida!
+
+TIMI, [2026.12.21 16:08]
+————————————————————
+————————————————————————
+
+TIMI, [2026.12.21 16:08]
+Agora, pedimos a todos os parceiros que publiquem o vídeo + o texto acima nas redes sociais (Facebook, Instagram, YouTube, TikTok, X/Twitter). Depois de concluírem, partilhem uma captura de ecrã no grupo.
+
+TIMI, [2026.12.21 16:09]
+Porque é que pedi várias vezes a todos que publicassem nas redes sociais? Porque precisamos que mais pessoas vejam a TIMI e conheçam as bicicletas partilhadas TIMI.
+
+TIMI, [2026.12.21 16:09]
+Esperamos que cada parceiro que participa na interação de hoje publique uma publicação nas redes sociais.
+
+TIMI, [2026.12.21 16:09]
+Vou aguardar 3 minutos e enviar os números da sorte, para que todos possam receber as recompensas em USDT.
+
+TIMI, [2026.12.21 16:11]
+Por favor, não enviem apenas "Sim" nem "OK".
+Se já publicaram nas redes sociais, partilhem a captura de ecrã.
+Se ainda não publicaram nas redes sociais, esperamos que, após o fim da interação, todos possam ir publicar nas redes sociais.
+
+Pedro Soares, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d276f5383e9b1cc2ffdfe71616c28cd7c1da2358cd6a5a269bec32f07f876a52.png)
+[Contexto 2](../../assets/originals/6a20fd627b4fd7791deb7f023830a11c71f1b597315c687bf58c62b07764248a.png)
+
+## Bloco 488
+
+[Imagem de contexto](../../assets/originals/b8856a7425cd4e18a034660179a81b2984e423a4aa35ecd53d25de25decca17d.png)
+
+```text
+TIMI, [2026.12.21 16:08]
+[ Vídeo ]
+
+TIMI, [2026.12.21 16:08]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+
+Pedalada verde, escolha TIMI!
+
+Mobilidade de baixo carbono, começa em cada pedalada; deslocação segura, começa por usar corretamente o capacete.
+
+A TIMI promove um modo de deslocação ecológico, seguro e civilizado. Um pequeno capacete de ciclismo representa mais uma garantia de segurança e mais tranquilidade.
+Faça da segurança um hábito e da pedalada verde um estilo de vida!
+
+TIMI, [2026.12.21 16:08]
+————————————————————
+————————————————————————
+
+TIMI, [2026.12.21 16:08]
+Agora, pedimos a todos os parceiros que publiquem o vídeo + o texto acima nas redes sociais (Facebook, Instagram, YouTube, TikTok, X/Twitter). Depois de concluírem, partilhem uma captura de ecrã no grupo.
+
+TIMI, [2026.12.21 16:09]
+Porque é que pedi várias vezes a todos que publicassem nas redes sociais? Porque precisamos que mais pessoas vejam a TIMI e conheçam as bicicletas partilhadas TIMI.
+
+TIMI, [2026.12.21 16:09]
+Esperamos que cada parceiro que participa na interação de hoje publique uma publicação nas redes sociais.
+
+TIMI, [2026.12.21 16:09]
+Vou aguardar 3 minutos e enviar os números da sorte, para que todos possam receber as recompensas em USDT.
+
+TIMI, [2026.12.21 16:11]
+Por favor, não enviem apenas "Sim" nem "OK".
+Se já publicaram nas redes sociais, partilhem a captura de ecrã.
+Se ainda não publicaram nas redes sociais, esperamos que, após o fim da interação, todos possam ir publicar nas redes sociais.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6a20fd627b4fd7791deb7f023830a11c71f1b597315c687bf58c62b07764248a.png)
+[Contexto 2](../../assets/originals/b8856a7425cd4e18a034660179a81b2984e423a4aa35ecd53d25de25decca17d.png)
+
+## Bloco 489
+
+[Imagem de contexto](../../assets/originals/390b94a9d9841308212752d81c926f7be8d626e60c6cf7d293e4c559412d6c62.png)
+
+```text
+TIMI, [2026.12.21 16:06]
+Cada período abre 200 vagas de compra. Quando as vagas forem preenchidas, a ronda termina. Por isso, todos os dias há muitos parceiros a dizer que não conseguiram comprar; por essa razão, o administrador da loja TIMI tem sempre lembrado a todos que devem depositar antecipadamente fundos suficientes, para que, quando o período de compra começar, seja muito fácil concluir a compra com sucesso.
+
+TIMI, [2026.12.21 16:08]
+Se ainda há parceiros que não compraram o pacote de boas-vindas da loja TIMI, após o fim da interação podem todos contactar o vosso referenciador ou o vosso gestor e depositar 100 USDT na vossa conta TIMI.
+
+TIMI, [2026.12.21 16:08]
+——————————————————————
+————————————————————————————————
+
+TIMI, [2026.12.21 16:08]
+[ Vídeo ]
+
+TIMI, [2026.12.21 16:08]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+
+Pedalada verde, escolha TIMI!
+
+Mobilidade de baixo carbono, começa em cada pedalada; deslocação segura, começa por usar corretamente o capacete.
+
+A TIMI promove um modo de deslocação ecológico, seguro e civilizado. Um pequeno capacete de ciclismo representa mais uma garantia de segurança e mais tranquilidade.
+Faça da segurança um hábito e da pedalada verde um estilo de vida!
+
+TIMI, [2026.12.21 16:08]
+————————————————————
+————————————————————————
+
+TIMI, [2026.12.21 16:08]
+Agora, pedimos a todos os parceiros que publiquem o vídeo + o texto acima nas redes sociais (Facebook, Instagram, YouTube, TikTok, X/Twitter). Depois de concluírem, partilhem uma captura de ecrã no grupo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8856a7425cd4e18a034660179a81b2984e423a4aa35ecd53d25de25decca17d.png)
+[Contexto 2](../../assets/originals/390b94a9d9841308212752d81c926f7be8d626e60c6cf7d293e4c559412d6c62.png)
+
+## Bloco 490
+
+[Imagem de contexto](../../assets/originals/0ae4a9e5b59da3a128280fb157f8922232e2aee1e4a710567533d77cc997d600.png)
+
+```text
+TIMI, [2026.12.21 16:06]
+Os agentes gastam 100 USDT e, ao fim de 3 dias, podem receber o capital de 100 USDT + 45 USDT de rendimento, num total de 145 USDT.
+
+TIMI, [2026.12.21 16:06]
+Restam três períodos de abertura para esta campanha do pacote de boas-vindas (hora de Portugal):
+21 de dezembro: 20h00—21h00
+22 de dezembro: 12h00—13h00
+22 de dezembro: 20h00—21h00
+
+TIMI, [2026.12.21 16:06]
+Cada período abre 200 vagas de compra. Quando as vagas forem preenchidas, a ronda termina. Por isso, todos os dias há muitos parceiros a dizer que não conseguiram comprar; por essa razão, o administrador da loja TIMI tem sempre lembrado a todos que devem depositar antecipadamente fundos suficientes, para que, quando o período de compra começar, seja muito fácil concluir a compra com sucesso.
+
+TIMI, [2026.12.21 16:08]
+Se ainda há parceiros que não compraram o pacote de boas-vindas da loja TIMI, após o fim da interação podem todos contactar o vosso referenciador ou o vosso gestor e depositar 100 USDT na vossa conta TIMI.
+
+TIMI, [2026.12.21 16:08]
+——————————————————————
+————————————————————————————————
+
+TIMI, [2026.12.21 16:08]
+[ Vídeo ]
+
+TIMI, [2026.12.21 16:08]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+
+Pedalada verde, escolha TIMI!
+
+Mobilidade de baixo carbono, começa em cada pedalada; deslocação segura, começa por usar corretamente o capacete.
+
+A TIMI promove um modo de deslocação ecológico, seguro e civilizado. Um pequeno capacete de ciclismo representa mais uma garantia de segurança e mais tranquilidade.
+Faça da segurança um hábito e da pedalada verde um estilo de vida!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d308cd512c6236cf5f2d6b885b20c2d926bac5a56163c1792d4359932655d37.png)
+[Contexto 2](../../assets/originals/0ae4a9e5b59da3a128280fb157f8922232e2aee1e4a710567533d77cc997d600.png)
+
