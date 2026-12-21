@@ -6299,3 +6299,166 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/c896ddb88d18fa080216087221ce3a115cf5f291772e8008e04bf72f7350bd77.png)
 [Contexto 2](../../assets/originals/b63e745919331d1bb86f11551287536d5a0a6587d115de8c8c7d1bb33ec2e140.png)
 
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/e153926af4425cd9a75ea139dae41895c2ce91f2a9ef439d6b2fb1825bd55bd2.png)
+
+```text
+carlos, [2026.12.21 16:24]
+[ Foto ]
+
+edmar, [2026.12.21 16:24]
+me ajuda ai qual o final é premiado??
+
+Thailla, [2026.12.21 16:24]
+[ Foto ]
+
+Ladir, [2026.12.21 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b63e745919331d1bb86f11551287536d5a0a6587d115de8c8c7d1bb33ec2e140.png)
+[Contexto 2](../../assets/originals/e153926af4425cd9a75ea139dae41895c2ce91f2a9ef439d6b2fb1825bd55bd2.png)
+
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/62a12238da8e8985dad2588b8be9ab84a98f15c64e60d29888eb3c013611add4.png)
+
+```text
+carlos, [2026.12.21 16:24]
+[ Foto ]
+
+edmar, [2026.12.21 16:24]
+me ajuda ai qual o final é premiado??
+
+Thailla, [2026.12.21 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e153926af4425cd9a75ea139dae41895c2ce91f2a9ef439d6b2fb1825bd55bd2.png)
+[Contexto 2](../../assets/originals/62a12238da8e8985dad2588b8be9ab84a98f15c64e60d29888eb3c013611add4.png)
+
+## Bloco 279
+
+[Imagem de contexto](../../assets/originals/ad948e34ddf76dec3e3a4261c577e9f6e9baa5ed540899a58c60e7fb6f7f2bc7.png)
+
+```text
+Patrícia, [2026.12.21 16:23]
+0.88
+
+carlos, [2026.12.21 16:24]
+[ Foto ]
+
+edmar, [2026.12.21 16:24]
+me ajuda ai qual o final é premiado??
+
+Thailla, [2026.12.21 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abba154822bc0a4f734566b933d7b36766a85b98cd93aadf3cf5296784a85c86.png)
+[Contexto 2](../../assets/originals/ad948e34ddf76dec3e3a4261c577e9f6e9baa5ed540899a58c60e7fb6f7f2bc7.png)
+
+## Bloco 280
+
+[Imagem de contexto](../../assets/originals/e006a7095284fa20baddcf51d42ae317dc060f6923cbf7a9d8d131d69703281b.png)
+
+```text
+costa, [2026.12.21 16:23]
+[ Foto ]
+
+edmar, [2026.12.21 16:23]
+1.47
+
+Patrícia, [2026.12.21 16:23]
+0.88
+
+carlos, [2026.12.21 16:24]
+[ Foto ]
+
+edmar, [2026.12.21 16:24]
+me ajuda ai qual o final é premiado??
+
+Thailla, [2026.12.21 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad948e34ddf76dec3e3a4261c577e9f6e9baa5ed540899a58c60e7fb6f7f2bc7.png)
+[Contexto 2](../../assets/originals/e006a7095284fa20baddcf51d42ae317dc060f6923cbf7a9d8d131d69703281b.png)
+
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/534e6b36d49c05f6ada83eab9d287541e9c9683c1084f94ff533e00286d4ef2a.png)
+
+```text
+costa, [2026.12.21 16:23]
+[ Foto ]
+
+edmar, [2026.12.21 16:23]
+1.47
+
+Patrícia, [2026.12.21 16:23]
+0.88
+
+carlos, [2026.12.21 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e006a7095284fa20baddcf51d42ae317dc060f6923cbf7a9d8d131d69703281b.png)
+[Contexto 2](../../assets/originals/534e6b36d49c05f6ada83eab9d287541e9c9683c1084f94ff533e00286d4ef2a.png)
+
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/e6fad6d9d6105b5bb753ffa2ccab7d0aef1dc6fd91d50dfe2fe1f34a4e57bc2a.png)
+
+```text
+edmar, [2026.12.21 16:22]
+[ Foto ]
+
+costa, [2026.12.21 16:23]
+[ Foto ]
+
+edmar, [2026.12.21 16:23]
+1.47
+
+Patrícia, [2026.12.21 16:23]
+0.88
+
+carlos, [2026.12.21 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/534e6b36d49c05f6ada83eab9d287541e9c9683c1084f94ff533e00286d4ef2a.png)
+[Contexto 2](../../assets/originals/e6fad6d9d6105b5bb753ffa2ccab7d0aef1dc6fd91d50dfe2fe1f34a4e57bc2a.png)
+
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/f1a5b22c94ceaf3653b6ffe8cc666341c1a10466ef51e57bc03dd0d01b36da17.png)
+
+```text
+edmar, [2026.12.21 16:22]
+[ Foto ]
+
+costa, [2026.12.21 16:23]
+[ Foto ]
+
+edmar, [2026.12.21 16:23]
+1.47
+
+Patrícia, [2026.12.21 16:23]
+0.88
+
+carlos, [2026.12.21 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e6fad6d9d6105b5bb753ffa2ccab7d0aef1dc6fd91d50dfe2fe1f34a4e57bc2a.png)
+[Contexto 2](../../assets/originals/f1a5b22c94ceaf3653b6ffe8cc666341c1a10466ef51e57bc03dd0d01b36da17.png)
+

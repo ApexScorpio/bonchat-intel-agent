@@ -1,0 +1,105 @@
+{
+  "raw_text": "Patrícia, [2026.12.21 16:23]\r\n0.88\r\n\r\ncarlos, [2026.12.21 16:24]\r\n[ Foto ]\r\n\r\nedmar, [2026.12.21 16:24]\r\nme ajuda ai qual o final é premiado??\r\n\r\nThailla, [2026.12.21 16:24]\r\n[ Foto ]",
+  "raw_sha256": "c8cb82db41de40fdb9a4b08f5780d0fcdc3ec0c3865818e875fb49f6d43bfe54",
+  "native_headers": [
+    {
+      "author": "Patrícia",
+      "date": "2026-12-21",
+      "time": "16:23",
+      "offset": 0
+    },
+    {
+      "author": "carlos",
+      "date": "2026-12-21",
+      "time": "16:24",
+      "offset": 38
+    },
+    {
+      "author": "edmar",
+      "date": "2026-12-21",
+      "time": "16:24",
+      "offset": 78
+    },
+    {
+      "author": "Thailla",
+      "date": "2026-12-21",
+      "time": "16:24",
+      "offset": 146
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    616,
+    178
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:45:57.111986",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.2184844000730664,
+      "frame_hash": "cccc1a03d96f53ff5275b55888d56ef45ce4947d4a2898f465ea5b4ad2c7c121"
+    },
+    {
+      "count": 4,
+      "retained_before_extension": 3,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 2.5169378998689353,
+      "visible_controls_before": 3,
+      "selected_visible_before": 2,
+      "frame_hash": "a7fd6b73eebe1f26f15eac63179ddb1fa56633a24e3c6b43048382f6c9ddb34f",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.001256600022316,
+  "elapsed_seconds": 6.6722375000827014,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "bd76b1e0366fcdadafd583c78e053e75edb903bd9ef887c008bbec260c1773cb",
+    "after_sha256": "bd76b1e0366fcdadafd583c78e053e75edb903bd9ef887c008bbec260c1773cb"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "cccc1a03d96f53ff5275b55888d56ef45ce4947d4a2898f465ea5b4ad2c7c121",
+      "original_sha256": "abba154822bc0a4f734566b933d7b36766a85b98cd93aadf3cf5296784a85c86"
+    },
+    {
+      "frame_hash": "a7fd6b73eebe1f26f15eac63179ddb1fa56633a24e3c6b43048382f6c9ddb34f",
+      "original_sha256": "ad948e34ddf76dec3e3a4261c577e9f6e9baa5ed540899a58c60e7fb6f7f2bc7"
+    }
+  ],
+  "frame_hash": "a7fd6b73eebe1f26f15eac63179ddb1fa56633a24e3c6b43048382f6c9ddb34f",
+  "original_sha256": "ad948e34ddf76dec3e3a4261c577e9f6e9baa5ed540899a58c60e7fb6f7f2bc7",
+  "scan_key": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "block_id": "2ff328c2ae33bcbb6d9957a2d5074c6baa24512620cd5ba3c59054554c80ce43",
+  "context_images": [
+    {
+      "frame_hash": "cccc1a03d96f53ff5275b55888d56ef45ce4947d4a2898f465ea5b4ad2c7c121",
+      "original_sha256": "abba154822bc0a4f734566b933d7b36766a85b98cd93aadf3cf5296784a85c86",
+      "image": "knowledge_base/assets/originals/abba154822bc0a4f734566b933d7b36766a85b98cd93aadf3cf5296784a85c86.png"
+    },
+    {
+      "frame_hash": "a7fd6b73eebe1f26f15eac63179ddb1fa56633a24e3c6b43048382f6c9ddb34f",
+      "original_sha256": "ad948e34ddf76dec3e3a4261c577e9f6e9baa5ed540899a58c60e7fb6f7f2bc7",
+      "image": "knowledge_base/assets/originals/ad948e34ddf76dec3e3a4261c577e9f6e9baa5ed540899a58c60e7fb6f7f2bc7.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/ad948e34ddf76dec3e3a4261c577e9f6e9baa5ed540899a58c60e7fb6f7f2bc7.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,99 @@
+{
+  "raw_text": "carlos, [2026.12.21 16:24]\r\n[ Foto ]\r\n\r\nedmar, [2026.12.21 16:24]\r\nme ajuda ai qual o final é premiado??\r\n\r\nThailla, [2026.12.21 16:24]\r\n[ Foto ]",
+  "raw_sha256": "7c5ff0432a1f9d7a06b33e0b731f5d629a6b3bc0665d00170ec5e790556005db",
+  "native_headers": [
+    {
+      "author": "carlos",
+      "date": "2026-12-21",
+      "time": "16:24",
+      "offset": 0
+    },
+    {
+      "author": "edmar",
+      "date": "2026-12-21",
+      "time": "16:24",
+      "offset": 40
+    },
+    {
+      "author": "Thailla",
+      "date": "2026-12-21",
+      "time": "16:24",
+      "offset": 108
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    571,
+    539
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:45:48.348673",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.193179100053385,
+      "frame_hash": "ede075fcd0c0fe5e5a6029d3f00c8bd3a6cda2096cafd7dfde94297d3bfd323b"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 3,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 1.8407221999950707,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "63a157f7db3022d0794b7994ae93e211b93248b90cc0059dac7667041e6dc2b0",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.8455405000131577,
+  "elapsed_seconds": 6.587232399964705,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "ac42fcaf9e1cfa86dc00759bb75b919680390df6fc877faf8b23a5e97f07cf42",
+    "after_sha256": "ac42fcaf9e1cfa86dc00759bb75b919680390df6fc877faf8b23a5e97f07cf42"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "ede075fcd0c0fe5e5a6029d3f00c8bd3a6cda2096cafd7dfde94297d3bfd323b",
+      "original_sha256": "e153926af4425cd9a75ea139dae41895c2ce91f2a9ef439d6b2fb1825bd55bd2"
+    },
+    {
+      "frame_hash": "63a157f7db3022d0794b7994ae93e211b93248b90cc0059dac7667041e6dc2b0",
+      "original_sha256": "62a12238da8e8985dad2588b8be9ab84a98f15c64e60d29888eb3c013611add4"
+    }
+  ],
+  "frame_hash": "63a157f7db3022d0794b7994ae93e211b93248b90cc0059dac7667041e6dc2b0",
+  "original_sha256": "62a12238da8e8985dad2588b8be9ab84a98f15c64e60d29888eb3c013611add4",
+  "scan_key": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "block_id": "841f3674dcf9e3b1b0de730ce2fcd112c471db308a16c9db97a0b679d27fae62",
+  "context_images": [
+    {
+      "frame_hash": "ede075fcd0c0fe5e5a6029d3f00c8bd3a6cda2096cafd7dfde94297d3bfd323b",
+      "original_sha256": "e153926af4425cd9a75ea139dae41895c2ce91f2a9ef439d6b2fb1825bd55bd2",
+      "image": "knowledge_base/assets/originals/e153926af4425cd9a75ea139dae41895c2ce91f2a9ef439d6b2fb1825bd55bd2.png"
+    },
+    {
+      "frame_hash": "63a157f7db3022d0794b7994ae93e211b93248b90cc0059dac7667041e6dc2b0",
+      "original_sha256": "62a12238da8e8985dad2588b8be9ab84a98f15c64e60d29888eb3c013611add4",
+      "image": "knowledge_base/assets/originals/62a12238da8e8985dad2588b8be9ab84a98f15c64e60d29888eb3c013611add4.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/62a12238da8e8985dad2588b8be9ab84a98f15c64e60d29888eb3c013611add4.png",
+  "context_image_kind": "conversation_screenshot"
+}
