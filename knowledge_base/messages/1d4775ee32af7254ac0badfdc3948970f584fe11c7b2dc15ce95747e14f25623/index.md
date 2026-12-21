@@ -4708,3 +4708,202 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dcc38c74c7583fbb27dfbd408d353a26046b02c6b37d324343a0c8a630b41bbd.png)
 [Contexto 8](../../assets/originals/d16b28bc5e1417380c3468ba0d85d48c9c5d473be4c48e465111df661a488731.png)
 
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/1ddba0de883271f09b4f7ca4072c799353bb2a2a41ad9071dd03193c4a225791.png)
+
+```text
+Sílvia Diogo, [2026.12.20 20:58]
+Não se esqueçam, atenção às indicações que a Márcia dá.
+E a como é para escrever o número a escolher para este ser válido.
+E mais uma coisa se o número que escolherem ser escolhido por outro parceiro, por favor avisar este para escolher outro.
+Boa sorte a todos 🍀
+
+Marlon BRASIL, [2026.12.20 20:58]
+Bora bora
+
+Albertino Costa, [2026.12.20 20:58]
+Boa noite
+
+Suely Domingues, [2026.12.20 20:58]
+Boa noite
+
+Gabriel Lucas, [2026.12.20 20:58]
+Boa noite
+
+Olga, [2026.12.20 20:59]
+Boa noite a todos
+
+Marta Domingos, [2026.12.20 20:59]
+[ Foto ]
+
+Victor Bruno, [2026.12.20 20:59]
+Boa noite
+
+maria quintinhas, [2026.12.20 20:59]
+boa noite
+
+Costa, [2026.12.20 20:59]
+Boa noite
+
+Sónia Santos, [2026.12.20 20:59]
+boa noite
+
+Daisy, [2026.12.20 20:59]
+👋🏻
+
+Patrício, [2026.12.20 20:59]
+Boa noite
+
+Ketiene, [2026.12.20 20:59]
+boa noite
+
+Fábio, [2026.12.20 20:59]
+Ola a todos
+
+Marcia, [2026.12.20 20:59]
+Boa noite
+
+Diogo Castanheira, [2026.12.20 21:00]
+oi
+
+Neuza Alexandra, [2026.12.20 21:00]
+presente
+
+Relíquia Tioló, [2026.12.20 21:00]
+Olá boa noite!!
+
+Jorgedias, [2026.12.20 21:00]
+boa noite
+
+Sandra sousa, [2026.12.20 21:00]
+muito rápido para ver os números que já foi colocados
+
+Rafael, [2026.12.20 21:00]
+Boa noite
+
+Fernanda, [2026.12.20 21:00]
+Boa noite
+
+eduarda, [2026.12.20 21:00]
+boa noite
+
+borges, [2026.12.20 21:00]
+[ Arquivo : IMG_7659.mov ]
+
+Santos, [2026.12.20 21:00]
+boa noite
+
+Ligia, [2026.12.20 21:00]
+boa noite pessoal
+
+Bruno Silva, [2026.12.20 21:00]
+👍
+
+João Olívio, [2026.12.20 21:00]
+boa noite
+
+Aliona, [2026.12.20 21:00]
+Boa noite pessoal
+
+Bruno Silva, [2026.12.20 21:00]
+olá
+
+Sílvia Diogo, [2026.12.20 21:00]
+Não se esqueçam, atenção às indicações que a Márcia dá.
+E a como é para escrever o número a escolher para este ser válido.
+E mais uma coisa se o número que escolherem ser escolhido por outro parceiro, por favor avisar este para escolher outro.
+Boa sorte a todos 🍀
+
+Diogo Castanheira, [2026.12.20 21:00]
+oi
+
+cintia cortes, [2026.12.20 21:00]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d16b28bc5e1417380c3468ba0d85d48c9c5d473be4c48e465111df661a488731.png)
+[Contexto 2](../../assets/originals/765453750c3c94bfaf30b0f04c383b130371712bab5a5dcac82973f4dfa6abb9.png)
+[Contexto 3](../../assets/originals/a8003d4cedb4146661bb22c3488feca4528d754741b090b3c20e49747f209063.png)
+[Contexto 4](../../assets/originals/b3ef5ccf955c08801203ca1a2b9ee91e22936da9aaac3860b3f2327b554236ca.png)
+[Contexto 5](../../assets/originals/399bca9f3541163e2163a5ac538731696a9424c31e777c748c01c59ebc3e7283.png)
+[Contexto 6](../../assets/originals/6c219c36874ab752f31aaa0f436a31567431f0afe1a5ffc5f4d5e03b60af79f5.png)
+[Contexto 7](../../assets/originals/f0b3bb796899c81eaff21fe6e6e2ace7e659164377cdaf43ec3a680fca595c2f.png)
+[Contexto 8](../../assets/originals/1ddba0de883271f09b4f7ca4072c799353bb2a2a41ad9071dd03193c4a225791.png)
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/a56152215535f478147b9250d9b1a1d78517db3694ee1e450b7defa988457dbf.png)
+
+```text
+João Batista, [2026.12.20 20:58]
+🙏🏼👍👍👍👍👍
+
+TIMI, [2026.12.20 20:58]
+[ Foto ]
+
+TIMI, [2026.12.20 20:58]
+⏳ Contagem decrescente da campanha de benefícios: restam 3 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Ilto, [2026.12.20 20:58]
+presente TIMI
+
+Eva Horta, [2026.12.20 20:58]
+boa noite
+
+Marlon BRASIL, [2026.12.20 20:58]
+Boa noite parceiros Timi
+
+Vera, [2026.12.20 20:58]
+boa noite 😊
+
+Bruno Ferreira, [2026.12.20 20:58]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.20 20:58]
+presente para reunião
+
+Sílvia Diogo, [2026.12.20 20:58]
+Não se esqueçam, atenção às indicações que a Márcia dá.
+E a como é para escrever o número a escolher para este ser válido.
+E mais uma coisa se o número que escolherem ser escolhido por outro parceiro, por favor avisar este para escolher outro.
+Boa sorte a todos 🍀
+
+Marlon BRASIL, [2026.12.20 20:58]
+Bora bora
+
+Albertino Costa, [2026.12.20 20:58]
+Boa noite
+
+Suely Domingues, [2026.12.20 20:58]
+Boa noite
+
+Gabriel Lucas, [2026.12.20 20:58]
+Boa noite
+
+Olga, [2026.12.20 20:59]
+Boa noite a todos
+
+Marta Domingos, [2026.12.20 20:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ddba0de883271f09b4f7ca4072c799353bb2a2a41ad9071dd03193c4a225791.png)
+[Contexto 2](../../assets/originals/4236cb0a8b41ea32aa26e0d3cadd49cba8e028ee86930d532755d5cb87c17e4a.png)
+[Contexto 3](../../assets/originals/da42a7dc2ffedb450b17fb1f9a3150cf835a41ac10881ecafe25cd437a6791cc.png)
+[Contexto 4](../../assets/originals/b5799d6adf6b31d0a6c778daf5196e306f4a6ec3587e1b4ec4334d6824844d81.png)
+[Contexto 5](../../assets/originals/c881286f308dafffe592f3b096b9e704d64f3acfffaa769b527010d79ed39358.png)
+[Contexto 6](../../assets/originals/96fbbff9850277033369b03447ec24b389660891d54b752c9a86d9301493f4c4.png)
+[Contexto 7](../../assets/originals/0a7c9408b6f387abe685e0d19684a611367963b64c58a0f0d95b75bab709361d.png)
+[Contexto 8](../../assets/originals/a56152215535f478147b9250d9b1a1d78517db3694ee1e450b7defa988457dbf.png)
+
