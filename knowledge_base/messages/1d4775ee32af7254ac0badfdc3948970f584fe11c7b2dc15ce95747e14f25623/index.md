@@ -5550,3 +5550,92 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/06402d05884082b9f9aa8b4b1201a0e484caaa676c0752effa3a5caec21a719c.png)
 [Contexto 9](../../assets/originals/b6de885fc734da1b4a39fa6656919635dcac8095e8c63a6ffa2d0b051d7a32af.png)
 
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/92398104201e8da0ba0fa679135add46ba1e3c68b6037619cceb1534d7c6f83a.png)
+
+```text
+TIMI, [2026.12.20 19:48]
+[ Foto ]
+
+TIMI, [2026.12.20 19:48]
+[ Foto ]
+
+TIMI, [2026.12.20 19:48]
+[ Foto ]
+
+TIMI, [2026.12.20 19:48]
+[ Foto ]
+
+TIMI, [2026.12.20 19:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6de885fc734da1b4a39fa6656919635dcac8095e8c63a6ffa2d0b051d7a32af.png)
+[Contexto 2](../../assets/originals/1054f6f37de0a409f16a8fad61aff82650ab24ca11dbeec0a05063651c462394.png)
+[Contexto 3](../../assets/originals/6fdcb2b5bf64b58e32fda72539d1d153dabbcd255c2c4981272f74992eb291dc.png)
+[Contexto 4](../../assets/originals/3e2be78b1070c0979f35ff92985c6050ad7f7cbbad359cfc2c9757bf28a55482.png)
+[Contexto 5](../../assets/originals/21804f5a27f3b4271d943c654da5febd833520372e1e1e9cae85cf8adb662217.png)
+[Contexto 6](../../assets/originals/b150bb06a414813abfebfac147a0d9a917738ebbaab90547288646f7175b9b42.png)
+[Contexto 7](../../assets/originals/2204579daeadd93b52f2a5d40940b547617fcd2b66e7b3ec9c9085ccaaa00f0f.png)
+[Contexto 8](../../assets/originals/92398104201e8da0ba0fa679135add46ba1e3c68b6037619cceb1534d7c6f83a.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/49df39f91b35aabea51a867bfecf067f5c467a59629002e8de71961e74d24dcb.png)
+
+```text
+TIMI, [2026.12.20 19:46]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:46]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:46]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:46]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:46]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:46]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:46]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:46]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:46]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:46]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+TIMI, [2026.12.20 19:48]
+[ Foto ]
+
+TIMI, [2026.12.20 19:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/35a2ae72a0b5fbc1c2c7b0663395df1c3bd164a888b6b83c5e210d0ad9aabd2a.png)
+[Contexto 2](../../assets/originals/d761b7d095d4daffaf90e654efb071b6e0a9c0274ceab3755a8b3c5c64c89e8e.png)
+[Contexto 3](../../assets/originals/e6b7ac8f791c52751d0fbbbc01aebffbccd52df052880c96334d662e5850928e.png)
+[Contexto 4](../../assets/originals/63e2fbfb32891bb7c64603c87338b83bbaa38a5f44a696582f6d67d0732ce6cd.png)
+[Contexto 5](../../assets/originals/98c9e83273c14af2c37050ca358cca8f64bc912e91baf1751cf88236e9cf7ef1.png)
+[Contexto 6](../../assets/originals/0dabc0d9ee0528b71abcb4f1a397e00715049c5c57eb2a21257ee51180c0f80b.png)
+[Contexto 7](../../assets/originals/2c64ee8eb71932025bce7e1a38590d0631f517c4428c34e62381d20fc4ba409f.png)
+[Contexto 8](../../assets/originals/49df39f91b35aabea51a867bfecf067f5c467a59629002e8de71961e74d24dcb.png)
+
