@@ -11513,3 +11513,371 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/0d308cd512c6236cf5f2d6b885b20c2d926bac5a56163c1792d4359932655d37.png)
 [Contexto 2](../../assets/originals/0ae4a9e5b59da3a128280fb157f8922232e2aee1e4a710567533d77cc997d600.png)
 
+## Bloco 491
+
+[Imagem de contexto](../../assets/originals/1c7d9a85027b2b79c025fc9228e14b019fb96c5c96fa54d87eeeedf11be2758a.png)
+
+```text
+Frank, [2026.12.21 16:05]
+45 usdt
+
+Pedro, [2026.12.21 16:06]
+si.m
+
+TIMI, [2026.12.21 16:06]
+Todos são muito inteligentes.
+Os parceiros comuns gastam 100 USDT e, ao fim de 3 dias, podem receber o capital de 100 USDT + 25 USDT de rendimento, num total de 125 USDT.
+
+TIMI, [2026.12.21 16:06]
+Os agentes gastam 100 USDT e, ao fim de 3 dias, podem receber o capital de 100 USDT + 45 USDT de rendimento, num total de 145 USDT.
+
+TIMI, [2026.12.21 16:06]
+Restam três períodos de abertura para esta campanha do pacote de boas-vindas (hora de Portugal):
+21 de dezembro: 20h00—21h00
+22 de dezembro: 12h00—13h00
+22 de dezembro: 20h00—21h00
+
+TIMI, [2026.12.21 16:06]
+Cada período abre 200 vagas de compra. Quando as vagas forem preenchidas, a ronda termina. Por isso, todos os dias há muitos parceiros a dizer que não conseguiram comprar; por essa razão, o administrador da loja TIMI tem sempre lembrado a todos que devem depositar antecipadamente fundos suficientes, para que, quando o período de compra começar, seja muito fácil concluir a compra com sucesso.
+
+TIMI, [2026.12.21 16:08]
+Se ainda há parceiros que não compraram o pacote de boas-vindas da loja TIMI, após o fim da interação podem todos contactar o vosso referenciador ou o vosso gestor e depositar 100 USDT na vossa conta TIMI.
+
+TIMI, [2026.12.21 16:08]
+——————————————————————
+————————————————————————————————
+
+TIMI, [2026.12.21 16:08]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ae4a9e5b59da3a128280fb157f8922232e2aee1e4a710567533d77cc997d600.png)
+[Contexto 2](../../assets/originals/1c7d9a85027b2b79c025fc9228e14b019fb96c5c96fa54d87eeeedf11be2758a.png)
+
+## Bloco 492
+
+[Imagem de contexto](../../assets/originals/e2fa16e5944373041a01a99ad1ea7f6ed884993eec784c216c9d57ff4c2c6404.png)
+
+```text
+Sue, [2026.12.21 16:05]
+sim
+
+tinoco, [2026.12.21 16:05]
+Redimento maior um para o outro
+
+E Neto, [2026.12.21 16:05]
+sim
+
+Jessica, [2026.12.21 16:05]
+sim
+
+iris, [2026.12.21 16:05]
+maior rendimento  para quem é agente
+
+Frank, [2026.12.21 16:05]
+45 usdt
+
+Pedro, [2026.12.21 16:06]
+si.m
+
+TIMI, [2026.12.21 16:06]
+Todos são muito inteligentes.
+Os parceiros comuns gastam 100 USDT e, ao fim de 3 dias, podem receber o capital de 100 USDT + 25 USDT de rendimento, num total de 125 USDT.
+
+TIMI, [2026.12.21 16:06]
+Os agentes gastam 100 USDT e, ao fim de 3 dias, podem receber o capital de 100 USDT + 45 USDT de rendimento, num total de 145 USDT.
+
+TIMI, [2026.12.21 16:06]
+Restam três períodos de abertura para esta campanha do pacote de boas-vindas (hora de Portugal):
+21 de dezembro: 20h00—21h00
+22 de dezembro: 12h00—13h00
+22 de dezembro: 20h00—21h00
+
+TIMI, [2026.12.21 16:06]
+Cada período abre 200 vagas de compra. Quando as vagas forem preenchidas, a ronda termina. Por isso, todos os dias há muitos parceiros a dizer que não conseguiram comprar; por essa razão, o administrador da loja TIMI tem sempre lembrado a todos que devem depositar antecipadamente fundos suficientes, para que, quando o período de compra começar, seja muito fácil concluir a compra com sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c7d9a85027b2b79c025fc9228e14b019fb96c5c96fa54d87eeeedf11be2758a.png)
+[Contexto 2](../../assets/originals/e2fa16e5944373041a01a99ad1ea7f6ed884993eec784c216c9d57ff4c2c6404.png)
+
+## Bloco 493
+
+[Imagem de contexto](../../assets/originals/41fd8fac997c351c656e43c9446285c040dc80c5d3fe612ec03e8822345a7cb6.png)
+
+```text
+PROSPERA, [2026.12.21 16:05]
+Sim
+
+Nicoly, [2026.12.21 16:05]
+sim
+
+vera, [2026.12.21 16:05]
+sim
+
+Silva, [2026.12.21 16:05]
+sim
+
+Azorianguy, [2026.12.21 16:05]
+sim
+
+Sue, [2026.12.21 16:05]
+sim
+
+tinoco, [2026.12.21 16:05]
+Redimento maior um para o outro
+
+E Neto, [2026.12.21 16:05]
+sim
+
+Jessica, [2026.12.21 16:05]
+sim
+
+iris, [2026.12.21 16:05]
+maior rendimento  para quem é agente
+
+Frank, [2026.12.21 16:05]
+45 usdt
+
+Pedro, [2026.12.21 16:06]
+si.m
+
+TIMI, [2026.12.21 16:06]
+Todos são muito inteligentes.
+Os parceiros comuns gastam 100 USDT e, ao fim de 3 dias, podem receber o capital de 100 USDT + 25 USDT de rendimento, num total de 125 USDT.
+
+TIMI, [2026.12.21 16:06]
+Os agentes gastam 100 USDT e, ao fim de 3 dias, podem receber o capital de 100 USDT + 45 USDT de rendimento, num total de 145 USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e2fa16e5944373041a01a99ad1ea7f6ed884993eec784c216c9d57ff4c2c6404.png)
+[Contexto 2](../../assets/originals/41fd8fac997c351c656e43c9446285c040dc80c5d3fe612ec03e8822345a7cb6.png)
+
+## Bloco 494
+
+[Imagem de contexto](../../assets/originals/a4acb02bac572b893460d7dc65f3af9c4e3c6664c89ddeb058e6c09f07fe2c5c.png)
+
+```text
+Manoel, [2026.12.21 16:05]
+Não
+
+Iulian ghet, [2026.12.21 16:05]
+parceiros comum ganaha 20
+e agente 40
+bomus
+
+Hugo Costa, [2026.12.21 16:05]
+sim
+
+Alisya, [2026.12.21 16:05]
+Sim
+
+Patrícia, [2026.12.21 16:05]
+sim
+
+PROSPERA, [2026.12.21 16:05]
+Sim
+
+Nicoly, [2026.12.21 16:05]
+sim
+
+vera, [2026.12.21 16:05]
+sim
+
+Silva, [2026.12.21 16:05]
+sim
+
+Azorianguy, [2026.12.21 16:05]
+sim
+
+Sue, [2026.12.21 16:05]
+sim
+
+tinoco, [2026.12.21 16:05]
+Redimento maior um para o outro
+
+E Neto, [2026.12.21 16:05]
+sim
+
+Jessica, [2026.12.21 16:05]
+sim
+
+iris, [2026.12.21 16:05]
+maior rendimento  para quem é agente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/41fd8fac997c351c656e43c9446285c040dc80c5d3fe612ec03e8822345a7cb6.png)
+[Contexto 2](../../assets/originals/a4acb02bac572b893460d7dc65f3af9c4e3c6664c89ddeb058e6c09f07fe2c5c.png)
+
+## Bloco 495
+
+[Imagem de contexto](../../assets/originals/f769eaa84eaab2dcecd611596ec719fc5f95260adf47eed1a54a2258210b806c.png)
+
+```text
+Mara, [2026.12.21 16:05]
+Sim
+
+Gouveia, [2026.12.21 16:05]
+sim
+
+Jessé, [2026.12.21 16:05]
+sim
+
+Alexandra Salvador, [2026.12.21 16:05]
+sim
+
+Josi, [2026.12.21 16:05]
+simmsim
+
+Manoel, [2026.12.21 16:05]
+Não
+
+Iulian ghet, [2026.12.21 16:05]
+parceiros comum ganaha 20
+e agente 40
+bomus
+
+Hugo Costa, [2026.12.21 16:05]
+sim
+
+Alisya, [2026.12.21 16:05]
+Sim
+
+Patrícia, [2026.12.21 16:05]
+sim
+
+PROSPERA, [2026.12.21 16:05]
+Sim
+
+Nicoly, [2026.12.21 16:05]
+sim
+
+vera, [2026.12.21 16:05]
+sim
+
+Silva, [2026.12.21 16:05]
+sim
+
+Azorianguy, [2026.12.21 16:05]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b747aa97aeb090291ebacd54b07ac741da4b31558731f71082f20dee41634409.png)
+[Contexto 2](../../assets/originals/f769eaa84eaab2dcecd611596ec719fc5f95260adf47eed1a54a2258210b806c.png)
+
+## Bloco 496
+
+[Imagem de contexto](../../assets/originals/67e9d807d0b08b42a60b46a34c27bf6eb5fcecbe554fd0077fe97fcadf4f6092.png)
+
+```text
+Juvenil, [2026.12.21 16:05]
+claro
+
+Simoes1974, [2026.12.21 16:05]
+Os agentes recebem um rendimento maior
+
+Diana carla, [2026.12.21 16:05]
+sim
+
+Lucília, [2026.12.21 16:05]
+sy
+
+ismael, [2026.12.21 16:05]
+agente te rendimento maior
+
+Mara, [2026.12.21 16:05]
+Sim
+
+Gouveia, [2026.12.21 16:05]
+sim
+
+Jessé, [2026.12.21 16:05]
+sim
+
+Alexandra Salvador, [2026.12.21 16:05]
+sim
+
+Josi, [2026.12.21 16:05]
+simmsim
+
+Manoel, [2026.12.21 16:05]
+Não
+
+Iulian ghet, [2026.12.21 16:05]
+parceiros comum ganaha 20
+e agente 40
+bomus
+
+Hugo Costa, [2026.12.21 16:05]
+sim
+
+Alisya, [2026.12.21 16:05]
+Sim
+
+Patrícia, [2026.12.21 16:05]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f769eaa84eaab2dcecd611596ec719fc5f95260adf47eed1a54a2258210b806c.png)
+[Contexto 2](../../assets/originals/67e9d807d0b08b42a60b46a34c27bf6eb5fcecbe554fd0077fe97fcadf4f6092.png)
+
+## Bloco 497
+
+[Imagem de contexto](../../assets/originals/5581bbeb25ffed535101b3652ad2812fbfcc126f227c4d939ffc53fcdeb6fa88.png)
+
+```text
+Santos, [2026.12.21 16:05]
+mais rendimentos o agente
+
+Dennis Adones, [2026.12.21 16:05]
+Sim
+
+Ray, [2026.12.21 16:05]
+diferença no percentual de retorno
+
+Fénix Infinity, [2026.12.21 16:05]
+O rendimento é diferente
+
+manoel, [2026.12.21 16:05]
+Sim
+
+Juvenil, [2026.12.21 16:05]
+claro
+
+Simoes1974, [2026.12.21 16:05]
+Os agentes recebem um rendimento maior
+
+Diana carla, [2026.12.21 16:05]
+sim
+
+Lucília, [2026.12.21 16:05]
+sy
+
+ismael, [2026.12.21 16:05]
+agente te rendimento maior
+
+Mara, [2026.12.21 16:05]
+Sim
+
+Gouveia, [2026.12.21 16:05]
+sim
+
+Jessé, [2026.12.21 16:05]
+sim
+
+Alexandra Salvador, [2026.12.21 16:05]
+sim
+
+Josi, [2026.12.21 16:05]
+simmsim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9a9880fe24b76f372fb5e2d82d99d9405b42cf2f9b88729bb797078b13d9226c.png)
+[Contexto 2](../../assets/originals/5581bbeb25ffed535101b3652ad2812fbfcc126f227c4d939ffc53fcdeb6fa88.png)
+
