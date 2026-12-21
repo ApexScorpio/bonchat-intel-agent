@@ -13592,3 +13592,203 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/303c23af52b2a8a5e601841037bcad4f96460b65ed7a21b367d6c20b7f470565.png)
 [Contexto 2](../../assets/originals/66a507e6f697a87a7e79ae25695adbe17db5a134f747c33ec6b621a39bb04a36.png)
 
+## Bloco 555
+
+[Imagem de contexto](../../assets/originals/57c7ae32cdb775adfa401263fb339c19992afcb1a5109bab90a13cc0fb32886a.png)
+
+```text
+gela, [2026.12.21 15:35]
+Olá a todos, sou a gela. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Olivia, [2026.12.21 15:36]
+[ Foto ]
+
+miss, [2026.12.21 15:40]
+Pretendo à noite ajudar outro membro meu a comprar mais um pacote de boas-vindas
+
+TIMI--NO.08, [2026.12.21 15:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c1c234255211d91a0fb4650c3c1998da23a9f25cb62c2eb84f43468e4006104.png)
+[Contexto 2](../../assets/originals/57c7ae32cdb775adfa401263fb339c19992afcb1a5109bab90a13cc0fb32886a.png)
+
+## Bloco 556
+
+[Imagem de contexto](../../assets/originals/070410c997ac8aee654a7c910c98def2a011a780a05b17e581a5e0fa80eb9c3c.png)
+
+```text
+gela, [2026.12.21 15:33]
+[ Foto ]
+
+gela, [2026.12.21 15:35]
+Olá a todos, sou a gela. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Olivia, [2026.12.21 15:36]
+[ Foto ]
+
+miss, [2026.12.21 15:40]
+Pretendo à noite ajudar outro membro meu a comprar mais um pacote de boas-vindas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d2a26d82dc47af5ce60c5a11f7dd8ac384dbaa931bc6c5430de2174599cfea2b.png)
+[Contexto 2](../../assets/originals/070410c997ac8aee654a7c910c98def2a011a780a05b17e581a5e0fa80eb9c3c.png)
+
+## Bloco 557
+
+[Imagem de contexto](../../assets/originals/3b585c12502b748a00965308acfc07576ce0ab3346dacc45d916af4317cc7e40.png)
+
+```text
+gela, [2026.12.21 15:33]
+[ Foto ]
+
+gela, [2026.12.21 15:35]
+Olá a todos, sou a gela. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Olivia, [2026.12.21 15:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/070410c997ac8aee654a7c910c98def2a011a780a05b17e581a5e0fa80eb9c3c.png)
+[Contexto 2](../../assets/originals/3b585c12502b748a00965308acfc07576ce0ab3346dacc45d916af4317cc7e40.png)
+
+## Bloco 558
+
+[Imagem de contexto](../../assets/originals/a888ccbb99381a8fc0250c0ae36f22d44528c252de4a80da6e3c8a00b6eeff74.png)
+
+```text
+gela, [2026.12.21 15:33]
+[ Foto ]
+
+gela, [2026.12.21 15:33]
+[ Foto ]
+
+gela, [2026.12.21 15:35]
+Olá a todos, sou a gela. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Olivia, [2026.12.21 15:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b585c12502b748a00965308acfc07576ce0ab3346dacc45d916af4317cc7e40.png)
+[Contexto 2](../../assets/originals/a888ccbb99381a8fc0250c0ae36f22d44528c252de4a80da6e3c8a00b6eeff74.png)
+
+## Bloco 559
+
+[Imagem de contexto](../../assets/originals/d9dd82cad476819ca02ae69be81250ed1d5b50f3eb0a4659d848c3b2810b707b.png)
+
+```text
+gela, [2026.12.21 15:33]
+[ Foto ]
+
+gela, [2026.12.21 15:33]
+[ Foto ]
+
+gela, [2026.12.21 15:35]
+Olá a todos, sou a gela. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/34cb794894b98f76a207b460b8117bd1dbea7d2f1b3cd2b61bfa664d22cd28ed.png)
+[Contexto 2](../../assets/originals/d9dd82cad476819ca02ae69be81250ed1d5b50f3eb0a4659d848c3b2810b707b.png)
+
+## Bloco 560
+
+[Imagem de contexto](../../assets/originals/3e091dfa5cd6b1879fabd065704c55de99f09af4d8851a83dcadae3dc295d28c.png)
+
+```text
+TIMI, [2026.12.21 15:30]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+arycm, [2026.12.21 15:33]
+Olehhh 💫🥳
+
+gela, [2026.12.21 15:33]
+[ Foto ]
+
+gela, [2026.12.21 15:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d9dd82cad476819ca02ae69be81250ed1d5b50f3eb0a4659d848c3b2810b707b.png)
+[Contexto 2](../../assets/originals/3e091dfa5cd6b1879fabd065704c55de99f09af4d8851a83dcadae3dc295d28c.png)
+
+## Bloco 561
+
+[Imagem de contexto](../../assets/originals/51f25f85af787e5604b9584e2ef8d001910e7b4faae945ef920f7d280a12df06.png)
+
+```text
+TIMI, [2026.12.21 15:30]
+[ Vídeo ]
+
+TIMI, [2026.12.21 15:30]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+arycm, [2026.12.21 15:33]
+Olehhh 💫🥳
+
+gela, [2026.12.21 15:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e091dfa5cd6b1879fabd065704c55de99f09af4d8851a83dcadae3dc295d28c.png)
+[Contexto 2](../../assets/originals/51f25f85af787e5604b9584e2ef8d001910e7b4faae945ef920f7d280a12df06.png)
+
