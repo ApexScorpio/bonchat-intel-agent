@@ -2132,3 +2132,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ea3bdba2c229d34ab58add66bd2bbc1f564aa77868bd817251e61f15d3792d5b.png)
 [Contexto 8](../../assets/originals/de95794bb5bd34fb0ac2551387d668f7a13288a98f47de042e94dad470c2f981.png)
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/8762c2043484825a4e27194af9344fbb203de038e085c5011d503ac194889912.png)
+
+```text
+YARA VARELA, [2026.12.20 21:25]
+boa noite
+
+MORETTO, [2026.12.20 21:25]
+Vc trocou nos pontos?
+
+Lim10H, [2026.12.20 21:26]
+👏👏👏
+
+MORETTO, [2026.12.20 21:26]
+Parabéns seja Ben vinda
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de95794bb5bd34fb0ac2551387d668f7a13288a98f47de042e94dad470c2f981.png)
+[Contexto 2](../../assets/originals/b9e12b76a33c23982296051e31486ef10fec813fc11d898a1155b60172e32ff5.png)
+[Contexto 3](../../assets/originals/5d72881c6b2b340196693797bf0cd0b6b81b94f5a1030a7d3815a9036a19a98a.png)
+[Contexto 4](../../assets/originals/14ef4f9fff6e0de365ade6bba7c5180c75be519d8cd4875871ffece9c10e2e3f.png)
+[Contexto 5](../../assets/originals/a219d73e229f398e938fb0dbcb27c3997492c67279c8a9696f59b3fcf76afe15.png)
+[Contexto 6](../../assets/originals/7eb62bc2d6766cec62677c5cdb65e08231f0a7d9cdd3c3a5099d071ece6b5f2a.png)
+[Contexto 7](../../assets/originals/89a8d88e3f88fcdae2b95d6d3bff049bc207084d03f4c93f562735a3e2408b26.png)
+[Contexto 8](../../assets/originals/8762c2043484825a4e27194af9344fbb203de038e085c5011d503ac194889912.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/dc1faba394950778e0f4ce1a715c88ce1d8247e3974b5733a6d523782f2829d6.png)
+
+```text
+Sílvia Diogo, [2026.12.20 21:24]
+sim escreveste a seguir bem mas antes de escreveres bem veio o outro parceiro e escreveu o número bem primeiro.
+peço desculpa mas ele escreveu primeiro
+
+Lopes, [2026.12.20 21:24]
+bom natal...
+
+maria quintinhas, [2026.12.20 21:24]
+😅😅😅😅😂😂😂
+
+Joao Ursu, [2026.12.20 21:24]
+posu ver a ora
+⁰
+
+Lucas, [2026.12.20 21:24]
+ativo ativo feliz natal
+
+Henriques Ferreira, [2026.12.20 21:24]
+tenho às minhas dúvidas mas tudo bem.......
+
+maria quintinhas, [2026.12.20 21:25]
+a te a manhã
+
+Brice Cunha, [2026.12.20 21:25]
+Timi015
+
+jhordan, [2026.12.20 21:25]
+Bom natal
+
+Lana, [2026.12.20 21:25]
+João Úrsula primeiro 099
+
+Paula, [2026.12.20 21:25]
+[ Foto ]
+
+Paula, [2026.12.20 21:25]
+[ Foto ]
+
+Andrea Bispo, [2026.12.20 21:25]
+Parabéns aos vencedores e obrigada Márcia e Silva,  Aline,  Raquel. 
+Bom fim de semana para todos e votos de excelente semana amanhã. 🙏🫡
+
+Sandra sousa, [2026.12.20 21:25]
+já acabou por hoje
+
+Avelina Cobn8, [2026.12.20 21:25]
+olá boa noite  so nova no timi
+
+YARA VARELA, [2026.12.20 21:25]
+boa noite
+
+MORETTO, [2026.12.20 21:25]
+Vc trocou nos pontos?
+
+Lim10H, [2026.12.20 21:26]
+👏👏👏
+
+MORETTO, [2026.12.20 21:26]
+Parabéns seja Ben vinda
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8762c2043484825a4e27194af9344fbb203de038e085c5011d503ac194889912.png)
+[Contexto 2](../../assets/originals/6a1a49ec9cf48355c076eb327632b610f2ec68a586bfdc0e11c41060283e2f52.png)
+[Contexto 3](../../assets/originals/0cf4dac25d73084447d388c019d2704109b78abede21845afba6a07c722c1d4a.png)
+[Contexto 4](../../assets/originals/382c983551c4cfc13190928980aee620e77d13f9001c43208a101b4c46f9ede0.png)
+[Contexto 5](../../assets/originals/e3ebbeec165d504faa6e43e00fa05ef085d62d31263bb2a92df8b457ec03b688.png)
+[Contexto 6](../../assets/originals/75380418d1435a69e791c0002ac58443234662146ec1dc15334825a4342010b2.png)
+[Contexto 7](../../assets/originals/8ca0b99f80042d03b8d3bf83b9b36fd93a1d6bb2e6d2acc23d957887a2d72c8c.png)
+[Contexto 8](../../assets/originals/dc1faba394950778e0f4ce1a715c88ce1d8247e3974b5733a6d523782f2829d6.png)
+
