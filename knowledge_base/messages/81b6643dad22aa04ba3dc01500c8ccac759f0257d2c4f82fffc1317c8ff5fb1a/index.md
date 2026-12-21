@@ -5623,3 +5623,154 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/7c8b41fd7b8e5d7dca202ce4ae8066aa7477aa2ce5aefd7902841e00bf3745bc.png)
 [Contexto 2](../../assets/originals/0799af4024263422f9446445d865f1d3831536de8b86f2c1ce440107331d2f9f.png)
 
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/e870a5ffd5e000cd7bce8bd2d12b875dff6c3359f581d0f4ad76a6c1d3c28c3f.png)
+
+```text
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+
+Paula Ferreira, [2026.12.21 16:29]
+[ Foto ]
+
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0799af4024263422f9446445d865f1d3831536de8b86f2c1ce440107331d2f9f.png)
+[Contexto 2](../../assets/originals/e870a5ffd5e000cd7bce8bd2d12b875dff6c3359f581d0f4ad76a6c1d3c28c3f.png)
+
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/81f09244d6a32cf2d69e111bcd42352b554f8ac65998fe65148c3e01ea129a63.png)
+
+```text
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+
+Paula Ferreira, [2026.12.21 16:29]
+[ Foto ]
+
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e870a5ffd5e000cd7bce8bd2d12b875dff6c3359f581d0f4ad76a6c1d3c28c3f.png)
+[Contexto 2](../../assets/originals/81f09244d6a32cf2d69e111bcd42352b554f8ac65998fe65148c3e01ea129a63.png)
+
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/6b6fbc82dafeb18c384dd5273ae1d519c8c3a9f4ef91c078472cdc8c3badb8e5.png)
+
+```text
+isac dantas, [2026.12.21 16:29]
+[ Foto ]
+
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+
+Paula Ferreira, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81f09244d6a32cf2d69e111bcd42352b554f8ac65998fe65148c3e01ea129a63.png)
+[Contexto 2](../../assets/originals/6b6fbc82dafeb18c384dd5273ae1d519c8c3a9f4ef91c078472cdc8c3badb8e5.png)
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/26ff778dbb061164633a05bb9e1c64f0d44a742222cd0ab1bb2f18b8751fe704.png)
+
+```text
+isac dantas, [2026.12.21 16:29]
+[ Foto ]
+
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+
+Paula Ferreira, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b6fbc82dafeb18c384dd5273ae1d519c8c3a9f4ef91c078472cdc8c3badb8e5.png)
+[Contexto 2](../../assets/originals/26ff778dbb061164633a05bb9e1c64f0d44a742222cd0ab1bb2f18b8751fe704.png)
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/60a70f3be5322f12bf9c7578053f0f7938847a17a69f03f730efb027fd197f91.png)
+
+```text
+PADRINHO, [2026.12.21 16:29]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+isac dantas, [2026.12.21 16:29]
+[ Foto ]
+
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dbd6996df4d1d4d08966f02c86d3a06b53515dae08da962263dc09ecf0856c0b.png)
+[Contexto 2](../../assets/originals/60a70f3be5322f12bf9c7578053f0f7938847a17a69f03f730efb027fd197f91.png)
+
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/c21e9b7618be6de9e20bc5bfac9e77c77f2857db057e1582d679d67ba2aec913.png)
+
+```text
+RICKI PIRI, [2026.12.21 16:28]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+PADRINHO, [2026.12.21 16:29]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+isac dantas, [2026.12.21 16:29]
+[ Foto ]
+
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/760aa527d5a170f52c70716686ba5c37e815a334dfb9896913f29e58ed3acae4.png)
+[Contexto 2](../../assets/originals/c21e9b7618be6de9e20bc5bfac9e77c77f2857db057e1582d679d67ba2aec913.png)
+
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/54d6d64e0e06cd537ff16084756cfee7835f7195be9b23611ffc0db330e01070.png)
+
+```text
+Eduardo, [2026.12.21 16:28]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 16:28]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+PADRINHO, [2026.12.21 16:29]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+isac dantas, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c21e9b7618be6de9e20bc5bfac9e77c77f2857db057e1582d679d67ba2aec913.png)
+[Contexto 2](../../assets/originals/54d6d64e0e06cd537ff16084756cfee7835f7195be9b23611ffc0db330e01070.png)
+
