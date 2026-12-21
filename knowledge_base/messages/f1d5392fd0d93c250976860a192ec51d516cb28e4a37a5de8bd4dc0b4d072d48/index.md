@@ -1100,3 +1100,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4921186f1c26c32393538fd18bf548cb30208f2cf9d67bc91d92995c0606097d.png)
 [Contexto 8](../../assets/originals/268454391aed9beef001c01ca36369421636320c65473a0795d3d962258f2777.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/cdea5d55df60f80247afe3f6ba1aef6b3e4288dd379b3a4fccedf4abce0cdb10.png)
+
+```text
+Anaísa Diogo, [2026.12.20 20:32]
+Já consegui. Obrigada 🙏🏽
+
+Basílio, [2026.12.20 20:32]
+[ Foto ]
+
+Vailavai, [2026.12.20 20:33]
+ja agora como foi posso saber ?
+
+Vailavai, [2026.12.20 20:33]
+Nao condrhue o quê?
+
+Anaísa Diogo, [2026.12.20 20:34]
+Coloquei a mesma palavra passe que uso na TIMi e já deu 🙏🏽
+
+Keyte, [2026.12.20 20:34]
+[ Foto ]
+
+Vailavai, [2026.12.20 20:34]
+Nao consegue  o quê?
+
+TIMI Mall — Administrador, [2026.12.20 20:34]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 20:34]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar amanhã ao meio-dia, às 12h00, para continuar a participar na compra. Ao mesmo tempo, pedimos a todos que tenham em atenção que amanhã é o último dia.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Keyte, [2026.12.20 20:34]
+Preciso de ajuda
+
+Vailavai, [2026.12.20 20:34]
+marque esses codigo e ok
+
+Keyte, [2026.12.20 20:40]
+Qual???
+
+Keyte, [2026.12.20 20:40]
+Já fiz
+
+Keyte, [2026.12.20 20:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/268454391aed9beef001c01ca36369421636320c65473a0795d3d962258f2777.png)
+[Contexto 2](../../assets/originals/707338f36552a31a28ace2022192af7e6e1b8eb4a46c277eba76a3fabaa77d2a.png)
+[Contexto 3](../../assets/originals/4de2e8ab950f5a9bc0e0de7c49e94fda14b719456e223f2f0d8671351cfc915c.png)
+[Contexto 4](../../assets/originals/ed7093eda80a907c8c5b1e3096e88f16290eddc6c9fe7639132c45c0b34986d7.png)
+[Contexto 5](../../assets/originals/78f94ef9bf1cd9453a340a0dc97332b81ed20b584edb1390dad4a70e51c5c32a.png)
+[Contexto 6](../../assets/originals/716eb2608863a7fa7759d478bb8e3fe88bfa4242b6c9f314f7b32bc9b00c2d29.png)
+[Contexto 7](../../assets/originals/1b346d6c658a3baa5008423b3a608f7e120544350c7e3d949c1e595446db2405.png)
+[Contexto 8](../../assets/originals/cdea5d55df60f80247afe3f6ba1aef6b3e4288dd379b3a4fccedf4abce0cdb10.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/0f28c7af653c9c8d6c215027ff7e868dc3b2973c49faf16ad789d8da318579ac.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.20 20:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 20:30]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e95% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Aires, [2026.12.20 20:30]
+[ Foto ]
+
+Keyte, [2026.12.20 20:31]
+Pessoal quem pode me ajudar, eu me escrevi e não consigo más acessar
+
+maria quintinhas, [2026.12.20 20:31]
+[ Foto ]
+
+Basílio, [2026.12.20 20:31]
+[ Foto ]
+
+Anaísa Diogo, [2026.12.20 20:32]
+Já consegui. Obrigada 🙏🏽
+
+Basílio, [2026.12.20 20:32]
+[ Foto ]
+
+Vailavai, [2026.12.20 20:33]
+ja agora como foi posso saber ?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c2991d535407f9c89b75c08df903bb66ebed67ecdccc460b3884bb1312bb63f.png)
+[Contexto 2](../../assets/originals/d47dbb6d57a399b342aa0c5c7b3e7e127b02455f0b0e7c3c319357ef23e79645.png)
+[Contexto 3](../../assets/originals/6212cdf52c896f1ff35c063cc367dce338b1c86186949765661cde58e167b3ae.png)
+[Contexto 4](../../assets/originals/0a48115ab3c14e3d4cfc531007e8fe426f07f1686ffea61fd9580370bbf72050.png)
+[Contexto 5](../../assets/originals/42aeca3e88ef1727ec29a37009a5496ee09209f6de36b78ebc6e43c05f6e7031.png)
+[Contexto 6](../../assets/originals/10eeb9a54464d340306751a2fed703cda060f9cbf82cb0efe67c0e27caa48de1.png)
+[Contexto 7](../../assets/originals/0493cd1957d3409dd5b94b7dff50c9b59d1c598f1e7aabf7ef80f7f5f350f762.png)
+[Contexto 8](../../assets/originals/0f28c7af653c9c8d6c215027ff7e868dc3b2973c49faf16ad789d8da318579ac.png)
+
