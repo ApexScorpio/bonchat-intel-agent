@@ -1530,3 +1530,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c24f1a11ea2697ec54f4844650bdb8dab1d5732e443a55ed243bc135bfdc317c.png)
 [Contexto 8](../../assets/originals/cd28633d25fe5c263aa6ae6c25102c04917458a42af22ed149964ec0989dee2a.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/bb8d04fb8bd240fb3bf903be5314eaadc65d1dd786d52e3afb78a2c7c2a2bf47.png)
+
+```text
+Jessica, [2026.12.20 22:19]
+[ Foto ]
+
+Jessica, [2026.12.20 22:19]
+[ Foto ]
+
+Selma Flor., [2026.12.20 22:48]
+[ Foto ]
+
+Selma Flor., [2026.12.20 22:49]
+[ Foto ]
+
+Selma Flor., [2026.12.20 22:51]
+Obrigada Theodore por proporcionar momentos de aprendizagem, crescimento, convivio, e muitas gargalhadas.
+A TIMI É TUDO DE BOM.
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd28633d25fe5c263aa6ae6c25102c04917458a42af22ed149964ec0989dee2a.png)
+[Contexto 2](../../assets/originals/53a494deae73271127949d6524e2f174d8bcca590af5fd970f0e7a67f392215c.png)
+[Contexto 3](../../assets/originals/76c5ededdc17a4c9d8d0ba9545f3c9115b94e914d2e9c58a428fc7647d6bd3a5.png)
+[Contexto 4](../../assets/originals/d622889244c29ef1b0a139e935c90dc4f477be977de63d8ad07539c7fb24b926.png)
+[Contexto 5](../../assets/originals/a3eda10fb195a29d2c756057745bd39c2d9142d10ef6faa8d1e9f771469c7b24.png)
+[Contexto 6](../../assets/originals/cf8910241a7c334fb7d3b63b5b5aa44d7d237f4ed1df64e706e4f0c6abdd7ee2.png)
+[Contexto 7](../../assets/originals/440a60ae2e57001495e23d9baae80760b1efc65152738257b3077dd53ba1338d.png)
+[Contexto 8](../../assets/originals/bb8d04fb8bd240fb3bf903be5314eaadc65d1dd786d52e3afb78a2c7c2a2bf47.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/185406b9d093a171bf9c8b36392ce9cd67604d18e4071df5eb7b278aa50360ac.png)
+
+```text
+Sílvia Diogo, [2026.12.20 22:02]
+está mal escrito.
+eu antes de iniciar avisei para terem atenção á maneira de escrever os números para serem considerados válidos.
+A Márcia explicou como era para escrever, até manda a listagem de como se escrevem os números antes de começar.
+Se prestarem mais atenção ao que a Márcia escreve isto já não acontecia.
+
+Sílvia Diogo, [2026.12.20 22:04]
+está mal escrito.
+eu antes de iniciar avisei para terem atenção á maneira de escrever os números para serem considerados válidos.
+A Márcia explicou como era para escrever, até manda a listagem de como se escrevem os números antes de começar.
+Se prestarem mais atenção ao que a Márcia escreve isto já não acontecia.
+
+TIMI, [2026.12.20 22:05]
+[ Foto ]
+
+TIMI, [2026.12.20 22:05]
+⏳ Contagem decrescente da campanha de benefícios: restam 2 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Jessica, [2026.12.20 22:19]
+[ Foto ]
+
+Jessica, [2026.12.20 22:19]
+[ Foto ]
+
+Selma Flor., [2026.12.20 22:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f61b338d5132b389948417650814f57e86c4e6e4951a70c0a543323dae3c3952.png)
+[Contexto 2](../../assets/originals/798aeadc2df0d3e1a38f49e35623df0702c2ab9cdd634622291fbb21c15b4287.png)
+[Contexto 3](../../assets/originals/3e4fa0c525d1d1937e8aa01746c82185a5f1ac8f3bdfb54fa34967ff2a01e0f4.png)
+[Contexto 4](../../assets/originals/b3e6b3c2e45014ab0778bc7a40d5723c4bedc8b73fa66df3c7a19ae8e0cfdaaa.png)
+[Contexto 5](../../assets/originals/6d1660143604ad73264c2a5c30fda998c3b0ea2254d5250accbbf9adfa45a853.png)
+[Contexto 6](../../assets/originals/3f2949579ade864457534c2e2deaaed991aca53a3dc55bc4dc3e392c8db9c5f2.png)
+[Contexto 7](../../assets/originals/d25b5e17fb41641baf335d8cb4dfa11f6ec0d8429454af99bf669e8dae497bbc.png)
+[Contexto 8](../../assets/originals/185406b9d093a171bf9c8b36392ce9cd67604d18e4071df5eb7b278aa50360ac.png)
+
