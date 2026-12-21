@@ -5832,3 +5832,113 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/4611e86948fbd1b59f897d8be7c5beceea9b92f2532737bc8288fbfdb5dd3250.png)
 [Contexto 9](../../assets/originals/53dfb9e5bfe55ed90dc0adb2964ba6d87dc7adf10b6628f0ec10c77167935ae6.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/ec6ae6d553d7e7026d6b2dd3be30b55786754b3a41c9a7fe1b82b627fdc42f65.png)
+
+```text
+Ana, [2026.12.20 19:11]
+[ Foto ]
+
+Ana, [2026.12.20 19:11]
+[ Vídeo ]
+
+Ana, [2026.12.20 19:11]
+[ Vídeo ]
+
+Laura, [2026.12.20 19:12]
+[ Foto ]
+
+Madalena, [2026.12.20 19:18]
+[ Foto ]
+
+Madalena, [2026.12.20 19:19]
+O meu amigo juntou-se ao TIMI sem problemas, comprou o dispositivo T5 e tornou-se parceiro TIMI, usufruindo ainda de 7 dias de rendimentos do dispositivo T6. Eu também voltei a receber uma recompensa extra de 50% sobre a comissão.
+
+Madalena, [2026.12.20 19:20]
+[ Foto ]
+
+Madalena, [2026.12.20 19:21]
+Olá a todos, sou a Madalena. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Belmiro, [2026.12.20 19:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/53dfb9e5bfe55ed90dc0adb2964ba6d87dc7adf10b6628f0ec10c77167935ae6.png)
+[Contexto 2](../../assets/originals/ce68afac9f788214158c4700dee29a3852db37a756390290a0972c8699a87f2b.png)
+[Contexto 3](../../assets/originals/a12513c0942d4e492298e02a40bdad8e695402e3979c61a5b2dfb8399a4aed17.png)
+[Contexto 4](../../assets/originals/efee3fe6c4a8fbb2a89595e1fcdcb59d8c66948d411f42208ecc725a43ca0840.png)
+[Contexto 5](../../assets/originals/e4fe32b755ba224815c381bbfa8a351c296ba1cc437c8d9ce7b8677622f700ce.png)
+[Contexto 6](../../assets/originals/295be84b2d82a4235aed44592318a5b96213e5e0eea8f6928e1d0397881ef124.png)
+[Contexto 7](../../assets/originals/3f5b32aefdf1cc0e696de2556bfcf5580d6c3a8ed0745413779ee96850ec427c.png)
+[Contexto 8](../../assets/originals/ec6ae6d553d7e7026d6b2dd3be30b55786754b3a41c9a7fe1b82b627fdc42f65.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/1c7fbacad3f569149cc963b3797241dd3f3166617dd7b38dbeb3695774743240.png)
+
+```text
+Nilza Batista, [2026.12.20 18:58]
+Agravando o jantar de ontem muito obrigado a todos
+
+TIMI, [2026.12.20 19:01]
+[ Foto ]
+
+TIMI, [2026.12.20 19:01]
+⏳ Contagem decrescente da campanha de benefícios: restam 5 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+TIMI Mall — Administrador, [2026.12.20 19:09]
+🚀🚀🚀 Atenção, parceiros: faltam 50 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Ana, [2026.12.20 19:11]
+Hoje estamos participando em uma grande festa de Natal da TIMI! Que festa maravilhosa!!! Muitas pessoas conhecendo a empresa e entrando para as equipas!! Muito Obrigado ao nosso querido gestor Theodore 💚💚💚
+
+Ana, [2026.12.20 19:11]
+[ Foto ]
+
+Ana, [2026.12.20 19:11]
+[ Vídeo ]
+
+Ana, [2026.12.20 19:11]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec6ae6d553d7e7026d6b2dd3be30b55786754b3a41c9a7fe1b82b627fdc42f65.png)
+[Contexto 2](../../assets/originals/e40305db8433fe805547d503978ae985f3276fdaeca65cfc7a1b0c97ff40df8c.png)
+[Contexto 3](../../assets/originals/e674dd3d8b919494bba88473de943b7133191a3b38e12febe5dd3075e5926eef.png)
+[Contexto 4](../../assets/originals/7fc34da04b51ef14d6e557556e6f88a732f847f49c25047bc07600c8e39fbf51.png)
+[Contexto 5](../../assets/originals/ca557547564bc932482b23e65202bab41742e90f74a6b9dc9573647f8b1e34a2.png)
+[Contexto 6](../../assets/originals/5a7164df706d8889fa6b79190f5c797b57ecf486f414da7df6afc879c3704a0e.png)
+[Contexto 7](../../assets/originals/4f6f65bfb413944114691f00ccf0ab6fafcd9719eaefa6b511b3afcb5db3170a.png)
+[Contexto 8](../../assets/originals/1c7fbacad3f569149cc963b3797241dd3f3166617dd7b38dbeb3695774743240.png)
+
