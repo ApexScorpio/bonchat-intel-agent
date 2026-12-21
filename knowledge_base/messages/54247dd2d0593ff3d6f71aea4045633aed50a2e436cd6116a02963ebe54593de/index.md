@@ -324,3 +324,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5dd17ae3193638164df099e26b7848418f7b4f2156f4c586a3cd6bb3f55b9e46.png)
 [Contexto 8](../../assets/originals/11320f21a889e42773b8cf3fd1af4304ab6f06e15197da1cc67ea9c1139279f6.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/f2bcfa9a606b25e4673c977206f901edebc95fef791f6af631096bdddc4e3372.png)
+
+```text
+Sofia, [2026.12.20 22:16]
+[ Foto ]
+
+Jessica, [2026.12.20 22:19]
+[ Foto ]
+
+Sandra, [2026.12.20 22:19]
+Hoje já ajudei três membros a comprar o pacote de novo membro
+
+Jessica, [2026.12.20 22:19]
+[ Foto ]
+
+Salvador, [2026.12.20 22:21]
+Em que região é que foi organizada esta atividade
+
+Jessica, [2026.12.20 22:22]
+Arganil
+
+Salvador, [2026.12.20 22:22]
+É aqui todos os dias
+
+TIMI--NO.08, [2026.12.20 22:24]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.20 22:24]
+[ Vídeo ]
+
+Cátia, [2026.12.20 22:26]
+Parabéns a todos pelo sucesso alcançado 👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11320f21a889e42773b8cf3fd1af4304ab6f06e15197da1cc67ea9c1139279f6.png)
+[Contexto 2](../../assets/originals/0836c546b374f0de01eace2ff2c597c85f18f98ff3d1e5984ccac8defe68725e.png)
+[Contexto 3](../../assets/originals/1969dd3bfbbc300f7d8f474fee1cd635fcc340f00440cb457acbf0739a66ad10.png)
+[Contexto 4](../../assets/originals/76567cb3d256d6e36888ece0eb91361c933c86e3ac373ef587035ea7819ebecd.png)
+[Contexto 5](../../assets/originals/3d2d165edc246b8060078ea40fe7d96e59cf50f229db80fe337a29edbf80c835.png)
+[Contexto 6](../../assets/originals/ecbd68651a2fd470153c4b495c5c53381750834dd8d706330e5372e1dab8290d.png)
+[Contexto 7](../../assets/originals/d8f2caf9c0c7a1f867b50a56afa25ababe1fa2baa26ceab5ba9d59b7a94c63ea.png)
+[Contexto 8](../../assets/originals/f2bcfa9a606b25e4673c977206f901edebc95fef791f6af631096bdddc4e3372.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/bc6bc6141df56d03ff4be1e90c6f3b1ecdf51363a42ac9db2230592b411b25f1.png)
+
+```text
+TIMI--NO.08, [2026.12.20 22:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 22:12]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 22:12]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 22:12]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 22:12]
+[ Vídeo ]
+
+Goncalves, [2026.12.20 22:14]
+Olá a todos! Sou a Nuno.
+
+Hoje, consegui ajudar o meu colega de equipa Nuno a alcançar a promoção a SS Elite!
+
+💰 Também recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite SS! 💰
+
+Tasiano, [2026.12.20 22:15]
+A TIMI é sempre tão fantástica 👏🏻👏🏻
+
+António, [2026.12.20 22:15]
+👏🏻👏🏻
+
+Sofia, [2026.12.20 22:16]
+[ Foto ]
+
+Jessica, [2026.12.20 22:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74eaa7c433fe5afc546561794c42f026450dd459e73077c560e412acae77a81d.png)
+[Contexto 2](../../assets/originals/3ae3068603434000750c72150af56384448e6b9d39b66b66b513e4551f23bde0.png)
+[Contexto 3](../../assets/originals/fde7749bcd822cf64cc19dfef2c643b9c3ab7865e1f7789c1ccf696f9917d15f.png)
+[Contexto 4](../../assets/originals/a6d5087694a1c84611a76d0092ff7173f9743d217e320c390208ca85968e8592.png)
+[Contexto 5](../../assets/originals/bb54ffcb6f708dbb88dc5b3c1c3b0a9a2574376012795b969f3e2f2112027e58.png)
+[Contexto 6](../../assets/originals/5a66fe82a8e7584596b676343379ab3311407c2f107a87ad543da5aac5fd3318.png)
+[Contexto 7](../../assets/originals/22fc3877941b428fda67d29bf943a0ce3dcce34da0263c3b6ca7c3d6cca52afb.png)
+[Contexto 8](../../assets/originals/622a7cdf145638a0b517caaac499939101f6077c647934c3034f8455b7a338ad.png)
+[Contexto 9](../../assets/originals/bc6bc6141df56d03ff4be1e90c6f3b1ecdf51363a42ac9db2230592b411b25f1.png)
+
