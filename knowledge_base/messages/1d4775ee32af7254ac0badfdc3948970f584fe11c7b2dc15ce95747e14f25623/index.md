@@ -6675,3 +6675,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f09446989d9ced83c6989a8337dc9235cdeb25f27f3959c940afb4e8c08f6593.png)
 [Contexto 8](../../assets/originals/f67d9d548e424ea1ce7d3844e1c06a0ab5af2eff2ce5295384342f2e731833bd.png)
 
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/f6c629b9c0b673ba2831bc7228c0560f8523f1f4c04618f842c398566326e414.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.20 16:00]
+[ Foto ]
+
+Schulthza Gomes, [2026.12.20 16:01]
+[ Foto ]
+
+Cozari, [2026.12.20 16:03]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.20 16:05]
+[ Foto ]
+
+Laura, [2026.12.20 16:14]
+[ Foto ]
+
+Laura, [2026.12.20 16:14]
+[ Foto ]
+
+Laura, [2026.12.20 16:15]
+Olá a todos, sou a Laura. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Madalena, [2026.12.20 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f67d9d548e424ea1ce7d3844e1c06a0ab5af2eff2ce5295384342f2e731833bd.png)
+[Contexto 2](../../assets/originals/1dd1c669a140c0a67f83d18069190cdf94d5c60811379abb1cae391a26e7fb19.png)
+[Contexto 3](../../assets/originals/a44fde8bdb9ef3d3907f16813b39a4ae466906a651810c3b8c12dcfce695129e.png)
+[Contexto 4](../../assets/originals/690be72ecd3dfdb3a770f1765dcf827fea8d53b7e4ffcb7d888f36cddb16f213.png)
+[Contexto 5](../../assets/originals/c8693c6a637469f89e221dc1bf4524761746762cc9d46d846fd7c7f094c20d67.png)
+[Contexto 6](../../assets/originals/a012a75acacbfcd1301311a748a20c1171a83e704f45ec5223f8132f259297fd.png)
+[Contexto 7](../../assets/originals/006eb0f6f96d8d0c1801c0f3fdb2c9c97bb3a9e5373f9ab53a1b9a6fd961aa51.png)
+[Contexto 8](../../assets/originals/f6c629b9c0b673ba2831bc7228c0560f8523f1f4c04618f842c398566326e414.png)
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/cb8261f538a5925291de0fab58be882df79bc160eff482f05cde32c3df1689a4.png)
+
+```text
+Gênero da Cruz, [2026.12.20 15:56]
+boa tarde pessoal Timi
+
+Aline, [2026.12.20 15:56]
+[ Foto ]
+
+TIMI, [2026.12.20 15:58]
+[ Foto ]
+
+TIMI, [2026.12.20 15:58]
+⏳ Contagem decrescente da campanha de benefícios: restam 8 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Nuno Ferreira TIMI, [2026.12.20 16:00]
+[ Foto ]
+
+Schulthza Gomes, [2026.12.20 16:01]
+[ Foto ]
+
+Cozari, [2026.12.20 16:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f6c629b9c0b673ba2831bc7228c0560f8523f1f4c04618f842c398566326e414.png)
+[Contexto 2](../../assets/originals/4ae2f2436a4d9d2a5fdbf7171e6e7543d533536123ea137cfd0fea1a627f8c06.png)
+[Contexto 3](../../assets/originals/06471773b13f3e20c01d406833d59a01e663033623fbc91f4118bfc3f7337a02.png)
+[Contexto 4](../../assets/originals/2651be42041c6c394cacf4214d366e1b04237811b74457006ebcbee7510ca15c.png)
+[Contexto 5](../../assets/originals/474c178b03c9c3477885f622e24d4946548be18bc7001596b5c72d984a32ac2a.png)
+[Contexto 6](../../assets/originals/fde5870183586b3e20ef48e671f4cf17a8a89a687f0cb5ddede62bb65a48c2ed.png)
+[Contexto 7](../../assets/originals/9cba30d6765f2631ca8be63818e9ac4a05044113e26ebba369297c9b37623985.png)
+[Contexto 8](../../assets/originals/cb8261f538a5925291de0fab58be882df79bc160eff482f05cde32c3df1689a4.png)
+
