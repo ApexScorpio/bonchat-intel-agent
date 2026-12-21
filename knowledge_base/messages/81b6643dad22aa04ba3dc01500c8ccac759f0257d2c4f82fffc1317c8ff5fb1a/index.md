@@ -12469,3 +12469,151 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/fd20652ba613d36bc7a9183a65382369318764f35a2c40bb76821e462932d173.png)
 [Contexto 2](../../assets/originals/4a7815007af1c63a3bafff2373487f74d11f5cc04c2f5fa916f88535fc8fa233.png)
 
+## Bloco 510
+
+[Imagem de contexto](../../assets/originals/250629ad033fdd2996f9781cee3433db3d9bc5d43cc72683c9d53aad58c3f81d.png)
+
+```text
+Natalia, [2026.12.21 16:00]
+[ Foto ]
+
+Cardoso, [2026.12.21 16:00]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Simoes1974, [2026.12.21 16:00]
+[ Foto ]
+
+TIMI, [2026.12.21 16:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.21 16:01]
+Hoje gostaria de partilhar mais detalhadamente convosco o conteúdo da atividade da TIMI MALL e as condições de participação no pacote de boas-vindas para novos membros.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a7815007af1c63a3bafff2373487f74d11f5cc04c2f5fa916f88535fc8fa233.png)
+[Contexto 2](../../assets/originals/250629ad033fdd2996f9781cee3433db3d9bc5d43cc72683c9d53aad58c3f81d.png)
+
+## Bloco 511
+
+[Imagem de contexto](../../assets/originals/161bb0220cafe6abeb14be7ca37a92e28aa121e47dd42c13fc17809a2fc10e3a.png)
+
+```text
+Natalia, [2026.12.21 16:00]
+[ Foto ]
+
+Cardoso, [2026.12.21 16:00]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Simoes1974, [2026.12.21 16:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/250629ad033fdd2996f9781cee3433db3d9bc5d43cc72683c9d53aad58c3f81d.png)
+[Contexto 2](../../assets/originals/161bb0220cafe6abeb14be7ca37a92e28aa121e47dd42c13fc17809a2fc10e3a.png)
+
+## Bloco 512
+
+[Imagem de contexto](../../assets/originals/238231016efe6089c1b7b2f6be0f4e5101ef325dbc8fe60658185e28f39eeb7f.png)
+
+```text
+TIMI, [2026.12.21 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Natalia, [2026.12.21 16:00]
+[ Foto ]
+
+Cardoso, [2026.12.21 16:00]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Simoes1974, [2026.12.21 16:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/161bb0220cafe6abeb14be7ca37a92e28aa121e47dd42c13fc17809a2fc10e3a.png)
+[Contexto 2](../../assets/originals/238231016efe6089c1b7b2f6be0f4e5101ef325dbc8fe60658185e28f39eeb7f.png)
+
+## Bloco 513
+
+[Imagem de contexto](../../assets/originals/c33a536d6d26f42a6b40bc8f2ba8483afff751bb19606a47d31dbe0d604cf71e.png)
+
+```text
+Simoes1974, [2026.12.21 16:00]
+[ Foto ]
+
+TIMI, [2026.12.21 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Natalia, [2026.12.21 16:00]
+[ Foto ]
+
+Cardoso, [2026.12.21 16:00]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3480af82fb13e52a47deba09838ca26687d2600512735095b4943deba4408fc8.png)
+[Contexto 2](../../assets/originals/c33a536d6d26f42a6b40bc8f2ba8483afff751bb19606a47d31dbe0d604cf71e.png)
+
+## Bloco 514
+
+[Imagem de contexto](../../assets/originals/91ad7c8d0adb68d4630015b059e1285c29d88436b22f648a60829e599a31ea28.png)
+
+```text
+Simoes1974, [2026.12.21 16:00]
+[ Foto ]
+
+TIMI, [2026.12.21 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Natalia, [2026.12.21 16:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c33a536d6d26f42a6b40bc8f2ba8483afff751bb19606a47d31dbe0d604cf71e.png)
+[Contexto 2](../../assets/originals/91ad7c8d0adb68d4630015b059e1285c29d88436b22f648a60829e599a31ea28.png)
+
+## Bloco 515
+
+[Imagem de contexto](../../assets/originals/7e2187fbed51afa861bd74c95d1af91827f60875417226fac8392c9964a88f6b.png)
+
+```text
+mariocosta, [2026.12.21 16:00]
+[ Foto ]
+
+Simoes1974, [2026.12.21 16:00]
+[ Foto ]
+
+TIMI, [2026.12.21 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Natalia, [2026.12.21 16:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/992acf192721fb9387cb3c76be68d5d884df22762d4f707fa2db8035e2c0a162.png)
+[Contexto 2](../../assets/originals/7e2187fbed51afa861bd74c95d1af91827f60875417226fac8392c9964a88f6b.png)
+
+## Bloco 516
+
+[Imagem de contexto](../../assets/originals/dd1c0539d1b116511e31ec2e7d3fc3c59f58380205971250198983c147f270cd.png)
+
+```text
+mariocosta, [2026.12.21 16:00]
+[ Foto ]
+
+Simoes1974, [2026.12.21 16:00]
+[ Foto ]
+
+TIMI, [2026.12.21 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e2187fbed51afa861bd74c95d1af91827f60875417226fac8392c9964a88f6b.png)
+[Contexto 2](../../assets/originals/dd1c0539d1b116511e31ec2e7d3fc3c59f58380205971250198983c147f270cd.png)
+
