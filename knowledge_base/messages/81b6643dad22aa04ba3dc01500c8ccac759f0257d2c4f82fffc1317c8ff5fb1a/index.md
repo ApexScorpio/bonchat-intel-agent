@@ -7094,3 +7094,160 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/1753459e166c8119dee731ea025009518d1f07d96fab7d9784580ca24693276d.png)
 [Contexto 2](../../assets/originals/e9aa80fbbdbc2f79e4c01ca161dd49cc0d51fdabf2c86b9164b750468d20e07b.png)
 
+## Bloco 313
+
+[Imagem de contexto](../../assets/originals/27ca16e60ba0bb4dc241d34c1cc59035d0d9d1f06155da4817df16de6f58a9ad.png)
+
+```text
+Jessica, [2026.12.21 16:17]
+[ Foto ]
+
+amaralguiamaral@gmail.com, [2026.12.21 16:17]
+[ Foto ]
+
+duduiguaba, [2026.12.21 16:17]
+0,07
+
+Jessica, [2026.12.21 16:17]
+Obrigada TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e9aa80fbbdbc2f79e4c01ca161dd49cc0d51fdabf2c86b9164b750468d20e07b.png)
+[Contexto 2](../../assets/originals/27ca16e60ba0bb4dc241d34c1cc59035d0d9d1f06155da4817df16de6f58a9ad.png)
+
+## Bloco 314
+
+[Imagem de contexto](../../assets/originals/626c1a592309dc7890ec54d9a6a83b94b454fd0a6e52e6fd8625f416b0a6b217.png)
+
+```text
+Oliver, [2026.12.21 16:17]
+[ Foto ]
+
+Jessica, [2026.12.21 16:17]
+[ Foto ]
+
+amaralguiamaral@gmail.com, [2026.12.21 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d5228c7ae5180afcd3bacc23580ec64aad7c4abc2a1bc43841fcae80f53b88c0.png)
+[Contexto 2](../../assets/originals/626c1a592309dc7890ec54d9a6a83b94b454fd0a6e52e6fd8625f416b0a6b217.png)
+
+## Bloco 315
+
+[Imagem de contexto](../../assets/originals/c94b30c2662fccf98b2bf033ee450ff98baa4af6b3873b9b613dafa960e7d0f3.png)
+
+```text
+Oliver, [2026.12.21 16:17]
+[ Foto ]
+
+Jessica, [2026.12.21 16:17]
+[ Foto ]
+
+amaralguiamaral@gmail.com, [2026.12.21 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7255007015cade90fda3a11138c97144a656ac6b78005f604a60edf8f044d55a.png)
+[Contexto 2](../../assets/originals/c94b30c2662fccf98b2bf033ee450ff98baa4af6b3873b9b613dafa960e7d0f3.png)
+
+## Bloco 316
+
+[Imagem de contexto](../../assets/originals/251f263f599c90c1a4ba8303546fbafcee7b6ed1821c7ba4cd64ec3cc31c9d9f.png)
+
+```text
+MayaCesar, [2026.12.21 16:17]
+obrigado timi
+
+Oliver, [2026.12.21 16:17]
+[ Foto ]
+
+Jessica, [2026.12.21 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c94b30c2662fccf98b2bf033ee450ff98baa4af6b3873b9b613dafa960e7d0f3.png)
+[Contexto 2](../../assets/originals/251f263f599c90c1a4ba8303546fbafcee7b6ed1821c7ba4cd64ec3cc31c9d9f.png)
+
+## Bloco 317
+
+[Imagem de contexto](../../assets/originals/eea6e9e0ef6ef4e4e2d0d50f066f993ba68b2e79e1c51345553eed2b9eb0a7ce.png)
+
+```text
+Alberto, [2026.12.21 16:17]
+[ Foto ]
+
+Simoes1974, [2026.12.21 16:17]
+[ Arquivo : Screenshot_20261221_161659_Facebook.jpg ]
+
+Eduardo, [2026.12.21 16:17]
+ok
+
+MayaCesar, [2026.12.21 16:17]
+obrigado timi
+
+Oliver, [2026.12.21 16:17]
+[ Foto ]
+
+Jessica, [2026.12.21 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/251f263f599c90c1a4ba8303546fbafcee7b6ed1821c7ba4cd64ec3cc31c9d9f.png)
+[Contexto 2](../../assets/originals/eea6e9e0ef6ef4e4e2d0d50f066f993ba68b2e79e1c51345553eed2b9eb0a7ce.png)
+
+## Bloco 318
+
+[Imagem de contexto](../../assets/originals/f997998ad65df9704696870ae6ccb8e0e53a1d976aea16b3e1a97a31d6bf3c24.png)
+
+```text
+Alberto, [2026.12.21 16:17]
+[ Foto ]
+
+Simoes1974, [2026.12.21 16:17]
+[ Arquivo : Screenshot_20261221_161659_Facebook.jpg ]
+
+Eduardo, [2026.12.21 16:17]
+ok
+
+MayaCesar, [2026.12.21 16:17]
+obrigado timi
+
+Oliver, [2026.12.21 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd1970a86929f9476d5df7708d9178d99bfe7ed99425f1fbb81de155a86792da.png)
+[Contexto 2](../../assets/originals/f997998ad65df9704696870ae6ccb8e0e53a1d976aea16b3e1a97a31d6bf3c24.png)
+
+## Bloco 319
+
+[Imagem de contexto](../../assets/originals/22b1d015e9c8fb69e11cb4d600e110b7d2196de45a2c1fdd9f8f92e95e5d2353.png)
+
+```text
+Alberto, [2026.12.21 16:17]
+[ Foto ]
+
+Simoes1974, [2026.12.21 16:17]
+[ Arquivo : Screenshot_20261221_161659_Facebook.jpg ]
+
+Eduardo, [2026.12.21 16:17]
+ok
+
+MayaCesar, [2026.12.21 16:17]
+obrigado timi
+
+Oliver, [2026.12.21 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f997998ad65df9704696870ae6ccb8e0e53a1d976aea16b3e1a97a31d6bf3c24.png)
+[Contexto 2](../../assets/originals/22b1d015e9c8fb69e11cb4d600e110b7d2196de45a2c1fdd9f8f92e95e5d2353.png)
+
