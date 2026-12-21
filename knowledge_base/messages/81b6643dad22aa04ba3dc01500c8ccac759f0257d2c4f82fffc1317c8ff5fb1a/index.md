@@ -14630,3 +14630,280 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/d485310c630e498d7588884fafb2e763daf2bd11ae3ba82e0ee8a2101b43903f.png)
 [Contexto 2](../../assets/originals/9035b71ce0654cacbfa9c431c5cb23563516b0ba19beaef78bd2ed487a4547f9.png)
 
+## Bloco 592
+
+[Imagem de contexto](../../assets/originals/7de8c9ae4dd80b7628086c465e301c8638506a48c4a7d80edc377249ffccedbf.png)
+
+```text
+TIMI--NO.08, [2026.12.21 14:58]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+
+Daniel, [2026.12.21 15:00]
+boa tarde
+
+Ramos, [2026.12.21 15:00]
+Sou o Ramos 😊. Hoje solicitei ao gestor o desafio de promoção 💪. Acredito que, desde que haja objetivos e ação, é certamente possível cumprir 🚀.
+Situação da equipa: 3 pessoas 👥
+Projeto do desafio: Promoção a agente de nível 1 🏅
+Duração do desafio: 5 dias ⏳
+Recompensa do desafio: 100 💰
+
+Espero cumprir o desafio através da minha própria ação e receber a recompensa 🎯, e também espero levar a equipa a progredir em conjunto e a crescer juntos 🤝.
+
+jessica, [2026.12.21 15:02]
+As 8h não consegui
+
+Raquel Raimundo, [2026.12.21 15:03]
+Obrigada querida Joana, pelo carinho e reconhecimento do meu trabalho na TIMI 🫶💚
+
+Raquel Raimundo, [2026.12.21 15:03]
+Foi uma prazer recebê-la 🤝🫶🚀💚
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9035b71ce0654cacbfa9c431c5cb23563516b0ba19beaef78bd2ed487a4547f9.png)
+[Contexto 2](../../assets/originals/7de8c9ae4dd80b7628086c465e301c8638506a48c4a7d80edc377249ffccedbf.png)
+
+## Bloco 593
+
+[Imagem de contexto](../../assets/originals/8328c49fb1163c8db5660535309081efdf832a914b115ab89846ae8fa879a095.png)
+
+```text
+TIMI--NO.08, [2026.12.21 14:58]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+
+Daniel, [2026.12.21 15:00]
+boa tarde
+
+Ramos, [2026.12.21 15:00]
+Sou o Ramos 😊. Hoje solicitei ao gestor o desafio de promoção 💪. Acredito que, desde que haja objetivos e ação, é certamente possível cumprir 🚀.
+Situação da equipa: 3 pessoas 👥
+Projeto do desafio: Promoção a agente de nível 1 🏅
+Duração do desafio: 5 dias ⏳
+Recompensa do desafio: 100 💰
+
+Espero cumprir o desafio através da minha própria ação e receber a recompensa 🎯, e também espero levar a equipa a progredir em conjunto e a crescer juntos 🤝.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7de8c9ae4dd80b7628086c465e301c8638506a48c4a7d80edc377249ffccedbf.png)
+[Contexto 2](../../assets/originals/8328c49fb1163c8db5660535309081efdf832a914b115ab89846ae8fa879a095.png)
+
+## Bloco 594
+
+[Imagem de contexto](../../assets/originals/2267b47f79511c0036c518af8dd9f90aad92481b9a6f747922a896b00360589e.png)
+
+```text
+TIMI--NO.08, [2026.12.21 14:58]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 14:58]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+
+Daniel, [2026.12.21 15:00]
+boa tarde
+
+Ramos, [2026.12.21 15:00]
+Sou o Ramos 😊. Hoje solicitei ao gestor o desafio de promoção 💪. Acredito que, desde que haja objetivos e ação, é certamente possível cumprir 🚀.
+Situação da equipa: 3 pessoas 👥
+Projeto do desafio: Promoção a agente de nível 1 🏅
+Duração do desafio: 5 dias ⏳
+Recompensa do desafio: 100 💰
+
+Espero cumprir o desafio através da minha própria ação e receber a recompensa 🎯, e também espero levar a equipa a progredir em conjunto e a crescer juntos 🤝.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a8384411bb40273a8b942ef9f74d3226e7ef788d88f72db496ac302b02c17f9.png)
+[Contexto 2](../../assets/originals/2267b47f79511c0036c518af8dd9f90aad92481b9a6f747922a896b00360589e.png)
+
+## Bloco 595
+
+[Imagem de contexto](../../assets/originals/5ae678219772a97943fa5ce1a4de517f94db740e3130000d34d1b0d53a8cc536.png)
+
+```text
+TIMI--NO.08, [2026.12.21 14:58]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 14:58]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+
+Daniel, [2026.12.21 15:00]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e254afcc878343680644e7ae187060b0c44d88d44f535da60bad847c085abc5.png)
+[Contexto 2](../../assets/originals/5ae678219772a97943fa5ce1a4de517f94db740e3130000d34d1b0d53a8cc536.png)
+
+## Bloco 596
+
+[Imagem de contexto](../../assets/originals/aab58b8d8a61808da52733d99b387a0ac7acee00c9c1beef442e60edfe87f471.png)
+
+```text
+Vitorino, [2026.12.21 14:57]
+aparece outra vez
+
+TIMI--NO.08, [2026.12.21 14:58]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 14:58]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ae678219772a97943fa5ce1a4de517f94db740e3130000d34d1b0d53a8cc536.png)
+[Contexto 2](../../assets/originals/aab58b8d8a61808da52733d99b387a0ac7acee00c9c1beef442e60edfe87f471.png)
+
+## Bloco 597
+
+[Imagem de contexto](../../assets/originals/8edf464b945b229eda2a1fb03d78cfecaaf0f416ca5362df4cee0ed3e78f8436.png)
+
+```text
+jessica, [2026.12.21 14:56]
+Da como se estivesse bloqueado
+
+jessica, [2026.12.21 14:57]
+Alguém mais???
+
+Vitorino, [2026.12.21 14:57]
+a esta hora não dá
+
+Vitorino, [2026.12.21 14:57]
+so as 19h
+
+marcinho, [2026.12.21 14:57]
+ok
+
+Vitorino, [2026.12.21 14:57]
+aparece outra vez
+
+TIMI--NO.08, [2026.12.21 14:58]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 14:58]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aab58b8d8a61808da52733d99b387a0ac7acee00c9c1beef442e60edfe87f471.png)
+[Contexto 2](../../assets/originals/8edf464b945b229eda2a1fb03d78cfecaaf0f416ca5362df4cee0ed3e78f8436.png)
+
+## Bloco 598
+
+[Imagem de contexto](../../assets/originals/f9fa1dd17c729cdc9a0042ca4995602c925324541d8ac6ea8eccfda8fcca1bdc.png)
+
+```text
+Manoel, [2026.12.21 14:56]
+👏
+
+Lurdes, [2026.12.21 14:56]
+Parabéns
+
+nicoly, [2026.12.21 14:56]
+Parabéns 👏👏
+
+andreia, [2026.12.21 14:56]
+parabéns
+
+jessica, [2026.12.21 14:56]
+Não estou conseguindo usar o código
+
+jessica, [2026.12.21 14:56]
+Da como se estivesse bloqueado
+
+jessica, [2026.12.21 14:57]
+Alguém mais???
+
+Vitorino, [2026.12.21 14:57]
+a esta hora não dá
+
+Vitorino, [2026.12.21 14:57]
+so as 19h
+
+marcinho, [2026.12.21 14:57]
+ok
+
+Vitorino, [2026.12.21 14:57]
+aparece outra vez
+
+TIMI--NO.08, [2026.12.21 14:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a0a1c4c735519eb2e512b83da14b7c4644c98ef683c90c158aea8449fa5e8e4.png)
+[Contexto 2](../../assets/originals/f9fa1dd17c729cdc9a0042ca4995602c925324541d8ac6ea8eccfda8fcca1bdc.png)
+
