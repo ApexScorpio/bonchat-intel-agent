@@ -11170,3 +11170,117 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/1eae0e04cffa30bee64e61555963314ed3bb73f2863fd0a93bfb2cc9dbfecc08.png)
 [Contexto 2](../../assets/originals/e3f66930dd8eeec631e574338e1d8f5a4daf4577dd4dbd9fb63620b3bf2455e5.png)
 
+## Bloco 479
+
+[Imagem de contexto](../../assets/originals/bdc4c225022eb77fc3ac3bea1302a2bf3bffc46803d27f04c4640daf7f50b8cc.png)
+
+```text
+Selma Paz, [2026.12.21 16:12]
+[ Foto ]
+
+Pedro Valente, [2026.12.21 16:12]
+[ Foto ]
+
+figueira, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3f66930dd8eeec631e574338e1d8f5a4daf4577dd4dbd9fb63620b3bf2455e5.png)
+[Contexto 2](../../assets/originals/bdc4c225022eb77fc3ac3bea1302a2bf3bffc46803d27f04c4640daf7f50b8cc.png)
+
+## Bloco 480
+
+[Imagem de contexto](../../assets/originals/e0d55cd7c6149cf35c660d5c2dd5b4f21c1baca742a806954a2a55eb5eefa8f3.png)
+
+```text
+Selma Paz, [2026.12.21 16:12]
+[ Foto ]
+
+Pedro Valente, [2026.12.21 16:12]
+[ Foto ]
+
+figueira, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bdc4c225022eb77fc3ac3bea1302a2bf3bffc46803d27f04c4640daf7f50b8cc.png)
+[Contexto 2](../../assets/originals/e0d55cd7c6149cf35c660d5c2dd5b4f21c1baca742a806954a2a55eb5eefa8f3.png)
+
+## Bloco 481
+
+[Imagem de contexto](../../assets/originals/2d957cdb478df8f9e13cce66d389953874a75ea242a35e4b3fb7c3df775ab98f.png)
+
+```text
+Narciso, [2026.12.21 16:12]
+[ Foto ]
+
+Selma Paz, [2026.12.21 16:12]
+[ Foto ]
+
+Pedro Valente, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e0d55cd7c6149cf35c660d5c2dd5b4f21c1baca742a806954a2a55eb5eefa8f3.png)
+[Contexto 2](../../assets/originals/2d957cdb478df8f9e13cce66d389953874a75ea242a35e4b3fb7c3df775ab98f.png)
+
+## Bloco 482
+
+[Imagem de contexto](../../assets/originals/5d85359b78b99a8f65cc4fa51eba5253256e73b26195f6b1c69991294a4f715d.png)
+
+```text
+Narciso, [2026.12.21 16:12]
+[ Foto ]
+
+Selma Paz, [2026.12.21 16:12]
+[ Foto ]
+
+Pedro Valente, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d957cdb478df8f9e13cce66d389953874a75ea242a35e4b3fb7c3df775ab98f.png)
+[Contexto 2](../../assets/originals/5d85359b78b99a8f65cc4fa51eba5253256e73b26195f6b1c69991294a4f715d.png)
+
+## Bloco 483
+
+[Imagem de contexto](../../assets/originals/539071b6846d29d5cac9546fa69162ab1b2126b6c3e79b8cdbfb981319ee8aaa.png)
+
+```text
+Pedro Soares, [2026.12.21 16:12]
+[ Foto ]
+
+Narciso, [2026.12.21 16:12]
+[ Foto ]
+
+Selma Paz, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d85359b78b99a8f65cc4fa51eba5253256e73b26195f6b1c69991294a4f715d.png)
+[Contexto 2](../../assets/originals/539071b6846d29d5cac9546fa69162ab1b2126b6c3e79b8cdbfb981319ee8aaa.png)
+
+## Bloco 484
+
+[Imagem de contexto](../../assets/originals/eb4f11d13dec7b38a3c00bd374ca648ab9b6c61eafd6d77f0131395f7823dcab.png)
+
+```text
+Pedro Soares, [2026.12.21 16:12]
+[ Foto ]
+
+Narciso, [2026.12.21 16:12]
+[ Foto ]
+
+Selma Paz, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/539071b6846d29d5cac9546fa69162ab1b2126b6c3e79b8cdbfb981319ee8aaa.png)
+[Contexto 2](../../assets/originals/eb4f11d13dec7b38a3c00bd374ca648ab9b6c61eafd6d77f0131395f7823dcab.png)
+
