@@ -9567,3 +9567,210 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/b65aba3aaf3a054494a7ae5ebaf549b34179611a0b03ca84b0ce101355328c2d.png)
 [Contexto 2](../../assets/originals/a3e159f4599760b1bec2e7d375fd9276d70dcf16029b4eee78815fe202ec8d7a.png)
 
+## Bloco 409
+
+[Imagem de contexto](../../assets/originals/5dc272743c539f138cb721c1d3229612514565281047028c8bc3174d3ef7f95f.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.21 16:13]
+[ Foto ]
+
+pereira, [2026.12.21 16:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/822ec1706056eb9c5597460e545344e07a53f58a9252075148513f9d4743e47f.png)
+[Contexto 2](../../assets/originals/5dc272743c539f138cb721c1d3229612514565281047028c8bc3174d3ef7f95f.png)
+
+## Bloco 410
+
+[Imagem de contexto](../../assets/originals/68b83cd42c2e4df63a7112cafd7f1477cd08ee4c70f8d29f36732270cbcafa93.png)
+
+```text
+TIMI, [2026.12.21 16:13]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Rogério, [2026.12.21 16:13]
+certo
+
+Enoque Sabino, [2026.12.21 16:13]
+[ Arquivo : Screenshot_20261221_131257_X.jpg ]
+
+Sirlei Aparecida Silva, [2026.12.21 16:13]
+[ Foto ]
+
+pereira, [2026.12.21 16:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8e3d51787a26ead0717922fd7ddb3a11800c903579a3362fa70d181ffbf4962b.png)
+[Contexto 2](../../assets/originals/68b83cd42c2e4df63a7112cafd7f1477cd08ee4c70f8d29f36732270cbcafa93.png)
+
+## Bloco 411
+
+[Imagem de contexto](../../assets/originals/756cd77132c9392c221368742814aa0758fd8495d1d7d8b1b6f3ecef9d113f48.png)
+
+```text
+TIMI, [2026.12.21 16:13]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Rogério, [2026.12.21 16:13]
+certo
+
+Enoque Sabino, [2026.12.21 16:13]
+[ Arquivo : Screenshot_20261221_131257_X.jpg ]
+
+Sirlei Aparecida Silva, [2026.12.21 16:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/68b83cd42c2e4df63a7112cafd7f1477cd08ee4c70f8d29f36732270cbcafa93.png)
+[Contexto 2](../../assets/originals/756cd77132c9392c221368742814aa0758fd8495d1d7d8b1b6f3ecef9d113f48.png)
+
+## Bloco 412
+
+[Imagem de contexto](../../assets/originals/9fd9b32bd1bfee2008c00f445ad6d1d1dcb94fbd0f1c26e48b2fb9aa3ac75302.png)
+
+```text
+vanessa, [2026.12.21 16:13]
+certo
+
+Agnalda, [2026.12.21 16:13]
+👍🏾👍🏾
+
+Ana pimpão, [2026.12.21 16:13]
+si
+
+TIMI, [2026.12.21 16:13]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Rogério, [2026.12.21 16:13]
+certo
+
+Enoque Sabino, [2026.12.21 16:13]
+[ Arquivo : Screenshot_20261221_131257_X.jpg ]
+
+Sirlei Aparecida Silva, [2026.12.21 16:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/756cd77132c9392c221368742814aa0758fd8495d1d7d8b1b6f3ecef9d113f48.png)
+[Contexto 2](../../assets/originals/9fd9b32bd1bfee2008c00f445ad6d1d1dcb94fbd0f1c26e48b2fb9aa3ac75302.png)
+
+## Bloco 413
+
+[Imagem de contexto](../../assets/originals/e0462e8d0b306a007da82de3e086c479875e371d939055203656940a89b205aa.png)
+
+```text
+Tavares, [2026.12.21 16:13]
+[ Foto ]
+
+joão miguel, [2026.12.21 16:13]
+ok.
+
+Elias, [2026.12.21 16:13]
+ok🚀🚀🚀
+
+vanessa, [2026.12.21 16:13]
+certo
+
+Agnalda, [2026.12.21 16:13]
+👍🏾👍🏾
+
+Ana pimpão, [2026.12.21 16:13]
+si
+
+TIMI, [2026.12.21 16:13]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Rogério, [2026.12.21 16:13]
+certo
+
+Enoque Sabino, [2026.12.21 16:13]
+[ Arquivo : Screenshot_20261221_131257_X.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9fd9b32bd1bfee2008c00f445ad6d1d1dcb94fbd0f1c26e48b2fb9aa3ac75302.png)
+[Contexto 2](../../assets/originals/e0462e8d0b306a007da82de3e086c479875e371d939055203656940a89b205aa.png)
+
+## Bloco 414
+
+[Imagem de contexto](../../assets/originals/a8f9931e6300c5861be16aadc6580cd5d4b455ff29322ed1a227f5b195c8e07b.png)
+
+```text
+Tavares, [2026.12.21 16:13]
+[ Foto ]
+
+joão miguel, [2026.12.21 16:13]
+ok.
+
+Elias, [2026.12.21 16:13]
+ok🚀🚀🚀
+
+vanessa, [2026.12.21 16:13]
+certo
+
+Agnalda, [2026.12.21 16:13]
+👍🏾👍🏾
+
+Ana pimpão, [2026.12.21 16:13]
+si
+
+TIMI, [2026.12.21 16:13]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e0462e8d0b306a007da82de3e086c479875e371d939055203656940a89b205aa.png)
+[Contexto 2](../../assets/originals/a8f9931e6300c5861be16aadc6580cd5d4b455ff29322ed1a227f5b195c8e07b.png)
+
+## Bloco 415
+
+[Imagem de contexto](../../assets/originals/a3c2951e3c57cfded97519dc0011e3e32a9ee387606861b7d7bdfd6ba220af8b.png)
+
+```text
+Diane, [2026.12.21 16:13]
+Ok
+
+Tavares, [2026.12.21 16:13]
+[ Foto ]
+
+joão miguel, [2026.12.21 16:13]
+ok.
+
+Elias, [2026.12.21 16:13]
+ok🚀🚀🚀
+
+vanessa, [2026.12.21 16:13]
+certo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e53f22ee2c73484d967ed4cf966f94f7004ed240bcd8ef4590955551a7089350.png)
+[Contexto 2](../../assets/originals/a3c2951e3c57cfded97519dc0011e3e32a9ee387606861b7d7bdfd6ba220af8b.png)
+
