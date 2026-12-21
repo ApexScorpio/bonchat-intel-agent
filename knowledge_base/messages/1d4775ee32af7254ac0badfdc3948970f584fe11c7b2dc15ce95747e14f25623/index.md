@@ -7572,3 +7572,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7ad7b94c272ac981e99d9d932c18ae8f6d9b1c12885b1003d2e3973af1a19fe7.png)
 [Contexto 8](../../assets/originals/5b2c0bdf0d47a3bcf6da5162aecd85c79bea3ed081c933dc0f0ec5e8ed538e01.png)
 
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/cdc3264844cece5495d9cf6f2e567af136c9943895a56ad0257325d2fce9db41.png)
+
+```text
+Rui Santos, [2026.12.20 13:10]
+[ Foto ]
+
+Maria, [2026.12.20 13:10]
+[ Foto ]
+
+Rui Santos, [2026.12.20 13:10]
+ultimo dia aproveitar
+
+Maria, [2026.12.20 13:11]
+Por minha sugestão, o meu amigo tornou-se parceiro TIMI, recebeu o dispositivo T5 para começar a ganhar dinheiro e ainda obteve o benefício de 7 dias de rendimentos do dispositivo T6.
+
+Maria, [2026.12.20 13:11]
+[ Foto ]
+
+Maria, [2026.12.20 13:13]
+Olá a todos, sou a Maria. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b2c0bdf0d47a3bcf6da5162aecd85c79bea3ed081c933dc0f0ec5e8ed538e01.png)
+[Contexto 2](../../assets/originals/d0c907a4e554144ffad2607b5898ca0826404818e4c93d342ee02465b9e8cdd9.png)
+[Contexto 3](../../assets/originals/a4d5304a3cb835de71885f70d1ca4aa7cc5c922a3e97a4359d9205ed46f33623.png)
+[Contexto 4](../../assets/originals/112a93b052b22e53c00e4632bec447004377ccda162c8d2276db9bd5444858dc.png)
+[Contexto 5](../../assets/originals/18d72c3f6638396b7ce72f9dcda1c853a669e5dfc7af5af3f9389af47c9cf281.png)
+[Contexto 6](../../assets/originals/ff2131eec6f31ed70acd5675503369d0e1bea11a815ec6f34c11cbbd2c8c146b.png)
+[Contexto 7](../../assets/originals/6c09ed019d08c2d91f39454953490dfb4e4751e3097edd69db8638839d5192d9.png)
+[Contexto 8](../../assets/originals/cdc3264844cece5495d9cf6f2e567af136c9943895a56ad0257325d2fce9db41.png)
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/325a1da169b1f5b7fb3524dc90669b3a506f31e83a7c0e74dbd815f2644d9512.png)
+
+```text
+Aline, [2026.12.20 13:04]
+Ontem foi uma noite muito especial! ❤️
+
+Organizei um jantar que reuniu quase 90 pessoas, num ambiente de convívio, partilha e união, onde tivemos também a presença ilustre do nosso Embaixador Oficial da TIMI, Francisco Roberto.
+
+Foi uma oportunidade fantástica para juntar parceiros e muitos dos seus convidados, pessoas que tiveram a oportunidade de conhecer um pouco melhor a TIMI, os seus projetos e as oportunidades que a empresa oferece.
+
+Tivemos o privilégio de ouvir algumas palavras motivadoras do Francisco Roberto, que certamente vieram acrescentar ainda mais valor a esta noite, despertando curiosidade, interesse e vontade de conhecer melhor este projeto.
+
+Agora, o nosso objetivo é dar continuidade a este primeiro contacto! Queremos que todos aqueles que estiveram presentes, que ouviram falar da TIMI com tanto interesse e que ficaram curiosos com esta oportunidade, possam dar o próximo passo e, quem sabe, tornar-se também membros desta grande família.
+
+Porque cada encontro pode ser o início de uma nova oportunidade, cada conversa pode abrir uma porta e cada pessoa pode fazer parte de algo maior!
+
+A TIMI cresce com pessoas, com união e com oportunidades. E esta noite foi mais uma prova disso! 💚🖤💛
+
+#TIMI #TIMISharingTechnology #JantarDeEquipa #CrescemosJuntos #NovasOportunidades
+
+Aline, [2026.12.20 13:06]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:06]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:06]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:06]
+[ Vídeo ]
+
+Carolina, [2026.12.20 13:08]
+Boa tarde
+
+João silva, [2026.12.20 13:08]
+boa tarde
+
+Roberto, [2026.12.20 13:09]
+Boa tarde
+
+Rui Santos, [2026.12.20 13:10]
+[ Foto ]
+
+Maria, [2026.12.20 13:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cdc3264844cece5495d9cf6f2e567af136c9943895a56ad0257325d2fce9db41.png)
+[Contexto 2](../../assets/originals/14d467b30756ef58a64942e1a6e6fa217cdb30c3aaf3369a36b50ab479610c36.png)
+[Contexto 3](../../assets/originals/adf6f7e66b331180de1e1e5d5b56745f7d520bb3e809858092cd561d0089b669.png)
+[Contexto 4](../../assets/originals/a866d9988cd31b76c4d67f82bfbf5c69176b16c5208958dbc3691124cac788ca.png)
+[Contexto 5](../../assets/originals/8589687ce11b81621b4bfe3911dbd155ace2d8440c117712bcab8468e3dd4cfe.png)
+[Contexto 6](../../assets/originals/8fc1e4fe4476b337f66cb118b6cba7b3092810654553ae5e90e94a4dbba2d701.png)
+[Contexto 7](../../assets/originals/894d1c25d83d9c6259c6bb16832327d07a629ea933eaa6bbeba36e3be17bdcaf.png)
+[Contexto 8](../../assets/originals/325a1da169b1f5b7fb3524dc90669b3a506f31e83a7c0e74dbd815f2644d9512.png)
+
