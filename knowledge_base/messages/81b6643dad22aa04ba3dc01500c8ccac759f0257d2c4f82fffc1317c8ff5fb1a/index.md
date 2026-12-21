@@ -8608,3 +8608,124 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/71ed738b7d5fd2002df6cc9e888d8f1796d61f378cf6ada152f2b0ee22a05acc.png)
 [Contexto 2](../../assets/originals/a10919c9cf7a4cc46cadf0fe6821578f283164be8d3bb7f7513ba3245c9a536d.png)
 
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/193239366f1cdf555e5eab21238d6c6dfbf3056cdf368af1be602a6b501465f1.png)
+
+```text
+vania reis, [2026.12.21 16:14]
+[ Foto ]
+
+Laura, [2026.12.21 16:14]
+1,56
+
+marcinho, [2026.12.21 16:14]
+obrigado
+
+nunes, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45cd6a962a29c043000610ce367f9a302a41d5f22271c6dbdc4202db290dd6c4.png)
+[Contexto 2](../../assets/originals/193239366f1cdf555e5eab21238d6c6dfbf3056cdf368af1be602a6b501465f1.png)
+
+## Bloco 374
+
+[Imagem de contexto](../../assets/originals/b0f9e8a260f3362b76f48477c28abc6b588a5f3d321d5f4f20d21d45d6514f0b.png)
+
+```text
+Stéphanie, [2026.12.21 16:14]
+chama o gestor, tens direito a 10usdt
+
+Neguin, [2026.12.21 16:14]
+0.83
+muito obrigado
+
+Jesselainy Quaresma, [2026.12.21 16:14]
+o,18
+
+Ana pimpão, [2026.12.21 16:14]
+1.40
+
+vania reis, [2026.12.21 16:14]
+[ Foto ]
+
+Laura, [2026.12.21 16:14]
+1,56
+
+marcinho, [2026.12.21 16:14]
+obrigado
+
+nunes, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/193239366f1cdf555e5eab21238d6c6dfbf3056cdf368af1be602a6b501465f1.png)
+[Contexto 2](../../assets/originals/b0f9e8a260f3362b76f48477c28abc6b588a5f3d321d5f4f20d21d45d6514f0b.png)
+
+## Bloco 375
+
+[Imagem de contexto](../../assets/originals/80c0060e4365484ab996d13272a5f46c3076e7d11c52a9de812fd11fdb6d0179.png)
+
+```text
+Graziele, [2026.12.21 16:14]
+[ Foto ]
+
+Stéphanie, [2026.12.21 16:14]
+chama o gestor, tens direito a 10usdt
+
+Neguin, [2026.12.21 16:14]
+0.83
+muito obrigado
+
+Jesselainy Quaresma, [2026.12.21 16:14]
+o,18
+
+Ana pimpão, [2026.12.21 16:14]
+1.40
+
+vania reis, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/687a149dc0421c91780ada7712e9b9101c351e175c23f7feb36ef01c02f281c7.png)
+[Contexto 2](../../assets/originals/80c0060e4365484ab996d13272a5f46c3076e7d11c52a9de812fd11fdb6d0179.png)
+
+## Bloco 376
+
+[Imagem de contexto](../../assets/originals/c449b30378c73e741e2a58c2be9d0483bcfa8c427f162a19995700accc1357ae.png)
+
+```text
+marcia, [2026.12.21 16:14]
+1.12
+
+Francisco, [2026.12.21 16:14]
+1,27 obrigado
+
+Graziele, [2026.12.21 16:14]
+[ Foto ]
+
+Stéphanie, [2026.12.21 16:14]
+chama o gestor, tens direito a 10usdt
+
+Neguin, [2026.12.21 16:14]
+0.83
+muito obrigado
+
+Jesselainy Quaresma, [2026.12.21 16:14]
+o,18
+
+Ana pimpão, [2026.12.21 16:14]
+1.40
+
+vania reis, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/80c0060e4365484ab996d13272a5f46c3076e7d11c52a9de812fd11fdb6d0179.png)
+[Contexto 2](../../assets/originals/c449b30378c73e741e2a58c2be9d0483bcfa8c427f162a19995700accc1357ae.png)
+
