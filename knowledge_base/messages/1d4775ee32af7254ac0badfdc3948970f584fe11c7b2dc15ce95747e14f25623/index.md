@@ -2959,3 +2959,281 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/22f62643711f35f59765f8813d900e2306c624eb14a028eeb854edbc239d02b3.png)
 [Contexto 8](../../assets/originals/f857425647ab9872674ae3b0528114a49c79e02fc0e4e5e3d8a086c41691ba1b.png)
 
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/0da8a72cb7c21f4be12e870549b1ac7e1588ab6d9ac11a6e47f2d89c71024e21.png)
+
+```text
+Afonso, [2026.12.20 21:11]
+TiMi 017
+
+Gouveia, [2026.12.20 21:11]
+Timi 022
+
+Yuri, [2026.12.20 21:11]
+eu
+
+Sílvia Diogo, [2026.12.20 21:13]
+parabéns 🎉
+
+Henriques Ferreira, [2026.12.20 21:13]
+é meu o 046
+
+Vanessa Cardoso, [2026.12.20 21:13]
+timi 065
+
+Joao Ursu, [2026.12.20 21:13]
+e meu
+
+Daisy, [2026.12.20 21:13]
+Parabéns
+
+MORETTO, [2026.12.20 21:13]
+eu so o TIMI011
+
+Vanessa Cardoso, [2026.12.20 21:13]
+acabei de entrar boa noite
+
+Adaisa, [2026.12.20 21:13]
+Timi 90
+
+Costa, [2026.12.20 21:13]
+Parabéns 👏👏👏
+
+Gabriel Lucas, [2026.12.20 21:13]
+TIMI050
+
+Josiana, [2026.12.20 21:14]
+parabéns
+
+Suely Domingues, [2026.12.20 21:14]
+Parabéns 46
+
+Marco, [2026.12.20 21:14]
+parabéns 👏👏
+
+Márcia Pereira, [2026.12.20 21:14]
+parabens kaue ganhas te o 2 segundo premio de 60 usdt
+
+Brito, [2026.12.20 21:14]
+TIMI13
+
+Marlon BRASIL, [2026.12.20 21:14]
+parabéns quem ganhou
+
+Angela Sousa, [2026.12.20 21:14]
+050 é meu
+
+Eva Horta, [2026.12.20 21:14]
+timi28
+
+kaue, [2026.12.20 21:14]
+046 é meu!!
+
+João Batista, [2026.12.20 21:14]
+TIMI001 Escolhi fui o primeiro
+
+roxana montes, [2026.12.20 21:14]
+Parabéns
+
+maria quintinhas, [2026.12.20 21:14]
+Parabéns
+
+Victor Bravo, [2026.12.20 21:14]
+TIMI0060
+
+Nuno Rebelo, [2026.12.20 21:14]
+💪
+
+Márcia Pereira, [2026.12.20 21:14]
+ha pouca gente na interação
+
+fabinho, [2026.12.20 21:14]
+Presente TIMI-68
+
+F.lopes, [2026.12.20 21:14]
+parabéns
+
+Jorgedias, [2026.12.20 21:14]
+parabéns
+
+FabioPires, [2026.12.20 21:14]
+😝😝😝😝
+
+Tiago, [2026.12.20 21:14]
+parabéns
+
+Gilberto, [2026.12.20 21:14]
+Parabéns
+
+lorena, [2026.12.20 21:14]
+parabéns
+
+João Batista, [2026.12.20 21:14]
+TIMI001 Escolhi fui o primeiro
+
+Vanessa Cardoso, [2026.12.20 21:14]
+só consegui entrar agora
+
+Andreia Lima, [2026.12.20 21:14]
+tiimi015
+
+Mari, [2026.12.20 21:14]
+46. que ganhou
+
+Daisy, [2026.12.20 21:14]
+Isso me faz lembrar o Theodore 😁
+
+Suzi, [2026.12.20 21:14]
+parabéns
+
+Arlinda, [2026.12.20 21:14]
+parabéns
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b115058adaa2d5d3486aa7529899cb9205957a89390e3cf6ee38dc56f8b972eb.png)
+[Contexto 2](../../assets/originals/cb62b680336f285dd3c2166a74a662ad07c68427c86d05716c2008933b85bb4a.png)
+[Contexto 3](../../assets/originals/927f978a4c368d461794ff778d2661bd54295fe544143fb9e7e361c3c4804e70.png)
+[Contexto 4](../../assets/originals/a54a361e390daf5931e5988f3fe6bac8426d4cef20827b8773e4ffb5f02a5dcf.png)
+[Contexto 5](../../assets/originals/8d5cf676ccb446d9cc7d5cb1127699eabb5edd24d7ee7924f56e1f83cffe91cc.png)
+[Contexto 6](../../assets/originals/1e2bad125e6c359f69d8561774db3615a31c2394d490be47d5ba70c238677205.png)
+[Contexto 7](../../assets/originals/e3c452dc6c428da2b9a02c7293f120d63afe555ede3ab9ec079212be6e258478.png)
+[Contexto 8](../../assets/originals/0da8a72cb7c21f4be12e870549b1ac7e1588ab6d9ac11a6e47f2d89c71024e21.png)
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/dff9d447decfafbd492fc498f6db0ca647bd2f94f29663bd30d98e9b696298c8.png)
+
+```text
+Nuno Rebelo, [2026.12.20 21:10]
+💪
+
+Costa, [2026.12.20 21:10]
+Parabens 👏👏👏
+
+maria quintinhas, [2026.12.20 21:10]
+tem psoas que teem 3 numeros diferentes
+
+MORETTO, [2026.12.20 21:10]
+parabéns Luisa
+
+Sidney GTS, [2026.12.20 21:10]
+Thata escolheu antes números
+
+Ligia, [2026.12.20 21:10]
+Parabéns
+
+Agnalda, [2026.12.20 21:10]
+TIMI025
+
+joao pedro, [2026.12.20 21:10]
+Timi 100
+
+Gonçalo, [2026.12.20 21:10]
+Boa noite
+
+Olga, [2026.12.20 21:10]
+parabéns
+
+Daisy, [2026.12.20 21:10]
+Parabéns
+
+Ludovino, [2026.12.20 21:10]
+Começa a loucura 😂😂😂
+
+Suely Domingues, [2026.12.20 21:10]
+parabéns Luiza
+
+Eliezer, [2026.12.20 21:10]
+já coloquei
+
+Vale, [2026.12.20 21:10]
+parabéns
+
+Tiago, [2026.12.20 21:10]
+parabéns
+
+Albertino Costa, [2026.12.20 21:10]
+parabéns 68
+
+nuñez, [2026.12.20 21:10]
+TIMI023
+
+maria quintinhas, [2026.12.20 21:10]
+so podem escolher 1 numero
+
+Diogo Castanheira, [2026.12.20 21:10]
+éeu meti 1.
+
+Jorgedias, [2026.12.20 21:10]
+parabéns
+
+Afonso, [2026.12.20 21:10]
+boa noite
+
+Aline, [2026.12.20 21:10]
+Escreveu errado. Tem que seguir as regras
+
+João Batista, [2026.12.20 21:10]
+TIMI001 Já é meu escolhido
+
+Agnalda, [2026.12.20 21:10]
+parabéns
+
+Rodrigues, [2026.12.20 21:10]
+timi.038
+
+Márcia Pereira, [2026.12.20 21:10]
+[ Vídeo ]
+
+silva, [2026.12.20 21:10]
+TIMI 004
+
+Marlon BRASIL, [2026.12.20 21:10]
+pessoal para de meter números
+
+Diego Lopes, [2026.12.20 21:10]
+parabéns
+
+Márcia Pereira, [2026.12.20 21:11]
+Timi046 de quem é??
+
+Afonso, [2026.12.20 21:11]
+TiMi 017
+
+Gouveia, [2026.12.20 21:11]
+Timi 022
+
+Yuri, [2026.12.20 21:11]
+eu
+
+Sílvia Diogo, [2026.12.20 21:13]
+parabéns 🎉
+
+Henriques Ferreira, [2026.12.20 21:13]
+é meu o 046
+
+Vanessa Cardoso, [2026.12.20 21:13]
+timi 065
+
+Joao Ursu, [2026.12.20 21:13]
+e meu
+
+Daisy, [2026.12.20 21:13]
+Parabéns
+
+MORETTO, [2026.12.20 21:13]
+eu so o TIMI011
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0da8a72cb7c21f4be12e870549b1ac7e1588ab6d9ac11a6e47f2d89c71024e21.png)
+[Contexto 2](../../assets/originals/f913188290aca569f004a3cdce4269a891743c955b936bb94973b23b92d3b157.png)
+[Contexto 3](../../assets/originals/b9da266c23c259b869ac00fd3ebfeec65a68967ef45315004791e5046132ca8f.png)
+[Contexto 4](../../assets/originals/93bd4b65f71d1b4e461cfd5fd7328e02c5b4175e4269b8fe0d7730fc6a2665f7.png)
+[Contexto 5](../../assets/originals/a44b096325176b192ae07d3cd31e39e01266a2bca79e56994b63a4bc5d46db09.png)
+[Contexto 6](../../assets/originals/4072ac17b7f2ed058b95368803eef73fdbc7b37cb7748e3f47aa80e0ce3726d2.png)
+[Contexto 7](../../assets/originals/911dbf55f4cb2f95e4f51c2f79fd28f923cb1d65ed69f1b3ceed8830fac26501.png)
+[Contexto 8](../../assets/originals/dff9d447decfafbd492fc498f6db0ca647bd2f94f29663bd30d98e9b696298c8.png)
+
