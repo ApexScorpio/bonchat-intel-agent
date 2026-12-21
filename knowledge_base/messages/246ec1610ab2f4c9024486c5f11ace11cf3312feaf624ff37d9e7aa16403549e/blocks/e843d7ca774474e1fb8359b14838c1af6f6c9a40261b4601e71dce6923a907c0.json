@@ -1,0 +1,123 @@
+{
+  "raw_text": "TIMI, [2026.12.21 00:02]\r\n🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!\r\n\r\nPara celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!\r\n\r\nAté às 23h59 do dia 23 de dezembro!\r\n\r\n🎁 A recompensa de recomendação continua com um aumento extra de 50%!\r\nRecompensa de recomendação T3: 56 USDT → 84 USDT\r\nRecompensa de recomendação T4: 195 USDT → 292,5 USDT\r\nRecompensa de recomendação T5: 405 USDT → 607,5 USDT\r\n\r\nEm segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.\r\n\r\nCompra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.\r\nCompra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.\r\nCompra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.\r\n\r\nPedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.\r\n\r\nFátima Pires, [2026.12.21 10:07]\r\n[ Vídeo ]\r\n\r\nFátima Pires, [2026.12.21 10:07]\r\n[ Vídeo ]\r\n\r\nFátima Pires, [2026.12.21 10:07]\r\n[ Vídeo ]\r\n\r\nRutinha, [2026.12.21 10:09]\r\nBom dia\r\n\r\nsilva, [2026.12.21 10:09]\r\nbom dia\r\n\r\nTIMI Administrator, [2026.12.21 10:10]\r\n[ Vídeo ]",
+  "raw_sha256": "d666dc02eddc824e97bed9e53be9e636f2d62007c7afb59bffc00052cd0dd4b7",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-21",
+      "time": "00:02",
+      "offset": 0
+    },
+    {
+      "author": "Fátima Pires",
+      "date": "2026-12-21",
+      "time": "10:07",
+      "offset": 963
+    },
+    {
+      "author": "Fátima Pires",
+      "date": "2026-12-21",
+      "time": "10:07",
+      "offset": 1010
+    },
+    {
+      "author": "Fátima Pires",
+      "date": "2026-12-21",
+      "time": "10:07",
+      "offset": 1057
+    },
+    {
+      "author": "Rutinha",
+      "date": "2026-12-21",
+      "time": "10:09",
+      "offset": 1104
+    },
+    {
+      "author": "silva",
+      "date": "2026-12-21",
+      "time": "10:09",
+      "offset": 1144
+    },
+    {
+      "author": "TIMI Administrator",
+      "date": "2026-12-21",
+      "time": "10:10",
+      "offset": 1182
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    648,
+    193
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T22:44:14.333301",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 6,
+      "visible_controls": 5,
+      "begin_elapsed_seconds": 1.2637157998979092,
+      "frame_hash": "56175a5afbfd278225d37e9d3cdc195ee8b7378197005f1912f6a04cc8acbd8f"
+    },
+    {
+      "count": 7,
+      "retained_before_extension": 6,
+      "wheel_step": 600,
+      "wheel_cap": 600,
+      "advance_elapsed_seconds": 1.9908873999956995,
+      "visible_controls_before": 3,
+      "selected_visible_before": 3,
+      "frame_hash": "26a79ba64f9c11b02ddd390b0f0a285634ddab077350114482f30a48e96842c1",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.7490885998122394,
+  "elapsed_seconds": 6.643498299876228,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "134195a447b9d0e84511437e4bb9db4562dfd96999dd389b395c2d6f6cd11096",
+    "after_sha256": "134195a447b9d0e84511437e4bb9db4562dfd96999dd389b395c2d6f6cd11096"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "56175a5afbfd278225d37e9d3cdc195ee8b7378197005f1912f6a04cc8acbd8f",
+      "original_sha256": "e6da2b5c774fc43f0f18a0ad4a5013428f50cc72704a0fb43ff161ec109df560"
+    },
+    {
+      "frame_hash": "26a79ba64f9c11b02ddd390b0f0a285634ddab077350114482f30a48e96842c1",
+      "original_sha256": "79bc33ae9fae98932f6f343cb89a6d8420bd2abd1119c468f17bb2925dd80165"
+    }
+  ],
+  "frame_hash": "26a79ba64f9c11b02ddd390b0f0a285634ddab077350114482f30a48e96842c1",
+  "original_sha256": "79bc33ae9fae98932f6f343cb89a6d8420bd2abd1119c468f17bb2925dd80165",
+  "scan_key": "246ec1610ab2f4c9024486c5f11ace11cf3312feaf624ff37d9e7aa16403549e",
+  "block_id": "e843d7ca774474e1fb8359b14838c1af6f6c9a40261b4601e71dce6923a907c0",
+  "context_images": [
+    {
+      "frame_hash": "56175a5afbfd278225d37e9d3cdc195ee8b7378197005f1912f6a04cc8acbd8f",
+      "original_sha256": "e6da2b5c774fc43f0f18a0ad4a5013428f50cc72704a0fb43ff161ec109df560",
+      "image": "knowledge_base/assets/originals/e6da2b5c774fc43f0f18a0ad4a5013428f50cc72704a0fb43ff161ec109df560.png"
+    },
+    {
+      "frame_hash": "26a79ba64f9c11b02ddd390b0f0a285634ddab077350114482f30a48e96842c1",
+      "original_sha256": "79bc33ae9fae98932f6f343cb89a6d8420bd2abd1119c468f17bb2925dd80165",
+      "image": "knowledge_base/assets/originals/79bc33ae9fae98932f6f343cb89a6d8420bd2abd1119c468f17bb2925dd80165.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/79bc33ae9fae98932f6f343cb89a6d8420bd2abd1119c468f17bb2925dd80165.png",
+  "context_image_kind": "conversation_screenshot"
+}
