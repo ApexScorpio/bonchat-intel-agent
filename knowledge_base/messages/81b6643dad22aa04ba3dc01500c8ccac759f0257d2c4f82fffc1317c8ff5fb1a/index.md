@@ -15294,3 +15294,233 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/8fcafd2e2e880fe7da52a677e3ce8a3a2b3d399eba7927894013a3f7607d9a99.png)
 [Contexto 2](../../assets/originals/18d8e43704af5dcaae19eafc17ccc605cf42e93b28cc410aff51228e6d9342b7.png)
 
+## Bloco 611
+
+[Imagem de contexto](../../assets/originals/450ee1fd3188053534ecc18880b63f0b6e6a79590b871b16d2df69baa32eba53.png)
+
+```text
+Joana Victória💎, [2026.12.21 14:41]
+Bom dia Parceiros TIMI.
+
+Na reunião  organizada   pela  Raquel Raimundo, eu e vários parceiros da minha equipa tivemos o prazer de ser convidados a participar. 
+Foi um momento muito especial, cheio de união, partilha e boa energia.
+
+A Raquel fez um balanço muito positivo e com muito orgulho do desempenho da sua equipa durante o ano de 2026 .
+ Reconhecendo  o esforço e dedicação  que cada um colocou neste projeto.
+
+O Fernando, com a sua  visão empresarial anunciou que está a desenvolver um novo modelo de financiamento para a aquisição de equipamentos TIMI, que irá apresentar brevemente. 
+Uma novidade que será  uma mais valia para os parceiros e a TIMI.  
+
+No final, como estamos nesta época tão mágica de Natal, todos recebemos pequenas lembranças, oferecidas com muito carinho. 
+
+Foi uma reunião verdadeiramente especial, que nos deixou o coração cheio e ainda mais unidos como equipa.
+
+Obrigada Raquel 🥰
+Obrigado Fernando / Centro Formação  Carnaxide.
+Na TIMI estamos sempre a evoluir . 💎
+
+Joana Victória💎, [2026.12.21 14:41]
+[ Vídeo ]
+
+Ângelo, [2026.12.21 14:42]
+👏🏻👏🏻
+
+Eduardo, [2026.12.21 14:44]
+muito bom parceiros TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18d8e43704af5dcaae19eafc17ccc605cf42e93b28cc410aff51228e6d9342b7.png)
+[Contexto 2](../../assets/originals/450ee1fd3188053534ecc18880b63f0b6e6a79590b871b16d2df69baa32eba53.png)
+
+## Bloco 612
+
+[Imagem de contexto](../../assets/originals/9a6d4293aa1d0e4217569c0639a0a72b5f5473c84ab62eb7ce2f2716e832ce10.png)
+
+```text
+Joana Victória💎, [2026.12.21 14:41]
+Bom dia Parceiros TIMI.
+
+Na reunião  organizada   pela  Raquel Raimundo, eu e vários parceiros da minha equipa tivemos o prazer de ser convidados a participar. 
+Foi um momento muito especial, cheio de união, partilha e boa energia.
+
+A Raquel fez um balanço muito positivo e com muito orgulho do desempenho da sua equipa durante o ano de 2026 .
+ Reconhecendo  o esforço e dedicação  que cada um colocou neste projeto.
+
+O Fernando, com a sua  visão empresarial anunciou que está a desenvolver um novo modelo de financiamento para a aquisição de equipamentos TIMI, que irá apresentar brevemente. 
+Uma novidade que será  uma mais valia para os parceiros e a TIMI.  
+
+No final, como estamos nesta época tão mágica de Natal, todos recebemos pequenas lembranças, oferecidas com muito carinho. 
+
+Foi uma reunião verdadeiramente especial, que nos deixou o coração cheio e ainda mais unidos como equipa.
+
+Obrigada Raquel 🥰
+Obrigado Fernando / Centro Formação  Carnaxide.
+Na TIMI estamos sempre a evoluir . 💎
+
+Joana Victória💎, [2026.12.21 14:41]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8989613529fe39dad303883e580f2b8d49c1fd4547012a05fc20c3afd75b1572.png)
+[Contexto 2](../../assets/originals/9a6d4293aa1d0e4217569c0639a0a72b5f5473c84ab62eb7ce2f2716e832ce10.png)
+
+## Bloco 613
+
+[Imagem de contexto](../../assets/originals/f76c038eb131662e04ed0c64e78862652c0b61cef6e6cc87b0cfb32610b503cc.png)
+
+```text
+Joana Victória💎, [2026.12.21 14:41]
+[ Foto ]
+
+Joana Victória💎, [2026.12.21 14:41]
+Bom dia Parceiros TIMI.
+
+Na reunião  organizada   pela  Raquel Raimundo, eu e vários parceiros da minha equipa tivemos o prazer de ser convidados a participar. 
+Foi um momento muito especial, cheio de união, partilha e boa energia.
+
+A Raquel fez um balanço muito positivo e com muito orgulho do desempenho da sua equipa durante o ano de 2026 .
+ Reconhecendo  o esforço e dedicação  que cada um colocou neste projeto.
+
+O Fernando, com a sua  visão empresarial anunciou que está a desenvolver um novo modelo de financiamento para a aquisição de equipamentos TIMI, que irá apresentar brevemente. 
+Uma novidade que será  uma mais valia para os parceiros e a TIMI.  
+
+No final, como estamos nesta época tão mágica de Natal, todos recebemos pequenas lembranças, oferecidas com muito carinho. 
+
+Foi uma reunião verdadeiramente especial, que nos deixou o coração cheio e ainda mais unidos como equipa.
+
+Obrigada Raquel 🥰
+Obrigado Fernando / Centro Formação  Carnaxide.
+Na TIMI estamos sempre a evoluir . 💎
+
+Joana Victória💎, [2026.12.21 14:41]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f2766787e18071595b3f6c29401970aaa96f0e1ba9d7d079835eb2116ee2e76.png)
+[Contexto 2](../../assets/originals/f76c038eb131662e04ed0c64e78862652c0b61cef6e6cc87b0cfb32610b503cc.png)
+
+## Bloco 614
+
+[Imagem de contexto](../../assets/originals/fc2f501b52df9d836f91568bb239f66af4c58aef819dde27e0dd084362775d49.png)
+
+```text
+Joana Victória💎, [2026.12.21 14:41]
+[ Foto ]
+
+Joana Victória💎, [2026.12.21 14:41]
+Bom dia Parceiros TIMI.
+
+Na reunião  organizada   pela  Raquel Raimundo, eu e vários parceiros da minha equipa tivemos o prazer de ser convidados a participar. 
+Foi um momento muito especial, cheio de união, partilha e boa energia.
+
+A Raquel fez um balanço muito positivo e com muito orgulho do desempenho da sua equipa durante o ano de 2026 .
+ Reconhecendo  o esforço e dedicação  que cada um colocou neste projeto.
+
+O Fernando, com a sua  visão empresarial anunciou que está a desenvolver um novo modelo de financiamento para a aquisição de equipamentos TIMI, que irá apresentar brevemente. 
+Uma novidade que será  uma mais valia para os parceiros e a TIMI.  
+
+No final, como estamos nesta época tão mágica de Natal, todos recebemos pequenas lembranças, oferecidas com muito carinho. 
+
+Foi uma reunião verdadeiramente especial, que nos deixou o coração cheio e ainda mais unidos como equipa.
+
+Obrigada Raquel 🥰
+Obrigado Fernando / Centro Formação  Carnaxide.
+Na TIMI estamos sempre a evoluir . 💎
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4c09f998b27d8acc8f55790b453e86e4bf09d3c078fe0a77bf67ce4214ee38c.png)
+[Contexto 2](../../assets/originals/fc2f501b52df9d836f91568bb239f66af4c58aef819dde27e0dd084362775d49.png)
+
+## Bloco 615
+
+[Imagem de contexto](../../assets/originals/4703fd4b39e3a6e43794760806b24b8aed562ef024118a60e989e249d42c7abc.png)
+
+```text
+Deb, [2026.12.21 14:40]
+uhul 👏🏼
+
+Josefina, [2026.12.21 14:41]
+Boa tarde
+
+Joana Victória💎, [2026.12.21 14:41]
+[ Foto ]
+
+Joana Victória💎, [2026.12.21 14:41]
+Bom dia Parceiros TIMI.
+
+Na reunião  organizada   pela  Raquel Raimundo, eu e vários parceiros da minha equipa tivemos o prazer de ser convidados a participar. 
+Foi um momento muito especial, cheio de união, partilha e boa energia.
+
+A Raquel fez um balanço muito positivo e com muito orgulho do desempenho da sua equipa durante o ano de 2026 .
+ Reconhecendo  o esforço e dedicação  que cada um colocou neste projeto.
+
+O Fernando, com a sua  visão empresarial anunciou que está a desenvolver um novo modelo de financiamento para a aquisição de equipamentos TIMI, que irá apresentar brevemente. 
+Uma novidade que será  uma mais valia para os parceiros e a TIMI.  
+
+No final, como estamos nesta época tão mágica de Natal, todos recebemos pequenas lembranças, oferecidas com muito carinho. 
+
+Foi uma reunião verdadeiramente especial, que nos deixou o coração cheio e ainda mais unidos como equipa.
+
+Obrigada Raquel 🥰
+Obrigado Fernando / Centro Formação  Carnaxide.
+Na TIMI estamos sempre a evoluir . 💎
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc2f501b52df9d836f91568bb239f66af4c58aef819dde27e0dd084362775d49.png)
+[Contexto 2](../../assets/originals/4703fd4b39e3a6e43794760806b24b8aed562ef024118a60e989e249d42c7abc.png)
+
+## Bloco 616
+
+[Imagem de contexto](../../assets/originals/dcac87c1d3179f025103de3e6cba66b66fbf76e853703994cb97d2ce39cea385.png)
+
+```text
+Mary, [2026.12.21 14:38]
+Olá a todos, sou a Mary. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Deb, [2026.12.21 14:40]
+uhul 👏🏼
+
+Josefina, [2026.12.21 14:41]
+Boa tarde
+
+Joana Victória💎, [2026.12.21 14:41]
+[ Foto ]
+
+Joana Victória💎, [2026.12.21 14:41]
+Bom dia Parceiros TIMI.
+
+Na reunião  organizada   pela  Raquel Raimundo, eu e vários parceiros da minha equipa tivemos o prazer de ser convidados a participar. 
+Foi um momento muito especial, cheio de união, partilha e boa energia.
+
+A Raquel fez um balanço muito positivo e com muito orgulho do desempenho da sua equipa durante o ano de 2026 .
+ Reconhecendo  o esforço e dedicação  que cada um colocou neste projeto.
+
+O Fernando, com a sua  visão empresarial anunciou que está a desenvolver um novo modelo de financiamento para a aquisição de equipamentos TIMI, que irá apresentar brevemente. 
+Uma novidade que será  uma mais valia para os parceiros e a TIMI.  
+
+No final, como estamos nesta época tão mágica de Natal, todos recebemos pequenas lembranças, oferecidas com muito carinho. 
+
+Foi uma reunião verdadeiramente especial, que nos deixou o coração cheio e ainda mais unidos como equipa.
+
+Obrigada Raquel 🥰
+Obrigado Fernando / Centro Formação  Carnaxide.
+Na TIMI estamos sempre a evoluir . 💎
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4703fd4b39e3a6e43794760806b24b8aed562ef024118a60e989e249d42c7abc.png)
+[Contexto 2](../../assets/originals/dcac87c1d3179f025103de3e6cba66b66fbf76e853703994cb97d2ce39cea385.png)
+
