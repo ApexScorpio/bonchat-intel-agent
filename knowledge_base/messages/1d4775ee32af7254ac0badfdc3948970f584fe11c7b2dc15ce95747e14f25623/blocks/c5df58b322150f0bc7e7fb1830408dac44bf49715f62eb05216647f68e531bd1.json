@@ -1,0 +1,103 @@
+{
+  "raw_text": "Lucas, [2026.12.20 21:24]\r\nativo ativo feliz natal\r\n\r\nHenriques Ferreira, [2026.12.20 21:24]\r\ntenho às minhas dúvidas mas tudo bem.......\r\n\r\nmaria quintinhas, [2026.12.20 21:25]\r\na te a manhã\r\n\r\nBrice Cunha, [2026.12.20 21:25]\r\nTimi015\r\n\r\njhordan, [2026.12.20 21:25]\r\nBom natal\r\n\r\nLana, [2026.12.20 21:25]\r\nJoão Úrsula primeiro 099\r\n\r\nPaula, [2026.12.20 21:25]\r\n[ Foto ]",
+  "raw_sha256": "d60a47b8daccca4250e9d260089c013c6d8a88b3d587762599b6940b390d0273",
+  "native_headers": [
+    {
+      "author": "Lucas",
+      "date": "2026-12-20",
+      "time": "21:24",
+      "offset": 0
+    },
+    {
+      "author": "Henriques Ferreira",
+      "date": "2026-12-20",
+      "time": "21:24",
+      "offset": 54
+    },
+    {
+      "author": "maria quintinhas",
+      "date": "2026-12-20",
+      "time": "21:25",
+      "offset": 141
+    },
+    {
+      "author": "Brice Cunha",
+      "date": "2026-12-20",
+      "time": "21:25",
+      "offset": 195
+    },
+    {
+      "author": "jhordan",
+      "date": "2026-12-20",
+      "time": "21:25",
+      "offset": 239
+    },
+    {
+      "author": "Lana",
+      "date": "2026-12-20",
+      "time": "21:25",
+      "offset": 281
+    },
+    {
+      "author": "Paula",
+      "date": "2026-12-20",
+      "time": "21:25",
+      "offset": 335
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    570,
+    214
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-21T14:16:30.126080",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 7,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 7,
+      "visible_controls": 6,
+      "begin_elapsed_seconds": 1.5250226999633014,
+      "frame_hash": "0e920311d3a4a8ba66e94723a435338473887d979ec846a8ce67e50c4ec6c32c"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.860043999971822,
+  "elapsed_seconds": 6.065516099799424,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "b17b972012b0295e5b3f41b9ab2d09c07870b8a00c2fc5ecf590a21bed9538d5",
+    "after_sha256": "b17b972012b0295e5b3f41b9ab2d09c07870b8a00c2fc5ecf590a21bed9538d5"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "0e920311d3a4a8ba66e94723a435338473887d979ec846a8ce67e50c4ec6c32c",
+      "original_sha256": "c2be809f7260f68c78076a2e87fa2dddb2983ee680063e7240daabf015c9fa51"
+    }
+  ],
+  "frame_hash": "0e920311d3a4a8ba66e94723a435338473887d979ec846a8ce67e50c4ec6c32c",
+  "original_sha256": "c2be809f7260f68c78076a2e87fa2dddb2983ee680063e7240daabf015c9fa51",
+  "scan_key": "1d4775ee32af7254ac0badfdc3948970f584fe11c7b2dc15ce95747e14f25623",
+  "block_id": "c5df58b322150f0bc7e7fb1830408dac44bf49715f62eb05216647f68e531bd1",
+  "context_images": [
+    {
+      "frame_hash": "0e920311d3a4a8ba66e94723a435338473887d979ec846a8ce67e50c4ec6c32c",
+      "original_sha256": "c2be809f7260f68c78076a2e87fa2dddb2983ee680063e7240daabf015c9fa51",
+      "image": "knowledge_base/assets/originals/c2be809f7260f68c78076a2e87fa2dddb2983ee680063e7240daabf015c9fa51.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/c2be809f7260f68c78076a2e87fa2dddb2983ee680063e7240daabf015c9fa51.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -1,0 +1,2286 @@
+# TIMI-68
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/bbf8f334e37fd975daf2ac83dced6b6e770c2e3b75d2e4379b34c60679666a35.png)
+
+```text
+TIMI, [2026.12.21 12:27]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+diego, [2026.12.21 12:29]
+Bom-dia
+
+Junior Almeida, [2026.12.21 12:30]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 12:30]
+Mais um bônus de ativação de loja
+
+Junior Almeida, [2026.12.21 12:30]
+E hoje já estou indo pra outra loja!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bbf8f334e37fd975daf2ac83dced6b6e770c2e3b75d2e4379b34c60679666a35.png)
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/372f64cc13716d61157af79dd13765a6c3c5378576072af7989d66873942d6da.png)
+
+```text
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+diego, [2026.12.21 12:29]
+Bom-dia
+
+Junior Almeida, [2026.12.21 12:30]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 12:30]
+Mais um bônus de ativação de loja
+
+Junior Almeida, [2026.12.21 12:30]
+E hoje já estou indo pra outra loja!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bbf8f334e37fd975daf2ac83dced6b6e770c2e3b75d2e4379b34c60679666a35.png)
+[Contexto 2](../../assets/originals/372f64cc13716d61157af79dd13765a6c3c5378576072af7989d66873942d6da.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/3584520a797808abd63f2cae3968ba76c10c8ba728e6a4e0c466eb2a0713a2d9.png)
+
+```text
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+diego, [2026.12.21 12:29]
+Bom-dia
+
+Junior Almeida, [2026.12.21 12:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/372f64cc13716d61157af79dd13765a6c3c5378576072af7989d66873942d6da.png)
+[Contexto 2](../../assets/originals/3584520a797808abd63f2cae3968ba76c10c8ba728e6a4e0c466eb2a0713a2d9.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/a4c826dc8ad945f089fcacdd5921c3585bacbdf6ad06d4f80697f04961697801.png)
+
+```text
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3584520a797808abd63f2cae3968ba76c10c8ba728e6a4e0c466eb2a0713a2d9.png)
+[Contexto 2](../../assets/originals/a4c826dc8ad945f089fcacdd5921c3585bacbdf6ad06d4f80697f04961697801.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/5944d767d6df169d39f1e2450969903047bfea42a55fe4f7c5b6841d3be40c98.png)
+
+```text
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4c826dc8ad945f089fcacdd5921c3585bacbdf6ad06d4f80697f04961697801.png)
+[Contexto 2](../../assets/originals/5944d767d6df169d39f1e2450969903047bfea42a55fe4f7c5b6841d3be40c98.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/f06317adfc2d36faa7731d993214d03c14a79b65248215749345ffc705c67d38.png)
+
+```text
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5944d767d6df169d39f1e2450969903047bfea42a55fe4f7c5b6841d3be40c98.png)
+[Contexto 2](../../assets/originals/f06317adfc2d36faa7731d993214d03c14a79b65248215749345ffc705c67d38.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/ef938c08bc30867e1c131faa91c3e784a958a9ca6c2fc666bd38611abfdfea57.png)
+
+```text
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f06317adfc2d36faa7731d993214d03c14a79b65248215749345ffc705c67d38.png)
+[Contexto 2](../../assets/originals/ef938c08bc30867e1c131faa91c3e784a958a9ca6c2fc666bd38611abfdfea57.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/443c542f09e78dd2d9277b34b1840d0595d8d899808b66aee1156b8a378cb280.png)
+
+```text
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef938c08bc30867e1c131faa91c3e784a958a9ca6c2fc666bd38611abfdfea57.png)
+[Contexto 2](../../assets/originals/443c542f09e78dd2d9277b34b1840d0595d8d899808b66aee1156b8a378cb280.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/980e6fa9165157b48f9be2bcec1dc61c9a70f1b2f791090e4ddd5771ebc03f4b.png)
+
+```text
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/443c542f09e78dd2d9277b34b1840d0595d8d899808b66aee1156b8a378cb280.png)
+[Contexto 2](../../assets/originals/980e6fa9165157b48f9be2bcec1dc61c9a70f1b2f791090e4ddd5771ebc03f4b.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/13e35129ad5571eafb8df3cfae95d6e1252db181d325fad6104cd798e0a2e64d.png)
+
+```text
+pnoqq, [2026.12.21 12:23]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/980e6fa9165157b48f9be2bcec1dc61c9a70f1b2f791090e4ddd5771ebc03f4b.png)
+[Contexto 2](../../assets/originals/13e35129ad5571eafb8df3cfae95d6e1252db181d325fad6104cd798e0a2e64d.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/d40a5323b0416fa1ec775bd9f3f1870a37a9308f250c2031b5f58342aee909ab.png)
+
+```text
+Bob, [2026.12.21 12:21]
+[ Foto ]
+
+pnoqq, [2026.12.21 12:23]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13e35129ad5571eafb8df3cfae95d6e1252db181d325fad6104cd798e0a2e64d.png)
+[Contexto 2](../../assets/originals/d40a5323b0416fa1ec775bd9f3f1870a37a9308f250c2031b5f58342aee909ab.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/172de66c62ff15c69ef7dbbc9844e0c4ba76722cb8fbea426fc6fe2596e90bc6.png)
+
+```text
+Bob, [2026.12.21 12:21]
+[ Foto ]
+
+pnoqq, [2026.12.21 12:23]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d40a5323b0416fa1ec775bd9f3f1870a37a9308f250c2031b5f58342aee909ab.png)
+[Contexto 2](../../assets/originals/172de66c62ff15c69ef7dbbc9844e0c4ba76722cb8fbea426fc6fe2596e90bc6.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/01514d0e40fb4961108c9dbbba259dcfcd61e17602aea6d615012feb800ea086.png)
+
+```text
+Bob, [2026.12.21 12:20]
+🎉🎉🎉Através da comunicação presencial e da partilha de experiências, ajudar os membros da equipa a esclarecer dúvidas, melhorar capacidades e definir claramente a direção de desenvolvimento, reforçando ao mesmo tempo a coesão e a confiança da equipa.
+
+Esperamos que mais parceiros organizem ativamente reuniões presenciais e ajudem os membros da equipa com a sua própria experiência, para que a equipa cresça na comunicação e alcance melhores resultados na ação! 🚀
+
+Bob, [2026.12.21 12:21]
+[ Foto ]
+
+pnoqq, [2026.12.21 12:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/172de66c62ff15c69ef7dbbc9844e0c4ba76722cb8fbea426fc6fe2596e90bc6.png)
+[Contexto 2](../../assets/originals/01514d0e40fb4961108c9dbbba259dcfcd61e17602aea6d615012feb800ea086.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/a61d28f3408dbbd47c6268285164245b8fd7c3876628bbffb3ba6e07f2610e6c.png)
+
+```text
+Bob, [2026.12.21 12:20]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Bob, [2026.12.21 12:20]
+🎉🎉🎉Através da comunicação presencial e da partilha de experiências, ajudar os membros da equipa a esclarecer dúvidas, melhorar capacidades e definir claramente a direção de desenvolvimento, reforçando ao mesmo tempo a coesão e a confiança da equipa.
+
+Esperamos que mais parceiros organizem ativamente reuniões presenciais e ajudem os membros da equipa com a sua própria experiência, para que a equipa cresça na comunicação e alcance melhores resultados na ação! 🚀
+
+Bob, [2026.12.21 12:21]
+[ Foto ]
+
+pnoqq, [2026.12.21 12:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01514d0e40fb4961108c9dbbba259dcfcd61e17602aea6d615012feb800ea086.png)
+[Contexto 2](../../assets/originals/a61d28f3408dbbd47c6268285164245b8fd7c3876628bbffb3ba6e07f2610e6c.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/93972eda8624adb2aafc5d2ffa36843d3d968c15b487e1df197af6ed429b314d.png)
+
+```text
+Bob, [2026.12.21 12:20]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Bob, [2026.12.21 12:20]
+🎉🎉🎉Através da comunicação presencial e da partilha de experiências, ajudar os membros da equipa a esclarecer dúvidas, melhorar capacidades e definir claramente a direção de desenvolvimento, reforçando ao mesmo tempo a coesão e a confiança da equipa.
+
+Esperamos que mais parceiros organizem ativamente reuniões presenciais e ajudem os membros da equipa com a sua própria experiência, para que a equipa cresça na comunicação e alcance melhores resultados na ação! 🚀
+
+Bob, [2026.12.21 12:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a61d28f3408dbbd47c6268285164245b8fd7c3876628bbffb3ba6e07f2610e6c.png)
+[Contexto 2](../../assets/originals/93972eda8624adb2aafc5d2ffa36843d3d968c15b487e1df197af6ed429b314d.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/01767cb192449ca3552b5d92dec2578f82a90c2f52a597be4717f9c2f84200cc.png)
+
+```text
+Tiago, [2026.12.21 12:19]
+Agora já não há período de experiência. Precisas de comprar o equipamento para o poderes iniciar.
+
+Bob, [2026.12.21 12:20]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Bob, [2026.12.21 12:20]
+🎉🎉🎉Através da comunicação presencial e da partilha de experiências, ajudar os membros da equipa a esclarecer dúvidas, melhorar capacidades e definir claramente a direção de desenvolvimento, reforçando ao mesmo tempo a coesão e a confiança da equipa.
+
+Esperamos que mais parceiros organizem ativamente reuniões presenciais e ajudem os membros da equipa com a sua própria experiência, para que a equipa cresça na comunicação e alcance melhores resultados na ação! 🚀
+
+Bob, [2026.12.21 12:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93972eda8624adb2aafc5d2ffa36843d3d968c15b487e1df197af6ed429b314d.png)
+[Contexto 2](../../assets/originals/01767cb192449ca3552b5d92dec2578f82a90c2f52a597be4717f9c2f84200cc.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/e04a1c8eba78fd7abad4d9bbecfa62f5554d617a91db6b850d67dcd45c4548bf.png)
+
+```text
+Tiago, [2026.12.21 12:17]
+[ Vídeo ]
+
+rodrigues, [2026.12.21 12:17]
+Obrigado pela ajuda não me está aparecer penso que alguma falha ou por ainda não estar ativo tento no das 19 obrigado pelo apoio e ajuda
+
+MORETTO, [2026.12.21 12:18]
+👍👍👍
+
+Tiago, [2026.12.21 12:19]
+Agora já não há período de experiência. Precisas de comprar o equipamento para o poderes iniciar.
+
+Bob, [2026.12.21 12:20]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Bob, [2026.12.21 12:20]
+🎉🎉🎉Através da comunicação presencial e da partilha de experiências, ajudar os membros da equipa a esclarecer dúvidas, melhorar capacidades e definir claramente a direção de desenvolvimento, reforçando ao mesmo tempo a coesão e a confiança da equipa.
+
+Esperamos que mais parceiros organizem ativamente reuniões presenciais e ajudem os membros da equipa com a sua própria experiência, para que a equipa cresça na comunicação e alcance melhores resultados na ação! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01767cb192449ca3552b5d92dec2578f82a90c2f52a597be4717f9c2f84200cc.png)
+[Contexto 2](../../assets/originals/e04a1c8eba78fd7abad4d9bbecfa62f5554d617a91db6b850d67dcd45c4548bf.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/6dcbb1cc0f554f7e8c6b427b16ad1fee00e9d5ae0ed7f80818af18f03ab0bf36.png)
+
+```text
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Nadisonc7, [2026.12.21 12:16]
+bom dia
+
+Tiago, [2026.12.21 12:17]
+[ Vídeo ]
+
+rodrigues, [2026.12.21 12:17]
+Obrigado pela ajuda não me está aparecer penso que alguma falha ou por ainda não estar ativo tento no das 19 obrigado pelo apoio e ajuda
+
+MORETTO, [2026.12.21 12:18]
+👍👍👍
+
+Tiago, [2026.12.21 12:19]
+Agora já não há período de experiência. Precisas de comprar o equipamento para o poderes iniciar.
+
+Bob, [2026.12.21 12:20]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e04a1c8eba78fd7abad4d9bbecfa62f5554d617a91db6b850d67dcd45c4548bf.png)
+[Contexto 2](../../assets/originals/6dcbb1cc0f554f7e8c6b427b16ad1fee00e9d5ae0ed7f80818af18f03ab0bf36.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/f5caa3e0f0b3ba0bd020cd15b9c147d76104a973bf641cb29e5a49e8cf87ea00.png)
+
+```text
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Nadisonc7, [2026.12.21 12:16]
+bom dia
+
+Tiago, [2026.12.21 12:17]
+[ Vídeo ]
+
+rodrigues, [2026.12.21 12:17]
+Obrigado pela ajuda não me está aparecer penso que alguma falha ou por ainda não estar ativo tento no das 19 obrigado pelo apoio e ajuda
+
+MORETTO, [2026.12.21 12:18]
+👍👍👍
+
+Tiago, [2026.12.21 12:19]
+Agora já não há período de experiência. Precisas de comprar o equipamento para o poderes iniciar.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6dcbb1cc0f554f7e8c6b427b16ad1fee00e9d5ae0ed7f80818af18f03ab0bf36.png)
+[Contexto 2](../../assets/originals/f5caa3e0f0b3ba0bd020cd15b9c147d76104a973bf641cb29e5a49e8cf87ea00.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/f782c726b2fed564d76fe42aefc8570e50cde8a5beb8f4137533d79c027888d7.png)
+
+```text
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Nadisonc7, [2026.12.21 12:16]
+bom dia
+
+Tiago, [2026.12.21 12:17]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5caa3e0f0b3ba0bd020cd15b9c147d76104a973bf641cb29e5a49e8cf87ea00.png)
+[Contexto 2](../../assets/originals/f782c726b2fed564d76fe42aefc8570e50cde8a5beb8f4137533d79c027888d7.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/1a81afa6f6f40212068b1c297655021dcd4db31f7572572598d276b1521852a5.png)
+
+```text
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Nadisonc7, [2026.12.21 12:16]
+bom dia
+
+Tiago, [2026.12.21 12:17]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f782c726b2fed564d76fe42aefc8570e50cde8a5beb8f4137533d79c027888d7.png)
+[Contexto 2](../../assets/originals/1a81afa6f6f40212068b1c297655021dcd4db31f7572572598d276b1521852a5.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/1bdce81db60bb1bd55753eb5bba2e643adffe8d02a8634358f9e14de3935fa02.png)
+
+```text
+Lopes, [2026.12.21 12:07]
+rider, onde esta a bicicleta
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a81afa6f6f40212068b1c297655021dcd4db31f7572572598d276b1521852a5.png)
+[Contexto 2](../../assets/originals/1bdce81db60bb1bd55753eb5bba2e643adffe8d02a8634358f9e14de3935fa02.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/5f0e5ec642303c2015533ef7e5f8ab92c8082f5ad476b26327b9537dcb143a07.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+carvalho, [2026.12.21 11:59]
+Bom dia
+
+rodrigues, [2026.12.21 12:05]
+Eu sou novo poderiam me ajudar sff aonde vou para inserir o código
+
+Lopes, [2026.12.21 12:07]
+rider, onde esta a bicicleta
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1bdce81db60bb1bd55753eb5bba2e643adffe8d02a8634358f9e14de3935fa02.png)
+[Contexto 2](../../assets/originals/5f0e5ec642303c2015533ef7e5f8ab92c8082f5ad476b26327b9537dcb143a07.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/659b44ed9c1ced0f35289c1bca53c80c52707d4a9c35b9cb8bebaafa70d8c169.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+carvalho, [2026.12.21 11:59]
+Bom dia
+
+rodrigues, [2026.12.21 12:05]
+Eu sou novo poderiam me ajudar sff aonde vou para inserir o código
+
+Lopes, [2026.12.21 12:07]
+rider, onde esta a bicicleta
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f0e5ec642303c2015533ef7e5f8ab92c8082f5ad476b26327b9537dcb143a07.png)
+[Contexto 2](../../assets/originals/659b44ed9c1ced0f35289c1bca53c80c52707d4a9c35b9cb8bebaafa70d8c169.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/fd2fd70f72e60e9156a9d2b25a0bd0c468dda9958e530c6c04a758adbf1e178c.png)
+
+```text
+MORETTO, [2026.12.21 11:59]
+Brigado Nathy
+
+TIMI Mall — Administrador, [2026.12.21 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+carvalho, [2026.12.21 11:59]
+Bom dia
+
+rodrigues, [2026.12.21 12:05]
+Eu sou novo poderiam me ajudar sff aonde vou para inserir o código
+
+Lopes, [2026.12.21 12:07]
+rider, onde esta a bicicleta
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/659b44ed9c1ced0f35289c1bca53c80c52707d4a9c35b9cb8bebaafa70d8c169.png)
+[Contexto 2](../../assets/originals/fd2fd70f72e60e9156a9d2b25a0bd0c468dda9958e530c6c04a758adbf1e178c.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/7c50b5aa3df1d713acd06767b079318cabbd99c928d44418b6f8c0816f1be4f6.png)
+
+```text
+Nataliya Voroshylova, [2026.12.21 11:59]
+[ Foto ]
+
+MORETTO, [2026.12.21 11:59]
+Brigado Nathy
+
+TIMI Mall — Administrador, [2026.12.21 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+carvalho, [2026.12.21 11:59]
+Bom dia
+
+rodrigues, [2026.12.21 12:05]
+Eu sou novo poderiam me ajudar sff aonde vou para inserir o código
+
+Lopes, [2026.12.21 12:07]
+rider, onde esta a bicicleta
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd2fd70f72e60e9156a9d2b25a0bd0c468dda9958e530c6c04a758adbf1e178c.png)
+[Contexto 2](../../assets/originals/7c50b5aa3df1d713acd06767b079318cabbd99c928d44418b6f8c0816f1be4f6.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/b82afa3244ef162a0c36de99d565e51e0ce9a0df77e0ad9c0a33e393395a0282.png)
+
+```text
+Nataliya Voroshylova, [2026.12.21 11:59]
+[ Foto ]
+
+MORETTO, [2026.12.21 11:59]
+Brigado Nathy
+
+TIMI Mall — Administrador, [2026.12.21 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c50b5aa3df1d713acd06767b079318cabbd99c928d44418b6f8c0816f1be4f6.png)
+[Contexto 2](../../assets/originals/b82afa3244ef162a0c36de99d565e51e0ce9a0df77e0ad9c0a33e393395a0282.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/e4afc382f2880512fb8fac87f0be536dac75080aa2b79482226617f9c2d3a9b3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 11:56]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+MORETTO, [2026.12.21 11:58]
+Oi pessoal qual é o código de hoje?
+
+Nataliya Voroshylova, [2026.12.21 11:59]
+[ Foto ]
+
+MORETTO, [2026.12.21 11:59]
+Brigado Nathy
+
+TIMI Mall — Administrador, [2026.12.21 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b82afa3244ef162a0c36de99d565e51e0ce9a0df77e0ad9c0a33e393395a0282.png)
+[Contexto 2](../../assets/originals/e4afc382f2880512fb8fac87f0be536dac75080aa2b79482226617f9c2d3a9b3.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/6add7d86a08f72e478acf45891ea6b7108c022d61f90e18b19561d37a71c1bf7.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 11:56]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+MORETTO, [2026.12.21 11:58]
+Oi pessoal qual é o código de hoje?
+
+Nataliya Voroshylova, [2026.12.21 11:59]
+[ Foto ]
+
+MORETTO, [2026.12.21 11:59]
+Brigado Nathy
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93b382c49f10ed8275c371bf3e7d54b1867c08e398c4d86e60c763bc355f7d8e.png)
+[Contexto 2](../../assets/originals/6add7d86a08f72e478acf45891ea6b7108c022d61f90e18b19561d37a71c1bf7.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/2bc55aa53ea3808fa7846d84ef61c60b6981115ca25111ca14f711b00f85c47b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 11:35]
+🚀🚀🚀 Atenção, parceiros: faltam 25 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+TIMI Mall — Administrador, [2026.12.21 11:56]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+MORETTO, [2026.12.21 11:58]
+Oi pessoal qual é o código de hoje?
+
+Nataliya Voroshylova, [2026.12.21 11:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6add7d86a08f72e478acf45891ea6b7108c022d61f90e18b19561d37a71c1bf7.png)
+[Contexto 2](../../assets/originals/2bc55aa53ea3808fa7846d84ef61c60b6981115ca25111ca14f711b00f85c47b.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/633ca99db4fd8a679e5db20a890ae1520f605c12e95cd6e149a1a6f71be4b891.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 11:35]
+🚀🚀🚀 Atenção, parceiros: faltam 25 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+TIMI Mall — Administrador, [2026.12.21 11:56]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+MORETTO, [2026.12.21 11:58]
+Oi pessoal qual é o código de hoje?
+
+Nataliya Voroshylova, [2026.12.21 11:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2bc55aa53ea3808fa7846d84ef61c60b6981115ca25111ca14f711b00f85c47b.png)
+[Contexto 2](../../assets/originals/633ca99db4fd8a679e5db20a890ae1520f605c12e95cd6e149a1a6f71be4b891.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/b4fe707b7e14a63d5a137d228a8ef06263e34a75297ffb8357ddbf4bc44cb9bd.png)
+
+```text
+Helenice, [2026.12.21 11:34]
+👏👏👏👏👏
+
+TIMI Mall — Administrador, [2026.12.21 11:35]
+🚀🚀🚀 Atenção, parceiros: faltam 25 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+TIMI Mall — Administrador, [2026.12.21 11:56]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/633ca99db4fd8a679e5db20a890ae1520f605c12e95cd6e149a1a6f71be4b891.png)
+[Contexto 2](../../assets/originals/b4fe707b7e14a63d5a137d228a8ef06263e34a75297ffb8357ddbf4bc44cb9bd.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/a3afa9fbbb8021fd1f5b959a9297f14153386780fff455bb922740683142b679.png)
+
+```text
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+
+Helenice, [2026.12.21 11:34]
+👏👏👏👏👏
+
+TIMI Mall — Administrador, [2026.12.21 11:35]
+🚀🚀🚀 Atenção, parceiros: faltam 25 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+TIMI Mall — Administrador, [2026.12.21 11:56]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b4fe707b7e14a63d5a137d228a8ef06263e34a75297ffb8357ddbf4bc44cb9bd.png)
+[Contexto 2](../../assets/originals/a3afa9fbbb8021fd1f5b959a9297f14153386780fff455bb922740683142b679.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/0fc2548227011ac31aecc3bf96ab1c153dd63aa21c8318e10ff8c7009a7d57d9.png)
+
+```text
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+
+Helenice, [2026.12.21 11:34]
+👏👏👏👏👏
+
+TIMI Mall — Administrador, [2026.12.21 11:35]
+🚀🚀🚀 Atenção, parceiros: faltam 25 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a3afa9fbbb8021fd1f5b959a9297f14153386780fff455bb922740683142b679.png)
+[Contexto 2](../../assets/originals/0fc2548227011ac31aecc3bf96ab1c153dd63aa21c8318e10ff8c7009a7d57d9.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/a79e502cd8e2a7f24896246eae1e8f1c6c8e9cb310924caadce9dcce70867869.png)
+
+```text
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+
+Helenice, [2026.12.21 11:34]
+👏👏👏👏👏
+
+TIMI Mall — Administrador, [2026.12.21 11:35]
+🚀🚀🚀 Atenção, parceiros: faltam 25 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0fc2548227011ac31aecc3bf96ab1c153dd63aa21c8318e10ff8c7009a7d57d9.png)
+[Contexto 2](../../assets/originals/a79e502cd8e2a7f24896246eae1e8f1c6c8e9cb310924caadce9dcce70867869.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/63e9b2a8372061103f598d3870864c0e04829f817fc0763cd3d25064f45c5ea9.png)
+
+```text
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+
+Helenice, [2026.12.21 11:34]
+👏👏👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a79e502cd8e2a7f24896246eae1e8f1c6c8e9cb310924caadce9dcce70867869.png)
+[Contexto 2](../../assets/originals/63e9b2a8372061103f598d3870864c0e04829f817fc0763cd3d25064f45c5ea9.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/dfd8f843ad9a7ae5f9a2ce6afdfa4074fcd4f2dcb6b35b27b4c21e4775713e77.png)
+
+```text
+Belmiro, [2026.12.21 10:11]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63e9b2a8372061103f598d3870864c0e04829f817fc0763cd3d25064f45c5ea9.png)
+[Contexto 2](../../assets/originals/dfd8f843ad9a7ae5f9a2ce6afdfa4074fcd4f2dcb6b35b27b4c21e4775713e77.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/b1484811b6f62126795a8d74d73be79128540f632f25305125650ea523e0739c.png)
+
+```text
+Belmiro, [2026.12.21 10:11]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dfd8f843ad9a7ae5f9a2ce6afdfa4074fcd4f2dcb6b35b27b4c21e4775713e77.png)
+[Contexto 2](../../assets/originals/b1484811b6f62126795a8d74d73be79128540f632f25305125650ea523e0739c.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/b4bde10aba44ccc550a1c416f545e4fab5bbf21a7e522739a1260c001bc1487f.png)
+
+```text
+Sílvia Diogo, [2026.12.21 10:11]
+[ Foto ]
+
+Belmiro, [2026.12.21 10:11]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b4bde10aba44ccc550a1c416f545e4fab5bbf21a7e522739a1260c001bc1487f.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/2a129bb97242cd77c2d9e4542ffd3817dea6892b778fba6c8854720c122758fb.png)
+
+```text
+Sílvia Diogo, [2026.12.21 10:11]
+[ Foto ]
+
+Belmiro, [2026.12.21 10:11]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b4bde10aba44ccc550a1c416f545e4fab5bbf21a7e522739a1260c001bc1487f.png)
+[Contexto 2](../../assets/originals/2a129bb97242cd77c2d9e4542ffd3817dea6892b778fba6c8854720c122758fb.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/dbe59b46777a54fc1db138ba34d6877ea5f7b632d3a32d8d699eb18de09ec12f.png)
+
+```text
+silva, [2026.12.21 10:10]
+bom dia
+
+Sílvia Diogo, [2026.12.21 10:11]
+[ Foto ]
+
+Belmiro, [2026.12.21 10:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a129bb97242cd77c2d9e4542ffd3817dea6892b778fba6c8854720c122758fb.png)
+[Contexto 2](../../assets/originals/dbe59b46777a54fc1db138ba34d6877ea5f7b632d3a32d8d699eb18de09ec12f.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/394c1c606406a5fb12b7ad903bb8d7cd22369dc3baaba66628fa4e0f8615e99c.png)
+
+```text
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+
+kerollen Ramos, [2026.12.21 10:08]
+Bom dia
+
+João Olívio, [2026.12.21 10:08]
+bom dia a todos
+
+Rutinha, [2026.12.21 10:09]
+Bom dia
+
+Josiana, [2026.12.21 10:09]
+bom dia
+
+silva, [2026.12.21 10:10]
+bom dia
+
+Sílvia Diogo, [2026.12.21 10:11]
+[ Foto ]
+
+Belmiro, [2026.12.21 10:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dbe59b46777a54fc1db138ba34d6877ea5f7b632d3a32d8d699eb18de09ec12f.png)
+[Contexto 2](../../assets/originals/394c1c606406a5fb12b7ad903bb8d7cd22369dc3baaba66628fa4e0f8615e99c.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/e4354a3f0135d7f2a689c01303d94dccb23b0e004dd98da5403de9f66aaa204f.png)
+
+```text
+Josephine Finney, [2026.12.21 10:07]
+[ Foto ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+
+kerollen Ramos, [2026.12.21 10:08]
+Bom dia
+
+João Olívio, [2026.12.21 10:08]
+bom dia a todos
+
+Rutinha, [2026.12.21 10:09]
+Bom dia
+
+Josiana, [2026.12.21 10:09]
+bom dia
+
+silva, [2026.12.21 10:10]
+bom dia
+
+Sílvia Diogo, [2026.12.21 10:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/394c1c606406a5fb12b7ad903bb8d7cd22369dc3baaba66628fa4e0f8615e99c.png)
+[Contexto 2](../../assets/originals/e4354a3f0135d7f2a689c01303d94dccb23b0e004dd98da5403de9f66aaa204f.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/d0f73e85b7405ed587e3fe16658334a0eb91158654cad92619a0fa97f99afc8d.png)
+
+```text
+Josephine Finney, [2026.12.21 10:07]
+[ Foto ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+
+kerollen Ramos, [2026.12.21 10:08]
+Bom dia
+
+João Olívio, [2026.12.21 10:08]
+bom dia a todos
+
+Rutinha, [2026.12.21 10:09]
+Bom dia
+
+Josiana, [2026.12.21 10:09]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e4354a3f0135d7f2a689c01303d94dccb23b0e004dd98da5403de9f66aaa204f.png)
+[Contexto 2](../../assets/originals/d0f73e85b7405ed587e3fe16658334a0eb91158654cad92619a0fa97f99afc8d.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/8a92ecffab6d4e2360a44ff7e1a7ec65b2d3c0e7054063f3d87a2dd25e4c97f4.png)
+
+```text
+Francisco, [2026.12.21 10:07]
+Bom dia
+
+Josephine Finney, [2026.12.21 10:07]
+[ Foto ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0f73e85b7405ed587e3fe16658334a0eb91158654cad92619a0fa97f99afc8d.png)
+[Contexto 2](../../assets/originals/8a92ecffab6d4e2360a44ff7e1a7ec65b2d3c0e7054063f3d87a2dd25e4c97f4.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/5056ac65f44edc79ee5e76e1bcb8bf092ae45ffcfa5167e87c74903c29114c4e.png)
+
+```text
+Theodore, [2026.12.21 00:43]
+📚 Centro de Tutoriais Online TIMI
+
+Para ajudar todos a familiarizar-se rapidamente com a TIMI, a empresa preparou tutoriais completos que cobrem registo, BonChat, equipamentos, pontos, sistema de agentes e levantamentos.
+
+🔗 Link dos tutoriais: https://academia-timi.netlify.app/
+
+Estudem por iniciativa própria, comuniquem sempre que tiverem dúvidas, familiarizem-se com a operação e cresçam juntos! 🤝
+
+Francisco, [2026.12.21 10:07]
+Bom dia
+
+Josephine Finney, [2026.12.21 10:07]
+[ Foto ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a92ecffab6d4e2360a44ff7e1a7ec65b2d3c0e7054063f3d87a2dd25e4c97f4.png)
+[Contexto 2](../../assets/originals/5056ac65f44edc79ee5e76e1bcb8bf092ae45ffcfa5167e87c74903c29114c4e.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/fc03db66dcd1bd10304b155e38a534604dc2d32536d654d1edc2ceed1844414a.png)
+
+```text
+Theodore, [2026.12.20 23:51]
+🚴 Novidade! As bicicletas partilhadas chegaram oficialmente!
+
+Os novos equipamentos da TIMI já chegaram em segurança à região de Sorocaba, no Brasil!
+
+Com a chegada gradual dos novos equipamentos, os serviços locais de mobilidade partilhada vão ter novas oportunidades de desenvolvimento.
+
+Espero que os parceiros locais colaborem ativamente no trabalho operacional seguinte, apostando na divulgação e promoção, para que mais cidadãos conheçam a TIMI, experimentem a TIMI, e juntos possamos expandir o mercado local e impulsionar o desenvolvimento da mobilidade ecológica!
+
+Vamos trabalhar juntos e abrir um novo capítulo de mãos dadas!
+
+Theodore, [2026.12.21 00:43]
+📚 Centro de Tutoriais Online TIMI
+
+Para ajudar todos a familiarizar-se rapidamente com a TIMI, a empresa preparou tutoriais completos que cobrem registo, BonChat, equipamentos, pontos, sistema de agentes e levantamentos.
+
+🔗 Link dos tutoriais: https://academia-timi.netlify.app/
+
+Estudem por iniciativa própria, comuniquem sempre que tiverem dúvidas, familiarizem-se com a operação e cresçam juntos! 🤝
+
+Francisco, [2026.12.21 10:07]
+Bom dia
+
+Josephine Finney, [2026.12.21 10:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5056ac65f44edc79ee5e76e1bcb8bf092ae45ffcfa5167e87c74903c29114c4e.png)
+[Contexto 2](../../assets/originals/fc03db66dcd1bd10304b155e38a534604dc2d32536d654d1edc2ceed1844414a.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/a9a8ab71674eea2d349be264949c83d81b2f296c70ce698945ad979b92dd5dcf.png)
+
+```text
+Sílvia Diogo, [2026.12.20 23:06]
+⏳ Contagem decrescente da campanha de benefícios: resta menos de 1 hora!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Theodore, [2026.12.20 23:46]
+[ Vídeo ]
+
+Theodore, [2026.12.20 23:47]
+TIMI — Ação de doação de amor ao Lar de Crianças de Cidade Ocidental, Goiás, Brasil
+
+Amor que aquece, ação que cuida!
+
+Recentemente, a TIMI visitou o Lar de Crianças de Cidade Ocidental, em Goiás, Brasil, levando bens essenciais e carinho sincero, assumindo na prática a sua responsabilidade social.
+
+❤️ Que o amor continue e que o calor caminhe connosco!
+
+Theodore, [2026.12.20 23:47]
+[ Vídeo ]
+
+Theodore, [2026.12.20 23:48]
+[ Vídeo ]
+
+Theodore, [2026.12.20 23:48]
+🤝 Com a expansão contínua da TIMI nos mercados de Portugal e Brasil, cada vez mais novos parceiros se juntam à equipa. Espero que todos organizem ativamente encontros presenciais para ajudar os novos a conhecer melhor o negócio, os produtos e o modelo de cooperação.
+
+Quem tiver interesse em organizar uma reunião pode contactar-me com antecedência. Ajudo a preparar os conteúdos e a organizar o fluxo, para que todos passem gradualmente de participantes a organizadores e possamos impulsionar juntos o desenvolvimento da equipa! 🚀
+
+Theodore, [2026.12.20 23:50]
+[ Foto ]
+
+Theodore, [2026.12.20 23:51]
+🚴 Novidade! As bicicletas partilhadas chegaram oficialmente!
+
+Os novos equipamentos da TIMI já chegaram em segurança à região de Sorocaba, no Brasil!
+
+Com a chegada gradual dos novos equipamentos, os serviços locais de mobilidade partilhada vão ter novas oportunidades de desenvolvimento.
+
+Espero que os parceiros locais colaborem ativamente no trabalho operacional seguinte, apostando na divulgação e promoção, para que mais cidadãos conheçam a TIMI, experimentem a TIMI, e juntos possamos expandir o mercado local e impulsionar o desenvolvimento da mobilidade ecológica!
+
+Vamos trabalhar juntos e abrir um novo capítulo de mãos dadas!
+
+Theodore, [2026.12.21 00:43]
+📚 Centro de Tutoriais Online TIMI
+
+Para ajudar todos a familiarizar-se rapidamente com a TIMI, a empresa preparou tutoriais completos que cobrem registo, BonChat, equipamentos, pontos, sistema de agentes e levantamentos.
+
+🔗 Link dos tutoriais: https://academia-timi.netlify.app/
+
+Estudem por iniciativa própria, comuniquem sempre que tiverem dúvidas, familiarizem-se com a operação e cresçam juntos! 🤝
+
+Francisco, [2026.12.21 10:07]
+Bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc03db66dcd1bd10304b155e38a534604dc2d32536d654d1edc2ceed1844414a.png)
+[Contexto 2](../../assets/originals/97c3ec81322d9d849b8413da1f47400f01021aa5056d2d95d3a3bf5518872415.png)
+[Contexto 3](../../assets/originals/9018c527e84280268e8fb50497671cb02c09f7e7c82738d1b07bcf7e363c073a.png)
+[Contexto 4](../../assets/originals/b2bb9a8097e8e55dcd34086cbc3564741bab5fc4def7db29f654b5394bc89ff3.png)
+[Contexto 5](../../assets/originals/2493e448bb20114ab9a1b34098dc215e4e3c55a9bf94567c2968a35e04ff7286.png)
+[Contexto 6](../../assets/originals/4065f5b815643639013881c20f63806649ef5a1a74d40d7f5ef61de929c3c56d.png)
+[Contexto 7](../../assets/originals/fe91d5b4ca602d07b5ea6f8449ad6e6caa666ffbcf06f528284cc707f37e6801.png)
+[Contexto 8](../../assets/originals/a9a8ab71674eea2d349be264949c83d81b2f296c70ce698945ad979b92dd5dcf.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/4f9b670cea66597a1a69fd3ca3a3647e1e4edf7d8c0e0d4280decb08d97f0def.png)
+
+```text
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:56]
+obrigada Theodore, por este  momento tao gratificante.. almoço em familia..top
+
+Sílvia Diogo, [2026.12.20 23:06]
+⏳ Contagem decrescente da campanha de benefícios: resta menos de 1 hora!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Theodore, [2026.12.20 23:46]
+[ Vídeo ]
+
+Theodore, [2026.12.20 23:47]
+TIMI — Ação de doação de amor ao Lar de Crianças de Cidade Ocidental, Goiás, Brasil
+
+Amor que aquece, ação que cuida!
+
+Recentemente, a TIMI visitou o Lar de Crianças de Cidade Ocidental, em Goiás, Brasil, levando bens essenciais e carinho sincero, assumindo na prática a sua responsabilidade social.
+
+❤️ Que o amor continue e que o calor caminhe connosco!
+
+Theodore, [2026.12.20 23:47]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9a8ab71674eea2d349be264949c83d81b2f296c70ce698945ad979b92dd5dcf.png)
+[Contexto 2](../../assets/originals/6bdd528047d723c1a56819fc3a4e74a5a86b518076e9e6f6902189269008d2cf.png)
+[Contexto 3](../../assets/originals/87a82383db8037eb4b02def72608938f498392d64365ae37eae962bd029262e2.png)
+[Contexto 4](../../assets/originals/c4a45e663792bbff663bcb5f13a855b2df80d2ef56d5a95723a6e17413c291c8.png)
+[Contexto 5](../../assets/originals/decd33a9e011edf4e3e54679481bcf24eaef17fc98ea261ac5f45965fef5bc02.png)
+[Contexto 6](../../assets/originals/e5ac1557532232236af79f207e5830f41fd8b5e525aefaab68eb1bc319adee0e.png)
+[Contexto 7](../../assets/originals/d2566e1c54269eee1b0626dcfb136e26d39dfb570673a8e7208e68b1aca47fef.png)
+[Contexto 8](../../assets/originals/4f9b670cea66597a1a69fd3ca3a3647e1e4edf7d8c0e0d4280decb08d97f0def.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/cd28633d25fe5c263aa6ae6c25102c04917458a42af22ed149964ec0989dee2a.png)
+
+```text
+Selma Flor., [2026.12.20 22:51]
+Obrigada Theodore por proporcionar momentos de aprendizagem, crescimento, convivio, e muitas gargalhadas.
+A TIMI É TUDO DE BOM.
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c7393a6e328f49fe7139aa440dd77565419496aeec4d84cd86dffa9b0da515a1.png)
+[Contexto 2](../../assets/originals/b627b0b3797e307197d58c6e3e95dd67404be2e6fb3337bbbb1672a5aef2f30e.png)
+[Contexto 3](../../assets/originals/77743fe1f2c0ba878363eee52b10cc8da120cbec8d24a26eb8bef6e43d0399e9.png)
+[Contexto 4](../../assets/originals/65b6f699397a2f9164e625dd955f309f672e62e5d59b87282fcd8f922bc1a8c9.png)
+[Contexto 5](../../assets/originals/108b1712771afc281f828e9b5ef9e915479febb1e55f7b737a713408bdce50ad.png)
+[Contexto 6](../../assets/originals/d75da5fee9225fc38be62e791cca45f0200c4d940e13230f200f93b0e3605b67.png)
+[Contexto 7](../../assets/originals/c24f1a11ea2697ec54f4844650bdb8dab1d5732e443a55ed243bc135bfdc317c.png)
+[Contexto 8](../../assets/originals/cd28633d25fe5c263aa6ae6c25102c04917458a42af22ed149964ec0989dee2a.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/bb8d04fb8bd240fb3bf903be5314eaadc65d1dd786d52e3afb78a2c7c2a2bf47.png)
+
+```text
+Jessica, [2026.12.20 22:19]
+[ Foto ]
+
+Jessica, [2026.12.20 22:19]
+[ Foto ]
+
+Selma Flor., [2026.12.20 22:48]
+[ Foto ]
+
+Selma Flor., [2026.12.20 22:49]
+[ Foto ]
+
+Selma Flor., [2026.12.20 22:51]
+Obrigada Theodore por proporcionar momentos de aprendizagem, crescimento, convivio, e muitas gargalhadas.
+A TIMI É TUDO DE BOM.
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd28633d25fe5c263aa6ae6c25102c04917458a42af22ed149964ec0989dee2a.png)
+[Contexto 2](../../assets/originals/53a494deae73271127949d6524e2f174d8bcca590af5fd970f0e7a67f392215c.png)
+[Contexto 3](../../assets/originals/76c5ededdc17a4c9d8d0ba9545f3c9115b94e914d2e9c58a428fc7647d6bd3a5.png)
+[Contexto 4](../../assets/originals/d622889244c29ef1b0a139e935c90dc4f477be977de63d8ad07539c7fb24b926.png)
+[Contexto 5](../../assets/originals/a3eda10fb195a29d2c756057745bd39c2d9142d10ef6faa8d1e9f771469c7b24.png)
+[Contexto 6](../../assets/originals/cf8910241a7c334fb7d3b63b5b5aa44d7d237f4ed1df64e706e4f0c6abdd7ee2.png)
+[Contexto 7](../../assets/originals/440a60ae2e57001495e23d9baae80760b1efc65152738257b3077dd53ba1338d.png)
+[Contexto 8](../../assets/originals/bb8d04fb8bd240fb3bf903be5314eaadc65d1dd786d52e3afb78a2c7c2a2bf47.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/185406b9d093a171bf9c8b36392ce9cd67604d18e4071df5eb7b278aa50360ac.png)
+
+```text
+Sílvia Diogo, [2026.12.20 22:02]
+está mal escrito.
+eu antes de iniciar avisei para terem atenção á maneira de escrever os números para serem considerados válidos.
+A Márcia explicou como era para escrever, até manda a listagem de como se escrevem os números antes de começar.
+Se prestarem mais atenção ao que a Márcia escreve isto já não acontecia.
+
+Sílvia Diogo, [2026.12.20 22:04]
+está mal escrito.
+eu antes de iniciar avisei para terem atenção á maneira de escrever os números para serem considerados válidos.
+A Márcia explicou como era para escrever, até manda a listagem de como se escrevem os números antes de começar.
+Se prestarem mais atenção ao que a Márcia escreve isto já não acontecia.
+
+TIMI, [2026.12.20 22:05]
+[ Foto ]
+
+TIMI, [2026.12.20 22:05]
+⏳ Contagem decrescente da campanha de benefícios: restam 2 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Jessica, [2026.12.20 22:19]
+[ Foto ]
+
+Jessica, [2026.12.20 22:19]
+[ Foto ]
+
+Selma Flor., [2026.12.20 22:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f61b338d5132b389948417650814f57e86c4e6e4951a70c0a543323dae3c3952.png)
+[Contexto 2](../../assets/originals/798aeadc2df0d3e1a38f49e35623df0702c2ab9cdd634622291fbb21c15b4287.png)
+[Contexto 3](../../assets/originals/3e4fa0c525d1d1937e8aa01746c82185a5f1ac8f3bdfb54fa34967ff2a01e0f4.png)
+[Contexto 4](../../assets/originals/b3e6b3c2e45014ab0778bc7a40d5723c4bedc8b73fa66df3c7a19ae8e0cfdaaa.png)
+[Contexto 5](../../assets/originals/6d1660143604ad73264c2a5c30fda998c3b0ea2254d5250accbbf9adfa45a853.png)
+[Contexto 6](../../assets/originals/3f2949579ade864457534c2e2deaaed991aca53a3dc55bc4dc3e392c8db9c5f2.png)
+[Contexto 7](../../assets/originals/d25b5e17fb41641baf335d8cb4dfa11f6ec0d8429454af99bf669e8dae497bbc.png)
+[Contexto 8](../../assets/originals/185406b9d093a171bf9c8b36392ce9cd67604d18e4071df5eb7b278aa50360ac.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/d754fe513f3af3c1c5879e4e0f0926913b2691aeb2f68cc4f349504184c3c5e9.png)
+
+```text
+Lana, [2026.12.20 21:55]
+Obrigado
+
+Lana, [2026.12.20 21:55]
+Obrigado
+
+bruno silva, [2026.12.20 21:57]
+Não há código?
+
+Aline, [2026.12.20 21:59]
+[ Foto ]
+
+Aline, [2026.12.20 21:59]
+[ Foto ]
+
+Aline, [2026.12.20 21:59]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.20 22:02]
+está mal escrito.
+eu antes de iniciar avisei para terem atenção á maneira de escrever os números para serem considerados válidos.
+A Márcia explicou como era para escrever, até manda a listagem de como se escrevem os números antes de começar.
+Se prestarem mais atenção ao que a Márcia escreve isto já não acontecia.
+
+Sílvia Diogo, [2026.12.20 22:04]
+está mal escrito.
+eu antes de iniciar avisei para terem atenção á maneira de escrever os números para serem considerados válidos.
+A Márcia explicou como era para escrever, até manda a listagem de como se escrevem os números antes de começar.
+Se prestarem mais atenção ao que a Márcia escreve isto já não acontecia.
+
+TIMI, [2026.12.20 22:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/185406b9d093a171bf9c8b36392ce9cd67604d18e4071df5eb7b278aa50360ac.png)
+[Contexto 2](../../assets/originals/6bf45f03684fa27affcf2f9c5511dd19a8ac8533912a3c8c83dc62fce68dbedf.png)
+[Contexto 3](../../assets/originals/92d93e8a635e7bd3cc3980a90224ba11691eadf50b5affeb4e6f16c1c3c735ea.png)
+[Contexto 4](../../assets/originals/50c10b59331368b34eb302c6deb18f703ae85deb76475aec4c56cc20a596d2e2.png)
+[Contexto 5](../../assets/originals/8db74d28314731f5cd6594b3e1ea6f2a392a5347e648e52f1e3056bae10c3767.png)
+[Contexto 6](../../assets/originals/513c145cdb9387beb4f91d0d388758b4f2e784823f3cf627ce6e71b9da86b461.png)
+[Contexto 7](../../assets/originals/8f66265cc03bee6a80de5331ab4bb695230108656c38953e79c7ae09727679da.png)
+[Contexto 8](../../assets/originals/d754fe513f3af3c1c5879e4e0f0926913b2691aeb2f68cc4f349504184c3c5e9.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/be58afaedbfb6a642b8a05c99321b434be0a619b5e818fd0775486082519a495.png)
+
+```text
+TIMI--NO.08, [2026.12.20 21:48]
+✅✅✅🎉🎉🎉
+
+TIMI — Rua Comercial: Mobilidade Verde, Criando o Futuro Juntos!
+
+📍 Brasil · Estado da Paraíba · João Pessoa
+📍 Mercado Público de Mangabeira
+
+A TIMI estabeleceu uma parceria com os comerciantes locais, com o objetivo de aumentar ainda mais a notoriedade da marca, criar mais oportunidades de divulgação e intercâmbio para os comerciantes locais e impulsionar o desenvolvimento conjunto do comércio da região.
+
+Através da promoção da marca, da partilha de recursos e do apoio mútuo entre os comerciantes, ajudamos os parceiros comerciais a aumentar a sua visibilidade, atrair mais clientes e explorar novas oportunidades de cooperação comercial.
+
+Acreditamos sempre que uma cooperação verdadeiramente valiosa se baseia na integridade, na transparência, no apoio mútuo e no benefício recíproco.
+
+🤝 De mãos dadas com os comerciantes locais, exploramos juntos novas oportunidades de desenvolvimento e injetamos mais vitalidade no comércio local!
+
+🚀 TIMI, fazendo com que a cooperação crie mais possibilidades!
+
+bruno silva, [2026.12.20 21:49]
+presente
+
+Snejana, [2026.12.20 21:49]
+Eu também não recebia 2 pontos
+
+Rodrigo Carvalho, [2026.12.20 21:49]
+[ Foto ]
+
+Costa, [2026.12.20 21:49]
+[ Foto ]
+
+Juvenil, [2026.12.20 21:50]
+hoje não tem codigo
+
+Andrea Bispo, [2026.12.20 21:50]
+Calma parceiros.
+Vais receber.
+
+Andrea Bispo, [2026.12.20 21:50]
+Não.
+
+Andrea Bispo, [2026.12.20 21:52]
+Sábado e domingo , não temos código.
+
+Juvenil, [2026.12.20 21:52]
+uai recebi duas vezes hoje
+
+Juvenil, [2026.12.20 21:53]
+mas tá bom boa noite a todos
+
+Lana, [2026.12.20 21:53]
+Minha amiga já recebeu
+
+Andrea Bispo, [2026.12.20 21:53]
+???
+
+Daisy, [2026.12.20 21:53]
+🥰🥰
+
+Lana, [2026.12.20 21:55]
+Obrigado
+
+Lana, [2026.12.20 21:55]
+Obrigado
+
+bruno silva, [2026.12.20 21:57]
+Não há código?
+
+Aline, [2026.12.20 21:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d754fe513f3af3c1c5879e4e0f0926913b2691aeb2f68cc4f349504184c3c5e9.png)
+[Contexto 2](../../assets/originals/2c4e2a856e1539caccde51fe9ffe4e1e78a7da5423f789a891592f47d89d1ca9.png)
+[Contexto 3](../../assets/originals/4f48add0347dc4074a6bd84f967926e32719716cb28a94435135bfbbb4cdfb3f.png)
+[Contexto 4](../../assets/originals/b6e6c1e8f57d06198d96d2cc759208b3734a6ba9b4fb6bc44cc0fd222c30ec34.png)
+[Contexto 5](../../assets/originals/34eb83d2b4266662fca5a6ff7d04a022c64fd413b634dcbd2c1a6f87a7e9f7f1.png)
+[Contexto 6](../../assets/originals/f4385b5c67271854142500187c2ce263b2cdcf0bd81f6576614c939c3e273ad5.png)
+[Contexto 7](../../assets/originals/e5022821af6f380c388f0d995408d21315ba39b6e889606610bbd5eb09d76792.png)
+[Contexto 8](../../assets/originals/be58afaedbfb6a642b8a05c99321b434be0a619b5e818fd0775486082519a495.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/056b490a22431b2e9723308b22b76289df2b909929ecb1ea98b576b3028f385b.png)
+
+```text
+Andrea Bispo, [2026.12.20 21:47]
+[ Foto ]
+
+Snejana, [2026.12.20 21:47]
+Foi primeiro
+
+TIMI--NO.08, [2026.12.20 21:48]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 21:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.20 21:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.20 21:48]
+✅✅✅🎉🎉🎉
+
+TIMI — Rua Comercial: Mobilidade Verde, Criando o Futuro Juntos!
+
+📍 Brasil · Estado da Paraíba · João Pessoa
+📍 Mercado Público de Mangabeira
+
+A TIMI estabeleceu uma parceria com os comerciantes locais, com o objetivo de aumentar ainda mais a notoriedade da marca, criar mais oportunidades de divulgação e intercâmbio para os comerciantes locais e impulsionar o desenvolvimento conjunto do comércio da região.
+
+Através da promoção da marca, da partilha de recursos e do apoio mútuo entre os comerciantes, ajudamos os parceiros comerciais a aumentar a sua visibilidade, atrair mais clientes e explorar novas oportunidades de cooperação comercial.
+
+Acreditamos sempre que uma cooperação verdadeiramente valiosa se baseia na integridade, na transparência, no apoio mútuo e no benefício recíproco.
+
+🤝 De mãos dadas com os comerciantes locais, exploramos juntos novas oportunidades de desenvolvimento e injetamos mais vitalidade no comércio local!
+
+🚀 TIMI, fazendo com que a cooperação crie mais possibilidades!
+
+bruno silva, [2026.12.20 21:49]
+presente
+
+Snejana, [2026.12.20 21:49]
+Eu também não recebia 2 pontos
+
+Rodrigo Carvalho, [2026.12.20 21:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c6f5a93dd03c75f5c7845500c02778a723f2de1ce23bcdec29e9e86dd44a9cb.png)
+[Contexto 2](../../assets/originals/c9155ff873522c3b9d371e6b57eda3222d67e77a7264f697f342d32ae50a924c.png)
+[Contexto 3](../../assets/originals/2a0d64a448d2bb09905b3b4750e1ff407c4889df3b795a811d5962228c089125.png)
+[Contexto 4](../../assets/originals/f717bce1946c42107d33221ed9486d44849e96b6a867b28584e63b517a265b9a.png)
+[Contexto 5](../../assets/originals/f3c20b778d2e967aa846919fb66e61db4167093e95000489fb27a60de6fcd5e0.png)
+[Contexto 6](../../assets/originals/118503e1f2675da7d24c4effa7d5f30a25db3fee5ccb1114f0b9c865bfd52b61.png)
+[Contexto 7](../../assets/originals/18035410ffe11d377a7e8b13edc57e76991138984d20f84b5077951ccdade817.png)
+[Contexto 8](../../assets/originals/056b490a22431b2e9723308b22b76289df2b909929ecb1ea98b576b3028f385b.png)
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/81860e11da86f48c46482765d5d0157ae75469cf07d3bb010a04a7d76fb3a044.png)
+
+```text
+Bruna Mendes, [2026.12.20 21:45]
+Quem foi os vencedores ???
+
+Daisy, [2026.12.20 21:46]
+👏👏👏
+
+Denis Cabral, [2026.12.20 21:46]
+Me faltam aqueles 2 pontos mas outra
+hora ou amanhã eu pergunto ao Theodore. 😝🤙🤙🤙
+
+Snejana, [2026.12.20 21:47]
+[ Foto ]
+
+Andrea Bispo, [2026.12.20 21:47]
+[ Foto ]
+
+Andrea Bispo, [2026.12.20 21:47]
+[ Foto ]
+
+Snejana, [2026.12.20 21:47]
+Foi primeiro
+
+TIMI--NO.08, [2026.12.20 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/056b490a22431b2e9723308b22b76289df2b909929ecb1ea98b576b3028f385b.png)
+[Contexto 2](../../assets/originals/c53ed74f7708bf386c16b4c36d1386694a775dee617504cd50c3e6afeb4a9b90.png)
+[Contexto 3](../../assets/originals/f9c5e7bcf6c6175801ccf968995833d7c2c399e7ae969d94764b5dbc542aff65.png)
+[Contexto 4](../../assets/originals/073387ecd0b42a235e3fe11389846c89573a24719ce0460d394d1b817bf3e9da.png)
+[Contexto 5](../../assets/originals/4e449cd0c17a0aee137de70154681822f44963c70f3cbf121fe2591864dd0b49.png)
+[Contexto 6](../../assets/originals/5c10d420abf159af2e880f5ab5d1e7d12a1570d9d81cc306e636ca88de54d12e.png)
+[Contexto 7](../../assets/originals/c0a1eb3af9c2a879c80c6c322b5c8a5038282dfcb60ee5db3ac4bdbc523139e1.png)
+[Contexto 8](../../assets/originals/81860e11da86f48c46482765d5d0157ae75469cf07d3bb010a04a7d76fb3a044.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/5e5e5f6fdb30cc3a274990d9a04106e6e50309d7241738c663d00cdc270994d3.png)
+
+```text
+Andrea Bispo, [2026.12.20 21:41]
+Já está melhor excelentíssimo?
+
+Snejana, [2026.12.20 21:42]
+João Ursu foi primeiro-046
+
+Denis Cabral, [2026.12.20 21:43]
+98% 🙏
+
+Lana, [2026.12.20 21:44]
+[ Foto ]
+
+Lana, [2026.12.20 21:45]
+Foi primeiro
+
+Aline, [2026.12.20 21:45]
+[ Vídeo ]
+
+Aline, [2026.12.20 21:45]
+[ Foto ]
+
+Bruna Mendes, [2026.12.20 21:45]
+Quem foi os vencedores ???
+
+Daisy, [2026.12.20 21:46]
+👏👏👏
+
+Denis Cabral, [2026.12.20 21:46]
+Me faltam aqueles 2 pontos mas outra
+hora ou amanhã eu pergunto ao Theodore. 😝🤙🤙🤙
+
+Snejana, [2026.12.20 21:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81860e11da86f48c46482765d5d0157ae75469cf07d3bb010a04a7d76fb3a044.png)
+[Contexto 2](../../assets/originals/b913dd61bb5fad5dd32011f319a773c903300cf30ffc86c386a1ab6b0b3b17b9.png)
+[Contexto 3](../../assets/originals/76ea3dcc483d2cd1408333047075545b5724c08debfd34988f1a986d07381e8b.png)
+[Contexto 4](../../assets/originals/05d5ac483ca4175cb51875200c5294e1d834122eb14d71859ca55c938a5d3605.png)
+[Contexto 5](../../assets/originals/327d5119280c64e98bba81c593c589f2756d88fd03706fb746d8b6fc7af87bd1.png)
+[Contexto 6](../../assets/originals/db8f6fc550e998cba9aa34c2230ad215f248586c652bd85909816382a99bef41.png)
+[Contexto 7](../../assets/originals/868322d122ef7addfb6c734eec6bd2df55a07b3ca803d11f6225183ba9466d85.png)
+[Contexto 8](../../assets/originals/5e5e5f6fdb30cc3a274990d9a04106e6e50309d7241738c663d00cdc270994d3.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/895b0112cf3915dcb1a113768c2c5b073dd7f0450b94a08939b211fe4bd81c64.png)
+
+```text
+Sandra sousa, [2026.12.20 21:37]
+boa noite a todos
+
+Alice, [2026.12.20 21:37]
+Parabéns aos vencedores
+
+Henriques Ferreira, [2026.12.20 21:38]
+sim já fiz e sim está correto... efetivamente coloquei primeiro errado e logo Kaue colocou corretamente...ele ganhou sim
+
+Snejana, [2026.12.20 21:38]
+João Ursu -046 foi primeiro
+
+Sílvia Diogo, [2026.12.20 21:39]
+espero que tenhas sorte para a próxima 🙏
+
+Henriques Ferreira, [2026.12.20 21:39]
+com certeza.. obrigada
+
+Andrea Bispo, [2026.12.20 21:39]
+[ Foto ]
+
+Lana, [2026.12.20 21:39]
+João Úrsu - 46 foi primeiro
+
+Denis Cabral, [2026.12.20 21:39]
+e isso volta e meia tbm acontece com
+"os nrs. da sorte" 🤷‍♂️ Até nessa nossa comunidade não haverá só dias de sol ou dias perfeitos. Com paciência e compreensão amenizamos o impacto dos dias sem sol...
+
+Lana, [2026.12.20 21:39]
+Enganei na nomero
+
+Andrea Bispo, [2026.12.20 21:40]
+🧐🤔🤔
+
+Andrea Bispo, [2026.12.20 21:41]
+Já está melhor excelentíssimo?
+
+Snejana, [2026.12.20 21:42]
+João Ursu foi primeiro-046
+
+Denis Cabral, [2026.12.20 21:43]
+98% 🙏
+
+Lana, [2026.12.20 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e5e5f6fdb30cc3a274990d9a04106e6e50309d7241738c663d00cdc270994d3.png)
+[Contexto 2](../../assets/originals/f3b16ece0dddcce892aae25afa24ccf9e61afe2ae137a0c48eb620a65fd70f0b.png)
+[Contexto 3](../../assets/originals/f8d48de9e482537f78baacefd9901ad72322efb241b4a6c3430908f041fd6807.png)
+[Contexto 4](../../assets/originals/a41f27d2d9acdca8634eb4765feac4427c344ef69dee40b82cbe161db3625be1.png)
+[Contexto 5](../../assets/originals/91a76d2f344f5df95acaa8d3aa9bf959feabc698572b3af312cad1719c89167f.png)
+[Contexto 6](../../assets/originals/dfde2322c3f3a8b288a8791a27300027c3037103cef0f2698cdd86a9f438e8c4.png)
+[Contexto 7](../../assets/originals/29822bbf9eff55923c4cc8a395b2e634a2ba11665df5964dd802706f854e161d.png)
+[Contexto 8](../../assets/originals/895b0112cf3915dcb1a113768c2c5b073dd7f0450b94a08939b211fe4bd81c64.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/ede365bd0b15ee301f11a85b37cb9ac345937e452b6dad27b2a225a415580e15.png)
+
+```text
+Denis Cabral, [2026.12.20 21:27]
+[ Foto ]
+
+Paula, [2026.12.20 21:27]
+Sim foi o que escolhi
+
+Snejana, [2026.12.20 21:27]
+Márcia João Urso ganho premio-099
+
+MORETTO, [2026.12.20 21:27]
+Da hora
+
+Henriques Ferreira, [2026.12.20 21:27]
+claro que ia fazer scroll mas já não aparece.... isso não é bom
+
+roxana montes, [2026.12.20 21:27]
+Parabéns aos contemplandos
+
+Aline, [2026.12.20 21:28]
+👏🙌
+
+Josiana, [2026.12.20 21:28]
+parabéns aos contemplados feliz natal ❄️
+
+Avelina Cobn8, [2026.12.20 21:28]
+Obrigada pela atenção
+
+Agnalda, [2026.12.20 21:28]
+Parabéns aos vencedores
+
+diego, [2026.12.20 21:29]
+parabéns
+
+Aline, [2026.12.20 21:29]
+Não. Somos 3 a verificar. Está correto.
+
+Henriques Ferreira, [2026.12.20 21:29]
+apagaram desde o minuto 4  e só aparece conversas a partir do minuto 25... mas tudo bem... nem consigo verificar...
+
+Joao Ursu, [2026.12.20 21:30]
+eu fui primeiru
+
+Joao Ursu, [2026.12.20 21:30]
+nau e just
+
+Andreia Lima, [2026.12.20 21:33]
+Parabéns aos vencedores
+
+Andreia Lima, [2026.12.20 21:33]
+boa noite
+
+Andrea Bispo, [2026.12.20 21:33]
+Olá sr. Henriques,  talvez seja algum problema na rede.
+
+Sandra sousa, [2026.12.20 21:34]
+quem fez o sorteio e que tem que ver quem ganhou
+
+Denis Cabral, [2026.12.20 21:34]
+Hoje, no trabalho nem pude acompanhar a reunião e os sorteios. 🫤😞😞😞
+3 apresentações Candlelight
+
+Denis Cabral, [2026.12.20 21:35]
+Parabéns aos sorteados‼️
+️🤑😁🥳🎉
+
+Ion Ursu, [2026.12.20 21:35]
+Joao foi primeiro 0046
+
+Sílvia Diogo, [2026.12.20 21:35]
+experimenta a sair do grupo e a entrar novamente pois às vezes o Bonchat "come" mensagens
+
+Armando, [2026.12.20 21:36]
+Boas
+
+Sandra sousa, [2026.12.20 21:37]
+boa noite a todos
+
+Alice, [2026.12.20 21:37]
+Parabéns aos vencedores
+
+Henriques Ferreira, [2026.12.20 21:38]
+sim já fiz e sim está correto... efetivamente coloquei primeiro errado e logo Kaue colocou corretamente...ele ganhou sim
+
+Snejana, [2026.12.20 21:38]
+João Ursu -046 foi primeiro
+
+Sílvia Diogo, [2026.12.20 21:39]
+espero que tenhas sorte para a próxima 🙏
+
+Henriques Ferreira, [2026.12.20 21:39]
+com certeza.. obrigada
+
+Andrea Bispo, [2026.12.20 21:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/895b0112cf3915dcb1a113768c2c5b073dd7f0450b94a08939b211fe4bd81c64.png)
+[Contexto 2](../../assets/originals/81480f31e58c6526519ed1d4eb6c5cee86e83be81ee5739908e259265a8b560d.png)
+[Contexto 3](../../assets/originals/c4397091f67573b61ebc1aa805cdfd5d27d7b23fa563401889bee1971d05833e.png)
+[Contexto 4](../../assets/originals/e86596d77ff40d64938013cf2f8e1c74fdd66747ba6d51ddd5a34e6b0803cec4.png)
+[Contexto 5](../../assets/originals/5b642bb0a0495cd2e63ae9a3a190a735744196654ee52cb164d41e95b3cb02bd.png)
+[Contexto 6](../../assets/originals/5df6259bb7f8b83f0a7127b8efcfdb7d5fe20ffa431049e756eed51ff23c9aa0.png)
+[Contexto 7](../../assets/originals/65907349cb2b3ea568cb913597a669a5d2a5186e3f0f8ec046342fe9618a24a0.png)
+[Contexto 8](../../assets/originals/ede365bd0b15ee301f11a85b37cb9ac345937e452b6dad27b2a225a415580e15.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/de95794bb5bd34fb0ac2551387d668f7a13288a98f47de042e94dad470c2f981.png)
+
+```text
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.20 21:26]
+podes fazer scroll e verificar... não sou eu apenas a verificar.
+a mim é me igual seres tu a ganhar ou outro parceiro, fico feliz por qualquer um 😊
+
+Daisy, [2026.12.20 21:26]
+Seja bem-vinda 🤗
+
+Licínio Carvalho, [2026.12.20 21:27]
+parabéns a todos os vendedores, espero que prá ano haverá mais oportunidades
+
+Andreia Lima, [2026.12.20 21:27]
+seja bem vinda
+
+Denis Cabral, [2026.12.20 21:27]
+[ Foto ]
+
+Paula, [2026.12.20 21:27]
+Sim foi o que escolhi
+
+Snejana, [2026.12.20 21:27]
+Márcia João Urso ganho premio-099
+
+MORETTO, [2026.12.20 21:27]
+Da hora
+
+Henriques Ferreira, [2026.12.20 21:27]
+claro que ia fazer scroll mas já não aparece.... isso não é bom
+
+roxana montes, [2026.12.20 21:27]
+Parabéns aos contemplandos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ede365bd0b15ee301f11a85b37cb9ac345937e452b6dad27b2a225a415580e15.png)
+[Contexto 2](../../assets/originals/10776c9509e385b57a6d92233f15cb4f97806a8e96dbf7e05c4de53ea9c3c120.png)
+[Contexto 3](../../assets/originals/75239e38a4d3c05b86b0d7a5867f2292ca91d4fb63f319596effd66ba29e6e6c.png)
+[Contexto 4](../../assets/originals/9d9d2914f000b2bd6e8d657082bec717532bc82f937299126a23ac65f237e4e8.png)
+[Contexto 5](../../assets/originals/61558cee827e0913f9589ffcaff24d8291620a2240520a244b4a5c7a952f5e42.png)
+[Contexto 6](../../assets/originals/8d50cf706b36d88bbc8b6fedfaa5679e2d4caa2801309d67697fe587fb85d8fe.png)
+[Contexto 7](../../assets/originals/ea3bdba2c229d34ab58add66bd2bbc1f564aa77868bd817251e61f15d3792d5b.png)
+[Contexto 8](../../assets/originals/de95794bb5bd34fb0ac2551387d668f7a13288a98f47de042e94dad470c2f981.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/8762c2043484825a4e27194af9344fbb203de038e085c5011d503ac194889912.png)
+
+```text
+YARA VARELA, [2026.12.20 21:25]
+boa noite
+
+MORETTO, [2026.12.20 21:25]
+Vc trocou nos pontos?
+
+Lim10H, [2026.12.20 21:26]
+👏👏👏
+
+MORETTO, [2026.12.20 21:26]
+Parabéns seja Ben vinda
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de95794bb5bd34fb0ac2551387d668f7a13288a98f47de042e94dad470c2f981.png)
+[Contexto 2](../../assets/originals/b9e12b76a33c23982296051e31486ef10fec813fc11d898a1155b60172e32ff5.png)
+[Contexto 3](../../assets/originals/5d72881c6b2b340196693797bf0cd0b6b81b94f5a1030a7d3815a9036a19a98a.png)
+[Contexto 4](../../assets/originals/14ef4f9fff6e0de365ade6bba7c5180c75be519d8cd4875871ffece9c10e2e3f.png)
+[Contexto 5](../../assets/originals/a219d73e229f398e938fb0dbcb27c3997492c67279c8a9696f59b3fcf76afe15.png)
+[Contexto 6](../../assets/originals/7eb62bc2d6766cec62677c5cdb65e08231f0a7d9cdd3c3a5099d071ece6b5f2a.png)
+[Contexto 7](../../assets/originals/89a8d88e3f88fcdae2b95d6d3bff049bc207084d03f4c93f562735a3e2408b26.png)
+[Contexto 8](../../assets/originals/8762c2043484825a4e27194af9344fbb203de038e085c5011d503ac194889912.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/dc1faba394950778e0f4ce1a715c88ce1d8247e3974b5733a6d523782f2829d6.png)
+
+```text
+Sílvia Diogo, [2026.12.20 21:24]
+sim escreveste a seguir bem mas antes de escreveres bem veio o outro parceiro e escreveu o número bem primeiro.
+peço desculpa mas ele escreveu primeiro
+
+Lopes, [2026.12.20 21:24]
+bom natal...
+
+maria quintinhas, [2026.12.20 21:24]
+😅😅😅😅😂😂😂
+
+Joao Ursu, [2026.12.20 21:24]
+posu ver a ora
+⁰
+
+Lucas, [2026.12.20 21:24]
+ativo ativo feliz natal
+
+Henriques Ferreira, [2026.12.20 21:24]
+tenho às minhas dúvidas mas tudo bem.......
+
+maria quintinhas, [2026.12.20 21:25]
+a te a manhã
+
+Brice Cunha, [2026.12.20 21:25]
+Timi015
+
+jhordan, [2026.12.20 21:25]
+Bom natal
+
+Lana, [2026.12.20 21:25]
+João Úrsula primeiro 099
+
+Paula, [2026.12.20 21:25]
+[ Foto ]
+
+Paula, [2026.12.20 21:25]
+[ Foto ]
+
+Andrea Bispo, [2026.12.20 21:25]
+Parabéns aos vencedores e obrigada Márcia e Silva,  Aline,  Raquel. 
+Bom fim de semana para todos e votos de excelente semana amanhã. 🙏🫡
+
+Sandra sousa, [2026.12.20 21:25]
+já acabou por hoje
+
+Avelina Cobn8, [2026.12.20 21:25]
+olá boa noite  so nova no timi
+
+YARA VARELA, [2026.12.20 21:25]
+boa noite
+
+MORETTO, [2026.12.20 21:25]
+Vc trocou nos pontos?
+
+Lim10H, [2026.12.20 21:26]
+👏👏👏
+
+MORETTO, [2026.12.20 21:26]
+Parabéns seja Ben vinda
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8762c2043484825a4e27194af9344fbb203de038e085c5011d503ac194889912.png)
+[Contexto 2](../../assets/originals/6a1a49ec9cf48355c076eb327632b610f2ec68a586bfdc0e11c41060283e2f52.png)
+[Contexto 3](../../assets/originals/0cf4dac25d73084447d388c019d2704109b78abede21845afba6a07c722c1d4a.png)
+[Contexto 4](../../assets/originals/382c983551c4cfc13190928980aee620e77d13f9001c43208a101b4c46f9ede0.png)
+[Contexto 5](../../assets/originals/e3ebbeec165d504faa6e43e00fa05ef085d62d31263bb2a92df8b457ec03b688.png)
+[Contexto 6](../../assets/originals/75380418d1435a69e791c0002ac58443234662146ec1dc15334825a4342010b2.png)
+[Contexto 7](../../assets/originals/8ca0b99f80042d03b8d3bf83b9b36fd93a1d6bb2e6d2acc23d957887a2d72c8c.png)
+[Contexto 8](../../assets/originals/dc1faba394950778e0f4ce1a715c88ce1d8247e3974b5733a6d523782f2829d6.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/c2be809f7260f68c78076a2e87fa2dddb2983ee680063e7240daabf015c9fa51.png)
+
+```text
+Lucas, [2026.12.20 21:24]
+ativo ativo feliz natal
+
+Henriques Ferreira, [2026.12.20 21:24]
+tenho às minhas dúvidas mas tudo bem.......
+
+maria quintinhas, [2026.12.20 21:25]
+a te a manhã
+
+Brice Cunha, [2026.12.20 21:25]
+Timi015
+
+jhordan, [2026.12.20 21:25]
+Bom natal
+
+Lana, [2026.12.20 21:25]
+João Úrsula primeiro 099
+
+Paula, [2026.12.20 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c2be809f7260f68c78076a2e87fa2dddb2983ee680063e7240daabf015c9fa51.png)
+

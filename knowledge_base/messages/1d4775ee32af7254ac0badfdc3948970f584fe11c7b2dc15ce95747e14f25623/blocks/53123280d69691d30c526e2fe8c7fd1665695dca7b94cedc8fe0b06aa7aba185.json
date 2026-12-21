@@ -1,0 +1,100 @@
+{
+  "raw_text": "Lopes, [2026.12.21 12:07]\r\nrider, onde esta a bicicleta\r\n\r\nLopes, [2026.12.21 12:08]\r\n[ Foto ]\r\n\r\nLopes, [2026.12.21 12:08]\r\n[ Foto ]",
+  "raw_sha256": "b2f8fa486f229aa080660d529d29e9f799ce97748225fbd8bb43d4b6abb41cac",
+  "native_headers": [
+    {
+      "author": "Lopes",
+      "date": "2026-12-21",
+      "time": "12:07",
+      "offset": 0
+    },
+    {
+      "author": "Lopes",
+      "date": "2026-12-21",
+      "time": "12:08",
+      "offset": 59
+    },
+    {
+      "author": "Lopes",
+      "date": "2026-12-21",
+      "time": "12:08",
+      "offset": 98
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    710,
+    181
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-21T12:41:39.885118",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "begin_elapsed_seconds": 2.3986149998381734,
+      "frame_hash": "7d6a41f019bcd5dda43c813771085b326c8dc5f33beaa6f433c1c32af10a8fdc"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 2,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 2.8916660000104457,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "5af964ea0917819d0384fcac14be59efed0573065fa7f275b79f1e3e2b75119b",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 4.033053900115192,
+  "elapsed_seconds": 10.435099499998614,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "d138412520d74c8a8dc15a871c4a1daeded743989421cd203f58ad7a907a6929",
+    "after_sha256": "d138412520d74c8a8dc15a871c4a1daeded743989421cd203f58ad7a907a6929"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "7d6a41f019bcd5dda43c813771085b326c8dc5f33beaa6f433c1c32af10a8fdc",
+      "original_sha256": "1a81afa6f6f40212068b1c297655021dcd4db31f7572572598d276b1521852a5"
+    },
+    {
+      "frame_hash": "5af964ea0917819d0384fcac14be59efed0573065fa7f275b79f1e3e2b75119b",
+      "original_sha256": "1bdce81db60bb1bd55753eb5bba2e643adffe8d02a8634358f9e14de3935fa02"
+    }
+  ],
+  "frame_hash": "5af964ea0917819d0384fcac14be59efed0573065fa7f275b79f1e3e2b75119b",
+  "original_sha256": "1bdce81db60bb1bd55753eb5bba2e643adffe8d02a8634358f9e14de3935fa02",
+  "scan_key": "1d4775ee32af7254ac0badfdc3948970f584fe11c7b2dc15ce95747e14f25623",
+  "block_id": "53123280d69691d30c526e2fe8c7fd1665695dca7b94cedc8fe0b06aa7aba185",
+  "inherited_from_scan": "998fc63d7e02429945082664d00124d6eeb302a9d7098ceed743e9c574574313",
+  "context_images": [
+    {
+      "frame_hash": "7d6a41f019bcd5dda43c813771085b326c8dc5f33beaa6f433c1c32af10a8fdc",
+      "original_sha256": "1a81afa6f6f40212068b1c297655021dcd4db31f7572572598d276b1521852a5",
+      "image": "knowledge_base/assets/originals/1a81afa6f6f40212068b1c297655021dcd4db31f7572572598d276b1521852a5.png"
+    },
+    {
+      "frame_hash": "5af964ea0917819d0384fcac14be59efed0573065fa7f275b79f1e3e2b75119b",
+      "original_sha256": "1bdce81db60bb1bd55753eb5bba2e643adffe8d02a8634358f9e14de3935fa02",
+      "image": "knowledge_base/assets/originals/1bdce81db60bb1bd55753eb5bba2e643adffe8d02a8634358f9e14de3935fa02.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/1bdce81db60bb1bd55753eb5bba2e643adffe8d02a8634358f9e14de3935fa02.png",
+  "context_image_kind": "conversation_screenshot"
+}
