@@ -1961,3 +1961,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5432f68e13e59ad023a74bda89856f7669a63a48b11d84f14f1c8e1956f8455e.png)
 [Contexto 8](../../assets/originals/1bf59c7f24d3eaa12e9272cfa71d607f3b67d83e034df2aaf9faa84d592c910a.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/e53500f8ffc224d4118ef8a8d4a9f6d6c8cd5e060d361e65c745e7dab75ea7c6.png)
+
+```text
+Haian, [2026.12.20 18:44]
+[ Foto ]
+
+Haian, [2026.12.20 18:44]
+Já carreguei as contas dos membros da equipa. Às 20h00 compram o pacote de boas-vindas.
+
+Infinity, [2026.12.20 18:50]
+[ Foto ]
+
+Infinity, [2026.12.20 18:50]
+Gente linda e abençoada, não se esqueçam, estamos a poucas horas do fim desta excelente campanha.
+Não percam esta magnífica oportunidade.
+tic tac, tic tac...
+
+Andrea Bispo, [2026.12.20 18:52]
+[ Foto ]
+
+Infinity, [2026.12.20 18:56]
+[ Foto ]
+
+Joaosousa, [2026.12.20 19:05]
+a campanha termina a que horas?
+
+Andrea Bispo, [2026.12.20 19:05]
+[ Foto ]
+
+Andrea Bispo, [2026.12.20 19:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7b45343ff798776106ddf1e2a8df378e5a7d64e6e368eb5f5e4bb436eff065b8.png)
+[Contexto 2](../../assets/originals/6125df8f40914c3989ff941a9b547ec48a6e294fb295217cae272742a4bef251.png)
+[Contexto 3](../../assets/originals/2335247aa167981764ccba1b64b1934384a7366357c3430aaf298c0025077cc2.png)
+[Contexto 4](../../assets/originals/bb24776eaf8889127b7083f8ecbfa651797c982258f7d983d810f0176003c3ae.png)
+[Contexto 5](../../assets/originals/1a040bfa0a0d86be8e374c1689d18a9f6805e1cdad70cecd1cf423af102d68eb.png)
+[Contexto 6](../../assets/originals/423c1313416da9dff4ba881f659abf4b6be5e0845a3c5353a0c12e84056b1c19.png)
+[Contexto 7](../../assets/originals/a6ca5b8d98a9c12dd4b7195c2bbac335dc2385dac662cff531c6200b8f49a905.png)
+[Contexto 8](../../assets/originals/e53500f8ffc224d4118ef8a8d4a9f6d6c8cd5e060d361e65c745e7dab75ea7c6.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/a4ec51d46f30e8edcd1c5948e6c249979018894829cf5faee0661f9f70a1896d.png)
+
+```text
+Simoes1974, [2026.12.20 18:18]
+[ Foto ]
+
+Odália, [2026.12.20 18:19]
+Parabéns
+
+Carla, [2026.12.20 18:25]
+[ Foto ]
+
+luis dias, [2026.12.20 18:36]
+[ Foto ]
+
+luis dias, [2026.12.20 18:36]
+hoje recebi o meu
+
+Íris Fernandes, [2026.12.20 18:40]
+[ Foto ]
+
+Haian, [2026.12.20 18:44]
+[ Foto ]
+
+Haian, [2026.12.20 18:44]
+Já carreguei as contas dos membros da equipa. Às 20h00 compram o pacote de boas-vindas.
+
+Infinity, [2026.12.20 18:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e53500f8ffc224d4118ef8a8d4a9f6d6c8cd5e060d361e65c745e7dab75ea7c6.png)
+[Contexto 2](../../assets/originals/17de188db90aff53e9ed8301b7638b99415369a1fe2bbadb6445e24a0ae0bf6c.png)
+[Contexto 3](../../assets/originals/1cdcb2b99f01be5e6c2f611f16d9e4dc721781104f225478deb6334da1af71dc.png)
+[Contexto 4](../../assets/originals/169a7c90ba917ff2a3e6d133e272d635ae5e1b29d3598042ddc4f5ae83d63e5a.png)
+[Contexto 5](../../assets/originals/d4131c4dfa5b291f512b40bc46cc83b44763f2daf16d526e3f42504a4abf22c0.png)
+[Contexto 6](../../assets/originals/60e906c22e427bc4e1ae5f1910e40b0244bd3cda219a27c423618872face989a.png)
+[Contexto 7](../../assets/originals/67a6f195c9ebf7caa4fd102e9cc029c312b5608f796ba46f29cd1abbcf92918b.png)
+[Contexto 8](../../assets/originals/a4ec51d46f30e8edcd1c5948e6c249979018894829cf5faee0661f9f70a1896d.png)
+
