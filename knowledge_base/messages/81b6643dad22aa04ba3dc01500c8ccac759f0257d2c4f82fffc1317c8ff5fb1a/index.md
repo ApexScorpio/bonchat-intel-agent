@@ -2211,3 +2211,173 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/1a6c0cd3c364540916cc4557ba3633515edb71abd8b638bbfc8384b9c1564578.png)
 [Contexto 2](../../assets/originals/a22b3e0bc2bfbd081477bcc1a4bb7472918cd7f75412d3f59f06367c9c30aa64.png)
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/8d4181dd6d280766dba514bda008c6f9b4e38cb3e9190492367065c66548f4b0.png)
+
+```text
+Mozi, [2026.12.21 17:36]
+[ Foto ]
+
+miss, [2026.12.21 17:36]
+Claro quando se contacta um produto novo pela primeira vez ter alguém a orientar torna tudo muito mais fácil
+
+Mozi, [2026.12.21 17:37]
+Também já ajudei a minha família a preparar a conta TIMI MALL, que já tem 100 USDT carregados.
+
+Rosangela, [2026.12.21 17:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a22b3e0bc2bfbd081477bcc1a4bb7472918cd7f75412d3f59f06367c9c30aa64.png)
+[Contexto 2](../../assets/originals/8d4181dd6d280766dba514bda008c6f9b4e38cb3e9190492367065c66548f4b0.png)
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/8af1158f6214e0d84f6d5b908c920ab33c77e5b7e8172939dc8f9403e51d7456.png)
+
+```text
+Mozi, [2026.12.21 17:36]
+[ Foto ]
+
+miss, [2026.12.21 17:36]
+Claro quando se contacta um produto novo pela primeira vez ter alguém a orientar torna tudo muito mais fácil
+
+Mozi, [2026.12.21 17:37]
+Também já ajudei a minha família a preparar a conta TIMI MALL, que já tem 100 USDT carregados.
+
+Rosangela, [2026.12.21 17:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d4181dd6d280766dba514bda008c6f9b4e38cb3e9190492367065c66548f4b0.png)
+[Contexto 2](../../assets/originals/8af1158f6214e0d84f6d5b908c920ab33c77e5b7e8172939dc8f9403e51d7456.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/e270593a545a44f628b0e35491eae8bee06ffe6b24566a67e7cb05fe9b692c29.png)
+
+```text
+Sérgio, [2026.12.21 17:33]
+Primeiro apresentar as operações básicas para todos saberem como encontrar a bicicleta usar e terminar a viagem é suficiente
+
+Mozi, [2026.12.21 17:36]
+[ Foto ]
+
+miss, [2026.12.21 17:36]
+Claro quando se contacta um produto novo pela primeira vez ter alguém a orientar torna tudo muito mais fácil
+
+Mozi, [2026.12.21 17:37]
+Também já ajudei a minha família a preparar a conta TIMI MALL, que já tem 100 USDT carregados.
+
+Rosangela, [2026.12.21 17:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8af1158f6214e0d84f6d5b908c920ab33c77e5b7e8172939dc8f9403e51d7456.png)
+[Contexto 2](../../assets/originals/e270593a545a44f628b0e35491eae8bee06ffe6b24566a67e7cb05fe9b692c29.png)
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/2a7318b1242ea8e0b00bdccdaf6bef3a90c3596febbd5608b8e73191806e348f.png)
+
+```text
+António Gomes, [2026.12.21 17:32]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:33]
+Primeiro apresentar as operações básicas para todos saberem como encontrar a bicicleta usar e terminar a viagem é suficiente
+
+Mozi, [2026.12.21 17:36]
+[ Foto ]
+
+miss, [2026.12.21 17:36]
+Claro quando se contacta um produto novo pela primeira vez ter alguém a orientar torna tudo muito mais fácil
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e270593a545a44f628b0e35491eae8bee06ffe6b24566a67e7cb05fe9b692c29.png)
+[Contexto 2](../../assets/originals/2a7318b1242ea8e0b00bdccdaf6bef3a90c3596febbd5608b8e73191806e348f.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/3d3e80d6f5a05937785cf681a7ed796367d4c38de2c4ebeea810657bb538de32.png)
+
+```text
+António Gomes, [2026.12.21 17:32]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:33]
+Primeiro apresentar as operações básicas para todos saberem como encontrar a bicicleta usar e terminar a viagem é suficiente
+
+Mozi, [2026.12.21 17:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a7318b1242ea8e0b00bdccdaf6bef3a90c3596febbd5608b8e73191806e348f.png)
+[Contexto 2](../../assets/originals/3d3e80d6f5a05937785cf681a7ed796367d4c38de2c4ebeea810657bb538de32.png)
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/09dacf73d7baa8c5caa52e452cbff671800db7e9474244bc016513e783a09a20.png)
+
+```text
+Fernando B, [2026.12.21 17:32]
+[ Foto ]
+
+António Gomes, [2026.12.21 17:32]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:33]
+Primeiro apresentar as operações básicas para todos saberem como encontrar a bicicleta usar e terminar a viagem é suficiente
+
+Mozi, [2026.12.21 17:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d3e80d6f5a05937785cf681a7ed796367d4c38de2c4ebeea810657bb538de32.png)
+[Contexto 2](../../assets/originals/09dacf73d7baa8c5caa52e452cbff671800db7e9474244bc016513e783a09a20.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/e4b72587279c5db1c8dce1bb822eb6fa8afa0ab2bd7acb8c54d62b801f0f049b.png)
+
+```text
+Fernando B, [2026.12.21 17:32]
+[ Foto ]
+
+António Gomes, [2026.12.21 17:32]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:33]
+Primeiro apresentar as operações básicas para todos saberem como encontrar a bicicleta usar e terminar a viagem é suficiente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09dacf73d7baa8c5caa52e452cbff671800db7e9474244bc016513e783a09a20.png)
+[Contexto 2](../../assets/originals/e4b72587279c5db1c8dce1bb822eb6fa8afa0ab2bd7acb8c54d62b801f0f049b.png)
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/7d9b60c02934b2560ad97a13fd534b5e123dc9f775bdf6e3bf25e58108873723.png)
+
+```text
+Reis, [2026.12.21 17:31]
+Salário recebido
+
+Fernando B, [2026.12.21 17:32]
+[ Foto ]
+
+António Gomes, [2026.12.21 17:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bba34b074feabad2f870c73a892856ea28e56cb65deeb54af7216048e1188b49.png)
+[Contexto 2](../../assets/originals/7d9b60c02934b2560ad97a13fd534b5e123dc9f775bdf6e3bf25e58108873723.png)
+
