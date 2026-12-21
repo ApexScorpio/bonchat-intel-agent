@@ -7456,3 +7456,185 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/0884df1e7b9b25c203f6c6c8b91ab2b33ea126b28c93f874e777bd8ed16daafe.png)
 [Contexto 2](../../assets/originals/bb118fcb47610673755654f13d29f95fd45c6397b17f60b5c68028d48cd04f8d.png)
 
+## Bloco 327
+
+[Imagem de contexto](../../assets/originals/6865e2648f13994df138c7f4ab9b34f52c0efdf405a02a7916faa4ef7d3ef674.png)
+
+```text
+Anabela Pires, [2026.12.21 16:16]
+0.97 obrigado 🙏
+
+Lucia, [2026.12.21 16:16]
+[ Foto ]
+
+iza emidio, [2026.12.21 16:16]
+hoje me dei bem 1.39
+
+RICKI PIRI, [2026.12.21 16:16]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+Dalva stehlgens, [2026.12.21 16:16]
+1,42
+
+Ana pimpão, [2026.12.21 16:16]
+0.56
+
+Hermes, [2026.12.21 16:16]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb118fcb47610673755654f13d29f95fd45c6397b17f60b5c68028d48cd04f8d.png)
+[Contexto 2](../../assets/originals/6865e2648f13994df138c7f4ab9b34f52c0efdf405a02a7916faa4ef7d3ef674.png)
+
+## Bloco 328
+
+[Imagem de contexto](../../assets/originals/ebc2dccfaed3086d984e543ecf4a544144cdd8a2f3b9a34992942c78b2cad20a.png)
+
+```text
+Fernandes, [2026.12.21 16:16]
+[ Foto ]
+
+Anabela Pires, [2026.12.21 16:16]
+0.97 obrigado 🙏
+
+Lucia, [2026.12.21 16:16]
+[ Foto ]
+
+iza emidio, [2026.12.21 16:16]
+hoje me dei bem 1.39
+
+RICKI PIRI, [2026.12.21 16:16]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9cf287db8b6bea4d20b0e5e45a483c7aa340b45c67c69628c6dd2607abfc20f.png)
+[Contexto 2](../../assets/originals/ebc2dccfaed3086d984e543ecf4a544144cdd8a2f3b9a34992942c78b2cad20a.png)
+
+## Bloco 329
+
+[Imagem de contexto](../../assets/originals/3bc02de095d2af3ce0f8f773e6f9d6388ff6ce2e01af8c7b17cfc57567219290.png)
+
+```text
+Fernandes, [2026.12.21 16:16]
+[ Foto ]
+
+Anabela Pires, [2026.12.21 16:16]
+0.97 obrigado 🙏
+
+Lucia, [2026.12.21 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ebc2dccfaed3086d984e543ecf4a544144cdd8a2f3b9a34992942c78b2cad20a.png)
+[Contexto 2](../../assets/originals/3bc02de095d2af3ce0f8f773e6f9d6388ff6ce2e01af8c7b17cfc57567219290.png)
+
+## Bloco 330
+
+[Imagem de contexto](../../assets/originals/e4d91c44ae0b25fc562bdfbec8190fecc4f13c9d18a0c5c57d7e58bf1a5c5b1b.png)
+
+```text
+SN, [2026.12.21 16:16]
+[ Foto ]
+
+Rompao, [2026.12.21 16:16]
+1.05 obrigada
+
+Fernandes, [2026.12.21 16:16]
+[ Foto ]
+
+Anabela Pires, [2026.12.21 16:16]
+0.97 obrigado 🙏
+
+Lucia, [2026.12.21 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3bc02de095d2af3ce0f8f773e6f9d6388ff6ce2e01af8c7b17cfc57567219290.png)
+[Contexto 2](../../assets/originals/e4d91c44ae0b25fc562bdfbec8190fecc4f13c9d18a0c5c57d7e58bf1a5c5b1b.png)
+
+## Bloco 331
+
+[Imagem de contexto](../../assets/originals/bf2b39d804c5b5f5584f0308a6f93f54e80492451a5838a5701825293e2b5899.png)
+
+```text
+SN, [2026.12.21 16:16]
+[ Foto ]
+
+Rompao, [2026.12.21 16:16]
+1.05 obrigada
+
+Fernandes, [2026.12.21 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e4d91c44ae0b25fc562bdfbec8190fecc4f13c9d18a0c5c57d7e58bf1a5c5b1b.png)
+[Contexto 2](../../assets/originals/bf2b39d804c5b5f5584f0308a6f93f54e80492451a5838a5701825293e2b5899.png)
+
+## Bloco 332
+
+[Imagem de contexto](../../assets/originals/7eca1ad1463d3cb7fd9c66d3010476f9704fbfc4a244eb72955901ce52618d81.png)
+
+```text
+SN, [2026.12.21 16:16]
+[ Foto ]
+
+SN, [2026.12.21 16:16]
+[ Foto ]
+
+Rompao, [2026.12.21 16:16]
+1.05 obrigada
+
+Fernandes, [2026.12.21 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e68ceefa47ddc63b276a78fe3f6bb74e82ea9d1c19592c7c80e2a237afa3745c.png)
+[Contexto 2](../../assets/originals/7eca1ad1463d3cb7fd9c66d3010476f9704fbfc4a244eb72955901ce52618d81.png)
+
+## Bloco 333
+
+[Imagem de contexto](../../assets/originals/e48e11831df3476d3bc62ed5af47d45627d37405b7844b8e00bdc6f8eb225593.png)
+
+```text
+SN, [2026.12.21 16:16]
+[ Foto ]
+
+SN, [2026.12.21 16:16]
+[ Foto ]
+
+Rompao, [2026.12.21 16:16]
+1.05 obrigada
+
+Fernandes, [2026.12.21 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7eca1ad1463d3cb7fd9c66d3010476f9704fbfc4a244eb72955901ce52618d81.png)
+[Contexto 2](../../assets/originals/e48e11831df3476d3bc62ed5af47d45627d37405b7844b8e00bdc6f8eb225593.png)
+
+## Bloco 334
+
+[Imagem de contexto](../../assets/originals/9774aa4abaa00c5bc7d7817c4c67f2c05128d253abb43d5320cc408eb083cec7.png)
+
+```text
+maria Lourenço, [2026.12.21 16:16]
+0brigada
+
+SN, [2026.12.21 16:16]
+[ Foto ]
+
+SN, [2026.12.21 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e48e11831df3476d3bc62ed5af47d45627d37405b7844b8e00bdc6f8eb225593.png)
+[Contexto 2](../../assets/originals/9774aa4abaa00c5bc7d7817c4c67f2c05128d253abb43d5320cc408eb083cec7.png)
+
