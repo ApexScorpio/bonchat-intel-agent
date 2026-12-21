@@ -1,0 +1,183 @@
+{
+  "raw_text": "Tavares Lourenço, [2026.12.21 16:05]\r\nsim\r\n\r\nYes, [2026.12.21 16:05]\r\nSim\r\n\r\nMayaCesar, [2026.12.21 16:05]\r\nsim\r\n\r\nAurea, [2026.12.21 16:05]\r\nSim\r\n\r\nRafaela Gonçalves, [2026.12.21 16:05]\r\nsim\r\n\r\nkawã, [2026.12.21 16:05]\r\nsim Os agentes recebem um rendimento maior\r\n\r\nCélia, [2026.12.21 16:05]\r\nsim\r\n\r\nmarylene, [2026.12.21 16:05]\r\nsim\r\n\r\nEdiney007, [2026.12.21 16:05]\r\nsim\r\n\r\nfernando, [2026.12.21 16:05]\r\n125/145\r\n\r\nnuñez, [2026.12.21 16:05]\r\nsim\r\n\r\nNiine, [2026.12.21 16:05]\r\nsim\r\n\r\nSirlei Aparecida Silva, [2026.12.21 16:05]\r\nsim\r\n\r\nCarla Ventura, [2026.12.21 16:05]\r\nSim\r\n\r\nRick, [2026.12.21 16:05]\r\nsim",
+  "raw_sha256": "3533c337ba752f919e00402f4f5904d820af5a421bf7dc6de00a18f615e55b38",
+  "native_headers": [
+    {
+      "author": "Tavares Lourenço",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 0
+    },
+    {
+      "author": "Yes",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 45
+    },
+    {
+      "author": "MayaCesar",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 77
+    },
+    {
+      "author": "Aurea",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 115
+    },
+    {
+      "author": "Rafaela Gonçalves",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 149
+    },
+    {
+      "author": "kawã",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 195
+    },
+    {
+      "author": "Célia",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 267
+    },
+    {
+      "author": "marylene",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 301
+    },
+    {
+      "author": "Ediney007",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 338
+    },
+    {
+      "author": "fernando",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 376
+    },
+    {
+      "author": "nuñez",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 417
+    },
+    {
+      "author": "Niine",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 451
+    },
+    {
+      "author": "Sirlei Aparecida Silva",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 485
+    },
+    {
+      "author": "Carla Ventura",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 536
+    },
+    {
+      "author": "Rick",
+      "date": "2026-12-21",
+      "time": "16:05",
+      "offset": 578
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    532,
+    208
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T19:24:12.709396",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 15,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 10,
+      "visible_controls": 10,
+      "begin_elapsed_seconds": 1.193032099865377,
+      "frame_hash": "6d08b7b8f5a7cf6491c6022339f5b045086f66227d6b94e7161718f3616666f8"
+    },
+    {
+      "count": 15,
+      "retained_before_extension": 10,
+      "wheel_step": 600,
+      "wheel_cap": 600,
+      "advance_elapsed_seconds": 2.6506201999727637,
+      "visible_controls_before": 10,
+      "selected_visible_before": 5,
+      "drag_extension": {
+        "start_y": 196,
+        "end_y": 432,
+        "new_controls": 5,
+        "selected_before": 10,
+        "selected_after_drag": 15,
+        "retained_visible_controls": 5,
+        "retained_row_alignment": {
+          "kind": "unchanged_checked_row_positions",
+          "dy": 0
+        }
+      },
+      "frame_hash": "ccc83907100ffdad23585afae8c6eeab7296b23c74c984c5b422515e94c11036",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.4855723998043686,
+  "elapsed_seconds": 7.123500099871308,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "b6b84769c5b98827705b455229fb8d43f373aa98dc4868141000a68ddf64aed6",
+    "after_sha256": "b6b84769c5b98827705b455229fb8d43f373aa98dc4868141000a68ddf64aed6"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "6d08b7b8f5a7cf6491c6022339f5b045086f66227d6b94e7161718f3616666f8",
+      "original_sha256": "92a7cdb821578f4ac2200dd81e06594c48d552ac210e64eaffaeb8fdd272ef6b"
+    },
+    {
+      "frame_hash": "ccc83907100ffdad23585afae8c6eeab7296b23c74c984c5b422515e94c11036",
+      "original_sha256": "dfa162459275e576a1bac433f83f169a6576e91d59b4a5246d24f45e7d7f13a7"
+    }
+  ],
+  "frame_hash": "ccc83907100ffdad23585afae8c6eeab7296b23c74c984c5b422515e94c11036",
+  "original_sha256": "dfa162459275e576a1bac433f83f169a6576e91d59b4a5246d24f45e7d7f13a7",
+  "scan_key": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "block_id": "f7517f2f3293904d67dad12197482dad97c93983d073f335a613017a64392a9f",
+  "context_images": [
+    {
+      "frame_hash": "6d08b7b8f5a7cf6491c6022339f5b045086f66227d6b94e7161718f3616666f8",
+      "original_sha256": "92a7cdb821578f4ac2200dd81e06594c48d552ac210e64eaffaeb8fdd272ef6b",
+      "image": "knowledge_base/assets/originals/92a7cdb821578f4ac2200dd81e06594c48d552ac210e64eaffaeb8fdd272ef6b.png"
+    },
+    {
+      "frame_hash": "ccc83907100ffdad23585afae8c6eeab7296b23c74c984c5b422515e94c11036",
+      "original_sha256": "dfa162459275e576a1bac433f83f169a6576e91d59b4a5246d24f45e7d7f13a7",
+      "image": "knowledge_base/assets/originals/dfa162459275e576a1bac433f83f169a6576e91d59b4a5246d24f45e7d7f13a7.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/dfa162459275e576a1bac433f83f169a6576e91d59b4a5246d24f45e7d7f13a7.png",
+  "context_image_kind": "conversation_screenshot"
+}

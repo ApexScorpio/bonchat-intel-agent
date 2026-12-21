@@ -11881,3 +11881,342 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/9a9880fe24b76f372fb5e2d82d99d9405b42cf2f9b88729bb797078b13d9226c.png)
 [Contexto 2](../../assets/originals/5581bbeb25ffed535101b3652ad2812fbfcc126f227c4d939ffc53fcdeb6fa88.png)
 
+## Bloco 498
+
+[Imagem de contexto](../../assets/originals/876b5408848cecb519be8a6eee6dcd8c65dc3b0d38ae59016258b50a5fcd7fba.png)
+
+```text
+nuñez, [2026.12.21 16:05]
+sim
+
+Niine, [2026.12.21 16:05]
+sim
+
+Sirlei Aparecida Silva, [2026.12.21 16:05]
+sim
+
+Carla Ventura, [2026.12.21 16:05]
+Sim
+
+Rick, [2026.12.21 16:05]
+sim
+
+Santos, [2026.12.21 16:05]
+mais rendimentos o agente
+
+Dennis Adones, [2026.12.21 16:05]
+Sim
+
+Ray, [2026.12.21 16:05]
+diferença no percentual de retorno
+
+Fénix Infinity, [2026.12.21 16:05]
+O rendimento é diferente
+
+manoel, [2026.12.21 16:05]
+Sim
+
+Juvenil, [2026.12.21 16:05]
+claro
+
+Simoes1974, [2026.12.21 16:05]
+Os agentes recebem um rendimento maior
+
+Diana carla, [2026.12.21 16:05]
+sim
+
+Lucília, [2026.12.21 16:05]
+sy
+
+ismael, [2026.12.21 16:05]
+agente te rendimento maior
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f8729eac7b2b9b4fcd985cc4985859afc248b81cd2ae1c70c8ac6de621e94399.png)
+[Contexto 2](../../assets/originals/876b5408848cecb519be8a6eee6dcd8c65dc3b0d38ae59016258b50a5fcd7fba.png)
+
+## Bloco 499
+
+[Imagem de contexto](../../assets/originals/92a7cdb821578f4ac2200dd81e06594c48d552ac210e64eaffaeb8fdd272ef6b.png)
+
+```text
+kawã, [2026.12.21 16:05]
+sim Os agentes recebem um rendimento maior
+
+Célia, [2026.12.21 16:05]
+sim
+
+marylene, [2026.12.21 16:05]
+sim
+
+Ediney007, [2026.12.21 16:05]
+sim
+
+fernando, [2026.12.21 16:05]
+125/145
+
+nuñez, [2026.12.21 16:05]
+sim
+
+Niine, [2026.12.21 16:05]
+sim
+
+Sirlei Aparecida Silva, [2026.12.21 16:05]
+sim
+
+Carla Ventura, [2026.12.21 16:05]
+Sim
+
+Rick, [2026.12.21 16:05]
+sim
+
+Santos, [2026.12.21 16:05]
+mais rendimentos o agente
+
+Dennis Adones, [2026.12.21 16:05]
+Sim
+
+Ray, [2026.12.21 16:05]
+diferença no percentual de retorno
+
+Fénix Infinity, [2026.12.21 16:05]
+O rendimento é diferente
+
+manoel, [2026.12.21 16:05]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/876b5408848cecb519be8a6eee6dcd8c65dc3b0d38ae59016258b50a5fcd7fba.png)
+[Contexto 2](../../assets/originals/92a7cdb821578f4ac2200dd81e06594c48d552ac210e64eaffaeb8fdd272ef6b.png)
+
+## Bloco 500
+
+[Imagem de contexto](../../assets/originals/dfa162459275e576a1bac433f83f169a6576e91d59b4a5246d24f45e7d7f13a7.png)
+
+```text
+Tavares Lourenço, [2026.12.21 16:05]
+sim
+
+Yes, [2026.12.21 16:05]
+Sim
+
+MayaCesar, [2026.12.21 16:05]
+sim
+
+Aurea, [2026.12.21 16:05]
+Sim
+
+Rafaela Gonçalves, [2026.12.21 16:05]
+sim
+
+kawã, [2026.12.21 16:05]
+sim Os agentes recebem um rendimento maior
+
+Célia, [2026.12.21 16:05]
+sim
+
+marylene, [2026.12.21 16:05]
+sim
+
+Ediney007, [2026.12.21 16:05]
+sim
+
+fernando, [2026.12.21 16:05]
+125/145
+
+nuñez, [2026.12.21 16:05]
+sim
+
+Niine, [2026.12.21 16:05]
+sim
+
+Sirlei Aparecida Silva, [2026.12.21 16:05]
+sim
+
+Carla Ventura, [2026.12.21 16:05]
+Sim
+
+Rick, [2026.12.21 16:05]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92a7cdb821578f4ac2200dd81e06594c48d552ac210e64eaffaeb8fdd272ef6b.png)
+[Contexto 2](../../assets/originals/dfa162459275e576a1bac433f83f169a6576e91d59b4a5246d24f45e7d7f13a7.png)
+
+## Bloco 501
+
+[Imagem de contexto](../../assets/originals/3d84b88c53660d2f9a853b1eab504f65fe65f5f219d20dccde8c09c8e0e7efee.png)
+
+```text
+Ana pimpão, [2026.12.21 16:05]
+sim
+
+manoel, [2026.12.21 16:05]
+Ok
+
+Mel07, [2026.12.21 16:05]
+sim
+
+Beatriz Vieira, [2026.12.21 16:05]
+Sim
+
+Pedro Valente, [2026.12.21 16:05]
+rwndimento superior
+
+Dayanne H Silva, [2026.12.21 16:05]
+Sim
+
+Tavares Lourenço, [2026.12.21 16:05]
+sim
+
+Yes, [2026.12.21 16:05]
+Sim
+
+MayaCesar, [2026.12.21 16:05]
+sim
+
+Aurea, [2026.12.21 16:05]
+Sim
+
+Rafaela Gonçalves, [2026.12.21 16:05]
+sim
+
+kawã, [2026.12.21 16:05]
+sim Os agentes recebem um rendimento maior
+
+Célia, [2026.12.21 16:05]
+sim
+
+marylene, [2026.12.21 16:05]
+sim
+
+Ediney007, [2026.12.21 16:05]
+sim
+
+fernando, [2026.12.21 16:05]
+125/145
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7331347b69d86ee114e5fe4402fb8a6649405582f59642f0ce4168260e146afb.png)
+[Contexto 2](../../assets/originals/3d84b88c53660d2f9a853b1eab504f65fe65f5f219d20dccde8c09c8e0e7efee.png)
+
+## Bloco 502
+
+[Imagem de contexto](../../assets/originals/f8c4b4c46786796886baf1450302c6fabd4d8e2eedd1767d99e1a228e8874ca9.png)
+
+```text
+Marilda, [2026.12.21 16:05]
+45 usdt
+
+jhenifer, [2026.12.21 16:05]
+Sim
+
+Ingrid Barros, [2026.12.21 16:05]
+Sim
+
+Edgar, [2026.12.21 16:05]
+sim
+
+Fénix Infinity, [2026.12.21 16:05]
+sim
+
+Ana pimpão, [2026.12.21 16:05]
+sim
+
+manoel, [2026.12.21 16:05]
+Ok
+
+Mel07, [2026.12.21 16:05]
+sim
+
+Beatriz Vieira, [2026.12.21 16:05]
+Sim
+
+Pedro Valente, [2026.12.21 16:05]
+rwndimento superior
+
+Dayanne H Silva, [2026.12.21 16:05]
+Sim
+
+Tavares Lourenço, [2026.12.21 16:05]
+sim
+
+Yes, [2026.12.21 16:05]
+Sim
+
+MayaCesar, [2026.12.21 16:05]
+sim
+
+Aurea, [2026.12.21 16:05]
+Sim
+
+Rafaela Gonçalves, [2026.12.21 16:05]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c52da2ddf5d8c006603434b6d9bf74e2862666d8cc164947ae12243d4fea23e.png)
+[Contexto 2](../../assets/originals/f8c4b4c46786796886baf1450302c6fabd4d8e2eedd1767d99e1a228e8874ca9.png)
+
+## Bloco 503
+
+[Imagem de contexto](../../assets/originals/e66b0cc2f8d75b2e21ff70801de5feb44bb6112dba6ca8cd14aba6ef8203cfaa.png)
+
+```text
+Marianne Leal, [2026.12.21 16:05]
+Os agentes recebem um rendimento maior
+
+Tavares, [2026.12.21 16:05]
+125/145 usdt
+
+michele, [2026.12.21 16:05]
+sim
+
+Dias, [2026.12.21 16:05]
+claro
+
+Andreia B., [2026.12.21 16:05]
+sim
+
+Marilda, [2026.12.21 16:05]
+45 usdt
+
+jhenifer, [2026.12.21 16:05]
+Sim
+
+Ingrid Barros, [2026.12.21 16:05]
+Sim
+
+Edgar, [2026.12.21 16:05]
+sim
+
+Fénix Infinity, [2026.12.21 16:05]
+sim
+
+Ana pimpão, [2026.12.21 16:05]
+sim
+
+manoel, [2026.12.21 16:05]
+Ok
+
+Mel07, [2026.12.21 16:05]
+sim
+
+Beatriz Vieira, [2026.12.21 16:05]
+Sim
+
+Pedro Valente, [2026.12.21 16:05]
+rwndimento superior
+
+Dayanne H Silva, [2026.12.21 16:05]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f8c4b4c46786796886baf1450302c6fabd4d8e2eedd1767d99e1a228e8874ca9.png)
+[Contexto 2](../../assets/originals/e66b0cc2f8d75b2e21ff70801de5feb44bb6112dba6ca8cd14aba6ef8203cfaa.png)
+
