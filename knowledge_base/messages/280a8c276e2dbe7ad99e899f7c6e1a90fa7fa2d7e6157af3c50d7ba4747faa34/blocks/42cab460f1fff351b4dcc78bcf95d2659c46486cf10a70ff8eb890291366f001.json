@@ -1,0 +1,79 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.20 12:26]\r\n[ Foto ]\r\n\r\nTIMI Mall — Administrador, [2026.12.20 12:26]\r\n⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 93.33% já foram ocupadas.\r\n\r\nAs vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!\r\n\r\n📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.\r\n\r\nKelly Borges, [2026.12.21 11:05]\r\nBom dia a todos",
+  "raw_sha256": "ee8402a9e196b86156e670c24cfbfa7ca80babb9af839a05fbe0564d2be1fa39",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-20",
+      "time": "12:26",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-20",
+      "time": "12:26",
+      "offset": 59
+    },
+    {
+      "author": "Kelly Borges",
+      "date": "2026-12-21",
+      "time": "11:05",
+      "offset": 495
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    718,
+    464
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-21T11:06:07.848609",
+  "clipboard_owner_pid": 55496,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 5.5759225001093,
+      "frame_hash": "f13bd2fd54b03063f3df18ef1d74d8921089c6c3b1c95371e5e61b1377b45790"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.1512157001998276,
+  "elapsed_seconds": 9.540842200163752,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "2398b89966cc3d5dd447d2798b971acdfbd354300dd507ac5f6572304b799f39",
+    "after_sha256": "2398b89966cc3d5dd447d2798b971acdfbd354300dd507ac5f6572304b799f39"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "f13bd2fd54b03063f3df18ef1d74d8921089c6c3b1c95371e5e61b1377b45790",
+      "original_sha256": "61478b3b159b22faa508bb189f64d8cd223c59f56fc279bff061329ece345915"
+    }
+  ],
+  "frame_hash": "f13bd2fd54b03063f3df18ef1d74d8921089c6c3b1c95371e5e61b1377b45790",
+  "original_sha256": "61478b3b159b22faa508bb189f64d8cd223c59f56fc279bff061329ece345915",
+  "scan_key": "280a8c276e2dbe7ad99e899f7c6e1a90fa7fa2d7e6157af3c50d7ba4747faa34",
+  "block_id": "42cab460f1fff351b4dcc78bcf95d2659c46486cf10a70ff8eb890291366f001",
+  "context_images": [
+    {
+      "frame_hash": "f13bd2fd54b03063f3df18ef1d74d8921089c6c3b1c95371e5e61b1377b45790",
+      "original_sha256": "61478b3b159b22faa508bb189f64d8cd223c59f56fc279bff061329ece345915",
+      "image": "knowledge_base/assets/originals/61478b3b159b22faa508bb189f64d8cd223c59f56fc279bff061329ece345915.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/61478b3b159b22faa508bb189f64d8cd223c59f56fc279bff061329ece345915.png",
+  "context_image_kind": "conversation_screenshot"
+}
