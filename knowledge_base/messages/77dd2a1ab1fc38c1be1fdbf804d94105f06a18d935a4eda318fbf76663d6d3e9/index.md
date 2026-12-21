@@ -293,3 +293,174 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/17e73874c3206f51390d02a0ba50ecf741591956f973c8a28daa47e4df81f9bb.png)
 [Contexto 2](../../assets/originals/be78e044ee5fb9e3a129478b596a71c6cc8c9c809df894803d1a310ed1255da6.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/5c4e8ca6ee3cf76051d0f374b68c3ac8cd2238a0b0ae74bdbd8db42444b09566.png)
+
+```text
+TIMI, [2026.12.21 00:11]
+📢 Aviso de reunião de elite organizada pelo diretor-geral Jonathan;
+
+Hora da reunião: 21 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem antecipadamente os seus assuntos pessoais e compareçam pontualmente.
+
+Se tiverem uma situação especial que vos impeça de participar, solicitem antecipadamente autorização de ausência ao vosso gestor. Quem faltar sem justificação terá as funções do equipamento suspensas durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Markinho, [2026.12.21 00:45]
+[ Arquivo : IMG_7329.jpg ]
+
+Markinho, [2026.12.21 00:47]
+[ Foto ]
+
+Markinho, [2026.12.21 00:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1eb97f18197b452ffa40cd5e24254cabff844a8ec593d0586f1adcc4d80ec4b9.png)
+[Contexto 2](../../assets/originals/5c4e8ca6ee3cf76051d0f374b68c3ac8cd2238a0b0ae74bdbd8db42444b09566.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/5e3cf269251c8dbabbde31b234bce1e2647da4d8ffb877d864651aebb88638df.png)
+
+```text
+Emilia Verão, [2026.12.21 00:07]
+Olá a todos! Sou a Emília.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 354 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.21 00:11]
+📢 Aviso de reunião de elite organizada pelo diretor-geral Jonathan;
+
+Hora da reunião: 21 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem antecipadamente os seus assuntos pessoais e compareçam pontualmente.
+
+Se tiverem uma situação especial que vos impeça de participar, solicitem antecipadamente autorização de ausência ao vosso gestor. Quem faltar sem justificação terá as funções do equipamento suspensas durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Markinho, [2026.12.21 00:45]
+[ Arquivo : IMG_7329.jpg ]
+
+Markinho, [2026.12.21 00:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c4e8ca6ee3cf76051d0f374b68c3ac8cd2238a0b0ae74bdbd8db42444b09566.png)
+[Contexto 2](../../assets/originals/5e3cf269251c8dbabbde31b234bce1e2647da4d8ffb877d864651aebb88638df.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/a8a17b4519e8d535284cbf1158fac4e220418124a9184c9404bba3740b2e5e82.png)
+
+```text
+melo, [2026.12.21 00:04]
+Olá a todos! 👋😊
+Sou o Ricardo recrutei com sucesso mais 1 novo membro para a equipa , agora tendo 3 membros na minha equipa já sou agente junior  🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Recompensa de comissão por convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+
+O novo membro obteve 5 dias de acesso T5: 63+63+63+63+63=315 USDT
+
+Agradeço especialmente ao meu gestor Alexey, ao meu agente e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Emilia Verão, [2026.12.21 00:07]
+Olá a todos! Sou a Emília.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 354 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.21 00:11]
+📢 Aviso de reunião de elite organizada pelo diretor-geral Jonathan;
+
+Hora da reunião: 21 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem antecipadamente os seus assuntos pessoais e compareçam pontualmente.
+
+Se tiverem uma situação especial que vos impeça de participar, solicitem antecipadamente autorização de ausência ao vosso gestor. Quem faltar sem justificação terá as funções do equipamento suspensas durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Markinho, [2026.12.21 00:45]
+[ Arquivo : IMG_7329.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e3cf269251c8dbabbde31b234bce1e2647da4d8ffb877d864651aebb88638df.png)
+[Contexto 2](../../assets/originals/a8a17b4519e8d535284cbf1158fac4e220418124a9184c9404bba3740b2e5e82.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/bddfcd16daf07a060db647975c96c2b6f9400d0bd0e6e8535796ac32748a91bb.png)
+
+```text
+mm19leonardosantos@etap.pt, [2026.12.20 23:58]
+[ Foto ]
+
+mm19leonardosantos@etap.pt, [2026.12.20 23:58]
+Ao domingo também é possível lucrar com a timi
+
+melo, [2026.12.21 00:04]
+Olá a todos! 👋😊
+Sou o Ricardo recrutei com sucesso mais 1 novo membro para a equipa , agora tendo 3 membros na minha equipa já sou agente junior  🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Recompensa de comissão por convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+
+O novo membro obteve 5 dias de acesso T5: 63+63+63+63+63=315 USDT
+
+Agradeço especialmente ao meu gestor Alexey, ao meu agente e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Emilia Verão, [2026.12.21 00:07]
+Olá a todos! Sou a Emília.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 354 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.21 00:11]
+📢 Aviso de reunião de elite organizada pelo diretor-geral Jonathan;
+
+Hora da reunião: 21 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem antecipadamente os seus assuntos pessoais e compareçam pontualmente.
+
+Se tiverem uma situação especial que vos impeça de participar, solicitem antecipadamente autorização de ausência ao vosso gestor. Quem faltar sem justificação terá as funções do equipamento suspensas durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8a17b4519e8d535284cbf1158fac4e220418124a9184c9404bba3740b2e5e82.png)
+[Contexto 2](../../assets/originals/bddfcd16daf07a060db647975c96c2b6f9400d0bd0e6e8535796ac32748a91bb.png)
+
