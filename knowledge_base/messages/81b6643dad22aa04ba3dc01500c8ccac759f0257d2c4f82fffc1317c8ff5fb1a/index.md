@@ -4543,3 +4543,314 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/f1ca1e744d0aadc090259018e1750483faa71fe7aef6bb04391666c51cc9df07.png)
 [Contexto 2](../../assets/originals/3132c25a900a0f526012b74bca95fa6de2b4adb0b4db3534ef584f98fd459d08.png)
 
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/756a7b8d6e697d7d9c43a4be890624d5b863ab4ff1249c049b03e85130e41e66.png)
+
+```text
+Conceição, [2026.12.21 16:37]
+[ Foto ]
+
+mariocosta, [2026.12.21 16:38]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3132c25a900a0f526012b74bca95fa6de2b4adb0b4db3534ef584f98fd459d08.png)
+[Contexto 2](../../assets/originals/756a7b8d6e697d7d9c43a4be890624d5b863ab4ff1249c049b03e85130e41e66.png)
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/44de69f62b39f053fc85e397ab2734670777fafa9a0decbf5209eaccc1f53721.png)
+
+```text
+Conceição, [2026.12.21 16:37]
+[ Foto ]
+
+mariocosta, [2026.12.21 16:38]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/756a7b8d6e697d7d9c43a4be890624d5b863ab4ff1249c049b03e85130e41e66.png)
+[Contexto 2](../../assets/originals/44de69f62b39f053fc85e397ab2734670777fafa9a0decbf5209eaccc1f53721.png)
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/d6cdd29c6d2c8fb3d00022edcfdb6927ec1d972be75bbba4ccc8fdde53bf4dff.png)
+
+```text
+Thailla, [2026.12.21 16:36]
+[ Foto ]
+
+Conceição, [2026.12.21 16:37]
+[ Foto ]
+
+mariocosta, [2026.12.21 16:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/44de69f62b39f053fc85e397ab2734670777fafa9a0decbf5209eaccc1f53721.png)
+[Contexto 2](../../assets/originals/d6cdd29c6d2c8fb3d00022edcfdb6927ec1d972be75bbba4ccc8fdde53bf4dff.png)
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/c4ed9bae21acb84c19e1df04e4827da86dc71723d0af26dd9790100bf14e9092.png)
+
+```text
+Thailla, [2026.12.21 16:36]
+[ Foto ]
+
+Conceição, [2026.12.21 16:37]
+[ Foto ]
+
+mariocosta, [2026.12.21 16:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6cdd29c6d2c8fb3d00022edcfdb6927ec1d972be75bbba4ccc8fdde53bf4dff.png)
+[Contexto 2](../../assets/originals/c4ed9bae21acb84c19e1df04e4827da86dc71723d0af26dd9790100bf14e9092.png)
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/32d9222d0f20a94afdb2f9e1d591cb0cdf5781e8831ccf7c1528973cc31cc9ee.png)
+
+```text
+Thailla, [2026.12.21 16:36]
+[ Foto ]
+
+Conceição, [2026.12.21 16:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c4ed9bae21acb84c19e1df04e4827da86dc71723d0af26dd9790100bf14e9092.png)
+[Contexto 2](../../assets/originals/32d9222d0f20a94afdb2f9e1d591cb0cdf5781e8831ccf7c1528973cc31cc9ee.png)
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/2231d8de050f30f39d8190723dad42892ed296f2d8832ae7f2462bcd356e46e1.png)
+
+```text
+luckmorais, [2026.12.21 16:35]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 16:35]
+Na reunião às 20h
+
+Paulo Pereira, [2026.12.21 16:35]
+sim
+
+Ivoneide, [2026.12.21 16:35]
+jesus
+
+Ivoneide, [2026.12.21 16:35]
+tudo muito  rápido
+
+Thailla, [2026.12.21 16:36]
+[ Foto ]
+
+Conceição, [2026.12.21 16:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/32d9222d0f20a94afdb2f9e1d591cb0cdf5781e8831ccf7c1528973cc31cc9ee.png)
+[Contexto 2](../../assets/originals/2231d8de050f30f39d8190723dad42892ed296f2d8832ae7f2462bcd356e46e1.png)
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/0ba2887a826cc4ab62b4e7a5d1a2914485b7221ffba4f24b88a7084ba70e65d3.png)
+
+```text
+luckmorais, [2026.12.21 16:35]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 16:35]
+Na reunião às 20h
+
+Paulo Pereira, [2026.12.21 16:35]
+sim
+
+Ivoneide, [2026.12.21 16:35]
+jesus
+
+Ivoneide, [2026.12.21 16:35]
+tudo muito  rápido
+
+Thailla, [2026.12.21 16:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2231d8de050f30f39d8190723dad42892ed296f2d8832ae7f2462bcd356e46e1.png)
+[Contexto 2](../../assets/originals/0ba2887a826cc4ab62b4e7a5d1a2914485b7221ffba4f24b88a7084ba70e65d3.png)
+
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/b700b89759eb908b39ccf2c328fc4fd3d2c409c8a410029f99f9b374ac66548e.png)
+
+```text
+luckmorais, [2026.12.21 16:35]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 16:35]
+Na reunião às 20h
+
+Paulo Pereira, [2026.12.21 16:35]
+sim
+
+Ivoneide, [2026.12.21 16:35]
+jesus
+
+Ivoneide, [2026.12.21 16:35]
+tudo muito  rápido
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ba2887a826cc4ab62b4e7a5d1a2914485b7221ffba4f24b88a7084ba70e65d3.png)
+[Contexto 2](../../assets/originals/b700b89759eb908b39ccf2c328fc4fd3d2c409c8a410029f99f9b374ac66548e.png)
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/83c67bbc5ea3fee18777bdd6a10ee98681f3ef4309529179f22d2fd7f52bfd00.png)
+
+```text
+Anna, [2026.12.21 16:34]
+[ Foto ]
+
+luckmorais, [2026.12.21 16:35]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 16:35]
+Na reunião às 20h
+
+Paulo Pereira, [2026.12.21 16:35]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b700b89759eb908b39ccf2c328fc4fd3d2c409c8a410029f99f9b374ac66548e.png)
+[Contexto 2](../../assets/originals/83c67bbc5ea3fee18777bdd6a10ee98681f3ef4309529179f22d2fd7f52bfd00.png)
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/a6654660dc54e73dbb74262a1a5916f2816af42b81379e65ec5bf26413be7e2d.png)
+
+```text
+Anna, [2026.12.21 16:34]
+[ Foto ]
+
+luckmorais, [2026.12.21 16:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83c67bbc5ea3fee18777bdd6a10ee98681f3ef4309529179f22d2fd7f52bfd00.png)
+[Contexto 2](../../assets/originals/a6654660dc54e73dbb74262a1a5916f2816af42b81379e65ec5bf26413be7e2d.png)
+
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/63aebb5011389d5cc7b04615f57c8543f52439dfadd5cf77421e5f603490adfe.png)
+
+```text
+Lilly, [2026.12.21 16:34]
+O que é N. Da sorte, como sabemos que ganhamos?? Só vi agora 🙏
+
+Anna, [2026.12.21 16:34]
+[ Foto ]
+
+luckmorais, [2026.12.21 16:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6654660dc54e73dbb74262a1a5916f2816af42b81379e65ec5bf26413be7e2d.png)
+[Contexto 2](../../assets/originals/63aebb5011389d5cc7b04615f57c8543f52439dfadd5cf77421e5f603490adfe.png)
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/f05502fcbb079fea6344e5f9b944517aa72890233004857d7764cdec2f7a36e7.png)
+
+```text
+Junior Almeida, [2026.12.21 16:34]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 16:34]
+Pagamento Agente Okay 🎉🎊🎊🎉🎊
+
+Lilly, [2026.12.21 16:34]
+O que é N. Da sorte, como sabemos que ganhamos?? Só vi agora 🙏
+
+Anna, [2026.12.21 16:34]
+[ Foto ]
+
+luckmorais, [2026.12.21 16:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63aebb5011389d5cc7b04615f57c8543f52439dfadd5cf77421e5f603490adfe.png)
+[Contexto 2](../../assets/originals/f05502fcbb079fea6344e5f9b944517aa72890233004857d7764cdec2f7a36e7.png)
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/e9c9787bab0306a0c812b135268c62362debf49b0ddf1a924205aad50ec89846.png)
+
+```text
+Lopez, [2026.12.21 16:34]
+[ Arquivo : IMG_7340.PNG ]
+
+Junior Almeida, [2026.12.21 16:34]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 16:34]
+Pagamento Agente Okay 🎉🎊🎊🎉🎊
+
+Lilly, [2026.12.21 16:34]
+O que é N. Da sorte, como sabemos que ganhamos?? Só vi agora 🙏
+
+Anna, [2026.12.21 16:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4fd8386833db27c4add768780254c08b66bcabb95c986cd00444611e6f21397a.png)
+[Contexto 2](../../assets/originals/e9c9787bab0306a0c812b135268c62362debf49b0ddf1a924205aad50ec89846.png)
+
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/a4134c90391effdf4bc344ba5d4140f165725542c433ad1a43056bad570cead2.png)
+
+```text
+correia, [2026.12.21 16:33]
+[ Foto ]
+
+Lopez, [2026.12.21 16:34]
+[ Arquivo : IMG_7340.PNG ]
+
+Junior Almeida, [2026.12.21 16:34]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 16:34]
+Pagamento Agente Okay 🎉🎊🎊🎉🎊
+
+Lilly, [2026.12.21 16:34]
+O que é N. Da sorte, como sabemos que ganhamos?? Só vi agora 🙏
+
+Anna, [2026.12.21 16:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e9c9787bab0306a0c812b135268c62362debf49b0ddf1a924205aad50ec89846.png)
+[Contexto 2](../../assets/originals/a4134c90391effdf4bc344ba5d4140f165725542c433ad1a43056bad570cead2.png)
+

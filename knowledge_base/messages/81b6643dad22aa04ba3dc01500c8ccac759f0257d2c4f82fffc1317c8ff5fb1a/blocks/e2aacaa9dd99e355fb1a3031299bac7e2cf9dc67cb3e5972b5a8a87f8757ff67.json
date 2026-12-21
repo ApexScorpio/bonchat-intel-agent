@@ -1,0 +1,111 @@
+{
+  "raw_text": "Junior Almeida, [2026.12.21 16:34]\r\n[ Foto ]\r\n\r\nJunior Almeida, [2026.12.21 16:34]\r\nPagamento Agente Okay 🎉🎊🎊🎉🎊\r\n\r\nLilly, [2026.12.21 16:34]\r\nO que é N. Da sorte, como sabemos que ganhamos?? Só vi agora 🙏\r\n\r\nAnna, [2026.12.21 16:34]\r\n[ Foto ]\r\n\r\nluckmorais, [2026.12.21 16:35]\r\n[ Foto ]",
+  "raw_sha256": "d8523827b99f76add7c047de7a8cadf26138153c2fb14adf6dcd56811cdd31eb",
+  "native_headers": [
+    {
+      "author": "Junior Almeida",
+      "date": "2026-12-21",
+      "time": "16:34",
+      "offset": 0
+    },
+    {
+      "author": "Junior Almeida",
+      "date": "2026-12-21",
+      "time": "16:34",
+      "offset": 48
+    },
+    {
+      "author": "Lilly",
+      "date": "2026-12-21",
+      "time": "16:34",
+      "offset": 115
+    },
+    {
+      "author": "Anna",
+      "date": "2026-12-21",
+      "time": "16:34",
+      "offset": 208
+    },
+    {
+      "author": "luckmorais",
+      "date": "2026-12-21",
+      "time": "16:35",
+      "offset": 246
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    652,
+    389
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:35:21.376118",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.23103480017744,
+      "frame_hash": "01558ba5c63528ae50c73964108633b523eb2856c50dacc606be754c4354b97c"
+    },
+    {
+      "count": 5,
+      "retained_before_extension": 3,
+      "wheel_step": 600,
+      "wheel_cap": 600,
+      "advance_elapsed_seconds": 2.4895131001248956,
+      "visible_controls_before": 3,
+      "selected_visible_before": 2,
+      "frame_hash": "df95452d913b6689e024ac9fa6cdb88ca6bb18455f8979a834b685141f03c16e",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.7881442999932915,
+  "elapsed_seconds": 7.121625900035724,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "8bddf8a6eb43badc0949912b602a65158e5108cb83a427598de47b7c899ad2ed",
+    "after_sha256": "8bddf8a6eb43badc0949912b602a65158e5108cb83a427598de47b7c899ad2ed"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "01558ba5c63528ae50c73964108633b523eb2856c50dacc606be754c4354b97c",
+      "original_sha256": "63aebb5011389d5cc7b04615f57c8543f52439dfadd5cf77421e5f603490adfe"
+    },
+    {
+      "frame_hash": "df95452d913b6689e024ac9fa6cdb88ca6bb18455f8979a834b685141f03c16e",
+      "original_sha256": "f05502fcbb079fea6344e5f9b944517aa72890233004857d7764cdec2f7a36e7"
+    }
+  ],
+  "frame_hash": "df95452d913b6689e024ac9fa6cdb88ca6bb18455f8979a834b685141f03c16e",
+  "original_sha256": "f05502fcbb079fea6344e5f9b944517aa72890233004857d7764cdec2f7a36e7",
+  "scan_key": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "block_id": "e2aacaa9dd99e355fb1a3031299bac7e2cf9dc67cb3e5972b5a8a87f8757ff67",
+  "context_images": [
+    {
+      "frame_hash": "01558ba5c63528ae50c73964108633b523eb2856c50dacc606be754c4354b97c",
+      "original_sha256": "63aebb5011389d5cc7b04615f57c8543f52439dfadd5cf77421e5f603490adfe",
+      "image": "knowledge_base/assets/originals/63aebb5011389d5cc7b04615f57c8543f52439dfadd5cf77421e5f603490adfe.png"
+    },
+    {
+      "frame_hash": "df95452d913b6689e024ac9fa6cdb88ca6bb18455f8979a834b685141f03c16e",
+      "original_sha256": "f05502fcbb079fea6344e5f9b944517aa72890233004857d7764cdec2f7a36e7",
+      "image": "knowledge_base/assets/originals/f05502fcbb079fea6344e5f9b944517aa72890233004857d7764cdec2f7a36e7.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/f05502fcbb079fea6344e5f9b944517aa72890233004857d7764cdec2f7a36e7.png",
+  "context_image_kind": "conversation_screenshot"
+}
