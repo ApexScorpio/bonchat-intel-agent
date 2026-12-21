@@ -1,0 +1,92 @@
+{
+  "raw_text": "TIMI, [2026.12.21 12:27]\r\n🎉 Boa notícia! Boa notícia!\r\n\r\nAs novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!\r\n\r\nA chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.\r\n\r\nEsperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.\r\n\r\ndiego, [2026.12.21 12:29]\r\nBom-dia\r\n\r\nJunior Almeida, [2026.12.21 12:30]\r\n[ Foto ]\r\n\r\nJunior Almeida, [2026.12.21 12:30]\r\nMais um bônus de ativação de loja\r\n\r\nJunior Almeida, [2026.12.21 12:30]\r\nE hoje já estou indo pra outra loja!",
+  "raw_sha256": "f4dd1e6b80562a0dd1c48dce988c2187ca4e04e1c75d96586eb054fcc6925942",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-21",
+      "time": "12:27",
+      "offset": 0
+    },
+    {
+      "author": "diego",
+      "date": "2026-12-21",
+      "time": "12:29",
+      "offset": 493
+    },
+    {
+      "author": "Junior Almeida",
+      "date": "2026-12-21",
+      "time": "12:30",
+      "offset": 531
+    },
+    {
+      "author": "Junior Almeida",
+      "date": "2026-12-21",
+      "time": "12:30",
+      "offset": 579
+    },
+    {
+      "author": "Junior Almeida",
+      "date": "2026-12-21",
+      "time": "12:30",
+      "offset": 652
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    694,
+    178
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-21T12:37:09.247916",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 5,
+      "visible_controls": 4,
+      "begin_elapsed_seconds": 4.311753400135785,
+      "frame_hash": "b2157af48f99d8b723fe736c036bb91832f57ad7701975dae6b9111b5853a260"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.9074792999308556,
+  "elapsed_seconds": 8.003435800084844,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "8d746514dd26866f6be1db6a67c144d5c8152fc323fa72b72c0987605dd935e4",
+    "after_sha256": "8d746514dd26866f6be1db6a67c144d5c8152fc323fa72b72c0987605dd935e4"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "b2157af48f99d8b723fe736c036bb91832f57ad7701975dae6b9111b5853a260",
+      "original_sha256": "bbf8f334e37fd975daf2ac83dced6b6e770c2e3b75d2e4379b34c60679666a35"
+    }
+  ],
+  "frame_hash": "b2157af48f99d8b723fe736c036bb91832f57ad7701975dae6b9111b5853a260",
+  "original_sha256": "bbf8f334e37fd975daf2ac83dced6b6e770c2e3b75d2e4379b34c60679666a35",
+  "scan_key": "06aa36e2221d47896a1a943d37880fd80202ffeb24253f30803e38800eaf8444",
+  "block_id": "7d2392381fc384bfbfe96b806d9ee4e19bd776ec818979fbdb55b2d896e6dcb1",
+  "inherited_from_scan": "1d4775ee32af7254ac0badfdc3948970f584fe11c7b2dc15ce95747e14f25623",
+  "context_images": [
+    {
+      "frame_hash": "b2157af48f99d8b723fe736c036bb91832f57ad7701975dae6b9111b5853a260",
+      "original_sha256": "bbf8f334e37fd975daf2ac83dced6b6e770c2e3b75d2e4379b34c60679666a35",
+      "image": "knowledge_base/assets/originals/bbf8f334e37fd975daf2ac83dced6b6e770c2e3b75d2e4379b34c60679666a35.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/bbf8f334e37fd975daf2ac83dced6b6e770c2e3b75d2e4379b34c60679666a35.png",
+  "context_image_kind": "conversation_screenshot"
+}
