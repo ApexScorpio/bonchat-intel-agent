@@ -1,0 +1,105 @@
+{
+  "raw_text": "Ricardo, [2026.12.21 17:06]\r\n[ Foto ]\r\n\r\nmiss, [2026.12.21 17:06]\r\nHoje vi as fotos no grupo as primeiras bicicletas da TIMI já chegaram a Sorocaba\r\n\r\nSérgio, [2026.12.21 17:09]\r\nAcho que vai haver bastante interesse principalmente para deslocações de curta distância a bicicleta é realmente prática\r\n\r\nNiine, [2026.12.21 17:10]\r\n[ Foto ]",
+  "raw_sha256": "0999a4f39cf026e1de806a045aa3ad42a6d39bf062edf264bbcd1fa8d22a8bbc",
+  "native_headers": [
+    {
+      "author": "Ricardo",
+      "date": "2026-12-21",
+      "time": "17:06",
+      "offset": 0
+    },
+    {
+      "author": "miss",
+      "date": "2026-12-21",
+      "time": "17:06",
+      "offset": 41
+    },
+    {
+      "author": "Sérgio",
+      "date": "2026-12-21",
+      "time": "17:09",
+      "offset": 151
+    },
+    {
+      "author": "Niine",
+      "date": "2026-12-21",
+      "time": "17:10",
+      "offset": 303
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    708,
+    573
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:24:12.793377",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 1.6801499999128282,
+      "frame_hash": "efc2f2996395fd39454350488d29144f26673c9d8648b09b8c28cca735c85e97"
+    },
+    {
+      "count": 4,
+      "retained_before_extension": 4,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 1.7703957001212984,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "0b143840f03e74519c299828c8986745fe5124a3905c9ed694c186a503994914",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.1274882000871003,
+  "elapsed_seconds": 7.241611100034788,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "1be3ec392b6b5463465365aac88296b3877e560c119494c2f2fcf77eae9f5e5d",
+    "after_sha256": "1be3ec392b6b5463465365aac88296b3877e560c119494c2f2fcf77eae9f5e5d"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "efc2f2996395fd39454350488d29144f26673c9d8648b09b8c28cca735c85e97",
+      "original_sha256": "fab0c50c2410cb44874896d3f20193b337edb3090ec2c2136fa410fcb203a979"
+    },
+    {
+      "frame_hash": "0b143840f03e74519c299828c8986745fe5124a3905c9ed694c186a503994914",
+      "original_sha256": "d10560549cd449fef4218dc7d9257bd3e3d95fe1af8f4a7aa045e7691bce8cba"
+    }
+  ],
+  "frame_hash": "0b143840f03e74519c299828c8986745fe5124a3905c9ed694c186a503994914",
+  "original_sha256": "d10560549cd449fef4218dc7d9257bd3e3d95fe1af8f4a7aa045e7691bce8cba",
+  "scan_key": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "block_id": "d8346224bdb42de6d898b6563d54a32403da46a16f2206eb67998e8777566f95",
+  "context_images": [
+    {
+      "frame_hash": "efc2f2996395fd39454350488d29144f26673c9d8648b09b8c28cca735c85e97",
+      "original_sha256": "fab0c50c2410cb44874896d3f20193b337edb3090ec2c2136fa410fcb203a979",
+      "image": "knowledge_base/assets/originals/fab0c50c2410cb44874896d3f20193b337edb3090ec2c2136fa410fcb203a979.png"
+    },
+    {
+      "frame_hash": "0b143840f03e74519c299828c8986745fe5124a3905c9ed694c186a503994914",
+      "original_sha256": "d10560549cd449fef4218dc7d9257bd3e3d95fe1af8f4a7aa045e7691bce8cba",
+      "image": "knowledge_base/assets/originals/d10560549cd449fef4218dc7d9257bd3e3d95fe1af8f4a7aa045e7691bce8cba.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/d10560549cd449fef4218dc7d9257bd3e3d95fe1af8f4a7aa045e7691bce8cba.png",
+  "context_image_kind": "conversation_screenshot"
+}

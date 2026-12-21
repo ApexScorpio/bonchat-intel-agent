@@ -2889,3 +2889,323 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/aada66f26487fcd6b8bc47c01aa9038d301f2258a15845fd2517baae84d0a803.png)
 [Contexto 2](../../assets/originals/90c1565e7219d51054284b61ff4037dc43dd42aa5f8927862a76b8528b6c8bad.png)
 
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/9c3c4662e2c93b53dd3170b7bff4024c1fcd01f253717b5f7684ed92300609dd.png)
+
+```text
+Jéssica Ramos, [2026.12.21 17:11]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.21 17:11]
+hoje solicitei mais um saque, agora é só aguardar 🙏❤️
+
+Fátima Pires, [2026.12.21 17:13]
+Sim acredito que vai atrair mais residentes para experimentar
+
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b3162e2942963380bc0b8923b5f14f8b161e913695ecba56f499a74f2f9f57cd.png)
+[Contexto 2](../../assets/originals/9c3c4662e2c93b53dd3170b7bff4024c1fcd01f253717b5f7684ed92300609dd.png)
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/46af35093eb903cc3f4f2c0c2e027f6c4321b351074e1dfd6a8255f0fa1d2090.png)
+
+```text
+Jéssica Ramos, [2026.12.21 17:11]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.21 17:11]
+hoje solicitei mais um saque, agora é só aguardar 🙏❤️
+
+Fátima Pires, [2026.12.21 17:13]
+Sim acredito que vai atrair mais residentes para experimentar
+
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9c3c4662e2c93b53dd3170b7bff4024c1fcd01f253717b5f7684ed92300609dd.png)
+[Contexto 2](../../assets/originals/46af35093eb903cc3f4f2c0c2e027f6c4321b351074e1dfd6a8255f0fa1d2090.png)
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/497ccbe03775e3160e53cba98ebf64dd43a3c53e66335ace4b48d1b50fa8b919.png)
+
+```text
+ARL &ALA&JP, [2026.12.21 17:10]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.21 17:11]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.21 17:11]
+hoje solicitei mais um saque, agora é só aguardar 🙏❤️
+
+Fátima Pires, [2026.12.21 17:13]
+Sim acredito que vai atrair mais residentes para experimentar
+
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46af35093eb903cc3f4f2c0c2e027f6c4321b351074e1dfd6a8255f0fa1d2090.png)
+[Contexto 2](../../assets/originals/497ccbe03775e3160e53cba98ebf64dd43a3c53e66335ace4b48d1b50fa8b919.png)
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/a767ac29ac28e67377d189821c9cdfbe9e8120291f180d3d3a7da5faf5b96def.png)
+
+```text
+ARL &ALA&JP, [2026.12.21 17:10]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.21 17:11]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.21 17:11]
+hoje solicitei mais um saque, agora é só aguardar 🙏❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0c6d2d974bac798dcf9d1549a7ed252462839d0aeef3610aa86c3ea777adc14.png)
+[Contexto 2](../../assets/originals/a767ac29ac28e67377d189821c9cdfbe9e8120291f180d3d3a7da5faf5b96def.png)
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/7ab3f87c3d4a1ab291fc487b5d83dfc53fa4c8cb3f339596aabd11c43b3c55d4.png)
+
+```text
+Niine, [2026.12.21 17:10]
+mais um salário recebido, obrigada James
+
+ARL &ALA&JP, [2026.12.21 17:10]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.21 17:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a767ac29ac28e67377d189821c9cdfbe9e8120291f180d3d3a7da5faf5b96def.png)
+[Contexto 2](../../assets/originals/7ab3f87c3d4a1ab291fc487b5d83dfc53fa4c8cb3f339596aabd11c43b3c55d4.png)
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/d374e1b5a864bc1f3e323592511a5c094f25af292b47f032da605f7f334cde86.png)
+
+```text
+Sérgio, [2026.12.21 17:09]
+Acho que vai haver bastante interesse principalmente para deslocações de curta distância a bicicleta é realmente prática
+
+Niine, [2026.12.21 17:10]
+[ Foto ]
+
+Niine, [2026.12.21 17:10]
+mais um salário recebido, obrigada James
+
+ARL &ALA&JP, [2026.12.21 17:10]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.21 17:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ab3f87c3d4a1ab291fc487b5d83dfc53fa4c8cb3f339596aabd11c43b3c55d4.png)
+[Contexto 2](../../assets/originals/d374e1b5a864bc1f3e323592511a5c094f25af292b47f032da605f7f334cde86.png)
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/7b487fa0240a649405ddd3c4d468af45edaac020efebb1f90aed6d00e2d71e4e.png)
+
+```text
+Ricardo, [2026.12.21 17:06]
+[ Foto ]
+
+miss, [2026.12.21 17:06]
+Hoje vi as fotos no grupo as primeiras bicicletas da TIMI já chegaram a Sorocaba
+
+Sérgio, [2026.12.21 17:09]
+Acho que vai haver bastante interesse principalmente para deslocações de curta distância a bicicleta é realmente prática
+
+Niine, [2026.12.21 17:10]
+[ Foto ]
+
+Niine, [2026.12.21 17:10]
+mais um salário recebido, obrigada James
+
+ARL &ALA&JP, [2026.12.21 17:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d374e1b5a864bc1f3e323592511a5c094f25af292b47f032da605f7f334cde86.png)
+[Contexto 2](../../assets/originals/7b487fa0240a649405ddd3c4d468af45edaac020efebb1f90aed6d00e2d71e4e.png)
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/fab0c50c2410cb44874896d3f20193b337edb3090ec2c2136fa410fcb203a979.png)
+
+```text
+Ricardo, [2026.12.21 17:06]
+[ Foto ]
+
+miss, [2026.12.21 17:06]
+Hoje vi as fotos no grupo as primeiras bicicletas da TIMI já chegaram a Sorocaba
+
+Sérgio, [2026.12.21 17:09]
+Acho que vai haver bastante interesse principalmente para deslocações de curta distância a bicicleta é realmente prática
+
+Niine, [2026.12.21 17:10]
+[ Foto ]
+
+Niine, [2026.12.21 17:10]
+mais um salário recebido, obrigada James
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45449b45b6debb0b3fbac9e2ec34822846df3721c1cf4d5f5b552f6142b274ba.png)
+[Contexto 2](../../assets/originals/fab0c50c2410cb44874896d3f20193b337edb3090ec2c2136fa410fcb203a979.png)
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/d10560549cd449fef4218dc7d9257bd3e3d95fe1af8f4a7aa045e7691bce8cba.png)
+
+```text
+Ricardo, [2026.12.21 17:06]
+[ Foto ]
+
+miss, [2026.12.21 17:06]
+Hoje vi as fotos no grupo as primeiras bicicletas da TIMI já chegaram a Sorocaba
+
+Sérgio, [2026.12.21 17:09]
+Acho que vai haver bastante interesse principalmente para deslocações de curta distância a bicicleta é realmente prática
+
+Niine, [2026.12.21 17:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fab0c50c2410cb44874896d3f20193b337edb3090ec2c2136fa410fcb203a979.png)
+[Contexto 2](../../assets/originals/d10560549cd449fef4218dc7d9257bd3e3d95fe1af8f4a7aa045e7691bce8cba.png)
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/6427422994e11184fafa5c1638f6a2a354c022a762b3e98f4e281aabfce09a85.png)
+
+```text
+RICKI PIRI, [2026.12.21 17:06]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+Ricardo, [2026.12.21 17:06]
+[ Foto ]
+
+miss, [2026.12.21 17:06]
+Hoje vi as fotos no grupo as primeiras bicicletas da TIMI já chegaram a Sorocaba
+
+Sérgio, [2026.12.21 17:09]
+Acho que vai haver bastante interesse principalmente para deslocações de curta distância a bicicleta é realmente prática
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d10560549cd449fef4218dc7d9257bd3e3d95fe1af8f4a7aa045e7691bce8cba.png)
+[Contexto 2](../../assets/originals/6427422994e11184fafa5c1638f6a2a354c022a762b3e98f4e281aabfce09a85.png)
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/102bec241925f25ec92f157c7557da30ae5abcef58a9c9c64d6a383c844d13ab.png)
+
+```text
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+
+Santos, [2026.12.21 17:05]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do ano
+
+RICKI PIRI, [2026.12.21 17:06]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+Ricardo, [2026.12.21 17:06]
+[ Foto ]
+
+miss, [2026.12.21 17:06]
+Hoje vi as fotos no grupo as primeiras bicicletas da TIMI já chegaram a Sorocaba
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6427422994e11184fafa5c1638f6a2a354c022a762b3e98f4e281aabfce09a85.png)
+[Contexto 2](../../assets/originals/102bec241925f25ec92f157c7557da30ae5abcef58a9c9c64d6a383c844d13ab.png)
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/6ada6ca0e2890e2d30a1244cbd1832eab12d5a32801021bed1ca2f2a23f6c6a2.png)
+
+```text
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+
+Santos, [2026.12.21 17:05]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do ano
+
+RICKI PIRI, [2026.12.21 17:06]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+Ricardo, [2026.12.21 17:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/102bec241925f25ec92f157c7557da30ae5abcef58a9c9c64d6a383c844d13ab.png)
+[Contexto 2](../../assets/originals/6ada6ca0e2890e2d30a1244cbd1832eab12d5a32801021bed1ca2f2a23f6c6a2.png)
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/175b550b4b90377bba66db52c8a0373bd14c025a26dd9f76422c51a0d6ada5c9.png)
+
+```text
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+
+Santos, [2026.12.21 17:05]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do ano
+
+RICKI PIRI, [2026.12.21 17:06]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+Ricardo, [2026.12.21 17:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ada6ca0e2890e2d30a1244cbd1832eab12d5a32801021bed1ca2f2a23f6c6a2.png)
+[Contexto 2](../../assets/originals/175b550b4b90377bba66db52c8a0373bd14c025a26dd9f76422c51a0d6ada5c9.png)
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/df836b2ee8d6f5854775977d11723f6357018f5554013a062f936676ef8f278e.png)
+
+```text
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+
+Santos, [2026.12.21 17:05]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do ano
+
+RICKI PIRI, [2026.12.21 17:06]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/175b550b4b90377bba66db52c8a0373bd14c025a26dd9f76422c51a0d6ada5c9.png)
+[Contexto 2](../../assets/originals/df836b2ee8d6f5854775977d11723f6357018f5554013a062f936676ef8f278e.png)
+
