@@ -628,3 +628,142 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/2efb10910033b16ff049fe5d50ad7d05374ed8bac8c2218b7a950a5afd77984e.png)
 [Contexto 2](../../assets/originals/c5a9cb4391521e297296daf35afee3ab6ee08413d87f922afcf1015877b21c9f.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/06ad7fd4388fe6b92635f2ef339c15398adb4c5b864e29abb72dad21ec0163e2.png)
+
+```text
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c5a9cb4391521e297296daf35afee3ab6ee08413d87f922afcf1015877b21c9f.png)
+[Contexto 2](../../assets/originals/06ad7fd4388fe6b92635f2ef339c15398adb4c5b864e29abb72dad21ec0163e2.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/c8778d0090b1221fa3523ee5bcdee8772ef44f358678a9b0e0c451b0610fc3aa.png)
+
+```text
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/774fb181ee1375e39f1ccc7e6728c13c34d3b70f629eb09dfe6e999b954e9ce0.png)
+[Contexto 2](../../assets/originals/c8778d0090b1221fa3523ee5bcdee8772ef44f358678a9b0e0c451b0610fc3aa.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/a7bcb0ad2e1d5ad06b7cab91a4141a49a0e19dbf9dcfbec9c743838741027574.png)
+
+```text
+Sérgio, [2026.12.21 17:57]
+Podes primeiro apresentar o modo básico de utilização da bicicleta e as regras relevantes para o amigo não experimentar às cegas sem saber
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c8778d0090b1221fa3523ee5bcdee8772ef44f358678a9b0e0c451b0610fc3aa.png)
+[Contexto 2](../../assets/originals/a7bcb0ad2e1d5ad06b7cab91a4141a49a0e19dbf9dcfbec9c743838741027574.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/26eab32da7283973dc8fc42d2c3d19013c5490ccc32ff6e3b43cfa1e4d5fc523.png)
+
+```text
+Lora, [2026.12.21 17:57]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:57]
+Podes primeiro apresentar o modo básico de utilização da bicicleta e as regras relevantes para o amigo não experimentar às cegas sem saber
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7bcb0ad2e1d5ad06b7cab91a4141a49a0e19dbf9dcfbec9c743838741027574.png)
+[Contexto 2](../../assets/originals/26eab32da7283973dc8fc42d2c3d19013c5490ccc32ff6e3b43cfa1e4d5fc523.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/320ab298fbf1e368834574a9225410468de57d9b9db8efccb0a5f402fd480b96.png)
+
+```text
+Lora, [2026.12.21 17:57]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:57]
+Podes primeiro apresentar o modo básico de utilização da bicicleta e as regras relevantes para o amigo não experimentar às cegas sem saber
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/26eab32da7283973dc8fc42d2c3d19013c5490ccc32ff6e3b43cfa1e4d5fc523.png)
+[Contexto 2](../../assets/originals/320ab298fbf1e368834574a9225410468de57d9b9db8efccb0a5f402fd480b96.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/a582e3934a4ecc7354d48c9d7391838cd660b44a34cc5ca2723450176b075855.png)
+
+```text
+Lora, [2026.12.21 17:57]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:57]
+Podes primeiro apresentar o modo básico de utilização da bicicleta e as regras relevantes para o amigo não experimentar às cegas sem saber
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/320ab298fbf1e368834574a9225410468de57d9b9db8efccb0a5f402fd480b96.png)
+[Contexto 2](../../assets/originals/a582e3934a4ecc7354d48c9d7391838cd660b44a34cc5ca2723450176b075855.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/7417b72baba7cf86710c01a79d00ff034f9977c41924a8b05ec019fdb9a32840.png)
+
+```text
+luckmorais, [2026.12.21 17:55]
+[ Foto ]
+
+Lora, [2026.12.21 17:57]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:57]
+Podes primeiro apresentar o modo básico de utilização da bicicleta e as regras relevantes para o amigo não experimentar às cegas sem saber
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a582e3934a4ecc7354d48c9d7391838cd660b44a34cc5ca2723450176b075855.png)
+[Contexto 2](../../assets/originals/7417b72baba7cf86710c01a79d00ff034f9977c41924a8b05ec019fdb9a32840.png)
+

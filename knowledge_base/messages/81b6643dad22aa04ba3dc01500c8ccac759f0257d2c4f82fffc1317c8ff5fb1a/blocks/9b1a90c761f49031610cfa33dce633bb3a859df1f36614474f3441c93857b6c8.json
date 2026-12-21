@@ -1,0 +1,99 @@
+{
+  "raw_text": "Lora, [2026.12.21 17:57]\r\n[ Foto ]\r\n\r\nSérgio, [2026.12.21 17:57]\r\nPodes primeiro apresentar o modo básico de utilização da bicicleta e as regras relevantes para o amigo não experimentar às cegas sem saber\r\n\r\nNarcilio Sales, [2026.12.21 17:57]\r\n[ Foto ]",
+  "raw_sha256": "64e008c83b437577e083392ab545c63e5f230bb34c2a81863a979e532cae1e45",
+  "native_headers": [
+    {
+      "author": "Lora",
+      "date": "2026-12-21",
+      "time": "17:57",
+      "offset": 0
+    },
+    {
+      "author": "Sérgio",
+      "date": "2026-12-21",
+      "time": "17:57",
+      "offset": 38
+    },
+    {
+      "author": "Narcilio Sales",
+      "date": "2026-12-21",
+      "time": "17:57",
+      "offset": 208
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    537,
+    617
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:09:51.733004",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.1935644000768661,
+      "frame_hash": "f90cbd7245c5591ec3c468d36cc2de4e7902bc4e09e0eee90762cf74b1d7f323"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 3,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 1.5511532998643816,
+      "visible_controls_before": 3,
+      "selected_visible_before": 3,
+      "frame_hash": "42bcd55207d20200747ab1a5749bfb1d1796a209cd4c571fd9d1aad4493333a6",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.8259690999984741,
+  "elapsed_seconds": 5.258041499881074,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "7ae268c1538810b417b8ee5efb257057968c5012a482fc1c652ce1c56968bd0f",
+    "after_sha256": "7ae268c1538810b417b8ee5efb257057968c5012a482fc1c652ce1c56968bd0f"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "f90cbd7245c5591ec3c468d36cc2de4e7902bc4e09e0eee90762cf74b1d7f323",
+      "original_sha256": "320ab298fbf1e368834574a9225410468de57d9b9db8efccb0a5f402fd480b96"
+    },
+    {
+      "frame_hash": "42bcd55207d20200747ab1a5749bfb1d1796a209cd4c571fd9d1aad4493333a6",
+      "original_sha256": "a582e3934a4ecc7354d48c9d7391838cd660b44a34cc5ca2723450176b075855"
+    }
+  ],
+  "frame_hash": "42bcd55207d20200747ab1a5749bfb1d1796a209cd4c571fd9d1aad4493333a6",
+  "original_sha256": "a582e3934a4ecc7354d48c9d7391838cd660b44a34cc5ca2723450176b075855",
+  "scan_key": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "block_id": "9b1a90c761f49031610cfa33dce633bb3a859df1f36614474f3441c93857b6c8",
+  "context_images": [
+    {
+      "frame_hash": "f90cbd7245c5591ec3c468d36cc2de4e7902bc4e09e0eee90762cf74b1d7f323",
+      "original_sha256": "320ab298fbf1e368834574a9225410468de57d9b9db8efccb0a5f402fd480b96",
+      "image": "knowledge_base/assets/originals/320ab298fbf1e368834574a9225410468de57d9b9db8efccb0a5f402fd480b96.png"
+    },
+    {
+      "frame_hash": "42bcd55207d20200747ab1a5749bfb1d1796a209cd4c571fd9d1aad4493333a6",
+      "original_sha256": "a582e3934a4ecc7354d48c9d7391838cd660b44a34cc5ca2723450176b075855",
+      "image": "knowledge_base/assets/originals/a582e3934a4ecc7354d48c9d7391838cd660b44a34cc5ca2723450176b075855.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/a582e3934a4ecc7354d48c9d7391838cd660b44a34cc5ca2723450176b075855.png",
+  "context_image_kind": "conversation_screenshot"
+}
