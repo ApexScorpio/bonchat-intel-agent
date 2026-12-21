@@ -6463,3 +6463,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6c9192c0826fd7f7dbdaa110258691a4f7598b6794d85db1a8ee51d533fc46d0.png)
 [Contexto 8](../../assets/originals/264efdee7a9b73080871d94a13aa190ea6525fbd3ac7ab027e3498ee614674ea.png)
 
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/532cf9f584f777e0f6f0f0a718da099c0ae25e58a4e86b33581911a251112676.png)
+
+```text
+TIMI, [2026.12.20 17:04]
+[ Foto ]
+
+TIMI, [2026.12.20 17:04]
+⏳ Contagem decrescente da campanha de benefícios: restam 7 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Madalena, [2026.12.20 17:04]
+[ Vídeo ]
+
+Madalena, [2026.12.20 17:05]
+Convidei um amigo a comprar o dispositivo T3, e ele juntou-se ao TIMI com sucesso como parceiro TIMI. 😊👍
+
+TIMI, [2026.12.20 17:09]
+[ Foto ]
+
+TIMI, [2026.12.20 17:09]
+[ Vídeo ]
+
+TIMI, [2026.12.20 17:09]
+[ Vídeo ]
+
+Eliezer, [2026.12.20 17:18]
+[ Vídeo ]
+
+Eliezer, [2026.12.20 17:19]
+[ Foto ]
+
+Eliezer, [2026.12.20 17:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/50dcae700e677f211da94d58203ac04de86873a92d77062727c5a08cd2b26879.png)
+[Contexto 2](../../assets/originals/9a45fdb166891e30f8f73b1c7fa17ecbf1e8166b9af05f919e11df23d03c62ff.png)
+[Contexto 3](../../assets/originals/306897161e9c2533abd56d91fee4c976af53284272caf2a04879aab8b05dbdd6.png)
+[Contexto 4](../../assets/originals/03a46625d3de0b198b1b83fb596a635d1d58c3882d8c5a521b68ebd2de7b3c5f.png)
+[Contexto 5](../../assets/originals/42c91b7932be56928867112c93a78fced9203270909494a9394c808044341217.png)
+[Contexto 6](../../assets/originals/c6f40b156915a16ce5304be2964afc31e5684853b77535246cf0661b038efbaa.png)
+[Contexto 7](../../assets/originals/e4aa9e140410dbf3bd253c470f6fddea92984f907854475f510f03964bc3d9ce.png)
+[Contexto 8](../../assets/originals/532cf9f584f777e0f6f0f0a718da099c0ae25e58a4e86b33581911a251112676.png)
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/5bfcc9da7360d4f50c0857b7f8637c53475ac7aef66c1e336cc673e29d23e407.png)
+
+```text
+TIMI, [2026.12.20 16:33]
+🔥 🔥 🔥 Desde a expansão de lojas parceiras até à participação em atividades relacionadas com a Record Europa, que disposição de mercado tem a TIMI para o futuro?
+
+A Raquel e os seus parceiros partilharam na entrevista o percurso de desenvolvimento da TIMI, bem como o planeamento de mercado para 2027 e 2028.
+
+Que desenvolvimentos futuros merecem a nossa expectativa? Depois de verem esta entrevista com atenção, acredito que terão uma compreensão mais profunda da direção de desenvolvimento da TIMI!
+
+Carla, [2026.12.20 16:33]
+[ Foto ]
+
+Carla, [2026.12.20 16:34]
+[ Foto ]
+
+Laura, [2026.12.20 16:36]
+[ Foto ]
+
+Carla, [2026.12.20 16:36]
+Olá a todos, sou a Carla. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.20 17:04]
+[ Foto ]
+
+TIMI, [2026.12.20 17:04]
+⏳ Contagem decrescente da campanha de benefícios: restam 7 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Madalena, [2026.12.20 17:04]
+[ Vídeo ]
+
+Madalena, [2026.12.20 17:05]
+Convidei um amigo a comprar o dispositivo T3, e ele juntou-se ao TIMI com sucesso como parceiro TIMI. 😊👍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/532cf9f584f777e0f6f0f0a718da099c0ae25e58a4e86b33581911a251112676.png)
+[Contexto 2](../../assets/originals/2aa7ea92192d4ad49afc8fefb19f4c51e1a0672f277a62c8db466af65defd78f.png)
+[Contexto 3](../../assets/originals/f4e8730b15221512a1974671f658946f9d26c70a935795b16bfb76ac51e50113.png)
+[Contexto 4](../../assets/originals/e7e5bbe61bcd81e01717dc2101adb62227c2e2f53189e1597411a9d9e7133690.png)
+[Contexto 5](../../assets/originals/53a0ace0ef5a50e224df6ad7c98277f0b11e48e84a683349349306fde768f583.png)
+[Contexto 6](../../assets/originals/a1080ad25ebd3cc1b5790993dd102b4ecb4f3eee5eed567679ddc2a5f86271a0.png)
+[Contexto 7](../../assets/originals/de33413ee1c3f10fceb1163ee633f29ebcc573cee01f1075c6ccb96887d52a66.png)
+[Contexto 8](../../assets/originals/5bfcc9da7360d4f50c0857b7f8637c53475ac7aef66c1e336cc673e29d23e407.png)
+
