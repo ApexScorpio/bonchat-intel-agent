@@ -2254,3 +2254,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a81e2fad26446311d0a1419dc3aaf6fb63a5fb3a32cc68cee8344ac02bb2095f.png)
 [Contexto 8](../../assets/originals/0e3e336e6a3d9b7beb8459aba665d87f711676e61916e1b0b9aa098a5e13353f.png)
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/cce008b30f086ea9b8c1b8fa461146ab46993d6049be6f8ceaea2c4ee8ab35b8.png)
+
+```text
+Sergio Santos, [2026.12.20 14:47]
+[ Foto ]
+
+MarianA, [2026.12.20 14:52]
+[ Foto ]
+
+MarianA, [2026.12.20 14:53]
+Carreguei 100 USDT na conta TIMI MALL da minha família. Às 20h00 também vou comprar o pacote de boas-vindas para eles.
+
+Rodrigo, [2026.12.20 14:54]
+bom dia 
+hoje me tornei agente nível 1
+
+queria agradecer imensamente a Tamires por todo apoio e suporte sempre que precisei 
+agradecer a todos do grupo Pedro, Cintia
+James vick 
+De poder participar e pertence a este grande projeto 
+que cada dia cresce mais e mais
+gratidão 
+a todos 
+um grande abraço
+
+Marquinhos95, [2026.12.20 15:00]
+Mr James enviei lhe uma mensagem no privado
+
+Maria, [2026.12.20 15:19]
+[ Foto ]
+
+Maria, [2026.12.20 15:20]
+Ajudei mais uma vez os novos membros da equipa a carregar as contas com antecedência, para se prepararem para comprar o pacote de boas-vindas às 20h00. 😊
+
+Aguilar, [2026.12.20 15:29]
+[ Foto ]
+
+Aguilar, [2026.12.20 15:29]
+Boa, eu já comprei o meu. Vamos lá pessoal, é só até o dia 22/12. Não vamos perder tempo. huhuu 💪🏻💪🏻💪🏻💪🏻💪🏻
+
+Carlos, [2026.12.20 15:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0e3e336e6a3d9b7beb8459aba665d87f711676e61916e1b0b9aa098a5e13353f.png)
+[Contexto 2](../../assets/originals/408a83a3188c50a5de263db84b8a7eac625fdea1a04a17a800ac8d26ab6f2a46.png)
+[Contexto 3](../../assets/originals/a261e9bdbd2bdc7d87e0dbb3da27f87778026ac33c046f0f904d5395e2c8865e.png)
+[Contexto 4](../../assets/originals/76fd5e5e64b584d9ef4b532f758ddb757773b63a2ef054e6c4d94ddccac317ce.png)
+[Contexto 5](../../assets/originals/e060c7f7b6f7e09e495a02f8bdfefc1422b9ce815647d84089fe6546c6cd8480.png)
+[Contexto 6](../../assets/originals/2b91b056141d1ff94b583072c1ebdf774c4de8dcaf181f72b3c77a80fa33915a.png)
+[Contexto 7](../../assets/originals/40712e7e3b9132bd69c1b95c90bc7d8abb8cdacbda51b916aad2759b7bd5e79f.png)
+[Contexto 8](../../assets/originals/5485deed94e49b6dd747c1864fc53df15e4de798062bf4c04a6a34bb7367d0a0.png)
+[Contexto 9](../../assets/originals/cce008b30f086ea9b8c1b8fa461146ab46993d6049be6f8ceaea2c4ee8ab35b8.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/46544963abb6669bbbb8f4fe7db12a8b77b01c3b7314d290b4e378231e380c07.png)
+
+```text
+Carlos, [2026.12.20 14:11]
+[ Foto ]
+
+Manuela, [2026.12.20 14:12]
+[ Foto ]
+
+Carlos, [2026.12.20 14:12]
+Obrigado pela ajuda da pessoa que me convidou. Também já está tudo pronto.
+
+vanessa, [2026.12.20 14:32]
+olá Okx
+
+Laissa, [2026.12.20 14:37]
+[ Foto ]
+
+Laissa, [2026.12.20 14:38]
+Apoiamos o Gestor Alexey para conquistar o primeiro lugar de melhor Gestor do ano 🔥🔥🔥🔥✅✅✅✅✅
+
+Infante, [2026.12.20 14:38]
+[ Foto ]
+
+Sergio Santos, [2026.12.20 14:47]
+[ Foto ]
+
+MarianA, [2026.12.20 14:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cce008b30f086ea9b8c1b8fa461146ab46993d6049be6f8ceaea2c4ee8ab35b8.png)
+[Contexto 2](../../assets/originals/3450e80c6ca30c4111f0a8a4e0bd741c9adb14b16f1384ba40a34f37986d52e9.png)
+[Contexto 3](../../assets/originals/7d941c331b53bda408c3f4c44131abeebce736204a66b0d585572d77087c57d7.png)
+[Contexto 4](../../assets/originals/212aaf31f068296bc38f7f0ddb4ec32c245e6ebdeeb4677b6c52992b3499bcf0.png)
+[Contexto 5](../../assets/originals/b002c2eae13682364cafe2d67e9087976de42844d59377b25285e9d13fbd5e3c.png)
+[Contexto 6](../../assets/originals/5066e9396ed1dcdfae47bd3cb684a57b8edbaef74e8e0940f3404e817d59e6da.png)
+[Contexto 7](../../assets/originals/d6930b126e22d987b7b1834cf2cf02a11d2b0f2c90f224130f01515702bcf201.png)
+[Contexto 8](../../assets/originals/46544963abb6669bbbb8f4fe7db12a8b77b01c3b7314d290b4e378231e380c07.png)
+
