@@ -2160,3 +2160,134 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/3a95f6425cff035c72e8b31d7e92257cf273b3a19754c104d941ac4fe49778da.png)
 [Contexto 2](../../assets/originals/64097af667f3152f72b5df42e615075cf57b78e8bd3b2fa3918d8803167dc3bb.png)
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/5d1943b6d4a0a901253f8232be3870317e850ca2699cd46b0cb4e9185e3ae3ab.png)
+
+```text
+NadiyaR, [2026.12.21 13:15]
+[ Foto ]
+
+Lopes, [2026.12.21 13:15]
+1.08 obrigado
+
+nikolly, [2026.12.21 13:15]
+obrigada
+
+Isabel, [2026.12.21 13:15]
+👍
+
+jociano lopes, [2026.12.21 13:15]
+obrigado
+
+NadiyaR, [2026.12.21 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/64097af667f3152f72b5df42e615075cf57b78e8bd3b2fa3918d8803167dc3bb.png)
+[Contexto 2](../../assets/originals/5d1943b6d4a0a901253f8232be3870317e850ca2699cd46b0cb4e9185e3ae3ab.png)
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/6cdc2761b9f1f07c88b4d90e264719af050bf980972fbf244d45d9119d4099da.png)
+
+```text
+marcia, [2026.12.21 13:15]
+este esta errado 821868
+
+NadiyaR, [2026.12.21 13:15]
+[ Foto ]
+
+Lopes, [2026.12.21 13:15]
+1.08 obrigado
+
+nikolly, [2026.12.21 13:15]
+obrigada
+
+Isabel, [2026.12.21 13:15]
+👍
+
+jociano lopes, [2026.12.21 13:15]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d1943b6d4a0a901253f8232be3870317e850ca2699cd46b0cb4e9185e3ae3ab.png)
+[Contexto 2](../../assets/originals/6cdc2761b9f1f07c88b4d90e264719af050bf980972fbf244d45d9119d4099da.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/35597c11334c4bcb453a16abb3eabe786f06a674c57fe525e2ec771162db1028.png)
+
+```text
+Silva, [2026.12.21 13:15]
+[ Foto ]
+
+Olinda, [2026.12.21 13:15]
+0.68
+
+marcia, [2026.12.21 13:15]
+este esta errado 821868
+
+NadiyaR, [2026.12.21 13:15]
+[ Foto ]
+
+Lopes, [2026.12.21 13:15]
+1.08 obrigado
+
+nikolly, [2026.12.21 13:15]
+obrigada
+
+Isabel, [2026.12.21 13:15]
+👍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6cdc2761b9f1f07c88b4d90e264719af050bf980972fbf244d45d9119d4099da.png)
+[Contexto 2](../../assets/originals/35597c11334c4bcb453a16abb3eabe786f06a674c57fe525e2ec771162db1028.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/e2b883f1dcc16d64b2f0e3ab11aaed4a53d60cfe2fe939a388697a1a94b32aec.png)
+
+```text
+Silva, [2026.12.21 13:15]
+[ Foto ]
+
+Olinda, [2026.12.21 13:15]
+0.68
+
+marcia, [2026.12.21 13:15]
+este esta errado 821868
+
+NadiyaR, [2026.12.21 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/35597c11334c4bcb453a16abb3eabe786f06a674c57fe525e2ec771162db1028.png)
+[Contexto 2](../../assets/originals/e2b883f1dcc16d64b2f0e3ab11aaed4a53d60cfe2fe939a388697a1a94b32aec.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/8a08d76fb72849e89b98fa9869b49fe3c7cf022a648fd5aae539b8acba256bfb.png)
+
+```text
+Silva, [2026.12.21 13:15]
+[ Foto ]
+
+Olinda, [2026.12.21 13:15]
+0.68
+
+marcia, [2026.12.21 13:15]
+este esta errado 821868
+
+NadiyaR, [2026.12.21 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e2b883f1dcc16d64b2f0e3ab11aaed4a53d60cfe2fe939a388697a1a94b32aec.png)
+[Contexto 2](../../assets/originals/8a08d76fb72849e89b98fa9869b49fe3c7cf022a648fd5aae539b8acba256bfb.png)
+
