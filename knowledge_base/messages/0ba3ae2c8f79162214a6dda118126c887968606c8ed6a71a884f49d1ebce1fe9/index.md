@@ -16010,3 +16010,254 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/1414f1b256b831abaac72d18ab98d867e9dac8f06f000be7c76d81848c829fd9.png)
 [Contexto 2](../../assets/originals/b8de12f276d12ef13f3c891298d8b009c2045f0a2dfbfd2a0c9311fc9d482d8a.png)
 
+## Bloco 635
+
+[Imagem de contexto](../../assets/originals/7c167e77321ec17b14304c9b097eb2902a9eff62af274cafa2ecb73efc14f771.png)
+
+```text
+Rodrigo, [2026.12.21 14:27]
+Olá a todos! Sou o Rodrigo.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 326 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+TIMI--NO.08, [2026.12.21 14:27]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 14:27]
+❤️ TIMI — doação de caridade, para que o amor e a ternura caminhem juntos!
+
+A 20 de dezembro de 2026, a TIMI doou alimentos e bens de primeira necessidade ao lar de acolhimento infantil de Hidrolândia, no estado de Goiás, Brasil, levando cuidado e ternura às crianças, e recebeu um certificado de agradecimento emitido pelo lar.
+
+A TIMI não só valoriza o desenvolvimento da empresa, como também dá importância ao cumprimento da responsabilidade social, transmitindo amor e energia positiva através de ações concretas.
+
+Esperamos que cada vez mais parceiros participem em causas de bem-estar público, para que cada gesto de bondade se transforme numa força calorosa, leve esperança a mais pessoas que precisam de ajuda e crie juntos um futuro ainda melhor! ❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8de12f276d12ef13f3c891298d8b009c2045f0a2dfbfd2a0c9311fc9d482d8a.png)
+[Contexto 2](../../assets/originals/7c167e77321ec17b14304c9b097eb2902a9eff62af274cafa2ecb73efc14f771.png)
+
+## Bloco 636
+
+[Imagem de contexto](../../assets/originals/a8dccbdb2d7afb6f45c14339e20ad5946a94a0115088d1a71a1f7d136192c92f.png)
+
+```text
+Lainam, [2026.12.21 14:22]
+Olá a todos, sou a Lainam. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+bicicleta, [2026.12.21 14:23]
+Equipe TIMI - Borges - Brazil - Prof. Leó.
+
+bicicleta, [2026.12.21 14:23]
+https://youtu.be/ht1NhyboTks?is=C3YkfKVuILQLZZHp
+
+bicicleta, [2026.12.21 14:25]
+Equipe TIMI - Borges - Brazil - Prof. Leó.
+https://youtu.be/ht1NhyboTks?is=rj-L9MVRBOPYHBBz
+
+Rodrigo, [2026.12.21 14:27]
+Olá a todos! Sou o Rodrigo.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 326 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+TIMI--NO.08, [2026.12.21 14:27]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a60e52d62e4517f4ba53cd8bceab39933ebd8c8cd27b754c1530334b4f028d23.png)
+[Contexto 2](../../assets/originals/a8dccbdb2d7afb6f45c14339e20ad5946a94a0115088d1a71a1f7d136192c92f.png)
+
+## Bloco 637
+
+[Imagem de contexto](../../assets/originals/3aaea28a54cc37a0311fd4aa6e69fe2fd9c08662a5666b0e0994405ecf84ee57.png)
+
+```text
+Lainam, [2026.12.21 14:21]
+[ Foto ]
+
+Lainam, [2026.12.21 14:22]
+Olá a todos, sou a Lainam. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+bicicleta, [2026.12.21 14:23]
+Equipe TIMI - Borges - Brazil - Prof. Leó.
+
+bicicleta, [2026.12.21 14:23]
+https://youtu.be/ht1NhyboTks?is=C3YkfKVuILQLZZHp
+
+bicicleta, [2026.12.21 14:25]
+Equipe TIMI - Borges - Brazil - Prof. Leó.
+https://youtu.be/ht1NhyboTks?is=rj-L9MVRBOPYHBBz
+
+Rodrigo, [2026.12.21 14:27]
+Olá a todos! Sou o Rodrigo.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 326 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8dccbdb2d7afb6f45c14339e20ad5946a94a0115088d1a71a1f7d136192c92f.png)
+[Contexto 2](../../assets/originals/3aaea28a54cc37a0311fd4aa6e69fe2fd9c08662a5666b0e0994405ecf84ee57.png)
+
+## Bloco 638
+
+[Imagem de contexto](../../assets/originals/b5b3527093d497c75b5f78ae6ea60ed933c48000b5c09c94c3822e2d8c6a406f.png)
+
+```text
+Lainam, [2026.12.21 14:20]
+[ Foto ]
+
+Lainam, [2026.12.21 14:21]
+[ Foto ]
+
+Lainam, [2026.12.21 14:22]
+Olá a todos, sou a Lainam. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+bicicleta, [2026.12.21 14:23]
+Equipe TIMI - Borges - Brazil - Prof. Leó.
+
+bicicleta, [2026.12.21 14:23]
+https://youtu.be/ht1NhyboTks?is=C3YkfKVuILQLZZHp
+
+bicicleta, [2026.12.21 14:25]
+Equipe TIMI - Borges - Brazil - Prof. Leó.
+https://youtu.be/ht1NhyboTks?is=rj-L9MVRBOPYHBBz
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3aaea28a54cc37a0311fd4aa6e69fe2fd9c08662a5666b0e0994405ecf84ee57.png)
+[Contexto 2](../../assets/originals/b5b3527093d497c75b5f78ae6ea60ed933c48000b5c09c94c3822e2d8c6a406f.png)
+
+## Bloco 639
+
+[Imagem de contexto](../../assets/originals/abc6d70d797d29c5b83b0f7a546934b714c13be9647f8fdd23f17640a2edb113.png)
+
+```text
+Lainam, [2026.12.21 14:20]
+[ Foto ]
+
+Lainam, [2026.12.21 14:21]
+[ Foto ]
+
+Lainam, [2026.12.21 14:22]
+Olá a todos, sou a Lainam. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b5b3527093d497c75b5f78ae6ea60ed933c48000b5c09c94c3822e2d8c6a406f.png)
+[Contexto 2](../../assets/originals/abc6d70d797d29c5b83b0f7a546934b714c13be9647f8fdd23f17640a2edb113.png)
+
+## Bloco 640
+
+[Imagem de contexto](../../assets/originals/5fff49ae7083bf41fbbf9678c69a1e2dae3a53659811caec523fc2f5276b574e.png)
+
+```text
+Vasques, [2026.12.21 14:20]
+Theodore obrigado pelo bónus de 100 dólares
+
+Lainam, [2026.12.21 14:20]
+[ Foto ]
+
+Lainam, [2026.12.21 14:21]
+[ Foto ]
+
+Lainam, [2026.12.21 14:22]
+Olá a todos, sou a Lainam. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abc6d70d797d29c5b83b0f7a546934b714c13be9647f8fdd23f17640a2edb113.png)
+[Contexto 2](../../assets/originals/5fff49ae7083bf41fbbf9678c69a1e2dae3a53659811caec523fc2f5276b574e.png)
+
+## Bloco 641
+
+[Imagem de contexto](../../assets/originals/1dac166d002c1e42d8b4115b4ef44627c8b1a13f35cbdb1ac53d61ea16a3cc05.png)
+
+```text
+Alessandra Pereira, [2026.12.21 14:18]
+[ Foto ]
+
+Leninha, [2026.12.21 14:19]
+bom dia.
+
+Rompão, [2026.12.21 14:20]
+Ola boa tarde
+
+Vasques, [2026.12.21 14:20]
+Theodore obrigado pelo bónus de 100 dólares
+
+Lainam, [2026.12.21 14:20]
+[ Foto ]
+
+Lainam, [2026.12.21 14:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5fff49ae7083bf41fbbf9678c69a1e2dae3a53659811caec523fc2f5276b574e.png)
+[Contexto 2](../../assets/originals/1dac166d002c1e42d8b4115b4ef44627c8b1a13f35cbdb1ac53d61ea16a3cc05.png)
+
