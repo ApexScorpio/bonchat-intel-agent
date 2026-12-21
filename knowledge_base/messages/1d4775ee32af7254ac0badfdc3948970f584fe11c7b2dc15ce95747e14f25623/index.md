@@ -5202,3 +5202,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/036bf7f972e5cee552645f63cb40b4706242c6865324cf765cc7ca6d086eaf2b.png)
 [Contexto 8](../../assets/originals/a955b9a1d2c9159ae9313dd3ea3600807123d31fa159aa5b46ba99402b84197a.png)
 
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/d406b49da31f97b51a91cab6c13ddb7f9683403fe2d4a88236afbfa2ea2f60b1.png)
+
+```text
+TIMI, [2026.12.20 20:21]
+[ Foto ]
+
+TIMI, [2026.12.20 20:21]
+[ Foto ]
+
+TIMI, [2026.12.20 20:21]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+Nuno Rebelo, [2026.12.20 20:21]
+🙏
+
+thiagopetrucci, [2026.12.20 20:25]
+👏
+
+Mari, [2026.12.20 20:26]
+Boa noite
+
+maria quintinhas, [2026.12.20 20:27]
+[ Foto ]
+
+barata, [2026.12.20 20:30]
+Boa noite
+
+Ediney007, [2026.12.20 20:31]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a955b9a1d2c9159ae9313dd3ea3600807123d31fa159aa5b46ba99402b84197a.png)
+[Contexto 2](../../assets/originals/e20af9924e14f9c6014810d261cb39ee52139c01f737d65273f6d4561df3051a.png)
+[Contexto 3](../../assets/originals/2ad762a2cb1e483922b86d4a5c98b958a7abf27929acfc522c12a4fb0749c84a.png)
+[Contexto 4](../../assets/originals/d083077eee22b527da2c77ba6ebf0565b793de8388969f2e838d163c94429a52.png)
+[Contexto 5](../../assets/originals/6c5de5c046912ceb89abed1a54b3c02d74e9647d86092401f1c63ecf112dbfab.png)
+[Contexto 6](../../assets/originals/5dedbeb3c2abb6622f2f81a9c9216e9387caf72e0a44d8e3d3bd18e34b94795b.png)
+[Contexto 7](../../assets/originals/958c1051f0d69b877f8a0abe21b6afa6da48b936818c6e8984a8527d9b811563.png)
+[Contexto 8](../../assets/originals/d406b49da31f97b51a91cab6c13ddb7f9683403fe2d4a88236afbfa2ea2f60b1.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/7a8be82643934267b93c936084caec9486c18f3467270470dde6e6463014f47a.png)
+
+```text
+heliodoro, [2026.12.20 20:20]
+[ Foto ]
+
+TIMI, [2026.12.20 20:21]
+[ Foto ]
+
+TIMI, [2026.12.20 20:21]
+[ Foto ]
+
+TIMI, [2026.12.20 20:21]
+[ Foto ]
+
+TIMI, [2026.12.20 20:21]
+[ Foto ]
+
+TIMI, [2026.12.20 20:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2e8236f3bc436907398670591442a5fd7b66f0a09b2ccbebe7c37d4e1047da5e.png)
+[Contexto 2](../../assets/originals/957e2382318d3ece533ca3e5603c78c6cb9c45f40a81b0bf41734ce46d624648.png)
+[Contexto 3](../../assets/originals/8c8c02516e1a2f994c71bbdc61f5bb44f14d54d295c81473fe546f62f2b63920.png)
+[Contexto 4](../../assets/originals/6c90b072ddb2c1d1d74756bcf002239d3afffe14015338e2144b440988336c0d.png)
+[Contexto 5](../../assets/originals/9bf0ca453eaa5cb527e85121f3cde3599edaf39cb18fb3dde3561fa8cb20a332.png)
+[Contexto 6](../../assets/originals/0bdbe94b9ae6bc594a286d8209048af38f91b706efc18cc2205302406f63c96d.png)
+[Contexto 7](../../assets/originals/f4838a6ea1536b02783be4d1bbe260ece5d4b13e8da0db761ff2907746013384.png)
+[Contexto 8](../../assets/originals/7a8be82643934267b93c936084caec9486c18f3467270470dde6e6463014f47a.png)
+
