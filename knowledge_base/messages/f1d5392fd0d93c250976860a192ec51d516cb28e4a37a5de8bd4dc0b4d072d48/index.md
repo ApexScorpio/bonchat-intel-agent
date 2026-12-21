@@ -3064,3 +3064,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eb01e8d0153298181dae984d60b1eaa7efdf2bb67cb0ca9e73749aaff20445c8.png)
 [Contexto 8](../../assets/originals/d12740fd96faa57f137d47ee86f39e6677a9d59b105341d847731a47b941ed62.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/59b4094448e7aa029bdfa1a2d0b6f2c30c790132787467a329b222d1bb091c83.png)
+
+```text
+António Gomes, [2026.12.20 11:44]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 11:45]
+🚀🚀🚀 Atenção, parceiros: faltam 15 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Inês, [2026.12.20 11:46]
+[ Foto ]
+
+Anaísa Diogo, [2026.12.20 11:50]
+[ Foto ]
+
+Anaísa Diogo, [2026.12.20 11:50]
+[ Foto ]
+
+Anaísa Diogo, [2026.12.20 11:50]
+Já carreguei a minha TIMi Mall. Estou esperando o momento para fazer a compra e ajudar o nosso Gestor Alexey.
+
+TIMI Mall — Administrador, [2026.12.20 11:55]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d2e199f702de6adf00bc1807ddb58c1ffd57c6d47010778e77e106f6ba9c554d.png)
+[Contexto 2](../../assets/originals/41f252347687ebf65dd3052f124eca74c6956218cd53fb0337a55042883bfd82.png)
+[Contexto 3](../../assets/originals/258c1af36ae70b462b097bb3bec77fde498bc9b6a8878c3cb543fd2cd9015243.png)
+[Contexto 4](../../assets/originals/2bb26fdc3a1885db469f83ab4f32e6ff1de7777fe5c9e92a648317a57b022c19.png)
+[Contexto 5](../../assets/originals/220a2d1025f13c1af3a35c3ed98b88c8064b05d8be59a101c7ec50275fa7e292.png)
+[Contexto 6](../../assets/originals/0fdf267448cc86d7da1f80e96a066dbfcd326a26674577224c9e87bd1c554045.png)
+[Contexto 7](../../assets/originals/320ca71f5d16ab693e2c1fc7a583e0157777ca0bdadb1b43a6746604dc63e729.png)
+[Contexto 8](../../assets/originals/26f95a505f361761d49c38bb9b371b2c83040bc7eae4b197b1fd9170ad50e294.png)
+[Contexto 9](../../assets/originals/59b4094448e7aa029bdfa1a2d0b6f2c30c790132787467a329b222d1bb091c83.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/dee0b8158200f4f7c23dbd35ca7345298ca9dde26cf00eb9da89ecc70356f3b8.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.20 11:02]
+🚀🚀🚀 Atenção, parceiros: falta 1 hora para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+MarianA, [2026.12.20 11:04]
+[ Foto ]
+
+Ricardo Mric, [2026.12.20 11:14]
+Olá todos, para carregar o TimiMall devemos usar a rede USDC POLYGGONE ou USDT POLYGONE?
+
+António, [2026.12.20 11:15]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 11:31]
+🚀🚀🚀 Atenção, parceiros: faltam 30 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+TIMI Mall — Administrador, [2026.12.20 11:34]
+Depende da tua conta pessoal de criptomoedas. Se na tua conta tiveres USDC, tens de escolher USDC; se tiveres USDT, escolhes USDT. Entendes?
+
+Rosélia, [2026.12.20 11:36]
+perfeitamente
+
+Nadisonc7, [2026.12.20 11:43]
+bom dia
+
+António Gomes, [2026.12.20 11:44]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 11:45]
+🚀🚀🚀 Atenção, parceiros: faltam 15 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/59b4094448e7aa029bdfa1a2d0b6f2c30c790132787467a329b222d1bb091c83.png)
+[Contexto 2](../../assets/originals/0ff6cb670633a1b4c128bc1febad8dca8b6ecab8f80c66c0b1a6445d5382e6e9.png)
+[Contexto 3](../../assets/originals/69c5f20434c6a5711ef95e1d019acd3cf14cfedf0e63df0f821d75632f5e1a48.png)
+[Contexto 4](../../assets/originals/04c8643988d7e2beb3b419d8b98124a3d3a77c90b2b1a899a7435a0ec1b82462.png)
+[Contexto 5](../../assets/originals/70cadeaac00e758240f2d1d3600d8eb30672104be731e44a587cf5bdfb8513d5.png)
+[Contexto 6](../../assets/originals/fa70e15efcfb92e74080b2bb591fc673cd153966fa0ab4d040ad20b2bc393cb3.png)
+[Contexto 7](../../assets/originals/0abe9a43c8f8cc978b444ae4cc008eddc3c79fc107c6064d244f9974334bc98f.png)
+[Contexto 8](../../assets/originals/dee0b8158200f4f7c23dbd35ca7345298ca9dde26cf00eb9da89ecc70356f3b8.png)
+
