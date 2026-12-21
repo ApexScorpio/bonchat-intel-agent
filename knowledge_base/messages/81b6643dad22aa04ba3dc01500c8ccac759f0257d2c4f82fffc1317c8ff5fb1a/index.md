@@ -6124,3 +6124,178 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/37e609504a023e0a4d38defcaf60e550e90c95358c5fedf352862511c7b4b294.png)
 [Contexto 2](../../assets/originals/5d2d0106ffc4c57c28f782194636eff50754d87e95c4f04bfc6b32ac717a301b.png)
 
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/54641fcebeb0b6579f693e7cf00083fb6f01ca240554e23051a8acffb8412667.png)
+
+```text
+edmar, [2026.12.21 16:26]
+[ Foto ]
+
+Elsa, [2026.12.21 16:26]
+[ Foto ]
+
+Selma Paz, [2026.12.21 16:27]
+Como sabe coque foi??
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d2d0106ffc4c57c28f782194636eff50754d87e95c4f04bfc6b32ac717a301b.png)
+[Contexto 2](../../assets/originals/54641fcebeb0b6579f693e7cf00083fb6f01ca240554e23051a8acffb8412667.png)
+
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/20660ed25de1b2ccc555728dd52b3f61fd963350cd0169cc81a31641936e588a.png)
+
+```text
+PADRINHO, [2026.12.21 16:26]
+O n.⁰ 68 se foste premiada tira um print e envia para o teu gestor
+
+edmar, [2026.12.21 16:26]
+[ Foto ]
+
+Elsa, [2026.12.21 16:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/54641fcebeb0b6579f693e7cf00083fb6f01ca240554e23051a8acffb8412667.png)
+[Contexto 2](../../assets/originals/20660ed25de1b2ccc555728dd52b3f61fd963350cd0169cc81a31641936e588a.png)
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/7bba2673d6e95cf9ea9637c0fb66949cbd4b1566d118b11fe14749b3695fb2f1.png)
+
+```text
+Juvenil, [2026.12.21 16:25]
+não 68
+
+silva, [2026.12.21 16:26]
+parabéns
+
+Sérgio, [2026.12.21 16:26]
+68 é o número da recompensa da sorte de hoje
+
+PADRINHO, [2026.12.21 16:26]
+O n.⁰ 68 se foste premiada tira um print e envia para o teu gestor
+
+edmar, [2026.12.21 16:26]
+[ Foto ]
+
+Elsa, [2026.12.21 16:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/20660ed25de1b2ccc555728dd52b3f61fd963350cd0169cc81a31641936e588a.png)
+[Contexto 2](../../assets/originals/7bba2673d6e95cf9ea9637c0fb66949cbd4b1566d118b11fe14749b3695fb2f1.png)
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/92bf8ce954551aedf0ac883e9b4106849655ad32bfdf803f0ee789058cea71f4.png)
+
+```text
+Ladir, [2026.12.21 16:24]
+[ Foto ]
+
+Juvenil, [2026.12.21 16:25]
+final 68 pro premio
+
+carlos, [2026.12.21 16:25]
+Se for os 2 últimos números, então seria 07
+
+Juvenil, [2026.12.21 16:25]
+não 68
+
+silva, [2026.12.21 16:26]
+parabéns
+
+Sérgio, [2026.12.21 16:26]
+68 é o número da recompensa da sorte de hoje
+
+PADRINHO, [2026.12.21 16:26]
+O n.⁰ 68 se foste premiada tira um print e envia para o teu gestor
+
+edmar, [2026.12.21 16:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7bba2673d6e95cf9ea9637c0fb66949cbd4b1566d118b11fe14749b3695fb2f1.png)
+[Contexto 2](../../assets/originals/92bf8ce954551aedf0ac883e9b4106849655ad32bfdf803f0ee789058cea71f4.png)
+
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/51d0f6ad92dcd96e97a2487708b3e74bc730d20ab1b41b23bff33a036070cf53.png)
+
+```text
+Thailla, [2026.12.21 16:24]
+[ Foto ]
+
+Ladir, [2026.12.21 16:24]
+[ Foto ]
+
+Juvenil, [2026.12.21 16:25]
+final 68 pro premio
+
+carlos, [2026.12.21 16:25]
+Se for os 2 últimos números, então seria 07
+
+Juvenil, [2026.12.21 16:25]
+não 68
+
+silva, [2026.12.21 16:26]
+parabéns
+
+Sérgio, [2026.12.21 16:26]
+68 é o número da recompensa da sorte de hoje
+
+PADRINHO, [2026.12.21 16:26]
+O n.⁰ 68 se foste premiada tira um print e envia para o teu gestor
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92bf8ce954551aedf0ac883e9b4106849655ad32bfdf803f0ee789058cea71f4.png)
+[Contexto 2](../../assets/originals/51d0f6ad92dcd96e97a2487708b3e74bc730d20ab1b41b23bff33a036070cf53.png)
+
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/c896ddb88d18fa080216087221ce3a115cf5f291772e8008e04bf72f7350bd77.png)
+
+```text
+Thailla, [2026.12.21 16:24]
+[ Foto ]
+
+Ladir, [2026.12.21 16:24]
+[ Foto ]
+
+Juvenil, [2026.12.21 16:25]
+final 68 pro premio
+
+carlos, [2026.12.21 16:25]
+Se for os 2 últimos números, então seria 07
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7af3733366f3f648d7ccb56c74f5f97761941e70feaea542b329caefdfaca755.png)
+[Contexto 2](../../assets/originals/c896ddb88d18fa080216087221ce3a115cf5f291772e8008e04bf72f7350bd77.png)
+
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/b63e745919331d1bb86f11551287536d5a0a6587d115de8c8c7d1bb33ec2e140.png)
+
+```text
+edmar, [2026.12.21 16:24]
+me ajuda ai qual o final é premiado??
+
+Thailla, [2026.12.21 16:24]
+[ Foto ]
+
+Ladir, [2026.12.21 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c896ddb88d18fa080216087221ce3a115cf5f291772e8008e04bf72f7350bd77.png)
+[Contexto 2](../../assets/originals/b63e745919331d1bb86f11551287536d5a0a6587d115de8c8c7d1bb33ec2e140.png)
+
