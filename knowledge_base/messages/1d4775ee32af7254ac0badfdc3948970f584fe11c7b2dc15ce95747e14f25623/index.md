@@ -4907,3 +4907,185 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0a7c9408b6f387abe685e0d19684a611367963b64c58a0f0d95b75bab709361d.png)
 [Contexto 8](../../assets/originals/a56152215535f478147b9250d9b1a1d78517db3694ee1e450b7defa988457dbf.png)
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/a54be40d4dd4b2e15c0f3b30d0d8aa4b259e29b1c41df6d3aa39d564496ccb96.png)
+
+```text
+Laura, [2026.12.20 20:56]
+boa noite
+
+Gênero da Cruz, [2026.12.20 20:56]
+[ Foto ]
+
+heliodoro, [2026.12.20 20:57]
+boa noite
+
+Dja Araujo, [2026.12.20 20:57]
+ok boa noite
+
+isaias, [2026.12.20 20:57]
+[ Foto ]
+
+António Matias, [2026.12.20 20:57]
+boa noite
+
+Sílvia Diogo, [2026.12.20 20:57]
+acho que se enganou , aqui no grupo o melhor é o Theodore 💪💪💪💪
+
+Maria Anjos, [2026.12.20 20:57]
+boa noite
+
+Duarte, [2026.12.20 20:57]
+❤️❤️❤️❤️
+
+João Batista, [2026.12.20 20:58]
+🙏🏼👍👍👍👍👍
+
+TIMI, [2026.12.20 20:58]
+[ Foto ]
+
+TIMI, [2026.12.20 20:58]
+⏳ Contagem decrescente da campanha de benefícios: restam 3 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a56152215535f478147b9250d9b1a1d78517db3694ee1e450b7defa988457dbf.png)
+[Contexto 2](../../assets/originals/cd161953777e23b46de46a66fb3eca4a4887334b9c9dd2ecc562261a4d6c86c8.png)
+[Contexto 3](../../assets/originals/c84864d1a74f39e1f5f2379db3b83a2ddd90c423aa76642348e09ded318209eb.png)
+[Contexto 4](../../assets/originals/ade9b10628142c6f39d7ab1f6b51779021c7f3b2eee978f06d292ba2451108b2.png)
+[Contexto 5](../../assets/originals/79b1dbfb76598f06500c8abec43fb53be94c5360fab4e10fee406934053c14fd.png)
+[Contexto 6](../../assets/originals/b43254c33ded75e9ff97112fcd7f5d41e16cf66ad54dc1cb6cfb37ce40b9c698.png)
+[Contexto 7](../../assets/originals/3cd078f6a447cdbae26bedf12cd4e8536840b4679df7b5cf954ef1e488ad8aff.png)
+[Contexto 8](../../assets/originals/a54be40d4dd4b2e15c0f3b30d0d8aa4b259e29b1c41df6d3aa39d564496ccb96.png)
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/91ffbbb039c6e1beef8de86e54a2cfd9195a3bd151b7c08ffa0ae9c8f652d144.png)
+
+```text
+FabioPires, [2026.12.20 20:52]
+[ Foto ]
+
+iris, [2026.12.20 20:52]
+Boa noite
+
+mary, [2026.12.20 20:52]
+presente
+
+Jorgedias, [2026.12.20 20:52]
+boa noite
+
+Irailde, [2026.12.20 20:53]
+Boa noite a todos.
+
+Bruno, [2026.12.20 20:53]
+boa noite
+
+Pedro Duarte, [2026.12.20 20:53]
+boa noite
+
+Luisa, [2026.12.20 20:53]
+presente
+
+Sandra sousa, [2026.12.20 20:53]
+boa tarde
+
+João Batista, [2026.12.20 20:53]
+Hoje vai ser roda da sorte?
+
+Sílvia Diogo, [2026.12.20 20:53]
+Boa noite !!
+Prontos para a roda da sorte?
+
+Nuno Soares, [2026.12.20 20:53]
+presente
+
+João Batista, [2026.12.20 20:53]
+sim
+
+João Olívio, [2026.12.20 20:54]
+presente
+
+Ana Petrucci, [2026.12.20 20:54]
+siiim
+
+Liliana, [2026.12.20 20:54]
+boa noite
+
+Edmilson, [2026.12.20 20:55]
+Boa noite
+
+Victor Bravo, [2026.12.20 20:55]
+Presente 🎁
+
+Samuel jr, [2026.12.20 20:55]
+Presente
+
+Gilberto, [2026.12.20 20:55]
+Presente
+
+Tiago, [2026.12.20 20:55]
+Boa noite!
+
+Sandra, [2026.12.20 20:55]
+boa noite
+
+Gênero da Cruz, [2026.12.20 20:55]
+Presente
+
+Sílvia Diogo, [2026.12.20 20:55]
+Não se esqueçam, atenção às indicações que a Márcia dá.
+E a como é para escrever o número a escolher para este ser válido.
+E mais uma coisa se o número que escolherem ser escolhido por outro parceiro, por favor avisar este para escolher outro.
+Boa sorte a todos 🍀
+
+kaue, [2026.12.20 20:55]
+Boa noite
+
+isaias, [2026.12.20 20:56]
+boss
+
+Paula, [2026.12.20 20:56]
+Boa noite
+
+Gênero da Cruz, [2026.12.20 20:56]
+boa noite
+
+luiza, [2026.12.20 20:56]
+boa noite
+
+João Olívio, [2026.12.20 20:56]
+boa noite
+
+Laura, [2026.12.20 20:56]
+boa noite
+
+Gênero da Cruz, [2026.12.20 20:56]
+[ Foto ]
+
+heliodoro, [2026.12.20 20:57]
+boa noite
+
+Dja Araujo, [2026.12.20 20:57]
+ok boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5520b7dcb7755c89a509a2d97670e3af3c16f0d91cb25f9426c549cc55da270.png)
+[Contexto 2](../../assets/originals/cd0be96d7d619ed13787fdec37986984a5d4643e990c25661a2df0959b2dcc5a.png)
+[Contexto 3](../../assets/originals/fa8b5ddd1d6c4e3f31cc5e65a0309892040e2ebe8ce216445d935a0a04aad7e8.png)
+[Contexto 4](../../assets/originals/e1d87cb0fc887ef254bf4f022ff53d15085f0ca71855ec491194295ae5d5fbd0.png)
+[Contexto 5](../../assets/originals/26fdc57b532c8dc63455851fb0ea4bc6270dd453cd5d06e66afaac3e78ec3472.png)
+[Contexto 6](../../assets/originals/c27501328aae2b7990cc96907c491405e06adb5255721b7cbe400bf1ed245a4e.png)
+[Contexto 7](../../assets/originals/5aee69e66a3091acbcc26cc9696433f449cf034b26f191d05d5e068d4de58d18.png)
+[Contexto 8](../../assets/originals/91ffbbb039c6e1beef8de86e54a2cfd9195a3bd151b7c08ffa0ae9c8f652d144.png)
+
