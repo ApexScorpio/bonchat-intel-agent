@@ -14907,3 +14907,229 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/0a0a1c4c735519eb2e512b83da14b7c4644c98ef683c90c158aea8449fa5e8e4.png)
 [Contexto 2](../../assets/originals/f9fa1dd17c729cdc9a0042ca4995602c925324541d8ac6ea8eccfda8fcca1bdc.png)
 
+## Bloco 599
+
+[Imagem de contexto](../../assets/originals/1518af6a000427160e7aa6b08bcd06c1f4d1362b900bc977445c04b989127019.png)
+
+```text
+Joana Victória💎, [2026.12.21 14:54]
+[ Foto ]
+
+Joana Victória💎, [2026.12.21 14:55]
+A reunião  da Raquel Raimundo foi um sucesso . 🌟🌟🌟🌟🌟
+Obrigada 🎁❤️
+
+Vander, [2026.12.21 14:55]
+parabéns, sucesso
+
+Sérgio, [2026.12.21 14:56]
+Fantástico vêse sempre o Fernando e a Raquel nas atividades 👏🏻👏🏻
+
+Manoel, [2026.12.21 14:56]
+👏
+
+Lurdes, [2026.12.21 14:56]
+Parabéns
+
+nicoly, [2026.12.21 14:56]
+Parabéns 👏👏
+
+andreia, [2026.12.21 14:56]
+parabéns
+
+jessica, [2026.12.21 14:56]
+Não estou conseguindo usar o código
+
+jessica, [2026.12.21 14:56]
+Da como se estivesse bloqueado
+
+jessica, [2026.12.21 14:57]
+Alguém mais???
+
+Vitorino, [2026.12.21 14:57]
+a esta hora não dá
+
+Vitorino, [2026.12.21 14:57]
+so as 19h
+
+marcinho, [2026.12.21 14:57]
+ok
+
+Vitorino, [2026.12.21 14:57]
+aparece outra vez
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9fa1dd17c729cdc9a0042ca4995602c925324541d8ac6ea8eccfda8fcca1bdc.png)
+[Contexto 2](../../assets/originals/1518af6a000427160e7aa6b08bcd06c1f4d1362b900bc977445c04b989127019.png)
+
+## Bloco 600
+
+[Imagem de contexto](../../assets/originals/faa319f1493630a31afff094a1c62df3ea32add5151c31e482457df9abe1acd3.png)
+
+```text
+Joana Victória💎, [2026.12.21 14:54]
+[ Foto ]
+
+Joana Victória💎, [2026.12.21 14:55]
+A reunião  da Raquel Raimundo foi um sucesso . 🌟🌟🌟🌟🌟
+Obrigada 🎁❤️
+
+Vander, [2026.12.21 14:55]
+parabéns, sucesso
+
+Sérgio, [2026.12.21 14:56]
+Fantástico vêse sempre o Fernando e a Raquel nas atividades 👏🏻👏🏻
+
+Manoel, [2026.12.21 14:56]
+👏
+
+Lurdes, [2026.12.21 14:56]
+Parabéns
+
+nicoly, [2026.12.21 14:56]
+Parabéns 👏👏
+
+andreia, [2026.12.21 14:56]
+parabéns
+
+jessica, [2026.12.21 14:56]
+Não estou conseguindo usar o código
+
+jessica, [2026.12.21 14:56]
+Da como se estivesse bloqueado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc7b50ba1c90bc12981059086b8cd8f1d14385fc1dafafc1a990c2de37c6f3ff.png)
+[Contexto 2](../../assets/originals/faa319f1493630a31afff094a1c62df3ea32add5151c31e482457df9abe1acd3.png)
+
+## Bloco 601
+
+[Imagem de contexto](../../assets/originals/4f0829aacd495eee7212403b2dabab3050d3ce5842d68173ed692306e8a81c16.png)
+
+```text
+Joana Victória💎, [2026.12.21 14:54]
+[ Foto ]
+
+Joana Victória💎, [2026.12.21 14:55]
+A reunião  da Raquel Raimundo foi um sucesso . 🌟🌟🌟🌟🌟
+Obrigada 🎁❤️
+
+Vander, [2026.12.21 14:55]
+parabéns, sucesso
+
+Sérgio, [2026.12.21 14:56]
+Fantástico vêse sempre o Fernando e a Raquel nas atividades 👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/945854f98479c8298168eec592a03413f5c51c6caf4d369c9ea908ff0864e130.png)
+[Contexto 2](../../assets/originals/4f0829aacd495eee7212403b2dabab3050d3ce5842d68173ed692306e8a81c16.png)
+
+## Bloco 602
+
+[Imagem de contexto](../../assets/originals/b38fef530b149fc78e8a63c887f406f19ad570275e20b72b37b9b4a93224828a.png)
+
+```text
+Joana Victória💎, [2026.12.21 14:50]
+Houve pessoas que resolveram fazer parte da TIMI  depois da reunião  . 
+Sempre  com o apoio do Fernando e da  Emanoelle. 
+🌟🌟🌟🌟🌟
+Cento de Formação  Carnaxide.
+
+Fátima Pires, [2026.12.21 14:50]
+Fantástico Joana 👏🏻👏🏻
+
+luis dias, [2026.12.21 14:52]
+👏👏👏👏👏
+
+Vitorino, [2026.12.21 14:53]
+ola a todos sou o novo membro 😄😄
+
+Joana Victória💎, [2026.12.21 14:54]
+[ Foto ]
+
+Joana Victória💎, [2026.12.21 14:55]
+A reunião  da Raquel Raimundo foi um sucesso . 🌟🌟🌟🌟🌟
+Obrigada 🎁❤️
+
+Vander, [2026.12.21 14:55]
+parabéns, sucesso
+
+Sérgio, [2026.12.21 14:56]
+Fantástico vêse sempre o Fernando e a Raquel nas atividades 👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f0829aacd495eee7212403b2dabab3050d3ce5842d68173ed692306e8a81c16.png)
+[Contexto 2](../../assets/originals/b38fef530b149fc78e8a63c887f406f19ad570275e20b72b37b9b4a93224828a.png)
+
+## Bloco 603
+
+[Imagem de contexto](../../assets/originals/f9c07cdfc79fc1731f8fea8f45b428bcb7f456ae2aa09ef2d9078eab7c29c72e.png)
+
+```text
+Joana Victória💎, [2026.12.21 14:50]
+[ Vídeo ]
+
+Joana Victória💎, [2026.12.21 14:50]
+Houve pessoas que resolveram fazer parte da TIMI  depois da reunião  . 
+Sempre  com o apoio do Fernando e da  Emanoelle. 
+🌟🌟🌟🌟🌟
+Cento de Formação  Carnaxide.
+
+Fátima Pires, [2026.12.21 14:50]
+Fantástico Joana 👏🏻👏🏻
+
+luis dias, [2026.12.21 14:52]
+👏👏👏👏👏
+
+Vitorino, [2026.12.21 14:53]
+ola a todos sou o novo membro 😄😄
+
+Joana Victória💎, [2026.12.21 14:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/877befa32634b630a9943b825b5074798132cb9e94c25d5750045c4cb0e6c79a.png)
+[Contexto 2](../../assets/originals/f9c07cdfc79fc1731f8fea8f45b428bcb7f456ae2aa09ef2d9078eab7c29c72e.png)
+
+## Bloco 604
+
+[Imagem de contexto](../../assets/originals/74e18f38ba59e79f88ae9b0ef88d9455cd578e968d31ce273c28fa72587acca9.png)
+
+```text
+Olivia, [2026.12.21 14:49]
+[ Foto ]
+
+Olivia, [2026.12.21 14:49]
+Os membros da equipa também já estão prontos para comprar às 20h00
+
+Joana Victória💎, [2026.12.21 14:50]
+[ Vídeo ]
+
+Joana Victória💎, [2026.12.21 14:50]
+Houve pessoas que resolveram fazer parte da TIMI  depois da reunião  . 
+Sempre  com o apoio do Fernando e da  Emanoelle. 
+🌟🌟🌟🌟🌟
+Cento de Formação  Carnaxide.
+
+Fátima Pires, [2026.12.21 14:50]
+Fantástico Joana 👏🏻👏🏻
+
+luis dias, [2026.12.21 14:52]
+👏👏👏👏👏
+
+Vitorino, [2026.12.21 14:53]
+ola a todos sou o novo membro 😄😄
+
+Joana Victória💎, [2026.12.21 14:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9c07cdfc79fc1731f8fea8f45b428bcb7f456ae2aa09ef2d9078eab7c29c72e.png)
+[Contexto 2](../../assets/originals/74e18f38ba59e79f88ae9b0ef88d9455cd578e968d31ce273c28fa72587acca9.png)
+
