@@ -6768,3 +6768,130 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9cba30d6765f2631ca8be63818e9ac4a05044113e26ebba369297c9b37623985.png)
 [Contexto 8](../../assets/originals/cb8261f538a5925291de0fab58be882df79bc160eff482f05cde32c3df1689a4.png)
 
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/e98c62316938b8e0d3b3df1066cbe30342b2d2bda580e6c56f2e4fa79b937b69.png)
+
+```text
+Sílvia Diogo, [2026.12.20 15:39]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.20 15:39]
+❗️Quando as pessoas à vossa volta não vos compreendem, ou até questionam as vossas escolhas, como é que lidam com isso?
+
+👏O Francisco partilhou, com base na sua própria experiência, como lidar com opiniões diferentes, respeitar as escolhas de cada um e a importância de os membros da equipa se ajudarem mutuariamente.
+
+📌Que experiências dignas de reflexão partilhou ele? Acreditamos que, depois de verem este vídeo com atenção, terão uma perceção diferente!
+
+Sílvia Diogo, [2026.12.20 15:39]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.20 15:39]
+🥇🥇🥇Ao juntar-se à TIMI há menos de 6 meses, o total acumulado na conta do Rafael já se aproxima dos 26.000 dólares. O que incluem exatamente estes valores?
+
+🔥🔥🔥Desde a conta pessoal e o histórico de levantamentos até à gestão de fundos e à atualização de dispositivos, ele partilhou a sua experiência e a sua forma de pensar sobre o crescimento.
+
+🎉🎉🎉Não prestem atenção apenas aos números; procurem também compreender o processo por trás dos números. Ver este vídeo com atenção poderá trazer-vos novas inspirações!
+
+Sílvia Diogo, [2026.12.20 15:39]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.20 15:40]
+⏳ Contagem decrescente da campanha de benefícios: restam 9 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Margarida, [2026.12.20 15:48]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.20 15:56]
+boa tarde pessoal Timi
+
+Aline, [2026.12.20 15:56]
+[ Foto ]
+
+TIMI, [2026.12.20 15:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb8261f538a5925291de0fab58be882df79bc160eff482f05cde32c3df1689a4.png)
+[Contexto 2](../../assets/originals/1008efb8d04a584059184a1f88d8aff19fde1b7c1fb0bb10ab40504f70805cdc.png)
+[Contexto 3](../../assets/originals/b5013e1fbf2310aa6d6916ca85e294d7f288f92de1ebf168044025bd87dd7f7a.png)
+[Contexto 4](../../assets/originals/581bce2b28c7f69919b44cde8ed84d03f62d2a6fb66a8221e1037d2b81c69839.png)
+[Contexto 5](../../assets/originals/04f233e97778a92366241fb339ddd2406697af1fb2cd50d90bb1b58f038c5104.png)
+[Contexto 6](../../assets/originals/de8cc9fe208b7ee54911a222c9184a8d53689f3bd8640442751451331facaffa.png)
+[Contexto 7](../../assets/originals/ddf1ef4c9f8ea8c9ab290fd5e2d39e5982d54c18ca3f1d21ea8271ff141acd16.png)
+[Contexto 8](../../assets/originals/e98c62316938b8e0d3b3df1066cbe30342b2d2bda580e6c56f2e4fa79b937b69.png)
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/3867aa70aaac0b33bf24718a1474fc5a5a7777235bbb12cf3e3b87bdefef08ed.png)
+
+```text
+Sílvia Diogo, [2026.12.20 15:39]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.20 15:39]
+🎉🎉🎉Os encontros presenciais não só promovem o intercâmbio de experiências, como também reforçam a confiança e a coesão da equipa, ajudando os parceiros a crescer em conjunto.
+
+Incentivamos todos os parceiros a organizar ativamente este tipo de atividades de intercâmbio presenciais, começando por pequenos encontros, partilhando experiências, ouvindo uns aos outros e progredindo em conjunto. Que cada encontro seja um novo ponto de partida para o crescimento da equipa!
+
+Sílvia Diogo, [2026.12.20 15:39]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.20 15:39]
+❤️❤️❤️Jantar acolhedor da equipa TIMI: fortalecer amizades e planear o desenvolvimento em conjunto!
+
+Esperamos que mais parceiros organizem ativamente encontros presenciais como este, começando por um simples jantar, para que todos se conheçam melhor e a equipa cresça continuamente através do intercâmbio!
+
+Sílvia Diogo, [2026.12.20 15:39]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.20 15:39]
+👏👏👏Em apenas 5 meses, convidou diretamente 8 parceiros, mas a equipa cresceu até quase 270 pessoas! Como é que ele conseguiu?
+
+🚀🚀🚀O que realmente vale a pena aprender não é apenas o crescimento do número de membros da equipa, mas sim a sua forma de pensar e os métodos que utiliza para ajudar os parceiros a crescer.
+
+🔥🔥🔥Esperamos que todos vejam com atenção esta partilha; talvez encontrem nela uma direção de desenvolvimento de equipa adequada para vocês!
+
+Sílvia Diogo, [2026.12.20 15:39]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.20 15:39]
+🔔A escolha de uma pessoa pode tornar-se o ponto de partida para o crescimento de uma equipa?
+
+🔥Desde o primeiro passo, passando pela definição de objetivos de longo prazo, até ao desenvolvimento profissional em diferentes fases, este parceiro partilhou as suas experiências e reflexões.
+
+📌Sugerimos que vejam este vídeo com paciência; acreditamos que as experiências partilhadas vos poderão trazer novas inspirações e ajudar-vos a planear o futuro com mais clareza!
+
+Sílvia Diogo, [2026.12.20 15:39]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.20 15:39]
+❗️Quando as pessoas à vossa volta não vos compreendem, ou até questionam as vossas escolhas, como é que lidam com isso?
+
+👏O Francisco partilhou, com base na sua própria experiência, como lidar com opiniões diferentes, respeitar as escolhas de cada um e a importância de os membros da equipa se ajudarem mutuariamente.
+
+📌Que experiências dignas de reflexão partilhou ele? Acreditamos que, depois de verem este vídeo com atenção, terão uma perceção diferente!
+
+Sílvia Diogo, [2026.12.20 15:39]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3736214f63879910d17bdd70345f49b4963ed5b1caac17046c03f9f9dd90d41.png)
+[Contexto 2](../../assets/originals/a2d0a789140d7b324ed1042ab175612a39db43cd29ca0492624ab621d38c829c.png)
+[Contexto 3](../../assets/originals/846d9b1d16da700d5b67627f0d333c64eae3031987f7c6eca3182b58b3cd56b2.png)
+[Contexto 4](../../assets/originals/664649e6213685913c5a43482961ec20a37f0a8242835bee37296f78b95ffaf3.png)
+[Contexto 5](../../assets/originals/b23037231df379f3c8fbc386924ce5328a2c0e6c7d8ec7f72019157203b22f86.png)
+[Contexto 6](../../assets/originals/177c31885a242588396e616fc694f986871bd5556a0565930387540ec07fa2c2.png)
+[Contexto 7](../../assets/originals/1ca640ac413117afd06df0022deaaedfa189c339e002cfa7baf8115440db6921.png)
+[Contexto 8](../../assets/originals/3867aa70aaac0b33bf24718a1474fc5a5a7777235bbb12cf3e3b87bdefef08ed.png)
+
