@@ -6392,3 +6392,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dc59b61fc5932c668ef071aeffa570cbbb75fe9b0d7e75618b2da918055468cc.png)
 [Contexto 8](../../assets/originals/820012a24a856f016d1cd5109dcd787e0e243aa9dff832b3657ca1ec773a9a83.png)
 
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/8b3527606457da02c6bb77decea256f7700416ff77f23add6ea16bbc29d6e9c7.png)
+
+```text
+Eliezer, [2026.12.20 17:19]
+[ Foto ]
+
+Svitlana, [2026.12.20 17:30]
+[ Foto ]
+
+Svitlana, [2026.12.20 17:30]
+[ Foto ]
+
+Svitlana, [2026.12.20 17:30]
+[ Foto ]
+
+Svitlana, [2026.12.20 17:30]
+[ Foto ]
+
+Svitlana, [2026.12.20 17:30]
+Muito obrigada, Theodore, pela recompensa e por me teres pago pelo jantar.
+
+Svitlana, [2026.12.20 17:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa400bc695d43512945a24ec7515a8835d214c0c5c31f7d14a00e4e53b9297d8.png)
+[Contexto 2](../../assets/originals/cc5ed4f58d7135f63914103024fd81d86ec2fef982b4a0ab0a5f659b51614666.png)
+[Contexto 3](../../assets/originals/8933a0b47971dae5a59f2833fcadf229e21018648dd3dada5ebd0a63491f6b93.png)
+[Contexto 4](../../assets/originals/69c8ae9f76eb85d4cc134324151ee70fdb7bdbbd9447397f8d5304c4facf41f4.png)
+[Contexto 5](../../assets/originals/56e9052fd3c2d1146994c59706dd7797d97b8cfd0d4932c13afd977172d178e4.png)
+[Contexto 6](../../assets/originals/3beef7dd9611712561f1abc06e75446fa60a67b95118695d4626c7815c1900f8.png)
+[Contexto 7](../../assets/originals/762ef5484c1d09e2c4d9539dc555c0b0fc93fdc8575c5e6e28ea095d472cd200.png)
+[Contexto 8](../../assets/originals/8b3527606457da02c6bb77decea256f7700416ff77f23add6ea16bbc29d6e9c7.png)
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/264efdee7a9b73080871d94a13aa190ea6525fbd3ac7ab027e3498ee614674ea.png)
+
+```text
+Eliezer, [2026.12.20 17:19]
+[ Foto ]
+
+Eliezer, [2026.12.20 17:19]
+[ Foto ]
+
+Eliezer, [2026.12.20 17:19]
+[ Vídeo ]
+
+Eliezer, [2026.12.20 17:19]
+[ Foto ]
+
+Svitlana, [2026.12.20 17:30]
+[ Foto ]
+
+Svitlana, [2026.12.20 17:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8b3527606457da02c6bb77decea256f7700416ff77f23add6ea16bbc29d6e9c7.png)
+[Contexto 2](../../assets/originals/6bd4e3bed48cedc31d19c8be9002fecfbfc6a8bc7cfe176ad43ffb1da599e69d.png)
+[Contexto 3](../../assets/originals/6917d94c2173d194fdf00837099a83994c5d8fce7e2a66d63d54f576ad4a38ba.png)
+[Contexto 4](../../assets/originals/f1ef70f20089d09bc1eb29a01a4dd8b3529bebeb1d34d5a9b2ecb1dd22317ee3.png)
+[Contexto 5](../../assets/originals/762b85b03447fb6ad706801dc0f09e3451095ee6f991cab2290f090bc8eb7b44.png)
+[Contexto 6](../../assets/originals/b6cfb2e49d0374c0d0d522a564e7edca4e3c44342078ad9da7dd81d672ab211a.png)
+[Contexto 7](../../assets/originals/6c9192c0826fd7f7dbdaa110258691a4f7598b6794d85db1a8ee51d533fc46d0.png)
+[Contexto 8](../../assets/originals/264efdee7a9b73080871d94a13aa190ea6525fbd3ac7ab027e3498ee614674ea.png)
+
