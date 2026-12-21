@@ -14255,3 +14255,153 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/133b1abcb2336eb08f613f16a0eebc476e7ababbafc64a6e7d1790c654275d7c.png)
 [Contexto 2](../../assets/originals/61d56cf1b4eb2d07cee0a28f9876568cb1badedc517d3ee1f8b60ea311732a17.png)
 
+## Bloco 580
+
+[Imagem de contexto](../../assets/originals/08e1fdd8b95d1b28b751de29cb715f68a9489b311cbd5960e471c4ac0430a292.png)
+
+```text
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+
+rosangela, [2026.12.21 15:20]
+Bom dia gente ✨
+
+Daniel, [2026.12.21 15:20]
+✅✅
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74f043d8cb07092d3c58b9964e734ceb65039713c27ee0a50c5b17ceaae64c8b.png)
+[Contexto 2](../../assets/originals/08e1fdd8b95d1b28b751de29cb715f68a9489b311cbd5960e471c4ac0430a292.png)
+
+## Bloco 581
+
+[Imagem de contexto](../../assets/originals/7aff6f01cadb0dd37184353ec88ff491b58b5a2af107db9efa08067d8d2cdf2a.png)
+
+```text
+Fernando, [2026.12.21 15:17]
+💪👏👏👏💪💪💪💪👏👏👏
+
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/08e1fdd8b95d1b28b751de29cb715f68a9489b311cbd5960e471c4ac0430a292.png)
+[Contexto 2](../../assets/originals/7aff6f01cadb0dd37184353ec88ff491b58b5a2af107db9efa08067d8d2cdf2a.png)
+
+## Bloco 582
+
+[Imagem de contexto](../../assets/originals/818ed10efe84895b078acf68b18b9e03fbbe0397103d987b314ed5894a5cad8b.png)
+
+```text
+Fernando, [2026.12.21 15:16]
+Obrigado a Joana, pelo carinho sempre disposto a nós! Saiba que pra mim esta é a melhor recompensa que recebo de todos! O respeito e carinho é o contributo para que minha energia e vontade de os ajudar nunca cesse! Acredito que seres humanos melhores só podem ser moldados com igualdade, respeito, atenção e muita divisão de amor ao próximo. Se intendemos que a caridade nos fortalece e nos devolve tudo em dobro, ai saberemos qual o real significado de nossa existência! Sou Grato a TIMI por me permitir poder ajudar meus semelhantes! Estou sempre a aprender com vocês. Gratidão Joana, Raquel, Theodore e a todos vocês que acreditam na TIMI e fazem uns pelos outros.🙏🙏🙏🙏🙏
+
+Fernando, [2026.12.21 15:17]
+Sempre
+
+Fernando, [2026.12.21 15:17]
+👏👏👏👏
+
+Fernando, [2026.12.21 15:17]
+💪👏👏👏💪💪💪💪👏👏👏
+
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/32599246e352c03f650e9347c3a1285a2ba95d7a9f7e3fb79753c69debc6ffcb.png)
+[Contexto 2](../../assets/originals/818ed10efe84895b078acf68b18b9e03fbbe0397103d987b314ed5894a5cad8b.png)
+
+## Bloco 583
+
+[Imagem de contexto](../../assets/originals/8d7d48d5a46c3b8199815d3ae6015cf144001f0c4038f79e5b36d07bf713250e.png)
+
+```text
+Fátima Pires, [2026.12.21 15:16]
+[ Vídeo ]
+
+Fernando, [2026.12.21 15:16]
+Obrigado a Joana, pelo carinho sempre disposto a nós! Saiba que pra mim esta é a melhor recompensa que recebo de todos! O respeito e carinho é o contributo para que minha energia e vontade de os ajudar nunca cesse! Acredito que seres humanos melhores só podem ser moldados com igualdade, respeito, atenção e muita divisão de amor ao próximo. Se intendemos que a caridade nos fortalece e nos devolve tudo em dobro, ai saberemos qual o real significado de nossa existência! Sou Grato a TIMI por me permitir poder ajudar meus semelhantes! Estou sempre a aprender com vocês. Gratidão Joana, Raquel, Theodore e a todos vocês que acreditam na TIMI e fazem uns pelos outros.🙏🙏🙏🙏🙏
+
+Fernando, [2026.12.21 15:17]
+Sempre
+
+Fernando, [2026.12.21 15:17]
+👏👏👏👏
+
+Fernando, [2026.12.21 15:17]
+💪👏👏👏💪💪💪💪👏👏👏
+
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/818ed10efe84895b078acf68b18b9e03fbbe0397103d987b314ed5894a5cad8b.png)
+[Contexto 2](../../assets/originals/8d7d48d5a46c3b8199815d3ae6015cf144001f0c4038f79e5b36d07bf713250e.png)
+
+## Bloco 584
+
+[Imagem de contexto](../../assets/originals/f7f36baed02caa21c5b12cf9eede49e85da33eaf5bf243086b743f901e3cee14.png)
+
+```text
+Fátima Pires, [2026.12.21 15:16]
+[ Vídeo ]
+
+Fátima Pires, [2026.12.21 15:16]
+[ Vídeo ]
+
+Fernando, [2026.12.21 15:16]
+Obrigado a Joana, pelo carinho sempre disposto a nós! Saiba que pra mim esta é a melhor recompensa que recebo de todos! O respeito e carinho é o contributo para que minha energia e vontade de os ajudar nunca cesse! Acredito que seres humanos melhores só podem ser moldados com igualdade, respeito, atenção e muita divisão de amor ao próximo. Se intendemos que a caridade nos fortalece e nos devolve tudo em dobro, ai saberemos qual o real significado de nossa existência! Sou Grato a TIMI por me permitir poder ajudar meus semelhantes! Estou sempre a aprender com vocês. Gratidão Joana, Raquel, Theodore e a todos vocês que acreditam na TIMI e fazem uns pelos outros.🙏🙏🙏🙏🙏
+
+Fernando, [2026.12.21 15:17]
+Sempre
+
+Fernando, [2026.12.21 15:17]
+👏👏👏👏
+
+Fernando, [2026.12.21 15:17]
+💪👏👏👏💪💪💪💪👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d7d48d5a46c3b8199815d3ae6015cf144001f0c4038f79e5b36d07bf713250e.png)
+[Contexto 2](../../assets/originals/f7f36baed02caa21c5b12cf9eede49e85da33eaf5bf243086b743f901e3cee14.png)
+
+## Bloco 585
+
+[Imagem de contexto](../../assets/originals/8c0f0478ee5a55360a9f606ec453b3df8244848d576d5822316881296518a605.png)
+
+```text
+PLK2, [2026.12.21 15:10]
+[ Foto ]
+
+António, [2026.12.21 15:11]
+boa tarde
+
+Fátima Pires, [2026.12.21 15:16]
+[ Vídeo ]
+
+Fátima Pires, [2026.12.21 15:16]
+[ Vídeo ]
+
+Fernando, [2026.12.21 15:16]
+Obrigado a Joana, pelo carinho sempre disposto a nós! Saiba que pra mim esta é a melhor recompensa que recebo de todos! O respeito e carinho é o contributo para que minha energia e vontade de os ajudar nunca cesse! Acredito que seres humanos melhores só podem ser moldados com igualdade, respeito, atenção e muita divisão de amor ao próximo. Se intendemos que a caridade nos fortalece e nos devolve tudo em dobro, ai saberemos qual o real significado de nossa existência! Sou Grato a TIMI por me permitir poder ajudar meus semelhantes! Estou sempre a aprender com vocês. Gratidão Joana, Raquel, Theodore e a todos vocês que acreditam na TIMI e fazem uns pelos outros.🙏🙏🙏🙏🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f7f36baed02caa21c5b12cf9eede49e85da33eaf5bf243086b743f901e3cee14.png)
+[Contexto 2](../../assets/originals/8c0f0478ee5a55360a9f606ec453b3df8244848d576d5822316881296518a605.png)
+
