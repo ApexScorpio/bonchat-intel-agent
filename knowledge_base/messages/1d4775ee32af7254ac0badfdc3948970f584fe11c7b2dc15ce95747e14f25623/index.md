@@ -7444,3 +7444,131 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/87d11fe41bfd1b89df4c9900c13c0a4c86f8a86e010fc89c4773adc4591f84ab.png)
 [Contexto 9](../../assets/originals/0f85d5f3e612763cdac055f7e3655ec79a8617fecaa8d5ebf286dc777cae3f77.png)
 
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/2a6793e1157c17751a4f13cceb31f2b3874608ba1d0c230d0bbe8734994bb7b6.png)
+
+```text
+Aline, [2026.12.20 13:15]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:18]
+Todos os parceiros e respetivos convidados receberam uma lembrança exclusiva, preparada e personalizada por mim, com palavras de incentivo, motivação e carinho. ❤️
+
+Cada detalhe foi pensado com muito cuidado, porque acredito que são os pequenos gestos que tornam os momentos especiais e ficam na memória de quem os recebe.
+
+Quero deixar um agradecimento especial ao Theodore pela oportunidade de conseguir reunir quase toda a equipa, fortalecer os nossos laços e, acima de tudo, dar a conhecer a nossa TIMI a tantas pessoas novas.
+
+Foi uma oportunidade de mostrar quem somos, aquilo que estamos a construir e as portas que podemos abrir juntos.
+
+Obrigada pela confiança e pela oportunidade de fazer parte destes momentos! 💚🖤💛
+
+Aline, [2026.12.20 13:19]
+[ Foto ]
+
+Aline, [2026.12.20 13:19]
+[ Foto ]
+
+TIMI, [2026.12.20 13:21]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:21]
+👏👏👏Em apenas 5 meses, convidou diretamente 8 parceiros, mas a equipa cresceu até quase 270 pessoas! Como é que ele conseguiu?
+
+🚀🚀🚀O que realmente vale a pena aprender não é apenas o crescimento do número de membros da equipa, mas sim a sua forma de pensar e os métodos que utiliza para ajudar os parceiros a crescer.
+
+🔥🔥🔥Esperamos que todos vejam com atenção esta partilha; talvez encontrem nela uma direção de desenvolvimento de equipa adequada para vocês!
+
+TIMI, [2026.12.20 13:28]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:28]
+🔔A escolha de uma pessoa pode tornar-se o ponto de partida para o crescimento de uma equipa?
+
+🔥Desde o primeiro passo, passando pela definição de objetivos de longo prazo, até ao desenvolvimento profissional em diferentes fases, este parceiro partilhou as suas experiências e reflexões.
+
+📌Sugerimos que vejam este vídeo com paciência; acreditamos que as experiências partilhadas vos poderão trazer novas inspirações e ajudar-vos a planear o futuro com mais clareza!
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.20 13:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2843c1bfb2b5169abd8ccf3d67b6b1f50ced5d06a8eb74ab23607248b9b9a9c3.png)
+[Contexto 2](../../assets/originals/595d13cbd022f0329f5facd145bd502b8b58373f9d6c47df09e2837eb257f0d3.png)
+[Contexto 3](../../assets/originals/3ca2331af9791a06866073e57cc9c08a30770a8e04e15d203f073a78fed2e7eb.png)
+[Contexto 4](../../assets/originals/07257a3cb386ad0e148ea5bd48d71ddcf51a1bbd0987975f8abb1446f1d5f0c8.png)
+[Contexto 5](../../assets/originals/b49274367ba8f492f6601045c92989d465f8472532950b31934d0300b6d3f734.png)
+[Contexto 6](../../assets/originals/62c103e1ba7d37d89d7b7614e3585eb50a0028a2bb66985e9801fa272e739fc1.png)
+[Contexto 7](../../assets/originals/1f67b7570fb04fc9e6bc774480f0043faf0220ca1dd2c1eb89313012eb0028ea.png)
+[Contexto 8](../../assets/originals/2a6793e1157c17751a4f13cceb31f2b3874608ba1d0c230d0bbe8734994bb7b6.png)
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/5b2c0bdf0d47a3bcf6da5162aecd85c79bea3ed081c933dc0f0ec5e8ed538e01.png)
+
+```text
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:14]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:15]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:15]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:15]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:15]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:15]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:18]
+Todos os parceiros e respetivos convidados receberam uma lembrança exclusiva, preparada e personalizada por mim, com palavras de incentivo, motivação e carinho. ❤️
+
+Cada detalhe foi pensado com muito cuidado, porque acredito que são os pequenos gestos que tornam os momentos especiais e ficam na memória de quem os recebe.
+
+Quero deixar um agradecimento especial ao Theodore pela oportunidade de conseguir reunir quase toda a equipa, fortalecer os nossos laços e, acima de tudo, dar a conhecer a nossa TIMI a tantas pessoas novas.
+
+Foi uma oportunidade de mostrar quem somos, aquilo que estamos a construir e as portas que podemos abrir juntos.
+
+Obrigada pela confiança e pela oportunidade de fazer parte destes momentos! 💚🖤💛
+
+Aline, [2026.12.20 13:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a6793e1157c17751a4f13cceb31f2b3874608ba1d0c230d0bbe8734994bb7b6.png)
+[Contexto 2](../../assets/originals/ed429216c521a7cdf164f3491641ed7a8185ad9f11654a922a9ac76ef768dd4d.png)
+[Contexto 3](../../assets/originals/19448605e330d293cebb5a038ca3621e583f163a4d052accc4032dbce9831c1b.png)
+[Contexto 4](../../assets/originals/1eb2366e9aa09e78448181c330c268e5801c8987ae4dee24cb57995705ce5698.png)
+[Contexto 5](../../assets/originals/63fd250b5da65074f7922a961619060b25b5f5ba24dbb38ecf8bc89b7ebefed4.png)
+[Contexto 6](../../assets/originals/b8abb6671fa958dd6cd0260fb64713e5a94d17f45986fe4326f5e09df95a7de0.png)
+[Contexto 7](../../assets/originals/7ad7b94c272ac981e99d9d932c18ae8f6d9b1c12885b1003d2e3973af1a19fe7.png)
+[Contexto 8](../../assets/originals/5b2c0bdf0d47a3bcf6da5162aecd85c79bea3ed081c933dc0f0ec5e8ed538e01.png)
+
