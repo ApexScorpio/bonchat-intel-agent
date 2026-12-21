@@ -2443,3 +2443,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2d2e215116524fcca6357d84e8c5475d1c105e07f544f9c529ae50902f969277.png)
 [Contexto 8](../../assets/originals/908c7765fd16c72d9a872cef29eb10e1f0e852c574e42da4613766b980326e5c.png)
 
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/c30a644d374d20b2465af64068cfac460a62b8c0e36fb251b32c69c29b4e89ed.png)
+
+```text
+António Gomes, [2026.12.20 12:51]
+[ Foto ]
+
+Infante, [2026.12.20 12:58]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.20 13:07]
+[ Foto ]
+
+Andrea Bispo, [2026.12.20 13:09]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.20 13:15]
+👏❤️🚲🎶💕👏👏💚🚲🎁
+Apoiamos o Gestor Theodore para conquistar o primeiro lugar de melhor Gestor do Ano!
+👏❤️🚲🎶💕👏👏💚🚲🎁
+
+Rosi Soares, [2026.12.20 13:20]
+[ Foto ]
+
+Rosi Soares, [2026.12.20 13:20]
+James Vick o melhor gestor 💟
+
+Dionisia, [2026.12.20 13:23]
+Apoiamos o Gestor Alexey para conquistar o prémio de Melhor Gestor do Ano, ele merece💪🏽
+
+Aan . k, [2026.12.20 13:23]
+[ Foto ]
+
+Joao Carvalho, [2026.12.20 13:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce73599889c6445c624e09c77bfba02b59c44820c2f655f7861ca4195b3d3392.png)
+[Contexto 2](../../assets/originals/8ddfa3642a1822a345e4ee8f7a0d6dca39a4a638672b8e289c7221bc37882591.png)
+[Contexto 3](../../assets/originals/5a26a55c28231864452dabc490a6e4cf35e23b8ed50f3a30b6e4f819532d5918.png)
+[Contexto 4](../../assets/originals/503a82e0ee1a1f8546d96ef0bf3041eebd056d8b7f65dabe66ed818ed51531ad.png)
+[Contexto 5](../../assets/originals/e7e943e6436bf0c2bb38e742d6ed330cc3a66457d2dbf6fb7624e60d4ce1dcc4.png)
+[Contexto 6](../../assets/originals/c34c144a629c7e3c15547ec04255307583323c719ec0fb66b18dd4d80bef1b96.png)
+[Contexto 7](../../assets/originals/ffa313fd03212f933547316397f5f7431a0ecf005a10c326be354ffca46d3adc.png)
+[Contexto 8](../../assets/originals/c30a644d374d20b2465af64068cfac460a62b8c0e36fb251b32c69c29b4e89ed.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/53e6153d6403c4fa3f17a59753be1b198915da039634dd24085384346e0e8d0b.png)
+
+```text
+Gustavo Santos, [2026.12.20 12:35]
+[ Foto ]
+
+Gustavo Santos, [2026.12.20 12:35]
+Hoje fiz meu primeiro investimento na timi MALL
+
+TIMI Mall — Administrador, [2026.12.20 12:35]
+123456
+
+Jeremias, [2026.12.20 12:36]
+Boa tarde 
+Como faço pra comprar um pacote de boas vindas
+
+Anaísa Diogo, [2026.12.20 12:36]
+Obrigada 🙏🏽
+
+TIMI Mall — Administrador, [2026.12.20 12:37]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 12:37]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+
+Paula Nunes, [2026.12.20 12:38]
+[ Foto ]
+
+António Gomes, [2026.12.20 12:51]
+[ Foto ]
+
+Infante, [2026.12.20 12:58]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.20 13:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83df77ddc4cb597d3e7ed6f6b9f1faa7e8e25c6adeee96436e0284885096503b.png)
+[Contexto 2](../../assets/originals/ba6f64269d457d07cd0fdf1a3789a77bf308c8e66f55d036d8b610bd7529ae46.png)
+[Contexto 3](../../assets/originals/5276e98bf85d3df4e5667837095e9eec69a968c07aa712ceb86d1672fb0e2027.png)
+[Contexto 4](../../assets/originals/ed16a6e7b530eb4baea77db6b80f1f9c4b4609cd4fc07fd5f8f098af442a4c85.png)
+[Contexto 5](../../assets/originals/bea5ed6bf99ed098ffa4249b37715200949caf6dd1d68a1900ccecfc86339281.png)
+[Contexto 6](../../assets/originals/d09f30b1ccaf6bc989ae834e8f08651e87bb4a57668bbb72af582d824b2b659d.png)
+[Contexto 7](../../assets/originals/759fc6b6762bfda7563c239d95545e3316638b1f622c1c21952787a7501c42b3.png)
+[Contexto 8](../../assets/originals/53e6153d6403c4fa3f17a59753be1b198915da039634dd24085384346e0e8d0b.png)
+
