@@ -9444,3 +9444,126 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/e312dafb754ca912cc08806c9c88a309a00f92304ecfa023841dda90a87d742b.png)
 [Contexto 2](../../assets/originals/2af1e703ac969f3f41cc8db95a738906b2ce001e7d0351cb971eabf6026bb91b.png)
 
+## Bloco 403
+
+[Imagem de contexto](../../assets/originals/b6098ee8cfe9bce383985957376a6dfa988572697ba3ca787101eaa0dec9275a.png)
+
+```text
+Andrade, [2026.12.21 16:14]
+[ Foto ]
+
+marva, [2026.12.21 16:14]
+0.56
+
+Alessandra, [2026.12.21 16:14]
+0,46
+
+ingred, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b94094af176329b7b2b4960acc16f1017fc88de4f1c18e35e2fdc036db8f63a.png)
+[Contexto 2](../../assets/originals/b6098ee8cfe9bce383985957376a6dfa988572697ba3ca787101eaa0dec9275a.png)
+
+## Bloco 404
+
+[Imagem de contexto](../../assets/originals/e5678aeaa0f682fa6d79a2b5fd3290c63edcbab28db17a88ff78504ad74a47b8.png)
+
+```text
+Andrade, [2026.12.21 16:14]
+[ Foto ]
+
+marva, [2026.12.21 16:14]
+0.56
+
+Alessandra, [2026.12.21 16:14]
+0,46
+
+ingred, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6098ee8cfe9bce383985957376a6dfa988572697ba3ca787101eaa0dec9275a.png)
+[Contexto 2](../../assets/originals/e5678aeaa0f682fa6d79a2b5fd3290c63edcbab28db17a88ff78504ad74a47b8.png)
+
+## Bloco 405
+
+[Imagem de contexto](../../assets/originals/be19362c783d0e78dbc91c7eea3114f249c1bc376ed41615d8ded85d3af64416.png)
+
+```text
+pereira, [2026.12.21 16:13]
+[ Foto ]
+
+Andrade, [2026.12.21 16:14]
+[ Foto ]
+
+marva, [2026.12.21 16:14]
+0.56
+
+Alessandra, [2026.12.21 16:14]
+0,46
+
+ingred, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e5678aeaa0f682fa6d79a2b5fd3290c63edcbab28db17a88ff78504ad74a47b8.png)
+[Contexto 2](../../assets/originals/be19362c783d0e78dbc91c7eea3114f249c1bc376ed41615d8ded85d3af64416.png)
+
+## Bloco 406
+
+[Imagem de contexto](../../assets/originals/ac2ead8f8bd36a5ed9da5a408ef3b56bd269205e563c8f93600f8de246cc8b6d.png)
+
+```text
+pereira, [2026.12.21 16:13]
+[ Foto ]
+
+Andrade, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/be19362c783d0e78dbc91c7eea3114f249c1bc376ed41615d8ded85d3af64416.png)
+[Contexto 2](../../assets/originals/ac2ead8f8bd36a5ed9da5a408ef3b56bd269205e563c8f93600f8de246cc8b6d.png)
+
+## Bloco 407
+
+[Imagem de contexto](../../assets/originals/3a96e96c4f45683fc9b9c6ca3aaaa373be15713450a85737d2f7dba8ba2eaa85.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.21 16:13]
+[ Foto ]
+
+pereira, [2026.12.21 16:13]
+[ Foto ]
+
+Andrade, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d2a75ace3f8e3709905a1a8f24dfa26f9f520151c21bd17fadb81cc709d3ca1f.png)
+[Contexto 2](../../assets/originals/3a96e96c4f45683fc9b9c6ca3aaaa373be15713450a85737d2f7dba8ba2eaa85.png)
+
+## Bloco 408
+
+[Imagem de contexto](../../assets/originals/a3e159f4599760b1bec2e7d375fd9276d70dcf16029b4eee78815fe202ec8d7a.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.21 16:13]
+[ Foto ]
+
+pereira, [2026.12.21 16:13]
+[ Foto ]
+
+Andrade, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b65aba3aaf3a054494a7ae5ebaf549b34179611a0b03ca84b0ce101355328c2d.png)
+[Contexto 2](../../assets/originals/a3e159f4599760b1bec2e7d375fd9276d70dcf16029b4eee78815fe202ec8d7a.png)
+
