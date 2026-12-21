@@ -9038,3 +9038,216 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/a104d7035784db23647fdc3b654b291fdebc982b60a246921aa8fb05277cdb16.png)
 [Contexto 2](../../assets/originals/c55473f972d9d877ae53046de055cfb251bf64e3089d4243cc5053b0c4571ab3.png)
 
+## Bloco 389
+
+[Imagem de contexto](../../assets/originals/6d354403c4fdb4fe0a74a4fc1c529055b4cca4e91afaf1cd3f2ba8522337f71b.png)
+
+```text
+val, [2026.12.21 16:14]
+1.08
+Obrigada
+
+amaralguiamaral@gmail.com, [2026.12.21 16:14]
+0,68
+
+Ana pimpão, [2026.12.21 16:14]
+0.4
+
+marinho, [2026.12.21 16:14]
+[ Foto ]
+
+João Morrão, [2026.12.21 16:14]
+0.01
+
+almada, [2026.12.21 16:14]
+0.10
+
+Elias, [2026.12.21 16:14]
+1.1🚀🚀🚀🥂🥂
+
+Meire, [2026.12.21 16:14]
+1.45 obrigadaaaaa
+
+pereira, [2026.12.21 16:14]
+Obrigada
+
+Erick, [2026.12.21 16:14]
+0.7
+
+Iulian ghet, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c55473f972d9d877ae53046de055cfb251bf64e3089d4243cc5053b0c4571ab3.png)
+[Contexto 2](../../assets/originals/6d354403c4fdb4fe0a74a4fc1c529055b4cca4e91afaf1cd3f2ba8522337f71b.png)
+
+## Bloco 390
+
+[Imagem de contexto](../../assets/originals/c0b1e68b49d154419919c83ef9ce3a2e805e503353e012aacbeb3dc261aa74de.png)
+
+```text
+Lucília, [2026.12.21 16:14]
+[ Foto ]
+
+val, [2026.12.21 16:14]
+1.08
+Obrigada
+
+amaralguiamaral@gmail.com, [2026.12.21 16:14]
+0,68
+
+Ana pimpão, [2026.12.21 16:14]
+0.4
+
+marinho, [2026.12.21 16:14]
+[ Foto ]
+
+João Morrão, [2026.12.21 16:14]
+0.01
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/148c98aa140bde17cf83030f9d41288443707ec94f3e69104589e174554c1c85.png)
+[Contexto 2](../../assets/originals/c0b1e68b49d154419919c83ef9ce3a2e805e503353e012aacbeb3dc261aa74de.png)
+
+## Bloco 391
+
+[Imagem de contexto](../../assets/originals/e41b5dcb4c45df8af01b967db3d11adb019240167f77f24c44df89d01233d147.png)
+
+```text
+Lucília, [2026.12.21 16:14]
+[ Foto ]
+
+val, [2026.12.21 16:14]
+1.08
+Obrigada
+
+amaralguiamaral@gmail.com, [2026.12.21 16:14]
+0,68
+
+Ana pimpão, [2026.12.21 16:14]
+0.4
+
+marinho, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c0b1e68b49d154419919c83ef9ce3a2e805e503353e012aacbeb3dc261aa74de.png)
+[Contexto 2](../../assets/originals/e41b5dcb4c45df8af01b967db3d11adb019240167f77f24c44df89d01233d147.png)
+
+## Bloco 392
+
+[Imagem de contexto](../../assets/originals/71d861319be80cbf9ee81eb9eca46be2f6acfa01bb1f3743216126fc6b8a678b.png)
+
+```text
+carlos, [2026.12.21 16:14]
+1,32
+
+Lucília, [2026.12.21 16:14]
+[ Foto ]
+
+val, [2026.12.21 16:14]
+1.08
+Obrigada
+
+amaralguiamaral@gmail.com, [2026.12.21 16:14]
+0,68
+
+Ana pimpão, [2026.12.21 16:14]
+0.4
+
+marinho, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e41b5dcb4c45df8af01b967db3d11adb019240167f77f24c44df89d01233d147.png)
+[Contexto 2](../../assets/originals/71d861319be80cbf9ee81eb9eca46be2f6acfa01bb1f3743216126fc6b8a678b.png)
+
+## Bloco 393
+
+[Imagem de contexto](../../assets/originals/d70c4e2cc8c227ee1d656dd79615000e8d91f6dd47949547c0c7bafc6e942a91.png)
+
+```text
+amaralguiamaral@gmail.com, [2026.12.21 16:14]
+[ Foto ]
+
+Galyna, [2026.12.21 16:14]
+0.42
+
+Joana, [2026.12.21 16:14]
+Obrigada 1,56
+
+carlos, [2026.12.21 16:14]
+1,32
+
+Lucília, [2026.12.21 16:14]
+[ Foto ]
+
+val, [2026.12.21 16:14]
+1.08
+Obrigada
+
+amaralguiamaral@gmail.com, [2026.12.21 16:14]
+0,68
+
+Ana pimpão, [2026.12.21 16:14]
+0.4
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/71d861319be80cbf9ee81eb9eca46be2f6acfa01bb1f3743216126fc6b8a678b.png)
+[Contexto 2](../../assets/originals/d70c4e2cc8c227ee1d656dd79615000e8d91f6dd47949547c0c7bafc6e942a91.png)
+
+## Bloco 394
+
+[Imagem de contexto](../../assets/originals/3bebb32b81fa613270b82339424c2b203361834951da279aceacc0630e8574f6.png)
+
+```text
+amaralguiamaral@gmail.com, [2026.12.21 16:14]
+[ Foto ]
+
+Galyna, [2026.12.21 16:14]
+0.42
+
+Joana, [2026.12.21 16:14]
+Obrigada 1,56
+
+carlos, [2026.12.21 16:14]
+1,32
+
+Lucília, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d70c4e2cc8c227ee1d656dd79615000e8d91f6dd47949547c0c7bafc6e942a91.png)
+[Contexto 2](../../assets/originals/3bebb32b81fa613270b82339424c2b203361834951da279aceacc0630e8574f6.png)
+
+## Bloco 395
+
+[Imagem de contexto](../../assets/originals/932e5da10b043fea33818a10e4f390e2968c0e5f3bf21fa868a65f7ad0437847.png)
+
+```text
+amaralguiamaral@gmail.com, [2026.12.21 16:14]
+[ Foto ]
+
+Galyna, [2026.12.21 16:14]
+0.42
+
+Joana, [2026.12.21 16:14]
+Obrigada 1,56
+
+carlos, [2026.12.21 16:14]
+1,32
+
+Lucília, [2026.12.21 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3bebb32b81fa613270b82339424c2b203361834951da279aceacc0630e8574f6.png)
+[Contexto 2](../../assets/originals/932e5da10b043fea33818a10e4f390e2968c0e5f3bf21fa868a65f7ad0437847.png)
+
