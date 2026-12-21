@@ -1043,3 +1043,60 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/163727617bcf8ff0f571201c441d106be1e641b9e4a7b299a8c0d1f1e8397d0d.png)
 [Contexto 8](../../assets/originals/a6a56a44a863671897408b725b317f2497305a56fdfe311d92c0bf88a0b1fb5b.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/268454391aed9beef001c01ca36369421636320c65473a0795d3d962258f2777.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.20 20:34]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar amanhã ao meio-dia, às 12h00, para continuar a participar na compra. Ao mesmo tempo, pedimos a todos que tenham em atenção que amanhã é o último dia.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Keyte, [2026.12.20 20:34]
+Preciso de ajuda
+
+Vailavai, [2026.12.20 20:34]
+marque esses codigo e ok
+
+Keyte, [2026.12.20 20:40]
+Qual???
+
+Keyte, [2026.12.20 20:40]
+Já fiz
+
+Keyte, [2026.12.20 20:40]
+[ Foto ]
+
+isabelle, [2026.12.20 20:41]
+bonsoir a vous
+
+Keyte, [2026.12.20 20:41]
+Sempre diz senha errada ou contato errado
+
+maria quintinhas, [2026.12.20 20:44]
+[ Foto ]
+
+Vailavai, [2026.12.20 20:46]
+clique nesses olhinhos e veja se o numero dr telef esta correto e a senha depois ponha esses numeros porque sempre wue abrir a plataforma para entrar tem que digitar os numeros que aparecem ao seu lado direito
+
+Rafa, [2026.12.20 20:51]
+[ Foto ]
+
+Rafa, [2026.12.20 20:51]
+[ Foto ]
+
+Vailavai, [2026.12.20 20:51]
+Depois de verificar tudo clic ondiz digite a senha para abrir essa janelinha e poe o numero que lhe aparece so lado direito e abre
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6a56a44a863671897408b725b317f2497305a56fdfe311d92c0bf88a0b1fb5b.png)
+[Contexto 2](../../assets/originals/07e3d4be41f37e18cb536d91a4646197b97c0c9bd69cd0a7a6360290285d4fff.png)
+[Contexto 3](../../assets/originals/753fd9466653aa5492516ebaf8287a76713e71fb87bb965395ae365a827e8ef5.png)
+[Contexto 4](../../assets/originals/d879f0fd347c1c362fec6c167aab9718f17b4ea115288fbb72a47844966df2fb.png)
+[Contexto 5](../../assets/originals/9f5e6c9f8b2e9550894a085eb862502735eb558c18eaf2a0b261d249e1ed5fec.png)
+[Contexto 6](../../assets/originals/d7ba144720438621cd807ed636c5ff3132794e1d16817d46879bca083f1e34f7.png)
+[Contexto 7](../../assets/originals/4921186f1c26c32393538fd18bf548cb30208f2cf9d67bc91d92995c0606097d.png)
+[Contexto 8](../../assets/originals/268454391aed9beef001c01ca36369421636320c65473a0795d3d962258f2777.png)
+
