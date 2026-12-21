@@ -1251,3 +1251,59 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9fc01ee51bf4febba27dad9bfe506f3ccfb2cb0468ff21243c58797d6ed1d7ef.png)
 [Contexto 8](../../assets/originals/b88ff9e95f160e3dd5501439a9dd31a78a234a6bb57dc92a18ed264b357cde3e.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/3d8f4d3a9d87a0cd72380db8048e8c5f4543e2eba92c2f6dbbf8b9502bd9d565.png)
+
+```text
+Pedro, [2026.12.20 20:26]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 20:26]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 20:26]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 73% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+maria quintinhas, [2026.12.20 20:27]
+[ Foto ]
+
+maria quintinhas, [2026.12.20 20:27]
+ja fis o meu dever
+
+Anaísa Diogo, [2026.12.20 20:27]
+Obrigada pela ajuda.
+
+Milton, [2026.12.20 20:27]
+Não consigo comprar
+
+Milton, [2026.12.20 20:28]
+[ Foto ]
+
+Vailavai, [2026.12.20 20:28]
+por exemplo  An123D e o que quizer
+
+Anaísa Diogo, [2026.12.20 20:30]
+Coloquei a mesma palavra passe que uso na TIMi e já deu 🙏🏽
+
+Anaísa Diogo, [2026.12.20 20:30]
+[ Foto ]
+
+Anaísa Diogo, [2026.12.20 20:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49986bf105a5e910d2fdbcffdc612640c28e1e0c704c4be98f573cec04bef1e5.png)
+[Contexto 2](../../assets/originals/13b547dccac47601268860f4987e4be36ed140ccc23cdb7ac52bc9e6f9a3f355.png)
+[Contexto 3](../../assets/originals/c321a827fc92c7bb375ab6f7bc62867799bec6f6c3e03e5f6acf01d15f286722.png)
+[Contexto 4](../../assets/originals/44b1c5cea77bcf68540eca29e1418020ca69546ce60698a1f264d374ef3f2564.png)
+[Contexto 5](../../assets/originals/63d57fc99aa03bd76982ab0d5ed541a5d5f5084efc11101a1ec29c663dd387b4.png)
+[Contexto 6](../../assets/originals/fceb2588a98592fbbde6123cebeb45c4205e9908478bf8f28496c201e833eb7a.png)
+[Contexto 7](../../assets/originals/3c82986ce99ef3f3f60252e8dfa5a42ff37bec169aae2b40102b54ea2eccdab8.png)
+[Contexto 8](../../assets/originals/3d8f4d3a9d87a0cd72380db8048e8c5f4543e2eba92c2f6dbbf8b9502bd9d565.png)
+
