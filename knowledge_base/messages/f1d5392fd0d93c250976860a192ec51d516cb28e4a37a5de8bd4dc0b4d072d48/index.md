@@ -545,3 +545,77 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/aca6a8abb7557c04f611e0c2fa339ac5104af4b4753e9b96695c8992befec968.png)
 [Contexto 2](../../assets/originals/f98ac044b837cf6f0a63d3ddd5c2c07683977e56b1f2de9222b66c6480ec30b7.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/4a6db5f3d848e48ea27ec996d0b7a4e73e42e13883d02a6711792ad3cc83cc04.png)
+
+```text
+Lainam, [2026.12.21 10:16]
+[ Foto ]
+
+Ângelo, [2026.12.21 10:17]
+[ Foto ]
+
+Julia Lima, [2026.12.21 10:26]
+Olá
+
+gela, [2026.12.21 10:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f98ac044b837cf6f0a63d3ddd5c2c07683977e56b1f2de9222b66c6480ec30b7.png)
+[Contexto 2](../../assets/originals/4a6db5f3d848e48ea27ec996d0b7a4e73e42e13883d02a6711792ad3cc83cc04.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/79ca5e7edb17915c187afe0b00126c4d7809d6b70775f01f34daaeda87a2a67c.png)
+
+```text
+Lainam, [2026.12.21 10:16]
+[ Foto ]
+
+Ângelo, [2026.12.21 10:17]
+[ Foto ]
+
+Julia Lima, [2026.12.21 10:26]
+Olá
+
+gela, [2026.12.21 10:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04db016ccb3d7c68c89a753bbb4118708f9d7be33b2d7331bf0d112684c8a838.png)
+[Contexto 2](../../assets/originals/79ca5e7edb17915c187afe0b00126c4d7809d6b70775f01f34daaeda87a2a67c.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/26c81f1395201a2b3ef13907094811be98a292eb350ae8672c2f9ab9b0a48983.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 10:15]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 45 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+Lainam, [2026.12.21 10:16]
+[ Foto ]
+
+Ângelo, [2026.12.21 10:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79ca5e7edb17915c187afe0b00126c4d7809d6b70775f01f34daaeda87a2a67c.png)
+[Contexto 2](../../assets/originals/26c81f1395201a2b3ef13907094811be98a292eb350ae8672c2f9ab9b0a48983.png)
+
