@@ -20325,3 +20325,153 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/2eec5be03e4e8fa76b3261db64acc4ec32c9061044aecce25bf44599ef269013.png)
 [Contexto 2](../../assets/originals/82b2e0756d9a2bd267cd544da22c15479474ef2b7108f54e109e88542115ff4b.png)
 
+## Bloco 800
+
+[Imagem de contexto](../../assets/originals/ca73780c51c5a8a5669ac4695c3bbbb5ae6e310711dc3d1418445c555fe5d8b3.png)
+
+```text
+Ângelo, [2026.12.21 13:14]
+[ Foto ]
+
+Neguin, [2026.12.21 13:14]
+1.07
+obrigado timi
+
+marcia, [2026.12.21 13:15]
+821868
+
+Dinis, [2026.12.21 13:15]
+qual é o código
+
+Galyna, [2026.12.21 13:15]
+💯💯💯❤️❤️❤️
+
+Felipe Gomes, [2026.12.21 13:15]
+0.89 obrigado
+
+Ana pimpão, [2026.12.21 13:15]
+0.48
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9887371d85cb5869d101e6394c20753414ebf8c5915eab4ef874c5d0aa726746.png)
+[Contexto 2](../../assets/originals/ca73780c51c5a8a5669ac4695c3bbbb5ae6e310711dc3d1418445c555fe5d8b3.png)
+
+## Bloco 801
+
+[Imagem de contexto](../../assets/originals/b4257ef37d3227bd89b359e16f3bbc659fb3814ce7db5e68981995a4fa527b63.png)
+
+```text
+Filipe, [2026.12.21 13:14]
+[ Foto ]
+
+Ângelo, [2026.12.21 13:14]
+[ Foto ]
+
+Neguin, [2026.12.21 13:14]
+1.07
+obrigado timi
+
+marcia, [2026.12.21 13:15]
+821868
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca73780c51c5a8a5669ac4695c3bbbb5ae6e310711dc3d1418445c555fe5d8b3.png)
+[Contexto 2](../../assets/originals/b4257ef37d3227bd89b359e16f3bbc659fb3814ce7db5e68981995a4fa527b63.png)
+
+## Bloco 802
+
+[Imagem de contexto](../../assets/originals/9a15e252263eac49075bfac006c3b5b8c466a881bc9d10bba35b2a7fbdda72a1.png)
+
+```text
+Filipe, [2026.12.21 13:14]
+[ Foto ]
+
+Ângelo, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b4257ef37d3227bd89b359e16f3bbc659fb3814ce7db5e68981995a4fa527b63.png)
+[Contexto 2](../../assets/originals/9a15e252263eac49075bfac006c3b5b8c466a881bc9d10bba35b2a7fbdda72a1.png)
+
+## Bloco 803
+
+[Imagem de contexto](../../assets/originals/23e2be5bfc4f658d3e36b02481bcd529c43a8c22eb75ff2b8b766aba556575f0.png)
+
+```text
+Filipe, [2026.12.21 13:14]
+[ Foto ]
+
+Ângelo, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9a15e252263eac49075bfac006c3b5b8c466a881bc9d10bba35b2a7fbdda72a1.png)
+[Contexto 2](../../assets/originals/23e2be5bfc4f658d3e36b02481bcd529c43a8c22eb75ff2b8b766aba556575f0.png)
+
+## Bloco 804
+
+[Imagem de contexto](../../assets/originals/e841e1adbe15ca3f430d3f38b289fc8c1a6656f6419854a21bc5f68f3c31fefd.png)
+
+```text
+nunes, [2026.12.21 13:14]
+[ Foto ]
+
+Fábio, [2026.12.21 13:14]
+1.29🙏
+
+Filipe, [2026.12.21 13:14]
+[ Foto ]
+
+Ângelo, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/23e2be5bfc4f658d3e36b02481bcd529c43a8c22eb75ff2b8b766aba556575f0.png)
+[Contexto 2](../../assets/originals/e841e1adbe15ca3f430d3f38b289fc8c1a6656f6419854a21bc5f68f3c31fefd.png)
+
+## Bloco 805
+
+[Imagem de contexto](../../assets/originals/205f5db5fdb35dfb2dae95ec263aa24e7e26b86c5c2346d6fbdaa5c561bd1828.png)
+
+```text
+nunes, [2026.12.21 13:14]
+[ Foto ]
+
+Fábio, [2026.12.21 13:14]
+1.29🙏
+
+Filipe, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e841e1adbe15ca3f430d3f38b289fc8c1a6656f6419854a21bc5f68f3c31fefd.png)
+[Contexto 2](../../assets/originals/205f5db5fdb35dfb2dae95ec263aa24e7e26b86c5c2346d6fbdaa5c561bd1828.png)
+
+## Bloco 806
+
+[Imagem de contexto](../../assets/originals/f835a703bc72dee4fb9fc283176a6567a98562901b437779112a57460c28d92e.png)
+
+```text
+marylene, [2026.12.21 13:14]
+[ Foto ]
+
+nunes, [2026.12.21 13:14]
+[ Foto ]
+
+Fábio, [2026.12.21 13:14]
+1.29🙏
+
+Filipe, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/205f5db5fdb35dfb2dae95ec263aa24e7e26b86c5c2346d6fbdaa5c561bd1828.png)
+[Contexto 2](../../assets/originals/f835a703bc72dee4fb9fc283176a6567a98562901b437779112a57460c28d92e.png)
+
