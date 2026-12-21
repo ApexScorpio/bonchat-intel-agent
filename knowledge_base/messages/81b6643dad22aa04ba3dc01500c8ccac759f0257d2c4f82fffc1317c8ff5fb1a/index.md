@@ -5774,3 +5774,208 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/c21e9b7618be6de9e20bc5bfac9e77c77f2857db057e1582d679d67ba2aec913.png)
 [Contexto 2](../../assets/originals/54d6d64e0e06cd537ff16084756cfee7835f7195be9b23611ffc0db330e01070.png)
 
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/524baee2fe3a158faad066104f636364f51e3cc90aaa6e33f2df94520b96404b.png)
+
+```text
+carla, [2026.12.21 16:28]
+[ Foto ]
+
+MORETTO, [2026.12.21 16:28]
+Valeu TIMIIII
+
+Eduardo, [2026.12.21 16:28]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 16:28]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+PADRINHO, [2026.12.21 16:29]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+isac dantas, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/54d6d64e0e06cd537ff16084756cfee7835f7195be9b23611ffc0db330e01070.png)
+[Contexto 2](../../assets/originals/524baee2fe3a158faad066104f636364f51e3cc90aaa6e33f2df94520b96404b.png)
+
+## Bloco 256
+
+[Imagem de contexto](../../assets/originals/be0dfab17270dec67046a7fcd406b6f78721c4b7f742effab173caa329773709.png)
+
+```text
+carla, [2026.12.21 16:28]
+[ Foto ]
+
+MORETTO, [2026.12.21 16:28]
+Valeu TIMIIII
+
+Eduardo, [2026.12.21 16:28]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 16:28]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+PADRINHO, [2026.12.21 16:29]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/524baee2fe3a158faad066104f636364f51e3cc90aaa6e33f2df94520b96404b.png)
+[Contexto 2](../../assets/originals/be0dfab17270dec67046a7fcd406b6f78721c4b7f742effab173caa329773709.png)
+
+## Bloco 257
+
+[Imagem de contexto](../../assets/originals/ad6b93576c54cc57589f121d5988df7b178b5f6095fa8afca493ba452b01f639.png)
+
+```text
+Victor De Avila, [2026.12.21 16:28]
+[ Foto ]
+
+PADRINHO, [2026.12.21 16:28]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+carla, [2026.12.21 16:28]
+[ Foto ]
+
+MORETTO, [2026.12.21 16:28]
+Valeu TIMIIII
+
+Eduardo, [2026.12.21 16:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/be0dfab17270dec67046a7fcd406b6f78721c4b7f742effab173caa329773709.png)
+[Contexto 2](../../assets/originals/ad6b93576c54cc57589f121d5988df7b178b5f6095fa8afca493ba452b01f639.png)
+
+## Bloco 258
+
+[Imagem de contexto](../../assets/originals/7ab3bb4b6acbf57ecd557399d8ceecdc5e72f2c46521ace8c62f831ea6223080.png)
+
+```text
+Victor De Avila, [2026.12.21 16:28]
+[ Foto ]
+
+PADRINHO, [2026.12.21 16:28]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+carla, [2026.12.21 16:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad6b93576c54cc57589f121d5988df7b178b5f6095fa8afca493ba452b01f639.png)
+[Contexto 2](../../assets/originals/7ab3bb4b6acbf57ecd557399d8ceecdc5e72f2c46521ace8c62f831ea6223080.png)
+
+## Bloco 259
+
+[Imagem de contexto](../../assets/originals/84835dd3b896db2ad191af633c849ad4be8660bb61c1c8296b0efcce3419c13d.png)
+
+```text
+Victor De Avila, [2026.12.21 16:28]
+[ Foto ]
+
+PADRINHO, [2026.12.21 16:28]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+carla, [2026.12.21 16:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ab3bb4b6acbf57ecd557399d8ceecdc5e72f2c46521ace8c62f831ea6223080.png)
+[Contexto 2](../../assets/originals/84835dd3b896db2ad191af633c849ad4be8660bb61c1c8296b0efcce3419c13d.png)
+
+## Bloco 260
+
+[Imagem de contexto](../../assets/originals/765a24375f32c7412066a0494f6296f47442d1bd478d49573770de930acedfd9.png)
+
+```text
+Victor De Avila, [2026.12.21 16:28]
+[ Foto ]
+
+PADRINHO, [2026.12.21 16:28]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+carla, [2026.12.21 16:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/84835dd3b896db2ad191af633c849ad4be8660bb61c1c8296b0efcce3419c13d.png)
+[Contexto 2](../../assets/originals/765a24375f32c7412066a0494f6296f47442d1bd478d49573770de930acedfd9.png)
+
+## Bloco 261
+
+[Imagem de contexto](../../assets/originals/5a079a3617640ecd819fc2426be088a79668757e28875ad387e21961915564ed.png)
+
+```text
+Eduardo, [2026.12.21 16:27]
+[ Foto ]
+
+Victor De Avila, [2026.12.21 16:28]
+[ Foto ]
+
+PADRINHO, [2026.12.21 16:28]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/765a24375f32c7412066a0494f6296f47442d1bd478d49573770de930acedfd9.png)
+[Contexto 2](../../assets/originals/5a079a3617640ecd819fc2426be088a79668757e28875ad387e21961915564ed.png)
+
+## Bloco 262
+
+[Imagem de contexto](../../assets/originals/5f8aaebb2e7af00ac5b45cbf9efe26753d8996bc22884955e53273ab45e8a69e.png)
+
+```text
+Eduardo, [2026.12.21 16:27]
+[ Foto ]
+
+Victor De Avila, [2026.12.21 16:28]
+[ Foto ]
+
+PADRINHO, [2026.12.21 16:28]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a079a3617640ecd819fc2426be088a79668757e28875ad387e21961915564ed.png)
+[Contexto 2](../../assets/originals/5f8aaebb2e7af00ac5b45cbf9efe26753d8996bc22884955e53273ab45e8a69e.png)
+
