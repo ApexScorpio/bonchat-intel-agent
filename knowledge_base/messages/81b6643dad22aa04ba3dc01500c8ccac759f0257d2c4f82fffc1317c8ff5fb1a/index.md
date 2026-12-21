@@ -13410,3 +13410,185 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/8476acb132692e89db5b7fa07c86535913540bb2745bece9e82c81331fa5b6c6.png)
 [Contexto 2](../../assets/originals/25dc89d00409c45c1326a992c18d89ec1c4154af722dc6acad25e32137879175.png)
 
+## Bloco 548
+
+[Imagem de contexto](../../assets/originals/fbf62bbbd056c5741758aa7a33108a55639ade11d26986817a9f94de78ae5c96.png)
+
+```text
+Mateus, [2026.12.21 15:41]
+olá pessoal ontem recrutei com sucesso 2 novos parceiros com equipamentos T5 e T4 que me deu a oportunidade de ser promovida agente de Nível 1 e o meu rentimento de ontem e o premio de agente e elite SS foi de 1620 dolares, obrigada Timi e ao meu gestor Alexey por ainda ter me dado um bonus extra de 100 dolares ao parceiro Zenildo e Anabela que ontem deu uma ajuda indispensável na compra
+
+Sérgio, [2026.12.21 15:50]
+[ Foto ]
+
+Sérgio, [2026.12.21 15:50]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+sergio, [2026.12.21 15:50]
+Obrigado james vick por ter proporcionado um almoço para partilha com outros futuros membros da Timi 🙏🏽
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d78da3262d498a39551db3306b697fb967862b546d38343ab669838e8674efc3.png)
+[Contexto 2](../../assets/originals/fbf62bbbd056c5741758aa7a33108a55639ade11d26986817a9f94de78ae5c96.png)
+
+## Bloco 549
+
+[Imagem de contexto](../../assets/originals/bc2608d1cde0e4efb29267c4f47af10f882bd63613605a462618f07026284d06.png)
+
+```text
+TIMI--NO.08, [2026.12.21 15:41]
+Bem-vindos todas as noites às 19h30 para explorarmos juntos mais conteúdos interessantes sobre a TIMI Na minha live podes aprender técnicas para aumentar os rendimentos e também ficar a par de todas as novidades da TIMI
+
+📌 Horário da live 21 de dezembro de 2026 (segunda-feira) 19h30 - 20h30
+
+Link da live https://www.youtube.com/live/vebNPWWjRbM?is=EybaxiFGAprhBQmW
+
+Link da página principal https://www.youtube.com/@timisharinginstrucoes
+
+Mateus, [2026.12.21 15:41]
+olá pessoal ontem recrutei com sucesso 2 novos parceiros com equipamentos T5 e T4 que me deu a oportunidade de ser promovida agente de Nível 1 e o meu rentimento de ontem e o premio de agente e elite SS foi de 1620 dolares, obrigada Timi e ao meu gestor Alexey por ainda ter me dado um bonus extra de 100 dolares ao parceiro Zenildo e Anabela que ontem deu uma ajuda indispensável na compra
+
+Sérgio, [2026.12.21 15:50]
+[ Foto ]
+
+Sérgio, [2026.12.21 15:50]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b17ff129fc6c8351a98027ea329fb3dc40b949ea072dc31a7a8ddb67bce8f4a9.png)
+[Contexto 2](../../assets/originals/bc2608d1cde0e4efb29267c4f47af10f882bd63613605a462618f07026284d06.png)
+
+## Bloco 550
+
+[Imagem de contexto](../../assets/originals/0551c622c28a524ad015e3caf95bc97a5504ebcff482d46a862ad7f2c87a1c75.png)
+
+```text
+TIMI--NO.08, [2026.12.21 15:41]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 15:41]
+Bem-vindos todas as noites às 19h30 para explorarmos juntos mais conteúdos interessantes sobre a TIMI Na minha live podes aprender técnicas para aumentar os rendimentos e também ficar a par de todas as novidades da TIMI
+
+📌 Horário da live 21 de dezembro de 2026 (segunda-feira) 19h30 - 20h30
+
+Link da live https://www.youtube.com/live/vebNPWWjRbM?is=EybaxiFGAprhBQmW
+
+Link da página principal https://www.youtube.com/@timisharinginstrucoes
+
+Mateus, [2026.12.21 15:41]
+olá pessoal ontem recrutei com sucesso 2 novos parceiros com equipamentos T5 e T4 que me deu a oportunidade de ser promovida agente de Nível 1 e o meu rentimento de ontem e o premio de agente e elite SS foi de 1620 dolares, obrigada Timi e ao meu gestor Alexey por ainda ter me dado um bonus extra de 100 dolares ao parceiro Zenildo e Anabela que ontem deu uma ajuda indispensável na compra
+
+Sérgio, [2026.12.21 15:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc2608d1cde0e4efb29267c4f47af10f882bd63613605a462618f07026284d06.png)
+[Contexto 2](../../assets/originals/0551c622c28a524ad015e3caf95bc97a5504ebcff482d46a862ad7f2c87a1c75.png)
+
+## Bloco 551
+
+[Imagem de contexto](../../assets/originals/ecc839a959ae804d08f8f7534c2af084151c512bc1c5fff32be275ba51c86feb.png)
+
+```text
+TIMI--NO.08, [2026.12.21 15:41]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 15:41]
+Bem-vindos todas as noites às 19h30 para explorarmos juntos mais conteúdos interessantes sobre a TIMI Na minha live podes aprender técnicas para aumentar os rendimentos e também ficar a par de todas as novidades da TIMI
+
+📌 Horário da live 21 de dezembro de 2026 (segunda-feira) 19h30 - 20h30
+
+Link da live https://www.youtube.com/live/vebNPWWjRbM?is=EybaxiFGAprhBQmW
+
+Link da página principal https://www.youtube.com/@timisharinginstrucoes
+
+Mateus, [2026.12.21 15:41]
+olá pessoal ontem recrutei com sucesso 2 novos parceiros com equipamentos T5 e T4 que me deu a oportunidade de ser promovida agente de Nível 1 e o meu rentimento de ontem e o premio de agente e elite SS foi de 1620 dolares, obrigada Timi e ao meu gestor Alexey por ainda ter me dado um bonus extra de 100 dolares ao parceiro Zenildo e Anabela que ontem deu uma ajuda indispensável na compra
+
+Sérgio, [2026.12.21 15:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0551c622c28a524ad015e3caf95bc97a5504ebcff482d46a862ad7f2c87a1c75.png)
+[Contexto 2](../../assets/originals/ecc839a959ae804d08f8f7534c2af084151c512bc1c5fff32be275ba51c86feb.png)
+
+## Bloco 552
+
+[Imagem de contexto](../../assets/originals/21d2ba9fe81ca95e18e0e6b42c1adc0c1a79a41245376683289a0d84feb88d62.png)
+
+```text
+miss, [2026.12.21 15:40]
+Pretendo à noite ajudar outro membro meu a comprar mais um pacote de boas-vindas
+
+TIMI--NO.08, [2026.12.21 15:41]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 15:41]
+Bem-vindos todas as noites às 19h30 para explorarmos juntos mais conteúdos interessantes sobre a TIMI Na minha live podes aprender técnicas para aumentar os rendimentos e também ficar a par de todas as novidades da TIMI
+
+📌 Horário da live 21 de dezembro de 2026 (segunda-feira) 19h30 - 20h30
+
+Link da live https://www.youtube.com/live/vebNPWWjRbM?is=EybaxiFGAprhBQmW
+
+Link da página principal https://www.youtube.com/@timisharinginstrucoes
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ecc839a959ae804d08f8f7534c2af084151c512bc1c5fff32be275ba51c86feb.png)
+[Contexto 2](../../assets/originals/21d2ba9fe81ca95e18e0e6b42c1adc0c1a79a41245376683289a0d84feb88d62.png)
+
+## Bloco 553
+
+[Imagem de contexto](../../assets/originals/303c23af52b2a8a5e601841037bcad4f96460b65ed7a21b367d6c20b7f470565.png)
+
+```text
+Olivia, [2026.12.21 15:36]
+[ Foto ]
+
+miss, [2026.12.21 15:40]
+Pretendo à noite ajudar outro membro meu a comprar mais um pacote de boas-vindas
+
+TIMI--NO.08, [2026.12.21 15:41]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 15:41]
+Bem-vindos todas as noites às 19h30 para explorarmos juntos mais conteúdos interessantes sobre a TIMI Na minha live podes aprender técnicas para aumentar os rendimentos e também ficar a par de todas as novidades da TIMI
+
+📌 Horário da live 21 de dezembro de 2026 (segunda-feira) 19h30 - 20h30
+
+Link da live https://www.youtube.com/live/vebNPWWjRbM?is=EybaxiFGAprhBQmW
+
+Link da página principal https://www.youtube.com/@timisharinginstrucoes
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93ba85615982e7f25825c9c39f89cd65ccf53397af77aa465b0ab4e9e86ba3af.png)
+[Contexto 2](../../assets/originals/303c23af52b2a8a5e601841037bcad4f96460b65ed7a21b367d6c20b7f470565.png)
+
+## Bloco 554
+
+[Imagem de contexto](../../assets/originals/66a507e6f697a87a7e79ae25695adbe17db5a134f747c33ec6b621a39bb04a36.png)
+
+```text
+Olivia, [2026.12.21 15:36]
+[ Foto ]
+
+miss, [2026.12.21 15:40]
+Pretendo à noite ajudar outro membro meu a comprar mais um pacote de boas-vindas
+
+TIMI--NO.08, [2026.12.21 15:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/303c23af52b2a8a5e601841037bcad4f96460b65ed7a21b367d6c20b7f470565.png)
+[Contexto 2](../../assets/originals/66a507e6f697a87a7e79ae25695adbe17db5a134f747c33ec6b621a39bb04a36.png)
+
