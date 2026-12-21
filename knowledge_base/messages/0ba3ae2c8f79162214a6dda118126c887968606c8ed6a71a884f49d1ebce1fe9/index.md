@@ -23542,3 +23542,230 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/499979218347b5b86815ee10177091a5cba0e70f0bcb0f730e48a54f1b03dc85.png)
 [Contexto 2](../../assets/originals/91136e29c39d32b3cb31b05b6c70d0c19e6c94f125973e287d3bfe8279743ed0.png)
 
+## Bloco 894
+
+[Imagem de contexto](../../assets/originals/3d958124a5ee11f315ae71c9fa7fb79c37ec7ca5108c17f4f211504f8087d978.png)
+
+```text
+mariocosta, [2026.12.21 13:09]
+[ Foto ]
+
+Ester Nunes, [2026.12.21 13:09]
+sim
+
+Luiza, [2026.12.21 13:09]
+sim
+
+Luciana, [2026.12.21 13:09]
+Sim
+
+Ana María, [2026.12.21 13:09]
+sim
+
+Lara Carmo, [2026.12.21 13:09]
+Sim
+
+David, [2026.12.21 13:09]
+sim
+
+timiser, [2026.12.21 13:09]
+sim
+
+Wellington, [2026.12.21 13:09]
+sim
+
+Braz, [2026.12.21 13:09]
+sim
+
+Junior, [2026.12.21 13:09]
+sim
+
+costa, [2026.12.21 13:09]
+boa tarde
+
+Paulinha, [2026.12.21 13:09]
+sim
+
+mariocosta, [2026.12.21 13:09]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91136e29c39d32b3cb31b05b6c70d0c19e6c94f125973e287d3bfe8279743ed0.png)
+[Contexto 2](../../assets/originals/3d958124a5ee11f315ae71c9fa7fb79c37ec7ca5108c17f4f211504f8087d978.png)
+
+## Bloco 895
+
+[Imagem de contexto](../../assets/originals/6cbf49f48206b0d46717bec21dc9262acc8878f81d4432712c29c8b74e8f23d1.png)
+
+```text
+Araújo, [2026.12.21 13:09]
+sim
+
+mariocosta, [2026.12.21 13:09]
+[ Foto ]
+
+Ester Nunes, [2026.12.21 13:09]
+sim
+
+Luiza, [2026.12.21 13:09]
+sim
+
+Luciana, [2026.12.21 13:09]
+Sim
+
+Ana María, [2026.12.21 13:09]
+sim
+
+Lara Carmo, [2026.12.21 13:09]
+Sim
+
+David, [2026.12.21 13:09]
+sim
+
+timiser, [2026.12.21 13:09]
+sim
+
+Wellington, [2026.12.21 13:09]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d958124a5ee11f315ae71c9fa7fb79c37ec7ca5108c17f4f211504f8087d978.png)
+[Contexto 2](../../assets/originals/6cbf49f48206b0d46717bec21dc9262acc8878f81d4432712c29c8b74e8f23d1.png)
+
+## Bloco 896
+
+[Imagem de contexto](../../assets/originals/582931b3ece4d26efda642261115012f8ac10d26b21377739c7d6327c2865760.png)
+
+```text
+Rita, [2026.12.21 13:09]
+sim
+
+CardosoPT, [2026.12.21 13:09]
+Claro que sim!
+
+Mary B., [2026.12.21 13:09]
+sim
+
+elizangela luz, [2026.12.21 13:09]
+Sim
+
+buba, [2026.12.21 13:09]
+sim
+
+Araújo, [2026.12.21 13:09]
+sim
+
+mariocosta, [2026.12.21 13:09]
+[ Foto ]
+
+Ester Nunes, [2026.12.21 13:09]
+sim
+
+Luiza, [2026.12.21 13:09]
+sim
+
+Luciana, [2026.12.21 13:09]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6cbf49f48206b0d46717bec21dc9262acc8878f81d4432712c29c8b74e8f23d1.png)
+[Contexto 2](../../assets/originals/582931b3ece4d26efda642261115012f8ac10d26b21377739c7d6327c2865760.png)
+
+## Bloco 897
+
+[Imagem de contexto](../../assets/originals/22ccfbfeb03548d63593373ceccb25658b34efa54f4f6bdfa3282ad7e58ddf6c.png)
+
+```text
+Pedrosuker, [2026.12.21 13:09]
+estou a trabalhar para isso
+
+Silva, [2026.12.21 13:09]
+dim
+
+Edgar, [2026.12.21 13:09]
+sim
+
+Ray, [2026.12.21 13:09]
+sim
+
+Rita, [2026.12.21 13:09]
+sim
+
+CardosoPT, [2026.12.21 13:09]
+Claro que sim!
+
+Mary B., [2026.12.21 13:09]
+sim
+
+elizangela luz, [2026.12.21 13:09]
+Sim
+
+buba, [2026.12.21 13:09]
+sim
+
+Araújo, [2026.12.21 13:09]
+sim
+
+mariocosta, [2026.12.21 13:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/582931b3ece4d26efda642261115012f8ac10d26b21377739c7d6327c2865760.png)
+[Contexto 2](../../assets/originals/22ccfbfeb03548d63593373ceccb25658b34efa54f4f6bdfa3282ad7e58ddf6c.png)
+
+## Bloco 898
+
+[Imagem de contexto](../../assets/originals/dfda492d3efdda0c9a4374f7d2d74082a3d60f6287e9dd297e8c65d13947d77d.png)
+
+```text
+Yolanda, [2026.12.21 13:09]
+[ Foto ]
+
+marcia, [2026.12.21 13:09]
+sim
+
+Valente, [2026.12.21 13:09]
+sim
+
+Julieta, [2026.12.21 13:09]
+Sim
+
+Pedrosuker, [2026.12.21 13:09]
+estou a trabalhar para isso
+
+Silva, [2026.12.21 13:09]
+dim
+
+Edgar, [2026.12.21 13:09]
+sim
+
+Ray, [2026.12.21 13:09]
+sim
+
+Rita, [2026.12.21 13:09]
+sim
+
+CardosoPT, [2026.12.21 13:09]
+Claro que sim!
+
+Mary B., [2026.12.21 13:09]
+sim
+
+elizangela luz, [2026.12.21 13:09]
+Sim
+
+buba, [2026.12.21 13:09]
+sim
+
+Araújo, [2026.12.21 13:09]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/22ccfbfeb03548d63593373ceccb25658b34efa54f4f6bdfa3282ad7e58ddf6c.png)
+[Contexto 2](../../assets/originals/dfda492d3efdda0c9a4374f7d2d74082a3d60f6287e9dd297e8c65d13947d77d.png)
+
