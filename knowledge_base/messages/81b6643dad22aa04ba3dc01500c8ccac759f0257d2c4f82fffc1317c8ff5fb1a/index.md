@@ -6613,3 +6613,169 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/65932926bec04abe342faa8596e73a3fa09086385cd87d2d636949b99f17f51c.png)
 [Contexto 2](../../assets/originals/35b4b9ecc6cd9d74bb378ad0b5504d077edc9b034e5e0c30c0a4fdb5418e1825.png)
 
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/d4826aa829223be568085f3c3172a2a53d9d87f9279ec3833d31ef1b4f9fa4ea.png)
+
+```text
+Cleo, [2026.12.21 16:20]
+[ Foto ]
+
+Marie, [2026.12.21 16:20]
+[ Foto ]
+
+Cleiton Lourenço, [2026.12.21 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/35b4b9ecc6cd9d74bb378ad0b5504d077edc9b034e5e0c30c0a4fdb5418e1825.png)
+[Contexto 2](../../assets/originals/d4826aa829223be568085f3c3172a2a53d9d87f9279ec3833d31ef1b4f9fa4ea.png)
+
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/66bcc3e489f415f4eea17e2b689a510406a3637ba3d3fdde9ebe57e51c9e08ee.png)
+
+```text
+Elisabete Fernanda, [2026.12.21 16:20]
+já vou cobrar ao meu gestor kkk
+
+Cleo, [2026.12.21 16:20]
+[ Foto ]
+
+Marie, [2026.12.21 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4826aa829223be568085f3c3172a2a53d9d87f9279ec3833d31ef1b4f9fa4ea.png)
+[Contexto 2](../../assets/originals/66bcc3e489f415f4eea17e2b689a510406a3637ba3d3fdde9ebe57e51c9e08ee.png)
+
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/67d85d54a8cb5a483dbfbe97c1b8f2c0e7a5aa49b10e3e102730ad64a5262258.png)
+
+```text
+Elisabete Fernanda, [2026.12.21 16:19]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.21 16:19]
+hoje fui a contemplada
+
+Elisabete Fernanda, [2026.12.21 16:19]
+vou ganhar mais 10 usdt
+
+Elisabete Fernanda, [2026.12.21 16:20]
+já vou cobrar ao meu gestor kkk
+
+Cleo, [2026.12.21 16:20]
+[ Foto ]
+
+Marie, [2026.12.21 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66bcc3e489f415f4eea17e2b689a510406a3637ba3d3fdde9ebe57e51c9e08ee.png)
+[Contexto 2](../../assets/originals/67d85d54a8cb5a483dbfbe97c1b8f2c0e7a5aa49b10e3e102730ad64a5262258.png)
+
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/5089afaefb54905071876b7e4b0cf1c87300af157d6d6ef71ddc9376d07c2e69.png)
+
+```text
+Elisabete Fernanda, [2026.12.21 16:19]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.21 16:19]
+hoje fui a contemplada
+
+Elisabete Fernanda, [2026.12.21 16:19]
+vou ganhar mais 10 usdt
+
+Elisabete Fernanda, [2026.12.21 16:20]
+já vou cobrar ao meu gestor kkk
+
+Cleo, [2026.12.21 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/67d85d54a8cb5a483dbfbe97c1b8f2c0e7a5aa49b10e3e102730ad64a5262258.png)
+[Contexto 2](../../assets/originals/5089afaefb54905071876b7e4b0cf1c87300af157d6d6ef71ddc9376d07c2e69.png)
+
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/443a4f2ac713817e9fbf514a9d24e64cfeaf33016ff455eed932827afe1737b7.png)
+
+```text
+Elisabete Fernanda, [2026.12.21 16:19]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.21 16:19]
+hoje fui a contemplada
+
+Elisabete Fernanda, [2026.12.21 16:19]
+vou ganhar mais 10 usdt
+
+Elisabete Fernanda, [2026.12.21 16:20]
+já vou cobrar ao meu gestor kkk
+
+Cleo, [2026.12.21 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5089afaefb54905071876b7e4b0cf1c87300af157d6d6ef71ddc9376d07c2e69.png)
+[Contexto 2](../../assets/originals/443a4f2ac713817e9fbf514a9d24e64cfeaf33016ff455eed932827afe1737b7.png)
+
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/af63c989f8591e27d09a3e72bbb3c0bf04d075424f08a622e76b5865dd4d384d.png)
+
+```text
+Barbosa, [2026.12.21 16:19]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.21 16:19]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.21 16:19]
+hoje fui a contemplada
+
+Elisabete Fernanda, [2026.12.21 16:19]
+vou ganhar mais 10 usdt
+
+Elisabete Fernanda, [2026.12.21 16:20]
+já vou cobrar ao meu gestor kkk
+
+Cleo, [2026.12.21 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/443a4f2ac713817e9fbf514a9d24e64cfeaf33016ff455eed932827afe1737b7.png)
+[Contexto 2](../../assets/originals/af63c989f8591e27d09a3e72bbb3c0bf04d075424f08a622e76b5865dd4d384d.png)
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/f46485ec1ed96ad9748ac7f0648f711ba6bad1be3f93874895809dc580c047f8.png)
+
+```text
+Barbosa, [2026.12.21 16:19]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.21 16:19]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.21 16:19]
+hoje fui a contemplada
+
+Elisabete Fernanda, [2026.12.21 16:19]
+vou ganhar mais 10 usdt
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/af63c989f8591e27d09a3e72bbb3c0bf04d075424f08a622e76b5865dd4d384d.png)
+[Contexto 2](../../assets/originals/f46485ec1ed96ad9748ac7f0648f711ba6bad1be3f93874895809dc580c047f8.png)
+
