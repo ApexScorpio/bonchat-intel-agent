@@ -1002,3 +1002,104 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/e87250f310086d22cc3161ca655c102e7bcdcabbe50fac5231b80a7c38e14f0b.png)
 [Contexto 2](../../assets/originals/23726c755331ccc872426ebd21e47ebc63d2804609fe23bd7ad505c60c52642a.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/dbdbaf1e78de216cb841c462c1bf4e62c25ea0f7e58150798f93fb9f4fcb1ab6.png)
+
+```text
+Patrícia, [2026.12.21 13:18]
+[ Foto ]
+
+Eduardo, [2026.12.21 13:18]
+[ Foto ]
+
+Rosélia, [2026.12.21 13:18]
+[ Foto ]
+
+Gilberto, [2026.12.21 13:19]
+1.53, obrigado timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c452663e9452917cba1044a46cff9b5a78fa45dd8cd75ad9e04bc0a18b3fda1.png)
+[Contexto 2](../../assets/originals/dbdbaf1e78de216cb841c462c1bf4e62c25ea0f7e58150798f93fb9f4fcb1ab6.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/a703a1982e9c1a39665e8125358653b5d5a7939f3811f38b5815f4e1e8feb020.png)
+
+```text
+Patrícia, [2026.12.21 13:18]
+[ Foto ]
+
+Eduardo, [2026.12.21 13:18]
+[ Foto ]
+
+Rosélia, [2026.12.21 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c405a3d7e49c2796ba74fcb423e7cd72ab2bc60789ad5f135257a95dd7c8712a.png)
+[Contexto 2](../../assets/originals/a703a1982e9c1a39665e8125358653b5d5a7939f3811f38b5815f4e1e8feb020.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/6be4658a659f92e094c44ad3201a9de444a841513d651e0ee56762899cab6f0e.png)
+
+```text
+figueira, [2026.12.21 13:18]
+qual o codigo de resgate
+
+Patrícia, [2026.12.21 13:18]
+[ Foto ]
+
+Eduardo, [2026.12.21 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a703a1982e9c1a39665e8125358653b5d5a7939f3811f38b5815f4e1e8feb020.png)
+[Contexto 2](../../assets/originals/6be4658a659f92e094c44ad3201a9de444a841513d651e0ee56762899cab6f0e.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/6d52491e46c919a786510aaeaf799d32293c633f33e22a8ed2306ae89c8207f1.png)
+
+```text
+Patrícia, [2026.12.21 13:18]
+[ Foto ]
+
+figueira, [2026.12.21 13:18]
+qual o codigo de resgate
+
+Patrícia, [2026.12.21 13:18]
+[ Foto ]
+
+Eduardo, [2026.12.21 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6be4658a659f92e094c44ad3201a9de444a841513d651e0ee56762899cab6f0e.png)
+[Contexto 2](../../assets/originals/6d52491e46c919a786510aaeaf799d32293c633f33e22a8ed2306ae89c8207f1.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/08c944d0ce2e437475e8998b031c100e0d62f26197346c986eefab20f4bf7352.png)
+
+```text
+Patrícia, [2026.12.21 13:18]
+[ Foto ]
+
+figueira, [2026.12.21 13:18]
+qual o codigo de resgate
+
+Patrícia, [2026.12.21 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6d52491e46c919a786510aaeaf799d32293c633f33e22a8ed2306ae89c8207f1.png)
+[Contexto 2](../../assets/originals/08c944d0ce2e437475e8998b031c100e0d62f26197346c986eefab20f4bf7352.png)
+

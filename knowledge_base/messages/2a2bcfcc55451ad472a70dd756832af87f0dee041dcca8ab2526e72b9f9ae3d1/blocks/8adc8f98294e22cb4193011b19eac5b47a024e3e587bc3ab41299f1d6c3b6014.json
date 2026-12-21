@@ -1,0 +1,99 @@
+{
+  "raw_text": "figueira, [2026.12.21 13:18]\r\nqual o codigo de resgate\r\n\r\nPatrícia, [2026.12.21 13:18]\r\n[ Foto ]\r\n\r\nEduardo, [2026.12.21 13:18]\r\n[ Foto ]",
+  "raw_sha256": "7e058ee9633bd60b3da215f664e2ce354f697bf0a634b8dc8f73b60c528aa482",
+  "native_headers": [
+    {
+      "author": "figueira",
+      "date": "2026-12-21",
+      "time": "13:18",
+      "offset": 0
+    },
+    {
+      "author": "Patrícia",
+      "date": "2026-12-21",
+      "time": "13:18",
+      "offset": 58
+    },
+    {
+      "author": "Eduardo",
+      "date": "2026-12-21",
+      "time": "13:18",
+      "offset": 100
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    599,
+    181
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T13:36:14.669547",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "begin_elapsed_seconds": 2.9948643997777253,
+      "frame_hash": "a2dc8fb6c452d972b6c872eadd2e896e8cc2420200122af7f939bbb1839dffa6"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 2,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 2.500484200194478,
+      "visible_controls_before": 3,
+      "selected_visible_before": 2,
+      "frame_hash": "6c114500430dbb4aa6ce6331fc65817288ea8fc11c2a497213f83c0e6fb851e1",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.7697024000808597,
+  "elapsed_seconds": 10.15994599997066,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "d56c5da19865ebc61aafa72da7eaf13e50461b617392967a5cfe3458c1ef06f5",
+    "after_sha256": "d56c5da19865ebc61aafa72da7eaf13e50461b617392967a5cfe3458c1ef06f5"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "a2dc8fb6c452d972b6c872eadd2e896e8cc2420200122af7f939bbb1839dffa6",
+      "original_sha256": "a703a1982e9c1a39665e8125358653b5d5a7939f3811f38b5815f4e1e8feb020"
+    },
+    {
+      "frame_hash": "6c114500430dbb4aa6ce6331fc65817288ea8fc11c2a497213f83c0e6fb851e1",
+      "original_sha256": "6be4658a659f92e094c44ad3201a9de444a841513d651e0ee56762899cab6f0e"
+    }
+  ],
+  "frame_hash": "6c114500430dbb4aa6ce6331fc65817288ea8fc11c2a497213f83c0e6fb851e1",
+  "original_sha256": "6be4658a659f92e094c44ad3201a9de444a841513d651e0ee56762899cab6f0e",
+  "scan_key": "2a2bcfcc55451ad472a70dd756832af87f0dee041dcca8ab2526e72b9f9ae3d1",
+  "block_id": "8adc8f98294e22cb4193011b19eac5b47a024e3e587bc3ab41299f1d6c3b6014",
+  "context_images": [
+    {
+      "frame_hash": "a2dc8fb6c452d972b6c872eadd2e896e8cc2420200122af7f939bbb1839dffa6",
+      "original_sha256": "a703a1982e9c1a39665e8125358653b5d5a7939f3811f38b5815f4e1e8feb020",
+      "image": "knowledge_base/assets/originals/a703a1982e9c1a39665e8125358653b5d5a7939f3811f38b5815f4e1e8feb020.png"
+    },
+    {
+      "frame_hash": "6c114500430dbb4aa6ce6331fc65817288ea8fc11c2a497213f83c0e6fb851e1",
+      "original_sha256": "6be4658a659f92e094c44ad3201a9de444a841513d651e0ee56762899cab6f0e",
+      "image": "knowledge_base/assets/originals/6be4658a659f92e094c44ad3201a9de444a841513d651e0ee56762899cab6f0e.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/6be4658a659f92e094c44ad3201a9de444a841513d651e0ee56762899cab6f0e.png",
+  "context_image_kind": "conversation_screenshot"
+}
