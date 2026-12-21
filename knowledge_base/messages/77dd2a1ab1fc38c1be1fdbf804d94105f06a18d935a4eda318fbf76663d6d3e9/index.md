@@ -1592,3 +1592,129 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/2a2fe053c0af2cfbef4c262a0c914cf77f2bc1c021f938b158264d0939210fbf.png)
 [Contexto 9](../../assets/originals/5e5c59aa59808c6b7936f7dded67cfa469d29b3f101ced97d130ccd758d947fc.png)
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/fbc5a9aa58c67f62f34e3abac8bdd00404f5c0560d97a3452156c4ae59ab8256.png)
+
+```text
+Aline, [2026.12.20 13:27]
+Ontem foi uma noite muito especial! ❤️
+
+Organizei um jantar que reuniu quase 90 pessoas, num ambiente de convívio, partilha e união, onde tivemos também a presença ilustre do nosso Embaixador Oficial da TIMI, Francisco Roberto.
+
+Foi uma oportunidade fantástica para juntar parceiros e muitos dos seus convidados, pessoas que tiveram a oportunidade de conhecer um pouco melhor a TIMI, os seus projetos e as oportunidades que a empresa oferece.
+
+Tivemos o privilégio de ouvir algumas palavras motivadoras do Francisco Roberto, que certamente vieram acrescentar ainda mais valor a esta noite, despertando curiosidade, interesse e vontade de conhecer melhor este projeto.
+
+Agora, o nosso objetivo é dar continuidade a este primeiro contacto! Queremos que todos aqueles que estiveram presentes, que ouviram falar da TIMI com tanto interesse e que ficaram curiosos com esta oportunidade, possam dar o próximo passo e, quem sabe, tornar-se também membros desta grande família.
+
+Porque cada encontro pode ser o início de uma nova oportunidade, cada conversa pode abrir uma porta e cada pessoa pode fazer parte de algo maior!
+
+A TIMI cresce com pessoas, com união e com oportunidades. E esta noite foi mais uma prova disso! 💚🖤💛
+
+#TIMI #TIMISharingTechnology #JantarDeEquipa #CrescemosJuntos #NovasOportunidades
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e5c59aa59808c6b7936f7dded67cfa469d29b3f101ced97d130ccd758d947fc.png)
+[Contexto 2](../../assets/originals/adcc9b56a029f45b702e7b9940e67392f3e8c4a00c95884a821cdd192aae51ed.png)
+[Contexto 3](../../assets/originals/425da435accab53092d1887add782dfa3031a8b2956a894fb4bc698ae3ef87d3.png)
+[Contexto 4](../../assets/originals/4412c50490ce0879aa4cf7fd274ce906677a0f97120d7cd5a49ee4f216401452.png)
+[Contexto 5](../../assets/originals/2887ee348b141ad3aeb3716456e5f930d8c55fec457589c50d271eaeb7d10e20.png)
+[Contexto 6](../../assets/originals/8d71819471bfcb2e3fc745478fbcebefc95ea037b8f9d08e024290c3efa7b6b5.png)
+[Contexto 7](../../assets/originals/cc5e34fb6df98e44f6e602df0069d38b71faf7c007f8fade133bc74966b26670.png)
+[Contexto 8](../../assets/originals/fbc5a9aa58c67f62f34e3abac8bdd00404f5c0560d97a3452156c4ae59ab8256.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/fba29cd4e195b5f504cb4c474f89c7b69426c03a1161d7080e4a460b2504cad2.png)
+
+```text
+Aline, [2026.12.20 13:27]
+[ Foto ]
+
+Aline, [2026.12.20 13:27]
+[ Foto ]
+
+Aline, [2026.12.20 13:27]
+[ Foto ]
+
+Aline, [2026.12.20 13:27]
+Ontem foi uma noite muito especial! ❤️
+
+Organizei um jantar que reuniu quase 90 pessoas, num ambiente de convívio, partilha e união, onde tivemos também a presença ilustre do nosso Embaixador Oficial da TIMI, Francisco Roberto.
+
+Foi uma oportunidade fantástica para juntar parceiros e muitos dos seus convidados, pessoas que tiveram a oportunidade de conhecer um pouco melhor a TIMI, os seus projetos e as oportunidades que a empresa oferece.
+
+Tivemos o privilégio de ouvir algumas palavras motivadoras do Francisco Roberto, que certamente vieram acrescentar ainda mais valor a esta noite, despertando curiosidade, interesse e vontade de conhecer melhor este projeto.
+
+Agora, o nosso objetivo é dar continuidade a este primeiro contacto! Queremos que todos aqueles que estiveram presentes, que ouviram falar da TIMI com tanto interesse e que ficaram curiosos com esta oportunidade, possam dar o próximo passo e, quem sabe, tornar-se também membros desta grande família.
+
+Porque cada encontro pode ser o início de uma nova oportunidade, cada conversa pode abrir uma porta e cada pessoa pode fazer parte de algo maior!
+
+A TIMI cresce com pessoas, com união e com oportunidades. E esta noite foi mais uma prova disso! 💚🖤💛
+
+#TIMI #TIMISharingTechnology #JantarDeEquipa #CrescemosJuntos #NovasOportunidades
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fbc5a9aa58c67f62f34e3abac8bdd00404f5c0560d97a3452156c4ae59ab8256.png)
+[Contexto 2](../../assets/originals/4f56bd8757b237072980a8ad8b29f19b89b50658ff95be5adb1262d0084fb52a.png)
+[Contexto 3](../../assets/originals/b5800b1a7094efa577408b4f9f06264fd7f34ba5cddbaee98246796d4c1798a3.png)
+[Contexto 4](../../assets/originals/c27ec40f96d4d57a46fc756011fdd38fcf77fc6d6e655471cc52c9a4345a312e.png)
+[Contexto 5](../../assets/originals/f35d44e1e71e67d0536dec545de30cbc8fd64fdfd5286e0834c7d0fd8df56b3f.png)
+[Contexto 6](../../assets/originals/1fd2be7546fc3ce2350e6b255a6c180d98aa199f639b5be0aaa59ee7fe415ec5.png)
+[Contexto 7](../../assets/originals/6bac487974de6b184db3b81c44d69cd584fbca03b2b67a6e01a31dfbed1c4a99.png)
+[Contexto 8](../../assets/originals/fba29cd4e195b5f504cb4c474f89c7b69426c03a1161d7080e4a460b2504cad2.png)
+
