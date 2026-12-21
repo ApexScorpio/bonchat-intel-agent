@@ -619,3 +619,99 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/79ca5e7edb17915c187afe0b00126c4d7809d6b70775f01f34daaeda87a2a67c.png)
 [Contexto 2](../../assets/originals/26c81f1395201a2b3ef13907094811be98a292eb350ae8672c2f9ab9b0a48983.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/a90eda70389306580706959908a2ed68a395b62ea64526cfcd4d0d5d202d021e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 10:15]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 45 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+Lainam, [2026.12.21 10:16]
+[ Foto ]
+
+Ângelo, [2026.12.21 10:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/26c81f1395201a2b3ef13907094811be98a292eb350ae8672c2f9ab9b0a48983.png)
+[Contexto 2](../../assets/originals/a90eda70389306580706959908a2ed68a395b62ea64526cfcd4d0d5d202d021e.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/34866eb77c9d52340f27168d4f5ee4692edb0850ad8107ac923fcbae6628990a.png)
+
+```text
+Cipriano, [2026.12.21 10:14]
+[ Foto ]
+
+Cipriano, [2026.12.21 10:15]
+Já preparei 100 USDT; espero conseguir hoje comprar o pacote que desejo.
+
+TIMI Mall — Administrador, [2026.12.21 10:15]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 45 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+Lainam, [2026.12.21 10:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a90eda70389306580706959908a2ed68a395b62ea64526cfcd4d0d5d202d021e.png)
+[Contexto 2](../../assets/originals/34866eb77c9d52340f27168d4f5ee4692edb0850ad8107ac923fcbae6628990a.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/4f827e0811e0dc98a8f141fa26a3b6a49ed87887d98dfdb2b561aaf06ac7e81c.png)
+
+```text
+Cipriano, [2026.12.21 10:14]
+[ Foto ]
+
+Cipriano, [2026.12.21 10:15]
+Já preparei 100 USDT; espero conseguir hoje comprar o pacote que desejo.
+
+TIMI Mall — Administrador, [2026.12.21 10:15]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 45 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+Lainam, [2026.12.21 10:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8fda1b03ae453d25bbc582cc3e426f18d79bce207dcf45e6e645183105f399e1.png)
+[Contexto 2](../../assets/originals/4f827e0811e0dc98a8f141fa26a3b6a49ed87887d98dfdb2b561aaf06ac7e81c.png)
+
