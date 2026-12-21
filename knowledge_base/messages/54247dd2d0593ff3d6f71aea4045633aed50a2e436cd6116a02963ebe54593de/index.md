@@ -723,3 +723,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fa302c27d7f0c9e81f9e9cde6e3353acfcbae22f2a43f3c14b8c7d52433874e7.png)
 [Contexto 8](../../assets/originals/bf7e9e33fdc767d9c495f95ebc5938c82d52af8e180f59ae60380bf2e3c36a12.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/33fd5fc70da1a70ce9b1bdd318ce8cf430aabb198c2b992fbfd5872809c68547.png)
+
+```text
+Cristina, [2026.12.20 21:53]
+presente
+
+Paquete, [2026.12.20 21:55]
+[ Foto ]
+
+Laissa, [2026.12.20 21:55]
+[ Foto ]
+
+Infante, [2026.12.20 21:55]
+💪
+
+maria valentina, [2026.12.20 21:56]
+Olá a todos! Sou o Maria.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 354 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+DasNeves, [2026.12.20 21:56]
+Olá a todos! Sou a Homilzio.
+
+Hoje, consegui ajudar o meu colega de equipa Flávia a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Flávia Mestre, [2026.12.20 21:56]
+Olá a todos! Sou a Flávia.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Salvador, [2026.12.20 21:57]
+Parabéns pela tua subida a agente de nível S 👏🏻👏🏻
+
+Emilia Verão, [2026.12.20 21:57]
+Obrigada
+
+Cátia, [2026.12.20 21:59]
+Ao fim de semana não há código
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf7e9e33fdc767d9c495f95ebc5938c82d52af8e180f59ae60380bf2e3c36a12.png)
+[Contexto 2](../../assets/originals/0456f7fbbceb58d14544d94cabc30b864d53c64a523282acc23f2ece7a80b9ab.png)
+[Contexto 3](../../assets/originals/f5ae3f9df179adc2928b556df4cb628b18653445d644ccd04d0a7339d911eae1.png)
+[Contexto 4](../../assets/originals/5864632d85440591e14c81eed28bbc6c938ab9f114e06c7c2a5259c7ae00f43f.png)
+[Contexto 5](../../assets/originals/ee9ac001d5dd8118cf015a65965cf5c605e6012868327efcfa7790251d07f7b8.png)
+[Contexto 6](../../assets/originals/f752750c12b68b14bf4a4ee5d02c544ea39485bdbc81057bf1d9939979ff9281.png)
+[Contexto 7](../../assets/originals/701f7352d70090595a172d717d32534e8286754a59258f1b6513915ded285973.png)
+[Contexto 8](../../assets/originals/33fd5fc70da1a70ce9b1bdd318ce8cf430aabb198c2b992fbfd5872809c68547.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/9a56373da540b52caa6a5ec5744af7a71f4b4c77d152fc4f7e32395e13d684b0.png)
+
+```text
+Yolanda, [2026.12.20 21:49]
+[ Foto ]
+
+Costa, [2026.12.20 21:49]
+[ Foto ]
+
+Eduardo, [2026.12.20 21:51]
+[ Foto ]
+
+Eduardo, [2026.12.20 21:51]
+quero agradecer ao meu gestor James Vick pelo bônus.... muito obrigado
+
+Emilia Verão, [2026.12.20 21:53]
+Alguém sabe me dizer quais são os horários para dar o go para quem está no Brasil?
+
+Cristina, [2026.12.20 21:53]
+presente
+
+Paquete, [2026.12.20 21:55]
+[ Foto ]
+
+Laissa, [2026.12.20 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/33fd5fc70da1a70ce9b1bdd318ce8cf430aabb198c2b992fbfd5872809c68547.png)
+[Contexto 2](../../assets/originals/aea52c73d07a013e6046c9c3a50b5acecdbe2d651ed5fa7b0821f40861b618b2.png)
+[Contexto 3](../../assets/originals/566f6e1f7315be35845257f9d58fc19f55d6e617f95b82755454544ee5470e15.png)
+[Contexto 4](../../assets/originals/31ab5789a413ba49336bd3dedad5b847265995783f7896fd3c943e652d76267c.png)
+[Contexto 5](../../assets/originals/a8bdae1d05751edf7729ca5c1927fdf9a46ee1c64ae36b121637cf69c4db47e1.png)
+[Contexto 6](../../assets/originals/fbbbfbddd175041c110104f3bd78f5e93fae50804f1bec45135bbea45976325e.png)
+[Contexto 7](../../assets/originals/67cc8f94478fbf4f1536acf49f3d9aaf90281537b1017486160afea0c7f902af.png)
+[Contexto 8](../../assets/originals/9a56373da540b52caa6a5ec5744af7a71f4b4c77d152fc4f7e32395e13d684b0.png)
+
