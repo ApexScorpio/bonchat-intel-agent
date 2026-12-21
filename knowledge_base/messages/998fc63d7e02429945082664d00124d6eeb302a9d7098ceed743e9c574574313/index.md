@@ -1139,3 +1139,143 @@ Diogo Salvado, [2026.12.21 11:28]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/b4bde10aba44ccc550a1c416f545e4fab5bbf21a7e522739a1260c001bc1487f.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/2a129bb97242cd77c2d9e4542ffd3817dea6892b778fba6c8854720c122758fb.png)
+
+```text
+Sílvia Diogo, [2026.12.21 10:11]
+[ Foto ]
+
+Belmiro, [2026.12.21 10:11]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b4bde10aba44ccc550a1c416f545e4fab5bbf21a7e522739a1260c001bc1487f.png)
+[Contexto 2](../../assets/originals/2a129bb97242cd77c2d9e4542ffd3817dea6892b778fba6c8854720c122758fb.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/dbe59b46777a54fc1db138ba34d6877ea5f7b632d3a32d8d699eb18de09ec12f.png)
+
+```text
+silva, [2026.12.21 10:10]
+bom dia
+
+Sílvia Diogo, [2026.12.21 10:11]
+[ Foto ]
+
+Belmiro, [2026.12.21 10:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a129bb97242cd77c2d9e4542ffd3817dea6892b778fba6c8854720c122758fb.png)
+[Contexto 2](../../assets/originals/dbe59b46777a54fc1db138ba34d6877ea5f7b632d3a32d8d699eb18de09ec12f.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/394c1c606406a5fb12b7ad903bb8d7cd22369dc3baaba66628fa4e0f8615e99c.png)
+
+```text
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+
+kerollen Ramos, [2026.12.21 10:08]
+Bom dia
+
+João Olívio, [2026.12.21 10:08]
+bom dia a todos
+
+Rutinha, [2026.12.21 10:09]
+Bom dia
+
+Josiana, [2026.12.21 10:09]
+bom dia
+
+silva, [2026.12.21 10:10]
+bom dia
+
+Sílvia Diogo, [2026.12.21 10:11]
+[ Foto ]
+
+Belmiro, [2026.12.21 10:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dbe59b46777a54fc1db138ba34d6877ea5f7b632d3a32d8d699eb18de09ec12f.png)
+[Contexto 2](../../assets/originals/394c1c606406a5fb12b7ad903bb8d7cd22369dc3baaba66628fa4e0f8615e99c.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/e4354a3f0135d7f2a689c01303d94dccb23b0e004dd98da5403de9f66aaa204f.png)
+
+```text
+Josephine Finney, [2026.12.21 10:07]
+[ Foto ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+
+kerollen Ramos, [2026.12.21 10:08]
+Bom dia
+
+João Olívio, [2026.12.21 10:08]
+bom dia a todos
+
+Rutinha, [2026.12.21 10:09]
+Bom dia
+
+Josiana, [2026.12.21 10:09]
+bom dia
+
+silva, [2026.12.21 10:10]
+bom dia
+
+Sílvia Diogo, [2026.12.21 10:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/394c1c606406a5fb12b7ad903bb8d7cd22369dc3baaba66628fa4e0f8615e99c.png)
+[Contexto 2](../../assets/originals/e4354a3f0135d7f2a689c01303d94dccb23b0e004dd98da5403de9f66aaa204f.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/d0f73e85b7405ed587e3fe16658334a0eb91158654cad92619a0fa97f99afc8d.png)
+
+```text
+Josephine Finney, [2026.12.21 10:07]
+[ Foto ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+
+kerollen Ramos, [2026.12.21 10:08]
+Bom dia
+
+João Olívio, [2026.12.21 10:08]
+bom dia a todos
+
+Rutinha, [2026.12.21 10:09]
+Bom dia
+
+Josiana, [2026.12.21 10:09]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e4354a3f0135d7f2a689c01303d94dccb23b0e004dd98da5403de9f66aaa204f.png)
+[Contexto 2](../../assets/originals/d0f73e85b7405ed587e3fe16658334a0eb91158654cad92619a0fa97f99afc8d.png)
+
