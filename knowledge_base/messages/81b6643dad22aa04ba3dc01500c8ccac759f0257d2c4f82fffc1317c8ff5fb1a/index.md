@@ -10400,3 +10400,126 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/3d9c97f369dc2216ec4961abd5632f5fc878d70415dd04e9e025794610bf15f7.png)
 [Contexto 2](../../assets/originals/f9ed0ccd942c89092369da59c29cf8eaeb32aeee1db085d4c35f86a96b54abab.png)
 
+## Bloco 441
+
+[Imagem de contexto](../../assets/originals/95a64db85c7e677e7c47098844395caf419f8c1f0a4e4ce4bc650a9fc70bd532.png)
+
+```text
+Azorianguy, [2026.12.21 16:12]
+[ Foto ]
+
+Francisco, [2026.12.21 16:12]
+oi
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9ed0ccd942c89092369da59c29cf8eaeb32aeee1db085d4c35f86a96b54abab.png)
+[Contexto 2](../../assets/originals/95a64db85c7e677e7c47098844395caf419f8c1f0a4e4ce4bc650a9fc70bd532.png)
+
+## Bloco 442
+
+[Imagem de contexto](../../assets/originals/e3383e00cc54afe71b959790e1afe4c6e44345d467d56cdd3e98fc31d4f699da.png)
+
+```text
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Azorianguy, [2026.12.21 16:12]
+[ Foto ]
+
+Francisco, [2026.12.21 16:12]
+oi
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/95a64db85c7e677e7c47098844395caf419f8c1f0a4e4ce4bc650a9fc70bd532.png)
+[Contexto 2](../../assets/originals/e3383e00cc54afe71b959790e1afe4c6e44345d467d56cdd3e98fc31d4f699da.png)
+
+## Bloco 443
+
+[Imagem de contexto](../../assets/originals/fca05fd40516b41e0437a36817370bbbec478c5c927735d617e9fd2749f3f7ca.png)
+
+```text
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Azorianguy, [2026.12.21 16:12]
+[ Foto ]
+
+Francisco, [2026.12.21 16:12]
+oi
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3383e00cc54afe71b959790e1afe4c6e44345d467d56cdd3e98fc31d4f699da.png)
+[Contexto 2](../../assets/originals/fca05fd40516b41e0437a36817370bbbec478c5c927735d617e9fd2749f3f7ca.png)
+
+## Bloco 444
+
+[Imagem de contexto](../../assets/originals/e8585722a618db4dac99a2a1defa813406c9f363cf7df9fd4b818113fae4492b.png)
+
+```text
+Lana, [2026.12.21 16:12]
+[ Vídeo ]
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Azorianguy, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fca05fd40516b41e0437a36817370bbbec478c5c927735d617e9fd2749f3f7ca.png)
+[Contexto 2](../../assets/originals/e8585722a618db4dac99a2a1defa813406c9f363cf7df9fd4b818113fae4492b.png)
+
+## Bloco 445
+
+[Imagem de contexto](../../assets/originals/aaf28ed472006237051a97e3aa47185d4b98759b33d876a879419893a168ae86.png)
+
+```text
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Lana, [2026.12.21 16:12]
+[ Vídeo ]
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Azorianguy, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e8585722a618db4dac99a2a1defa813406c9f363cf7df9fd4b818113fae4492b.png)
+[Contexto 2](../../assets/originals/aaf28ed472006237051a97e3aa47185d4b98759b33d876a879419893a168ae86.png)
+
+## Bloco 446
+
+[Imagem de contexto](../../assets/originals/32b664c6560c33383fc91bed79f56a31c3d1ce857230d93c4e1dcff944f304bc.png)
+
+```text
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Lana, [2026.12.21 16:12]
+[ Vídeo ]
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aaf28ed472006237051a97e3aa47185d4b98759b33d876a879419893a168ae86.png)
+[Contexto 2](../../assets/originals/32b664c6560c33383fc91bed79f56a31c3d1ce857230d93c4e1dcff944f304bc.png)
+
