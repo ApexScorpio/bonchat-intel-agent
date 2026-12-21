@@ -1,0 +1,73 @@
+{
+  "raw_text": "Victor De Avila, [2026.12.21 11:41]\r\n[ Foto ]\r\n\r\nMiGo, [2026.12.21 11:44]\r\n[ Foto ]",
+  "raw_sha256": "451ccf19bb74424d4e114191d1bad39142ee5f9f4d6872f38784c35d492b54c0",
+  "native_headers": [
+    {
+      "author": "Victor De Avila",
+      "date": "2026-12-21",
+      "time": "11:41",
+      "offset": 0
+    },
+    {
+      "author": "MiGo",
+      "date": "2026-12-21",
+      "time": "11:44",
+      "offset": 49
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    724,
+    178
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-21T11:44:43.892630",
+  "clipboard_owner_pid": 55496,
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "begin_elapsed_seconds": 6.120654899859801,
+      "frame_hash": "ec6925534c1b959079be972db0bb746dd3d7e58c21d5f878516d2ca3714809b6"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 4.422570200171322,
+  "elapsed_seconds": 11.559072599979118,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "ae8e8c5fe9906db3e92de34e1bebe88ac76ddc7fb0600b1e3d589e7f9591006d",
+    "after_sha256": "ae8e8c5fe9906db3e92de34e1bebe88ac76ddc7fb0600b1e3d589e7f9591006d"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "ec6925534c1b959079be972db0bb746dd3d7e58c21d5f878516d2ca3714809b6",
+      "original_sha256": "b3478c9448f84d572ca7092af44522e6949f84b4060b9c35a4a75d2ec359e0f6"
+    }
+  ],
+  "frame_hash": "ec6925534c1b959079be972db0bb746dd3d7e58c21d5f878516d2ca3714809b6",
+  "original_sha256": "b3478c9448f84d572ca7092af44522e6949f84b4060b9c35a4a75d2ec359e0f6",
+  "scan_key": "f1d5392fd0d93c250976860a192ec51d516cb28e4a37a5de8bd4dc0b4d072d48",
+  "block_id": "e6ff8b6b64930c1ec3d28d5a7d97bc218f9e19c21e7a60dbfa0811535ae8bd1e",
+  "context_images": [
+    {
+      "frame_hash": "ec6925534c1b959079be972db0bb746dd3d7e58c21d5f878516d2ca3714809b6",
+      "original_sha256": "b3478c9448f84d572ca7092af44522e6949f84b4060b9c35a4a75d2ec359e0f6",
+      "image": "knowledge_base/assets/originals/b3478c9448f84d572ca7092af44522e6949f84b4060b9c35a4a75d2ec359e0f6.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/b3478c9448f84d572ca7092af44522e6949f84b4060b9c35a4a75d2ec359e0f6.png",
+  "context_image_kind": "conversation_screenshot"
+}

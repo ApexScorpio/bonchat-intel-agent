@@ -1,20 +1,19 @@
 {
-  "at": "2026-12-21T11:07:38.573630",
+  "at": "2026-12-21T11:44:49.774573",
   "mode": "text_only",
-  "shift": "RECUPERACAO_20_12_V5",
+  "shift": "RECUPERACAO_20_12_ESPERA",
   "target_date": "2026-12-20",
   "collector_version": 6,
   "channels": {
     "TIMI Mall": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "leitura nativa por lotes",
       "read_complete": false,
-      "scan_key": "280a8c276e2dbe7ad99e899f7c6e1a90fa7fa2d7e6157af3c50d7ba4747faa34",
-      "frames": 10,
-      "native_blocks": 2,
+      "scan_key": "f1d5392fd0d93c250976860a192ec51d516cb28e4a37a5de8bd4dc0b4d072d48",
+      "frames": 1,
+      "native_blocks": 1,
       "native_error_count": 0,
-      "native_text_complete": false,
-      "error_code": "NATIVE_BATCH_LINK_NOT_CONFIRMED"
+      "native_text_complete": false
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -148,25 +147,25 @@
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
-    "74f2540b212a71d372bf84817cd0cae8824ef8dfa4bede6d05b1d77d62ba6664",
     "99cb6b3124c4e0d8639660475bed7206ca07ec8a174a06e347dc987785928ddd",
     "72d756bccc9cabb2e13b83c81cb29e5459d457d9bfe8e8bebe8202e362410acc",
     "476285e5de143002a20f7f14e3ab0c5e352a985b03de47e2ff1b976cc7d624ae",
     "6501db7bced7bbc2911634b4501a6e62e33e263b54b824e3cfdcae00bf4bf0b7",
     "eb7da51576017a7435f0f558493ec31451ac5af735344d75215b69984a2792ba",
+    "74f2540b212a71d372bf84817cd0cae8824ef8dfa4bede6d05b1d77d62ba6664",
     "77dd2a1ab1fc38c1be1fdbf804d94105f06a18d935a4eda318fbf76663d6d3e9"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 2,
-    "native_copy_seconds": 8.581,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 4.423,
     "reused_frames": 0,
-    "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 133.796,
-    "native_batch_elapsed_seconds": 72.121,
-    "native_batch_views": 9,
-    "native_batch_messages": 13
+    "guardian_wait_seconds": 1187.125,
+    "elapsed_seconds": 1495.204,
+    "native_batch_elapsed_seconds": 11.559,
+    "native_batch_views": 1,
+    "native_batch_messages": 2
   },
   "purpose": null,
   "scope_id": null,
@@ -2220,7 +2219,18 @@
       "channel": "TIMI Mall",
       "frames": 10,
       "captured_at": "2026-12-21T11:05:57.606968"
+    },
+    {
+      "scan_key": "18978c3749d9b606c830272dd0a2cd9b6ffd0a616ebdee239bcd3e6b01ffbf25",
+      "channel": "TIMI-68",
+      "frames": 1,
+      "captured_at": "2026-12-21T11:09:47.447395"
+    },
+    {
+      "scan_key": "f1d5392fd0d93c250976860a192ec51d516cb28e4a37a5de8bd4dc0b4d072d48",
+      "channel": "TIMI Mall",
+      "frames": 1,
+      "captured_at": "2026-12-21T11:44:32.109059"
     }
-  ],
-  "latest_native_commit": "42028adb198e20777065385f140edcd179705994"
+  ]
 }
