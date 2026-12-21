@@ -1,0 +1,111 @@
+{
+  "raw_text": "Alessandra Pereira, [2026.12.21 14:18]\r\n[ Foto ]\r\n\r\nLeninha, [2026.12.21 14:19]\r\nbom dia.\r\n\r\nRompão, [2026.12.21 14:20]\r\nOla boa tarde\r\n\r\nVasques, [2026.12.21 14:20]\r\nTheodore obrigado pelo bónus de 100 dólares\r\n\r\nLainam, [2026.12.21 14:20]\r\n[ Foto ]",
+  "raw_sha256": "539b0d2590e90d4e7f5f51f5d631f863892f0cfe6d80fee35baa726d6f4c7172",
+  "native_headers": [
+    {
+      "author": "Alessandra Pereira",
+      "date": "2026-12-21",
+      "time": "14:18",
+      "offset": 0
+    },
+    {
+      "author": "Leninha",
+      "date": "2026-12-21",
+      "time": "14:19",
+      "offset": 52
+    },
+    {
+      "author": "Rompão",
+      "date": "2026-12-21",
+      "time": "14:20",
+      "offset": 93
+    },
+    {
+      "author": "Vasques",
+      "date": "2026-12-21",
+      "time": "14:20",
+      "offset": 138
+    },
+    {
+      "author": "Lainam",
+      "date": "2026-12-21",
+      "time": "14:20",
+      "offset": 214
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    554,
+    457
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T21:19:13.333462",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 5,
+      "visible_controls": 4,
+      "begin_elapsed_seconds": 1.3075724998489022,
+      "frame_hash": "8ca065d3ce9ed40323d32d23ced001a570fa4eaf1291ed3995f500cafa679801"
+    },
+    {
+      "count": 5,
+      "retained_before_extension": 5,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 1.7639206999447197,
+      "visible_controls_before": 4,
+      "selected_visible_before": 4,
+      "frame_hash": "6710835f08c6295cf496c202fa1db87fb4f411456022da834eb73d737baaa01f",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.997710300143808,
+  "elapsed_seconds": 6.898658700054511,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "ff60123a31febf771fa3cc563d3a74a51b9eeec4ee6add9375bbdbf0fb788425",
+    "after_sha256": "ff60123a31febf771fa3cc563d3a74a51b9eeec4ee6add9375bbdbf0fb788425"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "8ca065d3ce9ed40323d32d23ced001a570fa4eaf1291ed3995f500cafa679801",
+      "original_sha256": "1dac166d002c1e42d8b4115b4ef44627c8b1a13f35cbdb1ac53d61ea16a3cc05"
+    },
+    {
+      "frame_hash": "6710835f08c6295cf496c202fa1db87fb4f411456022da834eb73d737baaa01f",
+      "original_sha256": "d8075bb956989388ea70e7dc179bf6bbcee9be34c300c991b3b1e8937a55dfcf"
+    }
+  ],
+  "frame_hash": "6710835f08c6295cf496c202fa1db87fb4f411456022da834eb73d737baaa01f",
+  "original_sha256": "d8075bb956989388ea70e7dc179bf6bbcee9be34c300c991b3b1e8937a55dfcf",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "8bff5d5a03d103009b02e61c887937790193d209a4601a3543c4a282b0691d3e",
+  "context_images": [
+    {
+      "frame_hash": "8ca065d3ce9ed40323d32d23ced001a570fa4eaf1291ed3995f500cafa679801",
+      "original_sha256": "1dac166d002c1e42d8b4115b4ef44627c8b1a13f35cbdb1ac53d61ea16a3cc05",
+      "image": "knowledge_base/assets/originals/1dac166d002c1e42d8b4115b4ef44627c8b1a13f35cbdb1ac53d61ea16a3cc05.png"
+    },
+    {
+      "frame_hash": "6710835f08c6295cf496c202fa1db87fb4f411456022da834eb73d737baaa01f",
+      "original_sha256": "d8075bb956989388ea70e7dc179bf6bbcee9be34c300c991b3b1e8937a55dfcf",
+      "image": "knowledge_base/assets/originals/d8075bb956989388ea70e7dc179bf6bbcee9be34c300c991b3b1e8937a55dfcf.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/d8075bb956989388ea70e7dc179bf6bbcee9be34c300c991b3b1e8937a55dfcf.png",
+  "context_image_kind": "conversation_screenshot"
+}

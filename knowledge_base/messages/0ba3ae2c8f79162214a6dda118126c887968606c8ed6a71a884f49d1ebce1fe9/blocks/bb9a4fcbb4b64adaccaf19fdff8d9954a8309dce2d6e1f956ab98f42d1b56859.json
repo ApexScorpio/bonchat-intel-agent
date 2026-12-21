@@ -1,0 +1,99 @@
+{
+  "raw_text": "mariocosta, [2026.12.21 14:10]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.21 14:13]\r\nObrigado pela sua sugestão, mas tem de compreender que este conteúdo foi partilhado pelo próprio parceiro, e ele só queria contar a sua experiência a todos. Acho que todos devem aprender com o método dele — porque é que ele conseguiu ganhar 7773 euros em 2 meses. Acha que o que digo faz sentido?\r\n\r\nAlessandra Pereira, [2026.12.21 14:18]\r\n[ Foto ]",
+  "raw_sha256": "2da7d30aef82a70377180669c61ac4f677d38ba4a045c9707c05eab8b3d0deb8",
+  "native_headers": [
+    {
+      "author": "mariocosta",
+      "date": "2026-12-21",
+      "time": "14:10",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-21",
+      "time": "14:13",
+      "offset": 44
+    },
+    {
+      "author": "Alessandra Pereira",
+      "date": "2026-12-21",
+      "time": "14:18",
+      "offset": 370
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    495
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T21:19:52.731814",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.2208328999113292,
+      "frame_hash": "d2ab71572999df1d45cdd28ed00ab3651f4d726e0f0d0d7a3dcf000f30aad2e7"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 3,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 1.742663700133562,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "ac7507e8414d375bea8539c2b0c2da9b76dead3758d224736d5b893f799b1505",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.8122780001722276,
+  "elapsed_seconds": 6.469929100014269,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "f900c9493f911592ea8206e43fb757f7df1b666ca835e44cca155e9c33d71a49",
+    "after_sha256": "f900c9493f911592ea8206e43fb757f7df1b666ca835e44cca155e9c33d71a49"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "d2ab71572999df1d45cdd28ed00ab3651f4d726e0f0d0d7a3dcf000f30aad2e7",
+      "original_sha256": "5225999ac68d7ca56208c983afdad13207165bcf903c4a1f0a245a8f22f5cc58"
+    },
+    {
+      "frame_hash": "ac7507e8414d375bea8539c2b0c2da9b76dead3758d224736d5b893f799b1505",
+      "original_sha256": "d677673dcb59edb9068f8a9adbd887486c15b17aac2a36d7e95055e2e58f5179"
+    }
+  ],
+  "frame_hash": "ac7507e8414d375bea8539c2b0c2da9b76dead3758d224736d5b893f799b1505",
+  "original_sha256": "d677673dcb59edb9068f8a9adbd887486c15b17aac2a36d7e95055e2e58f5179",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "bb9a4fcbb4b64adaccaf19fdff8d9954a8309dce2d6e1f956ab98f42d1b56859",
+  "context_images": [
+    {
+      "frame_hash": "d2ab71572999df1d45cdd28ed00ab3651f4d726e0f0d0d7a3dcf000f30aad2e7",
+      "original_sha256": "5225999ac68d7ca56208c983afdad13207165bcf903c4a1f0a245a8f22f5cc58",
+      "image": "knowledge_base/assets/originals/5225999ac68d7ca56208c983afdad13207165bcf903c4a1f0a245a8f22f5cc58.png"
+    },
+    {
+      "frame_hash": "ac7507e8414d375bea8539c2b0c2da9b76dead3758d224736d5b893f799b1505",
+      "original_sha256": "d677673dcb59edb9068f8a9adbd887486c15b17aac2a36d7e95055e2e58f5179",
+      "image": "knowledge_base/assets/originals/d677673dcb59edb9068f8a9adbd887486c15b17aac2a36d7e95055e2e58f5179.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/d677673dcb59edb9068f8a9adbd887486c15b17aac2a36d7e95055e2e58f5179.png",
+  "context_image_kind": "conversation_screenshot"
+}

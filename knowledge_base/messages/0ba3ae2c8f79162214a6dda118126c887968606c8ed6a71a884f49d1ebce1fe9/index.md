@@ -16261,3 +16261,163 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/5fff49ae7083bf41fbbf9678c69a1e2dae3a53659811caec523fc2f5276b574e.png)
 [Contexto 2](../../assets/originals/1dac166d002c1e42d8b4115b4ef44627c8b1a13f35cbdb1ac53d61ea16a3cc05.png)
 
+## Bloco 642
+
+[Imagem de contexto](../../assets/originals/d8075bb956989388ea70e7dc179bf6bbcee9be34c300c991b3b1e8937a55dfcf.png)
+
+```text
+Alessandra Pereira, [2026.12.21 14:18]
+[ Foto ]
+
+Leninha, [2026.12.21 14:19]
+bom dia.
+
+Rompão, [2026.12.21 14:20]
+Ola boa tarde
+
+Vasques, [2026.12.21 14:20]
+Theodore obrigado pelo bónus de 100 dólares
+
+Lainam, [2026.12.21 14:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1dac166d002c1e42d8b4115b4ef44627c8b1a13f35cbdb1ac53d61ea16a3cc05.png)
+[Contexto 2](../../assets/originals/d8075bb956989388ea70e7dc179bf6bbcee9be34c300c991b3b1e8937a55dfcf.png)
+
+## Bloco 643
+
+[Imagem de contexto](../../assets/originals/4f3baa5f91745cedf87370442273da31ed948b8ac86b3f23a47cdefb607e9a33.png)
+
+```text
+Alessandra Pereira, [2026.12.21 14:18]
+[ Foto ]
+
+Leninha, [2026.12.21 14:19]
+bom dia.
+
+Rompão, [2026.12.21 14:20]
+Ola boa tarde
+
+Vasques, [2026.12.21 14:20]
+Theodore obrigado pelo bónus de 100 dólares
+
+Lainam, [2026.12.21 14:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d8075bb956989388ea70e7dc179bf6bbcee9be34c300c991b3b1e8937a55dfcf.png)
+[Contexto 2](../../assets/originals/4f3baa5f91745cedf87370442273da31ed948b8ac86b3f23a47cdefb607e9a33.png)
+
+## Bloco 644
+
+[Imagem de contexto](../../assets/originals/79c182abdd2dd46554380eebeb442188012be3b3a87744a6e299c61a1c859b16.png)
+
+```text
+TIMI, [2026.12.21 14:13]
+Obrigado pela sua sugestão, mas tem de compreender que este conteúdo foi partilhado pelo próprio parceiro, e ele só queria contar a sua experiência a todos. Acho que todos devem aprender com o método dele — porque é que ele conseguiu ganhar 7773 euros em 2 meses. Acha que o que digo faz sentido?
+
+Alessandra Pereira, [2026.12.21 14:18]
+[ Foto ]
+
+Leninha, [2026.12.21 14:19]
+bom dia.
+
+Rompão, [2026.12.21 14:20]
+Ola boa tarde
+
+Vasques, [2026.12.21 14:20]
+Theodore obrigado pelo bónus de 100 dólares
+
+Lainam, [2026.12.21 14:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f3baa5f91745cedf87370442273da31ed948b8ac86b3f23a47cdefb607e9a33.png)
+[Contexto 2](../../assets/originals/79c182abdd2dd46554380eebeb442188012be3b3a87744a6e299c61a1c859b16.png)
+
+## Bloco 645
+
+[Imagem de contexto](../../assets/originals/5225999ac68d7ca56208c983afdad13207165bcf903c4a1f0a245a8f22f5cc58.png)
+
+```text
+mariocosta, [2026.12.21 14:10]
+[ Foto ]
+
+TIMI, [2026.12.21 14:13]
+Obrigado pela sua sugestão, mas tem de compreender que este conteúdo foi partilhado pelo próprio parceiro, e ele só queria contar a sua experiência a todos. Acho que todos devem aprender com o método dele — porque é que ele conseguiu ganhar 7773 euros em 2 meses. Acha que o que digo faz sentido?
+
+Alessandra Pereira, [2026.12.21 14:18]
+[ Foto ]
+
+Leninha, [2026.12.21 14:19]
+bom dia.
+
+Rompão, [2026.12.21 14:20]
+Ola boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79c182abdd2dd46554380eebeb442188012be3b3a87744a6e299c61a1c859b16.png)
+[Contexto 2](../../assets/originals/5225999ac68d7ca56208c983afdad13207165bcf903c4a1f0a245a8f22f5cc58.png)
+
+## Bloco 646
+
+[Imagem de contexto](../../assets/originals/d677673dcb59edb9068f8a9adbd887486c15b17aac2a36d7e95055e2e58f5179.png)
+
+```text
+mariocosta, [2026.12.21 14:10]
+[ Foto ]
+
+TIMI, [2026.12.21 14:13]
+Obrigado pela sua sugestão, mas tem de compreender que este conteúdo foi partilhado pelo próprio parceiro, e ele só queria contar a sua experiência a todos. Acho que todos devem aprender com o método dele — porque é que ele conseguiu ganhar 7773 euros em 2 meses. Acha que o que digo faz sentido?
+
+Alessandra Pereira, [2026.12.21 14:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5225999ac68d7ca56208c983afdad13207165bcf903c4a1f0a245a8f22f5cc58.png)
+[Contexto 2](../../assets/originals/d677673dcb59edb9068f8a9adbd887486c15b17aac2a36d7e95055e2e58f5179.png)
+
+## Bloco 647
+
+[Imagem de contexto](../../assets/originals/70c964d5b90574c704e4bbb4575fa051495720eda3b83c6a8f0006dc3fcbe4a1.png)
+
+```text
+mariocosta, [2026.12.21 14:10]
+[ Foto ]
+
+TIMI, [2026.12.21 14:13]
+Obrigado pela sua sugestão, mas tem de compreender que este conteúdo foi partilhado pelo próprio parceiro, e ele só queria contar a sua experiência a todos. Acho que todos devem aprender com o método dele — porque é que ele conseguiu ganhar 7773 euros em 2 meses. Acha que o que digo faz sentido?
+
+Alessandra Pereira, [2026.12.21 14:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d677673dcb59edb9068f8a9adbd887486c15b17aac2a36d7e95055e2e58f5179.png)
+[Contexto 2](../../assets/originals/70c964d5b90574c704e4bbb4575fa051495720eda3b83c6a8f0006dc3fcbe4a1.png)
+
+## Bloco 648
+
+[Imagem de contexto](../../assets/originals/79b11a881db07e0aa836648385d587d64e11e1d0100b08bf0b5f99304f51663a.png)
+
+```text
+Mozi, [2026.12.21 14:08]
+[ Foto ]
+
+mariocosta, [2026.12.21 14:10]
+[ Foto ]
+
+TIMI, [2026.12.21 14:13]
+Obrigado pela sua sugestão, mas tem de compreender que este conteúdo foi partilhado pelo próprio parceiro, e ele só queria contar a sua experiência a todos. Acho que todos devem aprender com o método dele — porque é que ele conseguiu ganhar 7773 euros em 2 meses. Acha que o que digo faz sentido?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/70c964d5b90574c704e4bbb4575fa051495720eda3b83c6a8f0006dc3fcbe4a1.png)
+[Contexto 2](../../assets/originals/79b11a881db07e0aa836648385d587d64e11e1d0100b08bf0b5f99304f51663a.png)
+
