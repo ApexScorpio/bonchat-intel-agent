@@ -192,3 +192,139 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/b86153d55c2a524d13d36e1a48c69d5d8c782622937a2ba165b5fe83a1ffb68b.png)
 [Contexto 2](../../assets/originals/eab9ebfdb9741ef2c90d2a08b8e5d15f098e7d0d5bead8e405148c64f01e26da.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/a18d5145a71f26f3e7c83958910e4179254e02c2ba13f49078fef40fa956d664.png)
+
+```text
+PHMLEITAO, [2026.12.21 18:02]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:03]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eab9ebfdb9741ef2c90d2a08b8e5d15f098e7d0d5bead8e405148c64f01e26da.png)
+[Contexto 2](../../assets/originals/a18d5145a71f26f3e7c83958910e4179254e02c2ba13f49078fef40fa956d664.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/14e29e47b637f50905569356d3d8784693c68c8f8987c4e1366c09950878cf18.png)
+
+```text
+PHMLEITAO, [2026.12.21 18:02]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:03]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e25aea1ad153bae3c4241092c01332556a2cc2e1ca1a7f5f2e785c4300be8b4e.png)
+[Contexto 2](../../assets/originals/14e29e47b637f50905569356d3d8784693c68c8f8987c4e1366c09950878cf18.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/d71f9a9de80df3a4687524165655cce56bc423ca00da91470ce437dc66f29587.png)
+
+```text
+António Gomes, [2026.12.21 18:02]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:02]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/14e29e47b637f50905569356d3d8784693c68c8f8987c4e1366c09950878cf18.png)
+[Contexto 2](../../assets/originals/d71f9a9de80df3a4687524165655cce56bc423ca00da91470ce437dc66f29587.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/a67db6ad3ecc959a361f2f5c2bd0d265611d656ea79a6fc0ac259ff6a057ce9d.png)
+
+```text
+António Gomes, [2026.12.21 18:02]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:02]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c657cfc4941634806702f207a639d7043b0abc0bb69d09b58f6c9094e496e04d.png)
+[Contexto 2](../../assets/originals/a67db6ad3ecc959a361f2f5c2bd0d265611d656ea79a6fc0ac259ff6a057ce9d.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/de7c3f0f236d4dbb4ae5fed11e07923b11a1d1d5053e0a2757d3add430cd2be9.png)
+
+```text
+Davi, [2026.12.21 18:02]
+boa tarde
+
+António Gomes, [2026.12.21 18:02]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a67db6ad3ecc959a361f2f5c2bd0d265611d656ea79a6fc0ac259ff6a057ce9d.png)
+[Contexto 2](../../assets/originals/de7c3f0f236d4dbb4ae5fed11e07923b11a1d1d5053e0a2757d3add430cd2be9.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/3b0363ccff28a66791112ae80c33640d58bd6f05af7230ad6cd490bb8a235eaa.png)
+
+```text
+Antonieta, [2026.12.21 18:02]
+[ Foto ]
+
+Davi, [2026.12.21 18:02]
+boa tarde
+
+António Gomes, [2026.12.21 18:02]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24d545629f9f5d8fe0ee943275414ae18db198603793a0910ccec67760f16520.png)
+[Contexto 2](../../assets/originals/3b0363ccff28a66791112ae80c33640d58bd6f05af7230ad6cd490bb8a235eaa.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/f61333057d4c114ffa68a0bb1a6e44489009aa6bdca62066ec8f85bd8ed89652.png)
+
+```text
+Antonieta, [2026.12.21 18:02]
+[ Foto ]
+
+Davi, [2026.12.21 18:02]
+boa tarde
+
+António Gomes, [2026.12.21 18:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b0363ccff28a66791112ae80c33640d58bd6f05af7230ad6cd490bb8a235eaa.png)
+[Contexto 2](../../assets/originals/f61333057d4c114ffa68a0bb1a6e44489009aa6bdca62066ec8f85bd8ed89652.png)
+
