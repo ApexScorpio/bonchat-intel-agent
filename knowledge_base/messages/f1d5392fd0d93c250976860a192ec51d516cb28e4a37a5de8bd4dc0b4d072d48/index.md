@@ -854,3 +854,53 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/00b9069a107b8d8fd3d8d05d3048a7db2501f24e5316b39a1825d20a102c5050.png)
 [Contexto 8](../../assets/originals/83df5e631d0b3eb1c1c5bfb68ca3af87528e378b74dfe279f99f220b5c9fd273.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/13fd9309b83f65a02848ffbe0fff6f84d0a8ce8295191ecd0d8a452ecbde98e5.png)
+
+```text
+Sofia, [2026.12.20 22:16]
+[ Foto ]
+
+Andre, [2026.12.20 22:29]
+Olá a todos! 👋😊
+
+Sou o Adriano! 🎉 Hoje consegui recrutar um novo membro para a minha equipa. 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Recompensa de recrutamento: 195 USDT
+💵 Recompensa adicional de 50% pelo recrutamento: 97,5 USDT
+💵 Recompensa do gestor: 100 USDT
+
+💰 Total de recompensas: 195 + 97,5 + 100 = 392,5 USDT
+
+O meu amigo recebeu também o direito de utilizar o equipamento T5 durante 5 dias: 63 + 63 + 63 + 63 + 63 = 315 USDT.
+
+Um agradecimento especial ao meu gestor, Alexey, e à empresa TIMI por todo o apoio e orientação! 🙏❤️
+
+Andre, [2026.12.20 22:32]
+[ Foto ]
+
+Carolina Costa, [2026.12.20 22:33]
+[ Foto ]
+
+Vitória Rodrigues, [2026.12.20 22:44]
+[ Foto ]
+
+Fátima Pires, [2026.12.20 22:50]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 23:04]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83df5e631d0b3eb1c1c5bfb68ca3af87528e378b74dfe279f99f220b5c9fd273.png)
+[Contexto 2](../../assets/originals/50ae317d162f31ce20ba038a95f75d5dde13e2476397ce0aeadfe9678d01f6aa.png)
+[Contexto 3](../../assets/originals/39645e81bb6ea566fcd201f42310a863b8fd1de5d9eef17bef401585cb8cd59d.png)
+[Contexto 4](../../assets/originals/07d6445e3864e2b29f33cedf3a9c4d9b5b3c57040437ab4b0729a01dd1063867.png)
+[Contexto 5](../../assets/originals/359858ccbb130c7fd29fd869ef52033f3975960bed2fdbc8747fb32e864e4939.png)
+[Contexto 6](../../assets/originals/445bb7556a949292caa704a6b225303fe3dc7cb8f5e250ed9c94f89117cb216e.png)
+[Contexto 7](../../assets/originals/054394ee026e54f267a50d0022eb89770edf59df678fc951e37f93b53db0b8be.png)
+[Contexto 8](../../assets/originals/13fd9309b83f65a02848ffbe0fff6f84d0a8ce8295191ecd0d8a452ecbde98e5.png)
+
