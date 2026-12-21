@@ -5639,3 +5639,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2c64ee8eb71932025bce7e1a38590d0631f517c4428c34e62381d20fc4ba409f.png)
 [Contexto 8](../../assets/originals/49df39f91b35aabea51a867bfecf067f5c467a59629002e8de71961e74d24dcb.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/d9275c6c9a72ca1fba213fbf2047c241a34624f3791a98b1dac8c179b73e5017.png)
+
+```text
+Licínio Carvalho, [2026.12.20 19:36]
+vamos que vamos
+
+TIMI--NO.08, [2026.12.20 19:36]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 19:36]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 19:36]
+[ Foto ]
+
+TIMI, [2026.12.20 19:37]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:37]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:46]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:46]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:46]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:46]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49df39f91b35aabea51a867bfecf067f5c467a59629002e8de71961e74d24dcb.png)
+[Contexto 2](../../assets/originals/76161cc3a1b3d8baa34664b212fe2f5c73776c2d2776a962d3881629f9ee6991.png)
+[Contexto 3](../../assets/originals/0e8ec42fb09f317a3c08a545a15da42ea79c35ef41f437d9572858e696ae071e.png)
+[Contexto 4](../../assets/originals/e9e51b00c6e675dae6e1eaa1d6ab32f0ac63f21a4cd4678b00e8f3ca5b9b89e4.png)
+[Contexto 5](../../assets/originals/106674ea87d38c97e6b55097b87d0898c7f3549d35f76374bd2c056fe4669c15.png)
+[Contexto 6](../../assets/originals/3adba872e4d656d270cf01836769a3141af60fdc74d5674d3ee85568e876904d.png)
+[Contexto 7](../../assets/originals/f3967c39da6cf4ebbd7c4887d886e813562513053b26c1e4f87a42d40c9f5c68.png)
+[Contexto 8](../../assets/originals/d9275c6c9a72ca1fba213fbf2047c241a34624f3791a98b1dac8c179b73e5017.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/fcd4603c2ae905c861a5c03dc0758fba9db787f9c3c78ff034a57bd696d362a0.png)
+
+```text
+TIMI--NO.08, [2026.12.20 19:36]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 19:36]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 19:36]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 19:36]
+[ Foto ]
+
+Licínio Carvalho, [2026.12.20 19:36]
+vamos que vamos
+
+TIMI--NO.08, [2026.12.20 19:36]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.20 19:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d9275c6c9a72ca1fba213fbf2047c241a34624f3791a98b1dac8c179b73e5017.png)
+[Contexto 2](../../assets/originals/512aaaf31f4800ba5644030d5c5d7602bb312d3440132bbdce83b3f0df4c2ba4.png)
+[Contexto 3](../../assets/originals/ea031fb37fcccefa16b627b22eaaf2795146c968ac7ed5ffa6f5efd3fde4dbe6.png)
+[Contexto 4](../../assets/originals/0d82b9d3166799f8ca9ee23b59ddf35a6f732e9539109b7c14f6a663a505b8dd.png)
+[Contexto 5](../../assets/originals/91581c0923c17e8a30fa08768032c2ea2c49bb63c80a398dac0c90ccee9cf6c5.png)
+[Contexto 6](../../assets/originals/e3cb21f69bf6ca774330b172babe7f64bc6459b02bdb41e2fe37937415cc0347.png)
+[Contexto 7](../../assets/originals/f3cf7bdeaaa9f117b81e4103f809799dbb8727b996f10fa2a13a5e6d08e3b846.png)
+[Contexto 8](../../assets/originals/fcd4603c2ae905c861a5c03dc0758fba9db787f9c3c78ff034a57bd696d362a0.png)
+
