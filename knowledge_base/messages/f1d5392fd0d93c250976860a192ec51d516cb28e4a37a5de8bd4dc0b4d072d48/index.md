@@ -2158,3 +2158,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e1e4545980a0d8f1382e52198c7273784028cf7bc22779ce1bda3465b9815947.png)
 [Contexto 8](../../assets/originals/5f2f4739ad89bede0875bffbfa14e3b314aebdf2376e6681c29235225c98b2c9.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/8da3167f433a43e57b1dab5cebcb24756444162910114f7168e810c448492a69.png)
+
+```text
+João Dias, [2026.12.20 16:04]
+[ Vídeo ]
+
+Madalena, [2026.12.20 16:17]
+[ Foto ]
+
+Laura, [2026.12.20 16:36]
+[ Foto ]
+
+Aguilar, [2026.12.20 16:42]
+[ Foto ]
+
+ivone manjate, [2026.12.20 16:45]
+ola
+
+Pedro Tomas, [2026.12.20 16:46]
+gestor Theodore melhor Gestor do ano
+
+António Gomes, [2026.12.20 16:47]
+[ Foto ]
+
+Graziele, [2026.12.20 16:52]
+Olá a todos! Sou a Graziele.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f712b323b1fb98049c11e757938db5752474b969ff3b4cd72193eaa04b4b44be.png)
+[Contexto 2](../../assets/originals/97794b3c9e8e83f323ffc5d22722596d9601a9def277c418ec3886545623f32f.png)
+[Contexto 3](../../assets/originals/0ccab97bf73515586ae58394db2988d9464f50fe991c36b9992b55aba31aca42.png)
+[Contexto 4](../../assets/originals/750095cb575853b0e38c1654dca0b353f0946f7eb8c7bfe90c3285c9039f503e.png)
+[Contexto 5](../../assets/originals/3974bc08da194b95e44194571ffd616852d70e659abeba2688f74c84403e97ee.png)
+[Contexto 6](../../assets/originals/50548829564a95efe19d1b0530c12e87089c17badf5ff8e86396b1ba8427c4b9.png)
+[Contexto 7](../../assets/originals/9178d2a364764b13581b0b56f49bb0722585106344ee9736d80173d143ffed2c.png)
+[Contexto 8](../../assets/originals/8da3167f433a43e57b1dab5cebcb24756444162910114f7168e810c448492a69.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/0e3e336e6a3d9b7beb8459aba665d87f711676e61916e1b0b9aa098a5e13353f.png)
+
+```text
+Aguilar, [2026.12.20 15:29]
+[ Foto ]
+
+Aguilar, [2026.12.20 15:29]
+Boa, eu já comprei o meu. Vamos lá pessoal, é só até o dia 22/12. Não vamos perder tempo. huhuu 💪🏻💪🏻💪🏻💪🏻💪🏻
+
+Carlos, [2026.12.20 15:30]
+[ Foto ]
+
+Carlos, [2026.12.20 15:30]
+Também já ajudei os membros da equipa a preparar 100 USDT nas respetivas contas TIMI MALL.
+
+Margarida, [2026.12.20 15:48]
+[ Foto ]
+
+Ricardo Mric, [2026.12.20 15:52]
+[ Foto ]
+
+Ricardo Mric, [2026.12.20 15:52]
+Gratos
+
+João Dias, [2026.12.20 16:04]
+[ Vídeo ]
+
+Madalena, [2026.12.20 16:17]
+[ Foto ]
+
+Laura, [2026.12.20 16:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8da3167f433a43e57b1dab5cebcb24756444162910114f7168e810c448492a69.png)
+[Contexto 2](../../assets/originals/8e6dbe86274fd8d83a29ad57b70bad23f26bb5692da4bbd41a80127d41245467.png)
+[Contexto 3](../../assets/originals/e35ef7b31a1f0f3a982275770b89f39697d731eb5feff7fba8978da6387a993d.png)
+[Contexto 4](../../assets/originals/ec0f1c5c158f2a0df7c1128bf31dc2d71969ab9066c886e82c2d4a128e75292b.png)
+[Contexto 5](../../assets/originals/f1edbe02daf389c3e6b2fb1b628c14c670b5a853a8af9ec9a8b4b041056cb92c.png)
+[Contexto 6](../../assets/originals/ef81c1b3c570d750538aa578aec65a729dce7a378ffd3dcc498ff08df7cf1586.png)
+[Contexto 7](../../assets/originals/a81e2fad26446311d0a1419dc3aaf6fb63a5fb3a32cc68cee8344ac02bb2095f.png)
+[Contexto 8](../../assets/originals/0e3e336e6a3d9b7beb8459aba665d87f711676e61916e1b0b9aa098a5e13353f.png)
+
