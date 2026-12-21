@@ -23051,3 +23051,213 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/59d3d051cd8a5872a2dec6fa7a980ecae604b0c1749229213df2843e88cab272.png)
 [Contexto 2](../../assets/originals/427b184aa8436d5f79bf57a4041579138beecc966213512b875090b04622ae8f.png)
 
+## Bloco 883
+
+[Imagem de contexto](../../assets/originals/9331f85d516b2619c0d920243d164184fd55d010c6f419d25a86a62355fbe2e2.png)
+
+```text
+TIMI, [2026.12.21 13:11]
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+TIMI, [2026.12.21 13:11]
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Comprar o dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Comprar o dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Comprar o dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+TIMI, [2026.12.21 13:11]
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+TIMI, [2026.12.21 13:12]
+[ Foto ]
+
+TIMI, [2026.12.21 13:12]
+Hoje à noite, às 20h00, pedimos a todos os responsáveis de equipa e agentes que participem pontualmente na reunião do grupo de elite. Vamos aguardar juntos para ver que parceiros vão receber os grandes prémios da sorte esta noite; o número total de prémios é 72.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/427b184aa8436d5f79bf57a4041579138beecc966213512b875090b04622ae8f.png)
+[Contexto 2](../../assets/originals/9331f85d516b2619c0d920243d164184fd55d010c6f419d25a86a62355fbe2e2.png)
+
+## Bloco 884
+
+[Imagem de contexto](../../assets/originals/ef70c93ba969cf80312a47561b1432689867439fa1b1fc9ed037672feb91079e.png)
+
+```text
+TIMI, [2026.12.21 13:10]
+[ Foto ]
+
+TIMI, [2026.12.21 13:10]
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+TIMI, [2026.12.21 13:10]
+Até às 23h59 do dia 23 de dezembro!
+
+TIMI, [2026.12.21 13:11]
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+TIMI, [2026.12.21 13:11]
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Comprar o dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Comprar o dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Comprar o dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+TIMI, [2026.12.21 13:11]
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+TIMI, [2026.12.21 13:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9331f85d516b2619c0d920243d164184fd55d010c6f419d25a86a62355fbe2e2.png)
+[Contexto 2](../../assets/originals/ef70c93ba969cf80312a47561b1432689867439fa1b1fc9ed037672feb91079e.png)
+
+## Bloco 885
+
+[Imagem de contexto](../../assets/originals/30307250889e9db56239fc26285f971d37036f6ac7a051d06c02938f970f05f1.png)
+
+```text
+TIMI, [2026.12.21 13:10]
+[ Foto ]
+
+TIMI, [2026.12.21 13:10]
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+TIMI, [2026.12.21 13:10]
+Até às 23h59 do dia 23 de dezembro!
+
+TIMI, [2026.12.21 13:11]
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+TIMI, [2026.12.21 13:11]
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Comprar o dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Comprar o dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Comprar o dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+TIMI, [2026.12.21 13:11]
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef70c93ba969cf80312a47561b1432689867439fa1b1fc9ed037672feb91079e.png)
+[Contexto 2](../../assets/originals/30307250889e9db56239fc26285f971d37036f6ac7a051d06c02938f970f05f1.png)
+
+## Bloco 886
+
+[Imagem de contexto](../../assets/originals/efdfbb134d23c9de4ced3e9fcd7071c717d4e993d97d81a6034eb763974dd414.png)
+
+```text
+TIMI, [2026.12.21 13:10]
+Por fim, vou dar-vos uma boa notícia.
+
+TIMI, [2026.12.21 13:10]
+[ Foto ]
+
+TIMI, [2026.12.21 13:10]
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+TIMI, [2026.12.21 13:10]
+Até às 23h59 do dia 23 de dezembro!
+
+TIMI, [2026.12.21 13:11]
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30307250889e9db56239fc26285f971d37036f6ac7a051d06c02938f970f05f1.png)
+[Contexto 2](../../assets/originals/efdfbb134d23c9de4ced3e9fcd7071c717d4e993d97d81a6034eb763974dd414.png)
+
+## Bloco 887
+
+[Imagem de contexto](../../assets/originals/525a7606c8a1b07eb27e9f755fba1477f238c1b68954673f2409836c113b3a58.png)
+
+```text
+Monteiro, [2026.12.21 13:10]
+sim
+
+Dayellen, [2026.12.21 13:10]
+Quero fazer meu melhor
+
+Moraes, [2026.12.21 13:10]
+Claro, quero fazer o meu melhor
+
+TIMI, [2026.12.21 13:10]
+As oportunidades têm de ser conquistadas por nós próprios, e as honras têm de ser provadas com ações! Vamos trabalhar juntos para pôr um ponto final brilhante em 2026 e receber 2027 com melhores resultados!
+
+TIMI, [2026.12.21 13:10]
+Por fim, vou dar-vos uma boa notícia.
+
+TIMI, [2026.12.21 13:10]
+[ Foto ]
+
+TIMI, [2026.12.21 13:10]
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+TIMI, [2026.12.21 13:10]
+Até às 23h59 do dia 23 de dezembro!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/efdfbb134d23c9de4ced3e9fcd7071c717d4e993d97d81a6034eb763974dd414.png)
+[Contexto 2](../../assets/originals/525a7606c8a1b07eb27e9f755fba1477f238c1b68954673f2409836c113b3a58.png)
+
+## Bloco 888
+
+[Imagem de contexto](../../assets/originals/90759daa0939d5fec368904cc1f36b06a214ba4287b06ccb1a3081d27dfb4115.png)
+
+```text
+Arthur, [2026.12.21 13:10]
+sim
+
+Iuliana Sacara, [2026.12.21 13:10]
+sim
+
+Marcus, [2026.12.21 13:10]
+sim
+
+Mateus, [2026.12.21 13:10]
+sim
+
+Lazara Duarte, [2026.12.21 13:10]
+sim, demais
+
+Monteiro, [2026.12.21 13:10]
+sim
+
+Dayellen, [2026.12.21 13:10]
+Quero fazer meu melhor
+
+Moraes, [2026.12.21 13:10]
+Claro, quero fazer o meu melhor
+
+TIMI, [2026.12.21 13:10]
+As oportunidades têm de ser conquistadas por nós próprios, e as honras têm de ser provadas com ações! Vamos trabalhar juntos para pôr um ponto final brilhante em 2026 e receber 2027 com melhores resultados!
+
+TIMI, [2026.12.21 13:10]
+Por fim, vou dar-vos uma boa notícia.
+
+TIMI, [2026.12.21 13:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/525a7606c8a1b07eb27e9f755fba1477f238c1b68954673f2409836c113b3a58.png)
+[Contexto 2](../../assets/originals/90759daa0939d5fec368904cc1f36b06a214ba4287b06ccb1a3081d27dfb4115.png)
+
