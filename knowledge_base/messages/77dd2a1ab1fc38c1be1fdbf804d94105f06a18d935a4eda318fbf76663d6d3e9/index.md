@@ -1317,3 +1317,141 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b3397984fe3f44857b2ffe53388a28e67d243ec2b56277ae548f15f8251db17e.png)
 [Contexto 8](../../assets/originals/13d8f0aec1d14e9588287e0c65535830ca3a516290a1ed597c801e9c44cc1658.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/5278970e3a47ddd378ef1df95514676b227a6f5fe16e3ab2083db56b11b9ec19.png)
+
+```text
+Silva, [2026.12.20 15:12]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 354 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Aline, [2026.12.20 15:56]
+[ Foto ]
+
+Yolanda, [2026.12.20 16:01]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.20 16:02]
+[ Foto ]
+
+Fábio Dias, [2026.12.20 16:20]
+[ Vídeo ]
+
+Moises Luz, [2026.12.20 16:28]
+Olá a todos! Sou a Moisés. 🎉
+
+Com o meu esforço e a colaboração dos meus colegas de equipa, consegui ajudar dois membros L1 a serem promovidos a Agentes de Nível 1, tendo também conseguido alcançar a posição de Agente de Nível 2!
+
+Com esta promoção, recebi uma recompensa de 200 USDT e o salário dos agentes aumentou de 90 USDT para 180 USDT!
+
+Quero agradecer ao meu gerente Alexey pelo apoio. Esta conquista é não só o reconhecimento do meu esforço pessoal, mas também o resultado do crescimento de toda a equipa. 💪
+
+Espero que a minha experiência incentive mais parceiros a participarem ativamente na construção da equipa e a ajudarem outras pessoas a crescer. Com objetivos claros, ação e perseverança, todos podemos alcançar novas conquistas! 🚀
+
+TIMI, [2026.12.20 16:32]
+[ Vídeo ]
+
+TIMI, [2026.12.20 16:32]
+🔥 🔥 🔥 Desde a expansão de lojas parceiras até à participação em atividades relacionadas com a Record Europa, que disposição de mercado tem a TIMI para o futuro?
+
+A Raquel e os seus parceiros partilharam na entrevista o percurso de desenvolvimento da TIMI, bem como o planeamento de mercado para 2027 e 2028.
+
+Que desenvolvimentos futuros merecem a nossa expectativa? Depois de verem esta entrevista com atenção, acredito que terão uma compreensão mais profunda da direção de desenvolvimento da TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13d8f0aec1d14e9588287e0c65535830ca3a516290a1ed597c801e9c44cc1658.png)
+[Contexto 2](../../assets/originals/743f7ccfbffced451362f98994a48a39a548f98bfdc3e4d1243dad989c7675ac.png)
+[Contexto 3](../../assets/originals/0e2e8b7c13f98c8262943d41809783ae193d62bbf4bf8e8cbade1fd07386695f.png)
+[Contexto 4](../../assets/originals/258fe204f4f8a872d445102a0a5f342ec437a749196c08cca69cd1ff38894edc.png)
+[Contexto 5](../../assets/originals/1acc5238477809fe65a99f7ecb3c0bbf1b4cd0a2716886fdef268441e95f3676.png)
+[Contexto 6](../../assets/originals/df55fd6413108b6ce86acf97347f5a0e0a3010ef93f26873527282d5ecb500f6.png)
+[Contexto 7](../../assets/originals/6643b5ff577223faee5a393b013a1caaf9d78544f41fbf294009a39d6a57e257.png)
+[Contexto 8](../../assets/originals/5278970e3a47ddd378ef1df95514676b227a6f5fe16e3ab2083db56b11b9ec19.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/1e6f55e0b47fad38abaffae52ba5b8942dcd508b5a8887f1842ec6062b5ff1df.png)
+
+```text
+TIMI, [2026.12.20 13:49]
+❗️Quando as pessoas à vossa volta não vos compreendem, ou até questionam as vossas escolhas, como é que lidam com isso?
+
+👏O Francisco partilhou, com base na sua própria experiência, como lidar com opiniões diferentes, respeitar as escolhas de cada um e a importância de os membros da equipa se ajudarem mutuariamente.
+
+📌Que experiências dignas de reflexão partilhou ele? Acreditamos que, depois de verem este vídeo com atenção, terão uma perceção diferente!
+
+Aline, [2026.12.20 14:13]
+[ Foto ]
+
+Aline, [2026.12.20 14:13]
+Francisco e Cris, quero deixar-vos um agradecimento muito especial! ❤️
+
+Ficámos verdadeiramente felizes com a vossa presença. Foi uma enorme honra receber no jantar da nossa equipa o Embaixador Oficial da TIMI, Francisco Roberto, acompanhado pela sua esposa, Cris.
+
+Agradeço-vos, de coração, por terem aceite o nosso convite e pela disponibilidade imediata. Francisco, obrigada pelas palavras de incentivo e motivação que dirigiste aos nossos parceiros e respetivos convidados. Tenho a certeza de que a tua mensagem veio acrescentar muito a esta noite, despertando ainda mais entusiasmo, confiança e vontade de conhecer melhor o projeto TIMI.
+
+Foi muito especial poder contar convosco neste momento tão importante para a nossa equipa.
+
+Obrigada pela proximidade, simpatia e por terem contribuído para tornar este jantar ainda mais especial.
+
+Esperamos voltar a partilhar muitos momentos assim convosco!
+
+Um grande beijinho e o nosso sincero agradecimento aos dois! 💚🖤💛
+
+Raquel Raimundo, [2026.12.20 14:20]
+[ Vídeo ]
+
+Hugo Valério Assistente, [2026.12.20 14:25]
+Estarei presente e avisei a minha equipa
+
+Luisa, [2026.12.20 14:48]
+ola boa tarde
+
+Andrade, [2026.12.20 15:11]
+Olá a todos! Sou a Bárbara.
+
+Hoje, consegui ajudar o meu colega de equipa Marcelo a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite! 💰
+
+Silva, [2026.12.20 15:12]
+Olá a todos! Sou a Marcelo.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 354 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Aline, [2026.12.20 15:56]
+[ Foto ]
+
+Yolanda, [2026.12.20 16:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5278970e3a47ddd378ef1df95514676b227a6f5fe16e3ab2083db56b11b9ec19.png)
+[Contexto 2](../../assets/originals/325385a8ec73486710c250fd52d04087ab820add03bd90b6c9393bc5077f6830.png)
+[Contexto 3](../../assets/originals/7b624623c2cf6d5ebca730f82bd73b579897772e607ed30d84f8a5617edbfe72.png)
+[Contexto 4](../../assets/originals/f114c26dc62812fb558cd29cec1cf185be0498dc7921c4e4be83b639ff98a24b.png)
+[Contexto 5](../../assets/originals/a685567a9ddc71b251a7ab34dc5161ebeae648fb7904141dc18ae23407bee5f4.png)
+[Contexto 6](../../assets/originals/fe216ae9144d74b06f64532e0616eeafce87ef55048c4b519e9cd260de173fe7.png)
+[Contexto 7](../../assets/originals/5bf9914c36e5a15262bbb9f0742ef1a9627e65317767cb9a286601abb76beb98.png)
+[Contexto 8](../../assets/originals/1e6f55e0b47fad38abaffae52ba5b8942dcd508b5a8887f1842ec6062b5ff1df.png)
+
