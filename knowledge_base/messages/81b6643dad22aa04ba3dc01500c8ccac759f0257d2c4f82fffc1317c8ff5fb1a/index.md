@@ -2723,3 +2723,169 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/dca2264baa2dd9cb8e261ad8a63b2e0bb4ab5237ff81361c6ae9cd4162e623f8.png)
 [Contexto 2](../../assets/originals/a39dcefdf1cef7fe2f7544fbfeba580977fc11b303a89a66df522cbe1b424768.png)
 
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/a1e99992b752f5361c08f43315e77a08098cd04eefd5a966b94f2e51442b0069.png)
+
+```text
+Arlete, [2026.12.21 17:16]
+Bom dia
+
+ismael, [2026.12.21 17:19]
+[ Foto ]
+
+ritha, [2026.12.21 17:21]
+[ Foto ]
+
+Sandra Santos, [2026.12.21 17:21]
+Boa tarde
+
+ritha, [2026.12.21 17:21]
+salário de agente recebido, obrigada James , obrigada Timi 🚀
+
+miss, [2026.12.21 17:21]
+Que locais dessa zona são mais adequados para promover a bicicleta partilhada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/78ca11bcbc3f5f162fdfadc89ce3140ae650567354f7524516f9ab43906659b3.png)
+[Contexto 2](../../assets/originals/a1e99992b752f5361c08f43315e77a08098cd04eefd5a966b94f2e51442b0069.png)
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/a5f189c7839ccaf65dad938afeb699d4e433eef9f864707e6a552e75ab887048.png)
+
+```text
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+
+Emanuel Q, [2026.12.21 17:15]
+Bom dia família TIMI
+
+Arlete, [2026.12.21 17:16]
+Bom dia
+
+ismael, [2026.12.21 17:19]
+[ Foto ]
+
+ritha, [2026.12.21 17:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b9e79e7d6dc58add1245d7743984c20fe7b3673e4dbac3942716e6f8ed099129.png)
+[Contexto 2](../../assets/originals/a5f189c7839ccaf65dad938afeb699d4e433eef9f864707e6a552e75ab887048.png)
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/42ef62d9fe0afc87aae1b4832b3ac2e466e08fbf6a3fe629976c47b841567b1e.png)
+
+```text
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+
+Emanuel Q, [2026.12.21 17:15]
+Bom dia família TIMI
+
+Arlete, [2026.12.21 17:16]
+Bom dia
+
+ismael, [2026.12.21 17:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a5f189c7839ccaf65dad938afeb699d4e433eef9f864707e6a552e75ab887048.png)
+[Contexto 2](../../assets/originals/42ef62d9fe0afc87aae1b4832b3ac2e466e08fbf6a3fe629976c47b841567b1e.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/da4e7c18864e547fcfc1e5842c8147acb927dfdcf965062cc09ba393f40e084a.png)
+
+```text
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+
+Emanuel Q, [2026.12.21 17:15]
+Bom dia família TIMI
+
+Arlete, [2026.12.21 17:16]
+Bom dia
+
+ismael, [2026.12.21 17:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42ef62d9fe0afc87aae1b4832b3ac2e466e08fbf6a3fe629976c47b841567b1e.png)
+[Contexto 2](../../assets/originals/da4e7c18864e547fcfc1e5842c8147acb927dfdcf965062cc09ba393f40e084a.png)
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/9262711710fa14ed26aa55947334e536a3929198d8b01e59005b07364d48b0e8.png)
+
+```text
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+
+Emanuel Q, [2026.12.21 17:15]
+Bom dia família TIMI
+
+Arlete, [2026.12.21 17:16]
+Bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/da4e7c18864e547fcfc1e5842c8147acb927dfdcf965062cc09ba393f40e084a.png)
+[Contexto 2](../../assets/originals/9262711710fa14ed26aa55947334e536a3929198d8b01e59005b07364d48b0e8.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/aada66f26487fcd6b8bc47c01aa9038d301f2258a15845fd2517baae84d0a803.png)
+
+```text
+Fátima Pires, [2026.12.21 17:13]
+Sim acredito que vai atrair mais residentes para experimentar
+
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9262711710fa14ed26aa55947334e536a3929198d8b01e59005b07364d48b0e8.png)
+[Contexto 2](../../assets/originals/aada66f26487fcd6b8bc47c01aa9038d301f2258a15845fd2517baae84d0a803.png)
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/90c1565e7219d51054284b61ff4037dc43dd42aa5f8927862a76b8528b6c8bad.png)
+
+```text
+Jéssica Ramos, [2026.12.21 17:11]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.21 17:11]
+hoje solicitei mais um saque, agora é só aguardar 🙏❤️
+
+Fátima Pires, [2026.12.21 17:13]
+Sim acredito que vai atrair mais residentes para experimentar
+
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aada66f26487fcd6b8bc47c01aa9038d301f2258a15845fd2517baae84d0a803.png)
+[Contexto 2](../../assets/originals/90c1565e7219d51054284b61ff4037dc43dd42aa5f8927862a76b8528b6c8bad.png)
+
