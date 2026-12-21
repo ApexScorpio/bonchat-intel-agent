@@ -1009,3 +1009,81 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/49f7e82cd11f277edaa530df875422171d284b31ae72b9e625a4d36f35c8095d.png)
 [Contexto 8](../../assets/originals/6f6d92aa54afd650ddc8d7f0828504164ccc8fafd39b79aa87629556a9af61c9.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/d95294b989bd0a26f069c9a102de6d1764d35e44b376df86d0e0c0ff0ba81125.png)
+
+```text
+Santiago, [2026.12.19 15:41]
+[ Foto ]
+
+Santiago, [2026.12.19 15:41]
+Mais um levantamento com sucesso
+
+Mónica Pinheiro, [2026.12.19 17:42]
+quando vai aver reunião de agente
+
+Nuno Ferreira TIMI, [2026.12.19 18:26]
+[ Foto ]
+
+FabioPires, [2026.12.19 20:22]
+Boa noite
+
+Morais.H, [2026.12.19 20:28]
+Eu sou o Morais, e hoje pedi ao gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é certamente possível concluir.
+
+Número de pessoas na equipa: 69
+Objetivo do desafio: 100
+Tempo do desafio: 31 dezembro 
+Recompensa do desafio: Xiaomi 18 Pro Max 
+
+Espero, através da minha própria ação, concluir o desafio e receber a recompensa, e também espero dinamizar a equipa para progredir e crescer em conjunto.
+
+Rui Santos, [2026.12.19 21:53]
+💪💪💪💪
+
+Micaela, [2026.12.19 22:19]
+Minha L1 vais conseguir ♥️
+
+Bica, [2026.12.19 23:06]
+[ Foto ]
+
+Bica, [2026.12.19 23:06]
+Hoje troquei os meus pontos por artigos de roupa. Obrigado Theodore.
+
+Theodore, [2026.12.20 00:00]
+[ Vídeo ]
+
+Theodore, [2026.12.20 00:00]
+[ Vídeo ]
+
+Theodore, [2026.12.20 00:01]
+🚨 Último dia! A campanha de bónus por tempo limitado está quase a acabar!
+
+🎁 Comissão de recrutamento aumenta 50%!
+🎁 O novo parceiro que aderir pode experimentar o equipamento de um nível acima durante 5 dias. Por exemplo, se comprar T4, pode experimentar o T5 e receber até 315 USDT em 5 dias!
+
+📢 A oportunidade é hoje! Partilha já a informação da campanha, avisa os membros da equipa e os amigos interessados e agarra a última oportunidade de participar!
+
+❤️ Se deixares passar hoje, só na próxima! Aproveita o último dia, recebe o bónus por tempo limitado e entra em 2027 com tudo!
+
+⏰ A campanha termina a 20 de dezembro, acaba hoje!
+
+Theodore, [2026.12.20 10:07]
+Bom dia a todos.
+
+Marcia, [2026.12.20 10:58]
+Bom diaa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f6d92aa54afd650ddc8d7f0828504164ccc8fafd39b79aa87629556a9af61c9.png)
+[Contexto 2](../../assets/originals/326648e34db81676d21512cd8c8c89853b753d1dabff38b36a73a5ef55308e32.png)
+[Contexto 3](../../assets/originals/92e4195abcf65af7ef54f76d08718f108fad6054573ae431c6ee083356c88f49.png)
+[Contexto 4](../../assets/originals/bb3125816850e9ecb4350a705f70e0730fbaba10056dd499690fac652fc69e73.png)
+[Contexto 5](../../assets/originals/1dec5aedc6ea1749c785f4bbe48a3ba6098fe0d0c986946c4bd7c6958a78832a.png)
+[Contexto 6](../../assets/originals/3974760a76d18ba7ca5ac0fc3e310436de19793c9331e01be44ed7ca25a9bfc0.png)
+[Contexto 7](../../assets/originals/6a82eee687633e1548f064bd6fd589595e729e7eb69cc8d686e8fbe94d50451f.png)
+[Contexto 8](../../assets/originals/d95294b989bd0a26f069c9a102de6d1764d35e44b376df86d0e0c0ff0ba81125.png)
+
