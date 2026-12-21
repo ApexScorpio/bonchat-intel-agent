@@ -16590,3 +16590,168 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/0341de649c775c0139b7f34d8b66e69447dce40c6a3a2554b6c0dddcca7093b0.png)
 [Contexto 2](../../assets/originals/420648112288797729f154c4bae60b48c994fb5ba19773a117b00f5897e82c42.png)
 
+## Bloco 656
+
+[Imagem de contexto](../../assets/originals/38c0b30e8a97c45d45f6136cd9efc9a81f52f704905adeebdf3c336dea8ef0cd.png)
+
+```text
+Diogo Salvado, [2026.12.21 13:59]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:59]
+[ Arquivo : vft1206718327075687098.mp4 ]
+
+Fénix Infinity, [2026.12.21 13:59]
+Este vídeo está muito bem conseguido.
+É curto, consistente nos primeiros 30 segundos deu toda a informação importante.
+Muitos Parabéns 
+É exactamente assim que todos deveriam fazer.
+
+MENTE MILIONÁRIA, [2026.12.21 14:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/420648112288797729f154c4bae60b48c994fb5ba19773a117b00f5897e82c42.png)
+[Contexto 2](../../assets/originals/38c0b30e8a97c45d45f6136cd9efc9a81f52f704905adeebdf3c336dea8ef0cd.png)
+
+## Bloco 657
+
+[Imagem de contexto](../../assets/originals/1c1a9afbcb736954a6ff9d2e6bd3e193af11bb136e6ec477ad65b2803869bc23.png)
+
+```text
+sara, [2026.12.21 13:57]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 13:59]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:59]
+[ Arquivo : vft1206718327075687098.mp4 ]
+
+Fénix Infinity, [2026.12.21 13:59]
+Este vídeo está muito bem conseguido.
+É curto, consistente nos primeiros 30 segundos deu toda a informação importante.
+Muitos Parabéns 
+É exactamente assim que todos deveriam fazer.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/38c0b30e8a97c45d45f6136cd9efc9a81f52f704905adeebdf3c336dea8ef0cd.png)
+[Contexto 2](../../assets/originals/1c1a9afbcb736954a6ff9d2e6bd3e193af11bb136e6ec477ad65b2803869bc23.png)
+
+## Bloco 658
+
+[Imagem de contexto](../../assets/originals/f4d5ec547a51db225f29c49674bfe23597323f0a36058f163397a2cc1ce8a210.png)
+
+```text
+sara, [2026.12.21 13:57]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 13:59]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:59]
+[ Arquivo : vft1206718327075687098.mp4 ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c1a9afbcb736954a6ff9d2e6bd3e193af11bb136e6ec477ad65b2803869bc23.png)
+[Contexto 2](../../assets/originals/f4d5ec547a51db225f29c49674bfe23597323f0a36058f163397a2cc1ce8a210.png)
+
+## Bloco 659
+
+[Imagem de contexto](../../assets/originals/0fdf7bd3c1351ed856c68a87893535b5152383b396e902f9631c1cfa78876dc3.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:54]
+Este vídeo está muito longo + de 4 minutos.
+É maçador, pouco preciso
+repete mais que uma vezes o mesmo, devia de começar por falar em valores nos primeiros 30 segundos.
+Era importante que quando fizessem o vídeo seguir esta linha:
+1° Nome
+2° local
+3° Tempo na TIMI
+4° Valor total recebido
+5° Declarar que todos os levantamentos foram recebidos com sucesso.
+6° Etc...
+
+sara, [2026.12.21 13:57]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 13:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4d5ec547a51db225f29c49674bfe23597323f0a36058f163397a2cc1ce8a210.png)
+[Contexto 2](../../assets/originals/0fdf7bd3c1351ed856c68a87893535b5152383b396e902f9631c1cfa78876dc3.png)
+
+## Bloco 660
+
+[Imagem de contexto](../../assets/originals/b760aa31abfd25835509ed29b5805acdd141053aab5d992257bb62d4a5b2273c.png)
+
+```text
+jeany, [2026.12.21 13:53]
+Qual é o código?
+
+Fénix Infinity, [2026.12.21 13:54]
+Este vídeo está muito longo + de 4 minutos.
+É maçador, pouco preciso
+repete mais que uma vezes o mesmo, devia de começar por falar em valores nos primeiros 30 segundos.
+Era importante que quando fizessem o vídeo seguir esta linha:
+1° Nome
+2° local
+3° Tempo na TIMI
+4° Valor total recebido
+5° Declarar que todos os levantamentos foram recebidos com sucesso.
+6° Etc...
+
+sara, [2026.12.21 13:57]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 13:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0fdf7bd3c1351ed856c68a87893535b5152383b396e902f9631c1cfa78876dc3.png)
+[Contexto 2](../../assets/originals/b760aa31abfd25835509ed29b5805acdd141053aab5d992257bb62d4a5b2273c.png)
+
+## Bloco 661
+
+[Imagem de contexto](../../assets/originals/6599887986f7f6c4bd71a9a08647a55d6479eef22c023437d494b153d0971865.png)
+
+```text
+cida, [2026.12.21 13:52]
+[ Foto ]
+
+cida, [2026.12.21 13:52]
+Nossa melhor gestor
+
+jeany, [2026.12.21 13:53]
+Boa tarde
+
+jeany, [2026.12.21 13:53]
+Qual é o código?
+
+Fénix Infinity, [2026.12.21 13:54]
+Este vídeo está muito longo + de 4 minutos.
+É maçador, pouco preciso
+repete mais que uma vezes o mesmo, devia de começar por falar em valores nos primeiros 30 segundos.
+Era importante que quando fizessem o vídeo seguir esta linha:
+1° Nome
+2° local
+3° Tempo na TIMI
+4° Valor total recebido
+5° Declarar que todos os levantamentos foram recebidos com sucesso.
+6° Etc...
+
+sara, [2026.12.21 13:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b760aa31abfd25835509ed29b5805acdd141053aab5d992257bb62d4a5b2273c.png)
+[Contexto 2](../../assets/originals/6599887986f7f6c4bd71a9a08647a55d6479eef22c023437d494b153d0971865.png)
+
