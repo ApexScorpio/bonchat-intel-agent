@@ -4347,3 +4347,199 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/5280932ec869f83ef06c8e8729a0737e6532b2576aa22e52cf1c1a924c9abff4.png)
 [Contexto 2](../../assets/originals/ed175c2cfafd986b5678ec620a3a9a9c33a042957fc1d9d91a0c0c27f154ed6b.png)
 
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/0819bd4e0b18113cb5a497c4103a653e1c913b424376071e05a79bc9c2efcba7.png)
+
+```text
+Ana Paula, [2026.12.21 16:43]
+[ Foto ]
+
+Maria Maximiano, [2026.12.21 16:43]
+Vamos apoiar o Alexey
+
+Deb, [2026.12.21 16:44]
+@Alexey
+
+Deb, [2026.12.21 16:44]
+privado por favor
+
+Rodrigo, [2026.12.21 16:45]
+Top
+
+TIMI--NO.08, [2026.12.21 16:46]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 16:46]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+Andreia Lima, [2026.12.21 16:46]
+Apoiamos o gestor alexey para conquistar o prêmio de melhor gestor do Ano
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ed175c2cfafd986b5678ec620a3a9a9c33a042957fc1d9d91a0c0c27f154ed6b.png)
+[Contexto 2](../../assets/originals/0819bd4e0b18113cb5a497c4103a653e1c913b424376071e05a79bc9c2efcba7.png)
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/883875ab2ab46efdd1399f2a9fe4530dbdec0f939f870eb4a6a712c69926c842.png)
+
+```text
+Ana Paula, [2026.12.21 16:43]
+[ Foto ]
+
+Maria Maximiano, [2026.12.21 16:43]
+Vamos apoiar o Alexey
+
+Deb, [2026.12.21 16:44]
+@Alexey
+
+Deb, [2026.12.21 16:44]
+privado por favor
+
+Rodrigo, [2026.12.21 16:45]
+Top
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cff114a3347b6ce2caabb37a63a03b210a199149c0bfb1f33fb853a6262eed8d.png)
+[Contexto 2](../../assets/originals/883875ab2ab46efdd1399f2a9fe4530dbdec0f939f870eb4a6a712c69926c842.png)
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/157d59c85c4f8aebdeeb4d9bd339c980edcf5ddf3cc07acba0d142035df66ed4.png)
+
+```text
+Ana Paula, [2026.12.21 16:43]
+Meu primeiro salário de agente de nível 1.
+Obrigada timi, e ao James Vick, por sempre me apoiar e incentivar!!!
+
+Ana Paula, [2026.12.21 16:43]
+[ Foto ]
+
+Maria Maximiano, [2026.12.21 16:43]
+Vamos apoiar o Alexey
+
+Deb, [2026.12.21 16:44]
+@Alexey
+
+Deb, [2026.12.21 16:44]
+privado por favor
+
+Rodrigo, [2026.12.21 16:45]
+Top
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/883875ab2ab46efdd1399f2a9fe4530dbdec0f939f870eb4a6a712c69926c842.png)
+[Contexto 2](../../assets/originals/157d59c85c4f8aebdeeb4d9bd339c980edcf5ddf3cc07acba0d142035df66ed4.png)
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/4e28b08cc8bfd3381fdd17f553fd235b8229d9ad0b3b5f75ac88bbd35a05ee25.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.21 16:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:39]
+Mais um salário obrigado Theodore obrigado TIMI
+
+RICKI PIRI, [2026.12.21 16:41]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+Sant’Anna, [2026.12.21 16:43]
+Olá
+
+Ana Paula, [2026.12.21 16:43]
+Meu primeiro salário de agente de nível 1.
+Obrigada timi, e ao James Vick, por sempre me apoiar e incentivar!!!
+
+Ana Paula, [2026.12.21 16:43]
+[ Foto ]
+
+Maria Maximiano, [2026.12.21 16:43]
+Vamos apoiar o Alexey
+
+Deb, [2026.12.21 16:44]
+@Alexey
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/157d59c85c4f8aebdeeb4d9bd339c980edcf5ddf3cc07acba0d142035df66ed4.png)
+[Contexto 2](../../assets/originals/4e28b08cc8bfd3381fdd17f553fd235b8229d9ad0b3b5f75ac88bbd35a05ee25.png)
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/905a55f905dd9e59a03c03706bc8f594cd1f93539a819e731bfc7072675d3c29.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.21 16:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:39]
+Mais um salário obrigado Theodore obrigado TIMI
+
+RICKI PIRI, [2026.12.21 16:41]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+Sant’Anna, [2026.12.21 16:43]
+Olá
+
+Ana Paula, [2026.12.21 16:43]
+Meu primeiro salário de agente de nível 1.
+Obrigada timi, e ao James Vick, por sempre me apoiar e incentivar!!!
+
+Ana Paula, [2026.12.21 16:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e28b08cc8bfd3381fdd17f553fd235b8229d9ad0b3b5f75ac88bbd35a05ee25.png)
+[Contexto 2](../../assets/originals/905a55f905dd9e59a03c03706bc8f594cd1f93539a819e731bfc7072675d3c29.png)
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/f1ca1e744d0aadc090259018e1750483faa71fe7aef6bb04391666c51cc9df07.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.21 16:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:39]
+Mais um salário obrigado Theodore obrigado TIMI
+
+RICKI PIRI, [2026.12.21 16:41]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+Sant’Anna, [2026.12.21 16:43]
+Olá
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e9155c96ac56f15a028417d2d2301f7ba789e88d3c7d41dc474ddf6b62597f1.png)
+[Contexto 2](../../assets/originals/f1ca1e744d0aadc090259018e1750483faa71fe7aef6bb04391666c51cc9df07.png)
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/3132c25a900a0f526012b74bca95fa6de2b4adb0b4db3534ef584f98fd459d08.png)
+
+```text
+mariocosta, [2026.12.21 16:38]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:39]
+Mais um salário obrigado Theodore obrigado TIMI
+
+RICKI PIRI, [2026.12.21 16:41]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f1ca1e744d0aadc090259018e1750483faa71fe7aef6bb04391666c51cc9df07.png)
+[Contexto 2](../../assets/originals/3132c25a900a0f526012b74bca95fa6de2b4adb0b4db3534ef584f98fd459d08.png)
+
