@@ -20475,3 +20475,158 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/205f5db5fdb35dfb2dae95ec263aa24e7e26b86c5c2346d6fbdaa5c561bd1828.png)
 [Contexto 2](../../assets/originals/f835a703bc72dee4fb9fc283176a6567a98562901b437779112a57460c28d92e.png)
 
+## Bloco 807
+
+[Imagem de contexto](../../assets/originals/9783433fd2b5a4275e333591781862485a780798ab8b5fb8609fc69877fe0db0.png)
+
+```text
+marylene, [2026.12.21 13:14]
+[ Foto ]
+
+nunes, [2026.12.21 13:14]
+[ Foto ]
+
+Fábio, [2026.12.21 13:14]
+1.29🙏
+
+Filipe, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f835a703bc72dee4fb9fc283176a6567a98562901b437779112a57460c28d92e.png)
+[Contexto 2](../../assets/originals/9783433fd2b5a4275e333591781862485a780798ab8b5fb8609fc69877fe0db0.png)
+
+## Bloco 808
+
+[Imagem de contexto](../../assets/originals/031ecb0a757f3c4bd5e7992ff80f0020d6af6d087ddf03be47043ca95a3c4be7.png)
+
+```text
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+
+marylene, [2026.12.21 13:14]
+[ Foto ]
+
+nunes, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9783433fd2b5a4275e333591781862485a780798ab8b5fb8609fc69877fe0db0.png)
+[Contexto 2](../../assets/originals/031ecb0a757f3c4bd5e7992ff80f0020d6af6d087ddf03be47043ca95a3c4be7.png)
+
+## Bloco 809
+
+[Imagem de contexto](../../assets/originals/d81bb99aac9afca7297e2c90064818f92581e804d44299b40e4614c9e76797e7.png)
+
+```text
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+
+marylene, [2026.12.21 13:14]
+[ Foto ]
+
+nunes, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/031ecb0a757f3c4bd5e7992ff80f0020d6af6d087ddf03be47043ca95a3c4be7.png)
+[Contexto 2](../../assets/originals/d81bb99aac9afca7297e2c90064818f92581e804d44299b40e4614c9e76797e7.png)
+
+## Bloco 810
+
+[Imagem de contexto](../../assets/originals/15866f9c18ad715825a5da2f61777fd3db4c833f242e2196adc32c1457704021.png)
+
+```text
+Luciana, [2026.12.21 13:14]
+Ok
+
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+
+marylene, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d81bb99aac9afca7297e2c90064818f92581e804d44299b40e4614c9e76797e7.png)
+[Contexto 2](../../assets/originals/15866f9c18ad715825a5da2f61777fd3db4c833f242e2196adc32c1457704021.png)
+
+## Bloco 811
+
+[Imagem de contexto](../../assets/originals/3279c95329b7f953b3f4ee068bf0c67835a71f73b3f26eaf18f46850305a406f.png)
+
+```text
+Fátima Pires, [2026.12.21 13:14]
+[ Foto ]
+
+Luciana, [2026.12.21 13:14]
+Ok
+
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+
+marylene, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/15866f9c18ad715825a5da2f61777fd3db4c833f242e2196adc32c1457704021.png)
+[Contexto 2](../../assets/originals/3279c95329b7f953b3f4ee068bf0c67835a71f73b3f26eaf18f46850305a406f.png)
+
+## Bloco 812
+
+[Imagem de contexto](../../assets/originals/7c23ff273c63d9d12dab278c629acf467e9aaa5fff7e433fc02b0d3b99b2db48.png)
+
+```text
+Fátima Pires, [2026.12.21 13:14]
+[ Foto ]
+
+Luciana, [2026.12.21 13:14]
+Ok
+
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3279c95329b7f953b3f4ee068bf0c67835a71f73b3f26eaf18f46850305a406f.png)
+[Contexto 2](../../assets/originals/7c23ff273c63d9d12dab278c629acf467e9aaa5fff7e433fc02b0d3b99b2db48.png)
+
+## Bloco 813
+
+[Imagem de contexto](../../assets/originals/01c01121ccc9b4d0cb1d86b918124b7df376d8812c4ccafd6cd34d21f124e85c.png)
+
+```text
+coelho, [2026.12.21 13:14]
+Obrigada
+
+Hanna, [2026.12.21 13:14]
+1,58
+Obrigada
+
+Galyna, [2026.12.21 13:14]
+0.62 obrigada
+
+Moraes, [2026.12.21 13:14]
+Ok
+
+fMiambo01, [2026.12.21 13:14]
+1.53 Obrigado
+
+Fátima Pires, [2026.12.21 13:14]
+[ Foto ]
+
+Luciana, [2026.12.21 13:14]
+Ok
+
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c23ff273c63d9d12dab278c629acf467e9aaa5fff7e433fc02b0d3b99b2db48.png)
+[Contexto 2](../../assets/originals/01c01121ccc9b4d0cb1d86b918124b7df376d8812c4ccafd6cd34d21f124e85c.png)
+
