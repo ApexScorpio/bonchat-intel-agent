@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "scan_key": "246ec1610ab2f4c9024486c5f11ace11cf3312feaf624ff37d9e7aa16403549e",
+  "channel": "TIMI--NO.08",
+  "target_date": "2026-12-20",
+  "scan_since": "2026-12-20",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "traversal_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-21T22:39:26.081497",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura por lotes em curso",
+    "hashes": [],
+    "native_dates": [
+      "2026-12-21"
+    ],
+    "continuity_confirmed_pairs": 0,
+    "text_source": "bonchat_native_copy",
+    "acquisition_mode": "native_selection_batch_v1"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "e7b40817f012491a23454ded11cce71689d1ef4b9c460952c05932a3ce902515",
+      "file": "blocks/e7b40817f012491a23454ded11cce71689d1ef4b9c460952c05932a3ce902515.json",
+      "raw_sha256": "999b7372dd576b58f64531160ef4fc46e6c6b1b018bdb032197d2f2d5a73c71c",
+      "frame_hash": "d258ccef0f0faaf22b659504e43028f7fcfd00e0c803e03b8a16af86a3bf92c9",
+      "context_frames": [
+        "d258ccef0f0faaf22b659504e43028f7fcfd00e0c803e03b8a16af86a3bf92c9"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "d258ccef0f0faaf22b659504e43028f7fcfd00e0c803e03b8a16af86a3bf92c9",
+      "original_sha256": "c8f48464ef77dc98b9c8ca0f670337f49f621ca7a50a8a800e2d20028e3d59e3",
+      "image": "knowledge_base/assets/originals/c8f48464ef77dc98b9c8ca0f670337f49f621ca7a50a8a800e2d20028e3d59e3.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "normal_message_copy_complete": false,
+  "known_message_audit": {
+    "applicable": true,
+    "source_available": false,
+    "anchors": [],
+    "found": [],
+    "missing": []
+  },
+  "complete_with_asset_exceptions": false
+}
