@@ -6086,3 +6086,52 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/214a4677acd12ca243fdd338f9b04801dbf48ea615e4adbdd2d1e019f5d28394.png)
 [Contexto 8](../../assets/originals/b5e8641b33c19f2904f8864006976e77b5c3bbb4bbb7a89d40d2c7dc2bd24871.png)
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/67895ae3ffe0e72a6e0ecf49bea6d13a145dd1e064f7408a767e47c60a3c3428.png)
+
+```text
+jociel soares, [2026.12.20 18:12]
+[ Foto ]
+
+jociel soares, [2026.12.20 18:12]
+[ Foto ]
+
+jociel soares, [2026.12.20 18:12]
+[ Foto ]
+
+TIMI, [2026.12.20 18:12]
+[ Foto ]
+
+TIMI, [2026.12.20 18:12]
+⏳ Contagem decrescente da campanha de benefícios: restam 6 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+jociel soares, [2026.12.20 18:12]
+[ Vídeo ]
+
+jociel soares, [2026.12.20 18:12]
+Boa tarde, todos  hj fiz um pequeno lanche com minha Equipa, e também  apresentei  a empresa  para 3 novos parceiros, que vão entrar  na timi a parte do mês. é sempre bom fazer uns eventos  assim para apresentar  a empresa  pra novos parceiros?
+Foi um sucesso  o encontro  todos eles estão  animados  pra entra na empresa, até  um deles mim  falou que se estivesse  recuso  ela entraria  hj mesmo?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31d3da06636b20b0313338a87bd275410eb26b5078e3a24de7000bb01ae879ea.png)
+[Contexto 2](../../assets/originals/78011aa05bdb55c922e9fe1b049e6c3c1992bfca8c794b353d37fca4c68daa28.png)
+[Contexto 3](../../assets/originals/c6f57cf0d8527d1e36edfda253393b15db58c0435211ee37e8e0d50391eb06d6.png)
+[Contexto 4](../../assets/originals/bf4215f93bc3a610f87ec88dcfd66835c36c898fc1b835beeb2abd5c0c1d2ecd.png)
+[Contexto 5](../../assets/originals/43b7a32835539b97f70754ec049fd7b164db5cad49fafac161603cbdac56f48d.png)
+[Contexto 6](../../assets/originals/0247d0c30f10bdab0bba1492040d686d11141a59a5f8a924ab6e973fac66bcfc.png)
+[Contexto 7](../../assets/originals/e6dfc805ad05643c6ade4f3ea0f3cb5f8c4713298f2a1b81ddb7617d0d204996.png)
+[Contexto 8](../../assets/originals/95b942f8f913ee081106e45a45bc3f72bce6781a097db6777e6f280286786548.png)
+[Contexto 9](../../assets/originals/7a766cf482782de942069d86409d8d282c9f05ba554ceb83e68adfac2361a5a6.png)
+[Contexto 10](../../assets/originals/207511ca3200a399fca9dc3a7ba342a37dabbe30f45379e9986b6dd9ba876af6.png)
+[Contexto 11](../../assets/originals/67895ae3ffe0e72a6e0ecf49bea6d13a145dd1e064f7408a767e47c60a3c3428.png)
+
