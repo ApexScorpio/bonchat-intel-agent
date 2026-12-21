@@ -1084,3 +1084,129 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/212dbe96ea6a300c9d0a47aaf5d9f9e41bf3f39b89ef92ef0c0b736001d69b73.png)
 [Contexto 2](../../assets/originals/0b79b6b4cd331daaa5e5f1edde0fc499e74c154c23e8a68675c35a6b8cd0848e.png)
 
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/3dceec5538fccfcae3e14065d8579a03475091aa5192cec657260681daa8db06.png)
+
+```text
+Gleison, [2026.12.21 17:53]
+[ Foto ]
+
+Gleison, [2026.12.21 17:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b79b6b4cd331daaa5e5f1edde0fc499e74c154c23e8a68675c35a6b8cd0848e.png)
+[Contexto 2](../../assets/originals/3dceec5538fccfcae3e14065d8579a03475091aa5192cec657260681daa8db06.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/850ff47026e60939d8e5e2415ff332f15c585a9b787fc37002a080546a5be24a.png)
+
+```text
+Alrimar, [2026.12.21 17:53]
+[ Foto ]
+
+Marcos Silva, [2026.12.21 17:53]
+[ Arquivo : IMG-20261221-WA0006.jpg ]
+
+Marcos Silva, [2026.12.21 17:53]
+[ Arquivo : IMG-20261221-WA0005.jpg ]
+
+Gleison, [2026.12.21 17:53]
+[ Foto ]
+
+Gleison, [2026.12.21 17:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3dceec5538fccfcae3e14065d8579a03475091aa5192cec657260681daa8db06.png)
+[Contexto 2](../../assets/originals/850ff47026e60939d8e5e2415ff332f15c585a9b787fc37002a080546a5be24a.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/f1057d8aa4fbcade607efb22009c6c4c00d2d713ff4b70a209f8df2edec599d3.png)
+
+```text
+Alrimar, [2026.12.21 17:53]
+[ Foto ]
+
+Marcos Silva, [2026.12.21 17:53]
+[ Arquivo : IMG-20261221-WA0006.jpg ]
+
+Marcos Silva, [2026.12.21 17:53]
+[ Arquivo : IMG-20261221-WA0005.jpg ]
+
+Gleison, [2026.12.21 17:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/850ff47026e60939d8e5e2415ff332f15c585a9b787fc37002a080546a5be24a.png)
+[Contexto 2](../../assets/originals/f1057d8aa4fbcade607efb22009c6c4c00d2d713ff4b70a209f8df2edec599d3.png)
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/13b3df59e10833c0ad7ac9c40f0bdd9937d7a160a62c1bacf4a57aeef4396fc0.png)
+
+```text
+Alrimar, [2026.12.21 17:53]
+[ Foto ]
+
+Marcos Silva, [2026.12.21 17:53]
+[ Arquivo : IMG-20261221-WA0006.jpg ]
+
+Marcos Silva, [2026.12.21 17:53]
+[ Arquivo : IMG-20261221-WA0005.jpg ]
+
+Gleison, [2026.12.21 17:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f1057d8aa4fbcade607efb22009c6c4c00d2d713ff4b70a209f8df2edec599d3.png)
+[Contexto 2](../../assets/originals/13b3df59e10833c0ad7ac9c40f0bdd9937d7a160a62c1bacf4a57aeef4396fc0.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/3e2ccb4ec7cdf720eecc4831e80fe67b0d7e4d312dbe4d39f3eeb3e3f81ce453.png)
+
+```text
+Alrimar, [2026.12.21 17:53]
+[ Foto ]
+
+Alrimar, [2026.12.21 17:53]
+[ Foto ]
+
+Marcos Silva, [2026.12.21 17:53]
+[ Arquivo : IMG-20261221-WA0006.jpg ]
+
+Marcos Silva, [2026.12.21 17:53]
+[ Arquivo : IMG-20261221-WA0005.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f8eef5e58e5986d8a699dbebab94383ecc630796992f2d33dc49de6d9c8fe16c.png)
+[Contexto 2](../../assets/originals/3e2ccb4ec7cdf720eecc4831e80fe67b0d7e4d312dbe4d39f3eeb3e3f81ce453.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/0506572d00dba561c5e8caa94051b636ba76f303def5021bafb8d05936d1e0dd.png)
+
+```text
+Alrimar, [2026.12.21 17:53]
+[ Foto ]
+
+Alrimar, [2026.12.21 17:53]
+[ Foto ]
+
+Marcos Silva, [2026.12.21 17:53]
+[ Arquivo : IMG-20261221-WA0006.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cbdc2aaf4e6170c4f8b8fc1e5ed900a052a8f25125f56125937e2a96dc585e4c.png)
+[Contexto 2](../../assets/originals/0506572d00dba561c5e8caa94051b636ba76f303def5021bafb8d05936d1e0dd.png)
+
