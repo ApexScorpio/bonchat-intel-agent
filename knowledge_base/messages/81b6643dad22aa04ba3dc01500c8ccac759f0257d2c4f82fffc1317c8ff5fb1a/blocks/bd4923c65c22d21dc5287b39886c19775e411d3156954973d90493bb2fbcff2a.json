@@ -1,0 +1,105 @@
+{
+  "raw_text": "Sérgio, [2026.12.21 15:50]\r\n[ Foto ]\r\n\r\nSérgio, [2026.12.21 15:50]\r\n🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;\r\n\r\nAo ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.\r\n\r\nsergio, [2026.12.21 15:50]\r\nObrigado james vick por ter proporcionado um almoço para partilha com outros futuros membros da Timi 🙏🏽\r\n\r\nsergio, [2026.12.21 15:50]\r\n[ Foto ]",
+  "raw_sha256": "90f102953ba25b5808ddbafe46f1946aa112343124213d4794c509bcb304df5b",
+  "native_headers": [
+    {
+      "author": "Sérgio",
+      "date": "2026-12-21",
+      "time": "15:50",
+      "offset": 0
+    },
+    {
+      "author": "Sérgio",
+      "date": "2026-12-21",
+      "time": "15:50",
+      "offset": 40
+    },
+    {
+      "author": "sergio",
+      "date": "2026-12-21",
+      "time": "15:50",
+      "offset": 304
+    },
+    {
+      "author": "sergio",
+      "date": "2026-12-21",
+      "time": "15:50",
+      "offset": 439
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    687,
+    591
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T19:32:14.612153",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 1.483080100035295,
+      "frame_hash": "660f07543a69d8ae6cbc8d15431209da26a0e387229d4e92419a2fb5e5ed14d8"
+    },
+    {
+      "count": 4,
+      "retained_before_extension": 4,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 1.8262298998888582,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "8b2b4e80a7921c766c670e85ae461f3c853b16ea4840505e369bcb1662f18e4f",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.980493700131774,
+  "elapsed_seconds": 6.033069900004193,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "68ba03f4619e5c0cb10871ca9bb9e9272258817ca97f61c705b7ed1775257c25",
+    "after_sha256": "68ba03f4619e5c0cb10871ca9bb9e9272258817ca97f61c705b7ed1775257c25"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "660f07543a69d8ae6cbc8d15431209da26a0e387229d4e92419a2fb5e5ed14d8",
+      "original_sha256": "8476acb132692e89db5b7fa07c86535913540bb2745bece9e82c81331fa5b6c6"
+    },
+    {
+      "frame_hash": "8b2b4e80a7921c766c670e85ae461f3c853b16ea4840505e369bcb1662f18e4f",
+      "original_sha256": "25dc89d00409c45c1326a992c18d89ec1c4154af722dc6acad25e32137879175"
+    }
+  ],
+  "frame_hash": "8b2b4e80a7921c766c670e85ae461f3c853b16ea4840505e369bcb1662f18e4f",
+  "original_sha256": "25dc89d00409c45c1326a992c18d89ec1c4154af722dc6acad25e32137879175",
+  "scan_key": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "block_id": "bd4923c65c22d21dc5287b39886c19775e411d3156954973d90493bb2fbcff2a",
+  "context_images": [
+    {
+      "frame_hash": "660f07543a69d8ae6cbc8d15431209da26a0e387229d4e92419a2fb5e5ed14d8",
+      "original_sha256": "8476acb132692e89db5b7fa07c86535913540bb2745bece9e82c81331fa5b6c6",
+      "image": "knowledge_base/assets/originals/8476acb132692e89db5b7fa07c86535913540bb2745bece9e82c81331fa5b6c6.png"
+    },
+    {
+      "frame_hash": "8b2b4e80a7921c766c670e85ae461f3c853b16ea4840505e369bcb1662f18e4f",
+      "original_sha256": "25dc89d00409c45c1326a992c18d89ec1c4154af722dc6acad25e32137879175",
+      "image": "knowledge_base/assets/originals/25dc89d00409c45c1326a992c18d89ec1c4154af722dc6acad25e32137879175.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/25dc89d00409c45c1326a992c18d89ec1c4154af722dc6acad25e32137879175.png",
+  "context_image_kind": "conversation_screenshot"
+}

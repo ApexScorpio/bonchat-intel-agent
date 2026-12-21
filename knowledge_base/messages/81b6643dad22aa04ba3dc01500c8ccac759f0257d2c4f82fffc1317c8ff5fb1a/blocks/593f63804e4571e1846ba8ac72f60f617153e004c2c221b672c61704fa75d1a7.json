@@ -1,0 +1,99 @@
+{
+  "raw_text": "sergio, [2026.12.21 15:50]\r\n[ Foto ]\r\n\r\nauxpi08, [2026.12.21 15:51]\r\n[ Foto ]\r\n\r\nauxpi08, [2026.12.21 15:52]\r\nOlá a todos!\r\nSou o Emerson 🎉 Hoje consegui recrutar 1 novo membro para a equipa TIMI 🚀📈\r\n\r\n💰 Nível de adesão do novo membro: 560 USDT (T3)\r\n💵 Comissão de convite obtida desta vez: 56 USDT\r\n💵 50% de bónus de recrutamento: 28 USDT\r\n\r\nO meu amigo recebeu 3 dias de acesso ao T4: 30+30+30=90 USDT\r\n\r\nAgradeço ao meu gestor Pedro Costa, e também a empresa TIMI",
+  "raw_sha256": "b5d5cf7a399ec7f92f318e14e2dcb22f07d31ee5be3c2db4f6b5c27089f1f1dd",
+  "native_headers": [
+    {
+      "author": "sergio",
+      "date": "2026-12-21",
+      "time": "15:50",
+      "offset": 0
+    },
+    {
+      "author": "auxpi08",
+      "date": "2026-12-21",
+      "time": "15:51",
+      "offset": 40
+    },
+    {
+      "author": "auxpi08",
+      "date": "2026-12-21",
+      "time": "15:52",
+      "offset": 81
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    566,
+    682
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T19:31:33.959533",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.519287799950689,
+      "frame_hash": "ccb18f7f8a70888101f4bff799c1bf10e76cacab1d3e5308a77b15b58630b6ad"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 3,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 2.160259500145912,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "3da133afb54fd7d13cf92ec67730806e4f2785ddb5e62507628728001044501e",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.2649185000918806,
+  "elapsed_seconds": 7.2608123999089,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "35947af2940e6641047d0c2c1da94bd03ab83106afc32ff4c90f9449f6cd22b1",
+    "after_sha256": "35947af2940e6641047d0c2c1da94bd03ab83106afc32ff4c90f9449f6cd22b1"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "ccb18f7f8a70888101f4bff799c1bf10e76cacab1d3e5308a77b15b58630b6ad",
+      "original_sha256": "0f33ead805cd147caaf49a0b015979b96e7b52e5b444f6cd1b455abe5fad56a7"
+    },
+    {
+      "frame_hash": "3da133afb54fd7d13cf92ec67730806e4f2785ddb5e62507628728001044501e",
+      "original_sha256": "698cca8f0c657b2e948481c6e62b3978764f404fb3d91ce59c54ae507e086952"
+    }
+  ],
+  "frame_hash": "3da133afb54fd7d13cf92ec67730806e4f2785ddb5e62507628728001044501e",
+  "original_sha256": "698cca8f0c657b2e948481c6e62b3978764f404fb3d91ce59c54ae507e086952",
+  "scan_key": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "block_id": "593f63804e4571e1846ba8ac72f60f617153e004c2c221b672c61704fa75d1a7",
+  "context_images": [
+    {
+      "frame_hash": "ccb18f7f8a70888101f4bff799c1bf10e76cacab1d3e5308a77b15b58630b6ad",
+      "original_sha256": "0f33ead805cd147caaf49a0b015979b96e7b52e5b444f6cd1b455abe5fad56a7",
+      "image": "knowledge_base/assets/originals/0f33ead805cd147caaf49a0b015979b96e7b52e5b444f6cd1b455abe5fad56a7.png"
+    },
+    {
+      "frame_hash": "3da133afb54fd7d13cf92ec67730806e4f2785ddb5e62507628728001044501e",
+      "original_sha256": "698cca8f0c657b2e948481c6e62b3978764f404fb3d91ce59c54ae507e086952",
+      "image": "knowledge_base/assets/originals/698cca8f0c657b2e948481c6e62b3978764f404fb3d91ce59c54ae507e086952.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/698cca8f0c657b2e948481c6e62b3978764f404fb3d91ce59c54ae507e086952.png",
+  "context_image_kind": "conversation_screenshot"
+}
