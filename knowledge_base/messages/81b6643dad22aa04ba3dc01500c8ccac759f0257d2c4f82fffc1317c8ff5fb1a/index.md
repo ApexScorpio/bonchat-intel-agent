@@ -6779,3 +6779,155 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/af63c989f8591e27d09a3e72bbb3c0bf04d075424f08a622e76b5865dd4d384d.png)
 [Contexto 2](../../assets/originals/f46485ec1ed96ad9748ac7f0648f711ba6bad1be3f93874895809dc580c047f8.png)
 
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/1ec9b22e8c8ea883da63f7ba66e9e71ec6e8e8fa8c0ca9a39f99e403247efefb.png)
+
+```text
+Eduardo, [2026.12.21 16:18]
+[ Foto ]
+
+Barbosa, [2026.12.21 16:19]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.21 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f46485ec1ed96ad9748ac7f0648f711ba6bad1be3f93874895809dc580c047f8.png)
+[Contexto 2](../../assets/originals/1ec9b22e8c8ea883da63f7ba66e9e71ec6e8e8fa8c0ca9a39f99e403247efefb.png)
+
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/8dea723d717c89b7601ca90806bdd186794685c25a12e874c734bc6a0d9d55ac.png)
+
+```text
+Eduardo, [2026.12.21 16:18]
+[ Foto ]
+
+Barbosa, [2026.12.21 16:19]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.21 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c7cd57db07c99fd58755825700cbb88fca3be04394f560403a373e50dda3905.png)
+[Contexto 2](../../assets/originals/8dea723d717c89b7601ca90806bdd186794685c25a12e874c734bc6a0d9d55ac.png)
+
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/6443427daf4d0d0ce2ce17a6653261706ff1a9de7e33c6929eab95bd7609c045.png)
+
+```text
+fabiane, [2026.12.21 16:18]
+[ Foto ]
+
+Eduardo, [2026.12.21 16:18]
+[ Foto ]
+
+Barbosa, [2026.12.21 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8dea723d717c89b7601ca90806bdd186794685c25a12e874c734bc6a0d9d55ac.png)
+[Contexto 2](../../assets/originals/6443427daf4d0d0ce2ce17a6653261706ff1a9de7e33c6929eab95bd7609c045.png)
+
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/8fbf7ec25202f015956c6ce00276f6a38688481b9fa6111ccf98435b38f73225.png)
+
+```text
+fabiane, [2026.12.21 16:18]
+[ Foto ]
+
+Eduardo, [2026.12.21 16:18]
+[ Foto ]
+
+Barbosa, [2026.12.21 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6443427daf4d0d0ce2ce17a6653261706ff1a9de7e33c6929eab95bd7609c045.png)
+[Contexto 2](../../assets/originals/8fbf7ec25202f015956c6ce00276f6a38688481b9fa6111ccf98435b38f73225.png)
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/f6d218d881d4894d08aeb7111a0aabc5f2cbbe77109c9ef62fe5e64eeaa79b27.png)
+
+```text
+Pandora, [2026.12.21 16:18]
+[ Foto ]
+
+fabiane, [2026.12.21 16:18]
+[ Foto ]
+
+Eduardo, [2026.12.21 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8fbf7ec25202f015956c6ce00276f6a38688481b9fa6111ccf98435b38f73225.png)
+[Contexto 2](../../assets/originals/f6d218d881d4894d08aeb7111a0aabc5f2cbbe77109c9ef62fe5e64eeaa79b27.png)
+
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/b6097061111987ee907a46a5bdb4d074f61ed85ca10b04722e03282380ca9388.png)
+
+```text
+Pandora, [2026.12.21 16:18]
+[ Foto ]
+
+fabiane, [2026.12.21 16:18]
+[ Foto ]
+
+Eduardo, [2026.12.21 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f6d218d881d4894d08aeb7111a0aabc5f2cbbe77109c9ef62fe5e64eeaa79b27.png)
+[Contexto 2](../../assets/originals/b6097061111987ee907a46a5bdb4d074f61ed85ca10b04722e03282380ca9388.png)
+
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/6e9b16fc8377c23ee55dd3f618125026b9c2f27ac1ea34a6882e78181da19c59.png)
+
+```text
+Conceição, [2026.12.21 16:18]
+[ Foto ]
+
+Pandora, [2026.12.21 16:18]
+[ Foto ]
+
+fabiane, [2026.12.21 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6097061111987ee907a46a5bdb4d074f61ed85ca10b04722e03282380ca9388.png)
+[Contexto 2](../../assets/originals/6e9b16fc8377c23ee55dd3f618125026b9c2f27ac1ea34a6882e78181da19c59.png)
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/f42ace063a68899bdb84413b68c8402363f70a190da7f617056f0d7c49714c1e.png)
+
+```text
+Conceição, [2026.12.21 16:18]
+[ Foto ]
+
+Pandora, [2026.12.21 16:18]
+[ Foto ]
+
+fabiane, [2026.12.21 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c4c31407ed8593f83bd57e8a0b6b46545fa2a9b25bd359edf24ee4abed56483.png)
+[Contexto 2](../../assets/originals/f42ace063a68899bdb84413b68c8402363f70a190da7f617056f0d7c49714c1e.png)
+
