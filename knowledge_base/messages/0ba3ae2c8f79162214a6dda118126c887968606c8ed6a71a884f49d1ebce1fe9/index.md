@@ -16421,3 +16421,172 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/70c964d5b90574c704e4bbb4575fa051495720eda3b83c6a8f0006dc3fcbe4a1.png)
 [Contexto 2](../../assets/originals/79b11a881db07e0aa836648385d587d64e11e1d0100b08bf0b5f99304f51663a.png)
 
+## Bloco 649
+
+[Imagem de contexto](../../assets/originals/c02dcbc2a81aac723bef1bc5aacb7413abc72d3659be6c7faa280acc02d865f5.png)
+
+```text
+Mozi, [2026.12.21 14:08]
+[ Foto ]
+
+mariocosta, [2026.12.21 14:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79b11a881db07e0aa836648385d587d64e11e1d0100b08bf0b5f99304f51663a.png)
+[Contexto 2](../../assets/originals/c02dcbc2a81aac723bef1bc5aacb7413abc72d3659be6c7faa280acc02d865f5.png)
+
+## Bloco 650
+
+[Imagem de contexto](../../assets/originals/0f1f0c93bd047f6b938a509641c79701b621a46be9fc77bc78582a5c009379d5.png)
+
+```text
+MENTE MILIONÁRIA, [2026.12.21 14:07]
+[ Foto ]
+
+Bruna Marques, [2026.12.21 14:08]
+Olá já estou a almoçar e vocês
+
+Mozi, [2026.12.21 14:08]
+Ajuda o teu amigo a preparar tudo para começar a comprar às 20h00
+
+Mozi, [2026.12.21 14:08]
+[ Foto ]
+
+mariocosta, [2026.12.21 14:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c02dcbc2a81aac723bef1bc5aacb7413abc72d3659be6c7faa280acc02d865f5.png)
+[Contexto 2](../../assets/originals/0f1f0c93bd047f6b938a509641c79701b621a46be9fc77bc78582a5c009379d5.png)
+
+## Bloco 651
+
+[Imagem de contexto](../../assets/originals/a1a8e0b4cb0260e58b7fa5d58968b17524a960b9de253ceffd38ebcd39e23887.png)
+
+```text
+MENTE MILIONÁRIA, [2026.12.21 14:07]
+[ Foto ]
+
+Bruna Marques, [2026.12.21 14:08]
+Olá já estou a almoçar e vocês
+
+Mozi, [2026.12.21 14:08]
+Ajuda o teu amigo a preparar tudo para começar a comprar às 20h00
+
+Mozi, [2026.12.21 14:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0f1f0c93bd047f6b938a509641c79701b621a46be9fc77bc78582a5c009379d5.png)
+[Contexto 2](../../assets/originals/a1a8e0b4cb0260e58b7fa5d58968b17524a960b9de253ceffd38ebcd39e23887.png)
+
+## Bloco 652
+
+[Imagem de contexto](../../assets/originals/511c20aa781a34ca51e0c508ea195929dd4baa63aaa4a4bea262f03ff72ecf2b.png)
+
+```text
+MENTE MILIONÁRIA, [2026.12.21 14:07]
+[ Foto ]
+
+Bruna Marques, [2026.12.21 14:08]
+Olá já estou a almoçar e vocês
+
+Mozi, [2026.12.21 14:08]
+Ajuda o teu amigo a preparar tudo para começar a comprar às 20h00
+
+Mozi, [2026.12.21 14:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a1a8e0b4cb0260e58b7fa5d58968b17524a960b9de253ceffd38ebcd39e23887.png)
+[Contexto 2](../../assets/originals/511c20aa781a34ca51e0c508ea195929dd4baa63aaa4a4bea262f03ff72ecf2b.png)
+
+## Bloco 653
+
+[Imagem de contexto](../../assets/originals/4bc90127d55f1c517a98270566d9af662a4d06045f243824faa9ab18b40c0296.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:59]
+Este vídeo está muito bem conseguido.
+É curto, consistente nos primeiros 30 segundos deu toda a informação importante.
+Muitos Parabéns 
+É exactamente assim que todos deveriam fazer.
+
+MENTE MILIONÁRIA, [2026.12.21 14:07]
+[ Foto ]
+
+Bruna Marques, [2026.12.21 14:08]
+Olá já estou a almoçar e vocês
+
+Mozi, [2026.12.21 14:08]
+Ajuda o teu amigo a preparar tudo para começar a comprar às 20h00
+
+Mozi, [2026.12.21 14:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/511c20aa781a34ca51e0c508ea195929dd4baa63aaa4a4bea262f03ff72ecf2b.png)
+[Contexto 2](../../assets/originals/4bc90127d55f1c517a98270566d9af662a4d06045f243824faa9ab18b40c0296.png)
+
+## Bloco 654
+
+[Imagem de contexto](../../assets/originals/0341de649c775c0139b7f34d8b66e69447dce40c6a3a2554b6c0dddcca7093b0.png)
+
+```text
+Diogo Salvado, [2026.12.21 13:59]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:59]
+[ Arquivo : vft1206718327075687098.mp4 ]
+
+Fénix Infinity, [2026.12.21 13:59]
+Este vídeo está muito bem conseguido.
+É curto, consistente nos primeiros 30 segundos deu toda a informação importante.
+Muitos Parabéns 
+É exactamente assim que todos deveriam fazer.
+
+MENTE MILIONÁRIA, [2026.12.21 14:07]
+[ Foto ]
+
+Bruna Marques, [2026.12.21 14:08]
+Olá já estou a almoçar e vocês
+
+Mozi, [2026.12.21 14:08]
+Ajuda o teu amigo a preparar tudo para começar a comprar às 20h00
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4bc90127d55f1c517a98270566d9af662a4d06045f243824faa9ab18b40c0296.png)
+[Contexto 2](../../assets/originals/0341de649c775c0139b7f34d8b66e69447dce40c6a3a2554b6c0dddcca7093b0.png)
+
+## Bloco 655
+
+[Imagem de contexto](../../assets/originals/420648112288797729f154c4bae60b48c994fb5ba19773a117b00f5897e82c42.png)
+
+```text
+Diogo Salvado, [2026.12.21 13:59]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:59]
+[ Arquivo : vft1206718327075687098.mp4 ]
+
+Fénix Infinity, [2026.12.21 13:59]
+Este vídeo está muito bem conseguido.
+É curto, consistente nos primeiros 30 segundos deu toda a informação importante.
+Muitos Parabéns 
+É exactamente assim que todos deveriam fazer.
+
+MENTE MILIONÁRIA, [2026.12.21 14:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0341de649c775c0139b7f34d8b66e69447dce40c6a3a2554b6c0dddcca7093b0.png)
+[Contexto 2](../../assets/originals/420648112288797729f154c4bae60b48c994fb5ba19773a117b00f5897e82c42.png)
+
