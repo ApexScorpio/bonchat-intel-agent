@@ -601,3 +601,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/aface67d537d063c5c7f283d69adf68cdfec1921d2375c0014413b22899a8c7c.png)
 [Contexto 8](../../assets/originals/6bfd711aa3186a131cc966b978ed04073f6c9204a0a1bf022eda8cb3a9f765ff.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/535074b20a274cec718af28c7351e10ad4efce9b9baa78c6bdadd987983ed5af.png)
+
+```text
+Sandra, [2026.12.20 22:04]
+Exatamente é assim amanhã já se pode pôr o equipamento a funcionar
+
+TIMI, [2026.12.20 22:05]
+[ Foto ]
+
+TIMI, [2026.12.20 22:05]
+⏳ Contagem decrescente da campanha de benefícios: restam 2 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Kfks, [2026.12.20 22:05]
+[ Foto ]
+
+Victor De Avila, [2026.12.20 22:05]
+[ Foto ]
+
+Aline, [2026.12.20 22:06]
+[ Foto ]
+
+Aline, [2026.12.20 22:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/12754d43c879483ffbb6dee35e8a9ce7f7e5ea60f8360894fc06ffbb2e0196be.png)
+[Contexto 2](../../assets/originals/59f2daf35fbddae8584636e9f5a68609b03abea7e7e870d0928347e0e8100b19.png)
+[Contexto 3](../../assets/originals/16c54d26c727925e38d4547fad8cfe7930db470adaf03eff2bb141aa90cdd923.png)
+[Contexto 4](../../assets/originals/aef85bfe247fa076aa48ff7be261a90e438e31776373a49ac79ec8795b506bad.png)
+[Contexto 5](../../assets/originals/d394a724e820dc7ae9c877891556c7edb106b3ee26fe676c7c8989e9c1f2b8d8.png)
+[Contexto 6](../../assets/originals/1a88d94fb195fd2783626ea8f7072fb124eedef9fac92c99989585ac118e9efd.png)
+[Contexto 7](../../assets/originals/a7f819693469bf1af35767518857da640cebebfeee0f329df9b042e5a2e45a1c.png)
+[Contexto 8](../../assets/originals/535074b20a274cec718af28c7351e10ad4efce9b9baa78c6bdadd987983ed5af.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/bf7e9e33fdc767d9c495f95ebc5938c82d52af8e180f59ae60380bf2e3c36a12.png)
+
+```text
+Flávia Mestre, [2026.12.20 21:56]
+Olá a todos! Sou a Flávia.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Salvador, [2026.12.20 21:57]
+Parabéns pela tua subida a agente de nível S 👏🏻👏🏻
+
+Emilia Verão, [2026.12.20 21:57]
+Obrigada
+
+Cátia, [2026.12.20 21:59]
+Ao fim de semana não há código
+
+Fénix Infinity, [2026.12.20 22:01]
+Olá. Cátia, ao fim de semana, só há códigos de resgate. Relativamente ao código para colocar a bicicleta ou mota a andar não, isso é só durante a semana.
+Espero ter ajudado.
+beijinhos.
+😉😘
+
+Paquete, [2026.12.20 22:02]
+nem nos feriados
+
+Cátia, [2026.12.20 22:02]
+😘👏🏻
+
+Fénix Infinity, [2026.12.20 22:03]
+exactamente, também não aos feriados.
+
+Fénix Infinity, [2026.12.20 22:04]
+A chave dinâmica para andar a bicicleta ou a Mota, é só mesmo durante a semana, ou seja todos os dias excepto feriados e fim de semana.
+Só dias úteis.
+
+Kfks, [2026.12.20 22:04]
+[ Foto ]
+
+Sandra, [2026.12.20 22:04]
+Exatamente é assim amanhã já se pode pôr o equipamento a funcionar
+
+TIMI, [2026.12.20 22:05]
+[ Foto ]
+
+TIMI, [2026.12.20 22:05]
+⏳ Contagem decrescente da campanha de benefícios: restam 2 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/535074b20a274cec718af28c7351e10ad4efce9b9baa78c6bdadd987983ed5af.png)
+[Contexto 2](../../assets/originals/37ea6beb3945ddd6c156c9a4d1cab2ec36dbf6b01394375f2c68fa0346117b43.png)
+[Contexto 3](../../assets/originals/088cc0981911d651994700897952e00bcae12eeeb6951081f41f0925b20fdcc7.png)
+[Contexto 4](../../assets/originals/423ec7017babb7d7f2e11f57a1f922078a0ace74b0d5c7bc1b0018e7def1be6e.png)
+[Contexto 5](../../assets/originals/e2d4667abc78d12422e3586c20994d5b461d3ee3d93fda0ab9932ba62f4eb6f9.png)
+[Contexto 6](../../assets/originals/51c5b427282761ad1678038a14fce6c89e985590cf0c1a0b7f8d3cedb36ec5f5.png)
+[Contexto 7](../../assets/originals/fa302c27d7f0c9e81f9e9cde6e3353acfcbae22f2a43f3c14b8c7d52433874e7.png)
+[Contexto 8](../../assets/originals/bf7e9e33fdc767d9c495f95ebc5938c82d52af8e180f59ae60380bf2e3c36a12.png)
+
