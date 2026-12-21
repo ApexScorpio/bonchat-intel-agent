@@ -2381,3 +2381,173 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/bba34b074feabad2f870c73a892856ea28e56cb65deeb54af7216048e1188b49.png)
 [Contexto 2](../../assets/originals/7d9b60c02934b2560ad97a13fd534b5e123dc9f775bdf6e3bf25e58108873723.png)
 
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/c87b99efac55c738bb218835c6af285649913ac941c450deacd0242712f75e04.png)
+
+```text
+NeusaB, [2026.12.21 17:31]
+[ Foto ]
+
+Reis, [2026.12.21 17:31]
+Salário recebido
+
+Fernando B, [2026.12.21 17:32]
+[ Foto ]
+
+António Gomes, [2026.12.21 17:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d9b60c02934b2560ad97a13fd534b5e123dc9f775bdf6e3bf25e58108873723.png)
+[Contexto 2](../../assets/originals/c87b99efac55c738bb218835c6af285649913ac941c450deacd0242712f75e04.png)
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/1bf0cba8dd75c4e5e1c5c63d8832022ede07600b59da9e8a33043c666f7930cf.png)
+
+```text
+NeusaB, [2026.12.21 17:31]
+[ Foto ]
+
+Reis, [2026.12.21 17:31]
+Salário recebido
+
+Fernando B, [2026.12.21 17:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c87b99efac55c738bb218835c6af285649913ac941c450deacd0242712f75e04.png)
+[Contexto 2](../../assets/originals/1bf0cba8dd75c4e5e1c5c63d8832022ede07600b59da9e8a33043c666f7930cf.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/035b6e787b09026dc27bb4670aa9fe910d4b51ab8b17442384b6f359848d2238.png)
+
+```text
+miss, [2026.12.21 17:31]
+Se os residentes usarem pela primeira vez como é que se deve apresentarlhes
+
+NeusaB, [2026.12.21 17:31]
+[ Foto ]
+
+Reis, [2026.12.21 17:31]
+Salário recebido
+
+Fernando B, [2026.12.21 17:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1bf0cba8dd75c4e5e1c5c63d8832022ede07600b59da9e8a33043c666f7930cf.png)
+[Contexto 2](../../assets/originals/035b6e787b09026dc27bb4670aa9fe910d4b51ab8b17442384b6f359848d2238.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/429169e9af5b7ffb8b4a84dffd20136048b3c4254c1d55613ae01bbd4891da4f.png)
+
+```text
+Reis, [2026.12.21 17:31]
+[ Foto ]
+
+miss, [2026.12.21 17:31]
+Se os residentes usarem pela primeira vez como é que se deve apresentarlhes
+
+NeusaB, [2026.12.21 17:31]
+[ Foto ]
+
+Reis, [2026.12.21 17:31]
+Salário recebido
+
+Fernando B, [2026.12.21 17:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/035b6e787b09026dc27bb4670aa9fe910d4b51ab8b17442384b6f359848d2238.png)
+[Contexto 2](../../assets/originals/429169e9af5b7ffb8b4a84dffd20136048b3c4254c1d55613ae01bbd4891da4f.png)
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/e052b54caebd7e304930484d8b7912c97fa3e6447cce554a795c800d9b8fcdfe.png)
+
+```text
+Reis, [2026.12.21 17:31]
+[ Foto ]
+
+miss, [2026.12.21 17:31]
+Se os residentes usarem pela primeira vez como é que se deve apresentarlhes
+
+NeusaB, [2026.12.21 17:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/429169e9af5b7ffb8b4a84dffd20136048b3c4254c1d55613ae01bbd4891da4f.png)
+[Contexto 2](../../assets/originals/e052b54caebd7e304930484d8b7912c97fa3e6447cce554a795c800d9b8fcdfe.png)
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/029987a574937b242a25c440bae8e647bb1d7b9d7204f0a05dd0b38dbfef5381.png)
+
+```text
+izael de paula, [2026.12.21 17:28]
+Boa noite
+
+Reis, [2026.12.21 17:31]
+[ Foto ]
+
+miss, [2026.12.21 17:31]
+Se os residentes usarem pela primeira vez como é que se deve apresentarlhes
+
+NeusaB, [2026.12.21 17:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e052b54caebd7e304930484d8b7912c97fa3e6447cce554a795c800d9b8fcdfe.png)
+[Contexto 2](../../assets/originals/029987a574937b242a25c440bae8e647bb1d7b9d7204f0a05dd0b38dbfef5381.png)
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/ee1e81ee7a6cba9a21babbdf83476248390cc29affa5f5e840c82fa271af8427.png)
+
+```text
+Joaquim, [2026.12.21 17:28]
+[ Foto ]
+
+izael de paula, [2026.12.21 17:28]
+Boa noite
+
+Reis, [2026.12.21 17:31]
+[ Foto ]
+
+miss, [2026.12.21 17:31]
+Se os residentes usarem pela primeira vez como é que se deve apresentarlhes
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/029987a574937b242a25c440bae8e647bb1d7b9d7204f0a05dd0b38dbfef5381.png)
+[Contexto 2](../../assets/originals/ee1e81ee7a6cba9a21babbdf83476248390cc29affa5f5e840c82fa271af8427.png)
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/ded0a0022b8c50a981c4e598c401ea9c08bd5806d2713a4ea0ba5f9c903204dc.png)
+
+```text
+Joaquim, [2026.12.21 17:28]
+[ Foto ]
+
+izael de paula, [2026.12.21 17:28]
+Boa noite
+
+Reis, [2026.12.21 17:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee1e81ee7a6cba9a21babbdf83476248390cc29affa5f5e840c82fa271af8427.png)
+[Contexto 2](../../assets/originals/ded0a0022b8c50a981c4e598c401ea9c08bd5806d2713a4ea0ba5f9c903204dc.png)
+
