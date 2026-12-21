@@ -84,3 +84,120 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/110b122dc908c7617bf3a34f4c80addb9aa4ce7c7704b2d3de597eba79d87326.png)
 [Contexto 2](../../assets/originals/14878214858847a1bc3edd74cd39eddc65ddd397c262a52b5df11604f8f6ab3d.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/e2c0c7e241eb377fa29202618982d0c3635fa94632a2d43842b7c923ec58a48b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 11:35]
+🚀🚀🚀 Atenção, parceiros: faltam 25 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+Infante, [2026.12.21 11:40]
+O pacote de boas vindas para quem ainda não comprou, está ativo?
+
+Elisabete Teixeira, [2026.12.21 11:40]
+@TIMI Mall — Administrador  acabou o carregamento. Obrigada
+
+Como posso adicionar a MALL ALICE, para futura assistência
+
+Fernanda, [2026.12.21 11:40]
+[ Foto ]
+
+Infante, [2026.12.21 11:41]
+É só nesse horário ou podem comprar a qualquer hora?
+
+Victor De Avila, [2026.12.21 11:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b62100b44ea1534d921d84325987c938281c5cd32f1f01f801a45dbb6b03dc4.png)
+[Contexto 2](../../assets/originals/e2c0c7e241eb377fa29202618982d0c3635fa94632a2d43842b7c923ec58a48b.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/8ce015e4c3d80784bc9ad5c1e5ca520dcdfe4b25d19eb3fb2bc39f28c049ebfe.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 11:33]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.21 11:35]
+🚀🚀🚀 Atenção, parceiros: faltam 25 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+Infante, [2026.12.21 11:40]
+O pacote de boas vindas para quem ainda não comprou, está ativo?
+
+Elisabete Teixeira, [2026.12.21 11:40]
+@TIMI Mall — Administrador  acabou o carregamento. Obrigada
+
+Como posso adicionar a MALL ALICE, para futura assistência
+
+Fernanda, [2026.12.21 11:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e2c0c7e241eb377fa29202618982d0c3635fa94632a2d43842b7c923ec58a48b.png)
+[Contexto 2](../../assets/originals/8ce015e4c3d80784bc9ad5c1e5ca520dcdfe4b25d19eb3fb2bc39f28c049ebfe.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/7238b6d2481d79127f8495cbe7048a9114b0c450c8ac265c7b494f7c3ffbc939.png)
+
+```text
+Moji, [2026.12.21 11:33]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 11:33]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.21 11:35]
+🚀🚀🚀 Atenção, parceiros: faltam 25 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+Infante, [2026.12.21 11:40]
+O pacote de boas vindas para quem ainda não comprou, está ativo?
+
+Elisabete Teixeira, [2026.12.21 11:40]
+@TIMI Mall — Administrador  acabou o carregamento. Obrigada
+
+Como posso adicionar a MALL ALICE, para futura assistência
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a5490e13c46da1a42214d0ac79799ad6fec73051c1a901c0945e608a0e17520b.png)
+[Contexto 2](../../assets/originals/7238b6d2481d79127f8495cbe7048a9114b0c450c8ac265c7b494f7c3ffbc939.png)
+
