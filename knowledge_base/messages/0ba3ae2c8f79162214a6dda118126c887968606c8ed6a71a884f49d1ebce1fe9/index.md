@@ -20155,3 +20155,173 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/a22220793d1e95422000be4c5ae7876ca961b91d9f848fad325f19db9632e5a8.png)
 [Contexto 2](../../assets/originals/2703090127644c6008f7e500b0d643e447f51656238bc122c536dd0bbec0724b.png)
 
+## Bloco 793
+
+[Imagem de contexto](../../assets/originals/97b2a9b7bc7c00f2aa82301f5575087c27f44cd2e378c30d09d0ff4cc2380777.png)
+
+```text
+Nata, [2026.12.21 13:15]
+[ Foto ]
+
+Anibel, [2026.12.21 13:15]
+[ Foto ]
+
+Azorianguy, [2026.12.21 13:15]
+o,73
+
+Guilherme, [2026.12.21 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2703090127644c6008f7e500b0d643e447f51656238bc122c536dd0bbec0724b.png)
+[Contexto 2](../../assets/originals/97b2a9b7bc7c00f2aa82301f5575087c27f44cd2e378c30d09d0ff4cc2380777.png)
+
+## Bloco 794
+
+[Imagem de contexto](../../assets/originals/ed4f42509d5f5b3e41c0b4473235a98a955f87076659ff43d45f4cb50019882d.png)
+
+```text
+Nata, [2026.12.21 13:15]
+[ Foto ]
+
+Anibel, [2026.12.21 13:15]
+[ Foto ]
+
+Azorianguy, [2026.12.21 13:15]
+o,73
+
+Guilherme, [2026.12.21 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/97b2a9b7bc7c00f2aa82301f5575087c27f44cd2e378c30d09d0ff4cc2380777.png)
+[Contexto 2](../../assets/originals/ed4f42509d5f5b3e41c0b4473235a98a955f87076659ff43d45f4cb50019882d.png)
+
+## Bloco 795
+
+[Imagem de contexto](../../assets/originals/d31df50bc2f72c9bf86067247b8998ede6e1fef83be53c38bb8c662a2f9d67eb.png)
+
+```text
+Afonso Sacramento, [2026.12.21 13:15]
+[ Foto ]
+
+Nata, [2026.12.21 13:15]
+[ Foto ]
+
+Anibel, [2026.12.21 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ed4f42509d5f5b3e41c0b4473235a98a955f87076659ff43d45f4cb50019882d.png)
+[Contexto 2](../../assets/originals/d31df50bc2f72c9bf86067247b8998ede6e1fef83be53c38bb8c662a2f9d67eb.png)
+
+## Bloco 796
+
+[Imagem de contexto](../../assets/originals/777f5b326887851fc082046aed5a58137e78998bf3bf9ed5b333e77d58a49b38.png)
+
+```text
+Afonso Sacramento, [2026.12.21 13:15]
+[ Foto ]
+
+Nata, [2026.12.21 13:15]
+[ Foto ]
+
+Anibel, [2026.12.21 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d31df50bc2f72c9bf86067247b8998ede6e1fef83be53c38bb8c662a2f9d67eb.png)
+[Contexto 2](../../assets/originals/777f5b326887851fc082046aed5a58137e78998bf3bf9ed5b333e77d58a49b38.png)
+
+## Bloco 797
+
+[Imagem de contexto](../../assets/originals/c9871da27e6c26a7cba6a0a072654ed484a4d8a9517dcc0c08f95d5da6a984d6.png)
+
+```text
+Leo Olive, [2026.12.21 13:15]
+1.55
+
+Afonso Sacramento, [2026.12.21 13:15]
+[ Foto ]
+
+Nata, [2026.12.21 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/777f5b326887851fc082046aed5a58137e78998bf3bf9ed5b333e77d58a49b38.png)
+[Contexto 2](../../assets/originals/c9871da27e6c26a7cba6a0a072654ed484a4d8a9517dcc0c08f95d5da6a984d6.png)
+
+## Bloco 798
+
+[Imagem de contexto](../../assets/originals/2eec5be03e4e8fa76b3261db64acc4ec32c9061044aecce25bf44599ef269013.png)
+
+```text
+Dinis, [2026.12.21 13:15]
+qual é o código
+
+Galyna, [2026.12.21 13:15]
+💯💯💯❤️❤️❤️
+
+Felipe Gomes, [2026.12.21 13:15]
+0.89 obrigado
+
+Ana pimpão, [2026.12.21 13:15]
+0.48
+
+Leo Olive, [2026.12.21 13:15]
+1.55
+
+Afonso Sacramento, [2026.12.21 13:15]
+[ Foto ]
+
+Nata, [2026.12.21 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c9871da27e6c26a7cba6a0a072654ed484a4d8a9517dcc0c08f95d5da6a984d6.png)
+[Contexto 2](../../assets/originals/2eec5be03e4e8fa76b3261db64acc4ec32c9061044aecce25bf44599ef269013.png)
+
+## Bloco 799
+
+[Imagem de contexto](../../assets/originals/82b2e0756d9a2bd267cd544da22c15479474ef2b7108f54e109e88542115ff4b.png)
+
+```text
+Ângelo, [2026.12.21 13:14]
+[ Foto ]
+
+Neguin, [2026.12.21 13:14]
+1.07
+obrigado timi
+
+marcia, [2026.12.21 13:15]
+821868
+
+Dinis, [2026.12.21 13:15]
+qual é o código
+
+Galyna, [2026.12.21 13:15]
+💯💯💯❤️❤️❤️
+
+Felipe Gomes, [2026.12.21 13:15]
+0.89 obrigado
+
+Ana pimpão, [2026.12.21 13:15]
+0.48
+
+Leo Olive, [2026.12.21 13:15]
+1.55
+
+Afonso Sacramento, [2026.12.21 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2eec5be03e4e8fa76b3261db64acc4ec32c9061044aecce25bf44599ef269013.png)
+[Contexto 2](../../assets/originals/82b2e0756d9a2bd267cd544da22c15479474ef2b7108f54e109e88542115ff4b.png)
+
