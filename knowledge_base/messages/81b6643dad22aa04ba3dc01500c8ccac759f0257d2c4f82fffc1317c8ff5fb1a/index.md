@@ -767,3 +767,149 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/a582e3934a4ecc7354d48c9d7391838cd660b44a34cc5ca2723450176b075855.png)
 [Contexto 2](../../assets/originals/7417b72baba7cf86710c01a79d00ff034f9977c41924a8b05ec019fdb9a32840.png)
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/aa3516906708f9b40806e797f4c402b88349fc59ee604c90b862502e2cfd4387.png)
+
+```text
+luckmorais, [2026.12.21 17:55]
+[ Foto ]
+
+Lora, [2026.12.21 17:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7417b72baba7cf86710c01a79d00ff034f9977c41924a8b05ec019fdb9a32840.png)
+[Contexto 2](../../assets/originals/aa3516906708f9b40806e797f4c402b88349fc59ee604c90b862502e2cfd4387.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/eb5af5880c815b2cd18ba33c7c83015f3a8057ee25d259ff3a0cb9d166817d7c.png)
+
+```text
+Aliona, [2026.12.21 17:54]
+[ Foto ]
+
+luckmorais, [2026.12.21 17:55]
+[ Foto ]
+
+Lora, [2026.12.21 17:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa3516906708f9b40806e797f4c402b88349fc59ee604c90b862502e2cfd4387.png)
+[Contexto 2](../../assets/originals/eb5af5880c815b2cd18ba33c7c83015f3a8057ee25d259ff3a0cb9d166817d7c.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/a78e6137cf7d708089b25f125340a9ccb07fe128e762858328017d85640845f1.png)
+
+```text
+Aliona, [2026.12.21 17:54]
+[ Foto ]
+
+luckmorais, [2026.12.21 17:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb5af5880c815b2cd18ba33c7c83015f3a8057ee25d259ff3a0cb9d166817d7c.png)
+[Contexto 2](../../assets/originals/a78e6137cf7d708089b25f125340a9ccb07fe128e762858328017d85640845f1.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/ccf4815ae0f9df18c9869048d5324c55b420454e6b8771c33d2116bad0ad539c.png)
+
+```text
+Suyanne, [2026.12.21 17:54]
+[ Foto ]
+
+Aliona, [2026.12.21 17:54]
+[ Foto ]
+
+luckmorais, [2026.12.21 17:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a78e6137cf7d708089b25f125340a9ccb07fe128e762858328017d85640845f1.png)
+[Contexto 2](../../assets/originals/ccf4815ae0f9df18c9869048d5324c55b420454e6b8771c33d2116bad0ad539c.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/6db1173c5dbe5fa462d0486bf64e510e484628a4ee0196d479022610d1419ccb.png)
+
+```text
+Suyanne, [2026.12.21 17:54]
+[ Foto ]
+
+Aliona, [2026.12.21 17:54]
+[ Foto ]
+
+luckmorais, [2026.12.21 17:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ccf4815ae0f9df18c9869048d5324c55b420454e6b8771c33d2116bad0ad539c.png)
+[Contexto 2](../../assets/originals/6db1173c5dbe5fa462d0486bf64e510e484628a4ee0196d479022610d1419ccb.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/63c16dfff22ff1fb409ee8b0148f9a1ddb91f7efac70cd4e649d12c8d8bd5902.png)
+
+```text
+gela, [2026.12.21 17:54]
+Olá a todos, sou a gela. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Suyanne, [2026.12.21 17:54]
+[ Foto ]
+
+Aliona, [2026.12.21 17:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6db1173c5dbe5fa462d0486bf64e510e484628a4ee0196d479022610d1419ccb.png)
+[Contexto 2](../../assets/originals/63c16dfff22ff1fb409ee8b0148f9a1ddb91f7efac70cd4e649d12c8d8bd5902.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/feea9ad1b71e07ece29555187eecc5556f8136e75e0f0079160ed44209290c37.png)
+
+```text
+Telma, [2026.12.21 17:54]
+[ Foto ]
+
+gela, [2026.12.21 17:54]
+Olá a todos, sou a gela. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Suyanne, [2026.12.21 17:54]
+[ Foto ]
+
+Aliona, [2026.12.21 17:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63c16dfff22ff1fb409ee8b0148f9a1ddb91f7efac70cd4e649d12c8d8bd5902.png)
+[Contexto 2](../../assets/originals/feea9ad1b71e07ece29555187eecc5556f8136e75e0f0079160ed44209290c37.png)
+
