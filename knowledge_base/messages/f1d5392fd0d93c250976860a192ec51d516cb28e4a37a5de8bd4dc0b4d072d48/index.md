@@ -1578,3 +1578,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8d9984af69e6bc81079903d9f1ce16f4a580fa05ba99f3cb5698f71656b20c21.png)
 [Contexto 8](../../assets/originals/682ea9df5f74382ba6c223655230e1d56247afea266173318575fc9dfb275aaf.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/2b5f8613abe73a1f000816e898e53fa0c36beaffed4ea33c80e324710535ea86.png)
+
+```text
+susana, [2026.12.20 20:04]
+[ Foto ]
+
+susana, [2026.12.20 20:04]
+compra feita
+
+Clara, [2026.12.20 20:06]
+[ Foto ]
+
+Bergano, [2026.12.20 20:06]
+[ Foto ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.20 20:08]
+Não consigo comprar o pacote de baos vindas, está dizendo que não aceita comprar 😞
+
+Flor, [2026.12.20 20:08]
+[ Foto ]
+
+Ediney007, [2026.12.20 20:09]
+eu também não
+
+Amélia, [2026.12.20 20:10]
+[ Foto ]
+
+Amélia, [2026.12.20 20:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6666f96f97c2123de133d1e9ec7e9a954e539d864e3e2889decadb88e0db08f5.png)
+[Contexto 2](../../assets/originals/97a8f65c3d7453f8ce2f35438d413ac0c1e957cf85aec8591b67a4a1967a02ae.png)
+[Contexto 3](../../assets/originals/38b1806203ce29a3a7de9eadf932e1026c6eb21acf05755b4b24bd806fe95484.png)
+[Contexto 4](../../assets/originals/063640c9bf183815da94fb1728f5b61bef97baf82cd8b66c8971e1ceb616fd2e.png)
+[Contexto 5](../../assets/originals/ce84031e0be12d8c0dbfd167a0b3d24d49cc07d25abd3e9f5ac8bc46f3c27b6f.png)
+[Contexto 6](../../assets/originals/67e259a99f88101e217ef32e53f038d92fcbc199921713c6b2f9dd8c381eff52.png)
+[Contexto 7](../../assets/originals/1a4db563fa91fca6aa5e2af86443cdbaef51375e8b9930540ee9c88e31ef2864.png)
+[Contexto 8](../../assets/originals/2b5f8613abe73a1f000816e898e53fa0c36beaffed4ea33c80e324710535ea86.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/72f2e3c072bea7406abd55887363074c796cdd42d37021b5cbe879f6e82bc76e.png)
+
+```text
+Aan, [2026.12.20 20:04]
+[ Foto ]
+
+susana, [2026.12.20 20:04]
+[ Foto ]
+
+Beatriz, [2026.12.20 20:04]
+[ Foto ]
+
+susana, [2026.12.20 20:04]
+[ Foto ]
+
+susana, [2026.12.20 20:04]
+compra feita
+
+Clara, [2026.12.20 20:06]
+[ Foto ]
+
+Bergano, [2026.12.20 20:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6e514d885b17e4ce1eefc08820b391cbbe7ee74ba8108e791204f78183f90ce1.png)
+[Contexto 2](../../assets/originals/7884399e141a62236f08c4bc54a1da642bc922b8a78c4ae3f88cb394a111cbfe.png)
+[Contexto 3](../../assets/originals/c74be88ffe34ad8fe4ee3065fa194aefcf316a7fa66337959c7cd278b8cf51de.png)
+[Contexto 4](../../assets/originals/4406b13dab527af46aae9d9b2e8605d86bbdb9da19d012c60725c605a21e1642.png)
+[Contexto 5](../../assets/originals/54bb8989faa876dbdd43f3f9c884fa0fa1e04245cdd5521ea161506f6a81247d.png)
+[Contexto 6](../../assets/originals/8f4441138030617c148f488393b6cce19ed11cfc5a7fe524e0ae494fdd0dc0d9.png)
+[Contexto 7](../../assets/originals/8b34c78ee13af8a21f9476115cfe1c474802d296df4d53bedf9aaa2cb5c50c6b.png)
+[Contexto 8](../../assets/originals/72f2e3c072bea7406abd55887363074c796cdd42d37021b5cbe879f6e82bc76e.png)
+
