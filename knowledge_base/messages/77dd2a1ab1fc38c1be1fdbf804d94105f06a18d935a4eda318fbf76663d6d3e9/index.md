@@ -1455,3 +1455,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5bf9914c36e5a15262bbb9f0742ef1a9627e65317767cb9a286601abb76beb98.png)
 [Contexto 8](../../assets/originals/1e6f55e0b47fad38abaffae52ba5b8942dcd508b5a8887f1842ec6062b5ff1df.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/4fffba5d6d0937f520829e4a5381c752149c006b1fc70352711f2e21555d83b2.png)
+
+```text
+Aline, [2026.12.20 13:27]
+[ Foto ]
+
+Aline, [2026.12.20 13:27]
+[ Foto ]
+
+TIMI, [2026.12.20 13:28]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:28]
+🔔A escolha de uma pessoa pode tornar-se o ponto de partida para o crescimento de uma equipa?
+
+🔥Desde o primeiro passo, passando pela definição de objetivos de longo prazo, até ao desenvolvimento profissional em diferentes fases, este parceiro partilhou as suas experiências e reflexões.
+
+📌Sugerimos que vejam este vídeo com paciência; acreditamos que as experiências partilhadas vos poderão trazer novas inspirações e ajudar-vos a planear o futuro com mais clareza!
+
+Aline, [2026.12.20 13:39]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:40]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:40]
+🥇🥇🥇Ao juntar-se à TIMI há menos de 6 meses, o total acumulado na conta do Rafael já se aproxima dos 26.000 dólares. O que incluem exatamente estes valores?
+
+🔥🔥🔥Desde a conta pessoal e o histórico de levantamentos até à gestão de fundos e à atualização de dispositivos, ele partilhou a sua experiência e a sua forma de pensar sobre o crescimento.
+
+🎉🎉🎉Não prestem atenção apenas aos números; procurem também compreender o processo por trás dos números. Ver este vídeo com atenção poderá trazer-vos novas inspirações!
+
+TIMI, [2026.12.20 13:49]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:49]
+❗️Quando as pessoas à vossa volta não vos compreendem, ou até questionam as vossas escolhas, como é que lidam com isso?
+
+👏O Francisco partilhou, com base na sua própria experiência, como lidar com opiniões diferentes, respeitar as escolhas de cada um e a importância de os membros da equipa se ajudarem mutuariamente.
+
+📌Que experiências dignas de reflexão partilhou ele? Acreditamos que, depois de verem este vídeo com atenção, terão uma perceção diferente!
+
+Aline, [2026.12.20 14:13]
+[ Foto ]
+
+Aline, [2026.12.20 14:13]
+Francisco e Cris, quero deixar-vos um agradecimento muito especial! ❤️
+
+Ficámos verdadeiramente felizes com a vossa presença. Foi uma enorme honra receber no jantar da nossa equipa o Embaixador Oficial da TIMI, Francisco Roberto, acompanhado pela sua esposa, Cris.
+
+Agradeço-vos, de coração, por terem aceite o nosso convite e pela disponibilidade imediata. Francisco, obrigada pelas palavras de incentivo e motivação que dirigiste aos nossos parceiros e respetivos convidados. Tenho a certeza de que a tua mensagem veio acrescentar muito a esta noite, despertando ainda mais entusiasmo, confiança e vontade de conhecer melhor o projeto TIMI.
+
+Foi muito especial poder contar convosco neste momento tão importante para a nossa equipa.
+
+Obrigada pela proximidade, simpatia e por terem contribuído para tornar este jantar ainda mais especial.
+
+Esperamos voltar a partilhar muitos momentos assim convosco!
+
+Um grande beijinho e o nosso sincero agradecimento aos dois! 💚🖤💛
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e6f55e0b47fad38abaffae52ba5b8942dcd508b5a8887f1842ec6062b5ff1df.png)
+[Contexto 2](../../assets/originals/f3cade6c05d4043bc69c13ebf3fc7520f1f48d00ff2dc289371e0b8de947f56f.png)
+[Contexto 3](../../assets/originals/ec3188ebc6c899b22cc9a338b4ca076fcd6cab9ed6e7227246c1f1f4e4386079.png)
+[Contexto 4](../../assets/originals/8deaab88969c1ac34880ed195ad5267be4393a3122c3348e16f2198944254fde.png)
+[Contexto 5](../../assets/originals/f367b17b3ca01a6ffba1ec58ad4ed28490ea77667222fd1cfe13bb6030b6803a.png)
+[Contexto 6](../../assets/originals/b4bbda5e256e4673a734f08298e59bf51f34445b6f1ec5d4cfc882fd4bf70440.png)
+[Contexto 7](../../assets/originals/7d4ecd8cf2962603aacff5a35dcf2f79aa264690a740977daa1d6d0b40ae9cab.png)
+[Contexto 8](../../assets/originals/4fffba5d6d0937f520829e4a5381c752149c006b1fc70352711f2e21555d83b2.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/5e5c59aa59808c6b7936f7dded67cfa469d29b3f101ced97d130ccd758d947fc.png)
+
+```text
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+[ Vídeo ]
+
+Aline, [2026.12.20 13:27]
+Todos os parceiros e respetivos convidados receberam uma lembrança exclusiva, preparada e personalizada por mim, com palavras de incentivo, motivação e carinho. ❤️
+
+Cada detalhe foi pensado com muito cuidado, porque acredito que são os pequenos gestos que tornam os momentos especiais e ficam na memória de quem os recebe.
+
+Quero deixar um agradecimento especial ao Theodore pela oportunidade de conseguir reunir quase toda a equipa, fortalecer os nossos laços e, acima de tudo, dar a conhecer a nossa TIMI a tantas pessoas novas.
+
+Foi uma oportunidade de mostrar quem somos, aquilo que estamos a construir e as portas que podemos abrir juntos.
+
+Obrigada pela confiança e pela oportunidade de fazer parte destes momentos! 💚🖤💛
+
+Aline, [2026.12.20 13:27]
+[ Foto ]
+
+Aline, [2026.12.20 13:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce4c1157b746b3df68f0d3d0406cc898b44c9b641ef349fb0dd9be628a891bdd.png)
+[Contexto 2](../../assets/originals/a5100f6637e273e6226cfb37fa156e6f72521fbdeff4ef9e389003b9be03bd02.png)
+[Contexto 3](../../assets/originals/9dfad9f959d3e020ae89d268f096b35f03310f318f55a902b05f84df66eb1f4a.png)
+[Contexto 4](../../assets/originals/986b52d000d555959f5b4c3e90cb9abf11760f915eb97496418ab1f3f9fb3da6.png)
+[Contexto 5](../../assets/originals/6d25844c14afb766173eae0adede30b4b56f03f75148a4077a4d38782c8b5a69.png)
+[Contexto 6](../../assets/originals/872046fc0f70bb374a5e1135bbea7a86ed4c3d22099009586609e4755da9a4e5.png)
+[Contexto 7](../../assets/originals/1dd05e93d01fceea04dbdf8b1905d35ce496f153a13a561d75fcf12c9b80791f.png)
+[Contexto 8](../../assets/originals/2a2fe053c0af2cfbef4c262a0c914cf77f2bc1c021f938b158264d0939210fbf.png)
+[Contexto 9](../../assets/originals/5e5c59aa59808c6b7936f7dded67cfa469d29b3f101ced97d130ccd758d947fc.png)
+
