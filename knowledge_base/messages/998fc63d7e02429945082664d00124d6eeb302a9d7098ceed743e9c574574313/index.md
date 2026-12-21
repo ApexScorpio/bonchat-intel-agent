@@ -1853,3 +1853,282 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c0a1eb3af9c2a879c80c6c322b5c8a5038282dfcb60ee5db3ac4bdbc523139e1.png)
 [Contexto 8](../../assets/originals/81860e11da86f48c46482765d5d0157ae75469cf07d3bb010a04a7d76fb3a044.png)
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/5e5e5f6fdb30cc3a274990d9a04106e6e50309d7241738c663d00cdc270994d3.png)
+
+```text
+Andrea Bispo, [2026.12.20 21:41]
+Já está melhor excelentíssimo?
+
+Snejana, [2026.12.20 21:42]
+João Ursu foi primeiro-046
+
+Denis Cabral, [2026.12.20 21:43]
+98% 🙏
+
+Lana, [2026.12.20 21:44]
+[ Foto ]
+
+Lana, [2026.12.20 21:45]
+Foi primeiro
+
+Aline, [2026.12.20 21:45]
+[ Vídeo ]
+
+Aline, [2026.12.20 21:45]
+[ Foto ]
+
+Bruna Mendes, [2026.12.20 21:45]
+Quem foi os vencedores ???
+
+Daisy, [2026.12.20 21:46]
+👏👏👏
+
+Denis Cabral, [2026.12.20 21:46]
+Me faltam aqueles 2 pontos mas outra
+hora ou amanhã eu pergunto ao Theodore. 😝🤙🤙🤙
+
+Snejana, [2026.12.20 21:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81860e11da86f48c46482765d5d0157ae75469cf07d3bb010a04a7d76fb3a044.png)
+[Contexto 2](../../assets/originals/b913dd61bb5fad5dd32011f319a773c903300cf30ffc86c386a1ab6b0b3b17b9.png)
+[Contexto 3](../../assets/originals/76ea3dcc483d2cd1408333047075545b5724c08debfd34988f1a986d07381e8b.png)
+[Contexto 4](../../assets/originals/05d5ac483ca4175cb51875200c5294e1d834122eb14d71859ca55c938a5d3605.png)
+[Contexto 5](../../assets/originals/327d5119280c64e98bba81c593c589f2756d88fd03706fb746d8b6fc7af87bd1.png)
+[Contexto 6](../../assets/originals/db8f6fc550e998cba9aa34c2230ad215f248586c652bd85909816382a99bef41.png)
+[Contexto 7](../../assets/originals/868322d122ef7addfb6c734eec6bd2df55a07b3ca803d11f6225183ba9466d85.png)
+[Contexto 8](../../assets/originals/5e5e5f6fdb30cc3a274990d9a04106e6e50309d7241738c663d00cdc270994d3.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/895b0112cf3915dcb1a113768c2c5b073dd7f0450b94a08939b211fe4bd81c64.png)
+
+```text
+Sandra sousa, [2026.12.20 21:37]
+boa noite a todos
+
+Alice, [2026.12.20 21:37]
+Parabéns aos vencedores
+
+Henriques Ferreira, [2026.12.20 21:38]
+sim já fiz e sim está correto... efetivamente coloquei primeiro errado e logo Kaue colocou corretamente...ele ganhou sim
+
+Snejana, [2026.12.20 21:38]
+João Ursu -046 foi primeiro
+
+Sílvia Diogo, [2026.12.20 21:39]
+espero que tenhas sorte para a próxima 🙏
+
+Henriques Ferreira, [2026.12.20 21:39]
+com certeza.. obrigada
+
+Andrea Bispo, [2026.12.20 21:39]
+[ Foto ]
+
+Lana, [2026.12.20 21:39]
+João Úrsu - 46 foi primeiro
+
+Denis Cabral, [2026.12.20 21:39]
+e isso volta e meia tbm acontece com
+"os nrs. da sorte" 🤷‍♂️ Até nessa nossa comunidade não haverá só dias de sol ou dias perfeitos. Com paciência e compreensão amenizamos o impacto dos dias sem sol...
+
+Lana, [2026.12.20 21:39]
+Enganei na nomero
+
+Andrea Bispo, [2026.12.20 21:40]
+🧐🤔🤔
+
+Andrea Bispo, [2026.12.20 21:41]
+Já está melhor excelentíssimo?
+
+Snejana, [2026.12.20 21:42]
+João Ursu foi primeiro-046
+
+Denis Cabral, [2026.12.20 21:43]
+98% 🙏
+
+Lana, [2026.12.20 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e5e5f6fdb30cc3a274990d9a04106e6e50309d7241738c663d00cdc270994d3.png)
+[Contexto 2](../../assets/originals/f3b16ece0dddcce892aae25afa24ccf9e61afe2ae137a0c48eb620a65fd70f0b.png)
+[Contexto 3](../../assets/originals/f8d48de9e482537f78baacefd9901ad72322efb241b4a6c3430908f041fd6807.png)
+[Contexto 4](../../assets/originals/a41f27d2d9acdca8634eb4765feac4427c344ef69dee40b82cbe161db3625be1.png)
+[Contexto 5](../../assets/originals/91a76d2f344f5df95acaa8d3aa9bf959feabc698572b3af312cad1719c89167f.png)
+[Contexto 6](../../assets/originals/dfde2322c3f3a8b288a8791a27300027c3037103cef0f2698cdd86a9f438e8c4.png)
+[Contexto 7](../../assets/originals/29822bbf9eff55923c4cc8a395b2e634a2ba11665df5964dd802706f854e161d.png)
+[Contexto 8](../../assets/originals/895b0112cf3915dcb1a113768c2c5b073dd7f0450b94a08939b211fe4bd81c64.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/ede365bd0b15ee301f11a85b37cb9ac345937e452b6dad27b2a225a415580e15.png)
+
+```text
+Denis Cabral, [2026.12.20 21:27]
+[ Foto ]
+
+Paula, [2026.12.20 21:27]
+Sim foi o que escolhi
+
+Snejana, [2026.12.20 21:27]
+Márcia João Urso ganho premio-099
+
+MORETTO, [2026.12.20 21:27]
+Da hora
+
+Henriques Ferreira, [2026.12.20 21:27]
+claro que ia fazer scroll mas já não aparece.... isso não é bom
+
+roxana montes, [2026.12.20 21:27]
+Parabéns aos contemplandos
+
+Aline, [2026.12.20 21:28]
+👏🙌
+
+Josiana, [2026.12.20 21:28]
+parabéns aos contemplados feliz natal ❄️
+
+Avelina Cobn8, [2026.12.20 21:28]
+Obrigada pela atenção
+
+Agnalda, [2026.12.20 21:28]
+Parabéns aos vencedores
+
+diego, [2026.12.20 21:29]
+parabéns
+
+Aline, [2026.12.20 21:29]
+Não. Somos 3 a verificar. Está correto.
+
+Henriques Ferreira, [2026.12.20 21:29]
+apagaram desde o minuto 4  e só aparece conversas a partir do minuto 25... mas tudo bem... nem consigo verificar...
+
+Joao Ursu, [2026.12.20 21:30]
+eu fui primeiru
+
+Joao Ursu, [2026.12.20 21:30]
+nau e just
+
+Andreia Lima, [2026.12.20 21:33]
+Parabéns aos vencedores
+
+Andreia Lima, [2026.12.20 21:33]
+boa noite
+
+Andrea Bispo, [2026.12.20 21:33]
+Olá sr. Henriques,  talvez seja algum problema na rede.
+
+Sandra sousa, [2026.12.20 21:34]
+quem fez o sorteio e que tem que ver quem ganhou
+
+Denis Cabral, [2026.12.20 21:34]
+Hoje, no trabalho nem pude acompanhar a reunião e os sorteios. 🫤😞😞😞
+3 apresentações Candlelight
+
+Denis Cabral, [2026.12.20 21:35]
+Parabéns aos sorteados‼️
+️🤑😁🥳🎉
+
+Ion Ursu, [2026.12.20 21:35]
+Joao foi primeiro 0046
+
+Sílvia Diogo, [2026.12.20 21:35]
+experimenta a sair do grupo e a entrar novamente pois às vezes o Bonchat "come" mensagens
+
+Armando, [2026.12.20 21:36]
+Boas
+
+Sandra sousa, [2026.12.20 21:37]
+boa noite a todos
+
+Alice, [2026.12.20 21:37]
+Parabéns aos vencedores
+
+Henriques Ferreira, [2026.12.20 21:38]
+sim já fiz e sim está correto... efetivamente coloquei primeiro errado e logo Kaue colocou corretamente...ele ganhou sim
+
+Snejana, [2026.12.20 21:38]
+João Ursu -046 foi primeiro
+
+Sílvia Diogo, [2026.12.20 21:39]
+espero que tenhas sorte para a próxima 🙏
+
+Henriques Ferreira, [2026.12.20 21:39]
+com certeza.. obrigada
+
+Andrea Bispo, [2026.12.20 21:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/895b0112cf3915dcb1a113768c2c5b073dd7f0450b94a08939b211fe4bd81c64.png)
+[Contexto 2](../../assets/originals/81480f31e58c6526519ed1d4eb6c5cee86e83be81ee5739908e259265a8b560d.png)
+[Contexto 3](../../assets/originals/c4397091f67573b61ebc1aa805cdfd5d27d7b23fa563401889bee1971d05833e.png)
+[Contexto 4](../../assets/originals/e86596d77ff40d64938013cf2f8e1c74fdd66747ba6d51ddd5a34e6b0803cec4.png)
+[Contexto 5](../../assets/originals/5b642bb0a0495cd2e63ae9a3a190a735744196654ee52cb164d41e95b3cb02bd.png)
+[Contexto 6](../../assets/originals/5df6259bb7f8b83f0a7127b8efcfdb7d5fe20ffa431049e756eed51ff23c9aa0.png)
+[Contexto 7](../../assets/originals/65907349cb2b3ea568cb913597a669a5d2a5186e3f0f8ec046342fe9618a24a0.png)
+[Contexto 8](../../assets/originals/ede365bd0b15ee301f11a85b37cb9ac345937e452b6dad27b2a225a415580e15.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/de95794bb5bd34fb0ac2551387d668f7a13288a98f47de042e94dad470c2f981.png)
+
+```text
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Aline, [2026.12.20 21:26]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.20 21:26]
+podes fazer scroll e verificar... não sou eu apenas a verificar.
+a mim é me igual seres tu a ganhar ou outro parceiro, fico feliz por qualquer um 😊
+
+Daisy, [2026.12.20 21:26]
+Seja bem-vinda 🤗
+
+Licínio Carvalho, [2026.12.20 21:27]
+parabéns a todos os vendedores, espero que prá ano haverá mais oportunidades
+
+Andreia Lima, [2026.12.20 21:27]
+seja bem vinda
+
+Denis Cabral, [2026.12.20 21:27]
+[ Foto ]
+
+Paula, [2026.12.20 21:27]
+Sim foi o que escolhi
+
+Snejana, [2026.12.20 21:27]
+Márcia João Urso ganho premio-099
+
+MORETTO, [2026.12.20 21:27]
+Da hora
+
+Henriques Ferreira, [2026.12.20 21:27]
+claro que ia fazer scroll mas já não aparece.... isso não é bom
+
+roxana montes, [2026.12.20 21:27]
+Parabéns aos contemplandos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ede365bd0b15ee301f11a85b37cb9ac345937e452b6dad27b2a225a415580e15.png)
+[Contexto 2](../../assets/originals/10776c9509e385b57a6d92233f15cb4f97806a8e96dbf7e05c4de53ea9c3c120.png)
+[Contexto 3](../../assets/originals/75239e38a4d3c05b86b0d7a5867f2292ca91d4fb63f319596effd66ba29e6e6c.png)
+[Contexto 4](../../assets/originals/9d9d2914f000b2bd6e8d657082bec717532bc82f937299126a23ac65f237e4e8.png)
+[Contexto 5](../../assets/originals/61558cee827e0913f9589ffcaff24d8291620a2240520a244b4a5c7a952f5e42.png)
+[Contexto 6](../../assets/originals/8d50cf706b36d88bbc8b6fedfaa5679e2d4caa2801309d67697fe587fb85d8fe.png)
+[Contexto 7](../../assets/originals/ea3bdba2c229d34ab58add66bd2bbc1f564aa77868bd817251e61f15d3792d5b.png)
+[Contexto 8](../../assets/originals/de95794bb5bd34fb0ac2551387d668f7a13288a98f47de042e94dad470c2f981.png)
+
