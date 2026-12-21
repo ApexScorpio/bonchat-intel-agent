@@ -7057,3 +7057,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/776e69373285ee694c8abcc2c27e0461e69c05e640fa6ed81b5cd10f0544c52f.png)
 [Contexto 8](../../assets/originals/ccc29f798c4919af14374850a5de9912f65ab09079d98a261b67b983eafa4ad6.png)
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/342047a5353942157dfcc96159e57525be54fed7cb293efb3ce65575ed1a0a0f.png)
+
+```text
+Gualter, [2026.12.20 14:13]
+[ Foto ]
+
+Gualter, [2026.12.20 14:13]
+Sou o Gualter e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Recompensa de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+TIMI, [2026.12.20 14:21]
+[ Foto ]
+
+TIMI, [2026.12.20 14:21]
+⏳ Contagem decrescente da campanha de benefícios: restam 10 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Cozari, [2026.12.20 14:24]
+Hoje, ao participarem comigo na experiência de test drive TIMI, eu já recebi a recompensa. Vocês também podem participar nesta atividade de experiência; basta convidarem 3 amigos para completarem a primeira experiência de test drive e podem receber uma recompensa de 50 USDT. Se estiverem interessados, posso ajudar-vos a saber como submeter a candidatura.
+
+TIMI, [2026.12.20 14:24]
+[ Foto ]
+
+TIMI, [2026.12.20 14:24]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ccc29f798c4919af14374850a5de9912f65ab09079d98a261b67b983eafa4ad6.png)
+[Contexto 2](../../assets/originals/830b640b144e267e2c1ab38220f9a5fb2266e5e096b9881e8ede75d8aec1129c.png)
+[Contexto 3](../../assets/originals/2e376f5a0325c405acc050b7205da91650f3d4d71af41592f1c11f23c2a11461.png)
+[Contexto 4](../../assets/originals/fee5800556282b6a4b3a4c08df977e0f11b8e09ecd9cd4113d48d4b2599dfe3a.png)
+[Contexto 5](../../assets/originals/7dca677bc2d9dbf06b2b56c73d6c106436419d7089ba60cb9dcd696cd9fd5871.png)
+[Contexto 6](../../assets/originals/cf9737ccb97ee63b3d894950043a89ecc5fcc4bbbd6e3d76789a24867447a21a.png)
+[Contexto 7](../../assets/originals/a9af5d53a93242c59e19ee115c2e45055eeb6c66d2dd3ff19843e7fac7ff1b7b.png)
+[Contexto 8](../../assets/originals/342047a5353942157dfcc96159e57525be54fed7cb293efb3ce65575ed1a0a0f.png)
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/0b15b6269e248c7af627d6da46d684454b996f9d4255dd45f2bc642445cf4180.png)
+
+```text
+Neyara, [2026.12.20 14:06]
+[ Foto ]
+
+Aline, [2026.12.20 14:13]
+[ Foto ]
+
+Aline, [2026.12.20 14:13]
+Francisco e Cris, quero deixar-vos um agradecimento muito especial! ❤️
+
+Ficámos verdadeiramente felizes com a vossa presença. Foi uma enorme honra receber no jantar da nossa equipa o Embaixador Oficial da TIMI, Francisco Roberto, acompanhado pela sua esposa, Cris.
+
+Agradeço-vos, de coração, por terem aceite o nosso convite e pela disponibilidade imediata. Francisco, obrigada pelas palavras de incentivo e motivação que dirigiste aos nossos parceiros e respetivos convidados. Tenho a certeza de que a tua mensagem veio acrescentar muito a esta noite, despertando ainda mais entusiasmo, confiança e vontade de conhecer melhor o projeto TIMI.
+
+Foi muito especial poder contar convosco neste momento tão importante para a nossa equipa.
+
+Obrigada pela proximidade, simpatia e por terem contribuído para tornar este jantar ainda mais especial.
+
+Esperamos voltar a partilhar muitos momentos assim convosco!
+
+Um grande beijinho e o nosso sincero agradecimento aos dois! 💚🖤💛
+
+Gualter, [2026.12.20 14:13]
+[ Foto ]
+
+Gualter, [2026.12.20 14:13]
+Sou o Gualter e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Recompensa de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+TIMI, [2026.12.20 14:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/342047a5353942157dfcc96159e57525be54fed7cb293efb3ce65575ed1a0a0f.png)
+[Contexto 2](../../assets/originals/8cae89384642d9f5cca70377a13c5e36823bd6d1a75218bf4aab6d13fd93e213.png)
+[Contexto 3](../../assets/originals/f953b2217367fa0faec84aaf0fd2b5ebcb92f36aad9a47dc0b0a16fe0ed9ce36.png)
+[Contexto 4](../../assets/originals/d64d5658b3ff49c83a1780df0bec7a36d6a9b76db888a7e1593743586c564c52.png)
+[Contexto 5](../../assets/originals/fb5ff7203fd2a1a02f65dba6882c3c662aed716ac6440246a4cd2dde13582a50.png)
+[Contexto 6](../../assets/originals/005087d5034b8d1cc004c0b33e4e9922e9b67e66798ca307090501b3eac0a963.png)
+[Contexto 7](../../assets/originals/eb736aa07808e723fce6ce907115d64f1edfe16da789922a5313e0bcc1068e8f.png)
+[Contexto 8](../../assets/originals/0b15b6269e248c7af627d6da46d684454b996f9d4255dd45f2bc642445cf4180.png)
+
