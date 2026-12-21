@@ -2708,3 +2708,254 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/69a19963a557c1997d5c2871dd4d393880aa8ad2738567a44cc5cbc5830c1215.png)
 [Contexto 8](../../assets/originals/2a40e56fc45cc090e186b26895891a228d736351a8793b36bca47534d8afa2fc.png)
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/7cc287f80be5709fa8a5b34f8e32350948433ea55d60667eee4482a362ae5ba3.png)
+
+```text
+João Batista, [2026.12.20 21:15]
+TIMI001 Escolhi fui o primeiro
+
+Vera, [2026.12.20 21:16]
+404 Page not found
+
+Márcia Pereira, [2026.12.20 21:16]
+Escusado dizer a  todos que quem não participar nas reuniões será penalizado com dedução de pontos.
+
+Sílvia Diogo, [2026.12.20 21:16]
+escreveu na forma errada, eu pedi para terem atenção para o número ser considerado válido
+
+Neuza Alexandra, [2026.12.20 21:16]
+eu foi primeira
+
+Lucília, [2026.12.20 21:16]
+13 é meu
+
+Nuno Rebelo, [2026.12.20 21:16]
+❤️
+
+Andrea Bispo, [2026.12.20 21:16]
+👍
+
+Jorgedias, [2026.12.20 21:16]
+Timi096 é meu
+
+João Batista, [2026.12.20 21:16]
+É só ver lá em cima
+
+Stianeth, [2026.12.20 21:16]
+TIMi02
+
+Henriques Ferreira, [2026.12.20 21:16]
+como que forma errada?
+
+Márcia Pereira, [2026.12.20 21:16]
+[ Vídeo ]
+
+Joao Ursu, [2026.12.20 21:16]
+pod verificar  0046
+
+maria quintinhas, [2026.12.20 21:16]
+timi 083
+
+Rafael, [2026.12.20 21:16]
+✔️
+
+Márcia Pereira, [2026.12.20 21:16]
+Timi099 de quem ??
+
+Pedro Azevedo, [2026.12.20 21:17]
+timi067
+
+RBP, [2026.12.20 21:17]
+Estejam as 21h e vejam como é
+
+Joao Ursu, [2026.12.20 21:17]
+e meu primeiro
+
+Sílvia Diogo, [2026.12.20 21:20]
+parabéns 🎉
+
+Martins, [2026.12.20 21:20]
+timi021
+
+Olga, [2026.12.20 21:20]
+parabéns
+
+Costa, [2026.12.20 21:20]
+Parabéns 👏👏👏
+
+Tiago, [2026.12.20 21:20]
+parabéns
+
+Olinda, [2026.12.20 21:20]
+Boa sou eu
+
+Márcia Pereira, [2026.12.20 21:20]
+Parabéns Olinda ganhas te o primeiro prémio de 100 usdt
+
+Suely Domingues, [2026.12.20 21:20]
+Parabéns 99
+
+Jorgedias, [2026.12.20 21:20]
+parabéns
+
+kaue, [2026.12.20 21:20]
+099 é meu!!!
+
+Marlon BRASIL, [2026.12.20 21:20]
+parabéns
+
+Vera, [2026.12.20 21:20]
+nós
+
+iris, [2026.12.20 21:20]
+Somos
+
+MORETTO, [2026.12.20 21:20]
+Congratulations
+
+Jorgedias, [2026.12.20 21:20]
+O pessoal
+
+maria quintinhas, [2026.12.20 21:20]
+Parabéns  aus vencedores
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a40e56fc45cc090e186b26895891a228d736351a8793b36bca47534d8afa2fc.png)
+[Contexto 2](../../assets/originals/631fcca356a28cc48c78a0e7ffcc2c28d111e78df933fea35917b5b54f015756.png)
+[Contexto 3](../../assets/originals/0716247e70350b8b7ab7a21b54ddecf4e40388af543e9bba9611e1208835c563.png)
+[Contexto 4](../../assets/originals/56dfc8c299b0f3ceca13d342c8817199a7ec3b30bb27955ae614ce889f25270c.png)
+[Contexto 5](../../assets/originals/870b862b50b03e48a5c1fe0954266434db4fbadd3ec61fe5ca876480db796782.png)
+[Contexto 6](../../assets/originals/c480766f6999ee062a2bd6f1586f4e287530ad511f9d2525ff8dac949553a73c.png)
+[Contexto 7](../../assets/originals/046728dfb13ed3408b3b42618c5d6bd895d387ac0c9b19db2c4fa377984dd848.png)
+[Contexto 8](../../assets/originals/7cc287f80be5709fa8a5b34f8e32350948433ea55d60667eee4482a362ae5ba3.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/f857425647ab9872674ae3b0528114a49c79e02fc0e4e5e3d8a086c41691ba1b.png)
+
+```text
+Gilberto, [2026.12.20 21:14]
+Parabéns
+
+lorena, [2026.12.20 21:14]
+parabéns
+
+João Batista, [2026.12.20 21:14]
+TIMI001 Escolhi fui o primeiro
+
+Vanessa Cardoso, [2026.12.20 21:14]
+só consegui entrar agora
+
+Andreia Lima, [2026.12.20 21:14]
+tiimi015
+
+Mari, [2026.12.20 21:14]
+46. que ganhou
+
+Daisy, [2026.12.20 21:14]
+Isso me faz lembrar o Theodore 😁
+
+Suzi, [2026.12.20 21:14]
+parabéns
+
+Arlinda, [2026.12.20 21:14]
+parabéns
+
+MORETTO, [2026.12.20 21:14]
+Dia de Doming é assim mesmo Marcia
+
+fabinho, [2026.12.20 21:14]
+Parabéns
+
+Liliana, [2026.12.20 21:14]
+TIMI016
+
+Paulo Ramalho, [2026.12.20 21:14]
+timi0053
+
+Gilberto, [2026.12.20 21:14]
+TIMI027 é meu escolhido
+
+FabioPires, [2026.12.20 21:15]
+Completamente
+
+Marlon BRASIL, [2026.12.20 21:15]
+meu é 060 kkkkk
+
+Stianeth, [2026.12.20 21:15]
+TIMI047
+
+Henriques Ferreira, [2026.12.20 21:15]
+eu sou TIMI046
+
+Lim10H, [2026.12.20 21:15]
+👏👏👏
+
+maria quintinhas, [2026.12.20 21:15]
+083
+
+Cido, [2026.12.20 21:15]
+Timi054
+
+Brice Cunha, [2026.12.20 21:15]
+808
+
+Ediney007, [2026.12.20 21:15]
+Tomi007
+
+Borralho, [2026.12.20 21:15]
+Timi 35
+
+Marlon BRASIL, [2026.12.20 21:15]
+kkkkk
+
+Brice Cunha, [2026.12.20 21:15]
+TIMi 55
+
+Tiago, [2026.12.20 21:15]
+TiMi063
+
+Fernanda, [2026.12.20 21:15]
+Tinio16
+
+RBP, [2026.12.20 21:15]
+Deviam ter escolhido os números mais cedo
+
+FabioPires, [2026.12.20 21:15]
+[ Arquivo : VID_20261220_211244.mp4 ]
+
+João Batista, [2026.12.20 21:15]
+TIMI001 Escolhi fui o primeiro
+
+Vera, [2026.12.20 21:16]
+404 Page not found
+
+Márcia Pereira, [2026.12.20 21:16]
+Escusado dizer a  todos que quem não participar nas reuniões será penalizado com dedução de pontos.
+
+Sílvia Diogo, [2026.12.20 21:16]
+escreveu na forma errada, eu pedi para terem atenção para o número ser considerado válido
+
+Neuza Alexandra, [2026.12.20 21:16]
+eu foi primeira
+
+Lucília, [2026.12.20 21:16]
+13 é meu
+
+Nuno Rebelo, [2026.12.20 21:16]
+❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7cc287f80be5709fa8a5b34f8e32350948433ea55d60667eee4482a362ae5ba3.png)
+[Contexto 2](../../assets/originals/f824616ddd3f5c4f9dda44704a41c481eb573ef449c3c79d1f8b78c097791779.png)
+[Contexto 3](../../assets/originals/727d340fd04289886ee934ab75f893999ede4c0ebf29ba19957aaa3e9532f463.png)
+[Contexto 4](../../assets/originals/76ce2ca5ab5e323ff9b6c6424df84dca98bb2e2f1670dda3d0614a479ca00d60.png)
+[Contexto 5](../../assets/originals/095c59e02b3b080d570ebf033bbd0cb2b16f4c4eefb65cb25f282a6b2987c3cc.png)
+[Contexto 6](../../assets/originals/e076482ef26b7d96f596b1f4a5481684ce248dbc27810719734319044c3b9698.png)
+[Contexto 7](../../assets/originals/22f62643711f35f59765f8813d900e2306c624eb14a028eeb854edbc239d02b3.png)
+[Contexto 8](../../assets/originals/f857425647ab9872674ae3b0528114a49c79e02fc0e4e5e3d8a086c41691ba1b.png)
+
