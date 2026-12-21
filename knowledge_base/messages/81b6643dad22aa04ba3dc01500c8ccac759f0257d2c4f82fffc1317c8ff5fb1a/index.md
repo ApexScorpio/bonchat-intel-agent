@@ -913,3 +913,174 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/63c16dfff22ff1fb409ee8b0148f9a1ddb91f7efac70cd4e649d12c8d8bd5902.png)
 [Contexto 2](../../assets/originals/feea9ad1b71e07ece29555187eecc5556f8136e75e0f0079160ed44209290c37.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/f2aeccbde5aafaced23b2d94da29e0684fb6b982b55cb4ddafe827ec3121988b.png)
+
+```text
+Telma, [2026.12.21 17:54]
+[ Foto ]
+
+gela, [2026.12.21 17:54]
+Olá a todos, sou a gela. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Suyanne, [2026.12.21 17:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/feea9ad1b71e07ece29555187eecc5556f8136e75e0f0079160ed44209290c37.png)
+[Contexto 2](../../assets/originals/f2aeccbde5aafaced23b2d94da29e0684fb6b982b55cb4ddafe827ec3121988b.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/5cae660eaa0eed33839777bf768013c0da35115a88d88f5610c31adc1e4c7e53.png)
+
+```text
+Telma, [2026.12.21 17:54]
+[ Foto ]
+
+gela, [2026.12.21 17:54]
+Olá a todos, sou a gela. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Suyanne, [2026.12.21 17:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d81bf353ed20b19b58e74ed4bcca2105974548cf0d632b77ff0819f8e17fdf4.png)
+[Contexto 2](../../assets/originals/5cae660eaa0eed33839777bf768013c0da35115a88d88f5610c31adc1e4c7e53.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/7684253f67464dac71d6bd92956826331ed2b9b202af78ac81a657169010511a.png)
+
+```text
+miss, [2026.12.21 17:53]
+Se um amigo estiver interessado na bicicleta partilhada como é que lhe devemos apresentar
+
+Telma, [2026.12.21 17:54]
+[ Foto ]
+
+gela, [2026.12.21 17:54]
+Olá a todos, sou a gela. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5cae660eaa0eed33839777bf768013c0da35115a88d88f5610c31adc1e4c7e53.png)
+[Contexto 2](../../assets/originals/7684253f67464dac71d6bd92956826331ed2b9b202af78ac81a657169010511a.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/d8d9c4cae063dfe3d443abfd04b73131d6938d40b9bc1b541a5eba0e32609f8a.png)
+
+```text
+Gleison, [2026.12.21 17:53]
+[ Foto ]
+
+miss, [2026.12.21 17:53]
+Se um amigo estiver interessado na bicicleta partilhada como é que lhe devemos apresentar
+
+Telma, [2026.12.21 17:54]
+[ Foto ]
+
+gela, [2026.12.21 17:54]
+Olá a todos, sou a gela. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7684253f67464dac71d6bd92956826331ed2b9b202af78ac81a657169010511a.png)
+[Contexto 2](../../assets/originals/d8d9c4cae063dfe3d443abfd04b73131d6938d40b9bc1b541a5eba0e32609f8a.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/7c56b799985d642eaa062330c1a1309c7222e2f7eb6d96a44121bb4c7b32f537.png)
+
+```text
+Gleison, [2026.12.21 17:53]
+[ Foto ]
+
+miss, [2026.12.21 17:53]
+Se um amigo estiver interessado na bicicleta partilhada como é que lhe devemos apresentar
+
+Telma, [2026.12.21 17:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d8d9c4cae063dfe3d443abfd04b73131d6938d40b9bc1b541a5eba0e32609f8a.png)
+[Contexto 2](../../assets/originals/7c56b799985d642eaa062330c1a1309c7222e2f7eb6d96a44121bb4c7b32f537.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/212dbe96ea6a300c9d0a47aaf5d9f9e41bf3f39b89ef92ef0c0b736001d69b73.png)
+
+```text
+Gleison, [2026.12.21 17:53]
+[ Foto ]
+
+Gleison, [2026.12.21 17:53]
+[ Foto ]
+
+miss, [2026.12.21 17:53]
+Se um amigo estiver interessado na bicicleta partilhada como é que lhe devemos apresentar
+
+Telma, [2026.12.21 17:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c56b799985d642eaa062330c1a1309c7222e2f7eb6d96a44121bb4c7b32f537.png)
+[Contexto 2](../../assets/originals/212dbe96ea6a300c9d0a47aaf5d9f9e41bf3f39b89ef92ef0c0b736001d69b73.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/0b79b6b4cd331daaa5e5f1edde0fc499e74c154c23e8a68675c35a6b8cd0848e.png)
+
+```text
+Gleison, [2026.12.21 17:53]
+[ Foto ]
+
+Gleison, [2026.12.21 17:53]
+[ Foto ]
+
+miss, [2026.12.21 17:53]
+Se um amigo estiver interessado na bicicleta partilhada como é que lhe devemos apresentar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/212dbe96ea6a300c9d0a47aaf5d9f9e41bf3f39b89ef92ef0c0b736001d69b73.png)
+[Contexto 2](../../assets/originals/0b79b6b4cd331daaa5e5f1edde0fc499e74c154c23e8a68675c35a6b8cd0848e.png)
+
