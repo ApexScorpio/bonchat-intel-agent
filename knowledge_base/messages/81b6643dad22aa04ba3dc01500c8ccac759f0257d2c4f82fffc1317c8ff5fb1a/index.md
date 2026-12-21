@@ -328,3 +328,151 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/3b0363ccff28a66791112ae80c33640d58bd6f05af7230ad6cd490bb8a235eaa.png)
 [Contexto 2](../../assets/originals/f61333057d4c114ffa68a0bb1a6e44489009aa6bdca62066ec8f85bd8ed89652.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/a58ab77e2bbf0dbdbdcc40180db7811771a7dfe2c0b1a64db9b838822cee3fd1.png)
+
+```text
+Albertino Costa, [2026.12.21 18:02]
+obrigado pelo salário do agente, recebido com sucesso
+
+Antonieta, [2026.12.21 18:02]
+[ Foto ]
+
+Davi, [2026.12.21 18:02]
+boa tarde
+
+António Gomes, [2026.12.21 18:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/614838df5812b3a16f0c77032a6179b11a13581d9682b313dc0e01bd869296a7.png)
+[Contexto 2](../../assets/originals/a58ab77e2bbf0dbdbdcc40180db7811771a7dfe2c0b1a64db9b838822cee3fd1.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/87f8861f5abb05e26a2ea49d59e965b9be8d36165fe4068e5d0a8729a537fba0.png)
+
+```text
+Albertino Costa, [2026.12.21 18:02]
+[ Foto ]
+
+Albertino Costa, [2026.12.21 18:02]
+obrigado pelo salário do agente, recebido com sucesso
+
+Antonieta, [2026.12.21 18:02]
+[ Foto ]
+
+Davi, [2026.12.21 18:02]
+boa tarde
+
+António Gomes, [2026.12.21 18:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2bc406c93e229460548da29a6a3f0e029f801e6ee8794aa4b58757aa8a120923.png)
+[Contexto 2](../../assets/originals/87f8861f5abb05e26a2ea49d59e965b9be8d36165fe4068e5d0a8729a537fba0.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/e5c0eee5ecc3b3bc73c4248e4ca7446786554367c52af0d0e6634588cf1895d7.png)
+
+```text
+adson, [2026.12.21 17:59]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:59]
+Exato também podes combinar com o amigo para conhecerem juntos o processo de utilização na primeira vez é mais prático com alguém a acompanhar
+
+Albertino Costa, [2026.12.21 18:02]
+[ Foto ]
+
+Albertino Costa, [2026.12.21 18:02]
+obrigado pelo salário do agente, recebido com sucesso
+
+Antonieta, [2026.12.21 18:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c63846091f3c5f8f2bdae4d3876b66886740e5dd37958e31df66747bc15f5f31.png)
+[Contexto 2](../../assets/originals/e5c0eee5ecc3b3bc73c4248e4ca7446786554367c52af0d0e6634588cf1895d7.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/b3ce48b00e773b2ee89db53d18ec43c853a3cab5a1a18b3f08aa0d4427a84d97.png)
+
+```text
+adson, [2026.12.21 17:59]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:59]
+Exato também podes combinar com o amigo para conhecerem juntos o processo de utilização na primeira vez é mais prático com alguém a acompanhar
+
+Albertino Costa, [2026.12.21 18:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e5c0eee5ecc3b3bc73c4248e4ca7446786554367c52af0d0e6634588cf1895d7.png)
+[Contexto 2](../../assets/originals/b3ce48b00e773b2ee89db53d18ec43c853a3cab5a1a18b3f08aa0d4427a84d97.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/517b0ef9d472b731cde9c214cd2ce21080072d2145775202ad6990f1fb2ebd1d.png)
+
+```text
+adson, [2026.12.21 17:59]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:59]
+Exato também podes combinar com o amigo para conhecerem juntos o processo de utilização na primeira vez é mais prático com alguém a acompanhar
+
+Albertino Costa, [2026.12.21 18:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c2c00cd408858c202a04c5a298cf5747abe0aeb15f345b4fb99e170e4c80f7ad.png)
+[Contexto 2](../../assets/originals/517b0ef9d472b731cde9c214cd2ce21080072d2145775202ad6990f1fb2ebd1d.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/01af9f943b96dcab5019e9650e15bbf88564eacf2540d89e3cd8874e0e373e8e.png)
+
+```text
+adson, [2026.12.21 17:58]
+[ Foto ]
+
+adson, [2026.12.21 17:59]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:59]
+Exato também podes combinar com o amigo para conhecerem juntos o processo de utilização na primeira vez é mais prático com alguém a acompanhar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/517b0ef9d472b731cde9c214cd2ce21080072d2145775202ad6990f1fb2ebd1d.png)
+[Contexto 2](../../assets/originals/01af9f943b96dcab5019e9650e15bbf88564eacf2540d89e3cd8874e0e373e8e.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/93740f94ff9e2f5d7c1898fd8bdc06c1e60156685afd78df1727affee0b982c5.png)
+
+```text
+adson, [2026.12.21 17:58]
+[ Foto ]
+
+adson, [2026.12.21 17:59]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:59]
+Exato também podes combinar com o amigo para conhecerem juntos o processo de utilização na primeira vez é mais prático com alguém a acompanhar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01af9f943b96dcab5019e9650e15bbf88564eacf2540d89e3cd8874e0e373e8e.png)
+[Contexto 2](../../assets/originals/93740f94ff9e2f5d7c1898fd8bdc06c1e60156685afd78df1727affee0b982c5.png)
+
