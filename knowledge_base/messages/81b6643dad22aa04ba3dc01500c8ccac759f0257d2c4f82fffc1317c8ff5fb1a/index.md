@@ -1823,3 +1823,213 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/047f1807a5422f2045bb76ceedf3927064d0702d72c88a84bbd468599d412b64.png)
 [Contexto 2](../../assets/originals/c4b05f9fe3c0a1051f56de64e985ff1d8cc6c726e6746b3092408bbe0652568d.png)
 
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/b8b5f6ae217b73c45a1279a1e1a73dc1a7dd2c41c5e98cc406b775dcf2599d5b.png)
+
+```text
+miss, [2026.12.21 17:44]
+Então agora já podemos convidar os amigos à nossa volta para acompanhar a bicicleta TIMI
+
+pnoqq, [2026.12.21 17:45]
+[ Foto ]
+
+Cristorrone, [2026.12.21 17:45]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+pnoqq, [2026.12.21 17:45]
+Olá a todos, sou a pnoqq. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6a464e502ac63b7ee8fed1705a927eafd92f62f867ae1598173f10a1cc70f0b.png)
+[Contexto 2](../../assets/originals/b8b5f6ae217b73c45a1279a1e1a73dc1a7dd2c41c5e98cc406b775dcf2599d5b.png)
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/c4c0cbf2170a469ab0e479bdbfa17ee13f92afdc3b022a78423551b2b4b56fef.png)
+
+```text
+pnoqq, [2026.12.21 17:44]
+Ajudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+miss, [2026.12.21 17:44]
+Então agora já podemos convidar os amigos à nossa volta para acompanhar a bicicleta TIMI
+
+pnoqq, [2026.12.21 17:45]
+[ Foto ]
+
+Cristorrone, [2026.12.21 17:45]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/88d4d355dbcc2c0e4d383acb805a7f70552579cb700d468ab8c60966174b1914.png)
+[Contexto 2](../../assets/originals/c4c0cbf2170a469ab0e479bdbfa17ee13f92afdc3b022a78423551b2b4b56fef.png)
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/d6866875fcaea42af8311cbb19d9bedd221f98e3a26cf6d7bdbce975537d7368.png)
+
+```text
+pnoqq, [2026.12.21 17:43]
+[ Foto ]
+
+pnoqq, [2026.12.21 17:44]
+Ajudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+miss, [2026.12.21 17:44]
+Então agora já podemos convidar os amigos à nossa volta para acompanhar a bicicleta TIMI
+
+pnoqq, [2026.12.21 17:45]
+[ Foto ]
+
+Cristorrone, [2026.12.21 17:45]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c4c0cbf2170a469ab0e479bdbfa17ee13f92afdc3b022a78423551b2b4b56fef.png)
+[Contexto 2](../../assets/originals/d6866875fcaea42af8311cbb19d9bedd221f98e3a26cf6d7bdbce975537d7368.png)
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/de8b1553e871076657c209fca9dc4c53cffb2acad011a350735f8750a8a5f65b.png)
+
+```text
+pnoqq, [2026.12.21 17:43]
+[ Foto ]
+
+pnoqq, [2026.12.21 17:44]
+Ajudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+miss, [2026.12.21 17:44]
+Então agora já podemos convidar os amigos à nossa volta para acompanhar a bicicleta TIMI
+
+pnoqq, [2026.12.21 17:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6866875fcaea42af8311cbb19d9bedd221f98e3a26cf6d7bdbce975537d7368.png)
+[Contexto 2](../../assets/originals/de8b1553e871076657c209fca9dc4c53cffb2acad011a350735f8750a8a5f65b.png)
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/4175c92c9c76b13aaa6722906375e7178618a499121a8efcc6650e473b18c4c4.png)
+
+```text
+pnoqq, [2026.12.21 17:43]
+[ Foto ]
+
+pnoqq, [2026.12.21 17:43]
+[ Foto ]
+
+pnoqq, [2026.12.21 17:44]
+Ajudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+miss, [2026.12.21 17:44]
+Então agora já podemos convidar os amigos à nossa volta para acompanhar a bicicleta TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de8b1553e871076657c209fca9dc4c53cffb2acad011a350735f8750a8a5f65b.png)
+[Contexto 2](../../assets/originals/4175c92c9c76b13aaa6722906375e7178618a499121a8efcc6650e473b18c4c4.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/2123a425c1f49a689935c10ff90e37031661abb7375b3adb0c7ace8cc7c0e9a2.png)
+
+```text
+pnoqq, [2026.12.21 17:43]
+[ Foto ]
+
+pnoqq, [2026.12.21 17:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4175c92c9c76b13aaa6722906375e7178618a499121a8efcc6650e473b18c4c4.png)
+[Contexto 2](../../assets/originals/2123a425c1f49a689935c10ff90e37031661abb7375b3adb0c7ace8cc7c0e9a2.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/b2fc4f63f136284bdb49ee554b8ce4e688b7416fef577f351e2e6992ce590eec.png)
+
+```text
+Sérgio, [2026.12.21 17:42]
+[ Vídeo ]
+
+IA, [2026.12.21 17:42]
+Obrigado por mais um salário recebido
+
+pnoqq, [2026.12.21 17:43]
+[ Foto ]
+
+pnoqq, [2026.12.21 17:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2123a425c1f49a689935c10ff90e37031661abb7375b3adb0c7ace8cc7c0e9a2.png)
+[Contexto 2](../../assets/originals/b2fc4f63f136284bdb49ee554b8ce4e688b7416fef577f351e2e6992ce590eec.png)
+

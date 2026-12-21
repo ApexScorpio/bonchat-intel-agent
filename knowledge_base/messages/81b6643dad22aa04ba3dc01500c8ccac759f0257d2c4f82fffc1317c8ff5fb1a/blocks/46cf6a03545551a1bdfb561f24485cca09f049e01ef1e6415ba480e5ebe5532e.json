@@ -1,0 +1,105 @@
+{
+  "raw_text": "pnoqq, [2026.12.21 17:43]\r\n[ Foto ]\r\n\r\npnoqq, [2026.12.21 17:44]\r\nAjudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebo uma recompensa extra de 50% sobre a comissão.\r\n\r\nmiss, [2026.12.21 17:44]\r\nEntão agora já podemos convidar os amigos à nossa volta para acompanhar a bicicleta TIMI\r\n\r\npnoqq, [2026.12.21 17:45]\r\n[ Foto ]",
+  "raw_sha256": "66260e1b2d08398204140a5ea16ad58d2ea6c106dd4f3cceaaa2b301e7c96b3b",
+  "native_headers": [
+    {
+      "author": "pnoqq",
+      "date": "2026-12-21",
+      "time": "17:43",
+      "offset": 0
+    },
+    {
+      "author": "pnoqq",
+      "date": "2026-12-21",
+      "time": "17:44",
+      "offset": 39
+    },
+    {
+      "author": "miss",
+      "date": "2026-12-21",
+      "time": "17:44",
+      "offset": 243
+    },
+    {
+      "author": "pnoqq",
+      "date": "2026-12-21",
+      "time": "17:45",
+      "offset": 361
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    719,
+    603
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:17:05.900486",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 1.191962700104341,
+      "frame_hash": "0d29497ccc5f7111ef5c720ad996f6b160916f76851325efbdeaa43e16fe258f"
+    },
+    {
+      "count": 4,
+      "retained_before_extension": 4,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 2.692172999959439,
+      "visible_controls_before": 3,
+      "selected_visible_before": 3,
+      "frame_hash": "91f1fc27099158e88b47aa562be0366faa309d534611c8e52f0db7d0b64f5645",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.7306434998754412,
+  "elapsed_seconds": 6.257592899957672,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "a398d74fc18214a35d404840e5ad96c24c7f6c9daf802929988768a594fa0a7b",
+    "after_sha256": "a398d74fc18214a35d404840e5ad96c24c7f6c9daf802929988768a594fa0a7b"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "0d29497ccc5f7111ef5c720ad996f6b160916f76851325efbdeaa43e16fe258f",
+      "original_sha256": "d6866875fcaea42af8311cbb19d9bedd221f98e3a26cf6d7bdbce975537d7368"
+    },
+    {
+      "frame_hash": "91f1fc27099158e88b47aa562be0366faa309d534611c8e52f0db7d0b64f5645",
+      "original_sha256": "de8b1553e871076657c209fca9dc4c53cffb2acad011a350735f8750a8a5f65b"
+    }
+  ],
+  "frame_hash": "91f1fc27099158e88b47aa562be0366faa309d534611c8e52f0db7d0b64f5645",
+  "original_sha256": "de8b1553e871076657c209fca9dc4c53cffb2acad011a350735f8750a8a5f65b",
+  "scan_key": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "block_id": "46cf6a03545551a1bdfb561f24485cca09f049e01ef1e6415ba480e5ebe5532e",
+  "context_images": [
+    {
+      "frame_hash": "0d29497ccc5f7111ef5c720ad996f6b160916f76851325efbdeaa43e16fe258f",
+      "original_sha256": "d6866875fcaea42af8311cbb19d9bedd221f98e3a26cf6d7bdbce975537d7368",
+      "image": "knowledge_base/assets/originals/d6866875fcaea42af8311cbb19d9bedd221f98e3a26cf6d7bdbce975537d7368.png"
+    },
+    {
+      "frame_hash": "91f1fc27099158e88b47aa562be0366faa309d534611c8e52f0db7d0b64f5645",
+      "original_sha256": "de8b1553e871076657c209fca9dc4c53cffb2acad011a350735f8750a8a5f65b",
+      "image": "knowledge_base/assets/originals/de8b1553e871076657c209fca9dc4c53cffb2acad011a350735f8750a8a5f65b.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/de8b1553e871076657c209fca9dc4c53cffb2acad011a350735f8750a8a5f65b.png",
+  "context_image_kind": "conversation_screenshot"
+}
