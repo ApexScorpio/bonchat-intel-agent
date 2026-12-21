@@ -1,0 +1,99 @@
+{
+  "raw_text": "Bob, [2026.12.21 13:40]\r\nOlá a todos! Sou o Bob.\r\n\r\nConsegui recrutar o meu 5.º membro e alcancei o nível de Elite S!\r\n\r\nJá acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.\r\n\r\n🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.\r\n\r\n💰 **Total de recompensas recebidas: 438 USDT!**\r\n\r\nAgradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏\r\n\r\nMake the reward amounts clearer\r\n\r\nEdmilson, [2026.12.21 13:41]\r\n[ Foto ]\r\n\r\nNadiyaR, [2026.12.21 13:42]\r\n[ Foto ]",
+  "raw_sha256": "73d3c83f1619ff480395e6f46c28032c7d3490b0cf67510031ab9898d6f58703",
+  "native_headers": [
+    {
+      "author": "Bob",
+      "date": "2026-12-21",
+      "time": "13:40",
+      "offset": 0
+    },
+    {
+      "author": "Edmilson",
+      "date": "2026-12-21",
+      "time": "13:41",
+      "offset": 567
+    },
+    {
+      "author": "NadiyaR",
+      "date": "2026-12-21",
+      "time": "13:42",
+      "offset": 609
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    726,
+    199
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T21:24:01.708428",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.2486805999651551,
+      "frame_hash": "5fa37d9e338e8abd0ae7fa76322c407116dae09149c522b40f6f985de87b140a"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 3,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 1.7862023001071066,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "f5675e74af08075ec1a15b68c2b46fe94cf7be67a5debfdfdca5b0c8153dd8b3",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.879700900055468,
+  "elapsed_seconds": 5.584637300111353,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "e13c82f5e9a47dbe011fbc902045d1aaa898bbcd5f1591e1fff7a8e300c58051",
+    "after_sha256": "e13c82f5e9a47dbe011fbc902045d1aaa898bbcd5f1591e1fff7a8e300c58051"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "5fa37d9e338e8abd0ae7fa76322c407116dae09149c522b40f6f985de87b140a",
+      "original_sha256": "2d33618f88b2810b66471b3b33363f97ecc64de0d7e6ce18fae65d0db45611ad"
+    },
+    {
+      "frame_hash": "f5675e74af08075ec1a15b68c2b46fe94cf7be67a5debfdfdca5b0c8153dd8b3",
+      "original_sha256": "01c39fe52f0289bf18eab7e3077bac8f9e4f37be5ffd4a1f28bcf5aaf8e5e19d"
+    }
+  ],
+  "frame_hash": "f5675e74af08075ec1a15b68c2b46fe94cf7be67a5debfdfdca5b0c8153dd8b3",
+  "original_sha256": "01c39fe52f0289bf18eab7e3077bac8f9e4f37be5ffd4a1f28bcf5aaf8e5e19d",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "17b8deefb43cc30c6fc8b856f31ff52871c9fcfe98b9cc3ba6f0e436337397a0",
+  "context_images": [
+    {
+      "frame_hash": "5fa37d9e338e8abd0ae7fa76322c407116dae09149c522b40f6f985de87b140a",
+      "original_sha256": "2d33618f88b2810b66471b3b33363f97ecc64de0d7e6ce18fae65d0db45611ad",
+      "image": "knowledge_base/assets/originals/2d33618f88b2810b66471b3b33363f97ecc64de0d7e6ce18fae65d0db45611ad.png"
+    },
+    {
+      "frame_hash": "f5675e74af08075ec1a15b68c2b46fe94cf7be67a5debfdfdca5b0c8153dd8b3",
+      "original_sha256": "01c39fe52f0289bf18eab7e3077bac8f9e4f37be5ffd4a1f28bcf5aaf8e5e19d",
+      "image": "knowledge_base/assets/originals/01c39fe52f0289bf18eab7e3077bac8f9e4f37be5ffd4a1f28bcf5aaf8e5e19d.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/01c39fe52f0289bf18eab7e3077bac8f9e4f37be5ffd4a1f28bcf5aaf8e5e19d.png",
+  "context_image_kind": "conversation_screenshot"
+}

@@ -16960,3 +16960,248 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/7e7163fda3b66b99d31c94935f14d9f21743a857dc60adf682997be147f209b2.png)
 [Contexto 2](../../assets/originals/323d2962711685ebf3351d517dac5e04910abd1af6fe278c979245ab42c612dc.png)
 
+## Bloco 669
+
+[Imagem de contexto](../../assets/originals/e96b8c09b795a473e435a9b8c3e332301e84290f923b49ed3dcbd33a0eb50ff5.png)
+
+```text
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+
+Sol, [2026.12.21 13:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/323d2962711685ebf3351d517dac5e04910abd1af6fe278c979245ab42c612dc.png)
+[Contexto 2](../../assets/originals/e96b8c09b795a473e435a9b8c3e332301e84290f923b49ed3dcbd33a0eb50ff5.png)
+
+## Bloco 670
+
+[Imagem de contexto](../../assets/originals/ffbc5055b34187c20295d5ee05ed4176f2de086cf89a7544953919cd4809309d.png)
+
+```text
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+
+Sol, [2026.12.21 13:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e96b8c09b795a473e435a9b8c3e332301e84290f923b49ed3dcbd33a0eb50ff5.png)
+[Contexto 2](../../assets/originals/ffbc5055b34187c20295d5ee05ed4176f2de086cf89a7544953919cd4809309d.png)
+
+## Bloco 671
+
+[Imagem de contexto](../../assets/originals/2d33618f88b2810b66471b3b33363f97ecc64de0d7e6ce18fae65d0db45611ad.png)
+
+```text
+Bob, [2026.12.21 13:40]
+Olá a todos! Sou o Bob.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+Edmilson, [2026.12.21 13:41]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+
+Sol, [2026.12.21 13:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ffbc5055b34187c20295d5ee05ed4176f2de086cf89a7544953919cd4809309d.png)
+[Contexto 2](../../assets/originals/2d33618f88b2810b66471b3b33363f97ecc64de0d7e6ce18fae65d0db45611ad.png)
+
+## Bloco 672
+
+[Imagem de contexto](../../assets/originals/01c39fe52f0289bf18eab7e3077bac8f9e4f37be5ffd4a1f28bcf5aaf8e5e19d.png)
+
+```text
+Bob, [2026.12.21 13:40]
+Olá a todos! Sou o Bob.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+Edmilson, [2026.12.21 13:41]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d33618f88b2810b66471b3b33363f97ecc64de0d7e6ce18fae65d0db45611ad.png)
+[Contexto 2](../../assets/originals/01c39fe52f0289bf18eab7e3077bac8f9e4f37be5ffd4a1f28bcf5aaf8e5e19d.png)
+
+## Bloco 673
+
+[Imagem de contexto](../../assets/originals/b91635a7c2210528849e29c117736d1a57ac42e94fd19bcfe47dc1522b3c3758.png)
+
+```text
+Lanoria, [2026.12.21 13:38]
+[ Foto ]
+
+Bob, [2026.12.21 13:40]
+Olá a todos! Sou o Bob.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+Edmilson, [2026.12.21 13:41]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01c39fe52f0289bf18eab7e3077bac8f9e4f37be5ffd4a1f28bcf5aaf8e5e19d.png)
+[Contexto 2](../../assets/originals/b91635a7c2210528849e29c117736d1a57ac42e94fd19bcfe47dc1522b3c3758.png)
+
+## Bloco 674
+
+[Imagem de contexto](../../assets/originals/f197dd21863c5a4e3b3e60486f93cb6b06c476586892d7ee4e8081b23778ef1c.png)
+
+```text
+Lanoria, [2026.12.21 13:38]
+[ Foto ]
+
+Bob, [2026.12.21 13:40]
+Olá a todos! Sou o Bob.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+Edmilson, [2026.12.21 13:41]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b91635a7c2210528849e29c117736d1a57ac42e94fd19bcfe47dc1522b3c3758.png)
+[Contexto 2](../../assets/originals/f197dd21863c5a4e3b3e60486f93cb6b06c476586892d7ee4e8081b23778ef1c.png)
+
+## Bloco 675
+
+[Imagem de contexto](../../assets/originals/e8f320c710225b0fd8e954164fdf9aeba9d44204cb14e7573d93ed3a059dfc80.png)
+
+```text
+TIMI, [2026.12.21 13:37]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+Lanoria, [2026.12.21 13:38]
+[ Foto ]
+
+Bob, [2026.12.21 13:40]
+Olá a todos! Sou o Bob.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f197dd21863c5a4e3b3e60486f93cb6b06c476586892d7ee4e8081b23778ef1c.png)
+[Contexto 2](../../assets/originals/e8f320c710225b0fd8e954164fdf9aeba9d44204cb14e7573d93ed3a059dfc80.png)
+
+## Bloco 676
+
+[Imagem de contexto](../../assets/originals/18afc533a96d012cecb31571cccf5c550917ae7a9bfabd110231dd21a10ce608.png)
+
+```text
+Paula Nunes, [2026.12.21 13:37]
+[ Foto ]
+
+Juliana, [2026.12.21 13:37]
+muito obrigada
+
+TIMI, [2026.12.21 13:37]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:37]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+Lanoria, [2026.12.21 13:38]
+[ Foto ]
+
+Bob, [2026.12.21 13:40]
+Olá a todos! Sou o Bob.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e8f320c710225b0fd8e954164fdf9aeba9d44204cb14e7573d93ed3a059dfc80.png)
+[Contexto 2](../../assets/originals/18afc533a96d012cecb31571cccf5c550917ae7a9bfabd110231dd21a10ce608.png)
+
