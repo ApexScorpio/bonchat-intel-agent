@@ -915,3 +915,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/21d1d6f30385575bd145cad604bbcdb5a41497389fc0e0c1abc187b46d222482.png)
 [Contexto 8](../../assets/originals/96a45f79f8cf5d17b7a77e88e9909cadaa2706554ba35830a358ee65edc4a501.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/06f3738f2a348d8fa15bc9d1999bc413a2995066a4379eb9d83896e3396c7e0f.png)
+
+```text
+Aline, [2026.12.20 13:32]
+[ Foto ]
+
+Aline, [2026.12.20 13:32]
+[ Foto ]
+
+Aline, [2026.12.20 13:32]
+[ Foto ]
+
+Aline, [2026.12.20 13:32]
+[ Foto ]
+
+Aline, [2026.12.20 13:32]
+[ Foto ]
+
+Aline, [2026.12.20 13:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96a45f79f8cf5d17b7a77e88e9909cadaa2706554ba35830a358ee65edc4a501.png)
+[Contexto 2](../../assets/originals/46a9a1fe514e51e7eb01931f5288f3a72095d732a6e74489552fff6d7516df70.png)
+[Contexto 3](../../assets/originals/6854c53ffcd341b37a58587fd67a534ebe5fd18cc7a142d0f9a0fd8025304bf9.png)
+[Contexto 4](../../assets/originals/84bf87e05942b8acac49927ddd8640b35fa3ac9c3ad9820fb6ac7781c1132c1a.png)
+[Contexto 5](../../assets/originals/a5eb58092d0bcb5fefc1578f2442f74ccd01636ae9978a66441aa9f60d9aa214.png)
+[Contexto 6](../../assets/originals/b9a70ed4b751872ce115bac66d21b0eaddc5496ca2b173503b015db78fb04df5.png)
+[Contexto 7](../../assets/originals/c3a205a96bf27086d0506d7d663bfe46b3028b39fd4e196c469d24040a3051ba.png)
+[Contexto 8](../../assets/originals/06f3738f2a348d8fa15bc9d1999bc413a2995066a4379eb9d83896e3396c7e0f.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/6f6d92aa54afd650ddc8d7f0828504164ccc8fafd39b79aa87629556a9af61c9.png)
+
+```text
+Theodore, [2026.12.20 00:00]
+[ Vídeo ]
+
+Theodore, [2026.12.20 00:01]
+🚨 Último dia! A campanha de bónus por tempo limitado está quase a acabar!
+
+🎁 Comissão de recrutamento aumenta 50%!
+🎁 O novo parceiro que aderir pode experimentar o equipamento de um nível acima durante 5 dias. Por exemplo, se comprar T4, pode experimentar o T5 e receber até 315 USDT em 5 dias!
+
+📢 A oportunidade é hoje! Partilha já a informação da campanha, avisa os membros da equipa e os amigos interessados e agarra a última oportunidade de participar!
+
+❤️ Se deixares passar hoje, só na próxima! Aproveita o último dia, recebe o bónus por tempo limitado e entra em 2027 com tudo!
+
+⏰ A campanha termina a 20 de dezembro, acaba hoje!
+
+Theodore, [2026.12.20 10:07]
+Bom dia a todos.
+
+Marcia, [2026.12.20 10:58]
+Bom diaa
+
+Theodore, [2026.12.20 11:04]
+📢 Aviso de Reunião de Elite do Diretor-Geral Jonathan
+
+Hora da reunião: 21 de dezembro, 20h00 (hora de Portugal)
+
+O conteúdo desta reunião é muito importante. Pedimos a todos os agentes que organizem os seus assuntos pessoais com antecedência e compareçam pontualmente.
+
+Se por motivo especial não puderem comparecer, solicitem a ausência com antecedência. Quem faltar sem justificação terá as funcionalidades do equipamento suspensas durante 1 dia, como penalização.
+
+Pedimos a todos os agentes que levem isto muito a sério e compareçam pontualmente!
+
+maria quintinhas, [2026.12.20 12:13]
+Bom dia! Bom fim de semana! Hoje é o último dia da atividade por tempo limitado. Aproveita bem para desenvolver a tua equipa e transmite esta informação aos membros da equipa.
+
+Aline, [2026.12.20 13:32]
+[ Foto ]
+
+Aline, [2026.12.20 13:32]
+[ Foto ]
+
+Aline, [2026.12.20 13:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/06f3738f2a348d8fa15bc9d1999bc413a2995066a4379eb9d83896e3396c7e0f.png)
+[Contexto 2](../../assets/originals/1ac54821e2ddb377835c4dfa62c59360e28ac8a0aefcc1af7c36e5b62aee081b.png)
+[Contexto 3](../../assets/originals/17facdda99a306c7ba846c2a5a673a958a925da7bf2be1f25f67d998f3dabfa3.png)
+[Contexto 4](../../assets/originals/df0c000b37f9ea2a066e89fff65509acd47ec5fd578ac9450ca8145d6088cfad.png)
+[Contexto 5](../../assets/originals/50cbeb008b57b1bc5badea40fcbec3d6dd0533a24ae902cead604a154e34d905.png)
+[Contexto 6](../../assets/originals/3cfe7a2deef73f9dd7e16c798de3a621e83e90eb1eb66f364fe530da3500f70d.png)
+[Contexto 7](../../assets/originals/49f7e82cd11f277edaa530df875422171d284b31ae72b9e625a4d36f35c8095d.png)
+[Contexto 8](../../assets/originals/6f6d92aa54afd650ddc8d7f0828504164ccc8fafd39b79aa87629556a9af61c9.png)
+
