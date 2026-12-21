@@ -10523,3 +10523,123 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/aaf28ed472006237051a97e3aa47185d4b98759b33d876a879419893a168ae86.png)
 [Contexto 2](../../assets/originals/32b664c6560c33383fc91bed79f56a31c3d1ce857230d93c4e1dcff944f304bc.png)
 
+## Bloco 447
+
+[Imagem de contexto](../../assets/originals/ccff760a0799dc064cd2765e4dae0ae64670de863733fb6d2420735277416bca.png)
+
+```text
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Lana, [2026.12.21 16:12]
+[ Vídeo ]
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/32b664c6560c33383fc91bed79f56a31c3d1ce857230d93c4e1dcff944f304bc.png)
+[Contexto 2](../../assets/originals/ccff760a0799dc064cd2765e4dae0ae64670de863733fb6d2420735277416bca.png)
+
+## Bloco 448
+
+[Imagem de contexto](../../assets/originals/6eed2651d01230df0a2b44a3801882f84cca377013b0860b285568331a8eceec.png)
+
+```text
+Marilda, [2026.12.21 16:12]
+[ Foto ]
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+
+Lana, [2026.12.21 16:12]
+[ Vídeo ]
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/190105f70fc0374b65ff94706a960b9297929620dc092044493a710ae6607b20.png)
+[Contexto 2](../../assets/originals/6eed2651d01230df0a2b44a3801882f84cca377013b0860b285568331a8eceec.png)
+
+## Bloco 449
+
+[Imagem de contexto](../../assets/originals/51313532eca9df6d98f0b764e027f6f2ef1af83392e067c92c58fe9470b5fb36.png)
+
+```text
+Marilda, [2026.12.21 16:12]
+[ Foto ]
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6eed2651d01230df0a2b44a3801882f84cca377013b0860b285568331a8eceec.png)
+[Contexto 2](../../assets/originals/51313532eca9df6d98f0b764e027f6f2ef1af83392e067c92c58fe9470b5fb36.png)
+
+## Bloco 450
+
+[Imagem de contexto](../../assets/originals/f618681cb8e2db90b575f425b903b7e0a924f2fa9e19bbe5e1e00b9721be8718.png)
+
+```text
+Meire, [2026.12.21 16:12]
+[ Foto ]
+
+Dias, [2026.12.21 16:12]
+a fazer
+
+Marilda, [2026.12.21 16:12]
+[ Foto ]
+
+Patrícia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51313532eca9df6d98f0b764e027f6f2ef1af83392e067c92c58fe9470b5fb36.png)
+[Contexto 2](../../assets/originals/f618681cb8e2db90b575f425b903b7e0a924f2fa9e19bbe5e1e00b9721be8718.png)
+
+## Bloco 451
+
+[Imagem de contexto](../../assets/originals/1a7386eace0a3e39cb4fb6e9709a64536d28c39e66aaf270179fe81a78ffa658.png)
+
+```text
+Meire, [2026.12.21 16:12]
+[ Foto ]
+
+Dias, [2026.12.21 16:12]
+a fazer
+
+Marilda, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f618681cb8e2db90b575f425b903b7e0a924f2fa9e19bbe5e1e00b9721be8718.png)
+[Contexto 2](../../assets/originals/1a7386eace0a3e39cb4fb6e9709a64536d28c39e66aaf270179fe81a78ffa658.png)
+
+## Bloco 452
+
+[Imagem de contexto](../../assets/originals/ba747c2d21a87bc48d0354b7907f99f5725f28b4fb8c6207eff5ba95db2ca25d.png)
+
+```text
+Beatriz, [2026.12.21 16:12]
+Foi
+
+Meire, [2026.12.21 16:12]
+[ Foto ]
+
+Dias, [2026.12.21 16:12]
+a fazer
+
+Marilda, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a7386eace0a3e39cb4fb6e9709a64536d28c39e66aaf270179fe81a78ffa658.png)
+[Contexto 2](../../assets/originals/ba747c2d21a87bc48d0354b7907f99f5725f28b4fb8c6207eff5ba95db2ca25d.png)
+
