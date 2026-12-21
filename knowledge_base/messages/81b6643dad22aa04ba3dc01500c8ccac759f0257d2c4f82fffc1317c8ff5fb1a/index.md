@@ -5471,3 +5471,155 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/5af3e87f86a5691d5d5b53fb18af91bc56e38c23c265895d3b2c58e273b5536f.png)
 [Contexto 2](../../assets/originals/937554dee04b7d1fcaa293e8ac385cb303588d4fcf86d64e25e58aa501b9c47c.png)
 
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/02e7c9be75779ef880a59c659418ef12c001ade1cf100222905e0ea27562c663.png)
+
+```text
+Fatima Carvalho, [2026.12.21 16:29]
+[ Foto ]
+
+Yolanda, [2026.12.21 16:29]
+[ Foto ]
+
+ira, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/937554dee04b7d1fcaa293e8ac385cb303588d4fcf86d64e25e58aa501b9c47c.png)
+[Contexto 2](../../assets/originals/02e7c9be75779ef880a59c659418ef12c001ade1cf100222905e0ea27562c663.png)
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/8ca5247257684530ef60538fdffb0f476f4d443cb700871bc05c4aebce2ba4a3.png)
+
+```text
+Fatima Carvalho, [2026.12.21 16:29]
+[ Foto ]
+
+Yolanda, [2026.12.21 16:29]
+[ Foto ]
+
+ira, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02e7c9be75779ef880a59c659418ef12c001ade1cf100222905e0ea27562c663.png)
+[Contexto 2](../../assets/originals/8ca5247257684530ef60538fdffb0f476f4d443cb700871bc05c4aebce2ba4a3.png)
+
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/c7d369788209bf6e85a7403e07119252ce5ed1a427f4ebd965f5aa102a6d31c9.png)
+
+```text
+Elsa, [2026.12.21 16:29]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.21 16:29]
+[ Foto ]
+
+Yolanda, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ca5247257684530ef60538fdffb0f476f4d443cb700871bc05c4aebce2ba4a3.png)
+[Contexto 2](../../assets/originals/c7d369788209bf6e85a7403e07119252ce5ed1a427f4ebd965f5aa102a6d31c9.png)
+
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/56e0ff0b24c8b26c431dd2f2276514735041c8cda5ce6b8ab303edef4ed2a3c7.png)
+
+```text
+Elsa, [2026.12.21 16:29]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.21 16:29]
+[ Foto ]
+
+Yolanda, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c7d369788209bf6e85a7403e07119252ce5ed1a427f4ebd965f5aa102a6d31c9.png)
+[Contexto 2](../../assets/originals/56e0ff0b24c8b26c431dd2f2276514735041c8cda5ce6b8ab303edef4ed2a3c7.png)
+
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/50c0b419b9da1d19eb4fae59b5fb1ff9d551c77e891d8cd8e7fffd9a467f01ac.png)
+
+```text
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+
+Elsa, [2026.12.21 16:29]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/56e0ff0b24c8b26c431dd2f2276514735041c8cda5ce6b8ab303edef4ed2a3c7.png)
+[Contexto 2](../../assets/originals/50c0b419b9da1d19eb4fae59b5fb1ff9d551c77e891d8cd8e7fffd9a467f01ac.png)
+
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/b566c0e95ab3ba986214766399fcff867c6ae578299839a242705439e4247cf7.png)
+
+```text
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+
+Elsa, [2026.12.21 16:29]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/50c0b419b9da1d19eb4fae59b5fb1ff9d551c77e891d8cd8e7fffd9a467f01ac.png)
+[Contexto 2](../../assets/originals/b566c0e95ab3ba986214766399fcff867c6ae578299839a242705439e4247cf7.png)
+
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/7c8b41fd7b8e5d7dca202ce4ae8066aa7477aa2ce5aefd7902841e00bf3745bc.png)
+
+```text
+Paula Ferreira, [2026.12.21 16:29]
+[ Foto ]
+
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+
+Elsa, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b566c0e95ab3ba986214766399fcff867c6ae578299839a242705439e4247cf7.png)
+[Contexto 2](../../assets/originals/7c8b41fd7b8e5d7dca202ce4ae8066aa7477aa2ce5aefd7902841e00bf3745bc.png)
+
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/0799af4024263422f9446445d865f1d3831536de8b86f2c1ce440107331d2f9f.png)
+
+```text
+Paula Ferreira, [2026.12.21 16:29]
+[ Foto ]
+
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+
+Elsa, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c8b41fd7b8e5d7dca202ce4ae8066aa7477aa2ce5aefd7902841e00bf3745bc.png)
+[Contexto 2](../../assets/originals/0799af4024263422f9446445d865f1d3831536de8b86f2c1ce440107331d2f9f.png)
+
