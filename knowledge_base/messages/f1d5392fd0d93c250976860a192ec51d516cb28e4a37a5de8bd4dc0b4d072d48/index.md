@@ -309,3 +309,155 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/fcee5125b3891979e0bad169428a57a9bb86d2504ef751761a5bd553e49930a4.png)
 [Contexto 2](../../assets/originals/98a9bae349ac195ac94f77fdb5038fbf3211cea393000c3385adf7fc869e9066.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/767ce065c029324c7aaabc58919d75aa6675a758b78471fc03364a94e69f13db.png)
+
+```text
+isabelle, [2026.12.21 11:11]
+bonjour
+
+MurilloCosta, [2026.12.21 11:11]
+Bom dia
+
+Luciano, [2026.12.21 11:12]
+bom dia
+
+Sousa, [2026.12.21 11:12]
+Bom dia!
+
+Damasceno, [2026.12.21 11:12]
+bom dia a todos e , uma excelente semana!
+
+celia, [2026.12.21 11:13]
+um santo natal para todos
+
+Elisabete Teixeira, [2026.12.21 11:13]
+Bom dia,fiz um carregamento e o dinheiro ainda não está disponível.
+
+Elisabete Teixeira
+
+Sandra Soares / LavyBela, [2026.12.21 11:18]
+Bom dia abençoada semana a todos 🙏🙏🙏
+
+Bruna Marques, [2026.12.21 11:20]
+O código ???
+
+Junior, [2026.12.21 11:20]
+573444
+
+Elisabete Teixeira, [2026.12.21 11:24]
+@TIMI Mall — Administrador  bom dia, falei z o carregamento de 100USDC e continua em analise no TIMI MALL. Pode verificar, se faz favor?!
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 11:30]
+👑❤️ Um dia abençoado para todos!❤️👑
+
+👏❤️🚲🎶💕👏👏💚🚲🎁
+Apoiamos o Gestor Theodore para conquistar o primeiro lugar de melhor Gestor do Ano!
+👏❤️🚲🎶💕👏👏💚🚲🎁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/98a9bae349ac195ac94f77fdb5038fbf3211cea393000c3385adf7fc869e9066.png)
+[Contexto 2](../../assets/originals/767ce065c029324c7aaabc58919d75aa6675a758b78471fc03364a94e69f13db.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/9329e5e35c98a05aa31a67b7094dfef998720e0884c84f7d73461b888714e18a.png)
+
+```text
+sirlene, [2026.12.21 10:48]
+bom dia com alegria!que notícia boa 👏🏻👏🏻quero deixar aqui nessa manhã minha alegria e gratidão a meu líder Manoel ( Arlete) por ter me apresentado essa empresa tão maravilhosa que veio pra ser um divisor de águas na minha vida 🙏 e quero agradecer  imensamente ao meu gestor Alexey por estar me apoiando e incentivando a subir e crescer não só  na TIMI, mas na minha vida pessoal pois através de suas palavras , reuniões, tenho aprendido muito,  deixo aqui minha gratidão e apoio para que você Alexey seja escolhido o melhor gestor do ano 🏆🏅🗼
+
+Kelly Borges, [2026.12.21 11:05]
+Bom dia a todos
+
+luis dias, [2026.12.21 11:06]
+bom dia
+
+Dicla, [2026.12.21 11:08]
+Olá bom dia
+
+Carlos H Seixas, [2026.12.21 11:11]
+Bom dia
+
+isabelle, [2026.12.21 11:11]
+bonjour
+
+MurilloCosta, [2026.12.21 11:11]
+Bom dia
+
+Luciano, [2026.12.21 11:12]
+bom dia
+
+Sousa, [2026.12.21 11:12]
+Bom dia!
+
+Damasceno, [2026.12.21 11:12]
+bom dia a todos e , uma excelente semana!
+
+celia, [2026.12.21 11:13]
+um santo natal para todos
+
+Elisabete Teixeira, [2026.12.21 11:13]
+Bom dia,fiz um carregamento e o dinheiro ainda não está disponível.
+
+Elisabete Teixeira
+
+Sandra Soares / LavyBela, [2026.12.21 11:18]
+Bom dia abençoada semana a todos 🙏🙏🙏
+
+Bruna Marques, [2026.12.21 11:20]
+O código ???
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/767ce065c029324c7aaabc58919d75aa6675a758b78471fc03364a94e69f13db.png)
+[Contexto 2](../../assets/originals/9329e5e35c98a05aa31a67b7094dfef998720e0884c84f7d73461b888714e18a.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/d58ec4324a6aac2a9920e1f97ec32eb9214eb805c7937f99eadde55cea0517fc.png)
+
+```text
+gela, [2026.12.21 10:40]
+Também já preparei tudo para a minha família comprar às 12h00.
+
+Galyna, [2026.12.21 10:47]
+Obrigada
+
+sirlene, [2026.12.21 10:48]
+bom dia com alegria!que notícia boa 👏🏻👏🏻quero deixar aqui nessa manhã minha alegria e gratidão a meu líder Manoel ( Arlete) por ter me apresentado essa empresa tão maravilhosa que veio pra ser um divisor de águas na minha vida 🙏 e quero agradecer  imensamente ao meu gestor Alexey por estar me apoiando e incentivando a subir e crescer não só  na TIMI, mas na minha vida pessoal pois através de suas palavras , reuniões, tenho aprendido muito,  deixo aqui minha gratidão e apoio para que você Alexey seja escolhido o melhor gestor do ano 🏆🏅🗼
+
+Kelly Borges, [2026.12.21 11:05]
+Bom dia a todos
+
+luis dias, [2026.12.21 11:06]
+bom dia
+
+Dicla, [2026.12.21 11:08]
+Olá bom dia
+
+Carlos H Seixas, [2026.12.21 11:11]
+Bom dia
+
+isabelle, [2026.12.21 11:11]
+bonjour
+
+MurilloCosta, [2026.12.21 11:11]
+Bom dia
+
+Luciano, [2026.12.21 11:12]
+bom dia
+
+Sousa, [2026.12.21 11:12]
+Bom dia!
+
+Damasceno, [2026.12.21 11:12]
+bom dia a todos e , uma excelente semana!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9329e5e35c98a05aa31a67b7094dfef998720e0884c84f7d73461b888714e18a.png)
+[Contexto 2](../../assets/originals/d58ec4324a6aac2a9920e1f97ec32eb9214eb805c7937f99eadde55cea0517fc.png)
+
