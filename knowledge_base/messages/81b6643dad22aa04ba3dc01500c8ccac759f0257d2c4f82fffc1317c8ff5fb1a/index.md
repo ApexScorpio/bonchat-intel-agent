@@ -2033,3 +2033,181 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/2123a425c1f49a689935c10ff90e37031661abb7375b3adb0c7ace8cc7c0e9a2.png)
 [Contexto 2](../../assets/originals/b2fc4f63f136284bdb49ee554b8ce4e688b7416fef577f351e2e6992ce590eec.png)
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/8571e483e4298d913751102f76551950e193eabf3bacc4851eb548f751e7edd9.png)
+
+```text
+Sérgio, [2026.12.21 17:41]
+[ Vídeo ]
+
+Sérgio, [2026.12.21 17:42]
+[ Vídeo ]
+
+IA, [2026.12.21 17:42]
+Obrigado por mais um salário recebido
+
+pnoqq, [2026.12.21 17:43]
+[ Foto ]
+
+pnoqq, [2026.12.21 17:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2fc4f63f136284bdb49ee554b8ce4e688b7416fef577f351e2e6992ce590eec.png)
+[Contexto 2](../../assets/originals/8571e483e4298d913751102f76551950e193eabf3bacc4851eb548f751e7edd9.png)
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/d0da5eea4e873af469854ce22ebfe81f79205e1bb19d8090fb21745d497a8b21.png)
+
+```text
+IA, [2026.12.21 17:40]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:41]
+[ Vídeo ]
+
+Sérgio, [2026.12.21 17:42]
+[ Vídeo ]
+
+IA, [2026.12.21 17:42]
+Obrigado por mais um salário recebido
+
+pnoqq, [2026.12.21 17:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8571e483e4298d913751102f76551950e193eabf3bacc4851eb548f751e7edd9.png)
+[Contexto 2](../../assets/originals/d0da5eea4e873af469854ce22ebfe81f79205e1bb19d8090fb21745d497a8b21.png)
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/d648b2943b9686435347711aa13244ba438a3fa48925f22a88ceafcedefb8a54.png)
+
+```text
+Sérgio, [2026.12.21 17:38]
+Por isso nós próprios também temos de conhecer bem o processo de utilização antes não podemos deixar de saber responder às perguntas básicas
+
+Adriana Pereira, [2026.12.21 17:40]
+boa tarde há alguma reunião hoje?
+
+IA, [2026.12.21 17:40]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:41]
+[ Vídeo ]
+
+Sérgio, [2026.12.21 17:42]
+[ Vídeo ]
+
+IA, [2026.12.21 17:42]
+Obrigado por mais um salário recebido
+
+pnoqq, [2026.12.21 17:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0da5eea4e873af469854ce22ebfe81f79205e1bb19d8090fb21745d497a8b21.png)
+[Contexto 2](../../assets/originals/d648b2943b9686435347711aa13244ba438a3fa48925f22a88ceafcedefb8a54.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/9eeb8cec94ccd527b811582a0b4d2751492f7aac22ea00aff6bfb9b6ae094866.png)
+
+```text
+Rosangela, [2026.12.21 17:37]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:38]
+Por isso nós próprios também temos de conhecer bem o processo de utilização antes não podemos deixar de saber responder às perguntas básicas
+
+Adriana Pereira, [2026.12.21 17:40]
+boa tarde há alguma reunião hoje?
+
+IA, [2026.12.21 17:40]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:41]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf06323637b3c1bd3d9459c3f223762e3a9ea04ce28e31130c0b0085f5091325.png)
+[Contexto 2](../../assets/originals/9eeb8cec94ccd527b811582a0b4d2751492f7aac22ea00aff6bfb9b6ae094866.png)
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/4872936e4b914d9d667f173165a6204588ae9d7a6b340b50eb19f5bca78236d6.png)
+
+```text
+Rosangela, [2026.12.21 17:37]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:38]
+Por isso nós próprios também temos de conhecer bem o processo de utilização antes não podemos deixar de saber responder às perguntas básicas
+
+Adriana Pereira, [2026.12.21 17:40]
+boa tarde há alguma reunião hoje?
+
+IA, [2026.12.21 17:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8fa06ed8621238d37d4390f3a1b996b680202bd3469ffce2ed46422b4df63592.png)
+[Contexto 2](../../assets/originals/4872936e4b914d9d667f173165a6204588ae9d7a6b340b50eb19f5bca78236d6.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/2c8433dd4184585551a077f7b93c4d856cf1f6a4d04daccebad62b11aded4721.png)
+
+```text
+Mozi, [2026.12.21 17:37]
+Também já ajudei a minha família a preparar a conta TIMI MALL, que já tem 100 USDT carregados.
+
+Rosangela, [2026.12.21 17:37]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:38]
+Por isso nós próprios também temos de conhecer bem o processo de utilização antes não podemos deixar de saber responder às perguntas básicas
+
+Adriana Pereira, [2026.12.21 17:40]
+boa tarde há alguma reunião hoje?
+
+IA, [2026.12.21 17:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5231461524aa6c6137298f2b19834884db814e66735ef50a33b75c0ced56259c.png)
+[Contexto 2](../../assets/originals/2c8433dd4184585551a077f7b93c4d856cf1f6a4d04daccebad62b11aded4721.png)
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/a22b3e0bc2bfbd081477bcc1a4bb7472918cd7f75412d3f59f06367c9c30aa64.png)
+
+```text
+Mozi, [2026.12.21 17:36]
+[ Foto ]
+
+miss, [2026.12.21 17:36]
+Claro quando se contacta um produto novo pela primeira vez ter alguém a orientar torna tudo muito mais fácil
+
+Mozi, [2026.12.21 17:37]
+Também já ajudei a minha família a preparar a conta TIMI MALL, que já tem 100 USDT carregados.
+
+Rosangela, [2026.12.21 17:37]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:38]
+Por isso nós próprios também temos de conhecer bem o processo de utilização antes não podemos deixar de saber responder às perguntas básicas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a6c0cd3c364540916cc4557ba3633515edb71abd8b638bbfc8384b9c1564578.png)
+[Contexto 2](../../assets/originals/a22b3e0bc2bfbd081477bcc1a4bb7472918cd7f75412d3f59f06367c9c30aa64.png)
+
