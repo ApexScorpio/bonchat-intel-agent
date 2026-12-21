@@ -8946,3 +8946,131 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/8ce4d7f86285858b1a434b4f995602f0138a769a7f0e9f8bc74dc7146a3f0053.png)
 [Contexto 10](../../assets/originals/ae9639ce0df03e3e3f633ec366a1b1501ea7d427496f4cf387b850a6bf3bbca1.png)
 
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/c6ec14307dd6a185ac3526a76c2666923c84cda3eb7bc216d2ca27954b2e847f.png)
+
+```text
+Martim, [2026.12.20 10:41]
+Organizei um jantar para apresentar o TIM aos meus amigos, e hoje calha ser o último dia da nossa campanha.
+
+Francisco, [2026.12.20 10:43]
+[ Vídeo ]
+
+Francisco, [2026.12.20 10:43]
+[ Vídeo ]
+
+Andrea Bispo, [2026.12.20 10:46]
+[ Foto ]
+
+Andrea Bispo, [2026.12.20 10:46]
+Bom dia TIMI!..🌻🙏
+
+Andrea Bispo, [2026.12.20 10:49]
+[ Foto ]
+
+Martim, [2026.12.20 10:49]
+Temos de aproveitar esta oportunidade para ganhar mais um extra. Depois desta campanha, não sabemos quando haverá outra.
+
+Carlos, [2026.12.20 10:52]
+[ Vídeo ]
+
+Carlos, [2026.12.20 10:52]
+[ Vídeo ]
+
+Andrea Bispo, [2026.12.20 10:52]
+👍
+
+Elias, [2026.12.20 10:57]
+[ Foto ]
+
+Elias, [2026.12.20 10:57]
+Sou o Elias e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Recompensa de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae9639ce0df03e3e3f633ec366a1b1501ea7d427496f4cf387b850a6bf3bbca1.png)
+[Contexto 2](../../assets/originals/ac50eb4cc38b06610efdc38c40090c30b2958fe78b54ac1683e89b415b229dbf.png)
+[Contexto 3](../../assets/originals/9a96884d595f151400737012a24d6f6e0cadc5c64a6cf6a90b62e9af25f0362b.png)
+[Contexto 4](../../assets/originals/14a516aa5a2ebd2f9840e8ab1c6b9308a24d088c3928002541c8fe41a3081ab9.png)
+[Contexto 5](../../assets/originals/24e94c62fb7312a5246fef33583089a8b7ad72fdefc5ae32be6b2b6dd3dbf2a4.png)
+[Contexto 6](../../assets/originals/f07a4ed33bdce692d9e6947df34a16c190a7b1bb2640726aab8ee8b1d9237e5d.png)
+[Contexto 7](../../assets/originals/084868a6a6df960a8e5a76b67f067283d1fb30dc94b6a10fb5ad6825412b4e37.png)
+[Contexto 8](../../assets/originals/c6ec14307dd6a185ac3526a76c2666923c84cda3eb7bc216d2ca27954b2e847f.png)
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/ccadfa58eca01e2f55ed3a14612e12791ada4ebd97a3383d22dce88ca7d3f194.png)
+
+```text
+Silvia Marjineanu, [2026.12.20 10:34]
+[ Foto ]
+
+Tiago, [2026.12.20 10:35]
+[ Foto ]
+
+Carlos, [2026.12.20 10:35]
+Hoje vou aproveitar a campanha para convidar mais uma amiga para a minha equipa. Assim recebo mais recompensas e ainda subo a agente de nível 1 da empresa. Amanhã também é o dia do pagamento do salário de agente.
+
+Tiago, [2026.12.20 10:36]
+Olá a todos, sou o Tiago. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Martim, [2026.12.20 10:37]
+[ Vídeo ]
+
+Martim, [2026.12.20 10:37]
+[ Vídeo ]
+
+Acácio, [2026.12.20 10:40]
+[ Foto ]
+
+Acácio, [2026.12.20 10:40]
+Sou o Acácio e hoje recrutei com sucesso 1 novo membro para a equipa,
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT
+
+O meu amigo recebeu 5 dias de direito de utilização do dispositivo T5: 63+63+63+63+63=315 USDT
+
+Agradeço especialmente ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Martim, [2026.12.20 10:41]
+Organizei um jantar para apresentar o TIM aos meus amigos, e hoje calha ser o último dia da nossa campanha.
+
+Francisco, [2026.12.20 10:43]
+[ Vídeo ]
+
+Francisco, [2026.12.20 10:43]
+[ Vídeo ]
+
+Andrea Bispo, [2026.12.20 10:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c6ec14307dd6a185ac3526a76c2666923c84cda3eb7bc216d2ca27954b2e847f.png)
+[Contexto 2](../../assets/originals/7dde9a39be2b90548a1f31480ffd00ee013d4196921fb9e535f60240ff639e5e.png)
+[Contexto 3](../../assets/originals/9d565b7a20bffab39f58d5cc982cc7c5082dc208ef0141a19e44579b2e3999ad.png)
+[Contexto 4](../../assets/originals/1c4de74ddd49c141edf13fafa1d3de99108886e5cc1e76d453dd1ba8adf16be9.png)
+[Contexto 5](../../assets/originals/beb1ec9793c2773059f12dad076133380e2464ef0dcb6cddc37c066c7a93bf61.png)
+[Contexto 6](../../assets/originals/53870c8c341f52f5f59c7c53d307c2d348beb41d03c56114b69144280649b55f.png)
+[Contexto 7](../../assets/originals/5cb3e5429280f9374f15d22232195ee95ce0ad73d9dfde8b1e03ed85dfbf8548.png)
+[Contexto 8](../../assets/originals/ccadfa58eca01e2f55ed3a14612e12791ada4ebd97a3383d22dce88ca7d3f194.png)
+
