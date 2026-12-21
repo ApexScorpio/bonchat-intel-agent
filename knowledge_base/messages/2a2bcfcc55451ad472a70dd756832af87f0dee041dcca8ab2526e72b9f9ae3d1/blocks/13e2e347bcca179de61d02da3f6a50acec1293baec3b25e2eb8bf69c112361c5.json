@@ -1,0 +1,111 @@
+{
+  "raw_text": "Fénix Infinity, [2026.12.21 13:21]\r\n0,05\r\n\r\nRamos, [2026.12.21 13:21]\r\n[ Foto ]\r\n\r\nRamos, [2026.12.21 13:21]\r\nmeu gestor é muito eficiente parabéns e obrigado\r\n\r\nGilberto, [2026.12.21 13:21]\r\n[ Foto ]\r\n\r\nFénix Infinity, [2026.12.21 13:21]\r\nigual 🤣😅",
+  "raw_sha256": "b4b006f092fec50274f57bf19ab69f5f9f40b60ec2c9096a13e509e93fc548eb",
+  "native_headers": [
+    {
+      "author": "Fénix Infinity",
+      "date": "2026-12-21",
+      "time": "13:21",
+      "offset": 0
+    },
+    {
+      "author": "Ramos",
+      "date": "2026-12-21",
+      "time": "13:21",
+      "offset": 44
+    },
+    {
+      "author": "Ramos",
+      "date": "2026-12-21",
+      "time": "13:21",
+      "offset": 83
+    },
+    {
+      "author": "Gilberto",
+      "date": "2026-12-21",
+      "time": "13:21",
+      "offset": 162
+    },
+    {
+      "author": "Fénix Infinity",
+      "date": "2026-12-21",
+      "time": "13:21",
+      "offset": 204
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    684,
+    502
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T13:33:01.141347",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 1.4355510999448597,
+      "frame_hash": "6b68d5f854c49e95cdb8970273ad26eb0f4df59a00f3949a765fe701abde24da"
+    },
+    {
+      "count": 5,
+      "retained_before_extension": 3,
+      "wheel_step": 600,
+      "wheel_cap": 600,
+      "advance_elapsed_seconds": 3.083945299964398,
+      "visible_controls_before": 3,
+      "selected_visible_before": 2,
+      "frame_hash": "9863aa66cf8d7557d0492ec1135682326b72f76ffd34aad19b37e28c16068d3f",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.839390999870375,
+  "elapsed_seconds": 8.855212699854746,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "f438aea80f5ccddc1eab9e6f089ea849c22a6268230e802f281980dfb31a8778",
+    "after_sha256": "f438aea80f5ccddc1eab9e6f089ea849c22a6268230e802f281980dfb31a8778"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "6b68d5f854c49e95cdb8970273ad26eb0f4df59a00f3949a765fe701abde24da",
+      "original_sha256": "d172750eda6b3c6d6536ac9df5c2616bfb7f35a9834ce9da5ca791122e320775"
+    },
+    {
+      "frame_hash": "9863aa66cf8d7557d0492ec1135682326b72f76ffd34aad19b37e28c16068d3f",
+      "original_sha256": "d0c43005adf09c109c6310407612d9c13a35ed5118a6539ed587a40ec4187e69"
+    }
+  ],
+  "frame_hash": "9863aa66cf8d7557d0492ec1135682326b72f76ffd34aad19b37e28c16068d3f",
+  "original_sha256": "d0c43005adf09c109c6310407612d9c13a35ed5118a6539ed587a40ec4187e69",
+  "scan_key": "2a2bcfcc55451ad472a70dd756832af87f0dee041dcca8ab2526e72b9f9ae3d1",
+  "block_id": "13e2e347bcca179de61d02da3f6a50acec1293baec3b25e2eb8bf69c112361c5",
+  "context_images": [
+    {
+      "frame_hash": "6b68d5f854c49e95cdb8970273ad26eb0f4df59a00f3949a765fe701abde24da",
+      "original_sha256": "d172750eda6b3c6d6536ac9df5c2616bfb7f35a9834ce9da5ca791122e320775",
+      "image": "knowledge_base/assets/originals/d172750eda6b3c6d6536ac9df5c2616bfb7f35a9834ce9da5ca791122e320775.png"
+    },
+    {
+      "frame_hash": "9863aa66cf8d7557d0492ec1135682326b72f76ffd34aad19b37e28c16068d3f",
+      "original_sha256": "d0c43005adf09c109c6310407612d9c13a35ed5118a6539ed587a40ec4187e69",
+      "image": "knowledge_base/assets/originals/d0c43005adf09c109c6310407612d9c13a35ed5118a6539ed587a40ec4187e69.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/d0c43005adf09c109c6310407612d9c13a35ed5118a6539ed587a40ec4187e69.png",
+  "context_image_kind": "conversation_screenshot"
+}

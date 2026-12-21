@@ -629,3 +629,141 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/c743a81c2cb1064eeb4c2de9dea5d2081501e3b354e2507729493a855d8410ba.png)
 [Contexto 2](../../assets/originals/844fffd1793d4f3476fc61c10c9ce745f58fee37c65ca42d83433f47bffbba38.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/2c1b10755f68f36c62ea58f3d8593ded9b1cc1a1a54267a79a18a01c687babd8.png)
+
+```text
+Gilberto, [2026.12.21 13:21]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:21]
+igual 🤣😅
+
+Juvenil, [2026.12.21 13:21]
+esse código hoje não entrou está dando erro
+
+Junior Almeida, [2026.12.21 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/844fffd1793d4f3476fc61c10c9ce745f58fee37c65ca42d83433f47bffbba38.png)
+[Contexto 2](../../assets/originals/2c1b10755f68f36c62ea58f3d8593ded9b1cc1a1a54267a79a18a01c687babd8.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/34f246a6f7fd72489660ffeabea9b0715983f4d83a439a361fe2322df1318bf1.png)
+
+```text
+Gilberto, [2026.12.21 13:21]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:21]
+igual 🤣😅
+
+Juvenil, [2026.12.21 13:21]
+esse código hoje não entrou está dando erro
+
+Junior Almeida, [2026.12.21 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2c1b10755f68f36c62ea58f3d8593ded9b1cc1a1a54267a79a18a01c687babd8.png)
+[Contexto 2](../../assets/originals/34f246a6f7fd72489660ffeabea9b0715983f4d83a439a361fe2322df1318bf1.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/c7cccd9cfe550ccfd42841cc7bc4b56ea81251d75406740ec6033f250ad5e6e4.png)
+
+```text
+Ramos, [2026.12.21 13:21]
+meu gestor é muito eficiente parabéns e obrigado
+
+Gilberto, [2026.12.21 13:21]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:21]
+igual 🤣😅
+
+Juvenil, [2026.12.21 13:21]
+esse código hoje não entrou está dando erro
+
+Junior Almeida, [2026.12.21 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/34f246a6f7fd72489660ffeabea9b0715983f4d83a439a361fe2322df1318bf1.png)
+[Contexto 2](../../assets/originals/c7cccd9cfe550ccfd42841cc7bc4b56ea81251d75406740ec6033f250ad5e6e4.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/d0c43005adf09c109c6310407612d9c13a35ed5118a6539ed587a40ec4187e69.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:21]
+0,05
+
+Ramos, [2026.12.21 13:21]
+[ Foto ]
+
+Ramos, [2026.12.21 13:21]
+meu gestor é muito eficiente parabéns e obrigado
+
+Gilberto, [2026.12.21 13:21]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:21]
+igual 🤣😅
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d172750eda6b3c6d6536ac9df5c2616bfb7f35a9834ce9da5ca791122e320775.png)
+[Contexto 2](../../assets/originals/d0c43005adf09c109c6310407612d9c13a35ed5118a6539ed587a40ec4187e69.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/29662655cbe22b79d7be09651ccc19b4f11642c7f1f4efd19175639934676829.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:21]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:21]
+0,05
+
+Ramos, [2026.12.21 13:21]
+[ Foto ]
+
+Ramos, [2026.12.21 13:21]
+meu gestor é muito eficiente parabéns e obrigado
+
+Gilberto, [2026.12.21 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0c43005adf09c109c6310407612d9c13a35ed5118a6539ed587a40ec4187e69.png)
+[Contexto 2](../../assets/originals/29662655cbe22b79d7be09651ccc19b4f11642c7f1f4efd19175639934676829.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/a0d810b01320755c69f21e227d15a0b3fc9e9beebbcedb303c9ae6abfd00d0ea.png)
+
+```text
+Fénix Infinity, [2026.12.21 13:21]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:21]
+0,05
+
+Ramos, [2026.12.21 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29662655cbe22b79d7be09651ccc19b4f11642c7f1f4efd19175639934676829.png)
+[Contexto 2](../../assets/originals/a0d810b01320755c69f21e227d15a0b3fc9e9beebbcedb303c9ae6abfd00d0ea.png)
+
