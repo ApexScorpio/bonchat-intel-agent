@@ -1533,3 +1533,293 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/52c141c11e33dd94c1945709bb14195f64bfd68c5239b8b9960b38e111016cb3.png)
 [Contexto 2](../../assets/originals/da48f3362f6f7a52fb375e1bea9b0fccaa752acab265fb201d939489130226b3.png)
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/5da4526996c6da8b879f496139e4add3054274047c8bdbfa9511b0c40588143a.png)
+
+```text
+D. Reis, [2026.12.21 17:46]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:47]
+Claro que sim podes primeiro partilhar com os amigos a notícia da chegada das bicicletas ao Brasil para eles saberem
+
+Marlize, [2026.12.21 17:48]
+[ Arquivo : IMG-20261221-WA0007.jpg ]
+
+Antonieta, [2026.12.21 17:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9fced3f1b3789a4f96aeb1ca2a1da3f4ae40912fe6c7e567e93e1843a1db3f67.png)
+[Contexto 2](../../assets/originals/5da4526996c6da8b879f496139e4add3054274047c8bdbfa9511b0c40588143a.png)
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/0a7b52fbe9579a062453e508875507692ba4650a7aa6939d72a9af08f2c440d2.png)
+
+```text
+D. Reis, [2026.12.21 17:46]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:47]
+Claro que sim podes primeiro partilhar com os amigos a notícia da chegada das bicicletas ao Brasil para eles saberem
+
+Marlize, [2026.12.21 17:48]
+[ Arquivo : IMG-20261221-WA0007.jpg ]
+
+Antonieta, [2026.12.21 17:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5da4526996c6da8b879f496139e4add3054274047c8bdbfa9511b0c40588143a.png)
+[Contexto 2](../../assets/originals/0a7b52fbe9579a062453e508875507692ba4650a7aa6939d72a9af08f2c440d2.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/4aa28c017775784a37fc58eba052e61ff652717e8a81a38640c91e2f7f715c5b.png)
+
+```text
+D. Reis, [2026.12.21 17:46]
+Sou o Diogo e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+Entre comissões obtidas pelo recrutamento o meu salário de ajente e ajudas a membros recebi 361 usds
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121x7 = 847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+Espero que ele ganhe o prémio de gestor dos 400.000 dólares 👍😎
+
+D. Reis, [2026.12.21 17:46]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:47]
+Claro que sim podes primeiro partilhar com os amigos a notícia da chegada das bicicletas ao Brasil para eles saberem
+
+Marlize, [2026.12.21 17:48]
+[ Arquivo : IMG-20261221-WA0007.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a7b52fbe9579a062453e508875507692ba4650a7aa6939d72a9af08f2c440d2.png)
+[Contexto 2](../../assets/originals/4aa28c017775784a37fc58eba052e61ff652717e8a81a38640c91e2f7f715c5b.png)
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/b5974dca38f72b35cfb1a22a30b22445a2e405afc9a939e8c24f9798958b0cef.png)
+
+```text
+pnoqq, [2026.12.21 17:45]
+Olá a todos, sou a pnoqq. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+D. Reis, [2026.12.21 17:46]
+Sou o Diogo e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+Entre comissões obtidas pelo recrutamento o meu salário de ajente e ajudas a membros recebi 361 usds
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121x7 = 847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+Espero que ele ganhe o prémio de gestor dos 400.000 dólares 👍😎
+
+D. Reis, [2026.12.21 17:46]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:47]
+Claro que sim podes primeiro partilhar com os amigos a notícia da chegada das bicicletas ao Brasil para eles saberem
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4aa28c017775784a37fc58eba052e61ff652717e8a81a38640c91e2f7f715c5b.png)
+[Contexto 2](../../assets/originals/b5974dca38f72b35cfb1a22a30b22445a2e405afc9a939e8c24f9798958b0cef.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/9448832b94e7ef10ea3ab87fae07cd2190ae184cd0bf99dbfe11ac7132c9f124.png)
+
+```text
+pnoqq, [2026.12.21 17:45]
+Olá a todos, sou a pnoqq. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+D. Reis, [2026.12.21 17:46]
+Sou o Diogo e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+Entre comissões obtidas pelo recrutamento o meu salário de ajente e ajudas a membros recebi 361 usds
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121x7 = 847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+Espero que ele ganhe o prémio de gestor dos 400.000 dólares 👍😎
+
+D. Reis, [2026.12.21 17:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b5974dca38f72b35cfb1a22a30b22445a2e405afc9a939e8c24f9798958b0cef.png)
+[Contexto 2](../../assets/originals/9448832b94e7ef10ea3ab87fae07cd2190ae184cd0bf99dbfe11ac7132c9f124.png)
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/9dc2bf3a7e38b5c410efe3c6f41ecdced6ab33d43b02943214568d170977bc9b.png)
+
+```text
+Cristorrone, [2026.12.21 17:45]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+pnoqq, [2026.12.21 17:45]
+Olá a todos, sou a pnoqq. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+D. Reis, [2026.12.21 17:46]
+Sou o Diogo e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+Entre comissões obtidas pelo recrutamento o meu salário de ajente e ajudas a membros recebi 361 usds
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121x7 = 847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+Espero que ele ganhe o prémio de gestor dos 400.000 dólares 👍😎
+
+D. Reis, [2026.12.21 17:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9448832b94e7ef10ea3ab87fae07cd2190ae184cd0bf99dbfe11ac7132c9f124.png)
+[Contexto 2](../../assets/originals/9dc2bf3a7e38b5c410efe3c6f41ecdced6ab33d43b02943214568d170977bc9b.png)
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/047f1807a5422f2045bb76ceedf3927064d0702d72c88a84bbd468599d412b64.png)
+
+```text
+Cristorrone, [2026.12.21 17:45]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+pnoqq, [2026.12.21 17:45]
+Olá a todos, sou a pnoqq. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+D. Reis, [2026.12.21 17:46]
+Sou o Diogo e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+Entre comissões obtidas pelo recrutamento o meu salário de ajente e ajudas a membros recebi 361 usds
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121x7 = 847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+Espero que ele ganhe o prémio de gestor dos 400.000 dólares 👍😎
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9dc2bf3a7e38b5c410efe3c6f41ecdced6ab33d43b02943214568d170977bc9b.png)
+[Contexto 2](../../assets/originals/047f1807a5422f2045bb76ceedf3927064d0702d72c88a84bbd468599d412b64.png)
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/c4b05f9fe3c0a1051f56de64e985ff1d8cc6c726e6746b3092408bbe0652568d.png)
+
+```text
+Cristorrone, [2026.12.21 17:45]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+pnoqq, [2026.12.21 17:45]
+Olá a todos, sou a pnoqq. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/047f1807a5422f2045bb76ceedf3927064d0702d72c88a84bbd468599d412b64.png)
+[Contexto 2](../../assets/originals/c4b05f9fe3c0a1051f56de64e985ff1d8cc6c726e6746b3092408bbe0652568d.png)
+
