@@ -5422,3 +5422,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c1064692a1206f27995c9fc7513a86bf4f8899ec9163db80b3e9941ba5dd66ff.png)
 [Contexto 8](../../assets/originals/a2e2bf41676433bba331b90b4b2fd82c62290a55898db50993f2d122a13f5c32.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/4f869a6cd005d795379af73da8f7d00e703e7e6a48a7ee4bcbe691d7be2fb4b2.png)
+
+```text
+Guilherme, [2026.12.20 20:05]
+boa tarde
+
+susana, [2026.12.20 20:06]
+[ Foto ]
+
+susana, [2026.12.20 20:06]
+compra feita com sucesso
+
+TIMI, [2026.12.20 20:08]
+[ Vídeo ]
+
+TIMI, [2026.12.20 20:08]
+[ Vídeo ]
+
+TIMI, [2026.12.20 20:08]
+[ Vídeo ]
+
+TIMI, [2026.12.20 20:08]
+[ Vídeo ]
+
+TIMI, [2026.12.20 20:08]
+[ Vídeo ]
+
+TIMI, [2026.12.20 20:08]
+[ Vídeo ]
+
+TIMI, [2026.12.20 20:08]
+[ Vídeo ]
+
+TIMI, [2026.12.20 20:08]
+[ Vídeo ]
+
+TIMI, [2026.12.20 20:08]
+[ Vídeo ]
+
+TIMI, [2026.12.20 20:08]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+Maria, [2026.12.20 20:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2e2bf41676433bba331b90b4b2fd82c62290a55898db50993f2d122a13f5c32.png)
+[Contexto 2](../../assets/originals/ae358c06d56aeb68d279a8f9ad090a5d1fd7e423850589680263b0f9c89c1c3c.png)
+[Contexto 3](../../assets/originals/2f9d6b7c67f26accd196bb9c1badb4b22323502a266eab35a7b7dc93873f2caa.png)
+[Contexto 4](../../assets/originals/548d8d16284e1125a78dcd86ea3b95d3978eb7a3006c96a20091230135f69df1.png)
+[Contexto 5](../../assets/originals/1dad6a5931bc2de2ae45e306effc54950b29d529c2c932a3af09e227825a17eb.png)
+[Contexto 6](../../assets/originals/e329380daf103e325bc76b6a911acf7b91ca966cff305336b1d9aca9fb0ae634.png)
+[Contexto 7](../../assets/originals/9120d6b7866cef62ceeaf931654b4e879780bb01fde73e1f9cfbc18a77ecf394.png)
+[Contexto 8](../../assets/originals/4f869a6cd005d795379af73da8f7d00e703e7e6a48a7ee4bcbe691d7be2fb4b2.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/b6de885fc734da1b4a39fa6656919635dcac8095e8c63a6ffa2d0b051d7a32af.png)
+
+```text
+TIMI, [2026.12.20 19:48]
+[ Foto ]
+
+TIMI, [2026.12.20 19:48]
+[ Foto ]
+
+TIMI, [2026.12.20 19:48]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+Ana Petrucci, [2026.12.20 19:52]
+que notícia excelente
+
+TIMI Mall — Administrador, [2026.12.20 19:56]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Ediney007, [2026.12.20 19:57]
+boa noite
+
+Guilherme, [2026.12.20 20:05]
+boa tarde
+
+susana, [2026.12.20 20:06]
+[ Foto ]
+
+susana, [2026.12.20 20:06]
+compra feita com sucesso
+
+TIMI, [2026.12.20 20:08]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f869a6cd005d795379af73da8f7d00e703e7e6a48a7ee4bcbe691d7be2fb4b2.png)
+[Contexto 2](../../assets/originals/c8225af2402aa1ad74a65776927dafe5a3250ac03e34c9a49608eb3d8e3e853e.png)
+[Contexto 3](../../assets/originals/90d7065f6bd526667f6f5f6d08ae0d762d77ca5ad3c64724eef812c230820f71.png)
+[Contexto 4](../../assets/originals/0909646e9d821a7fe7f2b067e19e37674c7dac79d08350b370d6a1f694e24a0b.png)
+[Contexto 5](../../assets/originals/fea4022fa8b5935b71cdd9f4d3e8e3d22ce7ed42280e641c75e029b778af7f7a.png)
+[Contexto 6](../../assets/originals/0aa9a76ed4d4ccb4ee5c182868c1526e2259af2bc3b5cb3c09632ea838f5c40c.png)
+[Contexto 7](../../assets/originals/ed36d13f378074f4cfc1b40c57d9048af31f6bfc319a9219dcbbfc228c9876bb.png)
+[Contexto 8](../../assets/originals/06402d05884082b9f9aa8b4b1201a0e484caaa676c0752effa3a5caec21a719c.png)
+[Contexto 9](../../assets/originals/b6de885fc734da1b4a39fa6656919635dcac8095e8c63a6ffa2d0b051d7a32af.png)
+
