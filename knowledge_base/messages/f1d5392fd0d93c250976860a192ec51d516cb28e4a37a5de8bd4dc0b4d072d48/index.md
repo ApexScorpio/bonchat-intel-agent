@@ -1460,3 +1460,121 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/34f7a62b43ed79511c37d87f53aeb7dd4ecf1f31fb51e196c0fd10daa6dbc9f1.png)
 [Contexto 8](../../assets/originals/f5699d40c363088ebb3dedfae30dd7dbc9da492a9efcda271ebe34d6861af6ad.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/c96425a5b4ca768a330ada1599140ac2ae00ab5fcc8e286338654cd08645b71d.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.20 20:11]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 38% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Vailavai, [2026.12.20 20:11]
+É so para os novos inscritos na timi pela 1 vez
+
+Micaiela Calonji, [2026.12.20 20:12]
+Preciso de ajuda para conseguir aceder a minha conta
+
+Vailavai, [2026.12.20 20:13]
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Carla Nascimento, [2026.12.20 20:13]
+[ Foto ]
+
+Carla Nascimento, [2026.12.20 20:13]
+Agir é só clicar em Investir certo ?
+
+Vailavai, [2026.12.20 20:14]
+Certo
+
+Carla Nascimento, [2026.12.20 20:14]
+Obrigada
+
+Suzana Dos Anjos Rodrigues, [2026.12.20 20:14]
+É o meu caso que ainda não comprei nada ,,, mais não aceita
+
+Carla Nascimento, [2026.12.20 20:15]
+[ Foto ]
+
+Carla Nascimento, [2026.12.20 20:15]
+Obrigada
+
+Vailavai, [2026.12.20 20:15]
+entao volte a traz e recomece porque se é a 1 vez deve dar
+
+Diana Cunha, [2026.12.20 20:17]
+[ Foto ]
+
+Ana Rita, [2026.12.20 20:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/67291ad4088547541e948a12d5290923c887fecc197c47f6b9206be44928763a.png)
+[Contexto 2](../../assets/originals/0b5a7f1d1c90510a968494d00dc5dc98ea7505b44196cb73e5cabfcce0c38a87.png)
+[Contexto 3](../../assets/originals/c99df0aa8e0ebc4728c200f54403122533affab2525e424fd329f9d4bce788b3.png)
+[Contexto 4](../../assets/originals/994fb983e23458810c96bd11921a5c6f0351fe20669dab3e6acf6ea216ce68d7.png)
+[Contexto 5](../../assets/originals/743455ba8408d86d3b90ba2da4f3fe1d45b357513d1cd476372320e48591b27a.png)
+[Contexto 6](../../assets/originals/0e1045882f4909caa0c82848efd4605d3cbe59cbdf0c9faf14298088495e99cc.png)
+[Contexto 7](../../assets/originals/cb9a31def1820b2bd43ff3817951957ffe07d38f855cf1e19cc8d9464d301c70.png)
+[Contexto 8](../../assets/originals/c96425a5b4ca768a330ada1599140ac2ae00ab5fcc8e286338654cd08645b71d.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/682ea9df5f74382ba6c223655230e1d56247afea266173318575fc9dfb275aaf.png)
+
+```text
+Amélia, [2026.12.20 20:10]
+[ Foto ]
+
+Amélia, [2026.12.20 20:10]
+[ Foto ]
+
+peres, [2026.12.20 20:10]
+eu também não estou. diz que não e possível comprar
+
+Suzana Dos Anjos Rodrigues, [2026.12.20 20:10]
+socorro, não consigo comprar...
+
+Maria, [2026.12.20 20:11]
+[ Foto ]
+
+Pires Dos Santos, [2026.12.20 20:11]
+Tbm não consigo comprar, porque recusa constantemente a compra, mesmo estando no horário certo da compra.
+
+TIMI Mall — Administrador, [2026.12.20 20:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 20:11]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 38% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Vailavai, [2026.12.20 20:11]
+É so para os novos inscritos na timi pela 1 vez
+
+Micaiela Calonji, [2026.12.20 20:12]
+Preciso de ajuda para conseguir aceder a minha conta
+
+Vailavai, [2026.12.20 20:13]
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Carla Nascimento, [2026.12.20 20:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9c797166cd300cf81f9784da1d9e12c70cd51181c127e4d214a83f3e671e420.png)
+[Contexto 2](../../assets/originals/817ab2fb6eb32e2c38b874f0320acb6d9079174d2bf9b1b487e5284d94f0b0c8.png)
+[Contexto 3](../../assets/originals/c8b4ec8fd74d4a74bdfc08b3db3d389076746daeaa5ac38c0b12c628edf21800.png)
+[Contexto 4](../../assets/originals/5287d37ac5c3101e4d3d7bfaf8fade736611b676cdc84319414fe21c9f6bb186.png)
+[Contexto 5](../../assets/originals/eed650f8589b695c4117abf74361f4e41a7d4ecec6a86fd4342b852ab9cfdcdd.png)
+[Contexto 6](../../assets/originals/e01fc44ec951b71e60b0fec0a2ff5610e61d8f80e04376040a9c826842d11031.png)
+[Contexto 7](../../assets/originals/8d9984af69e6bc81079903d9f1ce16f4a580fa05ba99f3cb5698f71656b20c21.png)
+[Contexto 8](../../assets/originals/682ea9df5f74382ba6c223655230e1d56247afea266173318575fc9dfb275aaf.png)
+
