@@ -16755,3 +16755,208 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/b760aa31abfd25835509ed29b5805acdd141053aab5d992257bb62d4a5b2273c.png)
 [Contexto 2](../../assets/originals/6599887986f7f6c4bd71a9a08647a55d6479eef22c023437d494b153d0971865.png)
 
+## Bloco 662
+
+[Imagem de contexto](../../assets/originals/f51126b32633063bf8396583bf650bced082802b238a71db36d877f03e6d526e.png)
+
+```text
+cida, [2026.12.21 13:52]
+[ Foto ]
+
+cida, [2026.12.21 13:52]
+Nossa melhor gestor
+
+jeany, [2026.12.21 13:53]
+Boa tarde
+
+jeany, [2026.12.21 13:53]
+Qual é o código?
+
+Fénix Infinity, [2026.12.21 13:54]
+Este vídeo está muito longo + de 4 minutos.
+É maçador, pouco preciso
+repete mais que uma vezes o mesmo, devia de começar por falar em valores nos primeiros 30 segundos.
+Era importante que quando fizessem o vídeo seguir esta linha:
+1° Nome
+2° local
+3° Tempo na TIMI
+4° Valor total recebido
+5° Declarar que todos os levantamentos foram recebidos com sucesso.
+6° Etc...
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6599887986f7f6c4bd71a9a08647a55d6479eef22c023437d494b153d0971865.png)
+[Contexto 2](../../assets/originals/f51126b32633063bf8396583bf650bced082802b238a71db36d877f03e6d526e.png)
+
+## Bloco 663
+
+[Imagem de contexto](../../assets/originals/06a2b34578457445511a2106cb5046556d4e41bf9f308c1a08f5e5d7ab8ebebf.png)
+
+```text
+cida, [2026.12.21 13:52]
+[ Foto ]
+
+cida, [2026.12.21 13:52]
+Nossa melhor gestor
+
+jeany, [2026.12.21 13:53]
+Boa tarde
+
+jeany, [2026.12.21 13:53]
+Qual é o código?
+
+Fénix Infinity, [2026.12.21 13:54]
+Este vídeo está muito longo + de 4 minutos.
+É maçador, pouco preciso
+repete mais que uma vezes o mesmo, devia de começar por falar em valores nos primeiros 30 segundos.
+Era importante que quando fizessem o vídeo seguir esta linha:
+1° Nome
+2° local
+3° Tempo na TIMI
+4° Valor total recebido
+5° Declarar que todos os levantamentos foram recebidos com sucesso.
+6° Etc...
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f51126b32633063bf8396583bf650bced082802b238a71db36d877f03e6d526e.png)
+[Contexto 2](../../assets/originals/06a2b34578457445511a2106cb5046556d4e41bf9f308c1a08f5e5d7ab8ebebf.png)
+
+## Bloco 664
+
+[Imagem de contexto](../../assets/originals/92bc7d83db6023d656233eb2e863da6cb8cf8d1078a9efe909ac91ba906607f2.png)
+
+```text
+Ricardo, [2026.12.21 13:50]
+[ Foto ]
+
+cida, [2026.12.21 13:52]
+[ Foto ]
+
+cida, [2026.12.21 13:52]
+Nossa melhor gestor
+
+jeany, [2026.12.21 13:53]
+Boa tarde
+
+jeany, [2026.12.21 13:53]
+Qual é o código?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/806227707fee9225e76989e80b8c1ee2c05dcee47d06fd2d36a9eceb22f2c196.png)
+[Contexto 2](../../assets/originals/92bc7d83db6023d656233eb2e863da6cb8cf8d1078a9efe909ac91ba906607f2.png)
+
+## Bloco 665
+
+[Imagem de contexto](../../assets/originals/4d73ca72388761a90e5acfaf9250318bc9b5822c31a2977b6cad2067be3457df.png)
+
+```text
+TIMI--NO.08, [2026.12.21 13:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 13:48]
+👏👏👏O membro da equipa do gestor Theodore organizou no Brasil uma atividade presencial de equipa com mais de 100 pessoas;
+
+esperamos que mais parceiros organizem ativamente atividades presenciais, para que a equipa cresça através do intercâmbio e alcance continuamente novos progressos na ação!
+
+marquinho, [2026.12.21 13:49]
+bom dia
+
+Ricardo, [2026.12.21 13:50]
+[ Foto ]
+
+cida, [2026.12.21 13:52]
+[ Foto ]
+
+cida, [2026.12.21 13:52]
+Nossa melhor gestor
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc5c7033b8fbdd76d1b861db41c1bed002f719c2978c899a084ae1de32a74e37.png)
+[Contexto 2](../../assets/originals/4d73ca72388761a90e5acfaf9250318bc9b5822c31a2977b6cad2067be3457df.png)
+
+## Bloco 666
+
+[Imagem de contexto](../../assets/originals/39538978265025dfc2940ecd48894201171c5cd772de1104e594e812e5be464b.png)
+
+```text
+Sol, [2026.12.21 13:47]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 13:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 13:48]
+👏👏👏O membro da equipa do gestor Theodore organizou no Brasil uma atividade presencial de equipa com mais de 100 pessoas;
+
+esperamos que mais parceiros organizem ativamente atividades presenciais, para que a equipa cresça através do intercâmbio e alcance continuamente novos progressos na ação!
+
+marquinho, [2026.12.21 13:49]
+bom dia
+
+Ricardo, [2026.12.21 13:50]
+[ Foto ]
+
+cida, [2026.12.21 13:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4d73ca72388761a90e5acfaf9250318bc9b5822c31a2977b6cad2067be3457df.png)
+[Contexto 2](../../assets/originals/39538978265025dfc2940ecd48894201171c5cd772de1104e594e812e5be464b.png)
+
+## Bloco 667
+
+[Imagem de contexto](../../assets/originals/7e7163fda3b66b99d31c94935f14d9f21743a857dc60adf682997be147f209b2.png)
+
+```text
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+
+Sol, [2026.12.21 13:47]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 13:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 13:48]
+👏👏👏O membro da equipa do gestor Theodore organizou no Brasil uma atividade presencial de equipa com mais de 100 pessoas;
+
+esperamos que mais parceiros organizem ativamente atividades presenciais, para que a equipa cresça através do intercâmbio e alcance continuamente novos progressos na ação!
+
+marquinho, [2026.12.21 13:49]
+bom dia
+
+Ricardo, [2026.12.21 13:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/39538978265025dfc2940ecd48894201171c5cd772de1104e594e812e5be464b.png)
+[Contexto 2](../../assets/originals/7e7163fda3b66b99d31c94935f14d9f21743a857dc60adf682997be147f209b2.png)
+
+## Bloco 668
+
+[Imagem de contexto](../../assets/originals/323d2962711685ebf3351d517dac5e04910abd1af6fe278c979245ab42c612dc.png)
+
+```text
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+
+Sol, [2026.12.21 13:47]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 13:48]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e7163fda3b66b99d31c94935f14d9f21743a857dc60adf682997be147f209b2.png)
+[Contexto 2](../../assets/originals/323d2962711685ebf3351d517dac5e04910abd1af6fe278c979245ab42c612dc.png)
+
