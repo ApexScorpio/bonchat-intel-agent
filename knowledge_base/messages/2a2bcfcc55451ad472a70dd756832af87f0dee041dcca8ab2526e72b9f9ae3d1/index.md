@@ -1204,3 +1204,119 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/0e10f1df31c27fa57551790c0b6ea6e7264b503ad4722533c8d9fe0fd2f99d3b.png)
 [Contexto 2](../../assets/originals/a33709a8508bd0577e222b810630c83baed6cfdee9961740a92a36bdcb4d489f.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/e10317add8a6630d0607a3c5f1dcefb990b9b165620f0a3d223db03aabc78ffb.png)
+
+```text
+Andreia, [2026.12.21 13:17]
+[ Foto ]
+
+priscila, [2026.12.21 13:17]
+Obrigada timi
+
+Ivoneide, [2026.12.21 13:17]
+bom dia
+
+Diogo Salvado, [2026.12.21 13:17]
+[ Foto ]
+
+Alessandra Pereira, [2026.12.21 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8ce4785fc97defa9741ce5b8815b9a5f570a25662a70a4d38b18439db465309.png)
+[Contexto 2](../../assets/originals/e10317add8a6630d0607a3c5f1dcefb990b9b165620f0a3d223db03aabc78ffb.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/2680645ec6505e974d421189b46f909544f75d8eec8b8235deed47bbef8a801a.png)
+
+```text
+Andreia, [2026.12.21 13:17]
+[ Foto ]
+
+priscila, [2026.12.21 13:17]
+Obrigada timi
+
+Ivoneide, [2026.12.21 13:17]
+bom dia
+
+Diogo Salvado, [2026.12.21 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e10317add8a6630d0607a3c5f1dcefb990b9b165620f0a3d223db03aabc78ffb.png)
+[Contexto 2](../../assets/originals/2680645ec6505e974d421189b46f909544f75d8eec8b8235deed47bbef8a801a.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/ac7af040728c08932545e578789c0666e453d69eb8786ba953bcee70986ed570.png)
+
+```text
+Andreia, [2026.12.21 13:17]
+[ Foto ]
+
+priscila, [2026.12.21 13:17]
+Obrigada timi
+
+Ivoneide, [2026.12.21 13:17]
+bom dia
+
+Diogo Salvado, [2026.12.21 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2680645ec6505e974d421189b46f909544f75d8eec8b8235deed47bbef8a801a.png)
+[Contexto 2](../../assets/originals/ac7af040728c08932545e578789c0666e453d69eb8786ba953bcee70986ed570.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/66e15e24517e60aa47988916e9baaf52e76bb3ffd3eb41901a52a66a712b7422.png)
+
+```text
+NadiyaR, [2026.12.21 13:17]
+[ Foto ]
+
+priscila, [2026.12.21 13:17]
+Apoiamos o gestor Alexey nessa campanha de melhor gestor
+
+Andreia, [2026.12.21 13:17]
+[ Foto ]
+
+priscila, [2026.12.21 13:17]
+Obrigada timi
+
+Ivoneide, [2026.12.21 13:17]
+bom dia
+
+Diogo Salvado, [2026.12.21 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac7af040728c08932545e578789c0666e453d69eb8786ba953bcee70986ed570.png)
+[Contexto 2](../../assets/originals/66e15e24517e60aa47988916e9baaf52e76bb3ffd3eb41901a52a66a712b7422.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/e7e30a1aa4f944df2db9115d5be1ecec70cd45355038f71b0701a4f9cc282f5c.png)
+
+```text
+NadiyaR, [2026.12.21 13:17]
+[ Foto ]
+
+priscila, [2026.12.21 13:17]
+Apoiamos o gestor Alexey nessa campanha de melhor gestor
+
+Andreia, [2026.12.21 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66e15e24517e60aa47988916e9baaf52e76bb3ffd3eb41901a52a66a712b7422.png)
+[Contexto 2](../../assets/originals/e7e30a1aa4f944df2db9115d5be1ecec70cd45355038f71b0701a4f9cc282f5c.png)
+
