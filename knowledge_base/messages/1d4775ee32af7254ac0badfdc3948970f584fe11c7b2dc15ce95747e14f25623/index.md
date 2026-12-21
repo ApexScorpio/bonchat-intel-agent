@@ -5285,3 +5285,60 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f4838a6ea1536b02783be4d1bbe260ece5d4b13e8da0db761ff2907746013384.png)
 [Contexto 8](../../assets/originals/7a8be82643934267b93c936084caec9486c18f3467270470dde6e6463014f47a.png)
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/604c95b280f29b73e1b36061a1f0102bf94fa711ca1eda8b683de85e8fd1709b.png)
+
+```text
+Gênero da Cruz, [2026.12.20 20:12]
+[ Foto ]
+
+TIMI, [2026.12.20 20:12]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+Ana Petrucci, [2026.12.20 20:12]
+😍
+
+Sónia Santos, [2026.12.20 20:12]
+boa noite
+
+Nuno Rebelo, [2026.12.20 20:18]
+Boas TIMI's 😍🙏
+
+Alexandra Salvador, [2026.12.20 20:19]
+👏👏👏
+
+heliodoro, [2026.12.20 20:20]
+Agradecer todo o apoio Do Theodore , então mais uma comprar de T4
+
+heliodoro, [2026.12.20 20:20]
+[ Foto ]
+
+heliodoro, [2026.12.20 20:20]
+[ Foto ]
+
+TIMI, [2026.12.20 20:21]
+[ Foto ]
+
+TIMI, [2026.12.20 20:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a8be82643934267b93c936084caec9486c18f3467270470dde6e6463014f47a.png)
+[Contexto 2](../../assets/originals/0af646fa510566082c13941859e1da4f5dc0d0f67ad9793b96a3077c68ae1a60.png)
+[Contexto 3](../../assets/originals/a77d142fa880342ac0381a3740eb1000bc5c90671fd45f5d7503b5fefd9f9157.png)
+[Contexto 4](../../assets/originals/94dbfa110af5a1d01ab9f9dca1d4942adc3d223bf8602f670b3915d709131055.png)
+[Contexto 5](../../assets/originals/736b689efe480c06072c73afa06888346b01e976bac7f405e38874b848924376.png)
+[Contexto 6](../../assets/originals/99a6718b0545872d8a5c0b2cce42e76104e80701e2c179e8ac0e85fb6bf0d91b.png)
+[Contexto 7](../../assets/originals/8a97f05edbd1fa01509f386455a88c847ac818fc181f316ad485b41903bcd6cc.png)
+[Contexto 8](../../assets/originals/4c5a077ec73b1c588704b6adab28ea1b0cb8474bab56e9e21f1e11fbf8a7125a.png)
+[Contexto 9](../../assets/originals/e5bda889b93d5addbb39c07abec4525fdb4ff37e181bb0c1028f1316fefc1add.png)
+[Contexto 10](../../assets/originals/604c95b280f29b73e1b36061a1f0102bf94fa711ca1eda8b683de85e8fd1709b.png)
+
