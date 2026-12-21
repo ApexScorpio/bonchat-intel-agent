@@ -880,3 +880,125 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/09da02d623bf04b867952b9c85214f627bb6900d32c9c1827caed56ef350f5ab.png)
 [Contexto 2](../../assets/originals/5b50bde2852e1fdeadf4cc28c0f24ab149b097d949e53f2813f7c2e477eeb956.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/18d46808e756050785c43046437edc244ef333611ceb8dbd21adda470568181f.png)
+
+```text
+YuliaChu, [2026.12.21 13:19]
+[ Foto ]
+
+Ana pimpão, [2026.12.21 13:19]
+1.5
+
+Junior, [2026.12.21 13:20]
+peguei 1.24 obrigado
+
+Eduardo, [2026.12.21 13:20]
+1,39 obrigado TIMI
+
+Rosélia, [2026.12.21 13:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b50bde2852e1fdeadf4cc28c0f24ab149b097d949e53f2813f7c2e477eeb956.png)
+[Contexto 2](../../assets/originals/18d46808e756050785c43046437edc244ef333611ceb8dbd21adda470568181f.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/3d8b562ad8a469e84a7e44585c475da8f53a989e885d718ec78426fd1ad812f4.png)
+
+```text
+YuliaChu, [2026.12.21 13:19]
+[ Foto ]
+
+Ana pimpão, [2026.12.21 13:19]
+1.5
+
+Junior, [2026.12.21 13:20]
+peguei 1.24 obrigado
+
+Eduardo, [2026.12.21 13:20]
+1,39 obrigado TIMI
+
+Rosélia, [2026.12.21 13:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18d46808e756050785c43046437edc244ef333611ceb8dbd21adda470568181f.png)
+[Contexto 2](../../assets/originals/3d8b562ad8a469e84a7e44585c475da8f53a989e885d718ec78426fd1ad812f4.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/6aca68d380604e847de3c3c325796a597a1ec5901adabd339995415865e8aaae.png)
+
+```text
+YuliaChu, [2026.12.21 13:19]
+[ Foto ]
+
+Ana pimpão, [2026.12.21 13:19]
+1.5
+
+Junior, [2026.12.21 13:20]
+peguei 1.24 obrigado
+
+Eduardo, [2026.12.21 13:20]
+1,39 obrigado TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d7d603f1d4d9506ae09582928e56d2f687d47fee349c3be0bdb7824b83423c5f.png)
+[Contexto 2](../../assets/originals/6aca68d380604e847de3c3c325796a597a1ec5901adabd339995415865e8aaae.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/aa1a03d86d42af1f4a0526053d0408109ebb32e5fbe32199ecf9bc7abbb59c66.png)
+
+```text
+Eduardo, [2026.12.21 13:18]
+[ Foto ]
+
+Rosélia, [2026.12.21 13:18]
+[ Foto ]
+
+Gilberto, [2026.12.21 13:19]
+1.53, obrigado timi
+
+YuliaChu, [2026.12.21 13:19]
+[ Foto ]
+
+Ana pimpão, [2026.12.21 13:19]
+1.5
+
+Junior, [2026.12.21 13:20]
+peguei 1.24 obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6aca68d380604e847de3c3c325796a597a1ec5901adabd339995415865e8aaae.png)
+[Contexto 2](../../assets/originals/aa1a03d86d42af1f4a0526053d0408109ebb32e5fbe32199ecf9bc7abbb59c66.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/23726c755331ccc872426ebd21e47ebc63d2804609fe23bd7ad505c60c52642a.png)
+
+```text
+Eduardo, [2026.12.21 13:18]
+[ Foto ]
+
+Rosélia, [2026.12.21 13:18]
+[ Foto ]
+
+Gilberto, [2026.12.21 13:19]
+1.53, obrigado timi
+
+YuliaChu, [2026.12.21 13:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e87250f310086d22cc3161ca655c102e7bcdcabbe50fac5231b80a7c38e14f0b.png)
+[Contexto 2](../../assets/originals/23726c755331ccc872426ebd21e47ebc63d2804609fe23bd7ad505c60c52642a.png)
+
