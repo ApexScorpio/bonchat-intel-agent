@@ -2354,3 +2354,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d6930b126e22d987b7b1834cf2cf02a11d2b0f2c90f224130f01515702bcf201.png)
 [Contexto 8](../../assets/originals/46544963abb6669bbbb8f4fe7db12a8b77b01c3b7314d290b4e378231e380c07.png)
 
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/d8dcdeb6d4bd140848add470e71d86d7c0c6d98d23d2901c68dd6844b08f5b32.png)
+
+```text
+Maria, [2026.12.20 13:41]
+Preparei com antecedência tudo para os novos membros da equipa que ainda não compraram, para comprarem o pacote de boas-vindas às 20h00.
+
+Raissa Amaral, [2026.12.20 13:42]
+[ Foto ]
+
+Raissa Amaral, [2026.12.20 13:42]
+O melhor gestor
+
+vanessa, [2026.12.20 13:42]
+como faço pra carrega os 100usd
+
+TIMI Mall — Administrador, [2026.12.20 13:51]
+Por favor, que conta de criptomoedas utilizas?
+
+Vailavai, [2026.12.20 13:57]
+A OKX é muito boa mas tb podes utilizar a Revolut entre outras
+
+João, [2026.12.20 13:58]
+[ Foto ]
+
+João, [2026.12.20 13:58]
+Também já preparei 100 USDT na conta TIMI MALL da minha família.
+
+Carlos, [2026.12.20 14:11]
+[ Foto ]
+
+Manuela, [2026.12.20 14:12]
+[ Foto ]
+
+Carlos, [2026.12.20 14:12]
+Obrigado pela ajuda da pessoa que me convidou. Também já está tudo pronto.
+
+vanessa, [2026.12.20 14:32]
+olá Okx
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46544963abb6669bbbb8f4fe7db12a8b77b01c3b7314d290b4e378231e380c07.png)
+[Contexto 2](../../assets/originals/8ec0a4407e2fd8edac7764e5b45e7b716b04e8351717cf71d91d7252f03b20d8.png)
+[Contexto 3](../../assets/originals/e75c31a93fe1b6d0a6d09f549a0afb1e2e1142911010639560964a377fa57805.png)
+[Contexto 4](../../assets/originals/43fc5b3b7e048b5f8f7dc7fe63c6eb3c0d2e4ab2d6ebff249fa53c51d3cbd28d.png)
+[Contexto 5](../../assets/originals/b5a571b9080ce7c91a722f2a3b966f3b518595e6d1f220433b918995e94941b9.png)
+[Contexto 6](../../assets/originals/83d9655aae9b8ffabdac201a4bb07a1be72e600b07aa78ee50db07a05dfe9b4f.png)
+[Contexto 7](../../assets/originals/caecf1f5559ff02a070c78bc7c642a7c2049ad004d89e03a2e6b29d505d6486d.png)
+[Contexto 8](../../assets/originals/d8dcdeb6d4bd140848add470e71d86d7c0c6d98d23d2901c68dd6844b08f5b32.png)
+
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/908c7765fd16c72d9a872cef29eb10e1f0e852c574e42da4613766b980326e5c.png)
+
+```text
+Aan . k, [2026.12.20 13:23]
+[ Foto ]
+
+Joao Carvalho, [2026.12.20 13:23]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.20 13:30]
+[ Foto ]
+
+Maria, [2026.12.20 13:41]
+[ Foto ]
+
+Maria, [2026.12.20 13:41]
+Preparei com antecedência tudo para os novos membros da equipa que ainda não compraram, para comprarem o pacote de boas-vindas às 20h00.
+
+Raissa Amaral, [2026.12.20 13:42]
+[ Foto ]
+
+Raissa Amaral, [2026.12.20 13:42]
+O melhor gestor
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d8dcdeb6d4bd140848add470e71d86d7c0c6d98d23d2901c68dd6844b08f5b32.png)
+[Contexto 2](../../assets/originals/9deab6ab7c7391eb8ba4d48983783fd012833635261f4df08516875a349424a4.png)
+[Contexto 3](../../assets/originals/d1c81ef773e7890234489fe46779821bfdd5cb525b34581d41b3f1157926ae5e.png)
+[Contexto 4](../../assets/originals/fb72b8acb7575f7feec2cf0b6451cd3b8133fd382ef2d6cb1c2cd05473e8911c.png)
+[Contexto 5](../../assets/originals/88aee905cfaa3ec32891943561f959a229738122f94d943a346d98e785867b8b.png)
+[Contexto 6](../../assets/originals/27ad4d2dc6737b30eac698fbfbb6d210c35c971995d8f6c887d1ba2c0cadb950.png)
+[Contexto 7](../../assets/originals/2d2e215116524fcca6357d84e8c5475d1c105e07f544f9c529ae50902f969277.png)
+[Contexto 8](../../assets/originals/908c7765fd16c72d9a872cef29eb10e1f0e852c574e42da4613766b980326e5c.png)
+
