@@ -3128,3 +3128,119 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/282ec8ca8486719c9434b7a33be6a42d78d7f70f3dfa35e2ae45b7726b7ef489.png)
 [Contexto 2](../../assets/originals/f3ece6830228d6155aad794133950dbf070be714a23bbdcd48c838bb7331fea7.png)
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/cb0e0b4781431b0b2c8268e9baab7483ce82d27d9697b152012f3093eb4dd025.png)
+
+```text
+Godinho, [2026.12.21 13:14]
+[ Foto ]
+
+Fernandes, [2026.12.21 13:14]
+obrigada TIMI
+
+Bethy Rika, [2026.12.21 13:14]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3ece6830228d6155aad794133950dbf070be714a23bbdcd48c838bb7331fea7.png)
+[Contexto 2](../../assets/originals/cb0e0b4781431b0b2c8268e9baab7483ce82d27d9697b152012f3093eb4dd025.png)
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/1ff1a1643f9f85eddefe733c362b65b4146df641f19701e3aa965dfe721723cd.png)
+
+```text
+Ana pimpão, [2026.12.21 13:14]
+1.53
+
+Godinho, [2026.12.21 13:14]
+[ Foto ]
+
+Fernandes, [2026.12.21 13:14]
+obrigada TIMI
+
+Bethy Rika, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/203da35a104ac988992b21f76c6391739bafbf9003155388263287051d2936a5.png)
+[Contexto 2](../../assets/originals/1ff1a1643f9f85eddefe733c362b65b4146df641f19701e3aa965dfe721723cd.png)
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/6dca99b1f56e994ec701b38b5b7c26808a20a103b12dcc02f72872be9ed8133b.png)
+
+```text
+Sérgio, [2026.12.21 13:14]
+[ Foto ]
+
+duduiguaba, [2026.12.21 13:14]
+0,54
+
+Ana pimpão, [2026.12.21 13:14]
+1.53
+
+Godinho, [2026.12.21 13:14]
+[ Foto ]
+
+Fernandes, [2026.12.21 13:14]
+obrigada TIMI
+
+Bethy Rika, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ff1a1643f9f85eddefe733c362b65b4146df641f19701e3aa965dfe721723cd.png)
+[Contexto 2](../../assets/originals/6dca99b1f56e994ec701b38b5b7c26808a20a103b12dcc02f72872be9ed8133b.png)
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/6f5ec89fecfaa802aaf2798f1fc81c5d8489ef6e906ba043bb86c33f7c340e7a.png)
+
+```text
+Sérgio, [2026.12.21 13:14]
+[ Foto ]
+
+duduiguaba, [2026.12.21 13:14]
+0,54
+
+Ana pimpão, [2026.12.21 13:14]
+1.53
+
+Godinho, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6dca99b1f56e994ec701b38b5b7c26808a20a103b12dcc02f72872be9ed8133b.png)
+[Contexto 2](../../assets/originals/6f5ec89fecfaa802aaf2798f1fc81c5d8489ef6e906ba043bb86c33f7c340e7a.png)
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/10aff3bee48521c702480bb7b0c6bb97e9b0de74056bc94869400c636cb2c479.png)
+
+```text
+Sérgio, [2026.12.21 13:14]
+[ Foto ]
+
+duduiguaba, [2026.12.21 13:14]
+0,54
+
+Ana pimpão, [2026.12.21 13:14]
+1.53
+
+Godinho, [2026.12.21 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f5ec89fecfaa802aaf2798f1fc81c5d8489ef6e906ba043bb86c33f7c340e7a.png)
+[Contexto 2](../../assets/originals/10aff3bee48521c702480bb7b0c6bb97e9b0de74056bc94869400c636cb2c479.png)
+
