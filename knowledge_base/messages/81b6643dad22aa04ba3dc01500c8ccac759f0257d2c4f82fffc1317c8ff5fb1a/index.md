@@ -13930,3 +13930,123 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/061e1b8527be6a1badf5e04cbfa29cf6f464da46c1e4a98a2d046aa2b748bc2a.png)
 [Contexto 2](../../assets/originals/d36c876ea3559114d30afa414c9e6791130556fd27ce59416f33e512e6e6df60.png)
 
+## Bloco 568
+
+[Imagem de contexto](../../assets/originals/de2b5d8235a1aa481c2ccaff78e17bac9bacbe3efabeac48daf73e663e675bc2.png)
+
+```text
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c3d827b0ab001bd6bda17aa564dd1a5a1c2a99b1fdc71fea652910eb6961d893.png)
+[Contexto 2](../../assets/originals/de2b5d8235a1aa481c2ccaff78e17bac9bacbe3efabeac48daf73e663e675bc2.png)
+
+## Bloco 569
+
+[Imagem de contexto](../../assets/originals/6ef89bd08ad9ff894d3b936ce47e874891ee8b246294abfb2de2a28ca7a1f0de.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.21 15:28]
+[ Foto ]
+
+Sant’Anna, [2026.12.21 15:29]
+👏
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de2b5d8235a1aa481c2ccaff78e17bac9bacbe3efabeac48daf73e663e675bc2.png)
+[Contexto 2](../../assets/originals/6ef89bd08ad9ff894d3b936ce47e874891ee8b246294abfb2de2a28ca7a1f0de.png)
+
+## Bloco 570
+
+[Imagem de contexto](../../assets/originals/9dbdde57ad330f00f00bbae0cfca68f4e79fa2d2e1ad789c669d30329e39ca6a.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.21 15:28]
+[ Foto ]
+
+Sant’Anna, [2026.12.21 15:29]
+👏
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ef89bd08ad9ff894d3b936ce47e874891ee8b246294abfb2de2a28ca7a1f0de.png)
+[Contexto 2](../../assets/originals/9dbdde57ad330f00f00bbae0cfca68f4e79fa2d2e1ad789c669d30329e39ca6a.png)
+
+## Bloco 571
+
+[Imagem de contexto](../../assets/originals/aa38a8fd34b7290285b7c4baf1323cecd01c5928e57efccdb00bd06694910b55.png)
+
+```text
+Aguilar, [2026.12.21 15:28]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.21 15:28]
+[ Foto ]
+
+Sant’Anna, [2026.12.21 15:29]
+👏
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9dbdde57ad330f00f00bbae0cfca68f4e79fa2d2e1ad789c669d30329e39ca6a.png)
+[Contexto 2](../../assets/originals/aa38a8fd34b7290285b7c4baf1323cecd01c5928e57efccdb00bd06694910b55.png)
+
+## Bloco 572
+
+[Imagem de contexto](../../assets/originals/8e4d943050b31a1c98f979b0e2c8cf964a8a60129bc7e61e0ad00aa614588f5f.png)
+
+```text
+Aguilar, [2026.12.21 15:28]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.21 15:28]
+[ Foto ]
+
+Sant’Anna, [2026.12.21 15:29]
+👏
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e7bbd74c1e801c913c8a090a5a1125fa8be31bcc84e1a6419d843c3a5940caf.png)
+[Contexto 2](../../assets/originals/8e4d943050b31a1c98f979b0e2c8cf964a8a60129bc7e61e0ad00aa614588f5f.png)
+
+## Bloco 573
+
+[Imagem de contexto](../../assets/originals/07e67aad879668d17532b59586ef74cb3ac0f541b7a53c95d76e0524b945e6b7.png)
+
+```text
+Anibel, [2026.12.21 15:22]
+👏👏
+
+Aguilar, [2026.12.21 15:28]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.21 15:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8e4d943050b31a1c98f979b0e2c8cf964a8a60129bc7e61e0ad00aa614588f5f.png)
+[Contexto 2](../../assets/originals/07e67aad879668d17532b59586ef74cb3ac0f541b7a53c95d76e0524b945e6b7.png)
+
