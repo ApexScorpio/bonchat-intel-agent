@@ -1,0 +1,98 @@
+{
+  "raw_text": "Infante, [2026.12.21 11:41]\r\nÉ só nesse horário ou podem comprar a qualquer hora?\r\n\r\nVictor De Avila, [2026.12.21 11:41]\r\n[ Foto ]\r\n\r\nMiGo, [2026.12.21 11:44]\r\n[ Foto ]",
+  "raw_sha256": "6f7b596f90b684fae653086fc6764c841fbfa67d81bafa546440cd8855645c04",
+  "native_headers": [
+    {
+      "author": "Infante",
+      "date": "2026-12-21",
+      "time": "11:41",
+      "offset": 0
+    },
+    {
+      "author": "Victor De Avila",
+      "date": "2026-12-21",
+      "time": "11:41",
+      "offset": 85
+    },
+    {
+      "author": "MiGo",
+      "date": "2026-12-21",
+      "time": "11:44",
+      "offset": 134
+    }
+  ],
+  "copy_method": "ctrl_c",
+  "copy_menu_context": "native_shortcut",
+  "copy_shortcut_elapsed_seconds": 0.30974950012750924,
+  "shortcut_headers": 3,
+  "shortcut_sequence": 206931,
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-21T11:45:06.042760",
+  "clipboard_owner_pid": 55496,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "begin_elapsed_seconds": 2.303996700095013,
+      "frame_hash": "ec6925534c1b959079be972db0bb746dd3d7e58c21d5f878516d2ca3714809b6"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 2,
+      "wheel_step": 600,
+      "wheel_cap": 600,
+      "advance_elapsed_seconds": 4.652250200044364,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "09cdb4a04ff5e7dccf0f0ad2f982f4233c3f49207f45f3776ce07c67a4efd101",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 8.260083500063047,
+  "elapsed_seconds": 17.195969799999148,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "8739866cb8d07c4483a8d003a74ae5cfd5b3140310d9fc0640dbcd5a293bfb14",
+    "after_sha256": "8739866cb8d07c4483a8d003a74ae5cfd5b3140310d9fc0640dbcd5a293bfb14"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "ec6925534c1b959079be972db0bb746dd3d7e58c21d5f878516d2ca3714809b6",
+      "original_sha256": "b3478c9448f84d572ca7092af44522e6949f84b4060b9c35a4a75d2ec359e0f6"
+    },
+    {
+      "frame_hash": "09cdb4a04ff5e7dccf0f0ad2f982f4233c3f49207f45f3776ce07c67a4efd101",
+      "original_sha256": "695921e9e176c507de258311d4a332bc3769fcd4d432cc05bf07618a65455516"
+    }
+  ],
+  "frame_hash": "09cdb4a04ff5e7dccf0f0ad2f982f4233c3f49207f45f3776ce07c67a4efd101",
+  "original_sha256": "695921e9e176c507de258311d4a332bc3769fcd4d432cc05bf07618a65455516",
+  "scan_key": "f1d5392fd0d93c250976860a192ec51d516cb28e4a37a5de8bd4dc0b4d072d48",
+  "block_id": "b23f29c8e1e8e1a1490fdf40ff24d7a3d619f412a7ce76dcb6015ff03e92c06f",
+  "context_images": [
+    {
+      "frame_hash": "ec6925534c1b959079be972db0bb746dd3d7e58c21d5f878516d2ca3714809b6",
+      "original_sha256": "b3478c9448f84d572ca7092af44522e6949f84b4060b9c35a4a75d2ec359e0f6",
+      "image": "knowledge_base/assets/originals/b3478c9448f84d572ca7092af44522e6949f84b4060b9c35a4a75d2ec359e0f6.png"
+    },
+    {
+      "frame_hash": "09cdb4a04ff5e7dccf0f0ad2f982f4233c3f49207f45f3776ce07c67a4efd101",
+      "original_sha256": "695921e9e176c507de258311d4a332bc3769fcd4d432cc05bf07618a65455516",
+      "image": "knowledge_base/assets/originals/695921e9e176c507de258311d4a332bc3769fcd4d432cc05bf07618a65455516.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/695921e9e176c507de258311d4a332bc3769fcd4d432cc05bf07618a65455516.png",
+  "context_image_kind": "conversation_screenshot"
+}
