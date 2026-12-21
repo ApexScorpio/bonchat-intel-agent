@@ -7005,3 +7005,55 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fc1cc99fda1edb1683fd2f381b59fc40797aa38f67c25498ad2b78c4db068faa.png)
 [Contexto 8](../../assets/originals/eacaab87751d7a67f0375e8ca26d14fd2f512af9189ae263a808b243505edc2a.png)
 
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/ccc29f798c4919af14374850a5de9912f65ab09079d98a261b67b983eafa4ad6.png)
+
+```text
+Cozari, [2026.12.20 14:24]
+Hoje, ao participarem comigo na experiência de test drive TIMI, eu já recebi a recompensa. Vocês também podem participar nesta atividade de experiência; basta convidarem 3 amigos para completarem a primeira experiência de test drive e podem receber uma recompensa de 50 USDT. Se estiverem interessados, posso ajudar-vos a saber como submeter a candidatura.
+
+TIMI, [2026.12.20 14:24]
+[ Foto ]
+
+TIMI, [2026.12.20 14:24]
+[ Vídeo ]
+
+TIMI, [2026.12.20 14:24]
+[ Vídeo ]
+
+TIMI, [2026.12.20 14:24]
+🚀🚀🚀Convidamos todos os parceiros a visitar, aprender e trocar ideias no Centro de Experiência TIMI. No local, podem conhecer a equipa e as regras de participação; os parceiros que reúnam as condições da atividade têm ainda a oportunidade de participar na atividade de abrir envelopes e ganhar dinheiro em espécie. Convidamos também todos a trazer amigos interessados para conhecer e experimentar juntos!
+
+Luisa, [2026.12.20 14:47]
+ola boa tarde
+
+mary, [2026.12.20 14:50]
+Olá, boa tarde.
+
+MarianA, [2026.12.20 14:52]
+[ Foto ]
+
+MarianA, [2026.12.20 14:53]
+Carreguei 100 USDT na conta TIMI MALL da minha família. Às 20h00 também vou comprar o pacote de boas-vindas para eles.
+
+Rutinha, [2026.12.20 15:02]
+Boa tarde
+
+Arlete, [2026.12.20 15:02]
+Boa Tarde
+
+TIMI, [2026.12.20 15:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eacaab87751d7a67f0375e8ca26d14fd2f512af9189ae263a808b243505edc2a.png)
+[Contexto 2](../../assets/originals/2ea2f3e9f2440d9470bae10220566244b26b6b49376aa8ae2dff770f0b48191c.png)
+[Contexto 3](../../assets/originals/6aec8118e993662a39ab2bb8a6e75e22a03dfb5736a8b6ecce0de92ae1717b3e.png)
+[Contexto 4](../../assets/originals/6f3a8180e9e65bb730b35bb0fd6a7bdeee66c783fdae5a473cd9d65ac17bad8b.png)
+[Contexto 5](../../assets/originals/dfb90253e5ff821114bf47f27196c4878eebfe45a981691e65b5e5fd62d36027.png)
+[Contexto 6](../../assets/originals/1d43f3330998c1ffabdd7c6adcec815f17d06c41117f134dd9f6d4080b70ba9d.png)
+[Contexto 7](../../assets/originals/776e69373285ee694c8abcc2c27e0461e69c05e640fa6ed81b5cd10f0544c52f.png)
+[Contexto 8](../../assets/originals/ccc29f798c4919af14374850a5de9912f65ab09079d98a261b67b983eafa4ad6.png)
+
