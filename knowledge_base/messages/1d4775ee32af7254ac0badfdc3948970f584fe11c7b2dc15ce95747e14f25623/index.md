@@ -7352,3 +7352,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/759ad25de22bf6093e3a31d8060f821aa0ca8627125d8c15862c81194b05ec3d.png)
 [Contexto 8](../../assets/originals/0810e2d200aa9d51b8d754bdbd93b2d486880b2fbd0d395cc50089b1d1ac4a2d.png)
 
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/a4718a55b8b8bab9a40779414f90791b602121ccb568f865967c5025e820b130.png)
+
+```text
+Ilto, [2026.12.20 13:35]
+[ Foto ]
+
+Ilto, [2026.12.20 13:35]
+[ Foto ]
+
+Ilto, [2026.12.20 13:35]
+[ Foto ]
+
+Ilto, [2026.12.20 13:35]
+[ Foto ]
+
+Ilto, [2026.12.20 13:35]
+[ Foto ]
+
+Aline, [2026.12.20 13:38]
+👏👏👏👏👏👏🍀🙌
+
+Aline, [2026.12.20 13:39]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/262df9ce193f652aca0badfdea870297d12bf8c7e271e27a9b38ec5b797f3c82.png)
+[Contexto 2](../../assets/originals/1a8a5e94c769846724a3bfe72f77d16ff31df3f63fdcb125dcda2aff5d2eeb4c.png)
+[Contexto 3](../../assets/originals/1db422c047f5bf156aee3374cc4fb2b2b76ee3e4fd5baa18c989e8848561bbe7.png)
+[Contexto 4](../../assets/originals/1ce43a57c1bbea90f2a13d9cdd32b7a2e57eff39e1a9478566dc17e64e06bdb2.png)
+[Contexto 5](../../assets/originals/78ff0bd752c75d3c662e0209d6f190237db575ca0cc9d4fce8380210e01c2b6f.png)
+[Contexto 6](../../assets/originals/d7a419c6fdb8f098b2ea61d7c1c279f0043d2b2d3067c84d4a0829faaabc084d.png)
+[Contexto 7](../../assets/originals/21d5ca867285fe139317120cd1115c50f0cc572d26c6bec58a22f4f787953a12.png)
+[Contexto 8](../../assets/originals/a4718a55b8b8bab9a40779414f90791b602121ccb568f865967c5025e820b130.png)
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/0f85d5f3e612763cdac055f7e3655ec79a8617fecaa8d5ebf286dc777cae3f77.png)
+
+```text
+TIMI, [2026.12.20 13:21]
+👏👏👏Em apenas 5 meses, convidou diretamente 8 parceiros, mas a equipa cresceu até quase 270 pessoas! Como é que ele conseguiu?
+
+🚀🚀🚀O que realmente vale a pena aprender não é apenas o crescimento do número de membros da equipa, mas sim a sua forma de pensar e os métodos que utiliza para ajudar os parceiros a crescer.
+
+🔥🔥🔥Esperamos que todos vejam com atenção esta partilha; talvez encontrem nela uma direção de desenvolvimento de equipa adequada para vocês!
+
+TIMI, [2026.12.20 13:28]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:28]
+🔔A escolha de uma pessoa pode tornar-se o ponto de partida para o crescimento de uma equipa?
+
+🔥Desde o primeiro passo, passando pela definição de objetivos de longo prazo, até ao desenvolvimento profissional em diferentes fases, este parceiro partilhou as suas experiências e reflexões.
+
+📌Sugerimos que vejam este vídeo com paciência; acreditamos que as experiências partilhadas vos poderão trazer novas inspirações e ajudar-vos a planear o futuro com mais clareza!
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.20 13:30]
+[ Foto ]
+
+Ilto, [2026.12.20 13:33]
+Olá  equipa TIMI
+
+Ilto, [2026.12.20 13:34]
+Foi realizado mais uma reunião  com sucesso da equipa TIMI de Sintra
+
+Ilto, [2026.12.20 13:34]
+obrigado a todos os parceiros
+
+Ilto, [2026.12.20 13:35]
+[ Foto ]
+
+Ilto, [2026.12.20 13:35]
+[ Foto ]
+
+Ilto, [2026.12.20 13:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4718a55b8b8bab9a40779414f90791b602121ccb568f865967c5025e820b130.png)
+[Contexto 2](../../assets/originals/9a9a0ec06c866fad1015eba6ea2ee468e2b2e2bb27383149e099348c18096817.png)
+[Contexto 3](../../assets/originals/2c9669bb75c5c5b6973b0e1196bec1e59322e91a456d3e3090555abf62ab0cd0.png)
+[Contexto 4](../../assets/originals/09d37e87cc1b50f9307b06c3228f9d2933e341857d3ec6509a479115a94838f0.png)
+[Contexto 5](../../assets/originals/935cb3061d8dab4742338fed1c188d1abc007523e56f3496fb8741b8424ec0be.png)
+[Contexto 6](../../assets/originals/b0be3dd5d37e49760bcae6eb5dfc3c92380b1ff8b70083a2a8c7a91aa762f961.png)
+[Contexto 7](../../assets/originals/4e3453bd7d129c1c62cd7ea3a65a0089a7d83faf0168f2ed066f47053579c0b6.png)
+[Contexto 8](../../assets/originals/87d11fe41bfd1b89df4c9900c13c0a4c86f8a86e010fc89c4773adc4591f84ab.png)
+[Contexto 9](../../assets/originals/0f85d5f3e612763cdac055f7e3655ec79a8617fecaa8d5ebf286dc777cae3f77.png)
+
