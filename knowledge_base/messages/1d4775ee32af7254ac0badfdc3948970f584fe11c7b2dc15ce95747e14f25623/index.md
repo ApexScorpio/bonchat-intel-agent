@@ -9074,3 +9074,51 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5cb3e5429280f9374f15d22232195ee95ce0ad73d9dfde8b1e03ed85dfbf8548.png)
 [Contexto 8](../../assets/originals/ccadfa58eca01e2f55ed3a14612e12791ada4ebd97a3383d22dce88ca7d3f194.png)
 
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/abb6c767b449863d88b70e2511541bafcbdc9de736c71bb98bc7e8ecb084036a.png)
+
+```text
+TIMI, [2026.12.20 10:22]
+[ Foto ]
+
+TIMI, [2026.12.20 10:22]
+⏳ Contagem decrescente da campanha de benefícios: restam 14 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Tiago, [2026.12.20 10:32]
+[ Foto ]
+
+Tiago, [2026.12.20 10:32]
+[ Foto ]
+
+Carlos, [2026.12.20 10:32]
+Hoje é o último dia da campanha, vou agarrar a oportunidade.
+
+Tiago, [2026.12.20 10:33]
+Consegui convidar o meu amigo para se juntar ao TIMI como parceiro. Ele tem o dispositivo T4, gera rendimentos no TIMI e ainda recebeu o benefício de 5 dias de rendimentos do dispositivo T5.
+
+Silvia Marjineanu, [2026.12.20 10:34]
+[ Foto ]
+
+Tiago, [2026.12.20 10:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c98df988c51c93f393f6f006d439b6c7bf4a778f1a551459c9455a2bbd47a20.png)
+[Contexto 2](../../assets/originals/2829f3dc4419e373adb545853f57f1abbe072352842595a532d9718c0b3d213b.png)
+[Contexto 3](../../assets/originals/78b597f4fe6b4e05046ac9907764c8f1733bdf3257d898147664e1d9ea790ee0.png)
+[Contexto 4](../../assets/originals/599b64447b60d9b07b01f6a7cfe99afff9c62cebc65bf251dfb8e31164407bf8.png)
+[Contexto 5](../../assets/originals/1f28136cf918d2695aa562baca6e7bc7c1bf71a2eb464c2f95639719e5d073fb.png)
+[Contexto 6](../../assets/originals/bdf3aeeaa13cf1878750fcbc3f25a3e1843817d6f8adcd4d8cc1341bb8860aab.png)
+[Contexto 7](../../assets/originals/b6c244c2332a58055b863a39398f99a0d5982de61eb750564ad14802e06ce9eb.png)
+[Contexto 8](../../assets/originals/abb6c767b449863d88b70e2511541bafcbdc9de736c71bb98bc7e8ecb084036a.png)
+
