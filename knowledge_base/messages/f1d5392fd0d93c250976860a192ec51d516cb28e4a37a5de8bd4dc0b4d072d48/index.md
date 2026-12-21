@@ -2894,3 +2894,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/14f2a17c1a3a52799a0bd2f60a6d3293568aa0071662f80e1fae2fc1fcf4d168.png)
 [Contexto 8](../../assets/originals/511b5d4677181c1bc2fdd9e60bde081fd61c28912345211074cfee9d3156c7a7.png)
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/60ef068d0c1f41b5e5f4204abc97a617536b757facbbbf087337522b11260804.png)
+
+```text
+Cátia, [2026.12.20 12:07]
+[ Foto ]
+
+António, [2026.12.20 12:08]
+[ Foto ]
+
+Ismael Monteiro, [2026.12.20 12:09]
+[ Foto ]
+
+Sandra, [2026.12.20 12:09]
+[ Foto ]
+
+Daniela Quintino, [2026.12.20 12:09]
+quem comprou os sapatos de ciclismo consegue comprar este pacote de boas vindas?
+
+Sandra, [2026.12.20 12:09]
+[ Foto ]
+
+Sandra, [2026.12.20 12:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65c19ca61ad38d241900283a9ccc0a2dcbdee2690c31964ef95e8f04aa5e6a07.png)
+[Contexto 2](../../assets/originals/1f74169a67dfb13e3585ee140c2dc0e1d0e3b56c77708662ca93d24856906da6.png)
+[Contexto 3](../../assets/originals/923fb9012e7abe845bf5fd35fec8590022a26199e38c067a142c49fff6365fac.png)
+[Contexto 4](../../assets/originals/aa95b737febfa8b92fcbd678581fa7a2bb64bea522f770fbd75d7af6e28e8494.png)
+[Contexto 5](../../assets/originals/44e8c2bf29ba881243145539a7c8b7b106fdf1cd078b32a4ebee9be12ead7bfa.png)
+[Contexto 6](../../assets/originals/96ba5f31b7893de7b4ec02af5c8639d114cd47b5228754b4a37d3d54702c0919.png)
+[Contexto 7](../../assets/originals/b885b9b8e98c09f707e84746bbee4b236b8afc229286585ee864508a72f95c1c.png)
+[Contexto 8](../../assets/originals/60ef068d0c1f41b5e5f4204abc97a617536b757facbbbf087337522b11260804.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/cdc7c312a5f41e77dcb53b105fc2191b9e4846993d88c684c8cb94750136a37e.png)
+
+```text
+Inês, [2026.12.20 12:04]
+[ Foto ]
+
+Tasiano, [2026.12.20 12:06]
+[ Foto ]
+
+Sandra, [2026.12.20 12:06]
+[ Foto ]
+
+Cátia, [2026.12.20 12:07]
+[ Foto ]
+
+António, [2026.12.20 12:08]
+[ Foto ]
+
+Ismael Monteiro, [2026.12.20 12:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/60ef068d0c1f41b5e5f4204abc97a617536b757facbbbf087337522b11260804.png)
+[Contexto 2](../../assets/originals/d2ac0e83ecf765c2b14e1e5279a9cca9304b4ea0abbd9ed5cd001414c0c4a21b.png)
+[Contexto 3](../../assets/originals/f9243e9cdd813ee139916b55c0da20bb9c17cc51b324851b9a2c97caa8d85136.png)
+[Contexto 4](../../assets/originals/9a7dd0f6df00b2cc310bbf62bf9b6218a8233394bf4782d3607ff6eb96a47467.png)
+[Contexto 5](../../assets/originals/348903489edf9a440c7c939460994290a8944a6a2a4edb21965c9a3ca46c8242.png)
+[Contexto 6](../../assets/originals/eb5be805866df09f4dff5efa919cdc46d7e27ecf2ea3f1c90f79c6877a2d687a.png)
+[Contexto 7](../../assets/originals/6097cdfc7572623ea3fe64e7a1b8a89757ce34243e5631e239bda34799ecb3c4.png)
+[Contexto 8](../../assets/originals/cdc7c312a5f41e77dcb53b105fc2191b9e4846993d88c684c8cb94750136a37e.png)
+
