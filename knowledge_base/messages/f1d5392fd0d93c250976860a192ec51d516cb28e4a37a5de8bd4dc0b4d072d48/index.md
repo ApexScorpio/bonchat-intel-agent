@@ -1207,3 +1207,47 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0493cd1957d3409dd5b94b7dff50c9b59d1c598f1e7aabf7ef80f7f5f350f762.png)
 [Contexto 8](../../assets/originals/0f28c7af653c9c8d6c215027ff7e868dc3b2973c49faf16ad789d8da318579ac.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/b88ff9e95f160e3dd5501439a9dd31a78a234a6bb57dc92a18ed264b357cde3e.png)
+
+```text
+Anaísa Diogo, [2026.12.20 20:30]
+Coloquei a mesma palavra passe que uso na TIMi e já deu 🙏🏽
+
+Anaísa Diogo, [2026.12.20 20:30]
+[ Foto ]
+
+Anaísa Diogo, [2026.12.20 20:30]
+[ Foto ]
+
+Vailavai, [2026.12.20 20:30]
+Mas ja conseguiu? Ainda tem tempo
+
+Aires, [2026.12.20 20:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 20:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 20:30]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e95% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Aires, [2026.12.20 20:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4dfc9893bd85eafd1a44fee9f361dc21790276200570af1227fc1ce4cceb9352.png)
+[Contexto 2](../../assets/originals/fda1357d2540b84e90618b20c35f70c30a7499393979c47282ef27faf57e2393.png)
+[Contexto 3](../../assets/originals/694afb244549f5de85e8898dcb1761574fd7cfb180d23d69722a631309930e6d.png)
+[Contexto 4](../../assets/originals/37f856f94f1e2bc25890c0ec28494b687b400fc70508c517f67a8037d44ddc9f.png)
+[Contexto 5](../../assets/originals/2cd85116513a011356a977d93939a8108c4040d9477e345adafd96a338dfcd66.png)
+[Contexto 6](../../assets/originals/59fb31a8b2eb53aa3680585f4eef34f48a62a29bc6293808b6927651bc57b3bf.png)
+[Contexto 7](../../assets/originals/9fc01ee51bf4febba27dad9bfe506f3ccfb2cb0468ff21243c58797d6ed1d7ef.png)
+[Contexto 8](../../assets/originals/b88ff9e95f160e3dd5501439a9dd31a78a234a6bb57dc92a18ed264b357cde3e.png)
+
