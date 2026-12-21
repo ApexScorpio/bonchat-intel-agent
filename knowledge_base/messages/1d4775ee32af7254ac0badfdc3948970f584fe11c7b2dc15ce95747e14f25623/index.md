@@ -8675,3 +8675,85 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/272144707ccd481be94d74d68ad57b00e2e6e53a903a22b4084e5c7980a5b0a2.png)
 [Contexto 9](../../assets/originals/c34f22282ae7fb5e8c116388c42c4d169fb426302c7de36bc04aa6d150b150f2.png)
 
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/f99cf2a90678907146f6e87f0207f04566affb878e336f764cb3d4aa6e1136f9.png)
+
+```text
+Jesselainy Quaresma, [2026.12.20 11:13]
+[ Foto ]
+
+TIMI, [2026.12.20 11:13]
+[ Foto ]
+
+TIMI, [2026.12.20 11:13]
+[ Foto ]
+
+TIMI, [2026.12.20 11:13]
+🎉🎉🎉Os encontros presenciais não só promovem o intercâmbio de experiências, como também reforçam a confiança e a coesão da equipa, ajudando os parceiros a crescer em conjunto.
+
+Incentivamos todos os parceiros a organizar ativamente este tipo de atividades de intercâmbio presenciais, começando por pequenos encontros, partilhando experiências, ouvindo uns aos outros e progredindo em conjunto. Que cada encontro seja um novo ponto de partida para o crescimento da equipa!
+
+Andrea Bispo, [2026.12.20 11:13]
+👍👏👏👏🙏
+
+Jesselainy Quaresma, [2026.12.20 11:13]
+[ Foto ]
+
+Andrea Bispo, [2026.12.20 11:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c34f22282ae7fb5e8c116388c42c4d169fb426302c7de36bc04aa6d150b150f2.png)
+[Contexto 2](../../assets/originals/2467dc544b4ed71c88e161c4dd29ffb92e3ceb9c809165db02e13ab86f2277d9.png)
+[Contexto 3](../../assets/originals/5f3ea50060642320fb8de11ba1492f61b8c677c9926d0bb31fa0deae1aaf377b.png)
+[Contexto 4](../../assets/originals/b4da22fa2eafa792c3643433c506b65ef9dc282a720be8496ee101fce76f5318.png)
+[Contexto 5](../../assets/originals/7ecaeb1a11e0baedc5d6c7af45ae6de17fa1e4056fa10df47da4d7ee3cde6a87.png)
+[Contexto 6](../../assets/originals/13299aab7f99a7cb269aec5ed37a1761347032b3b6f1875e442d45a686cc4d97.png)
+[Contexto 7](../../assets/originals/fe2eec0245494a932e14c488b39ca3db65eeb2c8a05db378775359df91d718dc.png)
+[Contexto 8](../../assets/originals/f99cf2a90678907146f6e87f0207f04566affb878e336f764cb3d4aa6e1136f9.png)
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/fe02dae184324e6ff8182b54d5a088fef1c9f8fea8dd3a75640682dc805d66c6.png)
+
+```text
+Sílvia Diogo, [2026.12.20 11:05]
+[ Foto ]
+
+Andrea Bispo, [2026.12.20 11:11]
+Bom dia linda !.
+🙏
+Poi's..🤔🤗
+
+Carlos Brandão, [2026.12.20 11:11]
+Bom diaa a todos, ótimo domingo
+
+Carlos Brandão, [2026.12.20 11:12]
+[ Foto ]
+
+Carlos Brandão, [2026.12.20 11:12]
+[ Foto ]
+
+Jesselainy Quaresma, [2026.12.20 11:13]
+[ Foto ]
+
+TIMI, [2026.12.20 11:13]
+[ Foto ]
+
+TIMI, [2026.12.20 11:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f99cf2a90678907146f6e87f0207f04566affb878e336f764cb3d4aa6e1136f9.png)
+[Contexto 2](../../assets/originals/5953ec40f40bb6f96d84b5147ad97b3acbe2f0bbbc84a74cfea8c2623191def2.png)
+[Contexto 3](../../assets/originals/048e682e749eb997310e40de87df71369cad678793ce2c1b1b24b0eaa2fe4d2e.png)
+[Contexto 4](../../assets/originals/fefc8a16a2982e129440e2603d9ed1eebad795419db91edb58243192cdbd8cb5.png)
+[Contexto 5](../../assets/originals/c9ed07343d687369079487a54f1e59c30a97f9b56d369b97f45a9ef080f45521.png)
+[Contexto 6](../../assets/originals/13d4ba7ed6744f799da935f52640c99e4480c4a541327a37cd54bd3df6b614eb.png)
+[Contexto 7](../../assets/originals/020f33c3982fe29278070354adeecc7e9afe2cac457db97dd2d165921e912a6c.png)
+[Contexto 8](../../assets/originals/85510fb95cf13250dd5590b491cfb6bea1bf52f9c4e9b3ab6a65654fc6ed2232.png)
+[Contexto 9](../../assets/originals/fe02dae184324e6ff8182b54d5a088fef1c9f8fea8dd3a75640682dc805d66c6.png)
+
