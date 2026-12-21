@@ -22005,3 +22005,184 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/e5ef742b8ac49fd13e5af586acb07f6917af71724fcef17eaced6f74b0aa6abf.png)
 [Contexto 2](../../assets/originals/bd917f2c6563acc837c57e6181fb816496739cfc25edbeeb42778dabe230b7bf.png)
 
+## Bloco 861
+
+[Imagem de contexto](../../assets/originals/5f394dc2f3f363a8d262912917de50ff205a44bf580c350ac02495a8d00c1362.png)
+
+```text
+Levi, [2026.12.21 13:12]
+OK
+
+RICKI PIRI, [2026.12.21 13:12]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+Rita, [2026.12.21 13:12]
+ok
+
+Sergio Santos, [2026.12.21 13:12]
+ok
+
+RenanSilva, [2026.12.21 13:13]
+ok
+
+Lorenzo, [2026.12.21 13:13]
+ok
+
+Inês, [2026.12.21 13:13]
+ok
+
+nunes, [2026.12.21 13:13]
+Ok
+
+Diogo, [2026.12.21 13:13]
+ok
+
+Yolanda, [2026.12.21 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd917f2c6563acc837c57e6181fb816496739cfc25edbeeb42778dabe230b7bf.png)
+[Contexto 2](../../assets/originals/5f394dc2f3f363a8d262912917de50ff205a44bf580c350ac02495a8d00c1362.png)
+
+## Bloco 862
+
+[Imagem de contexto](../../assets/originals/fb1cd8c453111ca35bfeeab26f00bef0869bf25d89ba0cee6af653102c039b7e.png)
+
+```text
+Simoes1974, [2026.12.21 13:12]
+ok
+
+vanessa, [2026.12.21 13:12]
+ok
+
+lucila dos satos, [2026.12.21 13:12]
+Sim
+
+Ediney007, [2026.12.21 13:12]
+sim
+
+Levi, [2026.12.21 13:12]
+OK
+
+RICKI PIRI, [2026.12.21 13:12]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+Rita, [2026.12.21 13:12]
+ok
+
+Sergio Santos, [2026.12.21 13:12]
+ok
+
+RenanSilva, [2026.12.21 13:13]
+ok
+
+Lorenzo, [2026.12.21 13:13]
+ok
+
+Inês, [2026.12.21 13:13]
+ok
+
+nunes, [2026.12.21 13:13]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/211811dc0055012fd8aa6c72b82b4d89921ec8f54b4c058046b46cc59a16278e.png)
+[Contexto 2](../../assets/originals/fb1cd8c453111ca35bfeeab26f00bef0869bf25d89ba0cee6af653102c039b7e.png)
+
+## Bloco 863
+
+[Imagem de contexto](../../assets/originals/003b99ed3816e08dc85492b1235d80bc0793dba2cd8a4acb4f36601af9b299ea.png)
+
+```text
+janaina silvino, [2026.12.21 13:12]
+Ok
+
+rosi, [2026.12.21 13:12]
+ótimo
+
+herrera, [2026.12.21 13:12]
+ok
+
+Iolanda V., [2026.12.21 13:12]
+obrigada
+
+Simoes1974, [2026.12.21 13:12]
+ok
+
+vanessa, [2026.12.21 13:12]
+ok
+
+lucila dos satos, [2026.12.21 13:12]
+Sim
+
+Ediney007, [2026.12.21 13:12]
+sim
+
+Levi, [2026.12.21 13:12]
+OK
+
+RICKI PIRI, [2026.12.21 13:12]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+Rita, [2026.12.21 13:12]
+ok
+
+Sergio Santos, [2026.12.21 13:12]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fb1cd8c453111ca35bfeeab26f00bef0869bf25d89ba0cee6af653102c039b7e.png)
+[Contexto 2](../../assets/originals/003b99ed3816e08dc85492b1235d80bc0793dba2cd8a4acb4f36601af9b299ea.png)
+
+## Bloco 864
+
+[Imagem de contexto](../../assets/originals/ae6d16a317b10baeb90fc6bcedf9b97702b9d0f62e8d20549d6f70445b49b0d7.png)
+
+```text
+larissa, [2026.12.21 13:12]
+ok
+
+nikolly, [2026.12.21 13:12]
+ok
+
+Marilda, [2026.12.21 13:12]
+certo
+
+Andreia B., [2026.12.21 13:12]
+certo
+
+janaina silvino, [2026.12.21 13:12]
+Ok
+
+rosi, [2026.12.21 13:12]
+ótimo
+
+herrera, [2026.12.21 13:12]
+ok
+
+Iolanda V., [2026.12.21 13:12]
+obrigada
+
+Simoes1974, [2026.12.21 13:12]
+ok
+
+vanessa, [2026.12.21 13:12]
+ok
+
+lucila dos satos, [2026.12.21 13:12]
+Sim
+
+Ediney007, [2026.12.21 13:12]
+sim
+
+Levi, [2026.12.21 13:12]
+OK
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/003b99ed3816e08dc85492b1235d80bc0793dba2cd8a4acb4f36601af9b299ea.png)
+[Contexto 2](../../assets/originals/ae6d16a317b10baeb90fc6bcedf9b97702b9d0f62e8d20549d6f70445b49b0d7.png)
+
