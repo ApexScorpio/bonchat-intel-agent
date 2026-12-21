@@ -13792,3 +13792,141 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/3e091dfa5cd6b1879fabd065704c55de99f09af4d8851a83dcadae3dc295d28c.png)
 [Contexto 2](../../assets/originals/51f25f85af787e5604b9584e2ef8d001910e7b4faae945ef920f7d280a12df06.png)
 
+## Bloco 562
+
+[Imagem de contexto](../../assets/originals/8b50943e981c338bccec179471ee366dad6b539acd75948edbc9767a64b24a32.png)
+
+```text
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Vídeo ]
+
+TIMI, [2026.12.21 15:30]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+arycm, [2026.12.21 15:33]
+Olehhh 💫🥳
+
+gela, [2026.12.21 15:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51f25f85af787e5604b9584e2ef8d001910e7b4faae945ef920f7d280a12df06.png)
+[Contexto 2](../../assets/originals/8b50943e981c338bccec179471ee366dad6b539acd75948edbc9767a64b24a32.png)
+
+## Bloco 563
+
+[Imagem de contexto](../../assets/originals/3094c2833fe0944bfc102160a65ed5a9335e15c9707f4a4652b728ec837dd97f.png)
+
+```text
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Vídeo ]
+
+TIMI, [2026.12.21 15:30]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8b50943e981c338bccec179471ee366dad6b539acd75948edbc9767a64b24a32.png)
+[Contexto 2](../../assets/originals/3094c2833fe0944bfc102160a65ed5a9335e15c9707f4a4652b728ec837dd97f.png)
+
+## Bloco 564
+
+[Imagem de contexto](../../assets/originals/acd97257e45fbcfb4e818a146f1d0f902cee042c4cb74b79d7b60cd7de2d05df.png)
+
+```text
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Vídeo ]
+
+TIMI, [2026.12.21 15:30]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b854a7022eed44fb52922b484d0458b0d86e3013f37fda8cdccf467f8f62306.png)
+[Contexto 2](../../assets/originals/acd97257e45fbcfb4e818a146f1d0f902cee042c4cb74b79d7b60cd7de2d05df.png)
+
+## Bloco 565
+
+[Imagem de contexto](../../assets/originals/e62694446fb7f5421ca83aa3812b4bd1ecd3cc7aef7f70880887b5220f8cfc6d.png)
+
+```text
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/acd97257e45fbcfb4e818a146f1d0f902cee042c4cb74b79d7b60cd7de2d05df.png)
+[Contexto 2](../../assets/originals/e62694446fb7f5421ca83aa3812b4bd1ecd3cc7aef7f70880887b5220f8cfc6d.png)
+
+## Bloco 566
+
+[Imagem de contexto](../../assets/originals/bdaf793487ab23529782e571362d49df481f4eae84b4f39b87b75964dd014fe0.png)
+
+```text
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9c4fa37a7407a5cf283359398f36cd657f7af00bb3bde5a11ac6d5dd0bf58957.png)
+[Contexto 2](../../assets/originals/bdaf793487ab23529782e571362d49df481f4eae84b4f39b87b75964dd014fe0.png)
+
+## Bloco 567
+
+[Imagem de contexto](../../assets/originals/d36c876ea3559114d30afa414c9e6791130556fd27ce59416f33e512e6e6df60.png)
+
+```text
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/061e1b8527be6a1badf5e04cbfa29cf6f464da46c1e4a98a2d046aa2b748bc2a.png)
+[Contexto 2](../../assets/originals/d36c876ea3559114d30afa414c9e6791130556fd27ce59416f33e512e6e6df60.png)
+

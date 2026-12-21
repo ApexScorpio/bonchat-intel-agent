@@ -1,0 +1,99 @@
+{
+  "raw_text": "TIMI, [2026.12.21 15:30]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.21 15:30]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.21 15:30]\r\n🎉 Boa notícia! Boa notícia!\r\n\r\nAs novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!\r\n\r\nA chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.\r\n\r\nEsperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.",
+  "raw_sha256": "2527ac19f97ad1d54cd3944163f667d63316538208fe329d607906367f222517",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-21",
+      "time": "15:30",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-21",
+      "time": "15:30",
+      "offset": 38
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-21",
+      "time": "15:30",
+      "offset": 77
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    602,
+    689
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T19:34:48.601537",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.3177624000236392,
+      "frame_hash": "2874e8a9945d3914aacd751f3d2b8a6f64a5536be8392e369425d9972727f686"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 3,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 1.93432220001705,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "7cfa4c238a9e4a95fddefc9ac9f6bfacee8cd7d96e4744eb84eba408a09e11d4",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.0146197001449764,
+  "elapsed_seconds": 7.0352690001018345,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "6ca9c895dd08b46dad52b577b187b02af515364bf20539f3b3249f921fcc48f2",
+    "after_sha256": "6ca9c895dd08b46dad52b577b187b02af515364bf20539f3b3249f921fcc48f2"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "2874e8a9945d3914aacd751f3d2b8a6f64a5536be8392e369425d9972727f686",
+      "original_sha256": "8b50943e981c338bccec179471ee366dad6b539acd75948edbc9767a64b24a32"
+    },
+    {
+      "frame_hash": "7cfa4c238a9e4a95fddefc9ac9f6bfacee8cd7d96e4744eb84eba408a09e11d4",
+      "original_sha256": "3094c2833fe0944bfc102160a65ed5a9335e15c9707f4a4652b728ec837dd97f"
+    }
+  ],
+  "frame_hash": "7cfa4c238a9e4a95fddefc9ac9f6bfacee8cd7d96e4744eb84eba408a09e11d4",
+  "original_sha256": "3094c2833fe0944bfc102160a65ed5a9335e15c9707f4a4652b728ec837dd97f",
+  "scan_key": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "block_id": "12e06e43055fbe43171511c5de9ddcd5fbafcef18a38812a7425261863df9bc3",
+  "context_images": [
+    {
+      "frame_hash": "2874e8a9945d3914aacd751f3d2b8a6f64a5536be8392e369425d9972727f686",
+      "original_sha256": "8b50943e981c338bccec179471ee366dad6b539acd75948edbc9767a64b24a32",
+      "image": "knowledge_base/assets/originals/8b50943e981c338bccec179471ee366dad6b539acd75948edbc9767a64b24a32.png"
+    },
+    {
+      "frame_hash": "7cfa4c238a9e4a95fddefc9ac9f6bfacee8cd7d96e4744eb84eba408a09e11d4",
+      "original_sha256": "3094c2833fe0944bfc102160a65ed5a9335e15c9707f4a4652b728ec837dd97f",
+      "image": "knowledge_base/assets/originals/3094c2833fe0944bfc102160a65ed5a9335e15c9707f4a4652b728ec837dd97f.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/3094c2833fe0944bfc102160a65ed5a9335e15c9707f4a4652b728ec837dd97f.png",
+  "context_image_kind": "conversation_screenshot"
+}
