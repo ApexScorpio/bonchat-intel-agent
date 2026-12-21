@@ -3798,3 +3798,137 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/5ca77bbd043acb7641a0aa6855e232e51b6dc2d0a73f69600a74b69cc8b2c8df.png)
 [Contexto 2](../../assets/originals/0ed77e98894406f00348861dd476a66fe117c01e56c208bd8dfb159dde09b990.png)
 
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/7f0c7cd65e4c50588b7fe323de22d7e844c7e7b1b6bdcc7bf5e39120a75ab9e6.png)
+
+```text
+João silva, [2026.12.21 13:13]
+boa tarde
+
+Meire, [2026.12.21 13:13]
+0.4
+
+Graziele, [2026.12.21 13:13]
+[ Foto ]
+
+nunes, [2026.12.21 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ed77e98894406f00348861dd476a66fe117c01e56c208bd8dfb159dde09b990.png)
+[Contexto 2](../../assets/originals/7f0c7cd65e4c50588b7fe323de22d7e844c7e7b1b6bdcc7bf5e39120a75ab9e6.png)
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/76a4993341681fe7dae7b8f3d561aaccbaff7f186c74ebe99c67b284b0d8d49b.png)
+
+```text
+Lucília, [2026.12.21 13:13]
+[ Foto ]
+
+João silva, [2026.12.21 13:13]
+boa tarde
+
+Meire, [2026.12.21 13:13]
+0.4
+
+Graziele, [2026.12.21 13:13]
+[ Foto ]
+
+nunes, [2026.12.21 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a6b143b45d1c4ccdc5da03a966b91ab57311ec341dc5e10389830767251d9a8.png)
+[Contexto 2](../../assets/originals/76a4993341681fe7dae7b8f3d561aaccbaff7f186c74ebe99c67b284b0d8d49b.png)
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/696343a0b667b2abe05adfe4f86ed5ba210340f9b370f6149003750fad5a7bfb.png)
+
+```text
+Lucília, [2026.12.21 13:13]
+[ Foto ]
+
+João silva, [2026.12.21 13:13]
+boa tarde
+
+Meire, [2026.12.21 13:13]
+0.4
+
+Graziele, [2026.12.21 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/76a4993341681fe7dae7b8f3d561aaccbaff7f186c74ebe99c67b284b0d8d49b.png)
+[Contexto 2](../../assets/originals/696343a0b667b2abe05adfe4f86ed5ba210340f9b370f6149003750fad5a7bfb.png)
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/6eb406074e887c6ef919815d96aa99b8cccc641eadb2c2b8cdc59672570ba340.png)
+
+```text
+beto, [2026.12.21 13:13]
+Ok
+
+Natalya 🌺, [2026.12.21 13:13]
+1,45 Obrigada
+
+Lucília, [2026.12.21 13:13]
+[ Foto ]
+
+João silva, [2026.12.21 13:13]
+boa tarde
+
+Meire, [2026.12.21 13:13]
+0.4
+
+Graziele, [2026.12.21 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/696343a0b667b2abe05adfe4f86ed5ba210340f9b370f6149003750fad5a7bfb.png)
+[Contexto 2](../../assets/originals/6eb406074e887c6ef919815d96aa99b8cccc641eadb2c2b8cdc59672570ba340.png)
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/1fb3ac0e7233762cccc9d5b53e5cb85bc4e112b15b50b4676b990be1cf606d72.png)
+
+```text
+Nicoly, [2026.12.21 13:13]
+ok
+
+Sally, [2026.12.21 13:13]
+obrigada
+
+Ana pimpão, [2026.12.21 13:13]
+1.43
+
+Tiago, [2026.12.21 13:13]
+1.33 obrigado
+
+nathy, [2026.12.21 13:13]
+ok
+
+beto, [2026.12.21 13:13]
+Ok
+
+Natalya 🌺, [2026.12.21 13:13]
+1,45 Obrigada
+
+Lucília, [2026.12.21 13:13]
+[ Foto ]
+
+João silva, [2026.12.21 13:13]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7bd721cce8ca17f4b2bb8a3dd07062fec2c77e3bcd40660118a7032af10b63d3.png)
+[Contexto 2](../../assets/originals/1fb3ac0e7233762cccc9d5b53e5cb85bc4e112b15b50b4676b990be1cf606d72.png)
+
