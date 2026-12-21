@@ -558,3 +558,167 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/f782c726b2fed564d76fe42aefc8570e50cde8a5beb8f4137533d79c027888d7.png)
 [Contexto 2](../../assets/originals/1a81afa6f6f40212068b1c297655021dcd4db31f7572572598d276b1521852a5.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/1bdce81db60bb1bd55753eb5bba2e643adffe8d02a8634358f9e14de3935fa02.png)
+
+```text
+Lopes, [2026.12.21 12:07]
+rider, onde esta a bicicleta
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a81afa6f6f40212068b1c297655021dcd4db31f7572572598d276b1521852a5.png)
+[Contexto 2](../../assets/originals/1bdce81db60bb1bd55753eb5bba2e643adffe8d02a8634358f9e14de3935fa02.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/5f0e5ec642303c2015533ef7e5f8ab92c8082f5ad476b26327b9537dcb143a07.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+carvalho, [2026.12.21 11:59]
+Bom dia
+
+rodrigues, [2026.12.21 12:05]
+Eu sou novo poderiam me ajudar sff aonde vou para inserir o código
+
+Lopes, [2026.12.21 12:07]
+rider, onde esta a bicicleta
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1bdce81db60bb1bd55753eb5bba2e643adffe8d02a8634358f9e14de3935fa02.png)
+[Contexto 2](../../assets/originals/5f0e5ec642303c2015533ef7e5f8ab92c8082f5ad476b26327b9537dcb143a07.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/659b44ed9c1ced0f35289c1bca53c80c52707d4a9c35b9cb8bebaafa70d8c169.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+carvalho, [2026.12.21 11:59]
+Bom dia
+
+rodrigues, [2026.12.21 12:05]
+Eu sou novo poderiam me ajudar sff aonde vou para inserir o código
+
+Lopes, [2026.12.21 12:07]
+rider, onde esta a bicicleta
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f0e5ec642303c2015533ef7e5f8ab92c8082f5ad476b26327b9537dcb143a07.png)
+[Contexto 2](../../assets/originals/659b44ed9c1ced0f35289c1bca53c80c52707d4a9c35b9cb8bebaafa70d8c169.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/fd2fd70f72e60e9156a9d2b25a0bd0c468dda9958e530c6c04a758adbf1e178c.png)
+
+```text
+MORETTO, [2026.12.21 11:59]
+Brigado Nathy
+
+TIMI Mall — Administrador, [2026.12.21 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+carvalho, [2026.12.21 11:59]
+Bom dia
+
+rodrigues, [2026.12.21 12:05]
+Eu sou novo poderiam me ajudar sff aonde vou para inserir o código
+
+Lopes, [2026.12.21 12:07]
+rider, onde esta a bicicleta
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/659b44ed9c1ced0f35289c1bca53c80c52707d4a9c35b9cb8bebaafa70d8c169.png)
+[Contexto 2](../../assets/originals/fd2fd70f72e60e9156a9d2b25a0bd0c468dda9958e530c6c04a758adbf1e178c.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/7c50b5aa3df1d713acd06767b079318cabbd99c928d44418b6f8c0816f1be4f6.png)
+
+```text
+Nataliya Voroshylova, [2026.12.21 11:59]
+[ Foto ]
+
+MORETTO, [2026.12.21 11:59]
+Brigado Nathy
+
+TIMI Mall — Administrador, [2026.12.21 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+carvalho, [2026.12.21 11:59]
+Bom dia
+
+rodrigues, [2026.12.21 12:05]
+Eu sou novo poderiam me ajudar sff aonde vou para inserir o código
+
+Lopes, [2026.12.21 12:07]
+rider, onde esta a bicicleta
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd2fd70f72e60e9156a9d2b25a0bd0c468dda9958e530c6c04a758adbf1e178c.png)
+[Contexto 2](../../assets/originals/7c50b5aa3df1d713acd06767b079318cabbd99c928d44418b6f8c0816f1be4f6.png)
+
