@@ -715,3 +715,82 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/8fda1b03ae453d25bbc582cc3e426f18d79bce207dcf45e6e645183105f399e1.png)
 [Contexto 2](../../assets/originals/4f827e0811e0dc98a8f141fa26a3b6a49ed87887d98dfdb2b561aaf06ac7e81c.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/11f94d85bc7f793ee04f75e1ba187371e81bb90914a3918289e985e1405f0335.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 10:03]
+[ Foto ]
+
+Cipriano, [2026.12.21 10:14]
+[ Foto ]
+
+Cipriano, [2026.12.21 10:15]
+Já preparei 100 USDT; espero conseguir hoje comprar o pacote que desejo.
+
+TIMI Mall — Administrador, [2026.12.21 10:15]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 45 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f827e0811e0dc98a8f141fa26a3b6a49ed87887d98dfdb2b561aaf06ac7e81c.png)
+[Contexto 2](../../assets/originals/11f94d85bc7f793ee04f75e1ba187371e81bb90914a3918289e985e1405f0335.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/9faddbc4122e71c5dd73ba3a50caa946a96c80f1b971eb436d4eb67e3e751a9e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 10:03]
+[ Foto ]
+
+Cipriano, [2026.12.21 10:14]
+[ Foto ]
+
+Cipriano, [2026.12.21 10:15]
+Já preparei 100 USDT; espero conseguir hoje comprar o pacote que desejo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11f94d85bc7f793ee04f75e1ba187371e81bb90914a3918289e985e1405f0335.png)
+[Contexto 2](../../assets/originals/9faddbc4122e71c5dd73ba3a50caa946a96c80f1b971eb436d4eb67e3e751a9e.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/a0945d774067510eb5ea27709a8dacde5e43a261ea44f0d6e5ed61d999753f5e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.20 23:14]
+🔥Boa notícia! 🔥Boa notícia!
+
+A TIMI MALL voltou a abrir o pacote de boas-vindas para novos membros. Os parceiros que ainda não receberam o pacote de boas-vindas para novos membros nem participaram em atividades de benefícios da MALL não devem perder esta oportunidade!
+
+Conteúdo desta campanha do pacote de boas-vindas para novos membros:
+• Parceiros comuns: investir 100 dólares durante 3 dias e ganhar 125,55 dólares.
+• Exclusivo para agentes: investir 100 dólares durante 3 dias e ganhar 145,55 dólares.
+
+Os parceiros que ainda não participaram na compra de benefícios da MALL podem agora participar.
+
+TIMI Mall — Administrador, [2026.12.21 10:03]
+[ Foto ]
+
+Cipriano, [2026.12.21 10:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9faddbc4122e71c5dd73ba3a50caa946a96c80f1b971eb436d4eb67e3e751a9e.png)
+[Contexto 2](../../assets/originals/a0945d774067510eb5ea27709a8dacde5e43a261ea44f0d6e5ed61d999753f5e.png)
+

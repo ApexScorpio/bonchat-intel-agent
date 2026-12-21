@@ -1,0 +1,99 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.20 23:14]\r\n🔥Boa notícia! 🔥Boa notícia!\r\n\r\nA TIMI MALL voltou a abrir o pacote de boas-vindas para novos membros. Os parceiros que ainda não receberam o pacote de boas-vindas para novos membros nem participaram em atividades de benefícios da MALL não devem perder esta oportunidade!\r\n\r\nConteúdo desta campanha do pacote de boas-vindas para novos membros:\r\n• Parceiros comuns: investir 100 dólares durante 3 dias e ganhar 125,55 dólares.\r\n• Exclusivo para agentes: investir 100 dólares durante 3 dias e ganhar 145,55 dólares.\r\n\r\nOs parceiros que ainda não participaram na compra de benefícios da MALL podem agora participar.\r\n\r\nTIMI Mall — Administrador, [2026.12.21 10:03]\r\n[ Foto ]\r\n\r\nCipriano, [2026.12.21 10:14]\r\n[ Foto ]",
+  "raw_sha256": "838b7c56f73f6c036d70a4f2865d042e762dd72ad44b729968fb345247817351",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-20",
+      "time": "23:14",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-21",
+      "time": "10:03",
+      "offset": 662
+    },
+    {
+      "author": "Cipriano",
+      "date": "2026-12-21",
+      "time": "10:14",
+      "offset": 721
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    575,
+    185
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-21T11:54:29.577480",
+  "clipboard_owner_pid": 55496,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "begin_elapsed_seconds": 2.43844940001145,
+      "frame_hash": "42d163bf8435d817204d6a5794c3e67202c805c58ff1c6a3d04165807a9c93ac"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 2,
+      "wheel_step": 240,
+      "wheel_cap": 600,
+      "advance_elapsed_seconds": 5.107337099965662,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "a4cfacdb9641bbaedff34310e61775acd07211ce40da15e9f95146826d55c64d",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 5.342077099950984,
+  "elapsed_seconds": 14.606560999993235,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "b8ef479322129daf8ad8c7cd91317f7f0563d5f5890e88a24282bfe9a9872127",
+    "after_sha256": "b8ef479322129daf8ad8c7cd91317f7f0563d5f5890e88a24282bfe9a9872127"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "42d163bf8435d817204d6a5794c3e67202c805c58ff1c6a3d04165807a9c93ac",
+      "original_sha256": "9faddbc4122e71c5dd73ba3a50caa946a96c80f1b971eb436d4eb67e3e751a9e"
+    },
+    {
+      "frame_hash": "a4cfacdb9641bbaedff34310e61775acd07211ce40da15e9f95146826d55c64d",
+      "original_sha256": "a0945d774067510eb5ea27709a8dacde5e43a261ea44f0d6e5ed61d999753f5e"
+    }
+  ],
+  "frame_hash": "a4cfacdb9641bbaedff34310e61775acd07211ce40da15e9f95146826d55c64d",
+  "original_sha256": "a0945d774067510eb5ea27709a8dacde5e43a261ea44f0d6e5ed61d999753f5e",
+  "scan_key": "f1d5392fd0d93c250976860a192ec51d516cb28e4a37a5de8bd4dc0b4d072d48",
+  "block_id": "bd935dda23613d9d9359de2a436583e36d006957fe49dbd06f400cb6a8cb0b3a",
+  "context_images": [
+    {
+      "frame_hash": "42d163bf8435d817204d6a5794c3e67202c805c58ff1c6a3d04165807a9c93ac",
+      "original_sha256": "9faddbc4122e71c5dd73ba3a50caa946a96c80f1b971eb436d4eb67e3e751a9e",
+      "image": "knowledge_base/assets/originals/9faddbc4122e71c5dd73ba3a50caa946a96c80f1b971eb436d4eb67e3e751a9e.png"
+    },
+    {
+      "frame_hash": "a4cfacdb9641bbaedff34310e61775acd07211ce40da15e9f95146826d55c64d",
+      "original_sha256": "a0945d774067510eb5ea27709a8dacde5e43a261ea44f0d6e5ed61d999753f5e",
+      "image": "knowledge_base/assets/originals/a0945d774067510eb5ea27709a8dacde5e43a261ea44f0d6e5ed61d999753f5e.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/a0945d774067510eb5ea27709a8dacde5e43a261ea44f0d6e5ed61d999753f5e.png",
+  "context_image_kind": "conversation_screenshot"
+}
