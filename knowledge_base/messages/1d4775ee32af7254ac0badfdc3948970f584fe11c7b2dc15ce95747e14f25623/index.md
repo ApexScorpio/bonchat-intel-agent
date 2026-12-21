@@ -7293,3 +7293,62 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8bbe0ba5f4529db5358a240d3f41ee02839981f19f0fdb5c477260b67f7fccca.png)
 [Contexto 8](../../assets/originals/65c98bd77c8de6b7adfad1faa5b0335584aab2a9e383a0dc34185b7b60fa5735.png)
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/0810e2d200aa9d51b8d754bdbd93b2d486880b2fbd0d395cc50089b1d1ac4a2d.png)
+
+```text
+Ilto, [2026.12.20 13:35]
+[ Foto ]
+
+Aline, [2026.12.20 13:38]
+👏👏👏👏👏👏🍀🙌
+
+Aline, [2026.12.20 13:39]
+[ Vídeo ]
+
+Ilto, [2026.12.20 13:39]
+[ Vídeo ]
+
+Ilto, [2026.12.20 13:39]
+[ Vídeo ]
+
+Ilto, [2026.12.20 13:39]
+[ Vídeo ]
+
+Ilto, [2026.12.20 13:40]
+[ Vídeo ]
+
+Ilto, [2026.12.20 13:40]
+[ Vídeo ]
+
+Ilto, [2026.12.20 13:40]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:40]
+[ Vídeo ]
+
+Ilto, [2026.12.20 13:40]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:40]
+🥇🥇🥇Ao juntar-se à TIMI há menos de 6 meses, o total acumulado na conta do Rafael já se aproxima dos 26.000 dólares. O que incluem exatamente estes valores?
+
+🔥🔥🔥Desde a conta pessoal e o histórico de levantamentos até à gestão de fundos e à atualização de dispositivos, ele partilhou a sua experiência e a sua forma de pensar sobre o crescimento.
+
+🎉🎉🎉Não prestem atenção apenas aos números; procurem também compreender o processo por trás dos números. Ver este vídeo com atenção poderá trazer-vos novas inspirações!
+
+Maria, [2026.12.20 13:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36a60b2c7d3978a860f80929d95ef15488584cc3cab07e5313c834425a21a5aa.png)
+[Contexto 2](../../assets/originals/788c1965671db841946feae826ded5a5ec4c6d281dd0396e0e83736b264092d0.png)
+[Contexto 3](../../assets/originals/f3664ab2579fcc52cddd21859c7127dc0d45e40f335005cc8140a9d81f202246.png)
+[Contexto 4](../../assets/originals/3190e94edb966e06a3195fc0ab211c7d595ef61e7e047b8998992e1c553bc785.png)
+[Contexto 5](../../assets/originals/44e3139a83ea5e539fad83f8fdf409bbfcee4252324b95d0a4071eb7bfad4228.png)
+[Contexto 6](../../assets/originals/c328dc69ca4925bc8bb6c5d15b1f2b4041d773634be174c6c9df18a04c240dfc.png)
+[Contexto 7](../../assets/originals/759ad25de22bf6093e3a31d8060f821aa0ca8627125d8c15862c81194b05ec3d.png)
+[Contexto 8](../../assets/originals/0810e2d200aa9d51b8d754bdbd93b2d486880b2fbd0d395cc50089b1d1ac4a2d.png)
+
