@@ -3193,3 +3193,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0abe9a43c8f8cc978b444ae4cc008eddc3c79fc107c6064d244f9974334bc98f.png)
 [Contexto 8](../../assets/originals/dee0b8158200f4f7c23dbd35ca7345298ca9dde26cf00eb9da89ecc70356f3b8.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/bcde234f6f1a82bfc3cf99c81f1af8bdde8d72a33186f673ee8e86f85fe630fe.png)
+
+```text
+Sandra, [2026.12.20 10:20]
+[ Foto ]
+
+Aguilar, [2026.12.20 10:22]
+[ Foto ]
+
+Aguilar, [2026.12.20 10:22]
+já fiz o meu investimento na Timi Mall.
+
+Tiago, [2026.12.20 10:37]
+[ Foto ]
+
+Tiago, [2026.12.20 10:38]
+Já ajudei o novo parceiro, que também é meu amigo, a preparar tudo para comprar o pacote de boas-vindas do TIMI MALL às 12h00 em ponto.
+
+Azorianguy, [2026.12.20 11:00]
+[ Foto ]
+
+Azorianguy, [2026.12.20 11:00]
+espera par abrir o kiosk de vendas
+
+TIMI Mall — Administrador, [2026.12.20 11:02]
+🚀🚀🚀 Atenção, parceiros: falta 1 hora para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+MarianA, [2026.12.20 11:04]
+[ Foto ]
+
+Ricardo Mric, [2026.12.20 11:14]
+Olá todos, para carregar o TimiMall devemos usar a rede USDC POLYGGONE ou USDT POLYGONE?
+
+António, [2026.12.20 11:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dee0b8158200f4f7c23dbd35ca7345298ca9dde26cf00eb9da89ecc70356f3b8.png)
+[Contexto 2](../../assets/originals/07fdc41ec1e420789942b10792284d00046263a59edaeb6436b0416bc245418f.png)
+[Contexto 3](../../assets/originals/0bcad570a30bc65e2f948516f9befc9646d26f7d0f616f3332ee70f4d872c287.png)
+[Contexto 4](../../assets/originals/94af51ec8fa0ef9ea066cb1d2c218741805a7f8a98492cfc870115b5f8c0c0d7.png)
+[Contexto 5](../../assets/originals/da337cb2cfae59534ee46cf15e0d67f3a2d126017b3f42b5c1ca1a81ebd759bc.png)
+[Contexto 6](../../assets/originals/875e771d1701191ca15799e900dad604a21bd99335ad73df056dc0f3d7c4ae33.png)
+[Contexto 7](../../assets/originals/fd1ce6ed3f19533b266703e25ba37de4b6e8f918a428dd3a3074ad812083d9ab.png)
+[Contexto 8](../../assets/originals/bcde234f6f1a82bfc3cf99c81f1af8bdde8d72a33186f673ee8e86f85fe630fe.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/5d997a76cf262a446bbe696f03c1576266127df66c341b280f0253e28bb03966.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.19 23:09]
+🎉Boas notícias! 🎉Boas notícias!
+
+A TIMI MALL voltou a abrir o pacote de boas-vindas para novos membros. Os parceiros que ainda não receberam o pacote de boas-vindas nem participaram em atividades de benefícios da MALL não devem perder esta oportunidade!
+
+Conteúdo desta atividade do pacote de boas-vindas para novos membros:
+
+Parceiros comuns: investir 100 dólares durante 3 dias e ganhar 125,55 dólares.
+
+Exclusivo para agentes: investir 100 dólares durante 3 dias e ganhar 145,55 dólares.
+
+Os parceiros que ainda não participaram na compra dos benefícios da MALL já podem comprar.
+
+TIMI Mall — Administrador, [2026.12.20 10:13]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 10:14]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 45 minutos para o início da compra do pacote de boas-vindas para novos membros da loja TIMI!
+
+Hora de Portugal:
+⏰12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Gray Mercer, [2026.12.20 10:17]
+[ Foto ]
+
+Sandra, [2026.12.20 10:20]
+[ Foto ]
+
+Aguilar, [2026.12.20 10:22]
+[ Foto ]
+
+Aguilar, [2026.12.20 10:22]
+já fiz o meu investimento na Timi Mall.
+
+Tiago, [2026.12.20 10:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bcde234f6f1a82bfc3cf99c81f1af8bdde8d72a33186f673ee8e86f85fe630fe.png)
+[Contexto 2](../../assets/originals/0a1397fddf0250a55b32ea0d5010c5a49e1aab607134e316c33f56d4bb961ee6.png)
+[Contexto 3](../../assets/originals/fa88ce6d5541bab756257f5c8784689e8a2a720d1b7e61ac5288528509804f8a.png)
+[Contexto 4](../../assets/originals/bb9ca5811b796002675b5c21e9b12d4e4f7d9572a757db9ae8a7ca1c14f70e4f.png)
+[Contexto 5](../../assets/originals/ddef06dcb9754020f404645508d7345f9008f74aece7a8a7b257f63162ba19a7.png)
+[Contexto 6](../../assets/originals/75c577b81d9d9f2012a9e8afc91b1f620b61200ad72154d33808bdc108aa7406.png)
+[Contexto 7](../../assets/originals/55fb199c7716c1b952fdf2c42c8105c32031e6f2eb3be0e255f32ed8a7bc3990.png)
+[Contexto 8](../../assets/originals/5d997a76cf262a446bbe696f03c1576266127df66c341b280f0253e28bb03966.png)
+
