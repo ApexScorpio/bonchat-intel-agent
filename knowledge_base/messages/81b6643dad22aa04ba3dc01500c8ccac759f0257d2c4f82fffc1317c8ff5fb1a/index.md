@@ -14405,3 +14405,228 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/f7f36baed02caa21c5b12cf9eede49e85da33eaf5bf243086b743f901e3cee14.png)
 [Contexto 2](../../assets/originals/8c0f0478ee5a55360a9f606ec453b3df8244848d576d5822316881296518a605.png)
 
+## Bloco 586
+
+[Imagem de contexto](../../assets/originals/0a3307e871068a1b4597864a40188e5ecfa9100ec39fbf11e467c5fbe57be5c5.png)
+
+```text
+PLK2, [2026.12.21 15:10]
+[ Foto ]
+
+António, [2026.12.21 15:11]
+boa tarde
+
+Fátima Pires, [2026.12.21 15:16]
+[ Vídeo ]
+
+Fátima Pires, [2026.12.21 15:16]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c0f0478ee5a55360a9f606ec453b3df8244848d576d5822316881296518a605.png)
+[Contexto 2](../../assets/originals/0a3307e871068a1b4597864a40188e5ecfa9100ec39fbf11e467c5fbe57be5c5.png)
+
+## Bloco 587
+
+[Imagem de contexto](../../assets/originals/e415b96469c6b0045b6abe693394aa2f2f765c69b104c8619554cafe25e6e63f.png)
+
+```text
+PLK2, [2026.12.21 15:10]
+rendimentos do novo lojista
+
+PLK2, [2026.12.21 15:10]
+[ Foto ]
+
+António, [2026.12.21 15:11]
+boa tarde
+
+Fátima Pires, [2026.12.21 15:16]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a3307e871068a1b4597864a40188e5ecfa9100ec39fbf11e467c5fbe57be5c5.png)
+[Contexto 2](../../assets/originals/e415b96469c6b0045b6abe693394aa2f2f765c69b104c8619554cafe25e6e63f.png)
+
+## Bloco 588
+
+[Imagem de contexto](../../assets/originals/b53962a3a1bf56800e7879bd1b3b64a2a546adc17f165dbac2ea608d47a1bc4f.png)
+
+```text
+Ângelo, [2026.12.21 15:06]
+O horário da live do Davidson é de segunda a sexta das 19h30 às 20h30
+
+Leo, [2026.12.21 15:07]
+Boa tarde TIMI
+
+Marie, [2026.12.21 15:09]
+👍
+
+Marie, [2026.12.21 15:09]
+👍
+
+PLK2, [2026.12.21 15:10]
+rendimentos do novo lojista
+
+PLK2, [2026.12.21 15:10]
+[ Foto ]
+
+António, [2026.12.21 15:11]
+boa tarde
+
+Fátima Pires, [2026.12.21 15:16]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e415b96469c6b0045b6abe693394aa2f2f765c69b104c8619554cafe25e6e63f.png)
+[Contexto 2](../../assets/originals/b53962a3a1bf56800e7879bd1b3b64a2a546adc17f165dbac2ea608d47a1bc4f.png)
+
+## Bloco 589
+
+[Imagem de contexto](../../assets/originals/380f0f0a4625cb7f421a852e06e440efd0112fc10a38f3d7a192f0260b94dff5.png)
+
+```text
+Raquel Raimundo, [2026.12.21 15:03]
+Foi uma prazer recebê-la 🤝🫶🚀💚
+
+Sérgio, [2026.12.21 15:04]
+O que você quer dizer?
+
+Sol, [2026.12.21 15:05]
+Alguém tem os horários da live do Davidson,?
+
+Bettencourt, [2026.12.21 15:05]
+Olá, boa tarde!!!
+
+Ângelo, [2026.12.21 15:06]
+O horário da live do Davidson é de segunda a sexta das 19h30 às 20h30
+
+Leo, [2026.12.21 15:07]
+Boa tarde TIMI
+
+Marie, [2026.12.21 15:09]
+👍
+
+Marie, [2026.12.21 15:09]
+👍
+
+PLK2, [2026.12.21 15:10]
+rendimentos do novo lojista
+
+PLK2, [2026.12.21 15:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b53962a3a1bf56800e7879bd1b3b64a2a546adc17f165dbac2ea608d47a1bc4f.png)
+[Contexto 2](../../assets/originals/380f0f0a4625cb7f421a852e06e440efd0112fc10a38f3d7a192f0260b94dff5.png)
+
+## Bloco 590
+
+[Imagem de contexto](../../assets/originals/c8db34f2599cf2a0f26c8084ce9136d54a0cab493d8743fa91b46f282d1d9752.png)
+
+```text
+Ramos, [2026.12.21 15:00]
+Sou o Ramos 😊. Hoje solicitei ao gestor o desafio de promoção 💪. Acredito que, desde que haja objetivos e ação, é certamente possível cumprir 🚀.
+Situação da equipa: 3 pessoas 👥
+Projeto do desafio: Promoção a agente de nível 1 🏅
+Duração do desafio: 5 dias ⏳
+Recompensa do desafio: 100 💰
+
+Espero cumprir o desafio através da minha própria ação e receber a recompensa 🎯, e também espero levar a equipa a progredir em conjunto e a crescer juntos 🤝.
+
+jessica, [2026.12.21 15:02]
+As 8h não consegui
+
+Raquel Raimundo, [2026.12.21 15:03]
+Obrigada querida Joana, pelo carinho e reconhecimento do meu trabalho na TIMI 🫶💚
+
+Raquel Raimundo, [2026.12.21 15:03]
+Foi uma prazer recebê-la 🤝🫶🚀💚
+
+Sérgio, [2026.12.21 15:04]
+O que você quer dizer?
+
+Sol, [2026.12.21 15:05]
+Alguém tem os horários da live do Davidson,?
+
+Bettencourt, [2026.12.21 15:05]
+Olá, boa tarde!!!
+
+Ângelo, [2026.12.21 15:06]
+O horário da live do Davidson é de segunda a sexta das 19h30 às 20h30
+
+Leo, [2026.12.21 15:07]
+Boa tarde TIMI
+
+Marie, [2026.12.21 15:09]
+👍
+
+Marie, [2026.12.21 15:09]
+👍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/380f0f0a4625cb7f421a852e06e440efd0112fc10a38f3d7a192f0260b94dff5.png)
+[Contexto 2](../../assets/originals/c8db34f2599cf2a0f26c8084ce9136d54a0cab493d8743fa91b46f282d1d9752.png)
+
+## Bloco 591
+
+[Imagem de contexto](../../assets/originals/9035b71ce0654cacbfa9c431c5cb23563516b0ba19beaef78bd2ed487a4547f9.png)
+
+```text
+TIMI--NO.08, [2026.12.21 14:58]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+
+Daniel, [2026.12.21 15:00]
+boa tarde
+
+Ramos, [2026.12.21 15:00]
+Sou o Ramos 😊. Hoje solicitei ao gestor o desafio de promoção 💪. Acredito que, desde que haja objetivos e ação, é certamente possível cumprir 🚀.
+Situação da equipa: 3 pessoas 👥
+Projeto do desafio: Promoção a agente de nível 1 🏅
+Duração do desafio: 5 dias ⏳
+Recompensa do desafio: 100 💰
+
+Espero cumprir o desafio através da minha própria ação e receber a recompensa 🎯, e também espero levar a equipa a progredir em conjunto e a crescer juntos 🤝.
+
+jessica, [2026.12.21 15:02]
+As 8h não consegui
+
+Raquel Raimundo, [2026.12.21 15:03]
+Obrigada querida Joana, pelo carinho e reconhecimento do meu trabalho na TIMI 🫶💚
+
+Raquel Raimundo, [2026.12.21 15:03]
+Foi uma prazer recebê-la 🤝🫶🚀💚
+
+Sérgio, [2026.12.21 15:04]
+O que você quer dizer?
+
+Sol, [2026.12.21 15:05]
+Alguém tem os horários da live do Davidson,?
+
+Bettencourt, [2026.12.21 15:05]
+Olá, boa tarde!!!
+
+Ângelo, [2026.12.21 15:06]
+O horário da live do Davidson é de segunda a sexta das 19h30 às 20h30
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d485310c630e498d7588884fafb2e763daf2bd11ae3ba82e0ee8a2101b43903f.png)
+[Contexto 2](../../assets/originals/9035b71ce0654cacbfa9c431c5cb23563516b0ba19beaef78bd2ed487a4547f9.png)
+
