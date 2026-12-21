@@ -6135,3 +6135,77 @@ Capturas adicionais deste lote:
 [Contexto 10](../../assets/originals/207511ca3200a399fca9dc3a7ba342a37dabbe30f45379e9986b6dd9ba876af6.png)
 [Contexto 11](../../assets/originals/67895ae3ffe0e72a6e0ecf49bea6d13a145dd1e064f7408a767e47c60a3c3428.png)
 
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/d720d66c3391e6d4a43808ad070fef80512bcbbb56e67c1f5dbead42c2a5345c.png)
+
+```text
+Fredgomes, [2026.12.20 17:59]
+[ Foto ]
+
+heliodoro, [2026.12.20 18:02]
+[ Foto ]
+
+heliodoro, [2026.12.20 18:02]
+[ Foto ]
+
+heliodoro, [2026.12.20 18:04]
+Hoje almocei com os membros da minha equipa e também com novas pessoas que depois de lhe explicar o que era a Timi acabaram por entrar e comprar uma T3 e uma T4
+
+heliodoro, [2026.12.20 18:05]
+Obrigado ao Theodore que nos sugeriu almoçar para reforçar informação aos membros já existentes e explicar e dar formação aos novos membros
+
+Ester Nunes, [2026.12.20 18:11]
+boa tarde família
+
+jociel soares, [2026.12.20 18:12]
+[ Foto ]
+
+jociel soares, [2026.12.20 18:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/67895ae3ffe0e72a6e0ecf49bea6d13a145dd1e064f7408a767e47c60a3c3428.png)
+[Contexto 2](../../assets/originals/c87412a11bc253192bb67eb69af7a69d1b6d90771b45f13c467d62855183e90c.png)
+[Contexto 3](../../assets/originals/b1627da3b5fc7948aa8e6777c54c90a407d38a3fba03b929da92593897cd90fc.png)
+[Contexto 4](../../assets/originals/11d084ab6f8dd68493c00e13c55d0fd8cb2c12471b94bf248aac78f1f2d10110.png)
+[Contexto 5](../../assets/originals/06acccc480c3c0cfee05f73d768acbeb80a0f06e3e4dda81a2f01b6124d2ec66.png)
+[Contexto 6](../../assets/originals/b939c5c25667a027a8f29bd26ea04fb30264837589272f0944bfd45cb9232c39.png)
+[Contexto 7](../../assets/originals/efd506ba74dedb014d626e50959be66a466c5cc5c6f87f330c6653bb518f98b1.png)
+[Contexto 8](../../assets/originals/d720d66c3391e6d4a43808ad070fef80512bcbbb56e67c1f5dbead42c2a5345c.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/cd6ceaeb413bdc4b6c0e04d6798f0255aa7970aee66f0ca4d658e83b4a516849.png)
+
+```text
+Fredgomes, [2026.12.20 17:59]
+[ Foto ]
+
+Fredgomes, [2026.12.20 17:59]
+[ Foto ]
+
+Fredgomes, [2026.12.20 17:59]
+[ Foto ]
+
+Fredgomes, [2026.12.20 17:59]
+[ Foto ]
+
+heliodoro, [2026.12.20 18:02]
+[ Foto ]
+
+heliodoro, [2026.12.20 18:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e9509f5a52118ff82b0b718ebde6f3d81d600c638445321fb94a8d0f8033aed.png)
+[Contexto 2](../../assets/originals/b3010528c07b52b9b28ca97397f3cc9d8833d88bff3617fbc45f7606442ad412.png)
+[Contexto 3](../../assets/originals/55297964f220a176da4487f27da7d4f841fac982f4671a823a220a8a5cdaeff3.png)
+[Contexto 4](../../assets/originals/0f9544a6dd08cad31ab386b796caa256b5325bdfa68a9859ca340c662e86ad87.png)
+[Contexto 5](../../assets/originals/f8fc8b38fb0dad23a634091aa93e2fd02ad4af5bbc00ae39e3a9721e58a60d40.png)
+[Contexto 6](../../assets/originals/1b7bcb176df313d28cd94dc60468bd9b49c19d78ad0ce5a9fa9823fced2e7770.png)
+[Contexto 7](../../assets/originals/c581edc2b168f504567d1440cbcf15fe89f9f6652743db40723e8bdda76732aa.png)
+[Contexto 8](../../assets/originals/cd6ceaeb413bdc4b6c0e04d6798f0255aa7970aee66f0ca4d658e83b4a516849.png)
+
