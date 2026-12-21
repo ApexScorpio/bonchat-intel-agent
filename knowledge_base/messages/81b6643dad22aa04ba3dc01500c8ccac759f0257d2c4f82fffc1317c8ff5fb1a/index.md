@@ -3209,3 +3209,178 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/175b550b4b90377bba66db52c8a0373bd14c025a26dd9f76422c51a0d6ada5c9.png)
 [Contexto 2](../../assets/originals/df836b2ee8d6f5854775977d11723f6357018f5554013a062f936676ef8f278e.png)
 
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/567c01e6d3d4fc50d146680658ce8f58171fa6cdcd5a8d820adb1401a657bdce.png)
+
+```text
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c9cb72b0d14845c9f62c51683f487622857785041641b85166a02a84be91e8a6.png)
+[Contexto 2](../../assets/originals/567c01e6d3d4fc50d146680658ce8f58171fa6cdcd5a8d820adb1401a657bdce.png)
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/93a82a10dea7e38b0976738e69e8eb5f2b127274d01a55756b7db82a8f2646db.png)
+
+```text
+Simoes1974, [2026.12.21 17:04]
+[ Foto ]
+
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f2e8a3a700bf143338af06aed4c4eaa63e4e07cd0b4424666372bf11a8543c2a.png)
+[Contexto 2](../../assets/originals/93a82a10dea7e38b0976738e69e8eb5f2b127274d01a55756b7db82a8f2646db.png)
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/3483a1b3595d4a209a109ef074f84de522f5f64b1f474967bbc43a34f5a7f992.png)
+
+```text
+Simoes1974, [2026.12.21 17:04]
+[ Foto ]
+
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93a82a10dea7e38b0976738e69e8eb5f2b127274d01a55756b7db82a8f2646db.png)
+[Contexto 2](../../assets/originals/3483a1b3595d4a209a109ef074f84de522f5f64b1f474967bbc43a34f5a7f992.png)
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/d642f91d5b5983ae8bb6260a780286d1150d8bb67fb0208dd75b8cf49b1d0a51.png)
+
+```text
+vidoi, [2026.12.21 17:01]
+Boa noite
+
+Simoes1974, [2026.12.21 17:04]
+[ Foto ]
+
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96b14291a2fc4bf95b457129fbebcf9e425db4e22f490f291e6177c4043dda24.png)
+[Contexto 2](../../assets/originals/d642f91d5b5983ae8bb6260a780286d1150d8bb67fb0208dd75b8cf49b1d0a51.png)
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/d90b1e197d0fb6cd22f4f351d78e23e8474f4d1136e61412bda005c8b3eb0c00.png)
+
+```text
+KMBS, [2026.12.21 16:58]
+Olá a todos! Sou o kevellyn.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 354 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+TIMI BRASIL 🇧🇷✨ Gratidão!!
+
+vidoi, [2026.12.21 17:01]
+Boa noite
+
+Simoes1974, [2026.12.21 17:04]
+[ Foto ]
+
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d642f91d5b5983ae8bb6260a780286d1150d8bb67fb0208dd75b8cf49b1d0a51.png)
+[Contexto 2](../../assets/originals/d90b1e197d0fb6cd22f4f351d78e23e8474f4d1136e61412bda005c8b3eb0c00.png)
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/d90e3bffb6f60f062bba28888da40c5b5af95cb154cae21d55d236edcc868bdb.png)
+
+```text
+KMBS, [2026.12.21 16:58]
+Olá a todos! Sou o kevellyn.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 354 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+TIMI BRASIL 🇧🇷✨ Gratidão!!
+
+vidoi, [2026.12.21 17:01]
+Boa noite
+
+Simoes1974, [2026.12.21 17:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d90b1e197d0fb6cd22f4f351d78e23e8474f4d1136e61412bda005c8b3eb0c00.png)
+[Contexto 2](../../assets/originals/d90e3bffb6f60f062bba28888da40c5b5af95cb154cae21d55d236edcc868bdb.png)
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/304a442bc08eb9a587dfbddff324df17d53287b29650e39a358f77def977b1c0.png)
+
+```text
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 16:58]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+KMBS, [2026.12.21 16:58]
+Olá a todos! Sou o kevellyn.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 354 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+TIMI BRASIL 🇧🇷✨ Gratidão!!
+
+vidoi, [2026.12.21 17:01]
+Boa noite
+
+Simoes1974, [2026.12.21 17:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8315dedd6c9ed362afde0a5e236e3f2f0e49a5f7e9936595ac8c310fa873dd92.png)
+[Contexto 2](../../assets/originals/304a442bc08eb9a587dfbddff324df17d53287b29650e39a358f77def977b1c0.png)
+
