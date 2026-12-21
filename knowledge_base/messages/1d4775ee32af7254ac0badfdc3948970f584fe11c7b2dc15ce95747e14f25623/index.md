@@ -2417,3 +2417,294 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7a2695f5449c454ba7d6e9b6c0c32040afa0ea42d542eb7d2740cf8633a72ef0.png)
 [Contexto 8](../../assets/originals/df22c02bfc95f80a4a72202b24c54dd12e5c43fdc3578a2421b43f1542b0f168.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/657583137b22c5340f69bc688e8aa790d764d2306626524854d05d3fdc354d3a.png)
+
+```text
+iris, [2026.12.20 21:21]
+É dele
+
+Alessandra, [2026.12.20 21:21]
+Obrigada Marcia
+
+Jorgedias, [2026.12.20 21:21]
+e dele
+
+Laura, [2026.12.20 21:21]
+parabéns a todos os vencedores
+
+Dulce, [2026.12.20 21:21]
+Parabéns a todos os vencedores.
+
+Micaela.Costa, [2026.12.20 21:21]
+é dele
+
+FabioPires, [2026.12.20 21:21]
+É dele
+
+iris, [2026.12.20 21:21]
+É dele
+
+Vera, [2026.12.20 21:21]
+É dele
+
+Richar, [2026.12.20 21:21]
+🫵
+
+FabioPires, [2026.12.20 21:21]
+É dele
+
+Anthony, [2026.12.20 21:21]
+parabéns a todos.
+
+iris, [2026.12.20 21:21]
+É dele
+
+Micaela.Costa, [2026.12.20 21:21]
+é dela
+
+FabioPires, [2026.12.20 21:21]
+É dele
+
+iris, [2026.12.20 21:21]
+É dele
+
+Jorgedias, [2026.12.20 21:21]
+é dele
+
+FabioPires, [2026.12.20 21:21]
+É dele
+
+iris, [2026.12.20 21:21]
+É dele
+
+Micaela.Costa, [2026.12.20 21:21]
+é dele
+
+Dália Da Silva, [2026.12.20 21:21]
+exatamente
+
+simone, [2026.12.20 21:21]
+parabéns a todos que ganharam
+
+iris, [2026.12.20 21:21]
+É dele é dele
+
+FabioPires, [2026.12.20 21:21]
+É dele
+
+Jorgedias, [2026.12.20 21:21]
+e dele
+
+Salomé, [2026.12.20 21:22]
+parabéns Olinda 👏👏👏
+
+iris, [2026.12.20 21:22]
+É dele
+
+Joao Ursu, [2026.12.20 21:22]
+Marcia pod verificar 0046
+
+mary, [2026.12.20 21:22]
+25
+
+Sílvia Diogo, [2026.12.20 21:22]
+aqui está mal escrito tem um zero a mais
+
+Márcia Pereira, [2026.12.20 21:22]
+Boa semana para todos. 
+E BOM NATAL 🎄
+
+mary, [2026.12.20 21:22]
+025
+
+FabioPires, [2026.12.20 21:22]
+Bom fim de semana
+
+Micaela.Costa, [2026.12.20 21:22]
+boa semana Márcia!
+
+Jorgedias, [2026.12.20 21:22]
+obrigado bom fim de semana
+
+Martins, [2026.12.20 21:22]
+obrigado
+
+Jorgedias, [2026.12.20 21:22]
+bom natal
+
+Ediney007, [2026.12.20 21:22]
+bom fim de semana
+
+Sónia, [2026.12.20 21:22]
+Obrigada e igualmente
+
+Emília, [2026.12.20 21:22]
+Obrigada e igualmente
+
+cala gamito, [2026.12.20 21:22]
+Obrigada igualmente
+
+Daisy, [2026.12.20 21:22]
+Bom natal  Márcia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df22c02bfc95f80a4a72202b24c54dd12e5c43fdc3578a2421b43f1542b0f168.png)
+[Contexto 2](../../assets/originals/8f8c19a0adc10e39c253ca9b430b060f20e3b5c1ebf0e31ac6fac1a48f7b1189.png)
+[Contexto 3](../../assets/originals/b82a01eb1cb72468ed0f7724820e78f7a3d2bbbb837c49dc4ac56117b966beb4.png)
+[Contexto 4](../../assets/originals/db8cfd6724e39e03442b9d492a3bf19e0fff1be1bf354770e52bf017bc1e0796.png)
+[Contexto 5](../../assets/originals/158041d67ba6a485070704dfd528cc33c0bf2a249d59bd16925895172047d00f.png)
+[Contexto 6](../../assets/originals/60f6bfc6ed65ed3f640f8463e27d5c3a6d01e2407d293ec1317a526ae6f510c3.png)
+[Contexto 7](../../assets/originals/9a43aa773ffe1fd6af9f565d5b3d54fcb304c968ad7f2f80100087510f5686af.png)
+[Contexto 8](../../assets/originals/657583137b22c5340f69bc688e8aa790d764d2306626524854d05d3fdc354d3a.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/2a40e56fc45cc090e186b26895891a228d736351a8793b36bca47534d8afa2fc.png)
+
+```text
+Márcia Pereira, [2026.12.20 21:20]
+Parabéns Olinda ganhas te o primeiro prémio de 100 usdt
+
+Suely Domingues, [2026.12.20 21:20]
+Parabéns 99
+
+Jorgedias, [2026.12.20 21:20]
+parabéns
+
+kaue, [2026.12.20 21:20]
+099 é meu!!!
+
+Marlon BRASIL, [2026.12.20 21:20]
+parabéns
+
+Vera, [2026.12.20 21:20]
+nós
+
+iris, [2026.12.20 21:20]
+Somos
+
+MORETTO, [2026.12.20 21:20]
+Congratulations
+
+Jorgedias, [2026.12.20 21:20]
+O pessoal
+
+maria quintinhas, [2026.12.20 21:20]
+Parabéns  aus vencedores
+
+Micaela.Costa, [2026.12.20 21:21]
+do agente
+
+FabioPires, [2026.12.20 21:21]
+My team TIMI....
+
+susana, [2026.12.20 21:21]
+parabéns
+
+Ligia, [2026.12.20 21:21]
+Parabéns
+
+Márcia Pereira, [2026.12.20 21:21]
+Parabéns a todos
+
+Vera, [2026.12.20 21:21]
+nós
+
+Ilto, [2026.12.20 21:21]
+Parabéns
+
+iris, [2026.12.20 21:21]
+Somos
+
+Jorgedias, [2026.12.20 21:21]
+o pessoal
+
+Micaela.Costa, [2026.12.20 21:21]
+do agente
+
+FabioPires, [2026.12.20 21:21]
+My team TIMI....
+
+Daisy, [2026.12.20 21:21]
+Parabéns aos vencedores
+
+Emília, [2026.12.20 21:21]
+Parabéns a todos!!
+
+Olga, [2026.12.20 21:21]
+parabéns
+
+iris, [2026.12.20 21:21]
+Ehhhhhh
+
+Sandra sousa, [2026.12.20 21:21]
+parabéns
+
+Márcia Pereira, [2026.12.20 21:21]
+Não se esqueçam que vamos entrar numa nova semana.
+
+cintia cortes, [2026.12.20 21:21]
+👏👏
+
+Nuno Rebelo, [2026.12.20 21:21]
+parabéns aos vencedores ✌👏👏👏👏👏💪
+
+carla, [2026.12.20 21:21]
+Parabéns 🎊
+
+Santana, [2026.12.20 21:21]
+parabéns a todos
+
+Vera, [2026.12.20 21:21]
+😎😎😎😎😎
+
+Salomé, [2026.12.20 21:21]
+parabéns Olinda 🥳🥳🥳👏
+
+Micaela.Costa, [2026.12.20 21:21]
+eeeeeeeee
+
+iris, [2026.12.20 21:21]
+É dele
+
+Alessandra, [2026.12.20 21:21]
+Obrigada Marcia
+
+Jorgedias, [2026.12.20 21:21]
+e dele
+
+Laura, [2026.12.20 21:21]
+parabéns a todos os vencedores
+
+Dulce, [2026.12.20 21:21]
+Parabéns a todos os vencedores.
+
+Micaela.Costa, [2026.12.20 21:21]
+é dele
+
+FabioPires, [2026.12.20 21:21]
+É dele
+
+iris, [2026.12.20 21:21]
+É dele
+
+Vera, [2026.12.20 21:21]
+É dele
+
+Richar, [2026.12.20 21:21]
+🫵
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/657583137b22c5340f69bc688e8aa790d764d2306626524854d05d3fdc354d3a.png)
+[Contexto 2](../../assets/originals/dc85fd394d262d9ede7f07980a2eb504f56a14f41afa997079f56e4da4e36729.png)
+[Contexto 3](../../assets/originals/7d7687791893f57b534f8c25da5472c7f779f128ba8dcfd0cbb3d2bd13267e61.png)
+[Contexto 4](../../assets/originals/848727057eb61d513d82e867339fc7fc59ae0e62bc746e379d2199312f1e7407.png)
+[Contexto 5](../../assets/originals/6c4757138e60b7169cc18197cdc5bd532f03c6d6c286b292ef92e8ee38f618e8.png)
+[Contexto 6](../../assets/originals/9a3cb8f85ddf6c5dcc72d3294851af540732c423d968d485b2ccd80e11dec469.png)
+[Contexto 7](../../assets/originals/69a19963a557c1997d5c2871dd4d393880aa8ad2738567a44cc5cbc5830c1215.png)
+[Contexto 8](../../assets/originals/2a40e56fc45cc090e186b26895891a228d736351a8793b36bca47534d8afa2fc.png)
+
