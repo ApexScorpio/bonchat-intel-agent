@@ -3932,3 +3932,218 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/7bd721cce8ca17f4b2bb8a3dd07062fec2c77e3bcd40660118a7032af10b63d3.png)
 [Contexto 2](../../assets/originals/1fb3ac0e7233762cccc9d5b53e5cb85bc4e112b15b50b4676b990be1cf606d72.png)
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/067ee3dcbedc9ba8547673cfc161b585eda4029adff269f32e74880d8b76610c.png)
+
+```text
+Nàdiia Pinto 🦋, [2026.12.21 13:13]
+[ Foto ]
+
+Sally, [2026.12.21 13:13]
+821868
+
+Nàdiia Pinto 🦋, [2026.12.21 13:13]
+Obrigada
+
+Nicoly, [2026.12.21 13:13]
+ok
+
+Sally, [2026.12.21 13:13]
+obrigada
+
+Ana pimpão, [2026.12.21 13:13]
+1.43
+
+Tiago, [2026.12.21 13:13]
+1.33 obrigado
+
+nathy, [2026.12.21 13:13]
+ok
+
+beto, [2026.12.21 13:13]
+Ok
+
+Natalya 🌺, [2026.12.21 13:13]
+1,45 Obrigada
+
+Lucília, [2026.12.21 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1fb3ac0e7233762cccc9d5b53e5cb85bc4e112b15b50b4676b990be1cf606d72.png)
+[Contexto 2](../../assets/originals/067ee3dcbedc9ba8547673cfc161b585eda4029adff269f32e74880d8b76610c.png)
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/f82126de4b1bdce77fa35c069bc22d68469cc9cb4285b892125a95e731f400d2.png)
+
+```text
+kruz, [2026.12.21 13:13]
+1,07 obrigado
+
+Nàdiia Pinto 🦋, [2026.12.21 13:13]
+[ Foto ]
+
+Sally, [2026.12.21 13:13]
+821868
+
+Nàdiia Pinto 🦋, [2026.12.21 13:13]
+Obrigada
+
+Nicoly, [2026.12.21 13:13]
+ok
+
+Sally, [2026.12.21 13:13]
+obrigada
+
+Ana pimpão, [2026.12.21 13:13]
+1.43
+
+Tiago, [2026.12.21 13:13]
+1.33 obrigado
+
+nathy, [2026.12.21 13:13]
+ok
+
+beto, [2026.12.21 13:13]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/067ee3dcbedc9ba8547673cfc161b585eda4029adff269f32e74880d8b76610c.png)
+[Contexto 2](../../assets/originals/f82126de4b1bdce77fa35c069bc22d68469cc9cb4285b892125a95e731f400d2.png)
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/d5b2b3d0c2707f8a57bdfd5c55af8b8149642c969e7e0c17db5695a11a68290d.png)
+
+```text
+deise, [2026.12.21 13:13]
+1.14
+
+Ester Nunes, [2026.12.21 13:13]
+1.58
+obrigada
+
+amaralguiamaral@gmail.com, [2026.12.21 13:13]
+Ok
+
+Rogerio, [2026.12.21 13:13]
+certo
+
+Diogo, [2026.12.21 13:13]
+821886
+
+kruz, [2026.12.21 13:13]
+1,07 obrigado
+
+Nàdiia Pinto 🦋, [2026.12.21 13:13]
+[ Foto ]
+
+Sally, [2026.12.21 13:13]
+821868
+
+Nàdiia Pinto 🦋, [2026.12.21 13:13]
+Obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/56439221e00ced42280d5bd2021ed47b950d6339908bb918e7281cd870e98ccc.png)
+[Contexto 2](../../assets/originals/d5b2b3d0c2707f8a57bdfd5c55af8b8149642c969e7e0c17db5695a11a68290d.png)
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/c852af3fafc2041966ba6cb6ad3f00b82105b93cb57535b380e7ded576526050.png)
+
+```text
+Silva, [2026.12.21 13:13]
+ok
+
+Wilson, [2026.12.21 13:13]
+Ok
+
+María, [2026.12.21 13:13]
+ok
+
+deise, [2026.12.21 13:13]
+1.14
+
+Ester Nunes, [2026.12.21 13:13]
+1.58
+obrigada
+
+amaralguiamaral@gmail.com, [2026.12.21 13:13]
+Ok
+
+Rogerio, [2026.12.21 13:13]
+certo
+
+Diogo, [2026.12.21 13:13]
+821886
+
+kruz, [2026.12.21 13:13]
+1,07 obrigado
+
+Nàdiia Pinto 🦋, [2026.12.21 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d5b2b3d0c2707f8a57bdfd5c55af8b8149642c969e7e0c17db5695a11a68290d.png)
+[Contexto 2](../../assets/originals/c852af3fafc2041966ba6cb6ad3f00b82105b93cb57535b380e7ded576526050.png)
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/1578f78ab1592cbec6061e5fc1f24edc457564a8f33d695341eb98b8dbbbe130.png)
+
+```text
+Dayellen, [2026.12.21 13:13]
+Ok
+
+Pedro Tomas, [2026.12.21 13:13]
+ok
+
+Genuino, [2026.12.21 13:13]
+Ok
+
+simone, [2026.12.21 13:13]
+ok
+
+RICKI PIRI, [2026.12.21 13:13]
+VAMOS!!!
+
+Silva, [2026.12.21 13:13]
+ok
+
+Wilson, [2026.12.21 13:13]
+Ok
+
+María, [2026.12.21 13:13]
+ok
+
+deise, [2026.12.21 13:13]
+1.14
+
+Ester Nunes, [2026.12.21 13:13]
+1.58
+obrigada
+
+amaralguiamaral@gmail.com, [2026.12.21 13:13]
+Ok
+
+Rogerio, [2026.12.21 13:13]
+certo
+
+Diogo, [2026.12.21 13:13]
+821886
+
+kruz, [2026.12.21 13:13]
+1,07 obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c852af3fafc2041966ba6cb6ad3f00b82105b93cb57535b380e7ded576526050.png)
+[Contexto 2](../../assets/originals/1578f78ab1592cbec6061e5fc1f24edc457564a8f33d695341eb98b8dbbbe130.png)
+
