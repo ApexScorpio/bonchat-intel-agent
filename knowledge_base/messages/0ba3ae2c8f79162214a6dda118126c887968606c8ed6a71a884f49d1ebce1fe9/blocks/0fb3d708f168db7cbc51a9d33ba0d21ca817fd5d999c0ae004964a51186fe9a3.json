@@ -1,0 +1,100 @@
+{
+  "raw_text": "KMBS, [2026.12.21 16:58]\r\nOlá a todos! Sou o kevellyn.\r\n\r\nConsegui recrutar o meu 5.º membro e alcancei o nível de Elite S!\r\n\r\nJá acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.\r\n\r\n🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.\r\n\r\n💰 **Total de recompensas recebidas: 354 USDT!**\r\n\r\nAgradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏\r\n\r\nTIMI BRASIL 🇧🇷✨ Gratidão!!\r\n\r\nvidoi, [2026.12.21 17:01]\r\nBoa noite\r\n\r\nSimoes1974, [2026.12.21 17:04]\r\n[ Foto ]",
+  "raw_sha256": "3d51d89416f9d4c88ea1b2ea84e14f18dae8b73e09de746cb303b2ae8c42e97a",
+  "native_headers": [
+    {
+      "author": "KMBS",
+      "date": "2026-12-21",
+      "time": "16:58",
+      "offset": 0
+    },
+    {
+      "author": "vidoi",
+      "date": "2026-12-21",
+      "time": "17:01",
+      "offset": 568
+    },
+    {
+      "author": "Simoes1974",
+      "date": "2026-12-21",
+      "time": "17:04",
+      "offset": 608
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    599,
+    196
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:25:59.746094",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.198288100073114,
+      "frame_hash": "69ac615ec746dd37195b7495780b55f59145a21420563d9c34f7f855aee01685"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 3,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 1.5034751000348479,
+      "visible_controls_before": 3,
+      "selected_visible_before": 3,
+      "frame_hash": "736a196642c63aa8987d3cc4f2e621e5f3c0f4fbfd8fcc67ae3ffb573c46fab1",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.5700674999970943,
+  "elapsed_seconds": 5.87822169996798,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "304f50fe4231ecb2e343a61d0f487dc621f3f356ba9c1e9a080a7c54401709ca",
+    "after_sha256": "304f50fe4231ecb2e343a61d0f487dc621f3f356ba9c1e9a080a7c54401709ca"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "69ac615ec746dd37195b7495780b55f59145a21420563d9c34f7f855aee01685",
+      "original_sha256": "d90b1e197d0fb6cd22f4f351d78e23e8474f4d1136e61412bda005c8b3eb0c00"
+    },
+    {
+      "frame_hash": "736a196642c63aa8987d3cc4f2e621e5f3c0f4fbfd8fcc67ae3ffb573c46fab1",
+      "original_sha256": "d90e3bffb6f60f062bba28888da40c5b5af95cb154cae21d55d236edcc868bdb"
+    }
+  ],
+  "frame_hash": "736a196642c63aa8987d3cc4f2e621e5f3c0f4fbfd8fcc67ae3ffb573c46fab1",
+  "original_sha256": "d90e3bffb6f60f062bba28888da40c5b5af95cb154cae21d55d236edcc868bdb",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "0fb3d708f168db7cbc51a9d33ba0d21ca817fd5d999c0ae004964a51186fe9a3",
+  "inherited_from_scan": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "context_images": [
+    {
+      "frame_hash": "69ac615ec746dd37195b7495780b55f59145a21420563d9c34f7f855aee01685",
+      "original_sha256": "d90b1e197d0fb6cd22f4f351d78e23e8474f4d1136e61412bda005c8b3eb0c00",
+      "image": "knowledge_base/assets/originals/d90b1e197d0fb6cd22f4f351d78e23e8474f4d1136e61412bda005c8b3eb0c00.png"
+    },
+    {
+      "frame_hash": "736a196642c63aa8987d3cc4f2e621e5f3c0f4fbfd8fcc67ae3ffb573c46fab1",
+      "original_sha256": "d90e3bffb6f60f062bba28888da40c5b5af95cb154cae21d55d236edcc868bdb",
+      "image": "knowledge_base/assets/originals/d90e3bffb6f60f062bba28888da40c5b5af95cb154cae21d55d236edcc868bdb.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/d90e3bffb6f60f062bba28888da40c5b5af95cb154cae21d55d236edcc868bdb.png",
+  "context_image_kind": "conversation_screenshot"
+}

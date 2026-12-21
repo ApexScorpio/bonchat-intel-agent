@@ -1,0 +1,106 @@
+{
+  "raw_text": "Mozi, [2026.12.21 17:36]\r\n[ Foto ]\r\n\r\nmiss, [2026.12.21 17:36]\r\nClaro quando se contacta um produto novo pela primeira vez ter alguém a orientar torna tudo muito mais fácil\r\n\r\nMozi, [2026.12.21 17:37]\r\nTambém já ajudei a minha família a preparar a conta TIMI MALL, que já tem 100 USDT carregados.\r\n\r\nRosangela, [2026.12.21 17:37]\r\n[ Foto ]",
+  "raw_sha256": "e30abf6ccbb76f8cba1fd9c77362090f37ebf4c14e44392b08e782f0143e3a02",
+  "native_headers": [
+    {
+      "author": "Mozi",
+      "date": "2026-12-21",
+      "time": "17:36",
+      "offset": 0
+    },
+    {
+      "author": "miss",
+      "date": "2026-12-21",
+      "time": "17:36",
+      "offset": 38
+    },
+    {
+      "author": "Mozi",
+      "date": "2026-12-21",
+      "time": "17:37",
+      "offset": 176
+    },
+    {
+      "author": "Rosangela",
+      "date": "2026-12-21",
+      "time": "17:37",
+      "offset": 300
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    551,
+    442
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:18:43.322040",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 1.2610813998617232,
+      "frame_hash": "8108a11bc1e78bd248030b82b3a721a0731752d94ee4a0aa45e2a150e15cb5a5"
+    },
+    {
+      "count": 4,
+      "retained_before_extension": 4,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 1.9786019001621753,
+      "visible_controls_before": 3,
+      "selected_visible_before": 3,
+      "frame_hash": "fa42c9efa509319638898ab8b422b63cc420f09793f8e8c91e5998d617f33de6",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.9624424998182803,
+  "elapsed_seconds": 5.837306899949908,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "ba96267b5743585b59387b4df8174970ae9e9fb668c37662a3c32b1d7b7c4c32",
+    "after_sha256": "ba96267b5743585b59387b4df8174970ae9e9fb668c37662a3c32b1d7b7c4c32"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "8108a11bc1e78bd248030b82b3a721a0731752d94ee4a0aa45e2a150e15cb5a5",
+      "original_sha256": "a22b3e0bc2bfbd081477bcc1a4bb7472918cd7f75412d3f59f06367c9c30aa64"
+    },
+    {
+      "frame_hash": "fa42c9efa509319638898ab8b422b63cc420f09793f8e8c91e5998d617f33de6",
+      "original_sha256": "8d4181dd6d280766dba514bda008c6f9b4e38cb3e9190492367065c66548f4b0"
+    }
+  ],
+  "frame_hash": "fa42c9efa509319638898ab8b422b63cc420f09793f8e8c91e5998d617f33de6",
+  "original_sha256": "8d4181dd6d280766dba514bda008c6f9b4e38cb3e9190492367065c66548f4b0",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "29199264ba0d46a1af1a93e9078e98a053a5677a61f1bba1e84c339a2bfd1b57",
+  "inherited_from_scan": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "context_images": [
+    {
+      "frame_hash": "8108a11bc1e78bd248030b82b3a721a0731752d94ee4a0aa45e2a150e15cb5a5",
+      "original_sha256": "a22b3e0bc2bfbd081477bcc1a4bb7472918cd7f75412d3f59f06367c9c30aa64",
+      "image": "knowledge_base/assets/originals/a22b3e0bc2bfbd081477bcc1a4bb7472918cd7f75412d3f59f06367c9c30aa64.png"
+    },
+    {
+      "frame_hash": "fa42c9efa509319638898ab8b422b63cc420f09793f8e8c91e5998d617f33de6",
+      "original_sha256": "8d4181dd6d280766dba514bda008c6f9b4e38cb3e9190492367065c66548f4b0",
+      "image": "knowledge_base/assets/originals/8d4181dd6d280766dba514bda008c6f9b4e38cb3e9190492367065c66548f4b0.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/8d4181dd6d280766dba514bda008c6f9b4e38cb3e9190492367065c66548f4b0.png",
+  "context_image_kind": "conversation_screenshot"
+}

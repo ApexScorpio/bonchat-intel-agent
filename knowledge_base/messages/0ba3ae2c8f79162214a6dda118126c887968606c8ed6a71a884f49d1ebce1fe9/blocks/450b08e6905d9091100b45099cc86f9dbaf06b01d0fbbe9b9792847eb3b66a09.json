@@ -1,0 +1,100 @@
+{
+  "raw_text": "Andreia Lima, [2026.12.21 16:46]\r\nApoiamos o gestor alexey para conquistar o prêmio de melhor gestor do Ano\r\n\r\nPri, [2026.12.21 16:47]\r\n[ Foto ]\r\n\r\nPri, [2026.12.21 16:47]\r\n[ Foto ]",
+  "raw_sha256": "d05baa4fc5348b63a5de5d6ff247b45d192c269447c05fc9d3495eb180f6a0b6",
+  "native_headers": [
+    {
+      "author": "Andreia Lima",
+      "date": "2026-12-21",
+      "time": "16:46",
+      "offset": 0
+    },
+    {
+      "author": "Pri",
+      "date": "2026-12-21",
+      "time": "16:47",
+      "offset": 111
+    },
+    {
+      "author": "Pri",
+      "date": "2026-12-21",
+      "time": "16:47",
+      "offset": 148
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    611,
+    218
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:32:15.100770",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "begin_elapsed_seconds": 1.218941800063476,
+      "frame_hash": "01436c2e6cbefc8d1e1e65bd47a771d2625c063fbb604ca87dc9af9296947944"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 2,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 2.0350571000017226,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "e1b121bfe7137d47d02d5dd18de6b89b1502bfd4c84ba31a0d72b74d75151631",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.7283534000162035,
+  "elapsed_seconds": 6.686462800018489,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "5e023bea1a8471b85e1954c5a27c4012013cf248439c52e1fa7f3f436cbdeca9",
+    "after_sha256": "5e023bea1a8471b85e1954c5a27c4012013cf248439c52e1fa7f3f436cbdeca9"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "01436c2e6cbefc8d1e1e65bd47a771d2625c063fbb604ca87dc9af9296947944",
+      "original_sha256": "bfee2df408c85358a32fe8cc297fc57dc7df0be2ba2b4bcde40b8bd499d205ab"
+    },
+    {
+      "frame_hash": "e1b121bfe7137d47d02d5dd18de6b89b1502bfd4c84ba31a0d72b74d75151631",
+      "original_sha256": "7109e70110f3b400fbb46e8716316f097e77854d97f87697e04d42a209f740bc"
+    }
+  ],
+  "frame_hash": "e1b121bfe7137d47d02d5dd18de6b89b1502bfd4c84ba31a0d72b74d75151631",
+  "original_sha256": "7109e70110f3b400fbb46e8716316f097e77854d97f87697e04d42a209f740bc",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "450b08e6905d9091100b45099cc86f9dbaf06b01d0fbbe9b9792847eb3b66a09",
+  "inherited_from_scan": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "context_images": [
+    {
+      "frame_hash": "01436c2e6cbefc8d1e1e65bd47a771d2625c063fbb604ca87dc9af9296947944",
+      "original_sha256": "bfee2df408c85358a32fe8cc297fc57dc7df0be2ba2b4bcde40b8bd499d205ab",
+      "image": "knowledge_base/assets/originals/bfee2df408c85358a32fe8cc297fc57dc7df0be2ba2b4bcde40b8bd499d205ab.png"
+    },
+    {
+      "frame_hash": "e1b121bfe7137d47d02d5dd18de6b89b1502bfd4c84ba31a0d72b74d75151631",
+      "original_sha256": "7109e70110f3b400fbb46e8716316f097e77854d97f87697e04d42a209f740bc",
+      "image": "knowledge_base/assets/originals/7109e70110f3b400fbb46e8716316f097e77854d97f87697e04d42a209f740bc.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/7109e70110f3b400fbb46e8716316f097e77854d97f87697e04d42a209f740bc.png",
+  "context_image_kind": "conversation_screenshot"
+}

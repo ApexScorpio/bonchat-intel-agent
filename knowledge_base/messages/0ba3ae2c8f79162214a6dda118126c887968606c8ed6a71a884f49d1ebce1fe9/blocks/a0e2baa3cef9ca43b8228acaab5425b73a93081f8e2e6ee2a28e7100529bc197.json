@@ -1,0 +1,112 @@
+{
+  "raw_text": "Fénix Infinity, [2026.12.21 15:59]\r\n[ Foto ]\r\n\r\noliveira, [2026.12.21 15:59]\r\nBoa tarde a todos\r\n\r\nSimoes1974, [2026.12.21 15:59]\r\n[ Foto ]\r\n\r\nPandora, [2026.12.21 15:59]\r\nboa tarde a todos!\r\n\r\nSimoes1974, [2026.12.21 15:59]\r\n[ Foto ]",
+  "raw_sha256": "06478ceecbe3a9841d126f523dbc2ccf3226d3a868e558437a1995b737f148ce",
+  "native_headers": [
+    {
+      "author": "Fénix Infinity",
+      "date": "2026-12-21",
+      "time": "15:59",
+      "offset": 0
+    },
+    {
+      "author": "oliveira",
+      "date": "2026-12-21",
+      "time": "15:59",
+      "offset": 48
+    },
+    {
+      "author": "Simoes1974",
+      "date": "2026-12-21",
+      "time": "15:59",
+      "offset": 99
+    },
+    {
+      "author": "Pandora",
+      "date": "2026-12-21",
+      "time": "15:59",
+      "offset": 143
+    },
+    {
+      "author": "Simoes1974",
+      "date": "2026-12-21",
+      "time": "15:59",
+      "offset": 194
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    580,
+    511
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T19:29:54.623849",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 5,
+      "visible_controls": 4,
+      "begin_elapsed_seconds": 1.3263721000403166,
+      "frame_hash": "1a16801326d79fc02883b80b9f03a3eb6988d94d63e6223cd4593aa1179a3784"
+    },
+    {
+      "count": 5,
+      "retained_before_extension": 5,
+      "wheel_step": 600,
+      "wheel_cap": 600,
+      "advance_elapsed_seconds": 1.8591622998937964,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "d6989ee3f05499c796cb5029a83eacba8ebd718f248ce8596a5ef487c8d987da",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.999850100139156,
+  "elapsed_seconds": 6.855376499937847,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "d2d84da174d974de71162aac19a668b17c6421375d4837cb1015af24a8acff1d",
+    "after_sha256": "d2d84da174d974de71162aac19a668b17c6421375d4837cb1015af24a8acff1d"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "1a16801326d79fc02883b80b9f03a3eb6988d94d63e6223cd4593aa1179a3784",
+      "original_sha256": "105a8015f7312439d5758664871e150ecf3c140677da045be6704d810901df4c"
+    },
+    {
+      "frame_hash": "d6989ee3f05499c796cb5029a83eacba8ebd718f248ce8596a5ef487c8d987da",
+      "original_sha256": "71adb8c67c2f0ab6f2f2566cd98e02516a9d3736903780c7ba6f9b2218defff2"
+    }
+  ],
+  "frame_hash": "d6989ee3f05499c796cb5029a83eacba8ebd718f248ce8596a5ef487c8d987da",
+  "original_sha256": "71adb8c67c2f0ab6f2f2566cd98e02516a9d3736903780c7ba6f9b2218defff2",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "a0e2baa3cef9ca43b8228acaab5425b73a93081f8e2e6ee2a28e7100529bc197",
+  "inherited_from_scan": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "context_images": [
+    {
+      "frame_hash": "1a16801326d79fc02883b80b9f03a3eb6988d94d63e6223cd4593aa1179a3784",
+      "original_sha256": "105a8015f7312439d5758664871e150ecf3c140677da045be6704d810901df4c",
+      "image": "knowledge_base/assets/originals/105a8015f7312439d5758664871e150ecf3c140677da045be6704d810901df4c.png"
+    },
+    {
+      "frame_hash": "d6989ee3f05499c796cb5029a83eacba8ebd718f248ce8596a5ef487c8d987da",
+      "original_sha256": "71adb8c67c2f0ab6f2f2566cd98e02516a9d3736903780c7ba6f9b2218defff2",
+      "image": "knowledge_base/assets/originals/71adb8c67c2f0ab6f2f2566cd98e02516a9d3736903780c7ba6f9b2218defff2.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/71adb8c67c2f0ab6f2f2566cd98e02516a9d3736903780c7ba6f9b2218defff2.png",
+  "context_image_kind": "conversation_screenshot"
+}

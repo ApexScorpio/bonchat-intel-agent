@@ -1,0 +1,106 @@
+{
+  "raw_text": "Sérgio, [2026.12.21 17:25]\r\nPodes primeiro dar atenção às ruas comerciais às zonas de atividades públicas e aos pontos de transbordo de transportes esses locais podem ter mais procura de deslocações\r\n\r\nSantos, [2026.12.21 17:27]\r\n[ Foto ]\r\n\r\nFátima Pires, [2026.12.21 17:28]\r\nMas também é preciso considerar o espaço de estacionamento e as condições das estradas não se pode olhar só para o fluxo de pessoas\r\n\r\nJoaquim, [2026.12.21 17:28]\r\n[ Foto ]",
+  "raw_sha256": "35af3a9b08dc1c6941ed734b840fffc031ee04072102e36e17215b5189623d3d",
+  "native_headers": [
+    {
+      "author": "Sérgio",
+      "date": "2026-12-21",
+      "time": "17:25",
+      "offset": 0
+    },
+    {
+      "author": "Santos",
+      "date": "2026-12-21",
+      "time": "17:27",
+      "offset": 202
+    },
+    {
+      "author": "Fátima Pires",
+      "date": "2026-12-21",
+      "time": "17:28",
+      "offset": 242
+    },
+    {
+      "author": "Joaquim",
+      "date": "2026-12-21",
+      "time": "17:28",
+      "offset": 411
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    619,
+    184
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:21:24.468560",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.1974882001522928,
+      "frame_hash": "27364abb6eb8023043486b73adbdb8cc4a42c5cd315d2cfdbd44f5b26653ef3a"
+    },
+    {
+      "count": 4,
+      "retained_before_extension": 3,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 2.0384974000044167,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "92589fb439c718af7043751289afaae47b0d2126b7ffbcf870d56e058a2f6d7b",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.7990003998856992,
+  "elapsed_seconds": 5.69584389985539,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "43a70c9ff946eba03a2e069bce2e1a3844f4ffc1782b339045eb9854cb84a34a",
+    "after_sha256": "43a70c9ff946eba03a2e069bce2e1a3844f4ffc1782b339045eb9854cb84a34a"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "27364abb6eb8023043486b73adbdb8cc4a42c5cd315d2cfdbd44f5b26653ef3a",
+      "original_sha256": "b4d126d715987db6badd098acbbf7ae8bfbeb8c9aacd2d350c59fb08c2747dce"
+    },
+    {
+      "frame_hash": "92589fb439c718af7043751289afaae47b0d2126b7ffbcf870d56e058a2f6d7b",
+      "original_sha256": "bb47599a86f112ab4c1848f1c7034209dfb657db13e2e89a51d6528ab6792494"
+    }
+  ],
+  "frame_hash": "92589fb439c718af7043751289afaae47b0d2126b7ffbcf870d56e058a2f6d7b",
+  "original_sha256": "bb47599a86f112ab4c1848f1c7034209dfb657db13e2e89a51d6528ab6792494",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "994ebc44866e64e2f6b2144a10d97460820130fd2fc223b78e2e39150ce04967",
+  "inherited_from_scan": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "context_images": [
+    {
+      "frame_hash": "27364abb6eb8023043486b73adbdb8cc4a42c5cd315d2cfdbd44f5b26653ef3a",
+      "original_sha256": "b4d126d715987db6badd098acbbf7ae8bfbeb8c9aacd2d350c59fb08c2747dce",
+      "image": "knowledge_base/assets/originals/b4d126d715987db6badd098acbbf7ae8bfbeb8c9aacd2d350c59fb08c2747dce.png"
+    },
+    {
+      "frame_hash": "92589fb439c718af7043751289afaae47b0d2126b7ffbcf870d56e058a2f6d7b",
+      "original_sha256": "bb47599a86f112ab4c1848f1c7034209dfb657db13e2e89a51d6528ab6792494",
+      "image": "knowledge_base/assets/originals/bb47599a86f112ab4c1848f1c7034209dfb657db13e2e89a51d6528ab6792494.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/bb47599a86f112ab4c1848f1c7034209dfb657db13e2e89a51d6528ab6792494.png",
+  "context_image_kind": "conversation_screenshot"
+}

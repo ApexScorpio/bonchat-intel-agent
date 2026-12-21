@@ -1,0 +1,106 @@
+{
+  "raw_text": "luckmorais, [2026.12.21 17:55]\r\n[ Foto ]\r\n\r\nLora, [2026.12.21 17:57]\r\n[ Foto ]\r\n\r\nSérgio, [2026.12.21 17:57]\r\nPodes primeiro apresentar o modo básico de utilização da bicicleta e as regras relevantes para o amigo não experimentar às cegas sem saber\r\n\r\nNarcilio Sales, [2026.12.21 17:57]\r\n[ Foto ]",
+  "raw_sha256": "ef9dd7208d6ad45c4aacc983737c089629abafd765cdb137f1d6e840a317a0e3",
+  "native_headers": [
+    {
+      "author": "luckmorais",
+      "date": "2026-12-21",
+      "time": "17:55",
+      "offset": 0
+    },
+    {
+      "author": "Lora",
+      "date": "2026-12-21",
+      "time": "17:57",
+      "offset": 44
+    },
+    {
+      "author": "Sérgio",
+      "date": "2026-12-21",
+      "time": "17:57",
+      "offset": 82
+    },
+    {
+      "author": "Narcilio Sales",
+      "date": "2026-12-21",
+      "time": "17:57",
+      "offset": 252
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    653,
+    178
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:10:01.455561",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 1.111229999922216,
+      "frame_hash": "42bcd55207d20200747ab1a5749bfb1d1796a209cd4c571fd9d1aad4493333a6"
+    },
+    {
+      "count": 4,
+      "retained_before_extension": 3,
+      "wheel_step": 600,
+      "wheel_cap": 600,
+      "advance_elapsed_seconds": 2.025942800100893,
+      "visible_controls_before": 1,
+      "selected_visible_before": 1,
+      "frame_hash": "7e9e5f390947d227a18ebd2649c8a447a38e9b9d95427ba4f17f3edf8ba68573",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.7450756998732686,
+  "elapsed_seconds": 7.546279200119898,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "e2f4c10feedd7155f1261972b6da4cedf2b3582bc898a1838f9bc4bc1af8823e",
+    "after_sha256": "e2f4c10feedd7155f1261972b6da4cedf2b3582bc898a1838f9bc4bc1af8823e"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "42bcd55207d20200747ab1a5749bfb1d1796a209cd4c571fd9d1aad4493333a6",
+      "original_sha256": "a582e3934a4ecc7354d48c9d7391838cd660b44a34cc5ca2723450176b075855"
+    },
+    {
+      "frame_hash": "7e9e5f390947d227a18ebd2649c8a447a38e9b9d95427ba4f17f3edf8ba68573",
+      "original_sha256": "7417b72baba7cf86710c01a79d00ff034f9977c41924a8b05ec019fdb9a32840"
+    }
+  ],
+  "frame_hash": "7e9e5f390947d227a18ebd2649c8a447a38e9b9d95427ba4f17f3edf8ba68573",
+  "original_sha256": "7417b72baba7cf86710c01a79d00ff034f9977c41924a8b05ec019fdb9a32840",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "4e79c6a149d65b1937955d2c7188844208ecab4a4d700bbe23a93852f8085a59",
+  "inherited_from_scan": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "context_images": [
+    {
+      "frame_hash": "42bcd55207d20200747ab1a5749bfb1d1796a209cd4c571fd9d1aad4493333a6",
+      "original_sha256": "a582e3934a4ecc7354d48c9d7391838cd660b44a34cc5ca2723450176b075855",
+      "image": "knowledge_base/assets/originals/a582e3934a4ecc7354d48c9d7391838cd660b44a34cc5ca2723450176b075855.png"
+    },
+    {
+      "frame_hash": "7e9e5f390947d227a18ebd2649c8a447a38e9b9d95427ba4f17f3edf8ba68573",
+      "original_sha256": "7417b72baba7cf86710c01a79d00ff034f9977c41924a8b05ec019fdb9a32840",
+      "image": "knowledge_base/assets/originals/7417b72baba7cf86710c01a79d00ff034f9977c41924a8b05ec019fdb9a32840.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/7417b72baba7cf86710c01a79d00ff034f9977c41924a8b05ec019fdb9a32840.png",
+  "context_image_kind": "conversation_screenshot"
+}

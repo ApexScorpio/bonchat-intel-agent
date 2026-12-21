@@ -1,0 +1,112 @@
+{
+  "raw_text": "Azorianguy, [2026.12.21 16:12]\r\n[ Foto ]\r\n\r\nFrancisco, [2026.12.21 16:12]\r\noi\r\n\r\nPatrícia, [2026.12.21 16:12]\r\n[ Foto ]\r\n\r\nScila, [2026.12.21 16:12]\r\n[ Vídeo ]\r\n\r\nPatrícia, [2026.12.21 16:12]\r\n[ Foto ]",
+  "raw_sha256": "7704671dcdc91f1353d1041be512eae86ab736485c3c1ee0616b156793020ca9",
+  "native_headers": [
+    {
+      "author": "Azorianguy",
+      "date": "2026-12-21",
+      "time": "16:12",
+      "offset": 0
+    },
+    {
+      "author": "Francisco",
+      "date": "2026-12-21",
+      "time": "16:12",
+      "offset": 44
+    },
+    {
+      "author": "Patrícia",
+      "date": "2026-12-21",
+      "time": "16:12",
+      "offset": 81
+    },
+    {
+      "author": "Scila",
+      "date": "2026-12-21",
+      "time": "16:12",
+      "offset": 123
+    },
+    {
+      "author": "Patrícia",
+      "date": "2026-12-21",
+      "time": "16:12",
+      "offset": 163
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    602,
+    463
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T19:14:01.180009",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.2508061998523772,
+      "frame_hash": "a71bbefd43964623880fea7c7dacdcffc3abe6a685b5846c0b53253aaec9e65e"
+    },
+    {
+      "count": 5,
+      "retained_before_extension": 4,
+      "wheel_step": 600,
+      "wheel_cap": 600,
+      "advance_elapsed_seconds": 2.0481183000374585,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "34b7fd74e2a8cbb3adbd6aba82d702475b63b7cab75dc23b3ae0e5171d57f706",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.524605300044641,
+  "elapsed_seconds": 6.6398991998285055,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "98b8721440753d8fafb4c2d84620319e9e27fe37e2f9a5a709eb3d6fd2ca8987",
+    "after_sha256": "98b8721440753d8fafb4c2d84620319e9e27fe37e2f9a5a709eb3d6fd2ca8987"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "a71bbefd43964623880fea7c7dacdcffc3abe6a685b5846c0b53253aaec9e65e",
+      "original_sha256": "3d9c97f369dc2216ec4961abd5632f5fc878d70415dd04e9e025794610bf15f7"
+    },
+    {
+      "frame_hash": "34b7fd74e2a8cbb3adbd6aba82d702475b63b7cab75dc23b3ae0e5171d57f706",
+      "original_sha256": "f9ed0ccd942c89092369da59c29cf8eaeb32aeee1db085d4c35f86a96b54abab"
+    }
+  ],
+  "frame_hash": "34b7fd74e2a8cbb3adbd6aba82d702475b63b7cab75dc23b3ae0e5171d57f706",
+  "original_sha256": "f9ed0ccd942c89092369da59c29cf8eaeb32aeee1db085d4c35f86a96b54abab",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "4ec35a75d4a5cb7125ce698acc076452695be6a78bf28ea7831a2b1d632756c0",
+  "inherited_from_scan": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "context_images": [
+    {
+      "frame_hash": "a71bbefd43964623880fea7c7dacdcffc3abe6a685b5846c0b53253aaec9e65e",
+      "original_sha256": "3d9c97f369dc2216ec4961abd5632f5fc878d70415dd04e9e025794610bf15f7",
+      "image": "knowledge_base/assets/originals/3d9c97f369dc2216ec4961abd5632f5fc878d70415dd04e9e025794610bf15f7.png"
+    },
+    {
+      "frame_hash": "34b7fd74e2a8cbb3adbd6aba82d702475b63b7cab75dc23b3ae0e5171d57f706",
+      "original_sha256": "f9ed0ccd942c89092369da59c29cf8eaeb32aeee1db085d4c35f86a96b54abab",
+      "image": "knowledge_base/assets/originals/f9ed0ccd942c89092369da59c29cf8eaeb32aeee1db085d4c35f86a96b54abab.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/f9ed0ccd942c89092369da59c29cf8eaeb32aeee1db085d4c35f86a96b54abab.png",
+  "context_image_kind": "conversation_screenshot"
+}

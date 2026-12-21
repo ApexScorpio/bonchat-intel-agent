@@ -1,0 +1,106 @@
+{
+  "raw_text": "Mary, [2026.12.21 14:35]\r\n[ Foto ]\r\n\r\nMary, [2026.12.21 14:35]\r\n[ Foto ]\r\n\r\nMary, [2026.12.21 14:37]\r\nAjudei o meu amigo a comprar o dispositivo T4. Ele pode usufruir de 5 dias de rendimentos do dispositivo T5, e eu também recebo uma recompensa extra de 50% sobre a comissão.\r\n\r\nMary, [2026.12.21 14:37]\r\n[ Foto ]",
+  "raw_sha256": "d3de3d1cdd40ba1b6cfc381de239c473c859724c7cb7c3fbde67d20da1c48cb8",
+  "native_headers": [
+    {
+      "author": "Mary",
+      "date": "2026-12-21",
+      "time": "14:35",
+      "offset": 0
+    },
+    {
+      "author": "Mary",
+      "date": "2026-12-21",
+      "time": "14:35",
+      "offset": 38
+    },
+    {
+      "author": "Mary",
+      "date": "2026-12-21",
+      "time": "14:37",
+      "offset": 76
+    },
+    {
+      "author": "Mary",
+      "date": "2026-12-21",
+      "time": "14:37",
+      "offset": 279
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    719,
+    709
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T19:44:51.797299",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.226479799952358,
+      "frame_hash": "2a8cbd64fe3cfdcbbc9783032ce6c47ae6bbe514a2eefb78a0f35e724fbcfe35"
+    },
+    {
+      "count": 4,
+      "retained_before_extension": 3,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 2.032497600186616,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "b0e4fb5c936fb200938e1ee949e0a7ca92f2e3f49e4b3634115ad96af0d804a4",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.595182599965483,
+  "elapsed_seconds": 6.536740500014275,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "65e98607525f0f71ab053040618acbe410f1eac2075e8662005e4996499b15a2",
+    "after_sha256": "65e98607525f0f71ab053040618acbe410f1eac2075e8662005e4996499b15a2"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "2a8cbd64fe3cfdcbbc9783032ce6c47ae6bbe514a2eefb78a0f35e724fbcfe35",
+      "original_sha256": "9c7f63be8df61e8a6cb6929539c59ae0986c18ebef83d507e3386fa9163f67d4"
+    },
+    {
+      "frame_hash": "b0e4fb5c936fb200938e1ee949e0a7ca92f2e3f49e4b3634115ad96af0d804a4",
+      "original_sha256": "2ef6ec25eb5674cd953919c7e5d905fedeecae6b77b02eb8af4cd3387efb18da"
+    }
+  ],
+  "frame_hash": "b0e4fb5c936fb200938e1ee949e0a7ca92f2e3f49e4b3634115ad96af0d804a4",
+  "original_sha256": "2ef6ec25eb5674cd953919c7e5d905fedeecae6b77b02eb8af4cd3387efb18da",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "20f5b00a3f9a2499e4a9d0e21699df9a951ea8c52023c53618191f9439f63715",
+  "inherited_from_scan": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "context_images": [
+    {
+      "frame_hash": "2a8cbd64fe3cfdcbbc9783032ce6c47ae6bbe514a2eefb78a0f35e724fbcfe35",
+      "original_sha256": "9c7f63be8df61e8a6cb6929539c59ae0986c18ebef83d507e3386fa9163f67d4",
+      "image": "knowledge_base/assets/originals/9c7f63be8df61e8a6cb6929539c59ae0986c18ebef83d507e3386fa9163f67d4.png"
+    },
+    {
+      "frame_hash": "b0e4fb5c936fb200938e1ee949e0a7ca92f2e3f49e4b3634115ad96af0d804a4",
+      "original_sha256": "2ef6ec25eb5674cd953919c7e5d905fedeecae6b77b02eb8af4cd3387efb18da",
+      "image": "knowledge_base/assets/originals/2ef6ec25eb5674cd953919c7e5d905fedeecae6b77b02eb8af4cd3387efb18da.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/2ef6ec25eb5674cd953919c7e5d905fedeecae6b77b02eb8af4cd3387efb18da.png",
+  "context_image_kind": "conversation_screenshot"
+}

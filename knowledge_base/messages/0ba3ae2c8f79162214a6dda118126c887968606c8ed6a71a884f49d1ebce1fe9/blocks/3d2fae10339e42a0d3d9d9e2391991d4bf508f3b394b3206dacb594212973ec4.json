@@ -1,0 +1,112 @@
+{
+  "raw_text": "Diogo Salvado, [2026.12.21 16:12]\r\n[ Foto ]\r\n\r\nDjeka, [2026.12.21 16:12]\r\nOk\r\n\r\nRosélia, [2026.12.21 16:12]\r\n[ Foto ]\r\n\r\nBeatriz, [2026.12.21 16:12]\r\nFoi\r\n\r\nMeire, [2026.12.21 16:12]\r\n[ Foto ]",
+  "raw_sha256": "c269f0bee4ad56b044b6bc5a137636fd1c6c5c56703e93d6bd9aa1a30b21e7c0",
+  "native_headers": [
+    {
+      "author": "Diogo Salvado",
+      "date": "2026-12-21",
+      "time": "16:12",
+      "offset": 0
+    },
+    {
+      "author": "Djeka",
+      "date": "2026-12-21",
+      "time": "16:12",
+      "offset": 47
+    },
+    {
+      "author": "Rosélia",
+      "date": "2026-12-21",
+      "time": "16:12",
+      "offset": 80
+    },
+    {
+      "author": "Beatriz",
+      "date": "2026-12-21",
+      "time": "16:12",
+      "offset": 121
+    },
+    {
+      "author": "Meire",
+      "date": "2026-12-21",
+      "time": "16:12",
+      "offset": 157
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    530,
+    426
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T19:16:37.048713",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 1.3331432999111712,
+      "frame_hash": "9e2e395d13efd78d7a3cb8ef4429bd0d3fec703bd481371afad89ce7cf267b1d"
+    },
+    {
+      "count": 5,
+      "retained_before_extension": 3,
+      "wheel_step": 600,
+      "wheel_cap": 600,
+      "advance_elapsed_seconds": 2.5429561000782996,
+      "visible_controls_before": 2,
+      "selected_visible_before": 1,
+      "frame_hash": "ae61f0b1f5f4f5f61a38d1f8b6980e5d4dd04a3fd45bb719961aea7dc8a7ad28",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.989799200091511,
+  "elapsed_seconds": 7.741669799899682,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "74a9bdc508eb3884a4b8a8590194ebda356d4cf05f5eb4c6e5d478a1048e00f5",
+    "after_sha256": "74a9bdc508eb3884a4b8a8590194ebda356d4cf05f5eb4c6e5d478a1048e00f5"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "9e2e395d13efd78d7a3cb8ef4429bd0d3fec703bd481371afad89ce7cf267b1d",
+      "original_sha256": "5c638de9f1a0e7315b6b23c24b9b0c5ff28c77448f98682c3fb0038feff29419"
+    },
+    {
+      "frame_hash": "ae61f0b1f5f4f5f61a38d1f8b6980e5d4dd04a3fd45bb719961aea7dc8a7ad28",
+      "original_sha256": "5cb0438a9568c3b057a98763e73f4a058c02f4a76b64dd7d6ae6ac5fb62e7620"
+    }
+  ],
+  "frame_hash": "ae61f0b1f5f4f5f61a38d1f8b6980e5d4dd04a3fd45bb719961aea7dc8a7ad28",
+  "original_sha256": "5cb0438a9568c3b057a98763e73f4a058c02f4a76b64dd7d6ae6ac5fb62e7620",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "3d2fae10339e42a0d3d9d9e2391991d4bf508f3b394b3206dacb594212973ec4",
+  "inherited_from_scan": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "context_images": [
+    {
+      "frame_hash": "9e2e395d13efd78d7a3cb8ef4429bd0d3fec703bd481371afad89ce7cf267b1d",
+      "original_sha256": "5c638de9f1a0e7315b6b23c24b9b0c5ff28c77448f98682c3fb0038feff29419",
+      "image": "knowledge_base/assets/originals/5c638de9f1a0e7315b6b23c24b9b0c5ff28c77448f98682c3fb0038feff29419.png"
+    },
+    {
+      "frame_hash": "ae61f0b1f5f4f5f61a38d1f8b6980e5d4dd04a3fd45bb719961aea7dc8a7ad28",
+      "original_sha256": "5cb0438a9568c3b057a98763e73f4a058c02f4a76b64dd7d6ae6ac5fb62e7620",
+      "image": "knowledge_base/assets/originals/5cb0438a9568c3b057a98763e73f4a058c02f4a76b64dd7d6ae6ac5fb62e7620.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/5cb0438a9568c3b057a98763e73f4a058c02f4a76b64dd7d6ae6ac5fb62e7620.png",
+  "context_image_kind": "conversation_screenshot"
+}

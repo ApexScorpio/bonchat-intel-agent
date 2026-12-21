@@ -1,0 +1,100 @@
+{
+  "raw_text": "Infante, [2026.12.21 16:31]\r\n[ Foto ]\r\n\r\nmiss, [2026.12.21 16:31]\r\nMeu Deus o salário de agente de nível 4 é mesmo muito generoso 😍👏🏻👏🏻\r\n\r\nCamila, [2026.12.21 16:31]\r\n[ Foto ]",
+  "raw_sha256": "d909ceda26c169c95bc2875906700b20fc0b7f3969c0c5f06417c9a461033b31",
+  "native_headers": [
+    {
+      "author": "Infante",
+      "date": "2026-12-21",
+      "time": "16:31",
+      "offset": 0
+    },
+    {
+      "author": "miss",
+      "date": "2026-12-21",
+      "time": "16:31",
+      "offset": 41
+    },
+    {
+      "author": "Camila",
+      "date": "2026-12-21",
+      "time": "16:31",
+      "offset": 139
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    581,
+    621
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:37:41.433671",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.184103700099513,
+      "frame_hash": "d86defd8e650e05f07f417f6a8417e2a9c5469afce4c06688a62e22a8ccad23f"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 3,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 1.6818777997978032,
+      "visible_controls_before": 3,
+      "selected_visible_before": 3,
+      "frame_hash": "8a350693f4a26c220109147318add4e71330a2ab87efb9d424ab97a05a6d6288",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.6997132999822497,
+  "elapsed_seconds": 5.21382370009087,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "65c7f6c9f6202160b363309e7ed07cc5f7c266aba7e0d69d12df6e6248af1c73",
+    "after_sha256": "65c7f6c9f6202160b363309e7ed07cc5f7c266aba7e0d69d12df6e6248af1c73"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "d86defd8e650e05f07f417f6a8417e2a9c5469afce4c06688a62e22a8ccad23f",
+      "original_sha256": "4a623827fcec4476679c25ec98511bd1b3174eaa327fcde5fdd257f11b52545d"
+    },
+    {
+      "frame_hash": "8a350693f4a26c220109147318add4e71330a2ab87efb9d424ab97a05a6d6288",
+      "original_sha256": "8b5748c7797452aad4b31b23a46f78837442188480861c30be507ec6cff66c9d"
+    }
+  ],
+  "frame_hash": "8a350693f4a26c220109147318add4e71330a2ab87efb9d424ab97a05a6d6288",
+  "original_sha256": "8b5748c7797452aad4b31b23a46f78837442188480861c30be507ec6cff66c9d",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "f7fa57a6ef52a386641d1f3110a25bc70542c4e8a7ee0046de6b452ca2a044c6",
+  "inherited_from_scan": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "context_images": [
+    {
+      "frame_hash": "d86defd8e650e05f07f417f6a8417e2a9c5469afce4c06688a62e22a8ccad23f",
+      "original_sha256": "4a623827fcec4476679c25ec98511bd1b3174eaa327fcde5fdd257f11b52545d",
+      "image": "knowledge_base/assets/originals/4a623827fcec4476679c25ec98511bd1b3174eaa327fcde5fdd257f11b52545d.png"
+    },
+    {
+      "frame_hash": "8a350693f4a26c220109147318add4e71330a2ab87efb9d424ab97a05a6d6288",
+      "original_sha256": "8b5748c7797452aad4b31b23a46f78837442188480861c30be507ec6cff66c9d",
+      "image": "knowledge_base/assets/originals/8b5748c7797452aad4b31b23a46f78837442188480861c30be507ec6cff66c9d.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/8b5748c7797452aad4b31b23a46f78837442188480861c30be507ec6cff66c9d.png",
+  "context_image_kind": "conversation_screenshot"
+}

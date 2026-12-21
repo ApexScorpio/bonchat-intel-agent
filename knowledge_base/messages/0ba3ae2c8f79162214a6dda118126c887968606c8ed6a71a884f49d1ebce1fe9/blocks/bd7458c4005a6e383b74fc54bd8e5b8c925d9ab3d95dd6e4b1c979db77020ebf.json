@@ -1,0 +1,97 @@
+{
+  "raw_text": "PROSPERA, [2026.12.21 14:29]\r\n[ Foto ]\r\n\r\nmiss, [2026.12.21 14:31]\r\n👏🏻👏🏻\r\n\r\nDani, [2026.12.21 14:33]\r\n👏👏\r\n\r\nTIMI--NO.08, [2026.12.21 14:34]\r\n[ Vídeo ]\r\n\r\nTIMI--NO.08, [2026.12.21 14:34]\r\n🎉🎉🎉Parabéns ao Rui pela promoção a S Elite!\r\n💰 Obteve com sucesso 300 USDT de recompensa Elite por formação de equipa! 💰\r\n\r\nMary, [2026.12.21 14:35]\r\n[ Foto ]",
+  "raw_sha256": "2cdd0ad8fd108ee70ec03b5040a00f82eff85ca4dfe76dd041aa56fa49c97533",
+  "native_headers": [
+    {
+      "author": "PROSPERA",
+      "date": "2026-12-21",
+      "time": "14:29",
+      "offset": 0
+    },
+    {
+      "author": "miss",
+      "date": "2026-12-21",
+      "time": "14:31",
+      "offset": 42
+    },
+    {
+      "author": "Dani",
+      "date": "2026-12-21",
+      "time": "14:33",
+      "offset": 76
+    },
+    {
+      "author": "TIMI--NO.08",
+      "date": "2026-12-21",
+      "time": "14:34",
+      "offset": 108
+    },
+    {
+      "author": "TIMI--NO.08",
+      "date": "2026-12-21",
+      "time": "14:34",
+      "offset": 154
+    },
+    {
+      "author": "Mary",
+      "date": "2026-12-21",
+      "time": "14:35",
+      "offset": 311
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    579,
+    315
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T21:16:56.061913",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 6,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 6,
+      "visible_controls": 5,
+      "begin_elapsed_seconds": 1.397370700025931,
+      "frame_hash": "65c339d3efa832fcda85578a0b388c974b5cccbf481de5b3267e39cfebc8803b"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.670591800007969,
+  "elapsed_seconds": 4.530024499865249,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "2164f76a19c11f82f4d76c749bf049525b045b7f76565ae2c0de73e2e1e02dfc",
+    "after_sha256": "2164f76a19c11f82f4d76c749bf049525b045b7f76565ae2c0de73e2e1e02dfc"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "65c339d3efa832fcda85578a0b388c974b5cccbf481de5b3267e39cfebc8803b",
+      "original_sha256": "3712e9cabe21d0e676dd2126b40e301185d4b312930b37a931292174164a9972"
+    }
+  ],
+  "frame_hash": "65c339d3efa832fcda85578a0b388c974b5cccbf481de5b3267e39cfebc8803b",
+  "original_sha256": "3712e9cabe21d0e676dd2126b40e301185d4b312930b37a931292174164a9972",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "bd7458c4005a6e383b74fc54bd8e5b8c925d9ab3d95dd6e4b1c979db77020ebf",
+  "context_images": [
+    {
+      "frame_hash": "65c339d3efa832fcda85578a0b388c974b5cccbf481de5b3267e39cfebc8803b",
+      "original_sha256": "3712e9cabe21d0e676dd2126b40e301185d4b312930b37a931292174164a9972",
+      "image": "knowledge_base/assets/originals/3712e9cabe21d0e676dd2126b40e301185d4b312930b37a931292174164a9972.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/3712e9cabe21d0e676dd2126b40e301185d4b312930b37a931292174164a9972.png",
+  "context_image_kind": "conversation_screenshot"
+}

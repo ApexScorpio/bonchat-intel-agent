@@ -1,0 +1,112 @@
+{
+  "raw_text": "edmar, [2026.12.21 16:22]\r\n[ Foto ]\r\n\r\ncosta, [2026.12.21 16:23]\r\n[ Foto ]\r\n\r\nedmar, [2026.12.21 16:23]\r\n1.47\r\n\r\nPatrícia, [2026.12.21 16:23]\r\n0.88\r\n\r\ncarlos, [2026.12.21 16:24]\r\n[ Foto ]",
+  "raw_sha256": "115a25298eba33133416043bd168659eb325dec03c13bb0a214bc6f65256aab1",
+  "native_headers": [
+    {
+      "author": "edmar",
+      "date": "2026-12-21",
+      "time": "16:22",
+      "offset": 0
+    },
+    {
+      "author": "costa",
+      "date": "2026-12-21",
+      "time": "16:23",
+      "offset": 39
+    },
+    {
+      "author": "edmar",
+      "date": "2026-12-21",
+      "time": "16:23",
+      "offset": 78
+    },
+    {
+      "author": "Patrícia",
+      "date": "2026-12-21",
+      "time": "16:23",
+      "offset": 113
+    },
+    {
+      "author": "carlos",
+      "date": "2026-12-21",
+      "time": "16:24",
+      "offset": 151
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    539,
+    651
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-21T18:46:22.868826",
+  "clipboard_owner_pid": 9172,
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 3,
+      "begin_elapsed_seconds": 1.1748238999862224,
+      "frame_hash": "2e98d5b2ed0714f76918d98974be06d8cd41616880b5c1176ea1493cb12ab652"
+    },
+    {
+      "count": 5,
+      "retained_before_extension": 4,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 1.9819636000320315,
+      "visible_controls_before": 3,
+      "selected_visible_before": 3,
+      "frame_hash": "6e30f46e94e62567a7e813091bf63c3f1597e8d932a0ffa36117d32948746b70",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.8679784000851214,
+  "elapsed_seconds": 5.645479199942201,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "e42b0ce9ce7dba15a7241ddd8aa79485b7877098b4c9b7fd94655570c36e54f6",
+    "after_sha256": "e42b0ce9ce7dba15a7241ddd8aa79485b7877098b4c9b7fd94655570c36e54f6"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "2e98d5b2ed0714f76918d98974be06d8cd41616880b5c1176ea1493cb12ab652",
+      "original_sha256": "534e6b36d49c05f6ada83eab9d287541e9c9683c1084f94ff533e00286d4ef2a"
+    },
+    {
+      "frame_hash": "6e30f46e94e62567a7e813091bf63c3f1597e8d932a0ffa36117d32948746b70",
+      "original_sha256": "e6fad6d9d6105b5bb753ffa2ccab7d0aef1dc6fd91d50dfe2fe1f34a4e57bc2a"
+    }
+  ],
+  "frame_hash": "6e30f46e94e62567a7e813091bf63c3f1597e8d932a0ffa36117d32948746b70",
+  "original_sha256": "e6fad6d9d6105b5bb753ffa2ccab7d0aef1dc6fd91d50dfe2fe1f34a4e57bc2a",
+  "scan_key": "0ba3ae2c8f79162214a6dda118126c887968606c8ed6a71a884f49d1ebce1fe9",
+  "block_id": "7869b03fa15cacc819a4489ad2d41d81f57787dc84809e00f49b32f8565b7af6",
+  "inherited_from_scan": "81b6643dad22aa04ba3dc01500c8ccac759f0257d2c4f82fffc1317c8ff5fb1a",
+  "context_images": [
+    {
+      "frame_hash": "2e98d5b2ed0714f76918d98974be06d8cd41616880b5c1176ea1493cb12ab652",
+      "original_sha256": "534e6b36d49c05f6ada83eab9d287541e9c9683c1084f94ff533e00286d4ef2a",
+      "image": "knowledge_base/assets/originals/534e6b36d49c05f6ada83eab9d287541e9c9683c1084f94ff533e00286d4ef2a.png"
+    },
+    {
+      "frame_hash": "6e30f46e94e62567a7e813091bf63c3f1597e8d932a0ffa36117d32948746b70",
+      "original_sha256": "e6fad6d9d6105b5bb753ffa2ccab7d0aef1dc6fd91d50dfe2fe1f34a4e57bc2a",
+      "image": "knowledge_base/assets/originals/e6fad6d9d6105b5bb753ffa2ccab7d0aef1dc6fd91d50dfe2fe1f34a4e57bc2a.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/e6fad6d9d6105b5bb753ffa2ccab7d0aef1dc6fd91d50dfe2fe1f34a4e57bc2a.png",
+  "context_image_kind": "conversation_screenshot"
+}
