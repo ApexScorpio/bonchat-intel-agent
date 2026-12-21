@@ -5942,3 +5942,147 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4f6f65bfb413944114691f00ccf0ab6fafcd9719eaefa6b511b3afcb5db3170a.png)
 [Contexto 8](../../assets/originals/1c7fbacad3f569149cc963b3797241dd3f3166617dd7b38dbeb3695774743240.png)
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/567f0e416be6c3e0e41bba1137b34bbb7ff5eccf01b47a40e9b422520c38260c.png)
+
+```text
+Carla, [2026.12.20 18:25]
+[ Foto ]
+
+Bob, [2026.12.20 18:27]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 45 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Bob, [2026.12.20 18:29]
+Olá! Vou partilhar contigo uma boa notícia: o pacote de boas-vindas para novos membros da TIMI MALL está aberto outra vez!
+
+Parceiros normais depositam 100 dólares, ciclo de 3 dias, recebem 125,55 dólares; agentes depositam 100 dólares, ciclo de 3 dias, recebem 145,55 dólares.
+
+Se nunca participaste nos benefícios da MALL, estás pronto para agarrar esta oportunidade desta vez?
+
+Nilza Batista, [2026.12.20 18:56]
+[ Foto ]
+
+castelejo, [2026.12.20 18:57]
+presente
+
+Israel Montes, [2026.12.20 18:57]
+[ Foto ]
+
+Nilza Batista, [2026.12.20 18:58]
+Agravando o jantar de ontem muito obrigado a todos
+
+TIMI, [2026.12.20 19:01]
+[ Foto ]
+
+TIMI, [2026.12.20 19:01]
+⏳ Contagem decrescente da campanha de benefícios: restam 5 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c7fbacad3f569149cc963b3797241dd3f3166617dd7b38dbeb3695774743240.png)
+[Contexto 2](../../assets/originals/73f19ece09f99d467689e180c1214562e426d317268234968e73de1f94648b2f.png)
+[Contexto 3](../../assets/originals/02d7875b50b46487646f1042837af6be08fad7179d489fe426f0e050e2429f83.png)
+[Contexto 4](../../assets/originals/f72a7841ca3542933b4f86924a2ccbdb133adbe59a65d95cd776edda47be9b6a.png)
+[Contexto 5](../../assets/originals/f86e8ce03136a396d44f467ccdd7029600f1d92764a1b662bcc8ae5db72578fc.png)
+[Contexto 6](../../assets/originals/d3d8e64937e3644e10fccb1991d8d2214d003035cef45842284d5ef62e30d761.png)
+[Contexto 7](../../assets/originals/c0ddfa5bc0b60de82a96c1465fe2a210f30cb9723775d926ad2ea915399511dc.png)
+[Contexto 8](../../assets/originals/567f0e416be6c3e0e41bba1137b34bbb7ff5eccf01b47a40e9b422520c38260c.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/b5e8641b33c19f2904f8864006976e77b5c3bbb4bbb7a89d40d2c7dc2bd24871.png)
+
+```text
+TIMI, [2026.12.20 18:12]
+⏳ Contagem decrescente da campanha de benefícios: restam 6 horas!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+jociel soares, [2026.12.20 18:12]
+[ Vídeo ]
+
+jociel soares, [2026.12.20 18:12]
+Boa tarde, todos  hj fiz um pequeno lanche com minha Equipa, e também  apresentei  a empresa  para 3 novos parceiros, que vão entrar  na timi a parte do mês. é sempre bom fazer uns eventos  assim para apresentar  a empresa  pra novos parceiros?
+Foi um sucesso  o encontro  todos eles estão  animados  pra entra na empresa, até  um deles mim  falou que se estivesse  recuso  ela entraria  hj mesmo?
+
+TIMI Mall — Administrador, [2026.12.20 18:14]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 45 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Odália, [2026.12.20 18:22]
+Também quero tirar o prémio da sorte
+
+Odália, [2026.12.20 18:23]
+Comprei a a T 4
+
+Carla, [2026.12.20 18:25]
+[ Foto ]
+
+Bob, [2026.12.20 18:27]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 45 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+Bob, [2026.12.20 18:29]
+Olá! Vou partilhar contigo uma boa notícia: o pacote de boas-vindas para novos membros da TIMI MALL está aberto outra vez!
+
+Parceiros normais depositam 100 dólares, ciclo de 3 dias, recebem 125,55 dólares; agentes depositam 100 dólares, ciclo de 3 dias, recebem 145,55 dólares.
+
+Se nunca participaste nos benefícios da MALL, estás pronto para agarrar esta oportunidade desta vez?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/567f0e416be6c3e0e41bba1137b34bbb7ff5eccf01b47a40e9b422520c38260c.png)
+[Contexto 2](../../assets/originals/68e1558ff950df5caca0719a1506e3e46f171a78b0d88d2f560a432df601cb15.png)
+[Contexto 3](../../assets/originals/d48e452990d0ed6b97a4b1157a4996548ed8a0e7e256975f2c8f45da94cb0f74.png)
+[Contexto 4](../../assets/originals/0bd0a982a1f7136c307c88ca8f0f49560f69e6eef08fc9a92a9625ea8bd1ca61.png)
+[Contexto 5](../../assets/originals/a15dbe58a3a86678985fd5a417b412a23720bc0572aadba640b5b87c7bb9a945.png)
+[Contexto 6](../../assets/originals/ab36ccef0a54896eed3116e5c0d8e5d0284fd611ab74fdebd00cfbbaf4c8ef36.png)
+[Contexto 7](../../assets/originals/214a4677acd12ca243fdd338f9b04801dbf48ea615e4adbdd2d1e019f5d28394.png)
+[Contexto 8](../../assets/originals/b5e8641b33c19f2904f8864006976e77b5c3bbb4bbb7a89d40d2c7dc2bd24871.png)
+
