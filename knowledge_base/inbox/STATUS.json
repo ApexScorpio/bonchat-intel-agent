@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-21T10:54:35.959013",
+  "at": "2026-12-21T10:55:59.158149",
   "mode": "text_only",
   "shift": "RECUPERACAO_20_12_V4",
   "target_date": "2026-12-20",
@@ -116,8 +116,8 @@
       "reason": "leitura nativa por lotes",
       "read_complete": false,
       "scan_key": "77dd2a1ab1fc38c1be1fdbf804d94105f06a18d935a4eda318fbf76663d6d3e9",
-      "frames": 231,
-      "native_blocks": 46,
+      "frames": 246,
+      "native_blocks": 48,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -144,14 +144,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 65,
-    "native_copy_seconds": 293.397,
+    "native_copy_calls": 67,
+    "native_copy_seconds": 301.923,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 2677.844,
-    "native_batch_elapsed_seconds": 1993.126,
-    "native_batch_views": 409,
-    "native_batch_messages": 438
+    "elapsed_seconds": 2761.047,
+    "native_batch_elapsed_seconds": 2067.446,
+    "native_batch_views": 425,
+    "native_batch_messages": 450
   },
   "purpose": null,
   "scope_id": null,
@@ -2203,9 +2203,9 @@
     {
       "scan_key": "77dd2a1ab1fc38c1be1fdbf804d94105f06a18d935a4eda318fbf76663d6d3e9",
       "channel": "Equipa de Agentes de Elite da TIMI",
-      "frames": 231,
+      "frames": 246,
       "captured_at": "2026-12-21T10:28:55.866241"
     }
   ],
-  "latest_native_commit": "211038d378413458c0cccd568f825cb1d102edee"
+  "latest_native_commit": "44d3671ca762271385fc68c35ed95c7f2ec943ea"
 }
