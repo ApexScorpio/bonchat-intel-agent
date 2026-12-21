@@ -1441,3 +1441,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fe91d5b4ca602d07b5ea6f8449ad6e6caa666ffbcf06f528284cc707f37e6801.png)
 [Contexto 8](../../assets/originals/a9a8ab71674eea2d349be264949c83d81b2f296c70ce698945ad979b92dd5dcf.png)
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/4f9b670cea66597a1a69fd3ca3a3647e1e4edf7d8c0e0d4280decb08d97f0def.png)
+
+```text
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:56]
+obrigada Theodore, por este  momento tao gratificante.. almoço em familia..top
+
+Sílvia Diogo, [2026.12.20 23:06]
+⏳ Contagem decrescente da campanha de benefícios: resta menos de 1 hora!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Theodore, [2026.12.20 23:46]
+[ Vídeo ]
+
+Theodore, [2026.12.20 23:47]
+TIMI — Ação de doação de amor ao Lar de Crianças de Cidade Ocidental, Goiás, Brasil
+
+Amor que aquece, ação que cuida!
+
+Recentemente, a TIMI visitou o Lar de Crianças de Cidade Ocidental, em Goiás, Brasil, levando bens essenciais e carinho sincero, assumindo na prática a sua responsabilidade social.
+
+❤️ Que o amor continue e que o calor caminhe connosco!
+
+Theodore, [2026.12.20 23:47]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9a8ab71674eea2d349be264949c83d81b2f296c70ce698945ad979b92dd5dcf.png)
+[Contexto 2](../../assets/originals/6bdd528047d723c1a56819fc3a4e74a5a86b518076e9e6f6902189269008d2cf.png)
+[Contexto 3](../../assets/originals/87a82383db8037eb4b02def72608938f498392d64365ae37eae962bd029262e2.png)
+[Contexto 4](../../assets/originals/c4a45e663792bbff663bcb5f13a855b2df80d2ef56d5a95723a6e17413c291c8.png)
+[Contexto 5](../../assets/originals/decd33a9e011edf4e3e54679481bcf24eaef17fc98ea261ac5f45965fef5bc02.png)
+[Contexto 6](../../assets/originals/e5ac1557532232236af79f207e5830f41fd8b5e525aefaab68eb1bc319adee0e.png)
+[Contexto 7](../../assets/originals/d2566e1c54269eee1b0626dcfb136e26d39dfb570673a8e7208e68b1aca47fef.png)
+[Contexto 8](../../assets/originals/4f9b670cea66597a1a69fd3ca3a3647e1e4edf7d8c0e0d4280decb08d97f0def.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/cd28633d25fe5c263aa6ae6c25102c04917458a42af22ed149964ec0989dee2a.png)
+
+```text
+Selma Flor., [2026.12.20 22:51]
+Obrigada Theodore por proporcionar momentos de aprendizagem, crescimento, convivio, e muitas gargalhadas.
+A TIMI É TUDO DE BOM.
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+
+Sónia Santos, [2026.12.20 22:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c7393a6e328f49fe7139aa440dd77565419496aeec4d84cd86dffa9b0da515a1.png)
+[Contexto 2](../../assets/originals/b627b0b3797e307197d58c6e3e95dd67404be2e6fb3337bbbb1672a5aef2f30e.png)
+[Contexto 3](../../assets/originals/77743fe1f2c0ba878363eee52b10cc8da120cbec8d24a26eb8bef6e43d0399e9.png)
+[Contexto 4](../../assets/originals/65b6f699397a2f9164e625dd955f309f672e62e5d59b87282fcd8f922bc1a8c9.png)
+[Contexto 5](../../assets/originals/108b1712771afc281f828e9b5ef9e915479febb1e55f7b737a713408bdce50ad.png)
+[Contexto 6](../../assets/originals/d75da5fee9225fc38be62e791cca45f0200c4d940e13230f200f93b0e3605b67.png)
+[Contexto 7](../../assets/originals/c24f1a11ea2697ec54f4844650bdb8dab1d5732e443a55ed243bc135bfdc317c.png)
+[Contexto 8](../../assets/originals/cd28633d25fe5c263aa6ae6c25102c04917458a42af22ed149964ec0989dee2a.png)
+
