@@ -5331,3 +5331,143 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/6c4f027ca770f7dab6dffc36fc56451777a19204fa408bbebcce3bcc96705b6c.png)
 [Contexto 2](../../assets/originals/7518472cae980ce8fa0df5123d23be12dec72bfd95b3276b105c252ee07a1022.png)
 
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/4a2e56ccfd3aca000b28aa9a00f36d89a62ef77db2f083fd2fe21f794716beac.png)
+
+```text
+Carlos Nazaré, [2026.12.21 16:29]
+[ Foto ]
+
+Dai, [2026.12.21 16:30]
+[ Foto ]
+
+Moura, [2026.12.21 16:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7518472cae980ce8fa0df5123d23be12dec72bfd95b3276b105c252ee07a1022.png)
+[Contexto 2](../../assets/originals/4a2e56ccfd3aca000b28aa9a00f36d89a62ef77db2f083fd2fe21f794716beac.png)
+
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/507eecc07eefc85fa9924baf3a3a749846c89a719ca119dc94c2c5628b427632.png)
+
+```text
+Carlos Nazaré, [2026.12.21 16:29]
+[ Foto ]
+
+Dai, [2026.12.21 16:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/80a0d932f632e4f392b30de1959db530c45d98702233ca8a6360b1e7d2122fca.png)
+[Contexto 2](../../assets/originals/507eecc07eefc85fa9924baf3a3a749846c89a719ca119dc94c2c5628b427632.png)
+
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/2cd1624c026f8c3179a0c558d703fc9ebc971e2fbc36f581a5b3d765ed5d929a.png)
+
+```text
+Yolanda, [2026.12.21 16:29]
+[ Foto ]
+
+Carlos Nazaré, [2026.12.21 16:29]
+[ Foto ]
+
+Dai, [2026.12.21 16:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/507eecc07eefc85fa9924baf3a3a749846c89a719ca119dc94c2c5628b427632.png)
+[Contexto 2](../../assets/originals/2cd1624c026f8c3179a0c558d703fc9ebc971e2fbc36f581a5b3d765ed5d929a.png)
+
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/358a9937cc85f81d514f2cfea8f1a3b19f7a483d4839e1688f6c3b1dae44258c.png)
+
+```text
+Yolanda, [2026.12.21 16:29]
+[ Foto ]
+
+Carlos Nazaré, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2cd1624c026f8c3179a0c558d703fc9ebc971e2fbc36f581a5b3d765ed5d929a.png)
+[Contexto 2](../../assets/originals/358a9937cc85f81d514f2cfea8f1a3b19f7a483d4839e1688f6c3b1dae44258c.png)
+
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/6254336db533cf9679d3917329688e46c284fc0989e852ef7410131fe252ba3d.png)
+
+```text
+ira, [2026.12.21 16:29]
+[ Foto ]
+
+Yolanda, [2026.12.21 16:29]
+[ Foto ]
+
+Carlos Nazaré, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/358a9937cc85f81d514f2cfea8f1a3b19f7a483d4839e1688f6c3b1dae44258c.png)
+[Contexto 2](../../assets/originals/6254336db533cf9679d3917329688e46c284fc0989e852ef7410131fe252ba3d.png)
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/af666f2511eaa95b48f6fa5e2ad2d1c7d71b31449e25c5af33e3b385134dbf27.png)
+
+```text
+ira, [2026.12.21 16:29]
+[ Foto ]
+
+Yolanda, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6254336db533cf9679d3917329688e46c284fc0989e852ef7410131fe252ba3d.png)
+[Contexto 2](../../assets/originals/af666f2511eaa95b48f6fa5e2ad2d1c7d71b31449e25c5af33e3b385134dbf27.png)
+
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/5af3e87f86a5691d5d5b53fb18af91bc56e38c23c265895d3b2c58e273b5536f.png)
+
+```text
+Yolanda, [2026.12.21 16:29]
+[ Foto ]
+
+ira, [2026.12.21 16:29]
+[ Foto ]
+
+Yolanda, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/af666f2511eaa95b48f6fa5e2ad2d1c7d71b31449e25c5af33e3b385134dbf27.png)
+[Contexto 2](../../assets/originals/5af3e87f86a5691d5d5b53fb18af91bc56e38c23c265895d3b2c58e273b5536f.png)
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/937554dee04b7d1fcaa293e8ac385cb303588d4fcf86d64e25e58aa501b9c47c.png)
+
+```text
+Yolanda, [2026.12.21 16:29]
+[ Foto ]
+
+ira, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5af3e87f86a5691d5d5b53fb18af91bc56e38c23c265895d3b2c58e273b5536f.png)
+[Contexto 2](../../assets/originals/937554dee04b7d1fcaa293e8ac385cb303588d4fcf86d64e25e58aa501b9c47c.png)
+
