@@ -11069,3 +11069,104 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/212851a099ada6c9278c6023d3288ab3a6c0232c74ac576494bb57f79d41a32c.png)
 [Contexto 2](../../assets/originals/2e18b6d07b9e48621326e87249878487fe96e8ed29d9dbc12ecb2901491dc8e7.png)
 
+## Bloco 474
+
+[Imagem de contexto](../../assets/originals/4f5ec03470b472323d72b9546141c6e13904b4543e5c5dd5b4854b8bc059849b.png)
+
+```text
+Manzoni, [2026.12.21 16:12]
+Sim
+
+Neusa, [2026.12.21 16:12]
+[ Foto ]
+
+Tavares, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2e18b6d07b9e48621326e87249878487fe96e8ed29d9dbc12ecb2901491dc8e7.png)
+[Contexto 2](../../assets/originals/4f5ec03470b472323d72b9546141c6e13904b4543e5c5dd5b4854b8bc059849b.png)
+
+## Bloco 475
+
+[Imagem de contexto](../../assets/originals/e8b95fbbf69e979d92f456181654c4e16df6e71bbbcddbd1d3c27e85eb559821.png)
+
+```text
+figueira, [2026.12.21 16:12]
+[ Foto ]
+
+Manzoni, [2026.12.21 16:12]
+Sim
+
+Neusa, [2026.12.21 16:12]
+[ Foto ]
+
+Tavares, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f5ec03470b472323d72b9546141c6e13904b4543e5c5dd5b4854b8bc059849b.png)
+[Contexto 2](../../assets/originals/e8b95fbbf69e979d92f456181654c4e16df6e71bbbcddbd1d3c27e85eb559821.png)
+
+## Bloco 476
+
+[Imagem de contexto](../../assets/originals/50984f9814fc8fefc738c9dc82ac78abd7b084ba73a86bcb2ab9ec2c6fc10870.png)
+
+```text
+figueira, [2026.12.21 16:12]
+[ Foto ]
+
+Manzoni, [2026.12.21 16:12]
+Sim
+
+Neusa, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e8b95fbbf69e979d92f456181654c4e16df6e71bbbcddbd1d3c27e85eb559821.png)
+[Contexto 2](../../assets/originals/50984f9814fc8fefc738c9dc82ac78abd7b084ba73a86bcb2ab9ec2c6fc10870.png)
+
+## Bloco 477
+
+[Imagem de contexto](../../assets/originals/ae49ee1b95cc3beb39d0c48a6f3fa88ac5261a23c0957f37760b6714e07c6980.png)
+
+```text
+Pedro Valente, [2026.12.21 16:12]
+[ Foto ]
+
+figueira, [2026.12.21 16:12]
+[ Foto ]
+
+Manzoni, [2026.12.21 16:12]
+Sim
+
+Neusa, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/50984f9814fc8fefc738c9dc82ac78abd7b084ba73a86bcb2ab9ec2c6fc10870.png)
+[Contexto 2](../../assets/originals/ae49ee1b95cc3beb39d0c48a6f3fa88ac5261a23c0957f37760b6714e07c6980.png)
+
+## Bloco 478
+
+[Imagem de contexto](../../assets/originals/e3f66930dd8eeec631e574338e1d8f5a4daf4577dd4dbd9fb63620b3bf2455e5.png)
+
+```text
+Pedro Valente, [2026.12.21 16:12]
+[ Foto ]
+
+figueira, [2026.12.21 16:12]
+[ Foto ]
+
+Manzoni, [2026.12.21 16:12]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1eae0e04cffa30bee64e61555963314ed3bb73f2863fd0a93bfb2cc9dbfecc08.png)
+[Contexto 2](../../assets/originals/e3f66930dd8eeec631e574338e1d8f5a4daf4577dd4dbd9fb63620b3bf2455e5.png)
+
