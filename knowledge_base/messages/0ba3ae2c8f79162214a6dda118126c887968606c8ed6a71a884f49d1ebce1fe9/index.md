@@ -15820,3 +15820,193 @@ Mary, [2026.12.21 14:35]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/3712e9cabe21d0e676dd2126b40e301185d4b312930b37a931292174164a9972.png)
 
+## Bloco 628
+
+[Imagem de contexto](../../assets/originals/5070dd1976728f5c70390de83bf3d3fd55757b004e56c7bcb876ce0607651fae.png)
+
+```text
+PROSPERA, [2026.12.21 14:29]
+[ Foto ]
+
+miss, [2026.12.21 14:31]
+👏🏻👏🏻
+
+Dani, [2026.12.21 14:33]
+👏👏
+
+TIMI--NO.08, [2026.12.21 14:34]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 14:34]
+🎉🎉🎉Parabéns ao Rui pela promoção a S Elite!
+💰 Obteve com sucesso 300 USDT de recompensa Elite por formação de equipa! 💰
+
+Mary, [2026.12.21 14:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3712e9cabe21d0e676dd2126b40e301185d4b312930b37a931292174164a9972.png)
+[Contexto 2](../../assets/originals/5070dd1976728f5c70390de83bf3d3fd55757b004e56c7bcb876ce0607651fae.png)
+
+## Bloco 629
+
+[Imagem de contexto](../../assets/originals/1a69935dfb1dd2b15462dd2150c2c48774a0e60ca42be73bbe41235309796b11.png)
+
+```text
+PROSPERA, [2026.12.21 14:29]
+[ Foto ]
+
+PROSPERA, [2026.12.21 14:29]
+[ Foto ]
+
+miss, [2026.12.21 14:31]
+👏🏻👏🏻
+
+Dani, [2026.12.21 14:33]
+👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45b928db4ff4f821b4685755a7272853027532399fa4590ffa1aeda75e2b0b5c.png)
+[Contexto 2](../../assets/originals/1a69935dfb1dd2b15462dd2150c2c48774a0e60ca42be73bbe41235309796b11.png)
+
+## Bloco 630
+
+[Imagem de contexto](../../assets/originals/c7b87023958036e495b960fcdc7b5ffa5726249baba1d779b70b90b9be18f1ac.png)
+
+```text
+PROSPERA, [2026.12.21 14:29]
+[ Foto ]
+
+PROSPERA, [2026.12.21 14:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a69935dfb1dd2b15462dd2150c2c48774a0e60ca42be73bbe41235309796b11.png)
+[Contexto 2](../../assets/originals/c7b87023958036e495b960fcdc7b5ffa5726249baba1d779b70b90b9be18f1ac.png)
+
+## Bloco 631
+
+[Imagem de contexto](../../assets/originals/e5f55f8e78aa3bf481f8dfb50723dd35342feea58b27f0ce805aafeab600bf62.png)
+
+```text
+TIMI--NO.08, [2026.12.21 14:27]
+❤️ TIMI — doação de caridade, para que o amor e a ternura caminhem juntos!
+
+A 20 de dezembro de 2026, a TIMI doou alimentos e bens de primeira necessidade ao lar de acolhimento infantil de Hidrolândia, no estado de Goiás, Brasil, levando cuidado e ternura às crianças, e recebeu um certificado de agradecimento emitido pelo lar.
+
+A TIMI não só valoriza o desenvolvimento da empresa, como também dá importância ao cumprimento da responsabilidade social, transmitindo amor e energia positiva através de ações concretas.
+
+Esperamos que cada vez mais parceiros participem em causas de bem-estar público, para que cada gesto de bondade se transforme numa força calorosa, leve esperança a mais pessoas que precisam de ajuda e crie juntos um futuro ainda melhor! ❤️
+
+PROSPERA, [2026.12.21 14:29]
+[ Foto ]
+
+PROSPERA, [2026.12.21 14:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c7b87023958036e495b960fcdc7b5ffa5726249baba1d779b70b90b9be18f1ac.png)
+[Contexto 2](../../assets/originals/e5f55f8e78aa3bf481f8dfb50723dd35342feea58b27f0ce805aafeab600bf62.png)
+
+## Bloco 632
+
+[Imagem de contexto](../../assets/originals/308442f6158d337131389cadbdb8de71db5870473bd4d89999365f53c8e942c2.png)
+
+```text
+TIMI--NO.08, [2026.12.21 14:27]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 14:27]
+❤️ TIMI — doação de caridade, para que o amor e a ternura caminhem juntos!
+
+A 20 de dezembro de 2026, a TIMI doou alimentos e bens de primeira necessidade ao lar de acolhimento infantil de Hidrolândia, no estado de Goiás, Brasil, levando cuidado e ternura às crianças, e recebeu um certificado de agradecimento emitido pelo lar.
+
+A TIMI não só valoriza o desenvolvimento da empresa, como também dá importância ao cumprimento da responsabilidade social, transmitindo amor e energia positiva através de ações concretas.
+
+Esperamos que cada vez mais parceiros participem em causas de bem-estar público, para que cada gesto de bondade se transforme numa força calorosa, leve esperança a mais pessoas que precisam de ajuda e crie juntos um futuro ainda melhor! ❤️
+
+PROSPERA, [2026.12.21 14:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e5f55f8e78aa3bf481f8dfb50723dd35342feea58b27f0ce805aafeab600bf62.png)
+[Contexto 2](../../assets/originals/308442f6158d337131389cadbdb8de71db5870473bd4d89999365f53c8e942c2.png)
+
+## Bloco 633
+
+[Imagem de contexto](../../assets/originals/1414f1b256b831abaac72d18ab98d867e9dac8f06f000be7c76d81848c829fd9.png)
+
+```text
+Rodrigo, [2026.12.21 14:27]
+Olá a todos! Sou o Rodrigo.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 326 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+TIMI--NO.08, [2026.12.21 14:27]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 14:27]
+❤️ TIMI — doação de caridade, para que o amor e a ternura caminhem juntos!
+
+A 20 de dezembro de 2026, a TIMI doou alimentos e bens de primeira necessidade ao lar de acolhimento infantil de Hidrolândia, no estado de Goiás, Brasil, levando cuidado e ternura às crianças, e recebeu um certificado de agradecimento emitido pelo lar.
+
+A TIMI não só valoriza o desenvolvimento da empresa, como também dá importância ao cumprimento da responsabilidade social, transmitindo amor e energia positiva através de ações concretas.
+
+Esperamos que cada vez mais parceiros participem em causas de bem-estar público, para que cada gesto de bondade se transforme numa força calorosa, leve esperança a mais pessoas que precisam de ajuda e crie juntos um futuro ainda melhor! ❤️
+
+PROSPERA, [2026.12.21 14:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/308442f6158d337131389cadbdb8de71db5870473bd4d89999365f53c8e942c2.png)
+[Contexto 2](../../assets/originals/1414f1b256b831abaac72d18ab98d867e9dac8f06f000be7c76d81848c829fd9.png)
+
+## Bloco 634
+
+[Imagem de contexto](../../assets/originals/b8de12f276d12ef13f3c891298d8b009c2045f0a2dfbfd2a0c9311fc9d482d8a.png)
+
+```text
+Rodrigo, [2026.12.21 14:27]
+Olá a todos! Sou o Rodrigo.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 326 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+TIMI--NO.08, [2026.12.21 14:27]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 14:27]
+❤️ TIMI — doação de caridade, para que o amor e a ternura caminhem juntos!
+
+A 20 de dezembro de 2026, a TIMI doou alimentos e bens de primeira necessidade ao lar de acolhimento infantil de Hidrolândia, no estado de Goiás, Brasil, levando cuidado e ternura às crianças, e recebeu um certificado de agradecimento emitido pelo lar.
+
+A TIMI não só valoriza o desenvolvimento da empresa, como também dá importância ao cumprimento da responsabilidade social, transmitindo amor e energia positiva através de ações concretas.
+
+Esperamos que cada vez mais parceiros participem em causas de bem-estar público, para que cada gesto de bondade se transforme numa força calorosa, leve esperança a mais pessoas que precisam de ajuda e crie juntos um futuro ainda melhor! ❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1414f1b256b831abaac72d18ab98d867e9dac8f06f000be7c76d81848c829fd9.png)
+[Contexto 2](../../assets/originals/b8de12f276d12ef13f3c891298d8b009c2045f0a2dfbfd2a0c9311fc9d482d8a.png)
+
