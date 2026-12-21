@@ -973,3 +973,73 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f677a99219342ae531d90bf8d93a103a679576fc19f1c966be83265f02e6c992.png)
 [Contexto 8](../../assets/originals/83606792a1757197169ab4d938dfc09b50bf350d97a447c0547e41f96bedcad7.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/a6a56a44a863671897408b725b317f2497305a56fdfe311d92c0bf88a0b1fb5b.png)
+
+```text
+Rafa, [2026.12.20 20:51]
+[ Foto ]
+
+Rafa, [2026.12.20 20:51]
+[ Foto ]
+
+Vailavai, [2026.12.20 20:51]
+Depois de verificar tudo clic ondiz digite a senha para abrir essa janelinha e poe o numero que lhe aparece so lado direito e abre
+
+Fernando, [2026.12.20 20:53]
+[ Foto ]
+
+Vailavai, [2026.12.20 20:53]
+Agora é so comprar
+
+Fernando, [2026.12.20 20:53]
+Ja comprei o meu TIMI small
+
+Fernando, [2026.12.20 20:54]
+Alexey ja ganhou, vai levar o premio.
+
+Vailavai, [2026.12.20 20:54]
+Ande para baixo carrege no pacote e digite a senha e ja esta
+
+sirlene, [2026.12.20 20:56]
+Olá a todos! 👋😊
+Sou a Sirlene🎉 Hoje consegui recrutar 1 novo membro para a equipa🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 50% de bónus de recrutamento: 97,5 USDT
+
+O meu amigo recebeu 5 dias de acesso ao T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+TIMI Mall — Administrador, [2026.12.20 20:57]
+[ Vídeo ]
+
+Neia, [2026.12.20 21:32]
+Olá a todos! 👋😊 Sou a Maria 🎉 Hoje consegui recrutar um novo membro para a equipa 🚀📈
+
+💰 Nível de entrada do novo membro: 2700 USDT (T5)
+💵 Comissão de convite recebida desta vez: 405 USD
+💵 50% da recompensa de recrutamento: 202.5 USDT
+Ganho total de hoje: 405+202.5=607.5
+Um obrigado especial ao meu gestor Alexey, e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Infinity, [2026.12.20 21:35]
+[ Foto ]
+
+Andrea Bispo, [2026.12.20 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83606792a1757197169ab4d938dfc09b50bf350d97a447c0547e41f96bedcad7.png)
+[Contexto 2](../../assets/originals/7670917bfafefb23adc816c6b29e6fa62a065c8bfb1badeb787751a01aa9823d.png)
+[Contexto 3](../../assets/originals/d421a7196aa4af75e823f208321cea007a76e51eb59c2d774ebd87462ba42c81.png)
+[Contexto 4](../../assets/originals/8d6072bd9ec90dffb4a3df5bb7d070b0559c50721541a49b0c042dd6aadf6749.png)
+[Contexto 5](../../assets/originals/a9f0a5da4940cb91047c9acc56315082c197ac1316afe8495dd1c8c5a660bf84.png)
+[Contexto 6](../../assets/originals/02d652dd6a448b08fca6506c11d5f1879c326a9d87bd950dba77aeefef5bb4cb.png)
+[Contexto 7](../../assets/originals/163727617bcf8ff0f571201c441d106be1e641b9e4a7b299a8c0d1f1e8397d0d.png)
+[Contexto 8](../../assets/originals/a6a56a44a863671897408b725b317f2497305a56fdfe311d92c0bf88a0b1fb5b.png)
+
