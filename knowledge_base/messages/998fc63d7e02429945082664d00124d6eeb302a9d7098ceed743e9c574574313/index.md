@@ -1279,3 +1279,165 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/e4354a3f0135d7f2a689c01303d94dccb23b0e004dd98da5403de9f66aaa204f.png)
 [Contexto 2](../../assets/originals/d0f73e85b7405ed587e3fe16658334a0eb91158654cad92619a0fa97f99afc8d.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/8a92ecffab6d4e2360a44ff7e1a7ec65b2d3c0e7054063f3d87a2dd25e4c97f4.png)
+
+```text
+Francisco, [2026.12.21 10:07]
+Bom dia
+
+Josephine Finney, [2026.12.21 10:07]
+[ Foto ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0f73e85b7405ed587e3fe16658334a0eb91158654cad92619a0fa97f99afc8d.png)
+[Contexto 2](../../assets/originals/8a92ecffab6d4e2360a44ff7e1a7ec65b2d3c0e7054063f3d87a2dd25e4c97f4.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/5056ac65f44edc79ee5e76e1bcb8bf092ae45ffcfa5167e87c74903c29114c4e.png)
+
+```text
+Theodore, [2026.12.21 00:43]
+📚 Centro de Tutoriais Online TIMI
+
+Para ajudar todos a familiarizar-se rapidamente com a TIMI, a empresa preparou tutoriais completos que cobrem registo, BonChat, equipamentos, pontos, sistema de agentes e levantamentos.
+
+🔗 Link dos tutoriais: https://academia-timi.netlify.app/
+
+Estudem por iniciativa própria, comuniquem sempre que tiverem dúvidas, familiarizem-se com a operação e cresçam juntos! 🤝
+
+Francisco, [2026.12.21 10:07]
+Bom dia
+
+Josephine Finney, [2026.12.21 10:07]
+[ Foto ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a92ecffab6d4e2360a44ff7e1a7ec65b2d3c0e7054063f3d87a2dd25e4c97f4.png)
+[Contexto 2](../../assets/originals/5056ac65f44edc79ee5e76e1bcb8bf092ae45ffcfa5167e87c74903c29114c4e.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/fc03db66dcd1bd10304b155e38a534604dc2d32536d654d1edc2ceed1844414a.png)
+
+```text
+Theodore, [2026.12.20 23:51]
+🚴 Novidade! As bicicletas partilhadas chegaram oficialmente!
+
+Os novos equipamentos da TIMI já chegaram em segurança à região de Sorocaba, no Brasil!
+
+Com a chegada gradual dos novos equipamentos, os serviços locais de mobilidade partilhada vão ter novas oportunidades de desenvolvimento.
+
+Espero que os parceiros locais colaborem ativamente no trabalho operacional seguinte, apostando na divulgação e promoção, para que mais cidadãos conheçam a TIMI, experimentem a TIMI, e juntos possamos expandir o mercado local e impulsionar o desenvolvimento da mobilidade ecológica!
+
+Vamos trabalhar juntos e abrir um novo capítulo de mãos dadas!
+
+Theodore, [2026.12.21 00:43]
+📚 Centro de Tutoriais Online TIMI
+
+Para ajudar todos a familiarizar-se rapidamente com a TIMI, a empresa preparou tutoriais completos que cobrem registo, BonChat, equipamentos, pontos, sistema de agentes e levantamentos.
+
+🔗 Link dos tutoriais: https://academia-timi.netlify.app/
+
+Estudem por iniciativa própria, comuniquem sempre que tiverem dúvidas, familiarizem-se com a operação e cresçam juntos! 🤝
+
+Francisco, [2026.12.21 10:07]
+Bom dia
+
+Josephine Finney, [2026.12.21 10:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5056ac65f44edc79ee5e76e1bcb8bf092ae45ffcfa5167e87c74903c29114c4e.png)
+[Contexto 2](../../assets/originals/fc03db66dcd1bd10304b155e38a534604dc2d32536d654d1edc2ceed1844414a.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/a9a8ab71674eea2d349be264949c83d81b2f296c70ce698945ad979b92dd5dcf.png)
+
+```text
+Sílvia Diogo, [2026.12.20 23:06]
+⏳ Contagem decrescente da campanha de benefícios: resta menos de 1 hora!
+
+Atenção, parceiros: esta campanha está prestes a terminar, e os dois grandes benefícios terminam ao mesmo tempo:
+
+🎁 Recompensa de recomendação com aumento extra de 50%!
+
+🎁 Novos parceiros usufruem do benefício de comprar um nível e receber um nível de experiência!
+
+Partilhem as informações da campanha com os amigos que precisam e organizem bem o tempo, para não perderem o prazo!
+
+Theodore, [2026.12.20 23:46]
+[ Vídeo ]
+
+Theodore, [2026.12.20 23:47]
+TIMI — Ação de doação de amor ao Lar de Crianças de Cidade Ocidental, Goiás, Brasil
+
+Amor que aquece, ação que cuida!
+
+Recentemente, a TIMI visitou o Lar de Crianças de Cidade Ocidental, em Goiás, Brasil, levando bens essenciais e carinho sincero, assumindo na prática a sua responsabilidade social.
+
+❤️ Que o amor continue e que o calor caminhe connosco!
+
+Theodore, [2026.12.20 23:47]
+[ Vídeo ]
+
+Theodore, [2026.12.20 23:48]
+[ Vídeo ]
+
+Theodore, [2026.12.20 23:48]
+🤝 Com a expansão contínua da TIMI nos mercados de Portugal e Brasil, cada vez mais novos parceiros se juntam à equipa. Espero que todos organizem ativamente encontros presenciais para ajudar os novos a conhecer melhor o negócio, os produtos e o modelo de cooperação.
+
+Quem tiver interesse em organizar uma reunião pode contactar-me com antecedência. Ajudo a preparar os conteúdos e a organizar o fluxo, para que todos passem gradualmente de participantes a organizadores e possamos impulsionar juntos o desenvolvimento da equipa! 🚀
+
+Theodore, [2026.12.20 23:50]
+[ Foto ]
+
+Theodore, [2026.12.20 23:51]
+🚴 Novidade! As bicicletas partilhadas chegaram oficialmente!
+
+Os novos equipamentos da TIMI já chegaram em segurança à região de Sorocaba, no Brasil!
+
+Com a chegada gradual dos novos equipamentos, os serviços locais de mobilidade partilhada vão ter novas oportunidades de desenvolvimento.
+
+Espero que os parceiros locais colaborem ativamente no trabalho operacional seguinte, apostando na divulgação e promoção, para que mais cidadãos conheçam a TIMI, experimentem a TIMI, e juntos possamos expandir o mercado local e impulsionar o desenvolvimento da mobilidade ecológica!
+
+Vamos trabalhar juntos e abrir um novo capítulo de mãos dadas!
+
+Theodore, [2026.12.21 00:43]
+📚 Centro de Tutoriais Online TIMI
+
+Para ajudar todos a familiarizar-se rapidamente com a TIMI, a empresa preparou tutoriais completos que cobrem registo, BonChat, equipamentos, pontos, sistema de agentes e levantamentos.
+
+🔗 Link dos tutoriais: https://academia-timi.netlify.app/
+
+Estudem por iniciativa própria, comuniquem sempre que tiverem dúvidas, familiarizem-se com a operação e cresçam juntos! 🤝
+
+Francisco, [2026.12.21 10:07]
+Bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc03db66dcd1bd10304b155e38a534604dc2d32536d654d1edc2ceed1844414a.png)
+[Contexto 2](../../assets/originals/97c3ec81322d9d849b8413da1f47400f01021aa5056d2d95d3a3bf5518872415.png)
+[Contexto 3](../../assets/originals/9018c527e84280268e8fb50497671cb02c09f7e7c82738d1b07bcf7e363c073a.png)
+[Contexto 4](../../assets/originals/b2bb9a8097e8e55dcd34086cbc3564741bab5fc4def7db29f654b5394bc89ff3.png)
+[Contexto 5](../../assets/originals/2493e448bb20114ab9a1b34098dc215e4e3c55a9bf94567c2968a35e04ff7286.png)
+[Contexto 6](../../assets/originals/4065f5b815643639013881c20f63806649ef5a1a74d40d7f5ef61de929c3c56d.png)
+[Contexto 7](../../assets/originals/fe91d5b4ca602d07b5ea6f8449ad6e6caa666ffbcf06f528284cc707f37e6801.png)
+[Contexto 8](../../assets/originals/a9a8ab71674eea2d349be264949c83d81b2f296c70ce698945ad979b92dd5dcf.png)
+
