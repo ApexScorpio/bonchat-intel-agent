@@ -7164,3 +7164,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eb736aa07808e723fce6ce907115d64f1edfe16da789922a5313e0bcc1068e8f.png)
 [Contexto 8](../../assets/originals/0b15b6269e248c7af627d6da46d684454b996f9d4255dd45f2bc642445cf4180.png)
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/4cce32fa84ab040421a7e6784e7f5bdb6090cec8af062a92a4296ff3abe12365.png)
+
+```text
+Carlos, [2026.12.20 13:46]
+[ Foto ]
+
+Carlos, [2026.12.20 13:48]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.20 13:49]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:49]
+❗️Quando as pessoas à vossa volta não vos compreendem, ou até questionam as vossas escolhas, como é que lidam com isso?
+
+👏O Francisco partilhou, com base na sua própria experiência, como lidar com opiniões diferentes, respeitar as escolhas de cada um e a importância de os membros da equipa se ajudarem mutuariamente.
+
+📌Que experiências dignas de reflexão partilhou ele? Acreditamos que, depois de verem este vídeo com atenção, terão uma perceção diferente!
+
+Andrea Bispo, [2026.12.20 13:52]
+[ Foto ]
+
+Andrea Bispo, [2026.12.20 13:52]
+♥️♥️♥️♥️
+
+Ilto, [2026.12.20 13:52]
+🤩
+
+Bob, [2026.12.20 14:02]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+
+Bob, [2026.12.20 14:04]
+🚀🚀🚀Convidamos todos os parceiros a visitar, aprender e trocar ideias no Centro de Experiência TIMI. No local, podem conhecer a equipa e as regras de participação; os parceiros que reúnam as condições da atividade têm ainda a oportunidade de participar na atividade de abrir envelopes e ganhar dinheiro em espécie. Convidamos também todos a trazer amigos interessados para conhecer e experimentar juntos!
+
+Neyara, [2026.12.20 14:06]
+[ Foto ]
+
+Aline, [2026.12.20 14:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5cbb0ed0d2ca821ec2770cab2dc2743216b72fea1667f309171b67175e4e06b4.png)
+[Contexto 2](../../assets/originals/f289008226792889bf62a193d78f07f70701a82f7d59df08d9fa4ad98dcff024.png)
+[Contexto 3](../../assets/originals/ff147d7d28a409d281b22b0edca136b8c0eb7a8ebefbfab240c938a76a9986ab.png)
+[Contexto 4](../../assets/originals/8674200d7afb8710c8be1a498de19e4eaaea0a6db552b5d5fe3696a8ae3adaf8.png)
+[Contexto 5](../../assets/originals/8ae8926b32de3e1622808af7c9d628a5d7e9a7ff56858190f08c7035f8f8a05d.png)
+[Contexto 6](../../assets/originals/5c1ec5368d4d43b85f4188a77a4029fd04414aa67370ad354128e4fd81548dc8.png)
+[Contexto 7](../../assets/originals/34f56d8f3b70dc8b39bf80e4127a23b813bb273e850755f6337fab62b1722193.png)
+[Contexto 8](../../assets/originals/4cce32fa84ab040421a7e6784e7f5bdb6090cec8af062a92a4296ff3abe12365.png)
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/65c98bd77c8de6b7adfad1faa5b0335584aab2a9e383a0dc34185b7b60fa5735.png)
+
+```text
+Ilto, [2026.12.20 13:40]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:40]
+🥇🥇🥇Ao juntar-se à TIMI há menos de 6 meses, o total acumulado na conta do Rafael já se aproxima dos 26.000 dólares. O que incluem exatamente estes valores?
+
+🔥🔥🔥Desde a conta pessoal e o histórico de levantamentos até à gestão de fundos e à atualização de dispositivos, ele partilhou a sua experiência e a sua forma de pensar sobre o crescimento.
+
+🎉🎉🎉Não prestem atenção apenas aos números; procurem também compreender o processo por trás dos números. Ver este vídeo com atenção poderá trazer-vos novas inspirações!
+
+Maria, [2026.12.20 13:42]
+[ Foto ]
+
+Maria, [2026.12.20 13:42]
+Preparei com antecedência tudo para os novos membros da equipa que ainda não compraram, para comprarem o pacote de boas-vindas às 20h00.
+
+Carlos, [2026.12.20 13:44]
+[ Foto ]
+
+Carlos, [2026.12.20 13:45]
+Com a minha ajuda, convidei o meu colega para se juntar ao TIMI e tornar-se parceiro. O meu colega conseguiu comprar o dispositivo T5 e ainda recebeu 7 dias de rendimentos do dispositivo T6. 😊👍
+
+Carlos, [2026.12.20 13:46]
+[ Foto ]
+
+Carlos, [2026.12.20 13:48]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.20 13:49]
+[ Vídeo ]
+
+TIMI, [2026.12.20 13:49]
+❗️Quando as pessoas à vossa volta não vos compreendem, ou até questionam as vossas escolhas, como é que lidam com isso?
+
+👏O Francisco partilhou, com base na sua própria experiência, como lidar com opiniões diferentes, respeitar as escolhas de cada um e a importância de os membros da equipa se ajudarem mutuariamente.
+
+📌Que experiências dignas de reflexão partilhou ele? Acreditamos que, depois de verem este vídeo com atenção, terão uma perceção diferente!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4cce32fa84ab040421a7e6784e7f5bdb6090cec8af062a92a4296ff3abe12365.png)
+[Contexto 2](../../assets/originals/9703fa28f85197d74b0ac3027936ab2ac7e79e00a29b2fa305aa87e65244e06a.png)
+[Contexto 3](../../assets/originals/8d094e72323f427520bd1fdb9b275fa040d1e6cce0a237f81e2e9f04b86882bd.png)
+[Contexto 4](../../assets/originals/c65bbec01ff5db9b0f375a37cc82ab39928b7e840c67c333085976a139d9359b.png)
+[Contexto 5](../../assets/originals/b9ed3f07d1865341945c1993aa08ff11e7b55472c52bf1408c94c666f07ecfe2.png)
+[Contexto 6](../../assets/originals/8c8f9dbfe989553b3aab87e25567a94e9e2a9a0bed855b08ba5b6a0e951c45c5.png)
+[Contexto 7](../../assets/originals/8bbe0ba5f4529db5358a240d3f41ee02839981f19f0fdb5c477260b67f7fccca.png)
+[Contexto 8](../../assets/originals/65c98bd77c8de6b7adfad1faa5b0335584aab2a9e383a0dc34185b7b60fa5735.png)
+
