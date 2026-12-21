@@ -198,3 +198,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/453daa2eb51e920e8cbca17fa5895b7c22e84a52cedcfc6795578cf71bf876a8.png)
 [Contexto 8](../../assets/originals/738f16e86865f5b674a1a950412df4afa2877215912232600a1ed87084b9deae.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/0d8e8a95f88dbd06afba4af71f6a0ba8727c1124f29760588c3b76f9fe69d1ef.png)
+
+```text
+TIMI, [2026.12.20 19:47]
+[ Foto ]
+
+TIMI, [2026.12.20 19:47]
+[ Foto ]
+
+TIMI, [2026.12.20 19:47]
+[ Foto ]
+
+TIMI, [2026.12.20 19:47]
+[ Foto ]
+
+TIMI, [2026.12.20 19:47]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+TIMI, [2026.12.20 20:39]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.20 21:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/738f16e86865f5b674a1a950412df4afa2877215912232600a1ed87084b9deae.png)
+[Contexto 2](../../assets/originals/b99ad114b285d1206adb7fbdfe4e73e45a6dab54d13fe1bd6f644ff532349acd.png)
+[Contexto 3](../../assets/originals/116f6e6c2defab49cca13c2964470491ab10954b005d4882621413141956df7b.png)
+[Contexto 4](../../assets/originals/97b1ad505ceb529673fab3668f5380cde4cc27c1c18f620a42c0800950f7e72b.png)
+[Contexto 5](../../assets/originals/7211bb356533b4c8bc63b334da3d43ad7792add71efa847ff5420cd23384b176.png)
+[Contexto 6](../../assets/originals/a2e5adf397107d90b37e782219802d19cea0beee56401e6cca4937449fec7813.png)
+[Contexto 7](../../assets/originals/2e5a958b21377dd9155c8e20120d86b2a71dc02d63d9a19a9c9a6ba928a53b3d.png)
+[Contexto 8](../../assets/originals/0d8e8a95f88dbd06afba4af71f6a0ba8727c1124f29760588c3b76f9fe69d1ef.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/baedb91951e6c229a6846713b9d12c796fcd371ccb99cdcadb52e59b2b70721f.png)
+
+```text
+TIMI, [2026.12.20 16:56]
+[ Vídeo ]
+
+TIMI, [2026.12.20 16:56]
+[ Vídeo ]
+
+TIMI, [2026.12.20 16:57]
+[ Vídeo ]
+
+TIMI, [2026.12.20 16:57]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.20 18:14]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 45 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a parceiros que nunca o compraram antes.
+
+TIMI, [2026.12.20 19:37]
+[ Vídeo ]
+
+TIMI, [2026.12.20 19:47]
+[ Foto ]
+
+TIMI, [2026.12.20 19:47]
+[ Foto ]
+
+TIMI, [2026.12.20 19:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7966a9d1f084ef745de259fa3d308d7e42f7a34f4395ff8be2e908b619aa8257.png)
+[Contexto 2](../../assets/originals/b298594769cca972fff4c116396c94bd18bfccf8459f8e64619bd239da7c70cd.png)
+[Contexto 3](../../assets/originals/f942666c331fdfee0a95283987cad184c7f681b0e4cab797878ddec02832b65b.png)
+[Contexto 4](../../assets/originals/7fa67c7dfadcc6ba00e0b8c02ce8f23f15d2f02b395f1785dc5542719b9f0452.png)
+[Contexto 5](../../assets/originals/e7b9d9ace94dd89afca7382d7ba868742e5c1b82ce9ad0d715574f30da27a790.png)
+[Contexto 6](../../assets/originals/7914912d2e668ea4acf821a1a0c6777a0e77495e8533e2eaaf90aa5f77ea6d03.png)
+[Contexto 7](../../assets/originals/7c1f606238e4ae4ac4a44260d5b76ced03c0fcdaf270bd571598754dd03a8bfe.png)
+[Contexto 8](../../assets/originals/baedb91951e6c229a6846713b9d12c796fcd371ccb99cdcadb52e59b2b70721f.png)
+
