@@ -1307,3 +1307,53 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3c82986ce99ef3f3f60252e8dfa5a42ff37bec169aae2b40102b54ea2eccdab8.png)
 [Contexto 8](../../assets/originals/3d8f4d3a9d87a0cd72380db8048e8c5f4543e2eba92c2f6dbbf8b9502bd9d565.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/e4e0a264496219b2e051b03bd73bff2d42fe8f655f3ab6c1198127c6223cac02.png)
+
+```text
+Francisco, [2026.12.20 20:22]
+[ Foto ]
+
+Vailavai, [2026.12.20 20:23]
+nao o que voce quizer  desde que nao se eswuecs dela  experimrnte
+
+Francisco, [2026.12.20 20:23]
+Ajudei três membros da equipa a comprar pacotes
+
+Anaísa Diogo, [2026.12.20 20:24]
+Continua dando incorreta.
+
+Vailavai, [2026.12.20 20:25]
+ok entao tente falar com o administrador da timi mall ele lhe podr ajudar
+
+miss, [2026.12.20 20:25]
+[ Foto ]
+
+miss, [2026.12.20 20:25]
+[ Foto ]
+
+Pedro, [2026.12.20 20:26]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 20:26]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 20:26]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 73% já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02365bb5e3915e3cb59d360017ee1d0b952c07c47a414de164f9f5c425c11398.png)
+[Contexto 2](../../assets/originals/edc5b4e927acb5a47f81d9f1831fac09f389e5676df625f6afeb28011269d280.png)
+[Contexto 3](../../assets/originals/b4ffed5f68340b745e9e235f25add2ebfd3cbc950c97460bc2a1a4eff4c4b392.png)
+[Contexto 4](../../assets/originals/1d2f87dbfd0ce834e72237e3763e30c83f6b1cb457d1909f3dd7166014786c54.png)
+[Contexto 5](../../assets/originals/8378ce5980d42cd7a1dc61b4225fa1c8dce8abd6747e2531c03f491350fa6a07.png)
+[Contexto 6](../../assets/originals/56bfe27eda084e6ac58952c9b6face382f10c832099af191139f2808f7f92235.png)
+[Contexto 7](../../assets/originals/f2984f464c48465e9cc33430663eb6f5b505f81a8f8b865e15824ede0b380f0b.png)
+[Contexto 8](../../assets/originals/e4e0a264496219b2e051b03bd73bff2d42fe8f655f3ab6c1198127c6223cac02.png)
+
