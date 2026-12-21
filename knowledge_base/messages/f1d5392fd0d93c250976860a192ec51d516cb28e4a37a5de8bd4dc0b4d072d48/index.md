@@ -794,3 +794,63 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/9faddbc4122e71c5dd73ba3a50caa946a96c80f1b971eb436d4eb67e3e751a9e.png)
 [Contexto 2](../../assets/originals/a0945d774067510eb5ea27709a8dacde5e43a261ea44f0d6e5ed61d999753f5e.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/83df5e631d0b3eb1c1c5bfb68ca3af87528e378b74dfe279f99f220b5c9fd273.png)
+
+```text
+Vitória Rodrigues, [2026.12.20 22:44]
+[ Foto ]
+
+Fátima Pires, [2026.12.20 22:50]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 23:04]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.20 23:04]
+📅17 de outubro de 2026 | Cascais, Portugal
+
+🔥Vamos testemunhar juntos o local da competição.
+
+🔥O verdadeiro reconhecimento do produto vem da experiência real fora da pista e será ainda posto à prova dentro da pista.
+
+TIMI × Lucas Souza | Apoiar o desafio com profissionalismo, testemunhar o crescimento com confiança.
+
+TIMI Mall — Administrador, [2026.12.20 23:05]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.20 23:08]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.20 23:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 23:14]
+🔥Boa notícia! 🔥Boa notícia!
+
+A TIMI MALL voltou a abrir o pacote de boas-vindas para novos membros. Os parceiros que ainda não receberam o pacote de boas-vindas para novos membros nem participaram em atividades de benefícios da MALL não devem perder esta oportunidade!
+
+Conteúdo desta campanha do pacote de boas-vindas para novos membros:
+• Parceiros comuns: investir 100 dólares durante 3 dias e ganhar 125,55 dólares.
+• Exclusivo para agentes: investir 100 dólares durante 3 dias e ganhar 145,55 dólares.
+
+Os parceiros que ainda não participaram na compra de benefícios da MALL podem agora participar.
+
+TIMI Mall — Administrador, [2026.12.21 10:03]
+[ Foto ]
+
+Cipriano, [2026.12.21 10:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2d65f6b30c0fed43ad3a894a6be55a2dd31d934b05c2c51bf1fd3d1816049e6.png)
+[Contexto 2](../../assets/originals/99866e834ffab61b0b84eb4ec8c71d2e2040e9ab4fd877573339ed5ab972b001.png)
+[Contexto 3](../../assets/originals/49e21fe5d30a561caccf708ca2450ab0431baf62bae8452c59619dfb86290b54.png)
+[Contexto 4](../../assets/originals/5911836b26893d9739b57a71ef72e25fa390c2a082113929920e0fb8080d34de.png)
+[Contexto 5](../../assets/originals/322c0e30a551efa8c8178a979b24a367dbaa689891e1184b84280c3c7e2dacef.png)
+[Contexto 6](../../assets/originals/700a9882d403a3bb21b5edc3bc75836d8f3c4765526c13a81398cd9d44d25446.png)
+[Contexto 7](../../assets/originals/00b9069a107b8d8fd3d8d05d3048a7db2501f24e5316b39a1825d20a102c5050.png)
+[Contexto 8](../../assets/originals/83df5e631d0b3eb1c1c5bfb68ca3af87528e378b74dfe279f99f220b5c9fd273.png)
+
