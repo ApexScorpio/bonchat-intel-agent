@@ -5979,3 +5979,148 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/5a079a3617640ecd819fc2426be088a79668757e28875ad387e21961915564ed.png)
 [Contexto 2](../../assets/originals/5f8aaebb2e7af00ac5b45cbf9efe26753d8996bc22884955e53273ab45e8a69e.png)
 
+## Bloco 263
+
+[Imagem de contexto](../../assets/originals/78bd1eb01d6c45b4ebcf956ad9434e86fe7797fe779ad5bde0560b5e20ddc89a.png)
+
+```text
+edmar, [2026.12.21 16:27]
+obrigado
+
+Eduardo, [2026.12.21 16:27]
+[ Foto ]
+
+Victor De Avila, [2026.12.21 16:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e039231a2b21d6c7333511574c8da7f457b66e851ba3286cb3a39318c0e29a25.png)
+[Contexto 2](../../assets/originals/78bd1eb01d6c45b4ebcf956ad9434e86fe7797fe779ad5bde0560b5e20ddc89a.png)
+
+## Bloco 264
+
+[Imagem de contexto](../../assets/originals/0083d515700f7689ef1f4caa4d0c5a043363ef5c6131e6213dbab442273b275a.png)
+
+```text
+Laissa, [2026.12.21 16:27]
+[ Foto ]
+
+edmar, [2026.12.21 16:27]
+obrigado
+
+Eduardo, [2026.12.21 16:27]
+[ Foto ]
+
+Victor De Avila, [2026.12.21 16:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/78bd1eb01d6c45b4ebcf956ad9434e86fe7797fe779ad5bde0560b5e20ddc89a.png)
+[Contexto 2](../../assets/originals/0083d515700f7689ef1f4caa4d0c5a043363ef5c6131e6213dbab442273b275a.png)
+
+## Bloco 265
+
+[Imagem de contexto](../../assets/originals/078a37c6060d9b47d9e1864c8996e3fe2999e6af89ea564415873c80bd97a276.png)
+
+```text
+Laissa, [2026.12.21 16:27]
+[ Foto ]
+
+edmar, [2026.12.21 16:27]
+obrigado
+
+Eduardo, [2026.12.21 16:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0083d515700f7689ef1f4caa4d0c5a043363ef5c6131e6213dbab442273b275a.png)
+[Contexto 2](../../assets/originals/078a37c6060d9b47d9e1864c8996e3fe2999e6af89ea564415873c80bd97a276.png)
+
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/09ff8360d4dec8750fb0b5fc5acd131700cbc794652a2a9f08421d793fa556f0.png)
+
+```text
+Selma Paz, [2026.12.21 16:27]
+Como sabe coque foi??
+
+Laissa, [2026.12.21 16:27]
+[ Foto ]
+
+edmar, [2026.12.21 16:27]
+obrigado
+
+Eduardo, [2026.12.21 16:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/078a37c6060d9b47d9e1864c8996e3fe2999e6af89ea564415873c80bd97a276.png)
+[Contexto 2](../../assets/originals/09ff8360d4dec8750fb0b5fc5acd131700cbc794652a2a9f08421d793fa556f0.png)
+
+## Bloco 267
+
+[Imagem de contexto](../../assets/originals/0575b6c1e5751b4d41d0f993a9b40a2d7096a8e2bb6ed9f35c7c5240b00bf718.png)
+
+```text
+Elsa, [2026.12.21 16:26]
+[ Foto ]
+
+Selma Paz, [2026.12.21 16:27]
+Como sabe coque foi??
+
+Laissa, [2026.12.21 16:27]
+[ Foto ]
+
+edmar, [2026.12.21 16:27]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09ff8360d4dec8750fb0b5fc5acd131700cbc794652a2a9f08421d793fa556f0.png)
+[Contexto 2](../../assets/originals/0575b6c1e5751b4d41d0f993a9b40a2d7096a8e2bb6ed9f35c7c5240b00bf718.png)
+
+## Bloco 268
+
+[Imagem de contexto](../../assets/originals/37e609504a023e0a4d38defcaf60e550e90c95358c5fedf352862511c7b4b294.png)
+
+```text
+Elsa, [2026.12.21 16:26]
+[ Foto ]
+
+Selma Paz, [2026.12.21 16:27]
+Como sabe coque foi??
+
+Laissa, [2026.12.21 16:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c59f9240375943a71f00b150d6136f47a393b1271428e09c4162b9920762fe32.png)
+[Contexto 2](../../assets/originals/37e609504a023e0a4d38defcaf60e550e90c95358c5fedf352862511c7b4b294.png)
+
+## Bloco 269
+
+[Imagem de contexto](../../assets/originals/5d2d0106ffc4c57c28f782194636eff50754d87e95c4f04bfc6b32ac717a301b.png)
+
+```text
+edmar, [2026.12.21 16:26]
+[ Foto ]
+
+Elsa, [2026.12.21 16:26]
+[ Foto ]
+
+Selma Paz, [2026.12.21 16:27]
+Como sabe coque foi??
+
+Laissa, [2026.12.21 16:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/37e609504a023e0a4d38defcaf60e550e90c95358c5fedf352862511c7b4b294.png)
+[Contexto 2](../../assets/originals/5d2d0106ffc4c57c28f782194636eff50754d87e95c4f04bfc6b32ac717a301b.png)
+
