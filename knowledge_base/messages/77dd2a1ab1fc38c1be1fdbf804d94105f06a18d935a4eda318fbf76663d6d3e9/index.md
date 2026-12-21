@@ -217,3 +217,79 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/b8ef4390620a8181fb2cb76cabc3ac24146c4e9b2621bae80e6cfc0adb459859.png)
 [Contexto 2](../../assets/originals/f43700d31b6c4841d0d8db042f8c8c0ec3ab573ebfd800d68672fe13871e4b52.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/0b2b9d09ad1cd337de2fc73cf1e91ce11936c01fef392ca050996cbde63202d8.png)
+
+```text
+Markinho, [2026.12.21 00:47]
+[ Foto ]
+
+isac dantas, [2026.12.21 03:09]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 03:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f43700d31b6c4841d0d8db042f8c8c0ec3ab573ebfd800d68672fe13871e4b52.png)
+[Contexto 2](../../assets/originals/0b2b9d09ad1cd337de2fc73cf1e91ce11936c01fef392ca050996cbde63202d8.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/1b7d3d3c5d66ac0caa0ad6f682b80fe431ccd6d21e5761718f1926a2f1a38172.png)
+
+```text
+Markinho, [2026.12.21 00:47]
+[ Foto ]
+
+Markinho, [2026.12.21 00:47]
+[ Foto ]
+
+isac dantas, [2026.12.21 03:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b2b9d09ad1cd337de2fc73cf1e91ce11936c01fef392ca050996cbde63202d8.png)
+[Contexto 2](../../assets/originals/1b7d3d3c5d66ac0caa0ad6f682b80fe431ccd6d21e5761718f1926a2f1a38172.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/17e73874c3206f51390d02a0ba50ecf741591956f973c8a28daa47e4df81f9bb.png)
+
+```text
+Markinho, [2026.12.21 00:47]
+[ Foto ]
+
+Markinho, [2026.12.21 00:47]
+[ Foto ]
+
+isac dantas, [2026.12.21 03:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b7d3d3c5d66ac0caa0ad6f682b80fe431ccd6d21e5761718f1926a2f1a38172.png)
+[Contexto 2](../../assets/originals/17e73874c3206f51390d02a0ba50ecf741591956f973c8a28daa47e4df81f9bb.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/be78e044ee5fb9e3a129478b596a71c6cc8c9c809df894803d1a310ed1255da6.png)
+
+```text
+Markinho, [2026.12.21 00:45]
+[ Arquivo : IMG_7329.jpg ]
+
+Markinho, [2026.12.21 00:47]
+[ Foto ]
+
+Markinho, [2026.12.21 00:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/17e73874c3206f51390d02a0ba50ecf741591956f973c8a28daa47e4df81f9bb.png)
+[Contexto 2](../../assets/originals/be78e044ee5fb9e3a129478b596a71c6cc8c9c809df894803d1a310ed1255da6.png)
+
