@@ -1103,3 +1103,104 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/6d52491e46c919a786510aaeaf799d32293c633f33e22a8ed2306ae89c8207f1.png)
 [Contexto 2](../../assets/originals/08c944d0ce2e437475e8998b031c100e0d62f26197346c986eefab20f4bf7352.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/4ea8710c3454b7cfc66176059f6bf000e9cc5de94560126e32c5a1f5f67fcbdc.png)
+
+```text
+Alessandra Pereira, [2026.12.21 13:18]
+[ Foto ]
+
+Patrícia, [2026.12.21 13:18]
+[ Foto ]
+
+figueira, [2026.12.21 13:18]
+qual o codigo de resgate
+
+Patrícia, [2026.12.21 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9097eed79366a752b6d165ac86c105d47c439c37acb01790644dfe22a31751e6.png)
+[Contexto 2](../../assets/originals/4ea8710c3454b7cfc66176059f6bf000e9cc5de94560126e32c5a1f5f67fcbdc.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/24f1b6794baba176cd7bd9933a27aabc61de7ccb16321ec20c35d78ea853fc1e.png)
+
+```text
+Diogo Salvado, [2026.12.21 13:17]
+[ Foto ]
+
+Alessandra Pereira, [2026.12.21 13:18]
+[ Foto ]
+
+Patrícia, [2026.12.21 13:18]
+[ Foto ]
+
+figueira, [2026.12.21 13:18]
+qual o codigo de resgate
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/222fc44037c9a8f164d6a1b0ece177ef1cdceaa9358418faa607889faa8bc6d9.png)
+[Contexto 2](../../assets/originals/24f1b6794baba176cd7bd9933a27aabc61de7ccb16321ec20c35d78ea853fc1e.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/9db1298b192220e5391f2b6011002699839a97be03816d347cc9498dfbc1dc56.png)
+
+```text
+Diogo Salvado, [2026.12.21 13:17]
+[ Foto ]
+
+Alessandra Pereira, [2026.12.21 13:18]
+[ Foto ]
+
+Patrícia, [2026.12.21 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24f1b6794baba176cd7bd9933a27aabc61de7ccb16321ec20c35d78ea853fc1e.png)
+[Contexto 2](../../assets/originals/9db1298b192220e5391f2b6011002699839a97be03816d347cc9498dfbc1dc56.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/185c25040faf6fc740711c73c3dbd75c7961a4d868ad5f6ed199c2e8cf94a83a.png)
+
+```text
+Diogo Salvado, [2026.12.21 13:17]
+[ Foto ]
+
+Alessandra Pereira, [2026.12.21 13:18]
+[ Foto ]
+
+Patrícia, [2026.12.21 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9db1298b192220e5391f2b6011002699839a97be03816d347cc9498dfbc1dc56.png)
+[Contexto 2](../../assets/originals/185c25040faf6fc740711c73c3dbd75c7961a4d868ad5f6ed199c2e8cf94a83a.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/a33709a8508bd0577e222b810630c83baed6cfdee9961740a92a36bdcb4d489f.png)
+
+```text
+Diogo Salvado, [2026.12.21 13:17]
+[ Foto ]
+
+Alessandra Pereira, [2026.12.21 13:18]
+[ Foto ]
+
+Patrícia, [2026.12.21 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0e10f1df31c27fa57551790c0b6ea6e7264b503ad4722533c8d9fe0fd2f99d3b.png)
+[Contexto 2](../../assets/originals/a33709a8508bd0577e222b810630c83baed6cfdee9961740a92a36bdcb4d489f.png)
+
