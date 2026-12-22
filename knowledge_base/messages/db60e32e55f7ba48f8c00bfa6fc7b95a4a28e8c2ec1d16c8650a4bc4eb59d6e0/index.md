@@ -10804,3 +10804,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ee7d817a636de101f24106af9c970607b6444f96bf8d9339744b4269c4f2256a.png)
 [Contexto 8](../../assets/originals/c46f2c8bd07a213f2f8eca1bc67c64f1cabe3350f9908f217d70b2ec04036324.png)
 
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/586044bc3aa74e87ebfcf032edcc6fd1c2132cd30406d163d13f1061ddf0dc9e.png)
+
+```text
+ErikaB, [2026.12.21 18:24]
+[ Foto ]
+
+Fernando Sá, [2026.12.21 18:25]
+boa tarde
+
+marinho, [2026.12.21 18:25]
+[ Foto ]
+
+RitaB, [2026.12.21 18:25]
+[ Foto ]
+
+TIMI, [2026.12.21 18:26]
+[ Vídeo ]
+
+TIMI, [2026.12.21 18:26]
+[ Foto ]
+
+TIMI, [2026.12.21 18:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c46f2c8bd07a213f2f8eca1bc67c64f1cabe3350f9908f217d70b2ec04036324.png)
+[Contexto 2](../../assets/originals/a45cb2285ae481cc0692408695c8987ee5980a932289484a5ce1898691f7916e.png)
+[Contexto 3](../../assets/originals/455d195d6440e30e83af4183c786f2f5b1dd8398dd673b195abc56355893e1e0.png)
+[Contexto 4](../../assets/originals/b9ebdda64b78e9f1345e88c831f2dc68dab33558c8a45932af15cbdb54a34b00.png)
+[Contexto 5](../../assets/originals/3a5a28c983395e112b5296cf5a73c1c52518d4583d3ddbd658b80ea08598d376.png)
+[Contexto 6](../../assets/originals/1e02d670e91bee6661afe97cdd330ba412d94b14e459a519735fe7d46bafa179.png)
+[Contexto 7](../../assets/originals/d71db0e0212a5c2c5c16cac1c5cefdede9b7e1c1b4002f402621a57e33730e25.png)
+[Contexto 8](../../assets/originals/586044bc3aa74e87ebfcf032edcc6fd1c2132cd30406d163d13f1061ddf0dc9e.png)
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/3c40b080495be56715a57931cb0b8bd622b587ebb31d87a878c12cad4928b121.png)
+
+```text
+Jean Farias, [2026.12.21 18:22]
+Obrigado James pelos salário de agente. Obrigado TIMI.
+
+Wanderson, [2026.12.21 18:22]
+boa tarde
+
+KMBS, [2026.12.21 18:22]
+[ Foto ]
+
+carloesrr79, [2026.12.21 18:22]
+boa noite
+
+KMBS, [2026.12.21 18:23]
+PAGAMENTO na conta ✅✨🇧🇷primeiro salário de agente nível 1
+gratidão, timi Brasil 🇧🇷✨
+
+António Gomes, [2026.12.21 18:23]
+[ Foto ]
+
+ErikaB, [2026.12.21 18:24]
+[ Foto ]
+
+Fernando Sá, [2026.12.21 18:25]
+boa tarde
+
+marinho, [2026.12.21 18:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/586044bc3aa74e87ebfcf032edcc6fd1c2132cd30406d163d13f1061ddf0dc9e.png)
+[Contexto 2](../../assets/originals/daaa9163a8285440efa2289a2ad572fbb4385dcd446726918755d928e731571b.png)
+[Contexto 3](../../assets/originals/1e316f51b7cdeb167e063988a8d4ad4589a058f42a9ace37376d741081d90648.png)
+[Contexto 4](../../assets/originals/58a6aa66493335a8765c71c4f75f762572bc1eb0794ff96563201182ee4c8994.png)
+[Contexto 5](../../assets/originals/9ed8c6d01986c7a034420a5176244584a382a90a40392a6aee2e358fc51c00bb.png)
+[Contexto 6](../../assets/originals/1d3a1a3ef8716a91977758f4c9c2a1095d07b57f6ef87d593987480dcdd1d712.png)
+[Contexto 7](../../assets/originals/f77f38e1e5836c51d026a20e81c36f9ef39056dc4d154c2efc805d08a1e1e08b.png)
+[Contexto 8](../../assets/originals/3c40b080495be56715a57931cb0b8bd622b587ebb31d87a878c12cad4928b121.png)
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/9f3e888d81cd23277b5c515f4957c3f6c51b48f47d3c1f8f25aeb48a6fe592fd.png)
+
+```text
+Sérgio, [2026.12.21 18:20]
+Esta ideia é boa depois da experiência podemos trocar impressões sobre que locais são práticos e que aspetos ainda precisam de melhorar
+
+Jean Farias, [2026.12.21 18:21]
+[ Foto ]
+
+Gustavo Góes, [2026.12.21 18:21]
+[ Foto ]
+
+Jean Farias, [2026.12.21 18:22]
+[ Foto ]
+
+Jean Farias, [2026.12.21 18:22]
+Obrigado James pelos salário de agente. Obrigado TIMI.
+
+Wanderson, [2026.12.21 18:22]
+boa tarde
+
+KMBS, [2026.12.21 18:22]
+[ Foto ]
+
+carloesrr79, [2026.12.21 18:22]
+boa noite
+
+KMBS, [2026.12.21 18:23]
+PAGAMENTO na conta ✅✨🇧🇷primeiro salário de agente nível 1
+gratidão, timi Brasil 🇧🇷✨
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c40b080495be56715a57931cb0b8bd622b587ebb31d87a878c12cad4928b121.png)
+[Contexto 2](../../assets/originals/1ed2fe68f6f7b1548df7a308af13bbf34f7275a8587150ea035adfc61e4658c7.png)
+[Contexto 3](../../assets/originals/95e8703ba526b8cd51192698261a8ab9038734e28d84326a2324998c6b0d6b00.png)
+[Contexto 4](../../assets/originals/285e99ed3877dbaee01bfc4f0b98d029b6db37ad818334c629c1784138011dd5.png)
+[Contexto 5](../../assets/originals/ad8c63d640b27aea163472bd70109614b03f9619a3d3915330b987eefab703d7.png)
+[Contexto 6](../../assets/originals/b8b9c08b319c99cc2813a721c0917aa795f0a406bd662926f7756684616fc884.png)
+[Contexto 7](../../assets/originals/0820206dd8441573c272ccf8b768bfe39ca3e7cff03714931a537778b169d522.png)
+[Contexto 8](../../assets/originals/9f3e888d81cd23277b5c515f4957c3f6c51b48f47d3c1f8f25aeb48a6fe592fd.png)
+
