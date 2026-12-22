@@ -15403,3 +15403,208 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cb0eae4ce4e11ccda8c9e2a968a518767cf04ed7b218844dbff47162da07051d.png)
 [Contexto 8](../../assets/originals/949eeee2150b7cbe5d51cc89a5990189d4e63742ba179b278d485ca2fe1b6da5.png)
 
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/d5ee9c0a941da23418d073fad093f8f141319e11ee8f7319e6e411f39741ec34.png)
+
+```text
+Joana Victória💎, [2026.12.21 14:54]
+[ Foto ]
+
+Joana Victória💎, [2026.12.21 14:55]
+A reunião  da Raquel Raimundo foi um sucesso . 🌟🌟🌟🌟🌟
+Obrigada 🎁❤️
+
+Vander, [2026.12.21 14:55]
+parabéns, sucesso
+
+Sérgio, [2026.12.21 14:56]
+Fantástico vêse sempre o Fernando e a Raquel nas atividades 👏🏻👏🏻
+
+Manoel, [2026.12.21 14:56]
+👏
+
+Lurdes, [2026.12.21 14:56]
+Parabéns
+
+nicoly, [2026.12.21 14:56]
+Parabéns 👏👏
+
+andreia, [2026.12.21 14:56]
+parabéns
+
+jessica, [2026.12.21 14:56]
+Não estou conseguindo usar o código
+
+jessica, [2026.12.21 14:56]
+Da como se estivesse bloqueado
+
+jessica, [2026.12.21 14:57]
+Alguém mais???
+
+Vitorino, [2026.12.21 14:57]
+a esta hora não dá
+
+Vitorino, [2026.12.21 14:57]
+so as 19h
+
+marcinho, [2026.12.21 14:57]
+ok
+
+Vitorino, [2026.12.21 14:57]
+aparece outra vez
+
+TIMI--NO.08, [2026.12.21 14:58]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 14:58]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+
+Daniel, [2026.12.21 15:00]
+boa tarde
+
+Ramos, [2026.12.21 15:00]
+Sou o Ramos 😊. Hoje solicitei ao gestor o desafio de promoção 💪. Acredito que, desde que haja objetivos e ação, é certamente possível cumprir 🚀.
+Situação da equipa: 3 pessoas 👥
+Projeto do desafio: Promoção a agente de nível 1 🏅
+Duração do desafio: 5 dias ⏳
+Recompensa do desafio: 100 💰
+
+Espero cumprir o desafio através da minha própria ação e receber a recompensa 🎯, e também espero levar a equipa a progredir em conjunto e a crescer juntos 🤝.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/949eeee2150b7cbe5d51cc89a5990189d4e63742ba179b278d485ca2fe1b6da5.png)
+[Contexto 2](../../assets/originals/bd77bb81dda0c5711a3534265e5f698e911d3f11f63f5a73913230e9ca0386d9.png)
+[Contexto 3](../../assets/originals/134903976094f724ebe2c9e224683fe8afc9bd292da14c09b606c5493f31b398.png)
+[Contexto 4](../../assets/originals/b9bbb378a09b9f32e195bcc4578d36086781962db1932952784abedb908ed75c.png)
+[Contexto 5](../../assets/originals/c577028121179892c81bf854fa89ef87beb6ee9e7d2751534c37cd5782d84966.png)
+[Contexto 6](../../assets/originals/f246caabbf81b5ef988955c967372144930db06442ff1ce7eff21ab58dcc86bc.png)
+[Contexto 7](../../assets/originals/b080e445c05ab9c9a625bea333dc5d8c52f8da63d406aa296df96f896e5c8903.png)
+[Contexto 8](../../assets/originals/d5ee9c0a941da23418d073fad093f8f141319e11ee8f7319e6e411f39741ec34.png)
+
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/ac9ce90452358a527d4c738d0add7dc76291332bf955209e3b2480522f14f52d.png)
+
+```text
+Ana Luísa Santos, [2026.12.21 14:48]
+[ Foto ]
+
+Olivia, [2026.12.21 14:49]
+[ Foto ]
+
+Olivia, [2026.12.21 14:49]
+Os membros da equipa também já estão prontos para comprar às 20h00
+
+Joana Victória💎, [2026.12.21 14:50]
+[ Vídeo ]
+
+Joana Victória💎, [2026.12.21 14:50]
+Houve pessoas que resolveram fazer parte da TIMI  depois da reunião  . 
+Sempre  com o apoio do Fernando e da  Emanoelle. 
+🌟🌟🌟🌟🌟
+Cento de Formação  Carnaxide.
+
+Fátima Pires, [2026.12.21 14:50]
+Fantástico Joana 👏🏻👏🏻
+
+luis dias, [2026.12.21 14:52]
+👏👏👏👏👏
+
+Vitorino, [2026.12.21 14:53]
+ola a todos sou o novo membro 😄😄
+
+Joana Victória💎, [2026.12.21 14:54]
+[ Foto ]
+
+Joana Victória💎, [2026.12.21 14:55]
+A reunião  da Raquel Raimundo foi um sucesso . 🌟🌟🌟🌟🌟
+Obrigada 🎁❤️
+
+Vander, [2026.12.21 14:55]
+parabéns, sucesso
+
+Sérgio, [2026.12.21 14:56]
+Fantástico vêse sempre o Fernando e a Raquel nas atividades 👏🏻👏🏻
+
+Manoel, [2026.12.21 14:56]
+👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d5ee9c0a941da23418d073fad093f8f141319e11ee8f7319e6e411f39741ec34.png)
+[Contexto 2](../../assets/originals/9b8f72f7b474055c17379b516a186494908f8237e79bdcc0e3460decb45a239f.png)
+[Contexto 3](../../assets/originals/e246c1039fc355caf2930358b270ae7ae3b34ca89d6af2f591505d71b6fcb1e9.png)
+[Contexto 4](../../assets/originals/fcdeee92cf791d8743950a254bb3aaf343907bd3608237d1ef4482782086d7cd.png)
+[Contexto 5](../../assets/originals/c337900f47bf72c3c36c3280c875f166df9af94985b9a3f99b82671fbc213d2d.png)
+[Contexto 6](../../assets/originals/53f74679a2eec3f53f4ad76160be7394bdd8313031d098e4bfb2e7c9a32f6641.png)
+[Contexto 7](../../assets/originals/ab39c7ba681ff71d02fe80f3d4a00d141fe3b7f4f91d5db939b2e5e1925de77a.png)
+[Contexto 8](../../assets/originals/ac9ce90452358a527d4c738d0add7dc76291332bf955209e3b2480522f14f52d.png)
+
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/c0451bd3bbcbae880c5b2a2fe84db2ebb4683932f1756ac02036fddd255259aa.png)
+
+```text
+Joana Victória💎, [2026.12.21 14:41]
+[ Foto ]
+
+Joana Victória💎, [2026.12.21 14:41]
+Bom dia Parceiros TIMI.
+
+Na reunião  organizada   pela  Raquel Raimundo, eu e vários parceiros da minha equipa tivemos o prazer de ser convidados a participar. 
+Foi um momento muito especial, cheio de união, partilha e boa energia.
+
+A Raquel fez um balanço muito positivo e com muito orgulho do desempenho da sua equipa durante o ano de 2026 .
+ Reconhecendo  o esforço e dedicação  que cada um colocou neste projeto.
+
+O Fernando, com a sua  visão empresarial anunciou que está a desenvolver um novo modelo de financiamento para a aquisição de equipamentos TIMI, que irá apresentar brevemente. 
+Uma novidade que será  uma mais valia para os parceiros e a TIMI.  
+
+No final, como estamos nesta época tão mágica de Natal, todos recebemos pequenas lembranças, oferecidas com muito carinho. 
+
+Foi uma reunião verdadeiramente especial, que nos deixou o coração cheio e ainda mais unidos como equipa.
+
+Obrigada Raquel 🥰
+Obrigado Fernando / Centro Formação  Carnaxide.
+Na TIMI estamos sempre a evoluir . 💎
+
+Joana Victória💎, [2026.12.21 14:41]
+[ Vídeo ]
+
+Ângelo, [2026.12.21 14:42]
+👏🏻👏🏻
+
+Eduardo, [2026.12.21 14:44]
+muito bom parceiros TIMI
+
+Ana Luísa Santos, [2026.12.21 14:48]
+[ Foto ]
+
+Olivia, [2026.12.21 14:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/37f2fc6d82d22a78ac60b05d125c8ee7f4174727f07efbfbc1eb2ce1643ff51e.png)
+[Contexto 2](../../assets/originals/67613ebc9a05b0485ece32df48f0e3668406481a4131b56886d34bd11543fef2.png)
+[Contexto 3](../../assets/originals/96250b99e7345368993144b6f1bef338e28b99bd144667dbab9f785f8dd04ca8.png)
+[Contexto 4](../../assets/originals/e7496fe23aa3d0c6a9c9daeb008f9cf1b7283d9de5a5475903ad76f8c24fa412.png)
+[Contexto 5](../../assets/originals/2e65047da2026f56e052abe04b0424955c04ff769d48a28a96fbd55f5d3fb6fa.png)
+[Contexto 6](../../assets/originals/f406320acdc94ec9fa383f8b029aa952416c0489b2a8471acf29de0a77d0683e.png)
+[Contexto 7](../../assets/originals/594b7b4c89c66db304fe1ae39f270309aa35f531df53c57b6a1704ed142f0001.png)
+[Contexto 8](../../assets/originals/c0451bd3bbcbae880c5b2a2fe84db2ebb4683932f1756ac02036fddd255259aa.png)
+
