@@ -1530,3 +1530,236 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/11eefb0d7ff78450983136a3bb91f63476db6cc2a39476d7613a68b866730535.png)
 [Contexto 8](../../assets/originals/1c8fa557e2f08206d89f89652c8c499d2d34d784a021363065f62df838df2b90.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/170d9fabebd0bc342974178bea10a56d14d9662eb21a16de2e2e5103674f0452.png)
+
+```text
+Diana, [2026.12.21 20:44]
+[ Foto ]
+
+FabioPires, [2026.12.21 20:44]
+Não foi desta, fica para dia 1 😃😃😃
+
+TIMI-Jonathan, [2026.12.21 20:44]
+[ Foto ]
+
+lauri, [2026.12.21 20:44]
+Parabéns
+
+Jose Antonio, [2026.12.21 20:44]
+😢
+
+Nelson Sousa, [2026.12.21 20:44]
+não foi desta que ganhei o iPhone, já fico contente com os 100 USDT
+
+Francisco, [2026.12.21 20:44]
+boa noite
+
+Jeis, [2026.12.21 20:44]
+Não ganhei
+
+Cristiana Calixto, [2026.12.21 20:44]
+parabéns a quem ganhou
+
+Quibela, [2026.12.21 20:44]
+Alexey, melhor Gestor que a minha equipa poderia ter. Esperamos ter esse reconhecimento agora no final do Ano. Ele merece!🙏🏿👏🏿👏🏿👏🏿👏🏿🥳🥳🥳🥳
+
+Natalie, [2026.12.21 20:44]
+Sou a 194. Fantástico.
+
+Adriano Alves, [2026.12.21 20:44]
+parabéns aos vencedores
+
+Jessé, [2026.12.21 20:44]
+ainda não foi desta vez
+
+Hugo Valério Assistente, [2026.12.21 20:44]
+Parabéns aos vencedores
+
+Fernando, [2026.12.21 20:44]
+O importante é participar !
+
+Any_123, [2026.12.21 20:44]
+Quem ganhou iPhone?
+
+Jessé, [2026.12.21 20:45]
+parabéns aos vencedores 👏👏👏
+
+TIMI, [2026.12.21 20:45]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+
+Gabriel Freitas, [2026.12.21 20:45]
+👏
+
+Quintino, [2026.12.21 20:45]
+Muitos Parabéns aos vencedores!
+
+Sérgio, [2026.12.21 20:45]
+Sou o 492
+
+ianna, [2026.12.21 20:45]
+Parabéns aos vencedores
+
+Arlete, [2026.12.21 20:45]
+Parabéns 👏👏👏👏 aos vencedores
+
+Pedro Tiago, [2026.12.21 20:45]
+parabéns para os vencedores
+
+Ana Paula Vicente, [2026.12.21 20:45]
+Parabéns aos vencedores
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c8fa557e2f08206d89f89652c8c499d2d34d784a021363065f62df838df2b90.png)
+[Contexto 2](../../assets/originals/f9e3fb6aa1c1e20822bd6ed3af2ef8db146702384de3ab345c20937222aa8911.png)
+[Contexto 3](../../assets/originals/39922ce0eec5b088de414ac7394403c0848d0439736e0fbb8b647c1d5369e38c.png)
+[Contexto 4](../../assets/originals/d0563d94c0af34201ffa512f0445423d567bd936dc249c45f3f1588acc01276e.png)
+[Contexto 5](../../assets/originals/537acae13496d37ae7b245f10a7d7b7038ea57e28bb33437e65bcb3cf115c3ab.png)
+[Contexto 6](../../assets/originals/918f7564da8f772ed8ad2659e92496085908910a41d8d42531a4c3f91a81424f.png)
+[Contexto 7](../../assets/originals/5c84243e784c7bfdaf0f3376166e723ffb7e9a9090db125976237b5d9ba74b1e.png)
+[Contexto 8](../../assets/originals/170d9fabebd0bc342974178bea10a56d14d9662eb21a16de2e2e5103674f0452.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/33a5c791d40a621024f385e81169000b9c5af597e46fef163b10e3115b120b05.png)
+
+```text
+Lisa, [2026.12.21 20:43]
+Parabéns aos vencedores 👏🏽
+
+julio fonseca, [2026.12.21 20:43]
+boa noite
+
+keliane, [2026.12.21 20:43]
+[ Foto ]
+
+keliane, [2026.12.21 20:43]
+[ Foto ]
+
+genisvaldo_mdl💪, [2026.12.21 20:43]
+Obrigado
+
+Preciosa Correia, [2026.12.21 20:43]
+o número da sorte saiu logo no princípio da reunião
+
+R. Cardoso, [2026.12.21 20:43]
+Não me saiu nada 😔
+
+Ricardo, [2026.12.21 20:43]
+[ Foto ]
+
+R. Cardoso, [2026.12.21 20:44]
+Parabéns a todos
+
+Jose Antonio, [2026.12.21 20:44]
+Nem eu
+
+Diana, [2026.12.21 20:44]
+[ Foto ]
+
+FabioPires, [2026.12.21 20:44]
+Não foi desta, fica para dia 1 😃😃😃
+
+TIMI-Jonathan, [2026.12.21 20:44]
+[ Foto ]
+
+lauri, [2026.12.21 20:44]
+Parabéns
+
+Jose Antonio, [2026.12.21 20:44]
+😢
+
+Nelson Sousa, [2026.12.21 20:44]
+não foi desta que ganhei o iPhone, já fico contente com os 100 USDT
+
+Francisco, [2026.12.21 20:44]
+boa noite
+
+Jeis, [2026.12.21 20:44]
+Não ganhei
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/170d9fabebd0bc342974178bea10a56d14d9662eb21a16de2e2e5103674f0452.png)
+[Contexto 2](../../assets/originals/3352efb6f1cf925899a50e84134332acd19fdf0ecc02c9f286af347083bac47e.png)
+[Contexto 3](../../assets/originals/a75ddd2399d266f6bcc6250710debb6ee8dc5d3d38f0ad9ee4a6552edef545d4.png)
+[Contexto 4](../../assets/originals/c9b32a9418893ca4b3351113d9bc1c9bf58030f75610cf5c380f86557f4db2ca.png)
+[Contexto 5](../../assets/originals/051b53adf76c8cfd0dd0946ce850889ca802a29779e4c0d1963a7f2309339aee.png)
+[Contexto 6](../../assets/originals/c80b70009e9a627af6dca89da483daafbfcb834deb1b994856bfe311147738f6.png)
+[Contexto 7](../../assets/originals/3f5e7c9b954f25d149a5ebff2ad5ac2a0f5220f73d8b991a87eb9a03b170dafa.png)
+[Contexto 8](../../assets/originals/33a5c791d40a621024f385e81169000b9c5af597e46fef163b10e3115b120b05.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/741dcfe5fce61d44518268845ba8575bc4d42138d3e0a27d683530dc712cf4c0.png)
+
+```text
+Sofia, [2026.12.21 20:43]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:43]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:43]
+[ Foto ]
+
+Íris Fernandes, [2026.12.21 20:43]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.21 20:43]
+[ Foto ]
+
+Jessica, [2026.12.21 20:43]
+Não foi dessa vez que ganhei
+
+Lisa, [2026.12.21 20:43]
+Parabéns aos vencedores 👏🏽
+
+julio fonseca, [2026.12.21 20:43]
+boa noite
+
+keliane, [2026.12.21 20:43]
+[ Foto ]
+
+keliane, [2026.12.21 20:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/33a5c791d40a621024f385e81169000b9c5af597e46fef163b10e3115b120b05.png)
+[Contexto 2](../../assets/originals/f5d8f5623962c95f9f9649d35e8f2c0aa619b913425a31e5785297b3f928e12c.png)
+[Contexto 3](../../assets/originals/163f290532819ad58908aa334c26f47d38c5c0f14b512c6b8a53755016f4ebaa.png)
+[Contexto 4](../../assets/originals/73a790a6f738031503504aea5e25d56bd14cb24410729372016af3e4f4a74bdd.png)
+[Contexto 5](../../assets/originals/abdeb8b947b7fb095f28724a9a8af59f408e3e18c7191c0d6504c645120c29f7.png)
+[Contexto 6](../../assets/originals/9fecb99017dbeec88f98e1bed2bbd8b500304289aeb44f167cd8322959fc0387.png)
+[Contexto 7](../../assets/originals/d483409d675232a42bed1893be2397e94f093ad5823b66ac63fb8f5c9b70dfbd.png)
+[Contexto 8](../../assets/originals/741dcfe5fce61d44518268845ba8575bc4d42138d3e0a27d683530dc712cf4c0.png)
+
