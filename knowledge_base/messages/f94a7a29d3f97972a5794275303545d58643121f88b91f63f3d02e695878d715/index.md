@@ -5946,3 +5946,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/652ab64aecc1082548d6ccc1d91c60418eccedd0a0c6f1301c8c4eac26e95692.png)
 [Contexto 8](../../assets/originals/2e4013cadcbbb01674fe4596d484e88a6dd2424cd3150ab0ebeb35f8308f6e32.png)
 
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/1fc54ae6077e2c265ecec8e80e09fa8285fb5e55935e0d7ab6d1555dd29767ba.png)
+
+```text
+Fernando, [2026.12.21 18:58]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.21 19:02]
+[ Foto ]
+
+António Gomes, [2026.12.21 19:04]
+[ Foto ]
+
+TIMI, [2026.12.21 19:05]
+[ Arquivo : Lista do sorteio da sorte.png ]
+
+TIMI, [2026.12.21 19:05]
+🔥 🔥 🔥 Atenção, parceiros:🔥 🔥 🔥 
+
+A contagem dos números da sorte desta edição já terminou. Podem descarregar e guardar a lista para verificar se o vosso número está correto; se tiverem alguma dúvida, contactem atempadamente o vosso gestor.
+
+Hoje à noite, às 20h00, o sorteio será realizado logo após o fim da reunião do grupo de elite. Esperamos que todos os parceiros possam participar pontualmente na reunião. Vamos aguardar juntos para ver que parceiros vão ganhar os grandes prémios da sorte esta noite.
+
+Yolanda, [2026.12.21 19:05]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 19:06]
+[ Foto ]
+
+Susana leal Assistente, [2026.12.21 19:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a8739850d6bf5cff67e3f146e65cb73b201c3578c57492cfd90801c1c1ce3c3.png)
+[Contexto 2](../../assets/originals/9df56efcf360b81b45957665f57b3007809d71f606e2d548e601f4ef50527833.png)
+[Contexto 3](../../assets/originals/0005fc10147b3c7de8a733f5032a7a096c8bc4c1d4d29e6e0a283ee43e1513f4.png)
+[Contexto 4](../../assets/originals/f95f299e2fb8f05da7122ad060026b94405fb01213244e690196fbbe2b611258.png)
+[Contexto 5](../../assets/originals/c757cf85726a8d2e7c0c5de0dcc84e9c2e084b0dac4c123335094ff6e25dff5c.png)
+[Contexto 6](../../assets/originals/ac4ebff2697273efc0ebfed5b36f732e0c63586179445bde8b93c338540b1323.png)
+[Contexto 7](../../assets/originals/142daabca03a3284a24771e91cb4a5dfef92f62be284c77e74bd471f75bcdd4b.png)
+[Contexto 8](../../assets/originals/1fc54ae6077e2c265ecec8e80e09fa8285fb5e55935e0d7ab6d1555dd29767ba.png)
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/d6efa58b9481d69ff83c11ea42e0796446251e75dd93a7dd09196210012d409a.png)
+
+```text
+Arlete, [2026.12.21 18:38]
+[ Foto ]
+
+Luana💕, [2026.12.21 18:39]
+[ Foto ]
+
+Luana💕, [2026.12.21 18:39]
+obrigada pelo salário
+
+Frederica, [2026.12.21 18:42]
+[ Foto ]
+
+Frederica, [2026.12.21 18:42]
+obrigada Theodore. obrigada Timi. mais um salário 🙏🏼
+
+sirlene, [2026.12.21 18:42]
+👏🏻👏🏻👏🏻👏🏻parabéns
+
+Amandinha, [2026.12.21 18:52]
+Salário recebido, muito obrigada Alexey e Timi.
+
+Ludovino, [2026.12.21 18:54]
+[ Foto ]
+
+Ludovino, [2026.12.21 18:54]
+Salário de Agente Recebido
+
+Fernando, [2026.12.21 18:58]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.21 19:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5da2bedfed0dd4260543f16ffdf146fb4a34ba9429cd6736fa6900821fbb8ad1.png)
+[Contexto 2](../../assets/originals/97626605f301f85c3dbd40cc13a83f027f1b969fc0d5aa515e3335c86acbf36d.png)
+[Contexto 3](../../assets/originals/ebb7b896b3c331574c1f8b301c730dd79f5a32aa75866a38c21340e3c9c5ce71.png)
+[Contexto 4](../../assets/originals/4c25130df0e68f6e1e18a7f6e009ab51bf0b1c8477b5f2db800e4d3cb9c4c0ec.png)
+[Contexto 5](../../assets/originals/3305be7395e4020d81ff94381ab26c5b34278358159ed4a4c2a030e2c8b8d102.png)
+[Contexto 6](../../assets/originals/9c518ef9c58479d6899ec63e2f9b421be4f95f64938d1090db63c3f4e2514cf7.png)
+[Contexto 7](../../assets/originals/bbaf9f6fe61bc5954af6e469ee9973b4bb95faec980a5e2475f2639244b94fd7.png)
+[Contexto 8](../../assets/originals/566b60b06e3dd9be4e871ef1bf3b1088164c2c24df4eef1aa0f14092e371e8c5.png)
+[Contexto 9](../../assets/originals/d6efa58b9481d69ff83c11ea42e0796446251e75dd93a7dd09196210012d409a.png)
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/73b3593256c315e36c54a4954379a777adbee251f75462dc05cc76c630e95d0a.png)
+
+```text
+castanheira, [2026.12.21 18:21]
+[ Foto ]
+
+Jean Farias, [2026.12.21 18:23]
+[ Foto ]
+
+Jean Farias, [2026.12.21 18:23]
+Obrigado James pelos salário de agente. Obrigado TIMI.
+
+KMBS, [2026.12.21 18:24]
+[ Foto ]
+
+KMBS, [2026.12.21 18:24]
+PAGAMENTO na conta ✅✨🇧🇷primeiro salário de agente nível 1
+gratidão, timi Brasil 🇧🇷✨
+
+TIMI, [2026.12.21 18:26]
+📢 Aviso de reunião de elite organizada pelo diretor-geral Jonathan
+
+Hora da reunião: 21 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Débora, [2026.12.21 18:26]
+👏👏👏
+
+Arlete, [2026.12.21 18:38]
+[ Foto ]
+
+Luana💕, [2026.12.21 18:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6efa58b9481d69ff83c11ea42e0796446251e75dd93a7dd09196210012d409a.png)
+[Contexto 2](../../assets/originals/252dbd7e1fc70594f1fdafdd27631589b07be4f914ba7941d5b1241b3af4ec7f.png)
+[Contexto 3](../../assets/originals/3df3ba8734dac52540c2888d962dc721817135120adac64936135e362b585245.png)
+[Contexto 4](../../assets/originals/c38aa836b33caf5e8c639f09bc2b912ba9ad02e953b66d95f033c564eee696e4.png)
+[Contexto 5](../../assets/originals/93c526edcddb08a109a8292bd47310e277955a44bb69c0f69f8c1bc5d0cf3a3b.png)
+[Contexto 6](../../assets/originals/d69164a650e03e5ee755ba759cd487429341dc59e3895cb1f3ad0c80f1c963ed.png)
+[Contexto 7](../../assets/originals/cf1906e3e8dbf08beb6f57fe31537c6119d918dd6732bebaabc2b07bbf8c37a8.png)
+[Contexto 8](../../assets/originals/73b3593256c315e36c54a4954379a777adbee251f75462dc05cc76c630e95d0a.png)
+
