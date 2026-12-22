@@ -4544,3 +4544,147 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8baca91dc4821e68247a860a2a8b2d9d4d4e87486479b5291f70bab2c9d036ef.png)
 [Contexto 8](../../assets/originals/c42bac89bb5fb7611bdda5e423788805caf68318ca00c0f547cf5a2826e1f045.png)
 
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/b88ce0fca185f17793cbd8b68a4efbfe1eccd0e0ced802ab00854ddf605672a9.png)
+
+```text
+Neves, [2026.12.21 20:09]
+[ Foto ]
+
+Silva, [2026.12.21 20:09]
+Alexey é o melhor
+
+Amirov, [2026.12.21 20:09]
+Não tem reunião hoje tenho que ir trabalhar
+
+Nataliya, [2026.12.21 20:09]
+Quando começa reunião?
+
+tavares, [2026.12.21 20:10]
+Alexey o melhor
+
+Manel, [2026.12.21 20:10]
+Theodore  a  vencedor
+
+SiriusBar, [2026.12.21 20:10]
+[ Foto ]
+
+Neuza Alexandra, [2026.12.21 20:10]
+[ Foto ]
+
+Flávio, [2026.12.21 20:10]
+A reunião agora é só para agentes
+
+Rodrigo Carvalho, [2026.12.21 20:10]
+[ Foto ]
+
+Dhon, [2026.12.21 20:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cdcbd57e890a5a67132011b22a785788814fa67f7bf60fb2ee98f594d0939015.png)
+[Contexto 2](../../assets/originals/7137d274c36f4a370fbb3e7af28dcca3ead33c192f2bc35b1c3af5da1ee25535.png)
+[Contexto 3](../../assets/originals/c26a1a735085cb78a5acbeac3c0341f9ed6e0eb17442c3ec7ea7523771aa2395.png)
+[Contexto 4](../../assets/originals/f00878ea4cf83437acbfb06dba7bab3c7f31b3683cbc77bc36bdbc7620733f2d.png)
+[Contexto 5](../../assets/originals/2097c429c0686aecb02f5a53f3aacc7b4955f03f3d94cada5e56e78e22e12c77.png)
+[Contexto 6](../../assets/originals/8006cb1a083dd8a58b6c28c847c8e55d5d783debf9fbe89115a457ca5e7e4cb7.png)
+[Contexto 7](../../assets/originals/285168af64b4ad40d021bb44fa1e488fa14b6fd9c6cc128a1bb0df6277f84d2c.png)
+[Contexto 8](../../assets/originals/b88ce0fca185f17793cbd8b68a4efbfe1eccd0e0ced802ab00854ddf605672a9.png)
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/f280af90bbb0b55f6d1d0762dca3521871123ac6ab5e68e1c72bb0ca27a40340.png)
+
+```text
+Ilto, [2026.12.21 20:09]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 20:09]
+[ Arquivo : IMG-20261221-WA0238.jpg ]
+
+961332041, [2026.12.21 20:09]
+[ Foto ]
+
+celso, [2026.12.21 20:09]
+James Vick o melhor gestor do Ano
+
+Zuleica, [2026.12.21 20:09]
+Theodore O melhor
+
+Fernanda, [2026.12.21 20:09]
+codg da noite por favor
+
+Neves, [2026.12.21 20:09]
+[ Foto ]
+
+Silva, [2026.12.21 20:09]
+Alexey é o melhor
+
+Amirov, [2026.12.21 20:09]
+Não tem reunião hoje tenho que ir trabalhar
+
+Nataliya, [2026.12.21 20:09]
+Quando começa reunião?
+
+tavares, [2026.12.21 20:10]
+Alexey o melhor
+
+Manel, [2026.12.21 20:10]
+Theodore  a  vencedor
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1582482a6001cda705e3408c6db6208404ff61256b0577f242a1d444fbc806ef.png)
+[Contexto 2](../../assets/originals/b7335e92b76c157b6a5862bffb621072fca3260af60e21e267911c1fca0fb052.png)
+[Contexto 3](../../assets/originals/361a70170360409928d4565c103a00551192781b23312cff011a844f13464826.png)
+[Contexto 4](../../assets/originals/608fc5addc76d4eba64c88b3828bc70e91f1c85994a35268d3c5d3e0dda347c3.png)
+[Contexto 5](../../assets/originals/b2c40bb22c03dc83b51f436736334479375ef110fa80e00b173ee676a9b5a6b4.png)
+[Contexto 6](../../assets/originals/a9a0351e252a6f49fbcb865d9d91393d3059150c3e5795dc4f1714f90f81a1dc.png)
+[Contexto 7](../../assets/originals/c1bf558db11016489e520622c674eacf4ce02036cec3cabf9046036512721d8c.png)
+[Contexto 8](../../assets/originals/f280af90bbb0b55f6d1d0762dca3521871123ac6ab5e68e1c72bb0ca27a40340.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/f565385d4d973edf77d0a3164339114d330c3eb580e21440075371ca68f157e5.png)
+
+```text
+Eliana, [2026.12.21 20:09]
+[ Foto ]
+
+Ricardo, [2026.12.21 20:09]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 20:09]
+👍🏻😉😘
+
+Tania, [2026.12.21 20:09]
+Alexey o melhor
+
+Lucas, [2026.12.21 20:09]
+Theodore o melhor
+
+Lavres, [2026.12.21 20:09]
+[ Foto ]
+
+Ilto, [2026.12.21 20:09]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 20:09]
+[ Arquivo : IMG-20261221-WA0238.jpg ]
+
+961332041, [2026.12.21 20:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/235a24f7c85039913769015de3d6f5ab8082ea770737091d895cf4d49eba53dc.png)
+[Contexto 2](../../assets/originals/01d6cae9a88b2f6db38f1656de9df043926c6d5857d54c18a6630acd0cf514e8.png)
+[Contexto 3](../../assets/originals/4829f479ea4f81660651b698812736a4eb939f9b6d35d4e9ab9d29f1dd148e93.png)
+[Contexto 4](../../assets/originals/96c4556427e7b7bf79cdd2e0a7962608bfcf02e40865a580627febdf7b17bbec.png)
+[Contexto 5](../../assets/originals/0ec1ef4189558db90332941696828ca2d3f5f59f512746705cb4f3cbfa1632b7.png)
+[Contexto 6](../../assets/originals/dd6818d36381ccf2839b668a1934113e05cd93eeb55909e6e8bb5d885d37613c.png)
+[Contexto 7](../../assets/originals/4732ad84a85869553c3e36fde92c852b6338730ad6b10828f7c85258f143c6b6.png)
+[Contexto 8](../../assets/originals/f565385d4d973edf77d0a3164339114d330c3eb580e21440075371ca68f157e5.png)
+
