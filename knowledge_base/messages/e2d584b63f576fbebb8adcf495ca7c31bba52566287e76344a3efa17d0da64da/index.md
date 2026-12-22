@@ -596,3 +596,167 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/81d23755a10a64227d25e69acb63f6f3c8cdebd113651025a0881d5f9b07d825.png)
 [Contexto 8](../../assets/originals/c8a09619d2c906fb485480236a53ad6545289fdba94752c3c6a15cd6ccbd3d18.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/4a56e11a506bdac88a88362eb8a3c17a553fff995a067e8a2b4d2f4f0d48f530.png)
+
+```text
+Celsa Aragão, [2026.12.21 22:05]
+💪💪💪💪
+
+Jessica, [2026.12.21 22:05]
+Eu não entendo esse povo, sinceramente isso irrita muito mesmo
+
+Valvira, [2026.12.21 22:08]
+Apoiamos o gestor Alex
+
+Edgar, [2026.12.21 22:09]
+pois torna se cansativo mas nos não podemos fazer nada
+
+Marlize, [2026.12.21 22:11]
+[ Foto ]
+
+Marlize, [2026.12.21 22:11]
+obrigada Alexey pela oportunidade!!
+
+Lima, [2026.12.21 22:13]
+Mais um amigo que se junta a equipa Timi! 
+e mais uma recompensa! Obrigado
+
+Lima, [2026.12.21 22:13]
+[ Foto ]
+
+Tiago, [2026.12.21 22:14]
+excelente
+
+Fatima Vicente, [2026.12.21 22:18]
+Parabéns
+
+Anibel, [2026.12.21 22:19]
+@Lima Parabéns a tua equipa ganhou um novo membro 👏👏
+
+Fatima Vicente, [2026.12.21 22:20]
+[ Foto ]
+
+Fatima Vicente, [2026.12.21 22:20]
+Mais um recebimento com sucesso.
+Obrigada TIMI.
+ Alexey
+
+Fátima Pires, [2026.12.21 22:21]
+@Fatima Vicente Parabéns recebeste um levantamento generoso 👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/712d7912862b625bf318aa691940616b1ba442f0b05f53757a02bb28a2345122.png)
+[Contexto 2](../../assets/originals/5f3bc80bc6668c1cc6407aa409cea5fd8c64ea88e3f22e4c1bc7124355cac543.png)
+[Contexto 3](../../assets/originals/1ebd9b32df01bef3ffe1b6fd850ced4de4e10d78231f378d0ceb803a5b8b2f8c.png)
+[Contexto 4](../../assets/originals/543dd70731ae1a4ac0c44a1e57c1551c6eef31eaa001dbe0e1adcbb1cdeed207.png)
+[Contexto 5](../../assets/originals/051d22998736663a118b82f2e996a63d718aea550f6a8d29f6f00718c251e809.png)
+[Contexto 6](../../assets/originals/2b4ce2929e5f970d7c87c80cbcf57f405147e4863cc6bc3ae7ca09e2d74c38d7.png)
+[Contexto 7](../../assets/originals/97717c1244dfc99ec50859137fd01c9fa7f1217dda78eb04e9636d10ce8f7af2.png)
+[Contexto 8](../../assets/originals/4a56e11a506bdac88a88362eb8a3c17a553fff995a067e8a2b4d2f4f0d48f530.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/dc522edb764c6b7ccfdb869fb27cea699f9bb873e93eee967dd8b7d40ce131d5.png)
+
+```text
+Cardoso, [2026.12.21 22:03]
+Agora só amanhã
+
+Cardoso, [2026.12.21 22:03]
+[ Foto ]
+
+Cardoso, [2026.12.21 22:03]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+batista, [2026.12.21 22:04]
+💪💪
+
+Paula Nunes, [2026.12.21 22:05]
+[ Foto ]
+
+Celsa Aragão, [2026.12.21 22:05]
+💪💪💪💪
+
+Jessica, [2026.12.21 22:05]
+Eu não entendo esse povo, sinceramente isso irrita muito mesmo
+
+Valvira, [2026.12.21 22:08]
+Apoiamos o gestor Alex
+
+Edgar, [2026.12.21 22:09]
+pois torna se cansativo mas nos não podemos fazer nada
+
+Marlize, [2026.12.21 22:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a56e11a506bdac88a88362eb8a3c17a553fff995a067e8a2b4d2f4f0d48f530.png)
+[Contexto 2](../../assets/originals/ee0ed9a330de58a1805471398561ee50d1ded6be089efce6ece310c1b33fdd22.png)
+[Contexto 3](../../assets/originals/597e33e505aeb48f53ac37dfd7ca09abee17b48be9f19d92ccf52a6a51f828ac.png)
+[Contexto 4](../../assets/originals/3d1c8b3b2756d3264e331133540fdddebff1b055cc36dbd213348531a553241b.png)
+[Contexto 5](../../assets/originals/ab6db3454200579fe54e3e949adc0a6a0a43abe1a7492b3b196047f8b7dcf37e.png)
+[Contexto 6](../../assets/originals/6d2339851b64c51a453ff3436ca2ac920d0e564c20c5c5fc72140c5adcac32f6.png)
+[Contexto 7](../../assets/originals/dc522edb764c6b7ccfdb869fb27cea699f9bb873e93eee967dd8b7d40ce131d5.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/92073cbc7c50b4498dddba49d1cf48cb042747e9454961919cb9706a3c845dab.png)
+
+```text
+Anibel, [2026.12.21 22:01]
+[ Foto ]
+
+Nicoly, [2026.12.21 22:01]
+recompensa por meu amigo ter feito a primeira venda
+obrigada James 
+obrigada Thais pelo apoio
+
+Edgar, [2026.12.21 22:01]
+não adianta vai continuar a mandar tudo
+
+Cely, [2026.12.21 22:02]
+Alguém sabe o código da noite
+
+Edgar, [2026.12.21 22:02]
+não adianta eu já mandei isso várias vezes em vários dias e nada adiantou.
+
+Anibel, [2026.12.21 22:02]
+O código da bicicleta da noite já terminou
+
+Graziele, [2026.12.21 22:02]
+[ Foto ]
+
+Cardoso, [2026.12.21 22:02]
+já passou a hora amigo
+
+Selma Paz, [2026.12.21 22:02]
+754754 mas já terminou acho
+
+Cardoso, [2026.12.21 22:03]
+Agora só amanhã
+
+Cardoso, [2026.12.21 22:03]
+[ Foto ]
+
+Cardoso, [2026.12.21 22:03]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+batista, [2026.12.21 22:04]
+💪💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d186c2f36f267a118197e2e8980af701ffa2c4d387162b6e352bea29b32af981.png)
+[Contexto 2](../../assets/originals/0ee290f588ceb4f1125fea24f8fd1f3436f2be274205cb74d9a294e5095b3ffd.png)
+[Contexto 3](../../assets/originals/9d16c96ee5c8c60e9f07888e643b8373b19eae724d6a96968eb7196767f44c00.png)
+[Contexto 4](../../assets/originals/63ebf87fd71a33a5ae504d9418ff6a607406bf008954ed271649ca9a760c691b.png)
+[Contexto 5](../../assets/originals/ef67e1b622c54676c16be95b9cf7009994930a56cb5c655cdd5fe9c5fbafec6f.png)
+[Contexto 6](../../assets/originals/6cfd67455cee637f23a979a883431354b4890815f911fb9a06b4c6845812231e.png)
+[Contexto 7](../../assets/originals/99212f5b95c0c24d851fd2a900464c316fafc2e847bc6452fc20b03d1e5bcdf2.png)
+[Contexto 8](../../assets/originals/5bd2e4ec576634f0e1f215d337fdfc7deb94402749fb063169a8ce8106622881.png)
+[Contexto 9](../../assets/originals/92073cbc7c50b4498dddba49d1cf48cb042747e9454961919cb9706a3c845dab.png)
+
