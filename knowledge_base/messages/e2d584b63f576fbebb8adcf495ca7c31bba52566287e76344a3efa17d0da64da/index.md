@@ -397,3 +397,202 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b7067eab1dd8d0426c7b094a174e51ae5f9c5a24a86312c686ef9ecb45b758ea.png)
 [Contexto 8](../../assets/originals/f4e360b818c58942090c8456395cb0941a7e4cdcb09870b552b92c19fa189aea.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/cd95d5e09c4894d09b5e6ea6fb731f7eaecd8f570005fa80e92ef41cad6e96df.png)
+
+```text
+TIMI, [2026.12.21 23:16]
+[ Foto ]
+
+TIMI, [2026.12.21 23:16]
+🔥🔥🔥O parceiro João, do Brasil, organizou um jantar com várias pessoas,
+
+através da comunicação presencial, partilhando experiências, reforçando a confiança e dando a conhecer a TIMI a mais amigos.
+
+Esperamos que mais parceiros organizem ativamente jantares presenciais, para que cada encontro se torne um novo ponto de partida para o crescimento conjunto da equipa!
+
+TIMI, [2026.12.21 23:17]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:17]
+📌📌📌Um excelente parceiro, num só dia, ajudou com sucesso dois membros da equipa a serem promovidos a SS Elite e ele próprio foi promovido com sucesso a agente de nível 3!
+
+Esperamos que todos tomem este parceiro como exemplo, partilhem proativamente experiências, ajudem os membros da equipa a melhorar as suas capacidades e, ao ajudarem os outros a alcançar o sucesso, realizem o seu próprio crescimento e superação! 🚀
+
+TIMI, [2026.12.21 23:17]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:17]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+TIMI, [2026.12.21 23:18]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:18]
+🎉🎉🎉Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+TIMI, [2026.12.21 23:18]
+[ Foto ]
+
+TIMI, [2026.12.21 23:19]
+🚀Boas notícias! 🚀Boas notícias! 🚀Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Segundo, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Comprar o dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Comprar o dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Comprar o dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4e360b818c58942090c8456395cb0941a7e4cdcb09870b552b92c19fa189aea.png)
+[Contexto 2](../../assets/originals/fb97eda5a2bb058a1c85a4c697de571f7217d74e324485f89b7858f226608234.png)
+[Contexto 3](../../assets/originals/1a43f0f0fde562a484b7a80f6f5180849b603cf5568d89ac926669aa3751d14c.png)
+[Contexto 4](../../assets/originals/0b52fe1b6b27e0901d5978c20e6a78da3e4124c918ba78f8e89706c3692d6632.png)
+[Contexto 5](../../assets/originals/90deaad4a9e34d3ce4d6167e023efe6c1a73c23ba7790bdc31283623123646a7.png)
+[Contexto 6](../../assets/originals/270ac7b9b9a2aa408034fc16fe01fd0740329e29ce2ef4f014d8f5143872c604.png)
+[Contexto 7](../../assets/originals/f7641d98d0e459a5f14b562fc2c6b273e450ebad5e5d324e384711c0a4a949ea.png)
+[Contexto 8](../../assets/originals/cd95d5e09c4894d09b5e6ea6fb731f7eaecd8f570005fa80e92ef41cad6e96df.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/fb6d96736b84fb85f30f019bbcfbdc5334ba80fa4c95a125733a368e59645423.png)
+
+```text
+TIMI, [2026.12.21 23:11]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:12]
+❤️ TIMI — doação de caridade, para que o amor e a ternura caminhem juntos!
+
+A 20 de dezembro de 2026, a TIMI doou alimentos e bens de primeira necessidade ao lar de acolhimento infantil de Hidrolândia, no estado de Goiás, Brasil, levando cuidado e ternura às crianças, e recebeu um certificado de agradecimento emitido pelo lar.
+
+A TIMI não só valoriza o desenvolvimento da empresa, como também dá importância ao cumprimento da responsabilidade social, transmitindo amor e energia positiva através de ações concretas.
+
+Esperamos que cada vez mais parceiros participem em causas de bem-estar público, para que cada gesto de bondade se transforme numa força calorosa, leve esperança a mais pessoas que precisam de ajuda e crie juntos um futuro ainda melhor! ❤️
+
+TIMI, [2026.12.21 23:12]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:12]
+🎉🎉🎉Parabéns ao parceiro Kemoel pela promoção bem-sucedida a agente de nível 3!
+
+TIMI, [2026.12.21 23:13]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:14]
+🎉🎉🎉Ao juntar-se à empresa TIMI, ganhou 2330 USDT num só dia através das suas próprias ações.
+
+Podem ver o vídeo para aprender o método e ajudar-se a ganhar recompensas.
+
+TIMI, [2026.12.21 23:15]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:15]
+👏👏👏Partilha de parceiro: um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+TIMI, [2026.12.21 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:16]
+🚀🚀🚀Cinco meses depois de se juntar à TIMI, convidou apenas 8 parceiros, mas a equipa já cresceu para cerca de 270 pessoas!
+
+Como é que este parceiro da TIMI conseguiu fazê-lo? O que realmente merece atenção não é apenas o crescimento da dimensão da equipa, mas sim a forma como ele forma novos membros, partilha experiências e ajuda os membros da equipa a crescer em conjunto.
+
+Que outros métodos dignos de aprendizagem existem na sua trajetória de crescimento? Vamos ouvir juntos a partilha da sua experiência e encontrar a nossa própria direção de crescimento!
+
+TIMI, [2026.12.21 23:16]
+[ Foto ]
+
+TIMI, [2026.12.21 23:16]
+🔥🔥🔥O parceiro João, do Brasil, organizou um jantar com várias pessoas,
+
+através da comunicação presencial, partilhando experiências, reforçando a confiança e dando a conhecer a TIMI a mais amigos.
+
+Esperamos que mais parceiros organizem ativamente jantares presenciais, para que cada encontro se torne um novo ponto de partida para o crescimento conjunto da equipa!
+
+TIMI, [2026.12.21 23:17]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c062d61248382feed1a0275a923fbafddcc8f74a1e742ed6c75e637bf9340c90.png)
+[Contexto 2](../../assets/originals/70a9a1bd701256c08f4591a75f130cda828b5fb1ef3b7ec5a6a4d582c66efb93.png)
+[Contexto 3](../../assets/originals/436b1ea6fa23358bf7de5140edf63aaca7abebd6ff4eb7c3f855c95a116d521d.png)
+[Contexto 4](../../assets/originals/967b042d3d34060e8b47f6f32a67aaebbdcdc183be0ba4a10adc962954ad0bc5.png)
+[Contexto 5](../../assets/originals/c4f0e9e63f675b9ebbf6701e34637b57753f2a63b816204bcb7b9964de867279.png)
+[Contexto 6](../../assets/originals/31eb391ebff995732f45e99a60bf350bc077eba0dc16e62b459a7197ef9f7ed6.png)
+[Contexto 7](../../assets/originals/9dc09daf6c98df3b90d48bfa5b674ad3f7ab93f9a4f0929463cd15d7175874da.png)
+[Contexto 8](../../assets/originals/fb6d96736b84fb85f30f019bbcfbdc5334ba80fa4c95a125733a368e59645423.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/c8a09619d2c906fb485480236a53ad6545289fdba94752c3c6a15cd6ccbd3d18.png)
+
+```text
+Fatima Vicente, [2026.12.21 22:20]
+[ Foto ]
+
+Fatima Vicente, [2026.12.21 22:20]
+Mais um recebimento com sucesso.
+Obrigada TIMI.
+ Alexey
+
+Fátima Pires, [2026.12.21 22:21]
+@Fatima Vicente Parabéns recebeste um levantamento generoso 👏🏻👏🏻
+
+Selma Paz, [2026.12.21 22:22]
+Você é agente ?? Qual seu nível?
+
+Sérgio, [2026.12.21 22:24]
+Este símbolo ou é de agente de nível 1 ou de agente de nível 2
+
+Anibel, [2026.12.21 22:26]
+[ Foto ]
+
+Anibel, [2026.12.21 22:26]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI, [2026.12.21 23:11]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:12]
+❤️ TIMI — doação de caridade, para que o amor e a ternura caminhem juntos!
+
+A 20 de dezembro de 2026, a TIMI doou alimentos e bens de primeira necessidade ao lar de acolhimento infantil de Hidrolândia, no estado de Goiás, Brasil, levando cuidado e ternura às crianças, e recebeu um certificado de agradecimento emitido pelo lar.
+
+A TIMI não só valoriza o desenvolvimento da empresa, como também dá importância ao cumprimento da responsabilidade social, transmitindo amor e energia positiva através de ações concretas.
+
+Esperamos que cada vez mais parceiros participem em causas de bem-estar público, para que cada gesto de bondade se transforme numa força calorosa, leve esperança a mais pessoas que precisam de ajuda e crie juntos um futuro ainda melhor! ❤️
+
+TIMI, [2026.12.21 23:12]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:12]
+🎉🎉🎉Parabéns ao parceiro Kemoel pela promoção bem-sucedida a agente de nível 3!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fb6d96736b84fb85f30f019bbcfbdc5334ba80fa4c95a125733a368e59645423.png)
+[Contexto 2](../../assets/originals/aa1c893c981036ad33b236ea6eff2b53982aeb39143c12dc1a92a01eb8a3a355.png)
+[Contexto 3](../../assets/originals/50962e7ba75d94ac150e45ef333cd8b4f16f8caaf6dd28c7f66562c062c36f94.png)
+[Contexto 4](../../assets/originals/6c05d1606727ec0025c6fa0f7842820b2f6974c4f95705d360e54b32ce78c2e0.png)
+[Contexto 5](../../assets/originals/3e460c7d92abaf67f20e48255d9f9990379121765f142b51a3966ec8d2ede1d8.png)
+[Contexto 6](../../assets/originals/dcb2c48498f351b3ac7c53a3db8675d38d26d6a5dbe588f407e4c697009d85a6.png)
+[Contexto 7](../../assets/originals/81d23755a10a64227d25e69acb63f6f3c8cdebd113651025a0881d5f9b07d825.png)
+[Contexto 8](../../assets/originals/c8a09619d2c906fb485480236a53ad6545289fdba94752c3c6a15cd6ccbd3d18.png)
+
