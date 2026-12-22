@@ -6275,3 +6275,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/900641d2acae24ec0e5a9cffbdfa1acf96ce8d4f876f3a0a58c0722bc5bd2cc3.png)
 [Contexto 8](../../assets/originals/28466ef4329a12ba6083e8854d30b150a2ce4612e23811c3147fe28dbc131b5c.png)
 
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/ca79e75fc31551daa015c8bcb3e141b75b88baf69947c1a1850a398ef789bef2.png)
+
+```text
+Bob, [2026.12.21 12:20]
+🎉🎉🎉Através da comunicação presencial e da partilha de experiências, ajudar os membros da equipa a esclarecer dúvidas, melhorar capacidades e definir claramente a direção de desenvolvimento, reforçando ao mesmo tempo a coesão e a confiança da equipa.
+
+Esperamos que mais parceiros organizem ativamente reuniões presenciais e ajudem os membros da equipa com a sua própria experiência, para que a equipa cresça na comunicação e alcance melhores resultados na ação! 🚀
+
+Bob, [2026.12.21 12:21]
+[ Foto ]
+
+pnoqq, [2026.12.21 12:23]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09edd2399d03659ae4b05d581cd2bb61670759b66192ba63198bf59291ad4e89.png)
+[Contexto 2](../../assets/originals/6efa9775db6d3df7e86eea20d5a7f90419830d280f02fc083bbe2c25e342803b.png)
+[Contexto 3](../../assets/originals/20747cffbf9c9e581747f8a86c1b6d02f82889381730abbf76c46de57f8e8b33.png)
+[Contexto 4](../../assets/originals/9a925871696c2abd0dad05f47313711c1a39e7b8d15d6956e9f1589d339ba7cd.png)
+[Contexto 5](../../assets/originals/330e06735ae73ee9576aff8259b0666c291658cbf9830497e74761b2a53d8890.png)
+[Contexto 6](../../assets/originals/30b43dab11c08e19b45ec07109092c4908bf4afb316795450d5a7c75bc6c9957.png)
+[Contexto 7](../../assets/originals/024a56829af6790b549ba96c00203b4a9234369ef36de1666ceb482ab0b97d60.png)
+[Contexto 8](../../assets/originals/ca79e75fc31551daa015c8bcb3e141b75b88baf69947c1a1850a398ef789bef2.png)
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/a6c70020971e09625ef438995832bfca5d4e5fbb2660797cac3bbe013cffaf50.png)
+
+```text
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Nadisonc7, [2026.12.21 12:16]
+bom dia
+
+Tiago, [2026.12.21 12:17]
+[ Vídeo ]
+
+rodrigues, [2026.12.21 12:17]
+Obrigado pela ajuda não me está aparecer penso que alguma falha ou por ainda não estar ativo tento no das 19 obrigado pelo apoio e ajuda
+
+MORETTO, [2026.12.21 12:18]
+👍👍👍
+
+Tiago, [2026.12.21 12:19]
+Agora já não há período de experiência. Precisas de comprar o equipamento para o poderes iniciar.
+
+Bob, [2026.12.21 12:20]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Bob, [2026.12.21 12:20]
+🎉🎉🎉Através da comunicação presencial e da partilha de experiências, ajudar os membros da equipa a esclarecer dúvidas, melhorar capacidades e definir claramente a direção de desenvolvimento, reforçando ao mesmo tempo a coesão e a confiança da equipa.
+
+Esperamos que mais parceiros organizem ativamente reuniões presenciais e ajudem os membros da equipa com a sua própria experiência, para que a equipa cresça na comunicação e alcance melhores resultados na ação! 🚀
+
+Bob, [2026.12.21 12:21]
+[ Foto ]
+
+pnoqq, [2026.12.21 12:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca79e75fc31551daa015c8bcb3e141b75b88baf69947c1a1850a398ef789bef2.png)
+[Contexto 2](../../assets/originals/70cbb4d5b0d41e073d26e7e70956ceb6d9543e9b34b06f08b23991efa1067f98.png)
+[Contexto 3](../../assets/originals/329042d0d772fc7808e36a0107284089df01445d641ce88308bd8625d5da61b5.png)
+[Contexto 4](../../assets/originals/2de80847e315c49c9aea58fe4b614e28e77aaa220fb0d3ba037a174ad82ed40b.png)
+[Contexto 5](../../assets/originals/b9f7c9e63b2e003c9e9d00268533965d808edc844d98d8f5478c312d04e16aad.png)
+[Contexto 6](../../assets/originals/6228c2de089f73ee5b824a90bb1c91d9f86cbe6b270f1b65e7f16b92145591c0.png)
+[Contexto 7](../../assets/originals/dd4c0daffb796fdf296f0e62785a0ae8a8eaa14001a2e2dc53ced9d530ac4c64.png)
+[Contexto 8](../../assets/originals/a6c70020971e09625ef438995832bfca5d4e5fbb2660797cac3bbe013cffaf50.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/98fa9bf3093eedb8c0d094a135e29bf97712c2716b3851107060bf0468b7582c.png)
+
+```text
+Nataliya Voroshylova, [2026.12.21 11:59]
+[ Foto ]
+
+MORETTO, [2026.12.21 11:59]
+Brigado Nathy
+
+TIMI Mall — Administrador, [2026.12.21 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+carvalho, [2026.12.21 11:59]
+Bom dia
+
+rodrigues, [2026.12.21 12:05]
+Eu sou novo poderiam me ajudar sff aonde vou para inserir o código
+
+Lopes, [2026.12.21 12:07]
+rider, onde esta a bicicleta
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+
+Lopes, [2026.12.21 12:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6c70020971e09625ef438995832bfca5d4e5fbb2660797cac3bbe013cffaf50.png)
+[Contexto 2](../../assets/originals/17b90c1ded497e68cbe46710af4a99940677e476963ae286e667f47648689bcf.png)
+[Contexto 3](../../assets/originals/71c12f03866ac6417fc2c49284a66d0b280ef68520bb4e34f9ad6745a825d9c7.png)
+[Contexto 4](../../assets/originals/6aa8d5c3c4ecd9466dccbb90a8e77306ce09329bfe1218b108d6260b42a7ffca.png)
+[Contexto 5](../../assets/originals/480d0170c640665c040e5eb787f4cc387dc308ce5f0cad9c08a5f2be746248e2.png)
+[Contexto 6](../../assets/originals/973b0f54d0d855a050907c66520c037831de457172703364597a843527393f49.png)
+[Contexto 7](../../assets/originals/569a1e77b1b37562feaddd813ae2d9327c169673b64c9d9eee1d630979068409.png)
+[Contexto 8](../../assets/originals/98fa9bf3093eedb8c0d094a135e29bf97712c2716b3851107060bf0468b7582c.png)
+
