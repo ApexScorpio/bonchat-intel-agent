@@ -3588,3 +3588,234 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c2d2524c00da960e4abb87fa1e31f11b4ae7e3a2ff878df4cff655428d06767f.png)
 [Contexto 8](../../assets/originals/24f3ea8ec89d9d9ca46ba8d4fb6ea7a495d240a5424d8b7da5a18c3b15a5ecea.png)
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/59c1981f022c9db11ce150e28ad0114971e9fdd410bceac5d7d4cbdaa50dbb1f.png)
+
+```text
+Jesus, [2026.12.21 20:28]
+Estamos numa fase de crescimento, com muitas pessoas novas a juntar-se à equipa, e é natural que existamn algumas dúvidas.
+Temos de melhorar a organização e a comunicação das reuniões e formações, garantindo que todos recebem informações claras e têm o acompanhamento necessário.
+O importante é trabalharmos em equipa, esclarecermos dúvidas e encontrarmos soluções. Só assim conseguiremos crescer de forma organizada e sustentável.
+
+Marta Domingos, [2026.12.21 20:28]
+supostamente as reuniões costumam ser no timi 68 agora nao sei
+
+Lu, [2026.12.21 20:28]
+Já ia perguntar isso
+
+Victor De Avila, [2026.12.21 20:28]
+[ Foto ]
+
+Amirov, [2026.12.21 20:29]
+Não estou , qual link ?
+
+Jesus, [2026.12.21 20:29]
+gestor Theodore 68
+
+Marta Domingos, [2026.12.21 20:29]
+tem de falar com o seu gestor ou agente para lhe ajudar nisso não consigo
+
+Jesus, [2026.12.21 20:29]
+gestores a nível nacional 08 jonathan
+
+Amirov, [2026.12.21 20:29]
+Obrigado
+
+Marta Domingos, [2026.12.21 20:30]
+seja onde for a seguir as 21hrs vamos estar atentos
+
+Marta Domingos, [2026.12.21 20:30]
+de nada
+
+Rui César, [2026.12.21 20:30]
+😂😂 mas é as 20h ou 21h
+
+Sandra de Sá Pereira, [2026.12.21 20:31]
+Mas a comunicação a hora é as 20h
+
+Bruno Ferreira, [2026.12.21 20:31]
+os agente estão a ter reunião agora a seguir é todos
+
+Pedro Azevedo, [2026.12.21 20:32]
+pronto não posso mais aguardar boa noite a todos vou trabalhar
+
+marinho, [2026.12.21 20:32]
+https://youtube.com/live/roikSq8EuDk?feature=share
+
+Martins, [2026.12.21 20:32]
+eu tambem
+
+Raquel Ribeiro, [2026.12.21 20:32]
+Boa noite a todos
+
+marinho, [2026.12.21 20:32]
+link para o sorteio
+
+Ferr.:, [2026.12.21 20:32]
+Show
+
+Nini, [2026.12.21 20:33]
+teodore nota 10
+
+nadine, [2026.12.21 20:33]
+quando vai começar a reunião? alguém sabe?
+
+Rui César, [2026.12.21 20:33]
+obrigado
+
+PROSPERA, [2026.12.21 20:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24f3ea8ec89d9d9ca46ba8d4fb6ea7a495d240a5424d8b7da5a18c3b15a5ecea.png)
+[Contexto 2](../../assets/originals/54ae01df1871388de0ce856378a87efc8afc5a21ff0f526bc6c076361ebe6aaf.png)
+[Contexto 3](../../assets/originals/603cf5eee0a6656ac4d3768cc3d99d87b89de487bcdcedb358158c49c4e7154c.png)
+[Contexto 4](../../assets/originals/44fc1d7d952d3240e1b73c5694d2ad000a7f4d2632f18d5721f026887fd8f492.png)
+[Contexto 5](../../assets/originals/966c00b16eecb9c31db6a92c026e652f553ae63973d1a5a74c58f219c128c561.png)
+[Contexto 6](../../assets/originals/559eabcde15c6068a04a5bec40726b8a9bf6d5e96b1a04db15a3ea69fc788201.png)
+[Contexto 7](../../assets/originals/0158ecd2f94e6ef48a503822f4f41168a437c98a11126c7d32c07d41c46f2138.png)
+[Contexto 8](../../assets/originals/59c1981f022c9db11ce150e28ad0114971e9fdd410bceac5d7d4cbdaa50dbb1f.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/7cadcf2b7e27f5ea33640e0f5d6f1f48b292aa392e8d83baa1a8172a32ff6e26.png)
+
+```text
+Amirov, [2026.12.21 20:23]
+E a sua ?
+
+Sandra de Sá Pereira, [2026.12.21 20:23]
+Mas afinal hoje há reunião?
+
+Marta Domingos, [2026.12.21 20:23]
+a minha também porque nao sou agente
+
+marinho, [2026.12.21 20:24]
+eu sou agente mas não estou nesse grupo
+
+Cristorrone, [2026.12.21 20:25]
+boa noite
+
+Marta Domingos, [2026.12.21 20:25]
+dai ter dito á pessoa para saber onde sera a reunião so transmito o que sei e que vejo... Mas nota se que esta entrar muito gente nova que está desorientada com isto das reunião e é confuso
+
+Marta Domingos, [2026.12.21 20:25]
+mas seria suposto estar nao?
+
+Ruben Silva, [2026.12.21 20:26]
+123456
+
+marinho, [2026.12.21 20:26]
+sim mas ninguém me disse nada
+
+Sandra de Sá Pereira, [2026.12.21 20:26]
+A reunião é onde?
+
+Gênero da Cruz, [2026.12.21 20:26]
+boa noite pessoal Timi
+
+Marta Domingos, [2026.12.21 20:27]
+ah ok no grupo do watsapp esta avisar nao sei se esta nesse grupo tambem senao
+
+Marta Domingos, [2026.12.21 20:27]
+então Ainda pode ir á reunião
+
+Sandra de Sá Pereira, [2026.12.21 20:27]
+Mas onde é a reunião?
+
+Marta Domingos, [2026.12.21 20:27]
+📢 Aviso de reunião de elite organizada pelo diretor-geral Jonathan;
+
+Hora da reunião: 21 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem antecipadamente os seus assuntos pessoais e compareçam pontualmente.
+
+Se tiverem uma situação especial que vos impeça de participar, solicitem antecipadamente autorização de ausência ao vosso gestor. Quem faltar sem justificação terá as funções do equipamento suspensas durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+edmar, [2026.12.21 20:27]
+Temos q ser gentil,tds os dias tem gente Nova por aqui, então nos podemos ajudar se souber
+
+Man, [2026.12.21 20:27]
+O reunião será em que grupo se faz favor
+
+Jesus, [2026.12.21 20:28]
+Estamos numa fase de crescimento, com muitas pessoas novas a juntar-se à equipa, e é natural que existamn algumas dúvidas.
+Temos de melhorar a organização e a comunicação das reuniões e formações, garantindo que todos recebem informações claras e têm o acompanhamento necessário.
+O importante é trabalharmos em equipa, esclarecermos dúvidas e encontrarmos soluções. Só assim conseguiremos crescer de forma organizada e sustentável.
+
+Marta Domingos, [2026.12.21 20:28]
+supostamente as reuniões costumam ser no timi 68 agora nao sei
+
+Lu, [2026.12.21 20:28]
+Já ia perguntar isso
+
+Victor De Avila, [2026.12.21 20:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/59c1981f022c9db11ce150e28ad0114971e9fdd410bceac5d7d4cbdaa50dbb1f.png)
+[Contexto 2](../../assets/originals/69cac286df56aaa1e86d14e3b28019d20038d7f98751787eba2d4773843cf958.png)
+[Contexto 3](../../assets/originals/77bfb14de26140384455f97585ee9baed372011c6aed307a02161399e9ef6240.png)
+[Contexto 4](../../assets/originals/769bb349ef6ede89ec885818b67dabf726cf59daf6a6b5f5b2e7887f68a11766.png)
+[Contexto 5](../../assets/originals/fc883725c49a6fb0564685373d90cdece9079a796485cca009706141b8efb2cd.png)
+[Contexto 6](../../assets/originals/f9be1df5a0bdd17ab807daf3cd4a4bb67548962e86d9930fd6622973eb159b00.png)
+[Contexto 7](../../assets/originals/4e21dc822ce54ad013ebd6ce66f2f4e7984f09dd7bea57eb39858b81184e33e0.png)
+[Contexto 8](../../assets/originals/7cadcf2b7e27f5ea33640e0f5d6f1f48b292aa392e8d83baa1a8172a32ff6e26.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/48e586711f3e76a4ce0df677e6f48f873df00e3e4ffa878b60455323d7c0df9f.png)
+
+```text
+eduardo, [2026.12.21 20:21]
+[ Foto ]
+
+Marta Domingos, [2026.12.21 20:21]
+então a sua reunião sera ás 21hrs
+
+murilo Teixeira, [2026.12.21 20:22]
+[ Foto ]
+
+Marta Domingos, [2026.12.21 20:22]
+[ Foto ]
+
+Marta Domingos, [2026.12.21 20:22]
+[ Foto ]
+
+Ângelo, [2026.12.21 20:22]
+No grupo há muitos colegas de gestores diferentes por isso os grupos são todos diferentes
+
+Amirov, [2026.12.21 20:23]
+E a sua ?
+
+Sandra de Sá Pereira, [2026.12.21 20:23]
+Mas afinal hoje há reunião?
+
+Marta Domingos, [2026.12.21 20:23]
+a minha também porque nao sou agente
+
+marinho, [2026.12.21 20:24]
+eu sou agente mas não estou nesse grupo
+
+Cristorrone, [2026.12.21 20:25]
+boa noite
+
+Marta Domingos, [2026.12.21 20:25]
+dai ter dito á pessoa para saber onde sera a reunião so transmito o que sei e que vejo... Mas nota se que esta entrar muito gente nova que está desorientada com isto das reunião e é confuso
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7cadcf2b7e27f5ea33640e0f5d6f1f48b292aa392e8d83baa1a8172a32ff6e26.png)
+[Contexto 2](../../assets/originals/a373066a378d9c3c4cd294caeb3258b911cd968aa2798df9d395064e041662f0.png)
+[Contexto 3](../../assets/originals/7cacd105affa1cb2b042b8fd1388aa02728610e459a33e93101cea254ab25fa6.png)
+[Contexto 4](../../assets/originals/a048143909134ecd208be23bc961155a809b0aee2b6d11cff4d6ff8c5fa47730.png)
+[Contexto 5](../../assets/originals/6155e864aba84899fb167fc8b577a71f90ff4f94580b71641631a2de02701428.png)
+[Contexto 6](../../assets/originals/e3a5cf5dd5665eba77894d6a7298f628ab86f5665431b482c32b55e9ba67feea.png)
+[Contexto 7](../../assets/originals/bf307fcde5bbd3ab1da75a3d6bd261f6eaa6bbca617cdcbafb705b30c109988a.png)
+[Contexto 8](../../assets/originals/48e586711f3e76a4ce0df677e6f48f873df00e3e4ffa878b60455323d7c0df9f.png)
+
