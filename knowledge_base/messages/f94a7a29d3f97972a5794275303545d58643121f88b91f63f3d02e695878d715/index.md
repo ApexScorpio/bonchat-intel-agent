@@ -655,3 +655,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c5d7e28656e001af69b286be934dea8835e0f14db3edcbb0e434cfeafba7badf.png)
 [Contexto 8](../../assets/originals/746cd44fddea388afefaafec4ebe9a4a837d379790f6e495b03278a3dfff72d1.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/b3beb1a68ff708eed268b7a2aa0ffc8d00fda9288e766548104eec425a977973.png)
+
+```text
+Laissa, [2026.12.21 20:51]
+[ Foto ]
+
+Any_123, [2026.12.21 20:51]
+Quem ganhou IPhone 18?
+
+Yuri Dallas, [2026.12.21 20:51]
+Parabéns
+
+Agnalda, [2026.12.21 20:51]
+[ Foto ]
+
+larissa, [2026.12.21 20:51]
+parabéns a todos 👏👏
+
+Fernandes, [2026.12.21 20:51]
+[ Foto ]
+
+Liliana, [2026.12.21 20:51]
+🙏🏻
+
+Tiago Jorge, [2026.12.21 20:52]
+boa noite a todos
+
+joao Dakosta, [2026.12.21 20:52]
+[ Foto ]
+
+Paula, [2026.12.21 20:52]
+parabéns a todos os vencedores 👏👏👏👏🥳
+
+Fabíola Mourão, [2026.12.21 20:52]
+Parabéns aos vencedores
+
+maria quintinhas, [2026.12.21 20:52]
+eu não  ganhei nada n tive direito😥
+
+Fabíola Mourão, [2026.12.21 20:52]
+Esperarei para a próxima oportunidade
+
+Ferr.:, [2026.12.21 20:52]
+Ufa na fé
+
+Ferr.:, [2026.12.21 20:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/746cd44fddea388afefaafec4ebe9a4a837d379790f6e495b03278a3dfff72d1.png)
+[Contexto 2](../../assets/originals/487bf38b0520825a0bf599ea321cb2898541b52716a55f75e5cce47f0a5dc119.png)
+[Contexto 3](../../assets/originals/2d7c83d22dee37cf77bde63af6beaefed671464aad3d923d7c414dfd97aadc54.png)
+[Contexto 4](../../assets/originals/722434c62309534f2ae0639784a8271178e289a93cfb33fb07b3cc12348c7e2a.png)
+[Contexto 5](../../assets/originals/8cbd0ca432eca66441b57a5237f4ef97a02ce70f481914f5ea629001a70f879a.png)
+[Contexto 6](../../assets/originals/ec890e85906a5155c7df889da25cd1677abdfa9067ccf5a90d6594ad96b4f4c5.png)
+[Contexto 7](../../assets/originals/b62cfb6f687e70a23d827620acf92b6cddfb7c1fcafc1605f9d37b046e933746.png)
+[Contexto 8](../../assets/originals/b3beb1a68ff708eed268b7a2aa0ffc8d00fda9288e766548104eec425a977973.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/a53c24f8e4dc4eb57f618fdb4eb087add5cca92f48fd03e3934e19e18ca80f5d.png)
+
+```text
+Morais.H, [2026.12.21 20:50]
+@Liliana muiiiiiittttoooossss parabénsssss Lili 👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻💪🏻💪🏻💪🏻💪🏻
+muito merecido 🤑🤑🤑🤑
+
+Leituga, [2026.12.21 20:50]
+Bom Natal a todos
+
+Andreia, [2026.12.21 20:50]
+[ Foto ]
+
+Regina, [2026.12.21 20:50]
+[ Foto ]
+
+silva, [2026.12.21 20:50]
+parabéns aos vencedores
+
+sandra, [2026.12.21 20:50]
+Tenho 370
+
+Íris Fernandes, [2026.12.21 20:51]
+[ Foto ]
+
+MayaCesar, [2026.12.21 20:51]
+ola pessoal como sabemos se ganhamos ou nao num to entendendendo isto
+
+António Gomes, [2026.12.21 20:51]
+🤝 Sao essas as palavras de um verdadeiro LIDER. A mim tambem nao me saiu nenhum premio...
+
+Laissa, [2026.12.21 20:51]
+[ Foto ]
+
+Any_123, [2026.12.21 20:51]
+Quem ganhou IPhone 18?
+
+Yuri Dallas, [2026.12.21 20:51]
+Parabéns
+
+Agnalda, [2026.12.21 20:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b3beb1a68ff708eed268b7a2aa0ffc8d00fda9288e766548104eec425a977973.png)
+[Contexto 2](../../assets/originals/4edeab80410d46c4822e6b59016f70cbc8fca5a686eda67815a2452689cd00d3.png)
+[Contexto 3](../../assets/originals/260347d3064756b12f7ae20343805303de36836c48562306f026fb453b3d12f0.png)
+[Contexto 4](../../assets/originals/be5f6c33c3dc2ce7abf948ad99cb18cf6c1f02116ec9ba81389be9879d1e1b38.png)
+[Contexto 5](../../assets/originals/ad3de7f4a59dabaccb43feb40a408f1afe6b87704b0c96a2e86fa6706ea57dad.png)
+[Contexto 6](../../assets/originals/70efc82e91f556bd8ed3625a1a4e5bc5377df34512abb693066396e19f255c46.png)
+[Contexto 7](../../assets/originals/750ada14c84a9af44813cf2ee0c8efe9a3c224570f12b081f7f18d6425c7b905.png)
+[Contexto 8](../../assets/originals/a53c24f8e4dc4eb57f618fdb4eb087add5cca92f48fd03e3934e19e18ca80f5d.png)
+
