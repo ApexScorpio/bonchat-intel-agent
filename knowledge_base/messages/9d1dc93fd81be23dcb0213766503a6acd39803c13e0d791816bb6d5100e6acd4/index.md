@@ -2201,3 +2201,181 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/282468bd207de63de0a0a27ce26d6073f45c299569d6be76dfc7c57587911ae7.png)
 [Contexto 8](../../assets/originals/9586d239eb0b7f190c59572bbf6e96a857bdaddbe8af7f34dee99421b99095b1.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/25317ec7c90f31f6b5113076f2d17e2adf94958003a302c2a8ceea562b532c97.png)
+
+```text
+Dicla, [2026.12.21 11:08]
+Olá bom dia
+
+Carlos H Seixas, [2026.12.21 11:11]
+Bom dia
+
+isabelle, [2026.12.21 11:11]
+bonjour
+
+MurilloCosta, [2026.12.21 11:11]
+Bom dia
+
+Luciano, [2026.12.21 11:12]
+bom dia
+
+Sousa, [2026.12.21 11:12]
+Bom dia!
+
+Damasceno, [2026.12.21 11:12]
+bom dia a todos e , uma excelente semana!
+
+celia, [2026.12.21 11:13]
+um santo natal para todos
+
+Elisabete Teixeira, [2026.12.21 11:13]
+Bom dia,fiz um carregamento e o dinheiro ainda não está disponível.
+
+Elisabete Teixeira
+
+Sandra Soares / LavyBela, [2026.12.21 11:18]
+Bom dia abençoada semana a todos 🙏🙏🙏
+
+Bruna Marques, [2026.12.21 11:20]
+O código ???
+
+Junior, [2026.12.21 11:20]
+573444
+
+Elisabete Teixeira, [2026.12.21 11:24]
+@TIMI Mall — Administrador  bom dia, falei z o carregamento de 100USDC e continua em analise no TIMI MALL. Pode verificar, se faz favor?!
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 11:30]
+👑❤️ Um dia abençoado para todos!❤️👑
+
+👏❤️🚲🎶💕👏👏💚🚲🎁
+Apoiamos o Gestor Theodore para conquistar o primeiro lugar de melhor Gestor do Ano!
+👏❤️🚲🎶💕👏👏💚🚲🎁
+
+Neuza Alexandra, [2026.12.21 11:33]
+Bom.dia
+
+Moji, [2026.12.21 11:33]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 11:33]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.21 11:35]
+🚀🚀🚀 Atenção, parceiros: faltam 25 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+Infante, [2026.12.21 11:40]
+O pacote de boas vindas para quem ainda não comprou, está ativo?
+
+Elisabete Teixeira, [2026.12.21 11:40]
+@TIMI Mall — Administrador  acabou o carregamento. Obrigada
+
+Como posso adicionar a MALL ALICE, para futura assistência
+
+Fernanda, [2026.12.21 11:40]
+[ Foto ]
+
+Infante, [2026.12.21 11:41]
+É só nesse horário ou podem comprar a qualquer hora?
+
+Victor De Avila, [2026.12.21 11:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9586d239eb0b7f190c59572bbf6e96a857bdaddbe8af7f34dee99421b99095b1.png)
+[Contexto 2](../../assets/originals/9e05caacc9c73c7b4ec0315c9eb669f655506c21ba7a2f98c1da0756565a9623.png)
+[Contexto 3](../../assets/originals/a64f2aff7beee668113aa74ef32061a798429537016b66b1c04ecf1795b62344.png)
+[Contexto 4](../../assets/originals/e52c6e360b789388d7297da73192a52919dd26886f7a177607a34a25d872aa5e.png)
+[Contexto 5](../../assets/originals/50ae36bf89ccabfc9d443592b0dd6ffa263ad09c2976cf911da0c6ef9bdcc784.png)
+[Contexto 6](../../assets/originals/92dabf6b0be2f7b3a656a3d9cd8f33ae659570ac1656cdb0a057dc48d284cfc1.png)
+[Contexto 7](../../assets/originals/39500999c0b1bfbd34d3f8ccbdcef3c21e6f3d0cbda67987b2ed9038aad635ff.png)
+[Contexto 8](../../assets/originals/25317ec7c90f31f6b5113076f2d17e2adf94958003a302c2a8ceea562b532c97.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/5d5b799a4cb87eb020d71a0967fc79dc7e580552a6ac7c6f6ec159f0d62c9b1a.png)
+
+```text
+Andre, [2026.12.20 22:32]
+[ Foto ]
+
+Carolina Costa, [2026.12.20 22:33]
+[ Foto ]
+
+Vitória Rodrigues, [2026.12.20 22:44]
+[ Foto ]
+
+Fátima Pires, [2026.12.20 22:50]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.20 23:14]
+🔥Boa notícia! 🔥Boa notícia!
+
+A TIMI MALL voltou a abrir o pacote de boas-vindas para novos membros. Os parceiros que ainda não receberam o pacote de boas-vindas para novos membros nem participaram em atividades de benefícios da MALL não devem perder esta oportunidade!
+
+Conteúdo desta campanha do pacote de boas-vindas para novos membros:
+• Parceiros comuns: investir 100 dólares durante 3 dias e ganhar 125,55 dólares.
+• Exclusivo para agentes: investir 100 dólares durante 3 dias e ganhar 145,55 dólares.
+
+Os parceiros que ainda não participaram na compra de benefícios da MALL podem agora participar.
+
+Dicla, [2026.12.21 11:08]
+Olá bom dia
+
+Carlos H Seixas, [2026.12.21 11:11]
+Bom dia
+
+isabelle, [2026.12.21 11:11]
+bonjour
+
+MurilloCosta, [2026.12.21 11:11]
+Bom dia
+
+Luciano, [2026.12.21 11:12]
+bom dia
+
+Sousa, [2026.12.21 11:12]
+Bom dia!
+
+Damasceno, [2026.12.21 11:12]
+bom dia a todos e , uma excelente semana!
+
+celia, [2026.12.21 11:13]
+um santo natal para todos
+
+Elisabete Teixeira, [2026.12.21 11:13]
+Bom dia,fiz um carregamento e o dinheiro ainda não está disponível.
+
+Elisabete Teixeira
+
+Sandra Soares / LavyBela, [2026.12.21 11:18]
+Bom dia abençoada semana a todos 🙏🙏🙏
+
+Bruna Marques, [2026.12.21 11:20]
+O código ???
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/25317ec7c90f31f6b5113076f2d17e2adf94958003a302c2a8ceea562b532c97.png)
+[Contexto 2](../../assets/originals/2d4ecc0c558ab4a0aad1af8316340815fe77eb7d6c6ecc2e3993228a68c4d413.png)
+[Contexto 3](../../assets/originals/cc9c898f3d8c4327d667bef1023696f02f7dc15c6f7066caf63e9e0351ffab72.png)
+[Contexto 4](../../assets/originals/9a27d8f2f489f311ab90936376631295d530f3e09e0d7e3289398f4a7c4037c7.png)
+[Contexto 5](../../assets/originals/b0dd63edf010c3437557237d5ac519e3a03864b3ba871efbc256ef46623115a3.png)
+[Contexto 6](../../assets/originals/939c9242d157917416937f1c893ccd19b884fcf80974a7282180a21f8e570382.png)
+[Contexto 7](../../assets/originals/95274733f9c699e9828faf044237a899b4f2cb6cf9f6aafb9ae8c6101d8a4016.png)
+[Contexto 8](../../assets/originals/5d5b799a4cb87eb020d71a0967fc79dc7e580552a6ac7c6f6ec159f0d62c9b1a.png)
+
