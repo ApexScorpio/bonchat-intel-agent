@@ -1922,3 +1922,291 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/50eb8a268a8d8bde674054da9aab1cd7b6b547d5071bf5fa2fda8e031b8b48c5.png)
 [Contexto 8](../../assets/originals/e0b97ceb32580b62a743abf6f513ddd99faadc5b81572290ec0398bd4ae45743.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/9c468a76dd80b1aa7136c441d7585164f43835645508954059fe5b8e6dc174cb.png)
+
+```text
+Alberto, [2026.12.21 20:36]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:36]
+[ Foto ]
+
+keliane, [2026.12.21 20:36]
+Reunião muito produtiva
+
+TIMI-Jonathan, [2026.12.21 20:37]
+[ Foto ]
+
+Afonso Sacramento, [2026.12.21 20:37]
+Obrigado
+
+Sirlei Aparecida Silva, [2026.12.21 20:37]
+obrigada pela reunião
+
+Marcio, [2026.12.21 20:37]
+reunião excelente
+
+MNEVES, [2026.12.21 20:37]
+obrigado
+
+gelcripto, [2026.12.21 20:37]
+boa sorte a todos os agentes que forem participar eu fico na próxima rodada
+
+Carlos Oliveira, [2026.12.21 20:37]
+boa reunião obrigado
+
+Ferr.:, [2026.12.21 20:37]
+Show
+
+Ferr.:, [2026.12.21 20:37]
+[ Foto ]
+
+Cristovão, [2026.12.21 20:37]
+Boa noite
+
+Fernando, [2026.12.21 20:37]
+Concordo!
+
+Yanca Miguel, [2026.12.21 20:37]
+[ Foto ]
+
+Luana💕, [2026.12.21 20:38]
+obrigada diretor Jonathan pela reunião 😊
+
+Herson Loth, [2026.12.21 20:38]
+Obrigado.
+
+Farias, [2026.12.21 20:38]
+Obrigada pela reunião
+
+Marco, [2026.12.21 20:38]
+James vick obrigado por tanto
+
+Alex Novais, [2026.12.21 20:39]
+Obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e2950705836fdd8d72b7ddba8c9f984725a2e4c01d0b066178eba14dc3341efc.png)
+[Contexto 2](../../assets/originals/1814126ed2dd040a06a4ab60902e74f410d260432fb05a99caf2f2942cfcf54c.png)
+[Contexto 3](../../assets/originals/3e8cfccfe6fe0d755342767f3839d3439653a4811846dff8cfa66656c0c4d868.png)
+[Contexto 4](../../assets/originals/b77a8726c30779c3743f57a75a8be3660c5400af7c2a06ffa0231b7eeb94dfd7.png)
+[Contexto 5](../../assets/originals/17141bb2928155b40edcb713cecc56678948f1c2ec1b3f116f19cb2e1e0fa030.png)
+[Contexto 6](../../assets/originals/55f2b6a5b92da58252a3aade5a6df5f33d27cff7e10fd5f18cb1b6190ba85211.png)
+[Contexto 7](../../assets/originals/2f22ea47d5a392fbbf4125d14d61ff51a70f3a09d7c8105a599d1e9e937edd39.png)
+[Contexto 8](../../assets/originals/9c468a76dd80b1aa7136c441d7585164f43835645508954059fe5b8e6dc174cb.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/7505fe81db5b4cdb6fa81eba5bbbabb3aa598571889ee83e779da40f50601aea.png)
+
+```text
+Di@n@ Ferreir@💖, [2026.12.21 20:35]
+obrigado Jonathan 😊
+
+TIMI-Jonathan, [2026.12.21 20:35]
+[ Foto ]
+
+Sacramento, [2026.12.21 20:35]
+Boa sorte para os participantes, parabéns.
+
+Igor, [2026.12.21 20:35]
+Obrigado!
+
+Carlos, [2026.12.21 20:35]
+obrigado
+
+Ramos, [2026.12.21 20:35]
+eu subi a agente nivel 1
+
+Pedro, [2026.12.21 20:35]
+na minha equipa 3 novos parceiros e uma subida a agente Junior 👍
+
+Monica, [2026.12.21 20:35]
+Obrigada
+
+Fernanda, [2026.12.21 20:35]
+Obrigada.
+
+Zule, [2026.12.21 20:35]
+obrigada
+
+Brito, [2026.12.21 20:35]
+Família, alguém consegue partilhar os números vencedores do sorteio?
+
+Aliona, [2026.12.21 20:35]
+Obrigada Jonathan pêlo reunião
+
+AlineMedeiros, [2026.12.21 20:35]
+Obrigada Jonathan!!
+
+Bernardino, [2026.12.21 20:35]
+obrigado
+
+Iza, [2026.12.21 20:36]
+Obrigada, avante!!
+
+Pedrosa, [2026.12.21 20:36]
+Obrigado
+
+Patricia, [2026.12.21 20:36]
+obrigada
+
+Niine, [2026.12.21 20:36]
+obrigada Jonathan
+
+Eva Horta, [2026.12.21 20:36]
+Obrigada Jonathan  boad festas
+
+Marcio, [2026.12.21 20:36]
+obrigado
+
+Mendes, [2026.12.21 20:36]
+Obrigado
+
+Fernando, [2026.12.21 20:36]
+ganhei 100$
+
+Alberto, [2026.12.21 20:36]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9c468a76dd80b1aa7136c441d7585164f43835645508954059fe5b8e6dc174cb.png)
+[Contexto 2](../../assets/originals/88f3b7819b99f7e355be88ecee595184c7ec01c7753f68e4bb21d720f85cd3e2.png)
+[Contexto 3](../../assets/originals/bab8a4f64629b9252cdecb6fc2bf0b25220c476898925a9b88f8ed78e67b6db0.png)
+[Contexto 4](../../assets/originals/1b79c0da9a3e046d5baaac1e76ec6aeefda47a9dffe9559d60ef39a5e9c64c18.png)
+[Contexto 5](../../assets/originals/8968732c16a0f9596a45d9070575cfa20864d507c2d655b2495478185beb81c5.png)
+[Contexto 6](../../assets/originals/32500d623f325751f5f3ce98276aff705d990861be18a6b3a19162b8acfdacc1.png)
+[Contexto 7](../../assets/originals/ea3f27e2c446c76e2ef247deadd470b0712b88f4bd33d13a063055c5a3e484ef.png)
+[Contexto 8](../../assets/originals/7505fe81db5b4cdb6fa81eba5bbbabb3aa598571889ee83e779da40f50601aea.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/081d052cf8de7c196ccf0bfa0f142150c994e658be7df4a3ca822a1df442550b.png)
+
+```text
+Costinha, [2026.12.21 20:33]
+Obrigado pela reunião
+
+Karen, [2026.12.21 20:33]
+Obrigada pela reunião
+
+Andreza Nascimento, [2026.12.21 20:33]
+Obrigada
+
+Lisa, [2026.12.21 20:33]
+obrigada ☺️
+
+Ana Silva, [2026.12.21 20:34]
+ótima reunião. Boa sorte
+
+Gisele, [2026.12.21 20:34]
+Obrigado pela reunião!!!
+
+Bully, [2026.12.21 20:34]
+Obrigado
+
+Fabiana Oliveira, [2026.12.21 20:34]
+obrigada
+
+Edgar Afonso, [2026.12.21 20:34]
+Obrigado pela reunião
+
+Jeferson, [2026.12.21 20:34]
+Obrigado!
+
+Rosário, [2026.12.21 20:34]
+✌✊
+
+Paulo, [2026.12.21 20:34]
+obrigado
+
+jociel soares, [2026.12.21 20:34]
+muito produtiva  a reunião  mesmo
+
+ribeiro, [2026.12.21 20:34]
+Obrigada
+
+Vitor, [2026.12.21 20:34]
+Obrigada
+
+Ludovino, [2026.12.21 20:34]
+Obrigado pela Reunião
+
+ribeiro, [2026.12.21 20:34]
+👏
+
+Ray, [2026.12.21 20:34]
+obrigado
+
+Júlio, [2026.12.21 20:34]
+obrigado
+
+Elisa Galvan, [2026.12.21 20:34]
+Excepcional
+
+Fortunato, [2026.12.21 20:34]
+Obrigado Jonathan
+
+Ribeiro, [2026.12.21 20:34]
+obrigado
+
+menezes, [2026.12.21 20:34]
+muito bem
+
+diogo, [2026.12.21 20:34]
+Obrigado pela reunião
+
+mneves, [2026.12.21 20:34]
+Obrigado
+
+Fernandes, [2026.12.21 20:34]
+obrigado jonathan
+
+Clariane, [2026.12.21 20:34]
+Obrigada
+
+Pedro Tiago, [2026.12.21 20:34]
+primeira vez aqui, gostei muito da reunião 👏
+
+Martins, [2026.12.21 20:34]
+Top top
+
+KMBS, [2026.12.21 20:35]
+obrigada 😃
+
+Pedro Cunha, [2026.12.21 20:35]
+Muito obrigado pela reunião
+
+Ramos, [2026.12.21 20:35]
+a minha equipa promoveu com sucesso 7 novos agente 1, 4 novos agentes nivel 2 ,2 novos agentes nivel 3 e 1 novo agente nivel 4
+
+Di@n@ Ferreir@💖, [2026.12.21 20:35]
+obrigado Jonathan 😊
+
+TIMI-Jonathan, [2026.12.21 20:35]
+[ Foto ]
+
+Sacramento, [2026.12.21 20:35]
+Boa sorte para os participantes, parabéns.
+
+Igor, [2026.12.21 20:35]
+Obrigado!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7505fe81db5b4cdb6fa81eba5bbbabb3aa598571889ee83e779da40f50601aea.png)
+[Contexto 2](../../assets/originals/99ab5107ce7e8588c26751b1068037ac03c8ddeb719f70ed30c7e67e55b0fc17.png)
+[Contexto 3](../../assets/originals/a60e62a211739f46c6d712209aa58f6edc8c202ab39eabde0730bbd89c3fe9b6.png)
+[Contexto 4](../../assets/originals/2f1dbe576c949094421924bdc6d6259bdeb06221c6f7cd9f26c1878dc8ef9216.png)
+[Contexto 5](../../assets/originals/02f07aa5f29228e23c2df760fe00e16094f0a8a74e09eef82c6196b28ad528d9.png)
+[Contexto 6](../../assets/originals/e8161c24acfe535cd92e6bcd52c50b9cdaef826000a5b3fa3d02150dc380f6ea.png)
+[Contexto 7](../../assets/originals/b9ed6289568d1b33bcc34449175500fa662cb1aa07d187573c174bf5ea3e2597.png)
+[Contexto 8](../../assets/originals/081d052cf8de7c196ccf0bfa0f142150c994e658be7df4a3ca822a1df442550b.png)
+
