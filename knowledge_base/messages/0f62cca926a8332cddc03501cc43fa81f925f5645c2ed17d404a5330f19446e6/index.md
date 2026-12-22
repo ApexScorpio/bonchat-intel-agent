@@ -21042,3 +21042,184 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/88845930af81b0326f07b4436e5ac2b36c8e046a8338de6b04ced8c089d87fc5.png)
 [Contexto 8](../../assets/originals/51c55ffc79ea4258dd4bc1a32bcb5e451979ef4a010f3f428c44d42ebc2f25d0.png)
 
+## Bloco 388
+
+[Imagem de contexto](../../assets/originals/77f63a21f97ea2a921eeceda004f920de2b10e788a22c17f7642113ada0c623f.png)
+
+```text
+TIMI, [2026.12.21 10:22]
+🚀🚀🚀Partilhar experiências e trocar ideias num ambiente descontraído e agradável, para que mais amigos conheçam e compreendam a TIMI.
+
+Esperamos que mais parceiros ajam ativamente e organizem o seu próprio jantar de equipa, para que cada encontro crie novas possibilidades! 🚀
+
+Ângelo, [2026.12.21 10:22]
+[ Vídeo ]
+
+Olivia, [2026.12.21 10:23]
+[ Foto ]
+
+Olivia, [2026.12.21 10:24]
+Olá a todos, sou a Olivia. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Julia Lima, [2026.12.21 10:25]
+Bom dia
+
+ely, [2026.12.21 10:25]
+Bom dia!
+
+miss, [2026.12.21 10:25]
+Muito obrigado a todos pelas explicações agora já compreendi 👏🏻👏🏻
+
+Zaqueu, [2026.12.21 10:26]
+bom dia
+
+Anibel, [2026.12.21 10:26]
+[ Foto ]
+
+Anibel, [2026.12.21 10:27]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI, [2026.12.21 10:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 10:27]
+[ Vídeo ]
+
+Eduardo, [2026.12.21 10:29]
+[ Foto ]
+
+Sérgio, [2026.12.21 10:29]
+Não tens de agradecer na grande família TIMI precisamos mesmo de nos ajudar uns aos outros
+
+PROSPERA, [2026.12.21 10:30]
+Olá a todos! Sou Ruth!
+
+Consegui recrutar o meu 3.º membro e alcancei o nível de Agente Junio!
+
+Já acumulei um total de 696 USDT em recompensas do Plano de Crescimento Agente Júnior .
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa de agente.
+
+💰 **Total de recompensas recebidas: 696 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51c55ffc79ea4258dd4bc1a32bcb5e451979ef4a010f3f428c44d42ebc2f25d0.png)
+[Contexto 2](../../assets/originals/fa4c8cc7c93c7913d8b7178f377a546c52730d813a6159a21e26c80e507383e6.png)
+[Contexto 3](../../assets/originals/a6c673a48a03853b10f40ca5ceec0ca9bd5b83e2c90d1428dc7a16d65dc83736.png)
+[Contexto 4](../../assets/originals/19ea2888096181a47b4db0ed4f4e984133e43aa1696cdf46a06c72972ef9217f.png)
+[Contexto 5](../../assets/originals/9f6e5320ca0060ac222ebe793815b7c5269fd160427e18273143abb4e82b5589.png)
+[Contexto 6](../../assets/originals/84c0c9f9933de5e11296e64aaf9cc380dd022bf790f004ade684cd299443ebbd.png)
+[Contexto 7](../../assets/originals/8bfaac24fb3c41e99ed44798a292a08bd49549a8e6620ce812f66ec2341aa479.png)
+[Contexto 8](../../assets/originals/77f63a21f97ea2a921eeceda004f920de2b10e788a22c17f7642113ada0c623f.png)
+
+## Bloco 389
+
+[Imagem de contexto](../../assets/originals/c4f87011b9c5f8b1f9d079aec9f3170684b95d755bcf43a8e4949045f5698e43.png)
+
+```text
+TIMI, [2026.12.21 10:22]
+[ Foto ]
+
+TIMI, [2026.12.21 10:22]
+[ Foto ]
+
+beto, [2026.12.21 10:22]
+Bom dia a todos
+
+TIMI, [2026.12.21 10:22]
+[ Foto ]
+
+TIMI, [2026.12.21 10:22]
+[ Foto ]
+
+TIMI, [2026.12.21 10:22]
+🚀🚀🚀Partilhar experiências e trocar ideias num ambiente descontraído e agradável, para que mais amigos conheçam e compreendam a TIMI.
+
+Esperamos que mais parceiros ajam ativamente e organizem o seu próprio jantar de equipa, para que cada encontro crie novas possibilidades! 🚀
+
+Ângelo, [2026.12.21 10:22]
+[ Vídeo ]
+
+Olivia, [2026.12.21 10:23]
+[ Foto ]
+
+Olivia, [2026.12.21 10:24]
+Olá a todos, sou a Olivia. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/77f63a21f97ea2a921eeceda004f920de2b10e788a22c17f7642113ada0c623f.png)
+[Contexto 2](../../assets/originals/14b67e2aa7d00618d2f19fd148bfc0a17e98ca1ed60658964925c1d155239d4b.png)
+[Contexto 3](../../assets/originals/9b2a8e4a83626e66106c4f9284a918a45a3c4b731c415356c6323ee444d19fdc.png)
+[Contexto 4](../../assets/originals/666945718da562e07e9a6e3990ef82e869c8ed26bf12e02d9d34557d6614bf31.png)
+[Contexto 5](../../assets/originals/b3918ae4a6fb14fdc3378b1b6ef4917ac8e0eb2bccec89c19a51ddd90b84a373.png)
+[Contexto 6](../../assets/originals/be341e64f725766d284bd7bcce60d800a08f1c177e556c650e1b076ea732eb63.png)
+[Contexto 7](../../assets/originals/95ff6e6abcea1ac35a1ecd9f29b71727f26c13ebba83cf10efe38ba2b16d04c9.png)
+[Contexto 8](../../assets/originals/c4f87011b9c5f8b1f9d079aec9f3170684b95d755bcf43a8e4949045f5698e43.png)
+
+## Bloco 390
+
+[Imagem de contexto](../../assets/originals/769a7fabf781b4af120001fc70ae79e9b5f9f83925299593d5cb5b91fed99c26.png)
+
+```text
+Eduardo, [2026.12.21 10:21]
+[ Foto ]
+
+Cristorrone, [2026.12.21 10:21]
+bom dia!
+
+Rui, [2026.12.21 10:21]
+Bom dia
+
+Olivia, [2026.12.21 10:22]
+Ajudei o meu amigo a comprar o dispositivo T5 e pedi-lhe para usufruir de 7 dias de rendimentos do dispositivo T6.
+
+Ângelo, [2026.12.21 10:22]
+[ Vídeo ]
+
+TIMI, [2026.12.21 10:22]
+[ Foto ]
+
+TIMI, [2026.12.21 10:22]
+[ Foto ]
+
+TIMI, [2026.12.21 10:22]
+[ Foto ]
+
+beto, [2026.12.21 10:22]
+Bom dia a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/32768d1e37fb97c06d0401973e32b25c48583ea9a71bd39e833ead661aa139cf.png)
+[Contexto 2](../../assets/originals/71692b25a94072c91c54e6c47bbbd371880f173a9d97516dc6066a8d80a0605b.png)
+[Contexto 3](../../assets/originals/fb968953beb87f26f370fcda12545c46a9afdf96958a614275921e3a0604b145.png)
+[Contexto 4](../../assets/originals/ac43590da0186c3cf51814b19cf8f15184e061f14392a110f3b4987d1a83ddfe.png)
+[Contexto 5](../../assets/originals/c87dd24ed547e713a4f30c687d8e34bbfce6cedbd211f99b45026cccca56d6ca.png)
+[Contexto 6](../../assets/originals/0c8ddff091f1fd9386eb6b61022e63783cb309d13af972cc99ad7eadb0cd689e.png)
+[Contexto 7](../../assets/originals/8451a54bd620a9be22f2b5f6bc446deed939d350286d8a030cf2a95a06b62649.png)
+[Contexto 8](../../assets/originals/769a7fabf781b4af120001fc70ae79e9b5f9f83925299593d5cb5b91fed99c26.png)
+
