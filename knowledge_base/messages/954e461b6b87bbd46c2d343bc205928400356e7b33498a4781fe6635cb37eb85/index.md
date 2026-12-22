@@ -8994,3 +8994,202 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c2be6ad40aa2bb3ea9712c889380911d2d70994efcedcbdfb83703c9d6499190.png)
 [Contexto 8](../../assets/originals/fb5f51e5899f6b54d00af269a0c67141d5f0de1a8c2ca9d710976a3b6c321426.png)
 
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/0279c2355ccfec5c741edfbb8d642b9e25cf40dd8989a00cdcfc7f809efe0990.png)
+
+```text
+sofia, [2026.12.21 19:54]
+[ Foto ]
+
+Morgado, [2026.12.21 19:54]
+[ Foto ]
+
+Leonor salvador, [2026.12.21 19:54]
+Boa noite
+
+Esteves, [2026.12.21 19:54]
+boas
+
+Manuel, [2026.12.21 19:54]
+Presente
+
+adonis, [2026.12.21 19:54]
+Boa noite
+
+Jesus, [2026.12.21 19:54]
+presente
+
+Manel, [2026.12.21 19:55]
+Boa noite
+
+Graciano, [2026.12.21 19:55]
+Presente
+
+Heloisa, [2026.12.21 19:55]
+Presente
+
+Dudinha, [2026.12.21 19:55]
+[ Foto ]
+
+Diogo, [2026.12.21 19:55]
+Boa noite
+
+Ribeiro, [2026.12.21 19:55]
+boa noite
+
+Eva Horta, [2026.12.21 19:55]
+boa noite
+
+Elisa, [2026.12.21 19:55]
+presente
+
+Gui Costa, [2026.12.21 19:55]
+boa noite
+
+Joao Pereira, [2026.12.21 19:55]
+Presente
+
+nuno, [2026.12.21 19:55]
+[ Foto ]
+
+Tiago, [2026.12.21 19:55]
+presente
+
+Perseverança, [2026.12.21 19:55]
+@miss 3, sou agente junior
+
+santos, [2026.12.21 19:55]
+boa noite
+
+Patrícia, [2026.12.21 19:55]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/695e31f230466aa79e87b1cd5d566741079b529842f63b0cee5542657caf0b65.png)
+[Contexto 2](../../assets/originals/40c6840d32a50c2d7f2e540767734f429e64f91b018252c3f82db33b0a28bf3a.png)
+[Contexto 3](../../assets/originals/9d0bd03425a547607ff68872f62d62747df2e4443ac48cfbaa07dc07fc526a64.png)
+[Contexto 4](../../assets/originals/ad396058bf7c967b68a103aa9e0ca06d0a3a5ed157901d0da0a1908bc4d9ad3e.png)
+[Contexto 5](../../assets/originals/b390a70e172dbcf94ad6ba3b1ccd195abac09ee5d30452a450fceef4c568767c.png)
+[Contexto 6](../../assets/originals/7e528f0b1ac40ea73ab0d1e9e4f09cb859916b9ba4d8af4c76125f56721efcc3.png)
+[Contexto 7](../../assets/originals/b68a40e0cc404c5c17a68ffef5e048299cba714955c26ca62e13c9ad86142d5d.png)
+[Contexto 8](../../assets/originals/0279c2355ccfec5c741edfbb8d642b9e25cf40dd8989a00cdcfc7f809efe0990.png)
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/64782f23cb7c0304472c07a05674f81321f9d413ac288d117c187e6ab41e17d9.png)
+
+```text
+Charlotte, [2026.12.21 19:54]
+[ Foto ]
+
+Tiago Vila Nova, [2026.12.21 19:54]
+boa noite
+
+sarah, [2026.12.21 19:54]
+Presente
+
+Teresa Garrido, [2026.12.21 19:54]
+Boa noite présente para a reuniao
+
+Dudinha, [2026.12.21 19:54]
+[ Foto ]
+
+joana, [2026.12.21 19:54]
+Presente
+
+carlos, [2026.12.21 19:54]
+presente
+
+Leonor, [2026.12.21 19:54]
+Boa noite
+
+sofia, [2026.12.21 19:54]
+[ Foto ]
+
+Morgado, [2026.12.21 19:54]
+[ Foto ]
+
+Leonor salvador, [2026.12.21 19:54]
+Boa noite
+
+Esteves, [2026.12.21 19:54]
+boas
+
+Manuel, [2026.12.21 19:54]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0279c2355ccfec5c741edfbb8d642b9e25cf40dd8989a00cdcfc7f809efe0990.png)
+[Contexto 2](../../assets/originals/bfbcb8955f1cbc9c72bee3fe5123ebea889968db89cfd66575495f064d1b8c65.png)
+[Contexto 3](../../assets/originals/26e38c1a439e5f8de441a6058fe8a1a97a3b4436eaec97d8c023de1fbd226a7d.png)
+[Contexto 4](../../assets/originals/1c9fc0ef7a6d3d04ab821a0402e48dbdacbe58a6886f95a54c17f211b9c95631.png)
+[Contexto 5](../../assets/originals/4b4caa51bb1ff86e52e9fdad56d0f5be1af7c5bdce4704d564b26ac9a6f15862.png)
+[Contexto 6](../../assets/originals/aac7d903cfb873fd098448c8faf28bc05d7ec8296b6b161b503e2d73ff44483e.png)
+[Contexto 7](../../assets/originals/11b4d24109ea66ca995c14acec25ae363e6eb60ba1787f8410590410c4beab60.png)
+[Contexto 8](../../assets/originals/64782f23cb7c0304472c07a05674f81321f9d413ac288d117c187e6ab41e17d9.png)
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/95a475f13d1779410407f339d9da8f02bfc419a2118b679cf778c639e027f505.png)
+
+```text
+TIMI--NO.08, [2026.12.21 19:54]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 19:54]
+🔥 🔥 🔥 Desde a expansão de lojas parceiras até à participação em atividades relacionadas com a Record Europa, que disposição de mercado tem a TIMI para o futuro?
+
+A Raquel e os seus parceiros partilharam na entrevista o percurso de desenvolvimento da TIMI, bem como o planeamento de mercado para 2027 e 2028.
+
+Que desenvolvimentos futuros merecem a nossa expectativa? Depois de verem esta entrevista com atenção, acredito que terão uma compreensão mais profunda da direção de desenvolvimento da TIMI!
+
+Inês, [2026.12.21 19:54]
+boa noite
+
+Hele, [2026.12.21 19:54]
+Presente
+
+Leandro, [2026.12.21 19:54]
+boa já saiu a senha das 19:00
+
+Ana Silva, [2026.12.21 19:54]
+Boa noite
+
+Said Ali, [2026.12.21 19:54]
+Boa noite 🙋😊🚴 presente
+
+Dudinha, [2026.12.21 19:54]
+[ Foto ]
+
+Marquinhos95, [2026.12.21 19:54]
+Vamos a isso
+
+Charlotte, [2026.12.21 19:54]
+[ Foto ]
+
+Tiago Vila Nova, [2026.12.21 19:54]
+boa noite
+
+sarah, [2026.12.21 19:54]
+Presente
+
+Teresa Garrido, [2026.12.21 19:54]
+Boa noite présente para a reuniao
+
+Dudinha, [2026.12.21 19:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ed156e5818e226cb53d6759698dde9f7436f5a5fb7975cbccf8125c8e60d710.png)
+[Contexto 2](../../assets/originals/fc68fd9c44233cbc92102e31a5058e506774071c07e1e2a32018169ea6cccde7.png)
+[Contexto 3](../../assets/originals/2278eecc10db658e5de04da78f59d9f6b61a4e831562ce79b42de89581c9a177.png)
+[Contexto 4](../../assets/originals/431dc9196929f505ed4177594031984d8959f8c8aeadbba31e61b70d705cd5e7.png)
+[Contexto 5](../../assets/originals/d456e31f89badfccc21d90b83bde0fb57a59dc1052aaa9001709e63ffc89d895.png)
+[Contexto 6](../../assets/originals/1da7076b3130a7d7009a0164be988afd7f8cdd0817dfaa42cb0b358682dd539d.png)
+[Contexto 7](../../assets/originals/e18d4998a8a4ba10c3d8158faaec9d42a9e12451155338f3080ce8fea6ca2c9e.png)
+[Contexto 8](../../assets/originals/95a475f13d1779410407f339d9da8f02bfc419a2118b679cf778c639e027f505.png)
+
