@@ -12569,3 +12569,82 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/828c05ac6ed5b53363dbec6d0237eb3e28f5c90a3af06f72791b80579776bb2f.png)
 [Contexto 9](../../assets/originals/32f0407a5ee2db99b3475aaf4b708c4f1f37a28384f25e882a177f572f4f07b6.png)
 
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/19e08cb303d72cc63f0f3702d61846994a650e48d7ca3727869ea017bb801816.png)
+
+```text
+Marie, [2026.12.21 16:30]
+[ Foto ]
+
+Moura, [2026.12.21 16:30]
+Salário recebido!
+Muito obrigado, Theodore!
+
+João Dias, [2026.12.21 16:30]
+[ Foto ]
+
+Infante, [2026.12.21 16:31]
+[ Foto ]
+
+miss, [2026.12.21 16:31]
+Meu Deus o salário de agente de nível 4 é mesmo muito generoso 😍👏🏻👏🏻
+
+Camila, [2026.12.21 16:31]
+[ Foto ]
+
+PADRINHO, [2026.12.21 16:31]
+Ando atento ao sorteio  e antes de pedir a alguem faco o favor de retificar e ver para nao andar a dizer aos outros nao sei o numero.
+
+Zuleica, [2026.12.21 16:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/32f0407a5ee2db99b3475aaf4b708c4f1f37a28384f25e882a177f572f4f07b6.png)
+[Contexto 2](../../assets/originals/bc47d15935cc992ee68ace217defc4992196ac192be249f1cc06d16525e7a671.png)
+[Contexto 3](../../assets/originals/08f8f09d2cf7f7f93697ce0b51c24bc6c8e80bfec7f202ff99997b08eb2ae057.png)
+[Contexto 4](../../assets/originals/34e10a1643b3cce0c21fac7b998c8bfc0e0ece16fb2adbefc8a3c65d72f087cb.png)
+[Contexto 5](../../assets/originals/45a582c291bcce8febd1aebd84359f6752942870b11f3e26fc39c1b9f8671382.png)
+[Contexto 6](../../assets/originals/93cc0beb250fd49771e34abe508eab0f5ea6498d2989317e919a0179467d7e33.png)
+[Contexto 7](../../assets/originals/2afe230404dadb5e2c055a85c28408b466b9dbc96eaa265def24e3820f9e876c.png)
+[Contexto 8](../../assets/originals/19e08cb303d72cc63f0f3702d61846994a650e48d7ca3727869ea017bb801816.png)
+
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/b246ccc56e040458f0c17c87a28314d3d64775ebe85b1bec758f4dfb54756f87.png)
+
+```text
+Carlos Nazaré, [2026.12.21 16:29]
+[ Foto ]
+
+Dai, [2026.12.21 16:30]
+[ Foto ]
+
+Moura, [2026.12.21 16:30]
+[ Foto ]
+
+auxpi08, [2026.12.21 16:30]
+Sim
+
+Marie, [2026.12.21 16:30]
+[ Foto ]
+
+Moura, [2026.12.21 16:30]
+Salário recebido!
+Muito obrigado, Theodore!
+
+João Dias, [2026.12.21 16:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/19e08cb303d72cc63f0f3702d61846994a650e48d7ca3727869ea017bb801816.png)
+[Contexto 2](../../assets/originals/f1b12e46b837f73c592464b5694895d93e569ed6e6bda14634e767fced3aca18.png)
+[Contexto 3](../../assets/originals/09f53ec7ac82857643eef67c9adfd1ca320df163ae31371135d4c6d4111d16ac.png)
+[Contexto 4](../../assets/originals/0cd9cd40c44a0fe2fec4940da0239fa65b0cc21d9ab2656d3f0503ad5b93813b.png)
+[Contexto 5](../../assets/originals/df439db7230162728f237978e822cd96218664796a991c5f6ecc0e73ba4499d7.png)
+[Contexto 6](../../assets/originals/1ad9fa8925b4ac7f166b2a40e9a89185c4c8cd244725bb0777292e5da3c160b3.png)
+[Contexto 7](../../assets/originals/ff603c054b94b8f24c8955c0fe34411504fdae3a07965bd2b8dc153ee183ce22.png)
+[Contexto 8](../../assets/originals/b246ccc56e040458f0c17c87a28314d3d64775ebe85b1bec758f4dfb54756f87.png)
+
