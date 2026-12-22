@@ -11168,3 +11168,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/225ec6c43ea27400517cf3f17b605c1954dad26587a82b03712df5196250f3da.png)
 [Contexto 8](../../assets/originals/76fc8207c566a3f857de436bae909005642683abbabbeed1ad337c55dd27d156.png)
 
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/0d1bee83a917ff22f28e7fde0e7f9d253e13140458d58b4b33028734c5136881.png)
+
+```text
+Albertino Costa, [2026.12.21 18:03]
+[ Foto ]
+
+Edgar, [2026.12.21 18:03]
+amigo não adianta,não sabem ler nem respeitar,eu já estou cansado de andar aqui a procura de coisas importantes que se envia e não consigo que e só bom dia boa tarde boa noite e etc
+
+sampaio, [2026.12.21 18:04]
+[ Foto ]
+
+Edgar, [2026.12.21 18:05]
+torna se cansativo ter o telemóvel o dia todo plim plim plim e e só coisas que não faz sentido e as que são perdem se no meio dessas coisas.
+
+sampaio, [2026.12.21 18:05]
+[ Foto ]
+
+miss, [2026.12.21 18:06]
+Se o amigo achar bom depois de experimentar também pode recomendar a outros conhecidos
+
+Odália, [2026.12.21 18:06]
+Olá boa noite
+
+Vânia, [2026.12.21 18:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/76fc8207c566a3f857de436bae909005642683abbabbeed1ad337c55dd27d156.png)
+[Contexto 2](../../assets/originals/91326af407971854401d2f8470c030da99a1c3fca96a29ffacde1da3934b50be.png)
+[Contexto 3](../../assets/originals/eb60cde6b83cd1dd0ce1c168e87f555b7630928387540e9f2b6d93a580b15cef.png)
+[Contexto 4](../../assets/originals/814b1f6a524b0b3d7ad42d98071ef570f8c26f8cbae3768e19fe1d166d205d42.png)
+[Contexto 5](../../assets/originals/89da871f168409289fd293c92ca549a61c33383ca0aaf3bab600dacf856eafdf.png)
+[Contexto 6](../../assets/originals/c885584c7294e75a96a6c8ac18262857d48ed31d3fc88ec40fc4c004799a6a24.png)
+[Contexto 7](../../assets/originals/8312329e4deed1da0de90076421f896aded5e4f956f027fa24c2cf5e682abf08.png)
+[Contexto 8](../../assets/originals/6bfac8ca95f76958495511117b11fe0a7f4f213510d13aaf9af7621432297c2c.png)
+[Contexto 9](../../assets/originals/0d1bee83a917ff22f28e7fde0e7f9d253e13140458d58b4b33028734c5136881.png)
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/273cad509ed333d90fbd953a0bc54816f1502d1a2be3857bb0a54525251ed4a9.png)
+
+```text
+PHMLEITAO, [2026.12.21 18:02]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:03]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:03]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:03]
+Vamos expandir ainda mais a marca TIMI
+
+D. Reis, [2026.12.21 18:03]
+👍👏
+
+Albertino Costa, [2026.12.21 18:03]
+[ Foto ]
+
+Edgar, [2026.12.21 18:03]
+amigo não adianta,não sabem ler nem respeitar,eu já estou cansado de andar aqui a procura de coisas importantes que se envia e não consigo que e só bom dia boa tarde boa noite e etc
+
+sampaio, [2026.12.21 18:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d1bee83a917ff22f28e7fde0e7f9d253e13140458d58b4b33028734c5136881.png)
+[Contexto 2](../../assets/originals/d0c0da6f2111f65f6cfd06857484359c3400558fffc86a52c690508733800e4a.png)
+[Contexto 3](../../assets/originals/15e7fd54f765170756a49ce5cee6e4c7b2e1e1306eed1ae77656ece9439ba94d.png)
+[Contexto 4](../../assets/originals/ec03db95fd33717e24572d36e495766bddf4cf59bc14db16b81af8ddff0899f8.png)
+[Contexto 5](../../assets/originals/81a890e98f42f1b82dc81b678366d2cc5851d7c391ccd15a84bdbdbadfeab809.png)
+[Contexto 6](../../assets/originals/478c8afbd2788677215496f0424a8b4d0e56f8bd6110574f2d5a08eb021571a7.png)
+[Contexto 7](../../assets/originals/cefde0e23800cf6fa92de3cd7c62961a1f815bfaf88aa58f7634f62df9a1efc3.png)
+[Contexto 8](../../assets/originals/b3ee85cbcb12924d7f915d99cdc77b3dc9e444395ace402c5b6ff8ee160751d4.png)
+[Contexto 9](../../assets/originals/273cad509ed333d90fbd953a0bc54816f1502d1a2be3857bb0a54525251ed4a9.png)
+
