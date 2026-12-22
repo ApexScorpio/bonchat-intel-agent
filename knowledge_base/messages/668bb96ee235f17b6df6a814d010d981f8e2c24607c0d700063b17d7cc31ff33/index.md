@@ -12056,3 +12056,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9d3baff4cd8fdb5d3434a9ae8a978ab4fef3f4659059980d23aabe4393f02b24.png)
 [Contexto 8](../../assets/originals/fdee084c4f74d1d0099871fd333f178fba6a838bb59687e37c5fc655ae55f747.png)
 
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/1622978e96b01d529400efb684cadd768a33b4f0da4d2754fb9d78e6839ee587.png)
+
+```text
+Simoes1974, [2026.12.21 17:04]
+[ Foto ]
+
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+
+Santos, [2026.12.21 17:05]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do ano
+
+RICKI PIRI, [2026.12.21 17:06]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+Ricardo, [2026.12.21 17:06]
+[ Foto ]
+
+miss, [2026.12.21 17:06]
+Hoje vi as fotos no grupo as primeiras bicicletas da TIMI já chegaram a Sorocaba
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fdee084c4f74d1d0099871fd333f178fba6a838bb59687e37c5fc655ae55f747.png)
+[Contexto 2](../../assets/originals/489cb9d62a5bc919a396a394d75df9be82ce324a23ad1fdaf232b7974ea14f9d.png)
+[Contexto 3](../../assets/originals/7c70e7568ed8287d5be77b171c3259893f0231112fa0de0cfc5c17bcb605886d.png)
+[Contexto 4](../../assets/originals/d1dd1c9933bce1f2ea7c616f3dceaafec003f58408c88eed386c72645cb1e8ca.png)
+[Contexto 5](../../assets/originals/3164baa8709da6dda9f31b7903b39320902f2046089ef08b47b6102c800b8cbc.png)
+[Contexto 6](../../assets/originals/6c11eacb305e0f002664043f229c4c2fadc388778ea4eca13957f784752e5574.png)
+[Contexto 7](../../assets/originals/69fd293446e3c2117a9fc858dce9372068f53b6688d9771f768ae13bb4974678.png)
+[Contexto 8](../../assets/originals/1622978e96b01d529400efb684cadd768a33b4f0da4d2754fb9d78e6839ee587.png)
+
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/05f6c0b1fa07570ce835cd5c504483209841e74ecc979c29d516297bef7b27f6.png)
+
+```text
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 16:58]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+KMBS, [2026.12.21 16:58]
+Olá a todos! Sou o kevellyn.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 354 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+TIMI BRASIL 🇧🇷✨ Gratidão!!
+
+vidoi, [2026.12.21 17:01]
+Boa noite
+
+Simoes1974, [2026.12.21 17:04]
+[ Foto ]
+
+Simoes1974, [2026.12.21 17:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/348e02ace240f61c19d2c212dd5d5e187ec00f205a5ae1baf6ccb4e53c3d2136.png)
+[Contexto 2](../../assets/originals/37a66de48c9d9126258904e9e571624529645e686a644f45102a674bf837b57a.png)
+[Contexto 3](../../assets/originals/9ec494ad79b6c2090697458757c314b03c9277f9c6938db6db8b8bcf9d86efab.png)
+[Contexto 4](../../assets/originals/e6d8b2fb0aa12a470d15da63d376700da668ab6ab0247a664c7ca6f8d03d9ee7.png)
+[Contexto 5](../../assets/originals/d355a3aab1bed567b3ed17c25c1877dd8ffd5e06bbcaad23c56aeacf99564685.png)
+[Contexto 6](../../assets/originals/4d2259ee392dacfc3de1ceef522ff6beab95ad248d6cdd37fc877e27c9edbbe6.png)
+[Contexto 7](../../assets/originals/508ad47c98c224ec82a8b41addcbab4be62f603050a95b6c71c19a57521ad50c.png)
+[Contexto 8](../../assets/originals/05f6c0b1fa07570ce835cd5c504483209841e74ecc979c29d516297bef7b27f6.png)
+
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/620fb07f28d417a30b130431cdb4a47538a51fc44300834d76b0b6c85174c1cc.png)
+
+```text
+carla, [2026.12.21 16:55]
+[ Foto ]
+
+Edite, [2026.12.21 16:56]
+salário recebido,e número da sorte 68 também recebido obrigada James e Timi ☺️
+
+Rosi Soares, [2026.12.21 16:56]
+[ Foto ]
+
+Rosi Soares, [2026.12.21 16:57]
+salário na conta! Obrigado James e TIMI.
+
+Paula, [2026.12.21 16:57]
+[ Foto ]
+
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+
+Patrícia, [2026.12.21 16:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05f6c0b1fa07570ce835cd5c504483209841e74ecc979c29d516297bef7b27f6.png)
+[Contexto 2](../../assets/originals/023980bbbbd90ba57d7eaf071244ccf06f2fb56a84af6aa710c2132d9d816a80.png)
+[Contexto 3](../../assets/originals/a3f43f83fac15f38b71e9b8c46d3a091b23d5df819e9c258b52cad6fe60a3cf7.png)
+[Contexto 4](../../assets/originals/4dee30192fd5df425b65e2114a446f6cec6c0242dfeb239afcd89855a581e68f.png)
+[Contexto 5](../../assets/originals/0299c1a6d8f7cbf75026dad653fe59033f2d87280fdea857f93a47be0487ad5d.png)
+[Contexto 6](../../assets/originals/877958bd684c00b1376649041d9d77582eb7ee9b2a712c05b8d52f7485018139.png)
+[Contexto 7](../../assets/originals/deb3b84e2ab2458332e8e71ba2a5654372e8fd7e2f41c1d7389564fd3a8096c6.png)
+[Contexto 8](../../assets/originals/620fb07f28d417a30b130431cdb4a47538a51fc44300834d76b0b6c85174c1cc.png)
+
