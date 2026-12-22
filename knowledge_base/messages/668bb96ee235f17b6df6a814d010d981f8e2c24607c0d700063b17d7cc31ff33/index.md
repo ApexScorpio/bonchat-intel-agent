@@ -12302,3 +12302,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7ca0371b119beedc741188c4c2a6814fd35f6692781d9f0f377bcc56ca7faecc.png)
 [Contexto 8](../../assets/originals/7504367f0824a3690364f2ad1b82f6cf203f5710f0dca13ab64832861f80171c.png)
 
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/7f3d2b39a03c6b5ee1ae8b7bff027a54d755d28cb72168eccb4c0a4f5a4764ea.png)
+
+```text
+Pri, [2026.12.21 16:47]
+[ Foto ]
+
+Pri, [2026.12.21 16:47]
+[ Foto ]
+
+Ray, [2026.12.21 16:48]
+[ Foto ]
+
+Ray, [2026.12.21 16:48]
+Obrigado James Vick pelo meu primeiro salário como Agente de nível 1.
+
+luckmorais, [2026.12.21 16:48]
+[ Foto ]
+
+Ana Paula, [2026.12.21 16:48]
+[ Foto ]
+
+luckmorais, [2026.12.21 16:48]
+Salário e comissões na conta, obrigado James
+
+Pri, [2026.12.21 16:48]
+obrigada James Vick pelo salário!
+
+gela, [2026.12.21 16:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2190bd791a36b55a89c8d0430f5749e80c51643b7f9e2a9676f725e333b641e3.png)
+[Contexto 2](../../assets/originals/657b645d197877774654b2f63a1cd180bd047a34931a4fa6b949c465e86b66c2.png)
+[Contexto 3](../../assets/originals/2f5a43c4dcf1c151446396a9626bcc0e9b6392cda4367d7129173f64220b0f57.png)
+[Contexto 4](../../assets/originals/52a26f16eedb107c52ca115eb723ff52e04bf8303756b8dddd4dd78b396e3657.png)
+[Contexto 5](../../assets/originals/69ef741750aaf1f129bc267af4730b4af55d62454c1184f1720c6956dad18dcd.png)
+[Contexto 6](../../assets/originals/9bfc304fad8394d2ef8ab602c688f43d272a89b9fc64c5af6fdd8e879945569c.png)
+[Contexto 7](../../assets/originals/12bccc384ca9d0bf1e7f40ed629498fe07b8f20cd90f9f34032903dae72deeff.png)
+[Contexto 8](../../assets/originals/7f3d2b39a03c6b5ee1ae8b7bff027a54d755d28cb72168eccb4c0a4f5a4764ea.png)
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/527d35ea3db545a5d90632f64af82e5e5a2e654bace03659369de67562a248f5.png)
+
+```text
+RICKI PIRI, [2026.12.21 16:41]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+Sant’Anna, [2026.12.21 16:43]
+Olá
+
+Ana Paula, [2026.12.21 16:43]
+Meu primeiro salário de agente de nível 1.
+Obrigada timi, e ao James Vick, por sempre me apoiar e incentivar!!!
+
+Ana Paula, [2026.12.21 16:43]
+[ Foto ]
+
+Maria Maximiano, [2026.12.21 16:43]
+Vamos apoiar o Alexey
+
+Deb, [2026.12.21 16:44]
+@Alexey
+
+Deb, [2026.12.21 16:44]
+privado por favor
+
+Rodrigo, [2026.12.21 16:45]
+Top
+
+TIMI--NO.08, [2026.12.21 16:46]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 16:46]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+Andreia Lima, [2026.12.21 16:46]
+Apoiamos o gestor alexey para conquistar o prêmio de melhor gestor do Ano
+
+Pri, [2026.12.21 16:47]
+[ Foto ]
+
+Pri, [2026.12.21 16:47]
+[ Foto ]
+
+Ray, [2026.12.21 16:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f3d2b39a03c6b5ee1ae8b7bff027a54d755d28cb72168eccb4c0a4f5a4764ea.png)
+[Contexto 2](../../assets/originals/8acda02e3dc058cc5623088fac3272eca4ac6b810758b0c57016688035999688.png)
+[Contexto 3](../../assets/originals/da7981d712be68be81973ad013d41def3cc4310d9996e3edc02f324c69babf24.png)
+[Contexto 4](../../assets/originals/c3916f9f37f84263d5df1af90b1582d48335be4c8fcfad947c6c33339ebd6612.png)
+[Contexto 5](../../assets/originals/afb4e353f6802df132e01c2b866e8a44a6405d7c03f8ec73ffaf98d8eaf79fc1.png)
+[Contexto 6](../../assets/originals/c76727987a51488f0740c547191f462a617aef740ef93aa32e47dff142344c8d.png)
+[Contexto 7](../../assets/originals/c38a93d046001a4a27b6005cc1b8856c85dc66ba276356abd91040756b5134c6.png)
+[Contexto 8](../../assets/originals/527d35ea3db545a5d90632f64af82e5e5a2e654bace03659369de67562a248f5.png)
+
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/5c270b88edf1d93b6340693170be22f9c2b3c6128477d54d5d8fd5d68a3aa901.png)
+
+```text
+Thailla, [2026.12.21 16:36]
+[ Foto ]
+
+Conceição, [2026.12.21 16:37]
+[ Foto ]
+
+mariocosta, [2026.12.21 16:38]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:39]
+Mais um salário obrigado Theodore obrigado TIMI
+
+RICKI PIRI, [2026.12.21 16:41]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+Sant’Anna, [2026.12.21 16:43]
+Olá
+
+Ana Paula, [2026.12.21 16:43]
+Meu primeiro salário de agente de nível 1.
+Obrigada timi, e ao James Vick, por sempre me apoiar e incentivar!!!
+
+Ana Paula, [2026.12.21 16:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/527d35ea3db545a5d90632f64af82e5e5a2e654bace03659369de67562a248f5.png)
+[Contexto 2](../../assets/originals/918eb5d1ad9578197fddbc0a1a2468203bacc5f3bae61d483727f59cd7a20986.png)
+[Contexto 3](../../assets/originals/b9656e640fa4bb159128ba3a364c5395ae800bc116a7f6be225acd172ff88302.png)
+[Contexto 4](../../assets/originals/c59cabdbdfbab7bad4bfc07179eedf544dc9abf5bd0400b0b4cda7db330aa3c4.png)
+[Contexto 5](../../assets/originals/ee1fc622075261830a512546e957cf4d69c4bad6d5b1396bc14310561d015f55.png)
+[Contexto 6](../../assets/originals/c9138a368fdd93d5d194c14c48885206e4172baae991e23926eb9086a800dad1.png)
+[Contexto 7](../../assets/originals/25e01ba0d309192318d246e442a320b0b80e31b57fa927d530d7287b05d2bcd9.png)
+[Contexto 8](../../assets/originals/5c270b88edf1d93b6340693170be22f9c2b3c6128477d54d5d8fd5d68a3aa901.png)
+
