@@ -8587,3 +8587,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cfd170768030d1aa812a43da1c3e7b9da18cac86927fc945bab510c157b1f260.png)
 [Contexto 8](../../assets/originals/4393a259158f581594b18ccc8f2801fcba052a8759f1e3d0eecb86874c144ba1.png)
 
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/170178d5014cd12fe55e8712f3c595654fa5f28436db3e4c5f7f1b77e969f9ec.png)
+
+```text
+rodri2026, [2026.12.21 19:56]
+Presente para a reunião
+
+Hernani, [2026.12.21 19:57]
+presente
+
+Cunha, [2026.12.21 19:57]
+Boa noite Pessoal 👌
+
+Regina Marcelo, [2026.12.21 19:57]
+[ Foto ]
+
+Neves, [2026.12.21 19:57]
+presente
+
+Liliana, [2026.12.21 19:57]
+[ Foto ]
+
+Diogo, [2026.12.21 19:57]
+Presente para a reunião
+
+Jose, [2026.12.21 19:57]
+Boa noite
+
+Dudinha, [2026.12.21 19:57]
+[ Foto ]
+
+adonis, [2026.12.21 19:57]
+aguardar a reunião
+
+marcilene, [2026.12.21 19:57]
+[ Foto ]
+
+Vitor, [2026.12.21 19:57]
+Oresente
+
+Afonso, [2026.12.21 19:57]
+Boa noite
+
+Costa, [2026.12.21 19:57]
+Presente
+
+jucilene, [2026.12.21 19:57]
+presente
+
+Pedro Costa, [2026.12.21 19:57]
+boa noite
+
+Paulo, [2026.12.21 19:57]
+presente
+
+Dudinha, [2026.12.21 19:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9ae897bbfbd66f207cdb85de3b89718ed9ebf592a914da70b621f9dffbd2edc.png)
+[Contexto 2](../../assets/originals/7e347a2a7ee6dd50e3ea10fb71ecbcdf5ef687fdd55dee639596ae3243a3c3d5.png)
+[Contexto 3](../../assets/originals/44baadd544c3181accf68e462e24725db67f61dc78dab23806a4069b138e6142.png)
+[Contexto 4](../../assets/originals/d09d483c1ec74200fb55f17c8219615f15552be0e5b7b35ac415dc36c8d897ee.png)
+[Contexto 5](../../assets/originals/c076e89a8463e3f4d8233338af2433d84296a55d916813c12d2f558f246c1091.png)
+[Contexto 6](../../assets/originals/67fd995a84152352e70c2f5c1e8b5ff5c2821996cf9e12b22c7fbd0c10cdc493.png)
+[Contexto 7](../../assets/originals/2186f03c88155e713877caae6247cf67f42b468e136c9922e945951552d5b2cf.png)
+[Contexto 8](../../assets/originals/170178d5014cd12fe55e8712f3c595654fa5f28436db3e4c5f7f1b77e969f9ec.png)
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/93bc8403f593091918404ee3ec7220fb7f728e40cd80cce8d73cf61694dc2e37.png)
+
+```text
+MBarber, [2026.12.21 19:56]
+Presente
+
+marcilene, [2026.12.21 19:56]
+[ Foto ]
+
+Dudinha, [2026.12.21 19:56]
+[ Foto ]
+
+mariocosta, [2026.12.21 19:56]
+[ Foto ]
+
+marie pierre, [2026.12.21 19:56]
+Présente
+
+rodri2026, [2026.12.21 19:56]
+Presente para a reunião
+
+Hernani, [2026.12.21 19:57]
+presente
+
+Cunha, [2026.12.21 19:57]
+Boa noite Pessoal 👌
+
+Regina Marcelo, [2026.12.21 19:57]
+[ Foto ]
+
+Neves, [2026.12.21 19:57]
+presente
+
+Liliana, [2026.12.21 19:57]
+[ Foto ]
+
+Diogo, [2026.12.21 19:57]
+Presente para a reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/033104a439cc39a23edd21928d97e68c95df8687b3de62a9ecc6ba2fa140b433.png)
+[Contexto 2](../../assets/originals/c6f3dc27f9445397a5b5b4a6689f56e8150344e11394fb3c665a993cd3754c1f.png)
+[Contexto 3](../../assets/originals/7cf21ede35b9e348f8030165b3ae4f708e012e39510444e42072bf6d507968db.png)
+[Contexto 4](../../assets/originals/61d3da98e47040f3c78704c786eb8c3de595e25c6eaa2303bc3f83ad327b0ac9.png)
+[Contexto 5](../../assets/originals/00366038481809f6d6d536ecfef42a7d7aea4703c4026d1749b41e40795d90cd.png)
+[Contexto 6](../../assets/originals/60ae3b64c33d12cec4fbd2b9b3890a375d6a9a0840de684edd18ed743cbf5799.png)
+[Contexto 7](../../assets/originals/969b1a9c95c1b84624be6a5986493418ecfbadc72bbaca8c5170aded34d3c26a.png)
+[Contexto 8](../../assets/originals/93bc8403f593091918404ee3ec7220fb7f728e40cd80cce8d73cf61694dc2e37.png)
+
