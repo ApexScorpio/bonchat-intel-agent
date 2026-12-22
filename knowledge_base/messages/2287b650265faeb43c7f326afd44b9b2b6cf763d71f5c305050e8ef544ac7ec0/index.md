@@ -4026,3 +4026,254 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/aa0c89012759d6dce851e3382a39ce20b3852cc00a7907e649b8be5daefc5ff9.png)
 [Contexto 8](../../assets/originals/646f65f5845d5167fbedab000b37caa84c9937d4e520b3605411497da6e90a53.png)
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/1bf8b15309d156ec7fec28986562d65d6e36fb2d8ab1baa00ca786d1c9c887c2.png)
+
+```text
+Sílvia Diogo, [2026.12.21 20:05]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+Sílvia Diogo, [2026.12.21 20:05]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 20:06]
+.
+
+coelho, [2026.12.21 20:07]
+Boas
+
+deadsix227, [2026.12.21 20:09]
+bom dia timo
+
+Aliona, [2026.12.21 20:10]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.21 20:10]
+e 5 segundos depois volta tudo ao mesmo 😂😂😂
+
+Henriques, [2026.12.21 20:10]
+boa noite
+
+Sílvia Diogo, [2026.12.21 20:11]
+pois é que já não há pachorra 🫣🫣🫣🫣
+
+SousaHugo, [2026.12.21 20:11]
+boas
+
+Afonso, [2026.12.21 20:11]
+ola
+
+Sílvia Diogo, [2026.12.21 20:11]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+Sílvia Diogo, [2026.12.21 20:11]
+[ Foto ]
+
+Papi, [2026.12.21 20:11]
+Se é proibido, como devemos informar que estamos na reunião? Podem-me ajudar p.f.
+
+Lorenzo, [2026.12.21 20:12]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/646f65f5845d5167fbedab000b37caa84c9937d4e520b3605411497da6e90a53.png)
+[Contexto 2](../../assets/originals/7e0a54ccf6aa1501f16a5a89e83dfdc12aa844fbd2d22298d81c1c2fb1774ebf.png)
+[Contexto 3](../../assets/originals/21a7d1f546b48e0acf1fcb8dd1cc1448c1753f5992d7aace5005a770dc6f9ae8.png)
+[Contexto 4](../../assets/originals/7e0e444cc821c18fcb99ed34f67089f0111122a013c2f92df260d0ae87678fb5.png)
+[Contexto 5](../../assets/originals/bd599b77013cca2497df1d3626a7b35b564152984aa223db1fc198007c3cbd03.png)
+[Contexto 6](../../assets/originals/06e393be889433162b59a9b523e2648177d80e8dc52522cb8e82da6d974c41c3.png)
+[Contexto 7](../../assets/originals/cac051ef9bda4960e5f627661c4ba0444d40edb8b996e230bbe888968c847080.png)
+[Contexto 8](../../assets/originals/1bf8b15309d156ec7fec28986562d65d6e36fb2d8ab1baa00ca786d1c9c887c2.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/1f688373c18f69499334f12b8ca51f79fd2ef1bd2a93f27560eb0ae9abc90e98.png)
+
+```text
+Gonçalves, [2026.12.21 20:01]
+Boa noite
+
+Maria Esteves, [2026.12.21 20:02]
+presente
+
+Yuli, [2026.12.21 20:02]
+muy buena noche
+
+Tina, [2026.12.21 20:02]
+Presente
+
+kabama, [2026.12.21 20:02]
+Alguêm tem o codigo?
+
+seven, [2026.12.21 20:02]
+oi langores
+
+Gualter, [2026.12.21 20:02]
+Boa noite
+
+Laenamalaquias_oficial, [2026.12.21 20:03]
+Boa noite
+
+cintia cortes, [2026.12.21 20:03]
+Boa noite
+
+fil4u, [2026.12.21 20:03]
+754754
+
+jorge ssntos, [2026.12.21 20:03]
+[ Foto ]
+
+Aliona, [2026.12.21 20:03]
+754754
+
+Laenamalaquias_oficial, [2026.12.21 20:03]
+754754
+
+pereiraI, [2026.12.21 20:04]
+presente boa noite
+
+renato, [2026.12.21 20:05]
+Boas noites TIMI e boa semana a todos
+
+Sílvia Diogo, [2026.12.21 20:05]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+Sílvia Diogo, [2026.12.21 20:05]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 20:06]
+.
+
+coelho, [2026.12.21 20:07]
+Boas
+
+deadsix227, [2026.12.21 20:09]
+bom dia timo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1bf8b15309d156ec7fec28986562d65d6e36fb2d8ab1baa00ca786d1c9c887c2.png)
+[Contexto 2](../../assets/originals/eb9b2cb08ff97c265fe69de5e6dd9db674166bf8c255bf9803818fef1bb22e7e.png)
+[Contexto 3](../../assets/originals/3b2e64a58eb78ff7aaa9f5f3366d6c0dfbd2ed7b5afe1949f24b74405de846c6.png)
+[Contexto 4](../../assets/originals/1b3ad8b9b99a364b4a08b6df2858e88dc98a750c31938e89eb66b33d3bad268c.png)
+[Contexto 5](../../assets/originals/96ebdbeed6665832b52232c159650b5ba6d3731608759884d228baa8f91f38cc.png)
+[Contexto 6](../../assets/originals/e1eb4779ad3b13c9ef59d67d1426d65c38bdb75f80e8d090bc4438c9fa6d6980.png)
+[Contexto 7](../../assets/originals/df1b32e5e885d45ba9a682f659525ded7931bebf5cf0a7432878b86b87a42f95.png)
+[Contexto 8](../../assets/originals/1f688373c18f69499334f12b8ca51f79fd2ef1bd2a93f27560eb0ae9abc90e98.png)
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/5250c6e82ba35dd8e046919020ab827efc5f50fb100a1f1f58eba23a224cd2bf.png)
+
+```text
+Sílvia Diogo, [2026.12.21 19:58]
+[ Foto ]
+
+ina, [2026.12.21 19:58]
+[ Foto ]
+
+isaque fernandes, [2026.12.21 19:59]
+boa noite a todos
+
+Sílvia Diogo, [2026.12.21 20:00]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+Sílvia Diogo, [2026.12.21 20:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 20:00]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+Angela, [2026.12.21 20:01]
+boa noite
+
+kabama, [2026.12.21 20:01]
+Tudo bem pessoal
+
+catia, [2026.12.21 20:01]
+presente
+
+Gonçalves, [2026.12.21 20:01]
+Boa noite
+
+Maria Esteves, [2026.12.21 20:02]
+presente
+
+Yuli, [2026.12.21 20:02]
+muy buena noche
+
+Tina, [2026.12.21 20:02]
+Presente
+
+kabama, [2026.12.21 20:02]
+Alguêm tem o codigo?
+
+seven, [2026.12.21 20:02]
+oi langores
+
+Gualter, [2026.12.21 20:02]
+Boa noite
+
+Laenamalaquias_oficial, [2026.12.21 20:03]
+Boa noite
+
+cintia cortes, [2026.12.21 20:03]
+Boa noite
+
+fil4u, [2026.12.21 20:03]
+754754
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1f688373c18f69499334f12b8ca51f79fd2ef1bd2a93f27560eb0ae9abc90e98.png)
+[Contexto 2](../../assets/originals/6a130e95470fc18f01be883e4b79bb0fa34ddd566e863ebf8f1048f274ac9cb4.png)
+[Contexto 3](../../assets/originals/f8a42a81aba7e1e35afb90177dc16a48cfb75a226ccf8f310cbf417d46527a4b.png)
+[Contexto 4](../../assets/originals/46ffc87182af2fe22f617235213931fdf33b3d8d4f05a4944f30e1d872b64e6c.png)
+[Contexto 5](../../assets/originals/026771e37420f630e8d48dbeed70f5443a165ea974eaeceaaccf2491a036cd9f.png)
+[Contexto 6](../../assets/originals/622c291449bb73ab0bb0162e6a04f4d5aec96aea03a485cb6322ab89bd8eb9ef.png)
+[Contexto 7](../../assets/originals/60146933de0389a35dee3259dbcb65833e7577b056cd67eb01ebd54467d1b14b.png)
+[Contexto 8](../../assets/originals/5250c6e82ba35dd8e046919020ab827efc5f50fb100a1f1f58eba23a224cd2bf.png)
+
