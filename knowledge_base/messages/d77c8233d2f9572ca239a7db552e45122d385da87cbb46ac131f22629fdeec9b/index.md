@@ -419,3 +419,165 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/201af6b40b68701653aa3f0049e95642a98f54185b4224aead6903874e44c409.png)
 [Contexto 8](../../assets/originals/e95e88b73a2edc2b688850082c9c8140a2efb3fa50e0a3f32caae5a502ea4bde.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/974a51bc5faa80c07d73d5f6d288bf3dd6077f12f15075dd6923a57b20bde2c1.png)
+
+```text
+Bruna Mendes, [2026.12.21 20:14]
+Presente
+
+Paula Silva, [2026.12.21 20:14]
+presente
+
+Fernanda, [2026.12.21 20:17]
+presente
+
+Bica, [2026.12.21 20:17]
+Presente!!!
+
+Inês Duarte, [2026.12.21 20:17]
+Presente
+
+Dayellen, [2026.12.21 20:17]
+Presente
+
+solrac, [2026.12.21 20:18]
+Presente
+
+Paula Duarte, [2026.12.21 20:18]
+Presente
+
+igor igor, [2026.12.21 20:18]
+Presente
+
+Diana Pereira, [2026.12.21 20:19]
+Presente
+
+Albertino Costa, [2026.12.21 20:20]
+presente
+
+Maria Esteves, [2026.12.21 20:24]
+presente
+
+Micaela.Costa, [2026.12.21 20:27]
+presente
+
+Victor Bruno, [2026.12.21 20:27]
+Presente
+
+Alexandre, [2026.12.21 20:29]
+presente
+
+kadu, [2026.12.21 20:29]
+Presente
+
+Svitlana, [2026.12.21 20:31]
+presente
+
+Carla, [2026.12.21 20:31]
+https://youtube.com/live/roikSq8EuDk?feature=share
+
+Ferr.:, [2026.12.21 20:32]
+Show
+
+Rui Santos, [2026.12.21 20:33]
+[ Foto ]
+
+Rui Santos, [2026.12.21 20:33]
+Hoje recebi salário Agente nivel 5
+
+Nataliya Voroshylova, [2026.12.21 20:34]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 20:37]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9aa07f7e297c32cfd9c49dfc7971e5a218117cebb2085f64cb54cae52f69ab9.png)
+[Contexto 2](../../assets/originals/a1d4967662efb877cae50ff8066f3cbb01c16cf927ff494a034c356ae7ce1f44.png)
+[Contexto 3](../../assets/originals/6c80b46c1c2b0abcab7718283a48741b3cefb47b32a4f4d15616b391c1e5db0a.png)
+[Contexto 4](../../assets/originals/4b036733c0c8002e79e41cc4226a1e1ad3a47f90a9147f031636e8b2304a814d.png)
+[Contexto 5](../../assets/originals/4b951829ad935c4a3228e96512d6a82e92ae63642d97eda33eaac1d63820846c.png)
+[Contexto 6](../../assets/originals/cf7b7bf4f016d311e7f59a6052840e9c0db3581772f3acad950fe467e51086ea.png)
+[Contexto 7](../../assets/originals/e1cabc2d4a29f0264406efe85d3291626af1c4d982c7baff948b05adbe40a973.png)
+[Contexto 8](../../assets/originals/974a51bc5faa80c07d73d5f6d288bf3dd6077f12f15075dd6923a57b20bde2c1.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/9e9770a4413311794126dbcc19e6c27bc594e0456d4150dd1566a40e372ad59c.png)
+
+```text
+Andreia, [2026.12.21 19:52]
+[ Foto ]
+
+Frank, [2026.12.21 19:52]
+[ Foto ]
+
+Andreia, [2026.12.21 19:53]
+salário recebido obrigada
+
+Svitlana, [2026.12.21 20:00]
+[ Foto ]
+
+Paula Ferreira, [2026.12.21 20:00]
+[ Foto ]
+
+Gualter, [2026.12.21 20:03]
+Boa noite
+
+Paulo Ramalho, [2026.12.21 20:11]
+presente
+
+Mathew, [2026.12.21 20:12]
+Presente
+
+Bruna Mendes, [2026.12.21 20:14]
+Presente
+
+Paula Silva, [2026.12.21 20:14]
+presente
+
+Fernanda, [2026.12.21 20:17]
+presente
+
+Bica, [2026.12.21 20:17]
+Presente!!!
+
+Inês Duarte, [2026.12.21 20:17]
+Presente
+
+Dayellen, [2026.12.21 20:17]
+Presente
+
+solrac, [2026.12.21 20:18]
+Presente
+
+Paula Duarte, [2026.12.21 20:18]
+Presente
+
+igor igor, [2026.12.21 20:18]
+Presente
+
+Diana Pereira, [2026.12.21 20:19]
+Presente
+
+Albertino Costa, [2026.12.21 20:20]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/974a51bc5faa80c07d73d5f6d288bf3dd6077f12f15075dd6923a57b20bde2c1.png)
+[Contexto 2](../../assets/originals/86e1dd24230c921c0e83fcbec1aac538d509e811d9d4defcf8b1d763892fbbf9.png)
+[Contexto 3](../../assets/originals/ad02c02e1c7f821ef4e564bda864b01410168cb49b3e917d58db755d0697e31e.png)
+[Contexto 4](../../assets/originals/e9ebe2df08bd655d7b152ebadfbf276047553de6039dfd94938231d1160bf12e.png)
+[Contexto 5](../../assets/originals/b4ee36e62b102a415729c8e9a86445d5c0d32f399b5b303303127b9696bb73b5.png)
+[Contexto 6](../../assets/originals/feee4b248bc755ca545ee105854e174b7075acbcc6f1a7d16311d09254917be2.png)
+[Contexto 7](../../assets/originals/4216ffc990d11b1f55901d0d6e40e48578955c023593653566f818c4d09872cf.png)
+[Contexto 8](../../assets/originals/6d183ee4c6c320fdc00594f1dda35c48695196f8fca39d27e02405e9a206cb36.png)
+[Contexto 9](../../assets/originals/9e9770a4413311794126dbcc19e6c27bc594e0456d4150dd1566a40e372ad59c.png)
+
