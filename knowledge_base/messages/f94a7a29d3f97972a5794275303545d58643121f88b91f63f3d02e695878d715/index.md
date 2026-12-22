@@ -1333,3 +1333,200 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8b2f78cae692f6bc8d18530a306b8d77e136c5d549696b0a626ea4e350da663b.png)
 [Contexto 8](../../assets/originals/456b674cc984e6a43a1ac0a97803c5a436b43b74d1fffaddcd800f37599114fa.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/aef42498d53bba775efdf30cf9c4af0ee6a9e44d9a8d1c1617c9f0ad25ca2dcb.png)
+
+```text
+Neves, [2026.12.21 20:45]
+[ Foto ]
+
+Liliana, [2026.12.21 20:45]
+[ Foto ]
+
+Hugo Costa, [2026.12.21 20:45]
+parabens aos vencedores
+
+Liliana, [2026.12.21 20:45]
+pessoal eu ganhei o iphone
+
+Carlos Oliveira, [2026.12.21 20:46]
+e qual é o meu número?
+
+Regina, [2026.12.21 20:46]
+parabéns
+
+Junior Almeida, [2026.12.21 20:46]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 20:46]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 20:46]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 20:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/456b674cc984e6a43a1ac0a97803c5a436b43b74d1fffaddcd800f37599114fa.png)
+[Contexto 2](../../assets/originals/1bd302aafc2b75b21fe1fcb8baa3e0dcb652ac822cce7f501c995252da6d4d15.png)
+[Contexto 3](../../assets/originals/9a48f0b62a346a83e1c46435866eed172ef6db8e1b40a3fd647c49164a305612.png)
+[Contexto 4](../../assets/originals/f3136b8ab1ee921045f8b425c00ce2ca959ec05918259ae28573aad4c52ed715.png)
+[Contexto 5](../../assets/originals/cafca66d65ca6fb394df3375c946d85a1aa8b42b25acd992b9ea39183e1aec90.png)
+[Contexto 6](../../assets/originals/70570b87ac0f7f3445c47eec762f8bc599119bc7a2c7bed292d40c832863f036.png)
+[Contexto 7](../../assets/originals/7b6bbb118ae0d9815da495c2de0dbcfd6c4c47fec3fb434b7102286dfc32bbd9.png)
+[Contexto 8](../../assets/originals/aef42498d53bba775efdf30cf9c4af0ee6a9e44d9a8d1c1617c9f0ad25ca2dcb.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/e6102e9efbd5374cf5b5faba5f14bea8a24b24c31f6d2989a0c9965177ffb188.png)
+
+```text
+Neves, [2026.12.21 20:45]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 20:45]
+Fantástico eu sou o 767
+
+Lopes, [2026.12.21 20:45]
+ganhei uma TV top top
+
+Neves, [2026.12.21 20:45]
+[ Foto ]
+
+Karen, [2026.12.21 20:45]
+Parabéns aos vencedores!
+
+Neves, [2026.12.21 20:45]
+[ Foto ]
+
+Neves, [2026.12.21 20:45]
+[ Foto ]
+
+Olivia, [2026.12.21 20:45]
+O meu número é 360... não estava à espera de ganhar mesmo.
+
+Neves, [2026.12.21 20:45]
+[ Foto ]
+
+Liliana, [2026.12.21 20:45]
+[ Foto ]
+
+Hugo Costa, [2026.12.21 20:45]
+parabens aos vencedores
+
+Liliana, [2026.12.21 20:45]
+pessoal eu ganhei o iphone
+
+Carlos Oliveira, [2026.12.21 20:46]
+e qual é o meu número?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aef42498d53bba775efdf30cf9c4af0ee6a9e44d9a8d1c1617c9f0ad25ca2dcb.png)
+[Contexto 2](../../assets/originals/534776666a37604d933a4a2125d6cceba8dbab2be013a4ce244e41368f25af61.png)
+[Contexto 3](../../assets/originals/65e5bcebdd994a2bfd8cf1cc235558f152ccc48b4521350a3d8b4126fd950337.png)
+[Contexto 4](../../assets/originals/92c74e621ab74981c0836651e2f143d667cc667d058f561948a9b559740e5a34.png)
+[Contexto 5](../../assets/originals/6df62653b1b6878b881717c96bec41ac6060a868ac23aaed63b33d87c38ec565.png)
+[Contexto 6](../../assets/originals/c14cfffb1aafa562206aa820210dcc2a91d5a8287eba4f7fc98c2e1f826d17dc.png)
+[Contexto 7](../../assets/originals/3ed9733d6b0e96ebb3bca386f34860f840dee90e4d40d1720a6b7ea9f092b54c.png)
+[Contexto 8](../../assets/originals/e6102e9efbd5374cf5b5faba5f14bea8a24b24c31f6d2989a0c9965177ffb188.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/1c8fa557e2f08206d89f89652c8c499d2d34d784a021363065f62df838df2b90.png)
+
+```text
+TIMI, [2026.12.21 20:45]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+
+Gabriel Freitas, [2026.12.21 20:45]
+👏
+
+Quintino, [2026.12.21 20:45]
+Muitos Parabéns aos vencedores!
+
+Sérgio, [2026.12.21 20:45]
+Sou o 492
+
+ianna, [2026.12.21 20:45]
+Parabéns aos vencedores
+
+Arlete, [2026.12.21 20:45]
+Parabéns 👏👏👏👏 aos vencedores
+
+Pedro Tiago, [2026.12.21 20:45]
+parabéns para os vencedores
+
+Ana Paula Vicente, [2026.12.21 20:45]
+Parabéns aos vencedores
+
+isac dantas, [2026.12.21 20:45]
+😢
+
+Flávia Mestre, [2026.12.21 20:45]
+Parabéns aos vencedores 💪💪
+
+Neves, [2026.12.21 20:45]
+[ Foto ]
+
+Neves, [2026.12.21 20:45]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.21 20:45]
+parabéns aos vencedores 👏🏻👏🏻👏🏻
+
+Neves, [2026.12.21 20:45]
+[ Foto ]
+
+Neves, [2026.12.21 20:45]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 20:45]
+Fantástico eu sou o 767
+
+Lopes, [2026.12.21 20:45]
+ganhei uma TV top top
+
+Neves, [2026.12.21 20:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e6102e9efbd5374cf5b5faba5f14bea8a24b24c31f6d2989a0c9965177ffb188.png)
+[Contexto 2](../../assets/originals/6ba2ffa8b4196631fdde10bd4fbbca96b6fa2415387adf162a80f9fb160faf65.png)
+[Contexto 3](../../assets/originals/2c1b52acf01504190e7b6012cbf71cb60584a184e76334b7088da070a8889c76.png)
+[Contexto 4](../../assets/originals/cbb03cc36f9442ca06a8add410162db4e5091c7548efdacce9535409c465dfb2.png)
+[Contexto 5](../../assets/originals/c6669ff78d09ed16f1722b4db1fcd9e8182af10767e85c3ec5b37327d67eeb96.png)
+[Contexto 6](../../assets/originals/dbaa2868075a2f8387d9e79392f7b6157ae77572bbbb1ec01a8833ede06f4e34.png)
+[Contexto 7](../../assets/originals/11eefb0d7ff78450983136a3bb91f63476db6cc2a39476d7613a68b866730535.png)
+[Contexto 8](../../assets/originals/1c8fa557e2f08206d89f89652c8c499d2d34d784a021363065f62df838df2b90.png)
+
