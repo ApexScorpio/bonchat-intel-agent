@@ -15209,3 +15209,197 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c3630250f592f4d1fc87e7cb3cffc8c43102f4446eb0b3d63fae13bf8683e122.png)
 [Contexto 8](../../assets/originals/9d3a9697aab0beca0ed2f6829f32ee50196e37ea132abaadeb5555a2275d33cc.png)
 
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/82a0203a356ac26d8640abefd7f1342207cbb7e53f0ab9edba70aae448cb3612.png)
+
+```text
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+
+rosangela, [2026.12.21 15:20]
+Bom dia gente ✨
+
+Daniel, [2026.12.21 15:20]
+✅✅
+
+Sol, [2026.12.21 15:21]
+obrigada querido 💚💚
+
+Joana Victória💎, [2026.12.21 15:21]
+A Raquel Raimundo  é  uma excelente Líder  de equipa  e foca -se sempre  nas formações  TIMI  . 
+O Fernando têm  sido um grande apoio para resolver situações  que vão  surgindo  .
+Financeiros. ( Novos Parceiros)
+Informáticos. 
+‼️CENTRO FORMAÇÃO  ‼️
+Responsável  Fernando 
+
+Endereço:R. Amélia Rey Colaço 50C, 2790-017 Carnaxide,   
+
+Endereço Google:https://share.google/mlnmNS5ZnpPIzBS7R
+
+Região: Lisboa.
+
+Anibel, [2026.12.21 15:22]
+👏👏
+
+Aguilar, [2026.12.21 15:28]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.21 15:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/016e0f45c99b4d47a2e438ebd45c32ed73ff77e04d569811fd00e4504ad4496e.png)
+[Contexto 2](../../assets/originals/8b7d1402e05bbf84a21faa6fe32443d2b0c7f24a8f93047b54242cf8e1702b30.png)
+[Contexto 3](../../assets/originals/8fa4a3e355e8478ac1662081d5164b4721edf64e966f167a17eb8a2b1b23553a.png)
+[Contexto 4](../../assets/originals/cf5377d2613851169ab3d9b6d9de8e26e29230ddbce858b70458bd66d0432e67.png)
+[Contexto 5](../../assets/originals/025d8cdac6919cc98c6aeed5227d00a0e624de4375207e55b23d9266312d3eee.png)
+[Contexto 6](../../assets/originals/6338e41fbbe704ee573c33db7fb4bf8d76cfe259557576970b4001a7df125aa3.png)
+[Contexto 7](../../assets/originals/6104d4955f401c3905ad4d29ff044b966c9839b7f1842f6d2aff98402d6140d9.png)
+[Contexto 8](../../assets/originals/82a0203a356ac26d8640abefd7f1342207cbb7e53f0ab9edba70aae448cb3612.png)
+
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/500f2a0c066df128a1b07d531e2801be53884afd2fe44da15d75d91452ac9a94.png)
+
+```text
+PLK2, [2026.12.21 15:10]
+[ Foto ]
+
+António, [2026.12.21 15:11]
+boa tarde
+
+Fátima Pires, [2026.12.21 15:16]
+[ Vídeo ]
+
+Fátima Pires, [2026.12.21 15:16]
+[ Vídeo ]
+
+Fernando, [2026.12.21 15:16]
+Obrigado a Joana, pelo carinho sempre disposto a nós! Saiba que pra mim esta é a melhor recompensa que recebo de todos! O respeito e carinho é o contributo para que minha energia e vontade de os ajudar nunca cesse! Acredito que seres humanos melhores só podem ser moldados com igualdade, respeito, atenção e muita divisão de amor ao próximo. Se intendemos que a caridade nos fortalece e nos devolve tudo em dobro, ai saberemos qual o real significado de nossa existência! Sou Grato a TIMI por me permitir poder ajudar meus semelhantes! Estou sempre a aprender com vocês. Gratidão Joana, Raquel, Theodore e a todos vocês que acreditam na TIMI e fazem uns pelos outros.🙏🙏🙏🙏🙏
+
+Fernando, [2026.12.21 15:17]
+Sempre
+
+Fernando, [2026.12.21 15:17]
+👏👏👏👏
+
+Fernando, [2026.12.21 15:17]
+💪👏👏👏💪💪💪💪👏👏👏
+
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+
+Fernando, [2026.12.21 15:18]
+[ Foto ]
+
+rosangela, [2026.12.21 15:20]
+Bom dia gente ✨
+
+Daniel, [2026.12.21 15:20]
+✅✅
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81448dbd534885e09347b478dd9d84bd5d48e2031679ec6d8f6a448aab5e9170.png)
+[Contexto 2](../../assets/originals/7a10dc268b53448e3c24e1938bfe3877c1dcbc272e7ff934aa909e975bfe485e.png)
+[Contexto 3](../../assets/originals/c8f73eeb5f1374503359aa8cb3ab13068a91f258fcf0fc0488e266c15618f67e.png)
+[Contexto 4](../../assets/originals/d752f8897fffdb1010c3964b38b4723a0e24038f9bedfa1869456b394c63811a.png)
+[Contexto 5](../../assets/originals/e1ccaeaaaa409012084de5eaebfb19af79edcf548813e703843f2f29f9029b2c.png)
+[Contexto 6](../../assets/originals/60b132bdd81b5ae20f31bc47aba2e936f9f6dbc200dc31cb87e1db1c450bb028.png)
+[Contexto 7](../../assets/originals/8dc49acf3794c7ef82d65d71781bed0549588ba7ca09dc6886f9e2fee9c987fb.png)
+[Contexto 8](../../assets/originals/500f2a0c066df128a1b07d531e2801be53884afd2fe44da15d75d91452ac9a94.png)
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/949eeee2150b7cbe5d51cc89a5990189d4e63742ba179b278d485ca2fe1b6da5.png)
+
+```text
+TIMI--NO.08, [2026.12.21 14:58]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+
+Daniel, [2026.12.21 15:00]
+boa tarde
+
+Ramos, [2026.12.21 15:00]
+Sou o Ramos 😊. Hoje solicitei ao gestor o desafio de promoção 💪. Acredito que, desde que haja objetivos e ação, é certamente possível cumprir 🚀.
+Situação da equipa: 3 pessoas 👥
+Projeto do desafio: Promoção a agente de nível 1 🏅
+Duração do desafio: 5 dias ⏳
+Recompensa do desafio: 100 💰
+
+Espero cumprir o desafio através da minha própria ação e receber a recompensa 🎯, e também espero levar a equipa a progredir em conjunto e a crescer juntos 🤝.
+
+jessica, [2026.12.21 15:02]
+As 8h não consegui
+
+Raquel Raimundo, [2026.12.21 15:03]
+Obrigada querida Joana, pelo carinho e reconhecimento do meu trabalho na TIMI 🫶💚
+
+Raquel Raimundo, [2026.12.21 15:03]
+Foi uma prazer recebê-la 🤝🫶🚀💚
+
+Sérgio, [2026.12.21 15:04]
+O que você quer dizer?
+
+Sol, [2026.12.21 15:05]
+Alguém tem os horários da live do Davidson,?
+
+Bettencourt, [2026.12.21 15:05]
+Olá, boa tarde!!!
+
+Ângelo, [2026.12.21 15:06]
+O horário da live do Davidson é de segunda a sexta das 19h30 às 20h30
+
+Leo, [2026.12.21 15:07]
+Boa tarde TIMI
+
+Marie, [2026.12.21 15:09]
+👍
+
+Marie, [2026.12.21 15:09]
+👍
+
+PLK2, [2026.12.21 15:10]
+rendimentos do novo lojista
+
+PLK2, [2026.12.21 15:10]
+[ Foto ]
+
+António, [2026.12.21 15:11]
+boa tarde
+
+Fátima Pires, [2026.12.21 15:16]
+[ Vídeo ]
+
+Fátima Pires, [2026.12.21 15:16]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a50184fb3b0f1d40377eba2a3f63e4f84d69e552df5d6203ee90061ba1a9a4a5.png)
+[Contexto 2](../../assets/originals/d22a62b7484644c8437c7a622b51fd670266afd4a506b0548506350552544340.png)
+[Contexto 3](../../assets/originals/39c548d591f23177305033c6b2d5759b80dd3b4dc766242a315eb621f53845c4.png)
+[Contexto 4](../../assets/originals/ea44762c247addf059e1a3e7a36c45b0e916800a28ab673a3dff3e4c220ca539.png)
+[Contexto 5](../../assets/originals/4e4a842e65c50f94cd93eba3185b11f08161d9513db81a2ea1492b1651194153.png)
+[Contexto 6](../../assets/originals/c3f6bdb82f4058a53ab4ae54ebbf5b642b075b5083567d7f5078e2f8fbbdc5fa.png)
+[Contexto 7](../../assets/originals/cb0eae4ce4e11ccda8c9e2a968a518767cf04ed7b218844dbff47162da07051d.png)
+[Contexto 8](../../assets/originals/949eeee2150b7cbe5d51cc89a5990189d4e63742ba179b278d485ca2fe1b6da5.png)
+
