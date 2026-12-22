@@ -4137,3 +4137,167 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4ae4a84c39b7afc8c869508ce9b11e9f723cb59307623604a898bfea15e56a2a.png)
 [Contexto 8](../../assets/originals/201d74758c18c24cdec16deb781ccde53fa95ec74445244adaeb0a0c24f29855.png)
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/22d8bbffe66f910fd5979e3b552e71de245b238bfe78c51bcc589116a46cf572.png)
+
+```text
+Manel, [2026.12.21 20:11]
+[ Foto ]
+
+Lima, [2026.12.21 20:11]
+Melhor líder Alexey
+
+Meire, [2026.12.21 20:11]
+🙏🙏🙏
+
+ira, [2026.12.21 20:11]
+[ Foto ]
+
+Anita Lavres, [2026.12.21 20:12]
+boa noite parceiros
+
+Mary, [2026.12.21 20:12]
+Boa noite
+
+sofia, [2026.12.21 20:12]
+supostamente era às 20h
+
+AceliaAlves, [2026.12.21 20:12]
+olá
+
+jociano lopes, [2026.12.21 20:12]
+😎
+
+Marta Domingos, [2026.12.21 20:12]
+a reunião de agentes ê no vosso grupo de elite
+
+Godinho, [2026.12.21 20:12]
+grande gestor theodore
+
+Marta Domingos, [2026.12.21 20:12]
+a reuniao ê ás 21hrs no 68
+
+Amirov, [2026.12.21 20:13]
+Como entrar no elite ?
+
+sarah, [2026.12.21 20:13]
+Reunião é somente para os agentes
+
+paka, [2026.12.21 20:13]
+Vamos só ficar aqui no grupo nosso diretor Jonathan está a caminho e com boas notícias Vamos ter paciência por favor
+
+Di@n@ Ferreir@💖, [2026.12.21 20:13]
+tens que ser agente e o teu gestor te coloca nesse grupo
+
+Iulian ghet, [2026.12.21 20:13]
+📢 Aviso de reunião de elite organizada pelo diretor-geral Jonathan
+
+Hora da reunião: 21 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/750b84598778854eaeffc7f19bb4c605338a35c80f156647366c1db53ed95235.png)
+[Contexto 2](../../assets/originals/b0b4fd0955dfc3a09397843d93609a0af5bae07f15eb8125fcff15a6523b0225.png)
+[Contexto 3](../../assets/originals/460151d91e0f1331bbb12005e627ecfd6058d20f00322864b3985f4191a01c73.png)
+[Contexto 4](../../assets/originals/061d0fda99a871519740d1781c8b8d5e8ec27d5db0ab31b1107ee01e0d9a8e3d.png)
+[Contexto 5](../../assets/originals/e1602fa80d2667ca0c213037ddc3a225f9a55138c41a3c859e7dc992420e95b2.png)
+[Contexto 6](../../assets/originals/2de1ac951ba25bba9ba7f5447aa0c2e6395b91eb20dc357ce11174b1bd34055a.png)
+[Contexto 7](../../assets/originals/3d5b49d47fea7ec1c8603c5a7f33bd04d87efdcb8379f71f07e7f35a37c91dd5.png)
+[Contexto 8](../../assets/originals/22d8bbffe66f910fd5979e3b552e71de245b238bfe78c51bcc589116a46cf572.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/30b7794fe2413524365f289fea9cee502092ed7bf6904671b6441b6469123e87.png)
+
+```text
+Bruno, [2026.12.21 20:11]
+[ Foto ]
+
+Lopes, [2026.12.21 20:11]
+[ Foto ]
+
+Barbosa, [2026.12.21 20:11]
+Boa noite
+
+paka, [2026.12.21 20:11]
+Melhor gestor do ano estamos contigo grande líder Alexey rumo ao vencedor 🥳🥳🥳🥳
+
+Elisabete Dias, [2026.12.21 20:11]
+Boa noite
+
+Lopes, [2026.12.21 20:11]
+[ Foto ]
+
+Dudinha, [2026.12.21 20:11]
+Alguém sabe me informar se é hoje a reunião
+
+Manel, [2026.12.21 20:11]
+[ Foto ]
+
+Lima, [2026.12.21 20:11]
+Melhor líder Alexey
+
+Meire, [2026.12.21 20:11]
+🙏🙏🙏
+
+ira, [2026.12.21 20:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c6b5a95033457c878ca93f0e112d185dfbb81ea6b60fb22c1eb40f7be463ee5d.png)
+[Contexto 2](../../assets/originals/c5e3aaebb52a382fba402cc800008a4df850d75ac47b23e0fb3e8da3852c48c5.png)
+[Contexto 3](../../assets/originals/fbb47a86414fac459309e9b7fce1e634542db3e208876826a02834d5188ad801.png)
+[Contexto 4](../../assets/originals/6a962345638790322c0c9ee4532f71a4f7861d3b94e6c8f55357949066937d36.png)
+[Contexto 5](../../assets/originals/f2d513efb299b2d73bab885b894aaf45d8dae537eb40c05b4952916b7960838a.png)
+[Contexto 6](../../assets/originals/f571109a835acbb949b3e1244e0d5a11d41f260ee8b9b990c51aec479121419e.png)
+[Contexto 7](../../assets/originals/680839e1f268a976fda938a9ffca48bca78ce7288be37a10d064041540a02827.png)
+[Contexto 8](../../assets/originals/30b7794fe2413524365f289fea9cee502092ed7bf6904671b6441b6469123e87.png)
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/4c3beede3703ccc76ee6d67d5a9ef3d797160e5fa1548a8dcf94ef2bd34c30b4.png)
+
+```text
+Reji🇧🇷🌹, [2026.12.21 20:11]
+[ Foto ]
+
+SousaHugo, [2026.12.21 20:11]
+boas
+
+Lopes, [2026.12.21 20:11]
+[ Foto ]
+
+Lana, [2026.12.21 20:11]
+[ Foto ]
+
+Bruno, [2026.12.21 20:11]
+[ Foto ]
+
+Lopes, [2026.12.21 20:11]
+[ Foto ]
+
+Barbosa, [2026.12.21 20:11]
+Boa noite
+
+paka, [2026.12.21 20:11]
+Melhor gestor do ano estamos contigo grande líder Alexey rumo ao vencedor 🥳🥳🥳🥳
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30b7794fe2413524365f289fea9cee502092ed7bf6904671b6441b6469123e87.png)
+[Contexto 2](../../assets/originals/07cdc9581aa08ef23ac8cd51022a542072f25041ecffb7aacea25be1823b710a.png)
+[Contexto 3](../../assets/originals/9c8f7a1dc6b511d90dfe355f1cb8cb3248702135c00d71d376b10b78e5f7612c.png)
+[Contexto 4](../../assets/originals/4be3c3d67d6f7ab646bf4438d9d7b277157c1bbd1c689d14ac7078f1af508178.png)
+[Contexto 5](../../assets/originals/da232e243ada1488f5f7f0117cf0ed246a7581e52926eb54d5a4911d46f4f487.png)
+[Contexto 6](../../assets/originals/2ddcfe3a47e7e9de482ca6c3b27f396558ed0505eadce658a13bec199592cec9.png)
+[Contexto 7](../../assets/originals/325d279e5a7fcda7de1c40296b6400dfd367fc168fe6a752ddaff92c354b45a2.png)
+[Contexto 8](../../assets/originals/4c3beede3703ccc76ee6d67d5a9ef3d797160e5fa1548a8dcf94ef2bd34c30b4.png)
+
