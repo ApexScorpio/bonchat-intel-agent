@@ -21370,3 +21370,172 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6d0755d56969773f4a321c5ecf4c89f97e43ac889bd1e43d9b6e9c7e97761cce.png)
 [Contexto 8](../../assets/originals/a8b15678c355c694dd83d14962be4bc40b76f7e62ee26fde8b08ba255a39a0c0.png)
 
+## Bloco 394
+
+[Imagem de contexto](../../assets/originals/7082e606b30f122dd0aaae20d6f41167d9f4721d3c5d823dbe5aff94fa53fa52.png)
+
+```text
+TIMI, [2026.12.21 00:02]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Fátima Pires, [2026.12.21 10:07]
+[ Vídeo ]
+
+Fátima Pires, [2026.12.21 10:07]
+[ Vídeo ]
+
+Fátima Pires, [2026.12.21 10:07]
+[ Vídeo ]
+
+Rutinha, [2026.12.21 10:09]
+Bom dia
+
+silva, [2026.12.21 10:09]
+bom dia
+
+TIMI Administrator, [2026.12.21 10:10]
+[ Vídeo ]
+
+TIMI Administrator, [2026.12.21 10:10]
+🔥 🔥 🔥 Desde a expansão de lojas parceiras até à participação em atividades relacionadas com a Record Europa, que disposição de mercado tem a TIMI para o futuro?
+
+A Raquel e os seus parceiros partilharam na entrevista o percurso de desenvolvimento da TIMI, bem como o planeamento de mercado para 2027 e 2028.
+
+Que desenvolvimentos futuros merecem a nossa expectativa? Depois de verem esta entrevista com atenção, acredito que terão uma compreensão mais profunda da direção de desenvolvimento da TIMI!
+
+frances, [2026.12.21 10:11]
+👏👏
+
+Anibel, [2026.12.21 10:11]
+A TIMI é realmente fantástica dois membros da minha equipa juntaram-se à minha equipa precisamente por terem visto a TIMI na televisão 👏👏
+
+miss, [2026.12.21 10:12]
+Bom dia gostaria de perguntar quando é que vou receber o meu levantamento de quinta-feira
+
+TIMI Administrator, [2026.12.21 10:12]
+📚 Centro de Tutoriais Online TIMI
+
+Para ajudar todos a familiarizar-se rapidamente com a TIMI, a empresa preparou tutoriais completos que cobrem registo, BonChat, equipamentos, pontos, sistema de agentes e levantamentos.
+
+🔗 Link dos tutoriais: https://academia-timi.netlify.app/
+
+Estudem por iniciativa própria, comuniquem sempre que tiverem dúvidas, familiarizem-se com a operação e cresçam juntos! 🤝
+
+Luisa, [2026.12.21 10:13]
+ola bom dia
+
+Silva, [2026.12.21 10:13]
+bom dia
+
+Gustavo, [2026.12.21 10:13]
+bom dia
+
+Silva, [2026.12.21 10:13]
+bom natal
+
+Fátima Pires, [2026.12.21 10:14]
+Não te preocupes se o teu levantamento é de quarta-feira vais recebê-lo hoje à noite depois das 22 horas
+
+Fátima Pires, [2026.12.21 10:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8b15678c355c694dd83d14962be4bc40b76f7e62ee26fde8b08ba255a39a0c0.png)
+[Contexto 2](../../assets/originals/3d2b1310b73e4175abca924e0ce54d888349b3a8595d37d7e7a4261d794e18a3.png)
+[Contexto 3](../../assets/originals/f51a5d9abb5fb3cf7e8031c3dc5a65aa661de5a1658dc1d367861bec9b72e7c5.png)
+[Contexto 4](../../assets/originals/8086e3f021a3e94b80b5271f4450e3b5b4e5b14e37b9479c4d2536df75c9eb0a.png)
+[Contexto 5](../../assets/originals/9b259471eba51a5a836fb0e4ef2d87da8d06e8919fb9c619d2f8ab5a2ec2cd4f.png)
+[Contexto 6](../../assets/originals/6efc6711268de4b31837d451c325d88c597c3f93f7220cd44461ca46e2a7cad9.png)
+[Contexto 7](../../assets/originals/b8822db28663e11c61853233bd24170ef8ace4f5fc9b027df18e946cecd5b2fb.png)
+[Contexto 8](../../assets/originals/7082e606b30f122dd0aaae20d6f41167d9f4721d3c5d823dbe5aff94fa53fa52.png)
+
+## Bloco 395
+
+[Imagem de contexto](../../assets/originals/2f71ec4f1b41455a523b972a1d4da104c606167ba8e2d47afe44e43a89de23d3.png)
+
+```text
+TIMI, [2026.12.20 22:44]
+[ Vídeo ]
+
+TIMI, [2026.12.20 22:44]
+👏👏👏O membro da equipa do gestor Theodore organizou no Brasil uma atividade presencial de equipa com mais de 100 pessoas;
+
+esperamos que mais parceiros organizem ativamente atividades presenciais, para que a equipa cresça através do intercâmbio e alcance continuamente novos progressos na ação!
+
+TIMI, [2026.12.20 22:44]
+[ Vídeo ]
+
+TIMI, [2026.12.20 22:44]
+🎊 Parabéns à Mónica pela promoção a Elite SS!
+
+💰 Conseguiste com sucesso uma recompensa de formação de equipa de elite de 1000 USDT!
+
+TIMI, [2026.12.20 22:45]
+[ Vídeo ]
+
+TIMI, [2026.12.20 22:45]
+👏👏👏 O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+TIMI, [2026.12.20 22:46]
+[ Vídeo ]
+
+TIMI, [2026.12.20 22:46]
+🔥🔥🔥 O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+TIMI, [2026.12.21 00:02]
+[ Foto ]
+
+TIMI, [2026.12.21 00:02]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Fátima Pires, [2026.12.21 10:07]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7082e606b30f122dd0aaae20d6f41167d9f4721d3c5d823dbe5aff94fa53fa52.png)
+[Contexto 2](../../assets/originals/2759de5740a72475747177a0893de2d8f6b5285bd3bf4d9e8c33f011ff840c26.png)
+[Contexto 3](../../assets/originals/dfc03869d6206aab6d24bcdf733dca421b5060cf08ac9e15bc9bbcb76aeeea7c.png)
+[Contexto 4](../../assets/originals/d2f0c89f90eb059ecb525c274d1a890b1f2353dc4074aa9a1e7a5e0ca99376e8.png)
+[Contexto 5](../../assets/originals/7cc0ded07b917d95a03d3cdd43982a0bef5cdb57b0e66adc6f7f47684cb747b3.png)
+[Contexto 6](../../assets/originals/ca0e0249e8734dfa134ae5fd38a20f3264f1f169028020db6e136b73f6bc036a.png)
+[Contexto 7](../../assets/originals/c63f7a6b2614298bc5b9f85779131d1a9e51b046cfd83d4958da773bc4010385.png)
+[Contexto 8](../../assets/originals/2f71ec4f1b41455a523b972a1d4da104c606167ba8e2d47afe44e43a89de23d3.png)
+
