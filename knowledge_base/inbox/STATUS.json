@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T00:52:15.019782",
+  "at": "2026-12-22T00:58:30.016065",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-21",
@@ -124,14 +124,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 26,
-    "native_copy_seconds": 65.28,
+    "native_copy_calls": 0,
+    "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 1480.016,
-    "native_batch_elapsed_seconds": 736.565,
-    "native_batch_views": 175,
-    "native_batch_messages": 336
+    "elapsed_seconds": 67.157
   },
   "purpose": null,
   "scope_id": null,
@@ -2264,6 +2261,5 @@
       "frames": 117,
       "captured_at": "2026-12-21T22:44:54.209250"
     }
-  ],
-  "latest_native_commit": "ba3f41dbd02be7db52e551f2586c43991182cb18"
+  ]
 }
