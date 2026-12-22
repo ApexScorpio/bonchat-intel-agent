@@ -6092,3 +6092,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cf1906e3e8dbf08beb6f57fe31537c6119d918dd6732bebaabc2b07bbf8c37a8.png)
 [Contexto 8](../../assets/originals/73b3593256c315e36c54a4954379a777adbee251f75462dc05cc76c630e95d0a.png)
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/e36affb7b0b7d778870fd39e044fa3ff2ed362593eb8e3295e2edfc8adb8e0c0.png)
+
+```text
+Rodrigues, [2026.12.21 18:15]
+[ Foto ]
+
+Rodrigues, [2026.12.21 18:16]
+Salário recebido, muito obrigada Alexey e Timi
+
+sampaio, [2026.12.21 18:19]
+[ Foto ]
+
+Davi, [2026.12.21 18:20]
+[ Foto ]
+
+sampaio, [2026.12.21 18:20]
+[ Foto ]
+
+Davi, [2026.12.21 18:20]
+obrigado Theodore
+
+castanheira, [2026.12.21 18:21]
+[ Foto ]
+
+Jean Farias, [2026.12.21 18:23]
+[ Foto ]
+
+Jean Farias, [2026.12.21 18:23]
+Obrigado James pelos salário de agente. Obrigado TIMI.
+
+KMBS, [2026.12.21 18:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/73b3593256c315e36c54a4954379a777adbee251f75462dc05cc76c630e95d0a.png)
+[Contexto 2](../../assets/originals/819020231d48d2c577d5ec136e3fdd36eeb33301cb0345fbdeb5c3b5fc1ff821.png)
+[Contexto 3](../../assets/originals/2e5eead3325932c6884f244df5e5d8608d617aa6c33624bef0d42e336e3b91d5.png)
+[Contexto 4](../../assets/originals/658b273c0ff03e27cfd26cb289d4418c3ed135aeb8b4f06e200a3f1b4f5e007c.png)
+[Contexto 5](../../assets/originals/8eabce1e7efbb4f9fab33e282b9dcdd5c22e3e719ce993be8be85d640af05375.png)
+[Contexto 6](../../assets/originals/39a24b239b44065c652086c079c6a48f6a148bf3ef635383ec86478f8e290850.png)
+[Contexto 7](../../assets/originals/c6547d2a4a505db72001668bcbc0ba771e54f843a078b454807815aa8dca04ad.png)
+[Contexto 8](../../assets/originals/e36affb7b0b7d778870fd39e044fa3ff2ed362593eb8e3295e2edfc8adb8e0c0.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/b42ccf2cbde08c7e128a2ead44f465f3ef536597dcbef8a1835a85d2b13a3194.png)
+
+```text
+sampaio, [2026.12.21 18:06]
+[ Foto ]
+
+Tania Martins, [2026.12.21 18:10]
+[ Foto ]
+
+Tania Martins, [2026.12.21 18:10]
+salário de Agente recebido 😀😀😀 obrigada Theodore
+
+Lopes, [2026.12.21 18:12]
+[ Foto ]
+
+Lopes, [2026.12.21 18:12]
+salário recebido, obrigado lider
+
+RBP, [2026.12.21 18:14]
+[ Foto ]
+
+RBP, [2026.12.21 18:14]
+Salário Recebido. Obrigada chefe 🫡
+
+Rodrigues, [2026.12.21 18:15]
+[ Foto ]
+
+Rodrigues, [2026.12.21 18:16]
+Salário recebido, muito obrigada Alexey e Timi
+
+sampaio, [2026.12.21 18:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e36affb7b0b7d778870fd39e044fa3ff2ed362593eb8e3295e2edfc8adb8e0c0.png)
+[Contexto 2](../../assets/originals/b9f0bf6703ec5dee78e799b7390fc044aba4988014594b920e061ced100287f4.png)
+[Contexto 3](../../assets/originals/21ea4f01cc1ffe456917b31d0cbbbf4c8373d64eadafa39747f9e4efed9913bc.png)
+[Contexto 4](../../assets/originals/ec87b9d3985a9a11da9707721f5694fc5eb6ca26f2d86a30cf8c988a03c382d3.png)
+[Contexto 5](../../assets/originals/249f777f9ed9653585c370f5448e37eb9b32bbebabda1347dbca0a25ae3f1501.png)
+[Contexto 6](../../assets/originals/ad768fe70e8e3f8c954770426755aedaa4f11748a797ab8916182576397988a9.png)
+[Contexto 7](../../assets/originals/7860e7e31dfabaee2082994780bb640038fa733e10db4cc155594b65620eca26.png)
+[Contexto 8](../../assets/originals/667e5d45afe12e88124cf9c954a6d99acca96ac5c1c52405a019311a235cf6b1.png)
+[Contexto 9](../../assets/originals/b42ccf2cbde08c7e128a2ead44f465f3ef536597dcbef8a1835a85d2b13a3194.png)
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/7b948614705b70b5105e57a17e1101509c6dc250449652dac9f5706fccdae41c.png)
+
+```text
+Antonieta, [2026.12.21 18:01]
+[ Foto ]
+
+OLIM, [2026.12.21 18:01]
+[ Foto ]
+
+OLIM, [2026.12.21 18:02]
+primeiro salário  de agente Nivel1
+
+Quintino, [2026.12.21 18:03]
+[ Foto ]
+
+Quintino, [2026.12.21 18:03]
+Salario recebido. Obrigado James.
+
+sampaio, [2026.12.21 18:04]
+[ Foto ]
+
+sampaio, [2026.12.21 18:06]
+[ Foto ]
+
+Tania Martins, [2026.12.21 18:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b42ccf2cbde08c7e128a2ead44f465f3ef536597dcbef8a1835a85d2b13a3194.png)
+[Contexto 2](../../assets/originals/d171e80c2bdc651efa01233e848c1a52aa963d184569f52acd50b55dc8d69a4a.png)
+[Contexto 3](../../assets/originals/f7b961f68dbabf48e5eb2528453965fc86af9c816cdcf6acec789ff43c4e4aa2.png)
+[Contexto 4](../../assets/originals/f3aca40ddc8b9fa5fbb9a7aa453f35d379fb0abffc387880d3a144d3156d79b8.png)
+[Contexto 5](../../assets/originals/87db99bfdf15c5ead9ecdb07976ab961b20602e0ffdf266707145f0347594c56.png)
+[Contexto 6](../../assets/originals/ff22bed8059ff0541b7f37531732fd9a7399e9477c11edf239b9a96b52166293.png)
+[Contexto 7](../../assets/originals/3ad1e01c015b295bda792a1ff58d86ef047c880836be06d5788688a155848692.png)
+[Contexto 8](../../assets/originals/7b948614705b70b5105e57a17e1101509c6dc250449652dac9f5706fccdae41c.png)
+
