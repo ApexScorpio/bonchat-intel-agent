@@ -978,3 +978,181 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7267312ad84867bd84b1a7c16a1cae8ac90fb38cf18db0337761c5460c534365.png)
 [Contexto 8](../../assets/originals/357c70c2ce157d19a325597c43fbe0ad68213d98325f0101e075a65b8089492c.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/48f796ea6cbc3a30344b74fcc2a3dd15af950768d366dcd4c2e4ceb57bfc01b3.png)
+
+```text
+Isis, [2026.12.21 20:47]
+[ Foto ]
+
+Elsa, [2026.12.21 20:47]
+parabéns
+
+Beto, [2026.12.21 20:47]
+parabéns pra todos
+
+Pedro Barbosa, [2026.12.21 20:47]
+O número por agente muda sempre ou é sempre o mesmo ? Tinha o 337 e nessa lista já não é esse o meu número
+
+Gicu, [2026.12.21 20:47]
+[ Foto ]
+
+Sérgio, [2026.12.21 20:47]
+Parabéns a todos ganhadores👏👏
+
+saulo, [2026.12.21 20:47]
+parabens para todos vcs
+
+Liliana, [2026.12.21 20:47]
+obrigada
+
+Isis, [2026.12.21 20:47]
+[ Foto ]
+
+Mendes, [2026.12.21 20:47]
+Parabéns aos vencedores 🎉🎉🎉
+
+luis dias, [2026.12.21 20:47]
+Parabéns
+
+Jerónimo, [2026.12.21 20:47]
+muitos parabéns a todos
+
+Analealuz, [2026.12.21 20:48]
+ontem eu fui promovida a Agente nível 3 a minha equipe primovel 1 agente nível 2 ,1 agente junior e 2 nível 1
+
+Lillian, [2026.12.21 20:48]
+O 39 ganhou a recompensa. Fantástico! 😊😊
+
+sandra, [2026.12.21 20:48]
+Sou 370
+
+Marisa Ferreira, [2026.12.21 20:48]
+parabens aos vencedores
+
+Tiago.L, [2026.12.21 20:48]
+[ Foto ]
+
+Alexandre, [2026.12.21 20:48]
+uauuuuu
+
+Sónia Santos, [2026.12.21 20:48]
+sou 870.. nao ganhei nada
+
+TIMI-Jonathan, [2026.12.21 20:48]
+Quem não ganhou não deve desanimar — esperemos que a sorte recaia sobre ti na próxima vez!
+
+Ajuda mais alguns membros da equipa a serem promovidos, para conseguires mais números de sorteio e aumentares a tua probabilidade de ganhar!
+
+Noleto, [2026.12.21 20:48]
+Obg
+
+Yolanda, [2026.12.21 20:48]
+parabéns a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a358b00e3b61ae1f18003cbe8a6b328871d81d7d1c8c1aa74b6a38e7a4913610.png)
+[Contexto 2](../../assets/originals/0237e8cccd5c3525dc893753505e2cf34efe075b5e4d235e5fce91033ee5b505.png)
+[Contexto 3](../../assets/originals/5841f6a6d9c503a99f1bca5a3b131a9768b7d51553c68017b0b1fcc1f6620ff2.png)
+[Contexto 4](../../assets/originals/6e907f2044b400b3e331b32ce2a0a7e065c33f11119a88ff0848ee666dca1bda.png)
+[Contexto 5](../../assets/originals/84bfe20d1d7fcd7cd1bfea03ac955bed6439cd7f20e59b5f24a065dd013ce745.png)
+[Contexto 6](../../assets/originals/03df177205b41dccc4d07c6d6ccc255f86eadb985f4b06d3cf5ff6aa13cf6604.png)
+[Contexto 7](../../assets/originals/adaf1427ccbf4a33d636dea870a2667917e694aa3c0948121eba745eabfd8013.png)
+[Contexto 8](../../assets/originals/48f796ea6cbc3a30344b74fcc2a3dd15af950768d366dcd4c2e4ceb57bfc01b3.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/23d12f1cfe9034e3a4690bbb79a940d743ce391237487fac25b4b012fe0d5a84.png)
+
+```text
+Ilto, [2026.12.21 20:46]
+[ Foto ]
+
+Andreia Christiane, [2026.12.21 20:46]
+oi
+
+Liliana_Leal 🥰❤️, [2026.12.21 20:46]
+parabens a todos
+
+Jose Antonio, [2026.12.21 20:46]
+Dessa vez sem leite pra mim
+
+Ilto, [2026.12.21 20:46]
+Parabéns ao vencedores
+
+Manuel, [2026.12.21 20:46]
+parabéns aos ganhadores
+
+Alis, [2026.12.21 20:46]
+Parabéns aos vencedores 👌👌👌
+
+TIMI-Jonathan, [2026.12.21 20:46]
+🎉 Vamos todos dar os parabéns a todos os premiados desta noite!
+
+Perseverança, [2026.12.21 20:46]
+parabéns para os vencedores
+
+Victor, [2026.12.21 20:46]
+Wawww o meu número saiu 🙈😍
+
+melo, [2026.12.21 20:47]
+parabéns aos vencedores
+
+Veronica, [2026.12.21 20:47]
+Parabéns aos vencedores
+
+sirlene, [2026.12.21 20:47]
+parabéns a todos os ganhadores
+
+melo, [2026.12.21 20:47]
+🎉🎉🎉
+
+Junior Almeida, [2026.12.21 20:47]
+Parabéns a todos! Quem não ganhou igual eu, que possamos ganhar mais números até dia 01 🔥🔥🔥
+
+RBP, [2026.12.21 20:47]
+Parabéns a todos
+
+Regina, [2026.12.21 20:47]
+parabéns aos vencedores
+
+Dayellen, [2026.12.21 20:47]
+Parabéns a todos!
+
+Anibel, [2026.12.21 20:47]
+Obrigado TIMI eu sou o 552
+
+RBP, [2026.12.21 20:47]
+💪💪🎉💪🎉💪🎉🎉
+
+Marcia, [2026.12.21 20:47]
+Parabéns a todos ganhadores👏👏👏
+
+Isis, [2026.12.21 20:47]
+[ Foto ]
+
+Elsa, [2026.12.21 20:47]
+parabéns
+
+Beto, [2026.12.21 20:47]
+parabéns pra todos
+
+Pedro Barbosa, [2026.12.21 20:47]
+O número por agente muda sempre ou é sempre o mesmo ? Tinha o 337 e nessa lista já não é esse o meu número
+
+Gicu, [2026.12.21 20:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48f796ea6cbc3a30344b74fcc2a3dd15af950768d366dcd4c2e4ceb57bfc01b3.png)
+[Contexto 2](../../assets/originals/0b130203750dcec54aa1486d0831391846bdd739aeeaab51ce432bd5dd2833b5.png)
+[Contexto 3](../../assets/originals/1ea460614459a906719d8ec3e731fce8b143d12ba69bf6bcbf80db72cc5e22d2.png)
+[Contexto 4](../../assets/originals/63397cfb0205e64f9f65fb6f0a77dbb334d57a9642dfb524c258eeb8ccc8347f.png)
+[Contexto 5](../../assets/originals/64d8ace41d7d943db806e7003cf2e2d359711b629047c433c1ecb79a7ebac3e3.png)
+[Contexto 6](../../assets/originals/dbe595e14cf2f50c586bec95eaf7e8fd1e8482e9e9aa1635d197dda028b23856.png)
+[Contexto 7](../../assets/originals/ee70ed9775038c75177030dc6524f19c6b534a745833e921d676a56fb3ba72b1.png)
+[Contexto 8](../../assets/originals/23d12f1cfe9034e3a4690bbb79a940d743ce391237487fac25b4b012fe0d5a84.png)
+
