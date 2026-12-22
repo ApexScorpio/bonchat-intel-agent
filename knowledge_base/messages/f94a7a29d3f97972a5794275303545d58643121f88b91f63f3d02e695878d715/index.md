@@ -2503,3 +2503,311 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/35761c32f67d487f71d8075abcab7b83414bea74841c1685da38020ad67821b1.png)
 [Contexto 8](../../assets/originals/8d1832c8322eb98ab7bb6a4d6791e4f042591728b1a783938c86393d8d9704eb.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/df5890f73e26d009636bafbfb65601a93571a93e79bc58571971ac2fb59bddf5.png)
+
+```text
+castanheira, [2026.12.21 20:32]
+obrigado
+
+Maria Esteves, [2026.12.21 20:32]
+Obrigado pela informação
+
+Regina, [2026.12.21 20:32]
+obrigada
+
+carlos, [2026.12.21 20:32]
+Obrigado
+
+Mary B., [2026.12.21 20:32]
+Obrigado pela reunião
+
+Alis, [2026.12.21 20:32]
+obrigada
+
+Leandro, [2026.12.21 20:32]
+Obrigado
+
+jociel soares, [2026.12.21 20:32]
+obrigado pela reunião  jhonatan
+
+Daisy, [2026.12.21 20:32]
+parabéns aos sorteados
+
+António Gomes, [2026.12.21 20:32]
+Obrigado
+
+Thais Henrique, [2026.12.21 20:32]
+Obrigada pela reunião
+
+Hugo Valério Assistente, [2026.12.21 20:32]
+Obrigado Jonathan pela reunião
+
+Any_123, [2026.12.21 20:32]
+Obrigada
+
+Infante, [2026.12.21 20:32]
+Obrigado, excelente reunião.
+
+Ekira, [2026.12.21 20:32]
+Obrigada
+
+Luísa, [2026.12.21 20:32]
+Obrigada
+
+António Gomes, [2026.12.21 20:32]
+❤️
+
+Hernâni, [2026.12.21 20:32]
+Obrigado!!
+
+Diana Pereira, [2026.12.21 20:32]
+Obrigadaa pela reuniao
+
+Silva, [2026.12.21 20:32]
+Obrigado
+
+Ferr.:, [2026.12.21 20:32]
+Obrigado
+
+Emilia Verão, [2026.12.21 20:32]
+Boa sorte para os participantes
+
+Albertino Costa, [2026.12.21 20:32]
+Muito obrigado ao nosso diretor Geral Jonathan,a reunião foi excelente para o nosso entendimento.
+
+Mónica Pinheiro, [2026.12.21 20:32]
+obrigado
+
+Gonçalo, [2026.12.21 20:32]
+obrigado
+
+Luciene, [2026.12.21 20:32]
+parabéns
+
+MG, [2026.12.21 20:32]
+obrigado
+
+Maria Esteves, [2026.12.21 20:32]
+Parabéns ao Teodoro
+
+Diogo Castanheira, [2026.12.21 20:32]
+espetáculo...
+
+Agnalda, [2026.12.21 20:32]
+Boa sorte a todos
+
+Geny, [2026.12.21 20:32]
+Obrigada
+
+Nicoly, [2026.12.21 20:32]
+excelente reunião
+
+Maria, [2026.12.21 20:32]
+obrigado
+
+Jania Ludimila, [2026.12.21 20:32]
+👏🏼👏🏼
+
+Yolanda, [2026.12.21 20:32]
+até o fim do mês eu quero ser agente número 1
+
+Galyna, [2026.12.21 20:32]
+Obrigada Jonathan pela reunião❤️
+
+Rodrigo Carvalho, [2026.12.21 20:32]
+Muito obrigado pela Reunião
+
+Silva, [2026.12.21 20:32]
+Obrigada
+
+Manuel Amândio, [2026.12.21 20:32]
+Excelente reunião
+
+Mendes, [2026.12.21 20:32]
+muito obrigado
+
+Lopes, [2026.12.21 20:32]
+Obrigada
+
+Nicoly, [2026.12.21 20:32]
+muito feliz em participar
+
+cavalcante, [2026.12.21 20:32]
+Obrigada
+
+heliodoro, [2026.12.21 20:32]
+Obrigado pela reunião
+
+Jose, [2026.12.21 20:32]
+muito obrigado pela reunião 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d1832c8322eb98ab7bb6a4d6791e4f042591728b1a783938c86393d8d9704eb.png)
+[Contexto 2](../../assets/originals/b8d44ee9eed704ac0e080a241024fbba6de948dc71574ff1b7961556a12fe940.png)
+[Contexto 3](../../assets/originals/f2a9efc96df6d0573bf5427445c87e87aa0e4e4ce3937fdb1e4625c83d4d048b.png)
+[Contexto 4](../../assets/originals/3e80f86ed251887bbe5e05254311d3168658a353a4da02182e30047fba66c5f8.png)
+[Contexto 5](../../assets/originals/8ef8cb44104a689754cc09f722bb11d5f0bc877662936b40317825b7eb106795.png)
+[Contexto 6](../../assets/originals/b9f86b174660922a0d544bfb6375f97226486f4ea5acdbe67e016339291131c3.png)
+[Contexto 7](../../assets/originals/1116c08f2a28a4934bbfaa9f29c0f51f03bc8774c5c52ccfdfee234498682ab3.png)
+[Contexto 8](../../assets/originals/df5890f73e26d009636bafbfb65601a93571a93e79bc58571971ac2fb59bddf5.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/e3cdcffbb5fc7191b7e683893731303b58032342ace19d41311fb51715105be4.png)
+
+```text
+Santos, [2026.12.21 20:31]
+Obrigado
+
+Arnaud, [2026.12.21 20:31]
+Obrigado
+
+Cris, [2026.12.21 20:31]
+Obrigada igualmente
+
+Beatriz, [2026.12.21 20:31]
+Obrigada
+
+Sr Sousa, [2026.12.21 20:31]
+Obrigado Diretor Jonathan 🫰💪
+
+Silva, [2026.12.21 20:31]
+obrigado
+
+sirlene, [2026.12.21 20:31]
+obrigado
+
+alexandre, [2026.12.21 20:31]
+Obrigado
+
+Paula, [2026.12.21 20:31]
+obrigada
+
+Vânia, [2026.12.21 20:31]
+Obrigada
+
+Jsilva, [2026.12.21 20:31]
+obrigado
+
+Susana leal Assistente, [2026.12.21 20:31]
+obrigada pela reunião
+
+Julio, [2026.12.21 20:31]
+obrigado pela brilhante reunião
+
+Alberto, [2026.12.21 20:31]
+boa
+
+Rozelia, [2026.12.21 20:31]
+obrigado
+
+RBP, [2026.12.21 20:31]
+Obrigada Diretor....
+
+Ferr.:, [2026.12.21 20:31]
+Boa note
+
+Svitlana, [2026.12.21 20:31]
+Obrigada
+
+Bruna Mendes, [2026.12.21 20:31]
+Obrigado
+
+FabioPires, [2026.12.21 20:31]
+Obrigado agora vamos aos prémios 😃
+
+RRego, [2026.12.21 20:31]
+muito obrigado
+
+dudu, [2026.12.21 20:31]
+obrigado
+
+Beatriz Jesus, [2026.12.21 20:31]
+obrigadaaa
+
+Ferr.:, [2026.12.21 20:31]
+Obrigado
+
+maria quintinhas, [2026.12.21 20:32]
+boa reunião
+
+Manuel, [2026.12.21 20:32]
+obrigado 👍
+
+Leandro, [2026.12.21 20:32]
+brigado
+
+Rosamila, [2026.12.21 20:32]
+obrigada
+
+Rodrigues, [2026.12.21 20:32]
+Obrigada
+
+António, [2026.12.21 20:32]
+🎅👍👍
+
+sara, [2026.12.21 20:32]
+Obrigada 🚀
+
+Paula Silva, [2026.12.21 20:32]
+obrigado
+
+Fernandes, [2026.12.21 20:32]
+obrigado 👏
+
+Alex, [2026.12.21 20:32]
+Obrigado
+
+Rhayssa, [2026.12.21 20:32]
+Obrigada
+
+Fábio, [2026.12.21 20:32]
+obrigado
+
+castanheira, [2026.12.21 20:32]
+obrigado
+
+Maria Esteves, [2026.12.21 20:32]
+Obrigado pela informação
+
+Regina, [2026.12.21 20:32]
+obrigada
+
+carlos, [2026.12.21 20:32]
+Obrigado
+
+Mary B., [2026.12.21 20:32]
+Obrigado pela reunião
+
+Alis, [2026.12.21 20:32]
+obrigada
+
+Leandro, [2026.12.21 20:32]
+Obrigado
+
+jociel soares, [2026.12.21 20:32]
+obrigado pela reunião  jhonatan
+
+Daisy, [2026.12.21 20:32]
+parabéns aos sorteados
+
+António Gomes, [2026.12.21 20:32]
+Obrigado
+
+Thais Henrique, [2026.12.21 20:32]
+Obrigada pela reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df5890f73e26d009636bafbfb65601a93571a93e79bc58571971ac2fb59bddf5.png)
+[Contexto 2](../../assets/originals/557931b8b50d4dd3051a6adf26563dba644a1ee513d5f1c0d7f6771a5d93ad21.png)
+[Contexto 3](../../assets/originals/d98e23f57bf24f8ba09522753d2a915e908696ecc83580105a81881101d2620f.png)
+[Contexto 4](../../assets/originals/3b40eba2aafebb3c907a8c2c41d97637a99ad4c0cf90fcdb0f8cb73271f33882.png)
+[Contexto 5](../../assets/originals/805eb125a969ad6ad43e2fad2210b7b5bbb52cc8a65975b7e3acd6230e118685.png)
+[Contexto 6](../../assets/originals/111ea1ea6e80ca8f6759e26102a6c169d8d2e3cb79bff8a25b5c8eb2892afe0d.png)
+[Contexto 7](../../assets/originals/2e61ba132b94129d1c34696b72954be65f5d1ad394d631a2a1a794dd86387022.png)
+[Contexto 8](../../assets/originals/e3cdcffbb5fc7191b7e683893731303b58032342ace19d41311fb51715105be4.png)
+
