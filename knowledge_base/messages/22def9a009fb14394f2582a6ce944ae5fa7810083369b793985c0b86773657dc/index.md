@@ -4301,3 +4301,114 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/325d279e5a7fcda7de1c40296b6400dfd367fc168fe6a752ddaff92c354b45a2.png)
 [Contexto 8](../../assets/originals/4c3beede3703ccc76ee6d67d5a9ef3d797160e5fa1548a8dcf94ef2bd34c30b4.png)
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/3bfed6dcad381b5f64523628d6e962e416fa22d67eb0494386cc0fc3f4dbdf2e.png)
+
+```text
+Lopes, [2026.12.21 20:11]
+[ Foto ]
+
+Ana pimpão, [2026.12.21 20:11]
+Alexey é o melhor
+
+Snejana, [2026.12.21 20:11]
+[ Foto ]
+
+Liliana, [2026.12.21 20:11]
+[ Arquivo : vft4685339357908812690.jpeg ]
+
+Di@n@ Ferreir@💖, [2026.12.21 20:11]
+a reunião esta a decorrer no grupo agentes elite
+
+Reji🇧🇷🌹, [2026.12.21 20:11]
+[ Foto ]
+
+SousaHugo, [2026.12.21 20:11]
+boas
+
+Lopes, [2026.12.21 20:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c3beede3703ccc76ee6d67d5a9ef3d797160e5fa1548a8dcf94ef2bd34c30b4.png)
+[Contexto 2](../../assets/originals/436b12f0b93b5ec31c50f83a188cc2ac06cc6a140d492f4cb0da7f0f32603a87.png)
+[Contexto 3](../../assets/originals/6c24d84bb8006490e95fec0ea0b5b2e7ac1e5e84027ce682c50dfbf01c6d11bf.png)
+[Contexto 4](../../assets/originals/6be53ce2d292338a69cc950ca2a6b27e8d1127cf26d25335bf825d6dc1cc69b6.png)
+[Contexto 5](../../assets/originals/7930b8e7a5ea34b41e5f697ca60927637fbe55042608e8ece70ce4ec511059b1.png)
+[Contexto 6](../../assets/originals/6699b4b6a3e2fb35422af117b68f67d2e418e623e3712135ea117db11b0687ab.png)
+[Contexto 7](../../assets/originals/e463f6b839a4c982d335738cadcdc4f7f53cb4b6bd290763bba4657698eaffc3.png)
+[Contexto 8](../../assets/originals/3bfed6dcad381b5f64523628d6e962e416fa22d67eb0494386cc0fc3f4dbdf2e.png)
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/dfd9e8f7318631998b60d7bed34cd343452caec4233e02ae0841126f8e1073c8.png)
+
+```text
+Meire, [2026.12.21 20:10]
+[ Foto ]
+
+Lopes, [2026.12.21 20:10]
+[ Foto ]
+
+Yolanda, [2026.12.21 20:10]
+[ Foto ]
+
+Lopes, [2026.12.21 20:11]
+[ Foto ]
+
+Ana pimpão, [2026.12.21 20:11]
+Alexey é o melhor
+
+Snejana, [2026.12.21 20:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/228e197e3b0f62747029e49da7941aaf9ab780f6c0eb5dd17d319e110199cd5b.png)
+[Contexto 2](../../assets/originals/657cf430158146e498838fc49ab6dfcbed68bd5542f945de0945408cef7d58fe.png)
+[Contexto 3](../../assets/originals/65951afc8ee099ca82cc753dfaa3647767fd6a1fd9b0b116b4da8e9a10a08e8b.png)
+[Contexto 4](../../assets/originals/6cd01b58c0a3132171cf94899fc1b0a7b2c29758e1efd9b5ea1ae0f8b6d5cdf3.png)
+[Contexto 5](../../assets/originals/959f4ce897d18ab3f1ac767938edc1fcc9a47bd6010a48e888b387fac088e055.png)
+[Contexto 6](../../assets/originals/b527082a44bfef5f02d7176f44eeb6b6946f3da49b16cfccaf6776db718023fd.png)
+[Contexto 7](../../assets/originals/cfe79f95382d36021df3d266d244591a2967a5e6cd37a58ecbed7639c729aec1.png)
+[Contexto 8](../../assets/originals/dfd9e8f7318631998b60d7bed34cd343452caec4233e02ae0841126f8e1073c8.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/e2c8d89ea9aa5c567573ceb2ee2d165af1d9dfa0790f4d844e7cb5048931163a.png)
+
+```text
+Rodrigo Carvalho, [2026.12.21 20:10]
+[ Foto ]
+
+fil4u, [2026.12.21 20:10]
+[ Foto ]
+
+Henriques, [2026.12.21 20:10]
+boa noite
+
+Neves, [2026.12.21 20:10]
+[ Foto ]
+
+Jose, [2026.12.21 20:10]
+Alexey e o melhor
+
+Meire, [2026.12.21 20:10]
+[ Foto ]
+
+Lopes, [2026.12.21 20:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/86fb4772f8b74367f7e5e74fd23121a5cf8c25111102bb188d76ed51c1b61afa.png)
+[Contexto 2](../../assets/originals/55b769fa8ef496fd0b5acdff1ac41f915a63be45a83d0e1865e844a42ee8f32f.png)
+[Contexto 3](../../assets/originals/dbd95a85fe9048e95c75cfb5d9aaca0098ad7df73bd677faf549bf0610bc4264.png)
+[Contexto 4](../../assets/originals/3260c0eb24f6e1bdd9eb73fce7b8dc544ca029b3e3bf3c2da2d38e5676a7ae3d.png)
+[Contexto 5](../../assets/originals/713df9555e2234875c916d3d98efea2b59aac30b62fb8c0c77afde9120c5818d.png)
+[Contexto 6](../../assets/originals/02477f1cf11614eb0f9e9d52f41c240bb14946506165c7154494a7ed4a9e9980.png)
+[Contexto 7](../../assets/originals/154a42a8ef6b2b97cbfe4a2d978923e86fb44edb27e42a44fb6e6d22a9421524.png)
+[Contexto 8](../../assets/originals/e2c8d89ea9aa5c567573ceb2ee2d165af1d9dfa0790f4d844e7cb5048931163a.png)
+
