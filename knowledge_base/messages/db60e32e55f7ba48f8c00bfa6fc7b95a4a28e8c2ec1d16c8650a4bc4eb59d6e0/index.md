@@ -10373,3 +10373,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/79eda6bad98c0a72d8fff8709ef8b8e78f37f32f9a7ba6de5a68a47a65e085c5.png)
 [Contexto 8](../../assets/originals/3bd36d93e51db9c2360b68f9cda9e9d9428f7850886e2a476febd76ef11c48e6.png)
 
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/f6ebff6305a6345de979a6a26fb605d9002473d7c4b078b39fc6ad691da909a3.png)
+
+```text
+TIMI--NO.08, [2026.12.21 18:53]
+🎉🎉🎉Através da comunicação presencial e da partilha de experiências, ajudar os membros da equipa a esclarecer dúvidas, melhorar capacidades e definir claramente a direção de desenvolvimento, reforçando ao mesmo tempo a coesão e a confiança da equipa.
+
+Esperamos que mais parceiros organizem ativamente reuniões presenciais e ajudem os membros da equipa com a sua própria experiência, para que a equipa cresça na comunicação e alcance melhores resultados na ação! 🚀
+
+Sidnei Magalhães, [2026.12.21 18:54]
+boa tarde a todos.
+
+Sérgio, [2026.12.21 18:55]
+[ Foto ]
+
+nunes, [2026.12.21 18:56]
+isso é o melhor que existe
+
+Marisa, [2026.12.21 18:56]
+olá
+
+Jerónimo, [2026.12.21 18:56]
+Olá
+
+nunes, [2026.12.21 18:56]
+[ Foto ]
+
+Fernando, [2026.12.21 18:57]
+[ Foto ]
+
+Sergio Santos, [2026.12.21 18:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3bd36d93e51db9c2360b68f9cda9e9d9428f7850886e2a476febd76ef11c48e6.png)
+[Contexto 2](../../assets/originals/f45b816ddf9e23bafaa4d66febd1c834bca32457dc9bb775e8d7ab7e3f919a1d.png)
+[Contexto 3](../../assets/originals/9b041d6d56d9380f66ba14745837e325b753cb8fcb29816e59741d5278d85cf3.png)
+[Contexto 4](../../assets/originals/6147c0a47b3d67c22d3ed93c845dc2d75945c8bc53dadbfb8c4690458c62771d.png)
+[Contexto 5](../../assets/originals/d627d4a8259c7930d173b91afce87aa1361380b0c82a73f779e93bc58b9e0c9f.png)
+[Contexto 6](../../assets/originals/05c5b357fd12778fdc19ddb23b2b212e253fc31e82318256e2f51ff46947bb0f.png)
+[Contexto 7](../../assets/originals/eaa9b084472d032f4a855f98adeef0454b609ffea1365beda8c0a08932148601.png)
+[Contexto 8](../../assets/originals/f6ebff6305a6345de979a6a26fb605d9002473d7c4b078b39fc6ad691da909a3.png)
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/f2ecc6bba4eb898191624ab79c9fdb209ddde127a28b009027dce0b28e5f3fc5.png)
+
+```text
+Paulo Vitor, [2026.12.21 18:50]
+[ Foto ]
+
+Paulo Vitor, [2026.12.21 18:50]
+[ Foto ]
+
+Paulo Vitor, [2026.12.21 18:50]
+[ Foto ]
+
+Paulo Vitor, [2026.12.21 18:50]
+Obrigado Gestor James Vick pelo Jantar de Boas Vindas aos novos colaboradores da TIMI que ingressaram em minha equipe e pela oportunidade de apresentar a TIMI
+
+Joaodelrei, [2026.12.21 18:50]
+boa noite
+
+Cristina, [2026.12.21 18:51]
+presente 🫶
+
+iza emidio, [2026.12.21 18:51]
+boa noite
+
+TIMI--NO.08, [2026.12.21 18:53]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 18:53]
+🎉🎉🎉Através da comunicação presencial e da partilha de experiências, ajudar os membros da equipa a esclarecer dúvidas, melhorar capacidades e definir claramente a direção de desenvolvimento, reforçando ao mesmo tempo a coesão e a confiança da equipa.
+
+Esperamos que mais parceiros organizem ativamente reuniões presenciais e ajudem os membros da equipa com a sua própria experiência, para que a equipa cresça na comunicação e alcance melhores resultados na ação! 🚀
+
+Sidnei Magalhães, [2026.12.21 18:54]
+boa tarde a todos.
+
+Sérgio, [2026.12.21 18:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b9241d124711d6485a3d270e5b17e22219693010b7adde41992ebdd542cf4673.png)
+[Contexto 2](../../assets/originals/ec2101ad14a8554d435b57bb3bf470ac13a1f0382417deab5bda9281711669dc.png)
+[Contexto 3](../../assets/originals/2ca87615bd0d215cede6eeeea4be9eb907f5797269b43410bfa650c02151e84a.png)
+[Contexto 4](../../assets/originals/646dbc8c93d2c1117d716fd2758748f56030aca2e0edc1fb46d08eadff416e27.png)
+[Contexto 5](../../assets/originals/674c0d3e1a0eff174b94d350fa15ef0d9944fcd9609c0424a5c7d7b0f63a3345.png)
+[Contexto 6](../../assets/originals/d774b29f7becea61b3e2c74798d182c38332435795ad9dd66cdfedbbf648bb1e.png)
+[Contexto 7](../../assets/originals/c42912c4135490a3795c75f0c79a6fa2b336df992ac6b6dd78b2a5aed7441c2c.png)
+[Contexto 8](../../assets/originals/f2ecc6bba4eb898191624ab79c9fdb209ddde127a28b009027dce0b28e5f3fc5.png)
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/26887f0aee1f1ae7964b4d2035c0712ccca9d824ef1bad5f6a2ec87f4f300de9.png)
+
+```text
+Suyanne, [2026.12.21 18:48]
+[ Foto ]
+
+Micael, [2026.12.21 18:48]
+[ Foto ]
+
+Neia, [2026.12.21 18:48]
+[ Arquivo : bb603a38-9b8e-406b-9e8d-936.JPG ]
+
+Micael, [2026.12.21 18:48]
+Olá a todos! 👋😊
+Sou o Micael 🎉 Hoje consegui recrutar com sucesso 1 novo membro para a equipa, que foi promovido a agente 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite obtida desta vez: 56
+💵 Bónus de recrutamento de 50%: 28 USDT
+💵 Bónus de gestor: 50 USDT
+
+O meu amigo obteve 3 dias de permissão de utilização T4: 30+30+30=90 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação que me deram 🙏❤️
+
+Sandoval.meo@gmail.com, [2026.12.21 18:49]
+[ Foto ]
+
+Sandoval.meo@gmail.com, [2026.12.21 18:49]
+obrigado TIMI
+
+Paulo Vitor, [2026.12.21 18:50]
+[ Foto ]
+
+Paulo Vitor, [2026.12.21 18:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f2ecc6bba4eb898191624ab79c9fdb209ddde127a28b009027dce0b28e5f3fc5.png)
+[Contexto 2](../../assets/originals/14ef42109d90b3d4398af2a924a47c54c2fabb467edacfbe7a3ed12fd641d30c.png)
+[Contexto 3](../../assets/originals/e7b795e2b29da7cf33320484c3976de9ad2cae46f5628fce756e7aa466a2a4b3.png)
+[Contexto 4](../../assets/originals/1cd00e07ab4f008337c039f34bdfac2fd31fbb9d620161bbd4c0aed4487ed9d6.png)
+[Contexto 5](../../assets/originals/9b925c8dbee3536329452000b2e267ac0798e5abf3847cb80fb5b1f2cb66ad78.png)
+[Contexto 6](../../assets/originals/e89fc46a7d9e77831907ecc7f955862f21ba2cbae578dda18c57efd33c58f72a.png)
+[Contexto 7](../../assets/originals/553d24cde74b0f6011dce4ea02d0a61e6d271d69e3310f2531cc1d5d13102625.png)
+[Contexto 8](../../assets/originals/e8dd8ffd02a292249ea3fa7cbb2b34ac88bb274bbf01aeed2b5bd0a17d0578b0.png)
+[Contexto 9](../../assets/originals/26887f0aee1f1ae7964b4d2035c0712ccca9d824ef1bad5f6a2ec87f4f300de9.png)
+
