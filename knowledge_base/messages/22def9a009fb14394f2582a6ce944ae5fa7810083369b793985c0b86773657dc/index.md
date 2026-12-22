@@ -5183,3 +5183,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9dd2aece2701ea093f94b83f834a7ed01ecdac456839d20b192ee136378ea3f0.png)
 [Contexto 8](../../assets/originals/c65370086fe6d9e787c0dde7cd90e7223297629fa7d49fecf9e1873c8683c5e5.png)
 
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/a1d753dbc4ee2c599548b3e32e093a5fbbe775f5a6666961bb62758d823eff29.png)
+
+```text
+Neves, [2026.12.21 20:07]
+[ Foto ]
+
+Mendes, [2026.12.21 20:07]
+[ Foto ]
+
+Luciana Rocha, [2026.12.21 20:07]
+James o melhor de todos!!
+
+Neves, [2026.12.21 20:07]
+[ Foto ]
+
+Albertino Costa, [2026.12.21 20:07]
+Boa noite
+
+Fénix Infinity, [2026.12.21 20:07]
+[ Foto ]
+
+Ruth, [2026.12.21 20:07]
+Alexey melhor gestor do ano
+
+silva, [2026.12.21 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0849a137e9d2dd1218bb8a155a57a0e11c9a415cc92fa0862bf47100b387034b.png)
+[Contexto 2](../../assets/originals/94b684e14d0c242e10951cc85de282500e3dba0a4636c549566b47bfc7b923e9.png)
+[Contexto 3](../../assets/originals/56b1901ec097118b25115fbf746ecb543666214056dcb97b5bbd4e21141d656f.png)
+[Contexto 4](../../assets/originals/f2eb4f5e51018b89b0ee2007308fbe7e23dca764d8034b9e948b524a532d5b27.png)
+[Contexto 5](../../assets/originals/fe6aa4e9634119642cbac1bd94e43db60ec79f6df85fa145f0285ff7b3336935.png)
+[Contexto 6](../../assets/originals/adb79d4562a6ab3bd865ada50ce833fc52ce5ad1f3a92faeea79d2ddc6452302.png)
+[Contexto 7](../../assets/originals/6d159832bb35517b684e753b524a56a9fcfb3d92cdd576a957da69ca96bb6395.png)
+[Contexto 8](../../assets/originals/a1d753dbc4ee2c599548b3e32e093a5fbbe775f5a6666961bb62758d823eff29.png)
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/04d3f78857c6d8926f25813f7f14df1a31eaed77df3298e161dae1676581aa7a.png)
+
+```text
+mariocosta, [2026.12.21 20:07]
+[ Foto ]
+
+Marcos Silva, [2026.12.21 20:07]
+[ Arquivo : IMG-20261221-WA0009.jpg ]
+
+Simoes1974, [2026.12.21 20:07]
+[ Foto ]
+
+Neves, [2026.12.21 20:07]
+[ Foto ]
+
+Neves, [2026.12.21 20:07]
+[ Foto ]
+
+Mendes, [2026.12.21 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e01cf81cdb160eccdaabeaa0167b87991ceba016c12b11a32d3cca693f10b70.png)
+[Contexto 2](../../assets/originals/2371e2b413e2bb236aa2fe6810d3e7cba99da7bc7738cd32ee5dbeab3173082d.png)
+[Contexto 3](../../assets/originals/ae1ac101e688f915e8bb12747f0c116e43b666eb3ab0ccaa367c76a69b52829b.png)
+[Contexto 4](../../assets/originals/2ababbf09d1d994d4f3b076dba4974fa17755434ad9ecd4be3e775177aae13c6.png)
+[Contexto 5](../../assets/originals/7af089935c0c9c38cb982c41f25e087f6f93fff7bd23a34db6800ce150fecd47.png)
+[Contexto 6](../../assets/originals/f1650aeb8648310d59f3c1bb42accd0765962e506009aa502853a6fb92b7dab9.png)
+[Contexto 7](../../assets/originals/8a47f29d938c3ff409344f6346c108ca660c5c0e536718fab4f35e87ea325d65.png)
+[Contexto 8](../../assets/originals/ca74259bb34ec8e9dd0f7c21ee58e61cf2a6fc28efdfd7cc7e3ca93ab79bc102.png)
+[Contexto 9](../../assets/originals/04d3f78857c6d8926f25813f7f14df1a31eaed77df3298e161dae1676581aa7a.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/33e9e804f46f2bd742e37d6da3c8d813a3d27fd79867da02f6554eb238697436.png)
+
+```text
+Eduardo, [2026.12.21 20:07]
+[ Foto ]
+
+Amado, [2026.12.21 20:07]
+apoiamos Alexey
+
+Elisa, [2026.12.21 20:07]
+Força para Alexey, o melhor do ano.
+
+PHMLEITAO, [2026.12.21 20:07]
+Boa tarde
+
+Helenice, [2026.12.21 20:07]
+[ Foto ]
+
+mariocosta, [2026.12.21 20:07]
+[ Foto ]
+
+Marcos Silva, [2026.12.21 20:07]
+[ Arquivo : IMG-20261221-WA0009.jpg ]
+
+Simoes1974, [2026.12.21 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04d3f78857c6d8926f25813f7f14df1a31eaed77df3298e161dae1676581aa7a.png)
+[Contexto 2](../../assets/originals/1ff0fa4759ca5f9025e391d759cdb015898eb67ab80147c3f554a2cc5c3cb0c5.png)
+[Contexto 3](../../assets/originals/8493997b247f14ef3aaf7b2b25eb009556f310c56ef44b4395a80fb8bc84f6bd.png)
+[Contexto 4](../../assets/originals/46f3f6f61ef56d679077675cca6bdc1a7b7cdaee1406386d9010144cf6ee66a9.png)
+[Contexto 5](../../assets/originals/59f470749ec151be17086faacf47a3fd6917a6b3467bd0da29fe3ee9f5f971a9.png)
+[Contexto 6](../../assets/originals/043d1fa3cead7224fb146bc4fada848b2a8ca899d3b10f15bdd7d63780c5a307.png)
+[Contexto 7](../../assets/originals/044e2925379da2bbae968f3ffdd1605a3188070bbb59b5917e5372377dcdbe43.png)
+[Contexto 8](../../assets/originals/33e9e804f46f2bd742e37d6da3c8d813a3d27fd79867da02f6554eb238697436.png)
+
