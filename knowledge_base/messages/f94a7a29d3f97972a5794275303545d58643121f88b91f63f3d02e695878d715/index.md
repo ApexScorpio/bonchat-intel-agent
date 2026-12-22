@@ -4224,3 +4224,207 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/5f610bdedfbc350ad17c697b2cafd95193717241d7d81020696f8f2d038cf401.png)
 [Contexto 9](../../assets/originals/068c6b95e2a6507938a29db0b7805c1bfbb3835fad21f71138b60a8cecd819f4.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/86ef35a4f9c855c52e7527a0d668e4de05813649afce98520bf879d4e5d08506.png)
+
+```text
+Anaisa Clementina, [2026.12.21 20:00]
+[ Foto ]
+
+leiliane, [2026.12.21 20:00]
+Boa noite
+
+Junior Almeida, [2026.12.21 20:00]
+Hoje é meu dia!!! Bora que bora
+
+Marques, [2026.12.21 20:00]
+Presente
+
+Débora, [2026.12.21 20:00]
+[ Foto ]
+
+Ricardo, [2026.12.21 20:00]
+[ Foto ]
+
+Frank, [2026.12.21 20:00]
+Equipa Theodore
+
+Felipe TIMI 🇧🇷, [2026.12.21 20:00]
+Theodore
+
+António Gomes, [2026.12.21 20:00]
+[ Foto ]
+
+pedro, [2026.12.21 20:00]
+Oi
+
+Sandoval.meo@gmail.com, [2026.12.21 20:00]
+melhor agente Alexey
+
+Costa, [2026.12.21 20:00]
+presente
+
+CelinaG, [2026.12.21 20:00]
+[ Foto ]
+
+Dayellen, [2026.12.21 20:00]
+Boa noite
+
+TIMI-Jonathan, [2026.12.21 20:02]
+Boa noite a todos os gestores e agentes! Eu sou o Jonathan!
+
+TIMI-Jonathan, [2026.12.21 20:03]
+O tempo passa depressa — já passaram mais 10 dias e hoje é novamente o dia em que todos recebem o salário de agente. Em primeiro lugar, parabéns a todos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd494e363271ae47b07d9c4d775837b21c23d0801bdb8df4dee8d9baa8b97a58.png)
+[Contexto 2](../../assets/originals/47730e9a4f1d3013327b0cce863a06919316901681cdffb77aa8e147d04a306a.png)
+[Contexto 3](../../assets/originals/c2683f7b3d1d4c7f9aa22230d69a0dfa062c7953949c2cb6cde2d73614f0965a.png)
+[Contexto 4](../../assets/originals/4614e00f60eeda02148b46bf9b37021a8479d7e58c3b9662fc9cc65aba32f133.png)
+[Contexto 5](../../assets/originals/8885a15d099b18395bd81754ba0a029975b16a1fd5fa2c4a2486965fe9cf1a66.png)
+[Contexto 6](../../assets/originals/303794ff5c44172a2f6a75abccb2df5be8377175c4e9ebbf1daa44eb4bdf8834.png)
+[Contexto 7](../../assets/originals/d6263406f996da9bdb43db960f9e7cf17a97e384b3aa58dce0e5b77d56edc77d.png)
+[Contexto 8](../../assets/originals/86ef35a4f9c855c52e7527a0d668e4de05813649afce98520bf879d4e5d08506.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/060bc4bc58a2f6e74ef9dfc859a049ba0ff81159f8ab79eac103c730f8a41868.png)
+
+```text
+cipriano, [2026.12.21 20:00]
+presente
+
+susana, [2026.12.21 20:00]
+[ Foto ]
+
+Preciosa Correia, [2026.12.21 20:00]
+equipa Theodore
+
+Ju Oliveira, [2026.12.21 20:00]
+Equipa Theodore
+
+Adinilson Oliveira, [2026.12.21 20:00]
+presente
+
+castanheira, [2026.12.21 20:00]
+presente
+
+Tiago Ferreira, [2026.12.21 20:00]
+boa noite
+
+Lopes, [2026.12.21 20:00]
+oi oi
+
+Marcia, [2026.12.21 20:00]
+presente
+
+Junior Almeida, [2026.12.21 20:00]
+[ Foto ]
+
+Hugo Miguel, [2026.12.21 20:00]
+boa noite
+
+Jean Farias, [2026.12.21 20:00]
+presente
+
+Muller, [2026.12.21 20:00]
+[ Foto ]
+
+Ricardo, [2026.12.21 20:00]
+[ Foto ]
+
+Gil, [2026.12.21 20:00]
+boa noite
+
+Marizita Carvalho, [2026.12.21 20:00]
+JAMES VICK
+
+Alis, [2026.12.21 20:00]
+Theodore Team presente
+
+Victor Bruno, [2026.12.21 20:00]
+Presente
+
+Anaisa Clementina, [2026.12.21 20:00]
+[ Foto ]
+
+leiliane, [2026.12.21 20:00]
+Boa noite
+
+Junior Almeida, [2026.12.21 20:00]
+Hoje é meu dia!!! Bora que bora
+
+Marques, [2026.12.21 20:00]
+Presente
+
+Débora, [2026.12.21 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/86ef35a4f9c855c52e7527a0d668e4de05813649afce98520bf879d4e5d08506.png)
+[Contexto 2](../../assets/originals/9530c6473874967f157fd406d7e81843c5f9836942e6b1766d2a77558cdf0c83.png)
+[Contexto 3](../../assets/originals/48c4d6a361ce88e63a63408b99a6707a60e1eb2704246e0276403459453323ae.png)
+[Contexto 4](../../assets/originals/e0c8f921c2635c96c48d57dbcb23342a7226f50228d72713f2bfeeae5a60b017.png)
+[Contexto 5](../../assets/originals/5e3c1cfba721ce85b8dcd0d608ba8746ca62878988b11deca9c7f636f4338c5e.png)
+[Contexto 6](../../assets/originals/e0ad91d04c53d7ed14fadced1df510de77ebaef88a34dc406b3a0917706c2580.png)
+[Contexto 7](../../assets/originals/10e12a784d1817975771ec7030bfb6ecdf61a8bec5c0c904389329524a678473.png)
+[Contexto 8](../../assets/originals/060bc4bc58a2f6e74ef9dfc859a049ba0ff81159f8ab79eac103c730f8a41868.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/a9fed7c50d99da5fb7a5db55b421fc8bd84f3b517e10921797159216a160f0ab.png)
+
+```text
+Semedo, [2026.12.21 20:00]
+[ Foto ]
+
+Cláudio da silva, [2026.12.21 20:00]
+[ Foto ]
+
+gelcripto, [2026.12.21 20:00]
+[ Foto ]
+
+Julio, [2026.12.21 20:00]
+presente
+
+marcelo vieira, [2026.12.21 20:00]
+[ Foto ]
+
+Marcia Ferreira, [2026.12.21 20:00]
+equipa do alexey
+
+Ana Silva, [2026.12.21 20:00]
+Equipa Theodore
+
+Marizita Carvalho, [2026.12.21 20:00]
+JANES VICK
+
+Herson Loth, [2026.12.21 20:00]
+presente
+
+cipriano, [2026.12.21 20:00]
+presente
+
+susana, [2026.12.21 20:00]
+[ Foto ]
+
+Preciosa Correia, [2026.12.21 20:00]
+equipa Theodore
+
+Ju Oliveira, [2026.12.21 20:00]
+Equipa Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/060bc4bc58a2f6e74ef9dfc859a049ba0ff81159f8ab79eac103c730f8a41868.png)
+[Contexto 2](../../assets/originals/62385e6f69bf99fbda8a788cdf6437214ecb74954ef38941f4845097a880b8c8.png)
+[Contexto 3](../../assets/originals/4855d6332baa9ac6132fce9dacb16285e4d910482a849f1bd6f20d00926754b6.png)
+[Contexto 4](../../assets/originals/e3fa826759a8228d95caa148f81bbab28f22e214bb4ceeabd5b81129b03bb277.png)
+[Contexto 5](../../assets/originals/1a0f9c6b9c757004e519c743ce634adfe113844d4259c81e233a9ca3f3e1b964.png)
+[Contexto 6](../../assets/originals/12c312e36fd17a09186a5fc0f6a1dd8f1595592e02174cc972e31b52821d7a36.png)
+[Contexto 7](../../assets/originals/c4282a4a5e26be4f92c6761c339d76a9d4a5c03e3589ce9b6b47f461643dd0d7.png)
+[Contexto 8](../../assets/originals/a9fed7c50d99da5fb7a5db55b421fc8bd84f3b517e10921797159216a160f0ab.png)
+
