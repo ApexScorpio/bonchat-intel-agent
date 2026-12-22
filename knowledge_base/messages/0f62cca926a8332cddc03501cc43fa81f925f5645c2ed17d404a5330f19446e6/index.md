@@ -19971,3 +19971,223 @@ mais onde?
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/3d83e6f2127a0fffa3a2eab8c195611fde8a78aae1df789ce6a7cf6bd1294ff7.png)
 
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/e52788bef08b2d689824e4502bd18425a67473babbc6050042d4e1cdecc427f4.png)
+
+```text
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 11:28]
+573444
+
+Edgar, [2026.12.21 11:28]
+a mim entrou.no início deu errado e aparecia que tinha mensagens por ler mas depois abri essas mensagens e já deu
+
+edmar, [2026.12.21 11:28]
+muitas novidades viu...
+
+Iolan, [2026.12.21 11:29]
+ola
+
+Eug, [2026.12.21 11:30]
+É isso
+
+Fátima Pires, [2026.12.21 11:30]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 11:30]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+edmar, [2026.12.21 11:30]
+conseguiu inserir o códico???
+
+Eug, [2026.12.21 11:31]
+[ Foto ]
+
+edmar, [2026.12.21 11:31]
+parabéns
+
+Eug, [2026.12.21 11:31]
+O meu está assim
+
+mirella Pollyane, [2026.12.21 11:31]
+Boa tarde
+
+Infante, [2026.12.21 11:31]
+tem de ir ler a mensagem
+
+Edgar, [2026.12.21 11:32]
+carregue onde diz acessar as mensagens e leia as mensagens que depois já da
+
+edmar, [2026.12.21 11:32]
+vc primeiro ler a mensagem e depois. qler o vc pode voltar e inserir o codico
+
+mariocosta, [2026.12.21 11:32]
+vai ao ecrâ principal e lê as mensagens
+
+Eug, [2026.12.21 11:32]
+mais onde?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d83e6f2127a0fffa3a2eab8c195611fde8a78aae1df789ce6a7cf6bd1294ff7.png)
+[Contexto 2](../../assets/originals/26c13e1aef37f24325f1ef414d06260593cea45cae3474f46e370689b7eddc92.png)
+[Contexto 3](../../assets/originals/41bae341fb0cc5a373122e6e6540bde042a825c93b6a95afd2ca3e2f36c91b45.png)
+[Contexto 4](../../assets/originals/c2fd2e144434d4f7d88423bece6c29d6cccb5313eb94570df9df7b2482b9ea57.png)
+[Contexto 5](../../assets/originals/7b64a6182c9393f5e87f62f65f64cbee03da22de32f359d5e833439b6d8b6f92.png)
+[Contexto 6](../../assets/originals/99db7ea299b717d78693f5f17991101bfbd41a269a6413b58b950e482fa626f6.png)
+[Contexto 7](../../assets/originals/1f9e7539392001f184a74a4c5b7bc3a7908deec7c0272c5484efcad948cb81a6.png)
+[Contexto 8](../../assets/originals/e52788bef08b2d689824e4502bd18425a67473babbc6050042d4e1cdecc427f4.png)
+
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/63be5b74ffdd29caf359ce65ee07cf1484cd56b849e232fdc6f5e98991314a0e.png)
+
+```text
+TIMI--NO.08, [2026.12.21 11:27]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Nataliya, [2026.12.21 11:27]
+Bom dia!
+
+Eug, [2026.12.21 11:27]
+faz tempo que tento e não vai
+
+Eug, [2026.12.21 11:27]
+código não entra de jeito nenhum
+
+Bonfim, [2026.12.21 11:28]
+Bom dia
+
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 11:28]
+👑❤️ Um dia abençoado para todos!❤️👑
+
+👏❤️🚲🎶💕👏👏💚🚲🎁
+Apoiamos o Gestor Theodore para conquistar o primeiro lugar de melhor Gestor do Ano!
+👏❤️🚲🎶💕👏👏💚🚲🎁
+
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 11:28]
+573444
+
+Edgar, [2026.12.21 11:28]
+a mim entrou.no início deu errado e aparecia que tinha mensagens por ler mas depois abri essas mensagens e já deu
+
+edmar, [2026.12.21 11:28]
+muitas novidades viu...
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c159059014373791e9a7df973743ae42b883f6fb8e4e7d669a201b005b328ed.png)
+[Contexto 2](../../assets/originals/01f843378e8de8fe8f239cc4a53770c004cc17369490596176fd737946c38831.png)
+[Contexto 3](../../assets/originals/306b085c5fd90fd7ffab0b8b00362b337ae74e0d45120aacb45b021a6793d58e.png)
+[Contexto 4](../../assets/originals/2c79dbfa0b89c2368a531eb38fc54031c88975b6abfa04378ac2680d74b87374.png)
+[Contexto 5](../../assets/originals/bfde4486da88fa23e156e4c82a4920dcf666a527ca720a7c5c5d6658938d7247.png)
+[Contexto 6](../../assets/originals/55c22471e76c201cbdf24f45a10363f4e2905e7449c22f0c546351b21c8051c8.png)
+[Contexto 7](../../assets/originals/742aabe71ae5e93289e8a96a1105e6b45a8657805e5bfea969c970b48b99faa4.png)
+[Contexto 8](../../assets/originals/63be5b74ffdd29caf359ce65ee07cf1484cd56b849e232fdc6f5e98991314a0e.png)
+
+## Bloco 374
+
+[Imagem de contexto](../../assets/originals/b7f0606400cd2dc3701f9af3894b4db322113be90656c84537c55993e115b6a0.png)
+
+```text
+TIMI--NO.08, [2026.12.21 11:13]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+CarlosVarela, [2026.12.21 11:26]
+boas
+
+Luis, [2026.12.21 11:26]
+Bom dia
+
+Pedro Valente, [2026.12.21 11:26]
+😎
+
+Ângelo, [2026.12.21 11:26]
+O código da manhã já foi publicado não deixem passar
+
+costa, [2026.12.21 11:27]
+bom dia
+
+costa, [2026.12.21 11:27]
+Obrigada
+
+TIMI--NO.08, [2026.12.21 11:27]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:27]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Nataliya, [2026.12.21 11:27]
+Bom dia!
+
+Eug, [2026.12.21 11:27]
+faz tempo que tento e não vai
+
+Eug, [2026.12.21 11:27]
+código não entra de jeito nenhum
+
+Bonfim, [2026.12.21 11:28]
+Bom dia
+
+Diogo Salvado, [2026.12.21 11:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63be5b74ffdd29caf359ce65ee07cf1484cd56b849e232fdc6f5e98991314a0e.png)
+[Contexto 2](../../assets/originals/0c74721833bd496c20a03bf269beed10bca5b8c9dbbb7c9fb28441ca333e565b.png)
+[Contexto 3](../../assets/originals/02b24ff7fbf7f7e90f64996da64af583c9e6bf098c1066dbaa15c19249a323ca.png)
+[Contexto 4](../../assets/originals/65c8b140f7bfe1240da14b0ae6a6604e5731f1bce8935fff6c2f1be2cbdfce3d.png)
+[Contexto 5](../../assets/originals/17e1de136e49058352e2213730d8c72e4b7c73e53030b3ee92ce69847f5de6b5.png)
+[Contexto 6](../../assets/originals/418959fb98a199796820e6a7e43e9d6df8d8d723e246a8dab3d974a651ea9015.png)
+[Contexto 7](../../assets/originals/d3aba965193e507c22ba31a8b36d8a46d703554ae7b7b9adb7680af5a5f2f929.png)
+[Contexto 8](../../assets/originals/b7f0606400cd2dc3701f9af3894b4db322113be90656c84537c55993e115b6a0.png)
+
