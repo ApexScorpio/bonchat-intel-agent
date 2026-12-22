@@ -4765,3 +4765,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4c21b0aff823a409a3f2217fe2ef114af4fa751aa66427cf7f800e67c9ab4e4d.png)
 [Contexto 8](../../assets/originals/a3ff31ca9b90d337a2a8f2fb535452ee0b93c59dd36916fc25453f60ba66f78f.png)
 
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/a2c65bdbfc9c5d89ae6628e18ac8a4a9975a6ce14e803e5459fc60937acd4ef7.png)
+
+```text
+Simoes1974, [2026.12.21 20:08]
+[ Foto ]
+
+vanessa, [2026.12.21 20:08]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.👏👏👏
+
+Elisa, [2026.12.21 20:08]
+754754
+
+deadsix227, [2026.12.21 20:08]
+[ Foto ]
+
+paka, [2026.12.21 20:08]
+Vamos guerreiros hoje é tudo para cima
+
+Fernanda, [2026.12.21 20:08]
+presente
+
+Neves, [2026.12.21 20:08]
+[ Foto ]
+
+Neves, [2026.12.21 20:08]
+[ Foto ]
+
+Neves, [2026.12.21 20:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d7e8713dba0405222ab9a1dc5093daf2dee48bdc5095963bbf929855aa9c419.png)
+[Contexto 2](../../assets/originals/b91b86391d70c81774cc6b6a64c16f2488cee42cbe0e40a6439382614e54e097.png)
+[Contexto 3](../../assets/originals/b063d0dd6938c1cbc73da880e4b39ed0ee223d388844a6a11e7bd6e2ec1eec00.png)
+[Contexto 4](../../assets/originals/f8ec1ec93dd8406d9a2360208d84d75c00ad27cb32df7aa1d3b067717f72ffb9.png)
+[Contexto 5](../../assets/originals/803094c288688718ded54c22e42de5447e8c49897c30db3a26099d5539f2b3eb.png)
+[Contexto 6](../../assets/originals/162e02057dce935b22f156011816d7b020019e1a97a4144ed273f9f0bf6471bf.png)
+[Contexto 7](../../assets/originals/a66a8221e0986b4374d6fee50abbfc1614dffa8d02714b6c9627b5e1ea2172c1.png)
+[Contexto 8](../../assets/originals/a2c65bdbfc9c5d89ae6628e18ac8a4a9975a6ce14e803e5459fc60937acd4ef7.png)
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/8b200999bbfc4e4ec8d5a8cb00d36e7e1e37f6545cc75a0ceeca9be1a9e653d9.png)
+
+```text
+Simoes1974, [2026.12.21 20:08]
+[ Foto ]
+
+santos, [2026.12.21 20:08]
+theodore o melhor de sempre
+
+Isabel FN😍, [2026.12.21 20:08]
+754754
+
+Neves, [2026.12.21 20:08]
+fala com o teu gestor
+
+deadsix227, [2026.12.21 20:08]
+bom dia timo
+
+PADRINHO, [2026.12.21 20:08]
+[ Foto ]
+
+cavalcante, [2026.12.21 20:08]
+Theodore  melhor gestor
+
+Simoes1974, [2026.12.21 20:08]
+[ Foto ]
+
+vanessa, [2026.12.21 20:08]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.👏👏👏
+
+Elisa, [2026.12.21 20:08]
+754754
+
+deadsix227, [2026.12.21 20:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2c65bdbfc9c5d89ae6628e18ac8a4a9975a6ce14e803e5459fc60937acd4ef7.png)
+[Contexto 2](../../assets/originals/a84caf0724e6cfb2890e90d2c0c923b2f749f339118f27762d2b5625e910087d.png)
+[Contexto 3](../../assets/originals/5f8e1a2da0362f6a8f66657d185b8a4b7ae1102c16b5b6625c26d66450234edc.png)
+[Contexto 4](../../assets/originals/218188530b7c3af72ad315445da123f24f269e25b67a93a900b61a503ef711b4.png)
+[Contexto 5](../../assets/originals/86cfe3c81f53c5a9bb735b4debf375da902f0804bbf7957f32ed1cc525971201.png)
+[Contexto 6](../../assets/originals/6d38f86fcb472d669d13b0c0def83a62cd763f041067c0be5ec273346cfd87a0.png)
+[Contexto 7](../../assets/originals/638040df2d4c9e28fc0db953bb9005c30d9123ae65c553fd40db11a252cc8dff.png)
+[Contexto 8](../../assets/originals/8b200999bbfc4e4ec8d5a8cb00d36e7e1e37f6545cc75a0ceeca9be1a9e653d9.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/ba1a193bf18d7bcc0b1c237b526f2fef671e4bd1415779219e69493db47b0c0c.png)
+
+```text
+Joao Pereira, [2026.12.21 20:08]
+Theodore o melhor
+
+Gomes, [2026.12.21 20:08]
+[ Foto ]
+
+Afonso, [2026.12.21 20:08]
+ola
+
+conceição Portugal, [2026.12.21 20:08]
+[ Foto ]
+
+vania reis, [2026.12.21 20:08]
+Vamos fazer o investimento é só até amanhã
+
+Zuleica, [2026.12.21 20:08]
+Theodore
+
+Armando Saraiva, [2026.12.21 20:08]
+não consigo ativar o código alguém pode ajudar,?
+
+Bárbara, [2026.12.21 20:08]
+Parabéns Theodore💪🏻🥂
+
+Ana pimpão, [2026.12.21 20:08]
+Alexey melhor gestor do ano
+
+Simoes1974, [2026.12.21 20:08]
+[ Foto ]
+
+santos, [2026.12.21 20:08]
+theodore o melhor de sempre
+
+Isabel FN😍, [2026.12.21 20:08]
+754754
+
+Neves, [2026.12.21 20:08]
+fala com o teu gestor
+
+deadsix227, [2026.12.21 20:08]
+bom dia timo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e3ab7880c3a595fe552a0d753773cb7c657e9f7041e8e8d0adcd31c24505ddb.png)
+[Contexto 2](../../assets/originals/ede3e14049143365f77a92ccad4eaf161b7396ad059610a5579b353eebd4c3f9.png)
+[Contexto 3](../../assets/originals/4b321ae3a0a5883ae9ea95d883692d552e12828db7c2b65fdf835f9689dcc930.png)
+[Contexto 4](../../assets/originals/d4bf26f162f35c7ad8e436256477354db99d63b1245a943fbaf0fa0060dd56b9.png)
+[Contexto 5](../../assets/originals/e90333c47482422668e8ab34baa79c1f59f977c84d28bc1c4c392cda8159c8c7.png)
+[Contexto 6](../../assets/originals/dbda06765914162bc5742ab5b81fef8430bc181095a8e1ac068200d9a61a5223.png)
+[Contexto 7](../../assets/originals/63c28afd6aa78790e4835a71d32a6882fa3f441caf21636771d5ea73fbe9ac07.png)
+[Contexto 8](../../assets/originals/ba1a193bf18d7bcc0b1c237b526f2fef671e4bd1415779219e69493db47b0c0c.png)
+
