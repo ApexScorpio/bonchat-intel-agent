@@ -9193,3 +9193,184 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e18d4998a8a4ba10c3d8158faaec9d42a9e12451155338f3080ce8fea6ca2c9e.png)
 [Contexto 8](../../assets/originals/95a475f13d1779410407f339d9da8f02bfc419a2118b679cf778c639e027f505.png)
 
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/26412bdf23e55587ccdfd958696fd3783ff2b630980ff034947b8391badc7eaa.png)
+
+```text
+Nataliya, [2026.12.21 19:54]
+Presente
+
+Dudinha, [2026.12.21 19:54]
+[ Foto ]
+
+Rosete, [2026.12.21 19:54]
+presente
+
+Fernanda, [2026.12.21 19:54]
+Estamos on.
+
+Alex, [2026.12.21 19:54]
+Presente
+
+Joaquim, [2026.12.21 19:54]
+[ Foto ]
+
+Paquete, [2026.12.21 19:54]
+presente
+
+TIMI--NO.08, [2026.12.21 19:54]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 19:54]
+🔥 🔥 🔥 Desde a expansão de lojas parceiras até à participação em atividades relacionadas com a Record Europa, que disposição de mercado tem a TIMI para o futuro?
+
+A Raquel e os seus parceiros partilharam na entrevista o percurso de desenvolvimento da TIMI, bem como o planeamento de mercado para 2027 e 2028.
+
+Que desenvolvimentos futuros merecem a nossa expectativa? Depois de verem esta entrevista com atenção, acredito que terão uma compreensão mais profunda da direção de desenvolvimento da TIMI!
+
+Inês, [2026.12.21 19:54]
+boa noite
+
+Hele, [2026.12.21 19:54]
+Presente
+
+Leandro, [2026.12.21 19:54]
+boa já saiu a senha das 19:00
+
+Ana Silva, [2026.12.21 19:54]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/773f04d5ea20ee2bd3b8132c56791bd4375b8f10aa78bb5c1e94f0eca17607a3.png)
+[Contexto 2](../../assets/originals/d2ea1be70126677fcf9188a0031dbe33cbe049a06347d0f161f03f9ae58ee5a5.png)
+[Contexto 3](../../assets/originals/924c173fc94f50e0078957f6004890276adfe4130c2e4f696578da38b3be3b74.png)
+[Contexto 4](../../assets/originals/b27119429c99cf2281e236ca989f2dfc610fef373fea9f60f7bf63cd4cd05e18.png)
+[Contexto 5](../../assets/originals/6fc8dac94b85f9aa5c533a1b1ee248579a22bdeac1adbe6e52e9a840a4fc6555.png)
+[Contexto 6](../../assets/originals/9cc880b2c27c684f599bde72fe92e5dedf2fda75b82711813ecaef18f051ebe5.png)
+[Contexto 7](../../assets/originals/9b6ef0c72a873758a0e9cba0158849fe48c2199b66b2454d0f80c64cb909bd76.png)
+[Contexto 8](../../assets/originals/26412bdf23e55587ccdfd958696fd3783ff2b630980ff034947b8391badc7eaa.png)
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/d5674839e79d2d7610e95d9684443b1e62f4df694866f9d49d2c02fce2357f57.png)
+
+```text
+Amirov, [2026.12.21 19:52]
+Estou presente equipa do Alexey
+
+kadu, [2026.12.21 19:52]
+[ Foto ]
+
+Erick, [2026.12.21 19:52]
+james por gentileza responder no privado. @Jamesvick
+
+Joel ferros, [2026.12.21 19:52]
+boa noite
+
+Márcia Sacuienga, [2026.12.21 19:52]
+[ Foto ]
+
+kadu, [2026.12.21 19:52]
+Meu salario na conta 😍
+
+Patrícia, [2026.12.21 19:53]
+Boa noite.
+
+Nazária, [2026.12.21 19:53]
+presente
+
+Walmir, [2026.12.21 19:53]
+presente
+
+Patrícia, [2026.12.21 19:53]
+Presente
+
+Leninha, [2026.12.21 19:53]
+Presente
+
+ekira, [2026.12.21 19:53]
+Presente
+
+Arlindo jr, [2026.12.21 19:54]
+presente
+
+Luis Quintas, [2026.12.21 19:54]
+Presente
+
+Nataliya, [2026.12.21 19:54]
+Presente
+
+Dudinha, [2026.12.21 19:54]
+[ Foto ]
+
+Rosete, [2026.12.21 19:54]
+presente
+
+Fernanda, [2026.12.21 19:54]
+Estamos on.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ed90d4da1b463d8a54c2919e3dce8ce0434d4db4925912d970d4c668aa14191b.png)
+[Contexto 2](../../assets/originals/8ca65aabaca9a0e573b0cb90ef532c8952e0f25529cfa1f074f48edde1d1b0e0.png)
+[Contexto 3](../../assets/originals/3966be349af0601f97f2063dc6b2e64c19d4924d0e4364c18180ae8ed4579a29.png)
+[Contexto 4](../../assets/originals/2f2cd9713b4f57fe53828a6ddd14fbd24dc372d9deef94408934db898a7342ff.png)
+[Contexto 5](../../assets/originals/dac969a23b253ebba76860c1d3e8101befb2f8897d5b32d503b73831531a6853.png)
+[Contexto 6](../../assets/originals/c578d2f4f3cb21881304690aeb4ed5f888aad4197ce0206e7809dbe43bd52fc7.png)
+[Contexto 7](../../assets/originals/5be6fcab02a9f645cbf6cfcfc43cd715134a3bc05224fb59bf8e0fba50833faf.png)
+[Contexto 8](../../assets/originals/d5674839e79d2d7610e95d9684443b1e62f4df694866f9d49d2c02fce2357f57.png)
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/de3b9af9e21e7ae5f1181b25bcd5dda9be165115c2cde98af37e95c1fb11b706.png)
+
+```text
+Patrícia, [2026.12.21 19:51]
+[ Foto ]
+
+Paulo, [2026.12.21 19:51]
+presente
+
+Jamily Silva, [2026.12.21 19:51]
+Presente
+
+Jamily Silva, [2026.12.21 19:52]
+Boa noite
+
+Nuno Ferreira TIMI, [2026.12.21 19:52]
+[ Foto ]
+
+Paulo, [2026.12.21 19:52]
+estou presente
+
+Maria, [2026.12.21 19:52]
+[ Foto ]
+
+Sérgio, [2026.12.21 19:52]
+@Salvador Costa Não te preocupes acredito que o James te vai responder em breve
+
+Amirov, [2026.12.21 19:52]
+Estou presente equipa do Alexey
+
+kadu, [2026.12.21 19:52]
+[ Foto ]
+
+Erick, [2026.12.21 19:52]
+james por gentileza responder no privado. @Jamesvick
+
+Joel ferros, [2026.12.21 19:52]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d5674839e79d2d7610e95d9684443b1e62f4df694866f9d49d2c02fce2357f57.png)
+[Contexto 2](../../assets/originals/28574f3153f1f6cc59005faf3f333d5bc98a1a06f747ab54eb292b1e46c0022b.png)
+[Contexto 3](../../assets/originals/f330c54c84a8d69fb9d43f2fcf5680b1caad6bf17cc0b6ee29e63a5aa024ea8e.png)
+[Contexto 4](../../assets/originals/c14bbbcf29198973fa8b459d06223865207bb0d7d3013999d54e054833de88fa.png)
+[Contexto 5](../../assets/originals/d48b03a89c127e4809f4e3930a4d8b0badf3b3fd5aa51ca0e7e6f467f53e20ec.png)
+[Contexto 6](../../assets/originals/e4bacac7e4c6c133ae8b36faeea918fd03a696fefad6be3f8a7103e1428eb26f.png)
+[Contexto 7](../../assets/originals/fa948503cfd74b8c265509d4ec235c2c9af6e419cafbb3de37501fec42a84b3f.png)
+[Contexto 8](../../assets/originals/de3b9af9e21e7ae5f1181b25bcd5dda9be165115c2cde98af37e95c1fb11b706.png)
+
