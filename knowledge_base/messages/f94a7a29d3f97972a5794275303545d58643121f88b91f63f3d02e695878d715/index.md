@@ -5547,3 +5547,191 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0ffbf73a14f8a8fff7680ce66841c53a10b5023d7985033a3acc631e580c3324.png)
 [Contexto 8](../../assets/originals/52704156d05fb17681e403b36184bc26d14331a18b2bcf433d3ce0e4543d9901.png)
 
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/29fcdd0d8d30ab7c10b8adcea5a70752d3691932e79512e27fb6a721acf4cf59.png)
+
+```text
+MJSilva, [2026.12.21 19:36]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.21 19:39]
+Com o diretor Jonathan sim
+
+Marcia, [2026.12.21 19:41]
+[ Foto ]
+
+Rodrigo, [2026.12.21 19:41]
+[ Foto ]
+
+Rodrigo, [2026.12.21 19:41]
+obrigado James vick pelo meu primeiro salário 
+Timi Brasil só crescendo
+
+Alex Novais, [2026.12.21 19:42]
+Salário na conta. Obrigado Timi 🙏🏻💚
+
+Vanessa, [2026.12.21 19:43]
+Presente
+
+gomes, [2026.12.21 19:43]
+Presente
+
+Marcio Souza, [2026.12.21 19:43]
+presente
+
+valderi, [2026.12.21 19:43]
+Presente
+
+Svitlana, [2026.12.21 19:43]
+[ Foto ]
+
+Svitlana, [2026.12.21 19:44]
+obrigado Theodore do salário
+
+Daisy, [2026.12.21 19:45]
+Boa noite
+
+Daisy, [2026.12.21 19:45]
+[ Foto ]
+
+Daisy, [2026.12.21 19:45]
+Salário recebido, obrigado ☺️
+
+Silvia Marjineanu, [2026.12.21 19:45]
+[ Foto ]
+
+Marcio Souza, [2026.12.21 19:45]
+[ Foto ]
+
+Marcio Souza, [2026.12.21 19:45]
+salário recebido
+
+Mimi, [2026.12.21 19:45]
+salario recebido obrigatorio
+
+Andrei Marjineanu, [2026.12.21 19:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aaf747c0398752769df1766367fede50df3683288bcd0d143098aaba2faa4505.png)
+[Contexto 2](../../assets/originals/1644514e51884d37b828db3ab21e54c0b985e83d2f7f68c38a3e031275306fd0.png)
+[Contexto 3](../../assets/originals/83433b9b6d6648e54462e140c845106e7a3ee0bfe31c1b51e6bc33b28a0be47b.png)
+[Contexto 4](../../assets/originals/e817b67797cff468fc40a97b953552169363142a83dad9e2dbfbd3ea7f9db787.png)
+[Contexto 5](../../assets/originals/2ffbf995cba98bbc25812383398dc9d2ddb303c1e785227fd8fbaf2be87fc60f.png)
+[Contexto 6](../../assets/originals/6b519fe2e1be62fd1084781fb8f5d56954c5952f8a0fa54f8696bdb0c9513063.png)
+[Contexto 7](../../assets/originals/0487508fbfeb2a38350e9795cc1e17b72edd58b3c54990a7616f360bce4f28f3.png)
+[Contexto 8](../../assets/originals/29fcdd0d8d30ab7c10b8adcea5a70752d3691932e79512e27fb6a721acf4cf59.png)
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/4f18b45a071c2e5c1e0cadeb592254c949e98142d4ec65e0a6b118e5b5c78221.png)
+
+```text
+isac dantas, [2026.12.21 19:29]
+[ Foto ]
+
+Perseverança, [2026.12.21 19:31]
+minha primeira reunião neste grupo, estou super feliz
+
+lucy, [2026.12.21 19:32]
+[ Foto ]
+
+lucy, [2026.12.21 19:32]
+Boa noite.
+recebi meu salário de Agente.
+obrigada
+
+Mónica Pinheiro, [2026.12.21 19:34]
+to preparanda para a reuniao
+
+Lucas Reis, [2026.12.21 19:34]
+[ Foto ]
+
+Hugo Costa, [2026.12.21 19:34]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.21 19:35]
+agora as 20 h 00
+
+Junior Almeida, [2026.12.21 19:36]
+A reunião será aqui nesse grupo certo?
+
+MJSilva, [2026.12.21 19:36]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.21 19:39]
+Com o diretor Jonathan sim
+
+Marcia, [2026.12.21 19:41]
+[ Foto ]
+
+Rodrigo, [2026.12.21 19:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29fcdd0d8d30ab7c10b8adcea5a70752d3691932e79512e27fb6a721acf4cf59.png)
+[Contexto 2](../../assets/originals/4e8fb8e90b51033bbab2af39cb8c5b19f4703df3ca81a5ad52b55cc42315ac1b.png)
+[Contexto 3](../../assets/originals/1b9e9a9140c74c6f6f4c5df9519be2ed9ec40bb4d15d2530c0721ccd1167637e.png)
+[Contexto 4](../../assets/originals/72b1da1a7750d875908d8c0b38d264f7f9b7cfe9c17074ad23dec8082c1f5b11.png)
+[Contexto 5](../../assets/originals/63059261c101486f8e3329cabe2d74cf80a2ec30ddc3525d5f55f5d72d16de22.png)
+[Contexto 6](../../assets/originals/526bc85385a0f58f7f0d3217fa3a0f490c248f6f3470754ac679cbcd2b62b679.png)
+[Contexto 7](../../assets/originals/6fdc5bf9bba65bc2ebf61871630c4b8557b30c4a51289c2b0f5b6f665943051a.png)
+[Contexto 8](../../assets/originals/4f18b45a071c2e5c1e0cadeb592254c949e98142d4ec65e0a6b118e5b5c78221.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/19e2480b760ca561c8939f3f82779c93d48d01b399270b58e0c746814133bbc3.png)
+
+```text
+Mónica Pinheiro, [2026.12.21 19:26]
+boa noite a todossss
+
+Sónia Leal assistente, [2026.12.21 19:26]
+Estou pronta para a reunião 👍
+
+Sónia Leal assistente, [2026.12.21 19:27]
+[ Foto ]
+
+Manuel Amândio, [2026.12.21 19:28]
+Preparado para a reunião do Jonathan 💪
+
+MariaMendes, [2026.12.21 19:29]
+Preparada para a reunião do diretor Jonathan
+
+MariaMendes, [2026.12.21 19:29]
+[ Foto ]
+
+Manuel Amândio, [2026.12.21 19:29]
+[ Foto ]
+
+Hugo Costa, [2026.12.21 19:29]
+Estou preparado para a reunião
+
+isac dantas, [2026.12.21 19:29]
+[ Foto ]
+
+Perseverança, [2026.12.21 19:31]
+minha primeira reunião neste grupo, estou super feliz
+
+lucy, [2026.12.21 19:32]
+[ Foto ]
+
+lucy, [2026.12.21 19:32]
+Boa noite.
+recebi meu salário de Agente.
+obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f18b45a071c2e5c1e0cadeb592254c949e98142d4ec65e0a6b118e5b5c78221.png)
+[Contexto 2](../../assets/originals/1f76740af532a4a40d13ebff22fde62d0409775318d377884d6b41089dd1195e.png)
+[Contexto 3](../../assets/originals/396cea0f764a9ae91d3ec238c26820edbbfa4a51265b3026f62236d423370ea9.png)
+[Contexto 4](../../assets/originals/9cc28260046e83d9f9cef33b2725fca630850304a195b7547e0585f9d9f99d7a.png)
+[Contexto 5](../../assets/originals/e9de744f643eef92dab03579ddcf1c1e3b30723417d1f699f49032ab029b29fc.png)
+[Contexto 6](../../assets/originals/3ae008cabcfab17e6da24d9c4a936e011ed483ec685e3d7f1cf8989e630d11cf.png)
+[Contexto 7](../../assets/originals/8dd9ae77472a868327123ab0d90c482e3489e5f304002e161a3a23f3a89ab749.png)
+[Contexto 8](../../assets/originals/19e2480b760ca561c8939f3f82779c93d48d01b399270b58e0c746814133bbc3.png)
+
