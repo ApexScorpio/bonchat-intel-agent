@@ -12179,3 +12179,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/deb3b84e2ab2458332e8e71ba2a5654372e8fd7e2f41c1d7389564fd3a8096c6.png)
 [Contexto 8](../../assets/originals/620fb07f28d417a30b130431cdb4a47538a51fc44300834d76b0b6c85174c1cc.png)
 
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/ffee18718d443f1600c14ca4fa1f74758d18d014939243e435dbc7e27bca2a3a.png)
+
+```text
+Olivia, [2026.12.21 16:53]
+[ Foto ]
+
+gilliardsoares, [2026.12.21 16:53]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 16:54]
+[ Vídeo ]
+
+Edite, [2026.12.21 16:55]
+[ Foto ]
+
+carla, [2026.12.21 16:55]
+[ Foto ]
+
+Edite, [2026.12.21 16:56]
+salário recebido,e número da sorte 68 também recebido obrigada James e Timi ☺️
+
+Rosi Soares, [2026.12.21 16:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dda45f8c91931e4495044971ab58a6743aad57cea82476beaf884660e290a128.png)
+[Contexto 2](../../assets/originals/3d8a1d5d1dd445f883e50b064d38cbb7621078600c70a28bfd4fc868611493bb.png)
+[Contexto 3](../../assets/originals/05d8d500299c1d71843bbdda186d609babf59e72a0f274c8e54fc34396254bd1.png)
+[Contexto 4](../../assets/originals/bf4b64f8dc591df292aa0853d6ba6ba8262778f2449e32da8b3c4fc30499cbfb.png)
+[Contexto 5](../../assets/originals/cba09db3e70d47bf6ef44eb72949fc8fc087cb985401cd1fce74a574a76021fd.png)
+[Contexto 6](../../assets/originals/1f952cbf9f2e882d5297c6ddfbdcd1c779bcb1abf9757ec124bf37288b534922.png)
+[Contexto 7](../../assets/originals/581305856ac9cb851a4b1e0bbc79a50c92ec49254eb20271a7a5625e195071e4.png)
+[Contexto 8](../../assets/originals/ffee18718d443f1600c14ca4fa1f74758d18d014939243e435dbc7e27bca2a3a.png)
+
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/5247f6b6f8fb01a7bb1f90b0a813e4925329d0762936162e3cbbe8d3709dfd13.png)
+
+```text
+gela, [2026.12.21 16:51]
+[ Foto ]
+
+anny gabrielly, [2026.12.21 16:51]
+[ Foto ]
+
+Edgar, [2026.12.21 16:53]
+[ Foto ]
+
+Edgar, [2026.12.21 16:53]
+[ Foto ]
+
+Olivia, [2026.12.21 16:53]
+[ Foto ]
+
+gilliardsoares, [2026.12.21 16:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/22557b08be70da3d0f0f7578fd6e11684177f450ed324e68f78c6ccb1c7425da.png)
+[Contexto 2](../../assets/originals/6242061d216f22459550a7c62b58a639e0d7ca713cc8e5642a578dd3aca5c50f.png)
+[Contexto 3](../../assets/originals/013dfaa8dde9df7afd89c642365bd015b52b4a274b5bdba37284cc8f322bb4c6.png)
+[Contexto 4](../../assets/originals/c4e78c222e7c5ed8c56e421218cc63e177fae6702a8d688d06810ca649a3bfb3.png)
+[Contexto 5](../../assets/originals/21eb5a724216d4d7ed2635795544d8d39996f596c2c713e8365f5fb57230076c.png)
+[Contexto 6](../../assets/originals/ef80457afb1b4a7db2217f9395e8f2bfe4e90832b247c2cbba80a32be1a07f15.png)
+[Contexto 7](../../assets/originals/e2b9c206857542f4e3b945fef2557751d246986e08b64e19016745fc8a39a460.png)
+[Contexto 8](../../assets/originals/5247f6b6f8fb01a7bb1f90b0a813e4925329d0762936162e3cbbe8d3709dfd13.png)
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/7504367f0824a3690364f2ad1b82f6cf203f5710f0dca13ab64832861f80171c.png)
+
+```text
+Ana Paula, [2026.12.21 16:48]
+[ Foto ]
+
+luckmorais, [2026.12.21 16:48]
+Salário e comissões na conta, obrigado James
+
+Pri, [2026.12.21 16:48]
+obrigada James Vick pelo salário!
+
+gela, [2026.12.21 16:48]
+[ Foto ]
+
+Jessé, [2026.12.21 16:48]
+[ Vídeo ]
+
+Luciana, [2026.12.21 16:49]
+[ Arquivo : IMG_2341.PNG ]
+
+gela, [2026.12.21 16:50]
+Ajudei o meu amigo a comprar o dispositivo T5, e ele conseguiu juntar-se ao TIMI sem problemas como parceiro. Ele também pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu ainda recebo uma recompensa extra de 50% sobre a comissão. 😊
+
+TIMI, [2026.12.21 16:50]
+[ Vídeo ]
+
+TIMI, [2026.12.21 16:50]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+gela, [2026.12.21 16:51]
+[ Foto ]
+
+anny gabrielly, [2026.12.21 16:51]
+[ Foto ]
+
+Edgar, [2026.12.21 16:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5247f6b6f8fb01a7bb1f90b0a813e4925329d0762936162e3cbbe8d3709dfd13.png)
+[Contexto 2](../../assets/originals/7fd2cfff42328ceaba6567d192328293d4080382000f9a55930cb907a6c2291d.png)
+[Contexto 3](../../assets/originals/9b86676e9f59d684a69e7dce90e8136756a8a88a80feee84f59b888d46fa32b4.png)
+[Contexto 4](../../assets/originals/81ea3ad6782b7c46aeb658ae9a8916076fc376808af1f7e0cc0307dee992e8a2.png)
+[Contexto 5](../../assets/originals/223298e5e44adfbc929f71766029bd697cde060ec8b6dfd2f771269c02f696bf.png)
+[Contexto 6](../../assets/originals/34a9f6b0daf1f17bf65c22c92fe0850dc931add96fc49a4325d90a04f8c41b6d.png)
+[Contexto 7](../../assets/originals/7ca0371b119beedc741188c4c2a6814fd35f6692781d9f0f377bcc56ca7faecc.png)
+[Contexto 8](../../assets/originals/7504367f0824a3690364f2ad1b82f6cf203f5710f0dca13ab64832861f80171c.png)
+
