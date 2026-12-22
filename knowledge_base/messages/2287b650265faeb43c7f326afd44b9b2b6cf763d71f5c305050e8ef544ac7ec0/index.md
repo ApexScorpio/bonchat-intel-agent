@@ -5284,3 +5284,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9b200cfd8099710be65bec02add523c6cc2031a0d11ff3990451ddef93cad67e.png)
 [Contexto 8](../../assets/originals/438cf1731ae9be7ab62e9b70c258f006244ba85403888678bc8b6c12dd3af532.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/39de048500e910e72a7a178f55ed9dd1eaaacc301a299c2810cfead509633243.png)
+
+```text
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+
+Lilia, [2026.12.21 17:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/438cf1731ae9be7ab62e9b70c258f006244ba85403888678bc8b6c12dd3af532.png)
+[Contexto 2](../../assets/originals/c3a965ae0e30141c58f7a1b9fd65e66975cc0c9e6e0f3c99f3f36f23958a2b4c.png)
+[Contexto 3](../../assets/originals/7d55988cf16d15b31ed16032173ae35f48c3d625ee031181a611d5ed562c0b89.png)
+[Contexto 4](../../assets/originals/5b0b13a8c70c850c98fe81362aca57cd97534508299f27993137590b817b187f.png)
+[Contexto 5](../../assets/originals/785ebe043877535a060a91b559d8ed9b8f93dd822c72248dc310e011e56f0f1c.png)
+[Contexto 6](../../assets/originals/14628d1da68890214cb5fd8247f9da4f5f15395a16885ff54b0d4d7a39e6682b.png)
+[Contexto 7](../../assets/originals/914a85163fed705017436983d415c596151bba64702919c3e96e468784c7f398.png)
+[Contexto 8](../../assets/originals/39de048500e910e72a7a178f55ed9dd1eaaacc301a299c2810cfead509633243.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/48c23922f71e9c469b8d74b4b2866f05f4527becc3369529d2d190e1bf1c2274.png)
+
+```text
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/39de048500e910e72a7a178f55ed9dd1eaaacc301a299c2810cfead509633243.png)
+[Contexto 2](../../assets/originals/da6ba410308cacf74ac865f6608fab391e5efa1436568c2661f50c41e0e784a7.png)
+[Contexto 3](../../assets/originals/5fee2fa2e75cfa0d7ed6ca6231aec5a73c1c2bd63948fcebfabbfe74d79411f2.png)
+[Contexto 4](../../assets/originals/a8188fee7764b3bc908deac0680f0b26648acef8f4797592d668a5fafa3694b7.png)
+[Contexto 5](../../assets/originals/dbf41a2973294605dbf5e2bbff3de6490597d7e0fa7d43c75094a3061e096176.png)
+[Contexto 6](../../assets/originals/024627cc5f3be2972b6b51029a97a0f30cdc7e5a373cf14d6c72ae6e16933619.png)
+[Contexto 7](../../assets/originals/cb14ca54e3f981ba640866d90fe9b1c2a810dceeadcaa8b0881281926cd992b1.png)
+[Contexto 8](../../assets/originals/b4ccaedfa331fa6c28aed131b22293704f5d5d1620b86fcf7be6fe9cfbc23daa.png)
+[Contexto 9](../../assets/originals/48c23922f71e9c469b8d74b4b2866f05f4527becc3369529d2d190e1bf1c2274.png)
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/3ca3ad83420efb7d899bf9b7d1043e0f26c40170599134c66a8cd940dcf34b07.png)
+
+```text
+Carlos Brandão, [2026.12.21 17:08]
+[ Foto ]
+
+Lilia, [2026.12.21 17:16]
+Quero expressar a minha sincera gratidão ao nosso melhor gestor, Theodore,pelo apoio e pela ajuda na organização do grande evento de Natal da equipa TIMI, realizado na Quinta do Amor, em Lagoa.
+Graças ao seu apoio, conseguimos proporcionar a todos momentos inesquecíveis de alegria, união e amizade. Além disso, este evento permitiu-nos conquistar novos parceiros para a nossa empresa e fortalecer ainda mais a nossa equipa.
+Muito obrigada, Theodore,pelo apoio e pela confiança! Juntos somos mais fortes! ❤️🙏🏼
+
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48c23922f71e9c469b8d74b4b2866f05f4527becc3369529d2d190e1bf1c2274.png)
+[Contexto 2](../../assets/originals/cdeae7389151470ddb86756d22a72d8befc7aa596cb5162d1ea877a4b4ec9f34.png)
+[Contexto 3](../../assets/originals/6dd380bb27131035fac201a41744956bc9109d7bd623f0550ce508fa86ee253b.png)
+[Contexto 4](../../assets/originals/c0cc10c1402ba0badd56bb45addb08d07d974bf9c430eee84ca4b4b37151889c.png)
+[Contexto 5](../../assets/originals/560a78d3b6f79fb24138851a9f3a6c57a32f82671e53d1fcadb11439c9483321.png)
+[Contexto 6](../../assets/originals/600240f593c1a12e57737ea6b3629113555049bde6787a6b99b56569e47e5bb4.png)
+[Contexto 7](../../assets/originals/551d687b768ed5cee372e63d04912d09f9b24c8789bcdba0ab5241bca2b552cb.png)
+[Contexto 8](../../assets/originals/3ca3ad83420efb7d899bf9b7d1043e0f26c40170599134c66a8cd940dcf34b07.png)
+
