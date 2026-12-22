@@ -6358,3 +6358,197 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bbb963ec96708ae72ca5ab444ffae8d923019927ef1c8320dd1c0986d31dcc6c.png)
 [Contexto 8](../../assets/originals/a3cd527d811b84b5da370c196e217397adcb93194cbb330cdc10e62da8538b63.png)
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/006f2f9ea1b83366fb012ecbebadefb81a1d01575648726415720646e601e4a8.png)
+
+```text
+Márcio Santos, [2026.12.21 17:23]
+salário de agente já está na minha conta.
+obrigado Theodore. Obrigado Timi.
+
+Hugo Valério Assistente, [2026.12.21 17:23]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.21 17:24]
+Já recebi o salário de agente obrigado Timi, obrigado gestor Theodore e obrigado à minha equipa
+
+Emilia Verão, [2026.12.21 17:24]
+[ Foto ]
+
+Emilia Verão, [2026.12.21 17:25]
+Salário já está na conta , obrigada TIMI
+
+Emilia Verão, [2026.12.21 17:25]
+Salário de agente nível 1
+
+Sónia Leal assistente, [2026.12.21 17:28]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.21 17:28]
+Salário de agente recebido 👍
+Agradeço
+
+Franci Mendes, [2026.12.21 17:30]
+Salário de agente recebido 
+Obg Alexey
+
+Franci Mendes, [2026.12.21 17:30]
+[ Foto ]
+
+Fernando B, [2026.12.21 17:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8e747e5e19443ba52b6a8367d6f6babfc21a5aad90a8f132df297fe4a1c871a2.png)
+[Contexto 2](../../assets/originals/5dc8181a305dad7583dac06c94ef3c29dc5bc2d798a1953588accb64b4c1cc23.png)
+[Contexto 3](../../assets/originals/893d7d9bd1ef4d71038fbe1b6ddfb4b0cfa949a7782b1b96f69d55ec0b505bdb.png)
+[Contexto 4](../../assets/originals/fe82e0232c363b3def8ebe01ac79c0a749de351061a7536ec96de11134509a9b.png)
+[Contexto 5](../../assets/originals/e15c54f90c25f670e61d8ba35b66b670475eb1bcfc51595a3af47165b8aea8e3.png)
+[Contexto 6](../../assets/originals/3d0e62edb7b77d048e5e69d1c9746ca730aefbe32357c206dcf1db14a0832fc5.png)
+[Contexto 7](../../assets/originals/fe7ff42f36b205a9021b806d1292d40d5fcb2f5cb0b316a59c1921fa4c5c9c43.png)
+[Contexto 8](../../assets/originals/006f2f9ea1b83366fb012ecbebadefb81a1d01575648726415720646e601e4a8.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/79d603e79b4739fb1f0463f3d91f38165ab375883d9aa7f0cff52e8eeec7dd75.png)
+
+```text
+Lucena, [2026.12.21 17:15]
+[ Foto ]
+
+Lucena, [2026.12.21 17:16]
+Salário recebido 🫡
+
+Dafne Dantas, [2026.12.21 17:16]
+Salário recebido, obrigada
+
+Dafne Dantas, [2026.12.21 17:16]
+[ Foto ]
+
+Carla Loth, [2026.12.21 17:18]
+Salário recebido,  muito obrigada
+
+Carla Loth, [2026.12.21 17:20]
+[ Foto ]
+
+ismael, [2026.12.21 17:20]
+[ Foto ]
+
+Joyce, [2026.12.21 17:21]
+[ Foto ]
+
+ritha, [2026.12.21 17:21]
+[ Foto ]
+
+ritha, [2026.12.21 17:21]
+salário de agente recebido, obrigada James , obrigada Timi 🚀
+
+Joyce, [2026.12.21 17:21]
+Salário na conta
+
+Joyce, [2026.12.21 17:21]
+❤️
+
+Joyce, [2026.12.21 17:21]
+Obrigada James 🥰🙏🏾
+
+Márcio Santos, [2026.12.21 17:23]
+salário de agente já está na minha conta.
+obrigado Theodore. Obrigado Timi.
+
+Hugo Valério Assistente, [2026.12.21 17:23]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.21 17:24]
+Já recebi o salário de agente obrigado Timi, obrigado gestor Theodore e obrigado à minha equipa
+
+Emilia Verão, [2026.12.21 17:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/006f2f9ea1b83366fb012ecbebadefb81a1d01575648726415720646e601e4a8.png)
+[Contexto 2](../../assets/originals/d4eba86a9ffbad6c813fd6380af135254556289c3c27b7258b043da3b44c9a92.png)
+[Contexto 3](../../assets/originals/63648ca8647c74c3af98dded53b205ef5e39a4f403bb8b7c9b1c398b4773f2c2.png)
+[Contexto 4](../../assets/originals/b360f416392867ea20cb361c52ef4d256e890b1489de3dfdd89d6ad1f9c58b86.png)
+[Contexto 5](../../assets/originals/43f11a13733a8a760f360919defecd5e95f23540484667c710a5b40b2b341572.png)
+[Contexto 6](../../assets/originals/c4e413f0d577813de2c7117c5072c5d4fe0769868dfabf715c05996ed2d39f86.png)
+[Contexto 7](../../assets/originals/5d3d3beff0e773f7fc6b23bea0aab3e4fa9644005a4f2ebe1776236941aeb3a4.png)
+[Contexto 8](../../assets/originals/79d603e79b4739fb1f0463f3d91f38165ab375883d9aa7f0cff52e8eeec7dd75.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/70b390a1b79d99d3db411ce38ee06f31db4e0f742e353bf8f0ca797ea4d220a1.png)
+
+```text
+Nicoly, [2026.12.21 17:02]
+[ Foto ]
+
+Nicoly, [2026.12.21 17:02]
+salário recebido 💚🚀🙏🏽
+
+Nicoly, [2026.12.21 17:03]
+obrigada James Vick 💚
+
+Mariana, [2026.12.21 17:04]
+Meu primeiro salário de agente nível 1!!
+Obrigada TIMI e obrigada meu gestor James Vick!
+
+Mariana, [2026.12.21 17:04]
+[ Foto ]
+
+Marcia, [2026.12.21 17:08]
+[ Foto ]
+
+Niine, [2026.12.21 17:08]
+[ Foto ]
+
+Niine, [2026.12.21 17:09]
+mais um pagamento da conta meu agradecimento ao meu Gestor James Vick
+
+Lazara Duarte, [2026.12.21 17:09]
+Salário tá na conta 🤑
+
+Jéssica Ramos, [2026.12.21 17:13]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.21 17:13]
+salário já está na conta obrigada ao meu gestor Theodore 👏🙏
+
+Jéssica Ramos, [2026.12.21 17:13]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.21 17:14]
+hoje solicitei mais um saque, agora é só aguardar 🙏❤️
+
+Lucena, [2026.12.21 17:15]
+[ Foto ]
+
+Lucena, [2026.12.21 17:16]
+Salário recebido 🫡
+
+Dafne Dantas, [2026.12.21 17:16]
+Salário recebido, obrigada
+
+Dafne Dantas, [2026.12.21 17:16]
+[ Foto ]
+
+Carla Loth, [2026.12.21 17:18]
+Salário recebido,  muito obrigada
+
+Carla Loth, [2026.12.21 17:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79d603e79b4739fb1f0463f3d91f38165ab375883d9aa7f0cff52e8eeec7dd75.png)
+[Contexto 2](../../assets/originals/83066906991aceb08d2e70d2c16e6097868a6c3dd805faafada28e81e8a0e704.png)
+[Contexto 3](../../assets/originals/353f688e0f3f9b3c885b0e7153d1d96f2608e2a9f7f2760cc58a91a73d12922a.png)
+[Contexto 4](../../assets/originals/04a94429d37a195faf5bc25251f9bcd01b4b47e465660d171332e08b0a10b36d.png)
+[Contexto 5](../../assets/originals/ba8d5021fa97eaeb63f3c3e1178fa27c738c7150d103961aeb98f156c161ba2a.png)
+[Contexto 6](../../assets/originals/69b5664b59f175a71d8964fa2d98ecc4a01f95eb50566390c931f19cc5ba464e.png)
+[Contexto 7](../../assets/originals/67804c144dd54aa23b343d911b599ae3baf2624935f7a6a114f2aeaa9cca2a12.png)
+[Contexto 8](../../assets/originals/70b390a1b79d99d3db411ce38ee06f31db4e0f742e353bf8f0ca797ea4d220a1.png)
+
