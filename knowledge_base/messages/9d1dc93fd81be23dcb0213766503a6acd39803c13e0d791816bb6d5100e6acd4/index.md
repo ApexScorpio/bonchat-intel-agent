@@ -1827,3 +1827,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/30c8c906fa23e24e0cd71ca2ce461ae3cb7045f1a9d0564d8d741cddf09e969a.png)
 [Contexto 8](../../assets/originals/22e77222a90ade40087a583bde8f8b40930f05e39cc80e98c0dbf0fe8594c6b1.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/7fdaf025112c319f04c48a0cb6f8a4794a01feb55b51611717f63762ca9a2b3a.png)
+
+```text
+Rui Sousa, [2026.12.21 12:08]
+[ Foto ]
+
+Ângelo, [2026.12.21 12:09]
+[ Foto ]
+
+Rui Sousa, [2026.12.21 12:09]
+[ Foto ]
+
+Rui Sousa, [2026.12.21 12:09]
+eu estou na mesma situação
+
+TIMI Mall — Administrador, [2026.12.21 12:09]
+Atenção, todos: se nunca compraram um produto de 100 USDT, podem agora contactar o vosso gestor; ele ajudar-vos-á a solicitar uma vaga de compra.
+
+Se já compraram um produto com benefícios no valor de 100 USDT, então agora já não podem continuar a comprar.
+
+Elisabete Teixeira, [2026.12.21 12:09]
+E qual é a pass correcta??
+
+Sula Fontes, [2026.12.21 12:09]
+tbm não estou conseguindo comprar
+
+Anibel, [2026.12.21 12:09]
+[ Foto ]
+
+Anibel, [2026.12.21 12:09]
+[ Foto ]
+
+Anibel, [2026.12.21 12:09]
+Ajudei os membros da equipa a comprar duas ordens
+
+TIMI Mall — Administrador, [2026.12.21 12:10]
+A palavra-passe de transação inicial de cada pessoa é 123456. Se agora introduzir 123456 e aparecer erro, tem de contactar o seu gestor para o ajudar a repor a palavra-passe.
+
+TIMI Mall — Administrador, [2026.12.21 12:10]
+Atenção, todos: se nunca compraram um produto de 100 USDT, podem agora contactar o vosso gestor; ele ajudar-vos-á a solicitar uma vaga de compra.
+
+Se já compraram um produto com benefícios no valor de 100 USDT, então agora já não podem continuar a comprar.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18089d3dec3c3c1cc47f3b45ce6d50b4192e87dcdbebbe2959b9379e0deb7f2b.png)
+[Contexto 2](../../assets/originals/bf7779f2ea304af173b2d076b91169b92d9344e8e12dfba7df1be0aa2c059f51.png)
+[Contexto 3](../../assets/originals/c3fccfe05b423d0055da6b23e7788becd8e57e91bac608355e2afa03f29d0e81.png)
+[Contexto 4](../../assets/originals/b0df8ade2a50b241a53d99c2a6fc39b6fed7d60be54509215b16f28049f33242.png)
+[Contexto 5](../../assets/originals/d5b9ed882d16f95e647dc9b6b9cbd6cd99e7ea7a5453dc24079910a156fbcbe3.png)
+[Contexto 6](../../assets/originals/39e207568533ceece13701d5955ddce07bbb6c28074616925cba643be705d4ca.png)
+[Contexto 7](../../assets/originals/72c3fd5ba97b70dbe50d543ebea528075efe629d6755eb783181512cb0945c39.png)
+[Contexto 8](../../assets/originals/7fdaf025112c319f04c48a0cb6f8a4794a01feb55b51611717f63762ca9a2b3a.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/8d83cfe8acd0cbb2e08b2e482ff70c4c67adbf3afb88a7aa21273821dd2e5c03.png)
+
+```text
+Fabio Alexandre, [2026.12.21 12:06]
+eu estou na mesma situacao
+
+Fabio Alexandre, [2026.12.21 12:06]
+nao consigo comprar
+
+Elisabete Teixeira, [2026.12.21 12:07]
+[ Foto ]
+
+Elisabete Teixeira, [2026.12.21 12:07]
+@TIMI Mall — Administrador também não consigo comprar
+
+Fabio Alexandre, [2026.12.21 12:08]
+[ Foto ]
+
+Fabio Alexandre, [2026.12.21 12:08]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 12:08]
+A sua palavra-passe de transação está errada.
+
+Rui Sousa, [2026.12.21 12:08]
+[ Foto ]
+
+Ângelo, [2026.12.21 12:09]
+[ Foto ]
+
+Rui Sousa, [2026.12.21 12:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7fdaf025112c319f04c48a0cb6f8a4794a01feb55b51611717f63762ca9a2b3a.png)
+[Contexto 2](../../assets/originals/3fb6a7cf417c67dd29c5988150fb36dd2e7237ec76d5117a31dcc15bff535d08.png)
+[Contexto 3](../../assets/originals/391330f4643edda4a4d1b6276102c7ce52caef4c9789ac1a179ecf722c3a35d8.png)
+[Contexto 4](../../assets/originals/abef63b4e5854319606dea4c2dee32b5a943428299ef1e2125fe9fc2119f37c7.png)
+[Contexto 5](../../assets/originals/e8e3f797409f795fa98b39ebba768f6095682a940b261b7b67aa854e95bfb800.png)
+[Contexto 6](../../assets/originals/3c6f6f5a994dca8b6f9df2c33b9ac7ea3158545add3c7f3610b0b5ae6560a9eb.png)
+[Contexto 7](../../assets/originals/8981c5231989e7a71a038cd682f3672485efe3c8c11e04d0bb91486efee469d0.png)
+[Contexto 8](../../assets/originals/8d83cfe8acd0cbb2e08b2e482ff70c4c67adbf3afb88a7aa21273821dd2e5c03.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/19889b238d22f8966f6be0d5646d0c5c211f1f01f0f02ae93268eb1daac1dc84.png)
+
+```text
+Fátima Pires, [2026.12.21 12:04]
+[ Foto ]
+
+Paula Costa, [2026.12.21 12:04]
+Estava ainda a barra por encher e não deixa comprar
+
+Mena, [2026.12.21 12:04]
+aconteceu igual comigo ainda ontem e hoje
+
+TIMI Mall — Administrador, [2026.12.21 12:04]
+Atenção, todos: se nunca compraram um produto de 100 USDT, podem agora contactar o vosso gestor; ele ajudar-vos-á a solicitar uma vaga de compra.
+
+Ao investir 100 USDT, ao fim de 3 dias podem levantar o capital de 100 USDT + 25 USDT de rendimento, num total de 125 USDT.
+
+Se forem agentes recém-promovidos e gastarem 100 USDT, ao fim de 3 dias receberão o capital de 100 USDT + 45 USDT de rendimento.
+
+TIMI Mall — Administrador, [2026.12.21 12:05]
+Pode enviar-me uma captura de ecrã para eu ver.
+
+Paula Costa, [2026.12.21 12:05]
+[ Foto ]
+
+Paula Costa, [2026.12.21 12:06]
+[ Foto ]
+
+Sérgio, [2026.12.21 12:06]
+[ Foto ]
+
+Fabio Alexandre, [2026.12.21 12:06]
+eu estou na mesma situacao
+
+Fabio Alexandre, [2026.12.21 12:06]
+nao consigo comprar
+
+Elisabete Teixeira, [2026.12.21 12:07]
+[ Foto ]
+
+Elisabete Teixeira, [2026.12.21 12:07]
+@TIMI Mall — Administrador também não consigo comprar
+
+Fabio Alexandre, [2026.12.21 12:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d83cfe8acd0cbb2e08b2e482ff70c4c67adbf3afb88a7aa21273821dd2e5c03.png)
+[Contexto 2](../../assets/originals/8c75d529c421c77e1979cebae571716c8ec76a6e7acf0602629ad787c0230237.png)
+[Contexto 3](../../assets/originals/4296fdddc6f4bfde1c5e9995194738bf816d9e3413a2b7c802a028fd00d04677.png)
+[Contexto 4](../../assets/originals/e401bc31b190dbf7250db82b6af7987d2943878e65dfb48d574e332b89385628.png)
+[Contexto 5](../../assets/originals/91037c13be3dc86811446c534ddd05152f3c98773496cc55bb460fda635de076.png)
+[Contexto 6](../../assets/originals/dc5d6614c90f22495b0437908accdf44a552b4234f5a0a0e985be87376184480.png)
+[Contexto 7](../../assets/originals/f822095702b6b21952fda79b008ee7daaac2e8f6e0b3ab891aa949113b5b8767.png)
+[Contexto 8](../../assets/originals/19889b238d22f8966f6be0d5646d0c5c211f1f01f0f02ae93268eb1daac1dc84.png)
+
