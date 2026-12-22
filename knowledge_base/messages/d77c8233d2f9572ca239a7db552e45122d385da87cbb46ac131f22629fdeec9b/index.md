@@ -243,3 +243,179 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c6a8a0ac48236ff9c797d2b45610225372a1f67002ef2ea58c8c1b30704325bb.png)
 [Contexto 8](../../assets/originals/a311452fa660cddb17a8066369d325f41f92e657031b8d0c66295aaecc87308f.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/4476f8a99724ae3326a19cb45d8bbd841fc2d5e3212c40b861f56f3a15eba698.png)
+
+```text
+Ferr.:, [2026.12.21 20:49]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:49]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.21 20:49]
+Salário agente recebida
+
+Theodore, [2026.12.21 20:49]
+A reunião do grupo 68 está quase a começar.
+
+Mónica Pinheiro, [2026.12.21 20:49]
+ok obgd Theodore
+
+Ferr.:, [2026.12.21 20:50]
+Estaremos lá patrão
+
+Junior Almeida, [2026.12.21 20:51]
+Bateu na trave duas vezes o meu Número
+
+Noleto, [2026.12.21 20:51]
+Estaremos lá
+
+Junior Almeida, [2026.12.21 20:51]
+580 Bateu 582 e 578 🤭🤭🤭
+
+Morais.H, [2026.12.21 20:51]
+Muitos parabéns à nossa Lili 👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Ferr.:, [2026.12.21 20:51]
+Show
+
+lauri, [2026.12.21 20:52]
+Salário agente recebida
+
+Agnalda, [2026.12.21 20:52]
+Sim chefe
+
+lauri, [2026.12.21 20:52]
+[ Foto ]
+
+Solange, [2026.12.21 20:59]
+[ Foto ]
+
+Solange, [2026.12.21 20:59]
+Salário de agente é reembolso de jantar
+
+Noleto, [2026.12.21 21:17]
+[ Foto ]
+
+Noleto, [2026.12.21 21:17]
+Salário de agente recebido
+
+Ludmila, [2026.12.21 21:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a311452fa660cddb17a8066369d325f41f92e657031b8d0c66295aaecc87308f.png)
+[Contexto 2](../../assets/originals/df25df79a2bc1bfbc1fd8efdb579c9345d5b1b7ca2a9910ea6fa097317be3f68.png)
+[Contexto 3](../../assets/originals/d84ece91d276a3236efbece8a694ad2156ed12da5a66cefe4d661477d8cc9ec0.png)
+[Contexto 4](../../assets/originals/99fe9978bc880063f7f8ec17d57d832aae4ee8b38e069576356284cfdf7add1a.png)
+[Contexto 5](../../assets/originals/e02a3f39df4002de86731637d6346e1081b0350fa6b96f96443708bb30706cad.png)
+[Contexto 6](../../assets/originals/43c8383e01f4629dd0b1e219d24ac027f47c4adcd8ece8a89b02d42d1c82b82a.png)
+[Contexto 7](../../assets/originals/4476f8a99724ae3326a19cb45d8bbd841fc2d5e3212c40b861f56f3a15eba698.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/6c49609ee7ad79962d37669ad6b824dab91b72c958ba091ccf849f5397470794.png)
+
+```text
+Agnalda, [2026.12.21 20:42]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:43]
+[ Foto ]
+
+julio fonseca, [2026.12.21 20:43]
+boa noite
+
+Theodore, [2026.12.21 20:47]
+A nossa equipa voltou a ganhar um iPhone 18. Todos precisam de ir ao grupo do Jonathan dar os parabéns à Liliana.
+
+Theodore, [2026.12.21 20:47]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.21 20:48]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:49]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:49]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:49]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.21 20:49]
+Salário agente recebida
+
+Theodore, [2026.12.21 20:49]
+A reunião do grupo 68 está quase a começar.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4476f8a99724ae3326a19cb45d8bbd841fc2d5e3212c40b861f56f3a15eba698.png)
+[Contexto 2](../../assets/originals/2a2dd1aa189123043726e56a5ebd4847da947e3203d07c2f9ab1931283fea603.png)
+[Contexto 3](../../assets/originals/011303ebdd6d28e203a36c138568d711bb20bb518ad1b9a101a5ac313579aae7.png)
+[Contexto 4](../../assets/originals/a492d3a8f78e915e53d4c77d701a5e022206e959379dd6292ce4e5fe2f4ed7bc.png)
+[Contexto 5](../../assets/originals/70850118130af47f309b1956ed1ae9586404878b6c75df2c1f1b36899bf9e880.png)
+[Contexto 6](../../assets/originals/2075e8444a76495982fcdbbfeb022f55e5f0f1c16eea180e90f91f14831272ec.png)
+[Contexto 7](../../assets/originals/0a8a859d674aa41e3f696d210f2960846d3c1c368d1d9cadac739ddcd557e679.png)
+[Contexto 8](../../assets/originals/6c49609ee7ad79962d37669ad6b824dab91b72c958ba091ccf849f5397470794.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/e95e88b73a2edc2b688850082c9c8140a2efb3fa50e0a3f32caae5a502ea4bde.png)
+
+```text
+maria quintinhas, [2026.12.21 20:37]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:37]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 20:38]
+[ Foto ]
+
+Xinha, [2026.12.21 20:39]
+boa noite
+
+Pedro Santos, [2026.12.21 20:41]
+Boa noite
+
+Paula Silva, [2026.12.21 20:41]
+[ Foto ]
+
+Theodore, [2026.12.21 20:42]
+Devem partilhar a captura de ecrã do resultado da transmissão em direto no grupo 68.
+
+Ferr.:, [2026.12.21 20:42]
+Suei
+
+Ferr.:, [2026.12.21 20:42]
+Show
+
+Agnalda, [2026.12.21 20:42]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:43]
+[ Foto ]
+
+julio fonseca, [2026.12.21 20:43]
+boa noite
+
+Theodore, [2026.12.21 20:47]
+A nossa equipa voltou a ganhar um iPhone 18. Todos precisam de ir ao grupo do Jonathan dar os parabéns à Liliana.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c49609ee7ad79962d37669ad6b824dab91b72c958ba091ccf849f5397470794.png)
+[Contexto 2](../../assets/originals/560a8e411397c04eb4e388108ab795a95fd8466c6959c8383da8d0d372879045.png)
+[Contexto 3](../../assets/originals/587453032a88e636849892f75f47a409979c09e575272cb4e65c00156c1c0414.png)
+[Contexto 4](../../assets/originals/c09aeecce6a972e0bb28a51118677e2de1873e94ff66f14326fc89f81bee2f4a.png)
+[Contexto 5](../../assets/originals/9b551288211c297fbcba313e3c9eb304a6cafcd87c476ba6ea7f1599808e184d.png)
+[Contexto 6](../../assets/originals/b87eb8e4a9cc1730924cb8119d28dd0869d485e485249fc97fcce3f9319ac3a2.png)
+[Contexto 7](../../assets/originals/201af6b40b68701653aa3f0049e95642a98f54185b4224aead6903874e44c409.png)
+[Contexto 8](../../assets/originals/e95e88b73a2edc2b688850082c9c8140a2efb3fa50e0a3f32caae5a502ea4bde.png)
+
