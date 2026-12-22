@@ -15608,3 +15608,183 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/594b7b4c89c66db304fe1ae39f270309aa35f531df53c57b6a1704ed142f0001.png)
 [Contexto 8](../../assets/originals/c0451bd3bbcbae880c5b2a2fe84db2ebb4683932f1756ac02036fddd255259aa.png)
 
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/1fe1dbcc191badd7dbdc13c22c0a493a74c06bca7672c04cbb629b5520a042b7.png)
+
+```text
+Mary, [2026.12.21 14:35]
+[ Foto ]
+
+Mary, [2026.12.21 14:35]
+[ Foto ]
+
+Mary, [2026.12.21 14:37]
+Ajudei o meu amigo a comprar o dispositivo T4. Ele pode usufruir de 5 dias de rendimentos do dispositivo T5, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+Mary, [2026.12.21 14:37]
+[ Foto ]
+
+Mary, [2026.12.21 14:38]
+Olá a todos, sou a Mary. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Deb, [2026.12.21 14:40]
+uhul 👏🏼
+
+Josefina, [2026.12.21 14:41]
+Boa tarde
+
+Joana Victória💎, [2026.12.21 14:41]
+[ Foto ]
+
+Joana Victória💎, [2026.12.21 14:41]
+Bom dia Parceiros TIMI.
+
+Na reunião  organizada   pela  Raquel Raimundo, eu e vários parceiros da minha equipa tivemos o prazer de ser convidados a participar. 
+Foi um momento muito especial, cheio de união, partilha e boa energia.
+
+A Raquel fez um balanço muito positivo e com muito orgulho do desempenho da sua equipa durante o ano de 2026 .
+ Reconhecendo  o esforço e dedicação  que cada um colocou neste projeto.
+
+O Fernando, com a sua  visão empresarial anunciou que está a desenvolver um novo modelo de financiamento para a aquisição de equipamentos TIMI, que irá apresentar brevemente. 
+Uma novidade que será  uma mais valia para os parceiros e a TIMI.  
+
+No final, como estamos nesta época tão mágica de Natal, todos recebemos pequenas lembranças, oferecidas com muito carinho. 
+
+Foi uma reunião verdadeiramente especial, que nos deixou o coração cheio e ainda mais unidos como equipa.
+
+Obrigada Raquel 🥰
+Obrigado Fernando / Centro Formação  Carnaxide.
+Na TIMI estamos sempre a evoluir . 💎
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c0451bd3bbcbae880c5b2a2fe84db2ebb4683932f1756ac02036fddd255259aa.png)
+[Contexto 2](../../assets/originals/df2a0ecd1b3c8775dfe44ed510e14419eeb0fc59473467d214f4d601c572a189.png)
+[Contexto 3](../../assets/originals/b855ac877e7b3c3deda3ac485cff116966ef3cf40ac88f3bc74f102ffca07baa.png)
+[Contexto 4](../../assets/originals/a6829c8ab8f9af0f8209e55c14b56229679bc5d608c08c30774717ce997e325f.png)
+[Contexto 5](../../assets/originals/30ba39f596e514f31caed757d4e63e1f55e107051b2123b8dd140de84779b3c7.png)
+[Contexto 6](../../assets/originals/0a1941114ea295036db74938cc6d80c91091088243c1412caf7d752b34efcc55.png)
+[Contexto 7](../../assets/originals/1aeb96991948818fe06d2c5ff109b72da859b8b1f3326b9e52cb57711acb7584.png)
+[Contexto 8](../../assets/originals/1fe1dbcc191badd7dbdc13c22c0a493a74c06bca7672c04cbb629b5520a042b7.png)
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/6aa826a5dc5db58db6b5d3e401fbca959753a23efd07d46158bb8673276c5be0.png)
+
+```text
+PROSPERA, [2026.12.21 14:29]
+[ Foto ]
+
+PROSPERA, [2026.12.21 14:29]
+[ Foto ]
+
+miss, [2026.12.21 14:31]
+👏🏻👏🏻
+
+Dani, [2026.12.21 14:33]
+👏👏
+
+TIMI--NO.08, [2026.12.21 14:34]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 14:34]
+🎉🎉🎉Parabéns ao Rui pela promoção a S Elite!
+💰 Obteve com sucesso 300 USDT de recompensa Elite por formação de equipa! 💰
+
+Mary, [2026.12.21 14:35]
+[ Foto ]
+
+Mary, [2026.12.21 14:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1fe1dbcc191badd7dbdc13c22c0a493a74c06bca7672c04cbb629b5520a042b7.png)
+[Contexto 2](../../assets/originals/5ae1091781e348c905327b43f7a17a858c694bbda5b88815e6409799b5d93534.png)
+[Contexto 3](../../assets/originals/61090abfe2f1a5ec12fd2919baf02cbd8dcb2f5d67d63a06f27c1cce6e9b2446.png)
+[Contexto 4](../../assets/originals/84643526e43118fd93d876fedf06dbfb3ebfeb87ec79e9f565af85060793d194.png)
+[Contexto 5](../../assets/originals/f3ad96307311f764274deaf2863554365549f2772ee0be4615604fc94b643512.png)
+[Contexto 6](../../assets/originals/2f614ce37aa33ac94734fc3c23c18d24661b91fe3d2a016d2430e96fb727ff3c.png)
+[Contexto 7](../../assets/originals/e4f8a206f26ae22c197313f4c65f85a9818881de955222c418881c04a714dd7a.png)
+[Contexto 8](../../assets/originals/6aa826a5dc5db58db6b5d3e401fbca959753a23efd07d46158bb8673276c5be0.png)
+
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/24a42ecf5772389a02b0b925455f77d71f0acf0a8ecf7fedb9747bc1458ada44.png)
+
+```text
+Lainam, [2026.12.21 14:21]
+[ Foto ]
+
+Lainam, [2026.12.21 14:22]
+Olá a todos, sou a Lainam. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+bicicleta, [2026.12.21 14:23]
+Equipe TIMI - Borges - Brazil - Prof. Leó.
+
+bicicleta, [2026.12.21 14:23]
+https://youtu.be/ht1NhyboTks?is=C3YkfKVuILQLZZHp
+
+bicicleta, [2026.12.21 14:25]
+Equipe TIMI - Borges - Brazil - Prof. Leó.
+https://youtu.be/ht1NhyboTks?is=rj-L9MVRBOPYHBBz
+
+Rodrigo, [2026.12.21 14:27]
+Olá a todos! Sou o Rodrigo.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 326 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+TIMI--NO.08, [2026.12.21 14:27]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 14:27]
+❤️ TIMI — doação de caridade, para que o amor e a ternura caminhem juntos!
+
+A 20 de dezembro de 2026, a TIMI doou alimentos e bens de primeira necessidade ao lar de acolhimento infantil de Hidrolândia, no estado de Goiás, Brasil, levando cuidado e ternura às crianças, e recebeu um certificado de agradecimento emitido pelo lar.
+
+A TIMI não só valoriza o desenvolvimento da empresa, como também dá importância ao cumprimento da responsabilidade social, transmitindo amor e energia positiva através de ações concretas.
+
+Esperamos que cada vez mais parceiros participem em causas de bem-estar público, para que cada gesto de bondade se transforme numa força calorosa, leve esperança a mais pessoas que precisam de ajuda e crie juntos um futuro ainda melhor! ❤️
+
+PROSPERA, [2026.12.21 14:29]
+[ Foto ]
+
+PROSPERA, [2026.12.21 14:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a442feb04383a320eeb397f71d87c55f5a4d66bf487e0dfc946805a3ae322e36.png)
+[Contexto 2](../../assets/originals/ddb8b08d34d322c0d73591935e124f350971f00c375743e6b11344b64ee2b623.png)
+[Contexto 3](../../assets/originals/d99a9d89e2965a035dc8330264a3cce0e81a3e65002bbeb9c62bb0d1286dcfc1.png)
+[Contexto 4](../../assets/originals/079bf54c38ba62ad0131b89cc8cdb455933fcf24d2cca5d1317a09f11de9b752.png)
+[Contexto 5](../../assets/originals/e1b50f13579366e1f15aea8ca3ad1d1e93fcf02c16d27c60f73b9e3bbe3f008d.png)
+[Contexto 6](../../assets/originals/0afaf1749b90eca2ce466ad93d9c36bddaa637cb29b5ffde1ff694eb29e4eef7.png)
+[Contexto 7](../../assets/originals/3c07624b513b6bb9e358367862bfac3fc3bfb7a483d47178f0f940e71a03c7aa.png)
+[Contexto 8](../../assets/originals/24a42ecf5772389a02b0b925455f77d71f0acf0a8ecf7fedb9747bc1458ada44.png)
+
