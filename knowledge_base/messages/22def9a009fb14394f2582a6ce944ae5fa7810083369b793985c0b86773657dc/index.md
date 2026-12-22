@@ -3975,3 +3975,165 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1f5b0d8a9b1f856d762e329fdef42e53ea9218fa2b7cd9b194c0b6dfe2b3a92e.png)
 [Contexto 8](../../assets/originals/79b464bc6097530dcb1da0be9caa1e4598866ee4d05cb550929e2bb91ae2ba26.png)
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/906d5e81947ca498044a1a4c511104cd96fe0d1483da7b49698c22f0414ceeeb.png)
+
+```text
+Helenice, [2026.12.21 20:15]
+[ Foto ]
+
+Lopes, [2026.12.21 20:15]
+[ Foto ]
+
+Muniz, [2026.12.21 20:15]
+boa boit
+
+Muniz, [2026.12.21 20:15]
+noite
+
+bicicleta, [2026.12.21 20:15]
+Bonsoir pessoal por favor a reunião é aqui agora?
+
+Marta Domingos, [2026.12.21 20:15]
+a que esta a decorrer agora no grupo de elite se você ê agente e estar no grupo tem de ir para la senão aguarde para a reunião as 21hrs no 68
+
+Patrícia, [2026.12.21 20:15]
+[ Foto ]
+
+Patrícia, [2026.12.21 20:15]
+[ Foto ]
+
+conceição Portugal, [2026.12.21 20:16]
+[ Foto ]
+
+leo mendes, [2026.12.21 20:16]
+a que horas sai o código
+
+Amirov, [2026.12.21 20:16]
+Qual canal 68?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79b464bc6097530dcb1da0be9caa1e4598866ee4d05cb550929e2bb91ae2ba26.png)
+[Contexto 2](../../assets/originals/092610a4d5ce59ebfff9b47df2579b479461babb46a17fcb575fe0ec3da1538f.png)
+[Contexto 3](../../assets/originals/c27a2342864e3ec258499511465f9a2ddec84adcc36b211c789be292ea394a62.png)
+[Contexto 4](../../assets/originals/ca8a1daa122f18461a44b7592ff94f0210b5df3fe7af61b2bf2bde4ff0f34289.png)
+[Contexto 5](../../assets/originals/fa93dbb4fbe230db6c1198311513d320380d363a5755064df67c4bf86c2cb9e8.png)
+[Contexto 6](../../assets/originals/29ed1df9e56bcaf7c54f790046c3a5b743ccdbfa5928f0921176302c8ac48ef9.png)
+[Contexto 7](../../assets/originals/8f628ed3470feff5b0d5f0a566cf47fc57f468126f1a7b7e8036774fe67c11fa.png)
+[Contexto 8](../../assets/originals/4f2a8d08a3f259aaf61092fbe640f7fe003a1544d09730e0b7fd407d2918908f.png)
+[Contexto 9](../../assets/originals/906d5e81947ca498044a1a4c511104cd96fe0d1483da7b49698c22f0414ceeeb.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/8a28f36edd5e0cc4e8a4d1134388079191eb5e34d019d268f0a2eb6da9206776.png)
+
+```text
+mariocosta, [2026.12.21 20:13]
+[ Foto ]
+
+Hugo, [2026.12.21 20:14]
+Oji á reunião às 21 horas no 68
+
+Dudinha, [2026.12.21 20:14]
+A reunião é só para Agentes ?????
+
+Snejana, [2026.12.21 20:14]
+[ Foto ]
+
+nadine, [2026.12.21 20:14]
+Alexey
+
+baltazar, [2026.12.21 20:14]
+Boa noite
+
+Balde, [2026.12.21 20:15]
+Boa noite
+
+Helenice, [2026.12.21 20:15]
+[ Foto ]
+
+Lopes, [2026.12.21 20:15]
+[ Foto ]
+
+Muniz, [2026.12.21 20:15]
+boa boit
+
+Muniz, [2026.12.21 20:15]
+noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/906d5e81947ca498044a1a4c511104cd96fe0d1483da7b49698c22f0414ceeeb.png)
+[Contexto 2](../../assets/originals/d6f8edbb996cd7aca09cd8307787c740240b7b550d88c1b8ebe6d8ca1db481b5.png)
+[Contexto 3](../../assets/originals/61ddeaa39cd452c3364cb77cdb3d796d41582092ef4f0c3e1289a109940cc8ae.png)
+[Contexto 4](../../assets/originals/1469156307fb7e049dae3af051c104ca0e16b54a625c74533072c0d9be81dfaf.png)
+[Contexto 5](../../assets/originals/5c7581fdcfa6814523b3d9e7229c1323279690530e2fbcadda9450771fad03d2.png)
+[Contexto 6](../../assets/originals/9e483742a609bd4aff2851e605c9a5afe3ca59c31f32b841aa8925a164bf0c8b.png)
+[Contexto 7](../../assets/originals/7050d584c7aebd90b4c377bf6dea89ae4efea1f84cfa6cb7c91e455ad83826ee.png)
+[Contexto 8](../../assets/originals/8a28f36edd5e0cc4e8a4d1134388079191eb5e34d019d268f0a2eb6da9206776.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/201d74758c18c24cdec16deb781ccde53fa95ec74445244adaeb0a0c24f29855.png)
+
+```text
+Marta Domingos, [2026.12.21 20:12]
+a reuniao ê ás 21hrs no 68
+
+Amirov, [2026.12.21 20:13]
+Como entrar no elite ?
+
+sarah, [2026.12.21 20:13]
+Reunião é somente para os agentes
+
+paka, [2026.12.21 20:13]
+Vamos só ficar aqui no grupo nosso diretor Jonathan está a caminho e com boas notícias Vamos ter paciência por favor
+
+Di@n@ Ferreir@💖, [2026.12.21 20:13]
+tens que ser agente e o teu gestor te coloca nesse grupo
+
+Iulian ghet, [2026.12.21 20:13]
+📢 Aviso de reunião de elite organizada pelo diretor-geral Jonathan
+
+Hora da reunião: 21 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Fénix Infinity, [2026.12.21 20:13]
+[ Foto ]
+
+lucio, [2026.12.21 20:13]
+boa noite
+
+bicicleta, [2026.12.21 20:13]
+Bonjour Çava? É Theodore. Perfeito!
+
+mariocosta, [2026.12.21 20:13]
+[ Foto ]
+
+Hugo, [2026.12.21 20:14]
+Oji á reunião às 21 horas no 68
+
+Dudinha, [2026.12.21 20:14]
+A reunião é só para Agentes ?????
+
+Snejana, [2026.12.21 20:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef846ce079e8d79f241be1d0215ca8c914ef0e9a0cf1241800c290df9517f9df.png)
+[Contexto 2](../../assets/originals/c7379953d9677643ce352f6eac60446da7dc20bd46fdbd3159ac0f6fb9ca11dc.png)
+[Contexto 3](../../assets/originals/990aa8ad7fc63db095c547e4fe0df8601a7feee9ccb762c7df550d659bb23c36.png)
+[Contexto 4](../../assets/originals/7400d4967d010c034c48b058f72398da22e0ab0bdbccb6c94bfcd5ed136c4d17.png)
+[Contexto 5](../../assets/originals/11f4fe733e3785b7311b61cedb682a346f6dac18b96cdff65645080e74d32675.png)
+[Contexto 6](../../assets/originals/2b0268f7f3544a094b2980fe45ae96ff8ce8bc3a55cbfe5e774e6d46b107ea0e.png)
+[Contexto 7](../../assets/originals/4ae4a84c39b7afc8c869508ce9b11e9f723cb59307623604a898bfea15e56a2a.png)
+[Contexto 8](../../assets/originals/201d74758c18c24cdec16deb781ccde53fa95ec74445244adaeb0a0c24f29855.png)
+
