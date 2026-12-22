@@ -1578,3 +1578,204 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d29f6006fe889be67038009eccc520430e55e03bca13342ed6ac089fb3326929.png)
 [Contexto 8](../../assets/originals/b976bf73e897ac0f808266946ef906757e184bf4d8f5127b2de8eda1ad2e91ed.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/4a717eee1ebd4eadcd26503fadafeb7dbee496ecdaad5f8186ec1853954c8710.png)
+
+```text
+Victor De Avila, [2026.12.21 21:15]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:15]
+[ Foto ]
+
+Meire, [2026.12.21 21:15]
+se nao respeitam o local de trabalho com certeza nao respeitam lugar nenhum
+
+Micaela Meireles, [2026.12.21 21:16]
+[ Foto ]
+
+Meire, [2026.12.21 21:16]
+[ Foto ]
+
+Cart, [2026.12.21 21:16]
+boa noite
+
+Edgar, [2026.12.21 21:16]
+verdade fogo.e que um dia inteiro isto uma pessoa fica maluca e sem vontade de vir pro chat aprende
+
+Silva, [2026.12.21 21:16]
+Boa noite
+
+Meire, [2026.12.21 21:16]
+verdade
+
+OLIM, [2026.12.21 21:17]
+NAO SE PODE DIZER BOA NOITE E 
+PROIBIDO
+
+Ana Rita, [2026.12.21 21:17]
+Boa noite
+
+Meire, [2026.12.21 21:17]
+[ Foto ]
+
+joao, [2026.12.21 21:17]
+Boa noite!
+
+Marquinhos95, [2026.12.21 21:17]
+Escreve em Alemão,talvez conseguem perceber
+
+Edgar, [2026.12.21 21:17]
+e que eu tou na Timi vai fazer duas semanas e já estou exausto de tanta msg
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b43d6fbd05b5e92f111932d70b05db7ed6c0ec83d84515042e3410f66ea2cec.png)
+[Contexto 2](../../assets/originals/041f47c76b932e559bdc7f6120845394e68dacbbcdcd176397b92062f5fe0323.png)
+[Contexto 3](../../assets/originals/a8643045aaf2ea3dd3319764f82ec4ba8666e020ac566bb4f3a987eb99b63a09.png)
+[Contexto 4](../../assets/originals/9eb6ca2c90b1ffa8a5c3de9148ffe8102c33c091dcfe48810cfedfa169191684.png)
+[Contexto 5](../../assets/originals/3c69d0f2c571599210348eb1e8ee10a1cd74276afbf716a72f962074446e5ad2.png)
+[Contexto 6](../../assets/originals/7d8120cd436bc0a98224707822818ea9c8693990fc461bd4928212550f78c0ee.png)
+[Contexto 7](../../assets/originals/8203ff3ae66cced1f42c8770574c3116055a3bd41a80a9e38c8f3f1a3c932c13.png)
+[Contexto 8](../../assets/originals/41d595724a4f72c7b50490acdfccf883195f2567ff39e0abfb88f74d11561880.png)
+[Contexto 9](../../assets/originals/4a717eee1ebd4eadcd26503fadafeb7dbee496ecdaad5f8186ec1853954c8710.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/8c82a38f173a26c1391021849ff5715d599f15644dc208f2ba095e8ec2e43d6a.png)
+
+```text
+Andreia Lima, [2026.12.21 21:11]
+Boa noite
+
+Fernanda Cavalcante, [2026.12.21 21:11]
+[ Foto ]
+
+Bernardino, [2026.12.21 21:12]
+Boa noite
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:12]
+na Arca de Noé 38
+
+Gustavo, [2026.12.21 21:13]
+boa noite
+
+Cristorrone, [2026.12.21 21:13]
+cada dia velho aprendendo muitas coisas no grupo procuro estar sempre atento nas mensagens, sempre é bom lê de pois responde, Timi MaLL a melhor
+
+Neto, [2026.12.21 21:13]
+boa noite
+
+Conceicao, [2026.12.21 21:14]
+boa noite
+
+Maria, [2026.12.21 21:14]
+presente
+
+João, [2026.12.21 21:14]
+bom dia
+
+Vanda, [2026.12.21 21:15]
+Boa noite
+
+tavares, [2026.12.21 21:15]
+boa noite
+
+Jefferson Neto, [2026.12.21 21:15]
+boa noite
+
+nunes, [2026.12.21 21:15]
+[ Foto ]
+
+Victor De Avila, [2026.12.21 21:15]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:15]
+[ Foto ]
+
+Meire, [2026.12.21 21:15]
+se nao respeitam o local de trabalho com certeza nao respeitam lugar nenhum
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/523d5b14aadde6e62aa793cb47938e21682dfcb7e399279ba8668b7adb91a2d8.png)
+[Contexto 2](../../assets/originals/57c6da7176150e54ac83bb70921e7949c57b38939f352e10047e2f5d033e02e5.png)
+[Contexto 3](../../assets/originals/01b46152f007d1bff9912f5a529a7c7a34f421550f93425c835a87944e364482.png)
+[Contexto 4](../../assets/originals/eb5c2a88768e1f36f421add73c785ef97c808cf5bd32c3bf45f81a4e21b9ca53.png)
+[Contexto 5](../../assets/originals/6c055d6c2d119f7a769e7e759637561412be422ce426257b5200a71bf34ab28f.png)
+[Contexto 6](../../assets/originals/9831303b30fdc7cd65b1a3ca167e089ff304d9e317cbe786aa8de764e179d2a0.png)
+[Contexto 7](../../assets/originals/e9360ce47b2642a1374b4c6ce01da771c33e031bf337381c6a94281dcf1c4d47.png)
+[Contexto 8](../../assets/originals/8c82a38f173a26c1391021849ff5715d599f15644dc208f2ba095e8ec2e43d6a.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/58d5ce6d536e6e9ed89f89799510e5dd0eaa349971702c316819cf20f0439b26.png)
+
+```text
+Meire, [2026.12.21 21:10]
+[ Foto ]
+
+Edgar, [2026.12.21 21:10]
+não sabe ler os comunicados?
+
+Edgar, [2026.12.21 21:10]
+não sabe ler os comunicados?
+não percebe portuguesm
+
+Mikael, [2026.12.21 21:10]
+[ Foto ]
+
+Rui César, [2026.12.21 21:10]
+eu ja acho que o fazem de propósito
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:10]
+mas pode bloquear as notificações,  sabemos as horas de reuniões,  sorteios,  códigos da sorte, live YouTube,  quando podemos comprar no Timi mall. 
+as coisas importantes a administração desde grupo têm sempre guardada na barra acima.
+para nosso descanso mental mais vale isso de que implicar com as pessoas. 
+não se esqueçam que sempre tem pessoas novas a entrar que não sabem as regras e se sentem mal entram num chat novo sem dizer olá!
+
+Ediney007, [2026.12.21 21:11]
+boa noite
+
+PMoraes, [2026.12.21 21:11]
+A reunião já começou
+
+Ediney007, [2026.12.21 21:11]
+boa noite
+
+Sandra de Sá Pereira, [2026.12.21 21:11]
+Onde?
+
+Andreia Lima, [2026.12.21 21:11]
+presente
+
+Carlos Reis, [2026.12.21 21:11]
+Boa noite
+
+Meire, [2026.12.21 21:11]
+ainda nao
+
+Andreia Lima, [2026.12.21 21:11]
+Boa noite
+
+Fernanda Cavalcante, [2026.12.21 21:11]
+[ Foto ]
+
+Bernardino, [2026.12.21 21:12]
+Boa noite
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:12]
+na Arca de Noé 38
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c82a38f173a26c1391021849ff5715d599f15644dc208f2ba095e8ec2e43d6a.png)
+[Contexto 2](../../assets/originals/61a9ef282b196d6fbed90b723cb0253052130350e11647bdc3bf9b4dab450a74.png)
+[Contexto 3](../../assets/originals/deed0d4495cf7d092aca6f615956e702420b4cb896191f6683fe9588d2dce233.png)
+[Contexto 4](../../assets/originals/97c3598aebf40dd5db6588be6ed7e51ae3164532fc5c4bb8602743b4c4caff0f.png)
+[Contexto 5](../../assets/originals/f6f028aeb2a3f22272ad016fad3d225ba0ef497f2939c4b4d2f02226aa1f4d35.png)
+[Contexto 6](../../assets/originals/bd1b8e4c48bbd50a3d623b633f03ae0562c725fa471cc376c29fed1ecb5e5598.png)
+[Contexto 7](../../assets/originals/74ca0ff6f73320972727cf5bb88c71257c766a4fe28ac1a61205bd154351273c.png)
+[Contexto 8](../../assets/originals/58d5ce6d536e6e9ed89f89799510e5dd0eaa349971702c316819cf20f0439b26.png)
+
