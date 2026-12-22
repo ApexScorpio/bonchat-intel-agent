@@ -4428,3 +4428,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c4282a4a5e26be4f92c6761c339d76a9d4a5c03e3589ce9b6b47f461643dd0d7.png)
 [Contexto 8](../../assets/originals/a9fed7c50d99da5fb7a5db55b421fc8bd84f3b517e10921797159216a160f0ab.png)
 
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/0411b76a535e117ed31cd01408b4a01832562446e38226570f7fa20aed6f7b25.png)
+
+```text
+azarela, [2026.12.21 19:59]
+😁
+
+F.lopes, [2026.12.21 19:59]
+equipa Theodore
+
+Julio, [2026.12.21 19:59]
+[ Foto ]
+
+Lucena, [2026.12.21 19:59]
+[ Foto ]
+
+Jessé, [2026.12.21 19:59]
+boa noite
+
+Monica ld, [2026.12.21 19:59]
+[ Foto ]
+
+Wagner, [2026.12.21 19:59]
+[ Foto ]
+
+Patricia, [2026.12.21 19:59]
+boa noite
+
+Eduardo Pita, [2026.12.21 20:00]
+Boa noite
+
+Semedo, [2026.12.21 20:00]
+[ Foto ]
+
+Cláudio da silva, [2026.12.21 20:00]
+[ Foto ]
+
+gelcripto, [2026.12.21 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9fed7c50d99da5fb7a5db55b421fc8bd84f3b517e10921797159216a160f0ab.png)
+[Contexto 2](../../assets/originals/d7f013f89ad4cd409ead2e6c7ee2da5100a2173ee9d2d6d61bd4799adacc9e20.png)
+[Contexto 3](../../assets/originals/a58c9e56edb71de0e9df28adc29bfa3d6b1ea9815b35656370d030c2ac26e859.png)
+[Contexto 4](../../assets/originals/d46f8e636def2d85a8ffc3b37db1cf360dc7e0e4ed5614c01f69d3cbb5e28a5d.png)
+[Contexto 5](../../assets/originals/468371ba970f59141e31fce7bac23c428ef9a76928bf7cad3337d91c0b3e56d3.png)
+[Contexto 6](../../assets/originals/b03b6822b8ebe8bf9c811635be6d809638848ac2cf2c45e21f455682f9a98aaf.png)
+[Contexto 7](../../assets/originals/e57a50eb4389fa081bfc166b4e6a6ebbf9f7e23f66ea6ee5820a66c5dcaf3744.png)
+[Contexto 8](../../assets/originals/0411b76a535e117ed31cd01408b4a01832562446e38226570f7fa20aed6f7b25.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/46bb21a462c56cf6eab6313ada723775ad9a2e0ab61a15ad776b4881312d7df6.png)
+
+```text
+Manuel 👑, [2026.12.21 19:59]
+THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE 😁
+
+melo, [2026.12.21 19:59]
+[ Foto ]
+
+F.lopes, [2026.12.21 19:59]
+boa noite
+
+Tiago Jorge, [2026.12.21 19:59]
+[ Foto ]
+
+CelinaG, [2026.12.21 19:59]
+[ Foto ]
+
+Ana Paula, [2026.12.21 19:59]
+[ Foto ]
+
+azarela, [2026.12.21 19:59]
+😁
+
+F.lopes, [2026.12.21 19:59]
+equipa Theodore
+
+Julio, [2026.12.21 19:59]
+[ Foto ]
+
+Lucena, [2026.12.21 19:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0411b76a535e117ed31cd01408b4a01832562446e38226570f7fa20aed6f7b25.png)
+[Contexto 2](../../assets/originals/449fea8256660bd1be2f6f323b448caa84e55ddd0c83078d9e36d44d855a428e.png)
+[Contexto 3](../../assets/originals/bafaeff5543d6dceac56b36af79ef92d3fa7c3dd709ff2228a3df647dfa54ebe.png)
+[Contexto 4](../../assets/originals/0a1d426d24bc4447f7b37821ef98f073c64e6d3b6f274fba04e081b8da271c32.png)
+[Contexto 5](../../assets/originals/b382dcfd47cb7b417e97ac5309d66ba16b6377a24c571ed5071c8294f0702d72.png)
+[Contexto 6](../../assets/originals/c24e1cde2c3a5c364cc5358ada8d648354358517ed12cfec24f3be3cdf4efd06.png)
+[Contexto 7](../../assets/originals/995b7f0558177b289560fbc05407e0a8bc17ec0d81071b6a21e4812067bc65bc.png)
+[Contexto 8](../../assets/originals/46bb21a462c56cf6eab6313ada723775ad9a2e0ab61a15ad776b4881312d7df6.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/ba0cbc596bac5a7975f09fd1b59884c4a25f5582b7b05142914ecae183cd8ed3.png)
+
+```text
+Lucena, [2026.12.21 19:59]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 19:59]
+boa noite
+
+Cláudio da silva, [2026.12.21 19:59]
+[ Foto ]
+
+Nhaka, [2026.12.21 19:59]
+👍
+
+Mateus, [2026.12.21 19:59]
+boa noite
+
+Edite, [2026.12.21 19:59]
+[ Foto ]
+
+OtaciliaSilva, [2026.12.21 19:59]
+[ Foto ]
+
+Lucena, [2026.12.21 19:59]
+[ Foto ]
+
+Manuel 👑, [2026.12.21 19:59]
+THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE THEODORE 😁
+
+melo, [2026.12.21 19:59]
+[ Foto ]
+
+F.lopes, [2026.12.21 19:59]
+boa noite
+
+Tiago Jorge, [2026.12.21 19:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46bb21a462c56cf6eab6313ada723775ad9a2e0ab61a15ad776b4881312d7df6.png)
+[Contexto 2](../../assets/originals/9851879d1dace569ea94bdd3f2db31dfe5b66165f1d7d0ed39b3fe39324dd53a.png)
+[Contexto 3](../../assets/originals/92094c8f3ea8e78a5b313c05c72bdff6132f3cc59e5a0a86fb3811cb7a90398f.png)
+[Contexto 4](../../assets/originals/3d4d3fd992a045f8527054ba94d555bc46c92f9305427a0bc35f6ebf01d981a0.png)
+[Contexto 5](../../assets/originals/321fdc5241e7ab57ca946d9f666ede58fcbf41119ef2bb2e6d409f3a92f8f193.png)
+[Contexto 6](../../assets/originals/06378f3ab00113fd1d2e3fea83fd93dc748e0093ef4f527a8bf7b061239c54a3.png)
+[Contexto 7](../../assets/originals/d3a21b412ebd9a98f93cf91d5b92a576f6aea4db2c0b7d7caf58eefa880392da.png)
+[Contexto 8](../../assets/originals/ba0cbc596bac5a7975f09fd1b59884c4a25f5582b7b05142914ecae183cd8ed3.png)
+
