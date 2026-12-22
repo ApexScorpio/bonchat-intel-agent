@@ -799,3 +799,267 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a58270e532ba2bc7afa5a7b4adf6b56da0dceba5d2efe7629dc9c9ad69209c32.png)
 [Contexto 8](../../assets/originals/5144afbdb0195b8cd08279f6dacefc6c0a39076a44b965597f185f56f9578c53.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/5f3f9d463814c4288bd52f7cb853956bf07f8497555e74465a21a6dbb3907a4c.png)
+
+```text
+mychel, [2026.12.21 21:47]
+0.68
+
+Brice Cunha, [2026.12.21 21:47]
+Obrigado Theodore
+
+Lopes, [2026.12.21 21:47]
+[ Foto ]
+
+FabioPires, [2026.12.21 21:47]
+Obrigado pela reunião
+
+Luiz, [2026.12.21 21:47]
+obrigada pela reunião
+
+Jorgedias, [2026.12.21 21:47]
+obrigado pela reunião Theodore.
+
+amandaruana, [2026.12.21 21:47]
+0.44
+
+Lucas, [2026.12.21 21:47]
+no pode deus
+
+Kátia, [2026.12.21 21:47]
+obrigada
+
+Carlos Fernandes, [2026.12.21 21:47]
+0,78
+
+maria, [2026.12.21 21:47]
+boa noite a todos
+
+Sílvia Diogo, [2026.12.21 21:47]
+Nosso objetivo:
+2027, sermos o primeiro lugar em Portugal!
+vamos lá pessoal 💪💪💪💪💪
+
+cheila, [2026.12.21 21:47]
+Nao da pra fazer
+
+Said Ali, [2026.12.21 21:47]
+Obrigada pela excelente reunião 👌 Theodore👏🙋
+
+Margarida, [2026.12.21 21:47]
+0.44 obrigada
+
+Josiana, [2026.12.21 21:47]
+boa noite obrigado
+
+Denis Cabral, [2026.12.21 21:47]
+Animadora a reunião. 
+Como sempre... 😏
+Gostei do "sprint" 😁🤑
+
+Tiago, [2026.12.21 21:47]
+obrigado boa noite até amanhã
+
+Olinda, [2026.12.21 21:47]
+Obrigada
+
+susana, [2026.12.21 21:47]
+[ Foto ]
+
+Gabriel, [2026.12.21 21:47]
+Vamos em busca!
+
+Fonseca, [2026.12.21 21:47]
+obrigado Theodore boa noite
+
+RBP, [2026.12.21 21:47]
+beijooo Theodore 🫶🫶🫶🫶🫶
+
+Dja Araujo, [2026.12.21 21:47]
+obrigado
+
+Cunha, [2026.12.21 21:47]
+Obrigado
+
+Cabrita, [2026.12.21 21:47]
+0.09
+
+Julia, [2026.12.21 21:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5144afbdb0195b8cd08279f6dacefc6c0a39076a44b965597f185f56f9578c53.png)
+[Contexto 2](../../assets/originals/0ea8ac317dc13f721417bb62ad1f4d549c880f114ca73b834ea6913229bb467e.png)
+[Contexto 3](../../assets/originals/7ee93e31fb7f2bcaf4ef73671450bccf7275a52db804c57eacab683d6a9efeea.png)
+[Contexto 4](../../assets/originals/6be327a6a9b7f495a51322a307b2e23cd255c0923c9acef6ca72cf1add97faba.png)
+[Contexto 5](../../assets/originals/5e533f6e7934320f16b995cb6a3ea3eb7833d96cf38b1a820cd8d63b4dc9a258.png)
+[Contexto 6](../../assets/originals/07aec1a4c40322d4657af9376351ab076f28ec743bb036d2d4b61ea003f49417.png)
+[Contexto 7](../../assets/originals/009286186d601d2849dd8acfeb9a545e5cfc725f39970a8ae145157f63950210.png)
+[Contexto 8](../../assets/originals/5f3f9d463814c4288bd52f7cb853956bf07f8497555e74465a21a6dbb3907a4c.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/258a4d8f93b56ebb8d39e1db0a440198b390ad44cacd9580a7f3e540fbd0ac9e.png)
+
+```text
+MGouveia, [2026.12.21 21:46]
+Obrigado pela reunião
+
+costa, [2026.12.21 21:46]
+[ Foto ]
+
+Edgar montes, [2026.12.21 21:46]
+Obrigado
+
+Ivanete, [2026.12.21 21:46]
+não consegui pegar
+
+Getúlio Pescada, [2026.12.21 21:46]
+Obrigado
+
+MurilloCosta, [2026.12.21 21:46]
+Obrigada pela reunião Theodoro
+
+Agnalda, [2026.12.21 21:46]
+obrigada patrão
+
+Zânia, [2026.12.21 21:46]
+quase
+
+Guidamota, [2026.12.21 21:46]
+0.7
+
+Armando, [2026.12.21 21:46]
+Juntos rumo à 2027 mais forte
+
+Everton, [2026.12.21 21:47]
+😞
+
+diego, [2026.12.21 21:47]
+ótima reunião Theodore, muito explicativa
+
+MurilloCosta, [2026.12.21 21:47]
+0.21
+
+Laenamalaquias_oficial, [2026.12.21 21:47]
+Muito rápido
+
+rodrigo nascimento, [2026.12.21 21:47]
+Obrigado, vamos a isso, sprint final
+
+Amaral, [2026.12.21 21:47]
+Obrigado
+
+MLAurich, [2026.12.21 21:47]
+[ Foto ]
+
+mychel, [2026.12.21 21:47]
+0.68
+
+Brice Cunha, [2026.12.21 21:47]
+Obrigado Theodore
+
+Lopes, [2026.12.21 21:47]
+[ Foto ]
+
+FabioPires, [2026.12.21 21:47]
+Obrigado pela reunião
+
+Luiz, [2026.12.21 21:47]
+obrigada pela reunião
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f3f9d463814c4288bd52f7cb853956bf07f8497555e74465a21a6dbb3907a4c.png)
+[Contexto 2](../../assets/originals/17b56541cd417643d1994fe0203a763f39cfb367bb1fefc0379aac1922e32246.png)
+[Contexto 3](../../assets/originals/809d0a8b48ad8b4148623510c26990f431b4bea1c35b1e206aa7c4697b5c266f.png)
+[Contexto 4](../../assets/originals/1ffdb81077715c3638c8b0f2d5cd96d1edca7518422019a84ba10c734ecc8c50.png)
+[Contexto 5](../../assets/originals/fa735aab3ebd4b39bfba91965be2e5e7d454c4ae1535761b858d0c5ecb4f64c7.png)
+[Contexto 6](../../assets/originals/6b59ab8b3b8f657cd87c62a1125eabb5056516494b691d51c0ca5088a009f5ec.png)
+[Contexto 7](../../assets/originals/355a5ad0b444c8796b16268aa1a566f35daa86188c1543d517ac313d877af4b1.png)
+[Contexto 8](../../assets/originals/258a4d8f93b56ebb8d39e1db0a440198b390ad44cacd9580a7f3e540fbd0ac9e.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/7d23c9d9495e460ee866d4afcb7e5abcbe38adc9ebbef5c0637212d79d9e6dcc.png)
+
+```text
+Tiago, [2026.12.21 21:46]
+[ Foto ]
+
+Andrea Bispo, [2026.12.21 21:46]
+Olá TIMI,  boa noite. 
+0,52 .
+Obrigado. 🙏
+
+Costa, [2026.12.21 21:46]
+Obrigado pela reunião Theodore
+
+MLAurich, [2026.12.21 21:46]
+[ Foto ]
+
+Elly, [2026.12.21 21:46]
+Obrigada
+
+Marcia Souza, [2026.12.21 21:46]
+Obrigada pela a reunião
+
+Pedro Tomas, [2026.12.21 21:46]
+obrigado, 0.21
+
+vera montes, [2026.12.21 21:46]
+Obrigado
+
+Ramos, [2026.12.21 21:46]
+muito obrigado pelo reunião e pelo premio
+
+laudylene, [2026.12.21 21:46]
+obrigada é boa noite.
+
+Faria, [2026.12.21 21:46]
+obrigado ela reunião
+
+monteiro dos reis, [2026.12.21 21:46]
+obrigado
+
+Alejandra, [2026.12.21 21:46]
+Obrigada pela reunião, Teodoro. A minha terminação foi 68
+
+Relíquia Tioló, [2026.12.21 21:46]
+esgotou
+
+Svitlana, [2026.12.21 21:46]
+Gostaria que a TIMI continuasse a crescer e que a nossa equipa ficasse cada vez maior e mais forte.
+
+Bruno Silva, [2026.12.21 21:46]
+👍
+
+MGouveia, [2026.12.21 21:46]
+Obrigado pela reunião
+
+costa, [2026.12.21 21:46]
+[ Foto ]
+
+Edgar montes, [2026.12.21 21:46]
+Obrigado
+
+Ivanete, [2026.12.21 21:46]
+não consegui pegar
+
+Getúlio Pescada, [2026.12.21 21:46]
+Obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8b5a9bbd19bfc81b91e0247d914df3c0c9e92bd6e360c33240c919a0948946ac.png)
+[Contexto 2](../../assets/originals/a941f68886257a3daf56eaf599073bd2c51b59db5b59117e1488736c0d5a8c84.png)
+[Contexto 3](../../assets/originals/b65e4b0453d560a6cca82f3c43367011c80532b830f0a95f4aeed9c168d6f599.png)
+[Contexto 4](../../assets/originals/e4dd5312079255d0b20833742a6d029f117e650b942479b2f61c95f36cfe0e8e.png)
+[Contexto 5](../../assets/originals/2cb2b228c7dae151cd92e0c38bca8985408d89d40ce5852fbdc6fa68c0594b3d.png)
+[Contexto 6](../../assets/originals/98561ce5a1acaacc9b4878815f4b184ddefedc0d2282e2853617ef47e09c0ed8.png)
+[Contexto 7](../../assets/originals/9a132b0f04601f94428bcbe8f5f1d3e1f32398adc6ab6ec527bf072ed37fbb82.png)
+[Contexto 8](../../assets/originals/7d23c9d9495e460ee866d4afcb7e5abcbe38adc9ebbef5c0637212d79d9e6dcc.png)
+
