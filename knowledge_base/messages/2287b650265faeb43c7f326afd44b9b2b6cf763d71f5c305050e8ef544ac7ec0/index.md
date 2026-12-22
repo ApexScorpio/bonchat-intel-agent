@@ -6145,3 +6145,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dea9c71773cab64494813f872e74d88481bcf4750b35d03b57d2015f8b9afa50.png)
 [Contexto 8](../../assets/originals/66f8bdc6bbd164de2f3e683c09bcc7c0b9280981808d0a8519e192bfc9eb17d4.png)
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/a62664d253f45d85798f2dbef30b490b7cfa1c8f7e8defb29a8e5b88c006363a.png)
+
+```text
+Denis Cabral, [2026.12.21 12:44]
+[ Foto ]
+
+Tiago, [2026.12.21 12:46]
+[ Foto ]
+
+Tiago, [2026.12.21 12:46]
+[ Foto ]
+
+Tiago, [2026.12.21 12:46]
+[ Foto ]
+
+TIMI, [2026.12.21 12:47]
+[ Foto ]
+
+TIMI, [2026.12.21 12:47]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66f8bdc6bbd164de2f3e683c09bcc7c0b9280981808d0a8519e192bfc9eb17d4.png)
+[Contexto 2](../../assets/originals/d8b7a1bd743e470ee96dc27e60ee6f753b993b3ca2a1b922f4c90aec9a09463b.png)
+[Contexto 3](../../assets/originals/15a168f106d88331fe466c391fefeb03d9b269049d59d696f1e73bba452e3a4e.png)
+[Contexto 4](../../assets/originals/1800ac064bf3fc48db2217172599a59f1e16c8bca25465764553bdbad86b610d.png)
+[Contexto 5](../../assets/originals/9311684b83d8904d6c12df9f588267ebc3e5e158e9cfb408856e694cf1b71ff5.png)
+[Contexto 6](../../assets/originals/1371551cf1c6edc419da2445ae97911fb4607819988fbbac8f8bc29d3849599b.png)
+[Contexto 7](../../assets/originals/671ff4f4926e63b932ca13dfb0402ed1ad004ef9558611ceeaa32f2ccb0421bb.png)
+[Contexto 8](../../assets/originals/a62664d253f45d85798f2dbef30b490b7cfa1c8f7e8defb29a8e5b88c006363a.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/906e793f2fc6cccd39ee04638bb28dc606986ddc247f50367ac4754f3791359f.png)
+
+```text
+Junior Almeida, [2026.12.21 12:30]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 12:30]
+Mais um bônus de ativação de loja
+
+Junior Almeida, [2026.12.21 12:30]
+E hoje já estou indo pra outra loja!
+
+Denis Cabral, [2026.12.21 12:44]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 12:44]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 12:44]
+[ Foto ]
+
+Tiago, [2026.12.21 12:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a62664d253f45d85798f2dbef30b490b7cfa1c8f7e8defb29a8e5b88c006363a.png)
+[Contexto 2](../../assets/originals/00a5df791c643661091b42e293ce1b1ca9e2910d66599ae91eee20b9959708c0.png)
+[Contexto 3](../../assets/originals/cd873bbd655286c8f842b0b83412be137b2270b8a50a9d256a03b9776a68f31c.png)
+[Contexto 4](../../assets/originals/738521a0ca68727c7263d17d3c392a6adb6b4a5881efe8babf91655faeb04a98.png)
+[Contexto 5](../../assets/originals/8eb93956370989063e6d3e43b99dca2f1f3b9390a466641c40bb4abb6de74645.png)
+[Contexto 6](../../assets/originals/6a6cc61711af5f9642961ca74c0fb467cf0a0510a5c053311a0c09ae275519b7.png)
+[Contexto 7](../../assets/originals/471b278b6a17a477960fd92d4778221423bf4d5c760899b04a188e9ca1aa8e58.png)
+[Contexto 8](../../assets/originals/906e793f2fc6cccd39ee04638bb28dc606986ddc247f50367ac4754f3791359f.png)
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/28466ef4329a12ba6083e8854d30b150a2ce4612e23811c3147fe28dbc131b5c.png)
+
+```text
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+diego, [2026.12.21 12:29]
+Bom-dia
+
+Junior Almeida, [2026.12.21 12:30]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 12:30]
+Mais um bônus de ativação de loja
+
+Junior Almeida, [2026.12.21 12:30]
+E hoje já estou indo pra outra loja!
+
+Denis Cabral, [2026.12.21 12:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01bdc041cfeb8c6eeb0c26b562e6b5e4912a8875d86dec62a5b4f99aaa8cca48.png)
+[Contexto 2](../../assets/originals/9f215a97a2571eb5adc5d335fba9f54c454ae11ab6cf10d4e083c219004dc4dc.png)
+[Contexto 3](../../assets/originals/1202276f8a1c6c20a03de324494a8ff103319298820b432919c65e3b9f1e79f6.png)
+[Contexto 4](../../assets/originals/870f42f485b95e848729cbd6f6fddf0ff3ccf885023e67f3ed7828a191924aab.png)
+[Contexto 5](../../assets/originals/8ff150d009bbee9936fea791e0669f4e066aa06d8c732b507fc541545698eb2a.png)
+[Contexto 6](../../assets/originals/40e2524b51f92fcc02e0cb5a58e23dab884db444eaf1ba5ab6a5ceef8a87cb36.png)
+[Contexto 7](../../assets/originals/900641d2acae24ec0e5a9cffbdfa1acf96ce8d4f876f3a0a58c0722bc5bd2cc3.png)
+[Contexto 8](../../assets/originals/28466ef4329a12ba6083e8854d30b150a2ce4612e23811c3147fe28dbc131b5c.png)
+
