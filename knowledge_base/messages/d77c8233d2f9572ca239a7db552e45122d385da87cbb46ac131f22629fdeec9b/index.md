@@ -959,3 +959,199 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ddcb51fb85a966e31e5c838f2ad00edd7a61c30025cca22d5f661dde8f755698.png)
 [Contexto 8](../../assets/originals/bdaf63388b5aa688fb2086faafe8a70c94a833c25acd73f6c1d464184967fc45.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/db98b3f80bebfdccf405f56088c1cc01331659339bcd806f847af3a757886fdf.png)
+
+```text
+Theodore, [2026.12.21 00:40]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Theodore, [2026.12.21 10:13]
+Bom dia a todos.
+
+Joao Carvalho, [2026.12.21 10:15]
+Bom dia
+
+Luisa, [2026.12.21 10:15]
+Bom día a q hora es la reunion de agentes
+
+Maria Esteves, [2026.12.21 10:16]
+Bom dia a si e também a toda a sua equipa
+
+Santiago, [2026.12.21 10:29]
+Bom dia.
+
+Theodore, [2026.12.21 10:37]
+Esta noite é a reunião de agentes e também é quando se pagam os salários dos agentes. Todos devem avisar-se uns aos outros e avisar os agentes da equipa para prestarem especial atenção às informações do grupo de agentes.
+
+Theodore, [2026.12.21 10:37]
+Depois de receberem o salário, tirem uma captura de ecrã e partilhem-na no grupo logo que possível.
+
+Bruno, [2026.12.21 10:51]
+sim senhor
+
+Paula Ferreira, [2026.12.21 11:09]
+Bom dia
+
+MurilloCosta, [2026.12.21 11:11]
+Bom dia
+
+Santiago, [2026.12.21 11:17]
+Já Informei todos os agentes.
+
+Marco Cattoi, [2026.12.21 11:28]
+bom dia
+
+Morais.H, [2026.12.21 12:29]
+🫡
+
+Morais.H, [2026.12.21 12:30]
+🫡
+
+Junior Almeida, [2026.12.21 12:30]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 12:30]
+Mais um bônus de ativação de Loja!
+
+Theodore, [2026.12.21 12:39]
+Ultimamente há bastantes membros que ficam muito tempo sem entrar e também não participam nas reuniões do grupo. Alguns membros novos nem sequer sabem como iniciar o código. Todos os agentes precisam de procurar ativamente saber a razão e fazer o acompanhamento em tempo útil. A empresa precisa de parceiros que participem ativamente e estejam dispostos a desenvolver-se em conjunto, e não apenas de investidores. Se realmente não tiverem tempo para participar no trabalho diário da TIMI, podem comunicar ativamente e tratar do processo de saída conforme as regras.
+
+Dentro de três dias, vou fazer uma verificação aleatória. Se até lá a equipa ainda tiver muitos membros inativos há muito tempo e que não respondem às mensagens, espero que todos os agentes expliquem seriamente a razão e assumam a correspondente responsabilidade de gestão. Todos devem dar importância a isto e pôr em prática ativamente!
+
+Rodrigo Carvalho, [2026.12.21 12:42]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.21 12:42]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.21 12:43]
+[ Foto ]
+
+Theodore, [2026.12.21 12:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5430dd24ffe9725423d37bd76d0779490a01f71e1527c07a98c46a3ab39483cb.png)
+[Contexto 2](../../assets/originals/ad5bbc30a4a40df5a838032fd6e314f906c76e2b84698573b0980504519506fd.png)
+[Contexto 3](../../assets/originals/354190054d5e0c0ad6880a9c10cabce7ca15bfdf7984b0abaa13628e0ae26102.png)
+[Contexto 4](../../assets/originals/710bb43f5151bbfc91dcb38f3b809cc417a584ba3ec35fe5dd011168ab31b873.png)
+[Contexto 5](../../assets/originals/770197a454dd4f6bdf36b7a338f20ccd0a7fcafba9f2268a389b253cf5b9e1d2.png)
+[Contexto 6](../../assets/originals/00ee2fe76b005b29439f7649057d88b05095649e3f7268d3f51e15ef1879d723.png)
+[Contexto 7](../../assets/originals/89922d8aef27195c6fcdbcb5e6ffb8b304efb1c9a0b1b3bc3650a3d4ea0e8fb5.png)
+[Contexto 8](../../assets/originals/db98b3f80bebfdccf405f56088c1cc01331659339bcd806f847af3a757886fdf.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/436106be10cc6d83926a6721b2e253e0732c28729b36fb11b4273055335c3189.png)
+
+```text
+Ana, [2026.12.20 19:12]
+[ Vídeo ]
+
+Ana, [2026.12.20 19:12]
+[ Vídeo ]
+
+Ana, [2026.12.20 19:12]
+Hoje estamos participando em uma grande festa de Natal da TIMI! Que festa maravilhosa!!! Muitas pessoas conhecendo a empresa, aproveitando o último dia da campanha e entrando para as equipas!! Muito Obrigado ao nosso querido gestor Theodore 💚💚💚
+
+Junior Almeida, [2026.12.20 22:26]
+Top! Amanhã irei fazer meu Top 👏🏻👏🏻👏🏻👏🏻
+
+Theodore, [2026.12.20 22:55]
+Conta do convidante.
+Conta do apoiante.
+
+Conta do novo membro.
+
+Ultimamente muitos agentes receberam bónus de apoio, mas é fácil levantar a recompensa errada. No futuro, quando ajudarem outros a desenvolver a equipa, podem editar assim e enviar-mo; eu envio o bónus diretamente.
+
+Zenilda, [2026.12.20 23:09]
+Certo!
+
+Zenilda, [2026.12.20 23:10]
+🆗
+
+Ferr.:, [2026.12.20 23:10]
+Ok
+
+Theodore, [2026.12.21 00:40]
+[ Foto ]
+
+Theodore, [2026.12.21 00:40]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Theodore, [2026.12.21 10:13]
+Bom dia a todos.
+
+Joao Carvalho, [2026.12.21 10:15]
+Bom dia
+
+Luisa, [2026.12.21 10:15]
+Bom día a q hora es la reunion de agentes
+
+Maria Esteves, [2026.12.21 10:16]
+Bom dia a si e também a toda a sua equipa
+
+Santiago, [2026.12.21 10:29]
+Bom dia.
+
+Theodore, [2026.12.21 10:37]
+Esta noite é a reunião de agentes e também é quando se pagam os salários dos agentes. Todos devem avisar-se uns aos outros e avisar os agentes da equipa para prestarem especial atenção às informações do grupo de agentes.
+
+Theodore, [2026.12.21 10:37]
+Depois de receberem o salário, tirem uma captura de ecrã e partilhem-na no grupo logo que possível.
+
+Bruno, [2026.12.21 10:51]
+sim senhor
+
+Paula Ferreira, [2026.12.21 11:09]
+Bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db98b3f80bebfdccf405f56088c1cc01331659339bcd806f847af3a757886fdf.png)
+[Contexto 2](../../assets/originals/38580d1fdc0593055830637974af45b10a17a0fe5ce88c4648d31a59925dc0a3.png)
+[Contexto 3](../../assets/originals/78bebfbf49f536490dbcd10d2310922d68edbef139c65a7435e754a9d2fde42d.png)
+[Contexto 4](../../assets/originals/4477501176bd114174c61af1157493ce2f1a5b724d03887703aa0636beba413d.png)
+[Contexto 5](../../assets/originals/a565cda197884f7928972e52a99f8b0595b294f8b159393c1229a1db4c7c83fa.png)
+[Contexto 6](../../assets/originals/8af8520420d57899a236decd9a60400c2d96291abfcf3cb5d3d209d776963db4.png)
+[Contexto 7](../../assets/originals/32f5f7be8ad17df447c18ab90302c3fe757d7b586899fd3f98adb1b8756b8209.png)
+[Contexto 8](../../assets/originals/436106be10cc6d83926a6721b2e253e0732c28729b36fb11b4273055335c3189.png)
+
