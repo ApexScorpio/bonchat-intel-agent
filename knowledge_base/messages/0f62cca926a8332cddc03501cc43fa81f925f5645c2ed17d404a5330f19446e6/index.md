@@ -20618,3 +20618,226 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c39e54276c66920b8bc6fde0b90ad9c2f14bf9b05b95e25ed62409e2f1042fdc.png)
 [Contexto 8](../../assets/originals/e8073892cf4d9d0290dcbc269f7ab5d9ff6860661cab83022dd4c3d6a6fc384d.png)
 
+## Bloco 382
+
+[Imagem de contexto](../../assets/originals/aca2bbaa9f17f3bd365b39ce28e862cd6fb715d6c1c2085251974eb11e587457.png)
+
+```text
+Polly, [2026.12.21 10:46]
+uma boa semana para todos e aos novos correntista bem vindo ao Timi💚
+
+Bruna Marques, [2026.12.21 10:46]
+Bom dia boa semana
+
+Costa, [2026.12.21 10:46]
+Bom dia a todos
+
+sirlene, [2026.12.21 10:47]
+bom dia com alegria!que notícia boa 👏🏻👏🏻quero deixar aqui nessa manhã minha alegria e gratidão a meu líder Manoel ( Arlete) por ter me apresentado essa empresa tão maravilhosa que veio pra ser um divisor de águas na minha vida 🙏 e quero agradecer  imensamente ao meu gestor Alexey por estar me apoiando e incentivando a subir e crescer não só  na TIMI, mas na minha vida pessoal pois através de suas palavras , reuniões, tenho aprendido muito,  deixo aqui minha gratidão e apoio para que você Alexey seja escolhido o melhor gestor do ano 🏆🏅🗼
+
+Barbosa, [2026.12.21 10:48]
+Bm dia
+
+Alexandra Salvador, [2026.12.21 10:48]
+Boa notícia, 👏👏👏👏
+
+Sérgio, [2026.12.21 10:49]
+👏🏻👏🏻
+
+Manuella Pollo, [2026.12.21 10:49]
+bom dia pessoal
+
+TIMI--NO.08, [2026.12.21 10:50]
+🧑‍💼 Gestor de Mercado todos os dias das 10h00 às 23h00
+
+🛎 Equipa Oficial todos os dias das 10h00 às 23h00
+
+👩‍💻 Apoio ao Cliente TIMI online 24 horas por dia de segunda a domingo
+
+📲 Conta oficial da equipa no BonChat Administrator
+
+🌍 Conta do Representante Oficial Europeu da TIMI no BonChat Jonathan01
+
+Para garantir um ambiente tranquilo durante a noite o grupo permanecerá em silêncio Todas as interações e respostas serão retomadas às 10h00 do dia seguinte
+
+Segue-se a lista de links oficiais da TIMI
+
+Designação social TIMI Sharing Technology Co Ltd
+Designação abreviada TIMI
+
+Site oficial da TIMI https://timivav.com
+
+Site oficial de consulta da licença MSB dos Estados Unidos https://www.fincen.gov/msb-state-selector
+Número da empresa TIMI 31000310065469
+
+Site oficial de consulta do Governo do Estado da Califórnia dos Estados Unidos https://bizfileonline.sos.ca.gov/search/business
+
+Site oficial de consulta do Governo de Hong Kong https://www.e-services.cr.gov.hk/
+
+Pesquisa TIMI SHARING TECHNOLOGY CO LTD
+
+Parceria de publicidade exterior da TIMI https://tinyurl.com/TIMI-Outdoorda
+
+Centro de experiência presencial da TIMI https://tinyurl.com/TIMI-Experience-Center
+
+Lojas parceiras da TIMI https://timivav.com/#/news/newss
+
+TIMI PDF https://9847232.top/
+
+TIMI Antifraude https://timiim.com/
+
+TIMI A Voz Da Confiança https://timiuss.com
+
+Media oficial da TIMI X Twitter https://x.com/TIMISHARED?s=20
+
+YouTube oficial da TIMI www.youtube.com/@TIMI-y9y
+
+Pesquisa no Google TIMI Sharing Technology Co Ltd
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e8073892cf4d9d0290dcbc269f7ab5d9ff6860661cab83022dd4c3d6a6fc384d.png)
+[Contexto 2](../../assets/originals/83016382496365dcc46982c60b6d0cf0792adce8249a165943fa75fd7dcbf60b.png)
+[Contexto 3](../../assets/originals/e155096c4e84de5f3e4e9e0d30907735418fe385b378a0518234013159513baf.png)
+[Contexto 4](../../assets/originals/91049b61d6f4ef09027cf6acd5dbe9c6c2fac7e1a9c532ac0dc646df0f041b45.png)
+[Contexto 5](../../assets/originals/6ba9dabc189adc860a9da2af70de53382c9c8fdea8f6a89cabbd9e07b7fce867.png)
+[Contexto 6](../../assets/originals/e0d4a272903913755c9cdf28cef109a3fba550bab8f4a6659025007cc4773444.png)
+[Contexto 7](../../assets/originals/ba34c4d50bb257e30654ea25b5d4a2ebf53af9ab760c4d32370f1e05087964a4.png)
+[Contexto 8](../../assets/originals/aca2bbaa9f17f3bd365b39ce28e862cd6fb715d6c1c2085251974eb11e587457.png)
+
+## Bloco 383
+
+[Imagem de contexto](../../assets/originals/3582bc317827a771ec299bf03d090f3b123423f905939b60325ff97c9ade2854.png)
+
+```text
+TIMI, [2026.12.21 10:43]
+[ Foto ]
+
+TIMI, [2026.12.21 10:43]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+juh, [2026.12.21 10:44]
+[ Foto ]
+
+juh, [2026.12.21 10:44]
+[ Foto ]
+
+João Victor, [2026.12.21 10:45]
+bom dia a todos!!!
+
+lew, [2026.12.21 10:45]
+bom dia!!!
+
+Eduardo, [2026.12.21 10:45]
+parabéns
+
+juh, [2026.12.21 10:45]
+olá a todos, hoje recebi minha recompensas de Reembolso para refeição, e outra recompensa de recrutamento de equipe.
+obrigada, TIMI, equipe e James
+
+Polly, [2026.12.21 10:46]
+uma boa semana para todos e aos novos correntista bem vindo ao Timi💚
+
+Bruna Marques, [2026.12.21 10:46]
+Bom dia boa semana
+
+Costa, [2026.12.21 10:46]
+Bom dia a todos
+
+sirlene, [2026.12.21 10:47]
+bom dia com alegria!que notícia boa 👏🏻👏🏻quero deixar aqui nessa manhã minha alegria e gratidão a meu líder Manoel ( Arlete) por ter me apresentado essa empresa tão maravilhosa que veio pra ser um divisor de águas na minha vida 🙏 e quero agradecer  imensamente ao meu gestor Alexey por estar me apoiando e incentivando a subir e crescer não só  na TIMI, mas na minha vida pessoal pois através de suas palavras , reuniões, tenho aprendido muito,  deixo aqui minha gratidão e apoio para que você Alexey seja escolhido o melhor gestor do ano 🏆🏅🗼
+
+Barbosa, [2026.12.21 10:48]
+Bm dia
+
+Alexandra Salvador, [2026.12.21 10:48]
+Boa notícia, 👏👏👏👏
+
+Sérgio, [2026.12.21 10:49]
+👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aca2bbaa9f17f3bd365b39ce28e862cd6fb715d6c1c2085251974eb11e587457.png)
+[Contexto 2](../../assets/originals/42cfdf5f025f1d5089c04eb696d58f4dd3cf86a7d57b78333243c1e5eb42a4dd.png)
+[Contexto 3](../../assets/originals/cb1db7065f402ba67278f5cf7f1e1f50cd77226687821b5e005d21775f80ca49.png)
+[Contexto 4](../../assets/originals/3c4f7695d06bd97f64e512b46a73a46fa119a4e7e3c3d2658868b7d4d0f65792.png)
+[Contexto 5](../../assets/originals/8f9b0da0140b1dfbc516649ff258ab1b41bcc5622989f0a57819fcadf34f15a9.png)
+[Contexto 6](../../assets/originals/69ab5edfd34cc717556b713821ce75e4dab0d1031d4ae65975cc6a807aefc479.png)
+[Contexto 7](../../assets/originals/ced7e9a0707343709ca325791af6cd1830c8d630fe5eface0a01154b3bf69808.png)
+[Contexto 8](../../assets/originals/3582bc317827a771ec299bf03d090f3b123423f905939b60325ff97c9ade2854.png)
+
+## Bloco 384
+
+[Imagem de contexto](../../assets/originals/45b4ba8e8be807c211564fb8807d96db4b2b55672e9c20e038c300f8225e2de6.png)
+
+```text
+MiGo, [2026.12.21 10:38]
+Olá a todos, sou o MiGo. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Jany, [2026.12.21 10:38]
+Bom dia 🙏🏻
+
+ira, [2026.12.21 10:39]
+bom dia
+
+Sara Moreira, [2026.12.21 10:41]
+bom dia
+
+gela, [2026.12.21 10:41]
+[ Foto ]
+
+gela, [2026.12.21 10:41]
+Também já preparei tudo para a minha família comprar às 12h00.
+
+lei, [2026.12.21 10:42]
+bom dia
+
+TIMI, [2026.12.21 10:43]
+[ Foto ]
+
+TIMI, [2026.12.21 10:43]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+juh, [2026.12.21 10:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3582bc317827a771ec299bf03d090f3b123423f905939b60325ff97c9ade2854.png)
+[Contexto 2](../../assets/originals/59943d7e070f7d0ae4fc18213b01ecd5ea0d81554a430247e2081bd110e492d7.png)
+[Contexto 3](../../assets/originals/d563497fd90316dd04f1b3ef7f104c3f94252b270f0ed3acf13e1b92ffe7ab6b.png)
+[Contexto 4](../../assets/originals/ea5eabdfa13debe17d30183a9b115026eb4704f28c6652846d600ae1176b26b3.png)
+[Contexto 5](../../assets/originals/a1cff00474f7b0292959d824981decafc488f39bfe1426bc7c0c0c5c292836bc.png)
+[Contexto 6](../../assets/originals/93d43b8db3132e1ec23b26a632addb4141ed28d1f00a1ef2554d595e75084b5f.png)
+[Contexto 7](../../assets/originals/cc87640f9fee1a026262d5feea5fdc443ff9073b44440b4c24d25f8d0096ea97.png)
+[Contexto 8](../../assets/originals/45b4ba8e8be807c211564fb8807d96db4b2b55672e9c20e038c300f8225e2de6.png)
+
