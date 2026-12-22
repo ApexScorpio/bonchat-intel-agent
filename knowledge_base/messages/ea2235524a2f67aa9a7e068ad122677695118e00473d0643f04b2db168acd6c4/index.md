@@ -17540,3 +17540,350 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/100a2c7befe43fcfee3b6e620af5fc67556c217481a35e9d7ba549c6313618fc.png)
 [Contexto 8](../../assets/originals/7ea9dd4f24d0b6e25d2f1d4cf4e1de0b1b34774726319d613d9952daef8834e2.png)
 
+## Bloco 338
+
+[Imagem de contexto](../../assets/originals/696754c4c30a1feac1334d0ceca450989c6ee9f7d38c0f16101ce3b5572e6fbb.png)
+
+```text
+jerissi, [2026.12.21 13:12]
+ok
+
+Arliany, [2026.12.21 13:12]
+ok
+
+Wellington, [2026.12.21 13:12]
+ok
+
+marylene, [2026.12.21 13:12]
+ok
+
+Agostinho, [2026.12.21 13:12]
+ok
+
+BleteMirik, [2026.12.21 13:12]
+ok
+
+Luz, [2026.12.21 13:12]
+ok
+
+Jesus, [2026.12.21 13:12]
+ok
+
+Julieta, [2026.12.21 13:12]
+Ok
+
+Dulce, [2026.12.21 13:12]
+ok
+
+Frank, [2026.12.21 13:12]
+ok
+
+Jean Farias, [2026.12.21 13:12]
+ok
+
+Agnalda, [2026.12.21 13:12]
+ok
+
+Thainá, [2026.12.21 13:12]
+ok
+
+ira, [2026.12.21 13:12]
+ok
+
+Leopoldino Matranga, [2026.12.21 13:12]
+está bem
+
+Reis, [2026.12.21 13:12]
+ok
+
+jorgefig, [2026.12.21 13:12]
+ok
+
+Tiago, [2026.12.21 13:12]
+ok
+
+Marthania, [2026.12.21 13:12]
+certo
+
+Nuno Ferreira TIMI, [2026.12.21 13:12]
+Muito bom
+
+buba, [2026.12.21 13:12]
+ok
+
+Reji🇧🇷🌹, [2026.12.21 13:12]
+boa
+
+ARL &ALA&JP, [2026.12.21 13:12]
+ok
+
+Juvenil, [2026.12.21 13:12]
+ok
+
+Daisy, [2026.12.21 13:12]
+Ok
+
+Sousa, [2026.12.21 13:12]
+ok
+
+Junior, [2026.12.21 13:12]
+ok
+
+Joyce, [2026.12.21 13:12]
+Ok
+
+Cardoso, [2026.12.21 13:12]
+ok
+
+Fernandes, [2026.12.21 13:12]
+ok
+
+coelho, [2026.12.21 13:12]
+Certo
+
+Aurea, [2026.12.21 13:12]
+Ok
+
+fMiambo01, [2026.12.21 13:12]
+ok
+
+Francisco, [2026.12.21 13:12]
+OK
+
+Azorianguy, [2026.12.21 13:12]
+ok
+
+joão miguel, [2026.12.21 13:12]
+ok.
+
+Carlos Sampaio, [2026.12.21 13:12]
+Ok
+
+marie pierre, [2026.12.21 13:12]
+Ok
+
+TIMI, [2026.12.21 13:12]
+Número da sorte de hoje:  821868
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Ana Clara, [2026.12.21 13:12]
+ok
+
+nunes, [2026.12.21 13:12]
+ok
+
+CardosoPT, [2026.12.21 13:12]
+Obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ea9dd4f24d0b6e25d2f1d4cf4e1de0b1b34774726319d613d9952daef8834e2.png)
+[Contexto 2](../../assets/originals/445d3c865252ad0cca49ae02bad3c56ba96fcacf09bf294e08c5c711c65dda59.png)
+[Contexto 3](../../assets/originals/088e3b3ce085e133edbfb6c9127089699702432449dd3754d42bcfd6d7156a6a.png)
+[Contexto 4](../../assets/originals/46b449d499a9ae7bdbc96feb2399f97fdf0b29d8f6d2c82d7e417f997acce857.png)
+[Contexto 5](../../assets/originals/ed49088647fba6104617ae8185257e6bff60e7c9978d7014cda368d962049b9c.png)
+[Contexto 6](../../assets/originals/871626e977ddf21617b23c7b82ea65369db42c2223748d092dfc50698611837d.png)
+[Contexto 7](../../assets/originals/645d6c6373da14e247c17a8907f86a4d3c20c632bc38a7be0769436cf85642a1.png)
+[Contexto 8](../../assets/originals/696754c4c30a1feac1334d0ceca450989c6ee9f7d38c0f16101ce3b5572e6fbb.png)
+
+## Bloco 339
+
+[Imagem de contexto](../../assets/originals/23bd3786de774aa4c7e612f12d75b796b7d919d9f09801fb365ffe6a761843be.png)
+
+```text
+TIMI, [2026.12.21 13:12]
+[ Foto ]
+
+TIMI, [2026.12.21 13:12]
+Hoje à noite, às 20h00, pedimos a todos os responsáveis de equipa e agentes que participem pontualmente na reunião do grupo de elite. Vamos aguardar juntos para ver que parceiros vão receber os grandes prémios da sorte esta noite; o número total de prémios é 72.
+
+Ana pimpão, [2026.12.21 13:12]
+ok
+
+Dias, [2026.12.21 13:12]
+ok
+
+MayaCesar, [2026.12.21 13:12]
+ok
+
+Manzoni, [2026.12.21 13:12]
+Ok
+
+Vieira, [2026.12.21 13:12]
+ok
+
+vanessa, [2026.12.21 13:12]
+ok
+
+jhenifer, [2026.12.21 13:12]
+Ok
+
+Rosi Soares, [2026.12.21 13:12]
+obrigado
+
+Cido, [2026.12.21 13:12]
+ok
+
+Eduardo, [2026.12.21 13:12]
+ok
+
+pereira, [2026.12.21 13:12]
+Ok
+
+Olga, [2026.12.21 13:12]
+ok
+
+Francisco, [2026.12.21 13:12]
+[ Foto ]
+
+Diane, [2026.12.21 13:12]
+Ok
+
+Marcia, [2026.12.21 13:12]
+ok
+
+Carlos, [2026.12.21 13:12]
+ok
+
+Jessica, [2026.12.21 13:12]
+Ok
+
+Cla, [2026.12.21 13:12]
+show
+
+Hernani, [2026.12.21 13:12]
+ok
+
+cardoso, [2026.12.21 13:12]
+Certo
+
+Flávio Oliveira, [2026.12.21 13:12]
+muito bem
+
+mimi, [2026.12.21 13:12]
+Okayyy
+
+jerissi, [2026.12.21 13:12]
+ok
+
+Arliany, [2026.12.21 13:12]
+ok
+
+Wellington, [2026.12.21 13:12]
+ok
+
+marylene, [2026.12.21 13:12]
+ok
+
+Agostinho, [2026.12.21 13:12]
+ok
+
+BleteMirik, [2026.12.21 13:12]
+ok
+
+Luz, [2026.12.21 13:12]
+ok
+
+Jesus, [2026.12.21 13:12]
+ok
+
+Julieta, [2026.12.21 13:12]
+Ok
+
+Dulce, [2026.12.21 13:12]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/931d5b47605f2760d81ccf54b2564126bac3443f955bf3c697fd22fa32635655.png)
+[Contexto 2](../../assets/originals/26bd4b30d219a4627ab1d2a98b52afc4492547d5a1a04d8e7fea4f894f735284.png)
+[Contexto 3](../../assets/originals/a4f24a33682b11fa8a6a4fb4e7f341a0d12977664089f45aea7b3110863cb5d2.png)
+[Contexto 4](../../assets/originals/349d427db83efbacb740492bbb35ad7e3177743198f3b789577dcd2580d6058d.png)
+[Contexto 5](../../assets/originals/b4947ece471724bcba18b872c0329cee0b3c5d3132ce7cbc4e6e47ca63c6181c.png)
+[Contexto 6](../../assets/originals/3d3cfe3fa5cda7b2f83ae575191df10e399b6022dbbd391e7fbebf43c6d0d776.png)
+[Contexto 7](../../assets/originals/81f386f95f262258678cc42dbcc05fd03289298cddcfbf9257bc96c8fe80bd01.png)
+[Contexto 8](../../assets/originals/23bd3786de774aa4c7e612f12d75b796b7d919d9f09801fb365ffe6a761843be.png)
+
+## Bloco 340
+
+[Imagem de contexto](../../assets/originals/79ed6fdf7ab2a87d1d46cac0b7236676de026fa84826e2750317259136f02bff.png)
+
+```text
+Monteiro, [2026.12.21 13:10]
+sim
+
+Dayellen, [2026.12.21 13:10]
+Quero fazer meu melhor
+
+Moraes, [2026.12.21 13:10]
+Claro, quero fazer o meu melhor
+
+TIMI, [2026.12.21 13:10]
+As oportunidades têm de ser conquistadas por nós próprios, e as honras têm de ser provadas com ações! Vamos trabalhar juntos para pôr um ponto final brilhante em 2026 e receber 2027 com melhores resultados!
+
+TIMI, [2026.12.21 13:10]
+Por fim, vou dar-vos uma boa notícia.
+
+TIMI, [2026.12.21 13:10]
+[ Foto ]
+
+TIMI, [2026.12.21 13:10]
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+TIMI, [2026.12.21 13:10]
+Até às 23h59 do dia 23 de dezembro!
+
+TIMI, [2026.12.21 13:11]
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+TIMI, [2026.12.21 13:11]
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Comprar o dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Comprar o dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Comprar o dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+TIMI, [2026.12.21 13:11]
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+TIMI, [2026.12.21 13:12]
+[ Foto ]
+
+TIMI, [2026.12.21 13:12]
+Hoje à noite, às 20h00, pedimos a todos os responsáveis de equipa e agentes que participem pontualmente na reunião do grupo de elite. Vamos aguardar juntos para ver que parceiros vão receber os grandes prémios da sorte esta noite; o número total de prémios é 72.
+
+Ana pimpão, [2026.12.21 13:12]
+ok
+
+Dias, [2026.12.21 13:12]
+ok
+
+MayaCesar, [2026.12.21 13:12]
+ok
+
+Manzoni, [2026.12.21 13:12]
+Ok
+
+Vieira, [2026.12.21 13:12]
+ok
+
+vanessa, [2026.12.21 13:12]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/23bd3786de774aa4c7e612f12d75b796b7d919d9f09801fb365ffe6a761843be.png)
+[Contexto 2](../../assets/originals/249148f19779bbddd476ee3301a15519cbc13e437d892c6c2029c37033c4629a.png)
+[Contexto 3](../../assets/originals/d60a0e53c19a8fdb84460de9b93d30a820c5c68a10f4b9fa727f322fddc9f92b.png)
+[Contexto 4](../../assets/originals/e3eb55a10aca14417c1e21efa47c2d01d4b6cba18e8cf55e45c113e0692e5bda.png)
+[Contexto 5](../../assets/originals/d8690047b5db443105b8b115da5c8ccafb6bccb5a207e839ea4b0b1419cbcf77.png)
+[Contexto 6](../../assets/originals/abb99624e991873eb49966438ca7a4d1097d8c95c9c728065077488107c34b2d.png)
+[Contexto 7](../../assets/originals/4e462cfc31c76854acf57977960358c64c5b8c90d5bf9877e1059f4eb516cd40.png)
+[Contexto 8](../../assets/originals/79ed6fdf7ab2a87d1d46cac0b7236676de026fa84826e2750317259136f02bff.png)
+
