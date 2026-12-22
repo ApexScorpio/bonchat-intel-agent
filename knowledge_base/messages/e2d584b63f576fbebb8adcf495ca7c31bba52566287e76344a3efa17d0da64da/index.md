@@ -933,3 +933,192 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/95d815b5524dfeac6e46a6f98e3a36981982035f97ae5166d772bdda22f33820.png)
 [Contexto 8](../../assets/originals/10156e8cdec67c1a5bb25e2745ac2470ee83e6ee0e9dbe7d53b7028d3d42d789.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/309c740e796c00f47cb83a7c7506619db3125220b7b19f8a67fe0e549eb6cec1.png)
+
+```text
+Aguilar, [2026.12.21 21:47]
+[ Foto ]
+
+Aguilar, [2026.12.21 21:47]
+Já fiz o levantamento da minha Timi Mall.
+
+Brys177, [2026.12.21 21:47]
+Qual foi o seu investimento
+
+Lillian, [2026.12.21 21:48]
+[ Foto ]
+
+Celsa Aragão, [2026.12.21 21:49]
+queira Deus que chegue também aqui em Portugal
+
+Stela Machungo, [2026.12.21 21:49]
+oi
+
+leonorgalvao, [2026.12.21 21:49]
+Boa noite, qual o código por favor?
+
+Jorge Sousa, [2026.12.21 21:49]
+Boa noite
+
+Elly, [2026.12.21 21:49]
+olá
+
+Carol, [2026.12.21 21:49]
+já esgotou
+
+Celsa Aragão, [2026.12.21 21:49]
+595939?
+
+Luis F., [2026.12.21 21:49]
+Boa note
+
+Andreia Lima, [2026.12.21 21:49]
+boa noite
+
+Carol, [2026.12.21 21:49]
+esgotou
+
+Celsa Aragão, [2026.12.21 21:50]
+que pena
+
+Fernandes, [2026.12.21 21:50]
+em um instante esgotado
+
+Andreia Lima, [2026.12.21 21:50]
+já esgotou
+
+Vitor, [2026.12.21 21:51]
+já esgotou
+
+TIMI--NO.08, [2026.12.21 21:51]
+[ Foto ]
+
+Andrade, [2026.12.21 21:52]
+Esgotou logo
+
+Celsa Aragão, [2026.12.21 21:53]
+esgota rápido
+
+TIMI--NO.08, [2026.12.21 21:53]
+[ Vídeo ]
+
+Fatima Vicente, [2026.12.21 21:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/10156e8cdec67c1a5bb25e2745ac2470ee83e6ee0e9dbe7d53b7028d3d42d789.png)
+[Contexto 2](../../assets/originals/16d0770b038babb04e8939e85b1d165969ee9fa32b3ff5f9c06de91a362a4a09.png)
+[Contexto 3](../../assets/originals/355ec57cfd86c8e2ba6ed48235d87bf3864a4db580a4bd21e0c09833b4607a82.png)
+[Contexto 4](../../assets/originals/383171cb4967c73050acf50e240399aef8823b10c9a159582e7a50ccd33cf206.png)
+[Contexto 5](../../assets/originals/dcf71168a447cf67f4f868e4e3bdcadb6543497cb32efb9410f85f62738b4a99.png)
+[Contexto 6](../../assets/originals/b2cbd15c232fc40caf2f109a15af778ab562132a77c60800e8629ca320b5b792.png)
+[Contexto 7](../../assets/originals/3dd1c5180dd9beedf980e6a01c803ebc52d760f8c0c2758d835e3c05eb4dcc68.png)
+[Contexto 8](../../assets/originals/309c740e796c00f47cb83a7c7506619db3125220b7b19f8a67fe0e549eb6cec1.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/523686a47a8bb9263f62ea6aa352770bffdc6df3fbb95d9827bd993bbcc8b9ab.png)
+
+```text
+Victor De Avila, [2026.12.21 21:43]
+[ Foto ]
+
+silva, [2026.12.21 21:43]
+Boa noite
+
+Luciene, [2026.12.21 21:43]
+já até fiz minhas postagens da bicicleta no Brasil 🤩
+
+Luciene, [2026.12.21 21:43]
+amei lojas parceira no mercado. eu também vou atrás do mercado da minha cidade 🤩
+
+Yolanda, [2026.12.21 21:44]
+[ Foto ]
+
+Fonseca, [2026.12.21 21:45]
+boa noite
+
+Jose Balbino, [2026.12.21 21:45]
+3 dias depois após aderir à TIMI já contabilizei os 90$ da promoção inicial!
+
+Obrigado ao Theodore e ao Manuel Lourenço que me apresentou esta oportunidade!
+
+Meire, [2026.12.21 21:46]
+tomara q nao demore pr chegar em Goiânia Goiás  kkk
+
+Aguilar, [2026.12.21 21:47]
+[ Foto ]
+
+Aguilar, [2026.12.21 21:47]
+Já fiz o levantamento da minha Timi Mall.
+
+Brys177, [2026.12.21 21:47]
+Qual foi o seu investimento
+
+Lillian, [2026.12.21 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/309c740e796c00f47cb83a7c7506619db3125220b7b19f8a67fe0e549eb6cec1.png)
+[Contexto 2](../../assets/originals/3f52ff76b9cb85dd6cda949903ea189dbd7a82e89f5938860b168a0316370fa5.png)
+[Contexto 3](../../assets/originals/ebad99fd9d6c7c56b3bed5c11e56196a15f3ba557f8fcafdfb605ef3439dee98.png)
+[Contexto 4](../../assets/originals/0f01d25ddae867a31ab32c3f20d0e95e9ec54e588a0444f635c00ed086c9500b.png)
+[Contexto 5](../../assets/originals/232a26e5f7b823a06a52be9f0c851d9d07018a0a2e64e01431f07ac2a989423c.png)
+[Contexto 6](../../assets/originals/baec67d5c71122daee3f3acd20265320ee5c817159539dcf5b67ce50d73d1a01.png)
+[Contexto 7](../../assets/originals/f93e0571d982d5daaf7e3eb2d5fcdcb4c4cf1be1f17cf7e22f1d0730b95db583.png)
+[Contexto 8](../../assets/originals/edc41123017abea52ae0e05c2b2ab00c24f2a2ab7bb4ba9b5dcc7acdb3d95ec5.png)
+[Contexto 9](../../assets/originals/523686a47a8bb9263f62ea6aa352770bffdc6df3fbb95d9827bd993bbcc8b9ab.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/92a5523a5f969988e5925dedfcb9dfeecba21d5a1a2b8f3c6fa5be940c9199f3.png)
+
+```text
+Natalie, [2026.12.21 21:43]
+[ Foto ]
+
+Natalie, [2026.12.21 21:43]
+[ Foto ]
+
+Natalie, [2026.12.21 21:43]
+[ Vídeo ]
+
+Natalie, [2026.12.21 21:43]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+Victor De Avila, [2026.12.21 21:43]
+[ Foto ]
+
+silva, [2026.12.21 21:43]
+Boa noite
+
+Luciene, [2026.12.21 21:43]
+já até fiz minhas postagens da bicicleta no Brasil 🤩
+
+Luciene, [2026.12.21 21:43]
+amei lojas parceira no mercado. eu também vou atrás do mercado da minha cidade 🤩
+
+Yolanda, [2026.12.21 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/523686a47a8bb9263f62ea6aa352770bffdc6df3fbb95d9827bd993bbcc8b9ab.png)
+[Contexto 2](../../assets/originals/85444f28801ecb687728cb50278a14fd3bb418e4c68ae62379e5331511bc084a.png)
+[Contexto 3](../../assets/originals/d61e1582d42a5cd9b6aad3b8a44255bf9e47654edeca2458976b308292849125.png)
+[Contexto 4](../../assets/originals/4bdc9599491c9578a862657dc2469308eae3052840e5170e8d55f01bfa28d655.png)
+[Contexto 5](../../assets/originals/ad93e221dd1b3d14cdce14bb4c6bf6532cb5ab5f62ddd6588c4292f284a11a56.png)
+[Contexto 6](../../assets/originals/ea5467644ba21a4956d7511c3ed7dd24a03f9220f89819ed2cc053de4e1e0776.png)
+[Contexto 7](../../assets/originals/e29d3f5e5803158f52e5131566199746c9d60ec0efbe6240b761a48a670be054.png)
+[Contexto 8](../../assets/originals/92a5523a5f969988e5925dedfcb9dfeecba21d5a1a2b8f3c6fa5be940c9199f3.png)
+
