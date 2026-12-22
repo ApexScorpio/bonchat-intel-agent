@@ -7245,3 +7245,174 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c00056ec9f78347177082daf1c850a496b3c3a1785e674d49addbcadce2b8aa9.png)
 [Contexto 8](../../assets/originals/ad6c361eda052a1dbc6f1e2faabc6110f30f3c4854a26d1270cbceec15df35bd.png)
 
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/5f4f2e40f5e37c1e8139922807f34ed07695a4dc446dcad3b78b1f22770249fb.png)
+
+```text
+Simoes1974, [2026.12.21 20:02]
+[ Foto ]
+
+Afonso, [2026.12.21 20:02]
+Presente
+
+Fernandes, [2026.12.21 20:02]
+presente
+
+Vieira Djú, [2026.12.21 20:02]
+boa noite
+
+Simoes1974, [2026.12.21 20:02]
+[ Foto ]
+
+Duarte, [2026.12.21 20:02]
+[ Foto ]
+
+Reji🇧🇷🌹, [2026.12.21 20:02]
+Presente
+
+paka, [2026.12.21 20:02]
+Diretor já vai entrar mbora
+
+miranda, [2026.12.21 20:02]
+presente
+
+juliette, [2026.12.21 20:02]
+présent
+
+Ray, [2026.12.21 20:02]
+boa tarde
+
+Paulo Gabriel, [2026.12.21 20:02]
+[ Foto ]
+
+Beckham Das Neves, [2026.12.21 20:02]
+presente
+
+Igor, [2026.12.21 20:02]
+presente
+
+PADRINHO, [2026.12.21 20:02]
+[ Foto ]
+
+LP, [2026.12.21 20:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18c6850e03bf2bb981fec4a1a0831f90c26b466f1beb0b8f500c02d6e41063d8.png)
+[Contexto 2](../../assets/originals/0223a76bb28162d79ca3c1c3a07de87c6a52551b275052dd96214d58561fc01e.png)
+[Contexto 3](../../assets/originals/c4cf5a6c71078e0bfd885dd91a7c9a34683724b0a2b1c3eb91b69794c90f5538.png)
+[Contexto 4](../../assets/originals/1d6ae178c996b50aa636760cdc48afbf290091cb8b6d2c7a2548f721ddae43ab.png)
+[Contexto 5](../../assets/originals/2ab7bd6ea64d681a3623d168c21827a8034b0bebff3da802a2d64360b03cd129.png)
+[Contexto 6](../../assets/originals/ee1057ac6e92ef288f6284e2209b780c69b1b0336199583cc7cc9aa8ec8fd473.png)
+[Contexto 7](../../assets/originals/3647c4e35116e4dbefd6b1ccd9a137460e04e18d50a80b62fdc7db7daf948825.png)
+[Contexto 8](../../assets/originals/5f4f2e40f5e37c1e8139922807f34ed07695a4dc446dcad3b78b1f22770249fb.png)
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/0e79f9ff5da09281632d880dac49f941654a49e40fd8b5d36e2aa3b67d1491ac.png)
+
+```text
+Jota, [2026.12.21 20:01]
+[ Foto ]
+
+Rodolpho Alvarenga, [2026.12.21 20:01]
+Boa noite
+
+Gabriel, [2026.12.21 20:02]
+[ Foto ]
+
+Radu, [2026.12.21 20:02]
+👏
+
+Dudinha, [2026.12.21 20:02]
+[ Foto ]
+
+Simoes1974, [2026.12.21 20:02]
+[ Foto ]
+
+Afonso, [2026.12.21 20:02]
+Presente
+
+Fernandes, [2026.12.21 20:02]
+presente
+
+Vieira Djú, [2026.12.21 20:02]
+boa noite
+
+Simoes1974, [2026.12.21 20:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2603c4354b8f59f315327f66cb1ed930b9dddc3813add3a53e780bf864077e8a.png)
+[Contexto 2](../../assets/originals/ac7f4930ed747323bcf75a14f4ebf20f00fb86900aab4802ce008b828eb411ee.png)
+[Contexto 3](../../assets/originals/466d0f0da06ba3ea9d97fb9326a72b2328ed46cf31f32872be7cbadbde3b0835.png)
+[Contexto 4](../../assets/originals/37a0f00f23d8ef5cb22da0e05b5b5253ee70fb9dd49f91f9ea5098981d6fe4d4.png)
+[Contexto 5](../../assets/originals/f679851e7dd831237b55e9464dcbf65799f152da17af3cb9445e83ab36dfdd0a.png)
+[Contexto 6](../../assets/originals/c406321bc4d2741163ef8093647344241c1e7710ab0fb6fc27059c7c296c86ab.png)
+[Contexto 7](../../assets/originals/4713bfd79db3e25d989d6565cf3d07b521b3da999f9b796dc65ca14794edf400.png)
+[Contexto 8](../../assets/originals/0e79f9ff5da09281632d880dac49f941654a49e40fd8b5d36e2aa3b67d1491ac.png)
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/4ae3a81df841b17b84369ffb6713e15eb14c0351a8d620328123be54173e2f70.png)
+
+```text
+Dudinha, [2026.12.21 20:01]
+[ Foto ]
+
+sofia, [2026.12.21 20:01]
+boas
+
+Sandra de Sá Pereira, [2026.12.21 20:01]
+Presente
+
+simoes, [2026.12.21 20:01]
+Presente
+
+Edmilson, [2026.12.21 20:01]
+presente
+
+Neto, [2026.12.21 20:01]
+presente
+
+Luís, [2026.12.21 20:01]
+presente
+
+GILBERT RÉGIS, [2026.12.21 20:01]
+présent
+
+RICKI PIRI, [2026.12.21 20:01]
+[ Arquivo : IMG-20261221-WA0238.jpg ]
+
+Simoes1974, [2026.12.21 20:01]
+[ Foto ]
+
+Santos, [2026.12.21 20:01]
+Boa noite
+
+tavares, [2026.12.21 20:01]
+Presente
+
+Jota, [2026.12.21 20:01]
+[ Foto ]
+
+Rodolpho Alvarenga, [2026.12.21 20:01]
+Boa noite
+
+Gabriel, [2026.12.21 20:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9644907692bc578624ec777c720969a11d9b67ae06f2c9b03ce3ba44214c857d.png)
+[Contexto 2](../../assets/originals/6b6ea8b414022e1060caf50db1f3405eb95d805d4cdd6eeff95d2308851bf4f8.png)
+[Contexto 3](../../assets/originals/cf21d1d2eb48ec5ef8859ce147dea61c558b8690c02de912a29397be48eaf701.png)
+[Contexto 4](../../assets/originals/f39a2ab0928bd21c68df16510cc54c4a4c26f1b494fb027fa2cc912c79c237a1.png)
+[Contexto 5](../../assets/originals/7b05a6af8683b282df55a9f84a29e3435610d5649cc08257f66505f09d14c416.png)
+[Contexto 6](../../assets/originals/ffde29ee7a0e137b84f4048fcbd157e2e7d794d814f8d7cddd1b8dc0881d358f.png)
+[Contexto 7](../../assets/originals/a0c1a358fc57d947d04463eb35ab53411d0f1be41399c86ffedd7d67928f31a3.png)
+[Contexto 8](../../assets/originals/4ae3a81df841b17b84369ffb6713e15eb14c0351a8d620328123be54173e2f70.png)
+
