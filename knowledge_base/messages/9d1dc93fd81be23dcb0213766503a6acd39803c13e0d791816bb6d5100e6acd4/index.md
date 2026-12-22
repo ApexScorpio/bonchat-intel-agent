@@ -1427,3 +1427,235 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d88ca7c4505d6ab694e6108051e1daaa3e6df1f87f3632b6cd26d8daa27b78ed.png)
 [Contexto 8](../../assets/originals/f0604ec0f441df78d24a41b6f5fa5ac7f608b6cb5e4e0338ebe2bf993131122c.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/63aebf2038a3e4e551fabb092c173d759d67ff96e5f2123080c68c2feed13cf3.png)
+
+```text
+Joaquim Jose, [2026.12.21 12:47]
+[ Foto ]
+
+Joaquim Jose, [2026.12.21 12:47]
+investimento feito na Mall
+
+TIMI Mall — Administrador, [2026.12.21 12:54]
+Se nunca compraram um produto de 100 USDT, podem agora contactar o vosso gestor; ele ajudar-vos-á a solicitar uma vaga de compra.
+
+Se já compraram um produto com benefícios no valor de 100 USDT, então agora já não podem continuar a comprar.
+
+Leninha, [2026.12.21 12:57]
+Olá a todos! Sou a Leninha.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+costa, [2026.12.21 13:01]
+🔝 🤝👏👏👏
+
+Quibela, [2026.12.21 13:23]
+O pacote de boas vindas termina quando?
+
+TIMI Mall — Administrador, [2026.12.21 13:37]
+Amanhã já termina.
+
+marquinho, [2026.12.21 13:49]
+bom dia
+
+Mozi, [2026.12.21 14:07]
+[ Foto ]
+
+Mozi, [2026.12.21 14:08]
+Ajuda o teu amigo a preparar tudo para começar a comprar às 20h00
+
+Rodrigo, [2026.12.21 14:28]
+Olá a todos! Sou o Rodrigo.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 326 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Olivia, [2026.12.21 14:49]
+[ Foto ]
+
+Olivia, [2026.12.21 14:50]
+Os membros da equipa também já estão prontos para comprar às 20h00
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0604ec0f441df78d24a41b6f5fa5ac7f608b6cb5e4e0338ebe2bf993131122c.png)
+[Contexto 2](../../assets/originals/58a2ab9a78e24fba0719e03c1a5507dc64f3e0a368aa35eee6aa684c7a7e13b7.png)
+[Contexto 3](../../assets/originals/4860fb2d80f8d6c07a8c0b5c9449cacfb2ff21c796d3a2911cd3fb31fca62eae.png)
+[Contexto 4](../../assets/originals/8cee86b1b2a1c19a82d8ead665a1d70719f4bf8ea647a01a7afb0b7e92249c3f.png)
+[Contexto 5](../../assets/originals/2bd9acc244bf968019deb5078e4d84ac32ed16ebbb48a618d184c18908ba2554.png)
+[Contexto 6](../../assets/originals/e56cbe46909262783ddb0ed8c305aa99691d556f012dfce80242bb70a990668c.png)
+[Contexto 7](../../assets/originals/858dad1e76d9228d44da4ef6b97b0e3b9aad79d65ae257aafcd371f82e85cab6.png)
+[Contexto 8](../../assets/originals/63aebf2038a3e4e551fabb092c173d759d67ff96e5f2123080c68c2feed13cf3.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/ea92726249b030194eb0e06208f7ceabeb77d9e0da4ae459ae887e8f1a304d61.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 12:26]
+As 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+Cristiana Calixto, [2026.12.21 12:28]
+eu comprei o pacote de boas vindas e como agente só tenho 125 e deveria ser 145
+
+bruno, [2026.12.21 12:28]
+ja comprei outros, este nao vou conseguir comprar?
+
+Cristiana Calixto, [2026.12.21 12:28]
+comprei logo assim que abriu e foi a primeira vez
+
+TIMI Mall — Administrador, [2026.12.21 12:29]
+Se for agente, ao investir 100 USDT, pode receber 145 USDT; se for parceiro comum, só pode receber 125 USDT.
+
+TIMI Mall — Administrador, [2026.12.21 12:29]
+Sim. Mas, como líder de equipa, pode ajudar os membros da sua equipa a comprar.
+
+Rafa, [2026.12.21 12:31]
+estou á tentar desde ontem e não consegui comprar
+
+Vanessa, [2026.12.21 12:32]
+Quando tempo demora a ficar resolvida essa situação?
+
+Cristiana Calixto, [2026.12.21 12:32]
+falei com o Theodoro , tou a espera que ele responda ... assim que tiver informações digo alguma coisa
+
+TIMI Mall — Administrador, [2026.12.21 12:34]
+Diga-me qual é o problema que encontrou, ou pode enviar-me uma captura de ecrã para eu ver, para o poder ajudar melhor.
+
+julio, [2026.12.21 12:35]
+Bom dia , amigos .  Eu consigo comprar as 17:00 ?
+
+Cristiana Calixto, [2026.12.21 12:36]
+sou agente e comprei pela primeira vez... 
+portanto recebo 145 pode ver isso ? obrigado
+
+TIMI Mall — Administrador, [2026.12.21 12:37]
+Horário da compra desta noite:
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+TIMI Mall — Administrador, [2026.12.21 12:39]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Cristiana Calixto, [2026.12.21 12:39]
+obrigado
+
+MiGo, [2026.12.21 12:45]
+[ Foto ]
+
+MiGo, [2026.12.21 12:45]
+O meu amigo já não consegue comprar. O que é que fazemos?
+
+Joaquim Jose, [2026.12.21 12:47]
+[ Foto ]
+
+Joaquim Jose, [2026.12.21 12:47]
+investimento feito na Mall
+
+TIMI Mall — Administrador, [2026.12.21 12:54]
+Se nunca compraram um produto de 100 USDT, podem agora contactar o vosso gestor; ele ajudar-vos-á a solicitar uma vaga de compra.
+
+Se já compraram um produto com benefícios no valor de 100 USDT, então agora já não podem continuar a comprar.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d49fa12874e14d2d6c0e4059919d7c6e1c4631062221d36af111420cf48d3752.png)
+[Contexto 2](../../assets/originals/8b5d31083445b23fbe956a67cc9eb414d2889e7d6084f9dacc7d75592462442d.png)
+[Contexto 3](../../assets/originals/2c45acd9a344e81f95b08349d068c0ce69173a82da966f3d517c903126c7908f.png)
+[Contexto 4](../../assets/originals/585da0dcd2e2d57cf839163ebdc3e9ccb59f845facdc50ca34b3f428728c093f.png)
+[Contexto 5](../../assets/originals/6247f90cf0030f0755b6cc1e7874203c12c64dcda6f5d2e3f47f026c8cc208c4.png)
+[Contexto 6](../../assets/originals/a7606ef8b739f449ccaaa22f21162f1bfdc0fa12657cdd817d5c72fa0173cd1a.png)
+[Contexto 7](../../assets/originals/426415fa04d2537a9d826a214ba276172207a221849cbb13e6692651a974d799.png)
+[Contexto 8](../../assets/originals/ea92726249b030194eb0e06208f7ceabeb77d9e0da4ae459ae887e8f1a304d61.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/658053c8ae7db1d3eab018926830eca5d5eec097e50624e3060fdaa97bd237c5.png)
+
+```text
+marilia, [2026.12.21 12:22]
+Bom dia! Finalizei meu treinamento de recompensa ganhei 3 pontos e 9 USDT, obrigada THEODORE obrigada TIMI.
+
+pnoqq, [2026.12.21 12:23]
+[ Foto ]
+
+bruno, [2026.12.21 12:23]
+ainda vai dar tempo?
+
+bruno, [2026.12.21 12:24]
+qual o proximo horario?
+
+Rafa, [2026.12.21 12:25]
+não consigo fazer o investimento
+
+miss, [2026.12.21 12:25]
+[ Foto ]
+
+bruno, [2026.12.21 12:25]
+parexe que ja acabou
+
+TIMI Mall — Administrador, [2026.12.21 12:26]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 12:26]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.21 12:26]
+As 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+Cristiana Calixto, [2026.12.21 12:28]
+eu comprei o pacote de boas vindas e como agente só tenho 125 e deveria ser 145
+
+bruno, [2026.12.21 12:28]
+ja comprei outros, este nao vou conseguir comprar?
+
+Cristiana Calixto, [2026.12.21 12:28]
+comprei logo assim que abriu e foi a primeira vez
+
+TIMI Mall — Administrador, [2026.12.21 12:29]
+Se for agente, ao investir 100 USDT, pode receber 145 USDT; se for parceiro comum, só pode receber 125 USDT.
+
+TIMI Mall — Administrador, [2026.12.21 12:29]
+Sim. Mas, como líder de equipa, pode ajudar os membros da sua equipa a comprar.
+
+Rafa, [2026.12.21 12:31]
+estou á tentar desde ontem e não consegui comprar
+
+Vanessa, [2026.12.21 12:32]
+Quando tempo demora a ficar resolvida essa situação?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea92726249b030194eb0e06208f7ceabeb77d9e0da4ae459ae887e8f1a304d61.png)
+[Contexto 2](../../assets/originals/aa955f5eefb41017d8cff7aa30b675301e525913df0655343b95b025ad01b281.png)
+[Contexto 3](../../assets/originals/afb3a13106c605de45e66ac1ad75a00fde9f13a312c168e9a30c68b407a2790e.png)
+[Contexto 4](../../assets/originals/b1f97f7f905128a97d9fde82411c69e32879172cfe1b581077d7773ce73436ca.png)
+[Contexto 5](../../assets/originals/854b38b707656d8c16f06314301e53e80428289714d58338a1e5b97e2b4135a5.png)
+[Contexto 6](../../assets/originals/c21db14f781afa264986fb061f762e87a8a1e94b65f1ca6ab4bb83b400cd080f.png)
+[Contexto 7](../../assets/originals/33c0f04817d2e44ab3ca172f12b8e25466e6c98b9885b55834057e9c9ae2b5c0.png)
+[Contexto 8](../../assets/originals/658053c8ae7db1d3eab018926830eca5d5eec097e50624e3060fdaa97bd237c5.png)
+
