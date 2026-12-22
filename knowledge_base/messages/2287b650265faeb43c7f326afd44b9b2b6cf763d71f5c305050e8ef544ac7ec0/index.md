@@ -2633,3 +2633,319 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f4d22a2edbfbcb68545e2ce3ec32ec25bb8cf58bac6fe57aae2b3b42759d8c4f.png)
 [Contexto 8](../../assets/originals/155614dce9dbfb72ced9bd5b27c9d8134e344c0ca1b89ce77331f525771316e7.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/9fabb0453bc7b557615912a00e863848f747246a02845682e2064adf2979fb7b.png)
+
+```text
+Diamantino, [2026.12.21 20:59]
+presente
+
+Agnalda, [2026.12.21 20:59]
+Boa noite
+
+Marco, [2026.12.21 20:59]
+Boa noite
+
+Suzi, [2026.12.21 20:59]
+boas noites
+
+Sandra sousa, [2026.12.21 20:59]
+boa noite
+
+Liliana, [2026.12.21 20:59]
+Boa noite
+
+Luís, [2026.12.21 20:59]
+presente
+
+Mónica Pinheiro, [2026.12.21 20:59]
+presente na reunião
+
+Amadeu, [2026.12.21 20:59]
+presente
+
+Da Silva, [2026.12.21 20:59]
+Olá a todos
+
+catia, [2026.12.21 20:59]
+presente
+
+SiriusBar, [2026.12.21 20:59]
+[ Foto ]
+
+Sonia, [2026.12.21 20:59]
+Boa noite a todos.
+
+Ailine, [2026.12.21 20:59]
+presente
+
+Beatrizandrade, [2026.12.21 21:00]
+presente :)
+
+Sandy, [2026.12.21 21:00]
+[ Foto ]
+
+Elena, [2026.12.21 21:00]
+presente
+
+Simoes, [2026.12.21 21:00]
+Boa noite
+
+Lorenzo, [2026.12.21 21:00]
+presente na reunião
+
+Carlos Fernandes, [2026.12.21 21:00]
+vamos
+
+pereira, [2026.12.21 21:00]
+Presente na reunião
+
+Arnoldo Tito, [2026.12.21 21:00]
+boa noite
+
+Avelina Cobn8, [2026.12.21 21:00]
+Boa noite a todos tô pronta para reunião
+
+Crespo, [2026.12.21 21:00]
+presente
+
+RBP, [2026.12.21 21:00]
+[ Foto ]
+
+RBP, [2026.12.21 21:00]
+Boas noites
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04ea450cf300021e71e9b4a8e9fd86bc59da3c5d0f0eed0b2cdc6c732cb99f68.png)
+[Contexto 2](../../assets/originals/3f2fd9b3768371fc6ede1876d05dc31938b23c6a44d71ed74b0a0813b03101f1.png)
+[Contexto 3](../../assets/originals/37c59dfcb78860c180c0951e4391d78c9aea5f1f962ab6422f3b79f8996940ff.png)
+[Contexto 4](../../assets/originals/42142ebbc7c49dc783524180ac9d9acd55633924e30c135f34b73bfac32f4ff0.png)
+[Contexto 5](../../assets/originals/94d07d604eafebed8b94309185b63b5032b5512792667f46454010e3571b5c4c.png)
+[Contexto 6](../../assets/originals/b9a1d771845987353bde9e80ce347a11dd5f045759b81f56e94a563cdf7790e1.png)
+[Contexto 7](../../assets/originals/0256af47c23cda4696a019ee13272062c9bebf317585446a1b8b4e8a037fb45f.png)
+[Contexto 8](../../assets/originals/9fabb0453bc7b557615912a00e863848f747246a02845682e2064adf2979fb7b.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/7420cfbeeb59899f679bb3535ffe662f650f871f908f6c0a8dda67c9dfe21efd.png)
+
+```text
+Ritaf, [2026.12.21 20:58]
+[ Foto ]
+
+Joana, [2026.12.21 20:58]
+presente
+
+F.lopes, [2026.12.21 20:58]
+boa noite
+
+Paula Morais, [2026.12.21 20:58]
+Bora lá para mais uma reunião!
+
+Ferr.:, [2026.12.21 20:58]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.21 20:58]
+Presenm
+
+M. Fernanda Fernandes, [2026.12.21 20:58]
+Boa noite a todos 🙏🏽
+
+Almas, [2026.12.21 20:58]
+😍
+
+benedito, [2026.12.21 20:58]
+tudo de bom a todos
+
+Marlon BRASIL, [2026.12.21 20:59]
+Presente para reuniao
+
+Freutas, [2026.12.21 20:59]
+boa noite
+
+Maria Esteves, [2026.12.21 20:59]
+👏👏👏
+
+Lucia, [2026.12.21 20:59]
+Boa noite
+
+Igor, [2026.12.21 20:59]
+presente
+
+Ketiene, [2026.12.21 20:59]
+boa noite
+
+Leandro, [2026.12.21 20:59]
+bora pra mais uma reunião timi
+
+Diego Lopes, [2026.12.21 20:59]
+boa noite
+
+Diamantino, [2026.12.21 20:59]
+presente
+
+Agnalda, [2026.12.21 20:59]
+Boa noite
+
+Marco, [2026.12.21 20:59]
+Boa noite
+
+Suzi, [2026.12.21 20:59]
+boas noites
+
+Sandra sousa, [2026.12.21 20:59]
+boa noite
+
+Liliana, [2026.12.21 20:59]
+Boa noite
+
+Luís, [2026.12.21 20:59]
+presente
+
+Mónica Pinheiro, [2026.12.21 20:59]
+presente na reunião
+
+Amadeu, [2026.12.21 20:59]
+presente
+
+Da Silva, [2026.12.21 20:59]
+Olá a todos
+
+catia, [2026.12.21 20:59]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9fabb0453bc7b557615912a00e863848f747246a02845682e2064adf2979fb7b.png)
+[Contexto 2](../../assets/originals/659913c230f559e7a1f2238c4a2158799b2d5e9c1d0b3320602adcb1335d27c9.png)
+[Contexto 3](../../assets/originals/16a772cec16b5b7539fe1be708534a76b07611d3c6aa1f7bda149593275cb319.png)
+[Contexto 4](../../assets/originals/d9fe0105212782c1bae44be4801b56f74f9e4dc78a2a602f90fba0446db05c28.png)
+[Contexto 5](../../assets/originals/eda0800e72719f0881517fd73f77c92a03e6622cddeb9f9dcd577af780b9d98e.png)
+[Contexto 6](../../assets/originals/d2a6c592ab48812755c7364fc0e6eb9056a7d42b8b8e0332fe02602507921853.png)
+[Contexto 7](../../assets/originals/b825eb2b729663096fb6ebdd19000846ae1f4ddc0c3e6e93a5665be13781015f.png)
+[Contexto 8](../../assets/originals/7420cfbeeb59899f679bb3535ffe662f650f871f908f6c0a8dda67c9dfe21efd.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/df5faa831c29e8b5ac511171b5f985544486b3347b7dbe2ed3955bf5e8abb3fc.png)
+
+```text
+Arlete, [2026.12.21 20:57]
+presente
+
+Paula, [2026.12.21 20:57]
+Boa noite
+
+benedito, [2026.12.21 20:57]
+boa noite
+
+Ncono, [2026.12.21 20:57]
+presente
+
+Gouveia, [2026.12.21 20:57]
+Boa noite
+
+Aliona, [2026.12.21 20:57]
+presente
+
+Daisy, [2026.12.21 20:57]
+Presente para mais uma reunião
+
+Fatima Carvalho, [2026.12.21 20:57]
+E nao aprendem😡😡
+
+Letycia, [2026.12.21 20:57]
+boa noite vamos que vamos
+
+Angela, [2026.12.21 20:57]
+vamos que vamos
+
+HelderTeixeira, [2026.12.21 20:57]
+presente
+
+Igor, [2026.12.21 20:57]
+boa noite pessoal presente
+
+Rutinha, [2026.12.21 20:57]
+Boa noite
+
+Diego, [2026.12.21 20:58]
+presente
+
+Vicente, [2026.12.21 20:58]
+Boa noite
+
+Sílvia Diogo, [2026.12.21 20:58]
+Boa noite!!
+Todos prontos??
+
+Marcus, [2026.12.21 20:58]
+Presente
+
+Leandro, [2026.12.21 20:58]
+boa noite
+
+Marcus, [2026.12.21 20:58]
+Vamos
+
+Letycia, [2026.12.21 20:58]
+vamos pra mais uma reunião coisa boa
+
+Amanda, [2026.12.21 20:58]
+boa noite
+
+Faria, [2026.12.21 20:58]
+boas
+
+Daisy, [2026.12.21 20:58]
+Sim 😊
+
+Vera, [2026.12.21 20:58]
+Boa noite
+
+Hugo, [2026.12.21 20:58]
+Boa noite presente
+
+Joao Ferreira, [2026.12.21 20:58]
+Boa noite
+
+Marcus, [2026.12.21 20:58]
+Lets go
+
+Sandy, [2026.12.21 20:58]
+Presente
+
+Rafael, [2026.12.21 20:58]
+Presente
+
+Marlon BRASIL, [2026.12.21 20:58]
+Boa noite parceiros Timi
+
+Ritaf, [2026.12.21 20:58]
+[ Foto ]
+
+Joana, [2026.12.21 20:58]
+presente
+
+F.lopes, [2026.12.21 20:58]
+boa noite
+
+Paula Morais, [2026.12.21 20:58]
+Bora lá para mais uma reunião!
+
+Ferr.:, [2026.12.21 20:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7420cfbeeb59899f679bb3535ffe662f650f871f908f6c0a8dda67c9dfe21efd.png)
+[Contexto 2](../../assets/originals/096b54db5897bc6476b5017f40a8344cbb61d916909bfdbd17af311af9801b64.png)
+[Contexto 3](../../assets/originals/4a3ff5a516f9859eff7ea78ee19acfc2387403c625ca612bfa14a680f48c28bc.png)
+[Contexto 4](../../assets/originals/c8e84e895ac3ba445d91c47df7c918908c4a36970d3d35913128fa9f41a1b3c6.png)
+[Contexto 5](../../assets/originals/e63cd5970523daa0e6ec692a397f552fb84cb29f9a2875f98bc06d9a8f807a24.png)
+[Contexto 6](../../assets/originals/4ad8a180791e732711f3550a25b8656cfde290391609949ec402880344fda434.png)
+[Contexto 7](../../assets/originals/11080d06dd728505e1034adea0376966537573d1c815b1735e83ec931df6548d.png)
+[Contexto 8](../../assets/originals/df5faa831c29e8b5ac511171b5f985544486b3347b7dbe2ed3955bf5e8abb3fc.png)
+
