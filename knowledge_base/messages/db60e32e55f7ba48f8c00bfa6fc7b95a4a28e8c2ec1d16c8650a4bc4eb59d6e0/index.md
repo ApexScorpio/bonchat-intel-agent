@@ -10929,3 +10929,115 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0820206dd8441573c272ccf8b768bfe39ca3e7cff03714931a537778b169d522.png)
 [Contexto 8](../../assets/originals/9f3e888d81cd23277b5c515f4957c3f6c51b48f47d3c1f8f25aeb48a6fe592fd.png)
 
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/78db291f35c132d8ef84d52175ff5aff96bb67f1b4ad5fb73ebb43ef4887d2b2.png)
+
+```text
+gustavosales, [2026.12.21 18:18]
+[ Foto ]
+
+gustavosales, [2026.12.21 18:18]
+[ Foto ]
+
+sampaio, [2026.12.21 18:19]
+[ Foto ]
+
+Sérgio, [2026.12.21 18:20]
+Esta ideia é boa depois da experiência podemos trocar impressões sobre que locais são práticos e que aspetos ainda precisam de melhorar
+
+Jean Farias, [2026.12.21 18:21]
+[ Foto ]
+
+Gustavo Góes, [2026.12.21 18:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f3e888d81cd23277b5c515f4957c3f6c51b48f47d3c1f8f25aeb48a6fe592fd.png)
+[Contexto 2](../../assets/originals/e6597606e20cacadade2c19d8ad6e499769ae0d1841f8a944e550c8fafad46ea.png)
+[Contexto 3](../../assets/originals/480e49c85865ce56c7f9271fe49a6b287e5e40162697fbd725f3746cb2bca87b.png)
+[Contexto 4](../../assets/originals/e51a46cee249258782682c2faf01d0764d0e6c95410c39520636a7b9f5748e7f.png)
+[Contexto 5](../../assets/originals/7f3c31e779e5a5131e9061282603b2bd15968f842a80cffba26ade57ba87086a.png)
+[Contexto 6](../../assets/originals/19287a0a2c4771e7fc5a9532675271644faaeafa76b9ec67262cbd205c1059b4.png)
+[Contexto 7](../../assets/originals/1382425c75858eb450cf85d6e3e6aa6180c988c3976cd951a77264b7e2eb1e64.png)
+[Contexto 8](../../assets/originals/78db291f35c132d8ef84d52175ff5aff96bb67f1b4ad5fb73ebb43ef4887d2b2.png)
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/2ccb5016979c0eefa6ce175360cd3366eae9bfb2588baa189543ac5cbad99c26.png)
+
+```text
+Amandinha, [2026.12.21 18:14]
+[ Foto ]
+
+Olivia, [2026.12.21 18:15]
+Está tudo pronto.
+
+Sol, [2026.12.21 18:16]
+[ Foto ]
+
+miss, [2026.12.21 18:18]
+Pretendo primeiro convidar alguns amigos para experimentarem juntos assim também posso ouvir as opiniões verdadeiras deles
+
+Lora, [2026.12.21 18:18]
+[ Foto ]
+
+gustavosales, [2026.12.21 18:18]
+[ Foto ]
+
+gustavosales, [2026.12.21 18:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/78db291f35c132d8ef84d52175ff5aff96bb67f1b4ad5fb73ebb43ef4887d2b2.png)
+[Contexto 2](../../assets/originals/dfef5d0a8e6468dcd84f731799290b8c5e4019167e4a2d150777b85f1cf860a4.png)
+[Contexto 3](../../assets/originals/e36cf0b904c7ea82bdffadfbdf205060aa19161cd5f2f3852747b65233a6f9be.png)
+[Contexto 4](../../assets/originals/771b01df9c3f3a94b6326ac7eec744680b8fc6f1a173264f43a1068fd0312a04.png)
+[Contexto 5](../../assets/originals/668bfcd14a31d8caffd9b13b1d757b4a3a582133aae565628e5a8f35306a584c.png)
+[Contexto 6](../../assets/originals/4ff82a15f5e033eedc5c9d245fd2034e1e96b0a629b86173a3bb25e738e0fc79.png)
+[Contexto 7](../../assets/originals/c97174babab20b40ec9092f5696426a5a54ecb5f9202b133c2246f0095472fa4.png)
+[Contexto 8](../../assets/originals/47c35828ca063d6f6de835ef6e1bdbf7e6573299e00c0c906e6c927099639944.png)
+[Contexto 9](../../assets/originals/2ccb5016979c0eefa6ce175360cd3366eae9bfb2588baa189543ac5cbad99c26.png)
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/723897de4cee2ff92248831178d58b694c42c1f227db968dadf52430fd65faf5.png)
+
+```text
+Sérgio, [2026.12.21 18:09]
+Claro uma boa experiência pode ser partilhada naturalmente para mais pessoas conhecerem a bicicleta partilhada TIMI
+
+Vânia, [2026.12.21 18:11]
+[ Foto ]
+
+beto, [2026.12.21 18:13]
+Boa tarde
+
+Fátima Pires, [2026.12.21 18:13]
+Mas cada pessoa tem hábitos de deslocação diferentes ainda assim deve-se deixar o amigo decidir se usa ou não conforme as suas necessidades
+
+Olivia, [2026.12.21 18:14]
+[ Foto ]
+
+Amandinha, [2026.12.21 18:14]
+[ Foto ]
+
+Olivia, [2026.12.21 18:15]
+Está tudo pronto.
+
+Sol, [2026.12.21 18:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c263f5b68c5b67149fc0f0b56b346aa6049350549a9ded06546a33a8f53679c7.png)
+[Contexto 2](../../assets/originals/dd0a42c65bd8dcecee262bcb4dc374b5b7e1c587dc9455ceb0b8a7f9c2b66cb6.png)
+[Contexto 3](../../assets/originals/a5531ac430596c76f9ff0427cbd38225e524daddbf8a825d92fb367875d01abc.png)
+[Contexto 4](../../assets/originals/b2ba09f55de94b646ded5c469ad5325d28d582f52741374fc9ca70486bdc7262.png)
+[Contexto 5](../../assets/originals/76e8c8a94babdff5bc24ca572797811f85632f9bb6f83bd144930d8ae9067070.png)
+[Contexto 6](../../assets/originals/f4e91be445b0d889aa53e559ab2f3c24e571192a109c75cc769fbcce40152673.png)
+[Contexto 7](../../assets/originals/fa246178b0d444a0690d351de2c7215664cbec8acf703a0ee06e4aa57e30e46f.png)
+[Contexto 8](../../assets/originals/723897de4cee2ff92248831178d58b694c42c1f227db968dadf52430fd65faf5.png)
+
