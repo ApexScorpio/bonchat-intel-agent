@@ -7212,3 +7212,185 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3fd07b64ff72f002e98f37fda26d2ece979c4800818f00a8bbd0d63d699c0cd8.png)
 [Contexto 8](../../assets/originals/12d6b9d36c1a878e854a7e9a94d7f26a252ed25322e152ef9cbaba7b953ac971.png)
 
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/0c568a1b7466266984bf2ffe5f8bb88fa085eee51f9af3012650bdbd0a20a222.png)
+
+```text
+TIMI, [2026.12.21 10:30]
+[ Foto ]
+
+TIMI, [2026.12.21 10:30]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+TIMI, [2026.12.21 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.21 10:36]
+❤️ TIMI — doação de caridade, para que o amor e a ternura caminhem juntos!
+
+A 20 de dezembro de 2026, a TIMI doou alimentos e bens de primeira necessidade ao lar de acolhimento infantil de Hidrolândia, no estado de Goiás, Brasil, levando cuidado e ternura às crianças, e recebeu um certificado de agradecimento emitido pelo lar.
+
+A TIMI não só valoriza o desenvolvimento da empresa, como também dá importância ao cumprimento da responsabilidade social, transmitindo amor e energia positiva através de ações concretas.
+
+Esperamos que cada vez mais parceiros participem em causas de bem-estar público, para que cada gesto de bondade se transforme numa força calorosa, leve esperança a mais pessoas que precisam de ajuda e crie juntos um futuro ainda melhor! ❤️
+
+TIMI, [2026.12.21 10:43]
+[ Foto ]
+
+TIMI, [2026.12.21 10:43]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/12d6b9d36c1a878e854a7e9a94d7f26a252ed25322e152ef9cbaba7b953ac971.png)
+[Contexto 2](../../assets/originals/4a55d6b542695f23407e881e8696ed96436d79e3323a76ace01cf466497a0d57.png)
+[Contexto 3](../../assets/originals/d64e4a38e316b3646256e4237148619f5d5f9835d044441a74c6c3cd7149bc45.png)
+[Contexto 4](../../assets/originals/10febb38065d9521c020b33b31b7eed1b1543fce9520336cda5cc4042cdd42fd.png)
+[Contexto 5](../../assets/originals/8c47bcdb6d3af6fea508847311ff183926d16da3dda63661070934cf0b285e91.png)
+[Contexto 6](../../assets/originals/b0567cb6737e8518df07cdf1a47fa049e9dbcc34cbd080d412b357d9627a73dc.png)
+[Contexto 7](../../assets/originals/683443f40e041e24ec4aa3de81f378b90c6aec981ee09f6e7f2e5927064bd891.png)
+[Contexto 8](../../assets/originals/0c568a1b7466266984bf2ffe5f8bb88fa085eee51f9af3012650bdbd0a20a222.png)
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/df5f50df0f231bb506b34b8978cc89aa8b7d96a09795346e0e9c40d76d960ac2.png)
+
+```text
+TIMI, [2026.12.21 10:22]
+[ Foto ]
+
+TIMI, [2026.12.21 10:22]
+🚀🚀🚀Partilhar experiências e trocar ideias num ambiente descontraído e agradável, para que mais amigos conheçam e compreendam a TIMI.
+
+Esperamos que mais parceiros ajam ativamente e organizem o seu próprio jantar de equipa, para que cada encontro crie novas possibilidades! 🚀
+
+Josiana, [2026.12.21 10:22]
+bom dia já saio o código
+
+Olivia, [2026.12.21 10:23]
+[ Foto ]
+
+Olivia, [2026.12.21 10:24]
+Olá a todos, sou a Olivia. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.21 10:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 10:27]
+[ Vídeo ]
+
+Schulthza Gomes, [2026.12.21 10:30]
+Olá! Bom dia, Família TIMI 🚴‍♀️💪
+
+TIMI, [2026.12.21 10:30]
+[ Foto ]
+
+TIMI, [2026.12.21 10:30]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0295edc0654b8072368fad3477a7db979f2344bfe4def75e381bcf7551c96ab.png)
+[Contexto 2](../../assets/originals/31f38bdca6c428d21def62f3670be4e093efb35d1fd1482619c91b21ad852458.png)
+[Contexto 3](../../assets/originals/febabf951182c8a2b0cd85bc245d1726cbf76160c0aec693e87a25723fb6d90b.png)
+[Contexto 4](../../assets/originals/679f3adc4e2ef2967f017323f14d095ee1fda1b55391f3942502cf470775b73a.png)
+[Contexto 5](../../assets/originals/7fb178c8add60e16a4a3d5be4266f6221d9141880a7a6e11cc3228362ea1540e.png)
+[Contexto 6](../../assets/originals/9a18dbdb38c521ef1d94270443b02252ec2f6af48487d5d75c9c908481b80c23.png)
+[Contexto 7](../../assets/originals/ec19373744d50b4c33dc246836bd1b2046c9a1f79a46e34b492e526ba92305b2.png)
+[Contexto 8](../../assets/originals/df5f50df0f231bb506b34b8978cc89aa8b7d96a09795346e0e9c40d76d960ac2.png)
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/b6213fe0578cff4555d2c3ea58d5e4f4c3ef1674bb5a3b4f0cdaa4810fd3f637.png)
+
+```text
+TIMI, [2026.12.21 10:22]
+[ Foto ]
+
+TIMI, [2026.12.21 10:22]
+[ Foto ]
+
+TIMI, [2026.12.21 10:22]
+[ Foto ]
+
+TIMI, [2026.12.21 10:22]
+[ Foto ]
+
+TIMI, [2026.12.21 10:22]
+[ Foto ]
+
+TIMI, [2026.12.21 10:22]
+🚀🚀🚀Partilhar experiências e trocar ideias num ambiente descontraído e agradável, para que mais amigos conheçam e compreendam a TIMI.
+
+Esperamos que mais parceiros ajam ativamente e organizem o seu próprio jantar de equipa, para que cada encontro crie novas possibilidades! 🚀
+
+Josiana, [2026.12.21 10:22]
+bom dia já saio o código
+
+Olivia, [2026.12.21 10:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec86219b25a8ddc8858b200866dddf88d6678f17685909d40f70b7358aef67f0.png)
+[Contexto 2](../../assets/originals/fbade3b10ff11342c0b4275960cbba3e2aa5928de6189dfac33be4d882f8e5ba.png)
+[Contexto 3](../../assets/originals/5c8463e1e53617d1825e86947bffafe05f47437aeed9b6be119d16b3700f679a.png)
+[Contexto 4](../../assets/originals/d2987f58c70d67c47b108936a71d7c1606be816fa671b582ec2b5e4e287a9764.png)
+[Contexto 5](../../assets/originals/e86b4e53efd387246dbdf9373e1f2119a6e4b7578841cf05cc39b3ee86e36f18.png)
+[Contexto 6](../../assets/originals/cbff6d56a9fe76ebd0580b1005a25c7cdd7a28e4f03750ee8d56d578d1df3d6a.png)
+[Contexto 7](../../assets/originals/dd3979ef18c1ddbd396b21c52dc9eb053b1a321d778df5ab47f6d5979522a894.png)
+[Contexto 8](../../assets/originals/b6213fe0578cff4555d2c3ea58d5e4f4c3ef1674bb5a3b4f0cdaa4810fd3f637.png)
+
