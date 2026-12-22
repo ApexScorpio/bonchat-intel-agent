@@ -3156,3 +3156,162 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2aef0085b7e1a0eb43cc0636ad50814ea6c35042ba876ca22b9184faf628bd83.png)
 [Contexto 8](../../assets/originals/c000a6c3a1bc6e27912ace930395f07f819b79361d40e1f763ba902151389d6c.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/0e5a00d1f543c5e4df7a9ceb229cb7d5caa99c7de6ce8fb51c12b5f54a4d28a9.png)
+
+```text
+Ferr.:, [2026.12.21 20:43]
+[ Foto ]
+
+Guilherme, [2026.12.21 20:43]
+[ Foto ]
+
+Chiara Paz, [2026.12.21 20:43]
+Como é o sorteio?
+
+Cardoso, [2026.12.21 20:43]
+👍
+
+Guilherme, [2026.12.21 20:43]
+pra q serve essa Live?
+
+Cardoso, [2026.12.21 20:43]
+Obrigado TIMIS 🥂✨️
+
+Cunha, [2026.12.21 20:43]
+feriado é no dia 25/12 em Portugal
+
+María, [2026.12.21 20:44]
+[ Foto ]
+
+Guilherme, [2026.12.21 20:44]
+alguém pode me informar pra q serve essa Live e como participa?
+
+BH, [2026.12.21 20:44]
+Boa noite
+
+ira, [2026.12.21 20:44]
+boa noite
+
+Martins, [2026.12.21 20:45]
+boa noite
+
+Edgar, [2026.12.21 20:45]
+[ Foto ]
+
+Sue, [2026.12.21 20:45]
+boa noite
+
+Jesus, [2026.12.21 20:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c000a6c3a1bc6e27912ace930395f07f819b79361d40e1f763ba902151389d6c.png)
+[Contexto 2](../../assets/originals/19c99f0f3b7bdfbfb95e47fbccff772413336a6f2c39a87850130fb02b6ab0eb.png)
+[Contexto 3](../../assets/originals/f4b9e139805d4f90424ff2a65ddd825e22d7429b368120f8f37e973abfeae516.png)
+[Contexto 4](../../assets/originals/12e8559c0875f206abb362e6cc9cb6b392ab32fa62a7ad4bfee0b0a1f26bb21a.png)
+[Contexto 5](../../assets/originals/cc19bd7a0016e864664f9540519819dcdc1982b24521e55fa234e11707785a8a.png)
+[Contexto 6](../../assets/originals/0f040ad7e9d2ab30655637b5a0e5649c48f66d630b48dc1ab37fa57528f365b1.png)
+[Contexto 7](../../assets/originals/3d33d36827ae0448848ae26c3d5d371afc55efa1bc7de12778aa7e8c06c41549.png)
+[Contexto 8](../../assets/originals/0e5a00d1f543c5e4df7a9ceb229cb7d5caa99c7de6ce8fb51c12b5f54a4d28a9.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/4d7b2ff13a0517672090e30d1a6b0c45b8601f2e5d0936409ef7dffe337f247c.png)
+
+```text
+Andrei Marjineanu, [2026.12.21 20:40]
+[ Foto ]
+
+Karollayne, [2026.12.21 20:41]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+Pedro Santos, [2026.12.21 20:41]
+Boas
+
+PROSPERA, [2026.12.21 20:42]
+[ Foto ]
+
+Cardoso, [2026.12.21 20:42]
+Dia 24 é feriado?
+
+Aguiar, [2026.12.21 20:42]
+ola boa noite
+
+Edgar, [2026.12.21 20:42]
+não e dia 25
+
+sirlene, [2026.12.21 20:42]
+que eu saiba só dia 25
+
+Bruno, [2026.12.21 20:43]
+simm
+
+Edgar, [2026.12.21 20:43]
+dia 24 n e feriado
+
+Ferr.:, [2026.12.21 20:43]
+[ Foto ]
+
+Guilherme, [2026.12.21 20:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0e5a00d1f543c5e4df7a9ceb229cb7d5caa99c7de6ce8fb51c12b5f54a4d28a9.png)
+[Contexto 2](../../assets/originals/4b68ffeb292f9ecb0bd32036ef3c8ba53bbaf516a5018e70e22fa8ee6879701f.png)
+[Contexto 3](../../assets/originals/7654788b80bb8b96433d8c9492ded127523f605076b27cda50181efc4c228035.png)
+[Contexto 4](../../assets/originals/d263e0544e422a8d4082f9aba3d64158c1ad76043259ec4cdca67814ab2c5540.png)
+[Contexto 5](../../assets/originals/f3ed384dbb12c3656a61acaddadd2fcca01ad4d65218f9970d7edabb55b82f66.png)
+[Contexto 6](../../assets/originals/25b7643d5f7312f08e3c75dfd6f555a0ad255cbadb18698d45426e000932c01f.png)
+[Contexto 7](../../assets/originals/79faa9a7628b3d44ef28a72ae958e754f2ea823596f7c6fc9186671e4198e150.png)
+[Contexto 8](../../assets/originals/4d7b2ff13a0517672090e30d1a6b0c45b8601f2e5d0936409ef7dffe337f247c.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/728cc1cbe8d6c28e7fafd596c7c121755683b37d490dc5e17cc1bc261281500e.png)
+
+```text
+Richar, [2026.12.21 20:39]
+[ Foto ]
+
+macedo, [2026.12.21 20:40]
+754754
+
+Arlete, [2026.12.21 20:40]
+[ Foto ]
+
+Gabriel Nunes, [2026.12.21 20:40]
+Obrigado
+
+Cardoso, [2026.12.21 20:40]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Dionisia, [2026.12.21 20:40]
+Apoiamos o Gestor Alexey para conquistar o prémio de Melhor Gestor do Ano, ele merece💪🏽
+
+Andrei Marjineanu, [2026.12.21 20:40]
+[ Foto ]
+
+Karollayne, [2026.12.21 20:41]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+Pedro Santos, [2026.12.21 20:41]
+Boas
+
+PROSPERA, [2026.12.21 20:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4d7b2ff13a0517672090e30d1a6b0c45b8601f2e5d0936409ef7dffe337f247c.png)
+[Contexto 2](../../assets/originals/36547763b84be10b91bfe04de171cf015eec89535dfe26892573a80dbd9652fa.png)
+[Contexto 3](../../assets/originals/fa725f1acc7b54df415866b0aa3342ec5cec1fd80a8a5c64279b89f7acbbcdc6.png)
+[Contexto 4](../../assets/originals/561ee37014705fba50f3db1920064ab824011cfe76c3a603be9598b3c55e9203.png)
+[Contexto 5](../../assets/originals/dad1afafa0aa60b6d9a2227c67731ab36460291e7975c8469dbecd76a3ed91a0.png)
+[Contexto 6](../../assets/originals/2c76b3db9e18d1079e91d776742e04f1b7e8708c6f9bff4c76e36834621ad3c1.png)
+[Contexto 7](../../assets/originals/89f76a01c4cb18868539f81dd68095b63e46e620397c798bf91d07e04e877729.png)
+[Contexto 8](../../assets/originals/728cc1cbe8d6c28e7fafd596c7c121755683b37d490dc5e17cc1bc261281500e.png)
+
