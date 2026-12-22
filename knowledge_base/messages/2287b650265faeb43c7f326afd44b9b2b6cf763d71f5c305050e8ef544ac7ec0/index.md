@@ -6918,3 +6918,297 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/90f3e95e064ed26bfc46a140ff712c15a503a3c35bfb5ba5f43370017fb889ae.png)
 [Contexto 8](../../assets/originals/a0523bf590748aebd2ac841a06f535c310ce64c1282fd18ae12398128a3c3480.png)
 
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/9b657a859bbe0d128b4c7cb454f46998128efed670b60eacb6744dbaab9169cc.png)
+
+```text
+TIMI, [2026.12.21 11:10]
+[ Foto ]
+
+TIMI, [2026.12.21 11:10]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Carlos H Seixas, [2026.12.21 11:10]
+Bom Dia
+
+MurilloCosta, [2026.12.21 11:10]
+Bom dia
+
+Tatss, [2026.12.21 11:10]
+Bom dia
+
+Israel Montes, [2026.12.21 11:10]
+Bom dia
+
+Sousa, [2026.12.21 11:11]
+Bom dia para toda a comunidade TIMI!
+
+Sílvia Diogo, [2026.12.21 11:12]
+o código quando sair será aqui colocado junto a mais informações para vocês.
+é aguardar se faz favor
+
+Denis Cabral, [2026.12.21 11:12]
+Bom dia, caros parceiros!
+
+Denis Cabral, [2026.12.21 11:12]
+Hoje, 21 de dezembro, é o dia de pagamento dos nossos agentes.
+
+Denis Cabral, [2026.12.21 11:12]
+Recentemente, muitos membros das equipas concluíram com sucesso a sua progressão e tornaram-se agentes; alguns foram promovidos a agentes de nível superior e obtiveram mais remuneração de agente.
+
+Denis Cabral, [2026.12.21 11:12]
+Aqui, felicitamos todos os parceiros que alcançaram crescimento e progresso!
+
+Denis Cabral, [2026.12.21 11:12]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:12]
+Agente júnior: ter 3 membros L1 que já tenham adquirido equipamento, e o nível de equipamento pessoal atingir T3 ou superior.
+Agente de nível 1: ter 5 membros L1 elegíveis.
+Agente de nível 2: ajudar 2 membros L1 diretos a serem promovidos a agentes de nível 1.
+Agente de nível 3: ajudar 2 membros L1 diretos a serem promovidos a agentes de nível 2.
+
+Denis Cabral, [2026.12.21 11:12]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.21 11:12]
+Além disso, quando um parceiro é promovido a agente de nível 1, pode ainda receber um equipamento S e ganhar receitas adicionais através do equipamento S.
+
+Denis Cabral, [2026.12.21 11:12]
+Muitos parceiros não sabem como recrutar parceiros para se tornarem agentes, não sabem o método nem como fazê-lo; na verdade, temos muitos métodos simples para ajudar o seu crescimento.
+
+Denis Cabral, [2026.12.21 11:12]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0523bf590748aebd2ac841a06f535c310ce64c1282fd18ae12398128a3c3480.png)
+[Contexto 2](../../assets/originals/d8c0a29588671013cbcf409b1a6d172adbf924ba7638caa763b1ee2e781ab8de.png)
+[Contexto 3](../../assets/originals/ed631829b26102c680c230b449e9057864cbb78a990f4b45f4f78f4c8241603f.png)
+[Contexto 4](../../assets/originals/0bd8a7bd24697a2abc2c67a7a2ac5da600fdc06c8df9088f661de8e1581b8191.png)
+[Contexto 5](../../assets/originals/f8b1052bf4f670fc5f82343e926a6690bd72835b0ad9d638d7f3667625e1f25c.png)
+[Contexto 6](../../assets/originals/b789a165005180d052074205f870e7fdc293bfaceab3790c080b5b4d102a68e5.png)
+[Contexto 7](../../assets/originals/58fd5f0d1ed9828770d38ea351109b82a56919e6add5123bd91655a0552aeb07.png)
+[Contexto 8](../../assets/originals/9b657a859bbe0d128b4c7cb454f46998128efed670b60eacb6744dbaab9169cc.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/cbfea2bfb8492050d3d00e0d5fa3069c1719238c94750f6868fb65a8a9d9bdee.png)
+
+```text
+TIMI, [2026.12.21 10:58]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+roxana montes, [2026.12.21 11:01]
+Bom dia o código de hoje
+
+Bruna Marques, [2026.12.21 11:02]
+Qual o código
+
+João Olívio, [2026.12.21 11:02]
+bom dia
+
+Walcenyr Trindade, [2026.12.21 11:03]
+Bom dia
+
+Giovanni, [2026.12.21 11:03]
+bom dia
+
+santos, [2026.12.21 11:03]
+bom dia família timi
+
+bruno silva, [2026.12.21 11:03]
+Bom dia
+
+Marlon BRASIL, [2026.12.21 11:04]
+Bom dia parceiros Timi
+
+Kelly Borges, [2026.12.21 11:05]
+Bom dia a todos
+
+Fernandes, [2026.12.21 11:05]
+Bom dia
+
+Vady, [2026.12.21 11:05]
+[ Foto ]
+
+Sara Santos, [2026.12.21 11:05]
+Bom dia a todos
+
+roxana montes, [2026.12.21 11:05]
+Bom dia
+
+Vady, [2026.12.21 11:06]
+Já recebi minha recompensa, obrigado Theodore
+
+Sílvia Diogo, [2026.12.21 11:07]
+o código ainda não saiu
+
+roxana montes, [2026.12.21 11:07]
+Código nada
+
+Gisele, [2026.12.21 11:08]
+Bom dia!
+
+Bruna Marques, [2026.12.21 11:08]
+Sim também quer o código
+
+Marlon BRASIL, [2026.12.21 11:08]
+o código sai após as 08:12
+
+Fátima, [2026.12.21 11:10]
+Olá bom dia, equipa Timi
+
+Carlos H Seixas, [2026.12.21 11:10]
+Bom Dia
+
+bruno silva, [2026.12.21 11:10]
+o código já saiu?
+
+TIMI, [2026.12.21 11:10]
+[ Foto ]
+
+TIMI, [2026.12.21 11:10]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Carlos H Seixas, [2026.12.21 11:10]
+Bom Dia
+
+MurilloCosta, [2026.12.21 11:10]
+Bom dia
+
+Tatss, [2026.12.21 11:10]
+Bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b657a859bbe0d128b4c7cb454f46998128efed670b60eacb6744dbaab9169cc.png)
+[Contexto 2](../../assets/originals/452e1613c22c89251e7d6c1433606317a4a867b4c90966a8dee573d54a24fde4.png)
+[Contexto 3](../../assets/originals/08672e935d9697f1273b809e92f8cb98199990dd579e8d9e83f78820bba52f9d.png)
+[Contexto 4](../../assets/originals/e0b64c7ee7b249f0bda7b12bd8ad6cd6c0a98fc61d056a428ad2d8026304938a.png)
+[Contexto 5](../../assets/originals/4a5bb87d9868c3afe09edee398603300bb09ff0f90a59f905bc858629342141f.png)
+[Contexto 6](../../assets/originals/6cd1f3add77b6311a35e62228f9842dbacab3f4ab5e06cdc691ea7db81bd89d7.png)
+[Contexto 7](../../assets/originals/1532822b67c06344af13c96d792e78c19abce226cf1dba5d19c6d063733abdac.png)
+[Contexto 8](../../assets/originals/cbfea2bfb8492050d3d00e0d5fa3069c1719238c94750f6868fb65a8a9d9bdee.png)
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/12d6b9d36c1a878e854a7e9a94d7f26a252ed25322e152ef9cbaba7b953ac971.png)
+
+```text
+TIMI, [2026.12.21 10:36]
+❤️ TIMI — doação de caridade, para que o amor e a ternura caminhem juntos!
+
+A 20 de dezembro de 2026, a TIMI doou alimentos e bens de primeira necessidade ao lar de acolhimento infantil de Hidrolândia, no estado de Goiás, Brasil, levando cuidado e ternura às crianças, e recebeu um certificado de agradecimento emitido pelo lar.
+
+A TIMI não só valoriza o desenvolvimento da empresa, como também dá importância ao cumprimento da responsabilidade social, transmitindo amor e energia positiva através de ações concretas.
+
+Esperamos que cada vez mais parceiros participem em causas de bem-estar público, para que cada gesto de bondade se transforme numa força calorosa, leve esperança a mais pessoas que precisam de ajuda e crie juntos um futuro ainda melhor! ❤️
+
+TIMI, [2026.12.21 10:43]
+[ Foto ]
+
+TIMI, [2026.12.21 10:43]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Ana Petrucci, [2026.12.21 10:53]
+que iniciativa maravilhosa
+
+TIMI, [2026.12.21 10:58]
+[ Foto ]
+
+TIMI, [2026.12.21 10:58]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+roxana montes, [2026.12.21 11:01]
+Bom dia o código de hoje
+
+Bruna Marques, [2026.12.21 11:02]
+Qual o código
+
+João Olívio, [2026.12.21 11:02]
+bom dia
+
+Walcenyr Trindade, [2026.12.21 11:03]
+Bom dia
+
+Giovanni, [2026.12.21 11:03]
+bom dia
+
+santos, [2026.12.21 11:03]
+bom dia família timi
+
+bruno silva, [2026.12.21 11:03]
+Bom dia
+
+Marlon BRASIL, [2026.12.21 11:04]
+Bom dia parceiros Timi
+
+Kelly Borges, [2026.12.21 11:05]
+Bom dia a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cbfea2bfb8492050d3d00e0d5fa3069c1719238c94750f6868fb65a8a9d9bdee.png)
+[Contexto 2](../../assets/originals/73e489a2bca02e3ff53ad2f7be771fee4a4c88cd573005bbb0385bef55774240.png)
+[Contexto 3](../../assets/originals/76deb6d9d2bd17b416af366c387a6294b6e8d55dc30938562b8986892f516231.png)
+[Contexto 4](../../assets/originals/b8998383a708cb6b04b9d5071c3bcccd919c89725708e5eee5983307d0cc9441.png)
+[Contexto 5](../../assets/originals/e43b183685f60b060663e7764cd0e14008c503be831c92048f353ac391ca842f.png)
+[Contexto 6](../../assets/originals/1833290341c1759fa99ca0aa30e9ba09414f53ba39f634bd61443ae71a2b43af.png)
+[Contexto 7](../../assets/originals/3fd07b64ff72f002e98f37fda26d2ece979c4800818f00a8bbd0d63d699c0cd8.png)
+[Contexto 8](../../assets/originals/12d6b9d36c1a878e854a7e9a94d7f26a252ed25322e152ef9cbaba7b953ac971.png)
+
