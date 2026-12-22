@@ -5735,3 +5735,214 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8dd9ae77472a868327123ab0d90c482e3489e5f304002e161a3a23f3a89ab749.png)
 [Contexto 8](../../assets/originals/19e2480b760ca561c8939f3f82779c93d48d01b399270b58e0c746814133bbc3.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/ce57240870511e8415c5a7f3cd1d67206d596db4f0edff73758565324b20d291.png)
+
+```text
+Hugo Valério Assistente, [2026.12.21 19:15]
+Olá a todos!
+O meu nome é Hugo Valério e sou atualmente Agente Nível 2 da TIMI.
+Hoje quero partilhar convosco um pouco do meu percurso, explicar as vantagens de ser agente, as responsabilidades que esta função exige e os objetivos que pretendo alcançar no futuro.
+1. O meu percurso até Agente Nível 2
+Comecei o meu percurso na TIMI com um equipamento T1 e, passo a passo, fui evoluindo através da aprendizagem, dedicação, participação nas atividades e apoio do meu grande gestor Theodore. 
+Com esforço, persistência e vontade de aprender, consegui chegar à posição de Agente Nível 2.
+Esta evolução ensinou-me que os resultados não aparecem de um dia para o outro. É necessário ter iniciativa, compromisso e acreditar naquilo que estamos a construir.
+2. As vantagens de ser agente
+Atualmente, como Agente Nível 2, tenho direito a receber 60 USDT nos dias 1, 11 e 21 de cada mês, de acordo com as condições desta categoria.
+Isto representa uma remuneração de 180 USDT por mês, considerando os três pagamentos.
+Além desta vantagem, ser agente permite desenvolver capacidades de liderança, adquirir experiência, acompanhar uma equipa e participar mais ativamente no desenvolvimento da atividade.
+3. As minhas responsabilidades como agente
+Atualmente, tenho uma equipa com mais de 30 parceiros.
+Para mim, ser agente não significa apenas receber uma remuneração. Significa assumir responsabilidades e estar presente para as pessoas que fazem parte da equipa.
+O meu compromisso é acompanhar os parceiros, esclarecer dúvidas, partilhar informações, ajudar os novos membros a compreenderem o funcionamento da TIMI e incentivar cada pessoa a desenvolver as suas próprias capacidades.
+Acredito que um bom líder não deve pensar apenas no seu crescimento individual. Deve também criar oportunidades para que os restantes parceiros possam evoluir.
+4. O meu próximo objetivo: Agente Nível 3
+O meu próximo objetivo é alcançar a posição de Agente Nível 3.
+Sei que ainda tenho trabalho pela frente, mas estou motivado para continuar a aprender, fortalecer a minha equipa, desenvolver novas capacidades e apoiar os meus parceiros.
+Não quero crescer sozinho. Quero que a minha equipa cresça comigo e que cada parceiro tenha a oportunidade de alcançar os seus próprios objetivos.
+Uma mensagem final
+Quero deixar uma mensagem a todos os parceiros: ninguém começa no topo. Todos começamos por algum lado, e o mais importante é ter vontade de aprender, iniciativa e determinação.
+O meu percurso começou com um T1 e hoje sou Agente Nível 2, com mais de 30 parceiros na minha equipa.
+Continuarei a trabalhar com responsabilidade, humildade e espírito de equipa, tendo sempre presente o próximo objetivo: Agente Nível 3.
+O sucesso de um agente não deve medir-se apenas pelo que recebe, mas também pelo valor que acrescenta às pessoas que acompanha.
+Muito obrigado a todos e vamos continuar a crescer juntos!
+
+António Gomes, [2026.12.21 19:20]
+🚀🚀🚀🚀🚀
+
+Mónica Pinheiro, [2026.12.21 19:25]
+boa noiteeer
+
+Santiago, [2026.12.21 19:25]
+[ Foto ]
+
+Santiago, [2026.12.21 19:25]
+Boa noite salário de agente recebido
+
+Susana leal Assistente, [2026.12.21 19:26]
+Já estou preparada para a reunião 😉
+
+Susana leal Assistente, [2026.12.21 19:26]
+[ Foto ]
+
+Mónica Pinheiro, [2026.12.21 19:26]
+boa noite a todossss
+
+Sónia Leal assistente, [2026.12.21 19:26]
+Estou pronta para a reunião 👍
+
+Sónia Leal assistente, [2026.12.21 19:27]
+[ Foto ]
+
+Manuel Amândio, [2026.12.21 19:28]
+Preparado para a reunião do Jonathan 💪
+
+MariaMendes, [2026.12.21 19:29]
+Preparada para a reunião do diretor Jonathan
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/19e2480b760ca561c8939f3f82779c93d48d01b399270b58e0c746814133bbc3.png)
+[Contexto 2](../../assets/originals/d30fcfc3eede74040d6e4aa3c43b126f841e3182e73c7db4a18574e32d16c40e.png)
+[Contexto 3](../../assets/originals/00848f743dbef907e83154b7737c3a377e17e08127eda62d20f322c7f740d2d0.png)
+[Contexto 4](../../assets/originals/9fc339ebab0fc1e352efc7a0e6c29a4b96ceb907e80c5f3e3ddd0cc694b3aee1.png)
+[Contexto 5](../../assets/originals/c6e01ccfa842b579bc4e80e3d6752182d47ac6df3db46bb41ee46b805b4cacb6.png)
+[Contexto 6](../../assets/originals/e2bdd6de9c5a885b84556063690dba8491e4341503213f2a81d082c6395c7e20.png)
+[Contexto 7](../../assets/originals/10180c22dde0069d2efec7474db84388d37c2208caed4952020642820cb572a3.png)
+[Contexto 8](../../assets/originals/ce57240870511e8415c5a7f3cd1d67206d596db4f0edff73758565324b20d291.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/f61c2729cb8c501f9eec5800dd3f1d2b744f4d21c52bd23ab9e4f788d00c9be1.png)
+
+```text
+TIMI, [2026.12.21 19:12]
+[ Vídeo ]
+
+TIMI, [2026.12.21 19:12]
+👏👏👏Em apenas 5 meses, convidou diretamente 8 parceiros, mas a equipa cresceu até quase 270 pessoas! Como é que ele conseguiu?
+
+🚀🚀🚀O que realmente vale a pena aprender não é apenas o crescimento do número de membros da equipa, mas sim a sua forma de pensar e os métodos que utiliza para ajudar os parceiros a crescer.
+
+🔥🔥🔥Esperamos que todos vejam com atenção esta partilha; talvez encontrem nela uma direção de desenvolvimento de equipa adequada para vocês!
+
+MatheusG, [2026.12.21 19:12]
+Olá a todos! Sou a Matheus.
+
+Já consegui recrutar o 5.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 300 USDT do "Programa de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 195+56+56+56+56+80+120+300=919 USDT!
+
+Obrigada ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer com a equipa e a seguir sempre em frente! 👏
+
+TIMI, [2026.12.21 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.21 19:13]
+🥇🥇🥇Ao juntar-se à TIMI há menos de 6 meses, o total acumulado na conta do Rafael já se aproxima dos 26.000 dólares. O que incluem exatamente estes valores?
+
+🔥🔥🔥Desde a conta pessoal e o histórico de levantamentos até à gestão de fundos e à atualização de dispositivos, ele partilhou a sua experiência e a sua forma de pensar sobre o crescimento.
+
+🎉🎉🎉Não prestem atenção apenas aos números; procurem também compreender o processo por trás dos números. Ver este vídeo com atenção poderá trazer-vos novas inspirações!
+
+Hugo Valério Assistente, [2026.12.21 19:15]
+[ Vídeo ]
+
+Hugo Valério Assistente, [2026.12.21 19:15]
+Olá a todos!
+O meu nome é Hugo Valério e sou atualmente Agente Nível 2 da TIMI.
+Hoje quero partilhar convosco um pouco do meu percurso, explicar as vantagens de ser agente, as responsabilidades que esta função exige e os objetivos que pretendo alcançar no futuro.
+1. O meu percurso até Agente Nível 2
+Comecei o meu percurso na TIMI com um equipamento T1 e, passo a passo, fui evoluindo através da aprendizagem, dedicação, participação nas atividades e apoio do meu grande gestor Theodore. 
+Com esforço, persistência e vontade de aprender, consegui chegar à posição de Agente Nível 2.
+Esta evolução ensinou-me que os resultados não aparecem de um dia para o outro. É necessário ter iniciativa, compromisso e acreditar naquilo que estamos a construir.
+2. As vantagens de ser agente
+Atualmente, como Agente Nível 2, tenho direito a receber 60 USDT nos dias 1, 11 e 21 de cada mês, de acordo com as condições desta categoria.
+Isto representa uma remuneração de 180 USDT por mês, considerando os três pagamentos.
+Além desta vantagem, ser agente permite desenvolver capacidades de liderança, adquirir experiência, acompanhar uma equipa e participar mais ativamente no desenvolvimento da atividade.
+3. As minhas responsabilidades como agente
+Atualmente, tenho uma equipa com mais de 30 parceiros.
+Para mim, ser agente não significa apenas receber uma remuneração. Significa assumir responsabilidades e estar presente para as pessoas que fazem parte da equipa.
+O meu compromisso é acompanhar os parceiros, esclarecer dúvidas, partilhar informações, ajudar os novos membros a compreenderem o funcionamento da TIMI e incentivar cada pessoa a desenvolver as suas próprias capacidades.
+Acredito que um bom líder não deve pensar apenas no seu crescimento individual. Deve também criar oportunidades para que os restantes parceiros possam evoluir.
+4. O meu próximo objetivo: Agente Nível 3
+O meu próximo objetivo é alcançar a posição de Agente Nível 3.
+Sei que ainda tenho trabalho pela frente, mas estou motivado para continuar a aprender, fortalecer a minha equipa, desenvolver novas capacidades e apoiar os meus parceiros.
+Não quero crescer sozinho. Quero que a minha equipa cresça comigo e que cada parceiro tenha a oportunidade de alcançar os seus próprios objetivos.
+Uma mensagem final
+Quero deixar uma mensagem a todos os parceiros: ninguém começa no topo. Todos começamos por algum lado, e o mais importante é ter vontade de aprender, iniciativa e determinação.
+O meu percurso começou com um T1 e hoje sou Agente Nível 2, com mais de 30 parceiros na minha equipa.
+Continuarei a trabalhar com responsabilidade, humildade e espírito de equipa, tendo sempre presente o próximo objetivo: Agente Nível 3.
+O sucesso de um agente não deve medir-se apenas pelo que recebe, mas também pelo valor que acrescenta às pessoas que acompanha.
+Muito obrigado a todos e vamos continuar a crescer juntos!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a83e55a681b5b71ca0c3291095c76f617e5acd656086ee6f02b3bf6d6a5871c3.png)
+[Contexto 2](../../assets/originals/c7a471e4959e47fab9fabc754644573c44bece2120c930c7aee847c9c13294a0.png)
+[Contexto 3](../../assets/originals/aa858746cc6f102b525692b8fbe201d0f84dc73ae09effe59b9698af1637b61c.png)
+[Contexto 4](../../assets/originals/84f3575506d68ed5e009311bafc876063d5d5fa49e3e22837cb64bc2fcd8a54a.png)
+[Contexto 5](../../assets/originals/6c6f6dd56ac0aa27102c890d94022a91c50ec7a50a1de00e20aaa8870e5f4d84.png)
+[Contexto 6](../../assets/originals/a382d2b594da581e34a3575ef54b5177269aafe165e7df3be4b01311c2c41b65.png)
+[Contexto 7](../../assets/originals/a827fa64157063bf42163ca7d0bc6548d52ba8bac28100bfaf1a055327d0a1b4.png)
+[Contexto 8](../../assets/originals/f61c2729cb8c501f9eec5800dd3f1d2b744f4d21c52bd23ab9e4f788d00c9be1.png)
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/2e4013cadcbbb01674fe4596d484e88a6dd2424cd3150ab0ebeb35f8308f6e32.png)
+
+```text
+Yolanda, [2026.12.21 19:05]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 19:06]
+[ Foto ]
+
+Susana leal Assistente, [2026.12.21 19:10]
+[ Foto ]
+
+AlvaroM, [2026.12.21 19:10]
+[ Foto ]
+
+João Dias, [2026.12.21 19:11]
+[ Foto ]
+
+TIMI, [2026.12.21 19:12]
+[ Vídeo ]
+
+TIMI, [2026.12.21 19:12]
+👏👏👏Em apenas 5 meses, convidou diretamente 8 parceiros, mas a equipa cresceu até quase 270 pessoas! Como é que ele conseguiu?
+
+🚀🚀🚀O que realmente vale a pena aprender não é apenas o crescimento do número de membros da equipa, mas sim a sua forma de pensar e os métodos que utiliza para ajudar os parceiros a crescer.
+
+🔥🔥🔥Esperamos que todos vejam com atenção esta partilha; talvez encontrem nela uma direção de desenvolvimento de equipa adequada para vocês!
+
+MatheusG, [2026.12.21 19:12]
+Olá a todos! Sou a Matheus.
+
+Já consegui recrutar o 5.º membro e subi ao nível "Elite S"!
+
+Já recebi a recompensa de 300 USDT do "Programa de Crescimento Elite S".
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o bónus de promoção a agente e a recompensa de equipa "Elite S".
+
+💰 O total acumulado de recompensas é: 195+56+56+56+56+80+120+300=919 USDT!
+
+Obrigada ao meu gestor Alexey! Vou continuar a esforçar-me, a crescer com a equipa e a seguir sempre em frente! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f61c2729cb8c501f9eec5800dd3f1d2b744f4d21c52bd23ab9e4f788d00c9be1.png)
+[Contexto 2](../../assets/originals/2930a66f48d2691b2dceb47e3ac2ee90da975f708dca0d11b40c9029410af0b2.png)
+[Contexto 3](../../assets/originals/f16e6243796b4c178efb6faaccdc2185107d1a1ca84aa5267e4befdde4387b61.png)
+[Contexto 4](../../assets/originals/613ba73d09448d24f295abcfba29b019474841c3908ae75cc5bdb26041680988.png)
+[Contexto 5](../../assets/originals/235055cc7f779fd336a42fd735faee8ba8da376bba5473b02a262199175133a6.png)
+[Contexto 6](../../assets/originals/3f5d1cc4dbf003b4203ddda44d26ac4f9dc3e58a41a010a56b012aa294e97455.png)
+[Contexto 7](../../assets/originals/652ab64aecc1082548d6ccc1d91c60418eccedd0a0c6f1301c8c4eac26e95692.png)
+[Contexto 8](../../assets/originals/2e4013cadcbbb01674fe4596d484e88a6dd2424cd3150ab0ebeb35f8308f6e32.png)
+
