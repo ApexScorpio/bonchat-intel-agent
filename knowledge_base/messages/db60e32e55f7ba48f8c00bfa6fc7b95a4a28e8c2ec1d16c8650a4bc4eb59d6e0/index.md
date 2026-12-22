@@ -9559,3 +9559,237 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/04407f8d15460fe13a3ec211619d723b420049bea1ab3a1ae0093ba5ebee980a.png)
 [Contexto 8](../../assets/originals/a9e533a1aea0d4b8d487c0297dbd5b6bba06b1a853a89fcfba97e55172b1f57c.png)
 
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/683f4518167cd17387d722ea66220f27341abfa98d3f426d9d16100fdbc75099.png)
+
+```text
+irina, [2026.12.21 19:40]
+[ Foto ]
+
+Rodrigo, [2026.12.21 19:40]
+obrigado James vick 
+pelo meu primeiro salário 
+
+timi Brasil só crescendo
+
+bicicleta, [2026.12.21 19:40]
+Estamos na live
+
+Marcia, [2026.12.21 19:41]
+[ Foto ]
+
+Isabel Nobre, [2026.12.21 19:41]
+Boa noite
+
+AntonioBarreto, [2026.12.21 19:41]
+Boa noite 🌙
+
+TIMI Mall — Administrador, [2026.12.21 19:41]
+🚀🚀🚀 Atenção, parceiros: faltam 20 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Diogo, [2026.12.21 19:42]
+boa noite
+
+Alex Novais, [2026.12.21 19:42]
+Salário na conta. Obrigado Timi 🙏🏻💚
+
+Patrick Nunes, [2026.12.21 19:42]
+Olá a todos! Sou o Patrick.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+Joyce, [2026.12.21 19:43]
+Alguem sabe o codigo das 7horas?
+
+Selma Paz, [2026.12.21 19:43]
+754754
+
+Cida, [2026.12.21 19:43]
+sim
+
+coelho, [2026.12.21 19:43]
+Olá
+
+Joyce, [2026.12.21 19:43]
+Obrigada
+
+Patrick Nunes, [2026.12.21 19:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/826277964b508cfc7cdd482421922331362a420221663342562848719abc57d3.png)
+[Contexto 2](../../assets/originals/a5085d54e4eba10a1746c4787f7d5abfa31010ea5aa6fb47720ed120bde4ef7d.png)
+[Contexto 3](../../assets/originals/9e04564538340192eaf8fc6acc846fdfbe3e64bdea072cb9ce1bbf7d53efcef5.png)
+[Contexto 4](../../assets/originals/dfa084106691590ca4942c2c7be6c9b9e600c070d7713a89cdea2b2074d79eb8.png)
+[Contexto 5](../../assets/originals/ac30f7bc1d00ce17ee1e52f95bbd57e34894d51cfc5a5b591054d775b92f1c23.png)
+[Contexto 6](../../assets/originals/32ed21e2b2353f1f53ff674c1e4e14df1aa6837b618f9d9b99e4df30a2a77ad5.png)
+[Contexto 7](../../assets/originals/6533c4065ec1aae45e2a685430ae559b7a0d8ed3ec14a997b2e3f8a251a27f9d.png)
+[Contexto 8](../../assets/originals/683f4518167cd17387d722ea66220f27341abfa98d3f426d9d16100fdbc75099.png)
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/9be93f9af6c86abf426841a7ab7d8b47339fb2da47d1c5629d2c00cd53fbc4cb.png)
+
+```text
+Eduardo, [2026.12.21 19:34]
+vlw
+
+Sérgio, [2026.12.21 19:35]
+Já partilhei o link da live
+
+Meire, [2026.12.21 19:35]
+JA COMEÇOU
+
+Ana Rodrigues, [2026.12.21 19:35]
+Boa noite!Obrigada
+
+lei, [2026.12.21 19:35]
+[ Foto ]
+
+Dario, [2026.12.21 19:36]
+Boa noite a todos e bom natal para todos.
+
+Selma Paz, [2026.12.21 19:36]
+754754
+
+Mário Coutinho, [2026.12.21 19:36]
+boa noite
+
+Ana Rodrigues, [2026.12.21 19:36]
+🙏👍
+
+marylene, [2026.12.21 19:37]
+bonsoir
+
+Ângelo, [2026.12.21 19:37]
+Parem de enviar mensagens inúteis isso faz com que muitas pessoas não consigam encontrar o código
+
+Dora, [2026.12.21 19:37]
+boa noite família timi
+
+fil4u, [2026.12.21 19:37]
+[ Foto ]
+
+fil4u, [2026.12.21 19:37]
+o meu primeiro salário na Timi! Top
+
+Rodrigo, [2026.12.21 19:39]
+[ Foto ]
+
+irina, [2026.12.21 19:40]
+[ Foto ]
+
+Rodrigo, [2026.12.21 19:40]
+obrigado James vick 
+pelo meu primeiro salário 
+
+timi Brasil só crescendo
+
+bicicleta, [2026.12.21 19:40]
+Estamos na live
+
+Marcia, [2026.12.21 19:41]
+[ Foto ]
+
+Isabel Nobre, [2026.12.21 19:41]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/038895ad8cba77f167d620a8fc5daf666a026a3f27caec86118f2893d9ea409a.png)
+[Contexto 2](../../assets/originals/ffe776e3eed5c8e9363cbefe55cc82c87809dcb7941f2b06439a9b362af2e18f.png)
+[Contexto 3](../../assets/originals/34af6b5169faf4792ffee5f8d8243c4683ce8e708c368ec30f32443303166f9d.png)
+[Contexto 4](../../assets/originals/13c0af746c6d76a7914fe9df9d7cca46cead196810c6079c4f57123785c1236f.png)
+[Contexto 5](../../assets/originals/7f22017f073d4aa13534a64067d0c67a3d4d1ce6b02e7d37b9ad219c790bed12.png)
+[Contexto 6](../../assets/originals/f532303542e89b4ed73a805a370ce8a3f5f67664966436ef4f073265602df945.png)
+[Contexto 7](../../assets/originals/32f23e0bc5bfcba2644b80abbb9e5fd70a08547a53a447c0931b9051405bd45b.png)
+[Contexto 8](../../assets/originals/9be93f9af6c86abf426841a7ab7d8b47339fb2da47d1c5629d2c00cd53fbc4cb.png)
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/31b0b760772cf1c4dcd7d78284664bc4bf68dd67b533869aa90c338ceff13fa9.png)
+
+```text
+fil4u, [2026.12.21 19:33]
+[ Foto ]
+
+peres, [2026.12.21 19:33]
+presente
+
+Yolanda, [2026.12.21 19:33]
+obrigado
+
+Sérgio, [2026.12.21 19:33]
+[ Foto ]
+
+Sérgio, [2026.12.21 19:33]
+A live já começou
+
+MrFrias, [2026.12.21 19:33]
+Vamos crescer
+
+Eduardo, [2026.12.21 19:34]
+mandar o link
+
+alan, [2026.12.21 19:34]
+[ Foto ]
+
+alan, [2026.12.21 19:34]
+obrigado James
+
+Sérgio, [2026.12.21 19:34]
+Bem-vindos todas as noites às 19:30 para se juntarem a nós e explorarmos mais conteúdos fantásticos sobre a TIMI! Na minha live, não só podes aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da live: 21 de dezembro de 2026 (segunda-feira), 19:30 - 20:30
+
+Link da live: https://www.youtube.com/live/vebNPWWjRbM?is=EybaxiFGAprhBQmW
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Eduardo, [2026.12.21 19:34]
+vlw
+
+Sérgio, [2026.12.21 19:35]
+Já partilhei o link da live
+
+Meire, [2026.12.21 19:35]
+JA COMEÇOU
+
+Ana Rodrigues, [2026.12.21 19:35]
+Boa noite!Obrigada
+
+lei, [2026.12.21 19:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9be93f9af6c86abf426841a7ab7d8b47339fb2da47d1c5629d2c00cd53fbc4cb.png)
+[Contexto 2](../../assets/originals/a0322514cd3fe01baf0de748fe099a2d0ed121686c367c22ae54fd2db338fa33.png)
+[Contexto 3](../../assets/originals/aafb2c31bc270557a4f0136d2cee8c06f400a9b325e81203f75571d05aa4e31d.png)
+[Contexto 4](../../assets/originals/b658cf5906a4d6f5555b6d7d841ff3a6e1b824f1b65f0e950c0ae15a937ae980.png)
+[Contexto 5](../../assets/originals/38d5b547bcad88c1d46e6482ef80c2a1744f06cb02bf493961f947dd0e665fe7.png)
+[Contexto 6](../../assets/originals/4e70397b606182644e34f9b2f14d8fb17ae057f07c003612b1293e708373dcf1.png)
+[Contexto 7](../../assets/originals/a467f9a5e7b09b73c79848a74dc3ab8862363b04abe260a94e40a2996fe2629d.png)
+[Contexto 8](../../assets/originals/31b0b760772cf1c4dcd7d78284664bc4bf68dd67b533869aa90c338ceff13fa9.png)
+
