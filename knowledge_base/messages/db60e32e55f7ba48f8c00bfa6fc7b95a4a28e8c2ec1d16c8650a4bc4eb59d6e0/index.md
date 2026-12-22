@@ -10520,3 +10520,135 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/e8dd8ffd02a292249ea3fa7cbb2b34ac88bb274bbf01aeed2b5bd0a17d0578b0.png)
 [Contexto 9](../../assets/originals/26887f0aee1f1ae7964b4d2035c0712ccca9d824ef1bad5f6a2ec87f4f300de9.png)
 
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/fe93c265b93d7a557b47198dc1f7d4ad5ebc0f4280000fdabaf2bb02e37dace1.png)
+
+```text
+Ângelo, [2026.12.21 18:45]
+[ Foto ]
+
+Ângelo, [2026.12.21 18:45]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Iris, [2026.12.21 18:46]
+[ Foto ]
+
+Iris, [2026.12.21 18:46]
+Gratidão ao melhor gestor @alexey
+
+Fernando, [2026.12.21 18:47]
+[ Foto ]
+
+Suyanne, [2026.12.21 18:48]
+[ Foto ]
+
+Micael, [2026.12.21 18:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/26887f0aee1f1ae7964b4d2035c0712ccca9d824ef1bad5f6a2ec87f4f300de9.png)
+[Contexto 2](../../assets/originals/255e110a15dee5099ac472ca183ed0e62222689af85f633af91b608cadfc4002.png)
+[Contexto 3](../../assets/originals/dba3b842b9626bd52d7aed53f724099c0fa62a30e9d0eafb488696a1ffb0d264.png)
+[Contexto 4](../../assets/originals/b7336622e880f77265d33051d9f1aab785c075fcc5031b03ff1e03f2754c7ece.png)
+[Contexto 5](../../assets/originals/e815773a10b5cd5439347ec412e21639ac5042a15d62418c27d9664703f5e03f.png)
+[Contexto 6](../../assets/originals/459a7816a30fd1740133f981f961166ce828debb371908b7baaf470a1a4be451.png)
+[Contexto 7](../../assets/originals/8b3165ea30879f6649567aafcfecf61d2b44e815cc9fdd3b40035767f106eecf.png)
+[Contexto 8](../../assets/originals/fe93c265b93d7a557b47198dc1f7d4ad5ebc0f4280000fdabaf2bb02e37dace1.png)
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/962b2c0e9ca9212daae8963640b46d60d93ca4759f47ccde7f8b5685d4fd3c32.png)
+
+```text
+Arlete, [2026.12.21 18:39]
+[ Foto ]
+
+Sérgio, [2026.12.21 18:39]
+Bemvindo à grande família TIMI 👏🏻👏🏻
+
+João Dias, [2026.12.21 18:41]
+[ Foto ]
+
+João Dias, [2026.12.21 18:41]
+Obrigado TIMI 
+Obrigado Alexey
+
+Fátima Pires, [2026.12.21 18:42]
+👏🏻👏🏻
+
+Rafael, [2026.12.21 18:43]
+boa noite a todos família 💪🫂
+
+miss, [2026.12.21 18:44]
+👏🏻👏🏻
+
+Ângelo, [2026.12.21 18:45]
+[ Foto ]
+
+Ângelo, [2026.12.21 18:45]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Iris, [2026.12.21 18:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe93c265b93d7a557b47198dc1f7d4ad5ebc0f4280000fdabaf2bb02e37dace1.png)
+[Contexto 2](../../assets/originals/9c3708113cd8c881f82854328a1b59bfa4ed82f838b97da7bffe008d7e984d10.png)
+[Contexto 3](../../assets/originals/333ce102da36cc4244ccadc5cc32a6cab1680acae244adfc5d1b9fbc52e9374d.png)
+[Contexto 4](../../assets/originals/91f5206afe5bb987ec3ea0b8b32434bfb415c83cccda1204befa24eef4424814.png)
+[Contexto 5](../../assets/originals/8b5d6b5c688b16dc10d8068e2a9292e6c3d1543e91f3d7e8879d27fb9e0f10e6.png)
+[Contexto 6](../../assets/originals/0853f2c7edbbc9e04f68776ecfe3b71dd415f893a716b87bcde68ca52fca9309.png)
+[Contexto 7](../../assets/originals/bb7a7e1ae4b1d370ec1af82fc201a7a18eab0fc54ac5c1f5bf86c3e8bed4fe80.png)
+[Contexto 8](../../assets/originals/f151c6b1f32b67f9a329f57d170d67e144d05833152b76c4e4b746abea5e369b.png)
+[Contexto 9](../../assets/originals/962b2c0e9ca9212daae8963640b46d60d93ca4759f47ccde7f8b5685d4fd3c32.png)
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/41a4b05f6c3debafe83e85a43e71d595470e2ef04fbc121b47b8d48e977e2816.png)
+
+```text
+João V, [2026.12.21 18:30]
+muito obrigado
+
+beto, [2026.12.21 18:35]
+[ Arquivo : null 10.pdf ]
+
+beto, [2026.12.21 18:35]
+[ Arquivo : null 9.pdf ]
+
+Lili, [2026.12.21 18:35]
+[ Foto ]
+
+Katia Moura, [2026.12.21 18:36]
+boa noite estou muito feliz de fazer parte do grupo
+
+Katia Moura, [2026.12.21 18:37]
+[ Foto ]
+
+Arlete, [2026.12.21 18:39]
+[ Foto ]
+
+Sérgio, [2026.12.21 18:39]
+Bemvindo à grande família TIMI 👏🏻👏🏻
+
+João Dias, [2026.12.21 18:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6113ecabcbc03a3a265388cb994dd760701727f97189f7e538213c0ea2a536e2.png)
+[Contexto 2](../../assets/originals/5ca9072019492af9e7d3ed5ed529b2e39e3f7393e08561a85c90c230863f8b4e.png)
+[Contexto 3](../../assets/originals/2ba8413bf04383d27bd1055a37d0bd8bbd8e061abb35c5ac75960879ebdef819.png)
+[Contexto 4](../../assets/originals/472fbd4384067b8064c0dda252d994ae597fdcb86ff04c44aa8ce733fc521694.png)
+[Contexto 5](../../assets/originals/ef99c80954747690f653df473a9b4deb95867681054e3dfd6b1920c1bb8608ec.png)
+[Contexto 6](../../assets/originals/3ed405b9edfa1a9496f65710d05a3cb9e41b73cd8f88b9bfeb5e6053d1b9fb6d.png)
+[Contexto 7](../../assets/originals/1ff2e32cce360dd7bf6f22e488f8ff3b02dae93803d7904a0d7726742c6b4171.png)
+[Contexto 8](../../assets/originals/41a4b05f6c3debafe83e85a43e71d595470e2ef04fbc121b47b8d48e977e2816.png)
+
