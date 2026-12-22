@@ -4495,3 +4495,277 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4ef4806a500fa778d5ab4e7898a183e598b4b62ffcf65c71fc0caf3faae4ad69.png)
 [Contexto 8](../../assets/originals/3436abfe00ccd0223fe1b6add0f75f5412412f7f556fb2332faf702ab2c76583.png)
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/f80309a0368d2791024d6e2bda7a9a5d60ee397f62165b15895ebde308181456.png)
+
+```text
+Sílvia Diogo, [2026.12.21 19:25]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.21 19:25]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.21 19:25]
+Os parceiros que ainda não tenham comprado anteriormente o pacote de boas-vindas para novos membros e que reúnam as condições da campanha podem aproveitar a última oportunidade para conhecer em detalhe as regras de participação desta campanha.
+
+Sílvia Diogo, [2026.12.21 19:25]
+Explicação dos rendimentos desta campanha:
+
+Sílvia Diogo, [2026.12.21 19:25]
+Parceiro comum: pagamento de 100 USDT, total previsto de capital e juros em 3 dias de 125,55 USDT.
+
+Sílvia Diogo, [2026.12.21 19:25]
+Agente: pagamento de 100 USDT, total previsto de capital e juros em 3 dias de 145,55 USDT.
+
+Sílvia Diogo, [2026.12.21 19:25]
+Referenciador: se reunir as condições, pode obter 10% de comissão de recomendação.
+
+Sílvia Diogo, [2026.12.21 19:25]
+Relativamente à comissão de recomendação, é necessário esclarecer especialmente que, mesmo que o mesmo parceiro compre várias vezes, o referenciador pode obter a comissão correspondente de acordo com as regras da campanha, não se limitando apenas à primeira compra.
+
+Sílvia Diogo, [2026.12.21 19:25]
+Além disso, esta campanha da TIMI Mall destina-se apenas aos parceiros TIMI elegíveis; as pessoas que ainda não aderiram à TIMI não têm, por enquanto, qualificação para comprar.
+
+Sílvia Diogo, [2026.12.21 19:25]
+Prazo final da campanha: 22 de dezembro, às 23:59.
+
+Sílvia Diogo, [2026.12.21 19:25]
+Espero que os parceiros elegíveis aproveitem esta oportunidade e, após compreenderem plenamente as regras da campanha, conquistem um rendimento adicional para si e para os membros da equipa.
+
+Sílvia Diogo, [2026.12.21 19:25]
+Se tiverem alguma dúvida ou algo que não esteja claro, podem consultar ativamente o gestor para conhecer as regras concretas.
+
+Sílvia Diogo, [2026.12.21 19:25]
+Nesta época festiva cheia de amor e calor, que todos partilhem a felicidade com a família e recebam o novo ano com boas expectativas! 🎄🎁 ❤️
+
+Sílvia Diogo, [2026.12.21 19:25]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.21 19:25]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.21 19:25]
+Bem-vindos todas as noites às 19:30 para se juntarem a nós e explorarmos mais conteúdos fantásticos sobre a TIMI! Na minha live, não só podes aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da live: 21 de dezembro de 2026 (segunda-feira), 19:30 - 20:30
+
+Link da live: https://www.youtube.com/live/vebNPWWjRbM?is=EybaxiFGAprhBQmW
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Bob, [2026.12.21 19:27]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+Bob, [2026.12.21 19:28]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3436abfe00ccd0223fe1b6add0f75f5412412f7f556fb2332faf702ab2c76583.png)
+[Contexto 2](../../assets/originals/400f85aa8ea2e53192ad6a0d97f7efe1e145bb3b907fdbb63bbf71b62ec21c3f.png)
+[Contexto 3](../../assets/originals/df0b8869549fe62e80be1ffdd5024c1024986d969746b659a3c5d0415a40a68a.png)
+[Contexto 4](../../assets/originals/00a2b689bc9918bd6649948ec77a93141d46f1f5b8f675419574491d84124aca.png)
+[Contexto 5](../../assets/originals/7406f9c99044f723c8cffb69ab1b74322cce0b97c3f39aa35160f20866b177b6.png)
+[Contexto 6](../../assets/originals/c99f8c6276f31a16e7170b8cebadc303057b4715448696c14a6cbcbce492759c.png)
+[Contexto 7](../../assets/originals/e7509e5c2292636f01b894d1ca4ac0af0c3c191b1f3482a71c71a600cea5fbc7.png)
+[Contexto 8](../../assets/originals/f80309a0368d2791024d6e2bda7a9a5d60ee397f62165b15895ebde308181456.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/a7ce3ad1813ac1a4061862e3e43cf0f0ebf398072e4ab623858820f7a109ca11.png)
+
+```text
+Mónica Pinheiro, [2026.12.21 19:25]
+boa noiteee
+
+Santiago, [2026.12.21 19:25]
+[ Foto ]
+
+Santiago, [2026.12.21 19:25]
+Boa noite salário de agente recebido
+
+Sílvia Diogo, [2026.12.21 19:25]
+Boa noite, caros parceiros de equipa!
+
+Sílvia Diogo, [2026.12.21 19:25]
+Hoje é o dia de pagamento dos salários dos agentes; acredito que muitos agentes já tenham recebido sucessivamente os seus salários.
+
+Sílvia Diogo, [2026.12.21 19:25]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.21 19:25]
+Obter este rendimento estável não é complicado: basta recrutar 5 parceiros para ser promovido a agente de nível 1 e receber o salário de agente nos dias 1, 11 e 21 de cada mês.
+
+Sílvia Diogo, [2026.12.21 19:25]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.21 19:25]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.21 19:25]
+Além disso, nos dias 1, 11 e 21 de cada mês, às 20:00, todos podem ainda participar no sorteio exclusivo do grupo de agentes e ganhar um iPhone 18!
+
+Sílvia Diogo, [2026.12.21 19:25]
+O Natal está a chegar. Espero que, ao organizarem racionalmente as vossas despesas pessoais, possam também utilizar o rendimento efetivamente recebido para preparar um presente especial à família, dar uma surpresa aos filhos, oferecer um pouco de carinho aos pais, ou partilhar um jantar acolhedor com o parceiro.
+
+Sílvia Diogo, [2026.12.21 19:25]
+O valor de um presente não está no preço, mas no carinho e na atenção que contém.
+
+Sílvia Diogo, [2026.12.21 19:25]
+O sentido de trabalhar arduamente não está apenas em melhorar a própria vida, mas também em poder proporcionar melhores condições de vida à família e dar-lhe mais companhia e cuidado.
+
+Sílvia Diogo, [2026.12.21 19:25]
+A seguir, vou explicar-vos a organização concreta da presente campanha da TIMI Mall.
+
+Sílvia Diogo, [2026.12.21 19:25]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.21 19:25]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.21 19:25]
+Os parceiros que ainda não tenham comprado anteriormente o pacote de boas-vindas para novos membros e que reúnam as condições da campanha podem aproveitar a última oportunidade para conhecer em detalhe as regras de participação desta campanha.
+
+Sílvia Diogo, [2026.12.21 19:25]
+Explicação dos rendimentos desta campanha:
+
+Sílvia Diogo, [2026.12.21 19:25]
+Parceiro comum: pagamento de 100 USDT, total previsto de capital e juros em 3 dias de 125,55 USDT.
+
+Sílvia Diogo, [2026.12.21 19:25]
+Agente: pagamento de 100 USDT, total previsto de capital e juros em 3 dias de 145,55 USDT.
+
+Sílvia Diogo, [2026.12.21 19:25]
+Referenciador: se reunir as condições, pode obter 10% de comissão de recomendação.
+
+Sílvia Diogo, [2026.12.21 19:25]
+Relativamente à comissão de recomendação, é necessário esclarecer especialmente que, mesmo que o mesmo parceiro compre várias vezes, o referenciador pode obter a comissão correspondente de acordo com as regras da campanha, não se limitando apenas à primeira compra.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f80309a0368d2791024d6e2bda7a9a5d60ee397f62165b15895ebde308181456.png)
+[Contexto 2](../../assets/originals/1743b97c6ea8d6db1a21c49548dcc9d6d363c2e2d6f26c59dcc88282f546311e.png)
+[Contexto 3](../../assets/originals/e9d87ba9271c64537cf249514961f3565e3583a8bd3ad0a7d373ba9c58ea3126.png)
+[Contexto 4](../../assets/originals/039e0c3baf23376353380ba6614673e12742766b33379d0d918c2982151c2530.png)
+[Contexto 5](../../assets/originals/85c511681fb1e58b306b0116c6b79254c312821919ec64c9dabda02885fc4fd0.png)
+[Contexto 6](../../assets/originals/e0b357d72572eab2d838afba8e44665ff916def5bcee88490c870bef880c32db.png)
+[Contexto 7](../../assets/originals/b6dfe9df810ec305b34d8492a84bf0354bdb7d73c7a763155bd9d37446101bc6.png)
+[Contexto 8](../../assets/originals/a7ce3ad1813ac1a4061862e3e43cf0f0ebf398072e4ab623858820f7a109ca11.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/a2ca3948624146a22f36ec137099c74911106666765f5546831a7b34c163d3a3.png)
+
+```text
+TIMI, [2026.12.21 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.21 19:08]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+dania maia, [2026.12.21 19:08]
+Todas as dúvidas sobre o jantar  pergunta te o  Theodore
+
+TIMI, [2026.12.21 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.21 19:08]
+👏👏 Ao juntar-se à TIMI há apenas dois meses, ele partilhou os seus ganhos por ter participado no desafio de equipa: conseguiu receber um iPhone 18 Pro Max no valor de 2400 euros, bem como uma recompensa de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os seus objetivos e melhorem ativamente as suas capacidades. A próxima pessoa a alcançar uma honra podes ser tu!
+
+dania maia, [2026.12.21 19:09]
+Alguém já sabe  do código das 19 sff
+
+Ley Barbeiro, [2026.12.21 19:09]
+Também to esperando o código
+
+carvalho, [2026.12.21 19:10]
+Metemos o código uma vês por dia ou 2 vezes
+
+dania maia, [2026.12.21 19:10]
+Uma vez por dia
+
+dania maia, [2026.12.21 19:11]
+E as 11 da manhã é quem não conseguiu pôr as 11 mete as 19
+
+Carlos Nazaré, [2026.12.21 19:11]
+uma vez apenas, se não colocares de manhã colocas a noite
+
+costa, [2026.12.21 19:11]
+Olá boa noite.
+
+TIMI, [2026.12.21 19:12]
+[ Vídeo ]
+
+TIMI, [2026.12.21 19:12]
+👏👏👏Em apenas 5 meses, convidou diretamente 8 parceiros, mas a equipa cresceu até quase 270 pessoas! Como é que ele conseguiu?
+
+🚀🚀🚀O que realmente vale a pena aprender não é apenas o crescimento do número de membros da equipa, mas sim a sua forma de pensar e os métodos que utiliza para ajudar os parceiros a crescer.
+
+🔥🔥🔥Esperamos que todos vejam com atenção esta partilha; talvez encontrem nela uma direção de desenvolvimento de equipa adequada para vocês!
+
+Ailine, [2026.12.21 19:12]
+boa noite
+
+TIMI, [2026.12.21 19:13]
+[ Vídeo ]
+
+TIMI, [2026.12.21 19:13]
+🥇🥇🥇Ao juntar-se à TIMI há menos de 6 meses, o total acumulado na conta do Rafael já se aproxima dos 26.000 dólares. O que incluem exatamente estes valores?
+
+🔥🔥🔥Desde a conta pessoal e o histórico de levantamentos até à gestão de fundos e à atualização de dispositivos, ele partilhou a sua experiência e a sua forma de pensar sobre o crescimento.
+
+🎉🎉🎉Não prestem atenção apenas aos números; procurem também compreender o processo por trás dos números. Ver este vídeo com atenção poderá trazer-vos novas inspirações!
+
+Carlos Fernandes, [2026.12.21 19:22]
+754754
+
+Mónica Pinheiro, [2026.12.21 19:25]
+boa noiteee
+
+Santiago, [2026.12.21 19:25]
+[ Foto ]
+
+Santiago, [2026.12.21 19:25]
+Boa noite salário de agente recebido
+
+Sílvia Diogo, [2026.12.21 19:25]
+Boa noite, caros parceiros de equipa!
+
+Sílvia Diogo, [2026.12.21 19:25]
+Hoje é o dia de pagamento dos salários dos agentes; acredito que muitos agentes já tenham recebido sucessivamente os seus salários.
+
+Sílvia Diogo, [2026.12.21 19:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7ce3ad1813ac1a4061862e3e43cf0f0ebf398072e4ab623858820f7a109ca11.png)
+[Contexto 2](../../assets/originals/47b60ec67dd8e46673857789a5a0a6e9ee132e75674066fa790ea9e05c015e14.png)
+[Contexto 3](../../assets/originals/7a332c4df693067673e1649ce14ef54cac233f6b4647fdebdb82a12fa2695624.png)
+[Contexto 4](../../assets/originals/855be5a1b310e897a1d496b2a75f2b24464fba53225b3ae8b813364212adc5f7.png)
+[Contexto 5](../../assets/originals/555f834e4a8f18f757baeebea2f2e0f516c3846f4c0501d52a710ef4acf4f67e.png)
+[Contexto 6](../../assets/originals/1f5bb52f2616016c0576fa1c2676428ccf5679d786ad6537e922dd01b92b5673.png)
+[Contexto 7](../../assets/originals/596245e244026c4289b4b4dbc7a16f33061b38bf4f4279b081410c5260e5a91c.png)
+[Contexto 8](../../assets/originals/a2ca3948624146a22f36ec137099c74911106666765f5546831a7b34c163d3a3.png)
+
