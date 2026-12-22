@@ -1156,3 +1156,180 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ee70ed9775038c75177030dc6524f19c6b534a745833e921d676a56fb3ba72b1.png)
 [Contexto 8](../../assets/originals/23d12f1cfe9034e3a4690bbb79a940d743ce391237487fac25b4b012fe0d5a84.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/603e6d6136a4a3e22d89b1c0ae4862722f187dca9a39d46cdabb1df70cb4763b.png)
+
+```text
+Ferr.:, [2026.12.21 20:46]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:46]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:46]
+[ Foto ]
+
+Susana leal Assistente, [2026.12.21 20:46]
+Parabéns aos vencedores
+
+Ângelo, [2026.12.21 20:46]
+Sou o 855 🥳🥳
+
+Agnalda, [2026.12.21 20:46]
+Parabéns
+
+Dayellen, [2026.12.21 20:46]
+Uaaaau parabéns!
+
+Elsa, [2026.12.21 20:46]
+obrigada
+
+Eduardo nacarati, [2026.12.21 20:46]
+ao ganhei mas legal
+
+TIMI-Jonathan, [2026.12.21 20:46]
+🎉 Vamos todos dar os parabéns a todos os premiados desta noite!
+
+Ilto, [2026.12.21 20:46]
+[ Foto ]
+
+Andreia Christiane, [2026.12.21 20:46]
+oi
+
+Liliana_Leal 🥰❤️, [2026.12.21 20:46]
+parabens a todos
+
+Jose Antonio, [2026.12.21 20:46]
+Dessa vez sem leite pra mim
+
+Ilto, [2026.12.21 20:46]
+Parabéns ao vencedores
+
+Manuel, [2026.12.21 20:46]
+parabéns aos ganhadores
+
+Alis, [2026.12.21 20:46]
+Parabéns aos vencedores 👌👌👌
+
+TIMI-Jonathan, [2026.12.21 20:46]
+🎉 Vamos todos dar os parabéns a todos os premiados desta noite!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/23d12f1cfe9034e3a4690bbb79a940d743ce391237487fac25b4b012fe0d5a84.png)
+[Contexto 2](../../assets/originals/099afd2793105f6b0f90229639ebf19aa20a3a49c47cbe8d78d9b20153ff5eaf.png)
+[Contexto 3](../../assets/originals/8c8bb2e4c88ad691e936d31751b8b89114f68b134f5cf85109f8d58fa505b09a.png)
+[Contexto 4](../../assets/originals/e7299213acbda144675ac1ffae11fd8d1a40bca5eb1c1dffa65ec83e0cf28c2a.png)
+[Contexto 5](../../assets/originals/6acf6011b8fcf064c1ac3624151caf94efa787b7e2262b6c0dec30044bf57dea.png)
+[Contexto 6](../../assets/originals/4c742e68b17a72f8ea0f90ced60a146ef761e158227e05ce9d42619231cccc6c.png)
+[Contexto 7](../../assets/originals/13ecd7aa9edf8b2cdab7c8a94a1543c63d7a771d804b856fdd250207eef52b9b.png)
+[Contexto 8](../../assets/originals/603e6d6136a4a3e22d89b1c0ae4862722f187dca9a39d46cdabb1df70cb4763b.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/3356e4c8f2d89be8c84258e26578952313f697eab849b06d9346f152b8a48f35.png)
+
+```text
+marcia almeida, [2026.12.21 20:46]
+Parabéns 🎈
+
+Victor, [2026.12.21 20:46]
+Wawww
+
+Erika Moraes, [2026.12.21 20:46]
+parabéns aos vencedores
+
+Liliana, [2026.12.21 20:46]
+377 ganhei um iPhone!!!
+
+Junior Almeida, [2026.12.21 20:46]
+Todos os números sorteados!
+
+Sandra Serra, [2026.12.21 20:46]
+Parabéns
+
+Juh, [2026.12.21 20:46]
+[ Foto ]
+
+Eduardo nacarati, [2026.12.21 20:46]
+que legal
+
+Andrei Marjineanu, [2026.12.21 20:46]
+[ Foto ]
+
+Marcia, [2026.12.21 20:46]
+647 é meu😍
+
+Costinha, [2026.12.21 20:46]
+Parabéns aos vencedores
+
+Ferr.:, [2026.12.21 20:46]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:46]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/603e6d6136a4a3e22d89b1c0ae4862722f187dca9a39d46cdabb1df70cb4763b.png)
+[Contexto 2](../../assets/originals/40879405a8bfc9c245999914901b26335a2fa8d12c1458c8e3d955d4821b2f24.png)
+[Contexto 3](../../assets/originals/9a9f7c7f72192abe0447f7f7168d801d743a55b1702538103f08a6ba1aabb67e.png)
+[Contexto 4](../../assets/originals/b13391664dda359948d7238f1e217f3d04fe67f994be99b3103cb4c8827d5c5d.png)
+[Contexto 5](../../assets/originals/78d29c5d1a4c800f0c9a9caa10fe89e6ee11aa8dc0c3063c90e5fc1435e7c7af.png)
+[Contexto 6](../../assets/originals/8b70b3824fa747bdd9606b4b7309678f616badfde3c16bbe337824eee49455fb.png)
+[Contexto 7](../../assets/originals/7709ea52bdea348da752d0c1a759b7f609e9f2745692f9173906333d32a36618.png)
+[Contexto 8](../../assets/originals/3356e4c8f2d89be8c84258e26578952313f697eab849b06d9346f152b8a48f35.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/456b674cc984e6a43a1ac0a97803c5a436b43b74d1fffaddcd800f37599114fa.png)
+
+```text
+Junior Almeida, [2026.12.21 20:46]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 20:46]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 20:46]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 20:46]
+[ Foto ]
+
+marcia almeida, [2026.12.21 20:46]
+Parabéns 🎈
+
+Victor, [2026.12.21 20:46]
+Wawww
+
+Erika Moraes, [2026.12.21 20:46]
+parabéns aos vencedores
+
+Liliana, [2026.12.21 20:46]
+377 ganhei um iPhone!!!
+
+Junior Almeida, [2026.12.21 20:46]
+Todos os números sorteados!
+
+Sandra Serra, [2026.12.21 20:46]
+Parabéns
+
+Juh, [2026.12.21 20:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3356e4c8f2d89be8c84258e26578952313f697eab849b06d9346f152b8a48f35.png)
+[Contexto 2](../../assets/originals/ce9208a6c0a565792dcbfd38f485e77c55af8d0c382b53c5510c1205f7f78bb7.png)
+[Contexto 3](../../assets/originals/0419ce8f63ddf3a5e70b2be87d1a5582c2433d9a74aadeb21cc82cf684a217ca.png)
+[Contexto 4](../../assets/originals/eb1014fc81c2445191e034aca5e66c6fac1216f553cd7f0420ea49d351d124ee.png)
+[Contexto 5](../../assets/originals/dd79b172779a2366ad6b1af106805b48b87965766345f59b485258a3f3c4a306.png)
+[Contexto 6](../../assets/originals/c3fc6b51d48d3e184620c80ea1ee2ce4818fe8d9ddc52a09dbb3133e3ab04798.png)
+[Contexto 7](../../assets/originals/8b2f78cae692f6bc8d18530a306b8d77e136c5d549696b0a626ea4e350da663b.png)
+[Contexto 8](../../assets/originals/456b674cc984e6a43a1ac0a97803c5a436b43b74d1fffaddcd800f37599114fa.png)
+
