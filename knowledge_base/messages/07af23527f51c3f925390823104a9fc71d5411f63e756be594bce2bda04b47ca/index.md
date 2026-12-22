@@ -19337,3 +19337,333 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/78910fd02449ec2e86a642699473d0b0781c4f6232f6b65d74101a3b5c0b2710.png)
 [Contexto 8](../../assets/originals/c3ca72fc7157346e67f0de290f4df739800e75b1d13d942efc5eb191d0cb0ce1.png)
 
+## Bloco 361
+
+[Imagem de contexto](../../assets/originals/cdf41ce4d1795606acf7b202202f2a99d88b44a2d724b8cef8d9d10e0c3b588a.png)
+
+```text
+Moji, [2026.12.21 12:02]
+[ Foto ]
+
+@DiRakel, [2026.12.21 12:02]
+bom dia
+
+Pedro Silva, [2026.12.21 12:04]
+bom dia
+
+Antonio, [2026.12.21 12:05]
+bom dia
+
+Sérgio, [2026.12.21 12:06]
+[ Foto ]
+
+costa, [2026.12.21 12:07]
+[ Foto ]
+
+vania reis, [2026.12.21 12:08]
+Alice
+
+Ângelo, [2026.12.21 12:08]
+[ Foto ]
+
+Anibel, [2026.12.21 12:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c3ca72fc7157346e67f0de290f4df739800e75b1d13d942efc5eb191d0cb0ce1.png)
+[Contexto 2](../../assets/originals/e86d35d8f63cfa6864f8179bd7996b282f576b162033f89a855e2ca357060e5a.png)
+[Contexto 3](../../assets/originals/2f4946d69dd48bf8b4c904801439f0b2804e005309c8d07facdae699b0283f2e.png)
+[Contexto 4](../../assets/originals/f27d29eb0625fb5ccbb14a8c775880836194c770ae7fd261342a04c27652bdcb.png)
+[Contexto 5](../../assets/originals/5fd6ae8ffb9db978b23bee383a207ab856398e5d2b6d7a94663a15cdf61bfc29.png)
+[Contexto 6](../../assets/originals/9e1902cb275f0ea153c0679a3d003f76e7fbc1b7b90b7b96bfa283ee3eadb5a4.png)
+[Contexto 7](../../assets/originals/64fe66856bde32bd6a771e7999042faf92e71a1c8c37da460d10e072f4f1a721.png)
+[Contexto 8](../../assets/originals/cdf41ce4d1795606acf7b202202f2a99d88b44a2d724b8cef8d9d10e0c3b588a.png)
+
+## Bloco 362
+
+[Imagem de contexto](../../assets/originals/6b302768a5f1879d6ce14619e2af6574224d9a978c7d8700008b6154edaa02df.png)
+
+```text
+Sérgio, [2026.12.21 11:57]
+[ Foto ]
+
+Danila, [2026.12.21 11:58]
+Bom dia timi
+
+Analealuz, [2026.12.21 11:58]
+[ Foto ]
+
+Anita Lavres, [2026.12.21 11:59]
+bom dia
+
+TIMI Mall — Administrador, [2026.12.21 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+FelipeSalgado, [2026.12.21 12:01]
+Ba tarde
+
+Moji, [2026.12.21 12:02]
+[ Foto ]
+
+@DiRakel, [2026.12.21 12:02]
+bom dia
+
+Pedro Silva, [2026.12.21 12:04]
+bom dia
+
+Antonio, [2026.12.21 12:05]
+bom dia
+
+Sérgio, [2026.12.21 12:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cdf41ce4d1795606acf7b202202f2a99d88b44a2d724b8cef8d9d10e0c3b588a.png)
+[Contexto 2](../../assets/originals/9e74d2aa613b58884dca8020c90ba614c7ce2700cdca6e63f4a0a3771aeab2fb.png)
+[Contexto 3](../../assets/originals/6b3d83f4e66ef891fc367259a925729752105e185a4a3187fe3bed5f0a91eb62.png)
+[Contexto 4](../../assets/originals/4d9704292dbde6001460a8b0f97ac167d112c1175d0fd43d8774e52a6eb1985f.png)
+[Contexto 5](../../assets/originals/b902d80afed0d44e25b491691a6231d05fd74ea003cc5f2df762720e55cbece8.png)
+[Contexto 6](../../assets/originals/d63bbd2e93a8ad22c370b317806c997f634b3c652f3fde606f099947b8a3558e.png)
+[Contexto 7](../../assets/originals/9077c58ced860f80e6d66575cf43010a3e78f3544579045c4464017f450ade55.png)
+[Contexto 8](../../assets/originals/6b302768a5f1879d6ce14619e2af6574224d9a978c7d8700008b6154edaa02df.png)
+
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/f06253a4c6c817ba18114d0fc00463e20b1e2d79f96fc4f08f73a22c85643747.png)
+
+```text
+João, [2026.12.21 11:54]
+bom dia
+
+Quaresma Vaz, [2026.12.21 11:54]
+Alexey responde no privado
+
+Victória Alves ✨, [2026.12.21 11:55]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.21 11:55]
+Olá Timi 💓
+
+bicicleta, [2026.12.21 11:55]
+Obrigado 573444 🙏
+
+TIMI Mall — Administrador, [2026.12.21 11:56]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+Sérgio, [2026.12.21 11:57]
+[ Foto ]
+
+Danila, [2026.12.21 11:58]
+Bom dia timi
+
+Analealuz, [2026.12.21 11:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b302768a5f1879d6ce14619e2af6574224d9a978c7d8700008b6154edaa02df.png)
+[Contexto 2](../../assets/originals/03e96ab15a136bab7eb28aae6ac8053b4582d60429e0b25d58d984fcf27887eb.png)
+[Contexto 3](../../assets/originals/f9f19e468d6dd96b7b5345912828de5a2666c2995e8b00f78e06692eebfafc4a.png)
+[Contexto 4](../../assets/originals/3578bdfe792b8b4583ac317fa80f2b4d3cbbdc815ef1341fe2c902aa1c0061e0.png)
+[Contexto 5](../../assets/originals/9a32e379d5f54fa403b12d74f85aae0a5ac5d7afa6f18e2d96f1f981b7a96b10.png)
+[Contexto 6](../../assets/originals/eea79e8aa892e56f5e2341549825d3b37d658cf5c6398ef8986ada47264525f0.png)
+[Contexto 7](../../assets/originals/96d57b3ad4a281e0a13129dbcef17d9823b157e676e8a4d932414697081e4b40.png)
+[Contexto 8](../../assets/originals/f06253a4c6c817ba18114d0fc00463e20b1e2d79f96fc4f08f73a22c85643747.png)
+
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/bec7ee2d129b2de894a69e97c09c9f737607cd22248ed7c7d4b776ed0c335432.png)
+
+```text
+renato, [2026.12.21 11:44]
+[ Foto ]
+
+Cardoso, [2026.12.21 11:45]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+dju, [2026.12.21 11:46]
+[ Foto ]
+
+Martim, [2026.12.21 11:47]
+bom fia
+
+helton moura, [2026.12.21 11:48]
+presente
+
+Baptista, [2026.12.21 11:48]
+faltar nas reuniões sem justificação, e não responder o gestor passadas 24 ou 48 horas, isso causa dedução de pontos e ficas com o equipamento bloqueado até, resolveres tudo isso com o gestor já aconteceu comigo, está nas regras da empresa, toda informação tá lá
+
+elizangela luz, [2026.12.21 11:50]
+Top, obrigado pela informação!
+
+dju, [2026.12.21 11:50]
+Obrigado pela informação
+
+Avelina Cobn8, [2026.12.21 11:51]
+Obrigada
+
+bruno Simeão, [2026.12.21 11:51]
+bom dia pessoal
+
+bicicleta, [2026.12.21 11:52]
+Presente 🎁 347667
+
+TIMI--NO.08, [2026.12.21 11:52]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 11:52]
+🎉🎉🎉Através da comunicação presencial e da partilha de experiências, ajudar os membros da equipa a esclarecer dúvidas, melhorar capacidades e definir claramente a direção de desenvolvimento, reforçando ao mesmo tempo a coesão e a confiança da equipa.
+
+Esperamos que mais parceiros organizem ativamente reuniões presenciais e ajudem os membros da equipa com a sua própria experiência, para que a equipa cresça na comunicação e alcance melhores resultados na ação! 🚀
+
+J.Ribeiro, [2026.12.21 11:53]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Levi, [2026.12.21 11:53]
+bom dia a todos
+
+João, [2026.12.21 11:54]
+bom dia
+
+Quaresma Vaz, [2026.12.21 11:54]
+Alexey responde no privado
+
+Victória Alves ✨, [2026.12.21 11:55]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.21 11:55]
+Olá Timi 💓
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c86c7bacf1784bb1a2e3a2a3345a95894f9d3eb3bf43d650383e20a0cf8f9bc.png)
+[Contexto 2](../../assets/originals/796d864156daafb0ffe9c7a403185890baaabaa9955e075ef5b9d3b9717de094.png)
+[Contexto 3](../../assets/originals/19dd02a25a7bc2a59e1a7511b70172e8f636352ce8b1399dc03aaeb43a2f5dae.png)
+[Contexto 4](../../assets/originals/761a95fc99064fd544d4ad174cba10cc48ed816c076b2c3021276b3d9109eb46.png)
+[Contexto 5](../../assets/originals/b11dc90d1bef951da43e661f0672c5c9fb07e879d2491dd6bf6b134a057bd5b6.png)
+[Contexto 6](../../assets/originals/afeba832ed8fc55b4cacb214717d06ffd747392f13561017e7a4e94566423225.png)
+[Contexto 7](../../assets/originals/6b328e56ace34b2dbd0fa9b6de75da3beed43aae83b3c1c7fee2e389910cdda5.png)
+[Contexto 8](../../assets/originals/bec7ee2d129b2de894a69e97c09c9f737607cd22248ed7c7d4b776ed0c335432.png)
+
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/dcae4292c8e083bc79d3232fd0dd8a9f91d3fde4e2ac18690d2161393cc864db.png)
+
+```text
+Sonia, [2026.12.21 11:42]
+bom dia
+
+Eduardo, [2026.12.21 11:43]
+[ Foto ]
+
+renato, [2026.12.21 11:43]
+Bons dias
+
+Avelina Cobn8, [2026.12.21 11:44]
+Bom dia a todos
+
+MiGo, [2026.12.21 11:44]
+[ Foto ]
+
+renato, [2026.12.21 11:44]
+[ Foto ]
+
+Cardoso, [2026.12.21 11:45]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+dju, [2026.12.21 11:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bec7ee2d129b2de894a69e97c09c9f737607cd22248ed7c7d4b776ed0c335432.png)
+[Contexto 2](../../assets/originals/ba265423889620863a95c8ef901aedeb3c6ecebfd12a29abf5320d560a89fcff.png)
+[Contexto 3](../../assets/originals/57012e195a911c55fdcad5b7fb62a31d50728cd3b1944f2ac3e6c2ee51ccf843.png)
+[Contexto 4](../../assets/originals/50b7848fde9bb57130d1481c19b7b9dce5a276ff63a5dd33f8931d2a50612892.png)
+[Contexto 5](../../assets/originals/04ac7aa3e876cd9522f340bde10cc9106f8df7ebe4a17f70517527121c5e8a3f.png)
+[Contexto 6](../../assets/originals/97f4df6533a7ad6d3bb70946ce50ea1d33b50b2c75a8ab1c08d3cba6e71e7e98.png)
+[Contexto 7](../../assets/originals/affc58517c5a17c7f61d8fb5f949bdb5cf461af4440745097986cbe4d4a7f3e5.png)
+[Contexto 8](../../assets/originals/dcae4292c8e083bc79d3232fd0dd8a9f91d3fde4e2ac18690d2161393cc864db.png)
+
+## Bloco 366
+
+[Imagem de contexto](../../assets/originals/3218c51565c98449144d763102ea692353eba9337b8e56a82c193d29f0b7661d.png)
+
+```text
+priscila, [2026.12.21 11:40]
+[ Foto ]
+
+Anna, [2026.12.21 11:40]
+[ Foto ]
+
+priscila, [2026.12.21 11:40]
+Bom dia a todos
+
+Maria Maximiano, [2026.12.21 11:40]
+bom dia sigo naluta
+
+Anna, [2026.12.21 11:40]
+[ Foto ]
+
+Robin, [2026.12.21 11:40]
+bom dia ciclistas
+
+Gabriel, [2026.12.21 11:41]
+[ Foto ]
+
+Anna, [2026.12.21 11:42]
+Olá a todos, sou a Anna. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sonia, [2026.12.21 11:42]
+bom dia
+
+Eduardo, [2026.12.21 11:43]
+[ Foto ]
+
+renato, [2026.12.21 11:43]
+Bons dias
+
+Avelina Cobn8, [2026.12.21 11:44]
+Bom dia a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dcae4292c8e083bc79d3232fd0dd8a9f91d3fde4e2ac18690d2161393cc864db.png)
+[Contexto 2](../../assets/originals/c9d181aa2ad5ac01360df247fd6e7fe067dc5ddce2c35e4a4763749d4f4b8018.png)
+[Contexto 3](../../assets/originals/ff44dbea3268f2635c31b8233453900c538d936dca1ae4cabd969101a8a67dc4.png)
+[Contexto 4](../../assets/originals/bd1ee6300dcfe088cab211602c999f24f354ac4c5d4b1f5486037050156bee89.png)
+[Contexto 5](../../assets/originals/7ec0ea834cde0e02744396a8f9757fd0abc6b0668811a85b0b61dac3fb589b48.png)
+[Contexto 6](../../assets/originals/7c8fee133ae28cc4afd0a7ecce84c10e9226627bafa7de90592f200ed9d100e3.png)
+[Contexto 7](../../assets/originals/47ce11ef493e8c236f85ffe6b45357c8431667442bba85e39d2bafe31c0d41d7.png)
+[Contexto 8](../../assets/originals/3218c51565c98449144d763102ea692353eba9337b8e56a82c193d29f0b7661d.png)
+
