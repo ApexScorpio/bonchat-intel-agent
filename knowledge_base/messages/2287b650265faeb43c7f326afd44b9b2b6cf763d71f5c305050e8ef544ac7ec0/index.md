@@ -3845,3 +3845,184 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/732e2068006f11fdbed761b818e53e9c6585da7541aa5a431ab5b25a633b2f38.png)
 [Contexto 8](../../assets/originals/39bba48e3d028abf1ebe76d6e0a1238d737b0eac0d52ee3679ec98707eb5ebbe.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/93dc1bd81abf33aaee29516ee82a383e22d3ef118c4687542018fadc0c23ac68.png)
+
+```text
+Sílvia Diogo, [2026.12.21 20:12]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+Sílvia Diogo, [2026.12.21 20:12]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.21 20:12]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Sílvia Diogo, [2026.12.21 20:12]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.21 20:12]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+Sílvia Diogo, [2026.12.21 20:12]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.21 20:12]
+🎉🎉🎉Parabéns ao parceiro Kemoel pela promoção bem-sucedida a agente de nível 3! 
+
+Cada promoção é o reconhecimento do esforço pessoal e do contributo para a equipa, e também o ponto de partida rumo a novos objetivos.
+
+Esperamos que mais parceiros tomem o Kemoel como exemplo, melhorem continuamente as suas capacidades, ajudem ativamente os membros da equipa a crescer e criem com ações concretas os seus próprios resultados brilhantes! 🚀
+
+Cunha, [2026.12.21 20:13]
+Começa ou não e onde?
+
+Sílvia Diogo, [2026.12.21 20:13]
+a reunião é às 21h00 vocês vêm 1hora antes marcar presença!!! não tem lógica
+
+Marta Domingos, [2026.12.21 20:13]
+reuniao de agentes grupo de elite..
+a seguir ê que ê a outra reuniao para todos as 21hrs no 68
+
+onesimo maia, [2026.12.21 20:14]
+olá boa noite a todos os membros da equipe
+
+bicicleta, [2026.12.21 20:15]
+Bonsoir pessoal por favor a reunião é aqui agora?
+
+Muniz, [2026.12.21 20:15]
+boa noite
+
+Sílvia Diogo, [2026.12.21 20:15]
+é no grupo de agentes de elite
+
+Aliona, [2026.12.21 20:16]
+É às 21 horas Bicicleta
+
+calais, [2026.12.21 20:17]
+[ Foto ]
+
+leo mendes, [2026.12.21 20:17]
+boa noite a que horas sai o código
+
+renato, [2026.12.21 20:17]
+754754 já saiu e esse
+
+Sílvia Diogo, [2026.12.21 20:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ddfa91543f4f4614e2d8c3c4c0b72d5d7a609f51a6f48882a8bfb9001c03ad7.png)
+[Contexto 2](../../assets/originals/d578de2c4d9fd5aa42d9c534bbd066eb7414c66f5bf22df167d85359f3380a25.png)
+[Contexto 3](../../assets/originals/d4563c4d76a50f9e8f7dbb34d3babfc684086599442b08247ccb75c6daf08399.png)
+[Contexto 4](../../assets/originals/a71e755502c533980b0b5256b3624c23384e7ccaa9777ff7e814fae33390e6ad.png)
+[Contexto 5](../../assets/originals/f18857a3165453691fd20466e4e7d1eecfd9e66ecb105470154c61c402c3d200.png)
+[Contexto 6](../../assets/originals/d5a052dee4af2b552ab7cce5c19b4801a4842e5684a657b37e91f099f63030fa.png)
+[Contexto 7](../../assets/originals/487953d646b7cc1df1555952bdf8fb52e8f96e3271961daccaa3b41a8ecff171.png)
+[Contexto 8](../../assets/originals/93dc1bd81abf33aaee29516ee82a383e22d3ef118c4687542018fadc0c23ac68.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/de78d51d775212954830e8856808ab2e7ac2afa2cfd9409e3cb1bee7d06a90d1.png)
+
+```text
+Sílvia Diogo, [2026.12.21 20:12]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.21 20:12]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.21 20:12]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.21 20:12]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.21 20:12]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+Sílvia Diogo, [2026.12.21 20:12]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.21 20:12]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Sílvia Diogo, [2026.12.21 20:12]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93dc1bd81abf33aaee29516ee82a383e22d3ef118c4687542018fadc0c23ac68.png)
+[Contexto 2](../../assets/originals/d3b57beac1442b8fc7bef6f111aae12eab18e41f013fecbdc599ee3133bbb98a.png)
+[Contexto 3](../../assets/originals/f9c440d6ea9b71a13060823bf7b113ac90f1b54a0dbc4a7a9354f87bc00cd7c5.png)
+[Contexto 4](../../assets/originals/904863dbe2b0aec9f7cc44295f013552a6a1bd6e585a5a5c5b2b3102dd733a8a.png)
+[Contexto 5](../../assets/originals/f4e5450f0f9076cc368a25eec5f58e0483ffd1b5f0042852bf57af1119facb23.png)
+[Contexto 6](../../assets/originals/a539a4d2cbac41b33c240a80280277203c14cdf75e909297c35bf28576e8d7e9.png)
+[Contexto 7](../../assets/originals/154f2df329b52f9c8550a3d7286bd7ce74b89449335d99cb4f9269b59938213d.png)
+[Contexto 8](../../assets/originals/de78d51d775212954830e8856808ab2e7ac2afa2cfd9409e3cb1bee7d06a90d1.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/646f65f5845d5167fbedab000b37caa84c9937d4e520b3605411497da6e90a53.png)
+
+```text
+Sílvia Diogo, [2026.12.21 20:11]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+Sílvia Diogo, [2026.12.21 20:11]
+[ Foto ]
+
+Papi, [2026.12.21 20:11]
+Se é proibido, como devemos informar que estamos na reunião? Podem-me ajudar p.f.
+
+Lorenzo, [2026.12.21 20:12]
+Boa noite
+
+Sílvia Diogo, [2026.12.21 20:12]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.21 20:12]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.21 20:12]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.21 20:12]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.21 20:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de78d51d775212954830e8856808ab2e7ac2afa2cfd9409e3cb1bee7d06a90d1.png)
+[Contexto 2](../../assets/originals/9fe5e8197b5238815bdda0f905a6c151df5eca2325e4ba793bc55117410e8f7c.png)
+[Contexto 3](../../assets/originals/eca4a3adda528d8e0c09aa79e810c335044ba0becc74b6ef36bd9c097748b4da.png)
+[Contexto 4](../../assets/originals/7a12a51fcd7b3a8efef409004cd65ef2ac95a2cbd4df6a6ff0380768e6dbe60c.png)
+[Contexto 5](../../assets/originals/00347b72a95adc0074203989acd9c274f45981db139e47dd47b47825255c1016.png)
+[Contexto 6](../../assets/originals/5580cfa0b3dc0881bad82fcd081c04a3cbd3017fa1dc2a1f4f81661a44481105.png)
+[Contexto 7](../../assets/originals/aa0c89012759d6dce851e3382a39ce20b3852cc00a7907e649b8be5daefc5ff9.png)
+[Contexto 8](../../assets/originals/646f65f5845d5167fbedab000b37caa84c9937d4e520b3605411497da6e90a53.png)
+
