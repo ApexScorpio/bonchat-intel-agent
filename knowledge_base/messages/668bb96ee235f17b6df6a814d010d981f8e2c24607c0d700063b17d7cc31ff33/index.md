@@ -11787,3 +11787,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/01d779ee1c8200a320efe71ef7587cf729544c6867fdc0f1e5ca46d9678d607b.png)
 [Contexto 8](../../assets/originals/b89756b391ebc403bcd3fc441f0c85cca325b26286788b3bb1abd3b863819282.png)
 
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/025dec43fdc52f9c3f6292a325ba6daf1ca1591dbe76da311525e4f3d7c740be.png)
+
+```text
+Sérgio, [2026.12.21 17:33]
+Primeiro apresentar as operações básicas para todos saberem como encontrar a bicicleta usar e terminar a viagem é suficiente
+
+Mozi, [2026.12.21 17:36]
+[ Foto ]
+
+miss, [2026.12.21 17:36]
+Claro quando se contacta um produto novo pela primeira vez ter alguém a orientar torna tudo muito mais fácil
+
+Mozi, [2026.12.21 17:37]
+Também já ajudei a minha família a preparar a conta TIMI MALL, que já tem 100 USDT carregados.
+
+Rosangela, [2026.12.21 17:37]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:38]
+Por isso nós próprios também temos de conhecer bem o processo de utilização antes não podemos deixar de saber responder às perguntas básicas
+
+Adriana Pereira, [2026.12.21 17:40]
+boa tarde há alguma reunião hoje?
+
+IA, [2026.12.21 17:40]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:41]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b89756b391ebc403bcd3fc441f0c85cca325b26286788b3bb1abd3b863819282.png)
+[Contexto 2](../../assets/originals/8753215a9108fa59cf17f614e8ae3e6e969ee905e3ab5342e91e5d2b4843f315.png)
+[Contexto 3](../../assets/originals/a21b853e7a53e8ddfaf82d4f3e815c925a6d45d8bc6a4e32c63deaef670cbee0.png)
+[Contexto 4](../../assets/originals/e0a51768f29ece1cb510b3d7f3339310a0ea0118d68f4296a0e34db8b4601575.png)
+[Contexto 5](../../assets/originals/db8234932bb40cbc3878b6d7d3aca854f821dca62cddd520b90599b4dd54ee53.png)
+[Contexto 6](../../assets/originals/8d873f4df19ccbcac9d99ef5484c35f3ff62531aab795f0fdbf3074a9fef6bde.png)
+[Contexto 7](../../assets/originals/8fbc785e7211a5e87e0276542a24bdd705fdffa8332ee0f142ab39a2bc21984f.png)
+[Contexto 8](../../assets/originals/025dec43fdc52f9c3f6292a325ba6daf1ca1591dbe76da311525e4f3d7c740be.png)
+
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/cfc985b6cc04b22769bf30e6d8197407d14408f49428ffee3a0e03a1afdecca1.png)
+
+```text
+NeusaB, [2026.12.21 17:31]
+[ Foto ]
+
+Reis, [2026.12.21 17:31]
+Salário recebido
+
+Fernando B, [2026.12.21 17:32]
+[ Foto ]
+
+António Gomes, [2026.12.21 17:32]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:33]
+Primeiro apresentar as operações básicas para todos saberem como encontrar a bicicleta usar e terminar a viagem é suficiente
+
+Mozi, [2026.12.21 17:36]
+[ Foto ]
+
+miss, [2026.12.21 17:36]
+Claro quando se contacta um produto novo pela primeira vez ter alguém a orientar torna tudo muito mais fácil
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/025dec43fdc52f9c3f6292a325ba6daf1ca1591dbe76da311525e4f3d7c740be.png)
+[Contexto 2](../../assets/originals/20a8b06f4dad54382471e92c9f8f124e9b838815fb512e2d40903e623efbb8e5.png)
+[Contexto 3](../../assets/originals/fceda3b79695ba6a454a626b2d0e2b961c8bb1c1a032d05ea6e115bd2e167642.png)
+[Contexto 4](../../assets/originals/9e6e2ef7d5ef3fc63380ba6d2bbbcade8fb6eeb32b9058c71797e46bef829dce.png)
+[Contexto 5](../../assets/originals/b2138fc681c08f750fd4321a7159a1f7df34de9f11ece88b21ee44643b7459cb.png)
+[Contexto 6](../../assets/originals/017792276305fbff48354c4fb32e2e6a04ea5bcd9031f6b4d5c8e8c7ba219b78.png)
+[Contexto 7](../../assets/originals/6e3fd741424059d1382fa7cad406dc47dbbaa4ab51e6a6d00bda517791c36690.png)
+[Contexto 8](../../assets/originals/5a36bde99e852ec9bdbea2176f3788c7f32ff3c886502daca0cf64940c46d1dd.png)
+[Contexto 9](../../assets/originals/cfc985b6cc04b22769bf30e6d8197407d14408f49428ffee3a0e03a1afdecca1.png)
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/52b17820a436dbbac3794a586aad0bdcbafe7c168bd53d76b4313c11bf9048e5.png)
+
+```text
+Santos, [2026.12.21 17:27]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:28]
+Mas também é preciso considerar o espaço de estacionamento e as condições das estradas não se pode olhar só para o fluxo de pessoas
+
+Joaquim, [2026.12.21 17:28]
+[ Foto ]
+
+izael de paula, [2026.12.21 17:28]
+Boa noite
+
+Reis, [2026.12.21 17:31]
+[ Foto ]
+
+miss, [2026.12.21 17:31]
+Se os residentes usarem pela primeira vez como é que se deve apresentarlhes
+
+NeusaB, [2026.12.21 17:31]
+[ Foto ]
+
+Reis, [2026.12.21 17:31]
+Salário recebido
+
+Fernando B, [2026.12.21 17:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cfc985b6cc04b22769bf30e6d8197407d14408f49428ffee3a0e03a1afdecca1.png)
+[Contexto 2](../../assets/originals/70753b71a2e95b6dbbfafe3cc50b4399ddd42544caad7384d2bbad05e8d81211.png)
+[Contexto 3](../../assets/originals/492f8914fe8b24026f4e92819d4ed15cd7d35b7b6ae66aeb648e4a2cc902934e.png)
+[Contexto 4](../../assets/originals/cc62ccb1424ab7c4c961dc6fff077d0cda02603f4b97779ef0cda297ff7d5545.png)
+[Contexto 5](../../assets/originals/5bcc2f2a8f437c160a68b8c52ed4d2a871d09d79d709af55c3abf64380c642bf.png)
+[Contexto 6](../../assets/originals/a9ae93fb626c04b4c76e4a1f8bc83e8740c0ae4c48f53bcc6755d537fa173ba2.png)
+[Contexto 7](../../assets/originals/a3a97f79f1308beb08b9b7fb3ce9f5ad4b3da1699f973ede85a47c422619d06a.png)
+[Contexto 8](../../assets/originals/52b17820a436dbbac3794a586aad0bdcbafe7c168bd53d76b4313c11bf9048e5.png)
+
