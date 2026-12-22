@@ -5033,3 +5033,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0ba4ba47ac8dd20b2ab8a6c4e76a955e223bf6c7801ec2bf648683d93830e8ed.png)
 [Contexto 8](../../assets/originals/730b707ad4cc01461b536239f937d86b83887c1c8346449c892b371178cde026.png)
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/407006886d0fffe52d5c42ee0de22188ad77055de6ddeb957c58e30d780522eb.png)
+
+```text
+Barbosa, [2026.12.21 20:07]
+Boa noite
+
+Almeida, [2026.12.21 20:07]
+[ Foto ]
+
+jociel soares, [2026.12.21 20:07]
+Boa Noite
+
+Tania, [2026.12.21 20:07]
+Apoiamos Alexey melhor gestor do ano
+
+Raul, [2026.12.21 20:07]
+Boa noite
+
+mariocosta, [2026.12.21 20:07]
+[ Foto ]
+
+Sousa, [2026.12.21 20:07]
+boa noite
+
+jessica, [2026.12.21 20:07]
+BORA!!!!!
+
+marie pierre, [2026.12.21 20:07]
+Bonsoir
+
+vania reis, [2026.12.21 20:07]
+[ Foto ]
+
+Ruth, [2026.12.21 20:08]
+Alexey melhor gestor do ano
+
+Reji🇧🇷🌹, [2026.12.21 20:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/142111bc61e65b26c516f197f1e9f73b6df88847448bfddf65c746d684d69fe0.png)
+[Contexto 2](../../assets/originals/5adc46913b1d3ca27bfa816b1891c4b809567d79bf04313858189df0cb1d973b.png)
+[Contexto 3](../../assets/originals/22e63a36d09eab6f44ce709e51155453ecaee53411f3626b6d00e6212a921c36.png)
+[Contexto 4](../../assets/originals/496e083fd3aa04bdc42d6fa2b674a3e7a655b75dc81017b9aeb7bb5ecd632f57.png)
+[Contexto 5](../../assets/originals/5f8f2d4155343bc38038740ab1a9bc76bb34bbbb53a108d038d19787bd71619d.png)
+[Contexto 6](../../assets/originals/2b3b239d55b9e97f6b9bbc2d1c3baf20c1e318f161fcbf82f97678ccfa7f6e69.png)
+[Contexto 7](../../assets/originals/422a45e87b8abce9c9458aed2f69ef6f8123acc5cd3bf95ced4c4807e7e8ed17.png)
+[Contexto 8](../../assets/originals/407006886d0fffe52d5c42ee0de22188ad77055de6ddeb957c58e30d780522eb.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/30c01c690f47897433568bf98a37e7f11e6974d2b47236a304d1b25d478e4e83.png)
+
+```text
+Snejana, [2026.12.21 20:07]
+[ Foto ]
+
+Pozzobom, [2026.12.21 20:07]
+[ Foto ]
+
+Gomes, [2026.12.21 20:07]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 20:07]
+[ Foto ]
+
+Eduardo, [2026.12.21 20:07]
+[ Foto ]
+
+Ana pimpão, [2026.12.21 20:07]
+Alexey é o melhor
+
+PADRINHO, [2026.12.21 20:07]
+Apoiamos o Alexey
+
+Liliana, [2026.12.21 20:07]
+Força Theodore o melhor gestor de sempre!!!
+
+Ruth, [2026.12.21 20:07]
+Alexey melhor gestor do ano
+
+rosi, [2026.12.21 20:07]
+que isso gente 🤣
+
+Barbosa, [2026.12.21 20:07]
+Boa noite
+
+Almeida, [2026.12.21 20:07]
+[ Foto ]
+
+jociel soares, [2026.12.21 20:07]
+Boa Noite
+
+Tania, [2026.12.21 20:07]
+Apoiamos Alexey melhor gestor do ano
+
+Raul, [2026.12.21 20:07]
+Boa noite
+
+mariocosta, [2026.12.21 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/407006886d0fffe52d5c42ee0de22188ad77055de6ddeb957c58e30d780522eb.png)
+[Contexto 2](../../assets/originals/a64c0fb8d438aa8a3ba438be5d1ce292d5043f8ddd6c334f4f31569eb53a66d2.png)
+[Contexto 3](../../assets/originals/906502fe7ee58b8d4704f842a9f1fc1a59c30fce0e735eff643bcf8058761bb7.png)
+[Contexto 4](../../assets/originals/82a070ddd4ef20263193a297d82264c2982e9046fa8ca261f4c4d71d115fd13d.png)
+[Contexto 5](../../assets/originals/d211f83df142baf77ff519e4f88418200950670ce07340ba187ac8b923aed05d.png)
+[Contexto 6](../../assets/originals/e14cb05b4719bb8223a59860f9cd71975c308065bb4f4bf146a96c6442a53d82.png)
+[Contexto 7](../../assets/originals/22c9e829d42dc9241af7d077ef234da899634384778d1af4029794f05cb3bbbd.png)
+[Contexto 8](../../assets/originals/30c01c690f47897433568bf98a37e7f11e6974d2b47236a304d1b25d478e4e83.png)
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/c65370086fe6d9e787c0dde7cd90e7223297629fa7d49fecf9e1873c8683c5e5.png)
+
+```text
+Fénix Infinity, [2026.12.21 20:07]
+[ Foto ]
+
+Ruth, [2026.12.21 20:07]
+Alexey melhor gestor do ano
+
+silva, [2026.12.21 20:07]
+[ Foto ]
+
+Snejana, [2026.12.21 20:07]
+[ Foto ]
+
+Pozzobom, [2026.12.21 20:07]
+[ Foto ]
+
+Gomes, [2026.12.21 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30c01c690f47897433568bf98a37e7f11e6974d2b47236a304d1b25d478e4e83.png)
+[Contexto 2](../../assets/originals/154dfc6b5d5129762d889ef1eab363bb13977c9f846aafdd01de94de77e7a788.png)
+[Contexto 3](../../assets/originals/dd8613be20c75f997e7b4bdbbc00a48dcdb49ed8c7374303a6c1374dd222140c.png)
+[Contexto 4](../../assets/originals/fb3238abb2334f0822f6fb9304b788888d1171b5f89f621d8c3418a064c63dfb.png)
+[Contexto 5](../../assets/originals/761948f2071fe7a01e2b0dcf3668f512cc5efa03d98d7a725634a31f53e738f8.png)
+[Contexto 6](../../assets/originals/5d5e536034eb6c4518e4a332734cbcd18c4033fc04006efb5c09260cf2dcb7da.png)
+[Contexto 7](../../assets/originals/9dd2aece2701ea093f94b83f834a7ed01ecdac456839d20b192ee136378ea3f0.png)
+[Contexto 8](../../assets/originals/c65370086fe6d9e787c0dde7cd90e7223297629fa7d49fecf9e1873c8683c5e5.png)
+
