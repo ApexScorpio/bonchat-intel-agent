@@ -780,3 +780,182 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0ee3cce6bdc5cd40f6f6f7d087711e24b999272c45f0c07f54a81d8dff825b11.png)
 [Contexto 8](../../assets/originals/73ac58c73465923a6188cd5a9f43a6c9f753afd42502660c44afcedaa996552b.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/0fa9732c1cd9112cbb5aa645c3799c1e0df23bd692f185cb9d80c09d64623988.png)
+
+```text
+Carlos Brandão, [2026.12.21 16:40]
+[ Foto ]
+
+Carlos Brandão, [2026.12.21 16:40]
+Salário recebido , obrigado 👊👊
+
+C Abreu, [2026.12.21 16:42]
+[ Foto ]
+
+C Abreu, [2026.12.21 16:42]
+Salário recebido 
+Obrigado Theodore
+
+Moura, [2026.12.21 16:47]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.21 16:58]
+[ Foto ]
+
+Adalberto, [2026.12.21 17:02]
+[ Foto ]
+
+Marcia, [2026.12.21 17:08]
+[ Foto ]
+
+Rosamila, [2026.12.21 17:34]
+[ Foto ]
+
+Rosamila, [2026.12.21 17:34]
+Salário recebido, obrigada chefe
+
+D. Reis, [2026.12.21 17:47]
+Sou o Diogo e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+Entre comissões obtidas pelo recrutamento o meu salário de ajente e ajudas a membros recebi 361 usds
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121x7 = 847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+Espero que ele ganhe o prémio de gestor dos 400.000 dólares 👍😎
+
+D. Reis, [2026.12.21 17:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/73ac58c73465923a6188cd5a9f43a6c9f753afd42502660c44afcedaa996552b.png)
+[Contexto 2](../../assets/originals/1238b5eedbf30e9e992a57620912a285846bedca876fb619d9e1eb79c4f6ea16.png)
+[Contexto 3](../../assets/originals/5b1eec79136da72bc7fcf5335abee26f1e5517d6da3e298eca2f72f44aee21bc.png)
+[Contexto 4](../../assets/originals/1113d0f9a26fe632177ca08a78022ee29ce3b26f063a2ea908af2b64c5c4a71a.png)
+[Contexto 5](../../assets/originals/4f03805568ed386c4ecac10dd4776d77a85aa789f18d113369f1109f60121800.png)
+[Contexto 6](../../assets/originals/e97bbb103dde4ee35f3d0f1bcd60bb305ee25d0e440f86f25d7768a225fbee0e.png)
+[Contexto 7](../../assets/originals/276f582ca41a6bf8bd6ec96a6011fdbadb3938e0fd44e2894bd6b005c2fd4441.png)
+[Contexto 8](../../assets/originals/0fa9732c1cd9112cbb5aa645c3799c1e0df23bd692f185cb9d80c09d64623988.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/8e92b5d83d3e7d8a6f6db6c01963ee6747ed2306b3a1630e1e7311a83d0328d6.png)
+
+```text
+Junior Almeida, [2026.12.21 16:33]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 16:33]
+Salário de agente PAGO 🎉🎊🎉🎊
+
+João lima, [2026.12.21 16:35]
+[ Foto ]
+
+João lima, [2026.12.21 16:35]
+salário de agente recebido 😎
+
+Paula Ferreira, [2026.12.21 16:35]
+[ Foto ]
+
+Paula Ferreira, [2026.12.21 16:35]
+Já recebi. Obrigado Theodore
+
+Sirlei Aparecida Silva, [2026.12.21 16:36]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.21 16:36]
+salário de agente pago
+
+Alis, [2026.12.21 16:38]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:39]
+Mais um salário obrigado Theodore obrigado TIMI
+
+Carlos Brandão, [2026.12.21 16:40]
+[ Foto ]
+
+Carlos Brandão, [2026.12.21 16:40]
+Salário recebido , obrigado 👊👊
+
+C Abreu, [2026.12.21 16:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e9bd1e027af94517a43a71d4b55a33f2f0ac88561caa49ade2187c8681feea8.png)
+[Contexto 2](../../assets/originals/76e5fc502264f15c80cd77be06db475ca72dff9283af4f87d04589620305bda8.png)
+[Contexto 3](../../assets/originals/0ac8be1288891b788ca176e88bb62a6f53fe64e83a411059b180195c7478d649.png)
+[Contexto 4](../../assets/originals/4a7857392cc9b51046de092e097fdb5cc7c17d2c1819f7768dd15fc179c77133.png)
+[Contexto 5](../../assets/originals/2032aed440aa1d418c5efa4208dfd1f14b98c428c7c64dd3a08ff09cca52c242.png)
+[Contexto 6](../../assets/originals/e85d6d978a8770d64e4271be09a94180db92b044f2c944c2b34258b34f914053.png)
+[Contexto 7](../../assets/originals/57ad51a89675cd9abe61e881d364e2d03a306e9d41f0172436f37e702e45b35b.png)
+[Contexto 8](../../assets/originals/8e92b5d83d3e7d8a6f6db6c01963ee6747ed2306b3a1630e1e7311a83d0328d6.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/bdaf63388b5aa688fb2086faafe8a70c94a833c25acd73f6c1d464184967fc45.png)
+
+```text
+Rodrigo Carvalho, [2026.12.21 12:43]
+[ Foto ]
+
+Theodore, [2026.12.21 12:45]
+[ Foto ]
+
+Theodore, [2026.12.21 12:45]
+Além disso, todos devem orientar ativamente os membros da equipa a mudar a fotografia de perfil; não é obrigatório usar uma fotografia pessoal, também se pode escolher outra imagem adequada. Para melhorar a imagem global da equipa. Todos devem pôr isto em prática ativamente!
+
+Ferr.:, [2026.12.21 12:45]
+Show
+
+Marcia, [2026.12.21 13:56]
+sim
+
+Mimi, [2026.12.21 14:35]
+já disse a todos para fazerem isso
+
+Paulo Ramalho, [2026.12.21 15:52]
+sim patrão
+
+Jhonatan, [2026.12.21 16:00]
+👏👏👏👏👏
+
+Moura, [2026.12.21 16:29]
+[ Foto ]
+
+Moura, [2026.12.21 16:29]
+Salário recebido! 🙏
+
+Junior Almeida, [2026.12.21 16:33]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 16:33]
+Salário de agente PAGO 🎉🎊🎉🎊
+
+João lima, [2026.12.21 16:35]
+[ Foto ]
+
+João lima, [2026.12.21 16:35]
+salário de agente recebido 😎
+
+Paula Ferreira, [2026.12.21 16:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8e92b5d83d3e7d8a6f6db6c01963ee6747ed2306b3a1630e1e7311a83d0328d6.png)
+[Contexto 2](../../assets/originals/ff2bf5d5b23984ef5013a42637d88b1a2c2577424372c0e294051f6981cee71a.png)
+[Contexto 3](../../assets/originals/a443e30047db30d7977e87b9314a73b96fd21151e7174f0d901b4cd4ee01dba1.png)
+[Contexto 4](../../assets/originals/e47dc23170d8edc35c8e292db8219303dc07dbdb60894e279f55de8153ac93fd.png)
+[Contexto 5](../../assets/originals/d5a8c78b10fe082155d788cf678b27c2ea696e38962ce5482aec0adebfdeeb1e.png)
+[Contexto 6](../../assets/originals/16367629b8018ad02cb23c7d8edc25e7dc979162cb6f580dbc70a96c839e0598.png)
+[Contexto 7](../../assets/originals/ddcb51fb85a966e31e5c838f2ad00edd7a61c30025cca22d5f661dde8f755698.png)
+[Contexto 8](../../assets/originals/bdaf63388b5aa688fb2086faafe8a70c94a833c25acd73f6c1d464184967fc45.png)
+
