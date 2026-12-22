@@ -1,0 +1,73 @@
+{
+  "raw_text": "Theodore, [2026.12.21 23:16]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.21 23:17]\r\n🎄 O Natal está a chegar e esta é uma ótima altura para espalhar carinho e bons votos!\r\n\r\nPodes preparar com antecedência algumas prendas de Natal para os amigos, vizinhos e colegas que tens à volta, enviar votos de boas festas e fazer com que sintam o cuidado e o calor da família TIMI.\r\n\r\nOs custos das prendas são todos por minha conta. Faz primeiro a contagem do número de pessoas e de prendas e depois diz-me, que eu ajudo a tratar de tudo.\r\n\r\nVamos todos agir e levar este carinho e surpresa natalícia a mais pessoas! ❤️",
+  "raw_sha256": "9ab51e0c26655b09c598c9651179b21866afdd6f13005da03c38bf57a677fc52",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-21",
+      "time": "23:16",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-21",
+      "time": "23:17",
+      "offset": 42
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    737,
+    543
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-68",
+  "copied_at": "2026-12-22T01:53:42.342922",
+  "clipboard_owner_pid": 22912,
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "begin_elapsed_seconds": 5.576366900000721,
+      "frame_hash": "9f2c5858acd5d39adaf8490602497931a31987073236768d9d77469e608a21d7"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.718570100143552,
+  "elapsed_seconds": 8.744936200091615,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "b11a8d44e6b09889a8e6b9bb93bbfb4677bce34af2901f4f43a92fcb17e536bd",
+    "after_sha256": "b11a8d44e6b09889a8e6b9bb93bbfb4677bce34af2901f4f43a92fcb17e536bd"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "9f2c5858acd5d39adaf8490602497931a31987073236768d9d77469e608a21d7",
+      "original_sha256": "4fb0293edc2ad0b3cfeb0f68c609e0fd39320a63ea9341a5f4caaec01ece1ff7"
+    }
+  ],
+  "frame_hash": "9f2c5858acd5d39adaf8490602497931a31987073236768d9d77469e608a21d7",
+  "original_sha256": "4fb0293edc2ad0b3cfeb0f68c609e0fd39320a63ea9341a5f4caaec01ece1ff7",
+  "scan_key": "2287b650265faeb43c7f326afd44b9b2b6cf763d71f5c305050e8ef544ac7ec0",
+  "block_id": "263053e4547856d043d2b43bee18a0ddefd9b6faff1b0e397ebf2f847c75628e",
+  "context_images": [
+    {
+      "frame_hash": "9f2c5858acd5d39adaf8490602497931a31987073236768d9d77469e608a21d7",
+      "original_sha256": "4fb0293edc2ad0b3cfeb0f68c609e0fd39320a63ea9341a5f4caaec01ece1ff7",
+      "image": "knowledge_base/assets/originals/4fb0293edc2ad0b3cfeb0f68c609e0fd39320a63ea9341a5f4caaec01ece1ff7.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/4fb0293edc2ad0b3cfeb0f68c609e0fd39320a63ea9341a5f4caaec01ece1ff7.png",
+  "context_image_kind": "conversation_screenshot"
+}
