@@ -8037,3 +8037,222 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/93d99befde546ba324b0233f80361d0419a7d8cc0530b0abebadf3a6226c6929.png)
 [Contexto 8](../../assets/originals/2723662b72644bc0e3807eaa45b3c012abb526d1b00ec76733b4f6a94e9386d2.png)
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/6534ff2b952a1091d3c992063c75785b5ed1bcb602cf1d4796cde6a4f764a734.png)
+
+```text
+paka, [2026.12.21 19:59]
+vamos que vamos
+
+Nazária, [2026.12.21 19:59]
+presente
+
+Miranda, [2026.12.21 19:59]
+Cá estamos.
+
+carlos, [2026.12.21 19:59]
+vamos apoiar  o gestor Alexey
+
+Polly, [2026.12.21 19:59]
+presente
+
+Mihai Andrei, [2026.12.21 19:59]
+Presente
+
+Dudinha, [2026.12.21 19:59]
+[ Foto ]
+
+larissa, [2026.12.21 19:59]
+[ Foto ]
+
+Luis, [2026.12.21 20:00]
+TIMI -Team Lucena
+
+herik, [2026.12.21 20:00]
+presente
+
+Max, [2026.12.21 20:00]
+presente
+
+Gscholz, [2026.12.21 20:00]
+presente
+
+Nadia Silva, [2026.12.21 20:00]
+presente
+
+Kaisser, [2026.12.21 20:00]
+carrega Timi
+
+Yuli, [2026.12.21 20:00]
+muy buena noches
+
+Maria Pita, [2026.12.21 20:00]
+presente
+
+Alis, [2026.12.21 20:00]
+Theodore Team presente
+
+Borralho, [2026.12.21 20:00]
+Presente
+
+Márcia Sacuienga, [2026.12.21 20:00]
+[ Foto ]
+
+Nando, [2026.12.21 20:00]
+bora
+
+Cunha, [2026.12.21 20:00]
+vamos em frente Malta 👌
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2723662b72644bc0e3807eaa45b3c012abb526d1b00ec76733b4f6a94e9386d2.png)
+[Contexto 2](../../assets/originals/d65fb86ffbb1a11b6a6d0d5ba987fd0f6a60d4f5f541a50e86cbd89879adf8b5.png)
+[Contexto 3](../../assets/originals/a349a2edd697476d6e0b9d0490ebc26f5c2d671a484fb49df83395cac3e20a65.png)
+[Contexto 4](../../assets/originals/4618c7ed9be0f2059f27cbbbf8ca0f8e5372a0577dc1e1f702d66f5f497c4504.png)
+[Contexto 5](../../assets/originals/8ebc9f365a85aeec6b6585b97908e3119c1c80116b38ce8554b08f76097ad23a.png)
+[Contexto 6](../../assets/originals/39dfd268e6b1cb8f918418387b3cdda1711e15e1dba1f214dad1fa1f030bbac2.png)
+[Contexto 7](../../assets/originals/31452dd87a740b4b2f6f5281c61f0cd53d80e7f5ffa017a119f898848b8e18b6.png)
+[Contexto 8](../../assets/originals/6534ff2b952a1091d3c992063c75785b5ed1bcb602cf1d4796cde6a4f764a734.png)
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/1e55c4fe9df4fcb9dc2328dc48de1989a9bc0116981cb888e4d2a52f5900ed28.png)
+
+```text
+Dudinha, [2026.12.21 19:59]
+[ Foto ]
+
+Lima, [2026.12.21 19:59]
+presente
+
+Sara, [2026.12.21 19:59]
+boa noite
+
+adonis, [2026.12.21 19:59]
+presente
+
+Beckham Das Neves, [2026.12.21 19:59]
+presente
+
+Di@n@ Ferreir@💖, [2026.12.21 19:59]
+[ Foto ]
+
+Martins, [2026.12.21 19:59]
+boa noite
+
+Vaiolet, [2026.12.21 19:59]
+presente
+
+Ana pimpão, [2026.12.21 19:59]
+presente
+
+celso, [2026.12.21 19:59]
+presente
+
+paka, [2026.12.21 19:59]
+guerreiros TIMI mobilidade verde
+
+Samuel jr, [2026.12.21 19:59]
+Presente
+
+RBP, [2026.12.21 19:59]
+[ Foto ]
+
+Lorenzo, [2026.12.21 19:59]
+Presente
+
+Elaine, [2026.12.21 19:59]
+Presente
+
+Carlos Fernandes, [2026.12.21 19:59]
+presente
+
+isabelle, [2026.12.21 19:59]
+presente
+
+paka, [2026.12.21 19:59]
+vamos que vamos
+
+Nazária, [2026.12.21 19:59]
+presente
+
+Miranda, [2026.12.21 19:59]
+Cá estamos.
+
+carlos, [2026.12.21 19:59]
+vamos apoiar  o gestor Alexey
+
+Polly, [2026.12.21 19:59]
+presente
+
+Mihai Andrei, [2026.12.21 19:59]
+Presente
+
+Dudinha, [2026.12.21 19:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/06c8d8ccc48ac03e3fb8b3eb8cfa2b95c75a487f68952eaf67aca941148205cf.png)
+[Contexto 2](../../assets/originals/d87d3403d16ee09a91a75724feb92067e2d3edf528e04fe36849602073e60767.png)
+[Contexto 3](../../assets/originals/bc5ffd03891d603c9cfee48d0250ad07ff987dda26fb65cc00a6d1dfd72cbda3.png)
+[Contexto 4](../../assets/originals/ecdd21f4f187d317f4264c4d916d9dfa1da7b7220849b04c76f75ceba6bc335d.png)
+[Contexto 5](../../assets/originals/2c54b6743fca57a3dce0f0d3198433c611a94d106f89ada6a15738b3718491cb.png)
+[Contexto 6](../../assets/originals/b9d891e1fb92dddc31b4a26d59fc79ce95dd7001302d99e9448fca11252aaa52.png)
+[Contexto 7](../../assets/originals/c3bf1bb85a02484a5ac066be681bfd5b8e8440014d978524d0a06057f09f8bd1.png)
+[Contexto 8](../../assets/originals/1e55c4fe9df4fcb9dc2328dc48de1989a9bc0116981cb888e4d2a52f5900ed28.png)
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/1f0425e7e619f9433ea6ae665abdb1b8348f4e8bc0fff0521e11acfa11ed921b.png)
+
+```text
+Charlotte, [2026.12.21 19:59]
+[ Foto ]
+
+paka, [2026.12.21 19:59]
+vamos marcar ás nossas presença
+
+Tatiana, [2026.12.21 19:59]
+Presente
+
+Gomes, [2026.12.21 19:59]
+[ Foto ]
+
+Charlotte, [2026.12.21 19:59]
+[ Foto ]
+
+Max, [2026.12.21 19:59]
+boa noite
+
+Dudinha, [2026.12.21 19:59]
+[ Foto ]
+
+Lima, [2026.12.21 19:59]
+presente
+
+Sara, [2026.12.21 19:59]
+boa noite
+
+adonis, [2026.12.21 19:59]
+presente
+
+Beckham Das Neves, [2026.12.21 19:59]
+presente
+
+Di@n@ Ferreir@💖, [2026.12.21 19:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85d0f7742ed5fc5b3240f09ab83f2d1be865c5dbb00aa17520fad78c829c0466.png)
+[Contexto 2](../../assets/originals/381ecc726ecef676b937b06d6d3b205908554be08c4189324494c977d716f83e.png)
+[Contexto 3](../../assets/originals/de8b02268577e27cfc38fff91a45d25af773ee05ee1993c0c48a3ccb171c42b1.png)
+[Contexto 4](../../assets/originals/27fc66857f6f7df1e68cc924d7c9bde55d106bb155cfb3623a876c4c3e3370f6.png)
+[Contexto 5](../../assets/originals/6119e19484c39ed62ce5b5426f9300b5beccccf42ab5445e21f8b693cd01fe85.png)
+[Contexto 6](../../assets/originals/2891a52a39a5053cd6da91cc8e417ceb9246948ce409efd74bad275f36f467a6.png)
+[Contexto 7](../../assets/originals/5d8e3edbf1609236608baeb97eacd429cc5a138a557c61c723852c56d0734a4f.png)
+[Contexto 8](../../assets/originals/1f0425e7e619f9433ea6ae665abdb1b8348f4e8bc0fff0521e11acfa11ed921b.png)
+
