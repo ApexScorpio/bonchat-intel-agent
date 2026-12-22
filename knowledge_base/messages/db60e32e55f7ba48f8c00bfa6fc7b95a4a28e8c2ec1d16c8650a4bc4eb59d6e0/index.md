@@ -11041,3 +11041,130 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fa246178b0d444a0690d351de2c7215664cbec8acf703a0ee06e4aa57e30e46f.png)
 [Contexto 8](../../assets/originals/723897de4cee2ff92248831178d58b694c42c1f227db968dadf52430fd65faf5.png)
 
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/d0a90e818e0c75158f5a197f4e3d6235a8e375229c917bea161480901dc9170d.png)
+
+```text
+lei, [2026.12.21 18:08]
+[ Foto ]
+
+Edgar, [2026.12.21 18:08]
+e que se torna cansativo.eu até meto o telemóvel em silêncio porque ja n posso ouvir o toke das notificações
+
+lei, [2026.12.21 18:08]
+Boa tarde
+
+Edgar, [2026.12.21 18:08]
+[ Foto ]
+
+Sérgio, [2026.12.21 18:09]
+Claro uma boa experiência pode ser partilhada naturalmente para mais pessoas conhecerem a bicicleta partilhada TIMI
+
+Vânia, [2026.12.21 18:11]
+[ Foto ]
+
+beto, [2026.12.21 18:13]
+Boa tarde
+
+Fátima Pires, [2026.12.21 18:13]
+Mas cada pessoa tem hábitos de deslocação diferentes ainda assim deve-se deixar o amigo decidir se usa ou não conforme as suas necessidades
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/723897de4cee2ff92248831178d58b694c42c1f227db968dadf52430fd65faf5.png)
+[Contexto 2](../../assets/originals/508c74c59a6c0c3309d71e77b7c9822214bdd25138db49585d78906bff536f08.png)
+[Contexto 3](../../assets/originals/6af721d4649d9e1a86029cf7088173c4c4a1ed5c36f340757337cae7bd1de99a.png)
+[Contexto 4](../../assets/originals/9cbbf7f13238be9b3d445881253019d1a58b6a4140713715132f34511d337346.png)
+[Contexto 5](../../assets/originals/3fe516521f06186d9d599310108ff351d85e1c258f975fe297f5f994d36f4089.png)
+[Contexto 6](../../assets/originals/1c7ada418ed0891c3176bc34341c9f7ed10f78d5ca9ebf527c3aaa8b0c5debd0.png)
+[Contexto 7](../../assets/originals/a3f0a8b610d939d0a8a7888cc4614f42ad0645d936ede7552771c9830764e621.png)
+[Contexto 8](../../assets/originals/8f046dda8f8e9180671672700c0c66d002ce05d0efedc014df2ef7d44689ac48.png)
+[Contexto 9](../../assets/originals/d0a90e818e0c75158f5a197f4e3d6235a8e375229c917bea161480901dc9170d.png)
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/a8b5e22d3674f65f01d4a6bead9d7693cc976ddbbb3126b8cffb649800873f76.png)
+
+```text
+Neto, [2026.12.21 18:06]
+[ Foto ]
+
+Juvenal Djú, [2026.12.21 18:06]
+boa tarde
+
+Juvenal Djú, [2026.12.21 18:06]
+força aí
+
+Neto, [2026.12.21 18:07]
+[ Foto ]
+
+Edgar, [2026.12.21 18:07]
+[ Foto ]
+
+Lurdes, [2026.12.21 18:07]
+Grande verdade plimplimplim todo o dia!
+
+lei, [2026.12.21 18:08]
+[ Foto ]
+
+Edgar, [2026.12.21 18:08]
+e que se torna cansativo.eu até meto o telemóvel em silêncio porque ja n posso ouvir o toke das notificações
+
+lei, [2026.12.21 18:08]
+Boa tarde
+
+Edgar, [2026.12.21 18:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d1c9b18316df1b20f091609125d74a378739babce9a78141ed2e26bd8f19ecf1.png)
+[Contexto 2](../../assets/originals/95611d6742e4c765453c40d144c2fbf5b4608e004b2b70fda0153fb42b0492c2.png)
+[Contexto 3](../../assets/originals/655a6c8d3a6e696a13cf166bab702b0c634a2ecf5506a7544ad66a7b256b53a8.png)
+[Contexto 4](../../assets/originals/5910a781660522e369511d2f0f60fdab0559f0787f0d00cd0a3f228bbc812f79.png)
+[Contexto 5](../../assets/originals/22cd1af4ee97aeacbfd6dda515d5869dadb3c474762c8d1ba30305f5b15315df.png)
+[Contexto 6](../../assets/originals/b62ea41b9fe8df4a8185467213351d319e7cf59a5ca199090244ce5bb679dec8.png)
+[Contexto 7](../../assets/originals/271300f0b0943d794683f458d6e4eb33aa68a7605af69e203888f29f4aa5f7e1.png)
+[Contexto 8](../../assets/originals/a8b5e22d3674f65f01d4a6bead9d7693cc976ddbbb3126b8cffb649800873f76.png)
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/76fc8207c566a3f857de436bae909005642683abbabbeed1ad337c55dd27d156.png)
+
+```text
+sampaio, [2026.12.21 18:05]
+[ Foto ]
+
+miss, [2026.12.21 18:06]
+Se o amigo achar bom depois de experimentar também pode recomendar a outros conhecidos
+
+Odália, [2026.12.21 18:06]
+Olá boa noite
+
+Vânia, [2026.12.21 18:06]
+[ Foto ]
+
+Neto, [2026.12.21 18:06]
+[ Foto ]
+
+Juvenal Djú, [2026.12.21 18:06]
+boa tarde
+
+Juvenal Djú, [2026.12.21 18:06]
+força aí
+
+Neto, [2026.12.21 18:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/00de1edf861087a7a87df35f6c56222c22cf2a283b9644661a6a02a79644e5cc.png)
+[Contexto 2](../../assets/originals/dc7eb6bf8e8385ae5ccfcece95e39a2a8ead74945d44961a74b708fb6784a357.png)
+[Contexto 3](../../assets/originals/8c84d56b19d22a2334adc0e80eb841bdc48585e3f227be2d7c066b3623460e82.png)
+[Contexto 4](../../assets/originals/9b5c5dd4cb4351ae3e63485e1dad9b25ae7f98224bbc71bdb83c031df7949d8f.png)
+[Contexto 5](../../assets/originals/a4f8f80c796d41aac84d96497127d3473b058329147eb18ede4b1f2117f88aee.png)
+[Contexto 6](../../assets/originals/8448ddc7dc073057327fc839bdcd601bb8399a1c0c1e229cba94a1fc47cd510f.png)
+[Contexto 7](../../assets/originals/225ec6c43ea27400517cf3f17b605c1954dad26587a82b03712df5196250f3da.png)
+[Contexto 8](../../assets/originals/76fc8207c566a3f857de436bae909005642683abbabbeed1ad337c55dd27d156.png)
+
