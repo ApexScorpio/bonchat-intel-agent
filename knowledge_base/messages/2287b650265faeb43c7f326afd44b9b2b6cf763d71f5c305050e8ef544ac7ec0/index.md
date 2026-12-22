@@ -5997,3 +5997,151 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/149e5058ec21fbdc1ca6f995c6b36df8bdcd65ba923c71b2a6c8cff8c7c20fa4.png)
 [Contexto 8](../../assets/originals/3ab623f7f0fb427670629d0032f8bbb08a218049406e523db0923f709699e579.png)
 
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/6af7293e2881b5c19eaaf13140b7e048ce94a5a1c7c319c47177b4fc2becce26.png)
+
+```text
+Nini, [2026.12.21 13:04]
+sim
+
+João silva, [2026.12.21 13:13]
+boa tarde
+
+TIMI, [2026.12.21 13:25]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:25]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Andreia, [2026.12.21 13:28]
+[ Foto ]
+
+Fredgomes, [2026.12.21 13:28]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 13:29]
+[ Foto ]
+
+TIMI, [2026.12.21 13:37]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:37]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+Carlos Brandão, [2026.12.21 13:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ab623f7f0fb427670629d0032f8bbb08a218049406e523db0923f709699e579.png)
+[Contexto 2](../../assets/originals/2eafde5e80e923fb27ff19de68931759af27621c4dc7579141e6c278f137f033.png)
+[Contexto 3](../../assets/originals/f5cb32907902f3a11f271fd6560ce4b73e1c498ed6f1f69a9f190aac28dd37b5.png)
+[Contexto 4](../../assets/originals/f6b016e0ede14a012b7fb6cb46eea95da297ed0da4fc5c909b2bc3c1887461d5.png)
+[Contexto 5](../../assets/originals/777ea46382655bf4787487463064129e1edf087ea6eacd914e0e249fd4b4a405.png)
+[Contexto 6](../../assets/originals/a419700f95989e5bceea349d6099404ddf518147e33a74f4820d7750d108dbe6.png)
+[Contexto 7](../../assets/originals/2c6e42cfd18d84102580bc687ef899c34847237aac039da90a63cb590e7d6843.png)
+[Contexto 8](../../assets/originals/6af7293e2881b5c19eaaf13140b7e048ce94a5a1c7c319c47177b4fc2becce26.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/0958495616c5a7cd1505629ee3129b6154775b347ace49153299112b17c7b827.png)
+
+```text
+TIMI, [2026.12.21 12:53]
+[ Foto ]
+
+TIMI, [2026.12.21 12:53]
+[ Foto ]
+
+TIMI, [2026.12.21 12:53]
+[ Foto ]
+
+TIMI, [2026.12.21 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:53]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+Nini, [2026.12.21 13:04]
+sim
+
+João silva, [2026.12.21 13:13]
+boa tarde
+
+TIMI, [2026.12.21 13:25]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:25]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Andreia, [2026.12.21 13:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6af7293e2881b5c19eaaf13140b7e048ce94a5a1c7c319c47177b4fc2becce26.png)
+[Contexto 2](../../assets/originals/2cfab67e18911e3be3a1978f53508470bbe3da38febbf3a1e641ef7f4c9dc949.png)
+[Contexto 3](../../assets/originals/8f46236d83b83045bf3f21c6c4572c639978971045b9ec6ce966f58ad83fef7a.png)
+[Contexto 4](../../assets/originals/2e125e1b921c988dee2cf1e1668a9fb8d3b319d4cb716150705203b95506784f.png)
+[Contexto 5](../../assets/originals/5c1eb9b2e1c40c731bb958c485c44ef9bad324aeb2d246a1596e779838973ce0.png)
+[Contexto 6](../../assets/originals/a98e2f7522356af14aa3a64c0541743b6ed63c146f1a30910cacb2a309ee5fe4.png)
+[Contexto 7](../../assets/originals/8d6674cb6c7fec1df5c21de2fc4953189090c0d41c89c85389b1b72614892d90.png)
+[Contexto 8](../../assets/originals/0958495616c5a7cd1505629ee3129b6154775b347ace49153299112b17c7b827.png)
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/66f8bdc6bbd164de2f3e683c09bcc7c0b9280981808d0a8519e192bfc9eb17d4.png)
+
+```text
+Tiago, [2026.12.21 12:46]
+[ Foto ]
+
+TIMI, [2026.12.21 12:47]
+[ Foto ]
+
+TIMI, [2026.12.21 12:47]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+TIMI, [2026.12.21 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:53]
+[ Foto ]
+
+TIMI, [2026.12.21 12:53]
+[ Foto ]
+
+TIMI, [2026.12.21 12:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4d1ecde6ce65ff50ad0e4a0e7daf033bcc1349eb9fc214c812c9315e4ed25d5e.png)
+[Contexto 2](../../assets/originals/d9362d32d0256cd530adab7197efd415cdbdc3ee081087855b397571dca072de.png)
+[Contexto 3](../../assets/originals/0e491b087f3b06d5fef7b77e6276e6b53288b023071130d20563fee44d86e533.png)
+[Contexto 4](../../assets/originals/da3bec4ad95f4ae70111236d2763a00d9ee01e9e14178532d805cc532ee225cc.png)
+[Contexto 5](../../assets/originals/98533d3d9329e765612fbcb8869838a5e8dea00d110f20df660b8122564064d2.png)
+[Contexto 6](../../assets/originals/53c459ec53e19d2688efe688f9a61475aebae43d8ccd1cb88f421bb08e261b70.png)
+[Contexto 7](../../assets/originals/dea9c71773cab64494813f872e74d88481bcf4750b35d03b57d2015f8b9afa50.png)
+[Contexto 8](../../assets/originals/66f8bdc6bbd164de2f3e683c09bcc7c0b9280981808d0a8519e192bfc9eb17d4.png)
+
