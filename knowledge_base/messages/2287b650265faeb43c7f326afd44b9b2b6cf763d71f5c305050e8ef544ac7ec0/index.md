@@ -1063,3 +1063,270 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9a132b0f04601f94428bcbe8f5f1d3e1f32398adc6ab6ec527bf072ed37fbb82.png)
 [Contexto 8](../../assets/originals/7d23c9d9495e460ee866d4afcb7e5abcbe38adc9ebbef5c0637212d79d9e6dcc.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/917b15371d03213b1eb983c93d2a1c5cb7906a7b902d0f429e9dff11e2b8be46.png)
+
+```text
+Dália Da Silva, [2026.12.21 21:46]
+0,98 obrigada Theodore
+
+Eva Horta, [2026.12.21 21:46]
+[ Foto ]
+
+Maria, [2026.12.21 21:46]
+obrigada pela reunião
+
+jociel soares, [2026.12.21 21:46]
+obrigado, Theodore  pela reunião..
+
+carla, [2026.12.21 21:46]
+[ Foto ]
+
+olga pitel, [2026.12.21 21:46]
+Obrigada Theodore
+
+Alexandre, [2026.12.21 21:46]
+Obrigada
+
+Tiago, [2026.12.21 21:46]
+[ Foto ]
+
+Andrea Bispo, [2026.12.21 21:46]
+Olá TIMI,  boa noite. 
+0,52 .
+Obrigado. 🙏
+
+Costa, [2026.12.21 21:46]
+Obrigado pela reunião Theodore
+
+MLAurich, [2026.12.21 21:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/893da37e5087d699190d6289505c4c14066c687752ea5925040af56bd2d807ba.png)
+[Contexto 2](../../assets/originals/cd696431690ee6d72a31a43327fb0c4bb5a7062a6fdfcceccf0ffd4d21ace492.png)
+[Contexto 3](../../assets/originals/f80cb0e96ff7f6897a23d3323da67f0111090cd61c8350c2393a0204c6da1867.png)
+[Contexto 4](../../assets/originals/bb058f82caf600da3f6c43d2094b3c0389a492c23f6dc6ec95795e691c8b2b58.png)
+[Contexto 5](../../assets/originals/7ced2c0ca0597160e3ae98c5661f735cbeae3a2b2177d86c5d3167ea57b3b080.png)
+[Contexto 6](../../assets/originals/f3838f28b79f5f720249365a7d5318ea54b18b8a918fc9ad33fea90a46c2b202.png)
+[Contexto 7](../../assets/originals/110f7925307cc1889f3aff940da79b231145af801e348969b5a26ed3e8970111.png)
+[Contexto 8](../../assets/originals/917b15371d03213b1eb983c93d2a1c5cb7906a7b902d0f429e9dff11e2b8be46.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/a4fe61333c9fd3ddebe94267e80ef7616dfcb15ecd7be289449a724cd4ee6181.png)
+
+```text
+Olga, [2026.12.21 21:46]
+Obrigada pela reunião
+
+Maria Esteves, [2026.12.21 21:46]
+0,12
+
+Filipe, [2026.12.21 21:46]
+obrigada pela reunião
+
+Suely Domingues, [2026.12.21 21:46]
+Obrigado Theodore
+
+Reginaldo, [2026.12.21 21:46]
+Obrigado
+
+Lucas, [2026.12.21 21:46]
+bom.noite parceiros
+
+Lopes, [2026.12.21 21:46]
+0.02
+
+Alejandra, [2026.12.21 21:46]
+[ Foto ]
+
+Ana Dantas, [2026.12.21 21:46]
+0.78
+
+Elisângela Gonçalves, [2026.12.21 21:46]
+esgotou
+
+Liliana, [2026.12.21 21:46]
+obrigada Theodore 🙏🏻
+
+Rosa, [2026.12.21 21:46]
+obrigada pela reunião Theodore e pelos bônus.
+Juntos somos mais fortes e vamos conseguir chegar ao topo.
+
+Wesley, [2026.12.21 21:46]
+obrigado Theodore
+
+Faria, [2026.12.21 21:46]
+0.13 obrigado
+
+maria, [2026.12.21 21:46]
+0.39 obrigada Theodore
+
+SERGIOSILVA, [2026.12.21 21:46]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.21 21:46]
+Obrigado pela reunião
+
+YARA VARELA, [2026.12.21 21:46]
+Obrigada pela reunião
+
+Rosamila, [2026.12.21 21:46]
+obrigada chefe
+
+Marco, [2026.12.21 21:46]
+obrigado Theodore
+
+Osvaldo Silva Neto, [2026.12.21 21:46]
+esgotado
+
+amandaruana, [2026.12.21 21:46]
+Obrigada Theodoro pela reunião
+
+Adaisa, [2026.12.21 21:46]
+e obrigado pela reunião de hoje
+
+Iwurgue, [2026.12.21 21:46]
+obrigado
+
+Neves, [2026.12.21 21:46]
+Obrigada pela reunião !
+
+Ana Dantas, [2026.12.21 21:46]
+obrigada
+
+Manoel, [2026.12.21 21:46]
+ótima noite para todos
+
+carla, [2026.12.21 21:46]
+0.03
+
+Dália Da Silva, [2026.12.21 21:46]
+0,98 obrigada Theodore
+
+Eva Horta, [2026.12.21 21:46]
+[ Foto ]
+
+Maria, [2026.12.21 21:46]
+obrigada pela reunião
+
+jociel soares, [2026.12.21 21:46]
+obrigado, Theodore  pela reunião..
+
+carla, [2026.12.21 21:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/917b15371d03213b1eb983c93d2a1c5cb7906a7b902d0f429e9dff11e2b8be46.png)
+[Contexto 2](../../assets/originals/604b358a7e552665134fab340d187657b4f9e503e20e5181ef7399e648e0e456.png)
+[Contexto 3](../../assets/originals/27ab52ed332d7e60707b6c51e17f3ef06d2ca35cf36b5367964e26f3c03276f7.png)
+[Contexto 4](../../assets/originals/de7a9b1a1c1ac53bbec8d28dee3f13825e3e3f8a31f5ed0e8215cf3ea53470d5.png)
+[Contexto 5](../../assets/originals/64e44017a0224f4f120c0e3d545165892635863c43d988cce65ea96d4a7cbfff.png)
+[Contexto 6](../../assets/originals/c729b4120c4b893bdfcdc9f0d4b09dce65f15418460d3d84379068659f9ef7d3.png)
+[Contexto 7](../../assets/originals/445b17e9f9fbe2d1f4b7c22a4545acd1a99b2e5f1ed984dfb30448099c1b5690.png)
+[Contexto 8](../../assets/originals/a4fe61333c9fd3ddebe94267e80ef7616dfcb15ecd7be289449a724cd4ee6181.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/0cebdb85dd57e5ebaca945c627c5e6eefe7896bd9db9f2c9d556f1f46a38b027.png)
+
+```text
+Alexandra Salvador, [2026.12.21 21:45]
+Obrigado Theodore 0,48
+
+jociel soares, [2026.12.21 21:45]
+0,84
+
+Ferr.:, [2026.12.21 21:45]
+[ Foto ]
+
+iara isidro, [2026.12.21 21:45]
+obrigado
+
+Muniz, [2026.12.21 21:45]
+esgotado
+
+Mariana, [2026.12.21 21:45]
+obrigada pela reunião
+
+OC, [2026.12.21 21:45]
+0.9
+
+Filipe, [2026.12.21 21:46]
+esgotou
+
+Tuany, [2026.12.21 21:46]
+0.25
+
+Muniz, [2026.12.21 21:46]
+em 1 minuto
+
+Adalberto, [2026.12.21 21:46]
+0,25
+
+Cristiana Calixto, [2026.12.21 21:46]
+obrigado theodoro
+
+Said Ali, [2026.12.21 21:46]
+[ Foto ]
+
+laudylene, [2026.12.21 21:46]
+0.07
+
+Célia, [2026.12.21 21:46]
+374040
+
+Ketiene, [2026.12.21 21:46]
+0.76
+
+Elly, [2026.12.21 21:46]
+o.79
+
+MORETTO, [2026.12.21 21:46]
+Valeu Theodore pela reunião epelo código
+
+Agnalda, [2026.12.21 21:46]
+obrigada 🤷🏾
+
+Marlon BRASIL, [2026.12.21 21:46]
+Obrigado Theodore pela reunião e pelo código
+
+Olga, [2026.12.21 21:46]
+Obrigada pela reunião
+
+Maria Esteves, [2026.12.21 21:46]
+0,12
+
+Filipe, [2026.12.21 21:46]
+obrigada pela reunião
+
+Suely Domingues, [2026.12.21 21:46]
+Obrigado Theodore
+
+Reginaldo, [2026.12.21 21:46]
+Obrigado
+
+Lucas, [2026.12.21 21:46]
+bom.noite parceiros
+
+Lopes, [2026.12.21 21:46]
+0.02
+
+Alejandra, [2026.12.21 21:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4fe61333c9fd3ddebe94267e80ef7616dfcb15ecd7be289449a724cd4ee6181.png)
+[Contexto 2](../../assets/originals/aec22a5db207ada2729d85297995ea81d32331b715292d5383866f691bb4028c.png)
+[Contexto 3](../../assets/originals/578bedbd5c3cee6d039d70ae3d5bf81a7f8698b4b61da16380e132a7ddaeb538.png)
+[Contexto 4](../../assets/originals/f1aebd399d489f4343f0922aca3ed4edbf158a3c83b7f3aa72c0f39ad1c6c41b.png)
+[Contexto 5](../../assets/originals/fa1fb5cc2d398633889eb60dcd0da41bdfc0201df0aa531fb5ad33170aa3411c.png)
+[Contexto 6](../../assets/originals/8148ed1d4181b4165d300a30d722c26943a304579b86297e465142fc712966dd.png)
+[Contexto 7](../../assets/originals/26343f82e6bf9c79fed8fadf638ebea39f99867c96b0c30052855e9f277493e8.png)
+[Contexto 8](../../assets/originals/0cebdb85dd57e5ebaca945c627c5e6eefe7896bd9db9f2c9d556f1f46a38b027.png)
+
