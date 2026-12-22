@@ -10028,3 +10028,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e5bb4575ab43f85d172f3656398693c18edaf2fe6b7a2a4a1f81dc760945bd19.png)
 [Contexto 8](../../assets/originals/a68f581c0cbeeb395d69f79db81935c79c463a5cd1afbf2d6eea60fe72287166.png)
 
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/724f793c5d8c17ee82655ddb4ba765f5a773490f7b48694de08de0145a37971a.png)
+
+```text
+Charlotte, [2026.12.21 19:23]
+[ Foto ]
+
+marie pierre, [2026.12.21 19:23]
+Bonsoir
+
+Charlotte, [2026.12.21 19:24]
+[ Foto ]
+
+Maria Fernandes, [2026.12.21 19:24]
+[ Foto ]
+
+Camala Té, [2026.12.21 19:24]
+[ Foto ]
+
+Camala Té, [2026.12.21 19:24]
+[ Foto ]
+
+Rodrigues, [2026.12.21 19:24]
+Boa tarde
+
+Mónica Pinheiro, [2026.12.21 19:24]
+boa noiteeeeee
+
+Eduardo, [2026.12.21 19:25]
+boa tarde a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a68f581c0cbeeb395d69f79db81935c79c463a5cd1afbf2d6eea60fe72287166.png)
+[Contexto 2](../../assets/originals/9eeea68c5a58309697460516212220fd2eedf3ebe291733a6cf43c8b69142559.png)
+[Contexto 3](../../assets/originals/d4a919fad83d29d1940385adbccc2032fcd0139bd7da0b69d4880e2bf30e11d9.png)
+[Contexto 4](../../assets/originals/e1288fee50994515eb71ad3f7a09e2d117dc9ef8338f8f38b234e7c05e9d5d55.png)
+[Contexto 5](../../assets/originals/c3349b5a55b464dec04a49d135baeff0e5b72c78c9a365d35828a99a7626bb58.png)
+[Contexto 6](../../assets/originals/b54e819c710c1e7c072216177efa1333b72373cbff9f963fbc77fc34a328d217.png)
+[Contexto 7](../../assets/originals/ef37adbc887606cc4a0217f85f6738dfcccfeb345578455e290c983024b8a865.png)
+[Contexto 8](../../assets/originals/724f793c5d8c17ee82655ddb4ba765f5a773490f7b48694de08de0145a37971a.png)
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/805acb2a59c12d65da8ed0d17d90ebd225938491eb02cb9d710affd6fc7fe8e7.png)
+
+```text
+TIMI--NO.08, [2026.12.21 19:11]
+Bem-vindos todas as noites às 19:30 para se juntarem a nós e explorarmos mais conteúdos fantásticos sobre a TIMI! Na minha live, não só podes aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da live: 21 de dezembro de 2026 (segunda-feira), 19:30 - 20:30
+
+Link da live: https://www.youtube.com/live/vebNPWWjRbM?is=EybaxiFGAprhBQmW
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Ângelo, [2026.12.21 19:21]
+O código da noite já foi divulgado não percam
+
+Charles Viana, [2026.12.21 19:22]
+[ Foto ]
+
+jarizete, [2026.12.21 19:22]
+Qual é o requisito para ser o melhor agente do ano?
+
+janete, [2026.12.21 19:23]
+boa tarde a todos do grupo
+
+Charlotte, [2026.12.21 19:23]
+[ Foto ]
+
+marie pierre, [2026.12.21 19:23]
+Bonsoir
+
+Charlotte, [2026.12.21 19:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/724f793c5d8c17ee82655ddb4ba765f5a773490f7b48694de08de0145a37971a.png)
+[Contexto 2](../../assets/originals/cbb7389e613e2eff64b2e154d2d7cbff50be95d1bdfb874c3bb158807cb72d74.png)
+[Contexto 3](../../assets/originals/c2c90f07a2e81b4dca5cb14ceb6fcf6c64c5a0475db569ef07b38f7d56c615f9.png)
+[Contexto 4](../../assets/originals/3ff480a80f9312806dca2ae79af424033ba2bbac8d3ca736536136a9a965f286.png)
+[Contexto 5](../../assets/originals/abe7d313a75f6c621cb4a54713bb4db3c2532d6aa03c34e4643596a1b106bc95.png)
+[Contexto 6](../../assets/originals/1a3b8b05d4d330c26adf9454a0a99b501a3b8fb81def4cf1ccf9d03f693c773a.png)
+[Contexto 7](../../assets/originals/49039be617410e674f31b025780b4c93285c8643362c9df790131ec850e1756a.png)
+[Contexto 8](../../assets/originals/805acb2a59c12d65da8ed0d17d90ebd225938491eb02cb9d710affd6fc7fe8e7.png)
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/c1bf552f656a623cdef394c4bb02e339ac4145131e6a4aa56c69cc3ef644ec36.png)
+
+```text
+TIMI--NO.08, [2026.12.21 19:07]
+Referenciador: se reunir as condições, pode obter 10% de comissão de recomendação.
+
+TIMI--NO.08, [2026.12.21 19:08]
+Relativamente à comissão de recomendação, é necessário esclarecer especialmente que, mesmo que o mesmo parceiro compre várias vezes, o referenciador pode obter a comissão correspondente de acordo com as regras da campanha, não se limitando apenas à primeira compra.
+
+TIMI--NO.08, [2026.12.21 19:08]
+Além disso, esta campanha da TIMI Mall destina-se apenas aos parceiros TIMI elegíveis; as pessoas que ainda não aderiram à TIMI não têm, por enquanto, qualificação para comprar.
+
+TIMI--NO.08, [2026.12.21 19:09]
+Prazo final da campanha: 22 de dezembro, às 23:59.
+
+TIMI--NO.08, [2026.12.21 19:09]
+Espero que os parceiros elegíveis aproveitem esta oportunidade e, após compreenderem plenamente as regras da campanha, conquistem um rendimento adicional para si e para os membros da equipa.
+
+TIMI--NO.08, [2026.12.21 19:10]
+Se tiverem alguma dúvida ou algo que não esteja claro, podem consultar ativamente o gestor para conhecer as regras concretas.
+
+TIMI--NO.08, [2026.12.21 19:10]
+Nesta época festiva cheia de amor e calor, que todos partilhem a felicidade com a família e recebam o novo ano com boas expectativas! 🎄🎁 ❤️
+
+TIMI--NO.08, [2026.12.21 19:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 19:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 19:11]
+Bem-vindos todas as noites às 19:30 para se juntarem a nós e explorarmos mais conteúdos fantásticos sobre a TIMI! Na minha live, não só podes aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da live: 21 de dezembro de 2026 (segunda-feira), 19:30 - 20:30
+
+Link da live: https://www.youtube.com/live/vebNPWWjRbM?is=EybaxiFGAprhBQmW
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Ângelo, [2026.12.21 19:21]
+O código da noite já foi divulgado não percam
+
+Charles Viana, [2026.12.21 19:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8864e3be44d05247a191842f4e4a2d986715dbff536080073e4c3770061b869c.png)
+[Contexto 2](../../assets/originals/aa2308e532e6900003cb43c6ca996883330a6ff3b506deb23cd44f5c1469fcd2.png)
+[Contexto 3](../../assets/originals/76441d64f00254874e8053610b357e74318de9c3a981efde88deb86b16315394.png)
+[Contexto 4](../../assets/originals/6c07de084d9509d7652ced9a4a56bdc7f2686f656e8277af678978c59ea9637c.png)
+[Contexto 5](../../assets/originals/625c20363b727b7cbf9305486915598681bdcd92bf86c7fafc087caf23fb2f4d.png)
+[Contexto 6](../../assets/originals/9834ee36f89aaf9063dcfcb1050823c37db29f96a44922937d9cfc63a3fb4543.png)
+[Contexto 7](../../assets/originals/92ce529d46bb416fd6d9819c730778cbbc30322f61115f10f0432627c0e3d7f8.png)
+[Contexto 8](../../assets/originals/c1bf552f656a623cdef394c4bb02e339ac4145131e6a4aa56c69cc3ef644ec36.png)
+
