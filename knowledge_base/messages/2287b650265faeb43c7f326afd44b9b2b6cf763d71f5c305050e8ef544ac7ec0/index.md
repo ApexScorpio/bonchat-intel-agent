@@ -6613,3 +6613,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/86d89b25bf96f09a09fcdbe3780c1abacd6623b234860834e561dcd187993c8f.png)
 [Contexto 8](../../assets/originals/26b533510c0a832f8e496eb508c3d2cc1644e5c94ed31b95fb5cbf10e3e21141.png)
 
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/01c6081e751c431c265fe813db2c5e45115df4e73a4badd1b38de4cf0e2c2ba0.png)
+
+```text
+Sílvia Diogo, [2026.12.21 11:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.21 11:14]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Isis Sobral, [2026.12.21 11:14]
+[ Foto ]
+
+Isis Sobral, [2026.12.21 11:14]
+😀
+
+Emanuel Q, [2026.12.21 11:17]
+Bom dia familia TIMI
+
+Bruna Marques, [2026.12.21 11:20]
+O código
+
+Fernando, [2026.12.21 11:21]
+om dia, Família Timi, boa semana para todos. sucesso.
+
+ana martins, [2026.12.21 11:21]
+573444 código da manhã
+
+Fernando, [2026.12.21 11:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/26b533510c0a832f8e496eb508c3d2cc1644e5c94ed31b95fb5cbf10e3e21141.png)
+[Contexto 2](../../assets/originals/2c917dde38ff2e29d606104ecdf8df07e48179b9af37e0c26d5d6094359a7cb1.png)
+[Contexto 3](../../assets/originals/2d7f360f118b5803feafc0969f163ec7872465bbd1ba196fe2e43b64314dec3f.png)
+[Contexto 4](../../assets/originals/06adfa2e203a731192b642e3db26590f1eb7bd528ee3fffae5239908ca92f2d8.png)
+[Contexto 5](../../assets/originals/a11d9900ebb0bec3f47c53cbfa926877cd61d281dc1545a154c77a4c60e7a822.png)
+[Contexto 6](../../assets/originals/07cf0b621c0bd6e254eb20b6db458686ba88f3f35b1d3569bd50d2641daad2e7.png)
+[Contexto 7](../../assets/originals/ca5a22d69bb18194e8a68dfb6cb7e09bbcd474e6506b9300aca12f9202f8c085.png)
+[Contexto 8](../../assets/originals/606310fc91b5c5a9be7f734a094d3a32b23d98af308f18e03dfa1a1573e32b3a.png)
+[Contexto 9](../../assets/originals/01c6081e751c431c265fe813db2c5e45115df4e73a4badd1b38de4cf0e2c2ba0.png)
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/f355c5f8eba7aa594f9d5fe12ca7c7353380800508fba6fe747794eeca360974.png)
+
+```text
+Denis Cabral, [2026.12.21 11:13]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:13]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.21 11:13]
+Quanto às despesas resultantes da organização do jantar, a TIMI procederá ao reembolso total de acordo com o plano previamente aprovado e confirmado.
+
+Denis Cabral, [2026.12.21 11:13]
+Antes de organizarem a atividade, solicitam, por favor, ao vosso gestor que apresentem antecipadamente o pedido, indicando a hora, o local, o número de participantes e as despesas previstas, para que o gestor vos possa ajudar a planear a atividade, a preparar o orçamento e a coordenar a organização.
+
+Denis Cabral, [2026.12.21 11:13]
+Que o Natal seja não só um momento de reunião e bênção, mas também uma oportunidade para fortalecer laços, partilhar crescimento e perspetivar o futuro!
+
+Denis Cabral, [2026.12.21 11:13]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.21 11:14]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.21 11:14]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01c6081e751c431c265fe813db2c5e45115df4e73a4badd1b38de4cf0e2c2ba0.png)
+[Contexto 2](../../assets/originals/0ed1f38b137565228fb9b4d0f102449c5e178e09561ccfd20cb16fa71847e14b.png)
+[Contexto 3](../../assets/originals/7093f91792519c6ffe7f5195a6f5ae45e04eac424cebfaa6b24f3ff9a1e12363.png)
+[Contexto 4](../../assets/originals/b24cf6349a16c5adaca7ae913b7a5ef77ccd88dbd8f2af4a041053925e8424e5.png)
+[Contexto 5](../../assets/originals/54f12963e758c72cbc36be2d3af18815178883ae12b81a35742ebb80eae7c7b4.png)
+[Contexto 6](../../assets/originals/ecc0b77e3e29150cc0443a6428008ecfed3ec52538afeb302ecf023cb7e1b681.png)
+[Contexto 7](../../assets/originals/7efe52b2819ef336b6a64bce48f88a603214f14a6c76725dcc5f980ae8f620aa.png)
+[Contexto 8](../../assets/originals/f355c5f8eba7aa594f9d5fe12ca7c7353380800508fba6fe747794eeca360974.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/c52f9dbc60d699fa8a35244908161904114788c0a7b4f25df8adceddd49d8fe9.png)
+
+```text
+Denis Cabral, [2026.12.21 11:13]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:13]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:13]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:13]
+Com a aproximação do Natal, podem também convidar os vossos familiares, amigos e até colegas de trabalho para organizar em conjunto um jantar caloroso e agradável. 🎄
+
+Denis Cabral, [2026.12.21 11:13]
+Enquanto desfrutam da comida e celebram a festa, podem partilhar as experiências, o crescimento e as mudanças do ano que passou, trocar as conquistas de cada um e falar sobre as expectativas e os planos para o novo ano.
+
+Denis Cabral, [2026.12.21 11:13]
+Se os amigos estiverem interessados na TIMI, podem também aproveitar a oportunidade para partilhar as vossas experiências reais, apresentar objetivamente as informações relevantes e respeitar as ideias e escolhas de cada pessoa.
+
+Denis Cabral, [2026.12.21 11:13]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:13]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.21 11:13]
+Quanto às despesas resultantes da organização do jantar, a TIMI procederá ao reembolso total de acordo com o plano previamente aprovado e confirmado.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b29af2f35eb392bf11565318ed98979b51a83547b4f418123e1dc9b1f9bd260.png)
+[Contexto 2](../../assets/originals/49da280bcf18f22100263f87bd52f7af5c026cab8c0e9d37f8f73d5147984605.png)
+[Contexto 3](../../assets/originals/cbc412a667a8efdd7e66aee8622682767a47fa1e8016898b63c8d7a136b85568.png)
+[Contexto 4](../../assets/originals/ed75a39cfdafcce05311ca2070cb56b3c6fcb3aa9543fcd0fa72ed9c44ff381e.png)
+[Contexto 5](../../assets/originals/36bff0bda0ca00f4cb167a66a3043bfc883550c346833e47b3d5b13c1d5a4b22.png)
+[Contexto 6](../../assets/originals/8c1ae174993846452eb0c35dcf5fe4abc0d8524a706a4309124c0241d1ef2659.png)
+[Contexto 7](../../assets/originals/b55e3d35c55341afacc25a399bda0487fac07c27399fe1aad0cda85084b0abf7.png)
+[Contexto 8](../../assets/originals/c52f9dbc60d699fa8a35244908161904114788c0a7b4f25df8adceddd49d8fe9.png)
+
