@@ -1988,3 +1988,216 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f822095702b6b21952fda79b008ee7daaac2e8f6e0b3ab891aa949113b5b8767.png)
 [Contexto 8](../../assets/originals/19889b238d22f8966f6be0d5646d0c5c211f1f01f0f02ae93268eb1daac1dc84.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/45281a64c79fe6f4bfc42200b5d5a84cdc2c83ac3d9db52ee4f4cf18ffff1a6f.png)
+
+```text
+Ângelo, [2026.12.21 12:01]
+[ Foto ]
+
+Paula Costa, [2026.12.21 12:01]
+Não estou a conseguir comprar o pacote 100 USDc?
+
+Paula Costa, [2026.12.21 12:02]
+Porque será?
+
+Moji, [2026.12.21 12:02]
+[ Foto ]
+
+Manela, [2026.12.21 12:02]
+Bom dia, eu também não.
+
+TIMI Mall — Administrador, [2026.12.21 12:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 12:02]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 19.76 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.21 12:03]
+Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Fabio Alexandre, [2026.12.21 12:03]
+como ja foram ocupadas?
+era 12 em ponto e estavam todas
+
+@DiRakel, [2026.12.21 12:03]
+😊
+
+Fabio Alexandre, [2026.12.21 12:03]
+e dizia que nao dava para comprar
+
+Paula Costa, [2026.12.21 12:04]
+O mesmo aconteceu comigo
+
+marina, [2026.12.21 12:04]
+Bom dia
+
+Fátima Pires, [2026.12.21 12:04]
+[ Foto ]
+
+Paula Costa, [2026.12.21 12:04]
+Estava ainda a barra por encher e não deixa comprar
+
+Mena, [2026.12.21 12:04]
+aconteceu igual comigo ainda ontem e hoje
+
+TIMI Mall — Administrador, [2026.12.21 12:04]
+Atenção, todos: se nunca compraram um produto de 100 USDT, podem agora contactar o vosso gestor; ele ajudar-vos-á a solicitar uma vaga de compra.
+
+Ao investir 100 USDT, ao fim de 3 dias podem levantar o capital de 100 USDT + 25 USDT de rendimento, num total de 125 USDT.
+
+Se forem agentes recém-promovidos e gastarem 100 USDT, ao fim de 3 dias receberão o capital de 100 USDT + 45 USDT de rendimento.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/19889b238d22f8966f6be0d5646d0c5c211f1f01f0f02ae93268eb1daac1dc84.png)
+[Contexto 2](../../assets/originals/1d1adf4ad3c36cdcf303ce6fe0f37a58deee287fc1b7b4b2def80e8de781fada.png)
+[Contexto 3](../../assets/originals/ee4a698e7a942cd6eb899e32ab9d8ab8033ab4c53bbd38a4f1628fecd13b2298.png)
+[Contexto 4](../../assets/originals/1a2343501aaa80960910f030aad3cea475dd705aeae483ac6c7a52bf4f81c576.png)
+[Contexto 5](../../assets/originals/60a3c7b4aecacac529681a3a5e13fdcce39e0a7c1405c37dcf7cd64b9606f829.png)
+[Contexto 6](../../assets/originals/c3e7911af5928eb78da7e91cac2d5c55604e156fcae3b723ade354f994595d58.png)
+[Contexto 7](../../assets/originals/71aac42f4ab242dbedaa83126b62d1c4622256e6a03ac6023f54ada71a4f4de2.png)
+[Contexto 8](../../assets/originals/45281a64c79fe6f4bfc42200b5d5a84cdc2c83ac3d9db52ee4f4cf18ffff1a6f.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/e92a1a1b5ece9929fa331011d44f1d8aa9f81385904e03b417dcc117a5817f19.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 11:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 11:52]
+Todos os dias há apenas 400 vagas:
+ao meio-dia, às 12h00, abrem 200 vagas; quando forem preenchidas, a ronda termina;
+à noite, às 20h00, abrem 200 vagas; quando forem preenchidas, a ronda termina.
+
+Além disso, todos devem ter em atenção que amanhã é o último dia desta campanha do pacote de boas-vindas para novos membros. Aproveitem a oportunidade esta tarde.
+
+João, [2026.12.21 11:54]
+certo
+
+Avelina Cobn8, [2026.12.21 11:55]
+okei
+
+TIMI Mall — Administrador, [2026.12.21 11:56]
+🚀🚀🚀 Atenção, parceiros: faltam 5 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+Quaresma Vaz, [2026.12.21 11:57]
+Alexey responde no privado
+
+carvalho, [2026.12.21 11:59]
+Bom dia
+
+TIMI Mall — Administrador, [2026.12.21 11:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+Ângelo, [2026.12.21 12:01]
+[ Foto ]
+
+Paula Costa, [2026.12.21 12:01]
+Não estou a conseguir comprar o pacote 100 USDc?
+
+Paula Costa, [2026.12.21 12:02]
+Porque será?
+
+Moji, [2026.12.21 12:02]
+[ Foto ]
+
+Manela, [2026.12.21 12:02]
+Bom dia, eu também não.
+
+TIMI Mall — Administrador, [2026.12.21 12:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45281a64c79fe6f4bfc42200b5d5a84cdc2c83ac3d9db52ee4f4cf18ffff1a6f.png)
+[Contexto 2](../../assets/originals/eea614e9806aa5845761029ac1e0bf989fdbe6efb2641a11f96bb0060e6730e7.png)
+[Contexto 3](../../assets/originals/f27bba385e4985467d874044f7f7b8da1d72e5f6a5ae45fde88966732fff6d95.png)
+[Contexto 4](../../assets/originals/8622b9feafc4fa80372c888ab918e206e21969dc4b5eb41f0fb7c6e3b15b10ea.png)
+[Contexto 5](../../assets/originals/f2e480c5e687188a54e5fbf896008bc0933c6733f42dd6ff95a91d17c8c80890.png)
+[Contexto 6](../../assets/originals/1a78d547f39faa54ef71a1778c2d3eff1e24c6805975c849d46ada5251a72a04.png)
+[Contexto 7](../../assets/originals/0a980d143a27aa31da86d4514f16418d06c90f64a705a6c6eb908e26541e21c2.png)
+[Contexto 8](../../assets/originals/e92a1a1b5ece9929fa331011d44f1d8aa9f81385904e03b417dcc117a5817f19.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/9586d239eb0b7f190c59572bbf6e96a857bdaddbe8af7f34dee99421b99095b1.png)
+
+```text
+Elisabete Teixeira, [2026.12.21 11:40]
+@TIMI Mall — Administrador  acabou o carregamento. Obrigada
+
+Como posso adicionar a MALL ALICE, para futura assistência
+
+Fernanda, [2026.12.21 11:40]
+[ Foto ]
+
+Infante, [2026.12.21 11:41]
+É só nesse horário ou podem comprar a qualquer hora?
+
+Victor De Avila, [2026.12.21 11:41]
+[ Foto ]
+
+MiGo, [2026.12.21 11:44]
+[ Foto ]
+
+Susana, [2026.12.21 11:45]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Ângelo, [2026.12.21 11:46]
+Podes contactar o teu gestor ou o assistente do MALL
+
+TIMI Mall — Administrador, [2026.12.21 11:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 11:52]
+Todos os dias há apenas 400 vagas:
+ao meio-dia, às 12h00, abrem 200 vagas; quando forem preenchidas, a ronda termina;
+à noite, às 20h00, abrem 200 vagas; quando forem preenchidas, a ronda termina.
+
+Além disso, todos devem ter em atenção que amanhã é o último dia desta campanha do pacote de boas-vindas para novos membros. Aproveitem a oportunidade esta tarde.
+
+João, [2026.12.21 11:54]
+certo
+
+Avelina Cobn8, [2026.12.21 11:55]
+okei
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d85b187c26d7021308f6803236dafd439f069d053c735c623c7c4e8655ac1d71.png)
+[Contexto 2](../../assets/originals/26476b97443fe9be6bcf66a20d2771f22dcd295f85d23de79ca79f1fc5d18562.png)
+[Contexto 3](../../assets/originals/146631c346b0dbf854fcff4b9cd93b162f8085becd17d8014ff2222680270eee.png)
+[Contexto 4](../../assets/originals/3a2623579c59324b8b545cc3c693e41f6e9ecb84e765c39569e10e787a52e7f8.png)
+[Contexto 5](../../assets/originals/dabce310528316279730726c2977b3f1a8fa90a0fa88f95193debd291007e9a7.png)
+[Contexto 6](../../assets/originals/d5efbef284f6a1fa55c9fec2c524e31d0255b3faae55161edefef0296300b9ee.png)
+[Contexto 7](../../assets/originals/282468bd207de63de0a0a27ce26d6073f45c299569d6be76dfc7c57587911ae7.png)
+[Contexto 8](../../assets/originals/9586d239eb0b7f190c59572bbf6e96a857bdaddbe8af7f34dee99421b99095b1.png)
+
