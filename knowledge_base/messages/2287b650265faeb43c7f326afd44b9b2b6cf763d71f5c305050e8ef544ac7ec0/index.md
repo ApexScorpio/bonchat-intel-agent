@@ -3664,3 +3664,184 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/804a64013c78e76e28623af7a36ae1fabd5895c4762aa2850619e9697130579c.png)
 [Contexto 8](../../assets/originals/51a52f6bbeef86fc2c81d658c81ba09e930152eae2659845556e94908f3a20b6.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/961fef0818812e18e11a5bccfd32beb075aa1d992d4d003e69f3d6863fe05dcf.png)
+
+```text
+Nini, [2026.12.21 20:32]
+teodore melhor gestor do ano
+
+Valentim, [2026.12.21 20:33]
+sempre a subir
+
+Rui Santos, [2026.12.21 20:35]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 20:35]
+[ Foto ]
+
+Rui Santos, [2026.12.21 20:35]
+Esta semana a minha equipa promoveu 26 agentes a nivel junior, 1, 2, 3 , 4 e 1 a nivel 5
+
+recebi também o salário de Agente 5
+
+claudio, [2026.12.21 20:35]
+boas
+
+Nataliya Voroshylova, [2026.12.21 20:35]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 20:38]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.21 20:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51a52f6bbeef86fc2c81d658c81ba09e930152eae2659845556e94908f3a20b6.png)
+[Contexto 2](../../assets/originals/3c8e2c57557c78abeacb62a65718a4f3fc7cd3ed57fb25e5a611755b8bf8cfda.png)
+[Contexto 3](../../assets/originals/43b93333d03e20b725a6e9ccc5895cbd7520031bd3d5f414a8c83e5f0a7c1831.png)
+[Contexto 4](../../assets/originals/fe538474d5c41219ef5e56ada3c8aac75a740c91c1ad84e1a3b24ae50e93dd36.png)
+[Contexto 5](../../assets/originals/5c68f81e8505707eabce877da5f69999a72e925e31e0c679681082415b5247df.png)
+[Contexto 6](../../assets/originals/118ae6d862f82a231814b254911b6b035132edc4481d0c8ce60c77d7e12f5b4f.png)
+[Contexto 7](../../assets/originals/acb2555236092b275cc0841c851aae68ec8a8bd958b786f62e4fb6db0c2c5e8e.png)
+[Contexto 8](../../assets/originals/961fef0818812e18e11a5bccfd32beb075aa1d992d4d003e69f3d6863fe05dcf.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/0a961dd8c3374ec917cff0b44ab240e2a166d858799a58e333acb07225ca505e.png)
+
+```text
+Sílvia Diogo, [2026.12.21 20:22]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.21 20:22]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Rodrigo Carvalho, [2026.12.21 20:23]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.21 20:23]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.21 20:23]
+[ Foto ]
+
+Cunha, [2026.12.21 20:24]
+Só aproveitar a oportunidade 😃😃😃
+
+lucio, [2026.12.21 20:27]
+bons incentivos
+
+bicicleta, [2026.12.21 20:27]
+[ Foto ]
+
+Maria Anjos, [2026.12.21 20:28]
+boa noite
+
+FelipeSalgado, [2026.12.21 20:28]
+Boa noite
+
+Gênero da Cruz, [2026.12.21 20:29]
+boa noite pessoal Timi
+
+Carla, [2026.12.21 20:30]
+https://youtube.com/live/roikSq8EuDk?feature=share
+
+Carla, [2026.12.21 20:30]
+Link da transmissão em direto para o sorteio:
+
+Nini, [2026.12.21 20:32]
+teodore melhor gestor do ano
+
+Valentim, [2026.12.21 20:33]
+sempre a subir
+
+Rui Santos, [2026.12.21 20:35]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 20:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/961fef0818812e18e11a5bccfd32beb075aa1d992d4d003e69f3d6863fe05dcf.png)
+[Contexto 2](../../assets/originals/590da080eef3221435e56580f17cef9eb08f20850a5d3e534cc1a706a5791edb.png)
+[Contexto 3](../../assets/originals/de11302df14074b2999c77d67e0439b356e3b72d938171f9cc407ed46ca9a583.png)
+[Contexto 4](../../assets/originals/665444fb8cb05b2d29d812725baf6893e3931b56eaeaa404d4f14fd6d88be22b.png)
+[Contexto 5](../../assets/originals/ada425e31d715b2a1f52d595681a7e0f746ed3b69a9980002934b5c9e8a0f915.png)
+[Contexto 6](../../assets/originals/0839e3a913b648228c029829132bb204de292e318552169abac1e06a722dc085.png)
+[Contexto 7](../../assets/originals/91df6531ffe3f2391ee52188402bff68a6552c3c59612e803fee2ac410f67a24.png)
+[Contexto 8](../../assets/originals/0a961dd8c3374ec917cff0b44ab240e2a166d858799a58e333acb07225ca505e.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/39bba48e3d028abf1ebe76d6e0a1238d737b0eac0d52ee3679ec98707eb5ebbe.png)
+
+```text
+calais, [2026.12.21 20:17]
+[ Foto ]
+
+leo mendes, [2026.12.21 20:17]
+boa noite a que horas sai o código
+
+renato, [2026.12.21 20:17]
+754754 já saiu e esse
+
+Sílvia Diogo, [2026.12.21 20:18]
+[ Foto ]
+
+renato, [2026.12.21 20:18]
+As 21h e reunião aqui certo pessoal?
+
+leo mendes, [2026.12.21 20:18]
+ok muito obrigado colegas
+
+Sílvia Diogo, [2026.12.21 20:18]
+certo
+
+renato, [2026.12.21 20:19]
+Obrigada
+
+Paula, [2026.12.21 20:20]
+olá
+
+Sílvia Diogo, [2026.12.21 20:22]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.21 20:22]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a961dd8c3374ec917cff0b44ab240e2a166d858799a58e333acb07225ca505e.png)
+[Contexto 2](../../assets/originals/8032ad15770bb57f497d657852412c895c53e4b56610dc31cc710da2c2b47f92.png)
+[Contexto 3](../../assets/originals/e3ebee73f839faf344eda0e959d17ddb0e065fad74262eef89e872835ba5a16b.png)
+[Contexto 4](../../assets/originals/f4886194c0075b2af1bf17d71757cee7840036a1c5bb6e30e3878e351b074774.png)
+[Contexto 5](../../assets/originals/fa652a5893b283dd0f70e175f3f3dcbd8ba1bbd765bd556284cd22a0ecfa7634.png)
+[Contexto 6](../../assets/originals/ff624804663e1797fdfa99aaace04178620424487ca554ca1e34f3bde2ef3945.png)
+[Contexto 7](../../assets/originals/732e2068006f11fdbed761b818e53e9c6585da7541aa5a431ab5b25a633b2f38.png)
+[Contexto 8](../../assets/originals/39bba48e3d028abf1ebe76d6e0a1238d737b0eac0d52ee3679ec98707eb5ebbe.png)
+
