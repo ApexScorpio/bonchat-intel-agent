@@ -3689,3 +3689,271 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e2a66fbe8838afd8a98f4280320fab3c3a4780671fdea5d225554be737bf2ad6.png)
 [Contexto 8](../../assets/originals/c697b3f264ef101da9135f0a1a0869374f26af71e351afd3c9cce68e5b0e67ac.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/e3a4e115aab010ab6693a12ea5852908dd2357cc03af885a238221594dacd767.png)
+
+```text
+Anaisa Clementina, [2026.12.21 20:09]
+3
+
+jhordan, [2026.12.21 20:09]
+1
+
+Alexandre, [2026.12.21 20:09]
+1
+
+Jhonatan, [2026.12.21 20:09]
+2
+
+Albertino Costa, [2026.12.21 20:09]
+2
+
+C Abreu, [2026.12.21 20:09]
+6 novos agentes
+
+Santiago, [2026.12.21 20:09]
+6
+
+Jéssica Ramos, [2026.12.21 20:09]
+1/3
+
+junior, [2026.12.21 20:09]
+Olá
+
+vasco, [2026.12.21 20:09]
+2
+
+Júlio, [2026.12.21 20:09]
+1
+
+dasilva, [2026.12.21 20:09]
+1/1
+
+Jsilva, [2026.12.21 20:09]
+2 ,l1
+
+Rodrigo Carvalho, [2026.12.21 20:09]
+[ Foto ]
+
+Omar, [2026.12.21 20:09]
+2/2
+
+Markinho, [2026.12.21 20:09]
+3
+
+Adriano Alves, [2026.12.21 20:09]
+1
+
+Tiago Jorge, [2026.12.21 20:09]
+1 agente L1
+
+António, [2026.12.21 20:09]
+2/2
+
+gilliardsoares, [2026.12.21 20:09]
+1
+
+Samuel, [2026.12.21 20:09]
+1
+
+João Dias, [2026.12.21 20:09]
+1
+
+Nuno Ferreira TIMI, [2026.12.21 20:09]
+Muitos
+
+deyvison, [2026.12.21 20:09]
+1
+
+Ribeiro, [2026.12.21 20:09]
+3
+
+luis dias, [2026.12.21 20:09]
+2
+
+gelcripto, [2026.12.21 20:09]
+4
+
+Jessica, [2026.12.21 20:09]
+1
+
+Carla Loth, [2026.12.21 20:09]
+1
+
+Marcia, [2026.12.21 20:09]
+3
+
+CostaIvo, [2026.12.21 20:09]
+1
+
+Mateus, [2026.12.21 20:09]
+2
+
+Elton, [2026.12.21 20:09]
+Tornei me agente Júnior
+
+Manuel, [2026.12.21 20:09]
+14
+
+Pedro Cunha, [2026.12.21 20:09]
+1
+
+FabioPires, [2026.12.21 20:09]
+2
+
+Silva, [2026.12.21 20:09]
+1
+
+Diogo maia, [2026.12.21 20:09]
+2
+
+Rosi Soares, [2026.12.21 20:09]
+3
+
+Ricardo, [2026.12.21 20:09]
+1
+
+F.lopes, [2026.12.21 20:09]
+2
+
+Jéssica, [2026.12.21 20:09]
+3
+
+MJ Pires, [2026.12.21 20:09]
+1
+
+Santiago, [2026.12.21 20:09]
+5 agentes promovidos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c697b3f264ef101da9135f0a1a0869374f26af71e351afd3c9cce68e5b0e67ac.png)
+[Contexto 2](../../assets/originals/fc918f706cc42a2a914c87dc7f697b75df3cf16fbac0a4258414b31d1def71e6.png)
+[Contexto 3](../../assets/originals/8eb0ec3fa54f1e6afe88eda0e924d4e1a42b149476e7013e13403245ea43be67.png)
+[Contexto 4](../../assets/originals/dae7baaba513efbcba12e19e0d45a12de77e751120cf1c2106daa03a86cc348e.png)
+[Contexto 5](../../assets/originals/3fd058d62a1750ea9da66926ba950dee149e43f25cb0718b42662b1ee9352819.png)
+[Contexto 6](../../assets/originals/0bec0ba828145283cf394eab72d6bbfff97fdfa0a154675fa22998d13366cf33.png)
+[Contexto 7](../../assets/originals/4c8be3a8188644bf26cdb3681a5e81a564a24f4b6844b59492d5cad59201a596.png)
+[Contexto 8](../../assets/originals/e3a4e115aab010ab6693a12ea5852908dd2357cc03af885a238221594dacd767.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/5a974a0ce51994378ced46793f29a9904fd00367814790940760558b00614c25.png)
+
+```text
+Sacramento, [2026.12.21 20:03]
+Obrigada
+
+AntonioBarreto, [2026.12.21 20:03]
+Obrigado
+
+TIMI-Jonathan, [2026.12.21 20:04]
+Recentemente, também tenho visto muitos agentes recém-promovidos a juntarem-se ao grupo de elite. Ao ver o vosso sucesso e o aumento dos vossos rendimentos, também fico feliz por vocês.
+
+TIMI-Jonathan, [2026.12.21 20:05]
+Neste dia tão especial, envio a todos uma recompensa em USDT para celebrar!
+
+TIMI-Jonathan, [2026.12.21 20:05]
+Código de resgate da sorte: 176870
+
+TIMI-Jonathan, [2026.12.21 20:07]
+🎄 Faltam poucos dias para o Natal, por isso desejo desde já a todos e às vossas famílias um Feliz Natal! 🎅✨❤️
+
+TIMI-Jonathan, [2026.12.21 20:07]
+Hoje é 21 de dezembro e faltam apenas 10 dias para o fim de 2026. Esta noite, gostaria de falar seriamente convosco sobre gestão de equipas, desenvolvimento de talentos e a direção do trabalho daqui para a frente.
+
+TIMI-Jonathan, [2026.12.21 20:07]
+Nos últimos 10 dias, o que mudou na sua equipa?
+
+TIMI-Jonathan, [2026.12.21 20:07]
+Todos ainda se lembram da reunião do grupo de elite de 11 de dezembro?
+
+TIMI-Jonathan, [2026.12.21 20:07]
+Na última reunião, destaquei especialmente duas palavras: proatividade e capacidade de execução.
+
+TIMI-Jonathan, [2026.12.21 20:08]
+Na altura, pedi a cada agente que, no próximo recebimento do salário, verificasse a situação de desenvolvimento da sua equipa.
+
+TIMI-Jonathan, [2026.12.21 20:08]
+Então, hoje gostaria de ver os resultados da execução de todos.
+
+TIMI-Jonathan, [2026.12.21 20:08]
+Nos últimos 10 dias, ajudaste proativamente quantos membros L1?
+Quantos agentes novos teve a tua equipa?
+Quantos membros já conseguem trabalhar de forma independente?
+Quanto do teu objetivo de desafio pessoal de dezembro já completaste?
+O trabalho que o gestor te atribuiu da última vez, já o concluíste?
+Caros agentes, podem agora partilhar no grupo os resultados do vosso trabalho nos últimos 10 dias.
+
+Leituga, [2026.12.21 20:08]
+1 l1
+
+Mendes, [2026.12.21 20:08]
+2
+
+Anaisa Clementina, [2026.12.21 20:08]
+[ Foto ]
+
+Paulo, [2026.12.21 20:08]
+1
+
+Márcia Sacuienga, [2026.12.21 20:09]
+2
+
+Wellington, [2026.12.21 20:09]
+3
+
+Daisy, [2026.12.21 20:09]
+1
+
+Ion Ursu, [2026.12.21 20:09]
+1
+
+Sandoval.meo@gmail.com, [2026.12.21 20:09]
+2
+
+R. Cardoso, [2026.12.21 20:09]
+tornei me agente
+
+Anaisa Clementina, [2026.12.21 20:09]
+3
+
+jhordan, [2026.12.21 20:09]
+1
+
+Alexandre, [2026.12.21 20:09]
+1
+
+Jhonatan, [2026.12.21 20:09]
+2
+
+Albertino Costa, [2026.12.21 20:09]
+2
+
+C Abreu, [2026.12.21 20:09]
+6 novos agentes
+
+Santiago, [2026.12.21 20:09]
+6
+
+Jéssica Ramos, [2026.12.21 20:09]
+1/3
+
+junior, [2026.12.21 20:09]
+Olá
+
+vasco, [2026.12.21 20:09]
+2
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3a4e115aab010ab6693a12ea5852908dd2357cc03af885a238221594dacd767.png)
+[Contexto 2](../../assets/originals/f060d6df0a183e42abda00f09161135e7eb869f3947c1fe4332fc0a0ddc811bd.png)
+[Contexto 3](../../assets/originals/c78795486e767643211cd019f42795e5c5e266fafe418f3be0cb0805ab0a507a.png)
+[Contexto 4](../../assets/originals/69de7037c47604cc48c29f80dca7e23d5d09222ca86b957db529fba51c551e7f.png)
+[Contexto 5](../../assets/originals/c5b507d90d8352674bff362fe4922605c41efc398e6cd0240a63f984925a0247.png)
+[Contexto 6](../../assets/originals/a09c3a8ca9e5a2ede4ac35057b2c740f0eb79d420b2deb63286f6a49e05ebdec.png)
+[Contexto 7](../../assets/originals/725d61dd6e41e5b592d44394697e4526b9fac061648d6354216c182dc10bd1b2.png)
+[Contexto 8](../../assets/originals/5a974a0ce51994378ced46793f29a9904fd00367814790940760558b00614c25.png)
+
