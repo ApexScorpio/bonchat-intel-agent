@@ -3450,3 +3450,141 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d924bd5d7b94e78e7041ceef30e46737376029ee3f0a8ceca5728fbd64f834e2.png)
 [Contexto 8](../../assets/originals/241f1431679d4ef35c73f3a1c92ece03e96d6b209a462733d432b8d4fa630550.png)
 
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/7e11ba96e40a89efc915c67800a1fe3682ee4b93e596dc27b7c77ff3c38a0a7d.png)
+
+```text
+maria quintinhas, [2026.12.21 20:35]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 20:36]
+hoje recebi o salario agente n 1
+
+Neves, [2026.12.21 20:36]
+[ Foto ]
+
+Neves, [2026.12.21 20:36]
+[ Foto ]
+
+Neves, [2026.12.21 20:36]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.21 20:37]
+[ Foto ]
+
+PROSPERA, [2026.12.21 20:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f743cbf60cba194b2fc78e3b52b4d28c83ca69a5614497ec84eaa54d77e09339.png)
+[Contexto 2](../../assets/originals/2814ea958bd2d5ff900a8eeabc40fd09d0ecd46b1e43aec0bcde559a2a0040ba.png)
+[Contexto 3](../../assets/originals/2b6466548430f6c0d8d8772c9779a0302f975662f7469a67ff1966aeab9c2d4a.png)
+[Contexto 4](../../assets/originals/c10a6239b09941edc82a91837a8da3674bfdef50e5e16ab4926742355de1ba10.png)
+[Contexto 5](../../assets/originals/147f8cc56bb6cf260b14b0b39571f8ded998edc0e083d219e1fbf0be484e8bd3.png)
+[Contexto 6](../../assets/originals/233b7b89171570b11affe549f0df0805c470a231e1772dca379693ddc2b62913.png)
+[Contexto 7](../../assets/originals/d30a82850d1428a17d1dc826f011cd74b487c66126f5adb7d4af32749eadd3e9.png)
+[Contexto 8](../../assets/originals/7e11ba96e40a89efc915c67800a1fe3682ee4b93e596dc27b7c77ff3c38a0a7d.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/72ca792aff4b1bb1672e34b4825db2ef82a32fb3037fdedd73ddf150c1322689.png)
+
+```text
+Rui Santos, [2026.12.21 20:34]
+[ Foto ]
+
+Rui Santos, [2026.12.21 20:34]
+Esta semana a minha equipa promoveu 26 agentes a nivel junior, 1, 2, 3 , 4 e 1 a nivel 5
+
+Rui Santos, [2026.12.21 20:34]
+recebi o salário Agente 5 também
+
+Mazim, [2026.12.21 20:35]
+[ Foto ]
+
+HCosta, [2026.12.21 20:35]
+Então não há reunião?
+
+Nataliya Voroshylova, [2026.12.21 20:35]
+[ Foto ]
+
+jociel soares, [2026.12.21 20:35]
+eu recebi  o meu salário  de agente  também
+
+maria quintinhas, [2026.12.21 20:35]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 20:36]
+hoje recebi o salario agente n 1
+
+Neves, [2026.12.21 20:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e11ba96e40a89efc915c67800a1fe3682ee4b93e596dc27b7c77ff3c38a0a7d.png)
+[Contexto 2](../../assets/originals/1f5f699d835627be038c8dfb60a4421d79f6f4194c28153eb47e1e51c969a987.png)
+[Contexto 3](../../assets/originals/5092c9c9ffc92d74d7890ec109aea5795f292caf122df2f43061878a40793037.png)
+[Contexto 4](../../assets/originals/4ce2771f21e04c9f6a80875c373db73dc86714c3346637b0584877a1b5ab88f7.png)
+[Contexto 5](../../assets/originals/72a68802c6ef324b07c1ced91b0051ceb73d3b239fd41e8c2be2317610f7999b.png)
+[Contexto 6](../../assets/originals/b8646acdeee4b929177d579b6a6b5fe46cb762dc14c77b5ca3e0ebecf60adfbc.png)
+[Contexto 7](../../assets/originals/fe6910a5684db701ed828b66ce51147ab99fd4bdd037e7737772c14c797c83eb.png)
+[Contexto 8](../../assets/originals/72ca792aff4b1bb1672e34b4825db2ef82a32fb3037fdedd73ddf150c1322689.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/24f3ea8ec89d9d9ca46ba8d4fb6ea7a495d240a5424d8b7da5a18c3b15a5ecea.png)
+
+```text
+marinho, [2026.12.21 20:32]
+link para o sorteio
+
+Ferr.:, [2026.12.21 20:32]
+Show
+
+Nini, [2026.12.21 20:33]
+teodore nota 10
+
+nadine, [2026.12.21 20:33]
+quando vai começar a reunião? alguém sabe?
+
+Rui César, [2026.12.21 20:33]
+obrigado
+
+PROSPERA, [2026.12.21 20:33]
+[ Foto ]
+
+Ian, [2026.12.21 20:34]
+[ Foto ]
+
+Luis Domingos, [2026.12.21 20:34]
+Olá boa noite estou presente
+
+Naldo Souza, [2026.12.21 20:34]
+boa noite a todos
+
+Rui Santos, [2026.12.21 20:34]
+[ Foto ]
+
+Rui Santos, [2026.12.21 20:34]
+Esta semana a minha equipa promoveu 26 agentes a nivel junior, 1, 2, 3 , 4 e 1 a nivel 5
+
+Rui Santos, [2026.12.21 20:34]
+recebi o salário Agente 5 também
+
+Mazim, [2026.12.21 20:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c272451379bdd6e41ca2cf4739e47fd385307a236dfecb09c81faf81db110329.png)
+[Contexto 2](../../assets/originals/8266599888ca7735ef957c72e031c7dc8acdfd74fb990d8d7eff22b8bc0ec44f.png)
+[Contexto 3](../../assets/originals/e4fd600d6832367cfc18e83da11166bf76b8165dab4eecb2c11f5366a27f1d4e.png)
+[Contexto 4](../../assets/originals/b430bff22609029477f4f743d165d0d08fd9d65e89ec328e056c1cb62fca5b04.png)
+[Contexto 5](../../assets/originals/c849a0a7782fa2fd0da070a2034d64cf9cd285df3911cecfa29e5d3ee6178ea3.png)
+[Contexto 6](../../assets/originals/32c11cbfdab42d91b75beb2c29d6aa01afac4e862be411d6d0c821b0dbc605db.png)
+[Contexto 7](../../assets/originals/c2d2524c00da960e4abb87fa1e31f11b4ae7e3a2ff878df4cff655428d06767f.png)
+[Contexto 8](../../assets/originals/24f3ea8ec89d9d9ca46ba8d4fb6ea7a495d240a5424d8b7da5a18c3b15a5ecea.png)
+
