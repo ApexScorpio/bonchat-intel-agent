@@ -195,3 +195,142 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6b03036e98729dafce71430f3a1c9bb227dfa547cdc50baf078f424e6eb18b79.png)
 [Contexto 8](../../assets/originals/845ad5984a910da85ed02b782c29da3985df4dd345162fd7e0e62b6bd403d69c.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/3699af7e0b6e753f7b5dedd276b7d4922f1abf34f6d2bfdc4ee1c0ae436f4e39.png)
+
+```text
+Lilia, [2026.12.21 17:13]
+[ Foto ]
+
+Lilia, [2026.12.21 17:13]
+[ Foto ]
+
+Lilia, [2026.12.21 17:14]
+[ Foto ]
+
+Lilia, [2026.12.21 17:14]
+[ Foto ]
+
+Lilia, [2026.12.21 17:14]
+[ Foto ]
+
+Lilia, [2026.12.21 17:14]
+[ Foto ]
+
+Lilia, [2026.12.21 17:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/359654ac2098ccf9605974bffadfdee21e88888f260bf5f8c16f1953680a2cca.png)
+[Contexto 2](../../assets/originals/4718f263a6751f051362a498c9b93b6c2e01578d07bd6870b1a7729b4a5526e0.png)
+[Contexto 3](../../assets/originals/a0348956fd7dfbd444d214e842eeb20be9fc029b4036c56e88180556c4834443.png)
+[Contexto 4](../../assets/originals/67e52167e43c1ec115ad7551e647f03263dc7d3113a299134398e12d3b8a0aa9.png)
+[Contexto 5](../../assets/originals/1a4f59f93a7b2e66257ee949b9d247f17dcc37af23ffe069103dc55adf26c835.png)
+[Contexto 6](../../assets/originals/2230cfc25cb72b47bcb8c4df1be8669205dfc11fc434296f2cc1781f7839b664.png)
+[Contexto 7](../../assets/originals/4043a5b9955a560135e5b4a5e0ca1d6e775134ed42c29b8f56f3967bb9d3d9fa.png)
+[Contexto 8](../../assets/originals/3699af7e0b6e753f7b5dedd276b7d4922f1abf34f6d2bfdc4ee1c0ae436f4e39.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/fae581aafe3d99fb314ee4f634df56e98f16aa6edf94d0b4aad33ad73b13ff9a.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.21 16:41]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:41]
+Mais um salário obrigado Theodore obrigado TIMI
+
+Lilia, [2026.12.21 17:13]
+Quero expressar a minha sincera gratidão ao nosso melhor gestor, Theodore,pelo apoio e pela ajuda na organização do grande evento de Natal da equipa TIMI, realizado na Quinta do Amor, em Lagoa.
+Graças ao seu apoio, conseguimos proporcionar a todos momentos inesquecíveis de alegria, união e amizade. Além disso, este evento permitiu-nos conquistar novos parceiros para a nossa empresa e fortalecer ainda mais a nossa equipa.
+Muito obrigada, Theodore, pelo apoio e pela confiança! Juntos somos mais fortes! 🙏🏼💃🏻
+
+Lilia, [2026.12.21 17:13]
+[ Foto ]
+
+Lilia, [2026.12.21 17:13]
+[ Foto ]
+
+Lilia, [2026.12.21 17:13]
+[ Foto ]
+
+Lilia, [2026.12.21 17:13]
+[ Foto ]
+
+Lilia, [2026.12.21 17:13]
+[ Foto ]
+
+Lilia, [2026.12.21 17:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3699af7e0b6e753f7b5dedd276b7d4922f1abf34f6d2bfdc4ee1c0ae436f4e39.png)
+[Contexto 2](../../assets/originals/b3a1a281222adac19fead5561e71039819ea176045daab3d8469bd73265bb177.png)
+[Contexto 3](../../assets/originals/664cf900bbbee02647799600abd8bad7d55d868187c30775154c0de046a1883c.png)
+[Contexto 4](../../assets/originals/1339009f6288f711ac08a13c78a7fb07670fb1eb25d2d1beac8d579e6e4cd63a.png)
+[Contexto 5](../../assets/originals/0077296fe45cd090dee4dd1a2e8c196d2319a7891cd8c49ef53ba74c1e006b6c.png)
+[Contexto 6](../../assets/originals/ff1d7f095aa793b42b3262a3abff2bdf486fbfa8b770f7a463456d0e409e46ac.png)
+[Contexto 7](../../assets/originals/3afd9d8652e5e733fd1c89f7f7c166e3b52c73b17eda1b2dfc12fe0a1631ce38.png)
+[Contexto 8](../../assets/originals/fae581aafe3d99fb314ee4f634df56e98f16aa6edf94d0b4aad33ad73b13ff9a.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/1605b54d0b1ba953b65581950f6564b6e7bb432c9e0d19301d1ddc9cdd497d0b.png)
+
+```text
+Theodore, [2026.12.21 12:44]
+[ Foto ]
+
+Theodore, [2026.12.21 12:44]
+Além disso, todos devem orientar ativamente os membros da equipa a mudar a fotografia de perfil; não é obrigatório usar uma fotografia pessoal, também se pode escolher outra imagem adequada. Para melhorar a imagem global da equipa. Todos devem pôr isto em prática ativamente!
+
+Nuno Ferreira TIMI, [2026.12.21 12:51]
+Lido
+
+Santiago, [2026.12.21 13:39]
+👍
+
+Esteves, [2026.12.21 15:16]
+eu tenho feito algumas refeições com os gestores da minha equipa para organizar o ano de 2027
+
+Preciosa Correia, [2026.12.21 15:22]
+boa tarde a questão do horário para a compra desses pacotes também prejudica muito , porque muitos membros precisam de ajuda de outros parceiros e nem sempre os horários coincidem para se poderem juntar , , eu noto isso, quando o horário era durante todo o dia era muito mais fácil
+
+Paulo Ramalho, [2026.12.21 15:51]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.21 15:51]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.21 15:51]
+compra feita
+
+Nuno Ferreira TIMI, [2026.12.21 16:41]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:41]
+Mais um salário obrigado Theodore obrigado TIMI
+
+Lilia, [2026.12.21 17:13]
+Quero expressar a minha sincera gratidão ao nosso melhor gestor, Theodore,pelo apoio e pela ajuda na organização do grande evento de Natal da equipa TIMI, realizado na Quinta do Amor, em Lagoa.
+Graças ao seu apoio, conseguimos proporcionar a todos momentos inesquecíveis de alegria, união e amizade. Além disso, este evento permitiu-nos conquistar novos parceiros para a nossa empresa e fortalecer ainda mais a nossa equipa.
+Muito obrigada, Theodore, pelo apoio e pela confiança! Juntos somos mais fortes! 🙏🏼💃🏻
+
+Lilia, [2026.12.21 17:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fae581aafe3d99fb314ee4f634df56e98f16aa6edf94d0b4aad33ad73b13ff9a.png)
+[Contexto 2](../../assets/originals/be94dfbaa3bd72d0e4f92ebbfb62f7536ea13d49402e861de64c6c419747b491.png)
+[Contexto 3](../../assets/originals/64860b0d52b9fead855ad283df369a22a4f7a5e625c77d5fa0b86d2207b5ee5d.png)
+[Contexto 4](../../assets/originals/465e8a5d6061fb1c4cac8a976685d24056994d0e3ad5e2c74984aca1d7b7be1d.png)
+[Contexto 5](../../assets/originals/c5ac715cf4b3705ad28df6c98d69aa2d1db9aff05387c2f672d7fa82728ff966.png)
+[Contexto 6](../../assets/originals/409518900e05ead1bc9fbf50c1bba98b2757d1a246712de8de348571fb691fcd.png)
+[Contexto 7](../../assets/originals/561261613871ba7c23adb0a0e8e03eee59088a10e4afaad46052c0c239cfdc20.png)
+[Contexto 8](../../assets/originals/1605b54d0b1ba953b65581950f6564b6e7bb432c9e0d19301d1ddc9cdd497d0b.png)
+
