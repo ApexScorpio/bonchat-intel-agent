@@ -3385,3 +3385,307 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/733481ed2fbdc3ed93a41320f7596142897327eaa8d7f1dd674d15ab1c3cf5c7.png)
 [Contexto 8](../../assets/originals/eeeb38071fd621460aecdd74550a5df984c47cda6169341609677f0b32989461.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/16ee5fd08eea4b5d8674f34e544fb0238b5f42d041bee392fc59c058f6e98044.png)
+
+```text
+TIMI-Jonathan, [2026.12.21 20:14]
+Um verdadeiro líder excelente é capaz de fazer com que a equipa continue a trabalhar de forma ordenada mesmo quando ele não está presente.
+
+TIMI-Jonathan, [2026.12.21 20:14]
+Terceiro tema: descobrir talentos, formar talentos e reter talentos
+
+TIMI-Jonathan, [2026.12.21 20:14]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.21 20:14]
+A parceira Sharon, do Brasil, em apenas um mês, fez a equipa crescer de 5 para 40 pessoas, foi promovida com sucesso a agente de nível 3 e recebeu a recompensa de um iPhone 18 da Apple!
+
+TIMI-Jonathan, [2026.12.21 20:15]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.21 20:15]
+Esta atividade foi cuidadosamente organizada pelas nossas parceiras Leila, Tamires e Ivana, com mais de 50 pessoas presentes. Todos se reuniram, fortaleceram amizades e passaram bons momentos juntos.
+
+TIMI-Jonathan, [2026.12.21 20:15]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.21 20:15]
+A excelente agente Tanya, da região de Portimão, organizou com sucesso uma reunião presencial de equipa, com a participação ativa de um total de 200 parceiros!
+
+TIMI-Jonathan, [2026.12.21 20:15]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.21 20:15]
+O parceiro Ricardo, do estado de Pernambuco, organizou com sucesso um jantar com mais de 70 participantes.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e progridam em conjunto!
+
+TIMI-Jonathan, [2026.12.21 20:15]
+Vejam estes excelentes agentes: porque é que conseguem conquistar a confiança dos membros da equipa?
+
+TIMI-Jonathan, [2026.12.21 20:16]
+Porque estão dispostos a dedicar tempo a acompanhar os membros da equipa, a partilhar as suas experiências e a resolver as dificuldades concretas que os membros encontram.
+
+TIMI-Jonathan, [2026.12.21 20:16]
+Espero que todos pensem seriamente numa questão: se hoje fosses um parceiro comum, que tipo de líder gostarias de seguir?
+
+TIMI-Jonathan, [2026.12.21 20:16]
+Um líder que só te dá tarefas e pergunta pelos resultados?
+
+Ou um líder disposto a ensinar-te métodos, acompanhar-te na prática e ajudar-te a resolver dificuldades?
+
+TIMI-Jonathan, [2026.12.21 20:17]
+Acredito que todos têm a resposta no coração.
+
+TIMI-Jonathan, [2026.12.21 20:17]
+Por isso, a seguir, cada agente deve fazer um bom trabalho em três aspetos.
+
+TIMI-Jonathan, [2026.12.21 20:17]
+Primeiro, descobrir talentos.
+Conhecer proativamente as capacidades, os interesses e a vontade de desenvolvimento dos membros da equipa, e identificar as pessoas que merecem ser desenvolvidas com prioridade.
+
+TIMI-Jonathan, [2026.12.21 20:17]
+Segundo, formar talentos.
+Dar-lhes oportunidades de aprender, praticar e assumir trabalho de forma independente, para que construam gradualmente a sua confiança.
+
+TIMI-Jonathan, [2026.12.21 20:17]
+Terceiro, reter talentos.
+Respeitar a escolha de cada membro, para que sintam que o seu empenho é reconhecido, que há alguém para os ajudar quando encontram dificuldades e que têm uma direção clara para o seu desenvolvimento futuro.
+
+TIMI-Jonathan, [2026.12.21 20:18]
+Lembrem-se: só quando ajudarem suficientes pessoas a tornarem-se melhores é que vocês próprios se tornarão melhores.
+
+TIMI-Jonathan, [2026.12.21 20:18]
+Quarto tema: benefício do pacote de boas-vindas para novos membros da TIMI MALL
+
+TIMI-Jonathan, [2026.12.21 20:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eeeb38071fd621460aecdd74550a5df984c47cda6169341609677f0b32989461.png)
+[Contexto 2](../../assets/originals/c4e757720c93a5fa7eceedfc5e745028fe0aa17ba32f0eafa323c064c8e1fa46.png)
+[Contexto 3](../../assets/originals/e155c3d70935016966bd4e1c1d0ffccb304c0a21f56fcaefebf2584a9338baff.png)
+[Contexto 4](../../assets/originals/7ce30380cbfdfdab1f106d4d024f88023a4c59d3939c6a2dde78e952b3a6cbd5.png)
+[Contexto 5](../../assets/originals/e3e49121a70f502c3451019a6c522aec06ad2cbdcce6edb77fb6e5ccadac6556.png)
+[Contexto 6](../../assets/originals/dff6c4b4d48ccefc5da8490e5e2f737a290a625546296f3332c74f019f7b10e1.png)
+[Contexto 7](../../assets/originals/e6fde2b74fa7b62b9db52195309ee595efdee3789b10abe6368a3b3e49c27154.png)
+[Contexto 8](../../assets/originals/16ee5fd08eea4b5d8674f34e544fb0238b5f42d041bee392fc59c058f6e98044.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/49ab1e4b11c8604936d35607e436201c59c3cad4015f93bcadaee9444e344ad0.png)
+
+```text
+Malha, [2026.12.21 20:09]
+Tornei me agente 1
+
+Preciosa Correia, [2026.12.21 20:09]
+a minha teve um novo agente
+
+viegas, [2026.12.21 20:09]
+3 meus L1
+
+TIMI-Jonathan, [2026.12.21 20:10]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.21 20:10]
+A parceira Elizabeth, da região de Fátima, Portugal, juntou-se à TIMI e, através do seu próprio esforço, lidera atualmente uma equipa com 213 membros. Segundo a sua partilha, o seu rendimento médio mensal pessoal atual atingiu 2734 euros.
+
+TIMI-Jonathan, [2026.12.21 20:10]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.21 20:10]
+Um membro da equipa do gestor Theodore foi promovido a agente de nível 3 e, no mesmo dia, ajudou a equipa a promover 2 membros a SS Elite.
+
+TIMI-Jonathan, [2026.12.21 20:11]
+Muito bem! Fico muito feliz por ver os progressos que todos alcançaram, e parabéns a estes agentes que se dedicaram seriamente!
+
+TIMI-Jonathan, [2026.12.21 20:11]
+Mas também acredito que ainda há alguns agentes que não sabem como responder a estas perguntas.
+
+TIMI-Jonathan, [2026.12.21 20:11]
+Se, após cada reunião, não tiveres um plano claro nem ações concretas, então o melhor método de gestão que exista não terá qualquer significado para ti.
+
+TIMI-Jonathan, [2026.12.21 20:12]
+Espero que todos, sempre que recebam o salário a cada 10 dias, possam também apresentar um relatório de resultados que os deixe satisfeitos consigo próprios.
+
+TIMI-Jonathan, [2026.12.21 20:12]
+Segundo tema: porque é que alguns agentes se esforçam muito e a equipa, ainda assim, não cresce?
+
+TIMI-Jonathan, [2026.12.21 20:12]
+Recentemente, apercebi-me de uma questão que vale muito a pena todos pensarmos. Alguns agentes estão ocupados todos os dias, atarefados a responder a mensagens, apresentar produtos e resolver problemas. Mas passado um mês, três meses, a equipa continua sem grande crescimento e continua a não conseguir passar sem ele.
+
+TIMI-Jonathan, [2026.12.21 20:12]
+Porquê?
+
+Porque se habituou a fazer tudo pelos membros da equipa, mas negligenciou ensiná-los a fazer essas coisas de forma independente.
+
+TIMI-Jonathan, [2026.12.21 20:13]
+Vou dar-vos um exemplo.
+Suponhamos que a vossa equipa tem 50 membros e que cada pessoa, quando tem um problema, precisa de vos procurar para o resolver. Quanto tempo vos resta por dia para estudar, planear e desenvolver a equipa?
+
+TIMI-Jonathan, [2026.12.21 20:13]
+Mas, se formares 5 elementos-chave ou assistentes capazes de gerir a equipa de forma independente, e cada um puder assumir uma parte do trabalho, a tua eficiência de gestão não será completamente diferente?
+
+TIMI-Jonathan, [2026.12.21 20:13]
+É por isso que tenho sempre insistido no mecanismo de formação de equipas 5×5.
+
+TIMI-Jonathan, [2026.12.21 20:13]
+Hoje ensinas a um membro como apresentar a TIMI; amanhã ele já poderá ajudar outros novos membros.
+
+TIMI-Jonathan, [2026.12.21 20:13]
+Hoje ensinas a um membro como organizar uma formação; no futuro, ele poderá organizar de forma independente uma reunião presencial.
+
+TIMI-Jonathan, [2026.12.21 20:13]
+Hoje formas um agente qualificado; no futuro, ele também poderá formar mais agentes excelentes.
+
+TIMI-Jonathan, [2026.12.21 20:14]
+Um verdadeiro líder excelente é capaz de fazer com que a equipa continue a trabalhar de forma ordenada mesmo quando ele não está presente.
+
+TIMI-Jonathan, [2026.12.21 20:14]
+Terceiro tema: descobrir talentos, formar talentos e reter talentos
+
+TIMI-Jonathan, [2026.12.21 20:14]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.21 20:14]
+A parceira Sharon, do Brasil, em apenas um mês, fez a equipa crescer de 5 para 40 pessoas, foi promovida com sucesso a agente de nível 3 e recebeu a recompensa de um iPhone 18 da Apple!
+
+TIMI-Jonathan, [2026.12.21 20:15]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/16ee5fd08eea4b5d8674f34e544fb0238b5f42d041bee392fc59c058f6e98044.png)
+[Contexto 2](../../assets/originals/dacb77a0bddc9eb75b87c97c3e0f99ea35483fd5b9243d537f8a8b9406644521.png)
+[Contexto 3](../../assets/originals/2e01aecdd6c6e3bbc4a99c992aafea37e8a9ae04016687de2d99b8a8fabb1429.png)
+[Contexto 4](../../assets/originals/491031a4d3049e902434d4b78894a07f1af6f2f037b0def9534c7f5edbc51d56.png)
+[Contexto 5](../../assets/originals/d46d09bfe15a3417206818700bd426828218cd9b810324143ad7c9c3b8c3e9cd.png)
+[Contexto 6](../../assets/originals/db863dbe1636a61cfcb35df8cdeb5ca5001babc38548199f9e4ea9a835a50a7d.png)
+[Contexto 7](../../assets/originals/1de773947acf09f2bb99d8549ad7e84a34b38b2fbc9e18c8f927f78bfd2f2561.png)
+[Contexto 8](../../assets/originals/49ab1e4b11c8604936d35607e436201c59c3cad4015f93bcadaee9444e344ad0.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/c697b3f264ef101da9135f0a1a0869374f26af71e351afd3c9cce68e5b0e67ac.png)
+
+```text
+Pedro Cunha, [2026.12.21 20:09]
+1
+
+FabioPires, [2026.12.21 20:09]
+2
+
+Silva, [2026.12.21 20:09]
+1
+
+Diogo maia, [2026.12.21 20:09]
+2
+
+Rosi Soares, [2026.12.21 20:09]
+3
+
+Ricardo, [2026.12.21 20:09]
+1
+
+F.lopes, [2026.12.21 20:09]
+2
+
+Jéssica, [2026.12.21 20:09]
+3
+
+MJ Pires, [2026.12.21 20:09]
+1
+
+Santiago, [2026.12.21 20:09]
+5 agentes promovidos
+
+Jessé, [2026.12.21 20:09]
+2
+
+Abreu, [2026.12.21 20:09]
+3
+
+Adinilson Oliveira, [2026.12.21 20:09]
+1
+
+santos, [2026.12.21 20:09]
+q
+
+Elsa, [2026.12.21 20:09]
+agente l1
+
+Paula Ferreira, [2026.12.21 20:09]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.21 20:09]
+1 junior
+
+Agnalda, [2026.12.21 20:09]
+8
+
+jhordan, [2026.12.21 20:09]
+3
+
+cavalcante, [2026.12.21 20:09]
+1
+
+Lima, [2026.12.21 20:09]
+Tornei agente junior
+
+Sónia Santos, [2026.12.21 20:09]
+3
+
+Rhayssa, [2026.12.21 20:09]
+2
+
+Andrade, [2026.12.21 20:09]
+1 agente, 1 L2 e mais uma parceira para meu L2
+
+santos, [2026.12.21 20:09]
+1
+
+rodrigo dias, [2026.12.21 20:09]
+1
+
+lauri, [2026.12.21 20:09]
+2
+
+Ribeiro, [2026.12.21 20:09]
+começei hoje
+
+leiliane, [2026.12.21 20:09]
+1
+
+Malha, [2026.12.21 20:09]
+Tornei me agente 1
+
+Preciosa Correia, [2026.12.21 20:09]
+a minha teve um novo agente
+
+viegas, [2026.12.21 20:09]
+3 meus L1
+
+TIMI-Jonathan, [2026.12.21 20:10]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.21 20:10]
+A parceira Elizabeth, da região de Fátima, Portugal, juntou-se à TIMI e, através do seu próprio esforço, lidera atualmente uma equipa com 213 membros. Segundo a sua partilha, o seu rendimento médio mensal pessoal atual atingiu 2734 euros.
+
+TIMI-Jonathan, [2026.12.21 20:10]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49ab1e4b11c8604936d35607e436201c59c3cad4015f93bcadaee9444e344ad0.png)
+[Contexto 2](../../assets/originals/124d79d30bd66b101b90b06c7438933eafb26cb0b4228974b241b91bcc231c81.png)
+[Contexto 3](../../assets/originals/ecf3f01d15595e4a8a54c5aaab51244d1dc84e13f3c25dee382ab4e61547a5ca.png)
+[Contexto 4](../../assets/originals/a4df342c6bc4aabc6ad1e7845ddb5afad294be5543007100cce94cdde2f2e497.png)
+[Contexto 5](../../assets/originals/bcc21e460d2a8f1d02ca1f334429fc2b42e40f4b0f8819117bb75ce7f2dc3202.png)
+[Contexto 6](../../assets/originals/b340c044a26e6eed14365ad4787f86e40e73142167d4b7b25653f64f17207253.png)
+[Contexto 7](../../assets/originals/e2a66fbe8838afd8a98f4280320fab3c3a4780671fdea5d225554be737bf2ad6.png)
+[Contexto 8](../../assets/originals/c697b3f264ef101da9135f0a1a0869374f26af71e351afd3c9cce68e5b0e67ac.png)
+
