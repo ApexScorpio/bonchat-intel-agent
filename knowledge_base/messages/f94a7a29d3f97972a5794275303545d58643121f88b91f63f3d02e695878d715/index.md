@@ -1763,3 +1763,162 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d483409d675232a42bed1893be2397e94f093ad5823b66ac63fb8f5c9b70dfbd.png)
 [Contexto 8](../../assets/originals/741dcfe5fce61d44518268845ba8575bc4d42138d3e0a27d683530dc712cf4c0.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/1c75c3528205d2609dbdd0a7cb1bce1864cc24f158b4ecd1edec0b1c749f1f2f.png)
+
+```text
+Farias, [2026.12.21 20:41]
+[ Foto ]
+
+joao Dakosta, [2026.12.21 20:42]
+[ Foto ]
+
+Laissa, [2026.12.21 20:42]
+[ Foto ]
+
+Afonso Sacramento, [2026.12.21 20:42]
+E como o meu gestor Alexey fala é importante ter reunião pra nós tamos informando e também nos lembrado dos nossas deveres como parceiro que nós somo obrigado líder Jonathan
+
+Sofia, [2026.12.21 20:43]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:43]
+[ Foto ]
+
+Ferr.:, [2026.12.21 20:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/741dcfe5fce61d44518268845ba8575bc4d42138d3e0a27d683530dc712cf4c0.png)
+[Contexto 2](../../assets/originals/270fbe12d85645d67cd3be9043cfa8e18f4d923c112d33853264a1b21253fa93.png)
+[Contexto 3](../../assets/originals/a89dc26b623cb4fff692824aa807edf70b3c50d1c2696b698fdfe014778bdc2c.png)
+[Contexto 4](../../assets/originals/03e8e8a7f09102978db6e22b5a8e784331a5a4cd4046f3342e71e1491e958fbd.png)
+[Contexto 5](../../assets/originals/a026abe4db43508a2f735278276b1da3ebd8dcd1e41014ed5a112405613324eb.png)
+[Contexto 6](../../assets/originals/c981b595d80d5e97616c46c439266597977db96640869fe08136c78435c35d66.png)
+[Contexto 7](../../assets/originals/8ad7f5c90098a9a71c8625949018284a9880366efdcb94f0735a546c80c76d80.png)
+[Contexto 8](../../assets/originals/1c75c3528205d2609dbdd0a7cb1bce1864cc24f158b4ecd1edec0b1c749f1f2f.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/eacf756e1367ef1df6a54d5a593466a02a0db444ea77c1cc3fd93dade1e89e47.png)
+
+```text
+TIMI-Jonathan, [2026.12.21 20:39]
+[ Foto ]
+
+Arlete, [2026.12.21 20:40]
+[ Foto ]
+
+Julio, [2026.12.21 20:40]
+[ Foto ]
+
+srmad, [2026.12.21 20:40]
+boa noite
+
+Mendes, [2026.12.21 20:41]
+boa noite
+
+Pedro Santos, [2026.12.21 20:41]
+Obrigado
+
+TIMI-Jonathan, [2026.12.21 20:41]
+[ Foto ]
+
+Farias, [2026.12.21 20:41]
+[ Foto ]
+
+joao Dakosta, [2026.12.21 20:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa75b6d9554f1d5e061473fe5bfe6bde45867335d1fe5e859f76279f06891a5b.png)
+[Contexto 2](../../assets/originals/dbd110aed679bd5cf46044eacaebd800ffdff5935dc9e124e543a67f85eb21b5.png)
+[Contexto 3](../../assets/originals/2ef0661ec1b01cc0a518abf74fd1dd650a38fad622ebfb68de79ff6d9f80202b.png)
+[Contexto 4](../../assets/originals/4eee8c81e7ea3a539671f28d17f5b64fe5cd1266b5d859b9a7950dbdada6a08a.png)
+[Contexto 5](../../assets/originals/9da23157727a888ee10f540e531cac84ebf1174c7f2b56a304a9cb81c317a2e9.png)
+[Contexto 6](../../assets/originals/cdd9864b02c9e93fb57633190ddf53e2a18e31aae2535b931867320bf621ea79.png)
+[Contexto 7](../../assets/originals/4b397148130e56884a1ee4d0ab3b6fe05863ea5a085945cfed8a6c7e1a31a80f.png)
+[Contexto 8](../../assets/originals/eacf756e1367ef1df6a54d5a593466a02a0db444ea77c1cc3fd93dade1e89e47.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/e0b97ceb32580b62a743abf6f513ddd99faadc5b81572290ec0398bd4ae45743.png)
+
+```text
+Ferr.:, [2026.12.21 20:37]
+[ Foto ]
+
+Cristovão, [2026.12.21 20:37]
+Boa noite
+
+Fernando, [2026.12.21 20:37]
+Concordo!
+
+Yanca Miguel, [2026.12.21 20:37]
+[ Foto ]
+
+Luana💕, [2026.12.21 20:38]
+obrigada diretor Jonathan pela reunião 😊
+
+Herson Loth, [2026.12.21 20:38]
+Obrigado.
+
+Farias, [2026.12.21 20:38]
+Obrigada pela reunião
+
+Marco, [2026.12.21 20:38]
+James vick obrigado por tanto
+
+Alex Novais, [2026.12.21 20:39]
+Obrigado
+
+Marcio Souza, [2026.12.21 20:39]
+obrigado
+
+Infante, [2026.12.21 20:39]
+[ Foto ]
+
+Carla Loth, [2026.12.21 20:39]
+Obrigada
+
+Lopes, [2026.12.21 20:39]
+exatamente isto Tiago
+
+Dionisia, [2026.12.21 20:39]
+Apoiamos o Gestor Alexey para conquistar o prémio de Melhor Gestor do Ano, ele merece💪🏽
+
+Esteves, [2026.12.21 20:39]
+obrigado
+
+Sandra Rod., [2026.12.21 20:39]
+Obrigada
+
+Xinha, [2026.12.21 20:39]
+boa noite
+
+Erick, [2026.12.21 20:39]
+Obrigado
+
+Clariane, [2026.12.21 20:39]
+Apoiamos o Gestor Alexey para conquistar o prémio de Melhor Gestor do Ano, ele merece💪🏽🚴‍♂️🚴‍♂️
+
+TIMI-Jonathan, [2026.12.21 20:39]
+[ Foto ]
+
+Arlete, [2026.12.21 20:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca66bc817a769f3f38efc6fdf1b43b6c0dec407ed5d909bbb4fcbc0895ea0554.png)
+[Contexto 2](../../assets/originals/a8da44dccb7df8ab1b5d40e8dbeede26093d9212428e9827c21c8cf6d62641cd.png)
+[Contexto 3](../../assets/originals/eac5f7ad56a9c30190b884fcfda8dc2d35868de09a96bde93625b8075590c2e0.png)
+[Contexto 4](../../assets/originals/199bca112439e27bedfa4bb97a9f5a9cd8c56f68ba4e8cc6c5b7015fb729e01e.png)
+[Contexto 5](../../assets/originals/53b57555747c38351ee294380cc32bd5c893867aa55955fe1a963e8d91f534d1.png)
+[Contexto 6](../../assets/originals/e76547e74be86aa4df197f897474c3c27efadd127b46612c6cbe6b293a1c0491.png)
+[Contexto 7](../../assets/originals/50eb8a268a8d8bde674054da9aab1cd7b6b547d5071bf5fa2fda8e031b8b48c5.png)
+[Contexto 8](../../assets/originals/e0b97ceb32580b62a743abf6f513ddd99faadc5b81572290ec0398bd4ae45743.png)
+
