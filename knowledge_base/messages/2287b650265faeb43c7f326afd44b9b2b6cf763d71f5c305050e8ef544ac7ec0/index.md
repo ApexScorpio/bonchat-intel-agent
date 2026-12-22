@@ -2060,3 +2060,165 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/11391e4fb0c8ec45474d2cf9e259e03474c89369bfde2aee40fd64472812b94c.png)
 [Contexto 8](../../assets/originals/23b66e2d8cafa9b8f688a19396eb8893741876adfd2cfa64e8f708e43d61268f.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/274333dfed91e43209e5acd69aec1d4e472e964423c5c36333db7fba6165690f.png)
+
+```text
+Theodore, [2026.12.21 21:27]
+As despesas razoáveis da atividade de Natal ficam por minha conta. Peço a todos que determinem antecipadamente a forma da atividade, o número de participantes e o orçamento de despesas, e depois comuniquem comigo os preparativos concretos.
+
+Theodore, [2026.12.21 21:27]
+Espero que a nossa equipa não só tenha objetivos comuns, mas também tenha o calor de cuidar uns dos outros e de se apoiarem mutuamente.
+
+Theodore, [2026.12.21 21:28]
+A seguir, quero falar especialmente da recompensa de fim de ano no final do mês. Esta é uma das oportunidades que mais precisamos de aproveitar neste momento.
+
+Theodore, [2026.12.21 21:28]
+[ Foto ]
+
+Theodore, [2026.12.21 21:29]
+No final deste mês, a empresa vai realizar a seleção das recompensas de fim de ano, na qual o grande prémio de gestor do ano chega a 400 mil dólares, e a seleção dos gestores terá a quota de mercado como base importante.
+
+Theodore, [2026.12.21 21:29]
+Desejo muito liderar todos no sprint final, para lutarmos pelo primeiro lugar!
+
+Theodore, [2026.12.21 21:29]
+Isto não é apenas o meu objetivo pessoal, mas deve tornar-se a direção do esforço conjunto de toda a equipa. Se conseguirmos obter bons resultados, vou usar a recompensa que receber para incentivar os membros da equipa que se empenham ativamente e têm um bom desempenho, para que todos partilhem em conjunto os frutos do desenvolvimento da equipa.
+
+Theodore, [2026.12.21 21:30]
+Além do grande prémio anual de gestor, cada agente também tem a oportunidade de lutar pelas recompensas de fim de ano.
+
+Theodore, [2026.12.21 21:30]
+Antes do final do mês, vou dar especial atenção ao desempenho profissional, à capacidade de execução, à gestão de equipa e ao crescimento pessoal de todos, e recomendar ao diretor-geral os membros e agentes excelentes que reúnam as condições, para lutar por mais oportunidades de recompensa.
+
+Theodore, [2026.12.21 21:31]
+Esta seleção não se baseia na dimensão da equipa, mas avalia principalmente a iniciativa pessoal, a capacidade de execução, o sentido de responsabilidade e a contribuição efetiva, garantindo que a seleção seja justa e imparcial e que os resultados sejam determinados pelo desempenho real.
+
+Theodore, [2026.12.21 21:31]
+Mesmo que neste momento a dimensão da equipa ainda não seja grande, desde que executem seriamente, progridam continuamente e assumam ativamente responsabilidades, devem fazer com que o vosso esforço seja visto.
+
+Theodore, [2026.12.21 21:31]
+Por isso, a partir de agora, espero que todos entrem verdadeiramente no estado de sprint de fim de mês:
+
+Theodore, [2026.12.21 21:32]
+Caros parceiros, 2026 está prestes a terminar, mas a nossa caminhada não vai parar.
+
+Theodore, [2026.12.21 21:32]
+O nosso objetivo é apenas um: lutar para sermos o primeiro lugar em Portugal!
+
+Theodore, [2026.12.21 21:32]
+Por fim, vamos dizer juntos o nosso objetivo:
+
+Theodore, [2026.12.21 21:33]
+Firmes e determinados, sempre em frente, até à vitória!
+
+Theodore, [2026.12.21 21:33]
+2027, sermos o primeiro lugar em Portugal!
+
+Theodore, [2026.12.21 21:34]
+Obrigado a todos. Daqui a dez minutos vou lançar no grupo uma recompensa da sorte. Quem tiver o número do sorteio a terminar em 68 recebe uma máquina de café no valor de 100 dólares.
+
+Theodore, [2026.12.21 21:39]
+Ultimamente todos têm tido um bom desempenho, por isso decidi acrescentar uma recompensa: quem tiver o número a terminar em 33 também pode receber um perfume no valor de 50 dólares.
+
+Theodore, [2026.12.21 21:44]
+Código de troca da sorte: 374040.
+
+HelderTeixeira, [2026.12.21 21:44]
+Obrigado
+
+Vanessa Cardoso, [2026.12.21 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/23b66e2d8cafa9b8f688a19396eb8893741876adfd2cfa64e8f708e43d61268f.png)
+[Contexto 2](../../assets/originals/9f36c4bebe15355998aa5026607b3702aec266b6d639378bbc958fd38c320253.png)
+[Contexto 3](../../assets/originals/85b27df35137dd90963c860802b14ea46cd2f86f38e3fe2623e6b8b7cc45b773.png)
+[Contexto 4](../../assets/originals/794de63b4155ec2f4e22a35b18b15ac11eae4e96f31364a962910fe81810d9fb.png)
+[Contexto 5](../../assets/originals/6ee3eaa03e61f5c52e750ad670b607fa8ba1955ba063827602576bde3abcae60.png)
+[Contexto 6](../../assets/originals/9a2c0cbab4fc71133ba1733407bf303f36d3088799e20a43b0c6f55efe45b9df.png)
+[Contexto 7](../../assets/originals/a80a605832873dbaf182ac044968d7afb0278c2ed933f19db6929a1489e55c54.png)
+[Contexto 8](../../assets/originals/274333dfed91e43209e5acd69aec1d4e472e964423c5c36333db7fba6165690f.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/a0079241e888eff44fd42f39504616104e9d5b6a1cbf6d7027dac4025e35d450.png)
+
+```text
+Theodore, [2026.12.21 21:24]
+[ Foto ]
+
+Theodore, [2026.12.21 21:25]
+[ Foto ]
+
+Theodore, [2026.12.21 21:25]
+[ Foto ]
+
+Theodore, [2026.12.21 21:25]
+[ Foto ]
+
+Theodore, [2026.12.21 21:26]
+Se as condições o permitirem, espero que cada membro possa organizar um jantar de Natal, convidando membros da equipa, amigos e familiares a participar, para que todos tenham a oportunidade de se reunir fora do trabalho agitado, partilhar as experiências do ano e trocar ideias sobre os planos futuros.
+
+Theodore, [2026.12.21 21:26]
+Se não for conveniente organizar um jantar, também se podem preparar alguns rebuçados de Natal ou pequenos presentes, para transmitir os votos festivos aos parceiros que nos rodeiam.
+
+Theodore, [2026.12.21 21:27]
+As despesas razoáveis da atividade de Natal ficam por minha conta. Peço a todos que determinem antecipadamente a forma da atividade, o número de participantes e o orçamento de despesas, e depois comuniquem comigo os preparativos concretos.
+
+Theodore, [2026.12.21 21:27]
+Espero que a nossa equipa não só tenha objetivos comuns, mas também tenha o calor de cuidar uns dos outros e de se apoiarem mutuamente.
+
+Theodore, [2026.12.21 21:28]
+A seguir, quero falar especialmente da recompensa de fim de ano no final do mês. Esta é uma das oportunidades que mais precisamos de aproveitar neste momento.
+
+Theodore, [2026.12.21 21:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/274333dfed91e43209e5acd69aec1d4e472e964423c5c36333db7fba6165690f.png)
+[Contexto 2](../../assets/originals/c97b3b85c3cf02870a17e46fb8f564a084db9a0a8ec992fd80e37033d9e68cd2.png)
+[Contexto 3](../../assets/originals/8a65e35df1589116c252bedd1aac57a123714e04348a4ba321e689f874845648.png)
+[Contexto 4](../../assets/originals/51da816865514495e59f91f0d95093464890a6009bdcb89a96fadf3dfbeaeff5.png)
+[Contexto 5](../../assets/originals/1f658a28f10f98f39ba072a98865806573d8643723402981d7b3276e373b999c.png)
+[Contexto 6](../../assets/originals/9bf4d4110675c85a19358c53411080029b84864d0a2025c0b6ca56f8b47d0e18.png)
+[Contexto 7](../../assets/originals/16cdf5934f88f3e9ff2880e28cd0b38c3b326521faf0148c76e126df1d212f1c.png)
+[Contexto 8](../../assets/originals/a0079241e888eff44fd42f39504616104e9d5b6a1cbf6d7027dac4025e35d450.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/12fa414ea9b99ef8a4a9478b26ebaaa646dd51f86c6868e0cb9c477a353b1f8f.png)
+
+```text
+Theodore, [2026.12.21 21:24]
+[ Foto ]
+
+Theodore, [2026.12.21 21:24]
+[ Foto ]
+
+Theodore, [2026.12.21 21:24]
+[ Foto ]
+
+Theodore, [2026.12.21 21:24]
+[ Foto ]
+
+Theodore, [2026.12.21 21:25]
+[ Foto ]
+
+Theodore, [2026.12.21 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0079241e888eff44fd42f39504616104e9d5b6a1cbf6d7027dac4025e35d450.png)
+[Contexto 2](../../assets/originals/0e53af7dbd1e9edbed36687dc196a4461345974e09264861c75835a4c8b8f2f1.png)
+[Contexto 3](../../assets/originals/d3fe0212a316e1201921bb9044cbbc058f6e00024cc1fcd4f9652dd72841fc52.png)
+[Contexto 4](../../assets/originals/caf91ea3b40ae77d7f3a6cc4f8a15da6d3b879059970f6077b98f9dfada7a6f7.png)
+[Contexto 5](../../assets/originals/9efff7dd95d58fee96ad3df335fe94d51cfb72a728815381888c0e090718f1c0.png)
+[Contexto 6](../../assets/originals/88bd9db22cf3289044a7ebcbc74b402c6cfa53c4fc394f71420cbad965951cfe.png)
+[Contexto 7](../../assets/originals/78563a2074276196f84060cb88fb555d73940184fc807236307a4e6737b2a687.png)
+[Contexto 8](../../assets/originals/12fa414ea9b99ef8a4a9478b26ebaaa646dd51f86c6868e0cb9c477a353b1f8f.png)
+
