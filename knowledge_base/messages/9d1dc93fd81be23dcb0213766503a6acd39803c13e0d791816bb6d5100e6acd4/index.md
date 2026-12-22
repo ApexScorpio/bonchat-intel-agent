@@ -1282,3 +1282,148 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ffb5a115a7fc19b0dc09323bb544fe83e0f78cdb63c3d5f68955cc9fc217ac24.png)
 [Contexto 8](../../assets/originals/fdd86d0e3f147ebaf9ccbd81be4ce9c97f62f26e0f9f95100bf8b6eda40d39da.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/77a6a2437733b8e0256837bd8e92b41bde22019660bb0c9626a648fbdb0d1b62.png)
+
+```text
+santos, [2026.12.21 16:04]
+[ Foto ]
+
+NeusaB, [2026.12.21 16:05]
+[ Foto ]
+
+vania reis, [2026.12.21 16:06]
+[ Vídeo ]
+
+vania reis, [2026.12.21 16:06]
+Está mulher trabalha glória a Deus
+
+Victor De Avila, [2026.12.21 16:14]
+[ Foto ]
+
+Oliver, [2026.12.21 16:18]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.21 16:30]
+[ Foto ]
+
+João Dias, [2026.12.21 16:31]
+[ Foto ]
+
+Infante, [2026.12.21 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fdd86d0e3f147ebaf9ccbd81be4ce9c97f62f26e0f9f95100bf8b6eda40d39da.png)
+[Contexto 2](../../assets/originals/d01ba2dd1ce1bf380e76f40f1d119b59b45df425b1fc35e835b5b019177edf47.png)
+[Contexto 3](../../assets/originals/a72b0508e4db828cfa5b5e6c988cf10ed6528c5706789b2379aea7c456a5abf1.png)
+[Contexto 4](../../assets/originals/9345e6e0f4f1d899a8a44c8a3b1c1370ee1cc57fb0b016e8f1146368cc6fd3ac.png)
+[Contexto 5](../../assets/originals/da2bf5f6fafb151b217efea4ab4b61fd9ad07b2f5c1d073f04e478b6215fc99a.png)
+[Contexto 6](../../assets/originals/fcd458214c01f75e8ab5331453c108ef1bf9cc8dd27d4e1705dffb7b2e625405.png)
+[Contexto 7](../../assets/originals/5ea9c71153edd206f6791ac39ac5cebfff150be07a1dbd831c3a8aa078e8253e.png)
+[Contexto 8](../../assets/originals/77a6a2437733b8e0256837bd8e92b41bde22019660bb0c9626a648fbdb0d1b62.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/0e1e961f4f939c4ee0171da612dc99026c0993fa5a0206f51211901facd6aaf4.png)
+
+```text
+Aguilar, [2026.12.21 15:28]
+[ Foto ]
+
+Andreia B., [2026.12.21 15:29]
+[ Foto ]
+
+Olivia, [2026.12.21 15:36]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 15:40]
+[ Foto ]
+
+Victoria, [2026.12.21 15:43]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 15:44]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+santos, [2026.12.21 16:04]
+[ Foto ]
+
+NeusaB, [2026.12.21 16:05]
+[ Foto ]
+
+vania reis, [2026.12.21 16:06]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/77a6a2437733b8e0256837bd8e92b41bde22019660bb0c9626a648fbdb0d1b62.png)
+[Contexto 2](../../assets/originals/012f02ea724fea55862eafbbe36fab4fcd6c39616a17e4cb23a26302b39f4823.png)
+[Contexto 3](../../assets/originals/c99324bccb1a30dcb5de8947427cc47334bfb41b47c2e4358c123c3aae05a2bd.png)
+[Contexto 4](../../assets/originals/6a832ec109b80120863601f1075baf9d713490be82167277d7772d6fc387dc10.png)
+[Contexto 5](../../assets/originals/9c718161bfad27fa2c6c4c154beaa4329db5fd18d8441c906761b2bf8cfc2951.png)
+[Contexto 6](../../assets/originals/12e6e95828f923fd3b5fa33ece6665bebee77f8e25a65d141880f2399d485661.png)
+[Contexto 7](../../assets/originals/f9d4604937b017d53997da85f41268758109f435521dfa7265e51ec5ebe8cb22.png)
+[Contexto 8](../../assets/originals/0e1e961f4f939c4ee0171da612dc99026c0993fa5a0206f51211901facd6aaf4.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/f0604ec0f441df78d24a41b6f5fa5ac7f608b6cb5e4e0338ebe2bf993131122c.png)
+
+```text
+Rodrigo, [2026.12.21 14:28]
+Olá a todos! Sou o Rodrigo.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 326 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Olivia, [2026.12.21 14:49]
+[ Foto ]
+
+Olivia, [2026.12.21 14:50]
+Os membros da equipa também já estão prontos para comprar às 20h00
+
+Henrique, [2026.12.21 14:57]
+ola , o meu deu problema hoje , alguém que possa resolver ?
+
+Henrique, [2026.12.21 14:57]
+[ Foto ]
+
+Marquinhos95, [2026.12.21 14:58]
+O meu tbm
+
+TIMI Mall — Administrador, [2026.12.21 14:59]
+Não se preocupe. Já submeti as suas informações ao seu gestor. Agora pode ir ver as mensagens entre si e o seu gestor.
+
+Marquinhos95, [2026.12.21 14:59]
+Parece que tem que falar com seu gestor
+
+Aguilar, [2026.12.21 15:28]
+[ Foto ]
+
+Andreia B., [2026.12.21 15:29]
+[ Foto ]
+
+Olivia, [2026.12.21 15:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0e1e961f4f939c4ee0171da612dc99026c0993fa5a0206f51211901facd6aaf4.png)
+[Contexto 2](../../assets/originals/b5e1500e058a09a39783e197adf4cae0273e8ffcbb52f2695f7197174a4dcef6.png)
+[Contexto 3](../../assets/originals/2f3d17174722253bfc79a67515c0a496e87fcfcb4cd1a68d1842468d2c8c9909.png)
+[Contexto 4](../../assets/originals/d07bba4a2de6f6343f7a563799718036b7fc24794d4a95066b6bf92d5c8f5e88.png)
+[Contexto 5](../../assets/originals/b8102c35113e184167fd9f02da371f8e3ed07417cea3cc8add4ee44265c4f1ee.png)
+[Contexto 6](../../assets/originals/9cc064bf249beb9d2bd72d97c36909bae57a5e982daf3518b8502621af98377b.png)
+[Contexto 7](../../assets/originals/d88ca7c4505d6ab694e6108051e1daaa3e6df1f87f3632b6cd26d8daa27b78ed.png)
+[Contexto 8](../../assets/originals/f0604ec0f441df78d24a41b6f5fa5ac7f608b6cb5e4e0338ebe2bf993131122c.png)
+
