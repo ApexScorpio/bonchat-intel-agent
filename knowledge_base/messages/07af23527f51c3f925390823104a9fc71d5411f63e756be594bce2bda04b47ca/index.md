@@ -19667,3 +19667,185 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/47ce11ef493e8c236f85ffe6b45357c8431667442bba85e39d2bafe31c0d41d7.png)
 [Contexto 8](../../assets/originals/3218c51565c98449144d763102ea692353eba9337b8e56a82c193d29f0b7661d.png)
 
+## Bloco 367
+
+[Imagem de contexto](../../assets/originals/b59a8d84d561115a48f23763e0dcfef81e60790919128a480b8d9484fa558d98.png)
+
+```text
+Gama, [2026.12.21 11:38]
+[ Foto ]
+
+Edgar, [2026.12.21 11:38]
+o melhor e falar com o gerente
+
+Rasaq, [2026.12.21 11:38]
+ola
+
+edmar, [2026.12.21 11:38]
+pode ser internet lenta viu
+
+Edgar, [2026.12.21 11:38]
+[ Foto ]
+
+Sérgio, [2026.12.21 11:39]
+Precisas de contactar o teu gestor para te ajudar a tratar este problema
+
+aelico, [2026.12.21 11:39]
+Bom dia pessoal
+
+Edgar, [2026.12.21 11:40]
+contacta o teu gestor para ele ver o que se passa
+
+priscila, [2026.12.21 11:40]
+[ Foto ]
+
+Anna, [2026.12.21 11:40]
+[ Foto ]
+
+priscila, [2026.12.21 11:40]
+Bom dia a todos
+
+Maria Maximiano, [2026.12.21 11:40]
+bom dia sigo naluta
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3218c51565c98449144d763102ea692353eba9337b8e56a82c193d29f0b7661d.png)
+[Contexto 2](../../assets/originals/fe9c9dfdcf8bd0837b870766a973a3d2a65dee6678c6535be527c669d729f60c.png)
+[Contexto 3](../../assets/originals/ff21a9ba976bb0565a4880a529e5a3da53a899601c012dee5225212a24d041ff.png)
+[Contexto 4](../../assets/originals/02117d449f169588e5e727bc11584437e28cee167659e4a633a4c841e27e52ea.png)
+[Contexto 5](../../assets/originals/c3ef37e74aa07a74488c67532554ef980f7d7f9c4fe64a70356125a1f97c8e2c.png)
+[Contexto 6](../../assets/originals/3b1723f406b1cef73912d19780862a3fa4ac110f78542b92ae3d89b9dae7f4d0.png)
+[Contexto 7](../../assets/originals/ece352443461b4cfc29c8ac1a59da3150d03fdba41e359d9553edd1b5e07a700.png)
+[Contexto 8](../../assets/originals/b59a8d84d561115a48f23763e0dcfef81e60790919128a480b8d9484fa558d98.png)
+
+## Bloco 368
+
+[Imagem de contexto](../../assets/originals/8c57f27395eb88bf7bd8ea43ff124ef1664b6ffcf0cecd3d9477060838b4dd1f.png)
+
+```text
+edmar, [2026.12.21 11:36]
+da uma olhadinha vc deve esta errando o numero,isso ka aconteceu comigo
+
+João lima, [2026.12.21 11:36]
+bom dia
+
+Raisley, [2026.12.21 11:37]
+bom dia
+
+Sérgio, [2026.12.21 11:37]
+[ Vídeo ]
+
+Salvador Costa, [2026.12.21 11:37]
+[ Foto ]
+
+edmar, [2026.12.21 11:37]
+e ai? conseguiu?
+
+Salvador Costa, [2026.12.21 11:37]
+Alguém sabe porque?
+
+Gama, [2026.12.21 11:38]
+[ Foto ]
+
+Edgar, [2026.12.21 11:38]
+o melhor e falar com o gerente
+
+Rasaq, [2026.12.21 11:38]
+ola
+
+edmar, [2026.12.21 11:38]
+pode ser internet lenta viu
+
+Edgar, [2026.12.21 11:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/56b3984ba7a4458854162de0c82d23c5f251a457b7d59d30611dfda67d41595a.png)
+[Contexto 2](../../assets/originals/b8c534d525363a080bd713fd74ed29cbed11a372c91e1d9303a45f164034251c.png)
+[Contexto 3](../../assets/originals/c114c4e46fed97313a7df82352c9facc5f8e195fc3297a09469e49743342dd08.png)
+[Contexto 4](../../assets/originals/c370203bcffdeecfb659b6d7d595f52dfe80884414c839f6f321d04d74157ed7.png)
+[Contexto 5](../../assets/originals/4a4aa88facda94eaaba606fd50fe40a8188d3c9cf78a180a04692b2731d6a755.png)
+[Contexto 6](../../assets/originals/f96e08ce8d6c8c2b496d115e6ebef6b8d3719f2df6ccc668655bdbb11f1fbfc9.png)
+[Contexto 7](../../assets/originals/52d1f5647ce1bd23a02b8a63f13a91216e88ceebf6d05678c441085f030e7dc8.png)
+[Contexto 8](../../assets/originals/8c57f27395eb88bf7bd8ea43ff124ef1664b6ffcf0cecd3d9477060838b4dd1f.png)
+
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/95a366006995a9b32666519220840f1a1dd283788f7e6126f037bc0e0b774ff3.png)
+
+```text
+Bravo, [2026.12.21 11:34]
+Esse código está inválido
+
+Paulo formiga, [2026.12.21 11:34]
+nao ta nada
+
+Eug, [2026.12.21 11:34]
+Agora deu certo
+
+Paulo formiga, [2026.12.21 11:35]
+573444
+
+Eug, [2026.12.21 11:35]
+Obrigado
+
+edmar, [2026.12.21 11:35]
+573444
+
+Edgar, [2026.12.21 11:35]
+não está nada.eu já tenho meu equipamento a funcionar
+
+edmar, [2026.12.21 11:35]
+ve se vc esta errando os numeros
+
+Eduardo, [2026.12.21 11:35]
+meu tá rodando também
+
+marylene, [2026.12.21 11:35]
+[ Foto ]
+
+Bravo, [2026.12.21 11:35]
+Já deu
+
+TIMI Mall — Administrador, [2026.12.21 11:35]
+🚀🚀🚀 Atenção, parceiros: faltam 25 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+edmar, [2026.12.21 11:36]
+da uma olhadinha vc deve esta errando o numero,isso ka aconteceu comigo
+
+João lima, [2026.12.21 11:36]
+bom dia
+
+Raisley, [2026.12.21 11:37]
+bom dia
+
+Sérgio, [2026.12.21 11:37]
+[ Vídeo ]
+
+Salvador Costa, [2026.12.21 11:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c57f27395eb88bf7bd8ea43ff124ef1664b6ffcf0cecd3d9477060838b4dd1f.png)
+[Contexto 2](../../assets/originals/a2189c3987e01f70676be024159fc0de5dbc83be6b72a92ead019e12c3d1f140.png)
+[Contexto 3](../../assets/originals/68326d0e253080af577201b780b634b68ee389082870d0b1f3a423479ff9ca69.png)
+[Contexto 4](../../assets/originals/1555b595e1bd2c9f38712a7ccef300d32f79915c4a00403f350d1597e2bfc8b2.png)
+[Contexto 5](../../assets/originals/964ebd518fd04f9f1cda039be804a7bab0a0e1fefd18542ed0481b343fe19296.png)
+[Contexto 6](../../assets/originals/a6c22b8f5384f56656778e977b60ff9c54fade460b9331585c5192a50d064804.png)
+[Contexto 7](../../assets/originals/5b2169770ff38837775b18bdfbfb522015c98a95ca908ae3d43cbccd0b116c55.png)
+[Contexto 8](../../assets/originals/95a366006995a9b32666519220840f1a1dd283788f7e6126f037bc0e0b774ff3.png)
+
