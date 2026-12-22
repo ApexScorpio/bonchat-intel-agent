@@ -4277,3 +4277,221 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/60146933de0389a35dee3259dbcb65833e7577b056cd67eb01ebd54467d1b14b.png)
 [Contexto 8](../../assets/originals/5250c6e82ba35dd8e046919020ab827efc5f50fb100a1f1f58eba23a224cd2bf.png)
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/b20f979a078a76f4adb182b1307d5f3f2712f82f2f31be1080f13230d08eca9e.png)
+
+```text
+AntonioBarreto, [2026.12.21 19:53]
+Boa noite
+
+Frank, [2026.12.21 19:53]
+[ Foto ]
+
+Said Ali, [2026.12.21 19:54]
+Boa noite 🙋😊🚴 presente
+
+santos, [2026.12.21 19:55]
+boa noite
+
+Valentim, [2026.12.21 19:55]
+boa noite
+
+Carlos Reis, [2026.12.21 19:56]
+Boa noite
+
+Rogéria mendes, [2026.12.21 19:56]
+boa noite
+
+Regina Marcelo, [2026.12.21 19:56]
+[ Foto ]
+
+Paulo, [2026.12.21 19:57]
+boa noite
+
+Oscar Miguel, [2026.12.21 19:58]
+boa noite
+
+Mendes, [2026.12.21 19:58]
+boa e
+
+Mendes, [2026.12.21 19:58]
+boa noite gente boa
+
+Sílvia Diogo, [2026.12.21 19:58]
+[ Foto ]
+
+ina, [2026.12.21 19:58]
+[ Foto ]
+
+isaque fernandes, [2026.12.21 19:59]
+boa noite a todos
+
+Sílvia Diogo, [2026.12.21 20:00]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5250c6e82ba35dd8e046919020ab827efc5f50fb100a1f1f58eba23a224cd2bf.png)
+[Contexto 2](../../assets/originals/9241296a37eb5fac3fe90cc968ea39fa7694dccc9f58f97030904578b3e17c67.png)
+[Contexto 3](../../assets/originals/2326dbe72ad86e3ec9f8a8ef28a1c4841f0491a727126e3a2a79a29164f01eb9.png)
+[Contexto 4](../../assets/originals/8d967c6a5331641ae454a65389ca5270a64b5bc3c724215453ba9277a4e64a7c.png)
+[Contexto 5](../../assets/originals/bd18828555b28d98a4f9b5f40727b22252b08152cd1ae752476a7a81d6291e75.png)
+[Contexto 6](../../assets/originals/8ca97b0617286b46ad4dd19d2814391ae62cbb389d10a9a2a6e004838ae1b9f8.png)
+[Contexto 7](../../assets/originals/22306f0c04556c21d5dcd6bbce66aa973941f88f39a0dd4eeaa4ee30e8c0ec74.png)
+[Contexto 8](../../assets/originals/b20f979a078a76f4adb182b1307d5f3f2712f82f2f31be1080f13230d08eca9e.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/89aea858613321801d600bf2aef2a6ac29e94e83c3d680a27e1bbb305d88adfa.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 19:41]
+🚀🚀🚀 Atenção, parceiros: faltam 20 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Marcia, [2026.12.21 19:41]
+[ Foto ]
+
+marinho, [2026.12.21 19:42]
+[ Foto ]
+
+Dora, [2026.12.21 19:42]
+olá parceiros timi
+
+coelho, [2026.12.21 19:44]
+Boa noite
+
+agnor, [2026.12.21 19:48]
+boa.noite
+
+Jamily Silva, [2026.12.21 19:51]
+Boa noite
+
+Joel ferros, [2026.12.21 19:52]
+boa noite
+
+Carlos Fernandes, [2026.12.21 19:52]
+ca estou
+
+kadu, [2026.12.21 19:53]
+[ Foto ]
+
+kadu, [2026.12.21 19:53]
+Meu salário na conta
+
+AntonioBarreto, [2026.12.21 19:53]
+Boa noite
+
+Frank, [2026.12.21 19:53]
+[ Foto ]
+
+Said Ali, [2026.12.21 19:54]
+Boa noite 🙋😊🚴 presente
+
+santos, [2026.12.21 19:55]
+boa noite
+
+Valentim, [2026.12.21 19:55]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b20f979a078a76f4adb182b1307d5f3f2712f82f2f31be1080f13230d08eca9e.png)
+[Contexto 2](../../assets/originals/56d1e165a6bc88dd83e45807b1c960eebfb6be15c1a5d8d329ac53c27feee442.png)
+[Contexto 3](../../assets/originals/e45481713a316030680f7f6ee9ae3109ac88d96e281448adcf21613e2e811d2f.png)
+[Contexto 4](../../assets/originals/fa2aa2faef4af208a27e8bf9c80abc9d4854a0272cb45b9d803710ba2d04d5e7.png)
+[Contexto 5](../../assets/originals/8368ce7ba3ec3e2dd977a3e92aafb9176bd90131efb846130cebd135b9923aa5.png)
+[Contexto 6](../../assets/originals/ad8c9a5785435f13706f3089fcd2bbfaf80385de72876d51512f7b215fcab8e0.png)
+[Contexto 7](../../assets/originals/1f0fe0d8a90d959a628d7548cfeaa08b725bd8d7c2d1239e7e112ec9f2d8b7a0.png)
+[Contexto 8](../../assets/originals/89aea858613321801d600bf2aef2a6ac29e94e83c3d680a27e1bbb305d88adfa.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/3436abfe00ccd0223fe1b6add0f75f5412412f7f556fb2332faf702ab2c76583.png)
+
+```text
+Sílvia Diogo, [2026.12.21 19:25]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.21 19:25]
+Bem-vindos todas as noites às 19:30 para se juntarem a nós e explorarmos mais conteúdos fantásticos sobre a TIMI! Na minha live, não só podes aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da live: 21 de dezembro de 2026 (segunda-feira), 19:30 - 20:30
+
+Link da live: https://www.youtube.com/live/vebNPWWjRbM?is=EybaxiFGAprhBQmW
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Bob, [2026.12.21 19:27]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+Bob, [2026.12.21 19:28]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Bob, [2026.12.21 19:28]
+🎉🎉🎉Através da comunicação presencial e da partilha de experiências, ajudar os membros da equipa a esclarecer dúvidas, melhorar capacidades e definir claramente a direção de desenvolvimento, reforçando ao mesmo tempo a coesão e a confiança da equipa.
+
+Esperamos que mais parceiros organizem ativamente reuniões presenciais e ajudem os membros da equipa com a sua própria experiência, para que a equipa cresça na comunicação e alcance melhores resultados na ação! 🚀
+
+TIMI Mall — Administrador, [2026.12.21 19:41]
+🚀🚀🚀 Atenção, parceiros: faltam 20 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Marcia, [2026.12.21 19:41]
+[ Foto ]
+
+marinho, [2026.12.21 19:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89aea858613321801d600bf2aef2a6ac29e94e83c3d680a27e1bbb305d88adfa.png)
+[Contexto 2](../../assets/originals/79279e3bc8ac350b353d81c251114b63fbd8130e14d0b19b954fddc45e4f869a.png)
+[Contexto 3](../../assets/originals/c676a9e8e6d164fc3676ec0d9a20cb69364ccde8dff9f5bd0b889c22ab8a7e90.png)
+[Contexto 4](../../assets/originals/68d12c6bc61657cd2f86300a3d8668d5b916b7ea27601b2abc1e75ce12a04e15.png)
+[Contexto 5](../../assets/originals/faf801f2b5738eadd9bf0517bf63d950a7f358d5e4bc2296a34baea1caaabb3f.png)
+[Contexto 6](../../assets/originals/3ea4802ea7b2880394d18fdc7ac0f08bb565b13e454fa357f586d2d91151f651.png)
+[Contexto 7](../../assets/originals/4ef4806a500fa778d5ab4e7898a183e598b4b62ffcf65c71fc0caf3faae4ad69.png)
+[Contexto 8](../../assets/originals/3436abfe00ccd0223fe1b6add0f75f5412412f7f556fb2332faf702ab2c76583.png)
+
