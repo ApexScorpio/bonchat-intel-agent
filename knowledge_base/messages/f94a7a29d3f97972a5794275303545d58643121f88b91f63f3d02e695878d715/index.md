@@ -6863,3 +6863,179 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/c2e23122e652f2c452fa36aaf661e8af14b76c07bdba1704ed4709fe6b35157c.png)
 [Contexto 9](../../assets/originals/865fb806def9b8e10aa0471ffc46113521e1f4e3371306ec01965dca51cbb793.png)
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/0eb3840c2c8dfbd1fdd328cf405b0d793c58e731464ff34d2910dea5cdd54ced.png)
+
+```text
+Tamires Lorrany, [2026.12.21 15:52]
+Olá Timi Brasil, passando aqui pra deixa registrado o meu carinho e agradecimento ao meu gestor James, por permitir que pudéssemos realizar uma confraternização de fim de ano com toda nossa equipe aqui Brasília, para nós esses momentos são muito importantes e valiosos, em nome de toda minha equipe Timi Brasil, obrigado 💚🚲
+
+Tamires Lorrany, [2026.12.21 15:53]
+[ Foto ]
+
+Marcio Souza, [2026.12.21 15:53]
+[ Foto ]
+
+Thiago Orlando, [2026.12.21 16:03]
+[ Foto ]
+
+Patrick Nunes, [2026.12.21 16:08]
+Muito obrigado. Meta alcançada agora é buscar a próxima meta N2.
+
+Gonçalo, [2026.12.21 16:16]
+boa tarde , uma pergunta, os 30 dólares por ser dia 21 , costuma cair quando?
+
+fabiane, [2026.12.21 16:20]
+[ Foto ]
+
+Oliver, [2026.12.21 16:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/865fb806def9b8e10aa0471ffc46113521e1f4e3371306ec01965dca51cbb793.png)
+[Contexto 2](../../assets/originals/ab3b6389872353496cbd86e5e34df96f6c348da7663aef4c4ca74b52db8590f9.png)
+[Contexto 3](../../assets/originals/7b17d1f2f51c1bd4aa3368fcda735dd38f7f927fbe1c63a0264e64c46786978d.png)
+[Contexto 4](../../assets/originals/73b624c57f363d13567b09675c5000701264ea596e1b06458166fea0738a4c5b.png)
+[Contexto 5](../../assets/originals/e0c92ec2e4b71df03ce8331bdd90225457e1a716f8ad61cfff108fb4b3ab74b1.png)
+[Contexto 6](../../assets/originals/3d149a108bdd4d6685c1435cfba50912f6822da143e8de9b49517a46922ebb9e.png)
+[Contexto 7](../../assets/originals/d3ccc4be76c038d3a1c5fbb160deca35b3337e07b412d0d5971ecfc243ccd36e.png)
+[Contexto 8](../../assets/originals/0eb3840c2c8dfbd1fdd328cf405b0d793c58e731464ff34d2910dea5cdd54ced.png)
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/c338fd882429e1e9c5c48ddf9017d08c755f5a23bad36485d2220388d0945ff7.png)
+
+```text
+Lazara Duarte, [2026.12.21 13:33]
+[ Foto ]
+
+Lanoria, [2026.12.21 13:39]
+[ Foto ]
+
+Ana Paula, [2026.12.21 13:39]
+.
+
+Gustavo Loureiro, [2026.12.21 13:45]
+parabéns é exemplo como estes que quero seguir, ajudar o próximo
+
+AntonioBarreto, [2026.12.21 14:41]
+Boa noite
+
+gelcripto, [2026.12.21 14:43]
+[ Foto ]
+
+gelcripto, [2026.12.21 14:44]
+parabéns ao Patrick por se tornar agente 1, vamos trabalhar forte e chegar ao agente 2 .
+
+Olivia, [2026.12.21 15:14]
+[ Foto ]
+
+Tamires Lorrany, [2026.12.21 15:52]
+Olá Timi Brasil, passando aqui pra deixa registrado o meu carinho e agradecimento ao meu gestor James, por permitir que pudéssemos realizar uma confraternização de fim de ano com toda nossa equipe aqui Brasília, para nós esses momentos são muito importantes e valiosos, em nome de toda minha equipe Timi Brasil, obrigado 💚🚲
+
+Tamires Lorrany, [2026.12.21 15:53]
+[ Foto ]
+
+Marcio Souza, [2026.12.21 15:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0eb3840c2c8dfbd1fdd328cf405b0d793c58e731464ff34d2910dea5cdd54ced.png)
+[Contexto 2](../../assets/originals/b8b8a7c7cf965abf61c3652efe276372ea53782c96bf4ec932595cd739681aee.png)
+[Contexto 3](../../assets/originals/bbdba34d9542bba8a10b2794817d81fc6e75a4defe80d5feffd5e4e201626d1c.png)
+[Contexto 4](../../assets/originals/4ff290f20fb0d830c148123cb38e12f53ed7698fdf870bd27b7c03ca6e330043.png)
+[Contexto 5](../../assets/originals/ad0f7316a1550c2b15d2061af4f8bc44af8aee7cc4988251f7c98f7a8e3e6788.png)
+[Contexto 6](../../assets/originals/3bedc416cebecf93e46636af6e51cd536fbabf1b54ed4dfcd03065b673db7a18.png)
+[Contexto 7](../../assets/originals/64ccdd3c158f5f46139abac4b782b87cd9c6447ff55bdd7d81d0f31c1eb4cc65.png)
+[Contexto 8](../../assets/originals/c338fd882429e1e9c5c48ddf9017d08c755f5a23bad36485d2220388d0945ff7.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/f110ee61247e69201aca9ed9fb35c7ea9a3f75d8bd65da9403c14a146156f4a2.png)
+
+```text
+Martins, [2026.12.21 11:28]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 11:33]
+🔥🔥🔥🔥🔥🔥
+
+Quaresma Vaz, [2026.12.21 11:57]
+Alexey responde no privado
+
+Wellington, [2026.12.21 12:22]
+[ Vídeo ]
+
+Wellington, [2026.12.21 12:23]
+Parabéns, Jessé, pela conquista da promoção a Agente Nível 1 da TIMI! Essa vitória é resultado da sua dedicação, iniciativa e vontade de crescer. Que este seja apenas o primeiro de muitos degraus alcançados. Continue firme, acreditando no seu potencial e buscando novos desafios. Sucesso nessa nova etapa! Vamos em frente!
+
+Jessé, [2026.12.21 12:55]
+obrigado meu querido!
+
+Leninha, [2026.12.21 12:56]
+Olá a todos! Sou a Leninha.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Costinha, [2026.12.21 12:59]
+Olá a todos! Sou a Costinha.
+
+Hoje, consegui ajudar o meu colega de equipa Leninha a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+jean alexsander, [2026.12.21 13:04]
+As tuas recompensas:
+
+- Recompensa pela promoção a agente júnior: 80 USD
+- Recompensa S Elite de agente júnior: 150 USD
+- Recompensa pela promoção a agente de nível 1: 120 USD
+- Recompensa S Elite de agente de nível 1: 150 USD
+
+Total: 80 + 120 + 150 + 150 = 500 USDT
+
+Além disso, também recebeste 3 números para o sorteio de 1 de janeiro no grupo de agentes de elite: 7 - 8 - 9.
+
+TIMI, [2026.12.21 13:25]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:25]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Alisson Medeiros, [2026.12.21 13:27]
+Olá a todos, sou o Alisson.
+
+Hoje ajudei com sucesso o membro da minha equipa, o Ramon, a subir a S Elite!
+
+💰 Recebi com sucesso 200 USDT de recompensa de formação de elite! 💰
+
+💰 Subi com sucesso a agente nível 2 e recebi 200 USDT de recompensa de subida! 💰
+
+Lazara Duarte, [2026.12.21 13:33]
+[ Foto ]
+
+Lanoria, [2026.12.21 13:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/70549d793a96126b9f5bf67453021e55f91a2df071f6a62dd19eacb0c3b3e61f.png)
+[Contexto 2](../../assets/originals/4ff6a94967a4320c618f95df3c63b8b3f8eb536ee64dc807cfc7012f144adaee.png)
+[Contexto 3](../../assets/originals/0d05bcc6de8252bc88fcf7968f87afbd8f42d6b86f2af2278a1f6c068d0d52aa.png)
+[Contexto 4](../../assets/originals/f623b1589670f3e5346fa645133e9bcfefd0cc35fb0dae18dd0f1a88679b11c5.png)
+[Contexto 5](../../assets/originals/93a0b2cabef2be56744ac416a73a5f1ef828983f33025dba002844fdb1239514.png)
+[Contexto 6](../../assets/originals/3b54616d6445bf33a7bf08e5ff14e74962d4295ec3157b2ecdb38a59d9f9c11e.png)
+[Contexto 7](../../assets/originals/bd65e636b5a2bbb7df0d85dbf50b74a8b4eb3d234f17e7dc0ad4183c7b65ad31.png)
+[Contexto 8](../../assets/originals/f110ee61247e69201aca9ed9fb35c7ea9a3f75d8bd65da9403c14a146156f4a2.png)
+
