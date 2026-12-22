@@ -9793,3 +9793,238 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a467f9a5e7b09b73c79848a74dc3ab8862363b04abe260a94e40a2996fe2629d.png)
 [Contexto 8](../../assets/originals/31b0b760772cf1c4dcd7d78284664bc4bf68dd67b533869aa90c338ceff13fa9.png)
 
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/8db12ac276b98cba8808121e07d30ff41775ac0ed777518b0dd67e088eab2529.png)
+
+```text
+Mendes, [2026.12.21 19:31]
+boa noite
+
+Ana pimpão, [2026.12.21 19:31]
+Boa noite
+
+Fátima Pires, [2026.12.21 19:31]
+Força 👏👏
+
+André, [2026.12.21 19:31]
+754754
+
+Fabio, [2026.12.21 19:31]
+[ Foto ]
+
+Marisa Silva, [2026.12.21 19:32]
+Boa noite 💪🏽
+
+Fabi123, [2026.12.21 19:32]
+Obrigada 😊
+
+Fabio, [2026.12.21 19:32]
+[ Foto ]
+
+Fabio, [2026.12.21 19:32]
+Obrigado TIMI!
+estamos juntos
+
+pedrini, [2026.12.21 19:32]
+boa noite
+
+João lima, [2026.12.21 19:32]
+boa noite pessoal
+
+Mendes, [2026.12.21 19:32]
+força 💪
+
+Maria Maximiano, [2026.12.21 19:33]
+presente
+
+Yolanda, [2026.12.21 19:33]
+obrigada
+
+fil4u, [2026.12.21 19:33]
+[ Foto ]
+
+peres, [2026.12.21 19:33]
+presente
+
+Yolanda, [2026.12.21 19:33]
+obrigado
+
+Sérgio, [2026.12.21 19:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31b0b760772cf1c4dcd7d78284664bc4bf68dd67b533869aa90c338ceff13fa9.png)
+[Contexto 2](../../assets/originals/b66b1704351a54ae2618d8b154682f0ac5a554f0eadd766818588f714a0a638c.png)
+[Contexto 3](../../assets/originals/c676a641396a4612c3c1ee71ce1137857265f0fc211013160f6a436a567ad01c.png)
+[Contexto 4](../../assets/originals/bf8d71a70a66111ce01bbfecba1194d2eb3b515736f6a3eab064a67aa69d407c.png)
+[Contexto 5](../../assets/originals/8f6a18877f2bf5a9a9f372afd81ec4b90302b7ae2fd3f32a02feaf66edd1e9fa.png)
+[Contexto 6](../../assets/originals/e17af781e97d98b80622a8226d298d96410ed043574a4a58fa9a7fe72d60a695.png)
+[Contexto 7](../../assets/originals/51614d43962ab015b246f1dbed7b2ad730c93c4c08a600cb4db0399259cbecbe.png)
+[Contexto 8](../../assets/originals/8db12ac276b98cba8808121e07d30ff41775ac0ed777518b0dd67e088eab2529.png)
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/457c8590cb4f9b97ffb1dd8e8359e9d05a8e3ab7937dcd8a95c073af932ac558.png)
+
+```text
+Pandora, [2026.12.21 19:27]
+boa tarde!
+
+viana, [2026.12.21 19:27]
+Boa noite a todos
+
+Ildefonso, [2026.12.21 19:28]
+boa noite
+
+miss, [2026.12.21 19:28]
+Fantástico hoje vi muitos colegas a receber o salário de agente 👏🏻👏🏻
+
+vera rodregues, [2026.12.21 19:28]
+boa semana
+
+RM, [2026.12.21 19:28]
+[ Foto ]
+
+RM, [2026.12.21 19:28]
+aí esta ele..
+Obrigado
+
+Fátima Pires, [2026.12.21 19:28]
+Todos não percebem português
+
+Vieira, [2026.12.21 19:29]
+boa noite
+
+PADRINHO, [2026.12.21 19:29]
+Nem Françês quanto mais Alemão
+
+Meire, [2026.12.21 19:29]
+tem jeito nao muitos nao aprendem ..
+
+Perseverança, [2026.12.21 19:29]
+estou a caminho de receber salário também
+
+myrella, [2026.12.21 19:29]
+[ Foto ]
+
+miss, [2026.12.21 19:30]
+Quantos membros tem a tua equipa atualmente
+
+Fabi123, [2026.12.21 19:30]
+Qual o código da tarde?
+
+Valquria, [2026.12.21 19:31]
+Boa tarde!
+
+Yolanda, [2026.12.21 19:31]
+até o final de 2026 eu irei me tornar agente número 1
+💪🙏
+
+Aliona Frunza, [2026.12.21 19:31]
+Boa noite
+
+Mendes, [2026.12.21 19:31]
+boa noite
+
+Ana pimpão, [2026.12.21 19:31]
+Boa noite
+
+Fátima Pires, [2026.12.21 19:31]
+Força 👏👏
+
+André, [2026.12.21 19:31]
+754754
+
+Fabio, [2026.12.21 19:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca36ce557e748913c4e4425a1d8a8747cd33318c9fd76be8742697f54806d563.png)
+[Contexto 2](../../assets/originals/972531ab6b1de2658a885107292424ab4a77c10cd5cbc13d126eef692ac66f7d.png)
+[Contexto 3](../../assets/originals/038c2b62a968ca5b9b794b243076ef9b10d4b7ec5db664a166f6c0705999f434.png)
+[Contexto 4](../../assets/originals/bf21cfdcfd1f9b4f020d0fd2cf560f3bab6f457909c20bd4ba907ffd115508da.png)
+[Contexto 5](../../assets/originals/d8cc29dabd07965fcf58e1f5f35bd7dbe7ce6eb1a90e83147cf59e86e860e102.png)
+[Contexto 6](../../assets/originals/dcedd1757b64346990ae150eea116d8316289c56f0599cdd9d1cedb4d1c74e6b.png)
+[Contexto 7](../../assets/originals/e785561b46156bed3e421246af3161c039db46ead3b9a97fa73401cdea9460a3.png)
+[Contexto 8](../../assets/originals/457c8590cb4f9b97ffb1dd8e8359e9d05a8e3ab7937dcd8a95c073af932ac558.png)
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/a68f581c0cbeeb395d69f79db81935c79c463a5cd1afbf2d6eea60fe72287166.png)
+
+```text
+Camala Té, [2026.12.21 19:24]
+[ Foto ]
+
+Camala Té, [2026.12.21 19:24]
+[ Foto ]
+
+Rodrigues, [2026.12.21 19:24]
+Boa tarde
+
+Mónica Pinheiro, [2026.12.21 19:24]
+boa noiteeeeee
+
+Eduardo, [2026.12.21 19:25]
+boa tarde a todos
+
+TIMI--NO.08, [2026.12.21 19:25]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 19:25]
+🎉🎉🎉Parabéns ao Rui pela promoção a S Elite!
+💰 Obteve com sucesso 300 USDT de recompensa Elite por formação de equipa! 💰
+
+Ailine, [2026.12.21 19:25]
+boa tarde
+
+Miguel, [2026.12.21 19:26]
+boa noite a todos
+
+Fátima Pires, [2026.12.21 19:26]
+[ Foto ]
+
+ira, [2026.12.21 19:26]
+boa tarde a todos
+
+Paulo Gabriel, [2026.12.21 19:26]
+Boa noite
+
+Santiago, [2026.12.21 19:27]
+[ Foto ]
+
+Santiago, [2026.12.21 19:27]
+Boa noite salário de agente recebido
+
+Pandora, [2026.12.21 19:27]
+boa tarde!
+
+viana, [2026.12.21 19:27]
+Boa noite a todos
+
+Ildefonso, [2026.12.21 19:28]
+boa noite
+
+miss, [2026.12.21 19:28]
+Fantástico hoje vi muitos colegas a receber o salário de agente 👏🏻👏🏻
+
+vera rodregues, [2026.12.21 19:28]
+boa semana
+
+RM, [2026.12.21 19:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/457c8590cb4f9b97ffb1dd8e8359e9d05a8e3ab7937dcd8a95c073af932ac558.png)
+[Contexto 2](../../assets/originals/39a84a3bdab9d99506482484e58e4aa393f7ee57ca0da07106db898abfedb0ee.png)
+[Contexto 3](../../assets/originals/8818281e89879a8131bdcd20fb4a83bc27b5931ab8c3b456769dbe6054c8a03d.png)
+[Contexto 4](../../assets/originals/658cd3983ecd63253ff2a6ee49d2c66663d4dbb60ac607693ae2feaad6c8b162.png)
+[Contexto 5](../../assets/originals/da53b5f39f49a9c7b79e2c755289d11fc6e1396652e4b1493ea7143f9e965665.png)
+[Contexto 6](../../assets/originals/eb3cee9a6e118f4ade454ae11d89a65ba7d0df6be90caf18c15cc06c7158d181.png)
+[Contexto 7](../../assets/originals/e5bb4575ab43f85d172f3656398693c18edaf2fe6b7a2a4a1f81dc760945bd19.png)
+[Contexto 8](../../assets/originals/a68f581c0cbeeb395d69f79db81935c79c463a5cd1afbf2d6eea60fe72287166.png)
+
