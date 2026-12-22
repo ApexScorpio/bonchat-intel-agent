@@ -581,3 +581,202 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/6d183ee4c6c320fdc00594f1dda35c48695196f8fca39d27e02405e9a206cb36.png)
 [Contexto 9](../../assets/originals/9e9770a4413311794126dbcc19e6c27bc594e0456d4150dd1566a40e372ad59c.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/ad977240c8676a6bbfc560ca9ae971ced97ebe6204cd6ea3c040c7087bb4beba.png)
+
+```text
+Rodrigo Carvalho, [2026.12.21 19:27]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.21 19:27]
+Pagamento realizado muito obrigado
+
+Marcia, [2026.12.21 19:41]
+[ Foto ]
+
+Daisy, [2026.12.21 19:44]
+Boa noite
+
+Daisy, [2026.12.21 19:44]
+[ Foto ]
+
+Svitlana, [2026.12.21 19:44]
+[ Foto ]
+
+Daisy, [2026.12.21 19:44]
+Salário recebido, obrigado ☺️
+
+Svitlana, [2026.12.21 19:44]
+obrigado Theodore salário recebido
+
+Andrei Marjineanu, [2026.12.21 19:47]
+salario recebido
+
+cavalcante, [2026.12.21 19:47]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.21 19:48]
+obrigado Theodore
+
+cavalcante, [2026.12.21 19:48]
+Salário recebido obrigada
+
+Bruno, [2026.12.21 19:48]
+[ Foto ]
+
+Bruno, [2026.12.21 19:48]
+salário recebido
+
+Andreia, [2026.12.21 19:52]
+[ Foto ]
+
+Frank, [2026.12.21 19:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e9770a4413311794126dbcc19e6c27bc594e0456d4150dd1566a40e372ad59c.png)
+[Contexto 2](../../assets/originals/08df79b02a06945f832cb29814b5ee157c656079d0edeb9ae601351a88b4806d.png)
+[Contexto 3](../../assets/originals/1ec49e4363a47bb55ad542423b12ca39dd2a9e03d9ace569a23bc010ac20db28.png)
+[Contexto 4](../../assets/originals/8cfab71fa1febf98921bb41e909c58cbae09c459460af405d3eb963303fccf7b.png)
+[Contexto 5](../../assets/originals/ed743003d8fe9687daf6fb7e6a16eaf32afac155275e2360cc104ae2b00b2ffb.png)
+[Contexto 6](../../assets/originals/c60ea5c5e8a233238f45540e4aa9e0365a6ad93b35860f664a83449fe7067619.png)
+[Contexto 7](../../assets/originals/44043e6bb95d57ef4d7c0c5347867f76e5b9daac059f34a803d3706a125dcb08.png)
+[Contexto 8](../../assets/originals/ad977240c8676a6bbfc560ca9ae971ced97ebe6204cd6ea3c040c7087bb4beba.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/5dc13ab0a099f34b1237049227e8930feb754fc31bb050a14332b508e732fa10.png)
+
+```text
+Gil, [2026.12.21 18:25]
+[ Foto ]
+
+Diogo maia, [2026.12.21 18:52]
+Salário recebido obrigado
+
+Diogo maia, [2026.12.21 18:52]
+[ Foto ]
+
+Ludovino, [2026.12.21 18:54]
+[ Foto ]
+
+Ludovino, [2026.12.21 18:54]
+Salário de Agente Recebido
+
+FabioPires, [2026.12.21 19:10]
+Boa noite a todos
+
+Brice Cunha, [2026.12.21 19:11]
+[ Foto ]
+
+Brice Cunha, [2026.12.21 19:11]
+Salário Pago.
+
+Carlos Brandão, [2026.12.21 19:15]
+💲👏
+
+Brice Cunha, [2026.12.21 19:19]
+Vantagens de ser Agente.
+
+Mónica Pinheiro, [2026.12.21 19:25]
+boa noite
+
+Santiago, [2026.12.21 19:26]
+[ Foto ]
+
+Santiago, [2026.12.21 19:26]
+Boa noite salário de agente recebido
+
+Rodrigo Carvalho, [2026.12.21 19:27]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.21 19:27]
+Pagamento realizado muito obrigado
+
+Marcia, [2026.12.21 19:41]
+[ Foto ]
+
+Daisy, [2026.12.21 19:44]
+Boa noite
+
+Daisy, [2026.12.21 19:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad977240c8676a6bbfc560ca9ae971ced97ebe6204cd6ea3c040c7087bb4beba.png)
+[Contexto 2](../../assets/originals/f1eba3203b0a311875e308e0ec551f20d8ef197a52424bfeeda7025bd6515b76.png)
+[Contexto 3](../../assets/originals/54293cf7e2b18896dfbef96f234379e0a825c05d19fdc13fd999b8f65bc54f2d.png)
+[Contexto 4](../../assets/originals/1f7ddbf0c8c590c36edbc5bfc0c8c6bfa4f3eeb791ff7758e566692ea0c28d0b.png)
+[Contexto 5](../../assets/originals/495e44077fd123b458fc04b75b7c15336c3c4bb626ceca4cdeed712b2d3d0525.png)
+[Contexto 6](../../assets/originals/cc62ebc129311856b2e7c95751f78b230b560dc8217ea472b8f68f90760486d1.png)
+[Contexto 7](../../assets/originals/ce4d0b02b6582ba58cb1fa5b5df23cdb00f0be604fce7015b74034b956e0d0ab.png)
+[Contexto 8](../../assets/originals/5dc13ab0a099f34b1237049227e8930feb754fc31bb050a14332b508e732fa10.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/73ac58c73465923a6188cd5a9f43a6c9f753afd42502660c44afcedaa996552b.png)
+
+```text
+Rosamila, [2026.12.21 17:34]
+[ Foto ]
+
+Rosamila, [2026.12.21 17:34]
+Salário recebido, obrigada chefe
+
+D. Reis, [2026.12.21 17:47]
+Sou o Diogo e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+Entre comissões obtidas pelo recrutamento o meu salário de ajente e ajudas a membros recebi 361 usds
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121x7 = 847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+Espero que ele ganhe o prémio de gestor dos 400.000 dólares 👍😎
+
+D. Reis, [2026.12.21 17:47]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.21 17:50]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.21 17:50]
+salario recebido . Obrigado  Patrão
+
+Fernanda, [2026.12.21 17:51]
+Salário recebido também por aqui. Obrigada.
+
+Deus, [2026.12.21 17:59]
+[ Foto ]
+
+Deus, [2026.12.21 17:59]
+salário recebido
+
+Gil, [2026.12.21 18:25]
+[ Foto ]
+
+Diogo maia, [2026.12.21 18:52]
+Salário recebido obrigado
+
+Diogo maia, [2026.12.21 18:52]
+[ Foto ]
+
+Ludovino, [2026.12.21 18:54]
+[ Foto ]
+
+Ludovino, [2026.12.21 18:54]
+Salário de Agente Recebido
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5dc13ab0a099f34b1237049227e8930feb754fc31bb050a14332b508e732fa10.png)
+[Contexto 2](../../assets/originals/97db44a6005ba4f3fdcb3e1cd4c71a0adc11c60fdf96ff7a1b1e89b0b0c81fdc.png)
+[Contexto 3](../../assets/originals/ee8ede78b0d74f45daa6a2b6645a126db97ef8ad0ff782473cea401e77804c82.png)
+[Contexto 4](../../assets/originals/d22db8a6631b0e5c5a710ab8191625dfbda6fe584e5918558284c62913cfd5cc.png)
+[Contexto 5](../../assets/originals/cb15613e22ba2d78cf8a710dd288531b6327a476bf4dbcee9e00d950c0e2af0a.png)
+[Contexto 6](../../assets/originals/02fa5d136d9630e210e7b23ebca24f4cd8dace8924692e252fd22fd3f15ef6fa.png)
+[Contexto 7](../../assets/originals/0ee3cce6bdc5cd40f6f6f7d087711e24b999272c45f0c07f54a81d8dff825b11.png)
+[Contexto 8](../../assets/originals/73ac58c73465923a6188cd5a9f43a6c9f753afd42502660c44afcedaa996552b.png)
+
