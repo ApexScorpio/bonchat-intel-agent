@@ -390,3 +390,268 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/955d5ffa244e57e58a376fb859ac93096dc14c5807b6a39559beee842c9fee8d.png)
 [Contexto 8](../../assets/originals/ccc150b585dbc8be90d8bc7fd9709d7ad6f7128ddc9be6261019372bd2e77299.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/d6bd35be801ff1cba08c368b8f832a8bacd34784715efe047d0f06c9c0f3bdac.png)
+
+```text
+Isis, [2026.12.21 21:01]
+[ Foto ]
+
+luckmorais, [2026.12.21 21:01]
+Boa
+
+Vanessa, [2026.12.21 21:01]
+Parabéns a todos
+
+Pedro Barbosa, [2026.12.21 21:01]
+Essa lista de número são de todos os agentes da timi ?
+
+Yolanda, [2026.12.21 21:02]
+gestor Theodore o maior 💪
+
+maria quintinhas, [2026.12.21 21:03]
+reunião  no 068 a gora mesmo bora la psoal
+
+FabioPires, [2026.12.21 21:03]
+Boa noite
+
+Bruna Mendes, [2026.12.21 21:04]
+Boa noite
+
+Eduardo nacarati, [2026.12.21 21:05]
+Olá a todos, sou o Eduardo.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT de recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigado ao meu convidador Clarce, ao agente da equipa Frederico e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos! 👏
+
+Cristiana Calixto, [2026.12.21 21:05]
+parabéns Liliana
+
+perdomo, [2026.12.21 21:05]
+boa noites a tudos
+
+Eduardo nacarati, [2026.12.21 21:05]
+[ Foto ]
+
+abel orlando, [2026.12.21 21:06]
+A mim não me saiu nada desta vez, mas pra próxima terei mais sorte 😊
+
+Iris, [2026.12.21 21:06]
+[ Foto ]
+
+Marques, [2026.12.21 21:08]
+Sou o 676, ganhei um vale de 50 usdt
+
+PMoraes, [2026.12.21 21:08]
+😎 quem sabe levo um também na próxima
+
+Yolanda, [2026.12.21 21:11]
+vou orar para você atingir o seu objetivo 💪
+
+PMoraes, [2026.12.21 21:11]
+Eu recebo!!! 😍
+
+Yolanda, [2026.12.21 21:12]
+Amém 🙌
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ccc150b585dbc8be90d8bc7fd9709d7ad6f7128ddc9be6261019372bd2e77299.png)
+[Contexto 2](../../assets/originals/bdfa1e9ed00421e8c66ff0e76bf75ca7606293689ab80e083e53514a67c193b6.png)
+[Contexto 3](../../assets/originals/34f3a287b9d8fc297a74765c5cd5c13c54114d6b0454a7ed797108ec7f316e01.png)
+[Contexto 4](../../assets/originals/843f64f64fb64c26c85254cdaa712b39e17cecd5eb0c8d6d0c8e87c2da3a3767.png)
+[Contexto 5](../../assets/originals/dc1204291d8b23c6893b08389c35cbefd0534cd7ed5748028d7c5e8887e36765.png)
+[Contexto 6](../../assets/originals/b85202bd19b8837cf1f8153174385d5fbe165cdf64b7bbf5d7c6bf8f1faff64b.png)
+[Contexto 7](../../assets/originals/d65efbd72c22bf3e59f3dbccd2629cf9d055595d2f8ea1afc5c0db7702c87184.png)
+[Contexto 8](../../assets/originals/d6bd35be801ff1cba08c368b8f832a8bacd34784715efe047d0f06c9c0f3bdac.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/5dd92a2d4405f8084a0249bba0a86f90857294761340880c04e44cbc8552eb9c.png)
+
+```text
+Diamantino, [2026.12.21 20:55]
+parabens liliana
+
+gilliardsoares, [2026.12.21 20:55]
+onde eu vejo o resultado?
+
+Alicia, [2026.12.21 20:55]
+Parabéns a todos os ganhadores
+
+Paulo Ramalho, [2026.12.21 20:55]
+parabens a liliana
+
+Uellington Silvestre, [2026.12.21 20:55]
+Parabéns a todos ganhadores
+
+Paulo Ramalho, [2026.12.21 20:55]
+parabens a todos
+
+Silva, [2026.12.21 20:56]
+A agentes k vão ver desenhos animados no novo televisor 🤣. MTs parabéns a quem ganhou alguma coisa 🙏👍
+
+Alisson Medeiros, [2026.12.21 20:56]
+Parabéns aos ganhadores 🤩
+
+Wellington, [2026.12.21 20:56]
+parabéns aos ganhadores
+
+Lucia, [2026.12.21 20:57]
+Parabéns a todos ganhadores
+
+Castro, [2026.12.21 20:57]
+Parabéns aos vencedores
+
+Anubis, [2026.12.21 20:57]
+Parabéns aos vencedores
+
+Miguel Dias, [2026.12.21 20:57]
+Muitos parabéns
+
+Jose Antonio, [2026.12.21 20:58]
+Parabéns aos vendedores
+
+jociel soares, [2026.12.21 20:59]
+parabéns ao vecendores dos prêmios.
+
+Yolanda, [2026.12.21 21:00]
+parabéns a todos os agentes e principalmente a agente que ganhou o iPhone 
+🎉🎉🎉🎉🎉
+
+Iza, [2026.12.21 21:00]
+Meus parabéns, galera de trabalho 💪🏾🚀🚀😍🤑🤑
+
+Tamires Lorrany, [2026.12.21 21:01]
+[ Foto ]
+
+Rui Santos, [2026.12.21 21:01]
+Parabéns Liliana mais um premio para a nossa equipa 😎😎👏👏💪💪✌✌
+
+Isis, [2026.12.21 21:01]
+[ Foto ]
+
+luckmorais, [2026.12.21 21:01]
+Boa
+
+Vanessa, [2026.12.21 21:01]
+Parabéns a todos
+
+Pedro Barbosa, [2026.12.21 21:01]
+Essa lista de número são de todos os agentes da timi ?
+
+Yolanda, [2026.12.21 21:02]
+gestor Theodore o maior 💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6bd35be801ff1cba08c368b8f832a8bacd34784715efe047d0f06c9c0f3bdac.png)
+[Contexto 2](../../assets/originals/d47e0269b7f31518b6b8461ad75f9318252b7db4972bb9f5dced3139d5a2a358.png)
+[Contexto 3](../../assets/originals/6d6faf29fbc0b5a74a8de95af081dc908c277c517ee4e8d679b001378b042723.png)
+[Contexto 4](../../assets/originals/8cffc79dc30b1c138f9619bfaaadc0a319598b7576af8813dc7d752facd29a72.png)
+[Contexto 5](../../assets/originals/f5bf46be41464e0ae931d789978605d6484f3833d65f98c030da2c4fd3fad43c.png)
+[Contexto 6](../../assets/originals/727247f0f6d6f3ef4922336c63715f5f4e8122f5d530173cd8580690b8241de6.png)
+[Contexto 7](../../assets/originals/4b55098da564c605351b334a2591ae48c3d67c419a10202d208f7aecea2a3344.png)
+[Contexto 8](../../assets/originals/5dd92a2d4405f8084a0249bba0a86f90857294761340880c04e44cbc8552eb9c.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/746cd44fddea388afefaafec4ebe9a4a837d379790f6e495b03278a3dfff72d1.png)
+
+```text
+Paula, [2026.12.21 20:52]
+parabéns a todos os vencedores 👏👏👏👏🥳
+
+Fabíola Mourão, [2026.12.21 20:52]
+Parabéns aos vencedores
+
+maria quintinhas, [2026.12.21 20:52]
+eu não  ganhei nada n tive direito😥
+
+Fabíola Mourão, [2026.12.21 20:52]
+Esperarei para a próxima oportunidade
+
+Ferr.:, [2026.12.21 20:52]
+Ufa na fé
+
+Ferr.:, [2026.12.21 20:52]
+[ Foto ]
+
+Eduardo nacarati, [2026.12.21 20:52]
+aqui tem chekim
+
+JCalor, [2026.12.21 20:53]
+Obrigado, para ti e para toda a equipa corporativa da TIMI e todos os gestores, um Santo e Feliz Natal 🫡
+
+Que tenham muitas prendas, este ano é mais recheado devido à TIMI 💚
+
+Um muito obrigado 🤝
+
+Milton, [2026.12.21 20:53]
+[ Foto ]
+
+gomes, [2026.12.21 20:53]
+Parabéns pessoal
+
+Any_123, [2026.12.21 20:53]
+Feliz natal a todos 🥳🥳
+
+Santiago, [2026.12.21 20:53]
+Boa noite
+
+JCalor, [2026.12.21 20:54]
+e parabéns aos parceiros vencedores 🥳
+
+Quaresma, [2026.12.21 20:54]
+obrigado Jonathan 
+eu nesta promoção consegui 1 parceiro e ainda irei meter outro
+
+Any_123, [2026.12.21 20:54]
+Ganhaste iPhone?
+
+Ramos, [2026.12.21 20:54]
+o próximo sorteio eu ganho 
+não estava na lista pois não atingi o objetivo 
+mas certeza no próximo sorteio estarei com números de sorteio 
+parabéns a quem foi sorteado
+
+Diamantino, [2026.12.21 20:55]
+parabens liliana
+
+gilliardsoares, [2026.12.21 20:55]
+onde eu vejo o resultado?
+
+Alicia, [2026.12.21 20:55]
+Parabéns a todos os ganhadores
+
+Paulo Ramalho, [2026.12.21 20:55]
+parabens a liliana
+
+Uellington Silvestre, [2026.12.21 20:55]
+Parabéns a todos ganhadores
+
+Paulo Ramalho, [2026.12.21 20:55]
+parabens a todos
+
+Silva, [2026.12.21 20:56]
+A agentes k vão ver desenhos animados no novo televisor 🤣. MTs parabéns a quem ganhou alguma coisa 🙏👍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5dd92a2d4405f8084a0249bba0a86f90857294761340880c04e44cbc8552eb9c.png)
+[Contexto 2](../../assets/originals/ed91c7c81a78139856c935465021e7fb19224f341158f724cb6aac43816f406e.png)
+[Contexto 3](../../assets/originals/7d109a5b339751ed4bea1a84cb27968fec90542da7c8b9d16a8e05b1298a8085.png)
+[Contexto 4](../../assets/originals/7fa6bd2546176d224af296b97b990efe5d5bcd999336cdeaf041b45c313e5c05.png)
+[Contexto 5](../../assets/originals/8bd4443f78009cc1d78df709b1a0b41ea35bdcd4367f29fb285b3d1f117f977c.png)
+[Contexto 6](../../assets/originals/b1e19ce4e68d0873d34504627018290d274c6f913ba169541b10b49008ecbb5e.png)
+[Contexto 7](../../assets/originals/c5d7e28656e001af69b286be934dea8835e0f14db3edcbb0e434cfeafba7badf.png)
+[Contexto 8](../../assets/originals/746cd44fddea388afefaafec4ebe9a4a837d379790f6e495b03278a3dfff72d1.png)
+
