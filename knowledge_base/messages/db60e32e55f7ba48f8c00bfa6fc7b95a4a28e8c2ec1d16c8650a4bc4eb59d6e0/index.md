@@ -10175,3 +10175,201 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/92ce529d46bb416fd6d9819c730778cbbc30322f61115f10f0432627c0e3d7f8.png)
 [Contexto 8](../../assets/originals/c1bf552f656a623cdef394c4bb02e339ac4145131e6a4aa56c69cc3ef644ec36.png)
 
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/eaca9629296ff51a26c30b189a7895967319dee47033f3982621098a18c6ab01.png)
+
+```text
+TIMI--NO.08, [2026.12.21 19:00]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 19:01]
+Obter este rendimento estável não é complicado: basta recrutar 5 parceiros para ser promovido a agente de nível 1 e receber o salário de agente nos dias 1, 11 e 21 de cada mês.
+
+TIMI--NO.08, [2026.12.21 19:01]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 19:01]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 19:01]
+Além disso, nos dias 1, 11 e 21 de cada mês, às 20:00, todos podem ainda participar no sorteio exclusivo do grupo de agentes e ganhar um iPhone 18!
+
+TIMI--NO.08, [2026.12.21 19:03]
+O Natal está a chegar. Espero que, ao organizarem racionalmente as vossas despesas pessoais, possam também utilizar o rendimento efetivamente recebido para preparar um presente especial à família, dar uma surpresa aos filhos, oferecer um pouco de carinho aos pais, ou partilhar um jantar acolhedor com o parceiro.
+
+TIMI--NO.08, [2026.12.21 19:03]
+O valor de um presente não está no preço, mas no carinho e na atenção que contém.
+
+TIMI--NO.08, [2026.12.21 19:04]
+O sentido de trabalhar arduamente não está apenas em melhorar a própria vida, mas também em poder proporcionar melhores condições de vida à família e dar-lhe mais companhia e cuidado.
+
+TIMI--NO.08, [2026.12.21 19:05]
+A seguir, vou explicar-vos a organização concreta da presente campanha da TIMI Mall.
+
+TIMI--NO.08, [2026.12.21 19:06]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 19:07]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 19:07]
+Os parceiros que ainda não tenham comprado anteriormente o pacote de boas-vindas para novos membros e que reúnam as condições da campanha podem aproveitar a última oportunidade para conhecer em detalhe as regras de participação desta campanha.
+
+TIMI--NO.08, [2026.12.21 19:07]
+Explicação dos rendimentos desta campanha:
+
+TIMI--NO.08, [2026.12.21 19:07]
+Parceiro comum: pagamento de 100 USDT, total previsto de capital e juros em 3 dias de 125,55 USDT.
+
+TIMI--NO.08, [2026.12.21 19:07]
+Agente: pagamento de 100 USDT, total previsto de capital e juros em 3 dias de 145,55 USDT.
+
+TIMI--NO.08, [2026.12.21 19:07]
+Referenciador: se reunir as condições, pode obter 10% de comissão de recomendação.
+
+TIMI--NO.08, [2026.12.21 19:08]
+Relativamente à comissão de recomendação, é necessário esclarecer especialmente que, mesmo que o mesmo parceiro compre várias vezes, o referenciador pode obter a comissão correspondente de acordo com as regras da campanha, não se limitando apenas à primeira compra.
+
+TIMI--NO.08, [2026.12.21 19:08]
+Além disso, esta campanha da TIMI Mall destina-se apenas aos parceiros TIMI elegíveis; as pessoas que ainda não aderiram à TIMI não têm, por enquanto, qualificação para comprar.
+
+TIMI--NO.08, [2026.12.21 19:09]
+Prazo final da campanha: 22 de dezembro, às 23:59.
+
+TIMI--NO.08, [2026.12.21 19:09]
+Espero que os parceiros elegíveis aproveitem esta oportunidade e, após compreenderem plenamente as regras da campanha, conquistem um rendimento adicional para si e para os membros da equipa.
+
+TIMI--NO.08, [2026.12.21 19:10]
+Se tiverem alguma dúvida ou algo que não esteja claro, podem consultar ativamente o gestor para conhecer as regras concretas.
+
+TIMI--NO.08, [2026.12.21 19:10]
+Nesta época festiva cheia de amor e calor, que todos partilhem a felicidade com a família e recebam o novo ano com boas expectativas! 🎄🎁 ❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c1bf552f656a623cdef394c4bb02e339ac4145131e6a4aa56c69cc3ef644ec36.png)
+[Contexto 2](../../assets/originals/56aa6e2324f4b34823040066ecd595922b73c10c70ec2a4aefc05e46b35d5524.png)
+[Contexto 3](../../assets/originals/27ca4070a552d8d5d38d648210e60bac0848c781ed1c9c9e05bd5f2db5bda188.png)
+[Contexto 4](../../assets/originals/4e2fee3ca5b904e5a7bcfd9646f31ad484c06913e93869e12321771e004a40af.png)
+[Contexto 5](../../assets/originals/ebc5de58ee4c1d3a6dba3cb703cfc30323b663ed39f6f65cbb94e71442b0a212.png)
+[Contexto 6](../../assets/originals/4fbcad760ce3546b1640a38ef6dd74d9d3659a2c4e05ad784c3bd9c5c652dab3.png)
+[Contexto 7](../../assets/originals/7a4e95b975578f86eda0fb9de7854afbe08fe840a6f976ea284a14095664b598.png)
+[Contexto 8](../../assets/originals/eaca9629296ff51a26c30b189a7895967319dee47033f3982621098a18c6ab01.png)
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/76903496ebcac40134657a3b997d1f5d8b5f7a7c78eb5077d673ba79edd97cbd.png)
+
+```text
+Eduardo, [2026.12.21 18:58]
+[ Foto ]
+
+Eduardo, [2026.12.21 18:58]
+boa tarde a todos
+
+TIMI Mall — Administrador, [2026.12.21 18:58]
+🚀🚀🚀 Atenção, parceiros: falta 1 hora para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+vanessa, [2026.12.21 18:58]
+🤝🤝🤝🤝🤝
+
+Giovana, [2026.12.21 18:59]
+Boa noite!
+
+Fernando, [2026.12.21 18:59]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 19:00]
+Boa noite, caros parceiros de equipa!
+
+TIMI--NO.08, [2026.12.21 19:00]
+Hoje é o dia de pagamento dos salários dos agentes; acredito que muitos agentes já tenham recebido sucessivamente os seus salários.
+
+TIMI--NO.08, [2026.12.21 19:00]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 19:01]
+Obter este rendimento estável não é complicado: basta recrutar 5 parceiros para ser promovido a agente de nível 1 e receber o salário de agente nos dias 1, 11 e 21 de cada mês.
+
+TIMI--NO.08, [2026.12.21 19:01]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 19:01]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc943ecb1efe800cea983a7b6636d90c30c08a285e8db8c0b806d90bcbb28d64.png)
+[Contexto 2](../../assets/originals/9604cf65aa0674191e110a2bb43a963fb3a1516fbc3ada909923772f5050433c.png)
+[Contexto 3](../../assets/originals/8c556fe639103b4ec8822002737d260cc7202586d4c1085e16d27b2d4ba60af8.png)
+[Contexto 4](../../assets/originals/a4f37ddb532ee66326952176a956a5ba1b6b5b74e587e0c22ffca4b793b91491.png)
+[Contexto 5](../../assets/originals/d8e212d8c02724287050a27102b879f5132c4e744558ea12cbcd7e2104aa8399.png)
+[Contexto 6](../../assets/originals/8515f7d4e59afa5cf6e58bd92f2ccfa5b2a9d556f690caa3ead67fdb6aa7bac0.png)
+[Contexto 7](../../assets/originals/70316f972d612a9d83c72003acbb7a0aebc03e5841db15a0b7d86c013a408840.png)
+[Contexto 8](../../assets/originals/76903496ebcac40134657a3b997d1f5d8b5f7a7c78eb5077d673ba79edd97cbd.png)
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/3bd36d93e51db9c2360b68f9cda9e9d9428f7850886e2a476febd76ef11c48e6.png)
+
+```text
+nunes, [2026.12.21 18:56]
+[ Foto ]
+
+Fernando, [2026.12.21 18:57]
+[ Foto ]
+
+Sergio Santos, [2026.12.21 18:57]
+[ Foto ]
+
+kadu, [2026.12.21 18:58]
+Boa noite
+
+Eduardo, [2026.12.21 18:58]
+[ Foto ]
+
+Eduardo, [2026.12.21 18:58]
+boa tarde a todos
+
+TIMI Mall — Administrador, [2026.12.21 18:58]
+🚀🚀🚀 Atenção, parceiros: falta 1 hora para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+vanessa, [2026.12.21 18:58]
+🤝🤝🤝🤝🤝
+
+Giovana, [2026.12.21 18:59]
+Boa noite!
+
+Fernando, [2026.12.21 18:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/76903496ebcac40134657a3b997d1f5d8b5f7a7c78eb5077d673ba79edd97cbd.png)
+[Contexto 2](../../assets/originals/5562b95c2167341e6c44ec7cf189d8823afc6f66bf9ad3002b1fab80a9347f64.png)
+[Contexto 3](../../assets/originals/8259e8a6fabfec2d0191053c7ae5efc0b2f03fc2ae11cd202f0148af690e1e98.png)
+[Contexto 4](../../assets/originals/b264939822d345c3c496de9ace175b55880aa0614d3fe8466309fadc5c291f0a.png)
+[Contexto 5](../../assets/originals/bb37afc68ff5af0557e2912d7768b0101e839f9c2823f5da7f7068c6bc335abf.png)
+[Contexto 6](../../assets/originals/d30b1fa068707c4f53b5bcd5cd226d1319c738b68f88865a3ebcda750b90ad35.png)
+[Contexto 7](../../assets/originals/79eda6bad98c0a72d8fff8709ef8b8e78f37f32f9a7ba6de5a68a47a65e085c5.png)
+[Contexto 8](../../assets/originals/3bd36d93e51db9c2360b68f9cda9e9d9428f7850886e2a476febd76ef11c48e6.png)
+
