@@ -11359,3 +11359,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4274a2bed9d3e61871315b5297aabbf8b9dc15dee267a6d4ba6010b62f86319a.png)
 [Contexto 8](../../assets/originals/db67f1431757ee7130b0a9419e16b2072212be2af9e37c7e82b84c701bdd73de.png)
 
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/a46b01d1c538df5c949057ce9030588e7b01bcfb336a1d58f45b287786c639bc.png)
+
+```text
+luckmorais, [2026.12.21 17:55]
+[ Foto ]
+
+Lora, [2026.12.21 17:57]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:57]
+Podes primeiro apresentar o modo básico de utilização da bicicleta e as regras relevantes para o amigo não experimentar às cegas sem saber
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db67f1431757ee7130b0a9419e16b2072212be2af9e37c7e82b84c701bdd73de.png)
+[Contexto 2](../../assets/originals/d5fd89bcfd4c0f1464b4dd7cec1f8efccbf2ac15f3837c7df762ff0035d6afc0.png)
+[Contexto 3](../../assets/originals/d52871793f0c5664c0f7532f385e9589ce9751f448f9c7b0abce17e4a9e70d88.png)
+[Contexto 4](../../assets/originals/ba4b7963e2a8ec6f14afac445bb738f3fb51356e1f017820228ecb389f33bd3c.png)
+[Contexto 5](../../assets/originals/909a704fdcdb542d5d71cf31b671ead34fe8ab15756d30db023c420a7523f3c3.png)
+[Contexto 6](../../assets/originals/f8aca0b4f099b399ebdf3071f5902bf30e446c58541d0c06c54625e014021b84.png)
+[Contexto 7](../../assets/originals/98697527aef66b22eee42b5c08f3625e84cc6bad9e333987bf073f4fbd2ec338.png)
+[Contexto 8](../../assets/originals/a46b01d1c538df5c949057ce9030588e7b01bcfb336a1d58f45b287786c639bc.png)
+
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/73619ed2219148daf46c0ea063ac037b0a3728567ba5eed0b480a0d4369d9032.png)
+
+```text
+Telma, [2026.12.21 17:54]
+[ Foto ]
+
+gela, [2026.12.21 17:54]
+Olá a todos, sou a gela. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Suyanne, [2026.12.21 17:54]
+[ Foto ]
+
+Aliona, [2026.12.21 17:54]
+[ Foto ]
+
+luckmorais, [2026.12.21 17:55]
+[ Foto ]
+
+Lora, [2026.12.21 17:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/72bc3963a7855d1f5fb988f0566d0213e75087200627d085c74bbcf9e17b77cd.png)
+[Contexto 2](../../assets/originals/927c71503f0922c33ce6dc2ea7eae4683442b7b227743bcee3686989d0c8fefd.png)
+[Contexto 3](../../assets/originals/6bd8ede02b6cc9354d6ea8e31d88efde0323797d551ddeb282fba12c11f94453.png)
+[Contexto 4](../../assets/originals/1323a4920fc36c21f137c910a7ef4a2b949dd93abea77086de3f85f136eb5214.png)
+[Contexto 5](../../assets/originals/75f701b3fe417c0b3e969f98d045083f6aaad1e2a6e73e2bfaa24355d2f769ec.png)
+[Contexto 6](../../assets/originals/288d9ab2872b6785a631392504d1976deb5c99f4ba65f8f9935357d3500db2d4.png)
+[Contexto 7](../../assets/originals/cb45c04891776cdc9d9c919569baafbe58185e4c6ee9744eca5d6f3fdc64c299.png)
+[Contexto 8](../../assets/originals/73619ed2219148daf46c0ea063ac037b0a3728567ba5eed0b480a0d4369d9032.png)
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/5ebd7a0a0677b54e7b6495538fabd915e9257f6e8235f2e5ddf76751e8e010bc.png)
+
+```text
+Marcos Silva, [2026.12.21 17:53]
+[ Arquivo : IMG-20261221-WA0005.jpg ]
+
+Gleison, [2026.12.21 17:53]
+[ Foto ]
+
+Gleison, [2026.12.21 17:53]
+[ Foto ]
+
+miss, [2026.12.21 17:53]
+Se um amigo estiver interessado na bicicleta partilhada como é que lhe devemos apresentar
+
+Telma, [2026.12.21 17:54]
+[ Foto ]
+
+gela, [2026.12.21 17:54]
+Olá a todos, sou a gela. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Suyanne, [2026.12.21 17:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/73619ed2219148daf46c0ea063ac037b0a3728567ba5eed0b480a0d4369d9032.png)
+[Contexto 2](../../assets/originals/ee4bc2993a07060eba04bec450c2520942f5d87342c97cfdef4e7c44804fb61a.png)
+[Contexto 3](../../assets/originals/34f7932b105e6b08cee4d8b56f49809d01ba251e28507791d9c61e1e85974280.png)
+[Contexto 4](../../assets/originals/713e2c0237482645c50501ecd46db80414aa95fc477fb73d6b888ac88b18ba78.png)
+[Contexto 5](../../assets/originals/b3c2ee1bda410b5d082e545f1d4a30adafcb4afc996667ea79493e4e0bc6a940.png)
+[Contexto 6](../../assets/originals/236bf812b789a5e964ac57793cf1f67f7315f4e74a2fd495efdc921165ab744e.png)
+[Contexto 7](../../assets/originals/cb905d5a8f5ebbc4dbe91729fc6d9529781999b1d408960be48629b801214878.png)
+[Contexto 8](../../assets/originals/5ebd7a0a0677b54e7b6495538fabd915e9257f6e8235f2e5ddf76751e8e010bc.png)
+
