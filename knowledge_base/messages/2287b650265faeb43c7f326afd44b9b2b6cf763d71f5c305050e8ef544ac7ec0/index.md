@@ -3535,3 +3535,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e2e015da5c4db069adb34f7217e9ed2079d8372f41f04d584642870e53a25434.png)
 [Contexto 8](../../assets/originals/f75096a807ba36aa7d9b9672791e28f0268d1edff4249b39ec87ba1aeba8b1ed.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/f54fa30317886279fd6fdb4171e414c32ee180bfc2a5b55e6c3741402cce912d.png)
+
+```text
+Ferr.:, [2026.12.21 20:42]
+[ Foto ]
+
+Paula Morais, [2026.12.21 20:43]
+Preparada para mais uma reunião importante!
+
+Ferr.:, [2026.12.21 20:43]
+[ Foto ]
+
+lucio, [2026.12.21 20:44]
+[ Foto ]
+
+Martins, [2026.12.21 20:44]
+boa noite
+
+Ferr.:, [2026.12.21 20:45]
+Show
+
+Laura, [2026.12.21 20:45]
+boa noite
+
+Sónia Santos, [2026.12.21 20:45]
+boa noite
+
+carla, [2026.12.21 20:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f75096a807ba36aa7d9b9672791e28f0268d1edff4249b39ec87ba1aeba8b1ed.png)
+[Contexto 2](../../assets/originals/6d9f6db9f168f59402a409f093b3aa58b09301ffa09760a634480f73919a666e.png)
+[Contexto 3](../../assets/originals/30c3ac33e59b8a88b49109d5d5ac7915f456205eca9be392efc33cd41d86761c.png)
+[Contexto 4](../../assets/originals/e06ceafb9a093c66ee69b8063825cbf74502a39f5df2bf75d80ecdd1c0d9279c.png)
+[Contexto 5](../../assets/originals/f4fe131c2431cb6e8ff3b250b2b9969bbdf0612b10b499406d30963ad9275826.png)
+[Contexto 6](../../assets/originals/3d5429590882f64a6dd4d29401d8f821d31487ff77e678abfd66ec761e732958.png)
+[Contexto 7](../../assets/originals/d4bf3710454eb216d562463a1b795ca3f380f1ba282fff722f2dc0c797f1b7e4.png)
+[Contexto 8](../../assets/originals/f54fa30317886279fd6fdb4171e414c32ee180bfc2a5b55e6c3741402cce912d.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/112e0f74c98b5518768deda2d5374b6c708a862eeb2913baf5d102b80c4d5651.png)
+
+```text
+Andrei Marjineanu, [2026.12.21 20:41]
+[ Foto ]
+
+cheila, [2026.12.21 20:41]
+Presente
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.21 20:41]
+boa noite
+
+Nuno Ferreira TIMI, [2026.12.21 20:41]
+[ Foto ]
+
+T.A, [2026.12.21 20:41]
+[ Foto ]
+
+Jorgedias, [2026.12.21 20:42]
+boa noite
+
+Ferr.:, [2026.12.21 20:42]
+[ Foto ]
+
+Paula Morais, [2026.12.21 20:43]
+Preparada para mais uma reunião importante!
+
+Ferr.:, [2026.12.21 20:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/32f3b2ef5eae055dafc281100ca7de4e25342c3e1100032a3add78012ce7dc95.png)
+[Contexto 2](../../assets/originals/aa5a7df3f67581164ca869ca78d68a81d81f3b4cae3faa3c03d21a8256565002.png)
+[Contexto 3](../../assets/originals/961f1bdc8336e995a8bdd894597ac058e99b3235046caf0e6ad5c068139b1bee.png)
+[Contexto 4](../../assets/originals/29ed2a2b1ee70b187f30d55e924b922d96b43442cb412475be942280345e7d8e.png)
+[Contexto 5](../../assets/originals/0d2ff248d8bf1ba5e56f5c94aa3fca683896870b0be7793bb5a8e86e27290e95.png)
+[Contexto 6](../../assets/originals/a91ff37c87ec69d449663596fbe0609360f432990a52db24a8b24ea95741f02d.png)
+[Contexto 7](../../assets/originals/9c533b2a4e5a8cefa6df7683fcedd04d8377b57108188683d2d554782440973e.png)
+[Contexto 8](../../assets/originals/112e0f74c98b5518768deda2d5374b6c708a862eeb2913baf5d102b80c4d5651.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/51a52f6bbeef86fc2c81d658c81ba09e930152eae2659845556e94908f3a20b6.png)
+
+```text
+Nataliya Voroshylova, [2026.12.21 20:35]
+[ Foto ]
+
+maria quintinhas, [2026.12.21 20:38]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.21 20:39]
+[ Foto ]
+
+Agnalda, [2026.12.21 20:40]
+[ Foto ]
+
+Xinha, [2026.12.21 20:40]
+boa  noite
+
+Andrei Marjineanu, [2026.12.21 20:41]
+[ Foto ]
+
+cheila, [2026.12.21 20:41]
+Presente
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.21 20:41]
+boa noite
+
+Nuno Ferreira TIMI, [2026.12.21 20:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a3b130f9bc50098d2e2edf7be712b14b5a2686ad5c41dd72114fcdcaf95a5c55.png)
+[Contexto 2](../../assets/originals/3f6894b8d85fb7650dd43e368a472b022c21338eda742258039af5172be1ff3d.png)
+[Contexto 3](../../assets/originals/517088e1ed4f613fac7620c074612fa645d4cae18441327b77d3bb22d9379f5c.png)
+[Contexto 4](../../assets/originals/a536b863acb2d341bf7bec35facb98bcf2241ab1e3928e7d91ee9b7811306022.png)
+[Contexto 5](../../assets/originals/40844c35299a8666158343fca720c099c1a258e00cc72caa8ad636aec43122e1.png)
+[Contexto 6](../../assets/originals/8a84e1fb3b34f73ee2e2d97e88dda35ee9e59ac765f6d8b882d7c07868a00507.png)
+[Contexto 7](../../assets/originals/804a64013c78e76e28623af7a36ae1fabd5895c4762aa2850619e9697130579c.png)
+[Contexto 8](../../assets/originals/51a52f6bbeef86fc2c81d658c81ba09e930152eae2659845556e94908f3a20b6.png)
+
