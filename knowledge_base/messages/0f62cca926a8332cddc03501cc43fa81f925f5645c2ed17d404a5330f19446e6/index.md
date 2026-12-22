@@ -20293,3 +20293,147 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/a738038b93b700815b853ba73599665914b24e707fd58b90b5e42bdcd9a9dc39.png)
 [Contexto 9](../../assets/originals/c5d9d7658735d5efb23d61ea21c635a08b5fa04ba6ec8a1859591255c70f258c.png)
 
+## Bloco 377
+
+[Imagem de contexto](../../assets/originals/e2461baba2def1de377bb22f8fd2bf8999f5e06a565f468496a6e7a0bd6d4a99.png)
+
+```text
+TIMI--NO.08, [2026.12.21 11:06]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:06]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 11:06]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 11:06]
+Além disso, a Rua Comercial TIMI no Brasil também concluiu com sucesso a instalação de todas as caixas de luz, tornando-se oficialmente a primeira rua comercial parceira da TIMI no local. Este é mais um resultado importante alcançado pela nossa equipa no mercado brasileiro.
+
+TIMI--NO.08, [2026.12.21 11:07]
+Podem aproveitar as oportunidades dos jantares ou reuniões para partilhar estas boas notícias com amigos e familiares, para que mais pessoas conheçam os últimos progressos da TIMI no mercado brasileiro e os diversos projetos de cooperação que a nossa equipa está a promover.
+
+TIMI--NO.08, [2026.12.21 11:07]
+Faltam 4 dias para o Natal. Para ajudar melhor todos a ganhar receitas adicionais e passar um Natal agradável, a empresa decidiu prolongar as duas grandes vantagens até 23 de dezembro!
+
+TIMI--NO.08, [2026.12.21 11:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:08]
+Assim, todos continuam a usufruir do mesmo aumento adicional de 50% na recompensa de recomendação, e os novos parceiros que aderirem usufruem igualmente do benefício de experiência de rendimentos diários com a modalidade compre um e leve outro.
+
+TIMI--NO.08, [2026.12.21 11:09]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c5d9d7658735d5efb23d61ea21c635a08b5fa04ba6ec8a1859591255c70f258c.png)
+[Contexto 2](../../assets/originals/8e287fbf8c346648bcedc849d8178a14b9e5d2dfad0129075180b0c5c8d2cc0f.png)
+[Contexto 3](../../assets/originals/31657c535462f83eafaf6daf8d402e69fa28df696e075a53bc60b7ecfd12e233.png)
+[Contexto 4](../../assets/originals/c26bb74b261d3bc689ceb6de844df3899496766dbcb70a2fffd0a2fbe60a40be.png)
+[Contexto 5](../../assets/originals/f709477e33a9660d387d7450030f27cbef4452669020b62969a3299ea6a2bf5a.png)
+[Contexto 6](../../assets/originals/80be724325d14f5ba789bc0a4fe90590d8d3e0d1a9fa52c62150aaac3bc14658.png)
+[Contexto 7](../../assets/originals/361d26adf28380d1a14bb628b08d2a455fcc8de7c927455785fbe767366eff49.png)
+[Contexto 8](../../assets/originals/e2461baba2def1de377bb22f8fd2bf8999f5e06a565f468496a6e7a0bd6d4a99.png)
+
+## Bloco 378
+
+[Imagem de contexto](../../assets/originals/7d37f63181bb2815e0f7b294d6d97937f4048e42a26506f3064c7a6441ccd66a.png)
+
+```text
+TIMI--NO.08, [2026.12.21 11:04]
+Através da comunicação presencial, da leitura de códigos QR para experimentar bicicletas partilhadas, da partilha de experiências reais e do esclarecimento de dúvidas no local, os amigos podem compreender de forma mais completa o modelo de operação, o plano de desenvolvimento e as condições de cooperação da TIMI e, após compreenderem plenamente as informações relevantes e os riscos, decidir autonomamente se participam.
+
+TIMI--NO.08, [2026.12.21 11:05]
+Relativamente aos métodos acima, quer se trate de organizar reuniões presenciais, jantares, ou de conversar durante um café ou uma refeição ligeira, todos podem ajudar os parceiros a melhorar as suas capacidades de comunicação e a partilhar melhor informações e responder a dúvidas.
+
+TIMI--NO.08, [2026.12.21 11:05]
+Há ainda 2 boas notícias para todos.
+
+TIMI--NO.08, [2026.12.21 11:06]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 11:06]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:06]
+Ontem, as primeiras bicicletas partilhadas da TIMI concluíram com sucesso o desalfandegamento e chegaram oficialmente ao Brasil. Isto marca um progresso importante na promoção do projeto no mercado brasileiro e prepara o terreno para a distribuição dos veículos e para a operação de mercado seguinte.
+
+TIMI--NO.08, [2026.12.21 11:06]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:06]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 11:06]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 11:06]
+Além disso, a Rua Comercial TIMI no Brasil também concluiu com sucesso a instalação de todas as caixas de luz, tornando-se oficialmente a primeira rua comercial parceira da TIMI no local. Este é mais um resultado importante alcançado pela nossa equipa no mercado brasileiro.
+
+TIMI--NO.08, [2026.12.21 11:07]
+Podem aproveitar as oportunidades dos jantares ou reuniões para partilhar estas boas notícias com amigos e familiares, para que mais pessoas conheçam os últimos progressos da TIMI no mercado brasileiro e os diversos projetos de cooperação que a nossa equipa está a promover.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e2461baba2def1de377bb22f8fd2bf8999f5e06a565f468496a6e7a0bd6d4a99.png)
+[Contexto 2](../../assets/originals/16b860c6e83ee26c7bc27ebbbc1c62c6fa0308bf6e6762b0be49465dc7de7c2a.png)
+[Contexto 3](../../assets/originals/3e346e591952f8fe7033c71d948345a6fa72f9b2311b2f4fea51bb3648d82475.png)
+[Contexto 4](../../assets/originals/27c0791b1ccb34ca3812ef2145ccc94f9b06f49205c4ea251a2666011f9bbc18.png)
+[Contexto 5](../../assets/originals/24b6b41472a3212ec022ee3bc6dfe65b794bad5b0d08548e54262151b821a669.png)
+[Contexto 6](../../assets/originals/5399e469c73d5d01e6e9a0fb3f7dc2c145d88bd3779045f4bf88ad76d50024dc.png)
+[Contexto 7](../../assets/originals/43bdf9601f5d024120d126f04e96010b31385cc2590e3b8e73305d7e5e3c5b2b.png)
+[Contexto 8](../../assets/originals/7d37f63181bb2815e0f7b294d6d97937f4048e42a26506f3064c7a6441ccd66a.png)
+
+## Bloco 379
+
+[Imagem de contexto](../../assets/originals/3b9b282d8baa0560713aa5604481ced86d9d22c8229af5a24b9a1d3beee49854.png)
+
+```text
+TIMI--NO.08, [2026.12.21 11:03]
+Muitos parceiros não sabem como recrutar parceiros para se tornarem agentes, não sabem o método nem como fazê-lo; na verdade, temos muitos métodos simples para ajudar o seu crescimento.
+
+TIMI--NO.08, [2026.12.21 11:03]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:03]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:04]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:04]
+Cada um pode escolher, de acordo com a sua organização de trabalho e o seu tempo livre, a forma de comunicação mais adequada. Por exemplo, convidar amigos para o Centro de Formação TIMI ou alugar uma sala de reuniões para organizar reuniões presenciais, ou organizar um jantar, partilhando experiências e trocando informações num ambiente relaxado e agradável.
+
+TIMI--NO.08, [2026.12.21 11:04]
+Para os parceiros com o dia a dia de trabalho mais ocupado, podem também aproveitar plenamente o tempo fragmentado, por exemplo, os 10 a 15 minutos para tomar café nos intervalos do trabalho, ou os 30 minutos de pausa para almoço, para uma conversa simples com amigos.
+
+TIMI--NO.08, [2026.12.21 11:04]
+Através da comunicação presencial, da leitura de códigos QR para experimentar bicicletas partilhadas, da partilha de experiências reais e do esclarecimento de dúvidas no local, os amigos podem compreender de forma mais completa o modelo de operação, o plano de desenvolvimento e as condições de cooperação da TIMI e, após compreenderem plenamente as informações relevantes e os riscos, decidir autonomamente se participam.
+
+TIMI--NO.08, [2026.12.21 11:05]
+Relativamente aos métodos acima, quer se trate de organizar reuniões presenciais, jantares, ou de conversar durante um café ou uma refeição ligeira, todos podem ajudar os parceiros a melhorar as suas capacidades de comunicação e a partilhar melhor informações e responder a dúvidas.
+
+TIMI--NO.08, [2026.12.21 11:05]
+Há ainda 2 boas notícias para todos.
+
+TIMI--NO.08, [2026.12.21 11:06]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 11:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d37f63181bb2815e0f7b294d6d97937f4048e42a26506f3064c7a6441ccd66a.png)
+[Contexto 2](../../assets/originals/46c938fd00bf81dcb835eb6202df35443293eafa4027249f39d76c56b70f9e23.png)
+[Contexto 3](../../assets/originals/39c821589b2895c7ffdb28f520d33fb38014e6aea44e881a549efcc26a7061e5.png)
+[Contexto 4](../../assets/originals/881cf74e25364c21cf82b3a4799d55cf3ebbf372dd5e3e8313b34538852feeee.png)
+[Contexto 5](../../assets/originals/6e4267d58730f6e22a175c21f5e2ef0b2b0ee8bbfc793cf41779b1e0ec600ea8.png)
+[Contexto 6](../../assets/originals/200d9f685bf35037441ab973721ab107ad72981dd2d0a442fee064265a98a1c7.png)
+[Contexto 7](../../assets/originals/5dc43d6600b001681dc1c35047d9665e21248e5a1be4b36ff4c43bd0a9f18bdd.png)
+[Contexto 8](../../assets/originals/3b9b282d8baa0560713aa5604481ced86d9d22c8229af5a24b9a1d3beee49854.png)
+
