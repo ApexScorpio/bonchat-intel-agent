@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T10:22:41.451055",
+  "at": "2026-12-22T10:26:51.265975",
   "mode": "text_only",
   "shift": "RECUPERACAO_21",
   "target_date": "2026-12-21",
@@ -7,7 +7,10 @@
   "channels": {
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "erro RuntimeError",
+      "error_code": "BONCHAT_NATIVE_SELECTION_NOT_VISIBLE",
+      "scan_key": "58d169e648d623cd910e16d18d758e56b7e8912c828e8b1dfb24405ec0e0294e",
+      "frames": 0
     },
     "Grupo de Recompensas por Objetivos 1": {
       "complete": true,
@@ -164,7 +167,7 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "f4a565641e675c1465b664c28c8bdead5ba9122dc33ebdb617951ea84e4eb809",
@@ -184,7 +187,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 181.937
+    "elapsed_seconds": 221.078
   },
   "purpose": null,
   "scope_id": null,
@@ -2730,6 +2733,12 @@
       "channel": "TIMI--NO.08",
       "frames": 0,
       "captured_at": "2026-12-22T09:55:30.954944"
+    },
+    {
+      "scan_key": "58d169e648d623cd910e16d18d758e56b7e8912c828e8b1dfb24405ec0e0294e",
+      "channel": "TIMI--NO.08",
+      "frames": 0,
+      "captured_at": "2026-12-22T10:24:13.419663"
     }
   ]
 }
