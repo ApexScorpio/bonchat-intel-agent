@@ -283,3 +283,291 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f2d42db6de2b06316b5168d3f06b789b83e0714b59fb526b1217ce649c8afbd0.png)
 [Contexto 8](../../assets/originals/189564b9d7a9027369100fe7ddbd3b4bec497d15f93276e4b3431612f140fe7a.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/bd2a4213c973c2f0ed22ce4b7e9050de3ff252f844b1cb199d3885ca835517a3.png)
+
+```text
+Daisy, [2026.12.21 21:50]
+Envia o print do valor resgatado para o Theodore
+
+M. Fernanda Fernandes, [2026.12.21 21:50]
+[ Foto ]
+
+Maksym, [2026.12.21 21:50]
+Gostaria de ver cada vez mais pessoas a juntarem-se à TIMI e a crescerem connosco.
+
+mychel, [2026.12.21 21:50]
+Obrigado pela informação
+
+Guidamota, [2026.12.21 21:50]
+obrigada
+
+Theodore, [2026.12.21 21:50]
+2027, sermos o primeiro lugar em Portugal!
+
+Daisy, [2026.12.21 21:51]
+💪🏼💪🏼💪🏼
+
+Rosário Matoso, [2026.12.21 21:51]
+claro que sim
+
+Papi, [2026.12.21 21:51]
+🙌
+
+Sílvia Diogo, [2026.12.21 21:51]
+Nosso objetivo:
+2027, sermos o primeiro lugar em Portugal!
+vamos lá pessoal 💪💪💪💪💪
+
+Fernando, [2026.12.21 21:51]
+Eu entendo que a Empresa crescendo todos nós crescemos juntos, mas a Empresa para crescer necessita do crescimento de todos nós, por isso, temos que fazer o melhor, porque , com certeza receberemos o melhor.
+
+Richar, [2026.12.21 21:51]
+Amén 🙏
+
+Adry, [2026.12.21 21:51]
+Boa noite.
+
+Daniela, [2026.12.21 21:51]
+💪
+
+Andrea Bispo, [2026.12.21 21:51]
+Enviar mensagem ao Theodore.
+
+enddy, [2026.12.21 21:51]
+🙌🏽
+
+Avelina Cobn8, [2026.12.21 21:52]
+Obrigada pelo conhecimento
+
+Daniela, [2026.12.21 21:52]
+Quero que a TIMI continue a desenvolver-se, com mais parceiros, mais união e mais sucesso.
+
+Marcus, [2026.12.21 21:52]
+[ Foto ]
+
+Andrea Bispo, [2026.12.21 21:52]
+💪🥂🍾👏👏👏🫡🙏
+
+Sandra sousa, [2026.12.21 21:53]
+boa noite a todos
+
+Reinaldo, [2026.12.21 21:54]
+Boa noite
+
+Patrícia, [2026.12.21 21:54]
+boa noite
+
+Veronica bernardo, [2026.12.21 21:54]
+boa noite
+
+Andrei Marjineanu, [2026.12.21 21:54]
+O meu sonho é ver a TIMI cada vez maior, com uma equipa forte, unida e com um futuro cheio de oportunidades.
+
+Marion, [2026.12.21 21:55]
+Boa noite
+
+Dora, [2026.12.21 21:55]
+faltou pouco obrigado boa noite
+
+fabio, [2026.12.21 21:56]
+boa noite
+
+Agnalda, [2026.12.21 21:56]
+🤝🤝🤝🫡
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/189564b9d7a9027369100fe7ddbd3b4bec497d15f93276e4b3431612f140fe7a.png)
+[Contexto 2](../../assets/originals/62493ffde728959fd7f778e8e25e3ec8282d2b34ade6d952cb289d82011638ee.png)
+[Contexto 3](../../assets/originals/db9eda806600d5b639c9d5fe0a7b016e7fc9348b772e0f0cb8cdb1750ecd51b8.png)
+[Contexto 4](../../assets/originals/5c3d219e87807d1508d320503bffcd76ebc6045172b4e9ddfda717d4d5600051.png)
+[Contexto 5](../../assets/originals/692f30e987e761e356eca29184b777dc74f4372cffd58c4c4a028fe99ed3a9fc.png)
+[Contexto 6](../../assets/originals/011f7791d2439482ea22ebf4a4a1c6deb795dc31bd97091dad2a69b78931876a.png)
+[Contexto 7](../../assets/originals/7ccce4f3cc43729aa3d36833b91bc123eebaf2683a377e958271bd2aa8a2979a.png)
+[Contexto 8](../../assets/originals/fd3959f3df36550854a09757c79b1990884e26381257a4c4bd3d4d0d01aa041d.png)
+[Contexto 9](../../assets/originals/bd2a4213c973c2f0ed22ce4b7e9050de3ff252f844b1cb199d3885ca835517a3.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/4b500ca5b165b8b331c37144fb51d27e68ece78cf736b2b9598d2df25b63d108.png)
+
+```text
+Nuno Alexandre, [2026.12.21 21:50]
+[ Foto ]
+
+Nuno Alexandre, [2026.12.21 21:50]
+[ Foto ]
+
+Nuno Alexandre, [2026.12.21 21:50]
+0.33 Obrigado
+
+Sílvia Diogo, [2026.12.21 21:50]
+envia mensagem com o print para o Theodore
+
+LenaMoreira, [2026.12.21 21:50]
+Obrigada pela reunião 🙏🏼nao cheguei a tempo mas consegui depois ler melhor enquanto esperava o código .
+💪🏾
+
+Tiago, [2026.12.21 21:50]
+[ Foto ]
+
+Bruna Mendes, [2026.12.21 21:50]
+Boa noite
+
+Daisy, [2026.12.21 21:50]
+Envia o print do valor resgatado para o Theodore
+
+M. Fernanda Fernandes, [2026.12.21 21:50]
+[ Foto ]
+
+Maksym, [2026.12.21 21:50]
+Gostaria de ver cada vez mais pessoas a juntarem-se à TIMI e a crescerem connosco.
+
+mychel, [2026.12.21 21:50]
+Obrigado pela informação
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c78a4bdd927f5c7f3c41665bb3d4687f8495229851fa0f80ed4e9b004c85cabc.png)
+[Contexto 2](../../assets/originals/564030594db0a5a2df4e946e22f5dc20290469fb2741805469b9a8b200f4b5b7.png)
+[Contexto 3](../../assets/originals/357d52a1f5fae78082ae789ca65c5b4e5b31a231465856b44efb64881a704f8f.png)
+[Contexto 4](../../assets/originals/9be13e02861c5524d568b397bcc5966e76ce4fe59100e717bea1328535ab48f8.png)
+[Contexto 5](../../assets/originals/b4b6a6c991e6406526048287e655a1a2fe1dda573f027c470e1f074d388693bb.png)
+[Contexto 6](../../assets/originals/12b09ac5b8bbdca21ab9e8ed83fbf586574afee525a239671d67c6621d61f011.png)
+[Contexto 7](../../assets/originals/be4f582f67676fc4a8a66cb8e000019879975b24b3d1441873b15fe1ef2390f9.png)
+[Contexto 8](../../assets/originals/4b500ca5b165b8b331c37144fb51d27e68ece78cf736b2b9598d2df25b63d108.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/0c7d7b655e9c491185f56ff59b50fdb9254bb931de301fe501b0e5efc6a463db.png)
+
+```text
+costa, [2026.12.21 21:48]
+[ Foto ]
+
+Manel, [2026.12.21 21:48]
+Boa noite 
+Obrigado Theodore
+
+Rick, [2026.12.21 21:48]
+obrigado pela reunião
+
+Rui Santos, [2026.12.21 21:48]
+Mariana saiu o perfume 😎😎😎
+
+Osvaldo Silva Neto, [2026.12.21 21:48]
+nosso objetivo em 2027 seremos primeiro lugar em Portugal,nuh bai
+
+onesimo maia, [2026.12.21 21:48]
+31
+
+Guilherme, [2026.12.21 21:48]
+OBD
+
+Regivaldo, [2026.12.21 21:48]
+0.25
+obg Theodore
+
+kawã, [2026.12.21 21:48]
+OBRIGADO
+
+Andreia Lima, [2026.12.21 21:48]
+boa noite
+
+Paula Morais, [2026.12.21 21:48]
+Obrigada
+
+Viorica, [2026.12.21 21:48]
+obrigada.boa noite a todos!!!!
+
+Gênero da Cruz, [2026.12.21 21:49]
+0.81
+
+onesimo maia, [2026.12.21 21:49]
+obrigado pela reunião
+
+Ana Romão, [2026.12.21 21:49]
+obrigada boa noite
+
+Landeiro, [2026.12.21 21:49]
+OBRIGADO
+
+Denis Cabral, [2026.12.21 21:49]
+🎉🥳 🤑 0,29‼️🤑🥳🙌
+Obrigado!
+
+onesimo maia, [2026.12.21 21:49]
+boa noite amigos
+
+Luís, [2026.12.21 21:49]
+obrigado Theodore 0.49
+
+bicicleta, [2026.12.21 21:49]
+Obrigado 🙏 gratidão
+
+Mariana Paladii, [2026.12.21 21:49]
+Obrigada Theodore pela reunião 😊
+
+J.Victor, [2026.12.21 21:49]
+0.71
+
+Margarida, [2026.12.21 21:49]
+obrigada Theodore , boa noite 🙏
+
+onesimo maia, [2026.12.21 21:49]
+obrigado Theodore pela reunião
+
+Mikail, [2026.12.21 21:49]
+Espero que a TIMI tenha um futuro brilhante e que juntos possamos alcançar grandes resultados.
+
+Reis, [2026.12.21 21:49]
+0.32
+
+M. Fernanda Fernandes, [2026.12.21 21:49]
+Gratidão Theodore 🙏🏽
+
+mychel, [2026.12.21 21:49]
+Como faço pra receber o prêmio ?  
+0.68
+
+Ana Clara, [2026.12.21 21:49]
+0.18
+
+Joana, [2026.12.21 21:49]
+obrigada 0.04
+
+Victor, [2026.12.21 21:50]
+Obrigado e boa noite a todos
+
+J.Victor, [2026.12.21 21:50]
+O meu desejo é ver a TIMI crescer, abrir novas lojas e criar novas oportunidades para todos.
+
+Nuno Alexandre, [2026.12.21 21:50]
+[ Foto ]
+
+Nuno Alexandre, [2026.12.21 21:50]
+[ Foto ]
+
+Nuno Alexandre, [2026.12.21 21:50]
+0.33 Obrigado
+
+Sílvia Diogo, [2026.12.21 21:50]
+envia mensagem com o print para o Theodore
+
+LenaMoreira, [2026.12.21 21:50]
+Obrigada pela reunião 🙏🏼nao cheguei a tempo mas consegui depois ler melhor enquanto esperava o código .
+💪🏾
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4b500ca5b165b8b331c37144fb51d27e68ece78cf736b2b9598d2df25b63d108.png)
+[Contexto 2](../../assets/originals/b8219d821a5240aa42a635a191245e00991cfdd3334e4146e285c93b8aafadaf.png)
+[Contexto 3](../../assets/originals/34692aa11ce1130ae804ec3f1b9d7ca08b659cb648242af94385917868a53251.png)
+[Contexto 4](../../assets/originals/6e52673e30923a2917e4a86d73cd31670c92113296b0b90e0694bed99fd3c416.png)
+[Contexto 5](../../assets/originals/8fd419fc65c26013b104ebbfb36a0d4a5de6ea1bcffcb84fff30c3ef06c93be5.png)
+[Contexto 6](../../assets/originals/89403eedb5768eb161dd2b1010ee20e4441efbbd176ca0ca40845a10b31fc5cc.png)
+[Contexto 7](../../assets/originals/dd40d0c5b42bc43a033b57027b8bb34c825ac9ac047128885d441b83a3d8b982.png)
+[Contexto 8](../../assets/originals/0c7d7b655e9c491185f56ff59b50fdb9254bb931de301fe501b0e5efc6a463db.png)
+
