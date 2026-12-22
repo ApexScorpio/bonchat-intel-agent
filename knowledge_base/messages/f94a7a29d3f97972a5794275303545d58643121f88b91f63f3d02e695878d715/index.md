@@ -3083,3 +3083,305 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b7e5dc841d03d9ff2e09f2fbe5923536c7cb93f1c3639f5e2e6a57a173cf8028.png)
 [Contexto 8](../../assets/originals/59a2686e3c08a68316df1989eac3ce9a4c0ad190d24faf7b29045a21207d71c4.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/4da228709c9b1c5b4f3138acf27635e549d0ea8c600a8706279e3786f889d75e.png)
+
+```text
+TIMI-Jonathan, [2026.12.21 20:25]
+Esperamos que todos desenvolvam antecipadamente as suas capacidades, para estarem preparados para o futuro.
+
+TIMI-Jonathan, [2026.12.21 20:25]
+Por fim, gostaria de vos dizer algumas palavras do coração.
+
+TIMI-Jonathan, [2026.12.21 20:26]
+De 2025 a 2026, muitos agentes acompanharam a TIMI ao longo de todo este percurso. Alguns passaram de não ter coragem para começar a apresentar os produtos a conseguir agora partilhar experiências diante de dezenas ou centenas de pessoas.
+
+TIMI-Jonathan, [2026.12.21 20:26]
+Alguns passaram de parceiros comuns a líderes capazes de conduzir uma equipa de forma independente. Todos estes crescimentos, vejo-os com os meus próprios olhos, e sinto-me sinceramente orgulhoso por todos.
+
+TIMI-Jonathan, [2026.12.21 20:26]
+Espero que, em 2027, todos tenham não só cargos mais elevados, mas também uma capacidade de gestão mais madura, equipas mais excelentes e mais resultados de que se possam orgulhar.
+
+TIMI-Jonathan, [2026.12.21 20:26]
+Que as vossas capacidades estejam à altura dos vossos cargos, que as vossas ações estejam à altura dos vossos objetivos e que o vosso empenho conquiste a confiança da equipa!
+
+TIMI-Jonathan, [2026.12.21 20:27]
+Vamos valorizar os últimos 10 dias de 2026, pôr um ponto final brilhante neste ano e receber juntos um 2027 ainda melhor!
+
+TIMI-Jonathan, [2026.12.21 20:28]
+Muito bem, passemos agora à fase mais aguardada por todos esta noite!
+
+O sorteio de sorte para agentes de excelência, que se realiza a cada 10 dias!
+
+TIMI, [2026.12.21 20:28]
+[ Arquivo : Lista do sorteio da sorte.png ]
+
+TIMI-Jonathan, [2026.12.21 20:29]
+Link da transmissão em direto para o sorteio:
+
+https://youtube.com/live/roikSq8EuDk?feature=share
+
+Manuel 👑, [2026.12.21 20:31]
+muito obrigado
+
+ekira, [2026.12.21 20:31]
+Obrigada pela reunião
+
+Rui Santos, [2026.12.21 20:31]
+Esta semana a minha equipa promoveu 26 agentes a nivel junior, 1, 2, 3 , 4 e 1 a nivel 5
+
+ekira, [2026.12.21 20:31]
+👏🏽👏🏽👏🏽
+
+gelcripto, [2026.12.21 20:31]
+obrigado
+
+Lucena, [2026.12.21 20:31]
+Obrigado
+
+Ilto, [2026.12.21 20:31]
+Parabéns a novos agentes
+
+Reydson, [2026.12.21 20:31]
+boa!
+
+Diana, [2026.12.21 20:31]
+Obrigada
+
+Dylan M70🇪🇬, [2026.12.21 20:31]
+muito obrigado
+
+fernando, [2026.12.21 20:31]
+Obrigado 🙏
+
+Marilda, [2026.12.21 20:31]
+eu não  recebi meu numero
+
+ritha, [2026.12.21 20:31]
+boa sorte para os participantes 🍀
+
+Monica ld, [2026.12.21 20:31]
+Me obg 🙏
+
+Mariana Santos, [2026.12.21 20:31]
+Obrigada!
+
+Sandoval.meo@gmail.com, [2026.12.21 20:31]
+valeu obrigado
+
+Andrea, [2026.12.21 20:31]
+Obrigada
+
+gomes, [2026.12.21 20:31]
+Obrigado
+
+Claudia Carvalho, [2026.12.21 20:31]
+Obrigada 🙏
+
+maria quintinhas, [2026.12.21 20:31]
+obrigada
+
+Ferreira, [2026.12.21 20:31]
+muito obrigado
+
+sergio, [2026.12.21 20:31]
+Obrigado
+
+Daisy, [2026.12.21 20:31]
+Obrigada pela reunião
+
+Joao, [2026.12.21 20:31]
+Obrigado
+
+melo, [2026.12.21 20:31]
+obrigado
+
+Neves, [2026.12.21 20:31]
+obrigado
+
+Adinilson Oliveira, [2026.12.21 20:31]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/59a2686e3c08a68316df1989eac3ce9a4c0ad190d24faf7b29045a21207d71c4.png)
+[Contexto 2](../../assets/originals/2590eb47b1d213a7e7783f9db3348fcc46d14b88a6410f9ca86fe64d9a11a8da.png)
+[Contexto 3](../../assets/originals/bfe95a3ba7fb0c432f92659662fc734282fb6c4b14e003e312f0849fc0965836.png)
+[Contexto 4](../../assets/originals/6a4dd46863694490b868d9cd298b7c6970900195f436c484731d2e7a57f116da.png)
+[Contexto 5](../../assets/originals/0524dc213f397077c0fce3c6374283d607b6f92cac844ca47ef086b23dd80e4f.png)
+[Contexto 6](../../assets/originals/f0773f6926f7d896670f91e912535ba5d5e785065594c0969515fea3e24c6343.png)
+[Contexto 7](../../assets/originals/d78b73dc2589cd875985dd7b7b861d0ef020eee767438c1190d5e27cb2a569a0.png)
+[Contexto 8](../../assets/originals/4da228709c9b1c5b4f3138acf27635e549d0ea8c600a8706279e3786f889d75e.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/5e5c8ece969fd99238672d14c2a83d769238cb80182b04259213e85d3e64d37c.png)
+
+```text
+TIMI-Jonathan, [2026.12.21 20:21]
+A 1 de dezembro, pedi a todos que definissem objetivos pessoais de desafio.
+A 11 de dezembro, pedi a todos que verificassem o progresso da conclusão dos objetivos.
+Hoje é 21 de dezembro e espero que todos olhem com atenção para o seu próprio plano. Quanto falta ainda para o objetivo que definiram inicialmente?
+
+TIMI-Jonathan, [2026.12.21 20:21]
+Os agentes que já concluíram o objetivo podem partilhar as suas experiências de sucesso, para ajudar os outros membros a evitar caminhos errados.
+
+TIMI-Jonathan, [2026.12.21 20:21]
+Os agentes que ainda não concluíram o objetivo também não devem desistir. Contactem proativamente o vosso gestor, analisem os problemas que enfrentam atualmente e determinem o trabalho concreto que conseguem concluir nos últimos 10 dias.
+
+TIMI-Jonathan, [2026.12.21 20:22]
+Nos próximos 10 dias, espero que cada agente faça pelo menos bem as seguintes coisas:
+
+TIMI-Jonathan, [2026.12.21 20:22]
+Completar o mapa mental da sua própria equipa.
+Ter uma comunicação aprofundada com cada membro L1.
+Ajudar os membros com vontade de se desenvolver a definir um plano de crescimento pessoal.
+Organizar uma formação de equipa ou uma troca de experiências.
+Concluir o balanço do trabalho de equipa de 2026 e definir os objetivos de desenvolvimento para 2027.
+
+TIMI-Jonathan, [2026.12.21 20:22]
+Não deixem para o ano que vem os problemas que podem ser resolvidos este ano, e muito menos entrem em 2027 com os mesmos problemas.
+
+TIMI-Jonathan, [2026.12.21 20:22]
+Sexto tema: seleção de talentos excelentes de fim de ano e direção de desenvolvimento para 2027
+
+TIMI-Jonathan, [2026.12.21 20:23]
+Acredito que todos já sabem que, no final do mês, vamos realizar a reunião de fim de ano de 2026 e que também planeamos distinguir os talentos excelentes que se destacaram ao longo do último ano.
+
+TIMI-Jonathan, [2026.12.21 20:23]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.21 20:23]
+Cada gestor irá também recomendar-me sucessivamente os talentos excelentes das suas respetivas equipas. Espero que cada gestor e líder de equipa leve esta avaliação a sério.
+
+TIMI-Jonathan, [2026.12.21 20:23]
+Precisamos de descobrir aqueles que têm verdadeiramente capacidade de gestão, sentido de responsabilidade, capacidade de execução e que estão dispostos a ajudar os membros da equipa a crescer.
+
+TIMI-Jonathan, [2026.12.21 20:24]
+Em 2027, com a expansão contínua do mercado da TIMI, a empresa precisará também de mais talentos excelentes para assumir novas tarefas e responsabilidades de gestão.
+
+TIMI-Jonathan, [2026.12.21 20:24]
+Em 2027, planeamos realizar duas seleções de talentos excelentes, uma em junho e outra em dezembro. O plano de recompensas concreto já foi submetido por mim à empresa para aprovação e será divulgado após confirmação.
+
+TIMI-Jonathan, [2026.12.21 20:24]
+Espero que, no futuro, as pessoas que subirem ao pódio sejam precisamente as que estão esta noite neste grupo de elite.
+
+TIMI-Jonathan, [2026.12.21 20:25]
+Hoje és um agente; no futuro, também terás a oportunidade de te tornares gestor regional, gestor provincial, responsável de formação, responsável de centro de experiência, ou até assumir o trabalho de gestão de mercado numa região maior.
+
+TIMI-Jonathan, [2026.12.21 20:25]
+Esperamos que todos desenvolvam antecipadamente as suas capacidades, para estarem preparados para o futuro.
+
+TIMI-Jonathan, [2026.12.21 20:25]
+Por fim, gostaria de vos dizer algumas palavras do coração.
+
+TIMI-Jonathan, [2026.12.21 20:26]
+De 2025 a 2026, muitos agentes acompanharam a TIMI ao longo de todo este percurso. Alguns passaram de não ter coragem para começar a apresentar os produtos a conseguir agora partilhar experiências diante de dezenas ou centenas de pessoas.
+
+TIMI-Jonathan, [2026.12.21 20:26]
+Alguns passaram de parceiros comuns a líderes capazes de conduzir uma equipa de forma independente. Todos estes crescimentos, vejo-os com os meus próprios olhos, e sinto-me sinceramente orgulhoso por todos.
+
+TIMI-Jonathan, [2026.12.21 20:26]
+Espero que, em 2027, todos tenham não só cargos mais elevados, mas também uma capacidade de gestão mais madura, equipas mais excelentes e mais resultados de que se possam orgulhar.
+
+TIMI-Jonathan, [2026.12.21 20:26]
+Que as vossas capacidades estejam à altura dos vossos cargos, que as vossas ações estejam à altura dos vossos objetivos e que o vosso empenho conquiste a confiança da equipa!
+
+TIMI-Jonathan, [2026.12.21 20:27]
+Vamos valorizar os últimos 10 dias de 2026, pôr um ponto final brilhante neste ano e receber juntos um 2027 ainda melhor!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4da228709c9b1c5b4f3138acf27635e549d0ea8c600a8706279e3786f889d75e.png)
+[Contexto 2](../../assets/originals/21f8e198f317303e3f88420f6d9351698bff7e442073d1ff1783e169d7359e6e.png)
+[Contexto 3](../../assets/originals/b4e54216376e8a419583e9ecf616d041a74d0f710f811b50bad2dc426012d7f0.png)
+[Contexto 4](../../assets/originals/883efa81a1b812b07d6283808d4f96d5799cd8e3c254616bc5680ba2a62fb77d.png)
+[Contexto 5](../../assets/originals/6575198f8b3096e181d0ad4fd0b5bdb0cab5cef99843ae0e864fb53557bada88.png)
+[Contexto 6](../../assets/originals/973d47b30ab78f89ce677e63846ae2f86f0f6e93eed98fb7a324c41b5b26a6b0.png)
+[Contexto 7](../../assets/originals/3fc092c1d75c5eb9d161cc15d61bbdf1385a68f9abdbb097f3793330df68110a.png)
+[Contexto 8](../../assets/originals/5e5c8ece969fd99238672d14c2a83d769238cb80182b04259213e85d3e64d37c.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/eeeb38071fd621460aecdd74550a5df984c47cda6169341609677f0b32989461.png)
+
+```text
+TIMI-Jonathan, [2026.12.21 20:17]
+Segundo, formar talentos.
+Dar-lhes oportunidades de aprender, praticar e assumir trabalho de forma independente, para que construam gradualmente a sua confiança.
+
+TIMI-Jonathan, [2026.12.21 20:17]
+Terceiro, reter talentos.
+Respeitar a escolha de cada membro, para que sintam que o seu empenho é reconhecido, que há alguém para os ajudar quando encontram dificuldades e que têm uma direção clara para o seu desenvolvimento futuro.
+
+TIMI-Jonathan, [2026.12.21 20:18]
+Lembrem-se: só quando ajudarem suficientes pessoas a tornarem-se melhores é que vocês próprios se tornarão melhores.
+
+TIMI-Jonathan, [2026.12.21 20:18]
+Quarto tema: benefício do pacote de boas-vindas para novos membros da TIMI MALL
+
+TIMI-Jonathan, [2026.12.21 20:18]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.21 20:18]
+Aliás, há ainda um assunto que precisa da atenção de todos os agentes. Recentemente, a TIMI MALL voltou a abrir a campanha do pacote de boas-vindas para novos membros. Todos já repararam?
+
+TIMI-Jonathan, [2026.12.21 20:19]
+Todos os dias há novos parceiros a juntar-se à TIMI, e muitos novos membros podem ainda não compreender o modelo de negócio da MALL nem as condições de participação. Por isso, após o fim da reunião desta noite, esperamos que cada agente faça bem as seguintes coisas:
+
+TIMI-Jonathan, [2026.12.21 20:19]
+Verificar os membros da sua equipa, especialmente os novos parceiros que se juntaram recentemente.
+Saber quais membros ainda não participaram no pacote de boas-vindas para novos membros da MALL.
+
+TIMI-Jonathan, [2026.12.21 20:19]
+Apresentar-lhes proativamente o conteúdo da campanha, o valor de participação, as regras de liquidação e a taxa de levantamento.
+Aos membros interessados em participar, ajudar a compreender o processo de registo e de operação.
+
+TIMI-Jonathan, [2026.12.21 20:19]
+Todos devem ter em atenção que o pacote de boas-vindas para novos membros da MALL se destina apenas a parceiros oficiais da TIMI; quem ainda não é parceiro não pode participar.
+
+TIMI-Jonathan, [2026.12.21 20:20]
+Como agente, quando a empresa tem novas campanhas de benefícios, tens a responsabilidade de as transmitir atempadamente, para que cada membro da equipa possa compreender e participar, e para que os membros da equipa ganhem o melhor rendimento extra durante o período da campanha de benefícios.
+
+TIMI-Jonathan, [2026.12.21 20:20]
+Não esperes até ao fim da campanha para que os membros da equipa te venham perguntar porque é que ninguém lhes disse nada antes. Isso seria uma falha tua como líder de equipa.
+
+TIMI-Jonathan, [2026.12.21 20:20]
+Quinto tema: nos últimos 10 dias de 2026, como te preparas para superar-te a ti próprio?
+
+TIMI-Jonathan, [2026.12.21 20:21]
+Caros agentes, faltam apenas 10 dias para o fim de 2026.
+
+TIMI-Jonathan, [2026.12.21 20:21]
+A 1 de dezembro, pedi a todos que definissem objetivos pessoais de desafio.
+A 11 de dezembro, pedi a todos que verificassem o progresso da conclusão dos objetivos.
+Hoje é 21 de dezembro e espero que todos olhem com atenção para o seu próprio plano. Quanto falta ainda para o objetivo que definiram inicialmente?
+
+TIMI-Jonathan, [2026.12.21 20:21]
+Os agentes que já concluíram o objetivo podem partilhar as suas experiências de sucesso, para ajudar os outros membros a evitar caminhos errados.
+
+TIMI-Jonathan, [2026.12.21 20:21]
+Os agentes que ainda não concluíram o objetivo também não devem desistir. Contactem proativamente o vosso gestor, analisem os problemas que enfrentam atualmente e determinem o trabalho concreto que conseguem concluir nos últimos 10 dias.
+
+TIMI-Jonathan, [2026.12.21 20:22]
+Nos próximos 10 dias, espero que cada agente faça pelo menos bem as seguintes coisas:
+
+TIMI-Jonathan, [2026.12.21 20:22]
+Completar o mapa mental da sua própria equipa.
+Ter uma comunicação aprofundada com cada membro L1.
+Ajudar os membros com vontade de se desenvolver a definir um plano de crescimento pessoal.
+Organizar uma formação de equipa ou uma troca de experiências.
+Concluir o balanço do trabalho de equipa de 2026 e definir os objetivos de desenvolvimento para 2027.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e5c8ece969fd99238672d14c2a83d769238cb80182b04259213e85d3e64d37c.png)
+[Contexto 2](../../assets/originals/7bc2fb7c586b8a256f889496a770959234b2a857d02303fb2c4625b5b06e7ff0.png)
+[Contexto 3](../../assets/originals/45d5f0a8b60478e6788fec13d1d41b3d6982cd2d5e34b7dffecc3d5334261cd5.png)
+[Contexto 4](../../assets/originals/ced53ec293a329e7f5fea9db7da493c7e3d29b561dbe00d02d3b5e6c63d6a981.png)
+[Contexto 5](../../assets/originals/9e4ceb05c0ab6d67f752c819c3d58688191ef5f6c17ef1c6be55aa67beaff008.png)
+[Contexto 6](../../assets/originals/bb12b147aea1a05a64d715d1433292cbd06d408ccbe0634543689b1b9a6dff8b.png)
+[Contexto 7](../../assets/originals/733481ed2fbdc3ed93a41320f7596142897327eaa8d7f1dd674d15ab1c3cf5c7.png)
+[Contexto 8](../../assets/originals/eeeb38071fd621460aecdd74550a5df984c47cda6169341609677f0b32989461.png)
+
