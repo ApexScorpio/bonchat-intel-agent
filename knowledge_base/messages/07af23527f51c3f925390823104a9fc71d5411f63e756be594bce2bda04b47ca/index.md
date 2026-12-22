@@ -18825,3 +18825,251 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/53190853beeaa65d595682849f03d4ad6cac9e8d19eeac2fef3108130ba66034.png)
 [Contexto 8](../../assets/originals/4d88452d592b2cc0da2b9892c2160ff6043335207de4f95162399277f81382fc.png)
 
+## Bloco 352
+
+[Imagem de contexto](../../assets/originals/4166f42794e292ee0802997d55339078cee20d20c0ffa1fe09e802b40580bc49.png)
+
+```text
+Nilton, [2026.12.21 12:47]
+573444
+
+Ângelo, [2026.12.21 12:47]
+Vejo que muitos parceiros não conseguem abrir a conta TIMI a seguir vou partilhar estes links para todos usarem vou fixar os links
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Beta, [2026.12.21 12:47]
+muito obrigada
+
+TIMI, [2026.12.21 12:47]
+[ Foto ]
+
+TIMI, [2026.12.21 12:47]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Joaodelrei, [2026.12.21 12:51]
+bom dia
+
+TIMI, [2026.12.21 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:53]
+[ Foto ]
+
+TIMI, [2026.12.21 12:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4d88452d592b2cc0da2b9892c2160ff6043335207de4f95162399277f81382fc.png)
+[Contexto 2](../../assets/originals/150160211ddc11cb889411ed20676631433ec45ca838735b559d879e234b4e2d.png)
+[Contexto 3](../../assets/originals/321d8eccc22448f60747c00ca31d6fce3153ea9c4a28e2f7329c7e65fb2e5ba9.png)
+[Contexto 4](../../assets/originals/8ddd9e4a7ced1dfa6f7dd38a2cc82f3829b10d8a83adacc2bd32df2063c3d2bd.png)
+[Contexto 5](../../assets/originals/03d099adab483c442388e5a98e38ff98643565f96ff8d34a176e9dcef9f0fec6.png)
+[Contexto 6](../../assets/originals/b296be2b9169a9cf9e0e05f5f1b23da68e33a20d55089880451d5a726ed72683.png)
+[Contexto 7](../../assets/originals/c2eb89d5b63b75103cd428c457951007141f81d660c11735c99122fc22cdbccd.png)
+[Contexto 8](../../assets/originals/4166f42794e292ee0802997d55339078cee20d20c0ffa1fe09e802b40580bc49.png)
+
+## Bloco 353
+
+[Imagem de contexto](../../assets/originals/bf124b21821ecb714c2506d8afcc35e6beb0039e93695c5be87a8f9e64f0bf2b.png)
+
+```text
+jean alexsander, [2026.12.21 12:36]
+Olá a todos! Sou o Jean.
+
+Ontem, um membro da minha equipa conseguiu recrutar 4 novos membros e foi promovido a agente de nível 1 S Elite.
+
+Comissões de recrutamento: 336 USDT
+Recompensa pela promoção a agente júnior: 80 USDT
+Recompensa pela promoção a agente de nível 1: 120 USDT
+Recompensa pela promoção a S Elite: 300 USDT
+
+Total de recompensas desta vez: 836 USDT!
+
+Obrigado ao meu gerente Alexey! Vou continuar a esforçar me e a trabalhar para fazer crescer a equipa em conjunto!
+
+arycm, [2026.12.21 12:37]
+Que top!!
+
+Matias, [2026.12.21 12:37]
+Olá a todos! 👋😊
+Sou o Nuno🎉 Hoje consegui recrutar 1 novo membro para a equipa🚀📈
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 50% de bónus de recrutamento: 202,5 USDT
+Total acumulado: 607,5
+
+O meu amigo recebeu 7 dias de acesso ao T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+claudio nunes, [2026.12.21 12:38]
+Theodore 
+Em nome de todos os parceiros, gostaria de expressar o meu sincero reconhecimento e apoio pela gestão exemplar. A tua total disponibilidade para esclarecer dúvidas, resolver desafios e acompanhar cada etapa do nosso trabalho é fundamental para os resultados que alcançamos em conjunto.
+Obrigado pelo compromisso, pela proximidade e por estares sempre presente quando precisamos
+
+Santos, [2026.12.21 12:38]
+Boa semana a todos.
+Qual o link que está funcionar para aceder.?
+
+bicicleta, [2026.12.21 12:40]
+Olá Bonjour e nois no Brasil em Uberlândia MG a Equipe “BORGES”. Merciii
+
+Ângelo, [2026.12.21 12:41]
+Qual é o link que precisas é o das bicicletas ou o da TIMIMALL
+
+bicicleta, [2026.12.21 12:41]
+https://youtube.com/shorts/_xVWrJA_k8I?is=ReMqk2nW49hGRaKW
+
+Luisane santos, [2026.12.21 12:41]
+Bom dia grupo
+
+bicicleta, [2026.12.21 12:41]
+Olá Bonjour e nois no Brasil em Uberlândia MG a Equipe “BORGES”. Merciii https://youtube.com/shorts/_xVWrJA_k8I?is=_I_0eeFQX4BWhlEa
+
+Santos, [2026.12.21 12:42]
+Das bicicletas,p.f.
+
+Santos, [2026.12.21 12:43]
+Já tentei vários mas nenhum funciona...
+
+carina almada, [2026.12.21 12:43]
+presente
+
+Luís, [2026.12.21 12:43]
+Quero, em nome de todos os parceiros, manifestar o nosso agradecimento pelo excelente acompanhamento e dedicação que demonstras diariamente. A tua disponibilidade para apoiar a equipa, esclarecer questões e encontrar soluções perante os desafios é essencial para o bom funcionamento e crescimento de todos.
+Agradecemos a tua atenção, o profissionalismo, a confiança e o empenho que colocas em cada situação. É muito importante saber que podemos contar contigo ao longo desta caminhada.
+
+Marta, [2026.12.21 12:43]
+boa tarde família aplicação não está a funcionar e desistal agora não sei o que fazer
+
+Beta, [2026.12.21 12:46]
+alguém sabe o código da manhã?
+
+Nilton, [2026.12.21 12:47]
+573444
+
+Ângelo, [2026.12.21 12:47]
+Vejo que muitos parceiros não conseguem abrir a conta TIMI a seguir vou partilhar estes links para todos usarem vou fixar os links
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Beta, [2026.12.21 12:47]
+muito obrigada
+
+TIMI, [2026.12.21 12:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4166f42794e292ee0802997d55339078cee20d20c0ffa1fe09e802b40580bc49.png)
+[Contexto 2](../../assets/originals/54630a1c7cc5de9cebcabea4e145d687ff92a5b31a802242cd09887be41dd26b.png)
+[Contexto 3](../../assets/originals/505a9d9407f66d256f23e5085ff65b84f9edf5c03a9cb639398b717faf06910a.png)
+[Contexto 4](../../assets/originals/3cbec6fa53d9160ec4ebb0de80dde48836b518ef57d0bf74d20fbc2be0b08a9b.png)
+[Contexto 5](../../assets/originals/89b232ccee44be1442fc92697fac306f013d7f145059bed07610617c7a5148f3.png)
+[Contexto 6](../../assets/originals/d736bb57ec7e0cdcca83689fbfbe359b9624833ee85f8dac544c906f67e49f7d.png)
+[Contexto 7](../../assets/originals/c79005f1992415f06bfa3ddc66ce67a3c133a1da95f0413cda4352ccc2c7e08a.png)
+[Contexto 8](../../assets/originals/bf124b21821ecb714c2506d8afcc35e6beb0039e93695c5be87a8f9e64f0bf2b.png)
+
+## Bloco 354
+
+[Imagem de contexto](../../assets/originals/4c97fecad47d613730b95ed190fd8f69948ea81cb984ef36dbf071aa739ba073.png)
+
+```text
+TIMI, [2026.12.21 12:28]
+[ Foto ]
+
+TIMI, [2026.12.21 12:28]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+diego, [2026.12.21 12:29]
+Bom-dia timi
+
+Rocha, [2026.12.21 12:29]
+bom dia a todos.
+
+Ângelo, [2026.12.21 12:32]
+Para de dizer bom dia todas as manhãs
+
+Ângelo, [2026.12.21 12:32]
+[ Foto ]
+
+Ferreira, [2026.12.21 12:34]
+Bom dia
+
+elizangela luz, [2026.12.21 12:34]
+Concordo!
+
+Almeida, [2026.12.21 12:35]
+Plenamente gostei
+
+jean alexsander, [2026.12.21 12:36]
+Olá a todos! Sou o Jean.
+
+Ontem, um membro da minha equipa conseguiu recrutar 4 novos membros e foi promovido a agente de nível 1 S Elite.
+
+Comissões de recrutamento: 336 USDT
+Recompensa pela promoção a agente júnior: 80 USDT
+Recompensa pela promoção a agente de nível 1: 120 USDT
+Recompensa pela promoção a S Elite: 300 USDT
+
+Total de recompensas desta vez: 836 USDT!
+
+Obrigado ao meu gerente Alexey! Vou continuar a esforçar me e a trabalhar para fazer crescer a equipa em conjunto!
+
+arycm, [2026.12.21 12:37]
+Que top!!
+
+Matias, [2026.12.21 12:37]
+Olá a todos! 👋😊
+Sou o Nuno🎉 Hoje consegui recrutar 1 novo membro para a equipa🚀📈
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 50% de bónus de recrutamento: 202,5 USDT
+Total acumulado: 607,5
+
+O meu amigo recebeu 7 dias de acesso ao T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf124b21821ecb714c2506d8afcc35e6beb0039e93695c5be87a8f9e64f0bf2b.png)
+[Contexto 2](../../assets/originals/cac93fc3c158c1f8231043a7ff48717dcfac7b53fc9c5bb71a53dd6dee03c565.png)
+[Contexto 3](../../assets/originals/f3538632496678782b5011c6d0e7067567db8160c9ece41cbfbda7a08fbe1858.png)
+[Contexto 4](../../assets/originals/d683bda42af0cd454b10ee4f394da884343b3b47b3ba4ffa35ad52f827a124c1.png)
+[Contexto 5](../../assets/originals/da527e9de6c768de52943a7d14ea29616a90e7ed2c448cee26304d893bad7290.png)
+[Contexto 6](../../assets/originals/8aa875e68c2fad37f29cdde28d167f463df337e064de81d8a161211118aad66a.png)
+[Contexto 7](../../assets/originals/11a22df276f2bd60bd0328620dce9aa74e2aae687e17158ba5e6734e6f2e5ba1.png)
+[Contexto 8](../../assets/originals/4c97fecad47d613730b95ed190fd8f69948ea81cb984ef36dbf071aa739ba073.png)
+
