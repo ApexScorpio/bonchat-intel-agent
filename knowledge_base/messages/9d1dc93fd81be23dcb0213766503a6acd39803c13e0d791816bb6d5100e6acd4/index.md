@@ -957,3 +957,196 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/939198de66f41533d9a0117ae1adca422594e49d30be6c25c45c55b1480e9286.png)
 [Contexto 8](../../assets/originals/06860f7e2d3d9d89dc8764f0134ad2b85a3e7147528b5cdf6fac86312ac3f8f9.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/6054a94562a69efb1b1bec785e30f927c560de56eee665e8ab0f5fa93053e40b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 18:30]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 30 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca o compraram antes.
+
+TIMI Mall — Administrador, [2026.12.21 18:58]
+🚀🚀🚀 Atenção, parceiros: falta 1 hora para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Ângelo, [2026.12.21 19:01]
+[ Foto ]
+
+carvalho, [2026.12.21 19:03]
+Olá quero divulgar a empresa num jantar como faço pro Theodore pagar o jantar ?
+
+isabelle, [2026.12.21 19:03]
+bonsoir
+
+dania maia, [2026.12.21 19:04]
+Tem que mandar msg pra Theodore ele replica tudo
+
+Ellen, [2026.12.21 19:04]
+faz solicitação pelo bom chat dele pedi permissão se ele aceitar ele te manda o formulário de solicitação de reembolso
+
+carvalho, [2026.12.21 19:04]
+Ok
+
+carvalho, [2026.12.21 19:04]
+Mas depois como é feito o reembolso
+
+vinicius, [2026.12.21 19:05]
+Ok
+
+dania maia, [2026.12.21 19:05]
+Manda o talão pro tio Theodore e ele  faz o reembolso
+
+Lainam, [2026.12.21 19:06]
+[ Foto ]
+
+gela, [2026.12.21 19:07]
+[ Foto ]
+
+carvalho, [2026.12.21 19:07]
+Alguém que me ajude pus ontem duas pessoas com uma t3 quanto teria que ganhar em comissões e bónus
+
+Cipriano, [2026.12.21 19:15]
+Se recrutares 2 dispositivos T3, podes receber 56 USDT + 56 USDT + 28 USDT + 28 USDT = 168 USDT.
+
+Max, [2026.12.21 19:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/06860f7e2d3d9d89dc8764f0134ad2b85a3e7147528b5cdf6fac86312ac3f8f9.png)
+[Contexto 2](../../assets/originals/d99699eaed4d2678327f36dc7322ec7a5d17185ef80e407ab03b1d0d6f5186d9.png)
+[Contexto 3](../../assets/originals/be04c5a8bed5039d464ef1506f863e97efb24c23f429b28751ae4bab1626c44a.png)
+[Contexto 4](../../assets/originals/10e4c43e8440ea3a5f9d73fcffbb6b051b301665d93863c01b4bec3a154dc33e.png)
+[Contexto 5](../../assets/originals/0bf1f647c5b702db107225ecacf6bca12e73777383d043a84629fc955f1a2c4a.png)
+[Contexto 6](../../assets/originals/398a8a8c7b3647fc483d3cbcbe006cc779529ea7ff4fd897b917cd391af26f22.png)
+[Contexto 7](../../assets/originals/74d96199876f704d04afcb4bff58da9240c8af58843276b00334496511d19cab.png)
+[Contexto 8](../../assets/originals/6054a94562a69efb1b1bec785e30f927c560de56eee665e8ab0f5fa93053e40b.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/03f636f1056191a74c60a367a5a4c4fd59a1f10e4226f06c3df3370766fcf04f.png)
+
+```text
+Sol, [2026.12.21 18:17]
+[ Foto ]
+
+Lora, [2026.12.21 18:18]
+[ Foto ]
+
+Fmda, [2026.12.21 18:20]
+[ Foto ]
+
+castanheira, [2026.12.21 18:21]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 18:24]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+TIMI Mall — Administrador, [2026.12.21 18:30]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 30 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca o compraram antes.
+
+TIMI Mall — Administrador, [2026.12.21 18:58]
+🚀🚀🚀 Atenção, parceiros: falta 1 hora para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Ângelo, [2026.12.21 19:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6054a94562a69efb1b1bec785e30f927c560de56eee665e8ab0f5fa93053e40b.png)
+[Contexto 2](../../assets/originals/e66014d001b9b0404b285801a6684238d24c1ff96b0c783b97827548d7e4aee4.png)
+[Contexto 3](../../assets/originals/1ed25cd2c6b5497ae41c02940594592f76c495132284e92e595b977c1e6ea140.png)
+[Contexto 4](../../assets/originals/3e2fc1cfaf714cb8aa34364a285def63ab734208fcc24eec795ddfd40045ae9d.png)
+[Contexto 5](../../assets/originals/fa4c6333f43c23ba45e98c9b7a5b7f982290a64562e30c76eb1500c3e19fa46e.png)
+[Contexto 6](../../assets/originals/9c5b728a30e34f5e3c7c225c644aeb67131fc3650cdd31823607f5d9c20d4c03.png)
+[Contexto 7](../../assets/originals/af9b44c188a46c3db0ae7e9a2e4bb979cd81a36faf6e509b0562b141f508e682.png)
+[Contexto 8](../../assets/originals/03f636f1056191a74c60a367a5a4c4fd59a1f10e4226f06c3df3370766fcf04f.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/369f842a795dcb2934f77586a3ddf711c2d30205f241bed57f3f26d8ba9f8f01.png)
+
+```text
+Amandinha, [2026.12.21 17:52]
+[ Foto ]
+
+Rosangela, [2026.12.21 17:55]
+[ Foto ]
+
+Selma Paz, [2026.12.21 17:55]
+Só saiu o de manhã vai sair o outro às 19 Hs
+
+Selma Paz, [2026.12.21 17:56]
+Só saiu o de manhã vai sair o outro às 19 Hs
+
+Sol, [2026.12.21 17:59]
+[ Foto ]
+
+rodrigues, [2026.12.21 18:01]
+Theodore e melhor
+
+Olivia, [2026.12.21 18:14]
+[ Foto ]
+
+Olivia, [2026.12.21 18:15]
+Está tudo pronto.
+
+Sol, [2026.12.21 18:17]
+[ Foto ]
+
+Lora, [2026.12.21 18:18]
+[ Foto ]
+
+Fmda, [2026.12.21 18:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/03f636f1056191a74c60a367a5a4c4fd59a1f10e4226f06c3df3370766fcf04f.png)
+[Contexto 2](../../assets/originals/79cc3df78ac8fb348e601a2b3469216833827f0b77d71e1492270745b4fa6f05.png)
+[Contexto 3](../../assets/originals/e78121e459a4be34df0f90cf74f27675acf8151d44bee45c9992b47ba51a48eb.png)
+[Contexto 4](../../assets/originals/326d073a9e3d198346a235708b4013a30d47bfd54c8499183715bf07cf8dfa6c.png)
+[Contexto 5](../../assets/originals/2fee8a0920afeba3320202c9b61e24a68eb7f561702ef31b4cf59c53d5c26a7a.png)
+[Contexto 6](../../assets/originals/c546e5a39eab7dc53cdccafd3673bd8ec95e48a24f069cd25be8dea49fd930bb.png)
+[Contexto 7](../../assets/originals/27909cb658e1ca09a7e941b1a1745f517964fb6cefb70c8386114b2bdf509d29.png)
+[Contexto 8](../../assets/originals/369f842a795dcb2934f77586a3ddf711c2d30205f241bed57f3f26d8ba9f8f01.png)
+
