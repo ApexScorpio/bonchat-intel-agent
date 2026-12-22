@@ -3957,3 +3957,270 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/725d61dd6e41e5b592d44394697e4526b9fac061648d6354216c182dc10bd1b2.png)
 [Contexto 8](../../assets/originals/5a974a0ce51994378ced46793f29a9904fd00367814790940760558b00614c25.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/b532f2cd08d7dc24eefa4ce364164f5afdf4bc82c2bbb9310d93be0ccbe83d9a.png)
+
+```text
+Sandoval.meo@gmail.com, [2026.12.21 20:03]
+obrigado
+
+Ray, [2026.12.21 20:03]
+obrigado
+
+Victor Bruno, [2026.12.21 20:03]
+Tks
+
+Mariana, [2026.12.21 20:03]
+obrigada Jhonatan
+
+Inês Duarte, [2026.12.21 20:03]
+Obrigada
+
+Adolfo, [2026.12.21 20:03]
+obrigado
+
+Costa, [2026.12.21 20:03]
+obrigado
+
+Fortunato, [2026.12.21 20:03]
+Obrigado
+
+Paulo, [2026.12.21 20:03]
+obrigado
+
+Pedro Tiago, [2026.12.21 20:03]
+👏👏
+
+Ricardo, [2026.12.21 20:03]
+💪🏼
+
+conceiçao vicente, [2026.12.21 20:03]
+Obrigado
+
+Tiago Ferreira, [2026.12.21 20:03]
+obrigado
+
+Wellington, [2026.12.21 20:03]
+obrigado
+
+Jéssica Ramos, [2026.12.21 20:03]
+Obrigada
+
+Márcia Sacuienga, [2026.12.21 20:03]
+Obrigada
+
+Andreia, [2026.12.21 20:03]
+Obrigada
+
+JoaquimM., [2026.12.21 20:03]
+obrigado
+
+Adinilson Oliveira, [2026.12.21 20:03]
+obrigado
+
+Kelly Melo, [2026.12.21 20:03]
+Obrigada 💚💚
+
+FabioPires, [2026.12.21 20:03]
+Obrigado
+
+Paula Ferreira, [2026.12.21 20:03]
+[ Foto ]
+
+dudu, [2026.12.21 20:03]
+obrigado
+
+Silva, [2026.12.21 20:03]
+🙏
+
+Alis, [2026.12.21 20:03]
+obrigada
+
+Osvaldo Neto, [2026.12.21 20:03]
+obrigado
+
+Susana leal Assistente, [2026.12.21 20:03]
+obrigada
+
+Andreia Marques, [2026.12.21 20:03]
+Obrigada
+
+Jessé, [2026.12.21 20:03]
+obrigado
+
+Adriano Alves, [2026.12.21 20:03]
+obrigado
+
+Sacramento, [2026.12.21 20:03]
+Obrigada
+
+AntonioBarreto, [2026.12.21 20:03]
+Obrigado
+
+TIMI-Jonathan, [2026.12.21 20:04]
+Recentemente, também tenho visto muitos agentes recém-promovidos a juntarem-se ao grupo de elite. Ao ver o vosso sucesso e o aumento dos vossos rendimentos, também fico feliz por vocês.
+
+TIMI-Jonathan, [2026.12.21 20:05]
+Neste dia tão especial, envio a todos uma recompensa em USDT para celebrar!
+
+TIMI-Jonathan, [2026.12.21 20:05]
+Código de resgate da sorte: 176870
+
+TIMI-Jonathan, [2026.12.21 20:07]
+🎄 Faltam poucos dias para o Natal, por isso desejo desde já a todos e às vossas famílias um Feliz Natal! 🎅✨❤️
+
+TIMI-Jonathan, [2026.12.21 20:07]
+Hoje é 21 de dezembro e faltam apenas 10 dias para o fim de 2026. Esta noite, gostaria de falar seriamente convosco sobre gestão de equipas, desenvolvimento de talentos e a direção do trabalho daqui para a frente.
+
+TIMI-Jonathan, [2026.12.21 20:07]
+Nos últimos 10 dias, o que mudou na sua equipa?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a974a0ce51994378ced46793f29a9904fd00367814790940760558b00614c25.png)
+[Contexto 2](../../assets/originals/ed4d4cb389ecc9966ce173cfea11cda03c825cca9517d7d463f85d8c9edb0734.png)
+[Contexto 3](../../assets/originals/05cfd1b14ecc9654fb2052e412be121ebda0c1732d10665ef9ad9cc6ad204e6b.png)
+[Contexto 4](../../assets/originals/e2be9058d8168bdf8c15cade92afabd8a7fa4b547cac28a37f9e9db88fa803dc.png)
+[Contexto 5](../../assets/originals/db945295b70765005dd2e906fe23994f516813e242bad90fdbfd807e4f2271c0.png)
+[Contexto 6](../../assets/originals/6f437fedbdd6c759e4a0d388d33f746b15aef86434e7c791b4eab3661836f5e2.png)
+[Contexto 7](../../assets/originals/e31147852586a5a409438f07df2e419deaeed5d1b529b4bad8dbc486903dd094.png)
+[Contexto 8](../../assets/originals/b532f2cd08d7dc24eefa4ce364164f5afdf4bc82c2bbb9310d93be0ccbe83d9a.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/068c6b95e2a6507938a29db0b7805c1bfbb3835fad21f71138b60a8cecd819f4.png)
+
+```text
+CelinaG, [2026.12.21 20:00]
+[ Foto ]
+
+Dayellen, [2026.12.21 20:00]
+Boa noite
+
+TIMI-Jonathan, [2026.12.21 20:02]
+Boa noite a todos os gestores e agentes! Eu sou o Jonathan!
+
+TIMI-Jonathan, [2026.12.21 20:03]
+O tempo passa depressa — já passaram mais 10 dias e hoje é novamente o dia em que todos recebem o salário de agente. Em primeiro lugar, parabéns a todos! 👏
+
+Daisy, [2026.12.21 20:03]
+Obrigada
+
+Ribeiro, [2026.12.21 20:03]
+obrigado
+
+Elaine, [2026.12.21 20:03]
+Presente
+
+gomes, [2026.12.21 20:03]
+Obrigado
+
+Agnalda, [2026.12.21 20:03]
+obrigada
+
+Bernardino, [2026.12.21 20:03]
+ob
+
+Hugo Valério Assistente, [2026.12.21 20:03]
+Obrigado
+
+Abranches, [2026.12.21 20:03]
+obrigado
+
+fernando, [2026.12.21 20:03]
+Obrigado 🙏
+
+Anaisa Clementina, [2026.12.21 20:03]
+Obrigado
+
+Joana Sofia, [2026.12.21 20:03]
+Obrigada
+
+larissa, [2026.12.21 20:03]
+obg
+
+Infante, [2026.12.21 20:03]
+boas
+
+Afonso Sacramento, [2026.12.21 20:03]
+Obrigado
+
+diogo, [2026.12.21 20:03]
+Boa noite a todos. Parabéns a todos. Obrigsdo
+
+Max, [2026.12.21 20:03]
+obrigado
+
+Ana Paula, [2026.12.21 20:03]
+Obrigada
+
+Bernardino, [2026.12.21 20:03]
+obrigado
+
+debora, [2026.12.21 20:03]
+Obrigada 🙏
+
+bryan, [2026.12.21 20:03]
+Obrigado
+
+odete fugareu, [2026.12.21 20:03]
+Obrigada
+
+Rafael Reis, [2026.12.21 20:03]
+obrigado 🫂
+
+cruz, [2026.12.21 20:03]
+obrigado
+
+Rosi Soares, [2026.12.21 20:03]
+obrigado
+
+CelinaG, [2026.12.21 20:03]
+Grata
+
+Sandoval.meo@gmail.com, [2026.12.21 20:03]
+obrigado
+
+Ray, [2026.12.21 20:03]
+obrigado
+
+Victor Bruno, [2026.12.21 20:03]
+Tks
+
+Mariana, [2026.12.21 20:03]
+obrigada Jhonatan
+
+Inês Duarte, [2026.12.21 20:03]
+Obrigada
+
+Adolfo, [2026.12.21 20:03]
+obrigado
+
+Costa, [2026.12.21 20:03]
+obrigado
+
+Fortunato, [2026.12.21 20:03]
+Obrigado
+
+Paulo, [2026.12.21 20:03]
+obrigado
+
+Pedro Tiago, [2026.12.21 20:03]
+👏👏
+
+Ricardo, [2026.12.21 20:03]
+💪🏼
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b532f2cd08d7dc24eefa4ce364164f5afdf4bc82c2bbb9310d93be0ccbe83d9a.png)
+[Contexto 2](../../assets/originals/acc35394747e8c0965032f6ff6bd7039a46f8f2dd0f81d0640742ae078e72eda.png)
+[Contexto 3](../../assets/originals/d8f2e3f42cfebb8e0fbaa2170b93118b3c9cf623e2f274e5e5d369546fbb8d39.png)
+[Contexto 4](../../assets/originals/ff83ad11880160cb9b935e83054e22e9fda7d338df81e83d2f428477b8f9b597.png)
+[Contexto 5](../../assets/originals/fe781737b0c8c3880a4e9872e61ab41e8903e3bfa96539f8531f0bad4d3791c6.png)
+[Contexto 6](../../assets/originals/49ab3301d45be76fa7c2eab0002021d4a6daa6b3c4e905ec8d8619710590fa3b.png)
+[Contexto 7](../../assets/originals/027a5b81d7170abbbff76b38a3dd403735a549b8da9d78b5e7c0f1ba09b5adcd.png)
+[Contexto 8](../../assets/originals/5f610bdedfbc350ad17c697b2cafd95193717241d7d81020696f8f2d038cf401.png)
+[Contexto 9](../../assets/originals/068c6b95e2a6507938a29db0b7805c1bfbb3835fad21f71138b60a8cecd819f4.png)
+
