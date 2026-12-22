@@ -4970,3 +4970,252 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/080adf71775a87a0b390e6c1cbc35fa214a25f52ee214cbe5b2a5cf8d25e4f48.png)
 [Contexto 8](../../assets/originals/0bd2db7c728176a0c04c1e575005d1f76ab7d0751cb300d0615897152197e4b8.png)
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/8e13afad5bb0087456a83334755006d59615bec8955f5510dd2a94a91b5faa83.png)
+
+```text
+Beto, [2026.12.21 19:56]
+presente
+
+CARLO, [2026.12.21 19:56]
+presente
+
+Tania Martins, [2026.12.21 19:56]
+[ Foto ]
+
+Ana Paula Vicente, [2026.12.21 19:56]
+presente
+
+Lisa, [2026.12.21 19:56]
+Presente
+
+R. Cardoso, [2026.12.21 19:56]
+presente
+
+Nora Teixeira, [2026.12.21 19:56]
+Boa noite!
+
+Neuza Alexandra, [2026.12.21 19:56]
+presente
+
+Lanoria, [2026.12.21 19:56]
+presente
+
+Diogo Castanheira, [2026.12.21 19:56]
+boas
+
+solrac, [2026.12.21 19:56]
+Presente
+
+Melo, [2026.12.21 19:56]
+Presente
+
+António Vicente, [2026.12.21 19:56]
+Presente
+
+Infante, [2026.12.21 19:56]
+Vamos que vamos
+
+Mariana, [2026.12.21 19:56]
+presente
+
+Pedro, [2026.12.21 19:56]
+[ Foto ]
+
+ribeiro, [2026.12.21 19:56]
+Boa noite
+
+Jeferson, [2026.12.21 19:56]
+[ Foto ]
+
+Cris, [2026.12.21 19:56]
+boa noite
+
+Paula Duarte, [2026.12.21 19:56]
+Presente
+
+melo, [2026.12.21 19:56]
+vamosssss 💪💪
+
+Infante, [2026.12.21 19:57]
+[ Foto ]
+
+Helder, [2026.12.21 19:57]
+✌
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f2b2ef9420d0049aa385235ab3b89cbceaf902ea7ebec447201cf06bd124ad87.png)
+[Contexto 2](../../assets/originals/8c5398aa02ec19a4b72371e28dc4903377de4d3f7cd8ac81f5f05fca51b03727.png)
+[Contexto 3](../../assets/originals/d6600ab07a93f48dd7c02d8aee57a8c1f0c4986bdbe0a2e2e1b73fe0b95828ad.png)
+[Contexto 4](../../assets/originals/2152e83bbb2f826b56bf8166ec25c63aa72aab469596dba8e31b45a86be8f79d.png)
+[Contexto 5](../../assets/originals/5a75322a6cf1a287a920cee8efe95498168cdd07304dd011a44de1d85a23ac2c.png)
+[Contexto 6](../../assets/originals/832942328f9fccad04db6b50d1e9cd3f6f10a8303aa4af7df5a7a451b53a964b.png)
+[Contexto 7](../../assets/originals/6f8c65c89eed7d47c62da841bc2bd2300040ff33ad33f75ad4d5caa6f8744115.png)
+[Contexto 8](../../assets/originals/8e13afad5bb0087456a83334755006d59615bec8955f5510dd2a94a91b5faa83.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/abf5363a68613932556c2227e6dad7e4151277396f5e7dd329d99d8ad06b1003.png)
+
+```text
+Geny, [2026.12.21 19:55]
+[ Foto ]
+
+michael, [2026.12.21 19:55]
+Cá estamos
+
+bryan, [2026.12.21 19:55]
+[ Foto ]
+
+bryan, [2026.12.21 19:55]
+[ Foto ]
+
+Vânia, [2026.12.21 19:55]
+Boa noite
+
+dudu, [2026.12.21 19:55]
+presente
+
+Eduardo Cristovao, [2026.12.21 19:55]
+Boa noite
+
+Carla Loth, [2026.12.21 19:55]
+boa noite
+
+Tiago Jorge, [2026.12.21 19:55]
+boa noite a todos
+
+João Dias, [2026.12.21 19:55]
+👍
+
+santos, [2026.12.21 19:55]
+James Vick team
+
+Galyna, [2026.12.21 19:55]
+boa noite a todos!
+
+MatheusG, [2026.12.21 19:55]
+Presente
+
+Cláudio da silva, [2026.12.21 19:56]
+[ Foto ]
+
+ANGELINA GOMEZ, [2026.12.21 19:56]
+Hola 👋
+
+Galyna, [2026.12.21 19:56]
+[ Foto ]
+
+Beto, [2026.12.21 19:56]
+presente
+
+CARLO, [2026.12.21 19:56]
+presente
+
+Tania Martins, [2026.12.21 19:56]
+[ Foto ]
+
+Ana Paula Vicente, [2026.12.21 19:56]
+presente
+
+Lisa, [2026.12.21 19:56]
+Presente
+
+R. Cardoso, [2026.12.21 19:56]
+presente
+
+Nora Teixeira, [2026.12.21 19:56]
+Boa noite!
+
+Neuza Alexandra, [2026.12.21 19:56]
+presente
+
+Lanoria, [2026.12.21 19:56]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6391a4f9fc880ba82bb3e45ea5e2544a113f8cf2f16baf605f7deb9bb7806a7.png)
+[Contexto 2](../../assets/originals/93e6d753af0e4bf9a0955a0953248822e7f5fce5f48353537f1ad91cf8165aa1.png)
+[Contexto 3](../../assets/originals/194ed3527d4cb3e6f882497348a683c9c818def90fef44a2cfa5cf533e1cb1e1.png)
+[Contexto 4](../../assets/originals/8c4360a693553db0688b6d619acdc216d43d7ce69c028bfe82ac76711fa738d1.png)
+[Contexto 5](../../assets/originals/1393aaf1061282c0876b46b943c98ddb6a8998a0add9ffb56a1239508d2f366e.png)
+[Contexto 6](../../assets/originals/572d19f8850e9bcb0b52b5c33e05e26d5df2a6d510093570bd642c59a68ffe3f.png)
+[Contexto 7](../../assets/originals/710949120642be122d7656a5769c6ed7670bb035905a931117b7e4c098806267.png)
+[Contexto 8](../../assets/originals/abf5363a68613932556c2227e6dad7e4151277396f5e7dd329d99d8ad06b1003.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/bd90998dd7a8ad0cd49192a5cdab337c97c2b948d593e83fe8bae957066f9b33.png)
+
+```text
+Omar, [2026.12.21 19:54]
+[ Foto ]
+
+Frank, [2026.12.21 19:54]
+boa noite
+
+sirlene, [2026.12.21 19:54]
+noa noite a todos! presente para a reunião de logo mais
+
+Barbara, [2026.12.21 19:54]
+Presente
+
+conceiçao vicente, [2026.12.21 19:55]
+Boa noite
+
+Santiago, [2026.12.21 19:55]
+[ Foto ]
+
+Pereira, [2026.12.21 19:55]
+Presente
+
+Adriele, [2026.12.21 19:55]
+presente
+
+Fortunato, [2026.12.21 19:55]
+Boa noite a todos!
+
+Lazara Duarte, [2026.12.21 19:55]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.21 19:55]
+presente
+
+Liliana_Leal 🥰❤️, [2026.12.21 19:55]
+[ Foto ]
+
+Geny, [2026.12.21 19:55]
+[ Foto ]
+
+michael, [2026.12.21 19:55]
+Cá estamos
+
+bryan, [2026.12.21 19:55]
+[ Foto ]
+
+bryan, [2026.12.21 19:55]
+[ Foto ]
+
+Vânia, [2026.12.21 19:55]
+Boa noite
+
+dudu, [2026.12.21 19:55]
+presente
+
+Eduardo Cristovao, [2026.12.21 19:55]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13cf73add0f3bc0dc59f29bc918cd35fc54064ce9ac6af0bae2a53501af4b516.png)
+[Contexto 2](../../assets/originals/d66eb2edcda7d980cbbfa6d44d6d52c05030b0b862a3f2be9e8e96a9c0a8f99a.png)
+[Contexto 3](../../assets/originals/39ee812fd8e6027c432df9717f5f3fca675c1e5df15978798f0f6ba62f294d93.png)
+[Contexto 4](../../assets/originals/b8ef1413405a26f2137ebc46b927776b358cb2266f5439cdcf7fe28172c25e48.png)
+[Contexto 5](../../assets/originals/a96b931dfc48d067d5194fb5a8c071fdfd8091381082dae695ab69f99f25052f.png)
+[Contexto 6](../../assets/originals/ce6a836de4023f989cfd7ae8fd4569af17b5783023e0db2a15e8f188e0255146.png)
+[Contexto 7](../../assets/originals/0462ad2f2ba777ac274002ef6b905d2783f7047997af223d1488f74a28496545.png)
+[Contexto 8](../../assets/originals/bd90998dd7a8ad0cd49192a5cdab337c97c2b948d593e83fe8bae957066f9b33.png)
+
