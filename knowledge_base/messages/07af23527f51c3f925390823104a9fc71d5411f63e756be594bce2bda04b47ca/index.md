@@ -19073,3 +19073,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/11a22df276f2bd60bd0328620dce9aa74e2aae687e17158ba5e6734e6f2e5ba1.png)
 [Contexto 8](../../assets/originals/4c97fecad47d613730b95ed190fd8f69948ea81cb984ef36dbf071aa739ba073.png)
 
+## Bloco 355
+
+[Imagem de contexto](../../assets/originals/142197174ef6f277c33c19f1480fa8fbe23c8c5b7c414d500fb0b1629dabb788.png)
+
+```text
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+
+TIMI, [2026.12.21 12:28]
+[ Foto ]
+
+TIMI, [2026.12.21 12:28]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+diego, [2026.12.21 12:29]
+Bom-dia timi
+
+Rocha, [2026.12.21 12:29]
+bom dia a todos.
+
+Ângelo, [2026.12.21 12:32]
+Para de dizer bom dia todas as manhãs
+
+Ângelo, [2026.12.21 12:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c97fecad47d613730b95ed190fd8f69948ea81cb984ef36dbf071aa739ba073.png)
+[Contexto 2](../../assets/originals/72a84d574729be3124b578c0981ae979119736d695dfb3647e7d267c1c638677.png)
+[Contexto 3](../../assets/originals/627749c9d86dafbf42962ac1127267fce42f1b920c05f08ee15c1a878f3256ec.png)
+[Contexto 4](../../assets/originals/d5eafa45c37c8c8a75b82ce9cdccb228f5d3684a3aa8a1817e6378f024424d7b.png)
+[Contexto 5](../../assets/originals/6f541796c736482b536c39efcdd96709f40f7427757ff762b8efc24839b1ec94.png)
+[Contexto 6](../../assets/originals/813fcd2a972e22ee64234d7a5c6f1a724990f00be3b3e80440653ff5e160da1a.png)
+[Contexto 7](../../assets/originals/1cd71e7049d94e3819e68008cc54b282ea26082b8b88cac238f5b353d833a650.png)
+[Contexto 8](../../assets/originals/142197174ef6f277c33c19f1480fa8fbe23c8c5b7c414d500fb0b1629dabb788.png)
+
+## Bloco 356
+
+[Imagem de contexto](../../assets/originals/70840c9fa53a0673830f309fc6cad970411181bffc2f77744cdd37e564baff01.png)
+
+```text
+Fátima Pires, [2026.12.21 12:22]
+[ Foto ]
+
+marilia, [2026.12.21 12:22]
+Bom dia! Finalizei meu treinamento de recompensa ganhei 3 pontos e 9 USDT, obrigada THEODORE obrigada TIMI.
+
+Wellington, [2026.12.21 12:23]
+Parabéns, Jessé, pela conquista da promoção a Agente Nível 1 da TIMI! Essa vitória é resultado da sua dedicação, iniciativa e vontade de crescer. Que este seja apenas o primeiro de muitos degraus alcançados. Continue firme, acreditando no seu potencial e buscando novos desafios. Sucesso nessa nova etapa! Vamos em frente!
+
+pnoqq, [2026.12.21 12:23]
+[ Foto ]
+
+joaoLabre, [2026.12.21 12:27]
+obrigado meu upline!
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/142197174ef6f277c33c19f1480fa8fbe23c8c5b7c414d500fb0b1629dabb788.png)
+[Contexto 2](../../assets/originals/7e5a6918a03d04fb335f41337609199f77d64d15ef951638d15b1af7da815d13.png)
+[Contexto 3](../../assets/originals/53c660a663c46e2fc263c01490b2384a7216c26287daace8320e14be4b0f5046.png)
+[Contexto 4](../../assets/originals/f01a4300a682d2a331788fe3caa2aa698a88f1cd35969d0b75023000aa92b9ca.png)
+[Contexto 5](../../assets/originals/09b3d0606d24e89b028f7e91057ee2bab580ed87789a4f98e30322c44f71a387.png)
+[Contexto 6](../../assets/originals/6072766ab52f2ee0f8f1752196a596a076c43136b4301b18bdad98a44256fe9a.png)
+[Contexto 7](../../assets/originals/5f7335bd19ae7a50017fdd00cf6d2458f24f3c1c79d2874c960b5532b0811d1a.png)
+[Contexto 8](../../assets/originals/70840c9fa53a0673830f309fc6cad970411181bffc2f77744cdd37e564baff01.png)
+
+## Bloco 357
+
+[Imagem de contexto](../../assets/originals/618c0d7bee04165ee42d98c4705fd7eeb59d3f30ee2dd055975e97b128f21166.png)
+
+```text
+Sérgio, [2026.12.21 12:18]
+[ Foto ]
+
+ira, [2026.12.21 12:19]
+[ Foto ]
+
+Wellington, [2026.12.21 12:20]
+[ Vídeo ]
+
+Lainam, [2026.12.21 12:22]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 12:22]
+[ Foto ]
+
+marilia, [2026.12.21 12:22]
+Bom dia! Finalizei meu treinamento de recompensa ganhei 3 pontos e 9 USDT, obrigada THEODORE obrigada TIMI.
+
+Wellington, [2026.12.21 12:23]
+Parabéns, Jessé, pela conquista da promoção a Agente Nível 1 da TIMI! Essa vitória é resultado da sua dedicação, iniciativa e vontade de crescer. Que este seja apenas o primeiro de muitos degraus alcançados. Continue firme, acreditando no seu potencial e buscando novos desafios. Sucesso nessa nova etapa! Vamos em frente!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9dfb13be30763a72050420a2fb1cd75d5b6e2d5cd245e29ceea19d69e513f414.png)
+[Contexto 2](../../assets/originals/c62daf54521baadf3a8e5e67f6458fd2c83efc3dec69e12c7c8b38a1ee566be6.png)
+[Contexto 3](../../assets/originals/fbea6c75fb61eac6becf856c057722c74748e3d723352e60494e3c6ce7bf50d6.png)
+[Contexto 4](../../assets/originals/28c0c1ff339cdfa702cb7c46823e085dab309692b3ae630be38050353a46f61b.png)
+[Contexto 5](../../assets/originals/b173e9e1b65dc1c7539f05c79d699167ec4730b031d660ea9095fc39a18e4d72.png)
+[Contexto 6](../../assets/originals/ea1aa9c267c14b2f7ceb44bb551448d77fff06ce44aa5e428b002d63b2d6421d.png)
+[Contexto 7](../../assets/originals/d55f30821eff8c4981a2ab2610a262ae7b4a477aca44fe8949b632a378f2ec76.png)
+[Contexto 8](../../assets/originals/618c0d7bee04165ee42d98c4705fd7eeb59d3f30ee2dd055975e97b128f21166.png)
+
