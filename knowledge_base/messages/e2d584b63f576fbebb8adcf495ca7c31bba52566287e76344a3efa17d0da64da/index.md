@@ -1364,3 +1364,217 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fbc09f3875ef2a55fbe29f46b68ad332586f859b27582cb93ea91698ae7b9f9c.png)
 [Contexto 8](../../assets/originals/8fcaa72b5f088859d6e64e92417e190c644c7ef997e2b1725dea97966c04af3a.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/79167c02285df87c950fa82845b384f6594ac580dd3e2d38275a62c1819daffd.png)
+
+```text
+Victor De Avila, [2026.12.21 21:30]
+[ Foto ]
+
+Edgar, [2026.12.21 21:30]
+tbm entendi
+
+Marie, [2026.12.21 21:30]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:31]
+Tu quem inscreveste ensinaste logo as regras do Timi, horários e tudo. é estas sempre em contacto com eles. 
+mas tem que não faz isso.
+
+bicicleta, [2026.12.21 21:31]
+[ Foto ]
+
+Rute, [2026.12.21 21:31]
+ola! boa Noite
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:31]
+[ Foto ]
+
+alex, [2026.12.21 21:31]
+gratidão Timi Feliz Natal a todos 🎁🎄
+
+Meire, [2026.12.21 21:32]
+concordo
+
+Iulian ghet, [2026.12.21 21:32]
+podes tirar as notificações
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/384867341104e635aadf7f4071faaa07f102a9fb52954873a242737137c77149.png)
+[Contexto 2](../../assets/originals/2be31c53618ba751a166a471285eb7a32e9e1d9cae5084d16f5e948ec7392b49.png)
+[Contexto 3](../../assets/originals/25f4254e29734a4734d033269d04639fbabdfaa4480f28bf471c609442da5a38.png)
+[Contexto 4](../../assets/originals/c87c37322a834620296bfa56886dbe2c3e90d2280ef84e1043a5af920382927e.png)
+[Contexto 5](../../assets/originals/02f3bd692d2d78610b375edbecbc5332d6c2438ed18080134d981872a16a7acf.png)
+[Contexto 6](../../assets/originals/9e9abfa5fbe72d440074b7003b510e5b7b512e97cab65d79bb4366b79a68645b.png)
+[Contexto 7](../../assets/originals/8f02b212282617894a3f9d0b6f452fd92627b4236a94c7d7df751f337bd32dd1.png)
+[Contexto 8](../../assets/originals/55f7a6e391b657bcf060252832962d8c62b09a9537dbcd98b106b5c8270256ed.png)
+[Contexto 9](../../assets/originals/79167c02285df87c950fa82845b384f6594ac580dd3e2d38275a62c1819daffd.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/4e86892d717470c59d1a45c92c0f4c81a4076d8ab16a3b789e2f4b7a758197e3.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:21]
+eu tenho todos os chats em silêncio menos o Theodore e a administradora Millie. Aí eu entro e leio quando posso, sei as horas de todos os acontecimentos.
+se precisares de um horário quando é necessário ou obrigatório estar presente avisa!
+
+Natalie, [2026.12.21 21:23]
+[ Vídeo ]
+
+Natalie, [2026.12.21 21:23]
+🎉🎉🎉Parabéns ao parceiro Kemoel pela promoção bem-sucedida a agente de nível 3! 
+
+Cada promoção é o reconhecimento do esforço pessoal e do contributo para a equipa, e também o ponto de partida rumo a novos objetivos.
+
+Esperamos que mais parceiros tomem o Kemoel como exemplo, melhorem continuamente as suas capacidades, ajudem ativamente os membros da equipa a crescer e criem com ações concretas os seus próprios resultados brilhantes! 🚀
+
+Yolanda, [2026.12.21 21:24]
+desculpa mas eu não concordo com o que você diz... estamos em um grupo de trabalho e não um grupo para fazer amizades e todos devem respeitar a empresa se a empresa diz não faz e para não se fazer
+ou estou errada?
+
+Edgar, [2026.12.21 21:25]
+e isso mesmo,e outra coisa e eu nao insultei ninguém para ser despedido ou despedir me
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:26]
+Não está errada.  
+mas o Rui tem razão. Se tiver muitas queixas,  é cansativo para ti ti seguir , a empresa também pode não querer associar com isso. 
+eles querem pessoas presentes,  pessoas optimistas, que encontram soluções não só queixa atrás  de queixa!
+
+Sônia, [2026.12.21 21:26]
+Boa noite turminha
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:28]
+Se timi tivesse só pessoas antigas ai castigada, tirava ponto a quem não segue as regras. mas tem dezenas de pessoas novas a entrar que ainda não aprendeu as regras. 
+e tantas vezes que Timi falou na falta de responsabilidade de certos agentes que inscrevem mas depois não ajudam o parceiro novo com regras e seguimento.
+
+Yolanda, [2026.12.21 21:28]
+se todos estivessem a trabalhar para aumentar a sua equipa este tipo de situação não estaria a acontecer
+
+Edgar, [2026.12.21 21:29]
+verdade.
+
+Landim, [2026.12.21 21:29]
+boa noite
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:29]
+mas a quem inscreve   se compra o equipamento e não segue em nada o parceiro. 
+mesmo a Liliana  de loja de formação se queixou disso
+
+Cleinox, [2026.12.21 21:29]
+boa noite
+
+Gloria, [2026.12.21 21:30]
+código d go
+
+Luciana, [2026.12.21 21:30]
+Verdade
+
+Yolanda, [2026.12.21 21:30]
+desculpa eu não entendi o que você está a falar
+
+Victor De Avila, [2026.12.21 21:30]
+[ Foto ]
+
+Edgar, [2026.12.21 21:30]
+tbm entendi
+
+Marie, [2026.12.21 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fda569431552014dd2707506a3da5c629ced8796c2bb249026ae5c6277ca3df2.png)
+[Contexto 2](../../assets/originals/b4fd82a9c8b5b5cb4fef9a33b4d0adfda8f26062f431bdcddc468b366463901a.png)
+[Contexto 3](../../assets/originals/df603a86702465bb51e1d341137a890de0d2532eac230b51b95762bbceb70cc6.png)
+[Contexto 4](../../assets/originals/784801e6366a81620c44e71aa8bd4b05dd954007f8bbd6b2c41df57341f3a0e8.png)
+[Contexto 5](../../assets/originals/e8f96b28717acc829f95e57ac4bc4967542fb9783df7aa8562d4876b6b8a1c37.png)
+[Contexto 6](../../assets/originals/3a0513b35f627b298a1ee7ae67ef72923c7b5e9be0536e8a1695a95bad87301f.png)
+[Contexto 7](../../assets/originals/c8c460f5f937e1320712083ff0c42fa6d547ab8670033b506bf6f14fa033b11f.png)
+[Contexto 8](../../assets/originals/4e86892d717470c59d1a45c92c0f4c81a4076d8ab16a3b789e2f4b7a758197e3.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/b976bf73e897ac0f808266946ef906757e184bf4d8f5127b2de8eda1ad2e91ed.png)
+
+```text
+Meire, [2026.12.21 21:17]
+[ Foto ]
+
+joao, [2026.12.21 21:17]
+Boa noite!
+
+Marquinhos95, [2026.12.21 21:17]
+Escreve em Alemão,talvez conseguem perceber
+
+Edgar, [2026.12.21 21:17]
+e que eu tou na Timi vai fazer duas semanas e já estou exausto de tanta msg
+
+Yolanda, [2026.12.21 21:17]
+tenha calma os gestores estão a ver não me admira ter começado os despedimentos de muitos membros
+
+João Olívio, [2026.12.21 21:18]
+boa noite
+
+João Olívio, [2026.12.21 21:18]
+presente
+
+Edgar, [2026.12.21 21:18]
+sim eu sei,mas chega a um ponto que não se aguenta e que sai três grupos e e sempre plim plim plim plim
+
+Lilly, [2026.12.21 21:18]
+Isso congestiona as conversas e perdemos muito tempo pra encontrar o que realmente interessa 🙏
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:19]
+para ajudar a aprender sobre Timi pode também pedir a gestor adicionar nos 3 grupos de formação.
+mesmo que tenho 1 ano já aqui eu pedi a Theodore para ler todinho de novo em paz, sem atrasos e interrupções
+
+Meire, [2026.12.21 21:19]
+com certeza ..pensam que aqui e grupinho de amizades e nao respeitam
+
+Rui Santos, [2026.12.21 21:19]
+diz isso muitas vezesce pode correr mal... isso nunca se mete aqui num grupo, ou corre o risco de algum gerente dizer,  caso nao esteja interessado rescindir a parceria, conselho de um amigo
+
+Edgar, [2026.12.21 21:20]
+isso mesmo.mas quem já está a muito tempo não quer saber disso só prejudicam quem quer aprender
+
+Marcelo Santos, [2026.12.21 21:20]
+boa noite maltinha
+
+Lilly, [2026.12.21 21:20]
+Verdade muito chato isso é cansativo
+
+marina, [2026.12.21 21:20]
+Boa noite
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:21]
+eu tenho todos os chats em silêncio menos o Theodore e a administradora Millie. Aí eu entro e leio quando posso, sei as horas de todos os acontecimentos.
+se precisares de um horário quando é necessário ou obrigatório estar presente avisa!
+
+Natalie, [2026.12.21 21:23]
+[ Vídeo ]
+
+Natalie, [2026.12.21 21:23]
+🎉🎉🎉Parabéns ao parceiro Kemoel pela promoção bem-sucedida a agente de nível 3! 
+
+Cada promoção é o reconhecimento do esforço pessoal e do contributo para a equipa, e também o ponto de partida rumo a novos objetivos.
+
+Esperamos que mais parceiros tomem o Kemoel como exemplo, melhorem continuamente as suas capacidades, ajudem ativamente os membros da equipa a crescer e criem com ações concretas os seus próprios resultados brilhantes! 🚀
+
+Yolanda, [2026.12.21 21:24]
+desculpa mas eu não concordo com o que você diz... estamos em um grupo de trabalho e não um grupo para fazer amizades e todos devem respeitar a empresa se a empresa diz não faz e para não se fazer
+ou estou errada?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e86892d717470c59d1a45c92c0f4c81a4076d8ab16a3b789e2f4b7a758197e3.png)
+[Contexto 2](../../assets/originals/35f464d114061cec7fd8e099ae4583959f627f273b5b1c7725e84b79c533c85e.png)
+[Contexto 3](../../assets/originals/eec1a2020aebc6502b64e872547cbbcc467af551eb5097601aa5fa92fdc7311a.png)
+[Contexto 4](../../assets/originals/b62eae53c416ab736c6dac60c31c2c5546a140ad6bc017553b5caba2837b59ea.png)
+[Contexto 5](../../assets/originals/2023808d10c9ee3fff03edc9b635456e992ca04e1476a9a9f05e7e867b91f421.png)
+[Contexto 6](../../assets/originals/6dc099513ea6632dee9a3fc86f2ffce6fc3c80b3f4467d5ae384bc59b412506e.png)
+[Contexto 7](../../assets/originals/d29f6006fe889be67038009eccc520430e55e03bca13342ed6ac089fb3326929.png)
+[Contexto 8](../../assets/originals/b976bf73e897ac0f808266946ef906757e184bf4d8f5127b2de8eda1ad2e91ed.png)
+
