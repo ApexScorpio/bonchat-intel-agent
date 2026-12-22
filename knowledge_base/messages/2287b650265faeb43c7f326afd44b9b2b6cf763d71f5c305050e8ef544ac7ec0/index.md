@@ -7581,3 +7581,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/91c2feb58de058748722d72f2048deffdeb087b2c67fb6f1cc3ccf0cf3bbebe4.png)
 [Contexto 8](../../assets/originals/5f3478313d68e140010aa2ffbd2dd71d5bb82319cea702069039df1d8fd8ff32.png)
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/af27da1471d0bef414cdcc15df921d88fa7f35176deb5a89dca00b6b1fd38563.png)
+
+```text
+Theodore, [2026.12.20 23:47]
+TIMI — Ação de doação de amor ao Lar de Crianças de Cidade Ocidental, Goiás, Brasil
+
+Amor que aquece, ação que cuida!
+
+Recentemente, a TIMI visitou o Lar de Crianças de Cidade Ocidental, em Goiás, Brasil, levando bens essenciais e carinho sincero, assumindo na prática a sua responsabilidade social.
+
+❤️ Que o amor continue e que o calor caminhe connosco!
+
+Theodore, [2026.12.20 23:47]
+[ Vídeo ]
+
+Theodore, [2026.12.20 23:48]
+[ Vídeo ]
+
+Theodore, [2026.12.20 23:48]
+🤝 Com a expansão contínua da TIMI nos mercados de Portugal e Brasil, cada vez mais novos parceiros se juntam à equipa. Espero que todos organizem ativamente encontros presenciais para ajudar os novos a conhecer melhor o negócio, os produtos e o modelo de cooperação.
+
+Quem tiver interesse em organizar uma reunião pode contactar-me com antecedência. Ajudo a preparar os conteúdos e a organizar o fluxo, para que todos passem gradualmente de participantes a organizadores e possamos impulsionar juntos o desenvolvimento da equipa! 🚀
+
+Theodore, [2026.12.20 23:50]
+[ Foto ]
+
+Theodore, [2026.12.20 23:51]
+🚴 Novidade! As bicicletas partilhadas chegaram oficialmente!
+
+Os novos equipamentos da TIMI já chegaram em segurança à região de Sorocaba, no Brasil!
+
+Com a chegada gradual dos novos equipamentos, os serviços locais de mobilidade partilhada vão ter novas oportunidades de desenvolvimento.
+
+Espero que os parceiros locais colaborem ativamente no trabalho operacional seguinte, apostando na divulgação e promoção, para que mais cidadãos conheçam a TIMI, experimentem a TIMI, e juntos possamos expandir o mercado local e impulsionar o desenvolvimento da mobilidade ecológica!
+
+Vamos trabalhar juntos e abrir um novo capítulo de mãos dadas!
+
+Theodore, [2026.12.21 00:43]
+📚 Centro de Tutoriais Online TIMI
+
+Para ajudar todos a familiarizar-se rapidamente com a TIMI, a empresa preparou tutoriais completos que cobrem registo, BonChat, equipamentos, pontos, sistema de agentes e levantamentos.
+
+🔗 Link dos tutoriais: https://academia-timi.netlify.app/
+
+Estudem por iniciativa própria, comuniquem sempre que tiverem dúvidas, familiarizem-se com a operação e cresçam juntos! 🤝
+
+Francisco, [2026.12.21 10:07]
+Bom dia
+
+Josephine Finney, [2026.12.21 10:07]
+[ Foto ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+
+Anna Patterson, [2026.12.21 10:08]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f3478313d68e140010aa2ffbd2dd71d5bb82319cea702069039df1d8fd8ff32.png)
+[Contexto 2](../../assets/originals/815355b207c1a22b0c16e6778806b8179a341779ed3d5bb03f275709a6b7d633.png)
+[Contexto 3](../../assets/originals/0fb86bcbbd6b5199543f52d6ee3d1314e7022bed93f64ac7d0ca06d8fc23feca.png)
+[Contexto 4](../../assets/originals/79eb37312cf0a19ba76beef2d01e768d24a6270cb468025535bc48498ac3eff5.png)
+[Contexto 5](../../assets/originals/4bc9e3794e1270e32597797b066bf87d42fa4101078635d6ee2f13dc92226c13.png)
+[Contexto 6](../../assets/originals/4260382e0cbd8db9dde55907665acbd265853d40d03693cba71187fb9f287ebd.png)
+[Contexto 7](../../assets/originals/81c3e77b9e48b971197389959a345f42a7eacf1432d21842d736b009d46dbc37.png)
+[Contexto 8](../../assets/originals/af27da1471d0bef414cdcc15df921d88fa7f35176deb5a89dca00b6b1fd38563.png)
+
