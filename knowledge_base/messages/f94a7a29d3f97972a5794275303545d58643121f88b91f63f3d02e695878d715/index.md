@@ -6726,3 +6726,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/aa17b1b4b8b49bd6c5ca4ceaeee54532942fc7312c1c18c2cf42dd3dc69d0283.png)
 [Contexto 8](../../assets/originals/ce8e5f4c171767c868f6eba1df055f2552b20dbbdc525228c97c3d9dbd999d84.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/91ab041f6d7ac9010828d686f0d4a08f9a51a918054b0ed9b773076fc9783566.png)
+
+```text
+luckmorais, [2026.12.21 16:35]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:40]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:40]
+Mais um salário Obrigado Theodore obrigado TIMI
+
+RICKI PIRI, [2026.12.21 16:41]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+Alex, [2026.12.21 16:41]
+Salário recebido!
+
+Jerónimo, [2026.12.21 16:42]
+[ Foto ]
+
+Jerónimo, [2026.12.21 16:42]
+obrigado Timi pelo ordenado de agente
+
+Ana Paula, [2026.12.21 16:43]
+Meu primeiro salário de agente de nível 1.
+Obrigada timi, e ao James Vick, por sempre me apoiar e incentivar!!!
+
+Ana Paula, [2026.12.21 16:43]
+[ Foto ]
+
+gomes, [2026.12.21 16:44]
+[ Foto ]
+
+gomes, [2026.12.21 16:44]
+Obrigado Alexey
+
+Pri, [2026.12.21 16:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce8e5f4c171767c868f6eba1df055f2552b20dbbdc525228c97c3d9dbd999d84.png)
+[Contexto 2](../../assets/originals/0029ea617b3c8fd23c7c71b77716d12314d3e8848efd808c4c8654a926b3ab30.png)
+[Contexto 3](../../assets/originals/0bf392ffc18eb6cec9d46242a8411cfd908b65ab6083d2c7ce363df21ec661cc.png)
+[Contexto 4](../../assets/originals/184f42dd93597ba3f7127e5195e1f5f53d47e789d69cccd1010a47a564072a9b.png)
+[Contexto 5](../../assets/originals/e4c97663a019d92fbfeee3b278955c8dbefba44985d42f0ce86c44eacd5abac6.png)
+[Contexto 6](../../assets/originals/6b8eefff7a151363fe5474e8db768f9e7183966bfd5fdc026c727b19b8eb9d50.png)
+[Contexto 7](../../assets/originals/21c9b2ed2b91e7d2a4951b7b86dabc5f5f493c2628ad18792e812bebd9cc6c01.png)
+[Contexto 8](../../assets/originals/91ab041f6d7ac9010828d686f0d4a08f9a51a918054b0ed9b773076fc9783566.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/87729241c3e48866092a95ba4e4da1199ef4cd69d9d717853e072317f5fd8f87.png)
+
+```text
+Fatima Carvalho, [2026.12.21 16:30]
+[ Foto ]
+
+João Dias, [2026.12.21 16:32]
+[ Foto ]
+
+Infante, [2026.12.21 16:32]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 16:33]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+Junior Almeida, [2026.12.21 16:33]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 16:33]
+Salário de Agente pago 🎉🎉🎉
+
+Oliver, [2026.12.21 16:34]
+[ Foto ]
+
+Oliver, [2026.12.21 16:34]
+salário de agente pago.  Obrigada TIMI
+
+luckmorais, [2026.12.21 16:35]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91ab041f6d7ac9010828d686f0d4a08f9a51a918054b0ed9b773076fc9783566.png)
+[Contexto 2](../../assets/originals/f4de304c8d1b7e28ec7e289048bfc7b1afb8f829a7fff23fcfbf28be2d29a7a8.png)
+[Contexto 3](../../assets/originals/14f756ae4b6bd7a39e146b9b73bc11678da29982f35b434cb330732ed3203dd1.png)
+[Contexto 4](../../assets/originals/8ce1e3fc4d0764700e7613622bb62430a203796b70dea65953802b11692d171b.png)
+[Contexto 5](../../assets/originals/adee09744414fe3e646346000cb9b3dd6388b44051359f3633435ebc2d654489.png)
+[Contexto 6](../../assets/originals/768024b6e516203f865242d44b4e61fbb8701ab1c5561061649f2aee69460c1a.png)
+[Contexto 7](../../assets/originals/3079df0f8870d7cb7185b3d15c20096cf782ef7873604d98a2c36e740f03e596.png)
+[Contexto 8](../../assets/originals/87729241c3e48866092a95ba4e4da1199ef4cd69d9d717853e072317f5fd8f87.png)
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/865fb806def9b8e10aa0471ffc46113521e1f4e3371306ec01965dca51cbb793.png)
+
+```text
+fabiane, [2026.12.21 16:20]
+[ Foto ]
+
+Oliver, [2026.12.21 16:28]
+[ Foto ]
+
+isac dantas, [2026.12.21 16:29]
+[ Foto ]
+
+isac dantas, [2026.12.21 16:29]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.21 16:30]
+[ Foto ]
+
+João Dias, [2026.12.21 16:32]
+[ Foto ]
+
+Infante, [2026.12.21 16:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/87729241c3e48866092a95ba4e4da1199ef4cd69d9d717853e072317f5fd8f87.png)
+[Contexto 2](../../assets/originals/89313c7312d60e5a92e4c895a22ae645a81e1412d8a884f8fd31a8f0edc1e204.png)
+[Contexto 3](../../assets/originals/d8739af5a895d4aa597c5acbcb48e1de1d5a6a889c09788ad5ebca4f26cc09c7.png)
+[Contexto 4](../../assets/originals/147c93fe2e8b42a2f6758a46da40ede035e0fbdb1465096000873ec00d0b685a.png)
+[Contexto 5](../../assets/originals/09723993da42b8efcf9575f254da6e16119b9257fca84c33c10b236d630c53ee.png)
+[Contexto 6](../../assets/originals/94b596a513200cf20be47b75bdada145bb350c20c9fc8c049ae2ac8be611e568.png)
+[Contexto 7](../../assets/originals/6e2c4f90e13610064af438ac48728a4167056726279a544a1be462acbabd72a6.png)
+[Contexto 8](../../assets/originals/c2e23122e652f2c452fa36aaf661e8af14b76c07bdba1704ed4709fe6b35157c.png)
+[Contexto 9](../../assets/originals/865fb806def9b8e10aa0471ffc46113521e1f4e3371306ec01965dca51cbb793.png)
+
