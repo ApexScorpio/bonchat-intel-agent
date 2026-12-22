@@ -16110,3 +16110,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/20160bb8345ea449e768b7df927ea8b25652c3cf01204eb2a5d008d7462e666c.png)
 [Contexto 8](../../assets/originals/673ada80d0b6744c7bb33ed79bcf5c050156e96076711ea45f741bc7df547eb3.png)
 
+## Bloco 310
+
+[Imagem de contexto](../../assets/originals/6eeae066d797d3843657b8fd462964834529619d7f4fc31402de921a0aea73d5.png)
+
+```text
+Lazara Duarte, [2026.12.21 13:34]
+[ Foto ]
+
+iris, [2026.12.21 13:34]
+código Parabéns ganhou 10 usdt
+
+Juliana, [2026.12.21 13:35]
+Olá, esse código não está funcionando
+
+tinoco, [2026.12.21 13:35]
+Obrigado TIMI💪👍
+
+tinoco, [2026.12.21 13:35]
+[ Foto ]
+
+PLK2, [2026.12.21 13:35]
+[ Foto ]
+
+iris, [2026.12.21 13:36]
+Parabéns ganhou 10 usdt.
+
+Juliana, [2026.12.21 13:37]
+não está indo também, vou ficar mais atenta
+
+Paula Nunes, [2026.12.21 13:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/673ada80d0b6744c7bb33ed79bcf5c050156e96076711ea45f741bc7df547eb3.png)
+[Contexto 2](../../assets/originals/3949fc5e3c95c814317f8853d541ddfe9cf4beba18a46ea4dcb02200f3aaa6ff.png)
+[Contexto 3](../../assets/originals/7db3dfe8f126263d09c2bc5aa3a958cecf83cafe1fe38ceb0d9230b61b4620bb.png)
+[Contexto 4](../../assets/originals/f91c2af3d0b38f39535ccd73b4aa1791ac72f80289d4c291242831339be0e8fb.png)
+[Contexto 5](../../assets/originals/f0c247ad025ba572862511f2adac86664a0e6379dcf2b2a83b97c9f920868014.png)
+[Contexto 6](../../assets/originals/04868cc4e1db22d0e147093c6859980cb4e20dbe514665eada5c7e00b7248d10.png)
+[Contexto 7](../../assets/originals/fd5c4615fbc77eeb06c2070871a95cc338e0741a40fc6a8fe29902da6f41d105.png)
+[Contexto 8](../../assets/originals/6eeae066d797d3843657b8fd462964834529619d7f4fc31402de921a0aea73d5.png)
+
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/cdb9c8fe91b696db472bb70a2780768d0d4d45ee0cd396ca7f621a23e420e2c5.png)
+
+```text
+Fredgomes, [2026.12.21 13:27]
+[ Foto ]
+
+FerMatos, [2026.12.21 13:30]
+[ Foto ]
+
+Laissa, [2026.12.21 13:31]
+[ Foto ]
+
+Tiago Mariano, [2026.12.21 13:33]
+0.3
+
+Lazara Duarte, [2026.12.21 13:34]
+[ Foto ]
+
+iris, [2026.12.21 13:34]
+código Parabéns ganhou 10 usdt
+
+Juliana, [2026.12.21 13:35]
+Olá, esse código não está funcionando
+
+tinoco, [2026.12.21 13:35]
+Obrigado TIMI💪👍
+
+tinoco, [2026.12.21 13:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/557e477fec74e028fded6fb941d9a22f9a7aaaafd9c977c3413ef264b8222502.png)
+[Contexto 2](../../assets/originals/d93f88c74d8f82a94740f4851f00e08d2954bb620ed7902d71bdd5dde1ae0016.png)
+[Contexto 3](../../assets/originals/8c0c343d287f0b42438b0a9042ea83deea55c29db1f427aedc27c73dff7e84f8.png)
+[Contexto 4](../../assets/originals/69066dfb3757ea4ce39415ffcc1034e333e834e17f65d419499afabe7269b7ff.png)
+[Contexto 5](../../assets/originals/da3bee2c5ca86b4a5ffa65117cb270e645aecc8e96f9f2989a7b362462770d1e.png)
+[Contexto 6](../../assets/originals/37ebc7908d1dc68299645030778660f114e016438ffef4daeeff2ca721b233bf.png)
+[Contexto 7](../../assets/originals/237eea8224a7eaaec0717ecd69f655e3a078f51eeca546d84ff6389557713a7d.png)
+[Contexto 8](../../assets/originals/cdb9c8fe91b696db472bb70a2780768d0d4d45ee0cd396ca7f621a23e420e2c5.png)
+
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/2fe158896e0cf43f704a4c4915067bc3f3e414d1f061dfe8ffdfd55f932d48e8.png)
+
+```text
+Silva, [2026.12.21 13:25]
+[ Foto ]
+
+MrFrias, [2026.12.21 13:26]
+Time Alexey
+
+Sandra Pina, [2026.12.21 13:26]
+Agradecida senhor Theodore e TIMi pela recompensa 10usdt ganhos ontem a noite pelo check in da semana passada
+
+Sandra Pina, [2026.12.21 13:26]
+[ Foto ]
+
+Fredgomes, [2026.12.21 13:27]
+[ Foto ]
+
+FerMatos, [2026.12.21 13:30]
+[ Foto ]
+
+Laissa, [2026.12.21 13:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cdb9c8fe91b696db472bb70a2780768d0d4d45ee0cd396ca7f621a23e420e2c5.png)
+[Contexto 2](../../assets/originals/38429314b70d745752e5cd5db1867a09aa862e2d6f800414053437fa1987d5ff.png)
+[Contexto 3](../../assets/originals/dd1ad1a8d6ae9d4f30afbcb587998fec7b6e76d264ccbddc4fc333095d35848a.png)
+[Contexto 4](../../assets/originals/3e528d3f86b3e3616b55d220697dda96d6e0db808abe00c3a4d1ba17903d3770.png)
+[Contexto 5](../../assets/originals/10070eeda47ad8c59801d2f7f3be56a79545aa64ca5e7288433f793b7b6be51a.png)
+[Contexto 6](../../assets/originals/913efafa56738b0a0c91b3fab1524833d679456b065a82114a5eaa445b3d8375.png)
+[Contexto 7](../../assets/originals/44e17b84a563691a4134823b25a400f53c317d20d60438cd426e6aab367d7263.png)
+[Contexto 8](../../assets/originals/2fe158896e0cf43f704a4c4915067bc3f3e414d1f061dfe8ffdfd55f932d48e8.png)
+
