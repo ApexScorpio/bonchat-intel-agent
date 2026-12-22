@@ -1,0 +1,1801 @@
+# TIMI--NO.08
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/61ea05b716969c558c6ad33b1263598ef6c6a484102d0e420736498637e7760e.png)
+
+```text
+TIMI--NO.08, [2026.12.22 10:24]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+
+Jesuine, [2026.12.22 10:24]
+👏🏻👏🏻
+
+Nadisonc7, [2026.12.22 10:25]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/61ea05b716969c558c6ad33b1263598ef6c6a484102d0e420736498637e7760e.png)
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/a77c299ac7864eea24eeb345b2ea84d03df5e5260009eb40eac43f7c1ddb6520.png)
+
+```text
+TIMI--NO.08, [2026.12.22 10:24]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+
+Jesuine, [2026.12.22 10:24]
+👏🏻👏🏻
+
+Nadisonc7, [2026.12.22 10:25]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/61ea05b716969c558c6ad33b1263598ef6c6a484102d0e420736498637e7760e.png)
+[Contexto 2](../../assets/originals/a77c299ac7864eea24eeb345b2ea84d03df5e5260009eb40eac43f7c1ddb6520.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/ddaad16e729f80444996aacd2dd77473684052f0e268cbbee9ce6bed57302e4b.png)
+
+```text
+TIMI--NO.08, [2026.12.22 10:24]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+
+Jesuine, [2026.12.22 10:24]
+👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d24b84becfbce3b60afacabf24060df0fb8b62759aca62995729aca400d94b3.png)
+[Contexto 2](../../assets/originals/ddaad16e729f80444996aacd2dd77473684052f0e268cbbee9ce6bed57302e4b.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/ef1c158844c255ba773e5212bc2c3fc3597df36e85d878f15bbcacc604538d83.png)
+
+```text
+TIMI--NO.08, [2026.12.22 10:24]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 10:24]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+
+Jesuine, [2026.12.22 10:24]
+👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ddaad16e729f80444996aacd2dd77473684052f0e268cbbee9ce6bed57302e4b.png)
+[Contexto 2](../../assets/originals/ef1c158844c255ba773e5212bc2c3fc3597df36e85d878f15bbcacc604538d83.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/baa9249ca11303a575fe98aada8bb48206d61cd610003c62c59a1071cf6e8c78.png)
+
+```text
+TIMI--NO.08, [2026.12.22 10:24]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 10:24]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef1c158844c255ba773e5212bc2c3fc3597df36e85d878f15bbcacc604538d83.png)
+[Contexto 2](../../assets/originals/baa9249ca11303a575fe98aada8bb48206d61cd610003c62c59a1071cf6e8c78.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/76042558e96b4abdba6373bbdf4f6496cf3ded96f7eb2616e3b9c5a93f6eacee.png)
+
+```text
+TIMI--NO.08, [2026.12.22 10:24]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 10:24]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/baa9249ca11303a575fe98aada8bb48206d61cd610003c62c59a1071cf6e8c78.png)
+[Contexto 2](../../assets/originals/76042558e96b4abdba6373bbdf4f6496cf3ded96f7eb2616e3b9c5a93f6eacee.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/606e9020171fa1881a911390f730f3c67982cb49d4110b4219f4c071147b63d9.png)
+
+```text
+TIMI, [2026.12.21 23:19]
+🚀Boas notícias! 🚀Boas notícias! 🚀Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Segundo, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Comprar o dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Comprar o dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Comprar o dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+TIMI--NO.08, [2026.12.22 10:24]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 10:24]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/76042558e96b4abdba6373bbdf4f6496cf3ded96f7eb2616e3b9c5a93f6eacee.png)
+[Contexto 2](../../assets/originals/606e9020171fa1881a911390f730f3c67982cb49d4110b4219f4c071147b63d9.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/f4e360b818c58942090c8456395cb0941a7e4cdcb09870b552b92c19fa189aea.png)
+
+```text
+TIMI, [2026.12.21 23:18]
+[ Foto ]
+
+TIMI, [2026.12.21 23:19]
+🚀Boas notícias! 🚀Boas notícias! 🚀Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Segundo, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Comprar o dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Comprar o dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Comprar o dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+TIMI--NO.08, [2026.12.22 10:24]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 10:24]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c79c5008fa905d2eebdc7f78190dde958fed950e6837e759a9f4727859d8954.png)
+[Contexto 2](../../assets/originals/0f521d88ffe657f8b1dab0fe15d7c989168c319c9550bd9e82bb72295f35e037.png)
+[Contexto 3](../../assets/originals/94740be519527da2fbb95fbdbafbfab9199c230fccb141e94de108c8f70f38a5.png)
+[Contexto 4](../../assets/originals/0d5632b04246dedd57dd0a91a55f36751244c1313043bf7692e5d0cd93785f91.png)
+[Contexto 5](../../assets/originals/85fe30d219ed0ba747d93549cf88307b162e158006fbeb5ac1ab12d4fc694f01.png)
+[Contexto 6](../../assets/originals/e6a168c1581e903fa874cc0b0b3e636748ad3f660ec546641a6e4965f853631f.png)
+[Contexto 7](../../assets/originals/b7067eab1dd8d0426c7b094a174e51ae5f9c5a24a86312c686ef9ecb45b758ea.png)
+[Contexto 8](../../assets/originals/f4e360b818c58942090c8456395cb0941a7e4cdcb09870b552b92c19fa189aea.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/cd95d5e09c4894d09b5e6ea6fb731f7eaecd8f570005fa80e92ef41cad6e96df.png)
+
+```text
+TIMI, [2026.12.21 23:16]
+[ Foto ]
+
+TIMI, [2026.12.21 23:16]
+🔥🔥🔥O parceiro João, do Brasil, organizou um jantar com várias pessoas,
+
+através da comunicação presencial, partilhando experiências, reforçando a confiança e dando a conhecer a TIMI a mais amigos.
+
+Esperamos que mais parceiros organizem ativamente jantares presenciais, para que cada encontro se torne um novo ponto de partida para o crescimento conjunto da equipa!
+
+TIMI, [2026.12.21 23:17]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:17]
+📌📌📌Um excelente parceiro, num só dia, ajudou com sucesso dois membros da equipa a serem promovidos a SS Elite e ele próprio foi promovido com sucesso a agente de nível 3!
+
+Esperamos que todos tomem este parceiro como exemplo, partilhem proativamente experiências, ajudem os membros da equipa a melhorar as suas capacidades e, ao ajudarem os outros a alcançar o sucesso, realizem o seu próprio crescimento e superação! 🚀
+
+TIMI, [2026.12.21 23:17]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:17]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+TIMI, [2026.12.21 23:18]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:18]
+🎉🎉🎉Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+TIMI, [2026.12.21 23:18]
+[ Foto ]
+
+TIMI, [2026.12.21 23:19]
+🚀Boas notícias! 🚀Boas notícias! 🚀Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Segundo, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Comprar o dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Comprar o dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Comprar o dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4e360b818c58942090c8456395cb0941a7e4cdcb09870b552b92c19fa189aea.png)
+[Contexto 2](../../assets/originals/fb97eda5a2bb058a1c85a4c697de571f7217d74e324485f89b7858f226608234.png)
+[Contexto 3](../../assets/originals/1a43f0f0fde562a484b7a80f6f5180849b603cf5568d89ac926669aa3751d14c.png)
+[Contexto 4](../../assets/originals/0b52fe1b6b27e0901d5978c20e6a78da3e4124c918ba78f8e89706c3692d6632.png)
+[Contexto 5](../../assets/originals/90deaad4a9e34d3ce4d6167e023efe6c1a73c23ba7790bdc31283623123646a7.png)
+[Contexto 6](../../assets/originals/270ac7b9b9a2aa408034fc16fe01fd0740329e29ce2ef4f014d8f5143872c604.png)
+[Contexto 7](../../assets/originals/f7641d98d0e459a5f14b562fc2c6b273e450ebad5e5d324e384711c0a4a949ea.png)
+[Contexto 8](../../assets/originals/cd95d5e09c4894d09b5e6ea6fb731f7eaecd8f570005fa80e92ef41cad6e96df.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/fb6d96736b84fb85f30f019bbcfbdc5334ba80fa4c95a125733a368e59645423.png)
+
+```text
+TIMI, [2026.12.21 23:11]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:12]
+❤️ TIMI — doação de caridade, para que o amor e a ternura caminhem juntos!
+
+A 20 de dezembro de 2026, a TIMI doou alimentos e bens de primeira necessidade ao lar de acolhimento infantil de Hidrolândia, no estado de Goiás, Brasil, levando cuidado e ternura às crianças, e recebeu um certificado de agradecimento emitido pelo lar.
+
+A TIMI não só valoriza o desenvolvimento da empresa, como também dá importância ao cumprimento da responsabilidade social, transmitindo amor e energia positiva através de ações concretas.
+
+Esperamos que cada vez mais parceiros participem em causas de bem-estar público, para que cada gesto de bondade se transforme numa força calorosa, leve esperança a mais pessoas que precisam de ajuda e crie juntos um futuro ainda melhor! ❤️
+
+TIMI, [2026.12.21 23:12]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:12]
+🎉🎉🎉Parabéns ao parceiro Kemoel pela promoção bem-sucedida a agente de nível 3!
+
+TIMI, [2026.12.21 23:13]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:14]
+🎉🎉🎉Ao juntar-se à empresa TIMI, ganhou 2330 USDT num só dia através das suas próprias ações.
+
+Podem ver o vídeo para aprender o método e ajudar-se a ganhar recompensas.
+
+TIMI, [2026.12.21 23:15]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:15]
+👏👏👏Partilha de parceiro: um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+TIMI, [2026.12.21 23:16]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:16]
+🚀🚀🚀Cinco meses depois de se juntar à TIMI, convidou apenas 8 parceiros, mas a equipa já cresceu para cerca de 270 pessoas!
+
+Como é que este parceiro da TIMI conseguiu fazê-lo? O que realmente merece atenção não é apenas o crescimento da dimensão da equipa, mas sim a forma como ele forma novos membros, partilha experiências e ajuda os membros da equipa a crescer em conjunto.
+
+Que outros métodos dignos de aprendizagem existem na sua trajetória de crescimento? Vamos ouvir juntos a partilha da sua experiência e encontrar a nossa própria direção de crescimento!
+
+TIMI, [2026.12.21 23:16]
+[ Foto ]
+
+TIMI, [2026.12.21 23:16]
+🔥🔥🔥O parceiro João, do Brasil, organizou um jantar com várias pessoas,
+
+através da comunicação presencial, partilhando experiências, reforçando a confiança e dando a conhecer a TIMI a mais amigos.
+
+Esperamos que mais parceiros organizem ativamente jantares presenciais, para que cada encontro se torne um novo ponto de partida para o crescimento conjunto da equipa!
+
+TIMI, [2026.12.21 23:17]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c062d61248382feed1a0275a923fbafddcc8f74a1e742ed6c75e637bf9340c90.png)
+[Contexto 2](../../assets/originals/70a9a1bd701256c08f4591a75f130cda828b5fb1ef3b7ec5a6a4d582c66efb93.png)
+[Contexto 3](../../assets/originals/436b1ea6fa23358bf7de5140edf63aaca7abebd6ff4eb7c3f855c95a116d521d.png)
+[Contexto 4](../../assets/originals/967b042d3d34060e8b47f6f32a67aaebbdcdc183be0ba4a10adc962954ad0bc5.png)
+[Contexto 5](../../assets/originals/c4f0e9e63f675b9ebbf6701e34637b57753f2a63b816204bcb7b9964de867279.png)
+[Contexto 6](../../assets/originals/31eb391ebff995732f45e99a60bf350bc077eba0dc16e62b459a7197ef9f7ed6.png)
+[Contexto 7](../../assets/originals/9dc09daf6c98df3b90d48bfa5b674ad3f7ab93f9a4f0929463cd15d7175874da.png)
+[Contexto 8](../../assets/originals/fb6d96736b84fb85f30f019bbcfbdc5334ba80fa4c95a125733a368e59645423.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/c8a09619d2c906fb485480236a53ad6545289fdba94752c3c6a15cd6ccbd3d18.png)
+
+```text
+Fatima Vicente, [2026.12.21 22:20]
+[ Foto ]
+
+Fatima Vicente, [2026.12.21 22:20]
+Mais um recebimento com sucesso.
+Obrigada TIMI.
+ Alexey
+
+Fátima Pires, [2026.12.21 22:21]
+@Fatima Vicente Parabéns recebeste um levantamento generoso 👏🏻👏🏻
+
+Selma Paz, [2026.12.21 22:22]
+Você é agente ?? Qual seu nível?
+
+Sérgio, [2026.12.21 22:24]
+Este símbolo ou é de agente de nível 1 ou de agente de nível 2
+
+Anibel, [2026.12.21 22:26]
+[ Foto ]
+
+Anibel, [2026.12.21 22:26]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+TIMI, [2026.12.21 23:11]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:12]
+❤️ TIMI — doação de caridade, para que o amor e a ternura caminhem juntos!
+
+A 20 de dezembro de 2026, a TIMI doou alimentos e bens de primeira necessidade ao lar de acolhimento infantil de Hidrolândia, no estado de Goiás, Brasil, levando cuidado e ternura às crianças, e recebeu um certificado de agradecimento emitido pelo lar.
+
+A TIMI não só valoriza o desenvolvimento da empresa, como também dá importância ao cumprimento da responsabilidade social, transmitindo amor e energia positiva através de ações concretas.
+
+Esperamos que cada vez mais parceiros participem em causas de bem-estar público, para que cada gesto de bondade se transforme numa força calorosa, leve esperança a mais pessoas que precisam de ajuda e crie juntos um futuro ainda melhor! ❤️
+
+TIMI, [2026.12.21 23:12]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:12]
+🎉🎉🎉Parabéns ao parceiro Kemoel pela promoção bem-sucedida a agente de nível 3!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fb6d96736b84fb85f30f019bbcfbdc5334ba80fa4c95a125733a368e59645423.png)
+[Contexto 2](../../assets/originals/aa1c893c981036ad33b236ea6eff2b53982aeb39143c12dc1a92a01eb8a3a355.png)
+[Contexto 3](../../assets/originals/50962e7ba75d94ac150e45ef333cd8b4f16f8caaf6dd28c7f66562c062c36f94.png)
+[Contexto 4](../../assets/originals/6c05d1606727ec0025c6fa0f7842820b2f6974c4f95705d360e54b32ce78c2e0.png)
+[Contexto 5](../../assets/originals/3e460c7d92abaf67f20e48255d9f9990379121765f142b51a3966ec8d2ede1d8.png)
+[Contexto 6](../../assets/originals/dcb2c48498f351b3ac7c53a3db8675d38d26d6a5dbe588f407e4c697009d85a6.png)
+[Contexto 7](../../assets/originals/81d23755a10a64227d25e69acb63f6f3c8cdebd113651025a0881d5f9b07d825.png)
+[Contexto 8](../../assets/originals/c8a09619d2c906fb485480236a53ad6545289fdba94752c3c6a15cd6ccbd3d18.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/4a56e11a506bdac88a88362eb8a3c17a553fff995a067e8a2b4d2f4f0d48f530.png)
+
+```text
+Celsa Aragão, [2026.12.21 22:05]
+💪💪💪💪
+
+Jessica, [2026.12.21 22:05]
+Eu não entendo esse povo, sinceramente isso irrita muito mesmo
+
+Valvira, [2026.12.21 22:08]
+Apoiamos o gestor Alex
+
+Edgar, [2026.12.21 22:09]
+pois torna se cansativo mas nos não podemos fazer nada
+
+Marlize, [2026.12.21 22:11]
+[ Foto ]
+
+Marlize, [2026.12.21 22:11]
+obrigada Alexey pela oportunidade!!
+
+Lima, [2026.12.21 22:13]
+Mais um amigo que se junta a equipa Timi! 
+e mais uma recompensa! Obrigado
+
+Lima, [2026.12.21 22:13]
+[ Foto ]
+
+Tiago, [2026.12.21 22:14]
+excelente
+
+Fatima Vicente, [2026.12.21 22:18]
+Parabéns
+
+Anibel, [2026.12.21 22:19]
+@Lima Parabéns a tua equipa ganhou um novo membro 👏👏
+
+Fatima Vicente, [2026.12.21 22:20]
+[ Foto ]
+
+Fatima Vicente, [2026.12.21 22:20]
+Mais um recebimento com sucesso.
+Obrigada TIMI.
+ Alexey
+
+Fátima Pires, [2026.12.21 22:21]
+@Fatima Vicente Parabéns recebeste um levantamento generoso 👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/712d7912862b625bf318aa691940616b1ba442f0b05f53757a02bb28a2345122.png)
+[Contexto 2](../../assets/originals/5f3bc80bc6668c1cc6407aa409cea5fd8c64ea88e3f22e4c1bc7124355cac543.png)
+[Contexto 3](../../assets/originals/1ebd9b32df01bef3ffe1b6fd850ced4de4e10d78231f378d0ceb803a5b8b2f8c.png)
+[Contexto 4](../../assets/originals/543dd70731ae1a4ac0c44a1e57c1551c6eef31eaa001dbe0e1adcbb1cdeed207.png)
+[Contexto 5](../../assets/originals/051d22998736663a118b82f2e996a63d718aea550f6a8d29f6f00718c251e809.png)
+[Contexto 6](../../assets/originals/2b4ce2929e5f970d7c87c80cbcf57f405147e4863cc6bc3ae7ca09e2d74c38d7.png)
+[Contexto 7](../../assets/originals/97717c1244dfc99ec50859137fd01c9fa7f1217dda78eb04e9636d10ce8f7af2.png)
+[Contexto 8](../../assets/originals/4a56e11a506bdac88a88362eb8a3c17a553fff995a067e8a2b4d2f4f0d48f530.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/dc522edb764c6b7ccfdb869fb27cea699f9bb873e93eee967dd8b7d40ce131d5.png)
+
+```text
+Cardoso, [2026.12.21 22:03]
+Agora só amanhã
+
+Cardoso, [2026.12.21 22:03]
+[ Foto ]
+
+Cardoso, [2026.12.21 22:03]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+batista, [2026.12.21 22:04]
+💪💪
+
+Paula Nunes, [2026.12.21 22:05]
+[ Foto ]
+
+Celsa Aragão, [2026.12.21 22:05]
+💪💪💪💪
+
+Jessica, [2026.12.21 22:05]
+Eu não entendo esse povo, sinceramente isso irrita muito mesmo
+
+Valvira, [2026.12.21 22:08]
+Apoiamos o gestor Alex
+
+Edgar, [2026.12.21 22:09]
+pois torna se cansativo mas nos não podemos fazer nada
+
+Marlize, [2026.12.21 22:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a56e11a506bdac88a88362eb8a3c17a553fff995a067e8a2b4d2f4f0d48f530.png)
+[Contexto 2](../../assets/originals/ee0ed9a330de58a1805471398561ee50d1ded6be089efce6ece310c1b33fdd22.png)
+[Contexto 3](../../assets/originals/597e33e505aeb48f53ac37dfd7ca09abee17b48be9f19d92ccf52a6a51f828ac.png)
+[Contexto 4](../../assets/originals/3d1c8b3b2756d3264e331133540fdddebff1b055cc36dbd213348531a553241b.png)
+[Contexto 5](../../assets/originals/ab6db3454200579fe54e3e949adc0a6a0a43abe1a7492b3b196047f8b7dcf37e.png)
+[Contexto 6](../../assets/originals/6d2339851b64c51a453ff3436ca2ac920d0e564c20c5c5fc72140c5adcac32f6.png)
+[Contexto 7](../../assets/originals/dc522edb764c6b7ccfdb869fb27cea699f9bb873e93eee967dd8b7d40ce131d5.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/92073cbc7c50b4498dddba49d1cf48cb042747e9454961919cb9706a3c845dab.png)
+
+```text
+Anibel, [2026.12.21 22:01]
+[ Foto ]
+
+Nicoly, [2026.12.21 22:01]
+recompensa por meu amigo ter feito a primeira venda
+obrigada James 
+obrigada Thais pelo apoio
+
+Edgar, [2026.12.21 22:01]
+não adianta vai continuar a mandar tudo
+
+Cely, [2026.12.21 22:02]
+Alguém sabe o código da noite
+
+Edgar, [2026.12.21 22:02]
+não adianta eu já mandei isso várias vezes em vários dias e nada adiantou.
+
+Anibel, [2026.12.21 22:02]
+O código da bicicleta da noite já terminou
+
+Graziele, [2026.12.21 22:02]
+[ Foto ]
+
+Cardoso, [2026.12.21 22:02]
+já passou a hora amigo
+
+Selma Paz, [2026.12.21 22:02]
+754754 mas já terminou acho
+
+Cardoso, [2026.12.21 22:03]
+Agora só amanhã
+
+Cardoso, [2026.12.21 22:03]
+[ Foto ]
+
+Cardoso, [2026.12.21 22:03]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+batista, [2026.12.21 22:04]
+💪💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d186c2f36f267a118197e2e8980af701ffa2c4d387162b6e352bea29b32af981.png)
+[Contexto 2](../../assets/originals/0ee290f588ceb4f1125fea24f8fd1f3436f2be274205cb74d9a294e5095b3ffd.png)
+[Contexto 3](../../assets/originals/9d16c96ee5c8c60e9f07888e643b8373b19eae724d6a96968eb7196767f44c00.png)
+[Contexto 4](../../assets/originals/63ebf87fd71a33a5ae504d9418ff6a607406bf008954ed271649ca9a760c691b.png)
+[Contexto 5](../../assets/originals/ef67e1b622c54676c16be95b9cf7009994930a56cb5c655cdd5fe9c5fbafec6f.png)
+[Contexto 6](../../assets/originals/6cfd67455cee637f23a979a883431354b4890815f911fb9a06b4c6845812231e.png)
+[Contexto 7](../../assets/originals/99212f5b95c0c24d851fd2a900464c316fafc2e847bc6452fc20b03d1e5bcdf2.png)
+[Contexto 8](../../assets/originals/5bd2e4ec576634f0e1f215d337fdfc7deb94402749fb063169a8ce8106622881.png)
+[Contexto 9](../../assets/originals/92073cbc7c50b4498dddba49d1cf48cb042747e9454961919cb9706a3c845dab.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/25f0735d1850e4b91b89b5225bcc6154528e7d4a6baa8b6f1e584b429ba79ec4.png)
+
+```text
+Aguilar, [2026.12.21 21:58]
+[ Foto ]
+
+João Olívio, [2026.12.21 22:00]
+boa noite
+
+Celsa Aragão, [2026.12.21 22:01]
+Boa noite
+
+Nicoly, [2026.12.21 22:01]
+[ Foto ]
+
+Jessica, [2026.12.21 22:01]
+[ Foto ]
+
+Anibel, [2026.12.21 22:01]
+[ Foto ]
+
+Nicoly, [2026.12.21 22:01]
+recompensa por meu amigo ter feito a primeira venda
+obrigada James 
+obrigada Thais pelo apoio
+
+Edgar, [2026.12.21 22:01]
+não adianta vai continuar a mandar tudo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/457f2f17be6d9ea530452e67ef685e6060eb65d4836586f4053e4788b7490b23.png)
+[Contexto 2](../../assets/originals/3dd001e955eb541571527764e749b27ab454fb016f7b170c5149936a89d7daa2.png)
+[Contexto 3](../../assets/originals/db00129cc0f490b71ff978fafb96d404efa5c3c218cf0a814da6bb88c9fb495b.png)
+[Contexto 4](../../assets/originals/13fa232b74e009ced0284939867f172f808e232799d87dd16b4a38e7f08e32f4.png)
+[Contexto 5](../../assets/originals/babc766c3c9e1fa4cbae6f07b4f7a487a8ef1e1a9e413447278ff6b463263699.png)
+[Contexto 6](../../assets/originals/1a421001c67cce6ebcb5b737f98d2410abb932def4198b898b4d53a6fd9334dc.png)
+[Contexto 7](../../assets/originals/468d10b3ee4766669577f16233628d66bc5fdbfe1eff1cfe035398e253021708.png)
+[Contexto 8](../../assets/originals/25f0735d1850e4b91b89b5225bcc6154528e7d4a6baa8b6f1e584b429ba79ec4.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/7b0cdb10b7b5fa3099bc524fb311ae0ebc68944f74ee5403425ad5a3608cbc22.png)
+
+```text
+Tiago, [2026.12.21 21:56]
+top sou dá paraíba mas moro em Portugal fico muito feliz por ter chegado na minha cidade
+
+Boni, [2026.12.21 21:56]
+[ Foto ]
+
+Boni, [2026.12.21 21:56]
+Hoje  recrutei uma amiga, na 
+ T3.
+Recebi
+Comissão de convite de 56 dólares e
+ bónus de recrutamento de  28 dolares
+Obrigado ao gestor Theodore!
+
+Celsa Aragão, [2026.12.21 21:57]
+parabéns pela iniciativa
+
+Sousa, [2026.12.21 21:58]
+[ Foto ]
+
+Aguilar, [2026.12.21 21:58]
+[ Foto ]
+
+João Olívio, [2026.12.21 22:00]
+boa noite
+
+Celsa Aragão, [2026.12.21 22:01]
+Boa noite
+
+Nicoly, [2026.12.21 22:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad07f0f90e62995c971542377e68ddece0f763bb4bf454ddc32c001cbfe194cd.png)
+[Contexto 2](../../assets/originals/f5794ac5a7d73b0e3307265d0748c7d54318e63fb919bc5436b80254ae20e8cb.png)
+[Contexto 3](../../assets/originals/9947c7e07ca69257499607eef506abf5b656ab67e24fe482efeb7e465b95490a.png)
+[Contexto 4](../../assets/originals/f78ad87813f714f0234e2c17e7a1ad1d2cc8dcccced9289ff1afb6f00ef8a47e.png)
+[Contexto 5](../../assets/originals/c12f75c882c972691489829649d4df98eb6828328ced91a5f1efe3a00d7cbfe8.png)
+[Contexto 6](../../assets/originals/369a802e12918de77e3962b14b2944bfc6b4673cf053ddd0097a8879faeab9b6.png)
+[Contexto 7](../../assets/originals/1ceb8efa146f6c37b1b233c29f66c8eac66512e1bd674293d9120683f5d03e33.png)
+[Contexto 8](../../assets/originals/7b0cdb10b7b5fa3099bc524fb311ae0ebc68944f74ee5403425ad5a3608cbc22.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/10156e8cdec67c1a5bb25e2745ac2470ee83e6ee0e9dbe7d53b7028d3d42d789.png)
+
+```text
+TIMI--NO.08, [2026.12.21 21:51]
+[ Foto ]
+
+Andrade, [2026.12.21 21:52]
+Esgotou logo
+
+Celsa Aragão, [2026.12.21 21:53]
+esgota rápido
+
+TIMI--NO.08, [2026.12.21 21:53]
+[ Vídeo ]
+
+Fatima Vicente, [2026.12.21 21:53]
+[ Foto ]
+
+Fatima Vicente, [2026.12.21 21:53]
+Mais um salario recebido.
+Obrigada TIMI.
+Obrigada Alexey
+
+TIMI--NO.08, [2026.12.21 21:53]
+[ Vídeo ]
+
+Luis F., [2026.12.21 21:53]
+Vamos Timi!
+
+TIMI--NO.08, [2026.12.21 21:54]
+✅✅✅🎉🎉🎉
+
+TIMI — Rua Comercial: Mobilidade Verde, Criando o Futuro Juntos!
+
+📍 Brasil · Estado da Paraíba · João Pessoa
+📍 Mercado Público de Mangabeira
+
+A TIMI estabeleceu uma parceria com os comerciantes locais, com o objetivo de aumentar ainda mais a notoriedade da marca, criar mais oportunidades de divulgação e intercâmbio para os comerciantes locais e impulsionar o desenvolvimento conjunto do comércio da região.
+
+Através da promoção da marca, da partilha de recursos e do apoio mútuo entre os comerciantes, ajudamos os parceiros comerciais a aumentar a sua visibilidade, atrair mais clientes e explorar novas oportunidades de cooperação comercial.
+
+Acreditamos sempre que uma cooperação verdadeiramente valiosa se baseia na integridade, na transparência, no apoio mútuo e no benefício recíproco.
+
+🤝 De mãos dadas com os comerciantes locais, exploramos juntos novas oportunidades de desenvolvimento e injetamos mais vitalidade no comércio local!
+
+🚀 TIMI, fazendo com que a cooperação crie mais possibilidades!
+
+Celsa Aragão, [2026.12.21 21:54]
+o que é isso?
+
+Celsa Aragão, [2026.12.21 21:55]
+interessante
+
+Nayra Andrade, [2026.12.21 21:56]
+Presente
+
+Tiago, [2026.12.21 21:56]
+top sou dá paraíba mas moro em Portugal fico muito feliz por ter chegado na minha cidade
+
+Boni, [2026.12.21 21:56]
+[ Foto ]
+
+Boni, [2026.12.21 21:56]
+Hoje  recrutei uma amiga, na 
+ T3.
+Recebi
+Comissão de convite de 56 dólares e
+ bónus de recrutamento de  28 dolares
+Obrigado ao gestor Theodore!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7b0cdb10b7b5fa3099bc524fb311ae0ebc68944f74ee5403425ad5a3608cbc22.png)
+[Contexto 2](../../assets/originals/a60322df1b8a0c7dd152085d9d3d78d9758275790ae2ae113743ff5df71dd06b.png)
+[Contexto 3](../../assets/originals/8473a08ec694391b3916346293ac33cc98025e59ae47703c83e8e4ef5192e41d.png)
+[Contexto 4](../../assets/originals/42f53434f7576f397ee15a7c53193effc044c2c4009d18cdfcfd84ed64ddb064.png)
+[Contexto 5](../../assets/originals/a2a6b011597aee8abeba4e3bf6c50bae4c0c1ddf67c0d9dfce2f7e67fd5b345e.png)
+[Contexto 6](../../assets/originals/9fdd6cf87a2493294d816c2318ec91a5fff13f6ad88673d28a4cc2355c4c0f69.png)
+[Contexto 7](../../assets/originals/95d815b5524dfeac6e46a6f98e3a36981982035f97ae5166d772bdda22f33820.png)
+[Contexto 8](../../assets/originals/10156e8cdec67c1a5bb25e2745ac2470ee83e6ee0e9dbe7d53b7028d3d42d789.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/309c740e796c00f47cb83a7c7506619db3125220b7b19f8a67fe0e549eb6cec1.png)
+
+```text
+Aguilar, [2026.12.21 21:47]
+[ Foto ]
+
+Aguilar, [2026.12.21 21:47]
+Já fiz o levantamento da minha Timi Mall.
+
+Brys177, [2026.12.21 21:47]
+Qual foi o seu investimento
+
+Lillian, [2026.12.21 21:48]
+[ Foto ]
+
+Celsa Aragão, [2026.12.21 21:49]
+queira Deus que chegue também aqui em Portugal
+
+Stela Machungo, [2026.12.21 21:49]
+oi
+
+leonorgalvao, [2026.12.21 21:49]
+Boa noite, qual o código por favor?
+
+Jorge Sousa, [2026.12.21 21:49]
+Boa noite
+
+Elly, [2026.12.21 21:49]
+olá
+
+Carol, [2026.12.21 21:49]
+já esgotou
+
+Celsa Aragão, [2026.12.21 21:49]
+595939?
+
+Luis F., [2026.12.21 21:49]
+Boa note
+
+Andreia Lima, [2026.12.21 21:49]
+boa noite
+
+Carol, [2026.12.21 21:49]
+esgotou
+
+Celsa Aragão, [2026.12.21 21:50]
+que pena
+
+Fernandes, [2026.12.21 21:50]
+em um instante esgotado
+
+Andreia Lima, [2026.12.21 21:50]
+já esgotou
+
+Vitor, [2026.12.21 21:51]
+já esgotou
+
+TIMI--NO.08, [2026.12.21 21:51]
+[ Foto ]
+
+Andrade, [2026.12.21 21:52]
+Esgotou logo
+
+Celsa Aragão, [2026.12.21 21:53]
+esgota rápido
+
+TIMI--NO.08, [2026.12.21 21:53]
+[ Vídeo ]
+
+Fatima Vicente, [2026.12.21 21:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/10156e8cdec67c1a5bb25e2745ac2470ee83e6ee0e9dbe7d53b7028d3d42d789.png)
+[Contexto 2](../../assets/originals/16d0770b038babb04e8939e85b1d165969ee9fa32b3ff5f9c06de91a362a4a09.png)
+[Contexto 3](../../assets/originals/355ec57cfd86c8e2ba6ed48235d87bf3864a4db580a4bd21e0c09833b4607a82.png)
+[Contexto 4](../../assets/originals/383171cb4967c73050acf50e240399aef8823b10c9a159582e7a50ccd33cf206.png)
+[Contexto 5](../../assets/originals/dcf71168a447cf67f4f868e4e3bdcadb6543497cb32efb9410f85f62738b4a99.png)
+[Contexto 6](../../assets/originals/b2cbd15c232fc40caf2f109a15af778ab562132a77c60800e8629ca320b5b792.png)
+[Contexto 7](../../assets/originals/3dd1c5180dd9beedf980e6a01c803ebc52d760f8c0c2758d835e3c05eb4dcc68.png)
+[Contexto 8](../../assets/originals/309c740e796c00f47cb83a7c7506619db3125220b7b19f8a67fe0e549eb6cec1.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/523686a47a8bb9263f62ea6aa352770bffdc6df3fbb95d9827bd993bbcc8b9ab.png)
+
+```text
+Victor De Avila, [2026.12.21 21:43]
+[ Foto ]
+
+silva, [2026.12.21 21:43]
+Boa noite
+
+Luciene, [2026.12.21 21:43]
+já até fiz minhas postagens da bicicleta no Brasil 🤩
+
+Luciene, [2026.12.21 21:43]
+amei lojas parceira no mercado. eu também vou atrás do mercado da minha cidade 🤩
+
+Yolanda, [2026.12.21 21:44]
+[ Foto ]
+
+Fonseca, [2026.12.21 21:45]
+boa noite
+
+Jose Balbino, [2026.12.21 21:45]
+3 dias depois após aderir à TIMI já contabilizei os 90$ da promoção inicial!
+
+Obrigado ao Theodore e ao Manuel Lourenço que me apresentou esta oportunidade!
+
+Meire, [2026.12.21 21:46]
+tomara q nao demore pr chegar em Goiânia Goiás  kkk
+
+Aguilar, [2026.12.21 21:47]
+[ Foto ]
+
+Aguilar, [2026.12.21 21:47]
+Já fiz o levantamento da minha Timi Mall.
+
+Brys177, [2026.12.21 21:47]
+Qual foi o seu investimento
+
+Lillian, [2026.12.21 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/309c740e796c00f47cb83a7c7506619db3125220b7b19f8a67fe0e549eb6cec1.png)
+[Contexto 2](../../assets/originals/3f52ff76b9cb85dd6cda949903ea189dbd7a82e89f5938860b168a0316370fa5.png)
+[Contexto 3](../../assets/originals/ebad99fd9d6c7c56b3bed5c11e56196a15f3ba557f8fcafdfb605ef3439dee98.png)
+[Contexto 4](../../assets/originals/0f01d25ddae867a31ab32c3f20d0e95e9ec54e588a0444f635c00ed086c9500b.png)
+[Contexto 5](../../assets/originals/232a26e5f7b823a06a52be9f0c851d9d07018a0a2e64e01431f07ac2a989423c.png)
+[Contexto 6](../../assets/originals/baec67d5c71122daee3f3acd20265320ee5c817159539dcf5b67ce50d73d1a01.png)
+[Contexto 7](../../assets/originals/f93e0571d982d5daaf7e3eb2d5fcdcb4c4cf1be1f17cf7e22f1d0730b95db583.png)
+[Contexto 8](../../assets/originals/edc41123017abea52ae0e05c2b2ab00c24f2a2ab7bb4ba9b5dcc7acdb3d95ec5.png)
+[Contexto 9](../../assets/originals/523686a47a8bb9263f62ea6aa352770bffdc6df3fbb95d9827bd993bbcc8b9ab.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/92a5523a5f969988e5925dedfcb9dfeecba21d5a1a2b8f3c6fa5be940c9199f3.png)
+
+```text
+Natalie, [2026.12.21 21:43]
+[ Foto ]
+
+Natalie, [2026.12.21 21:43]
+[ Foto ]
+
+Natalie, [2026.12.21 21:43]
+[ Vídeo ]
+
+Natalie, [2026.12.21 21:43]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+Victor De Avila, [2026.12.21 21:43]
+[ Foto ]
+
+silva, [2026.12.21 21:43]
+Boa noite
+
+Luciene, [2026.12.21 21:43]
+já até fiz minhas postagens da bicicleta no Brasil 🤩
+
+Luciene, [2026.12.21 21:43]
+amei lojas parceira no mercado. eu também vou atrás do mercado da minha cidade 🤩
+
+Yolanda, [2026.12.21 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/523686a47a8bb9263f62ea6aa352770bffdc6df3fbb95d9827bd993bbcc8b9ab.png)
+[Contexto 2](../../assets/originals/85444f28801ecb687728cb50278a14fd3bb418e4c68ae62379e5331511bc084a.png)
+[Contexto 3](../../assets/originals/d61e1582d42a5cd9b6aad3b8a44255bf9e47654edeca2458976b308292849125.png)
+[Contexto 4](../../assets/originals/4bdc9599491c9578a862657dc2469308eae3052840e5170e8d55f01bfa28d655.png)
+[Contexto 5](../../assets/originals/ad93e221dd1b3d14cdce14bb4c6bf6532cb5ab5f62ddd6588c4292f284a11a56.png)
+[Contexto 6](../../assets/originals/ea5467644ba21a4956d7511c3ed7dd24a03f9220f89819ed2cc053de4e1e0776.png)
+[Contexto 7](../../assets/originals/e29d3f5e5803158f52e5131566199746c9d60ec0efbe6240b761a48a670be054.png)
+[Contexto 8](../../assets/originals/92a5523a5f969988e5925dedfcb9dfeecba21d5a1a2b8f3c6fa5be940c9199f3.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/8615cfc688d44f16a514a74982e689da1b1b9678e13d8ec81e436c94911420f8.png)
+
+```text
+nunes, [2026.12.21 21:42]
+[ Foto ]
+
+Gabriel Lucas, [2026.12.21 21:42]
+Boa noite
+
+Luciene, [2026.12.21 21:42]
+gente que 🔝
+
+Natalie, [2026.12.21 21:42]
+[ Vídeo ]
+
+Natalie, [2026.12.21 21:42]
+[ Vídeo ]
+
+Natalie, [2026.12.21 21:42]
+[ Foto ]
+
+Natalie, [2026.12.21 21:43]
+[ Foto ]
+
+Natalie, [2026.12.21 21:43]
+[ Foto ]
+
+Natalie, [2026.12.21 21:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92a5523a5f969988e5925dedfcb9dfeecba21d5a1a2b8f3c6fa5be940c9199f3.png)
+[Contexto 2](../../assets/originals/a9d049af53c8c6cfe21a81eefe451bc071ed09be1aceadb579b14008686245e4.png)
+[Contexto 3](../../assets/originals/092d90ca198052a2335db77b14e66565fa9a1c94b1c41af9444dfa99dd7ce30d.png)
+[Contexto 4](../../assets/originals/2ea765857d74e2100ff4bb4cd0e4d772a2ad673665912e5f19780b72828ced7b.png)
+[Contexto 5](../../assets/originals/ef4e8f712183685247419b990e00cafdb3865cb448fbc2e07194d5684e3193e7.png)
+[Contexto 6](../../assets/originals/706132f01fe56990bc0c98ac37fd9a9717e4f3c6abadb7223cfe6d04b23efa2c.png)
+[Contexto 7](../../assets/originals/d1cdbf6e2bea2ba347638f3a4863015e2155e6dafd2f0e917fb1e003d24672ca.png)
+[Contexto 8](../../assets/originals/48cb40abb667e66c9ef8fa594d36157d99cda7ed4214652e1f28d045cfcccb58.png)
+[Contexto 9](../../assets/originals/8615cfc688d44f16a514a74982e689da1b1b9678e13d8ec81e436c94911420f8.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/aeef8d1f404f250e3eca3995cde381585c40dad503a1e0f8633e1df7e0e67e71.png)
+
+```text
+goyo, [2026.12.21 21:36]
+Presente
+
+José, [2026.12.21 21:36]
+Boa noite
+
+Luis F., [2026.12.21 21:36]
+Boa noite
+
+Silva, [2026.12.21 21:36]
+boa noite
+
+Solange, [2026.12.21 21:36]
+Boa noite
+
+Silva, [2026.12.21 21:36]
+Boa noitw
+
+Luciana Monteiro, [2026.12.21 21:36]
+boa noite
+
+Natalie, [2026.12.21 21:37]
+[ Vídeo ]
+
+Natalie, [2026.12.21 21:37]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Vitor, [2026.12.21 21:37]
+Olá boa noite
+
+oliveira, [2026.12.21 21:38]
+Presente
+
+barata, [2026.12.21 21:38]
+Excelente reunião!é para a nossa reflexão 🙏🙏
+
+Tononi, [2026.12.21 21:38]
+presente
+
+Elizabeth Conceição Iponema, [2026.12.21 21:39]
+presente
+
+marinho, [2026.12.21 21:39]
+reunião top
+
+Luis F., [2026.12.21 21:39]
+Presente
+
+Eduardo Rodrigues, [2026.12.21 21:39]
+Opa
+
+gmr, [2026.12.21 21:39]
+bora
+
+Celsa Aragão, [2026.12.21 21:39]
+Boa noite
+
+Barbosa, [2026.12.21 21:39]
+Boa noite
+
+iris, [2026.12.21 21:39]
+estou guase nesta fase.
+
+Tatiana, [2026.12.21 21:42]
+Boa noite
+
+lucas, [2026.12.21 21:42]
+Presente
+
+nunes, [2026.12.21 21:42]
+[ Foto ]
+
+Gabriel Lucas, [2026.12.21 21:42]
+Boa noite
+
+Luciene, [2026.12.21 21:42]
+gente que 🔝
+
+Natalie, [2026.12.21 21:42]
+[ Vídeo ]
+
+Natalie, [2026.12.21 21:42]
+[ Vídeo ]
+
+Natalie, [2026.12.21 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8615cfc688d44f16a514a74982e689da1b1b9678e13d8ec81e436c94911420f8.png)
+[Contexto 2](../../assets/originals/9ba78bf2c9d14365012483c7f40d3618188f53de9973b5b31f43755e13fae918.png)
+[Contexto 3](../../assets/originals/5c54dcac0cde67d73fb59db569feae25cd34d7a6d9106ec0fdc2c5796f2edd46.png)
+[Contexto 4](../../assets/originals/a40aa7b68af6e221913e6c4ae8003d8a38acb3b9e4ebb53b1d85c65db770b5ac.png)
+[Contexto 5](../../assets/originals/d41526f08018b9fee536bd1a2deda6e5993968a22e41d6c3383ef20fddac210d.png)
+[Contexto 6](../../assets/originals/bae37304322b86a6716b2d2e65b0d18dd753fe5fe5e7cedd9058dea11851cf4b.png)
+[Contexto 7](../../assets/originals/d9484db4c717068a5bcd46c5c3b74c887645afe9c23ed56ebadebb42d4463b6f.png)
+[Contexto 8](../../assets/originals/aeef8d1f404f250e3eca3995cde381585c40dad503a1e0f8633e1df7e0e67e71.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/8fcaa72b5f088859d6e64e92417e190c644c7ef997e2b1725dea97966c04af3a.png)
+
+```text
+bicicleta, [2026.12.21 21:31]
+[ Foto ]
+
+Rute, [2026.12.21 21:31]
+ola! boa Noite
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:31]
+[ Foto ]
+
+alex, [2026.12.21 21:31]
+gratidão Timi Feliz Natal a todos 🎁🎄
+
+Meire, [2026.12.21 21:32]
+concordo
+
+Iulian ghet, [2026.12.21 21:32]
+podes tirar as notificações
+
+Yolanda, [2026.12.21 21:33]
+desculpa Gia
+continuo sem entender o que você quer dizer e outra o que a Liliana tem a ver com isso?
+
+Denircia, [2026.12.21 21:33]
+Boa noite
+
+Licínio Carvalho, [2026.12.21 21:33]
+boa noite
+
+João V, [2026.12.21 21:33]
+Qual código de hoj ?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:34]
+[ Foto ]
+
+Solange, [2026.12.21 21:34]
+Boa noite
+
+Reji🇧🇷🌹, [2026.12.21 21:34]
+Gente, não tem reunião e eu não vou poder ficar mais tempo aqui.
+
+maria quintinhas, [2026.12.21 21:34]
+.
+
+Ana Clara, [2026.12.21 21:34]
+a reunião é no 68
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:35]
+nós temos no 38
+
+Edgar, [2026.12.21 21:35]
+a reunião está a ser no 68
+
+Reji🇧🇷🌹, [2026.12.21 21:35]
+👍
+
+goyo, [2026.12.21 21:36]
+Presente
+
+José, [2026.12.21 21:36]
+Boa noite
+
+Luis F., [2026.12.21 21:36]
+Boa noite
+
+Silva, [2026.12.21 21:36]
+boa noite
+
+Solange, [2026.12.21 21:36]
+Boa noite
+
+Silva, [2026.12.21 21:36]
+Boa noitw
+
+Luciana Monteiro, [2026.12.21 21:36]
+boa noite
+
+Natalie, [2026.12.21 21:37]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac0600eac1941a561b25536a76da803e46e50d8d8096a059b114867640cd2643.png)
+[Contexto 2](../../assets/originals/1385c314e97abd5ecf1566deb11f2c7a3d26880e986f92d38be9dac8da6fc7c7.png)
+[Contexto 3](../../assets/originals/0f1540f3f33039f96673d57cbb6994db4c78003cd14f3c2f896c7f7a33355e7e.png)
+[Contexto 4](../../assets/originals/0b168fcf285dc4023391d79c79d7dfecdc5849780cef909a8ddd4b5e4d56b6b9.png)
+[Contexto 5](../../assets/originals/d73ead475546f711e3d4ae1d0c3ad420ee91470834f5d512a4a9a44441c97d45.png)
+[Contexto 6](../../assets/originals/04818efa4a0a44064717c3a159d90e3e01879ae16a8b7aee99df09758097de2c.png)
+[Contexto 7](../../assets/originals/fbc09f3875ef2a55fbe29f46b68ad332586f859b27582cb93ea91698ae7b9f9c.png)
+[Contexto 8](../../assets/originals/8fcaa72b5f088859d6e64e92417e190c644c7ef997e2b1725dea97966c04af3a.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/79167c02285df87c950fa82845b384f6594ac580dd3e2d38275a62c1819daffd.png)
+
+```text
+Victor De Avila, [2026.12.21 21:30]
+[ Foto ]
+
+Edgar, [2026.12.21 21:30]
+tbm entendi
+
+Marie, [2026.12.21 21:30]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:31]
+Tu quem inscreveste ensinaste logo as regras do Timi, horários e tudo. é estas sempre em contacto com eles. 
+mas tem que não faz isso.
+
+bicicleta, [2026.12.21 21:31]
+[ Foto ]
+
+Rute, [2026.12.21 21:31]
+ola! boa Noite
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:31]
+[ Foto ]
+
+alex, [2026.12.21 21:31]
+gratidão Timi Feliz Natal a todos 🎁🎄
+
+Meire, [2026.12.21 21:32]
+concordo
+
+Iulian ghet, [2026.12.21 21:32]
+podes tirar as notificações
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/384867341104e635aadf7f4071faaa07f102a9fb52954873a242737137c77149.png)
+[Contexto 2](../../assets/originals/2be31c53618ba751a166a471285eb7a32e9e1d9cae5084d16f5e948ec7392b49.png)
+[Contexto 3](../../assets/originals/25f4254e29734a4734d033269d04639fbabdfaa4480f28bf471c609442da5a38.png)
+[Contexto 4](../../assets/originals/c87c37322a834620296bfa56886dbe2c3e90d2280ef84e1043a5af920382927e.png)
+[Contexto 5](../../assets/originals/02f3bd692d2d78610b375edbecbc5332d6c2438ed18080134d981872a16a7acf.png)
+[Contexto 6](../../assets/originals/9e9abfa5fbe72d440074b7003b510e5b7b512e97cab65d79bb4366b79a68645b.png)
+[Contexto 7](../../assets/originals/8f02b212282617894a3f9d0b6f452fd92627b4236a94c7d7df751f337bd32dd1.png)
+[Contexto 8](../../assets/originals/55f7a6e391b657bcf060252832962d8c62b09a9537dbcd98b106b5c8270256ed.png)
+[Contexto 9](../../assets/originals/79167c02285df87c950fa82845b384f6594ac580dd3e2d38275a62c1819daffd.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/4e86892d717470c59d1a45c92c0f4c81a4076d8ab16a3b789e2f4b7a758197e3.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:21]
+eu tenho todos os chats em silêncio menos o Theodore e a administradora Millie. Aí eu entro e leio quando posso, sei as horas de todos os acontecimentos.
+se precisares de um horário quando é necessário ou obrigatório estar presente avisa!
+
+Natalie, [2026.12.21 21:23]
+[ Vídeo ]
+
+Natalie, [2026.12.21 21:23]
+🎉🎉🎉Parabéns ao parceiro Kemoel pela promoção bem-sucedida a agente de nível 3! 
+
+Cada promoção é o reconhecimento do esforço pessoal e do contributo para a equipa, e também o ponto de partida rumo a novos objetivos.
+
+Esperamos que mais parceiros tomem o Kemoel como exemplo, melhorem continuamente as suas capacidades, ajudem ativamente os membros da equipa a crescer e criem com ações concretas os seus próprios resultados brilhantes! 🚀
+
+Yolanda, [2026.12.21 21:24]
+desculpa mas eu não concordo com o que você diz... estamos em um grupo de trabalho e não um grupo para fazer amizades e todos devem respeitar a empresa se a empresa diz não faz e para não se fazer
+ou estou errada?
+
+Edgar, [2026.12.21 21:25]
+e isso mesmo,e outra coisa e eu nao insultei ninguém para ser despedido ou despedir me
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:26]
+Não está errada.  
+mas o Rui tem razão. Se tiver muitas queixas,  é cansativo para ti ti seguir , a empresa também pode não querer associar com isso. 
+eles querem pessoas presentes,  pessoas optimistas, que encontram soluções não só queixa atrás  de queixa!
+
+Sônia, [2026.12.21 21:26]
+Boa noite turminha
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:28]
+Se timi tivesse só pessoas antigas ai castigada, tirava ponto a quem não segue as regras. mas tem dezenas de pessoas novas a entrar que ainda não aprendeu as regras. 
+e tantas vezes que Timi falou na falta de responsabilidade de certos agentes que inscrevem mas depois não ajudam o parceiro novo com regras e seguimento.
+
+Yolanda, [2026.12.21 21:28]
+se todos estivessem a trabalhar para aumentar a sua equipa este tipo de situação não estaria a acontecer
+
+Edgar, [2026.12.21 21:29]
+verdade.
+
+Landim, [2026.12.21 21:29]
+boa noite
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:29]
+mas a quem inscreve   se compra o equipamento e não segue em nada o parceiro. 
+mesmo a Liliana  de loja de formação se queixou disso
+
+Cleinox, [2026.12.21 21:29]
+boa noite
+
+Gloria, [2026.12.21 21:30]
+código d go
+
+Luciana, [2026.12.21 21:30]
+Verdade
+
+Yolanda, [2026.12.21 21:30]
+desculpa eu não entendi o que você está a falar
+
+Victor De Avila, [2026.12.21 21:30]
+[ Foto ]
+
+Edgar, [2026.12.21 21:30]
+tbm entendi
+
+Marie, [2026.12.21 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fda569431552014dd2707506a3da5c629ced8796c2bb249026ae5c6277ca3df2.png)
+[Contexto 2](../../assets/originals/b4fd82a9c8b5b5cb4fef9a33b4d0adfda8f26062f431bdcddc468b366463901a.png)
+[Contexto 3](../../assets/originals/df603a86702465bb51e1d341137a890de0d2532eac230b51b95762bbceb70cc6.png)
+[Contexto 4](../../assets/originals/784801e6366a81620c44e71aa8bd4b05dd954007f8bbd6b2c41df57341f3a0e8.png)
+[Contexto 5](../../assets/originals/e8f96b28717acc829f95e57ac4bc4967542fb9783df7aa8562d4876b6b8a1c37.png)
+[Contexto 6](../../assets/originals/3a0513b35f627b298a1ee7ae67ef72923c7b5e9be0536e8a1695a95bad87301f.png)
+[Contexto 7](../../assets/originals/c8c460f5f937e1320712083ff0c42fa6d547ab8670033b506bf6f14fa033b11f.png)
+[Contexto 8](../../assets/originals/4e86892d717470c59d1a45c92c0f4c81a4076d8ab16a3b789e2f4b7a758197e3.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/b976bf73e897ac0f808266946ef906757e184bf4d8f5127b2de8eda1ad2e91ed.png)
+
+```text
+Meire, [2026.12.21 21:17]
+[ Foto ]
+
+joao, [2026.12.21 21:17]
+Boa noite!
+
+Marquinhos95, [2026.12.21 21:17]
+Escreve em Alemão,talvez conseguem perceber
+
+Edgar, [2026.12.21 21:17]
+e que eu tou na Timi vai fazer duas semanas e já estou exausto de tanta msg
+
+Yolanda, [2026.12.21 21:17]
+tenha calma os gestores estão a ver não me admira ter começado os despedimentos de muitos membros
+
+João Olívio, [2026.12.21 21:18]
+boa noite
+
+João Olívio, [2026.12.21 21:18]
+presente
+
+Edgar, [2026.12.21 21:18]
+sim eu sei,mas chega a um ponto que não se aguenta e que sai três grupos e e sempre plim plim plim plim
+
+Lilly, [2026.12.21 21:18]
+Isso congestiona as conversas e perdemos muito tempo pra encontrar o que realmente interessa 🙏
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:19]
+para ajudar a aprender sobre Timi pode também pedir a gestor adicionar nos 3 grupos de formação.
+mesmo que tenho 1 ano já aqui eu pedi a Theodore para ler todinho de novo em paz, sem atrasos e interrupções
+
+Meire, [2026.12.21 21:19]
+com certeza ..pensam que aqui e grupinho de amizades e nao respeitam
+
+Rui Santos, [2026.12.21 21:19]
+diz isso muitas vezesce pode correr mal... isso nunca se mete aqui num grupo, ou corre o risco de algum gerente dizer,  caso nao esteja interessado rescindir a parceria, conselho de um amigo
+
+Edgar, [2026.12.21 21:20]
+isso mesmo.mas quem já está a muito tempo não quer saber disso só prejudicam quem quer aprender
+
+Marcelo Santos, [2026.12.21 21:20]
+boa noite maltinha
+
+Lilly, [2026.12.21 21:20]
+Verdade muito chato isso é cansativo
+
+marina, [2026.12.21 21:20]
+Boa noite
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:21]
+eu tenho todos os chats em silêncio menos o Theodore e a administradora Millie. Aí eu entro e leio quando posso, sei as horas de todos os acontecimentos.
+se precisares de um horário quando é necessário ou obrigatório estar presente avisa!
+
+Natalie, [2026.12.21 21:23]
+[ Vídeo ]
+
+Natalie, [2026.12.21 21:23]
+🎉🎉🎉Parabéns ao parceiro Kemoel pela promoção bem-sucedida a agente de nível 3! 
+
+Cada promoção é o reconhecimento do esforço pessoal e do contributo para a equipa, e também o ponto de partida rumo a novos objetivos.
+
+Esperamos que mais parceiros tomem o Kemoel como exemplo, melhorem continuamente as suas capacidades, ajudem ativamente os membros da equipa a crescer e criem com ações concretas os seus próprios resultados brilhantes! 🚀
+
+Yolanda, [2026.12.21 21:24]
+desculpa mas eu não concordo com o que você diz... estamos em um grupo de trabalho e não um grupo para fazer amizades e todos devem respeitar a empresa se a empresa diz não faz e para não se fazer
+ou estou errada?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e86892d717470c59d1a45c92c0f4c81a4076d8ab16a3b789e2f4b7a758197e3.png)
+[Contexto 2](../../assets/originals/35f464d114061cec7fd8e099ae4583959f627f273b5b1c7725e84b79c533c85e.png)
+[Contexto 3](../../assets/originals/eec1a2020aebc6502b64e872547cbbcc467af551eb5097601aa5fa92fdc7311a.png)
+[Contexto 4](../../assets/originals/b62eae53c416ab736c6dac60c31c2c5546a140ad6bc017553b5caba2837b59ea.png)
+[Contexto 5](../../assets/originals/2023808d10c9ee3fff03edc9b635456e992ca04e1476a9a9f05e7e867b91f421.png)
+[Contexto 6](../../assets/originals/6dc099513ea6632dee9a3fc86f2ffce6fc3c80b3f4467d5ae384bc59b412506e.png)
+[Contexto 7](../../assets/originals/d29f6006fe889be67038009eccc520430e55e03bca13342ed6ac089fb3326929.png)
+[Contexto 8](../../assets/originals/b976bf73e897ac0f808266946ef906757e184bf4d8f5127b2de8eda1ad2e91ed.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/4a717eee1ebd4eadcd26503fadafeb7dbee496ecdaad5f8186ec1853954c8710.png)
+
+```text
+Victor De Avila, [2026.12.21 21:15]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:15]
+[ Foto ]
+
+Meire, [2026.12.21 21:15]
+se nao respeitam o local de trabalho com certeza nao respeitam lugar nenhum
+
+Micaela Meireles, [2026.12.21 21:16]
+[ Foto ]
+
+Meire, [2026.12.21 21:16]
+[ Foto ]
+
+Cart, [2026.12.21 21:16]
+boa noite
+
+Edgar, [2026.12.21 21:16]
+verdade fogo.e que um dia inteiro isto uma pessoa fica maluca e sem vontade de vir pro chat aprende
+
+Silva, [2026.12.21 21:16]
+Boa noite
+
+Meire, [2026.12.21 21:16]
+verdade
+
+OLIM, [2026.12.21 21:17]
+NAO SE PODE DIZER BOA NOITE E 
+PROIBIDO
+
+Ana Rita, [2026.12.21 21:17]
+Boa noite
+
+Meire, [2026.12.21 21:17]
+[ Foto ]
+
+joao, [2026.12.21 21:17]
+Boa noite!
+
+Marquinhos95, [2026.12.21 21:17]
+Escreve em Alemão,talvez conseguem perceber
+
+Edgar, [2026.12.21 21:17]
+e que eu tou na Timi vai fazer duas semanas e já estou exausto de tanta msg
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b43d6fbd05b5e92f111932d70b05db7ed6c0ec83d84515042e3410f66ea2cec.png)
+[Contexto 2](../../assets/originals/041f47c76b932e559bdc7f6120845394e68dacbbcdcd176397b92062f5fe0323.png)
+[Contexto 3](../../assets/originals/a8643045aaf2ea3dd3319764f82ec4ba8666e020ac566bb4f3a987eb99b63a09.png)
+[Contexto 4](../../assets/originals/9eb6ca2c90b1ffa8a5c3de9148ffe8102c33c091dcfe48810cfedfa169191684.png)
+[Contexto 5](../../assets/originals/3c69d0f2c571599210348eb1e8ee10a1cd74276afbf716a72f962074446e5ad2.png)
+[Contexto 6](../../assets/originals/7d8120cd436bc0a98224707822818ea9c8693990fc461bd4928212550f78c0ee.png)
+[Contexto 7](../../assets/originals/8203ff3ae66cced1f42c8770574c3116055a3bd41a80a9e38c8f3f1a3c932c13.png)
+[Contexto 8](../../assets/originals/41d595724a4f72c7b50490acdfccf883195f2567ff39e0abfb88f74d11561880.png)
+[Contexto 9](../../assets/originals/4a717eee1ebd4eadcd26503fadafeb7dbee496ecdaad5f8186ec1853954c8710.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/8c82a38f173a26c1391021849ff5715d599f15644dc208f2ba095e8ec2e43d6a.png)
+
+```text
+Andreia Lima, [2026.12.21 21:11]
+Boa noite
+
+Fernanda Cavalcante, [2026.12.21 21:11]
+[ Foto ]
+
+Bernardino, [2026.12.21 21:12]
+Boa noite
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:12]
+na Arca de Noé 38
+
+Gustavo, [2026.12.21 21:13]
+boa noite
+
+Cristorrone, [2026.12.21 21:13]
+cada dia velho aprendendo muitas coisas no grupo procuro estar sempre atento nas mensagens, sempre é bom lê de pois responde, Timi MaLL a melhor
+
+Neto, [2026.12.21 21:13]
+boa noite
+
+Conceicao, [2026.12.21 21:14]
+boa noite
+
+Maria, [2026.12.21 21:14]
+presente
+
+João, [2026.12.21 21:14]
+bom dia
+
+Vanda, [2026.12.21 21:15]
+Boa noite
+
+tavares, [2026.12.21 21:15]
+boa noite
+
+Jefferson Neto, [2026.12.21 21:15]
+boa noite
+
+nunes, [2026.12.21 21:15]
+[ Foto ]
+
+Victor De Avila, [2026.12.21 21:15]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:15]
+[ Foto ]
+
+Meire, [2026.12.21 21:15]
+se nao respeitam o local de trabalho com certeza nao respeitam lugar nenhum
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/523d5b14aadde6e62aa793cb47938e21682dfcb7e399279ba8668b7adb91a2d8.png)
+[Contexto 2](../../assets/originals/57c6da7176150e54ac83bb70921e7949c57b38939f352e10047e2f5d033e02e5.png)
+[Contexto 3](../../assets/originals/01b46152f007d1bff9912f5a529a7c7a34f421550f93425c835a87944e364482.png)
+[Contexto 4](../../assets/originals/eb5c2a88768e1f36f421add73c785ef97c808cf5bd32c3bf45f81a4e21b9ca53.png)
+[Contexto 5](../../assets/originals/6c055d6c2d119f7a769e7e759637561412be422ce426257b5200a71bf34ab28f.png)
+[Contexto 6](../../assets/originals/9831303b30fdc7cd65b1a3ca167e089ff304d9e317cbe786aa8de764e179d2a0.png)
+[Contexto 7](../../assets/originals/e9360ce47b2642a1374b4c6ce01da771c33e031bf337381c6a94281dcf1c4d47.png)
+[Contexto 8](../../assets/originals/8c82a38f173a26c1391021849ff5715d599f15644dc208f2ba095e8ec2e43d6a.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/58d5ce6d536e6e9ed89f89799510e5dd0eaa349971702c316819cf20f0439b26.png)
+
+```text
+Meire, [2026.12.21 21:10]
+[ Foto ]
+
+Edgar, [2026.12.21 21:10]
+não sabe ler os comunicados?
+
+Edgar, [2026.12.21 21:10]
+não sabe ler os comunicados?
+não percebe portuguesm
+
+Mikael, [2026.12.21 21:10]
+[ Foto ]
+
+Rui César, [2026.12.21 21:10]
+eu ja acho que o fazem de propósito
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:10]
+mas pode bloquear as notificações,  sabemos as horas de reuniões,  sorteios,  códigos da sorte, live YouTube,  quando podemos comprar no Timi mall. 
+as coisas importantes a administração desde grupo têm sempre guardada na barra acima.
+para nosso descanso mental mais vale isso de que implicar com as pessoas. 
+não se esqueçam que sempre tem pessoas novas a entrar que não sabem as regras e se sentem mal entram num chat novo sem dizer olá!
+
+Ediney007, [2026.12.21 21:11]
+boa noite
+
+PMoraes, [2026.12.21 21:11]
+A reunião já começou
+
+Ediney007, [2026.12.21 21:11]
+boa noite
+
+Sandra de Sá Pereira, [2026.12.21 21:11]
+Onde?
+
+Andreia Lima, [2026.12.21 21:11]
+presente
+
+Carlos Reis, [2026.12.21 21:11]
+Boa noite
+
+Meire, [2026.12.21 21:11]
+ainda nao
+
+Andreia Lima, [2026.12.21 21:11]
+Boa noite
+
+Fernanda Cavalcante, [2026.12.21 21:11]
+[ Foto ]
+
+Bernardino, [2026.12.21 21:12]
+Boa noite
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:12]
+na Arca de Noé 38
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c82a38f173a26c1391021849ff5715d599f15644dc208f2ba095e8ec2e43d6a.png)
+[Contexto 2](../../assets/originals/61a9ef282b196d6fbed90b723cb0253052130350e11647bdc3bf9b4dab450a74.png)
+[Contexto 3](../../assets/originals/deed0d4495cf7d092aca6f615956e702420b4cb896191f6683fe9588d2dce233.png)
+[Contexto 4](../../assets/originals/97c3598aebf40dd5db6588be6ed7e51ae3164532fc5c4bb8602743b4c4caff0f.png)
+[Contexto 5](../../assets/originals/f6f028aeb2a3f22272ad016fad3d225ba0ef497f2939c4b4d2f02226aa1f4d35.png)
+[Contexto 6](../../assets/originals/bd1b8e4c48bbd50a3d623b633f03ae0562c725fa471cc376c29fed1ecb5e5598.png)
+[Contexto 7](../../assets/originals/74ca0ff6f73320972727cf5bb88c71257c766a4fe28ac1a61205bd154351273c.png)
+[Contexto 8](../../assets/originals/58d5ce6d536e6e9ed89f89799510e5dd0eaa349971702c316819cf20f0439b26.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/398a922d62df91cde8e4a246fb5f758db5336c8fca940dbeea841e022bd7fc64.png)
+
+```text
+Meire, [2026.12.21 21:10]
+[ Foto ]
+
+Edgar, [2026.12.21 21:10]
+não sabe ler os comunicados?
+
+Edgar, [2026.12.21 21:10]
+não sabe ler os comunicados?
+não percebe portuguesm
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dceaee654ffa711759cb808e796e42f20cb661881f064207a1566d4bb7b6db6a.png)
+[Contexto 2](../../assets/originals/398a922d62df91cde8e4a246fb5f758db5336c8fca940dbeea841e022bd7fc64.png)
+
