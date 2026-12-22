@@ -15067,3 +15067,145 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6d90618ad3aa76c73865b9dc196523006997cfa9acf4b3ee8c90e3a16bcda535.png)
 [Contexto 8](../../assets/originals/286e0fc10e73940003210a1562826bb2ca55bef0145a0dee3e7cd12b00a3acca.png)
 
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/b18e4e4ea07c760847cbd9ed1a622f54a6df31d132659fdc1e64bd34763523ad.png)
+
+```text
+gela, [2026.12.21 15:33]
+[ Foto ]
+
+gela, [2026.12.21 15:33]
+[ Foto ]
+
+gela, [2026.12.21 15:35]
+Olá a todos, sou a gela. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Olivia, [2026.12.21 15:36]
+[ Foto ]
+
+miss, [2026.12.21 15:40]
+Pretendo à noite ajudar outro membro meu a comprar mais um pacote de boas-vindas
+
+TIMI--NO.08, [2026.12.21 15:41]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 15:41]
+Bem-vindos todas as noites às 19h30 para explorarmos juntos mais conteúdos interessantes sobre a TIMI Na minha live podes aprender técnicas para aumentar os rendimentos e também ficar a par de todas as novidades da TIMI
+
+📌 Horário da live 21 de dezembro de 2026 (segunda-feira) 19h30 - 20h30
+
+Link da live https://www.youtube.com/live/vebNPWWjRbM?is=EybaxiFGAprhBQmW
+
+Link da página principal https://www.youtube.com/@timisharinginstrucoes
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2bf2d7bd712873b9a93da170e5c0cf52dd8466f7f3309dc77c9bc4f88a68457a.png)
+[Contexto 2](../../assets/originals/b3cf9aca5ef43d4a7ab3716eb8f1e426839cb7252a7d4456cf316d508432e6b1.png)
+[Contexto 3](../../assets/originals/db11f8a3654ad52f03d8639d7ddd23d9df3fe6b1c3771d901237f60e35ec8ce5.png)
+[Contexto 4](../../assets/originals/a5bd772ec09728fd00d5692e5186e742c5813967b7e9ab1d46dff97250d62965.png)
+[Contexto 5](../../assets/originals/bda3d9d5b9d430c51a9c42956b176054e60135f21b83fd0ee3b5f54410654f0d.png)
+[Contexto 6](../../assets/originals/f9ffbd16ac29b71aad397ac7f3c5acc4d001293b73d66faabab0a4c632541cd0.png)
+[Contexto 7](../../assets/originals/387bca8707dfb811c965a716d6b7b68343332e0366971f9fec4da7d92871a8e1.png)
+[Contexto 8](../../assets/originals/b18e4e4ea07c760847cbd9ed1a622f54a6df31d132659fdc1e64bd34763523ad.png)
+
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/601cc76770f44a39f49a51b3022f34c6227bd0524e3e68e3bb0f7f272bc9a008.png)
+
+```text
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Vídeo ]
+
+TIMI, [2026.12.21 15:30]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+arycm, [2026.12.21 15:33]
+Olehhh 💫🥳
+
+gela, [2026.12.21 15:33]
+[ Foto ]
+
+gela, [2026.12.21 15:33]
+[ Foto ]
+
+gela, [2026.12.21 15:35]
+Olá a todos, sou a gela. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Olivia, [2026.12.21 15:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b18e4e4ea07c760847cbd9ed1a622f54a6df31d132659fdc1e64bd34763523ad.png)
+[Contexto 2](../../assets/originals/3c12d41bdf1df8b03b3190ff7de6ef0fd8e860a33f3c12aedbb3fe089ea12d09.png)
+[Contexto 3](../../assets/originals/e7fb4f916830b0e0f553c53cf2f4204843c5f488b7cd3bd284b2de66c5aa27e3.png)
+[Contexto 4](../../assets/originals/f3d2ae1715108dae980e4473fc7a8b5accfbb242f9c59f9056994303bd6cf195.png)
+[Contexto 5](../../assets/originals/18f80e9fda2b7c87aa8d9efd1234aeecd10943a5a9943f7293a2448382e531c1.png)
+[Contexto 6](../../assets/originals/70046885ca4981db794890deeda157fff4444003d773f18bd59d7f7bc6813620.png)
+[Contexto 7](../../assets/originals/d6a71b321d82d427d6400c025db9679fb6844f9b31e4c66730871114b734321a.png)
+[Contexto 8](../../assets/originals/601cc76770f44a39f49a51b3022f34c6227bd0524e3e68e3bb0f7f272bc9a008.png)
+
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/9d3a9697aab0beca0ed2f6829f32ee50196e37ea132abaadeb5555a2275d33cc.png)
+
+```text
+Aguilar, [2026.12.21 15:28]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.21 15:28]
+[ Foto ]
+
+Sant’Anna, [2026.12.21 15:29]
+👏
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/601cc76770f44a39f49a51b3022f34c6227bd0524e3e68e3bb0f7f272bc9a008.png)
+[Contexto 2](../../assets/originals/b65a29655fb2228b40d71c8db6f9808093ae404b24bacde41e834ca79f3e4a6c.png)
+[Contexto 3](../../assets/originals/79ca50b3fad6bffbdc71c4667eeba83ace5f5d1f5782364bcc182e9dd2cf0651.png)
+[Contexto 4](../../assets/originals/124c6179dc71cc0f49e71d7fb8dc9bd20e354affde3aa29decfbc2eef2f5a337.png)
+[Contexto 5](../../assets/originals/c1a1337bd9c42e84613b9f828032b4146982f3bfcb344f350a30535c4b704e6e.png)
+[Contexto 6](../../assets/originals/60da7ec2375c24da55eba98b0b2cfe5f7cb78bfd4d7c04c1d21c4f9f8b7af35f.png)
+[Contexto 7](../../assets/originals/c3630250f592f4d1fc87e7cb3cffc8c43102f4446eb0b3d63fae13bf8683e122.png)
+[Contexto 8](../../assets/originals/9d3a9697aab0beca0ed2f6829f32ee50196e37ea132abaadeb5555a2275d33cc.png)
+
