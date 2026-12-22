@@ -11911,3 +11911,148 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a3a97f79f1308beb08b9b7fb3ce9f5ad4b3da1699f973ede85a47c422619d06a.png)
 [Contexto 8](../../assets/originals/52b17820a436dbbac3794a586aad0bdcbafe7c168bd53d76b4313c11bf9048e5.png)
 
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/b23b1a11023e55ce2661533c14dc5e828758027889acb260fb4d40c5931fef49.png)
+
+```text
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+
+Emanuel Q, [2026.12.21 17:15]
+Bom dia família TIMI
+
+Arlete, [2026.12.21 17:16]
+Bom dia
+
+ismael, [2026.12.21 17:19]
+[ Foto ]
+
+ritha, [2026.12.21 17:21]
+[ Foto ]
+
+Sandra Santos, [2026.12.21 17:21]
+Boa tarde
+
+ritha, [2026.12.21 17:21]
+salário de agente recebido, obrigada James , obrigada Timi 🚀
+
+miss, [2026.12.21 17:21]
+Que locais dessa zona são mais adequados para promover a bicicleta partilhada
+
+Paula, [2026.12.21 17:25]
+[ Foto ]
+
+Sérgio, [2026.12.21 17:25]
+Podes primeiro dar atenção às ruas comerciais às zonas de atividades públicas e aos pontos de transbordo de transportes esses locais podem ter mais procura de deslocações
+
+Santos, [2026.12.21 17:27]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:28]
+Mas também é preciso considerar o espaço de estacionamento e as condições das estradas não se pode olhar só para o fluxo de pessoas
+
+Joaquim, [2026.12.21 17:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/52b17820a436dbbac3794a586aad0bdcbafe7c168bd53d76b4313c11bf9048e5.png)
+[Contexto 2](../../assets/originals/367e24ecdc201a30ec04398268ad68aa3915ed91bca3217033d7b10a8c86ae0d.png)
+[Contexto 3](../../assets/originals/2c720a505bfb523a8d540de7529a403c99ed23cbc6723b9a01ee2c990b6d6b34.png)
+[Contexto 4](../../assets/originals/a5aea93883bde5108947cc36065054717ba0ff810f148235c1bcd430b8fe0229.png)
+[Contexto 5](../../assets/originals/32cde1c5323a67efc46a7873e4a59a348c992cd34465b94fe1c45dc8133c2440.png)
+[Contexto 6](../../assets/originals/7c18e016be9cbcb0126772d80215ca677e5b1eaadb6f7cbc5664ed94eb036503.png)
+[Contexto 7](../../assets/originals/4646191f3b8439faf5fe2231e078ff45fb23fda50bf43d40dc6d7a52ee635523.png)
+[Contexto 8](../../assets/originals/b23b1a11023e55ce2661533c14dc5e828758027889acb260fb4d40c5931fef49.png)
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/051e7664d6b8f1b5181211a8a0797fd77944d43c37b0123633593eca77658f33.png)
+
+```text
+Jéssica Ramos, [2026.12.21 17:11]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.21 17:11]
+hoje solicitei mais um saque, agora é só aguardar 🙏❤️
+
+Fátima Pires, [2026.12.21 17:13]
+Sim acredito que vai atrair mais residentes para experimentar
+
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+
+Emanuel Q, [2026.12.21 17:15]
+Bom dia família TIMI
+
+Arlete, [2026.12.21 17:16]
+Bom dia
+
+ismael, [2026.12.21 17:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b23b1a11023e55ce2661533c14dc5e828758027889acb260fb4d40c5931fef49.png)
+[Contexto 2](../../assets/originals/8baabb118551b4d47ccc5bed3cd902d3c8af2501015c8b3d2c0201707e335f4d.png)
+[Contexto 3](../../assets/originals/2de6833aec3c2ca3f8648c63c67f68dd2b48de154543818eb402380630d8fb2c.png)
+[Contexto 4](../../assets/originals/394e0685bb336499b2266b1ba1f1c7eaa1658c388da2a133b8fd6f4f8c3dd139.png)
+[Contexto 5](../../assets/originals/45af28e2ecf7de844b3ee3ffee04b0be99dff3b5278d0aed901bd603e32a591c.png)
+[Contexto 6](../../assets/originals/ae2bba5d8e6c7d56aa8d1e8d1544e2496d9d83c81b04a1959bc1d34a310f7629.png)
+[Contexto 7](../../assets/originals/ef193b5fda468b58054791240f347d9f114a018cc06cf47630eae805163c047e.png)
+[Contexto 8](../../assets/originals/624021a924d1d0999b25c12f7ec496d3704cf34a6067bd15234ad9e26c50f3cc.png)
+[Contexto 9](../../assets/originals/051e7664d6b8f1b5181211a8a0797fd77944d43c37b0123633593eca77658f33.png)
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/fdee084c4f74d1d0099871fd333f178fba6a838bb59687e37c5fc655ae55f747.png)
+
+```text
+RICKI PIRI, [2026.12.21 17:06]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+Ricardo, [2026.12.21 17:06]
+[ Foto ]
+
+miss, [2026.12.21 17:06]
+Hoje vi as fotos no grupo as primeiras bicicletas da TIMI já chegaram a Sorocaba
+
+Sérgio, [2026.12.21 17:09]
+Acho que vai haver bastante interesse principalmente para deslocações de curta distância a bicicleta é realmente prática
+
+Niine, [2026.12.21 17:10]
+[ Foto ]
+
+Niine, [2026.12.21 17:10]
+mais um salário recebido, obrigada James
+
+ARL &ALA&JP, [2026.12.21 17:10]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.21 17:11]
+[ Foto ]
+
+Jéssica Ramos, [2026.12.21 17:11]
+hoje solicitei mais um saque, agora é só aguardar 🙏❤️
+
+Fátima Pires, [2026.12.21 17:13]
+Sim acredito que vai atrair mais residentes para experimentar
+
+Fátima Pires, [2026.12.21 17:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/051e7664d6b8f1b5181211a8a0797fd77944d43c37b0123633593eca77658f33.png)
+[Contexto 2](../../assets/originals/2bf77c033964a27e1cfaace945eb679901f74932fdad39ae8ae4cb2f514b2c59.png)
+[Contexto 3](../../assets/originals/1dc6ef9dab1fb1612ab34ae3aaaf418cc1b09067e0bfecbcea8c7a815f734d7a.png)
+[Contexto 4](../../assets/originals/73a71f22cdb0316ae7b905074e2972349cc3023dfcbae8b97354b5bde8af65c8.png)
+[Contexto 5](../../assets/originals/75ff1e6f84cc11586af882aec87b6824d63355ef53dad81b8fd9d43e6f410f61.png)
+[Contexto 6](../../assets/originals/327b5a747106ec755d115b6ce93a5f962f01d90ca686c2e4b2086af789d6543e.png)
+[Contexto 7](../../assets/originals/9d3baff4cd8fdb5d3434a9ae8a978ab4fef3f4659059980d23aabe4393f02b24.png)
+[Contexto 8](../../assets/originals/fdee084c4f74d1d0099871fd333f178fba6a838bb59687e37c5fc655ae55f747.png)
+
