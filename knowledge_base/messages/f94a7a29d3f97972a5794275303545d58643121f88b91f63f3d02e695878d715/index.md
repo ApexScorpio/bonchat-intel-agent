@@ -2811,3 +2811,275 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2e61ba132b94129d1c34696b72954be65f5d1ad394d631a2a1a794dd86387022.png)
 [Contexto 8](../../assets/originals/e3cdcffbb5fc7191b7e683893731303b58032342ace19d41311fb51715105be4.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/588d844a2683d392aefde731df255703816820dcf9ccd00275669dc425af8455.png)
+
+```text
+Ricardo, [2026.12.21 20:31]
+Obrigado
+
+OLIM, [2026.12.21 20:31]
+👏👏👏👏
+
+adalberto, [2026.12.21 20:31]
+boa sorte
+
+Amandinha, [2026.12.21 20:31]
+obrigada ☺️
+
+Max, [2026.12.21 20:31]
+3 L1 e eu virei agente junior
+
+Eliana, [2026.12.21 20:31]
+muitíssimo obrigada pela reunião
+
+Nicoly, [2026.12.21 20:31]
+obrigad
+
+Nelson Ramos, [2026.12.21 20:31]
+Obrigado
+
+Gaia, [2026.12.21 20:31]
+obrigada
+
+Sandra sousa, [2026.12.21 20:31]
+Obrigada
+
+Graziele, [2026.12.21 20:31]
+obrigada
+
+Nicoly, [2026.12.21 20:31]
+🩷🩷🩷
+
+Beto, [2026.12.21 20:31]
+obrigado
+
+Cláudio da silva, [2026.12.21 20:31]
+obrigado
+
+Ana Paula, [2026.12.21 20:31]
+Obrigada
+
+Jennifer, [2026.12.21 20:31]
+Obrigado
+
+Eduardo nacarati, [2026.12.21 20:31]
+prazer hj recebi meu primeiro salário de agente e participei de uma excelente reuniao
+
+maria quintinhas, [2026.12.21 20:31]
+[ Foto ]
+
+Diana Pereira, [2026.12.21 20:31]
+Obrigado
+
+sirlene, [2026.12.21 20:31]
+excelente reunião
+
+Barbara, [2026.12.21 20:31]
+Obrigado
+
+Fabíola Mourão, [2026.12.21 20:31]
+Obrigada
+
+Nicoly, [2026.12.21 20:31]
+💚🚀🚀🚀🚀
+
+Branca Correia, [2026.12.21 20:31]
+👏👏👏
+
+Max, [2026.12.21 20:31]
+obrigado
+
+Santos, [2026.12.21 20:31]
+Obrigado
+
+Arnaud, [2026.12.21 20:31]
+Obrigado
+
+Cris, [2026.12.21 20:31]
+Obrigada igualmente
+
+Beatriz, [2026.12.21 20:31]
+Obrigada
+
+Sr Sousa, [2026.12.21 20:31]
+Obrigado Diretor Jonathan 🫰💪
+
+Silva, [2026.12.21 20:31]
+obrigado
+
+sirlene, [2026.12.21 20:31]
+obrigado
+
+alexandre, [2026.12.21 20:31]
+Obrigado
+
+Paula, [2026.12.21 20:31]
+obrigada
+
+Vânia, [2026.12.21 20:31]
+Obrigada
+
+Jsilva, [2026.12.21 20:31]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3cdcffbb5fc7191b7e683893731303b58032342ace19d41311fb51715105be4.png)
+[Contexto 2](../../assets/originals/5faece7f998c54fe8b7e81fd859ead6f1b82e85a2a42f283fdffaa390086ad9e.png)
+[Contexto 3](../../assets/originals/5d95cf50abff267ec5b4e0e6f4a78959adb5aea7f7415d3a3240bb562b796ed1.png)
+[Contexto 4](../../assets/originals/71488d2e13026a9f0fb2e081d823701c64c89d4b788adbba96bae4aee6da4777.png)
+[Contexto 5](../../assets/originals/aab71862291701fd9769f4e14cfbebaf4e7ed7eeb1b4e15736edca02d308219a.png)
+[Contexto 6](../../assets/originals/d0e2098f0d3e826bfc79cbdcfa60b1f09a9626421ec9fe3003898e98adf69e31.png)
+[Contexto 7](../../assets/originals/50ca31ef32aea7916e3db55fd3c84f0d62d33ec7647f9587d9f9c9002c7fc8ac.png)
+[Contexto 8](../../assets/originals/588d844a2683d392aefde731df255703816820dcf9ccd00275669dc425af8455.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/59a2686e3c08a68316df1989eac3ce9a4c0ad190d24faf7b29045a21207d71c4.png)
+
+```text
+gomes, [2026.12.21 20:31]
+Obrigado
+
+Claudia Carvalho, [2026.12.21 20:31]
+Obrigada 🙏
+
+maria quintinhas, [2026.12.21 20:31]
+obrigada
+
+Ferreira, [2026.12.21 20:31]
+muito obrigado
+
+sergio, [2026.12.21 20:31]
+Obrigado
+
+Daisy, [2026.12.21 20:31]
+Obrigada pela reunião
+
+Joao, [2026.12.21 20:31]
+Obrigado
+
+melo, [2026.12.21 20:31]
+obrigado
+
+Neves, [2026.12.21 20:31]
+obrigado
+
+Adinilson Oliveira, [2026.12.21 20:31]
+obrigado
+
+Paulo Ramalho, [2026.12.21 20:31]
+Obrigado
+
+Luciene, [2026.12.21 20:31]
+arraso
+
+Rodolf Monteiro, [2026.12.21 20:31]
+em direto
+
+zuleica, [2026.12.21 20:31]
+5 membros
+
+Juliana, [2026.12.21 20:31]
+boa sorte a todos
+
+Ricardo, [2026.12.21 20:31]
+[ Foto ]
+
+carlos bastos, [2026.12.21 20:31]
+obrigado 🙏🏼
+
+Quibela, [2026.12.21 20:31]
+Obrigada
+
+Ricardo, [2026.12.21 20:31]
+Obrigado
+
+Leituga, [2026.12.21 20:31]
+Obrigado
+
+Agnalda, [2026.12.21 20:31]
+obrigada pela reunião
+
+Veronica, [2026.12.21 20:31]
+Obrigada
+
+Marco, [2026.12.21 20:31]
+Obrigado
+
+Laissa, [2026.12.21 20:31]
+obrigada 🥰
+
+J.Silvano, [2026.12.21 20:31]
+Valeu
+
+Marizita Carvalho, [2026.12.21 20:31]
+Gratidão🙏
+
+Fernando Domingos, [2026.12.21 20:31]
+obrigado
+
+Santiago, [2026.12.21 20:31]
+Obrigado. Boas festas
+
+monteiro dos reis, [2026.12.21 20:31]
+obrigado
+
+Alexandre, [2026.12.21 20:31]
+Obrigado pela reunião
+
+Jacqueline, [2026.12.21 20:31]
+Obrigado
+
+Zenilda, [2026.12.21 20:31]
+Obrigada
+
+Sandoval.meo@gmail.com, [2026.12.21 20:31]
+boas festas
+
+Ricardo, [2026.12.21 20:31]
+Obrigado
+
+OLIM, [2026.12.21 20:31]
+👏👏👏👏
+
+adalberto, [2026.12.21 20:31]
+boa sorte
+
+Amandinha, [2026.12.21 20:31]
+obrigada ☺️
+
+Max, [2026.12.21 20:31]
+3 L1 e eu virei agente junior
+
+Eliana, [2026.12.21 20:31]
+muitíssimo obrigada pela reunião
+
+Nicoly, [2026.12.21 20:31]
+obrigad
+
+Nelson Ramos, [2026.12.21 20:31]
+Obrigado
+
+Gaia, [2026.12.21 20:31]
+obrigada
+
+Sandra sousa, [2026.12.21 20:31]
+Obrigada
+
+Graziele, [2026.12.21 20:31]
+obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/588d844a2683d392aefde731df255703816820dcf9ccd00275669dc425af8455.png)
+[Contexto 2](../../assets/originals/e3a3a9ad904c4ca8357837659715f4a871bb1844688f35a91b7f65af3fa99ff2.png)
+[Contexto 3](../../assets/originals/28523038c3138ba3a84e2f3edf6931b17128c1f61c059aba5565aa9a15e4390b.png)
+[Contexto 4](../../assets/originals/c1623a5985d6052d607341e89b7a1cc0e69b7b0ecc022a052114a42276e75d56.png)
+[Contexto 5](../../assets/originals/8e1562c7cd4d4d7461fbfae27885805968283ad8cc6368d448925cedee1c6860.png)
+[Contexto 6](../../assets/originals/c01342353ab5fa40c1a8f2de4c00b188b8001d612d751d667bf327ffee9604e0.png)
+[Contexto 7](../../assets/originals/b7e5dc841d03d9ff2e09f2fbe5923536c7cb93f1c3639f5e2e6a57a173cf8028.png)
+[Contexto 8](../../assets/originals/59a2686e3c08a68316df1989eac3ce9a4c0ad190d24faf7b29045a21207d71c4.png)
+
