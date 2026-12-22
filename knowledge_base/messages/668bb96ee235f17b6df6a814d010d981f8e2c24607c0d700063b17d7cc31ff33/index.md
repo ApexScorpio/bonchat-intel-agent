@@ -12648,3 +12648,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ff603c054b94b8f24c8955c0fe34411504fdae3a07965bd2b8dc153ee183ce22.png)
 [Contexto 8](../../assets/originals/b246ccc56e040458f0c17c87a28314d3d64775ebe85b1bec758f4dfb54756f87.png)
 
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/cc3ca90bb4e610e4a48be4b2de45b7385ff6d470c19988c6ad1d90e0dddba27a.png)
+
+```text
+Yolanda, [2026.12.21 16:29]
+[ Foto ]
+
+ira, [2026.12.21 16:29]
+[ Foto ]
+
+Yolanda, [2026.12.21 16:29]
+[ Foto ]
+
+Carlos Nazaré, [2026.12.21 16:29]
+[ Foto ]
+
+Dai, [2026.12.21 16:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/84c05db6260d72b1e8dd01bfe7c21cf1e979fe68b909d8271a9bde9bd6cc1a1f.png)
+[Contexto 2](../../assets/originals/c47dd258cc58164ab948a3ceec5c9669cb3d4c7cf404d42b38747aa48e9ae1ee.png)
+[Contexto 3](../../assets/originals/ff00340e5a738b64a30f42b7c29735345a2c132e4db9d693e167b47e140a79f8.png)
+[Contexto 4](../../assets/originals/c22a58379c29b402cfc7ed461232ba6e4c901d31541e97cb335d6d396f1993f8.png)
+[Contexto 5](../../assets/originals/4dcfc69536054eed555850233acd683869ebc2f34a36d82002a8587e186961bb.png)
+[Contexto 6](../../assets/originals/89d3b99b242f6d80e7d8042dc45b3b6a828bc0d8ad439bdab7859f30adc93823.png)
+[Contexto 7](../../assets/originals/cc3ca90bb4e610e4a48be4b2de45b7385ff6d470c19988c6ad1d90e0dddba27a.png)
+
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/0b0f6fae90b3b6b4ccc332cd4d06193b183991afa26e8fc06bfff2bceb6a39b8.png)
+
+```text
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+
+Elsa, [2026.12.21 16:29]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.21 16:29]
+[ Foto ]
+
+Yolanda, [2026.12.21 16:29]
+[ Foto ]
+
+ira, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc3ca90bb4e610e4a48be4b2de45b7385ff6d470c19988c6ad1d90e0dddba27a.png)
+[Contexto 2](../../assets/originals/6cf2615a35db10bc3b965dbc352893aa6d77030110cfc89c1c357522a48349ee.png)
+[Contexto 3](../../assets/originals/3db21714ce719adaf069750d8bd175d1e8666a07701f137e02b8e20472ea6020.png)
+[Contexto 4](../../assets/originals/6d5624757fd8882a1078caf27a2d656643015be3786c94119ca15cff9de88697.png)
+[Contexto 5](../../assets/originals/cb2cf791d10eb135f3d0e653587e8024737442a9432e953938c2aaae28bcbcfb.png)
+[Contexto 6](../../assets/originals/36a597003c39cbbfa98e735c1b52b5ce30c84b41f80b569e40f9d1624c3f0df4.png)
+[Contexto 7](../../assets/originals/16efc77c210d0eb0608c38e16a2ecf35e4a7ef47e1c7bf1e213f0828dbf4ae72.png)
+[Contexto 8](../../assets/originals/0b0f6fae90b3b6b4ccc332cd4d06193b183991afa26e8fc06bfff2bceb6a39b8.png)
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/fec2ea7a6e434619e2a5479b570486888cbe10e7f1e24381c93defcc158a23f5.png)
+
+```text
+PADRINHO, [2026.12.21 16:29]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+isac dantas, [2026.12.21 16:29]
+[ Foto ]
+
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+
+Paula Ferreira, [2026.12.21 16:29]
+[ Foto ]
+
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+
+Elsa, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5562b468297a7ab635ed4d1ee38968e89dce44a3e262adece62486b03bf4206d.png)
+[Contexto 2](../../assets/originals/b32aa610d6fbfd33fe6e1c5bda2c897b274d01c6e5820866dc7df732dc583fe9.png)
+[Contexto 3](../../assets/originals/4b9c18d3067a2344e62dd02f90ea6969e7ffd26b3cb598b0620f3d043394a198.png)
+[Contexto 4](../../assets/originals/536f765f33a40e5b021056597edb3de155413e1619eb19f271d4e23d22b2065f.png)
+[Contexto 5](../../assets/originals/37815f2385a24a8bd06da217691e9d87c1f5940b233cd3521bfd0db0b555304b.png)
+[Contexto 6](../../assets/originals/fa0b1182082024d198acd6b3fe75fd1995b15b15a4c351a9efa0ef20de65383c.png)
+[Contexto 7](../../assets/originals/668eedaf35adca44baf4234e2ccee15115594ba5ebb21daf1ad3ce33fb6e1795.png)
+[Contexto 8](../../assets/originals/fec2ea7a6e434619e2a5479b570486888cbe10e7f1e24381c93defcc158a23f5.png)
+
