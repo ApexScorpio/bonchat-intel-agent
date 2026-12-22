@@ -14235,3 +14235,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d1d70b260e2133a926454230463398b21658ccc4e424ca902d05dc6d772cfced.png)
 [Contexto 8](../../assets/originals/79a3a8f0ccaa2575c0cc130ee694399a3501642146342f5394fef5cfbdf00b41.png)
 
+## Bloco 280
+
+[Imagem de contexto](../../assets/originals/d05c2252ab9c50d31e8443d015b90cf147848442b3a66d3b2dd2dfa9c2aead96.png)
+
+```text
+Neusa, [2026.12.21 16:12]
+[ Foto ]
+
+Tavares, [2026.12.21 16:12]
+[ Foto ]
+
+Anabela Pires, [2026.12.21 16:12]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.21 16:12]
+[ Foto ]
+
+Natalia, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/004a525d8604494a1bcb370169912ba68a4aa7a4c8054e9f2a2b9614820f0c06.png)
+[Contexto 2](../../assets/originals/9e44cec3239efbe6ce0baacffe2b894589dbe581b2888ab8d351ee6edddba8f5.png)
+[Contexto 3](../../assets/originals/e0dffa20152bfffa3e2b94d9a11c226057e405052f5639dad11ff1f9e2bc26d9.png)
+[Contexto 4](../../assets/originals/e19afbfe00b67bcd3434c7d013d3f7b31e4712cd53a4e4d1bb6fb3caee593bf0.png)
+[Contexto 5](../../assets/originals/64148ff303d2c0713a159b4fb9a3ce0104e14142d71f5476fb2cf27c1dcdc6e0.png)
+[Contexto 6](../../assets/originals/7517c948c48497413fd01acf28961a4ed142e60ffae1fe74c95a3684ac942849.png)
+[Contexto 7](../../assets/originals/2c112414f8775cd2d41c1e7efcd6f9421adaa98ee32a58e5adc6a7cd8db827fb.png)
+[Contexto 8](../../assets/originals/d05c2252ab9c50d31e8443d015b90cf147848442b3a66d3b2dd2dfa9c2aead96.png)
+
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/15c0e59954efecef19ae9575bfed25a74f66119a202f04ed35610db7dbfd7e8b.png)
+
+```text
+Narciso, [2026.12.21 16:12]
+[ Foto ]
+
+Selma Paz, [2026.12.21 16:12]
+[ Foto ]
+
+Pedro Valente, [2026.12.21 16:12]
+[ Foto ]
+
+figueira, [2026.12.21 16:12]
+[ Foto ]
+
+Manzoni, [2026.12.21 16:12]
+Sim
+
+Neusa, [2026.12.21 16:12]
+[ Foto ]
+
+Tavares, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d05c2252ab9c50d31e8443d015b90cf147848442b3a66d3b2dd2dfa9c2aead96.png)
+[Contexto 2](../../assets/originals/d6c70f9ccba5cfb735df1331f0b0ebc936145a6faf6e8d72c593e0b257ff9205.png)
+[Contexto 3](../../assets/originals/50df2fe0d66eebd7294811e2575d72c6fcd08c015aa985d62263d03210db0eb4.png)
+[Contexto 4](../../assets/originals/d2aed10695efdb7d47eb6b7141157b61eb52d91a7c49efb6ef6eab0d403a3423.png)
+[Contexto 5](../../assets/originals/fe4b3853b7164bd457b002234c6642221b67362fffdbadde0a3c6447d4cfc01b.png)
+[Contexto 6](../../assets/originals/cae5278b04c9df43e2cddeaae4ac8ce3a5652a2555aa3d6dfe39d2e15b7dbe2d.png)
+[Contexto 7](../../assets/originals/73025cadc70177fc179855a5e5b6c1f5a36924f9fc7240acf8e27aeb23395010.png)
+[Contexto 8](../../assets/originals/15c0e59954efecef19ae9575bfed25a74f66119a202f04ed35610db7dbfd7e8b.png)
+
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/c0adeac8595ea4ec73cf635b34fc585b2e704105b636b286642af2980efe5601.png)
+
+```text
+TIMI, [2026.12.21 16:08]
+[ Vídeo ]
+
+TIMI, [2026.12.21 16:08]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+
+Pedalada verde, escolha TIMI!
+
+Mobilidade de baixo carbono, começa em cada pedalada; deslocação segura, começa por usar corretamente o capacete.
+
+A TIMI promove um modo de deslocação ecológico, seguro e civilizado. Um pequeno capacete de ciclismo representa mais uma garantia de segurança e mais tranquilidade.
+Faça da segurança um hábito e da pedalada verde um estilo de vida!
+
+TIMI, [2026.12.21 16:08]
+————————————————————
+————————————————————————
+
+TIMI, [2026.12.21 16:08]
+Agora, pedimos a todos os parceiros que publiquem o vídeo + o texto acima nas redes sociais (Facebook, Instagram, YouTube, TikTok, X/Twitter). Depois de concluírem, partilhem uma captura de ecrã no grupo.
+
+TIMI, [2026.12.21 16:09]
+Porque é que pedi várias vezes a todos que publicassem nas redes sociais? Porque precisamos que mais pessoas vejam a TIMI e conheçam as bicicletas partilhadas TIMI.
+
+TIMI, [2026.12.21 16:09]
+Esperamos que cada parceiro que participa na interação de hoje publique uma publicação nas redes sociais.
+
+TIMI, [2026.12.21 16:09]
+Vou aguardar 3 minutos e enviar os números da sorte, para que todos possam receber as recompensas em USDT.
+
+TIMI, [2026.12.21 16:11]
+Por favor, não enviem apenas "Sim" nem "OK".
+Se já publicaram nas redes sociais, partilhem a captura de ecrã.
+Se ainda não publicaram nas redes sociais, esperamos que, após o fim da interação, todos possam ir publicar nas redes sociais.
+
+Pedro Soares, [2026.12.21 16:12]
+[ Foto ]
+
+Narciso, [2026.12.21 16:12]
+[ Foto ]
+
+Selma Paz, [2026.12.21 16:12]
+[ Foto ]
+
+Pedro Valente, [2026.12.21 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/15c0e59954efecef19ae9575bfed25a74f66119a202f04ed35610db7dbfd7e8b.png)
+[Contexto 2](../../assets/originals/46b0617d1b1450ede7fe83d2122d9a897239b88318ac1d5e08a1c9555712a3e8.png)
+[Contexto 3](../../assets/originals/e867c33796eaa021094ba18e5963c6e4b6b91eb3ac9142ed1b64318c9efe784d.png)
+[Contexto 4](../../assets/originals/558673c870ff74d7f7fde9a773331da520849e3fa908f673edff9e9e9e4ad772.png)
+[Contexto 5](../../assets/originals/98da40cb4544d852243589ec816da9242d00903f245c621ffdcd7f05b3aadae2.png)
+[Contexto 6](../../assets/originals/d5322889f868b1d0dd3b11ecca87d80114bbae96fc58931c14f117d6a9997c11.png)
+[Contexto 7](../../assets/originals/0c1075635b8d7f5aa865b956810aac327649dbb96fd19e65b0f64ca217c6d85f.png)
+[Contexto 8](../../assets/originals/c0adeac8595ea4ec73cf635b34fc585b2e704105b636b286642af2980efe5601.png)
+
