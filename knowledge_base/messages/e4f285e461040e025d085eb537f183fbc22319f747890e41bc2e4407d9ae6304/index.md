@@ -5807,3 +5807,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9617211fc6593d36c46b30117c15643c8ad6fbad40f1b8ea2fdb383b147497bb.png)
 [Contexto 8](../../assets/originals/ec620e0ff2d30899194b7f4c2fa4f0886deeec7915c74ff6467fdc5fbd6d393e.png)
 
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/155abeff994e7bed94c7b3c8913d4f826c7461442565c8681e1310aba9f4439f.png)
+
+```text
+silva, [2026.12.21 20:05]
+[ Foto ]
+
+ira, [2026.12.21 20:05]
+[ Foto ]
+
+Djeka, [2026.12.21 20:05]
+[ Foto ]
+
+Andre, [2026.12.21 20:05]
+Apoiamos o gestor Alexey como o melhor gestor do ano.
+
+PADRINHO, [2026.12.21 20:05]
+A TENÇAO SENHORES AGENTES  DE 1.⁰ 2.⁰ ETC.....…@…@ ................................................@
+Hoje houve muito poucos membros na reunião de grupo, e muitos agentes nem apareceram. Mais logo, os agentes que faltarem à reunião de agentes sem me terem pedido dispensa com antecedência ficam sem o salário mensal de agente daqui para a frente. Se continuarem a não cumprir os deveres e obrigações de agente, sem mudar nem melhorar, ficam também sem o aumento do rendimento diário e até se põe fim à cooperação.
+
+joao victor, [2026.12.21 20:05]
+[ Foto ]
+
+Pedrosa, [2026.12.21 20:05]
+Theodore melhor gestor de todos os tempos!!
+
+Simoes1974, [2026.12.21 20:05]
+[ Foto ]
+
+Ruth, [2026.12.21 20:05]
+Alexey apoio o melhor gestor do ano
+
+Scila, [2026.12.21 20:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec620e0ff2d30899194b7f4c2fa4f0886deeec7915c74ff6467fdc5fbd6d393e.png)
+[Contexto 2](../../assets/originals/509318430f01ba9599d7f93e97fadd19868fe1f2faf33bf16d7224078e19c8b6.png)
+[Contexto 3](../../assets/originals/87ed72f4f3fa1dcc23d1f3bc5e14df2438d34a673edf5c61fdfa0b6507a1e3ae.png)
+[Contexto 4](../../assets/originals/66ad93c9677b3fe4d8e0bcbc253124300aa63945603178dea1e74528b4e06a7c.png)
+[Contexto 5](../../assets/originals/bf7ec176f9c70ca3c5a0c1005d8f6ac74e009734ac4ad09f2482307203f45af3.png)
+[Contexto 6](../../assets/originals/2a6a2f8fd5ccdf7fa25ff5f910945a171eefca2f515f97dc275adc8185704aa0.png)
+[Contexto 7](../../assets/originals/e6f31bb09fd9b1ca03ab12cc1267b2b6e192797b3fbc1d4752cdc30f50b47315.png)
+[Contexto 8](../../assets/originals/155abeff994e7bed94c7b3c8913d4f826c7461442565c8681e1310aba9f4439f.png)
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/8b383260d4801a66b6b551322ae8850381b5844d8a1f70ede6255e0d6951696f.png)
+
+```text
+Maria, [2026.12.21 20:05]
+[ Foto ]
+
+Sacramento Afonso, [2026.12.21 20:05]
+Apoiamos o gestor Alexey como o melhor gestor do ano.
+
+tavares, [2026.12.21 20:05]
+Alexey
+
+Almeida, [2026.12.21 20:05]
+[ Foto ]
+
+Marcos Silva, [2026.12.21 20:05]
+[ Arquivo : IMG-20261221-WA0009.jpg ]
+
+silva, [2026.12.21 20:05]
+[ Foto ]
+
+ira, [2026.12.21 20:05]
+[ Foto ]
+
+Djeka, [2026.12.21 20:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/155abeff994e7bed94c7b3c8913d4f826c7461442565c8681e1310aba9f4439f.png)
+[Contexto 2](../../assets/originals/31e9d5aa07fa084778f5bbee5f7bb5616a3ebe6ef3b4566d43c46f63418c4eae.png)
+[Contexto 3](../../assets/originals/225759e5588d6d4722353d664ec424f4fcc6ba286197b5a88e6350b7f7785b8b.png)
+[Contexto 4](../../assets/originals/5a9432b72437ea468ee6b98e3c65d633adb1d2c42ef5ca9added04a51c96456d.png)
+[Contexto 5](../../assets/originals/57040039008f0879429d36d947ec7499e7b2d7d1305876390bc7e47523f6d2e4.png)
+[Contexto 6](../../assets/originals/0d57290edc68505412e4620644f6d7508a9da1e397f77cbdf2cc87e2ccdb38a5.png)
+[Contexto 7](../../assets/originals/734e94a8cd4e36f57ef7aad519f6435b2abe07b23766fecaa47b0ae952097cdd.png)
+[Contexto 8](../../assets/originals/8b383260d4801a66b6b551322ae8850381b5844d8a1f70ede6255e0d6951696f.png)
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/723063ca65788757db41ffedec20cae703bc991489347d01707341a0318b7ea8.png)
+
+```text
+Paulo, [2026.12.21 20:05]
+apoiamos Alexev
+
+jorge Rodrigues, [2026.12.21 20:05]
+[ Foto ]
+
+Marcos Silva, [2026.12.21 20:05]
+[ Arquivo : IMG-20261221-WA0009.jpg ]
+
+Gomes, [2026.12.21 20:05]
+[ Foto ]
+
+António, [2026.12.21 20:05]
+boa noite pessoal
+
+paka, [2026.12.21 20:05]
+Mbora família TIMI
+
+Maria, [2026.12.21 20:05]
+[ Foto ]
+
+Sacramento Afonso, [2026.12.21 20:05]
+Apoiamos o gestor Alexey como o melhor gestor do ano.
+
+tavares, [2026.12.21 20:05]
+Alexey
+
+Almeida, [2026.12.21 20:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/137f10407c061df99acf479c4362f2ac5f81b2fcfb8b8f3dd5a36cb5bd631e53.png)
+[Contexto 2](../../assets/originals/bca6ff8f8f8288e56fc946601d4b7c6a4c8100778f2d1af97e067b5f41dd5dc4.png)
+[Contexto 3](../../assets/originals/826bf084eaed4554405166fe86ed4ffcf5992b4f4d39e85f785aa32fc47aafd6.png)
+[Contexto 4](../../assets/originals/903edec08f4c3151ef651baad451f5a5389f7b7b0ad06e3f5768591653974d93.png)
+[Contexto 5](../../assets/originals/deec2905c054411454b830a1a980a0f0025775dcbba196ccb2401348638c9ccc.png)
+[Contexto 6](../../assets/originals/68f062db220682a95f1988e469238149a2d38e160c0770e58308834af433ff46.png)
+[Contexto 7](../../assets/originals/3e08627028181a0b052cc5bb56d54c0593f63342a8e85ecb67cc6e3721511d52.png)
+[Contexto 8](../../assets/originals/723063ca65788757db41ffedec20cae703bc991489347d01707341a0318b7ea8.png)
+
