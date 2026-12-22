@@ -20841,3 +20841,204 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cc87640f9fee1a026262d5feea5fdc443ff9073b44440b4c24d25f8d0096ea97.png)
 [Contexto 8](../../assets/originals/45b4ba8e8be807c211564fb8807d96db4b2b55672e9c20e038c300f8225e2de6.png)
 
+## Bloco 385
+
+[Imagem de contexto](../../assets/originals/ee254631347d86c00b6b3ef83552aaa5ae7f2626e9c74c50a422af13ac87329f.png)
+
+```text
+TIMI, [2026.12.21 10:30]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+miss, [2026.12.21 10:33]
+👏🏻👏🏻
+
+alicealvescosta1010@gmail.com, [2026.12.21 10:33]
+Bom diaaaa
+
+juliana, [2026.12.21 10:34]
+👏👏👏👏👏
+
+MiGo, [2026.12.21 10:34]
+[ Foto ]
+
+David, [2026.12.21 10:35]
+Bom dia
+
+Sousa, [2026.12.21 10:35]
+Bom dia para todos!
+
+MiGo, [2026.12.21 10:36]
+O meu amigo já comprou o dispositivo T4 com sucesso, e aproveitei para o lembrar de que pode usufruir de 5 dias de rendimentos do dispositivo T5.
+
+TIMI, [2026.12.21 10:36]
+[ Vídeo ]
+
+TIMI, [2026.12.21 10:36]
+❤️ TIMI — doação de caridade, para que o amor e a ternura caminhem juntos!
+
+A 20 de dezembro de 2026, a TIMI doou alimentos e bens de primeira necessidade ao lar de acolhimento infantil de Hidrolândia, no estado de Goiás, Brasil, levando cuidado e ternura às crianças, e recebeu um certificado de agradecimento emitido pelo lar.
+
+A TIMI não só valoriza o desenvolvimento da empresa, como também dá importância ao cumprimento da responsabilidade social, transmitindo amor e energia positiva através de ações concretas.
+
+Esperamos que cada vez mais parceiros participem em causas de bem-estar público, para que cada gesto de bondade se transforme numa força calorosa, leve esperança a mais pessoas que precisam de ajuda e crie juntos um futuro ainda melhor! ❤️
+
+MiGo, [2026.12.21 10:37]
+[ Foto ]
+
+Ana pimpão, [2026.12.21 10:37]
+Bom dia
+
+MiGo, [2026.12.21 10:37]
+[ Foto ]
+
+MiGo, [2026.12.21 10:38]
+Olá a todos, sou o MiGo. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Jany, [2026.12.21 10:38]
+Bom dia 🙏🏻
+
+ira, [2026.12.21 10:39]
+bom dia
+
+Sara Moreira, [2026.12.21 10:41]
+bom dia
+
+gela, [2026.12.21 10:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45b4ba8e8be807c211564fb8807d96db4b2b55672e9c20e038c300f8225e2de6.png)
+[Contexto 2](../../assets/originals/9e5c924981af6ca73c916d36d368bcbb285f64b556eea9b1408e298cb0872bbe.png)
+[Contexto 3](../../assets/originals/8292cb7f70356a17b6010057e97501f6667b9042aa776cf83c5d28aae376a8e8.png)
+[Contexto 4](../../assets/originals/2f2b5ab574fe98feaaabd1c2cc0b54ef51111609303284f3aebb9d70d53eed4f.png)
+[Contexto 5](../../assets/originals/d62f0b63886d30b6d0c4d86953364362147bde7207b10adcf6b4f167466c69f2.png)
+[Contexto 6](../../assets/originals/a1dee525d6cfc1987216bc8a1213c2fc9fdfa256f9cb6bcb082c245052b29ff6.png)
+[Contexto 7](../../assets/originals/c69e22ec805b5709aaf5c95634eac4eaf7876111577754305cda418bf9125b46.png)
+[Contexto 8](../../assets/originals/ee254631347d86c00b6b3ef83552aaa5ae7f2626e9c74c50a422af13ac87329f.png)
+
+## Bloco 386
+
+[Imagem de contexto](../../assets/originals/85b602246660fcf37161faf8220cec6eba854b451113f7345f8746594c06297a.png)
+
+```text
+PROSPERA, [2026.12.21 10:30]
+[ Foto ]
+
+TIMI, [2026.12.21 10:30]
+[ Foto ]
+
+TIMI, [2026.12.21 10:30]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+miss, [2026.12.21 10:33]
+👏🏻👏🏻
+
+alicealvescosta1010@gmail.com, [2026.12.21 10:33]
+Bom diaaaa
+
+juliana, [2026.12.21 10:34]
+👏👏👏👏👏
+
+MiGo, [2026.12.21 10:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee254631347d86c00b6b3ef83552aaa5ae7f2626e9c74c50a422af13ac87329f.png)
+[Contexto 2](../../assets/originals/5263251b59670a83207eb53b75fe9f0f5d204d51f8cbaf5e533e5e71ba2bf9b7.png)
+[Contexto 3](../../assets/originals/e07c41c2717e9c1c828e29d409048b743075691e4a1800b643a8181f6cee942c.png)
+[Contexto 4](../../assets/originals/bdfaf062215d377d9a8d3c778a1f5b7e1d41c8e427de3ec58e31854b8141d0f1.png)
+[Contexto 5](../../assets/originals/63da1617db3838ce9d63de0e9d2cb59167059a6f9d457de0e8159b2b4be74860.png)
+[Contexto 6](../../assets/originals/d4c72756fe7d375e1e7715a9ed0fffb06538257baac5d7bf7bbd81e08daec451.png)
+[Contexto 7](../../assets/originals/5f35503936b4a81bad6a850f96b26fa3b7afda9f6aedbeb07982a951e1525691.png)
+[Contexto 8](../../assets/originals/85b602246660fcf37161faf8220cec6eba854b451113f7345f8746594c06297a.png)
+
+## Bloco 387
+
+[Imagem de contexto](../../assets/originals/51c55ffc79ea4258dd4bc1a32bcb5e451979ef4a010f3f428c44d42ebc2f25d0.png)
+
+```text
+Eduardo, [2026.12.21 10:29]
+[ Foto ]
+
+Sérgio, [2026.12.21 10:29]
+Não tens de agradecer na grande família TIMI precisamos mesmo de nos ajudar uns aos outros
+
+PROSPERA, [2026.12.21 10:30]
+Olá a todos! Sou Ruth!
+
+Consegui recrutar o meu 3.º membro e alcancei o nível de Agente Junio!
+
+Já acumulei um total de 696 USDT em recompensas do Plano de Crescimento Agente Júnior .
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa de agente.
+
+💰 **Total de recompensas recebidas: 696 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+PROSPERA, [2026.12.21 10:30]
+[ Foto ]
+
+PROSPERA, [2026.12.21 10:30]
+[ Foto ]
+
+TIMI, [2026.12.21 10:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85b602246660fcf37161faf8220cec6eba854b451113f7345f8746594c06297a.png)
+[Contexto 2](../../assets/originals/43b3ffeb8f0e305714f57f5deb517b99dc5419c082a03f0560043cb7329a7a4f.png)
+[Contexto 3](../../assets/originals/168b2f18c230b67dbc248b6df148d9d5b9ff3701deb301d9d1a39d13f7361eb1.png)
+[Contexto 4](../../assets/originals/6049ece7c79fc9b600c4be2598ef688d22da6eefc43ab6ce04b0ab35f6da3921.png)
+[Contexto 5](../../assets/originals/28b5dc7b403a43cd2b1a1914a0f937b439e72ed72c26ffcef99d56629b58e919.png)
+[Contexto 6](../../assets/originals/9b712dd35af90e9d019ea3888762d9dde76a2db461f3dc660a163571f7f4d0a8.png)
+[Contexto 7](../../assets/originals/88845930af81b0326f07b4436e5ac2b36c8e046a8338de6b04ced8c089d87fc5.png)
+[Contexto 8](../../assets/originals/51c55ffc79ea4258dd4bc1a32bcb5e451979ef4a010f3f428c44d42ebc2f25d0.png)
+
