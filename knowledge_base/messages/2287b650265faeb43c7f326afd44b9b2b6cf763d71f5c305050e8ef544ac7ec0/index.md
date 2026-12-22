@@ -2222,3 +2222,162 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/78563a2074276196f84060cb88fb555d73940184fc807236307a4e6737b2a687.png)
 [Contexto 8](../../assets/originals/12fa414ea9b99ef8a4a9478b26ebaaa646dd51f86c6868e0cb9c477a353b1f8f.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/bc34e369e4a36c5170e73b616b95d4a09a47f973751440c91339297e23e523ae.png)
+
+```text
+Theodore, [2026.12.21 21:21]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:22]
+No futuro, vamos combinar a comunicação online com a experiência offline, para criar mais condições para a apresentação de produtos, o intercâmbio de mercado e a formação de equipas.
+
+Theodore, [2026.12.21 21:22]
+Estes progressos não só representam o avanço da construção do mercado, como também significam que precisamos de uma equipa mais profissional, de uma execução mais ativa e de uma melhor capacidade de serviço.
+
+Theodore, [2026.12.21 21:22]
+Espero que todos não fiquem apenas à espera de oportunidades, mas que participem ativamente na promoção do mercado e organizem ativamente apresentações de produtos, intercâmbios de equipa e experiências presenciais.
+
+Theodore, [2026.12.21 21:23]
+Além disso, o Natal está quase a chegar. Espero que todos não só trabalhem juntos, mas também partilhem juntos a alegria da época festiva.
+
+Theodore, [2026.12.21 21:23]
+Acredito que muitas pessoas ainda se lembram dos presentes que a TIMI ofereceu no Natal do ano passado.
+
+Theodore, [2026.12.21 21:24]
+[ Foto ]
+
+Theodore, [2026.12.21 21:24]
+[ Foto ]
+
+Theodore, [2026.12.21 21:24]
+[ Foto ]
+
+Theodore, [2026.12.21 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/12fa414ea9b99ef8a4a9478b26ebaaa646dd51f86c6868e0cb9c477a353b1f8f.png)
+[Contexto 2](../../assets/originals/7a158ce3b471d848685e72481b84fc24f41e9e85fa7236fa8de0109000dc79a8.png)
+[Contexto 3](../../assets/originals/5d162facf7032aa8413abd132b6f7f82a61fb21041a1b0f8e9e8eea3c6c28789.png)
+[Contexto 4](../../assets/originals/89afee9c413d5f43e401203882b434f4c4324d7407d4b81e0c980291cdcf4b1a.png)
+[Contexto 5](../../assets/originals/2b641bbc8164c3c14311b23a33d0451515150f4aba68981bd6a739fe44fde880.png)
+[Contexto 6](../../assets/originals/3d9288ac7642f4a957449a9fcdde2b5ee7911f2055104537724d6d5da8312a73.png)
+[Contexto 7](../../assets/originals/ffd1d8da626c1893e637e4556aaf55980600e1b500bf9936dec5af9a35076435.png)
+[Contexto 8](../../assets/originals/bc34e369e4a36c5170e73b616b95d4a09a47f973751440c91339297e23e523ae.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/190f051a1daf41c2d92048815df5a005076ccd3a32401ed13cdae04cda664efb.png)
+
+```text
+Theodore, [2026.12.21 21:19]
+[ Foto ]
+
+Theodore, [2026.12.21 21:19]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:19]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:19]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:19]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:20]
+A seguir, vamos trabalhar em torno da apresentação dos equipamentos, da promoção no mercado e da experiência de test ride, para que mais pessoas locais tenham a oportunidade de conhecer o produto.
+
+Theodore, [2026.12.21 21:20]
+Em Portugal, as lojas de experiência presenciais de Portimão, da Ilha da Madeira e de Lisboa também estão a ser preparadas ativamente.
+
+Theodore, [2026.12.21 21:21]
+[ Foto ]
+
+Theodore, [2026.12.21 21:21]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:21]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:22]
+No futuro, vamos combinar a comunicação online com a experiência offline, para criar mais condições para a apresentação de produtos, o intercâmbio de mercado e a formação de equipas.
+
+Theodore, [2026.12.21 21:22]
+Estes progressos não só representam o avanço da construção do mercado, como também significam que precisamos de uma equipa mais profissional, de uma execução mais ativa e de uma melhor capacidade de serviço.
+
+Theodore, [2026.12.21 21:22]
+Espero que todos não fiquem apenas à espera de oportunidades, mas que participem ativamente na promoção do mercado e organizem ativamente apresentações de produtos, intercâmbios de equipa e experiências presenciais.
+
+Theodore, [2026.12.21 21:23]
+Além disso, o Natal está quase a chegar. Espero que todos não só trabalhem juntos, mas também partilhem juntos a alegria da época festiva.
+
+Theodore, [2026.12.21 21:23]
+Acredito que muitas pessoas ainda se lembram dos presentes que a TIMI ofereceu no Natal do ano passado.
+
+Theodore, [2026.12.21 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc34e369e4a36c5170e73b616b95d4a09a47f973751440c91339297e23e523ae.png)
+[Contexto 2](../../assets/originals/d3f6f30f415a7dcf9850889f23ea62c7f385b8f6617efbe9e950bf3b6c622260.png)
+[Contexto 3](../../assets/originals/b1c2e95983a5e50bd1e66400e328a04a2e1571fe2d8884063604ad1b5fd022ec.png)
+[Contexto 4](../../assets/originals/9236521dd1edc8331a4e40fd3f031e47dc981ce0b837257f82024081fb2783a5.png)
+[Contexto 5](../../assets/originals/1209328b4bd8c6fd53940cbbdd8a78bd70d4bffa3a17148426ef95816aadba92.png)
+[Contexto 6](../../assets/originals/7c1a7f9e2606b5adb4db032ea6d682e974b5e8125b1c78289d2c956dc201564f.png)
+[Contexto 7](../../assets/originals/7518f239078126fcbea9752cf32cd6dc199b79657a6f88cc79d7e3be6afbbc9f.png)
+[Contexto 8](../../assets/originals/190f051a1daf41c2d92048815df5a005076ccd3a32401ed13cdae04cda664efb.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/a438edcf3e5fa15431c1329231cb9e2d1a0191558b1e46a97d8922a47627e045.png)
+
+```text
+Theodore, [2026.12.21 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:15]
+[ Foto ]
+
+Theodore, [2026.12.21 21:18]
+Ao mesmo tempo, o nosso mercado também está a avançar continuamente.
+
+Theodore, [2026.12.21 21:18]
+No Brasil, um progresso importante: os equipamentos de bicicletas partilhadas já chegaram ao local! Isto significa que o avanço do nosso mercado deu mais um passo importante em frente.
+
+Theodore, [2026.12.21 21:19]
+[ Foto ]
+
+Theodore, [2026.12.21 21:19]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:19]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:19]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/190f051a1daf41c2d92048815df5a005076ccd3a32401ed13cdae04cda664efb.png)
+[Contexto 2](../../assets/originals/addbddf11481c6d9235d3e1c298cf64e087e71ed8887163d087437989f049e09.png)
+[Contexto 3](../../assets/originals/4efda509e3824c9f588c1b1f362aefb90907a685dc4b38f669e0eaa4a73f3e3d.png)
+[Contexto 4](../../assets/originals/7ef8ce3c0bc8a945b44fc75c4d187c80edbdb87f53c2e0796675efe25ab09b97.png)
+[Contexto 5](../../assets/originals/3aaec428728bcf379320446f74644d47166a05cc4104c7e727fcbe3c7cf422ee.png)
+[Contexto 6](../../assets/originals/825f503b668377260848f3b852183598016e39bb5c11da15f5dddb41982d8611.png)
+[Contexto 7](../../assets/originals/6a613d03ac6bc4947bf53d3a9a24263638df6ae552c462026c7533df75b828da.png)
+[Contexto 8](../../assets/originals/a438edcf3e5fa15431c1329231cb9e2d1a0191558b1e46a97d8922a47627e045.png)
+
