@@ -181,3 +181,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/077e6bea48ba5a920b650d8f5b739e7919a94449335a2b788f6bcd02f1d124bb.png)
 [Contexto 8](../../assets/originals/c1f62ca08e2c42ef9731a5b7967876689c769fd9300398796c4df662c712a776.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/edd99cb3f41bd09985b596e81b20b5bb4e95995edeab6b512c6349f77a3a3085.png)
+
+```text
+Aguilar, [2026.12.21 21:46]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 21:46]
+[ Vídeo ]
+
+Aguilar, [2026.12.21 21:46]
+já fiz o levantamento da minha Timi Mall.
+
+Lillian, [2026.12.21 21:48]
+[ Foto ]
+
+Aguilar, [2026.12.21 21:48]
+[ Foto ]
+
+Emanuela Castilho, [2026.12.21 21:49]
+[ Foto ]
+
+Aguilar, [2026.12.21 21:59]
+[ Foto ]
+
+Graziele, [2026.12.21 22:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5719bb8e558eea7035177e0efa301a3403ace359b82e4471cdb3d48c9e7867e2.png)
+[Contexto 2](../../assets/originals/b9976148cf295966f53d0e9d05ca4ee066e31a1ee5de8e701c7eca50fb4ef713.png)
+[Contexto 3](../../assets/originals/d8cdb46a6859b0cabb114082654d6ebe405933cc1da7e72906ca3cdc2df7f24d.png)
+[Contexto 4](../../assets/originals/92d87f45dc13f5161fa454a57c9efbdcc9b75be78c0d9bf43b13e4431a6133b8.png)
+[Contexto 5](../../assets/originals/f12bb4b0ec82bba63b8082ea1ccaf198d0dae4a050aae111ee124410d7d26cbc.png)
+[Contexto 6](../../assets/originals/607022d584124141f93ed58dfe9a4c8b9ab85e3b19adc3140e9be1a5c2dee40e.png)
+[Contexto 7](../../assets/originals/14673c79e1acc9e47aaea32b7795f814d7e46b0c381ebf7edbe0dc97138861ce.png)
+[Contexto 8](../../assets/originals/edd99cb3f41bd09985b596e81b20b5bb4e95995edeab6b512c6349f77a3a3085.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/dd356d78afdd902e8b5be7e5d5bec1db3e984e0a9cb9266be0fbea6386b993df.png)
+
+```text
+Fernanda Cavalcante, [2026.12.21 21:12]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 21:12]
+[ Arquivo : IMG-20261221-WA0238.jpg ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:13]
+foram preenchidas as vagas às 20.26h
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:13]
+então claro que depois deu erro para toda gente
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:14]
+Amanhã às 12h abre outra vez, metem um alarme às 11.55h para ter já aplicação aberta e com dinheiro para comprar
+
+Victor De Avila, [2026.12.21 21:18]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:23]
+[ Foto ]
+
+Olga Nikishova, [2026.12.21 21:25]
+Boa noite
+
+Edgar, [2026.12.21 21:25]
+[ Foto ]
+
+Aguilar, [2026.12.21 21:46]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 21:46]
+[ Vídeo ]
+
+Aguilar, [2026.12.21 21:46]
+já fiz o levantamento da minha Timi Mall.
+
+Lillian, [2026.12.21 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e10f124c003adcbe7185462775e2a9fecc1e75a24649e0bc55cea6146aecb8ff.png)
+[Contexto 2](../../assets/originals/a208e6b40e92615f4817869f92b0693cb5843312f30a3a385e3c9a2fac072b49.png)
+[Contexto 3](../../assets/originals/85ee64da96dbeae34ab9d79bc8ef461e18a5ff2019d6cbbd2ecd8145421e32a4.png)
+[Contexto 4](../../assets/originals/ff312357f2392027aa9e649a56c9abd28ae407f820f064faac1a9aacbe338f2e.png)
+[Contexto 5](../../assets/originals/a51a9546995f02acd4a5799f52d30e063f8bfb63ca9d3aba4f0a643d389e0487.png)
+[Contexto 6](../../assets/originals/669289092ed351e1158a1ca9b0eace69942bb14ad37692b0b08592aca4ab81bc.png)
+[Contexto 7](../../assets/originals/cab877ef1c21479f46f1d25d07e00f9e32e6439b359f0f2579bd7299c32883a0.png)
+[Contexto 8](../../assets/originals/dd356d78afdd902e8b5be7e5d5bec1db3e984e0a9cb9266be0fbea6386b993df.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/7b1d4fa30f6e5a80ad45d76bbb7db905c9c96688e806b7e9796b6c3c1eef4138.png)
+
+```text
+Eduardo, [2026.12.21 20:55]
+[ Foto ]
+
+Dani, [2026.12.21 20:56]
+Boa noite
+
+ira, [2026.12.21 20:56]
+[ Foto ]
+
+Ricardo Pinho, [2026.12.21 20:57]
+[ Foto ]
+
+Ricardo Pinho, [2026.12.21 20:58]
+Desde de ontem que está q dar este erro
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:05]
+só pode comprar uma vez. nas horas dadas deles. é as vagas são preenchidas muito rápido
+
+Victor De Avila, [2026.12.21 21:09]
+[ Foto ]
+
+Fernanda Cavalcante, [2026.12.21 21:12]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 21:12]
+[ Arquivo : IMG-20261221-WA0238.jpg ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:13]
+foram preenchidas as vagas às 20.26h
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:13]
+então claro que depois deu erro para toda gente
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:14]
+Amanhã às 12h abre outra vez, metem um alarme às 11.55h para ter já aplicação aberta e com dinheiro para comprar
+
+Victor De Avila, [2026.12.21 21:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dd356d78afdd902e8b5be7e5d5bec1db3e984e0a9cb9266be0fbea6386b993df.png)
+[Contexto 2](../../assets/originals/96de7a35a515828f6c5f27ceca357ed91755e427b72c3dd550b35e04fdea2481.png)
+[Contexto 3](../../assets/originals/3c03190ad90f40fe7b8494eb590d1f76a5d10cec0cbaef436928ab631a95128e.png)
+[Contexto 4](../../assets/originals/5f66e79869f08607cb7b9590d7b18270d68178be41c27361c1c46a77251e44f2.png)
+[Contexto 5](../../assets/originals/4c121f48c5fa23dc895eaeea43924873400b3571615b074026f5a26b73301f2a.png)
+[Contexto 6](../../assets/originals/41c0b3c907bac7be6d32bd066959ea6325dc7e040261baa6715a0df087d66089.png)
+[Contexto 7](../../assets/originals/8581650d159979e1cea1d186fd4328fc94a567e19c1f30d5b1f6cfa7c9fe0e14.png)
+[Contexto 8](../../assets/originals/7b1d4fa30f6e5a80ad45d76bbb7db905c9c96688e806b7e9796b6c3c1eef4138.png)
+
