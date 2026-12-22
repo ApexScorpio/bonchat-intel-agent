@@ -2381,3 +2381,255 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6a613d03ac6bc4947bf53d3a9a24263638df6ae552c462026c7533df75b828da.png)
 [Contexto 8](../../assets/originals/a438edcf3e5fa15431c1329231cb9e2d1a0191558b1e46a97d8922a47627e045.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/8820962d8b34a08766858ed2c29cf582b401c9c4bafcfc9af1f50174db08d0f1.png)
+
+```text
+Theodore, [2026.12.21 21:10]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:10]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:10]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:11]
+Todos podem guardar estes vídeos e partilhá-los com todos durante o jantar.
+
+Theodore, [2026.12.21 21:11]
+Ao longo deste ano, houve quem passasse de não se atrever a comunicar ativamente a começar a expandir ativamente o mercado; e também houve quem passasse de participante individual a crescer gradualmente até se tornar um responsável capaz de gerir a equipa e ajudar os novos membros.
+
+Theodore, [2026.12.21 21:11]
+Estas mudanças fazem-me acreditar ainda mais que o crescimento de uma pessoa não depende do ponto de partida, mas sim da atitude de aprendizagem, da determinação para agir e da capacidade de perseverança.
+
+Theodore, [2026.12.21 21:12]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:12]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:12]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:12]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:13]
+Todos não devem compreender o desenvolvimento da equipa de forma simples como convidar novos membros, aumentar o número de pessoas e concluir promoções. Um agente verdadeiramente excelente não só tem de fazer bem o seu próprio trabalho, como também tem de ter a capacidade de liderar a equipa a progredir em conjunto.
+
+Theodore, [2026.12.21 21:13]
+Espero que todos se concentrem em melhorar três capacidades:
+
+Theodore, [2026.12.21 21:14]
+Primeiro, a capacidade de aprendizagem. Conhecer bem o negócio da empresa, os produtos e as regras relevantes, conseguir apresentar a TIMI com precisão, aprender ativamente e resolver problemas.
+
+Theodore, [2026.12.21 21:14]
+Segundo, a capacidade de gestão. Fazer bem a orientação dos novos membros, a comunicação diária e a formação da equipa, para que cada membro possa obter a ajuda necessária em tempo útil.
+
+Theodore, [2026.12.21 21:14]
+Terceiro, a capacidade de planeamento. Definir para si próprio objetivos faseados claros e concretizar os objetivos em ações específicas do dia a dia.
+
+Theodore, [2026.12.21 21:15]
+O objetivo do Plano de Crescimento de Elite é ajudar mais parceiros com vontade e sentido de responsabilidade a melhorar as suas capacidades e a crescer gradualmente até se tornarem elementos centrais da equipa capazes de assumir responsabilidades de forma independente.
+
+Theodore, [2026.12.21 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:15]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:15]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a438edcf3e5fa15431c1329231cb9e2d1a0191558b1e46a97d8922a47627e045.png)
+[Contexto 2](../../assets/originals/2ee6722af29d6228ef88193054beb3340625b646cd1ebb9725f5626d1475670d.png)
+[Contexto 3](../../assets/originals/9449f7b7f588f7a53de59478fa56ce661a22ea1d67b205e643ef48cd5f5924d8.png)
+[Contexto 4](../../assets/originals/5c91d0b147d78ae02f221c1d5ebcc1b5d725b400768bcfeeab28876282763d90.png)
+[Contexto 5](../../assets/originals/657c994149cc388a9d2da22849e1eeb061450226eec8713bbdf3ae33bacf5c4e.png)
+[Contexto 6](../../assets/originals/97347976ecda445bab0608cac02264e1a8fde9bce1c49c33f2646a76cec822d3.png)
+[Contexto 7](../../assets/originals/9eed507cb0287906ff8d58921f524b126f0d8fb9914758d9283962b8f0058827.png)
+[Contexto 8](../../assets/originals/8820962d8b34a08766858ed2c29cf582b401c9c4bafcfc9af1f50174db08d0f1.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/ca289717e90ae5eb01a026a5b6e441b2d356ce5eb1cee8ad7396080c1dd1dc62.png)
+
+```text
+Theodore, [2026.12.21 21:04]
+Hoje é o dia de pagamento dos salários dos agentes e do sorteio no grupo de agentes. Primeiro, parabéns a todos os agentes que reúnem as condições!
+
+Theodore, [2026.12.21 21:04]
+Ultimamente temos visto muitas equipas a receber novos membros, e o número de agentes continua a crescer. Isto é o resultado do esforço conjunto de todos e também injeta nova vitalidade na equipa.
+
+Theodore, [2026.12.21 21:05]
+A equipa está a crescer continuamente, o que mostra que o nosso mercado está a acumular novas forças. Espero que todos continuem a manter este ímpeto, expandam ativamente o mercado, formem seriamente os novos membros e façam com que a equipa se desenvolva cada vez melhor!
+
+Theodore, [2026.12.21 21:05]
+Ao mesmo tempo, partilho também com todos o caso de sorte do sorteio anterior: o agente de nível 4 José, de Coimbra, ganhou com sucesso um iPhone 18! Parabéns ao José! A seguir, vamos ver juntos o vídeo do caso de premiado dele.
+
+Theodore, [2026.12.21 21:06]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:07]
+Os novos felizardos desta ronda de hoje também já foram anunciados: a Liliana, de Portimão, ganhou com sucesso um iPhone 18.
+
+Theodore, [2026.12.21 21:08]
+[ Foto ]
+
+Theodore, [2026.12.21 21:08]
+Fico muito contente por ver que conseguem obter estas recompensas. Todos devem lembrar-se: quantos mais números de sorteio tiverem, maior será a probabilidade de ganhar.
+
+Theodore, [2026.12.21 21:09]
+A seguir entramos no assunto principal. O tempo passa depressa e 2026 já entrou na sua fase final.
+
+Theodore, [2026.12.21 21:09]
+Olhando para trás neste ano, passámos por desafios e também vimos o crescimento de muitos parceiros. Houve quem passasse de não conhecer o negócio a conseguir apresentar o projeto de forma independente;
+
+Theodore, [2026.12.21 21:10]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:10]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:10]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:10]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:10]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:10]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:10]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:10]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:11]
+Todos podem guardar estes vídeos e partilhá-los com todos durante o jantar.
+
+Theodore, [2026.12.21 21:11]
+Ao longo deste ano, houve quem passasse de não se atrever a comunicar ativamente a começar a expandir ativamente o mercado; e também houve quem passasse de participante individual a crescer gradualmente até se tornar um responsável capaz de gerir a equipa e ajudar os novos membros.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8820962d8b34a08766858ed2c29cf582b401c9c4bafcfc9af1f50174db08d0f1.png)
+[Contexto 2](../../assets/originals/e0f24cb723df25a950e79af52e7e93c31ab4b93aa001081f91ebbdeafe72657f.png)
+[Contexto 3](../../assets/originals/9b6dca14c6f05527ac468fb6682f29168f4e7919f68e3eaf51162a964244591f.png)
+[Contexto 4](../../assets/originals/ff680e18e4941612cddfae93febda71a70c84746b7899daef1e136e232c90475.png)
+[Contexto 5](../../assets/originals/6729eecb180fdabb47070c127dd44da237eeb74262d31201ee5d405116efdc53.png)
+[Contexto 6](../../assets/originals/b67f4bf21a70579333a0cdbc0f08cfdd34ab48cd625804082d198e6ac1e59f04.png)
+[Contexto 7](../../assets/originals/147503f3eb348135f706bd52acfdecfbd95b1cd20d13e618a46020aa1fd6818a.png)
+[Contexto 8](../../assets/originals/ca289717e90ae5eb01a026a5b6e441b2d356ce5eb1cee8ad7396080c1dd1dc62.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/155614dce9dbfb72ced9bd5b27c9d8134e344c0ca1b89ce77331f525771316e7.png)
+
+```text
+Elena, [2026.12.21 21:00]
+presente
+
+Simoes, [2026.12.21 21:00]
+Boa noite
+
+Lorenzo, [2026.12.21 21:00]
+presente na reunião
+
+Carlos Fernandes, [2026.12.21 21:00]
+vamos
+
+pereira, [2026.12.21 21:00]
+Presente na reunião
+
+Arnoldo Tito, [2026.12.21 21:00]
+boa noite
+
+Avelina Cobn8, [2026.12.21 21:00]
+Boa noite a todos tô pronta para reunião
+
+Crespo, [2026.12.21 21:00]
+presente
+
+RBP, [2026.12.21 21:00]
+[ Foto ]
+
+RBP, [2026.12.21 21:00]
+Boas noites
+
+Rafael, [2026.12.21 21:00]
+Presente
+
+Nuno Rebelo, [2026.12.21 21:00]
+presente
+
+Jorgedias, [2026.12.21 21:00]
+boa noite
+
+Noleto, [2026.12.21 21:00]
+Boa noite
+
+Ferr.:, [2026.12.21 21:00]
+[ Foto ]
+
+Iuliana Sacara, [2026.12.21 21:00]
+presente
+
+costa, [2026.12.21 21:00]
+Pronto para reunião 🤝
+
+Ferr.:, [2026.12.21 21:00]
+Presente
+
+Sandra, [2026.12.21 21:00]
+aqui, presente
+
+Theodore, [2026.12.21 21:01]
+Boa noite a todos os parceiros!
+
+Theodore, [2026.12.21 21:01]
+Há poucas pessoas na reunião. Vamos dar algum tempo para que todos se avisem uns aos outros.
+
+Theodore, [2026.12.21 21:02]
+
+
+Theodore, [2026.12.21 21:04]
+Hoje é o dia de pagamento dos salários dos agentes e do sorteio no grupo de agentes. Primeiro, parabéns a todos os agentes que reúnem as condições!
+
+Theodore, [2026.12.21 21:04]
+Ultimamente temos visto muitas equipas a receber novos membros, e o número de agentes continua a crescer. Isto é o resultado do esforço conjunto de todos e também injeta nova vitalidade na equipa.
+
+Theodore, [2026.12.21 21:05]
+A equipa está a crescer continuamente, o que mostra que o nosso mercado está a acumular novas forças. Espero que todos continuem a manter este ímpeto, expandam ativamente o mercado, formem seriamente os novos membros e façam com que a equipa se desenvolva cada vez melhor!
+
+Theodore, [2026.12.21 21:05]
+Ao mesmo tempo, partilho também com todos o caso de sorte do sorteio anterior: o agente de nível 4 José, de Coimbra, ganhou com sucesso um iPhone 18! Parabéns ao José! A seguir, vamos ver juntos o vídeo do caso de premiado dele.
+
+Theodore, [2026.12.21 21:06]
+[ Vídeo ]
+
+Theodore, [2026.12.21 21:07]
+Os novos felizardos desta ronda de hoje também já foram anunciados: a Liliana, de Portimão, ganhou com sucesso um iPhone 18.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca289717e90ae5eb01a026a5b6e441b2d356ce5eb1cee8ad7396080c1dd1dc62.png)
+[Contexto 2](../../assets/originals/86a37aff3e7fc0914f6cd08a57211512bfc6dd6d0f336449ab146c8e501fd740.png)
+[Contexto 3](../../assets/originals/49a56d74f822924c14158b260246ccb0a110d0a05d6fed2349a7dec4aac00f6f.png)
+[Contexto 4](../../assets/originals/c3bad206561aa41bb9e87718c3266031f85668a963950b1f15ad47ed419df599.png)
+[Contexto 5](../../assets/originals/6eb2795b930f840b21e5aa69f4215263c8e0b9e4de70f3e0d7cbe00d25cd8abe.png)
+[Contexto 6](../../assets/originals/72b3fc7825c5b84cfa7fc69d5130fced052feb2dc9615f389ef26f758c2eefc5.png)
+[Contexto 7](../../assets/originals/f4d22a2edbfbcb68545e2ce3ec32ec25bb8cf58bac6fe57aae2b3b42759d8c4f.png)
+[Contexto 8](../../assets/originals/155614dce9dbfb72ced9bd5b27c9d8134e344c0ca1b89ce77331f525771316e7.png)
+
