@@ -14367,3 +14367,398 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0c1075635b8d7f5aa865b956810aac327649dbb96fd19e65b0f64ca217c6d85f.png)
 [Contexto 8](../../assets/originals/c0adeac8595ea4ec73cf635b34fc585b2e704105b636b286642af2980efe5601.png)
 
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/5d34571e9e1ae3ee6623789b6b323a5d1082c863ec22bb877760780e3775a619.png)
+
+```text
+Gouveia, [2026.12.21 16:05]
+sim
+
+Jessé, [2026.12.21 16:05]
+sim
+
+Alexandra Salvador, [2026.12.21 16:05]
+sim
+
+Josi, [2026.12.21 16:05]
+simmsim
+
+Manoel, [2026.12.21 16:05]
+Não
+
+Iulian ghet, [2026.12.21 16:05]
+parceiros comum ganaha 20
+e agente 40
+bomus
+
+Hugo Costa, [2026.12.21 16:05]
+sim
+
+Alisya, [2026.12.21 16:05]
+Sim
+
+Patrícia, [2026.12.21 16:05]
+sim
+
+PROSPERA, [2026.12.21 16:05]
+Sim
+
+Nicoly, [2026.12.21 16:05]
+sim
+
+vera, [2026.12.21 16:05]
+sim
+
+Silva, [2026.12.21 16:05]
+sim
+
+Azorianguy, [2026.12.21 16:05]
+sim
+
+Sue, [2026.12.21 16:05]
+sim
+
+tinoco, [2026.12.21 16:05]
+Redimento maior um para o outro
+
+E Neto, [2026.12.21 16:05]
+sim
+
+Jessica, [2026.12.21 16:05]
+sim
+
+iris, [2026.12.21 16:05]
+maior rendimento  para quem é agente
+
+Frank, [2026.12.21 16:05]
+45 usdt
+
+Pedro, [2026.12.21 16:06]
+si.m
+
+TIMI, [2026.12.21 16:06]
+Todos são muito inteligentes.
+Os parceiros comuns gastam 100 USDT e, ao fim de 3 dias, podem receber o capital de 100 USDT + 25 USDT de rendimento, num total de 125 USDT.
+
+TIMI, [2026.12.21 16:06]
+Os agentes gastam 100 USDT e, ao fim de 3 dias, podem receber o capital de 100 USDT + 45 USDT de rendimento, num total de 145 USDT.
+
+TIMI, [2026.12.21 16:06]
+Restam três períodos de abertura para esta campanha do pacote de boas-vindas (hora de Portugal):
+21 de dezembro: 20h00—21h00
+22 de dezembro: 12h00—13h00
+22 de dezembro: 20h00—21h00
+
+TIMI, [2026.12.21 16:06]
+Cada período abre 200 vagas de compra. Quando as vagas forem preenchidas, a ronda termina. Por isso, todos os dias há muitos parceiros a dizer que não conseguiram comprar; por essa razão, o administrador da loja TIMI tem sempre lembrado a todos que devem depositar antecipadamente fundos suficientes, para que, quando o período de compra começar, seja muito fácil concluir a compra com sucesso.
+
+TIMI, [2026.12.21 16:08]
+Se ainda há parceiros que não compraram o pacote de boas-vindas da loja TIMI, após o fim da interação podem todos contactar o vosso referenciador ou o vosso gestor e depositar 100 USDT na vossa conta TIMI.
+
+TIMI, [2026.12.21 16:08]
+——————————————————————
+————————————————————————————————
+
+TIMI, [2026.12.21 16:08]
+[ Vídeo ]
+
+TIMI, [2026.12.21 16:08]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+
+Pedalada verde, escolha TIMI!
+
+Mobilidade de baixo carbono, começa em cada pedalada; deslocação segura, começa por usar corretamente o capacete.
+
+A TIMI promove um modo de deslocação ecológico, seguro e civilizado. Um pequeno capacete de ciclismo representa mais uma garantia de segurança e mais tranquilidade.
+Faça da segurança um hábito e da pedalada verde um estilo de vida!
+
+TIMI, [2026.12.21 16:08]
+————————————————————
+————————————————————————
+
+TIMI, [2026.12.21 16:08]
+Agora, pedimos a todos os parceiros que publiquem o vídeo + o texto acima nas redes sociais (Facebook, Instagram, YouTube, TikTok, X/Twitter). Depois de concluírem, partilhem uma captura de ecrã no grupo.
+
+TIMI, [2026.12.21 16:09]
+Porque é que pedi várias vezes a todos que publicassem nas redes sociais? Porque precisamos que mais pessoas vejam a TIMI e conheçam as bicicletas partilhadas TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c0adeac8595ea4ec73cf635b34fc585b2e704105b636b286642af2980efe5601.png)
+[Contexto 2](../../assets/originals/2ec336fe073bb3a9b535558e30acf96b1537cf92f7cfa135c57ed1e89494f67a.png)
+[Contexto 3](../../assets/originals/7633d4d54adaf968b8260e8db1505184d997cdf13f51c87902bae2c0f2797aa5.png)
+[Contexto 4](../../assets/originals/3e4c2d1c6ac11c1d81466002ae02902ff8760fdb4ee613c47f55ae8380246071.png)
+[Contexto 5](../../assets/originals/2a0744bc1a376ced5cb2c18097ca66b3582a8c8a3f2cad1c708773f193fe5d02.png)
+[Contexto 6](../../assets/originals/4950e3acd92bfa44caee6155712829bf0b9f27d0e4c15385bead757eded6d550.png)
+[Contexto 7](../../assets/originals/7a13e405e08c5ae1bb489fdeac8a65b7c4c13987bc00626e01243df5198c7188.png)
+[Contexto 8](../../assets/originals/5d34571e9e1ae3ee6623789b6b323a5d1082c863ec22bb877760780e3775a619.png)
+
+## Bloco 284
+
+[Imagem de contexto](../../assets/originals/72ca5ab64e07e45047d9e92c3771e3b3b6f6036398cf910a78c8728fdb5fc7af.png)
+
+```text
+jhenifer, [2026.12.21 16:05]
+Sim
+
+Ingrid Barros, [2026.12.21 16:05]
+Sim
+
+Edgar, [2026.12.21 16:05]
+sim
+
+Fénix Infinity, [2026.12.21 16:05]
+sim
+
+Ana pimpão, [2026.12.21 16:05]
+sim
+
+manoel, [2026.12.21 16:05]
+Ok
+
+Mel07, [2026.12.21 16:05]
+sim
+
+Beatriz Vieira, [2026.12.21 16:05]
+Sim
+
+Pedro Valente, [2026.12.21 16:05]
+rwndimento superior
+
+Dayanne H Silva, [2026.12.21 16:05]
+Sim
+
+Tavares Lourenço, [2026.12.21 16:05]
+sim
+
+Yes, [2026.12.21 16:05]
+Sim
+
+MayaCesar, [2026.12.21 16:05]
+sim
+
+Aurea, [2026.12.21 16:05]
+Sim
+
+Rafaela Gonçalves, [2026.12.21 16:05]
+sim
+
+kawã, [2026.12.21 16:05]
+sim Os agentes recebem um rendimento maior
+
+Célia, [2026.12.21 16:05]
+sim
+
+marylene, [2026.12.21 16:05]
+sim
+
+Ediney007, [2026.12.21 16:05]
+sim
+
+fernando, [2026.12.21 16:05]
+125/145
+
+nuñez, [2026.12.21 16:05]
+sim
+
+Niine, [2026.12.21 16:05]
+sim
+
+Sirlei Aparecida Silva, [2026.12.21 16:05]
+sim
+
+Carla Ventura, [2026.12.21 16:05]
+Sim
+
+Rick, [2026.12.21 16:05]
+sim
+
+Santos, [2026.12.21 16:05]
+mais rendimentos o agente
+
+Dennis Adones, [2026.12.21 16:05]
+Sim
+
+Ray, [2026.12.21 16:05]
+diferença no percentual de retorno
+
+Fénix Infinity, [2026.12.21 16:05]
+O rendimento é diferente
+
+manoel, [2026.12.21 16:05]
+Sim
+
+Juvenil, [2026.12.21 16:05]
+claro
+
+Simoes1974, [2026.12.21 16:05]
+Os agentes recebem um rendimento maior
+
+Diana carla, [2026.12.21 16:05]
+sim
+
+Lucília, [2026.12.21 16:05]
+sy
+
+ismael, [2026.12.21 16:05]
+agente te rendimento maior
+
+Mara, [2026.12.21 16:05]
+Sim
+
+Gouveia, [2026.12.21 16:05]
+sim
+
+Jessé, [2026.12.21 16:05]
+sim
+
+Alexandra Salvador, [2026.12.21 16:05]
+sim
+
+Josi, [2026.12.21 16:05]
+simmsim
+
+Manoel, [2026.12.21 16:05]
+Não
+
+Iulian ghet, [2026.12.21 16:05]
+parceiros comum ganaha 20
+e agente 40
+bomus
+
+Hugo Costa, [2026.12.21 16:05]
+sim
+
+Alisya, [2026.12.21 16:05]
+Sim
+
+Patrícia, [2026.12.21 16:05]
+sim
+
+PROSPERA, [2026.12.21 16:05]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d34571e9e1ae3ee6623789b6b323a5d1082c863ec22bb877760780e3775a619.png)
+[Contexto 2](../../assets/originals/4720a5105d8a7f5e52d48d3f9143b50110f6091506071181f54db8e69bd370c3.png)
+[Contexto 3](../../assets/originals/f548ae78ffdfe362f8028ba0b05b61faf56fbb37d1eb3379f1edf3d8cae9e853.png)
+[Contexto 4](../../assets/originals/433ba4bfac18d6c71477eb8fe5fb06c86a69ae0420c56ed0035f6487f6468df3.png)
+[Contexto 5](../../assets/originals/c2b4892e7641cb8cd1358ca330fdb8647607614dc96404f321c20fa234bb3660.png)
+[Contexto 6](../../assets/originals/928675eb9d3b537603908a9a8a566f296cd6ee9d108c9b81c89bc1e9f51cca33.png)
+[Contexto 7](../../assets/originals/cfa9d0639360284775170a314041cec48f95e453606d9d6056aa950a6f08d7f4.png)
+[Contexto 8](../../assets/originals/72ca5ab64e07e45047d9e92c3771e3b3b6f6036398cf910a78c8728fdb5fc7af.png)
+
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/5d061085f92483aba1c7d7fb284e38c5f0a2cd1b2e4b80db513beb185da5338b.png)
+
+```text
+Simoes1974, [2026.12.21 16:00]
+[ Foto ]
+
+TIMI, [2026.12.21 16:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.21 16:01]
+Hoje gostaria de partilhar mais detalhadamente convosco o conteúdo da atividade da TIMI MALL e as condições de participação no pacote de boas-vindas para novos membros.
+
+TIMI, [2026.12.21 16:01]
+Acredito que ainda há alguns parceiros que não conhecem suficientemente a loja TIMI. Então, vamos primeiro ver as quatro características divulgadas pela loja.
+
+TIMI, [2026.12.21 16:01]
+Primeiro: operação simples
+Depois de comprar o produto, durante o ciclo definido para o produto, não é necessário realizar operações diárias nem introduzir qualquer código.
+
+TIMI, [2026.12.21 16:01]
+Segundo: taxa de levantamento
+A taxa de levantamento da loja TIMI é de 5%.
+
+TIMI, [2026.12.21 16:02]
+Terceiro: rendimento ao fim de semana
+Ao sábado e ao domingo, o rendimento também é calculado de acordo com as regras de rendimento do produto correspondente.
+
+TIMI, [2026.12.21 16:02]
+Quarto: mecanismo de comissão de convite
+Os membros registados através do seu link de convite geram uma comissão de convite de 10% por cada encomenda de compra de produto da loja que cumpra os requisitos.
+
+TIMI, [2026.12.21 16:02]
+Então, o que tem de especial o pacote de boas-vindas para novos membros no valor de 100 USDT?
+
+TIMI, [2026.12.21 16:03]
+Esta é uma atividade de compra limitada aberta apenas aos parceiros oficiais da TIMI; não é algo que qualquer pessoa possa comprar livremente só por ter fundos. Cada parceiro que reúna as condições só pode comprar uma vez.
+
+TIMI, [2026.12.21 16:03]
+Se já comprou anteriormente outros produtos da loja TIMI, mas ainda não comprou nenhum pacote de boas-vindas para novos membros, pode contactar o seu gestor; ele ajudar-vos-á a solicitar a qualificação de compra.
+
+TIMI, [2026.12.21 16:04]
+Se for líder de equipa e já tiver comprado o pacote de boas-vindas para novos membros, pode agora ajudar proativamente os membros da equipa a conhecer as regras da atividade, as condições de compra e a forma de cálculo do rendimento, ajudando todos a comprar este pacote de boas-vindas para novos membros.
+
+TIMI, [2026.12.21 16:04]
+Alguém sabe qual é a diferença entre parceiros comuns e agentes neste pacote de boas-vindas para novos membros?
+
+Santos, [2026.12.21 16:05]
+sim
+
+Marianne Leal, [2026.12.21 16:05]
+Os agentes recebem um rendimento maior
+
+Tavares, [2026.12.21 16:05]
+125/145 usdt
+
+michele, [2026.12.21 16:05]
+sim
+
+Dias, [2026.12.21 16:05]
+claro
+
+Andreia B., [2026.12.21 16:05]
+sim
+
+Marilda, [2026.12.21 16:05]
+45 usdt
+
+jhenifer, [2026.12.21 16:05]
+Sim
+
+Ingrid Barros, [2026.12.21 16:05]
+Sim
+
+Edgar, [2026.12.21 16:05]
+sim
+
+Fénix Infinity, [2026.12.21 16:05]
+sim
+
+Ana pimpão, [2026.12.21 16:05]
+sim
+
+manoel, [2026.12.21 16:05]
+Ok
+
+Mel07, [2026.12.21 16:05]
+sim
+
+Beatriz Vieira, [2026.12.21 16:05]
+Sim
+
+Pedro Valente, [2026.12.21 16:05]
+rwndimento superior
+
+Dayanne H Silva, [2026.12.21 16:05]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac775ecdda0a367c122e38e73e089786cb5a09f7c0b48c9fbf546011ba5b8866.png)
+[Contexto 2](../../assets/originals/13cdefa04fe743a084a47b219322e685cd9ab15ac83e1388ca76cf22bfbec2dc.png)
+[Contexto 3](../../assets/originals/7811eb08d998a4cb02fe29a5181ad2d6e58f2109c1ca448004cf0d44f07ada49.png)
+[Contexto 4](../../assets/originals/d8b38b069c4d2cc0c479c45074e639bc54dd54dd46cfb8bb2d35afe975a6b1a3.png)
+[Contexto 5](../../assets/originals/e56f09e73b8e5a2834451d99a9004b1f8ddaec514c9dbd73ee662bc91d80715d.png)
+[Contexto 6](../../assets/originals/1bedce4c96f7ab913eed88a9e6f975f15ff708c16a1de996d0ac097ad4c16f7d.png)
+[Contexto 7](../../assets/originals/4e6c14e4181a29156d3f38fdbb3201063a3347378e08cf0178f766ee4375fedb.png)
+[Contexto 8](../../assets/originals/5d061085f92483aba1c7d7fb284e38c5f0a2cd1b2e4b80db513beb185da5338b.png)
+
