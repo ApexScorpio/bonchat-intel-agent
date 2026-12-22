@@ -4769,3 +4769,223 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/596245e244026c4289b4b4dbc7a16f33061b38bf4f4279b081410c5260e5a91c.png)
 [Contexto 8](../../assets/originals/a2ca3948624146a22f36ec137099c74911106666765f5546831a7b34c163d3a3.png)
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/81f3c96a440444bb9befb8161a7ee8d2011e2f5bee70eac3c27adabd08370622.png)
+
+```text
+Ludovino, [2026.12.21 18:56]
+Salário de Agente Recebido
+
+Ludovino, [2026.12.21 18:56]
+[ Foto ]
+
+Marisa, [2026.12.21 18:56]
+ola
+
+kadu, [2026.12.21 18:58]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.21 18:58]
+🚀🚀🚀 Atenção, parceiros: falta 1 hora para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+Diana Pereira, [2026.12.21 19:06]
+N encontro o código da noite!
+Já saiu?
+
+Isabel FN😍, [2026.12.21 19:06]
+Presente 🎁
+
+dania maia, [2026.12.21 19:07]
+Tamei ainda estou esperando codigo agora das 19
+
+rodrigues, [2026.12.21 19:07]
+Eu e minha primeira vez nem sei muito bem mas estou aguardar ansiosamente
+
+gela, [2026.12.21 19:07]
+[ Foto ]
+
+TIMI, [2026.12.21 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.21 19:08]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+dania maia, [2026.12.21 19:08]
+Todas as dúvidas sobre o jantar  pergunta te o  Theodore
+
+TIMI, [2026.12.21 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.21 19:08]
+👏👏 Ao juntar-se à TIMI há apenas dois meses, ele partilhou os seus ganhos por ter participado no desafio de equipa: conseguiu receber um iPhone 18 Pro Max no valor de 2400 euros, bem como uma recompensa de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os seus objetivos e melhorem ativamente as suas capacidades. A próxima pessoa a alcançar uma honra podes ser tu!
+
+dania maia, [2026.12.21 19:09]
+Alguém já sabe  do código das 19 sff
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2ca3948624146a22f36ec137099c74911106666765f5546831a7b34c163d3a3.png)
+[Contexto 2](../../assets/originals/7dde258b4f53f2a76fbd5070707e4dc56dada41424c2982bfdbcc33a31c0f684.png)
+[Contexto 3](../../assets/originals/4f04ad8d8ce805dd6ade0a76ad9ee5493c593666a2cca595645afecb01790542.png)
+[Contexto 4](../../assets/originals/2aeea04a7d68632a1b224a35ca3a25e710fee5dc9237cd1d2b3969210c532538.png)
+[Contexto 5](../../assets/originals/0114ca4a9bdd098b526887880ae375f0f17205ac38d79babbe08e88898a84155.png)
+[Contexto 6](../../assets/originals/7f95b7d97661fc58a67201fe4ed4f8681d517d7bdccbd33cc5345bedb3d76b1f.png)
+[Contexto 7](../../assets/originals/fd62679f5a94bfdffb08ed0937423d32b60ec46554972ffff1ec90296bdd65f2.png)
+[Contexto 8](../../assets/originals/81f3c96a440444bb9befb8161a7ee8d2011e2f5bee70eac3c27adabd08370622.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/88cd5a5edac801d3fac576b27dd65e7ee1af331ee1ba395f0923f0ac93e37294.png)
+
+```text
+So, [2026.12.21 18:29]
+[ Foto ]
+
+So, [2026.12.21 18:29]
+Olá a todos, sou a So. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI Mall — Administrador, [2026.12.21 18:31]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 30 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca o compraram antes.
+
+Eva Horta, [2026.12.21 18:46]
+[ Foto ]
+
+Dennis Adones, [2026.12.21 18:55]
+Boa tarde a todos!
+Sou o Dennis, tenho o equipamento T3.
+Recrutei um novo membro para minha equipe, ela garantiu o equipamento T3 também, Recebi 84USD por ela ter garantido, e mais 50USD por ter concluído meu primeiro membro em minha equipe!!!
+Obrigado Theodore 👏🏾
+
+Dennis Adones, [2026.12.21 18:55]
+[ Foto ]
+
+Ludovino, [2026.12.21 18:56]
+Salário de Agente Recebido
+
+Ludovino, [2026.12.21 18:56]
+[ Foto ]
+
+Marisa, [2026.12.21 18:56]
+ola
+
+kadu, [2026.12.21 18:58]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.21 18:58]
+🚀🚀🚀 Atenção, parceiros: falta 1 hora para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81f3c96a440444bb9befb8161a7ee8d2011e2f5bee70eac3c27adabd08370622.png)
+[Contexto 2](../../assets/originals/918f8ed1ab638eb79e7100dba4e78ab113b1a17ce3dfdb80341354471377137a.png)
+[Contexto 3](../../assets/originals/f76a4d8d7702a51713665ee8da6eb74a6b1e9aca07121dc795e6edf862e1118e.png)
+[Contexto 4](../../assets/originals/56774444ccf9011513cd5e8d7f6cc10b03dcf0efe258b0dd0ddf5a4e188fe6f8.png)
+[Contexto 5](../../assets/originals/f8a7d087aa99282feafbae36dd91f226b3c628e3c984d1b13c26d63c2c06180b.png)
+[Contexto 6](../../assets/originals/be82dfbc195d5e842608c0e59a0a95121247b1db5e8a132c3decc9d3972b28e5.png)
+[Contexto 7](../../assets/originals/fc92a694c4ffbeabce7d9ab6837d816d35e5ee13dd4cd72cc1ee20e13ea931ff.png)
+[Contexto 8](../../assets/originals/88cd5a5edac801d3fac576b27dd65e7ee1af331ee1ba395f0923f0ac93e37294.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/ac1d9a53bb7653981632eb8e87bb44b4d8a281c379c289b2626e307884771fd0.png)
+
+```text
+Olivia, [2026.12.21 18:14]
+[ Foto ]
+
+Olivia, [2026.12.21 18:15]
+Está tudo pronto.
+
+Fernando Sá, [2026.12.21 18:24]
+boa tarde
+
+So, [2026.12.21 18:27]
+[ Foto ]
+
+So, [2026.12.21 18:27]
+[ Foto ]
+
+So, [2026.12.21 18:27]
+Ajudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+So, [2026.12.21 18:29]
+[ Foto ]
+
+So, [2026.12.21 18:29]
+Olá a todos, sou a So. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI Mall — Administrador, [2026.12.21 18:31]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 30 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca o compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/88cd5a5edac801d3fac576b27dd65e7ee1af331ee1ba395f0923f0ac93e37294.png)
+[Contexto 2](../../assets/originals/3e6d5872ff34c955bc584f96f2e3c7e4e856cda48436c634e80e22594f3f10e3.png)
+[Contexto 3](../../assets/originals/6516c751653bdddcdd531b54b0f0303f94a9888eb9ae8316ce8bfa761e98cbef.png)
+[Contexto 4](../../assets/originals/4b3027f371ff828fc012db3d6162b85e49d1132d5494cf8b5f8f359d4ae1eceb.png)
+[Contexto 5](../../assets/originals/ad00f97c759448f1a72cf91c77c52da00a4e75d3ce85889a7a578bb25ceff165.png)
+[Contexto 6](../../assets/originals/1425d6ca100b96235d4846e0a0e386602aed573e5f2a68fc65c8723a32bfbded.png)
+[Contexto 7](../../assets/originals/480af5d0bffead0e0fdd9182d39c9cb491adff91b6348c71e83d49e788ae7de4.png)
+[Contexto 8](../../assets/originals/ac1d9a53bb7653981632eb8e87bb44b4d8a281c379c289b2626e307884771fd0.png)
+
