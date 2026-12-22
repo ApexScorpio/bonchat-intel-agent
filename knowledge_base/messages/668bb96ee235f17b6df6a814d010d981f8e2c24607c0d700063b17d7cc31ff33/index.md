@@ -14870,3 +14870,200 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/17eeec60f3a0abceee7860a4d0b1e162f68c240d5912620dd66efd5fa5fc149f.png)
 [Contexto 8](../../assets/originals/5442c926db7ec00d9da217041066742bb1246cc6e29100ce63901a5cfa6909b2.png)
 
+## Bloco 289
+
+[Imagem de contexto](../../assets/originals/9fc591b2a12680732be2af8f7637a7211d0e4e62a1dc9f535d127cf2858fe399.png)
+
+```text
+Edgar, [2026.12.21 15:53]
+[ Foto ]
+
+Edgar, [2026.12.21 15:53]
+obrigado James por teres ajudado a ter um almoço para apresentar a TIMI
+
+Sue, [2026.12.21 15:53]
+Boa tarde!
+
+nuñez, [2026.12.21 15:56]
+boa tarde
+
+Bruna, [2026.12.21 15:57]
+boa tarde
+
+Ana pimpão, [2026.12.21 15:57]
+Boa tarde
+
+Beatriz Vieira, [2026.12.21 15:58]
+Boa tarde
+
+Laura, [2026.12.21 15:58]
+boa tarde
+
+Dhyne, [2026.12.21 15:59]
+boa tarde
+
+Simoes1974, [2026.12.21 15:59]
+Boa tarde a todos!!!!
+
+Fénix Infinity, [2026.12.21 15:59]
+[ Foto ]
+
+oliveira, [2026.12.21 15:59]
+Boa tarde a todos
+
+Simoes1974, [2026.12.21 15:59]
+[ Foto ]
+
+Pandora, [2026.12.21 15:59]
+boa tarde a todos!
+
+Simoes1974, [2026.12.21 15:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5442c926db7ec00d9da217041066742bb1246cc6e29100ce63901a5cfa6909b2.png)
+[Contexto 2](../../assets/originals/de3cb71dbacccf351e67cada76c3d9c6cc3870991ba1237db4a999a9f66a02cb.png)
+[Contexto 3](../../assets/originals/24cc42c67f5767cc9d79cd565d6230f221f548b203a29bbec93158c9b34fc4ac.png)
+[Contexto 4](../../assets/originals/b0dc9216da5d98a325c94de2c277a533695402999cfb87a9027efd321a4aa33e.png)
+[Contexto 5](../../assets/originals/bbbf92909a1ab8dd1f307ab4de7d022bdc2fc33f486a73dfee81adfefa7d7cc2.png)
+[Contexto 6](../../assets/originals/32a6f81b8d53546f7cca56479f03f5c7c47425594e1ed9829b60cfd85da863f8.png)
+[Contexto 7](../../assets/originals/96d13c323e7405eff714df1e9eca403264423cf79f4e8c9a656ec42ea1b7d16c.png)
+[Contexto 8](../../assets/originals/9fc591b2a12680732be2af8f7637a7211d0e4e62a1dc9f535d127cf2858fe399.png)
+
+## Bloco 290
+
+[Imagem de contexto](../../assets/originals/9a360aa3409c5737c195b81036abe3411a62365aa2b303e2a83a6d16e8ba7c8a.png)
+
+```text
+sergio, [2026.12.21 15:50]
+Obrigado james vick por ter proporcionado um almoço para partilha com outros futuros membros da Timi 🙏🏽
+
+sergio, [2026.12.21 15:50]
+[ Foto ]
+
+auxpi08, [2026.12.21 15:51]
+[ Foto ]
+
+auxpi08, [2026.12.21 15:52]
+Olá a todos!
+Sou o Emerson 🎉 Hoje consegui recrutar 1 novo membro para a equipa TIMI 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite obtida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30+30+30=90 USDT
+
+Agradeço ao meu gestor Pedro Costa, e também a empresa TIMI
+
+frances, [2026.12.21 15:52]
+Olá
+
+arycm, [2026.12.21 15:52]
+Boaaaa 💫
+
+geraldo, [2026.12.21 15:53]
+Quero agradecer ao meu patrocinador carlos  Borges que tem me ajudado maravilhosamente e tem uma grande esperança na timi é um compheiro de Fe geraldo beserra de souza
+
+Frank, [2026.12.21 15:53]
+boa tarde
+
+Edgar, [2026.12.21 15:53]
+[ Foto ]
+
+Edgar, [2026.12.21 15:53]
+obrigado James por teres ajudado a ter um almoço para apresentar a TIMI
+
+Sue, [2026.12.21 15:53]
+Boa tarde!
+
+nuñez, [2026.12.21 15:56]
+boa tarde
+
+Bruna, [2026.12.21 15:57]
+boa tarde
+
+Ana pimpão, [2026.12.21 15:57]
+Boa tarde
+
+Beatriz Vieira, [2026.12.21 15:58]
+Boa tarde
+
+Laura, [2026.12.21 15:58]
+boa tarde
+
+Dhyne, [2026.12.21 15:59]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9fc591b2a12680732be2af8f7637a7211d0e4e62a1dc9f535d127cf2858fe399.png)
+[Contexto 2](../../assets/originals/68141cdf8346e151f544f56a3355e8b38a7a7d18c7fdb740783b56151c9dd708.png)
+[Contexto 3](../../assets/originals/30f32c38bfc2a3085e8c0c443d9363b564f40e5eb8b2c754b57adb2a5bbbffb9.png)
+[Contexto 4](../../assets/originals/6170695fbc67397f31f6e716947eb591f85032addcc938c2a8c90b2fa5671deb.png)
+[Contexto 5](../../assets/originals/30b0533a2e6c9e01ba4e014cb954514dcc3b103b8827fca1d7ad5725de6331da.png)
+[Contexto 6](../../assets/originals/b8042fd02f14d0009ae1d78f602aa464646c86cb4d750563f98da8462d021211.png)
+[Contexto 7](../../assets/originals/c6353993de8c727ad0ef1a1e4dbe4510e101c58a3b95c2c33036cc5796cdb489.png)
+[Contexto 8](../../assets/originals/9a360aa3409c5737c195b81036abe3411a62365aa2b303e2a83a6d16e8ba7c8a.png)
+
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/286e0fc10e73940003210a1562826bb2ca55bef0145a0dee3e7cd12b00a3acca.png)
+
+```text
+TIMI--NO.08, [2026.12.21 15:41]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 15:41]
+Bem-vindos todas as noites às 19h30 para explorarmos juntos mais conteúdos interessantes sobre a TIMI Na minha live podes aprender técnicas para aumentar os rendimentos e também ficar a par de todas as novidades da TIMI
+
+📌 Horário da live 21 de dezembro de 2026 (segunda-feira) 19h30 - 20h30
+
+Link da live https://www.youtube.com/live/vebNPWWjRbM?is=EybaxiFGAprhBQmW
+
+Link da página principal https://www.youtube.com/@timisharinginstrucoes
+
+Mateus, [2026.12.21 15:41]
+olá pessoal ontem recrutei com sucesso 2 novos parceiros com equipamentos T5 e T4 que me deu a oportunidade de ser promovida agente de Nível 1 e o meu rentimento de ontem e o premio de agente e elite SS foi de 1620 dolares, obrigada Timi e ao meu gestor Alexey por ainda ter me dado um bonus extra de 100 dolares ao parceiro Zenildo e Anabela que ontem deu uma ajuda indispensável na compra
+
+Sérgio, [2026.12.21 15:50]
+[ Foto ]
+
+Sérgio, [2026.12.21 15:50]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+sergio, [2026.12.21 15:50]
+Obrigado james vick por ter proporcionado um almoço para partilha com outros futuros membros da Timi 🙏🏽
+
+sergio, [2026.12.21 15:50]
+[ Foto ]
+
+auxpi08, [2026.12.21 15:51]
+[ Foto ]
+
+auxpi08, [2026.12.21 15:52]
+Olá a todos!
+Sou o Emerson 🎉 Hoje consegui recrutar 1 novo membro para a equipa TIMI 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite obtida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30+30+30=90 USDT
+
+Agradeço ao meu gestor Pedro Costa, e também a empresa TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9a360aa3409c5737c195b81036abe3411a62365aa2b303e2a83a6d16e8ba7c8a.png)
+[Contexto 2](../../assets/originals/d78a5277ccb1b9752b325c947c713d738d593a1997810f5246791348889ee7be.png)
+[Contexto 3](../../assets/originals/d05036c355db2d9aa37c1275cf438f137f934bc2bfec16c1057ab2bdf757dc91.png)
+[Contexto 4](../../assets/originals/04173ee966dccfeb14237666385143f4347785902c8f0c7bec7e74e99268aeaf.png)
+[Contexto 5](../../assets/originals/789b56d4a9536614412f97668b20b0341285ec803755de1ffb0568bf1b0b72a8.png)
+[Contexto 6](../../assets/originals/57f9cc4d832c80b429ebf43ef96c26b3ee69954294f55126582005104f7aa1eb.png)
+[Contexto 7](../../assets/originals/6d90618ad3aa76c73865b9dc196523006997cfa9acf4b3ee8c90e3a16bcda535.png)
+[Contexto 8](../../assets/originals/286e0fc10e73940003210a1562826bb2ca55bef0145a0dee3e7cd12b00a3acca.png)
+
