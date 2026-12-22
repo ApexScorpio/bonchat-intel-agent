@@ -5691,3 +5691,166 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2d8d228674a58678e51559c717867e2c460da531ee947b0d2a0ad14df3be485c.png)
 [Contexto 8](../../assets/originals/cc983a2f58daa03e63f21b3107c17a0ec04cde398a4c93f08adefc01bbf592e8.png)
 
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/a75b67680bdb09395ba5cd198807729349728c3baaba991601350ef50253912e.png)
+
+```text
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Vídeo ]
+
+TIMI, [2026.12.21 15:30]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+gela, [2026.12.21 15:33]
+[ Foto ]
+
+gela, [2026.12.21 15:34]
+[ Foto ]
+
+gela, [2026.12.21 15:35]
+Olá a todos, sou a gela. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Olivia, [2026.12.21 15:36]
+[ Foto ]
+
+Dias, [2026.12.21 15:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc983a2f58daa03e63f21b3107c17a0ec04cde398a4c93f08adefc01bbf592e8.png)
+[Contexto 2](../../assets/originals/a50b74217e92009c39fdcbc234c90589f9a5c2707755a9011a7fb618cd8c2a55.png)
+[Contexto 3](../../assets/originals/0f3c91fc8df97f00d29514d230a7ff399b7a8d72dcd99c3d680cd559167e6623.png)
+[Contexto 4](../../assets/originals/c44e8244d2114dc9a7c5b490e0a90ad01b45c69c61d280d81da7608f5b379680.png)
+[Contexto 5](../../assets/originals/40c379862fb5526fa9274446b4a30088ecfe1649bb6b70eee1c60528d082784a.png)
+[Contexto 6](../../assets/originals/05915458fa4cfbc8b9f4c60a9171beee20f165e24efc2a2432e47693c19760a2.png)
+[Contexto 7](../../assets/originals/2c2771c9b0e732faa9cb3719cc6b1806938063595bb1fc042d57f9830ed8263e.png)
+[Contexto 8](../../assets/originals/a75b67680bdb09395ba5cd198807729349728c3baaba991601350ef50253912e.png)
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/a121a46e7f01104217cb2ed1db7a02c3e2f6582ec580c4a4bae6597fa9ee9c36.png)
+
+```text
+ana martins, [2026.12.21 15:26]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+ana martins, [2026.12.21 15:26]
+[ Vídeo ]
+
+ana martins, [2026.12.21 15:26]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+
+TIMI, [2026.12.21 15:30]
+[ Vídeo ]
+
+TIMI, [2026.12.21 15:30]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+gela, [2026.12.21 15:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a75b67680bdb09395ba5cd198807729349728c3baaba991601350ef50253912e.png)
+[Contexto 2](../../assets/originals/9f46e947f7aeebbbd734fe1ffec87b83cce7f0056055fc075682b6118a66f526.png)
+[Contexto 3](../../assets/originals/634abe1dffbbb64d562265f98f16f42b88424e7aba8246638270e874824b4113.png)
+[Contexto 4](../../assets/originals/95c12ace522ba56eb42bb36cef01eb8867f8d4aa98aa994920a110b4a88a3092.png)
+[Contexto 5](../../assets/originals/c13358b0f57f0b5708647e51b74eb64eb142506b955f3c3e5cc258a4b22ca4a0.png)
+[Contexto 6](../../assets/originals/87fa808114334affb8d0fe26d88c30e8255212b0413edeed757b966aba737baa.png)
+[Contexto 7](../../assets/originals/b19aecf483a8fa82b9739b65aea9ad5b03274de4c361de3e575d6c64aab68b52.png)
+[Contexto 8](../../assets/originals/a121a46e7f01104217cb2ed1db7a02c3e2f6582ec580c4a4bae6597fa9ee9c36.png)
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/fca093a9760e6a0847a6a93fbe770fa12625f91385251d34f627a420c5dadd30.png)
+
+```text
+Olivia, [2026.12.21 14:49]
+[ Foto ]
+
+Olivia, [2026.12.21 14:50]
+Os membros da equipa também já estão prontos para comprar às 20h00
+
+martim neves, [2026.12.21 15:08]
+Boa tarde
+
+PLK2, [2026.12.21 15:10]
+[ Foto ]
+
+PLK2, [2026.12.21 15:10]
+rendimentos do novo lojista
+
+Preciosa Correia, [2026.12.21 15:23]
+Ultimamente há bastantes membros que ficam muito tempo sem entrar e também não participam nas reuniões do grupo. Alguns membros novos nem sequer sabem como iniciar o código. Todos os agentes precisam de procurar ativamente saber a razão e fazer o acompanhamento em tempo útil. A empresa precisa de parceiros que participem ativamente e estejam dispostos a desenvolver-se em conjunto, e não apenas de investidores. Se realmente não tiverem tempo para participar no trabalho diário da TIMI, podem comunicar ativamente e tratar do processo de saída conforme as regras.
+
+Dentro de três dias, vou fazer uma verificação aleatória. Se até lá a equipa ainda tiver muitos membros inativos há muito tempo e que não respondem às mensagens, espero que todos os agentes expliquem seriamente a razão e assumam a correspondente responsabilidade de gestão. Todos devem dar importância a isto e pôr em prática ativamente!
+
+ana martins, [2026.12.21 15:26]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+ana martins, [2026.12.21 15:26]
+[ Vídeo ]
+
+ana martins, [2026.12.21 15:26]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+ana martins, [2026.12.21 15:26]
+[ Vídeo ]
+
+ana martins, [2026.12.21 15:26]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+TIMI, [2026.12.21 15:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31679f858b18b3c2a022b36cdd1aab4c26a5494a05401782f75eb4be47cea63f.png)
+[Contexto 2](../../assets/originals/9212815a45c4ee4982bbe406b6f442973a8529e49e36552241b01dfb6c819483.png)
+[Contexto 3](../../assets/originals/8501a6d57727a866c14be7a393b4ef0437374f5567f8638c7490a3c2ccadee2b.png)
+[Contexto 4](../../assets/originals/b3729ea5ca88797a2e588f434181b69033ea08924c06dbf074b40b4c0ed56c59.png)
+[Contexto 5](../../assets/originals/26612251ada727658c8bcf54c4ff7d9737fed4a837ebe1e8407ff893ec598909.png)
+[Contexto 6](../../assets/originals/291d7b5bf8c95cf9ed4787c5755f3426eb52fcf65252dd70dc269b50843fcce3.png)
+[Contexto 7](../../assets/originals/fae68da74f052c6b4fd52d18baa62614a60b81f677adbe10abdac4cb757d463b.png)
+[Contexto 8](../../assets/originals/fca093a9760e6a0847a6a93fbe770fa12625f91385251d34f627a420c5dadd30.png)
+
