@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T02:46:09.506406",
+  "at": "2026-12-22T02:46:17.331030",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-21",
@@ -141,7 +141,7 @@
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_partial",
   "native_message_copy_complete": false,
   "scans": [
     "f4a565641e675c1465b664c28c8bdead5ba9122dc33ebdb617951ea84e4eb809",
@@ -159,7 +159,7 @@
     "native_copy_seconds": 579.856,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 6151.516,
+    "elapsed_seconds": 6159.328,
     "native_batch_elapsed_seconds": 5203.757,
     "native_batch_views": 1691,
     "native_batch_messages": 3462
