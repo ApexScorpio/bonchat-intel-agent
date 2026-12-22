@@ -10652,3 +10652,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1ff2e32cce360dd7bf6f22e488f8ff3b02dae93803d7904a0d7726742c6b4171.png)
 [Contexto 8](../../assets/originals/41a4b05f6c3debafe83e85a43e71d595470e2ef04fbc121b47b8d48e977e2816.png)
 
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/8d58a464454d87647d2335e75300a913b410d01de179fdef7156ceef60219a6d.png)
+
+```text
+So, [2026.12.21 18:26]
+[ Foto ]
+
+So, [2026.12.21 18:26]
+[ Foto ]
+
+martins, [2026.12.21 18:26]
+boa tarde
+
+So, [2026.12.21 18:27]
+Ajudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+Fátima Pires, [2026.12.21 18:28]
+Se todos estiverem dispostos a partilhar as impressões verdadeiras acredito que mais residentes locais vão conhecer aos poucos a bicicleta partilhada
+
+lelê, [2026.12.21 18:28]
+boa tarde Pf alguém pode ne passar códico 13 pra colocar bicicleta pra andar sou nova aqui estou aprendendo ainda
+
+So, [2026.12.21 18:29]
+[ Foto ]
+
+João V, [2026.12.21 18:29]
+qual o código da tarde ?
+
+lelê, [2026.12.21 18:29]
+sou do Brasil
+
+So, [2026.12.21 18:29]
+Olá a todos, sou a So. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Anibel, [2026.12.21 18:29]
+Só às 19h é que é divulgado
+
+miss, [2026.12.21 18:30]
+Então também vou preparar-me para agir começo por convidar os amigos à minha volta para eles experimentarem pessoalmente a praticidade da bicicleta TIMI e espero também que este serviço entre na vida quotidiana de mais residentes brasileiros
+
+alexapeed, [2026.12.21 18:30]
+[ Arquivo : IMG-20261221-WA0027.jpg ]
+
+alexapeed, [2026.12.21 18:30]
+vamos ....que vamos!!!
+
+João V, [2026.12.21 18:30]
+muito obrigado
+
+beto, [2026.12.21 18:35]
+[ Arquivo : null 10.pdf ]
+
+beto, [2026.12.21 18:35]
+[ Arquivo : null 9.pdf ]
+
+Lili, [2026.12.21 18:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/41a4b05f6c3debafe83e85a43e71d595470e2ef04fbc121b47b8d48e977e2816.png)
+[Contexto 2](../../assets/originals/06241f864a90e695073fc5ca6345d45b09e975a5d520492d3cd2223e8f36a90f.png)
+[Contexto 3](../../assets/originals/be5acf13eeba821932e115b8dc632ea521a1cfdaf77ee66c222d71ef95ab636d.png)
+[Contexto 4](../../assets/originals/b2dd89ae487e1a825d2985ac26db9132a4c84239fd0907f7d4559fdc541eff80.png)
+[Contexto 5](../../assets/originals/83a09ea78ce9afb07ea1ae214139fb861f1066562647612a09cae5615441357b.png)
+[Contexto 6](../../assets/originals/5d70d57982661a2a877fc27a38ab5b5ca86dab9c44e8b9f5e85ce0a602861c20.png)
+[Contexto 7](../../assets/originals/85c8e5e01c8ef15a8a7e1c8ff53626ccc09892ee74921eff46b68529926ffa2d.png)
+[Contexto 8](../../assets/originals/8d58a464454d87647d2335e75300a913b410d01de179fdef7156ceef60219a6d.png)
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/140cd4517cd058a2bc637f99646a99e700a53dbdba12d6bddd1425f46f1e423a.png)
+
+```text
+TIMI, [2026.12.21 18:26]
+[ Foto ]
+
+Edgar, [2026.12.21 18:26]
+[ Foto ]
+
+TIMI, [2026.12.21 18:26]
+[ Vídeo ]
+
+TIMI, [2026.12.21 18:26]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+So, [2026.12.21 18:26]
+[ Foto ]
+
+So, [2026.12.21 18:26]
+[ Foto ]
+
+martins, [2026.12.21 18:26]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2be0c0b969172c8c157facbccc309a3bfc3ceee987d0aaefd19392ff53f1b2d1.png)
+[Contexto 2](../../assets/originals/a961c7eab66c1590a4bcacbe31d45015ae09e8f49d1105eab4ff752cf1337473.png)
+[Contexto 3](../../assets/originals/50b15c8a3203de085da64ceb9e03ae60f555cd5b729f3c896b5afb141d8cddfd.png)
+[Contexto 4](../../assets/originals/84d8a9361089ca38483fed6ca9bd5d974797aa8f67b4be6ab39575689d93bc99.png)
+[Contexto 5](../../assets/originals/6ef77c69d9e757561dd4110ecf138025e6acd4e3b28489f735d8751ccdb876c3.png)
+[Contexto 6](../../assets/originals/d862744d18de3304d6eaf365a0b011f29a73f9637b7859cb25e538494bc9dfea.png)
+[Contexto 7](../../assets/originals/7fa2b407e144906383ec1a79fd0d3ffb2c9afc51bbf83300602497d275f5bf0f.png)
+[Contexto 8](../../assets/originals/140cd4517cd058a2bc637f99646a99e700a53dbdba12d6bddd1425f46f1e423a.png)
+
+## Bloco 201
+
+[Imagem de contexto](../../assets/originals/c46f2c8bd07a213f2f8eca1bc67c64f1cabe3350f9908f217d70b2ec04036324.png)
+
+```text
+TIMI, [2026.12.21 18:26]
+[ Foto ]
+
+TIMI, [2026.12.21 18:26]
+[ Foto ]
+
+TIMI, [2026.12.21 18:26]
+[ Foto ]
+
+TIMI, [2026.12.21 18:26]
+[ Foto ]
+
+Edgar, [2026.12.21 18:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/591bf2f463ccb0a8e337aeabfeea169a44761ea163f7c305d9ed2bf2e9406503.png)
+[Contexto 2](../../assets/originals/b9ba641a91cdd3ff30bad0ae08ebc4e1a0cb27ecf58db7b887d07633c7efe4cd.png)
+[Contexto 3](../../assets/originals/d6cb4aa8e3e9268f6fa87f9c2c7eb738c4e7286f9d9823bab18cb45369f19577.png)
+[Contexto 4](../../assets/originals/7452de0a75e2c758a53496f61a6769dcd8bdb14d34de7ac0909bea743156f182.png)
+[Contexto 5](../../assets/originals/e19443197e1c5fcd45d10ee347155eaabb2c5236ba004c2ccf6766d71989e20e.png)
+[Contexto 6](../../assets/originals/f43541bbf2caed8eeb34cd4c33a39cb50c4badfe7b1c0ef044bd2e07cf9aee86.png)
+[Contexto 7](../../assets/originals/ee7d817a636de101f24106af9c970607b6444f96bf8d9339744b4269c4f2256a.png)
+[Contexto 8](../../assets/originals/c46f2c8bd07a213f2f8eca1bc67c64f1cabe3350f9908f217d70b2ec04036324.png)
+
