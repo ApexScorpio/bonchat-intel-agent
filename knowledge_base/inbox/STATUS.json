@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T03:22:39.476494",
+  "at": "2026-12-22T03:28:17.522328",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-21",
@@ -162,35 +162,32 @@
       "complete": false,
       "reason": "erro RuntimeError",
       "error_code": "NATIVE_SEEK_NO_PROGRESS",
-      "scan_key": "e7cd27243bba38161abfede123089efb7feefe22a4c533ae2a0ff7747ca7bafb",
+      "scan_key": "91a837bc4b67f33bedebea0ca02a96de1c887a58028d6d467c3b73323dc57a5f",
       "frames": 0
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "f4a565641e675c1465b664c28c8bdead5ba9122dc33ebdb617951ea84e4eb809",
     "56511decdca2855992c65ba2dfe092cd7b2fb2465e1d05bfaec05a34bf997b68",
     "7ee5e455a4e1abbeb4dfce116b5feb7de0adec7db13fc9e56d49c267aa2090d0",
+    "ba08c770216bb6cfee721597a7bb4882c423b5a0eeb318260a7bdedf49be43dc",
     "141f8824481f493e628a44740d39173050e4a141c5109ceec8d1eab2cb0585cc",
     "d77c8233d2f9572ca239a7db552e45122d385da87cbb46ac131f22629fdeec9b",
+    "9d1dc93fd81be23dcb0213766503a6acd39803c13e0d791816bb6d5100e6acd4",
     "f94a7a29d3f97972a5794275303545d58643121f88b91f63f3d02e695878d715",
-    "2287b650265faeb43c7f326afd44b9b2b6cf763d71f5c305050e8ef544ac7ec0",
-    "ba08c770216bb6cfee721597a7bb4882c423b5a0eeb318260a7bdedf49be43dc",
-    "9d1dc93fd81be23dcb0213766503a6acd39803c13e0d791816bb6d5100e6acd4"
+    "2287b650265faeb43c7f326afd44b9b2b6cf763d71f5c305050e8ef544ac7ec0"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 50,
-    "native_copy_seconds": 126.091,
+    "native_copy_calls": 0,
+    "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 1874.218,
-    "native_batch_elapsed_seconds": 1167.927,
-    "native_batch_views": 386,
-    "native_batch_messages": 583
+    "elapsed_seconds": 30.281
   },
   "purpose": null,
   "scope_id": null,
@@ -2334,7 +2331,12 @@
       "channel": "TIMI--NO.08",
       "frames": 0,
       "captured_at": "2026-12-22T03:17:41.907598"
+    },
+    {
+      "scan_key": "91a837bc4b67f33bedebea0ca02a96de1c887a58028d6d467c3b73323dc57a5f",
+      "channel": "TIMI--NO.08",
+      "frames": 0,
+      "captured_at": "2026-12-22T03:27:50.112742"
     }
-  ],
-  "latest_native_commit": "fe9836f07fa3828e429a6ed4564c2d276e7a67d1"
+  ]
 }
