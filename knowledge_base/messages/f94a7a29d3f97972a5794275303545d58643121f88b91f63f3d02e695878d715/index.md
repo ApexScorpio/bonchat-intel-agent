@@ -5385,3 +5385,165 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7e8039fed8bbec39784923224f3ad7c81c662b3f2ab37552be81165cefcfa4ce.png)
 [Contexto 8](../../assets/originals/c9f39f5621925203678dcaaf658ce21ca7e0be683308e57623620ddfc86aa6e4.png)
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/3b04bfa6d6827e979b12af2a6383a44650cf364f295d740a8ddfca3a1e656672.png)
+
+```text
+Malha, [2026.12.21 19:51]
+[ Foto ]
+
+Susana leal Assistente, [2026.12.21 19:51]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.21 19:51]
+[ Foto ]
+
+Esteves, [2026.12.21 19:51]
+🎉🥳❤️❤️
+
+Frank, [2026.12.21 19:51]
+[ Foto ]
+
+MariaMendes, [2026.12.21 19:51]
+[ Foto ]
+
+Adolfo, [2026.12.21 19:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b5bce04742ade419b641a6a1cdc8fab1993bcf8c7546cc29f7278e704f44c3ef.png)
+[Contexto 2](../../assets/originals/bdf6d7d0c6903bfc3433a45e285ec6af99583497664950d9254daf8cc2e9d64e.png)
+[Contexto 3](../../assets/originals/1ce8da593e37c0826203429fe66cf140014559cdd1dca49f89209aba5ae1e72d.png)
+[Contexto 4](../../assets/originals/9b7ba75e6fed4a29e77234d9ff43b82d6ca9046e4b51af93cbcab76ed014eeb1.png)
+[Contexto 5](../../assets/originals/ced5699d8f8e62a3625ec44d77a9b1b8f4d856a76e59766ee41abb5e6d1af6ac.png)
+[Contexto 6](../../assets/originals/4afad406c8dbe0f3c54b9e0255ad7a98a8d90167221e8ef7d3ad295caeac36d8.png)
+[Contexto 7](../../assets/originals/90413dc6786f12ef9c211a766f3c59580ab869acf7517c48f086247145f8eb3c.png)
+[Contexto 8](../../assets/originals/3b04bfa6d6827e979b12af2a6383a44650cf364f295d740a8ddfca3a1e656672.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/d3baae776d9336fa5ff76f9faa9abf1db40c733623e2866ec3233829fd3fbde2.png)
+
+```text
+Sr Sousa, [2026.12.21 19:48]
+Daqui nada a nossa reunião vai começar
+
+Sr Sousa, [2026.12.21 19:48]
+[ Foto ]
+
+ekira, [2026.12.21 19:49]
+Presente
+
+Sónia Santos, [2026.12.21 19:49]
+boa noite
+
+Sonia, [2026.12.21 19:49]
+boa noite
+
+Morais.H, [2026.12.21 19:50]
+reuniao hoje lembrem as vossas equipas de agntes
+
+Mónica Pinheiro, [2026.12.21 19:50]
+boa noite
+
+Ribeiro, [2026.12.21 19:50]
+boa noite
+
+Jose, [2026.12.21 19:50]
+[ Foto ]
+
+Malha, [2026.12.21 19:51]
+[ Foto ]
+
+Susana leal Assistente, [2026.12.21 19:51]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.21 19:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b04bfa6d6827e979b12af2a6383a44650cf364f295d740a8ddfca3a1e656672.png)
+[Contexto 2](../../assets/originals/1eb7a8d90031ecddbed88f8510bb22c9ab2f415bcfc3446dcca5a3f91390ec70.png)
+[Contexto 3](../../assets/originals/882b03446e29791eaf7eedceeae3413c65902c3a07c70a8f739768e296765d65.png)
+[Contexto 4](../../assets/originals/b252381414d56fb263c7f57edce7a70f1f08fe024c09c16806fb39cac7702d9a.png)
+[Contexto 5](../../assets/originals/d61da23bd0d9828134184122ef18c22bdc599edc32c9722d9ec771d772f12ed3.png)
+[Contexto 6](../../assets/originals/fa992259d2f929a2616d0f5ce3f529b66ba6aab12b097955cc6c499826d02153.png)
+[Contexto 7](../../assets/originals/63d2270659f6d8d81133113aff4fac029085548881d468de1c39e0f82c7d71dd.png)
+[Contexto 8](../../assets/originals/d3baae776d9336fa5ff76f9faa9abf1db40c733623e2866ec3233829fd3fbde2.png)
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/52704156d05fb17681e403b36184bc26d14331a18b2bcf433d3ce0e4543d9901.png)
+
+```text
+Silvia Marjineanu, [2026.12.21 19:45]
+[ Foto ]
+
+Marcio Souza, [2026.12.21 19:45]
+[ Foto ]
+
+Marcio Souza, [2026.12.21 19:45]
+salário recebido
+
+Mimi, [2026.12.21 19:45]
+salario recebido obrigatorio
+
+Andrei Marjineanu, [2026.12.21 19:45]
+[ Foto ]
+
+Thais Henrique, [2026.12.21 19:45]
+Boa noite a todos
+
+Rick, [2026.12.21 19:46]
+[ Foto ]
+
+Rick, [2026.12.21 19:46]
+salário recebido
+
+Rick, [2026.12.21 19:46]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.21 19:47]
+salario recebido,obrigado
+
+LeilaZ, [2026.12.21 19:47]
+[ Foto ]
+
+Paulo, [2026.12.21 19:48]
+Olá boa noite. presente
+
+Sr Sousa, [2026.12.21 19:48]
+Olá a todos família
+
+Marco Brandão, [2026.12.21 19:48]
+boa noit
+
+Diamantino, [2026.12.21 19:48]
+boa noite salario recebido obrigado sr theodore
+
+Sr Sousa, [2026.12.21 19:48]
+Daqui nada a nossa reunião vai começar
+
+Sr Sousa, [2026.12.21 19:48]
+[ Foto ]
+
+ekira, [2026.12.21 19:49]
+Presente
+
+Sónia Santos, [2026.12.21 19:49]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d3baae776d9336fa5ff76f9faa9abf1db40c733623e2866ec3233829fd3fbde2.png)
+[Contexto 2](../../assets/originals/cf50c08ac3c2ec0ef9ba0a229fa1adf2a0fdd49101086a29f2318d1da6cb5e08.png)
+[Contexto 3](../../assets/originals/daae38b679e1baec1b2bd154cb266064811ada8cd7f7462dd7cb547f22173c00.png)
+[Contexto 4](../../assets/originals/35fb6360cc96461ff450f79fb9cd5a2715f73863677930fa6c197aefc45ee5e1.png)
+[Contexto 5](../../assets/originals/e0d38be34667d08ad1ef1a0d9cb1be570ad03b3690474673f70f584ae7daf3c5.png)
+[Contexto 6](../../assets/originals/218600cd2e08a16e3d21fa43b3a00a75d6c0f161f4c1dd65c7c389c4a118e42b.png)
+[Contexto 7](../../assets/originals/0ffbf73a14f8a8fff7680ce66841c53a10b5023d7985033a3acc631e580c3324.png)
+[Contexto 8](../../assets/originals/52704156d05fb17681e403b36184bc26d14331a18b2bcf433d3ce0e4543d9901.png)
+
