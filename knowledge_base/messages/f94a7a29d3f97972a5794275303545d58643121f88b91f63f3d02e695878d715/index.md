@@ -185,3 +185,208 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0d1af080375d1c8a33fe22b1720af18e6734ab3a90afb562fb2c42139b01f5f5.png)
 [Contexto 8](../../assets/originals/8c53499d3d129d07b81c898a8759829ae7108e81e225b0ef59dde3ad43b4dde6.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/f31959d003b3048dc219c6540a83bb51f663e39655b4def278416b880ae4deff.png)
+
+```text
+Carlos Brandão, [2026.12.21 22:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.21 22:16]
+[ Foto ]
+
+Maria Moitinho, [2026.12.21 22:16]
+Nao foi desta vez
+
+Geny, [2026.12.21 22:17]
+pra mim também não
+
+Fatima Vicente, [2026.12.21 22:22]
+[ Foto ]
+
+Fatima Vicente, [2026.12.21 22:22]
+Mais um recebimento com sucesso.
+Obrigada TIMI.
+Obrigada  Alexey
+
+gilliardsoares, [2026.12.21 22:27]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.21 22:54]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.21 22:55]
+Obrigado TIMI, Theodore, João dakosta e tia a minha equipa em particular
+
+Jessé, [2026.12.21 22:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c53499d3d129d07b81c898a8759829ae7108e81e225b0ef59dde3ad43b4dde6.png)
+[Contexto 2](../../assets/originals/cc6c450cb6527e816dfeecc66d5b53cb115df1896960a012edd6a10ba3fef25f.png)
+[Contexto 3](../../assets/originals/f8a18ff760a80bfcbef463a426a7b9f8a43506f926b7a5d347f947b5f83ac8be.png)
+[Contexto 4](../../assets/originals/2a967af7073d6c3b89fdb7bbc110ae1a324732cf4f0ddd02e2b4ce7f38a84399.png)
+[Contexto 5](../../assets/originals/23269be58adfcde2d02a74815697979788aebf809177fbad0b7e5e7c55f6cd27.png)
+[Contexto 6](../../assets/originals/e7ad7ff148225252c7d9134c4c48797770a33700d2e78e22b80acf696a0214da.png)
+[Contexto 7](../../assets/originals/655526975b60fa8f5f54f978cb0cd3a37f0329b3c0fd6a263e8deaa0e6883de5.png)
+[Contexto 8](../../assets/originals/f31959d003b3048dc219c6540a83bb51f663e39655b4def278416b880ae4deff.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/f450f003da928b6e858d1bdce220e869f91ad5d2d37ac24f3c801b0e65c8439a.png)
+
+```text
+Graziele, [2026.12.21 22:01]
+[ Foto ]
+
+Edgar Afonso, [2026.12.21 22:04]
+o meu número é 807
+
+godoi, [2026.12.21 22:12]
+O meu número 381
+
+Maria Moitinho, [2026.12.21 22:13]
+o meu 686
+
+Carlos Brandão, [2026.12.21 22:13]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+
+Carlos Brandão, [2026.12.21 22:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.21 22:16]
+[ Foto ]
+
+Maria Moitinho, [2026.12.21 22:16]
+Nao foi desta vez
+
+Geny, [2026.12.21 22:17]
+pra mim também não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f31959d003b3048dc219c6540a83bb51f663e39655b4def278416b880ae4deff.png)
+[Contexto 2](../../assets/originals/11d819848f3493407713ff887c07fd6ca98b223c389a885622f77ee411896506.png)
+[Contexto 3](../../assets/originals/63fc2d265c55b361caf0e671245c62ba7850c897361a77d18bf12bd7cb67097a.png)
+[Contexto 4](../../assets/originals/6fa099a07a26448691e9c6b2a88da4e50d35c74b447a0e9c560b4b55f063481d.png)
+[Contexto 5](../../assets/originals/f7e29f648680f4adb7ba4f7a0eb23b9891fd4c18efa648f327e67471b654aed8.png)
+[Contexto 6](../../assets/originals/25c9b4e9d90184c70e2fced612afcc48ae9bebe7557ffb48e615f3ca93c44467.png)
+[Contexto 7](../../assets/originals/94538b2194f897372e5bfd455b9edb1b468bde01ce193124c7b0ef18ee963664.png)
+[Contexto 8](../../assets/originals/f450f003da928b6e858d1bdce220e869f91ad5d2d37ac24f3c801b0e65c8439a.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/ccc150b585dbc8be90d8bc7fd9709d7ad6f7128ddc9be6261019372bd2e77299.png)
+
+```text
+Iris, [2026.12.21 21:06]
+[ Foto ]
+
+Marques, [2026.12.21 21:08]
+Sou o 676, ganhei um vale de 50 usdt
+
+PMoraes, [2026.12.21 21:08]
+😎 quem sabe levo um também na próxima
+
+Yolanda, [2026.12.21 21:11]
+vou orar para você atingir o seu objetivo 💪
+
+PMoraes, [2026.12.21 21:11]
+Eu recebo!!! 😍
+
+Yolanda, [2026.12.21 21:12]
+Amém 🙌
+
+Neto, [2026.12.21 21:13]
+boa noite
+
+Carlos Brandão, [2026.12.21 21:13]
+Parabéns pelo Iphone Liliana 💪💪
+
+Lucas Reis, [2026.12.21 21:13]
+Excelente dessa vez não ganhei sorteio
+
+Celsius, [2026.12.21 21:14]
+O meu número da sorte é 699 ganhei 50 ustd
+
+Mariana, [2026.12.21 21:17]
+o meu número da sorte é 914 e ganhei 100 USDT
+
+Valdemar Baptista, [2026.12.21 21:19]
+Olá 👋
+
+menezes, [2026.12.21 21:22]
+o meu 679 sera que ganhei alguma coisa
+
+Leninha, [2026.12.21 21:24]
+meu número da sorte é 11, ganhei 100 USDT
+
+Rodrigo, [2026.12.21 21:28]
+boa noite
+
+Luciane, [2026.12.21 21:41]
+Quais os números sorteados ??
+
+Luciane, [2026.12.21 21:42]
+O meu é 906
+
+Larissa, [2026.12.21 21:43]
+alguem tem lista dos números mas em boa qualidade ????
+
+Larissa, [2026.12.21 21:43]
+que imgem nao da p ver
+
+Raquel Raimundo, [2026.12.21 21:44]
+[ Foto ]
+
+Graziele, [2026.12.21 22:01]
+[ Foto ]
+
+Edgar Afonso, [2026.12.21 22:04]
+o meu número é 807
+
+godoi, [2026.12.21 22:12]
+O meu número 381
+
+Maria Moitinho, [2026.12.21 22:13]
+o meu 686
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4814476b5aad07a9b5c325cb61576a1c4fb5a1a30bcc4ca7f7d879be66cc1dd.png)
+[Contexto 2](../../assets/originals/b89b9bd81be573d0a085da7657526e9ca8875957a681227d684d3d869394fd30.png)
+[Contexto 3](../../assets/originals/d4fdaa1304ff984d352f35aba46421354575b30e6fee76c774afa06ff1a9ecb4.png)
+[Contexto 4](../../assets/originals/2439fe5c08edcdbdc93238ecf5168ce3ebcc141bf8bd4974bf69dfd286f2a5e0.png)
+[Contexto 5](../../assets/originals/5e25386ad782f244acec96603e1032a9419bd70600ef18461b6c5cce286199e5.png)
+[Contexto 6](../../assets/originals/f761dacf3b8ec801c371e061c02f4a69a41fb0e815cd9fa72f710567cced2c4e.png)
+[Contexto 7](../../assets/originals/955d5ffa244e57e58a376fb859ac93096dc14c5807b6a39559beee842c9fee8d.png)
+[Contexto 8](../../assets/originals/ccc150b585dbc8be90d8bc7fd9709d7ad6f7128ddc9be6261019372bd2e77299.png)
+
