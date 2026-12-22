@@ -2162,3 +2162,204 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/bf21c19a1d2715da8a2936df333c77ab3502de19f240613eb514f2cc88f352a5.png)
 [Contexto 9](../../assets/originals/bc44d691048ac06b039c0750eda2ec154d4e1e8e5f39a960c4a56a48225e29ad.png)
 
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/35637046f4df9573fdccc0f97ea745356ea095e78789e52a1aff019c67039fbb.png)
+
+```text
+Selma Paz, [2026.12.21 21:02]
+[ Foto ]
+
+Silva, [2026.12.21 21:02]
+Boa noite
+
+Tiago Mariano, [2026.12.21 21:02]
+tem que desenhar!!
+
+Vady, [2026.12.21 21:02]
+Boa noite
+
+Meire, [2026.12.21 21:02]
+difícil viu parece que não imagem esta escrito em grego..isso e muito chato
+
+Márcia Oliveira, [2026.12.21 21:02]
+Boa noite! Equipa James
+
+Sue, [2026.12.21 21:03]
+boa noite
+
+Edgar, [2026.12.21 21:03]
+e falta de respeito
+
+Iulian ghet, [2026.12.21 21:03]
+temos de falar com gestores implicar o IA  para nao deixar de enviar certas palavras
+
+Marquinhos95, [2026.12.21 21:03]
+É o que falo escreve em Alemão,talvez percebam
+
+Meire, [2026.12.21 21:03]
+[ Foto ]
+
+LP, [2026.12.21 21:03]
+Presente
+
+Edgar, [2026.12.21 21:03]
+[ Foto ]
+
+Edgar, [2026.12.21 21:04]
+estar em reunião e não paro de receber msg de boa noite fogo
+
+Meire, [2026.12.21 21:04]
+tinha era q tirar pontos pr ver se aprender e respeitem
+
+Eduardo, [2026.12.21 21:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc44d691048ac06b039c0750eda2ec154d4e1e8e5f39a960c4a56a48225e29ad.png)
+[Contexto 2](../../assets/originals/2a841521b6767f36dce82d00e7981f63b500405c2988d671da335e7dcfc3e829.png)
+[Contexto 3](../../assets/originals/353ff36cade6172beb54f0711edff8225ea128622bb41830292f0f978044b5bb.png)
+[Contexto 4](../../assets/originals/d806f62eb461c03fb6c9f9a1de8c65233a9a9388f383a69be17bb8065941bc88.png)
+[Contexto 5](../../assets/originals/e5bd7fdab3d6eb1c58f4ea15e43c0625e266f159a53a055ba6ae79f14cb83e79.png)
+[Contexto 6](../../assets/originals/27967448dce1386bfbc19e08327437fcf34606f355e59f9cadae792cec62f3e2.png)
+[Contexto 7](../../assets/originals/f465f385a1026ed26065541852ea537486ba2cb86e98a5f7e372176e1d1ef20f.png)
+[Contexto 8](../../assets/originals/35637046f4df9573fdccc0f97ea745356ea095e78789e52a1aff019c67039fbb.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/8ea08ad046e41e3fc365ec27768171b24f35373831600564a8013e763326f144.png)
+
+```text
+Meire, [2026.12.21 21:01]
+[ Foto ]
+
+Eloisa, [2026.12.21 21:01]
+Boa noite
+
+lisboa, [2026.12.21 21:01]
+presente
+
+Niacol, [2026.12.21 21:01]
+Presente
+
+JaimeP, [2026.12.21 21:01]
+boa reunião
+
+val, [2026.12.21 21:01]
+boa noite
+
+ira, [2026.12.21 21:01]
+[ Foto ]
+
+Niacol, [2026.12.21 21:01]
+Boa noite a todos
+
+Edgar, [2026.12.21 21:01]
+não adiante ninguém respeita
+
+Gustavo, [2026.12.21 21:02]
+Boa noite
+
+cheila, [2026.12.21 21:02]
+Presente
+
+Aurea, [2026.12.21 21:02]
+Boa noite
+
+maria quintinhas, [2026.12.21 21:02]
+reunião  no 068 a gora memo
+
+Antonio Jimenez, [2026.12.21 21:02]
+para
+
+cheila, [2026.12.21 21:02]
+Boa noite
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.21 21:02]
+boa noite
+
+Nuno, [2026.12.21 21:02]
+boa noite
+
+Gabriele, [2026.12.21 21:02]
+👏👏👏
+
+Macajo, [2026.12.21 21:02]
+Boas
+
+Marquinhos95, [2026.12.21 21:02]
+Português é difícil de perceber
+
+Gabriela, [2026.12.21 21:02]
+boa noite
+
+Selma Paz, [2026.12.21 21:02]
+[ Foto ]
+
+Silva, [2026.12.21 21:02]
+Boa noite
+
+Tiago Mariano, [2026.12.21 21:02]
+tem que desenhar!!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e91a3ed173fd1dadcaa8117d3e490e3dfd7c8ff289f1f49e3075e0ccadc7bec.png)
+[Contexto 2](../../assets/originals/468c5b2c3ef7079c22a43834278641db5143ca243e81e16bbd349b2601f87beb.png)
+[Contexto 3](../../assets/originals/12e640b6508412ade6ff0004a2d29999928da72adfd43f442ed6ddeeac829479.png)
+[Contexto 4](../../assets/originals/f80b916927f5f707fcd10d9a0303fad20524010037beb3823a6300d266ce05fa.png)
+[Contexto 5](../../assets/originals/901395ba687090b16c2242705097263e9b02f2fbdfc3bd01751384496dbe92fc.png)
+[Contexto 6](../../assets/originals/b4702a03293c508f162824513a045c6e2961de00bab52faa3552142c0c5a1299.png)
+[Contexto 7](../../assets/originals/ef6a764c1c6b2027e3cc89a0310ad9e779097bd457c4130fbcdf63bea67247bc.png)
+[Contexto 8](../../assets/originals/8ea08ad046e41e3fc365ec27768171b24f35373831600564a8013e763326f144.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/0b4e82c619e4684e0ba40421845512e9f5a79880e033dbf58f1f0803fb709606.png)
+
+```text
+Eloisa, [2026.12.21 21:00]
+Boa noite
+
+Richar, [2026.12.21 21:00]
+[ Foto ]
+
+Edgar, [2026.12.21 21:01]
+PF parem com as MSG de bjs noite enchem o chat só com isto já se torna cansativo
+
+Eduardo, [2026.12.21 21:01]
+[ Foto ]
+
+Meire, [2026.12.21 21:01]
+[ Foto ]
+
+Eloisa, [2026.12.21 21:01]
+Boa noite
+
+lisboa, [2026.12.21 21:01]
+presente
+
+Niacol, [2026.12.21 21:01]
+Presente
+
+JaimeP, [2026.12.21 21:01]
+boa reunião
+
+val, [2026.12.21 21:01]
+boa noite
+
+ira, [2026.12.21 21:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ea08ad046e41e3fc365ec27768171b24f35373831600564a8013e763326f144.png)
+[Contexto 2](../../assets/originals/79e9590e7733f072eb9ee93b52642dade94f01b4d321a785b3e6346e43407992.png)
+[Contexto 3](../../assets/originals/b6f923139310d3d539f975d6776d7f8a97a4349cba9533c91eace62978cce4bd.png)
+[Contexto 4](../../assets/originals/d47646493db42349f24358e4cd2d9e8f57925b9dd34392edb482763a515c3904.png)
+[Contexto 5](../../assets/originals/fc8b0bcba43cd55e57e9e04ea7ddbf5e27d644711e0ae6543f4cb000a9377909.png)
+[Contexto 6](../../assets/originals/eafc0afc951191e6a9ae67db4153703a3bdbe98fbe543dbb247ad96d27ab3bcb.png)
+[Contexto 7](../../assets/originals/8271e974a402a2e55504efe49a4ed393839ff58659914162cc4e8902f989de1d.png)
+[Contexto 8](../../assets/originals/0b4e82c619e4684e0ba40421845512e9f5a79880e033dbf58f1f0803fb709606.png)
+
