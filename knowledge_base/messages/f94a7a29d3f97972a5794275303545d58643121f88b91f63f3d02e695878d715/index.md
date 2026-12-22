@@ -7039,3 +7039,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bd65e636b5a2bbb7df0d85dbf50b74a8b4eb3d234f17e7dc0ad4183c7b65ad31.png)
 [Contexto 8](../../assets/originals/f110ee61247e69201aca9ed9fb35c7ea9a3f75d8bd65da9403c14a146156f4a2.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/059e87179590de3ca3f84197d909b3c5021039e963bb772c768f8f4b3e101e27.png)
+
+```text
+António Gomes, [2026.12.21 09:17]
+[ Foto ]
+
+António Gomes, [2026.12.21 10:09]
+[ Foto ]
+
+sirlene, [2026.12.21 10:48]
+bom dia com alegria!que notícia boa 👏🏻👏🏻quero deixar aqui nessa manhã minha alegria e gratidão a meu líder Manoel ( Arlete) por ter me apresentado essa empresa tão maravilhosa que veio pra ser um divisor de águas na minha vida 🙏 e quero agradecer  imensamente ao meu gestor Alexey por estar me apoiando e incentivando a subir e crescer não só  na TIMI, mas na minha vida pessoal pois através de suas palavras , reuniões, tenho aprendido muito,  deixo aqui minha gratidão e apoio para que você Alexey seja escolhido o melhor gestor do ano 🏆🏅🗼
+
+TIMI, [2026.12.21 11:07]
+[ Arquivo : Lista do sorteio da sorte.png ]
+
+TIMI, [2026.12.21 11:07]
+🔥 🔥 🔥 Atenção, parceiros:🔥 🔥 🔥 
+
+A contagem dos números da sorte desta edição já terminou. Podem descarregar e guardar a lista para verificar se o vosso número está correto; se tiverem alguma dúvida, contactem atempadamente o vosso gestor.
+
+Hoje à noite, às 20h00, o sorteio será realizado logo após o fim da reunião do grupo de elite. Esperamos que todos os parceiros possam participar pontualmente na reunião. Vamos aguardar juntos para ver que parceiros vão ganhar os grandes prémios da sorte esta noite.
+
+Martins, [2026.12.21 11:28]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 11:33]
+🔥🔥🔥🔥🔥🔥
+
+Quaresma Vaz, [2026.12.21 11:57]
+Alexey responde no privado
+
+Wellington, [2026.12.21 12:22]
+[ Vídeo ]
+
+Wellington, [2026.12.21 12:23]
+Parabéns, Jessé, pela conquista da promoção a Agente Nível 1 da TIMI! Essa vitória é resultado da sua dedicação, iniciativa e vontade de crescer. Que este seja apenas o primeiro de muitos degraus alcançados. Continue firme, acreditando no seu potencial e buscando novos desafios. Sucesso nessa nova etapa! Vamos em frente!
+
+Jessé, [2026.12.21 12:55]
+obrigado meu querido!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f110ee61247e69201aca9ed9fb35c7ea9a3f75d8bd65da9403c14a146156f4a2.png)
+[Contexto 2](../../assets/originals/0e79b706966e6408d9dcc0decbd578bfae86c99f38ee511436b2faf4476c4169.png)
+[Contexto 3](../../assets/originals/83ceeaf01704a2f289a7f70052c547307f0db37bca562027810972100fedb863.png)
+[Contexto 4](../../assets/originals/c1637afbcefd0c590fa7dd28d17f22bae63b49b52638e737347a6570ad143120.png)
+[Contexto 5](../../assets/originals/cdcaf8dea50b1b7e9f8a9b99a63fe951a36d6e0bcd723e719c78e83215ff9c52.png)
+[Contexto 6](../../assets/originals/4e118c5025f480eba52cd94994aed1f964079cdef8b7979f5c76731cbd78f04e.png)
+[Contexto 7](../../assets/originals/93d13ef35abf6aae44bc6186cd9cd6b09f2b9045d7ce7467416f7585fede3ff2.png)
+[Contexto 8](../../assets/originals/059e87179590de3ca3f84197d909b3c5021039e963bb772c768f8f4b3e101e27.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/90ee648bc69e6c81a505399c3d8c92436a42142a493a1b255e3323e07ffac14b.png)
+
+```text
+Markinho, [2026.12.21 00:47]
+[ Foto ]
+
+isac dantas, [2026.12.21 03:09]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 03:39]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 03:39]
+Estou muito feliz pela Meta Alcançada
+
+RICKI PIRI, [2026.12.21 05:08]
+[ Arquivo : VID-20261220-WA0265.mp4 ]
+
+RICKI PIRI, [2026.12.21 05:08]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+Gustavo Loureiro, [2026.12.21 07:30]
+[ Foto ]
+
+António Gomes, [2026.12.21 09:17]
+[ Foto ]
+
+António Gomes, [2026.12.21 10:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e89f49bfe98f57c9828d80130689ef918b6f8adda2dd807ac48cfcf70a1b4d6e.png)
+[Contexto 2](../../assets/originals/fa91a653be266e770bc1a74526c55a6b139c59093013e384b9c66167b074c18f.png)
+[Contexto 3](../../assets/originals/9a974e3ff337122dbabf674b7a5daeb7f3db87101ea5f804fa3bcb25796c3f4a.png)
+[Contexto 4](../../assets/originals/cd5bb364571f23bf1a8c8397468016606e2c3c68d6671d516573fce60294d1b5.png)
+[Contexto 5](../../assets/originals/5ded91160de0c2dfaef7625963e865b0ffa3b357c6a55234fa80c3b406ae4550.png)
+[Contexto 6](../../assets/originals/25a7c984a7517d39fabe885da43308f0ce8ea0c3147a926c4d6d690d983112e5.png)
+[Contexto 7](../../assets/originals/6865ecc8355cd8de6eea1d911fdfc39ebf32b0b88d4a452a5162f2cd71dbe014.png)
+[Contexto 8](../../assets/originals/4ac79a2bc1ad22cafc3271261f2ad4d5cc1b3921bd33e37329250ab082865e19.png)
+[Contexto 9](../../assets/originals/90ee648bc69e6c81a505399c3d8c92436a42142a493a1b255e3323e07ffac14b.png)
+
