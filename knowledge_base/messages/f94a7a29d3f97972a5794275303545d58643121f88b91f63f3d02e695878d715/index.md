@@ -4750,3 +4750,223 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/015561c1f3822ad026f62ba4c0859fe40a102941ce5c96bc9f19ddc96d129090.png)
 [Contexto 8](../../assets/originals/db6b8143e27fa13baf36d3beb50f2070f1e53bb533c72d9c2d2cae96daeb3c62.png)
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/0064fbd9940de367894289bd461f46ff9c8caf71fbc5c44c86b36ba759f98964.png)
+
+```text
+Pedro Soares, [2026.12.21 19:58]
+[ Foto ]
+
+Sacramento, [2026.12.21 19:58]
+Presente
+
+AntonioBarreto, [2026.12.21 19:58]
+Boa noite
+
+Marco, [2026.12.21 19:58]
+boa noite
+
+Sandro, [2026.12.21 19:58]
+Boa noite
+
+Fábio, [2026.12.21 19:58]
+presente
+
+solrac, [2026.12.21 19:58]
+Equipa Theodore
+
+lucy, [2026.12.21 19:58]
+Boa noite
+
+Danny, [2026.12.21 19:58]
+Boa noite
+
+António, [2026.12.21 19:58]
+🎅👍
+
+Sandoval.meo@gmail.com, [2026.12.21 19:58]
+boa noite
+
+Hugo Valério Assistente, [2026.12.21 19:58]
+[ Foto ]
+
+Jessica, [2026.12.21 19:58]
+Boa noite
+
+Paula, [2026.12.21 19:58]
+[ Foto ]
+
+Freitas, [2026.12.21 19:58]
+[ Foto ]
+
+OtaciliaSilva, [2026.12.21 19:58]
+Presente
+
+RM, [2026.12.21 19:58]
+James Vick
+
+Moura, [2026.12.21 19:58]
+Boa noite!!!
+
+Mónica Pinheiro, [2026.12.21 19:58]
+Boa noite a todos 😘
+
+Regina, [2026.12.21 19:58]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db6b8143e27fa13baf36d3beb50f2070f1e53bb533c72d9c2d2cae96daeb3c62.png)
+[Contexto 2](../../assets/originals/b6590a10389b2f10ed11dca143900a3f0c50eed441bb00b68c255942240b871f.png)
+[Contexto 3](../../assets/originals/07bf87f77dfb167ec2fa87a59215f4b9292794757e810c719ed4cf28f4ba49f0.png)
+[Contexto 4](../../assets/originals/c22f2a56fa479b379f520a2bed2d7882ee73bdd1a78bc3ae8db66bfcbf03fafe.png)
+[Contexto 5](../../assets/originals/43b03fdcdbb1add0200c09bb2eff0e64e341e26fbe61911f634a173663e462a6.png)
+[Contexto 6](../../assets/originals/69ca9f9902926d82f754635e2208e312d9b3af5e868800a592c0bcf20e25cab8.png)
+[Contexto 7](../../assets/originals/9356e905ab2ecb89d4324199cad40822bb7090a6b888ad6f1b7fb6d92c3ffce2.png)
+[Contexto 8](../../assets/originals/0064fbd9940de367894289bd461f46ff9c8caf71fbc5c44c86b36ba759f98964.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/d04da6dc9f71a8a1ce06e18aa445321c334f393ec4a9d482a8d762f1c7552f11.png)
+
+```text
+Pedro Tiago, [2026.12.21 19:57]
+[ Foto ]
+
+Andre, [2026.12.21 19:57]
+presente
+
+Jhonatan, [2026.12.21 19:57]
+theodore vamos !
+
+igor igor, [2026.12.21 19:57]
+Presente
+
+CelinaG, [2026.12.21 19:57]
+[ Foto ]
+
+MJSilva, [2026.12.21 19:57]
+[ Foto ]
+
+sirlene, [2026.12.21 19:57]
+minha primeira reunião nesse grupo 👏🏻👏🏻👏🏻🏆
+
+Paula, [2026.12.21 19:57]
+boa noite
+
+Matias, [2026.12.21 19:57]
+[ Arquivo : a9c737c2-93ef-4e58-9a5c-525df05563a3-1.JPG ]
+
+Fatima Vicente, [2026.12.21 19:57]
+Presente
+
+gelcripto, [2026.12.21 19:57]
+boa noite
+
+FabioPires, [2026.12.21 19:57]
+Boa noite a todos
+
+igor igor, [2026.12.21 19:57]
+Equipa Theodore
+
+Pedro Tiago, [2026.12.21 19:58]
+primeira reunião neste grupo 😉
+muito feliz
+
+Jvieira Assistente, [2026.12.21 19:58]
+[ Foto ]
+
+Pedro Soares, [2026.12.21 19:58]
+[ Foto ]
+
+Sacramento, [2026.12.21 19:58]
+Presente
+
+AntonioBarreto, [2026.12.21 19:58]
+Boa noite
+
+Marco, [2026.12.21 19:58]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8eb04f1b26eff65aff6b347cfa36b8086520e5c5e5e93aa8aeddb532bfeaf486.png)
+[Contexto 2](../../assets/originals/5fe27b1a3c581f1266d914ea68b9a63377ab12ea89a8271c8aa9191f6210c40b.png)
+[Contexto 3](../../assets/originals/242ab2b04f267034c3fb46b11c6a1c99cb21f219a84240822905294db3a75e96.png)
+[Contexto 4](../../assets/originals/4562b03de1a46db166aca9060d88b587d872a5275bdeb19f06b1b6bb2387ad31.png)
+[Contexto 5](../../assets/originals/fa50047ad9d7152bf22b311abd021e4edb3c3ab4b00b9240382c439020089ef8.png)
+[Contexto 6](../../assets/originals/0c492f50d2039ad75f612223a744142b3ec7e0dbc25b18dcf8b8c25882ad4bfb.png)
+[Contexto 7](../../assets/originals/8c081076eb6fa15aa3b9186f5296bde4413eb18310551161d6a45744a434852a.png)
+[Contexto 8](../../assets/originals/d04da6dc9f71a8a1ce06e18aa445321c334f393ec4a9d482a8d762f1c7552f11.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/0bd2db7c728176a0c04c1e575005d1f76ab7d0751cb300d0615897152197e4b8.png)
+
+```text
+Paula Duarte, [2026.12.21 19:56]
+Presente
+
+melo, [2026.12.21 19:56]
+vamosssss 💪💪
+
+Infante, [2026.12.21 19:57]
+[ Foto ]
+
+Helder, [2026.12.21 19:57]
+✌
+
+Horta, [2026.12.21 19:57]
+presente
+
+Jeferson, [2026.12.21 19:57]
+pra cima
+
+Neuza Alexandra, [2026.12.21 19:57]
+[ Foto ]
+
+Inês Duarte, [2026.12.21 19:57]
+Presente
+
+RRego, [2026.12.21 19:57]
+[ Foto ]
+
+Fabíola Mourão, [2026.12.21 19:57]
+Minha primeira reunião neste grupo, estou super feliz
+
+Inês Duarte, [2026.12.21 19:57]
+Equipa Theodore
+
+Mary B., [2026.12.21 19:57]
+Presente
+
+Edite, [2026.12.21 19:57]
+boa noite
+
+Pedro Tiago, [2026.12.21 19:57]
+[ Foto ]
+
+Andre, [2026.12.21 19:57]
+presente
+
+Jhonatan, [2026.12.21 19:57]
+theodore vamos !
+
+igor igor, [2026.12.21 19:57]
+Presente
+
+CelinaG, [2026.12.21 19:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d04da6dc9f71a8a1ce06e18aa445321c334f393ec4a9d482a8d762f1c7552f11.png)
+[Contexto 2](../../assets/originals/c9fc36c6e0045c33e76fc0679f900be3e9381c5fd2efb9736ba907f3c3997e5f.png)
+[Contexto 3](../../assets/originals/2c23e896eb098f6a6c233ce0975ca377994aa7dbad01a8172215923289fa2570.png)
+[Contexto 4](../../assets/originals/e172094db79a719d5416a28396a3d1e9c79da0beb2f21803a0ad212b6588a321.png)
+[Contexto 5](../../assets/originals/6c9a932e90c2d2a78848959579be67fe34a4100321e05a42e48b967f6f941082.png)
+[Contexto 6](../../assets/originals/3c081d89af67504405245b3e48b07b49367f91fff70f72b7d301840ecc111e0a.png)
+[Contexto 7](../../assets/originals/080adf71775a87a0b390e6c1cbc35fa214a25f52ee214cbe5b2a5cf8d25e4f48.png)
+[Contexto 8](../../assets/originals/0bd2db7c728176a0c04c1e575005d1f76ab7d0751cb300d0615897152197e4b8.png)
+
