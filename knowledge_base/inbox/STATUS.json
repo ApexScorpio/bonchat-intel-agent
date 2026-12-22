@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T00:22:22.404075",
+  "at": "2026-12-22T00:27:56.157637",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-21",
@@ -7,57 +7,66 @@
   "channels": {
     "Grupo de Recompensas por Objetivos 1": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "leitura nativa por lotes",
+      "read_complete": false,
+      "scan_key": "f4a565641e675c1465b664c28c8bdead5ba9122dc33ebdb617951ea84e4eb809",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "Grupo de reuniões": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 2.744,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 428.984
+    "elapsed_seconds": 21.156,
+    "native_batch_elapsed_seconds": 6.383,
+    "native_batch_views": 1,
+    "native_batch_messages": 2
   },
   "purpose": null,
   "scope_id": null,
@@ -2189,6 +2198,12 @@
       "channel": "TIMI--NO.08",
       "frames": 117,
       "captured_at": "2026-12-21T22:44:54.209250"
+    },
+    {
+      "scan_key": "f4a565641e675c1465b664c28c8bdead5ba9122dc33ebdb617951ea84e4eb809",
+      "channel": "Grupo de Recompensas por Objetivos 1",
+      "frames": 1,
+      "captured_at": "2026-12-22T00:27:44.495023"
     }
   ]
 }
