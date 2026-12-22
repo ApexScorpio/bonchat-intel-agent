@@ -18465,3 +18465,205 @@ sim
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/af2c794ee12b657d3433193e89c533913f53284adaf0a127346e56e7d93ca090.png)
 
+## Bloco 346
+
+[Imagem de contexto](../../assets/originals/7905c2bc0d7e47aa880460dd212b60b48eabecc46e53c15fd18a7b5b2f75cf0a.png)
+
+```text
+TIMI, [2026.12.21 13:03]
+Então, o que podemos fazer nos próximos 10 dias?
+
+TIMI, [2026.12.21 13:04]
+Comunique proativamente com o seu gestor para definir claramente os objetivos de desenvolvimento.
+
+TIMI, [2026.12.21 13:04]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:04]
+Organize ativamente reuniões presenciais para ajudar os membros da equipa a resolver problemas.
+
+TIMI, [2026.12.21 13:05]
+[ Foto ]
+
+TIMI, [2026.12.21 13:05]
+Forme cuidadosamente os novos membros e partilhe os seus conhecimentos e experiências.
+
+TIMI, [2026.12.21 13:05]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:06]
+Auxilie o gestor na promoção do mercado e melhore a capacidade de execução da equipa.
+Demonstre as suas capacidades e o seu valor com ações concretas e resultados.
+
+TIMI, [2026.12.21 13:06]
+Independentemente de ser agora parceiro comum, agente ou líder de equipa, todos têm a oportunidade de conquistar a qualificação para recomendação através do seu contributo real. A lista final de premiados fica sujeita ao resultado da avaliação oficial da empresa.
+
+TIMI, [2026.12.21 13:06]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:08]
+Tal como este parceiro, que em 2 meses na TIMI ganhou 7773 euros de rendimento, e o dinheiro chegou realmente ao seu bolso. Além disso, o seu rendimento futuro será certamente cada vez mais estável e cada vez maior.
+
+TIMI, [2026.12.21 13:08]
+Por isso, quero dizer a todos que ajudar o gestor a alcançar melhores resultados é também uma oportunidade de demonstrar as próprias capacidades e de conquistar honras pessoais!
+
+TIMI, [2026.12.21 13:08]
+Então, estás disposto a agir por ti próprio?
+Estás disposto a dar o teu contributo para que o gestor conquiste o Prémio Anual de Melhor Gestor de 400000 USDT?
+
+TIMI, [2026.12.21 13:09]
+Por fim, gostaria de perguntar a todos:
+Nos últimos 10 dias de 2026, o que preparam para fazer pela vossa equipa e pelo vosso gestor? Gostariam de ver o vosso nome na reunião de distinções de fim de ano?
+
+fabio ornelas, [2026.12.21 13:09]
+Sim
+
+Ana pimpão, [2026.12.21 13:09]
+sim
+
+tinoco, [2026.12.21 13:09]
+Sim
+
+Jose, [2026.12.21 13:09]
+Sim
+
+Jean Farias, [2026.12.21 13:09]
+com certeza
+
+Santos, [2026.12.21 13:09]
+Claro que sim
+
+I Guerra, [2026.12.21 13:09]
+sim
+
+Jadhy, [2026.12.21 13:09]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/af2c794ee12b657d3433193e89c533913f53284adaf0a127346e56e7d93ca090.png)
+[Contexto 2](../../assets/originals/ae2bfa100e5ba449e63ab1bec84deaba3ae970561f792f112b4f59ca16f6aa84.png)
+[Contexto 3](../../assets/originals/46a2e06e0df16b90e9ee89663f43c2752bc575a19d3c1ba1cbf43e6a40a91104.png)
+[Contexto 4](../../assets/originals/ded195873a8391f63f549b27ec4391ab85e4343ea5772cf5cba40b2d1676301b.png)
+[Contexto 5](../../assets/originals/8ec5173a2426ea0e08462392f9fbfa3c952f73af0045c708035540dcab181446.png)
+[Contexto 6](../../assets/originals/8c995c262cd790b3ac27f0b4959026be2be42116c33ddf81bcc9bb3315c432e9.png)
+[Contexto 7](../../assets/originals/7917eb110f86691befa58dcc7e9719862948e88000212858e9ea31b54b05f690.png)
+[Contexto 8](../../assets/originals/7905c2bc0d7e47aa880460dd212b60b48eabecc46e53c15fd18a7b5b2f75cf0a.png)
+
+## Bloco 347
+
+[Imagem de contexto](../../assets/originals/01a63f6a19d6412895ee96c67e5c0edcc280538b11719caae00c2966eeb26b40.png)
+
+```text
+Marta, [2026.12.21 12:59]
+que bom
+
+Jessica, [2026.12.21 13:00]
+[ Foto ]
+
+TIMI, [2026.12.21 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+TIMI, [2026.12.21 13:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+Lucas, [2026.12.21 13:00]
+boa tarde
+
+TIMI, [2026.12.21 13:01]
+Faltam cerca de 10 dias para a chegada de 2027. Acredito que todos ainda se lembram de que, na noite de 16 de dezembro, às 20h00, o diretor-geral Jonathan nos trouxe uma boa notícia na reunião — a avaliação das recompensas de fim de ano da TIMI de 2026!
+
+TIMI, [2026.12.21 13:01]
+Plano de recompensas de fim de ano de 2026:
+
+Prémio Anual de Melhor Gestor: 400 000 USDT (número de vagas a definir)
+
+Prémio Anual de Melhor Proatividade: 20 000 USDT (3 pessoas)
+
+Prémio Anual de Melhor Equipa: 8 000 USDT (5 pessoas)
+
+Prémio Anual de Melhor Agente: 2 000 USDT (20 pessoas)
+
+Prémio Anual de Melhor Líder do MALL: 1 000 USDT (30 pessoas)
+
+TIMI, [2026.12.21 13:02]
+Perante recompensas tão generosas, acredito que muitos parceiros desejam que o seu nome apareça na lista de distinções de fim de ano.
+
+TIMI, [2026.12.21 13:02]
+Então, como devemos aproveitar esta oportunidade? 🤔
+
+TIMI, [2026.12.21 13:02]
+Em primeiro lugar, todos devem compreender que o desenvolvimento do gestor não pode ser separado do apoio de cada membro da equipa, e o crescimento dos membros da equipa também não pode ser separado da orientação e da ajuda do gestor.
+
+TIMI, [2026.12.21 13:03]
+Se deseja obter uma oportunidade de recomendação para as recompensas de fim de ano, deve ajudar ativamente o seu gestor a expandir o mercado, desenvolver talentos excelentes e melhorar a capacidade de gestão da equipa, contribuindo com as suas forças para que o gestor conquiste o Prémio Anual de Melhor Gestor de 400000 USDT.
+
+TIMI, [2026.12.21 13:03]
+O seu gestor também, com base no desempenho e no contributo reais dos membros da equipa, recomendará ao diretor-geral Jonathan os parceiros com melhor desempenho, para que todos tenham a oportunidade de participar na avaliação das outras recompensas de fim de ano.
+
+TIMI, [2026.12.21 13:03]
+Então, o que podemos fazer nos próximos 10 dias?
+
+TIMI, [2026.12.21 13:04]
+Comunique proativamente com o seu gestor para definir claramente os objetivos de desenvolvimento.
+
+TIMI, [2026.12.21 13:04]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:04]
+Organize ativamente reuniões presenciais para ajudar os membros da equipa a resolver problemas.
+
+TIMI, [2026.12.21 13:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7905c2bc0d7e47aa880460dd212b60b48eabecc46e53c15fd18a7b5b2f75cf0a.png)
+[Contexto 2](../../assets/originals/92ac0059d954cdf78a2a7fa3e1cd586029d719b90b1daa4ef1ff19d7898eaed0.png)
+[Contexto 3](../../assets/originals/3f522d2ef158d8a1935ea0fdb161cb67b1fbed06d48d7832bea03a66a042db71.png)
+[Contexto 4](../../assets/originals/d3198d071a405aad108b167c56a03b230f8732a8b86e54bc56801a04ce865156.png)
+[Contexto 5](../../assets/originals/b2c5a5414d92ab2c5ed6c97bbc083456258fa03d6c8e38f99908f7271d160dfd.png)
+[Contexto 6](../../assets/originals/12b03a861af4f43d9935f87b4bfd34d829d4111eaf32418e3d497f736cd5d41b.png)
+[Contexto 7](../../assets/originals/552309197e27a51b49e4fd8edc5377a7e7b8c631df5e7f7b209c49337dd2b2fa.png)
+[Contexto 8](../../assets/originals/01a63f6a19d6412895ee96c67e5c0edcc280538b11719caae00c2966eeb26b40.png)
+
+## Bloco 348
+
+[Imagem de contexto](../../assets/originals/b30c5c43a42a4c5559f152660f6a8198853ad9ed061d34a6eace8224ac0c67ff.png)
+
+```text
+Fénix Infinity, [2026.12.21 12:59]
+[ Foto ]
+
+FerMatos, [2026.12.21 12:59]
+[ Foto ]
+
+figueira, [2026.12.21 12:59]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 12:59]
+[ Foto ]
+
+Marta, [2026.12.21 12:59]
+que bom
+
+Jessica, [2026.12.21 13:00]
+[ Foto ]
+
+TIMI, [2026.12.21 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+TIMI, [2026.12.21 13:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01a63f6a19d6412895ee96c67e5c0edcc280538b11719caae00c2966eeb26b40.png)
+[Contexto 2](../../assets/originals/c68a52d9c9099a4a58e52fc76310a0b0e6b01859757bb2accd33aeb7039eb566.png)
+[Contexto 3](../../assets/originals/df43e7fa8a4c1ccd02449375aae6a8a97b6fb311cdc971f6bdc6fe80b960ca85.png)
+[Contexto 4](../../assets/originals/e605bb39e1550ebe06db28f55e63a42f56a89730de2bb595b7f81ef41e999d24.png)
+[Contexto 5](../../assets/originals/69f66034024b5cc79b9ea1ce113a2e96b8d8ce85337f47ed27a9564b1c227c2a.png)
+[Contexto 6](../../assets/originals/d9d6ad5872e63c02ebbdc079b20b8bc79a3fbce86371cad1306bd1e7e8929374.png)
+[Contexto 7](../../assets/originals/8612172528b94a7af393155c6ed20b65cdb8502abeaa544d54d4603c489ffadd.png)
+[Contexto 8](../../assets/originals/b30c5c43a42a4c5559f152660f6a8198853ad9ed061d34a6eace8224ac0c67ff.png)
+
