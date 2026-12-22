@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T05:53:48.083812",
+  "at": "2026-12-22T05:59:26.686795",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-21",
@@ -162,12 +162,12 @@
       "complete": false,
       "reason": "erro RuntimeError",
       "error_code": "NATIVE_SEEK_NO_PROGRESS",
-      "scan_key": "b4b99976a914ec9d01561d79d59f9c3ad9fd334448e6ec7f9b907b99804f4711",
+      "scan_key": "60a09f22f0d774b00d9f3050ebe8093d0bd0bee4f387626756612b81871566ed",
       "frames": 0
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "f4a565641e675c1465b664c28c8bdead5ba9122dc33ebdb617951ea84e4eb809",
@@ -187,7 +187,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 40.0
+    "elapsed_seconds": 30.407
   },
   "purpose": null,
   "scope_id": null,
@@ -2487,6 +2487,12 @@
       "channel": "TIMI--NO.08",
       "frames": 0,
       "captured_at": "2026-12-22T05:53:11.253177"
+    },
+    {
+      "scan_key": "60a09f22f0d774b00d9f3050ebe8093d0bd0bee4f387626756612b81871566ed",
+      "channel": "TIMI--NO.08",
+      "frames": 0,
+      "captured_at": "2026-12-22T05:58:59.258830"
     }
   ]
 }
