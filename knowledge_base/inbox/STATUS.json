@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T09:56:09.182306",
+  "at": "2026-12-22T10:01:44.197812",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-21",
@@ -160,10 +160,7 @@
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "error_code": "NATIVE_SEEK_NO_PROGRESS",
-      "scan_key": "0eb75f581f14061a8ef2684fcd980ae3363daac6476f7c66cb956578626cac9a",
-      "frames": 0
+      "reason": "grupo/conta não confirmado"
     }
   },
   "complete": false,
@@ -187,7 +184,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 41.907
+    "elapsed_seconds": 26.765
   },
   "purpose": null,
   "scope_id": null,
