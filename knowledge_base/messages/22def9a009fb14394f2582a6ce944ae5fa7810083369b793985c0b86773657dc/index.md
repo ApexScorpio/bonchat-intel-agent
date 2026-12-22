@@ -2363,3 +2363,173 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8271e974a402a2e55504efe49a4ed393839ff58659914162cc4e8902f989de1d.png)
 [Contexto 8](../../assets/originals/0b4e82c619e4684e0ba40421845512e9f5a79880e033dbf58f1f0803fb709606.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/3f917142ae4b9125c90ea80f13f208eb5aa249be35abed9d3659b6b9b0d2b0cd.png)
+
+```text
+Edgar, [2026.12.21 21:00]
+[ Foto ]
+
+Adriana Pereira, [2026.12.21 21:00]
+presente
+
+Jose Fernandes, [2026.12.21 21:00]
+Boa noite
+
+M.João, [2026.12.21 21:00]
+Boa noite
+
+bi, [2026.12.21 21:00]
+Presente
+
+Gonçalo, [2026.12.21 21:00]
+😂
+
+Mena, [2026.12.21 21:00]
+[ Foto ]
+
+Freutas, [2026.12.21 21:00]
+boa noite
+
+Sandra de Sá Pereira, [2026.12.21 21:00]
+[ Foto ]
+
+Eloisa, [2026.12.21 21:00]
+Boa noite
+
+Richar, [2026.12.21 21:00]
+[ Foto ]
+
+Edgar, [2026.12.21 21:01]
+PF parem com as MSG de bjs noite enchem o chat só com isto já se torna cansativo
+
+Eduardo, [2026.12.21 21:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b4e82c619e4684e0ba40421845512e9f5a79880e033dbf58f1f0803fb709606.png)
+[Contexto 2](../../assets/originals/97807d9bf18ee34945e1ca725b1324de1276f73e67847f097adff73cf13d1d62.png)
+[Contexto 3](../../assets/originals/84349a2ef9dddc57a4412a8274ceba62ecca80899c4301a5c11c6fbc7eda2deb.png)
+[Contexto 4](../../assets/originals/467f4122ba9a8e265eeb5e6af2e6b48afd16146adf5d26ed7418cb5e3bb6a03f.png)
+[Contexto 5](../../assets/originals/357a146c24268ad84347c5c89b83135b547b9292f7fa08ba839d58d5914abc51.png)
+[Contexto 6](../../assets/originals/ca6951e02a211b536a2dbdb4133ce2095315cbc740287b012d1a53d9d548e976.png)
+[Contexto 7](../../assets/originals/fede532cbbf5d30fa5db67547c781132dcfb038f241bb73fb196bc56f760549f.png)
+[Contexto 8](../../assets/originals/3f917142ae4b9125c90ea80f13f208eb5aa249be35abed9d3659b6b9b0d2b0cd.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/55f8b4b18f277d87281df15b37514063ce99bcfd50eae2dac17a0d5fb2e99441.png)
+
+```text
+Milton, [2026.12.21 20:59]
+[ Foto ]
+
+catia, [2026.12.21 20:59]
+presente
+
+Rui, [2026.12.21 20:59]
+boa noite
+
+Amadeu, [2026.12.21 20:59]
+presente
+
+Meire, [2026.12.21 20:59]
+[ Foto ]
+
+Afonso Menezes, [2026.12.21 20:59]
+Boa noite a todos
+
+Filipe duarte, [2026.12.21 20:59]
+boa noite
+
+Yolanda, [2026.12.21 20:59]
+parabéns a todos os agentes vencedores e principalmente a agente que ganhou o iPhone 18
+🎉🎉🎉🎉
+
+Valquria, [2026.12.21 20:59]
+Boa noite
+
+Cardoso, [2026.12.21 20:59]
+presente
+
+Castro, [2026.12.21 21:00]
+boa noite
+
+Martins, [2026.12.21 21:00]
+boa noite
+
+ira, [2026.12.21 21:00]
+boa noite, presente
+
+Jadhy, [2026.12.21 21:00]
+boa noite
+
+Edgar, [2026.12.21 21:00]
+[ Foto ]
+
+Adriana Pereira, [2026.12.21 21:00]
+presente
+
+Jose Fernandes, [2026.12.21 21:00]
+Boa noite
+
+M.João, [2026.12.21 21:00]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63c7ff0fb26b5f12c6e2861f49dac79e718eebc55d3b1994c1d36d84fa65565c.png)
+[Contexto 2](../../assets/originals/4a75760ea8a9558bd7222b2d63f46e7fd55de4c0c6a811a5a365df0cf5d01a9a.png)
+[Contexto 3](../../assets/originals/a5441fce5c1ec3741eb0e4b0e02c14e0633ccbf9e1d90e2671d69ffee82e1a72.png)
+[Contexto 4](../../assets/originals/093592d2a0b476e3bab33c8a41c7bedeb27ff170518ebfd9c5f72e96fd935446.png)
+[Contexto 5](../../assets/originals/73028c90c6ed7611d68b7a7c030fdf498cc886c8f6ee6f99bdf9971d20d64daf.png)
+[Contexto 6](../../assets/originals/d4a290688aa92d9c60f3f66958a3496ce8c9c5b58258a414ea974e00624d8a95.png)
+[Contexto 7](../../assets/originals/bd287bcfdb5b5839b64a0b70ddf106537add07605b9295e13b1ed7f25d1773e6.png)
+[Contexto 8](../../assets/originals/55f8b4b18f277d87281df15b37514063ce99bcfd50eae2dac17a0d5fb2e99441.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/ceb4ce2c1366053979f2acf668f185af83721cac8c24182ed16eebb76f551bfd.png)
+
+```text
+Edgar, [2026.12.21 20:59]
+[ Foto ]
+
+Edgar, [2026.12.21 20:59]
+[ Foto ]
+
+Dezirre, [2026.12.21 20:59]
+[ Foto ]
+
+Marco, [2026.12.21 20:59]
+Boa noite
+
+Milton, [2026.12.21 20:59]
+[ Foto ]
+
+catia, [2026.12.21 20:59]
+presente
+
+Rui, [2026.12.21 20:59]
+boa noite
+
+Amadeu, [2026.12.21 20:59]
+presente
+
+Meire, [2026.12.21 20:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f38530b0b76f99c13b94a04fc29fe0899a4d97ab3ea7e40c2aff82d11f899d4b.png)
+[Contexto 2](../../assets/originals/98dfdc69d7ad73d733f61262c4fa9dfc32b891e49a6f2c50808bd1c82f7b2bcd.png)
+[Contexto 3](../../assets/originals/82269ffee82f0168202beb36f9c6c906b545ce66b40c7bf3f124cac0d65c91e5.png)
+[Contexto 4](../../assets/originals/8ab47fdca133dd739eb8b40df3e3e8a9236d5d1b850a3316327366f57cc0e3f7.png)
+[Contexto 5](../../assets/originals/d43353f83d7505e4a879a7da384663fdcbe098843b2ec74f71664a3bc2845a7a.png)
+[Contexto 6](../../assets/originals/77613f374ff7d6bdca439201a126ea2c853ecff59a378307967b82277031ee57.png)
+[Contexto 7](../../assets/originals/7ddd175d49cf0c9d88539ba07ce90855e2df910d11628d970e9ac00b7b33951f.png)
+[Contexto 8](../../assets/originals/a7582e86bf1c4e9fb7f165f5abb02856f0daefbca1764d1853bb841f4858e39d.png)
+[Contexto 9](../../assets/originals/ceb4ce2c1366053979f2acf668f185af83721cac8c24182ed16eebb76f551bfd.png)
+
