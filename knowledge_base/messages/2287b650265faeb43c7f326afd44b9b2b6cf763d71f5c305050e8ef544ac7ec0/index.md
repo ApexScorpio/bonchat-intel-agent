@@ -4989,3 +4989,176 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/480af5d0bffead0e0fdd9182d39c9cb491adff91b6348c71e83d49e788ae7de4.png)
 [Contexto 8](../../assets/originals/ac1d9a53bb7653981632eb8e87bb44b4d8a281c379c289b2626e307884771fd0.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/4ef0ea7112d98257561007094fbf8bfd58edf33bb884699e1c66d7ad2f4402a5.png)
+
+```text
+D. Reis, [2026.12.21 18:03]
+Top
+
+Albertino Costa, [2026.12.21 18:05]
+[ Foto ]
+
+Tania Martins, [2026.12.21 18:08]
+[ Foto ]
+
+Tania Martins, [2026.12.21 18:08]
+salário recebido 😃😃😃😃😃🎊
+
+Tania Martins, [2026.12.21 18:08]
+obrigada Theodore
+
+Cipriano, [2026.12.21 18:08]
+[ Foto ]
+
+Cipriano, [2026.12.21 18:08]
+Sou o Cipriano e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Recompensa de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+Olivia, [2026.12.21 18:14]
+[ Foto ]
+
+Olivia, [2026.12.21 18:15]
+Está tudo pronto.
+
+Fernando Sá, [2026.12.21 18:24]
+boa tarde
+
+So, [2026.12.21 18:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/788c5e97f8db554f82988faea741c607782cbbc24a3ba24f495fff2b3841c607.png)
+[Contexto 2](../../assets/originals/bd5c6ad5b50d68f75802561a0905b8b9d58ad0041aaf621e61c56292db1934b8.png)
+[Contexto 3](../../assets/originals/ad964be256fc02ab31d4a9e10a0005de220db783e139f10a7aff80c3eb81fce2.png)
+[Contexto 4](../../assets/originals/a138d31c785d70d8061fa4c40f3a8a9262a91228b6d668fcbe7a87c558852d0a.png)
+[Contexto 5](../../assets/originals/17af002d82dda2ca9d40cee93b85c0ccf5a7fd50b9452658c611749388c69195.png)
+[Contexto 6](../../assets/originals/03728cf623ffdda3fe50ede119dd6fd47043e026febbddfb8a94a154cc600eb0.png)
+[Contexto 7](../../assets/originals/83096cea4dd2ebadda14615352bf5478033700c5525b4051ce733212b6279f7e.png)
+[Contexto 8](../../assets/originals/4ef0ea7112d98257561007094fbf8bfd58edf33bb884699e1c66d7ad2f4402a5.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/22c04ac68b2ae37743f10b53239de52c7faee06a145444c82a10dc2a4a251ba2.png)
+
+```text
+D. Reis, [2026.12.21 17:46]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.21 17:50]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.21 17:51]
+salario recebido.  Obrigado Theodore
+
+Aliona, [2026.12.21 17:53]
+[ Foto ]
+
+gela, [2026.12.21 17:54]
+Olá a todos, sou a gela. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Albertino Costa, [2026.12.21 18:01]
+[ Foto ]
+
+Albertino Costa, [2026.12.21 18:01]
+obrigado pelo salário do agente, recebido com sucesso
+
+kabama, [2026.12.21 18:03]
+Ola pessoal
+
+D. Reis, [2026.12.21 18:03]
+Top
+
+Albertino Costa, [2026.12.21 18:05]
+[ Foto ]
+
+Tania Martins, [2026.12.21 18:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ef0ea7112d98257561007094fbf8bfd58edf33bb884699e1c66d7ad2f4402a5.png)
+[Contexto 2](../../assets/originals/aab29e246f05ace913cf880714ea90a920302865bf778dc0b857d0d28fa8072b.png)
+[Contexto 3](../../assets/originals/277fc5d758238e835ca4933d3ead46f286529a141132c32d98d7affd1ad0d77a.png)
+[Contexto 4](../../assets/originals/3d27f1c2198966340757724317683857de39e2c1ddc49fa3b1cbc54390eb4666.png)
+[Contexto 5](../../assets/originals/4913fcf1a9e2fbb9c40b0a18a2678e1aee6fbd1ddbef2f85ee715655e38c2e1e.png)
+[Contexto 6](../../assets/originals/baa469fe8ccbda2b1f8f9b436fe4ad6db3e94532f07e1cded0c3bf2af20083d8.png)
+[Contexto 7](../../assets/originals/89f81835b8116eda56c13033cfb968a78986c021014b068ddc17e7d476fae0ca.png)
+[Contexto 8](../../assets/originals/22c04ac68b2ae37743f10b53239de52c7faee06a145444c82a10dc2a4a251ba2.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/ed2f680d42f65cb5fa29f7ce7e77086d66ab9d9df7d4926731629cd689cd4b4e.png)
+
+```text
+Reis, [2026.12.21 17:31]
+[ Foto ]
+
+Reis, [2026.12.21 17:31]
+Salário recebido
+
+Viorica, [2026.12.21 17:32]
+concodo 👍👏💪foi muto bem!!!!
+
+João pedroso, [2026.12.21 17:33]
+Top
+
+Adriana Pereira, [2026.12.21 17:38]
+[ Foto ]
+
+Aline, [2026.12.21 17:38]
+[ Foto ]
+
+Aline, [2026.12.21 17:38]
+Salário de agente recebido. Obrigada Theodore.
+
+marinho, [2026.12.21 17:45]
+salário recebido obg
+
+D. Reis, [2026.12.21 17:46]
+Sou o Diogo e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+Entre comissões obtidas pelo recrutamento o meu salário de ajente e ajudas a membros recebi 361 usds
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121x7 = 847 USDT
+
+Agradeço especialmente ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+Espero que ele ganhe o prémio de gestor dos 400.000 dólares 👍😎
+
+D. Reis, [2026.12.21 17:46]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.21 17:50]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.21 17:51]
+salario recebido.  Obrigado Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5dbb6ab64cc2e9ba420ff4d4b32a8a04890e442f5fb742350057b2311a46e874.png)
+[Contexto 2](../../assets/originals/da793ecc2beacc0e7775dc66a1637355ec3bde222f2dbc31a2a43fb51f38b215.png)
+[Contexto 3](../../assets/originals/1786d418012ae44add4c80d84063e0118117084402e6b5ba6d0a579bf463610d.png)
+[Contexto 4](../../assets/originals/55d65dae84f3b78c55040c1f31a98024a6305f17c7457f26b6032cd59ada1b2b.png)
+[Contexto 5](../../assets/originals/e5bbd6b98456d2a8b3822d8a86e243b80df0b8acb2ef3e2224a24facb641acbd.png)
+[Contexto 6](../../assets/originals/4fbdf9b9f5bc86e68822f90b2073c34ee0706f6c9244ca83da9b93f2c6bb51d4.png)
+[Contexto 7](../../assets/originals/af77016c9e28504b8effe258f964b5fba560597ea2b929f86194e5df08e75ca6.png)
+[Contexto 8](../../assets/originals/ed2f680d42f65cb5fa29f7ce7e77086d66ab9d9df7d4926731629cd689cd4b4e.png)
+
