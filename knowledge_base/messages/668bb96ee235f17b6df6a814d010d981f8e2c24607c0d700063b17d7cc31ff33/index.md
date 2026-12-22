@@ -15932,3 +15932,181 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8882879974da5b3057aba0842ffc655d4a9508fa0c31195127e3c062d7e55429.png)
 [Contexto 8](../../assets/originals/23cc269d58f866741115fda483f5e6c082a81bf90e058b82d5ffe6f1f7104fd5.png)
 
+## Bloco 307
+
+[Imagem de contexto](../../assets/originals/28629de3111fc930a2874f6e1ea6748b3d5cdc5cf77b6d95bfe38192d88aade2.png)
+
+```text
+TIMI--NO.08, [2026.12.21 13:48]
+👏👏👏O membro da equipa do gestor Theodore organizou no Brasil uma atividade presencial de equipa com mais de 100 pessoas;
+
+esperamos que mais parceiros organizem ativamente atividades presenciais, para que a equipa cresça através do intercâmbio e alcance continuamente novos progressos na ação!
+
+marquinho, [2026.12.21 13:49]
+bom dia
+
+Ricardo, [2026.12.21 13:50]
+[ Foto ]
+
+cida, [2026.12.21 13:52]
+[ Foto ]
+
+cida, [2026.12.21 13:52]
+Nossa melhor gestor
+
+jeany, [2026.12.21 13:53]
+Boa tarde
+
+jeany, [2026.12.21 13:53]
+Qual é o código?
+
+Fénix Infinity, [2026.12.21 13:54]
+Este vídeo está muito longo + de 4 minutos.
+É maçador, pouco preciso
+repete mais que uma vezes o mesmo, devia de começar por falar em valores nos primeiros 30 segundos.
+Era importante que quando fizessem o vídeo seguir esta linha:
+1° Nome
+2° local
+3° Tempo na TIMI
+4° Valor total recebido
+5° Declarar que todos os levantamentos foram recebidos com sucesso.
+6° Etc...
+
+sara, [2026.12.21 13:57]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 13:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f353b5e8f8e8a12745e4ca77d6835bec0bfc8d6ccb7039ded0348d704731403.png)
+[Contexto 2](../../assets/originals/18283b6132f4773114159d42b05f137853806bdf8293c4a97f89e7ddb4304c4e.png)
+[Contexto 3](../../assets/originals/f169ad067591327c91e36327b8e38b0c54b51bf89dd878d1ac43cfac355fa82a.png)
+[Contexto 4](../../assets/originals/bdcc355e79134687f44bc7cad14abb134d0e3c92c5a7d693975446ad44f8a337.png)
+[Contexto 5](../../assets/originals/d8a8b91c8f7e4f90b6fbce62c889e2a5a86ca4ab9b68a904b2b1662d43243c33.png)
+[Contexto 6](../../assets/originals/d50ff744092b2b24ef45383693147bf499feffea0b7bd39874438831ac3c4ea5.png)
+[Contexto 7](../../assets/originals/dfc322222edc90e32d026b5bbbe5ff98c239b7b51610459c146432cd466d0b75.png)
+[Contexto 8](../../assets/originals/28629de3111fc930a2874f6e1ea6748b3d5cdc5cf77b6d95bfe38192d88aade2.png)
+
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/587f618c37ce532baee1f61d8834f9e98ac8570c4aa5b324cb998ec206055533.png)
+
+```text
+Bob, [2026.12.21 13:40]
+Olá a todos! Sou o Bob.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+Edmilson, [2026.12.21 13:41]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+
+Sol, [2026.12.21 13:47]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 13:48]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 13:48]
+👏👏👏O membro da equipa do gestor Theodore organizou no Brasil uma atividade presencial de equipa com mais de 100 pessoas;
+
+esperamos que mais parceiros organizem ativamente atividades presenciais, para que a equipa cresça através do intercâmbio e alcance continuamente novos progressos na ação!
+
+marquinho, [2026.12.21 13:49]
+bom dia
+
+Ricardo, [2026.12.21 13:50]
+[ Foto ]
+
+cida, [2026.12.21 13:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28629de3111fc930a2874f6e1ea6748b3d5cdc5cf77b6d95bfe38192d88aade2.png)
+[Contexto 2](../../assets/originals/54255853af31e857a839461f48c2ceebfbe5e781d4176e5e169c9c3575ebbfb1.png)
+[Contexto 3](../../assets/originals/116f5e6037b5de8ac0d1fea4cfd669a38dfb0cecc82b646edb3dbef3566ef96d.png)
+[Contexto 4](../../assets/originals/dde3e7aab9affe0d5a4573ab327fea665642c2db18456b64daefb96eb874c5e5.png)
+[Contexto 5](../../assets/originals/4c5e5d47ca0bbe2b59e92eaad0081aef5afdfcb861e1963fd70adfeff57cc595.png)
+[Contexto 6](../../assets/originals/6237fb87ae3f54007c77359e649413fbacf2f43098f9e772726a873931cb65d5.png)
+[Contexto 7](../../assets/originals/d1dc0a1b497723d2d2a7d6f53bccd4e8e3891f53a10e9f44ef25a4412cb6c76f.png)
+[Contexto 8](../../assets/originals/587f618c37ce532baee1f61d8834f9e98ac8570c4aa5b324cb998ec206055533.png)
+
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/673ada80d0b6744c7bb33ed79bcf5c050156e96076711ea45f741bc7df547eb3.png)
+
+```text
+PLK2, [2026.12.21 13:35]
+[ Foto ]
+
+iris, [2026.12.21 13:36]
+Parabéns ganhou 10 usdt.
+
+Juliana, [2026.12.21 13:37]
+não está indo também, vou ficar mais atenta
+
+Paula Nunes, [2026.12.21 13:37]
+[ Foto ]
+
+Juliana, [2026.12.21 13:37]
+muito obrigada
+
+TIMI, [2026.12.21 13:37]
+[ Vídeo ]
+
+TIMI, [2026.12.21 13:37]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+Lanoria, [2026.12.21 13:38]
+[ Foto ]
+
+Bob, [2026.12.21 13:40]
+Olá a todos! Sou o Bob.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+Edmilson, [2026.12.21 13:41]
+[ Foto ]
+
+NadiyaR, [2026.12.21 13:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/587f618c37ce532baee1f61d8834f9e98ac8570c4aa5b324cb998ec206055533.png)
+[Contexto 2](../../assets/originals/9e7e7b115477812091f36ef8d3ff35ff954ba19a5ae53fecd0d928197110f3b5.png)
+[Contexto 3](../../assets/originals/e0c6c4d5fe38e930589dd19e26f00aaea848d070a80b4113748e85a5e9d54c59.png)
+[Contexto 4](../../assets/originals/ba520e5d1fcef4611cd039c77ffd14792dcc5c1c3f6f7a4c197e157840b5f9be.png)
+[Contexto 5](../../assets/originals/522b17b95fcd1361269b96dd9c7bb89161bf47c1f02f113e6da4f3f0aba39dc8.png)
+[Contexto 6](../../assets/originals/d0dbf13ca732a32ad3e6b2fa9992afc605d848433dff2e2384e6c30d6c8d1e23.png)
+[Contexto 7](../../assets/originals/20160bb8345ea449e768b7df927ea8b25652c3cf01204eb2a5d008d7462e666c.png)
+[Contexto 8](../../assets/originals/673ada80d0b6744c7bb33ed79bcf5c050156e96076711ea45f741bc7df547eb3.png)
+
