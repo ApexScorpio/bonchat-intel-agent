@@ -11250,3 +11250,112 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/b3ee85cbcb12924d7f915d99cdc77b3dc9e444395ace402c5b6ff8ee160751d4.png)
 [Contexto 9](../../assets/originals/273cad509ed333d90fbd953a0bc54816f1502d1a2be3857bb0a54525251ed4a9.png)
 
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/a5460c25f96cbf3b844461e09444589b66f07ec4c9440ace35d5c9e65963429a.png)
+
+```text
+Albertino Costa, [2026.12.21 18:02]
+[ Foto ]
+
+Albertino Costa, [2026.12.21 18:02]
+obrigado pelo salário do agente, recebido com sucesso
+
+Antonieta, [2026.12.21 18:02]
+[ Foto ]
+
+Davi, [2026.12.21 18:02]
+boa tarde
+
+António Gomes, [2026.12.21 18:02]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:02]
+[ Foto ]
+
+PHMLEITAO, [2026.12.21 18:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/273cad509ed333d90fbd953a0bc54816f1502d1a2be3857bb0a54525251ed4a9.png)
+[Contexto 2](../../assets/originals/3517d361d78bfd3c19f2705e9990ee160637473973a3ebb8e32b8ef1e63c4799.png)
+[Contexto 3](../../assets/originals/4ae2d5cd95f004c3d48306ff122cda7d7411b058a04063896df99eec5994658c.png)
+[Contexto 4](../../assets/originals/8fe8e859249ef0a4b5a0eeab48940b5fa5e6d62094cbc6a937203be93b7d9ba5.png)
+[Contexto 5](../../assets/originals/f31cd4c033ae02c337500fcc1426bc3df927e336632685df73510618b3aecf81.png)
+[Contexto 6](../../assets/originals/698df38808bfe90be08d9d7ae7c45d245cce72307805764d6078b06b29e50a42.png)
+[Contexto 7](../../assets/originals/01877345d6bbaba7cfb34face1786fbe77677f7d0f3ce5d51af1640fdf516f46.png)
+[Contexto 8](../../assets/originals/a5460c25f96cbf3b844461e09444589b66f07ec4c9440ace35d5c9e65963429a.png)
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/62389181f48cf6154a0cd5cb83b9f8cadd23204cc495413271d7c3c0687ea9f3.png)
+
+```text
+Sol, [2026.12.21 17:58]
+[ Foto ]
+
+adson, [2026.12.21 17:58]
+[ Foto ]
+
+adson, [2026.12.21 17:59]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 17:59]
+Exato também podes combinar com o amigo para conhecerem juntos o processo de utilização na primeira vez é mais prático com alguém a acompanhar
+
+Albertino Costa, [2026.12.21 18:02]
+[ Foto ]
+
+Albertino Costa, [2026.12.21 18:02]
+obrigado pelo salário do agente, recebido com sucesso
+
+Antonieta, [2026.12.21 18:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a5460c25f96cbf3b844461e09444589b66f07ec4c9440ace35d5c9e65963429a.png)
+[Contexto 2](../../assets/originals/98a28707f0c3417979e8dd6c2ba674371c326d99cc18bd3b7a0815f56ab5d489.png)
+[Contexto 3](../../assets/originals/b0df07864338b4ec0ed61e3ed93763efd319780abf74f85fa29cad7d261f68dd.png)
+[Contexto 4](../../assets/originals/6f47bbe8798334d7e01783c2bdef75525c6cb9c591b13a98bed4afd458604214.png)
+[Contexto 5](../../assets/originals/c1adc33883cb745473e644eb1db7bb923e817156026208b9a41e9462d163b0a0.png)
+[Contexto 6](../../assets/originals/3f0a3ef42eff2d9652bee9680a7f18ac60f6e24d1109806bac61ae7aaebf1e8a.png)
+[Contexto 7](../../assets/originals/593412a04fb0cc94020e76ed61fe23caa8eb31c5b2480cc2b804d2cc0d4a3ba5.png)
+[Contexto 8](../../assets/originals/df51454e4b22f6be3b8dd410f3538678189f809806c4988e32730e6193c81a60.png)
+[Contexto 9](../../assets/originals/62389181f48cf6154a0cd5cb83b9f8cadd23204cc495413271d7c3c0687ea9f3.png)
+
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/db67f1431757ee7130b0a9419e16b2072212be2af9e37c7e82b84c701bdd73de.png)
+
+```text
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Narcilio Sales, [2026.12.21 17:57]
+[ Foto ]
+
+Lora, [2026.12.21 17:58]
+[ Foto ]
+
+Sol, [2026.12.21 17:58]
+[ Foto ]
+
+adson, [2026.12.21 17:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/62389181f48cf6154a0cd5cb83b9f8cadd23204cc495413271d7c3c0687ea9f3.png)
+[Contexto 2](../../assets/originals/92df7bb9d305aca424f10b322711278208c6dc8373f7ff96b1292c4d9925b0ce.png)
+[Contexto 3](../../assets/originals/5bb2be99a4d09fd2de69556886082e1c4c446d03987539c236bb4420b027dcd7.png)
+[Contexto 4](../../assets/originals/4cdabac95d1f68793b5dec22de8dbf9b2830191a0c5a04949cef72af52a45d45.png)
+[Contexto 5](../../assets/originals/d7915416dff1abdcb34328d49ef63d8fd86bf0e28123cc628a1aaa4e196d6796.png)
+[Contexto 6](../../assets/originals/3bbb88395879bdb7f9d328bed04ef3ef991dd3996579d0b250f198daf5ef0d27.png)
+[Contexto 7](../../assets/originals/4274a2bed9d3e61871315b5297aabbf8b9dc15dee267a6d4ba6010b62f86319a.png)
+[Contexto 8](../../assets/originals/db67f1431757ee7130b0a9419e16b2072212be2af9e37c7e82b84c701bdd73de.png)
+
