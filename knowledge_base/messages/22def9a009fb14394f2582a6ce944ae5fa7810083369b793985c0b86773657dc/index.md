@@ -5298,3 +5298,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/044e2925379da2bbae968f3ffdd1605a3188070bbb59b5917e5372377dcdbe43.png)
 [Contexto 8](../../assets/originals/33e9e804f46f2bd742e37d6da3c8d813a3d27fd79867da02f6554eb238697436.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/ad089b9bfffe9ff3f29cc1aa00d1a3cf126a98dadd602354b8fb334779d6fb1c.png)
+
+```text
+Gomes, [2026.12.21 20:07]
+[ Foto ]
+
+paka, [2026.12.21 20:07]
+Mbora torcer para o nosso bom e grande líder e um excelente gestor 🥳🥳👊👊👊
+
+Simoes1974, [2026.12.21 20:07]
+[ Foto ]
+
+Helenice, [2026.12.21 20:07]
+[ Foto ]
+
+Eduardo, [2026.12.21 20:07]
+[ Foto ]
+
+Amado, [2026.12.21 20:07]
+apoiamos Alexey
+
+Elisa, [2026.12.21 20:07]
+Força para Alexey, o melhor do ano.
+
+PHMLEITAO, [2026.12.21 20:07]
+Boa tarde
+
+Helenice, [2026.12.21 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ddf6610c0c893272373faed02213ab5ee4915037287c3220da7d59126edf778e.png)
+[Contexto 2](../../assets/originals/6598ee4ae204681f50575253541b7e2bc7d450c36f4aad4fab4fd501f023f6d8.png)
+[Contexto 3](../../assets/originals/452de309a6cd83824b3dc08ec0495334d3f82bec7c909f47919e2b3d3eae8589.png)
+[Contexto 4](../../assets/originals/0e34293a865f1b83f9ca9513fe175803391798b18a27d2ed912c7b600ab1fcc4.png)
+[Contexto 5](../../assets/originals/196b3319b2465414c369454de019c04a5fc897193411c204db4a7419b20c9e01.png)
+[Contexto 6](../../assets/originals/d39617d80509df1fd0f860b7ba4cfd65e14def4ef82add9dbe4a67f42d0950d5.png)
+[Contexto 7](../../assets/originals/dcdceb15e00e8db38e17da23db99ee6c82a3098a1b4737d17e53c4375133287d.png)
+[Contexto 8](../../assets/originals/ad089b9bfffe9ff3f29cc1aa00d1a3cf126a98dadd602354b8fb334779d6fb1c.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/9ee0575248c4ae65127826ba6710d19dc5b6194108f4b247dae0028780fb2bae.png)
+
+```text
+Neves, [2026.12.21 20:07]
+[ Foto ]
+
+Odendaal, [2026.12.21 20:07]
+ALEXEY
+
+Liliana, [2026.12.21 20:07]
+[ Foto ]
+
+Neves, [2026.12.21 20:07]
+[ Foto ]
+
+jhordan, [2026.12.21 20:07]
+Boa
+
+Pereira, [2026.12.21 20:07]
+Boa noite
+
+Gomes, [2026.12.21 20:07]
+[ Foto ]
+
+paka, [2026.12.21 20:07]
+Mbora torcer para o nosso bom e grande líder e um excelente gestor 🥳🥳👊👊👊
+
+Simoes1974, [2026.12.21 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad089b9bfffe9ff3f29cc1aa00d1a3cf126a98dadd602354b8fb334779d6fb1c.png)
+[Contexto 2](../../assets/originals/6e3369572c9398cc93524942a87ad80082d79e1ca4b49f0832d59bc712812d38.png)
+[Contexto 3](../../assets/originals/8ed285934357eb83781a2f348f3ffafca077fa5f3978dc62bcc784327fa059fc.png)
+[Contexto 4](../../assets/originals/f56754aa006e0bb15611a7d7c4dae5d04a2e3134955a5cff29114cfd6124cd0f.png)
+[Contexto 5](../../assets/originals/5a3c01a5477801557a9e9caa541e0f6b032ab783595baa43f2ea69db1060fa7a.png)
+[Contexto 6](../../assets/originals/d1aa493c5d748f9ada95b91b76e3b527b40fe8f8728042d8d7ede608f78782fb.png)
+[Contexto 7](../../assets/originals/0ffc7da2026b39db574d86982b24e944f6a1f3405af1cecbfc488f40b4020458.png)
+[Contexto 8](../../assets/originals/9ee0575248c4ae65127826ba6710d19dc5b6194108f4b247dae0028780fb2bae.png)
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/2821da37c227c7c036e2175db26feb1df7c08d0fb74f97ca66648c3f253ad470.png)
+
+```text
+Lopes, [2026.12.21 20:06]
+[ Foto ]
+
+Jose, [2026.12.21 20:06]
+Alexey ja ganhou, melhor gestor
+
+Djeka, [2026.12.21 20:06]
+Sempre a trabalhar
+
+PADRINHO, [2026.12.21 20:06]
+[ Foto ]
+
+Anderson, [2026.12.21 20:06]
+Alexey 💪💪💪💪
+
+Lana, [2026.12.21 20:07]
+[ Foto ]
+
+Neves, [2026.12.21 20:07]
+[ Foto ]
+
+Neves, [2026.12.21 20:07]
+[ Foto ]
+
+Odendaal, [2026.12.21 20:07]
+ALEXEY
+
+Liliana, [2026.12.21 20:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f8e9db4211cf5b57d91a3d7363ea129fb39631c27a55729e1f1ad5b6c568810d.png)
+[Contexto 2](../../assets/originals/d8dfa9f6100c66e6d0175d7411278eda1889cd40fd157dc7a42fcc7e7651c8db.png)
+[Contexto 3](../../assets/originals/a2203b64b9eebc6bb6fb5a3954e2db9da4ef8709a7b39d8736ed5f73e689cfc4.png)
+[Contexto 4](../../assets/originals/b51a13171149ef6c3b0e2d7d40fd4d3d93e490536a6d40b2ff6d554c0ef21a28.png)
+[Contexto 5](../../assets/originals/5fdffc861574439451ca5c7efbef752733d41f0a945799c1f762ba6704229ce8.png)
+[Contexto 6](../../assets/originals/fa5a735aa92137c8d7e372d8282b1ea90d5755c42d531af418743ecbdd9c49a6.png)
+[Contexto 7](../../assets/originals/7f0f6e48992e60ca7c34d4e2aa10ecd221488098be226a96691d2ad95e53b685.png)
+[Contexto 8](../../assets/originals/2821da37c227c7c036e2175db26feb1df7c08d0fb74f97ca66648c3f253ad470.png)
+
