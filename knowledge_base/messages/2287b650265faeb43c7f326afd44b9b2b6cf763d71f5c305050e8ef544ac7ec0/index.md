@@ -1537,3 +1537,283 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fe0c73066d5494fc30b296b47d1f951bf88e462de19aa3db9f00ae3f20264ad3.png)
 [Contexto 8](../../assets/originals/5e5fd0dd3232f4ffc23fd41c5988f2dc739c5e7f3dd095b791503c1cd8e523ef.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/b4d75ae321b93ed850f4c50e01b65bb2e3d8fb2e5694ed6b88cec3d7f292d14e.png)
+
+```text
+Lucília, [2026.12.21 21:45]
+[ Foto ]
+
+onesimo maia, [2026.12.21 21:45]
+31
+
+Adaisa, [2026.12.21 21:45]
+0.35
+
+bruxinha, [2026.12.21 21:45]
+0.4
+
+Tatss, [2026.12.21 21:45]
+Obrigada!
+
+Angela, [2026.12.21 21:45]
+0,43
+
+Mariana Santos, [2026.12.21 21:45]
+[ Foto ]
+
+Nelson Ramos, [2026.12.21 21:45]
+Obrigado theodore
+
+Tavares Lourenço, [2026.12.21 21:45]
+Obrigada 0,9
+
+Manoel, [2026.12.21 21:45]
+0,65
+
+olga pitel, [2026.12.21 21:45]
+66
+
+Amaral, [2026.12.21 21:45]
+0.75
+
+Luísa Montenegro, [2026.12.21 21:45]
+quase consigo
+
+Josiana, [2026.12.21 21:45]
+0.95
+
+HelderTeixeira, [2026.12.21 21:45]
+0.61
+
+mychel, [2026.12.21 21:45]
+Ganhei
+
+Lopes, [2026.12.21 21:45]
+0.13
+
+Rosário Matoso, [2026.12.21 21:45]
+[ Foto ]
+
+Jacyra Sebastião, [2026.12.21 21:45]
+0.38
+
+Maria Esteves, [2026.12.21 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e59dcd59a222b4e13a138ae5085e198fec2e7d57c7841c9871713921d8e00169.png)
+[Contexto 2](../../assets/originals/2cbb920759722de03831321fc53c417d3e8e9c77d8d1d63a71206c168ca31761.png)
+[Contexto 3](../../assets/originals/89006e2842899ac586716b75c28a81142f7a6b0f0180504b6f0ef08b959bd563.png)
+[Contexto 4](../../assets/originals/b88599a1fdf3b864e6c8906f99e8d544ba8b6d08ea83fa945dc8e9088c69fee4.png)
+[Contexto 5](../../assets/originals/1418f688174b57684ee0a4f85ff639e08127d740e490c460313cbfe71f63922b.png)
+[Contexto 6](../../assets/originals/55b4a17a89b891675a675f278a2ca4187ce1e63ff11a2cb5f4af5225cb30d063.png)
+[Contexto 7](../../assets/originals/d79b427e9bdb40b0825bb1b22c61bae002d5981f2289b8093d78131fd67ee55c.png)
+[Contexto 8](../../assets/originals/b4d75ae321b93ed850f4c50e01b65bb2e3d8fb2e5694ed6b88cec3d7f292d14e.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/84447be53baf8b45630124c649b7d2b646f14f016f651ebb7fa069bec4079510.png)
+
+```text
+Helenice, [2026.12.21 21:45]
+[ Foto ]
+
+Bruna, [2026.12.21 21:45]
+0,22
+
+Alberto, [2026.12.21 21:45]
+0’43
+
+Gustavo Gomes, [2026.12.21 21:45]
+obrigado theodore
+
+Nelson Figueiras, [2026.12.21 21:45]
+0.62
+
+melo, [2026.12.21 21:45]
+0,62
+
+Claudia, [2026.12.21 21:45]
+obrigada theodore
+
+João Victor, [2026.12.21 21:45]
+0.09
+
+maria quintinhas, [2026.12.21 21:45]
+[ Foto ]
+
+Sandra de Sá Pereira, [2026.12.21 21:45]
+0,29
+
+Sónia, [2026.12.21 21:45]
+0.32
+
+Albertino Costa, [2026.12.21 21:45]
+0,24 obrigado Theodore pela reunião e recompensa.🙏🙏🙏
+
+Paula Morais, [2026.12.21 21:45]
+obrigada
+
+João Victor, [2026.12.21 21:45]
+Obrigado
+
+Mariana Santos, [2026.12.21 21:45]
+0,33
+
+Helenice, [2026.12.21 21:45]
+Obrigada Theodore
+
+Nelson Figueiras, [2026.12.21 21:45]
+obrigado
+
+Williams, [2026.12.21 21:45]
+[ Foto ]
+
+Lucília, [2026.12.21 21:45]
+[ Foto ]
+
+onesimo maia, [2026.12.21 21:45]
+31
+
+Adaisa, [2026.12.21 21:45]
+0.35
+
+bruxinha, [2026.12.21 21:45]
+0.4
+
+Tatss, [2026.12.21 21:45]
+Obrigada!
+
+Angela, [2026.12.21 21:45]
+0,43
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57aa6fb490c338c4945e4e5e8cfb0980f6d826d1c014a2f8fd3c74d94848a9bd.png)
+[Contexto 2](../../assets/originals/0ef0050a2dc8ad12f8c91be713881a096d27c2d7d1d0315f89da82fd874cdf51.png)
+[Contexto 3](../../assets/originals/287c29124082e5b49dd7e4173d480d1d2ae4ba87358ddeee3b09215141719251.png)
+[Contexto 4](../../assets/originals/3280e31cac514791afaa63eab9cd5c357ea07b52b1877c9917f48091d74718db.png)
+[Contexto 5](../../assets/originals/38095950f69943a4be778d20a0fec11b5dabd18fa86fcaed5f389b30cc53bfdd.png)
+[Contexto 6](../../assets/originals/a038c57443378801f96b163776821bf6392e68b0a4cb4898125c77975d35245f.png)
+[Contexto 7](../../assets/originals/9245c0161ef68c73ea8342deb456f7b383aff7733de263c1d0ea5ab2819fb823.png)
+[Contexto 8](../../assets/originals/84447be53baf8b45630124c649b7d2b646f14f016f651ebb7fa069bec4079510.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/ab28eef630a7637ed9e5cc98dc3bcf65933efe32829e03e1c5e0ef8dfafc357c.png)
+
+```text
+renato, [2026.12.21 21:44]
+[ Foto ]
+
+Tiago, [2026.12.21 21:44]
+0.79
+
+Diogo maia, [2026.12.21 21:44]
+Obrigado
+
+karen, [2026.12.21 21:44]
+0.89
+
+Anna Sofia, [2026.12.21 21:44]
+0.13
+
+Ncono, [2026.12.21 21:44]
+[ Foto ]
+
+Neves, [2026.12.21 21:45]
+Obrigada Theodoro
+
+Anna Sofia, [2026.12.21 21:45]
+obrigada
+
+nicollas, [2026.12.21 21:45]
+0,17
+
+renato, [2026.12.21 21:45]
+Muito obrigado
+
+SiriusBar, [2026.12.21 21:45]
+0.40
+
+diego, [2026.12.21 21:45]
+0.6 obrigado
+
+Joana, [2026.12.21 21:45]
+0.50 obrigada
+
+Carlos Brandão, [2026.12.21 21:45]
+0,81
+
+Carlos Fernandes, [2026.12.21 21:45]
+0,74
+
+Ncono, [2026.12.21 21:45]
+0.43
+
+Sónia Santos, [2026.12.21 21:45]
+obrigada
+
+Agnalda, [2026.12.21 21:45]
+0,13
+
+Suely Domingues, [2026.12.21 21:45]
+0.09
+
+Paulo, [2026.12.21 21:45]
+0.78 
+obrigado
+
+Paula Morais, [2026.12.21 21:45]
+0,21
+
+Natalya 🌺, [2026.12.21 21:45]
+0.66
+
+Sirlei Aparecida Silva, [2026.12.21 21:45]
+não foi dessa vez
+
+mariana, [2026.12.21 21:45]
+0.97 obrigada Theodore.
+
+Helenice, [2026.12.21 21:45]
+[ Foto ]
+
+Bruna, [2026.12.21 21:45]
+0,22
+
+Alberto, [2026.12.21 21:45]
+0’43
+
+Gustavo Gomes, [2026.12.21 21:45]
+obrigado theodore
+
+Nelson Figueiras, [2026.12.21 21:45]
+0.62
+
+melo, [2026.12.21 21:45]
+0,62
+
+Claudia, [2026.12.21 21:45]
+obrigada theodore
+
+João Victor, [2026.12.21 21:45]
+0.09
+
+maria quintinhas, [2026.12.21 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/84447be53baf8b45630124c649b7d2b646f14f016f651ebb7fa069bec4079510.png)
+[Contexto 2](../../assets/originals/3c6296133e154c78156adbf361b66983d5b6810a02aeafb8c00d1bd1ef812a12.png)
+[Contexto 3](../../assets/originals/e7ad96304f765e93a3b013c7d7c3cdaf8b49fee8c3e0b2ac9b397e385b861841.png)
+[Contexto 4](../../assets/originals/ea11a6fce93db0267bb07cbfd3429294df051069e4a20c3bd3fb4ed98c3d7d24.png)
+[Contexto 5](../../assets/originals/74fae86e8f872d2fa490ebe6d1095364d104e519e6a600994bb0cac646bcd264.png)
+[Contexto 6](../../assets/originals/696c3e2a94e7f9b8f3541dfff95a0e2221398fc5202462ebf3eeea900dccff1c.png)
+[Contexto 7](../../assets/originals/dc4b20d12f665b3e3f0a18b3c25529c386e7b2b348226309d43756a539171ec2.png)
+[Contexto 8](../../assets/originals/ab28eef630a7637ed9e5cc98dc3bcf65933efe32829e03e1c5e0ef8dfafc357c.png)
+
