@@ -17887,3 +17887,390 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4e462cfc31c76854acf57977960358c64c5b8c90d5bf9877e1059f4eb516cd40.png)
 [Contexto 8](../../assets/originals/79ed6fdf7ab2a87d1d46cac0b7236676de026fa84826e2750317259136f02bff.png)
 
+## Bloco 341
+
+[Imagem de contexto](../../assets/originals/edf06dd2ee3a92d309fe771c8ed9354cea4a725866beb96de8f1c6f749185567.png)
+
+```text
+mariocosta, [2026.12.21 13:09]
+[ Foto ]
+
+Ester Nunes, [2026.12.21 13:09]
+sim
+
+Luiza, [2026.12.21 13:09]
+sim
+
+Luciana, [2026.12.21 13:09]
+Sim
+
+Ana María, [2026.12.21 13:09]
+sim
+
+Lara Carmo, [2026.12.21 13:09]
+Sim
+
+David, [2026.12.21 13:09]
+sim
+
+timiser, [2026.12.21 13:09]
+sim
+
+Wellington, [2026.12.21 13:09]
+sim
+
+Braz, [2026.12.21 13:09]
+sim
+
+Junior, [2026.12.21 13:09]
+sim
+
+costa, [2026.12.21 13:09]
+boa tarde
+
+Paulinha, [2026.12.21 13:09]
+sim
+
+mariocosta, [2026.12.21 13:09]
+Sim
+
+Aurea, [2026.12.21 13:09]
+Sim
+
+Tiago Mariano, [2026.12.21 13:09]
+Claro
+
+Barros, [2026.12.21 13:09]
+Sim
+
+Selma Paz, [2026.12.21 13:09]
+Até gostaria mas acabei de entrar na empresa
+
+Manzoni, [2026.12.21 13:09]
+Sim 👍🏻
+
+Semedo, [2026.12.21 13:09]
+sim
+
+Lucília, [2026.12.21 13:09]
+sim,sem dúvida
+
+jorgefig, [2026.12.21 13:09]
+sim
+
+Neves, [2026.12.21 13:09]
+sim
+
+Alessandra, [2026.12.21 13:09]
+sim
+
+Lorenzo, [2026.12.21 13:10]
+sim
+
+rhuan, [2026.12.21 13:10]
+sim
+
+Marthania, [2026.12.21 13:10]
+sim
+
+Marramaque, [2026.12.21 13:10]
+sim
+
+edmar, [2026.12.21 13:10]
+sim
+
+Arthur, [2026.12.21 13:10]
+sim
+
+Iuliana Sacara, [2026.12.21 13:10]
+sim
+
+Marcus, [2026.12.21 13:10]
+sim
+
+Mateus, [2026.12.21 13:10]
+sim
+
+Lazara Duarte, [2026.12.21 13:10]
+sim, demais
+
+Monteiro, [2026.12.21 13:10]
+sim
+
+Dayellen, [2026.12.21 13:10]
+Quero fazer meu melhor
+
+Moraes, [2026.12.21 13:10]
+Claro, quero fazer o meu melhor
+
+TIMI, [2026.12.21 13:10]
+As oportunidades têm de ser conquistadas por nós próprios, e as honras têm de ser provadas com ações! Vamos trabalhar juntos para pôr um ponto final brilhante em 2026 e receber 2027 com melhores resultados!
+
+TIMI, [2026.12.21 13:10]
+Por fim, vou dar-vos uma boa notícia.
+
+TIMI, [2026.12.21 13:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79ed6fdf7ab2a87d1d46cac0b7236676de026fa84826e2750317259136f02bff.png)
+[Contexto 2](../../assets/originals/b1aba4ea8dbf32266a221fe470d2ea1114c97fa3d20894c3b6e40777f4087e50.png)
+[Contexto 3](../../assets/originals/2adc833b5c221a7d1484afc22288813f6a375f29123fb9679cbe89a8f38006e6.png)
+[Contexto 4](../../assets/originals/212fc378429ff30648da867033c138cee9835beda02d8ff5f5ba5b86c7ec6335.png)
+[Contexto 5](../../assets/originals/291ae3378fb1ec583ea17055b80d6abb94f6e7e6b2ac8e6bb6d385f4d64bcf6d.png)
+[Contexto 6](../../assets/originals/f169961b7abce2528695fc98bb0be80f06a8853d15b237cd5321a3d29110eaa6.png)
+[Contexto 7](../../assets/originals/d40fcc496b36a6396485f3af094ad2a8d3607cffbc7cc57dc5cb16cebee82152.png)
+[Contexto 8](../../assets/originals/edf06dd2ee3a92d309fe771c8ed9354cea4a725866beb96de8f1c6f749185567.png)
+
+## Bloco 342
+
+[Imagem de contexto](../../assets/originals/f38f2d3f0cfc3163f68bad715a7406b1a772f216c1629663c8049d508dc80950.png)
+
+```text
+Agnalda, [2026.12.21 13:09]
+sim
+
+Ingrid Barros, [2026.12.21 13:09]
+Sim
+
+Ly Viegas, [2026.12.21 13:09]
+sim
+
+Mayeuris, [2026.12.21 13:09]
+ótimo sim
+
+melo, [2026.12.21 13:09]
+Claro
+
+Marilda, [2026.12.21 13:09]
+sim
+
+ismael, [2026.12.21 13:09]
+sim
+
+Yolanda, [2026.12.21 13:09]
+[ Foto ]
+
+marcia, [2026.12.21 13:09]
+sim
+
+Valente, [2026.12.21 13:09]
+sim
+
+Julieta, [2026.12.21 13:09]
+Sim
+
+Pedrosuker, [2026.12.21 13:09]
+estou a trabalhar para isso
+
+Silva, [2026.12.21 13:09]
+dim
+
+Edgar, [2026.12.21 13:09]
+sim
+
+Ray, [2026.12.21 13:09]
+sim
+
+Rita, [2026.12.21 13:09]
+sim
+
+CardosoPT, [2026.12.21 13:09]
+Claro que sim!
+
+Mary B., [2026.12.21 13:09]
+sim
+
+elizangela luz, [2026.12.21 13:09]
+Sim
+
+buba, [2026.12.21 13:09]
+sim
+
+Araújo, [2026.12.21 13:09]
+sim
+
+mariocosta, [2026.12.21 13:09]
+[ Foto ]
+
+Ester Nunes, [2026.12.21 13:09]
+sim
+
+Luiza, [2026.12.21 13:09]
+sim
+
+Luciana, [2026.12.21 13:09]
+Sim
+
+Ana María, [2026.12.21 13:09]
+sim
+
+Lara Carmo, [2026.12.21 13:09]
+Sim
+
+David, [2026.12.21 13:09]
+sim
+
+timiser, [2026.12.21 13:09]
+sim
+
+Wellington, [2026.12.21 13:09]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/edf06dd2ee3a92d309fe771c8ed9354cea4a725866beb96de8f1c6f749185567.png)
+[Contexto 2](../../assets/originals/9a01b365f14b394c687b6cd45538579c717610209308b645c7078b064c3c9372.png)
+[Contexto 3](../../assets/originals/93bcc03584801d86feebfc5b8c231736414dc018b002365b624d38dd731a27e1.png)
+[Contexto 4](../../assets/originals/2a68dec7183f852aefa718179800c61fb73fd1ef13080638e28fd066f990ced9.png)
+[Contexto 5](../../assets/originals/ae5eca76594374978c27b44254eadea6478bbd255cc5dbe6ea9dcfbbb95ca346.png)
+[Contexto 6](../../assets/originals/90ec86209b83b0c6231399bfa41d6ad5d0d417823f4432ee02b4d1dd73bd7a97.png)
+[Contexto 7](../../assets/originals/56790ed27395b496ad89aacccc93eb1fd2245f94d771bb065afd87e0c2415d4c.png)
+[Contexto 8](../../assets/originals/f38f2d3f0cfc3163f68bad715a7406b1a772f216c1629663c8049d508dc80950.png)
+
+## Bloco 343
+
+[Imagem de contexto](../../assets/originals/4f8de21401131f867a63393e85439d2e0877053be14ab899231c1e4677f4af14.png)
+
+```text
+marie pierre, [2026.12.21 13:09]
+Oui
+
+Rita Costa, [2026.12.21 13:09]
+Sim
+
+Dulce, [2026.12.21 13:09]
+quero fazer o meu melhor
+
+Natalya 🌺, [2026.12.21 13:09]
+Sim
+
+Sergio Santos, [2026.12.21 13:09]
+sim
+
+kruz, [2026.12.21 13:09]
+sim
+
+Micaela Meireles, [2026.12.21 13:09]
+sim
+
+Lu, [2026.12.21 13:09]
+sim
+
+Tiago Vila Nova, [2026.12.21 13:09]
+sim
+
+Moacir_Teodoro, [2026.12.21 13:09]
+sim
+
+Sandra de Sá Pereira, [2026.12.21 13:09]
+Sim
+
+Mariana, [2026.12.21 13:09]
+sim
+
+Dias, [2026.12.21 13:09]
+angariar
+
+Casal, [2026.12.21 13:09]
+claro que sim
+
+Eduardo, [2026.12.21 13:09]
+sim
+
+Wilson, [2026.12.21 13:09]
+Sim
+
+Meire, [2026.12.21 13:09]
+lógico
+
+Francisco, [2026.12.21 13:09]
+óbvio
+
+Nicoly Breve, [2026.12.21 13:09]
+Sim
+
+Fénix Infinity, [2026.12.21 13:09]
+Claro que sim
+
+Juvenil, [2026.12.21 13:09]
+sim
+
+Hernani, [2026.12.21 13:09]
+claro que sim
+
+Olinda, [2026.12.21 13:09]
+sim
+
+María, [2026.12.21 13:09]
+sim
+
+Maria, [2026.12.21 13:09]
+sim
+
+Francisco, [2026.12.21 13:09]
+sim
+
+Laura, [2026.12.21 13:09]
+sim
+
+Iolanda V., [2026.12.21 13:09]
+sim
+
+Jesus, [2026.12.21 13:09]
+sim
+
+Carlos, [2026.12.21 13:09]
+sim
+
+Azorianguy, [2026.12.21 13:09]
+sim
+
+Tavares, [2026.12.21 13:09]
+vamos tentar
+
+João Morrão, [2026.12.21 13:09]
+BOM dia caríssimo James
+
+Genuino, [2026.12.21 13:09]
+Sim
+
+Bertha Perez Machiz, [2026.12.21 13:09]
+sim
+
+Agnalda, [2026.12.21 13:09]
+sim
+
+Ingrid Barros, [2026.12.21 13:09]
+Sim
+
+Ly Viegas, [2026.12.21 13:09]
+sim
+
+Mayeuris, [2026.12.21 13:09]
+ótimo sim
+
+melo, [2026.12.21 13:09]
+Claro
+
+Marilda, [2026.12.21 13:09]
+sim
+
+ismael, [2026.12.21 13:09]
+sim
+
+Yolanda, [2026.12.21 13:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f38f2d3f0cfc3163f68bad715a7406b1a772f216c1629663c8049d508dc80950.png)
+[Contexto 2](../../assets/originals/d59b203145b0140947750b1f4de4aa5a77101626573c5a15a4b2b07439338d0f.png)
+[Contexto 3](../../assets/originals/ddcc6777f99cc8225f7867d88e03e104bddc4e6ebc40f40a7a4fb022630d52b2.png)
+[Contexto 4](../../assets/originals/9a670b0547b194a51f1df8c2dfe4a6d057b9bb67386f87346c2f5348afcfbadd.png)
+[Contexto 5](../../assets/originals/10a1342b10ae56884a26b5f9c877cd7304e597bca424eef01eec90deae0a0f26.png)
+[Contexto 6](../../assets/originals/b0780e223abded4c1eaabdd50370f2e7c0bc6d13bff26eaa9fc14c9de2a838d2.png)
+[Contexto 7](../../assets/originals/1d391449540a3f4fdc42357f206ecda66c023327dd265c1b9daa6e5a5f6fb38a.png)
+[Contexto 8](../../assets/originals/4f8de21401131f867a63393e85439d2e0877053be14ab899231c1e4677f4af14.png)
+
