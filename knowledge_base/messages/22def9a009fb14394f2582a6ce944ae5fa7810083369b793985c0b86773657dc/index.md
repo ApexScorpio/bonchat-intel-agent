@@ -2533,3 +2533,226 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/a7582e86bf1c4e9fb7f165f5abb02856f0daefbca1764d1853bb841f4858e39d.png)
 [Contexto 9](../../assets/originals/ceb4ce2c1366053979f2acf668f185af83721cac8c24182ed16eebb76f551bfd.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/21998bf8e537734feedcc5cd6f3a52449d82ef2c58e3d192783021e3da210010.png)
+
+```text
+Ncono, [2026.12.21 20:58]
+presente
+
+Rutinha, [2026.12.21 20:58]
+Boa noite
+
+Amanda, [2026.12.21 20:58]
+Presente
+
+Edgar, [2026.12.21 20:58]
+isto e uma falta de respeito não respeitarem os comunicados
+
+Faber, [2026.12.21 20:58]
+Boa noite
+
+Miranda, [2026.12.21 20:58]
+boa noite
+
+Joao Ferreira, [2026.12.21 20:58]
+Boa noite
+
+Olinda, [2026.12.21 20:58]
+Presente
+
+RPM, [2026.12.21 20:58]
+Presente
+
+Elias, [2026.12.21 20:58]
+BOA noite
+
+jhenifer, [2026.12.21 20:58]
+Boa noite
+
+Paquete, [2026.12.21 20:58]
+presente
+
+Jorge Sousa, [2026.12.21 20:58]
+Boa noite
+
+Freitas, [2026.12.21 20:58]
+💪
+
+Lilly, [2026.12.21 20:58]
+Quem entra aqui não precisa falar olá, boa noite Boa….. todos estamos visíveis para todos🙏🙌@todos
+
+Edgar, [2026.12.21 20:58]
+[ Foto ]
+
+Ketiene, [2026.12.21 20:58]
+boa noite
+
+Lucia, [2026.12.21 20:58]
+Boa noite
+
+Edgar, [2026.12.21 20:59]
+[ Foto ]
+
+Edgar, [2026.12.21 20:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ceb4ce2c1366053979f2acf668f185af83721cac8c24182ed16eebb76f551bfd.png)
+[Contexto 2](../../assets/originals/9be87572676d19bd980495c4d3a342dffc59645a37fad5be0bfc1ce5f9d43de3.png)
+[Contexto 3](../../assets/originals/cb2006a9a87f840668f58e736f6b23541eaf59663bc7ebf5c8906644ac05cfb8.png)
+[Contexto 4](../../assets/originals/acce4b240b41b20be257f92e5254f69ca5f3dc1a8733ef367f848656659a0a1f.png)
+[Contexto 5](../../assets/originals/382968a94a996c8c345d33427ba637b42b650493ead91000655f1e7352e3f37d.png)
+[Contexto 6](../../assets/originals/c8f63187760343f961ea76ab3183718f0b19a95c936da1b53fa1f4e70ca8fbb4.png)
+[Contexto 7](../../assets/originals/de35ea3ec9d40668642ae8b52894a2b2790e27b34a5445f1d4c75dee8f0b50bb.png)
+[Contexto 8](../../assets/originals/21998bf8e537734feedcc5cd6f3a52449d82ef2c58e3d192783021e3da210010.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/6840d606a7ad1a042f2c6be66ea8325400861a7ab96f29d914df40395a6f3cd8.png)
+
+```text
+Sue, [2026.12.21 20:56]
+Olá
+
+Ciso, [2026.12.21 20:56]
+Boa noite
+
+Balde, [2026.12.21 20:57]
+Olá
+
+Solanje, [2026.12.21 20:57]
+Oi
+
+Lilly, [2026.12.21 20:57]
+Concordo totalmente com vc, isso é muito cansativo e nus impedi de ver os códigos de premias mais rápido 🤦‍♀️
+
+Yolanda, [2026.12.21 20:57]
+[ Foto ]
+
+SiriusBar, [2026.12.21 20:57]
+[ Foto ]
+
+Rui, [2026.12.21 20:57]
+Boa noite
+
+Fernandes, [2026.12.21 20:57]
+Boa noite
+
+Faria, [2026.12.21 20:58]
+boa noite
+
+Soares, [2026.12.21 20:58]
+Boa noite
+
+Jorge Falcao, [2026.12.21 20:58]
+Presente
+
+Ana Silva, [2026.12.21 20:58]
+Boa noite
+
+Mihai Andrei, [2026.12.21 20:58]
+Boa noite!
+
+Vicente, [2026.12.21 20:58]
+Boa noite
+
+Davi, [2026.12.21 20:58]
+boas
+
+Ncono, [2026.12.21 20:58]
+presente
+
+Rutinha, [2026.12.21 20:58]
+Boa noite
+
+Amanda, [2026.12.21 20:58]
+Presente
+
+Edgar, [2026.12.21 20:58]
+isto e uma falta de respeito não respeitarem os comunicados
+
+Faber, [2026.12.21 20:58]
+Boa noite
+
+Miranda, [2026.12.21 20:58]
+boa noite
+
+Joao Ferreira, [2026.12.21 20:58]
+Boa noite
+
+Olinda, [2026.12.21 20:58]
+Presente
+
+RPM, [2026.12.21 20:58]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21998bf8e537734feedcc5cd6f3a52449d82ef2c58e3d192783021e3da210010.png)
+[Contexto 2](../../assets/originals/88591f4532f23cffd429ec2ad66ace9e85064e10b4b720af77a602f2d1ce1cee.png)
+[Contexto 3](../../assets/originals/4b574a7c9fd5edb93f83581875f308d8e09c64882fd3779c209375ab6bbbe419.png)
+[Contexto 4](../../assets/originals/05186e565e253d624316d42ad17a698a0dc5a7c350320f95c1245872592d8e31.png)
+[Contexto 5](../../assets/originals/d8e927085723ce13336bd718b9b62ce9d2cdebebbb75e2df3fc00f28bb5e27c2.png)
+[Contexto 6](../../assets/originals/c9fdcaf5e6b20b62b58b983ebc2da3a30fb6bf224b8244b5d91addca436d90b8.png)
+[Contexto 7](../../assets/originals/1a46c06e479c6cf587e6c2427a404664b5d3a48cc4b475f1647a4a5cdf2bc758.png)
+[Contexto 8](../../assets/originals/6840d606a7ad1a042f2c6be66ea8325400861a7ab96f29d914df40395a6f3cd8.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/01c11dce1a22538cddf23dad3932779633a21a270575b9d941e1730ef4e487bc.png)
+
+```text
+Ana Paula, [2026.12.21 20:56]
+[ Foto ]
+
+Aulela, [2026.12.21 20:56]
+presente para a reunião
+
+ira, [2026.12.21 20:56]
+[ Foto ]
+
+ira, [2026.12.21 20:56]
+[ Foto ]
+
+Jô Menezes, [2026.12.21 20:56]
+😍
+
+YuliaChu, [2026.12.21 20:56]
+Hola!
+
+Yolanda, [2026.12.21 20:56]
+eu não ganhei o sorteio na equipa de elite 
+mas ganhei experiência e vontade de crescer muito mais junto com a Timi
+
+Sue, [2026.12.21 20:56]
+Olá
+
+Ciso, [2026.12.21 20:56]
+Boa noite
+
+Balde, [2026.12.21 20:57]
+Olá
+
+Solanje, [2026.12.21 20:57]
+Oi
+
+Lilly, [2026.12.21 20:57]
+Concordo totalmente com vc, isso é muito cansativo e nus impedi de ver os códigos de premias mais rápido 🤦‍♀️
+
+Yolanda, [2026.12.21 20:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6840d606a7ad1a042f2c6be66ea8325400861a7ab96f29d914df40395a6f3cd8.png)
+[Contexto 2](../../assets/originals/06c3ff0501c83e9daacd9829e5922682f5f12603b14399e246615c9d273e2243.png)
+[Contexto 3](../../assets/originals/962ae9607511ecb7d9cc63b10f38492e4db38d5ae4f65aba59077900bb5740d6.png)
+[Contexto 4](../../assets/originals/6d0bcff6aed1fea87a2a25d0c0c19a3438f2a7e45f75c6e968d9d8c773ef4506.png)
+[Contexto 5](../../assets/originals/3c8cde578fb4b4cd1998563a282f5db0ef8ffb6db40dddb4c2a753f77c8fa08f.png)
+[Contexto 6](../../assets/originals/c918f97f1500041ef3ab27c746c9c35f82fa2d3977d65098fbf1c2125b1689a9.png)
+[Contexto 7](../../assets/originals/6f402af3fbce16aee0382dc1e207da486361ae9dadbd5325c6a2a4f5693ccde1.png)
+[Contexto 8](../../assets/originals/01c11dce1a22538cddf23dad3932779633a21a270575b9d941e1730ef4e487bc.png)
+
