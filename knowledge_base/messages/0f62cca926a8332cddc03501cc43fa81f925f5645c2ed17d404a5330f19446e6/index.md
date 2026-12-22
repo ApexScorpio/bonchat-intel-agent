@@ -20191,3 +20191,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d3aba965193e507c22ba31a8b36d8a46d703554ae7b7b9adb7680af5a5f2f929.png)
 [Contexto 8](../../assets/originals/b7f0606400cd2dc3701f9af3894b4db322113be90656c84537c55993e115b6a0.png)
 
+## Bloco 375
+
+[Imagem de contexto](../../assets/originals/3397aafa72bd7fd7aa6680b789b02700ba5e9dd0cb744405d67c003fa03499a1.png)
+
+```text
+TIMI--NO.08, [2026.12.21 11:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:11]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 11:11]
+Quanto às despesas resultantes da organização do jantar, a TIMI procederá ao reembolso total de acordo com o plano previamente aprovado e confirmado.
+
+TIMI--NO.08, [2026.12.21 11:12]
+Antes de organizarem a atividade, solicitam, por favor, ao vosso gestor que apresentem antecipadamente o pedido, indicando a hora, o local, o número de participantes e as despesas previstas, para que o gestor vos possa ajudar a planear a atividade, a preparar o orçamento e a coordenar a organização.
+
+TIMI--NO.08, [2026.12.21 11:12]
+Que o Natal seja não só um momento de reunião e bênção, mas também uma oportunidade para fortalecer laços, partilhar crescimento e perspetivar o futuro!
+
+TIMI--NO.08, [2026.12.21 11:12]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:13]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:13]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+CarlosVarela, [2026.12.21 11:26]
+boas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/60f704909a65d2b0b939b6310e802e5d213d548886254fb178e7b191d10c4baa.png)
+[Contexto 2](../../assets/originals/b53b3fb69c090247130f0fcc34a0e0e853703efd58a15224743a4aaffda2fbf1.png)
+[Contexto 3](../../assets/originals/4f766bc5d5bd13c3308a3bc172a48c27598e905f3d4bc225cc92d8c16e2c1a67.png)
+[Contexto 4](../../assets/originals/9b15cd49005d67bfaf4779d544c39348698f1f16a4185957ade23b46fcc0184d.png)
+[Contexto 5](../../assets/originals/5dd88a2640f4e298769959d6f1d9b9ebe934d77e8d5f4ea68cb851f859d13db5.png)
+[Contexto 6](../../assets/originals/1897e3aece1a61b4750b15c538509f4c041b1edd65b7e8bf770beea60338210d.png)
+[Contexto 7](../../assets/originals/015a619c08cc8f62a577e89334a94a46ea1134784b66de348a70086a369c4cf2.png)
+[Contexto 8](../../assets/originals/3aad19afba44a1d702d34b945dcb3ed5787afa0ea83f7084d3fe71a579fccf76.png)
+[Contexto 9](../../assets/originals/3397aafa72bd7fd7aa6680b789b02700ba5e9dd0cb744405d67c003fa03499a1.png)
+
+## Bloco 376
+
+[Imagem de contexto](../../assets/originals/c5d9d7658735d5efb23d61ea21c635a08b5fa04ba6ec8a1859591255c70f258c.png)
+
+```text
+TIMI--NO.08, [2026.12.21 11:09]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:10]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:10]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:10]
+Com a aproximação do Natal, podem também convidar os vossos familiares, amigos e até colegas de trabalho para organizar em conjunto um jantar caloroso e agradável. 🎄
+
+TIMI--NO.08, [2026.12.21 11:10]
+Enquanto desfrutam da comida e celebram a festa, podem partilhar as experiências, o crescimento e as mudanças do ano que passou, trocar as conquistas de cada um e falar sobre as expectativas e os planos para o novo ano.
+
+TIMI--NO.08, [2026.12.21 11:10]
+Se os amigos estiverem interessados na TIMI, podem também aproveitar a oportunidade para partilhar as vossas experiências reais, apresentar objetivamente as informações relevantes e respeitar as ideias e escolhas de cada pessoa.
+
+TIMI--NO.08, [2026.12.21 11:11]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:11]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2226992a6ccbbc1c7efa979931160506ee545e29f00ade72cb2502902c453790.png)
+[Contexto 2](../../assets/originals/1f2edffe859cd33ad1276da25aa13ac0a402e4084485dfffedb9848751927640.png)
+[Contexto 3](../../assets/originals/6edc743373ae121c4baa056c2777d3a27d0868b44e30ab45db307018f6e32991.png)
+[Contexto 4](../../assets/originals/0455500b99186651db31869be11e8e2e02bf6e6396182fcd9009503fff4bb951.png)
+[Contexto 5](../../assets/originals/89e0a6fd55486352a7eb0902275c49fdb8ff8449dea861e3ae9a11cce4ed2e9f.png)
+[Contexto 6](../../assets/originals/5741e266a295164164a1dd2ebc97d365a33dadb8fe30b4e335377f5875d12b3e.png)
+[Contexto 7](../../assets/originals/1d62ae239ee605fd73831085817e7dd508ac8cb10234faefa1c4d628a00fc54b.png)
+[Contexto 8](../../assets/originals/a738038b93b700815b853ba73599665914b24e707fd58b90b5e42bdcd9a9dc39.png)
+[Contexto 9](../../assets/originals/c5d9d7658735d5efb23d61ea21c635a08b5fa04ba6ec8a1859591255c70f258c.png)
+
