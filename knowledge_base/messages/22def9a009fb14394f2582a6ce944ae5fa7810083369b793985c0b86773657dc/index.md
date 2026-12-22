@@ -4412,3 +4412,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/154a42a8ef6b2b97cbfe4a2d978923e86fb44edb27e42a44fb6e6d22a9421524.png)
 [Contexto 8](../../assets/originals/e2c8d89ea9aa5c567573ceb2ee2d165af1d9dfa0790f4d844e7cb5048931163a.png)
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/1dc8f940423efcc8e392886f9d4b40034d3cf9b470adc37d6411d5d30de17102.png)
+
+```text
+Aliona, [2026.12.21 20:10]
+[ Foto ]
+
+Lopes, [2026.12.21 20:10]
+[ Foto ]
+
+Davi, [2026.12.21 20:10]
+Ótima a reunião
+
+ira, [2026.12.21 20:10]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.21 20:10]
+[ Foto ]
+
+fil4u, [2026.12.21 20:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a8124cb882d2f2db5104ad3d0cdfcc616a089436119abe864c983b36ca5ffff.png)
+[Contexto 2](../../assets/originals/59cebda02f3ea95a8280333a5158d8b9b93609834434690b034f1f2012623c8d.png)
+[Contexto 3](../../assets/originals/eb549cca019780e1beca632ffeb28087455c96db6cc7f2848dbd35684e263e3a.png)
+[Contexto 4](../../assets/originals/01eb97fee196c60719f0042fc0fdedde6576d0dc9f5df98d5e82085c06bd2622.png)
+[Contexto 5](../../assets/originals/affe33fca55cb66ed13cca4753f20846853d6934e4c8f680b1e59e28b0545560.png)
+[Contexto 6](../../assets/originals/72ff596815ccd3aa38f4bdec31c06500a6315490ff247067234244ab8a6fd4a4.png)
+[Contexto 7](../../assets/originals/c68222e236cbf6775a83b5b4c2641e91f112b8d9217fc07fec095b8fe94bb2bc.png)
+[Contexto 8](../../assets/originals/1dc8f940423efcc8e392886f9d4b40034d3cf9b470adc37d6411d5d30de17102.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/30f5c299341fde6cdff8160dff4401d88540e81cb3745cfc3c13a703bdaeae92.png)
+
+```text
+Lucia, [2026.12.21 20:10]
+[ Foto ]
+
+Conceição, [2026.12.21 20:10]
+[ Foto ]
+
+Flávio, [2026.12.21 20:10]
+A nossa deve ser mais tarde
+
+Reji🇧🇷🌹, [2026.12.21 20:10]
+[ Foto ]
+
+Lopes, [2026.12.21 20:10]
+[ Foto ]
+
+Algarvio29, [2026.12.21 20:10]
+A que horas a reunião?
+
+paka, [2026.12.21 20:10]
+Vamos malta é tudo para cima toca a andar
+
+Rafaela Gonçalves, [2026.12.21 20:10]
+James Vick o melhor gestor do ano!!!
+
+PHMLEITAO, [2026.12.21 20:10]
+Excelente reunião e obrigado pelo alinhamento!!
+
+Luiza, [2026.12.21 20:10]
+Força Alexey💪💪
+
+Lu, [2026.12.21 20:10]
+Excelente
+
+Aliona, [2026.12.21 20:10]
+[ Foto ]
+
+Lopes, [2026.12.21 20:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1dc8f940423efcc8e392886f9d4b40034d3cf9b470adc37d6411d5d30de17102.png)
+[Contexto 2](../../assets/originals/54bb0da6075663b01f8c7b79d81e3c297191d15a13ac0f8dbc871861ab20085b.png)
+[Contexto 3](../../assets/originals/dc64b01b45efdec3d2c86c9510341f93b29d06db2650d211698ac1efc4031583.png)
+[Contexto 4](../../assets/originals/f702364556b51749b983957442ebb80dfd2cc50162aaed9fab58a55a16a2e8b0.png)
+[Contexto 5](../../assets/originals/53af07c8afa7b706a5c2ca8c13fc60c5650304fe7a908ffbab0ae6a930d5ccd0.png)
+[Contexto 6](../../assets/originals/1558b777f627fab548a2dee1dddbfb52b73ff3a616f6e12edbfbaf51f89d9b2d.png)
+[Contexto 7](../../assets/originals/543bec62b643a809a11b5a4ccf95962bd44de8092e21ff12fc74b0c660cfb890.png)
+[Contexto 8](../../assets/originals/30f5c299341fde6cdff8160dff4401d88540e81cb3745cfc3c13a703bdaeae92.png)
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/c42bac89bb5fb7611bdda5e423788805caf68318ca00c0f547cf5a2826e1f045.png)
+
+```text
+Neuza Alexandra, [2026.12.21 20:10]
+[ Foto ]
+
+Flávio, [2026.12.21 20:10]
+A reunião agora é só para agentes
+
+Rodrigo Carvalho, [2026.12.21 20:10]
+[ Foto ]
+
+Dhon, [2026.12.21 20:10]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.21 20:10]
+[ Foto ]
+
+Lucia, [2026.12.21 20:10]
+[ Foto ]
+
+Conceição, [2026.12.21 20:10]
+[ Foto ]
+
+Flávio, [2026.12.21 20:10]
+A nossa deve ser mais tarde
+
+Reji🇧🇷🌹, [2026.12.21 20:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30f5c299341fde6cdff8160dff4401d88540e81cb3745cfc3c13a703bdaeae92.png)
+[Contexto 2](../../assets/originals/5b0076cddea510a20650607f572aceb54f02d72b8bc3e40f6da172cf78958c57.png)
+[Contexto 3](../../assets/originals/877e8a5ff16e6fe2b5f922997d6ce3d1d780b62f5e225f7132e312c24bca9f96.png)
+[Contexto 4](../../assets/originals/176d18f8ef28de0f9f9260a9402b9ee49874ea85273f91741e98d744d7ae53fb.png)
+[Contexto 5](../../assets/originals/1bbd8e3a883e63442bdc71377ee63a3555c2ce655461fd6fc8a2599a5212dbc2.png)
+[Contexto 6](../../assets/originals/c3df9ed048d4c97b809da8280d3f797c27d731c5bb4c95a6d8baf7ce5364a575.png)
+[Contexto 7](../../assets/originals/8baca91dc4821e68247a860a2a8b2d9d4d4e87486479b5291f70bab2c9d036ef.png)
+[Contexto 8](../../assets/originals/c42bac89bb5fb7611bdda5e423788805caf68318ca00c0f547cf5a2826e1f045.png)
+
