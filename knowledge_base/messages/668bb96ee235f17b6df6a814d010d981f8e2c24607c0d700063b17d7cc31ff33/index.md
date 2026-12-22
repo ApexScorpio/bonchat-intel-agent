@@ -12891,3 +12891,183 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f9b68af3cb624b2e6d2bfeec3021f166b1b609905a40eb351bab43c6e8f5175e.png)
 [Contexto 8](../../assets/originals/5e562601d2414110a72fd2df17fee80ae22b70e3380c128824a6624a31b78622.png)
 
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/99305eda0da3b28b42511e2c9034760fc4b0f0b998cbc98b849b0d6ab8204c44.png)
+
+```text
+costa, [2026.12.21 16:23]
+[ Foto ]
+
+edmar, [2026.12.21 16:23]
+1.47
+
+Patrícia, [2026.12.21 16:23]
+0.88
+
+carlos, [2026.12.21 16:24]
+[ Foto ]
+
+edmar, [2026.12.21 16:24]
+me ajuda ai qual o final é premiado??
+
+Thailla, [2026.12.21 16:24]
+[ Foto ]
+
+Ladir, [2026.12.21 16:24]
+[ Foto ]
+
+Juvenil, [2026.12.21 16:25]
+final 68 pro premio
+
+carlos, [2026.12.21 16:25]
+Se for os 2 últimos números, então seria 07
+
+Juvenil, [2026.12.21 16:25]
+não 68
+
+silva, [2026.12.21 16:26]
+parabéns
+
+Sérgio, [2026.12.21 16:26]
+68 é o número da recompensa da sorte de hoje
+
+PADRINHO, [2026.12.21 16:26]
+O n.⁰ 68 se foste premiada tira um print e envia para o teu gestor
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e562601d2414110a72fd2df17fee80ae22b70e3380c128824a6624a31b78622.png)
+[Contexto 2](../../assets/originals/be853072ddabf7a6d59907c3b3355cec046d6a1b6fed0f9ca3bbe90ebf94c430.png)
+[Contexto 3](../../assets/originals/fb1d89cbf4ce2b9e0fdbe6329f9466a155e1df5643a3a0ac24cc480c6c6208bf.png)
+[Contexto 4](../../assets/originals/4f95d87cb138585c4a197e2d4d9c15fe19fbb9e7e4d018db0edfa9d8c028d0b9.png)
+[Contexto 5](../../assets/originals/58d35a9e818f844bb492352d1d5c9a8541ac9a8fa876a9211d20f04a6874a057.png)
+[Contexto 6](../../assets/originals/a562843dcddba98c8f4a99dff395a8475abcca93a36af1d79f3868a8aa63143a.png)
+[Contexto 7](../../assets/originals/9f4651b85ced190bff261bc0bfb879c2b16e6aed7abe46fbc63d9322bf7c3fcb.png)
+[Contexto 8](../../assets/originals/99305eda0da3b28b42511e2c9034760fc4b0f0b998cbc98b849b0d6ab8204c44.png)
+
+## Bloco 253
+
+[Imagem de contexto](../../assets/originals/c9d6fec577885888b892105d7b442ba94affde1730c1a3d648632dacbe8ac104.png)
+
+```text
+Cleiton Lourenço, [2026.12.21 16:20]
+[ Foto ]
+
+João Montes, [2026.12.21 16:21]
+[ Foto ]
+
+carlos, [2026.12.21 16:21]
+Mas o final foi 07?
+
+João Montes, [2026.12.21 16:22]
+Agradeço ao Theodore por realizar mais um reembolso de um café obrigado 🙏🏻
+
+edmar, [2026.12.21 16:22]
+[ Foto ]
+
+costa, [2026.12.21 16:23]
+[ Foto ]
+
+edmar, [2026.12.21 16:23]
+1.47
+
+Patrícia, [2026.12.21 16:23]
+0.88
+
+carlos, [2026.12.21 16:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/99305eda0da3b28b42511e2c9034760fc4b0f0b998cbc98b849b0d6ab8204c44.png)
+[Contexto 2](../../assets/originals/89677d2a43828428a83f50548e222567f3e938ca872df871ed96219ab989b9dc.png)
+[Contexto 3](../../assets/originals/8332bed7aa1b05446758ba6046049f81ff85fc96a429a44e24f887c77bb84c3c.png)
+[Contexto 4](../../assets/originals/8fb573e6103be481c69631e4cb476b3c82d10eb350159d8d0ae5870d770dbb32.png)
+[Contexto 5](../../assets/originals/7023b19bbea1d224db06043814a8a3220a23cb5b3eda5c6c81b3106016e67858.png)
+[Contexto 6](../../assets/originals/f9a1ca94fc5eadb589ac9acca4e0cea6a75fef7ec71c19807dc588cd11687f55.png)
+[Contexto 7](../../assets/originals/01c274bed41b5c41093aefc11ba63fbf7813e0267c3c26dd7ac9ecebc9c0b17e.png)
+[Contexto 8](../../assets/originals/4f9cbb832000d1500cea0df711aee2ef7eb6d74938a3046714c5ce98f490f6ab.png)
+[Contexto 9](../../assets/originals/c9d6fec577885888b892105d7b442ba94affde1730c1a3d648632dacbe8ac104.png)
+
+## Bloco 254
+
+[Imagem de contexto](../../assets/originals/a43a37eca7f1c8aff9aee36248e24a731b1a7a320b60e242e0ad7e2b05dc6dba.png)
+
+```text
+Elisabete Fernanda, [2026.12.21 16:19]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.21 16:19]
+hoje fui a contemplada
+
+Elisabete Fernanda, [2026.12.21 16:19]
+vou ganhar mais 10 usdt
+
+Elisabete Fernanda, [2026.12.21 16:20]
+já vou cobrar ao meu gestor kkk
+
+Cleo, [2026.12.21 16:20]
+[ Foto ]
+
+Marie, [2026.12.21 16:20]
+[ Foto ]
+
+Cleiton Lourenço, [2026.12.21 16:20]
+[ Foto ]
+
+João Montes, [2026.12.21 16:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c9d6fec577885888b892105d7b442ba94affde1730c1a3d648632dacbe8ac104.png)
+[Contexto 2](../../assets/originals/b35e1ecb10d81540e7e58a73d1e49f048cf80d51e8307ecb9b8b8cbaf088b4f0.png)
+[Contexto 3](../../assets/originals/356aef94bc3d6c6c7c05327e4a4f6f92f8815d86dc02db871920ebf300a2081a.png)
+[Contexto 4](../../assets/originals/834d4d3f09ec050597097fc8e60aca6de7242b4f743fe9cc8bb2794adb87b470.png)
+[Contexto 5](../../assets/originals/39fd11aa0d0a0cff067151e609db595b887a95c5ab2eb8d5d14e7ad9f0aa0ed4.png)
+[Contexto 6](../../assets/originals/c0c5bfb4766cb4709108d9978e8e34edcb760c3ddae4b0490b5144929424ee40.png)
+[Contexto 7](../../assets/originals/b2af4fb407b8d8a0efeaa013d84c585278f725ba16a1f9d1c58341ce8a4ca702.png)
+[Contexto 8](../../assets/originals/a43a37eca7f1c8aff9aee36248e24a731b1a7a320b60e242e0ad7e2b05dc6dba.png)
+
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/c5f61e415ae5d352edeb32a119ae820ffc58f69417e3b41f36a9404c0daa3c30.png)
+
+```text
+fabiane, [2026.12.21 16:18]
+[ Foto ]
+
+Eduardo, [2026.12.21 16:18]
+[ Foto ]
+
+Barbosa, [2026.12.21 16:19]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.21 16:19]
+[ Foto ]
+
+Elisabete Fernanda, [2026.12.21 16:19]
+hoje fui a contemplada
+
+Elisabete Fernanda, [2026.12.21 16:19]
+vou ganhar mais 10 usdt
+
+Elisabete Fernanda, [2026.12.21 16:20]
+já vou cobrar ao meu gestor kkk
+
+Cleo, [2026.12.21 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2926dac691149051b6f5c9419b634966a99141bf5876ec48016ec58c58db0441.png)
+[Contexto 2](../../assets/originals/81a550265b048be0d110e3a833d0bf4e01d678837e4e6382b04c217bd6ad549c.png)
+[Contexto 3](../../assets/originals/8eb0783710aeab8197e8384e4a3e0e8b0b496a03eee5a9f81189c99f846c306d.png)
+[Contexto 4](../../assets/originals/c3b1226534682cd0cf68655cd98e2228e3df135c1aedd4e65c57e3582fe1209f.png)
+[Contexto 5](../../assets/originals/70fcd04d8d38fbf0a8dbd4b1fdc01a74ad82fac9a2260b6475e9de843cb520d1.png)
+[Contexto 6](../../assets/originals/86a24aebd2d20bf1dd66d0b404493968feb30958aa363a468384a94a4921a6bf.png)
+[Contexto 7](../../assets/originals/53f5e5f9dbb15ec3dfe7fae3c038677b51669abda2fac63e2c7b50285ca2c67b.png)
+[Contexto 8](../../assets/originals/f2de82a2d6aa9a8270d4a05fb5feaf6a79104f669fcd3af4f352d7651fa7c8d9.png)
+[Contexto 9](../../assets/originals/c5f61e415ae5d352edeb32a119ae820ffc58f69417e3b41f36a9404c0daa3c30.png)
+
