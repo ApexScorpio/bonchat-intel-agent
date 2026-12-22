@@ -1817,3 +1817,246 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dc4b20d12f665b3e3f0a18b3c25529c386e7b2b348226309d43756a539171ec2.png)
 [Contexto 8](../../assets/originals/ab28eef630a7637ed9e5cc98dc3bcf65933efe32829e03e1c5e0ef8dfafc357c.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/3b592c1a1bca17f22fbc2f8d686aef31f7e7474b8f22116b7f6bcef7f3673e10.png)
+
+```text
+Andreia Lima, [2026.12.21 21:44]
+039
+
+Alis, [2026.12.21 21:44]
+0.62 Obrigada
+
+Ilto, [2026.12.21 21:44]
+0.8 kkkk
+
+Marisa Ferreira, [2026.12.21 21:44]
+0.47
+
+Lucas, [2026.12.21 21:44]
+👍
+
+Fernanda, [2026.12.21 21:44]
+0.46
+
+Olga, [2026.12.21 21:44]
+0.44 obrigada
+
+Sandra Silva, [2026.12.21 21:44]
+0.99
+
+oliveira, [2026.12.21 21:44]
+0.85
+
+Neves, [2026.12.21 21:44]
+0.63
+
+silva, [2026.12.21 21:44]
+[ Foto ]
+
+renato, [2026.12.21 21:44]
+[ Foto ]
+
+Tiago, [2026.12.21 21:44]
+0.79
+
+Diogo maia, [2026.12.21 21:44]
+Obrigado
+
+karen, [2026.12.21 21:44]
+0.89
+
+Anna Sofia, [2026.12.21 21:44]
+0.13
+
+Ncono, [2026.12.21 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab28eef630a7637ed9e5cc98dc3bcf65933efe32829e03e1c5e0ef8dfafc357c.png)
+[Contexto 2](../../assets/originals/e8699f70b04e50122107ab86306a9306911e5ae543a1efea5fab5ed7001fd495.png)
+[Contexto 3](../../assets/originals/a8b557396659ee8944e9737ed19e14919ca5041f499059e15cc88b4ba8c19b94.png)
+[Contexto 4](../../assets/originals/7a79acf0cf44e07d26620fa43119ab3076f4290de6c24e5ff2b9c174b6ff91c6.png)
+[Contexto 5](../../assets/originals/2bcda415d6b721047a7f1dadabf64d5d9a435b8f4ab9dfbfc654b36e88765568.png)
+[Contexto 6](../../assets/originals/20447937e64306087c8c3e5b21cd8528a332d0f6b51327feb9fb0eaa8399c8f5.png)
+[Contexto 7](../../assets/originals/6071a6d31bd82341478c5164020525e3a8fce308a68d47c6c7f7556d81b5e6f6.png)
+[Contexto 8](../../assets/originals/3b592c1a1bca17f22fbc2f8d686aef31f7e7474b8f22116b7f6bcef7f3673e10.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/1353093380d765ea026eab93a43458cdae8a1fbd9653efed9fe55ee504b72cb1.png)
+
+```text
+iara isidro, [2026.12.21 21:44]
+0.67 quase
+
+LenaMoreira, [2026.12.21 21:44]
+0.41
+
+simone, [2026.12.21 21:44]
+0.96
+
+Costa, [2026.12.21 21:44]
+0.41
+
+JAIME, [2026.12.21 21:44]
+.39
+
+Edmilson, [2026.12.21 21:44]
+[ Foto ]
+
+Wesley, [2026.12.21 21:44]
+0,75
+
+YARA VARELA, [2026.12.21 21:44]
+0.29
+
+Paulo Ramalho, [2026.12.21 21:44]
+0.27
+
+Priscila, [2026.12.21 21:44]
+0,62 Obrigada
+
+Carlos, [2026.12.21 21:44]
+[ Foto ]
+
+Jhonatan, [2026.12.21 21:44]
+0.25
+
+Fábio, [2026.12.21 21:44]
+0.59🙏
+
+MGouveia, [2026.12.21 21:44]
+0.67
+
+Nuno Soares, [2026.12.21 21:44]
+0.06
+
+António, [2026.12.21 21:44]
+0.27
+
+Marlon BRASIL, [2026.12.21 21:44]
+0,06
+
+Andreia Lima, [2026.12.21 21:44]
+039
+
+Alis, [2026.12.21 21:44]
+0.62 Obrigada
+
+Ilto, [2026.12.21 21:44]
+0.8 kkkk
+
+Marisa Ferreira, [2026.12.21 21:44]
+0.47
+
+Lucas, [2026.12.21 21:44]
+👍
+
+Fernanda, [2026.12.21 21:44]
+0.46
+
+Olga, [2026.12.21 21:44]
+0.44 obrigada
+
+Sandra Silva, [2026.12.21 21:44]
+0.99
+
+oliveira, [2026.12.21 21:44]
+0.85
+
+Neves, [2026.12.21 21:44]
+0.63
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b592c1a1bca17f22fbc2f8d686aef31f7e7474b8f22116b7f6bcef7f3673e10.png)
+[Contexto 2](../../assets/originals/1911ab553f47a7132d054b0f240dbfae239f0ad1a8298df8f679b1acd47e1c22.png)
+[Contexto 3](../../assets/originals/19bee646804b80952f1704ee973af3a89c69facfa8fec4ba5a2fad9556b88f18.png)
+[Contexto 4](../../assets/originals/1c1976deb456c0fac9860b4616bb8a18e5615a140a915f434ae4b7a3f31ef4f9.png)
+[Contexto 5](../../assets/originals/4dafdaf03eff908d53623280fae9a53f9616c99ea17372bd9d30772b729e6f7f.png)
+[Contexto 6](../../assets/originals/6142797a13b9823dfd425650e252124c3dc742e738b2ccb95c1681c09058ac42.png)
+[Contexto 7](../../assets/originals/c516702058379b6d0103b19c2b580926e3538bdf4c8d7e3fbb1d6654a81e1e65.png)
+[Contexto 8](../../assets/originals/1353093380d765ea026eab93a43458cdae8a1fbd9653efed9fe55ee504b72cb1.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/23b66e2d8cafa9b8f688a19396eb8893741876adfd2cfa64e8f708e43d61268f.png)
+
+```text
+Theodore, [2026.12.21 21:39]
+Ultimamente todos têm tido um bom desempenho, por isso decidi acrescentar uma recompensa: quem tiver o número a terminar em 33 também pode receber um perfume no valor de 50 dólares.
+
+Theodore, [2026.12.21 21:44]
+Código de troca da sorte: 374040.
+
+HelderTeixeira, [2026.12.21 21:44]
+Obrigado
+
+Vanessa Cardoso, [2026.12.21 21:44]
+[ Foto ]
+
+Papi, [2026.12.21 21:44]
+0.11
+
+Bruna Mendes, [2026.12.21 21:44]
+0.71
+
+Daisy, [2026.12.21 21:44]
+0,95
+
+Sirlei Aparecida Silva, [2026.12.21 21:44]
+[ Foto ]
+
+Lucas Leal, [2026.12.21 21:44]
+0.38
+
+Armando, [2026.12.21 21:44]
+0.96
+
+lorena, [2026.12.21 21:44]
+obrigada
+
+MarcoGaspar, [2026.12.21 21:44]
+0.59
+
+Tatss, [2026.12.21 21:44]
+0,21
+
+Marcia, [2026.12.21 21:44]
+0.51
+
+Daisy, [2026.12.21 21:44]
+Obrigada
+
+iara isidro, [2026.12.21 21:44]
+0.67 quase
+
+LenaMoreira, [2026.12.21 21:44]
+0.41
+
+simone, [2026.12.21 21:44]
+0.96
+
+Costa, [2026.12.21 21:44]
+0.41
+
+JAIME, [2026.12.21 21:44]
+.39
+
+Edmilson, [2026.12.21 21:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1353093380d765ea026eab93a43458cdae8a1fbd9653efed9fe55ee504b72cb1.png)
+[Contexto 2](../../assets/originals/3ca808da3399f0373595461940e1936bb8b5e4d7a4f1b36e3ddd8458341a6aed.png)
+[Contexto 3](../../assets/originals/56bfa68806eed8602f8a2f65d623fae49e6b264a84146eff0595a52ecf7f3745.png)
+[Contexto 4](../../assets/originals/eaa6480270663ba2b38f42af11e0e494734689157c539bc0bd3279506abbbe35.png)
+[Contexto 5](../../assets/originals/fbb2e8c3f4878275c1006c1ef0dd268b5ea01252e82070cccf0c70be4089c8ba.png)
+[Contexto 6](../../assets/originals/8a07d71519f866a7f0afb7e99480812c1461fb95d05cbca771b8f75d2459938a.png)
+[Contexto 7](../../assets/originals/11391e4fb0c8ec45474d2cf9e259e03474c89369bfde2aee40fd64472812b94c.png)
+[Contexto 8](../../assets/originals/23b66e2d8cafa9b8f688a19396eb8893741876adfd2cfa64e8f708e43d61268f.png)
+
