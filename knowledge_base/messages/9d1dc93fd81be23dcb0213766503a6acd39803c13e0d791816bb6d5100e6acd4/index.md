@@ -610,3 +610,175 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4ff2b31c1f236c6cf644f89fc3b4ab1bd9e68849b20598720976f05d1717fe6c.png)
 [Contexto 8](../../assets/originals/1933e45df2e4a8553e1676b77f2828fbba35a9ad3081b931844e8c68dca20f36.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/7d53413e76dabca904f8af33e2569b9a82158fbc5ba786e9f8a4773f8c420ce4.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 20:16]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 74 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.21 20:16]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+nanda, [2026.12.21 20:16]
+estou tentando porém está dando erro
+
+Susana, [2026.12.21 20:17]
+Preciso de ajuda, o meu depósito não chegou a minha conta MALL.
+
+Sérgio, [2026.12.21 20:18]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 20:18]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 20:18]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 88 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Fátima Pires, [2026.12.21 20:20]
+[ Foto ]
+
+Binhanquerem, [2026.12.21 20:20]
+Não estou a conseguir
+
+nanda, [2026.12.21 20:21]
+não estou conseguindo
+
+TIMI Mall — Administrador, [2026.12.21 20:24]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 20:24]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 95 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1933e45df2e4a8553e1676b77f2828fbba35a9ad3081b931844e8c68dca20f36.png)
+[Contexto 2](../../assets/originals/6de1f23a947cc27fa2545654f92e85f372f8af530916231d6e7811f8a43d271b.png)
+[Contexto 3](../../assets/originals/12752fad38e308764edf9b05b584b821b5053f621902a017a7e4b894a714897a.png)
+[Contexto 4](../../assets/originals/3c9096ba53eb4b0a1350628adb5e02a8ccb7d9446bd3dc14f8c0f77e64f62141.png)
+[Contexto 5](../../assets/originals/6a70b0700db35ea3a00344bc233aa0eed80bd4bda2d19bddb8dbac0031d4adc7.png)
+[Contexto 6](../../assets/originals/38e628a621e710313b34e554ca10dc1a1f7139e8f615549ddb362280e4e7d862.png)
+[Contexto 7](../../assets/originals/4dc56ae7f9fcdf7fdbcd727c581b4942ef32e6a9d3b8f96abcce4510a69a3851.png)
+[Contexto 8](../../assets/originals/7d53413e76dabca904f8af33e2569b9a82158fbc5ba786e9f8a4773f8c420ce4.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/3a5898bf7b8cd0dfe6151e1bbbef6f8fb0d77502c67ba3345fc989dc81a2dbcf.png)
+
+```text
+Binhanquerem, [2026.12.21 20:14]
+[ Foto ]
+
+miss, [2026.12.21 20:15]
+[ Foto ]
+
+Anibel, [2026.12.21 20:15]
+Podes contactar o gestor ou o assistente da MALL
+
+cris, [2026.12.21 20:15]
+Boa tarde não  @TIMI Mall — Administrador não estou conseguindo entrar
+
+Muniz, [2026.12.21 20:15]
+boa noite
+
+nanda, [2026.12.21 20:15]
+também não estou conseguindo finalizar
+
+cris, [2026.12.21 20:15]
+Está informando com meu está incorreto
+
+nanda, [2026.12.21 20:15]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 20:16]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 20:16]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 74 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.21 20:16]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+nanda, [2026.12.21 20:16]
+estou tentando porém está dando erro
+
+Susana, [2026.12.21 20:17]
+Preciso de ajuda, o meu depósito não chegou a minha conta MALL.
+
+Sérgio, [2026.12.21 20:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d53413e76dabca904f8af33e2569b9a82158fbc5ba786e9f8a4773f8c420ce4.png)
+[Contexto 2](../../assets/originals/d180e5da9168b659d6ca597db5da256046fdcd25c6b6089ed30af8e353e3cdd9.png)
+[Contexto 3](../../assets/originals/09caddc8c3e88db026f73a89d25a9d3e4424e0533dfb1cd33067768278ca61ea.png)
+[Contexto 4](../../assets/originals/88b5387f32a1d10ff51a343f25354023bc03fc906e5b41d97e318ff556d4a67b.png)
+[Contexto 5](../../assets/originals/acd528fdef9928c000f6432bbf529b4bf6fdecaec540848c2e42d76bf201fef6.png)
+[Contexto 6](../../assets/originals/1af23fb8f30944e6bfeac27e13f694a1b6e4c27725051ffcc5dcd9bcaf2e94d0.png)
+[Contexto 7](../../assets/originals/a27f9482a8eb6531e09bd3b07edae6d4e935beb5eb6d4b9f57b2580cd460c779.png)
+[Contexto 8](../../assets/originals/3a5898bf7b8cd0dfe6151e1bbbef6f8fb0d77502c67ba3345fc989dc81a2dbcf.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/838beb7b3e915be97cc8efc72a1b85988b6011d1cb526fe7f487583f7fbad614.png)
+
+```text
+Pereira, [2026.12.21 20:11]
+123456
+
+Galvão, [2026.12.21 20:11]
+754754
+
+Ângelo, [2026.12.21 20:11]
+[ Foto ]
+
+Pedro, [2026.12.21 20:12]
+nenhuma dessas senha funciona
+
+Pedro, [2026.12.21 20:13]
+[ Foto ]
+
+Anibel, [2026.12.21 20:13]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 20:13]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Binhanquerem, [2026.12.21 20:14]
+[ Foto ]
+
+miss, [2026.12.21 20:15]
+[ Foto ]
+
+Anibel, [2026.12.21 20:15]
+Podes contactar o gestor ou o assistente da MALL
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a5898bf7b8cd0dfe6151e1bbbef6f8fb0d77502c67ba3345fc989dc81a2dbcf.png)
+[Contexto 2](../../assets/originals/d51da81cc1a704d30fe937aec51a69d95b48d105ebdd7cc650894835ebca76dd.png)
+[Contexto 3](../../assets/originals/7c7c4bba5736a51ed0428de71de248a80d234654289139306998f8c31c6218e2.png)
+[Contexto 4](../../assets/originals/968474969aa7850fb945f4e3d06b2081526f22c153c5ea2b518a7ff443a5b1bb.png)
+[Contexto 5](../../assets/originals/d4e43ed0bb3584672cf17e5e2340453d0d619b1db0bc810c164c7f0362cd39bf.png)
+[Contexto 6](../../assets/originals/b39d366b0ada5ced0943ea0426037de188e61bc0278c655c12c050b09485a131.png)
+[Contexto 7](../../assets/originals/0a1e91c45cb6091e8c7db451e5de38d5f93fc2bee700161e4bcf19f09cf31831.png)
+[Contexto 8](../../assets/originals/838beb7b3e915be97cc8efc72a1b85988b6011d1cb526fe7f487583f7fbad614.png)
+
