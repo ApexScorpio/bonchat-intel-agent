@@ -21223,3 +21223,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8451a54bd620a9be22f2b5f6bc446deed939d350286d8a030cf2a95a06b62649.png)
 [Contexto 8](../../assets/originals/769a7fabf781b4af120001fc70ae79e9b5f9f83925299593d5cb5b91fed99c26.png)
 
+## Bloco 391
+
+[Imagem de contexto](../../assets/originals/490ff80d08e06088667a6c9c81147323667f67a0fdb4c138e2d042a5120f7fb5.png)
+
+```text
+Lainam, [2026.12.21 10:16]
+[ Foto ]
+
+Fonseca, [2026.12.21 10:17]
+Bom dia
+
+Maria erisdalva, [2026.12.21 10:17]
+Bom dia
+
+Ângelo, [2026.12.21 10:19]
+Lembrate que cada levantamento demora sempre mais de 72 horas a ser recebido
+
+Olivia, [2026.12.21 10:19]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.21 10:20]
+bom dia pessoal Timi
+
+Sérgio, [2026.12.21 10:20]
+[ Foto ]
+
+Eduardo, [2026.12.21 10:21]
+quero agradecer ao meu gestor financeiro James Vick pelo bônus de recrutamento do meu primeiro amigo na TIMI...um ótimo dia pra todos 🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀
+
+Eduardo, [2026.12.21 10:21]
+[ Foto ]
+
+Cristorrone, [2026.12.21 10:21]
+bom dia!
+
+Rui, [2026.12.21 10:21]
+Bom dia
+
+Olivia, [2026.12.21 10:22]
+Ajudei o meu amigo a comprar o dispositivo T5 e pedi-lhe para usufruir de 7 dias de rendimentos do dispositivo T6.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/769a7fabf781b4af120001fc70ae79e9b5f9f83925299593d5cb5b91fed99c26.png)
+[Contexto 2](../../assets/originals/39120943e4d47668e531d719d68163fee128012d411a8203af25fef928be1e81.png)
+[Contexto 3](../../assets/originals/553de21d6dec535cbeadde3d1014df9bb978dc76c0604cb39415f51b8b7385be.png)
+[Contexto 4](../../assets/originals/47633ded10c75a9430fbd9c31ac3427975c79c1b0ae540b4be7184a15588283e.png)
+[Contexto 5](../../assets/originals/523417e835d1fb0c8ed827e4725a9cc39962b191408a2d9760a83e9ebf97808b.png)
+[Contexto 6](../../assets/originals/ad0dd74304257ba4dc939591c50b9b060ad58f8540e27115a8b7d078992dcc75.png)
+[Contexto 7](../../assets/originals/49028307adebedbf78fd8d186d35316f1588951248d80684c884eafdf84fbc2c.png)
+[Contexto 8](../../assets/originals/490ff80d08e06088667a6c9c81147323667f67a0fdb4c138e2d042a5120f7fb5.png)
+
+## Bloco 392
+
+[Imagem de contexto](../../assets/originals/009b9f03b4a2008326d1d514a58c675f9fb491cab785e2c677c23f81e6f36d01.png)
+
+```text
+Victor De Avila, [2026.12.21 10:16]
+[ Foto ]
+
+Sérgio, [2026.12.21 10:16]
+[ Foto ]
+
+Lainam, [2026.12.21 10:16]
+[ Foto ]
+
+Fonseca, [2026.12.21 10:17]
+Bom dia
+
+Maria erisdalva, [2026.12.21 10:17]
+Bom dia
+
+Ângelo, [2026.12.21 10:19]
+Lembrate que cada levantamento demora sempre mais de 72 horas a ser recebido
+
+Olivia, [2026.12.21 10:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/490ff80d08e06088667a6c9c81147323667f67a0fdb4c138e2d042a5120f7fb5.png)
+[Contexto 2](../../assets/originals/1b59686cb82e5c59452f999267f30d1919a639eafd2e608d6bf3d7ad9ed4410a.png)
+[Contexto 3](../../assets/originals/5a8baf48cdcbdffbe5eecdfddb2c34a73cfdd82de4950a865e6faeea9ba2c7bd.png)
+[Contexto 4](../../assets/originals/089008213a84344b9c1b08f9b21b8b475b02ade740e78cf8dcacbeaaa6925b35.png)
+[Contexto 5](../../assets/originals/b96fdb37550929e984d9d24945b4ea7059cb6c4de54ef379e7c82e1df095adc0.png)
+[Contexto 6](../../assets/originals/97c3b4d8e605ce1cbbec79bbb333e11a5b35b99de76cd177d535c608c755c1f9.png)
+[Contexto 7](../../assets/originals/d441abb9147a1119bce1dd43baad94ca89e62220cb6aaa11b7db6eb39a625b51.png)
+[Contexto 8](../../assets/originals/5abe5cdcbbabc79ed6035623580cd2b9bb30bd0dd42f40818fe7795484e0a6ba.png)
+[Contexto 9](../../assets/originals/009b9f03b4a2008326d1d514a58c675f9fb491cab785e2c677c23f81e6f36d01.png)
+
+## Bloco 393
+
+[Imagem de contexto](../../assets/originals/a8b15678c355c694dd83d14962be4bc40b76f7e62ee26fde8b08ba255a39a0c0.png)
+
+```text
+Silva, [2026.12.21 10:13]
+bom dia
+
+Gustavo, [2026.12.21 10:13]
+bom dia
+
+Silva, [2026.12.21 10:13]
+bom natal
+
+Fátima Pires, [2026.12.21 10:14]
+Não te preocupes se o teu levantamento é de quarta-feira vais recebê-lo hoje à noite depois das 22 horas
+
+Fátima Pires, [2026.12.21 10:14]
+[ Foto ]
+
+Gustavo, [2026.12.21 10:14]
+é nesse grupo que sai o código de liberação da bicicleta?
+
+TIMI Mall — Administrador, [2026.12.21 10:15]
+🚀🚀🚀 Atenção, parceiros: faltam 1 hora e 45 minutos para o início da compra dos produtos com benefícios da loja TIMI!
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente da loja do gestor e depositar antecipadamente fundos suficientes na conta da loja TIMI, para participarem na compra a horas. Não percam esta oportunidade! 🚀
+
+📌📌📌 Atenção: este pacote de boas-vindas para novos membros destina-se apenas a novos parceiros que nunca o compraram antes.
+
+Sérgio, [2026.12.21 10:16]
+Sim é isso mesmo o código é publicado todos os dias no grupo 08 das 11 horas às 13 horas e das 19 horas às 22 horas
+
+Victor De Avila, [2026.12.21 10:16]
+[ Foto ]
+
+Sérgio, [2026.12.21 10:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/009b9f03b4a2008326d1d514a58c675f9fb491cab785e2c677c23f81e6f36d01.png)
+[Contexto 2](../../assets/originals/c8291454954c982775e770c94ff53dea6c4d0e45bb517f2e2db157178d714476.png)
+[Contexto 3](../../assets/originals/96a3110bca7020f16abeee7ee501de3198630dc75a9f3be880257b73b119de13.png)
+[Contexto 4](../../assets/originals/bae748606013b33663dad60b78c9a3af465b44915dbcb992e9d31f41e0466c0b.png)
+[Contexto 5](../../assets/originals/62806c78b1acbd5ee2e06b557cb7e50f27f76c3ac826cf2060cde74d9171470c.png)
+[Contexto 6](../../assets/originals/ff20cf4ac5a38f23d7de5bef43fcf0d42022a3d8a3cde93276ca3d0f0929aca3.png)
+[Contexto 7](../../assets/originals/6d0755d56969773f4a321c5ecf4c89f97e43ac889bd1e43d9b6e9c7e97761cce.png)
+[Contexto 8](../../assets/originals/a8b15678c355c694dd83d14962be4bc40b76f7e62ee26fde8b08ba255a39a0c0.png)
+
