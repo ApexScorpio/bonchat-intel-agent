@@ -12747,3 +12747,54 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/668eedaf35adca44baf4234e2ccee15115594ba5ebb21daf1ad3ce33fb6e1795.png)
 [Contexto 8](../../assets/originals/fec2ea7a6e434619e2a5479b570486888cbe10e7f1e24381c93defcc158a23f5.png)
 
+## Bloco 249
+
+[Imagem de contexto](../../assets/originals/e92b90b0e5c7ce0f79232a739bb111b2a5f47d3c2b016cd0a8dde87197c62b24.png)
+
+```text
+Victor De Avila, [2026.12.21 16:28]
+[ Foto ]
+
+PADRINHO, [2026.12.21 16:28]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+carla, [2026.12.21 16:28]
+[ Foto ]
+
+MORETTO, [2026.12.21 16:28]
+Valeu TIMIIII
+
+Eduardo, [2026.12.21 16:28]
+[ Foto ]
+
+RICKI PIRI, [2026.12.21 16:28]
+[ Arquivo : IMG-20261216-WA0330.jpg ]
+
+PADRINHO, [2026.12.21 16:29]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+isac dantas, [2026.12.21 16:29]
+[ Foto ]
+
+Edgar, [2026.12.21 16:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fec2ea7a6e434619e2a5479b570486888cbe10e7f1e24381c93defcc158a23f5.png)
+[Contexto 2](../../assets/originals/7278d6aa2a0243cd16b54205aad2249086206ec536575f2eeec5fddb04369199.png)
+[Contexto 3](../../assets/originals/79ab96002522e820c9ab0df4d433acdad6d060093cffaef0232a7c541adce0aa.png)
+[Contexto 4](../../assets/originals/2c96f17855234158b37fa842f50f87babbd01e59b9fd93b7227c835915ee8a59.png)
+[Contexto 5](../../assets/originals/d0f9780dfa32a91305fe1765bf42c4f34ff6a0c6ffd7dfecc79dcf91fea47819.png)
+[Contexto 6](../../assets/originals/486aaced5ae7f9e1869c79a0561a4b086dbf53ca0c1aa52d47b700e3386548f6.png)
+[Contexto 7](../../assets/originals/3922ebfeb681eec1155930bee5d43919689991275fb32b7e0fa09a5f0f913b08.png)
+[Contexto 8](../../assets/originals/e92b90b0e5c7ce0f79232a739bb111b2a5f47d3c2b016cd0a8dde87197c62b24.png)
+
