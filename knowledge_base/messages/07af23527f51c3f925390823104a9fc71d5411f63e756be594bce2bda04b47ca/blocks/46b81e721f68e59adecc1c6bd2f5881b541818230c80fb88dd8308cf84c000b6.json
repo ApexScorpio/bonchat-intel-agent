@@ -1,0 +1,115 @@
+{
+  "raw_text": "TIMI, [2026.12.21 13:09]\r\nPor fim, gostaria de perguntar a todos:\r\nNos últimos 10 dias de 2026, o que preparam para fazer pela vossa equipa e pelo vosso gestor? Gostariam de ver o vosso nome na reunião de distinções de fim de ano?\r\n\r\nfabio ornelas, [2026.12.21 13:09]\r\nSim\r\n\r\nAna pimpão, [2026.12.21 13:09]\r\nsim\r\n\r\ntinoco, [2026.12.21 13:09]\r\nSim\r\n\r\nJose, [2026.12.21 13:09]\r\nSim\r\n\r\nJean Farias, [2026.12.21 13:09]\r\ncom certeza\r\n\r\nSantos, [2026.12.21 13:09]\r\nClaro que sim\r\n\r\nI Guerra, [2026.12.21 13:09]\r\nsim\r\n\r\nJadhy, [2026.12.21 13:09]\r\nsim",
+  "raw_sha256": "18f797898bc031a4442643076437376b0a04fd22ba1bf62a9aa52c54160c0070",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-21",
+      "time": "13:09",
+      "offset": 0
+    },
+    {
+      "author": "fabio ornelas",
+      "date": "2026-12-21",
+      "time": "13:09",
+      "offset": 234
+    },
+    {
+      "author": "Ana pimpão",
+      "date": "2026-12-21",
+      "time": "13:09",
+      "offset": 276
+    },
+    {
+      "author": "tinoco",
+      "date": "2026-12-21",
+      "time": "13:09",
+      "offset": 315
+    },
+    {
+      "author": "Jose",
+      "date": "2026-12-21",
+      "time": "13:09",
+      "offset": 350
+    },
+    {
+      "author": "Jean Farias",
+      "date": "2026-12-21",
+      "time": "13:09",
+      "offset": 383
+    },
+    {
+      "author": "Santos",
+      "date": "2026-12-21",
+      "time": "13:09",
+      "offset": 431
+    },
+    {
+      "author": "I Guerra",
+      "date": "2026-12-21",
+      "time": "13:09",
+      "offset": 476
+    },
+    {
+      "author": "Jadhy",
+      "date": "2026-12-21",
+      "time": "13:09",
+      "offset": 513
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    639,
+    197
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-22T14:44:31.127260",
+  "clipboard_owner_pid": 29608,
+  "selected_messages": 9,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 9,
+      "visible_controls": 9,
+      "begin_elapsed_seconds": 1.084335400024429,
+      "frame_hash": "010885814ae84aa5de41641b413f5975eec755655688d477328f3ca90265b99c"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.996619899990037,
+  "elapsed_seconds": 3.6342686000280082,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "43d809000974fbc031843bb8aa64879f3c631873c49fefbcd9f3efbf56b656cf",
+    "after_sha256": "43d809000974fbc031843bb8aa64879f3c631873c49fefbcd9f3efbf56b656cf"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "010885814ae84aa5de41641b413f5975eec755655688d477328f3ca90265b99c",
+      "original_sha256": "af2c794ee12b657d3433193e89c533913f53284adaf0a127346e56e7d93ca090"
+    }
+  ],
+  "frame_hash": "010885814ae84aa5de41641b413f5975eec755655688d477328f3ca90265b99c",
+  "original_sha256": "af2c794ee12b657d3433193e89c533913f53284adaf0a127346e56e7d93ca090",
+  "scan_key": "07af23527f51c3f925390823104a9fc71d5411f63e756be594bce2bda04b47ca",
+  "block_id": "46b81e721f68e59adecc1c6bd2f5881b541818230c80fb88dd8308cf84c000b6",
+  "context_images": [
+    {
+      "frame_hash": "010885814ae84aa5de41641b413f5975eec755655688d477328f3ca90265b99c",
+      "original_sha256": "af2c794ee12b657d3433193e89c533913f53284adaf0a127346e56e7d93ca090",
+      "image": "knowledge_base/assets/originals/af2c794ee12b657d3433193e89c533913f53284adaf0a127346e56e7d93ca090.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/af2c794ee12b657d3433193e89c533913f53284adaf0a127346e56e7d93ca090.png",
+  "context_image_kind": "conversation_screenshot"
+}
