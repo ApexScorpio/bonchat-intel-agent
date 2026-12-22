@@ -1659,3 +1659,171 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/33c0f04817d2e44ab3ca172f12b8e25466e6c98b9885b55834057e9c9ae2b5c0.png)
 [Contexto 8](../../assets/originals/658053c8ae7db1d3eab018926830eca5d5eec097e50624e3060fdaa97bd237c5.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/37654c5b10b5920166945097c92c122427ad9682444fadb39a752c1207a61fef.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 12:18]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 12:18]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 75.12 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Lainam, [2026.12.21 12:22]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 12:22]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 12:22]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 12:22]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 93.35 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Carlos Fonseca, [2026.12.21 12:22]
+Boa tarde
+
+marilia, [2026.12.21 12:22]
+Bom dia! Finalizei meu treinamento de recompensa ganhei 3 pontos e 9 USDT, obrigada THEODORE obrigada TIMI.
+
+pnoqq, [2026.12.21 12:23]
+[ Foto ]
+
+bruno, [2026.12.21 12:23]
+ainda vai dar tempo?
+
+bruno, [2026.12.21 12:24]
+qual o proximo horario?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/658053c8ae7db1d3eab018926830eca5d5eec097e50624e3060fdaa97bd237c5.png)
+[Contexto 2](../../assets/originals/76348f92b170ed1faf30ab32ee460956530b12bf503e0ec9fd2fab35b485ca57.png)
+[Contexto 3](../../assets/originals/6833aed529c3739b4c0c8fc96250ff6ee3cec387f232d2015bc3725248771368.png)
+[Contexto 4](../../assets/originals/d428316dcc4ac7c447d9d9cd5fea81ca268129e93099a87903e3192e612e799e.png)
+[Contexto 5](../../assets/originals/13cd1b2f515e3cf1af028a807ee1cf8f7017cda07ccc5ad2503889a4a065001e.png)
+[Contexto 6](../../assets/originals/7bd4d3d94e7f482d13b88d1182739bcab20742172ec34df4a0039d90e93d1d38.png)
+[Contexto 7](../../assets/originals/6aa6841c7050c8d4a3919943370c9195e96de8c3271dfd327cac4850f989bb8d.png)
+[Contexto 8](../../assets/originals/37654c5b10b5920166945097c92c122427ad9682444fadb39a752c1207a61fef.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/08e75bcea063d3ab7b1b6050737a5d3084e0cc3855357a7b60e8b75ad7935db1.png)
+
+```text
+miss, [2026.12.21 12:13]
+[ Foto ]
+
+Simone, [2026.12.21 12:13]
+Aconteceu a mesma coisa comigo!
+
+Fátima Pires, [2026.12.21 12:15]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 12:15]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 12:15]
+Contacte o assistente da loja do seu gestor; ele pode ajudá-lo.
+
+TIMI Mall — Administrador, [2026.12.21 12:16]
+Contacte o assistente da loja do seu gestor; ele pode ajudá-lo.
+
+Nadisonc7, [2026.12.21 12:16]
+bom dia
+
+Sérgio, [2026.12.21 12:18]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 12:18]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 12:18]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 75.12 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Lainam, [2026.12.21 12:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/37654c5b10b5920166945097c92c122427ad9682444fadb39a752c1207a61fef.png)
+[Contexto 2](../../assets/originals/df87e61f07ca409f7c39c37e268a984dcd9ba060b2031b25743c650d2ce7d364.png)
+[Contexto 3](../../assets/originals/50539fb42739db5da0b5c6779bf76ea9ffe7a1eee7377a7e87fc54c724bb654e.png)
+[Contexto 4](../../assets/originals/2eb321c72e6ec12d8747130c5cb732933741a67a359e4c593a90eff156caa47f.png)
+[Contexto 5](../../assets/originals/87a0dffa97ec33e94eb2f3d4643ffa31b5cd09450bbac14e99510697c5097d78.png)
+[Contexto 6](../../assets/originals/5b487ae07b218029d8ad9792b839d23e1f3f565d3d960007a5e40c6689592123.png)
+[Contexto 7](../../assets/originals/b990d5dca77f29856a25470e533c95dd6d375c29b569f7ad8fc915fb02d51996.png)
+[Contexto 8](../../assets/originals/08e75bcea063d3ab7b1b6050737a5d3084e0cc3855357a7b60e8b75ad7935db1.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/22e77222a90ade40087a583bde8f8b40930f05e39cc80e98c0dbf0fe8594c6b1.png)
+
+```text
+Anibel, [2026.12.21 12:09]
+[ Foto ]
+
+Anibel, [2026.12.21 12:09]
+Ajudei os membros da equipa a comprar duas ordens
+
+TIMI Mall — Administrador, [2026.12.21 12:10]
+A palavra-passe de transação inicial de cada pessoa é 123456. Se agora introduzir 123456 e aparecer erro, tem de contactar o seu gestor para o ajudar a repor a palavra-passe.
+
+TIMI Mall — Administrador, [2026.12.21 12:10]
+Atenção, todos: se nunca compraram um produto de 100 USDT, podem agora contactar o vosso gestor; ele ajudar-vos-á a solicitar uma vaga de compra.
+
+Se já compraram um produto com benefícios no valor de 100 USDT, então agora já não podem continuar a comprar.
+
+TIMI Mall — Administrador, [2026.12.21 12:10]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 12:10]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 42.4 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+vania reis, [2026.12.21 12:12]
+Bom dia a todos tou com um problema
+
+vania reis, [2026.12.21 12:13]
+Fiz meu cadastro e agora não estou conseguindo entrar
+
+miss, [2026.12.21 12:13]
+[ Foto ]
+
+Simone, [2026.12.21 12:13]
+Aconteceu a mesma coisa comigo!
+
+Fátima Pires, [2026.12.21 12:15]
+[ Foto ]
+
+Fátima Pires, [2026.12.21 12:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b61f6fbb3ebd137e332ea3c3519652abbc9ee22e26f57bceb04cb4061ace396.png)
+[Contexto 2](../../assets/originals/bf97a1bc28948f412efd579df451097d5c76aa753bf26c54cfea3ab4840bdfb4.png)
+[Contexto 3](../../assets/originals/11757087d2d96f8b1c6627b3606216e8afe734001c015ddcef27de6981f87140.png)
+[Contexto 4](../../assets/originals/5cace71f388f4e865c1b35110e567a322c388e870c3fe04df67a56bdcd6d6de8.png)
+[Contexto 5](../../assets/originals/060c99ce2e0cc7ebb385196301748b92c4175e125a858a25ad2388960ce403ed.png)
+[Contexto 6](../../assets/originals/cb4a88c24b9265445d7caca7534b165c33be14751ff6458ea998d5717f2f8c43.png)
+[Contexto 7](../../assets/originals/30c8c906fa23e24e0cd71ca2ce461ae3cb7045f1a9d0564d8d741cddf09e969a.png)
+[Contexto 8](../../assets/originals/22e77222a90ade40087a583bde8f8b40930f05e39cc80e98c0dbf0fe8594c6b1.png)
+
