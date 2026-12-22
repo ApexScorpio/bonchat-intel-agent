@@ -772,3 +772,209 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/750ada14c84a9af44813cf2ee0c8efe9a3c224570f12b081f7f18d6425c7b905.png)
 [Contexto 8](../../assets/originals/a53c24f8e4dc4eb57f618fdb4eb087add5cca92f48fd03e3934e19e18ca80f5d.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/bd489835a71cf795851f20474ec339fd6a9d597f2a627f794d52fdf5b77a33b7.png)
+
+```text
+Milton, [2026.12.21 20:49]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.21 20:49]
+👏👏👏👏👏
+
+Quibela, [2026.12.21 20:49]
+Cada um , ten a sua hora
+
+Agnalda, [2026.12.21 20:49]
+Estarei na próxima com certeza
+
+Mónica Pinheiro, [2026.12.21 20:49]
+e bom natal a tdss
+
+Santiago, [2026.12.21 20:49]
+Saiu-me 200usdt com o número 597
+
+TIMI-Jonathan, [2026.12.21 20:49]
+O Natal está a chegar, por isso desejo desde já a todos e às vossas famílias um Feliz Natal, com muita saúde, paz e felicidade! 🎄❤️
+
+A reunião desta noite termina aqui. Agradecemos a participação de todos! Boa noite e até à próxima!
+
+Sandra sousa, [2026.12.21 20:49]
+Parabéns aos vencedores!
+
+Fernandes, [2026.12.21 20:49]
+parabéns aos vencedores 👏👏
+
+sirlene, [2026.12.21 20:49]
+Apoiamos o Gestor Alexey para conquistar o prémio de Melhor Gestor do Ano, ele merece💪🏽🚴‍♂️🚴‍♂️
+
+doces, [2026.12.21 20:49]
+O número 157 ganhou um telemóvel? Que sorte, ganhei um iPhone. 😊 👏👏👏👏👏👏👏
+
+Ângelo, [2026.12.21 20:49]
+parabéns aos vencedores 👏👏
+
+Liliana_Leal 🥰❤️, [2026.12.21 20:50]
+Feliz Natal para si e sua família
+
+Hugo Valério Assistente, [2026.12.21 20:50]
+Obrigado e igualmente 💪
+
+Fátima Pires, [2026.12.21 20:50]
+parabéns aos vencedores 👏
+
+Laissa, [2026.12.21 20:50]
+obrigada igualmente 👏
+
+Victor, [2026.12.21 20:50]
+Ganhei uma televisão! 🥳😍😍😍 Obrigadaaaa !!! 
+
+Apoiamos o Gestor Alexey para conquistar o prémio de Melhor Gestor do Ano, ele merece💪🏽🚴‍♂️🚴‍♂️
+
+Regina, [2026.12.21 20:50]
+Feliz Natal para todos!
+
+Agnalda, [2026.12.21 20:50]
+Feliz natal
+
+Yolanda, [2026.12.21 20:50]
+obrigado e igualmente 🙏
+
+marcia almeida, [2026.12.21 20:50]
+Feliz Natal e um próspero ano novo 🪅 e até a próxima Reunião!! GRATIDÃO 🫂
+
+Eduardo nacarati, [2026.12.21 20:50]
+theodore melhhor
+
+Morais.H, [2026.12.21 20:50]
+@Liliana muiiiiiittttoooossss parabénsssss Lili 👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻💪🏻💪🏻💪🏻💪🏻
+muito merecido 🤑🤑🤑🤑
+
+Leituga, [2026.12.21 20:50]
+Bom Natal a todos
+
+Andreia, [2026.12.21 20:50]
+[ Foto ]
+
+Regina, [2026.12.21 20:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a53c24f8e4dc4eb57f618fdb4eb087add5cca92f48fd03e3934e19e18ca80f5d.png)
+[Contexto 2](../../assets/originals/5ec52b87861061a2a04cf2e02f82c5cdf1387acc0c80750da6ad7068c8a360dc.png)
+[Contexto 3](../../assets/originals/71c7249fd154bd002e9a2e1b7e78934da0a27c16ecf048fefcb7e6c016d20545.png)
+[Contexto 4](../../assets/originals/f9c24927f64862dcb5393631dc7e094676176342f95afd64d049fc9d5cc68c01.png)
+[Contexto 5](../../assets/originals/cef0f820b8782161401faba57d62cf133f851f26869f1ab1fa0ecb3333f74769.png)
+[Contexto 6](../../assets/originals/80a9361d13622601d5f18da3b84c89c81ec38b0e40557f825c97f96504774eb3.png)
+[Contexto 7](../../assets/originals/99d4e9d46f2ca100444b95b2dd9c1ae430720285b6087e7432296ebbdf5badd9.png)
+[Contexto 8](../../assets/originals/bd489835a71cf795851f20474ec339fd6a9d597f2a627f794d52fdf5b77a33b7.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/357c70c2ce157d19a325597c43fbe0ad68213d98325f0101e075a65b8089492c.png)
+
+```text
+Tiago.L, [2026.12.21 20:48]
+[ Foto ]
+
+Alexandre, [2026.12.21 20:48]
+uauuuuu
+
+Sónia Santos, [2026.12.21 20:48]
+sou 870.. nao ganhei nada
+
+TIMI-Jonathan, [2026.12.21 20:48]
+Quem não ganhou não deve desanimar — esperemos que a sorte recaia sobre ti na próxima vez!
+
+Ajuda mais alguns membros da equipa a serem promovidos, para conseguires mais números de sorteio e aumentares a tua probabilidade de ganhar!
+
+Noleto, [2026.12.21 20:48]
+Obg
+
+Yolanda, [2026.12.21 20:48]
+parabéns a todos
+
+sereno, [2026.12.21 20:48]
+Boa noite
+
+Carlos Brandão, [2026.12.21 20:48]
+[ Foto ]
+
+sereno, [2026.12.21 20:48]
+Parabéns a todos
+
+Noleto, [2026.12.21 20:48]
+Muito bom
+
+Bruna Mendes, [2026.12.21 20:48]
+Liliana tenho o 376
+
+Julio, [2026.12.21 20:48]
+parabéns aos vencedores !
+
+Analealuz, [2026.12.21 20:48]
+eu ganhei a experiência na T7
+
+Junior Almeida, [2026.12.21 20:49]
+Se a pessoa não quiser o iPhone pode receber em USDT?
+
+Ribeiro, [2026.12.21 20:49]
+nada
+
+TIMI-Jonathan, [2026.12.21 20:49]
+Espero que todos os agentes concretizem seriamente o conteúdo da reunião desta noite e aproveitem os últimos 10 dias de 2026 para ajudar os membros da equipa a crescer e cumprir os vossos objetivos de desafio!
+
+Mimi, [2026.12.21 20:49]
+Grande liliana
+
+Mimi, [2026.12.21 20:49]
+parabens
+
+Quibela, [2026.12.21 20:49]
+Também já participated e ainda nunca ganhei nada. Tenho a certeza que um dia irei ganhar
+
+Mónica Pinheiro, [2026.12.21 20:49]
+boa noite a tds e parabens aos vencedores
+
+Mónica Pinheiro, [2026.12.21 20:49]
+otima reuniao
+
+Silva, [2026.12.21 20:49]
+Apoiamos o Gestor Alexey para conquistar o prémio de Melhor Gestor do Ano, ele merece💪🏽🚴‍♂️🚴‍♂️
+
+Milton, [2026.12.21 20:49]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.21 20:49]
+👏👏👏👏👏
+
+Quibela, [2026.12.21 20:49]
+Cada um , ten a sua hora
+
+Agnalda, [2026.12.21 20:49]
+Estarei na próxima com certeza
+
+Mónica Pinheiro, [2026.12.21 20:49]
+e bom natal a tdss
+
+Santiago, [2026.12.21 20:49]
+Saiu-me 200usdt com o número 597
+
+TIMI-Jonathan, [2026.12.21 20:49]
+O Natal está a chegar, por isso desejo desde já a todos e às vossas famílias um Feliz Natal, com muita saúde, paz e felicidade! 🎄❤️
+
+A reunião desta noite termina aqui. Agradecemos a participação de todos! Boa noite e até à próxima!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd489835a71cf795851f20474ec339fd6a9d597f2a627f794d52fdf5b77a33b7.png)
+[Contexto 2](../../assets/originals/b283f845df678a0dbc95aae62cea885fd8ae340fc5dc78e487351a0e506b9073.png)
+[Contexto 3](../../assets/originals/3c9bdf3dcbcb6ad425ca7756e6af362a0bf58250fe38a18ffdfedac42de19d72.png)
+[Contexto 4](../../assets/originals/9780de7b9f8d106402d25239de172d262f8e3978b00b28fdfeb285edf6d8c988.png)
+[Contexto 5](../../assets/originals/d4a47f4b2a1f6d18720adc37b99c71ebba7d6dbe22645f2113684c77ffe0eebf.png)
+[Contexto 6](../../assets/originals/7afbf93040e01ac7ecf93ae11870bad0cbc5b143641e3803a2854d2826c02a8e.png)
+[Contexto 7](../../assets/originals/7267312ad84867bd84b1a7c16a1cae8ac90fb38cf18db0337761c5460c534365.png)
+[Contexto 8](../../assets/originals/357c70c2ce157d19a325597c43fbe0ad68213d98325f0101e075a65b8089492c.png)
+
