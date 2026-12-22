@@ -20437,3 +20437,184 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5dc43d6600b001681dc1c35047d9665e21248e5a1be4b36ff4c43bd0a9f18bdd.png)
 [Contexto 8](../../assets/originals/3b9b282d8baa0560713aa5604481ced86d9d22c8229af5a24b9a1d3beee49854.png)
 
+## Bloco 380
+
+[Imagem de contexto](../../assets/originals/c40f490046794573ff048ded5848a9c293a7a9fc4c8f77f912a5ca10d1017c61.png)
+
+```text
+Fonseca, [2026.12.21 10:58]
+bom dia
+
+TIMI, [2026.12.21 10:58]
+[ Foto ]
+
+TIMI, [2026.12.21 10:58]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Luzinete, [2026.12.21 10:59]
+Bom diaaaa
+
+TIMI--NO.08, [2026.12.21 10:59]
+Bom dia, caros parceiros!
+
+TIMI--NO.08, [2026.12.21 11:00]
+Hoje, 21 de dezembro, é o dia de pagamento dos nossos agentes.
+
+TIMI--NO.08, [2026.12.21 11:00]
+Recentemente, muitos membros das equipas concluíram com sucesso a sua progressão e tornaram-se agentes; alguns foram promovidos a agentes de nível superior e obtiveram mais remuneração de agente.
+
+TIMI--NO.08, [2026.12.21 11:00]
+Aqui, felicitamos todos os parceiros que alcançaram crescimento e progresso!
+
+TIMI--NO.08, [2026.12.21 11:01]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:02]
+Agente júnior: ter 3 membros L1 que já tenham adquirido equipamento, e o nível de equipamento pessoal atingir T3 ou superior.
+Agente de nível 1: ter 5 membros L1 elegíveis.
+Agente de nível 2: ajudar 2 membros L1 diretos a serem promovidos a agentes de nível 1.
+Agente de nível 3: ajudar 2 membros L1 diretos a serem promovidos a agentes de nível 2.
+
+TIMI--NO.08, [2026.12.21 11:02]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.21 11:02]
+Além disso, quando um parceiro é promovido a agente de nível 1, pode ainda receber um equipamento S e ganhar receitas adicionais através do equipamento S.
+
+TIMI--NO.08, [2026.12.21 11:03]
+Muitos parceiros não sabem como recrutar parceiros para se tornarem agentes, não sabem o método nem como fazê-lo; na verdade, temos muitos métodos simples para ajudar o seu crescimento.
+
+TIMI--NO.08, [2026.12.21 11:03]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.21 11:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b9b282d8baa0560713aa5604481ced86d9d22c8229af5a24b9a1d3beee49854.png)
+[Contexto 2](../../assets/originals/473eefc594346ac73870ac840d98ec4964a4841dfb67c47548dd42a24493a5c2.png)
+[Contexto 3](../../assets/originals/7d522d2d783249072470be64aa5dcc38b2450e40d4d36d305398fd581924c1a2.png)
+[Contexto 4](../../assets/originals/f498a033f48bba879e9a3eb736a70a0bac6d173f1c7a9cab6ac6850c33d42e82.png)
+[Contexto 5](../../assets/originals/335cfc3ff14b76dc5b5c04ae0b79e0e63717ff26355acbd3bb29e541315777bd.png)
+[Contexto 6](../../assets/originals/baa4b1240d2cde721f4097aa7361f9cf600d18e530264419be1d9eceea3a1218.png)
+[Contexto 7](../../assets/originals/20f90e5f471e7caef15416e9fd7db64d85fbd7053c86a857210521264dc61938.png)
+[Contexto 8](../../assets/originals/d251042b808394f3090e6bb25f4aa8e9fa58fa843cf776bc23ed50d5eab3806e.png)
+[Contexto 9](../../assets/originals/c40f490046794573ff048ded5848a9c293a7a9fc4c8f77f912a5ca10d1017c61.png)
+
+## Bloco 381
+
+[Imagem de contexto](../../assets/originals/e8073892cf4d9d0290dcbc269f7ab5d9ff6860661cab83022dd4c3d6a6fc384d.png)
+
+```text
+TIMI--NO.08, [2026.12.21 10:50]
+🧑‍💼 Gestor de Mercado todos os dias das 10h00 às 23h00
+
+🛎 Equipa Oficial todos os dias das 10h00 às 23h00
+
+👩‍💻 Apoio ao Cliente TIMI online 24 horas por dia de segunda a domingo
+
+📲 Conta oficial da equipa no BonChat Administrator
+
+🌍 Conta do Representante Oficial Europeu da TIMI no BonChat Jonathan01
+
+Para garantir um ambiente tranquilo durante a noite o grupo permanecerá em silêncio Todas as interações e respostas serão retomadas às 10h00 do dia seguinte
+
+Segue-se a lista de links oficiais da TIMI
+
+Designação social TIMI Sharing Technology Co Ltd
+Designação abreviada TIMI
+
+Site oficial da TIMI https://timivav.com
+
+Site oficial de consulta da licença MSB dos Estados Unidos https://www.fincen.gov/msb-state-selector
+Número da empresa TIMI 31000310065469
+
+Site oficial de consulta do Governo do Estado da Califórnia dos Estados Unidos https://bizfileonline.sos.ca.gov/search/business
+
+Site oficial de consulta do Governo de Hong Kong https://www.e-services.cr.gov.hk/
+
+Pesquisa TIMI SHARING TECHNOLOGY CO LTD
+
+Parceria de publicidade exterior da TIMI https://tinyurl.com/TIMI-Outdoorda
+
+Centro de experiência presencial da TIMI https://tinyurl.com/TIMI-Experience-Center
+
+Lojas parceiras da TIMI https://timivav.com/#/news/newss
+
+TIMI PDF https://9847232.top/
+
+TIMI Antifraude https://timiim.com/
+
+TIMI A Voz Da Confiança https://timiuss.com
+
+Media oficial da TIMI X Twitter https://x.com/TIMISHARED?s=20
+
+YouTube oficial da TIMI www.youtube.com/@TIMI-y9y
+
+Pesquisa no Google TIMI Sharing Technology Co Ltd
+
+duduiguaba, [2026.12.21 10:51]
+Bom dia a todos!!
+
+Silva, [2026.12.21 10:51]
+bom dia
+
+Juliana Fernandes, [2026.12.21 10:53]
+Bom dia a todos
+
+Sérgio, [2026.12.21 10:54]
+Parabéns à tua equipa por ter adicionado um novo membro 👏🏻👏🏻
+
+Juliana Fernandes, [2026.12.21 10:54]
+Bom dia parabéns
+
+noelia, [2026.12.21 10:55]
+bom dia
+
+jessica, [2026.12.21 10:55]
+Bom diaaaaaa
+
+Thainá, [2026.12.21 10:57]
+bom dia
+
+Fonseca, [2026.12.21 10:58]
+bom dia
+
+TIMI, [2026.12.21 10:58]
+[ Foto ]
+
+TIMI, [2026.12.21 10:58]
+🎊 Boas notícias! 🎊 Boas notícias! 🎊 Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+Primeiro, a recompensa de recomendação continua com um aumento extra de 50%!
+
+Segundo, os novos parceiros usufruem do benefício de comprar um nível e receber um nível acima.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c40f490046794573ff048ded5848a9c293a7a9fc4c8f77f912a5ca10d1017c61.png)
+[Contexto 2](../../assets/originals/ab528c92276ec157d07f30bccb40e8fede65b689aab857f9acdb3880508af1af.png)
+[Contexto 3](../../assets/originals/8eda30bf74f94465630b2d2915c8e2de8abe774c3e39099853151e5ea04defd0.png)
+[Contexto 4](../../assets/originals/61cd1924074256f1f814a5aeeb64562787dadda7385849fa40d4e14b1060b933.png)
+[Contexto 5](../../assets/originals/bff3f606861093a1b098315f29078b7bc2aa04cf2be439fa3072691704460893.png)
+[Contexto 6](../../assets/originals/267c874be6cb8c486fb783932d5e2d4f3eddc3f5f1557ed0cb1852491e4fbbdc.png)
+[Contexto 7](../../assets/originals/c39e54276c66920b8bc6fde0b90ad9c2f14bf9b05b95e25ed62409e2f1042fdc.png)
+[Contexto 8](../../assets/originals/e8073892cf4d9d0290dcbc269f7ab5d9ff6860661cab83022dd4c3d6a6fc384d.png)
+
