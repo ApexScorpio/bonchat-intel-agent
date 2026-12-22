@@ -5386,3 +5386,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/551d687b768ed5cee372e63d04912d09f9b24c8789bcdba0ab5241bca2b552cb.png)
 [Contexto 8](../../assets/originals/3ca3ad83420efb7d899bf9b7d1043e0f26c40170599134c66a8cd940dcf34b07.png)
 
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/85124fea0b0386ba8dc2f1ca409e493f51da91b25941a99d53ed2f281cd553ee.png)
+
+```text
+Carlos Brandão, [2026.12.21 17:08]
+[ Foto ]
+
+Carlos Brandão, [2026.12.21 17:08]
+[ Foto ]
+
+Carlos Brandão, [2026.12.21 17:08]
+[ Foto ]
+
+Carlos Brandão, [2026.12.21 17:08]
+[ Foto ]
+
+Lilia, [2026.12.21 17:16]
+Quero expressar a minha sincera gratidão ao nosso melhor gestor, Theodore,pelo apoio e pela ajuda na organização do grande evento de Natal da equipa TIMI, realizado na Quinta do Amor, em Lagoa.
+Graças ao seu apoio, conseguimos proporcionar a todos momentos inesquecíveis de alegria, união e amizade. Além disso, este evento permitiu-nos conquistar novos parceiros para a nossa empresa e fortalecer ainda mais a nossa equipa.
+Muito obrigada, Theodore,pelo apoio e pela confiança! Juntos somos mais fortes! ❤️🙏🏼
+
+Lilia, [2026.12.21 17:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc7e3250b75a148123266060234cf9c26cd408db37118859655041e091dc9b39.png)
+[Contexto 2](../../assets/originals/cc94ea518d88c8d911cda79d11e9243fd5160c0aebe3c47c971a76d4072292c1.png)
+[Contexto 3](../../assets/originals/e43515b9622522caaacd2099c4fe1a43e9a591e9e8e460992fb5ae2bf875fe52.png)
+[Contexto 4](../../assets/originals/bccc72a6d9a75db366a02cef1c6efaf7d5739c46b23b6e198cf2af43632a3050.png)
+[Contexto 5](../../assets/originals/879e6e0b0ba2b6d2a635e6832fd0d5f4782b6d73a6883cb22825ef12fbc72edf.png)
+[Contexto 6](../../assets/originals/f6a54286390aac4d173c779648f76d50c6bebcf5a0bafca83cd59be772af28d8.png)
+[Contexto 7](../../assets/originals/882102694951a2d1ba597ffce86174dfe73a48be617422b232187be3ae5c42ea.png)
+[Contexto 8](../../assets/originals/85124fea0b0386ba8dc2f1ca409e493f51da91b25941a99d53ed2f281cd553ee.png)
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/a8b721a151987e400461c20bb20534bd1398c85db9b64b9dadb8813e1aaea3d3.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.21 16:40]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:40]
+Mais um salário obrigado Theodore obrigado TIMI
+
+gela, [2026.12.21 16:48]
+[ Foto ]
+
+gela, [2026.12.21 16:50]
+Ajudei o meu amigo a comprar o dispositivo T5, e ele conseguiu juntar-se ao TIMI sem problemas como parceiro. Ele também pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu ainda recebo uma recompensa extra de 50% sobre a comissão. 😊
+
+TIMI, [2026.12.21 16:50]
+[ Vídeo ]
+
+TIMI, [2026.12.21 16:50]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+gela, [2026.12.21 16:51]
+[ Foto ]
+
+Carlos Brandão, [2026.12.21 17:08]
+[ Foto ]
+
+Carlos Brandão, [2026.12.21 17:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8c1084bd0698e6a6f810cc7b3cf995ca13181afe2b3723ec97ad4f122cdbb12.png)
+[Contexto 2](../../assets/originals/d6f055cab29f6d2082cc409c5c1afb8e9f0392890099bfe45eaa78c2c86db11b.png)
+[Contexto 3](../../assets/originals/0fa2bc9572ce322e1a2b540ce12575f46e0224b6a9c34851373e0f2cbc7a537d.png)
+[Contexto 4](../../assets/originals/b6fcb6121610a78a1425c4495d1051ba5f2cffc3ce6b9799570f5a5dfed17a64.png)
+[Contexto 5](../../assets/originals/8bfe76fb984b7214825783a2f3f41471f4d92a577411029870cc9405940432e7.png)
+[Contexto 6](../../assets/originals/0623831201a1e37148e2016f9849ca235f7bad78f6bfb469819ac7bf6d36a7a0.png)
+[Contexto 7](../../assets/originals/4abe0146e127c62976c641e4a3de924a9a797948251b45c5300bd98a817349d7.png)
+[Contexto 8](../../assets/originals/a8b721a151987e400461c20bb20534bd1398c85db9b64b9dadb8813e1aaea3d3.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/bf6ba39c0ad8b5d3bde46d6dc590d86dd3b417a8c87f5026a2fe2834e8626d89.png)
+
+```text
+Fatima Carvalho, [2026.12.21 16:29]
+[ Foto ]
+
+Moura, [2026.12.21 16:30]
+[ Foto ]
+
+Moura, [2026.12.21 16:31]
+Salário recebido com sucesso!
+
+correia, [2026.12.21 16:33]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 16:34]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 16:34]
+Salário de Agente PAGO 🎊🎉🎊🎉🎉
+
+C Abreu, [2026.12.21 16:37]
+[ Foto ]
+
+C Abreu, [2026.12.21 16:37]
+Salário recebido.
+Obrigado Theodore
+
+Carlos Nazaré, [2026.12.21 16:39]
+Olá a todos! sou Carlos Nazaré, ontem recrutei mais um parceiro para se juntar ao TIMI.
+
+Nível de adesão da nova parceira foi de: 1300 USDT do Equipamento (T4)
+ganhei a comissão de recrutamento novamente de: 195 $
+Recompensa de 50% pela comissão de convite: 97,5 $
+Rendimento ao todo de: 292,5 $ 
+e a nova parceira recebeu 5 dias de utilização do T5: 63 X 5 total de 315 USDT.
+
+Contei com o apoio de Albertino e Agnalda; duas excelentes pessoas que me incentivam bastante, muito obrigado.
+
+Nuno Ferreira TIMI, [2026.12.21 16:40]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.21 16:40]
+Mais um salário obrigado Theodore obrigado TIMI
+
+gela, [2026.12.21 16:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8b721a151987e400461c20bb20534bd1398c85db9b64b9dadb8813e1aaea3d3.png)
+[Contexto 2](../../assets/originals/6902baff196bc7d334c0b4898d739b098463adbfa5dfe620e8b097adba9d5bdd.png)
+[Contexto 3](../../assets/originals/8085a0baf52324f2136b0801a8c8a0cc48389d558143663a39a8ae26432038ec.png)
+[Contexto 4](../../assets/originals/c117f56ce0456af666f59139442b8f25765df6c3780284ff952ef61b41d348ca.png)
+[Contexto 5](../../assets/originals/942b80c76deafbc55a84616cd4eee0c8d948f5cb0539b6af613dd76c30c63da5.png)
+[Contexto 6](../../assets/originals/deb1ad59d99468556cfb2a290f1887746006fb9cb90f6f18fd823307029f1a9f.png)
+[Contexto 7](../../assets/originals/d8bf488a478bbc496a5dbff8bbe4191f49d64425d1460dbc5b251ebc395cad76.png)
+[Contexto 8](../../assets/originals/bf6ba39c0ad8b5d3bde46d6dc590d86dd3b417a8c87f5026a2fe2834e8626d89.png)
+
