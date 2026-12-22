@@ -18667,3 +18667,161 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8612172528b94a7af393155c6ed20b65cdb8502abeaa544d54d4603c489ffadd.png)
 [Contexto 8](../../assets/originals/b30c5c43a42a4c5559f152660f6a8198853ad9ed061d34a6eace8224ac0c67ff.png)
 
+## Bloco 349
+
+[Imagem de contexto](../../assets/originals/33c57004a77e3e5ff3a83c598ecff2ed3e02d160c8931205a4bc6a76c357ff47.png)
+
+```text
+FerMatos, [2026.12.21 12:59]
+[ Foto ]
+
+RRego, [2026.12.21 12:59]
+[ Foto ]
+
+paka, [2026.12.21 12:59]
+mbora trabalhar em partinha do mercado
+
+Costinha, [2026.12.21 12:59]
+Olá a todos! Sou a Costinha.
+
+Hoje, consegui ajudar o meu colega de equipa Leninha a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Fénix Infinity, [2026.12.21 12:59]
+[ Foto ]
+
+FerMatos, [2026.12.21 12:59]
+[ Foto ]
+
+figueira, [2026.12.21 12:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b30c5c43a42a4c5559f152660f6a8198853ad9ed061d34a6eace8224ac0c67ff.png)
+[Contexto 2](../../assets/originals/2a5ec6ee59cb502d063b2d3ad3c403c94b47f688e4334a94506f5c1ee50f7d64.png)
+[Contexto 3](../../assets/originals/714071c24c1f6389524b927541c3f1531964782d94c46423d53e7e3c62fc45b4.png)
+[Contexto 4](../../assets/originals/8a1d67ba2a964615014476dda308bc8a3a446ee5cde375aa9ab080d7539b6961.png)
+[Contexto 5](../../assets/originals/b91c377c3fd8e836744e2e06ed256cf42a4712c3e9c6963170c0a00d23f9d71a.png)
+[Contexto 6](../../assets/originals/bfc37b50da9b7b7b750051182548a1698088787bb0be032e5f82f3d1d546e997.png)
+[Contexto 7](../../assets/originals/fb475fb95cb95f84e73c80d6fe12a470fb568982bf74826ea406ea82e48b9983.png)
+[Contexto 8](../../assets/originals/33c57004a77e3e5ff3a83c598ecff2ed3e02d160c8931205a4bc6a76c357ff47.png)
+
+## Bloco 350
+
+[Imagem de contexto](../../assets/originals/d70a1e5d02b6c036c86153a97edc9f96c0c681d1ee541be04b9e70939bd0e2b4.png)
+
+```text
+TIMI, [2026.12.21 12:53]
+[ Foto ]
+
+TIMI, [2026.12.21 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:53]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+
+Leninha, [2026.12.21 12:56]
+Olá a todos! Sou a Leninha.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Laura, [2026.12.21 12:57]
+boa tarde
+
+Ana pimpão, [2026.12.21 12:57]
+Boa tarde
+
+paka, [2026.12.21 12:58]
+Boa Tarde grandes guerreiros, como está a correr a segunda feira de vocês?
+
+Braz, [2026.12.21 12:58]
+😊
+
+aniluna, [2026.12.21 12:59]
+😃👍
+
+miss, [2026.12.21 12:59]
+Para de enviar estas mensagens inúteis que fazem com que os outros não consigam encontrar o código
+
+Ana pimpão, [2026.12.21 12:59]
+razoável
+
+thaina, [2026.12.21 12:59]
+🥰
+
+FerMatos, [2026.12.21 12:59]
+[ Foto ]
+
+RRego, [2026.12.21 12:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f19f2f9bc2a023e6a430a70825310f36a25d02c253e06b8e8e9568f2e10f1f4.png)
+[Contexto 2](../../assets/originals/655af20ab31d3f2c7abb0b378ab9dadadde45ab7a6393877ef1cdbb79cff97c2.png)
+[Contexto 3](../../assets/originals/03aca1952dc4c68fef6262ea485efff5c186b960c9f1e11755d491b68e187b47.png)
+[Contexto 4](../../assets/originals/f58ab67cdd39ddd5cee9c33c04824d3b45271653d2f6347dd172f06b2fe7a7b6.png)
+[Contexto 5](../../assets/originals/1982b6381487d7821d113b36d2ce3e4568f28039f212ae0b952ad447a079216d.png)
+[Contexto 6](../../assets/originals/6f8e4eaa9764d3e595fc79b4287806a735e52e0b24005ef20c05ed2e30ebe97a.png)
+[Contexto 7](../../assets/originals/ca69f2a0d154cb4f7d56ed8c998ae938e1ae35e5a65ad03485104e71fdaf0214.png)
+[Contexto 8](../../assets/originals/d70a1e5d02b6c036c86153a97edc9f96c0c681d1ee541be04b9e70939bd0e2b4.png)
+
+## Bloco 351
+
+[Imagem de contexto](../../assets/originals/4d88452d592b2cc0da2b9892c2160ff6043335207de4f95162399277f81382fc.png)
+
+```text
+TIMI, [2026.12.21 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:53]
+[ Foto ]
+
+TIMI, [2026.12.21 12:53]
+[ Foto ]
+
+TIMI, [2026.12.21 12:53]
+[ Foto ]
+
+TIMI, [2026.12.21 12:53]
+[ Foto ]
+
+TIMI, [2026.12.21 12:53]
+[ Vídeo ]
+
+TIMI, [2026.12.21 12:53]
+🎉 Boa notícia! Boa notícia!
+
+As novas bicicletas partilhadas da TIMI já chegaram à região de Sorocaba, no Brasil!
+
+A chegada dos novos equipamentos traz novas oportunidades de desenvolvimento para o serviço local de mobilidade verde.
+
+Esperamos que os parceiros locais acompanhem ativamente a dinâmica da operação seguinte, para que mais cidadãos conheçam e experimentem as bicicletas partilhadas, impulsionando em conjunto uma mobilidade verde e ecológica.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a20cde7830b173de53c53fc5840f4293f1d1c4f1971d038420028edc4a56b3dc.png)
+[Contexto 2](../../assets/originals/3233ff0047c6b68f442c745280dbee54ceb71188c09bf7b30209ebcc9c6fdd55.png)
+[Contexto 3](../../assets/originals/12dd303d3000c9d003bfaff8c8e231da5451ff632da6937a166f342f2c8bf0eb.png)
+[Contexto 4](../../assets/originals/57e5ebe4f8ced82039eacc11918100b5ee3b053abeb2ea630dad03013e065cd3.png)
+[Contexto 5](../../assets/originals/7e3deb48b1ba41bab23315399918214296a89aa6440ad47ac49a569e85af4f2a.png)
+[Contexto 6](../../assets/originals/faa81cdcb1984e4fb556438922e825a2104ce7e48fdce139c89ec0fa1a12f142.png)
+[Contexto 7](../../assets/originals/53190853beeaa65d595682849f03d4ad6cac9e8d19eeac2fef3108130ba66034.png)
+[Contexto 8](../../assets/originals/4d88452d592b2cc0da2b9892c2160ff6043335207de4f95162399277f81382fc.png)
+
