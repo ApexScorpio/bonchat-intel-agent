@@ -12798,3 +12798,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3922ebfeb681eec1155930bee5d43919689991275fb32b7e0fa09a5f0f913b08.png)
 [Contexto 8](../../assets/originals/e92b90b0e5c7ce0f79232a739bb111b2a5f47d3c2b016cd0a8dde87197c62b24.png)
 
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/b127c885e5dd5b4741fcc4de3b2afbe48542e8e69ee7b7b68ce0a41d3bb8842e.png)
+
+```text
+Elsa, [2026.12.21 16:26]
+[ Foto ]
+
+Selma Paz, [2026.12.21 16:27]
+Como sabe coque foi??
+
+Laissa, [2026.12.21 16:27]
+[ Foto ]
+
+edmar, [2026.12.21 16:27]
+obrigado
+
+Eduardo, [2026.12.21 16:27]
+[ Foto ]
+
+Victor De Avila, [2026.12.21 16:28]
+[ Foto ]
+
+PADRINHO, [2026.12.21 16:28]
+Número da sorte de hoje:  456807
+
+Número da sorte especial de hoje: xx.68=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+carla, [2026.12.21 16:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e92b90b0e5c7ce0f79232a739bb111b2a5f47d3c2b016cd0a8dde87197c62b24.png)
+[Contexto 2](../../assets/originals/8eab81a24d19e03f0b3f73804a80d1d6435a2ddcf438b6072f6d9c3cabeb0931.png)
+[Contexto 3](../../assets/originals/958bb4cf32b31caa40233797d98b87c73d356c5def9e116fbcd47e578f997a57.png)
+[Contexto 4](../../assets/originals/15b3a90e3620708ba88a234254d623bb2db93fa3eafb9c4c739e6a76259c0b8a.png)
+[Contexto 5](../../assets/originals/83890f0390be6c82fdcd4a1d4a5016f443db3ff9076caea3b215e28a815c28b9.png)
+[Contexto 6](../../assets/originals/8b83699d4b8a075f565b4ed58310dd90c882a043b03dc0a6fbc40aca16fa8e34.png)
+[Contexto 7](../../assets/originals/b8e98ddb70dd6708fce7fde17caaecf9c68aead36c49b86cc2f91805ffbf9f5b.png)
+[Contexto 8](../../assets/originals/b127c885e5dd5b4741fcc4de3b2afbe48542e8e69ee7b7b68ce0a41d3bb8842e.png)
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/5e562601d2414110a72fd2df17fee80ae22b70e3380c128824a6624a31b78622.png)
+
+```text
+Ladir, [2026.12.21 16:24]
+[ Foto ]
+
+Juvenil, [2026.12.21 16:25]
+final 68 pro premio
+
+carlos, [2026.12.21 16:25]
+Se for os 2 últimos números, então seria 07
+
+Juvenil, [2026.12.21 16:25]
+não 68
+
+silva, [2026.12.21 16:26]
+parabéns
+
+Sérgio, [2026.12.21 16:26]
+68 é o número da recompensa da sorte de hoje
+
+PADRINHO, [2026.12.21 16:26]
+O n.⁰ 68 se foste premiada tira um print e envia para o teu gestor
+
+edmar, [2026.12.21 16:26]
+[ Foto ]
+
+Elsa, [2026.12.21 16:26]
+[ Foto ]
+
+Selma Paz, [2026.12.21 16:27]
+Como sabe coque foi??
+
+Laissa, [2026.12.21 16:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b127c885e5dd5b4741fcc4de3b2afbe48542e8e69ee7b7b68ce0a41d3bb8842e.png)
+[Contexto 2](../../assets/originals/4e8d35cd74e5f9bd2408f902fbd324f7524940f73aa70ab9e57acb1e1d23f5bd.png)
+[Contexto 3](../../assets/originals/57593a81503ffe6c51de193273fa1736163f12f25cf89d2cab779a2279490293.png)
+[Contexto 4](../../assets/originals/3bd6650884ae476eef37916ed51d26c12cebdc985618f7683a00a9550781242d.png)
+[Contexto 5](../../assets/originals/cb92e0c4a69582dcf9fd9150cfe6277aec64f6d5c0d03fd243fe3f4053896703.png)
+[Contexto 6](../../assets/originals/c2c4dd89b7d6e23459aa48ab38445761831bc42ed5c7b3767521fa57edec88e0.png)
+[Contexto 7](../../assets/originals/f9b68af3cb624b2e6d2bfeec3021f166b1b609905a40eb351bab43c6e8f5175e.png)
+[Contexto 8](../../assets/originals/5e562601d2414110a72fd2df17fee80ae22b70e3380c128824a6624a31b78622.png)
+
