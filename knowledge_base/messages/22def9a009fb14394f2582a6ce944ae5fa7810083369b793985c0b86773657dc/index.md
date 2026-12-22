@@ -4688,3 +4688,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4732ad84a85869553c3e36fde92c852b6338730ad6b10828f7c85258f143c6b6.png)
 [Contexto 8](../../assets/originals/f565385d4d973edf77d0a3164339114d330c3eb580e21440075371ca68f157e5.png)
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/e465ed6b8bdc12e94410dfc4c5c47c0cdbb6bb8a46f8a94a93c27c7c06fd841f.png)
+
+```text
+Conceição, [2026.12.21 20:09]
+[ Foto ]
+
+Violeta, [2026.12.21 20:09]
+a reunião não é hoje?
+
+marinho, [2026.12.21 20:09]
+[ Foto ]
+
+fil4u, [2026.12.21 20:09]
+vê se não há mensagens para ler
+
+Ricardo, [2026.12.21 20:09]
+James Vick melhor Gestor do Ano
+
+Eliana, [2026.12.21 20:09]
+[ Foto ]
+
+Ricardo, [2026.12.21 20:09]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 20:09]
+👍🏻😉😘
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f565385d4d973edf77d0a3164339114d330c3eb580e21440075371ca68f157e5.png)
+[Contexto 2](../../assets/originals/b1ce41ef648863643957a32a3749cf17065221d9ea3a6cf56812439e769e084f.png)
+[Contexto 3](../../assets/originals/7fec14a52704ee49a8b92b27b12b22f4bfee6774628f678f201ef93239ac5575.png)
+[Contexto 4](../../assets/originals/e271d1f345206ceb2304b4428be1d8c55a812b0e4dbe3699191db7c150626a12.png)
+[Contexto 5](../../assets/originals/866b33e42a366e1f7a3381e9ccafef587ae785bd8ce8b4cc70b6a1bb11693a9b.png)
+[Contexto 6](../../assets/originals/fe281df49b10eb5cd1382e2be0b221f2b2a1145c6ab3b4057ac174b80a39b72c.png)
+[Contexto 7](../../assets/originals/5983212dcc91e89c868943af823cdb02114929c89849277df455be1dfe1f8e52.png)
+[Contexto 8](../../assets/originals/e465ed6b8bdc12e94410dfc4c5c47c0cdbb6bb8a46f8a94a93c27c7c06fd841f.png)
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/a3ff31ca9b90d337a2a8f2fb535452ee0b93c59dd36916fc25453f60ba66f78f.png)
+
+```text
+Neves, [2026.12.21 20:08]
+[ Foto ]
+
+Neves, [2026.12.21 20:09]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 20:09]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 20:09]
+Todos os Gestores são os melhores, logo a seguir ao James Vick 👍🏻😉😘
+
+Conceição, [2026.12.21 20:09]
+[ Foto ]
+
+Violeta, [2026.12.21 20:09]
+a reunião não é hoje?
+
+marinho, [2026.12.21 20:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/af012645f67255fc58f9f35d12f8ba3114912e8c602f3d06375300b0c891a109.png)
+[Contexto 2](../../assets/originals/444f68b81f4127045ebe5512b316383e34bd902d351220b133b7858045f328b6.png)
+[Contexto 3](../../assets/originals/e3a2c3abfcbeeb583b125476b2bc4aeec784e99d3c6fca467a8e6aef364448c0.png)
+[Contexto 4](../../assets/originals/aad99962054fede6e16d62948a318fe8a7b223da6c1aea4da40fc90f79d77aba.png)
+[Contexto 5](../../assets/originals/74d0bcd5fe5076cc8d2e3405a08ff4802e49798dd80661de3bacc6186dcb672c.png)
+[Contexto 6](../../assets/originals/c3c482a265df81ad8bb6f818ceaa27cc41f5262e6a58b0a04837664d0b643522.png)
+[Contexto 7](../../assets/originals/4c21b0aff823a409a3f2217fe2ef114af4fa751aa66427cf7f800e67c9ab4e4d.png)
+[Contexto 8](../../assets/originals/a3ff31ca9b90d337a2a8f2fb535452ee0b93c59dd36916fc25453f60ba66f78f.png)
+
