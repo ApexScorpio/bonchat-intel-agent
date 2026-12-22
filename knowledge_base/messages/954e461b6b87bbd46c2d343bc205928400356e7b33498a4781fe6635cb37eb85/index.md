@@ -6566,3 +6566,126 @@ Adzicler, [2026.12.21 20:03]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/30a1a6173293038d355851748118e9d6a8006ba270cc723cdeb4d8d17e900317.png)
 
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/5e0c59af5604382d5f446fd41b18062da86191dc61e7bb7041c2fa4d412cbe7c.png)
+
+```text
+sara, [2026.12.21 20:03]
+[ Foto ]
+
+Thais Henrique, [2026.12.21 20:03]
+Presente
+
+Mateus Moreira, [2026.12.21 20:03]
+Boa noite!
+
+Eduardo, [2026.12.21 20:03]
+[ Foto ]
+
+Junior, [2026.12.21 20:03]
+[ Foto ]
+
+Simoes1974, [2026.12.21 20:03]
+[ Foto ]
+
+Adzicler, [2026.12.21 20:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/10dddfbc36bf6db5c2a256c04c0f8d7f938356dc99ee327f179b7fe334accc7a.png)
+[Contexto 2](../../assets/originals/3618cebf3b34b9cb18b9c4f2fa6ec6d74f881edc5d99e684acb1849b24328d75.png)
+[Contexto 3](../../assets/originals/1e56b153cfa9ddb9a5cc244ebadcb100ba07e98f99c104f67349c427d30dd63f.png)
+[Contexto 4](../../assets/originals/e13ef8bb154d2e3fd8c224374e01e460aa33e59cd2167df24071fa52dd86dd15.png)
+[Contexto 5](../../assets/originals/35a30c161251625aba4e05c4c0ddb9bb61ade4a640da028c206b0ae572f145fd.png)
+[Contexto 6](../../assets/originals/2e3ab999f85c813ce97ec114047d0910f08fe9eaa7ca16a87cfcfa5fe65e17cf.png)
+[Contexto 7](../../assets/originals/062aef0e8ab3ab9f9474c8fc4147ce8faa282a6542e9076e97fadcd5b8a0891b.png)
+[Contexto 8](../../assets/originals/5e0c59af5604382d5f446fd41b18062da86191dc61e7bb7041c2fa4d412cbe7c.png)
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/c73eb51329ef69d5d6b9acb1f99e9951d32ea2ddde4e44937b6052d440a9ab5f.png)
+
+```text
+sofia, [2026.12.21 20:03]
+[ Foto ]
+
+ANELIZA RODRIGUES, [2026.12.21 20:03]
+Presente
+
+Niacol, [2026.12.21 20:03]
+Sempre presente
+
+Vaneide, [2026.12.21 20:03]
+[ Foto ]
+
+Jorge Sousa, [2026.12.21 20:03]
+Boa noite
+
+ianna, [2026.12.21 20:03]
+[ Foto ]
+
+sara, [2026.12.21 20:03]
+[ Foto ]
+
+Thais Henrique, [2026.12.21 20:03]
+Presente
+
+Mateus Moreira, [2026.12.21 20:03]
+Boa noite!
+
+Eduardo, [2026.12.21 20:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e2066ab2908b00ff694932afa7d560f5a39f627eef9ce6e9b66ff2994a9f2e42.png)
+[Contexto 2](../../assets/originals/eadfc75700c66321be223647d307236e447866a5c9e19ad380df368626e30d76.png)
+[Contexto 3](../../assets/originals/f32fd38012aa52e52454843c3bb6465f411f253c4843377ad5f796afbce181ae.png)
+[Contexto 4](../../assets/originals/f90248cbd598e91cbe0506d4e8f0efdaac5f039d29da68869f14d6b0f422b799.png)
+[Contexto 5](../../assets/originals/fbb4aa1627f5679adad4e1bc58f599fbff328d8b0f31a678e7e9d8d3ec390fb4.png)
+[Contexto 6](../../assets/originals/a2ad390231889264714f4b8d3b8fc304c8248b5a60d96cae77fe14dfe520098d.png)
+[Contexto 7](../../assets/originals/c24ee0015c627c72550dba29fc95f72ca4fd6e74dc2fb565bf7708e747293465.png)
+[Contexto 8](../../assets/originals/c73eb51329ef69d5d6b9acb1f99e9951d32ea2ddde4e44937b6052d440a9ab5f.png)
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/df72a87dac61da3c6f0543bfd11a9e36e6cc66bc62b4c7ade7e77f2dbcf274f8.png)
+
+```text
+Dudinha, [2026.12.21 20:03]
+[ Foto ]
+
+Maria Fernandes, [2026.12.21 20:03]
+apoiarmos Alexey, o mestre dos mestres!!
+
+Simoes1974, [2026.12.21 20:03]
+[ Foto ]
+
+Iulian ghet, [2026.12.21 20:03]
+[ Foto ]
+
+sofia, [2026.12.21 20:03]
+[ Foto ]
+
+ANELIZA RODRIGUES, [2026.12.21 20:03]
+Presente
+
+Niacol, [2026.12.21 20:03]
+Sempre presente
+
+Vaneide, [2026.12.21 20:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dd02be82a62caa24224f67dd44b611a3ef78794f2d2a915fe5a540f5aab174ea.png)
+[Contexto 2](../../assets/originals/5c34ed4938734245a1149caf9b238f23dfa8b8280a4d3b4533816ae00e6321db.png)
+[Contexto 3](../../assets/originals/a5e5588e27212c8a1eb21fac155cab690d75d05c91a216cdd111eba9fd249a02.png)
+[Contexto 4](../../assets/originals/3d478edd920b795b36a8f868de52a30776617bf6aa96a971e3dc8019461ba456.png)
+[Contexto 5](../../assets/originals/5ec05748912f519af69d1c952f5629fac374cd9fb68899d5df2c2ae21dfb2079.png)
+[Contexto 6](../../assets/originals/99fb0785b78d2ff0a07b269621137a16ee1fcaf9ea5150e82bcee6afa941fb5d.png)
+[Contexto 7](../../assets/originals/752ea07445b16363369bc99f7457bf11a3e199e9697f4eec7673942bdfddaed2.png)
+[Contexto 8](../../assets/originals/df72a87dac61da3c6f0543bfd11a9e36e6cc66bc62b4c7ade7e77f2dbcf274f8.png)
+
