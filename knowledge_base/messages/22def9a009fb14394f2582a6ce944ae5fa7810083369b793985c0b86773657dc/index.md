@@ -1799,3 +1799,213 @@ Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/dceaee654ffa711759cb808e796e42f20cb661881f064207a1566d4bb7b6db6a.png)
 [Contexto 2](../../assets/originals/398a922d62df91cde8e4a246fb5f758db5336c8fca940dbeea841e022bd7fc64.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/ee56c80351ae22fb046d82b123acf144346414e79b5f8a5366af77f418dae0f4.png)
+
+```text
+Natalia, [2026.12.21 21:08]
+[ Foto ]
+
+maria Lourenço, [2026.12.21 21:08]
+Boa noite
+
+sofia, [2026.12.21 21:08]
+boa noite
+
+Rui César, [2026.12.21 21:08]
+já foi avisado para não mandar MSG de bom dia boa tarde e boa noite
+
+andreia, [2026.12.21 21:08]
+Boa noite timo
+
+Yolanda, [2026.12.21 21:08]
+não faça isso 
+espere e vais ver
+
+diego, [2026.12.21 21:08]
+👏
+
+Edgar, [2026.12.21 21:09]
+mas as pessoas adultas não respeitam.sao piores que criancas
+
+Iulian ghet, [2026.12.21 21:09]
+temos de falar com gestores implicar o IA  para nao deixar de enviar certas palavras
+
+Meire, [2026.12.21 21:09]
+ou analfabetos  nao e possível  ja vai pr 3 semanas e essa chatices
+
+Bernardino, [2026.12.21 21:10]
+Boa noite
+
+Meire, [2026.12.21 21:10]
+[ Foto ]
+
+Edgar, [2026.12.21 21:10]
+não sabe ler os comunicados?
+
+Edgar, [2026.12.21 21:10]
+não sabe ler os comunicados?
+não percebe portuguesm
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dceaee654ffa711759cb808e796e42f20cb661881f064207a1566d4bb7b6db6a.png)
+[Contexto 2](../../assets/originals/bd5673b300946555a3cb50f11a9f127a0315bfbe8986580f5b7676e1aad07bc9.png)
+[Contexto 3](../../assets/originals/07f9f790f755ac1394417ecfa6a39caa3729eb54c83c245ccbff6fdba10787ca.png)
+[Contexto 4](../../assets/originals/8071f6b54aad09a0f3cc5b7112db1b08620fb9cf33b3db7afdc163c50cc9315d.png)
+[Contexto 5](../../assets/originals/9b06194bb625780a316c1f6659c33ba60a59d24c04e8f53acead3c3dc6e8e5dd.png)
+[Contexto 6](../../assets/originals/4a2776f709982cae95953120ce3533f90cdd2002f67218e321338145632b848d.png)
+[Contexto 7](../../assets/originals/c8657bbd9cffb7251796509269cddd6cf635844997d062c16770c757d8167210.png)
+[Contexto 8](../../assets/originals/ee56c80351ae22fb046d82b123acf144346414e79b5f8a5366af77f418dae0f4.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/11407b777284296d1b6059e83584e2c10c5c06ddf74ec4f788bbaabe4dea9f26.png)
+
+```text
+Bruno Silva, [2026.12.21 21:07]
+presente
+
+massarioli, [2026.12.21 21:07]
+boa noite
+
+Edgar, [2026.12.21 21:07]
+e cansativo o dia todo isto.se um gajo bloquear as notificações Lixa se e temos de aturar estas coisas cansativas
+
+Aldo silva, [2026.12.21 21:07]
+PRESENTE
+
+Maria erisdalva, [2026.12.21 21:07]
+Boa noite ĺ
+
+Victor De Avila, [2026.12.21 21:07]
+[ Foto ]
+
+Nails Azores, [2026.12.21 21:07]
+presente
+
+silva, [2026.12.21 21:07]
+presente
+
+Paula Silva, [2026.12.21 21:07]
+dia 25
+
+Gonçalves, [2026.12.21 21:08]
+Presente
+
+bicicleta, [2026.12.21 21:08]
+Bonjour Çava? Clama acho que é uma forma que as pessoas tem de buscar a informação no grupo como no bom francês um Bonjour não me atrapalha ver, talvez a falta de experiência e a ansiedade de buscar as informações…enfim acho que a reunião é só para os agentes nivelados. Obrigado 🙏 grato
+
+Maria erisdalva, [2026.12.21 21:08]
+presente
+
+Veríssimo, [2026.12.21 21:08]
+[ Foto ]
+
+Rui César, [2026.12.21 21:08]
+parece grupo de crianças
+
+diego, [2026.12.21 21:08]
+vamos ter mais consciência amigos
+
+Natalia, [2026.12.21 21:08]
+[ Foto ]
+
+maria Lourenço, [2026.12.21 21:08]
+Boa noite
+
+sofia, [2026.12.21 21:08]
+boa noite
+
+Rui César, [2026.12.21 21:08]
+já foi avisado para não mandar MSG de bom dia boa tarde e boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee56c80351ae22fb046d82b123acf144346414e79b5f8a5366af77f418dae0f4.png)
+[Contexto 2](../../assets/originals/73ec884b8e49c2663c5b003a37214dd1ea697159351437d30e1742d9a9dc68b8.png)
+[Contexto 3](../../assets/originals/eba6ff2feecde09ea87006b54a973c80f472bfc3446d86bc9e746164f5d97bd2.png)
+[Contexto 4](../../assets/originals/34d7d2f16c2ae4ce3bdac5b036d0b41c9e4c61907189b5a08fa646718256a583.png)
+[Contexto 5](../../assets/originals/2a63ee056363b07de59ee6991b1a8834282ec122df6d82e9f0a1d522f1e1dc3d.png)
+[Contexto 6](../../assets/originals/13b5430516fe0c8f1f62828e1bc6af7e435439b843af16567553f0337dfa51eb.png)
+[Contexto 7](../../assets/originals/ecae8339cce52b62a0f7095d24745eb9bee8b8eb803125e6c0722e00960481d7.png)
+[Contexto 8](../../assets/originals/11407b777284296d1b6059e83584e2c10c5c06ddf74ec4f788bbaabe4dea9f26.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/e6c8fb670816249f91dac4389444baf6e32d68000e8801560af8e592317a7d85.png)
+
+```text
+Freitas, [2026.12.21 21:06]
+Boa noite
+
+Reji🇧🇷🌹, [2026.12.21 21:06]
+[ Foto ]
+
+João Victor, [2026.12.21 21:06]
+boa noite a todos!!!
+
+Jorge Falcao, [2026.12.21 21:06]
+Presente aqui
+
+Alessandra Pereira, [2026.12.21 21:06]
+Presente!
+
+Gia ❤️🎶💚🎶❤️, [2026.12.21 21:06]
+[ Foto ]
+
+Roberto, [2026.12.21 21:06]
+Boa noite
+
+Cardoso, [2026.12.21 21:06]
+Não merece a pena
+
+Edgar, [2026.12.21 21:06]
+não sabe ler os comunicados?
+
+Joana Assistente, [2026.12.21 21:06]
+[ Foto ]
+
+Meire, [2026.12.21 21:06]
+aqui e uma impresa so tenho adultos aqui..eu sentiria vergonha em nao respeita as regras q ja foram ditas várias e várias  vezes
+
+Yolanda, [2026.12.21 21:06]
+ninguém faz nada?... espera 
+vai ter muitos a teclamarem
+
+Bandeira, [2026.12.21 21:06]
+E aí reunião
+
+Adriana Pereira, [2026.12.21 21:06]
+[ Vídeo ]
+
+Bruno Silva, [2026.12.21 21:07]
+presente
+
+massarioli, [2026.12.21 21:07]
+boa noite
+
+Edgar, [2026.12.21 21:07]
+e cansativo o dia todo isto.se um gajo bloquear as notificações Lixa se e temos de aturar estas coisas cansativas
+
+Aldo silva, [2026.12.21 21:07]
+PRESENTE
+
+Maria erisdalva, [2026.12.21 21:07]
+Boa noite ĺ
+
+Victor De Avila, [2026.12.21 21:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11407b777284296d1b6059e83584e2c10c5c06ddf74ec4f788bbaabe4dea9f26.png)
+[Contexto 2](../../assets/originals/b002f249425aae9774e219e0a79551f310d4d3ba717169b84234df5a387e085c.png)
+[Contexto 3](../../assets/originals/aabfefbf70ead5c265d60e0acab662e6dc9061db8493a5c6515d17b234d3deb9.png)
+[Contexto 4](../../assets/originals/03bcd0d84ff6eb22e723552112e8b9b407af0364c25867806aad4402a6216bdb.png)
+[Contexto 5](../../assets/originals/30a64d3af4e9e7ad86445aae82cb01fb4f60b68dcfa3bd78899e2e183ae917c7.png)
+[Contexto 6](../../assets/originals/a4dcab5c95097213b87bb2e669d9091701b8b8cb1d61a35db3ab3069fb201fcc.png)
+[Contexto 7](../../assets/originals/b7d00676fe5d9a31337c2d0e6d37110cedac46c07450ae8dd5ef4073da51db52.png)
+[Contexto 8](../../assets/originals/e6c8fb670816249f91dac4389444baf6e32d68000e8801560af8e592317a7d85.png)
+
