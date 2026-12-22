@@ -7136,3 +7136,152 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/4ac79a2bc1ad22cafc3271261f2ad4d5cc1b3921bd33e37329250ab082865e19.png)
 [Contexto 9](../../assets/originals/90ee648bc69e6c81a505399c3d8c92436a42142a493a1b255e3323e07ffac14b.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/9a26f3ad9077b9a1c6d4f4639f30b88b45c77084804042b796f834df66c739fe.png)
+
+```text
+melo, [2026.12.21 00:04]
+Olá a todos! 👋😊
+Sou o Ricardo recrutei com sucesso mais 1 novo membro para a equipa , agora tendo 3 membros na minha equipa já sou agente junior  🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Recompensa de comissão por convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+
+O novo membro obteve 5 dias de acesso T5: 63+63+63+63+63=315 USDT
+
+Agradeço especialmente ao meu gestor Alexey, ao meu agente e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Emilia Verão, [2026.12.21 00:07]
+Olá a todos! Sou a Emília.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 354 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.21 00:11]
+📢 Aviso de reunião de elite organizada pelo diretor-geral Jonathan;
+
+Hora da reunião: 21 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem antecipadamente os seus assuntos pessoais e compareçam pontualmente.
+
+Se tiverem uma situação especial que vos impeça de participar, solicitem antecipadamente autorização de ausência ao vosso gestor. Quem faltar sem justificação terá as funções do equipamento suspensas durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Markinho, [2026.12.21 00:45]
+[ Arquivo : IMG_7329.jpg ]
+
+Markinho, [2026.12.21 00:47]
+[ Foto ]
+
+Markinho, [2026.12.21 00:47]
+[ Foto ]
+
+isac dantas, [2026.12.21 03:09]
+[ Foto ]
+
+Junior Almeida, [2026.12.21 03:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/90ee648bc69e6c81a505399c3d8c92436a42142a493a1b255e3323e07ffac14b.png)
+[Contexto 2](../../assets/originals/6769d48b8fec3342d8fff9b4b9ad8a37803ce45a8b898f11aafc56a71c84cf81.png)
+[Contexto 3](../../assets/originals/065062b81c436b0e6c491f9c35a204853fa2c65f6bfbefaa1469c4b11b882d42.png)
+[Contexto 4](../../assets/originals/695b767954581d653a9ac9e336e730664a4520b92c574558be386795f03b9801.png)
+[Contexto 5](../../assets/originals/ac15c60009fb8f173376ae94285c815044862705075a94bf3fadb802d1e3f2f0.png)
+[Contexto 6](../../assets/originals/86b35a0183c51f26d9de0f2be279d98efd08b156c0e8ca82abfb48200fedcb31.png)
+[Contexto 7](../../assets/originals/aeda526bca97ca716d6adbdc5a6d3f3ee9facb43ad881b015fcc3b335f31ee1e.png)
+[Contexto 8](../../assets/originals/9a26f3ad9077b9a1c6d4f4639f30b88b45c77084804042b796f834df66c739fe.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/1e140879796f4da07c11f82833c6b12bac9e663189cb82abc4e75ff66a1f22cb.png)
+
+```text
+gelcripto, [2026.12.20 23:26]
+[ Foto ]
+
+gelcripto, [2026.12.20 23:27]
+por ajudar um membro a cadastrar 2 T3 abaixo e chegar a agente 1
+
+Almeida, [2026.12.20 23:56]
+Olá a todos! 👋😊
+Sou o Bruno🎉 Hoje consegui recrutar 1 novo membro para a equipa e promovê-lo a agente🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite obtida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de acesso ao T4: 30+30+30=90 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+Almeida, [2026.12.20 23:56]
+[ Foto ]
+
+debora, [2026.12.20 23:58]
+👏👏👏👏👏❤️
+
+mm19leonardosantos@etap.pt, [2026.12.20 23:58]
+[ Foto ]
+
+mm19leonardosantos@etap.pt, [2026.12.20 23:58]
+Ao domingo também é possível lucrar com a timi
+
+melo, [2026.12.21 00:04]
+Olá a todos! 👋😊
+Sou o Ricardo recrutei com sucesso mais 1 novo membro para a equipa , agora tendo 3 membros na minha equipa já sou agente junior  🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Recompensa de comissão por convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97,5 USDT
+
+O novo membro obteve 5 dias de acesso T5: 63+63+63+63+63=315 USDT
+
+Agradeço especialmente ao meu gestor Alexey, ao meu agente e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Emilia Verão, [2026.12.21 00:07]
+Olá a todos! Sou a Emília.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 354 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI, [2026.12.21 00:11]
+📢 Aviso de reunião de elite organizada pelo diretor-geral Jonathan;
+
+Hora da reunião: 21 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem antecipadamente os seus assuntos pessoais e compareçam pontualmente.
+
+Se tiverem uma situação especial que vos impeça de participar, solicitem antecipadamente autorização de ausência ao vosso gestor. Quem faltar sem justificação terá as funções do equipamento suspensas durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9a26f3ad9077b9a1c6d4f4639f30b88b45c77084804042b796f834df66c739fe.png)
+[Contexto 2](../../assets/originals/558a2f510b0cd6158f01f8e58e8e8376219c13a47e76851947b35fab6ac8e5d9.png)
+[Contexto 3](../../assets/originals/69b12793d142dc769fc21151149197dceac86bee40ef25d076495e39744ac8d1.png)
+[Contexto 4](../../assets/originals/bfaf5f7aea3740af2edfa4e407f25af049361937617fd193f0c20f5d36070636.png)
+[Contexto 5](../../assets/originals/22d0ebb2ca8f8785c990dffcae934afea678370d9745ed82b6e6a2964f4a5e6b.png)
+[Contexto 6](../../assets/originals/147eb7e6c9a13f7939650a2d9a093170d9c19a8c96c063206fb98382d5a081d6.png)
+[Contexto 7](../../assets/originals/0dd6cfe81ed82e5a22a7a4e71c0869544fd2ba423b17398aa0c72e1c5739f580.png)
+[Contexto 8](../../assets/originals/1e140879796f4da07c11f82833c6b12bac9e663189cb82abc4e75ff66a1f22cb.png)
+
