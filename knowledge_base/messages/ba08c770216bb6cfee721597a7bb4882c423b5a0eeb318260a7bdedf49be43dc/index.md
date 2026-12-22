@@ -334,3 +334,203 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/561261613871ba7c23adb0a0e8e03eee59088a10e4afaad46052c0c239cfdc20.png)
 [Contexto 8](../../assets/originals/1605b54d0b1ba953b65581950f6564b6e7bb432c9e0d19301d1ddc9cdd497d0b.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/d60e150772016777c4d7f442d5b158e8ff25ddb74bf100cf7f5782a632682747.png)
+
+```text
+Theodore, [2026.12.21 00:41]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Theodore, [2026.12.21 10:13]
+Bom dia a todos.
+
+Santiago, [2026.12.21 10:32]
+👏👏👏
+
+Santiago, [2026.12.21 10:33]
+Bom dia.
+
+Noleto, [2026.12.21 10:57]
+Bom dia
+
+Solange, [2026.12.21 10:57]
+Bom dia . Que ótimo essa prorrogação da campanha .
+
+RBP, [2026.12.21 11:12]
+Bom dia a todos
+
+Neuza Alexandra, [2026.12.21 11:12]
+bom dia
+
+Alexandre Souza - Brasil, [2026.12.21 11:30]
+Bom dia Theodore e equipe senior, mais um jantar concluido no Brasil,
+
+Alexandre Souza - Brasil, [2026.12.21 11:30]
+[ Vídeo ]
+
+Bica, [2026.12.21 11:31]
+Bom dia companheiros e gestor.
+
+Mathew, [2026.12.21 11:33]
+Bom dia 😃
+
+Ludovino, [2026.12.21 11:42]
+Bom dia☀️
+
+Theodore, [2026.12.21 12:14]
+O pacote de boas-vindas para novos membros do MALL tem o volume de compras mais baixo de todo o Portugal, em último lugar. Caros patrões, arranjem forma de resolver isto.😭😭😭😭
+
+Lopes, [2026.12.21 12:16]
+ok vamos a isso
+
+Morais.H, [2026.12.21 12:27]
+muitos compraram o primeiro pacote de boas vindas, não conseguem comprar este 😞
+
+Theodore, [2026.12.21 12:39]
+Ultimamente há bastantes membros que ficam muito tempo sem entrar e também não participam nas reuniões do grupo. Alguns membros novos nem sequer sabem como iniciar o código. Todos os agentes precisam de procurar ativamente saber a razão e fazer o acompanhamento em tempo útil. A empresa precisa de parceiros que participem ativamente e estejam dispostos a desenvolver-se em conjunto, e não apenas de investidores. Se realmente não tiverem tempo para participar no trabalho diário da TIMI, podem comunicar ativamente e tratar do processo de saída conforme as regras.
+
+Dentro de três dias, vou fazer uma verificação aleatória. Se até lá a equipa ainda tiver muitos membros inativos há muito tempo e que não respondem às mensagens, espero que todos os agentes expliquem seriamente a razão e assumam a correspondente responsabilidade de gestão. Todos devem dar importância a isto e pôr em prática ativamente!
+
+Theodore, [2026.12.21 12:44]
+[ Foto ]
+
+Theodore, [2026.12.21 12:44]
+Além disso, todos devem orientar ativamente os membros da equipa a mudar a fotografia de perfil; não é obrigatório usar uma fotografia pessoal, também se pode escolher outra imagem adequada. Para melhorar a imagem global da equipa. Todos devem pôr isto em prática ativamente!
+
+Nuno Ferreira TIMI, [2026.12.21 12:51]
+Lido
+
+Santiago, [2026.12.21 13:39]
+👍
+
+Esteves, [2026.12.21 15:16]
+eu tenho feito algumas refeições com os gestores da minha equipa para organizar o ano de 2027
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf210d9eb1e401323aa50c97b6e8ddabb6434f7d4caaa9a927933b190a199d16.png)
+[Contexto 2](../../assets/originals/9282e06c70c96abda27f011475aefdb679df545380411dc4935348d0ba0bf02a.png)
+[Contexto 3](../../assets/originals/a0cc7f89acd633843cc2f5f0da2173cf2cb5e84afa29a684613e3db98492e78b.png)
+[Contexto 4](../../assets/originals/ad8e66d4da273eef78ef97fdaae69de6f83fa218e6e070dc68cd27afed001d21.png)
+[Contexto 5](../../assets/originals/3e3300434bf0cc5fb99d992a80986f37e9ffc2feb8c8870e886430304a065bfd.png)
+[Contexto 6](../../assets/originals/c628b3213f675d995909bb342b589078766b01219ee612226efa6cadf183fd65.png)
+[Contexto 7](../../assets/originals/3624c52854d9d12c4ba6d18e709b9187461a3850978ab6d593a5d5cd5566bdf1.png)
+[Contexto 8](../../assets/originals/d60e150772016777c4d7f442d5b158e8ff25ddb74bf100cf7f5782a632682747.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/58d5344eb02400bb80f97eb8d7c3de509d41bc95a4d2a6d00d470ccdae0b78c0.png)
+
+```text
+Bica, [2026.12.20 17:14]
+Nesta altura anda tudo muito atarefado,  mas em Janeiro vou voltar a juntar a malta toda.
+
+Jhonatan, [2026.12.20 17:46]
+a mim o mesmo pessoal trabalhando muito nos trabalhos atuais muito corrido
+
+Gil, [2026.12.20 18:00]
+💪
+
+Theodore, [2026.12.20 18:27]
+Recentemente, muitos membros subiram com sucesso a agente de nível 1 e receberam as recompensas de elite S e SS! Também muitas pessoas receberam bónus de apoio.
+
+Espero que todos gravem ativamente um vídeo de partilha, a apresentar as regras de participação no «Plano de Crescimento de Elite» e a partilhar as vossas verdadeiras impressões depois de receberem a recompensa, para que mais parceiros conheçam este plano e dele retirem inspiração e motivação.
+
+**Depois de o vídeo ser aprovado, cada um recebe 20 dólares de recompensa!** Todos são bem-vindos a participar ativamente, para partilharmos o crescimento e transmitirmos energia positiva!
+
+Alexandre Souza - Brasil, [2026.12.20 22:11]
+ok chefe, muito obrigado
+
+Theodore, [2026.12.20 22:55]
+Conta do convidante.
+Conta do apoiante.
+
+Conta do novo membro.
+
+Ultimamente muitos agentes receberam bónus de apoio, mas é fácil levantar a recompensa errada. No futuro, quando ajudarem outros a desenvolver a equipa, podem editar assim e enviar-mo; eu envio o bónus diretamente.
+
+Lilia, [2026.12.20 23:10]
+Quero agradecer ao nosso melhor gestor Theodore por todo o apoio e pela ajuda que me deu na organização da minha primeira festa de grande dimensão na empresa TIMI. Muito obrigada pela confiança e pelo incentivo! ❤️
+
+Rhayssa, [2026.12.20 23:12]
+Ok
+
+Ferr.:, [2026.12.20 23:13]
+👍👍👍
+
+Theodore, [2026.12.21 00:41]
+[ Foto ]
+
+Theodore, [2026.12.21 00:41]
+🎊Boa notícia!🎊Boa notícia! 🎊Boa notícia!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Em segundo lugar, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Theodore, [2026.12.21 10:13]
+Bom dia a todos.
+
+Santiago, [2026.12.21 10:32]
+👏👏👏
+
+Santiago, [2026.12.21 10:33]
+Bom dia.
+
+Noleto, [2026.12.21 10:57]
+Bom dia
+
+Solange, [2026.12.21 10:57]
+Bom dia . Que ótimo essa prorrogação da campanha .
+
+RBP, [2026.12.21 11:12]
+Bom dia a todos
+
+Neuza Alexandra, [2026.12.21 11:12]
+bom dia
+
+Alexandre Souza - Brasil, [2026.12.21 11:30]
+Bom dia Theodore e equipe senior, mais um jantar concluido no Brasil,
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d60e150772016777c4d7f442d5b158e8ff25ddb74bf100cf7f5782a632682747.png)
+[Contexto 2](../../assets/originals/858c6e51b673345f08140eb3e0661dd31ebe63509bc7f231598d3ab77e6e9e68.png)
+[Contexto 3](../../assets/originals/0d65a009ccb81f7ad6231e4c783e13e1cab95bec9b13e288403c9e00a9c3678e.png)
+[Contexto 4](../../assets/originals/e6211499d0b009192326a7449173947453290b626dd2bc6ae639847146c044f7.png)
+[Contexto 5](../../assets/originals/8ae62dbb797b692a94c392612005164c3a553f190f488647c0bc93af6d015283.png)
+[Contexto 6](../../assets/originals/73f812cca5a67847470608a6396897aa206f9f244e2b5f149b080bb647c1f16d.png)
+[Contexto 7](../../assets/originals/cf21d91a214e5e5ebdac418e7e81a6dde9d5c1da149db6bf3848eaa75355c41d.png)
+[Contexto 8](../../assets/originals/58d5344eb02400bb80f97eb8d7c3de509d41bc95a4d2a6d00d470ccdae0b78c0.png)
+
