@@ -571,3 +571,231 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dd40d0c5b42bc43a033b57027b8bb34c825ac9ac047128885d441b83a3d8b982.png)
 [Contexto 8](../../assets/originals/0c7d7b655e9c491185f56ff59b50fdb9254bb931de301fe501b0e5efc6a463db.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/bdbbdd933fa2d88bd40d82704efa16fa166ac1d23793df80afc99b910e52fbe6.png)
+
+```text
+ocumxbhe, [2026.12.21 21:48]
+[ Foto ]
+
+Ferr.:, [2026.12.21 21:48]
+[ Foto ]
+
+joao pedro, [2026.12.21 21:48]
+Boa noite a todos
+
+Cabrita, [2026.12.21 21:48]
+obrigado Theodore 
+boa noite
+
+Cristiana Calixto, [2026.12.21 21:48]
+boa noite a todos
+
+Cunha, [2026.12.21 21:48]
+Muito obrigado. Só falta por em prática
+
+Aliona, [2026.12.21 21:48]
+Obrigada Theodore pêlo reunião
+
+Adaisa, [2026.12.21 21:48]
+boa noite á todos
+
+onesimo maia, [2026.12.21 21:48]
+obrigado Theodore boa noite
+
+Mily, [2026.12.21 21:48]
+0.21
+
+ricardo silva, [2026.12.21 21:48]
+boa noite a todoa
+
+costa, [2026.12.21 21:48]
+[ Foto ]
+
+Manel, [2026.12.21 21:48]
+Boa noite 
+Obrigado Theodore
+
+Rick, [2026.12.21 21:48]
+obrigado pela reunião
+
+Rui Santos, [2026.12.21 21:48]
+Mariana saiu o perfume 😎😎😎
+
+Osvaldo Silva Neto, [2026.12.21 21:48]
+nosso objetivo em 2027 seremos primeiro lugar em Portugal,nuh bai
+
+onesimo maia, [2026.12.21 21:48]
+31
+
+Guilherme, [2026.12.21 21:48]
+OBD
+
+Regivaldo, [2026.12.21 21:48]
+0.25
+obg Theodore
+
+kawã, [2026.12.21 21:48]
+OBRIGADO
+
+Andreia Lima, [2026.12.21 21:48]
+boa noite
+
+Paula Morais, [2026.12.21 21:48]
+Obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c7d7b655e9c491185f56ff59b50fdb9254bb931de301fe501b0e5efc6a463db.png)
+[Contexto 2](../../assets/originals/c00fcdea58c99a3b4acc549a1fdb26b20c4678899a07850b03637ff537ccadfb.png)
+[Contexto 3](../../assets/originals/1e78b2b403b85eae72a5e6cf92b38c10355454bd6944b7a5808433278f9fde3d.png)
+[Contexto 4](../../assets/originals/05e1a3472f3556f1a04ad183ed64c5ef757f87dd2cfacf55e333e08b459919b5.png)
+[Contexto 5](../../assets/originals/b622ad66395498f658d0fe58266eb8d66343a7f9e2c710276ed1589224ed4a68.png)
+[Contexto 6](../../assets/originals/984ffaf628b0d5b0e2d9e1f2300eaf9e26468a7c635b2523eb5019aab954c3f7.png)
+[Contexto 7](../../assets/originals/bbae8b9eafd3eb7cb6c81cfb533d524b8bbd67d861a655a9c9b8fb57d4e25727.png)
+[Contexto 8](../../assets/originals/bdbbdd933fa2d88bd40d82704efa16fa166ac1d23793df80afc99b910e52fbe6.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/5dcacb84cfa0ea9f7e2f70d96d4ec4b229b3232b53dd4aee8b6baac1da9fa92e.png)
+
+```text
+nuñez, [2026.12.21 21:47]
+[ Foto ]
+
+Miguel, [2026.12.21 21:47]
+0.75
+
+nuñez, [2026.12.21 21:47]
+Obrigada
+
+serifo Keita, [2026.12.21 21:48]
+uiiii eu não consegui
+
+Leandro, [2026.12.21 21:48]
+67
+
+Relíquia Tioló, [2026.12.21 21:48]
+obrigada pela reunião Theodore
+
+Mena, [2026.12.21 21:48]
+obrigada Theodore e noite feliz 🙏
+
+jociel soares, [2026.12.21 21:48]
+[ Foto ]
+
+Rosana Julio, [2026.12.21 21:48]
+0.33
+
+Andreia Lima, [2026.12.21 21:48]
+obrigada pela reunião
+
+Nilza Batista, [2026.12.21 21:48]
+boa noite obrigada theodore
+
+Aliona, [2026.12.21 21:48]
+0.91
+
+ocumxbhe, [2026.12.21 21:48]
+[ Foto ]
+
+Ferr.:, [2026.12.21 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6b81156150b4705235e17aaca848a8758fa2e5c21148c1db29eaa4bff05a0a3c.png)
+[Contexto 2](../../assets/originals/65038750e78a4a572c5f0f0980a4244ef55224bf26db3ad55bb4395e45d18994.png)
+[Contexto 3](../../assets/originals/99dff546c37eded1be545e2290b2bae94c10363995111271c8c333bf5b2df475.png)
+[Contexto 4](../../assets/originals/a35553d7be4c6ed269bb2980ac546ff70389479acd7514ea7d4b23d90a64299b.png)
+[Contexto 5](../../assets/originals/338107db67acc63de80bd0f6dbb6dc86286a9a9c6ca0b4d4499258ae0ecca70c.png)
+[Contexto 6](../../assets/originals/db85836171f32023bc7100207062993d6ea9cb11c80807dc3990747fa4f8e418.png)
+[Contexto 7](../../assets/originals/e05f8131304a0722fc55ef7e4cd1b15faa4f7ec94638c3efb96247e75def824c.png)
+[Contexto 8](../../assets/originals/5dcacb84cfa0ea9f7e2f70d96d4ec4b229b3232b53dd4aee8b6baac1da9fa92e.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/5144afbdb0195b8cd08279f6dacefc6c0a39076a44b965597f185f56f9578c53.png)
+
+```text
+Gabriel, [2026.12.21 21:47]
+Vamos em busca!
+
+Fonseca, [2026.12.21 21:47]
+obrigado Theodore boa noite
+
+RBP, [2026.12.21 21:47]
+beijooo Theodore 🫶🫶🫶🫶🫶
+
+Dja Araujo, [2026.12.21 21:47]
+obrigado
+
+Cunha, [2026.12.21 21:47]
+Obrigado
+
+Cabrita, [2026.12.21 21:47]
+0.09
+
+Julia, [2026.12.21 21:47]
+[ Foto ]
+
+susana, [2026.12.21 21:47]
+obrigada Theodore
+
+kadu, [2026.12.21 21:47]
+😍😍😍
+
+Valentyna, [2026.12.21 21:47]
+O meu desejo é ver a TIMI crescer, abrir novas lojas e criar novas oportunidades para todos.
+
+maria quintinhas, [2026.12.21 21:47]
+02
+
+roxana montes, [2026.12.21 21:47]
+0.65
+
+Fonseca, [2026.12.21 21:47]
+33
+
+Nunes, [2026.12.21 21:47]
+0,36
+
+Célia, [2026.12.21 21:47]
+Obrigado Theodore
+
+Ferr.:, [2026.12.21 21:47]
+[ Foto ]
+
+nuñez, [2026.12.21 21:47]
+[ Foto ]
+
+Miguel, [2026.12.21 21:47]
+0.75
+
+nuñez, [2026.12.21 21:47]
+Obrigada
+
+serifo Keita, [2026.12.21 21:48]
+uiiii eu não consegui
+
+Leandro, [2026.12.21 21:48]
+67
+
+Relíquia Tioló, [2026.12.21 21:48]
+obrigada pela reunião Theodore
+
+Mena, [2026.12.21 21:48]
+obrigada Theodore e noite feliz 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5dcacb84cfa0ea9f7e2f70d96d4ec4b229b3232b53dd4aee8b6baac1da9fa92e.png)
+[Contexto 2](../../assets/originals/e5ca8006d1c5fa6690d0994743399bd6ab97578dec8c41710f6ca502ebf9adff.png)
+[Contexto 3](../../assets/originals/4438b6318520a7c188965d24620e0ff175ebf6db043a9e6071220036c93dd29d.png)
+[Contexto 4](../../assets/originals/82fc7c7b1e14028bb952fb6d135e17ffee43bda16ecc14901c4422088804c06c.png)
+[Contexto 5](../../assets/originals/4844cbbd6858168fa3074101f214c5e3535fa9ad9c316cf041de8a046791cd76.png)
+[Contexto 6](../../assets/originals/88ac088f0b0b8ee335d6c77a3cf3b425c5e27141a67ab20a85ba0109e3c5b236.png)
+[Contexto 7](../../assets/originals/a58270e532ba2bc7afa5a7b4adf6b56da0dceba5d2efe7629dc9c9ad69209c32.png)
+[Contexto 8](../../assets/originals/5144afbdb0195b8cd08279f6dacefc6c0a39076a44b965597f185f56f9578c53.png)
+
