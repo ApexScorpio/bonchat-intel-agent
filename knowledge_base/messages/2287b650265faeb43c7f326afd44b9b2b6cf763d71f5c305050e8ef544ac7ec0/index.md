@@ -6774,3 +6774,147 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b55e3d35c55341afacc25a399bda0487fac07c27399fe1aad0cda85084b0abf7.png)
 [Contexto 8](../../assets/originals/c52f9dbc60d699fa8a35244908161904114788c0a7b4f25df8adceddd49d8fe9.png)
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/2c4985cbcfc87393ad8286284eb222b1c883c3ef56415143a8c7fecc6efa10aa.png)
+
+```text
+Denis Cabral, [2026.12.21 11:12]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:13]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.21 11:13]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.21 11:13]
+Além disso, a Rua Comercial TIMI no Brasil também concluiu com sucesso a instalação de todas as caixas de luz, tornando-se oficialmente a primeira rua comercial parceira da TIMI no local. Este é mais um resultado importante alcançado pela nossa equipa no mercado brasileiro.
+
+Denis Cabral, [2026.12.21 11:13]
+Podem aproveitar as oportunidades dos jantares ou reuniões para partilhar estas boas notícias com amigos e familiares, para que mais pessoas conheçam os últimos progressos da TIMI no mercado brasileiro e os diversos projetos de cooperação que a nossa equipa está a promover.
+
+Denis Cabral, [2026.12.21 11:13]
+Faltam 4 dias para o Natal. Para ajudar melhor todos a ganhar receitas adicionais e passar um Natal agradável, a empresa decidiu prolongar as duas grandes vantagens até 23 de dezembro!
+
+Denis Cabral, [2026.12.21 11:13]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:13]
+Assim, todos continuam a usufruir do mesmo aumento adicional de 50% na recompensa de recomendação, e os novos parceiros que aderirem usufruem igualmente do benefício de experiência de rendimentos diários com a modalidade compre um e leve outro.
+
+Denis Cabral, [2026.12.21 11:13]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/00963ee7b0ac052b7a183c46be9cc0795e88cc8cb24608fd7169232d5cd23c70.png)
+[Contexto 2](../../assets/originals/88b2c71db322d6a4293df9fbeac21cab5801df199f30acb1510c68bc7dcf7798.png)
+[Contexto 3](../../assets/originals/0518811c2244a451178704d2c675f7f6630b4043a15c6ce394d3133a0ecdd8d9.png)
+[Contexto 4](../../assets/originals/136fe683d79ea656fdb6e6b331fc0532cf452a3f376541abcd3798ad4f2280e0.png)
+[Contexto 5](../../assets/originals/e832570a1f5b4289343318eeccf994f7e38b3dcdfc953fa420505f2020f63363.png)
+[Contexto 6](../../assets/originals/0bbfd7a31b87f3f50192ddc7ed73ea6371af6098714681db0686b8f455f9e4ba.png)
+[Contexto 7](../../assets/originals/b197a04a2bc067e7c0bc4b2b41679d27da18123a58eae0b90f9830aac636dc1b.png)
+[Contexto 8](../../assets/originals/2c4985cbcfc87393ad8286284eb222b1c883c3ef56415143a8c7fecc6efa10aa.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/b458d6c97c5305d9455542515c116670d42bb16ba37861fd131789ee0084b3d1.png)
+
+```text
+Denis Cabral, [2026.12.21 11:12]
+Através da comunicação presencial, da leitura de códigos QR para experimentar bicicletas partilhadas, da partilha de experiências reais e do esclarecimento de dúvidas no local, os amigos podem compreender de forma mais completa o modelo de operação, o plano de desenvolvimento e as condições de cooperação da TIMI e, após compreenderem plenamente as informações relevantes e os riscos, decidir autonomamente se participam.
+
+Denis Cabral, [2026.12.21 11:12]
+Relativamente aos métodos acima, quer se trate de organizar reuniões presenciais, jantares, ou de conversar durante um café ou uma refeição ligeira, todos podem ajudar os parceiros a melhorar as suas capacidades de comunicação e a partilhar melhor informações e responder a dúvidas.
+
+Denis Cabral, [2026.12.21 11:12]
+Há ainda 2 boas notícias para todos.
+
+Denis Cabral, [2026.12.21 11:12]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.21 11:12]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:12]
+Ontem, as primeiras bicicletas partilhadas da TIMI concluíram com sucesso o desalfandegamento e chegaram oficialmente ao Brasil. Isto marca um progresso importante na promoção do projeto no mercado brasileiro e prepara o terreno para a distribuição dos veículos e para a operação de mercado seguinte.
+
+Denis Cabral, [2026.12.21 11:12]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:13]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.21 11:13]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.21 11:13]
+Além disso, a Rua Comercial TIMI no Brasil também concluiu com sucesso a instalação de todas as caixas de luz, tornando-se oficialmente a primeira rua comercial parceira da TIMI no local. Este é mais um resultado importante alcançado pela nossa equipa no mercado brasileiro.
+
+Denis Cabral, [2026.12.21 11:13]
+Podem aproveitar as oportunidades dos jantares ou reuniões para partilhar estas boas notícias com amigos e familiares, para que mais pessoas conheçam os últimos progressos da TIMI no mercado brasileiro e os diversos projetos de cooperação que a nossa equipa está a promover.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2c4985cbcfc87393ad8286284eb222b1c883c3ef56415143a8c7fecc6efa10aa.png)
+[Contexto 2](../../assets/originals/a715125c4fff012f00cf840a04fbe3673c162ed62d4519747e51f440991dcd98.png)
+[Contexto 3](../../assets/originals/0f95e0b3aac540d036aba1faafb0507ee814b97498c854721d3befddf51b55f4.png)
+[Contexto 4](../../assets/originals/b1ab58f8048a16605deed4554ee8bad00f3ed37760bee6f72880d73f6211169c.png)
+[Contexto 5](../../assets/originals/c1849e26bf6635738874f965d771cc83ed6eedb42f52bc9991988ba2c471344b.png)
+[Contexto 6](../../assets/originals/8ecefe862aa3dd151d30f81eb65fc05ea647a94c18f17130cdd660df0901e42b.png)
+[Contexto 7](../../assets/originals/27c483d80a0fc703e328dcc62fda021a89abbd789468dda51ca1e22135ab93c2.png)
+[Contexto 8](../../assets/originals/b458d6c97c5305d9455542515c116670d42bb16ba37861fd131789ee0084b3d1.png)
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/a0523bf590748aebd2ac841a06f535c310ce64c1282fd18ae12398128a3c3480.png)
+
+```text
+Denis Cabral, [2026.12.21 11:12]
+Muitos parceiros não sabem como recrutar parceiros para se tornarem agentes, não sabem o método nem como fazê-lo; na verdade, temos muitos métodos simples para ajudar o seu crescimento.
+
+Denis Cabral, [2026.12.21 11:12]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:12]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:12]
+[ Foto ]
+
+Denis Cabral, [2026.12.21 11:12]
+Cada um pode escolher, de acordo com a sua organização de trabalho e o seu tempo livre, a forma de comunicação mais adequada. Por exemplo, convidar amigos para o Centro de Formação TIMI ou alugar uma sala de reuniões para organizar reuniões presenciais, ou organizar um jantar, partilhando experiências e trocando informações num ambiente relaxado e agradável.
+
+Denis Cabral, [2026.12.21 11:12]
+Para os parceiros com o dia a dia de trabalho mais ocupado, podem também aproveitar plenamente o tempo fragmentado, por exemplo, os 10 a 15 minutos para tomar café nos intervalos do trabalho, ou os 30 minutos de pausa para almoço, para uma conversa simples com amigos.
+
+Denis Cabral, [2026.12.21 11:12]
+Através da comunicação presencial, da leitura de códigos QR para experimentar bicicletas partilhadas, da partilha de experiências reais e do esclarecimento de dúvidas no local, os amigos podem compreender de forma mais completa o modelo de operação, o plano de desenvolvimento e as condições de cooperação da TIMI e, após compreenderem plenamente as informações relevantes e os riscos, decidir autonomamente se participam.
+
+Denis Cabral, [2026.12.21 11:12]
+Relativamente aos métodos acima, quer se trate de organizar reuniões presenciais, jantares, ou de conversar durante um café ou uma refeição ligeira, todos podem ajudar os parceiros a melhorar as suas capacidades de comunicação e a partilhar melhor informações e responder a dúvidas.
+
+Denis Cabral, [2026.12.21 11:12]
+Há ainda 2 boas notícias para todos.
+
+Denis Cabral, [2026.12.21 11:12]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.21 11:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b458d6c97c5305d9455542515c116670d42bb16ba37861fd131789ee0084b3d1.png)
+[Contexto 2](../../assets/originals/b054580adceb8cd644a19b77cc9874d739ec51825b2c4afc6d35b9967586c14a.png)
+[Contexto 3](../../assets/originals/02eef64e68fc1d1a33bc88e495f144078460ed836930d721e25031a01d5b9a36.png)
+[Contexto 4](../../assets/originals/c229be30114ce2ec41f4142b2637144f88f1b2044dff2a967596a66703c0ea0e.png)
+[Contexto 5](../../assets/originals/109794a1421d22d0f5ce3dab367ba4c8e7680a41759286558086fe5623aa83b8.png)
+[Contexto 6](../../assets/originals/686e54bcd126e031f750cfa4771fe34f502b2bf1c3b1048a38ee3e1e51e6d34e.png)
+[Contexto 7](../../assets/originals/90f3e95e064ed26bfc46a140ff712c15a503a3c35bfb5ba5f43370017fb889ae.png)
+[Contexto 8](../../assets/originals/a0523bf590748aebd2ac841a06f535c310ce64c1282fd18ae12398128a3c3480.png)
+
