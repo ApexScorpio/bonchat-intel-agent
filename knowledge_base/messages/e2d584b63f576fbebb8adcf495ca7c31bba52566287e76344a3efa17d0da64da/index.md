@@ -760,3 +760,176 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/5bd2e4ec576634f0e1f215d337fdfc7deb94402749fb063169a8ce8106622881.png)
 [Contexto 9](../../assets/originals/92073cbc7c50b4498dddba49d1cf48cb042747e9454961919cb9706a3c845dab.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/25f0735d1850e4b91b89b5225bcc6154528e7d4a6baa8b6f1e584b429ba79ec4.png)
+
+```text
+Aguilar, [2026.12.21 21:58]
+[ Foto ]
+
+João Olívio, [2026.12.21 22:00]
+boa noite
+
+Celsa Aragão, [2026.12.21 22:01]
+Boa noite
+
+Nicoly, [2026.12.21 22:01]
+[ Foto ]
+
+Jessica, [2026.12.21 22:01]
+[ Foto ]
+
+Anibel, [2026.12.21 22:01]
+[ Foto ]
+
+Nicoly, [2026.12.21 22:01]
+recompensa por meu amigo ter feito a primeira venda
+obrigada James 
+obrigada Thais pelo apoio
+
+Edgar, [2026.12.21 22:01]
+não adianta vai continuar a mandar tudo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/457f2f17be6d9ea530452e67ef685e6060eb65d4836586f4053e4788b7490b23.png)
+[Contexto 2](../../assets/originals/3dd001e955eb541571527764e749b27ab454fb016f7b170c5149936a89d7daa2.png)
+[Contexto 3](../../assets/originals/db00129cc0f490b71ff978fafb96d404efa5c3c218cf0a814da6bb88c9fb495b.png)
+[Contexto 4](../../assets/originals/13fa232b74e009ced0284939867f172f808e232799d87dd16b4a38e7f08e32f4.png)
+[Contexto 5](../../assets/originals/babc766c3c9e1fa4cbae6f07b4f7a487a8ef1e1a9e413447278ff6b463263699.png)
+[Contexto 6](../../assets/originals/1a421001c67cce6ebcb5b737f98d2410abb932def4198b898b4d53a6fd9334dc.png)
+[Contexto 7](../../assets/originals/468d10b3ee4766669577f16233628d66bc5fdbfe1eff1cfe035398e253021708.png)
+[Contexto 8](../../assets/originals/25f0735d1850e4b91b89b5225bcc6154528e7d4a6baa8b6f1e584b429ba79ec4.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/7b0cdb10b7b5fa3099bc524fb311ae0ebc68944f74ee5403425ad5a3608cbc22.png)
+
+```text
+Tiago, [2026.12.21 21:56]
+top sou dá paraíba mas moro em Portugal fico muito feliz por ter chegado na minha cidade
+
+Boni, [2026.12.21 21:56]
+[ Foto ]
+
+Boni, [2026.12.21 21:56]
+Hoje  recrutei uma amiga, na 
+ T3.
+Recebi
+Comissão de convite de 56 dólares e
+ bónus de recrutamento de  28 dolares
+Obrigado ao gestor Theodore!
+
+Celsa Aragão, [2026.12.21 21:57]
+parabéns pela iniciativa
+
+Sousa, [2026.12.21 21:58]
+[ Foto ]
+
+Aguilar, [2026.12.21 21:58]
+[ Foto ]
+
+João Olívio, [2026.12.21 22:00]
+boa noite
+
+Celsa Aragão, [2026.12.21 22:01]
+Boa noite
+
+Nicoly, [2026.12.21 22:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad07f0f90e62995c971542377e68ddece0f763bb4bf454ddc32c001cbfe194cd.png)
+[Contexto 2](../../assets/originals/f5794ac5a7d73b0e3307265d0748c7d54318e63fb919bc5436b80254ae20e8cb.png)
+[Contexto 3](../../assets/originals/9947c7e07ca69257499607eef506abf5b656ab67e24fe482efeb7e465b95490a.png)
+[Contexto 4](../../assets/originals/f78ad87813f714f0234e2c17e7a1ad1d2cc8dcccced9289ff1afb6f00ef8a47e.png)
+[Contexto 5](../../assets/originals/c12f75c882c972691489829649d4df98eb6828328ced91a5f1efe3a00d7cbfe8.png)
+[Contexto 6](../../assets/originals/369a802e12918de77e3962b14b2944bfc6b4673cf053ddd0097a8879faeab9b6.png)
+[Contexto 7](../../assets/originals/1ceb8efa146f6c37b1b233c29f66c8eac66512e1bd674293d9120683f5d03e33.png)
+[Contexto 8](../../assets/originals/7b0cdb10b7b5fa3099bc524fb311ae0ebc68944f74ee5403425ad5a3608cbc22.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/10156e8cdec67c1a5bb25e2745ac2470ee83e6ee0e9dbe7d53b7028d3d42d789.png)
+
+```text
+TIMI--NO.08, [2026.12.21 21:51]
+[ Foto ]
+
+Andrade, [2026.12.21 21:52]
+Esgotou logo
+
+Celsa Aragão, [2026.12.21 21:53]
+esgota rápido
+
+TIMI--NO.08, [2026.12.21 21:53]
+[ Vídeo ]
+
+Fatima Vicente, [2026.12.21 21:53]
+[ Foto ]
+
+Fatima Vicente, [2026.12.21 21:53]
+Mais um salario recebido.
+Obrigada TIMI.
+Obrigada Alexey
+
+TIMI--NO.08, [2026.12.21 21:53]
+[ Vídeo ]
+
+Luis F., [2026.12.21 21:53]
+Vamos Timi!
+
+TIMI--NO.08, [2026.12.21 21:54]
+✅✅✅🎉🎉🎉
+
+TIMI — Rua Comercial: Mobilidade Verde, Criando o Futuro Juntos!
+
+📍 Brasil · Estado da Paraíba · João Pessoa
+📍 Mercado Público de Mangabeira
+
+A TIMI estabeleceu uma parceria com os comerciantes locais, com o objetivo de aumentar ainda mais a notoriedade da marca, criar mais oportunidades de divulgação e intercâmbio para os comerciantes locais e impulsionar o desenvolvimento conjunto do comércio da região.
+
+Através da promoção da marca, da partilha de recursos e do apoio mútuo entre os comerciantes, ajudamos os parceiros comerciais a aumentar a sua visibilidade, atrair mais clientes e explorar novas oportunidades de cooperação comercial.
+
+Acreditamos sempre que uma cooperação verdadeiramente valiosa se baseia na integridade, na transparência, no apoio mútuo e no benefício recíproco.
+
+🤝 De mãos dadas com os comerciantes locais, exploramos juntos novas oportunidades de desenvolvimento e injetamos mais vitalidade no comércio local!
+
+🚀 TIMI, fazendo com que a cooperação crie mais possibilidades!
+
+Celsa Aragão, [2026.12.21 21:54]
+o que é isso?
+
+Celsa Aragão, [2026.12.21 21:55]
+interessante
+
+Nayra Andrade, [2026.12.21 21:56]
+Presente
+
+Tiago, [2026.12.21 21:56]
+top sou dá paraíba mas moro em Portugal fico muito feliz por ter chegado na minha cidade
+
+Boni, [2026.12.21 21:56]
+[ Foto ]
+
+Boni, [2026.12.21 21:56]
+Hoje  recrutei uma amiga, na 
+ T3.
+Recebi
+Comissão de convite de 56 dólares e
+ bónus de recrutamento de  28 dolares
+Obrigado ao gestor Theodore!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7b0cdb10b7b5fa3099bc524fb311ae0ebc68944f74ee5403425ad5a3608cbc22.png)
+[Contexto 2](../../assets/originals/a60322df1b8a0c7dd152085d9d3d78d9758275790ae2ae113743ff5df71dd06b.png)
+[Contexto 3](../../assets/originals/8473a08ec694391b3916346293ac33cc98025e59ae47703c83e8e4ef5192e41d.png)
+[Contexto 4](../../assets/originals/42f53434f7576f397ee15a7c53193effc044c2c4009d18cdfcfd84ed64ddb064.png)
+[Contexto 5](../../assets/originals/a2a6b011597aee8abeba4e3bf6c50bae4c0c1ddf67c0d9dfce2f7e67fd5b345e.png)
+[Contexto 6](../../assets/originals/9fdd6cf87a2493294d816c2318ec91a5fff13f6ad88673d28a4cc2355c4c0f69.png)
+[Contexto 7](../../assets/originals/95d815b5524dfeac6e46a6f98e3a36981982035f97ae5166d772bdda22f33820.png)
+[Contexto 8](../../assets/originals/10156e8cdec67c1a5bb25e2745ac2470ee83e6ee0e9dbe7d53b7028d3d42d789.png)
+
