@@ -6552,3 +6552,177 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/67804c144dd54aa23b343d911b599ae3baf2624935f7a6a114f2aeaa9cca2a12.png)
 [Contexto 8](../../assets/originals/70b390a1b79d99d3db411ce38ee06f31db4e0f742e353bf8f0ca797ea4d220a1.png)
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/e397968b2ae6e335646bc50c5561e060867ae6765f3700b0ee0aad0fd5ea97eb.png)
+
+```text
+Paula, [2026.12.21 16:57]
+[ Foto ]
+
+Lazara Duarte, [2026.12.21 16:58]
+[ Foto ]
+
+Rafael Tico, [2026.12.21 16:58]
+[ Foto ]
+
+Rafael Tico, [2026.12.21 16:59]
+Salário de agente nível 1 já foi recebido, obrigado theodore
+
+Wellington, [2026.12.21 17:01]
+Excelente Jessé!
+
+Nicoly, [2026.12.21 17:02]
+[ Foto ]
+
+Nicoly, [2026.12.21 17:02]
+salário recebido 💚🚀🙏🏽
+
+Nicoly, [2026.12.21 17:03]
+obrigada James Vick 💚
+
+Mariana, [2026.12.21 17:04]
+Meu primeiro salário de agente nível 1!!
+Obrigada TIMI e obrigada meu gestor James Vick!
+
+Mariana, [2026.12.21 17:04]
+[ Foto ]
+
+Marcia, [2026.12.21 17:08]
+[ Foto ]
+
+Niine, [2026.12.21 17:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/70b390a1b79d99d3db411ce38ee06f31db4e0f742e353bf8f0ca797ea4d220a1.png)
+[Contexto 2](../../assets/originals/b047892b06a81db05a8a9eb3388972cf87f33ac8890e5eb14feb5d377667162c.png)
+[Contexto 3](../../assets/originals/60a0ae66d2c448d277ebd1a7984fd5c6d55e3ecca0bffe62bd5d7994f3df2422.png)
+[Contexto 4](../../assets/originals/71489a667408a0da4ed065dad2bbada186178c662589641ffbe0b2ed007e25c6.png)
+[Contexto 5](../../assets/originals/43b0b5865e2c0b83de24c5fa49e2d850f60cd904ee60a48760acded9b4c6ddaf.png)
+[Contexto 6](../../assets/originals/720f6ed966e2471f3fd3f549787b9448856d63a2111ee05de1cf663d47ccc3dc.png)
+[Contexto 7](../../assets/originals/dfd47971dafd818423b4a98e2a190588999771c6bf8d2562c290ca6c1a0c358c.png)
+[Contexto 8](../../assets/originals/e397968b2ae6e335646bc50c5561e060867ae6765f3700b0ee0aad0fd5ea97eb.png)
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/8b1fe65c6947bcef58fa3c9428ec2077ce2c5d0ceef3575a9c6470c95b74497e.png)
+
+```text
+TIMI, [2026.12.21 16:49]
+📢 Aviso de reunião de elite organizada pelo diretor-geral Jonathan
+
+Hora da reunião: 21 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Jessé, [2026.12.21 16:50]
+[ Vídeo ]
+
+TIMI, [2026.12.21 16:50]
+[ Vídeo ]
+
+TIMI, [2026.12.21 16:50]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+
+Edite, [2026.12.21 16:53]
+[ Foto ]
+
+gilliardsoares, [2026.12.21 16:54]
+[ Foto ]
+
+Edite, [2026.12.21 16:54]
+salário recebido, e número da sorte 68 recebido obrigada James e Timi ☺️
+
+Rosi Soares, [2026.12.21 16:57]
+[ Foto ]
+
+Rosi Soares, [2026.12.21 16:57]
+salário na conta! Obrigado James e TIMI.
+
+Paula, [2026.12.21 16:57]
+[ Foto ]
+
+Lazara Duarte, [2026.12.21 16:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f8c99c05eb83fd7aa6d424681014b9d12977545c40d63e6242d607368263418.png)
+[Contexto 2](../../assets/originals/0010cd50e318eae97f3534b5bc9ba529815599bb0c9cf2fe0c52300f8e77e108.png)
+[Contexto 3](../../assets/originals/71abd38d2ccd830efb3a6d39639d640f873da18447d6714880477412041b325f.png)
+[Contexto 4](../../assets/originals/83456dd17914c7a379fcb6591af07ed6b9063cce0b337cc63d514ce90dafdc8f.png)
+[Contexto 5](../../assets/originals/26ba2acb36c0521995de2ce3248dde9d1b8975e7390557718ac4c93aefa3aef4.png)
+[Contexto 6](../../assets/originals/818fd866773c80e10ad8bd505d4dce9485be1a4786da72348cd4fd5ef18c3f88.png)
+[Contexto 7](../../assets/originals/5152cc9f76850b813d825dbf84533b3362861041a29102d1e3716ab83638a2f0.png)
+[Contexto 8](../../assets/originals/8b1fe65c6947bcef58fa3c9428ec2077ce2c5d0ceef3575a9c6470c95b74497e.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/ce8e5f4c171767c868f6eba1df055f2552b20dbbdc525228c97c3d9dbd999d84.png)
+
+```text
+Ana Paula, [2026.12.21 16:43]
+[ Foto ]
+
+gomes, [2026.12.21 16:44]
+[ Foto ]
+
+gomes, [2026.12.21 16:44]
+Obrigado Alexey
+
+Pri, [2026.12.21 16:44]
+[ Foto ]
+
+Pri, [2026.12.21 16:45]
+obrigada. James vick por mais 1 salário
+
+Moura, [2026.12.21 16:48]
+[ Foto ]
+
+Moura, [2026.12.21 16:49]
+Salário recebido com sucesso!
+Muito obrigado, Theodore, por todo o apoio! 👏👏👏
+
+svitlana, [2026.12.21 16:49]
+[ Foto ]
+
+svitlana, [2026.12.21 16:49]
+já recebi o meu primeiro salário de Agente nível 1😊
+
+TIMI, [2026.12.21 16:49]
+📢 Aviso de reunião de elite organizada pelo diretor-geral Jonathan
+
+Hora da reunião: 21 de dezembro, às 20h00 (hora de Portugal).
+
+O conteúdo desta reunião é muito importante. Peço a todos os agentes que organizem os seus assuntos pessoais com antecedência e que compareçam pontualmente.
+
+Caso tenham uma situação especial que vos impeça de participar, solicitem autorização de ausência ao vosso gestor com antecedência. Quem faltar sem justificação terá o funcionamento do equipamento suspenso durante 1 dia, como penalização.
+
+Peço a todos os agentes que deem a devida importância e compareçam pontualmente!
+
+Jessé, [2026.12.21 16:50]
+[ Vídeo ]
+
+TIMI, [2026.12.21 16:50]
+[ Vídeo ]
+
+TIMI, [2026.12.21 16:50]
+❤️❤️❤️Um ano na TIMI, com um total de 55 levantamentos e um rendimento mensal superior a 2300 dólares. Todos os levantamentos foram creditados com sucesso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8b1fe65c6947bcef58fa3c9428ec2077ce2c5d0ceef3575a9c6470c95b74497e.png)
+[Contexto 2](../../assets/originals/705b5300b6a8923f982ebe3352cfdb441350a31eb80455a7a89efe33ea8811de.png)
+[Contexto 3](../../assets/originals/3d495d3e95d049357ec6150e19b3ef4f0d27954d8a1cbdf88b0da5ac0a7b7623.png)
+[Contexto 4](../../assets/originals/cf47f5b3645c28b37a2e63f50ea594b21f7975f57463f8d406f370ee6b6243ec.png)
+[Contexto 5](../../assets/originals/5a052f46e1c2f51bfc52a6e5b01b1672b3fd1e9019bd25c570d6968e2caac1e9.png)
+[Contexto 6](../../assets/originals/8b1b72cdb077c12fb635d919597924125b575a7a6481b8f25f67da69921524e3.png)
+[Contexto 7](../../assets/originals/aa17b1b4b8b49bd6c5ca4ceaeee54532942fc7312c1c18c2cf42dd3dc69d0283.png)
+[Contexto 8](../../assets/originals/ce8e5f4c171767c868f6eba1df055f2552b20dbbdc525228c97c3d9dbd999d84.png)
+
