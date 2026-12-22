@@ -15788,3 +15788,147 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3c07624b513b6bb9e358367862bfac3fc3bfb7a483d47178f0f940e71a03c7aa.png)
 [Contexto 8](../../assets/originals/24a42ecf5772389a02b0b925455f77d71f0acf0a8ecf7fedb9747bc1458ada44.png)
 
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/cd85262cb5f74c3e53e9eaabe55bc329214db0b9413395a689ea36bde240f898.png)
+
+```text
+TIMI, [2026.12.21 14:13]
+Obrigado pela sua sugestão, mas tem de compreender que este conteúdo foi partilhado pelo próprio parceiro, e ele só queria contar a sua experiência a todos. Acho que todos devem aprender com o método dele — porque é que ele conseguiu ganhar 7773 euros em 2 meses. Acha que o que digo faz sentido?
+
+Alessandra Pereira, [2026.12.21 14:18]
+[ Foto ]
+
+Leninha, [2026.12.21 14:19]
+bom dia.
+
+Rompão, [2026.12.21 14:20]
+Ola boa tarde
+
+Vasques, [2026.12.21 14:20]
+Theodore obrigado pelo bónus de 100 dólares
+
+Lainam, [2026.12.21 14:20]
+[ Foto ]
+
+Lainam, [2026.12.21 14:21]
+[ Foto ]
+
+Lainam, [2026.12.21 14:22]
+Olá a todos, sou a Lainam. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+bicicleta, [2026.12.21 14:23]
+Equipe TIMI - Borges - Brazil - Prof. Leó.
+
+bicicleta, [2026.12.21 14:23]
+https://youtu.be/ht1NhyboTks?is=C3YkfKVuILQLZZHp
+
+bicicleta, [2026.12.21 14:25]
+Equipe TIMI - Borges - Brazil - Prof. Leó.
+https://youtu.be/ht1NhyboTks?is=rj-L9MVRBOPYHBBz
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24a42ecf5772389a02b0b925455f77d71f0acf0a8ecf7fedb9747bc1458ada44.png)
+[Contexto 2](../../assets/originals/00bff9e4d2bd328a37b0d4b65b7e8cdd9b3e2f0f17e39c6e46fad62eb0a9ced3.png)
+[Contexto 3](../../assets/originals/3a6a292843bc54eb5bd6e9b7ba804510fa76131b1601274a8c7897badc74358e.png)
+[Contexto 4](../../assets/originals/e06513ac973e8975befdea1571fa1f0c6402fa6e3172472ecd859fa6164446fa.png)
+[Contexto 5](../../assets/originals/81afbd598c7c75f9c29cae1cbef4869ec08d9a3c319ac294aa87409704297910.png)
+[Contexto 6](../../assets/originals/062cb600a8c90222441865c9957276da1a66c85248ec6ce601a6980a34fd24aa.png)
+[Contexto 7](../../assets/originals/cf8b83ac13dee6e117a49700f6bf4ecb421686a6a4d85a43e7a39b90d8521fbf.png)
+[Contexto 8](../../assets/originals/cd85262cb5f74c3e53e9eaabe55bc329214db0b9413395a689ea36bde240f898.png)
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/0300cdf7fac8304677c33d26a946069a5d381243ca88e9b07f625d4920167dc6.png)
+
+```text
+MENTE MILIONÁRIA, [2026.12.21 14:07]
+[ Foto ]
+
+Bruna Marques, [2026.12.21 14:08]
+Olá já estou a almoçar e vocês
+
+Mozi, [2026.12.21 14:08]
+Ajuda o teu amigo a preparar tudo para começar a comprar às 20h00
+
+Mozi, [2026.12.21 14:08]
+[ Foto ]
+
+mariocosta, [2026.12.21 14:10]
+[ Foto ]
+
+TIMI, [2026.12.21 14:13]
+Obrigado pela sua sugestão, mas tem de compreender que este conteúdo foi partilhado pelo próprio parceiro, e ele só queria contar a sua experiência a todos. Acho que todos devem aprender com o método dele — porque é que ele conseguiu ganhar 7773 euros em 2 meses. Acha que o que digo faz sentido?
+
+Alessandra Pereira, [2026.12.21 14:18]
+[ Foto ]
+
+Leninha, [2026.12.21 14:19]
+bom dia.
+
+Rompão, [2026.12.21 14:20]
+Ola boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd85262cb5f74c3e53e9eaabe55bc329214db0b9413395a689ea36bde240f898.png)
+[Contexto 2](../../assets/originals/4072c251920bb7abd66fa5409e814580a7cbe7a98fcf5eb16bc0254097e9f666.png)
+[Contexto 3](../../assets/originals/d188936bf0df33b947d68e8eb972157283ec4c6071f0c40636eadd28616ac8bf.png)
+[Contexto 4](../../assets/originals/90cbea8aa860a37874036b3d0f566fc769e0103571291fd909bf230b891b19db.png)
+[Contexto 5](../../assets/originals/1a8c8587a0f713b1e37cb4b7b58e71285904900f8dc1bd90420d419030effcae.png)
+[Contexto 6](../../assets/originals/0638f3f76414c1d2da0f5f4a3f642e3bc6c64236583e7e500e74e8176aa909e2.png)
+[Contexto 7](../../assets/originals/8e0b4f0d458ed9d81b55cd3af4e5d6f5aaee7b06c26bd1e20f96eb1996cf79a5.png)
+[Contexto 8](../../assets/originals/0300cdf7fac8304677c33d26a946069a5d381243ca88e9b07f625d4920167dc6.png)
+
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/23cc269d58f866741115fda483f5e6c082a81bf90e058b82d5ffe6f1f7104fd5.png)
+
+```text
+sara, [2026.12.21 13:57]
+[ Foto ]
+
+Diogo Salvado, [2026.12.21 13:59]
+[ Foto ]
+
+Fénix Infinity, [2026.12.21 13:59]
+[ Arquivo : vft1206718327075687098.mp4 ]
+
+Fénix Infinity, [2026.12.21 13:59]
+Este vídeo está muito bem conseguido.
+É curto, consistente nos primeiros 30 segundos deu toda a informação importante.
+Muitos Parabéns 
+É exactamente assim que todos deveriam fazer.
+
+MENTE MILIONÁRIA, [2026.12.21 14:07]
+[ Foto ]
+
+Bruna Marques, [2026.12.21 14:08]
+Olá já estou a almoçar e vocês
+
+Mozi, [2026.12.21 14:08]
+Ajuda o teu amigo a preparar tudo para começar a comprar às 20h00
+
+Mozi, [2026.12.21 14:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0300cdf7fac8304677c33d26a946069a5d381243ca88e9b07f625d4920167dc6.png)
+[Contexto 2](../../assets/originals/d22750cfd93f40f5afd5f46470789eb9b2050d38613f859ad78c1c2fed4dba7b.png)
+[Contexto 3](../../assets/originals/e1d8d91a84dd2f1d2437a2a531399163207c1efa28f89782c18714883cfd4c3f.png)
+[Contexto 4](../../assets/originals/7f5801693902196435b47a7d600890e730c9a1accb0e2bdbf5122908a8f95576.png)
+[Contexto 5](../../assets/originals/796600f4a599f5086b57dd2ebe7b72defe74b00f07d9e88e03ca54a48d32a36d.png)
+[Contexto 6](../../assets/originals/35d1292eb9579a904e8c09483832f9568ac33c141ad1f9b64624bfa07afd76bc.png)
+[Contexto 7](../../assets/originals/8882879974da5b3057aba0842ffc655d4a9508fa0c31195127e3c062d7e55429.png)
+[Contexto 8](../../assets/originals/23cc269d58f866741115fda483f5e6c082a81bf90e058b82d5ffe6f1f7104fd5.png)
+
