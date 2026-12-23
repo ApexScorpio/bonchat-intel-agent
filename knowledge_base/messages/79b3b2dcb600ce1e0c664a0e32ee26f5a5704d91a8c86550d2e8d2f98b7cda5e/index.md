@@ -7204,3 +7204,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/51e8f4ae11af282386bfd1f4affe97bcd31ae43774f439eeddd17d840407576a.png)
 [Contexto 8](../../assets/originals/27aafe8f14c8feec45dcf6e07181bd3593f045a3e9b4e04b32da75b6b0c3bd5a.png)
 
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/5d591b10542386260ae02a00cb3aaa22a05ca7df38cf5b6c0c6f1ebb3bcaffbd.png)
+
+```text
+Lilia, [2026.12.22 18:15]
+[ Foto ]
+
+Lilia, [2026.12.22 18:15]
+[ Foto ]
+
+Lilia, [2026.12.22 18:15]
+[ Foto ]
+
+Tania Martins, [2026.12.22 18:23]
+[ Foto ]
+
+Tania Martins, [2026.12.22 18:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/697f05a7afc154e3784f5243716ba22eb971cc607992aad4c40b86ec4fd7f638.png)
+[Contexto 2](../../assets/originals/75233a98fd92143a2f99e82ee138a6b97c305655b6339701d772ca3aee897b76.png)
+[Contexto 3](../../assets/originals/b41b356462cdee0ff6f3b509f1750d2f402804c53b34f788780ad361c64148c2.png)
+[Contexto 4](../../assets/originals/aa263d249da91a5c114421e0ea076e9a03a388d8bfa04430688f33af16b11b6a.png)
+[Contexto 5](../../assets/originals/fd39173ba92de2670294c44a4d93396044d00bb31f63867bef11eb00a045b962.png)
+[Contexto 6](../../assets/originals/1eac6dfa1b8e16f630360c72df6af63d3e8d9ed6b92f51c481f8aacc74ca62ff.png)
+[Contexto 7](../../assets/originals/ff79d69cfcb64f767994838841b9e62dc91422ef807ef52dd9eab7635ee51291.png)
+[Contexto 8](../../assets/originals/5d591b10542386260ae02a00cb3aaa22a05ca7df38cf5b6c0c6f1ebb3bcaffbd.png)
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/400ab94ade0d0477340171c52485246851f24ea2bbe8e27f98e347ad84264fa6.png)
+
+```text
+Alicia, [2026.12.22 18:08]
+[ Foto ]
+
+Alicia, [2026.12.22 18:08]
+[ Foto ]
+
+Alicia, [2026.12.22 18:08]
+[ Foto ]
+
+Alicia, [2026.12.22 18:08]
+[ Vídeo ]
+
+Alicia, [2026.12.22 18:10]
+Os presentes para os membros da minha equipa, agradeço ao Theodore por todo apoio e incentivo. Obrigada Osvaldo pela ajuda também! 
+Vamos pra cima 💚
+
+TIMI, [2026.12.22 18:12]
+[ Vídeo ]
+
+TIMI, [2026.12.22 18:12]
+❤️Quer enviar uma mensagem de Boas Festas aos amigos que tem por perto? Cada parceiro pode preparar antecipadamente uma lista de amigos e solicitar ao seu gestor o custo dos presentes.
+
+💐 Depois da aprovação do gestor, pode comprar presentes de Natal para os amigos, sendo os custos suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Um presente transmite votos de Boas Festas; uma ação reforça a amizade.
+Vamos levar juntos o calor e o cuidado da TIMI a mais amigos! 🎁
+
+Tania Martins, [2026.12.22 18:12]
+[ Arquivo : VID_20261222_180426.mp4 ]
+
+Lilia, [2026.12.22 18:15]
+[ Foto ]
+
+Lilia, [2026.12.22 18:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/914e3b924b8a104ed41a4c19f4ca3843d7c0518a4bba609e57c97a82b53abc35.png)
+[Contexto 2](../../assets/originals/0f2c2b9430d3e796d0cf2f9c50b8088e3634be78acd9c45419e675ec5daf68d3.png)
+[Contexto 3](../../assets/originals/21a81a68b5ffc1225599aac92cfc3bb8eee776ea872ef714cf592676cecc2942.png)
+[Contexto 4](../../assets/originals/40eb7adcefdd44a2d14476c363be49b908ce5b9882fb1abdc680a7e33e3d72e5.png)
+[Contexto 5](../../assets/originals/350cc721d94dba4d1f6f683fd764a5ed3962eaf1025d0cb30e531b3c2cd60454.png)
+[Contexto 6](../../assets/originals/09e004d5354e9d902b056e0507c6eac77bacbf8eb9c9dd738f167ffc1d2d9c10.png)
+[Contexto 7](../../assets/originals/ebbe0f31fe7c5332c886d01c71d13bffb53aaeac2e08f71ab775cf10663324d4.png)
+[Contexto 8](../../assets/originals/400ab94ade0d0477340171c52485246851f24ea2bbe8e27f98e347ad84264fa6.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/a3b035845bf9b34d08660e5e5437c563145b1c20a9545de3a978bc5d76e2ddfb.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.22 17:58]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 17:58]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Preparem antecipadamente fundos suficientes, para evitarem perder o horário de compra.
+
+TIMI, [2026.12.22 18:04]
+[ Foto ]
+
+TIMI, [2026.12.22 18:04]
+🎉 O Natal está a chegar!
+Cada parceiro pode preparar antecipadamente a lista de amigos a quem pretende enviar votos de Boas Festas e solicitar ao gestor o custo dos presentes.
+
+💐 Depois da aprovação do gestor, pode comprar presentes de Natal para os amigos, sendo os custos suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Um presente transmite votos de Boas Festas; uma ação reforça a amizade entre todos.
+Vamos levar juntos o calor e o cuidado da TIMI a mais amigos! 💪🎄
+
+Francisco, [2026.12.22 18:07]
+[ Vídeo ]
+
+Alicia, [2026.12.22 18:08]
+[ Foto ]
+
+Alicia, [2026.12.22 18:08]
+[ Foto ]
+
+Alicia, [2026.12.22 18:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/400ab94ade0d0477340171c52485246851f24ea2bbe8e27f98e347ad84264fa6.png)
+[Contexto 2](../../assets/originals/41d61767fc2b7724f001b0ce02451a927e4caf6a485f8a08d5a3849f9f220163.png)
+[Contexto 3](../../assets/originals/dffbea5da6d5d7a16e8d4caa009b5b4e47051edfc3542ca59c6ee0daac172d66.png)
+[Contexto 4](../../assets/originals/413016c494408f2215ebdac027cc2b6ee5c2a7c0f3b3dbe89c8cd12754cbc4e7.png)
+[Contexto 5](../../assets/originals/1b55f6549410a06a3d9d3881c42817bed41251b65476d197b65e2ca9634a807a.png)
+[Contexto 6](../../assets/originals/43dbdbdff5324503cf4e07b21d8f28093098df7fee4a34d32e9edb915ecb3db4.png)
+[Contexto 7](../../assets/originals/6c251cf25c1f6bcf67715e1ff8d40bf039f49e2acd018f5f99360ea2f4cf37f5.png)
+[Contexto 8](../../assets/originals/a3b035845bf9b34d08660e5e5437c563145b1c20a9545de3a978bc5d76e2ddfb.png)
+
