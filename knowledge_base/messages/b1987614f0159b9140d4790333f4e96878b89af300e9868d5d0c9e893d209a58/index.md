@@ -1657,3 +1657,129 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9b6ba7ba8d2eb7117e429b06e8cc1418a821a71b79135c16c8430cab4ff0ce3c.png)
 [Contexto 8](../../assets/originals/b522321289a5c5d5c44ec16f36f84fd9755062868873bc4b207bcfac84b5d6cd.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/200bf78037a56f13b7bf4158a75d6411a1ba0e66861ef1257e426b6ac05a660f.png)
+
+```text
+edivana, [2026.12.22 20:37]
+[ Foto ]
+
+ira, [2026.12.22 20:37]
+[ Foto ]
+
+Jéssica, [2026.12.22 20:39]
+[ Foto ]
+
+Cleusa, [2026.12.22 20:39]
+Peço o link da reunião por favor
+
+Cleusa, [2026.12.22 20:39]
+Não estou a conseguir entrar
+
+Mãdah, [2026.12.22 20:41]
+a reunião afinal é  amanhã
+
+John ferreira, [2026.12.22 20:41]
+Ok
+
+Natalia, [2026.12.22 20:41]
+[ Foto ]
+
+Fernandes, [2026.12.22 20:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b522321289a5c5d5c44ec16f36f84fd9755062868873bc4b207bcfac84b5d6cd.png)
+[Contexto 2](../../assets/originals/f31d04a37bf24366ea1cee6234ffec9ad5e6fd3f934d359d76974073a80132cd.png)
+[Contexto 3](../../assets/originals/f289af91d7e14f04dbca383484131a0e8e60814cb16be96fbacee97649622326.png)
+[Contexto 4](../../assets/originals/7b6b68889840d76aa3ffd71586078e32afd02480e11cb3e5ee03031a3bc45738.png)
+[Contexto 5](../../assets/originals/bb8832fa38212f54d8b1f2ffac775e29c22dbb92ce8809d3456a96cd5cb4085e.png)
+[Contexto 6](../../assets/originals/140e92de578e4bd990b8aeb8319b5caf44ac8abff0f46d10dd4dd000e4460eca.png)
+[Contexto 7](../../assets/originals/2a3a37a2b1ca103c7f910ef4a4bdfec6ffce26d542462bec96e75273813b23e7.png)
+[Contexto 8](../../assets/originals/200bf78037a56f13b7bf4158a75d6411a1ba0e66861ef1257e426b6ac05a660f.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/bcf0983e5f26a4ad5099433ba11a6df17dd8b681bb217c7276bc447b868f1e7f.png)
+
+```text
+Cristian, [2026.12.22 20:35]
+[ Foto ]
+
+Mãdah, [2026.12.22 20:36]
+viva! gostei! O João trabalha bem e quero seguir o exemplo...sem pressão mas com vontade de promover e ganhar com a Timi.
+
+Angie, [2026.12.22 20:36]
+Presente
+
+lelê, [2026.12.22 20:36]
+presente
+
+António Gomes, [2026.12.22 20:36]
+[ Foto ]
+
+lelê, [2026.12.22 20:37]
+alguém sabe códico 13
+
+Landeiro, [2026.12.22 20:37]
+presente
+
+edivana, [2026.12.22 20:37]
+[ Foto ]
+
+ira, [2026.12.22 20:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a215304a1a77686c3871e654f24e0977065d8600c917673169cdcc1f08927707.png)
+[Contexto 2](../../assets/originals/c56d33b3deddb1b97c8b156c6ae88ec18670bcab9bfb85b5d913b3f40b49171b.png)
+[Contexto 3](../../assets/originals/ea52a1c7e6212a7d01e3a2da3c87450a41931d164b08dc6e5bd1f7ed113d58ed.png)
+[Contexto 4](../../assets/originals/81b20848cce5ee76f8c50aa0c0f2e9d502610f72d65380b8a630df8b355b661b.png)
+[Contexto 5](../../assets/originals/e5c4f1b4122c08bcf30a901160fc0518d42e322a43eaccdfcbe027d2c4d1ae2c.png)
+[Contexto 6](../../assets/originals/e5d7c1f64771070a50b775dcd744a3194301a39bd8a55994584a69dce41bf511.png)
+[Contexto 7](../../assets/originals/29d4818caf094b8e7ebfa4bab94c2ed6ad7e57d94fb5b4a68dae6b8e2ebbb2fc.png)
+[Contexto 8](../../assets/originals/bcf0983e5f26a4ad5099433ba11a6df17dd8b681bb217c7276bc447b868f1e7f.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/f166301c7e7a646ac5ff3fb763853641a62c1ec1956ba306430db0e42e62f2d5.png)
+
+```text
+Diego, [2026.12.22 20:34]
+[ Foto ]
+
+Jesus, [2026.12.22 20:35]
+[ Foto ]
+
+Aliona, [2026.12.22 20:35]
+[ Foto ]
+
+Cristian, [2026.12.22 20:35]
+[ Foto ]
+
+Mãdah, [2026.12.22 20:36]
+viva! gostei! O João trabalha bem e quero seguir o exemplo...sem pressão mas com vontade de promover e ganhar com a Timi.
+
+Angie, [2026.12.22 20:36]
+Presente
+
+lelê, [2026.12.22 20:36]
+presente
+
+António Gomes, [2026.12.22 20:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e8687d1a085fce80605124454be576c2ea24d5f2e9bb44227e2ad096291472ce.png)
+[Contexto 2](../../assets/originals/892c2eed98514223bffb7d194093953343e53c0335cf813ff624e1efdf1d4337.png)
+[Contexto 3](../../assets/originals/7db73a22ea7b88d5fce46c2939b8f7699587a4383fae290e228d1c4ebcddb905.png)
+[Contexto 4](../../assets/originals/9d2131f87e454f92b6645ebbb5e2ee0b033ed5f2193e97cf02a6fed5b8002bf8.png)
+[Contexto 5](../../assets/originals/f4c46d6b077afc95fcc63e114d45ae3122fd5921a921cb7d1d499c2f3017f583.png)
+[Contexto 6](../../assets/originals/6ca7c448cd50c7e57f096ad7569c70e77f3d5f3e8391fc48cdbac7354ff23297.png)
+[Contexto 7](../../assets/originals/621d0d7bf27ffe001f7fe3404971351848810cba14f842f3d18f2155431c52f2.png)
+[Contexto 8](../../assets/originals/f166301c7e7a646ac5ff3fb763853641a62c1ec1956ba306430db0e42e62f2d5.png)
+
