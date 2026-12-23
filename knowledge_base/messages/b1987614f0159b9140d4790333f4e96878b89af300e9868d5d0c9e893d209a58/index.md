@@ -12818,3 +12818,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d77c74fbce6bb66d4dd4781a12aada626e831d972309b3e4360db698a0906088.png)
 [Contexto 8](../../assets/originals/9970e68d3dc9ade549b53115a94e216ff0141501a5880ba4d4b7f769f2d4e748.png)
 
+## Bloco 223
+
+[Imagem de contexto](../../assets/originals/5909b4f4fe7b6f8a675a33b21d5849a19f875211c6cd071e0dd93311b6466dfa.png)
+
+```text
+Leonardo, [2026.12.22 13:16]
+[ Foto ]
+
+Filipe, [2026.12.22 13:16]
+[ Foto ]
+
+vania reis, [2026.12.22 13:16]
+Obrigada
+
+melo, [2026.12.22 13:16]
+1,57
+
+Abril, [2026.12.22 13:16]
+1.54
+
+Carlos Sampaio, [2026.12.22 13:16]
+1.24
+
+marinho, [2026.12.22 13:16]
+[ Foto ]
+
+Ana pimpão, [2026.12.22 13:16]
+1.26
+
+Diana, [2026.12.22 13:16]
+Olá a todos, sou a Diana. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Selma Paz, [2026.12.22 13:16]
+Esgotou como o vento aff
+
+nunes, [2026.12.22 13:16]
+[ Foto ]
+
+diego, [2026.12.22 13:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9970e68d3dc9ade549b53115a94e216ff0141501a5880ba4d4b7f769f2d4e748.png)
+[Contexto 2](../../assets/originals/e6c4336b63126596360d105fca80bbe164fc6908c269475cdfc3d21ca1d0eb3b.png)
+[Contexto 3](../../assets/originals/836295355a896de358bb30dccdb47f852a02b0753b4d5108a989a2e3b5a47fa8.png)
+[Contexto 4](../../assets/originals/143acf53ed34e4e2146b302cdf44ecd04949cafe2034545cf0187c19a05ce3d9.png)
+[Contexto 5](../../assets/originals/0942ee0b5e7527b50e6b0e9c4da66137083beb3c35b56432ea9a7df14c66f610.png)
+[Contexto 6](../../assets/originals/75544c405c6ea551a9fe59c0d05a3608afbe73a81679ecbf4674d1d0d6644885.png)
+[Contexto 7](../../assets/originals/d81ac17fae4e03e4589e60c18056cd82aac9144f4407e0568d243d7daac79883.png)
+[Contexto 8](../../assets/originals/5909b4f4fe7b6f8a675a33b21d5849a19f875211c6cd071e0dd93311b6466dfa.png)
+
+## Bloco 224
+
+[Imagem de contexto](../../assets/originals/b0e2a7e9d94ca90beff3848ab15c563cd9ecc714649559353219bc59ac83292d.png)
+
+```text
+Reji🇧🇷🌹, [2026.12.22 13:16]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.22 13:16]
+938474
+
+Fati, [2026.12.22 13:16]
+1,43
+
+Tiago, [2026.12.22 13:16]
+obrigado
+
+MGouveia, [2026.12.22 13:16]
+0.74 obrigada
+
+Fabiano, [2026.12.22 13:16]
+Obrigado!!!
+
+vania reis, [2026.12.22 13:16]
+[ Foto ]
+
+Manzoni, [2026.12.22 13:16]
+Grato
+
+Adelaida, [2026.12.22 13:16]
+1,26
+
+Edgar, [2026.12.22 13:16]
+0.12
+
+nunes, [2026.12.22 13:16]
+obrigado pela recompensa TIMI
+
+Julio, [2026.12.22 13:16]
+0.82
+
+Ester Nunes, [2026.12.22 13:16]
+1.13
+obrigada
+
+Leonardo, [2026.12.22 13:16]
+[ Foto ]
+
+Filipe, [2026.12.22 13:16]
+[ Foto ]
+
+vania reis, [2026.12.22 13:16]
+Obrigada
+
+melo, [2026.12.22 13:16]
+1,57
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5909b4f4fe7b6f8a675a33b21d5849a19f875211c6cd071e0dd93311b6466dfa.png)
+[Contexto 2](../../assets/originals/e142ab4b7ade1ac1a33e94179ede3a7a0c28d0ed7ea2c91c4b8122e1445a1eca.png)
+[Contexto 3](../../assets/originals/7de17842d72c0f65d10a0ae2381f4ff8e6f0ff6629e4e091200825c567ac494b.png)
+[Contexto 4](../../assets/originals/f8a9d3e242836b6f21b79e51bb1f7a9bce78bcdddfc7832b92e44fad94084a19.png)
+[Contexto 5](../../assets/originals/fb4a0bdfb8fa715a626a2f602b18b987215be6085472742eea00997fbe4381cf.png)
+[Contexto 6](../../assets/originals/713f703b208b938a209792ce2c269a9378e06c3b345bfca076c402720940e48c.png)
+[Contexto 7](../../assets/originals/e2a460b379f22ee25ecf9bc9053986cf4a44c5339b93da81e7f49f971728db18.png)
+[Contexto 8](../../assets/originals/b0e2a7e9d94ca90beff3848ab15c563cd9ecc714649559353219bc59ac83292d.png)
+
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/acb6008a31b810b6bdcc34af2f0a69343860b242cd5f90ab330d39fa5e1cd290.png)
+
+```text
+figueira, [2026.12.22 13:16]
+[ Foto ]
+
+jarizete, [2026.12.22 13:16]
+1,26
+🙏🏽🙏🏽🙏🏽
+
+val, [2026.12.22 13:16]
+1.45
+Obrigada.
+
+simone, [2026.12.22 13:16]
+ok
+
+Alessandra, [2026.12.22 13:16]
+1,04 obrigada
+
+Nàdiia Pinto 🦋, [2026.12.22 13:16]
+[ Foto ]
+
+almada, [2026.12.22 13:16]
+1.41💪
+
+Nàdiia Pinto 🦋, [2026.12.22 13:16]
+Obrigada
+
+Reji🇧🇷🌹, [2026.12.22 13:16]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.22 13:16]
+938474
+
+Fati, [2026.12.22 13:16]
+1,43
+
+Tiago, [2026.12.22 13:16]
+obrigado
+
+MGouveia, [2026.12.22 13:16]
+0.74 obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e36ce68b4b3c179f1e2b74e038a3e73e185554bf36a8a2dc69038a6d71bf6905.png)
+[Contexto 2](../../assets/originals/25eb30b051be0349238e7fb233172850a25def2428f5214d672e8b3e58b205d1.png)
+[Contexto 3](../../assets/originals/1f0d02afd178f2ec05cff0bbaa5b7534c8e9ea8475978e4402228de94478abdf.png)
+[Contexto 4](../../assets/originals/d2766a7e6aec4ec475530f109a402d734966bc128ae8b1c4735a7f01059ec918.png)
+[Contexto 5](../../assets/originals/5b28be1988499439f65554ac4e37c8875a45a9fee1022f23ae173d45c60b7d25.png)
+[Contexto 6](../../assets/originals/6e37138fea6b656c7b33df1405a5142dfc94b2018007f7faa9f42bd225deff48.png)
+[Contexto 7](../../assets/originals/1f2e357351ce9a79a941559d4edf104e17845115685cd42ccf0a27c78a18a628.png)
+[Contexto 8](../../assets/originals/acb6008a31b810b6bdcc34af2f0a69343860b242cd5f90ab330d39fa5e1cd290.png)
+
