@@ -5478,3 +5478,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ac069e26131ef8671888dec667fa2bd1722cc193fbeb38ad0ffda990138c3d6e.png)
 [Contexto 8](../../assets/originals/93a84357fd4904d7f84dc77b89b39ef3e24d9aaa76f53c7c65ca60a6fe8122d3.png)
 
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/3f1aa8429b7a0e0d1f4f6109da70d90a82431ef30f053407bb970c128df15297.png)
+
+```text
+Lopes, [2026.12.22 18:21]
+[ Foto ]
+
+Neydynha, [2026.12.22 18:22]
+Quero
+
+PADRINHO, [2026.12.22 18:22]
+Em principio sim
+
+Camala Té, [2026.12.22 18:23]
+[ Foto ]
+
+Miguel, [2026.12.22 18:23]
+Aguarda com paciência acredito que o James vai responder-te em breve
+
+Joaodelrei, [2026.12.22 18:26]
+boa noite
+
+TIMI, [2026.12.22 18:27]
+[ Vídeo ]
+
+TIMI, [2026.12.22 18:27]
+❤️Quer enviar uma mensagem de Boas Festas aos amigos que tem por perto? Cada parceiro pode preparar antecipadamente uma lista de amigos e solicitar ao seu gestor o custo dos presentes.
+
+💐 Depois da aprovação do gestor, pode comprar presentes de Natal para os amigos, sendo os custos suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Um presente transmite votos de Boas Festas; uma ação reforça a amizade.
+Vamos levar juntos o calor e o cuidado da TIMI a mais amigos! 🎁
+
+PADRINHO, [2026.12.22 18:29]
+O dinheiro da Timi tem que fazer Retirada e depois por o montante  e a passe 123456 apartir dai fica em revisao durante 72 horas , depous vem para a sua carteira do OkX ou outra que tenha esse dinheiro vai para a sua  pasta. depois se o quizer passar para euros tera de fazer a conversao e depois envia lo para a sua conta bancaria
+
+Floarea Argane, [2026.12.22 18:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93a84357fd4904d7f84dc77b89b39ef3e24d9aaa76f53c7c65ca60a6fe8122d3.png)
+[Contexto 2](../../assets/originals/73e2f6bc3389c011550cdd02252e9cfe9a7234cbef9f96d3db46ee60fb451c2f.png)
+[Contexto 3](../../assets/originals/024297078e8b976f62f05b0ea498b4cb20a11bd221f67de41acd17ac4ca6bd05.png)
+[Contexto 4](../../assets/originals/4c10e4758e88470ad64e188e80472791f540da802a205ea6fee1f61bc9d89293.png)
+[Contexto 5](../../assets/originals/11bc6a60192f1a4b076d9e846995fa4c7e665e684f32cd03fcd46c487f454733.png)
+[Contexto 6](../../assets/originals/586667f12178b685550eb1e4882c9f3b93454a48c2ae7d82cc8e65447bb9f64d.png)
+[Contexto 7](../../assets/originals/515d3723cfc071e870192bb27f180a65b8fc4a4627f7ec2faeecc4eeab280b94.png)
+[Contexto 8](../../assets/originals/3f1aa8429b7a0e0d1f4f6109da70d90a82431ef30f053407bb970c128df15297.png)
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/788071f6453b42ed5a756d056212b6c51a4a1c8c9e38d1ead8975f4410ee494d.png)
+
+```text
+Daniela, [2026.12.22 18:18]
+[ Foto ]
+
+Oliver, [2026.12.22 18:19]
+[ Foto ]
+
+Cristian, [2026.12.22 18:19]
+James Vick por favor veja seu PV
+
+Victor De Avila, [2026.12.22 18:19]
+[ Foto ]
+
+Lopes, [2026.12.22 18:21]
+[ Foto ]
+
+Neydynha, [2026.12.22 18:22]
+Quero
+
+PADRINHO, [2026.12.22 18:22]
+Em principio sim
+
+Camala Té, [2026.12.22 18:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eceab91302e9ed11ebc07703c020031fa36c51a96a7e05eca3902faf6d91b7a0.png)
+[Contexto 2](../../assets/originals/db0819606a9e9f9ded1ee691252f5b5d1675dbda0afd6c43ec019b7db6fd0a8a.png)
+[Contexto 3](../../assets/originals/5b686ca317aee8a721bc92caa9ece2b49e90bb436fabdedce727e787da6fc31d.png)
+[Contexto 4](../../assets/originals/401b40cac4ed1a22e1ce0b8d349150293db89d9b7ece3590d5fedb882c186694.png)
+[Contexto 5](../../assets/originals/a648bc8392f39b46423f3aca5f72175536164ff19e5112f0138731df115e01c8.png)
+[Contexto 6](../../assets/originals/8a655b94142f2054d14bd8ba4b8e88eb8cf55d67b2b565c16aa0e2fc5e3ed015.png)
+[Contexto 7](../../assets/originals/73bf466c01e5daca3c22f27c0a3caab502c3ac34690342f606d7cc7bdf9bf0cf.png)
+[Contexto 8](../../assets/originals/788071f6453b42ed5a756d056212b6c51a4a1c8c9e38d1ead8975f4410ee494d.png)
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/57720a45017c0d1e5404af97c3a6693f217589e229d8bdbede4c2bc5aca56ad3.png)
+
+```text
+ira, [2026.12.22 18:13]
+[ Foto ]
+
+Douglas, [2026.12.22 18:16]
+[ Foto ]
+
+Ferr.:, [2026.12.22 18:18]
+[ Foto ]
+
+Daniela, [2026.12.22 18:18]
+[ Foto ]
+
+Oliver, [2026.12.22 18:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/61f1c7a6ae3832dc5210514fbe6426fe58d397562977c50e17a276e4cc0a694e.png)
+[Contexto 2](../../assets/originals/ac06595c94399a8e22b5829ade2a13bb4064c2d12dd6d2a813f0c911d64fa187.png)
+[Contexto 3](../../assets/originals/a08df0b80dd5de50b972d9bfccb0923b12fbbba431714b3bcfd585dc8630719d.png)
+[Contexto 4](../../assets/originals/1d8724fe2e0e609a8ecd25347866b14ecad9d7e688ef3ac600f21acd35598ed1.png)
+[Contexto 5](../../assets/originals/5bb32655505dd9ba250220e608f961c220c8eb2a6f00f1669d83f2802c360d72.png)
+[Contexto 6](../../assets/originals/e1c2012c1b3af7a12f1d974a469296f1eb11bd6424f6afefa4718108fdaa919c.png)
+[Contexto 7](../../assets/originals/b926214792cead78c4606c27f166ba5bd9df2987c90f49e12621c4b86e3be658.png)
+[Contexto 8](../../assets/originals/57720a45017c0d1e5404af97c3a6693f217589e229d8bdbede4c2bc5aca56ad3.png)
+
