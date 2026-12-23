@@ -11968,3 +11968,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e97b16bc360d06fca9a8da8fd563eaa5527bea787eff98812727fa5b5fc33e14.png)
 [Contexto 8](../../assets/originals/7cfbe8dff0cc2179da81b8a1ce0c4a2850d9936efec1a23960e3126344206bbf.png)
 
+## Bloco 205
+
+[Imagem de contexto](../../assets/originals/ee3fc9475055d6e2b25a94728627ad729485ef529afb1832aa38b549ff45bbd5.png)
+
+```text
+Juh, [2026.12.22 13:21]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:22]
+[ Foto ]
+
+Sara, [2026.12.22 13:22]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:22]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/238e47c1bb4c91e83730274b3e3d9a0fb8dff79292de2188a634b4bcd8bc4182.png)
+[Contexto 2](../../assets/originals/7d0392a037d383113b6618cbe639253c4d358f0083bfc532b7b424b3f36403e0.png)
+[Contexto 3](../../assets/originals/0f037a0edf8e054f1f306cf640de345ddbc06a5f8e2eb93a09761edf8ca2a7d1.png)
+[Contexto 4](../../assets/originals/523cb0bcecdf693a4e9114ebcce9b360110b3c2471f53433749458d425a69a6d.png)
+[Contexto 5](../../assets/originals/e57ca9842ed79ab0896cdc4f2a1959eca47b7c19d5693a991f8294d1eaad4c74.png)
+[Contexto 6](../../assets/originals/812c4d9b4670c5e939251f17ad35bce2237b8bde1dcaa812146e03afd637b56b.png)
+[Contexto 7](../../assets/originals/4ee4cb7fc1e93b32ea0af9f5fdbbb1439f00e313a4ddbad730a351bd5c124f38.png)
+[Contexto 8](../../assets/originals/ee3fc9475055d6e2b25a94728627ad729485ef529afb1832aa38b549ff45bbd5.png)
+
+## Bloco 206
+
+[Imagem de contexto](../../assets/originals/02a30f7278adba12014e156bff973b43b89ac800f766a70f1ef7b55a19f3c52a.png)
+
+```text
+Simoes1974, [2026.12.22 13:21]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:21]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:21]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:21]
+[ Foto ]
+
+Denise, [2026.12.22 13:21]
+bom dia
+
+Juh, [2026.12.22 13:21]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a364a67c29730569b6315e6b94209fc0b4567819767636cc279f2c21a043dc3b.png)
+[Contexto 2](../../assets/originals/af2456131e8e3ce28f220c7b7806bf16c32531dc773d23ffd61f881b440ba9f9.png)
+[Contexto 3](../../assets/originals/ca95b1d562a86454703f33174e92c0767face57984562485c6c53d7478ef6958.png)
+[Contexto 4](../../assets/originals/c1e2380278b7870a8dec3c34037e0193a0235074affa511a9a0c70b150e3fc26.png)
+[Contexto 5](../../assets/originals/230c6f6b23b1b9280143192870ac279ee8b0af61264dbe2b055c890ff3e3301c.png)
+[Contexto 6](../../assets/originals/e36216889bcc468aae1b5c6bd3fb66499df7e3c9fce7f5ddd6f3ab68e61e39cb.png)
+[Contexto 7](../../assets/originals/0c3b0f5b328d200bd641dfb3f388266890f05e0cd37b68c93db810b2033fbac2.png)
+[Contexto 8](../../assets/originals/02a30f7278adba12014e156bff973b43b89ac800f766a70f1ef7b55a19f3c52a.png)
+
+## Bloco 207
+
+[Imagem de contexto](../../assets/originals/6480025f6b9cc8572346a0afb65b3e88c6f13727d4407f511aceb3af655165d0.png)
+
+```text
+FerMatos, [2026.12.22 13:21]
+[ Foto ]
+
+Alves, [2026.12.22 13:21]
+Nem consegui desbloquear o equipamento hoje
+
+Iolanda V., [2026.12.22 13:21]
+[ Foto ]
+
+Denise, [2026.12.22 13:21]
+bom dia a todos
+
+Simoes1974, [2026.12.22 13:21]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:21]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02a30f7278adba12014e156bff973b43b89ac800f766a70f1ef7b55a19f3c52a.png)
+[Contexto 2](../../assets/originals/efc56fb633d1dd09b4db654220c23bfc6e907cebbfdbab201d98f74e8d1a3197.png)
+[Contexto 3](../../assets/originals/c928802a87ed97d263e44fbfd7e1f994e15949aea6a3fd5dbfcbe86d6d40fc97.png)
+[Contexto 4](../../assets/originals/70df1eb93e286c5602e2a9796be13b07b4d21e3acd2e905c3a577e51d3935a51.png)
+[Contexto 5](../../assets/originals/6cc5010f817a9c7f780ce845727de296487286694f0ddfc2bf61ed5b7cb6889e.png)
+[Contexto 6](../../assets/originals/c556b3596b45c6aa2a6a914236cf83a429534ce657154e6961e84a03d2548455.png)
+[Contexto 7](../../assets/originals/893e1c99595138ecd6c8d937fa95fc563f896ce8c4b60801b5c0045a5fdcea5c.png)
+[Contexto 8](../../assets/originals/6480025f6b9cc8572346a0afb65b3e88c6f13727d4407f511aceb3af655165d0.png)
+
