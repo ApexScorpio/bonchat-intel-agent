@@ -5334,3 +5334,147 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9f278f1653ad6a7d8344dec273f766955c5ca8648e0d5d5d3657c2298b906a6a.png)
 [Contexto 8](../../assets/originals/300114710bf148b855168b65a7899448dc7e106723db22979515f4f54b95cc56.png)
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/19072b729d7e589731000ea7dfd0ccbd2b8cb78313b7fc19f1f96590a9097e0c.png)
+
+```text
+Nathan, [2026.12.22 18:36]
+Acabei de terminar os 3 dias de formação e ja recebi minha recompensa de 9 USD + 3 pontos!!!
+Vamosss!!!!!
+
+Jesuine, [2026.12.22 18:37]
+👏🏻👏🏻
+
+Floarea Argane, [2026.12.22 18:37]
+Estou com Timi a algum tempo eu e meu marido marido está t3 a tempo eu só consegui agora
+
+Rafael, [2026.12.22 18:37]
+[ Foto ]
+
+Bianca, [2026.12.22 18:38]
+[ Foto ]
+
+Maryna, [2026.12.22 18:38]
+[ Foto ]
+
+Naryman, [2026.12.22 18:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/300114710bf148b855168b65a7899448dc7e106723db22979515f4f54b95cc56.png)
+[Contexto 2](../../assets/originals/db1ac1675a9cddf73f618e311dfbfcf87c1641cbdeab4c3959ed4be3b1145561.png)
+[Contexto 3](../../assets/originals/fea6f15ef951320e94846c0c278c1a94f52a811658801ac08e5d194aa759d00d.png)
+[Contexto 4](../../assets/originals/3a4034335f5241759b4c806bf0f327d6095da6e0728529bde273e58962450570.png)
+[Contexto 5](../../assets/originals/5f4272f16e6b9c6815e10aee646c3334fee1b4034a25cc6c969cc8c4403f2c09.png)
+[Contexto 6](../../assets/originals/98cf6afcd1efcd4c98e6a479363e292d1cd5a430a9a0df053967d42ecf89440f.png)
+[Contexto 7](../../assets/originals/8f450225ce65c382aba2348799d3e916b54754ac8c91a8d00bfc664827d5870e.png)
+[Contexto 8](../../assets/originals/19072b729d7e589731000ea7dfd0ccbd2b8cb78313b7fc19f1f96590a9097e0c.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/d445420ddde812cf3514b4e9a8ea7bf942a76cd170303e6f57057cf11d2118d9.png)
+
+```text
+TIMI, [2026.12.22 18:32]
+🎉🎉🎉O excelente agente Bruno, num só período da manhã, preparou chocolates de Natal e materiais de divulgação da TIMI para os membros da equipa, com os custos correspondentes suportados pelo gestor Teodoro.
+
+Um presente simples não só pode reforçar a amizade entre os membros da equipa, como também permitir que mais amigos conheçam e compreendam a TIMI.
+
+Esperamos que todos se inspirem ativamente na experiência do Bruno e comuniquem antecipadamente com o seu gestor, para que este Natal tenha mais calor, mais surpresas e também mais uma nova possibilidade! 🎁
+
+Floarea Argane, [2026.12.22 18:32]
+[ Foto ]
+
+Floarea Argane, [2026.12.22 18:33]
+Obrigada Timi!
+
+Mauro Silva, [2026.12.22 18:34]
+Acabaste de entrar no TIMI
+
+Lilia, [2026.12.22 18:35]
+[ Foto ]
+
+Floarea Argane, [2026.12.22 18:35]
+Não Mauro acabei comprar T3
+
+Mauro Silva, [2026.12.22 18:36]
+Excelente bemvindo à família TIMI 👏🏻
+
+Nathan, [2026.12.22 18:36]
+Acabei de terminar os 3 dias de formação e ja recebi minha recompensa de 9 USD + 3 pontos!!!
+Vamosss!!!!!
+
+Jesuine, [2026.12.22 18:37]
+👏🏻👏🏻
+
+Floarea Argane, [2026.12.22 18:37]
+Estou com Timi a algum tempo eu e meu marido marido está t3 a tempo eu só consegui agora
+
+Rafael, [2026.12.22 18:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/19072b729d7e589731000ea7dfd0ccbd2b8cb78313b7fc19f1f96590a9097e0c.png)
+[Contexto 2](../../assets/originals/f279bfb03cda12ac0bc666e395aa5151625b9950979a9510cfd607f303f3666c.png)
+[Contexto 3](../../assets/originals/b7a86b682a530f50e6d6edd56f22260f7dc502026f983dd0230f8345b3fc6fed.png)
+[Contexto 4](../../assets/originals/cb887f74f1e71bfa740db5ab4afb24e7d34d75e84756715dfb9a1a2693a46727.png)
+[Contexto 5](../../assets/originals/faf759bccb6fecf943cd8edea0f8e9dd0d227b52d7d1841ca4ba381cd6fec062.png)
+[Contexto 6](../../assets/originals/6c37ce8873dc018c2f7b1458e85d192c019883dd8f8f518f5f051ea38e758eb6.png)
+[Contexto 7](../../assets/originals/8241fc55fc4525bf23b5b4c60f1360247afde8ec7e8fd8f1c53fad8eadd2376f.png)
+[Contexto 8](../../assets/originals/d445420ddde812cf3514b4e9a8ea7bf942a76cd170303e6f57057cf11d2118d9.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/93a84357fd4904d7f84dc77b89b39ef3e24d9aaa76f53c7c65ca60a6fe8122d3.png)
+
+```text
+TIMI, [2026.12.22 18:27]
+[ Vídeo ]
+
+TIMI, [2026.12.22 18:27]
+❤️Quer enviar uma mensagem de Boas Festas aos amigos que tem por perto? Cada parceiro pode preparar antecipadamente uma lista de amigos e solicitar ao seu gestor o custo dos presentes.
+
+💐 Depois da aprovação do gestor, pode comprar presentes de Natal para os amigos, sendo os custos suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Um presente transmite votos de Boas Festas; uma ação reforça a amizade.
+Vamos levar juntos o calor e o cuidado da TIMI a mais amigos! 🎁
+
+PADRINHO, [2026.12.22 18:29]
+O dinheiro da Timi tem que fazer Retirada e depois por o montante  e a passe 123456 apartir dai fica em revisao durante 72 horas , depous vem para a sua carteira do OkX ou outra que tenha esse dinheiro vai para a sua  pasta. depois se o quizer passar para euros tera de fazer a conversao e depois envia lo para a sua conta bancaria
+
+Floarea Argane, [2026.12.22 18:31]
+[ Foto ]
+
+TIMI, [2026.12.22 18:32]
+[ Vídeo ]
+
+TIMI, [2026.12.22 18:32]
+🎉🎉🎉O excelente agente Bruno, num só período da manhã, preparou chocolates de Natal e materiais de divulgação da TIMI para os membros da equipa, com os custos correspondentes suportados pelo gestor Teodoro.
+
+Um presente simples não só pode reforçar a amizade entre os membros da equipa, como também permitir que mais amigos conheçam e compreendam a TIMI.
+
+Esperamos que todos se inspirem ativamente na experiência do Bruno e comuniquem antecipadamente com o seu gestor, para que este Natal tenha mais calor, mais surpresas e também mais uma nova possibilidade! 🎁
+
+Floarea Argane, [2026.12.22 18:32]
+[ Foto ]
+
+Floarea Argane, [2026.12.22 18:33]
+Obrigada Timi!
+
+Mauro Silva, [2026.12.22 18:34]
+Acabaste de entrar no TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d445420ddde812cf3514b4e9a8ea7bf942a76cd170303e6f57057cf11d2118d9.png)
+[Contexto 2](../../assets/originals/3b90876f4898072a487183696ea58d78d88958bf25b8a3316999954bcbe9cc29.png)
+[Contexto 3](../../assets/originals/c037a98598904611bdc26d37e20a07ac986eec732d1923ca1e95db26f177e322.png)
+[Contexto 4](../../assets/originals/e358b2cd48619463f4fe594d1d4838285017558f86869d57f4f6d2a5d0d7cc8e.png)
+[Contexto 5](../../assets/originals/872d2e101b2b119b2a497c7e159a37729bd9c97c4e700865f395a06cd8a2b5c5.png)
+[Contexto 6](../../assets/originals/d33abc6d860e8ba5c61c1969b3ae16f3357be9a194fda783309b0cf51e764f52.png)
+[Contexto 7](../../assets/originals/ac069e26131ef8671888dec667fa2bd1722cc193fbeb38ad0ffda990138c3d6e.png)
+[Contexto 8](../../assets/originals/93a84357fd4904d7f84dc77b89b39ef3e24d9aaa76f53c7c65ca60a6fe8122d3.png)
+
