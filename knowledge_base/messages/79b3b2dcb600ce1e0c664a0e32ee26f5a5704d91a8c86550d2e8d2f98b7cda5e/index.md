@@ -8575,3 +8575,207 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9789b548ddb4370a7b71f4495300c187df71e534f3c641f48168a582777c96a0.png)
 [Contexto 8](../../assets/originals/a232f182d2099367f223cfdf29e06d3ec2937a2dc203d447c18e9492a6b484a7.png)
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/5460c5d790c3f12da424b388f6a4a23981dff99b355a88c8eae10b537c37b7d3.png)
+
+```text
+Natasha, [2026.12.22 13:32]
+[ Foto ]
+
+Natasha, [2026.12.22 13:32]
+Sou a Natasha e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Carlos, [2026.12.22 13:34]
+[ Foto ]
+
+Carlos, [2026.12.22 13:34]
+[ Foto ]
+
+Carlos, [2026.12.22 13:35]
+Depois de ajudar o meu amigo a comprar o dispositivo T5 ele pode usufruir de 7 dias de rendimentos do dispositivo T6 e eu também recebi uma recompensa extra de 50% sobre a comissão
+
+Carlos, [2026.12.22 13:37]
+[ Foto ]
+
+Junior Almeida, [2026.12.22 13:38]
+timi012pxt8.com consegui acessar nesse link pessoal
+
+Carlos, [2026.12.22 13:38]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a232f182d2099367f223cfdf29e06d3ec2937a2dc203d447c18e9492a6b484a7.png)
+[Contexto 2](../../assets/originals/fec3788a27905f1eedf7fe24b578f98f744458692041e0bbac473be30b7bad16.png)
+[Contexto 3](../../assets/originals/61f90f77930fbf96411b77f06b3256f1fdfdad06e400b42f27de2b598b59284e.png)
+[Contexto 4](../../assets/originals/749dbe0fc471b6fbcd69255afbfe65cfde7ea2bd1e5a032f1cbc37618c50405b.png)
+[Contexto 5](../../assets/originals/51e9466b7d9003a788a6c5e30d8eaacc4d5233f4b074c062f4542146a9d5d5f1.png)
+[Contexto 6](../../assets/originals/bb71df045533df795ae61db866d7b4446274a709a959699ce7aa7f869d305214.png)
+[Contexto 7](../../assets/originals/d5b8238f8390088a8278ee50fbee7cd88c6daad369fab98ed14a2e67e6034a5c.png)
+[Contexto 8](../../assets/originals/5460c5d790c3f12da424b388f6a4a23981dff99b355a88c8eae10b537c37b7d3.png)
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/5c4638714e36cb39fe8ba43f355e9a46d25127989e3d214d2e3c9750a9e54ef0.png)
+
+```text
+Bruno, [2026.12.22 13:24]
+[ Foto ]
+
+Bruno, [2026.12.22 13:24]
+[ Foto ]
+
+Bruno, [2026.12.22 13:24]
+[ Arquivo : video_natal.mp4 ]
+
+Samu, [2026.12.22 13:28]
+boa tarde
+
+Samu, [2026.12.22 13:28]
+alguém pode enviar link para baixar APP da timi?
+
+Beatriz, [2026.12.22 13:28]
+Já preparei a conta TIMI MALL do meu colega.
+
+Beatriz, [2026.12.22 13:30]
+[ Foto ]
+
+Natasha, [2026.12.22 13:32]
+[ Foto ]
+
+Natasha, [2026.12.22 13:32]
+Sou a Natasha e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Carlos, [2026.12.22 13:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c18cb3859b87fd40e49afa7c31482e2040bf9ccd6b984d86384b67709c6d3233.png)
+[Contexto 2](../../assets/originals/da5eef35528c31713a63eff5fe5c4f51598deb9a749d7e1d28142af6962bc32a.png)
+[Contexto 3](../../assets/originals/a8979bfdf0c796264138a8264120df78ab2cf553fd33b45a68de26490ef86913.png)
+[Contexto 4](../../assets/originals/666bb6a12b51f6684a85b2194e19f2f721cbb421cca3dda98d0b310aa5d4c757.png)
+[Contexto 5](../../assets/originals/457902980eb6a40d918e66cfb70f84181353568f474d482cc2902559c7eb4c58.png)
+[Contexto 6](../../assets/originals/86e9a0ee2c4992b00f6f2ecdcdd7cf04dbaeb5555351f2bd5d88d9e0eddb3ebe.png)
+[Contexto 7](../../assets/originals/7de7769409705c0a39c6b6d2c8cd8aedd4110b58b7649bc4a6fad06e96505715.png)
+[Contexto 8](../../assets/originals/5c4638714e36cb39fe8ba43f355e9a46d25127989e3d214d2e3c9750a9e54ef0.png)
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/6da87f64d8205728968ad9ce325ccf80f7fcff6f88910edcaa0a98d909ec5433.png)
+
+```text
+Denis Cabral, [2026.12.22 13:01]
+[ Foto ]
+
+Nelson Ramos, [2026.12.22 13:01]
+[ Foto ]
+
+Juvenil, [2026.12.22 13:01]
+sim esse mesmo
+
+Juvenil, [2026.12.22 13:04]
+desculpe acho que e no 08
+
+Ciso, [2026.12.22 13:06]
+Boa tarde
+
+Yolanda Figueiredo, [2026.12.22 13:11]
+Boa tarde
+
+Yolanda Figueiredo, [2026.12.22 13:11]
+espero que se encontrem bem
+
+Yolanda Figueiredo, [2026.12.22 13:11]
+podem me enviar o código de resgate?
+
+Queieoz, [2026.12.22 13:12]
+Olá bom dia a todos
+
+William, [2026.12.22 13:14]
+Bom dia
+
+deise, [2026.12.22 13:14]
+Bom dia
+
+Theodore, [2026.12.22 13:14]
+timiswn.com 
+timivzm.com 
+timiyia.com
+timiskd.com
+timiigc.com 
+timikeb.com 
+timihqs.com
+timiwvy.com
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+diego, [2026.12.22 13:17]
+[ Foto ]
+
+Márcia Pereira, [2026.12.22 13:19]
+timiswn.com 
+timivzm.com 
+timiyia.com
+timiskd.com
+timiigc.com 
+timikeb.com 
+timihqs.com
+timiwvy.com
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+Helia Correia, [2026.12.22 13:24]
+Olá já acabou promoção
+
+Bruno, [2026.12.22 13:24]
+[ Foto ]
+
+Bruno, [2026.12.22 13:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9092cd3c542198c21fc98090733f71b0260924369f666c9df148d807f6e67cb2.png)
+[Contexto 2](../../assets/originals/c31b599d908016153630158bafc69b59400f66839b8761c42ea83e290a7e8508.png)
+[Contexto 3](../../assets/originals/1b40b0cddce96602bcbf5019e00befe43382e1e16653a0778938783732e55c3c.png)
+[Contexto 4](../../assets/originals/02e37032cbc0b6494660f03aafab38e814317f61e54b4d270f77c85892e9cd58.png)
+[Contexto 5](../../assets/originals/b53c8aa477076fee8dbd3c2f4874b714f724ed37e98aecf311b049f56fdb6e97.png)
+[Contexto 6](../../assets/originals/91f26aa88a2ca244994b0ea687b7dd9e9f78ffc8519a5592a0dc27fe071eb3ae.png)
+[Contexto 7](../../assets/originals/823e62de99cc74470377761502b01cd790c7fb476240130b0d98fcfbaba8df41.png)
+[Contexto 8](../../assets/originals/4cc4c114a0416ada797d53249c5aea82618ad61b0c77951d41627a89f8572dba.png)
+[Contexto 9](../../assets/originals/6da87f64d8205728968ad9ce325ccf80f7fcff6f88910edcaa0a98d909ec5433.png)
+
