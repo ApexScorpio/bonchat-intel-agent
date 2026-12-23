@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T01:36:06.392423",
+  "at": "2026-12-23T01:46:08.827899",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-22",
@@ -83,7 +83,7 @@
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "erro RuntimeError",
+      "reason": "grupo/conta não confirmado",
       "read_complete": false,
       "scan_key": "c7694e2534275c8c94c6901bd19d7ce52c5253f27efad9d5feffdafbca1a4826",
       "frames": 88,
@@ -121,7 +121,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 314.188
+    "elapsed_seconds": 291.609
   },
   "purpose": null,
   "scope_id": null,
