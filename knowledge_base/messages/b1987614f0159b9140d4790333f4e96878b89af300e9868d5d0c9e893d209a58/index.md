@@ -1490,3 +1490,170 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9f615232899f9a21ef3a7a5697d6f972039ca1beb3d32e2634f107c98a16dd2f.png)
 [Contexto 8](../../assets/originals/0dc7da5f24642de9b463c12dd9fdb0056beebce46d2dc67465b7b820c5acfa50.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/e3876a93e26363efc1ac3f037fdedafd95c0b034184dbbe8a07b8b55a040179a.png)
+
+```text
+Antonieta, [2026.12.22 20:44]
+[ Foto ]
+
+Fernando, [2026.12.22 20:45]
+porque metem esses códigos
+
+Fernando, [2026.12.22 20:45]
+eles não existem
+
+Alessandro, [2026.12.22 20:46]
+ops
+
+maria quintinhas, [2026.12.22 20:46]
+Peço a todos os agentes que notifiquem os membros da equipa e façam o levantamento da quantidade de presentes de Natal necessária, para que todos possam oferecer presentes aos colegas, à família e aos amigos. É preciso incluir o cartão de Natal da TIMI, com um custo médio de 5 a 10 dólares; eu reembolso as despesas. Esta notificação tem de chegar a cada membro, garantindo que todos tenham conhecimento e todos participem! Queremos que as felicitações de Natal da TIMI entrem em cada família de Portugal e que os presentes de Natal da TIMI apareçam nas ruas e vielas de Portugal!
+
+Nadisonc7, [2026.12.22 20:47]
+boa noite
+
+Tamang, [2026.12.22 20:47]
+[ Foto ]
+
+kawã, [2026.12.22 20:48]
+boa noite
+
+Ciso, [2026.12.22 20:49]
+Boa noite
+
+Tamang, [2026.12.22 20:50]
+Olá a todos... eu sou o Bikesh e sou novo por aqui. Espero que vocês possam me ajudar a aprender. Obrigado a todos!🙏🏻
+
+Guilherme, [2026.12.22 20:50]
+boa noite
+
+Laenamalaquias_oficial, [2026.12.22 20:50]
+Boa noite
+
+Anderson, [2026.12.22 20:51]
+todos os membros da timi vai ganhar
+
+Monteiro, [2026.12.22 20:52]
+Olá a todos! Sou a Vera.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Santos, [2026.12.22 20:53]
+Boa noite
+
+Pedro Tiago, [2026.12.22 20:53]
+[ Foto ]
+
+Castro, [2026.12.22 20:54]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a4e60a6f15a785241bc1d7d07d8ff73c05228e5ed8b4d29be41c1cfc40c95df.png)
+[Contexto 2](../../assets/originals/10be57573f74f0cfc4615fdc514e9014ffc875a66c5e419e9d482fd6d761b3b6.png)
+[Contexto 3](../../assets/originals/229fc996604393243d9e16ef0dbfa44c86f877884c4c14477de72e503ca48668.png)
+[Contexto 4](../../assets/originals/797d4d8f1382c5a6311d11753332005fd3b36b6a7bfafe74de6557c0f271a099.png)
+[Contexto 5](../../assets/originals/d754370c9c74d038281119a91b701d551438d16302c2cddef373f5bfde19407c.png)
+[Contexto 6](../../assets/originals/d335634c347b20fa5e47de5b35226d5b56fed2a9e1352f1fc918160cb3fdef47.png)
+[Contexto 7](../../assets/originals/e37c086ef9e6d2d38399398a5421e3b4d05c43f4ac48115b34159edcedb0d4cd.png)
+[Contexto 8](../../assets/originals/d46cd3b53d7122575368f1ad847b0c57a9a0f14c9bca9192175287e91b0c622d.png)
+[Contexto 9](../../assets/originals/e3876a93e26363efc1ac3f037fdedafd95c0b034184dbbe8a07b8b55a040179a.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/cc7f69f4c3b09e0dbacdee3595e0b823c73371c5b0c989d025be0fa2c34e7a63.png)
+
+```text
+Lopes, [2026.12.22 20:42]
+queria agradecer ao Theodore pela prenda que me deu hoje.  fiz anos hoje e pagou me o bolo de aniversário. um grande obrigado Theodore abraço.
+
+MONICA, [2026.12.22 20:42]
+[ Foto ]
+
+maria quintinhas, [2026.12.22 20:42]
+.
+
+Fraldas, [2026.12.22 20:43]
+https://my.okx.com/pt-pt/join/7JXPMXRH?utm_content=fromreferral
+
+Rosa Santos, [2026.12.22 20:43]
+938432
+
+Antonieta, [2026.12.22 20:44]
+[ Foto ]
+
+Helena, [2026.12.22 20:44]
+boa noite a todos
+
+Antonieta, [2026.12.22 20:44]
+[ Foto ]
+
+Fernando, [2026.12.22 20:45]
+porque metem esses códigos
+
+Fernando, [2026.12.22 20:45]
+eles não existem
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e2fd8e3145df911ff035e4bc496efa414bb39e85fa822b7212fc982eeb5f1d38.png)
+[Contexto 2](../../assets/originals/f3ac71ab01d30e6c6140cdc13ee4b18deb771a42e3ce1c61aa310516621a9a37.png)
+[Contexto 3](../../assets/originals/ab9cf870046e43ebe16663dee88de82144287af99a3f2a707a5a9615eaf7ef30.png)
+[Contexto 4](../../assets/originals/1abcfff6cacd368c9f0b0d4d1486899b1f5e6b1fb51c6eee2c06ed3f30fa1ab6.png)
+[Contexto 5](../../assets/originals/1a9df9e4a9605008b4efc09cafeab0e4297ba14077690543fee55ef5676003c3.png)
+[Contexto 6](../../assets/originals/f8259611d0769a590b1747bc9a76d21c985163cdc9f5703ef43d738719414c72.png)
+[Contexto 7](../../assets/originals/c04da1b768ddd05d5290fdde8ee3d97a79b2407c2fa0762d3bd5522c68fd6405.png)
+[Contexto 8](../../assets/originals/cc7f69f4c3b09e0dbacdee3595e0b823c73371c5b0c989d025be0fa2c34e7a63.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/b522321289a5c5d5c44ec16f36f84fd9755062868873bc4b207bcfac84b5d6cd.png)
+
+```text
+John ferreira, [2026.12.22 20:41]
+Ok
+
+Natalia, [2026.12.22 20:41]
+[ Foto ]
+
+Fernandes, [2026.12.22 20:42]
+[ Foto ]
+
+Elsa, [2026.12.22 20:42]
+938432
+
+Lopes, [2026.12.22 20:42]
+[ Foto ]
+
+Lopes, [2026.12.22 20:42]
+queria agradecer ao Theodore pela prenda que me deu hoje.  fiz anos hoje e pagou me o bolo de aniversário. um grande obrigado Theodore abraço.
+
+MONICA, [2026.12.22 20:42]
+[ Foto ]
+
+maria quintinhas, [2026.12.22 20:42]
+.
+
+Fraldas, [2026.12.22 20:43]
+https://my.okx.com/pt-pt/join/7JXPMXRH?utm_content=fromreferral
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc7f69f4c3b09e0dbacdee3595e0b823c73371c5b0c989d025be0fa2c34e7a63.png)
+[Contexto 2](../../assets/originals/e354223aa5ae55e54953e5fbaa258bf047e45c1fae2b39c232417cf85264ccdd.png)
+[Contexto 3](../../assets/originals/ad5af6cfd72f3cbc0d4d089671a679e1e4732f86f078017623a4abaf9cafac08.png)
+[Contexto 4](../../assets/originals/72f4211ea549d02695cc3797768ff751b0129feec55d5999c5e11a4403c7b593.png)
+[Contexto 5](../../assets/originals/e7d8c41360b8d7fe64173274e63e11be245c612d98816653c263a554e3bc0d3a.png)
+[Contexto 6](../../assets/originals/5d20a29483478d00b1a35207ace10f80412deb26223b05331d9c5c0c265f374d.png)
+[Contexto 7](../../assets/originals/9b6ba7ba8d2eb7117e429b06e8cc1418a821a71b79135c16c8430cab4ff0ce3c.png)
+[Contexto 8](../../assets/originals/b522321289a5c5d5c44ec16f36f84fd9755062868873bc4b207bcfac84b5d6cd.png)
+
