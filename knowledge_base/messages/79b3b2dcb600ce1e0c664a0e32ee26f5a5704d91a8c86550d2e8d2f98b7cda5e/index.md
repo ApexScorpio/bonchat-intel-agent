@@ -2578,3 +2578,255 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dd8ac7a009ed48136fc8cfc3954c342ac9963a1c364ffef0e98a151a9a1acd94.png)
 [Contexto 8](../../assets/originals/64e6231064011a4e47c5b2899c42884c2f94bdc0b52770750c2659ff02a2e833.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/3279ff0d9a47111bdf70bb5587b3506349826c42e5c73e3ba0928823a83a201f.png)
+
+```text
+Theodore, [2026.12.22 21:20]
+Não precisamos de fazer nada de muito complicado. Basta começar pelas pessoas que temos à nossa volta, transmitir votos com um pequeno presente e, com uma conversa sincera, dar a conhecer a TIMI a mais pessoas.
+
+Theodore, [2026.12.22 21:20]
+Os presentes são dados por nós, os votos são transmitidos por nós, e as novas oportunidades também precisam de ser criadas ativamente por nós.
+
+Theodore, [2026.12.22 21:21]
+A seguir, todos podem partilhar os presentes de Natal que já receberam, para eu ver quem tem o mais criativo. Daqui a cinco minutos envio a recompensa da sorte.
+
+seven, [2026.12.22 21:21]
+eu nao recebo presentes
+
+Alexandra Salvador, [2026.12.22 21:22]
+❤️
+
+Ediney007, [2026.12.22 21:22]
+eu também não
+
+Salomé, [2026.12.22 21:22]
+ainda não recebi presentes
+
+Andreia Lima, [2026.12.22 21:22]
+perfume
+
+Marco, [2026.12.22 21:22]
+Ainda não recebi
+
+Daisy, [2026.12.22 21:22]
+Eu ainda não recebi
+
+oliveira, [2026.12.22 21:22]
+chinelos havaianas para toda familia
+
+Josiana, [2026.12.22 21:22]
+ainda não recebi presentes
+
+Jorgedias, [2026.12.22 21:22]
+ainda não recebi
+
+Aline, [2026.12.22 21:22]
+Acho que ninguém deve ter recebido ainda
+
+Freitas, [2026.12.22 21:22]
+também não recebi
+
+maria quintinhas, [2026.12.22 21:22]
+eu não
+
+Natércia, [2026.12.22 21:22]
+ainda não recebi
+
+Santos, [2026.12.22 21:22]
+Ainda não recebi
+
+Gabriel, [2026.12.22 21:22]
+Nao recebi...
+
+Elly, [2026.12.22 21:22]
+ainda não recebi  presentes
+
+Albertino Costa, [2026.12.22 21:22]
+Eu ainda não recebi
+
+Sandra sousa, [2026.12.22 21:22]
+ainda não recebi nada
+
+Taylor, [2026.12.22 21:22]
+Também eu não
+
+Manuel Duarte, [2026.12.22 21:22]
+não recebi nada ainda
+
+mariana, [2026.12.22 21:22]
+ainda nao
+
+Marlon BRASIL, [2026.12.22 21:22]
+kkkkkkk
+
+Alis, [2026.12.22 21:22]
+seu não recebi ainda
+
+Diego Lopes, [2026.12.22 21:22]
+não recebi
+
+Lucas, [2026.12.22 21:22]
+ainda não recebi nadaaaa
+
+luiza, [2026.12.22 21:22]
+não ganho presente 😔
+
+fil4u, [2026.12.22 21:22]
+eu não
+
+lopes, [2026.12.22 21:22]
+Nada ainda
+
+Martinho, [2026.12.22 21:22]
+ainda não recebi
+
+Sílvia Diogo, [2026.12.22 21:22]
+Ainda não recebi
+
+Aliona, [2026.12.22 21:22]
+Eu ainda não recebi
+
+Svitlana, [2026.12.22 21:22]
+eu já recebi
+
+Olinda, [2026.12.22 21:22]
+Não recebi, ainda
+
+Relíquia Tioló, [2026.12.22 21:22]
+Eu ainda não recebi o presente...
+
+Suely Domingues, [2026.12.22 21:22]
+Eu também não
+
+Alexandra Salvador, [2026.12.22 21:22]
+Ainda não recebi presentes 🥺🥺
+
+agomedes, [2026.12.22 21:22]
+recebi nada
+
+Ferr.:, [2026.12.22 21:22]
+Não recebi ainda
+
+tiago fotógrafo, [2026.12.22 21:22]
+eu não recebio meu presente 😓😓😓😓😓
+
+Lopes, [2026.12.22 21:22]
+ainda não recebi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/64e6231064011a4e47c5b2899c42884c2f94bdc0b52770750c2659ff02a2e833.png)
+[Contexto 2](../../assets/originals/f685789aff8a58061ef9c21d918b1b3f6eaa234d7149a746da2f6621a539eb68.png)
+[Contexto 3](../../assets/originals/c28322056f59e95d4d23b0ce4b165a2b77c9b335bab7c68c67f5339105853faf.png)
+[Contexto 4](../../assets/originals/7f14fc4e6ffc43ebb85ae80bdd19c4cb298ccb11ee2d1cb959e70e41ba13fdd7.png)
+[Contexto 5](../../assets/originals/f3cb7229ddc1133ced0b46da166f55e545f6475981e0a4c76518c37a7c831d00.png)
+[Contexto 6](../../assets/originals/0feb1831a303fa48a7984f344f196d32797bd4a371cbbc19a9f222d89ee308bd.png)
+[Contexto 7](../../assets/originals/7d1cb0caec086353cab1b11daa45300f0ba3d333a299d08033c236e0ec4380be.png)
+[Contexto 8](../../assets/originals/3279ff0d9a47111bdf70bb5587b3506349826c42e5c73e3ba0928823a83a201f.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/c4b747a73d780aa12857bdbf2b8d58de90dd8111027b310ba04a1a31feca5476.png)
+
+```text
+Aline, [2026.12.22 21:16]
+[ Foto ]
+
+paulo h, [2026.12.22 21:16]
+chocolate kkkkkk pede dinheiro gente
+
+NENA, [2026.12.22 21:16]
+macbook
+
+weslaine, [2026.12.22 21:16]
+chocolate
+
+Sara, [2026.12.22 21:16]
+iPhone
+
+jose ferreira, [2026.12.22 21:16]
+Todos
+
+Alessandro, [2026.12.22 21:16]
+iphone
+
+Jorgedias, [2026.12.22 21:16]
+saúde, e todos
+
+lauri, [2026.12.22 21:16]
+Perfume
+
+Ligia, [2026.12.22 21:16]
+Alegria, paz e sucesso...
+
+renato, [2026.12.22 21:16]
+Todos
+
+Manuel Duarte, [2026.12.22 21:16]
+🤣🤣
+
+Theodore, [2026.12.22 21:16]
+A seguir, vou falar do plano para amanhã. A atividade por tempo limitado termina amanhã; todos têm de aproveitar bem a oportunidade. E amanhã à noite o diretor-geral Jonathan vai realizar uma reunião; todos precisam de se avisar uns aos outros e participar na reunião a horas.
+
+Theodore, [2026.12.22 21:16]
+[ Foto ]
+
+Theodore, [2026.12.22 21:17]
+O nosso sprint de final de ano ainda está a decorrer. Espero que todos se esforcem juntos para me ajudarem a ganhar o prémio de 400 mil.
+
+Theodore, [2026.12.22 21:18]
+Podem ficar descansados com estes fundos: vou usá-los para vos ajudar a fazer mais coisas. Neste momento, a oportunidade de obtermos a recompensa ainda não é grande, porque à minha frente há outras equipas de gestores que se estão a desenvolver muito bem.
+
+Theodore, [2026.12.22 21:18]
+Após a reunião, cada agente deve notificar em tempo útil os membros da sua equipa para fazerem bem as seguintes coisas:
+
+Theodore, [2026.12.22 21:19]
+1. Fazer o levantamento do número de colegas, amigos e vizinhos a quem se prepara oferecer presentes.
+2. Determinar a quantidade de presentes a comprar e o orçamento.
+3. Planear antecipadamente os destinatários dos presentes.
+4. Preparar cartões de Boas Festas com o link de convite para registo na TIMI.
+5. Reportar-me de forma unificada os resultados do levantamento.
+
+Theodore, [2026.12.22 21:19]
+Caros parceiros, o Natal é uma época do ano muito adequada para expressar votos e reforçar laços. Espero que todos não deixem escapar esta oportunidade.
+
+Theodore, [2026.12.22 21:20]
+Não precisamos de fazer nada de muito complicado. Basta começar pelas pessoas que temos à nossa volta, transmitir votos com um pequeno presente e, com uma conversa sincera, dar a conhecer a TIMI a mais pessoas.
+
+Theodore, [2026.12.22 21:20]
+Os presentes são dados por nós, os votos são transmitidos por nós, e as novas oportunidades também precisam de ser criadas ativamente por nós.
+
+Theodore, [2026.12.22 21:21]
+A seguir, todos podem partilhar os presentes de Natal que já receberam, para eu ver quem tem o mais criativo. Daqui a cinco minutos envio a recompensa da sorte.
+
+seven, [2026.12.22 21:21]
+eu nao recebo presentes
+
+Alexandra Salvador, [2026.12.22 21:22]
+❤️
+
+Ediney007, [2026.12.22 21:22]
+eu também não
+
+Salomé, [2026.12.22 21:22]
+ainda não recebi presentes
+
+Andreia Lima, [2026.12.22 21:22]
+perfume
+
+Marco, [2026.12.22 21:22]
+Ainda não recebi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3279ff0d9a47111bdf70bb5587b3506349826c42e5c73e3ba0928823a83a201f.png)
+[Contexto 2](../../assets/originals/0550a678aa066ed573023528fa95aaa930ff8ef7a2cad1d99186db5096c15ee5.png)
+[Contexto 3](../../assets/originals/7745eea3ac672f9f170399d3be640ae74c7fc7b2813f792c70a5c884a97a4a97.png)
+[Contexto 4](../../assets/originals/ee6d99ddf8f55564b0e18c8b906fe66d22e496bac83933ee1724c35dc6b47fd6.png)
+[Contexto 5](../../assets/originals/81bc7c3102da8da95caddc1413ea72a60fc8c6b62be337a38b0f8b1d30fbdc87.png)
+[Contexto 6](../../assets/originals/3407b0657b959712d1fdf30ed3c0966475c2d8b836af567e0759184a127d5201.png)
+[Contexto 7](../../assets/originals/71cfe2434468f3e2a88a274db81cb0fa5dfc023ef140831e2494d560e4b6f684.png)
+[Contexto 8](../../assets/originals/c4b747a73d780aa12857bdbf2b8d58de90dd8111027b310ba04a1a31feca5476.png)
+
