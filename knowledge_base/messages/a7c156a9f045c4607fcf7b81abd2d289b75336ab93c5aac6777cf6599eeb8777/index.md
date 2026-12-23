@@ -2129,3 +2129,171 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1dfe6057ea7b38bb1f186cc3f2e18e6841da68710099ed54c1d7f57e9f07b93a.png)
 [Contexto 8](../../assets/originals/cf8766d5d3ccb45d182cf87027dc2c5033cbb3efb1cf83b49c747d7515e56c05.png)
 
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/aae231d6acc749a11b843d6285a6233e444336366f72178727cc1f9f9995889f.png)
+
+```text
+Michael Conrado, [2026.12.22 12:04]
+muito obrigado
+
+Michael Conrado, [2026.12.22 12:04]
+pela a ajuda
+
+Ricardo, [2026.12.22 12:04]
+pode me ajudar?
+
+Michael Conrado, [2026.12.22 12:04]
+deu certo agora
+
+Michael Conrado, [2026.12.22 12:04]
+[ Foto ]
+
+Elisabete Teixeira, [2026.12.22 12:04]
+[ Foto ]
+
+Elisabete Teixeira, [2026.12.22 12:04]
+[ Foto ]
+
+Bia, [2026.12.22 12:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 12:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf8766d5d3ccb45d182cf87027dc2c5033cbb3efb1cf83b49c747d7515e56c05.png)
+[Contexto 2](../../assets/originals/1be57db0fff0e78e765b6a87b7bc70b8f14702b600c39537aea54a4d0482da81.png)
+[Contexto 3](../../assets/originals/877ec9b22e47c7b158ada3c60124bbfc925a59f20ce39c4d539aebae076f8ad3.png)
+[Contexto 4](../../assets/originals/d09c7330cd5d1b1887e49c7a40b7f20ffdcb5e7510f0474b649c4cbe98c462fa.png)
+[Contexto 5](../../assets/originals/22a8e7348a426137f6f885d6fc6b434a79a26580ea8889b0c2479f022588dc2c.png)
+[Contexto 6](../../assets/originals/8e85d43448c184879295c1e08d6e180e988c10a9de6330d8ede79727a1abf560.png)
+[Contexto 7](../../assets/originals/fde10c981229507b9d9e173c0c348be0d68dafdc90b80924f6fc0a6a4a797ba2.png)
+[Contexto 8](../../assets/originals/aae231d6acc749a11b843d6285a6233e444336366f72178727cc1f9f9995889f.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/cb93aa029ea2578acffb860c3bdb6bf3cc02d8a89a0d99775db8fd859e7bf888.png)
+
+```text
+Beatriz, [2026.12.22 12:03]
+[ Foto ]
+
+Ricardo, [2026.12.22 12:03]
+[ Foto ]
+
+Michael Conrado, [2026.12.22 12:03]
+tá bom muito obrigado
+
+Ricardo, [2026.12.22 12:03]
+não posso comprar porquê?
+
+Guilhermina, [2026.12.22 12:03]
+[ Foto ]
+
+Guilhermina, [2026.12.22 12:03]
+[ Foto ]
+
+Ricardo, [2026.12.22 12:04]
+diz que não posso comprar
+
+Jesuine, [2026.12.22 12:04]
+[ Foto ]
+
+Michael Conrado, [2026.12.22 12:04]
+muito obrigado
+
+Michael Conrado, [2026.12.22 12:04]
+pela a ajuda
+
+Ricardo, [2026.12.22 12:04]
+pode me ajudar?
+
+Michael Conrado, [2026.12.22 12:04]
+deu certo agora
+
+Michael Conrado, [2026.12.22 12:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aae231d6acc749a11b843d6285a6233e444336366f72178727cc1f9f9995889f.png)
+[Contexto 2](../../assets/originals/6d0c012cb4a631b955f2bb6bbc67e34f3a1155d034121cc3ae74cbc38c237e6d.png)
+[Contexto 3](../../assets/originals/534b440144d0bf7faf73e8df9ad85df8c1034a7c4024dca7719f6c27e11e5483.png)
+[Contexto 4](../../assets/originals/2da0112c7704efa41d212d2fa1622ee94be9e983ef6824bdfd82d4ba5bf20a1f.png)
+[Contexto 5](../../assets/originals/f0ff647c4010ed628011053678defcd6ccc246d3aba930f2e8b37caca5074804.png)
+[Contexto 6](../../assets/originals/aa3fa45173e83e45f82e66aeecf364b33aa6e4da00e7aa5f7eca0146b12fffa1.png)
+[Contexto 7](../../assets/originals/0b35b6504590c06b0c04e1a06a5510bcace65eeb25ee58e9d1a8bb69ed06898e.png)
+[Contexto 8](../../assets/originals/cb93aa029ea2578acffb860c3bdb6bf3cc02d8a89a0d99775db8fd859e7bf888.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/24c150e41ad3bbabc391780b266796ce56793434636822747dc5256b96bd35b2.png)
+
+```text
+Elisabete Teixeira, [2026.12.22 11:52]
+Da pass errada… já tentei alterar e continua a dar a mesma informação
+
+Michael Conrado, [2026.12.22 11:58]
+[ Foto ]
+
+Michael Conrado, [2026.12.22 11:58]
+por que meu saldo está assim
+
+Michael Conrado, [2026.12.22 11:58]
+eu ia comprar agora o equipamento
+
+Michael Conrado, [2026.12.22 11:58]
+bom dia
+
+mariocosta, [2026.12.22 12:00]
+Possivelmente só enviou os 100 dólares e não contou com as taxas
+
+Michael Conrado, [2026.12.22 12:00]
+ninguém falou nada
+
+Michael Conrado, [2026.12.22 12:00]
+eu não sabia que cairia o valor
+
+TIMI Mall — Administrador, [2026.12.22 12:01]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+Michael Conrado, [2026.12.22 12:01]
+não vai ter como comprar então
+
+Carlinda, [2026.12.22 12:01]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 12:01]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+mariocosta, [2026.12.22 12:02]
+Envie mais uns dólares!!!!
+
+Beatriz, [2026.12.22 12:03]
+[ Foto ]
+
+Ricardo, [2026.12.22 12:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb93aa029ea2578acffb860c3bdb6bf3cc02d8a89a0d99775db8fd859e7bf888.png)
+[Contexto 2](../../assets/originals/b938f48d23105a846d251dc2bad56359a169e3735984f246ab3432c642c3c413.png)
+[Contexto 3](../../assets/originals/d67bb28e9697f6bf768412b3ef59046062fe385ef669284970334fd3e575dbf9.png)
+[Contexto 4](../../assets/originals/578368f96a99974a287a15b45145a317e2cf87698e76d813b23d023988cfc1a4.png)
+[Contexto 5](../../assets/originals/5a129088392f6d28b16e8df7ca79f02a8b9669ebda57db94e7a2523d6d8acf06.png)
+[Contexto 6](../../assets/originals/52a80a2a8a9b4013609cb3b2d69d1c7ee39dc737c95cec9dcaf175da51ad730a.png)
+[Contexto 7](../../assets/originals/04dac5511c0d239b0b2cc12c1ec1a44b083f9aebf780461dca506623782d4570.png)
+[Contexto 8](../../assets/originals/24c150e41ad3bbabc391780b266796ce56793434636822747dc5256b96bd35b2.png)
+
