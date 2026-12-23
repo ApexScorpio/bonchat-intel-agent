@@ -16202,3 +16202,236 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9a16b5a33e00ff5fe211cf620d2091d1ec64a8801e9601d5ce7a0eeba66dcee5.png)
 [Contexto 8](../../assets/originals/bc3d30e66f3a45409d90793110320e804678f124f37c12b2ab85ba549ced69c2.png)
 
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/87b23854059fd6711306f970cd65efe3f5e9b582fd79fe78cc2252b18536abc5.png)
+
+```text
+costa ferreira marques, [2026.12.22 12:19]
+Bom dia a todos
+
+Sara Santos, [2026.12.22 12:19]
+Bom dia a todos
+
+Amandinha, [2026.12.22 12:19]
+tenta com esse código: https://timi012pxt8.com/#/pages/tab/mine
+
+Fénix Infinity, [2026.12.22 12:22]
+Pessoal, o problema maior é quem tem iPhone, porque quem tem Android por norma está a conseguir a percentagem maior é quem tem iPhone.
+
+fabi, [2026.12.22 12:22]
+Te todos os link não vai
+
+Romao, [2026.12.22 12:23]
+[ Foto ]
+
+mariocosta, [2026.12.22 12:23]
+Tenta com este codigo: https://timi012pxt8.com/#/pages/tab/mine
+
+Romao, [2026.12.22 12:23]
+O meu não dá
+
+Elina, [2026.12.22 12:23]
+[ Foto ]
+
+Elina, [2026.12.22 12:23]
+[ Foto ]
+
+Joanilda Xavier, [2026.12.22 12:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc3d30e66f3a45409d90793110320e804678f124f37c12b2ab85ba549ced69c2.png)
+[Contexto 2](../../assets/originals/a45bddc2d1f854d0710ef7a5f66db99fc55545f447f98468e61dc446b631d9ea.png)
+[Contexto 3](../../assets/originals/c1f97e081753f06866fb190b8097be06e1e6ac60f08648e6a563bc52c5409448.png)
+[Contexto 4](../../assets/originals/7dfcd84eafaa08e0a5100a3a3e92ea078e7ed6b551927839adbcc84444b1f75d.png)
+[Contexto 5](../../assets/originals/eb6f1664cb5a640ebd452cdd291ca5196e79d32941c78372601c24b404188440.png)
+[Contexto 6](../../assets/originals/8a3e0bbd98e1a1268b04d11c94e0ffa7f02cfcde70ae838529f075637061c16b.png)
+[Contexto 7](../../assets/originals/3cb2194c27841a5251383ba1c52076b8fad8eab8d7310969dc5958b0b92448c5.png)
+[Contexto 8](../../assets/originals/87b23854059fd6711306f970cd65efe3f5e9b582fd79fe78cc2252b18536abc5.png)
+
+## Bloco 284
+
+[Imagem de contexto](../../assets/originals/db3ae8b6756785fcc999bbba7666c3140e11643839c7264f4a09abeed89808cd.png)
+
+```text
+João V, [2026.12.22 12:17]
+[ Foto ]
+
+João V, [2026.12.22 12:17]
+que q aconteceu
+
+Laissa, [2026.12.22 12:17]
+Boa tarde gente linda 
+seguem os links.
+Segue as instruções:
+
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+timibig.com ↗️
+timioba.com ↗️
+timinch.com ↗️
+timivqy.com ↗️
+timigex.com ↗️
+timiphd.com ↗️
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão.
+Copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+
+Amandinha, [2026.12.22 12:17]
+tenta com esse código: https://timi012pxt8.com/#/pages/tab/mine
+
+Amandinha, [2026.12.22 12:18]
+iphone é diferente
+
+Gil Guimarães, [2026.12.22 12:18]
+Galera, acho que no iPhone não está funcionando. Três pessoas da minha equipe só conseguiram no Android.
+
+Marlon BRASIL, [2026.12.22 12:18]
+🙌
+
+Menezes, [2026.12.22 12:18]
+sim. iPhone não da
+
+Amandinha, [2026.12.22 12:18]
+tenta com esse código: https://timi012pxt8.com/#/pages/tab/mine
+
+costa ferreira marques, [2026.12.22 12:19]
+Bom dia a todos
+
+Sara Santos, [2026.12.22 12:19]
+Bom dia a todos
+
+Amandinha, [2026.12.22 12:19]
+tenta com esse código: https://timi012pxt8.com/#/pages/tab/mine
+
+Fénix Infinity, [2026.12.22 12:22]
+Pessoal, o problema maior é quem tem iPhone, porque quem tem Android por norma está a conseguir a percentagem maior é quem tem iPhone.
+
+fabi, [2026.12.22 12:22]
+Te todos os link não vai
+
+Romao, [2026.12.22 12:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/87b23854059fd6711306f970cd65efe3f5e9b582fd79fe78cc2252b18536abc5.png)
+[Contexto 2](../../assets/originals/b2f546e4fde6c0fb93c79120e03648f541fea1a7bd3cb230c5d19e9b3077ee52.png)
+[Contexto 3](../../assets/originals/cd769b3ba70bbeb3e31062d316b77b82f2eff0d35c403dbb2e09093a698fa31d.png)
+[Contexto 4](../../assets/originals/f695a9e30e5a52d0184cfb5b11f535b0f421f2d4cf65d34aa03ff03d076dedbe.png)
+[Contexto 5](../../assets/originals/29a2621248b9df1c5a9462501302abe6b3e889b3df83fbbbfad5e6f65a5ab7a6.png)
+[Contexto 6](../../assets/originals/07ce4e88562c74ac6d4fd19e83ae0d97a35c1969bfe8374f0044486006ad0ebd.png)
+[Contexto 7](../../assets/originals/1d60d0e8f5c69e7444701c6476281fa0faeb39ead932967d6a23d8e0c67799c1.png)
+[Contexto 8](../../assets/originals/db3ae8b6756785fcc999bbba7666c3140e11643839c7264f4a09abeed89808cd.png)
+
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/15af154655a40fce6063a5083e8cb27b38ac9a928cb408b972ec8ef71dd4ea5d.png)
+
+```text
+Hugo Valério Assistente, [2026.12.22 12:15]
+Hoje o sistema da TIMI atualizou a página de Natal, e muitos parceiros não conseguem abrir a página de trabalho devido à instabilidade da rede; experimentem abrir com vários endereços diferentes.
+
+timifyp.com
+https://timilqe.com/
+
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+Aviso amigável: não cliques diretamente no link. Copia o link completo e cola-o no navegador para o abrir.
+
+Marlon BRASIL, [2026.12.22 12:15]
+Bom dia parceiros Timi
+
+Adriano, [2026.12.22 12:16]
+@Theodore, tem como responder minha mensagem?
+
+Felismina, [2026.12.22 12:16]
+Sugiro que possas trocar para um iPhone 18.
+
+Fénix Infinity, [2026.12.22 12:16]
+Boa tarde gente linda 
+seguem os links.
+Segue as instruções:
+
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+timibig.com ↗️
+timioba.com ↗️
+timinch.com ↗️
+timivqy.com ↗️
+timigex.com ↗️
+timiphd.com ↗️
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão.
+Copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+
+Menezes, [2026.12.22 12:16]
+Bom dia pessoal
+
+Menezes, [2026.12.22 12:17]
+Tenha sempre pensamentos positivos e vamos pra cima de mais um dia
+
+João V, [2026.12.22 12:17]
+[ Foto ]
+
+João V, [2026.12.22 12:17]
+que q aconteceu
+
+Laissa, [2026.12.22 12:17]
+Boa tarde gente linda 
+seguem os links.
+Segue as instruções:
+
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+timibig.com ↗️
+timioba.com ↗️
+timinch.com ↗️
+timivqy.com ↗️
+timigex.com ↗️
+timiphd.com ↗️
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão.
+Copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db3ae8b6756785fcc999bbba7666c3140e11643839c7264f4a09abeed89808cd.png)
+[Contexto 2](../../assets/originals/c92bcf1c690162b402006da012c3616670973675dc71fb1e682c5d280e998813.png)
+[Contexto 3](../../assets/originals/7db6575b417904d2680117b054b1a448215e48f2dfd94bee970465ace56c10d7.png)
+[Contexto 4](../../assets/originals/44b05fe6b9de96d50d4934a0b6b04285b8e87f8b11081774072d4c65597efee6.png)
+[Contexto 5](../../assets/originals/bc5bf3ed4d3b02122667a9b7b0bd864cafce82394322e3dbac1c34bccf750322.png)
+[Contexto 6](../../assets/originals/79e3968a5ab105d2607fecabedfd3bbf70cbeb8dd88c3e6aabb7e219ae1c5898.png)
+[Contexto 7](../../assets/originals/0534810468aef7437b5ac969a2b5b8105ae3042151c5eb854ddb4eb074943fa5.png)
+[Contexto 8](../../assets/originals/15af154655a40fce6063a5083e8cb27b38ac9a928cb408b972ec8ef71dd4ea5d.png)
+
