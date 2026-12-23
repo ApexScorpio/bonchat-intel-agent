@@ -896,3 +896,183 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/644083f2501d36f6bf7ba2bebea86489fe716c784825b08fcc176eb32ef19c2c.png)
 [Contexto 8](../../assets/originals/b699305291784d9b7f689ed8d679f276516f39aa3aefb3350a0205abfd49c627.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/60c6934c270f0a1fe8d37b0b3c743705db046debe47f7d05f74d0fe822d729d7.png)
+
+```text
+Alexandra Salvador, [2026.12.22 21:30]
+[ Foto ]
+
+J.Victor, [2026.12.22 21:30]
+0.19
+
+carla, [2026.12.22 21:30]
+[ Foto ]
+
+rodrigo nascimento, [2026.12.22 21:30]
+0,73 quase
+
+Sílvia Diogo, [2026.12.22 21:30]
+0,84
+
+Laura, [2026.12.22 21:30]
+esgotado
+
+Carlos Brandão, [2026.12.22 21:30]
+🤣🤣
+
+Josiana, [2026.12.22 21:30]
+obgd boa noite a todos
+
+nunes, [2026.12.22 21:30]
+[ Foto ]
+
+Aliona, [2026.12.22 21:30]
+0.41
+
+nunes, [2026.12.22 21:30]
+Obrigado Teodoro
+
+Armando, [2026.12.22 21:30]
+0.0
+
+Salomé, [2026.12.22 21:30]
+a sério?!
+
+Arlinda, [2026.12.22 21:30]
+3,58
+
+Brice Cunha, [2026.12.22 21:30]
+0.2
+
+Larissa Oliveira, [2026.12.22 21:31]
+0.19
+
+Salomé, [2026.12.22 21:31]
+😢
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b699305291784d9b7f689ed8d679f276516f39aa3aefb3350a0205abfd49c627.png)
+[Contexto 2](../../assets/originals/12220f186be7452773c51ff6c36e2076da2e69e11a1ef072875e2b87c32c899e.png)
+[Contexto 3](../../assets/originals/ee343057f578a0a5ca94869c7938f3863ef2fe9f4492bd06df778f8c0391ba2c.png)
+[Contexto 4](../../assets/originals/8eb16f2dca7577ba770c46c38390cc8e03bed6b8d99c569c67166d3d637d166a.png)
+[Contexto 5](../../assets/originals/877427601e6923f969862e0cd0ae5f68263778491b18a0e735d8e2c0be64a57b.png)
+[Contexto 6](../../assets/originals/31156aa785c1405b6d6c0aecdfb5509ee5a775f9d349fd1426821d2153dc6421.png)
+[Contexto 7](../../assets/originals/6788bcb6ba8735b256c4f20a3d7373c64373d37fcba16ad9cd2202f1eabbff3a.png)
+[Contexto 8](../../assets/originals/60c6934c270f0a1fe8d37b0b3c743705db046debe47f7d05f74d0fe822d729d7.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/994b5712a2d5472e18c204f648ded93d77330a25531005a1cc346b86bd8521d5.png)
+
+```text
+Larissa Oliveira, [2026.12.22 21:30]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.22 21:30]
+0.72
+
+Rafael, [2026.12.22 21:30]
+Obrigado theodore
+
+Samuel jr, [2026.12.22 21:30]
+valeu
+
+Eduardo Viegas, [2026.12.22 21:30]
+[ Foto ]
+
+Arlinda, [2026.12.22 21:30]
+choringui ' kkkkkk
+
+Selma Flor., [2026.12.22 21:30]
+[ Foto ]
+
+Daisy, [2026.12.22 21:30]
+😳
+
+maria quintinhas, [2026.12.22 21:30]
+0.31
+
+Queieoz, [2026.12.22 21:30]
+Não sei sacar até hj os prêmios😭
+
+jhordan, [2026.12.22 21:30]
+Obrigado
+
+Theodore, [2026.12.22 21:30]
+Podes lavar as mãos antes de receber a recompensa, meu amigo. Como é que a recebeste às 0:00?
+
+Alexandra Salvador, [2026.12.22 21:30]
+[ Foto ]
+
+J.Victor, [2026.12.22 21:30]
+0.19
+
+carla, [2026.12.22 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0da0ed6d98415ba93ffe93f1bac7496b51e03f440a3512cf3f632b91f57aef5.png)
+[Contexto 2](../../assets/originals/3ae98e1301fdbda066a88cf60a35dfa0d1b016e8cb8d2261a2e85cb8f6a56d10.png)
+[Contexto 3](../../assets/originals/b10fc674225c82fdeebc2ae3610bcf53847fce5b0cb37b8c4c152e8e4f2e6e8d.png)
+[Contexto 4](../../assets/originals/730b969f90b6f14115a2a23658361911520847609f263634d890dd161e3319ef.png)
+[Contexto 5](../../assets/originals/cea68bd9470b707f02298d7e4956f4eea66363bf2798e4f90f5fab36cccf3102.png)
+[Contexto 6](../../assets/originals/5fc66281ee8866184b621165355d16c9ca84670b8d0aa67ecb262792d700a4da.png)
+[Contexto 7](../../assets/originals/0f6c28ace0d75de486bb1f3c9f341b6a8b815341a7f98cf04a6815251ab28361.png)
+[Contexto 8](../../assets/originals/994b5712a2d5472e18c204f648ded93d77330a25531005a1cc346b86bd8521d5.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/f9f4951a9d5dceed495e927631c0036eb05b6126f083172ee82a56f476142bd6.png)
+
+```text
+Theodore, [2026.12.22 21:29]
+[ Foto ]
+
+MORETTO, [2026.12.22 21:29]
+Valeu Theodore
+
+adriana, [2026.12.22 21:29]
+0.75
+
+MORETTO, [2026.12.22 21:30]
+kkkkk
+
+Alexandra Salvador, [2026.12.22 21:30]
+[ Foto ]
+
+Tiago, [2026.12.22 21:30]
+Cheguei tarde
+
+seven, [2026.12.22 21:30]
+126€
+
+Larissa Oliveira, [2026.12.22 21:30]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.22 21:30]
+0.72
+
+Rafael, [2026.12.22 21:30]
+Obrigado theodore
+
+Samuel jr, [2026.12.22 21:30]
+valeu
+
+Eduardo Viegas, [2026.12.22 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/994b5712a2d5472e18c204f648ded93d77330a25531005a1cc346b86bd8521d5.png)
+[Contexto 2](../../assets/originals/7d0c5bb41854475a93b3707ef10913a6c7fda836010de013227490c496913f2f.png)
+[Contexto 3](../../assets/originals/e5380ba85f02dd2c462cf50396fdcadf9eef9e07d5d7cfbd499e999b70ab294f.png)
+[Contexto 4](../../assets/originals/f59273fb7235985819208e9617719f4a39fdd41e77450aa5631c19724378df6a.png)
+[Contexto 5](../../assets/originals/5ff343bbf90c6abbce71b72a573438c0b134e7aa7a5145ea7c90df435a853e90.png)
+[Contexto 6](../../assets/originals/2aa83b7c76213686e916b7e5c5e152890c2bdad3e00d8a72b8f7aa478806c46d.png)
+[Contexto 7](../../assets/originals/e737a982dfda0103316cf82273ff271bd820463ab3e1e6390bc50c45add31ee2.png)
+[Contexto 8](../../assets/originals/f9f4951a9d5dceed495e927631c0036eb05b6126f083172ee82a56f476142bd6.png)
+
