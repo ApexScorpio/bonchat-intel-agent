@@ -2339,3 +2339,242 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4d50885604171a35f9e1ad608c9d94ae4e4d45f3231ff2ebeade6aaa1ad6bf2e.png)
 [Contexto 8](../../assets/originals/f8a0e798de6c8384f602c96b788d1304a75e982390e994c1db2a25ec93a06f49.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/2326961f091d0096efc6cfc9520199f30adaf7edb0f158c5e293fc05cb5387bb.png)
+
+```text
+Tiago, [2026.12.22 21:22]
+Não recebi
+
+barata, [2026.12.22 21:22]
+Eu também não recebi
+
+Brice Cunha, [2026.12.22 21:22]
+Eu ainda não
+
+Manuel Duarte, [2026.12.22 21:22]
+tadinha
+
+Marlon BRASIL, [2026.12.22 21:22]
+eu ainda não recebi presentes
+
+Helenice, [2026.12.22 21:22]
+Não ganhei nada
+
+Vanessa Cardoso, [2026.12.22 21:22]
+eu tbm não
+
+Max, [2026.12.22 21:22]
+não sei
+
+jociel soares, [2026.12.22 21:22]
+vou fazer a kista de amigos e familiares
+
+Andreia Baron, [2026.12.22 21:22]
+Não recebi
+
+Ana Clara, [2026.12.22 21:22]
+nada
+
+F.lopes, [2026.12.22 21:22]
+ainda não recebi
+
+Armando, [2026.12.22 21:22]
+Referente à este ou no ano passado?
+
+Aline, [2026.12.22 21:22]
+É só dia 24
+
+Luisa, [2026.12.22 21:22]
+eu não recibi
+
+Kátia, [2026.12.22 21:22]
+Olá
+
+Miguel, [2026.12.22 21:22]
+Ainda não recebi nada
+
+Olga, [2026.12.22 21:22]
+nao resebi
+
+Ligia, [2026.12.22 21:22]
+ainda não recebi
+
+micaela jimenez, [2026.12.22 21:22]
+eu não recebi
+
+Fran, [2026.12.22 21:22]
+não recebi
+
+Sandra Silva, [2026.12.22 21:22]
+[ Foto ]
+
+nunes, [2026.12.22 21:22]
+Ainda não recebi presentes
+
+Juliana, [2026.12.22 21:23]
+ainda nada
+
+Andreia Lima, [2026.12.22 21:23]
+chocolate
+
+Gabriel R., [2026.12.22 21:23]
+ainda não
+
+Said Ali, [2026.12.22 21:23]
+Ainda não recebi
+
+Patrício, [2026.12.22 21:23]
+Nunca recebi presentes
+
+Arlete, [2026.12.22 21:23]
+não recebi nada
+
+YARA VARELA, [2026.12.22 21:23]
+Ainda não recebi
+
+Helenice, [2026.12.22 21:23]
+Sou imigrante longe da família e de amigos. Não ganhei nada 😢
+
+Adaisa, [2026.12.22 21:23]
+eu ainda não recebi presente
+
+Sónia Santos, [2026.12.22 21:23]
+nao recebi nada
+
+Jesselainy Quaresma, [2026.12.22 21:23]
+não recebi
+
+Sandra Silva, [2026.12.22 21:23]
+Da empresa
+
+Suzi, [2026.12.22 21:23]
+só dia 24 é que se sabes os presentes :)
+
+Eva Horta, [2026.12.22 21:23]
+não recebi nada
+
+António Matias, [2026.12.22 21:23]
+😓
+
+Paulo Ramalho, [2026.12.22 21:23]
+presentes so recebo no dia de natal
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0de35a499c6e7144db4a19d3fe9acbfc49aad40cb9f78e3448c3127f3b4026a.png)
+[Contexto 2](../../assets/originals/2c38dd46ab2917a3faebdb9fc36cd8462226ec0ad44f3c7e7792cb91b0f8b210.png)
+[Contexto 3](../../assets/originals/d6279f9c2bb4594b341cb31c0aac35690f7a1278a6e4d41184bcbfc1f5502aca.png)
+[Contexto 4](../../assets/originals/512afe69b860bc7945cb2e4e75ba6327e2df5d06d0f060e93455753d314966e8.png)
+[Contexto 5](../../assets/originals/cd1390ee17b6b520e8747caf930d313b2f28c7f17e3f59cc8c5a22df7cb2e0de.png)
+[Contexto 6](../../assets/originals/37baee3888e1269a781e748aabf3fe1001a2d7c9481633e610c3f18a5aedf92c.png)
+[Contexto 7](../../assets/originals/b9e86b8fe224bb3e803ddcefb0415c2ae79b153802f0f77c0711c297f22aeaeb.png)
+[Contexto 8](../../assets/originals/2326961f091d0096efc6cfc9520199f30adaf7edb0f158c5e293fc05cb5387bb.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/64e6231064011a4e47c5b2899c42884c2f94bdc0b52770750c2659ff02a2e833.png)
+
+```text
+Sílvia Diogo, [2026.12.22 21:22]
+Ainda não recebi
+
+Aliona, [2026.12.22 21:22]
+Eu ainda não recebi
+
+Svitlana, [2026.12.22 21:22]
+eu já recebi
+
+Olinda, [2026.12.22 21:22]
+Não recebi, ainda
+
+Relíquia Tioló, [2026.12.22 21:22]
+Eu ainda não recebi o presente...
+
+Suely Domingues, [2026.12.22 21:22]
+Eu também não
+
+Alexandra Salvador, [2026.12.22 21:22]
+Ainda não recebi presentes 🥺🥺
+
+agomedes, [2026.12.22 21:22]
+recebi nada
+
+Ferr.:, [2026.12.22 21:22]
+Não recebi ainda
+
+tiago fotógrafo, [2026.12.22 21:22]
+eu não recebio meu presente 😓😓😓😓😓
+
+Lopes, [2026.12.22 21:22]
+ainda não recebi
+
+Osvaldo Neto, [2026.12.22 21:22]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:22]
+Pijamas.
+
+Schulthza Gomes, [2026.12.22 21:22]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.22 21:22]
+Ainda não recebi
+
+Rick, [2026.12.22 21:22]
+ainda nn
+
+Omar, [2026.12.22 21:22]
+Toy fodido
+
+Gabriel R., [2026.12.22 21:22]
+ainda não
+
+Agnalda, [2026.12.22 21:22]
+Também não
+
+Faria, [2026.12.22 21:22]
+ainda não recebi 😡
+
+Tiago, [2026.12.22 21:22]
+Não recebi
+
+barata, [2026.12.22 21:22]
+Eu também não recebi
+
+Brice Cunha, [2026.12.22 21:22]
+Eu ainda não
+
+Manuel Duarte, [2026.12.22 21:22]
+tadinha
+
+Marlon BRASIL, [2026.12.22 21:22]
+eu ainda não recebi presentes
+
+Helenice, [2026.12.22 21:22]
+Não ganhei nada
+
+Vanessa Cardoso, [2026.12.22 21:22]
+eu tbm não
+
+Max, [2026.12.22 21:22]
+não sei
+
+jociel soares, [2026.12.22 21:22]
+vou fazer a kista de amigos e familiares
+
+Andreia Baron, [2026.12.22 21:22]
+Não recebi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2326961f091d0096efc6cfc9520199f30adaf7edb0f158c5e293fc05cb5387bb.png)
+[Contexto 2](../../assets/originals/6126c412d573f44aba1e0404b9b6b6efa805faa25613ebd074f8bd782a75cc5b.png)
+[Contexto 3](../../assets/originals/0f54d4e03f92e64997664945d172afd77e2dee8f9e47fec1d613e59d465e4741.png)
+[Contexto 4](../../assets/originals/23d22cdffe79b26a45ba5e241df02e8cc9c8c24eff6439f81c26f7c680fa327b.png)
+[Contexto 5](../../assets/originals/4c7837539e77cf18772edffeff47a30bfaea145531b745b5ca8f8450d7257fb4.png)
+[Contexto 6](../../assets/originals/1ef290d6c54d196e496a88a30f65fb51e4b5fc3421ea899d25c4be6849ec80d4.png)
+[Contexto 7](../../assets/originals/dd8ac7a009ed48136fc8cfc3954c342ac9963a1c364ffef0e98a151a9a1acd94.png)
+[Contexto 8](../../assets/originals/64e6231064011a4e47c5b2899c42884c2f94bdc0b52770750c2659ff02a2e833.png)
+
