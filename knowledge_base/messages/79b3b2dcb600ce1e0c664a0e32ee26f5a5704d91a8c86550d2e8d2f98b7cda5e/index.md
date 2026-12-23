@@ -6125,3 +6125,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0565cd75f35cec169ac3613540737f6f23c6176935fb9121b5e8f3c364678c83.png)
 [Contexto 8](../../assets/originals/6c298778ac7cc83e2b6b20cd24b7f1077a1b15f745537f80f05de50ea538d243.png)
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/9c5d67cdb7e1d169ece47430148f23efe3edacb4966f92415e85e50a7c9829ed.png)
+
+```text
+Pedro Valente, [2026.12.22 20:00]
+[ Foto ]
+
+Pedro Valente, [2026.12.22 20:00]
+[ Foto ]
+
+Pedro Valente, [2026.12.22 20:00]
+O meu gestor Theodore disse para eu comprar umas prendinhas para os meu familiares e amigos.
+Tentei gastar entre 5€ a 10€ c a da prenda.
+Comprei 10 prendas e gastei 84€ cerca de 90 usdt. Imprimi postais de Natal com o meu QR code de acesso para quem se quiser juntar á nossa comunidade. E que seja um Feliz Natal para todos nós e para nossas famílias também.
+
+Aliona, [2026.12.22 20:00]
+[ Foto ]
+
+jorge ssntos, [2026.12.22 20:00]
+[ Foto ]
+
+Selma Flor., [2026.12.22 20:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/263928357f3c69d5fd82e3fae27da10dc929f6fdda277a871844ae2b3f6c7931.png)
+[Contexto 2](../../assets/originals/57f9ee96b7f4def276b2c59b31546e2f4811efa0d39b3aa802159cc57d6d220a.png)
+[Contexto 3](../../assets/originals/97035a55c48fe656c3dbd9dd324b99fdb23e1cad727f9e667fdd8e2ebe384829.png)
+[Contexto 4](../../assets/originals/1e10df20a0f1eafdd98809a79cc8c43fa1ddbefb62ac9ba1301718f076c08a8b.png)
+[Contexto 5](../../assets/originals/43180d98f504b2a6f013db68ce0b6ed196e1aa041f3e84d060c96d2dc4c08974.png)
+[Contexto 6](../../assets/originals/b465d74d968411f0c7745ccaf7be54d55fb963c8e6292e64b10d05d7d4ff4d30.png)
+[Contexto 7](../../assets/originals/c175e4fbfd3e3494118dc505a881634777efc8ee5de4885e91c1e9cffc4e0641.png)
+[Contexto 8](../../assets/originals/9c5d67cdb7e1d169ece47430148f23efe3edacb4966f92415e85e50a7c9829ed.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/386a843d41383a9706d427c29b740f85ede9710b32aca011fa09884730be174a.png)
+
+```text
+Aline, [2026.12.22 19:56]
+[ Foto ]
+
+Odália, [2026.12.22 19:57]
+O meu convidado também quer aprender
+
+Odália, [2026.12.22 19:58]
+Daniel farias
+
+TIMI Mall — Administrador, [2026.12.22 20:00]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+ina, [2026.12.22 20:00]
+[ Foto ]
+
+Pedro Valente, [2026.12.22 20:00]
+[ Foto ]
+
+Pedro Valente, [2026.12.22 20:00]
+[ Foto ]
+
+Pedro Valente, [2026.12.22 20:00]
+O meu gestor Theodore disse para eu comprar umas prendinhas para os meu familiares e amigos.
+Tentei gastar entre 5€ a 10€ c a da prenda.
+Comprei 10 prendas e gastei 84€ cerca de 90 usdt. Imprimi postais de Natal com o meu QR code de acesso para quem se quiser juntar á nossa comunidade. E que seja um Feliz Natal para todos nós e para nossas famílias também.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9c5d67cdb7e1d169ece47430148f23efe3edacb4966f92415e85e50a7c9829ed.png)
+[Contexto 2](../../assets/originals/3a33bd1cccc50e6a619bec6ca3b0ae2248e39d8129d623bda315e2295a683dc0.png)
+[Contexto 3](../../assets/originals/23f1c3eaea93553c82ca69a6514665012960e077d86aa46e6ed1765eb5023913.png)
+[Contexto 4](../../assets/originals/14bf5f98ce7192252f5c15252892158407666b7b93aa79fe98670a3b2b5d8e98.png)
+[Contexto 5](../../assets/originals/7196bf0f0db6935c590fb0ec63a1c75b486e54870aa6096261a14ea1474b92b5.png)
+[Contexto 6](../../assets/originals/9c0fb4c0504a6ca28cc0a56730b2d9a649c7075478e75c5938902445881e29c4.png)
+[Contexto 7](../../assets/originals/ea35f1cdf91f8daee0239a84447e7359a55d9ea2983fa297abe1d86ad8094ad6.png)
+[Contexto 8](../../assets/originals/386a843d41383a9706d427c29b740f85ede9710b32aca011fa09884730be174a.png)
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/ce8bbaad5d36448926c6b5802ab74c8da53265b9a3ff814311730a96deb1ee38.png)
+
+```text
+Selma Flor., [2026.12.22 19:55]
+[ Foto ]
+
+Algarvio29, [2026.12.22 19:55]
+[ Foto ]
+
+Elena Sirbu, [2026.12.22 19:56]
+[ Foto ]
+
+Aline, [2026.12.22 19:56]
+[ Foto ]
+
+Odália, [2026.12.22 19:57]
+O meu convidado também quer aprender
+
+Odália, [2026.12.22 19:58]
+Daniel farias
+
+TIMI Mall — Administrador, [2026.12.22 20:00]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/99b2bb0e2a51a3f918272fdd11b1ae1e5dbc4ac4b024344d614b5747583328d9.png)
+[Contexto 2](../../assets/originals/03b78602daedfb98cd46f5d5a423ab1ed68972d47b61e61893759593fd451141.png)
+[Contexto 3](../../assets/originals/43d64692f58685db95be22fa2d9181d824f1eb30627032141e547b9465f7da1b.png)
+[Contexto 4](../../assets/originals/7c7b2a78e564abe5f5aa6533ecfc7891709fbaeb15ea51629217707c355470e3.png)
+[Contexto 5](../../assets/originals/de6e3c6c5ccea1118b81ec21a1da5a808c103fd20d379e407e3ba7c7bef0fbeb.png)
+[Contexto 6](../../assets/originals/ac68f0bd67f11ace11882f594d018182b2ed139e7f090a8ae6f8ee584e0da7da.png)
+[Contexto 7](../../assets/originals/454580b5d8f91638eea535a8325c87e4c8a4d297dbf40f9d1bd3cc6557219230.png)
+[Contexto 8](../../assets/originals/ce8bbaad5d36448926c6b5802ab74c8da53265b9a3ff814311730a96deb1ee38.png)
+
