@@ -4332,3 +4332,287 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c2cd4d1169e7f4587d5256e07542f079cd0a1b9791d58005ed913ebbd5416473.png)
 [Contexto 8](../../assets/originals/dacc1abda7f009125d1dd0814feffadf4463f85158d071a039facbf9dc972a28.png)
 
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/1caea84b1d9fc9ce1cbb0d692b3cd512fe952c9d37080bfaa2d9977c6f090b0c.png)
+
+```text
+Carlos Brandão, [2026.12.22 21:08]
+Familiares e amigos
+
+Max, [2026.12.22 21:08]
+familia
+
+Marco, [2026.12.22 21:08]
+Há família e amigos
+
+Miguel, [2026.12.22 21:08]
+Família
+
+Josiana, [2026.12.22 21:08]
+familia
+
+Filipa Batista, [2026.12.22 21:08]
+família e amigos
+
+Miguel Libanio, [2026.12.22 21:08]
+Família
+
+Nuno Ferreira TIMI, [2026.12.22 21:08]
+Muita paz e conquistas
+
+Svitlana, [2026.12.22 21:08]
+família
+
+Sirlei Aparecida Silva, [2026.12.22 21:08]
+família
+
+Sara, [2026.12.22 21:08]
+família
+
+Albertino Costa, [2026.12.22 21:08]
+toda minha família
+
+Miguel, [2026.12.22 21:08]
+Família e amigos
+
+simone, [2026.12.22 21:08]
+família
+
+Amaral, [2026.12.22 21:08]
+família
+
+luiza, [2026.12.22 21:08]
+boa noite família
+
+Daisy, [2026.12.22 21:08]
+Família
+
+Alexandra Salvador, [2026.12.22 21:08]
+família
+
+Cido, [2026.12.22 21:08]
+família
+
+Sandra Silva, [2026.12.22 21:08]
+Família
+
+OC, [2026.12.22 21:08]
+Família e alguns amigos chegados
+
+Lucas, [2026.12.22 21:08]
+pais
+
+Gabriel, [2026.12.22 21:08]
+Familiares
+
+Aliona, [2026.12.22 21:08]
+Á família
+
+Priscila, [2026.12.22 21:08]
+Filha
+
+enddy, [2026.12.22 21:08]
+Família
+
+Salomé, [2026.12.22 21:08]
+família e amigos
+
+Alexandre Souza - Brasil, [2026.12.22 21:08]
+familia
+
+Sandra sousa, [2026.12.22 21:08]
+família
+
+Brito, [2026.12.22 21:08]
+Para o meu bebé… e familiares…
+
+YARA VARELA, [2026.12.22 21:08]
+família et amigos
+
+Dayellen, [2026.12.22 21:08]
+Amigos e familiares
+
+Armando, [2026.12.22 21:08]
+Há amigos e familiares
+
+António Matias, [2026.12.22 21:08]
+filhos
+
+Gênero da Cruz, [2026.12.22 21:08]
+família
+
+Stianeth, [2026.12.22 21:08]
+família
+
+nuñez, [2026.12.22 21:08]
+familia y  amigos
+
+fabio, [2026.12.22 21:08]
+Filho
+
+Lucília, [2026.12.22 21:08]
+Família e amigos
+
+maria quintinhas, [2026.12.22 21:08]
+familia e amigos
+
+Landeiro, [2026.12.22 21:08]
+família e amigos
+
+bicicleta, [2026.12.22 21:08]
+Presente 🎁
+
+MORETTO, [2026.12.22 21:08]
+Namorada
+
+weslaine, [2026.12.22 21:08]
+família
+
+Said Ali, [2026.12.22 21:08]
+Família, amigos
+
+lopes, [2026.12.22 21:08]
+Amigos
+
+Sílvia Diogo, [2026.12.22 21:08]
+família
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dacc1abda7f009125d1dd0814feffadf4463f85158d071a039facbf9dc972a28.png)
+[Contexto 2](../../assets/originals/b1a60c096ad9bacb270146607e8231c275a968d9ce842910405727752f29e6ca.png)
+[Contexto 3](../../assets/originals/b3fc052aa7e5cc7906a174b28e202cd3601fbff73693c0e8a8e2eb1bfb41bca4.png)
+[Contexto 4](../../assets/originals/874ce5ac18975ac22756eca03760d80f4e3a14d07677c019baa40573cc881d6d.png)
+[Contexto 5](../../assets/originals/e4577c7ae0ff8f3ceeb22d497cff7f0c8f235be69b268779e9c49c703fb082c5.png)
+[Contexto 6](../../assets/originals/e2faa247944f0d3d6c295509b7168868b10ac2564d1c475155c15f3b39d7f7e3.png)
+[Contexto 7](../../assets/originals/49e25dd902256245825307bd7f64b4a7e7098dcf4bde95aaa307440259c21795.png)
+[Contexto 8](../../assets/originals/1caea84b1d9fc9ce1cbb0d692b3cd512fe952c9d37080bfaa2d9977c6f090b0c.png)
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/114d0f4f1aff61ebc2bb7c3885dc9816208b4eca61fa41115d0a05e363192819.png)
+
+```text
+Theodore, [2026.12.22 21:07]
+[ Foto ]
+
+Theodore, [2026.12.22 21:07]
+[ Foto ]
+
+Theodore, [2026.12.22 21:07]
+Primeiro, quero fazer uma pergunta a todos:
+
+Theodore, [2026.12.22 21:07]
+Neste Natal, a quem é que tencionam preparar presentes?
+
+Erick, [2026.12.22 21:08]
+Família
+
+Tiago, [2026.12.22 21:08]
+A família
+
+oliveira, [2026.12.22 21:08]
+família
+
+Daisy, [2026.12.22 21:08]
+Amigos
+
+Cátia, [2026.12.22 21:08]
+amigos e família
+
+Cardoso, [2026.12.22 21:08]
+Família
+
+Ediney007, [2026.12.22 21:08]
+família
+
+renato, [2026.12.22 21:08]
+Família
+
+Alessandra, [2026.12.22 21:08]
+familiares e amigos
+
+Helenice, [2026.12.22 21:08]
+Para a família
+
+Edgar, [2026.12.22 21:08]
+família e amigos
+
+monteiro dos reis, [2026.12.22 21:08]
+filhos
+
+Patricia, [2026.12.22 21:08]
+família
+
+seven, [2026.12.22 21:08]
+as minhas filhas
+
+Williams, [2026.12.22 21:08]
+familia e amigos
+
+Freitas, [2026.12.22 21:08]
+família e amigos
+
+Ilto, [2026.12.22 21:08]
+amigos e familiares
+
+Braz, [2026.12.22 21:08]
+familia
+
+Landeiro, [2026.12.22 21:08]
+presente
+
+fil4u, [2026.12.22 21:08]
+família
+
+Brice Cunha, [2026.12.22 21:08]
+família
+
+Iuliana Sacara, [2026.12.22 21:08]
+familia
+
+Carlos Brandão, [2026.12.22 21:08]
+Familiares e amigos
+
+Max, [2026.12.22 21:08]
+familia
+
+Marco, [2026.12.22 21:08]
+Há família e amigos
+
+Miguel, [2026.12.22 21:08]
+Família
+
+Josiana, [2026.12.22 21:08]
+familia
+
+Filipa Batista, [2026.12.22 21:08]
+família e amigos
+
+Miguel Libanio, [2026.12.22 21:08]
+Família
+
+Nuno Ferreira TIMI, [2026.12.22 21:08]
+Muita paz e conquistas
+
+Svitlana, [2026.12.22 21:08]
+família
+
+Sirlei Aparecida Silva, [2026.12.22 21:08]
+família
+
+Sara, [2026.12.22 21:08]
+família
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1caea84b1d9fc9ce1cbb0d692b3cd512fe952c9d37080bfaa2d9977c6f090b0c.png)
+[Contexto 2](../../assets/originals/211e8a804d98681421b2c47558a443ccd645af8ac209c5dd8282ca18b3c3e4e0.png)
+[Contexto 3](../../assets/originals/db5d9197766520537da490652a5b0e6da2dab481aa22dd1b3912e4d4e56e2164.png)
+[Contexto 4](../../assets/originals/c24647f6d3f2a675bf9d1be7fb71e0c1d7ea74c843f5a98b8788c9fcd0eb6a9d.png)
+[Contexto 5](../../assets/originals/55ad08cf8a6d4bf37cdbaaace2f6a05a73d8254b14fca7fd689c41fde605ce37.png)
+[Contexto 6](../../assets/originals/cae00fdb85b01e93a69e27ec91feb8f14ebdb1ddeec3a6988ef327fa49e5ef69.png)
+[Contexto 7](../../assets/originals/0a506ae0c7282740ce736993c5af39bbb25b130830718f2f252bf40e44b20697.png)
+[Contexto 8](../../assets/originals/114d0f4f1aff61ebc2bb7c3885dc9816208b4eca61fa41115d0a05e363192819.png)
+
