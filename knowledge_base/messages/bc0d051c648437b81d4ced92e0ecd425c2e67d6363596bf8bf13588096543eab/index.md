@@ -1547,3 +1547,171 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f38c98f926e4ef28f6a411727ab45b9b6cf16848f942178c5dc904ee2b37bd31.png)
 [Contexto 8](../../assets/originals/ff4d4e8413a6b3dd90b325ac4d449caa27f2ca1f48dddb5b26e6bd1a17dd69cf.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/dd7f7e677edf28b3cceb0112c85a35a19b534324702fe3160969105e82792a83.png)
+
+```text
+Alberto, [2026.12.22 09:06]
+[ Foto ]
+
+Fernandes, [2026.12.22 09:08]
+alo
+
+luis dias, [2026.12.22 09:16]
+👏👏👏
+
+Andrade, [2026.12.22 09:25]
+A plataforma tá lindaaaa, em clima de Natal
+
+Andrade, [2026.12.22 09:29]
+Só não consigo abrir onde coloca a bicicleta pra rodar
+
+Bethy Rika, [2026.12.22 09:30]
+Está mesmo lindoooo Amei ❤️
+
+Bethy Rika, [2026.12.22 09:30]
+[ Foto ]
+
+luckmorais, [2026.12.22 09:33]
+Atualização tá dando erros. Mais acho que vão ajeitar
+
+Andrade, [2026.12.22 09:38]
+Com crtza!
+Daqui a pouco ajeita
+Toda atualização de site é assim mesmo
+
+Alberto, [2026.12.22 09:39]
+Bom dia , as vezes tem mensagens por ler e é preciso abrir as mensagens não lidas e depois dá para aceder normalmente, ou então tente terminar a sessão e tente abrir novamente
+
+Rosi Soares, [2026.12.22 09:52]
+[ Foto ]
+
+Rosi Soares, [2026.12.22 09:53]
+Que belíssima que está nossa TIMI ❤️
+Feliz Natal para todos!🌟
+
+Nuno Rebelo, [2026.12.22 09:58]
+😍
+
+Esteves, [2026.12.22 10:15]
+[ Foto ]
+
+alan, [2026.12.22 10:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/694cf6961429654ddd9c72aa7397bdedc25b74507a2e0f42327fba01d3be04fe.png)
+[Contexto 2](../../assets/originals/6ad2e909e8d29d6de4617aa8ec2bb9564305b8677fac720132f2ba0b244dd174.png)
+[Contexto 3](../../assets/originals/8c7a250c787554ee42b680fa8cca6df2f851008b04df8f6218f73fbaa584ebfb.png)
+[Contexto 4](../../assets/originals/ee513784957cf3a7f85f7d878a9bcc0cd986ad1e90a1db03c0e068a7d7fd6c6f.png)
+[Contexto 5](../../assets/originals/5c67d1cd421305e2caae098a134c4b6a4be2381a98362270a3cab219a826d422.png)
+[Contexto 6](../../assets/originals/4d81becd5d3df5e417fdf3db8387edb59b47c6515c8665747f9ce3a357bb8612.png)
+[Contexto 7](../../assets/originals/3a73544a4878e360d0184e34956af273f7c7a6e8145002d826787cad5d4bb93b.png)
+[Contexto 8](../../assets/originals/dd7f7e677edf28b3cceb0112c85a35a19b534324702fe3160969105e82792a83.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/2bd032291e8962da90800c700144226d3626cf7c7f7f95595e2ca773661734af.png)
+
+```text
+Boni, [2026.12.22 03:28]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.22 07:12]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.22 07:12]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.22 07:14]
+APP está lindo de Natal 🎄🎄
+
+Marcia, [2026.12.22 08:35]
+ganhei 200usdt no sorteio numero 647
+
+Marisa Sousa, [2026.12.22 08:38]
+[ Foto ]
+
+Marisa Sousa, [2026.12.22 08:39]
+Oopaaa, que surpresa boa, a página está tão fofaaaaa!!!!!
+
+Leandro, [2026.12.22 08:39]
+Bom dia, eu ia dizer isso mesmo, está mesmo linda
+
+Yolanda, [2026.12.22 08:50]
+a minha aplicação Timi está linda!!!!
+
+Alberto, [2026.12.22 09:06]
+[ Foto ]
+
+Fernandes, [2026.12.22 09:08]
+alo
+
+luis dias, [2026.12.22 09:16]
+👏👏👏
+
+Andrade, [2026.12.22 09:25]
+A plataforma tá lindaaaa, em clima de Natal
+
+Andrade, [2026.12.22 09:29]
+Só não consigo abrir onde coloca a bicicleta pra rodar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dd7f7e677edf28b3cceb0112c85a35a19b534324702fe3160969105e82792a83.png)
+[Contexto 2](../../assets/originals/adfaf4fc9cf6ed313fc5b845defdb61bb43c06706776e3181d2378d0ee238a80.png)
+[Contexto 3](../../assets/originals/77c8170a49cbaccee90d4bb9a7ad43900bfe92e5840b5d7267b49e1614c54304.png)
+[Contexto 4](../../assets/originals/4e8edd3eaf71a23e9e48ee24242688e9c30e4d560b3533c1dcbcbfc4edb4691f.png)
+[Contexto 5](../../assets/originals/ccfc282e4aea688100ab58e511aa13fd36ee6673b83b41cf37568d91ab3daee1.png)
+[Contexto 6](../../assets/originals/a94f4059a63267d5ae15a1c9d1c43e1dfc16840dff9488a9ee30303e77348fd3.png)
+[Contexto 7](../../assets/originals/ef8cb2d702775b8dba221b16ec12b63a05285469e4b3a41837243d696451559c.png)
+[Contexto 8](../../assets/originals/2bd032291e8962da90800c700144226d3626cf7c7f7f95595e2ca773661734af.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/546ebb89e31b4296630e1ec31c47496111b0b6e48d63d6b8a0ed9181583ab364.png)
+
+```text
+Rhayssa, [2026.12.22 00:13]
+Parabéns Liliana! 🥳🥳🥳
+
+Duarte, [2026.12.22 00:51]
+👍🏻 obrigada ☺️
+
+fabiane, [2026.12.22 00:54]
+Olá a todos! Sou a Gilliard.
+
+Hoje, consegu
+
+ajudei o minha colega de equipa Fabiane a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+fabiane, [2026.12.22 00:54]
+[ Foto ]
+
+gilliardsoares, [2026.12.22 00:57]
+[ Foto ]
+
+Boni, [2026.12.22 03:28]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.22 07:12]
+[ Foto ]
+
+Raiane Schlickmann, [2026.12.22 07:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2bd032291e8962da90800c700144226d3626cf7c7f7f95595e2ca773661734af.png)
+[Contexto 2](../../assets/originals/348281a4455c39a2ee4bfa4a00f61e734693440e583d5176451d6eaa6daa63da.png)
+[Contexto 3](../../assets/originals/9dd3aebe447d2b8bb527bce6ccf13e7de4d4a0f41e562f4b654c4c5189c6dae9.png)
+[Contexto 4](../../assets/originals/a1e32ad5e16060f84af7e0edc72a2679b1370e7b0ce85623405c69b0559f7bb7.png)
+[Contexto 5](../../assets/originals/7c6bd2c4cb91d482e88936817d87157766219934d1d55e0203f51ac2b2905d35.png)
+[Contexto 6](../../assets/originals/48478ae8fa33a4077de8affcc656db297bf6ab51425057cd04e143b2a416740a.png)
+[Contexto 7](../../assets/originals/d55061737b22c5771bf972658510c17c287ebdfe6fa87e1dac8ab8ff55bd693d.png)
+[Contexto 8](../../assets/originals/546ebb89e31b4296630e1ec31c47496111b0b6e48d63d6b8a0ed9181583ab364.png)
+
