@@ -16435,3 +16435,224 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0534810468aef7437b5ac969a2b5b8105ae3042151c5eb854ddb4eb074943fa5.png)
 [Contexto 8](../../assets/originals/15af154655a40fce6063a5083e8cb27b38ac9a928cb408b972ec8ef71dd4ea5d.png)
 
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/d48c7ce7301ab8ff05bf60a7c1854da1ade6522bba74b5b58301ee5611f2a662.png)
+
+```text
+Ana Petrucci, [2026.12.22 12:13]
+[ Foto ]
+
+Karla, [2026.12.22 12:13]
+Ja tentei em todos esses link. Nenhum abre. Ecrã vermelho em todos
+
+edu, [2026.12.22 12:13]
+Espero que conseguimos colocar para rodar as bicicletas as 19h .. se não vai ficar complicado
+
+Alda, [2026.12.22 12:14]
+Olá bom dia
+
+Manoel, [2026.12.22 12:14]
+Eu consegui
+
+Marlon BRASIL, [2026.12.22 12:15]
+[ Foto ]
+
+Wambembe, [2026.12.22 12:15]
+Não consigo copiar o link
+
+E quando entro dá erro
+
+Emanuel Q, [2026.12.22 12:15]
+vejam o vídeo... Não funciona para nenhum endereço. Problema de software das páginas. Isto nunca aconteceu no meu iPhone 12
+
+Emanuel Q, [2026.12.22 12:15]
+[ Vídeo ]
+
+Marlon BRASIL, [2026.12.22 12:15]
+reinicia o aparelho
+
+Joana, [2026.12.22 12:15]
+qual é o código de hoje?
+
+Emanuel Q, [2026.12.22 12:15]
+já fiz isso... mas nada
+
+Hugo Valério Assistente, [2026.12.22 12:15]
+Hoje o sistema da TIMI atualizou a página de Natal, e muitos parceiros não conseguem abrir a página de trabalho devido à instabilidade da rede; experimentem abrir com vários endereços diferentes.
+
+timifyp.com
+https://timilqe.com/
+
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+Aviso amigável: não cliques diretamente no link. Copia o link completo e cola-o no navegador para o abrir.
+
+Marlon BRASIL, [2026.12.22 12:15]
+Bom dia parceiros Timi
+
+Adriano, [2026.12.22 12:16]
+@Theodore, tem como responder minha mensagem?
+
+Felismina, [2026.12.22 12:16]
+Sugiro que possas trocar para um iPhone 18.
+
+Fénix Infinity, [2026.12.22 12:16]
+Boa tarde gente linda 
+seguem os links.
+Segue as instruções:
+
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+timibig.com ↗️
+timioba.com ↗️
+timinch.com ↗️
+timivqy.com ↗️
+timigex.com ↗️
+timiphd.com ↗️
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão.
+Copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/15af154655a40fce6063a5083e8cb27b38ac9a928cb408b972ec8ef71dd4ea5d.png)
+[Contexto 2](../../assets/originals/5f8abf08d0d9cdb5cd4caadb49d9c8b9e67ba36fb4d1f28cfe823e9f08d0b7f3.png)
+[Contexto 3](../../assets/originals/713a8a062940a501803b47b60d019155a351459ba64e16b65fc2538442e13dcb.png)
+[Contexto 4](../../assets/originals/65bbb18280463cc24bd48b725ec04eb8b7e7556778f7515995f796481679c291.png)
+[Contexto 5](../../assets/originals/2507279472159ca8bf10735081541181fd3e9c3d2d620e39ef2a1ef9a5d3f6e9.png)
+[Contexto 6](../../assets/originals/d3cfb3bc7c39438ec1f1644bb8cb4b52802754e81a6967daffd4af7b292ce3cb.png)
+[Contexto 7](../../assets/originals/2b935cca2c286c6c50958464984eadd88f686350e3d75eefcd0449b3e3f88046.png)
+[Contexto 8](../../assets/originals/d48c7ce7301ab8ff05bf60a7c1854da1ade6522bba74b5b58301ee5611f2a662.png)
+
+## Bloco 287
+
+[Imagem de contexto](../../assets/originals/0a1034a96d0a28c7f18522759c024e6cb667f9691f6be6319cddf85177b05613.png)
+
+```text
+edu, [2026.12.22 12:12]
+Sim, já tentei todos manualmente e nada funcionou
+
+Emanuel Q, [2026.12.22 12:12]
+já escrevi TODOS... nenhum funciona.
+
+Fénix Infinity, [2026.12.22 12:12]
+seguem os links.
+Segue as instruções:
+
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão.
+Copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+
+Natalia, [2026.12.22 12:12]
+[ Foto ]
+
+Dayellen, [2026.12.22 12:12]
+Bom dia
+Sem acesso também. Mesmo usando os links de acesso ao navegador.
+
+maria quintinhas, [2026.12.22 12:13]
+[ Foto ]
+
+Ana Petrucci, [2026.12.22 12:13]
+[ Foto ]
+
+Karla, [2026.12.22 12:13]
+Ja tentei em todos esses link. Nenhum abre. Ecrã vermelho em todos
+
+edu, [2026.12.22 12:13]
+Espero que conseguimos colocar para rodar as bicicletas as 19h .. se não vai ficar complicado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3bd33b244cb6281b73824bd79b306861cd392be6c6328f8042c7f16413a983e.png)
+[Contexto 2](../../assets/originals/ec12013c9b1bfed9684f18ae849941892c4736ee7fdfc7572c8adf457058db2e.png)
+[Contexto 3](../../assets/originals/758a72796bf3852baa9245d614204103f91855423f2789efecab22d3b4ecaac0.png)
+[Contexto 4](../../assets/originals/6f227d744a3ed6c783c9f6e2cb29ab7459338964e982d69f529e48966e2517e2.png)
+[Contexto 5](../../assets/originals/df3e221089ee0ab545fc8e5b40f4a4c7e394b44da124f06045f795c2c4c8c9ef.png)
+[Contexto 6](../../assets/originals/569792b56c9a704d8e247887ae8ca9a2b3c4b846e0e9cedb617face36e543b1f.png)
+[Contexto 7](../../assets/originals/5558877018668ae433e707679e527a993632eafcf97caa9a00364b7f6d80087b.png)
+[Contexto 8](../../assets/originals/0a1034a96d0a28c7f18522759c024e6cb667f9691f6be6319cddf85177b05613.png)
+
+## Bloco 288
+
+[Imagem de contexto](../../assets/originals/d0f1b39a54af5b9415aab9332b094c2e1f7123473bba5bbb42afd02c285539eb.png)
+
+```text
+Emanuel Q, [2026.12.22 12:11]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 12:11]
+[ Foto ]
+
+edu, [2026.12.22 12:12]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 12:12]
+Sandra Já tentou os links todos?
+Atenção não é clicar, tem que escrever ou colar no Bowser.
+
+lopes, [2026.12.22 12:12]
+O meu tá igual
+
+edu, [2026.12.22 12:12]
+Sim, já tentei todos manualmente e nada funcionou
+
+Emanuel Q, [2026.12.22 12:12]
+já escrevi TODOS... nenhum funciona.
+
+Fénix Infinity, [2026.12.22 12:12]
+seguem os links.
+Segue as instruções:
+
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão.
+Copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+
+Natalia, [2026.12.22 12:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a1034a96d0a28c7f18522759c024e6cb667f9691f6be6319cddf85177b05613.png)
+[Contexto 2](../../assets/originals/861bb22b8dfbe9b3118121526deefb50478f78081a2a02323382fa259fa6611c.png)
+[Contexto 3](../../assets/originals/561dd8eebb91cefd02a5a3a4591cdba6a6a20a24ad2021733b02e77f8c025b5b.png)
+[Contexto 4](../../assets/originals/b0a5fb6ce1daf258de82bf3e48bd00cc46931667a1c56e8fb6bd80d7a453276c.png)
+[Contexto 5](../../assets/originals/51cb00e95da0ce9b58d2af1ed44f530088523925083b33946a892a76baccfa1f.png)
+[Contexto 6](../../assets/originals/b497e8bebe8697e55f081866688aa3c8a9bf446cfa7aebb8cc758ed78fd9896b.png)
+[Contexto 7](../../assets/originals/74927bc4e8e021b56fcd0e9928c74969edc37a58edb99432db757a70df1b7939.png)
+[Contexto 8](../../assets/originals/7fc6a0985b75470c5f733b00c7c63f7cb09ec53ed1c43d729929cc4ce51d93d7.png)
+[Contexto 9](../../assets/originals/d0f1b39a54af5b9415aab9332b094c2e1f7123473bba5bbb42afd02c285539eb.png)
+
