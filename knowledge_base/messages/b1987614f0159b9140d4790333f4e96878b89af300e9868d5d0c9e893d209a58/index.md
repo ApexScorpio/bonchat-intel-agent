@@ -14680,3 +14680,129 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e4a82e33b17577b70d8a81337cfa0fb2cef3b0f3586c302203cdc2b26ee79da4.png)
 [Contexto 8](../../assets/originals/831bf0a53d1242c5dfd512e79c632b292d41562c1a193785d9c6201cdbbf8ea6.png)
 
+## Bloco 250
+
+[Imagem de contexto](../../assets/originals/30116415a50cb92d9993aebc45f8884ea1f6576a56e447c16d0b1cc027e14417.png)
+
+```text
+Natalia, [2026.12.22 12:59]
+[ Foto ]
+
+Simoes1974, [2026.12.22 12:59]
+[ Foto ]
+
+carina almada, [2026.12.22 12:59]
+presente
+
+Simoes1974, [2026.12.22 12:59]
+[ Foto ]
+
+Simoes1974, [2026.12.22 12:59]
+[ Foto ]
+
+Antonieta, [2026.12.22 12:59]
+Alexey o melhor sempre ❤️
+
+Manuel 👑, [2026.12.22 12:59]
+presente
+
+Eduardo, [2026.12.22 12:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/831bf0a53d1242c5dfd512e79c632b292d41562c1a193785d9c6201cdbbf8ea6.png)
+[Contexto 2](../../assets/originals/3eacea8eb90ba7d8def69b7ca228e19703468e2a730db740d41dc00c85a7a5c1.png)
+[Contexto 3](../../assets/originals/b24b45d9421f6e3614f592fbcda1270cccbb489cd0f776d7c675acf268a64a85.png)
+[Contexto 4](../../assets/originals/8b78fce92f50056d0a22a4d2bb8a89f52551807e8ae0d4f6c7706398232eda5c.png)
+[Contexto 5](../../assets/originals/6fee3a5591c35e5d07f7254b4b80c4063d9bcd8ced3336f270bae9f3cdba5309.png)
+[Contexto 6](../../assets/originals/d0e517afb65fffeff651a810ee4327afb7eb0ce68b1c3e52fbd11eb3acc09179.png)
+[Contexto 7](../../assets/originals/c83cd04d188e1e4933539d926a0a21a05a522239ae09a709aa7860e9a5c42ed5.png)
+[Contexto 8](../../assets/originals/30116415a50cb92d9993aebc45f8884ea1f6576a56e447c16d0b1cc027e14417.png)
+
+## Bloco 251
+
+[Imagem de contexto](../../assets/originals/0c20a50e9525fcd9843c29d107af0458d878edce65f1066389faa217586c7580.png)
+
+```text
+Simoes1974, [2026.12.22 12:59]
+[ Foto ]
+
+Ekira, [2026.12.22 12:59]
+[ Foto ]
+
+Xiomara, [2026.12.22 12:59]
+sí el mejor 🥳
+
+Mãdah, [2026.12.22 12:59]
+bravo Timi pela ação de solidariedade no brasil. É bonito.
+
+Simoes1974, [2026.12.22 12:59]
+[ Foto ]
+
+Natalia, [2026.12.22 12:59]
+[ Foto ]
+
+Simoes1974, [2026.12.22 12:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30116415a50cb92d9993aebc45f8884ea1f6576a56e447c16d0b1cc027e14417.png)
+[Contexto 2](../../assets/originals/dd09cf1dacab4a6dccfafdd1fa5559233eaafc5b18f0e6d30bfa88087eb8aebe.png)
+[Contexto 3](../../assets/originals/bc8f68df8841a64ce3563fbedb4c7e1c72992515b29759683774d87ffd332dd3.png)
+[Contexto 4](../../assets/originals/36eaf2552fab2b7150825fd0302ef392066617bcb6c97d4934cd6a3c9082e15b.png)
+[Contexto 5](../../assets/originals/02df5502aafd8f35396beeca27291880c37ad153e321102adc9f55a721794b24.png)
+[Contexto 6](../../assets/originals/4c377efa48e639a397dd18f4189c9ba1e29a3a29d910f0c7a7bd1b30b365fce5.png)
+[Contexto 7](../../assets/originals/633362dd790addbcb04070713265d86482260e58abce07ab550944c5d6e45c6e.png)
+[Contexto 8](../../assets/originals/0c20a50e9525fcd9843c29d107af0458d878edce65f1066389faa217586c7580.png)
+
+## Bloco 252
+
+[Imagem de contexto](../../assets/originals/b5737f03db2915853a16d96d476a80e3635bbd187930bfaded6861ea913684f9.png)
+
+```text
+Ruben Silva, [2026.12.22 12:58]
+Emanuel fizeste como te disse ?
+
+Natalia, [2026.12.22 12:58]
+😃😃😃
+
+Simoes1974, [2026.12.22 12:58]
+Booaaa tarde a todos!!!
+
+Emanuel Q, [2026.12.22 12:58]
+sim
+
+Ruben Silva, [2026.12.22 12:59]
+Topppp
+
+Eduardo, [2026.12.22 12:59]
+[ Foto ]
+
+Simoes1974, [2026.12.22 12:59]
+[ Foto ]
+
+Simoes1974, [2026.12.22 12:59]
+[ Foto ]
+
+Ekira, [2026.12.22 12:59]
+[ Foto ]
+
+Xiomara, [2026.12.22 12:59]
+sí el mejor 🥳
+
+Mãdah, [2026.12.22 12:59]
+bravo Timi pela ação de solidariedade no brasil. É bonito.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ff5019386c4150663b2f937cea5f1cdfca66e3b12317c66dcba3e9e86114228.png)
+[Contexto 2](../../assets/originals/545c633e6e24a129dad76f9dda3280196f008f2f6dbdc6812679d3ab409af868.png)
+[Contexto 3](../../assets/originals/d273fdaa6ea883c21ac5d73df36eafe8b0ff6b23e4e77ba90705b00dd2686793.png)
+[Contexto 4](../../assets/originals/b8e610148c3dcc6cb7b59f65654f0a5cbcf74bc3413fd9bb66de60b7def1c1e8.png)
+[Contexto 5](../../assets/originals/e7cea8df97acaa7cbfa3b5b9d29be45dd3e957c5fb04977984ba6d121b69462c.png)
+[Contexto 6](../../assets/originals/e4a30fd1cfd8b869bc0797582ee8880f24b3deadd7ec7a0798f3498f4b85f6fe.png)
+[Contexto 7](../../assets/originals/c8274359bd40a946b3f7506336c97aad9afddddb51c15c00cc0fada9c97210ea.png)
+[Contexto 8](../../assets/originals/b5737f03db2915853a16d96d476a80e3635bbd187930bfaded6861ea913684f9.png)
+
