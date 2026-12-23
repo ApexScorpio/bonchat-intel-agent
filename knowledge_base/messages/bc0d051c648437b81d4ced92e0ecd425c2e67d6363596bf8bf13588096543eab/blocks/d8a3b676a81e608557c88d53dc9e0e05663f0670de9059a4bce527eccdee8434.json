@@ -1,0 +1,79 @@
+{
+  "raw_text": "Ludovino, [2026.12.23 00:42]\r\n[ Foto ]\r\n\r\nLudovino, [2026.12.23 00:43]\r\nMais um levantamento com Sucesso\r\nObrigado TIMI 🛵e Obrigado aoao Grande Gestor Theodore\r\n\r\nrosangela, [2026.12.23 01:19]\r\nOlá a todos! Sou a Rosângela.\r\n\r\nConsegui recrutar o meu 5.º membro e alcancei o nível de Elite S!\r\n\r\nJá acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.\r\n\r\n🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.\r\n\r\n💰 **Total de recompensas recebidas: 438 USDT!**\r\n\r\nAgradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏",
+  "raw_sha256": "d3df820bfafac6e2400f81f3061f00bb5332f6b4a2536d0ee99e9667f6370397",
+  "native_headers": [
+    {
+      "author": "Ludovino",
+      "date": "2026-12-23",
+      "time": "00:42",
+      "offset": 0
+    },
+    {
+      "author": "Ludovino",
+      "date": "2026-12-23",
+      "time": "00:43",
+      "offset": 42
+    },
+    {
+      "author": "rosangela",
+      "date": "2026-12-23",
+      "time": "01:19",
+      "offset": 163
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    633,
+    365
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-23T02:39:31.880136",
+  "clipboard_owner_pid": 20400,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 2.119133000029251,
+      "frame_hash": "a0723055bba6b1118dab785917c0be132b0041378d3891b6ef38d279abe8d3d4"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.7527085999026895,
+  "elapsed_seconds": 4.380229900125414,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "a22bdea3e4e3ef4d1c0e7eb5ebc439e8339245c388629f047fb0e68b6e38cbe5",
+    "after_sha256": "a22bdea3e4e3ef4d1c0e7eb5ebc439e8339245c388629f047fb0e68b6e38cbe5"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "a0723055bba6b1118dab785917c0be132b0041378d3891b6ef38d279abe8d3d4",
+      "original_sha256": "c2db14f33f0120149061999dfee4288647496ac6fc802de6f714466aff8ddd27"
+    }
+  ],
+  "frame_hash": "a0723055bba6b1118dab785917c0be132b0041378d3891b6ef38d279abe8d3d4",
+  "original_sha256": "c2db14f33f0120149061999dfee4288647496ac6fc802de6f714466aff8ddd27",
+  "scan_key": "bc0d051c648437b81d4ced92e0ecd425c2e67d6363596bf8bf13588096543eab",
+  "block_id": "d8a3b676a81e608557c88d53dc9e0e05663f0670de9059a4bce527eccdee8434",
+  "context_images": [
+    {
+      "frame_hash": "a0723055bba6b1118dab785917c0be132b0041378d3891b6ef38d279abe8d3d4",
+      "original_sha256": "c2db14f33f0120149061999dfee4288647496ac6fc802de6f714466aff8ddd27",
+      "image": "knowledge_base/assets/originals/c2db14f33f0120149061999dfee4288647496ac6fc802de6f714466aff8ddd27.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/c2db14f33f0120149061999dfee4288647496ac6fc802de6f714466aff8ddd27.png",
+  "context_image_kind": "conversation_screenshot"
+}
