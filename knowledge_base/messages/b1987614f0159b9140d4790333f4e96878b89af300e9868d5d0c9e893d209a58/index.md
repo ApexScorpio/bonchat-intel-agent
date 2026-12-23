@@ -1906,3 +1906,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/66129d476d7195b36ad8f11c84f9607c1845d5e38d9f02901e659f07909e99f2.png)
 [Contexto 8](../../assets/originals/05421510cff919d90d0ff0a6e982bae71214702e423061ebcad8a76821148131.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/04ae0759df92d43c3029d81d673e6534c00d4c23a39eedc70cf39914bcb5ea9c.png)
+
+```text
+Sergio Santos, [2026.12.22 20:32]
+[ Foto ]
+
+igor nascimento, [2026.12.22 20:32]
+Alguem sabe o codigo das 19
+
+Carlos, [2026.12.22 20:32]
+[ Arquivo : Screenshot_20261222-203143_YouTube.png ]
+
+Alex Novais, [2026.12.22 20:32]
+[ Foto ]
+
+Simoes1974, [2026.12.22 20:32]
+Apoiamos o Gestor Alexey para conquistar o premio de Melhor Gestor do Ano
+
+Simoes1974, [2026.12.22 20:32]
+Apoiamos o Gestor Alexey para conquistar o premio de Melhor Gestor do Ano
+
+MORETTO, [2026.12.22 20:32]
+[ Foto ]
+
+Simoes1974, [2026.12.22 20:32]
+Apoiamos o Gestor Alexey para conquistar o premio de Melhor Gestor do Ano
+
+Simoes1974, [2026.12.22 20:32]
+Apoiamos o Gestor Alexey para conquistar o premio de Melhor Gestor do Ano
+
+Simoes1974, [2026.12.22 20:32]
+Apoiamos o Gestor Alexey para conquistar o premio de Melhor Gestor do Ano
+
+juh, [2026.12.22 20:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/252a6544a6d08e4dbae0c6509b93806950af2d162f3fb0e261a1dafa02caa5b0.png)
+[Contexto 2](../../assets/originals/4c529ef9b130551ae4aa3955548c80dd2dfb0554c3a851a9cc3530fab28a2ad3.png)
+[Contexto 3](../../assets/originals/12f159b7a51184d3ae60f19cdf6ef682d25e3a325ff0fcec7164a36fdc2c7586.png)
+[Contexto 4](../../assets/originals/f6a846b024d3eb0f1df77eb04e79431b3e70bf7e89077f68b0af4f376fa5e760.png)
+[Contexto 5](../../assets/originals/54b89cd14863ea649959202e92d220d92aa3824d2e9dc3331ea6eaa3c49d9324.png)
+[Contexto 6](../../assets/originals/2dccece9713d3d2150b7e63aaee1950d1f2679612335f5bef9c2b23a9a30deec.png)
+[Contexto 7](../../assets/originals/c7fdbae23d27be20a6462aedf022cd49e27b5e322ed0639b484b9c1251815bc1.png)
+[Contexto 8](../../assets/originals/04ae0759df92d43c3029d81d673e6534c00d4c23a39eedc70cf39914bcb5ea9c.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/f853af4455a4feac36211782cfa4bb99178e97d3176bd763bb0f83a785c60d0c.png)
+
+```text
+Pedroto, [2026.12.22 20:29]
+apoiamos Alexey
+
+ARL &ALA&JP, [2026.12.22 20:30]
+[ Foto ]
+
+Lili, [2026.12.22 20:30]
+[ Foto ]
+
+Joana Rocha, [2026.12.22 20:31]
+Olá
+
+Henry, [2026.12.22 20:31]
+[ Foto ]
+
+Sergio Santos, [2026.12.22 20:32]
+[ Foto ]
+
+igor nascimento, [2026.12.22 20:32]
+Alguem sabe o codigo das 19
+
+Carlos, [2026.12.22 20:32]
+[ Arquivo : Screenshot_20261222-203143_YouTube.png ]
+
+Alex Novais, [2026.12.22 20:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a70ab94b267e63f0a0a2e6fefdf5e834f46dbdf84e36a7589da46750eb9679c.png)
+[Contexto 2](../../assets/originals/cbd0ef5a7961c7250dfb60ad88fd6fd17318f32bdb02cfa138e25970d4653d56.png)
+[Contexto 3](../../assets/originals/a8cd2e14f5a7232134739e6064c22436a9d17e3c3ea583a77622a4d940172bc0.png)
+[Contexto 4](../../assets/originals/dd9e3dcc237b421d681c066d309f64c704e83bb482b4fcd6f5f8b020e721a668.png)
+[Contexto 5](../../assets/originals/e7643dbc0e71c569d1134caae4b582b00c6c01b147008f72060a0fd54893b6d2.png)
+[Contexto 6](../../assets/originals/6bfa8a1cf941df3a2168f0bd468da2af6160e2ffaccb7a55698578a97591f958.png)
+[Contexto 7](../../assets/originals/b3a3511cb5c3a4861620ffe98f32fdc6cecf957026c8151cee54aaffeac0b68d.png)
+[Contexto 8](../../assets/originals/fa2fef5e0337ec98c16dc2d5f622aafda6bbc71cac5561313475856979693fba.png)
+[Contexto 9](../../assets/originals/f853af4455a4feac36211782cfa4bb99178e97d3176bd763bb0f83a785c60d0c.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/341de8ee741e7a60a3a381e99cbe69425ae2afce8c76fa59106bc9fbb051a92f.png)
+
+```text
+nunes, [2026.12.22 20:29]
+Apoiamos o Gestor Alexey para conquistar o premio de Melhor Gestor do Ano
+
+Simoes1974, [2026.12.22 20:29]
+[ Foto ]
+
+Simoes1974, [2026.12.22 20:29]
+[ Foto ]
+
+André, [2026.12.22 20:29]
+Presente!
+
+Andre, [2026.12.22 20:29]
+[ Foto ]
+
+Pedroto, [2026.12.22 20:29]
+apoiamos Alexey
+
+ARL &ALA&JP, [2026.12.22 20:30]
+[ Foto ]
+
+Lili, [2026.12.22 20:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f853af4455a4feac36211782cfa4bb99178e97d3176bd763bb0f83a785c60d0c.png)
+[Contexto 2](../../assets/originals/b06f022e2cf50049ea7b5a29b7fdad746632c281c6ee706bcb51391dc2922617.png)
+[Contexto 3](../../assets/originals/281bf786bea9462d8b5e528ab025638434610fb764e881f625d783eb2bae4f97.png)
+[Contexto 4](../../assets/originals/b368358d44c192ba25066afef443fb91428be67c31ec804d6dc0a0171f23111f.png)
+[Contexto 5](../../assets/originals/e70adba7245a53ea0248066b67cec74bd3fa14dca89f0301324b9c50c6fb5668.png)
+[Contexto 6](../../assets/originals/17bcdf622f613095b672c7c705e89644772a0c325aadd2de9b26f694a2cc0392.png)
+[Contexto 7](../../assets/originals/d56aa29de5813a2a915b73583a8e0d79ef385f8118e24cf64ed77ab45e9fa7ea.png)
+[Contexto 8](../../assets/originals/341de8ee741e7a60a3a381e99cbe69425ae2afce8c76fa59106bc9fbb051a92f.png)
+
