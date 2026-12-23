@@ -1355,3 +1355,163 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/25fd7fb8f29e57c322fd3e6049c9768c12c75793faf76c59f9d4aa271d1118aa.png)
 [Contexto 8](../../assets/originals/8ffe85d7a5090d916fe7efac30557f8d4c2ca098677c8d668a659d7564e0f50b.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/7d9c9ca54bb86e85874f860bc217910957c528d0f864a130b24610d2844617c1.png)
+
+```text
+Cindy, [2026.12.22 16:48]
+Mais uma vez ajudei os novos membros da equipa a preparar as contas TIMI MALL para comprarem às 20h00.
+
+Josi, [2026.12.22 16:58]
+[ Foto ]
+
+Clara, [2026.12.22 17:10]
+[ Foto ]
+
+Clara, [2026.12.22 17:10]
+Obrigado à pessoa que me convidou por me ter ajudado a carregar a minha conta TIMI MALL. Não quero perder a compra de hoje às 20h00. 😊
+
+Lidi Tavares, [2026.12.22 17:18]
+Boa tarde 
+Alguém poderia me ajudar  a fazer o cadastro da Timi Mall?
+
+TIMI Mall — Administrador, [2026.12.22 17:23]
+Contacte o seu referenciador ou o seu gestor para obter o código de convite e registar uma conta na loja TIMI.
+
+Andrea Bispo, [2026.12.22 17:26]
+https://academia-timi.netlify.app/
+Boa Lidi , este link têm bastante information. 👆
+
+Andrea Bispo, [2026.12.22 17:27]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 17:33]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Preparem antecipadamente fundos suficientes, para evitarem perder o horário de compra.
+
+TIMI Mall — Administrador, [2026.12.22 17:48]
+[ Vídeo ]
+
+Ferr.:, [2026.12.22 17:50]
+M muito top
+
+Elisa, [2026.12.22 17:50]
+[ Foto ]
+
+Ferr.:, [2026.12.22 17:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ffe85d7a5090d916fe7efac30557f8d4c2ca098677c8d668a659d7564e0f50b.png)
+[Contexto 2](../../assets/originals/2a192b6a9a1b1675f949418f97877c480a4361262ae02860739a0cbf951bb7d0.png)
+[Contexto 3](../../assets/originals/2fb318990f47afaefb4dbf455631adde54c80518ed14c5dfab514a3a5a4202d6.png)
+[Contexto 4](../../assets/originals/e2d3aa4b6b0fe4bba8e5416f50e91405eb244864133897e65f86257f0f572f43.png)
+[Contexto 5](../../assets/originals/16d76a1db5457405edeacf9b1a466096fccfd4c558700bfdca9555815afdb737.png)
+[Contexto 6](../../assets/originals/d2b3be6b14763f4497f7554df23fc74f5c5dd4d211a3aaa25e67584d3ab5ef1b.png)
+[Contexto 7](../../assets/originals/d826e03bbea1d6ebbcb6a80369c6f91648495724ac24da5ca49415574b01d3c5.png)
+[Contexto 8](../../assets/originals/7d9c9ca54bb86e85874f860bc217910957c528d0f864a130b24610d2844617c1.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/e4cbb708fc95d64e885144f74d9fdc82aa0d32e33fbea3098d980707e1d5339b.png)
+
+```text
+Cindy, [2026.12.22 14:53]
+[ Foto ]
+
+Cindy, [2026.12.22 14:53]
+Já ajudei os membros que acabaram de se juntar à equipa a carregar as contas TIMI MALL.
+
+Moon Anika, [2026.12.22 15:22]
+[ Foto ]
+
+Luiz, [2026.12.22 15:50]
+Boa tarde
+
+Jose Oliveira, [2026.12.22 15:50]
+Boa Tarde Timi
+
+Diana, [2026.12.22 15:53]
+[ Foto ]
+
+Diana, [2026.12.22 15:53]
+Voltei a carregar a conta TIMI MALL de um membro da equipa
+
+Carlos, [2026.12.22 16:14]
+[ Foto ]
+
+Cindy, [2026.12.22 16:47]
+[ Foto ]
+
+Cindy, [2026.12.22 16:48]
+Mais uma vez ajudei os novos membros da equipa a preparar as contas TIMI MALL para comprarem às 20h00.
+
+Josi, [2026.12.22 16:58]
+[ Foto ]
+
+Clara, [2026.12.22 17:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d9c9ca54bb86e85874f860bc217910957c528d0f864a130b24610d2844617c1.png)
+[Contexto 2](../../assets/originals/e188b087e7f2034268e0e69966358a14c87e991abbb94702d5d13699db8be140.png)
+[Contexto 3](../../assets/originals/a196a6f408bb51ad1c03cdc7901faf30621593e9377b6bd73ab49edd7c289266.png)
+[Contexto 4](../../assets/originals/c4fbf1888ed54ea829c38819485b5df82ee71cf19cf33ed83ce153d2f53c0cbd.png)
+[Contexto 5](../../assets/originals/e5f3638915c4dc62d2ab421235b7aeee9f1ed1f8c1292cb942551fcae13d0a00.png)
+[Contexto 6](../../assets/originals/220e3756b40068ce2bdb0b1a17cbbfe70b4dab80daa62bd91ccee8cdb4b37d91.png)
+[Contexto 7](../../assets/originals/adc7b247e052bd9b064c159d8bb71d4715219391715c5cff5e26f652aa06832d.png)
+[Contexto 8](../../assets/originals/e4cbb708fc95d64e885144f74d9fdc82aa0d32e33fbea3098d980707e1d5339b.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/655a07f0670bfe9857267094dea5624c53d472ac82560be19898f02f4ca7b38c.png)
+
+```text
+keliane, [2026.12.22 14:04]
+[ Foto ]
+
+Flavia, [2026.12.22 14:20]
+[ Foto ]
+
+Flavia, [2026.12.22 14:20]
+Já ajudei o membro da equipa a depositar fundos suficientes, e estou a aguardar pelas 20 horas para o acompanhar na compra do pacote de benefícios.
+
+Diana, [2026.12.22 14:23]
+[ Foto ]
+
+Diana, [2026.12.22 14:24]
+Registei as contas TIMI MALL dos novos membros da equipa e já as carreguei. Às 20h00 começa a compra.
+
+Cindy, [2026.12.22 14:53]
+[ Foto ]
+
+Cindy, [2026.12.22 14:53]
+Já ajudei os membros que acabaram de se juntar à equipa a carregar as contas TIMI MALL.
+
+Moon Anika, [2026.12.22 15:22]
+[ Foto ]
+
+Luiz, [2026.12.22 15:50]
+Boa tarde
+
+Jose Oliveira, [2026.12.22 15:50]
+Boa Tarde Timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e4cbb708fc95d64e885144f74d9fdc82aa0d32e33fbea3098d980707e1d5339b.png)
+[Contexto 2](../../assets/originals/cb1d96cb1ecc70ddb54f88c31301c9f9593bec8cc7f8fc4f02c8c21b8783b061.png)
+[Contexto 3](../../assets/originals/f8ef43826239e18ccea14595ceef98e75c7aec205a1c47e04033949612e03cf8.png)
+[Contexto 4](../../assets/originals/ccdc24eaffd5b674cef4b45a1d5f8f6f08832567e352cd2820eace42dc9c7336.png)
+[Contexto 5](../../assets/originals/64b7d25da86e5e8d52275b526ea05e40c5266aecc4c4a3f18399c0f31bd051b4.png)
+[Contexto 6](../../assets/originals/1b3d209ac612774a9dccf692c38c86f112a8616876ea2545080a041d9704c753.png)
+[Contexto 7](../../assets/originals/9b149f645d2a8b0e83329364b2459fc0f04596c3917811b0aad542f2c0adbd4a.png)
+[Contexto 8](../../assets/originals/a69248fb1686e82028c671855474d698e9a6d2b90cce2c7f93926f5ea774bd21.png)
+[Contexto 9](../../assets/originals/655a07f0670bfe9857267094dea5624c53d472ac82560be19898f02f4ca7b38c.png)
+
