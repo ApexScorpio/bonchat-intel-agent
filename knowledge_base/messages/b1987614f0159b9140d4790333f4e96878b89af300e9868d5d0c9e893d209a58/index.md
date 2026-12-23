@@ -15870,3 +15870,172 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/c58e64ef17e85934ea0ed3ff088e596f08ab15856694b342bc3337cce306e582.png)
 [Contexto 9](../../assets/originals/253f97a599fc58cf36a7d3b18e87ce9db24c4118961608da6254e9b830b80607.png)
 
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/a4fd86ef5ac8a1bbf6662c479de4fcc3fad77ce355bf78e9ee5f984f6a812fa1.png)
+
+```text
+ira, [2026.12.22 12:39]
+[ Foto ]
+
+Eduardo, [2026.12.22 12:39]
+[ Foto ]
+
+fabi, [2026.12.22 12:39]
+[ Foto ]
+
+Sol, [2026.12.22 12:39]
+[ Foto ]
+
+Sol, [2026.12.22 12:40]
+[ Foto ]
+
+Monteiro, [2026.12.22 12:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/253f97a599fc58cf36a7d3b18e87ce9db24c4118961608da6254e9b830b80607.png)
+[Contexto 2](../../assets/originals/f4309d19a0031891af1c863d813ca0a8c8fd710931c47e9e753f60ed57b33396.png)
+[Contexto 3](../../assets/originals/8e4915a862ec2241ee3858957bc82810e0dda6ef9e344d2220b0a47621d56fb6.png)
+[Contexto 4](../../assets/originals/971ee2f4024b78f010622df7a4c8f6c1f2500727bb1a5333c2ce4105ef76c810.png)
+[Contexto 5](../../assets/originals/e299504e8739ff2b422f9281d7951a8a6bd6303262773fd314e32c8b597517ab.png)
+[Contexto 6](../../assets/originals/61b373d366e435b5677cbdeb85a8877468339fa1bd7c57b58128cb3c5014adce.png)
+[Contexto 7](../../assets/originals/326d7f38e17c0ed2d06cf35c05968a6b6f3081c6d822703d54e2ba6d97817548.png)
+[Contexto 8](../../assets/originals/a4fd86ef5ac8a1bbf6662c479de4fcc3fad77ce355bf78e9ee5f984f6a812fa1.png)
+
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/36f3d42b77d51d704f584f81bd0aa3709b1296ba8598e167b179c2895a2b0e6a.png)
+
+```text
+Irene, [2026.12.22 12:37]
+[ Foto ]
+
+fabi, [2026.12.22 12:37]
+845767
+
+Vitalii, [2026.12.22 12:37]
+Boa tarde Família TIMI, qual é código hoje?
+
+Luis Quintas, [2026.12.22 12:38]
+[ Foto ]
+
+Irene, [2026.12.22 12:38]
+A imagem aparece só assim nessa tamanho, mas consegui fazer Go mesmo assim como está
+
+Vitalii, [2026.12.22 12:38]
+Muito obrigado
+
+Irene, [2026.12.22 12:38]
+Isso
+
+Irene, [2026.12.22 12:38]
+De nada
+
+l, [2026.12.22 12:38]
+A minha Tmbm
+
+Irene, [2026.12.22 12:39]
+O meu também estava assim, mas percebi depois é que a mensagem estava pequena, escondida, tive que ir deslizando devagar na zona onde se faz Go, até ver o ícone pra dar Go
+
+ira, [2026.12.22 12:39]
+[ Foto ]
+
+Eduardo, [2026.12.22 12:39]
+[ Foto ]
+
+fabi, [2026.12.22 12:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4fd86ef5ac8a1bbf6662c479de4fcc3fad77ce355bf78e9ee5f984f6a812fa1.png)
+[Contexto 2](../../assets/originals/7e8a760fd864eceac97ddca65afc78c6178391f2d7fe8cb03a321327dc941ec0.png)
+[Contexto 3](../../assets/originals/ce1184ec901c9c277914dd6ada7eb404fbd31cc2d8833d6f65abb57ff467d071.png)
+[Contexto 4](../../assets/originals/b65b1fa8bd7bc777879f006e1ecc9349052dfd77c7ea5a03ed30cb26484b7c22.png)
+[Contexto 5](../../assets/originals/d87b5b928beec71bad501eb8440e384db62b6fdf8d1353c4f63228cd216e5018.png)
+[Contexto 6](../../assets/originals/acbccbf78af866d46fd9772369f9ddcc9a12ab2b5de7cd7a3f6f983185d6361a.png)
+[Contexto 7](../../assets/originals/87d0c9f4616da58e3189ad9c325eb6d4138cbdf1a82d94f207a68cc9c992ba56.png)
+[Contexto 8](../../assets/originals/36f3d42b77d51d704f584f81bd0aa3709b1296ba8598e167b179c2895a2b0e6a.png)
+
+## Bloco 279
+
+[Imagem de contexto](../../assets/originals/828016b85656a7bb3be5c8f70d7747ed7b9e0b13fd4f4a9785683485232a7122.png)
+
+```text
+João silva, [2026.12.22 12:33]
+boa tarde
+
+Emanuel Q, [2026.12.22 12:33]
+é problema na programação da página... RESOLVAM isso...
+
+Irene, [2026.12.22 12:33]
+Boa tarde
+
+Alex, [2026.12.22 12:34]
+Volte como estava
+
+Alex, [2026.12.22 12:34]
+Está dando muito problema para as pessoas
+
+Irene, [2026.12.22 12:35]
+Está é praticamente escondido
+
+Irene, [2026.12.22 12:35]
+[ Foto ]
+
+l, [2026.12.22 12:36]
+Meu ainda podem me ajudar
+
+Aissa, [2026.12.22 12:36]
+O meu também, tentei várias vezes e nada.
+
+Irene, [2026.12.22 12:36]
+Estão a ver aquela pontinha branca em cima a parecer uma nuvem/ondas em pequeno quase como um risco… então, fui passando com o dedo pra cima, e consegui ver a parte do GO, só assim que consegui fazer.
+
+Algarvio, [2026.12.22 12:36]
+a onde está o código de hoje?
+
+Emanuel Q, [2026.12.22 12:36]
+pelos vistos hoje não há bicicleta a rodar...!!! Nunca aconteceu!!!!!
+
+Adriana Pereira, [2026.12.22 12:36]
+bom dia a mim me dá código inválido
+
+Irene, [2026.12.22 12:36]
+Sim, eu ainda consegui dar Go, mesmo a pouco
+
+l, [2026.12.22 12:37]
+Meu não consigo não
+Sei o porque
+
+Irene, [2026.12.22 12:37]
+Mas só da forma como expliquei aí em cima
+
+l, [2026.12.22 12:37]
+Como faço
+
+Irene, [2026.12.22 12:37]
+[ Foto ]
+
+fabi, [2026.12.22 12:37]
+845767
+
+Vitalii, [2026.12.22 12:37]
+Boa tarde Família TIMI, qual é código hoje?
+
+Luis Quintas, [2026.12.22 12:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36f3d42b77d51d704f584f81bd0aa3709b1296ba8598e167b179c2895a2b0e6a.png)
+[Contexto 2](../../assets/originals/8db39a27b3587e0f5cb1c5564ae9007e1c2490b2f0a78c028c7f900b38be13bc.png)
+[Contexto 3](../../assets/originals/89235579fca18fa04e7405ca039ee2a18fa8ae1f852aef12141832ad09e22822.png)
+[Contexto 4](../../assets/originals/dec4efef203a2eb81ff69f1847a48b34e710ff6e853fd3a012df9608247638fb.png)
+[Contexto 5](../../assets/originals/8e0ae7e2c34331148df18cc21eef0fc8a39c175e7d134c2681c8e9fc98c5e6c6.png)
+[Contexto 6](../../assets/originals/41de0dff1c5c0be2e53903479543b41abb6a4f63e84ce4913197306d7935f7c2.png)
+[Contexto 7](../../assets/originals/fc8276c8f71ab657da348a76eb15d52869f510034b6497e4ccf2e5474550e085.png)
+[Contexto 8](../../assets/originals/828016b85656a7bb3be5c8f70d7747ed7b9e0b13fd4f4a9785683485232a7122.png)
+
