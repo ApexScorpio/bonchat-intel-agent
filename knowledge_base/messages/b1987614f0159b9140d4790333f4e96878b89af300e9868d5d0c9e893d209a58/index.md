@@ -15622,3 +15622,130 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/666ff63efd00f2dec1c619530ab87d8e53b800d0c3a12b0a4148a4ab1a061bf8.png)
 [Contexto 8](../../assets/originals/b9a44448056092624dfffc7075d976593bfa5d059b7ea42d0fe24f04a2a8e34d.png)
 
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/84ae1165e0d6f5b0b019771bef4ae48b4be157ed54441be3b9a61ed81294744d.png)
+
+```text
+Sol, [2026.12.22 12:42]
+[ Foto ]
+
+Eduardo, [2026.12.22 12:42]
+errado
+
+Eduardo, [2026.12.22 12:42]
+845767
+
+Sabrina Oliveira, [2026.12.22 12:42]
+Pessoal quem tiver outro celular tentar que as vezes dar certo também.
+
+amandaruana, [2026.12.22 12:43]
+Esse foi o nosso jantar ontem aqui em Goiânia Brasil, nossa confraternização foi um sucesso cheio de boas risadas e trocas de experiências. Contando tbm com muito networking e vários planos para 2027. Agradeço a TIMI por nos proporcionar momentos assim. Tbm ao Theodoro, Osvaldo e a nossa agente alicia.
+
+fransales, [2026.12.22 12:43]
+[ Foto ]
+
+Bruna de Lima, [2026.12.22 12:43]
+Parabéns!
+Que Deus os abençoe!
+
+Marquez, [2026.12.22 12:43]
+[ Foto ]
+
+Marquez, [2026.12.22 12:44]
+Alguém sabe porque me aparece assim ?
+
+NadiyaR, [2026.12.22 12:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b9a44448056092624dfffc7075d976593bfa5d059b7ea42d0fe24f04a2a8e34d.png)
+[Contexto 2](../../assets/originals/9b6d10d08ab2fba9d3dc5268528a6088796a5a9e3e05e9f23590ad92a9068585.png)
+[Contexto 3](../../assets/originals/3577649afb17c021ec83fc3ce52e38ae9602b295c7426ff9841fa66ffcbe1dd1.png)
+[Contexto 4](../../assets/originals/4477ed7fea1c0abb5bdbf1851eec285d60d9491b46f27c4bd0ded944c8ef61e3.png)
+[Contexto 5](../../assets/originals/3aaa6fb7e517d4411e45140bf04de66701dca40355057b8987122c77896c9fb7.png)
+[Contexto 6](../../assets/originals/3ceee8192e8aba26281a3add08ebb1e550072c2d7c973b638a12a2447a819e43.png)
+[Contexto 7](../../assets/originals/45e13a1d27bb70659ddb57744ef2625b9b41fa27092a3f6aa12809cec7de22e9.png)
+[Contexto 8](../../assets/originals/84ae1165e0d6f5b0b019771bef4ae48b4be157ed54441be3b9a61ed81294744d.png)
+
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/e9f769473f794bf2055fa00754487bb9cd855eea8fbca641e8eb1dd76c78af89.png)
+
+```text
+amandaruana, [2026.12.22 12:41]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:41]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:41]
+[ Vídeo ]
+
+amandaruana, [2026.12.22 12:41]
+[ Vídeo ]
+
+alexandre, [2026.12.22 12:41]
+Continua igual já fiz de tudo oq aqui disseram
+
+Sol, [2026.12.22 12:42]
+[ Foto ]
+
+Eduardo, [2026.12.22 12:42]
+errado
+
+Eduardo, [2026.12.22 12:42]
+845767
+
+Sabrina Oliveira, [2026.12.22 12:42]
+Pessoal quem tiver outro celular tentar que as vezes dar certo também.
+
+amandaruana, [2026.12.22 12:43]
+Esse foi o nosso jantar ontem aqui em Goiânia Brasil, nossa confraternização foi um sucesso cheio de boas risadas e trocas de experiências. Contando tbm com muito networking e vários planos para 2027. Agradeço a TIMI por nos proporcionar momentos assim. Tbm ao Theodoro, Osvaldo e a nossa agente alicia.
+
+fransales, [2026.12.22 12:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/84ae1165e0d6f5b0b019771bef4ae48b4be157ed54441be3b9a61ed81294744d.png)
+[Contexto 2](../../assets/originals/5238d6b49cda3a687344ff95e6a03512a81b724dba07f4ceb6ef8246add19056.png)
+[Contexto 3](../../assets/originals/f612984c4cbd804870a8336e857fd8aaeff4f74a075c2af60cb5f3937f985c2b.png)
+[Contexto 4](../../assets/originals/13acf47f043ec64f60d850926a41f3830157d33a04169c3ca97793e5a86fb97c.png)
+[Contexto 5](../../assets/originals/c98be6f45958103f23867bd047ba0d35847f45feb50c989ca2503cb86bcca7de.png)
+[Contexto 6](../../assets/originals/71934323d5ddb6b314d48c30d5654c3dac98ea185343fa76fa29d1da5ae463ae.png)
+[Contexto 7](../../assets/originals/3b21c182ed28f31dfe47ab5fef2acd1dd4eea8239c72c1bb08de03ed5d311d4f.png)
+[Contexto 8](../../assets/originals/e9f769473f794bf2055fa00754487bb9cd855eea8fbca641e8eb1dd76c78af89.png)
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/e5b094e7acdc408eab39b2fabed42e633508c933a763afd1c52ec5bddc4d0951.png)
+
+```text
+amandaruana, [2026.12.22 12:41]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:41]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:41]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:41]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3fd019fedf4256407ed3e5b44f73adf9509a1d371e06b8bfe2aca3482d196697.png)
+[Contexto 2](../../assets/originals/0bd5e4ed25b8e3646132e477d8344d1e5c31da91728706fbf1c796b444fd8368.png)
+[Contexto 3](../../assets/originals/e73d8a9ca03b0292bbb256a0e8f09d12520bb2f3fd1e0085ec31b096fd9ac019.png)
+[Contexto 4](../../assets/originals/a694936c23125acc8aba678f6e4557f25fda3643d2d65f4cc11ab962cfdf739c.png)
+[Contexto 5](../../assets/originals/c0dc40c18945e42ec9a32d3b5f6dfb2b49b0a90df42349b6507c00cd152589b0.png)
+[Contexto 6](../../assets/originals/1745cad936dcb1ad72a95699cb784b921b06dcb69341566603190e066cd9e363.png)
+[Contexto 7](../../assets/originals/6c589f8f0e2c318d425213d88e1750240674850e6fddea69e866d2944f3b3b6d.png)
+[Contexto 8](../../assets/originals/e5b094e7acdc408eab39b2fabed42e633508c933a763afd1c52ec5bddc4d0951.png)
+
