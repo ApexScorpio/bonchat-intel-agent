@@ -10975,3 +10975,161 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a47cbfbad131d46ce1d1b5f4348d5eb17917b5b6c85e7c5c980f7456ea842c85.png)
 [Contexto 8](../../assets/originals/a00802d60d82b0f42ecd126ab89409e76668ff2d9d63bc358347a51886df48c2.png)
 
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/5c0ebc0ce521d250694293237044b6977dde12a639a1057c208133090ff6922f.png)
+
+```text
+Andreia B., [2026.12.22 14:03]
+[ Foto ]
+
+svitlana, [2026.12.22 14:03]
+[ Foto ]
+
+svitlana, [2026.12.22 14:03]
+[ Vídeo ]
+
+svitlana, [2026.12.22 14:03]
+[ Vídeo ]
+
+svitlana, [2026.12.22 14:03]
+[ Vídeo ]
+
+svitlana, [2026.12.22 14:03]
+Ontem, minha equipe e eu nos reunimos em um ambiente descontraído para discutir alguns assuntos. Também fizemos uma breve apresentação para nossos convidados. Tudo correu muito bem. Um agradecimento especial ao Theodore pelo apoio. E obrigado à empresa por proporcionar a oportunidade de realizar encontros como este! 🫶🫶🫶
+
+Douglas, [2026.12.22 14:04]
+Muito engraçado 👏🏻👏🏻
+
+albo, [2026.12.22 14:07]
+[ Arquivo : IMG-20261222-WA0007.jpg ]
+
+Brito, [2026.12.22 14:08]
+Família, 
+Alguns membros da minha equipa não têm conseguido colocar a 🚳 a trabalhar
+
+Brito, [2026.12.22 14:08]
+[ Foto ]
+
+Brito, [2026.12.22 14:09]
+Mais alguém com o mesmo prob?
+
+Douglas, [2026.12.22 14:09]
+Sai e volta a entrar para tentar
+
+vasco alves, [2026.12.22 14:11]
+Eu tenho iPhone desliguei e voltei a ligar e já funciona bem
+
+Jauad, [2026.12.22 14:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b8152add8c6fa938b6aeeed36ab679f90c92bf6ccf6d35a6ed9f60ef64dda6d.png)
+[Contexto 2](../../assets/originals/84ea84228e4c7822860853608cb8731fef0843ff11f9c3e5b63d6d2ced3d63fc.png)
+[Contexto 3](../../assets/originals/5c6b4d32cd476b0fd6bbf25b8aee1682413c8fa2ef86a5141cdd82498d10bfae.png)
+[Contexto 4](../../assets/originals/b9906803d5e1533354f1be24b4fa1893d03d4397fd661a2866ad8817cc6824f3.png)
+[Contexto 5](../../assets/originals/d5d04e9f0b8a301ed66e17c211b1f257704ea3040f97a32d676511cdc13ac3c9.png)
+[Contexto 6](../../assets/originals/632c4a3863ceb1188dc61dab55d0f588a3e4313ed259f0890ce1e2c8ae20e110.png)
+[Contexto 7](../../assets/originals/e3c6d0e74f684ffcd92edeaa2aea8ae82cd590fb6f3770d12db75c13ffbfe56b.png)
+[Contexto 8](../../assets/originals/5c0ebc0ce521d250694293237044b6977dde12a639a1057c208133090ff6922f.png)
+
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/a4e115f5d66cc7e947558e5fb8dcda8981ec56fcf98a6c4786d7a3d35036d371.png)
+
+```text
+Jesuine, [2026.12.22 13:54]
+👏🏻👏🏻
+
+miranda jr, [2026.12.22 14:00]
+Bom dia
+
+Susanna, [2026.12.22 14:01]
+[ Foto ]
+
+keliane, [2026.12.22 14:03]
+[ Foto ]
+
+keliane, [2026.12.22 14:03]
+[ Foto ]
+
+Andreia B., [2026.12.22 14:03]
+[ Foto ]
+
+svitlana, [2026.12.22 14:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e07e8f2544ba7d52d0c9b7bc92c883027f2fbfdb3edcaac1e113397e2383f542.png)
+[Contexto 2](../../assets/originals/d82e00c810d42b04d386ce81216774e2950c7a73d01d306dac251e83a26e20e3.png)
+[Contexto 3](../../assets/originals/9c0b74d28cdf05eb40620155f54998dd67d8b0ccb14a3da4bd2242b63028a8c0.png)
+[Contexto 4](../../assets/originals/7134045b0ab43d5baddf47d72f13137dbba904cd8b48d9a75d544459d26bdabd.png)
+[Contexto 5](../../assets/originals/360106ba5a0acb8908fcdce6dc7bf307266e221409f62ecc782444cd444fd41e.png)
+[Contexto 6](../../assets/originals/fa6b7469414ea093ab1152a7af8a525c39ee6fee22f0fac8ec89df3448005ea2.png)
+[Contexto 7](../../assets/originals/164d00bde44b5e86c1819c0098ae388f78e8198a76ecfafb29ebe76d1012dc33.png)
+[Contexto 8](../../assets/originals/a4e115f5d66cc7e947558e5fb8dcda8981ec56fcf98a6c4786d7a3d35036d371.png)
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/8b5f1eefa1c59b24f0cbec5b609ce6d67faeab6116bb3ff56a4857d5566577a0.png)
+
+```text
+Fénix Infinity, [2026.12.22 13:48]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 13:48]
+Boa tarde Gente linda.
+O pessoal quê não consegue colocar a bicicleta a andar principalmente os que têm iPhone é só aguardar o codigo das 19h e puxar a nuvem branca com jeitinho ate aparecer “Go”, aí vocês conseguem colocar a chave dinamica, tenham calma, não entrem em panico, isto é normal quando existe actualizações.
+Sigam as instruções do vídeo que anexei e a imagem.
+Tudo se resolve 👍🏻😉
+Todos Juntos Rumo ao Topo
+
+Fénix Infinity, [2026.12.22 13:49]
+[ Arquivo : VID-20261222-WA0115.mp4 ]
+
+Kamila, [2026.12.22 13:50]
+Bom dia
+
+guida, [2026.12.22 13:51]
+Olá a todos! 👋😊
+Sou a Andréia🎉 Hoje consegui recrutar 1 novo membro para a equipa🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56
+💵 50% de bónus de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de direito de utilização do T4: 30 + 30 + 30 = 90 USDT
+
+Agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+Márcio Santos, [2026.12.22 13:53]
+[ Foto ]
+
+Márcio Santos, [2026.12.22 13:53]
+Mais um parceiro feliz por receber sua prenda de natal.Que venham muitos mais parceiros para dividirmos juntos essa alegria 🙏
+
+Jesuine, [2026.12.22 13:54]
+👏🏻👏🏻
+
+miranda jr, [2026.12.22 14:00]
+Bom dia
+
+Susanna, [2026.12.22 14:01]
+[ Foto ]
+
+keliane, [2026.12.22 14:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4e115f5d66cc7e947558e5fb8dcda8981ec56fcf98a6c4786d7a3d35036d371.png)
+[Contexto 2](../../assets/originals/8d4e743122f3ac47bb8a5b393edd5a00edbe462a147c3055ed44ccd2b401c86c.png)
+[Contexto 3](../../assets/originals/99f27fea9c5c7603b50f0f3d93da6b4f2396ac2358d979bda25c4203248700c3.png)
+[Contexto 4](../../assets/originals/ff00cc961cfd8566a2590cd4f19f8b1f6064e7f3fad4a80602e1adaf810cbb41.png)
+[Contexto 5](../../assets/originals/0e25764d2f1423ef4670dd9579550f6719d9f3185cf3617ff26a40c1e3b40022.png)
+[Contexto 6](../../assets/originals/6f7f72dbe5a7ed59c95478c90639e73f6fb5d76ced06432a34f54233f61c75df.png)
+[Contexto 7](../../assets/originals/e61a28277dc5cc8abfda33bb835cc9c8c5011c7352b9d72530f8d50e6346add3.png)
+[Contexto 8](../../assets/originals/8b5f1eefa1c59b24f0cbec5b609ce6d67faeab6116bb3ff56a4857d5566577a0.png)
+
