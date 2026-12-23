@@ -12465,3 +12465,199 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b1d16ac04aac0af0e99243200c75d8ad143feb8b56e14aaa306f05575c52cf4f.png)
 [Contexto 8](../../assets/originals/b7980bf8fb109a408b033f66b6e09aabcff6286953b9a020e6fd1ca20ad0e65b.png)
 
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/a54aa2428a24b4a0af5458b037802cf33dcd038bd3988ed7fa0b6877b7d41b3d.png)
+
+```text
+Fénix Infinity, [2026.12.22 13:18]
+[ Foto ]
+
+Drigo, [2026.12.22 13:18]
+nao da nem pra pegar o codigo e muita gente que nao sabe le e fica mandando mensagem
+
+tinoco, [2026.12.22 13:18]
+[ Foto ]
+
+Jadhy, [2026.12.22 13:18]
+0.06
+
+Fénix Infinity, [2026.12.22 13:18]
+Obrigada tive 0,32
+
+Drigo, [2026.12.22 13:18]
+ok
+
+Marcelino, [2026.12.22 13:18]
+0.97 obrigado
+
+Drigo, [2026.12.22 13:18]
+ok
+
+TIMI, [2026.12.22 13:18]
+Número da sorte de hoje:  938474
+
+Número da sorte especial de hoje: xx.74=10 USDT
+
+Gui, [2026.12.22 13:18]
+[ Foto ]
+
+Drigo, [2026.12.22 13:18]
+ok
+
+Iolanda V., [2026.12.22 13:18]
+obrigado ☺️
+
+Bruno, [2026.12.22 13:18]
+[ Foto ]
+
+Drigo, [2026.12.22 13:18]
+ok
+
+Ana pimpão, [2026.12.22 13:18]
+0.32
+
+jonhyzao, [2026.12.22 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7980bf8fb109a408b033f66b6e09aabcff6286953b9a020e6fd1ca20ad0e65b.png)
+[Contexto 2](../../assets/originals/6f4e681fd2621b725d329314ac012396e0420a1fbe59504dfeb385bb4d5386a1.png)
+[Contexto 3](../../assets/originals/bf97c43ca685118411061cc851bb956471d0810e29c0fc66afaf228ec6944ffa.png)
+[Contexto 4](../../assets/originals/268681d5aff7a71c6671c758072f5544b61885bb899c011bad3778771cdc731a.png)
+[Contexto 5](../../assets/originals/b1efb9336421aaaaa43d64965b6fe56732b8805c342df141d4d26c9aa3353e3c.png)
+[Contexto 6](../../assets/originals/182bb8e09a71b37620e0b78bd30a08bbaa44c100c71585ad12f38cac282df784.png)
+[Contexto 7](../../assets/originals/7771e426c20a7c691ab44c7dedd99ab5be82287fe6c8e50d9c03829ff49b70b9.png)
+[Contexto 8](../../assets/originals/a54aa2428a24b4a0af5458b037802cf33dcd038bd3988ed7fa0b6877b7d41b3d.png)
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/c389d64395680d975b23b36a434ca12e0451b36b3531cb173167d1d5b98a5bf1.png)
+
+```text
+Sandra Rodrigues, [2026.12.22 13:17]
+[ Foto ]
+
+Sandra Rodrigues, [2026.12.22 13:17]
+Obrigada
+
+Alicia, [2026.12.22 13:17]
+Obrigada
+
+Tortosa, [2026.12.22 13:17]
+1.3💚🇪🇸
+
+Silvia, [2026.12.22 13:17]
+[ Foto ]
+
+Eduardo, [2026.12.22 13:17]
+4,1
+
+Araújo, [2026.12.22 13:17]
+valeu 0,67
+
+Ana pimpão, [2026.12.22 13:17]
+1.24
+
+Robenilza, [2026.12.22 13:17]
+Obrigada
+
+Salomé, [2026.12.22 13:17]
+a aplicação da Timi está linda ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️
+
+Fénix Infinity, [2026.12.22 13:18]
+[ Foto ]
+
+Drigo, [2026.12.22 13:18]
+nao da nem pra pegar o codigo e muita gente que nao sabe le e fica mandando mensagem
+
+tinoco, [2026.12.22 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c6cf4579b70e7da1b949f973668ba72f049dcf10ebd10b8d4542bf5cc342c41c.png)
+[Contexto 2](../../assets/originals/315a494fdd4c2de33b796e19121b98ffc64d3a9201219f5a502dbc310cf3fcdb.png)
+[Contexto 3](../../assets/originals/7bb1ea23cffdd65d37920cd105640d005b594fa9b9febc944a6399eaa3b51079.png)
+[Contexto 4](../../assets/originals/a0fa43cd96604d57a19eb628a57d91e0f8c497126144a10ce2413850adc15b7c.png)
+[Contexto 5](../../assets/originals/0313246db5d4cece8bd09c3e1c81dc4a5620a5102a7b1c3abb4a7f54541c4f2e.png)
+[Contexto 6](../../assets/originals/82e232f7a4a16e0e21eee33cd84cb5850131fa804839582fde21414aeb301f92.png)
+[Contexto 7](../../assets/originals/4cbe5bf64d6c8f2e25fb7e6f8ab45d5619cad36ca542308cd6b05b1ed10cbda1.png)
+[Contexto 8](../../assets/originals/c389d64395680d975b23b36a434ca12e0451b36b3531cb173167d1d5b98a5bf1.png)
+
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/449904717f57602cdb7b5254eb583edc1d19df4471eaa8c0ef0c8e868a4c5ce8.png)
+
+```text
+Godinho, [2026.12.22 13:17]
+[ Foto ]
+
+𝓐𝓷𝓭𝓻𝓮𝓪, [2026.12.22 13:17]
+0,18 
+obg
+
+Dennis Adones, [2026.12.22 13:17]
+👏🏾👏🏾
+
+Junior, [2026.12.22 13:17]
+muito obrigado peguei 1.34
+
+Raul, [2026.12.22 13:17]
+Obrigado 0,74
+
+Hernâni, [2026.12.22 13:17]
+[ Foto ]
+
+Tortosa, [2026.12.22 13:17]
+obrigada
+
+iza, [2026.12.22 13:17]
+0.6
+
+Luziene Araújo, [2026.12.22 13:17]
+[ Foto ]
+
+Dália Da Silva, [2026.12.22 13:17]
+0,96 obrigada
+
+João Morrão, [2026.12.22 13:17]
+obrigado 🫂
+
+Deb, [2026.12.22 13:17]
+0.94 obrigada 🙏
+está lindo o tema de natal no site TIMI
+
+Laura, [2026.12.22 13:17]
+1,03
+
+Francisco, [2026.12.22 13:17]
+obrigado 0,35
+
+Sandra Rodrigues, [2026.12.22 13:17]
+[ Foto ]
+
+Sandra Rodrigues, [2026.12.22 13:17]
+Obrigada
+
+Alicia, [2026.12.22 13:17]
+Obrigada
+
+Tortosa, [2026.12.22 13:17]
+1.3💚🇪🇸
+
+Silvia, [2026.12.22 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8db227f0493ed8cce7a7f6eb78dcd56b1b23da388e676468644ca1e94e2b8dc8.png)
+[Contexto 2](../../assets/originals/fdbd007d12c339eb4cfa41b67402dc57c8a6f71cc05d8f46862c3a034e4409ad.png)
+[Contexto 3](../../assets/originals/f2f095f61934847d2b74fd214d512e465d25911e935ac0470fb85200053b43da.png)
+[Contexto 4](../../assets/originals/8f4fcd3e42ceb43680a7f1b2f9cc54de30220ee9eb8e16949c904d89cd5e28c2.png)
+[Contexto 5](../../assets/originals/91776e3f736762338a5ca548ab48e786b3341dddb14e2fb112ac8d1735548066.png)
+[Contexto 6](../../assets/originals/d03b4b120666f05e999bf3ea08285bbf11dbffb39b9ce3fee9f0934e4e40e56a.png)
+[Contexto 7](../../assets/originals/28286f138b7ca5d4d08b39158e09647a3d2b8c1982530c67b5e9436fd1eee943.png)
+[Contexto 8](../../assets/originals/449904717f57602cdb7b5254eb583edc1d19df4471eaa8c0ef0c8e868a4c5ce8.png)
+
