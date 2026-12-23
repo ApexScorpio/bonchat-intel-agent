@@ -8557,3 +8557,294 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d35114cff31980d6130cf479ee95cf1b3794481b73bb7ddb0b54e4cd44957ea8.png)
 [Contexto 8](../../assets/originals/8bdef606b542f7ece43cc5dd40e4367a8055e39516428321545d1f25c0935f35.png)
 
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/54500cab4110d90c36bf08fe84980d570e6cce963d726d7407992b2fbb410f5e.png)
+
+```text
+TIMI, [2026.12.22 16:07]
+[ Foto ]
+
+TIMI, [2026.12.22 16:07]
+[ Foto ]
+
+TIMI, [2026.12.22 16:07]
+Talvez o valor de um presente de Natal não seja elevado, mas o cuidado, o calor e a amizade que transmite não podem ser medidos em dinheiro.
+
+TIMI, [2026.12.22 16:07]
+[ Foto ]
+
+TIMI, [2026.12.22 16:08]
+[ Foto ]
+
+TIMI, [2026.12.22 16:08]
+Imaginem: quando o vosso amigo receber este presente de Natal inesperado e souber que é uma mensagem de Boas Festas vinda de vocês e da TIMI, como se sentirá?
+
+Dias, [2026.12.22 16:08]
+contente
+
+Edgar, [2026.12.22 16:08]
+feliz
+
+fernando, [2026.12.22 16:08]
+Feliz
+
+Nobre, [2026.12.22 16:08]
+Intrigado 😂
+
+Joana, [2026.12.22 16:08]
+Feliz
+
+Araújo, [2026.12.22 16:08]
+☺️
+
+Nicoly, [2026.12.22 16:08]
+feliz
+
+Ana pimpão, [2026.12.22 16:08]
+feliz
+
+Sandra de Sá Pereira, [2026.12.22 16:08]
+Muito bem
+
+Tavares, [2026.12.22 16:08]
+feliz e agradecido
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4006e8b83db46b83a14f5385b78f334bbbf85796dfb73f5507285c4cf2a8b69.png)
+[Contexto 2](../../assets/originals/240e84075a4dcf235a4d51dbbfcacedb3e0c2a4b8eb4e2a5bce91b22d4023634.png)
+[Contexto 3](../../assets/originals/d2f3c41e5af8b16f76144db017d5c048e81797c57b4024c369bd939beb8c9a77.png)
+[Contexto 4](../../assets/originals/ea389d281c60aa5352b57d306ba388d3bc1433431069d5c6909c1a92fefc5a19.png)
+[Contexto 5](../../assets/originals/a58535a4b7be339b658fdac5890e0704dcec7786777b677510d25416c87a0171.png)
+[Contexto 6](../../assets/originals/a14da6b7bcecce224760e8828640dbbeab226561b17efe6acaacf26fc568ff67.png)
+[Contexto 7](../../assets/originals/8531214c1b7bee95c3306e71596650674dff559a1d5a6a0dcd7c591d89055ef9.png)
+[Contexto 8](../../assets/originals/54500cab4110d90c36bf08fe84980d570e6cce963d726d7407992b2fbb410f5e.png)
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/73150190527e6ac215d36217f41f7a50baba0672a0c8fde9e8f2e6d87ac3c86c.png)
+
+```text
+Fernanda, [2026.12.22 16:06]
+não
+
+Azorianguy, [2026.12.22 16:06]
+chocolate
+
+Maria Helena, [2026.12.22 16:06]
+sim
+
+Mel07, [2026.12.22 16:06]
+aqu no brasil eles dão
+
+Fénix Infinity, [2026.12.22 16:06]
+Sim gostava muito
+
+Francisco, [2026.12.22 16:06]
+sim
+
+jorgefig, [2026.12.22 16:06]
+sim
+
+Larisa, [2026.12.22 16:06]
+sim
+
+Selma Paz, [2026.12.22 16:06]
+Não tenho amigos próximos e a família está longe… como proceder??🤷🏻‍♀️
+
+TIMI, [2026.12.22 16:06]
+Hoje, gostaria de partilhar convosco uma boa notícia reconfortante da TIMI!
+
+TIMI, [2026.12.22 16:06]
+Agora, cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e contactar o seu gestor para solicitar o custo dos presentes de Natal.
+
+TIMI, [2026.12.22 16:06]
+Depois de obter a aprovação do gestor, pode comprar os presentes de Natal correspondentes, e os custos serão suportados pelo gestor de acordo com o plano aprovado.
+
+TIMI, [2026.12.22 16:06]
+Um exemplo simples:
+
+TIMI, [2026.12.22 16:06]
+Se tiveres 10 amigos por perto e quiseres preparar para cada um deles um presente de chocolate, doces ou uma caixa de presente de Natal, podes fazer antecipadamente a contagem das pessoas e o orçamento dos presentes, comunicar o teu plano ao gestor e, depois de obteres aprovação, efetuar a compra.
+
+TIMI, [2026.12.22 16:07]
+Assim, podes enviar aos amigos votos sinceros de Boas Festas e, ao mesmo tempo, reduzir as tuas próprias despesas natalícias.
+
+TIMI, [2026.12.22 16:07]
+A TIMI não só tem dado sempre atenção ao crescimento e ao desenvolvimento dos parceiros, como também valoriza os laços familiares, a amizade e a vida de cada parceiro.
+
+TIMI, [2026.12.22 16:07]
+[ Foto ]
+
+TIMI, [2026.12.22 16:07]
+[ Foto ]
+
+TIMI, [2026.12.22 16:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/54500cab4110d90c36bf08fe84980d570e6cce963d726d7407992b2fbb410f5e.png)
+[Contexto 2](../../assets/originals/ae76437e0c40ba8572b839d74c60417b3e51d876b5307ce020e6430778857bae.png)
+[Contexto 3](../../assets/originals/089b563f34b0146a947406aeb139251bcfdd2bafe39657abbfa53b581f5166cf.png)
+[Contexto 4](../../assets/originals/bc9e2e02cb7ca36b5cbb26cb5b8955247de436152fa5b0b13fe80c7fc3f17809.png)
+[Contexto 5](../../assets/originals/ba21b40d0bd3374cb526522fba142e0ed59f151cd94c8882ffb1608b6b024553.png)
+[Contexto 6](../../assets/originals/67c3fa544150c2548e06cb4fc010c533d33748c027c3997525df50f04a57ddeb.png)
+[Contexto 7](../../assets/originals/9ca088094853f7a836f3343fb7d2affc571c426c7707e78ff2686021cca73d21.png)
+[Contexto 8](../../assets/originals/73150190527e6ac215d36217f41f7a50baba0672a0c8fde9e8f2e6d87ac3c86c.png)
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/3acd3b37fb140250f5662ebd6d73869f5a70942fc5551c9cea9c00eb8e1cf55e.png)
+
+```text
+Isabel, [2026.12.22 16:05]
+sim
+
+Tortosa, [2026.12.22 16:05]
+por supuesto
+
+Mily, [2026.12.22 16:05]
+Certo
+
+Lucília, [2026.12.22 16:05]
+👍
+
+Rogério, [2026.12.22 16:05]
+sim
+
+Simoes1974, [2026.12.22 16:05]
+Claro que sim
+
+fernando, [2026.12.22 16:05]
+Sim
+
+Ivoneide, [2026.12.22 16:05]
+com certeza
+
+Nicoly, [2026.12.22 16:05]
+claro
+
+Leonardo, [2026.12.22 16:05]
+claro
+
+Ion Ursu, [2026.12.22 16:05]
+sertu
+
+Tiago, [2026.12.22 16:05]
+sim
+
+Gilberto, [2026.12.22 16:05]
+Sim
+
+nunes, [2026.12.22 16:05]
+Sim
+
+Rafaela Gonçalves, [2026.12.22 16:05]
+sim gostava muito
+
+Eliana, [2026.12.22 16:05]
+sim
+
+Fabiano, [2026.12.22 16:05]
+sim
+
+timiser, [2026.12.22 16:05]
+sim
+
+Iolanda V., [2026.12.22 16:05]
+sim
+
+Carlos, [2026.12.22 16:05]
+claro
+
+frances, [2026.12.22 16:05]
+siempre
+
+Manuel 👑, [2026.12.22 16:05]
+sim
+
+Diane, [2026.12.22 16:05]
+Sim
+
+Filipa, [2026.12.22 16:05]
+sim
+
+Yuri Dallas, [2026.12.22 16:05]
+claro que sim
+
+Bel Picoli, [2026.12.22 16:05]
+sim
+
+juh, [2026.12.22 16:05]
+claro que sim
+
+figueira, [2026.12.22 16:05]
+claro que sim
+
+maria Lourenço, [2026.12.22 16:05]
+claro
+
+Erick, [2026.12.22 16:05]
+Sempre
+
+Maria, [2026.12.22 16:05]
+sim
+
+simone, [2026.12.22 16:05]
+sim
+
+Joao Ursu, [2026.12.22 16:06]
+ok
+
+Jamily Nascimento, [2026.12.22 16:06]
+sim
+
+Laura, [2026.12.22 16:06]
+sim
+
+Fernanda, [2026.12.22 16:06]
+não
+
+Azorianguy, [2026.12.22 16:06]
+chocolate
+
+Maria Helena, [2026.12.22 16:06]
+sim
+
+Mel07, [2026.12.22 16:06]
+aqu no brasil eles dão
+
+Fénix Infinity, [2026.12.22 16:06]
+Sim gostava muito
+
+Francisco, [2026.12.22 16:06]
+sim
+
+jorgefig, [2026.12.22 16:06]
+sim
+
+Larisa, [2026.12.22 16:06]
+sim
+
+Selma Paz, [2026.12.22 16:06]
+Não tenho amigos próximos e a família está longe… como proceder??🤷🏻‍♀️
+
+TIMI, [2026.12.22 16:06]
+Hoje, gostaria de partilhar convosco uma boa notícia reconfortante da TIMI!
+
+TIMI, [2026.12.22 16:06]
+Agora, cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e contactar o seu gestor para solicitar o custo dos presentes de Natal.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/73150190527e6ac215d36217f41f7a50baba0672a0c8fde9e8f2e6d87ac3c86c.png)
+[Contexto 2](../../assets/originals/476f1a16a866b73484b51f3483e9d3f623858ec79f3361d5bd0da10534bb8505.png)
+[Contexto 3](../../assets/originals/71132f7a60ea6b4df9c2f3b9752e74764710b7416988b14b12ac4eb848612548.png)
+[Contexto 4](../../assets/originals/287f6b572dcf8cdcbfc6425223ccd6ce5b421ed50b83339d96951d63524ae2d3.png)
+[Contexto 5](../../assets/originals/baf42587fdc6f7342acfa1ebb1123efd01d536a3fdd2941f10f7754a122b0422.png)
+[Contexto 6](../../assets/originals/3f1b7b0075c798ddbed7e339636ced9d580703ad14970f8ff04817a52dd1e5e2.png)
+[Contexto 7](../../assets/originals/fbfcc4e7f89fb0372be49e6d68f7b9f111b5f55e96dcec8bba4958ea34511618.png)
+[Contexto 8](../../assets/originals/3acd3b37fb140250f5662ebd6d73869f5a70942fc5551c9cea9c00eb8e1cf55e.png)
+
