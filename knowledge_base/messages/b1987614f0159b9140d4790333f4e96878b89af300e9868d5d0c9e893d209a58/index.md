@@ -18741,3 +18741,232 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/506ca27b21441ac82ae1d357e9b8aed67b39e395e5b8046daaef143715fe3cbd.png)
 [Contexto 8](../../assets/originals/bc886620f2dff11d6ac7cba922d01f74db0ac843d7f2c1e2a033b5668b5a135a.png)
 
+## Bloco 323
+
+[Imagem de contexto](../../assets/originals/915334574c4f778fbb2a83b43016751fa6bc07956160bf43b747a88432f0f97e.png)
+
+```text
+Nicolas Tavares, [2026.12.22 11:24]
+Bom dia a todos, minha aba RIDE da TIMI não esta funcionando também, como alguns constam no grupo
+
+edu, [2026.12.22 11:25]
+[ Foto ]
+
+edu, [2026.12.22 11:25]
+Então
+
+Nicolas Tavares, [2026.12.22 11:25]
+Site esta com problema também no meu
+
+Teixeira, [2026.12.22 11:25]
+O meu aparece igual
+
+Ildefonso, [2026.12.22 11:25]
+bom dia
+
+Mário Santos, [2026.12.22 11:25]
+Bom dia
+
+soares, [2026.12.22 11:25]
+[ Foto ]
+
+Maria De Lurdes, [2026.12.22 11:25]
+Bom dia
+
+Luh Ramirez, [2026.12.22 11:25]
+[ Foto ]
+
+Amiar, [2026.12.22 11:26]
+Parabéns pela iniciativa de apoio à comunidade em Goiás.
+
+jessica, [2026.12.22 11:26]
+Bom diaaa
+
+jessica, [2026.12.22 11:26]
+Ficou lindo o app
+
+Luh Ramirez, [2026.12.22 11:26]
+Bom dia! Não estou conseguindo colocar o código já que fica assim
+
+taci, [2026.12.22 11:26]
+O meu também não está a dar
+
+noelia, [2026.12.22 11:26]
+bom dia, está muito natalício
+
+Patricia Madeira, [2026.12.22 11:26]
+Bom dia a todos eu introduzi o código com sucesso 🙏
+
+Anderson Felipe, [2026.12.22 11:26]
+O meu tbm está com esse problema
+
+soares, [2026.12.22 11:26]
+Olá, bom dia , passo para perguntar se alguém sabe o motivo que o aplicativo não deixa colocar o código para desbloquear o equipamento?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc886620f2dff11d6ac7cba922d01f74db0ac843d7f2c1e2a033b5668b5a135a.png)
+[Contexto 2](../../assets/originals/d3a6d3e5dc686016dd9d0dcb510b0067e14bcaba35c3946c60cfc393f6bd8a15.png)
+[Contexto 3](../../assets/originals/776c99f239aa31991840a98800b22f0f4fb598ee5023f52d374a619b406a218c.png)
+[Contexto 4](../../assets/originals/4a76b9878c5f06e6c8ed6b320d96b7c8e0fb57bb679bc2c2719d0f91d6241b54.png)
+[Contexto 5](../../assets/originals/d397a0a2d817eb0266c1341ba36487c6ac847159ff7fc15baf1bf43e93899a87.png)
+[Contexto 6](../../assets/originals/3de1fb4f48ae18340e95df04e1c122b9e552f3ccd50485f5521ac02f77add0a0.png)
+[Contexto 7](../../assets/originals/e65fe014c30b80f13242d97bcbe240e4ce5e15e245901b9213944afaa78e9921.png)
+[Contexto 8](../../assets/originals/9b9924dbabe8357b3c536e524afd270b189cb1b6648930da539bdce88575ba9b.png)
+[Contexto 9](../../assets/originals/915334574c4f778fbb2a83b43016751fa6bc07956160bf43b747a88432f0f97e.png)
+
+## Bloco 324
+
+[Imagem de contexto](../../assets/originals/978e784596be0cc93c86a7c4530490c65c038a263c64db29bc1e442dcb7a9c66.png)
+
+```text
+TIMI, [2026.12.22 11:14]
+[ Foto ]
+
+Sergio Almeida, [2026.12.22 11:22]
+845767
+
+Jesuine, [2026.12.22 11:23]
+O código da manhã já foi divulgado não deixem passar
+
+gabi, [2026.12.22 11:23]
+Bom dia
+
+Ana pimpão, [2026.12.22 11:23]
+Bom dia
+
+Selma Paz, [2026.12.22 11:23]
+Se o aplicativo estivesse a funcionar neh???🤦‍♀️
+
+fofa, [2026.12.22 11:23]
+Bom dia
+
+fofa, [2026.12.22 11:23]
+Aplicativo n funciona
+
+Victor De Avila, [2026.12.22 11:23]
+Não funcionaaaaaa
+
+Victor De Avila, [2026.12.22 11:23]
+Não consigo ligar
+
+Victor De Avila, [2026.12.22 11:24]
+Nem pelo aplicativo nem pelo site
+
+roxana montes, [2026.12.22 11:24]
+Bom dia o aplicativo não dá
+
+Victor De Avila, [2026.12.22 11:24]
+HELP
+
+wesley, [2026.12.22 11:24]
+Bom  dia
+
+cremilda, [2026.12.22 11:24]
+Bom dia. O meu também não está funcionando
+
+Lucas Santos, [2026.12.22 11:24]
+App está em atualização!
+
+Ana Silva, [2026.12.22 11:24]
+consegui pelo site
+
+Teixeira, [2026.12.22 11:24]
+Igual
+
+Teixeira, [2026.12.22 11:24]
+O meu não está a dar
+
+Aua, [2026.12.22 11:24]
+bom dia a todos
+
+marcia, [2026.12.22 11:24]
+o meu rodou
+
+dju, [2026.12.22 11:24]
+O meu também
+
+Nicolas Tavares, [2026.12.22 11:24]
+Bom dia a todos, minha aba RIDE da TIMI não esta funcionando também, como alguns constam no grupo
+
+edu, [2026.12.22 11:25]
+[ Foto ]
+
+edu, [2026.12.22 11:25]
+Então
+
+Nicolas Tavares, [2026.12.22 11:25]
+Site esta com problema também no meu
+
+Teixeira, [2026.12.22 11:25]
+O meu aparece igual
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/915334574c4f778fbb2a83b43016751fa6bc07956160bf43b747a88432f0f97e.png)
+[Contexto 2](../../assets/originals/22f7947291a92c9ae2a08e73df18dccc16b6144db2fc1104890b87af8769f685.png)
+[Contexto 3](../../assets/originals/9dbbe9a47a2e8f806d4d9b2ec69fb87f36dbee4be7fda5e904fb299d8eb9665d.png)
+[Contexto 4](../../assets/originals/7b6d751701bd846dac0ca03e91368eefba9e5a09b050ed4bec8f33467b62e645.png)
+[Contexto 5](../../assets/originals/09c70df962e142bab79ab9f05fba92d065228433d758d87972e086785f2df2f6.png)
+[Contexto 6](../../assets/originals/a45c91d82f25dbbc59622475b2173068ccdbeee7b9aab8de591378db63a85be0.png)
+[Contexto 7](../../assets/originals/0bb1e4aff2c4905978bf1aecfca04006a7ed06e7c7bac934656d05aa4d30c901.png)
+[Contexto 8](../../assets/originals/978e784596be0cc93c86a7c4530490c65c038a263c64db29bc1e442dcb7a9c66.png)
+
+## Bloco 325
+
+[Imagem de contexto](../../assets/originals/779a4e9e6b439250575dac98bc6bcbeeecb46bece270fb456991021b5a9cbbd6.png)
+
+```text
+TIMI--NO.08, [2026.12.22 11:06]
+Direitos e obrigações têm o mesmo peso confiança e responsabilidade caminham lado a lado só assim a cooperação pode ser mais estável e duradoura
+
+TIMI--NO.08, [2026.12.22 11:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.22 11:08]
+Entretanto o TIMI valoriza a proteção dos direitos dos parceiros se tiveres dúvidas sobre continuar a cooperação podes solicitar a saída de acordo com a política da empresa sem precisar de explicar motivos pessoais
+
+TIMI--NO.08, [2026.12.22 11:08]
+A política de proteção de ativos divulgada pela empresa inclui o tratamento de reembolso em 10 minutos e a garantia de perdas de fundos sendo as condições e o processo específicos de aplicação conforme a política oficial
+
+TIMI--NO.08, [2026.12.22 11:09]
+Além disso pedimos a todos que organizem o tempo com antecedência às 20:00 de 23 de dezembro quarta-feira hora de Portugal o diretor-geral Jonathan realizará uma importante reunião online no TIMI-NO.08 e haverá recompensas de USDT da sorte
+
+TIMI--NO.08, [2026.12.22 11:09]
+Pedimos a todos os agentes que informem os membros da equipa atempadamente para garantir que todos fiquem a saber
+
+TIMI--NO.08, [2026.12.22 11:10]
+De acordo com o sistema de gestão da empresa a ausência sem justificação implicará a dedução de 10 a 20 pontos de reputação se não puderes participar por motivos importantes como trabalho ou família explica com antecedência ao gestor
+
+TIMI--NO.08, [2026.12.22 11:11]
+Caros parceiros a atividade tem prazo e as oportunidades precisam de ser conquistadas com iniciativa espero que todos executem com seriedade e ajam ativamente aproveitando as oportunidades de desenvolvimento do mercado e participando pontualmente na reunião
+
+TIMI--NO.08, [2026.12.22 11:11]
+Vamos impulsionar ao máximo o crescimento da equipa e criar juntos um futuro melhor
+
+TIMI--NO.08, [2026.12.22 11:11]
+Feliz Natal e bom trabalho para todos
+
+TIMI--NO.08, [2026.12.22 11:11]
+[ Foto ]
+
+TIMI, [2026.12.22 11:14]
+[ Foto ]
+
+Sergio Almeida, [2026.12.22 11:22]
+845767
+
+Jesuine, [2026.12.22 11:23]
+O código da manhã já foi divulgado não deixem passar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/978e784596be0cc93c86a7c4530490c65c038a263c64db29bc1e442dcb7a9c66.png)
+[Contexto 2](../../assets/originals/e50f8cb8fcdde2ea40c39401f8d744ebe2730516a430cd8dfa169ddf77562760.png)
+[Contexto 3](../../assets/originals/a272b21a7f5a2dc6b90909c4f63094e39da48502bedd5c48a5aff50abbf5935f.png)
+[Contexto 4](../../assets/originals/ba62694b34532fc095d00b2fc9eaae0c0fa9b9a529864bdc2cd0da836f9aa815.png)
+[Contexto 5](../../assets/originals/3eb46c0572c6871f6e2b98c6e6dbb0d7310977e695b5a7f0c1ab5401dfbd0631.png)
+[Contexto 6](../../assets/originals/c488f6042b6b833948331c7ef97b67d967d5499aa173e2df8b8b167c51890e43.png)
+[Contexto 7](../../assets/originals/8403aeb9263db98f6f381235695907d22240e9f38410c2034474081450919b56.png)
+[Contexto 8](../../assets/originals/779a4e9e6b439250575dac98bc6bcbeeecb46bece270fb456991021b5a9cbbd6.png)
+
