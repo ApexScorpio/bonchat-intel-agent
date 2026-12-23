@@ -6393,3 +6393,189 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fffc74c5ceef06cc22d74d910190e7fd3ef7a15d35bc5062c20bc1ccc6f52376.png)
 [Contexto 8](../../assets/originals/45a090106ce09a49d8505aae76b1c10dce5e15cf7fb7f7f3e32f2a4ef79f2f8d.png)
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/40d2bb92e92cf06b8d66dab3a81974dc67f75c0c65449f12f8d9c3aad29d7d0e.png)
+
+```text
+ana martins, [2026.12.22 19:49]
+A empresa oferece a plataforma e a equipa precisa de ser construída em conjunto espero que cada agente cumpra seriamente as suas funções lidere bem a sua equipa e ajude os membros a crescer a força da equipa vem da participação de cada um só com apoio mútuo e esforço conjunto é que se pode ir mais longe
+
+ana martins, [2026.12.22 19:49]
+[ Foto ]
+
+ana martins, [2026.12.22 19:49]
+Tanto no desenvolvimento do mercado como na construção da equipa ou na cooperação a longo prazo a confiança mútua é sempre a base da cooperação se surgirem problemas durante a cooperação ou tiveres dúvidas sobre continuar a cooperar podes solicitar a saída de acordo com a política da empresa sem precisar de explicar motivos pessoais
+
+ana martins, [2026.12.22 19:49]
+A política de proteção de ativos divulgada pela empresa inclui o tratamento de reembolso em 10 minutos e a garantia de perdas de fundos sendo as condições e o processo específicos de aplicação conforme a política oficial o TIMI respeita a escolha de cada parceiro e valoriza também os direitos legítimos de todos
+
+ana martins, [2026.12.22 19:49]
+Caros parceiros o Natal não é só uma época de partilhar bênçãos mas também uma boa oportunidade para fortalecer laços e transmitir calor espero que todos participem ativamente na atividade de presentes contabilizem atempadamente o número de pessoas e de unidades e contactem o vosso gestor para fazer os preparativos
+
+ana martins, [2026.12.22 19:49]
+Que os presentes de Natal transmitam calor e que a ação da equipa crie valor feliz Natal para todos e espero que cada parceiro colha crescimento e progresso no TIMI
+
+ana martins, [2026.12.22 19:49]
+[ Foto ]
+
+ana martins, [2026.12.22 19:49]
+Hoje à noite, às 19h30, teremos uma transmissão em direto especial, com uma entrevista exclusiva a João Cruz — o proprietário da primeira loja 4S da TIMI!
+
+Esta é uma oportunidade de conhecer de perto a experiência de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+📌 Horário da transmissão em direto: 22 de dezembro de 2026 (terça-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+ana martins, [2026.12.22 19:49]
+[ Foto ]
+
+ana martins, [2026.12.22 19:49]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45a090106ce09a49d8505aae76b1c10dce5e15cf7fb7f7f3e32f2a4ef79f2f8d.png)
+[Contexto 2](../../assets/originals/71c35f8a1d2d08875f881665831eb9a2e312a786e01b6b3bd2cad6bb9bdaa541.png)
+[Contexto 3](../../assets/originals/2463c9bb39c2d38a3c9b9dc7b2d32896f3f51e2589add407a9df9f75070ea5fc.png)
+[Contexto 4](../../assets/originals/12465822c72d0647df8769a42ed9be9df6f08e02e9d60cc3beb8bd98b10f7fc0.png)
+[Contexto 5](../../assets/originals/468a1bfa723f6bbba385c61103e8fd808425b8d8f49f1fb2d187dd74f59c9469.png)
+[Contexto 6](../../assets/originals/1ccec2a8fe73be4f593ed298cbd90278f62567c63ca59fdb2791d3dd9e3f3eb5.png)
+[Contexto 7](../../assets/originals/19f4a95f4bbb867388893734cbc4b7986d1a289c15e91c8a054dad311874d579.png)
+[Contexto 8](../../assets/originals/40d2bb92e92cf06b8d66dab3a81974dc67f75c0c65449f12f8d9c3aad29d7d0e.png)
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/dcbbbeb633e01852aaf963bc0dbc538ac8d1cea84505aa9a69ba340eb407355e.png)
+
+```text
+ana martins, [2026.12.22 19:49]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:49]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:49]
+Também há muitos parceiros que através do seu próprio esforço conseguiram tornar-se elite e agentes do TIMI o crescimento destes parceiros exemplares é um exemplo que todos devem seguir e alcançar
+
+ana martins, [2026.12.22 19:49]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:49]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:49]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:49]
+O TIMI oferece a todos uma plataforma e oportunidades de desenvolvimento mas para alcançar os teus objetivos depende em última análise da ação concreta ter 5 membros da equipa a usar dispositivos T3 permite candidatar-te a elite de nível S e receber uma recompensa de 300 dólares
+
+ana martins, [2026.12.22 19:49]
+Ter 5 membros da equipa a usar dispositivos T4 ou de nível superior permite candidatar-te a elite de nível SS e receber uma recompensa de 1000 dólares ajudar membros da equipa a promover-se a elite de nível S ou SS também dá direito a recompensas de 200 dólares ou 500 dólares respetivamente conforme as regras oficiais da empresa
+
+ana martins, [2026.12.22 19:49]
+[ Foto ]
+
+ana martins, [2026.12.22 19:49]
+A empresa oferece a plataforma e a equipa precisa de ser construída em conjunto espero que cada agente cumpra seriamente as suas funções lidere bem a sua equipa e ajude os membros a crescer a força da equipa vem da participação de cada um só com apoio mútuo e esforço conjunto é que se pode ir mais longe
+
+ana martins, [2026.12.22 19:49]
+[ Foto ]
+
+ana martins, [2026.12.22 19:49]
+Tanto no desenvolvimento do mercado como na construção da equipa ou na cooperação a longo prazo a confiança mútua é sempre a base da cooperação se surgirem problemas durante a cooperação ou tiveres dúvidas sobre continuar a cooperar podes solicitar a saída de acordo com a política da empresa sem precisar de explicar motivos pessoais
+
+ana martins, [2026.12.22 19:49]
+A política de proteção de ativos divulgada pela empresa inclui o tratamento de reembolso em 10 minutos e a garantia de perdas de fundos sendo as condições e o processo específicos de aplicação conforme a política oficial o TIMI respeita a escolha de cada parceiro e valoriza também os direitos legítimos de todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/40d2bb92e92cf06b8d66dab3a81974dc67f75c0c65449f12f8d9c3aad29d7d0e.png)
+[Contexto 2](../../assets/originals/c7c957269e86ba7af882ab3b171914d420fc37c197fee8b2c833b079de194317.png)
+[Contexto 3](../../assets/originals/d48dc9a3a837b7007c6bb8454a6597d8f311839347c34fd1d4c959686f8e6d87.png)
+[Contexto 4](../../assets/originals/59000aa1b21796bf89bb90ed58ffc663918fb2ea9dca3e9d1dd4b2ce029f4a80.png)
+[Contexto 5](../../assets/originals/108ce2b1708dd8f1bd440a69b2b8a25d5671b477f85d2a2bb06aed81a1d49717.png)
+[Contexto 6](../../assets/originals/d5ccd11ca7519998eb2c3841275dcbff7fbbd998dc09efc51eda3141238b5d14.png)
+[Contexto 7](../../assets/originals/842850b564de7b8b4c6d4ca567daa8cb8c53b355512a7d33f99e2a2bd2d3813e.png)
+[Contexto 8](../../assets/originals/dcbbbeb633e01852aaf963bc0dbc538ac8d1cea84505aa9a69ba340eb407355e.png)
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/cf631cd28b14dc0da670964d69c469114d74fad206f636968669e8192ab107fb.png)
+
+```text
+ana martins, [2026.12.22 19:49]
+No ano passado o TIMI preparou e ofereceu presentes de Natal a muitos parceiros fazendo com que todos sentissem o cuidado e as bênçãos da empresa
+
+ana martins, [2026.12.22 19:49]
+[ Foto ]
+
+ana martins, [2026.12.22 19:49]
+[ Foto ]
+
+ana martins, [2026.12.22 19:49]
+Este ano vamos também continuar este calor e esperamos que mais pessoas participem e que mais famílias e amigos sintam as bênçãos de Natal do TIMI
+
+ana martins, [2026.12.22 19:49]
+Não só podes oferecer o presente à tua família aos teus vizinhos mas também aos colegas e amigos para que mais pessoas à tua volta conheçam o TIMI e partilhem a alegria da época
+
+ana martins, [2026.12.22 19:49]
+Pedimos a todos os parceiros que contabilizem ativamente a quantidade de presentes de que precisam incluindo as unidades necessárias para si próprios familiares colegas e amigos
+
+ana martins, [2026.12.22 19:49]
+Depois de concluíres a contagem contacta atempadamente o teu gestor e informa o número concreto de pessoas e de presentes para que se possa fazer uma organização uniforme
+
+ana martins, [2026.12.22 19:49]
+Pedimos a todos os agentes que transmitam obrigatoriamente a mensagem a cada membro da equipa garantindo que a notificação chega a todos e que a contagem é precisa sem esquecimentos
+
+ana martins, [2026.12.22 19:49]
+Queremos que as bênçãos de Natal do TIMI cheguem à vida de mais pessoas e que este calor se espalhe por todas as ruas de Portugal
+
+ana martins, [2026.12.22 19:49]
+Entretanto depois da última reunião do diretor-geral Jonathan cada vez mais parceiros começaram a agir ativamente esforçando-se por atingir a meta de rendimento de 2500 euros por mês
+
+ana martins, [2026.12.22 19:49]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:49]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:49]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:49]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:49]
+Também há muitos parceiros que através do seu próprio esforço conseguiram tornar-se elite e agentes do TIMI o crescimento destes parceiros exemplares é um exemplo que todos devem seguir e alcançar
+
+ana martins, [2026.12.22 19:49]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:49]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dcbbbeb633e01852aaf963bc0dbc538ac8d1cea84505aa9a69ba340eb407355e.png)
+[Contexto 2](../../assets/originals/639e445418d6b9a77361d539871f61bc0abba4b28e553252304636139464d348.png)
+[Contexto 3](../../assets/originals/0a382817335fdf2dc58900c6e68db1149f53c96d86b6cca4ff76ad8adbac01f6.png)
+[Contexto 4](../../assets/originals/018d0b0d02b01d2638bd368a68f5521cb272ac8b76470dd285fdc45d49e4aef3.png)
+[Contexto 5](../../assets/originals/8193e0cc73514695fcfdefd99a64866da738615ebb24403c1bac23ec6d5649a3.png)
+[Contexto 6](../../assets/originals/a5cfece329e4b208758d0ffbf400808ebedb9e51bb7b9a16a4b20d4f3a9ae836.png)
+[Contexto 7](../../assets/originals/61cdc87299e0d01e831997b7e035d9d04bb1669b1404dfcdd7fd31d555018587.png)
+[Contexto 8](../../assets/originals/cf631cd28b14dc0da670964d69c469114d74fad206f636968669e8192ab107fb.png)
+
