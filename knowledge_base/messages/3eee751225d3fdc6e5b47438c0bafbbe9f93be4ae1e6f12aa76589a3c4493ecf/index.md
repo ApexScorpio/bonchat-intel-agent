@@ -303,3 +303,156 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/06439fb22b24b75a4c9e6d32a6ab062fd26a796718d4262e96669e0db6574c51.png)
 [Contexto 8](../../assets/originals/ff3e0decc7241724ae39f769a245f38cf2109d272c132d39f322eb2e805b8c7e.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/debe45d3ec466ec3d563d46b12a527787dba8928bfb06aa4720c757e77f72a58.png)
+
+```text
+Odália, [2026.12.22 21:38]
+As Minh prendas falta só organizar
+
+Tatss, [2026.12.22 21:39]
+Obrigada
+
+Armando, [2026.12.22 21:40]
+Ok
+Obrigado pela atenção
+
+Andrea Bispo, [2026.12.22 21:41]
+Posso ajudar?
+
+Lenia, [2026.12.22 21:42]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:43]
+🤣🤣
+
+bruno silva, [2026.12.22 21:43]
+Boa noite
+
+Denis Cabral, [2026.12.22 21:43]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:45]
+Bem vinda!👏👏👏💪
+
+Brito, [2026.12.22 21:46]
+Alguém me pode explicar como se faz o registo das prendas que comprarmos?
+
+Anastásia 💕, [2026.12.22 21:47]
+obrigada theodore
+
+Anastásia 💕, [2026.12.22 21:47]
+pela recompensa
+
+Arlete, [2026.12.22 21:48]
+089
+
+Anastásia 💕, [2026.12.22 21:48]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:49]
+Entendi  que precisas da foto da factura  da prenda, e número de prendas que vão receber as prendas.
+
+Jane Marques, [2026.12.22 21:49]
+Boa noite 
+Podem me passar o cod da noite por gentileza?
+Da bicicleta
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff3e0decc7241724ae39f769a245f38cf2109d272c132d39f322eb2e805b8c7e.png)
+[Contexto 2](../../assets/originals/b3b749dd94e001e33623b48d5982c474ce9ff89dfc9bb9718f3145d9ffd8b4ab.png)
+[Contexto 3](../../assets/originals/91342408607a5ea38541721c96ef42ac7d1eb7dab3898af7bc503d164d65592e.png)
+[Contexto 4](../../assets/originals/f5a7520bfc197702c876b034d4d5603077aaf2bdb2c51b845dd6893d2126e8d2.png)
+[Contexto 5](../../assets/originals/7a3277e1fed1088ebdb5b4d9e152848c9092fb76a968520ffdb003fbc8c61043.png)
+[Contexto 6](../../assets/originals/1c113b815b5ab55b8ab7b3ab35ee92eaf19b34f3d7e3406f4a5276341b755f31.png)
+[Contexto 7](../../assets/originals/13ea55f92601b4ad3db0f9bfd5b49848137a434bbf987c755dc667e205e8e0ca.png)
+[Contexto 8](../../assets/originals/debe45d3ec466ec3d563d46b12a527787dba8928bfb06aa4720c757e77f72a58.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/9bf10c220e4710214c89d477a43b9d46eb929e12cd28e5d0b46e94b47ca49f84.png)
+
+```text
+Áriana Stratan, [2026.12.22 21:37]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.22 21:37]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:37]
+Penso que não. 
+É só visitar a loja e melhor será se levar mais pessoas para conhecer a loja.
+
+Odália, [2026.12.22 21:37]
+Eu até hoje ainda não me encontrei
+To aí perdida
+
+Paula Ferreira, [2026.12.22 21:38]
+[ Foto ]
+
+Odália, [2026.12.22 21:38]
+As Minh prendas falta só organizar
+
+Tatss, [2026.12.22 21:39]
+Obrigada
+
+Armando, [2026.12.22 21:40]
+Ok
+Obrigado pela atenção
+
+Andrea Bispo, [2026.12.22 21:41]
+Posso ajudar?
+
+Lenia, [2026.12.22 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/debe45d3ec466ec3d563d46b12a527787dba8928bfb06aa4720c757e77f72a58.png)
+[Contexto 2](../../assets/originals/2125aaf1212b1ccc5c318cce1659f951807471ce18418d2908b2ebc433266e11.png)
+[Contexto 3](../../assets/originals/fc2a2e9a4ff6e8e703f6ed8824342b147d1caec526c9b6bdbf95e597e1ee1157.png)
+[Contexto 4](../../assets/originals/a2b48f7e4133d1b4efd066e2e98a99784d7cf2a5201034e96d66cf9e9243ea8c.png)
+[Contexto 5](../../assets/originals/850bb572e2090d748fe7e099648f8bab2992952667f9a85ebf9a9f49af0df0df.png)
+[Contexto 6](../../assets/originals/117c486f29f5fffe43acfad11434bfdf26e4186b6dd4380715336a8315240554.png)
+[Contexto 7](../../assets/originals/93153a9d6136c0aea985a8dac97ac17d1ee7dbc06e39ff449ff4e30751ab3560.png)
+[Contexto 8](../../assets/originals/9bf10c220e4710214c89d477a43b9d46eb929e12cd28e5d0b46e94b47ca49f84.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/d2965da4a97740f0aa0015c9b2318c3e275ea3e3beb8246ae4c7c2569d06623e.png)
+
+```text
+Tatiane, [2026.12.22 21:36]
+hoje é meu primeiro dia, fiquei um pouco perdida mas amanhã vou conseguir aproveitar melhor a reunião.😄
+
+Aliona, [2026.12.22 21:36]
+[ Foto ]
+
+Carlos Brandão, [2026.12.22 21:36]
+Parabéns Sandra 💪💪
+
+Ncono, [2026.12.22 21:37]
+[ Foto ]
+
+Ncono, [2026.12.22 21:37]
+Vamos pra com o nosso pai Theodore melhor gestor
+
+Áriana Stratan, [2026.12.22 21:37]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.22 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9bf10c220e4710214c89d477a43b9d46eb929e12cd28e5d0b46e94b47ca49f84.png)
+[Contexto 2](../../assets/originals/3371213160647cf4381097a439ab6041832ac780b0503626991c0940d99b2f17.png)
+[Contexto 3](../../assets/originals/d65c666000f3923c10dcb7af2c49b97949f1b43d4cce2202d917553aeae0f59a.png)
+[Contexto 4](../../assets/originals/abfe7687f92ca8bc28c3fb7cf434d6d80e2e7b107b4de8b8d0d53cb36b8769c3.png)
+[Contexto 5](../../assets/originals/827c06065406031290eb69435a252174fb3afbbea2597b7cabbdab078c533307.png)
+[Contexto 6](../../assets/originals/38e48c22e4d38c0f4b1e7b8a33f92c18413a89733362105c6c93d24acab1a1b7.png)
+[Contexto 7](../../assets/originals/af41a39deaa249ce3952cac976d493cbab4552558d87b66e7342f1b5c700dbdc.png)
+[Contexto 8](../../assets/originals/d2965da4a97740f0aa0015c9b2318c3e275ea3e3beb8246ae4c7c2569d06623e.png)
+
