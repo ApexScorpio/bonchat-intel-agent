@@ -4255,3 +4255,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/866f96ff56dd7ff18480b3cde0773094c331dce645d9ed32f3510d530f71ec4e.png)
 [Contexto 8](../../assets/originals/21e8212d95c786bea65ccc436c1d546f2511cc3cb8b78b820cb84ef01f20ddb6.png)
 
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/c0f1638bae32cc10b19412a8326d8a54a10cc0e6d5e7437e933c59d4d0fb1847.png)
+
+```text
+Eduardo, [2026.12.22 19:47]
+[ Foto ]
+
+paulo marques, [2026.12.22 19:48]
+938432
+
+Vaneide, [2026.12.22 19:48]
+[ Foto ]
+
+Ferreira, [2026.12.22 19:48]
+apoiamos o gestor Alexey,pra conquistar oi prêmio de melhor gestor do ano.
+
+Fénix Infinity, [2026.12.22 19:49]
+Calma, existe muitas pessoas novas que estão todos os dias a entrar e não sabem da dinâmica.
+portanto vamos lá ter paciência e explicar como deve ser.
+1° É Proibido dar saudações no Grupo da,TIMI Mall.
+2° É Proibido dar saudações no meio das reunião e interacções.
+3° NÃO É PROIBIDO Saudar no início da reunião e nomeadamente despedir-se no final, contudo basta dizer 1 vez, se colocar uma imagem de apoio ao vosso Gestor melhor.
+4° Evitar o mais possível no meio da reunião não responder ao gestor e principalmente, perguntar se já saiu o código de resgate para além de mostrar que não está desde o início da reunião ou que está desatento, também mostra desrespeito por quem está e principalmente pelo Gestor, essa atitude é feia e a evitar a todo o custo.
+Bem haja a todos.
+
+Marina, [2026.12.22 19:49]
+[ Foto ]
+
+Elena Marjineanu, [2026.12.22 19:49]
+[ Foto ]
+
+Joaquim, [2026.12.22 19:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f14e3eab56d7af4faeade688c0752f41c74c8cdd52b8fa4453b1f649a5da0140.png)
+[Contexto 2](../../assets/originals/cdc1b3fe6788643e95b230e52c4f72e046171537cd37167e01c404d962498299.png)
+[Contexto 3](../../assets/originals/4f48e8d7bd6717a37a028c60736bd26c96b7f8beccbb0146e0b5d44a9950d8b2.png)
+[Contexto 4](../../assets/originals/8ed433524c6f7553ba070b90f1c71172f122cebe7ab792c19ec56f3dc4108f05.png)
+[Contexto 5](../../assets/originals/bd10b55a63953ac6cadffdbebd36f7cc9476a4f45ef43b13101f471da7227ce7.png)
+[Contexto 6](../../assets/originals/4c962a2f45420d8af909071d8bc57a66853889b45e75b2eb4c3b6b4e435362da.png)
+[Contexto 7](../../assets/originals/84edd20760b78a8ac27dc7925223e192130205baa98f7570670430c752417e2b.png)
+[Contexto 8](../../assets/originals/c0f1638bae32cc10b19412a8326d8a54a10cc0e6d5e7437e933c59d4d0fb1847.png)
+
+## Bloco 84
+
+[Imagem de contexto](../../assets/originals/dad44da3031b833c9731db417996784778df8b5b94daf4f0b80ae70edd1064b1.png)
+
+```text
+Joaquim, [2026.12.22 19:46]
+[ Foto ]
+
+Karollayne, [2026.12.22 19:47]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+ira, [2026.12.22 19:47]
+[ Foto ]
+
+Junior, [2026.12.22 19:47]
+[ Foto ]
+
+Eduardo, [2026.12.22 19:47]
+[ Foto ]
+
+paulo marques, [2026.12.22 19:48]
+938432
+
+Vaneide, [2026.12.22 19:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c0f1638bae32cc10b19412a8326d8a54a10cc0e6d5e7437e933c59d4d0fb1847.png)
+[Contexto 2](../../assets/originals/7391d90c0a2c3ab01401d7ea5f921607d241a32cacbb1b98c20c561533371c85.png)
+[Contexto 3](../../assets/originals/3a5591586aac90484477d234b4a946778c69fb7849f4c398bb5b92b1896a60c4.png)
+[Contexto 4](../../assets/originals/009ce5752bb0465153d7b51f844ecc5df1086f4d53833be75ffec9eeead1421a.png)
+[Contexto 5](../../assets/originals/19d6428f21a5c66540cdc8039b698bc004fe02286057bb568ceee58fc7574af5.png)
+[Contexto 6](../../assets/originals/b680d28355c86f64d961ee4e045204e75a7d137e7a42a76b65870fa143c8ccb9.png)
+[Contexto 7](../../assets/originals/fa8e0e851ca3edd5a9bb5842c7109fac4fbdb737b084e8c751ef55c3366105c7.png)
+[Contexto 8](../../assets/originals/dad44da3031b833c9731db417996784778df8b5b94daf4f0b80ae70edd1064b1.png)
+
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/65f10ff308ab98f8ccc1680b1fb2175a83316260dd6349e2cea2cde9c2808aa2.png)
+
+```text
+António Vicente, [2026.12.22 19:43]
+[ Foto ]
+
+Nicoly, [2026.12.22 19:43]
+muito feliz pelo nosso gestor
+
+costa, [2026.12.22 19:43]
+👏👏👏
+
+Amandinha, [2026.12.22 19:43]
+[ Foto ]
+
+Victor De Avila, [2026.12.22 19:45]
+[ Foto ]
+
+Joaquim, [2026.12.22 19:46]
+[ Foto ]
+
+Karollayne, [2026.12.22 19:47]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano
+
+ira, [2026.12.22 19:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dad44da3031b833c9731db417996784778df8b5b94daf4f0b80ae70edd1064b1.png)
+[Contexto 2](../../assets/originals/27fb4cb62f6de19b231fc1e5ecd4b6a7c9f60f6fa73c97f690a6540179114803.png)
+[Contexto 3](../../assets/originals/be79419580a4e523c9c7f6ac30a8ba9e6bc43585f109d72b48d673ad02bd185c.png)
+[Contexto 4](../../assets/originals/dc5be4ee906e3a7e622baa97487f16ad66086de587a9fcce0ff588442ec3cda0.png)
+[Contexto 5](../../assets/originals/517c57c04b6d2e321ff761a0a0d7f70b3cc5f0f820ec0af09eccfb4ce93e86af.png)
+[Contexto 6](../../assets/originals/5717f3994670df1635ca431dbea051f080eba38837177fd23353c64d903628f1.png)
+[Contexto 7](../../assets/originals/ccaa04b6d22b68be17738f31ea57a756e7964c45d2e1d0e37fbf8910acfc9beb.png)
+[Contexto 8](../../assets/originals/65f10ff308ab98f8ccc1680b1fb2175a83316260dd6349e2cea2cde9c2808aa2.png)
+
