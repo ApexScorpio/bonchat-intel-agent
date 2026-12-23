@@ -11422,3 +11422,144 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5ab0454592c8d6e48a4395882fc103bb8deee0a63d7e1b1060001e1548070526.png)
 [Contexto 8](../../assets/originals/dc3f8de982330bc821e22ad7204c65665e064604afb0a5eae6bd05960ace3783.png)
 
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/db31c2ee5a0471b7136cc473a615243960b5b6e72414f70fed6c07700829809f.png)
+
+```text
+Preciosa Correia, [2026.12.22 13:27]
+boa tarde , peço desculpa pela intromissão, mas se o seu amigo comprou o dispositivo T5 tem direito a 7 dias de rendimento T6 , se comprou o T4 é que tem direito a 5 dias de rendimento T5 .
+
+keven_dodoi, [2026.12.22 13:28]
+Parabéns Alexey
+
+TIMI--NO.08, [2026.12.22 13:28]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.22 13:28]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Beatriz, [2026.12.22 13:28]
+Já preparei a conta TIMI MALL do meu colega.
+
+ANGELINA GOMEZ, [2026.12.22 13:29]
+[ Foto ]
+
+Beatriz, [2026.12.22 13:30]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 13:30]
+[ Arquivo : VID-20261222-WA0115.mp4 ]
+
+keven_dodoi, [2026.12.22 13:31]
+O pessoal quê tem iPhone e não conseguio colocar a bicicleta ª rolar é só aguardar o codigo das 19h e puxar a nuvem branca com jeitinho ate aparecer “Go”, aí vocês conseguiram colocar ª chave dinamica não entrem em panico
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc3f8de982330bc821e22ad7204c65665e064604afb0a5eae6bd05960ace3783.png)
+[Contexto 2](../../assets/originals/0324317999014737fb8cad96b2da1d92d70b55329161dd71f83032b9e486c31b.png)
+[Contexto 3](../../assets/originals/a9ba6781b6b3debd2ae931ec40bd67c00452144f3e9ef94fea4df32a51e85449.png)
+[Contexto 4](../../assets/originals/fb3b9ae2b443c2960c9ff3d52bad84f9a0170224c0b7eaf60db8f08514605997.png)
+[Contexto 5](../../assets/originals/8a5a35a8988988ba58fcf0e0748012dbc2f46d8fb482deb515467b9c8da3d16e.png)
+[Contexto 6](../../assets/originals/81859459f7cfe7dde6f9513c79abf719ae0d66e7d71ba442636ac59b80d66804.png)
+[Contexto 7](../../assets/originals/12d7d9d099a9d5d5538059c4d79cad2d6189cb53e9224554c2819279bc4e4e92.png)
+[Contexto 8](../../assets/originals/db31c2ee5a0471b7136cc473a615243960b5b6e72414f70fed6c07700829809f.png)
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/949b02876d81024db32d40d11dce03617e13500c492de2ad1cd80bfe41f29e26.png)
+
+```text
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:25]
+[ Foto ]
+
+Pires Dos Santos, [2026.12.22 13:25]
+[ Foto ]
+
+Maria, [2026.12.22 13:27]
+Parabéns ao seu trabalho e o empenho que ele tem para ajudar os participantes da TIMI. 
+PARABÉNS ALEXEY
+
+Preciosa Correia, [2026.12.22 13:27]
+boa tarde , peço desculpa pela intromissão, mas se o seu amigo comprou o dispositivo T5 tem direito a 7 dias de rendimento T6 , se comprou o T4 é que tem direito a 5 dias de rendimento T5 .
+
+keven_dodoi, [2026.12.22 13:28]
+Parabéns Alexey
+
+TIMI--NO.08, [2026.12.22 13:28]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.22 13:28]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db31c2ee5a0471b7136cc473a615243960b5b6e72414f70fed6c07700829809f.png)
+[Contexto 2](../../assets/originals/9b4f5f3a3c1c09b9a90a0415f5b81c25a43df7bdb819d44195ce9eaac977edc4.png)
+[Contexto 3](../../assets/originals/a5eeca57a1ae9e43f2bce9874ab3ed8ee65cbe3d71415cabf51fa2af4835bedc.png)
+[Contexto 4](../../assets/originals/78c8ddf76a3d88b9c2cd9f889b0de28b1b99f43e990b603de489d26449b540bf.png)
+[Contexto 5](../../assets/originals/4e4dc49232e3fa13522f77acbbc84efa8ec503f7ecae2122bf90f11a659ba799.png)
+[Contexto 6](../../assets/originals/96633adcc24974dd6b21218fc538d8425fcdf73ac02837747bec9d814e239e7f.png)
+[Contexto 7](../../assets/originals/8308ce8b66062b4a2ad2f50d351482753765d27a5b45e68aa599aa4b98b122ac.png)
+[Contexto 8](../../assets/originals/949b02876d81024db32d40d11dce03617e13500c492de2ad1cd80bfe41f29e26.png)
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/75646fd5f6316eb941d84f9c9803b5b561c0699b40a529ee1154e5e4513d496f.png)
+
+```text
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/949b02876d81024db32d40d11dce03617e13500c492de2ad1cd80bfe41f29e26.png)
+[Contexto 2](../../assets/originals/668841479d03863e831cc6e791e7280203b39e8d5154f3e0d69fe9f815003637.png)
+[Contexto 3](../../assets/originals/e11b89d90b7132006b82725f40950a0a4eb2a743a983c3561bc583772a3aab99.png)
+[Contexto 4](../../assets/originals/213e3910647f40df8e612a72471baf8dedae0a1198ecf7b2f147f17b6082c02b.png)
+[Contexto 5](../../assets/originals/e27b914f5537833e994f3b0c87afcedb626657b62d4deeaf564432e7dc962479.png)
+[Contexto 6](../../assets/originals/5ffa7c7d6365975ff723c99477adaea2cb8ca0362bd97a6e2d64c50912c3b640.png)
+[Contexto 7](../../assets/originals/c4d284f8290647d213730a9d36ed3e449527dc2e918104e6cc6866b5f301c2cb.png)
+[Contexto 8](../../assets/originals/75646fd5f6316eb941d84f9c9803b5b561c0699b40a529ee1154e5e4513d496f.png)
+
