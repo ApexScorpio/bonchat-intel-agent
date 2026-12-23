@@ -1808,3 +1808,175 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/921606c17da047d2fdd717cc751868e843ae4cc06b061c4bb1d39a013dd726f5.png)
 [Contexto 8](../../assets/originals/752a4129d2703cb1f48065a7637027e49621cd005338af568fa7cfc90eda7844.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/90a8fb5c4a5646e45015c998e53e2ef401aaaf8428d8053fecf762d699d61f06.png)
+
+```text
+Jesuine, [2026.12.22 12:20]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.22 12:20]
+A senha é a mesma da password do login.
+Se não der, tente com:  123456
+
+Douglas, [2026.12.22 12:21]
+[ Foto ]
+
+summer, [2026.12.22 12:21]
+juntos somos mais fortes. 
+
+Apoiamos o nosso gestor Alexey para conquistar o prémio de melhor gestor do ano.
+Por toda sua dedicação e esforço para ver a equipa desenvolver.
+
+Artur Semedo, [2026.12.22 12:22]
+[ Foto ]
+
+Elina, [2026.12.22 12:23]
+[ Foto ]
+
+Elina, [2026.12.22 12:23]
+[ Foto ]
+
+OLIM, [2026.12.22 12:23]
+@TIMI Mall — Administrador 
+tenho um parceiro que esta com problemas  para fazer o pacote  de boas vindas
+ja tentei  ajudar e continua igual
+
+OLIM, [2026.12.22 12:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/752a4129d2703cb1f48065a7637027e49621cd005338af568fa7cfc90eda7844.png)
+[Contexto 2](../../assets/originals/aeb800f75da909382e8bd8a5abc980e0cfe0ef5f38a8589973d663c671b0b62a.png)
+[Contexto 3](../../assets/originals/c257a7635f57dc90246333c70ae320f02bc77f1339673b140ef48bf758ba1bb4.png)
+[Contexto 4](../../assets/originals/05b387df0a5f15c999f6821e4b8a3b3956415aa7334edcee24f10a2bb3a5ad4e.png)
+[Contexto 5](../../assets/originals/fb07213fe72d774d2291545a299b654a0e116e157f2a4b3593c8cf6fdf86aed9.png)
+[Contexto 6](../../assets/originals/c5040ef7f844f6057e9e661741dd562696e4f454c4518271593dfaad5258a740.png)
+[Contexto 7](../../assets/originals/0fa67e9586a26596b29ce4bfcefe246f68fd08ec467f4eecd30118f9e4d5a588.png)
+[Contexto 8](../../assets/originals/90a8fb5c4a5646e45015c998e53e2ef401aaaf8428d8053fecf762d699d61f06.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/913bc547eafd0591642eccf0964a19eecb3a5fc866da8bbfc6211129878cb169.png)
+
+```text
+Artur Semedo, [2026.12.22 12:16]
+[ Foto ]
+
+Renata, [2026.12.22 12:18]
+Qual a senha de transação para fazer a compra?
+
+summer, [2026.12.22 12:18]
+Meu investimento feito com sucesso e ainda ajuda um membro da minha equipa a fazer o investimento. 
+
+Apoiamos o nosso gestor Alexey para conquistar o prémio de melhor gestor do ano.
+Por toda sua dedicação e esforço para ver a equipa desenvolver.
+
+juntos somos mais fortes.
+
+Renata, [2026.12.22 12:19]
+Alguém consegue me auxiliar?
+
+Giullia Vida, [2026.12.22 12:19]
+Também quero saber
+
+Carlinda, [2026.12.22 12:20]
+Se não alteraste a palavra-passe é 123456
+
+TIMI Mall — Administrador, [2026.12.22 12:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 12:20]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 70.4 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+Jesuine, [2026.12.22 12:20]
+[ Foto ]
+
+Jesuine, [2026.12.22 12:20]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.22 12:20]
+A senha é a mesma da password do login.
+Se não der, tente com:  123456
+
+Douglas, [2026.12.22 12:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/90a8fb5c4a5646e45015c998e53e2ef401aaaf8428d8053fecf762d699d61f06.png)
+[Contexto 2](../../assets/originals/76814d73680c714404bdb67b4acc603902851215eed033b4b7b2f5b53264c128.png)
+[Contexto 3](../../assets/originals/da6329fe7b0bf969b533f67661dcf8983532dc85ddb494ed3ebca2fb128dc9c2.png)
+[Contexto 4](../../assets/originals/4b7fcad5fd81da517a01e0dc58c2fd2fef96d67337a322a4e751e7c411334e7f.png)
+[Contexto 5](../../assets/originals/f3b681b275c25aa4631765e579f342428eaf672806f1465e9967416b61b8c555.png)
+[Contexto 6](../../assets/originals/eb433a0ff14e9b8699608b7daaf932717ccd90ba030c86abcfb499b385c43391.png)
+[Contexto 7](../../assets/originals/0bbd07a045e1f9914e876df919c26bcc562cb7a4e4b945fa08f390445bd29b2d.png)
+[Contexto 8](../../assets/originals/913bc547eafd0591642eccf0964a19eecb3a5fc866da8bbfc6211129878cb169.png)
+
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/3f9ac97e8ec530a52dd08985cf398f286ffd9e6aa6af6feeff831f4d9ee6b98f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.22 12:12]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas, e 36.8 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.22 12:12]
+Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+TIMI Mall — Administrador, [2026.12.22 12:12]
+Se nunca comprou o pacote de boas-vindas para novos membros de 100 USDT, pode agora contactar o seu gestor; ele ajudar-vos-á a solicitar uma vaga de compra.
+
+Sandra Rodrigues, [2026.12.22 12:12]
+[ Foto ]
+
+Mauro Silva, [2026.12.22 12:14]
+[ Foto ]
+
+summer, [2026.12.22 12:16]
+[ Foto ]
+
+Artur Semedo, [2026.12.22 12:16]
+[ Foto ]
+
+Renata, [2026.12.22 12:18]
+Qual a senha de transação para fazer a compra?
+
+summer, [2026.12.22 12:18]
+Meu investimento feito com sucesso e ainda ajuda um membro da minha equipa a fazer o investimento. 
+
+Apoiamos o nosso gestor Alexey para conquistar o prémio de melhor gestor do ano.
+Por toda sua dedicação e esforço para ver a equipa desenvolver.
+
+juntos somos mais fortes.
+
+Renata, [2026.12.22 12:19]
+Alguém consegue me auxiliar?
+
+Giullia Vida, [2026.12.22 12:19]
+Também quero saber
+
+Carlinda, [2026.12.22 12:20]
+Se não alteraste a palavra-passe é 123456
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/913bc547eafd0591642eccf0964a19eecb3a5fc866da8bbfc6211129878cb169.png)
+[Contexto 2](../../assets/originals/224e0623d87a7f1577eeb8623126b47fe25aa91f565bab01d6e0d6457dfbbc37.png)
+[Contexto 3](../../assets/originals/eaa466c2b20ea615a272bf59fe4252466760db3b4da703d5462cd472227b4306.png)
+[Contexto 4](../../assets/originals/49e0669d17c6b140d5f0c08885fcff918f783a9b5f92fc96fc352dbe60bde9c6.png)
+[Contexto 5](../../assets/originals/3ad0d473ac6acb5090bd1e62ff1eee773130aed710bc9047f2b7fb3996f5777c.png)
+[Contexto 6](../../assets/originals/917bead00bbd2415928835179c5d46676457bcf7d124b3921dc0ec846d37e571.png)
+[Contexto 7](../../assets/originals/d4fb6e24681327e19f19e29c5829a498ad1c1d65b6e59c46ad28401780cf1da8.png)
+[Contexto 8](../../assets/originals/3f9ac97e8ec530a52dd08985cf398f286ffd9e6aa6af6feeff831f4d9ee6b98f.png)
+
