@@ -8442,3 +8442,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1f58e8ea491acd720058a238bc557d1551e7f93c5327000bfcb3cbe96d73eb3b.png)
 [Contexto 8](../../assets/originals/bd42aa23a513700ab4fb90d1acf39a0fc7a3525cbc6dd52151debf02619193cd.png)
 
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/4baf650bd6e9991c013229120fbf0e2a9c6fd2df21b6d45e1ad2968285f9d7d5.png)
+
+```text
+Tania Martins, [2026.12.22 13:48]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:48]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:48]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:48]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:48]
+[ Foto ]
+
+taci, [2026.12.22 13:58]
+Olá alguém podia dizer que horas é a bicicleta da noite
+
+taci, [2026.12.22 13:58]
+?
+
+seven, [2026.12.22 13:59]
+às 19h anda a bicicleta da noite
+
+taci, [2026.12.22 14:01]
+Ok Ogd colega
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e4b12cdfad0cbc8ebeac6b58bcff6cd12832da603b4d5f7686b763b06a03e84.png)
+[Contexto 2](../../assets/originals/47665a988ed955eba470b0f668c459ce3caea45e1b2e8edab2d3ce9578b47ecc.png)
+[Contexto 3](../../assets/originals/99f76c8ba6f50602caaafe456f7b0f0c75e33adaa3bdd4012ac7d4224d308112.png)
+[Contexto 4](../../assets/originals/09c79d04bb5b0a2773ebbd371065db214284dd0fe0168361dfad3f49e7cf0ac5.png)
+[Contexto 5](../../assets/originals/0619a19985333d598bb77560c476f9b5fe17710d752b9bc981684a582e4ed8b7.png)
+[Contexto 6](../../assets/originals/99fb663135b01b0c87786eb81b49b5fa96e76ebd2c3a8f5fc12f60c5903ff60c.png)
+[Contexto 7](../../assets/originals/8f3002fd7180e30350d125cb99912f0f22c7383d32698e7bdf0daa56cad89166.png)
+[Contexto 8](../../assets/originals/4baf650bd6e9991c013229120fbf0e2a9c6fd2df21b6d45e1ad2968285f9d7d5.png)
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/8eb2cf9f25a3547a78f43e1e28a7711de22c8428c4bfad29eab20f703bf7ee1a.png)
+
+```text
+Tania Martins, [2026.12.22 13:48]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:48]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:48]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:48]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:48]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4baf650bd6e9991c013229120fbf0e2a9c6fd2df21b6d45e1ad2968285f9d7d5.png)
+[Contexto 2](../../assets/originals/8ebca94664dd24c0b3c4c9f24ce5935ccba0c9996ba6829101d0c20063158e7c.png)
+[Contexto 3](../../assets/originals/992bec97d7cfcb31a7805b19ba361677c235d71b2bc8161e827eeec70b8d9920.png)
+[Contexto 4](../../assets/originals/8527da4e6d39419477a54eef2ca8de3c98cff8134117645ca46e3ec6d42d742e.png)
+[Contexto 5](../../assets/originals/cdc2fbf1d659dd1168717cd521c60a41e013d1c23c0120be463ad515fb064a5a.png)
+[Contexto 6](../../assets/originals/78721dabba233fc35e285c9a23cca609daad2032819cd13d51aca7e65f0c7af7.png)
+[Contexto 7](../../assets/originals/8c67ec7e5df242f9dab2641f32ab3dc855ff56def366ee0ec3d88fae46b2231b.png)
+[Contexto 8](../../assets/originals/8eb2cf9f25a3547a78f43e1e28a7711de22c8428c4bfad29eab20f703bf7ee1a.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/a232f182d2099367f223cfdf29e06d3ec2937a2dc203d447c18e9492a6b484a7.png)
+
+```text
+Carlos, [2026.12.22 13:35]
+Depois de ajudar o meu amigo a comprar o dispositivo T5 ele pode usufruir de 7 dias de rendimentos do dispositivo T6 e eu também recebi uma recompensa extra de 50% sobre a comissão
+
+Carlos, [2026.12.22 13:37]
+[ Foto ]
+
+Junior Almeida, [2026.12.22 13:38]
+timi012pxt8.com consegui acessar nesse link pessoal
+
+Carlos, [2026.12.22 13:38]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Faria, [2026.12.22 13:39]
+Bom dia.
+
+TIMI, [2026.12.22 13:44]
+[ Foto ]
+
+TIMI, [2026.12.22 13:44]
+[ Vídeo ]
+
+TIMI, [2026.12.22 13:44]
+O parceiro Francisco, de Lisboa, organizou um jantar presencial de equipa e, através da comunicação cara a cara durante o jantar, apresentou e divulgou a TIMI a mais amigos.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e transmitam oportunidades, para que a equipa continue a crescer! 👏💪
+
+Tania Martins, [2026.12.22 13:48]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fdd1241d4b8feb9812427cd6a7d8396340f792d506b6547685b055ed625ddd10.png)
+[Contexto 2](../../assets/originals/df1cf5160ac11cca8ded445982c27ff3d2905b5c38ab8163c9c33f3daafd1bef.png)
+[Contexto 3](../../assets/originals/73a098068031251955881ec69f43e882759801610a4146fa1548055aeda22da6.png)
+[Contexto 4](../../assets/originals/064d0960e2257547a0a66f2ca2b99290de553a997eff193687fe8b4411051e56.png)
+[Contexto 5](../../assets/originals/a7ab4e8f8267777a07dcd3ae7a7aca9c338c0bc7abc5a9ded06c1f3281123b0c.png)
+[Contexto 6](../../assets/originals/946e86b84b05c14207fa049bb7d9a666b3f17c1df2aabb4b666fd1e805a5d47a.png)
+[Contexto 7](../../assets/originals/9789b548ddb4370a7b71f4495300c187df71e534f3c641f48168a582777c96a0.png)
+[Contexto 8](../../assets/originals/a232f182d2099367f223cfdf29e06d3ec2937a2dc203d447c18e9492a6b484a7.png)
+
