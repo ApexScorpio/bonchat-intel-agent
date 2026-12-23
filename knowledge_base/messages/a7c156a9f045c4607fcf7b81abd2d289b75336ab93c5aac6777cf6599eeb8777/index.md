@@ -968,3 +968,191 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eff3e2bbee357493a475b66f3804be91d9e2120596f910cae7505105757f79d7.png)
 [Contexto 8](../../assets/originals/bb0dda112f9d4599bc23f7436d6223b4bf2d15d7e46b0db086cbae3157edff12.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/b94456e907be1a8937525da77198f6a0a180dfb12d5a25a9285d31c94731e490.png)
+
+```text
+MORETTO, [2026.12.22 19:46]
+[ Foto ]
+
+MORETTO, [2026.12.22 19:46]
+Mais um saque bem sucedido!. Brigado TIMI MALL
+
+MORETTO, [2026.12.22 19:47]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 19:48]
+Obrigado pela sua partilha.
+
+TIMI Mall — Administrador, [2026.12.22 19:49]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌 Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Preparem antecipadamente fundos suficientes, para evitarem perder o horário de compra.
+
+📌📌📌A compra começa dentro de 10 minutos.📌📌📌
+
+sirlene, [2026.12.22 19:54]
+Eu apoio o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano. juntos somos mais fortes 💪 🏆🏅💎
+
+rselingardi, [2026.12.22 19:58]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 19:59]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+Victor De Avila, [2026.12.22 20:01]
+Tentando agora e não tá disponível
+
+Victor De Avila, [2026.12.22 20:02]
+[ Foto ]
+
+Mauro Silva, [2026.12.22 20:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb0dda112f9d4599bc23f7436d6223b4bf2d15d7e46b0db086cbae3157edff12.png)
+[Contexto 2](../../assets/originals/0cc25f11d799800dc457c10fcdcbb3d0cab828ca3a636a274e5b0ca3c4f46f91.png)
+[Contexto 3](../../assets/originals/f61b71f23ee01f2fd2a981450a3dd7f38325a230b83e82a7e23c4780a507bbae.png)
+[Contexto 4](../../assets/originals/3669a8283377ce5807f8b8d4115db6c058b71e7db3746859ccef0dd59f4f183a.png)
+[Contexto 5](../../assets/originals/bac6435db9d39b0ed990ef3f5a73989972f5d215d21fbe0d2b37778e12a599ba.png)
+[Contexto 6](../../assets/originals/b94101470cd03d83262881d6425a10d36291f28f613893ce38e524779b6e8e02.png)
+[Contexto 7](../../assets/originals/5f4a5178e4c8243025548102a72866253637b73f338df2289e14b56fbbfc8150.png)
+[Contexto 8](../../assets/originals/b94456e907be1a8937525da77198f6a0a180dfb12d5a25a9285d31c94731e490.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/131d475621f1df9651bbf494b2cfc2982f3e6fbb79b834130e2ec152b5ef9271.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.22 19:38]
+aqui nunca se deu códigos de resgate!
+
+TIMI Mall — Administrador, [2026.12.22 19:40]
+[ Foto ]
+
+Felismina, [2026.12.22 19:41]
+Alguém pode partilhar uma imagem com os passos de compra? Preciso de a enviar ao meu amigo, que vai participar na compra relâmpago.
+
+António Vicente, [2026.12.22 19:42]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 19:45]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 19:45]
+Segue os passos indicados nesta imagem:
+Primeiro passo: escolhe qualquer produto.
+Segundo passo: introduz a palavra-passe inicial de transação 123456 e confirma para concluir a compra com sucesso.
+Terceiro passo: volta à página principal da tua TIMI Mall pessoal.
+Quarto passo: clica para consultar o teu histórico de compras.
+Quinto passo: consulta os detalhes do produto.
+Sexto passo: o conteúdo apresentado corresponde a todas as informações do teu produto com benefícios.
+
+Rosangela, [2026.12.22 19:46]
+Boa noite a todos
+
+MORETTO, [2026.12.22 19:46]
+[ Foto ]
+
+MORETTO, [2026.12.22 19:46]
+Mais um saque bem sucedido!. Brigado TIMI MALL
+
+MORETTO, [2026.12.22 19:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b94456e907be1a8937525da77198f6a0a180dfb12d5a25a9285d31c94731e490.png)
+[Contexto 2](../../assets/originals/0047ccc5de9c9eadaa23a14e4a36cd322c28502933bae196cd5e31d3284f212d.png)
+[Contexto 3](../../assets/originals/90d397f8681a5c6f74016a2f53a30cd8634dc327d53fe3f7dd4588759625f730.png)
+[Contexto 4](../../assets/originals/3f76fbcd1a0f1a9671f551f43260009132dba6f7377c2d525114a20f78b20c44.png)
+[Contexto 5](../../assets/originals/3d5f69de218525239f731a1144784b2f76fb3c16c80e41659316b4f1babd6e4e.png)
+[Contexto 6](../../assets/originals/6a40a3ab6a6d47c89fe4b37e61f5c09719da5cd00eec1c6edec8e57a8cb227a4.png)
+[Contexto 7](../../assets/originals/130a6524aa997b9048dab509550b71fa3d48a846adb4d6f32e80b92304e8ca31.png)
+[Contexto 8](../../assets/originals/131d475621f1df9651bbf494b2cfc2982f3e6fbb79b834130e2ec152b5ef9271.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/f580f86e9e72d205dbc82f9616295823992c121a5e3841f0f486c53b89996052.png)
+
+```text
+cris, [2026.12.22 19:11]
+Já abriu pra compra o colete
+
+carloesrr79, [2026.12.22 19:16]
+boa noite
+
+Pires Dos Santos, [2026.12.22 19:16]
+Olá a todos! Sou a Engracio.
+
+Hoje, consegui ajudar o meu colega de equipa Suzana a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Debora Soares, [2026.12.22 19:21]
+938432
+
+iza, [2026.12.22 19:23]
+diz q esse código não existe
+
+carlos, [2026.12.22 19:24]
+Código colocar bicicleta pra rodar
+
+mariocosta, [2026.12.22 19:25]
+938432
+
+elizangela luz, [2026.12.22 19:25]
+O meu deu certo
+
+Ildefonso, [2026.12.22 19:27]
+hoje ainda tem mais código de resgate?
+
+TIMI Mall — Administrador, [2026.12.22 19:29]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 19:30]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌 Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Faltam 30 minutos para o início da compra.
+
+Neves, [2026.12.22 19:30]
+é o código de rodagem
+
+Elaine, [2026.12.22 19:36]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.22 19:38]
+aqui nunca se deu códigos de resgate!
+
+TIMI Mall — Administrador, [2026.12.22 19:40]
+[ Foto ]
+
+Felismina, [2026.12.22 19:41]
+Alguém pode partilhar uma imagem com os passos de compra? Preciso de a enviar ao meu amigo, que vai participar na compra relâmpago.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d8de0ed2ba723576ddeca7b832db6c89e149abdf2e6466c021a999f34693ff89.png)
+[Contexto 2](../../assets/originals/25c1f2eb12665b01284c78037d3bbac1bbf584b96d62613ac9d96c2dea7bafe3.png)
+[Contexto 3](../../assets/originals/50758a91ffb0d942b91cdcc56dbab90e41175b3096a364dba812be151158c6ee.png)
+[Contexto 4](../../assets/originals/8d9160d27f9c42f2d6ae3a9dc4b1779493bea1dda339224ae6eef53a49e2a3c8.png)
+[Contexto 5](../../assets/originals/2e141c3d7206f6a02084ae0fce0db242068979ce9b0ca1bf98212a9fec420842.png)
+[Contexto 6](../../assets/originals/f207a5a567c37aa84323a02df2d71792f7e87f7a68ab8e8050844ef128fbabaf.png)
+[Contexto 7](../../assets/originals/f7bed37ce77b6a9b5c57bf191c960a501f9f0159dbe278219f1f16ce3bd9d271.png)
+[Contexto 8](../../assets/originals/f580f86e9e72d205dbc82f9616295823992c121a5e3841f0f486c53b89996052.png)
+
