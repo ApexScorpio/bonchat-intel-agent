@@ -883,3 +883,148 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/249ecb2722c6399c17401c7d77902ce4708ca607ca21d87726c78c5c846bcbe2.png)
 [Contexto 8](../../assets/originals/359d49f607e0ac84a6ca46979c2b80fa888a1d22f43759162a0ac54ffeb76760.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/5f04d50b409fcc2de40a185e28bc849b042dc0d77e75c1232604e9e8dcca12e0.png)
+
+```text
+carina almada, [2026.12.22 21:18]
+boa noite
+
+Jesuine, [2026.12.22 21:19]
+[ Foto ]
+
+Barbosa, [2026.12.22 21:19]
+[ Foto ]
+
+Andreza Nascimento, [2026.12.22 21:19]
+Muito boa a experiência, estou ajudando pessoas a conhecerem a TIMI
+
+Matilde, [2026.12.22 21:24]
+boa noite
+
+João Olívio, [2026.12.22 21:25]
+boa noite
+
+Bárbara, [2026.12.22 21:26]
+[ Foto ]
+
+Ramos, [2026.12.22 21:27]
+Boa noite
+
+Nuno, [2026.12.22 21:27]
+boa noite
+
+SHAKE, [2026.12.22 21:27]
+boa noite
+
+Nuno, [2026.12.22 21:28]
+presente
+
+bastos, [2026.12.22 21:28]
+Presente
+
+Beto, [2026.12.22 21:29]
+Presente 👍
+
+Carol, [2026.12.22 21:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/359d49f607e0ac84a6ca46979c2b80fa888a1d22f43759162a0ac54ffeb76760.png)
+[Contexto 2](../../assets/originals/cf092f8cc9a55fa65307f3863416b94e3fbbe32639a0655059f1110540ae83ee.png)
+[Contexto 3](../../assets/originals/758c263bb2807333ce32eb2d471c72dbfe95d2845a37cc783b72cc73ffdb250b.png)
+[Contexto 4](../../assets/originals/58ce6ce12bc46e0344b97e690c4450b10abb46a9df082f2e4604a131f5218a84.png)
+[Contexto 5](../../assets/originals/b7e957a7a8f1819e784085809476e8030c4d6ee07dd8981379e047fba55c7221.png)
+[Contexto 6](../../assets/originals/d175b104cb2c914c8138fc8d9fbfaf0d4c3cd22d506341ede3e9d55ae1c80f24.png)
+[Contexto 7](../../assets/originals/cd31e0ede26bbe6033bdcde8092e981eb83245cfc78fd1ba0d30c36dfb593eb2.png)
+[Contexto 8](../../assets/originals/5f04d50b409fcc2de40a185e28bc849b042dc0d77e75c1232604e9e8dcca12e0.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/ddea216d0d2b94fc8d87a4ba7f3b799e1c934057cd538734c0b30181639b245f.png)
+
+```text
+Tavares, [2026.12.22 21:16]
+[ Foto ]
+
+Victor De Avila, [2026.12.22 21:17]
+[ Foto ]
+
+joceliatimi, [2026.12.22 21:17]
+[ Foto ]
+
+Andreia Lima, [2026.12.22 21:18]
+Boa noite TIMI
+
+carina almada, [2026.12.22 21:18]
+boa noite
+
+Jesuine, [2026.12.22 21:19]
+[ Foto ]
+
+Barbosa, [2026.12.22 21:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f04d50b409fcc2de40a185e28bc849b042dc0d77e75c1232604e9e8dcca12e0.png)
+[Contexto 2](../../assets/originals/b4a1ec024247781a9e25bc25188e17ab87b0ddeb11991ba83701451d46019627.png)
+[Contexto 3](../../assets/originals/90497d4413b993c43a3ace90120d8b2399bb167442f36121466520055233fcbd.png)
+[Contexto 4](../../assets/originals/fc7870c6f409e56eeee48c8f2a7d190f56f4d66231a21f00abf45f5a06fe028c.png)
+[Contexto 5](../../assets/originals/ca59553b2631c6f9e879eaebf1078cd7731c390cfe8052ca3bd24954eb1c6095.png)
+[Contexto 6](../../assets/originals/4b4b562f9d81c25489921a0fa77f81a66cbc45cc63c607c1b79c02b041a82baf.png)
+[Contexto 7](../../assets/originals/0ef331af5dc0078785190e91cfa9fcaa3ee7bedb3396acff620b667be88b3e66.png)
+[Contexto 8](../../assets/originals/ddea216d0d2b94fc8d87a4ba7f3b799e1c934057cd538734c0b30181639b245f.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/978c021a36660da1e5c1973e4a6547341676fefff75622f67b63252a38713f83.png)
+
+```text
+Carlinda, [2026.12.22 21:09]
+[ Foto ]
+
+Semedo, [2026.12.22 21:11]
+Olá a todos! Sou a João.
+
+Hoje, consegui ajudar o meu colega de equipa Vera a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+matheus, [2026.12.22 21:11]
+Boa noite
+
+Dani, [2026.12.22 21:12]
+Boa noite
+
+SiriusBar, [2026.12.22 21:12]
+[ Foto ]
+
+Dezirre, [2026.12.22 21:14]
+[ Foto ]
+
+edivana, [2026.12.22 21:16]
+presente
+
+joceliatimi, [2026.12.22 21:16]
+Boa sorte Alexey
+
+Tavares, [2026.12.22 21:16]
+[ Foto ]
+
+Victor De Avila, [2026.12.22 21:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a615c8cc4afe655c46a71a21623ca5d224e6d91e191c8859a2eed078eb725c6.png)
+[Contexto 2](../../assets/originals/2abc414168f81f6a1731ca33371a1624e7921db863b47aefdf55de832c433e12.png)
+[Contexto 3](../../assets/originals/8434fdfecd7a0df9597bfe3fc8e34ca9634f0ea6cbf29670c1045365d8a5e05d.png)
+[Contexto 4](../../assets/originals/e263697da513eb257db7bfb640f9fcb034d829e65259f554c0a7295f6795737d.png)
+[Contexto 5](../../assets/originals/052920baa234415d006fe747de94096ddb5916d8b47253fb078b22eaff6f0aee.png)
+[Contexto 6](../../assets/originals/9ee1b64019c50671bfcf241799afbd19ca8b2a790ee72bc150c2cfe24557a738.png)
+[Contexto 7](../../assets/originals/3d21ecf23ad1f5aa6c4167e7e3ca9178ec5fdb4198462b9330a6602b34d04add.png)
+[Contexto 8](../../assets/originals/978c021a36660da1e5c1973e4a6547341676fefff75622f67b63252a38713f83.png)
+
