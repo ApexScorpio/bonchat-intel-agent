@@ -7771,3 +7771,330 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7dea9c961167fc8ec2ebadc95866c8a33a190a1f33e6c603b62fed464b979306.png)
 [Contexto 8](../../assets/originals/e6da3da6fbba6a84a333d165b176751c79174b9f0daa0203537aa39df798c4db.png)
 
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/48da50120e75b99bdffc6b775a0a5724b72233c6550c0b5f51010c24f49622a5.png)
+
+```text
+Araújo, [2026.12.22 16:12]
+ok
+
+Bernardo, [2026.12.22 16:12]
+ok
+
+Calebe, [2026.12.22 16:12]
+ok
+
+Matheus Vieira, [2026.12.22 16:12]
+Ok
+
+Olga, [2026.12.22 16:12]
+ok
+
+Tortosa, [2026.12.22 16:12]
+ok
+
+Jessé, [2026.12.22 16:12]
+ok
+
+Marcia Prietsch, [2026.12.22 16:12]
+ok
+
+Patricia A, [2026.12.22 16:12]
+lá estarei e passarei à minha equipa
+
+Rodrigo Carvalho, [2026.12.22 16:12]
+Ok
+
+Mily, [2026.12.22 16:12]
+Ok
+
+Beatriz, [2026.12.22 16:12]
+Tá bom
+
+mary, [2026.12.22 16:12]
+Ok
+
+Ana pimpão, [2026.12.22 16:12]
+ok
+
+Rosi Soares, [2026.12.22 16:12]
+certo
+
+Levi, [2026.12.22 16:12]
+ok
+
+Lorenzo, [2026.12.22 16:12]
+ok
+
+Angie, [2026.12.22 16:12]
+Ok
+
+djalo1, [2026.12.22 16:12]
+ok
+
+costa, [2026.12.22 16:12]
+Ok
+
+Paulinha, [2026.12.22 16:12]
+ok
+
+Daniel, [2026.12.22 16:12]
+ok
+
+Diane, [2026.12.22 16:12]
+Ok
+
+Bel Picoli, [2026.12.22 16:12]
+ok
+
+Eliana, [2026.12.22 16:12]
+ok
+
+Erick, [2026.12.22 16:12]
+Ok
+
+Rafaela Gonçalves, [2026.12.22 16:12]
+sim
+
+Frank, [2026.12.22 16:12]
+ok
+
+vilar, [2026.12.22 16:12]
+ok
+
+Carla Ventura, [2026.12.22 16:12]
+Sim sim
+
+Jamily Nascimento, [2026.12.22 16:12]
+vou falar com os membros da minha equipa
+
+Edgar, [2026.12.22 16:12]
+[ Foto ]
+
+Lavres, [2026.12.22 16:12]
+ok
+
+M.João, [2026.12.22 16:12]
+Ok
+
+Francisco, [2026.12.22 16:12]
+ok
+
+Isabel, [2026.12.22 16:12]
+ok
+
+Nobre, [2026.12.22 16:12]
+Ok
+
+João Batista, [2026.12.22 16:12]
+Ok
+
+Jean Farias, [2026.12.22 16:12]
+ok
+
+Mary B., [2026.12.22 16:12]
+esta bem
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac63671f5e6bb2960c87110f1d8cb8f76fe95c9d600364d5e69822d544afc25c.png)
+[Contexto 2](../../assets/originals/63bb978f3d61c5c932185784e41b428183c056a1c11fa4bdddae49da2b40ed3c.png)
+[Contexto 3](../../assets/originals/6eab8d4563aba0ae71dbff6432077f030bd3cdd460f13c565b3fec9b00f03042.png)
+[Contexto 4](../../assets/originals/5a643f29268898fc061dd43ac5e1a24e1d91c9b544f9e54328c3a7aa82a88b5f.png)
+[Contexto 5](../../assets/originals/fc280ca69696bd98e7d386703c0dde3526fc463ac902daf74019ef90611ea04c.png)
+[Contexto 6](../../assets/originals/844970c3cb8a68da0b24216b95b392a87255fff54bdee07dd57bde4edb18fac3.png)
+[Contexto 7](../../assets/originals/89a059fe0ea23d15e2ac600fe32fd23acc2913339cb668a9f334cba1ead54308.png)
+[Contexto 8](../../assets/originals/48da50120e75b99bdffc6b775a0a5724b72233c6550c0b5f51010c24f49622a5.png)
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/82c051e11384f3dc9863bcbae813788e2a8f0569513ce08d8faaa623895b6d44.png)
+
+```text
+TIMI, [2026.12.22 16:11]
+[ Foto ]
+
+TIMI, [2026.12.22 16:11]
+Pedimos a todos os parceiros que partilhem esta informação com cada membro da vossa equipa. É obrigatório participar nas reuniões importantes: ao obterem as informações mais recentes para o vosso próprio desenvolvimento, devem também levar os membros da equipa a desenvolverem-se em conjunto.
+
+Solanje, [2026.12.22 16:12]
+Ok
+
+Dias, [2026.12.22 16:12]
+feito
+
+Ana Cunha, [2026.12.22 16:12]
+[ Foto ]
+
+Tiago, [2026.12.22 16:12]
+tá bem
+
+Victória Alves ✨, [2026.12.22 16:12]
+ok
+
+Mayeuris, [2026.12.22 16:12]
+ótimo
+
+Dinis, [2026.12.22 16:12]
+ok
+
+Cla, [2026.12.22 16:12]
+show
+
+Joyce, [2026.12.22 16:12]
+Ok
+
+brunonettoo, [2026.12.22 16:12]
+Ok
+
+kruz, [2026.12.22 16:12]
+ok
+
+Balde, [2026.12.22 16:12]
+Oii
+
+Carlos, [2026.12.22 16:12]
+ok
+
+Balde, [2026.12.22 16:12]
+Olá
+
+Fénix Infinity, [2026.12.22 16:12]
+Claro que sim
+
+Iolanda V., [2026.12.22 16:12]
+está bem
+
+MayaCesar, [2026.12.22 16:12]
+ok
+
+Nicoly, [2026.12.22 16:12]
+ok
+
+Jessica, [2026.12.22 16:12]
+Ok
+
+ekira, [2026.12.22 16:12]
+Ok
+
+Araújo, [2026.12.22 16:12]
+ok
+
+Bernardo, [2026.12.22 16:12]
+ok
+
+Calebe, [2026.12.22 16:12]
+ok
+
+Matheus Vieira, [2026.12.22 16:12]
+Ok
+
+Olga, [2026.12.22 16:12]
+ok
+
+Tortosa, [2026.12.22 16:12]
+ok
+
+Jessé, [2026.12.22 16:12]
+ok
+
+Marcia Prietsch, [2026.12.22 16:12]
+ok
+
+Patricia A, [2026.12.22 16:12]
+lá estarei e passarei à minha equipa
+
+Rodrigo Carvalho, [2026.12.22 16:12]
+Ok
+
+Mily, [2026.12.22 16:12]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48da50120e75b99bdffc6b775a0a5724b72233c6550c0b5f51010c24f49622a5.png)
+[Contexto 2](../../assets/originals/5a10ac9f6d7d5663c99249c43306b0c45be278181e281cc76707501f9c6c0375.png)
+[Contexto 3](../../assets/originals/ff83d4d00b3e83c41145cbd8b48dfcdbd70b39ebcf82729bef6b6c4c347e8893.png)
+[Contexto 4](../../assets/originals/91bc4b6c50d57558c48405a4c5418a2c4f21348047641c4543c6ff71d61949b3.png)
+[Contexto 5](../../assets/originals/f791beffb02005af128e1fe233aef7049936ac3b1025271450fc6d340e5a00b8.png)
+[Contexto 6](../../assets/originals/fbea7af6b33095faf9042a011a2aaa3a8bbc13b7785b46c99688053c50503aed.png)
+[Contexto 7](../../assets/originals/0dcd98e0c48b651979bdcb94d9a993e55f828817df697bec967a34cf40b75074.png)
+[Contexto 8](../../assets/originals/82c051e11384f3dc9863bcbae813788e2a8f0569513ce08d8faaa623895b6d44.png)
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/d36638f0eb1dc496eebc912ba05a3f03aaff41e01ce125a1d34ca36a2d03f6b7.png)
+
+```text
+simone, [2026.12.22 16:08]
+feliz por ser lembrado por ele
+
+Vady, [2026.12.22 16:08]
+Satisfação
+
+teixeira, [2026.12.22 16:08]
+feliz
+
+Meire, [2026.12.22 16:08]
+vale para nos aqui no Brasil também?
+
+Manuel 👑, [2026.12.22 16:08]
+feliz
+
+ANELIZA RODRIGUES, [2026.12.22 16:08]
+Feliz
+
+Juvenil, [2026.12.22 16:08]
+feliz
+
+ramonsampaio, [2026.12.22 16:08]
+feliz
+
+TIMI, [2026.12.22 16:08]
+Esperamos que todos participem ativamente e contactem proativamente o vosso gestor, para prepararem uma surpresa de Natal calorosa para os amigos próximos.
+
+TIMI, [2026.12.22 16:09]
+Não sejamos apenas pessoas que recebem calor, mas também pessoas que transmitem calor, para que este Natal se torne mais significativo graças às nossas ações!
+
+TIMI, [2026.12.22 16:09]
+[ Foto ]
+
+TIMI, [2026.12.22 16:09]
+Atenção, parceiros: o pacote de boas-vindas para novos membros da loja TIMI abre hoje à noite, às 20h00. Quando as 200 vagas forem preenchidas, esta atividade termina.
+
+TIMI, [2026.12.22 16:10]
+Esperamos que os parceiros que ainda não compraram, após o fim da interação, contactem o seu referenciador ou o assistente da loja do gestor e depositem antecipadamente 100 USDT na sua conta da loja TIMI.
+
+TIMI, [2026.12.22 16:10]
+Quando a compra começar às 20h00, será muito mais fácil concluir a compra com sucesso. Sempre que termina uma ronda de compras da loja TIMI, verificamos que muitos parceiros perdem o horário de compra porque os fundos não chegaram a tempo ou porque a palavra-passe de transação está errada.
+
+TIMI, [2026.12.22 16:10]
+Por isso, o administrador da loja TIMI tem sempre lembrado a todos os parceiros que devem depositar os fundos com antecedência.
+
+TIMI, [2026.12.22 16:11]
+[ Foto ]
+
+TIMI, [2026.12.22 16:11]
+Pedimos a todos os parceiros que partilhem esta informação com cada membro da vossa equipa. É obrigatório participar nas reuniões importantes: ao obterem as informações mais recentes para o vosso próprio desenvolvimento, devem também levar os membros da equipa a desenvolverem-se em conjunto.
+
+Solanje, [2026.12.22 16:12]
+Ok
+
+Dias, [2026.12.22 16:12]
+feito
+
+Ana Cunha, [2026.12.22 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8bfe97d5aaba9989645e1647bfa8b8a6c3406d4f793ee9a772ccc1d8882e8873.png)
+[Contexto 2](../../assets/originals/277457f96a21f966e86c84b0381220af990a922b99a6cf7a933c8bae5ae87bd9.png)
+[Contexto 3](../../assets/originals/564a2ce0bc3736041c3abc8381ee4ec893edd51a49a45eb36a3e565604f977e8.png)
+[Contexto 4](../../assets/originals/1a862c80fed3bd0863b7fde75c9e8ead2b1ee83d528e1933b1142f4ce6bf25ee.png)
+[Contexto 5](../../assets/originals/abd225d504f0572e1e9128295dd49bb01db5df6a419294825ee8a4938076dd5a.png)
+[Contexto 6](../../assets/originals/08987c4884b39423c5a7c6a5e0a49287ce270247905554d5ca73dc51ed5ff19a.png)
+[Contexto 7](../../assets/originals/b7bd80faa1b7a17d07dc0311444618e9d45cd829e57e69036b66db3f560afe2f.png)
+[Contexto 8](../../assets/originals/d36638f0eb1dc496eebc912ba05a3f03aaff41e01ce125a1d34ca36a2d03f6b7.png)
+
