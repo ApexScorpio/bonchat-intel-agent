@@ -644,3 +644,255 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f117d0a47926fc35724ade559b59dbdd1c032d8ddaa4c4ca8846dc506fd1ac97.png)
 [Contexto 8](../../assets/originals/44ff2a54ea48bc856661eab6c8aaff06c48805b4b3215dcb66c03d3dbcb6ffa6.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/f8fac83abcc9dad946e0dd79d720c1d45d1916dab889e77518f26fd48d75dd0b.png)
+
+```text
+Armando, [2026.12.22 21:34]
+Ainda não terminou
+
+Duarte, [2026.12.22 21:34]
+obrigada chefe
+
+Inácio, [2026.12.22 21:34]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:34]
+As várias lojas de experiência da empresa já têm os presentes de Natal prontos. Durante este período, basta entrar na loja para receber um presente de Natal. Por isso, todos podem ir mais às lojas de experiência; não só podem aprender informações sobre a empresa, como também receber um presente de Natal.
+
+Eduardo Viegas, [2026.12.22 21:34]
+Obrigado Theodore pela reunião. Muito bom 🙏
+
+Selma Flor., [2026.12.22 21:34]
+Obrigada Theodore.
+
+Eduardo Pita, [2026.12.22 21:34]
+Obrigado Theodore
+
+ana martins, [2026.12.22 21:34]
+[ Foto ]
+
+Carlos Brandão, [2026.12.22 21:34]
+[ Foto ]
+
+Carlos Brandão, [2026.12.22 21:34]
+[ Foto ]
+
+Dja Araujo, [2026.12.22 21:34]
+boa noite obrigado
+
+Carlos Brandão, [2026.12.22 21:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/44ff2a54ea48bc856661eab6c8aaff06c48805b4b3215dcb66c03d3dbcb6ffa6.png)
+[Contexto 2](../../assets/originals/944b3687e7d3b0d95588c21bc10d4b45381ef6eeda38be9bf0e443fc682af40c.png)
+[Contexto 3](../../assets/originals/1be49c13ca14d71550c1c5528495601aab01f081f16516893a2ca3b81465dac2.png)
+[Contexto 4](../../assets/originals/3ef1a8edf37ac8e8ee3541eccbdb53b2e5717915a2b711c4828c3f07cfdc4ac7.png)
+[Contexto 5](../../assets/originals/69fb62711915f2cb8834f71633ce778b5dadec92c00c3ea8bff87868873683d9.png)
+[Contexto 6](../../assets/originals/6cbef01ee1b9aef1fb22d32d6ef82e15ef3be1de146c2af009f05362325f2178.png)
+[Contexto 7](../../assets/originals/f069d655f1bf4182b9bac782e5bce86ffb6506996c8d5d3f41a0caa86294f1e1.png)
+[Contexto 8](../../assets/originals/f8fac83abcc9dad946e0dd79d720c1d45d1916dab889e77518f26fd48d75dd0b.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/9cc2a6a2f16105e97bd2aa5f35440c9f7e077305523728c10745603db13ff211.png)
+
+```text
+Carlos Brandão, [2026.12.22 21:31]
+[ Foto ]
+
+Armando, [2026.12.22 21:31]
+lentidão do telemóvel
+
+seven, [2026.12.22 21:31]
+as reconpensas deviam ser de 5 pra cima.e não  0000
+
+Marlon BRASIL, [2026.12.22 21:31]
+quem tirou 68
+
+Dora, [2026.12.22 21:31]
+boa noite toda família timi
+
+MORETTO, [2026.12.22 21:31]
+💸
+
+Andrea Bispo, [2026.12.22 21:31]
+As várias lojas de experiência da empresa já têm os presentes de Natal prontos. Durante este período, basta entrar na loja para receber um presente de Natal. Por isso, todos podem ir mais às lojas de experiência; não só podem aprender informações sobre a empresa, como também receber um presente de Natal.
+
+Luís, [2026.12.22 21:31]
+0.63
+
+Liliana, [2026.12.22 21:31]
+não conssegui 😜
+
+Carlos Brandão, [2026.12.22 21:31]
+[ Foto ]
+
+Tatiane, [2026.12.22 21:32]
+boa noite
+
+Carlos Brandão, [2026.12.22 21:32]
+🥹
+
+seven, [2026.12.22 21:32]
+em sonhos broas  pastéis de batata doce bolo rainha
+🤣😍
+
+joao pedro, [2026.12.22 21:32]
+Já tá esgotado
+
+Selma Flor., [2026.12.22 21:32]
+Vai em MEU
+Depois em RESGATE
+Aparece um retangulo voce coloca o numero do Codigo.
+
+Agnalda, [2026.12.22 21:32]
+🤣🤣🤣
+
+Fernanda, [2026.12.22 21:32]
+obgada   chefe
+
+Ncono, [2026.12.22 21:32]
+0.7
+
+Relíquia Tioló, [2026.12.22 21:33]
+esgotado
+
+maria quintinhas, [2026.12.22 21:33]
+0.31
+
+Sandra sousa, [2026.12.22 21:33]
+obrigado,e boa noite
+
+Felipe, [2026.12.22 21:33]
+Boa noite
+
+Igor, [2026.12.22 21:33]
+0.04
+
+Alessandro, [2026.12.22 21:33]
+obrigado
+
+seven, [2026.12.22 21:33]
+theodoreeeeeee
+
+Ligia, [2026.12.22 21:33]
+Obrigado Theodore pela reunião
+
+Jorgedias, [2026.12.22 21:34]
+obrigado Theodore! bom natal
+
+Aliona, [2026.12.22 21:34]
+Obrigada Theodore
+
+Armando, [2026.12.22 21:34]
+Ainda não terminou
+
+Duarte, [2026.12.22 21:34]
+obrigada chefe
+
+Inácio, [2026.12.22 21:34]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:34]
+As várias lojas de experiência da empresa já têm os presentes de Natal prontos. Durante este período, basta entrar na loja para receber um presente de Natal. Por isso, todos podem ir mais às lojas de experiência; não só podem aprender informações sobre a empresa, como também receber um presente de Natal.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f8fac83abcc9dad946e0dd79d720c1d45d1916dab889e77518f26fd48d75dd0b.png)
+[Contexto 2](../../assets/originals/a29218760612a0e066c7901dc9f0fcd0c9525f6dfcbb22e96176b8fc3ae0d8fd.png)
+[Contexto 3](../../assets/originals/6ddfe8fefa397e51ea0104d3ff3f5936c8f48f2d5503b1b38b3b3e56b4afee51.png)
+[Contexto 4](../../assets/originals/f7079807f29ad52f5cf580eb217c5dca1b9467bc7b52a2a8daffc58a2177fd02.png)
+[Contexto 5](../../assets/originals/20a7a3089bf7261371107615885ea14718d0690c934e131468c2db1f16020bea.png)
+[Contexto 6](../../assets/originals/16bb32dbf555b44cebbc93ba7af13541215f98b5c23421befefc40aaab1ed8d6.png)
+[Contexto 7](../../assets/originals/d3f16e7be6002dbe9d1c272aff3d8cdfcd2564267a0056131e03be65ac7e9970.png)
+[Contexto 8](../../assets/originals/9cc2a6a2f16105e97bd2aa5f35440c9f7e077305523728c10745603db13ff211.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/b699305291784d9b7f689ed8d679f276516f39aa3aefb3350a0205abfd49c627.png)
+
+```text
+nunes, [2026.12.22 21:30]
+[ Foto ]
+
+Aliona, [2026.12.22 21:30]
+0.41
+
+nunes, [2026.12.22 21:30]
+Obrigado Teodoro
+
+Armando, [2026.12.22 21:30]
+0.0
+
+Salomé, [2026.12.22 21:30]
+a sério?!
+
+Arlinda, [2026.12.22 21:30]
+3,58
+
+Brice Cunha, [2026.12.22 21:30]
+0.2
+
+Larissa Oliveira, [2026.12.22 21:31]
+0.19
+
+Salomé, [2026.12.22 21:31]
+😢
+
+Luisa, [2026.12.22 21:31]
+[ Foto ]
+
+Solange, [2026.12.22 21:31]
+Como assim? Euros ????
+
+Tiago, [2026.12.22 21:31]
+Esgotou família
+
+oliveira, [2026.12.22 21:31]
+0.04
+
+maria quintinhas, [2026.12.22 21:31]
+0.31
+
+Carlos Brandão, [2026.12.22 21:31]
+[ Foto ]
+
+Armando, [2026.12.22 21:31]
+lentidão do telemóvel
+
+seven, [2026.12.22 21:31]
+as reconpensas deviam ser de 5 pra cima.e não  0000
+
+Marlon BRASIL, [2026.12.22 21:31]
+quem tirou 68
+
+Dora, [2026.12.22 21:31]
+boa noite toda família timi
+
+MORETTO, [2026.12.22 21:31]
+💸
+
+Andrea Bispo, [2026.12.22 21:31]
+As várias lojas de experiência da empresa já têm os presentes de Natal prontos. Durante este período, basta entrar na loja para receber um presente de Natal. Por isso, todos podem ir mais às lojas de experiência; não só podem aprender informações sobre a empresa, como também receber um presente de Natal.
+
+Luís, [2026.12.22 21:31]
+0.63
+
+Liliana, [2026.12.22 21:31]
+não conssegui 😜
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9cc2a6a2f16105e97bd2aa5f35440c9f7e077305523728c10745603db13ff211.png)
+[Contexto 2](../../assets/originals/3d597948f3e88088df582f447b9534ad80d8cc911eddd082dff673f24bc84161.png)
+[Contexto 3](../../assets/originals/60bd796c565884050dfc81d3aa62cf3df508d8f6a0494e1b816098427ca7e58a.png)
+[Contexto 4](../../assets/originals/c56dbee21967f8755d5d2c31d5dcbf3464ee3fc227dae2052c4bd6ad54da768f.png)
+[Contexto 5](../../assets/originals/5d1f4e2083943119f3432b253bdeed9f5169530d6b320664a53cf34d918dae8b.png)
+[Contexto 6](../../assets/originals/479fe903bd6fb6662aa9ebcc7e6358cb2e8b95ac8fbc7c2d2fc79e38fec3a46d.png)
+[Contexto 7](../../assets/originals/644083f2501d36f6bf7ba2bebea86489fe716c784825b08fcc176eb32ef19c2c.png)
+[Contexto 8](../../assets/originals/b699305291784d9b7f689ed8d679f276516f39aa3aefb3350a0205abfd49c627.png)
+
