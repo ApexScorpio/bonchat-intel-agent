@@ -17792,3 +17792,128 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/17b54f8579e4176bb8b62aa4f6bec14f3710dbc3616668d39a910042c1747c27.png)
 [Contexto 9](../../assets/originals/a7ba0891c6b11d90f53fabfbef2bbfc1f1226c39e8b63817e82e9905baf39e6b.png)
 
+## Bloco 310
+
+[Imagem de contexto](../../assets/originals/46cd793a3bf31df9f4ce029c4f01ba1b6e130c1826d98bd478cf2e262c524680.png)
+
+```text
+Felismina, [2026.12.22 11:42]
+[ Foto ]
+
+Cleusa, [2026.12.22 11:42]
+[ Foto ]
+
+Cleusa, [2026.12.22 11:42]
+Bom dia alguém também não está a conseguir dar go ?
+
+Luziene Araújo, [2026.12.22 11:43]
+Bom dia grupo Timi
+
+Fernando, [2026.12.22 11:43]
+go
+
+Israel Montes, [2026.12.22 11:43]
+O meu tbm n está a funcionar
+
+Almas, [2026.12.22 11:43]
+nao estou aconseguir tb
+
+Israel Montes, [2026.12.22 11:43]
+[ Foto ]
+
+Juanito, [2026.12.22 11:43]
+Já consegui ter acesso, caso alguém não esteja tendo acesso é só ir pelo computador que funciona normalmente
+
+Rosimeire, [2026.12.22 11:44]
+Olá a todos! Sou a Rose.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Guilhermina, [2026.12.22 11:44]
+[ Foto ]
+
+Rosimeire, [2026.12.22 11:44]
+O meu agradecimento também à minha líder Raquel Raimundo. Obrigada e gratidão por tudo 🙏
+
+Laura Melo, [2026.12.22 11:44]
+Não estou
+
+Ramos, [2026.12.22 11:44]
+Bom dia
+O meu não está funcionando
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7ba0891c6b11d90f53fabfbef2bbfc1f1226c39e8b63817e82e9905baf39e6b.png)
+[Contexto 2](../../assets/originals/d9f8c6b8b5b86dfc32e0167a0d7208eb0a5c1bf02be5c2720de6d0c27a0dd141.png)
+[Contexto 3](../../assets/originals/d1675a25911cbbfb7eb6e3bf1dda09feab278105a00839928a6aa52d05411808.png)
+[Contexto 4](../../assets/originals/389f2eda032a51c85572c39ac23742cc24f701020a3cc0470cf7b2773cf5f54d.png)
+[Contexto 5](../../assets/originals/c9e4b95fe154d4522294097ae56425b1fd37db87699eb9df183eb4dc1d25d544.png)
+[Contexto 6](../../assets/originals/8d43fa39417917234a507f8895c5df56feadcf6b4d9af2fd0e6828ebe09e847b.png)
+[Contexto 7](../../assets/originals/6d4d97186ab8049b1886341d2c611eee79d13ac8fd43fd00ebcb1d3497466b4c.png)
+[Contexto 8](../../assets/originals/9610c96faca9f28203b5af7c0145202364f171d869cc9416013cd16b17e1b861.png)
+[Contexto 9](../../assets/originals/46cd793a3bf31df9f4ce029c4f01ba1b6e130c1826d98bd478cf2e262c524680.png)
+
+## Bloco 311
+
+[Imagem de contexto](../../assets/originals/439758455bef7054d416cf0d2e5977cfe55775c36fdfd4df119b9fb01ff0dfb0.png)
+
+```text
+Mikael, [2026.12.22 11:41]
+[ Foto ]
+
+Simoes1974, [2026.12.22 11:41]
+Boom dia a todos!!!
+
+ane, [2026.12.22 11:41]
+[ Foto ]
+
+Margarida, [2026.12.22 11:41]
+Eu consegui com o primeiro link o timivht.com
+
+ane, [2026.12.22 11:41]
+O meu não funciona
+
+edu, [2026.12.22 11:42]
+Não entra nem colocando manual esses links
+
+Fernando, [2026.12.22 11:42]
+como consegui
+
+Marie, [2026.12.22 11:42]
+[ Arquivo : PHOTO-2026-12-22-11-38-13.jpg ]
+
+Pereira, [2026.12.22 11:42]
+[ Foto ]
+
+Felismina, [2026.12.22 11:42]
+[ Foto ]
+
+Cleusa, [2026.12.22 11:42]
+[ Foto ]
+
+Cleusa, [2026.12.22 11:42]
+Bom dia alguém também não está a conseguir dar go ?
+
+Luziene Araújo, [2026.12.22 11:43]
+Bom dia grupo Timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46cd793a3bf31df9f4ce029c4f01ba1b6e130c1826d98bd478cf2e262c524680.png)
+[Contexto 2](../../assets/originals/256c5f105dd969fa753b3b8e056ae44ccd9cb3ab338504acfa033676842702a4.png)
+[Contexto 3](../../assets/originals/65a0fd63c4b69a135600e2365b97eb13ecc5368249ef5b9e0a6c61927ef8028a.png)
+[Contexto 4](../../assets/originals/c1324d6ecec612ba820cd1f72f49940de8bf2d21e45843924b89891a97185b3e.png)
+[Contexto 5](../../assets/originals/1125298300111e8ccdea6a6967a371ad6cf14a5520a53f0f77bec7eab12272d0.png)
+[Contexto 6](../../assets/originals/2733efe6ea225becd6d6eb441a6c7751a64d4f70bf84b139c8a56b22b8613f84.png)
+[Contexto 7](../../assets/originals/7543a06b62afca8a1fad4d301bd9eb3bf1cc883bf97bb37e3d3088ae633a011c.png)
+[Contexto 8](../../assets/originals/439758455bef7054d416cf0d2e5977cfe55775c36fdfd4df119b9fb01ff0dfb0.png)
+
