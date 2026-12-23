@@ -5600,3 +5600,157 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b926214792cead78c4606c27f166ba5bd9df2987c90f49e12621c4b86e3be658.png)
 [Contexto 8](../../assets/originals/57720a45017c0d1e5404af97c3a6693f217589e229d8bdbede4c2bc5aca56ad3.png)
 
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/eaf284356916d7b6c4e5acc26b0d94935c6361fa00ad5a41884622fad6ec7568.png)
+
+```text
+Alicia, [2026.12.22 18:10]
+[ Foto ]
+
+Alicia, [2026.12.22 18:10]
+[ Foto ]
+
+Alicia, [2026.12.22 18:10]
+[ Foto ]
+
+Alicia, [2026.12.22 18:10]
+Os presentes para os membros da minha equipa, agradeço ao Theodore por todo apoio e incentivo. Obrigada Osvaldo pela ajuda também! 
+Vamos pra cima 💚
+
+Alicia, [2026.12.22 18:10]
+[ Vídeo ]
+
+Mauro Silva, [2026.12.22 18:12]
+@Alicia Todos podem comprar este presente de Natal
+
+Tania Martins, [2026.12.22 18:12]
+[ Arquivo : VID_20261222_180426.mp4 ]
+
+ira, [2026.12.22 18:13]
+[ Foto ]
+
+Douglas, [2026.12.22 18:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57720a45017c0d1e5404af97c3a6693f217589e229d8bdbede4c2bc5aca56ad3.png)
+[Contexto 2](../../assets/originals/9c8a76b5115f437d4108300435f475abffb6e9ed0392004df1c10677638d442b.png)
+[Contexto 3](../../assets/originals/90bdb2d1e50866d39cca37eae353b9574ef60ae5fe0bc5eb6e70be47908598fc.png)
+[Contexto 4](../../assets/originals/58eb6054bb346d9b9317a01858c780a86d76927324d7debf952e0dbbe4c7a9bd.png)
+[Contexto 5](../../assets/originals/cb9b9344e6aaf8e8f58b7489077e26c2f21bb410bf67ed7b1eda8c90f1cd3e1e.png)
+[Contexto 6](../../assets/originals/c1c8fae089f2ce89309471dfa0cbd2e948f7cc161d353affde01e24f180e4753.png)
+[Contexto 7](../../assets/originals/4f21ae7888493a88251ae33a55ec89eaf68f235df09dab79c75bc09d6a040d4a.png)
+[Contexto 8](../../assets/originals/eaf284356916d7b6c4e5acc26b0d94935c6361fa00ad5a41884622fad6ec7568.png)
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/475fd755ae39307745fa8a98ec9072badd9c118e2a6688ef2e9521d666fece56.png)
+
+```text
+macedo, [2026.12.22 18:04]
+[ Foto ]
+
+TIMI, [2026.12.22 18:04]
+[ Foto ]
+
+TIMI, [2026.12.22 18:04]
+🎉 O Natal está a chegar!
+Cada parceiro pode preparar antecipadamente a lista de amigos a quem pretende enviar votos de Boas Festas e solicitar ao gestor o custo dos presentes.
+
+💐 Depois da aprovação do gestor, pode comprar presentes de Natal para os amigos, sendo os custos suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Um presente transmite votos de Boas Festas; uma ação reforça a amizade entre todos.
+Vamos levar juntos o calor e o cuidado da TIMI a mais amigos! 💪🎄
+
+macedo, [2026.12.22 18:04]
+A senha de transação é a senha da conta timi?
+
+Marquinhos95, [2026.12.22 18:04]
+123456
+
+macedo, [2026.12.22 18:08]
+Okk
+
+marcinha do litoral sp, [2026.12.22 18:09]
+[ Foto ]
+
+Alicia, [2026.12.22 18:10]
+[ Foto ]
+
+Alicia, [2026.12.22 18:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/567440fd40dd65375325fb6ed6f030d8aa5e57ac397311cc85a31c74ce8d423b.png)
+[Contexto 2](../../assets/originals/d3d4c32aee2e6e31193cbff456d69f88cf8bc207801e65e5c3bb68ac3c68ad74.png)
+[Contexto 3](../../assets/originals/6d0f7409c5218538da124ab5de13dfd5228aca246238ca410e79f1c7a0db96ac.png)
+[Contexto 4](../../assets/originals/1f83a6abc1d3fb40ba03f97bd0413d21d3eaf8989faadf50918536ac33ff69b1.png)
+[Contexto 5](../../assets/originals/517b997634530f2702f8a9c8e942418c15579ea5d51b2c67d81ca09e3f9ab004.png)
+[Contexto 6](../../assets/originals/00ea640aec1f6c906ab03bd03c7233c84d304c7eab3adc602826055cbc51876f.png)
+[Contexto 7](../../assets/originals/bcf1906e547c3e2e7f2f179e8027541e7a0a2311e65c098bf49e8f2b1c43f69c.png)
+[Contexto 8](../../assets/originals/475fd755ae39307745fa8a98ec9072badd9c118e2a6688ef2e9521d666fece56.png)
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/603cf52023b4763f413786375a63ea1c35e4c92feeb1903c008680fd15c3a890.png)
+
+```text
+Bárbara, [2026.12.22 17:58]
+O meu amigo já comprou o dispositivo T5. Ele usufrui de 7 dias de rendimentos do dispositivo T6, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+TIMI Mall — Administrador, [2026.12.22 17:58]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Preparem antecipadamente fundos suficientes, para evitarem perder o horário de compra.
+
+Carlinda, [2026.12.22 17:59]
+[ Foto ]
+
+Bárbara, [2026.12.22 18:01]
+[ Foto ]
+
+Bárbara, [2026.12.22 18:02]
+Olá a todos, sou a Bárbara. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Blanche, [2026.12.22 18:03]
+Ok
+
+macedo, [2026.12.22 18:04]
+[ Foto ]
+
+TIMI, [2026.12.22 18:04]
+[ Foto ]
+
+TIMI, [2026.12.22 18:04]
+🎉 O Natal está a chegar!
+Cada parceiro pode preparar antecipadamente a lista de amigos a quem pretende enviar votos de Boas Festas e solicitar ao gestor o custo dos presentes.
+
+💐 Depois da aprovação do gestor, pode comprar presentes de Natal para os amigos, sendo os custos suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Um presente transmite votos de Boas Festas; uma ação reforça a amizade entre todos.
+Vamos levar juntos o calor e o cuidado da TIMI a mais amigos! 💪🎄
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce613962d8dad5c9e4cde9d5588cf61057854a636f4b976601aec3a10c98c2f7.png)
+[Contexto 2](../../assets/originals/30b402dc95ae376ac6c76d2f3e20a7c200484ea824bfc79fc4201668e3adcefe.png)
+[Contexto 3](../../assets/originals/ba592817a4d19354e3b981ff04235afa5522c3f78f4a45993ffb3921c89c5de2.png)
+[Contexto 4](../../assets/originals/c91391ebfc24e471553cc258b7709b86f7d04b70dc26e125dad18534dafae749.png)
+[Contexto 5](../../assets/originals/258c95d04b1f4a2d2661f6dd0d7be83d8fef9363ee30b686c3a8423237e4b80c.png)
+[Contexto 6](../../assets/originals/e60575755b1209c60912433c5a6014d8f9b6f058046d417f977d64b0ecde145d.png)
+[Contexto 7](../../assets/originals/001db6cfe8b7049246fd89936a708e11ab54cee095162d28fbc688f64fd712b9.png)
+[Contexto 8](../../assets/originals/603cf52023b4763f413786375a63ea1c35e4c92feeb1903c008680fd15c3a890.png)
+
