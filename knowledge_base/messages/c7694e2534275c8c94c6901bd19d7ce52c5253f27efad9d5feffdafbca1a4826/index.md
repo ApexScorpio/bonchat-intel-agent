@@ -375,3 +375,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e7ec6b3130cf84b2a2e8ca331f5c4acb737244243747336016f0b0d20d38ba05.png)
 [Contexto 8](../../assets/originals/015cba1df045fce8a3fe97864d6635551ab4b0168362f7d77970e810e89570ab.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/e06949b9bd495da084f945f4099bce567b6d264bed0bdf5d99ebc7e5b6b13308.png)
+
+```text
+Josi, [2026.12.22 20:32]
+[ Foto ]
+
+Giullia Vida, [2026.12.22 20:32]
+[ Foto ]
+
+Giullia Vida, [2026.12.22 20:33]
+Eu Apoio o Alexey ser o melhor gestor do ano
+
+Fernando, [2026.12.22 20:34]
+Desculpa, mas o melhor deste ano será Theodore.
+
+Erika Moraes, [2026.12.22 20:34]
+Eu Apoio o Alexey ser o melhor gestor do ano
+
+Callifo, [2026.12.22 20:35]
+[ Foto ]
+
+Callifo, [2026.12.22 20:35]
+[ Foto ]
+
+Bermudo, [2026.12.22 20:35]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/015cba1df045fce8a3fe97864d6635551ab4b0168362f7d77970e810e89570ab.png)
+[Contexto 2](../../assets/originals/b5f7b0cf3277bc2492eb10649f2e87be229ea41cf4b889e01636ac73e162bcc3.png)
+[Contexto 3](../../assets/originals/9d6fce00c0a35b712c1f30ee307094aa2c116427c64b0ee3bf407e5f61c15b84.png)
+[Contexto 4](../../assets/originals/4cfc36b57fa2324fc8a9fda4503c895b6ae09473a06eab1912285b3d9135dc69.png)
+[Contexto 5](../../assets/originals/e2f4b5a82858b45d3fe52010c0756ead066719cf22c9acb482277025c098b834.png)
+[Contexto 6](../../assets/originals/2a271165735fc2663ae42e30bca940b4aaf4d6a7cf8334e9803f3734597af933.png)
+[Contexto 7](../../assets/originals/5bd3cd384c6f89d239592f203b7f4f7812089b5e603f32244977ed5c681e7695.png)
+[Contexto 8](../../assets/originals/e06949b9bd495da084f945f4099bce567b6d264bed0bdf5d99ebc7e5b6b13308.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/994cc368194e69dc2d81ca40dec7007285ce34df8840a0e13c82396001ef6a33.png)
+
+```text
+Luis Quintas, [2026.12.22 20:27]
+[ Foto ]
+
+Campos, [2026.12.22 20:27]
+[ Foto ]
+
+Helena, [2026.12.22 20:29]
+[ Foto ]
+
+Douglas, [2026.12.22 20:29]
+[ Foto ]
+
+Isaac Pimpao, [2026.12.22 20:30]
+[ Foto ]
+
+Josi, [2026.12.22 20:32]
+[ Foto ]
+
+Giullia Vida, [2026.12.22 20:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e06949b9bd495da084f945f4099bce567b6d264bed0bdf5d99ebc7e5b6b13308.png)
+[Contexto 2](../../assets/originals/332277be1ad9fcaaecf1c12f25edbb8ef12a847a2aec82bf86cd511112f71f05.png)
+[Contexto 3](../../assets/originals/0fdd31ad36c72fe1d56b7372957104023f0d5252e6da30383fd4d9b2073d2ae5.png)
+[Contexto 4](../../assets/originals/655cba961693c1f241b46386debd7a3f929c07be76782214df4243a6e63c445b.png)
+[Contexto 5](../../assets/originals/a4c094c5e3a00e7db9a683132c8df5987f96b5ed2e91b5c3552616eaa4b28029.png)
+[Contexto 6](../../assets/originals/f1a93afb7872598d582d7223884cea5e4bfe7d85dd895a7a28771d6d010a18b4.png)
+[Contexto 7](../../assets/originals/261207c994f4b4c718f65e5e4453e79c21fc0e693f0745c0ade70ec087c038e0.png)
+[Contexto 8](../../assets/originals/994cc368194e69dc2d81ca40dec7007285ce34df8840a0e13c82396001ef6a33.png)
+
