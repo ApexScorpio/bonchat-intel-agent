@@ -9022,3 +9022,161 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2e2df14324186777e293d71c8356e35ee188ec13c30ce8dc851089a64ebe2342.png)
 [Contexto 8](../../assets/originals/0d16c60b09d57bb670c898eae94efd547683264d8bc0f1c5bc4190ce47d2d028.png)
 
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/88403443261b977ff6ec0da87b00fdfa7394e9c6c48baa1f630d40761c6ed81d.png)
+
+```text
+maria quintinhas, [2026.12.22 12:12]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.22 12:14]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.22 12:16]
+Bom dia parceiros Timi
+
+Sara Santos, [2026.12.22 12:18]
+Bom dia a todos com alegria
+
+Elina, [2026.12.22 12:23]
+[ Foto ]
+
+Elina, [2026.12.22 12:23]
+[ Foto ]
+
+Cristina, [2026.12.22 12:23]
+[ Foto ]
+
+Cristina, [2026.12.22 12:26]
+recebimento das minhas recompensas de recrutamento e outra de 100 dólares por ter recrutado um novo parceiro em menos de 15 dias de me ter tornado parceira timi , o meu muito obrigada
+
+Alyssa, [2026.12.22 12:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9a72e052a414127f2ecafdd7613c461045754f421d7ab148df487683c2f95b19.png)
+[Contexto 2](../../assets/originals/dbe77d7705d83f9bbe08306322778d9c9d7035321cc6468a1c423d2831c7d524.png)
+[Contexto 3](../../assets/originals/0544f08aadf6f4777717d1caa045f4f72cfb5430143e2be064c03ad421a0f104.png)
+[Contexto 4](../../assets/originals/bebb085b6ba1f8ead59f69ab93d0774b550dcbc033cb82251a3853b1d2b0390a.png)
+[Contexto 5](../../assets/originals/39b28c4a5f7bbc896c8af454e97832821e68a67c8085676ce922a18779bc0ccf.png)
+[Contexto 6](../../assets/originals/20c61425cc901286a8c8fd1cbf03db7cc03732f7774244f67e8711a6cbf4156e.png)
+[Contexto 7](../../assets/originals/810cbb9abe236bca07b9c064e7450356bf810039ec9f38d7766812152f9b60b1.png)
+[Contexto 8](../../assets/originals/bc9da3e71d7b98db819b247e5e9fd15caa7d3afc882312988677bf0866c780e3.png)
+[Contexto 9](../../assets/originals/88403443261b977ff6ec0da87b00fdfa7394e9c6c48baa1f630d40761c6ed81d.png)
+
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/8521a4e72dfb75d095afcc08815954224f05c800553927f9de7ddff2c766a7b9.png)
+
+```text
+maria quintinhas, [2026.12.22 12:04]
+bom dia
+
+Tania Martins, [2026.12.22 12:09]
+[ Foto ]
+
+Tania Martins, [2026.12.22 12:09]
+[ Foto ]
+
+Tania Martins, [2026.12.22 12:09]
+o pai natal da TIMI chegou
+
+Isis Sobral, [2026.12.22 12:11]
+Wowww que linda está a aplicação no modo Natal 🥰😍😍👏🏻👏🏻
+
+maria quintinhas, [2026.12.22 12:12]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.22 12:14]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.22 12:16]
+Bom dia parceiros Timi
+
+Sara Santos, [2026.12.22 12:18]
+Bom dia a todos com alegria
+
+Elina, [2026.12.22 12:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/88403443261b977ff6ec0da87b00fdfa7394e9c6c48baa1f630d40761c6ed81d.png)
+[Contexto 2](../../assets/originals/4a6472ff47d3872c34f16f89bede18f65112be731fb7f6b858fa4c75dd43600f.png)
+[Contexto 3](../../assets/originals/55348896544209ed62fd19dd18fb58727c24d6abd8a89e7ede397c5193f8a87b.png)
+[Contexto 4](../../assets/originals/0d5c43207a64cf217e1a6cfbe9e6e4f627f63e08467c2f8a5c9b5ad927b8d5b7.png)
+[Contexto 5](../../assets/originals/9c8a206193b180dc91ba2da5d7ac908a8ce1fc4b87046dc50a222041759eb489.png)
+[Contexto 6](../../assets/originals/8ebbf9a8dc5627a6df88ef38594422dbdc2e56d66d4f2854afacde15b07f95b7.png)
+[Contexto 7](../../assets/originals/c0daba0ba3a843851fa616efb62eac18173cd27b62c5cba2cb86ce807e615746.png)
+[Contexto 8](../../assets/originals/8521a4e72dfb75d095afcc08815954224f05c800553927f9de7ddff2c766a7b9.png)
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/9ac599b6bbd8f4e13d24ae411efc5c35a9959f7edbdebb8ce5261f7fd8319601.png)
+
+```text
+Cindy, [2026.12.22 11:49]
+Ajudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+Cindy, [2026.12.22 11:51]
+[ Foto ]
+
+Cindy, [2026.12.22 11:51]
+Olá a todos, sou a Cindy. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Alex Arrais, [2026.12.22 11:55]
+Bom dia a Todos
+
+MNEVES, [2026.12.22 11:57]
+Bom dia parceiros!
+
+Ana Petrucci, [2026.12.22 11:59]
+Ajudei o meu amigo a comprar o dispositivo T3. Ele pode usufruir de 3 dias de rendimentos do dispositivo T4, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+Obrigada TIMi
+Agradeço ao meu gestor Theodore por tora a ajuda
+
+TIMI Mall — Administrador, [2026.12.22 12:01]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+Beatriz, [2026.12.22 12:03]
+[ Foto ]
+
+maria quintinhas, [2026.12.22 12:04]
+bom dia
+
+Tania Martins, [2026.12.22 12:09]
+[ Foto ]
+
+Tania Martins, [2026.12.22 12:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8521a4e72dfb75d095afcc08815954224f05c800553927f9de7ddff2c766a7b9.png)
+[Contexto 2](../../assets/originals/1ad4510fb609ed984b386c7ac46424df471b53fa583028c680b683b837ba9290.png)
+[Contexto 3](../../assets/originals/616cb132530a801405889100a623735eb17f299427a5af4d86e7149c8a4454f8.png)
+[Contexto 4](../../assets/originals/6682015f6bda945af9a4b87bfba3728a7bf5cc7dff54080cce7193461b31736c.png)
+[Contexto 5](../../assets/originals/ec009ad52e15e1cd3999366d184008604965cdff22da466afb1390e51e5e6883.png)
+[Contexto 6](../../assets/originals/004686be7b18c4ca5d8a3e42228e2dff0cc0b15ccaa223580fa0d6de9a39f2ba.png)
+[Contexto 7](../../assets/originals/1fab03ed71733b22cea3c2cc729ddefa5faff803efef19186463f363e1ac0103.png)
+[Contexto 8](../../assets/originals/9ac599b6bbd8f4e13d24ae411efc5c35a9959f7edbdebb8ce5261f7fd8319601.png)
+
