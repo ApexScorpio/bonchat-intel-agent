@@ -9519,3 +9519,245 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0f2062430fd11b996d6f0e29291745a2ce2a2916f7f64b17e03566f3a40a1372.png)
 [Contexto 8](../../assets/originals/7fe1674f8e3608ea4e90bdc8f85b2ca8f43b776999505277c8be668ad735af68.png)
 
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/dd72e17ef8b4cea1485066777f1016fde16c8fce9f7bc7f1af75fe6f0d3da661.png)
+
+```text
+Juvenil, [2026.12.22 11:11]
+não mandarão ainda o código
+
+roxana montes, [2026.12.22 11:12]
+Ainda não 👎
+
+maria quintinhas, [2026.12.22 11:12]
+.
+
+Giovanni, [2026.12.22 11:12]
+bom dia
+
+FabioPires, [2026.12.22 11:13]
+Bom dia
+
+Edmilson, [2026.12.22 11:14]
+Bom dia chat
+
+Jorgedias, [2026.12.22 11:14]
+bom dia
+
+rute, [2026.12.22 11:14]
+Bom dia código
+
+Aliona, [2026.12.22 11:14]
+Bom dia estamos em áspera dê código
+
+dania maia, [2026.12.22 11:14]
+Ainda n saiu
+
+Aliona, [2026.12.22 11:15]
+não
+
+Denis Cabral, [2026.12.22 11:15]
+Bom dia a todos os parceiros TIMI
+
+Denis Cabral, [2026.12.22 11:15]
+Com a aproximação do Natal a equipa também está a crescer cada vez mais parceiros juntam-se ao TIMI e o esforço de todos está a impulsionar o mercado passo a passo
+
+Denis Cabral, [2026.12.22 11:15]
+Cada progresso não seria possível sem a participação ativa e o empenho de todos obrigado pelo apoio e pela persistência de sempre
+
+Denis Cabral, [2026.12.22 11:15]
+Para dar a todos mais oportunidades de expandir o mercado e conquistar recompensas antes do Natal a atividade de bónus de recrutamento extra do TIMI será prolongada por mais três dias
+
+Denis Cabral, [2026.12.22 11:15]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 11:15]
+Espero que todos aproveitem esta oportunidade e ajam ativamente para conquistar melhores resultados para si e para a equipa
+
+Denis Cabral, [2026.12.22 11:15]
+Entretanto as bicicletas partilhadas do TIMI chegaram com sucesso ao Brasil o que marca um passo importante na construção do mercado brasileiro
+
+Denis Cabral, [2026.12.22 11:15]
+No futuro a empresa continuará a impulsionar o desenvolvimento dos mercados português e brasileiro construindo gradualmente lojas de cooperação e centros de experiência offline e planeando realizar lançamentos de produtos
+
+Denis Cabral, [2026.12.22 11:15]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 11:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7fe1674f8e3608ea4e90bdc8f85b2ca8f43b776999505277c8be668ad735af68.png)
+[Contexto 2](../../assets/originals/90fa54a565632568c484d7b3f6a2b2464e94ce5dae78f7958439fe3af3f0c2ed.png)
+[Contexto 3](../../assets/originals/d046ea78591993049c0c96a9025646bf183361602e9c73ffd34a83ceada58221.png)
+[Contexto 4](../../assets/originals/2bfcc016cfc28f90e23e25a836a23a6fb8a0c6e2aa34571f4d48882aeb3e0233.png)
+[Contexto 5](../../assets/originals/f205408ac9bbefe061b8c3cc40979b9b7c46f9b76d234cf541bf18d1b260cd40.png)
+[Contexto 6](../../assets/originals/3c8399934127b42d8978de8b5ebb23bc31415190be1e4c420c98c82987158bab.png)
+[Contexto 7](../../assets/originals/610bb5be25ce82e29bb8a2645f23095e4432c332890d75a1e0e7305cde8d3b2d.png)
+[Contexto 8](../../assets/originals/dd72e17ef8b4cea1485066777f1016fde16c8fce9f7bc7f1af75fe6f0d3da661.png)
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/c617387635c10f689540083fbbedbd4038d7f4b64caef25cfd2a80ff8a1ef1cd.png)
+
+```text
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Foto ]
+
+Miguel Libanio, [2026.12.22 11:11]
+📌📌📌Atenção, parceiros: restam 400 vagas para os ténis de desporto com benefícios da loja TIMI — 200 amanhã ao meio-dia, às 12h00, e 200 amanhã à noite, às 20h00. Os parceiros que pretendem comprar podem contactar agora o seu referenciador ou o assistente da loja do gestor, para os ajudar a depositar antecipadamente fundos suficientes e evitar perder o horário de compra.
+
+Miguel Libanio, [2026.12.22 11:11]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Juvenil, [2026.12.22 11:11]
+não mandarão ainda o código
+
+roxana montes, [2026.12.22 11:12]
+Ainda não 👎
+
+maria quintinhas, [2026.12.22 11:12]
+.
+
+Giovanni, [2026.12.22 11:12]
+bom dia
+
+FabioPires, [2026.12.22 11:13]
+Bom dia
+
+Edmilson, [2026.12.22 11:14]
+Bom dia chat
+
+Jorgedias, [2026.12.22 11:14]
+bom dia
+
+rute, [2026.12.22 11:14]
+Bom dia código
+
+Aliona, [2026.12.22 11:14]
+Bom dia estamos em áspera dê código
+
+dania maia, [2026.12.22 11:14]
+Ainda n saiu
+
+Aliona, [2026.12.22 11:15]
+não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dd72e17ef8b4cea1485066777f1016fde16c8fce9f7bc7f1af75fe6f0d3da661.png)
+[Contexto 2](../../assets/originals/12fdde970dd90116d3641b621fb09129a8d9d55f68c10ea7fd12c703863ab8c5.png)
+[Contexto 3](../../assets/originals/426d4493f2eb22b2a6851216b660504f21c629357e1ce361f0e92f6c9e58af7f.png)
+[Contexto 4](../../assets/originals/5d33912ffccc417d5e4a63f2283ed1dee83deb9803b2364f28b6efb9c41e5ee5.png)
+[Contexto 5](../../assets/originals/b71d235704324638b4921b5aeec690286a7489632f916972e4bf1384adc28e41.png)
+[Contexto 6](../../assets/originals/d23d938a065a55c7c21a20042ad72d63b255b77880b49dad0815fbbc092c180d.png)
+[Contexto 7](../../assets/originals/006f373e6ab07a500e38edbd55574672b95ecf156c23080204197856e06a51fe.png)
+[Contexto 8](../../assets/originals/c617387635c10f689540083fbbedbd4038d7f4b64caef25cfd2a80ff8a1ef1cd.png)
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/c92bfd6ed3fd0bec31bdc5e342cb3f4678fc0b3e1f4bc9e04ec999f244f32924.png)
+
+```text
+TIMI, [2026.12.22 11:06]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+Juvenil, [2026.12.22 11:07]
+tem código sim para colocar a bicicleta pra rodar só ainda não mandarao
+
+TIMI, [2026.12.22 11:08]
+[ Vídeo ]
+
+TIMI, [2026.12.22 11:08]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+
+TIMI, [2026.12.22 11:09]
+[ Vídeo ]
+
+TIMI, [2026.12.22 11:09]
+🎉🎉🎉A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu hoje o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+🔥🔥🔥Esperamos que todos se inspirem nela, mantenham uma atitude proativa, tenham coragem de se desafiar e ultrapassem continuamente os objetivos. Também esperamos que, no futuro, mais parceiros conquistem, através do seu próprio esforço, as suas próprias honras e recompensas!
+
+bruno silva, [2026.12.22 11:10]
+Bom dia
+
+dania maia, [2026.12.22 11:10]
+Jó
+ Alguém sabe o código
+
+João Olívio, [2026.12.22 11:10]
+bom dia meu amor
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+
+Miguel Libanio, [2026.12.22 11:11]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c617387635c10f689540083fbbedbd4038d7f4b64caef25cfd2a80ff8a1ef1cd.png)
+[Contexto 2](../../assets/originals/f33bd3a8284e937f9906d6326f5cd948ff909f5daed97aa57c6f22f152307364.png)
+[Contexto 3](../../assets/originals/b186a195384149592cf2527935a8da7c139f8f07fe84dff06754084027b63243.png)
+[Contexto 4](../../assets/originals/72d693fd8a59255aece90236f7edc5a8d7f4a0816e7d576297e3b2f0f981c531.png)
+[Contexto 5](../../assets/originals/6778a8151df3b30a560a9ec55c1f2d20fcfaea7e4c20e0ae0ca1c0514d20b34f.png)
+[Contexto 6](../../assets/originals/e07d302a1814b727f43ca599ade19a2eb67fb1415d0f94367cab3bf4641c6a9b.png)
+[Contexto 7](../../assets/originals/eaabe4466eb68cf2e3d0e4eb713006746aec9889239541b30d7f40b2e1b5713b.png)
+[Contexto 8](../../assets/originals/c92bfd6ed3fd0bec31bdc5e342cb3f4678fc0b3e1f4bc9e04ec999f244f32924.png)
+
