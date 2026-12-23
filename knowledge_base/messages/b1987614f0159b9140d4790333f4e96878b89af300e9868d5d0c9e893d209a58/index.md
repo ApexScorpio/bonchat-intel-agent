@@ -14350,3 +14350,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d52e249bfdc8d0545ae499206f65cc975d11fabfd77b29147476cb0976d993aa.png)
 [Contexto 8](../../assets/originals/0109165d79d3e9f16fb25fe70a4990d86c7a5a2b5a328da3bcb047872a133ad4.png)
 
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/54e06c54826885f4156bfe0f51de1187e53b1ef04d934f8041f9a73ee6efb2ee.png)
+
+```text
+Fénix Infinity, [2026.12.22 13:00]
+[ Foto ]
+
+Antonieta, [2026.12.22 13:00]
+[ Foto ]
+
+Ekira, [2026.12.22 13:00]
+Pessoal tem que clicar lá em cima do desenho branco co jeito vai aparecer a bicicleta por trás
+
+Le, [2026.12.22 13:00]
+Nao consegui colocar a bicicleta pra rodar hj
+
+Ana Petrucci, [2026.12.22 13:00]
+[ Foto ]
+
+Ediney007, [2026.12.22 13:00]
+bom dia
+
+Simoes1974, [2026.12.22 13:00]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f42a0485c5b6a5ac0d77051f49c914ff3f39441374576985c5c0888679c3fbc.png)
+[Contexto 2](../../assets/originals/398c96a9c631916d9a3dbf9bddd20e6b4afb0bde9a42d51b77c9fae9c7484e1c.png)
+[Contexto 3](../../assets/originals/65357a0521920a9bdd8c448ead76702fbe13525beb78646027100d1d22fa8521.png)
+[Contexto 4](../../assets/originals/f30e40ef2f3f47995f4dc0ba338ad24313c71275f1db9f02563501e26f40f75f.png)
+[Contexto 5](../../assets/originals/926db0801dda6c40086d4ed9a603af9768b814db5533b9af7e9206e3d7f675ee.png)
+[Contexto 6](../../assets/originals/bab422df8e39f637d6c7f2811a4cd9c742f723759ffdcb4bd2745a690e745731.png)
+[Contexto 7](../../assets/originals/92e3d0bc75c37c883ff596ad6bf42d40362891f7b73f2c4e530b3f63d45a743b.png)
+[Contexto 8](../../assets/originals/54e06c54826885f4156bfe0f51de1187e53b1ef04d934f8041f9a73ee6efb2ee.png)
+
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/f0a11eaf2e05e17b769603b73c37690121f252caa6cc2efa7881f2a9cc1d706b.png)
+
+```text
+Antonieta, [2026.12.22 13:00]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:00]
+[ Foto ]
+
+Eduardo, [2026.12.22 13:00]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 13:00]
+[ Foto ]
+
+Antonieta, [2026.12.22 13:00]
+[ Foto ]
+
+Ekira, [2026.12.22 13:00]
+Pessoal tem que clicar lá em cima do desenho branco co jeito vai aparecer a bicicleta por trás
+
+Le, [2026.12.22 13:00]
+Nao consegui colocar a bicicleta pra rodar hj
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/33bdf9d4a79db6c6bfec193567727b6e00ee05ab35d4747633655449abbf453e.png)
+[Contexto 2](../../assets/originals/03ba3b6272abab14d0eae6f96096bb2bfed267606f74b664ec44073fa51a4e93.png)
+[Contexto 3](../../assets/originals/56ee2c108ee21e90ec22d9c87ad01009064cd58a1647d914ae07336e47b5bc7b.png)
+[Contexto 4](../../assets/originals/ba146f48452b4de6c707ef79b662b9da6e420eb0bcfd7292861891611b987ee8.png)
+[Contexto 5](../../assets/originals/5def4ed8ad521f43fab0c5f677e3ac285a9e12a4177e9cc272538cbc15d931a5.png)
+[Contexto 6](../../assets/originals/d08ad4749fa77b25c3a166021e2002bd168a8c0a99dd07d4a640824f1ad7c86f.png)
+[Contexto 7](../../assets/originals/38605ed315624a3a650cac52746b8864da6db57647d882744c9caef9109084f7.png)
+[Contexto 8](../../assets/originals/68b0630a05b5b05e9ae0347489d118f700ac8b75c5f27f235090a717b031ea42.png)
+[Contexto 9](../../assets/originals/f0a11eaf2e05e17b769603b73c37690121f252caa6cc2efa7881f2a9cc1d706b.png)
+
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/60af1a173f25a476eca0eba69321b83e17e1baccc0c90fbd06d46d3801f8c2d1.png)
+
+```text
+Natalia, [2026.12.22 13:00]
+[ Foto ]
+
+Le, [2026.12.22 13:00]
+[ Foto ]
+
+RRego, [2026.12.22 13:00]
+[ Foto ]
+
+Gilberto, [2026.12.22 13:00]
+[ Foto ]
+
+Xiomara, [2026.12.22 13:00]
+👋👋👋👋💯
+
+Antonieta, [2026.12.22 13:00]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0a11eaf2e05e17b769603b73c37690121f252caa6cc2efa7881f2a9cc1d706b.png)
+[Contexto 2](../../assets/originals/60be8f6d4b3fb877bb060cda956b69dbb856fdf17a05372d9040b0e4ada2e1ba.png)
+[Contexto 3](../../assets/originals/12593a10ffea24fc27076279b0ed2c71ffd44856fccfaa31511834002a96e8fb.png)
+[Contexto 4](../../assets/originals/947160771bb854fe1635e4f8620a84559b3a20fa9c9658dfc6dbd8f5f24ee5dd.png)
+[Contexto 5](../../assets/originals/e3e867633464a0a668990549903e19d6bb600043c1ca585055a54f935a3bc9da.png)
+[Contexto 6](../../assets/originals/0a92e3781d53502a85814378f46b9915e956bd634c33910dca2c107b929cd8cd.png)
+[Contexto 7](../../assets/originals/6e185bfc156e6414e0b00f1f0814956f395bcb12a1010e554f8f89d3ea09b8e7.png)
+[Contexto 8](../../assets/originals/f28957e4cf5fc50e32b888c965b4adf34d11163be382bb6dd9dac3ee078129ff.png)
+[Contexto 9](../../assets/originals/60af1a173f25a476eca0eba69321b83e17e1baccc0c90fbd06d46d3801f8c2d1.png)
+
