@@ -9346,3 +9346,176 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/594acc949ad524c9598f3e4717d07dc714b5684ec10305fbaa488b5eb53b7969.png)
 [Contexto 8](../../assets/originals/ecf1a85d84d23e25b109dd96fd29cd2f9954dbc2eef0b142b86ac5ab72572beb.png)
 
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/45425f67746dd5e3955b42c3bd8befb2cec3980ec3aecfd055f0851e4662496e.png)
+
+```text
+Emanuel Q, [2026.12.22 11:19]
+Bom dia família TIMI
+
+Marlon BRASIL, [2026.12.22 11:19]
+👏
+
+Emanuel Q, [2026.12.22 11:21]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 11:21]
+Não é possível introduzir o código... a página está vazia !!!
+
+Walcenyr Trindade, [2026.12.22 11:21]
+Pois
+
+Walcenyr Trindade, [2026.12.22 11:21]
+A minha também
+
+taci, [2026.12.22 11:22]
+O meu também está assim
+
+Ana B. Coelho, [2026.12.22 11:22]
+A mim também
+
+Felismina, [2026.12.22 11:27]
+[ Foto ]
+
+Felismina, [2026.12.22 11:27]
+Sou a Felismina e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+JE Castanheira, [2026.12.22 11:28]
+fechem a app e voltem a entrar. Está tudo a funcionar bem 👍
+
+Lilia, [2026.12.22 11:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ecf1a85d84d23e25b109dd96fd29cd2f9954dbc2eef0b142b86ac5ab72572beb.png)
+[Contexto 2](../../assets/originals/0ab70418bc074650f928060b30a43f73b15426492ba73300c60818ea2d57fc00.png)
+[Contexto 3](../../assets/originals/84d552f568987d0166e43d969455ddf2fe5f995dac06ec52eccf6109c3d89697.png)
+[Contexto 4](../../assets/originals/3285eaca94cbfd5729e9b8632918a3bddac977403afea0468480e4539a535f8f.png)
+[Contexto 5](../../assets/originals/fd4d5061524f8823d328772441929717616102b7b7d6bca25f3bcb748e613999.png)
+[Contexto 6](../../assets/originals/0bf2205489812ec549ee37da0418ba6190474cbcaada20716aa0fcd1eea7a364.png)
+[Contexto 7](../../assets/originals/353a06c736104badce6df19a9ec595e370518cf30c0f148f19a7716537e7a900.png)
+[Contexto 8](../../assets/originals/45425f67746dd5e3955b42c3bd8befb2cec3980ec3aecfd055f0851e4662496e.png)
+
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/db9e03ceaa665e05aadabf99111eab7a8965491f10829cc8ecaea8b6d09c27a5.png)
+
+```text
+Denis Cabral, [2026.12.22 11:15]
+Pedimos a todos os agentes que informem os membros da equipa atempadamente para garantir que todos fiquem a saber
+
+Denis Cabral, [2026.12.22 11:15]
+De acordo com o sistema de gestão da empresa a ausência sem justificação implicará a dedução de 10 a 20 pontos de reputação se não puderes participar por motivos importantes como trabalho ou família explica com antecedência ao gestor
+
+Denis Cabral, [2026.12.22 11:15]
+Caros parceiros a atividade tem prazo e as oportunidades precisam de ser conquistadas com iniciativa espero que todos executem com seriedade e ajam ativamente aproveitando as oportunidades de desenvolvimento do mercado e participando pontualmente na reunião
+
+Denis Cabral, [2026.12.22 11:15]
+Vamos impulsionar ao máximo o crescimento da equipa e criar juntos um futuro melhor
+
+Denis Cabral, [2026.12.22 11:15]
+Feliz Natal e bom trabalho para todos
+
+Denis Cabral, [2026.12.22 11:15]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 11:15]
+[ Foto ]
+
+Aliona, [2026.12.22 11:15]
+845767
+
+Ferr.:, [2026.12.22 11:17]
+Top
+
+Emanuel Q, [2026.12.22 11:19]
+Bom dia família TIMI
+
+Marlon BRASIL, [2026.12.22 11:19]
+👏
+
+Emanuel Q, [2026.12.22 11:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45425f67746dd5e3955b42c3bd8befb2cec3980ec3aecfd055f0851e4662496e.png)
+[Contexto 2](../../assets/originals/7c3ea4508a22e9139d077b8147c60c4d3b11a860cae33f231bf222d0c275ee93.png)
+[Contexto 3](../../assets/originals/e74f3fad63ca412407d6f6a7f07d6d6521b9630f7f9994a7527b3101ce386566.png)
+[Contexto 4](../../assets/originals/24969d6bc6f7507a232043b668c0aad41a5104799ba778bbef24f98e783c3c10.png)
+[Contexto 5](../../assets/originals/0fd7156400663901f92db1301f7d59530583ccc177ec0749ed4106e3c70e24fd.png)
+[Contexto 6](../../assets/originals/d966ff56e47965d257d186d8629d93ad1092946bbeca55bd9af725557ec81d69.png)
+[Contexto 7](../../assets/originals/74d7a7d08bd34365f07dd6d798142f2e920eff088b153203193f6c18e6e0f4fd.png)
+[Contexto 8](../../assets/originals/db9e03ceaa665e05aadabf99111eab7a8965491f10829cc8ecaea8b6d09c27a5.png)
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/7fe1674f8e3608ea4e90bdc8f85b2ca8f43b776999505277c8be668ad735af68.png)
+
+```text
+Denis Cabral, [2026.12.22 11:15]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 11:15]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 11:15]
+O desenvolvimento do mercado depende do esforço de cada parceiro espero que todos não se foquem apenas nas recompensas imediatas mas olhem para o longo prazo melhorando continuamente as capacidades de negócio de serviço e de gestão de equipa
+
+Denis Cabral, [2026.12.22 11:15]
+A empresa oferece a plataforma o apoio de produto e as políticas de cooperação e os parceiros também devem cumprir as responsabilidades correspondentes respeitar as regras participar ativamente na construção da equipa e ajudar os membros da equipa a crescer em conjunto
+
+Denis Cabral, [2026.12.22 11:15]
+Direitos e obrigações têm o mesmo peso confiança e responsabilidade caminham lado a lado só assim a cooperação pode ser mais estável e duradoura
+
+Denis Cabral, [2026.12.22 11:15]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 11:15]
+Entretanto o TIMI valoriza a proteção dos direitos dos parceiros se tiveres dúvidas sobre continuar a cooperação podes solicitar a saída de acordo com a política da empresa sem precisar de explicar motivos pessoais
+
+Denis Cabral, [2026.12.22 11:15]
+A política de proteção de ativos divulgada pela empresa inclui o tratamento de reembolso em 10 minutos e a garantia de perdas de fundos sendo as condições e o processo específicos de aplicação conforme a política oficial
+
+Denis Cabral, [2026.12.22 11:15]
+Além disso pedimos a todos que organizem o tempo com antecedência às 20:00 de 23 de dezembro quarta-feira hora de Portugal o diretor-geral Jonathan realizará uma importante reunião online no TIMI-NO.08 e haverá recompensas de USDT da sorte
+
+Denis Cabral, [2026.12.22 11:15]
+Pedimos a todos os agentes que informem os membros da equipa atempadamente para garantir que todos fiquem a saber
+
+Denis Cabral, [2026.12.22 11:15]
+De acordo com o sistema de gestão da empresa a ausência sem justificação implicará a dedução de 10 a 20 pontos de reputação se não puderes participar por motivos importantes como trabalho ou família explica com antecedência ao gestor
+
+Denis Cabral, [2026.12.22 11:15]
+Caros parceiros a atividade tem prazo e as oportunidades precisam de ser conquistadas com iniciativa espero que todos executem com seriedade e ajam ativamente aproveitando as oportunidades de desenvolvimento do mercado e participando pontualmente na reunião
+
+Denis Cabral, [2026.12.22 11:15]
+Vamos impulsionar ao máximo o crescimento da equipa e criar juntos um futuro melhor
+
+Denis Cabral, [2026.12.22 11:15]
+Feliz Natal e bom trabalho para todos
+
+Denis Cabral, [2026.12.22 11:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db9e03ceaa665e05aadabf99111eab7a8965491f10829cc8ecaea8b6d09c27a5.png)
+[Contexto 2](../../assets/originals/401735a64c5c89c171d951607ef02e4a0ef0960a44910c02e212db93f4be1df1.png)
+[Contexto 3](../../assets/originals/67b42a8e46a8ec66e6b35a2282e3bd6ffa606d3f4285ca34c7cc22b74ae6a3e3.png)
+[Contexto 4](../../assets/originals/77fdc4f2f21a5f30b941fcf616b4ef1515779ddc35edd87d6b12ac8e78026c6b.png)
+[Contexto 5](../../assets/originals/e62dd7e92c0efccf2f81b35ea5a1015ea2678ad1b3cd259ca1678782862b23e0.png)
+[Contexto 6](../../assets/originals/c1bb8d52a19057c3a802cdf856a3972b6edaafe9d8d7bada29feb5b40c6921e6.png)
+[Contexto 7](../../assets/originals/0f2062430fd11b996d6f0e29291745a2ce2a2916f7f64b17e03566f3a40a1372.png)
+[Contexto 8](../../assets/originals/7fe1674f8e3608ea4e90bdc8f85b2ca8f43b776999505277c8be668ad735af68.png)
+
