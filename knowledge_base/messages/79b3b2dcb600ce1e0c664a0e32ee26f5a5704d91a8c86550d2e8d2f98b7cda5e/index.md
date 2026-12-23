@@ -7620,3 +7620,168 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eb27eb2b173e3aea9a94f0857ad4b7aef2bdadff40569aa868fc6db16a62df7c.png)
 [Contexto 8](../../assets/originals/5465058e72ba4a9cd8cfb6775c89968e994b694efadfb836f120dfc91f78edef.png)
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/19fe7dd741f51b86268e8471fc3103c4933734af88673866d7a474be7f37ff10.png)
+
+```text
+Beatriz, [2026.12.22 16:19]
+[ Foto ]
+
+Beatriz, [2026.12.22 16:20]
+O meu amigo comprou o dispositivo T5 através de mim. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+Beatriz, [2026.12.22 16:22]
+[ Foto ]
+
+Beatriz, [2026.12.22 16:22]
+Olá a todos, sou a Beatriz. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Maiker Alfredo, [2026.12.22 16:34]
+obrigado
+
+Cindy, [2026.12.22 16:47]
+[ Foto ]
+
+Cindy, [2026.12.22 16:48]
+Mais uma vez ajudei os novos membros da equipa a preparar as contas TIMI MALL para comprarem às 20h00.
+
+verogarcias, [2026.12.22 16:53]
+Laramja
+
+verogarcias, [2026.12.22 16:54]
+Banana com kiwi
+
+TIMI, [2026.12.22 17:02]
+[ Vídeo ]
+
+TIMI, [2026.12.22 17:02]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Clara, [2026.12.22 17:10]
+[ Foto ]
+
+Clara, [2026.12.22 17:10]
+Obrigado à pessoa que me convidou por me ter ajudado a carregar a minha conta TIMI MALL. Não quero perder a compra de hoje às 20h00. 😊
+
+Flavia, [2026.12.22 17:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5465058e72ba4a9cd8cfb6775c89968e994b694efadfb836f120dfc91f78edef.png)
+[Contexto 2](../../assets/originals/31e9c00d90c91a7038adfca9104c6533d548c523f47047b3bb7911a7c564d7c9.png)
+[Contexto 3](../../assets/originals/5f01405d6c5d5a47b2af4a9290b63e3a5059cd80a41522f38bde376414223e45.png)
+[Contexto 4](../../assets/originals/8dbe6921150d1d528da05741fb1bef1becd96989670dbba3d6f3697de636f72e.png)
+[Contexto 5](../../assets/originals/2e6717b212fd05e7f3ee171d339b92a9124df9724656bcdc2c6cece3b6f5056d.png)
+[Contexto 6](../../assets/originals/5bf201f0400acd79518efec988ce2246e660f057f92b963306efe8177aa1cebe.png)
+[Contexto 7](../../assets/originals/4482cb6544c6aa05a7d5772f0e3934878bf13f5a0eeed983c538dc725ad0fd58.png)
+[Contexto 8](../../assets/originals/08658bcef341fa5a451a534b6af9044d87d2b304f4a68ec05829d08286aa0e2a.png)
+[Contexto 9](../../assets/originals/19fe7dd741f51b86268e8471fc3103c4933734af88673866d7a474be7f37ff10.png)
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/4380e41c52603af5251d2e802c63587b0c4be1127e4e0339bbc31a906bea70ec.png)
+
+```text
+Carlos, [2026.12.22 16:14]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:17]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:17]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:17]
+[ Foto ]
+
+Beatriz, [2026.12.22 16:19]
+[ Foto ]
+
+Beatriz, [2026.12.22 16:20]
+O meu amigo comprou o dispositivo T5 através de mim. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+Beatriz, [2026.12.22 16:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/19fe7dd741f51b86268e8471fc3103c4933734af88673866d7a474be7f37ff10.png)
+[Contexto 2](../../assets/originals/6853297bab2621dce7dc60d07b43a8d3864e9cbb2c63cf3469b5c892aa42174a.png)
+[Contexto 3](../../assets/originals/5123bf3ae00612b2068159c21513ec8ea2a3bcdd38004c24ae59d536dc2c53e3.png)
+[Contexto 4](../../assets/originals/bfebc18b3ed76f06e0380cf68d634f4c10b69e7ccb7c88218a25878d5c9914ed.png)
+[Contexto 5](../../assets/originals/624557bbf04134ccc50cc8ecfd98d0a17b0732d52da095282b1ee98269cf1e6a.png)
+[Contexto 6](../../assets/originals/f9b7c8d1ceac15e2f98fea7b0015c818c4aef0a73cc2029e0ba4d04568057b44.png)
+[Contexto 7](../../assets/originals/f200fb12a49ae303660a234be275985db14a2a939893c4089f5ff2bce7692594.png)
+[Contexto 8](../../assets/originals/4380e41c52603af5251d2e802c63587b0c4be1127e4e0339bbc31a906bea70ec.png)
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/2771558a98ba01d5426efbdc08b9bd054667d9b5cfbd4c6ab4db51d0247e7ad3.png)
+
+```text
+Susanna, [2026.12.22 16:02]
+[ Foto ]
+
+Susanna, [2026.12.22 16:03]
+Voltei a ajudar o meu amigo a juntar-se ao TIMI, a ter o dispositivo T4 e a tornar-se parceiro TIMI, e ele ainda usufrui de 5 dias de rendimentos do dispositivo T5.
+
+Susanna, [2026.12.22 16:04]
+[ Foto ]
+
+Susanna, [2026.12.22 16:05]
+Olá a todos, sou a Susanna. Acabei de convidar 2 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.22 16:05]
+[ Vídeo ]
+
+TIMI, [2026.12.22 16:05]
+A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+TIMI, [2026.12.22 16:09]
+[ Vídeo ]
+
+TIMI, [2026.12.22 16:09]
+🎉🎉🎉O parceiro da equipa do Alexey concluiu o desafio: a equipa passou de 35 para 70 pessoas. Depois de atingir o objetivo, o Alexey recompensou-o com um iPhone 18.
+
+Esperamos que todos possam aprender com ele e definir o seu próprio plano de desafio, para ganhar os presentes de que gostam.
+
+Carlos, [2026.12.22 16:14]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:17]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4380e41c52603af5251d2e802c63587b0c4be1127e4e0339bbc31a906bea70ec.png)
+[Contexto 2](../../assets/originals/e30a46245ceadc3f8d92907347f72fdf698047b3b5f8acde3f066cd71e3ff03a.png)
+[Contexto 3](../../assets/originals/baab7481dc264ec89a0c6747210b8437aa14d7cfe930c6247da168088ad81c41.png)
+[Contexto 4](../../assets/originals/f8aa966bfa5513108f5b5608eb08f13abf1d102ec017b1c042991ae689a8793b.png)
+[Contexto 5](../../assets/originals/a3b23cc50aaba73e27c8cb7b8080e08cf3d3c670ed71dcc069085e3409fdae54.png)
+[Contexto 6](../../assets/originals/2320155ff1f6f9a72da268f646a24829f3dad00b5edd7bb003a61ce9f748af92.png)
+[Contexto 7](../../assets/originals/f44c2f90d08fa065b9b133cc7a37a2d0c7677ba676cd9707aedaddd8bd13fb59.png)
+[Contexto 8](../../assets/originals/2771558a98ba01d5426efbdc08b9bd054667d9b5cfbd4c6ab4db51d0247e7ad3.png)
+
