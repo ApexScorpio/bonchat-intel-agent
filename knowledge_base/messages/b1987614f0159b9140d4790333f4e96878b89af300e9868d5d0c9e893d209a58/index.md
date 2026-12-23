@@ -6149,3 +6149,202 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/94ec28e58d0396926287c29e9457af42f84098ffac2eeb7f6e7d3598d47ba070.png)
 [Contexto 8](../../assets/originals/c344b8917c498d7060086fe59c0878a3a5c23f3788d5b44080be1d1efe79ea7c.png)
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/cfc175a9f903540bf6a38c295e37a2aadf015dd04f1f75e31428677e1319f0b3.png)
+
+```text
+Clara, [2026.12.22 17:10]
+[ Foto ]
+
+Manela, [2026.12.22 17:10]
+Boa tarde a todos.
+Convidei 1 amigo para se juntar à TIMI.
+Nível de adesão do novo membro: T3
+Comissão de recrutamento: 56
+Recompensa: 28
+O meu amigo recebeu 3 dias de direito de utilização do T4
+Obrigada TIMI.
+
+Clara, [2026.12.22 17:10]
+Obrigado à pessoa que me convidou por me ter ajudado a carregar a minha conta TIMI MALL. Não quero perder a compra de hoje às 20h00. 😊
+
+Manela, [2026.12.22 17:11]
+[ Foto ]
+
+PLK2, [2026.12.22 17:13]
+[ Foto ]
+
+PLK2, [2026.12.22 17:14]
+boa tarde sou da equipe do Theodore e estou a receber os benefícios da empresa por estar indicando novos lojistas a participarem da TIMI.
+
+isabelle, [2026.12.22 17:15]
+bonsoir
+
+srmad, [2026.12.22 17:16]
+boa tarde a todos
+
+Carlinda, [2026.12.22 17:17]
+[ Foto ]
+
+Carlinda, [2026.12.22 17:17]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+igor nascimento, [2026.12.22 17:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df263602350cfe1c08a484a39155f259912806be4fbd40079be96ec51bfeb344.png)
+[Contexto 2](../../assets/originals/aa7ea3aebea30691787640383a44e46e92293d99c312399fd6b271509182b462.png)
+[Contexto 3](../../assets/originals/a7ffc37878a6db9cbcf6fad55e7ca116a47babf37c2aa7890873cdc58bd72d28.png)
+[Contexto 4](../../assets/originals/ede86638081751b26feb1d0806c0d34752bf3ca2180c9f76c21bb1465fdd7659.png)
+[Contexto 5](../../assets/originals/af445c787c4633519fa4bc792c7c0a0d14e59dcfd9ff5bafc3d723eae0b9ebeb.png)
+[Contexto 6](../../assets/originals/938b25326d18cc0477b34cef6cca424b655ed0fa27dd2c28ca78c85cce847623.png)
+[Contexto 7](../../assets/originals/f1486a2132e95466757dce79c4f0a492cc9f949dfc2b8d1755698f534e1d7697.png)
+[Contexto 8](../../assets/originals/cfc175a9f903540bf6a38c295e37a2aadf015dd04f1f75e31428677e1319f0b3.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/1c623437ec55ed72a3f2724ed96353ecc084462f4969561262a098ec211087af.png)
+
+```text
+TIMI, [2026.12.22 17:02]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Cláudia, [2026.12.22 17:03]
+O meu amigo comprou o dispositivo T4 através de mim. Ele pode usufruir de 5 dias de rendimentos do dispositivo T5, e eu também recebo uma recompensa extra de 50% sobre a comissão. 😊
+
+taism, [2026.12.22 17:03]
+Parabéns pessoal!!!!! Vamos voar!!!
+
+Cláudia, [2026.12.22 17:04]
+[ Foto ]
+
+Cláudia, [2026.12.22 17:04]
+Olá a todos, sou a Cláudia. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Douglas, [2026.12.22 17:05]
+A reunião será realizada no grupo TIMI08 e será presidida pelo diretor-geral da região europeia Jonathan
+
+Fernando, [2026.12.22 17:05]
+🙏
+
+Trindade, [2026.12.22 17:06]
+Boa
+
+Conceicao, [2026.12.22 17:08]
+boa tarde
+
+abel, [2026.12.22 17:09]
+Boa tarde a todos
+
+Clara, [2026.12.22 17:10]
+[ Foto ]
+
+Manela, [2026.12.22 17:10]
+Boa tarde a todos.
+Convidei 1 amigo para se juntar à TIMI.
+Nível de adesão do novo membro: T3
+Comissão de recrutamento: 56
+Recompensa: 28
+O meu amigo recebeu 3 dias de direito de utilização do T4
+Obrigada TIMI.
+
+Clara, [2026.12.22 17:10]
+Obrigado à pessoa que me convidou por me ter ajudado a carregar a minha conta TIMI MALL. Não quero perder a compra de hoje às 20h00. 😊
+
+Manela, [2026.12.22 17:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cfc175a9f903540bf6a38c295e37a2aadf015dd04f1f75e31428677e1319f0b3.png)
+[Contexto 2](../../assets/originals/1d290ea6b1c003b5c45c1edc2c0129173d85968cb270e46b009319a96ff98ec4.png)
+[Contexto 3](../../assets/originals/a327e81cd8324d29f80b3663d61683bdc3e5ba387a870744a34cc4bed4e1bb5f.png)
+[Contexto 4](../../assets/originals/6eb0cbfa90869defa1c2cbf98700a23417295fd642448e85e8f2fd8922ed1728.png)
+[Contexto 5](../../assets/originals/b143bacacab1f6b9196302246a327c373088a0eb4532e4ef77b55065954cff52.png)
+[Contexto 6](../../assets/originals/59c1a28e7cc0556dc45b8ba4a46056f2144898361937b1a66f07fa6404409196.png)
+[Contexto 7](../../assets/originals/d29d9a7eb1cced1007058e3aaf5178ab58391a4d065aa4a271bf38c9bd29096c.png)
+[Contexto 8](../../assets/originals/1c623437ec55ed72a3f2724ed96353ecc084462f4969561262a098ec211087af.png)
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/fe0fd1e44246de5d84853c056d3fb50b1294ab79055e79106de73aacf013d76b.png)
+
+```text
+Cindy, [2026.12.22 16:48]
+[ Foto ]
+
+Cindy, [2026.12.22 16:48]
+Mais uma vez ajudei os novos membros da equipa a preparar as contas TIMI MALL para comprarem às 20h00.
+
+Carlinda, [2026.12.22 16:50]
+Esta noite ainda tenho dois membros que vão comprar o pacote de boas-vindas
+
+Miguel, [2026.12.22 16:54]
+Também ainda tenho um membro que precisa de comprar
+
+Jesuine, [2026.12.22 16:58]
+[ Foto ]
+
+Jesuine, [2026.12.22 16:58]
+Não se esqueçam de informar os membros da equipa para participarem na reunião de amanhã à noite
+
+Cláudia, [2026.12.22 17:02]
+[ Foto ]
+
+Mauro Silva, [2026.12.22 17:02]
+Esta reunião é realizada no grupo de chat ou onde é que se realiza
+
+TIMI, [2026.12.22 17:02]
+[ Vídeo ]
+
+TIMI, [2026.12.22 17:02]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Cláudia, [2026.12.22 17:03]
+O meu amigo comprou o dispositivo T4 através de mim. Ele pode usufruir de 5 dias de rendimentos do dispositivo T5, e eu também recebo uma recompensa extra de 50% sobre a comissão. 😊
+
+taism, [2026.12.22 17:03]
+Parabéns pessoal!!!!! Vamos voar!!!
+
+Cláudia, [2026.12.22 17:04]
+[ Foto ]
+
+Cláudia, [2026.12.22 17:04]
+Olá a todos, sou a Cláudia. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c623437ec55ed72a3f2724ed96353ecc084462f4969561262a098ec211087af.png)
+[Contexto 2](../../assets/originals/3c0c2d5d6c1a106a67f1d93ae551dfd94f6119627d718e55d4261b02c15c5644.png)
+[Contexto 3](../../assets/originals/0e2691c10355cf522b96dfa25b8fdf5ea4f11ec4792b557fa0f1e7ae90e2219f.png)
+[Contexto 4](../../assets/originals/41697e14903c0c6c52dcaf912a96fdf2cc3fbcf7dfe014a1451c4bf993a533e1.png)
+[Contexto 5](../../assets/originals/0e9beec87e7af1356d7fc69497b2b53035c6d5f2ed9fd77598861ce34f620a77.png)
+[Contexto 6](../../assets/originals/5e651191605c21950ae1870220a61d2ee7896cb3692fff117950442485bf5bb8.png)
+[Contexto 7](../../assets/originals/fe796049db8a0464b9ad07058b3455233188063e13759ec10082e5eb56e051bd.png)
+[Contexto 8](../../assets/originals/fe0fd1e44246de5d84853c056d3fb50b1294ab79055e79106de73aacf013d76b.png)
+
