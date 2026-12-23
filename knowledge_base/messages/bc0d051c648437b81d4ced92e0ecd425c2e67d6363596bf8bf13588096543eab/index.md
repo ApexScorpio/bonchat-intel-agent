@@ -234,3 +234,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/67c3909a0cff771d320f3a352d33a5683e0f8ee3692e00515f20ffd51b3ca8fe.png)
 [Contexto 8](../../assets/originals/5069251fe0e14be93eb7c137b20ef1ce0db8a7ff545461ea6327453d7f394436.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/fb2af18c3574b6b0a5a63786fc2efbc8e824cd7ae6481a771cf6716518d240fa.png)
+
+```text
+Ferr.:, [2026.12.22 22:50]
+[ Foto ]
+
+Monteiro, [2026.12.22 22:56]
+Olá a todos! Sou a Vera.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Monteiro, [2026.12.22 22:56]
+[ Foto ]
+
+MurilloCosta, [2026.12.22 23:04]
+[ Foto ]
+
+MurilloCosta, [2026.12.22 23:04]
+Esse foi o meu presente da agente Alícia
+
+MurilloCosta, [2026.12.22 23:05]
+Muito obrigado
+
+Sharon, [2026.12.22 23:07]
+[ Foto ]
+
+Andreia, [2026.12.22 23:25]
+[ Foto ]
+
+Andreia, [2026.12.22 23:25]
+Queremos agradecer à TIMI e ao Theodore por este gesto tão bonito e especial.
+
+A oferta destas prendinhas aos elementos da equipa é muito mais do que um presente. É uma demonstração de carinho, união e reconhecimento por todos aqueles que fazem parte deste caminho.
+
+É também uma forma de nos permitir dar a conhecer esta empresa magnífica, partilhando com os nossos familiares e amigos não só estas lembranças, mas também a alegria e o orgulho de fazer parte desta equipa.
+
+Porque valorizar quem caminha connosco é também valorizar as pessoas que fazem parte da nossa vida.
+
+Obrigada, TIMI, e obrigada, Theodore, pelo apoio, pela atenção e por esta iniciativa tão especial.
+
+Um Feliz Natal para todos! ❤️🎁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5069251fe0e14be93eb7c137b20ef1ce0db8a7ff545461ea6327453d7f394436.png)
+[Contexto 2](../../assets/originals/7fe39760575767f13cf0dd8089697ded9e217d0a82ff64f96beb2d4411ca0b3b.png)
+[Contexto 3](../../assets/originals/8d12c3752cfb0b6a680c70bbe0ced7123b7111a209d42708ecd9d3577b744998.png)
+[Contexto 4](../../assets/originals/41403596ddb42a0d47744def7797c9681d491d1087f1eb2173186207ebc6cd68.png)
+[Contexto 5](../../assets/originals/17712b0860c17f5b26b71d11805395e442c685f65490fe3eac099898d503645c.png)
+[Contexto 6](../../assets/originals/52ee5c9c51b22e9733eb57b96cf11cd073e091b4737fdae7b4649bd21f009ec3.png)
+[Contexto 7](../../assets/originals/b38bdf3def3d4132ddaef9e6cf587e69e1f9d0f0459cffb291f52cfafbb3a4f8.png)
+[Contexto 8](../../assets/originals/fb2af18c3574b6b0a5a63786fc2efbc8e824cd7ae6481a771cf6716518d240fa.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/e0f1bc1a34ed6dabba2dcf7674f3cad63bb83652efa98828d3acd45419be46c1.png)
+
+```text
+Antonio Cordeiro, [2026.12.22 22:33]
+[ Foto ]
+
+QUIMBERTO, [2026.12.22 22:37]
+[ Foto ]
+
+Jose, [2026.12.22 22:45]
+[ Foto ]
+
+Ferr.:, [2026.12.22 22:50]
+[ Foto ]
+
+Monteiro, [2026.12.22 22:56]
+Olá a todos! Sou a Vera.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Monteiro, [2026.12.22 22:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fb2af18c3574b6b0a5a63786fc2efbc8e824cd7ae6481a771cf6716518d240fa.png)
+[Contexto 2](../../assets/originals/86bee955e097fb55e2aa677712d7cd6585fa4fcf20b96a0722669cb5a2cb464d.png)
+[Contexto 3](../../assets/originals/bd216c30ac0a4305b27822d09330e49d143451debd733590e1704316d3822eb5.png)
+[Contexto 4](../../assets/originals/6574f7e72accaf9e88cce01917d4c3a7d9eab7d648b8cfd497ab9e90623d6728.png)
+[Contexto 5](../../assets/originals/4c561ab74c92eae624b2934940a8b0c0b12caad40fd61b43e66ef04179a5c534.png)
+[Contexto 6](../../assets/originals/88e9a589ae5bae3feebba013cf1d1d598a477d27dc64e84d6373a1f828fa1d24.png)
+[Contexto 7](../../assets/originals/1079c0829bd8b7eb06bda64f974b4eb346e9857b3ea601704be835b87ef117a0.png)
+[Contexto 8](../../assets/originals/e0f1bc1a34ed6dabba2dcf7674f3cad63bb83652efa98828d3acd45419be46c1.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/dc986655621346b7fafda03213355b9537550f22720dd23c0a99a3e99b599410.png)
+
+```text
+António Gomes, [2026.12.22 20:37]
+[ Foto ]
+
+Quintino, [2026.12.22 20:39]
+[ Foto ]
+
+maria quintinhas, [2026.12.22 20:42]
+.
+
+Antonieta, [2026.12.22 20:45]
+[ Foto ]
+
+Antonieta, [2026.12.22 20:45]
+[ Foto ]
+
+Semedo, [2026.12.22 21:10]
+Olá a todos! Sou a João.
+
+Hoje, consegui ajudar o meu colega de equipa Vera a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Antonio Cordeiro, [2026.12.22 22:33]
+[ Foto ]
+
+QUIMBERTO, [2026.12.22 22:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ccae1c5bce997599539c3032693342531934e54a6892cf27dc83a4844407ea2.png)
+[Contexto 2](../../assets/originals/3802d87666d6ec58f428c94851f97c11bf8cd7c36d80192377c5d4b0ed9dc3a9.png)
+[Contexto 3](../../assets/originals/9cdf738594dda5947f9cfd40f372f53e8d795840a7e9d3f43bf80c90da90672d.png)
+[Contexto 4](../../assets/originals/8b29c4a4c00ec76b14ef30d84d9384744eb912d9bba0804861eebd09988198de.png)
+[Contexto 5](../../assets/originals/4a3d776e6c1550eb3d5b872597e0baace97bf170d8eb130362b28ca574e37aaa.png)
+[Contexto 6](../../assets/originals/31144db49f84174ad0e793c808b7786c98fb110f7117eb63f15106d6b7c5e493.png)
+[Contexto 7](../../assets/originals/2e32b812e7faba00e6a6ef16a1a6169a72348375baf71b0f8a8f5228905e3bfd.png)
+[Contexto 8](../../assets/originals/dc986655621346b7fafda03213355b9537550f22720dd23c0a99a3e99b599410.png)
+
