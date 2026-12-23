@@ -355,3 +355,244 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2474ffa9f833150027a62ba0f918f9f8927477a8c17912eebb0d1b1414f796be.png)
 [Contexto 8](../../assets/originals/eb532ca30023dd4cfad6701eac22e2b0fb773e8cc2a9dd5acacbe03b8864b0d7.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/1d800c91f26f21c2877eee648e4af185c32f706db7cac593a0f5b7e5854b4597.png)
+
+```text
+Junior Almeida, [2026.12.22 13:39]
+Consegui nesse link
+
+Theodore, [2026.12.22 13:51]
+[ Foto ]
+
+Theodore, [2026.12.22 13:51]
+[ Foto ]
+
+Theodore, [2026.12.22 13:51]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:52]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:52]
+um santo e feliz natal a todos 💚
+
+Theodore, [2026.12.22 13:52]
+[ Foto ]
+
+Jacqueline, [2026.12.22 14:09]
+💚
+
+Carlos Brandão, [2026.12.22 15:14]
+💪💪💪🙏
+
+Rui Santos, [2026.12.22 17:24]
+[ Foto ]
+
+Theodore, [2026.12.22 17:38]
+Tarefa de hoje: todos precisam de gravar um vídeo de autoapresentação para mim, para enviar votos de Boas Festas a todos os parceiros da TIMI.
+
+Conteúdo: desejar a todos um Feliz Natal e incentivar cada membro a comprar presentes de Natal para oferecer aos seus colegas, família e amigos, para que mais pessoas sintam o calor e as felicitações da TIMI.
+
+A empresa reembolsa as despesas.
+
+Ao mesmo tempo, o final do ano já entrou na fase final de sprint. Espero que todos se unam, ajam ativamente, liderem a equipa a dar o máximo e, juntamente com o Theodore, lutem pelo primeiro lugar e pelo grande prémio de final de ano de 400 mil dólares!
+
+**Que estas felicitações de Natal sejam transmitidas e que, com ações concretas, façamos juntos o sprint final para o objetivo de final de ano!**
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eb532ca30023dd4cfad6701eac22e2b0fb773e8cc2a9dd5acacbe03b8864b0d7.png)
+[Contexto 2](../../assets/originals/7b12fd978d16a59e462b0a6790edf4a5bb815ff137aea1a84c032b45cff35408.png)
+[Contexto 3](../../assets/originals/21db22c0d4d1da6052a6e0fc6be3517385b56713b124874a93065159d5bd193a.png)
+[Contexto 4](../../assets/originals/97a8669fb32dd0a1ee0721a429169518f8184286afdaef6f2b1402662a721449.png)
+[Contexto 5](../../assets/originals/cc3caa5daa9dd9175bd875d69c3ef6999b4c803320bc1aad32355de38fb31336.png)
+[Contexto 6](../../assets/originals/1c952a7ece1c837599d889529c59c884855bcc688df738ce3f8916a108a81135.png)
+[Contexto 7](../../assets/originals/5c9d88e1caeea3b5587105403570a3a42516d71b23bc901dbdea64ffd515055f.png)
+[Contexto 8](../../assets/originals/1d800c91f26f21c2877eee648e4af185c32f706db7cac593a0f5b7e5854b4597.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/f44802db2feb541799e39763b99e290c8bd75b3780037a3e7ef76bad8880b878.png)
+
+```text
+Rodrigo Carvalho, [2026.12.22 12:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.22 12:01]
+[ Foto ]
+
+Theodore, [2026.12.22 12:04]
+timikeb.com
+timihqs.com
+timiwvy.com    Podes tentar iniciar sessão usando o navegador Google Chrome.
+
+Theodore, [2026.12.22 12:05]
+Hoje o equipamento foi atualizado para o modelo de Natal. Se houver alguém que não consiga iniciar sessão, pode mudar o endereço e abrir com o navegador Google Chrome.
+
+maria quintinhas, [2026.12.22 12:07]
+bom dia e tudo igual so que muda  e só  os enfeitos ta muito giro
+
+Mendes, [2026.12.22 12:08]
+bom dia 
+eu consegui sem problema
+
+maria quintinhas, [2026.12.22 12:08]
+ta tudo igual  não  fas diferença  nenhuma
+
+Theodore, [2026.12.22 13:15]
+timiswn.com 
+timivzm.com 
+timiyia.com
+timiskd.com
+timiigc.com 
+timikeb.com 
+timihqs.com
+timiwvy.com
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+Bruno, [2026.12.22 13:25]
+[ Foto ]
+
+Bruno, [2026.12.22 13:25]
+[ Foto ]
+
+Bruno, [2026.12.22 13:25]
+[ Arquivo : video_natal.mp4 ]
+
+Junior Almeida, [2026.12.22 13:39]
+timi012pxt8.com
+
+Junior Almeida, [2026.12.22 13:39]
+Consegui nesse link
+
+Theodore, [2026.12.22 13:51]
+[ Foto ]
+
+Theodore, [2026.12.22 13:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d800c91f26f21c2877eee648e4af185c32f706db7cac593a0f5b7e5854b4597.png)
+[Contexto 2](../../assets/originals/2fe1ddb25b1c37b080426a5753370d88f12cf78f5259a5c563f8c50efaab5c1b.png)
+[Contexto 3](../../assets/originals/7624069e919e6fcff6c9379a183fa7f35c7849cd42e60bd89e1a258024a6d5e6.png)
+[Contexto 4](../../assets/originals/a9c2b030bc88ebca82d8e8c7ee054224d22ad6db67271930322bb6273cbd6cec.png)
+[Contexto 5](../../assets/originals/4fe8219bfa9aab57433319922b0436b9ee500320b7399eaf0630f82043980ee6.png)
+[Contexto 6](../../assets/originals/d912f460bffca882e4583f4967efb0af66826986b5930367864972ee5a3ca523.png)
+[Contexto 7](../../assets/originals/ca89728eff4b5ce8406fd6fe1b29cb81c25c4c80f72b3717e9f2a554fd5cb3be.png)
+[Contexto 8](../../assets/originals/f44802db2feb541799e39763b99e290c8bd75b3780037a3e7ef76bad8880b878.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/56bfbb82732797d43ea5c3329e2b60ed106e93dd809b23ee060d93db5cc79fad.png)
+
+```text
+Ana Silva, [2026.12.21 23:32]
+Obrigada
+
+Ferr.:, [2026.12.21 23:35]
+Top patrão irie fazer isto o
+Mais rápido possível com muito calor natalino com seu calor de gestor 1 da TIMI Theodore
+
+Abreu, [2026.12.22 00:01]
+❣️
+
+Theodore, [2026.12.22 00:41]
+Caros patrões e excelentes agentes, a equipa está a desenvolver-se cada vez melhor e há cada vez mais membros. O trabalho e a responsabilidade sobre os meus ombros também serão cada vez maiores, e talvez não consiga responder a cada mensagem em tempo útil. Espero que todos compreendam.
+
+Espero que todos possam assumir ativamente responsabilidades, partilhar o trabalho comigo, gerir a equipa e resolver problemas. **Não só espero formar excelentes agentes, como também espero formar futuros gestores regionais capazes de assumir tudo sozinhos!**
+
+No futuro, também vou aumentar o incentivo às vossas recompensas, esforçando-me por vos fazer obter mais retorno; ao mesmo tempo, dar aos responsáveis de cada equipa competências de gestão correspondentes às suas responsabilidades, para que as pessoas com capacidade e sentido de responsabilidade tenham um espaço de desenvolvimento maior.
+
+O final do ano já entrou na fase final de sprint. Espero que todos assumam o papel de liderança, liderem bem a equipa, deem o máximo e lutem pelas recompensas de final de ano!
+
+**Eu encarrego-me de construir a plataforma e dar apoio; vocês encarregam-se de liderar a equipa e criar resultados. Vamos crescer juntos, colher juntos e tornar a equipa cada vez maior e mais forte!**
+
+kadu, [2026.12.22 10:33]
+Bom dia
+
+pedrini, [2026.12.22 10:48]
+bom dia
+
+Placido, [2026.12.22 11:04]
+✅🤝
+
+Neuza Alexandra, [2026.12.22 11:07]
+🥰
+
+FabioPires, [2026.12.22 11:14]
+👍👍👍💪💪💪
+
+Ferr.:, [2026.12.22 11:17]
+Top
+
+Jhonatan, [2026.12.22 11:40]
+💪👍
+
+Maria Esteves, [2026.12.22 11:54]
+obrigado por tudo de bom, que me tem ajudado. Grata de ❤️
+
+Alis, [2026.12.22 11:56]
+🙏🙏👍👍👌👌
+
+Rodrigo Carvalho, [2026.12.22 12:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.22 12:01]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.22 12:01]
+[ Foto ]
+
+Theodore, [2026.12.22 12:04]
+timikeb.com
+timihqs.com
+timiwvy.com    Podes tentar iniciar sessão usando o navegador Google Chrome.
+
+Theodore, [2026.12.22 12:05]
+Hoje o equipamento foi atualizado para o modelo de Natal. Se houver alguém que não consiga iniciar sessão, pode mudar o endereço e abrir com o navegador Google Chrome.
+
+maria quintinhas, [2026.12.22 12:07]
+bom dia e tudo igual so que muda  e só  os enfeitos ta muito giro
+
+Mendes, [2026.12.22 12:08]
+bom dia 
+eu consegui sem problema
+
+maria quintinhas, [2026.12.22 12:08]
+ta tudo igual  não  fas diferença  nenhuma
+
+Theodore, [2026.12.22 13:15]
+timiswn.com 
+timivzm.com 
+timiyia.com
+timiskd.com
+timiigc.com 
+timikeb.com 
+timihqs.com
+timiwvy.com
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f44802db2feb541799e39763b99e290c8bd75b3780037a3e7ef76bad8880b878.png)
+[Contexto 2](../../assets/originals/f1e9a9107e17094c17cc86efbe90a5ac013024befa3a5057dcf96a1b5a4d54b1.png)
+[Contexto 3](../../assets/originals/20d3a45a1528ea79308bf0453353b0ae38b157a4c71c3302c42196a19328df18.png)
+[Contexto 4](../../assets/originals/6d7c457bdc0f30e53c7ee12c528c4e0115bf22ac841a0c9de79a25326c2e4ab2.png)
+[Contexto 5](../../assets/originals/baa01f00ded0dcf94beae96cfe2a4042dff1bb495358c491f5b0c79648c359c5.png)
+[Contexto 6](../../assets/originals/c9b76552999548607e776682121ef3d3b25a619b925f8131f6d81aa2053138ea.png)
+[Contexto 7](../../assets/originals/c37ab6c24c72a4f746746e3c5ab91bb91b2b46d01426189df04b6fe40a739842.png)
+[Contexto 8](../../assets/originals/56bfbb82732797d43ea5c3329e2b60ed106e93dd809b23ee060d93db5cc79fad.png)
+
