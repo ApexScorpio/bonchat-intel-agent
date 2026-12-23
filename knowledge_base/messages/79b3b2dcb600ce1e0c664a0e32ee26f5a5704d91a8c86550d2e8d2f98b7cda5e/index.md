@@ -8893,3 +8893,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2dea1bccdae9a60ecccaf04e8e57a2d405a77acf4b6908473d893c33ccce8f60.png)
 [Contexto 8](../../assets/originals/7744cc343bc30319eade9a76ea459930e63e3c4815401fadda986232cc0207ea.png)
 
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/bfae975f359a8cb9f7bd5d57fb25707cf5b91a3db2c522a63825cdb20d2a39f6.png)
+
+```text
+Alex Arrais, [2026.12.22 12:36]
+[ Foto ]
+
+Thiago Madeira, [2026.12.22 12:38]
+O meu está dando a mesma coisa
+
+Thiago Madeira, [2026.12.22 12:39]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:44]
+Esse foi o nosso jantar ontem aqui em Goiânia Brasil, nossa confraternização foi um sucesso cheio de boas risadas e trocas de experiências. Contando tbm com muito networking e vários planos para 2027. Agradeço a TIMI por nos proporcionar momentos assim. Tbm ao Theodoro, Osvaldo e a nossa agente alicia.
+
+Curica, [2026.12.22 12:45]
+Também n to conseguindo rodar a bike
+
+Victor Bravo, [2026.12.22 12:47]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:47]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0eda3a2665450441c8cebec2ce8761dd0b880eed3fc3cd946023b8f4fe49d014.png)
+[Contexto 2](../../assets/originals/241fe8d0333c2b938cd8886b2bc2beb99cd3c4dae2a8cabf6025fd5e48bec21c.png)
+[Contexto 3](../../assets/originals/37fa60adf4c526baf69b1c5c58716071fb598a4517f37a4e355671e871ac6952.png)
+[Contexto 4](../../assets/originals/13078f3f92211f85787498c3bc3c9811da5f15b8c10e66213edff59190854ac5.png)
+[Contexto 5](../../assets/originals/440f0148927e3c8fff87ca52eaa6c54bfd8aa498590dc6dc628e986b18bbe02f.png)
+[Contexto 6](../../assets/originals/d338fd2436f86c13c2994dd7896cc3733b9309e9898e4e397830655d7049e4ce.png)
+[Contexto 7](../../assets/originals/6b07310c45d41877987403bd980b7b6d20eeccfb814fda89f412647663d771ec.png)
+[Contexto 8](../../assets/originals/bfae975f359a8cb9f7bd5d57fb25707cf5b91a3db2c522a63825cdb20d2a39f6.png)
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/9c2ab6dd5df421a71a7e138496bed89bba50195d397fed68f1e45f0b36011dc6.png)
+
+```text
+Fernando, [2026.12.22 12:31]
+[ Foto ]
+
+Fernando, [2026.12.22 12:31]
+[ Foto ]
+
+João silva, [2026.12.22 12:33]
+boa tarde
+
+Laenamalaquias_oficial, [2026.12.22 12:33]
+[ Foto ]
+
+Laenamalaquias_oficial, [2026.12.22 12:34]
+A minha não consigo colocar para andar aparece isso alguém com o mesmo problema ?
+
+bruno silva, [2026.12.22 12:35]
+Boa Tarde
+
+Alex Arrais, [2026.12.22 12:35]
+Não estou conseguindo rodar a bicicleta
+
+Alex Arrais, [2026.12.22 12:36]
+[ Arquivo : Captura de Tela 2026-12-22 à(s) 09.01.21.pdf ]
+
+Alex Arrais, [2026.12.22 12:36]
+[ Foto ]
+
+Thiago Madeira, [2026.12.22 12:38]
+O meu está dando a mesma coisa
+
+Thiago Madeira, [2026.12.22 12:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bfae975f359a8cb9f7bd5d57fb25707cf5b91a3db2c522a63825cdb20d2a39f6.png)
+[Contexto 2](../../assets/originals/758c9c2e52725041a1116ae9472e7404771209055b706436ade6690cb56ca0ae.png)
+[Contexto 3](../../assets/originals/349b03f774ad689d9541780dc1da87462f28b2bc02c2c19442c2b19d58988d92.png)
+[Contexto 4](../../assets/originals/f3a79bd5b5c10d236d0b003d5a262b20d08e8780d38ba0881279f355ca5c8e51.png)
+[Contexto 5](../../assets/originals/3c99050db21671317434d3b06742b9632b301ef660f23d610bd26dde46380429.png)
+[Contexto 6](../../assets/originals/acaa05ef2da144696cf1fdade64e4cf7f70474507c65c9a820ec4a34fb489582.png)
+[Contexto 7](../../assets/originals/099fa2e0d04761502a2e2e6c42b2cd9030b6c401bf7dcc90535cd239b19e3d16.png)
+[Contexto 8](../../assets/originals/9c2ab6dd5df421a71a7e138496bed89bba50195d397fed68f1e45f0b36011dc6.png)
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/0d16c60b09d57bb670c898eae94efd547683264d8bc0f1c5bc4190ce47d2d028.png)
+
+```text
+Cristina, [2026.12.22 12:23]
+[ Foto ]
+
+Cristina, [2026.12.22 12:26]
+recebimento das minhas recompensas de recrutamento e outra de 100 dólares por ter recrutado um novo parceiro em menos de 15 dias de me ter tornado parceira timi , o meu muito obrigada
+
+Alyssa, [2026.12.22 12:26]
+[ Foto ]
+
+Fernando, [2026.12.22 12:30]
+Bom dia, Família Timi.
+
+Fernando, [2026.12.22 12:31]
+[ Foto ]
+
+Fernando, [2026.12.22 12:31]
+[ Foto ]
+
+João silva, [2026.12.22 12:33]
+boa tarde
+
+Laenamalaquias_oficial, [2026.12.22 12:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9c2ab6dd5df421a71a7e138496bed89bba50195d397fed68f1e45f0b36011dc6.png)
+[Contexto 2](../../assets/originals/52f952488de31274cfd920394534fd2553b4ae3bbb9185c130b1042fdfbd7322.png)
+[Contexto 3](../../assets/originals/ba77e07f456559d87033d08e1cdc69bb12c636a8f1f4343a4d1e8ea6093f8e1b.png)
+[Contexto 4](../../assets/originals/cbe31f6b3c5fd00626f25f70e22428d91080bba463518603afdc975f8974eaa3.png)
+[Contexto 5](../../assets/originals/e71434037414bdcfd52f0400e69786ec6489cc9ddd6b9bc6fe2acf6beadfe5d1.png)
+[Contexto 6](../../assets/originals/a426889bd16307fc14b64abc6edf511ddaad25987c89e8c1dd5778bc22a23266.png)
+[Contexto 7](../../assets/originals/2e2df14324186777e293d71c8356e35ee188ec13c30ce8dc851089a64ebe2342.png)
+[Contexto 8](../../assets/originals/0d16c60b09d57bb670c898eae94efd547683264d8bc0f1c5bc4190ce47d2d028.png)
+
