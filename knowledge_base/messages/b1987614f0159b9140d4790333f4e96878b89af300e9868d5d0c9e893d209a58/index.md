@@ -3714,3 +3714,148 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/146fbb5d6a3504f8d07870090d87fd872ec4d4ad69804e6b3037e2ee100d0228.png)
 [Contexto 8](../../assets/originals/70665a2473b7e38dedbab3bc8cacd7291959c5cef6098cf62678a748196a548e.png)
 
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/6d9f6c2469261f58280ef43916171414a312d5adbe84337890a0e5f5c4f99ed4.png)
+
+```text
+Santos, [2026.12.22 20:00]
+[ Foto ]
+
+lelê, [2026.12.22 20:00]
+boa noite que horas sai códico
+
+TIMI Mall — Administrador, [2026.12.22 20:00]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+Pedro Mendes, [2026.12.22 20:00]
+Boas
+
+Lopes, [2026.12.22 20:01]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 20:01]
+Obrigada Salmão.
+Sim é Verdade 😉👍🏻
+
+Guilherme, [2026.12.22 20:01]
+Boas noites
+
+Fortunato, [2026.12.22 20:02]
+[ Foto ]
+
+Natalia, [2026.12.22 20:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/70665a2473b7e38dedbab3bc8cacd7291959c5cef6098cf62678a748196a548e.png)
+[Contexto 2](../../assets/originals/75df7c6ff60a0bb1a4b1302974731e0c84687d09deaf6de85a35ca9598bcf39e.png)
+[Contexto 3](../../assets/originals/98937cf8b13f074695e373394a2ab0231825771847daf6371fb9d0fe15389555.png)
+[Contexto 4](../../assets/originals/a13682a6549afe2d19dbfd6a57075313927ef190b5b4729ca6981102f962f7c1.png)
+[Contexto 5](../../assets/originals/46f4e0c47eb648fd6b8713eb0850239147ea6748b64f82ba98f668e35b9a42d1.png)
+[Contexto 6](../../assets/originals/94e849e40b9e0f5e2bad00325109f5b57d05260161fe4f345efd87fb615022a6.png)
+[Contexto 7](../../assets/originals/f730df51bd0a0f45368ae80fa04a1ed363a9c3f5f40c27cfb87e6c1038fae473.png)
+[Contexto 8](../../assets/originals/6d9f6c2469261f58280ef43916171414a312d5adbe84337890a0e5f5c4f99ed4.png)
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/d891fa07c65fb662815dc470e9ebf5a79eda9a4b49f84739ae7b3d138ac7f140.png)
+
+```text
+Pereira, [2026.12.22 19:59]
+[ Foto ]
+
+Isis, [2026.12.22 19:59]
+🤩🤩🤩🤩
+
+Lopes, [2026.12.22 19:59]
+[ Foto ]
+
+Bety, [2026.12.22 19:59]
+Boa noite
+
+Íris Fernandes, [2026.12.22 19:59]
+[ Foto ]
+
+Íris Fernandes, [2026.12.22 20:00]
+Olá equipas
+
+Santos, [2026.12.22 20:00]
+[ Foto ]
+
+lelê, [2026.12.22 20:00]
+boa noite que horas sai códico
+
+TIMI Mall — Administrador, [2026.12.22 20:00]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 20h00 às 21h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 17h00 às 18h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d7b7c717c11cd025dfb68070267f0533f9eaf36570b502b34dbc729b0a7a88e7.png)
+[Contexto 2](../../assets/originals/814cfdcfe53e98c2ad8cec5bc8133608dca40fd864274b37046db93c3c3c9679.png)
+[Contexto 3](../../assets/originals/d7351d60ca3678e9d73f853918bef74258bd273243306034220394f8a27fc545.png)
+[Contexto 4](../../assets/originals/fad9e4fe4c52f9fbbbd0b4b6feddb33f34d0173a0c5fa608bf9bc43e0760d50f.png)
+[Contexto 5](../../assets/originals/794d02cdfcf70fcbd3c04aef88c0af234927c6e73026703c264b607c788d5929.png)
+[Contexto 6](../../assets/originals/c69a8c2e3d6cb42d989f44e97858d38150be3a9c166e68fbfb25dbc5494fafdd.png)
+[Contexto 7](../../assets/originals/d87144f4ffaf13d6bc2636d83998b34d20eb69b1f4369bc0fa17ac5fee0a939e.png)
+[Contexto 8](../../assets/originals/d891fa07c65fb662815dc470e9ebf5a79eda9a4b49f84739ae7b3d138ac7f140.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/0b6ad42f4759c92b28f1f37042f89b5f2d42e4922143f3049fee2605dd22b317.png)
+
+```text
+Isis, [2026.12.22 19:58]
+[ Foto ]
+
+Isis, [2026.12.22 19:58]
+Boa noite 🥱
+
+Ana Dantas, [2026.12.22 19:59]
+Boa noite
+
+PROSPERA, [2026.12.22 19:59]
+[ Foto ]
+
+lelê, [2026.12.22 19:59]
+códico por favor
+
+Pereira, [2026.12.22 19:59]
+[ Foto ]
+
+Isis, [2026.12.22 19:59]
+🤩🤩🤩🤩
+
+Lopes, [2026.12.22 19:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d891fa07c65fb662815dc470e9ebf5a79eda9a4b49f84739ae7b3d138ac7f140.png)
+[Contexto 2](../../assets/originals/2074851afc499c5b53159d8e544e08f531c3d30dce67e82851c919c56dffb460.png)
+[Contexto 3](../../assets/originals/97702713f706c35fc5ea63594e06c26c1d1359fcda96eb84dd0e126ee401f3aa.png)
+[Contexto 4](../../assets/originals/a678cc914f1af0e2bd92f3f031dfb675eb977c4b4251e7564667c6ccbf7185f2.png)
+[Contexto 5](../../assets/originals/473a2c6de14c6277407e042e28aeffa9983fab5760b7d185eb4b855e1007d0c2.png)
+[Contexto 6](../../assets/originals/f4fcf7c98222b2f9c314e7efcadcd3eda2f348f42158b2a71ceb1be0c84595fd.png)
+[Contexto 7](../../assets/originals/33d71495362af259388043a9e786f6fc879eb17598cd2bedd60e73c14a01949f.png)
+[Contexto 8](../../assets/originals/0b6ad42f4759c92b28f1f37042f89b5f2d42e4922143f3049fee2605dd22b317.png)
+
