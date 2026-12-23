@@ -7249,3 +7249,256 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/98267f32e8e28d251c40ae569cdb6243d35165b34257319800a2a676c08e50c2.png)
 [Contexto 8](../../assets/originals/dee675b30a16edf1ab8da8983a7fc41a20233e1019c4fbebdacee24819e774fd.png)
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/35ee4d9eb520f1decbcd2d84844693eee47e10014e72162e538592d62ddb94a0.png)
+
+```text
+Flavia, [2026.12.22 16:13]
+[ Foto ]
+
+FSousa, [2026.12.22 16:13]
+obrigada 😊
+
+Angie, [2026.12.22 16:13]
+0.61
+
+nuñez, [2026.12.22 16:13]
+[ Foto ]
+
+Robenilza, [2026.12.22 16:13]
+Obrigada
+
+nuñez, [2026.12.22 16:13]
+Obrigada
+
+Victória Alves ✨, [2026.12.22 16:13]
+[ Foto ]
+
+MBarber, [2026.12.22 16:13]
+O.27
+
+carla, [2026.12.22 16:13]
+1.94 obg timi
+
+tinoco, [2026.12.22 16:13]
+Obrigado Timi
+
+Victória Alves ✨, [2026.12.22 16:13]
+1.27 obrigada 💗
+
+Manoel, [2026.12.22 16:13]
+0,32
+
+Patrícia, [2026.12.22 16:13]
+obrigada 0.45
+
+Ana pimpão, [2026.12.22 16:13]
+1.27
+
+maria Lourenço, [2026.12.22 16:13]
+Obrigada
+
+simone, [2026.12.22 16:13]
+1,59
+
+marilia, [2026.12.22 16:14]
+1.43
+
+João Batista, [2026.12.22 16:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dee675b30a16edf1ab8da8983a7fc41a20233e1019c4fbebdacee24819e774fd.png)
+[Contexto 2](../../assets/originals/eae8eae6dc05955844369b2f9e2676393ef598d0b2a208ce855680151117a44c.png)
+[Contexto 3](../../assets/originals/48bf6b9cbe708da8c5d3eeb843d6aba90eecdb96c344a38077f29bee9b2132bb.png)
+[Contexto 4](../../assets/originals/77c9ecc279c58cefbcf1b59254118fe02580be5ea00dedd53602db7c594652c7.png)
+[Contexto 5](../../assets/originals/026d290c38cf04597046e01dea32e480be4a6277b7d8363f92ec994e9ce5b403.png)
+[Contexto 6](../../assets/originals/1498223ee57965cb7dcb22c1253b791d32d6eff1302ab276b549c7c4e5631102.png)
+[Contexto 7](../../assets/originals/7d1d3f7ed43fda3df81a503058a8367435515a3e8f48a45980c5bef1c458771c.png)
+[Contexto 8](../../assets/originals/35ee4d9eb520f1decbcd2d84844693eee47e10014e72162e538592d62ddb94a0.png)
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/2733f2a144faee450e68ff5a2ffd5343d0d7c50c598f24f45909689ef73e4958.png)
+
+```text
+vania reis, [2026.12.22 16:13]
+[ Foto ]
+
+carla, [2026.12.22 16:13]
+1.94
+
+Bruno, [2026.12.22 16:13]
+obrigado
+
+Graciano, [2026.12.22 16:13]
+1.52 Obrigado 🙏
+
+vania reis, [2026.12.22 16:13]
+Obrigada
+
+Nascimento, [2026.12.22 16:13]
+0.47
+
+Tiago, [2026.12.22 16:13]
+1.40
+
+Neguin, [2026.12.22 16:13]
+0.41 
+obrigado timi
+
+pardal, [2026.12.22 16:13]
+0.29
+
+Carvalho etc, [2026.12.22 16:13]
+1,52
+
+val, [2026.12.22 16:13]
+0.56
+Obrigada.
+
+Tiago, [2026.12.22 16:13]
+obrigado
+
+Lucília, [2026.12.22 16:13]
+[ Foto ]
+
+Dalva stehlgens, [2026.12.22 16:13]
+0,33
+
+Heloisa, [2026.12.22 16:13]
+0.92
+
+Flavia, [2026.12.22 16:13]
+[ Foto ]
+
+FSousa, [2026.12.22 16:13]
+obrigada 😊
+
+Angie, [2026.12.22 16:13]
+0.61
+
+nuñez, [2026.12.22 16:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93fcaeedad3d5d74d752e09467fb65724e6d0752d8d20f634a257a4792c6014a.png)
+[Contexto 2](../../assets/originals/22ec52e0e514c13d0414cdfb6f5e2e4a2db4ba60b4d53fa5db97ffb8305be36c.png)
+[Contexto 3](../../assets/originals/6a1cbd3754ca5d58db633ebcd4eec92a4f5b6a8bd5e66fad5aa4cb548754c5a3.png)
+[Contexto 4](../../assets/originals/72748220c0d166577f8d7e7893207d0f9bad97b1b78a51eacc10dc5fdd2ab004.png)
+[Contexto 5](../../assets/originals/038cf37915bb997280979ba5f9463d13ed994eced33ae7eff48aa2e004b4066e.png)
+[Contexto 6](../../assets/originals/5e093c40fa6a53d5bee229dd10b99b1504d2ddd0035b84b0847bb58b7aafb508.png)
+[Contexto 7](../../assets/originals/2a827a9a5ea43ef77f790abdaa8c6526dde8cf5ee56a515632c9119d1f7e70ba.png)
+[Contexto 8](../../assets/originals/2733f2a144faee450e68ff5a2ffd5343d0d7c50c598f24f45909689ef73e4958.png)
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/6d162ae9726f51d4b19d50a6c21ba6382ee6c012b5db60f0f7cb6a5507b910f8.png)
+
+```text
+Fabíola Mourão, [2026.12.22 16:12]
+Falarei com todos
+
+Marie, [2026.12.22 16:12]
+Ok
+
+melo, [2026.12.22 16:12]
+👍
+
+nunes, [2026.12.22 16:12]
+Ok
+
+Luziene Araújo, [2026.12.22 16:13]
+estarei presente
+
+Cida, [2026.12.22 16:13]
+ok
+
+Leopoldino Matranga, [2026.12.22 16:13]
+boas
+
+Alisya, [2026.12.22 16:13]
+Ok
+
+Nobre, [2026.12.22 16:13]
+Obrigadaaaa
+
+jarizete, [2026.12.22 16:13]
+1,67$
+🙏🏽🙏🏽🙏🏽
+
+Erick, [2026.12.22 16:13]
+Obrigado
+
+Alicia, [2026.12.22 16:13]
+Obrigada
+
+amaralguiamaral@gmail.com, [2026.12.22 16:13]
+0,92 tks
+
+Sandra de Sá Pereira, [2026.12.22 16:13]
+0,21
+
+Evy, [2026.12.22 16:13]
+✅
+
+Fevia, [2026.12.22 16:13]
+Obrigada
+
+Mariama, [2026.12.22 16:13]
+Boa tarde
+
+Ester Nunes, [2026.12.22 16:13]
+1.1
+obrigada
+
+figueira, [2026.12.22 16:13]
+o ano passado a timi reembolsou me o dinheiro dos chocolate.  Apenas fikei triste pk todo o mundo recebeu prendas mxm da timi , menos eu, pk me dizerem que a ikha da madeira é  remota
+
+Aspr, [2026.12.22 16:13]
+obrigada
+
+Manoel, [2026.12.22 16:13]
+Ok
+
+kruz, [2026.12.22 16:13]
+1,1 obrigado
+
+lorena, [2026.12.22 16:13]
+obrigada
+
+vania reis, [2026.12.22 16:13]
+[ Foto ]
+
+carla, [2026.12.22 16:13]
+1.94
+
+Bruno, [2026.12.22 16:13]
+obrigado
+
+Graciano, [2026.12.22 16:13]
+1.52 Obrigado 🙏
+
+vania reis, [2026.12.22 16:13]
+Obrigada
+
+Nascimento, [2026.12.22 16:13]
+0.47
+
+Tiago, [2026.12.22 16:13]
+1.40
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2733f2a144faee450e68ff5a2ffd5343d0d7c50c598f24f45909689ef73e4958.png)
+[Contexto 2](../../assets/originals/bd887402d96020d85a1f74bd8c99d914bba55ca95d4866d175ff1c01b5fcf893.png)
+[Contexto 3](../../assets/originals/7867216f9c866247beefb85665b2e2da82c128d888c13aadc7dc108f8b8ced09.png)
+[Contexto 4](../../assets/originals/91e865364f9aab9b84276094ef137e7f5f53f3fde9f97e273794013cc8f08645.png)
+[Contexto 5](../../assets/originals/5054c426b48e7867ba28b1efc150ab0e9bfcec6be40b157c0aa75af041fa434a.png)
+[Contexto 6](../../assets/originals/975b52633cfea978e7e4b41ae823c29e1712a2c6ebafd7f9e411919254da8d5f.png)
+[Contexto 7](../../assets/originals/5684b13fcda93f410fe02599356a97fa8a85601900478faa3c18d2d288439c30.png)
+[Contexto 8](../../assets/originals/6d162ae9726f51d4b19d50a6c21ba6382ee6c012b5db60f0f7cb6a5507b910f8.png)
+
