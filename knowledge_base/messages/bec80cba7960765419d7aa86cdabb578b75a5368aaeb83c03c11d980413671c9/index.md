@@ -349,3 +349,160 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1ed7e308f053d88be26a93e2cc9336c39a549655f182bb2b401d93e24d613abb.png)
 [Contexto 8](../../assets/originals/926cc713cd931795c74fa4aefb25280bb8e91ca9d606af7b25804b4697526595.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/7cea1ca81eb2c1d0c29870bea5b8a1f5d02a8e867510879dee71a423b4b148ff.png)
+
+```text
+TIMI, [2026.12.22 10:40]
+[ Vídeo ]
+
+TIMI, [2026.12.22 10:41]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+TIMI, [2026.12.22 11:00]
+[ Foto ]
+
+TIMI, [2026.12.22 11:01]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+TIMI, [2026.12.22 11:57]
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+TIMI, [2026.12.22 13:43]
+[ Foto ]
+
+TIMI, [2026.12.22 13:43]
+[ Vídeo ]
+
+TIMI, [2026.12.22 13:44]
+O parceiro Francisco, de Lisboa, organizou um jantar presencial de equipa e, através da comunicação cara a cara durante o jantar, apresentou e divulgou a TIMI a mais amigos.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e transmitam oportunidades, para que a equipa continue a crescer! 👏💪
+
+TIMI, [2026.12.22 14:30]
+[ Foto ]
+
+TIMI, [2026.12.22 14:31]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63ac2eb2b3bc98cf40bb056e011344c8f8b5aaebecd30ed7a29757821b415b56.png)
+[Contexto 2](../../assets/originals/291981045546ceab24cee15e03b066234919c9650482b3fd08f2e5d13748dbaf.png)
+[Contexto 3](../../assets/originals/3ba07a935532ddfb235a2b87d88a1436574c1fa35c5eb4d63547e7ddfa6625dc.png)
+[Contexto 4](../../assets/originals/2a87b0308d13973bf9b059ddb5638ca3f268fc24a372444d3776db005d1a3740.png)
+[Contexto 5](../../assets/originals/465076517dc14cffd9ea1fe6f548ada1ca2c8f226b686b813c427869cd970c3b.png)
+[Contexto 6](../../assets/originals/64b54f6ef2a265a31802ed6a0be41533b0b0f46ca2d474ac9db5655a34363e12.png)
+[Contexto 7](../../assets/originals/f060be8c469afeaad3cfb37f0d6ae268b89ea15262a50d51042fdc7d89afd9ff.png)
+[Contexto 8](../../assets/originals/7cea1ca81eb2c1d0c29870bea5b8a1f5d02a8e867510879dee71a423b4b148ff.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/a6125f11c5193c8be38550568e425b5fc367dd51a51300c165b658ef005f10ac.png)
+
+```text
+TIMI, [2026.12.21 21:32]
+[ Foto ]
+
+TIMI, [2026.12.21 21:33]
+Loja NO.1202
+
+Nome: Mercearia Típila (TIMI NO-1216)
+
+Endereço Google: https://maps.app.goo.gl/hB5j9ftSit2a8qxr5
+
+Região: Brasil
+
+TIMI, [2026.12.21 22:50]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:12]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+
+TIMI, [2026.12.22 10:40]
+[ Vídeo ]
+
+TIMI, [2026.12.22 10:41]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+TIMI, [2026.12.22 11:00]
+[ Foto ]
+
+TIMI, [2026.12.22 11:01]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7cea1ca81eb2c1d0c29870bea5b8a1f5d02a8e867510879dee71a423b4b148ff.png)
+[Contexto 2](../../assets/originals/c8d87f29689bc90ea108e7af05f0934422bdbedb8e115dbae091c5c8695c3ac6.png)
+[Contexto 3](../../assets/originals/7ef175ab767506c37840b854fe2ad4cb8a7c6901db5731ea123bc7292731b82d.png)
+[Contexto 4](../../assets/originals/38849d820f5317656228dfabf2ca2d1164480fe3ab7b64a8b577163ff9b4c1e6.png)
+[Contexto 5](../../assets/originals/abbbb3b982eb9f3a2e136b73dccaeb89fd734b893603e388b38557242597afd5.png)
+[Contexto 6](../../assets/originals/3df5648a9c8617810a46cacba2633d0612e24675441dd1b58e5e3b63fb4d0460.png)
+[Contexto 7](../../assets/originals/45468151f5873b3abe7bca4a8049e32d8a2b591db49a7a3751b20f077ddda56a.png)
+[Contexto 8](../../assets/originals/a6125f11c5193c8be38550568e425b5fc367dd51a51300c165b658ef005f10ac.png)
+
