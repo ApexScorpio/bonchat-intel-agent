@@ -11563,3 +11563,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c4d284f8290647d213730a9d36ed3e449527dc2e918104e6cc6866b5f301c2cb.png)
 [Contexto 8](../../assets/originals/75646fd5f6316eb941d84f9c9803b5b561c0699b40a529ee1154e5e4513d496f.png)
 
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/d6808c020dddead277a6c28d102c467ad4752805a0869ff1c1da6f88bf0acd17.png)
+
+```text
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/75646fd5f6316eb941d84f9c9803b5b561c0699b40a529ee1154e5e4513d496f.png)
+[Contexto 2](../../assets/originals/8a5e1b5e1fd8d6666ddb70c9a3af46097e9468f653536b9de38c17f43c3eee35.png)
+[Contexto 3](../../assets/originals/a154ccea52b759d83f3fdf9476eb0f884eee3cce6598ae49e2d1ec8c22dd484e.png)
+[Contexto 4](../../assets/originals/657926e3bfe6cf79d10122cc48e239702c4f85a3912972f567a56d65c0898131.png)
+[Contexto 5](../../assets/originals/51a34147634983f82d6c0e05c37e2b513625631b219365212ef60d07fc2ee444.png)
+[Contexto 6](../../assets/originals/ecce3e318d7db0928562660945f9cf8573603a92df1e1004d03473d4919551aa.png)
+[Contexto 7](../../assets/originals/9fc5ef16df85c775a8dd4fd86d7ad699025c088d2835a0dbaa5e6289635a9496.png)
+[Contexto 8](../../assets/originals/d6808c020dddead277a6c28d102c467ad4752805a0869ff1c1da6f88bf0acd17.png)
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/140199c66d4aab3b0f3dcf3e76bb892c97156cca71539716f89121cb635f3800.png)
+
+```text
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+
+Sandra, [2026.12.22 13:24]
+Sim, tentei, desliguei e religuei o aparelho, vou tentar de novo!
+
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/53ce5e8f1fed4db3ed6f3335d5fd2140a7e35bea8df8642d4f2b2eb175bdd296.png)
+[Contexto 2](../../assets/originals/604dcb8b502bbc9040ee274ffed335616eafc137c1deb3fe1a594b5b731e0f89.png)
+[Contexto 3](../../assets/originals/214f9fbced299c93cddcd920001dbdf48c5a016431105a33a697744bef4235ad.png)
+[Contexto 4](../../assets/originals/1f0d0a6aee91137da17d89d3bb297209d5fe256a26bffc3d66b7bdfaea8cbaa9.png)
+[Contexto 5](../../assets/originals/6eec4f58c1c1d78333c8c24515e727f42c9fdd7bd0af25da09b029b66b4ee5ff.png)
+[Contexto 6](../../assets/originals/214bed32311ce5a940459710554509b92da0468edbbe0bdf5c91e5b6d915c77f.png)
+[Contexto 7](../../assets/originals/d49c000daed162cc77abf5131ba5c74b92fdb55a59f13ac13285ba1c36ec9946.png)
+[Contexto 8](../../assets/originals/140199c66d4aab3b0f3dcf3e76bb892c97156cca71539716f89121cb635f3800.png)
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/65d4ea4ed28a09968302dffc75feb738401b9982eacea58802421e96fa5fb6df.png)
+
+```text
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0f3f23f10f84d4eaf9ab8b08bfb5e8d97140a3ecd0b36ef85ec5c290d688f887.png)
+[Contexto 2](../../assets/originals/277f21cefb77139b503bec5e90c00c51352d18ef752bbba3536c2eb479aa0969.png)
+[Contexto 3](../../assets/originals/d3c32e44340dc07c4f7ad2d880998c9af926664fe04e540f23dbdbbe63185941.png)
+[Contexto 4](../../assets/originals/f7c5eeeec1914f9447f9ea11d2635cc6e7a5735d4f0aeb21bbd02936259beeb5.png)
+[Contexto 5](../../assets/originals/7dcc5882c0a39c13ac35dc39b9dac6343f431eaf0e546999c84a98caab9183a0.png)
+[Contexto 6](../../assets/originals/046302b90f7ba2556fa94a1a112549d5a55bd27ef3502e7ac4f800e078c8fdde.png)
+[Contexto 7](../../assets/originals/bda3cad7e7ff8e9c9255eda4f166bb81be248a36ea67a07d3a53a085e5018f52.png)
+[Contexto 8](../../assets/originals/65d4ea4ed28a09968302dffc75feb738401b9982eacea58802421e96fa5fb6df.png)
+
