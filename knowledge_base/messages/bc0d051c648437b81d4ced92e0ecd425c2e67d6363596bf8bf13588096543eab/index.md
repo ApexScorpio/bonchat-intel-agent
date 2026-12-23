@@ -515,3 +515,182 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/497b53f20e0260dd247010f6f42971f2c2c283909eaf3dde980f97d0f7be7baa.png)
 [Contexto 8](../../assets/originals/9cfddaca68ef7b14a5b34da36d86287eb822330f81cb80603e344c71fce4adad.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/fc19d032a21463a3e59ea0627165f76d15eef6a092fbeb9677242bc66c291eb6.png)
+
+```text
+TIMI, [2026.12.22 19:24]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:24]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+Branca Correia, [2026.12.22 19:33]
+[ Vídeo ]
+
+Branca Correia, [2026.12.22 19:34]
+Cartão de experiência T7 ganho no sorteio de sorte do grupo de elite.
+😃😃😃
+
+TIMI, [2026.12.22 19:35]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:35]
+🎉 Parabéns à excelente parceira Sofia, da equipa do gestor James Vick, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que mais parceiros tomem a Sofia como exemplo, aprendam proativamente, ajam ativamente, melhorem continuamente as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e alcancem, com resultados concretos, a sua próxima superação!
+
+Infante, [2026.12.22 19:36]
+Boas noites
+
+António Gomes, [2026.12.22 19:42]
+Muitos parabens @Sofia 👏🏼🏆
+
+António Vicente, [2026.12.22 19:43]
+[ Foto ]
+
+cynthia, [2026.12.22 19:49]
+Muito bom,vou partilhar
+
+Gicu, [2026.12.22 19:51]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.22 19:52]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.22 19:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9cfddaca68ef7b14a5b34da36d86287eb822330f81cb80603e344c71fce4adad.png)
+[Contexto 2](../../assets/originals/6e964c8a7a14ff1d87717a41f855550cdde13c0d4448ed78a21a4046e644a4ac.png)
+[Contexto 3](../../assets/originals/31e46f31c2b07bb9860990cd885a33143e360b1f4244ef10e2437101ce111964.png)
+[Contexto 4](../../assets/originals/3c2869110b49ae97e8437ed55163dbfeb85b851a7c3a9246b996e95c70f79897.png)
+[Contexto 5](../../assets/originals/7530fd7807cb57991dace003c46c6ec0314efc576674caf630c996a821c13ec9.png)
+[Contexto 6](../../assets/originals/0617a1592f12b3aadd583a3f71efa2569f8a1f5091e24aac308ab5c6ebdfef81.png)
+[Contexto 7](../../assets/originals/e5a16a3d24504df156dce94d274a23fadbb9aed0f016d6b990c1a7427efae171.png)
+[Contexto 8](../../assets/originals/fc19d032a21463a3e59ea0627165f76d15eef6a092fbeb9677242bc66c291eb6.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/a00fc69f80e2573975f663bcffc4c3ade7a05b36676c0c30313e8b1176760fe6.png)
+
+```text
+vasco, [2026.12.22 18:54]
+Super bonito, 👏👏👏🌹🌹Feliz Natal
+
+Rodrigo, [2026.12.22 18:55]
+[ Foto ]
+
+Bruna de Lima, [2026.12.22 18:57]
+[ Foto ]
+
+Dezirre, [2026.12.22 18:57]
+Estamos juntos nessa, Alexey! Você tem o nosso apoio. Desejo muito sucesso e que consiga conquistar esse prémio de Melhor Gestor do Ano. Boa sorte! 💪🏆😊
+
+Lanoria, [2026.12.22 19:06]
+❤️❤️❤️😍
+
+Lanoria, [2026.12.22 19:06]
+❤️❤️❤️
+
+Lanoria, [2026.12.22 19:07]
+[ Foto ]
+
+Demetrius, [2026.12.22 19:08]
+🙏🙏🙏
+
+Suzana Dos Anjos Rodrigues, [2026.12.22 19:11]
+Olá a todos! Sou a Suzana.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 354 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Pires Dos Santos, [2026.12.22 19:16]
+Olá a todos! Sou a Engracio.
+
+Hoje, consegui ajudar o meu colega de equipa Suzana a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+TIMI, [2026.12.22 19:24]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:24]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+Branca Correia, [2026.12.22 19:33]
+[ Vídeo ]
+
+Branca Correia, [2026.12.22 19:34]
+Cartão de experiência T7 ganho no sorteio de sorte do grupo de elite.
+😃😃😃
+
+TIMI, [2026.12.22 19:35]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:35]
+🎉 Parabéns à excelente parceira Sofia, da equipa do gestor James Vick, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que mais parceiros tomem a Sofia como exemplo, aprendam proativamente, ajam ativamente, melhorem continuamente as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e alcancem, com resultados concretos, a sua próxima superação!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc19d032a21463a3e59ea0627165f76d15eef6a092fbeb9677242bc66c291eb6.png)
+[Contexto 2](../../assets/originals/b4d649ba77fa05ba7d2d3c40dcd33d0c270e9e791ecfcf83ca339229f81e4f03.png)
+[Contexto 3](../../assets/originals/806885a747865df5c6358f34755c77447abe98a14e4990a3a607312d2aa4c33b.png)
+[Contexto 4](../../assets/originals/b228c0ae1e33c7566516eeff199125915218d988dda87a44d0543d2b512d53c8.png)
+[Contexto 5](../../assets/originals/a62bbd1ecda5c05203e3380ab9a59ed6afa77e8790c9729779fe43326c50434a.png)
+[Contexto 6](../../assets/originals/7510c42088a6d0a0598e89ca474d76a73858f06a20daa9c4d0168eafdd880a87.png)
+[Contexto 7](../../assets/originals/9219cea60dceb6acdfec0f327f7ddf856c2e4996d6e36a6c0c45b9bd5928dec1.png)
+[Contexto 8](../../assets/originals/a00fc69f80e2573975f663bcffc4c3ade7a05b36676c0c30313e8b1176760fe6.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/a4844d42cb0699eda43c895a57b3446ee7ea696d9a78aa329d1eb9fbaa5e79f4.png)
+
+```text
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Yolanda, [2026.12.22 18:52]
+[ Foto ]
+
+vasco, [2026.12.22 18:54]
+Super bonito, 👏👏👏🌹🌹Feliz Natal
+
+Rodrigo, [2026.12.22 18:55]
+[ Foto ]
+
+Bruna de Lima, [2026.12.22 18:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e02a06ded9ff2c49bf3eaaa4ed1626883cbfd3b5c7abcb0f715dec9d4d4d0ee4.png)
+[Contexto 2](../../assets/originals/c1368303a3cb3212da9ba9b87a0950f11733e523a1809ecc3cc2e3b072ebfe3a.png)
+[Contexto 3](../../assets/originals/7891b7d6056b34240e54640495930d15a6140d96434a34ce18c40545e1335e72.png)
+[Contexto 4](../../assets/originals/1bf510ffe0d30d741d614a7026eb26be3845d23dbbefd5bdab2f477bb93d2e38.png)
+[Contexto 5](../../assets/originals/45ea5bc06494e440b50adbc4c2e3554a42c727c4a4125853439f011050a603e1.png)
+[Contexto 6](../../assets/originals/5c6d670325be422a2325e41092fb83a3ae145cfa0d101545c927154e31e2bc8a.png)
+[Contexto 7](../../assets/originals/b2fb1e983f03d962b620923adcbbd0b9bf4192448a8850ef806d042c8f80c9c6.png)
+[Contexto 8](../../assets/originals/a4844d42cb0699eda43c895a57b3446ee7ea696d9a78aa329d1eb9fbaa5e79f4.png)
+
