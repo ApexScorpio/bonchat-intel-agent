@@ -1028,3 +1028,271 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3d21ecf23ad1f5aa6c4167e7e3ca9178ec5fdb4198462b9330a6602b34d04add.png)
 [Contexto 8](../../assets/originals/978c021a36660da1e5c1973e4a6547341676fefff75622f67b63252a38713f83.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/87d8fad8636648352255f63c49fcce1b9b4dc61894c3b00a2da9102b2136ae27.png)
+
+```text
+TIMI, [2026.12.22 21:05]
+🎉🎉🎉 Parabéns à excelente parceira Marisa, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5!
+
+Esperamos que mais parceiros tomem a Marisa como exemplo, aprendam ativamente, melhorem as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e criem com ações concretas resultados ainda mais excelentes! 🚀
+
+Ana Clara, [2026.12.22 21:05]
+código da noite?
+
+Johnny, [2026.12.22 21:05]
+boa noite
+
+WTAVARES, [2026.12.22 21:05]
+boa noite
+
+António, [2026.12.22 21:06]
+boa noite
+
+Ian, [2026.12.22 21:06]
+Vamo que vamo
+
+Matsuo, [2026.12.22 21:06]
+Vamooo
+
+Cely, [2026.12.22 21:06]
+Alguém sabe o código da noite
+
+Ana Clara, [2026.12.22 21:06]
+tambem queria saber
+
+bicicleta, [2026.12.22 21:07]
+Bonjour a reunião já acabou?
+
+Sandra Silva, [2026.12.22 21:07]
+938432
+
+Cely, [2026.12.22 21:07]
+Obrigada
+
+Priscila Franca, [2026.12.22 21:07]
+938432
+
+Max Martins, [2026.12.22 21:07]
+938432
+Código
+
+Brandão, [2026.12.22 21:09]
+[ Foto ]
+
+Carlinda, [2026.12.22 21:09]
+[ Foto ]
+
+Semedo, [2026.12.22 21:11]
+Olá a todos! Sou a João.
+
+Hoje, consegui ajudar o meu colega de equipa Vera a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+matheus, [2026.12.22 21:11]
+Boa noite
+
+Dani, [2026.12.22 21:12]
+Boa noite
+
+SiriusBar, [2026.12.22 21:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/978c021a36660da1e5c1973e4a6547341676fefff75622f67b63252a38713f83.png)
+[Contexto 2](../../assets/originals/4e37064fd768f4781e589c3b2c86bf16446051e2a0c09df5dc748b17551c72be.png)
+[Contexto 3](../../assets/originals/44f13903bca93bdf0b1e7a297b9b229718a77e25af12139e0c0990174781bb25.png)
+[Contexto 4](../../assets/originals/ba5a900b81fd98c00099ec96f904527fd296021c45a6299d33f6757a2826e568.png)
+[Contexto 5](../../assets/originals/dc12572272b247327a7bcbd19f59d8aec4e161ef32440bd3e623bfaad9354b7f.png)
+[Contexto 6](../../assets/originals/82d8edc4719a875821c631f6d94ed5968c9052e33035c6b16593b8fd79339377.png)
+[Contexto 7](../../assets/originals/503899db321a4470663e26208bd43f59df6eb2609a8b14a8671b75c32077c7d9.png)
+[Contexto 8](../../assets/originals/87d8fad8636648352255f63c49fcce1b9b4dc61894c3b00a2da9102b2136ae27.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/cc2fc739ed095070acc2bcdc847a839d7b3ad5306a83e2fdb0c53ea7195a8512.png)
+
+```text
+TIMI, [2026.12.22 21:03]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+
+Madalena Rodrigues, [2026.12.22 21:03]
+Olá boa noite
+
+Neto, [2026.12.22 21:03]
+[ Foto ]
+
+marina, [2026.12.22 21:04]
+Boa noite
+
+joceliatimi, [2026.12.22 21:04]
+Boa Noite
+
+joceliatimi, [2026.12.22 21:04]
+presente
+
+Tiago Jorge, [2026.12.22 21:04]
+obrigado
+
+Tortosa, [2026.12.22 21:05]
+hola💚🇪🇸
+
+TIMI, [2026.12.22 21:05]
+[ Vídeo ]
+
+TIMI, [2026.12.22 21:05]
+🎉🎉🎉 Parabéns à excelente parceira Marisa, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5!
+
+Esperamos que mais parceiros tomem a Marisa como exemplo, aprendam ativamente, melhorem as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e criem com ações concretas resultados ainda mais excelentes! 🚀
+
+Ana Clara, [2026.12.22 21:05]
+código da noite?
+
+Johnny, [2026.12.22 21:05]
+boa noite
+
+WTAVARES, [2026.12.22 21:05]
+boa noite
+
+António, [2026.12.22 21:06]
+boa noite
+
+Ian, [2026.12.22 21:06]
+Vamo que vamo
+
+Matsuo, [2026.12.22 21:06]
+Vamooo
+
+Cely, [2026.12.22 21:06]
+Alguém sabe o código da noite
+
+Ana Clara, [2026.12.22 21:06]
+tambem queria saber
+
+bicicleta, [2026.12.22 21:07]
+Bonjour a reunião já acabou?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/87d8fad8636648352255f63c49fcce1b9b4dc61894c3b00a2da9102b2136ae27.png)
+[Contexto 2](../../assets/originals/e68d0b563250d964027218afe0e40bb503e0848f4d97a779dbabb5020e64ea4b.png)
+[Contexto 3](../../assets/originals/5367af6ee578a93fd72a96a677d939a1d3799470a3bdb583143e5622555f0571.png)
+[Contexto 4](../../assets/originals/72289dc39dc05b902de1b75e49e956da7aa9ce8ee8a87521f009e55d57e2074b.png)
+[Contexto 5](../../assets/originals/fbd9caf98d1589d70adc97f9998cd55490360ee77fc41f0cf3fe1b42c0027964.png)
+[Contexto 6](../../assets/originals/3bef059711eed08c36aa54d7f0d74b21542b54bcc6c604a4b4315ed4b65191b5.png)
+[Contexto 7](../../assets/originals/bebaf5e84f6638003e569e86116e266806d59b3006c293e0f14455bdbfc81cba.png)
+[Contexto 8](../../assets/originals/cc2fc739ed095070acc2bcdc847a839d7b3ad5306a83e2fdb0c53ea7195a8512.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/c4e2c74144e62561978f488d7bcaf183a1acdd39be7076ee9f4ad87975503baf.png)
+
+```text
+juh, [2026.12.22 21:00]
+[ Foto ]
+
+izael de paula, [2026.12.22 21:01]
+Boa noite
+
+vanessa, [2026.12.22 21:01]
+🤗🤗
+
+sara, [2026.12.22 21:01]
+boa noite
+
+figueira, [2026.12.22 21:01]
+[ Foto ]
+
+karla, [2026.12.22 21:02]
+[ Foto ]
+
+João lima, [2026.12.22 21:02]
+Boa noite
+
+Cristina, [2026.12.22 21:02]
+presente
+
+Nunes, [2026.12.22 21:02]
+boa noite
+
+Ana, [2026.12.22 21:03]
+presente
+
+TIMI, [2026.12.22 21:03]
+[ Vídeo ]
+
+TIMI, [2026.12.22 21:03]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+
+Madalena Rodrigues, [2026.12.22 21:03]
+Olá boa noite
+
+Neto, [2026.12.22 21:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc2fc739ed095070acc2bcdc847a839d7b3ad5306a83e2fdb0c53ea7195a8512.png)
+[Contexto 2](../../assets/originals/bcc8f5c9761418547b314cf69518df3cd4bdb7107e21e068a4a14d257d3cf8cd.png)
+[Contexto 3](../../assets/originals/ee8ba28eaffa58b45824230587fc53431eb6efbe9b3814d304ce4449d2c0c354.png)
+[Contexto 4](../../assets/originals/6ef8750e21c9deae3f1a11c12a8632eb6b52801203ece7a5de8a70b18492db5f.png)
+[Contexto 5](../../assets/originals/173bfd0affa12adeaab270160059819a3996be221824c3d26c3123f8be975c42.png)
+[Contexto 6](../../assets/originals/2904594b9d2766f6edb3f5a13910740de927fa3233020da5abff16746265f827.png)
+[Contexto 7](../../assets/originals/4a1861565779d18498ac33f28026a283eac63713c8f117e0ffa55545577b16f9.png)
+[Contexto 8](../../assets/originals/c4e2c74144e62561978f488d7bcaf183a1acdd39be7076ee9f4ad87975503baf.png)
+
