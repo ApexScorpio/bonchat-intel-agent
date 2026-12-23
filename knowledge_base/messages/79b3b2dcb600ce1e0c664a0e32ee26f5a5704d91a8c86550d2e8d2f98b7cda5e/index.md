@@ -3719,3 +3719,302 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f2d4ebfab9e167f507a9d2b1f13161386f83535526b4c83592913395ed9f961f.png)
 [Contexto 8](../../assets/originals/7b817a7ee7e1e24c372e15452e5045dfa8c76ff299b2cc67cd71fcc94179f4bb.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/1939c0533f803b35cddab87d427cb585f50c0efb265104caa2b35abc0f5f467a.png)
+
+```text
+Suzi, [2026.12.22 21:09]
+amigos
+
+AMoreno, [2026.12.22 21:09]
+Família
+
+Carolina, [2026.12.22 21:09]
+família
+
+Ivanete, [2026.12.22 21:09]
+familia
+
+Sidney GTS, [2026.12.22 21:09]
+família
+
+Zânia, [2026.12.22 21:09]
+presente
+
+Angie, [2026.12.22 21:09]
+Família
+
+Zânia, [2026.12.22 21:09]
+familia
+
+Ana Clara, [2026.12.22 21:09]
+familia
+
+jhordan, [2026.12.22 21:09]
+Família
+
+Luiz, [2026.12.22 21:09]
+familia
+
+tiago fotógrafo, [2026.12.22 21:09]
+e parceiros da timi
+
+Dja Araujo, [2026.12.22 21:09]
+familia
+
+olga pitel, [2026.12.22 21:09]
+família
+
+oliveira, [2026.12.22 21:09]
+famila e amigos próximos
+
+jose ferreira, [2026.12.22 21:09]
+Família e amigos
+
+joana.r, [2026.12.22 21:09]
+Família
+
+Márcia Pereira, [2026.12.22 21:09]
+Família
+
+Wambembe, [2026.12.22 21:09]
+Família e amigos
+
+Paula, [2026.12.22 21:09]
+Família
+
+Dionicio, [2026.12.22 21:09]
+familia
+
+Gustavo henrique, [2026.12.22 21:09]
+Amigos
+
+Fernanda, [2026.12.22 21:09]
+em casa
+
+Juliana, [2026.12.22 21:09]
+família
+
+Valentyna, [2026.12.22 21:09]
+família
+
+Marcos, [2026.12.22 21:09]
+familia
+
+bicicleta, [2026.12.22 21:09]
+Família e amigos e colegas de trabalho
+
+Schulthza Gomes, [2026.12.22 21:09]
+família
+
+Luisa, [2026.12.22 21:09]
+presente
+
+micaela jimenez, [2026.12.22 21:09]
+boa noite
+
+Bruno, [2026.12.22 21:09]
+amores da vida
+
+priscilla, [2026.12.22 21:09]
+Familia e amigos
+
+Mikail, [2026.12.22 21:09]
+Familia
+
+Juvenil, [2026.12.22 21:09]
+familia
+
+Sonia, [2026.12.22 21:10]
+Boa noite.
+
+Arlete, [2026.12.22 21:10]
+amigos e familiares
+
+Theodore, [2026.12.22 21:10]
+[ Foto ]
+
+Theodore, [2026.12.22 21:10]
+Espero que todos possam partilhar os presentes de Natal por cada canto de Portugal e pôr um nas mãos de cada pessoa. Por isso, cada um pode ir comprar presentes de Natal e oferecê-los aos seus colegas, amigos, vizinhos, ou também aos donos de estabelecimentos com quem contactam habitualmente e aos residentes das comunidades que conhecem.
+
+Theodore, [2026.12.22 21:11]
+Todos só precisam de fazer o levantamento de quantos presentes necessitam e a quantos amigos os querem oferecer, e depois dizer-mo. Eu ensino-vos como se faz e ajudo-vos a reembolsar as despesas.
+
+Theodore, [2026.12.22 21:12]
+Espero que cada pessoa possa oferecer dezenas ou centenas de presentes, e todos precisam também de transmitir esta informação a cada membro ou amigo, para que o amor seja transmitido e a felicidade se propague.
+
+Theodore, [2026.12.22 21:14]
+O que acham todos? Há algum presente de que gostem nas imagens que enviei?
+
+Dani, [2026.12.22 21:14]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e31b7157b8e19f573b41462469667974e8c1589ba7c78c4c2072a77bd10d1eb7.png)
+[Contexto 2](../../assets/originals/6c1c870fe1fbd5560c1489864af3506f704c4ba5c9a6e3b3d62258c87bffa8cb.png)
+[Contexto 3](../../assets/originals/224570705344e75631f39677d9f5c7cc18b37609863c438fb83d47411997261c.png)
+[Contexto 4](../../assets/originals/7fdddccd2bdfc384c2911e05030c49e27c98df90abefa8929a4f9fced87fb55b.png)
+[Contexto 5](../../assets/originals/94db4396feb094f1b774a02df4b1167613a1148c0364112c066c73dfe60c9bc3.png)
+[Contexto 6](../../assets/originals/4ea3429c17d329ba7001c9ac45e6aab689badb9aacf25c558947b4562b6880a3.png)
+[Contexto 7](../../assets/originals/7532a1122d868f708e321ff779139001bcfc56f0ce98b10d1c999a976f2776a7.png)
+[Contexto 8](../../assets/originals/1939c0533f803b35cddab87d427cb585f50c0efb265104caa2b35abc0f5f467a.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/4ae9450958c95f6be172a36a39ef35d4f62be2846dbd6b1c0eb56824f2e3c9d6.png)
+
+```text
+cala gamito, [2026.12.22 21:08]
+família
+
+Solange, [2026.12.22 21:08]
+Família e amigos
+
+Eduardo Pita, [2026.12.22 21:08]
+família
+
+Bruno Ferreira, [2026.12.22 21:08]
+familia
+
+Érica, [2026.12.22 21:08]
+família
+
+Marcos, [2026.12.22 21:08]
+familia
+
+lauri, [2026.12.22 21:08]
+Família e amigos
+
+melo, [2026.12.22 21:08]
+Família e amigos
+
+Anizalda Pires, [2026.12.22 21:08]
+família
+
+Amadeu, [2026.12.22 21:08]
+família
+
+Fernanda, [2026.12.22 21:08]
+familia
+
+Eliete, [2026.12.22 21:08]
+família
+
+Aliona, [2026.12.22 21:08]
+Este Ano só família
+
+Boni, [2026.12.22 21:08]
+Familia
+
+Ketiene, [2026.12.22 21:08]
+familia
+
+F.lopes, [2026.12.22 21:08]
+família
+
+Filipe, [2026.12.22 21:08]
+familia
+
+Flor, [2026.12.22 21:08]
+amigos
+
+Elizângela 0linda, [2026.12.22 21:08]
+pra amiga e família
+
+adalberto, [2026.12.22 21:08]
+amigos
+
+Relíquia Tioló, [2026.12.22 21:08]
+família
+
+Sandy, [2026.12.22 21:08]
+família
+
+Carolina, [2026.12.22 21:08]
+família
+
+ana martins, [2026.12.22 21:08]
+família
+
+mary, [2026.12.22 21:08]
+presente
+
+Elisângela Gonçalves, [2026.12.22 21:08]
+familia
+
+Gustavo Gomes, [2026.12.22 21:08]
+família e amigos
+
+Adaisa, [2026.12.22 21:08]
+família
+
+Odália, [2026.12.22 21:08]
+Para família
+
+diego, [2026.12.22 21:09]
+família
+
+Denis Cabral, [2026.12.22 21:09]
+inclusive convidados Timi
+
+Rui, [2026.12.22 21:09]
+amigos e familiares
+
+Manoel, [2026.12.22 21:09]
+amigos e familiares
+
+SiriusBar, [2026.12.22 21:09]
+familiares e amigos
+
+Maria, [2026.12.22 21:09]
+familia
+
+Suzi, [2026.12.22 21:09]
+amigos
+
+AMoreno, [2026.12.22 21:09]
+Família
+
+Carolina, [2026.12.22 21:09]
+família
+
+Ivanete, [2026.12.22 21:09]
+familia
+
+Sidney GTS, [2026.12.22 21:09]
+família
+
+Zânia, [2026.12.22 21:09]
+presente
+
+Angie, [2026.12.22 21:09]
+Família
+
+Zânia, [2026.12.22 21:09]
+familia
+
+Ana Clara, [2026.12.22 21:09]
+familia
+
+jhordan, [2026.12.22 21:09]
+Família
+
+Luiz, [2026.12.22 21:09]
+familia
+
+tiago fotógrafo, [2026.12.22 21:09]
+e parceiros da timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1939c0533f803b35cddab87d427cb585f50c0efb265104caa2b35abc0f5f467a.png)
+[Contexto 2](../../assets/originals/5e9c4f204987e161a2b726e1d79cb1b44383c58c8f22673efc01948e43ed0517.png)
+[Contexto 3](../../assets/originals/f581bdad02c9065f7d04558a0d026c00d2d2fc8ea5d66fe9f4968272ae9dd464.png)
+[Contexto 4](../../assets/originals/1b2e38e5008673eee1bf170e9d29d7890bf10946bf453fbbd4362495ee9a7572.png)
+[Contexto 5](../../assets/originals/29a3fff4d71fc689fd4c6d69855285d82c58a8e77955c7882d770e75525f0ef7.png)
+[Contexto 6](../../assets/originals/3b3f09a0ed908d7f2d09b6c3b68fce8bd9d94cbc18f926647d2951ab704f4001.png)
+[Contexto 7](../../assets/originals/63d0f0eb3e6005bee7ddf23d485a829fcc76f91ec589356b6d8dc30ed5f3d432.png)
+[Contexto 8](../../assets/originals/4ae9450958c95f6be172a36a39ef35d4f62be2846dbd6b1c0eb56824f2e3c9d6.png)
+
