@@ -15457,3 +15457,168 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/61ab9a5ceb459785363859ad3fec8d54573bd3238139913396c248013786e704.png)
 [Contexto 8](../../assets/originals/f710f9a4cf73ef0d918b98ba869aa0fffe7c49e0f88943d22362608652e36f34.png)
 
+## Bloco 268
+
+[Imagem de contexto](../../assets/originals/4bf1227bf03ccc750b36507c3c9fed2b7e154b794bf2f0fc7131fb1348ae749e.png)
+
+```text
+Marquez, [2026.12.22 12:47]
+Obrigada
+
+João Dias, [2026.12.22 12:48]
+[ Foto ]
+
+Eduardo, [2026.12.22 12:48]
+[ Foto ]
+
+Amandinha, [2026.12.22 12:48]
+por nada! 😉
+
+ira, [2026.12.22 12:49]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 12:49]
+não funciona. uso iPhone 12 desde sempre e isto nunca aconteceu.
+
+Emanuel Q, [2026.12.22 12:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f710f9a4cf73ef0d918b98ba869aa0fffe7c49e0f88943d22362608652e36f34.png)
+[Contexto 2](../../assets/originals/2fc037b8af4062d84bf6fc1eeb6d20f45a90ced9e68664b951ab0f29e4aaa238.png)
+[Contexto 3](../../assets/originals/a8de60f9811430bdc17b710d1f9a58c05d83f326533cba53b081002e6e450acd.png)
+[Contexto 4](../../assets/originals/ad78451bab55ec5ab074fbc0d462385ed16fb320179c40cade3cadf4d80b3aef.png)
+[Contexto 5](../../assets/originals/5dec889e0db9f4b992f72d629de70c243ab61525936bed73538286ee0635bc70.png)
+[Contexto 6](../../assets/originals/073c50d55d4cb17db291dcdc841242c5d16873c4469038b5123afbd968fbd00d.png)
+[Contexto 7](../../assets/originals/87cf27e1202f72a1648bef8eb04e3ba365857dcfea5bc6e7a3039fa2f54258e3.png)
+[Contexto 8](../../assets/originals/4bf1227bf03ccc750b36507c3c9fed2b7e154b794bf2f0fc7131fb1348ae749e.png)
+
+## Bloco 269
+
+[Imagem de contexto](../../assets/originals/f2336382704041739929d127fb694fe4d2f87f6e9319c3c376309c013f71e3ab.png)
+
+```text
+fabi, [2026.12.22 12:46]
+[ Foto ]
+
+Rosa, [2026.12.22 12:46]
+Código errado.
+
+Eduardo, [2026.12.22 12:46]
+845767 é esse ai
+
+Marquez, [2026.12.22 12:46]
+Não dá nada
+
+Fernando, [2026.12.22 12:46]
+vai aparecer umas nuvens na parte superior e arrastar a nuvem para cima ou ou para baixo e vai apareceriam lista com a bicicleta e a palavra go
+
+Fernando, [2026.12.22 12:47]
+[ Foto ]
+
+Eduardo, [2026.12.22 12:47]
+[ Foto ]
+
+Marquez, [2026.12.22 12:47]
+Ah já deuuuu
+
+Marquez, [2026.12.22 12:47]
+Obrigada
+
+João Dias, [2026.12.22 12:48]
+[ Foto ]
+
+Eduardo, [2026.12.22 12:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4bf1227bf03ccc750b36507c3c9fed2b7e154b794bf2f0fc7131fb1348ae749e.png)
+[Contexto 2](../../assets/originals/e2868f433603b1ab4150194e8d107ef3f851e66c56636c89fcc32b3b6e1e002a.png)
+[Contexto 3](../../assets/originals/c4ce6720e5bf43d2e661c020437e023a1df813c0da69b63b4e116c6be60bd2fa.png)
+[Contexto 4](../../assets/originals/c382cc8bfbba9c827517187704ca0eea858f17f85dcd41e08d0716b32e272cd6.png)
+[Contexto 5](../../assets/originals/86c1bba18c85af8da17c29c5368f2aa2bc9ce8e167d35601561a877af2b837c9.png)
+[Contexto 6](../../assets/originals/6284488ad134b3d065a7289fb47de12aa6ee5e56fa69c57581d616e8ed4cff40.png)
+[Contexto 7](../../assets/originals/eded09d375da0cbbc099d80a025012ebdc81c6a45a113a652e26419ac2780ff2.png)
+[Contexto 8](../../assets/originals/f2336382704041739929d127fb694fe4d2f87f6e9319c3c376309c013f71e3ab.png)
+
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/b9a44448056092624dfffc7075d976593bfa5d059b7ea42d0fe24f04a2a8e34d.png)
+
+```text
+Marquez, [2026.12.22 12:43]
+[ Foto ]
+
+Marquez, [2026.12.22 12:44]
+Alguém sabe porque me aparece assim ?
+
+NadiyaR, [2026.12.22 12:44]
+[ Foto ]
+
+Marquez, [2026.12.22 12:44]
+E não me deixa colocar o código
+
+Alicia, [2026.12.22 12:44]
+Um sucesso parabéns 😍😍
+
+Fernando, [2026.12.22 12:44]
+eu já consegui
+
+luiza.felix, [2026.12.22 12:44]
+Bom dia galera
+
+luiza.felix, [2026.12.22 12:44]
+eu também não estou conseguindo
+
+Fernando, [2026.12.22 12:44]
+e ir na página da bicicleta onde aparece go
+
+Marquez, [2026.12.22 12:45]
+É aí onde estou
+
+Marquez, [2026.12.22 12:45]
+Mas aparece tudo em vermelho
+
+Yolanda, [2026.12.22 12:45]
+está parte branca tens de tocar para sair
+
+Amandinha, [2026.12.22 12:46]
+atualiza a pagina
+
+Emanuel Q, [2026.12.22 12:46]
+DESISTO
+
+Nini, [2026.12.22 12:46]
+timi
+
+fabi, [2026.12.22 12:46]
+[ Foto ]
+
+Rosa, [2026.12.22 12:46]
+Código errado.
+
+Eduardo, [2026.12.22 12:46]
+845767 é esse ai
+
+Marquez, [2026.12.22 12:46]
+Não dá nada
+
+Fernando, [2026.12.22 12:46]
+vai aparecer umas nuvens na parte superior e arrastar a nuvem para cima ou ou para baixo e vai apareceriam lista com a bicicleta e a palavra go
+
+Fernando, [2026.12.22 12:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f2336382704041739929d127fb694fe4d2f87f6e9319c3c376309c013f71e3ab.png)
+[Contexto 2](../../assets/originals/706c388b438067d3755b44b82840bd2a00039070d60b0f6da068d1a64d84a976.png)
+[Contexto 3](../../assets/originals/3ad08ff1cb27c1efb195ddd13fd522afc96a2d35d1d46c8d789fad4697b47814.png)
+[Contexto 4](../../assets/originals/432ef1a6cad1687cb9d6f07478dc272abb3f9d23cdebf02ce0edee7f7e56f47e.png)
+[Contexto 5](../../assets/originals/e10c7c115da07fda2171a929ab890f8febfdca8e2d78acb0fc5d78636025e043.png)
+[Contexto 6](../../assets/originals/a15deb3a9f17c585e8c093559329bf2fd8c9c3437bde7cb8f36d85750b32d3dd.png)
+[Contexto 7](../../assets/originals/666ff63efd00f2dec1c619530ab87d8e53b800d0c3a12b0a4148a4ab1a061bf8.png)
+[Contexto 8](../../assets/originals/b9a44448056092624dfffc7075d976593bfa5d059b7ea42d0fe24f04a2a8e34d.png)
+
