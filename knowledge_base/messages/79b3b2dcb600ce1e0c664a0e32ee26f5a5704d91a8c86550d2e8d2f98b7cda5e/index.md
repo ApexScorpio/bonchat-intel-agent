@@ -6771,3 +6771,195 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/70dba2e5e8b07348e58e14b3feea712d9b7374163e6c38dd160645de587b0e9a.png)
 [Contexto 8](../../assets/originals/bd8cfe02fab30a2e20fd1e690bfd273aabaa18bc19c905d69c2bed96483a3e10.png)
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/51999ae7102b17ef81805591e7f3fab2ba508d2c0015ac514d4dadaf6c549961.png)
+
+```text
+Andrei Marjineanu, [2026.12.22 19:09]
+[ Foto ]
+
+Bianca, [2026.12.22 19:10]
+Olá a todos, sou a Bianca. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Nini, [2026.12.22 19:11]
+ola
+
+mary, [2026.12.22 19:12]
+Olá, boa noite. Alguém poderia me passar o código para hoje à noite, por favor?
+
+Luana cruz, [2026.12.22 19:12]
+Olá, qual é o código da noite?
+
+bruno, [2026.12.22 19:12]
+Ainda não saiu
+
+Israel Montes, [2026.12.22 19:15]
+Já saiu ?
+
+bruno, [2026.12.22 19:15]
+Não
+
+Alberto negrita, [2026.12.22 19:20]
+938432
+
+Alberto negrita, [2026.12.22 19:20]
+Código saiu
+
+Lim10H, [2026.12.22 19:21]
+Boa noite
+
+Gênero da Cruz, [2026.12.22 19:23]
+boa noite
+
+TIMI, [2026.12.22 19:24]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:24]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+roxana montes, [2026.12.22 19:25]
+938432
+
+bruno silva, [2026.12.22 19:27]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.22 19:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 19:30]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌 Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Faltam 30 minutos para o início da compra.
+
+Odália, [2026.12.22 19:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d8f89b3412b369095ae3d23b4a5c674649fdc7d2a8eb61af48a44b58f51296d4.png)
+[Contexto 2](../../assets/originals/8c2a855c9c488333acb19af62d5523b65742ccb1f70c0025d4922bf581d0a3ad.png)
+[Contexto 3](../../assets/originals/2011ca087aa4318caed66a2d6b1c5d17916d6ac2d01cdfd536e96c2991b7bc80.png)
+[Contexto 4](../../assets/originals/8f5c5aefe1cb6cabbcf8e027ed9a5f2474c7e9209b313378e10b38931423b5c0.png)
+[Contexto 5](../../assets/originals/2d76c9e94dc4d0703ddf7e245a27ca161abbb3ba32967ff481b0b102c50d5664.png)
+[Contexto 6](../../assets/originals/26633aeee11ebf096fb75de3dce8df34930936e51b3cfc9fa43aaec091df522f.png)
+[Contexto 7](../../assets/originals/0b667a350e3000594cb7271a30afbc66401cd585119cc195857385aecbe87a3e.png)
+[Contexto 8](../../assets/originals/51999ae7102b17ef81805591e7f3fab2ba508d2c0015ac514d4dadaf6c549961.png)
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/ba9c78cda2a4b92ad4785f982f3dcc1530ff0f61ce27e0f2ea0e952c7e22fc3b.png)
+
+```text
+TIMI, [2026.12.22 19:09]
+[ Foto ]
+
+TIMI, [2026.12.22 19:09]
+[ Foto ]
+
+TIMI, [2026.12.22 19:09]
+❤️Quer enviar uma mensagem de Boas Festas aos amigos que tem por perto? Cada parceiro pode preparar antecipadamente uma lista de amigos e solicitar ao seu gestor o custo dos presentes.
+
+💐 Depois da aprovação do gestor, pode comprar presentes de Natal para os amigos, sendo os custos suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Um presente transmite votos de Boas Festas; uma ação reforça a amizade.
+Vamos levar juntos o calor e o cuidado da TIMI a mais amigos! 🎁
+
+Bianca, [2026.12.22 19:09]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.22 19:09]
+[ Foto ]
+
+Bianca, [2026.12.22 19:10]
+Olá a todos, sou a Bianca. Acabei de convidar 2 amigos para se juntarem ao TIMI.
+Nível de entrada dos novos membros: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+Os meus amigos receberam 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Nini, [2026.12.22 19:11]
+ola
+
+mary, [2026.12.22 19:12]
+Olá, boa noite. Alguém poderia me passar o código para hoje à noite, por favor?
+
+Luana cruz, [2026.12.22 19:12]
+Olá, qual é o código da noite?
+
+bruno, [2026.12.22 19:12]
+Ainda não saiu
+
+Israel Montes, [2026.12.22 19:15]
+Já saiu ?
+
+bruno, [2026.12.22 19:15]
+Não
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51999ae7102b17ef81805591e7f3fab2ba508d2c0015ac514d4dadaf6c549961.png)
+[Contexto 2](../../assets/originals/aa970947b5f2fd867eebd569fd35bfbdfce63a1b071a028d66e7e430dcb28998.png)
+[Contexto 3](../../assets/originals/dab417d2344c7207f3a33e44e2e171c809731bfcc76422c4fc64ca34468c82c5.png)
+[Contexto 4](../../assets/originals/45d4ac4d518ab3d6d6095b1d896c85e348706571c0e59d2c04c08ac817baf915.png)
+[Contexto 5](../../assets/originals/dd64bc0fb6c330918be7e8a9ae1eabfc93f0b9c3665dd3d0ee205df8ab10b41b.png)
+[Contexto 6](../../assets/originals/4818d9bbda15fb8707121d59f3aba3a30025e73986cbe56d42553dcf3ce36924.png)
+[Contexto 7](../../assets/originals/e2500090b39d2d92efcec21e946b3cf6b64bd93dbd32c943b5a66a2bae4e9e6c.png)
+[Contexto 8](../../assets/originals/ba9c78cda2a4b92ad4785f982f3dcc1530ff0f61ce27e0f2ea0e952c7e22fc3b.png)
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/1bb51478db4655553a6c1ccfb94c4c31c7ad14678b385d3fb00e6692d2d33246.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.22 19:02]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Preparem antecipadamente fundos suficientes, para evitarem perder o horário de compra.
+
+roxana montes, [2026.12.22 19:08]
+Boa noite o código da noite já saiu
+
+Andrei Marjineanu, [2026.12.22 19:09]
+[ Foto ]
+
+Bianca, [2026.12.22 19:09]
+[ Foto ]
+
+TIMI, [2026.12.22 19:09]
+[ Foto ]
+
+TIMI, [2026.12.22 19:09]
+[ Foto ]
+
+TIMI, [2026.12.22 19:09]
+❤️Quer enviar uma mensagem de Boas Festas aos amigos que tem por perto? Cada parceiro pode preparar antecipadamente uma lista de amigos e solicitar ao seu gestor o custo dos presentes.
+
+💐 Depois da aprovação do gestor, pode comprar presentes de Natal para os amigos, sendo os custos suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Um presente transmite votos de Boas Festas; uma ação reforça a amizade.
+Vamos levar juntos o calor e o cuidado da TIMI a mais amigos! 🎁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba9c78cda2a4b92ad4785f982f3dcc1530ff0f61ce27e0f2ea0e952c7e22fc3b.png)
+[Contexto 2](../../assets/originals/154ee493e977ed0c75d6f7fbdb0378a03b4988091aba422d3ed79f194cfdf2bc.png)
+[Contexto 3](../../assets/originals/9f359792c33104e8cf4beeb4bf120107e22445ecf7020629af24c82818c726c7.png)
+[Contexto 4](../../assets/originals/dc2474d10475bab5711df44d10a3619713a26578ee2bd7833a093b8c602520fa.png)
+[Contexto 5](../../assets/originals/01d2a5ea78d149f831a86498f6122831c56662d1189ba3353f37c44d21719ba3.png)
+[Contexto 6](../../assets/originals/ac1fa41b0e113eec0b892bd4918d1790ce11c5084ea3ee3761e53d9e069d7f63.png)
+[Contexto 7](../../assets/originals/4151c9510cf0a2619580ea717a0e9bc3c3cb9dad08e50e9f68c525e765703b79.png)
+[Contexto 8](../../assets/originals/1bb51478db4655553a6c1ccfb94c4c31c7ad14678b385d3fb00e6692d2d33246.png)
+
