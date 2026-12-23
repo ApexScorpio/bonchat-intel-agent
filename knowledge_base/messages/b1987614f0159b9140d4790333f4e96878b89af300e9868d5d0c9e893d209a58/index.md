@@ -11662,3 +11662,102 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bda3cad7e7ff8e9c9255eda4f166bb81be248a36ea67a07d3a53a085e5018f52.png)
 [Contexto 8](../../assets/originals/65d4ea4ed28a09968302dffc75feb738401b9982eacea58802421e96fa5fb6df.png)
 
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/43f61349e67a961cbeb0a6d934e55fc463071c1178b54cac8439ae3db551f034.png)
+
+```text
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+
+Alves, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65d4ea4ed28a09968302dffc75feb738401b9982eacea58802421e96fa5fb6df.png)
+[Contexto 2](../../assets/originals/1167c5b8b47a6c1e9c042c81f2159c2c12d1cb24128818f29cf0ace2f5f591f8.png)
+[Contexto 3](../../assets/originals/d58a10dbd9c87e8ac0a9bac0a601e9534a83dfb35b9af62b9349e5d5670f24c5.png)
+[Contexto 4](../../assets/originals/bba52db10f2ba8f4253137dc5636d5be9856916853495609b264923154ce4ec6.png)
+[Contexto 5](../../assets/originals/8a93457b7fbe0d0b56c94d503b427043a95c5effb2cdaec4146a5000018d848f.png)
+[Contexto 6](../../assets/originals/bfc01e31e029eb53c1070fc0ea2cfd035a7a29d6dd41f96a0913ebc24509241a.png)
+[Contexto 7](../../assets/originals/57667c006bbe6930429fc8753151db98b1bc68912a2924a5cc487eb0e71c1c75.png)
+[Contexto 8](../../assets/originals/43f61349e67a961cbeb0a6d934e55fc463071c1178b54cac8439ae3db551f034.png)
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/c4d01888255b860717cc5d45440782fb617f36927474e247ba5f53ea3ca20fdc.png)
+
+```text
+Meire, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+
+Alves, [2026.12.22 13:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/43f61349e67a961cbeb0a6d934e55fc463071c1178b54cac8439ae3db551f034.png)
+[Contexto 2](../../assets/originals/883c109f60faf8f2729a2da56dbb69a2144185a81d73df69bfbe2151cb14a148.png)
+[Contexto 3](../../assets/originals/84912730d5e37ea7bb37898946318606f719d620ea8f717ad09407f4f00e19d3.png)
+[Contexto 4](../../assets/originals/f2eae80baea50a22d14e27f17ca711e97441929fa622738fbe8216e90b376430.png)
+[Contexto 5](../../assets/originals/48098a73fb6e506868d2b2ce26d1d9a7df9574398db007b6869d2a4a3710fe75.png)
+[Contexto 6](../../assets/originals/a1a18417d49d8e9397cc44961a9261a321318c80a2d3646100ac91b3dbaa6183.png)
+[Contexto 7](../../assets/originals/c0d5e0ba5be1ab4b7d2b5cb18eeaae3541bb809bc8813ab3311444039220c6cb.png)
+[Contexto 8](../../assets/originals/c4d01888255b860717cc5d45440782fb617f36927474e247ba5f53ea3ca20fdc.png)
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/38a03c8a98c7aaf377e0bba2f6c2ee61e412cc9772440cdeb9e61a0c64c53ccc.png)
+
+```text
+ira, [2026.12.22 13:23]
+[ Foto ]
+
+Junior, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+
+Meire, [2026.12.22 13:23]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4aefb8d052b123090649bb0031268151c78d4b40c09c60364cdec3cea8a3f01.png)
+[Contexto 2](../../assets/originals/0179f0253b27a74dfa08c547cc23040c5b978871263b39ddc32a83d57fc27a77.png)
+[Contexto 3](../../assets/originals/910c38a53c57ba06cdf776779c29215eb2f022dad00ed9897844696b9df9e8f5.png)
+[Contexto 4](../../assets/originals/fd6be8b573eeed25e9f592ff6c2978b263bf24ae93cf32c8e178e5344ee2e941.png)
+[Contexto 5](../../assets/originals/7cd74ad8b16b944d73a83d01f9bacab697a16da4d4576111d9ea82d5d5de6bf2.png)
+[Contexto 6](../../assets/originals/736847244ec6b2090569cce66e424bea52aca60631f942e01dbc87a09a4f6c84.png)
+[Contexto 7](../../assets/originals/8caaae3939fd965d1870cbf07e4b8e921de07dfb05104756f9e72696ae5dbae7.png)
+[Contexto 8](../../assets/originals/38a03c8a98c7aaf377e0bba2f6c2ee61e412cc9772440cdeb9e61a0c64c53ccc.png)
+
