@@ -1296,3 +1296,197 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4a1861565779d18498ac33f28026a283eac63713c8f117e0ffa55545577b16f9.png)
 [Contexto 8](../../assets/originals/c4e2c74144e62561978f488d7bcaf183a1acdd39be7076ee9f4ad87975503baf.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/37c91afe2d0e5e0e8d00351b6e73ec9f10cf91ee2d7b8fa9ee0cfa88a3dcab48.png)
+
+```text
+NadiyaR, [2026.12.22 20:59]
+[ Foto ]
+
+Márcia Sacuienga, [2026.12.22 21:00]
+[ Foto ]
+
+Marco, [2026.12.22 21:00]
+[ Vídeo ]
+
+diego, [2026.12.22 21:00]
+presente
+
+juh, [2026.12.22 21:00]
+[ Foto ]
+
+izael de paula, [2026.12.22 21:01]
+Boa noite
+
+vanessa, [2026.12.22 21:01]
+🤗🤗
+
+sara, [2026.12.22 21:01]
+boa noite
+
+figueira, [2026.12.22 21:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7b84f14b0114187c47819cf9a9178a0e33afdecdf7c85aa2abb045f2b28f7856.png)
+[Contexto 2](../../assets/originals/6285b27801b038a1ce28018a458a03f22c3c874c752869bccf49fcb9d39f3e16.png)
+[Contexto 3](../../assets/originals/18a8b6e87e9f4b83ce249a591cde289877538d4e1724eef538e614c102550371.png)
+[Contexto 4](../../assets/originals/46d6f815f833dd65adaedd501905198521e3c60d49cb295984094293ca04bc12.png)
+[Contexto 5](../../assets/originals/2942e1c03cf0b82b417a4291dceee8b24ef9b41e5db5af4b97ec2e4859c6a8a5.png)
+[Contexto 6](../../assets/originals/c180f4e8e6dd76fd726d9face7b81c50021eb9e708a8816dc72c8a5196638b50.png)
+[Contexto 7](../../assets/originals/e2e3ad00683931283036708b786808c32c5b7096300c3b912d843a54a41fcd67.png)
+[Contexto 8](../../assets/originals/2cebd1000b474be6f1dbb53ea11f3c3c9e93b0479deb986eb2ec105995ddc425.png)
+[Contexto 9](../../assets/originals/37c91afe2d0e5e0e8d00351b6e73ec9f10cf91ee2d7b8fa9ee0cfa88a3dcab48.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/496fd0165d26bc596f65e93c936e60b974e74efaf82ec3c09532a725427aa5fc.png)
+
+```text
+Helena, [2026.12.22 20:57]
+[ Foto ]
+
+Tortosa, [2026.12.22 20:57]
+hola💚🇪🇸
+
+Sally, [2026.12.22 20:58]
+[ Foto ]
+
+Mr.Cavalcante, [2026.12.22 20:58]
+Estaremos lá!👍💪
+
+Antonio, [2026.12.22 20:58]
+Oi
+
+Miguel, [2026.12.22 20:58]
+Boa noite
+
+Boni, [2026.12.22 20:58]
+Boa noite
+
+Hugo, [2026.12.22 20:58]
+Boa noite
+
+edivana, [2026.12.22 20:58]
+🚀🚀🚀
+
+diego, [2026.12.22 20:58]
+[ Foto ]
+
+Jorge Santos, [2026.12.22 20:59]
+Boa noite
+
+Jandira, [2026.12.22 20:59]
+Boa noite
+
+Amadeu, [2026.12.22 20:59]
+presente
+
+Anabela Maria, [2026.12.22 20:59]
+Boa noite
+
+Fernando, [2026.12.22 20:59]
+boa noite
+
+Arnoldo Tito, [2026.12.22 20:59]
+boa noite
+
+NadiyaR, [2026.12.22 20:59]
+[ Foto ]
+
+Márcia Sacuienga, [2026.12.22 21:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/37c91afe2d0e5e0e8d00351b6e73ec9f10cf91ee2d7b8fa9ee0cfa88a3dcab48.png)
+[Contexto 2](../../assets/originals/b50484448056911be1232ed87c1907f10eaae558963c6b59fcb81cd4a1369d77.png)
+[Contexto 3](../../assets/originals/a4388bfa3a83c25866b56baed15668fdd1a5ec876c7b1eed64196e1b093e8818.png)
+[Contexto 4](../../assets/originals/433a5986d5feb84e42e5456addadd36e0de31c30ba440d67962f684eb43f2bd4.png)
+[Contexto 5](../../assets/originals/ffdf6f9e4653d350e72d9d9365d957392edeea910f606f8acf1b487e99c55e9e.png)
+[Contexto 6](../../assets/originals/7aad284f2675551727d5cd4ef60d6ddcfc4ce272160000b8a5baf3757673565f.png)
+[Contexto 7](../../assets/originals/febb1a878f1737703afb094b6f62fab5be6e9a68d22ff2fc29824a236031e780.png)
+[Contexto 8](../../assets/originals/496fd0165d26bc596f65e93c936e60b974e74efaf82ec3c09532a725427aa5fc.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/0dc7da5f24642de9b463c12dd9fdb0056beebce46d2dc67465b7b820c5acfa50.png)
+
+```text
+Monteiro, [2026.12.22 20:52]
+Olá a todos! Sou a Vera.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Santos, [2026.12.22 20:53]
+Boa noite
+
+Pedro Tiago, [2026.12.22 20:53]
+[ Foto ]
+
+Castro, [2026.12.22 20:54]
+boa noite
+
+Veloso, [2026.12.22 20:55]
+Boa noite
+
+iris, [2026.12.22 20:55]
+Boa noite
+
+Castro, [2026.12.22 20:56]
+como vão os progressos
+
+Marcia Souza, [2026.12.22 20:56]
+Boa noite
+
+pedro, [2026.12.22 20:56]
+Boas
+
+diego, [2026.12.22 20:57]
+boa noite
+
+Gilberto, [2026.12.22 20:57]
+Presente
+
+GutixD, [2026.12.22 20:57]
+😎
+
+Dani, [2026.12.22 20:57]
+boa noite.
+
+maria quintinhas, [2026.12.22 20:57]
+boa noite amigos vamos ter reunião  no 068 a gora mesmo
+
+Victor De Avila, [2026.12.22 20:57]
+[ Foto ]
+
+Helena, [2026.12.22 20:57]
+[ Foto ]
+
+Tortosa, [2026.12.22 20:57]
+hola💚🇪🇸
+
+Sally, [2026.12.22 20:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c18c7bf44f9008f6527bd357e78678d6c9528d72087677031a64b3e9ee1c29a4.png)
+[Contexto 2](../../assets/originals/236ad83ce18f051292543790960c54e5897593b3efac8b9b0372279d61799348.png)
+[Contexto 3](../../assets/originals/68905d42a92215eb30d8d40ce04da07d2c263751e8d69810bb0b1e9429ec432d.png)
+[Contexto 4](../../assets/originals/bd7d64bbf9a8cf24ce1751b66fde2b1f48f240b52b6f20fd8834242e37f29971.png)
+[Contexto 5](../../assets/originals/a097fa8e792bb0bbb6b4a9d84bb7cbb347ae4443356e680651ed35ae069cb65b.png)
+[Contexto 6](../../assets/originals/a8871dd0812e215fea5250d45d78b091409ec2d881110f61ce066d52664e3fd3.png)
+[Contexto 7](../../assets/originals/9f615232899f9a21ef3a7a5697d6f972039ca1beb3d32e2634f107c98a16dd2f.png)
+[Contexto 8](../../assets/originals/0dc7da5f24642de9b463c12dd9fdb0056beebce46d2dc67465b7b820c5acfa50.png)
+
