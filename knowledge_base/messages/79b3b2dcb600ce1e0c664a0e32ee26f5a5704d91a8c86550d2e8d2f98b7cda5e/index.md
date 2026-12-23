@@ -4616,3 +4616,171 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0a506ae0c7282740ce736993c5af39bbb25b130830718f2f252bf40e44b20697.png)
 [Contexto 8](../../assets/originals/114d0f4f1aff61ebc2bb7c3885dc9816208b4eca61fa41115d0a05e363192819.png)
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/c013f57d3ec59318d9016d89092b1e2a781938b3dd64a2ec1028c3c4efeecbcd.png)
+
+```text
+Theodore, [2026.12.22 21:06]
+[ Foto ]
+
+Theodore, [2026.12.22 21:06]
+[ Foto ]
+
+Theodore, [2026.12.22 21:06]
+[ Foto ]
+
+Theodore, [2026.12.22 21:07]
+[ Foto ]
+
+Theodore, [2026.12.22 21:07]
+[ Foto ]
+
+Theodore, [2026.12.22 21:07]
+Primeiro, quero fazer uma pergunta a todos:
+
+Theodore, [2026.12.22 21:07]
+Neste Natal, a quem é que tencionam preparar presentes?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a27508dbf6a8dacd9041c7a1be09e5936a9bfff3beb19e6187237ecc64c0b26d.png)
+[Contexto 2](../../assets/originals/df54ceff105340f1f80186d7263609c0d6672ab206df3f216ee067f54e9b8635.png)
+[Contexto 3](../../assets/originals/9a9bfc5d450d3ab8be61586d81441211589b9315aea0cbbf026b0d248befb51c.png)
+[Contexto 4](../../assets/originals/71088d6efa80ecff62b7a3a79634b0cbe1170eb7983a786105200cd10f0eee57.png)
+[Contexto 5](../../assets/originals/f09131cc0307b772daa78c7155ae40e3e022ef48cd73a2a484c6b68e6f344a34.png)
+[Contexto 6](../../assets/originals/d0d471cf59085d87dd87bde7f642ddaa619cb1df5221ff8fabea0a025df3e1a2.png)
+[Contexto 7](../../assets/originals/9c6e9637efd93307ae57d043e3437c77c3da0775658c88ae2003b5c2ac5fdd85.png)
+[Contexto 8](../../assets/originals/c013f57d3ec59318d9016d89092b1e2a781938b3dd64a2ec1028c3c4efeecbcd.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/81c15cc68ec90d0d918c210849c81d9c69f9e15ea8f186f6cdcd9b08654f479a.png)
+
+```text
+Theodore, [2026.12.22 21:04]
+O Natal está quase a chegar; é uma festa cheia de calor, bênçãos e partilha.
+
+Theodore, [2026.12.22 21:04]
+Normalmente preparamos presentes para a família e os amigos; então este ano, espero que todos possam também aproveitar a atividade de Natal da TIMI para transmitir estas bênçãos a mais pessoas à vossa volta.
+
+Theodore, [2026.12.22 21:05]
+As várias lojas de experiência da empresa já têm os presentes de Natal prontos. Durante este período, basta entrar na loja para receber um presente de Natal. Por isso, todos podem ir mais às lojas de experiência; não só podem aprender informações sobre a empresa, como também receber um presente de Natal.
+
+Theodore, [2026.12.22 21:05]
+[ Foto ]
+
+Theodore, [2026.12.22 21:06]
+[ Foto ]
+
+Theodore, [2026.12.22 21:06]
+[ Foto ]
+
+Theodore, [2026.12.22 21:06]
+[ Foto ]
+
+Theodore, [2026.12.22 21:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c947174a097f99e8e7007dfc3ce09bc06000f8d12495bdd58569190d8e7f7e8c.png)
+[Contexto 2](../../assets/originals/22693d30d56c0ab2ac09035aad11861a45f75f7e02d4095a50aa3c3cc9f94dcf.png)
+[Contexto 3](../../assets/originals/f9c4e5ef2211578d38032fcb36ee46db41225c6730e6893e19957daa607fb370.png)
+[Contexto 4](../../assets/originals/19b60b1940508edce37514b7078d279189695b92c44e5734fb0a6c5c032b846a.png)
+[Contexto 5](../../assets/originals/f723b7f39d91b3181cac0160134623f931056c75dee237287ea33675a7a86222.png)
+[Contexto 6](../../assets/originals/537634df6949aec065dcef8c76ea911631344a593c49ed43f3ae9586853a4039.png)
+[Contexto 7](../../assets/originals/a2f3d8676c417f1a19623ef18b1a0e1f9a04b66c506235f709c96711bed2f4aa.png)
+[Contexto 8](../../assets/originals/81c15cc68ec90d0d918c210849c81d9c69f9e15ea8f186f6cdcd9b08654f479a.png)
+
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/c0e762ac72359adb2903d1c79e877f9f1c01dec169f3095a48a9ae06aa0200be.png)
+
+```text
+Aline, [2026.12.22 21:02]
+[ Foto ]
+
+Alexandre Souza - Brasil, [2026.12.22 21:02]
+presente
+
+Patricia, [2026.12.22 21:02]
+Presente
+
+Joao Ursu, [2026.12.22 21:02]
+boa not
+
+Elisângela Gonçalves, [2026.12.22 21:02]
+boa noite
+
+Samuel, [2026.12.22 21:02]
+presente
+
+Suely Domingues, [2026.12.22 21:02]
+presente
+
+Miguel, [2026.12.22 21:02]
+presente
+
+michele, [2026.12.22 21:02]
+boa noite
+
+simone, [2026.12.22 21:02]
+Boa noite
+
+Maria, [2026.12.22 21:02]
+presente
+
+Cleitin, [2026.12.22 21:02]
+presente
+
+Cátia, [2026.12.22 21:02]
+boa noite
+
+Michele, [2026.12.22 21:02]
+presente
+
+Hugo, [2026.12.22 21:02]
+presente
+
+Natércia, [2026.12.22 21:02]
+Boa noite
+
+Ivanete, [2026.12.22 21:02]
+presente
+
+paulo h, [2026.12.22 21:02]
+Buenaaaa cabron
+
+Theodore, [2026.12.22 21:02]
+[ Foto ]
+
+Theodore, [2026.12.22 21:02]
+Boa noite a todos os parceiros da TIMI!
+
+Theodore, [2026.12.22 21:03]
+Ultimamente aumentaram muitos membros novos, e todos ainda não sabem os assuntos específicos e o horário de interação do grupo 68. Todos precisam de partilhar esta imagem com os membros da vossa equipa e também partilhá-la no vosso grupo de WhatsApp.
+
+Theodore, [2026.12.22 21:04]
+O Natal está quase a chegar; é uma festa cheia de calor, bênçãos e partilha.
+
+Theodore, [2026.12.22 21:04]
+Normalmente preparamos presentes para a família e os amigos; então este ano, espero que todos possam também aproveitar a atividade de Natal da TIMI para transmitir estas bênçãos a mais pessoas à vossa volta.
+
+Theodore, [2026.12.22 21:05]
+As várias lojas de experiência da empresa já têm os presentes de Natal prontos. Durante este período, basta entrar na loja para receber um presente de Natal. Por isso, todos podem ir mais às lojas de experiência; não só podem aprender informações sobre a empresa, como também receber um presente de Natal.
+
+Theodore, [2026.12.22 21:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81c15cc68ec90d0d918c210849c81d9c69f9e15ea8f186f6cdcd9b08654f479a.png)
+[Contexto 2](../../assets/originals/d05021e89eb0dfdbe727a65120fb1e731c554676c93ffdf108eda78a3be5fe38.png)
+[Contexto 3](../../assets/originals/d52ada153b4f92f3a2aa6c08cd56bf37b1e30c710bc42ba7aab41d7779324da9.png)
+[Contexto 4](../../assets/originals/f02db9d332f40bc67d44379e294bb769cf09a4eeb3ab63a868a50b5dab257356.png)
+[Contexto 5](../../assets/originals/09a330608fba92b88ada4a0f9fb52326552e127db459128fd6666fc97e7e7530.png)
+[Contexto 6](../../assets/originals/66dbb7a9d3b7dd87eb9779517b02f5bf9837d5c923da180bcb3d1692ca569f55.png)
+[Contexto 7](../../assets/originals/4c5d4534a80a3e7fe2da0a6b3baa0ee58808abeec000cbe24b348ff581039bc2.png)
+[Contexto 8](../../assets/originals/c0e762ac72359adb2903d1c79e877f9f1c01dec169f3095a48a9ae06aa0200be.png)
+
