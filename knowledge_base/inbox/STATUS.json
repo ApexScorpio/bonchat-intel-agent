@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T01:52:23.198681",
+  "at": "2026-12-23T01:53:47.236322",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-22",
@@ -61,8 +61,8 @@
       "reason": "leitura nativa por lotes",
       "read_complete": false,
       "scan_key": "bb3d125b5108e8e5685d81db6382c7cd1888fa6e5e84066f2d5bd757a8e3603f",
-      "frames": 1,
-      "native_blocks": 1,
+      "frames": 16,
+      "native_blocks": 3,
       "native_error_count": 0,
       "native_text_complete": false
     },
@@ -123,14 +123,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 1,
-    "native_copy_seconds": 4.398,
+    "native_copy_calls": 3,
+    "native_copy_seconds": 12.153,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 46.406,
-    "native_batch_elapsed_seconds": 12.831,
-    "native_batch_views": 1,
-    "native_batch_messages": 3
+    "elapsed_seconds": 130.438,
+    "native_batch_elapsed_seconds": 85.435,
+    "native_batch_views": 17,
+    "native_batch_messages": 20
   },
   "purpose": null,
   "scope_id": null,
@@ -2758,7 +2758,7 @@
     {
       "scan_key": "bb3d125b5108e8e5685d81db6382c7cd1888fa6e5e84066f2d5bd757a8e3603f",
       "channel": "Parceiro sénior.",
-      "frames": 1,
+      "frames": 16,
       "captured_at": "2026-12-23T01:52:01.544026"
     }
   ]
