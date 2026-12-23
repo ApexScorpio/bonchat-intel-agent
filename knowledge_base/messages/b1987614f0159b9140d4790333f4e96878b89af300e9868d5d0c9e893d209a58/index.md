@@ -10663,3 +10663,178 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/51b8ecd56b3e7d12257019abef073006072ee38bc3c9f9addf1917bece058cf5.png)
 [Contexto 8](../../assets/originals/824897badd7925b91f1b1fcdd016997390a949d60fc68dee47bb2bf54779491c.png)
 
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/08a81fae12d6c6b36009b6484270bdb3932dce00ea8a31d90fbb07fec4222c2c.png)
+
+```text
+Victor De Avila, [2026.12.22 14:36]
+[ Foto ]
+
+Joaosousa, [2026.12.22 14:36]
+Presente
+
+Leo, [2026.12.22 14:39]
+Bom dia!
+
+Miguel, [2026.12.22 14:40]
+Gostaria de saber onde podemos receber estes presentes
+
+Fernando Sá, [2026.12.22 14:43]
+boa tarde
+
+António, [2026.12.22 14:44]
+boa tarde
+
+TIMI, [2026.12.22 14:45]
+[ Foto ]
+
+TIMI, [2026.12.22 14:45]
+Hoje à noite, às 19h30, teremos uma transmissão em direto especial, com uma entrevista exclusiva a João Cruz — o proprietário da primeira loja 4S da TIMI!
+
+Esta é uma oportunidade de conhecer de perto a experiência de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+📌 Horário da transmissão em direto: 22 de dezembro de 2026 (terça-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Jesuine, [2026.12.22 14:46]
+Penso que é preciso ir ao centro de formação ou à loja de experiência 4S para receber
+
+taism, [2026.12.22 14:48]
+Pessoal, bom dia!!!! Alguém poderia me mandar o post sobre os presentes dos agentes?
+
+ingred, [2026.12.22 14:48]
+[ Foto ]
+
+Carlinda, [2026.12.22 14:49]
+Penso que podes explicar com mais detalhe para nós conseguirmos ajudarte melhor
+
+Douglas, [2026.12.22 14:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/824897badd7925b91f1b1fcdd016997390a949d60fc68dee47bb2bf54779491c.png)
+[Contexto 2](../../assets/originals/1bf6cb703a5b16242a7229645e844b47936eab2de6e53b66d33637c53d4210bd.png)
+[Contexto 3](../../assets/originals/91d992fd5f0d54c1cab56a880b35742ad4ca7c4eb8385b69863a49875c6093e4.png)
+[Contexto 4](../../assets/originals/0890fb72d418cf6e30fd5fb86129ebb99a3e9fbc77136686e31427179babeeb8.png)
+[Contexto 5](../../assets/originals/afd45c338ab1ec8491eacd4042df91efa126a574d7c86941545b32fd420dc1d4.png)
+[Contexto 6](../../assets/originals/5d500abc091b8ed6e1419194ab8673663fca750cb3c850f6125056dbddd4e422.png)
+[Contexto 7](../../assets/originals/884aa7410ff09a714bf883860c8e0568041588a9f160a4152745421a29ca7be6.png)
+[Contexto 8](../../assets/originals/08a81fae12d6c6b36009b6484270bdb3932dce00ea8a31d90fbb07fec4222c2c.png)
+
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/b8fcdf9720444734ab53d20c260f57ec643916f334d9b74091e41c279a55d9ec.png)
+
+```text
+geraldo, [2026.12.22 14:30]
+olá bom dia esperamos  boas novidades a manhã dia 23 timi dá esperança 
+Geraldo beserra de souza Guarulhos são Paulo
+
+Afonso, [2026.12.22 14:31]
+[ Foto ]
+
+TIMI, [2026.12.22 14:32]
+[ Foto ]
+
+TIMI, [2026.12.22 14:32]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Douglas, [2026.12.22 14:35]
+Excelente este ano o TIMI preparou novamente presentes de Natal para todos 👏🏻👏🏻
+
+silva, [2026.12.22 14:35]
+Boa tarde
+
+Victor De Avila, [2026.12.22 14:36]
+[ Foto ]
+
+Joaosousa, [2026.12.22 14:36]
+Presente
+
+Leo, [2026.12.22 14:39]
+Bom dia!
+
+Miguel, [2026.12.22 14:40]
+Gostaria de saber onde podemos receber estes presentes
+
+Fernando Sá, [2026.12.22 14:43]
+boa tarde
+
+António, [2026.12.22 14:44]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/08a81fae12d6c6b36009b6484270bdb3932dce00ea8a31d90fbb07fec4222c2c.png)
+[Contexto 2](../../assets/originals/f12b8e88c078d398ce8a22b62580e1ff917835559d5b84ea090e7fefea556e31.png)
+[Contexto 3](../../assets/originals/b4cb50b758cb0e64e4f800b94503b02914e4d99e6b7c3656fecfabe74f0ec619.png)
+[Contexto 4](../../assets/originals/5a9cb145c8b49b757fd227d462d5f8b6cb21edbc53815f2e36141990a4d0a30a.png)
+[Contexto 5](../../assets/originals/51b7eccacf4250f16dbb1684f53cd69dbd358d1d56a33bd0982df82492d28f83.png)
+[Contexto 6](../../assets/originals/a3893c3a74abf32bff100453856f0d8a8bf81f99e8776fe26ce69c713a26e4cc.png)
+[Contexto 7](../../assets/originals/2044418b80714c74c78b925cc464feeec7e7ef55a109d4976ce23c2809fde741.png)
+[Contexto 8](../../assets/originals/b8fcdf9720444734ab53d20c260f57ec643916f334d9b74091e41c279a55d9ec.png)
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/260d4efe49f530782a857822f1dccb586e528e5a460ca608d1b636bcd40fad65.png)
+
+```text
+Diana, [2026.12.22 14:24]
+[ Foto ]
+
+Diana, [2026.12.22 14:24]
+Registei as contas TIMI MALL dos novos membros da equipa e já as carreguei. Às 20h00 começa a compra.
+
+batista, [2026.12.22 14:25]
+[ Foto ]
+
+Costa, [2026.12.22 14:26]
+Bom dia,
+Hoje consegui recrutar com sucesso o meu terceiro elemento! 
+Com a campanha em vigor consegui angariar 56 USDT + 28 USDT, dando um total de 84 USDT! 
+Obrigado TIMI, obrigado ao meu Team Leader Rui Rodrigues e muito obrigado James por todas estas oportunidades!
+
+Costa, [2026.12.22 14:26]
+[ Foto ]
+
+TIMI, [2026.12.22 14:26]
+[ Vídeo ]
+
+TIMI, [2026.12.22 14:26]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+Blanche, [2026.12.22 14:27]
+👏👏👏👏👏
+
+geraldo, [2026.12.22 14:30]
+olá bom dia esperamos  boas novidades a manhã dia 23 timi dá esperança 
+Geraldo beserra de souza Guarulhos são Paulo
+
+Afonso, [2026.12.22 14:31]
+[ Foto ]
+
+TIMI, [2026.12.22 14:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8fcdf9720444734ab53d20c260f57ec643916f334d9b74091e41c279a55d9ec.png)
+[Contexto 2](../../assets/originals/db6d6da5adc2c6533a28b980b0031706cfb9560ade38cfacbb52dd4633c63bd2.png)
+[Contexto 3](../../assets/originals/d39dcef188e8ed803bc60a49fc77dfa4ad744125862d5ae96d459f209b265160.png)
+[Contexto 4](../../assets/originals/aeb2b0274adb1c42b3d61b2f2ef4ce0fae598442dc64edd2257a2ae4e9b988fd.png)
+[Contexto 5](../../assets/originals/924fdae8d3823e15715ba5c5839432e01504585bfbdd80d7862a89a57be7ebfe.png)
+[Contexto 6](../../assets/originals/2ee2364fac323adbd0f5ca2b198bda2d5cb709b56b7c0a57249e2df6a1b581bc.png)
+[Contexto 7](../../assets/originals/775a65b8a85d2a0f1e5da219c5c6eb4912090251be242cbfce1630e2c9ee61ba.png)
+[Contexto 8](../../assets/originals/260d4efe49f530782a857822f1dccb586e528e5a460ca608d1b636bcd40fad65.png)
+
