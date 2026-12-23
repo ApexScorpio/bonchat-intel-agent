@@ -10306,3 +10306,224 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0485985d84f6bc8f62f45f72c946376f69c6240268f5b4c21547ea142029517b.png)
 [Contexto 8](../../assets/originals/cbce14f9c51dcc8bfb2ecbe02d8d3d1f9c9ef91da55d4230cc6e3bd64c16dbf8.png)
 
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/8d3674b04285189d083c30a9f93afb5f1d1d4fca2f8ea0aa909b659fffe9f9b1.png)
+
+```text
+Douglas, [2026.12.22 15:18]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+TIMI--NO.08, [2026.12.22 15:22]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.22 15:22]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+
+Jesuine, [2026.12.22 15:25]
+👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cbce14f9c51dcc8bfb2ecbe02d8d3d1f9c9ef91da55d4230cc6e3bd64c16dbf8.png)
+[Contexto 2](../../assets/originals/0dddb755cb5278d039e6fe4d205bc367901cfbc89b57fe4a540ccc3714b37f56.png)
+[Contexto 3](../../assets/originals/bc2246778d4763a46758ea534f26aca952ed409b71dbde30f821ab278f0f9880.png)
+[Contexto 4](../../assets/originals/8d83b97bcbce117618106e5d39013d36ba83462f22e64b9e2c49929ebef56a25.png)
+[Contexto 5](../../assets/originals/1d6a0d286891a33fd69085f2bbe1e6c0fa0a86d9605656c56fe27324815db1d0.png)
+[Contexto 6](../../assets/originals/d0353b87901188674f706ac5d0c5ed668c8d079d89bfdecfd5da3858cfc97ae3.png)
+[Contexto 7](../../assets/originals/b225cd40d42685473b5bdc5803154e1c21392618cb68044abe713209d69768ad.png)
+[Contexto 8](../../assets/originals/8d3674b04285189d083c30a9f93afb5f1d1d4fca2f8ea0aa909b659fffe9f9b1.png)
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/3d017809f6a869bb2214af4de3275f5b12a986fc524e3bbe412ba634e7b919d9.png)
+
+```text
+borges, [2026.12.22 15:12]
+[ Foto ]
+
+borges, [2026.12.22 15:12]
+[ Vídeo ]
+
+borges, [2026.12.22 15:12]
+[ Vídeo ]
+
+Mauro Silva, [2026.12.22 15:14]
+@borges Um jantar muito bom 👏🏻👏🏻
+
+Douglas, [2026.12.22 15:18]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d3674b04285189d083c30a9f93afb5f1d1d4fca2f8ea0aa909b659fffe9f9b1.png)
+[Contexto 2](../../assets/originals/4b948b477e7472e4c391b804f731d26386a11c286b26a6649cb28570a0f8368f.png)
+[Contexto 3](../../assets/originals/92566cb7b1aea48fc39829d899648bacb18f18320476523faf9f14017c6ee716.png)
+[Contexto 4](../../assets/originals/b3f2c90d77d961481dcc03d6c8bc6b4788f9858f726a1c26a1a4e382fc323ba3.png)
+[Contexto 5](../../assets/originals/774df69a39e6704775f9711835fdd82a3e956f3237139e5ed22bb710797e7fa5.png)
+[Contexto 6](../../assets/originals/fd7311cdc82a0a88938f76ad3b0e8c502381ed9b6e775bc27ad05de1e480c7db.png)
+[Contexto 7](../../assets/originals/fba7dfa105fd25bba9f2896d7337c4ca243af926e4af462df87a2bd1532b0138.png)
+[Contexto 8](../../assets/originals/3d017809f6a869bb2214af4de3275f5b12a986fc524e3bbe412ba634e7b919d9.png)
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/bb78277724fdadd603e4651d3fa817889b2ddaebb6a02990bd17fccb10de0b92.png)
+
+```text
+Fénix Infinity, [2026.12.22 15:01]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 15:01]
+Gente linda a campanha termina já amanhã.
+Vamos dar Gás ao recrutamento.
+Não percam esta oportunidade.
+Força 💪🏻
+Façam uma lista dos contactos no vosso telemóvel que precisam de ganhar dinheiro e que possam investir na cota e assim começam a traçar um caminho rumo ao topo.
+Nem o céu é o limite.
+
+Carlos, [2026.12.22 15:05]
+[ Foto ]
+
+Carlos, [2026.12.22 15:05]
+[ Foto ]
+
+Carlos, [2026.12.22 15:06]
+Depois de o meu amigo conseguir comprar o dispositivo T4, ele pode usufruir de 5 dias de rendimentos do dispositivo T5, e eu também recebo uma recompensa extra de 50% sobre a comissão. 😊👍
+
+Carlos, [2026.12.22 15:07]
+[ Foto ]
+
+Carlos, [2026.12.22 15:08]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Miguel, [2026.12.22 15:11]
+Parabéns por teres adicionado um novo membro à tua equipa 👏🏻👏🏻
+
+borges, [2026.12.22 15:12]
+[ Foto ]
+
+borges, [2026.12.22 15:12]
+[ Vídeo ]
+
+borges, [2026.12.22 15:12]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/23073a3140262a09edfde3384f64eccc78beb59cb7dae099a347ad2c8416780a.png)
+[Contexto 2](../../assets/originals/094b056afe1625a0c979d0cdb6ff352487f5e32d0b14d898aa4dff2a91718aa2.png)
+[Contexto 3](../../assets/originals/4993e50a4b4aec5f7f05076bd33c82d73b403c8e1d7350a66398fde79183343c.png)
+[Contexto 4](../../assets/originals/53495dd8d26afb30f3dddf0416ff38ad301671861af45523e9a2b17f53d69cff.png)
+[Contexto 5](../../assets/originals/e936c82dd61092606202289a016016af2ef3473b49f41a740dc3c1ee436890d3.png)
+[Contexto 6](../../assets/originals/0783781c3754d3dca571dcca3b7578e7cf8fdef9ca35ed47885f9db6c9120500.png)
+[Contexto 7](../../assets/originals/d2c284e6ffcc4d1492e98a912819de55070a6d0aabb0bbcfd21882edc6072ef4.png)
+[Contexto 8](../../assets/originals/bb78277724fdadd603e4651d3fa817889b2ddaebb6a02990bd17fccb10de0b92.png)
+
