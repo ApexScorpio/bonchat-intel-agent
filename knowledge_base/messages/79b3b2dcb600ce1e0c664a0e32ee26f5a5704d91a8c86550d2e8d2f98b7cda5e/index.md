@@ -7473,3 +7473,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c7adc8599563dc1bbd4160ae7ae0b18477a746a0385ad2a6ddd1d2713162504b.png)
 [Contexto 8](../../assets/originals/9eb261ed9be2c4732b119b4f07c9d0082299d93f129e3ac6e1657a948e4142eb.png)
 
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/d519b1e5c202b792ac4f18a19cf8739f42855e6fc22d4d1ca7f702836b9fc80e.png)
+
+```text
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+
+TIMI, [2026.12.22 17:21]
+[ Vídeo ]
+
+TIMI, [2026.12.22 17:21]
+🎉 O Natal está a chegar. Cada parceiro pode fazer antecipadamente uma lista dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+🌟 Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI.
+
+Rui Santos, [2026.12.22 17:26]
+[ Foto ]
+
+Bob, [2026.12.22 17:40]
+Hoje à noite, às 19h30, teremos uma transmissão em direto especial, com uma entrevista exclusiva a João Cruz — o proprietário da primeira loja 4S da TIMI!
+
+Esta é uma oportunidade de conhecer de perto a experiência de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+📌 Horário da transmissão em direto: 22 de dezembro de 2026 (terça-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Bob, [2026.12.22 17:40]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Bob, [2026.12.22 17:41]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9eb261ed9be2c4732b119b4f07c9d0082299d93f129e3ac6e1657a948e4142eb.png)
+[Contexto 2](../../assets/originals/3b71b7cf0f3890edd4db33c4cf819004a85902bf008ea4db3578f041de428bd8.png)
+[Contexto 3](../../assets/originals/498d1220df1fbe11fcce6551f99576b78302ae48a4e94b68d7ae18e6db831d37.png)
+[Contexto 4](../../assets/originals/693b55812a1b6826a7de891a8e7289e79e9943cde988f20232c1eb6d3547b553.png)
+[Contexto 5](../../assets/originals/78deed467d7c18e1190c32f743a699dedf13abb18025ed50f2fe8514f4fd610d.png)
+[Contexto 6](../../assets/originals/b5fe9e2e6e05353b7af6b39ddd52135aee02b2f1c895ec873fa3d69e925e423f.png)
+[Contexto 7](../../assets/originals/463977c9bdb74bb6839606f69bbca41ddb28ab03cff06a92baccafefa6dd6a11.png)
+[Contexto 8](../../assets/originals/d519b1e5c202b792ac4f18a19cf8739f42855e6fc22d4d1ca7f702836b9fc80e.png)
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/154b93b89f05fdb630d4f320c1321c0fc2e617bd9d45d2a8579a22a83e03b5d1.png)
+
+```text
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+
+TIMI, [2026.12.22 17:21]
+[ Vídeo ]
+
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+
+TIMI, [2026.12.22 17:21]
+[ Vídeo ]
+
+TIMI, [2026.12.22 17:21]
+🎉 O Natal está a chegar. Cada parceiro pode fazer antecipadamente uma lista dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+🌟 Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4a9484588a24aabcc8d44f620c071c57183037d071db5c8e766d4ab26df0cb3.png)
+[Contexto 2](../../assets/originals/a213373f8b31b80d669f12383f62dd5ba57ac45f8bdc7314718c269ce0144bf3.png)
+[Contexto 3](../../assets/originals/df6b44809fa41bfb338312abf99d524d73d1f3b1d2aaebd86de3ad0af25be4e5.png)
+[Contexto 4](../../assets/originals/eb13a1cd7cdce99a69bb3a97634cb9414b390261824e8de628ac9e34ca088c65.png)
+[Contexto 5](../../assets/originals/f629443665b9988414c35792ae1fa19e14da47247ecc93ef3100cea18eabe979.png)
+[Contexto 6](../../assets/originals/035d45fac3fb25d2d8cda74eb0de506023512190cc2ef6387b7d2fc80fd6f3bc.png)
+[Contexto 7](../../assets/originals/62e82c5d70152d1d580ed1106456fbcc64f72097bfdc7e0f8d7c9a4ce81afb02.png)
+[Contexto 8](../../assets/originals/154b93b89f05fdb630d4f320c1321c0fc2e617bd9d45d2a8579a22a83e03b5d1.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/5465058e72ba4a9cd8cfb6775c89968e994b694efadfb836f120dfc91f78edef.png)
+
+```text
+TIMI, [2026.12.22 17:02]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Clara, [2026.12.22 17:10]
+[ Foto ]
+
+Clara, [2026.12.22 17:10]
+Obrigado à pessoa que me convidou por me ter ajudado a carregar a minha conta TIMI MALL. Não quero perder a compra de hoje às 20h00. 😊
+
+Flavia, [2026.12.22 17:17]
+[ Foto ]
+
+Flavia, [2026.12.22 17:17]
+Sou a Flavia e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c0ae1139117036e4499d5bc76c13afb9663038a78f67decf4e4dff56c70f2375.png)
+[Contexto 2](../../assets/originals/ec73ab659cbbbe78c1ee6342b79e20a61fce420172c63b413a524f992c30ca9a.png)
+[Contexto 3](../../assets/originals/603eb97c7645cd525a85767ffebf898f7fedd872c2872320ae0777cf1d2c8e98.png)
+[Contexto 4](../../assets/originals/81a714985bee98e2b99ef0b45c0264c147e301a2981bae672ba70c468830582a.png)
+[Contexto 5](../../assets/originals/f800e9d450d3c4a2841ffedc3e10acc93fb6510bcb0b05035b1788d637548612.png)
+[Contexto 6](../../assets/originals/16f1fc5eb8ed2e873a724c729bffe795c6ba4711c235526ab8f45d7d7da9b2f9.png)
+[Contexto 7](../../assets/originals/eb27eb2b173e3aea9a94f0857ad4b7aef2bdadff40569aa868fc6db16a62df7c.png)
+[Contexto 8](../../assets/originals/5465058e72ba4a9cd8cfb6775c89968e994b694efadfb836f120dfc91f78edef.png)
+
