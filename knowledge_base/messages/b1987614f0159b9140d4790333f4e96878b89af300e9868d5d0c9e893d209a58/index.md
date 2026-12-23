@@ -9693,3 +9693,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6719f220ca557a01f58c3b1591483123f70ff302b3819c950204486bed5d13b3.png)
 [Contexto 8](../../assets/originals/7e3681a8f312dccb0896f77c0adb3dbf1ac1c55f8ee113f61cd0b784465a3ba6.png)
 
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/456cdb89f88af6c9e347440a89467f2e5b7abe39831822b38c706ea1b9127ea8.png)
+
+```text
+TIMI, [2026.12.22 16:01]
+O Natal está cada vez mais próximo. Acredito que todos já começaram a preparar-se para esta época cheia de calor e alegria.
+
+TIMI, [2026.12.22 16:01]
+[ Foto ]
+
+TIMI, [2026.12.22 16:01]
+[ Foto ]
+
+TIMI, [2026.12.22 16:01]
+[ Foto ]
+
+TIMI, [2026.12.22 16:02]
+[ Foto ]
+
+TIMI, [2026.12.22 16:02]
+Todos ainda se lembram do Natal de 2025? No ano passado, receberam dos amigos próximos doces de Natal, chocolates ou um presente de Natal cuidadosamente preparado?
+
+Santos, [2026.12.22 16:02]
+sempre
+
+Edgar, [2026.12.22 16:02]
+sim
+
+Oliver, [2026.12.22 16:02]
+sim me recordo
+
+Ana pimpão, [2026.12.22 16:02]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/789851a5f12ac358901f344da7c351484d209543c0f931056e3ec39f0e30f286.png)
+[Contexto 2](../../assets/originals/881a1193d6b6f3c12c81beb01b0832fc37145da966421aa66bbfb903dc5ce8a5.png)
+[Contexto 3](../../assets/originals/ad6ad96b35c8c95487a1bbc34e85b7af31c38944a4deab5bfc3f3cb8975f76dc.png)
+[Contexto 4](../../assets/originals/a1b7cf13afafb8a0ce1abdcd6e611cfa53c7d00ce15b281b265ced6f4526a487.png)
+[Contexto 5](../../assets/originals/64f6c0555473639e1efc128d3fb1796492677907a5edee1e1491afb683de7acf.png)
+[Contexto 6](../../assets/originals/fb69cc2eff5a33b78a84a266d525aa7036c9c46b9ad33fd5dd855d15309c3110.png)
+[Contexto 7](../../assets/originals/66147445a7784be77771f7b8945bfeb68e376fbaa1a545e3c47701d74268a003.png)
+[Contexto 8](../../assets/originals/456cdb89f88af6c9e347440a89467f2e5b7abe39831822b38c706ea1b9127ea8.png)
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/d84dfca94b9618225c2daff679985085a2923533532a7c0da25cb94911ae13e2.png)
+
+```text
+Iolanda V., [2026.12.22 16:00]
+[ Foto ]
+
+Dias, [2026.12.22 16:01]
+boa tarde ainda?????????????
+
+Nini, [2026.12.22 16:01]
+ola
+
+Tortosa, [2026.12.22 16:01]
+boa tarde
+
+TIMI, [2026.12.22 16:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️
+
+Junior, [2026.12.22 16:01]
+[ Foto ]
+
+Guilherme, [2026.12.22 16:01]
+👍🏼
+
+TIMI, [2026.12.22 16:01]
+O Natal está cada vez mais próximo. Acredito que todos já começaram a preparar-se para esta época cheia de calor e alegria.
+
+TIMI, [2026.12.22 16:01]
+[ Foto ]
+
+TIMI, [2026.12.22 16:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/456cdb89f88af6c9e347440a89467f2e5b7abe39831822b38c706ea1b9127ea8.png)
+[Contexto 2](../../assets/originals/6c2161e557c5b7af51f4e75db2748afb25ed3547bd2ca54cd7bbc06d47ee042c.png)
+[Contexto 3](../../assets/originals/5a17886b5c4ab5e259123ebc111e97a5044e2008f17e0c9b755b9012601ec95a.png)
+[Contexto 4](../../assets/originals/f04ea6c94cbfe002fc5ec279240d4df461d489c0c96bcefae2654a7200e8dd78.png)
+[Contexto 5](../../assets/originals/e7f758fec3af4a55326ae9e5fa88c8b683f1e7cfe3519022029538f7491e35c3.png)
+[Contexto 6](../../assets/originals/447029878502b296c8d6306997a92eb0004a52bb885019611d1c6c3d93a51841.png)
+[Contexto 7](../../assets/originals/c92de4ddf92b5e9db085ac772336b818120bf45151848a5d073c48201d434bd1.png)
+[Contexto 8](../../assets/originals/d84dfca94b9618225c2daff679985085a2923533532a7c0da25cb94911ae13e2.png)
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/0f001396a976fdec9be3a94144de3f5a3b70d3cb3fd9cef1efd29eae108422c6.png)
+
+```text
+Fernando, [2026.12.22 15:58]
+A loja de Carnaxide deseja a todos um maravilhoso e Santo Natal a todas as famílias TIMI! 
+E com enorme orgulho e em demonstração de gratidão para com os agentes constituídos neste grupo onde temos o Gestor Theodore como principal alicerce do grupo, que oferecemos uma carinhosa prenda e os seus Certificados personalizados com seus nomes e nível de agentes.
+Feliz Natal! By Fernando Team.
+
+Marquinhos95, [2026.12.22 15:58]
+Vamos a isso
+
+RICKI PIRI, [2026.12.22 15:59]
+SIGA!!!
+
+Vieira, [2026.12.22 16:00]
+boa tarde
+
+Simoes1974, [2026.12.22 16:00]
+Boa tarde a todos
+
+NadiyaR, [2026.12.22 16:00]
+[ Foto ]
+
+NadiyaR, [2026.12.22 16:00]
+[ Foto ]
+
+Junior, [2026.12.22 16:00]
+boa tarde
+
+TIMI, [2026.12.22 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Iolanda V., [2026.12.22 16:00]
+[ Foto ]
+
+Dias, [2026.12.22 16:01]
+boa tarde ainda?????????????
+
+Nini, [2026.12.22 16:01]
+ola
+
+Tortosa, [2026.12.22 16:01]
+boa tarde
+
+TIMI, [2026.12.22 16:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bff96a76246cd01af7333859c1acefcfb109a6e3d16fc8953f2fb4467a7f5f84.png)
+[Contexto 2](../../assets/originals/c700369cdf37557315831a34746ef3401d8f62fc4d609b6113aadd215b7b8cb6.png)
+[Contexto 3](../../assets/originals/a3a9d2cafd7cbf9fa2840ac56e4bddfffe2a7b6552fed48772082c21e9c87bb5.png)
+[Contexto 4](../../assets/originals/cf198385f85752329b5497333c65a7b894ef0d2b4dedd2d4dc984a76811d38ef.png)
+[Contexto 5](../../assets/originals/36bfcddf62082db1dd0852810399068798f648b4a5f1c856290f5c5bf48d490a.png)
+[Contexto 6](../../assets/originals/4cabdd497f3b1d43eed05aada76ba9fb54df8a8abc40d3dbc064d918c942d193.png)
+[Contexto 7](../../assets/originals/947b140ad19929b37a5038d764abee51c2bb316d004ade3d2c98a0d0d8ec790a.png)
+[Contexto 8](../../assets/originals/0f001396a976fdec9be3a94144de3f5a3b70d3cb3fd9cef1efd29eae108422c6.png)
+
