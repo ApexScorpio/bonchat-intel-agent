@@ -12073,3 +12073,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/893e1c99595138ecd6c8d937fa95fc563f896ce8c4b60801b5c0045a5fdcea5c.png)
 [Contexto 8](../../assets/originals/6480025f6b9cc8572346a0afb65b3e88c6f13727d4407f511aceb3af655165d0.png)
 
+## Bloco 208
+
+[Imagem de contexto](../../assets/originals/9a754e430557270b285c9b6080aa7431cbf1dc852c0f01a2dca489384133401a.png)
+
+```text
+mariocosta, [2026.12.22 13:20]
+[ Foto ]
+
+Jessica, [2026.12.22 13:20]
+938474
+
+Meire, [2026.12.22 13:20]
+eu também nao tive alias com nova atualização ficou bonita a tela do aplicativo
+
+Alves, [2026.12.22 13:20]
+Já esgotou
+
+Eduardo, [2026.12.22 13:21]
+[ Foto ]
+
+ira, [2026.12.22 13:21]
+[ Foto ]
+
+Alves, [2026.12.22 13:21]
+O meu também está assim
+
+FerMatos, [2026.12.22 13:21]
+[ Foto ]
+
+Alves, [2026.12.22 13:21]
+Nem consegui desbloquear o equipamento hoje
+
+Iolanda V., [2026.12.22 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e775cd38da342b356ab060b07ed059794afcfc02ea98ae59152b6f115cbd00b3.png)
+[Contexto 2](../../assets/originals/34ccd07c32fdb242be96a09d265a4e97078a51418e7359047874ca98bb33f82c.png)
+[Contexto 3](../../assets/originals/6aeae77bacbfce16d8dbbf1c9ffa3ff2ae5ca3ac32423fe451583c1005ddb21e.png)
+[Contexto 4](../../assets/originals/e478207ae5e8e4209a52d4c6d90a74d33f9b1c7e49e3213a3247754d381d6f19.png)
+[Contexto 5](../../assets/originals/fd654f72d5a371be98eae14a3838e05c04672ae4973622c5d95cc5d6825de6df.png)
+[Contexto 6](../../assets/originals/012ab5a52d5349b3c1db9071ed851fcc20efc87b41965ef2c188bbde1eb2c078.png)
+[Contexto 7](../../assets/originals/7e29732ab98e145a2b2429c88765e9896e3251932f769f95e8e0398e812a8295.png)
+[Contexto 8](../../assets/originals/9a754e430557270b285c9b6080aa7431cbf1dc852c0f01a2dca489384133401a.png)
+
+## Bloco 209
+
+[Imagem de contexto](../../assets/originals/eaeeb6a68d92e274e79a2823f71e1721c480316a58e9435b83a1cb26febdd01f.png)
+
+```text
+Alves, [2026.12.22 13:20]
+[ Foto ]
+
+edu, [2026.12.22 13:20]
+[ Foto ]
+
+Rosi Soares, [2026.12.22 13:20]
+0.33 obrigado
+
+Maicon, [2026.12.22 13:20]
+já saiu o codigo
+
+mariocosta, [2026.12.22 13:20]
+[ Foto ]
+
+Jessica, [2026.12.22 13:20]
+938474
+
+Meire, [2026.12.22 13:20]
+eu também nao tive alias com nova atualização ficou bonita a tela do aplicativo
+
+Alves, [2026.12.22 13:20]
+Já esgotou
+
+Eduardo, [2026.12.22 13:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f81b7644a0320c1b48dc7d9bb058eac5d2221c48669f6ebd1cbb8f547143475.png)
+[Contexto 2](../../assets/originals/599353f373dce8075acf5e15a72ee07de52e6c0660015b84784b3289f16a43c6.png)
+[Contexto 3](../../assets/originals/c1ed64d2f699e8ab3c13e8637c12a7e0283707aa6062e36cc185d0ccd2dcf744.png)
+[Contexto 4](../../assets/originals/de8b8f17c094b5a31c460316170d9e12f60015d6ff86d470dac24495c9b7f57e.png)
+[Contexto 5](../../assets/originals/f19ffc957e486a500738d5cca9b0449d1d9858a479e30bd5db06f9f15f148c10.png)
+[Contexto 6](../../assets/originals/7798df7cca43e763bcbb555d0f9e8c35e54ae92f62ecc02c6c418a5594cce6d8.png)
+[Contexto 7](../../assets/originals/484f92e9ad3fb0bf83ec973f0072a0cb6355f4ba2e605ff5d34e527c5a277c6c.png)
+[Contexto 8](../../assets/originals/eaeeb6a68d92e274e79a2823f71e1721c480316a58e9435b83a1cb26febdd01f.png)
+
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/a6106ca9d4b1f68647f76d10cdfe918c43f7c19df8f80c4433f3147ae6891b72.png)
+
+```text
+Neves, [2026.12.22 13:20]
+[ Foto ]
+
+Neves, [2026.12.22 13:20]
+[ Foto ]
+
+Neves, [2026.12.22 13:20]
+[ Foto ]
+
+Neves, [2026.12.22 13:20]
+[ Foto ]
+
+Alves, [2026.12.22 13:20]
+[ Foto ]
+
+edu, [2026.12.22 13:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd9e943b186631bc670d5991ad042df76fc31143c60fc4a9c8beef35d6656aed.png)
+[Contexto 2](../../assets/originals/7dad698dd9ec108b528b73743d28dcb6e13e091cbdab485b0001b45c316f20eb.png)
+[Contexto 3](../../assets/originals/9fb4b9054957cc619b10b4f8988859b2c4170d59d3ecdbd45d209947e69cbf65.png)
+[Contexto 4](../../assets/originals/59c0a53e7249f70fad58a3b16659804f66b136376c4ffe4411c92557ed36082f.png)
+[Contexto 5](../../assets/originals/555d78ed6b8ad30c737e10c4930602c0c801f45adc7a89959bbe411e6d900555.png)
+[Contexto 6](../../assets/originals/023cb6c5146863510b7978f8cfb43ca2f7aeef287ddd4f756ded4bb4e0f0e6b3.png)
+[Contexto 7](../../assets/originals/038857cd38bbac5ae94d1174b1a13b4ae36a070f924fe2372d834a20d24ab9bf.png)
+[Contexto 8](../../assets/originals/a6106ca9d4b1f68647f76d10cdfe918c43f7c19df8f80c4433f3147ae6891b72.png)
+
