@@ -183,3 +183,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/566c8fdc6a60735cbdb5bbf4951cfcb4b972f48589befc5f0c38822323945942.png)
 [Contexto 8](../../assets/originals/8a6c9464fd0b82e3600a47da1bc3d05ad665c33aa50b45ce9791e7f13dcbb9d4.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/0cab704258c4fa4b4056c658962fc913560061f29c13d9c46813461582f72f05.png)
+
+```text
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Tania Martins, [2026.12.22 18:53]
+que top 👏🏼👏🏼👏🏼
+
+Theodore, [2026.12.22 18:53]
+Todos podem também expandir ativamente os canais de oferta, indo aos bairros e ruas circundantes, e contactar também os estabelecimentos locais para oferecer presentes de Natal a residentes, comerciantes e clientes.
+
+Não limitem os presentes apenas aos familiares e amigos próximos; é preciso aproveitar bem cada presente, para que mais pessoas conheçam e compreendam a TIMI.
+
+Quanto mais amplamente os presentes forem distribuídos, mais oportunidades de visibilidade da marca haverá, e também se podem trazer mais potenciais parceiros à equipa, impulsionando o desenvolvimento rápido da equipa!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/576c211054050193c1e327bc1d6b04539387e8c0e9ab144851d80188f0d902ae.png)
+[Contexto 2](../../assets/originals/9fa3e3a4c846129a4440757df52f4b52a123195c3a373de4f27bb3c99988b36f.png)
+[Contexto 3](../../assets/originals/5e5a59028a4ab1501e70a795d487d427e78974355f4d88793426a9cc26898d61.png)
+[Contexto 4](../../assets/originals/e282ea5aef6ca06cacbee6b2b1ac1fbbc128a9c53f8c0189ff0e0b831f3b604f.png)
+[Contexto 5](../../assets/originals/efe9a92c597e3a815f76d4393db95dc724eacce9fff2a5fff6039c3964364b8c.png)
+[Contexto 6](../../assets/originals/6c8cb5f33d27a8cf46805f0dad714d0e8d1f0720b2535609ffbdfeb1bc0e3231.png)
+[Contexto 7](../../assets/originals/a5a20ddd03a8e11ea5feadd81e5add5e482d07b58a8978865b3e32bddc2bb795.png)
+[Contexto 8](../../assets/originals/0cab704258c4fa4b4056c658962fc913560061f29c13d9c46813461582f72f05.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/a49bddd4e08c0fe2d5c531ba1f4596e2cef482f16e57bff0f2b9ea9c5374595c.png)
+
+```text
+Lilia, [2026.12.22 17:58]
+[ Foto ]
+
+Lilia, [2026.12.22 17:58]
+[ Foto ]
+
+Lilia, [2026.12.22 17:58]
+[ Foto ]
+
+Theodore, [2026.12.22 18:45]
+Além disso, também podemos imprimir o nosso próprio link de convite para registo na TIMI nos cartões de Natal. Assim, enquanto as pessoas oferecem presentes e transmitem votos natalícios, também podem dar a conhecer a TIMI a mais pessoas; os amigos interessados podem ainda, através do link, conhecer melhor e aderir à equipa.
+
+Um presente transmite uma bênção, e um cartão também pode trazer novas oportunidades de cooperação. Façamos com que a atividade de Natal não só transmita calor, mas também se torne uma nova oportunidade para todos desenvolverem a equipa e o mercado!
+
+Aline, [2026.12.22 18:47]
+[ Vídeo ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0cab704258c4fa4b4056c658962fc913560061f29c13d9c46813461582f72f05.png)
+[Contexto 2](../../assets/originals/5430ad6551baf8e25696f4dc30b99e782203f82e2f47e5674e077b729454707d.png)
+[Contexto 3](../../assets/originals/2251993afbb48b995d34cc0027464c4776afca3907644a36cf87e990eac835b6.png)
+[Contexto 4](../../assets/originals/e480f9a16706af6af6be2cb881d15b290b363ede58101164d7fc90a47249ac08.png)
+[Contexto 5](../../assets/originals/c4f9535a1d71960569fda245aac11c8442a75876ee7d6646204eb37ec961be9a.png)
+[Contexto 6](../../assets/originals/f8b0500e736a7a24f957a0d5068c0f47b0aa10fcc5a2f6461e905832957fb857.png)
+[Contexto 7](../../assets/originals/51651adae6c0ce9f74fa6b0bfb113170407bd5a4f89d0c9059143713f27ee059.png)
+[Contexto 8](../../assets/originals/0d480a7d4b83f59fbd739354e02e52e9c87722c4d5266a254a2d34944e95656f.png)
+[Contexto 9](../../assets/originals/a49bddd4e08c0fe2d5c531ba1f4596e2cef482f16e57bff0f2b9ea9c5374595c.png)
+
