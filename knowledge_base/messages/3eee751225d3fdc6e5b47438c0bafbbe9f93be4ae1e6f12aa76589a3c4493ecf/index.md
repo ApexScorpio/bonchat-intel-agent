@@ -456,3 +456,191 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/af41a39deaa249ce3952cac976d493cbab4552558d87b66e7342f1b5c700dbdc.png)
 [Contexto 8](../../assets/originals/d2965da4a97740f0aa0015c9b2318c3e275ea3e3beb8246ae4c7c2569d06623e.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/332f03aed8af93550c49b4510bb421ca0d9e40f0c83021d18e00248580fc0928.png)
+
+```text
+Fernanda, [2026.12.22 21:36]
+obgada  pela reunião
+
+Lenia, [2026.12.22 21:36]
+[ Foto ]
+
+Armando, [2026.12.22 21:36]
+Será necessário fazer uma marcação?
+
+Andrea Bispo, [2026.12.22 21:36]
+👏👏👏🙏
+
+maria quintinhas, [2026.12.22 21:36]
+noa noite
+
+Aliona, [2026.12.22 21:36]
+[ Foto ]
+
+Tatiane, [2026.12.22 21:36]
+hoje é meu primeiro dia, fiquei um pouco perdida mas amanhã vou conseguir aproveitar melhor a reunião.😄
+
+Aliona, [2026.12.22 21:36]
+[ Foto ]
+
+Carlos Brandão, [2026.12.22 21:36]
+Parabéns Sandra 💪💪
+
+Ncono, [2026.12.22 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d2965da4a97740f0aa0015c9b2318c3e275ea3e3beb8246ae4c7c2569d06623e.png)
+[Contexto 2](../../assets/originals/708a70571bfcc1e3185059369b7d8c272627424553c07ff3b17e0b6c787abf18.png)
+[Contexto 3](../../assets/originals/8815a7cf1e28db5aef9c0c58396ee414d58cb57868683b08b45b2e10385e89b8.png)
+[Contexto 4](../../assets/originals/9aec5e921dec56ff4eadb92d2e56f8641f0c7c490ce32d79103798e789c23029.png)
+[Contexto 5](../../assets/originals/ca6d1a19d0299f87f2701bbb51d7fae15fe459185214b853020478c828c12521.png)
+[Contexto 6](../../assets/originals/1d7168e48d80d730d8103980dbc40325d03dea0dbc88f0f69ace7253bc67b8fd.png)
+[Contexto 7](../../assets/originals/ab44d0bc27172a2abd3c981cbe653fcf732bac8216916dc1e80478ea3f16156f.png)
+[Contexto 8](../../assets/originals/332f03aed8af93550c49b4510bb421ca0d9e40f0c83021d18e00248580fc0928.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/66d19a827989409a379dcb31b17bbeb3f9e3495e491b6948880755adfc5beadd.png)
+
+```text
+ana martins, [2026.12.22 21:34]
+Tem de abrir a aplicação, depois clica no espaço onde diz código de resgate e insere o número dado pelo Theodore. Tem de ser rápido, pois o prêmio esgota num abrir e fechar de olhos.
+
+Ana Dantas, [2026.12.22 21:34]
+obrigada
+
+Andrea Bispo, [2026.12.22 21:35]
+0.52 obrigado Theodore. 🙏
+
+maria quintinhas, [2026.12.22 21:35]
+ja a cabou certo
+
+MORETTO, [2026.12.22 21:35]
+[ Foto ]
+
+costa, [2026.12.22 21:35]
+[ Foto ]
+
+Carlos Fernandes, [2026.12.22 21:35]
+muito bom
+
+Armando, [2026.12.22 21:35]
+Mas será necessário fazer marcação?
+
+Inácio, [2026.12.22 21:35]
+[ Foto ]
+
+Miguel, [2026.12.22 21:35]
+Boa noite obrigado
+
+Relíquia Tioló, [2026.12.22 21:35]
+obrigada pela Reunião
+
+Lopes, [2026.12.22 21:35]
+Obrigada boa noite
+
+Odália, [2026.12.22 21:35]
+068
+
+ana martins, [2026.12.22 21:35]
+Tem de abrir a aplicação, depois clica no espaço onde diz código de resgate e insere o número dado pelo Theodore. Tem de ser rápido, pois o prêmio esgota num abrir e fechar de olhos.
+
+Fernando, [2026.12.22 21:35]
+Será o vencedor.
+
+Inácio, [2026.12.22 21:35]
+Olá a todos, sou o Inácio. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+costa, [2026.12.22 21:36]
+Top
+
+Fernanda, [2026.12.22 21:36]
+obgada  pela reunião
+
+Lenia, [2026.12.22 21:36]
+[ Foto ]
+
+Armando, [2026.12.22 21:36]
+Será necessário fazer uma marcação?
+
+Andrea Bispo, [2026.12.22 21:36]
+👏👏👏🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/332f03aed8af93550c49b4510bb421ca0d9e40f0c83021d18e00248580fc0928.png)
+[Contexto 2](../../assets/originals/26d629f56da6879f9dac96078f801f3575e17cbe362ff8c24b666e3da7c7f8bc.png)
+[Contexto 3](../../assets/originals/1ef28fa6ca8a8b2af87acdd668bfa78692cd82cce4875b9eff903bf0ff134efe.png)
+[Contexto 4](../../assets/originals/4b99d234b9dcceff02e8dec8177d822ca2b9d935a73872a6d60c8e9272af6bc7.png)
+[Contexto 5](../../assets/originals/4e1f79abc736aa2110b8ec630bef4eeabe924f0592572cc1113557bb107393d9.png)
+[Contexto 6](../../assets/originals/eac196736d8e4433aa781510ef2b20df300b774d8e305bf205e1d0e52bac7814.png)
+[Contexto 7](../../assets/originals/fcb4882c3018f10d587f54bf24528d3f5ef2fac94b6bbdf3f577fc6242c5ae6e.png)
+[Contexto 8](../../assets/originals/66d19a827989409a379dcb31b17bbeb3f9e3495e491b6948880755adfc5beadd.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/44ff2a54ea48bc856661eab6c8aaff06c48805b4b3215dcb66c03d3dbcb6ffa6.png)
+
+```text
+Carlos Brandão, [2026.12.22 21:34]
+[ Foto ]
+
+Carlos Brandão, [2026.12.22 21:34]
+[ Foto ]
+
+Dja Araujo, [2026.12.22 21:34]
+boa noite obrigado
+
+Carlos Brandão, [2026.12.22 21:34]
+[ Foto ]
+
+Neuza Alexandra, [2026.12.22 21:34]
+obrigada theodore
+
+Carlos Brandão, [2026.12.22 21:34]
+[ Foto ]
+
+Natércia, [2026.12.22 21:34]
+Obrigada
+
+ana martins, [2026.12.22 21:34]
+Tem de abrir a aplicação, depois clica no espaço onde diz código de resgate e insere o número dado pelo Theodore. Tem de ser rápido, pois o prêmio esgota num abrir e fechar de olhos.
+
+Ana Dantas, [2026.12.22 21:34]
+obrigada
+
+Andrea Bispo, [2026.12.22 21:35]
+0.52 obrigado Theodore. 🙏
+
+maria quintinhas, [2026.12.22 21:35]
+ja a cabou certo
+
+MORETTO, [2026.12.22 21:35]
+[ Foto ]
+
+costa, [2026.12.22 21:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66d19a827989409a379dcb31b17bbeb3f9e3495e491b6948880755adfc5beadd.png)
+[Contexto 2](../../assets/originals/c63ea74831667b6da0fbc2664408979ad6c9fbf56937264adc4b002a26d86370.png)
+[Contexto 3](../../assets/originals/ee3eb94d91d85d9afc1c9d726c9ca5410495a5ee92af9fcbf81299a7116f262c.png)
+[Contexto 4](../../assets/originals/90d4ab136408b34f8ed6fa2900f5622e278a95f1fd21c123b29af11c8f7ca5ff.png)
+[Contexto 5](../../assets/originals/80e641e0c0ca69234295d7aea15ab2ddc3eb75ffc863444be6e6e76f2d3da3d0.png)
+[Contexto 6](../../assets/originals/a6341c911e706d1e7e987e1d5d17164c311b32bf4932db15eb4f83a5edf1283b.png)
+[Contexto 7](../../assets/originals/f117d0a47926fc35724ade559b59dbdd1c032d8ddaa4c4ca8846dc506fd1ac97.png)
+[Contexto 8](../../assets/originals/44ff2a54ea48bc856661eab6c8aaff06c48805b4b3215dcb66c03d3dbcb6ffa6.png)
+
