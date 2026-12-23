@@ -7097,3 +7097,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b25e7cab70eaeefaa3508a8459d43d67a9e05741093049868df8d81c7abd4ed9.png)
 [Contexto 8](../../assets/originals/58198d2bc2e1ed8cd9a6aba7f449940b4650432ca243f6e01b9126bb5b9660ec.png)
 
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/86b2bcbc422df3649f225411396940a646f909b32ce8237d9549defdd07b6925.png)
+
+```text
+Salomé, [2026.12.22 18:28]
+[ Foto ]
+
+Salomé, [2026.12.22 18:28]
+[ Foto ]
+
+Salomé, [2026.12.22 18:28]
+[ Foto ]
+
+Salomé, [2026.12.22 18:29]
+Presentes de Natal da TIMI. 
+Com Carinho 🍀❤️
+
+TIMI, [2026.12.22 18:32]
+[ Vídeo ]
+
+TIMI, [2026.12.22 18:32]
+🎉🎉🎉O excelente agente Bruno, num só período da manhã, preparou chocolates de Natal e materiais de divulgação da TIMI para os membros da equipa, com os custos correspondentes suportados pelo gestor Teodoro.
+
+Um presente simples não só pode reforçar a amizade entre os membros da equipa, como também permitir que mais amigos conheçam e compreendam a TIMI.
+
+Esperamos que todos se inspirem ativamente na experiência do Bruno e comuniquem antecipadamente com o seu gestor, para que este Natal tenha mais calor, mais surpresas e também mais uma nova possibilidade! 🎁
+
+Bianca, [2026.12.22 18:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/58198d2bc2e1ed8cd9a6aba7f449940b4650432ca243f6e01b9126bb5b9660ec.png)
+[Contexto 2](../../assets/originals/ee64359e65681cd7db61dd08924023d07644e48fdf094ca7af88690c4ca1500d.png)
+[Contexto 3](../../assets/originals/5039350cdc19d1b56543dd3cb7a0317a7e479d2cefe0b97a392e9eedf3360741.png)
+[Contexto 4](../../assets/originals/2ff3a9fb74f917ce909aa7b169efd97671ec189c4c327eaebce8ab18cda1e2d9.png)
+[Contexto 5](../../assets/originals/45634dad2e8138c68760aa2ba726f4a760911bad73cc5d3a465db21e2a00fa42.png)
+[Contexto 6](../../assets/originals/5b06341fb76f98ffe93a6d2e799128d91ab1e039f11ed16c0c849d02cd534c3d.png)
+[Contexto 7](../../assets/originals/2e6d3ebddba2ccfb828c09fcbe6353e4c738d9411398403efad40aae43a0dfa4.png)
+[Contexto 8](../../assets/originals/86b2bcbc422df3649f225411396940a646f909b32ce8237d9549defdd07b6925.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/5f687fb21ffaddb034a2f9b66f820dc3d307be80efa28dc50ebde464e347ea33.png)
+
+```text
+Salomé, [2026.12.22 18:28]
+[ Foto ]
+
+Salomé, [2026.12.22 18:28]
+[ Foto ]
+
+Salomé, [2026.12.22 18:28]
+[ Foto ]
+
+Salomé, [2026.12.22 18:28]
+[ Foto ]
+
+Salomé, [2026.12.22 18:28]
+[ Foto ]
+
+Salomé, [2026.12.22 18:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/86b2bcbc422df3649f225411396940a646f909b32ce8237d9549defdd07b6925.png)
+[Contexto 2](../../assets/originals/acd0e79990721b4f25594b74d0c1686b682f169b602d1fec00dbf4c4504152c1.png)
+[Contexto 3](../../assets/originals/a863940f67224f6e02c6fc50f0161aeec615a4bc9b1e1be579420e7dbdb7abe6.png)
+[Contexto 4](../../assets/originals/5a60d3188c8b4fcba97e3ccdb2082ed85cfaba8ed608e2e8525e16bff66da034.png)
+[Contexto 5](../../assets/originals/9b177e838d396b0447bd0fd7cfdbe1dfb92c207271b7d516ac7938c9ad7e1e4b.png)
+[Contexto 6](../../assets/originals/6efccddae6aeb04ecb74a0af7f1fb56bee8c255cc061e4ce0b7864fab0fe485f.png)
+[Contexto 7](../../assets/originals/e7716e65d8cd281b916a8789fa0656cec25a5d5375d23df8164eedc8a35ec045.png)
+[Contexto 8](../../assets/originals/5f687fb21ffaddb034a2f9b66f820dc3d307be80efa28dc50ebde464e347ea33.png)
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/27aafe8f14c8feec45dcf6e07181bd3593f045a3e9b4e04b32da75b6b0c3bd5a.png)
+
+```text
+Tania Martins, [2026.12.22 18:23]
+[ Foto ]
+
+Tania Martins, [2026.12.22 18:23]
+[ Foto ]
+
+Salomé, [2026.12.22 18:28]
+[ Foto ]
+
+Salomé, [2026.12.22 18:28]
+[ Foto ]
+
+Salomé, [2026.12.22 18:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f687fb21ffaddb034a2f9b66f820dc3d307be80efa28dc50ebde464e347ea33.png)
+[Contexto 2](../../assets/originals/85be95456587c4c2387428c95676092ad8abb5c7a76db53e690a25782c158b4f.png)
+[Contexto 3](../../assets/originals/aa00efbc1768454e21533b4dbf689e6e19f19ba99e4f0ee531a420a25074789b.png)
+[Contexto 4](../../assets/originals/ea6ecfd3e564e8f46f7c806740bdc0aa3d27cd0071ebfc37c3125c04ceb63220.png)
+[Contexto 5](../../assets/originals/28d52620a6533d6c2c9708a5bf987d5237d2432553930266a2440606a62ecd81.png)
+[Contexto 6](../../assets/originals/454c39497007aaa47be0c44b78a799ebae34d0e41a07948c19faa4ac2fdd6233.png)
+[Contexto 7](../../assets/originals/51e8f4ae11af282386bfd1f4affe97bcd31ae43774f439eeddd17d840407576a.png)
+[Contexto 8](../../assets/originals/27aafe8f14c8feec45dcf6e07181bd3593f045a3e9b4e04b32da75b6b0c3bd5a.png)
+
