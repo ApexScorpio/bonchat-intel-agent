@@ -18970,3 +18970,206 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8403aeb9263db98f6f381235695907d22240e9f38410c2034474081450919b56.png)
 [Contexto 8](../../assets/originals/779a4e9e6b439250575dac98bc6bcbeeecb46bece270fb456991021b5a9cbbd6.png)
 
+## Bloco 326
+
+[Imagem de contexto](../../assets/originals/ef5d3feaf0ad2633330d5d6804d84c5358b12df21691ca5cd786b1a28945f6ba.png)
+
+```text
+TIMI--NO.08, [2026.12.22 11:03]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.22 11:03]
+Espero que todos aproveitem esta oportunidade e ajam ativamente para conquistar melhores resultados para si e para a equipa
+
+TIMI--NO.08, [2026.12.22 11:04]
+Entretanto as bicicletas partilhadas do TIMI chegaram com sucesso ao Brasil o que marca um passo importante na construção do mercado brasileiro
+
+TIMI--NO.08, [2026.12.22 11:04]
+No futuro a empresa continuará a impulsionar o desenvolvimento dos mercados português e brasileiro construindo gradualmente lojas de cooperação e centros de experiência offline e planeando realizar lançamentos de produtos
+
+TIMI--NO.08, [2026.12.22 11:04]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.22 11:05]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.22 11:05]
+O desenvolvimento do mercado depende do esforço de cada parceiro espero que todos não se foquem apenas nas recompensas imediatas mas olhem para o longo prazo melhorando continuamente as capacidades de negócio de serviço e de gestão de equipa
+
+TIMI--NO.08, [2026.12.22 11:06]
+A empresa oferece a plataforma o apoio de produto e as políticas de cooperação e os parceiros também devem cumprir as responsabilidades correspondentes respeitar as regras participar ativamente na construção da equipa e ajudar os membros da equipa a crescer em conjunto
+
+TIMI--NO.08, [2026.12.22 11:06]
+Direitos e obrigações têm o mesmo peso confiança e responsabilidade caminham lado a lado só assim a cooperação pode ser mais estável e duradoura
+
+TIMI--NO.08, [2026.12.22 11:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.22 11:08]
+Entretanto o TIMI valoriza a proteção dos direitos dos parceiros se tiveres dúvidas sobre continuar a cooperação podes solicitar a saída de acordo com a política da empresa sem precisar de explicar motivos pessoais
+
+TIMI--NO.08, [2026.12.22 11:08]
+A política de proteção de ativos divulgada pela empresa inclui o tratamento de reembolso em 10 minutos e a garantia de perdas de fundos sendo as condições e o processo específicos de aplicação conforme a política oficial
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/779a4e9e6b439250575dac98bc6bcbeeecb46bece270fb456991021b5a9cbbd6.png)
+[Contexto 2](../../assets/originals/733a0676fa14aa470fe02da1ed59555bba3429a4ca89b5b9837e146d529b6996.png)
+[Contexto 3](../../assets/originals/1669f3fb9efa15dbc45d53e28254c9a7e7895d7cef7c7b84005a367aeb236c4c.png)
+[Contexto 4](../../assets/originals/f183ddcf8010ff30ef2718727c7e1b34d18edd38c5e2e8a2712ea4cfadb16b59.png)
+[Contexto 5](../../assets/originals/3c687f1d37457d21f3036901a77aaaed3d3767a4895284aa52439584dd0b3ffc.png)
+[Contexto 6](../../assets/originals/434202b9b762d9157d966d36f8d6c0a8639780dccea735bb8f3033148292e438.png)
+[Contexto 7](../../assets/originals/01c026c0a886b5bbc02a98ef319cf2c953f32b5acf9b2de5a6b74d9b0a371cd7.png)
+[Contexto 8](../../assets/originals/ef5d3feaf0ad2633330d5d6804d84c5358b12df21691ca5cd786b1a28945f6ba.png)
+
+## Bloco 327
+
+[Imagem de contexto](../../assets/originals/24a4748831342a15f53dffce679661f1da23e48eaea06811f2e0aa5947ae2edd.png)
+
+```text
+Costa, [2026.12.22 10:53]
+[ Foto ]
+
+Odália, [2026.12.22 10:53]
+Olá bom dia a todas tenha um lindo dia abençoado
+
+LP, [2026.12.22 10:54]
+Bom dia
+
+Teresa, [2026.12.22 10:56]
+Parabéns Susana!
+Que seja o primeiro de muitos.
+
+Silva, [2026.12.22 10:57]
+bom dia
+
+TIMI--NO.08, [2026.12.22 10:57]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 10:57]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+TIMI Mall — Administrador, [2026.12.22 10:58]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 10:58]
+📌📌📌Atenção, parceiros:📌📌📌
+
+🔔Hoje é o último dia do pacote de boas-vindas da loja TIMI. Ao meio-dia, às 12h00, abre o período de compra durante 1 hora, com 200 vagas. À noite, às 20h00, abre o período de compra durante 1 hora, com 200 vagas. Quando as vagas forem preenchidas, a atividade termina.
+
+💰Esperamos que todos se lembrem uns aos outros. Os líderes de equipa que já concluíram a compra devem ajudar ativamente os membros da equipa, para que todos usufruam juntos dos benefícios.
+
+TIMI--NO.08, [2026.12.22 11:00]
+Bom dia a todos os parceiros TIMI
+
+TIMI--NO.08, [2026.12.22 11:00]
+Com a aproximação do Natal a equipa também está a crescer cada vez mais parceiros juntam-se ao TIMI e o esforço de todos está a impulsionar o mercado passo a passo
+
+TIMI--NO.08, [2026.12.22 11:00]
+Cada progresso não seria possível sem a participação ativa e o empenho de todos obrigado pelo apoio e pela persistência de sempre
+
+TIMI--NO.08, [2026.12.22 11:02]
+Para dar a todos mais oportunidades de expandir o mercado e conquistar recompensas antes do Natal a atividade de bónus de recrutamento extra do TIMI será prolongada por mais três dias
+
+TIMI--NO.08, [2026.12.22 11:03]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.22 11:03]
+Espero que todos aproveitem esta oportunidade e ajam ativamente para conquistar melhores resultados para si e para a equipa
+
+TIMI--NO.08, [2026.12.22 11:04]
+Entretanto as bicicletas partilhadas do TIMI chegaram com sucesso ao Brasil o que marca um passo importante na construção do mercado brasileiro
+
+TIMI--NO.08, [2026.12.22 11:04]
+No futuro a empresa continuará a impulsionar o desenvolvimento dos mercados português e brasileiro construindo gradualmente lojas de cooperação e centros de experiência offline e planeando realizar lançamentos de produtos
+
+TIMI--NO.08, [2026.12.22 11:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ef5d3feaf0ad2633330d5d6804d84c5358b12df21691ca5cd786b1a28945f6ba.png)
+[Contexto 2](../../assets/originals/75d0237027fa41d855ff4f9e4650ba4fce638c04e8c2f5b81f796e1a6bda7902.png)
+[Contexto 3](../../assets/originals/200e6bb73e6113287adb1ec7da3216e1473f98e4bd4c4484d44650f68c4acb87.png)
+[Contexto 4](../../assets/originals/2c27281efe2567a7805c9c9e10646a4a5e6c4d2b3d30c1e0741d876d85ef61cc.png)
+[Contexto 5](../../assets/originals/68f930f83f2467e600211a2e6c5801e79ec0cc0c30aaa8a6072197a34a60ee54.png)
+[Contexto 6](../../assets/originals/1438d32f7a34f9b3c2435a49eebee3043cce5fd6b4a1ad6e5ece1732174637de.png)
+[Contexto 7](../../assets/originals/9a537b3929ff6472726cecc78f158cf27b10ce37c733dc9427de15fc095549ae.png)
+[Contexto 8](../../assets/originals/24a4748831342a15f53dffce679661f1da23e48eaea06811f2e0aa5947ae2edd.png)
+
+## Bloco 328
+
+[Imagem de contexto](../../assets/originals/ff33d77abed1e41f5e4ee09dcebbc56b1d265b2e2d147651e747d7c038eddf2b.png)
+
+```text
+Susanna, [2026.12.22 10:45]
+[ Foto ]
+
+Susana Pereira, [2026.12.22 10:46]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar com sucesso um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Recompensa de comissão de convite obtida desta vez: 405 USD
+💵 50% de recompensa de recrutamento: 202.5 USDT
+Agradeço especialmente ao meu superior, ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Susanna, [2026.12.22 10:47]
+Ajudei o meu amigo a comprar o dispositivo T4. Ele pode usufruir de 5 dias de rendimentos do dispositivo T5, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+Susanna, [2026.12.22 10:47]
+[ Foto ]
+
+Susanna, [2026.12.22 10:48]
+Olá a todos, sou a Susanna... Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda... e também agradeço à empresa TIMI.
+
+Rui, [2026.12.22 10:49]
+Bom dia
+
+Célia, [2026.12.22 10:50]
+Bom dia!
+
+Carlos, [2026.12.22 10:52]
+[ Foto ]
+
+Costa, [2026.12.22 10:53]
+[ Foto ]
+
+Odália, [2026.12.22 10:53]
+Olá bom dia a todas tenha um lindo dia abençoado
+
+LP, [2026.12.22 10:54]
+Bom dia
+
+Teresa, [2026.12.22 10:56]
+Parabéns Susana!
+Que seja o primeiro de muitos.
+
+Silva, [2026.12.22 10:57]
+bom dia
+
+TIMI--NO.08, [2026.12.22 10:57]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 10:57]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24a4748831342a15f53dffce679661f1da23e48eaea06811f2e0aa5947ae2edd.png)
+[Contexto 2](../../assets/originals/4f73d10849f40d5ea7694e89b56a2ed159f60ed5cc82f6c056fdd6fc293866db.png)
+[Contexto 3](../../assets/originals/568246cd92e8372c3ca2ad237bbec73bd5d261546c62c37f5653778833054a19.png)
+[Contexto 4](../../assets/originals/be61e47389b4441e0619dc2776d2058d9f95bb407fad6f3501d495a3bf07af45.png)
+[Contexto 5](../../assets/originals/654677f3ffb188cc274dca8a50e77e76093f713dfd61cd6215b218143e3734af.png)
+[Contexto 6](../../assets/originals/0b2ff3593e102f08a06f66cd7f6d90d3dad0224312896a1a64bd1727f72aff72.png)
+[Contexto 7](../../assets/originals/7420c25563bfcd48be7162c766126746e3a2904f386d64dd8d4899294f11ee2d.png)
+[Contexto 8](../../assets/originals/ff33d77abed1e41f5e4ee09dcebbc56b1d265b2e2d147651e747d7c038eddf2b.png)
+
