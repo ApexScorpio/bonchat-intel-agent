@@ -13003,3 +13003,259 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1f2e357351ce9a79a941559d4edf104e17845115685cd42ccf0a27c78a18a628.png)
 [Contexto 8](../../assets/originals/acb6008a31b810b6bdcc34af2f0a69343860b242cd5f90ab330d39fa5e1cd290.png)
 
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/0d93f8136c510316e76280c28546d3cc68b99e224077041fa28fd681c3b8fd92.png)
+
+```text
+irina, [2026.12.22 13:16]
+Obrigada 1.39
+
+Agnalda, [2026.12.22 13:16]
+Adorei
+
+Djeka, [2026.12.22 13:16]
+Ok
+
+Shina, [2026.12.22 13:16]
+ficou bonito
+
+Diana, [2026.12.22 13:16]
+[ Foto ]
+
+Iolanda V., [2026.12.22 13:16]
+sim
+
+maria neves, [2026.12.22 13:16]
+Tudo bem
+
+Rafaela, [2026.12.22 13:16]
+[ Foto ]
+
+deise, [2026.12.22 13:16]
+0.44🥲
+
+Mendonca, [2026.12.22 13:16]
+obrigado 0,95
+
+Boy on Fleek, [2026.12.22 13:16]
+Esta diferente,  e muito fixe 🎅🏾👍🏾
+
+Iolanda Gomes, [2026.12.22 13:16]
+1.24
+
+Tiago, [2026.12.22 13:16]
+1.18
+
+figueira, [2026.12.22 13:16]
+[ Foto ]
+
+jarizete, [2026.12.22 13:16]
+1,26
+🙏🏽🙏🏽🙏🏽
+
+val, [2026.12.22 13:16]
+1.45
+Obrigada.
+
+simone, [2026.12.22 13:16]
+ok
+
+Alessandra, [2026.12.22 13:16]
+1,04 obrigada
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/322b797c0e5375e7f90a63a55c3766bd118bf1ded8d6215f0e83d02e38f49240.png)
+[Contexto 2](../../assets/originals/e7fc54ef714301ae4e35cebadfe78efad524c4ac55a8effdd9e0b461478adb15.png)
+[Contexto 3](../../assets/originals/d7d7a97e14495c1c56d374edc28f7d7794669ded85542a0b11b1bdca5a44dd44.png)
+[Contexto 4](../../assets/originals/1832c4443a42317c90442eb79055c6085dbb3dc1e57d92ab8aaaa31d91e6e791.png)
+[Contexto 5](../../assets/originals/1ea6c6b211ced3badbbb94b7fa08052d2685ad0be3adb7bf37941c2292954546.png)
+[Contexto 6](../../assets/originals/aee49ee53c18dbfa843ba5f3acf5fb0b7d697a44dffc20c7690d194219a5c9a4.png)
+[Contexto 7](../../assets/originals/6462575cad0f06bf0c478ba3cc75000d432750c2f306fbbc76f8aecaa231be40.png)
+[Contexto 8](../../assets/originals/0d93f8136c510316e76280c28546d3cc68b99e224077041fa28fd681c3b8fd92.png)
+
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/b34ae7dd18777435d63b5c02d24883854efca7568467952d55ddc2180e7c51b1.png)
+
+```text
+Diana, [2026.12.22 13:15]
+[ Foto ]
+
+Alessandra, [2026.12.22 13:15]
+obrigada pelas informações
+
+joão miguel, [2026.12.22 13:15]
+ok.
+
+Diana, [2026.12.22 13:15]
+O meu amigo comprou o dispositivo T5. Ele não só pode usufruir de 5 dias do dispositivo T5, como eu também recebo uma recompensa extra de 50% sobre a comissão. 😊
+
+Tavares, [2026.12.22 13:15]
+está espectacular a nova versão Natal 🧑‍🎄🧑‍🎄🧑‍🎄
+
+Diane, [2026.12.22 13:15]
+Sim
+
+M.João, [2026.12.22 13:15]
+Tudo bem
+
+Hermes, [2026.12.22 13:15]
+Ok
+
+Wilson, [2026.12.22 13:15]
+Ok
+
+FerMatos, [2026.12.22 13:16]
+está lindíssima
+
+Fabíola Mourão, [2026.12.22 13:16]
+Está linda
+
+Natalia, [2026.12.22 13:16]
+ок
+
+Licínio Carvalho, [2026.12.22 13:16]
+okay
+
+Santos, [2026.12.22 13:16]
+compreedido
+
+TIMI, [2026.12.22 13:16]
+Número da sorte de hoje:  938474
+
+Número da sorte especial de hoje: xx.74=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Vady, [2026.12.22 13:16]
+Ficou bonito
+
+Manuel 👑, [2026.12.22 13:16]
+eu no tive problemas
+
+Hernâni, [2026.12.22 13:16]
+🎄
+
+Anna, [2026.12.22 13:16]
+certo
+
+irina, [2026.12.22 13:16]
+Obrigada 1.39
+
+Agnalda, [2026.12.22 13:16]
+Adorei
+
+Djeka, [2026.12.22 13:16]
+Ok
+
+Shina, [2026.12.22 13:16]
+ficou bonito
+
+Diana, [2026.12.22 13:16]
+[ Foto ]
+
+Iolanda V., [2026.12.22 13:16]
+sim
+
+maria neves, [2026.12.22 13:16]
+Tudo bem
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d93f8136c510316e76280c28546d3cc68b99e224077041fa28fd681c3b8fd92.png)
+[Contexto 2](../../assets/originals/5ddb0293e959733c1c3a6d3fe65d5f8d4e82333e3bdcfa02f389a51e05bfb323.png)
+[Contexto 3](../../assets/originals/bdc14e97d931feec708b8688cd0ddb952a9f02f24607e96394d9360e183ac97b.png)
+[Contexto 4](../../assets/originals/65bb963725a01a9cfe9ce18d920cff1e861cb9fbff4c4ba7bfcea4607440cc48.png)
+[Contexto 5](../../assets/originals/63c0abd0a61793f0441143598abd65ebe5c2f79fa3eb7e2f7698325f825fbe0e.png)
+[Contexto 6](../../assets/originals/d3012ced2fad520778e2ea378297761575706a0b7b980cbe1a0071186ab307a3.png)
+[Contexto 7](../../assets/originals/8ede20eb6a7f5b8efbd9f2f62b013b71da74969dfd65f938d093e1aa17cbb483.png)
+[Contexto 8](../../assets/originals/b34ae7dd18777435d63b5c02d24883854efca7568467952d55ddc2180e7c51b1.png)
+
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/c48ea53fa0dcd0662c1d19b05e73df7238d4dcc767b072af6688a311812b5c6f.png)
+
+```text
+Joelma, [2026.12.22 13:15]
+ok
+
+brunonettoo, [2026.12.22 13:15]
+Ok
+
+Célia, [2026.12.22 13:15]
+ok
+
+Lavres, [2026.12.22 13:15]
+ok
+
+Tiago Vila Nova, [2026.12.22 13:15]
+certo
+
+Joana Figueira, [2026.12.22 13:15]
+está muito linda!!
+
+Eduardo, [2026.12.22 13:15]
+ok
+
+nunes, [2026.12.22 13:15]
+[ Foto ]
+
+Vânia, [2026.12.22 13:15]
+okkk
+
+Ana Cunha, [2026.12.22 13:15]
+ok
+
+Larissa, [2026.12.22 13:15]
+ok
+
+Adaisa, [2026.12.22 13:15]
+ok
+
+Francisco, [2026.12.22 13:15]
+oi
+
+macedo, [2026.12.22 13:15]
+ok
+
+TIMI, [2026.12.22 13:15]
+Número da sorte de hoje:  938474
+
+Número da sorte especial de hoje: xx.74=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+fMiambo01, [2026.12.22 13:15]
+eu consegui aceder
+
+steve, [2026.12.22 13:15]
+Ok
+
+Selma Paz, [2026.12.22 13:15]
+Já fiz isso tudo e não consegui
+
+Diana, [2026.12.22 13:15]
+[ Foto ]
+
+Alessandra, [2026.12.22 13:15]
+obrigada pelas informações
+
+joão miguel, [2026.12.22 13:15]
+ok.
+
+Diana, [2026.12.22 13:15]
+O meu amigo comprou o dispositivo T5. Ele não só pode usufruir de 5 dias do dispositivo T5, como eu também recebo uma recompensa extra de 50% sobre a comissão. 😊
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ae92154cdde1a467a7ddffa808cefb53609106c505e14afa7819fd108c8764f.png)
+[Contexto 2](../../assets/originals/aeb8b1c785bd712ca54d7fc9f23802d27110839d45fb5cc69f9e09c18eaec0e7.png)
+[Contexto 3](../../assets/originals/56b86ca00ece53794106a19a239ad7fc7c3ef88f1cc2767a9ec4af6765eab5ab.png)
+[Contexto 4](../../assets/originals/7bbf11843781e563091a47fba4764f01c4c5758fc1acfae709803c9a68084b2b.png)
+[Contexto 5](../../assets/originals/bd226dbf6ddab62ef2803d77321e0b7a40c14698f6ea2cb86c994f7659dd2f4a.png)
+[Contexto 6](../../assets/originals/50c07c2a938baf495d564536db064fcd13dd1d1169e96aaefc15d7c4e63ba5f1.png)
+[Contexto 7](../../assets/originals/dd88f4983efd84c465248d73d32f20cf2f8067761d0505f29870e60aa156121b.png)
+[Contexto 8](../../assets/originals/c48ea53fa0dcd0662c1d19b05e73df7238d4dcc767b072af6688a311812b5c6f.png)
+
