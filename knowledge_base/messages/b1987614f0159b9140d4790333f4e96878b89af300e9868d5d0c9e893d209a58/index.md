@@ -4378,3 +4378,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ccaa04b6d22b68be17738f31ea57a756e7964c45d2e1d0e37fbf8910acfc9beb.png)
 [Contexto 8](../../assets/originals/65f10ff308ab98f8ccc1680b1fb2175a83316260dd6349e2cea2cde9c2808aa2.png)
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/a03d6b2b70ed38e8ada9b774159156962ea9fda3fe35c5a3469e7e5c25837a4d.png)
+
+```text
+Joyce, [2026.12.22 19:43]
+[ Foto ]
+
+António Vicente, [2026.12.22 19:43]
+[ Foto ]
+
+António Vicente, [2026.12.22 19:43]
+[ Foto ]
+
+Nicoly, [2026.12.22 19:43]
+muito feliz pelo nosso gestor
+
+costa, [2026.12.22 19:43]
+👏👏👏
+
+Amandinha, [2026.12.22 19:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65f10ff308ab98f8ccc1680b1fb2175a83316260dd6349e2cea2cde9c2808aa2.png)
+[Contexto 2](../../assets/originals/0138bc7c68656a6e8b7f27b8c55340a07e53f823aa12f4ff9c5bddede10b74f9.png)
+[Contexto 3](../../assets/originals/258be391da4084c6094f8cd64fde67f7faeb6b9eddea01c0822ede9e9baf1e6e.png)
+[Contexto 4](../../assets/originals/1468afeb8aa844238f9c3a055120c564d4cf2c12f9a3eecdcc81e2587b2a611f.png)
+[Contexto 5](../../assets/originals/c1d130a8daedb767d60ccac04dad2f18685aeb7192d727e4d415186db07acb45.png)
+[Contexto 6](../../assets/originals/02ceef79f2ba156824cbc463d5f4613ea447393820414793b3664158e54efd05.png)
+[Contexto 7](../../assets/originals/c74d83fb83ea32d965c396034b5e17c3ec2b74532da74010b575d5d31815219d.png)
+[Contexto 8](../../assets/originals/a03d6b2b70ed38e8ada9b774159156962ea9fda3fe35c5a3469e7e5c25837a4d.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/4821d581a4a5ac1d085d2094c2f1e4dc65f8ede1446c2cea43198a8a25746d99.png)
+
+```text
+Fénix Infinity, [2026.12.22 19:37]
+Termina já amanhã esta magnífica campanha.
+não deixem escapar.
+
+Agata, [2026.12.22 19:38]
+Para quê escrever um milhão de vezes «boa noite», «bom dia», «obrigado», «ok», «ok»????
+
+Já pedimos um milhão de vezes para não escreverem essas mensagens.
+
+Sergio Santos, [2026.12.22 19:38]
+[ Foto ]
+
+Alex Novais, [2026.12.22 19:38]
+[ Foto ]
+
+MurilloCosta, [2026.12.22 19:42]
+Boa tarde
+
+Nascimento, [2026.12.22 19:42]
+Vamos a isso
+
+Joyce, [2026.12.22 19:43]
+[ Foto ]
+
+António Vicente, [2026.12.22 19:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c20c79889e13db435f29aac2b2a3c52e8552268fee859085ac859bedd8743108.png)
+[Contexto 2](../../assets/originals/3592dd5624db6e9d7dad12f5f40354bd01ae2fa66b358f34dd01b6cb341c1333.png)
+[Contexto 3](../../assets/originals/3563cca17ec8ed36b63d2ebab56e3c88f292bede6b9508d5a843744973557e6f.png)
+[Contexto 4](../../assets/originals/5f629238dd4902ace957a02d6d289fc0c77e75fce61aca327ec4ff3a78be8167.png)
+[Contexto 5](../../assets/originals/74928328e37cf97b9e0f4a27cb05b1d9d52f6f2504e7d28779a992124d3ec02e.png)
+[Contexto 6](../../assets/originals/35359fcef05a16e26de19be2fc32eb6cbdcf345cb41659d7731da8b5fda6153f.png)
+[Contexto 7](../../assets/originals/b9ad374405efb890ca1305771410230e07ef989249065cc79c4f29764e44765c.png)
+[Contexto 8](../../assets/originals/4821d581a4a5ac1d085d2094c2f1e4dc65f8ede1446c2cea43198a8a25746d99.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/42458a798f636be794912244a40becba94c771aab28f3f3aa762d152b01e4750.png)
+
+```text
+Elaine, [2026.12.22 19:36]
+[ Foto ]
+
+thays, [2026.12.22 19:36]
+Boa noite! Meu nome é Thays . Sou L1 do Pedro entrei na TIMI segunda-feira (21/12), acabei de concluir a formação de 3 fases e recebi do meu gestor Theodore o bônus de 9 usdt  e mais 3 pontos.🎉
+
+João Victor, [2026.12.22 19:36]
+boa noite a todos!!!!
+
+Marta, [2026.12.22 19:37]
+boas
+
+Dinis, [2026.12.22 19:37]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 19:37]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 19:37]
+Termina já amanhã esta magnífica campanha.
+não deixem escapar.
+
+Agata, [2026.12.22 19:38]
+Para quê escrever um milhão de vezes «boa noite», «bom dia», «obrigado», «ok», «ok»????
+
+Já pedimos um milhão de vezes para não escreverem essas mensagens.
+
+Sergio Santos, [2026.12.22 19:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4821d581a4a5ac1d085d2094c2f1e4dc65f8ede1446c2cea43198a8a25746d99.png)
+[Contexto 2](../../assets/originals/6e3ca3416544311429eae31f00681466c38a162f8af0f0110cb8fc1eec120966.png)
+[Contexto 3](../../assets/originals/38e0618c58733d05c2ebab1eba640c0e32ad6e4d87623dd4f63d86b8188f714a.png)
+[Contexto 4](../../assets/originals/7f6d7c6b0aa39a4be87290408c47fd25f16a91b89364be25ac2cf883935f2540.png)
+[Contexto 5](../../assets/originals/775a748b1a8f924d159781cdeb4a3bf2bc4139cbc9e1b422befcb731d1a2fb84.png)
+[Contexto 6](../../assets/originals/f588e09d155fc9d138a420919999cf69d7c31098318773460b3bf616548b62a5.png)
+[Contexto 7](../../assets/originals/32a8f9fde866e4741bc1c9456ad6e033478f421e79bd1db1dd68f3b3aea9ba5b.png)
+[Contexto 8](../../assets/originals/53cb386a39f94cff0346940b09364a79983f2b8f93a6941f93555bc2be0c4f72.png)
+[Contexto 9](../../assets/originals/42458a798f636be794912244a40becba94c771aab28f3f3aa762d152b01e4750.png)
+
