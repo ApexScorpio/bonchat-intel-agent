@@ -2297,3 +2297,172 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/04dac5511c0d239b0b2cc12c1ec1a44b083f9aebf780461dca506623782d4570.png)
 [Contexto 8](../../assets/originals/24c150e41ad3bbabc391780b266796ce56793434636822747dc5256b96bd35b2.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/209a93dc835385b9f0d88c0c0acab81fcfdab90100b32e2ef3e53e0d6900405e.png)
+
+```text
+Benvinda, [2026.12.22 11:11]
+[ Foto ]
+
+Luiz Zeidan, [2026.12.22 11:22]
+845767
+
+Felismina, [2026.12.22 11:25]
+[ Foto ]
+
+Mário Santos, [2026.12.22 11:26]
+Bom dia
+
+Aguilar, [2026.12.22 11:30]
+[ Foto ]
+
+Jeca, [2026.12.22 11:33]
+bom dia
+
+Diana, [2026.12.22 11:40]
+[ Foto ]
+
+Diana, [2026.12.22 11:40]
+Os membros da minha equipa já estão todos prontos.
+
+Simoes1974, [2026.12.22 11:42]
+Boom dia a todos!!!
+
+Elisabete Teixeira, [2026.12.22 11:51]
+@TIMI Mall — Administrador desde o tem que não consigo investir no pacote de boas vindas, mesmo fazendo reset da pass. Podem verificar?
+
+Stéphanie, [2026.12.22 11:52]
+o horario é só daqui a 9 minutos
+
+Elisabete Teixeira, [2026.12.22 11:52]
+Da pass errada… já tentei alterar e continua a dar a mesma informação
+
+Michael Conrado, [2026.12.22 11:58]
+[ Foto ]
+
+Michael Conrado, [2026.12.22 11:58]
+por que meu saldo está assim
+
+Michael Conrado, [2026.12.22 11:58]
+eu ia comprar agora o equipamento
+
+Michael Conrado, [2026.12.22 11:58]
+bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24c150e41ad3bbabc391780b266796ce56793434636822747dc5256b96bd35b2.png)
+[Contexto 2](../../assets/originals/c2a2852e851d7f11c04a28f5bd0e2127bb3977c5b97c5cedc0e6e9616b655fb9.png)
+[Contexto 3](../../assets/originals/ff57c6dedb285a2334b1937c4e9384609e34aa9449687b6ad4a2f35d5c39f6c9.png)
+[Contexto 4](../../assets/originals/796b48b1f031be347ca456bf1e44135bb3d4c08fb2ba414e14765f0c70372002.png)
+[Contexto 5](../../assets/originals/73c3e0b24b673891ffe20baf7098a051c5a3bdeeded54dabd9f1f1ea0d522cd4.png)
+[Contexto 6](../../assets/originals/9717e6c6dc4919a85937382f0e4871a304fa4ebb6c2bd5dca4c76b6180c6aedc.png)
+[Contexto 7](../../assets/originals/6955f1f1ee8a90ed56854891d4f4b2598777759c9ab5d488f446bf52c593aa2c.png)
+[Contexto 8](../../assets/originals/209a93dc835385b9f0d88c0c0acab81fcfdab90100b32e2ef3e53e0d6900405e.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/779caf5e733c3277fa03183a72fef222048cd306d008eabac45f544b70ceb5c3.png)
+
+```text
+Guilhermina, [2026.12.22 10:47]
+[ Foto ]
+
+Carlos, [2026.12.22 10:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 10:57]
+[ Foto ]
+
+Hamilton Gomes, [2026.12.22 10:57]
+eu fiz um depósito na timi mall e queria saber quanto tempo demora pra entrar na minha conta
+
+TIMI Mall — Administrador, [2026.12.22 10:57]
+📌📌📌Atenção, parceiros:📌📌📌
+
+🔔Hoje é o último dia do pacote de boas-vindas da loja TIMI. Ao meio-dia, às 12h00, abre o período de compra durante 1 hora, com 200 vagas. À noite, às 20h00, abre o período de compra durante 1 hora, com 200 vagas. Quando as vagas forem preenchidas, a atividade termina.
+
+💰Esperamos que todos se lembrem uns aos outros. Os líderes de equipa que já concluíram a compra devem ajudar ativamente os membros da equipa, para que todos usufruam juntos dos benefícios.
+
+isabelle, [2026.12.22 11:03]
+bonjiur
+
+Rodrigo, [2026.12.22 11:03]
+Bora pra cima
+
+TIMI Mall — Administrador, [2026.12.22 11:04]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Hamilton Gomes, [2026.12.22 11:06]
+está bem
+
+Benvinda, [2026.12.22 11:11]
+[ Foto ]
+
+Luiz Zeidan, [2026.12.22 11:22]
+845767
+
+Felismina, [2026.12.22 11:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/209a93dc835385b9f0d88c0c0acab81fcfdab90100b32e2ef3e53e0d6900405e.png)
+[Contexto 2](../../assets/originals/5c9e48f7242c02d61c4416e0ca32d1ac70f64bed157a5e17f4d918862ee66363.png)
+[Contexto 3](../../assets/originals/ddd2715d677e2ad819bf80998f9a1656bfe793526de6f8514ed3a170f97b88ab.png)
+[Contexto 4](../../assets/originals/30bb91f1ab090fa54dde52a4ee0c8421fe31f7188819eecf4ab4c409b9667c41.png)
+[Contexto 5](../../assets/originals/94499023c40903170548456cd7d6b796f5665f846fb2125ddec24ae6a477a184.png)
+[Contexto 6](../../assets/originals/49045187b95660859907144388c19a068274282e710a13091e3f0f6e17ea5d08.png)
+[Contexto 7](../../assets/originals/7bcf02bdb13fb9bf9a88c64fcbe149d2b3c122a11e1e8d78a8926551def8766d.png)
+[Contexto 8](../../assets/originals/779caf5e733c3277fa03183a72fef222048cd306d008eabac45f544b70ceb5c3.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/8eaeb64b10c036ec54ec10888f2feab0676a045bcedc242ddc5412684de7e684.png)
+
+```text
+Matilde, [2026.12.22 10:18]
+[ Foto ]
+
+Moon Anika, [2026.12.22 10:21]
+[ Foto ]
+
+mariocosta, [2026.12.22 10:22]
+[ Foto ]
+
+mariocosta, [2026.12.22 10:22]
+BOAS FESTAS ❤️😃😄😃😄
+
+Hamilton Gomes, [2026.12.22 10:27]
+Bom dia Alice pode ver a minha mensagem no privado
+
+Isadora, [2026.12.22 10:28]
+[ Foto ]
+
+Hamilton Gomes, [2026.12.22 10:39]
+preciso da sua ajuda
+
+arycm, [2026.12.22 10:44]
+Boas Festas também!! 🙂🙏🏽
+
+TIMI Mall — Administrador, [2026.12.22 10:46]
+Diga-me qual é o problema que encontrou. Pode explicar o seu problema, para que eu saiba como o ajudar.
+
+Guilhermina, [2026.12.22 10:47]
+[ Foto ]
+
+Carlos, [2026.12.22 10:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/779caf5e733c3277fa03183a72fef222048cd306d008eabac45f544b70ceb5c3.png)
+[Contexto 2](../../assets/originals/7634111fe794736ae1095c5a0e88a299d5a7ec5836b39bc6dc8980e20e9e66b6.png)
+[Contexto 3](../../assets/originals/0b25087c46cbc8b2093054dd867789327ddf0222b69201bc3901849343f3b5cc.png)
+[Contexto 4](../../assets/originals/36a246ee9e732d70ad61716c01b22d01dcf88b357fe277379e6b3177558525b6.png)
+[Contexto 5](../../assets/originals/79cf1c63e5539fc778e651658cd5acaf09b7312ad3676af204813607bf26ea98.png)
+[Contexto 6](../../assets/originals/09845553dad96686210ca69e07d7b24f9822b63302b78fec3d4507932c65fad0.png)
+[Contexto 7](../../assets/originals/59c20ef5a8a2c9c5087dd7e4b4e648e9230c6d53b718e77af88bbad6b124c7ce.png)
+[Contexto 8](../../assets/originals/8eaeb64b10c036ec54ec10888f2feab0676a045bcedc242ddc5412684de7e684.png)
+
