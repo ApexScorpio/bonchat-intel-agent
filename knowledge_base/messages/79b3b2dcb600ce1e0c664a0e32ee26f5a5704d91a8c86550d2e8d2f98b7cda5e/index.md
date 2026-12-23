@@ -6963,3 +6963,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4151c9510cf0a2619580ea717a0e9bc3c3cb9dad08e50e9f68c525e765703b79.png)
 [Contexto 8](../../assets/originals/1bb51478db4655553a6c1ccfb94c4c31c7ad14678b385d3fb00e6692d2d33246.png)
 
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/2422b6aec6bdade0184305428ecfab8c3d06d462d839444a1ea89503abb6713d.png)
+
+```text
+Aline, [2026.12.22 18:46]
+[ Foto ]
+
+Aline, [2026.12.22 18:46]
+[ Foto ]
+
+TIMI, [2026.12.22 18:56]
+[ Vídeo ]
+
+TIMI, [2026.12.22 18:56]
+❤️❤️❤️Com o apoio do gestor Theodore, a loja n.º 292 já preparou cuidadosamente presentes de Natal para todos!
+
+O que estará escondido dentro da caixa de presente? 🎁 Convidamos todos os parceiros a visitar a loja, partilhar connosco a alegria festiva e sentir o calor e o cuidado da TIMI.
+
+Esperamos que mais parceiros ajam ativamente e enviem votos de Boas Festas e surpresas aos amigos que têm por perto!
+
+roxana montes, [2026.12.22 19:01]
+Boa noite
+
+TIMI Mall — Administrador, [2026.12.22 19:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 19:02]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Preparem antecipadamente fundos suficientes, para evitarem perder o horário de compra.
+
+roxana montes, [2026.12.22 19:08]
+Boa noite o código da noite já saiu
+
+Andrei Marjineanu, [2026.12.22 19:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1bb51478db4655553a6c1ccfb94c4c31c7ad14678b385d3fb00e6692d2d33246.png)
+[Contexto 2](../../assets/originals/6698ba07e66b239d1f7d088fa5217a2099544977c291dc724a9c810aa5cd5626.png)
+[Contexto 3](../../assets/originals/61b6c77aded4970ed040526da2a49a77ccd7cf582e7c33669842e5ea4ed857a1.png)
+[Contexto 4](../../assets/originals/9af7c4391d3488464015fec8d257556d95cbe60c97413319eff96e318193b942.png)
+[Contexto 5](../../assets/originals/79e25ddde46bac0d0bfbfe1e972c982618848f5ba0c94b996fe9a6f75ee507ab.png)
+[Contexto 6](../../assets/originals/29a3d6efab3cfd450043ccac81833953b728f60fd5faac4f41f84751e89c243c.png)
+[Contexto 7](../../assets/originals/3b4c70cacae5457b08460354e1cd62f31a7839446c60324f48b3419ab04175a3.png)
+[Contexto 8](../../assets/originals/2422b6aec6bdade0184305428ecfab8c3d06d462d839444a1ea89503abb6713d.png)
+
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/acd83ee0c2e9554267ac16996bc1b259e4a21e63f6946ec89c2f52e8e59303fb.png)
+
+```text
+Aline, [2026.12.22 18:46]
+[ Foto ]
+
+Aline, [2026.12.22 18:46]
+[ Foto ]
+
+Aline, [2026.12.22 18:46]
+[ Foto ]
+
+Aline, [2026.12.22 18:46]
+[ Foto ]
+
+Aline, [2026.12.22 18:46]
+[ Foto ]
+
+Aline, [2026.12.22 18:46]
+[ Foto ]
+
+TIMI, [2026.12.22 18:56]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2422b6aec6bdade0184305428ecfab8c3d06d462d839444a1ea89503abb6713d.png)
+[Contexto 2](../../assets/originals/b0b28e2721d81776bbaff5d93d6b6092c1c2690737ef405066486ef89edd5f83.png)
+[Contexto 3](../../assets/originals/f93c4a83e5b6ebe288153cda97f6191e69a0a9f4915cb96f5e3b51033f9fc6aa.png)
+[Contexto 4](../../assets/originals/f6e856858bb70916bfb27ec2d75a1cd771c1b3fa37fd23083fd3df13f502ac98.png)
+[Contexto 5](../../assets/originals/671e98d3ed7a5bf5b0121f147327af34e91ff5f9f656627022f6177a3d2b6c29.png)
+[Contexto 6](../../assets/originals/59d326871650dde897d07c0c544a4bd9eb36b6c7f0ce98192dfac692c10bd1e6.png)
+[Contexto 7](../../assets/originals/eb1c7912901404b5cf234b85334460bef2768014db03258ad0acd58a8bb62aac.png)
+[Contexto 8](../../assets/originals/acd83ee0c2e9554267ac16996bc1b259e4a21e63f6946ec89c2f52e8e59303fb.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/58198d2bc2e1ed8cd9a6aba7f449940b4650432ca243f6e01b9126bb5b9660ec.png)
+
+```text
+TIMI, [2026.12.22 18:32]
+🎉🎉🎉O excelente agente Bruno, num só período da manhã, preparou chocolates de Natal e materiais de divulgação da TIMI para os membros da equipa, com os custos correspondentes suportados pelo gestor Teodoro.
+
+Um presente simples não só pode reforçar a amizade entre os membros da equipa, como também permitir que mais amigos conheçam e compreendam a TIMI.
+
+Esperamos que todos se inspirem ativamente na experiência do Bruno e comuniquem antecipadamente com o seu gestor, para que este Natal tenha mais calor, mais surpresas e também mais uma nova possibilidade! 🎁
+
+Bianca, [2026.12.22 18:38]
+[ Foto ]
+
+TIMI, [2026.12.22 18:45]
+[ Vídeo ]
+
+TIMI, [2026.12.22 18:45]
+🎉🎉🎉O Ruben juntou-se à TIMI há apenas 8 dias, foi promovido com sucesso a agente e participou no sorteio de sorte do grupo de elite, ganhando um televisor!
+
+As oportunidades não esperam; quanto mais cedo agires, mais cedo colherás. A próxima pessoa a subir ao pódio podes ser tu! 🎁💪
+
+Aline, [2026.12.22 18:46]
+[ Vídeo ]
+
+Aline, [2026.12.22 18:46]
+[ Foto ]
+
+Aline, [2026.12.22 18:46]
+[ Foto ]
+
+Aline, [2026.12.22 18:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/acd83ee0c2e9554267ac16996bc1b259e4a21e63f6946ec89c2f52e8e59303fb.png)
+[Contexto 2](../../assets/originals/979a489600ef18671898dd98be9aa398ac01a7a146b36498414aeef630f6529e.png)
+[Contexto 3](../../assets/originals/2e6e7bad16165561b3cd6a9553f993db8d8b3c29fa53b57e607e9dd0888490e0.png)
+[Contexto 4](../../assets/originals/717c52f5bf03a768531c574815d239b39228e4b92f3eafe56a1e7e350637e6b9.png)
+[Contexto 5](../../assets/originals/446fb80b7160f22738788d961817a57a75ac68857d7238984177b3072a4cca6d.png)
+[Contexto 6](../../assets/originals/fc717c5e2e1720ed49cb25404be2d2fd0e74add1edc52f5ebf5cccb289d2f203.png)
+[Contexto 7](../../assets/originals/b25e7cab70eaeefaa3508a8459d43d67a9e05741093049868df8d81c7abd4ed9.png)
+[Contexto 8](../../assets/originals/58198d2bc2e1ed8cd9a6aba7f449940b4650432ca243f6e01b9126bb5b9660ec.png)
+
