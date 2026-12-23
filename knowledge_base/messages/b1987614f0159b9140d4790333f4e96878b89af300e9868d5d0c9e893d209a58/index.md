@@ -15749,3 +15749,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6c589f8f0e2c318d425213d88e1750240674850e6fddea69e866d2944f3b3b6d.png)
 [Contexto 8](../../assets/originals/e5b094e7acdc408eab39b2fabed42e633508c933a763afd1c52ec5bddc4d0951.png)
 
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/8c37582cc983c99d842d8d728876b6a0b0ad2d9c52d3cc7e55a40a8e4e3a0617.png)
+
+```text
+NadiyaR, [2026.12.22 12:41]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:41]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:41]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:41]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:41]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d6bfdf1b6c67fc24a9a50e667bd62021a1dae4569fcd2e43b5d5173017e4e75.png)
+[Contexto 2](../../assets/originals/a3d52836300118018680c523a0ccf8b539f69f1a21b611773d8b4dbca8c5410b.png)
+[Contexto 3](../../assets/originals/fa933e483ffdc937ce5cae4917403ff3c18ec3af1e1247d04db336438e47aae4.png)
+[Contexto 4](../../assets/originals/6285451727a8f5678c7f579272c9fc86b30f4c6fc502a62f4e791329f1b84cda.png)
+[Contexto 5](../../assets/originals/72a2d380fd4e63654c642aebf94712aa000b7e07f04bd140d583a382639cd10a.png)
+[Contexto 6](../../assets/originals/bffe5d4956a145acd23228c667c99fc3d02d54a7806ae77631a60b603db97b0b.png)
+[Contexto 7](../../assets/originals/f8f6cc223062b6ae484717b873b23b5744a4a7022d2b0f41cd42cd0f6ec404ac.png)
+[Contexto 8](../../assets/originals/8c37582cc983c99d842d8d728876b6a0b0ad2d9c52d3cc7e55a40a8e4e3a0617.png)
+
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/9e494c063afff3d41d2aeb2fab697564ba65f387ed97675f0743297e9338f97e.png)
+
+```text
+NadiyaR, [2026.12.22 12:40]
+[ Foto ]
+
+mariocosta, [2026.12.22 12:40]
+845747
+
+Thiago Madeira, [2026.12.22 12:41]
+Estou c problema pra colocar o código
+
+Thiago Madeira, [2026.12.22 12:41]
+Alguém consegue ajudar?
+
+Thiago Madeira, [2026.12.22 12:41]
+[ Foto ]
+
+NadiyaR, [2026.12.22 12:41]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:41]
+[ Foto ]
+
+amandaruana, [2026.12.22 12:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c37582cc983c99d842d8d728876b6a0b0ad2d9c52d3cc7e55a40a8e4e3a0617.png)
+[Contexto 2](../../assets/originals/aa3523e123aaef470016da365b7a741d8f4379adfee1e4561862b1a49eeed2f1.png)
+[Contexto 3](../../assets/originals/70834fd697f3d8baa48b39ae673315203028fa44e93ef0ae25e52dfb185234a5.png)
+[Contexto 4](../../assets/originals/d995075eb88b5f024a97ca81c85f874f900ee6809a767e1595625498d630bfcc.png)
+[Contexto 5](../../assets/originals/1a489616dc154bddb96ab84300c49bbdc2ca34df1fca40426b2130306a4578f9.png)
+[Contexto 6](../../assets/originals/01a50df78345cdb008410790641e722e31961285c0d675f097dc67cf6cf6bff8.png)
+[Contexto 7](../../assets/originals/74e4ab0ff5f3923f8d90c20959dd7ed08baabecd59272372f800e2213cfb150a.png)
+[Contexto 8](../../assets/originals/9e494c063afff3d41d2aeb2fab697564ba65f387ed97675f0743297e9338f97e.png)
+
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/253f97a599fc58cf36a7d3b18e87ce9db24c4118961608da6254e9b830b80607.png)
+
+```text
+Sol, [2026.12.22 12:40]
+[ Foto ]
+
+Monteiro, [2026.12.22 12:40]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 12:40]
+não aparece nenhum ícone...
+
+Emanuel Q, [2026.12.22 12:40]
+[ Vídeo ]
+
+Bruna de Lima, [2026.12.22 12:40]
+[ Foto ]
+
+NadiyaR, [2026.12.22 12:40]
+[ Foto ]
+
+mariocosta, [2026.12.22 12:40]
+845747
+
+Thiago Madeira, [2026.12.22 12:41]
+Estou c problema pra colocar o código
+
+Thiago Madeira, [2026.12.22 12:41]
+Alguém consegue ajudar?
+
+Thiago Madeira, [2026.12.22 12:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/82292da68fdb1190c87c051ce7629a3a1238827f2ed52e3b27860583f30bfdef.png)
+[Contexto 2](../../assets/originals/73784a6d144d0bdd39bd2c8d8f558af8197b215fc5386bf7a6f73791e0e74bc1.png)
+[Contexto 3](../../assets/originals/8f53471231ffec47c9ac2c6d62afa5bb350742755c02703cf3641477bb044748.png)
+[Contexto 4](../../assets/originals/2082176a7a179d5f9b945df10e3949766c1e337ffdabeb121d613a6ba03890f4.png)
+[Contexto 5](../../assets/originals/7d22fc8541cbb9e202c87d7094f033bc0d75773cdaf26d247fc74d0b9c243982.png)
+[Contexto 6](../../assets/originals/45dcd1b32b0519aa5a75ffe2ae795c73fb3525ebe1f4aa5d2a5cda0b8d9c4460.png)
+[Contexto 7](../../assets/originals/ca1124c1f7dc052b3ad0143b109767b0e9e5587aaa36c53a8493aead05c24e71.png)
+[Contexto 8](../../assets/originals/c58e64ef17e85934ea0ed3ff088e596f08ab15856694b342bc3337cce306e582.png)
+[Contexto 9](../../assets/originals/253f97a599fc58cf36a7d3b18e87ce9db24c4118961608da6254e9b830b80607.png)
+
