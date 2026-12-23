@@ -1659,3 +1659,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7cbed6abd92677cabd06c2e7c8791f1956297386d239bf92dc71e6f0a48a33c4.png)
 [Contexto 8](../../assets/originals/484d70bb3b18dcaaf4e47ae65590251c9e09cf85fc8d91c264efd10f1f7744a7.png)
 
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/216919930b81389b7aeacd1fb30bdf752532122b5a6bc5f8438e9558043022aa.png)
+
+```text
+Maria José, [2026.12.22 12:38]
+[ Foto ]
+
+João Dias, [2026.12.22 12:49]
+[ Foto ]
+
+PROSPERA, [2026.12.22 12:55]
+[ Foto ]
+
+Almas, [2026.12.22 12:58]
+[ Foto ]
+
+Steffi, [2026.12.22 13:02]
+[ Foto ]
+
+Delson ventura, [2026.12.22 13:06]
+Não consigo colocar o código
+
+Gia ❤️🎶💚🎶❤️, [2026.12.22 13:08]
+e o mesmo de log in.
+Tenta 123456
+
+Juh, [2026.12.22 13:13]
+[ Foto ]
+
+Lim10H, [2026.12.22 13:14]
+Mesmo fazendo o login não dá opção para rodar bicicleta 🤔
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d05688db548001ba86b8ccb5ace295b6de6a2adb99f0470984529bcd08fa6ad1.png)
+[Contexto 2](../../assets/originals/f9ef8292a338b133adf01a35fc0135b0835e444f482c6e04a550da925249a14e.png)
+[Contexto 3](../../assets/originals/5a8626409a86004809baa06997dd5eb91cd096f5c16e0b89d0b94a334dc4861a.png)
+[Contexto 4](../../assets/originals/314186ad138e5c6481c557336bd78275243236dc1594c6cacbbe08b7a68e45c4.png)
+[Contexto 5](../../assets/originals/f5975bfc2f87813ed3503702db7f5d15b9b3231685bfb7b15ba9bc1e1dd56b06.png)
+[Contexto 6](../../assets/originals/2c44148ad72654cc2425fd2e22e95c5719c8a4ed25704ed971c23e9856759969.png)
+[Contexto 7](../../assets/originals/35273010949fee15b6a8cc498b960815712e7ec575ea9b1ed88db1713a518b6e.png)
+[Contexto 8](../../assets/originals/216919930b81389b7aeacd1fb30bdf752532122b5a6bc5f8438e9558043022aa.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/b5f87c18d1ef4a106fdeacd4ce5c9640ae6c4f746cea4cf043a5c3112b453f5e.png)
+
+```text
+Giullia Vida, [2026.12.22 12:27]
+Diz que não tenho saldo disponível?
+
+Aguilar, [2026.12.22 12:28]
+[ Foto ]
+
+OLIM, [2026.12.22 12:28]
+obrigada
+
+Fernandes, [2026.12.22 12:29]
+[ Arquivo : 117C7930-597E-4146-9FF8-FCE0AC7F3914.jpg ]
+
+TIMI Mall — Administrador, [2026.12.22 12:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 12:30]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Preparem antecipadamente fundos suficientes, para evitarem perder o horário de compra.
+
+Renata, [2026.12.22 12:33]
+Obrigada vou tentar
+
+Renata, [2026.12.22 12:34]
+Esgotou o colete 🥲🥲🥲
+
+Maria José, [2026.12.22 12:37]
+[ Foto ]
+
+Maria José, [2026.12.22 12:38]
+[ Foto ]
+
+João Dias, [2026.12.22 12:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/216919930b81389b7aeacd1fb30bdf752532122b5a6bc5f8438e9558043022aa.png)
+[Contexto 2](../../assets/originals/20cfcd03df3710fd438ed9a55a758783bafd6e6c67998742beb88b64f2358934.png)
+[Contexto 3](../../assets/originals/c78c29444265a8cf38c47f30c46514499007496fac08b4b6efb987d0350b33d9.png)
+[Contexto 4](../../assets/originals/b48bb318f8025a4b436f470c7da34f0eee240cc67fffd6a75c39fb011e042c30.png)
+[Contexto 5](../../assets/originals/d5bb6213633b9b84d5787cef580a625fcef5a8e305a9da7e05b4eb048b6db633.png)
+[Contexto 6](../../assets/originals/bd162f23594df6498cbd6df5608b9d45d7a8626b4c3718940909e920d57683e3.png)
+[Contexto 7](../../assets/originals/59da3ada38b9cc0e12e2a0409df83d5a5d4b3419b25357323e9c13a5f3ab2313.png)
+[Contexto 8](../../assets/originals/b5f87c18d1ef4a106fdeacd4ce5c9640ae6c4f746cea4cf043a5c3112b453f5e.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/752a4129d2703cb1f48065a7637027e49621cd005338af568fa7cfc90eda7844.png)
+
+```text
+Elina, [2026.12.22 12:23]
+[ Foto ]
+
+OLIM, [2026.12.22 12:23]
+@TIMI Mall — Administrador 
+tenho um parceiro que esta com problemas  para fazer o pacote  de boas vindas
+ja tentei  ajudar e continua igual
+
+OLIM, [2026.12.22 12:24]
+[ Foto ]
+
+OLIM, [2026.12.22 12:24]
+[ Foto ]
+
+OLIM, [2026.12.22 12:26]
+@TIMI Mall — Administrador 
+o atendimento  online nao responde
+
+TIMI Mall — Administrador, [2026.12.22 12:26]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Alyssa, [2026.12.22 12:26]
+[ Foto ]
+
+Giullia Vida, [2026.12.22 12:27]
+Diz que não tenho saldo disponível?
+
+Aguilar, [2026.12.22 12:28]
+[ Foto ]
+
+OLIM, [2026.12.22 12:28]
+obrigada
+
+Fernandes, [2026.12.22 12:29]
+[ Arquivo : 117C7930-597E-4146-9FF8-FCE0AC7F3914.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b5f87c18d1ef4a106fdeacd4ce5c9640ae6c4f746cea4cf043a5c3112b453f5e.png)
+[Contexto 2](../../assets/originals/19b186ee6a29b32e4179c121eabcfa8886c121af7be0729168c7af0343ab0764.png)
+[Contexto 3](../../assets/originals/db435e5bcebd533b8394f38e8e1768c8df0044b01b98aa38a73eb55d9dab5ac8.png)
+[Contexto 4](../../assets/originals/a325b780ca1d10e7a9f6b17ef812b08582a616d90d04e95561d31c96e5ebf658.png)
+[Contexto 5](../../assets/originals/6e416f60501cb3326611bc5394d6f221028c496a41a540cf84ffb12ec5cfaefa.png)
+[Contexto 6](../../assets/originals/4a9145b9bf421e5dd39caabc4924afc19fefb367a86b9244949e94cdd21860bd.png)
+[Contexto 7](../../assets/originals/921606c17da047d2fdd717cc751868e843ae4cc06b061c4bb1d39a013dd726f5.png)
+[Contexto 8](../../assets/originals/752a4129d2703cb1f48065a7637027e49621cd005338af568fa7cfc90eda7844.png)
+
