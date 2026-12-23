@@ -3420,3 +3420,302 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ead547f6fec175f0f8134728d2426a9dab45fbe498032146409c316ddd64b5aa.png)
 [Contexto 8](../../assets/originals/02cca0ac64168c964c51f255f94aa1e59a319b1fbe4e4e284ae8e503c51c3873.png)
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/354b7355dadc2743c034444fd313b17c4a7784dc95f972a9ca36664f94bb20e5.png)
+
+```text
+Carolina, [2026.12.22 21:14]
+sim
+
+Brito, [2026.12.22 21:14]
+Vinho é sempre bom… 🍾🥂
+
+Tiago, [2026.12.22 21:14]
+Sim
+
+lopes, [2026.12.22 21:14]
+Dinheiro
+
+Ncono, [2026.12.22 21:14]
+sim
+
+Schulthza Gomes, [2026.12.22 21:14]
+Todos
+
+renato, [2026.12.22 21:14]
+Sim
+
+MORETTO, [2026.12.22 21:14]
+chocolate é baum
+
+Omar, [2026.12.22 21:14]
+Perfume
+
+luiza, [2026.12.22 21:14]
+sim
+
+Ilto, [2026.12.22 21:14]
+licor
+
+Daisy, [2026.12.22 21:14]
+Todos
+
+Dulce, [2026.12.22 21:14]
+Sim
+
+Cristina, [2026.12.22 21:14]
+todos
+
+Sirlei Aparecida Silva, [2026.12.22 21:14]
+chocolate
+
+Miguel Libanio, [2026.12.22 21:14]
+Sim
+
+Olinda, [2026.12.22 21:14]
+chocolate
+
+seven, [2026.12.22 21:14]
+nao vi ax imagens
+
+Gustavo henrique, [2026.12.22 21:14]
+Vinho
+
+Jacyra Sebastião, [2026.12.22 21:14]
+Chocolate
+
+Tiago, [2026.12.22 21:14]
+Quase todos
+
+Samuel, [2026.12.22 21:14]
+todos
+
+ANGELINA GOMEZ, [2026.12.22 21:14]
+👍🏼
+
+Salomé, [2026.12.22 21:14]
+Chocolate 🍫
+
+Miguel, [2026.12.22 21:14]
+todos
+
+Ilto, [2026.12.22 21:14]
+relógio
+
+Marta Domingos, [2026.12.22 21:14]
+todos
+
+Ediney007, [2026.12.22 21:14]
+dinheiro
+
+Gabriel, [2026.12.22 21:14]
+Sim, todos são interessantes
+
+nuñez, [2026.12.22 21:14]
+dinheiro
+
+Cardoso, [2026.12.22 21:14]
+toos
+
+Said Ali, [2026.12.22 21:14]
+Chocolates😊
+
+MGouveia, [2026.12.22 21:14]
+Sim
+
+Relíquia Tioló, [2026.12.22 21:14]
+sim todos kkk
+
+nunes, [2026.12.22 21:14]
+Boa noite Teodoro
+
+Schulthza Gomes, [2026.12.22 21:14]
+Chocolate é bom
+
+Cleitin, [2026.12.22 21:14]
+todos
+
+Brice Cunha, [2026.12.22 21:14]
+vinho
+
+roxana montes, [2026.12.22 21:14]
+Família
+
+Armando, [2026.12.22 21:14]
+Alusivo ao dia
+
+Bruno Ferreira, [2026.12.22 21:14]
+todos
+
+mary, [2026.12.22 21:14]
+Gosto de todos eles.
+
+Alexandre Souza - Brasil, [2026.12.22 21:14]
+todos
+
+Cido, [2026.12.22 21:15]
+chocolate
+
+maria quintinhas, [2026.12.22 21:15]
+perfume prada
+
+Dennis Adones, [2026.12.22 21:15]
+iPhone
+
+Josiana, [2026.12.22 21:15]
+dinheiro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02cca0ac64168c964c51f255f94aa1e59a319b1fbe4e4e284ae8e503c51c3873.png)
+[Contexto 2](../../assets/originals/173234235603b040814755781fcc82e8349f5a378af08594f5265c51f3b03e6a.png)
+[Contexto 3](../../assets/originals/dee47edcd01f2581be5a144a6aa375c81dc8e0d1a4cc0a749ff1507aed7c671f.png)
+[Contexto 4](../../assets/originals/b6b2e8149ee1d21efd16c5bc436ab017a738d1ee72cb71dccf53455cdde56dd1.png)
+[Contexto 5](../../assets/originals/3c0b5155f0b966451065d3a7edf19e80a1a6278f9ac2dd10652c8329d333d35c.png)
+[Contexto 6](../../assets/originals/26a933b51284dd1b1a737d84ad4416d691a953fb14f9c81404d705cb770a4c91.png)
+[Contexto 7](../../assets/originals/3766009d8a40cda7ae121770100a13f95d2df68f80eaed34d59c8f8945e97047.png)
+[Contexto 8](../../assets/originals/354b7355dadc2743c034444fd313b17c4a7784dc95f972a9ca36664f94bb20e5.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/7b817a7ee7e1e24c372e15452e5045dfa8c76ff299b2cc67cd71fcc94179f4bb.png)
+
+```text
+Theodore, [2026.12.22 21:10]
+[ Foto ]
+
+Theodore, [2026.12.22 21:10]
+Espero que todos possam partilhar os presentes de Natal por cada canto de Portugal e pôr um nas mãos de cada pessoa. Por isso, cada um pode ir comprar presentes de Natal e oferecê-los aos seus colegas, amigos, vizinhos, ou também aos donos de estabelecimentos com quem contactam habitualmente e aos residentes das comunidades que conhecem.
+
+Theodore, [2026.12.22 21:11]
+Todos só precisam de fazer o levantamento de quantos presentes necessitam e a quantos amigos os querem oferecer, e depois dizer-mo. Eu ensino-vos como se faz e ajudo-vos a reembolsar as despesas.
+
+Theodore, [2026.12.22 21:12]
+Espero que cada pessoa possa oferecer dezenas ou centenas de presentes, e todos precisam também de transmitir esta informação a cada membro ou amigo, para que o amor seja transmitido e a felicidade se propague.
+
+Theodore, [2026.12.22 21:14]
+O que acham todos? Há algum presente de que gostem nas imagens que enviei?
+
+Dani, [2026.12.22 21:14]
+Boa noite
+
+Queieoz, [2026.12.22 21:14]
+Boa noite a todos
+
+Helenice, [2026.12.22 21:14]
+Todos kkk
+
+Bruno, [2026.12.22 21:14]
+Dinheiro
+
+Edgar, [2026.12.22 21:14]
+sim os chocolates
+
+Correia2026, [2026.12.22 21:14]
+boa noite
+
+Duarte, [2026.12.22 21:14]
+Boa noite
+
+Manuel Duarte, [2026.12.22 21:14]
+vinhos 😛
+
+Dayellen, [2026.12.22 21:14]
+Gostei de tudooo
+
+Odália, [2026.12.22 21:14]
+Só a família
+
+Dani, [2026.12.22 21:14]
+sim
+
+Marlon BRASIL, [2026.12.22 21:14]
+sim
+
+Lucas, [2026.12.22 21:14]
+todos
+
+Landeiro, [2026.12.22 21:14]
+Todos 😀
+
+Priscila, [2026.12.22 21:14]
+Todos kkk
+
+Rick, [2026.12.22 21:14]
+chocolates
+
+Marco, [2026.12.22 21:14]
+vinho
+
+Anna Sofia, [2026.12.22 21:14]
+todos
+
+Albertino Costa, [2026.12.22 21:14]
+bonbons
+
+Angela Sousa, [2026.12.22 21:14]
+Dinheiro 💰
+
+monteiro dos reis, [2026.12.22 21:14]
+a ssim
+
+Sílvia Diogo, [2026.12.22 21:14]
+todos
+
+Ana Petrucci, [2026.12.22 21:14]
+sim tem sim
+
+carlos bastos, [2026.12.22 21:14]
+🙏🏼
+
+Carlos, [2026.12.22 21:14]
+👌
+
+Carolina, [2026.12.22 21:14]
+sim
+
+Brito, [2026.12.22 21:14]
+Vinho é sempre bom… 🍾🥂
+
+Tiago, [2026.12.22 21:14]
+Sim
+
+lopes, [2026.12.22 21:14]
+Dinheiro
+
+Ncono, [2026.12.22 21:14]
+sim
+
+Schulthza Gomes, [2026.12.22 21:14]
+Todos
+
+renato, [2026.12.22 21:14]
+Sim
+
+MORETTO, [2026.12.22 21:14]
+chocolate é baum
+
+Omar, [2026.12.22 21:14]
+Perfume
+
+luiza, [2026.12.22 21:14]
+sim
+
+Ilto, [2026.12.22 21:14]
+licor
+
+Daisy, [2026.12.22 21:14]
+Todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/354b7355dadc2743c034444fd313b17c4a7784dc95f972a9ca36664f94bb20e5.png)
+[Contexto 2](../../assets/originals/90cef8fafc136bfa5d42c30d2bcf5c8b72cd94b9e9a61cc52572eca21216631d.png)
+[Contexto 3](../../assets/originals/527bc348e6a5abea0321db023fd5c8d472268849e39859b98b07c7514999d5cc.png)
+[Contexto 4](../../assets/originals/5bf1e3481355f6d3f8fa4380bb60582ab1e60a9355284139d09e1fc5a9a2badd.png)
+[Contexto 5](../../assets/originals/9bc366c80bfd3cfed0b70d060b81942baff769a554fe3b4e98aaee793bee7e7a.png)
+[Contexto 6](../../assets/originals/be1c3d119ecb561a87f0accad7691b27064e7bf219d394a33374e288158da913.png)
+[Contexto 7](../../assets/originals/f2d4ebfab9e167f507a9d2b1f13161386f83535526b4c83592913395ed9f961f.png)
+[Contexto 8](../../assets/originals/7b817a7ee7e1e24c372e15452e5045dfa8c76ff299b2cc67cd71fcc94179f4bb.png)
+
