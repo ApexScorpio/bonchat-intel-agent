@@ -8254,3 +8254,191 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9fe5a03c6189bbbe9ca40b4d48983f482ff8757713adfc2973ee72a2c3b3c3dd.png)
 [Contexto 8](../../assets/originals/2c036b382580ce9e53a0b2d600f01ae9fde9fa5e8c724c6e77fcb031fd86601a.png)
 
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/009ea068ea2160810cab51e0a26aff87234468b9d36cd364841a12b84e567257.png)
+
+```text
+TIMI, [2026.12.22 14:31]
+[ Foto ]
+
+TIMI, [2026.12.22 14:31]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Bob, [2026.12.22 14:32]
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+Bob, [2026.12.22 14:32]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+silva, [2026.12.22 14:36]
+Boa tarde
+
+Fernando Sá, [2026.12.22 14:43]
+boa tarde
+
+TIMI, [2026.12.22 14:45]
+[ Foto ]
+
+TIMI, [2026.12.22 14:45]
+Hoje à noite, às 19h30, teremos uma transmissão em direto especial, com uma entrevista exclusiva a João Cruz — o proprietário da primeira loja 4S da TIMI!
+
+Esta é uma oportunidade de conhecer de perto a experiência de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+📌 Horário da transmissão em direto: 22 de dezembro de 2026 (terça-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b85e3d36822971440b7a7d931106e6a8c83ac4fe47e83fec0fcc5be8106ee1f.png)
+[Contexto 2](../../assets/originals/c2dd4e5de50b71dab56c9484d4e5c5a090bee80ab20d447eef505a578d646a6c.png)
+[Contexto 3](../../assets/originals/faf864aa1c95ab8f9ce58b725c90ca208967fc606c0b1f2771048b06739aaf2f.png)
+[Contexto 4](../../assets/originals/6c07c9baba9270ebb1ae0289e750471bd0cdb95f103d3196c8ae168eee1e5b1b.png)
+[Contexto 5](../../assets/originals/b005e03f25a92742fe223c15b731c0fe2b0f803f2d5d303aefea2ec556fd5626.png)
+[Contexto 6](../../assets/originals/f578959d04cb8189390bcd896d1a5299fcbee46a7de753cb6c27acb665ef60ad.png)
+[Contexto 7](../../assets/originals/21d5dc59bb1ea0f08c512f0b1594082aeeb02db087ae9eb75a7860c7c1f88384.png)
+[Contexto 8](../../assets/originals/009ea068ea2160810cab51e0a26aff87234468b9d36cd364841a12b84e567257.png)
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/aa909bd0a477344894606ba5d158d4243f52d494a911fac7287e5abdcad23681.png)
+
+```text
+Bia, [2026.12.22 14:12]
+[ Foto ]
+
+Bia, [2026.12.22 14:13]
+Depois de o meu amigo comprar com sucesso o dispositivo T4, ele pode usufruir de 5 dias de rendimentos do dispositivo T5, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+Bia, [2026.12.22 14:15]
+[ Foto ]
+
+Bia, [2026.12.22 14:16]
+Olá a todos, sou a Bia. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+TIMI, [2026.12.22 14:25]
+[ Vídeo ]
+
+TIMI, [2026.12.22 14:26]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+TIMI, [2026.12.22 14:31]
+[ Foto ]
+
+TIMI, [2026.12.22 14:31]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Bob, [2026.12.22 14:32]
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/753f1ddb73d8a396c2002dcf586268981dae7b7569d13a9b85e06cd49232f66c.png)
+[Contexto 2](../../assets/originals/7c4fa6bd33fd9e6c96c8dce440c11eb94e3408000c1f28ea3dbd4bdf109a1a50.png)
+[Contexto 3](../../assets/originals/faa9279aed11a08add4c57b091ff3f19d6453a639003e2d6e79e33e035e90c7c.png)
+[Contexto 4](../../assets/originals/65a0d167291c271755980939d7b2099b441b4700522aa6e5d1563dea3f3a4588.png)
+[Contexto 5](../../assets/originals/14b9796f262ca48b507f7c108fd432404a197a86cb24da5e412cd139c4ac774f.png)
+[Contexto 6](../../assets/originals/c01302244d2ed21a6971b537b3b49cb530bdda640e2e357356005bc4ef18d819.png)
+[Contexto 7](../../assets/originals/a5ac2bec5595aeea404d150ca20b2846a7c0eb9d9c33464a87a45a355e7c4d9b.png)
+[Contexto 8](../../assets/originals/aa909bd0a477344894606ba5d158d4243f52d494a911fac7287e5abdcad23681.png)
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/bd42aa23a513700ab4fb90d1acf39a0fc7a3525cbc6dd52151debf02619193cd.png)
+
+```text
+Tania Martins, [2026.12.22 13:48]
+[ Foto ]
+
+taci, [2026.12.22 13:58]
+Olá alguém podia dizer que horas é a bicicleta da noite
+
+taci, [2026.12.22 13:58]
+?
+
+seven, [2026.12.22 13:59]
+às 19h anda a bicicleta da noite
+
+taci, [2026.12.22 14:01]
+Ok Ogd colega
+
+Susanna, [2026.12.22 14:01]
+[ Foto ]
+
+Bia, [2026.12.22 14:12]
+[ Foto ]
+
+Bia, [2026.12.22 14:13]
+Depois de o meu amigo comprar com sucesso o dispositivo T4, ele pode usufruir de 5 dias de rendimentos do dispositivo T5, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+Bia, [2026.12.22 14:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa909bd0a477344894606ba5d158d4243f52d494a911fac7287e5abdcad23681.png)
+[Contexto 2](../../assets/originals/7477b6f5d13c0926e14394cba7a3d44adaab89badcd9e5fc3c32c8c311e04894.png)
+[Contexto 3](../../assets/originals/04e25967c7be9078860f0af92bbe0f4c466d3e705b26c58d521f4c773400a8b6.png)
+[Contexto 4](../../assets/originals/63735a405e57a08bb7a4ab1c9a96592c6e0fe499998c2e3e8ff3dd3d043d757c.png)
+[Contexto 5](../../assets/originals/d920efa062564582b7ccac4dc66d41b3f07e8915a6d19afd54abb13190210f44.png)
+[Contexto 6](../../assets/originals/0573822658699cc146b09e68a6292dde154a1a48dbfe373950379716eea0e885.png)
+[Contexto 7](../../assets/originals/1f58e8ea491acd720058a238bc557d1551e7f93c5327000bfcb3cbe96d73eb3b.png)
+[Contexto 8](../../assets/originals/bd42aa23a513700ab4fb90d1acf39a0fc7a3525cbc6dd52151debf02619193cd.png)
+
