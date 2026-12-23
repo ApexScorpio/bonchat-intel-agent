@@ -6579,3 +6579,195 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/61cdc87299e0d01e831997b7e035d9d04bb1669b1404dfcdd7fd31d555018587.png)
 [Contexto 8](../../assets/originals/cf631cd28b14dc0da670964d69c469114d74fad206f636968669e8192ab107fb.png)
 
+## Bloco 85
+
+[Imagem de contexto](../../assets/originals/043b7cd8ec5efa26835208ec071e8b98f46c1e3042d70b2d71587d11fa1fa533.png)
+
+```text
+ana martins, [2026.12.22 19:47]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:47]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+ana martins, [2026.12.22 19:47]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:47]
+🎉🎉🎉Se trabalhares 20 dias, o que podes receber?
+A Leila ganhou um iPhone 18 na TIMI em 20 dias.
+
+costa, [2026.12.22 19:49]
+To ótimo a live com João de Leria 👏👏
+
+ana martins, [2026.12.22 19:49]
+Boa noite a todos os parceiros TIMI
+
+ana martins, [2026.12.22 19:49]
+Esta manhã já informámos todos que a atividade de bónus de recrutamento extra do TIMI foi prolongada até 23 de dezembro
+
+ana martins, [2026.12.22 19:49]
+Espero que todos aproveitem esta última oportunidade e ajam ativamente para conquistar mais recompensas para si e para a equipa
+
+ana martins, [2026.12.22 19:49]
+[ Foto ]
+
+ana martins, [2026.12.22 19:49]
+Hoje vou partilhar convosco uma coisa cheia de espírito natalício a atividade de presentes de Natal do TIMI
+
+ana martins, [2026.12.22 19:49]
+No ano passado o TIMI preparou e ofereceu presentes de Natal a muitos parceiros fazendo com que todos sentissem o cuidado e as bênçãos da empresa
+
+ana martins, [2026.12.22 19:49]
+[ Foto ]
+
+ana martins, [2026.12.22 19:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf631cd28b14dc0da670964d69c469114d74fad206f636968669e8192ab107fb.png)
+[Contexto 2](../../assets/originals/62c1841c639b1339013902cee97134299fb57509e2c576dc7760e7e1c83a68e2.png)
+[Contexto 3](../../assets/originals/24f7505872d327d1cb19b9dfc8c24876f3c917f5cbe1b4eb3f2c8db222619666.png)
+[Contexto 4](../../assets/originals/918fe36007f332cbb68974f22ce32d6f7b6d36a08a3d7a52746d218c4364de5c.png)
+[Contexto 5](../../assets/originals/1ad8441cf06e587f84e26b36b2fde81b5d9aaae3b76321a998e7ab31e409961e.png)
+[Contexto 6](../../assets/originals/0a28e43a999e825eaa141ff4a673073973c0961301d39861c54dfaadb2217569.png)
+[Contexto 7](../../assets/originals/8c59a870f446f3a8dccced4a851b7371751325aa19a18d61896cea9577220b6b.png)
+[Contexto 8](../../assets/originals/043b7cd8ec5efa26835208ec071e8b98f46c1e3042d70b2d71587d11fa1fa533.png)
+
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/1d484cafa4f01622181f075e9c289949c32a8f41f6259e2c9c7a82be4aadf121.png)
+
+```text
+Boy on Fleek, [2026.12.22 19:36]
+[ Foto ]
+
+Xinha, [2026.12.22 19:41]
+boa noite
+
+ana martins, [2026.12.22 19:47]
+Hoje à noite, às 19h30, teremos uma transmissão em direto especial, com uma entrevista exclusiva a João Cruz — o proprietário da primeira loja 4S da TIMI!
+
+Esta é uma oportunidade de conhecer de perto a experiência de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+📌 Horário da transmissão em direto: 22 de dezembro de 2026 (terça-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+ana martins, [2026.12.22 19:47]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:47]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+
+ana martins, [2026.12.22 19:47]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:47]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+ana martins, [2026.12.22 19:47]
+[ Vídeo ]
+
+ana martins, [2026.12.22 19:47]
+🎉🎉🎉Se trabalhares 20 dias, o que podes receber?
+A Leila ganhou um iPhone 18 na TIMI em 20 dias.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/043b7cd8ec5efa26835208ec071e8b98f46c1e3042d70b2d71587d11fa1fa533.png)
+[Contexto 2](../../assets/originals/b912b05d8b6534509dc5ea66263254bb5a536962bb78ac068eed1f4450d1eec2.png)
+[Contexto 3](../../assets/originals/35aedb33a2524c0917658a5332a9c452812679d30c883cd7360378378a3f9cd5.png)
+[Contexto 4](../../assets/originals/44673d0b0fab3d71c2b48af4d76dd6730d602b69c21e50897972bc6e3cf16706.png)
+[Contexto 5](../../assets/originals/d058b5dd64be0dfa64bbd4ae96c49a7b1df69285b136fe0e8e27c27d4619681f.png)
+[Contexto 6](../../assets/originals/8ba3f22d081367aca8a13bb79dacd69be3c70599c9ea2099cfbbd3c145921bd3.png)
+[Contexto 7](../../assets/originals/6233894160fe2e2410d047d5dfdcc406a5ab6662aa18753a48d2f63026e46729.png)
+[Contexto 8](../../assets/originals/1d484cafa4f01622181f075e9c289949c32a8f41f6259e2c9c7a82be4aadf121.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/bd8cfe02fab30a2e20fd1e690bfd273aabaa18bc19c905d69c2bed96483a3e10.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.22 19:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 19:30]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌 Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Faltam 30 minutos para o início da compra.
+
+Odália, [2026.12.22 19:32]
+[ Foto ]
+
+TIMI, [2026.12.22 19:35]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:35]
+🎉 Parabéns à excelente parceira Sofia, da equipa do gestor James Vick, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que mais parceiros tomem a Sofia como exemplo, aprendam proativamente, ajam ativamente, melhorem continuamente as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e alcancem, com resultados concretos, a sua próxima superação!
+
+Boy on Fleek, [2026.12.22 19:36]
+[ Foto ]
+
+Xinha, [2026.12.22 19:41]
+boa noite
+
+ana martins, [2026.12.22 19:47]
+Hoje à noite, às 19h30, teremos uma transmissão em direto especial, com uma entrevista exclusiva a João Cruz — o proprietário da primeira loja 4S da TIMI!
+
+Esta é uma oportunidade de conhecer de perto a experiência de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+📌 Horário da transmissão em direto: 22 de dezembro de 2026 (terça-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d484cafa4f01622181f075e9c289949c32a8f41f6259e2c9c7a82be4aadf121.png)
+[Contexto 2](../../assets/originals/3515003e86d0cfb25523f6a5e7abd9ce3bcd03982330753c20a562fe8fb3fbd0.png)
+[Contexto 3](../../assets/originals/b2c4b3b44d49a87b440b7469a1a09a69decf905d72e286ee99fd40dd73a23d8b.png)
+[Contexto 4](../../assets/originals/2b9e36ecec635e898aec4eaa10affe976349e1ef425c103f83103ef469c93bc8.png)
+[Contexto 5](../../assets/originals/9bc70c03b8ce190ef2ea4f1f1c9580535c75fcb40998572686be5ff960963fea.png)
+[Contexto 6](../../assets/originals/0fc6cab459abc25811755f6c18f5d560515bf5288896368f590b377a68a1a027.png)
+[Contexto 7](../../assets/originals/70dba2e5e8b07348e58e14b3feea712d9b7374163e6c38dd160645de587b0e9a.png)
+[Contexto 8](../../assets/originals/bd8cfe02fab30a2e20fd1e690bfd273aabaa18bc19c905d69c2bed96483a3e10.png)
+
