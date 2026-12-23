@@ -5198,3 +5198,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b142f63fcac443a849491aec369462cc470c785cc79075e31081277f9b7b2ce0.png)
 [Contexto 8](../../assets/originals/33da2d611babdae4203508f3fad925fec7df5f51451e46f5fafa9de4818cb689.png)
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/0bc0f37359f710ffe1dccfcd57e97b4054fb916153388eed7810ce28c1f66563.png)
+
+```text
+Raquel Raimundo, [2026.12.22 18:45]
+[ Foto ]
+
+António Gomes, [2026.12.22 18:46]
+PARABENS, Raquel! ❤️⭐️❤️👏🏼🚀
+
+Aline, [2026.12.22 18:47]
+[ Vídeo ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0379d7767468e43da9a26cb616df631b1d31d80fec680eaa80c328c11e7b48b4.png)
+[Contexto 2](../../assets/originals/c4befb9ff4ce25c9c344c7ac4f1ed245b842a42f10031d519ec87441916b86f1.png)
+[Contexto 3](../../assets/originals/88440134eca4b07354b25189de1a55772b5595e48a4dec6904ca740d3f12359c.png)
+[Contexto 4](../../assets/originals/c1309c15aad35a6dea0116be258e89432d62351f14cd45084bd3a6ff2b6c481a.png)
+[Contexto 5](../../assets/originals/cecf2192a9437db14d4126e0f01f8243af20b2c729d7aa5a412d81a9476b370c.png)
+[Contexto 6](../../assets/originals/f2ebaf184e171088b125fedc27eea77eef347c3111bca112b2298c42d4982f7e.png)
+[Contexto 7](../../assets/originals/b3d67e1d0395bf3043a9e2c131f724f34bc202d7f221b72cb7bcd9058494ca8a.png)
+[Contexto 8](../../assets/originals/0bc0f37359f710ffe1dccfcd57e97b4054fb916153388eed7810ce28c1f66563.png)
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/7dda5d850766f7b106c74c705595355470d63c010a8673bee5fba5667055a09d.png)
+
+```text
+Raquel Raimundo, [2026.12.22 18:40]
+[ Vídeo ]
+
+Floarea Argane, [2026.12.22 18:41]
+Obrigada
+
+Jesuine, [2026.12.22 18:43]
+Excelente Raquel 👏🏻👏🏻
+
+TIMI, [2026.12.22 18:45]
+[ Vídeo ]
+
+TIMI, [2026.12.22 18:45]
+🎉🎉🎉O Ruben juntou-se à TIMI há apenas 8 dias, foi promovido com sucesso a agente e participou no sorteio de sorte do grupo de elite, ganhando um televisor!
+
+As oportunidades não esperam; quanto mais cedo agires, mais cedo colherás. A próxima pessoa a subir ao pódio podes ser tu! 🎁💪
+
+Raquel Raimundo, [2026.12.22 18:45]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.22 18:45]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.22 18:45]
+[ Foto ]
+
+António Gomes, [2026.12.22 18:46]
+PARABENS, Raquel! ❤️⭐️❤️👏🏼🚀
+
+Aline, [2026.12.22 18:47]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9fbb1cecf9331ed751f492b0f3302f231cc6a1211bf7fa9872690712851878e7.png)
+[Contexto 2](../../assets/originals/6836b91d6b60176a33b2fecfc3cc8156847c38fa5112171680777f807803d7d7.png)
+[Contexto 3](../../assets/originals/1a77a0d3095f61a710807ddc168d789c75e384b8f16d1b45d39752f0b2ffaca2.png)
+[Contexto 4](../../assets/originals/a2f4185d5e11b839e2fd0f6b9a719ef56daf758805e58a7ede6b6833d7ad5ad6.png)
+[Contexto 5](../../assets/originals/cb749282baafd34cd07b56e21aa3283d9e47dd79b2bdcfb7e0985ab019cd58c2.png)
+[Contexto 6](../../assets/originals/7c9af713062c021e989d67dd50f2fe7eb5e99b1096f24a37ded2ebc24dbae400.png)
+[Contexto 7](../../assets/originals/bc4ba8cf0cb76c6fad2470d9621a54b8bd020c2d9b51ba7ae96fe242a28c1826.png)
+[Contexto 8](../../assets/originals/7dda5d850766f7b106c74c705595355470d63c010a8673bee5fba5667055a09d.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/300114710bf148b855168b65a7899448dc7e106723db22979515f4f54b95cc56.png)
+
+```text
+Maryna, [2026.12.22 18:38]
+[ Foto ]
+
+Naryman, [2026.12.22 18:38]
+[ Foto ]
+
+Mayara, [2026.12.22 18:39]
+Gente sou nova na TIMI, comecei hoje!
+Quero aqui AGRADECER ao James Vick, ele me ajudou há pouco, com destreza e rapidez!
+Vamos fazer juntos fazer nossa empresa crescer ainda mais e atingir os objetivos empresariais!
+Obrigado meu gestor James Vick.
+
+Raquel Raimundo, [2026.12.22 18:40]
+Boa tarde a todos !
+Venho compartilhar com vocês, esse nosso momento no evento Sabor Lusófono Record Europa, onde eu fui convidada a participar como representante da TIMI.
+Fiz questão de convidar 2 grandes amigos da TIMI, o Fernando Vieira loja experiência de Carnaxide, o João Cruz loja 4S de Leiria, fiz questão de os convidar para me acompanhar nesse marco que foi a TIMI estar em um evento Record Europa, de maneira que fiz questão que eles falassem um pouco de suas respectivas lojas TIMI.
+Juntos como a TIMI somos mais fortes.
+
+Seyar, [2026.12.22 18:40]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.22 18:40]
+[ Vídeo ]
+
+Floarea Argane, [2026.12.22 18:41]
+Obrigada
+
+Jesuine, [2026.12.22 18:43]
+Excelente Raquel 👏🏻👏🏻
+
+TIMI, [2026.12.22 18:45]
+[ Vídeo ]
+
+TIMI, [2026.12.22 18:45]
+🎉🎉🎉O Ruben juntou-se à TIMI há apenas 8 dias, foi promovido com sucesso a agente e participou no sorteio de sorte do grupo de elite, ganhando um televisor!
+
+As oportunidades não esperam; quanto mais cedo agires, mais cedo colherás. A próxima pessoa a subir ao pódio podes ser tu! 🎁💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7dda5d850766f7b106c74c705595355470d63c010a8673bee5fba5667055a09d.png)
+[Contexto 2](../../assets/originals/3dc7f7af1f5b6c773cc342654a4b691cdf505f453c9b7641d3a4544026b2bb1a.png)
+[Contexto 3](../../assets/originals/ba519d1d4b75d42cd7b0b05dbc0c28b23d41bf7706135da962dde1131c9040a9.png)
+[Contexto 4](../../assets/originals/a96322875030bd5e12af491aa365b1e2a4aee1f73cce08fbd0164e5344060a7f.png)
+[Contexto 5](../../assets/originals/e1c97da0b1393a650b6f0705f7928fe4b1cb4d1978f9623dfdac0e46af28479a.png)
+[Contexto 6](../../assets/originals/d133d77b8ef4fd90c26aa515d719a7a7648439412c3c2e5aff6a8760f19442d0.png)
+[Contexto 7](../../assets/originals/9f278f1653ad6a7d8344dec273f766955c5ca8648e0d5d5d3657c2298b906a6a.png)
+[Contexto 8](../../assets/originals/300114710bf148b855168b65a7899448dc7e106723db22979515f4f54b95cc56.png)
+
