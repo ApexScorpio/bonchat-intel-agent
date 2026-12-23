@@ -130,3 +130,56 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4ddfcd66bffd5c5944998c04c2e018a48f43131d92a243374d00b72078f79fb2.png)
 [Contexto 8](../../assets/originals/a068e2e3f5846ec1cc51f1ea0b7bfe3fcce7e4afa6ed85536dc8d6870c5f7f7d.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/8a6c9464fd0b82e3600a47da1bc3d05ad665c33aa50b45ce9791e7f13dcbb9d4.png)
+
+```text
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Tania Martins, [2026.12.22 18:53]
+que top 👏🏼👏🏼👏🏼
+
+Theodore, [2026.12.22 18:53]
+Todos podem também expandir ativamente os canais de oferta, indo aos bairros e ruas circundantes, e contactar também os estabelecimentos locais para oferecer presentes de Natal a residentes, comerciantes e clientes.
+
+Não limitem os presentes apenas aos familiares e amigos próximos; é preciso aproveitar bem cada presente, para que mais pessoas conheçam e compreendam a TIMI.
+
+Quanto mais amplamente os presentes forem distribuídos, mais oportunidades de visibilidade da marca haverá, e também se podem trazer mais potenciais parceiros à equipa, impulsionando o desenvolvimento rápido da equipa!
+
+Filipa pires, [2026.12.22 20:09]
+boa noite
+
+Agnalda, [2026.12.22 20:20]
+👍🏾👍🏾👍🏾
+
+Alis, [2026.12.22 20:30]
+👍👍👍
+
+Pedro Valente, [2026.12.22 20:32]
+[ Foto ]
+
+Pedro Valente, [2026.12.22 20:32]
+[ Foto ]
+
+Marco, [2026.12.22 20:59]
+[ Vídeo ]
+
+Aline, [2026.12.22 21:37]
+🙌🙌🙌🙌🙌🙌😊🍀
+
+Nuno Ferreira TIMI, [2026.12.22 21:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a068e2e3f5846ec1cc51f1ea0b7bfe3fcce7e4afa6ed85536dc8d6870c5f7f7d.png)
+[Contexto 2](../../assets/originals/c3a06b410052ccd6efd69b31fcf72b3500637fc34d494404c61f487bf587b2bb.png)
+[Contexto 3](../../assets/originals/0022703d338a947e1e0da364744952dc68305b1b7b2281e5ac3d2e252b8a79f2.png)
+[Contexto 4](../../assets/originals/5fbe9f8c53291e47cd37f1a1cb71e44a3693c7649c20bd5e22dfe263c21666e0.png)
+[Contexto 5](../../assets/originals/94ad4390bd08332b155ea52d350177d8681ec5260929ffb5c39d04e4d1c774b4.png)
+[Contexto 6](../../assets/originals/1a9db3ec86c79f9b0d8312dd7dcbe79a399c7e070db9bad1fab9e62cf077df78.png)
+[Contexto 7](../../assets/originals/566c8fdc6a60735cbdb5bbf4951cfcb4b972f48589befc5f0c38822323945942.png)
+[Contexto 8](../../assets/originals/8a6c9464fd0b82e3600a47da1bc3d05ad665c33aa50b45ce9791e7f13dcbb9d4.png)
+
