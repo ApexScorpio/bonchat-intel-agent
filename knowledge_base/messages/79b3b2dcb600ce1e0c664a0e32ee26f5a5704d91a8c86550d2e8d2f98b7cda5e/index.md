@@ -7785,3 +7785,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f44c2f90d08fa065b9b133cc7a37a2d0c7677ba676cd9707aedaddd8bd13fb59.png)
 [Contexto 8](../../assets/originals/2771558a98ba01d5426efbdc08b9bd054667d9b5cfbd4c6ab4db51d0247e7ad3.png)
 
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/e558b95fe00ffefef86b9b30f1e5d12d93c44d84fa8389cc7d66c51245a4c1ad.png)
+
+```text
+Israel Montes, [2026.12.22 15:54]
+[ Foto ]
+
+Salomé, [2026.12.22 16:00]
+[ Foto ]
+
+Salomé, [2026.12.22 16:00]
+[ Foto ]
+
+Salomé, [2026.12.22 16:00]
+Gratidão 🙏 Theodore
+
+Susanna, [2026.12.22 16:02]
+[ Foto ]
+
+Susanna, [2026.12.22 16:03]
+Voltei a ajudar o meu amigo a juntar-se ao TIMI, a ter o dispositivo T4 e a tornar-se parceiro TIMI, e ele ainda usufrui de 5 dias de rendimentos do dispositivo T5.
+
+Susanna, [2026.12.22 16:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/58cfdec2afc943b4afee8b80f0633cef830f5d3df549c35ae4227748e99d8e62.png)
+[Contexto 2](../../assets/originals/cc1c9fe4b7fce050a6098a6794bd61faa30f8577627fe6403160f606ef65e367.png)
+[Contexto 3](../../assets/originals/5d011c25c9068e97e5c0463b7bd8923d3961986132624ac4fbcc4f852d053027.png)
+[Contexto 4](../../assets/originals/b249122832730a2c0b53cdc61373a955f2f9cb92011c4dee29f12bb0a8df06b5.png)
+[Contexto 5](../../assets/originals/8f294a09eb96a1f44fcb73f4e443c0558e23b4071b32932b1301f7b006a88d4e.png)
+[Contexto 6](../../assets/originals/c9096428e7d2af5880dd1e9b7541c8dc35702beee3c3656cef9dba9d20b794c0.png)
+[Contexto 7](../../assets/originals/0dfb5952035233936ecdc99b6ff26a0e8908439963f02b807f2da1925f826af0.png)
+[Contexto 8](../../assets/originals/50eabb29b1755e4b5778f11b99b83e1844a63f1d34b2b0c0077cda174a5349d6.png)
+[Contexto 9](../../assets/originals/e558b95fe00ffefef86b9b30f1e5d12d93c44d84fa8389cc7d66c51245a4c1ad.png)
+
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/6dc27d749370e2528031fa4b9a55fac7df006a868ee6ddcaaae8d924c952ada6.png)
+
+```text
+Denis Cabral, [2026.12.22 15:42]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 15:43]
+[ Arquivo : VID-20260906-WA0027.mp4 ]
+
+Denis Cabral, [2026.12.22 15:43]
+[ Foto ]
+
+Luiz, [2026.12.22 15:49]
+Boa tarde
+
+TIMI, [2026.12.22 15:51]
+[ Vídeo ]
+
+TIMI, [2026.12.22 15:51]
+🎉🎉🎉Se trabalhares 20 dias, o que podes receber?
+A Leila ganhou um iPhone 18 na TIMI em 20 dias.
+
+Israel Montes, [2026.12.22 15:54]
+[ Foto ]
+
+Israel Montes, [2026.12.22 15:54]
+[ Foto ]
+
+Salomé, [2026.12.22 16:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e558b95fe00ffefef86b9b30f1e5d12d93c44d84fa8389cc7d66c51245a4c1ad.png)
+[Contexto 2](../../assets/originals/eb14420e76a1f4f9fb13e236b8ac6ccc137f9b96d01b2f24864ba9864bcfc86d.png)
+[Contexto 3](../../assets/originals/4d743c820afc43da30c79123f3348751c79da0e4cd408a9c75714b2c7660af36.png)
+[Contexto 4](../../assets/originals/aa50f0271bd7f14053ef09fb2cff72b89d746d03ce11de3b69840f2dd755d8e5.png)
+[Contexto 5](../../assets/originals/04914c0d1ee73b4a3cd3b1f4f35e35f8a7225eec7d40b621e1be5d74f503aed8.png)
+[Contexto 6](../../assets/originals/a51ebbe2fca42f8a25dc85e85c36966cd5847ebf679f327c946cb3b9e32fb7f9.png)
+[Contexto 7](../../assets/originals/83b0c803084d24af21ca0ff326df1716eaaa2ef191232cf4e9163ca7dc2aae1e.png)
+[Contexto 8](../../assets/originals/6dc27d749370e2528031fa4b9a55fac7df006a868ee6ddcaaae8d924c952ada6.png)
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/8e7c565744c3c06582a55225e43ee2e4d9d78d702f165fe6ef71e42a87bc0019.png)
+
+```text
+ana martins, [2026.12.22 15:33]
+timiswn.com 
+timivzm.com 
+timiyia.com
+timiskd.com
+timiigc.com 
+timikeb.com 
+timihqs.com
+timiwvy.com
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+ana martins, [2026.12.22 15:33]
+[ Foto ]
+
+ana martins, [2026.12.22 15:33]
+Todas as noites às 19:30 junta-te a nós para explorar mais coisas interessantes sobre a TIMI. Na minha live vais aprender técnicas para aumentar os rendimentos e ficar a par de todas as novidades da TIMI.
+
+📌 Hora da live: 22 de dezembro de 2026 (terça-feira) 19:30 - 20:30
+
+Link da live: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Denis Cabral, [2026.12.22 15:38]
+[ Arquivo : VID-20261128-WA0077.mp4 ]
+
+TIMI, [2026.12.22 15:39]
+[ Vídeo ]
+
+TIMI, [2026.12.22 15:39]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+Denis Cabral, [2026.12.22 15:40]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 15:42]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 15:43]
+[ Arquivo : VID-20260906-WA0027.mp4 ]
+
+Denis Cabral, [2026.12.22 15:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11a3e4de3135b80cd1e5dad5226636467ee69947b9cc3ec8f8c61471b60d6e1e.png)
+[Contexto 2](../../assets/originals/36708c4abc148022b7ec6bd0bc24dc27f6af84ae13b7288580dcd9c6cadc91f8.png)
+[Contexto 3](../../assets/originals/b1fa4e23246ac6a77c9a2d3532de10e21e38623f5b853105ea8da719e24ab1c1.png)
+[Contexto 4](../../assets/originals/06089697586a520ef9dc3f7c315f8719defb89dfaaa02cb8acec4921880649b2.png)
+[Contexto 5](../../assets/originals/7e80b8301c394b1e111abc1510630d32787be0acab42d0ee11b90b59e5faee56.png)
+[Contexto 6](../../assets/originals/9f75e826a5f13c0b2d394ede678c07cbc3d8d5f13f0503d3373fd54ba4c18e0c.png)
+[Contexto 7](../../assets/originals/2e7803fbcff749db531d2fcf8a858579d18599c17bed3ca7202bdb03b5b6993b.png)
+[Contexto 8](../../assets/originals/8e7c565744c3c06582a55225e43ee2e4d9d78d702f165fe6ef71e42a87bc0019.png)
+
