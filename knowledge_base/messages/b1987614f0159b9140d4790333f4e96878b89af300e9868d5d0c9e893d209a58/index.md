@@ -17614,3 +17614,181 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8667af78a53f807231f6ee3d45f282870e9c525f438b8b5b9867adb1a820ba3c.png)
 [Contexto 8](../../assets/originals/94424def743ee0594eb0863d4e1bff2b6b2af96fd25ce9aba9925a29aa15f7df.png)
 
+## Bloco 307
+
+[Imagem de contexto](../../assets/originals/535c3b21de993e5ab2ace21d64a696807ad3567ba504e4046f3f34f02fd2bba9.png)
+
+```text
+Jessica, [2026.12.22 11:46]
+Senão vamos perder os rendimentos de hoje
+
+Fernando, [2026.12.22 11:46]
+[ Vídeo ]
+
+Fernando, [2026.12.22 11:46]
+Meus agradecimentos a Sónia do grupo do agente Jean, pelo carinho e pelo lindo mimo que nos ofereceu na loja de Carnaxide! Estes gestos me movem a continuar sendo 100% proativo a ajudar sempre quem nos procura! Minha Gratidão e da equipa TIMI Carnaxide, Sónia és uma querida, continue sempre com este bom humor e sentido de equipa e crescimento. Deus abençoe sempre seus caminhos! 🙏
+
+Fénix Infinity, [2026.12.22 11:46]
+Gente linda têm aqui: 
+
+https://timilqe.com/ 
+
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com 
+
+Por favor, copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+
+Fernando, [2026.12.22 11:46]
+[ Foto ]
+
+Tiago Mariano, [2026.12.22 11:47]
+tem uma mensagem galera tem que entrar nela primeiro se não realmente não vai conseguir.
+
+Emanuel Q, [2026.12.22 11:47]
+não funciona
+
+Emanuel Q, [2026.12.22 11:47]
+[ Foto ]
+
+TIMI, [2026.12.22 11:47]
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/94424def743ee0594eb0863d4e1bff2b6b2af96fd25ce9aba9925a29aa15f7df.png)
+[Contexto 2](../../assets/originals/34eac0bc3db0a6424ccb0391b0a928c14d7bf2ea737cffb70058dec27bdbb1c1.png)
+[Contexto 3](../../assets/originals/fced72a5adb11205dc336509fa6bb9c2d8a0303821100b8214042624459bfa44.png)
+[Contexto 4](../../assets/originals/7c23a633995427bc2bb00da32d4c73ad2c68b302d0dfa65b490c1ea23dbf6b4b.png)
+[Contexto 5](../../assets/originals/af230fa733401630d998e544c372277d3c847794c1c997421cb2798737382c6d.png)
+[Contexto 6](../../assets/originals/66074c3ec1e9d4790fcded7ecfbd6f4b110fda6cd88d7d83cb41edfdd82cae45.png)
+[Contexto 7](../../assets/originals/564fa358073594683fc714fd5e6956f347aaa0c0b12759c18ae6379030b94007.png)
+[Contexto 8](../../assets/originals/535c3b21de993e5ab2ace21d64a696807ad3567ba504e4046f3f34f02fd2bba9.png)
+
+## Bloco 308
+
+[Imagem de contexto](../../assets/originals/94499a65ad60d21f491bec3b8b1f164b1614437c3f431f9574ea10d10f8b81cf.png)
+
+```text
+edu, [2026.12.22 11:46]
+[ Foto ]
+
+Jadhy, [2026.12.22 11:46]
+[ Foto ]
+
+Pedro, [2026.12.22 11:46]
+Mesmo com este, não consigo
+
+Jessica, [2026.12.22 11:46]
+A TIMI poderia habilitar as bicicletas de quem não está conseguindo acessar a página para habilitar o código
+
+Jadhy, [2026.12.22 11:46]
+[ Foto ]
+
+Jessica, [2026.12.22 11:46]
+Senão vamos perder os rendimentos de hoje
+
+Fernando, [2026.12.22 11:46]
+[ Vídeo ]
+
+Fernando, [2026.12.22 11:46]
+Meus agradecimentos a Sónia do grupo do agente Jean, pelo carinho e pelo lindo mimo que nos ofereceu na loja de Carnaxide! Estes gestos me movem a continuar sendo 100% proativo a ajudar sempre quem nos procura! Minha Gratidão e da equipa TIMI Carnaxide, Sónia és uma querida, continue sempre com este bom humor e sentido de equipa e crescimento. Deus abençoe sempre seus caminhos! 🙏
+
+Fénix Infinity, [2026.12.22 11:46]
+Gente linda têm aqui: 
+
+https://timilqe.com/ 
+
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com 
+
+Por favor, copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/535c3b21de993e5ab2ace21d64a696807ad3567ba504e4046f3f34f02fd2bba9.png)
+[Contexto 2](../../assets/originals/737c64462e1fc1ae20b65114f85381685e398b044792fc76abf342271a2b2ce9.png)
+[Contexto 3](../../assets/originals/247a83be2df2a4ddc35530497bce89d9d6978ffb885fd5799b0084466da78629.png)
+[Contexto 4](../../assets/originals/a9ec63e68c798b2313477f6bcc47deec360a0c7835a99e78f7e19bffafb1dc76.png)
+[Contexto 5](../../assets/originals/6451ed04baa030af7b20212cec158d6ed50268b1a0ec9081a5e7b7daec056056.png)
+[Contexto 6](../../assets/originals/0e16b315bbbd242cb8ff707833093335377130a611d3737fe6fd6fabe869a68d.png)
+[Contexto 7](../../assets/originals/02fd03c7e7a475d398dfbbc8626a8c9452b4a7f81e2593abd56f14d71528696f.png)
+[Contexto 8](../../assets/originals/94499a65ad60d21f491bec3b8b1f164b1614437c3f431f9574ea10d10f8b81cf.png)
+
+## Bloco 309
+
+[Imagem de contexto](../../assets/originals/a7ba0891c6b11d90f53fabfbef2bbfc1f1226c39e8b63817e82e9905baf39e6b.png)
+
+```text
+Guilhermina, [2026.12.22 11:44]
+[ Foto ]
+
+Rosimeire, [2026.12.22 11:44]
+O meu agradecimento também à minha líder Raquel Raimundo. Obrigada e gratidão por tudo 🙏
+
+Laura Melo, [2026.12.22 11:44]
+Não estou
+
+Ramos, [2026.12.22 11:44]
+Bom dia
+O meu não está funcionando
+
+Djeka, [2026.12.22 11:45]
+Ainda não consegui
+
+Israel Montes, [2026.12.22 11:45]
+Eu tbm n
+
+paulo h, [2026.12.22 11:45]
+O meu tmb não funciona
+
+Jessica, [2026.12.22 11:45]
+Ainda continuo sem habilitar o código
+
+Eunice, [2026.12.22 11:46]
+Tbm n estou a conseguir
+
+Luciano, [2026.12.22 11:46]
+[ Foto ]
+
+edu, [2026.12.22 11:46]
+[ Foto ]
+
+Jadhy, [2026.12.22 11:46]
+[ Foto ]
+
+Pedro, [2026.12.22 11:46]
+Mesmo com este, não consigo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/94499a65ad60d21f491bec3b8b1f164b1614437c3f431f9574ea10d10f8b81cf.png)
+[Contexto 2](../../assets/originals/a1ea3bb9fc4198588a2dac8da02f992c8a9b234148300ba76d410abf9a8aefd6.png)
+[Contexto 3](../../assets/originals/925f9c197afc7d4e32ee2d18f6527bc3f0617d71f9f1371354b054aa890fb56f.png)
+[Contexto 4](../../assets/originals/7f0a3b85939e8b8615262aea6613da0cb9eecdde5eabde58b16341b9632f130a.png)
+[Contexto 5](../../assets/originals/01210437140001c472341dd2fdca0caa0eae424605ef1484416e52347aaa04ed.png)
+[Contexto 6](../../assets/originals/ac962cdbc728b59492163747b7262113022d35a0499f3e1544743e931878adf4.png)
+[Contexto 7](../../assets/originals/861889ea0ff5d6bfd63116c4b6acad0dfe5504c2856063b173c479052ff6381a.png)
+[Contexto 8](../../assets/originals/17b54f8579e4176bb8b62aa4f6bec14f3710dbc3616668d39a910042c1747c27.png)
+[Contexto 9](../../assets/originals/a7ba0891c6b11d90f53fabfbef2bbfc1f1226c39e8b63817e82e9905baf39e6b.png)
+
