@@ -1,0 +1,666 @@
+# TIMI Mall
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/82fee8b1b5f0e69f1d4aebe7d08085fdc01c3bfeae72e593b4cd78bdb03276e4.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.22 23:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 23:19]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 23:19]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/82fee8b1b5f0e69f1d4aebe7d08085fdc01c3bfeae72e593b4cd78bdb03276e4.png)
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/162b85a4ac74272d5298c85d4a3628955e216b43d156ccb52275b649c46b0f9f.png)
+
+```text
+Simoes1974, [2026.12.22 22:37]
+[ Foto ]
+
+Francisca, [2026.12.22 22:42]
+[ Arquivo : vft8987065473620300561.jpeg ]
+
+Aldo1x2, [2026.12.22 22:52]
+votos pro Theodore
+
+D. Reis, [2026.12.22 23:03]
+Theodore sempre 😎
+
+Victor De Avila, [2026.12.22 23:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 23:09]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.22 23:09]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+TIMI Mall — Administrador, [2026.12.22 23:10]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.22 23:10]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.22 23:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 23:19]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 23:19]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/82fee8b1b5f0e69f1d4aebe7d08085fdc01c3bfeae72e593b4cd78bdb03276e4.png)
+[Contexto 2](../../assets/originals/757bbde2b4e691bdd2ddbdfe2f5ce48778490be47c81404019a2559d264bf9d8.png)
+[Contexto 3](../../assets/originals/939ce36f67169d6cf08e319aa54f18d08ea9bcb6aba0d9421a4e85a3b85db4f9.png)
+[Contexto 4](../../assets/originals/1efdd8a7104902431d38c80ef90e7cc56562f900942e500c425dcb96b1c8c3f3.png)
+[Contexto 5](../../assets/originals/64c615cbe792db204fbeb13474fda9b21dac9f38c38dadbe8a84ef4774bf1707.png)
+[Contexto 6](../../assets/originals/ae50f9d0aae89da039a29a12d415cc64276e3ba39c0edb23a1516e0ee63f45fd.png)
+[Contexto 7](../../assets/originals/09725ea0a94438ab4a62f76e01e4065c7b16b1406d0edac9e9c18c6b8b718dc8.png)
+[Contexto 8](../../assets/originals/162b85a4ac74272d5298c85d4a3628955e216b43d156ccb52275b649c46b0f9f.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/82d2c895ba52250fc0a3caef4c0aabd8fd7c0982ca29927368e659c1ac7b2377.png)
+
+```text
+Conceição, [2026.12.22 21:44]
+[ Foto ]
+
+Eliana, [2026.12.22 21:50]
+[ Foto ]
+
+Carvalho, [2026.12.22 21:57]
+[ Foto ]
+
+Carvalho, [2026.12.22 21:57]
+Hoje consegui comprar meu pacote de boas vindas da Timi mall por tempo limitado e mesmo no limite 🤣🤣🤣
+
+Campos, [2026.12.22 21:58]
+Apoio gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Isto não será apenas uma demonstração de ap
+
+costa, [2026.12.22 22:01]
+👏👏👏👏👏
+
+bruno silva, [2026.12.22 22:34]
+Boa noite
+
+Neusa, [2026.12.22 22:35]
+[ Foto ]
+
+Simoes1974, [2026.12.22 22:37]
+[ Foto ]
+
+Francisca, [2026.12.22 22:42]
+[ Arquivo : vft8987065473620300561.jpeg ]
+
+Aldo1x2, [2026.12.22 22:52]
+votos pro Theodore
+
+D. Reis, [2026.12.22 23:03]
+Theodore sempre 😎
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a57fcd3d6bff656da6d0daaa8126898a17c027a6b47c23be1561f107d5aadde0.png)
+[Contexto 2](../../assets/originals/8b9175548db473195b11eea6befe5feaa1e4a8632cd2b82328a8448372f45fe8.png)
+[Contexto 3](../../assets/originals/65dd0cb7738d7104824f2a7909cc765db9985ac2aa978d9c74aa061a057dc422.png)
+[Contexto 4](../../assets/originals/44feb26a02dae6685fd3e7c40350fcf315a8b9622cc76698973c23121cbe4c7c.png)
+[Contexto 5](../../assets/originals/05b3c76df1bf810f5e17e5d96edaaa2c361614c9f3cb22f2fc1d4654a6053749.png)
+[Contexto 6](../../assets/originals/95784b084c94f580c08f4220bbfca8cc24dc50f49556f59e1de27bf63d280450.png)
+[Contexto 7](../../assets/originals/57c54091e02109269c6305a2a83cf66bb0328f5f3dbd07f4f14439eca9cb801c.png)
+[Contexto 8](../../assets/originals/82d2c895ba52250fc0a3caef4c0aabd8fd7c0982ca29927368e659c1ac7b2377.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/e647fa0ebd72bec2fc57deb9fb57578ed520a280884ab352edb0ed242aedd20a.png)
+
+```text
+Cardoso, [2026.12.22 21:33]
+[ Foto ]
+
+Aguilar, [2026.12.22 21:36]
+[ Foto ]
+
+Cardoso, [2026.12.22 21:36]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Eunice, [2026.12.22 21:40]
+👏👏
+
+frances, [2026.12.22 21:41]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:42]
+[ Foto ]
+
+Conceição, [2026.12.22 21:44]
+[ Foto ]
+
+Eliana, [2026.12.22 21:50]
+[ Foto ]
+
+Carvalho, [2026.12.22 21:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/82d2c895ba52250fc0a3caef4c0aabd8fd7c0982ca29927368e659c1ac7b2377.png)
+[Contexto 2](../../assets/originals/97ea911a64219988975c848b43715f6c5a006386543f687afdac9cd247870a5f.png)
+[Contexto 3](../../assets/originals/c0391a87aba1abca3560024247299ecf6c18016a055c2714405b6bcdce003247.png)
+[Contexto 4](../../assets/originals/59c667e5025095d04cb2586cc89e963ea690bc128e62e8d1e578809a2a9cb9bc.png)
+[Contexto 5](../../assets/originals/79d2b6c84a3d7bc19e524ae38f821908aa1d9ab9720f89e73bce789e7b33d895.png)
+[Contexto 6](../../assets/originals/6de6b3a0f3d7daa13ef71811214c9e0f2f8296d675c7740f1bb39d622052272f.png)
+[Contexto 7](../../assets/originals/85596af4bef13423b0dd677ae6eb379cb4d58b8072c0a7a5d815ae1065e17017.png)
+[Contexto 8](../../assets/originals/e647fa0ebd72bec2fc57deb9fb57578ed520a280884ab352edb0ed242aedd20a.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/ba13c80b10211efe04925f4744719c850f14c5fdf7026cac201efaa8b5984010.png)
+
+```text
+Natasha, [2026.12.22 20:49]
+Tenho sempre dito aos membros da minha equipa que devem preparar antecipadamente fundos suficientes, para que ninguém perca o horário de compra.
+
+Monteiro, [2026.12.22 20:53]
+Olá a todos! Sou a Vera.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI Mall — Administrador, [2026.12.22 21:04]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.22 21:04]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+Victor De Avila, [2026.12.22 21:08]
+[ Foto ]
+
+Semedo, [2026.12.22 21:11]
+Olá a todos! Sou a João.
+
+Hoje, consegui ajudar o meu colega de equipa Vera a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Roberto, [2026.12.22 21:15]
+amanhã vai dar para investir na mall?
+
+Roberto, [2026.12.22 21:16]
+pois a carteira polygon está suspensa para carregamento
+
+Victor De Avila, [2026.12.22 21:16]
+A promoção do colete acabou hoje, mas vão ter outros produtos pra você investir
+
+TIMI Mall — Administrador, [2026.12.22 21:20]
+Atenção, parceiros: a compra do pacote de boas-vindas para novos membros desta edição já terminou, o que significa que esta atividade chegou ao fim. Os parceiros que não conseguiram comprar devem aguardar o próximo produto com benefícios ou consultar outros produtos da loja TIMI.
+
+Podem também conhecer em detalhe as vantagens da loja TIMI.
+
+Cardoso, [2026.12.22 21:33]
+[ Foto ]
+
+Aguilar, [2026.12.22 21:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e647fa0ebd72bec2fc57deb9fb57578ed520a280884ab352edb0ed242aedd20a.png)
+[Contexto 2](../../assets/originals/5d695c1deeff08304dd5ed4afc65b7041dc2cf5eb0c8345cb5f403e7804e3f88.png)
+[Contexto 3](../../assets/originals/509a494c87cb239267211e0c618b3449b30bff9e4688397e6266e42704b55813.png)
+[Contexto 4](../../assets/originals/33e10592081610265f8dec48cf6cb16008fd43817ea1fec3ce879700214468d9.png)
+[Contexto 5](../../assets/originals/629a3c8b0e9b74d6e8ea1a61bc50174546fa08864fd0f2718c2200493f4c956b.png)
+[Contexto 6](../../assets/originals/1f43ac46546cf050a4025c27c85c55683641ba3efd29fee180b6deb17137cefe.png)
+[Contexto 7](../../assets/originals/b7fd936223917410116f5ad5863f15d8ee0fb8b95685d27cd5012672390e951f.png)
+[Contexto 8](../../assets/originals/ba13c80b10211efe04925f4744719c850f14c5fdf7026cac201efaa8b5984010.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/a24a2bafbb1e081dea5fa90cf17e2256adb9ff669dd0cce33a52e96fdd6e3220.png)
+
+```text
+Alex Novais, [2026.12.22 20:42]
+Feito com sucesso 🚀
+
+Lopes, [2026.12.22 20:43]
+[ Foto ]
+
+Fraldas, [2026.12.22 20:43]
+https://my.okx.com/pt-pt/join/7JXPMXRH?utm_content=fromreferral
+
+Lopes, [2026.12.22 20:43]
+queria agradecer ao Theodore pela prenda que me deu hoje.  fiz anos hoje e pagou me o bolo de aniversário. um grande obrigado Theodore abraço.
+
+Natasha, [2026.12.22 20:44]
+O administrador tem sempre avisado a todos que devem preparar os fundos com antecedência, para evitar perder o horário de compra. Por isso, não pode culpar os outros.
+
+TIMI Mall — Administrador, [2026.12.22 20:45]
+Como já comprou outros produtos, já não pode continuar a comprar produtos com benefícios.
+
+Conceição, [2026.12.22 20:45]
+[ Foto ]
+
+Martim, [2026.12.22 20:46]
+[ Foto ]
+
+Martim, [2026.12.22 20:46]
+Acabei de concluir a recarga mas já não consigo comprar penso que isto é muito injusto 🤔🤔
+
+Hugo, [2026.12.22 20:47]
+Não estou a culpar ninguém; estou apenas um pouco descontente. É realmente uma pena ter perdido assim a oportunidade de comprar.
+
+Natasha, [2026.12.22 20:49]
+Tenho sempre dito aos membros da minha equipa que devem preparar antecipadamente fundos suficientes, para que ninguém perca o horário de compra.
+
+Monteiro, [2026.12.22 20:53]
+Olá a todos! Sou a Vera.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI Mall — Administrador, [2026.12.22 21:04]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.22 21:04]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba13c80b10211efe04925f4744719c850f14c5fdf7026cac201efaa8b5984010.png)
+[Contexto 2](../../assets/originals/279700536eb3b1f5e0c099073bfbfeda209cbdce9dfd7c7ea1745c4d9f9fb38b.png)
+[Contexto 3](../../assets/originals/c5509b5fb0db6afad11eb728592cb1a0905e74ecf74c87e80b6c3b68efcc45e2.png)
+[Contexto 4](../../assets/originals/a4a10c6a76a3ffaa7974cd91a9bcac2a5fcde31b9896edc4b34ee95e3d930d3a.png)
+[Contexto 5](../../assets/originals/11aa6ff9efb3f8ab8acca8dcc9fb08c29f77b275ffc7fe9847e4e3a020dfe218.png)
+[Contexto 6](../../assets/originals/6f88e4134c90c57d9ae0b46e1dd2335aa761a2a4d77b0fc6e517b88d8d38ce64.png)
+[Contexto 7](../../assets/originals/d3366391eaa24974403caf6e9e44697acf780e8afb6d178b6c29228564b3c153.png)
+[Contexto 8](../../assets/originals/a24a2bafbb1e081dea5fa90cf17e2256adb9ff669dd0cce33a52e96fdd6e3220.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/015cba1df045fce8a3fe97864d6635551ab4b0168362f7d77970e810e89570ab.png)
+
+```text
+Bermudo, [2026.12.22 20:35]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:39]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:39]
+🔥🔥🔥Atenção, parceiros: a compra do pacote de boas-vindas para novos membros desta edição já terminou, o que significa que esta atividade chegou ao fim. Os parceiros que não conseguiram comprar devem aguardar o próximo produto com benefícios ou consultar outros produtos da loja TIMI.
+
+Podem também conhecer em detalhe as vantagens da loja TIMI.
+
+Hugo, [2026.12.22 20:41]
+Acabei de depositar os fundos, mas descobri que já não posso comprar. Considero que isto não é justo.
+
+Galvão, [2026.12.22 20:41]
+[ Foto ]
+
+Galvão, [2026.12.22 20:41]
+Porque é que já não consigo comprar
+
+Alex Novais, [2026.12.22 20:41]
+[ Foto ]
+
+Alex Novais, [2026.12.22 20:42]
+Feito com sucesso 🚀
+
+Lopes, [2026.12.22 20:43]
+[ Foto ]
+
+Fraldas, [2026.12.22 20:43]
+https://my.okx.com/pt-pt/join/7JXPMXRH?utm_content=fromreferral
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ea3d26ca2fb497dcc31d479f14f78160d4f6b3a630a0e1a5907c7e7a99b27fb.png)
+[Contexto 2](../../assets/originals/a1c280e12fcb3e721359852457ee19d058d87056e1c27d3e02252d973fa42f5c.png)
+[Contexto 3](../../assets/originals/639fb8b59179b1089fa0856405dc995a28852ef0bc56700f41908f0656ab733d.png)
+[Contexto 4](../../assets/originals/0890b5f27d2721cda0e9ec8d0c3844593fe9a046b62a9e895be6c81fe21fd239.png)
+[Contexto 5](../../assets/originals/cff1228ebec8be452d9c7510d2cdab31179c49c2b84bfda122b3896d2149109c.png)
+[Contexto 6](../../assets/originals/797dac3d91f2cf39e5bf58d520f407c48432db9dfdeec61c14ae761ee1ff69a6.png)
+[Contexto 7](../../assets/originals/e7ec6b3130cf84b2a2e8ca331f5c4acb737244243747336016f0b0d20d38ba05.png)
+[Contexto 8](../../assets/originals/015cba1df045fce8a3fe97864d6635551ab4b0168362f7d77970e810e89570ab.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/e06949b9bd495da084f945f4099bce567b6d264bed0bdf5d99ebc7e5b6b13308.png)
+
+```text
+Josi, [2026.12.22 20:32]
+[ Foto ]
+
+Giullia Vida, [2026.12.22 20:32]
+[ Foto ]
+
+Giullia Vida, [2026.12.22 20:33]
+Eu Apoio o Alexey ser o melhor gestor do ano
+
+Fernando, [2026.12.22 20:34]
+Desculpa, mas o melhor deste ano será Theodore.
+
+Erika Moraes, [2026.12.22 20:34]
+Eu Apoio o Alexey ser o melhor gestor do ano
+
+Callifo, [2026.12.22 20:35]
+[ Foto ]
+
+Callifo, [2026.12.22 20:35]
+[ Foto ]
+
+Bermudo, [2026.12.22 20:35]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/015cba1df045fce8a3fe97864d6635551ab4b0168362f7d77970e810e89570ab.png)
+[Contexto 2](../../assets/originals/b5f7b0cf3277bc2492eb10649f2e87be229ea41cf4b889e01636ac73e162bcc3.png)
+[Contexto 3](../../assets/originals/9d6fce00c0a35b712c1f30ee307094aa2c116427c64b0ee3bf407e5f61c15b84.png)
+[Contexto 4](../../assets/originals/4cfc36b57fa2324fc8a9fda4503c895b6ae09473a06eab1912285b3d9135dc69.png)
+[Contexto 5](../../assets/originals/e2f4b5a82858b45d3fe52010c0756ead066719cf22c9acb482277025c098b834.png)
+[Contexto 6](../../assets/originals/2a271165735fc2663ae42e30bca940b4aaf4d6a7cf8334e9803f3734597af933.png)
+[Contexto 7](../../assets/originals/5bd3cd384c6f89d239592f203b7f4f7812089b5e603f32244977ed5c681e7695.png)
+[Contexto 8](../../assets/originals/e06949b9bd495da084f945f4099bce567b6d264bed0bdf5d99ebc7e5b6b13308.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/994cc368194e69dc2d81ca40dec7007285ce34df8840a0e13c82396001ef6a33.png)
+
+```text
+Luis Quintas, [2026.12.22 20:27]
+[ Foto ]
+
+Campos, [2026.12.22 20:27]
+[ Foto ]
+
+Helena, [2026.12.22 20:29]
+[ Foto ]
+
+Douglas, [2026.12.22 20:29]
+[ Foto ]
+
+Isaac Pimpao, [2026.12.22 20:30]
+[ Foto ]
+
+Josi, [2026.12.22 20:32]
+[ Foto ]
+
+Giullia Vida, [2026.12.22 20:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e06949b9bd495da084f945f4099bce567b6d264bed0bdf5d99ebc7e5b6b13308.png)
+[Contexto 2](../../assets/originals/332277be1ad9fcaaecf1c12f25edbb8ef12a847a2aec82bf86cd511112f71f05.png)
+[Contexto 3](../../assets/originals/0fdd31ad36c72fe1d56b7372957104023f0d5252e6da30383fd4d9b2073d2ae5.png)
+[Contexto 4](../../assets/originals/655cba961693c1f241b46386debd7a3f929c07be76782214df4243a6e63c445b.png)
+[Contexto 5](../../assets/originals/a4c094c5e3a00e7db9a683132c8df5987f96b5ed2e91b5c3552616eaa4b28029.png)
+[Contexto 6](../../assets/originals/f1a93afb7872598d582d7223884cea5e4bfe7d85dd895a7a28771d6d010a18b4.png)
+[Contexto 7](../../assets/originals/261207c994f4b4c718f65e5e4453e79c21fc0e693f0745c0ade70ec087c038e0.png)
+[Contexto 8](../../assets/originals/994cc368194e69dc2d81ca40dec7007285ce34df8840a0e13c82396001ef6a33.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/aa173d490544d6a67b66d3af4ab509af822db9e9bee10e15f86c75a9072552f9.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.22 20:24]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.22 20:25]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:25]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas e 95 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Hoje é a última vez; quando as vagas forem preenchidas, esta campanha de benefícios termina.
+
+ARL &ALA&JP, [2026.12.22 20:25]
+muito agradecido pelo suporte
+
+Delfina, [2026.12.22 20:25]
+[ Foto ]
+
+Antonio, [2026.12.22 20:26]
+[ Foto ]
+
+Antonio, [2026.12.22 20:26]
+primeiro investimento na timi mall
+
+Luis Quintas, [2026.12.22 20:27]
+[ Foto ]
+
+Campos, [2026.12.22 20:27]
+[ Foto ]
+
+Helena, [2026.12.22 20:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/994cc368194e69dc2d81ca40dec7007285ce34df8840a0e13c82396001ef6a33.png)
+[Contexto 2](../../assets/originals/67099e9ee32ef42fc6a9d738652ea770f29a569bf1fcb234d4319ce74df35872.png)
+[Contexto 3](../../assets/originals/870ba6e8d90ca07fd9f6d7358d29caf29bd956ebe1ac7e08cb1f3b9ed35a2f45.png)
+[Contexto 4](../../assets/originals/7021c4c0779ee352dea032c8b5aa571fae42413d22a17b7756fa251bfc439a60.png)
+[Contexto 5](../../assets/originals/1f59699d60817dc6fa168ee7261f3658c53f86276b1fe2e4be1598c5b83bd055.png)
+[Contexto 6](../../assets/originals/29f9b24c1134988bf5c3672569a1d0cbd612db0e9ea783823f20b0b235a3e73d.png)
+[Contexto 7](../../assets/originals/0f2597c14eb6da4841e78848693541a64a356b6f44c92d83c04e39ac2479fede.png)
+[Contexto 8](../../assets/originals/aa173d490544d6a67b66d3af4ab509af822db9e9bee10e15f86c75a9072552f9.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/2d2badad5943ffcc90bc647a967d4cd43abe568303287671df91e164391c5e49.png)
+
+```text
+Douglas, [2026.12.22 20:22]
+[ Foto ]
+
+Douglas, [2026.12.22 20:22]
+[ Foto ]
+
+Helena, [2026.12.22 20:22]
+[ Foto ]
+
+Miguel, [2026.12.22 20:23]
+[ Foto ]
+
+Miguel, [2026.12.22 20:23]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:24]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.22 20:25]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:25]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas e 95 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Hoje é a última vez; quando as vagas forem preenchidas, esta campanha de benefícios termina.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0fe643a46c70aa0b4485e63669b3eb6a3a1176b22d277ea8b258be7ba646827e.png)
+[Contexto 2](../../assets/originals/1f74e1c565b38febaaf072d40360407376a804414b4b48f935d9bda30ec8551b.png)
+[Contexto 3](../../assets/originals/bc5b91a57907cf2a7cb22acbf751ff5a31f730198de4c1d228393baba22277f0.png)
+[Contexto 4](../../assets/originals/9dd404d6c668c751f3a3f4b58113307bbdf0c15d2c9a9c86f9b0bedba0cc1cd3.png)
+[Contexto 5](../../assets/originals/fc6b00494a0920083d35f685d349e5b87ace6850983614ab91e91e711467170e.png)
+[Contexto 6](../../assets/originals/95972115efce00ea148593107c93484b84ebe7327419f8fceba01f2bb1f24183.png)
+[Contexto 7](../../assets/originals/0030fcc9106c88438036aff70fe1a98d563cffa1f4231c37480f59ecc920d455.png)
+[Contexto 8](../../assets/originals/2d2badad5943ffcc90bc647a967d4cd43abe568303287671df91e164391c5e49.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/b4484579e245259733954e33585cb6006ff60dd7c8b82dc230f7ed5c808c7eca.png)
+
+```text
+Felismina, [2026.12.22 20:16]
+[ Foto ]
+
+cris, [2026.12.22 20:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:18]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:18]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas e 88 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Hoje é a última vez; quando as vagas forem preenchidas, esta campanha de benefícios termina.
+
+Tiago, [2026.12.22 20:19]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.22 20:21]
+alguém está com problema para sacar o investimento da TIMI MALL ?
+
+Douglas, [2026.12.22 20:22]
+[ Foto ]
+
+Douglas, [2026.12.22 20:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d2badad5943ffcc90bc647a967d4cd43abe568303287671df91e164391c5e49.png)
+[Contexto 2](../../assets/originals/04142ceace146bc040c4fce3976a0d4279ff57d035454518d88baa20b3768ced.png)
+[Contexto 3](../../assets/originals/4fea86bd8a54dabf6413d3ad15e6c2c6eb3ae71ce18a0e7904d10fcdfa50d88b.png)
+[Contexto 4](../../assets/originals/1f8b646ef50f06befea8175b5b018fccd3ae17dffa75d51160ab767d8ea55910.png)
+[Contexto 5](../../assets/originals/cfdc144195a766a414e0f511a5e51e1c72e94a342dba1783e296fe7a193c7831.png)
+[Contexto 6](../../assets/originals/f025e21c9221f26ab050e5ed1e550cb6952f140ef57b6501d0e1d868ea899de3.png)
+[Contexto 7](../../assets/originals/bb4cab2c23e1dec4a260672441ba86f0325130be03f1c6663fe848cc0d8c4c0a.png)
+[Contexto 8](../../assets/originals/b4484579e245259733954e33585cb6006ff60dd7c8b82dc230f7ed5c808c7eca.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/645cae8cfcccf9073d3bf15f541ad5e4cd2df4a80292cacc7818520f22a95fe9.png)
+
+```text
+Victor De Avila, [2026.12.22 20:13]
+[ Foto ]
+
+Victor De Avila, [2026.12.22 20:14]
+Não sei o q ele fez mas consegui efetuar a compra mesmo sem o código
+
+TIMI Mall — Administrador, [2026.12.22 20:14]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:14]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas e 58 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Hoje é a última vez; quando as vagas forem preenchidas, esta campanha de benefícios termina.
+
+Luis Quintas, [2026.12.22 20:14]
+[ Vídeo ]
+
+Luis Quintas, [2026.12.22 20:15]
+Acabei por fazer meu investimento no TIMI MALl 500 USD
+
+André, [2026.12.22 20:16]
+[ Foto ]
+
+Felismina, [2026.12.22 20:16]
+[ Foto ]
+
+cris, [2026.12.22 20:17]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b4484579e245259733954e33585cb6006ff60dd7c8b82dc230f7ed5c808c7eca.png)
+[Contexto 2](../../assets/originals/dea2be4ed11cb76ab786a3c19514dfe1a867abd26bb3d7d56023e846f78217e3.png)
+[Contexto 3](../../assets/originals/f3c1f1ca3fae2bcda0c179a592f402409f0b8497f2ce9329cbcfe81dd0eed208.png)
+[Contexto 4](../../assets/originals/05998edbb351876229996e5b9a9bb984b239920457a8068bf1bc2e1258e64e86.png)
+[Contexto 5](../../assets/originals/876cebc986a2dd5c1bd01901ff000cc43e87799b5bbfcf74b865bedfbbf18776.png)
+[Contexto 6](../../assets/originals/dd4d687b1b3596b08920a710c9adf6193eb7435c1a42cf1d635d56404858b006.png)
+[Contexto 7](../../assets/originals/cedbba3047a3f98796203841564804dd531a1b25ad91d9b951d270b6089d4f10.png)
+[Contexto 8](../../assets/originals/645cae8cfcccf9073d3bf15f541ad5e4cd2df4a80292cacc7818520f22a95fe9.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/39d6ed26aaaaba2a65240a61bc7fb5e80e6b53af1f606663426210abc7f4b3af.png)
+
+```text
+Victor De Avila, [2026.12.22 20:13]
+PRA QUEM TÁ COM PROBLEMA, FALEM COM O ORION! FALEI E DEU CERTOOO
+
+Victor De Avila, [2026.12.22 20:13]
+[ Foto ]
+
+Victor De Avila, [2026.12.22 20:14]
+Não sei o q ele fez mas consegui efetuar a compra mesmo sem o código
+
+TIMI Mall — Administrador, [2026.12.22 20:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/39d6ed26aaaaba2a65240a61bc7fb5e80e6b53af1f606663426210abc7f4b3af.png)
+
