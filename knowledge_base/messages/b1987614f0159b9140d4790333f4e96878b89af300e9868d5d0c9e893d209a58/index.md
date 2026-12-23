@@ -10073,3 +10073,236 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eb47f96192b3af112864aeb7ad1a352e4d0f389d7f8aa8d53f182a00d71868ac.png)
 [Contexto 8](../../assets/originals/e01c3573b71c10a6cb25853a3f376b7a3d6be38d3c04ace925fff1858b18947f.png)
 
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/e07400d75218e9f50cb2010443fd0063301f780695d142542b11ac6de826676c.png)
+
+```text
+TIMI, [2026.12.22 15:39]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+Manoel, [2026.12.22 15:42]
+👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏
+
+Pedrosuker, [2026.12.22 15:43]
+[ Foto ]
+
+Pedrosuker, [2026.12.22 15:43]
+[ Foto ]
+
+Pedrosuker, [2026.12.22 15:44]
+consegui o meu terceiro parceiro, comprou o T4 e recebi a respectiva recompensa, gratidão à TIMI e ao Theodore
+
+Denis Cabral, [2026.12.22 15:44]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 15:44]
+Hoje à noite, às 19h30, teremos uma transmissão em direto especial, com uma entrevista exclusiva a João Cruz — o proprietário da primeira loja 4S da TIMI!
+
+Esta é uma oportunidade de conhecer de perto a experiência de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+📌 Horário da transmissão em direto: 22 de dezembro de 2026 (terça-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Denis Cabral, [2026.12.22 15:44]
+timiswn.com 
+timivzm.com 
+timiyia.com
+timiskd.com
+timiigc.com 
+timikeb.com 
+timihqs.com
+timiwvy.com
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+Denis Cabral, [2026.12.22 15:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e01c3573b71c10a6cb25853a3f376b7a3d6be38d3c04ace925fff1858b18947f.png)
+[Contexto 2](../../assets/originals/d1a570bf0199ea3ee1c8911f85ea7f7f488b3d064c15e9f9a11236c3679349f8.png)
+[Contexto 3](../../assets/originals/98af0fec2bb8d225adb5f0a6bfd68388eb28bec40f7006c2d3802f09e029aac5.png)
+[Contexto 4](../../assets/originals/f720a8615fe45bc0b189427869f219d8cf0ada4adf9ee9def15f31106a767037.png)
+[Contexto 5](../../assets/originals/2b1c841be098e02c091601301f58f751a1b4a1a2210d9a4897021154727f52dc.png)
+[Contexto 6](../../assets/originals/1ac4f30ee962b9912318fda7c7f02da6470dae8c6736392dd84a0ac9d2817488.png)
+[Contexto 7](../../assets/originals/fda17d3c4e8f73f372a40758e263b2ab703afc53c1454548b43697e545dd9d4d.png)
+[Contexto 8](../../assets/originals/e07400d75218e9f50cb2010443fd0063301f780695d142542b11ac6de826676c.png)
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/25f507b50eb345754900cbde528e27ee6249c449a27b63b84e106d71759ad674.png)
+
+```text
+Manuella Pollo, [2026.12.22 15:37]
+boa tarde a todos
+
+janete, [2026.12.22 15:37]
+boa tarde a todos do grupo
+
+TIMI--NO.08, [2026.12.22 15:38]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 15:38]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+
+TIMI, [2026.12.22 15:39]
+[ Vídeo ]
+
+TIMI, [2026.12.22 15:39]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+Manoel, [2026.12.22 15:42]
+👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏
+
+Pedrosuker, [2026.12.22 15:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e07400d75218e9f50cb2010443fd0063301f780695d142542b11ac6de826676c.png)
+[Contexto 2](../../assets/originals/64d12741d5dc4e8990b5918f6e6c5602badc8012d8f6402fd16049443e6cea55.png)
+[Contexto 3](../../assets/originals/3530769abf61ef956fbd6d6aac0b4459e2d586c3444f49196168d1b802fe0d9e.png)
+[Contexto 4](../../assets/originals/f12ba5d654b85ad3a442b6513611ffbeaea62c918d8977e531dd2a26ccc7e79e.png)
+[Contexto 5](../../assets/originals/69d6ff6ce9b70c4875e6cdb10dd867b29491a7b78f2730312d14464157fa64d1.png)
+[Contexto 6](../../assets/originals/ea47181d79caf7b75f1080a3b5d6d0e560d653342f70ca13725e61a969c7b9d7.png)
+[Contexto 7](../../assets/originals/99b95fed0cf99acd6d923f0fb8126fb20cc1b1c36c00968da74eaa3035fb2626.png)
+[Contexto 8](../../assets/originals/b7c878a8af1dc81600ece112024b532c74a940585f0ca46fee210ab2884a3534.png)
+[Contexto 9](../../assets/originals/25f507b50eb345754900cbde528e27ee6249c449a27b63b84e106d71759ad674.png)
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/cbce14f9c51dcc8bfb2ecbe02d8d3d1f9c9ef91da55d4230cc6e3bd64c16dbf8.png)
+
+```text
+TIMI--NO.08, [2026.12.22 15:22]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.22 15:22]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+
+Jesuine, [2026.12.22 15:25]
+👏🏻👏🏻
+
+Carlinda, [2026.12.22 15:30]
+Vê-se sempre toda a gente a organizar bons jantares para ajudar os novos amigos a conhecer o TIMI 👏🏻👏🏻
+
+Douglas, [2026.12.22 15:32]
+[ Vídeo ]
+
+Douglas, [2026.12.22 15:34]
+[ Vídeo ]
+
+TIMI, [2026.12.22 15:34]
+[ Foto ]
+
+TIMI, [2026.12.22 15:34]
+Hoje à noite, às 19h30, teremos uma transmissão em direto especial, com uma entrevista exclusiva a João Cruz — o proprietário da primeira loja 4S da TIMI!
+
+Esta é uma oportunidade de conhecer de perto a experiência de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+📌 Horário da transmissão em direto: 22 de dezembro de 2026 (terça-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Manuella Pollo, [2026.12.22 15:37]
+boa tarde a todos
+
+janete, [2026.12.22 15:37]
+boa tarde a todos do grupo
+
+TIMI--NO.08, [2026.12.22 15:38]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 15:38]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/25f507b50eb345754900cbde528e27ee6249c449a27b63b84e106d71759ad674.png)
+[Contexto 2](../../assets/originals/3138538e4621ac2572264adb0f7699a1c84380b486fd611f39e192d3712c01d5.png)
+[Contexto 3](../../assets/originals/9771734a5cb4bcb68bfd522678753bc374aa75993a5e521c91031b95cdc6bb01.png)
+[Contexto 4](../../assets/originals/5b1a50bf23f2a2f23e85e7965056f10c708382d5097496ed60e0fb00163f7957.png)
+[Contexto 5](../../assets/originals/d2d6303492a451814d7eae2807bb1da93408afac0e46ab92c133e0ba14f67b33.png)
+[Contexto 6](../../assets/originals/18e3e67f77442777d2b76f78ba5bf3a032440734211d12f5c72f154521013aba.png)
+[Contexto 7](../../assets/originals/0485985d84f6bc8f62f45f72c946376f69c6240268f5b4c21547ea142029517b.png)
+[Contexto 8](../../assets/originals/cbce14f9c51dcc8bfb2ecbe02d8d3d1f9c9ef91da55d4230cc6e3bd64c16dbf8.png)
+
