@@ -1184,3 +1184,209 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0b5829293258dfc92a3a6eb476a2289e8fecdc87d15baa1cd4bed487bb43a70b.png)
 [Contexto 8](../../assets/originals/b347d026214d3990e090837ac7fdabedcdddfbf6d2a08340361442751192d003.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/193f2216daa2e1f051108700584fe1976ab15127a63c83cbb5ff6b40563569b7.png)
+
+```text
+Márcio Santos, [2026.12.22 13:55]
+[ Foto ]
+
+Márcio Santos, [2026.12.22 13:55]
+Mais um parceiro feliz por receber sua prenda de natal.Que venham muitos mais parceiros para dividirmos juntos essa alegria 🙏
+
+Brito, [2026.12.22 13:59]
+Tudo se resolve, fala com o teu gestor e exponha a situação, com certeza ficará resolvido e não terás prejuízo nenhum
+
+Andrade, [2026.12.22 13:59]
+Mas aí foi por motivos de bloqueio do equipamento e não por prblma na plataforma…enfim, jaja isso se resolve, a noite a gnt tenta de novo…
+
+Junior Almeida, [2026.12.22 14:03]
+Verifique com seu gestor! Ele sempre ajuda
+
+Yuri Sá, [2026.12.22 14:04]
+🙏🏽
+
+keliane, [2026.12.22 14:04]
+[ Foto ]
+
+keliane, [2026.12.22 14:04]
+[ Foto ]
+
+Brito, [2026.12.22 14:06]
+Família, 
+Alguns membros da minha equipa não têm conseguido colocar a 🚳 a trabalhar
+
+Brito, [2026.12.22 14:06]
+Alguém aqui já teve auxílio?
+
+Brito, [2026.12.22 14:07]
+[ Foto ]
+
+Brito, [2026.12.22 14:07]
+Aparece assim
+
+svitlana, [2026.12.22 14:08]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b2c5772de2111df78e560a704f0868a335a767dc0e33619e264fbb35b52fe07c.png)
+[Contexto 2](../../assets/originals/f9ee9b4c2a4267c9286745cfbe9d2488eaa75ab503fe29961a53133ce542cb68.png)
+[Contexto 3](../../assets/originals/c34c9d452fe276fe9304f9e2147c158b89e4ddce5f8fb237a12a595b8904b8d5.png)
+[Contexto 4](../../assets/originals/32021c1e9e96dbc4c670182e31442ef409d74b7713e80d3d603ad6aac7081140.png)
+[Contexto 5](../../assets/originals/f8e2db4574de0fdccd337f40285060b7948182254bb75ee98ede5915dcac4c06.png)
+[Contexto 6](../../assets/originals/7ee881fb68a0bdfa6d541083c0936e369986c225470460bb8231310d7344e7e4.png)
+[Contexto 7](../../assets/originals/74928009aa202ae2635b840c0f79bc0a59efe0ab7a355af32d38e5001356977f.png)
+[Contexto 8](../../assets/originals/193f2216daa2e1f051108700584fe1976ab15127a63c83cbb5ff6b40563569b7.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/184355c74b2154a7ad536482c72aff7ddb48693c1874c23ff3e4e4e3616540f3.png)
+
+```text
+Yuri Sá, [2026.12.22 12:42]
+Alexey
+
+Yuri Sá, [2026.12.22 12:42]
+Essa atualização está a dar erro
+
+Yuri Sá, [2026.12.22 12:42]
+Só para avisar, caso eu n consiga meter a minha bicicleta à andar!
+Vou querer o meu rendimento diário na mesma
+
+Yuri Sá, [2026.12.22 12:42]
+Isso n tem nada haver comigo!
+Atualização devia ser feita na madrugada!
+
+N no horário do trabalho
+
+João Dias, [2026.12.22 12:48]
+[ Foto ]
+
+Andrade, [2026.12.22 12:53]
+Desculpe!
+És novo na Timi?
+Se sim, não se preocupe, ninguém tem prejuízo c a Timi
+Se não és novo na Timi, sabes mto bem q ninguém fica em prejuízo na Timi. Por tanto, sua msg é um pouco rude e desnecessária. E como líder de equipa ( suponho que seja, pois estás em um grupo de agentes) a sua postura é totalmente inadequada.
+
+Cris, [2026.12.22 12:59]
+👍
+
+Cris, [2026.12.22 13:01]
+Bom dia
+Temos que ter calma tudo será resolvido!!! e ninguém ficará a perder nada.
+
+Pedro Morais, [2026.12.22 13:13]
+Acho estranho sendo este grupo de agentes de ELITE , aparecerem pessoas com comentários desnecessários e já não falo que existem aqui agentes que nem imagens tem no perfil , é difícil entender estas situaçoes , mas eu não sou gestor !
+
+Repuche, [2026.12.22 13:44]
+[ Foto ]
+
+Yuri Sá, [2026.12.22 13:51]
+N sou novo!
+E sim, no prejuízo eu já fiquei sim!
+Por n conseguir meter a bicicleta à andar pq bloquearam sem motivo!
+
+E n tive o meu rendimento.
+
+Yuri Sá, [2026.12.22 13:51]
+👍🏼
+
+Márcio Santos, [2026.12.22 13:55]
+[ Foto ]
+
+Márcio Santos, [2026.12.22 13:55]
+Mais um parceiro feliz por receber sua prenda de natal.Que venham muitos mais parceiros para dividirmos juntos essa alegria 🙏
+
+Brito, [2026.12.22 13:59]
+Tudo se resolve, fala com o teu gestor e exponha a situação, com certeza ficará resolvido e não terás prejuízo nenhum
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21c324caafd88173349d85758269e7bf3757b8bf909470908bd01bd6109ab496.png)
+[Contexto 2](../../assets/originals/e6bbda6cb30ac08d9210cd0842b47a4812997adee3f89dc0eddccf37c3ff406b.png)
+[Contexto 3](../../assets/originals/272fb6bdc30cace3a245a04f50cbf81e49c86737d5f9401764db0c82f14c69f3.png)
+[Contexto 4](../../assets/originals/45134a94222f3a5a1fd51f550b4416b438bf45b80583d369a74e93b028c4a826.png)
+[Contexto 5](../../assets/originals/8c76d855800bb7f2d34e693e3a3a23b5c19b33df9b6375c3b60167b32125d112.png)
+[Contexto 6](../../assets/originals/2caf18811a25bdd47f86650de239efd8a98bb3ba64f83f83879aefa7242c1b3c.png)
+[Contexto 7](../../assets/originals/84bdcb1d16dbbc517572c85936e4e6f8ad81d13915d14547d64492edc790f4fc.png)
+[Contexto 8](../../assets/originals/184355c74b2154a7ad536482c72aff7ddb48693c1874c23ff3e4e4e3616540f3.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/055ccffb0328ff55bc5f8b6f47d226e66454dc74057a01fdddf3c23c80ac6152.png)
+
+```text
+Yuliia, [2026.12.22 11:34]
+[ Foto ]
+
+Yuliia, [2026.12.22 11:34]
+[ Foto ]
+
+Yuliia, [2026.12.22 11:35]
+❤️ Do fundo do coração, quero dizer um ENORME OBRIGADA por esta maravilhosa e inesquecível festa de Natal!
+
+Antes de mais, a minha sincera gratidão ao nosso MARAVILHOSO e melhor gestor, Theodore e Timi, pelo generoso financiamento, carinho e pela oportunidade de nos proporcionarem um dia tão especial! Graças a vocês, pudemos sentir a verdadeira atmosfera de festa, calor humano e magia do Natal. 🎄✨
+
+E um agradecimento especial à minha querida líder Lilia (Loja 298 Portimão) por esta organização magnífica! ❤️ Foi colocado tanto carinho, dedicação e empenho nesta festa, e isso sentiu-se em cada detalhe:uma mesa magnificamente preparada, um ambiente festivo e acolhedor, música ao vivo, um maravilhoso passeio a cavalo, sorrisos sinceros, gargalhadas e uma enorme quantidade de emoções positivas! 🐎🎶
+
+Não foi apenas um almoço festivo — foi um verdadeiro dia de alegria, convívio, realização de pequenos sonhos e criação de memórias maravilhosas. Cada um de nós pôde esquecer as preocupações do dia a dia, desfrutar do momento e sentir-se parte desta grande e unida família TIMI.
+
+Albertino Costa, [2026.12.22 11:40]
+Bom dia
+
+Nelson Ramos, [2026.12.22 11:42]
+boa tarde
+
+Rosimeire, [2026.12.22 11:44]
+Olá a todos! Sou a Rose.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Rosimeire, [2026.12.22 11:45]
+O meu agradecimento também à minha líder Raquel Raimundo. Obrigada e gratidão por tudo 🙏
+
+Raquel Raimundo, [2026.12.22 12:23]
+Muito bem vinda Rose !
+É um prazer ajudar minha equipa 🤝
+Boraaaa virar agente nível 1 agora 🚀💰
+
+Yuri Sá, [2026.12.22 12:42]
+Alexey
+
+Yuri Sá, [2026.12.22 12:42]
+Essa atualização está a dar erro
+
+Yuri Sá, [2026.12.22 12:42]
+Só para avisar, caso eu n consiga meter a minha bicicleta à andar!
+Vou querer o meu rendimento diário na mesma
+
+Yuri Sá, [2026.12.22 12:42]
+Isso n tem nada haver comigo!
+Atualização devia ser feita na madrugada!
+
+N no horário do trabalho
+
+João Dias, [2026.12.22 12:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/184355c74b2154a7ad536482c72aff7ddb48693c1874c23ff3e4e4e3616540f3.png)
+[Contexto 2](../../assets/originals/3491a8771b05d60e89ac04141d71241e9ca4bc8b25b69a8e3701bd86a1790c4e.png)
+[Contexto 3](../../assets/originals/1818438350fc9055d1e9eac28c00f3fa857dacd19b6c8390d47010e1c7ab42fc.png)
+[Contexto 4](../../assets/originals/22b52b1b56038160521c90d05baca7597662d9bceffd46a5ba0edba7373c6dea.png)
+[Contexto 5](../../assets/originals/82e7a779a88d14e77b7bc3989a907eedd784c74679055e2f1348c6334495a196.png)
+[Contexto 6](../../assets/originals/02211d3462fa5e03a59c9665f69786209b2b6fc39aa07be7d903c71689d99184.png)
+[Contexto 7](../../assets/originals/ceed266b3220b6bca4ea50e6d3f7948497f4936caf7002e0ec287235f98384e8.png)
+[Contexto 8](../../assets/originals/055ccffb0328ff55bc5f8b6f47d226e66454dc74057a01fdddf3c23c80ac6152.png)
+
