@@ -5754,3 +5754,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/001db6cfe8b7049246fd89936a708e11ab54cee095162d28fbc688f64fd712b9.png)
 [Contexto 8](../../assets/originals/603cf52023b4763f413786375a63ea1c35e4c92feeb1903c008680fd15c3a890.png)
 
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/9b1ce931549af2ffe0b052f380a692f25d0c8b745f57b75f538f2dac7203c229.png)
+
+```text
+Jesuine, [2026.12.22 17:56]
+Podes partilhar uma captura de tela que eu vou ajudar-te
+
+Bárbara, [2026.12.22 17:57]
+[ Foto ]
+
+Bárbara, [2026.12.22 17:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 17:58]
+[ Foto ]
+
+Bárbara, [2026.12.22 17:58]
+O meu amigo já comprou o dispositivo T5. Ele usufrui de 7 dias de rendimentos do dispositivo T6, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+TIMI Mall — Administrador, [2026.12.22 17:58]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Preparem antecipadamente fundos suficientes, para evitarem perder o horário de compra.
+
+Carlinda, [2026.12.22 17:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/603cf52023b4763f413786375a63ea1c35e4c92feeb1903c008680fd15c3a890.png)
+[Contexto 2](../../assets/originals/d0fc30a4aa38818cab457cb21b43893462286b687a3e395762dd448309c555b2.png)
+[Contexto 3](../../assets/originals/3ffabc6823679eca1cc565ab98d2755e50645d047e6b41a9b8335b9252905458.png)
+[Contexto 4](../../assets/originals/f1a0608b2ae88d716cf0e54ec875cf1d22c58748f18e5a3888c50aeef625d249.png)
+[Contexto 5](../../assets/originals/179223c4d6402282645a759005cc85d63e0ccd7e0e78adef3db7d8da6e6ff68d.png)
+[Contexto 6](../../assets/originals/9540400f8d0a4faee8e9a0f390a955b073c538bdc2d1b3a55c33dd61883e16bd.png)
+[Contexto 7](../../assets/originals/1f7545b823bd166721e0c13368cddc72e671e6c9a2082d13aae170f29a256e4c.png)
+[Contexto 8](../../assets/originals/9b1ce931549af2ffe0b052f380a692f25d0c8b745f57b75f538f2dac7203c229.png)
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/feeb73cbba8083aa52b30bd6f13f3053955e9743af1212e9fdba83839b019cad.png)
+
+```text
+Rui Santos, [2026.12.22 17:55]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:55]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:55]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:55]
+[ Foto ]
+
+Jesuine, [2026.12.22 17:56]
+Podes partilhar uma captura de tela que eu vou ajudar-te
+
+Bárbara, [2026.12.22 17:57]
+[ Foto ]
+
+Bárbara, [2026.12.22 17:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b1ce931549af2ffe0b052f380a692f25d0c8b745f57b75f538f2dac7203c229.png)
+[Contexto 2](../../assets/originals/ceb5458de3d5921cb5b8a9c7cfed535e128fa0c490de3f3720a3027fb5059dd5.png)
+[Contexto 3](../../assets/originals/0f02ce6f868082eb880be17e7bfdbc4d98494f9ab7722a2a2641f6326b06cef4.png)
+[Contexto 4](../../assets/originals/dd90904edfad4d46c9009f0a83da7e0ae64cbd0f95a9d563280924a96a406d4e.png)
+[Contexto 5](../../assets/originals/cc74602c402ba70ffb216b293ff46b1e61b786c3b553a2d4b2495af8c22e7280.png)
+[Contexto 6](../../assets/originals/01783c20435e374d0a670c6bc4e5f7cda446cf3b85f3ba9356f2bf765116db63.png)
+[Contexto 7](../../assets/originals/af8a3b0867073b5d5f231aee351d9f333c7b658247ee05783db1f456e9abf38c.png)
+[Contexto 8](../../assets/originals/feeb73cbba8083aa52b30bd6f13f3053955e9743af1212e9fdba83839b019cad.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/0743101e69cee06656d871d970bcf60ac134d45e90ae92397c5210c34901b547.png)
+
+```text
+macedo, [2026.12.22 17:54]
+Alguém tem o video da explicação de como se levanta dinheiro da timi?
+
+Rui Santos, [2026.12.22 17:55]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 17:55]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 17:55]
+Gente linda, atenção a campanha termina já amanhã.
+Não percam esta oportunidade.
+😘
+
+Rui Santos, [2026.12.22 17:55]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:55]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/feeb73cbba8083aa52b30bd6f13f3053955e9743af1212e9fdba83839b019cad.png)
+[Contexto 2](../../assets/originals/963d7099fe29af1e7dc4230bb083850c931ba70cc160d21e60fd96fa87611430.png)
+[Contexto 3](../../assets/originals/024ceacb415d803f2772bd518fa995c98dc35ab50039cc20a66f14d90a861d27.png)
+[Contexto 4](../../assets/originals/4cb5ad818237b357b143ef63e661e26be66ea86b0ce568932c4bccf206debebe.png)
+[Contexto 5](../../assets/originals/29b84401030e69a9bfa589e7614d6d9d8c122d1be4d0b6cb22b70c21fa543586.png)
+[Contexto 6](../../assets/originals/f8311dc61e75aa5f76da7deb59e019bf2add2b0ba73cb4becc62c42f37ac4f89.png)
+[Contexto 7](../../assets/originals/c1945d6af6ed2c2c1b95758b5e2d62369a98fce0569841b7562be9d6d6c123f4.png)
+[Contexto 8](../../assets/originals/0743101e69cee06656d871d970bcf60ac134d45e90ae92397c5210c34901b547.png)
+
