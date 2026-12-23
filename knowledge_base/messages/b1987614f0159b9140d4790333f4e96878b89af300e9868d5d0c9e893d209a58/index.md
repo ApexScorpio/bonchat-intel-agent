@@ -224,3 +224,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c4feaa7bcd941ce340e2ebc9f1a75c9b91579f26561c19f56abcd538a2eb49d9.png)
 [Contexto 8](../../assets/originals/d76e6a599686d0fc32d2f81ee5651e4755749d32fbdf7d9a54daea935db2c104.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/f092d23c68314798d0582f2d934915211e6b4b698d32782a1dc303574faaad9c.png)
+
+```text
+Jesuine, [2026.12.22 22:25]
+[ Foto ]
+
+Jesuine, [2026.12.22 22:25]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Jessica, [2026.12.22 22:26]
+[ Foto ]
+
+TIMI, [2026.12.22 22:27]
+[ Vídeo ]
+
+TIMI, [2026.12.22 22:27]
+🎉🎉🎉O excelente agente Bruno, num só período da manhã, preparou chocolates de Natal e materiais de divulgação da TIMI para os membros da equipa, com os custos correspondentes suportados pelo gestor Teodoro.
+
+Um presente simples não só pode reforçar a amizade entre os membros da equipa, como também permitir que mais amigos conheçam e compreendam a TIMI.
+
+Esperamos que todos se inspirem ativamente na experiência do Bruno e comuniquem antecipadamente com o seu gestor, para que este Natal tenha mais calor, mais surpresas e também mais uma nova possibilidade! 🎁
+
+Paula Ferreira, [2026.12.22 22:27]
+[ Foto ]
+
+Paula Ferreira, [2026.12.22 22:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3edb2e48c640a20983731d1e8d193f16f163521a801187d19c3f7fa2e8bf45ef.png)
+[Contexto 2](../../assets/originals/5101e0972c050d36993294fbcf9b8c9973fcd1b211ae236088e984cf48360928.png)
+[Contexto 3](../../assets/originals/da8b9c36617ed04edfab387c9295ce1f9ccc80913d20449d597d9b32ec71e66f.png)
+[Contexto 4](../../assets/originals/664031e36078680c45f69ef3d8b113a73864d7b53e061e91cc21c415e13f8ee5.png)
+[Contexto 5](../../assets/originals/994adb336fd7411eaad20e3f3c0faa1dac04ff6afba3b07a39c41e7f0b0b507c.png)
+[Contexto 6](../../assets/originals/0797838558b5e38a38de424288f1407c9589423d68910ed9aceca439b1928cd7.png)
+[Contexto 7](../../assets/originals/a1657dc41aa55bf6733fca673ecf99bb3873228ecc298e7c1a5a96c9d32c62e3.png)
+[Contexto 8](../../assets/originals/f092d23c68314798d0582f2d934915211e6b4b698d32782a1dc303574faaad9c.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/bd4529e1250412e9e71dbccd5ec01d5d55eb97fc23e3ee292933be179cbf5eae.png)
+
+```text
+Luciano Cardoso, [2026.12.22 22:18]
+Acabei de receber do nosso gestor Theodore 9 USDT + 3 pontos por ter feito os três dias de formação de novos membros da TIMI.
+
+Arlete, [2026.12.22 22:20]
+[ Foto ]
+
+Semedo, [2026.12.22 22:23]
+[ Foto ]
+
+Carlos Rodrigues, [2026.12.22 22:24]
+James!!!
+
+Douglas, [2026.12.22 22:24]
+👏🏻👏🏻
+
+Jesuine, [2026.12.22 22:25]
+[ Foto ]
+
+Jesuine, [2026.12.22 22:25]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Jessica, [2026.12.22 22:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1729d6e2b6b88d84e714e52918b65f31a1169397fde840dc90deb79ab74c0e91.png)
+[Contexto 2](../../assets/originals/8c2043c983e2748aa78ed59f689c1dbd3a1a36edfedc82c5faf13c5d595940e1.png)
+[Contexto 3](../../assets/originals/37a4594340f74a9646dae9e4dd55c2bf6ec088b3d7716afec05b1f9d430945a7.png)
+[Contexto 4](../../assets/originals/e2a6ff62fbee73a3ef053844ca90edd7b547f8e77cfeae2c939f43e405ab5837.png)
+[Contexto 5](../../assets/originals/2bdcead325139e91bd7b6dfa9c42bc894569a6ac93452a118ffc6a18fe0bc257.png)
+[Contexto 6](../../assets/originals/2997ef45008a5b88fd27a70d0bb23ef5a1e83fab7b925591c3939eada1983ad4.png)
+[Contexto 7](../../assets/originals/ce1082a5cf5958f9d343ca658c4add44635119e2e24551eb05ff19aa12149396.png)
+[Contexto 8](../../assets/originals/bd4529e1250412e9e71dbccd5ec01d5d55eb97fc23e3ee292933be179cbf5eae.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/92ecada89bf9cf020133b6ab561cdf7103fa72d6e328c3515e032bf919104f81.png)
+
+```text
+Monica ld, [2026.12.22 22:07]
+[ Foto ]
+
+Pedro, [2026.12.22 22:08]
+[ Foto ]
+
+Marizita Carvalho, [2026.12.22 22:12]
+[ Foto ]
+
+Marizita Carvalho, [2026.12.22 22:12]
+Agradeço á TIMI e ao James pelo recebimento do salário de agente bem como  das comissões de recrutamento L2,  e das comissões de apoio á equipa.
+
+Neto, [2026.12.22 22:16]
+boa noite
+
+svitlana, [2026.12.22 22:16]
+[ Foto ]
+
+Luciano Cardoso, [2026.12.22 22:18]
+Acabei de receber do nosso gestor Theodore 9 USDT + 3 pontos por ter feito os três dias de formação de novos membros da TIMI.
+
+Arlete, [2026.12.22 22:20]
+[ Foto ]
+
+Semedo, [2026.12.22 22:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd4529e1250412e9e71dbccd5ec01d5d55eb97fc23e3ee292933be179cbf5eae.png)
+[Contexto 2](../../assets/originals/48426f7f31b2829a6c4cb76eae3e2dd47d11e08bfe1f5a650159a4a3c772a533.png)
+[Contexto 3](../../assets/originals/e4dabafa83324e8579991393982a69579535bb105561d5139d7060fd4928270c.png)
+[Contexto 4](../../assets/originals/8de623c6905461bd35db8f918bc7413825e6a3e6e14f224df4714aad485e607f.png)
+[Contexto 5](../../assets/originals/346631e3f0fab3e9c04fb3a73ad6343e7da1f04d8758fb1cfe7a38b323d66cf6.png)
+[Contexto 6](../../assets/originals/bca8d2e64e04c9d9e8b50af0f7ab0c7d2b4e45cce5912f4e6fb24ebaf79b2482.png)
+[Contexto 7](../../assets/originals/4603c65b6919d6c51407807c3ab476e69acc14a76fc540c80e8fa85da91a3cda.png)
+[Contexto 8](../../assets/originals/79fd7a8d33f3a2e370e74b1e7ae0d0a63d2a762aebcf6f94cdbda0de4010467b.png)
+[Contexto 9](../../assets/originals/92ecada89bf9cf020133b6ab561cdf7103fa72d6e328c3515e032bf919104f81.png)
+
