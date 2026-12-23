@@ -2360,3 +2360,263 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b37008a8ce8582edbd61c7157c02f2701834a87d8c68d94e1cf2a00696d199c5.png)
 [Contexto 8](../../assets/originals/7f5744b687dc2249ebefbec3f4b88100efc1f2dd88b60fd686edec2d0a2b3be0.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/58f81484fb0bd8d94d30014f44ae8097bf1628b84c9844ef1840ac92364b94a7.png)
+
+```text
+Neuza Alexandra, [2026.12.22 20:17]
+[ Foto ]
+
+ribeiro, [2026.12.22 20:17]
+Boa noite
+
+Cristina Souza, [2026.12.22 20:17]
+boa noite
+
+Tatiana, [2026.12.22 20:18]
+boa noite
+
+Ricardo, [2026.12.22 20:18]
+boa tarde
+
+Pedro, [2026.12.22 20:18]
+boa noite
+
+Neydynha, [2026.12.22 20:18]
+[ Arquivo : Screenshot_2026-12-22-17-13-27-590_uni.app.UNI09E60B7.jpg ]
+
+Neydynha, [2026.12.22 20:18]
+Olá! muito feliz
+
+MrPereira, [2026.12.22 20:18]
+código?
+
+Neydynha, [2026.12.22 20:18]
+minha bicicleta está ativadaaa
+
+silva, [2026.12.22 20:18]
+presente
+
+ingred, [2026.12.22 20:18]
+Boa noite
+
+Fénix Infinity, [2026.12.22 20:19]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 20:19]
+Atenção:
+Gente, linda, caso não possam estar na reunião amanhã do diretor Jonathan, deverão falar com o vosso gestor e avisar antecipadamente, caso contrário, vão ter redução de pontos, e depois é complicado reverter, portanto reitero, às pessoas que vão trabalhar ou por algum outro motivo, não possam estar presentes na reunião falem com o vosso gestor primeiro, para ficarem libertos e não perderem pontos.
+ok?
+
+Odália, [2026.12.22 20:19]
+Já estou aqui presente
+
+Davi, [2026.12.22 20:20]
+boa tarde
+
+Thiago Madeira, [2026.12.22 20:20]
+Boa tarde
+
+Sonia, [2026.12.22 20:20]
+presente
+
+Ana cristina, [2026.12.22 20:20]
+boa noite
+
+costa, [2026.12.22 20:20]
+OLÁ BOA  NOITE
+
+Faber, [2026.12.22 20:21]
+Boa noite parceiros esperando a reunião
+
+Douglas Godoi, [2026.12.22 20:21]
+Presente
+
+Juninho, [2026.12.22 20:21]
+boa noite
+
+godoi, [2026.12.22 20:21]
+Presente
+
+igor, [2026.12.22 20:21]
+presente
+
+Thailla, [2026.12.22 20:21]
+Presente
+
+ARL &ALA&JP, [2026.12.22 20:21]
+presente
+
+Thiago Madeira, [2026.12.22 20:21]
+Presente
+
+Licita, [2026.12.22 20:21]
+Present
+
+jose ferreira, [2026.12.22 20:21]
+Ola
+
+Manoel, [2026.12.22 20:21]
+Boa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f5744b687dc2249ebefbec3f4b88100efc1f2dd88b60fd686edec2d0a2b3be0.png)
+[Contexto 2](../../assets/originals/d506d7b4224aa8cce02f8b724fad0811d03e616114848b666963e2f8356aafb4.png)
+[Contexto 3](../../assets/originals/7f392cbcb8ef1cfed41f0019f58dff017b0ba66f80e9ed9773649c25a70dc1de.png)
+[Contexto 4](../../assets/originals/2edcb0fc979ef5937085e303ba8bad7649efd2f69290d461a4538afd45a27d60.png)
+[Contexto 5](../../assets/originals/705fdd9b9ae01b6e6bee231b1e72128380aa226203c57499ab6e5a684861efa8.png)
+[Contexto 6](../../assets/originals/d614a29bc4fb412f1e658a6bc71c54298fb5706ff30b8f5b1650f753208ec5ca.png)
+[Contexto 7](../../assets/originals/30e203455e97107682e286ec32af8f118a9adc1a0bdbdd6d416d9122b1e221a9.png)
+[Contexto 8](../../assets/originals/58f81484fb0bd8d94d30014f44ae8097bf1628b84c9844ef1840ac92364b94a7.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/ea94f8007ca7eab4aa2e282218046bc5be2d2971eeba41a505c9d22ee0a365e9.png)
+
+```text
+Fénix Infinity, [2026.12.22 20:16]
+Edmar fala com o teu Gestor para não ter perda de pontos.
+
+José Eleias, [2026.12.22 20:16]
+bboa noite
+
+silva, [2026.12.22 20:16]
+presente
+
+izaquiel Melo, [2026.12.22 20:16]
+ola
+
+Sílvio, [2026.12.22 20:16]
+Tens que avisar o teu gestor para não perderes pontos
+
+Victor De Avila, [2026.12.22 20:16]
+[ Foto ]
+
+edmar, [2026.12.22 20:16]
+obrigado
+
+silva, [2026.12.22 20:16]
+[ Foto ]
+
+Neuza Alexandra, [2026.12.22 20:17]
+[ Foto ]
+
+ribeiro, [2026.12.22 20:17]
+Boa noite
+
+Cristina Souza, [2026.12.22 20:17]
+boa noite
+
+Tatiana, [2026.12.22 20:18]
+boa noite
+
+Ricardo, [2026.12.22 20:18]
+boa tarde
+
+Pedro, [2026.12.22 20:18]
+boa noite
+
+Neydynha, [2026.12.22 20:18]
+[ Arquivo : Screenshot_2026-12-22-17-13-27-590_uni.app.UNI09E60B7.jpg ]
+
+Neydynha, [2026.12.22 20:18]
+Olá! muito feliz
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/58f81484fb0bd8d94d30014f44ae8097bf1628b84c9844ef1840ac92364b94a7.png)
+[Contexto 2](../../assets/originals/97da33039dc6d4dc765419963df4df1c69a51569485e3b695bb6920b51bdfa56.png)
+[Contexto 3](../../assets/originals/571657e2525612380e50c02cd2a1ed153f2d9ece1433ab3d170cb67e71585307.png)
+[Contexto 4](../../assets/originals/c4004c07e8e9f02efa62777ff0f6da1912655557ecc93dc10a3c27b5b1364bcd.png)
+[Contexto 5](../../assets/originals/83f686eeb9896e3b8e17ab750e503baa77592ef8aa44c8ce7e23c9b623b86b34.png)
+[Contexto 6](../../assets/originals/1ade8141ac97a65a1f2595157c16677478fd55f96410b5ffc90071a1c949c55d.png)
+[Contexto 7](../../assets/originals/b57fdd380a205566bf4ac319430aed1b97ce6051d6b9d9f7992ce2bf5bcd7f5a.png)
+[Contexto 8](../../assets/originals/ea94f8007ca7eab4aa2e282218046bc5be2d2971eeba41a505c9d22ee0a365e9.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/91e8f72d337ea0de191b7d2d243c8b590bd73759a88448b407afe4e0fdd3b6f9.png)
+
+```text
+Bia, [2026.12.22 20:13]
+[ Foto ]
+
+Oliveira, [2026.12.22 20:13]
+Boa noite
+
+Sílvio, [2026.12.22 20:13]
+Chegada antecipada 😅😂😂
+
+silva, [2026.12.22 20:13]
+Boa noite
+
+Gonçalo, [2026.12.22 20:13]
+boa noite
+
+Santos, [2026.12.22 20:13]
+boa noite
+
+Adelaida, [2026.12.22 20:13]
+Boa noite
+
+maria, [2026.12.22 20:13]
+Okok
+
+gelcripto, [2026.12.22 20:13]
+bom noite
+
+Ana cristina, [2026.12.22 20:14]
+boa noite
+
+Neves, [2026.12.22 20:14]
+é para marcar os primeiros lugares 😂
+
+Fénix Infinity, [2026.12.22 20:14]
+Gente linda, a reunião com o Director Jonathan é amanhã, não é hoje.
+
+Sílvio, [2026.12.22 20:14]
+Boa estratégia 😂
+
+Sílvio, [2026.12.22 20:15]
+Amanhã as 20h de Portugal
+
+edmar, [2026.12.22 20:15]
+amanhã estarei trabalhando
+
+Júlio, [2026.12.22 20:15]
+boa noite
+
+Neves, [2026.12.22 20:15]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 20:16]
+Edmar fala com o teu Gestor para não ter perda de pontos.
+
+José Eleias, [2026.12.22 20:16]
+bboa noite
+
+silva, [2026.12.22 20:16]
+presente
+
+izaquiel Melo, [2026.12.22 20:16]
+ola
+
+Sílvio, [2026.12.22 20:16]
+Tens que avisar o teu gestor para não perderes pontos
+
+Victor De Avila, [2026.12.22 20:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea94f8007ca7eab4aa2e282218046bc5be2d2971eeba41a505c9d22ee0a365e9.png)
+[Contexto 2](../../assets/originals/308897f8be2c0f9cce2243cbb6e431e135fbab15cdfeb8fa46d3d342d5355c3c.png)
+[Contexto 3](../../assets/originals/76da4f40d70747a1875837a86b35a1f0873daa2ca4d0406bdccc2c467a7d3f5b.png)
+[Contexto 4](../../assets/originals/0c42d69629ecc15515854142e9941556ec981ec90f1d366fa5621fdbda20b804.png)
+[Contexto 5](../../assets/originals/5a01ddc229299a44976c4f3021ce25c4f0c39d85f3dedc475b4d295b101f7817.png)
+[Contexto 6](../../assets/originals/3eca9f82afbc9954a539be5bd238a200bbc28d96836f895e307a809495814b49.png)
+[Contexto 7](../../assets/originals/6bdb83459dfa5125d22ffd9eb5ad4c862e5139a63fdeefea17cef0729d74a349.png)
+[Contexto 8](../../assets/originals/91e8f72d337ea0de191b7d2d243c8b590bd73759a88448b407afe4e0fdd3b6f9.png)
+
