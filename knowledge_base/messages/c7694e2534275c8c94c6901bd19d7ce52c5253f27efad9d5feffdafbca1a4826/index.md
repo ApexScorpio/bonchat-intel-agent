@@ -253,3 +253,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b7fd936223917410116f5ad5863f15d8ee0fb8b95685d27cd5012672390e951f.png)
 [Contexto 8](../../assets/originals/ba13c80b10211efe04925f4744719c850f14c5fdf7026cac201efaa8b5984010.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/a24a2bafbb1e081dea5fa90cf17e2256adb9ff669dd0cce33a52e96fdd6e3220.png)
+
+```text
+Alex Novais, [2026.12.22 20:42]
+Feito com sucesso 🚀
+
+Lopes, [2026.12.22 20:43]
+[ Foto ]
+
+Fraldas, [2026.12.22 20:43]
+https://my.okx.com/pt-pt/join/7JXPMXRH?utm_content=fromreferral
+
+Lopes, [2026.12.22 20:43]
+queria agradecer ao Theodore pela prenda que me deu hoje.  fiz anos hoje e pagou me o bolo de aniversário. um grande obrigado Theodore abraço.
+
+Natasha, [2026.12.22 20:44]
+O administrador tem sempre avisado a todos que devem preparar os fundos com antecedência, para evitar perder o horário de compra. Por isso, não pode culpar os outros.
+
+TIMI Mall — Administrador, [2026.12.22 20:45]
+Como já comprou outros produtos, já não pode continuar a comprar produtos com benefícios.
+
+Conceição, [2026.12.22 20:45]
+[ Foto ]
+
+Martim, [2026.12.22 20:46]
+[ Foto ]
+
+Martim, [2026.12.22 20:46]
+Acabei de concluir a recarga mas já não consigo comprar penso que isto é muito injusto 🤔🤔
+
+Hugo, [2026.12.22 20:47]
+Não estou a culpar ninguém; estou apenas um pouco descontente. É realmente uma pena ter perdido assim a oportunidade de comprar.
+
+Natasha, [2026.12.22 20:49]
+Tenho sempre dito aos membros da minha equipa que devem preparar antecipadamente fundos suficientes, para que ninguém perca o horário de compra.
+
+Monteiro, [2026.12.22 20:53]
+Olá a todos! Sou a Vera.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI Mall — Administrador, [2026.12.22 21:04]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.22 21:04]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba13c80b10211efe04925f4744719c850f14c5fdf7026cac201efaa8b5984010.png)
+[Contexto 2](../../assets/originals/279700536eb3b1f5e0c099073bfbfeda209cbdce9dfd7c7ea1745c4d9f9fb38b.png)
+[Contexto 3](../../assets/originals/c5509b5fb0db6afad11eb728592cb1a0905e74ecf74c87e80b6c3b68efcc45e2.png)
+[Contexto 4](../../assets/originals/a4a10c6a76a3ffaa7974cd91a9bcac2a5fcde31b9896edc4b34ee95e3d930d3a.png)
+[Contexto 5](../../assets/originals/11aa6ff9efb3f8ab8acca8dcc9fb08c29f77b275ffc7fe9847e4e3a020dfe218.png)
+[Contexto 6](../../assets/originals/6f88e4134c90c57d9ae0b46e1dd2335aa761a2a4d77b0fc6e517b88d8d38ce64.png)
+[Contexto 7](../../assets/originals/d3366391eaa24974403caf6e9e44697acf780e8afb6d178b6c29228564b3c153.png)
+[Contexto 8](../../assets/originals/a24a2bafbb1e081dea5fa90cf17e2256adb9ff669dd0cce33a52e96fdd6e3220.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/015cba1df045fce8a3fe97864d6635551ab4b0168362f7d77970e810e89570ab.png)
+
+```text
+Bermudo, [2026.12.22 20:35]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:39]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:39]
+🔥🔥🔥Atenção, parceiros: a compra do pacote de boas-vindas para novos membros desta edição já terminou, o que significa que esta atividade chegou ao fim. Os parceiros que não conseguiram comprar devem aguardar o próximo produto com benefícios ou consultar outros produtos da loja TIMI.
+
+Podem também conhecer em detalhe as vantagens da loja TIMI.
+
+Hugo, [2026.12.22 20:41]
+Acabei de depositar os fundos, mas descobri que já não posso comprar. Considero que isto não é justo.
+
+Galvão, [2026.12.22 20:41]
+[ Foto ]
+
+Galvão, [2026.12.22 20:41]
+Porque é que já não consigo comprar
+
+Alex Novais, [2026.12.22 20:41]
+[ Foto ]
+
+Alex Novais, [2026.12.22 20:42]
+Feito com sucesso 🚀
+
+Lopes, [2026.12.22 20:43]
+[ Foto ]
+
+Fraldas, [2026.12.22 20:43]
+https://my.okx.com/pt-pt/join/7JXPMXRH?utm_content=fromreferral
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ea3d26ca2fb497dcc31d479f14f78160d4f6b3a630a0e1a5907c7e7a99b27fb.png)
+[Contexto 2](../../assets/originals/a1c280e12fcb3e721359852457ee19d058d87056e1c27d3e02252d973fa42f5c.png)
+[Contexto 3](../../assets/originals/639fb8b59179b1089fa0856405dc995a28852ef0bc56700f41908f0656ab733d.png)
+[Contexto 4](../../assets/originals/0890b5f27d2721cda0e9ec8d0c3844593fe9a046b62a9e895be6c81fe21fd239.png)
+[Contexto 5](../../assets/originals/cff1228ebec8be452d9c7510d2cdab31179c49c2b84bfda122b3896d2149109c.png)
+[Contexto 6](../../assets/originals/797dac3d91f2cf39e5bf58d520f407c48432db9dfdeec61c14ae761ee1ff69a6.png)
+[Contexto 7](../../assets/originals/e7ec6b3130cf84b2a2e8ca331f5c4acb737244243747336016f0b0d20d38ba05.png)
+[Contexto 8](../../assets/originals/015cba1df045fce8a3fe97864d6635551ab4b0168362f7d77970e810e89570ab.png)
+
