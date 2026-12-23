@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T00:47:23.318301",
+  "at": "2026-12-23T00:53:36.070502",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-22",
@@ -58,7 +58,7 @@
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI-NeWs": {
       "complete": true,
@@ -79,11 +79,17 @@
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "leitura nativa por lotes",
+      "read_complete": false,
+      "scan_key": "c7694e2534275c8c94c6901bd19d7ce52c5253f27efad9d5feffdafbca1a4826",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
@@ -110,14 +116,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 1,
-    "native_copy_seconds": 2.875,
+    "native_copy_calls": 2,
+    "native_copy_seconds": 6.127,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 49.203,
-    "native_batch_elapsed_seconds": 8.848,
-    "native_batch_views": 1,
-    "native_batch_messages": 2
+    "elapsed_seconds": 421.953,
+    "native_batch_elapsed_seconds": 20.818,
+    "native_batch_views": 2,
+    "native_batch_messages": 5
   },
   "purpose": null,
   "scope_id": null,
@@ -2735,6 +2741,12 @@
       "channel": "TIMI--NO.08",
       "frames": 0,
       "captured_at": "2026-12-23T00:10:08.384373"
+    },
+    {
+      "scan_key": "c7694e2534275c8c94c6901bd19d7ce52c5253f27efad9d5feffdafbca1a4826",
+      "channel": "TIMI Mall",
+      "frames": 1,
+      "captured_at": "2026-12-23T00:53:15.547471"
     }
   ],
   "latest_native_commit": "8f304e946f0f3c2d188df36fe735efd4074e9b71"
