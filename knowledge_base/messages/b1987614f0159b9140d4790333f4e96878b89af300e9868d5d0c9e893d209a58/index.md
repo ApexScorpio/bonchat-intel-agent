@@ -4502,3 +4502,234 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/53cb386a39f94cff0346940b09364a79983f2b8f93a6941f93555bc2be0c4f72.png)
 [Contexto 9](../../assets/originals/42458a798f636be794912244a40becba94c771aab28f3f3aa762d152b01e4750.png)
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/e45e36aa1a83e373039d61ae69f7e436921aba0b6ef0f7994218509eb1c6e56f.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.22 19:30]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌 Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Faltam 30 minutos para o início da compra.
+
+Raisley, [2026.12.22 19:32]
+boa noite
+
+Odália, [2026.12.22 19:33]
+Boa noite a todos
+
+Cida, [2026.12.22 19:33]
+👏👏👏👏👏
+
+Odália, [2026.12.22 19:33]
+Fala coisas boa deste natal
+
+Rodrigues, [2026.12.22 19:33]
+Boa noite
+
+Rompão, [2026.12.22 19:35]
+Ola boa noite pessoal
+
+TIMI, [2026.12.22 19:35]
+[ Vídeo ]
+
+Infante, [2026.12.22 19:35]
+Boas noites
+
+TIMI, [2026.12.22 19:35]
+🎉 Parabéns à excelente parceira Sofia, da equipa do gestor James Vick, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que mais parceiros tomem a Sofia como exemplo, aprendam proativamente, ajam ativamente, melhorem continuamente as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e alcancem, com resultados concretos, a sua próxima superação!
+
+Odália, [2026.12.22 19:36]
+Tenho convidado muitos que vai no meu atelier de costura
+
+Boy on Fleek, [2026.12.22 19:36]
+[ Foto ]
+
+Elaine, [2026.12.22 19:36]
+[ Foto ]
+
+thays, [2026.12.22 19:36]
+Boa noite! Meu nome é Thays . Sou L1 do Pedro entrei na TIMI segunda-feira (21/12), acabei de concluir a formação de 3 fases e recebi do meu gestor Theodore o bônus de 9 usdt  e mais 3 pontos.🎉
+
+João Victor, [2026.12.22 19:36]
+boa noite a todos!!!!
+
+Marta, [2026.12.22 19:37]
+boas
+
+Dinis, [2026.12.22 19:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42458a798f636be794912244a40becba94c771aab28f3f3aa762d152b01e4750.png)
+[Contexto 2](../../assets/originals/844e77f5797105aedde80930d4c947eb40ee0a5e419f6fb4d2eee874a5398a33.png)
+[Contexto 3](../../assets/originals/2add0e5fd1b6778eb3b7b6d8369b63ca379d1d1719554d0f4f6f197c3200663b.png)
+[Contexto 4](../../assets/originals/0155fcbcd78776f78806bab1c0719831800a0e9578ad428a033c39c6495ce859.png)
+[Contexto 5](../../assets/originals/c93b9a28a255cfe6ff937c322ef2727767235b2cb623bbdbf1f9a0aa90704490.png)
+[Contexto 6](../../assets/originals/0b6d1563ca80d89c5cf3d21822aa5dc9b50a625cb2656c10154ed5a24b8f9207.png)
+[Contexto 7](../../assets/originals/f275c91096c036e552c20475b338081b11996871cb015fe4303e49fb5db14ba7.png)
+[Contexto 8](../../assets/originals/e45e36aa1a83e373039d61ae69f7e436921aba0b6ef0f7994218509eb1c6e56f.png)
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/39eaedbd091d6b697bd4b1852da8fcea4fb9a9482b3315001bcd47476651d246.png)
+
+```text
+Aldegunda, [2026.12.22 19:27]
+Olá a todos, sou a Aldegunda. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Nayra Andrade, [2026.12.22 19:28]
+Boa noite timi
+
+joaquim moita, [2026.12.22 19:28]
+Boa noite a todos
+
+Paulo Gabriel, [2026.12.22 19:28]
+Boa noite
+
+Nataliya, [2026.12.22 19:29]
+Boa noite!
+
+Ildefonso, [2026.12.22 19:29]
+boas tarded
+
+Floarea Argane, [2026.12.22 19:30]
+Boa noite!
+
+Ricardo, [2026.12.22 19:30]
+boa noite
+
+ira, [2026.12.22 19:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 19:30]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 19:30]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌 Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Faltam 30 minutos para o início da compra.
+
+Raisley, [2026.12.22 19:32]
+boa noite
+
+Odália, [2026.12.22 19:33]
+Boa noite a todos
+
+Cida, [2026.12.22 19:33]
+👏👏👏👏👏
+
+Odália, [2026.12.22 19:33]
+Fala coisas boa deste natal
+
+Rodrigues, [2026.12.22 19:33]
+Boa noite
+
+Rompão, [2026.12.22 19:35]
+Ola boa noite pessoal
+
+TIMI, [2026.12.22 19:35]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e45e36aa1a83e373039d61ae69f7e436921aba0b6ef0f7994218509eb1c6e56f.png)
+[Contexto 2](../../assets/originals/4a80db803a96750eb81e1ca98ad17b135cbcdb6dc674a454c57b60984521db28.png)
+[Contexto 3](../../assets/originals/237c8ce1858565239dee5b8c4a2189b0e685b39d7ceaa12e56c40625b4369ea3.png)
+[Contexto 4](../../assets/originals/5563c835d3f378f82142eabc7cbd8393641d2d21a7e858b1a5844d251ac9a7ff.png)
+[Contexto 5](../../assets/originals/148f4af22dcb289af2c8ffcff2b55496a176c71caaecd1ec5291bf3fce0b70bf.png)
+[Contexto 6](../../assets/originals/179f796ef706af6d26f65228711303ffb6823bfec036034c40782c83b348dbea.png)
+[Contexto 7](../../assets/originals/345997ed20fb624486d09a448d2f0de99ab347b507136d0d322a7d87e217e66d.png)
+[Contexto 8](../../assets/originals/39eaedbd091d6b697bd4b1852da8fcea4fb9a9482b3315001bcd47476651d246.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/0773dac338b5af53257118dd3d0b2a5eaae12261ba7e6b48610a92105dbaecd2.png)
+
+```text
+TIMI, [2026.12.22 19:17]
+[ Foto ]
+
+TIMI, [2026.12.22 19:17]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+TIMI, [2026.12.22 19:17]
+[ Foto ]
+
+Aldegunda, [2026.12.22 19:25]
+[ Foto ]
+
+Aldegunda, [2026.12.22 19:26]
+O meu amigo já comprou o dispositivo T4. Ele usufrui de 5 dias de rendimentos do dispositivo T5, e eu também recebi uma recompensa extra de 50% sobre a comissão. 😊
+
+Aldegunda, [2026.12.22 19:27]
+[ Foto ]
+
+Aldegunda, [2026.12.22 19:27]
+Olá a todos, sou a Aldegunda. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Nayra Andrade, [2026.12.22 19:28]
+Boa noite timi
+
+joaquim moita, [2026.12.22 19:28]
+Boa noite a todos
+
+Paulo Gabriel, [2026.12.22 19:28]
+Boa noite
+
+Nataliya, [2026.12.22 19:29]
+Boa noite!
+
+Ildefonso, [2026.12.22 19:29]
+boas tarded
+
+Floarea Argane, [2026.12.22 19:30]
+Boa noite!
+
+Ricardo, [2026.12.22 19:30]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/39eaedbd091d6b697bd4b1852da8fcea4fb9a9482b3315001bcd47476651d246.png)
+[Contexto 2](../../assets/originals/c1702a19cde8809227635866654dcfae636092f388d73a4500466c71f44d8046.png)
+[Contexto 3](../../assets/originals/eb7e5164c7202e240e3167a1799cb3dbd3d27d6b7430da48aaa09c59ad2f3c30.png)
+[Contexto 4](../../assets/originals/a3db0646dbfae00e29fda6fd86e479fd877c05bfe5f0f5f901d920ba52bcc26c.png)
+[Contexto 5](../../assets/originals/63163518901d73f8963314721335a42b06e39645e59c0fd0b2b777ddc081c574.png)
+[Contexto 6](../../assets/originals/0f2362ec894200381adad1448502bb92417b92ed6ddda86548996d5c161fc214.png)
+[Contexto 7](../../assets/originals/40938545d77d22f7c2fa8bd09d20103a6d77481db771cce37413549c208f291c.png)
+[Contexto 8](../../assets/originals/0773dac338b5af53257118dd3d0b2a5eaae12261ba7e6b48610a92105dbaecd2.png)
+
