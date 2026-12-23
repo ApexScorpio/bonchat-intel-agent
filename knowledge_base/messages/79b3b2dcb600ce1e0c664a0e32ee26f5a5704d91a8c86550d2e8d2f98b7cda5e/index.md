@@ -9992,3 +9992,72 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4cdacad47f44b0d615ccb7bfa0c2bfa5093339ac461fc5bfb690d3718c897d6a.png)
 [Contexto 8](../../assets/originals/196c861feac864339edfbffe9710a8a43b175bdc5da0ac75e4b5de2d33048c24.png)
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/6aafc396afdf5082fb3a86e970e61b3a7b175ff9c3441e9932943773926ba7ce.png)
+
+```text
+Theodore, [2026.12.21 23:16]
+[ Foto ]
+
+Theodore, [2026.12.21 23:17]
+🎄 O Natal está a chegar e esta é uma ótima altura para espalhar carinho e bons votos!
+
+Podes preparar com antecedência algumas prendas de Natal para os amigos, vizinhos e colegas que tens à volta, enviar votos de boas festas e fazer com que sintam o cuidado e o calor da família TIMI.
+
+Os custos das prendas são todos por minha conta. Faz primeiro a contagem do número de pessoas e de prendas e depois diz-me, que eu ajudo a tratar de tudo.
+
+Vamos todos agir e levar este carinho e surpresa natalícia a mais pessoas! ❤️
+
+Moon Anika, [2026.12.22 10:21]
+[ Foto ]
+
+Nadisonc7, [2026.12.22 10:25]
+bom dia
+
+nunes, [2026.12.22 10:25]
+Bom dia
+
+Amadeu, [2026.12.22 10:26]
+bom dia
+
+Anna Patterson, [2026.12.22 10:26]
+[ Vídeo ]
+
+Gênero da Cruz, [2026.12.22 10:32]
+bom dia
+
+João Olívio, [2026.12.22 10:32]
+bom dia amigo
+
+kadu, [2026.12.22 10:32]
+Bom dia
+
+Moon Anika, [2026.12.22 10:33]
+Ajudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+Constança, [2026.12.22 10:37]
+[ Foto ]
+
+Constança, [2026.12.22 10:37]
+Sou a Constança e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7cccd7bb8c931099a8f29bfb7092fe83de68957e91dda0132953e964c9606739.png)
+[Contexto 2](../../assets/originals/2360adae47f2c528359b7f5b9dbbe99c0db721b152f0cc0ee8aac875a4502bfa.png)
+[Contexto 3](../../assets/originals/5cb315c535f96fe3fada061cc6b3fb51a478ceebd2d24562eff1a0efc7335cfd.png)
+[Contexto 4](../../assets/originals/f999e307fab55cdd2267442e68b1baa08bf540bcad82c2c0f05f180617f20f7e.png)
+[Contexto 5](../../assets/originals/b7788ebee3699a5fe3ae3b38f177a89276a50eb3f149de7ef32f625482c1b067.png)
+[Contexto 6](../../assets/originals/ad59ae56dc9004ad39b1c8c32f4cba2fcfb5d5c9b9a8270382331829be885ad5.png)
+[Contexto 7](../../assets/originals/9d8857e682b588ac7b50e6efdfef0935c14c58a1653f7ec559ed14b5f31fd25f.png)
+[Contexto 8](../../assets/originals/6aafc396afdf5082fb3a86e970e61b3a7b175ff9c3441e9932943773926ba7ce.png)
+
