@@ -10838,3 +10838,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/775a65b8a85d2a0f1e5da219c5c6eb4912090251be242cbfce1630e2c9ee61ba.png)
 [Contexto 8](../../assets/originals/260d4efe49f530782a857822f1dccb586e528e5a460ca608d1b636bcd40fad65.png)
 
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/da100956d9ca0bf3311e437bb836398d5404c9c1ec365a514f0730098eec8429.png)
+
+```text
+Furtado, [2026.12.22 14:17]
+[ Foto ]
+
+Furtado, [2026.12.22 14:18]
+Também não estou a conseguir
+
+Blanche, [2026.12.22 14:19]
+Olá,gente.sou nova no grupo
+
+Oliver, [2026.12.22 14:19]
+[ Foto ]
+
+Blanche, [2026.12.22 14:19]
+[ Foto ]
+
+Diana, [2026.12.22 14:24]
+[ Foto ]
+
+Diana, [2026.12.22 14:24]
+Registei as contas TIMI MALL dos novos membros da equipa e já as carreguei. Às 20h00 começa a compra.
+
+batista, [2026.12.22 14:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/260d4efe49f530782a857822f1dccb586e528e5a460ca608d1b636bcd40fad65.png)
+[Contexto 2](../../assets/originals/05f327741738f31261d23de8795140ce3015137a83ad0089da76af440a7e75b4.png)
+[Contexto 3](../../assets/originals/57394b62d69b3893f651ba6053a0d9d1a5281d66c82b995d364d2fa673ededf3.png)
+[Contexto 4](../../assets/originals/fb4891b329e0ac72d1e235cc2224052811a2568d0f0bc1d18fbc812870980735.png)
+[Contexto 5](../../assets/originals/4d25fed089ec3e50e47b557ea5da20653e85e17112ea534158a74dc45dae0f37.png)
+[Contexto 6](../../assets/originals/fc9429d29b97ed21985cb4ed5acc798513e94abaf864343f45c94321f45b11bc.png)
+[Contexto 7](../../assets/originals/7764adb71938420444291b8026ebe6d28eab738765d4f1e9be3aeb97bd4feabd.png)
+[Contexto 8](../../assets/originals/da100956d9ca0bf3311e437bb836398d5404c9c1ec365a514f0730098eec8429.png)
+
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/8ae89acc9877b95763b347773cafda53d17b43e0add4f03e252c14df9dfa8e65.png)
+
+```text
+Bia, [2026.12.22 14:12]
+[ Foto ]
+
+Erick, [2026.12.22 14:13]
+Façam esse processo que dará certo
+
+Bia, [2026.12.22 14:14]
+Depois de o meu amigo comprar com sucesso o dispositivo T4, ele pode usufruir de 5 dias de rendimentos do dispositivo T5, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+Bia, [2026.12.22 14:15]
+[ Foto ]
+
+Bia, [2026.12.22 14:16]
+Olá a todos, sou a Bia. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Furtado, [2026.12.22 14:17]
+[ Foto ]
+
+Furtado, [2026.12.22 14:18]
+Também não estou a conseguir
+
+Blanche, [2026.12.22 14:19]
+Olá,gente.sou nova no grupo
+
+Oliver, [2026.12.22 14:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/858e65a867d40528f588ae302e80eaa3571afe2fd6b348387a6a282ddb9b07d6.png)
+[Contexto 2](../../assets/originals/ab48f3f4ad51d005051f26a452d55cf0809b900ced01eb0c71808faf4e82863a.png)
+[Contexto 3](../../assets/originals/640e4f611e6272e8806b31d9f2a89a9d68c2b59fabc45e257aab672f2785d395.png)
+[Contexto 4](../../assets/originals/7644ff42760295ebf6a38033235dfd2f1ce99c42ec2dafbc1b4b25ba4d5e4402.png)
+[Contexto 5](../../assets/originals/3bd7a7179e2478ce8f291b6c5f8179ac6b148cdc02ffad62b6906b27b62b4380.png)
+[Contexto 6](../../assets/originals/9ca8dd332e1a076903651c503981367f1facdf5f29e1d495b4d63adf122dfd36.png)
+[Contexto 7](../../assets/originals/bceb7eb10c86713230174d8244b612308530b6e303dbab95201b05d33243ef83.png)
+[Contexto 8](../../assets/originals/8ae89acc9877b95763b347773cafda53d17b43e0add4f03e252c14df9dfa8e65.png)
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/a00802d60d82b0f42ecd126ab89409e76668ff2d9d63bc358347a51886df48c2.png)
+
+```text
+Brito, [2026.12.22 14:08]
+[ Foto ]
+
+Brito, [2026.12.22 14:09]
+Mais alguém com o mesmo prob?
+
+Douglas, [2026.12.22 14:09]
+Sai e volta a entrar para tentar
+
+vasco alves, [2026.12.22 14:11]
+Eu tenho iPhone desliguei e voltei a ligar e já funciona bem
+
+Jauad, [2026.12.22 14:11]
+[ Foto ]
+
+svitlana, [2026.12.22 14:12]
+Obrigada 😊
+
+Bia, [2026.12.22 14:12]
+[ Foto ]
+
+Erick, [2026.12.22 14:13]
+Façam esse processo que dará certo
+
+Bia, [2026.12.22 14:14]
+Depois de o meu amigo comprar com sucesso o dispositivo T4, ele pode usufruir de 5 dias de rendimentos do dispositivo T5, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+Bia, [2026.12.22 14:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bac61b4f9bcbdce0dbbfaa71dc561980958c95414909fccea8dcb9e51243de40.png)
+[Contexto 2](../../assets/originals/4277497f0f68b7526393c595c37451d946774d547f38212d434e451a35830444.png)
+[Contexto 3](../../assets/originals/a3810bb7b1d5e771901f322aef4905b7e44ee361846985c587faa4b39ef8ceee.png)
+[Contexto 4](../../assets/originals/9afce2e1375dfcdbe5ca6304c98069b80ab98b8072e59939fbe06e2544308504.png)
+[Contexto 5](../../assets/originals/614dbe5fb85cb6494948d5f5cc12fbab0d2171c2b020330ac2af9abf636c726d.png)
+[Contexto 6](../../assets/originals/12e7172c5f2c1cde9efb285c82f58973128ef94763d407a09a77577851596676.png)
+[Contexto 7](../../assets/originals/a47cbfbad131d46ce1d1b5f4348d5eb17917b5b6c85e7c5c980f7456ea842c85.png)
+[Contexto 8](../../assets/originals/a00802d60d82b0f42ecd126ab89409e76668ff2d9d63bc358347a51886df48c2.png)
+
