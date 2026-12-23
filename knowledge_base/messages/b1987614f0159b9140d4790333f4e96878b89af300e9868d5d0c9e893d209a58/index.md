@@ -16039,3 +16039,166 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fc8276c8f71ab657da348a76eb15d52869f510034b6497e4ccf2e5474550e085.png)
 [Contexto 8](../../assets/originals/828016b85656a7bb3be5c8f70d7747ed7b9e0b13fd4f4a9785683485232a7122.png)
 
+## Bloco 280
+
+[Imagem de contexto](../../assets/originals/1d4cc649eb653c7a1e71398b022326149f9aedb7cb94d9205033af21116706ef.png)
+
+```text
+Aguilar, [2026.12.22 12:30]
+[ Foto ]
+
+Jesus, [2026.12.22 12:30]
+Qual foi o link que usastes?
+
+Fernandes, [2026.12.22 12:30]
+[ Arquivo : 117C7930-597E-4146-9FF8-FCE0AC7F3914.jpg ]
+
+Aguilar, [2026.12.22 12:30]
+[ Foto ]
+
+buba, [2026.12.22 12:31]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 12:32]
+mesmo com o CHROME  não funciona
+
+João silva, [2026.12.22 12:33]
+boa tarde
+
+Emanuel Q, [2026.12.22 12:33]
+é problema na programação da página... RESOLVAM isso...
+
+Irene, [2026.12.22 12:33]
+Boa tarde
+
+Alex, [2026.12.22 12:34]
+Volte como estava
+
+Alex, [2026.12.22 12:34]
+Está dando muito problema para as pessoas
+
+Irene, [2026.12.22 12:35]
+Está é praticamente escondido
+
+Irene, [2026.12.22 12:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/828016b85656a7bb3be5c8f70d7747ed7b9e0b13fd4f4a9785683485232a7122.png)
+[Contexto 2](../../assets/originals/9aaa146aae2f340f4cacfe17d1b85a72ad716862452fa57863356d6504e4ba1c.png)
+[Contexto 3](../../assets/originals/62a76fcb018e7ab42e6e5305e6d6bf25df4c2f1e95a6d08f2869d06c321a9c45.png)
+[Contexto 4](../../assets/originals/d2e685b42319db07420f63a28654f738e4e40b0a46bec883a137516f166a4393.png)
+[Contexto 5](../../assets/originals/d71fb4569c35a46ea8b530f86357df238c676df5a8043c0bf304b5d5d1d7a408.png)
+[Contexto 6](../../assets/originals/de0ebec6f0386a21523a1dfff53897372a01fb10c1b0420598cb2bc49e4ce0b8.png)
+[Contexto 7](../../assets/originals/db3cb320982d5b2df325ded98ae956d530681fe932a0d79a8f748fb7c27ca39b.png)
+[Contexto 8](../../assets/originals/1d4cc649eb653c7a1e71398b022326149f9aedb7cb94d9205033af21116706ef.png)
+
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/409c5c54e6134042362313b2be7dbaa42f6cba7f906e113bc58f58e4e2afec9b.png)
+
+```text
+Olinda, [2026.12.22 12:24]
+[ Foto ]
+
+mariocosta, [2026.12.22 12:25]
+Tenta com este link: https://timi012pxt8.com/#/pages/tab/mine
+
+l, [2026.12.22 12:25]
+Hoje não se põe o código
+
+Amandinha, [2026.12.22 12:25]
+se for iphone entra por esse link: https://timi012pxt8.com/#/pages/tab/mine
+
+Fénix Infinity, [2026.12.22 12:26]
+Façam login usando o Google Chrome.
+Atenção não é clicar, tem que escrever ou colar no Bowser.
+
+Alyssa, [2026.12.22 12:26]
+[ Foto ]
+
+l, [2026.12.22 12:28]
+Meu Tmbm não dá
+
+Emanuel Q, [2026.12.22 12:28]
+não funcione
+
+Emanuel Q, [2026.12.22 12:28]
+[ Vídeo ]
+
+isabela, [2026.12.22 12:29]
+O meu ja conseguir
+
+isabela, [2026.12.22 12:29]
+Obrigada
+
+Jesus, [2026.12.22 12:29]
+Nao esta a dar
+
+Aguilar, [2026.12.22 12:30]
+[ Foto ]
+
+Jesus, [2026.12.22 12:30]
+Qual foi o link que usastes?
+
+Fernandes, [2026.12.22 12:30]
+[ Arquivo : 117C7930-597E-4146-9FF8-FCE0AC7F3914.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5be7f4dbf30c9e540a7c2e7d246e59632973a95870db18ef1aea2643733e8b69.png)
+[Contexto 2](../../assets/originals/b6927a1d9143c891bb3c2d1b67af16a31d91c38bc9e8fff6de7e678a721cea97.png)
+[Contexto 3](../../assets/originals/641a31809638d2b5b92ddb9835009d1ffb5c8e31c558fd5ebced880fc9e6fc97.png)
+[Contexto 4](../../assets/originals/fe84d614d2f00929373653b3ccd1b2284d7549dcd870a78977a3ffebccc83d91.png)
+[Contexto 5](../../assets/originals/8fe2f890b55eec4ec47b07c19c807e77b9da2c1162f7ee1f4acc47e9e2ea8392.png)
+[Contexto 6](../../assets/originals/f99d87af08abe6996aa73b3ebd8ab3a67892de5b33c85630be1b4187df3c01f8.png)
+[Contexto 7](../../assets/originals/dd4c17b26a0199c9f9976dcb29d1e7789824065f3fd6b6eb1f9c7df0469e8ef7.png)
+[Contexto 8](../../assets/originals/409c5c54e6134042362313b2be7dbaa42f6cba7f906e113bc58f58e4e2afec9b.png)
+
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/bc3d30e66f3a45409d90793110320e804678f124f37c12b2ab85ba549ced69c2.png)
+
+```text
+Elina, [2026.12.22 12:23]
+[ Foto ]
+
+Elina, [2026.12.22 12:23]
+[ Foto ]
+
+Joanilda Xavier, [2026.12.22 12:23]
+[ Foto ]
+
+Joanilda Xavier, [2026.12.22 12:24]
+O meu também não da
+
+Joanilda Xavier, [2026.12.22 12:24]
+Bom dia a todos
+
+Olinda, [2026.12.22 12:24]
+Nós apoiamos o nosso gestor Alexey! Estamos juntos com ele, confiamos no seu trabalho e reconhecemos todo o seu esforço e dedicação. Seguimos unidos, dando força e apoio para que continue a alcançar grandes conquistas.
+
+Olinda, [2026.12.22 12:24]
+[ Foto ]
+
+mariocosta, [2026.12.22 12:25]
+Tenta com este link: https://timi012pxt8.com/#/pages/tab/mine
+
+l, [2026.12.22 12:25]
+Hoje não se põe o código
+
+Amandinha, [2026.12.22 12:25]
+se for iphone entra por esse link: https://timi012pxt8.com/#/pages/tab/mine
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6764ebcfebaf03dea1cb80a4123a324198108e6d59d962ee6d9f24a826bd105d.png)
+[Contexto 2](../../assets/originals/377a1d16fde994b6b1e629782af4ea51069f2cb3dd12b3808c48ea0064d08ea0.png)
+[Contexto 3](../../assets/originals/d17de3ffee564c88dee63c86e799fb929a3e2af2bdf2139ab40373de64eecea6.png)
+[Contexto 4](../../assets/originals/4911328c1f22416c00d233bbf15b5d25e6532519b64d6aeb0689a2399d05c9f6.png)
+[Contexto 5](../../assets/originals/b75f6061221963c77b0198a70467cc5a82f078b69ddb975262935673a43a3165.png)
+[Contexto 6](../../assets/originals/ee4242a4f637a15f8ec126cb15dcdad876b4e39cf83d22334c4ff744467deeb7.png)
+[Contexto 7](../../assets/originals/9a16b5a33e00ff5fe211cf620d2091d1ec64a8801e9601d5ce7a0eeba66dcee5.png)
+[Contexto 8](../../assets/originals/bc3d30e66f3a45409d90793110320e804678f124f37c12b2ab85ba549ced69c2.png)
+
