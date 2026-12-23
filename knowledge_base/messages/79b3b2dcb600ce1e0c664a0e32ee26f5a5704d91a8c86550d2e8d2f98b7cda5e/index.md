@@ -3108,3 +3108,315 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/944a1a4f5429354e102aa95868b0cbe18c4301b459ca184f8cb2cdb222ea7e66.png)
 [Contexto 8](../../assets/originals/d8d56d175c7379ee24358240f8721ee55f8e9e23c963358794c4948b9afe05ca.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/835840d01ad73945d1f9c52257898da69507a086a465dbc1d6701343cbaa112e.png)
+
+```text
+Freitas, [2026.12.22 21:15]
+dinheiro
+
+Elly, [2026.12.22 21:15]
+todos
+
+Selma Flor., [2026.12.22 21:15]
+sim
+
+Paulo Ramalho, [2026.12.22 21:15]
+sim
+
+Eduardo Viegas, [2026.12.22 21:15]
+Sim
+
+maria quintinhas, [2026.12.22 21:15]
+prada perfume
+
+Natércia, [2026.12.22 21:15]
+Chocolate
+
+Sandy, [2026.12.22 21:15]
+Não vi nenhuma imagem
+
+luiza, [2026.12.22 21:15]
+todos
+
+Luiz, [2026.12.22 21:15]
+todos
+
+mariana, [2026.12.22 21:15]
+chocolate😃
+
+Martinho, [2026.12.22 21:15]
+todos
+
+Jean Tubarão, [2026.12.22 21:15]
+Todos
+
+tiago fotógrafo, [2026.12.22 21:15]
+chocolate
+
+paulo h, [2026.12.22 21:15]
+Plata
+
+Carlos Brandão, [2026.12.22 21:15]
+Gulosa
+
+Queieoz, [2026.12.22 21:15]
+Familiares e amigos
+
+Sara, [2026.12.22 21:15]
+sim perfume chocolate
+
+seven, [2026.12.22 21:15]
+ah as imagens de cima.
+chocolatessss
+
+Iuliana Sacara, [2026.12.22 21:15]
+todos
+
+Maksym, [2026.12.22 21:15]
+saude
+
+Ana Viegas, [2026.12.22 21:15]
+Sim
+
+Gênero da Cruz, [2026.12.22 21:15]
+gostei de todos
+
+Josiana, [2026.12.22 21:15]
+um iPhone
+
+Miguel, [2026.12.22 21:15]
+Qualquer coisa
+
+kaue, [2026.12.22 21:15]
+Todos
+
+Sandra sousa, [2026.12.22 21:15]
+chocolate
+
+simone, [2026.12.22 21:15]
+chocolates
+
+Zânia, [2026.12.22 21:15]
+dinheiro
+
+Neuza Alexandra, [2026.12.22 21:15]
+sim
+
+YARA VARELA, [2026.12.22 21:15]
+chocolate
+
+Rickyson, [2026.12.22 21:15]
+Todos
+
+Jesselainy Quaresma, [2026.12.22 21:15]
+Chocolate
+
+Elizângela 0linda, [2026.12.22 21:15]
+todos kk
+
+bastos, [2026.12.22 21:15]
+Todos
+
+diego, [2026.12.22 21:15]
+todos
+
+Fernanda, [2026.12.22 21:15]
+sim
+
+fil4u, [2026.12.22 21:15]
+Todos🤣
+
+paulo h, [2026.12.22 21:15]
+Dinero
+
+Suely Domingues, [2026.12.22 21:15]
+chocolate
+
+Svitlana, [2026.12.22 21:15]
+🚗
+
+Ivanete, [2026.12.22 21:15]
+chocolate
+
+luff, [2026.12.22 21:15]
+todos
+
+Ester Nunes, [2026.12.22 21:15]
+chocolate
+
+Armando, [2026.12.22 21:15]
+Bolos e chocolates
+
+Ilto, [2026.12.22 21:15]
+todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d8d56d175c7379ee24358240f8721ee55f8e9e23c963358794c4948b9afe05ca.png)
+[Contexto 2](../../assets/originals/3ec46b202b8cf4aae2e28bdc7db9c513a1f847ccb5177e0a0bd48fe648b67e22.png)
+[Contexto 3](../../assets/originals/fd3f47b6632c9e5dfbb8b0bcd44d14c296f022086d7749644090c4585239e948.png)
+[Contexto 4](../../assets/originals/5c69f2fe51af2ac7c72c0f0fd8b8472f9369003fab75f1d2c9a095bc7f15098b.png)
+[Contexto 5](../../assets/originals/db7e88d2593f94781a90f5e26ee75b8c1514b2abf83d042444c3bf34f77c6f2b.png)
+[Contexto 6](../../assets/originals/f255f614756d5247401b2bb605f4533586fa6df3eebefd625bfb962ec30a0fb3.png)
+[Contexto 7](../../assets/originals/5ea9573904dd0034621f51fb7269fb821edf6370614c10d958a53db6d0862753.png)
+[Contexto 8](../../assets/originals/835840d01ad73945d1f9c52257898da69507a086a465dbc1d6701343cbaa112e.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/02cca0ac64168c964c51f255f94aa1e59a319b1fbe4e4e284ae8e503c51c3873.png)
+
+```text
+Cleitin, [2026.12.22 21:14]
+todos
+
+Brice Cunha, [2026.12.22 21:14]
+vinho
+
+roxana montes, [2026.12.22 21:14]
+Família
+
+Armando, [2026.12.22 21:14]
+Alusivo ao dia
+
+Bruno Ferreira, [2026.12.22 21:14]
+todos
+
+mary, [2026.12.22 21:14]
+Gosto de todos eles.
+
+Alexandre Souza - Brasil, [2026.12.22 21:14]
+todos
+
+Cido, [2026.12.22 21:15]
+chocolate
+
+maria quintinhas, [2026.12.22 21:15]
+perfume prada
+
+Dennis Adones, [2026.12.22 21:15]
+iPhone
+
+Josiana, [2026.12.22 21:15]
+dinheiro
+
+Claudia, [2026.12.22 21:15]
+todos
+
+Queieoz, [2026.12.22 21:15]
+Perfume
+
+Cardoso, [2026.12.22 21:15]
+todos
+
+tiago fotógrafo, [2026.12.22 21:15]
+boa noite
+
+Cristina, [2026.12.22 21:15]
+todos
+
+Dja Araujo, [2026.12.22 21:15]
+sim
+
+melo, [2026.12.22 21:15]
+Ferreiro rocher é bom demais 🤤
+
+Andreia Baron, [2026.12.22 21:15]
+Família
+
+Michele, [2026.12.22 21:15]
+todos
+
+Ilto, [2026.12.22 21:15]
+chocolate
+
+Hugo, [2026.12.22 21:15]
+todos
+
+Brice Cunha, [2026.12.22 21:15]
+Chocolate
+
+João Batista, [2026.12.22 21:15]
+Todos
+
+Amado, [2026.12.22 21:15]
+Boa noite
+
+Aliona, [2026.12.22 21:15]
+Todos
+
+Leonor, [2026.12.22 21:15]
+Dinheiro
+
+Ncono, [2026.12.22 21:15]
+dinheiro
+
+Queieoz, [2026.12.22 21:15]
+É dinheiro se puder
+
+Luísa Montenegro, [2026.12.22 21:15]
+todos
+
+Ligia, [2026.12.22 21:15]
+iphone
+
+priscilla, [2026.12.22 21:15]
+Chocolate
+
+Gustavo Gomes, [2026.12.22 21:15]
+todos
+
+kawã, [2026.12.22 21:15]
+todis
+
+Daniela, [2026.12.22 21:15]
+saude
+
+Freitas, [2026.12.22 21:15]
+dinheiro
+
+Elly, [2026.12.22 21:15]
+todos
+
+Selma Flor., [2026.12.22 21:15]
+sim
+
+Paulo Ramalho, [2026.12.22 21:15]
+sim
+
+Eduardo Viegas, [2026.12.22 21:15]
+Sim
+
+maria quintinhas, [2026.12.22 21:15]
+prada perfume
+
+Natércia, [2026.12.22 21:15]
+Chocolate
+
+Sandy, [2026.12.22 21:15]
+Não vi nenhuma imagem
+
+luiza, [2026.12.22 21:15]
+todos
+
+Luiz, [2026.12.22 21:15]
+todos
+
+mariana, [2026.12.22 21:15]
+chocolate😃
+
+Martinho, [2026.12.22 21:15]
+todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/835840d01ad73945d1f9c52257898da69507a086a465dbc1d6701343cbaa112e.png)
+[Contexto 2](../../assets/originals/181a83193cf89f38874188e59fe8ef367403c0f8cfdce4b447d176f98a4002d4.png)
+[Contexto 3](../../assets/originals/50ac09b26b85497183b64afc653358cea1368d7a69ae213384cd89811d8f8292.png)
+[Contexto 4](../../assets/originals/d8cabe3103b48c4a90da7eb6b7162469f793bdbb650ed774696076bf33a37178.png)
+[Contexto 5](../../assets/originals/14127dae4314265d794545ce329b72d37784feade06a25b9dbc410751e0de785.png)
+[Contexto 6](../../assets/originals/d0fd433db1e61fa71ca4709622002c7633dd8dc1e6aa84fa75541876381d4b39.png)
+[Contexto 7](../../assets/originals/ead547f6fec175f0f8134728d2426a9dab45fbe498032146409c316ddd64b5aa.png)
+[Contexto 8](../../assets/originals/02cca0ac64168c964c51f255f94aa1e59a319b1fbe4e4e284ae8e503c51c3873.png)
+
