@@ -1515,3 +1515,147 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/a69248fb1686e82028c671855474d698e9a6d2b90cce2c7f93926f5ea774bd21.png)
 [Contexto 9](../../assets/originals/655a07f0670bfe9857267094dea5624c53d472ac82560be19898f02f4ca7b38c.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/21f49af96e51bf18ac0e7f72562fd594c68be3c71c7a9c936e266b5174be4bcf.png)
+
+```text
+João Dias, [2026.12.22 13:35]
+[ Foto ]
+
+Rosangela, [2026.12.22 13:36]
+[ Foto ]
+
+Susanna, [2026.12.22 14:01]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 14:02]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Preparem antecipadamente fundos suficientes, para evitarem perder o horário de compra.
+
+keliane, [2026.12.22 14:04]
+[ Foto ]
+
+keliane, [2026.12.22 14:04]
+[ Foto ]
+
+Flavia, [2026.12.22 14:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/655a07f0670bfe9857267094dea5624c53d472ac82560be19898f02f4ca7b38c.png)
+[Contexto 2](../../assets/originals/6e054d2fc93635c50e6a77d3dfd1acd7ea32d06930957be2fc62c5acb2a7ef3e.png)
+[Contexto 3](../../assets/originals/640191c4c6fbc756c65e12fc684c9fd91e76832960fe6a8da6d9306793099ee2.png)
+[Contexto 4](../../assets/originals/398c435bca3904e479410351470e78be3b2ea7f92aaa375c9a2dc82b1f2542d6.png)
+[Contexto 5](../../assets/originals/967ef8280fc1d8cf4c693e697da89e7ce07f823c255f219aec1afc52012dd895.png)
+[Contexto 6](../../assets/originals/a01dcb7159743e4511ecb01e498111360764870dee68192f0b04956347167b7d.png)
+[Contexto 7](../../assets/originals/eb1b66d7beafffe2d9ebb7c34dd52e9b82684d7d6b9eb91e0c17f7f30b979d77.png)
+[Contexto 8](../../assets/originals/debeb980d45d6450b78de853d73888d8928b48b85fc52fdacdc90a83cb525097.png)
+[Contexto 9](../../assets/originals/21f49af96e51bf18ac0e7f72562fd594c68be3c71c7a9c936e266b5174be4bcf.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/941427d8779867fa2b09fde3e230c63a909afba5865e8f8628dd8d628c43ea41.png)
+
+```text
+Felismina, [2026.12.22 13:25]
+[ Foto ]
+
+Felismina, [2026.12.22 13:25]
+Já ajudei a L2 a preparar fundos suficientes.
+
+Helia Correia, [2026.12.22 13:26]
+Olá acabou promoção  dobrar
+
+Beatriz, [2026.12.22 13:31]
+[ Foto ]
+
+Beatriz, [2026.12.22 13:31]
+Já preparei a conta TIMI MALL do meu colega.
+
+keven_dodoi, [2026.12.22 13:33]
+O pessoal quê tem iPhone e não conseguio colocar a bicicleta ª rolar é só aguardar o codigo das 19h e puxar a nuvem branca com jeitinho ate aparecer “Go”, aí vocês conseguiram colocar ª chave dinamica não entrem em panico
+
+keven_dodoi, [2026.12.22 13:33]
+[ Foto ]
+
+keven_dodoi, [2026.12.22 13:33]
+[ Foto ]
+
+keven_dodoi, [2026.12.22 13:33]
+Tem k esperar chave das 19
+
+João Dias, [2026.12.22 13:35]
+[ Foto ]
+
+Rosangela, [2026.12.22 13:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21f49af96e51bf18ac0e7f72562fd594c68be3c71c7a9c936e266b5174be4bcf.png)
+[Contexto 2](../../assets/originals/78d4afb30651377a851145ab1b7e1a27dc1db456d1411ec840c3c888a3826555.png)
+[Contexto 3](../../assets/originals/3932d12e1952284f0bb78e9fb8a6dbdcffaef035c95d1dab65ad47fd3812544a.png)
+[Contexto 4](../../assets/originals/771b504cb2417b4e4c5dabb89675ced1a30d2b05df71e8ef853204327b40eeca.png)
+[Contexto 5](../../assets/originals/b5395f9f3e681df76a12c253d44579ba8d191a1b014ee9afb9e197c237dc3c50.png)
+[Contexto 6](../../assets/originals/8560a69dfaf20f0bb80508eef5604c6a18f14f9c2b83a7dd44db730d35cc7d76.png)
+[Contexto 7](../../assets/originals/d472060dc9b1c5f519cb0025f64c6d3fe60db26c44a291c0f9af0ff6b6935bfc.png)
+[Contexto 8](../../assets/originals/941427d8779867fa2b09fde3e230c63a909afba5865e8f8628dd8d628c43ea41.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/484d70bb3b18dcaaf4e47ae65590251c9e09cf85fc8d91c264efd10f1f7744a7.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.22 13:08]
+e o mesmo de log in.
+Tenta 123456
+
+Juh, [2026.12.22 13:13]
+[ Foto ]
+
+Lim10H, [2026.12.22 13:14]
+Mesmo fazendo o login não dá opção para rodar bicicleta 🤔
+
+Polly, [2026.12.22 13:16]
+tentem entrar pelo computador
+
+Larissa da Silva, [2026.12.22 13:16]
+agora você vai conseguir só a noite. porque é até 13h para rodar o equipamento
+
+Larissa da Silva, [2026.12.22 13:16]
+[ Foto ]
+
+Jadhy, [2026.12.22 13:17]
+[ Foto ]
+
+Denise, [2026.12.22 13:22]
+bom dia
+
+Felismina, [2026.12.22 13:25]
+[ Foto ]
+
+Felismina, [2026.12.22 13:25]
+Já ajudei a L2 a preparar fundos suficientes.
+
+Helia Correia, [2026.12.22 13:26]
+Olá acabou promoção  dobrar
+
+Beatriz, [2026.12.22 13:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/941427d8779867fa2b09fde3e230c63a909afba5865e8f8628dd8d628c43ea41.png)
+[Contexto 2](../../assets/originals/917b93595f12b153713bc09045cf24a29111a80f7d820d229749fb5b7b1468a7.png)
+[Contexto 3](../../assets/originals/b84bb3d4e504c2fca8285777e81c9aaf15df244ad75e575a6502a746fb182272.png)
+[Contexto 4](../../assets/originals/62dc1cd59b905ba8b301bdd6e9e40ff99503d350e9b6de3e4cdf67e61ba1740c.png)
+[Contexto 5](../../assets/originals/f7586c398611a0e2aad4b8e2126061cae8ab9a6a90747f83e8cf7d024e8a9d24.png)
+[Contexto 6](../../assets/originals/e934dd384a8ce5b0b4cd17ca944119b00fa735164e66c28802e4cd6fc566f76a.png)
+[Contexto 7](../../assets/originals/7cbed6abd92677cabd06c2e7c8791f1956297386d239bf92dc71e6f0a48a33c4.png)
+[Contexto 8](../../assets/originals/484d70bb3b18dcaaf4e47ae65590251c9e09cf85fc8d91c264efd10f1f7744a7.png)
+
