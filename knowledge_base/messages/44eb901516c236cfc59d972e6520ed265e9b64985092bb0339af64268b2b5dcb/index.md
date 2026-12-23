@@ -1,0 +1,1753 @@
+# TIMI-68
+
+Mensagens copiadas diretamente do BonChat. Texto do clipboard preservado integralmente.
+Os blocos seguem a recolha da vista mais recente para a mais antiga; podem sobrepor-se.
+A data de captura não substitui as datas nativas das mensagens.
+
+## Bloco 1
+
+[Imagem de contexto](../../assets/originals/baed2d94cbb393c70c644bf7f9070b9c5b1201ccaacc0fe411b60731554d3302.png)
+
+```text
+Theodore, [2026.12.22 23:07]
+🎄 Espalhe as boas festas TIMI!
+
+Podes comprar doces ou pequenas lembranças para oferecer a colegas, família, amigos e vizinhos. O orçamento é de 5–10 dólares por presente e o custo é reembolsado por mim. Cada presente deve levar um cartão de Natal com a marca TIMI. Guarda a fatura e envia uma foto da mesma.
+
+📋 Faz primeiro a contagem de pessoas, presentes e orçamento total e reporta-me tudo junto. Vamos levar as boas festas TIMI a mais famílias em Portugal! 🎁
+
+Theodore, [2026.12.22 23:08]
+[ Foto ]
+
+Theodore, [2026.12.22 23:08]
+🚀 Última contagem decrescente! Hoje é o último dia da campanha de benefícios por tempo limitado TIMI
+
+🎁 Bónus de recomendação com mais 50%
+🎄 Novo parceiro: compre um, leve dois
+⏰ O tempo está a acabar, age agora, partilha e recomenda, não deixes escapar a última oportunidade de benefícios!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/baed2d94cbb393c70c644bf7f9070b9c5b1201ccaacc0fe411b60731554d3302.png)
+
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/91e1f7d38134b4f957ba1a2d4d6d1612638af22b04c14c9ba1a39dc298840f9d.png)
+
+```text
+Theodore, [2026.12.22 23:01]
+[ Foto ]
+
+Theodore, [2026.12.22 23:02]
+🎉 A segunda loja de experiência 4S de bicicletas partilhadas da TIMI no Brasil vai abrir oficialmente no dia 27 de dezembro, em Londrina!
+
+📍 Endereço: Rua Benjamin Constant, Centro, Londrina - PR, CEP 86020-320.
+
+Convidamos os parceiros, familiares e amigos das redondezas a aparecerem e a testemunharem juntos este novo marco no desenvolvimento da TIMI no mercado brasileiro! 🚀
+
+Theodore, [2026.12.22 23:07]
+[ Foto ]
+
+Theodore, [2026.12.22 23:07]
+🎄 Espalhe as boas festas TIMI!
+
+Podes comprar doces ou pequenas lembranças para oferecer a colegas, família, amigos e vizinhos. O orçamento é de 5–10 dólares por presente e o custo é reembolsado por mim. Cada presente deve levar um cartão de Natal com a marca TIMI. Guarda a fatura e envia uma foto da mesma.
+
+📋 Faz primeiro a contagem de pessoas, presentes e orçamento total e reporta-me tudo junto. Vamos levar as boas festas TIMI a mais famílias em Portugal! 🎁
+
+Theodore, [2026.12.22 23:08]
+[ Foto ]
+
+Theodore, [2026.12.22 23:08]
+🚀 Última contagem decrescente! Hoje é o último dia da campanha de benefícios por tempo limitado TIMI
+
+🎁 Bónus de recomendação com mais 50%
+🎄 Novo parceiro: compre um, leve dois
+⏰ O tempo está a acabar, age agora, partilha e recomenda, não deixes escapar a última oportunidade de benefícios!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/baed2d94cbb393c70c644bf7f9070b9c5b1201ccaacc0fe411b60731554d3302.png)
+[Contexto 2](../../assets/originals/f3bbd249890ddaf83fa0fe5ae1c876c1ce983cc63bd660f51bbf46ac69a6db5f.png)
+[Contexto 3](../../assets/originals/55f708d825422b99d6a162d5a38da440265254126f9a741317cfd6e3add91251.png)
+[Contexto 4](../../assets/originals/60d07f80ed21e49f7810860c4ec74bc80d1cdeb4a86f3e12accd91851a9d8833.png)
+[Contexto 5](../../assets/originals/33b1704e95ac0be976423d28ecd9f3fbe6aca2892ba6a409131302117368a802.png)
+[Contexto 6](../../assets/originals/3ff1f01318a3b5ca4a4f94dbc7d5ff60807538568cdbaee87c5931057b24a79a.png)
+[Contexto 7](../../assets/originals/515fb309bf874dbc5693b0d521a30d9fb8eefb76551d0b50d85aa104f02da652.png)
+[Contexto 8](../../assets/originals/91e1f7d38134b4f957ba1a2d4d6d1612638af22b04c14c9ba1a39dc298840f9d.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/a3e27e28d0d66e5e1c46bb9c1ce937cbb2cc82ba984efd891e121df7f17cd180.png)
+
+```text
+T.A, [2026.12.22 22:45]
+[ Foto ]
+
+T.A, [2026.12.22 22:45]
+[ Foto ]
+
+T.A, [2026.12.22 22:45]
+[ Foto ]
+
+T.A, [2026.12.22 22:45]
+[ Foto ]
+
+Theodore, [2026.12.22 23:01]
+[ Foto ]
+
+Theodore, [2026.12.22 23:02]
+🎉 A segunda loja de experiência 4S de bicicletas partilhadas da TIMI no Brasil vai abrir oficialmente no dia 27 de dezembro, em Londrina!
+
+📍 Endereço: Rua Benjamin Constant, Centro, Londrina - PR, CEP 86020-320.
+
+Convidamos os parceiros, familiares e amigos das redondezas a aparecerem e a testemunharem juntos este novo marco no desenvolvimento da TIMI no mercado brasileiro! 🚀
+
+Theodore, [2026.12.22 23:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e49f26fed37a343463357f05d34b2b0230b81521b5c93874bf39694c0a991f3b.png)
+[Contexto 2](../../assets/originals/4129a033654ceeef02c0f4a4602c7ca91b75137a4b7b44a663b08b55df01bc01.png)
+[Contexto 3](../../assets/originals/7a901c6b8159a212a5624f0a6f38d3b7b78df52cabe0b2b028ef047e81f26709.png)
+[Contexto 4](../../assets/originals/d8d47b27247b39df42dec35e233d23290bc30d5d0998ffa57e5d4a7922677a59.png)
+[Contexto 5](../../assets/originals/88928bc4a1fd837ead31c44dc637272275b4046ac2249991178a7552a07b582f.png)
+[Contexto 6](../../assets/originals/64f5a20bfbadf4b37b055a59e3eafb94d7705e190a5ae92f44d2f9871b3ed4ef.png)
+[Contexto 7](../../assets/originals/3c5f87a814ea25520ec5e6662232c91a1d4630593bfbded2ccb02c99fecb11c3.png)
+[Contexto 8](../../assets/originals/a3e27e28d0d66e5e1c46bb9c1ce937cbb2cc82ba984efd891e121df7f17cd180.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/e8c6b287690f17ac671d87c8ac4d99d92133caa29417d436fc18c0fb7223c9fe.png)
+
+```text
+bruno silva, [2026.12.22 22:35]
+presente
+
+Belmira, [2026.12.22 22:42]
+[ Foto ]
+
+Belmira, [2026.12.22 22:42]
+[ Foto ]
+
+Belmira, [2026.12.22 22:43]
+Olá a todos, sou a Belmira. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+T.A, [2026.12.22 22:45]
+[ Foto ]
+
+T.A, [2026.12.22 22:45]
+[ Foto ]
+
+T.A, [2026.12.22 22:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a3e27e28d0d66e5e1c46bb9c1ce937cbb2cc82ba984efd891e121df7f17cd180.png)
+[Contexto 2](../../assets/originals/991c266b6972b524b9dd7d9afeb67296d7f4f1d7868224a22ae1401f13d130e5.png)
+[Contexto 3](../../assets/originals/c89613adf01213964e9998ba58cd459de4dbf9a3ef07a388c57046fc3e4ee66d.png)
+[Contexto 4](../../assets/originals/13403ed254f5c04133d7c581437bacb9e83f768441a0bdc64d335b2a227af575.png)
+[Contexto 5](../../assets/originals/a9dffbc05262519a4f13ddc5c87eecfae03d2cf528f68ec12c0e158ba591881e.png)
+[Contexto 6](../../assets/originals/c10f9d802b8c9063ff229696a456aa49db4b37950826304fd07c0f1d2d4d23ff.png)
+[Contexto 7](../../assets/originals/43bfd88d7ce6340db87be0a8fec4646d15207e948a3c93d0b5eb0619f1963e43.png)
+[Contexto 8](../../assets/originals/e8c6b287690f17ac671d87c8ac4d99d92133caa29417d436fc18c0fb7223c9fe.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/aea15c87aa0125cd92f5e30c73878275d91cecfada3400b16ae6da26de4f811f.png)
+
+```text
+Andrea Bispo, [2026.12.22 22:01]
+[ Foto ]
+
+Andreia Lima, [2026.12.22 22:08]
+Boa noite
+
+Andrea Bispo, [2026.12.22 22:11]
+O sorteio do código resgate?
+
+Paula Ferreira, [2026.12.22 22:27]
+[ Foto ]
+
+Paula Ferreira, [2026.12.22 22:27]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 22:34]
+https://academia-timi.netlify.app/
+ este link têm bastante information. 👆
+
+bruno silva, [2026.12.22 22:35]
+presente
+
+Belmira, [2026.12.22 22:42]
+[ Foto ]
+
+Belmira, [2026.12.22 22:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e8c6b287690f17ac671d87c8ac4d99d92133caa29417d436fc18c0fb7223c9fe.png)
+[Contexto 2](../../assets/originals/5018968a4f47b1f9871a27b4c6b613d7770b06f9587511e18d87c950a3ee70dd.png)
+[Contexto 3](../../assets/originals/96cf423ef3f839d48c75f2b6d0cfe1a4b84fe49993a6010d1cd0eaf8f69112f7.png)
+[Contexto 4](../../assets/originals/a3fa6b811a3be3761b5fd70d51bb2af93c73a1b11847c9a688a6d3d50cc17783.png)
+[Contexto 5](../../assets/originals/4d1271c1e3a953e25ade74ee5a524bd62342b064f03b0ec0e4962596f6458ef3.png)
+[Contexto 6](../../assets/originals/5de38b2463d328cafa0f4839f568fd633a12a1456e7d9c8a76e41f824f792234.png)
+[Contexto 7](../../assets/originals/b8f18316e99f35f73bf24534441decd8f261b0b1f8da65eb172273572fb1bf23.png)
+[Contexto 8](../../assets/originals/aea15c87aa0125cd92f5e30c73878275d91cecfada3400b16ae6da26de4f811f.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/6af852ebfc23f8a4d71881ea750e36c8a692e73c57f5bb88cbce95adc4f5a3f1.png)
+
+```text
+Pedro Valente, [2026.12.22 21:52]
+[ Foto ]
+
+Cristina, [2026.12.22 21:52]
+[ Foto ]
+
+Cristina, [2026.12.22 21:52]
+[ Foto ]
+
+Odália, [2026.12.22 21:53]
+Pode me ajudar
+
+Andrea Bispo, [2026.12.22 21:54]
+938432
+
+Odália, [2026.12.22 21:54]
+938432
+
+Andrea Bispo, [2026.12.22 21:55]
+O que precisas?
+
+Odália, [2026.12.22 21:56]
+A entender como ver se você é sortiada
+
+Andrea Bispo, [2026.12.22 22:01]
+[ Foto ]
+
+Andreia Lima, [2026.12.22 22:08]
+Boa noite
+
+Andrea Bispo, [2026.12.22 22:11]
+O sorteio do código resgate?
+
+Paula Ferreira, [2026.12.22 22:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aea15c87aa0125cd92f5e30c73878275d91cecfada3400b16ae6da26de4f811f.png)
+[Contexto 2](../../assets/originals/07002590879443922995b6bd31e78070b1c1d13ba59dc64c1616f900a0c1e833.png)
+[Contexto 3](../../assets/originals/69280d214df94ff4983da36cee2bfcc37d7093f7e13262562df7b8066d88c5c5.png)
+[Contexto 4](../../assets/originals/928d6bd3c7fa0c21bf70c979283757dbcc839159677498bffbced34584e9c88e.png)
+[Contexto 5](../../assets/originals/f214aa20fb78a0b30be73269731f44c4e21a6f2f012b075dbe0e30a927295125.png)
+[Contexto 6](../../assets/originals/e8cffed768bfce4c3a56bbb98fbf8c9f0b5c715c5a9523d4ff9a44b6786b01cd.png)
+[Contexto 7](../../assets/originals/3196d87b0953121eccf55b4ee5ef25424d8c34ae486f4be37a51501381116cc5.png)
+[Contexto 8](../../assets/originals/6af852ebfc23f8a4d71881ea750e36c8a692e73c57f5bb88cbce95adc4f5a3f1.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/ff3e0decc7241724ae39f769a245f38cf2109d272c132d39f322eb2e805b8c7e.png)
+
+```text
+Arlete, [2026.12.22 21:48]
+089
+
+Anastásia 💕, [2026.12.22 21:48]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:49]
+Entendi  que precisas da foto da factura  da prenda, e número de prendas que vão receber as prendas.
+
+Jane Marques, [2026.12.22 21:49]
+Boa noite 
+Podem me passar o cod da noite por gentileza?
+Da bicicleta
+
+João Olívio, [2026.12.22 21:50]
+boa noite presente
+
+Nuno Alexandre, [2026.12.22 21:51]
+Boa noite. Ontem como tive a terminação do código de resgate fui comprar um perfume no valor de 50 dólares, Quero agradecer à TIMI e em especial ao meu gestor Theodore por toda a dedicação e ajuda neste processo. Muito obrigado.
+
+Nuno Alexandre, [2026.12.22 21:51]
+[ Foto ]
+
+Pedro Valente, [2026.12.22 21:52]
+[ Foto ]
+
+Cristina, [2026.12.22 21:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6af852ebfc23f8a4d71881ea750e36c8a692e73c57f5bb88cbce95adc4f5a3f1.png)
+[Contexto 2](../../assets/originals/48f3bc07f02103361fe1be0d1783661e1cb1afc10fcec37c7eff71a8e099b6ee.png)
+[Contexto 3](../../assets/originals/5c18496893da167523fb5c17dd6cd8e11aa0a1bdf87196d52cb2d1cbbdf31ca2.png)
+[Contexto 4](../../assets/originals/9a09d1e3c7ec2702f3ddfca35fb59aabe6190283e1d5ad263a50fcc534e9de9c.png)
+[Contexto 5](../../assets/originals/d5171c1fec4904bdde471ddeff5ccdae3920bfcdd01c8828bbb4d4a1a13a0177.png)
+[Contexto 6](../../assets/originals/c23be2f2d494511523c12f4a0d31df7a6a2d32712616595fc666f1c0658a8408.png)
+[Contexto 7](../../assets/originals/06439fb22b24b75a4c9e6d32a6ab062fd26a796718d4262e96669e0db6574c51.png)
+[Contexto 8](../../assets/originals/ff3e0decc7241724ae39f769a245f38cf2109d272c132d39f322eb2e805b8c7e.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/debe45d3ec466ec3d563d46b12a527787dba8928bfb06aa4720c757e77f72a58.png)
+
+```text
+Odália, [2026.12.22 21:38]
+As Minh prendas falta só organizar
+
+Tatss, [2026.12.22 21:39]
+Obrigada
+
+Armando, [2026.12.22 21:40]
+Ok
+Obrigado pela atenção
+
+Andrea Bispo, [2026.12.22 21:41]
+Posso ajudar?
+
+Lenia, [2026.12.22 21:42]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:43]
+🤣🤣
+
+bruno silva, [2026.12.22 21:43]
+Boa noite
+
+Denis Cabral, [2026.12.22 21:43]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:45]
+Bem vinda!👏👏👏💪
+
+Brito, [2026.12.22 21:46]
+Alguém me pode explicar como se faz o registo das prendas que comprarmos?
+
+Anastásia 💕, [2026.12.22 21:47]
+obrigada theodore
+
+Anastásia 💕, [2026.12.22 21:47]
+pela recompensa
+
+Arlete, [2026.12.22 21:48]
+089
+
+Anastásia 💕, [2026.12.22 21:48]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:49]
+Entendi  que precisas da foto da factura  da prenda, e número de prendas que vão receber as prendas.
+
+Jane Marques, [2026.12.22 21:49]
+Boa noite 
+Podem me passar o cod da noite por gentileza?
+Da bicicleta
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff3e0decc7241724ae39f769a245f38cf2109d272c132d39f322eb2e805b8c7e.png)
+[Contexto 2](../../assets/originals/b3b749dd94e001e33623b48d5982c474ce9ff89dfc9bb9718f3145d9ffd8b4ab.png)
+[Contexto 3](../../assets/originals/91342408607a5ea38541721c96ef42ac7d1eb7dab3898af7bc503d164d65592e.png)
+[Contexto 4](../../assets/originals/f5a7520bfc197702c876b034d4d5603077aaf2bdb2c51b845dd6893d2126e8d2.png)
+[Contexto 5](../../assets/originals/7a3277e1fed1088ebdb5b4d9e152848c9092fb76a968520ffdb003fbc8c61043.png)
+[Contexto 6](../../assets/originals/1c113b815b5ab55b8ab7b3ab35ee92eaf19b34f3d7e3406f4a5276341b755f31.png)
+[Contexto 7](../../assets/originals/13ea55f92601b4ad3db0f9bfd5b49848137a434bbf987c755dc667e205e8e0ca.png)
+[Contexto 8](../../assets/originals/debe45d3ec466ec3d563d46b12a527787dba8928bfb06aa4720c757e77f72a58.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/9bf10c220e4710214c89d477a43b9d46eb929e12cd28e5d0b46e94b47ca49f84.png)
+
+```text
+Áriana Stratan, [2026.12.22 21:37]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.22 21:37]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:37]
+Penso que não. 
+É só visitar a loja e melhor será se levar mais pessoas para conhecer a loja.
+
+Odália, [2026.12.22 21:37]
+Eu até hoje ainda não me encontrei
+To aí perdida
+
+Paula Ferreira, [2026.12.22 21:38]
+[ Foto ]
+
+Odália, [2026.12.22 21:38]
+As Minh prendas falta só organizar
+
+Tatss, [2026.12.22 21:39]
+Obrigada
+
+Armando, [2026.12.22 21:40]
+Ok
+Obrigado pela atenção
+
+Andrea Bispo, [2026.12.22 21:41]
+Posso ajudar?
+
+Lenia, [2026.12.22 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/debe45d3ec466ec3d563d46b12a527787dba8928bfb06aa4720c757e77f72a58.png)
+[Contexto 2](../../assets/originals/2125aaf1212b1ccc5c318cce1659f951807471ce18418d2908b2ebc433266e11.png)
+[Contexto 3](../../assets/originals/fc2a2e9a4ff6e8e703f6ed8824342b147d1caec526c9b6bdbf95e597e1ee1157.png)
+[Contexto 4](../../assets/originals/a2b48f7e4133d1b4efd066e2e98a99784d7cf2a5201034e96d66cf9e9243ea8c.png)
+[Contexto 5](../../assets/originals/850bb572e2090d748fe7e099648f8bab2992952667f9a85ebf9a9f49af0df0df.png)
+[Contexto 6](../../assets/originals/117c486f29f5fffe43acfad11434bfdf26e4186b6dd4380715336a8315240554.png)
+[Contexto 7](../../assets/originals/93153a9d6136c0aea985a8dac97ac17d1ee7dbc06e39ff449ff4e30751ab3560.png)
+[Contexto 8](../../assets/originals/9bf10c220e4710214c89d477a43b9d46eb929e12cd28e5d0b46e94b47ca49f84.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/d2965da4a97740f0aa0015c9b2318c3e275ea3e3beb8246ae4c7c2569d06623e.png)
+
+```text
+Tatiane, [2026.12.22 21:36]
+hoje é meu primeiro dia, fiquei um pouco perdida mas amanhã vou conseguir aproveitar melhor a reunião.😄
+
+Aliona, [2026.12.22 21:36]
+[ Foto ]
+
+Carlos Brandão, [2026.12.22 21:36]
+Parabéns Sandra 💪💪
+
+Ncono, [2026.12.22 21:37]
+[ Foto ]
+
+Ncono, [2026.12.22 21:37]
+Vamos pra com o nosso pai Theodore melhor gestor
+
+Áriana Stratan, [2026.12.22 21:37]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.22 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9bf10c220e4710214c89d477a43b9d46eb929e12cd28e5d0b46e94b47ca49f84.png)
+[Contexto 2](../../assets/originals/3371213160647cf4381097a439ab6041832ac780b0503626991c0940d99b2f17.png)
+[Contexto 3](../../assets/originals/d65c666000f3923c10dcb7af2c49b97949f1b43d4cce2202d917553aeae0f59a.png)
+[Contexto 4](../../assets/originals/abfe7687f92ca8bc28c3fb7cf434d6d80e2e7b107b4de8b8d0d53cb36b8769c3.png)
+[Contexto 5](../../assets/originals/827c06065406031290eb69435a252174fb3afbbea2597b7cabbdab078c533307.png)
+[Contexto 6](../../assets/originals/38e48c22e4d38c0f4b1e7b8a33f92c18413a89733362105c6c93d24acab1a1b7.png)
+[Contexto 7](../../assets/originals/af41a39deaa249ce3952cac976d493cbab4552558d87b66e7342f1b5c700dbdc.png)
+[Contexto 8](../../assets/originals/d2965da4a97740f0aa0015c9b2318c3e275ea3e3beb8246ae4c7c2569d06623e.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/332f03aed8af93550c49b4510bb421ca0d9e40f0c83021d18e00248580fc0928.png)
+
+```text
+Fernanda, [2026.12.22 21:36]
+obgada  pela reunião
+
+Lenia, [2026.12.22 21:36]
+[ Foto ]
+
+Armando, [2026.12.22 21:36]
+Será necessário fazer uma marcação?
+
+Andrea Bispo, [2026.12.22 21:36]
+👏👏👏🙏
+
+maria quintinhas, [2026.12.22 21:36]
+noa noite
+
+Aliona, [2026.12.22 21:36]
+[ Foto ]
+
+Tatiane, [2026.12.22 21:36]
+hoje é meu primeiro dia, fiquei um pouco perdida mas amanhã vou conseguir aproveitar melhor a reunião.😄
+
+Aliona, [2026.12.22 21:36]
+[ Foto ]
+
+Carlos Brandão, [2026.12.22 21:36]
+Parabéns Sandra 💪💪
+
+Ncono, [2026.12.22 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d2965da4a97740f0aa0015c9b2318c3e275ea3e3beb8246ae4c7c2569d06623e.png)
+[Contexto 2](../../assets/originals/708a70571bfcc1e3185059369b7d8c272627424553c07ff3b17e0b6c787abf18.png)
+[Contexto 3](../../assets/originals/8815a7cf1e28db5aef9c0c58396ee414d58cb57868683b08b45b2e10385e89b8.png)
+[Contexto 4](../../assets/originals/9aec5e921dec56ff4eadb92d2e56f8641f0c7c490ce32d79103798e789c23029.png)
+[Contexto 5](../../assets/originals/ca6d1a19d0299f87f2701bbb51d7fae15fe459185214b853020478c828c12521.png)
+[Contexto 6](../../assets/originals/1d7168e48d80d730d8103980dbc40325d03dea0dbc88f0f69ace7253bc67b8fd.png)
+[Contexto 7](../../assets/originals/ab44d0bc27172a2abd3c981cbe653fcf732bac8216916dc1e80478ea3f16156f.png)
+[Contexto 8](../../assets/originals/332f03aed8af93550c49b4510bb421ca0d9e40f0c83021d18e00248580fc0928.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/66d19a827989409a379dcb31b17bbeb3f9e3495e491b6948880755adfc5beadd.png)
+
+```text
+ana martins, [2026.12.22 21:34]
+Tem de abrir a aplicação, depois clica no espaço onde diz código de resgate e insere o número dado pelo Theodore. Tem de ser rápido, pois o prêmio esgota num abrir e fechar de olhos.
+
+Ana Dantas, [2026.12.22 21:34]
+obrigada
+
+Andrea Bispo, [2026.12.22 21:35]
+0.52 obrigado Theodore. 🙏
+
+maria quintinhas, [2026.12.22 21:35]
+ja a cabou certo
+
+MORETTO, [2026.12.22 21:35]
+[ Foto ]
+
+costa, [2026.12.22 21:35]
+[ Foto ]
+
+Carlos Fernandes, [2026.12.22 21:35]
+muito bom
+
+Armando, [2026.12.22 21:35]
+Mas será necessário fazer marcação?
+
+Inácio, [2026.12.22 21:35]
+[ Foto ]
+
+Miguel, [2026.12.22 21:35]
+Boa noite obrigado
+
+Relíquia Tioló, [2026.12.22 21:35]
+obrigada pela Reunião
+
+Lopes, [2026.12.22 21:35]
+Obrigada boa noite
+
+Odália, [2026.12.22 21:35]
+068
+
+ana martins, [2026.12.22 21:35]
+Tem de abrir a aplicação, depois clica no espaço onde diz código de resgate e insere o número dado pelo Theodore. Tem de ser rápido, pois o prêmio esgota num abrir e fechar de olhos.
+
+Fernando, [2026.12.22 21:35]
+Será o vencedor.
+
+Inácio, [2026.12.22 21:35]
+Olá a todos, sou o Inácio. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+costa, [2026.12.22 21:36]
+Top
+
+Fernanda, [2026.12.22 21:36]
+obgada  pela reunião
+
+Lenia, [2026.12.22 21:36]
+[ Foto ]
+
+Armando, [2026.12.22 21:36]
+Será necessário fazer uma marcação?
+
+Andrea Bispo, [2026.12.22 21:36]
+👏👏👏🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/332f03aed8af93550c49b4510bb421ca0d9e40f0c83021d18e00248580fc0928.png)
+[Contexto 2](../../assets/originals/26d629f56da6879f9dac96078f801f3575e17cbe362ff8c24b666e3da7c7f8bc.png)
+[Contexto 3](../../assets/originals/1ef28fa6ca8a8b2af87acdd668bfa78692cd82cce4875b9eff903bf0ff134efe.png)
+[Contexto 4](../../assets/originals/4b99d234b9dcceff02e8dec8177d822ca2b9d935a73872a6d60c8e9272af6bc7.png)
+[Contexto 5](../../assets/originals/4e1f79abc736aa2110b8ec630bef4eeabe924f0592572cc1113557bb107393d9.png)
+[Contexto 6](../../assets/originals/eac196736d8e4433aa781510ef2b20df300b774d8e305bf205e1d0e52bac7814.png)
+[Contexto 7](../../assets/originals/fcb4882c3018f10d587f54bf24528d3f5ef2fac94b6bbdf3f577fc6242c5ae6e.png)
+[Contexto 8](../../assets/originals/66d19a827989409a379dcb31b17bbeb3f9e3495e491b6948880755adfc5beadd.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/44ff2a54ea48bc856661eab6c8aaff06c48805b4b3215dcb66c03d3dbcb6ffa6.png)
+
+```text
+Carlos Brandão, [2026.12.22 21:34]
+[ Foto ]
+
+Carlos Brandão, [2026.12.22 21:34]
+[ Foto ]
+
+Dja Araujo, [2026.12.22 21:34]
+boa noite obrigado
+
+Carlos Brandão, [2026.12.22 21:34]
+[ Foto ]
+
+Neuza Alexandra, [2026.12.22 21:34]
+obrigada theodore
+
+Carlos Brandão, [2026.12.22 21:34]
+[ Foto ]
+
+Natércia, [2026.12.22 21:34]
+Obrigada
+
+ana martins, [2026.12.22 21:34]
+Tem de abrir a aplicação, depois clica no espaço onde diz código de resgate e insere o número dado pelo Theodore. Tem de ser rápido, pois o prêmio esgota num abrir e fechar de olhos.
+
+Ana Dantas, [2026.12.22 21:34]
+obrigada
+
+Andrea Bispo, [2026.12.22 21:35]
+0.52 obrigado Theodore. 🙏
+
+maria quintinhas, [2026.12.22 21:35]
+ja a cabou certo
+
+MORETTO, [2026.12.22 21:35]
+[ Foto ]
+
+costa, [2026.12.22 21:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66d19a827989409a379dcb31b17bbeb3f9e3495e491b6948880755adfc5beadd.png)
+[Contexto 2](../../assets/originals/c63ea74831667b6da0fbc2664408979ad6c9fbf56937264adc4b002a26d86370.png)
+[Contexto 3](../../assets/originals/ee3eb94d91d85d9afc1c9d726c9ca5410495a5ee92af9fcbf81299a7116f262c.png)
+[Contexto 4](../../assets/originals/90d4ab136408b34f8ed6fa2900f5622e278a95f1fd21c123b29af11c8f7ca5ff.png)
+[Contexto 5](../../assets/originals/80e641e0c0ca69234295d7aea15ab2ddc3eb75ffc863444be6e6e76f2d3da3d0.png)
+[Contexto 6](../../assets/originals/a6341c911e706d1e7e987e1d5d17164c311b32bf4932db15eb4f83a5edf1283b.png)
+[Contexto 7](../../assets/originals/f117d0a47926fc35724ade559b59dbdd1c032d8ddaa4c4ca8846dc506fd1ac97.png)
+[Contexto 8](../../assets/originals/44ff2a54ea48bc856661eab6c8aaff06c48805b4b3215dcb66c03d3dbcb6ffa6.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/f8fac83abcc9dad946e0dd79d720c1d45d1916dab889e77518f26fd48d75dd0b.png)
+
+```text
+Armando, [2026.12.22 21:34]
+Ainda não terminou
+
+Duarte, [2026.12.22 21:34]
+obrigada chefe
+
+Inácio, [2026.12.22 21:34]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:34]
+As várias lojas de experiência da empresa já têm os presentes de Natal prontos. Durante este período, basta entrar na loja para receber um presente de Natal. Por isso, todos podem ir mais às lojas de experiência; não só podem aprender informações sobre a empresa, como também receber um presente de Natal.
+
+Eduardo Viegas, [2026.12.22 21:34]
+Obrigado Theodore pela reunião. Muito bom 🙏
+
+Selma Flor., [2026.12.22 21:34]
+Obrigada Theodore.
+
+Eduardo Pita, [2026.12.22 21:34]
+Obrigado Theodore
+
+ana martins, [2026.12.22 21:34]
+[ Foto ]
+
+Carlos Brandão, [2026.12.22 21:34]
+[ Foto ]
+
+Carlos Brandão, [2026.12.22 21:34]
+[ Foto ]
+
+Dja Araujo, [2026.12.22 21:34]
+boa noite obrigado
+
+Carlos Brandão, [2026.12.22 21:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/44ff2a54ea48bc856661eab6c8aaff06c48805b4b3215dcb66c03d3dbcb6ffa6.png)
+[Contexto 2](../../assets/originals/944b3687e7d3b0d95588c21bc10d4b45381ef6eeda38be9bf0e443fc682af40c.png)
+[Contexto 3](../../assets/originals/1be49c13ca14d71550c1c5528495601aab01f081f16516893a2ca3b81465dac2.png)
+[Contexto 4](../../assets/originals/3ef1a8edf37ac8e8ee3541eccbdb53b2e5717915a2b711c4828c3f07cfdc4ac7.png)
+[Contexto 5](../../assets/originals/69fb62711915f2cb8834f71633ce778b5dadec92c00c3ea8bff87868873683d9.png)
+[Contexto 6](../../assets/originals/6cbef01ee1b9aef1fb22d32d6ef82e15ef3be1de146c2af009f05362325f2178.png)
+[Contexto 7](../../assets/originals/f069d655f1bf4182b9bac782e5bce86ffb6506996c8d5d3f41a0caa86294f1e1.png)
+[Contexto 8](../../assets/originals/f8fac83abcc9dad946e0dd79d720c1d45d1916dab889e77518f26fd48d75dd0b.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/9cc2a6a2f16105e97bd2aa5f35440c9f7e077305523728c10745603db13ff211.png)
+
+```text
+Carlos Brandão, [2026.12.22 21:31]
+[ Foto ]
+
+Armando, [2026.12.22 21:31]
+lentidão do telemóvel
+
+seven, [2026.12.22 21:31]
+as reconpensas deviam ser de 5 pra cima.e não  0000
+
+Marlon BRASIL, [2026.12.22 21:31]
+quem tirou 68
+
+Dora, [2026.12.22 21:31]
+boa noite toda família timi
+
+MORETTO, [2026.12.22 21:31]
+💸
+
+Andrea Bispo, [2026.12.22 21:31]
+As várias lojas de experiência da empresa já têm os presentes de Natal prontos. Durante este período, basta entrar na loja para receber um presente de Natal. Por isso, todos podem ir mais às lojas de experiência; não só podem aprender informações sobre a empresa, como também receber um presente de Natal.
+
+Luís, [2026.12.22 21:31]
+0.63
+
+Liliana, [2026.12.22 21:31]
+não conssegui 😜
+
+Carlos Brandão, [2026.12.22 21:31]
+[ Foto ]
+
+Tatiane, [2026.12.22 21:32]
+boa noite
+
+Carlos Brandão, [2026.12.22 21:32]
+🥹
+
+seven, [2026.12.22 21:32]
+em sonhos broas  pastéis de batata doce bolo rainha
+🤣😍
+
+joao pedro, [2026.12.22 21:32]
+Já tá esgotado
+
+Selma Flor., [2026.12.22 21:32]
+Vai em MEU
+Depois em RESGATE
+Aparece um retangulo voce coloca o numero do Codigo.
+
+Agnalda, [2026.12.22 21:32]
+🤣🤣🤣
+
+Fernanda, [2026.12.22 21:32]
+obgada   chefe
+
+Ncono, [2026.12.22 21:32]
+0.7
+
+Relíquia Tioló, [2026.12.22 21:33]
+esgotado
+
+maria quintinhas, [2026.12.22 21:33]
+0.31
+
+Sandra sousa, [2026.12.22 21:33]
+obrigado,e boa noite
+
+Felipe, [2026.12.22 21:33]
+Boa noite
+
+Igor, [2026.12.22 21:33]
+0.04
+
+Alessandro, [2026.12.22 21:33]
+obrigado
+
+seven, [2026.12.22 21:33]
+theodoreeeeeee
+
+Ligia, [2026.12.22 21:33]
+Obrigado Theodore pela reunião
+
+Jorgedias, [2026.12.22 21:34]
+obrigado Theodore! bom natal
+
+Aliona, [2026.12.22 21:34]
+Obrigada Theodore
+
+Armando, [2026.12.22 21:34]
+Ainda não terminou
+
+Duarte, [2026.12.22 21:34]
+obrigada chefe
+
+Inácio, [2026.12.22 21:34]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:34]
+As várias lojas de experiência da empresa já têm os presentes de Natal prontos. Durante este período, basta entrar na loja para receber um presente de Natal. Por isso, todos podem ir mais às lojas de experiência; não só podem aprender informações sobre a empresa, como também receber um presente de Natal.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f8fac83abcc9dad946e0dd79d720c1d45d1916dab889e77518f26fd48d75dd0b.png)
+[Contexto 2](../../assets/originals/a29218760612a0e066c7901dc9f0fcd0c9525f6dfcbb22e96176b8fc3ae0d8fd.png)
+[Contexto 3](../../assets/originals/6ddfe8fefa397e51ea0104d3ff3f5936c8f48f2d5503b1b38b3b3e56b4afee51.png)
+[Contexto 4](../../assets/originals/f7079807f29ad52f5cf580eb217c5dca1b9467bc7b52a2a8daffc58a2177fd02.png)
+[Contexto 5](../../assets/originals/20a7a3089bf7261371107615885ea14718d0690c934e131468c2db1f16020bea.png)
+[Contexto 6](../../assets/originals/16bb32dbf555b44cebbc93ba7af13541215f98b5c23421befefc40aaab1ed8d6.png)
+[Contexto 7](../../assets/originals/d3f16e7be6002dbe9d1c272aff3d8cdfcd2564267a0056131e03be65ac7e9970.png)
+[Contexto 8](../../assets/originals/9cc2a6a2f16105e97bd2aa5f35440c9f7e077305523728c10745603db13ff211.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/b699305291784d9b7f689ed8d679f276516f39aa3aefb3350a0205abfd49c627.png)
+
+```text
+nunes, [2026.12.22 21:30]
+[ Foto ]
+
+Aliona, [2026.12.22 21:30]
+0.41
+
+nunes, [2026.12.22 21:30]
+Obrigado Teodoro
+
+Armando, [2026.12.22 21:30]
+0.0
+
+Salomé, [2026.12.22 21:30]
+a sério?!
+
+Arlinda, [2026.12.22 21:30]
+3,58
+
+Brice Cunha, [2026.12.22 21:30]
+0.2
+
+Larissa Oliveira, [2026.12.22 21:31]
+0.19
+
+Salomé, [2026.12.22 21:31]
+😢
+
+Luisa, [2026.12.22 21:31]
+[ Foto ]
+
+Solange, [2026.12.22 21:31]
+Como assim? Euros ????
+
+Tiago, [2026.12.22 21:31]
+Esgotou família
+
+oliveira, [2026.12.22 21:31]
+0.04
+
+maria quintinhas, [2026.12.22 21:31]
+0.31
+
+Carlos Brandão, [2026.12.22 21:31]
+[ Foto ]
+
+Armando, [2026.12.22 21:31]
+lentidão do telemóvel
+
+seven, [2026.12.22 21:31]
+as reconpensas deviam ser de 5 pra cima.e não  0000
+
+Marlon BRASIL, [2026.12.22 21:31]
+quem tirou 68
+
+Dora, [2026.12.22 21:31]
+boa noite toda família timi
+
+MORETTO, [2026.12.22 21:31]
+💸
+
+Andrea Bispo, [2026.12.22 21:31]
+As várias lojas de experiência da empresa já têm os presentes de Natal prontos. Durante este período, basta entrar na loja para receber um presente de Natal. Por isso, todos podem ir mais às lojas de experiência; não só podem aprender informações sobre a empresa, como também receber um presente de Natal.
+
+Luís, [2026.12.22 21:31]
+0.63
+
+Liliana, [2026.12.22 21:31]
+não conssegui 😜
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9cc2a6a2f16105e97bd2aa5f35440c9f7e077305523728c10745603db13ff211.png)
+[Contexto 2](../../assets/originals/3d597948f3e88088df582f447b9534ad80d8cc911eddd082dff673f24bc84161.png)
+[Contexto 3](../../assets/originals/60bd796c565884050dfc81d3aa62cf3df508d8f6a0494e1b816098427ca7e58a.png)
+[Contexto 4](../../assets/originals/c56dbee21967f8755d5d2c31d5dcbf3464ee3fc227dae2052c4bd6ad54da768f.png)
+[Contexto 5](../../assets/originals/5d1f4e2083943119f3432b253bdeed9f5169530d6b320664a53cf34d918dae8b.png)
+[Contexto 6](../../assets/originals/479fe903bd6fb6662aa9ebcc7e6358cb2e8b95ac8fbc7c2d2fc79e38fec3a46d.png)
+[Contexto 7](../../assets/originals/644083f2501d36f6bf7ba2bebea86489fe716c784825b08fcc176eb32ef19c2c.png)
+[Contexto 8](../../assets/originals/b699305291784d9b7f689ed8d679f276516f39aa3aefb3350a0205abfd49c627.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/60c6934c270f0a1fe8d37b0b3c743705db046debe47f7d05f74d0fe822d729d7.png)
+
+```text
+Alexandra Salvador, [2026.12.22 21:30]
+[ Foto ]
+
+J.Victor, [2026.12.22 21:30]
+0.19
+
+carla, [2026.12.22 21:30]
+[ Foto ]
+
+rodrigo nascimento, [2026.12.22 21:30]
+0,73 quase
+
+Sílvia Diogo, [2026.12.22 21:30]
+0,84
+
+Laura, [2026.12.22 21:30]
+esgotado
+
+Carlos Brandão, [2026.12.22 21:30]
+🤣🤣
+
+Josiana, [2026.12.22 21:30]
+obgd boa noite a todos
+
+nunes, [2026.12.22 21:30]
+[ Foto ]
+
+Aliona, [2026.12.22 21:30]
+0.41
+
+nunes, [2026.12.22 21:30]
+Obrigado Teodoro
+
+Armando, [2026.12.22 21:30]
+0.0
+
+Salomé, [2026.12.22 21:30]
+a sério?!
+
+Arlinda, [2026.12.22 21:30]
+3,58
+
+Brice Cunha, [2026.12.22 21:30]
+0.2
+
+Larissa Oliveira, [2026.12.22 21:31]
+0.19
+
+Salomé, [2026.12.22 21:31]
+😢
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b699305291784d9b7f689ed8d679f276516f39aa3aefb3350a0205abfd49c627.png)
+[Contexto 2](../../assets/originals/12220f186be7452773c51ff6c36e2076da2e69e11a1ef072875e2b87c32c899e.png)
+[Contexto 3](../../assets/originals/ee343057f578a0a5ca94869c7938f3863ef2fe9f4492bd06df778f8c0391ba2c.png)
+[Contexto 4](../../assets/originals/8eb16f2dca7577ba770c46c38390cc8e03bed6b8d99c569c67166d3d637d166a.png)
+[Contexto 5](../../assets/originals/877427601e6923f969862e0cd0ae5f68263778491b18a0e735d8e2c0be64a57b.png)
+[Contexto 6](../../assets/originals/31156aa785c1405b6d6c0aecdfb5509ee5a775f9d349fd1426821d2153dc6421.png)
+[Contexto 7](../../assets/originals/6788bcb6ba8735b256c4f20a3d7373c64373d37fcba16ad9cd2202f1eabbff3a.png)
+[Contexto 8](../../assets/originals/60c6934c270f0a1fe8d37b0b3c743705db046debe47f7d05f74d0fe822d729d7.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/994b5712a2d5472e18c204f648ded93d77330a25531005a1cc346b86bd8521d5.png)
+
+```text
+Larissa Oliveira, [2026.12.22 21:30]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.22 21:30]
+0.72
+
+Rafael, [2026.12.22 21:30]
+Obrigado theodore
+
+Samuel jr, [2026.12.22 21:30]
+valeu
+
+Eduardo Viegas, [2026.12.22 21:30]
+[ Foto ]
+
+Arlinda, [2026.12.22 21:30]
+choringui ' kkkkkk
+
+Selma Flor., [2026.12.22 21:30]
+[ Foto ]
+
+Daisy, [2026.12.22 21:30]
+😳
+
+maria quintinhas, [2026.12.22 21:30]
+0.31
+
+Queieoz, [2026.12.22 21:30]
+Não sei sacar até hj os prêmios😭
+
+jhordan, [2026.12.22 21:30]
+Obrigado
+
+Theodore, [2026.12.22 21:30]
+Podes lavar as mãos antes de receber a recompensa, meu amigo. Como é que a recebeste às 0:00?
+
+Alexandra Salvador, [2026.12.22 21:30]
+[ Foto ]
+
+J.Victor, [2026.12.22 21:30]
+0.19
+
+carla, [2026.12.22 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0da0ed6d98415ba93ffe93f1bac7496b51e03f440a3512cf3f632b91f57aef5.png)
+[Contexto 2](../../assets/originals/3ae98e1301fdbda066a88cf60a35dfa0d1b016e8cb8d2261a2e85cb8f6a56d10.png)
+[Contexto 3](../../assets/originals/b10fc674225c82fdeebc2ae3610bcf53847fce5b0cb37b8c4c152e8e4f2e6e8d.png)
+[Contexto 4](../../assets/originals/730b969f90b6f14115a2a23658361911520847609f263634d890dd161e3319ef.png)
+[Contexto 5](../../assets/originals/cea68bd9470b707f02298d7e4956f4eea66363bf2798e4f90f5fab36cccf3102.png)
+[Contexto 6](../../assets/originals/5fc66281ee8866184b621165355d16c9ca84670b8d0aa67ecb262792d700a4da.png)
+[Contexto 7](../../assets/originals/0f6c28ace0d75de486bb1f3c9f341b6a8b815341a7f98cf04a6815251ab28361.png)
+[Contexto 8](../../assets/originals/994b5712a2d5472e18c204f648ded93d77330a25531005a1cc346b86bd8521d5.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/f9f4951a9d5dceed495e927631c0036eb05b6126f083172ee82a56f476142bd6.png)
+
+```text
+Theodore, [2026.12.22 21:29]
+[ Foto ]
+
+MORETTO, [2026.12.22 21:29]
+Valeu Theodore
+
+adriana, [2026.12.22 21:29]
+0.75
+
+MORETTO, [2026.12.22 21:30]
+kkkkk
+
+Alexandra Salvador, [2026.12.22 21:30]
+[ Foto ]
+
+Tiago, [2026.12.22 21:30]
+Cheguei tarde
+
+seven, [2026.12.22 21:30]
+126€
+
+Larissa Oliveira, [2026.12.22 21:30]
+[ Foto ]
+
+Eduardo Viegas, [2026.12.22 21:30]
+0.72
+
+Rafael, [2026.12.22 21:30]
+Obrigado theodore
+
+Samuel jr, [2026.12.22 21:30]
+valeu
+
+Eduardo Viegas, [2026.12.22 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/994b5712a2d5472e18c204f648ded93d77330a25531005a1cc346b86bd8521d5.png)
+[Contexto 2](../../assets/originals/7d0c5bb41854475a93b3707ef10913a6c7fda836010de013227490c496913f2f.png)
+[Contexto 3](../../assets/originals/e5380ba85f02dd2c462cf50396fdcadf9eef9e07d5d7cfbd499e999b70ab294f.png)
+[Contexto 4](../../assets/originals/f59273fb7235985819208e9617719f4a39fdd41e77450aa5631c19724378df6a.png)
+[Contexto 5](../../assets/originals/5ff343bbf90c6abbce71b72a573438c0b134e7aa7a5145ea7c90df435a853e90.png)
+[Contexto 6](../../assets/originals/2aa83b7c76213686e916b7e5c5e152890c2bdad3e00d8a72b8f7aa478806c46d.png)
+[Contexto 7](../../assets/originals/e737a982dfda0103316cf82273ff271bd820463ab3e1e6390bc50c45add31ee2.png)
+[Contexto 8](../../assets/originals/f9f4951a9d5dceed495e927631c0036eb05b6126f083172ee82a56f476142bd6.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/28090774415a1a29cbff14d6b48856cfc5b60374e01da1359f0f91b970f589c8.png)
+
+```text
+Marlon BRASIL, [2026.12.22 21:29]
+obrigado Theodore
+
+ana martins, [2026.12.22 21:29]
+0.78
+
+mary, [2026.12.22 21:29]
+[ Foto ]
+
+João Batista, [2026.12.22 21:29]
+0.71
+
+Marlon BRASIL, [2026.12.22 21:29]
+0,82
+
+Faria, [2026.12.22 21:29]
+obrigado theodore
+
+Leandro, [2026.12.22 21:29]
+obrigada
+
+Ligia, [2026.12.22 21:29]
+0.42
+
+Williams, [2026.12.22 21:29]
+👍
+
+Carlos Brandão, [2026.12.22 21:29]
+💲👏
+
+Tiago, [2026.12.22 21:29]
+0,0😭😭
+
+Nunes, [2026.12.22 21:29]
+0.8
+
+António Matias, [2026.12.22 21:29]
+obrigado
+
+Solange, [2026.12.22 21:29]
+[ Foto ]
+
+lauri, [2026.12.22 21:29]
+Obrigado Theodore
+
+Fernanda, [2026.12.22 21:29]
+obg Theodore
+
+Theodore, [2026.12.22 21:29]
+[ Foto ]
+
+MORETTO, [2026.12.22 21:29]
+Valeu Theodore
+
+adriana, [2026.12.22 21:29]
+0.75
+
+MORETTO, [2026.12.22 21:30]
+kkkkk
+
+Alexandra Salvador, [2026.12.22 21:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9f4951a9d5dceed495e927631c0036eb05b6126f083172ee82a56f476142bd6.png)
+[Contexto 2](../../assets/originals/f2aa16324c29f9e3955050610d9e9ba1785ec4ec5afa851710634d240b2a2ae3.png)
+[Contexto 3](../../assets/originals/b7a4dbc34eee758bb9d382d0b93950634b0609d05242a5dc71c08d9e4d31c35f.png)
+[Contexto 4](../../assets/originals/ffa1884e5e04085e78b4d678f6ec2a3e7d32b6c883f02759beec6dab9a3a60ed.png)
+[Contexto 5](../../assets/originals/c7860f980b3a9b71e7d814e6b197f8e96d2ff2d952a5207ee11a7bb6baf014a1.png)
+[Contexto 6](../../assets/originals/8b85788f3f05df7d6c748b995f1d3dc06be2197555b5731f67de72908986bc1f.png)
+[Contexto 7](../../assets/originals/3fc2b40f978470d554b60ad96e41478d96606190f1d64802f5eb9be27a596774.png)
+[Contexto 8](../../assets/originals/28090774415a1a29cbff14d6b48856cfc5b60374e01da1359f0f91b970f589c8.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/a44ea7c8aa7695a7468cef0aaf79e5e37d92647036d858d83775ea81fd9b9c72.png)
+
+```text
+Ferr.:, [2026.12.22 21:29]
+[ Foto ]
+
+Gustavo henrique, [2026.12.22 21:29]
+Obrigado Theodore
+
+luana, [2026.12.22 21:29]
+Obrigada
+
+Selma Flor., [2026.12.22 21:29]
+0,07
+
+Sandra Silva, [2026.12.22 21:29]
+[ Foto ]
+
+roxana montes, [2026.12.22 21:29]
+013
+
+Pedro Azevedo, [2026.12.22 21:29]
+obrigado
+
+Faria, [2026.12.22 21:29]
+0.51
+
+Alexandra Salvador, [2026.12.22 21:29]
+0.81 grata Theodore
+
+iara isidro, [2026.12.22 21:29]
+obg
+
+maria quintinhas, [2026.12.22 21:29]
+0.31
+
+Gilberto, [2026.12.22 21:29]
+0.74
+
+Jacyra Sebastião, [2026.12.22 21:29]
+0,16
+
+Amaral, [2026.12.22 21:29]
+Obrigado Theodore
+
+Odália, [2026.12.22 21:29]
+Vamos juntar a família a minha
+
+Fernando, [2026.12.22 21:29]
+0,73
+
+Rosamila, [2026.12.22 21:29]
+👏👏
+
+Marlon BRASIL, [2026.12.22 21:29]
+obrigado Theodore
+
+ana martins, [2026.12.22 21:29]
+0.78
+
+mary, [2026.12.22 21:29]
+[ Foto ]
+
+João Batista, [2026.12.22 21:29]
+0.71
+
+Marlon BRASIL, [2026.12.22 21:29]
+0,82
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28090774415a1a29cbff14d6b48856cfc5b60374e01da1359f0f91b970f589c8.png)
+[Contexto 2](../../assets/originals/2360e4f874356092ebd79918357cec2780bbe3f1d5034bf563bd3e2bca486830.png)
+[Contexto 3](../../assets/originals/ee06f7cd242694986ec9523e2a01ee6a6b877d8b632b0dca53a1f405e5aa0eb0.png)
+[Contexto 4](../../assets/originals/1d4d08300bc3fac91f8bbf62a7d1bb4f0b542f1fe5ca4c8829509032d9862218.png)
+[Contexto 5](../../assets/originals/e9a68de9f9003480b7b1c3fea29bb97777bfe33e379ade09c0cf2ecaee2bbdd3.png)
+[Contexto 6](../../assets/originals/e4c30d2258f18eb293699036d3df61bd3a4aff029612a83de40e8c315210fdbf.png)
+[Contexto 7](../../assets/originals/2489a9ba26869e10816d1ba8bd876b811afa6bea21e1ce5451f5342ac5003067.png)
+[Contexto 8](../../assets/originals/a44ea7c8aa7695a7468cef0aaf79e5e37d92647036d858d83775ea81fd9b9c72.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/1d513307e07bd4eb3f9497a8b3511815713e6194722461e2eaaefd8aa8b34a44.png)
+
+```text
+nuñez, [2026.12.22 21:28]
+[ Foto ]
+
+agomedes, [2026.12.22 21:28]
+[ Foto ]
+
+lorena, [2026.12.22 21:28]
+obrigada
+
+agomedes, [2026.12.22 21:28]
+obrigado
+
+Jesselainy Quaresma, [2026.12.22 21:28]
+0,32
+
+cala gamito, [2026.12.22 21:29]
+Obrigada  theodore  pela reunião
+
+nuñez, [2026.12.22 21:29]
+Obrigada
+
+Santos, [2026.12.22 21:29]
+0.44
+
+Alis, [2026.12.22 21:29]
+0.66 obrigada
+
+iara isidro, [2026.12.22 21:29]
+0.83
+
+Amaral, [2026.12.22 21:29]
+0.32
+
+Olga, [2026.12.22 21:29]
+Obrigada pela reunião
+
+Schulthza Gomes, [2026.12.22 21:29]
+Obrigada chefinho ☺️☺️🚴‍♀️🚴‍♀️
+
+Alicia, [2026.12.22 21:29]
+Obrigada
+
+Daisy, [2026.12.22 21:29]
+Obrigada Theodore
+
+Sandra Silva, [2026.12.22 21:29]
+0.68
+
+Elizângela 0linda, [2026.12.22 21:29]
+0.77
+
+Helenice, [2026.12.22 21:29]
+Obrigada
+
+Samuel jr, [2026.12.22 21:29]
+0,31
+
+Landeiro, [2026.12.22 21:29]
+obrigado Theodore
+
+Said Ali, [2026.12.22 21:29]
+Obrigada Theodore 🙏🙋
+
+Santos, [2026.12.22 21:29]
+Obrigado
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.22 21:29]
+0.75
+
+fil4u, [2026.12.22 21:29]
+0,68
+
+Tatiane, [2026.12.22 21:29]
+0.55
+
+Ferr.:, [2026.12.22 21:29]
+[ Foto ]
+
+Gustavo henrique, [2026.12.22 21:29]
+Obrigado Theodore
+
+luana, [2026.12.22 21:29]
+Obrigada
+
+Selma Flor., [2026.12.22 21:29]
+0,07
+
+Sandra Silva, [2026.12.22 21:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea8892585976fd675f10f0d90d5d367b88e15ac86bf8bfb2bfa421829b2751dc.png)
+[Contexto 2](../../assets/originals/c6e39261a94e3e73663d217a221f287ce8311c7a37164ff4cc32f9fc4ae982a9.png)
+[Contexto 3](../../assets/originals/0f5f0027d8dafefab4ef13bb63bef6c6b05cd0052fdf07d8e0b1d0c0f97f3bc8.png)
+[Contexto 4](../../assets/originals/7cbd2649a6bca7678bffff3d802a45873f1276da03307a5b53f93c1feffbddbb.png)
+[Contexto 5](../../assets/originals/5149141a9e7eab1b7a78d37c9ec346762b8f7eae19149fbecefd59c024b81c94.png)
+[Contexto 6](../../assets/originals/e56d389d1d0dca6cb751d4ad08cca69a4360ace60805c464161b9bd54ffdddbf.png)
+[Contexto 7](../../assets/originals/eb0ea4ee5a9102d0cebeeff24b6ad43a2eb3e21fd4fcfa133dc6a7ebef4dd56f.png)
+[Contexto 8](../../assets/originals/1d513307e07bd4eb3f9497a8b3511815713e6194722461e2eaaefd8aa8b34a44.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/efc05839e50b14ecf56c67415cf3d9e87aa1e7b9e96ff2017e9cde156f9d9f85.png)
+
+```text
+Frank, [2026.12.22 21:28]
+[ Foto ]
+
+Leandro, [2026.12.22 21:28]
+0,43
+
+João Victor, [2026.12.22 21:28]
+0.04
+
+mariana, [2026.12.22 21:28]
+0.35
+
+Josiana, [2026.12.22 21:28]
+0.9
+
+Fran, [2026.12.22 21:28]
+0.04
+
+João Victor, [2026.12.22 21:28]
+obrigado
+
+Said Ali, [2026.12.22 21:28]
+[ Foto ]
+
+Jorge Santos, [2026.12.22 21:28]
+0.06
+
+micaela jimenez, [2026.12.22 21:28]
+0.38
+
+Angela Sousa, [2026.12.22 21:28]
+0,88
+
+Reinaldo, [2026.12.22 21:28]
+0.10
+
+OC, [2026.12.22 21:28]
+0.9. Obrigado 🙏
+
+Sónia, [2026.12.22 21:28]
+Obrigada e até amanhã
+
+Martins, [2026.12.22 21:28]
+obrigado
+
+Dulce, [2026.12.22 21:28]
+0.79
+
+nuñez, [2026.12.22 21:28]
+[ Foto ]
+
+agomedes, [2026.12.22 21:28]
+[ Foto ]
+
+lorena, [2026.12.22 21:28]
+obrigada
+
+agomedes, [2026.12.22 21:28]
+obrigado
+
+Jesselainy Quaresma, [2026.12.22 21:28]
+0,32
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d513307e07bd4eb3f9497a8b3511815713e6194722461e2eaaefd8aa8b34a44.png)
+[Contexto 2](../../assets/originals/29444766b4cdb9a70aa0dcd133d9e35ed24882afc4d2be8701f4ca678a6f2912.png)
+[Contexto 3](../../assets/originals/b0eaa81419a08240dd0a390bf256f8d0e84cd2323549b626eb8a6363ec632fb8.png)
+[Contexto 4](../../assets/originals/6c94fe92e0bc41de3c6e3dc59bfb81a336bc47f05caeb01c96bcb0c53aec8a99.png)
+[Contexto 5](../../assets/originals/819c27a07b04de5b4caa1a8074174c45340df46ca59942af7741d38c628099ba.png)
+[Contexto 6](../../assets/originals/25cfbed1824b22573c598013e2459102e44f31cbbe69d222401c63869818b27f.png)
+[Contexto 7](../../assets/originals/b724e1ad51a7612d5ea3772b3f462dccd1f1f6bd1ab5079ed29004d77b93f821.png)
+[Contexto 8](../../assets/originals/efc05839e50b14ecf56c67415cf3d9e87aa1e7b9e96ff2017e9cde156f9d9f85.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/eca230752062aa113c8f75da7e26f0dbf9279a339cc8bf26295e993741c2b379.png)
+
+```text
+Vanessa Cardoso, [2026.12.22 21:28]
+[ Foto ]
+
+Hugo, [2026.12.22 21:28]
+[ Foto ]
+
+fabio, [2026.12.22 21:28]
+0.24
+
+Schulthza Gomes, [2026.12.22 21:28]
+0,15
+
+renato, [2026.12.22 21:28]
+[ Foto ]
+
+Agnalda, [2026.12.22 21:28]
+Obrigada chefe
+
+Manoel, [2026.12.22 21:28]
+0,62
+
+Pedro Azevedo, [2026.12.22 21:28]
+0.59
+
+Sónia, [2026.12.22 21:28]
+0.23
+
+Frank, [2026.12.22 21:28]
+[ Foto ]
+
+Leandro, [2026.12.22 21:28]
+0,43
+
+João Victor, [2026.12.22 21:28]
+0.04
+
+mariana, [2026.12.22 21:28]
+0.35
+
+Josiana, [2026.12.22 21:28]
+0.9
+
+Fran, [2026.12.22 21:28]
+0.04
+
+João Victor, [2026.12.22 21:28]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/12d94d95dbff14c707c983c6eeb9b3512634271379574ac4a78d11295fd8979f.png)
+[Contexto 2](../../assets/originals/c11366c7248ed24736e16a95385efbb70422d816cdb05056e77224aeff3cf679.png)
+[Contexto 3](../../assets/originals/17a165d455eed6b90d9fd42a1eda9a766b2c52357cf0d61759355dd834423cbb.png)
+[Contexto 4](../../assets/originals/e83dc3747c6ac9bdaf69b844c0e56055d228abd295f128ca7819fe3c943c15dd.png)
+[Contexto 5](../../assets/originals/a4d595a7bca15257181dfd9b069f5ea6710c9357276213c08c26ce04cdd25b36.png)
+[Contexto 6](../../assets/originals/5c230c64354aa4b28298c8d41b1add40674c0a523329c490863704004451914c.png)
+[Contexto 7](../../assets/originals/4c7bcabf622dd20b1754eac8f49692c5b15fde33ee067d5e21274cf8473c54e9.png)
+[Contexto 8](../../assets/originals/eca230752062aa113c8f75da7e26f0dbf9279a339cc8bf26295e993741c2b379.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/c0ba726ede7c4313c7d095a34274e040a9fd72aea75c4410bb2bdcebf1830cd9.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.22 21:28]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.22 21:28]
+73
+
+melo, [2026.12.22 21:28]
+0,31
+
+Natalya 🌺, [2026.12.22 21:28]
+0.79
+
+hellen, [2026.12.22 21:28]
+[ Foto ]
+
+simone, [2026.12.22 21:28]
+0.57
+
+Jorgedias, [2026.12.22 21:28]
+0.29
+
+Landeiro, [2026.12.22 21:28]
+0.89
+
+Carlos Brandão, [2026.12.22 21:28]
+0,35
+
+Rafaela, [2026.12.22 21:28]
+0.56
+
+Gênero da Cruz, [2026.12.22 21:28]
+0.54
+
+Aline, [2026.12.22 21:28]
+0,54
+
+Vanessa Cardoso, [2026.12.22 21:28]
+[ Foto ]
+
+Hugo, [2026.12.22 21:28]
+[ Foto ]
+
+fabio, [2026.12.22 21:28]
+0.24
+
+Schulthza Gomes, [2026.12.22 21:28]
+0,15
+
+renato, [2026.12.22 21:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eca230752062aa113c8f75da7e26f0dbf9279a339cc8bf26295e993741c2b379.png)
+[Contexto 2](../../assets/originals/76be1491054824012627501399fb03b3c2cfcfe68e0a7dfa65d39bec1f78277d.png)
+[Contexto 3](../../assets/originals/1b0d2da071422e62aeb03f5ccfce111ce6b802e7f7b1e69db2212913ac5bf040.png)
+[Contexto 4](../../assets/originals/70a44f9d1d5502da46f2ead9d4ae7c8f8093964f9cbb428e8cce182afa671041.png)
+[Contexto 5](../../assets/originals/64037f7f2ba8d0320d80bc7318bfe2280b4aae0b91ae7f0e066e5e35b1c501d1.png)
+[Contexto 6](../../assets/originals/42829abb67259f8970e362f2d32fa87082627f4c7c80dd8ddd15742158cf006b.png)
+[Contexto 7](../../assets/originals/11548f563953ff1181f63617c238061fb8f47c88c83942ed5a8e6db3ed0625a5.png)
+[Contexto 8](../../assets/originals/c0ba726ede7c4313c7d095a34274e040a9fd72aea75c4410bb2bdcebf1830cd9.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/071bf59f28e7c6ec76a8a5cebf6ae403cd4c453dade0bf20d21e87f60f4674e5.png)
+
+```text
+António Matias, [2026.12.22 21:28]
+0.41
+
+Carlos, [2026.12.22 21:28]
+[ Foto ]
+
+Henriques Ferreira, [2026.12.22 21:28]
+0,71
+
+YARA VARELA, [2026.12.22 21:28]
+0.1
+
+Costa, [2026.12.22 21:28]
+0.37
+
+Michele, [2026.12.22 21:28]
+[ Foto ]
+
+michele, [2026.12.22 21:28]
+0.44
+
+Helenice, [2026.12.22 21:28]
+0.48
+
+Raquel, [2026.12.22 21:28]
+0.87
+
+Albertino Costa, [2026.12.22 21:28]
+0,26 obrigado
+
+Agnalda, [2026.12.22 21:28]
+0,11
+
+Sirlei Aparecida Silva, [2026.12.22 21:28]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.22 21:28]
+73
+
+melo, [2026.12.22 21:28]
+0,31
+
+Natalya 🌺, [2026.12.22 21:28]
+0.79
+
+hellen, [2026.12.22 21:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a0e8fd564e08c5897f5823e8c947479831e17f2b2e581ca4f98e50d0828fb4a.png)
+[Contexto 2](../../assets/originals/0906057958b2d150f4b166bc4a5dff31fac03e3a5e1384cb3bea9dcbe20d240a.png)
+[Contexto 3](../../assets/originals/9ee48ec09fda179691b9369ff7895aee36162e7eb9c5aa359419d506ce0ed02a.png)
+[Contexto 4](../../assets/originals/2aed5f83d088fefe45d861c91efb2f9f2f3db02473557c59f0a09f0e5c986ab0.png)
+[Contexto 5](../../assets/originals/dedbec1982814adc93470d6953773d62fb3dfc005bce86557fa67d68202f9782.png)
+[Contexto 6](../../assets/originals/913b807b4f6905b015d89fddfa79287c24f5f108ce07914b7f10c30235cc96af.png)
+[Contexto 7](../../assets/originals/10a6249c136df7ff622e58eb3e3a118524ee9be85c070dd40436020055101ba2.png)
+[Contexto 8](../../assets/originals/071bf59f28e7c6ec76a8a5cebf6ae403cd4c453dade0bf20d21e87f60f4674e5.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/9e1fa28fdf99219db1b8c94140db87686213ab3ea224a14511fbff5e7b88920a.png)
+
+```text
+Aliona, [2026.12.22 21:27]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.22 21:27]
+Vamos equipa
+
+Theodore, [2026.12.22 21:27]
+Código da sorte: 355743
+
+Quem tiver o número a terminar em 68 pode receber uma máquina de café de 60 dólares.
+Atenção: é preciso comprar o artigo real para efeitos de reembolso.
+
+Hugo, [2026.12.22 21:28]
+[ Foto ]
+
+Daisy, [2026.12.22 21:28]
+0,42
+
+Olga, [2026.12.22 21:28]
+0.41
+
+Lucas Leal, [2026.12.22 21:28]
+0.46
+
+António Matias, [2026.12.22 21:28]
+0.41
+
+Carlos, [2026.12.22 21:28]
+[ Foto ]
+
+Henriques Ferreira, [2026.12.22 21:28]
+0,71
+
+YARA VARELA, [2026.12.22 21:28]
+0.1
+
+Costa, [2026.12.22 21:28]
+0.37
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/071bf59f28e7c6ec76a8a5cebf6ae403cd4c453dade0bf20d21e87f60f4674e5.png)
+[Contexto 2](../../assets/originals/1fb4c62e77f974064873931ad995aae0b7019c220130b3400af48cde11878186.png)
+[Contexto 3](../../assets/originals/fbfadaeee6b6a1675465742f64f94a73db939ef0e2516c2ed5da8a5361b10ac1.png)
+[Contexto 4](../../assets/originals/cd7f904ed3b03a50e4e127c3bc1e5f530524b35e6b3eeb32cc7448766182c00d.png)
+[Contexto 5](../../assets/originals/d089a15ab4332750d51dc721dffca074a2bc82d998b26684eb0669cad710785e.png)
+[Contexto 6](../../assets/originals/296b0ed29c0f4314144acdb6463b446ada7db733a87d86e3e5746cd9c5fdba3b.png)
+[Contexto 7](../../assets/originals/7ab1ca4185b7370225ae164a401acd233cfa8b17868b859881a95ac3a54ede12.png)
+[Contexto 8](../../assets/originals/9e1fa28fdf99219db1b8c94140db87686213ab3ea224a14511fbff5e7b88920a.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/f09dd003c94385f19a06e4cd0b3dedffc4f9bceeeeebe75c5be90c8948630398.png)
+
+```text
+Ferr.:, [2026.12.22 21:27]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.22 21:27]
+[ Foto ]
+
+Fernando, [2026.12.22 21:27]
+Ganhei uma Mercedes monólogo com motorista e cobrador. 😂
+
+Leandro, [2026.12.22 21:27]
+O meu está chegando 😍
+
+Nuno Ferreira TIMI, [2026.12.22 21:27]
+[ Foto ]
+
+Aliona, [2026.12.22 21:27]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.22 21:27]
+Vamos equipa
+
+Theodore, [2026.12.22 21:27]
+Código da sorte: 355743
+
+Quem tiver o número a terminar em 68 pode receber uma máquina de café de 60 dólares.
+Atenção: é preciso comprar o artigo real para efeitos de reembolso.
+
+Hugo, [2026.12.22 21:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b9f4d67a6a9e61dda8b1b2530dbc8d20c88a8380f4bf81d13deb5dde6636befe.png)
+[Contexto 2](../../assets/originals/4aee090c6290d959660df192a712d114b8bdb4176dbaf1f25bc76dc64621f3e8.png)
+[Contexto 3](../../assets/originals/e47a2b1a916dac782dfab13ce8b800b2531c8b810339c8428618d462c0a6153b.png)
+[Contexto 4](../../assets/originals/da5cf1da445d3cba5c366adc13036a195a169e927f28258971840d5303bfc944.png)
+[Contexto 5](../../assets/originals/eadc4ca2cbd5ba07562508dc3129b7a26c34423b90c40bb722dd0802fb747dc0.png)
+[Contexto 6](../../assets/originals/8b7f1989d1ca0b8dc79ad5c445c52ad6d790a17c94ee99b394b811b55a94cba7.png)
+[Contexto 7](../../assets/originals/1769443fd0fadbe979a86fe216de13ed87737746ae63d32ec4de56179423d856.png)
+[Contexto 8](../../assets/originals/f09dd003c94385f19a06e4cd0b3dedffc4f9bceeeeebe75c5be90c8948630398.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/7d9a2217d42fd950d1959728186e2edc8e08eab8e73f7f090f8a02132fefb8ca.png)
+
+```text
+Tiago, [2026.12.22 21:27]
+[ Foto ]
+
+Ferr.:, [2026.12.22 21:27]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.22 21:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d9a2217d42fd950d1959728186e2edc8e08eab8e73f7f090f8a02132fefb8ca.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/1657bb8c3f6da1e461737151b97d5e9a9125ee4a62bf6911887cc7a360845ab2.png)
+
+```text
+Tiago, [2026.12.22 21:27]
+[ Foto ]
+
+Ferr.:, [2026.12.22 21:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1657bb8c3f6da1e461737151b97d5e9a9125ee4a62bf6911887cc7a360845ab2.png)
+
