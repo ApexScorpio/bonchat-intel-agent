@@ -1008,3 +1008,179 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/70249b9a53b6dad53d2a44d002d4a95f1d758504cd52e4398fcddc5257435e4f.png)
 [Contexto 8](../../assets/originals/704064a7f576aa0490877e57081868298c477dab2fe210dd31e07b7bc731c782.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/5830a4b913cb4418fa50c9ab2a1c0cbe53c8f6e96aeca5ab9e8a92cf0262e281.png)
+
+```text
+TIMI, [2026.12.22 16:09]
+🎉🎉🎉O parceiro da equipa do Alexey concluiu o desafio: a equipa passou de 35 para 70 pessoas. Depois de atingir o objetivo, o Alexey recompensou-o com um iPhone 18.
+
+Esperamos que todos possam aprender com ele e definir o seu próprio plano de desafio, para ganhar os presentes de que gostam.
+
+Fernando, [2026.12.22 16:17]
+[ Foto ]
+
+Fernando, [2026.12.22 16:18]
+[ Foto ]
+
+Fernando, [2026.12.22 16:18]
+A loja de Carnaxide deseja a todos um maravilhoso e Santo Natal a todas as famílias TIMI! 
+E com enorme orgulho e em demonstração de gratidão para com os agentes constituídos neste grupo onde temos o Gestor Theodore como principal alicerce do grupo, que oferecemos uma carinhosa prenda e os seus Certificados personalizados com seus nomes e nível de agentes.
+Feliz Natal! By Fernando Team.
+
+TIMI, [2026.12.22 17:00]
+[ Arquivo : Lista do sorteio da sorte.png ]
+
+TIMI, [2026.12.22 17:01]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 4 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 73 prémios de sorte!
+
+📅 Período da atividade: de 21 de dezembro até às 23h59 do dia 31 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+TIMI, [2026.12.22 17:02]
+[ Vídeo ]
+
+TIMI, [2026.12.22 17:02]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Maria Moitinho, [2026.12.22 17:06]
+Boa rarde a todos!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/704064a7f576aa0490877e57081868298c477dab2fe210dd31e07b7bc731c782.png)
+[Contexto 2](../../assets/originals/14a50f0b99f34cd3e64c3c5fdf24941541e8e433e97377734489008b2341fb61.png)
+[Contexto 3](../../assets/originals/7f92232043259d5776ab78a6e2b42dd80e32a06b42baec65381bc46a3023e86f.png)
+[Contexto 4](../../assets/originals/ea3b8706a122b751b27b0cdb0d313bd60ee74ca9c58596fc7a3541e4704c48ec.png)
+[Contexto 5](../../assets/originals/4e9395edb81c3466a944ddf8aab92ed3a42a08731091476c45aeaf3022c2d5cb.png)
+[Contexto 6](../../assets/originals/62a9976093791f0eb54087a672361c4d2ac30fcca57cf234c0f296d2808b1a3c.png)
+[Contexto 7](../../assets/originals/b76ea906b66d5bfd28f7069c1fb8f683dc98c8c97aca6a2126a07b78c592794b.png)
+[Contexto 8](../../assets/originals/5830a4b913cb4418fa50c9ab2a1c0cbe53c8f6e96aeca5ab9e8a92cf0262e281.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/17a98ef235661521aa1ee9b992cbe03170d9ad425a80039f8335d341e323fda5.png)
+
+```text
+Lanoria, [2026.12.22 14:11]
+[ Foto ]
+
+Lanoria, [2026.12.22 14:11]
+[ Foto ]
+
+TIMI, [2026.12.22 14:25]
+[ Vídeo ]
+
+TIMI, [2026.12.22 14:25]
+👏👏👏O Fábio, da equipa do gestor Alexey, ao concluir o desafio de equipa que ele próprio definiu, fez a equipa passar de 16 para 32 pessoas em 10 dias e recebeu com sucesso uma recompensa de 1500 USDT do Alexey.
+
+Esperamos que mais parceiros participem ativamente nos desafios, definam objetivos claros para si próprios, ajam proativamente, expandam continuamente a equipa e aproveitem cada oportunidade de crescimento e de receber recompensas.
+
+TIMI, [2026.12.22 15:39]
+[ Vídeo ]
+
+TIMI, [2026.12.22 15:39]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+TIMI, [2026.12.22 15:51]
+[ Vídeo ]
+
+TIMI, [2026.12.22 15:51]
+🎉🎉🎉Se trabalhares 20 dias, o que podes receber?
+A Leila ganhou um iPhone 18 na TIMI em 20 dias.
+
+TIMI, [2026.12.22 16:05]
+[ Vídeo ]
+
+TIMI, [2026.12.22 16:05]
+A agente de nível 2 Thaís, do Brasil, com a ajuda da parceira de equipa Tamires e do gestor James Vick, concluiu o desafio de equipa: a equipa passou de 20 para 50 pessoas. O desafio foi concluído com sucesso, e ela recebeu do gestor James Vick a recompensa de um iPhone 18.
+
+TIMI, [2026.12.22 16:09]
+[ Vídeo ]
+
+TIMI, [2026.12.22 16:09]
+🎉🎉🎉O parceiro da equipa do Alexey concluiu o desafio: a equipa passou de 35 para 70 pessoas. Depois de atingir o objetivo, o Alexey recompensou-o com um iPhone 18.
+
+Esperamos que todos possam aprender com ele e definir o seu próprio plano de desafio, para ganhar os presentes de que gostam.
+
+Fernando, [2026.12.22 16:17]
+[ Foto ]
+
+Fernando, [2026.12.22 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5830a4b913cb4418fa50c9ab2a1c0cbe53c8f6e96aeca5ab9e8a92cf0262e281.png)
+[Contexto 2](../../assets/originals/2afc13f003d463728514e0ba3b1c4157ee484e07a299d0bbff73e9ef8d9f707c.png)
+[Contexto 3](../../assets/originals/920a2235076a6d5b180dcd539c2afc5e86a7fcd8c6abda7eafb5fc817b56dab5.png)
+[Contexto 4](../../assets/originals/5a6666d2690e42bfe857654db7c1a7d211c3a2849433656b048d3cbb544d373f.png)
+[Contexto 5](../../assets/originals/f1b1a457d1f62e4e79d7c3d7a5b3a653582424689e7861eb5bdbadeafe845fa5.png)
+[Contexto 6](../../assets/originals/89025db00655a26e26629a73f285501c7a3b7c23b33d276337534f3bf35035f3.png)
+[Contexto 7](../../assets/originals/678f3d3aab71fb563e266909b0b624fb0bff0b7514a9ce5ebd354fea02246b9f.png)
+[Contexto 8](../../assets/originals/17a98ef235661521aa1ee9b992cbe03170d9ad425a80039f8335d341e323fda5.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/b347d026214d3990e090837ac7fdabedcdddfbf6d2a08340361442751192d003.png)
+
+```text
+Brito, [2026.12.22 14:07]
+[ Foto ]
+
+Brito, [2026.12.22 14:07]
+Aparece assim
+
+svitlana, [2026.12.22 14:08]
+[ Vídeo ]
+
+svitlana, [2026.12.22 14:08]
+[ Vídeo ]
+
+svitlana, [2026.12.22 14:08]
+[ Vídeo ]
+
+svitlana, [2026.12.22 14:09]
+[ Foto ]
+
+Lanoria, [2026.12.22 14:11]
+[ Foto ]
+
+Lanoria, [2026.12.22 14:11]
+[ Foto ]
+
+TIMI, [2026.12.22 14:25]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/17a98ef235661521aa1ee9b992cbe03170d9ad425a80039f8335d341e323fda5.png)
+[Contexto 2](../../assets/originals/c5cc8c1546dcce589407edf1743028835648edc47321337275347d976243d10a.png)
+[Contexto 3](../../assets/originals/ba81c71fa65534f1f890639742538dbdadaaa49628ae465b3e07b20572abfa9b.png)
+[Contexto 4](../../assets/originals/6b7e4bd345d4832a47373394da61faec91992a2fe2db902e1b07284d10889969.png)
+[Contexto 5](../../assets/originals/f0a0ca15117d48ebc075128a261810e0bcede32eb1a65079a2c08449e3a571eb.png)
+[Contexto 6](../../assets/originals/dbe74d5d1f622b115cea525d9f8e26d0677e88283a2835ab32cefd2edc943839.png)
+[Contexto 7](../../assets/originals/0b5829293258dfc92a3a6eb476a2289e8fecdc87d15baa1cd4bed487bb43a70b.png)
+[Contexto 8](../../assets/originals/b347d026214d3990e090837ac7fdabedcdddfbf6d2a08340361442751192d003.png)
+
