@@ -11133,3 +11133,129 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e61a28277dc5cc8abfda33bb835cc9c8c5011c7352b9d72530f8d50e6346add3.png)
 [Contexto 8](../../assets/originals/8b5f1eefa1c59b24f0cbec5b609ce6d67faeab6116bb3ff56a4857d5566577a0.png)
 
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/89ad49d2827a44ac0a38cc5d4140a67cc7c4ea5449e803f0effcb93f4d39ab15.png)
+
+```text
+Tania Martins, [2026.12.22 13:47]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:47]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:47]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 13:48]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 13:48]
+Boa tarde Gente linda.
+O pessoal quê não consegue colocar a bicicleta a andar principalmente os que têm iPhone é só aguardar o codigo das 19h e puxar a nuvem branca com jeitinho ate aparecer “Go”, aí vocês conseguem colocar a chave dinamica, tenham calma, não entrem em panico, isto é normal quando existe actualizações.
+Sigam as instruções do vídeo que anexei e a imagem.
+Tudo se resolve 👍🏻😉
+Todos Juntos Rumo ao Topo
+
+Fénix Infinity, [2026.12.22 13:49]
+[ Arquivo : VID-20261222-WA0115.mp4 ]
+
+Kamila, [2026.12.22 13:50]
+Bom dia
+
+guida, [2026.12.22 13:51]
+Olá a todos! 👋😊
+Sou a Andréia🎉 Hoje consegui recrutar 1 novo membro para a equipa🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56
+💵 50% de bónus de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de direito de utilização do T4: 30 + 30 + 30 = 90 USDT
+
+Agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8b5f1eefa1c59b24f0cbec5b609ce6d67faeab6116bb3ff56a4857d5566577a0.png)
+[Contexto 2](../../assets/originals/314d1eecf6f8ef7823dc382f02bcac525809eb9789ad721fcff714c1ed621a4c.png)
+[Contexto 3](../../assets/originals/265f85439311397dac66fe587e156ec0b1f7d548197ab7f05c3b749b385faa84.png)
+[Contexto 4](../../assets/originals/108f7b636cb45aaea8bba4ca230cb8e909bde69a0c438760bb4b6d28bdfc1ccd.png)
+[Contexto 5](../../assets/originals/5cceeb91f11224310b389780b365f5ab8dbaefbc49337b6d70e82d305e906464.png)
+[Contexto 6](../../assets/originals/d2c80b2636767afb02c554a3d904e5f331b699824801ce38304905cecd3a7c57.png)
+[Contexto 7](../../assets/originals/d93d064eb02dbdfa64e754b64be783d38537059aadfb8b525566c88b0bc6a2bb.png)
+[Contexto 8](../../assets/originals/89ad49d2827a44ac0a38cc5d4140a67cc7c4ea5449e803f0effcb93f4d39ab15.png)
+
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/c0e267ba51730a81f56ebf235c96749deafa04a431313b5abce333f132841c00.png)
+
+```text
+Tania Martins, [2026.12.22 13:47]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:47]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:47]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:47]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89ad49d2827a44ac0a38cc5d4140a67cc7c4ea5449e803f0effcb93f4d39ab15.png)
+[Contexto 2](../../assets/originals/85ba1b9d58bf5fe6b28490525e440fd2d7fb7a49bc24a63ab8749599508880e2.png)
+[Contexto 3](../../assets/originals/d3b46212073352de3fc8f6b6cb7062b1df080e0c6ad576ed302b5f554c744af2.png)
+[Contexto 4](../../assets/originals/4e2184a054ee84f515053fdba899617afea6cc13f79f02f2860f244945e91f05.png)
+[Contexto 5](../../assets/originals/5d2d50c5571baeeefc06fb71ef5f0e42993ca0992cde697eabb302514dc44eb3.png)
+[Contexto 6](../../assets/originals/ee8f2f53436a1309037187a0b28d37021abca54e56ccc5efc8d1da5ae2d70c6e.png)
+[Contexto 7](../../assets/originals/876cc65779288a40e9c8263db8d8b4c81ba9e57134768819d979039adaf91a56.png)
+[Contexto 8](../../assets/originals/c0e267ba51730a81f56ebf235c96749deafa04a431313b5abce333f132841c00.png)
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/8e903ff9db0384e0b2a3ff629cfdb6a1ec107744d25ebffbde47f50c22ad05ff.png)
+
+```text
+Ciso, [2026.12.22 13:42]
+boa tarde
+
+Repuche, [2026.12.22 13:43]
+[ Foto ]
+
+TIMI, [2026.12.22 13:44]
+[ Foto ]
+
+TIMI, [2026.12.22 13:44]
+[ Vídeo ]
+
+TIMI, [2026.12.22 13:44]
+O parceiro Francisco, de Lisboa, organizou um jantar presencial de equipa e, através da comunicação cara a cara durante o jantar, apresentou e divulgou a TIMI a mais amigos.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e transmitam oportunidades, para que a equipa continue a crescer! 👏💪
+
+Tania Martins, [2026.12.22 13:47]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:47]
+[ Foto ]
+
+Tania Martins, [2026.12.22 13:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ee6208fd7b2ad16417579e8f74703121d8816424fa08a79b977da6b92d139ae.png)
+[Contexto 2](../../assets/originals/0bcf3a6f8b3d9ee5b3416d36a9ff8981f556402e16cee52d9552ff58a4534b27.png)
+[Contexto 3](../../assets/originals/2b66cf4e3ac988541cdf0dcb2cf3de9e63496d6791ebfc2f80f92666570a5c9f.png)
+[Contexto 4](../../assets/originals/d472ae70305c334d4559a259e45441482c700ec854423edd7c9925e991ccee20.png)
+[Contexto 5](../../assets/originals/606d24db6c667a7841da4ec43eddc1ac8962ad7d714f58a734d24b6edf15577d.png)
+[Contexto 6](../../assets/originals/b3801c44ecf2ee8a75bb9a42339098f3a9b5a986c29dd950f5cbdc5e9afcc043.png)
+[Contexto 7](../../assets/originals/2f538aaf509358dd971d4bb999dbad309667f1710a0662fb5df52b662a9e92fc.png)
+[Contexto 8](../../assets/originals/8e903ff9db0384e0b2a3ff629cfdb6a1ec107744d25ebffbde47f50c22ad05ff.png)
+
