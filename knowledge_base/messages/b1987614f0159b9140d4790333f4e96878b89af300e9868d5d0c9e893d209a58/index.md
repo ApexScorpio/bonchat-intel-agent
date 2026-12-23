@@ -7502,3 +7502,272 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5684b13fcda93f410fe02599356a97fa8a85601900478faa3c18d2d288439c30.png)
 [Contexto 8](../../assets/originals/6d162ae9726f51d4b19d50a6c21ba6382ee6c012b5db60f0f7cb6a5507b910f8.png)
 
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/07213a942dbe7d77673b42df4ec1b538cf5ec1f76da2ad36650c0485d1fec571.png)
+
+```text
+Hermes, [2026.12.22 16:12]
+Ok
+
+ana clara, [2026.12.22 16:12]
+Certo
+
+TIMI, [2026.12.22 16:12]
+Número da sorte de hoje:  955289
+
+Número da sorte especial de hoje: xx.74=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Nascimento, [2026.12.22 16:12]
+OK
+
+Junior, [2026.12.22 16:12]
+ok
+
+oliveira, [2026.12.22 16:12]
+Ok
+
+Vanessa Cardoso, [2026.12.22 16:12]
+ok
+
+Simoes1974, [2026.12.22 16:12]
+Certo.
+
+eduardo, [2026.12.22 16:12]
+certo
+
+Luciana, [2026.12.22 16:12]
+Ok
+
+Elly, [2026.12.22 16:12]
+ok
+
+Ana María, [2026.12.22 16:12]
+ok
+
+Ana, [2026.12.22 16:12]
+Ok
+
+maria neves, [2026.12.22 16:12]
+Ok
+
+Marcus, [2026.12.22 16:12]
+ok
+
+ACQuinaglia, [2026.12.22 16:12]
+Ok
+
+fMiambo01, [2026.12.22 16:12]
+ok
+
+Bruno, [2026.12.22 16:12]
+ok
+
+marcela, [2026.12.22 16:12]
+blz
+
+Elsa, [2026.12.22 16:12]
+Ok
+
+Cristian, [2026.12.22 16:12]
+ok!
+
+Andreia B., [2026.12.22 16:12]
+ok
+
+TIMI, [2026.12.22 16:12]
+Número da sorte de hoje:  955289
+
+Número da sorte especial de hoje: xx.74=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Rita, [2026.12.22 16:12]
+ok
+
+maria Lourenço, [2026.12.22 16:12]
+ok
+
+Fabíola Mourão, [2026.12.22 16:12]
+Falarei com todos
+
+Marie, [2026.12.22 16:12]
+Ok
+
+melo, [2026.12.22 16:12]
+👍
+
+nunes, [2026.12.22 16:12]
+Ok
+
+Luziene Araújo, [2026.12.22 16:13]
+estarei presente
+
+Cida, [2026.12.22 16:13]
+ok
+
+Leopoldino Matranga, [2026.12.22 16:13]
+boas
+
+Alisya, [2026.12.22 16:13]
+Ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6d162ae9726f51d4b19d50a6c21ba6382ee6c012b5db60f0f7cb6a5507b910f8.png)
+[Contexto 2](../../assets/originals/81df17f8075886894e568adef40700974e23275f9815921b4e9f9bb02e3da65f.png)
+[Contexto 3](../../assets/originals/d6d2d0ee15872698f9cbbe13cfcd116581a3e76f4c387d0731b16d5351b7bf08.png)
+[Contexto 4](../../assets/originals/7d6f922a7ab150bf88365a125fc9d73562c928762b13d56ad2902767e54d8bee.png)
+[Contexto 5](../../assets/originals/3a55d0807d82ba241c4a18e288492019354ee1c1a473d8065073238b162d7761.png)
+[Contexto 6](../../assets/originals/c1b4c93f1e8a8dd2a705c17d48fbfdde0dd5271b296dd9b4b60d45e885a7e610.png)
+[Contexto 7](../../assets/originals/8cee2585d79f01912ac8758c933cd2d04558fbab2ff05985d33a380dac5bdd12.png)
+[Contexto 8](../../assets/originals/07213a942dbe7d77673b42df4ec1b538cf5ec1f76da2ad36650c0485d1fec571.png)
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/e6da3da6fbba6a84a333d165b176751c79174b9f0daa0203537aa39df798c4db.png)
+
+```text
+Edgar, [2026.12.22 16:12]
+[ Foto ]
+
+Lavres, [2026.12.22 16:12]
+ok
+
+M.João, [2026.12.22 16:12]
+Ok
+
+Francisco, [2026.12.22 16:12]
+ok
+
+Isabel, [2026.12.22 16:12]
+ok
+
+Nobre, [2026.12.22 16:12]
+Ok
+
+João Batista, [2026.12.22 16:12]
+Ok
+
+Jean Farias, [2026.12.22 16:12]
+ok
+
+Mary B., [2026.12.22 16:12]
+esta bem
+
+Dália Da Silva, [2026.12.22 16:12]
+Estaremos presentes
+
+Tatiane, [2026.12.22 16:12]
+Ok
+
+MJ Pires, [2026.12.22 16:12]
+ok
+
+K Ferreira, [2026.12.22 16:12]
+Ok
+
+Célia, [2026.12.22 16:12]
+ok
+
+Alessandra, [2026.12.22 16:12]
+ok
+
+Santiago, [2026.12.22 16:12]
+ok
+
+ANELIZA RODRIGUES, [2026.12.22 16:12]
+Ok
+
+Juvenil, [2026.12.22 16:12]
+ok
+
+Fernanda, [2026.12.22 16:12]
+ok
+
+Azorianguy, [2026.12.22 16:12]
+ok
+
+Joelma, [2026.12.22 16:12]
+ok
+
+adriana, [2026.12.22 16:12]
+ok
+
+Abranches, [2026.12.22 16:12]
+ok
+
+marylene, [2026.12.22 16:12]
+ok
+
+Yes, [2026.12.22 16:12]
+Ok
+
+Ineida, [2026.12.22 16:12]
+Ok
+
+Natalya 🌺, [2026.12.22 16:12]
+ok
+
+Joao Martins, [2026.12.22 16:12]
+Ok
+
+Zuleica, [2026.12.22 16:12]
+Obrigada
+
+Fevia, [2026.12.22 16:12]
+Está bem
+
+vania reis, [2026.12.22 16:12]
+Ok
+
+Ferr.:, [2026.12.22 16:12]
+Ok
+
+Andreyli, [2026.12.22 16:12]
+ok
+
+Wellington, [2026.12.22 16:12]
+ok
+
+Hermes, [2026.12.22 16:12]
+Ok
+
+ana clara, [2026.12.22 16:12]
+Certo
+
+TIMI, [2026.12.22 16:12]
+Número da sorte de hoje:  955289
+
+Número da sorte especial de hoje: xx.74=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Nascimento, [2026.12.22 16:12]
+OK
+
+Junior, [2026.12.22 16:12]
+ok
+
+oliveira, [2026.12.22 16:12]
+Ok
+
+Vanessa Cardoso, [2026.12.22 16:12]
+ok
+
+Simoes1974, [2026.12.22 16:12]
+Certo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/07213a942dbe7d77673b42df4ec1b538cf5ec1f76da2ad36650c0485d1fec571.png)
+[Contexto 2](../../assets/originals/3c065985c4ad32daeca4498662c2a1ea64db011b31709d944b91dcac90946069.png)
+[Contexto 3](../../assets/originals/871b7e2a8c434b0010facfd16e328c283538ab32221687b2c4d6b3e425ee60fa.png)
+[Contexto 4](../../assets/originals/5cb1d735409661cc66e8980bee71d781af670a5d19c233e9c47353e4c5c480a6.png)
+[Contexto 5](../../assets/originals/05531f4dea43f31aa61ab1a375e1262d998a4dc9208f4ca9265ff2011aa06572.png)
+[Contexto 6](../../assets/originals/417fd34b59accbcb148b7cd3f84cdf768e5c52976fc5fa1d6febe86ba933279a.png)
+[Contexto 7](../../assets/originals/7dea9c961167fc8ec2ebadc95866c8a33a190a1f33e6c603b62fed464b979306.png)
+[Contexto 8](../../assets/originals/e6da3da6fbba6a84a333d165b176751c79174b9f0daa0203537aa39df798c4db.png)
+
