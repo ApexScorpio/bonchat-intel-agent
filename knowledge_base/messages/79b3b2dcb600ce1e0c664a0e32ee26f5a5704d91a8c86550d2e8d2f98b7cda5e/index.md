@@ -5595,3 +5595,228 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a0d19ad29bf5e4ad6eaaf5a283904f8d07d0be2ceee1bbcdd4efe1c5d4684957.png)
 [Contexto 8](../../assets/originals/333d1fd6dcb7d7841e404dcff74b859acb0145755817398a1dffdf59bfb008c3.png)
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/4363034c71c02616db0c75c061ccff9758da7cb561df877074a1fb7b8b4a0c2a.png)
+
+```text
+Denis Cabral, [2026.12.22 20:48]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 20:48]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 20:48]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 20:48]
+[ Vídeo ]
+
+pereira, [2026.12.22 20:48]
+Parabéns!! 🍾
+
+Ciso, [2026.12.22 20:48]
+Boa noite
+
+Rafael, [2026.12.22 20:49]
+Boa noite
+
+Guilherme, [2026.12.22 20:49]
+boa noite
+
+Rick, [2026.12.22 20:50]
+boa noite a todos
+
+Rick, [2026.12.22 20:50]
+estou presente para a reunião
+
+Laenamalaquias_oficial, [2026.12.22 20:50]
+Boa noite
+
+Faria, [2026.12.22 20:51]
+boa noite.💪
+
+Miguel, [2026.12.22 20:51]
+boa noite
+
+Samuel, [2026.12.22 20:51]
+boa noite
+
+Michele, [2026.12.22 20:51]
+boa noite
+
+Laura, [2026.12.22 20:52]
+boa noite
+
+Hugo, [2026.12.22 20:52]
+boa noite
+
+Laenamalaquias_oficial, [2026.12.22 20:52]
+938432
+
+Cristina, [2026.12.22 20:52]
+boa noite
+
+joao pedro, [2026.12.22 20:52]
+boa noite
+
+alan, [2026.12.22 20:52]
+boa noite estou presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/333d1fd6dcb7d7841e404dcff74b859acb0145755817398a1dffdf59bfb008c3.png)
+[Contexto 2](../../assets/originals/6f19e4a53181cd1b9d0d8eafa4152259fa90168df0cc356a230547f3b2b21b4e.png)
+[Contexto 3](../../assets/originals/5fcc811e7d50c0fa34b8271825a54cec64c54270194622b1517dac48c33a9398.png)
+[Contexto 4](../../assets/originals/1c64728cee791223adcf55c145089def4cf3c56baabd0e054ba0471a2be8f0a5.png)
+[Contexto 5](../../assets/originals/3dced0e531c07cc6cc550d2aa13243b31b6646d751a884c92c8866069fb790c1.png)
+[Contexto 6](../../assets/originals/887f9a3406739f91496c4f960b99d7a78bba8de95cffadade7ceecd500d66850.png)
+[Contexto 7](../../assets/originals/a65f5fd58f8acd1015ee9b91a4e43163124d3b855d35b26c5845634cb5d6596e.png)
+[Contexto 8](../../assets/originals/4363034c71c02616db0c75c061ccff9758da7cb561df877074a1fb7b8b4a0c2a.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/49eca53691ac20f9af63d544aa2ef366c87ab4519c89b76220d255564ad420f6.png)
+
+```text
+Denis Cabral, [2026.12.22 20:48]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 20:48]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Denis Cabral, [2026.12.22 20:48]
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+Denis Cabral, [2026.12.22 20:48]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.22 20:48]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+Isto não é apenas um reconhecimento da sua capacidade de execução e dos resultados do desenvolvimento da equipa, como também mostra que, desde que se definam objetivos claros, se aja proativamente e se avance com perseverança, é possível transformar os desafios em conquistas concretas. Esperamos que mais parceiros se inspirem nela, definam ativamente os seus próprios planos de desafio e lutem com ações por melhores resultados e mais recompensas!
+
+Denis Cabral, [2026.12.22 20:48]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 20:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a783abb5e4b9ce9d449a170a3f2d91621a5529a30425c893686677454cf3aad.png)
+[Contexto 2](../../assets/originals/95b31542bc787fba2d90ca8fd6a2f1e0f1ee478a7fe4d669589bd28007227c7c.png)
+[Contexto 3](../../assets/originals/1ef610899164cd4cb8841ed77296f40c657d25f3d27dd7e33627e1af327c0a56.png)
+[Contexto 4](../../assets/originals/0b8bcd40742d4e90ce805557f904d3b7bdde30466e3cec87f1b53d44dd756290.png)
+[Contexto 5](../../assets/originals/937580819282f1cb30203fa9f21bac0cfcd20fe7fd18c8d45743e48a0a2d337a.png)
+[Contexto 6](../../assets/originals/f56e9a2dc7ec5deab907e070dd2d0c0516219915f6ddab64702ea0c50e318262.png)
+[Contexto 7](../../assets/originals/d85c8fe7f1ac4a8585006ad5b86ba7b2ecc21902e7e66fe42f3405d7c6a51abf.png)
+[Contexto 8](../../assets/originals/49eca53691ac20f9af63d544aa2ef366c87ab4519c89b76220d255564ad420f6.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/2ac6083da6e549620d40a7e2f2fb8b69ad657c78b1f8cb257f6c3f37d17c8adb.png)
+
+```text
+pereira, [2026.12.22 20:41]
+💪
+
+Lopes, [2026.12.22 20:41]
+[ Foto ]
+
+Lopes, [2026.12.22 20:41]
+queria agradecer ao Theodore pela prenda que me deu hoje.  fiz anos hoje e pagou me o bolo de aniversário. um grande obrigado Theodore abraço.
+
+Lopes, [2026.12.22 20:41]
+40$ obrigado
+
+Nini, [2026.12.22 20:44]
+ola
+
+kleber, [2026.12.22 20:44]
+Boa noite!
+
+Paula, [2026.12.22 20:44]
+Presente
+
+maria quintinhas, [2026.12.22 20:45]
+boa noite
+
+Arlete, [2026.12.22 20:45]
+Boa noite
+
+Laura, [2026.12.22 20:45]
+presente
+
+silva, [2026.12.22 20:45]
+Presente!
+
+Alessandro, [2026.12.22 20:46]
+ops
+
+maria quintinhas, [2026.12.22 20:46]
+Peço a todos os agentes que notifiquem os membros da equipa e façam o levantamento da quantidade de presentes de Natal necessária, para que todos possam oferecer presentes aos colegas, à família e aos amigos. É preciso incluir o cartão de Natal da TIMI, com um custo médio de 5 a 10 dólares; eu reembolso as despesas. Esta notificação tem de chegar a cada membro, garantindo que todos tenham conhecimento e todos participem! Queremos que as felicitações de Natal da TIMI entrem em cada família de Portugal e que os presentes de Natal da TIMI apareçam nas ruas e vielas de Portugal!
+
+Nadisonc7, [2026.12.22 20:47]
+boa noite
+
+Josiana, [2026.12.22 20:47]
+boa noite presente
+
+kawã, [2026.12.22 20:48]
+boa noite
+
+Denis Cabral, [2026.12.22 20:48]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 20:48]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Denis Cabral, [2026.12.22 20:48]
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/23a93bd2effdd0203822d5f0c8856884153acae120ce469ebea0c9d25e8e4257.png)
+[Contexto 2](../../assets/originals/389c7a074085e4642fdcb52d1298858e4b5b201c50d796707e853408087c8841.png)
+[Contexto 3](../../assets/originals/7623c7c6163e1bb0b3a71fb56dbbb5d11d2a81c6bab044abc4af1655e46ace23.png)
+[Contexto 4](../../assets/originals/3fc7160e1adfd4d6b2c6f8e1da0b7945c91a78fbb1782a6b46974d0e354684e6.png)
+[Contexto 5](../../assets/originals/f40901bffb053cdce4f2305f04583f2d38c317d75dcce422830a3bb8d9d3010f.png)
+[Contexto 6](../../assets/originals/10ee83429f02953fff53bb603472649a2804249c32e804ff4bcbc7a1090e2ba6.png)
+[Contexto 7](../../assets/originals/ca11bf22206780b94e786b0e62b30bc8cbe7eb44711897bd6c653eba908d41d4.png)
+[Contexto 8](../../assets/originals/2ac6083da6e549620d40a7e2f2fb8b69ad657c78b1f8cb257f6c3f37d17c8adb.png)
+
