@@ -612,3 +612,142 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e5d1b266f79aea8568488dd8da25c95b34bae67ac39cf938d9106558a5ccaf0.png)
 [Contexto 8](../../assets/originals/d40cdd8aa06c3c440ff08903088b9bdc1148ad284b6f0c7e0978578fa150e9da.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/18ef28389ce98da69143f0e9268c9630c7724b4eca8cdc8203e1d2b5c2a50380.png)
+
+```text
+Aliona, [2026.12.22 21:37]
+[ Foto ]
+
+RICKI PIRI, [2026.12.22 21:37]
+[ Arquivo : IMG-20261221-WA0238.jpg ]
+
+Cristina, [2026.12.22 21:37]
+presente
+
+Jadhy, [2026.12.22 21:39]
+[ Foto ]
+
+MORETTO, [2026.12.22 21:39]
+Ás 18:00hs normalmente a reunião é no grupo 68 Cris
+
+frances, [2026.12.22 21:42]
+[ Foto ]
+
+Lopes, [2026.12.22 21:42]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.22 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d40cdd8aa06c3c440ff08903088b9bdc1148ad284b6f0c7e0978578fa150e9da.png)
+[Contexto 2](../../assets/originals/98283b8d64fc56a81d9df41f364ba0597153c61e5264282560eeac0ea08cd389.png)
+[Contexto 3](../../assets/originals/c51578b5f17fdb4bbc96b249ef5e84c0bf3360f5a2545a6d77e78f34173a4e42.png)
+[Contexto 4](../../assets/originals/322db7ec72d49d9f40a795c672636fb0129280d95be506dba2f789639a3446ce.png)
+[Contexto 5](../../assets/originals/e25e5c3ef7a546c8e01c16565a8e69dedcc91aae7751b8b2630c1aa6fcef0394.png)
+[Contexto 6](../../assets/originals/9d7538353afc05132bb684ffee3216aedd37cf8816e5748687f872e110a4c717.png)
+[Contexto 7](../../assets/originals/d3b6c356de705bb4b4c24fce63c97f3697761a08b6d368359655507906a38953.png)
+[Contexto 8](../../assets/originals/18ef28389ce98da69143f0e9268c9630c7724b4eca8cdc8203e1d2b5c2a50380.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/e260dd0cb344ef03121dac66e6eabb64c13c6bc4cdb86b07024c8056f61de60c.png)
+
+```text
+Fénix Infinity, [2026.12.22 21:35]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 21:35]
+Eu não conheço nenhuma empresa melhor que a TIMI, portanto, quem não opta por estar na TIMI, só tem a perder.
+
+Inácio, [2026.12.22 21:35]
+[ Foto ]
+
+Inácio, [2026.12.22 21:35]
+Olá a todos, sou o Inácio. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Aguilar, [2026.12.22 21:35]
+[ Foto ]
+
+Aliona, [2026.12.22 21:37]
+[ Foto ]
+
+RICKI PIRI, [2026.12.22 21:37]
+[ Arquivo : IMG-20261221-WA0238.jpg ]
+
+Cristina, [2026.12.22 21:37]
+presente
+
+Jadhy, [2026.12.22 21:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a981eac71a7d70ef40a26f1f299062be40594b625087f45c5e37d920de54458.png)
+[Contexto 2](../../assets/originals/1989566b315e419140e9ef8f3b676ada5daf722474ffba0a254d9e17d7217a27.png)
+[Contexto 3](../../assets/originals/80ac3248c91ac752b50675b6c2c84e039ea4778b113aefbb299fcc134ed1af7d.png)
+[Contexto 4](../../assets/originals/6a1c87da673ee57c3f8f97fd3411149fdcefcd9d0c1078669023e39222e2e1be.png)
+[Contexto 5](../../assets/originals/035e8b795e1549dfe101cb9c702e3a7f7c3185219d1b0deb2989480ec269b7af.png)
+[Contexto 6](../../assets/originals/b739edfdc291fca4e2e5c0e2e117fbb80b6dcbe29fd8415a301e5193285e34bc.png)
+[Contexto 7](../../assets/originals/256bd3b54edccd41996210adfde9ae97b7c6abacad3e3642a0dd3a9c0184da9b.png)
+[Contexto 8](../../assets/originals/e260dd0cb344ef03121dac66e6eabb64c13c6bc4cdb86b07024c8056f61de60c.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/1650da54e075f29a31ccfccac23de0efcd062197f4a1777d938d9a83facafdac.png)
+
+```text
+Nuno, [2026.12.22 21:34]
+boa noite
+
+Inácio, [2026.12.22 21:34]
+[ Foto ]
+
+Fernandes, [2026.12.22 21:34]
+[ Foto ]
+
+Gonçalves Cabral, [2026.12.22 21:34]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 21:35]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 21:35]
+Eu não conheço nenhuma empresa melhor que a TIMI, portanto, quem não opta por estar na TIMI, só tem a perder.
+
+Inácio, [2026.12.22 21:35]
+[ Foto ]
+
+Inácio, [2026.12.22 21:35]
+Olá a todos, sou o Inácio. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e260dd0cb344ef03121dac66e6eabb64c13c6bc4cdb86b07024c8056f61de60c.png)
+[Contexto 2](../../assets/originals/375b3c28b5e4ff07d27414fad344efd4f66cbf134e07df4cdc49bc00d4dba373.png)
+[Contexto 3](../../assets/originals/51e752bb00b1d10ffee617fc9336f54e1d7ae512c8203f6ebcdd4891305a0e7c.png)
+[Contexto 4](../../assets/originals/22020e1c8e17127815999692ab65d08b1c0af09a2a481bc7b53481c7c3bbb00a.png)
+[Contexto 5](../../assets/originals/64a1eeb955e54cc36b01479b6bbe78aeab4c0fa41cf8f4967d022bd0dcdeee4b.png)
+[Contexto 6](../../assets/originals/04ee68d96e19570ce5ae98b00e33eb04a9cfe20c36e518ccb06bbd59a5b7574a.png)
+[Contexto 7](../../assets/originals/cb54017147fe59b7eaa86d7aa243e0ab3fcae627f91e3c45f9c0e19ea74baaab.png)
+[Contexto 8](../../assets/originals/1650da54e075f29a31ccfccac23de0efcd062197f4a1777d938d9a83facafdac.png)
+
