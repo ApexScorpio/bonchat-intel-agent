@@ -8848,3 +8848,415 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fbfcc4e7f89fb0372be49e6d68f7b9f111b5f55e96dcec8bba4958ea34511618.png)
 [Contexto 8](../../assets/originals/3acd3b37fb140250f5662ebd6d73869f5a70942fc5551c9cea9c00eb8e1cf55e.png)
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/d01213b196ffaa7ac426e8e0ab1feec6c1a2804b2d8c09ebfdcf76870158f2a9.png)
+
+```text
+SérgioSousa, [2026.12.22 16:05]
+sim
+
+Vanessa Cardoso, [2026.12.22 16:05]
+claro
+
+Santos, [2026.12.22 16:05]
+sim
+
+Dias, [2026.12.22 16:05]
+logico
+
+Fénix Infinity, [2026.12.22 16:05]
+sim
+
+Nicoly, [2026.12.22 16:05]
+com certeza
+
+Pereira, [2026.12.22 16:05]
+[ Foto ]
+
+Barros, [2026.12.22 16:05]
+sim
+
+Fernandes, [2026.12.22 16:05]
+Claro
+
+Conceição, [2026.12.22 16:05]
+Sim
+
+Rogério, [2026.12.22 16:05]
+não
+
+Ana pimpão, [2026.12.22 16:05]
+talvez
+
+Ray, [2026.12.22 16:05]
+concerteza sim
+
+Nobre, [2026.12.22 16:05]
+Claro! ☺️
+
+Meire, [2026.12.22 16:05]
+com certeza
+
+Ana Petrucci, [2026.12.22 16:05]
+claro que sim
+
+MBarber, [2026.12.22 16:05]
+Sim
+
+almada, [2026.12.22 16:05]
+sim
+
+Nini, [2026.12.22 16:05]
+com certeza
+
+Araújo, [2026.12.22 16:05]
+claro
+
+brunonettoo, [2026.12.22 16:05]
+Claro
+
+Edgar, [2026.12.22 16:05]
+sim claro
+
+Teixeira, [2026.12.22 16:05]
+Claro
+
+Levi, [2026.12.22 16:05]
+sim
+
+Paquete, [2026.12.22 16:05]
+sim
+
+Isabel, [2026.12.22 16:05]
+sim
+
+Tortosa, [2026.12.22 16:05]
+por supuesto
+
+Mily, [2026.12.22 16:05]
+Certo
+
+Lucília, [2026.12.22 16:05]
+👍
+
+Rogério, [2026.12.22 16:05]
+sim
+
+Simoes1974, [2026.12.22 16:05]
+Claro que sim
+
+fernando, [2026.12.22 16:05]
+Sim
+
+Ivoneide, [2026.12.22 16:05]
+com certeza
+
+Nicoly, [2026.12.22 16:05]
+claro
+
+Leonardo, [2026.12.22 16:05]
+claro
+
+Ion Ursu, [2026.12.22 16:05]
+sertu
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3acd3b37fb140250f5662ebd6d73869f5a70942fc5551c9cea9c00eb8e1cf55e.png)
+[Contexto 2](../../assets/originals/34320182087f1ad014c02fcbb7c093472f9d4cf97e2023c68edff14adbeb2c5d.png)
+[Contexto 3](../../assets/originals/9c314c3ad2f9322ef523adec469a5a48798b23e54265fea2d2b474087d1d2a57.png)
+[Contexto 4](../../assets/originals/95079df096d001c7feecec3c679c4226e8190d76484fd22981926a54f3be1bdd.png)
+[Contexto 5](../../assets/originals/f08bb8c4213a06214099970423a8c1eaadddb61fd0f70b8d859cdd1c86308116.png)
+[Contexto 6](../../assets/originals/864c37293b91ebfa49cfec576093a3aedb4c0b81012c263357ea869330ab7905.png)
+[Contexto 7](../../assets/originals/b8d239b499f7a6ae86b05654a471d47edd3bf42e60f58ad79b9a7810df3fdb25.png)
+[Contexto 8](../../assets/originals/d01213b196ffaa7ac426e8e0ab1feec6c1a2804b2d8c09ebfdcf76870158f2a9.png)
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/cbc4fd346c73a0693632db31bc5f1ef22a256d355925870103f076547deb7c6e.png)
+
+```text
+Rafaela Gonçalves, [2026.12.22 16:05]
+sim
+
+Araújo, [2026.12.22 16:05]
+não
+
+Tortosa, [2026.12.22 16:05]
+si un jamón 🇪🇸
+
+Manuel 👑, [2026.12.22 16:05]
+no
+
+Yuri Dallas, [2026.12.22 16:05]
+Não
+
+Gilberto, [2026.12.22 16:05]
+Sim
+
+Silva, [2026.12.22 16:05]
+não
+
+Jamily Nascimento, [2026.12.22 16:05]
+só um bombom kkkkk
+
+melo, [2026.12.22 16:05]
+Claro que não
+
+Oliver, [2026.12.22 16:05]
+sim. com um cabaz de natal
+
+Azorianguy, [2026.12.22 16:05]
+nunca
+
+Vanessa Cardoso, [2026.12.22 16:05]
+um cartão com 100€ para gastar no continente
+
+Alberto, [2026.12.22 16:05]
+não
+
+figueira, [2026.12.22 16:05]
+sim
+
+Manzoni, [2026.12.22 16:05]
+Nao
+
+Nascimento, [2026.12.22 16:05]
+não
+
+Ion Ursu, [2026.12.22 16:05]
+ok
+
+Laura, [2026.12.22 16:05]
+não
+
+Lucília, [2026.12.22 16:05]
+sim
+
+Nobre, [2026.12.22 16:05]
+Sim, já me deu
+
+Carlos, [2026.12.22 16:05]
+nao
+
+João Pereira, [2026.12.22 16:05]
+não
+
+Lavres, [2026.12.22 16:05]
+nao
+
+Maria, [2026.12.22 16:05]
+não
+
+almada, [2026.12.22 16:05]
+não. nem jantar nem almoço de natal temos direito.
+
+Diane, [2026.12.22 16:05]
+Não
+
+Joao Ursu, [2026.12.22 16:05]
+ок
+
+Omar, [2026.12.22 16:05]
+Sim cabaz
+
+Angie, [2026.12.22 16:05]
+Eu quero
+
+Francisco, [2026.12.22 16:05]
+não
+
+Ivoneide, [2026.12.22 16:05]
+não
+
+Lorenzo, [2026.12.22 16:05]
+não
+
+Bel Picoli, [2026.12.22 16:05]
+nunca
+
+TIMI, [2026.12.22 16:05]
+Então, se este ano alguém estiver disposto a suportar os custos dos presentes de Natal para os vossos amigos, estariam dispostos a preparar uma surpresa para os amigos próximos?
+
+SérgioSousa, [2026.12.22 16:05]
+sim
+
+Vanessa Cardoso, [2026.12.22 16:05]
+claro
+
+Santos, [2026.12.22 16:05]
+sim
+
+Dias, [2026.12.22 16:05]
+logico
+
+Fénix Infinity, [2026.12.22 16:05]
+sim
+
+Nicoly, [2026.12.22 16:05]
+com certeza
+
+Pereira, [2026.12.22 16:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d01213b196ffaa7ac426e8e0ab1feec6c1a2804b2d8c09ebfdcf76870158f2a9.png)
+[Contexto 2](../../assets/originals/1d7a2d775bf1007dcd8fc7ce92cfc803026772b46166f62373e369c143a2067c.png)
+[Contexto 3](../../assets/originals/c2eb6d703e1d17199c96f265d6eba7c31e8adb18259c5027b8c798f1fc83bea2.png)
+[Contexto 4](../../assets/originals/04eceb2396179e0176a862603c5cb86e55dc2cecf5b6d82e7894e23f19d97c08.png)
+[Contexto 5](../../assets/originals/aed62e17742b5d7187ac14c6907ea1606e64257fe45939e588464d36534b6757.png)
+[Contexto 6](../../assets/originals/8911cac0758f86daac0b657472817ec4bc04378ee4fd6ca7b1d80274d9a48c16.png)
+[Contexto 7](../../assets/originals/cc741fae879ce1757bb79736e198d3fd4c75b96f4c217a44f62997a39deecd84.png)
+[Contexto 8](../../assets/originals/cbc4fd346c73a0693632db31bc5f1ef22a256d355925870103f076547deb7c6e.png)
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/e824e89a4ecfbb9ece1ee171541200e754e49793039d7a8e49fec04aeff36505.png)
+
+```text
+Guilherme, [2026.12.22 16:04]
+chocotone
+
+TIMI, [2026.12.22 16:04]
+Gostaria também de fazer-vos outra pergunta:
+Para os parceiros que trabalham em Portugal, todos os anos no Natal, a vossa empresa ou o vosso patrão costuma preparar-vos um presente de Natal?
+
+TIMI, [2026.12.22 16:04]
+Ou, dito de outra forma: o vosso patrão já vos ofereceu alguma verba para comprarem presentes de Natal e os oferecerem aos familiares e amigos próximos?
+
+Nobre, [2026.12.22 16:05]
+Sim
+
+Santos, [2026.12.22 16:05]
+não
+
+SérgioSousa, [2026.12.22 16:05]
+não
+
+Ana pimpão, [2026.12.22 16:05]
+Não
+
+Fabiano, [2026.12.22 16:05]
+não
+
+mariocosta, [2026.12.22 16:05]
+Não
+
+Meire, [2026.12.22 16:05]
+nuncaa
+
+Mily, [2026.12.22 16:05]
+Sim o cabaz
+
+Tatiane, [2026.12.22 16:05]
+Não
+
+Edgar, [2026.12.22 16:05]
+não nunca
+
+Aspr, [2026.12.22 16:05]
+sim
+
+K Ferreira, [2026.12.22 16:05]
+Sim
+
+ACQuinaglia, [2026.12.22 16:05]
+Não
+
+Nicoly, [2026.12.22 16:05]
+nao ☹️
+
+quaresma, [2026.12.22 16:05]
+nao
+
+Dias, [2026.12.22 16:05]
+nao
+
+ANELIZA RODRIGUES, [2026.12.22 16:05]
+Não
+
+Edgar Afonso, [2026.12.22 16:05]
+só
+
+Leonardo, [2026.12.22 16:05]
+não
+
+Marquinhos95, [2026.12.22 16:05]
+Sim
+
+Tavares, [2026.12.22 16:05]
+por acaso não
+
+brunonettoo, [2026.12.22 16:05]
+Não
+
+mendes teixeira, [2026.12.22 16:05]
+Não
+
+Selma Paz, [2026.12.22 16:05]
+Nunca
+
+Ray, [2026.12.22 16:05]
+nunca
+
+Vieira, [2026.12.22 16:05]
+no
+
+Iolanda V., [2026.12.22 16:05]
+sim
+
+maria Lourenço, [2026.12.22 16:05]
+Não
+
+Simoes1974, [2026.12.22 16:05]
+A empresa oferece um CABAZ
+
+eduardo, [2026.12.22 16:05]
+nop
+
+Rafaela Gonçalves, [2026.12.22 16:05]
+sim
+
+Araújo, [2026.12.22 16:05]
+não
+
+Tortosa, [2026.12.22 16:05]
+si un jamón 🇪🇸
+
+Manuel 👑, [2026.12.22 16:05]
+no
+
+Yuri Dallas, [2026.12.22 16:05]
+Não
+
+Gilberto, [2026.12.22 16:05]
+Sim
+
+Silva, [2026.12.22 16:05]
+não
+
+Jamily Nascimento, [2026.12.22 16:05]
+só um bombom kkkkk
+
+melo, [2026.12.22 16:05]
+Claro que não
+
+Oliver, [2026.12.22 16:05]
+sim. com um cabaz de natal
+
+Azorianguy, [2026.12.22 16:05]
+nunca
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cbc4fd346c73a0693632db31bc5f1ef22a256d355925870103f076547deb7c6e.png)
+[Contexto 2](../../assets/originals/66660a1ce55435380a9ce7985e7e06c71f97d047e820dca7f4ff696a406d55a9.png)
+[Contexto 3](../../assets/originals/26858200459660ee53592f115b85af41d792b959fb250197f67d416aa9497784.png)
+[Contexto 4](../../assets/originals/fc063c2416929ee21e5dec786289c98df19d91d9c937190dfbb2b6ecef834d24.png)
+[Contexto 5](../../assets/originals/9f4f9c93a6e616478f82bb2d3eeea488b8ab6772e79e618fddad036175bce419.png)
+[Contexto 6](../../assets/originals/535590054470288c06a13af8895e0e7a52c1f23c8f3ead87134efe6e2a3ba107.png)
+[Contexto 7](../../assets/originals/4e757fbf078591b17b242592d15c7701402969c15906231f632dfb72cdc4d84b.png)
+[Contexto 8](../../assets/originals/e824e89a4ecfbb9ece1ee171541200e754e49793039d7a8e49fec04aeff36505.png)
+
