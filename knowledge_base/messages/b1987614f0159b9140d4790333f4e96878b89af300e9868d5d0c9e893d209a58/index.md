@@ -16881,3 +16881,173 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/887f4975896b3b713e6223b8af9c3a40bb5cba4a89376fcb4827f98276588664.png)
 [Contexto 8](../../assets/originals/3f5f40ab3fd5bb5ec30255fe60e1e6bba24df1c99626fa0a67d6458924f46dd8.png)
 
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/9de963731fb36e3b06a1c0777367d4e863e1973969ff1fefd535e89909dfb978.png)
+
+```text
+Emanuel Q, [2026.12.22 12:07]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 12:07]
+tudo na mesma!!!
+
+Anna Sofia, [2026.12.22 12:07]
+que horas são as reuniões??
+
+Fénix Infinity, [2026.12.22 12:07]
+Bom dia gente linda.
+seguem os links.
+Segue as instruções: 
+
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/) 
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel. 
+
+📌Por favor, não clique diretamente para iniciar sessão.
+Copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+
+Djanane, [2026.12.22 12:07]
+Não estou conseguindo
+
+Fénix Infinity, [2026.12.22 12:08]
+Às 13h interacção
+
+Manoel, [2026.12.22 12:08]
+👍🏽
+
+Manoel, [2026.12.22 12:08]
+Fiz normal aqui
+
+Miguel, [2026.12.22 12:08]
+[ Foto ]
+
+Junior Almeida, [2026.12.22 12:08]
+Você é de que lugar do ES??
+
+maria quintinhas, [2026.12.22 12:09]
+.
+
+isabela, [2026.12.22 12:09]
+Também não estou conseguindo colocar ela pra rodar
+
+David Lopes, [2026.12.22 12:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3f5f40ab3fd5bb5ec30255fe60e1e6bba24df1c99626fa0a67d6458924f46dd8.png)
+[Contexto 2](../../assets/originals/b20acd6b8a728db7dc1d3241c2332204421babe2c58b326f81ef1f21496be65a.png)
+[Contexto 3](../../assets/originals/5571cbdc67f4ef9b5e92d4fd0908b26b73aceb4474b7400ca5d71e524244a45d.png)
+[Contexto 4](../../assets/originals/90759c5e4268d38729b15a39fc6bf5a8f43ad7487dfe7330f2f217fbb076173c.png)
+[Contexto 5](../../assets/originals/cfdd058af747a8751a6a5c6f3d51c607be0a46be0441491472d3953e238c8328.png)
+[Contexto 6](../../assets/originals/3fe9023b58008ea7dda7fc1b8431abdbb682c98160443567edd3cc37a8676006.png)
+[Contexto 7](../../assets/originals/f2a8fe7b1e1a5388686d95d265b9ae7da1f58dd4814092bdceb182e4ce2fdd33.png)
+[Contexto 8](../../assets/originals/9de963731fb36e3b06a1c0777367d4e863e1973969ff1fefd535e89909dfb978.png)
+
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/99f1d7da06a5350a06934ecfeb45289c38770d7e09da661044db715905ac94d1.png)
+
+```text
+Bia, [2026.12.22 12:04]
+[ Foto ]
+
+Douglas, [2026.12.22 12:05]
+[ Foto ]
+
+Miguel, [2026.12.22 12:07]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 12:07]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 12:07]
+tudo na mesma!!!
+
+Anna Sofia, [2026.12.22 12:07]
+que horas são as reuniões??
+
+Fénix Infinity, [2026.12.22 12:07]
+Bom dia gente linda.
+seguem os links.
+Segue as instruções: 
+
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/) 
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel. 
+
+📌Por favor, não clique diretamente para iniciar sessão.
+Copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9de963731fb36e3b06a1c0777367d4e863e1973969ff1fefd535e89909dfb978.png)
+[Contexto 2](../../assets/originals/2235f1209140f6b1887c83bd0c49f0af8342a0aac7ec948eb5b57049d392a3dc.png)
+[Contexto 3](../../assets/originals/18cbcae9e23b58f6b9a4b6f90ae729cc34293a12ba96c5eb58c20527f4f75db2.png)
+[Contexto 4](../../assets/originals/3dbd1cc95f6f1e3441afd9b64b5a97ddfd9c33aff386a72b59ff830dcb9c5f0d.png)
+[Contexto 5](../../assets/originals/27e5cb8bb3cc5badf59efe0b747b085087d8aca110ae33a2875365d352db86d4.png)
+[Contexto 6](../../assets/originals/888880327ceecbae6d00c25b6e8d779f043b8a6599bad92f90439fb0d90ee86f.png)
+[Contexto 7](../../assets/originals/baed873e113fabfbbc67fb3a73f37f92a8fafe0f1ccaf407eeddfae37d588bc6.png)
+[Contexto 8](../../assets/originals/99f1d7da06a5350a06934ecfeb45289c38770d7e09da661044db715905ac94d1.png)
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/c3845db0e65b3755f8b54d79d561bacd865dcadec81f7b3f60a95196cd2d8f22.png)
+
+```text
+Djunto, [2026.12.22 12:03]
+[ Foto ]
+
+Lima, [2026.12.22 12:03]
+Continuo sem conseguir
+
+Lilly, [2026.12.22 12:03]
+Nada resolvido até agora, continua vermelha a tela😔
+
+Jesuine, [2026.12.22 12:04]
+[ Foto ]
+
+ianna, [2026.12.22 12:04]
+Só consegui tentando por outro celular
+
+Djunto, [2026.12.22 12:04]
+Bom dia o meu também não tou funcionar
+
+cardoso, [2026.12.22 12:04]
+Olá meu equipamento está fechado, alguém mais?
+
+edu, [2026.12.22 12:04]
+Cade o suporte, estamos a quase 1 hora tentando colocar a bicicleta para rodar
+
+Bia, [2026.12.22 12:04]
+[ Foto ]
+
+Douglas, [2026.12.22 12:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/99f1d7da06a5350a06934ecfeb45289c38770d7e09da661044db715905ac94d1.png)
+[Contexto 2](../../assets/originals/52bd9bf6e17352acffa5780bb429f26466a8aec877c7a07f89e0869af9fa7763.png)
+[Contexto 3](../../assets/originals/ff8f19c1c5103d75b2af5d4084351c00b7de5df9e205b0d3ae1f2caa6b3e4e36.png)
+[Contexto 4](../../assets/originals/836c79303167cb65ab3f88460c4cdd8b4ed5c27f77f5f7b2937a5aebe963b36f.png)
+[Contexto 5](../../assets/originals/d1c5d811ba9df7034189b6242401423474da50df5846a7c429b096426fe1e070.png)
+[Contexto 6](../../assets/originals/82fa4eeedc94ee38f90c9ae29f2b174acf50f7ee4699438f696dd6ae206c5e70.png)
+[Contexto 7](../../assets/originals/dacd9099f0ac19eeb469951f0c6cf307219967ea7cd817d5ba114e74bd123481.png)
+[Contexto 8](../../assets/originals/c3845db0e65b3755f8b54d79d561bacd865dcadec81f7b3f60a95196cd2d8f22.png)
+
