@@ -267,3 +267,91 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/0d480a7d4b83f59fbd739354e02e52e9c87722c4d5266a254a2d34944e95656f.png)
 [Contexto 9](../../assets/originals/a49bddd4e08c0fe2d5c531ba1f4596e2cef482f16e57bff0f2b9ea9c5374595c.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/1ec8669a43fd13344d6a38a695aadda4d7a2de721b0047c2d4059151a50f377a.png)
+
+```text
+Rui Santos, [2026.12.22 17:57]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:57]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:57]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:57]
+[ Foto ]
+
+Lilia, [2026.12.22 17:58]
+[ Foto ]
+
+Lilia, [2026.12.22 17:58]
+[ Foto ]
+
+Lilia, [2026.12.22 17:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a49bddd4e08c0fe2d5c531ba1f4596e2cef482f16e57bff0f2b9ea9c5374595c.png)
+[Contexto 2](../../assets/originals/96c317198c3b51e07688d41d1d266d772610167b20cd78d23d26fd3def624300.png)
+[Contexto 3](../../assets/originals/f282687e2184abb308fbb6712f10df9af7af0b55f4b12fab2f5e51e0c4ee9a5c.png)
+[Contexto 4](../../assets/originals/51395e15aa23c97556491b31665263ff4ba91edeaca9762872d1bc0460791374.png)
+[Contexto 5](../../assets/originals/982c9b8c62395605871ec70611823534ce04f8a17f16e23d0989a6994f8879a2.png)
+[Contexto 6](../../assets/originals/66dcdce3a93ed4f79f11bcfa756ab4aeefbcac845b8366057a8843f958af5830.png)
+[Contexto 7](../../assets/originals/376a67be77f881a8167c44b8d6c947652b195a441d5ac58fa22dbf4a0942501c.png)
+[Contexto 8](../../assets/originals/1ec8669a43fd13344d6a38a695aadda4d7a2de721b0047c2d4059151a50f377a.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/eb532ca30023dd4cfad6701eac22e2b0fb773e8cc2a9dd5acacbe03b8864b0d7.png)
+
+```text
+Carlos Brandão, [2026.12.22 15:14]
+💪💪💪🙏
+
+Rui Santos, [2026.12.22 17:24]
+[ Foto ]
+
+Theodore, [2026.12.22 17:38]
+Tarefa de hoje: todos precisam de gravar um vídeo de autoapresentação para mim, para enviar votos de Boas Festas a todos os parceiros da TIMI.
+
+Conteúdo: desejar a todos um Feliz Natal e incentivar cada membro a comprar presentes de Natal para oferecer aos seus colegas, família e amigos, para que mais pessoas sintam o calor e as felicitações da TIMI.
+
+A empresa reembolsa as despesas.
+
+Ao mesmo tempo, o final do ano já entrou na fase final de sprint. Espero que todos se unam, ajam ativamente, liderem a equipa a dar o máximo e, juntamente com o Theodore, lutem pelo primeiro lugar e pelo grande prémio de final de ano de 400 mil dólares!
+
+**Que estas felicitações de Natal sejam transmitidas e que, com ações concretas, façamos juntos o sprint final para o objetivo de final de ano!**
+
+Theodore, [2026.12.22 17:38]
+Recompensa de 5 pontos por uma gravação bem-sucedida.
+
+Rui Santos, [2026.12.22 17:57]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:57]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:57]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:57]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ec8669a43fd13344d6a38a695aadda4d7a2de721b0047c2d4059151a50f377a.png)
+[Contexto 2](../../assets/originals/be10a1133f1dd535f7797b5f92f21dbc588e1c0de02617f3951f1687423550c1.png)
+[Contexto 3](../../assets/originals/058f9835d1b835145351ddb05ce74bcb2c6cee4522676566c2535371e2de928c.png)
+[Contexto 4](../../assets/originals/ad17c3803980f34d03e236cb2627b542b95bcbf900a16dd815bac5780adbcc17.png)
+[Contexto 5](../../assets/originals/baa735ae06a29fc1ee44b48d57379699f43c16ec067283f07e22caa619d58eda.png)
+[Contexto 6](../../assets/originals/f5fe647ea6632b42fb09562d9025fa5f49a33942556b34018715a77c88796e11.png)
+[Contexto 7](../../assets/originals/2474ffa9f833150027a62ba0f918f9f8927477a8c17912eebb0d1b1414f796be.png)
+[Contexto 8](../../assets/originals/eb532ca30023dd4cfad6701eac22e2b0fb773e8cc2a9dd5acacbe03b8864b0d7.png)
+
