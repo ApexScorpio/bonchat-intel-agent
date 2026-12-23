@@ -822,3 +822,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f25026fbb3cb8f1f2f8a291cc58ca05c42da8f6bca78fd4c46618fd82f8fc9b3.png)
 [Contexto 8](../../assets/originals/e711b9376e5b298144d654c46482c1e9fa6ed76488c3b0aa3ad3cc4578770e02.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/fe6a202386d9a5eeafb69e98a201419feaa752dc8473647171211fd52dbe3853.png)
+
+```text
+Renata, [2026.12.22 20:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:04]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas e 20 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Hoje é a última vez; quando as vagas forem preenchidas, esta campanha de benefícios termina.
+
+MORETTO, [2026.12.22 20:05]
+👍👍👍
+
+Dias, [2026.12.22 20:05]
+[ Foto ]
+
+Victor De Avila, [2026.12.22 20:05]
+Alguém ajuda???
+
+Neves, [2026.12.22 20:06]
+o que precisa?
+
+Victor De Avila, [2026.12.22 20:06]
+[ Foto ]
+
+Victor De Avila, [2026.12.22 20:06]
+Digitei a senha e tá com erro pra comprar
+
+Barbosa, [2026.12.22 20:06]
+[ Foto ]
+
+Victor De Avila, [2026.12.22 20:06]
+Eu comprei as sapatilhas sem problemas há 2 semanas, mas agora não dá certo
+
+Barbosa, [2026.12.22 20:06]
+Não tá a funcionar
+
+Victor De Avila, [2026.12.22 20:07]
+Estou com o mesmo problema
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e711b9376e5b298144d654c46482c1e9fa6ed76488c3b0aa3ad3cc4578770e02.png)
+[Contexto 2](../../assets/originals/35e257a083ab2b4f0b03775c1438a1fd27e24cb7d9c2e2a3ec9bf973d84eaae8.png)
+[Contexto 3](../../assets/originals/d11d34649908ddde3a04f0079c5a34ff211583ba395e76de1b6442ee52663070.png)
+[Contexto 4](../../assets/originals/1057ed474440ad9d48351748da482a6cc29c5146e2b8db0f3d15b1cc14553590.png)
+[Contexto 5](../../assets/originals/26a70f9b9c98a00b2a2e0194f5d45e1ea81b6c54f5e1db6836023e96628a9ac1.png)
+[Contexto 6](../../assets/originals/fe4130896bf3221d8816216bb67efaf9b087a0d43ee7138219ad1c26dd0150d7.png)
+[Contexto 7](../../assets/originals/6c98bea7ec9df0e7734767b54fa1c57c2719a17ffb7f3f08009097e44079c44f.png)
+[Contexto 8](../../assets/originals/fe6a202386d9a5eeafb69e98a201419feaa752dc8473647171211fd52dbe3853.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/5b8cc89f8ea271f1d8314516ab41c889334003e97ab72761a766c562c28b076c.png)
+
+```text
+Baptista, [2026.12.22 20:03]
+[ Foto ]
+
+Infinity, [2026.12.22 20:03]
+Essa informação está errada.
+Sim já, mas é quando tem reunião ou interação na TIMI Mall, a mesma é sempre anunciada nos outros grupos.
+ok?
+
+Manoel, [2026.12.22 20:03]
+[ Foto ]
+
+bruno, [2026.12.22 20:03]
+[ Foto ]
+
+Victor De Avila, [2026.12.22 20:04]
+HELP!
+
+Victor De Avila, [2026.12.22 20:04]
+Não tá dando certo
+
+Victor De Avila, [2026.12.22 20:04]
+Já tinha conseguido as sapatilhas, mas agora tá dando erro
+
+Douglas, [2026.12.22 20:04]
+[ Foto ]
+
+Renata, [2026.12.22 20:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe6a202386d9a5eeafb69e98a201419feaa752dc8473647171211fd52dbe3853.png)
+[Contexto 2](../../assets/originals/02a0f3079e969f09579765b268c19a72dd7ac10d410323df498faa77ca44b6bc.png)
+[Contexto 3](../../assets/originals/663a8fd6daef526ca991c07e858e6eaec7429c5f52af9ba18a24fd792da64f4a.png)
+[Contexto 4](../../assets/originals/ed215a5a81f09b97d0e93f9c278fe290e5880b207a309c8aad6ec41f12562ea0.png)
+[Contexto 5](../../assets/originals/c07ef1fc77584e32273e7e3a5bafadf2e768ceae4d70655bb358471b32a20299.png)
+[Contexto 6](../../assets/originals/77cc5fc8b4f28d38561a3f9edd778d007488e9dc0d5da6204727543a19fb3ab4.png)
+[Contexto 7](../../assets/originals/8f6a299d782314de32806541db1ca9977363fa1154a179e36662c952b8e3921c.png)
+[Contexto 8](../../assets/originals/5b8cc89f8ea271f1d8314516ab41c889334003e97ab72761a766c562c28b076c.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/bb0dda112f9d4599bc23f7436d6223b4bf2d15d7e46b0db086cbae3157edff12.png)
+
+```text
+Victor De Avila, [2026.12.22 20:02]
+[ Foto ]
+
+Mauro Silva, [2026.12.22 20:02]
+[ Foto ]
+
+Selma Flor., [2026.12.22 20:02]
+[ Foto ]
+
+Júlia, [2026.12.22 20:03]
+[ Foto ]
+
+Baptista, [2026.12.22 20:03]
+[ Foto ]
+
+Infinity, [2026.12.22 20:03]
+Essa informação está errada.
+Sim já, mas é quando tem reunião ou interação na TIMI Mall, a mesma é sempre anunciada nos outros grupos.
+ok?
+
+Manoel, [2026.12.22 20:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b8cc89f8ea271f1d8314516ab41c889334003e97ab72761a766c562c28b076c.png)
+[Contexto 2](../../assets/originals/a1b68d94b7f8921fe0bf95771d34e597e71607c8713ce725dc0b83e45a00f28c.png)
+[Contexto 3](../../assets/originals/5fd3ed00d3d7ebd18274ad2fad3415f2bfd80e40330aed8cfd71b4b1659a9693.png)
+[Contexto 4](../../assets/originals/47c3f4c80fe546fcc68f61f34e8d8ac9cf91bbe2f4f429cde05c8cb10e70e88f.png)
+[Contexto 5](../../assets/originals/3465265ee9752530a7f75b8c2257da843c88a7e97a6ae167d5b7bb92afa164cf.png)
+[Contexto 6](../../assets/originals/6540600c271643642337b00038debed0431378100db96aaff061159685fac936.png)
+[Contexto 7](../../assets/originals/eff3e2bbee357493a475b66f3804be91d9e2120596f910cae7505105757f79d7.png)
+[Contexto 8](../../assets/originals/bb0dda112f9d4599bc23f7436d6223b4bf2d15d7e46b0db086cbae3157edff12.png)
+
