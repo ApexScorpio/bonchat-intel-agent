@@ -19530,3 +19530,172 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ccef57682c15094ee14d64f59837482a7298d618c8f6e8301f4ba121c9519859.png)
 [Contexto 8](../../assets/originals/a7f502f98f734452f4fed7b7228a0039a968f2942ee0c4d861153c0aaffe217f.png)
 
+## Bloco 335
+
+[Imagem de contexto](../../assets/originals/548fcdee55ecf94b536d92f1360ce552a60b2cb91c56a30444f9ac31ab79f1c8.png)
+
+```text
+Ribeiro, [2026.12.22 10:11]
+Bom dia
+
+Adilecio Pereira, [2026.12.22 10:12]
+Bom dia
+
+Damasceno, [2026.12.22 10:12]
+bom dia
+
+Marie, [2026.12.22 10:12]
+Bom dia a todos ☀️
+
+marcinho, [2026.12.22 10:13]
+bom dia
+
+Fabi, [2026.12.22 10:14]
+bom dia
+
+mariocosta, [2026.12.22 10:14]
+Bom dia a todos
+
+Licínio Carvalho, [2026.12.22 10:14]
+bom dia a todos
+
+Jesuine, [2026.12.22 10:14]
+[ Vídeo ]
+
+Graciano, [2026.12.22 10:14]
+Como vocês estão?
+
+Esteves, [2026.12.22 10:14]
+bom dia
+
+Jesuine, [2026.12.22 10:14]
+[ Vídeo ]
+
+vera montes, [2026.12.22 10:14]
+Bom dia estão conseguindo entrar na aplicação?
+
+lelê, [2026.12.22 10:15]
+bom dia a todos que horas sai código
+
+pinto, [2026.12.22 10:15]
+também queria saber o mesmo do código
+
+Carlinda, [2026.12.22 10:15]
+Você está usando o aplicativo TIMI? Pode compartilhar uma captura de tela
+
+vera montes, [2026.12.22 10:15]
+E apartir das 11;00
+
+Jesuine, [2026.12.22 10:15]
+O código só será divulgado às 11 horas
+
+lelê, [2026.12.22 10:16]
+obrigada
+
+Guilherme, [2026.12.22 10:16]
+bom dia, família timi
+
+mariocosta, [2026.12.22 10:16]
+[ Foto ]
+
+vera montes, [2026.12.22 10:19]
+Na opção ride a tela não carrega não me aparece nada
+
+Moon Anika, [2026.12.22 10:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7f502f98f734452f4fed7b7228a0039a968f2942ee0c4d861153c0aaffe217f.png)
+[Contexto 2](../../assets/originals/cedd899f5fc1ef739241123d2c30f1f247107d9c10e709c448b157e57ae65a93.png)
+[Contexto 3](../../assets/originals/8673e00905f1ec8fa63c319349f26c4e0513a30e0abd53fc4f9df40e0d22f149.png)
+[Contexto 4](../../assets/originals/62998e96da124305cbc00df77b6936302e785b6f8ba1f7fd5ba9547f9704ecdc.png)
+[Contexto 5](../../assets/originals/a59831d096792f6eb5720ec135345b2f70692a0a2d4331f490b5e045624c4d5e.png)
+[Contexto 6](../../assets/originals/fa5519898338a68262fa3f80265472ce791c55483c9de99105531dd52426a68a.png)
+[Contexto 7](../../assets/originals/333d4d1f38fefe3916c9dc60326edf4fa0f30078417b52d9faf274934e1cd643.png)
+[Contexto 8](../../assets/originals/548fcdee55ecf94b536d92f1360ce552a60b2cb91c56a30444f9ac31ab79f1c8.png)
+
+## Bloco 336
+
+[Imagem de contexto](../../assets/originals/7a5661438a9320213af3d91d873564dcb11911bf46933630bcdc05a585e2ad83.png)
+
+```text
+TIMI, [2026.12.21 23:17]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:17]
+👏👏👏A agente Claudilene, da equipa do gestor Theodore, concluiu o plano de desafio e recebeu do Theodore a recompensa de um iPhone 18 Pro Max.
+
+TIMI, [2026.12.21 23:18]
+[ Vídeo ]
+
+TIMI, [2026.12.21 23:18]
+🎉🎉🎉Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+TIMI, [2026.12.21 23:18]
+[ Foto ]
+
+TIMI, [2026.12.21 23:19]
+🚀Boas notícias! 🚀Boas notícias! 🚀Boas notícias!
+
+Para celebrar a chegada do Natal, a campanha de benefícios de fim de ano da TIMI foi prolongada por 3 dias!!
+
+Até às 23h59 do dia 23 de dezembro!
+
+🎁 A recompensa de recomendação continua com um aumento extra de 50%!
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+Segundo, os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Comprar o dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Comprar o dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Comprar o dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos que partilhem atempadamente as informações da campanha, para se ajudarem a si próprios e também ajudarem os amigos a ganhar recompensas.
+
+Gênero da Cruz, [2026.12.22 10:10]
+Olá bom dia a todos
+
+Rômulo, [2026.12.22 10:11]
+bom dia
+
+Ribeiro, [2026.12.22 10:11]
+Bom dia
+
+Adilecio Pereira, [2026.12.22 10:12]
+Bom dia
+
+Damasceno, [2026.12.22 10:12]
+bom dia
+
+Marie, [2026.12.22 10:12]
+Bom dia a todos ☀️
+
+marcinho, [2026.12.22 10:13]
+bom dia
+
+Fabi, [2026.12.22 10:14]
+bom dia
+
+mariocosta, [2026.12.22 10:14]
+Bom dia a todos
+
+Licínio Carvalho, [2026.12.22 10:14]
+bom dia a todos
+
+Jesuine, [2026.12.22 10:14]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/548fcdee55ecf94b536d92f1360ce552a60b2cb91c56a30444f9ac31ab79f1c8.png)
+[Contexto 2](../../assets/originals/d6d9ca866a963ee9d498fdb02d5f9e7339a47063e58f55460259d4d3de051b2b.png)
+[Contexto 3](../../assets/originals/4ec3172e5c20003baa4cdf4ee7b859f14933ec99060dd26b18dd0d466f2ed325.png)
+[Contexto 4](../../assets/originals/b75d220a0b60da4af59a03a2215122db9479b1879caf565192b59a6f4e3a864c.png)
+[Contexto 5](../../assets/originals/7d4c73b672609f11ba818c2a53a9253429749a45ae3d1b88ffaf748dc0e195f1.png)
+[Contexto 6](../../assets/originals/ae9e9e5470014717321508ea8430b6a444e40a2a50ca09a838494b0681858c84.png)
+[Contexto 7](../../assets/originals/6e1b08f8287145732ee045a0196d8aaa91fa0992ee6e35b713eccd1b8505143a.png)
+[Contexto 8](../../assets/originals/7a5661438a9320213af3d91d873564dcb11911bf46933630bcdc05a585e2ad83.png)
+
