@@ -136,3 +136,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/57c54091e02109269c6305a2a83cf66bb0328f5f3dbd07f4f14439eca9cb801c.png)
 [Contexto 8](../../assets/originals/82d2c895ba52250fc0a3caef4c0aabd8fd7c0982ca29927368e659c1ac7b2377.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/e647fa0ebd72bec2fc57deb9fb57578ed520a280884ab352edb0ed242aedd20a.png)
+
+```text
+Cardoso, [2026.12.22 21:33]
+[ Foto ]
+
+Aguilar, [2026.12.22 21:36]
+[ Foto ]
+
+Cardoso, [2026.12.22 21:36]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Eunice, [2026.12.22 21:40]
+👏👏
+
+frances, [2026.12.22 21:41]
+[ Foto ]
+
+Andrea Bispo, [2026.12.22 21:42]
+[ Foto ]
+
+Conceição, [2026.12.22 21:44]
+[ Foto ]
+
+Eliana, [2026.12.22 21:50]
+[ Foto ]
+
+Carvalho, [2026.12.22 21:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/82d2c895ba52250fc0a3caef4c0aabd8fd7c0982ca29927368e659c1ac7b2377.png)
+[Contexto 2](../../assets/originals/97ea911a64219988975c848b43715f6c5a006386543f687afdac9cd247870a5f.png)
+[Contexto 3](../../assets/originals/c0391a87aba1abca3560024247299ecf6c18016a055c2714405b6bcdce003247.png)
+[Contexto 4](../../assets/originals/59c667e5025095d04cb2586cc89e963ea690bc128e62e8d1e578809a2a9cb9bc.png)
+[Contexto 5](../../assets/originals/79d2b6c84a3d7bc19e524ae38f821908aa1d9ab9720f89e73bce789e7b33d895.png)
+[Contexto 6](../../assets/originals/6de6b3a0f3d7daa13ef71811214c9e0f2f8296d675c7740f1bb39d622052272f.png)
+[Contexto 7](../../assets/originals/85596af4bef13423b0dd677ae6eb379cb4d58b8072c0a7a5d815ae1065e17017.png)
+[Contexto 8](../../assets/originals/e647fa0ebd72bec2fc57deb9fb57578ed520a280884ab352edb0ed242aedd20a.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/ba13c80b10211efe04925f4744719c850f14c5fdf7026cac201efaa8b5984010.png)
+
+```text
+Natasha, [2026.12.22 20:49]
+Tenho sempre dito aos membros da minha equipa que devem preparar antecipadamente fundos suficientes, para que ninguém perca o horário de compra.
+
+Monteiro, [2026.12.22 20:53]
+Olá a todos! Sou a Vera.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+TIMI Mall — Administrador, [2026.12.22 21:04]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.22 21:04]
+👏Cada viagem merece cuidado.
+
+🛡A segurança começa antes da partida.
+
+🛡Protege-te e usa sempre o capacete.
+
+🌟Um pequeno gesto também pode fazer uma grande diferença.
+
+Victor De Avila, [2026.12.22 21:08]
+[ Foto ]
+
+Semedo, [2026.12.22 21:11]
+Olá a todos! Sou a João.
+
+Hoje, consegui ajudar o meu colega de equipa Vera a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Roberto, [2026.12.22 21:15]
+amanhã vai dar para investir na mall?
+
+Roberto, [2026.12.22 21:16]
+pois a carteira polygon está suspensa para carregamento
+
+Victor De Avila, [2026.12.22 21:16]
+A promoção do colete acabou hoje, mas vão ter outros produtos pra você investir
+
+TIMI Mall — Administrador, [2026.12.22 21:20]
+Atenção, parceiros: a compra do pacote de boas-vindas para novos membros desta edição já terminou, o que significa que esta atividade chegou ao fim. Os parceiros que não conseguiram comprar devem aguardar o próximo produto com benefícios ou consultar outros produtos da loja TIMI.
+
+Podem também conhecer em detalhe as vantagens da loja TIMI.
+
+Cardoso, [2026.12.22 21:33]
+[ Foto ]
+
+Aguilar, [2026.12.22 21:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e647fa0ebd72bec2fc57deb9fb57578ed520a280884ab352edb0ed242aedd20a.png)
+[Contexto 2](../../assets/originals/5d695c1deeff08304dd5ed4afc65b7041dc2cf5eb0c8345cb5f403e7804e3f88.png)
+[Contexto 3](../../assets/originals/509a494c87cb239267211e0c618b3449b30bff9e4688397e6266e42704b55813.png)
+[Contexto 4](../../assets/originals/33e10592081610265f8dec48cf6cb16008fd43817ea1fec3ce879700214468d9.png)
+[Contexto 5](../../assets/originals/629a3c8b0e9b74d6e8ea1a61bc50174546fa08864fd0f2718c2200493f4c956b.png)
+[Contexto 6](../../assets/originals/1f43ac46546cf050a4025c27c85c55683641ba3efd29fee180b6deb17137cefe.png)
+[Contexto 7](../../assets/originals/b7fd936223917410116f5ad5863f15d8ee0fb8b95685d27cd5012672390e951f.png)
+[Contexto 8](../../assets/originals/ba13c80b10211efe04925f4744719c850f14c5fdf7026cac201efaa8b5984010.png)
+
