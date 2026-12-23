@@ -1715,3 +1715,56 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d55061737b22c5771bf972658510c17c287ebdfe6fa87e1dac8ab8ff55bd693d.png)
 [Contexto 8](../../assets/originals/546ebb89e31b4296630e1ec31c47496111b0b6e48d63d6b8a0ed9181583ab364.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/cb625693ad42240bb05e0d07becb2d2c047bd7139eea46047b67f81363521eee.png)
+
+```text
+Jessé, [2026.12.21 22:59]
+[ Foto ]
+
+Jessé, [2026.12.21 22:59]
+[ Foto ]
+
+Fernando B, [2026.12.21 23:01]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.21 23:24]
+Olá a todos! Sou a Raquel.
+
+Hoje, consegui ajudar o meu colega de equipa Rose a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Pedro Tiago, [2026.12.22 00:12]
+[ Foto ]
+
+Rhayssa, [2026.12.22 00:13]
+Parabéns Liliana! 🥳🥳🥳
+
+Duarte, [2026.12.22 00:51]
+👍🏻 obrigada ☺️
+
+fabiane, [2026.12.22 00:54]
+Olá a todos! Sou a Gilliard.
+
+Hoje, consegu
+
+ajudei o minha colega de equipa Fabiane a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+fabiane, [2026.12.22 00:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/546ebb89e31b4296630e1ec31c47496111b0b6e48d63d6b8a0ed9181583ab364.png)
+[Contexto 2](../../assets/originals/d1752978bd8201de6c0719e16df176cbe5dc46cb200b6746ae3f97cb0b9edbf6.png)
+[Contexto 3](../../assets/originals/be06808dbe3b77a26dc6cdc39d794651e40e6af0fbbcde3ed939bc956926b15c.png)
+[Contexto 4](../../assets/originals/6a04617768ffe88d35181a96171b43cd73c04a5305a3df1d5f63543b5031b7c6.png)
+[Contexto 5](../../assets/originals/f0c034be160d4ffde3faed92d76f64d9c50d841924d81d7b68812a61b9564381.png)
+[Contexto 6](../../assets/originals/35f37d3e7ab7436d8b28d6b0d21b84413560d453fcfd583af0cd97c743479d50.png)
+[Contexto 7](../../assets/originals/c98ade5945d147ff55ea55205e42914451003567bfee77703e4c960fedf8d6e4.png)
+[Contexto 8](../../assets/originals/cb625693ad42240bb05e0d07becb2d2c047bd7139eea46047b67f81363521eee.png)
+
