@@ -2466,3 +2466,68 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/59c20ef5a8a2c9c5087dd7e4b4e648e9230c6d53b718e77af88bbad6b124c7ce.png)
 [Contexto 8](../../assets/originals/8eaeb64b10c036ec54ec10888f2feab0676a045bcedc242ddc5412684de7e684.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/4a89d4c69777f8223dab473174b3b4c3cad2f5d79c6f73944278eafe050baf8e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.21 23:06]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.21 23:40]
+🎉 Boas notícias! 🎉 Boas notícias!
+
+A TIMI MALL voltou a abrir o pacote de boas-vindas para novos membros. Os parceiros que ainda não receberam o pacote de boas-vindas nem participaram em atividades de benefícios da MALL não devem perder esta oportunidade!
+
+Conteúdo desta atividade do pacote de boas-vindas para novos membros:
+
+Parceiros comuns: investir 100 dólares durante 3 dias e ganhar 125,55 dólares.
+
+Exclusivo para agentes: investir 100 dólares durante 3 dias e ganhar 145,55 dólares.
+
+Os parceiros que ainda não participaram na compra dos benefícios da MALL já podem comprar.
+
+Pedimos também a todos que tenham em atenção que amanhã é o último dia: restam apenas 2 períodos de compra antes de terminar. Esperamos que todos aproveitem a oportunidade para usufruir dos benefícios.
+
+TIMI Mall — Administrador, [2026.12.22 10:05]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 10:08]
+📌📌📌Atenção, parceiros:📌📌📌
+
+🔔Hoje é o último dia do pacote de boas-vindas da loja TIMI. Ao meio-dia, às 12h00, abre o período de compra durante 1 hora, com 200 vagas. À noite, às 20h00, abre o período de compra durante 1 hora, com 200 vagas. Quando as vagas forem preenchidas, a atividade termina.
+
+💰Esperamos que todos se lembrem uns aos outros. Os líderes de equipa que já concluíram a compra devem ajudar ativamente os membros da equipa, para que todos usufruam juntos dos benefícios.
+
+lelê, [2026.12.22 10:09]
+bom dia qual código
+
+Rômulo, [2026.12.22 10:10]
+bom dia
+
+Lopez, [2026.12.22 10:11]
+O da bicicleta só por volta das 11:10
+
+vera montes, [2026.12.22 10:14]
+Bom dia estão conseguindo entrar na aplicação ?
+
+Matilde, [2026.12.22 10:18]
+[ Foto ]
+
+Moon Anika, [2026.12.22 10:21]
+[ Foto ]
+
+mariocosta, [2026.12.22 10:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8eaeb64b10c036ec54ec10888f2feab0676a045bcedc242ddc5412684de7e684.png)
+[Contexto 2](../../assets/originals/7b47496914af7d67a72d79599cb797d63535e7100abd5a4bc485c7f4f0c235e5.png)
+[Contexto 3](../../assets/originals/c56ed20f3bca7462dccdde34da74cdbe9fd710fc5c63e76713e3758dae2acf22.png)
+[Contexto 4](../../assets/originals/16c3542029041f25e3274c3b733ff2c957a3943004f7d8fe0d13d70af55deeae.png)
+[Contexto 5](../../assets/originals/6ad215fc837e05c71d7a890fa53738520226274725a59bcb2dade9956a1bb191.png)
+[Contexto 6](../../assets/originals/0c4af3d2fa7812a9f0478a9e7aac12bf7b679453692cc91681748f523d165f76.png)
+[Contexto 7](../../assets/originals/7734d7e37cf68210a0205d780302cf775bcfdd8f1bcef6a894c7de3ef988b985.png)
+[Contexto 8](../../assets/originals/4a89d4c69777f8223dab473174b3b4c3cad2f5d79c6f73944278eafe050baf8e.png)
+
