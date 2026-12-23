@@ -13653,3 +13653,411 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/54c49716e4bbddd9ba823c710f948b767b3e2c848e046a979cd83cc1d414a4de.png)
 [Contexto 8](../../assets/originals/f0f8cb65ecc2cd4af5fdc357ec2e3e5cfbd35e483924026617b78eb59e24f925.png)
 
+## Bloco 232
+
+[Imagem de contexto](../../assets/originals/e0150a2a42f04f076bbe0d3b8b04d347c0e87d2836459518226fbb18910e6964.png)
+
+```text
+figueira, [2026.12.22 13:13]
+nao faltarei
+
+Alessandra, [2026.12.22 13:13]
+ok
+
+Rogerio, [2026.12.22 13:13]
+estaremos lá
+
+Pereira, [2026.12.22 13:13]
+ok
+
+Silvia, [2026.12.22 13:13]
+obrigada
+
+ira, [2026.12.22 13:13]
+ok
+
+Juvenil, [2026.12.22 13:13]
+ok
+
+jhenifer, [2026.12.22 13:13]
+Ok
+
+M.João, [2026.12.22 13:13]
+ok
+
+iza emidio, [2026.12.22 13:13]
+ok
+
+Flávio Oliveira, [2026.12.22 13:13]
+👍
+
+marylene, [2026.12.22 13:13]
+ok
+
+Fabiano, [2026.12.22 13:13]
+certo
+
+Wellington, [2026.12.22 13:13]
+ok
+
+Zezinho, [2026.12.22 13:13]
+ok
+
+Marcelino, [2026.12.22 13:13]
+certo
+
+Célia, [2026.12.22 13:13]
+ok
+
+Ediney007, [2026.12.22 13:13]
+ok
+
+Natalia, [2026.12.22 13:13]
+ок
+
+Nicoly Breve, [2026.12.22 13:13]
+Ok
+
+Niine, [2026.12.22 13:13]
+ok
+
+Anna, [2026.12.22 13:13]
+оk
+
+Mily, [2026.12.22 13:13]
+Está bem
+
+Rita, [2026.12.22 13:13]
+ok
+
+odete fugareu, [2026.12.22 13:13]
+👍
+
+João Pereira, [2026.12.22 13:13]
+ok
+
+costa, [2026.12.22 13:13]
+boa tarde
+
+Carlos, [2026.12.22 13:13]
+ok
+
+João Morrão, [2026.12.22 13:13]
+BOM dia caríssimo James
+
+Gilberto, [2026.12.22 13:13]
+Ok
+
+silva, [2026.12.22 13:13]
+certo
+
+brunonettoo, [2026.12.22 13:13]
+Ok
+
+godoi, [2026.12.22 13:13]
+Ok
+
+Dani, [2026.12.22 13:13]
+ok
+
+Fati, [2026.12.22 13:13]
+Ok
+
+Lazara Duarte, [2026.12.22 13:13]
+perfeito
+
+Genuino, [2026.12.22 13:13]
+Ok
+
+Maria Esteves, [2026.12.22 13:13]
+obrigado pela informação
+
+MJ Pires, [2026.12.22 13:13]
+certo
+
+Santiago, [2026.12.22 13:13]
+ok
+
+lauri, [2026.12.22 13:13]
+ok
+
+joão miguel, [2026.12.22 13:13]
+correcto
+
+luana, [2026.12.22 13:13]
+Ok
+
+Agnalda, [2026.12.22 13:13]
+👍🏾
+
+ARL &ALA&JP, [2026.12.22 13:13]
+ok
+
+Claret, [2026.12.22 13:13]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6483761f590827e75e04dcec901201c15fc2ff447d1a723454fd50aa3ca8c09b.png)
+[Contexto 2](../../assets/originals/e1911689d34118a36152c8ff342173e3f2d104b7ec37540d6f5ec877baec27da.png)
+[Contexto 3](../../assets/originals/796d809512d019daff9494bae6705c6b7d9fd82ec2aa3504767844e8fcb0f7c7.png)
+[Contexto 4](../../assets/originals/d52297b788f740179f609ce0b73d7f49e7348cd24dcf7b0aa81f0e7b9ae463b0.png)
+[Contexto 5](../../assets/originals/099b78601ba0804cb9a01e63c1e8894657c488e4296a0ab3d2faf96a2fcefc03.png)
+[Contexto 6](../../assets/originals/e4cf301f5f6e4b7e40f68feebfb3bd709f8c8914c7858551abe4648f8c9f8ec8.png)
+[Contexto 7](../../assets/originals/bcde7a0ff19afbe50d5589ab47f4478ddf647e6ff965d3d302df3ee17f1690cd.png)
+[Contexto 8](../../assets/originals/e0150a2a42f04f076bbe0d3b8b04d347c0e87d2836459518226fbb18910e6964.png)
+
+## Bloco 233
+
+[Imagem de contexto](../../assets/originals/621aab1e9b7bcdb06ec55dcccdb94baec1b1bb44e5927d3ec8879ea6926e3118.png)
+
+```text
+Dayanne H Silva, [2026.12.22 13:13]
+Ok
+
+Jacyra Sebastião, [2026.12.22 13:13]
+Sempre as ordem
+
+Bernardo, [2026.12.22 13:13]
+ok
+
+Jadhy, [2026.12.22 13:13]
+ok
+
+Jesus, [2026.12.22 13:13]
+ok
+
+Santos, [2026.12.22 13:13]
+certo
+
+Eduardo, [2026.12.22 13:13]
+ok
+
+Francisco, [2026.12.22 13:13]
+ok
+
+Iolanda Gomes, [2026.12.22 13:13]
+ok
+
+nuñez, [2026.12.22 13:13]
+ok
+
+marinho, [2026.12.22 13:13]
+ok
+
+Edgar, [2026.12.22 13:13]
+ok
+
+Tortosa, [2026.12.22 13:13]
+ok
+
+Andrea, [2026.12.22 13:13]
+Ok
+
+Sousa, [2026.12.22 13:13]
+ok
+
+Lavres, [2026.12.22 13:13]
+ok
+
+Maria, [2026.12.22 13:13]
+ok
+
+Xiomara, [2026.12.22 13:13]
+ok
+
+Guilherme, [2026.12.22 13:13]
+ok
+
+barata, [2026.12.22 13:13]
+Ok
+
+Simoes1974, [2026.12.22 13:13]
+Obrigado
+
+djalo1, [2026.12.22 13:13]
+ok
+
+buba, [2026.12.22 13:13]
+ok
+
+Marquinhos95, [2026.12.22 13:13]
+Ok
+
+macedo, [2026.12.22 13:13]
+ok
+
+keliane, [2026.12.22 13:13]
+Ok
+
+João silva, [2026.12.22 13:13]
+OK
+
+Paula Ferreira, [2026.12.22 13:13]
+[ Foto ]
+
+Sergio Santos, [2026.12.22 13:13]
+ok
+
+figueira, [2026.12.22 13:13]
+nao faltarei
+
+Alessandra, [2026.12.22 13:13]
+ok
+
+Rogerio, [2026.12.22 13:13]
+estaremos lá
+
+Pereira, [2026.12.22 13:13]
+ok
+
+Silvia, [2026.12.22 13:13]
+obrigada
+
+ira, [2026.12.22 13:13]
+ok
+
+Juvenil, [2026.12.22 13:13]
+ok
+
+jhenifer, [2026.12.22 13:13]
+Ok
+
+M.João, [2026.12.22 13:13]
+ok
+
+iza emidio, [2026.12.22 13:13]
+ok
+
+Flávio Oliveira, [2026.12.22 13:13]
+👍
+
+marylene, [2026.12.22 13:13]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e0150a2a42f04f076bbe0d3b8b04d347c0e87d2836459518226fbb18910e6964.png)
+[Contexto 2](../../assets/originals/5f076d35d621b6b68696d35832a19608dbb13f4a29ff6c23b146ab6dfefd6bbc.png)
+[Contexto 3](../../assets/originals/715fbe971aa3aa8cec516aa4bb6ff57c2f8e06f14ccb25f8477f0cd2d978372d.png)
+[Contexto 4](../../assets/originals/2e3a9e1bb29f305c315652b941b54ce563dcaf5740d501fdad96e29b8ce89664.png)
+[Contexto 5](../../assets/originals/515ae1513af4d2a629a0c192c6ba69876cd7e1ab7cdef4c2d4774639701adb39.png)
+[Contexto 6](../../assets/originals/47a79da732dd2be8b99878a81811dbcf1ba63c8c5b477672e8c273e95996faf3.png)
+[Contexto 7](../../assets/originals/864ba880a0239a6b884e4f70db3048c0b712b835892d3c4651381e2cc4ca2e60.png)
+[Contexto 8](../../assets/originals/621aab1e9b7bcdb06ec55dcccdb94baec1b1bb44e5927d3ec8879ea6926e3118.png)
+
+## Bloco 234
+
+[Imagem de contexto](../../assets/originals/aebd2d84d5e18bce42de12f1d1cbf8c8651f52353fad480077d380de5dd9d633.png)
+
+```text
+TIMI, [2026.12.22 13:09]
+[ Foto ]
+
+TIMI, [2026.12.22 13:10]
+Se A ajudar K a convidar um membro com dispositivo T3 ou superior, K pode ser promovido a S Elite; assim, A pode receber 200 USDT de recompensa de apoio por formação de equipa Elite, e K pode receber 300 USDT de recompensa S Elite por formação de equipa.
+
+TIMI, [2026.12.22 13:10]
+Por isso, hoje quero dizer a todos: cada pessoa que se junta à TIMI quer ganhar dinheiro para melhorar a sua vida. Se não tiveres tempo para ajudar os membros da tua equipa, não esperes que sejam outros a ajudá-los — afinal, a recompensa de apoio é de 200 USDT ou 500 USDT.
+
+TIMI, [2026.12.22 13:11]
+As informações da interação de hoje são sobre as recompensas de promoção Elite e as recompensas de apoio à equipa.
+
+TIMI, [2026.12.22 13:11]
+Após o fim da interação, podem verificar quantas pessoas faltam aos membros da vossa equipa para serem promovidos a agentes. Se os ajudarem, também podem receber recompensas — ajudando-se a vocês próprios e aos amigos a ganhar recompensas em conjunto.
+
+TIMI, [2026.12.22 13:12]
+[ Foto ]
+
+TIMI, [2026.12.22 13:12]
+Lembramos especialmente a todos os parceiros que amanhã à noite, às 20h00, o diretor-geral Jonathan realizará uma reunião importante no grupo TIMI08. Esperamos que todos possam participar ativamente.
+
+Olga, [2026.12.22 13:13]
+ok
+
+Pedro Tomas, [2026.12.22 13:13]
+obrigado
+
+Rosi Soares, [2026.12.22 13:13]
+ok
+
+sofia, [2026.12.22 13:13]
+ok
+
+Dias, [2026.12.22 13:13]
+na agenda
+
+António Gomes, [2026.12.22 13:13]
+🚀🚀🚀🚀🚀🚀
+
+Tiago, [2026.12.22 13:13]
+tá bem
+
+Vânia, [2026.12.22 13:13]
+okkk
+
+Julio, [2026.12.22 13:13]
+ok
+
+Lucas, [2026.12.22 13:13]
+ok
+
+Lukas, [2026.12.22 13:13]
+Combinado
+
+Luciane, [2026.12.22 13:13]
+Ok
+
+Lilian, [2026.12.22 13:13]
+Ok
+
+Jessica, [2026.12.22 13:13]
+Ok
+
+Nuno Ferreira TIMI, [2026.12.22 13:13]
+Muito obrigado
+
+Dayanne H Silva, [2026.12.22 13:13]
+Ok
+
+Jacyra Sebastião, [2026.12.22 13:13]
+Sempre as ordem
+
+Bernardo, [2026.12.22 13:13]
+ok
+
+Jadhy, [2026.12.22 13:13]
+ok
+
+Jesus, [2026.12.22 13:13]
+ok
+
+Santos, [2026.12.22 13:13]
+certo
+
+Eduardo, [2026.12.22 13:13]
+ok
+
+Francisco, [2026.12.22 13:13]
+ok
+
+Iolanda Gomes, [2026.12.22 13:13]
+ok
+
+nuñez, [2026.12.22 13:13]
+ok
+
+marinho, [2026.12.22 13:13]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/621aab1e9b7bcdb06ec55dcccdb94baec1b1bb44e5927d3ec8879ea6926e3118.png)
+[Contexto 2](../../assets/originals/a7931493c7d99a1aeadaafb30e145ac6f3d1d21de323dd009c4566fbcecf0b29.png)
+[Contexto 3](../../assets/originals/fd8f2b38f8cf2a0049b54d748b7bc2faa32492b94c017c9a4025864f3f1ba21d.png)
+[Contexto 4](../../assets/originals/734230d9dbad8f19b573500cce779d5a176338f65da16fee750b60a33bf4b2fa.png)
+[Contexto 5](../../assets/originals/03c094a6a2db2bf00e165a972a0ee2f5dbc4c13946c38fe6064dfb3887d3ef28.png)
+[Contexto 6](../../assets/originals/82cc928481d79045824cc6d3c5d6da6300f2c04b1199f07dcb66d511e6c8a23e.png)
+[Contexto 7](../../assets/originals/8658376578327393472362168ea721cc7feb283353a2bdd501cd90dbe4bd37db.png)
+[Contexto 8](../../assets/originals/aebd2d84d5e18bce42de12f1d1cbf8c8651f52353fad480077d380de5dd9d633.png)
+
