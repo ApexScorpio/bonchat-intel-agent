@@ -13259,3 +13259,397 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dd88f4983efd84c465248d73d32f20cf2f8067761d0505f29870e60aa156121b.png)
 [Contexto 8](../../assets/originals/c48ea53fa0dcd0662c1d19b05e73df7238d4dcc767b072af6688a311812b5c6f.png)
 
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/0360df059e86f831c3c18789dc1e889890d60ff8c4c5a5ac884bbd3759520b2a.png)
+
+```text
+Salvador Costa, [2026.12.22 13:15]
+Ok
+
+Julio, [2026.12.22 13:15]
+certo
+
+Oliveira, [2026.12.22 13:15]
+👌
+
+Cla, [2026.12.22 13:15]
+Entendi
+
+João silva, [2026.12.22 13:15]
+OK obrigado 👍
+
+Leandro, [2026.12.22 13:15]
+Claro que sim
+
+Tortosa, [2026.12.22 13:15]
+ok
+
+Bernardo, [2026.12.22 13:15]
+eu entrei bem
+
+Marcia, [2026.12.22 13:15]
+ok
+
+Nuno Ferreira TIMI, [2026.12.22 13:15]
+Top
+
+carlos, [2026.12.22 13:15]
+obrigado
+
+val, [2026.12.22 13:15]
+Hoje a aplicação TIMI foi atualizada com elementos de Natal, por isso muitos parceiros podem sentir lentidão ao iniciar sessão na página das bicicletas. Não se preocupem: saiam da aplicação e atualizem a rede várias vezes, ou tentem encontrar um local com melhor rede para abrir a aplicação e deixar que atualize o conteúdo. Como a aplicação TIMI tem muitos vídeos, esperamos que todos possam compreender.
+
+Micaela Meireles, [2026.12.22 13:15]
+sim compreendo
+
+Carlos, [2026.12.22 13:15]
+ok
+
+figueira, [2026.12.22 13:15]
+aconteceu comigo
+
+Alessandra, [2026.12.22 13:15]
+sim
+
+Snejana, [2026.12.22 13:15]
+Lindo
+
+Nàdiia Pinto 🦋, [2026.12.22 13:15]
+Claro e está muito bonito 😻
+
+Niine, [2026.12.22 13:15]
+blz, a plataforma está linda.
+
+Rosi Soares, [2026.12.22 13:15]
+certo
+
+cardoso, [2026.12.22 13:15]
+Consegui iniciar sessão mas não por a rodar
+
+Edu, [2026.12.22 13:15]
+certo
+
+Gabriele, [2026.12.22 13:15]
+sim, compreendo
+
+Edgar, [2026.12.22 13:15]
+a minha está dar desde que enviaram o codigo
+
+Paulinha, [2026.12.22 13:15]
+ok
+
+Manzoni, [2026.12.22 13:15]
+Ok
+
+Marthania, [2026.12.22 13:15]
+ok,tudo certo
+
+ira, [2026.12.22 13:15]
+ok
+
+Azorianguy, [2026.12.22 13:15]
+ok
+
+Mungongo, [2026.12.22 13:15]
+Dei conta
+
+Lorenzo, [2026.12.22 13:15]
+ok
+
+Ruben Silva, [2026.12.22 13:15]
+Para o pessoal que não consegue meter a roda normalmente não tentem dar refresh na página mas sim arraste só a parte parte branca que parecem tipo umas montanhas ( que no caso é a neve da imagem) e já vão conseguir meter o GO
+
+Joelma, [2026.12.22 13:15]
+ok
+
+brunonettoo, [2026.12.22 13:15]
+Ok
+
+Célia, [2026.12.22 13:15]
+ok
+
+Lavres, [2026.12.22 13:15]
+ok
+
+Tiago Vila Nova, [2026.12.22 13:15]
+certo
+
+Joana Figueira, [2026.12.22 13:15]
+está muito linda!!
+
+Eduardo, [2026.12.22 13:15]
+ok
+
+nunes, [2026.12.22 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c48ea53fa0dcd0662c1d19b05e73df7238d4dcc767b072af6688a311812b5c6f.png)
+[Contexto 2](../../assets/originals/bc57436aa12ff85cdeecf3cd1698118e98ca86df010f28f3d14df0c909fc904b.png)
+[Contexto 3](../../assets/originals/d810328c6ec764edda95d0b3a86b5a7ce3b80a10f8a1410390057a99f108638e.png)
+[Contexto 4](../../assets/originals/a337ace83ab1592a1ba990cff97a74ffbe74fcc8a24a1f2b87cf6b4192b3bd77.png)
+[Contexto 5](../../assets/originals/1f9a621f6acbd0518aa1c8d4923ba5dfa44f6369616e6c651d3782b7daef0973.png)
+[Contexto 6](../../assets/originals/75599af9e5e1085760dad374a664f6ceefe676f8d2d708623ba68e796ac97a57.png)
+[Contexto 7](../../assets/originals/a86796522afe09d6446bdd599078360834e18374b2fb0e03154b625d5cd542f8.png)
+[Contexto 8](../../assets/originals/0360df059e86f831c3c18789dc1e889890d60ff8c4c5a5ac884bbd3759520b2a.png)
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/55c08d8b42fdd0aba0de9c6f1c63c9b9308c2415e932ae433340e27ea3b0c330.png)
+
+```text
+Hernâni, [2026.12.22 13:13]
+[ Foto ]
+
+Moraes, [2026.12.22 13:13]
+Certo
+
+Dayellen, [2026.12.22 13:13]
+Ok
+
+Mary B., [2026.12.22 13:13]
+ok
+
+oliveira, [2026.12.22 13:13]
+Ok
+
+Lana, [2026.12.22 13:13]
+ок
+
+Andreia Baron, [2026.12.22 13:13]
+Ok
+
+Manuel 👑, [2026.12.22 13:13]
+ok
+
+Diane, [2026.12.22 13:13]
+Ok
+
+Cla, [2026.12.22 13:13]
+tudo bem
+
+Junior, [2026.12.22 13:13]
+sim
+
+conceição Portugal, [2026.12.22 13:13]
+combinado
+
+TIMI, [2026.12.22 13:13]
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+TIMI, [2026.12.22 13:14]
+Hoje a aplicação TIMI foi atualizada com elementos de Natal, por isso muitos parceiros podem sentir lentidão ao iniciar sessão na página das bicicletas. Não se preocupem: saiam da aplicação e atualizem a rede várias vezes, ou tentem encontrar um local com melhor rede para abrir a aplicação e deixar que atualize o conteúdo. Como a aplicação TIMI tem muitos vídeos, esperamos que todos possam compreender.
+
+ekira, [2026.12.22 13:15]
+Ok
+
+Marquinhos95, [2026.12.22 13:15]
+Ok
+
+Flávio Oliveira, [2026.12.22 13:15]
+ok
+
+António Gomes, [2026.12.22 13:15]
+❤️
+
+Tiago, [2026.12.22 13:15]
+tá bem
+
+Mel07, [2026.12.22 13:15]
+ok
+
+Dias, [2026.12.22 13:15]
+feito
+
+jhenifer, [2026.12.22 13:15]
+Sim
+
+Salvador Costa, [2026.12.22 13:15]
+Ok
+
+Julio, [2026.12.22 13:15]
+certo
+
+Oliveira, [2026.12.22 13:15]
+👌
+
+Cla, [2026.12.22 13:15]
+Entendi
+
+João silva, [2026.12.22 13:15]
+OK obrigado 👍
+
+Leandro, [2026.12.22 13:15]
+Claro que sim
+
+Tortosa, [2026.12.22 13:15]
+ok
+
+Bernardo, [2026.12.22 13:15]
+eu entrei bem
+
+Marcia, [2026.12.22 13:15]
+ok
+
+Nuno Ferreira TIMI, [2026.12.22 13:15]
+Top
+
+carlos, [2026.12.22 13:15]
+obrigado
+
+val, [2026.12.22 13:15]
+Hoje a aplicação TIMI foi atualizada com elementos de Natal, por isso muitos parceiros podem sentir lentidão ao iniciar sessão na página das bicicletas. Não se preocupem: saiam da aplicação e atualizem a rede várias vezes, ou tentem encontrar um local com melhor rede para abrir a aplicação e deixar que atualize o conteúdo. Como a aplicação TIMI tem muitos vídeos, esperamos que todos possam compreender.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0360df059e86f831c3c18789dc1e889890d60ff8c4c5a5ac884bbd3759520b2a.png)
+[Contexto 2](../../assets/originals/20235c6c4577307f6010a5aa8a9cd29d6166d0472d0a62a54225e695c2fe0e08.png)
+[Contexto 3](../../assets/originals/57badda2cedf0dbe5eccfb19b0f446085a72c891200dcdcb8d7af7952a0c107d.png)
+[Contexto 4](../../assets/originals/bdcf1fcf98eac7906ddb858a57e2b50e31a27388bb2f713c2ca50f7a5f1f2111.png)
+[Contexto 5](../../assets/originals/b1d28d0daadde40f9b52b6af9adec6b306cea14143b79e695b8814ce6033e9db.png)
+[Contexto 6](../../assets/originals/f6026f089f953498f433378c10aee22331c627779da0e0bdf5f4a2a2aa0eb475.png)
+[Contexto 7](../../assets/originals/3342d7ca98961171bd0194b120badea9ae846c743fecfd4e9f39a589eb51c45e.png)
+[Contexto 8](../../assets/originals/55c08d8b42fdd0aba0de9c6f1c63c9b9308c2415e932ae433340e27ea3b0c330.png)
+
+## Bloco 231
+
+[Imagem de contexto](../../assets/originals/f0f8cb65ecc2cd4af5fdc357ec2e3e5cfbd35e483924026617b78eb59e24f925.png)
+
+```text
+Genuino, [2026.12.22 13:13]
+Ok
+
+Maria Esteves, [2026.12.22 13:13]
+obrigado pela informação
+
+MJ Pires, [2026.12.22 13:13]
+certo
+
+Santiago, [2026.12.22 13:13]
+ok
+
+lauri, [2026.12.22 13:13]
+ok
+
+joão miguel, [2026.12.22 13:13]
+correcto
+
+luana, [2026.12.22 13:13]
+Ok
+
+Agnalda, [2026.12.22 13:13]
+👍🏾
+
+ARL &ALA&JP, [2026.12.22 13:13]
+ok
+
+Claret, [2026.12.22 13:13]
+ok
+
+Rose, [2026.12.22 13:13]
+Ok
+
+Ana Cunha, [2026.12.22 13:13]
+ok
+
+jose, [2026.12.22 13:13]
+simmmm
+
+Luziene Araújo, [2026.12.22 13:13]
+beleza
+
+rosi, [2026.12.22 13:13]
+no meu caso falta 1 pessoa para virar agente Junio
+
+Tortosa, [2026.12.22 13:13]
+obrigada
+
+MGouveia, [2026.12.22 13:13]
+Ok
+
+Sandra Rodrigues, [2026.12.22 13:13]
+Llol
+
+Fabíola Mourão, [2026.12.22 13:13]
+Ok
+
+Mungongo, [2026.12.22 13:13]
+Está bem
+
+Luiz Medeiros, [2026.12.22 13:13]
+👍
+
+adriana, [2026.12.22 13:13]
+ok
+
+Paquete, [2026.12.22 13:13]
+👍
+
+Heverton, [2026.12.22 13:13]
+ok
+
+Vaneide, [2026.12.22 13:13]
+ok
+
+Sandra Rodrigues, [2026.12.22 13:13]
+Ok
+
+Bertha Perez Machiz, [2026.12.22 13:13]
+ok
+
+Joelma, [2026.12.22 13:13]
+ok
+
+Sónia Leal assistente, [2026.12.22 13:13]
+Vou transmitir a minha equipa
+
+melo, [2026.12.22 13:13]
+Ok
+
+Dani, [2026.12.22 13:13]
+Obrigada
+
+Hernâni, [2026.12.22 13:13]
+[ Foto ]
+
+Moraes, [2026.12.22 13:13]
+Certo
+
+Dayellen, [2026.12.22 13:13]
+Ok
+
+Mary B., [2026.12.22 13:13]
+ok
+
+oliveira, [2026.12.22 13:13]
+Ok
+
+Lana, [2026.12.22 13:13]
+ок
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1562337ac722d6d8cc0f22d8f2a50eaee2e94ab2521dbf7bf1742ab755b4edd3.png)
+[Contexto 2](../../assets/originals/b0314230e443539e1ec805f746d3a925403861437db52fedae689d852546825f.png)
+[Contexto 3](../../assets/originals/19d262bfa8af501776af427f1c278f044bea7cd1e1325d90d5b4e8633bcedc1d.png)
+[Contexto 4](../../assets/originals/5307ccc8eb4a4d9678bf84ddc8fab223052a63933d26ba51f3b957dbfebad443.png)
+[Contexto 5](../../assets/originals/e4e8c7cba65ceaf7a9e10cb9c0309102765eb6fa2ae3669d67ede4e859afc58b.png)
+[Contexto 6](../../assets/originals/91fe1068bb948e3df6f86d153621637aec74caddccd9ab41a49419a3df16b7ad.png)
+[Contexto 7](../../assets/originals/54c49716e4bbddd9ba823c710f948b767b3e2c848e046a979cd83cc1d414a4de.png)
+[Contexto 8](../../assets/originals/f0f8cb65ecc2cd4af5fdc357ec2e3e5cfbd35e483924026617b78eb59e24f925.png)
+
