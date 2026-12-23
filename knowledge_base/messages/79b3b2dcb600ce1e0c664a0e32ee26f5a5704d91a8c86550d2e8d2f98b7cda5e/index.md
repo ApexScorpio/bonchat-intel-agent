@@ -1769,3 +1769,149 @@ Ferr.:, [2026.12.22 21:27]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/16a9044a2ba615130b3f9b8731e891b94c1f946e2c6e7e1d46ae7edf5ea05f18.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/e1b4834f28ef3efa7e1143dd63b67840c72350e14efe5b4ffbced3739e4e9410.png)
+
+```text
+Ferr.:, [2026.12.22 21:26]
+[ Foto ]
+
+Ferr.:, [2026.12.22 21:26]
+[ Foto ]
+
+Ferr.:, [2026.12.22 21:26]
+[ Foto ]
+
+Ferr.:, [2026.12.22 21:26]
+[ Foto ]
+
+seven, [2026.12.22 21:26]
+cabaz de chocolates vom broas e bolo rainha eu aceito
+
+luana, [2026.12.22 21:27]
+Agradecer a TIMI por este presente de Natal
+
+Ligia, [2026.12.22 21:27]
+Parabéns para todos aquele que já receberam os presentes
+
+Aliona, [2026.12.22 21:27]
+Eu fiz compras mais ainda não embrulhe nada
+
+Cristina, [2026.12.22 21:27]
+[ Foto ]
+
+Tiago, [2026.12.22 21:27]
+[ Foto ]
+
+Ferr.:, [2026.12.22 21:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/16a9044a2ba615130b3f9b8731e891b94c1f946e2c6e7e1d46ae7edf5ea05f18.png)
+[Contexto 2](../../assets/originals/3535afe709283278b6b2412a29de45144e5f0b016a3857d772a2458af52c77da.png)
+[Contexto 3](../../assets/originals/2a3cb4dcd857b09da88563cd13191c9dba612a6c3b602d67861caf97d36cfa4a.png)
+[Contexto 4](../../assets/originals/11507e51ede8ebfe1d3e7c8c227a31ba6a9a23f4efd250f4b5fe1fcd91af95a3.png)
+[Contexto 5](../../assets/originals/dafcf48355af401a22f7f1d890d91dfc83b9b2380c6ca450f992df156cd86c44.png)
+[Contexto 6](../../assets/originals/418070d59eaf25c9472fbeed477323401c4c8b863e65f45c8f1a06060fb87852.png)
+[Contexto 7](../../assets/originals/7f65af53bb8f81abe051af4cdf433f8dc2eee6e0935f3cbb812ea94b87364d98.png)
+[Contexto 8](../../assets/originals/06f7aa3d0aad6073e8e9cbee2101dddbcd477c6639f1ea3da8e2de0e0d77b0d5.png)
+[Contexto 9](../../assets/originals/33a279c1332b446e8d286b6b3076b97ea52f8ec9aa70c8c11cb636582fb3c581.png)
+[Contexto 10](../../assets/originals/e1b4834f28ef3efa7e1143dd63b67840c72350e14efe5b4ffbced3739e4e9410.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/5f287a0f3c669ca1876c4ef73b2d87a77d90a97a5bfb711e41ece8006d82aa76.png)
+
+```text
+Miguel, [2026.12.22 21:26]
+[ Foto ]
+
+Solange, [2026.12.22 21:26]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.22 21:26]
+na verdade recebi ganhei uma camisa linda da minha esposa
+
+Aline, [2026.12.22 21:26]
+Feliz por ler isto 🙏 de coração
+
+Samuel, [2026.12.22 21:26]
+[ Foto ]
+
+Aline, [2026.12.22 21:26]
+🙌🙌🙌🙌🙌🙌🥹🥹🥹🤗🤗🤗
+
+João Olívio, [2026.12.22 21:26]
+boa noite
+
+Schulthza Gomes, [2026.12.22 21:26]
+do ano passado, foi perfeito
+
+luana, [2026.12.22 21:26]
+[ Vídeo ]
+
+Tatiane, [2026.12.22 21:26]
+ainda não recebi, mas vai chegar
+
+Ferr.:, [2026.12.22 21:26]
+[ Foto ]
+
+Ferr.:, [2026.12.22 21:26]
+[ Foto ]
+
+Ferr.:, [2026.12.22 21:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a3a740d215eea0c6e040232c38f40b5c2e3e3c9c6b820eeec163c3a33dae92c.png)
+[Contexto 2](../../assets/originals/5b0b1103a1c4c404758750707159ccc81fc8bdc7aca6331293328556e46ed663.png)
+[Contexto 3](../../assets/originals/58b036544022d39704b1e62d7d4803efa4a7a93938bff507e25b940928e6bb57.png)
+[Contexto 4](../../assets/originals/ae9d20ff45f22945a0bbe8a3534f0c454af0277aacbe7730f77b4255feab4e03.png)
+[Contexto 5](../../assets/originals/28a86d6ce4a9453957a42d11af69caac22c5d687a8353777c17d5f76155fc467.png)
+[Contexto 6](../../assets/originals/3c8dce2b4964b2b9071ef0990636283bd28f0a69eb3a4468683ed7c25b396909.png)
+[Contexto 7](../../assets/originals/b5c64babe997e116b4454db84b69aa7e767d60ac9d5c0bd7173561fdfe5bd21d.png)
+[Contexto 8](../../assets/originals/5f287a0f3c669ca1876c4ef73b2d87a77d90a97a5bfb711e41ece8006d82aa76.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/21f71ad485508ff54f61e08f7af912cf6cfca3eb700bd35e3c81add71468ef41.png)
+
+```text
+Raquel, [2026.12.22 21:26]
+[ Foto ]
+
+Raquel, [2026.12.22 21:26]
+[ Foto ]
+
+Manuel Duarte, [2026.12.22 21:26]
+deve ser quentinha
+
+Brice Cunha, [2026.12.22 21:26]
+[ Foto ]
+
+Miguel, [2026.12.22 21:26]
+[ Foto ]
+
+Solange, [2026.12.22 21:26]
+[ Foto ]
+
+Marlon BRASIL, [2026.12.22 21:26]
+na verdade recebi ganhei uma camisa linda da minha esposa
+
+Aline, [2026.12.22 21:26]
+Feliz por ler isto 🙏 de coração
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5f287a0f3c669ca1876c4ef73b2d87a77d90a97a5bfb711e41ece8006d82aa76.png)
+[Contexto 2](../../assets/originals/b1977779b3c4c8b2641bb7e7d99438522cdf2efcb329ba07302b5abf7472a896.png)
+[Contexto 3](../../assets/originals/64d9551e4576bc5fb962bee69d7e3c5de2f0b9ed520c41ab0d72e80c8bbdda43.png)
+[Contexto 4](../../assets/originals/62ad11b621fa45518b0320401a187db0440f588fbc669a48feee58fe2ed04545.png)
+[Contexto 5](../../assets/originals/0cd63ea2ff386fae6dfc9fd586b7acaab776f00f9ab39791a11bab6fbb97b9f4.png)
+[Contexto 6](../../assets/originals/52b2e99966f62374059b632e527731c195137e88afec29b0f6008785145b9e8f.png)
+[Contexto 7](../../assets/originals/59546457776bd9a74d0b3daab44728b2a1a48b3fa78df269f9d0320d1b2720ac.png)
+[Contexto 8](../../assets/originals/21f71ad485508ff54f61e08f7af912cf6cfca3eb700bd35e3c81add71468ef41.png)
+
