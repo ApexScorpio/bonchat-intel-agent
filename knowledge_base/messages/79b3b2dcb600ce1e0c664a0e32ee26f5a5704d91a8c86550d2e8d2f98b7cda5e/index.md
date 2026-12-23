@@ -5075,3 +5075,236 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/09941eb14ab64a71887a15e14257f25bd2a67320f5b9ac9e6b21a013f755a155.png)
 [Contexto 8](../../assets/originals/bb59c30cc6431bb8182128719302fb030e2ea4bae198fb4f9d1137cd6cb992c8.png)
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/7c57ba3d11a5d9c05469035f8967e6cff7893512c02e7aae1b2f18fdf47d3088.png)
+
+```text
+Anabela Maria, [2026.12.22 20:58]
+Boa noite
+
+Eva Horta, [2026.12.22 20:59]
+boa noite
+
+Alexandra Salvador, [2026.12.22 20:59]
+👍
+
+Lopes, [2026.12.22 20:59]
+Boa noite
+
+Marlon BRASIL, [2026.12.22 20:59]
+Boa noite parceiros Timi
+
+Marlon BRASIL, [2026.12.22 20:59]
+presente para reunião
+
+Anabela Maria, [2026.12.22 20:59]
+Olá
+
+Sónia Santos, [2026.12.22 20:59]
+presente
+
+Suely Domingues, [2026.12.22 20:59]
+Boa noite Theodore e família Timi
+
+Maria Anjos, [2026.12.22 20:59]
+boa noite
+
+Olga, [2026.12.22 20:59]
+Boa noite a todos
+
+Patrício, [2026.12.22 20:59]
+Boa noite
+
+Brito, [2026.12.22 20:59]
+[ Foto ]
+
+Max, [2026.12.22 20:59]
+presente
+
+risi loja, [2026.12.22 20:59]
+Boa noite
+
+João Victor, [2026.12.22 20:59]
+Boa noite
+
+Pedro Azevedo, [2026.12.22 20:59]
+[ Foto ]
+
+Josiana, [2026.12.22 21:00]
+boa noite presente
+
+Alexandra Salvador, [2026.12.22 21:00]
+[ Foto ]
+
+MGouveia, [2026.12.22 21:00]
+Boa noite
+
+Issac Velozo, [2026.12.22 21:00]
+Presente
+
+Theodore, [2026.12.22 21:00]
+Boa noite a todos. Chegou outra vez o nosso momento de interação, tenso e emocionante.
+
+diego, [2026.12.22 21:00]
+presente
+
+Rafael, [2026.12.22 21:00]
+Presente
+
+Albertino Costa, [2026.12.22 21:00]
+Bora na reunião pessoal
+
+Daisy, [2026.12.22 21:00]
+💪🏼💪🏼💪🏼
+
+Jorgedias, [2026.12.22 21:00]
+presente
+
+agomedes, [2026.12.22 21:00]
+boaa noitee
+
+Sandra sousa, [2026.12.22 21:00]
+Borá
+
+Schulthza Gomes, [2026.12.22 21:00]
+presente
+
+Angela Sousa, [2026.12.22 21:00]
+[ Foto ]
+
+Roger, [2026.12.22 21:00]
+Boa noite a todos
+
+Max, [2026.12.22 21:00]
+presente
+
+Dayellen, [2026.12.22 21:00]
+Boa noite!
+
+agomedes, [2026.12.22 21:00]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bed57196d1e59223701ccebd947f28a1e725f432813dc12474e2e8e2174a9607.png)
+[Contexto 2](../../assets/originals/cfb630bb27a2323e58cd1a3b63b74c2d0f72eddb4698e0c7eb5ca3f04a21280f.png)
+[Contexto 3](../../assets/originals/d7bd9832f3b3831c937784fbd4c07f4a5ac353e621ac1fc04e06cea509600e68.png)
+[Contexto 4](../../assets/originals/da8db457003b426f2c5a0d924d42ef1defa0b69b0d280c93ff3379a00dc58e11.png)
+[Contexto 5](../../assets/originals/1602f8d0ba0bc9ec4ea00d1af04ec75aea05d91149c1614563c65b5d6f04d025.png)
+[Contexto 6](../../assets/originals/a5eacd91abd409f72eb4c5e6733a53049b4e9746d6834c454f5751afa61520ad.png)
+[Contexto 7](../../assets/originals/7f9869377d3c696891a082ccc596985cb29c8c663305b9ff95aa1d8c8e4d20d6.png)
+[Contexto 8](../../assets/originals/7c57ba3d11a5d9c05469035f8967e6cff7893512c02e7aae1b2f18fdf47d3088.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/14adcafa6092864c7fb82fd822914d5abe6bcf2a3078e6eaf8a5d7ceb0a9080e.png)
+
+```text
+Lorenzo, [2026.12.22 20:57]
+Olá
+
+Fernanda, [2026.12.22 20:57]
+Boa noite
+
+João Batista, [2026.12.22 20:57]
+[ Foto ]
+
+FabioPires, [2026.12.22 20:57]
+Boa noite
+
+kadu, [2026.12.22 20:58]
+Presente
+
+Igor, [2026.12.22 20:58]
+presente
+
+Jorge Santos, [2026.12.22 20:58]
+Boa noite
+
+joana.r, [2026.12.22 20:58]
+Boa noite
+
+Enoque Sabino, [2026.12.22 20:58]
+Boa noite a todos
+
+seven, [2026.12.22 20:58]
+boas langores
+
+Miguel, [2026.12.22 20:58]
+Boa noite
+
+Elena, [2026.12.22 20:58]
+Boa noite presente
+
+jose ferreira, [2026.12.22 20:58]
+Boa noite
+
+Antonio, [2026.12.22 20:58]
+Oi
+
+jhordan, [2026.12.22 20:58]
+Boa noite
+
+Ligia, [2026.12.22 20:58]
+boa noite pessoal
+
+Arsénia Brandão, [2026.12.22 20:58]
+🤝🤝👍🏻
+
+Micaela.Costa, [2026.12.22 20:58]
+boa noite
+
+jhordan, [2026.12.22 20:58]
+Presente
+
+Marco, [2026.12.22 20:58]
+[ Vídeo ]
+
+diego, [2026.12.22 20:58]
+[ Foto ]
+
+Anabela Maria, [2026.12.22 20:58]
+Boa noite
+
+Eva Horta, [2026.12.22 20:59]
+boa noite
+
+Alexandra Salvador, [2026.12.22 20:59]
+👍
+
+Lopes, [2026.12.22 20:59]
+Boa noite
+
+Marlon BRASIL, [2026.12.22 20:59]
+Boa noite parceiros Timi
+
+Marlon BRASIL, [2026.12.22 20:59]
+presente para reunião
+
+Anabela Maria, [2026.12.22 20:59]
+Olá
+
+Sónia Santos, [2026.12.22 20:59]
+presente
+
+Suely Domingues, [2026.12.22 20:59]
+Boa noite Theodore e família Timi
+
+Maria Anjos, [2026.12.22 20:59]
+boa noite
+
+Olga, [2026.12.22 20:59]
+Boa noite a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c57ba3d11a5d9c05469035f8967e6cff7893512c02e7aae1b2f18fdf47d3088.png)
+[Contexto 2](../../assets/originals/806ca7d0f08f157e08d8ab36403fc11b09ecf350968f9e49f2809afdb20ae11a.png)
+[Contexto 3](../../assets/originals/801fd7d582886b4fd66caa325d84ef49902a8d2828fd2f9157b960e3a2ff7f41.png)
+[Contexto 4](../../assets/originals/2240bc64ad377d4fcbc171dc98dbe441669b8b3b933f20bdc295eb5872af7a39.png)
+[Contexto 5](../../assets/originals/7ac7c75487fa1cc0b34bf95f23881cc8207600c38a74171fc02845823507526e.png)
+[Contexto 6](../../assets/originals/1494f3f3ad12033570e2a08464a42d7d7c8ba461d977e76c055508af7b14ff60.png)
+[Contexto 7](../../assets/originals/12147f6d7f2113cca4ad3b1bf6a9cd06773d8f1e08628690ea7c6151c4273502.png)
+[Contexto 8](../../assets/originals/14adcafa6092864c7fb82fd822914d5abe6bcf2a3078e6eaf8a5d7ceb0a9080e.png)
+
