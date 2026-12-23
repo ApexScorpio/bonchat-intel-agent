@@ -185,3 +185,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ac41df2e62c50fbd0ab107c9784048a07ff6ddcbc2593849ec8dbdb1e767594d.png)
 [Contexto 8](../../assets/originals/8cfe94d606463c44b657466e740996391083b3fbe5bbc87a58c84894c549b3f6.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/daaa67d29189d016a84378aa53e4dddd4af57faf9f9a4dd1220781c7f2c0ab5c.png)
+
+```text
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8cfe94d606463c44b657466e740996391083b3fbe5bbc87a58c84894c549b3f6.png)
+[Contexto 2](../../assets/originals/38c9e11776d88941daeba41c978fa815c8919b96ccdbfa7304ad8a28c0693236.png)
+[Contexto 3](../../assets/originals/844ca5ffb72866f6c0051a1b8d02ec3729c4fece429da60a7c9279a9b3b63d4a.png)
+[Contexto 4](../../assets/originals/792a4a12d3c9ee962fbc7fbe3c07302a5dbfb09cb75bc195d82f1a5ca3c03de7.png)
+[Contexto 5](../../assets/originals/0a3d3c634b488350a51cc866f0564c2e4aaaa9960326406a3434f8834b9e5651.png)
+[Contexto 6](../../assets/originals/16922979308780422cb73b7fa6d40c8bc6e824648c5915f86e9649497db7ddad.png)
+[Contexto 7](../../assets/originals/ad788beb81b950ead20b09ca3f0135cdc5dae406c37c5c1ee8cfa993c6628720.png)
+[Contexto 8](../../assets/originals/daaa67d29189d016a84378aa53e4dddd4af57faf9f9a4dd1220781c7f2c0ab5c.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/5eed30a09da65c1bcbc75ca411e94654e5f374369343ee28ded09681e9a58dd9.png)
+
+```text
+Theodore, [2026.12.22 13:15]
+timiswn.com 
+timivzm.com 
+timiyia.com
+timiskd.com
+timiigc.com 
+timikeb.com 
+timihqs.com
+timiwvy.com
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+Ferr.:, [2026.12.22 13:58]
+Bom-dia a todos
+
+Ferr.:, [2026.12.22 13:58]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/daaa67d29189d016a84378aa53e4dddd4af57faf9f9a4dd1220781c7f2c0ab5c.png)
+[Contexto 2](../../assets/originals/5886e97b325a593cca77a2352af419fe943911a4468e71a0aa882cb6206fa270.png)
+[Contexto 3](../../assets/originals/ace050a83e7a77ff3d97b01946d41cde48273c8e0dd255ee5af22e29cfd2b5c3.png)
+[Contexto 4](../../assets/originals/cc9ed81c573f952ed280714afae9c790370b9ba0b11ed35417cc6f04c57b6ac6.png)
+[Contexto 5](../../assets/originals/010ba20610e2f6519d385340004021c7ac806356027d8f0e311343f118673711.png)
+[Contexto 6](../../assets/originals/360770c4159428ae7baf7a4dfd861f46c66bae4689bf0043d70c17bf6268e880.png)
+[Contexto 7](../../assets/originals/0f1843589bfdeb60dc62a0395c58aca722429664b2d4a0c47fb237c8f7c32eb5.png)
+[Contexto 8](../../assets/originals/5eed30a09da65c1bcbc75ca411e94654e5f374369343ee28ded09681e9a58dd9.png)
+
