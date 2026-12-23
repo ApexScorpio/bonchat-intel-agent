@@ -2830,3 +2830,281 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/71cfe2434468f3e2a88a274db81cb0fa5dfc023ef140831e2494d560e4b6f684.png)
 [Contexto 8](../../assets/originals/c4b747a73d780aa12857bdbf2b8d58de90dd8111027b310ba04a1a31feca5476.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/6dea5aabf4cd0307c3c3bba9060d8396fcbe773ae438e4d19ea38b6b53e8b259.png)
+
+```text
+luff, [2026.12.22 21:15]
+todos
+
+Ilto, [2026.12.22 21:15]
+😍
+
+Janaina Cordeiro, [2026.12.22 21:15]
+presente
+
+diego, [2026.12.22 21:15]
+iphone
+
+Manoel, [2026.12.22 21:15]
+eu quero um relógio,😊😅
+
+Luisa, [2026.12.22 21:15]
+dinero
+
+Sandra Silva, [2026.12.22 21:15]
+Carro ☺️
+
+Elisângela Gonçalves, [2026.12.22 21:15]
+todos
+
+Valentyna, [2026.12.22 21:15]
+🚗
+
+Flor, [2026.12.22 21:15]
+sim
+
+Avelina Cobn8, [2026.12.22 21:15]
+Boa noite chocolate
+
+Miguel, [2026.12.22 21:15]
+todos
+
+Sara, [2026.12.22 21:15]
+iPhone
+
+cintia cortes, [2026.12.22 21:15]
+🎁
+
+Freitas, [2026.12.22 21:15]
+iPhone 18 pro max
+
+Issac Velozo, [2026.12.22 21:15]
+Todos
+
+Aliona, [2026.12.22 21:15]
+Dinheiro sê trabalho eu quero saúde
+
+Elizângela 0linda, [2026.12.22 21:15]
+tudo será bem vindo
+
+Fernando, [2026.12.22 21:15]
+Natal gosto de presentear com  panetones, agora, se der tempo, com a etiqueta Timi.
+
+Jesselainy Quaresma, [2026.12.22 21:15]
+🚗
+
+roxana montes, [2026.12.22 21:15]
+Perfumes
+
+Adaisa, [2026.12.22 21:15]
+bombons
+
+Davi, [2026.12.22 21:15]
+relógio
+
+Tiago, [2026.12.22 21:15]
+Mota
+
+Fernanda, [2026.12.22 21:15]
+chocolate perfume
+
+maria quintinhas, [2026.12.22 21:15]
+Ipone
+
+Marcos, [2026.12.22 21:15]
+perfume
+
+Braz, [2026.12.22 21:16]
+Dinheiro
+
+agomedes, [2026.12.22 21:16]
+chocolate
+
+Neuza Alexandra, [2026.12.22 21:16]
+perfume
+
+Correia2026, [2026.12.22 21:16]
+dinheiro
+
+Aline, [2026.12.22 21:16]
+[ Foto ]
+
+paulo h, [2026.12.22 21:16]
+chocolate kkkkkk pede dinheiro gente
+
+NENA, [2026.12.22 21:16]
+macbook
+
+weslaine, [2026.12.22 21:16]
+chocolate
+
+Sara, [2026.12.22 21:16]
+iPhone
+
+jose ferreira, [2026.12.22 21:16]
+Todos
+
+Alessandro, [2026.12.22 21:16]
+iphone
+
+Jorgedias, [2026.12.22 21:16]
+saúde, e todos
+
+lauri, [2026.12.22 21:16]
+Perfume
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c4b747a73d780aa12857bdbf2b8d58de90dd8111027b310ba04a1a31feca5476.png)
+[Contexto 2](../../assets/originals/4c7a8982a3af2ba91887dd3170a08acd5ebe92b23cfb43b6b22fb60cc699f5cd.png)
+[Contexto 3](../../assets/originals/3e0b702bbb58458d284b86f63a5cf1fb0d04f007c69d78dfdd6df9ea9cd33cc1.png)
+[Contexto 4](../../assets/originals/8120792086abc6b5ad1f09e8ca2a0c1b092170508ee1eb507c9fb1479f542b9c.png)
+[Contexto 5](../../assets/originals/3986885ba38c251eb4ba293d759bc06c705525f2188be0cb9a3e085513b13225.png)
+[Contexto 6](../../assets/originals/1093dcce75cddd45c9dc45e282376e2c7bc1c0e78641597d3d5c967bc763fdab.png)
+[Contexto 7](../../assets/originals/133e9538ceae0d356e323018ed0b9cd18ff443bec156f7cee654ef8494a7eddc.png)
+[Contexto 8](../../assets/originals/6dea5aabf4cd0307c3c3bba9060d8396fcbe773ae438e4d19ea38b6b53e8b259.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/d8d56d175c7379ee24358240f8721ee55f8e9e23c963358794c4948b9afe05ca.png)
+
+```text
+diego, [2026.12.22 21:15]
+todos
+
+Fernanda, [2026.12.22 21:15]
+sim
+
+fil4u, [2026.12.22 21:15]
+Todos🤣
+
+paulo h, [2026.12.22 21:15]
+Dinero
+
+Suely Domingues, [2026.12.22 21:15]
+chocolate
+
+Svitlana, [2026.12.22 21:15]
+🚗
+
+Ivanete, [2026.12.22 21:15]
+chocolate
+
+luff, [2026.12.22 21:15]
+todos
+
+Ester Nunes, [2026.12.22 21:15]
+chocolate
+
+Armando, [2026.12.22 21:15]
+Bolos e chocolates
+
+Ilto, [2026.12.22 21:15]
+todos
+
+joao pedro, [2026.12.22 21:15]
+chocolates vinho com toda a familia e amigios
+
+Samuel jr, [2026.12.22 21:15]
+Todos
+
+adalberto, [2026.12.22 21:15]
+chocolate
+
+Aline, [2026.12.22 21:15]
+[ Foto ]
+
+Olga, [2026.12.22 21:15]
+saude
+
+Williams, [2026.12.22 21:15]
+todos
+
+Amaral, [2026.12.22 21:15]
+bicicleta
+
+Maria, [2026.12.22 21:15]
+dinheiro
+
+Sara, [2026.12.22 21:15]
+dinheiro 💶💶🫣
+
+Max, [2026.12.22 21:15]
+dinheiro
+
+Diego Lopes, [2026.12.22 21:15]
+gosto da moto e da bicicleta 🤪
+
+agomedes, [2026.12.22 21:15]
+simm
+
+Mikail, [2026.12.22 21:15]
+🚗
+
+António Matias, [2026.12.22 21:15]
+todos
+
+MGouveia, [2026.12.22 21:15]
+iPhone
+
+ana martins, [2026.12.22 21:15]
+todos
+
+Amadeu, [2026.12.22 21:15]
+🚲
+
+Albertino Costa, [2026.12.22 21:15]
+todos
+
+Nuno Ferreira TIMI, [2026.12.22 21:15]
+Um chocolate já fico feliz
+
+Afonso, [2026.12.22 21:15]
+todos
+
+luff, [2026.12.22 21:15]
+todos
+
+Ilto, [2026.12.22 21:15]
+😍
+
+Janaina Cordeiro, [2026.12.22 21:15]
+presente
+
+diego, [2026.12.22 21:15]
+iphone
+
+Manoel, [2026.12.22 21:15]
+eu quero um relógio,😊😅
+
+Luisa, [2026.12.22 21:15]
+dinero
+
+Sandra Silva, [2026.12.22 21:15]
+Carro ☺️
+
+Elisângela Gonçalves, [2026.12.22 21:15]
+todos
+
+Valentyna, [2026.12.22 21:15]
+🚗
+
+Flor, [2026.12.22 21:15]
+sim
+
+Avelina Cobn8, [2026.12.22 21:15]
+Boa noite chocolate
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6dea5aabf4cd0307c3c3bba9060d8396fcbe773ae438e4d19ea38b6b53e8b259.png)
+[Contexto 2](../../assets/originals/ae65f70ef20add7188a5b148b1a8615d923bd2e92b495bf8ae8e331cdcdb4a99.png)
+[Contexto 3](../../assets/originals/04b4eeeebb5465d1268a8b24475c66c3870251fd2168adec1183535ef4722332.png)
+[Contexto 4](../../assets/originals/292fb65fe2ad4fa107e208d72160a3a76b072b10b07b7d647cc236841a6c4465.png)
+[Contexto 5](../../assets/originals/6c1ee4817ede312d300f37b3d9106907bd4bd3e1b3f92da30b0b7ad32b2b0ae6.png)
+[Contexto 6](../../assets/originals/3a76e52efd9d85125920b061be8c61fb327a65803a13eae6f7b97c6eab5c39c0.png)
+[Contexto 7](../../assets/originals/944a1a4f5429354e102aa95868b0cbe18c4301b459ca184f8cb2cdb222ea7e66.png)
+[Contexto 8](../../assets/originals/d8d56d175c7379ee24358240f8721ee55f8e9e23c963358794c4948b9afe05ca.png)
+
