@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T01:46:08.827899",
+  "at": "2026-12-23T01:52:23.198681",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-22",
@@ -58,7 +58,13 @@
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "leitura nativa por lotes",
+      "read_complete": false,
+      "scan_key": "bb3d125b5108e8e5685d81db6382c7cd1888fa6e5e84066f2d5bd757a8e3603f",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "TIMI-NeWs": {
       "complete": true,
@@ -79,7 +85,7 @@
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI Mall": {
       "complete": false,
@@ -94,19 +100,19 @@
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "d2ae3c4470180231fd0e75f6d397e4db7d41bb1b91128ba00acef7fea8bf5aa1",
@@ -117,11 +123,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 0,
-    "native_copy_seconds": 0.0,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 4.398,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 291.609
+    "elapsed_seconds": 46.406,
+    "native_batch_elapsed_seconds": 12.831,
+    "native_batch_views": 1,
+    "native_batch_messages": 3
   },
   "purpose": null,
   "scope_id": null,
@@ -2745,6 +2754,12 @@
       "channel": "TIMI Mall",
       "frames": 96,
       "captured_at": "2026-12-23T00:53:15.547471"
+    },
+    {
+      "scan_key": "bb3d125b5108e8e5685d81db6382c7cd1888fa6e5e84066f2d5bd757a8e3603f",
+      "channel": "Parceiro sénior.",
+      "frames": 1,
+      "captured_at": "2026-12-23T01:52:01.544026"
     }
   ]
 }
