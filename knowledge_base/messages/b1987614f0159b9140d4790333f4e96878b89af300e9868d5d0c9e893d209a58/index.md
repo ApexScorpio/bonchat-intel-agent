@@ -17051,3 +17051,185 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dacd9099f0ac19eeb469951f0c6cf307219967ea7cd817d5ba114e74bd123481.png)
 [Contexto 8](../../assets/originals/c3845db0e65b3755f8b54d79d561bacd865dcadec81f7b3f60a95196cd2d8f22.png)
 
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/f5c524a736ec4050bc11a6d9a93b243e7deb01d57b1c0ae8f06e32405ecf0960.png)
+
+```text
+edu, [2026.12.22 12:01]
+Acho que agora também não conseguimos mais colocar o código
+
+edu, [2026.12.22 12:01]
+[ Foto ]
+
+Tania, [2026.12.22 12:01]
+O meu Timi não funciona
+
+Melk Teixeira, [2026.12.22 12:02]
+não tô conseguindo também
+
+Simone, [2026.12.22 12:02]
+Amei o tema natalino
+
+Costa, [2026.12.22 12:02]
+O meu também não está a funcionar
+
+Karla, [2026.12.22 12:03]
+Igual
+
+felipe santos, [2026.12.22 12:03]
+Bom dia, o meu funcionou
+
+Beatriz, [2026.12.22 12:03]
+[ Foto ]
+
+Martins, [2026.12.22 12:03]
+O meu também não está a dar de jeito nenhum
+
+Djunto, [2026.12.22 12:03]
+[ Foto ]
+
+Lima, [2026.12.22 12:03]
+Continuo sem conseguir
+
+Lilly, [2026.12.22 12:03]
+Nada resolvido até agora, continua vermelha a tela😔
+
+Jesuine, [2026.12.22 12:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/520198651290140c11c7f766d0bbe4a68023c4b77209d360a859df1a18a111a8.png)
+[Contexto 2](../../assets/originals/ddca26332fac49fac8e38520a5157da9b48ee28db41a1484eff6e7ac491cd151.png)
+[Contexto 3](../../assets/originals/bacbbbe5ad92459280276dd623c9437e4333ccebe6f835ed184c59d0eac29457.png)
+[Contexto 4](../../assets/originals/f7768a935bfdf365db2112e4d751cedcac2fb1b953a48b8133f2faa8b4907a31.png)
+[Contexto 5](../../assets/originals/407fe568915ec971d80f7bd373dffd2ecdc9dd3ca477da4587d62f5d9c544dd8.png)
+[Contexto 6](../../assets/originals/2f6a189d4225e34713db32fdfdbfab714b33b9ba3a9a99970504e142bde257bb.png)
+[Contexto 7](../../assets/originals/253f1276490e6aa0182dc037e6d7a0806e280d2059342e68af4fe4a5b59062c3.png)
+[Contexto 8](../../assets/originals/f5c524a736ec4050bc11a6d9a93b243e7deb01d57b1c0ae8f06e32405ecf0960.png)
+
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/69d51e1fbccf21fe97ea85e4b1ca159d188c8f5670048b7e6b8fe5733c26fbae.png)
+
+```text
+Ruth, [2026.12.22 12:00]
+[ Foto ]
+
+lucila dos satos, [2026.12.22 12:00]
+Ainda não consigo
+
+Jania Ludimila, [2026.12.22 12:01]
+Pelo computador da
+
+TIMI Mall — Administrador, [2026.12.22 12:01]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+
+Carlinda, [2026.12.22 12:01]
+[ Foto ]
+
+edu, [2026.12.22 12:01]
+Acho que agora também não conseguimos mais colocar o código
+
+edu, [2026.12.22 12:01]
+[ Foto ]
+
+Tania, [2026.12.22 12:01]
+O meu Timi não funciona
+
+Melk Teixeira, [2026.12.22 12:02]
+não tô conseguindo também
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5c524a736ec4050bc11a6d9a93b243e7deb01d57b1c0ae8f06e32405ecf0960.png)
+[Contexto 2](../../assets/originals/ce0be86f745ca32d6cea79c350a190a2075760b984e5da82a27767cbf8badc3e.png)
+[Contexto 3](../../assets/originals/345098d54167d233f85c51516a9facc2239306f43b0a489be0b1c7c9e2d3e9af.png)
+[Contexto 4](../../assets/originals/2b90871122d0582cb84ce81f7ed31ef724bff857bac5790a85a0f59c6ea20a89.png)
+[Contexto 5](../../assets/originals/01437e481659e3fe4707db3ef6edc5f1d966a69f5c744c7fe410998e4740ef85.png)
+[Contexto 6](../../assets/originals/3874b0cf98a32379b5594a643d4a0619ad2a4ffde1bc19923555b79b7cab9bd0.png)
+[Contexto 7](../../assets/originals/901d7ede0af2acd200203461a0f2e472520bb68d1f19239e18dc504df3379b2f.png)
+[Contexto 8](../../assets/originals/bfe6e7ac6e4b3921ade51202885273c1b225ba481423638a6b52f9b0265987fb.png)
+[Contexto 9](../../assets/originals/69d51e1fbccf21fe97ea85e4b1ca159d188c8f5670048b7e6b8fe5733c26fbae.png)
+
+## Bloco 300
+
+[Imagem de contexto](../../assets/originals/b9fee3a44b50e0aeff112e27e40c66d281df73b32f91b60a59a184d3a830a721.png)
+
+```text
+Serra, [2026.12.22 11:57]
+Bom dia pessoal que pode me ajudar para mim não tá dar
+
+kadu, [2026.12.22 11:57]
+[ Foto ]
+
+kadu, [2026.12.22 11:57]
+[ Foto ]
+
+TIMI, [2026.12.22 11:57]
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+Serra, [2026.12.22 11:58]
+Muito obrigado 🫂
+
+Drazo, [2026.12.22 12:00]
+Não consegui
+
+Ruth, [2026.12.22 12:00]
+O meu não funciona de jeito nenhum
+
+Ruth, [2026.12.22 12:00]
+[ Foto ]
+
+lucila dos satos, [2026.12.22 12:00]
+Ainda não consigo
+
+Jania Ludimila, [2026.12.22 12:01]
+Pelo computador da
+
+TIMI Mall — Administrador, [2026.12.22 12:01]
+🚀🚀🚀 Atenção, parceiros: boa notícia, o pacote de boas-vindas para novos membros da loja TIMI iniciou oficialmente a compra por tempo limitado.
+
+Hora de Portugal:
+⏰ 12h00 às 13h00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o horário da compra por tempo limitado é:
+Hora do Brasil
+⏰ 9h00 às 10h00
+
+Esperamos que todos os parceiros aproveitem a oportunidade. Os parceiros que já compraram podem ajudar os membros da equipa a comprar; ajudar os outros a ganhar rendimento é também ajudar-se a si próprio a obter recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69d51e1fbccf21fe97ea85e4b1ca159d188c8f5670048b7e6b8fe5733c26fbae.png)
+[Contexto 2](../../assets/originals/3564413eef30e93439fc0725734ee5601a6d8fd6487d1e135653ed73326d3fc1.png)
+[Contexto 3](../../assets/originals/613b5a2a617712694446ee1c8f9d84a1142d651714fe5603207035512d3e5071.png)
+[Contexto 4](../../assets/originals/a408d138208f5f7ec1098c99002f6770c69eab5ec3af7640d6c97b307554e90f.png)
+[Contexto 5](../../assets/originals/fc87583e67d205e8b57614e43f5383a0fa0d074a0f0b5d18185a2e17e3c5f349.png)
+[Contexto 6](../../assets/originals/a1db376ed156919db7b75980521e68e61daebcf3e8ec32f012be8717ea90806e.png)
+[Contexto 7](../../assets/originals/fe75b7a47ccbbc6ef99817e52364bcde6607a09c97040ae89edb04300e30b5cf.png)
+[Contexto 8](../../assets/originals/b9fee3a44b50e0aeff112e27e40c66d281df73b32f91b60a59a184d3a830a721.png)
+
