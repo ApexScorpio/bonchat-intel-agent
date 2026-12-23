@@ -15148,3 +15148,160 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f1242dd4ca4b72009ea0c71c06ac03c4ab354d359cb7960996b0202dce41fed4.png)
 [Contexto 8](../../assets/originals/ad51c1bcf4a4b8ffda4f7875b217c35177f598c74842f324e72adbb2c9b32239.png)
 
+## Bloco 262
+
+[Imagem de contexto](../../assets/originals/2b1448cd9c62ff820c13f42b6e30cae00aaaf7d093909e2329c971b21a913d00.png)
+
+```text
+António Gomes, [2026.12.22 12:54]
+[ Foto ]
+
+Delson ventura, [2026.12.22 12:54]
+Boa tarde
+
+Ruben Silva, [2026.12.22 12:54]
+Na parte branca que aparece na imagem clicam e arrastam para cima até aparecer o Go
+
+Emanuel Q, [2026.12.22 12:55]
+não aparece o GO
+
+soares, [2026.12.22 12:55]
+Não dá na mesma
+
+Emanuel Q, [2026.12.22 12:55]
+VEJA os vídeos que enviei
+
+Vânia, [2026.12.22 12:55]
+[ Foto ]
+
+Eva Horta, [2026.12.22 12:55]
+bom dia
+
+Vânia, [2026.12.22 12:55]
+[ Foto ]
+
+Vânia, [2026.12.22 12:55]
+[ Foto ]
+
+PROSPERA, [2026.12.22 12:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad51c1bcf4a4b8ffda4f7875b217c35177f598c74842f324e72adbb2c9b32239.png)
+[Contexto 2](../../assets/originals/5f88e0257783447fe8ff97aad5f5c8a81c4b4cce1aabb2684b13d0f3c7ecdc9f.png)
+[Contexto 3](../../assets/originals/2a5df997873f1381b5304069dabf45ca89ee5d640471c885e9370804bb9c2b37.png)
+[Contexto 4](../../assets/originals/895324a7f8a4eb0d87e1e8def39fccfcac25c06ff3a41c56fc8111813c95b970.png)
+[Contexto 5](../../assets/originals/c3d34cba4b4eec23bab4f9e246afc56c62e01d0f4a8d6adecdf385140620e3cc.png)
+[Contexto 6](../../assets/originals/98872e03b50670aa026122b2a874bee4d65f329e8355d2abfbff7985fcfa9453.png)
+[Contexto 7](../../assets/originals/f5c6d3f38cdf475d4e757784f8b5dabef33889b181dd99d24e2f67f0209ad977.png)
+[Contexto 8](../../assets/originals/2b1448cd9c62ff820c13f42b6e30cae00aaaf7d093909e2329c971b21a913d00.png)
+
+## Bloco 263
+
+[Imagem de contexto](../../assets/originals/b058779e049a03b073b3ec01ae9ba974148d2452bfb58394581701183758b758.png)
+
+```text
+Antonieta, [2026.12.22 12:53]
+[ Foto ]
+
+Ruben Silva, [2026.12.22 12:53]
+Na parte branca que aparece na imagem clicam e arrastam para cima até aparecer o GO
+
+Ruben Silva, [2026.12.22 12:53]
+Na parte branca que aparece na imagem clicam e arrastam para cima até aparecer o Go
+
+Antonieta, [2026.12.22 12:53]
+[ Foto ]
+
+Ruben Silva, [2026.12.22 12:53]
+Na parte branca que aparece na imagem clicam e arrastam para cima até aparecer o Go
+
+Xiomara, [2026.12.22 12:54]
+Boa tarde
+
+António Gomes, [2026.12.22 12:54]
+[ Foto ]
+
+Delson ventura, [2026.12.22 12:54]
+Boa tarde
+
+Ruben Silva, [2026.12.22 12:54]
+Na parte branca que aparece na imagem clicam e arrastam para cima até aparecer o Go
+
+Emanuel Q, [2026.12.22 12:55]
+não aparece o GO
+
+soares, [2026.12.22 12:55]
+Não dá na mesma
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b1448cd9c62ff820c13f42b6e30cae00aaaf7d093909e2329c971b21a913d00.png)
+[Contexto 2](../../assets/originals/b0e34b9b38cff35f22abeb1c4933839b97a2b514c969988a2f4ac7a0d7a3d6fa.png)
+[Contexto 3](../../assets/originals/b8ed18e08f35768996dc58a72e03527ea4be8fe915650d0984b14fdfafc9b5da.png)
+[Contexto 4](../../assets/originals/790da576f0ebc87722652fe2768ad405d72c3bbadc7542d7099b182baacfd314.png)
+[Contexto 5](../../assets/originals/0acb35c2f6d4828f42bfaed53b975c3929e5976bc9d365d7df4991879db7a897.png)
+[Contexto 6](../../assets/originals/b5c8704f59c4f9064cc9d74ff9719f79b893daec86599dae927cc067da3c9854.png)
+[Contexto 7](../../assets/originals/31bff3994efb4a1f89312125f7bf113083faea8f24c01cd1663ef8397bb0523a.png)
+[Contexto 8](../../assets/originals/20b09bc52ecb9b3d04a42e73a1ab81a6a7d2ad10a046be6462b50d125b9a0b8b.png)
+[Contexto 9](../../assets/originals/b058779e049a03b073b3ec01ae9ba974148d2452bfb58394581701183758b758.png)
+
+## Bloco 264
+
+[Imagem de contexto](../../assets/originals/816ff2d2e85a7a60fd9bba37130cea6733b24f86e777a9fa28ad575a144b26ca.png)
+
+```text
+Junior Almeida, [2026.12.22 12:52]
+Mais eles poderão estender o tempo!
+
+Douglas, [2026.12.22 12:52]
+Podes partilhar uma captura de tela que nós vamos ajudarte
+
+Ruben Silva, [2026.12.22 12:53]
+Pessoal atenção
+
+Daniel, [2026.12.22 12:53]
+Já tentei de tudo quanto foi jeito, atualizei a página, reiniciei o Celular, já tentei entrar de outro celular, e continua a mesma coisa!
+
+Emanuel Q, [2026.12.22 12:53]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 12:53]
+[ Vídeo ]
+
+Emanuel Q, [2026.12.22 12:53]
+[ Vídeo ]
+
+Ruben Silva, [2026.12.22 12:53]
+Na parte branca que aparece na imagem clicam e arrastam para cima até aparecer o Go
+
+Emanuel Q, [2026.12.22 12:53]
+aí vão as telas iPhone 12
+
+soares, [2026.12.22 12:53]
+[ Foto ]
+
+Antonieta, [2026.12.22 12:53]
+[ Foto ]
+
+Ruben Silva, [2026.12.22 12:53]
+Na parte branca que aparece na imagem clicam e arrastam para cima até aparecer o GO
+
+Ruben Silva, [2026.12.22 12:53]
+Na parte branca que aparece na imagem clicam e arrastam para cima até aparecer o Go
+
+Antonieta, [2026.12.22 12:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b058779e049a03b073b3ec01ae9ba974148d2452bfb58394581701183758b758.png)
+[Contexto 2](../../assets/originals/142a63c92b39a7c290999f489a601d8e71550a25943e7314337ab4bf9f5d6a9a.png)
+[Contexto 3](../../assets/originals/9333d93405d3df7fee804bc5f3ef5d871c58f556bdfb3dbf333d178a76ca6a70.png)
+[Contexto 4](../../assets/originals/3a028657259f68eb821d8c15f9bb74ae916606033171694fc36d278cee733ab8.png)
+[Contexto 5](../../assets/originals/eba1a6fd7214494bddf8f98851dc49c5316b79061d0aad0386125e182a9b4318.png)
+[Contexto 6](../../assets/originals/28833cf91c9b0abf381238cf8a2fa1bb5f86717d51736fc1b4e5304bbe66fa14.png)
+[Contexto 7](../../assets/originals/e791d89bebe3c38a6c8ad5d2076f2e942aaf30e6a7b9b31d84baa72a5d5a4389.png)
+[Contexto 8](../../assets/originals/816ff2d2e85a7a60fd9bba37130cea6733b24f86e777a9fa28ad575a144b26ca.png)
+
