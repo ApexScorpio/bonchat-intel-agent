@@ -14245,3 +14245,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/30a7ce3cd0189e76d5cd1ce22f5dcf6c59a3740da3532b7c97890ec29a04fddc.png)
 [Contexto 8](../../assets/originals/1a6064086417a62123f60f2ec84e3304566f11fe43f390ec8125eb32e37385e2.png)
 
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/79b3f4fdbea7ac0d2878158dfd07d68e52cae81cf7fc26a958766b7418e66daf.png)
+
+```text
+Natalia, [2026.12.22 13:01]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:01]
+[ Foto ]
+
+Galyna, [2026.12.22 13:01]
+[ Foto ]
+
+Natalia, [2026.12.22 13:01]
+[ Foto ]
+
+Natalia, [2026.12.22 13:01]
+[ Foto ]
+
+Gomes Sanca, [2026.12.22 13:01]
+No Sansung aceitou
+
+Natalia, [2026.12.22 13:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/491bdf6b3ccb0a4353e2e6936197e8ae8107ff4c7c7b0c7cfc7bbabcfedaa022.png)
+[Contexto 2](../../assets/originals/f01afe43cb08af81790d58f0d56cbe3c7be989909d451ab13d84fd1dca8f84a2.png)
+[Contexto 3](../../assets/originals/d257c10003bb090df589e72cc0a66f3a66ee95c3c80e8c82ab45bda9cab20557.png)
+[Contexto 4](../../assets/originals/df99daaf7d867ced7e523c5b54c8ac6d813dcff451156d147990508ed1143d46.png)
+[Contexto 5](../../assets/originals/7b4314433bb803f81226e0c5ee61ae5eee9d00dafbab3de10f8e5964e4b7b1a2.png)
+[Contexto 6](../../assets/originals/5582bb3927759e86623bacc446651e03ac31d98dc56a12b87bf2df5f7da6fc2c.png)
+[Contexto 7](../../assets/originals/dc2f9cbe40a0010277d6a323b948446b836830681c489ba9b4a8eb28de812201.png)
+[Contexto 8](../../assets/originals/79b3f4fdbea7ac0d2878158dfd07d68e52cae81cf7fc26a958766b7418e66daf.png)
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/00d38e043ffd6bc6ca05081a8f812be6a6dcc41dbffd977a640722be993966cb.png)
+
+```text
+Natalia, [2026.12.22 13:01]
+[ Foto ]
+
+Pereira, [2026.12.22 13:01]
+[ Foto ]
+
+Natalia, [2026.12.22 13:01]
+[ Foto ]
+
+Natalia, [2026.12.22 13:01]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:01]
+[ Foto ]
+
+Galyna, [2026.12.22 13:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79b3f4fdbea7ac0d2878158dfd07d68e52cae81cf7fc26a958766b7418e66daf.png)
+[Contexto 2](../../assets/originals/e1f0b46c68e261c4082de42bc9d04a36b69ac11f26905821786746fae28bec4e.png)
+[Contexto 3](../../assets/originals/580270a413c6b20f4f92edfac0b9b43e2f44a25c67be5bbf6be4848e8dc9dc48.png)
+[Contexto 4](../../assets/originals/119928c88a56766b2be533ecacb20e142a71db76abf6eefd98fcea3dcd6b16d3.png)
+[Contexto 5](../../assets/originals/b73c0b9b7235f94db4e9611d35866af8b2c00c4c7ff49b186aa7c0c0bd70ef0e.png)
+[Contexto 6](../../assets/originals/d44ba4a0a2ace916d43972ebc5c1631afabc1e5eac31b8a71dc394b20e72680d.png)
+[Contexto 7](../../assets/originals/1e42df7711ea9b7cc65d0e74b4e3588bc09d8452021671bfd37b3d463e874629.png)
+[Contexto 8](../../assets/originals/00d38e043ffd6bc6ca05081a8f812be6a6dcc41dbffd977a640722be993966cb.png)
+
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/0109165d79d3e9f16fb25fe70a4990d86c7a5a2b5a328da3bcb047872a133ad4.png)
+
+```text
+Simoes1974, [2026.12.22 13:00]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:01]
+[ Foto ]
+
+Ruben Silva, [2026.12.22 13:01]
+Para o pessoal que não consegue meter a roda normalmente não tentem dar refresh na página mas sim arraste só a parte parte branca que parecem tipo umas montanhas ( que no caso é a neve da imagem) e já vão conseguir meter o pé
+
+Natalia, [2026.12.22 13:01]
+[ Foto ]
+
+Natalia, [2026.12.22 13:01]
+[ Foto ]
+
+Pereira, [2026.12.22 13:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cedcec26aed3e0b861cefbf6e5d66f4e6031887bc5ff6cd7193d3dc308ec0910.png)
+[Contexto 2](../../assets/originals/e74b95bf7ff12b47d76677872a374a21ccc6e9d678f0a608f51604e201186d9a.png)
+[Contexto 3](../../assets/originals/6c90e3e1182487eb69492767430ffae6ebe1eb0b0f71cd5f285833044daa2e18.png)
+[Contexto 4](../../assets/originals/4644374bb052402f7058448296e4f094efab4b2e26a4f76574cea84bda62dc07.png)
+[Contexto 5](../../assets/originals/87b45bcdd999d11c41cbed03de3aa4fd3ef3e6357db9e86f0d311758b2627832.png)
+[Contexto 6](../../assets/originals/b30e1ecfebe72d918b99b0d9aca682665d2829944c52ac8106c8a55136cf2b18.png)
+[Contexto 7](../../assets/originals/d52e249bfdc8d0545ae499206f65cc975d11fabfd77b29147476cb0976d993aa.png)
+[Contexto 8](../../assets/originals/0109165d79d3e9f16fb25fe70a4990d86c7a5a2b5a328da3bcb047872a133ad4.png)
+
