@@ -6017,3 +6017,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f1cb2e0bfd574918bbb529e8137e9b3c8a579bb57123a607e0255ea3e2e3e491.png)
 [Contexto 8](../../assets/originals/10b6a56a2d40b911d30a291dc7c756b05f7bb9446c46fe9f5b188a26c0255232.png)
 
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/c2dd5aa7fa7c3353bef8600eb57846005a50babb96298b861575a4bbbcf8e5fc.png)
+
+```text
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+
+TIMI, [2026.12.22 17:21]
+[ Vídeo ]
+
+TIMI, [2026.12.22 17:21]
+🎉 O Natal está a chegar. Cada parceiro pode fazer antecipadamente uma lista dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+🌟 Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI.
+
+Mauro Silva, [2026.12.22 17:24]
+😍😍👏🏻👏🏻
+
+Rui Santos, [2026.12.22 17:25]
+[ Foto ]
+
+Mauro Silva, [2026.12.22 17:28]
+Como é que eu posso receber este presente
+
+Miguel, [2026.12.22 17:30]
+Penso que podes falar com o teu gestor
+
+Fernando Sá, [2026.12.22 17:32]
+oi
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+[ Foto ]
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+A compra do T5 está concluída
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/10b6a56a2d40b911d30a291dc7c756b05f7bb9446c46fe9f5b188a26c0255232.png)
+[Contexto 2](../../assets/originals/5461d64d87dd773a1155597dfcb6510a4a34d6348e30f26f9b0920e5bf4200b3.png)
+[Contexto 3](../../assets/originals/7c521369eb8d5dfee6680cd5cc89127e57bb5be5d3bcb7e3cba7ea2ed1bf31de.png)
+[Contexto 4](../../assets/originals/d3b3d2730097d83fe911d341efdcc7803174d41b4da1199b4b1c425b7aed6517.png)
+[Contexto 5](../../assets/originals/4a425d53dd2380b89c43b1f1e351f5bac740e4ea72703c6967c967e74199db99.png)
+[Contexto 6](../../assets/originals/a9c309d7f740678da8a352a00f2f0e0c43b13eae12bf3b07cc1abd3f3daf2a54.png)
+[Contexto 7](../../assets/originals/d1c1d26c664b7beedad985568cae5b4e17f957a5587c3c0511112f99dc59bbf8.png)
+[Contexto 8](../../assets/originals/c2dd5aa7fa7c3353bef8600eb57846005a50babb96298b861575a4bbbcf8e5fc.png)
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/6a6626920fcbbc2fdb37cf38e8fcb185025a45f2783a045a20ff85ce0f0299d1.png)
+
+```text
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+
+TIMI, [2026.12.22 17:21]
+[ Vídeo ]
+
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+
+TIMI, [2026.12.22 17:21]
+[ Vídeo ]
+
+TIMI, [2026.12.22 17:21]
+🎉 O Natal está a chegar. Cada parceiro pode fazer antecipadamente uma lista dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+🌟 Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c2dd5aa7fa7c3353bef8600eb57846005a50babb96298b861575a4bbbcf8e5fc.png)
+[Contexto 2](../../assets/originals/8d4aca259ab9d5e4eedb2c7cbe6d1ce850af70619e1c0bfb4389f2654e1c9b2c.png)
+[Contexto 3](../../assets/originals/b838d88ac0fc8a1e1162ea885f5dd37ed0f8c496850304f14504dba67eb70b0f.png)
+[Contexto 4](../../assets/originals/17bb027b2a2e58ee692981604cdd4006d9d5bba1f0f9eb89655761fc69fc2a09.png)
+[Contexto 5](../../assets/originals/9d50ce8d5212dd0c3651c6187945f7533139979e21985fb4ad059deb8b44c1b8.png)
+[Contexto 6](../../assets/originals/4674b0c89503801ac9c770c65e617a9d3ffd2f734baf71422ba2d04e95a2b83e.png)
+[Contexto 7](../../assets/originals/023cad57c51ed26e627ebe79a93feda1f7ada5871f82f1fd8f6d8920412fd2bd.png)
+[Contexto 8](../../assets/originals/6a6626920fcbbc2fdb37cf38e8fcb185025a45f2783a045a20ff85ce0f0299d1.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/c344b8917c498d7060086fe59c0878a3a5c23f3788d5b44080be1d1efe79ea7c.png)
+
+```text
+Carlinda, [2026.12.22 17:17]
+[ Foto ]
+
+Carlinda, [2026.12.22 17:17]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+igor nascimento, [2026.12.22 17:20]
+[ Foto ]
+
+igor nascimento, [2026.12.22 17:20]
+Que maravilha
+
+Mauro Silva, [2026.12.22 17:20]
+Onde fica este painel publicitário
+
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+
+TIMI, [2026.12.22 17:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e0bd2050af83879ca6bee026682f7e52ec398ffb06200ba314f8d115341bf83f.png)
+[Contexto 2](../../assets/originals/61f772ad3154096411d4e09442f7246bf5fc3b043b7f2e1a22615b0c767e537c.png)
+[Contexto 3](../../assets/originals/ba5f292af57394944d04bf5642e4ac065a0c6407e8898efbbbbfd714c0dd4c91.png)
+[Contexto 4](../../assets/originals/a840a5c7fed6f4018143048fd9d72f2fc51b9ee872b2657613fd6e09e7c617da.png)
+[Contexto 5](../../assets/originals/9db7e25bd11ff3c17edede00d17928ba921e3e99dd4d8ac6eb34132cc15cc5e5.png)
+[Contexto 6](../../assets/originals/82f2d26e8b1a84d99a58a07eb5d301377ce282de715f46aeae59af84ce88c1bc.png)
+[Contexto 7](../../assets/originals/94ec28e58d0396926287c29e9457af42f84098ffac2eeb7f6e7d3598d47ba070.png)
+[Contexto 8](../../assets/originals/c344b8917c498d7060086fe59c0878a3a5c23f3788d5b44080be1d1efe79ea7c.png)
+
