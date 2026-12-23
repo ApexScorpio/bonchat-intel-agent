@@ -1156,3 +1156,202 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f7bed37ce77b6a9b5c57bf191c960a501f9f0159dbe278219f1f16ce3bd9d271.png)
 [Contexto 8](../../assets/originals/f580f86e9e72d205dbc82f9616295823992c121a5e3841f0f486c53b89996052.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/c68fd087208cc187849afd0ae9508abe01cd8cd2ddbf58f778ab8a53c1b45838.png)
+
+```text
+Yolanda, [2026.12.22 18:53]
+[ Foto ]
+
+Rodrigo, [2026.12.22 18:57]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 19:02]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 19:02]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Preparem antecipadamente fundos suficientes, para evitarem perder o horário de compra.
+
+anderson, [2026.12.22 19:02]
+ja saio o código da tarde
+
+Anna, [2026.12.22 19:02]
+Acho que não saiu ainda
+
+ingrid, [2026.12.22 19:02]
+Ainda não saiu
+
+anderson, [2026.12.22 19:03]
+ok boa tarde
+
+anderson, [2026.12.22 19:03]
+aguardando
+
+Cristiane, [2026.12.22 19:07]
+Código
+
+cris, [2026.12.22 19:11]
+Já abriu pra compra o colete
+
+carloesrr79, [2026.12.22 19:16]
+boa noite
+
+Pires Dos Santos, [2026.12.22 19:16]
+Olá a todos! Sou a Engracio.
+
+Hoje, consegui ajudar o meu colega de equipa Suzana a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Debora Soares, [2026.12.22 19:21]
+938432
+
+iza, [2026.12.22 19:23]
+diz q esse código não existe
+
+carlos, [2026.12.22 19:24]
+Código colocar bicicleta pra rodar
+
+mariocosta, [2026.12.22 19:25]
+938432
+
+elizangela luz, [2026.12.22 19:25]
+O meu deu certo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f580f86e9e72d205dbc82f9616295823992c121a5e3841f0f486c53b89996052.png)
+[Contexto 2](../../assets/originals/71a35df947d94838410ff9b3d6a1db3c4e067e72224284cdd93a222ec8615b68.png)
+[Contexto 3](../../assets/originals/bb6f8025860603dbea05211501e317566ab7c458dea6f4f5c7a912eff3452f9f.png)
+[Contexto 4](../../assets/originals/c6c8c85fd1f61c28cb9756f0f26195baa150e2a377bd33ff41572f8834c16a7f.png)
+[Contexto 5](../../assets/originals/3af7852a47b9c8fecef6f1efc74080fb9df968454812bf3a0a4a316d46047608.png)
+[Contexto 6](../../assets/originals/11cadf2d3253fdb32d5bac894fac7a2a15fd036a2e0dee8ddbabb12bfdb5d2b4.png)
+[Contexto 7](../../assets/originals/e868ec2edf9caa3ca7d444bd1493b0836c3e3e8bff90773a6e679fd27c21d125.png)
+[Contexto 8](../../assets/originals/c68fd087208cc187849afd0ae9508abe01cd8cd2ddbf58f778ab8a53c1b45838.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/f3fbcddb716307049da9b9ae19134c5dd60d72d7fe294b7958654abd7876564b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.22 17:58]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Preparem antecipadamente fundos suficientes, para evitarem perder o horário de compra.
+
+Ferr.:, [2026.12.22 18:04]
+Show
+
+Daniela, [2026.12.22 18:17]
+[ Foto ]
+
+Victor De Avila, [2026.12.22 18:18]
+Conta carregada! Esperando as 20h 🙏🏻
+
+Vailavai, [2026.12.22 18:20]
+se nao alterou pois sera 123456 se nao der experimente a senha de inscricao ou entao altere para uma que nao se esqueça
+
+Renata, [2026.12.22 18:25]
+Obrigada
+
+Garcia, [2026.12.22 18:31]
+fiz agora transferencia da OKX para o mall mas ainda não chegou..é normal a demora?
+
+Vailavai, [2026.12.22 18:35]
+Nao nao demora muito ja verificou se saiu da conta e tb se ja entrou na carteira timi mall
+
+Vailavai, [2026.12.22 18:37]
+Tambem recebeu dois codigos para dar autorizacao assim que se der autorizacao dali a uns segundos entra na pasta
+
+Bianca, [2026.12.22 18:38]
+[ Foto ]
+
+MrPereira, [2026.12.22 18:39]
+código  da tarde onde acho
+
+Debora Soares, [2026.12.22 18:40]
+Acredito que as 19:00 no 13
+
+Rodrigo, [2026.12.22 18:43]
+Pra cima
+
+Anna, [2026.12.22 18:48]
+Código da tarde ainda não saiu
+
+Bettencourt, [2026.12.22 18:51]
+ok
+
+Yolanda, [2026.12.22 18:53]
+[ Foto ]
+
+Rodrigo, [2026.12.22 18:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd16f34124ca315a764473f8223f0ce5306a501566b44a829b2726b223e96438.png)
+[Contexto 2](../../assets/originals/0908760cbf56d6df889757dbccfa94b1eae16bae14db79dd45aa85b55894f731.png)
+[Contexto 3](../../assets/originals/ac05844d746db17afb99616a05eea4ad6207adb28cf7555699c66c5dab1a71ca.png)
+[Contexto 4](../../assets/originals/5b543be5d792bdcf021f776bd2f9c2e9d0d02f4f5ca4583df8208cc7fa898e0d.png)
+[Contexto 5](../../assets/originals/0dea523cc1ad1c121df58c56b2a7c46b2babf4fcb24569125240119e35627211.png)
+[Contexto 6](../../assets/originals/97ef3e33938e59febbe2a449ed565309c0990f859869e3cff2ff6ac22f681873.png)
+[Contexto 7](../../assets/originals/eff00a26751335d56cf31423c7d86cc6663ff09d661ef5218176dc4d93defd99.png)
+[Contexto 8](../../assets/originals/f3fbcddb716307049da9b9ae19134c5dd60d72d7fe294b7958654abd7876564b.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/8ffe85d7a5090d916fe7efac30557f8d4c2ca098677c8d668a659d7564e0f50b.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.22 17:48]
+[ Vídeo ]
+
+Ferr.:, [2026.12.22 17:50]
+M muito top
+
+Elisa, [2026.12.22 17:50]
+[ Foto ]
+
+Ferr.:, [2026.12.22 17:50]
+[ Foto ]
+
+Ferr.:, [2026.12.22 17:50]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 17:58]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 17:58]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Preparem antecipadamente fundos suficientes, para evitarem perder o horário de compra.
+
+Ferr.:, [2026.12.22 18:04]
+Show
+
+Daniela, [2026.12.22 18:17]
+[ Foto ]
+
+Victor De Avila, [2026.12.22 18:18]
+Conta carregada! Esperando as 20h 🙏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3fbcddb716307049da9b9ae19134c5dd60d72d7fe294b7958654abd7876564b.png)
+[Contexto 2](../../assets/originals/abec2c712c0f010876bfb0cf8c57b8a1784a36b2624b5b705b7b949026e32e46.png)
+[Contexto 3](../../assets/originals/9a298cac5a361531cd2ea562e5beb3c4cdf632ec3c03751b5c0db9c07711d012.png)
+[Contexto 4](../../assets/originals/d8f582baae3a531cbd087e83428d68c45c223f46880e16c9d07d4f8e5cbb144c.png)
+[Contexto 5](../../assets/originals/f607d0b6bfcf45cebff34adc9787f4e721661f4a4cea2ba4f69faa5c93ed1474.png)
+[Contexto 6](../../assets/originals/7aa731ab4662f54c5077cd019ab86a63629c44253896b74d66d60000db71aa36.png)
+[Contexto 7](../../assets/originals/25fd7fb8f29e57c322fd3e6049c9768c12c75793faf76c59f9d4aa271d1118aa.png)
+[Contexto 8](../../assets/originals/8ffe85d7a5090d916fe7efac30557f8d4c2ca098677c8d668a659d7564e0f50b.png)
+
