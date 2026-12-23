@@ -385,3 +385,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2e32b812e7faba00e6a6ef16a1a6169a72348375baf71b0f8a8f5228905e3bfd.png)
 [Contexto 8](../../assets/originals/dc986655621346b7fafda03213355b9537550f22720dd23c0a99a3e99b599410.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/12093bab6a1b019791a1d5a71b6305b15d276afd5b3be2dd3bea39a33dbbb711.png)
+
+```text
+Selma Flor., [2026.12.22 20:03]
+[ Foto ]
+
+gilliardsoares, [2026.12.22 20:07]
+[ Foto ]
+
+Albertina, [2026.12.22 20:09]
+[ Foto ]
+
+Pedro Tomas, [2026.12.22 20:10]
+Theodore melhor Gestor para sempre
+
+jackson junio silva, [2026.12.22 20:10]
+Boa noite!!
+
+svitlana, [2026.12.22 20:11]
+❤️❤️❤️
+
+svitlana, [2026.12.22 20:12]
+❤️❤️❤️
+
+Leituga, [2026.12.22 20:20]
+Parabéns. É bem merecido.
+
+Neto, [2026.12.22 20:26]
+boa noite
+
+António Gomes, [2026.12.22 20:37]
+[ Foto ]
+
+Quintino, [2026.12.22 20:39]
+[ Foto ]
+
+maria quintinhas, [2026.12.22 20:42]
+.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc986655621346b7fafda03213355b9537550f22720dd23c0a99a3e99b599410.png)
+[Contexto 2](../../assets/originals/a3d8bb99392340e37e0059622c18fcc262f38d3443317514352a6e62c100f2ae.png)
+[Contexto 3](../../assets/originals/b2dd2437c66a15568333b5e3ab7ebda325340fc728550f65ca645fa2d4d62115.png)
+[Contexto 4](../../assets/originals/7b8391025fd8f961f3d601282153a0fac8f75145987b2345d64c902371d44ac5.png)
+[Contexto 5](../../assets/originals/3b7954b3bac4cfb5ea86b4eabf0b3943f41c36f0634bcb11bd4e35e32c9aab16.png)
+[Contexto 6](../../assets/originals/94c074bfed926afce6ea087d5ae2ada5bd5c5a17308c68ad6e07673d1b8a3867.png)
+[Contexto 7](../../assets/originals/332f41e239da6ff163a058e578febda0d286482eca80ba02379e9eead3379768.png)
+[Contexto 8](../../assets/originals/12093bab6a1b019791a1d5a71b6305b15d276afd5b3be2dd3bea39a33dbbb711.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/c8ec9bb22da8b08f6db63722e06d76f51e861866adc97fd8dba2cdbdc7a9f7d8.png)
+
+```text
+rselingardi, [2026.12.22 19:57]
+[ Foto ]
+
+Fortunato, [2026.12.22 20:00]
+[ Foto ]
+
+JE Castanheira, [2026.12.22 20:01]
+[ Foto ]
+
+Fortunato, [2026.12.22 20:01]
+Agradeço à TIMI e ao James o melhor gestor do ano 2026 e os anos vindouros! Grato
+
+Selma Flor., [2026.12.22 20:03]
+[ Foto ]
+
+gilliardsoares, [2026.12.22 20:07]
+[ Foto ]
+
+Albertina, [2026.12.22 20:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/12093bab6a1b019791a1d5a71b6305b15d276afd5b3be2dd3bea39a33dbbb711.png)
+[Contexto 2](../../assets/originals/4ae6cb4dd2f59d2c271cd7bca135259142a2e3f076164b03759da41f102544e9.png)
+[Contexto 3](../../assets/originals/5a28774489cdad41a44d77e9e8f54c3e8121957fb99bb8e19cd07b03af83399d.png)
+[Contexto 4](../../assets/originals/218c12f2dee84cd7365b20ffaf9d407b5c4b157c5893314da027f1477816e05f.png)
+[Contexto 5](../../assets/originals/810c0fa486b99aebe29159697dd6e1cb697735b0634297ac2361cb3ae702226d.png)
+[Contexto 6](../../assets/originals/43a9fbebecbdbb8149e12f56f2338a633d71019f5fbfad81765d4fa7b2b2c234.png)
+[Contexto 7](../../assets/originals/e71f8865d9728262cc99577a54c1729a201df8c7e9490835a05118f290ca5b3b.png)
+[Contexto 8](../../assets/originals/89f5c6648be31e88211d807b22474c6c01d067a07fa1f282d671de55d0fda230.png)
+[Contexto 9](../../assets/originals/c8ec9bb22da8b08f6db63722e06d76f51e861866adc97fd8dba2cdbdc7a9f7d8.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/9cfddaca68ef7b14a5b34da36d86287eb822330f81cb80603e344c71fce4adad.png)
+
+```text
+Gicu, [2026.12.22 19:51]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.22 19:52]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.22 19:53]
+[ Foto ]
+
+Marco Cattoi, [2026.12.22 19:53]
+fu un buon lavoro
+
+sirlene, [2026.12.22 19:54]
+Eu apoio o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano. juntos somos mais fortes 💪 🏆🏅💎
+
+Selma Flor., [2026.12.22 19:56]
+[ Foto ]
+
+rselingardi, [2026.12.22 19:57]
+[ Foto ]
+
+Fortunato, [2026.12.22 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c8ec9bb22da8b08f6db63722e06d76f51e861866adc97fd8dba2cdbdc7a9f7d8.png)
+[Contexto 2](../../assets/originals/b0b0b34cbc2f3b959f04d0fc6f013475bff14300c2f9c4b2ffa80d77480418c1.png)
+[Contexto 3](../../assets/originals/765e7f96021c1bfbd99c6aad6fcbce8f14e90a756476cc40ce4dd3ce3788b498.png)
+[Contexto 4](../../assets/originals/a0c1b174cb9226149560320225fd80ba504c1712cd213e124e5c2ea2778d4f42.png)
+[Contexto 5](../../assets/originals/368dce602efd85a52d86638ec0b481e7ca5d3e86ffc27a48393ee8676f30fb6e.png)
+[Contexto 6](../../assets/originals/f0ca5cbacdc8c9e0df0e113fb888bf7ac314ed2e49ef92cfc87ab54a049739a8.png)
+[Contexto 7](../../assets/originals/497b53f20e0260dd247010f6f42971f2c2c283909eaf3dde980f97d0f7be7baa.png)
+[Contexto 8](../../assets/originals/9cfddaca68ef7b14a5b34da36d86287eb822330f81cb80603e344c71fce4adad.png)
+
