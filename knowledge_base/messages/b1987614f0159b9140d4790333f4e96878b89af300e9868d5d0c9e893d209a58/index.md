@@ -18511,3 +18511,233 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7723f75f9d78163d3c637fed80bc6b85aa387c3cdd14c23af5d5cb663101b0f9.png)
 [Contexto 8](../../assets/originals/b166700968147002a3a65554cf57b176618d4234b1c60304e29ed0895c3feea6.png)
 
+## Bloco 320
+
+[Imagem de contexto](../../assets/originals/0d4cce4d95653496e39f9b8b40757b1a018f3735caeb14b6a1fe20f575bb2215.png)
+
+```text
+Faleiro, [2026.12.22 11:28]
+meu  tá funciona
+
+Jessica, [2026.12.22 11:28]
+[ Foto ]
+
+Jessica, [2026.12.22 11:29]
+o meu também não dá
+
+Jessica, [2026.12.22 11:29]
+Também estou com problemas para digitar o código
+
+taci, [2026.12.22 11:29]
+O meu não nem nem por o site nem por o aplicativo
+
+rayane, [2026.12.22 11:29]
+bom dia
+
+Natasha, [2026.12.22 11:29]
+Acho que é um problema da tua rede.
+
+Aline, [2026.12.22 11:29]
+Nenhuma mensagem para ler
+
+Robin, [2026.12.22 11:29]
+bom dia
+
+edu, [2026.12.22 11:29]
+Cade os adm ??
+
+Natasha, [2026.12.22 11:29]
+Devias sair, atualizar a rede e depois voltar a entrar.
+
+Emy, [2026.12.22 11:29]
+[ Foto ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.22 11:29]
+«Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano».💪🙏🥳
+
+cremilda, [2026.12.22 11:30]
+Mesmo com o novo link não está dando
+
+Lucas, [2026.12.22 11:30]
+Pelo site também não dá
+
+wilma, [2026.12.22 11:30]
+O código
+
+marcela, [2026.12.22 11:30]
+bom dia
+
+Aline, [2026.12.22 11:30]
+Impossível ser problema na rede. O problema é geral
+
+Nelson Ramos, [2026.12.22 11:30]
+estranho a minha esta andar
+
+Aguilar, [2026.12.22 11:30]
+[ Foto ]
+
+marcela, [2026.12.22 11:30]
+a minha está ok
+
+Leticia, [2026.12.22 11:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c4f40c429f6ff1075915937df6018603d4a73e810b4fc076b0a065431f0eacae.png)
+[Contexto 2](../../assets/originals/1ce9389e11cb32319ae939e79f0bb6be1a0c93b3ccb710106ab594c7fc6b1bfc.png)
+[Contexto 3](../../assets/originals/effa92500d7b17fcf4df731bc229dd45928f26f52bacae67f9a5acde5f941206.png)
+[Contexto 4](../../assets/originals/1e9ccb309a47588b67ce290e6dbe73bf0d7ec912cf50fe96652841e5cd557ad2.png)
+[Contexto 5](../../assets/originals/9c76bdb5216a406ad8cec62f14c3d325d2256466ad2ea5d88da8be5c2f369d59.png)
+[Contexto 6](../../assets/originals/90dcee59a573163272cdb0957bc7815cb9a6d737a862786a9cfc76562db3aa5e.png)
+[Contexto 7](../../assets/originals/53aac9d2233692018eddfabfbf3b2ec71008f4fd5259948693a2f8e8907ac06b.png)
+[Contexto 8](../../assets/originals/074750483a828ba5b2fb677b708aa86454f7611210f8e486d0c1b8e303212f36.png)
+[Contexto 9](../../assets/originals/0d4cce4d95653496e39f9b8b40757b1a018f3735caeb14b6a1fe20f575bb2215.png)
+
+## Bloco 321
+
+[Imagem de contexto](../../assets/originals/f181aed5699a8eb5d2c197cb51665bd942717c74a8b038e6fe1167feaf91f3aa.png)
+
+```text
+mariocosta, [2026.12.22 11:27]
+Terás mensagens para lêr??
+
+nikolly, [2026.12.22 11:27]
+bom dia
+
+gabi, [2026.12.22 11:28]
+https://timilqe.com/
+
+Carlos Cruz, [2026.12.22 11:28]
+Bom dia
+
+Natasha, [2026.12.22 11:28]
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Juanito, [2026.12.22 11:28]
+[ Foto ]
+
+dju, [2026.12.22 11:28]
+[ Foto ]
+
+Juanito, [2026.12.22 11:28]
+Estou com problemas no no site
+
+Faleiro, [2026.12.22 11:28]
+meu  tá funciona
+
+Jessica, [2026.12.22 11:28]
+[ Foto ]
+
+Jessica, [2026.12.22 11:29]
+o meu também não dá
+
+Jessica, [2026.12.22 11:29]
+Também estou com problemas para digitar o código
+
+taci, [2026.12.22 11:29]
+O meu não nem nem por o site nem por o aplicativo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d4cce4d95653496e39f9b8b40757b1a018f3735caeb14b6a1fe20f575bb2215.png)
+[Contexto 2](../../assets/originals/37301a75ff6e9f9449e81aaa91e4f1880ab2f8abb04011d427c340507bb281c1.png)
+[Contexto 3](../../assets/originals/e076116820e2d5a654f20d3c06b9c8d8cea68099532f05ff202c6c13d9eb5778.png)
+[Contexto 4](../../assets/originals/ede446c705651025a0e2d7625a604bed0d4e0fa274786d6501594aeac770f5cf.png)
+[Contexto 5](../../assets/originals/b5861ed6f3b3b6f59e6c44e571205f0080bb3eee591b7a5e95a267fadfe066f1.png)
+[Contexto 6](../../assets/originals/b4b596c2f4def4319989088584c2265293a66feb1fa699894deba9d2277cfa02.png)
+[Contexto 7](../../assets/originals/654fdfc7212fdca8d63ccd46864a80b2511af2ea2f5ce9078a10ca68e479412e.png)
+[Contexto 8](../../assets/originals/f181aed5699a8eb5d2c197cb51665bd942717c74a8b038e6fe1167feaf91f3aa.png)
+
+## Bloco 322
+
+[Imagem de contexto](../../assets/originals/bc886620f2dff11d6ac7cba922d01f74db0ac843d7f2c1e2a033b5668b5a135a.png)
+
+```text
+Luh Ramirez, [2026.12.22 11:25]
+[ Foto ]
+
+Amiar, [2026.12.22 11:26]
+Parabéns pela iniciativa de apoio à comunidade em Goiás.
+
+jessica, [2026.12.22 11:26]
+Bom diaaa
+
+jessica, [2026.12.22 11:26]
+Ficou lindo o app
+
+Luh Ramirez, [2026.12.22 11:26]
+Bom dia! Não estou conseguindo colocar o código já que fica assim
+
+taci, [2026.12.22 11:26]
+O meu também não está a dar
+
+noelia, [2026.12.22 11:26]
+bom dia, está muito natalício
+
+Patricia Madeira, [2026.12.22 11:26]
+Bom dia a todos eu introduzi o código com sucesso 🙏
+
+Anderson Felipe, [2026.12.22 11:26]
+O meu tbm está com esse problema
+
+soares, [2026.12.22 11:26]
+Olá, bom dia , passo para perguntar se alguém sabe o motivo que o aplicativo não deixa colocar o código para desbloquear o equipamento?
+
+Camuenho, [2026.12.22 11:27]
+Aplicativo n funciona
+
+Lucas, [2026.12.22 11:27]
+Alguém pode enviar o link do site ?
+
+balde, [2026.12.22 11:27]
+bom a todos
+
+Anabela, [2026.12.22 11:27]
+[ Foto ]
+
+Aline, [2026.12.22 11:27]
+Estou com problemas para inserir o código também
+
+Mungongo, [2026.12.22 11:27]
+[ Foto ]
+
+mariocosta, [2026.12.22 11:27]
+Terás mensagens para lêr??
+
+nikolly, [2026.12.22 11:27]
+bom dia
+
+gabi, [2026.12.22 11:28]
+https://timilqe.com/
+
+Carlos Cruz, [2026.12.22 11:28]
+Bom dia
+
+Natasha, [2026.12.22 11:28]
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Juanito, [2026.12.22 11:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f181aed5699a8eb5d2c197cb51665bd942717c74a8b038e6fe1167feaf91f3aa.png)
+[Contexto 2](../../assets/originals/0ebd430934c9981e2fca672549d896b508ea96be816f7ff35e1fb794c77c0229.png)
+[Contexto 3](../../assets/originals/d2c52dfcff626e77fafd593dddcc331e4e083aa9111dfc30c764926fe2dbb8d6.png)
+[Contexto 4](../../assets/originals/be2412e2ce2da6fc84d3f878a8de761798b86ee8a4d999430e544d90c143cf85.png)
+[Contexto 5](../../assets/originals/690d844c0cf43507e2918453b9405656ea48e28f26a47a108524f7fa0f1245c1.png)
+[Contexto 6](../../assets/originals/68de94036be10f389d4d30d63ed63bc07c37ab3edb48c7abe234a1d5ec140f1f.png)
+[Contexto 7](../../assets/originals/506ca27b21441ac82ae1d357e9b8aed67b39e395e5b8046daaef143715fe3cbd.png)
+[Contexto 8](../../assets/originals/bc886620f2dff11d6ac7cba922d01f74db0ac843d7f2c1e2a033b5668b5a135a.png)
+
