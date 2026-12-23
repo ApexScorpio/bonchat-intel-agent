@@ -5071,3 +5071,130 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6764f6ae0f451e2de1e74619c9ed04d554d333e7de5752398d7979115b3571d0.png)
 [Contexto 8](../../assets/originals/768f4c3491f23ae4143ea5eff00be68fb6fd877df7d1428d2cf048ef66376d4e.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/83518205774d8996b1a6a05ba941689791e0824ad35c9bac3893467e25969877.png)
+
+```text
+Pedrosuker, [2026.12.22 18:49]
+[ Foto ]
+
+MBarber, [2026.12.22 18:49]
+Muita bom 👏👏🥳🥳
+
+Maria, [2026.12.22 18:50]
+[ Foto ]
+
+Lorenzo, [2026.12.22 18:50]
+[ Foto ]
+
+Lorenzo, [2026.12.22 18:50]
+Olá a todos! 👋😊
+Sou o Lorenzo🎉 Hoje consegui recrutar 1 novo membro para a equipa🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+
+O meu amigo recebeu 3 dias de direito de utilização do T4: 30 + 30 + 30 = 90
+
+Agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+TIMI, [2026.12.22 18:51]
+[ Foto ]
+
+TIMI, [2026.12.22 18:51]
+Curiosidade: 🎄 O jantar de Natal é uma boa oportunidade para partilhar e dialogar.
+Durante o período natalício, muitas pessoas terminam o trabalho e desfrutam das férias, tendo também mais tempo para se reunirem com familiares e amigos.
+Este é, pois, o momento ideal para organizar pequenos jantares, reforçar laços e alargar o círculo social.
+Podem combinar com 3 a 5 amigos um jantar conjunto, partilhar as vossas experiências na TIMI e dar-lhes a conhecer que aderir à TIMI pode ajudar a obter um rendimento estável e a melhorar a vida.
+🔴 A TIMI apoia a realização de atividades de jantar por parte de todos; quanto às despesas relevantes, podem contactar o vosso gerente para solicitar o respetivo reembolso.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/768f4c3491f23ae4143ea5eff00be68fb6fd877df7d1428d2cf048ef66376d4e.png)
+[Contexto 2](../../assets/originals/c266cd4857f18f9b70089a1f1af0e75a9791a7b7f8165f050161b854dbc7ad4e.png)
+[Contexto 3](../../assets/originals/e85cb026a189729334c5a39c0717ebeb86e9b2d49abf74bce1297cd4f8b982fa.png)
+[Contexto 4](../../assets/originals/28c9f6fe9dbb7b1082cc20d76942c43bef187695f248f3d70180f3ac61cd6b90.png)
+[Contexto 5](../../assets/originals/7c084e551227d791c8163bfff97dc10ed9a0b0ac8a5bdcbf73efa01c787481d6.png)
+[Contexto 6](../../assets/originals/562cceb577efa3fee3de08c685c63f77b58364282599b5ef1d80f00e11d8438c.png)
+[Contexto 7](../../assets/originals/8c366c360d054ee19a50b3f8b4c15923bfbf241eea394eddd7f210e7fb60903a.png)
+[Contexto 8](../../assets/originals/83518205774d8996b1a6a05ba941689791e0824ad35c9bac3893467e25969877.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/3a373a312dfde5613615536193edf6d3a9322890dee48b13f70a8cda5c35e244.png)
+
+```text
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Carlinda, [2026.12.22 18:47]
+Aline fizeste mesmo um trabalho muito bonito 😍👏🏻👏🏻
+
+Raquel Raimundo, [2026.12.22 18:47]
+Muitíssimo obrigado Fernando e João Cruz por me acompanhar, por representarem a TIMI muito bem  em uma televisão como a Record Europa 🤝🚀
+
+Jose, [2026.12.22 18:49]
+[ Foto ]
+
+Pedrosuker, [2026.12.22 18:49]
+[ Foto ]
+
+MBarber, [2026.12.22 18:49]
+Muita bom 👏👏🥳🥳
+
+Maria, [2026.12.22 18:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83518205774d8996b1a6a05ba941689791e0824ad35c9bac3893467e25969877.png)
+[Contexto 2](../../assets/originals/a8cce01f3f5934d2989c2c85c0dbaba19c8571e44d8a7bb836a95ca6de8ed6e2.png)
+[Contexto 3](../../assets/originals/ad53da562a54a620038445f2d6cc8f41542064cb118f56febd290bfc03f445c3.png)
+[Contexto 4](../../assets/originals/946af4151bf565cbcc2fb0f588166fc630c49a1ae16a3bf007f5954389945c52.png)
+[Contexto 5](../../assets/originals/a1bb631e74e2c2a797d78bda9d2f0ea30fbd195a1047d9c08df9c8a66489fb34.png)
+[Contexto 6](../../assets/originals/a93836d6fbf87b150bd6fa3914763e55a636c440d06f952eb592ea7c1dfc7c51.png)
+[Contexto 7](../../assets/originals/f613a50c4691fed5f44d85c38314c604051ac3ea95185316806dca4d27f3b365.png)
+[Contexto 8](../../assets/originals/3a373a312dfde5613615536193edf6d3a9322890dee48b13f70a8cda5c35e244.png)
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/33da2d611babdae4203508f3fad925fec7df5f51451e46f5fafa9de4818cb689.png)
+
+```text
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Carlinda, [2026.12.22 18:47]
+Aline fizeste mesmo um trabalho muito bonito 😍👏🏻👏🏻
+
+Raquel Raimundo, [2026.12.22 18:47]
+Muitíssimo obrigado Fernando e João Cruz por me acompanhar, por representarem a TIMI muito bem  em uma televisão como a Record Europa 🤝🚀
+
+Jose, [2026.12.22 18:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31b00761cf737b0d118e5547c10572f037f38fdb4198598cf7284b636c2eace9.png)
+[Contexto 2](../../assets/originals/299982285734047ff493c4457a679698547e4a765dec67114c9586efc08b0618.png)
+[Contexto 3](../../assets/originals/f64c67e16393b1b7f48cf8ab0a8d2e868745c1d688205ce8bd72ef502e9c1098.png)
+[Contexto 4](../../assets/originals/15edd78b3f20cd2021f0bc9e6dbc06db8b16f3588666c29f7c1e89b2020b0534.png)
+[Contexto 5](../../assets/originals/6563b3cd11ff0fa1a7ac434f690fb1b5169273260b4f1231869460fd19609845.png)
+[Contexto 6](../../assets/originals/8d6e47346c233103574c0e354e0eda708be59c7d5e74d6cbe04d49f851d7a157.png)
+[Contexto 7](../../assets/originals/b142f63fcac443a849491aec369462cc470c785cc79075e31081277f9b7b2ce0.png)
+[Contexto 8](../../assets/originals/33da2d611babdae4203508f3fad925fec7df5f51451e46f5fafa9de4818cb689.png)
+
