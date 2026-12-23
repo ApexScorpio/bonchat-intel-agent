@@ -6258,3 +6258,138 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/454580b5d8f91638eea535a8325c87e4c8a4d297dbf40f9d1bd3cc6557219230.png)
 [Contexto 8](../../assets/originals/ce8bbaad5d36448926c6b5802ab74c8da53265b9a3ff814311730a96deb1ee38.png)
 
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/a80955fa4b7a18de5540cc7b5c4272ee261d92dca4fe0249b5b707755dade573.png)
+
+```text
+Silvia Marjineanu, [2026.12.22 19:52]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.22 19:53]
+[ Foto ]
+
+Ana Mar, [2026.12.22 19:54]
+[ Foto ]
+
+Odália, [2026.12.22 19:55]
+Eu ainda não tenho o que contar
+
+Selma Flor., [2026.12.22 19:55]
+[ Foto ]
+
+Algarvio29, [2026.12.22 19:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac6189c4894741c7861045afe18e697eb71217b29c10b122ec4aa3f66bc3a205.png)
+[Contexto 2](../../assets/originals/b9b0ffdb4ae51ba61da65155273f4a5a5dea43e7b5c43e7487296d4a083d2853.png)
+[Contexto 3](../../assets/originals/065c59fd3217a06c4a136188243e803db3f433302d080ce172d716d9852e2e7e.png)
+[Contexto 4](../../assets/originals/ee0128cc7b1984af998ef78f8cf18bddec10505991d30c00f49636d7088aa4e9.png)
+[Contexto 5](../../assets/originals/293df2268e0b08be56b57aac0c469009afe16b72b378b926b227b938a9d8f3fc.png)
+[Contexto 6](../../assets/originals/8099c2e4e52fe6d4019522f6a854cf6dccf8beda2949f21329690746cb48e5f1.png)
+[Contexto 7](../../assets/originals/2126657aceb3614b5e5cc7f89cbddb56efd2b626138d2f53b841cdbe0568a8cc.png)
+[Contexto 8](../../assets/originals/a80955fa4b7a18de5540cc7b5c4272ee261d92dca4fe0249b5b707755dade573.png)
+
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/e949c1f1412b497e909c0f2e50cb5850f77a5458495523503b9f7b5d2c502b75.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.22 19:49]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌 Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Preparem antecipadamente fundos suficientes, para evitarem perder o horário de compra.
+
+📌📌📌A compra começa dentro de 10 minutos.📌📌📌
+
+Elena Marjineanu, [2026.12.22 19:49]
+[ Foto ]
+
+Gicu, [2026.12.22 19:51]
+[ Foto ]
+
+Aliona, [2026.12.22 19:52]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.22 19:52]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.22 19:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0e2ac492e6c2764fdbeb11bee6d64037f3299227b1df3dcc5440680620bb8c6d.png)
+[Contexto 2](../../assets/originals/1a01884db0412b8f8b411db3a0ebcb8b11a755a003a64214bc8614afe4b657b1.png)
+[Contexto 3](../../assets/originals/e40a143a665b94c93db20819da117b2888cf7e41b9c83080b963bfaec297f87c.png)
+[Contexto 4](../../assets/originals/927613473fc2b229994fa65c16ee521799500d695f65c7f39a38a764f88b3dc8.png)
+[Contexto 5](../../assets/originals/f1fafdf652132e9b5044294eee8f87057eafaf3938b3bd5bad7ebc50398ed546.png)
+[Contexto 6](../../assets/originals/4626265de883858bc366504ba49d8f8042cdf352ce75074d16cea2543a90086d.png)
+[Contexto 7](../../assets/originals/1ab38d3808385ecc2ca11d699b29a12809c981edc64deec6b4557a5a01039e30.png)
+[Contexto 8](../../assets/originals/e949c1f1412b497e909c0f2e50cb5850f77a5458495523503b9f7b5d2c502b75.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/45a090106ce09a49d8505aae76b1c10dce5e15cf7fb7f7f3e32f2a4ef79f2f8d.png)
+
+```text
+ana martins, [2026.12.22 19:49]
+Hoje à noite, às 19h30, teremos uma transmissão em direto especial, com uma entrevista exclusiva a João Cruz — o proprietário da primeira loja 4S da TIMI!
+
+Esta é uma oportunidade de conhecer de perto a experiência de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+📌 Horário da transmissão em direto: 22 de dezembro de 2026 (terça-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+ana martins, [2026.12.22 19:49]
+[ Foto ]
+
+ana martins, [2026.12.22 19:49]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+ana martins, [2026.12.22 19:49]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 19:49]
+🔥 Atenção, parceiros: as 200 vagas de hoje já foram todas preenchidas. Os parceiros que não conseguiram comprar devem preparar fundos suficientes e aguardar hoje às 20h00 para voltar a participar na compra.
+
+📌 Este pacote de boas-vindas para novos membros destina-se apenas a utilizadores que nunca compraram um pacote na loja TIMI.
+
+📌📌📌 Pedimos também a todos os parceiros que tenham em atenção que esta noite é a última vez para este pacote de boas-vindas. Preparem antecipadamente fundos suficientes, para evitarem perder o horário de compra.
+
+📌📌📌A compra começa dentro de 10 minutos.📌📌📌
+
+Elena Marjineanu, [2026.12.22 19:49]
+[ Foto ]
+
+Gicu, [2026.12.22 19:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e949c1f1412b497e909c0f2e50cb5850f77a5458495523503b9f7b5d2c502b75.png)
+[Contexto 2](../../assets/originals/836ab2afe76dc357d9c029f37cc82adc9802670bb7519be59c75d639212d51ef.png)
+[Contexto 3](../../assets/originals/0fd13efbcdbc7f03af93cf7016e1d6ac536b07417f39675965b46279d4673727.png)
+[Contexto 4](../../assets/originals/8fa0a8142ab209c114b2b5c666a81ac8c95f59cfbae5908b1d092000bfceebb2.png)
+[Contexto 5](../../assets/originals/fd73d9570b721738d2b34213e69416a20cd0f18f288db01ccac75a23f6a428d7.png)
+[Contexto 6](../../assets/originals/1efd087a4ba34422c4e2601dea579103f216a6fa03953dd1581abe65c5d4ffa9.png)
+[Contexto 7](../../assets/originals/fffc74c5ceef06cc22d74d910190e7fd3ef7a15d35bc5062c20bc1ccc6f52376.png)
+[Contexto 8](../../assets/originals/45a090106ce09a49d8505aae76b1c10dce5e15cf7fb7f7f3e32f2a4ef79f2f8d.png)
+
