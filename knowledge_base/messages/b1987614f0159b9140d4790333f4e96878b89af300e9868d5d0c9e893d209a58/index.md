@@ -11866,3 +11866,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/77ed795a1bd472664f42789709b4d63f0022a2046b9d8cc55b0b2fb000681d3a.png)
 [Contexto 8](../../assets/originals/a0118e52277bcc69da24c4fb7f637e0961f31953dfb1c6d5ae18382e06d2e7b6.png)
 
+## Bloco 202
+
+[Imagem de contexto](../../assets/originals/10d701aadd3afee1879f530fc3e581a8875a38389c2071644a5e5004e6c0886e.png)
+
+```text
+Simoes1974, [2026.12.22 13:22]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:22]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:22]
+[ Foto ]
+
+Junior, [2026.12.22 13:22]
+[ Foto ]
+
+Eduardo Pita, [2026.12.22 13:22]
+[ Foto ]
+
+Eduardo, [2026.12.22 13:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fea85d3e644f582579cca8f254cbdfb9809b008a68a13e4ee69dc7a66e4d30e3.png)
+[Contexto 2](../../assets/originals/351a2463f7aedafaad2d3652fb36ecb2b51ebd938134b8785147d0da06c89ffc.png)
+[Contexto 3](../../assets/originals/df6f3ca6fc1d826e47b479975d5cc1ebaa45d94d5985a81826e6ccc9e0bade72.png)
+[Contexto 4](../../assets/originals/2ba192e9c6d9f4f703ef23a375973eabce5ca1a389b17f711e06082a15a8bbc3.png)
+[Contexto 5](../../assets/originals/95cdad7fbfed258d197eda87213e743cc5f4155abe99e7980e5dd002900359e1.png)
+[Contexto 6](../../assets/originals/b3258427f5c1d3cb03e2b7009170401b13cc0b17dfb5d1c58b222e9cc1280cde.png)
+[Contexto 7](../../assets/originals/02d9a6c79dbdc1fabe93597e4f83a15468df521d42e0fe39189a3fdc24a9f28d.png)
+[Contexto 8](../../assets/originals/10d701aadd3afee1879f530fc3e581a8875a38389c2071644a5e5004e6c0886e.png)
+
+## Bloco 203
+
+[Imagem de contexto](../../assets/originals/f7647581266ba4f4988f26dadb3ee766b7e36b14301d530e8f72f56074654773.png)
+
+```text
+mariocosta, [2026.12.22 13:22]
+[ Foto ]
+
+Iolanda V., [2026.12.22 13:22]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:22]
+[ Foto ]
+
+ira, [2026.12.22 13:22]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:22]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bbfe96b05f75ec0263f349102d8d9fa6726e9349106059074dc736d7c9bc7a4e.png)
+[Contexto 2](../../assets/originals/694d85cc0f4cf6c7c9c19827d8e043e3e80dce5b42ee48c1e8539adaa0b95e56.png)
+[Contexto 3](../../assets/originals/96b89062b45907b8ff1e9b24a91d340e2d144f97edbffde7e49c5f3c31dab2e9.png)
+[Contexto 4](../../assets/originals/28da03f4852086f5a5f88154d31caef7d2fcc2f5b569d4169cbdc92b925105ce.png)
+[Contexto 5](../../assets/originals/7a7b3ff30942333fc9ceaa72bf2e7ac00450b09e30e7cf9eb6d8f4c34e885b13.png)
+[Contexto 6](../../assets/originals/6dc02569de1d35307978ca3bde8715db69e375683fb25c0558cc456e9b05b8fd.png)
+[Contexto 7](../../assets/originals/7f5fb5cbe770dd6e22a56f2e1f015b6693026ae9f5e8f4aaedf85e4890cea6f3.png)
+[Contexto 8](../../assets/originals/f7647581266ba4f4988f26dadb3ee766b7e36b14301d530e8f72f56074654773.png)
+
+## Bloco 204
+
+[Imagem de contexto](../../assets/originals/7cfbe8dff0cc2179da81b8a1ce0c4a2850d9936efec1a23960e3126344206bbf.png)
+
+```text
+Simoes1974, [2026.12.22 13:22]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:22]
+[ Foto ]
+
+FerMatos, [2026.12.22 13:22]
+[ Foto ]
+
+mariocosta, [2026.12.22 13:22]
+[ Foto ]
+
+Iolanda V., [2026.12.22 13:22]
+[ Foto ]
+
+Simoes1974, [2026.12.22 13:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f7647581266ba4f4988f26dadb3ee766b7e36b14301d530e8f72f56074654773.png)
+[Contexto 2](../../assets/originals/c478965d0a74a30fee30830da4793424e303b3332d460220c021ba0356d50784.png)
+[Contexto 3](../../assets/originals/53e93380dc1ac50170043cf49c9d5b6370b3b9a530489d8105462ff3db4a5048.png)
+[Contexto 4](../../assets/originals/e6c2dd47a3502c605a7d8ffb7729c3b03d710e5765820dd4d1b9916ac3fc2de0.png)
+[Contexto 5](../../assets/originals/884c85dafeca07ec8301f1b3e6730ccf5d54f0d64bca25249f307fbd7fd84b8e.png)
+[Contexto 6](../../assets/originals/e1e19cb6ce2ec6c70bf47ac8af052eb13a5c6c37a91d0b9d88df7c9360d97833.png)
+[Contexto 7](../../assets/originals/e97b16bc360d06fca9a8da8fd563eaa5527bea787eff98812727fa5b5fc33e14.png)
+[Contexto 8](../../assets/originals/7cfbe8dff0cc2179da81b8a1ce0c4a2850d9936efec1a23960e3126344206bbf.png)
+
