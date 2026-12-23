@@ -5308,3 +5308,290 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/12147f6d7f2113cca4ad3b1bf6a9cd06773d8f1e08628690ea7c6151c4273502.png)
 [Contexto 8](../../assets/originals/14adcafa6092864c7fb82fd822914d5abe6bcf2a3078e6eaf8a5d7ceb0a9080e.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/13d6111af6767b13dd0f86eb7f134fa3d111fae0a025bf29cfc29cf9f0c0d1d0.png)
+
+```text
+Albertino Costa, [2026.12.22 20:55]
+Boa noite
+
+Priscila, [2026.12.22 20:55]
+Boa noite!!!
+
+Eduardo Viegas, [2026.12.22 20:55]
+Boa noite
+Todos avisados
+
+Rafael, [2026.12.22 20:55]
+Presente
+
+iris, [2026.12.22 20:55]
+Boa noite
+
+Daisy, [2026.12.22 20:55]
+👋🏻
+
+Carlos, [2026.12.22 20:55]
+presente 👍
+
+Edgar, [2026.12.22 20:56]
+👍
+
+Luís, [2026.12.22 20:56]
+presente boa noite
+
+bruno silva, [2026.12.22 20:56]
+presente
+
+Adaisa, [2026.12.22 20:56]
+boa noite
+
+Sandra sousa, [2026.12.22 20:56]
+presente
+
+Daisy, [2026.12.22 20:56]
+Presente para a reunião
+
+Ana Dantas, [2026.12.22 20:56]
+Boa noite
+
+António Matias, [2026.12.22 20:56]
+boa noite
+
+Hugo, [2026.12.22 20:56]
+presente
+
+Marcia Souza, [2026.12.22 20:56]
+Boa noite
+
+roxana montes, [2026.12.22 20:56]
+Boa noite
+
+Ilto, [2026.12.22 20:56]
+presente para mais uma reunião
+
+Said Ali, [2026.12.22 20:56]
+Boa noite😊🙋🚴 Presente
+
+Arlete, [2026.12.22 20:56]
+presente
+
+roxana montes, [2026.12.22 20:56]
+Presente
+
+silvia marcelino, [2026.12.22 20:57]
+Boa noite
+
+Ana Viegas, [2026.12.22 20:57]
+Boa noite
+
+Patricia, [2026.12.22 20:57]
+👍🏼
+
+diego, [2026.12.22 20:57]
+boa noite
+
+YARA VARELA, [2026.12.22 20:57]
+Boa noite
+
+Gilberto, [2026.12.22 20:57]
+Presente
+
+Igor, [2026.12.22 20:57]
+Boa noite pessoal presente
+
+Sara, [2026.12.22 20:57]
+boa noite
+
+Sara, [2026.12.22 20:57]
+boa noite
+
+João Batista, [2026.12.22 20:57]
+Presente
+
+costa, [2026.12.22 20:57]
+Boa noite.
+
+Rosamila, [2026.12.22 20:57]
+Boa noite
+
+Ricardo, [2026.12.22 20:57]
+Boa noite
+
+Lorenzo, [2026.12.22 20:57]
+Olá
+
+Fernanda, [2026.12.22 20:57]
+Boa noite
+
+João Batista, [2026.12.22 20:57]
+[ Foto ]
+
+FabioPires, [2026.12.22 20:57]
+Boa noite
+
+kadu, [2026.12.22 20:58]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e84f0e48d1c74678e4d5961aee4ed3744e952ac1b32e01bd9db3ef74f06bab71.png)
+[Contexto 2](../../assets/originals/ba012a871df12ae0b5a188a66aa9556cfa55b0e60fb4a7eee94b7678a38522e5.png)
+[Contexto 3](../../assets/originals/c953c1d9123b826c2418df3faef4885157147266f5feba9b4fef867fe3636401.png)
+[Contexto 4](../../assets/originals/8e9ae33afbb004e5a6bed9f2ace6ccd6652c1a0d6e3a1d995130ce9dd28a4024.png)
+[Contexto 5](../../assets/originals/87b097042ffbc39dc94f42cf8a1a5016cef2e9c9cc20f6b027b6a5bbdd9744d5.png)
+[Contexto 6](../../assets/originals/df17dd06328a96e18d81da24b18826ea71b35038ff7d80e79354ffef7a94c97f.png)
+[Contexto 7](../../assets/originals/e037b8b5b60d140bfbed981bda0b3513d98f552a3f2cfd7564751deb3dbf5841.png)
+[Contexto 8](../../assets/originals/13d6111af6767b13dd0f86eb7f134fa3d111fae0a025bf29cfc29cf9f0c0d1d0.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/333d1fd6dcb7d7841e404dcff74b859acb0145755817398a1dffdf59bfb008c3.png)
+
+```text
+Faria, [2026.12.22 20:51]
+boa noite.💪
+
+Miguel, [2026.12.22 20:51]
+boa noite
+
+Samuel, [2026.12.22 20:51]
+boa noite
+
+Michele, [2026.12.22 20:51]
+boa noite
+
+Laura, [2026.12.22 20:52]
+boa noite
+
+Hugo, [2026.12.22 20:52]
+boa noite
+
+Laenamalaquias_oficial, [2026.12.22 20:52]
+938432
+
+Cristina, [2026.12.22 20:52]
+boa noite
+
+joao pedro, [2026.12.22 20:52]
+boa noite
+
+alan, [2026.12.22 20:52]
+boa noite estou presente
+
+Santos, [2026.12.22 20:52]
+Boa noite
+
+Armando, [2026.12.22 20:53]
+Estou aqui
+Boa noite
+
+Dangelo, [2026.12.22 20:53]
+Boa noiteee
+
+maria quintinhas, [2026.12.22 20:53]
+boas
+
+Martins, [2026.12.22 20:53]
+boa noite
+
+Antonio Cabello, [2026.12.22 20:53]
+Estou a trabalhar até às 22 horas, hoje não consigo estar presente, abraço a todos
+
+Relíquia Tioló, [2026.12.22 20:53]
+boa noite!
+
+silva, [2026.12.22 20:54]
+🫡
+
+jose ferreira, [2026.12.22 20:54]
+Presente
+
+Pedro Azevedo, [2026.12.22 20:54]
+boa noite 💪💪
+
+Amadeu, [2026.12.22 20:54]
+presente
+
+Cristina, [2026.12.22 20:54]
+avise ao theodore
+
+Elizângela 0linda, [2026.12.22 20:54]
+boa noite
+
+renato, [2026.12.22 20:54]
+Presente
+
+weslaine, [2026.12.22 20:55]
+boa noite
+
+renato, [2026.12.22 20:55]
+Boa noite
+
+Aliona, [2026.12.22 20:55]
+presente
+
+Braz, [2026.12.22 20:55]
+😉
+
+Fernando, [2026.12.22 20:55]
+Todos avisados.
+
+cintia cortes, [2026.12.22 20:55]
+Boa noite
+
+Jorgedias, [2026.12.22 20:55]
+boa noite
+
+Gustavo Gomes, [2026.12.22 20:55]
+presente
+
+Diego, [2026.12.22 20:55]
+presente
+
+Albertino Costa, [2026.12.22 20:55]
+Boa noite
+
+Priscila, [2026.12.22 20:55]
+Boa noite!!!
+
+Eduardo Viegas, [2026.12.22 20:55]
+Boa noite
+Todos avisados
+
+Rafael, [2026.12.22 20:55]
+Presente
+
+iris, [2026.12.22 20:55]
+Boa noite
+
+Daisy, [2026.12.22 20:55]
+👋🏻
+
+Carlos, [2026.12.22 20:55]
+presente 👍
+
+Edgar, [2026.12.22 20:56]
+👍
+
+Luís, [2026.12.22 20:56]
+presente boa noite
+
+bruno silva, [2026.12.22 20:56]
+presente
+
+Adaisa, [2026.12.22 20:56]
+boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13d6111af6767b13dd0f86eb7f134fa3d111fae0a025bf29cfc29cf9f0c0d1d0.png)
+[Contexto 2](../../assets/originals/67c629ea2e902c3c0977c904c6901e6a06d036ba1eb3469d6661af9730c9c1d7.png)
+[Contexto 3](../../assets/originals/af4d52b9c556952929f9c3ec6797b3ccb1136df2037f642e734d3714a16574f0.png)
+[Contexto 4](../../assets/originals/004c8cfecdba6a1f66f264a81f7009533dd497ba43e64eeacb28ed22d7c617e1.png)
+[Contexto 5](../../assets/originals/5842c18a75f15a90e4af1e98619be08d37d716944ecd61f1a20f5c7f776261cf.png)
+[Contexto 6](../../assets/originals/f3e223f827f4b7f219e99dd718bc5aef1c965b3e7c27cae8bbd693e29ca02ce3.png)
+[Contexto 7](../../assets/originals/a0d19ad29bf5e4ad6eaaf5a283904f8d07d0be2ceee1bbcdd4efe1c5d4684957.png)
+[Contexto 8](../../assets/originals/333d1fd6dcb7d7841e404dcff74b859acb0145755817398a1dffdf59bfb008c3.png)
+
