@@ -6714,3 +6714,172 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fb5f14d0c2c528b690af6c39c546796cc87ba34749c555927ab6f5eea07b13df.png)
 [Contexto 8](../../assets/originals/c4ba6162df388debed9526e93d3a57ad10da6657ca3cb347ec9f87b0ec798f32.png)
 
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/ace7aefabd9548ae2217efe26bbc3b99136fc6a48ae16c81cad339e475fda8fa.png)
+
+```text
+Gui, [2026.12.22 16:16]
+[ Foto ]
+
+Bruno, [2026.12.22 16:16]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 16:16]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 16:16]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 0,55$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Juyce, [2026.12.22 16:16]
+obrigado
+
+Oliver, [2026.12.22 16:16]
+Número da sorte de hoje:  955289
+
+Número da sorte especial de hoje: xx.74=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Eliana, [2026.12.22 16:16]
+[ Foto ]
+
+Ana pimpão, [2026.12.22 16:16]
+0.55
+
+iza, [2026.12.22 16:17]
+0.72
+
+Fénix Infinity, [2026.12.22 16:17]
+0,55 também
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c64413ed3e6b98444c027a4cb4ffb94d363faf8fd99f011705e6ee93fe448ce2.png)
+[Contexto 2](../../assets/originals/4e67639ce5e8c804df8c90ee90b08d290550b5ce6e6a03d94e8e696217004dd8.png)
+[Contexto 3](../../assets/originals/779f25018040f60ca0e07c143436cf62faaa83db58e9ebe7a278acc0c225b710.png)
+[Contexto 4](../../assets/originals/e04fae9bb0ee5f2bba4759af458a9c26671edadb148f175fda74ceb4b8931de0.png)
+[Contexto 5](../../assets/originals/8180919c5e2455dbd15318a0d1c3748868f598d9f9027d41e2ad7596ad985a31.png)
+[Contexto 6](../../assets/originals/9619bf4b1f18fb17e5c8df22cfa5173b5f5b2ca7ea6b96258a9c13909886180a.png)
+[Contexto 7](../../assets/originals/c58f1b96b88cea018495428fcb1c09381d10cce1c24ade3b99532be5b1dbc380.png)
+[Contexto 8](../../assets/originals/ace7aefabd9548ae2217efe26bbc3b99136fc6a48ae16c81cad339e475fda8fa.png)
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/e67051ad871dea06eb755be3aeeb9ab5366eaa5313addbd8d4b1a68a74cf56b9.png)
+
+```text
+Rafaela Gonçalves, [2026.12.22 16:16]
+[ Foto ]
+
+MayaCesar, [2026.12.22 16:16]
+obrigado timi
+
+Eliana, [2026.12.22 16:16]
+[ Foto ]
+
+Nataliya, [2026.12.22 16:16]
+sempre esgotado
+
+Ana pimpão, [2026.12.22 16:16]
+0.62
+
+Oliver, [2026.12.22 16:16]
+ganhei 0.84
+
+Cardoso, [2026.12.22 16:16]
+qual e o código
+
+Gui, [2026.12.22 16:16]
+[ Foto ]
+
+Bruno, [2026.12.22 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ace7aefabd9548ae2217efe26bbc3b99136fc6a48ae16c81cad339e475fda8fa.png)
+[Contexto 2](../../assets/originals/0c3b08fe5e69567990ccb33c5530f34d6a3cc7617cca80f7e88848c57d773f34.png)
+[Contexto 3](../../assets/originals/513a19b27040b7fd63f87fedd61cf911bc4318f47fabe2e5f173375e89c5bdb8.png)
+[Contexto 4](../../assets/originals/1397c236607338be48e2182a2f2b18acd263f5c4f3d42aa160444d6b53a1a8dc.png)
+[Contexto 5](../../assets/originals/a6abff4a5ca75ef05bf5acd9efbb76201f72e1b654ccaa340d510a078100ab84.png)
+[Contexto 6](../../assets/originals/450e3df44ce2008d2c8f67ebed3f6ff7d4d767efda0be083667711ae3f6b1077.png)
+[Contexto 7](../../assets/originals/58be6bac94a01c8af1f759daa80cc51b379f96d58ef9d0871657cffb06c38ad2.png)
+[Contexto 8](../../assets/originals/e67051ad871dea06eb755be3aeeb9ab5366eaa5313addbd8d4b1a68a74cf56b9.png)
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/f64cb6a66bb2a6d33c7d8ae4b517f5dbba3e0739eb2589fc49bdb4d4ea4802a9.png)
+
+```text
+Tatiane, [2026.12.22 16:15]
+[ Foto ]
+
+Anabela Pires, [2026.12.22 16:15]
+1.41 obrigada 🙏
+
+Marques, [2026.12.22 16:15]
+0.54
+
+Ana pimpão, [2026.12.22 16:15]
+1.74
+
+Carol, [2026.12.22 16:15]
+0.71
+
+José, [2026.12.22 16:15]
+[ Foto ]
+
+Hernani, [2026.12.22 16:15]
+1.52 obrigado
+
+Dida, [2026.12.22 16:15]
+1.42
+
+Manoel, [2026.12.22 16:15]
+1,21
+
+juh, [2026.12.22 16:15]
+1.49
+
+Ramon sousa, [2026.12.22 16:15]
+1.14
+
+Ana, [2026.12.22 16:16]
+1.55 obrigado 🙏
+
+Atos, [2026.12.22 16:16]
+Observem o número da sorte especial galera
+
+Rocha, [2026.12.22 16:16]
+0,79
+
+Hernâni, [2026.12.22 16:16]
+[ Foto ]
+
+Rafaela Gonçalves, [2026.12.22 16:16]
+[ Foto ]
+
+MayaCesar, [2026.12.22 16:16]
+obrigado timi
+
+Eliana, [2026.12.22 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a961bc6a89be5413976e78e9754ea8d41e334f039cd4003331f1df66bde2cf02.png)
+[Contexto 2](../../assets/originals/a947653a27df3d8da3943f8e9971d5b2bbddbb151470d5d23d08570f24c367da.png)
+[Contexto 3](../../assets/originals/d77e2d6bdae3b6cbf77188c1668958833574c14a1e310182d215e1718b8cb170.png)
+[Contexto 4](../../assets/originals/91f151c2f8ab475dfbc47e02804f4a54332a1f645327aa8bd8c7a53725a7b7a0.png)
+[Contexto 5](../../assets/originals/bbb8e4e54c5deae6a5032e9cf5132a8cddaa493baf58ee9135f0df66e0d9cf98.png)
+[Contexto 6](../../assets/originals/35a3bb486edb5cae3574f11bf198dcaedbd16800094612990359ca81b722a7d3.png)
+[Contexto 7](../../assets/originals/0565e93fb408060729f0b86d171e408ca93b360bef04b7b6ff5cd4dc3c3c3450.png)
+[Contexto 8](../../assets/originals/f64cb6a66bb2a6d33c7d8ae4b517f5dbba3e0739eb2589fc49bdb4d4ea4802a9.png)
+
