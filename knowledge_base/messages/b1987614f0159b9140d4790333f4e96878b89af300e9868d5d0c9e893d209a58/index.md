@@ -19173,3 +19173,179 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7420c25563bfcd48be7162c766126746e3a2904f386d64dd8d4899294f11ee2d.png)
 [Contexto 8](../../assets/originals/ff33d77abed1e41f5e4ee09dcebbc56b1d265b2e2d147651e747d7c038eddf2b.png)
 
+## Bloco 329
+
+[Imagem de contexto](../../assets/originals/cc96d4036f4c60e905d317c9a260d9091b1b65fd5ff36e54731b9026e9415ca3.png)
+
+```text
+Mauro Silva, [2026.12.22 10:37]
+[ Foto ]
+
+Bruna, [2026.12.22 10:37]
+bom dia
+
+Mauro Silva, [2026.12.22 10:38]
+Todos notaram que a interface da página principal do TIMI mudou para celebrar o Natal 😜
+
+Rasaq, [2026.12.22 10:39]
+ola
+
+TIMI, [2026.12.22 10:41]
+[ Vídeo ]
+
+TIMI, [2026.12.22 10:41]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+elizangela luz, [2026.12.22 10:43]
+Muito top
+
+arycm, [2026.12.22 10:44]
+Toppppp
+
+Susanna, [2026.12.22 10:45]
+[ Foto ]
+
+Susanna, [2026.12.22 10:45]
+[ Foto ]
+
+Susana Pereira, [2026.12.22 10:46]
+Olá a todos! 👋😊
+Sou a Susana 🎉 Hoje consegui recrutar com sucesso um novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Recompensa de comissão de convite obtida desta vez: 405 USD
+💵 50% de recompensa de recrutamento: 202.5 USDT
+Agradeço especialmente ao meu superior, ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Susanna, [2026.12.22 10:47]
+Ajudei o meu amigo a comprar o dispositivo T4. Ele pode usufruir de 5 dias de rendimentos do dispositivo T5, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+Susanna, [2026.12.22 10:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff33d77abed1e41f5e4ee09dcebbc56b1d265b2e2d147651e747d7c038eddf2b.png)
+[Contexto 2](../../assets/originals/b5ab169bc20455de99d9f7e93771501a1a3ea63d7fc5b0a44e05129d68174216.png)
+[Contexto 3](../../assets/originals/d76e7b4d3f2b2843ee1ff334498f0ff86d42fef78c3cf7304f7ee336b6368fb6.png)
+[Contexto 4](../../assets/originals/e051242a42180fba5069ed7670f5dc36f5980fd7870f28c0b5ffeeabe670f5a9.png)
+[Contexto 5](../../assets/originals/c7f05c018b268c5012a963795476e7dcb5ddfe8067a64a1d786cf2e40ab56e7f.png)
+[Contexto 6](../../assets/originals/8291a28b2f4e10c85ae2a6a5d18df72fb1dd09852f832058246cb216f447ffbe.png)
+[Contexto 7](../../assets/originals/4bcb67de5422ff171e5772ca52696de96a2a7876652c262e4bd054a39db725b1.png)
+[Contexto 8](../../assets/originals/cc96d4036f4c60e905d317c9a260d9091b1b65fd5ff36e54731b9026e9415ca3.png)
+
+## Bloco 330
+
+[Imagem de contexto](../../assets/originals/ca6f4c4d638b31cfc126e6c07741eca51353f527113a961401671832407828aa.png)
+
+```text
+Moon Anika, [2026.12.22 10:31]
+[ Foto ]
+
+Alda, [2026.12.22 10:32]
+Bom dia
+
+kadu, [2026.12.22 10:32]
+Bom dia
+
+Moon Anika, [2026.12.22 10:33]
+Ajudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+rselingardi, [2026.12.22 10:33]
+[ Foto ]
+
+Marquinhos95, [2026.12.22 10:34]
+Se estiver no Brasil é depois de 8.00 ,se estiver em Portugal depois das 11
+
+igorimoveismaceio, [2026.12.22 10:36]
+Bom dia
+
+Moon Anika, [2026.12.22 10:36]
+[ Foto ]
+
+Moon Anika, [2026.12.22 10:37]
+Olá a todos, sou a Moon Anika. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Mauro Silva, [2026.12.22 10:37]
+[ Foto ]
+
+Bruna, [2026.12.22 10:37]
+bom dia
+
+Mauro Silva, [2026.12.22 10:38]
+Todos notaram que a interface da página principal do TIMI mudou para celebrar o Natal 😜
+
+Rasaq, [2026.12.22 10:39]
+ola
+
+TIMI, [2026.12.22 10:41]
+[ Vídeo ]
+
+TIMI, [2026.12.22 10:41]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+elizangela luz, [2026.12.22 10:43]
+Muito top
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc96d4036f4c60e905d317c9a260d9091b1b65fd5ff36e54731b9026e9415ca3.png)
+[Contexto 2](../../assets/originals/580bc99a5ec45466e99b2fa30f59010e2c1f18e39d677e4e0e3383b4bb83acc7.png)
+[Contexto 3](../../assets/originals/ffc6b1a4e5466b060fb2e391d1cbd8c0dd6f8d974e65ef9acd90e335554ccb26.png)
+[Contexto 4](../../assets/originals/8cd92efbb0e4930adad1e846da2633508c2076a4fc3e9240727f9ed558071f7e.png)
+[Contexto 5](../../assets/originals/7b8abc2a184d7d708410d5f3289c25bb27975d6925cf9d83503fe139b6cce876.png)
+[Contexto 6](../../assets/originals/799c7e5acb11af40d5a11c7c904c71ae7c864e0c2c5e5a8161ad03381eb141f8.png)
+[Contexto 7](../../assets/originals/70746187275dc2ab23a31b1ec1e23c0d381884ee2a1c98e98f9f4714e48772d4.png)
+[Contexto 8](../../assets/originals/ca6f4c4d638b31cfc126e6c07741eca51353f527113a961401671832407828aa.png)
+
+## Bloco 331
+
+[Imagem de contexto](../../assets/originals/d8706cfef325858d7672f08dcf12bac2d3b59ad217ba1f4e2c234761674ce410.png)
+
+```text
+mariocosta, [2026.12.22 10:29]
+[ Foto ]
+
+Douglas, [2026.12.22 10:30]
+[ Vídeo ]
+
+Ernani, [2026.12.22 10:30]
+é possível enviarem a chave para hoje
+
+Douglas, [2026.12.22 10:30]
+[ Vídeo ]
+
+Moon Anika, [2026.12.22 10:31]
+[ Foto ]
+
+Alda, [2026.12.22 10:32]
+Bom dia
+
+kadu, [2026.12.22 10:32]
+Bom dia
+
+Moon Anika, [2026.12.22 10:33]
+Ajudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+rselingardi, [2026.12.22 10:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca6f4c4d638b31cfc126e6c07741eca51353f527113a961401671832407828aa.png)
+[Contexto 2](../../assets/originals/c2e8d1d91509cb20aa1094c94990cfbeefbb070f7d067adf881f366fde713c42.png)
+[Contexto 3](../../assets/originals/7cb1b5da0c12a0284e9d67e34108e46c00ef36b0c1f944568afd6e876562ae0d.png)
+[Contexto 4](../../assets/originals/4e5f40fcdb571e30c95d66e6f5d50d414cf4d98a3f2a6d02d8473e2a7e0fec70.png)
+[Contexto 5](../../assets/originals/bb948be817d36aee16659bc529f2ab437fe1ad77b643217355f332ea8c46c813.png)
+[Contexto 6](../../assets/originals/ef61e0a51cffa582369dc5c8843f30eec35355c78a566fd264c7bdf43137ad0e.png)
+[Contexto 7](../../assets/originals/13f3a70881fb4f3387d4aa617603c92666b436658d1d932f21c6530e18ffaab1.png)
+[Contexto 8](../../assets/originals/d8706cfef325858d7672f08dcf12bac2d3b59ad217ba1f4e2c234761674ce410.png)
+
