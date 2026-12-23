@@ -694,3 +694,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b2fb1e983f03d962b620923adcbbd0b9bf4192448a8850ef806d042c8f80c9c6.png)
 [Contexto 8](../../assets/originals/a4844d42cb0699eda43c895a57b3446ee7ea696d9a78aa329d1eb9fbaa5e79f4.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/806e05de95f718426650ed2a052494b763d1b9ae77dce50fd172630fb8939388.png)
+
+```text
+TIMI, [2026.12.22 18:45]
+[ Vídeo ]
+
+TIMI, [2026.12.22 18:45]
+🎉🎉🎉O Ruben juntou-se à TIMI há apenas 8 dias, foi promovido com sucesso a agente e participou no sorteio de sorte do grupo de elite, ganhando um televisor!
+
+As oportunidades não esperam; quanto mais cedo agires, mais cedo colherás. A próxima pessoa a subir ao pódio podes ser tu! 🎁💪
+
+Aline, [2026.12.22 18:47]
+[ Vídeo ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4844d42cb0699eda43c895a57b3446ee7ea696d9a78aa329d1eb9fbaa5e79f4.png)
+[Contexto 2](../../assets/originals/446a5e5563d9a3faf2ce405f2eaaf48b70cb269e08344b7392ac35cee74d2b18.png)
+[Contexto 3](../../assets/originals/53408a343f036ad5cfccf032912a8635231ca0163efdb3cb984cd5538ef6092e.png)
+[Contexto 4](../../assets/originals/4cc4c9a2e55daf65af5c4f074b3c2d0d9213bcae162523faf0ccbb098197118a.png)
+[Contexto 5](../../assets/originals/27026eb1d6b2626c1181913e08be81092615dd18e388c9a6dbd5f672a46f37b8.png)
+[Contexto 6](../../assets/originals/88f7585710d515ed0bb6d1b140628925b96d47955f35b13ccbc5560a31c4ad73.png)
+[Contexto 7](../../assets/originals/41785dc2a6cfa64db4baca375171af45d4bc8d679ead89d7b3d6cf501b128525.png)
+[Contexto 8](../../assets/originals/806e05de95f718426650ed2a052494b763d1b9ae77dce50fd172630fb8939388.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/d248a8233113c75b0751207cd3bcf061909ddeabe41128f4f1e433ff2a75d13d.png)
+
+```text
+João Dias, [2026.12.22 18:10]
+[ Foto ]
+
+TIMI, [2026.12.22 18:12]
+[ Vídeo ]
+
+TIMI, [2026.12.22 18:12]
+❤️Quer enviar uma mensagem de Boas Festas aos amigos que tem por perto? Cada parceiro pode preparar antecipadamente uma lista de amigos e solicitar ao seu gestor o custo dos presentes.
+
+💐 Depois da aprovação do gestor, pode comprar presentes de Natal para os amigos, sendo os custos suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Um presente transmite votos de Boas Festas; uma ação reforça a amizade.
+Vamos levar juntos o calor e o cuidado da TIMI a mais amigos! 🎁
+
+Oliver, [2026.12.22 18:16]
+[ Foto ]
+
+TIMI, [2026.12.22 18:32]
+[ Vídeo ]
+
+TIMI, [2026.12.22 18:32]
+🎉🎉🎉O excelente agente Bruno, num só período da manhã, preparou chocolates de Natal e materiais de divulgação da TIMI para os membros da equipa, com os custos correspondentes suportados pelo gestor Teodoro.
+
+Um presente simples não só pode reforçar a amizade entre os membros da equipa, como também permitir que mais amigos conheçam e compreendam a TIMI.
+
+Esperamos que todos se inspirem ativamente na experiência do Bruno e comuniquem antecipadamente com o seu gestor, para que este Natal tenha mais calor, mais surpresas e também mais uma nova possibilidade! 🎁
+
+Raquel Raimundo, [2026.12.22 18:41]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.22 18:41]
+Boa tarde a todos !
+Venho compartilhar com vocês, esse nosso momento no evento Sabor Lusófono Record Europa, onde eu fui convidada a participar como representante da TIMI.
+Fiz questão de convidar 2 grandes amigos da TIMI, o Fernando Vieira loja experiência de Carnaxide, o João Cruz loja 4S de Leiria, fiz questão de os convidar para me acompanhar nesse marco que foi a TIMI estar em um evento Record Europa, de maneira que fiz questão que eles falassem um pouco de suas respectivas lojas TIMI.
+Juntos como a TIMI somos mais fortes.
+
+TIMI, [2026.12.22 18:45]
+[ Vídeo ]
+
+TIMI, [2026.12.22 18:45]
+🎉🎉🎉O Ruben juntou-se à TIMI há apenas 8 dias, foi promovido com sucesso a agente e participou no sorteio de sorte do grupo de elite, ganhando um televisor!
+
+As oportunidades não esperam; quanto mais cedo agires, mais cedo colherás. A próxima pessoa a subir ao pódio podes ser tu! 🎁💪
+
+Aline, [2026.12.22 18:47]
+[ Vídeo ]
+
+Aline, [2026.12.22 18:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/806e05de95f718426650ed2a052494b763d1b9ae77dce50fd172630fb8939388.png)
+[Contexto 2](../../assets/originals/dabcae41abf31995ab0d237fb9f049c68db6ad3bb8d1df6eb76189747a3633d0.png)
+[Contexto 3](../../assets/originals/490ce872802924ce0bcd5d7796670b357631f74b965db3f4eed5103b86c8357f.png)
+[Contexto 4](../../assets/originals/2540fb0caa0654a70fc0ee6d0c4ff996f818c71363359c1de4f5e34ae15f13e3.png)
+[Contexto 5](../../assets/originals/db91e550e1b60424ba5099e14eb72bcf64eed3db5d0cedda9a23a905fd03c1b8.png)
+[Contexto 6](../../assets/originals/e73585caa42e36d7530988c1208ee0d287a91cb919de10c3d0fa9fb2c031d8cb.png)
+[Contexto 7](../../assets/originals/42dc5a413036195b0a15ae6d9ef064ad9a446fbbeb288e56c52cd758009916c3.png)
+[Contexto 8](../../assets/originals/d248a8233113c75b0751207cd3bcf061909ddeabe41128f4f1e433ff2a75d13d.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/a38d654157410179a7d2b3b254a295d70c83d8aa17ead7baa52a32b6f3caf5e3.png)
+
+```text
+Rui Santos, [2026.12.22 17:56]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:56]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:56]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:57]
+[ Foto ]
+
+João Dias, [2026.12.22 18:10]
+[ Foto ]
+
+TIMI, [2026.12.22 18:12]
+[ Vídeo ]
+
+TIMI, [2026.12.22 18:12]
+❤️Quer enviar uma mensagem de Boas Festas aos amigos que tem por perto? Cada parceiro pode preparar antecipadamente uma lista de amigos e solicitar ao seu gestor o custo dos presentes.
+
+💐 Depois da aprovação do gestor, pode comprar presentes de Natal para os amigos, sendo os custos suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Um presente transmite votos de Boas Festas; uma ação reforça a amizade.
+Vamos levar juntos o calor e o cuidado da TIMI a mais amigos! 🎁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d248a8233113c75b0751207cd3bcf061909ddeabe41128f4f1e433ff2a75d13d.png)
+[Contexto 2](../../assets/originals/f5cdc9f8f360622cfcbb4c354b6faf5a2b103541e6863f3b600a7968d716f970.png)
+[Contexto 3](../../assets/originals/53ee679d89acc39897a8182719faae77723585c60587c1832d76750303f89498.png)
+[Contexto 4](../../assets/originals/c0401aeb1254879f796d4ad617f2ad51122397df16239491c111696b52134397.png)
+[Contexto 5](../../assets/originals/a5d2081aa5e2608b892bc613a46113d4e0362aa0e040f06c2446b743af75fbe5.png)
+[Contexto 6](../../assets/originals/002a999545966407d07c4d6148e1502c22cc92a004e4ddd53a09b4bea41c2905.png)
+[Contexto 7](../../assets/originals/0635b16d4299cd39265b829276726d2222d47d32cf83fb383a16fc8f2a4d0b56.png)
+[Contexto 8](../../assets/originals/a38d654157410179a7d2b3b254a295d70c83d8aa17ead7baa52a32b6f3caf5e3.png)
+
