@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T00:36:54.125132",
+  "at": "2026-12-23T00:37:40.489697",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-22",
@@ -48,14 +48,21 @@
       "reason": "grupo/conta não confirmado"
     },
     "TIMI-NeWs": {
-      "complete": false,
-      "reason": "leitura nativa por lotes",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "bec80cba7960765419d7aa86cdabb578b75a5368aaeb83c03c11d980413671c9",
       "frames": 44,
-      "native_blocks": 7,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 311.844,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/bec80cba7960765419d7aa86cdabb578b75a5368aaeb83c03c11d980413671c9/index.md",
+      "remote_commit": "9bb17b308502e6c0a748703c2bf5ad78cfa9f13e",
+      "native_message_copy_complete": true,
+      "normal_message_copy_complete": true
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -83,7 +90,8 @@
   "native_message_copy_complete": false,
   "scans": [
     "29911fb0b03016d5829c283b369e2b31e8905e3a8a347bd88bf6a8ea93e3ece6",
-    "ca2be9c193c7f61b7bc46247d6bbd34a3873af05a76664ed9264adcfe4eb4d76"
+    "ca2be9c193c7f61b7bc46247d6bbd34a3873af05a76664ed9264adcfe4eb4d76",
+    "bec80cba7960765419d7aa86cdabb578b75a5368aaeb83c03c11d980413671c9"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -92,7 +100,7 @@
     "native_copy_seconds": 25.494,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 615.656,
+    "elapsed_seconds": 662.015,
     "native_batch_elapsed_seconds": 255.626,
     "native_batch_views": 59,
     "native_batch_messages": 86
@@ -2713,13 +2721,7 @@
       "channel": "TIMI--NO.08",
       "frames": 0,
       "captured_at": "2026-12-23T00:10:08.384373"
-    },
-    {
-      "scan_key": "bec80cba7960765419d7aa86cdabb578b75a5368aaeb83c03c11d980413671c9",
-      "channel": "TIMI-NeWs",
-      "frames": 44,
-      "captured_at": "2026-12-23T00:32:44.851093"
     }
   ],
-  "latest_native_commit": "8a659bb4747048332a9521102b2da903b922bc98"
+  "latest_native_commit": "9bb17b308502e6c0a748703c2bf5ad78cfa9f13e"
 }
