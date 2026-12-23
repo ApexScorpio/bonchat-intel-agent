@@ -17917,3 +17917,243 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7543a06b62afca8a1fad4d301bd9eb3bf1cc883bf97bb37e3d3088ae633a011c.png)
 [Contexto 8](../../assets/originals/439758455bef7054d416cf0d2e5977cfe55775c36fdfd4df119b9fb01ff0dfb0.png)
 
+## Bloco 312
+
+[Imagem de contexto](../../assets/originals/f1a22d965cf5bffa9b9801a4bf9d1b7df703a55a99246458ca4388032e1d2eec.png)
+
+```text
+TIMI, [2026.12.22 11:40]
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Por favor, copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+
+Fénix Infinity, [2026.12.22 11:40]
+Gente linda têm aqui: 
+
+https://timilqe.com/ 
+
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Albertino Costa, [2026.12.22 11:40]
+Bom dia
+
+Bangui, [2026.12.22 11:41]
+Já consegui
+
+Fénix Infinity, [2026.12.22 11:41]
+👍🏻
+
+Carlinda, [2026.12.22 11:41]
+[ Foto ]
+
+Leituga, [2026.12.22 11:41]
+Bom dia , é só entrar no link?
+
+Mikael, [2026.12.22 11:41]
+[ Foto ]
+
+Simoes1974, [2026.12.22 11:41]
+Boom dia a todos!!!
+
+ane, [2026.12.22 11:41]
+[ Foto ]
+
+Margarida, [2026.12.22 11:41]
+Eu consegui com o primeiro link o timivht.com
+
+ane, [2026.12.22 11:41]
+O meu não funciona
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0b212ed8d5af082a7f8cc100c8951aeaea3dde60a5b886509f09acf43c08a5d.png)
+[Contexto 2](../../assets/originals/32585e998d33aed60e40598fa08acab4c2ed239745a4d929ada09c6afbf17b00.png)
+[Contexto 3](../../assets/originals/d7bde5009c3e77d37c824996bf51dc9f03aba7d231afe4d8c041e53a7b522272.png)
+[Contexto 4](../../assets/originals/41ad587df0023a73f01e2034c3366f7c946392b9f6659b814aa2efeb70aa4c19.png)
+[Contexto 5](../../assets/originals/b0b11da1c73088e86ca6daf5e28b6e4d61a2dcacd12e335bf3a055841c8fbfce.png)
+[Contexto 6](../../assets/originals/5946a84cad33b4ef5c7244db45718abd168fd479a900973703ed20d18c1870c2.png)
+[Contexto 7](../../assets/originals/5df9745458e76dedfefc3e06050bc5edf08b09ea83c7fe3a46d95bbcd5fce0e9.png)
+[Contexto 8](../../assets/originals/f1a22d965cf5bffa9b9801a4bf9d1b7df703a55a99246458ca4388032e1d2eec.png)
+
+## Bloco 313
+
+[Imagem de contexto](../../assets/originals/b7bd964a9a8cc6a3dd3ad458fa58ed11758f1837c374352fd4b17dff32ea5133.png)
+
+```text
+TIMI, [2026.12.22 11:38]
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Por favor, copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+
+TIMI, [2026.12.22 11:38]
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Por favor, copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+
+Snejana, [2026.12.22 11:38]
+Adoro
+
+lucila dos satos, [2026.12.22 11:38]
+[ Foto ]
+
+Juanito, [2026.12.22 11:38]
+Já testei todos os links e nada funcionou
+
+Lili, [2026.12.22 11:39]
+Igual, copiar cada um da isso
+
+Isabel, [2026.12.22 11:39]
+Acontece o mesmo com mais pessoas da equipa
+
+Neves, [2026.12.22 11:39]
+timivht.com 
+timikfu.com 
+timilqe.com 
+timibay.com 
+timiegl.com 
+timimjv.com
+Por favor, copia qualquer um dos links para o navegador do teu telemóvel, cola e abre; não cliques diretamente no link.
+
+Laura Melo, [2026.12.22 11:39]
+Eu meu também estar assim
+
+Diana, [2026.12.22 11:40]
+[ Foto ]
+
+TIMI, [2026.12.22 11:40]
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Por favor, copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+
+Fénix Infinity, [2026.12.22 11:40]
+Gente linda têm aqui: 
+
+https://timilqe.com/ 
+
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Albertino Costa, [2026.12.22 11:40]
+Bom dia
+
+Bangui, [2026.12.22 11:41]
+Já consegui
+
+Fénix Infinity, [2026.12.22 11:41]
+👍🏻
+
+Carlinda, [2026.12.22 11:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f1a22d965cf5bffa9b9801a4bf9d1b7df703a55a99246458ca4388032e1d2eec.png)
+[Contexto 2](../../assets/originals/d6cee649ff6e9d2b46d438261065a2b143a40931729bb2a61715b9d5058831be.png)
+[Contexto 3](../../assets/originals/1008ff00693656e835baf5af43cb561aeda4d0fa89a150eb0c232a0a40d1b7d4.png)
+[Contexto 4](../../assets/originals/094a418060973127c7ec640c44a63d81328c35eb8ecc9601eaef6b7061b9ea42.png)
+[Contexto 5](../../assets/originals/592a0295cf76efad87097bd0f3124b37b136f2b28b83dbd714c5abe133f6c371.png)
+[Contexto 6](../../assets/originals/7e87f4735fe40dd0d7faba5821bda497fab92743f48fc56c750984d5cf055b38.png)
+[Contexto 7](../../assets/originals/c26236dac427778a419c344b953aaf7225d018e417fe3cd5aab0589c3c9644a0.png)
+[Contexto 8](../../assets/originals/b7bd964a9a8cc6a3dd3ad458fa58ed11758f1837c374352fd4b17dff32ea5133.png)
+
+## Bloco 314
+
+[Imagem de contexto](../../assets/originals/41689871266c53d13e1f46af9858c6c1102b8f371c9e04f2b0c22913f2c0b00c.png)
+
+```text
+Bangui, [2026.12.22 11:37]
+[ Foto ]
+
+Manoel, [2026.12.22 11:37]
+👏
+
+Emanuel Q, [2026.12.22 11:38]
+tudo igual. ja sai e entrei com todos os links e NADA...
+
+Emanuel Q, [2026.12.22 11:38]
+[ Foto ]
+
+Misael Machado, [2026.12.22 11:38]
+O meu funcionou ao abrir pelo computador
+
+Djeka, [2026.12.22 11:38]
+O meu também está assim
+
+Manoel, [2026.12.22 11:38]
+Precisa assistir o vídeo
+
+Snejana, [2026.12.22 11:38]
+[ Foto ]
+
+Eduardo, [2026.12.22 11:38]
+[ Foto ]
+
+Snejana, [2026.12.22 11:38]
+Lindo
+
+TIMI, [2026.12.22 11:38]
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Por favor, copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+
+TIMI, [2026.12.22 11:38]
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Por favor, copie este endereço para o navegador Google Chrome do telemóvel e abra-o; não clique diretamente para entrar.
+
+Snejana, [2026.12.22 11:38]
+Adoro
+
+lucila dos satos, [2026.12.22 11:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7bd964a9a8cc6a3dd3ad458fa58ed11758f1837c374352fd4b17dff32ea5133.png)
+[Contexto 2](../../assets/originals/4c114d064cc419acf24a5126c8333f9e71d2024b80946f1d04b54a2042b73c48.png)
+[Contexto 3](../../assets/originals/3793a25fecdddafd2d6612907c6b9245fb10fb71caf14b0226ed1a7e9335465b.png)
+[Contexto 4](../../assets/originals/2e59a0ed2e00f98e7e80db863461b3fffabc72fb07bbd44736000b1414af11d0.png)
+[Contexto 5](../../assets/originals/4961a750735b7747358a9c41dae53217ee11876c2da52b20ea4407cd06858f49.png)
+[Contexto 6](../../assets/originals/baf4f0abcbde55d7659bb2a960e3bcada0d80689e23daf3035721461cef8e5e2.png)
+[Contexto 7](../../assets/originals/b53ac191f31d44d08d4a9d8655de761beafeb81085838e3e8152d1ee2b1daa82.png)
+[Contexto 8](../../assets/originals/41689871266c53d13e1f46af9858c6c1102b8f371c9e04f2b0c22913f2c0b00c.png)
+
