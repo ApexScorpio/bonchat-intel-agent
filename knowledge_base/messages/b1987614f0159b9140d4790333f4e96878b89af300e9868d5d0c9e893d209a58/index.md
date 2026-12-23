@@ -18312,3 +18312,202 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/349a5000aed37cc92d669ecb922468f15c7e547ab76dbc76e2acd9dfadc3fa60.png)
 [Contexto 8](../../assets/originals/204b014dcd296194bf93a5c2992a26a3bcbf5e0c49e117f8e0cf3121a21d41f9.png)
 
+## Bloco 317
+
+[Imagem de contexto](../../assets/originals/6acfbd68db996713a6fd19505b4a3ad695d9651551eb78a67c0a82b48235f235.png)
+
+```text
+marylene, [2026.12.22 11:33]
+[ Foto ]
+
+Djú, [2026.12.22 11:33]
+bom dia
+
+Lucas, [2026.12.22 11:33]
+Mesmo assim não dá
+
+Lilly, [2026.12.22 11:33]
+E quem está com problemas para introduzir o código porque não abre o espaço de introdução 😔🤦‍♀️
+
+nicollas, [2026.12.22 11:33]
+Bom dia pessoal
+
+Emanuel Q, [2026.12.22 11:33]
+Bom dia família TIMI
+
+TIMI, [2026.12.22 11:33]
+Atenção, todos: como a aplicação TIMI foi atualizada com elementos de Natal, hoje o carregamento ao iniciar sessão pode estar mais lento, ou podem ocorrer problemas de rede. Não se preocupem; experimentem iniciar sessão várias vezes.
+
+TIMI, [2026.12.22 11:33]
+Atenção, todos: como a aplicação TIMI foi atualizada com elementos de Natal, hoje o carregamento ao iniciar sessão pode estar mais lento, ou podem ocorrer problemas de rede. Não se preocupem; experimentem iniciar sessão várias vezes.
+
+Davi, [2026.12.22 11:33]
+tenta limpar o cache
+
+Eunice, [2026.12.22 11:34]
+[ Foto ]
+
+TIMI, [2026.12.22 11:34]
+timivht.com
+timikfu.com
+timilqe.com
+timibay.com
+timiegl.com
+timimjv.com
+
+Por favor, copia qualquer um dos links para o navegador do teu telemóvel, cola e abre; não cliques diretamente no link.
+
+Lilly, [2026.12.22 11:34]
+Como faz para limpar o cache??
+
+Lucas, [2026.12.22 11:34]
+O histórico certo de navegação ?
+
+Eunice, [2026.12.22 11:35]
+Bm dia estou cm problema n consigo girar a baike
+
+Bruna de Lima, [2026.12.22 11:35]
+tem gente da minha equipe, que mesmo com esses outros dominios, não abre tbm
+
+Emanuel Q, [2026.12.22 11:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/204b014dcd296194bf93a5c2992a26a3bcbf5e0c49e117f8e0cf3121a21d41f9.png)
+[Contexto 2](../../assets/originals/b343ddfb59fc145cb9318aa55dcf638da5553a5659acb7ec1e751a1f4d72360a.png)
+[Contexto 3](../../assets/originals/5ea8e4a8eb1c7ca53929c5e9077d8a8bfbb554d1605ca65ad1f5e93e38d3799f.png)
+[Contexto 4](../../assets/originals/0d80c459067294832e2949092b08b84c9112f2e59f2d8bc3e89f5fe9b02c6ad2.png)
+[Contexto 5](../../assets/originals/64612d5d7b2272bc2eff3cd46096beac85d264cea1502b305f8079ac0f90922c.png)
+[Contexto 6](../../assets/originals/0b8312bfa36946b11c67cced7412fdce91abbbf36eb69df2b19e71434d0b47f5.png)
+[Contexto 7](../../assets/originals/00a119ee9a3a8d9ac0c8926214b2702e930d1ef82e05c1f33263a8605705462a.png)
+[Contexto 8](../../assets/originals/6acfbd68db996713a6fd19505b4a3ad695d9651551eb78a67c0a82b48235f235.png)
+
+## Bloco 318
+
+[Imagem de contexto](../../assets/originals/29f1b7f0ab5bfaad028668bf970a3f8576dd89a5d0607d0b7ab3d95d2161af77.png)
+
+```text
+Nelson Ramos, [2026.12.22 11:30]
+[ Foto ]
+
+Fabi123, [2026.12.22 11:31]
+Qual o código para pedalar? tem muitas mensagens 😊
+
+Selma Paz, [2026.12.22 11:31]
+Não não…
+
+Joao, [2026.12.22 11:31]
+Eu também estou com problemas
+
+Davi, [2026.12.22 11:32]
+845767
+
+iza emidio, [2026.12.22 11:32]
+amia está ok
+
+isac dantas, [2026.12.22 11:32]
+845767
+
+Selma Paz, [2026.12.22 11:32]
+Mesmo com esses links não está a dar🤷🏻‍♀️
+
+Fabi123, [2026.12.22 11:32]
+obrigada
+
+Willa, [2026.12.22 11:32]
+O meu também não está abrir
+
+Cida, [2026.12.22 11:32]
+845767 o código!
+
+Nelson Ramos, [2026.12.22 11:32]
+fala com o teu gestor
+
+nunes, [2026.12.22 11:32]
+[ Foto ]
+
+nobregasimoes, [2026.12.22 11:32]
+O meu também não está a funcionar
+
+amaralguiamaral@gmail.com, [2026.12.22 11:32]
+Consegui fazendo pelo computador
+
+Davi, [2026.12.22 11:33]
+timivht.com 
+timikfu.com 
+timilqe.com 
+timibay.com 
+timiegl.com 
+timimjv.com
+Por favor, copia qualquer um dos links para o navegador do teu telemóvel, cola e abre; não cliques diretamente no link.
+
+marylene, [2026.12.22 11:33]
+[ Foto ]
+
+Djú, [2026.12.22 11:33]
+bom dia
+
+Lucas, [2026.12.22 11:33]
+Mesmo assim não dá
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6acfbd68db996713a6fd19505b4a3ad695d9651551eb78a67c0a82b48235f235.png)
+[Contexto 2](../../assets/originals/3a4f847a68b80e3fd82a86d1f396c249c2661d34de97d4d61f0f312fe8cbf91e.png)
+[Contexto 3](../../assets/originals/19a91bf7bc86cdd7deba540cbda8dd4c4d5b4f1b467b5fb74bc856cc2c44aeda.png)
+[Contexto 4](../../assets/originals/ad08ff3bcf92cde393294082c4b5edecbdd411dee3786c6fbabd7cd7127b97c2.png)
+[Contexto 5](../../assets/originals/4d4ac3d459957d8304d9fc8a08fbcc369101704d7eb3102ffd299504f29ef36e.png)
+[Contexto 6](../../assets/originals/b8e18aa94704b77c3f3280564ccedc9451cc149753645bb4e52cd4be43a1be39.png)
+[Contexto 7](../../assets/originals/371db3b241235b0a84c26594f37bba310b75ec43cf7d8a32fdfa093b33b86980.png)
+[Contexto 8](../../assets/originals/29f1b7f0ab5bfaad028668bf970a3f8576dd89a5d0607d0b7ab3d95d2161af77.png)
+
+## Bloco 319
+
+[Imagem de contexto](../../assets/originals/b166700968147002a3a65554cf57b176618d4234b1c60304e29ed0895c3feea6.png)
+
+```text
+Aguilar, [2026.12.22 11:30]
+[ Foto ]
+
+marcela, [2026.12.22 11:30]
+a minha está ok
+
+Leticia, [2026.12.22 11:30]
+[ Foto ]
+
+TIMI, [2026.12.22 11:30]
+timivht.com 
+timikfu.com 
+timilqe.com 
+timibay.com 
+timiegl.com 
+timimjv.com
+Por favor, copia qualquer um dos links para o navegador do teu telemóvel, cola e abre; não cliques diretamente no link.
+
+igor nascimento, [2026.12.22 11:30]
+Nao esta dar
+
+Nelson Ramos, [2026.12.22 11:30]
+[ Foto ]
+
+Fabi123, [2026.12.22 11:31]
+Qual o código para pedalar? tem muitas mensagens 😊
+
+Selma Paz, [2026.12.22 11:31]
+Não não…
+
+Joao, [2026.12.22 11:31]
+Eu também estou com problemas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b84e513d66b2dd80b5d2a9cc8f4b6b014dc1342afeff4d5bdac1152f49c48f4d.png)
+[Contexto 2](../../assets/originals/7f37a6fd6a6dd605a72eef76b86c7b677ba0cce8a09f9650d383632699081c13.png)
+[Contexto 3](../../assets/originals/e47a968aa4b8fe555a6e3716791807be5a961afdf8329da9528631f03122b13c.png)
+[Contexto 4](../../assets/originals/37b933feff2bf3e11f9d9a73b2f168cb23b3473a5ccd960595c45d3c3800189c.png)
+[Contexto 5](../../assets/originals/be350e97f414d00d6e6670573d4cf73431ea22669a8c18d2f548d24ebbda0782.png)
+[Contexto 6](../../assets/originals/d559047d610c31986a9e4de061c0dbc802b72e39300e1f76ed83d4972d5e0fd9.png)
+[Contexto 7](../../assets/originals/7723f75f9d78163d3c637fed80bc6b85aa387c3cdd14c23af5d5cb663101b0f9.png)
+[Contexto 8](../../assets/originals/b166700968147002a3a65554cf57b176618d4234b1c60304e29ed0895c3feea6.png)
+
