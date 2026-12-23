@@ -3480,3 +3480,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3588569084cee07c4f7c0126bd8f57af2efbb0d68892da27697d2b43b6803b67.png)
 [Contexto 8](../../assets/originals/6c4daa78e8643b1351456f331fd97b485ff67a5043fccf468abe1edcd821699d.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/deaaa84e3c7f4f28fe54de48ab817dac6d21e31966f52f81af5b0d197088e45d.png)
+
+```text
+Lopes, [2026.12.22 20:05]
+[ Foto ]
+
+Vanda, [2026.12.22 20:05]
+[ Foto ]
+
+Alexandre, [2026.12.22 20:05]
+Olá
+
+Agnalda, [2026.12.22 20:05]
+[ Foto ]
+
+Blanche, [2026.12.22 20:05]
+Boa noite
+
+Gonçalves, [2026.12.22 20:05]
+[ Foto ]
+
+Lanoria, [2026.12.22 20:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3dac745300c5354e0c4ced96c50e668e624b8773467fe176ba83e7832329ed6c.png)
+[Contexto 2](../../assets/originals/7ab0cb45595d1f3364e78c36f026014abddf65e0a3b7988fe6c98b065e1df12d.png)
+[Contexto 3](../../assets/originals/c0153b7075a38eaecce3e684fc57311d5097daa5a2b12d5374dfe8a36f0a5cd8.png)
+[Contexto 4](../../assets/originals/29cc289a35aa8bd9113b941332eae70419ce88e3980b1404146fea1575493048.png)
+[Contexto 5](../../assets/originals/fe76c72ca207e2bff5293ee764e7ca541feea4913ca26ba0f123f3c22f24d527.png)
+[Contexto 6](../../assets/originals/a328ea24834756ab5154ad92bcc9f60855a885e390b729cd5551c69cb0ddeeff.png)
+[Contexto 7](../../assets/originals/c29b077e4d636cc56d24c5a48a5863cd85520279da31cd5668d289b4cfc48040.png)
+[Contexto 8](../../assets/originals/deaaa84e3c7f4f28fe54de48ab817dac6d21e31966f52f81af5b0d197088e45d.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/2039d137464c67e1b19e3ac45a2089e5ea2256c70f283f40e7fbbd854530b2ec.png)
+
+```text
+Fénix Infinity, [2026.12.22 20:04]
+[ Foto ]
+
+Íris Fernandes, [2026.12.22 20:04]
+[ Foto ]
+
+Vanda, [2026.12.22 20:05]
+Quero deixar aqui o meu reconhecimento e agradecimento ao Alexey por todo o trabalho que tem desenvolvido. É uma pessoa que demonstra dedicação, empenho e compromisso com a equipa, estando sempre disposto a ajudar, orientar e contribuir para o crescimento de todos. O seu esforço merece ser valorizado e reconhecido. Sem dúvida, tem o meu respeito, admiração e apoio!
+
+Baptista, [2026.12.22 20:05]
+[ Foto ]
+
+Lopes, [2026.12.22 20:05]
+[ Foto ]
+
+Vanda, [2026.12.22 20:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6306a5cac460a49a9a65253f3ea2e106b73a1760bd862fe9932cf2687e28d4b1.png)
+[Contexto 2](../../assets/originals/cb9a5e107f1754db4e4e2689bd15ef7fd142b218dfb9cb52a651bb05947c7b66.png)
+[Contexto 3](../../assets/originals/765df20d0216d49bda9e329fe1e357bf093c6eb042549412d70d72231555c573.png)
+[Contexto 4](../../assets/originals/feda1dffe69811a04220f5651205e5559dbd785b490aa3276eb8687f7074fc85.png)
+[Contexto 5](../../assets/originals/e7bb732e3701ef094a5d428266e571c9a443dabcf902a7b0a7f6624769366721.png)
+[Contexto 6](../../assets/originals/ee24a27d48fde600d30e513f7787d48c0b095cf9f3cdcb0c17d6dc869bbee72c.png)
+[Contexto 7](../../assets/originals/dcb67f07089e8b369246719a0ccced8e3427b505d572e6dd773ededac88515aa.png)
+[Contexto 8](../../assets/originals/2039d137464c67e1b19e3ac45a2089e5ea2256c70f283f40e7fbbd854530b2ec.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/8391d61e47fcd5d57e8879986fc69888484b630b6de2c298aba68a61b2eb2d7a.png)
+
+```text
+Mikael, [2026.12.22 20:03]
+[ Foto ]
+
+Lopes, [2026.12.22 20:03]
+[ Foto ]
+
+Douglas, [2026.12.22 20:04]
+[ Foto ]
+
+Paula, [2026.12.22 20:04]
+Boa noite
+
+priscila, [2026.12.22 20:04]
+Boa noite
+
+Fevia, [2026.12.22 20:04]
+Boa noite
+
+priscila, [2026.12.22 20:04]
+Boa noite
+
+steve, [2026.12.22 20:04]
+Boa noite
+
+Sandra sousa, [2026.12.22 20:04]
+onde está sendo a reunião
+
+Fénix Infinity, [2026.12.22 20:04]
+[ Foto ]
+
+Íris Fernandes, [2026.12.22 20:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa757ac7f4318036f638a6bf0d99b1b78438ff5938ee4f5368d67a3f571ddc20.png)
+[Contexto 2](../../assets/originals/7fdb2d298307806bece2ea031d50b51b9462a1341c6ce424fc9c4d09fa1bfff8.png)
+[Contexto 3](../../assets/originals/0e72a53b352aca77ee2f7a1a1023c5f52786b4fe73033dd6ed0590e5e6f5fdb4.png)
+[Contexto 4](../../assets/originals/7116fe3541b4fe01f1e9e1848e323fd4f50fc2f2fdd1fde63369c9d12c26e642.png)
+[Contexto 5](../../assets/originals/a7ccfcf0801298a0f9471ae41b62145fb9b444905ae3ee0f71a688e34d158731.png)
+[Contexto 6](../../assets/originals/18980f249f218cb9222956c7ab47fad3429f87dd49a83bdf98929d081e445346.png)
+[Contexto 7](../../assets/originals/16081d02087f02a78d3b1b34414744fd2890c662a749aac7c90985c2f69efdae.png)
+[Contexto 8](../../assets/originals/8391d61e47fcd5d57e8879986fc69888484b630b6de2c298aba68a61b2eb2d7a.png)
+
