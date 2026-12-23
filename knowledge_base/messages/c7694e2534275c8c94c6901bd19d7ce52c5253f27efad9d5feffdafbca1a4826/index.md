@@ -455,3 +455,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/261207c994f4b4c718f65e5e4453e79c21fc0e693f0745c0ade70ec087c038e0.png)
 [Contexto 8](../../assets/originals/994cc368194e69dc2d81ca40dec7007285ce34df8840a0e13c82396001ef6a33.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/aa173d490544d6a67b66d3af4ab509af822db9e9bee10e15f86c75a9072552f9.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.22 20:24]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.22 20:25]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:25]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas e 95 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Hoje é a última vez; quando as vagas forem preenchidas, esta campanha de benefícios termina.
+
+ARL &ALA&JP, [2026.12.22 20:25]
+muito agradecido pelo suporte
+
+Delfina, [2026.12.22 20:25]
+[ Foto ]
+
+Antonio, [2026.12.22 20:26]
+[ Foto ]
+
+Antonio, [2026.12.22 20:26]
+primeiro investimento na timi mall
+
+Luis Quintas, [2026.12.22 20:27]
+[ Foto ]
+
+Campos, [2026.12.22 20:27]
+[ Foto ]
+
+Helena, [2026.12.22 20:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/994cc368194e69dc2d81ca40dec7007285ce34df8840a0e13c82396001ef6a33.png)
+[Contexto 2](../../assets/originals/67099e9ee32ef42fc6a9d738652ea770f29a569bf1fcb234d4319ce74df35872.png)
+[Contexto 3](../../assets/originals/870ba6e8d90ca07fd9f6d7358d29caf29bd956ebe1ac7e08cb1f3b9ed35a2f45.png)
+[Contexto 4](../../assets/originals/7021c4c0779ee352dea032c8b5aa571fae42413d22a17b7756fa251bfc439a60.png)
+[Contexto 5](../../assets/originals/1f59699d60817dc6fa168ee7261f3658c53f86276b1fe2e4be1598c5b83bd055.png)
+[Contexto 6](../../assets/originals/29f9b24c1134988bf5c3672569a1d0cbd612db0e9ea783823f20b0b235a3e73d.png)
+[Contexto 7](../../assets/originals/0f2597c14eb6da4841e78848693541a64a356b6f44c92d83c04e39ac2479fede.png)
+[Contexto 8](../../assets/originals/aa173d490544d6a67b66d3af4ab509af822db9e9bee10e15f86c75a9072552f9.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/2d2badad5943ffcc90bc647a967d4cd43abe568303287671df91e164391c5e49.png)
+
+```text
+Douglas, [2026.12.22 20:22]
+[ Foto ]
+
+Douglas, [2026.12.22 20:22]
+[ Foto ]
+
+Helena, [2026.12.22 20:22]
+[ Foto ]
+
+Miguel, [2026.12.22 20:23]
+[ Foto ]
+
+Miguel, [2026.12.22 20:23]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:24]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+TIMI Mall — Administrador, [2026.12.22 20:25]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:25]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas e 95 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Hoje é a última vez; quando as vagas forem preenchidas, esta campanha de benefícios termina.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0fe643a46c70aa0b4485e63669b3eb6a3a1176b22d277ea8b258be7ba646827e.png)
+[Contexto 2](../../assets/originals/1f74e1c565b38febaaf072d40360407376a804414b4b48f935d9bda30ec8551b.png)
+[Contexto 3](../../assets/originals/bc5b91a57907cf2a7cb22acbf751ff5a31f730198de4c1d228393baba22277f0.png)
+[Contexto 4](../../assets/originals/9dd404d6c668c751f3a3f4b58113307bbdf0c15d2c9a9c86f9b0bedba0cc1cd3.png)
+[Contexto 5](../../assets/originals/fc6b00494a0920083d35f685d349e5b87ace6850983614ab91e91e711467170e.png)
+[Contexto 6](../../assets/originals/95972115efce00ea148593107c93484b84ebe7327419f8fceba01f2bb1f24183.png)
+[Contexto 7](../../assets/originals/0030fcc9106c88438036aff70fe1a98d563cffa1f4231c37480f59ecc920d455.png)
+[Contexto 8](../../assets/originals/2d2badad5943ffcc90bc647a967d4cd43abe568303287671df91e164391c5e49.png)
+
