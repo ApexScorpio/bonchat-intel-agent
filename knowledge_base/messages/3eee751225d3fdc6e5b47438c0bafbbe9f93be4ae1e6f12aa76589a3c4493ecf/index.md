@@ -1553,3 +1553,168 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/11548f563953ff1181f63617c238061fb8f47c88c83942ed5a8e6db3ed0625a5.png)
 [Contexto 8](../../assets/originals/c0ba726ede7c4313c7d095a34274e040a9fd72aea75c4410bb2bdcebf1830cd9.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/071bf59f28e7c6ec76a8a5cebf6ae403cd4c453dade0bf20d21e87f60f4674e5.png)
+
+```text
+António Matias, [2026.12.22 21:28]
+0.41
+
+Carlos, [2026.12.22 21:28]
+[ Foto ]
+
+Henriques Ferreira, [2026.12.22 21:28]
+0,71
+
+YARA VARELA, [2026.12.22 21:28]
+0.1
+
+Costa, [2026.12.22 21:28]
+0.37
+
+Michele, [2026.12.22 21:28]
+[ Foto ]
+
+michele, [2026.12.22 21:28]
+0.44
+
+Helenice, [2026.12.22 21:28]
+0.48
+
+Raquel, [2026.12.22 21:28]
+0.87
+
+Albertino Costa, [2026.12.22 21:28]
+0,26 obrigado
+
+Agnalda, [2026.12.22 21:28]
+0,11
+
+Sirlei Aparecida Silva, [2026.12.22 21:28]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.22 21:28]
+73
+
+melo, [2026.12.22 21:28]
+0,31
+
+Natalya 🌺, [2026.12.22 21:28]
+0.79
+
+hellen, [2026.12.22 21:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a0e8fd564e08c5897f5823e8c947479831e17f2b2e581ca4f98e50d0828fb4a.png)
+[Contexto 2](../../assets/originals/0906057958b2d150f4b166bc4a5dff31fac03e3a5e1384cb3bea9dcbe20d240a.png)
+[Contexto 3](../../assets/originals/9ee48ec09fda179691b9369ff7895aee36162e7eb9c5aa359419d506ce0ed02a.png)
+[Contexto 4](../../assets/originals/2aed5f83d088fefe45d861c91efb2f9f2f3db02473557c59f0a09f0e5c986ab0.png)
+[Contexto 5](../../assets/originals/dedbec1982814adc93470d6953773d62fb3dfc005bce86557fa67d68202f9782.png)
+[Contexto 6](../../assets/originals/913b807b4f6905b015d89fddfa79287c24f5f108ce07914b7f10c30235cc96af.png)
+[Contexto 7](../../assets/originals/10a6249c136df7ff622e58eb3e3a118524ee9be85c070dd40436020055101ba2.png)
+[Contexto 8](../../assets/originals/071bf59f28e7c6ec76a8a5cebf6ae403cd4c453dade0bf20d21e87f60f4674e5.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/9e1fa28fdf99219db1b8c94140db87686213ab3ea224a14511fbff5e7b88920a.png)
+
+```text
+Aliona, [2026.12.22 21:27]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.22 21:27]
+Vamos equipa
+
+Theodore, [2026.12.22 21:27]
+Código da sorte: 355743
+
+Quem tiver o número a terminar em 68 pode receber uma máquina de café de 60 dólares.
+Atenção: é preciso comprar o artigo real para efeitos de reembolso.
+
+Hugo, [2026.12.22 21:28]
+[ Foto ]
+
+Daisy, [2026.12.22 21:28]
+0,42
+
+Olga, [2026.12.22 21:28]
+0.41
+
+Lucas Leal, [2026.12.22 21:28]
+0.46
+
+António Matias, [2026.12.22 21:28]
+0.41
+
+Carlos, [2026.12.22 21:28]
+[ Foto ]
+
+Henriques Ferreira, [2026.12.22 21:28]
+0,71
+
+YARA VARELA, [2026.12.22 21:28]
+0.1
+
+Costa, [2026.12.22 21:28]
+0.37
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/071bf59f28e7c6ec76a8a5cebf6ae403cd4c453dade0bf20d21e87f60f4674e5.png)
+[Contexto 2](../../assets/originals/1fb4c62e77f974064873931ad995aae0b7019c220130b3400af48cde11878186.png)
+[Contexto 3](../../assets/originals/fbfadaeee6b6a1675465742f64f94a73db939ef0e2516c2ed5da8a5361b10ac1.png)
+[Contexto 4](../../assets/originals/cd7f904ed3b03a50e4e127c3bc1e5f530524b35e6b3eeb32cc7448766182c00d.png)
+[Contexto 5](../../assets/originals/d089a15ab4332750d51dc721dffca074a2bc82d998b26684eb0669cad710785e.png)
+[Contexto 6](../../assets/originals/296b0ed29c0f4314144acdb6463b446ada7db733a87d86e3e5746cd9c5fdba3b.png)
+[Contexto 7](../../assets/originals/7ab1ca4185b7370225ae164a401acd233cfa8b17868b859881a95ac3a54ede12.png)
+[Contexto 8](../../assets/originals/9e1fa28fdf99219db1b8c94140db87686213ab3ea224a14511fbff5e7b88920a.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/f09dd003c94385f19a06e4cd0b3dedffc4f9bceeeeebe75c5be90c8948630398.png)
+
+```text
+Ferr.:, [2026.12.22 21:27]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.22 21:27]
+[ Foto ]
+
+Fernando, [2026.12.22 21:27]
+Ganhei uma Mercedes monólogo com motorista e cobrador. 😂
+
+Leandro, [2026.12.22 21:27]
+O meu está chegando 😍
+
+Nuno Ferreira TIMI, [2026.12.22 21:27]
+[ Foto ]
+
+Aliona, [2026.12.22 21:27]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.22 21:27]
+Vamos equipa
+
+Theodore, [2026.12.22 21:27]
+Código da sorte: 355743
+
+Quem tiver o número a terminar em 68 pode receber uma máquina de café de 60 dólares.
+Atenção: é preciso comprar o artigo real para efeitos de reembolso.
+
+Hugo, [2026.12.22 21:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b9f4d67a6a9e61dda8b1b2530dbc8d20c88a8380f4bf81d13deb5dde6636befe.png)
+[Contexto 2](../../assets/originals/4aee090c6290d959660df192a712d114b8bdb4176dbaf1f25bc76dc64621f3e8.png)
+[Contexto 3](../../assets/originals/e47a2b1a916dac782dfab13ce8b800b2531c8b810339c8428618d462c0a6153b.png)
+[Contexto 4](../../assets/originals/da5cf1da445d3cba5c366adc13036a195a169e927f28258971840d5303bfc944.png)
+[Contexto 5](../../assets/originals/eadc4ca2cbd5ba07562508dc3129b7a26c34423b90c40bb722dd0802fb747dc0.png)
+[Contexto 6](../../assets/originals/8b7f1989d1ca0b8dc79ad5c445c52ad6d790a17c94ee99b394b811b55a94cba7.png)
+[Contexto 7](../../assets/originals/1769443fd0fadbe979a86fe216de13ed87737746ae63d32ec4de56179423d856.png)
+[Contexto 8](../../assets/originals/f09dd003c94385f19a06e4cd0b3dedffc4f9bceeeeebe75c5be90c8948630398.png)
+
