@@ -1390,3 +1390,160 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ceed266b3220b6bca4ea50e6d3f7948497f4936caf7002e0ec287235f98384e8.png)
 [Contexto 8](../../assets/originals/055ccffb0328ff55bc5f8b6f47d226e66454dc74057a01fdddf3c23c80ac6152.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/30aa8abb440a8c6791b8b208aee15d0fd6fa1726b29eda2034cf31cb023ff4f7.png)
+
+```text
+Yuliia, [2026.12.22 11:34]
+[ Foto ]
+
+Yuliia, [2026.12.22 11:34]
+[ Foto ]
+
+Yuliia, [2026.12.22 11:34]
+[ Foto ]
+
+Yuliia, [2026.12.22 11:34]
+[ Foto ]
+
+Yuliia, [2026.12.22 11:34]
+[ Foto ]
+
+Yuliia, [2026.12.22 11:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b632568ac2409dff73c4d62e5aa74f3fb5df8539fbb1aa8a6058f462e25d2e82.png)
+[Contexto 2](../../assets/originals/b4a3edeae79a571d3129be013f787c324ee3bbee1100c8bad6597e554018755b.png)
+[Contexto 3](../../assets/originals/c5cccdb2c2cc125d24ec65d851b269ae4afad370068cc87ec8f2ac1da4c3b0c6.png)
+[Contexto 4](../../assets/originals/2d1c0e6ae5acb1e45fddb632f3e0d020725bf4b8915331cfb47482501259b0a3.png)
+[Contexto 5](../../assets/originals/2ab3d1a18ecb66bfdf0e467146022d29d7cf3d36a3a978969b58faebae8a1ea9.png)
+[Contexto 6](../../assets/originals/d4630f00ed45000ae0c3ed79e2e037ad52b2c5f5d0ed6ceef876fd3460bb8ab6.png)
+[Contexto 7](../../assets/originals/b91962d800202116d8ad0444a5a07ab277105f82bb0d5ba86c9bde94e68caa23.png)
+[Contexto 8](../../assets/originals/30aa8abb440a8c6791b8b208aee15d0fd6fa1726b29eda2034cf31cb023ff4f7.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/633665a0faa33848ffcb292761a405ea3463b0ba250ec377922d5de644365d05.png)
+
+```text
+fahig, [2026.12.22 11:00]
+obrigado James e equipe timi
+
+TIMI, [2026.12.22 11:03]
+[ Vídeo ]
+
+TIMI, [2026.12.22 11:03]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+Ferr.:, [2026.12.22 11:17]
+Top
+
+Carlos Samuel de Sousa, [2026.12.22 11:18]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.22 11:18]
+feliz NATAL
+
+Suzana Dos Anjos Rodrigues, [2026.12.22 11:21]
+«Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano».💪🙏🥳
+
+Lazara Duarte, [2026.12.22 11:33]
+O aplicativo TIMi ficou lindo demais 🌲🎄🎁
+
+Yuliia, [2026.12.22 11:34]
+[ Foto ]
+
+Yuliia, [2026.12.22 11:34]
+[ Foto ]
+
+Yuliia, [2026.12.22 11:34]
+[ Foto ]
+
+Yuliia, [2026.12.22 11:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30aa8abb440a8c6791b8b208aee15d0fd6fa1726b29eda2034cf31cb023ff4f7.png)
+[Contexto 2](../../assets/originals/44b97d2fffde433e10d046726c7026dd619a2a5e620cfd681c34ed67d367fef0.png)
+[Contexto 3](../../assets/originals/0326b636e0a3ad8aec924fbc67fd8725158d24693b7930ce1d53a3638c29a0d2.png)
+[Contexto 4](../../assets/originals/51db6578f61a759c1884e2fddaeaa064dcd4a13bb911531ea9dac2a8df2f1ea3.png)
+[Contexto 5](../../assets/originals/fe90956b24618e3d47fbb24e71cd38038eee7069d801a68066f6b5dafc69b884.png)
+[Contexto 6](../../assets/originals/745009b09059539119ae66215edaac5ac46bccc2d3dbcd9ffc593aef7b9ec7d0.png)
+[Contexto 7](../../assets/originals/9d542e599a27f86fbea960bf40a82198fa4037b62929d802c5af5425ea6bdef0.png)
+[Contexto 8](../../assets/originals/633665a0faa33848ffcb292761a405ea3463b0ba250ec377922d5de644365d05.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/ff4d4e8413a6b3dd90b325ac4d449caa27f2ca1f48dddb5b26e6bd1a17dd69cf.png)
+
+```text
+Rosi Soares, [2026.12.22 09:52]
+[ Foto ]
+
+Rosi Soares, [2026.12.22 09:53]
+Que belíssima que está nossa TIMI ❤️
+Feliz Natal para todos!🌟
+
+Nuno Rebelo, [2026.12.22 09:58]
+😍
+
+Esteves, [2026.12.22 10:15]
+[ Foto ]
+
+alan, [2026.12.22 10:17]
+[ Foto ]
+
+alan, [2026.12.22 10:17]
+obrigado James
+
+Andrade, [2026.12.22 10:19]
+Não é isso, deve ser alguma coisa da atualização, daqui a pouco volta ao normal
+
+kadu, [2026.12.22 10:33]
+Bom dia
+
+rselingardi, [2026.12.22 10:33]
+[ Foto ]
+
+TIMI, [2026.12.22 10:41]
+[ Vídeo ]
+
+TIMI, [2026.12.22 10:41]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+Doris, [2026.12.22 10:57]
+Parabéns Branca 😘😘 mereces tudo... boas festas!!
+
+fahig, [2026.12.22 11:00]
+[ Arquivo : Screenshot_20261222-105821_Brave_1.png ]
+
+fahig, [2026.12.22 11:00]
+obrigado James e equipe timi
+
+TIMI, [2026.12.22 11:03]
+[ Vídeo ]
+
+TIMI, [2026.12.22 11:03]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+Ferr.:, [2026.12.22 11:17]
+Top
+
+Carlos Samuel de Sousa, [2026.12.22 11:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/633665a0faa33848ffcb292761a405ea3463b0ba250ec377922d5de644365d05.png)
+[Contexto 2](../../assets/originals/b5f3b2ec5a497118ecd2182b4f6cd5851f787c0decb88c2678ae2fe72df1d405.png)
+[Contexto 3](../../assets/originals/db26e4b2041352d1a48d90d4456faee6518cd8df487a743b010a468f7e2f12aa.png)
+[Contexto 4](../../assets/originals/e293ba17f18d8523c0242793723050943b287b087e48e40f0df342f2ab652dc5.png)
+[Contexto 5](../../assets/originals/3fec5feedd7803e5b62d01e3eb689c1f3c197f75e06e4d67d52a3644becb1d30.png)
+[Contexto 6](../../assets/originals/ed62ab2fac009ce34d8f82629714079072e696a98d18193cc75977c08edc524b.png)
+[Contexto 7](../../assets/originals/f38c98f926e4ef28f6a411727ab45b9b6cf16848f942178c5dc904ee2b37bd31.png)
+[Contexto 8](../../assets/originals/ff4d4e8413a6b3dd90b325ac4d449caa27f2ca1f48dddb5b26e6bd1a17dd69cf.png)
+
