@@ -1915,3 +1915,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/59546457776bd9a74d0b3daab44728b2a1a48b3fa78df269f9d0320d1b2720ac.png)
 [Contexto 8](../../assets/originals/21f71ad485508ff54f61e08f7af912cf6cfca3eb700bd35e3c81add71468ef41.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/bbfec3566c1e9cd99141e7a0e1ab576f4ee78b217a744f95d5f716fe8f09b52c.png)
+
+```text
+Alexandre Souza - Brasil, [2026.12.22 21:25]
+[ Foto ]
+
+Cleitin, [2026.12.22 21:25]
+[ Foto ]
+
+Said Ali, [2026.12.22 21:25]
+❤️🥰✨
+
+Raquel, [2026.12.22 21:25]
+[ Foto ]
+
+Raquel, [2026.12.22 21:26]
+[ Foto ]
+
+Raquel, [2026.12.22 21:26]
+[ Foto ]
+
+Manuel Duarte, [2026.12.22 21:26]
+deve ser quentinha
+
+Brice Cunha, [2026.12.22 21:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21f71ad485508ff54f61e08f7af912cf6cfca3eb700bd35e3c81add71468ef41.png)
+[Contexto 2](../../assets/originals/f1b677c1620938c74f552d69bce15f9552a33910f07bddc12a76a7dc908e5120.png)
+[Contexto 3](../../assets/originals/fa755ce6a2b9467d513101787088497e08e9c1dd5f6e6282d3efd05a7784a18d.png)
+[Contexto 4](../../assets/originals/3998e526ca7bbd6674e1693c0133dce1768badd7a4369b9b970334358d9ae3bd.png)
+[Contexto 5](../../assets/originals/ceab12dd1a69bc17d8c33ed710838a9157c475b76fffb655d2264ee9636abff9.png)
+[Contexto 6](../../assets/originals/a44b63fd7f19c6b301a6147611ab28d24cdd703a9de56fa661c3a9c6bda12bd7.png)
+[Contexto 7](../../assets/originals/ba6b9bdfa02c0c7dd013bfe3d5dee73e07a5c205292f32abd5c70113cb0567ea.png)
+[Contexto 8](../../assets/originals/bbfec3566c1e9cd99141e7a0e1ab576f4ee78b217a744f95d5f716fe8f09b52c.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/2b5dcfcf1e9d0c593bf6ef8095d5255626ec5dd6c02981f88ca59938ad8ef552.png)
+
+```text
+Paula, [2026.12.22 21:25]
+[ Foto ]
+
+Solange, [2026.12.22 21:25]
+Um tipo de echarpe em lã .
+
+mendes, [2026.12.22 21:25]
+Só dia 24
+
+Alessandra, [2026.12.22 21:25]
+[ Foto ]
+
+Neuza Alexandra, [2026.12.22 21:25]
+🤭😉
+
+Alexandre Souza - Brasil, [2026.12.22 21:25]
+[ Foto ]
+
+Cleitin, [2026.12.22 21:25]
+[ Foto ]
+
+Said Ali, [2026.12.22 21:25]
+❤️🥰✨
+
+Raquel, [2026.12.22 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bbfec3566c1e9cd99141e7a0e1ab576f4ee78b217a744f95d5f716fe8f09b52c.png)
+[Contexto 2](../../assets/originals/1b2d45bfe8799ce374ff4f80057debaa57635c5ab7023428018a93d1554f5653.png)
+[Contexto 3](../../assets/originals/a3a5f82f4c2464b1b05d16ab03af72ba6f6b73b46c7931fbed5b6569810c9926.png)
+[Contexto 4](../../assets/originals/aa76c7835c37d64e74f7519dadde5b87207d4261b2be77a9d6c1699aa45d4980.png)
+[Contexto 5](../../assets/originals/fff11d71b88f1d8650fe3d1bbb6cae004c8d7b969f49bd289865f20a3140bbd4.png)
+[Contexto 6](../../assets/originals/968aaa47dbf6b54b938c9c5193e6b3b6d0702fd4146979b4b2ba215edc134f11.png)
+[Contexto 7](../../assets/originals/519932a23d82e9299c500bebeafb3b983601f48f521ee726bcf4fbd5bc729c3c.png)
+[Contexto 8](../../assets/originals/2b5dcfcf1e9d0c593bf6ef8095d5255626ec5dd6c02981f88ca59938ad8ef552.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/1a4e281d2a34e4833201eccf0544928da57670e49ba0d8cc2a714c24390909bd.png)
+
+```text
+Suely Domingues, [2026.12.22 21:24]
+[ Foto ]
+
+Salomé, [2026.12.22 21:25]
+❤️🌹🌹🌹
+
+Aline, [2026.12.22 21:25]
+Conheço isso 😊
+
+jonatas silva, [2026.12.22 21:25]
+não recibi nada
+
+Nilza Batista, [2026.12.22 21:25]
+Não recebi nada
+
+Andrea Bispo, [2026.12.22 21:25]
+Eu quero Paz e amor. 💪♥️🙏
+
+Aguiar, [2026.12.22 21:25]
+ola boa noite
+
+Aline, [2026.12.22 21:25]
+🥹🤗
+
+Tiago, [2026.12.22 21:25]
+Obrigado pelo presente 🫂
+
+Manoel, [2026.12.22 21:25]
+ainda não recebi nada
+
+Jacyra Sebastião, [2026.12.22 21:25]
+Não recebi
+
+Paula, [2026.12.22 21:25]
+[ Foto ]
+
+Paula, [2026.12.22 21:25]
+[ Foto ]
+
+Solange, [2026.12.22 21:25]
+Um tipo de echarpe em lã .
+
+mendes, [2026.12.22 21:25]
+Só dia 24
+
+Alessandra, [2026.12.22 21:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/312005b46844457993fa6bff16b7e670c32746c4a66973556e05ed55ecd280f7.png)
+[Contexto 2](../../assets/originals/feb01bc718dfb70812fef671ae4e2be8ebb1dabdf62f203f618cc582345ca1d2.png)
+[Contexto 3](../../assets/originals/b8f050db2797eb6391e35920e6a2a58843fb4d852292d657c15e00bd61394b76.png)
+[Contexto 4](../../assets/originals/894cafe0828c33786b5a2c0b23bc4e81eb1b09c56739166e1b5bf09a1ac70d91.png)
+[Contexto 5](../../assets/originals/cf27104f95eff2f43b86e74a4ac48af535ce4cb9a2de1802ba3ff89ead981b9f.png)
+[Contexto 6](../../assets/originals/b454705c53af7d35cafff629d8f73d24120c644a4c9c94ab58f7455ab95a8068.png)
+[Contexto 7](../../assets/originals/764b5b8430758741769bf131965e1f5d4850bfee8e69e6b049d8ac3ec75b8480.png)
+[Contexto 8](../../assets/originals/1a4e281d2a34e4833201eccf0544928da57670e49ba0d8cc2a714c24390909bd.png)
+
