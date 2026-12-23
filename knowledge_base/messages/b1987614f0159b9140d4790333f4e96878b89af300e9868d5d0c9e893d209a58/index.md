@@ -6348,3 +6348,167 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fe796049db8a0464b9ad07058b3455233188063e13759ec10082e5eb56e051bd.png)
 [Contexto 8](../../assets/originals/fe0fd1e44246de5d84853c056d3fb50b1294ab79055e79106de73aacf013d76b.png)
 
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/92059d88da989bb713cf97e5daf538c4ecc3c898bef91d3c05e4e55d293c8218.png)
+
+```text
+Miguel, [2026.12.22 16:38]
+Já informei os membros da minha equipa 👏🏻👏🏻
+
+TIMI--NO.08, [2026.12.22 16:41]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 16:41]
+🎉🎉🎉Parabéns ao parceiro Kemoel pela promoção bem-sucedida a agente de nível 3! 
+
+Cada promoção é o reconhecimento do esforço pessoal e do contributo para a equipa, e também o ponto de partida rumo a novos objetivos.
+
+Esperamos que mais parceiros tomem o Kemoel como exemplo, melhorem continuamente as suas capacidades, ajudem ativamente os membros da equipa a crescer e criem com ações concretas os seus próprios resultados brilhantes! 🚀
+
+Selma Paz, [2026.12.22 16:41]
+[ Foto ]
+
+PADRINHO, [2026.12.22 16:42]
+parabens ganhaste 10 usdt  tira um printe e manda ao teu gestor
+
+Santos, [2026.12.22 16:43]
+1.55
+
+rodrigues, [2026.12.22 16:44]
+Eu tirei 0,35
+
+Marie, [2026.12.22 16:44]
+[ Arquivo : PHOTO-2026-12-22-16-13-44.jpg ]
+
+Douglas, [2026.12.22 16:47]
+Exatamente só precisamos de partilhar a captura de tela com o gestor para receber a recompensa
+
+Costa, [2026.12.22 16:47]
+Obrigada igualmente 🙏🏽
+
+camila ferreira, [2026.12.22 16:48]
+Boa tarde
+
+Cindy, [2026.12.22 16:48]
+[ Foto ]
+
+Cindy, [2026.12.22 16:48]
+Mais uma vez ajudei os novos membros da equipa a preparar as contas TIMI MALL para comprarem às 20h00.
+
+Carlinda, [2026.12.22 16:50]
+Esta noite ainda tenho dois membros que vão comprar o pacote de boas-vindas
+
+Miguel, [2026.12.22 16:54]
+Também ainda tenho um membro que precisa de comprar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe0fd1e44246de5d84853c056d3fb50b1294ab79055e79106de73aacf013d76b.png)
+[Contexto 2](../../assets/originals/33a0fd409baaf33402bbb835e4b6c6b5f18745f24f888d253b75e2f50bc94ebb.png)
+[Contexto 3](../../assets/originals/ef53b6bebd48714002c83d44147ae514e3a871565798ec79591a1bb61f2f10cf.png)
+[Contexto 4](../../assets/originals/9e209af997e2b27e8094478eab7ae7aa5f31d62258e61fc55378b79ca9a0c569.png)
+[Contexto 5](../../assets/originals/32d205614a58dd3cf094e69f1511113f052e88bda5926331a1349c0fda078d4b.png)
+[Contexto 6](../../assets/originals/d6e2fa7f32062515ab71c35466b337f9ac75f6b8256ea5d562ee680429882d1e.png)
+[Contexto 7](../../assets/originals/ff58e4bef834c0a777695ea2fa5da56e01487853715d7b398a4a911aae6be9a8.png)
+[Contexto 8](../../assets/originals/92059d88da989bb713cf97e5daf538c4ecc3c898bef91d3c05e4e55d293c8218.png)
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/e4bdc050316eb7b46647c342c74ffd8c2a135525f470c694a6878535fc7494a6.png)
+
+```text
+Eduardo, [2026.12.22 16:28]
+[ Foto ]
+
+FerMatos, [2026.12.22 16:29]
+[ Foto ]
+
+Fernando, [2026.12.22 16:31]
+😎👏👏👏
+
+Cristorrone, [2026.12.22 16:31]
+já esgotou
+
+ira, [2026.12.22 16:31]
+[ Foto ]
+
+Carlinda, [2026.12.22 16:33]
+[ Foto ]
+
+Miguel, [2026.12.22 16:38]
+Já informei os membros da minha equipa 👏🏻👏🏻
+
+TIMI--NO.08, [2026.12.22 16:41]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 16:41]
+🎉🎉🎉Parabéns ao parceiro Kemoel pela promoção bem-sucedida a agente de nível 3! 
+
+Cada promoção é o reconhecimento do esforço pessoal e do contributo para a equipa, e também o ponto de partida rumo a novos objetivos.
+
+Esperamos que mais parceiros tomem o Kemoel como exemplo, melhorem continuamente as suas capacidades, ajudem ativamente os membros da equipa a crescer e criem com ações concretas os seus próprios resultados brilhantes! 🚀
+
+Selma Paz, [2026.12.22 16:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92059d88da989bb713cf97e5daf538c4ecc3c898bef91d3c05e4e55d293c8218.png)
+[Contexto 2](../../assets/originals/08e31c8792449eb399459a62ee01ea9b224d331d5d08f32e1910f17643ce9871.png)
+[Contexto 3](../../assets/originals/34497d03afa81da409cb4efd117b9041b810e27f8785989e4b6c3cc251b3f1ae.png)
+[Contexto 4](../../assets/originals/b1d5751cc59edd0021d5f1a39bbd68a31965949c270651bc2018417559d59096.png)
+[Contexto 5](../../assets/originals/1440ace35edcfe37bab7a6c4c75be87bd622548fbd9f380700fa5d265d3a93a1.png)
+[Contexto 6](../../assets/originals/2b2f9357b616d49c73f8db76c7848cf95652375de57ffbb919aa7f88fe34a64e.png)
+[Contexto 7](../../assets/originals/7fc57fee65d5cc8129adea067e8797e4fd0c412e675a43db672f89960bd63aa1.png)
+[Contexto 8](../../assets/originals/e4bdc050316eb7b46647c342c74ffd8c2a135525f470c694a6878535fc7494a6.png)
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/28f6c0f43a01386c38cf692b62f95c70789ea20774143215c5bdb7e6d1861893.png)
+
+```text
+Davi, [2026.12.22 16:22]
+👏👏👏 a loja da sorte
+
+Alberto, [2026.12.22 16:23]
+[ Foto ]
+
+Alberto, [2026.12.22 16:23]
+1.4
+
+TIMI--NO.08, [2026.12.22 16:25]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 16:26]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+Marie, [2026.12.22 16:26]
+Parabéns
+
+gustavo, [2026.12.22 16:27]
+[ Foto ]
+
+Eduardo, [2026.12.22 16:28]
+[ Foto ]
+
+FerMatos, [2026.12.22 16:29]
+[ Foto ]
+
+Fernando, [2026.12.22 16:31]
+😎👏👏👏
+
+Cristorrone, [2026.12.22 16:31]
+já esgotou
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e4bdc050316eb7b46647c342c74ffd8c2a135525f470c694a6878535fc7494a6.png)
+[Contexto 2](../../assets/originals/3ded63e24f67d4cd8ea8c9ac6bf97861d3c8c0ad23178858f65a5e5eb709a2ea.png)
+[Contexto 3](../../assets/originals/335881a562be5926a49dcc7f9e46892f3333d8aee6d1e2bfb213c2991f7c0bdf.png)
+[Contexto 4](../../assets/originals/22c3124fb74f17b67dc1e2a01f5085f976f9f8ef0f2f863161d315017d6af15e.png)
+[Contexto 5](../../assets/originals/24258ca262bf4626b90cf0564cc2723f8c10bed640560a7460c4590206e7846c.png)
+[Contexto 6](../../assets/originals/24ac8e10c3794c3d3d0ec9ce504d3bcc87d70937582674ba07203c264b8f6e62.png)
+[Contexto 7](../../assets/originals/46d4b8ff61951c6fe5e70f1f2bc38b31eb0ef5b128289b7a032356ace1d66213.png)
+[Contexto 8](../../assets/originals/28f6c0f43a01386c38cf692b62f95c70789ea20774143215c5bdb7e6d1861893.png)
+
