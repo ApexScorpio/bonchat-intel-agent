@@ -9180,3 +9180,169 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1fab03ed71733b22cea3c2cc729ddefa5faff803efef19186463f363e1ac0103.png)
 [Contexto 8](../../assets/originals/9ac599b6bbd8f4e13d24ae411efc5c35a9959f7edbdebb8ce5261f7fd8319601.png)
 
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/43d6182b0cb0e66a8d3c08f89557e3d266ea69c6c2eb0e4c44428d7e63af1bcb.png)
+
+```text
+Ana Petrucci, [2026.12.22 11:45]
+[ Foto ]
+
+Ana Petrucci, [2026.12.22 11:45]
+[ Foto ]
+
+Ana Petrucci, [2026.12.22 11:45]
+[ Foto ]
+
+Laura Melo, [2026.12.22 11:45]
+O meu também tá igual
+
+bebe, [2026.12.22 11:47]
+bom dia
+
+Márcia Pereira, [2026.12.22 11:47]
+Bom dia quem não conseguir meter a bicicleta andar tenham calma.
+
+Márcia Pereira, [2026.12.22 11:48]
+Pode estarem algum erro, pois como mudaram o estilo da timi pode estar ainda em baixo. Tenham calma
+
+Cindy, [2026.12.22 11:48]
+[ Vídeo ]
+
+Cindy, [2026.12.22 11:49]
+Ajudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+Cindy, [2026.12.22 11:51]
+[ Foto ]
+
+Cindy, [2026.12.22 11:51]
+Olá a todos, sou a Cindy. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Alex Arrais, [2026.12.22 11:55]
+Bom dia a Todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ac599b6bbd8f4e13d24ae411efc5c35a9959f7edbdebb8ce5261f7fd8319601.png)
+[Contexto 2](../../assets/originals/4428546b6953e2958276f1cfcecb82848fb29b23cecd9b57bb5cc3a31858f986.png)
+[Contexto 3](../../assets/originals/4b702f9555458e67b34e8934bd5b7742211742b6a02ae996ce3dbf5d558c42ad.png)
+[Contexto 4](../../assets/originals/22a2d0bd38b98a919c696280be55ca958899555d36166aaaa9a9420f5dbc7a81.png)
+[Contexto 5](../../assets/originals/8defd2050337a5436d18d488d02b4f95a96d8778cbc4769ec1fcc67749142d60.png)
+[Contexto 6](../../assets/originals/fde6d26ce5db7e68ff2eea7223cf379e530150e57f2a22097d5846ef1ff43a3a.png)
+[Contexto 7](../../assets/originals/42940bfd2ae4ae93feb73a3f12f1bc55d8522cfaeacbca65b725e5d8d431512c.png)
+[Contexto 8](../../assets/originals/43d6182b0cb0e66a8d3c08f89557e3d266ea69c6c2eb0e4c44428d7e63af1bcb.png)
+
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/6a27bdfc0150e61cbdb4e52754058c12c0d1b22b2ee701b2aec1ba195bf9c2e9.png)
+
+```text
+Lilia, [2026.12.22 11:29]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 11:32]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 11:32]
+já fechei e voltei a entrar... CONTINUA VAZIO !!!
+
+Nelson Ramos, [2026.12.22 11:33]
+fala com o teu gestor
+
+Nelson Ramos, [2026.12.22 11:34]
+tens respondido ao theodore
+
+Palma, [2026.12.22 11:36]
+845767 o código de hoje
+
+abel, [2026.12.22 11:36]
+O meu também não aparece
+
+Albertino Costa, [2026.12.22 11:41]
+Bom dia
+
+Jhonatan, [2026.12.22 11:42]
+[ Foto ]
+
+Jhonatan, [2026.12.22 11:42]
+aqui aparece perfeitamente
+
+Neves, [2026.12.22 11:43]
+Bom dia parceiros
+
+Ana Petrucci, [2026.12.22 11:45]
+[ Foto ]
+
+Ana Petrucci, [2026.12.22 11:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/357c71c36c5f3c521894e9096b6d9623bcdb4576103835e6df7b2f1ef977c185.png)
+[Contexto 2](../../assets/originals/a066c0f874e6beb33c237bc5d4ae50251fd5257ac4ece50d71fec60ac7a29999.png)
+[Contexto 3](../../assets/originals/34b01f6b3be545c20eb039def635697ca8d2f38d02adf738a6e4cb45137e9690.png)
+[Contexto 4](../../assets/originals/c0c6cc1d652932537ecd89990e626dceae826caa3506a5b98f1045d4d01c81ed.png)
+[Contexto 5](../../assets/originals/66036fe9e1fbf579e1d5019cfa8fea4eff98af6065e9dad7e32163f6d1c98ce1.png)
+[Contexto 6](../../assets/originals/b25b7f494260a0b8ef6d38e142e2de3567ee69c760cdd3a91cf6777884674111.png)
+[Contexto 7](../../assets/originals/5dd48a89b428ddd278e27c1cd902f9029bf13b75d294056423eb91b21ea44885.png)
+[Contexto 8](../../assets/originals/6a27bdfc0150e61cbdb4e52754058c12c0d1b22b2ee701b2aec1ba195bf9c2e9.png)
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/ecf1a85d84d23e25b109dd96fd29cd2f9954dbc2eef0b142b86ac5ab72572beb.png)
+
+```text
+Felismina, [2026.12.22 11:27]
+Sou a Felismina e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+JE Castanheira, [2026.12.22 11:28]
+fechem a app e voltem a entrar. Está tudo a funcionar bem 👍
+
+Lilia, [2026.12.22 11:29]
+[ Foto ]
+
+Lilia, [2026.12.22 11:29]
+[ Foto ]
+
+Lilia, [2026.12.22 11:29]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 11:32]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 11:32]
+já fechei e voltei a entrar... CONTINUA VAZIO !!!
+
+Nelson Ramos, [2026.12.22 11:33]
+fala com o teu gestor
+
+Nelson Ramos, [2026.12.22 11:34]
+tens respondido ao theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6a27bdfc0150e61cbdb4e52754058c12c0d1b22b2ee701b2aec1ba195bf9c2e9.png)
+[Contexto 2](../../assets/originals/e5ee316bc927372e5ed09b2dec55a8e020aecb68bcd8f5e75ff6b96ac732f4b6.png)
+[Contexto 3](../../assets/originals/bfd241f2e91f07599ce21d5b0d29e1472ba7dcd8fc5808f39359e67a27eab0e3.png)
+[Contexto 4](../../assets/originals/68815d4e9dadcbdda024f5f903c114655194d310bd49b07651336746f34563d3.png)
+[Contexto 5](../../assets/originals/30f07abc945ab92a88bbdcac13629299ac3c80278267064a10251b188b1ac29d.png)
+[Contexto 6](../../assets/originals/d5ff729862207dc88edfdd6d23f42ffa86d58991294fd8b6f95bb11277292757.png)
+[Contexto 7](../../assets/originals/594acc949ad524c9598f3e4717d07dc714b5684ec10305fbaa488b5eb53b7969.png)
+[Contexto 8](../../assets/originals/ecf1a85d84d23e25b109dd96fd29cd2f9954dbc2eef0b142b86ac5ab72572beb.png)
+
