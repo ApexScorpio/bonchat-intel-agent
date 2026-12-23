@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T01:33:20.743847",
+  "at": "2026-12-23T01:36:06.392423",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-22",
@@ -94,19 +94,19 @@
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_partial",
   "native_message_copy_complete": false,
   "scans": [
     "d2ae3c4470180231fd0e75f6d397e4db7d41bb1b91128ba00acef7fea8bf5aa1",
@@ -121,7 +121,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 148.547
+    "elapsed_seconds": 314.188
   },
   "purpose": null,
   "scope_id": null,
