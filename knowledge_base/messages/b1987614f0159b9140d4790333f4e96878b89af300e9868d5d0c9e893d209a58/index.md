@@ -4733,3 +4733,192 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/40938545d77d22f7c2fa8bd09d20103a6d77481db771cce37413549c208f291c.png)
 [Contexto 8](../../assets/originals/0773dac338b5af53257118dd3d0b2a5eaae12261ba7e6b48610a92105dbaecd2.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/a9ec0d9d82b08c2692f63248dcab1b3966772eca531b9a462e0b8d6b753a6c76.png)
+
+```text
+TIMI, [2026.12.22 19:15]
+Tanto no desenvolvimento do mercado como na construção da equipa ou na cooperação a longo prazo a confiança mútua é sempre a base da cooperação se surgirem problemas durante a cooperação ou tiveres dúvidas sobre continuar a cooperar podes solicitar a saída de acordo com a política da empresa sem precisar de explicar motivos pessoais
+
+TIMI, [2026.12.22 19:15]
+A política de proteção de ativos divulgada pela empresa inclui o tratamento de reembolso em 10 minutos e a garantia de perdas de fundos sendo as condições e o processo específicos de aplicação conforme a política oficial o TIMI respeita a escolha de cada parceiro e valoriza também os direitos legítimos de todos
+
+TIMI, [2026.12.22 19:16]
+Caros parceiros o Natal não é só uma época de partilhar bênçãos mas também uma boa oportunidade para fortalecer laços e transmitir calor espero que todos participem ativamente na atividade de presentes contabilizem atempadamente o número de pessoas e de unidades e contactem o vosso gestor para fazer os preparativos
+
+TIMI, [2026.12.22 19:16]
+Que os presentes de Natal transmitam calor e que a ação da equipa crie valor feliz Natal para todos e espero que cada parceiro colha crescimento e progresso no TIMI
+
+TIMI, [2026.12.22 19:17]
+[ Foto ]
+
+TIMI, [2026.12.22 19:17]
+Hoje à noite, às 19h30, teremos uma transmissão em direto especial, com uma entrevista exclusiva a João Cruz — o proprietário da primeira loja 4S da TIMI!
+
+Esta é uma oportunidade de conhecer de perto a experiência de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+📌 Horário da transmissão em direto: 22 de dezembro de 2026 (terça-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+TIMI, [2026.12.22 19:17]
+[ Foto ]
+
+TIMI, [2026.12.22 19:17]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+TIMI, [2026.12.22 19:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0773dac338b5af53257118dd3d0b2a5eaae12261ba7e6b48610a92105dbaecd2.png)
+[Contexto 2](../../assets/originals/9d31aec4118255d7c7b44b4458244643ca854abbb1884d447f6add31c509177a.png)
+[Contexto 3](../../assets/originals/bc5fb10f9d11291b6b45cae2eef09178236488825ca92a3dd92ba8091be5f149.png)
+[Contexto 4](../../assets/originals/3ceca8635545b774e611d940ce5ce62b5270afa57ef50acc2cb88d2c816c0fd2.png)
+[Contexto 5](../../assets/originals/9740f5c05f7bc9497355ebe02434dee6d34ffa4802890532f757cf341ad769a0.png)
+[Contexto 6](../../assets/originals/9bdb04355aeedbe29515742e4bd913ee73298a143c71ac3a11f6e3014a50be22.png)
+[Contexto 7](../../assets/originals/2dbf00b1d86edf4dc1ce0dc14c845ddec6610fd638ff4c85ac75c56924bffb89.png)
+[Contexto 8](../../assets/originals/a9ec0d9d82b08c2692f63248dcab1b3966772eca531b9a462e0b8d6b753a6c76.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/46c108c1a8c5e40c9598e71842ac7372805c85e714eb376f2e8395cc965eba1b.png)
+
+```text
+TIMI, [2026.12.22 19:14]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:14]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:14]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:14]
+O TIMI oferece a todos uma plataforma e oportunidades de desenvolvimento mas para alcançar os teus objetivos depende em última análise da ação concreta ter 5 membros da equipa a usar dispositivos T3 permite candidatar-te a elite de nível S e receber uma recompensa de 300 dólares
+
+TIMI, [2026.12.22 19:14]
+Ter 5 membros da equipa a usar dispositivos T4 ou de nível superior permite candidatar-te a elite de nível SS e receber uma recompensa de 1000 dólares ajudar membros da equipa a promover-se a elite de nível S ou SS também dá direito a recompensas de 200 dólares ou 500 dólares respetivamente conforme as regras oficiais da empresa
+
+TIMI, [2026.12.22 19:15]
+[ Foto ]
+
+TIMI, [2026.12.22 19:15]
+A empresa oferece a plataforma e a equipa precisa de ser construída em conjunto espero que cada agente cumpra seriamente as suas funções lidere bem a sua equipa e ajude os membros a crescer a força da equipa vem da participação de cada um só com apoio mútuo e esforço conjunto é que se pode ir mais longe
+
+TIMI, [2026.12.22 19:15]
+[ Foto ]
+
+TIMI, [2026.12.22 19:15]
+Tanto no desenvolvimento do mercado como na construção da equipa ou na cooperação a longo prazo a confiança mútua é sempre a base da cooperação se surgirem problemas durante a cooperação ou tiveres dúvidas sobre continuar a cooperar podes solicitar a saída de acordo com a política da empresa sem precisar de explicar motivos pessoais
+
+TIMI, [2026.12.22 19:15]
+A política de proteção de ativos divulgada pela empresa inclui o tratamento de reembolso em 10 minutos e a garantia de perdas de fundos sendo as condições e o processo específicos de aplicação conforme a política oficial o TIMI respeita a escolha de cada parceiro e valoriza também os direitos legítimos de todos
+
+TIMI, [2026.12.22 19:16]
+Caros parceiros o Natal não é só uma época de partilhar bênçãos mas também uma boa oportunidade para fortalecer laços e transmitir calor espero que todos participem ativamente na atividade de presentes contabilizem atempadamente o número de pessoas e de unidades e contactem o vosso gestor para fazer os preparativos
+
+TIMI, [2026.12.22 19:16]
+Que os presentes de Natal transmitam calor e que a ação da equipa crie valor feliz Natal para todos e espero que cada parceiro colha crescimento e progresso no TIMI
+
+TIMI, [2026.12.22 19:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9ec0d9d82b08c2692f63248dcab1b3966772eca531b9a462e0b8d6b753a6c76.png)
+[Contexto 2](../../assets/originals/b8a5d19f7817acfcf735812d563fa66f3652dd58b7853c90e75bf0e6b3d27968.png)
+[Contexto 3](../../assets/originals/e5f0e72495119b39b9a0b4f79fa9281e6c27e607ee0fea889f14f472dd416851.png)
+[Contexto 4](../../assets/originals/2679d1d7491acf91cf4c1608c7576f3eac186f35ad5b89461bcbbc1786000a1c.png)
+[Contexto 5](../../assets/originals/e577c3ce07184502ecf89d5b547976d9763667bd38d7a7456fe6d6d99621b5e7.png)
+[Contexto 6](../../assets/originals/8f71f3f399293a9a3bf05f1ce55142c818f9baa34ac78fc94a5e07863ddec768.png)
+[Contexto 7](../../assets/originals/1314315256b8d77a721f4824d62fefe1749c78c5478e97ce31997b51b3a22b14.png)
+[Contexto 8](../../assets/originals/46c108c1a8c5e40c9598e71842ac7372805c85e714eb376f2e8395cc965eba1b.png)
+
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/9ab3f1d3f89e1e552a749a31a2e28cd9fef530e899af8b3f3d7453c8a12c190e.png)
+
+```text
+TIMI, [2026.12.22 19:03]
+[ Foto ]
+
+TIMI, [2026.12.22 19:03]
+[ Foto ]
+
+TIMI, [2026.12.22 19:04]
+Este ano vamos também continuar este calor e esperamos que mais pessoas participem e que mais famílias e amigos sintam as bênçãos de Natal do TIMI
+
+TIMI, [2026.12.22 19:04]
+Não só podes oferecer o presente à tua família aos teus vizinhos mas também aos colegas e amigos para que mais pessoas à tua volta conheçam o TIMI e partilhem a alegria da época
+
+TIMI, [2026.12.22 19:04]
+Pedimos a todos os parceiros que contabilizem ativamente a quantidade de presentes de que precisam incluindo as unidades necessárias para si próprios familiares colegas e amigos
+
+TIMI, [2026.12.22 19:05]
+Depois de concluíres a contagem contacta atempadamente o teu gestor e informa o número concreto de pessoas e de presentes para que se possa fazer uma organização uniforme
+
+TIMI, [2026.12.22 19:05]
+Pedimos a todos os agentes que transmitam obrigatoriamente a mensagem a cada membro da equipa garantindo que a notificação chega a todos e que a contagem é precisa sem esquecimentos
+
+TIMI, [2026.12.22 19:07]
+Queremos que as bênçãos de Natal do TIMI cheguem à vida de mais pessoas e que este calor se espalhe por todas as ruas de Portugal
+
+TIMI, [2026.12.22 19:07]
+Entretanto depois da última reunião do diretor-geral Jonathan cada vez mais parceiros começaram a agir ativamente esforçando-se por atingir a meta de rendimento de 2500 euros por mês
+
+TIMI, [2026.12.22 19:08]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:09]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:09]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:10]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:11]
+Também há muitos parceiros que através do seu próprio esforço conseguiram tornar-se elite e agentes do TIMI o crescimento destes parceiros exemplares é um exemplo que todos devem seguir e alcançar
+
+TIMI, [2026.12.22 19:14]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:14]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:14]
+[ Vídeo ]
+
+TIMI, [2026.12.22 19:14]
+O TIMI oferece a todos uma plataforma e oportunidades de desenvolvimento mas para alcançar os teus objetivos depende em última análise da ação concreta ter 5 membros da equipa a usar dispositivos T3 permite candidatar-te a elite de nível S e receber uma recompensa de 300 dólares
+
+TIMI, [2026.12.22 19:14]
+Ter 5 membros da equipa a usar dispositivos T4 ou de nível superior permite candidatar-te a elite de nível SS e receber uma recompensa de 1000 dólares ajudar membros da equipa a promover-se a elite de nível S ou SS também dá direito a recompensas de 200 dólares ou 500 dólares respetivamente conforme as regras oficiais da empresa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46c108c1a8c5e40c9598e71842ac7372805c85e714eb376f2e8395cc965eba1b.png)
+[Contexto 2](../../assets/originals/a3f08efd7d4bfb81670092389cd088cbfe68dae57b4ac2e12fd26691f57731e1.png)
+[Contexto 3](../../assets/originals/77f708c9a3cb8d352c95173a937a054473bb5c1f1ac4ecea788880876ece1571.png)
+[Contexto 4](../../assets/originals/7509315414ebd6943cb5f2a6031c5169c3e99eef0585036d84027db12ddccae6.png)
+[Contexto 5](../../assets/originals/0a8244fe47adf9fae462445f320a0d6c87c7d5119c28e37e0717821897cdb527.png)
+[Contexto 6](../../assets/originals/e89736f0f0e5d8d3cb8dc377e977b5171afaa426984ce8ada8e9dc8554199d23.png)
+[Contexto 7](../../assets/originals/db58545ba9c0cc37b753b53fd0ba35487186698313f4370c6a7b4f078656727c.png)
+[Contexto 8](../../assets/originals/9ab3f1d3f89e1e552a749a31a2e28cd9fef530e899af8b3f3d7453c8a12c190e.png)
+
