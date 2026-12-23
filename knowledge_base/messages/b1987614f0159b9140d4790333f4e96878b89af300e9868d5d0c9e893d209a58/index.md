@@ -9845,3 +9845,231 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/947b140ad19929b37a5038d764abee51c2bb316d004ade3d2c98a0d0d8ec790a.png)
 [Contexto 8](../../assets/originals/0f001396a976fdec9be3a94144de3f5a3b70d3cb3fd9cef1efd29eae108422c6.png)
 
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/fd6a2abfda307013dbe498d856ff4ba6fad8aa51744605201aa549ea9de2be42.png)
+
+```text
+Diana, [2026.12.22 15:53]
+[ Foto ]
+
+Diana, [2026.12.22 15:53]
+Voltei a carregar a conta TIMI MALL de um membro da equipa
+
+Mendonca, [2026.12.22 15:56]
+boa tarde, geralmente é padronizada para 123456, depois você consegue mudar
+
+Laura, [2026.12.22 15:56]
+boa tarde
+
+Dhyne, [2026.12.22 15:56]
+boa tarde 🌹
+
+Ana pimpão, [2026.12.22 15:56]
+Boa tarde
+
+oliveira, [2026.12.22 15:56]
+Boa tarde
+
+Manuel 👑, [2026.12.22 15:57]
+boa tarde
+
+nuñez, [2026.12.22 15:57]
+boa tarde
+
+mariocosta, [2026.12.22 15:58]
+👉Boa Tarde a todos 🌟🌟🌟
+
+maria Lourenço, [2026.12.22 15:58]
+Boa tarde a todos
+
+Nascimento, [2026.12.22 15:58]
+boa tarde
+
+Fernando, [2026.12.22 15:58]
+[ Foto ]
+
+Fernando, [2026.12.22 15:58]
+[ Foto ]
+
+Fernando, [2026.12.22 15:58]
+A loja de Carnaxide deseja a todos um maravilhoso e Santo Natal a todas as famílias TIMI! 
+E com enorme orgulho e em demonstração de gratidão para com os agentes constituídos neste grupo onde temos o Gestor Theodore como principal alicerce do grupo, que oferecemos uma carinhosa prenda e os seus Certificados personalizados com seus nomes e nível de agentes.
+Feliz Natal! By Fernando Team.
+
+Marquinhos95, [2026.12.22 15:58]
+Vamos a isso
+
+RICKI PIRI, [2026.12.22 15:59]
+SIGA!!!
+
+Vieira, [2026.12.22 16:00]
+boa tarde
+
+Simoes1974, [2026.12.22 16:00]
+Boa tarde a todos
+
+NadiyaR, [2026.12.22 16:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0f001396a976fdec9be3a94144de3f5a3b70d3cb3fd9cef1efd29eae108422c6.png)
+[Contexto 2](../../assets/originals/52a73e1a4f7f8e2788c83fa63b578b914caad0753b39703a9553aca678ee5a98.png)
+[Contexto 3](../../assets/originals/7f2650caaaa32331d5b678b3efa3c3d44c29d9ab54e925b5e3e4f09747d43a08.png)
+[Contexto 4](../../assets/originals/a7e76e6c08e05a7f3b9053c2e6cc2582b73d47a0a205c3c21c2f9410c75a906c.png)
+[Contexto 5](../../assets/originals/c253be18dcf86734e5d8bf5bb510ac0816b8f08fbb57308c23d8ad9e5bdff3cb.png)
+[Contexto 6](../../assets/originals/6b09dadaf8aaa50eb88d00065bf2eb0eac3c934aecfca6cc4cad8de5424881db.png)
+[Contexto 7](../../assets/originals/36b6ce947f10a87476062e3e0911bf88d4507be082d916524d7281d23cd61552.png)
+[Contexto 8](../../assets/originals/fd6a2abfda307013dbe498d856ff4ba6fad8aa51744605201aa549ea9de2be42.png)
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/ed8d05294296a6fd4c834dc1c45a9b2b08b0c09275bb930f4445e3142bbb43aa.png)
+
+```text
+Denis Cabral, [2026.12.22 15:45]
+[ Foto ]
+
+Carla Ferreira, [2026.12.22 15:48]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+macedo, [2026.12.22 15:49]
+Boa tarde grupo. Como tenho acesso a senha de transação? Para o levantamento
+
+Luiz, [2026.12.22 15:49]
+Boa tarde
+
+Wilson, [2026.12.22 15:50]
+Boa tarde
+
+TIMI, [2026.12.22 15:51]
+[ Vídeo ]
+
+TIMI, [2026.12.22 15:51]
+🎉🎉🎉Se trabalhares 20 dias, o que podes receber?
+A Leila ganhou um iPhone 18 na TIMI em 20 dias.
+
+Francisco, [2026.12.22 15:52]
+boa tarde
+
+Fabíola Mourão, [2026.12.22 15:52]
+Que maravilha
+
+gustavo, [2026.12.22 15:52]
+👏🏽👏🏽👏🏽👏🏽
+
+Jose Oliveira, [2026.12.22 15:52]
+Boa Tarde a todos
+
+Tortosa, [2026.12.22 15:52]
+maravilla
+
+Nicoly, [2026.12.22 15:53]
+Parabéns Leila
+
+mariocosta, [2026.12.22 15:53]
+[ Foto ]
+
+Diana, [2026.12.22 15:53]
+[ Foto ]
+
+Diana, [2026.12.22 15:53]
+Voltei a carregar a conta TIMI MALL de um membro da equipa
+
+Mendonca, [2026.12.22 15:56]
+boa tarde, geralmente é padronizada para 123456, depois você consegue mudar
+
+Laura, [2026.12.22 15:56]
+boa tarde
+
+Dhyne, [2026.12.22 15:56]
+boa tarde 🌹
+
+Ana pimpão, [2026.12.22 15:56]
+Boa tarde
+
+oliveira, [2026.12.22 15:56]
+Boa tarde
+
+Manuel 👑, [2026.12.22 15:57]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd6a2abfda307013dbe498d856ff4ba6fad8aa51744605201aa549ea9de2be42.png)
+[Contexto 2](../../assets/originals/e4a86e48b5b1ae2e4c1908e13f6c469087a3b78eea39f22ffaaa2630195ac6e6.png)
+[Contexto 3](../../assets/originals/b825dd72e2ae1ce8251f5690d63d7a2713d3179273bf16dba8f226eee4691784.png)
+[Contexto 4](../../assets/originals/8d9835ae78221073dfe865b75051297143297940d4041f4d1aa62bbcb681cfab.png)
+[Contexto 5](../../assets/originals/566145c6766dcd8528bde08a2deacb263c3dcaf9f87e33eadf8e46b7b4d50b53.png)
+[Contexto 6](../../assets/originals/059aba0676278be263938112515dc8c768e1024e060d42dc98a6b55caef37178.png)
+[Contexto 7](../../assets/originals/bcba2347028bd1589b397e5a6ef68fb5932bf2b8e91a021c19c9a943a1424410.png)
+[Contexto 8](../../assets/originals/ed8d05294296a6fd4c834dc1c45a9b2b08b0c09275bb930f4445e3142bbb43aa.png)
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/e01c3573b71c10a6cb25853a3f376b7a3d6be38d3c04ace925fff1858b18947f.png)
+
+```text
+Denis Cabral, [2026.12.22 15:44]
+Hoje à noite, às 19h30, teremos uma transmissão em direto especial, com uma entrevista exclusiva a João Cruz — o proprietário da primeira loja 4S da TIMI!
+
+Esta é uma oportunidade de conhecer de perto a experiência de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+📌 Horário da transmissão em direto: 22 de dezembro de 2026 (terça-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Denis Cabral, [2026.12.22 15:44]
+timiswn.com 
+timivzm.com 
+timiyia.com
+timiskd.com
+timiigc.com 
+timikeb.com 
+timihqs.com
+timiwvy.com
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+Denis Cabral, [2026.12.22 15:45]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 15:45]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 15:45]
+[ Foto ]
+
+Carla Ferreira, [2026.12.22 15:48]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+macedo, [2026.12.22 15:49]
+Boa tarde grupo. Como tenho acesso a senha de transação? Para o levantamento
+
+Luiz, [2026.12.22 15:49]
+Boa tarde
+
+Wilson, [2026.12.22 15:50]
+Boa tarde
+
+TIMI, [2026.12.22 15:51]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/744e422848ed3c7faf6e1fb2d364f55b445eeed83898c8153637cbeed75fb90b.png)
+[Contexto 2](../../assets/originals/7c9dd93dcebe29e54bf1253bfe1453e9d7e4acd6e9c70fe231384a2a304486e6.png)
+[Contexto 3](../../assets/originals/98eb5cd5323d5346dc051edf2cac621b04d7c55264a34afc9d6987f210f1b210.png)
+[Contexto 4](../../assets/originals/1b76be98ad00bf267d587b3b1236162fe9658b9b61c7d8dad04ef16c99c9a8fd.png)
+[Contexto 5](../../assets/originals/a60b6e627a70b456ddca2ce4c62b3c1549e7e55a610a1b9e749b23440696343c.png)
+[Contexto 6](../../assets/originals/ac06c07761e3cb7505664ff48329cb40c3b7fa63da00571396aa1827b8ccb07d.png)
+[Contexto 7](../../assets/originals/eb47f96192b3af112864aeb7ad1a352e4d0f389d7f8aa8d53f182a00d71868ac.png)
+[Contexto 8](../../assets/originals/e01c3573b71c10a6cb25853a3f376b7a3d6be38d3c04ace925fff1858b18947f.png)
+
