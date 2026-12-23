@@ -14061,3 +14061,187 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8658376578327393472362168ea721cc7feb283353a2bdd501cd90dbe4bd37db.png)
 [Contexto 8](../../assets/originals/aebd2d84d5e18bce42de12f1d1cbf8c8651f52353fad480077d380de5dd9d633.png)
 
+## Bloco 235
+
+[Imagem de contexto](../../assets/originals/405c9a05e3bcd09946470b3d12aea7574be9675f29f06b811712d1c29ea95265.png)
+
+```text
+TIMI, [2026.12.22 13:06]
+[ Vídeo ]
+
+TIMI, [2026.12.22 13:06]
+Quando a sua equipa recrutar um total de 5 membros com dispositivo T4 ou superior, pode ser promovido a SS Elite e receber uma recompensa de 1000 USDT.
+
+TIMI, [2026.12.22 13:07]
+Alguns parceiros podem pensar que convidar 5 pessoas de uma só vez não é fácil.
+
+TIMI, [2026.12.22 13:07]
+[ Foto ]
+
+TIMI, [2026.12.22 13:07]
+Quando convidares um total de 3 membros com dispositivo T4 ou superior, podes solicitar ao teu gestor 50% da recompensa SS Elite, no valor de 500 USDT.
+
+TIMI, [2026.12.22 13:08]
+[ Foto ]
+
+TIMI, [2026.12.22 13:08]
+Quando acumulares 5 membros com dispositivo T4 ou superior, podes continuar a receber os restantes 500 USDT de recompensa.
+
+TIMI, [2026.12.22 13:08]
+As informações acima referem-se à recompensa SS Elite.
+
+TIMI, [2026.12.22 13:08]
+Se, depois de te juntares à TIMI, o teu convidante, por motivos pessoais, não tiver tempo para te ajudar nem para te acompanhar no desenvolvimento conjunto, podes aceitar a ajuda oferecida por outros membros da equipa.
+
+TIMI, [2026.12.22 13:08]
+Ou, enquanto líder de equipa, tens de acompanhar atempadamente os membros da tua equipa.
+
+TIMI, [2026.12.22 13:09]
+[ Foto ]
+
+TIMI, [2026.12.22 13:09]
+Por exemplo:
+A pode ajudar H. Tal como no conteúdo desta imagem, se A ajudar H a ser promovido a SS Elite, H pode receber 1000 USDT de recompensa de promoção SS, e A pode receber 500 USDT de recompensa de apoio.
+
+TIMI, [2026.12.22 13:09]
+[ Foto ]
+
+TIMI, [2026.12.22 13:10]
+Se A ajudar K a convidar um membro com dispositivo T3 ou superior, K pode ser promovido a S Elite; assim, A pode receber 200 USDT de recompensa de apoio por formação de equipa Elite, e K pode receber 300 USDT de recompensa S Elite por formação de equipa.
+
+TIMI, [2026.12.22 13:10]
+Por isso, hoje quero dizer a todos: cada pessoa que se junta à TIMI quer ganhar dinheiro para melhorar a sua vida. Se não tiveres tempo para ajudar os membros da tua equipa, não esperes que sejam outros a ajudá-los — afinal, a recompensa de apoio é de 200 USDT ou 500 USDT.
+
+TIMI, [2026.12.22 13:11]
+As informações da interação de hoje são sobre as recompensas de promoção Elite e as recompensas de apoio à equipa.
+
+TIMI, [2026.12.22 13:11]
+Após o fim da interação, podem verificar quantas pessoas faltam aos membros da vossa equipa para serem promovidos a agentes. Se os ajudarem, também podem receber recompensas — ajudando-se a vocês próprios e aos amigos a ganhar recompensas em conjunto.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aebd2d84d5e18bce42de12f1d1cbf8c8651f52353fad480077d380de5dd9d633.png)
+[Contexto 2](../../assets/originals/ce375d94e46e4886d2cb16f026f880f4d47100bdacdc3cfa90f235962416e8b0.png)
+[Contexto 3](../../assets/originals/440fe68513102c7029c8881c4db1cb3612454de3ad0e3e26f4260eb7475e6d11.png)
+[Contexto 4](../../assets/originals/153219aeb4e201559375851a0790b16fecdf35f983f8f617eb61d8760973cfa2.png)
+[Contexto 5](../../assets/originals/dcf14c125e4320689f53eeeac5ef53985c003446f91bed9d99967da5b679808b.png)
+[Contexto 6](../../assets/originals/f537bc7281aa4f08845ecc8999b60943e2fc1f69d37fcf282774c4f7bdf9dc2e.png)
+[Contexto 7](../../assets/originals/d64048cf134814f40e9caa3f1bde4d0c74742d1d3ec1a5f5724ab1e3d3b1ca5f.png)
+[Contexto 8](../../assets/originals/405c9a05e3bcd09946470b3d12aea7574be9675f29f06b811712d1c29ea95265.png)
+
+## Bloco 236
+
+[Imagem de contexto](../../assets/originals/a6d8d6f6aae6776392730714e2f77991e641fecf5c24f4b0b8dc1bf79c25d8a3.png)
+
+```text
+Natalia, [2026.12.22 13:01]
+[ Foto ]
+
+Omar, [2026.12.22 13:01]
+[ Foto ]
+
+TIMI, [2026.12.22 13:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+TIMI, [2026.12.22 13:02]
+Recentemente, muitos parceiros não compreendem bem porque é que algumas pessoas conseguem receber 1000 USDT de recompensa num só dia, enquanto outras só recebem 300 USDT de recompensa.
+
+TIMI, [2026.12.22 13:03]
+Por isso, hoje vou levar-vos detalhadamente a interagir sobre este conteúdo. Pedimos a todos os parceiros que leiam o conteúdo com atenção; quando o conhecerem bem, saberão como se ajudar a ganhar mais recompensas.
+
+TIMI, [2026.12.22 13:03]
+Em primeiro lugar, temos de distinguir o que é S Elite e o que é SS Elite.
+
+TIMI, [2026.12.22 13:03]
+[ Vídeo ]
+
+TIMI, [2026.12.22 13:04]
+Quando a sua equipa recrutar um total de 5 membros com dispositivo T3, pode ser promovido a S Elite e receber uma recompensa de 300 USDT.
+
+TIMI, [2026.12.22 13:04]
+Alguns parceiros podem pensar que convidar 5 pessoas de uma só vez não é fácil, por isso agora vou dizer-vos.
+
+TIMI, [2026.12.22 13:05]
+[ Foto ]
+
+TIMI, [2026.12.22 13:05]
+Quando convidares um total de 3 parceiros com dispositivo T3, podes solicitar ao teu gestor 50% da recompensa S Elite, no valor de 150 USDT.
+
+TIMI, [2026.12.22 13:06]
+[ Foto ]
+
+TIMI, [2026.12.22 13:06]
+Quando acumulares 5 dispositivos T3, podes continuar a receber os restantes 150 USDT de recompensa.
+
+TIMI, [2026.12.22 13:06]
+As informações acima referem-se à recompensa S Elite.
+
+TIMI, [2026.12.22 13:06]
+[ Vídeo ]
+
+TIMI, [2026.12.22 13:06]
+Quando a sua equipa recrutar um total de 5 membros com dispositivo T4 ou superior, pode ser promovido a SS Elite e receber uma recompensa de 1000 USDT.
+
+TIMI, [2026.12.22 13:07]
+Alguns parceiros podem pensar que convidar 5 pessoas de uma só vez não é fácil.
+
+TIMI, [2026.12.22 13:07]
+[ Foto ]
+
+TIMI, [2026.12.22 13:07]
+Quando convidares um total de 3 membros com dispositivo T4 ou superior, podes solicitar ao teu gestor 50% da recompensa SS Elite, no valor de 500 USDT.
+
+TIMI, [2026.12.22 13:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/405c9a05e3bcd09946470b3d12aea7574be9675f29f06b811712d1c29ea95265.png)
+[Contexto 2](../../assets/originals/e021ffe9aa980edd8acfebb5c30ba7c4448d80277dedf86f817d103b50254acc.png)
+[Contexto 3](../../assets/originals/1c07755539019ff7a3959900a7f8247a1b360245243dfb408131c46176ad9210.png)
+[Contexto 4](../../assets/originals/458d09391dbb22bfdc72cee82f67ee48b49ef1a4481530ca084770fe9bf14fec.png)
+[Contexto 5](../../assets/originals/8587553a19fd70c85825f72929a7bd4b89f457f9794090e358cdd92449e86d22.png)
+[Contexto 6](../../assets/originals/823b782625e822bbbea1380fe52dd50b8f6e9ce6f8d3ecd65008a2fae344fd3f.png)
+[Contexto 7](../../assets/originals/3d77ced8b903aff879e2f661697121a282320a4aec79b56600fc9c0c47d62630.png)
+[Contexto 8](../../assets/originals/a6d8d6f6aae6776392730714e2f77991e641fecf5c24f4b0b8dc1bf79c25d8a3.png)
+
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/1a6064086417a62123f60f2ec84e3304566f11fe43f390ec8125eb32e37385e2.png)
+
+```text
+Natalia, [2026.12.22 13:01]
+[ Foto ]
+
+Gomes Sanca, [2026.12.22 13:01]
+No Sansung aceitou
+
+Natalia, [2026.12.22 13:01]
+[ Foto ]
+
+TIMI, [2026.12.22 13:01]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Natalia, [2026.12.22 13:01]
+[ Foto ]
+
+Omar, [2026.12.22 13:01]
+[ Foto ]
+
+TIMI, [2026.12.22 13:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+TIMI, [2026.12.22 13:02]
+Recentemente, muitos parceiros não compreendem bem porque é que algumas pessoas conseguem receber 1000 USDT de recompensa num só dia, enquanto outras só recebem 300 USDT de recompensa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6d8d6f6aae6776392730714e2f77991e641fecf5c24f4b0b8dc1bf79c25d8a3.png)
+[Contexto 2](../../assets/originals/845a58a4e0bf9eaeaba5dab811b56db9fcab266ecb1aaafb49b62778e43b32e2.png)
+[Contexto 3](../../assets/originals/5463c058b0b4138b68d82a465133adbf28fb3bc3c3772cebbbaf891b47e6125a.png)
+[Contexto 4](../../assets/originals/bbb5e32fef7bc6c096b4d6d58fda3e74ff96d938eecbebc18882ef4f60a3cf2a.png)
+[Contexto 5](../../assets/originals/4c9d60eea65303b7383b24b5026f9184eed29fd8953226945d979b1092dd6446.png)
+[Contexto 6](../../assets/originals/e0ad7aedd90ddec0409ff088b16694e7400a447d6fcd8036a878894fa3843925.png)
+[Contexto 7](../../assets/originals/30a7ce3cd0189e76d5cd1ce22f5dcf6c59a3740da3532b7c97890ec29a04fddc.png)
+[Contexto 8](../../assets/originals/1a6064086417a62123f60f2ec84e3304566f11fe43f390ec8125eb32e37385e2.png)
+
