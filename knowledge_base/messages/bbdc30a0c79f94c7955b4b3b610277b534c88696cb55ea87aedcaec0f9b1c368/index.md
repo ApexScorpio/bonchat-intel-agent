@@ -148,3 +148,40 @@ Tania Martins, [2026.12.22 16:18]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/74ea7b4c5457a6dae12e76a000860398655e79b94afd913cc0e0d2e92db68273.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/8cfe94d606463c44b657466e740996391083b3fbe5bbc87a58c84894c549b3f6.png)
+
+```text
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+
+Tania Martins, [2026.12.22 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74ea7b4c5457a6dae12e76a000860398655e79b94afd913cc0e0d2e92db68273.png)
+[Contexto 2](../../assets/originals/663368579a7dac6fb2880b85040488688eb64711eb38d3a24746c901e77a3d05.png)
+[Contexto 3](../../assets/originals/f6e163e41f8cc4f4b39cf9d37c42c67a000d1b46ed9f97700f65b08daeda6cf3.png)
+[Contexto 4](../../assets/originals/a93f8987ead296b3cd105360fb8bd628ecab4a99849093a749891af35865c514.png)
+[Contexto 5](../../assets/originals/27ac20b609842484059584f3b920c4f026af421030a576cf1683fbbf81ae6506.png)
+[Contexto 6](../../assets/originals/f77b38166f2eca951e3b6e9b959e14b3586c9dfca7c3c85b3589c3f6450c965c.png)
+[Contexto 7](../../assets/originals/ac41df2e62c50fbd0ab107c9784048a07ff6ddcbc2593849ec8dbdb1e767594d.png)
+[Contexto 8](../../assets/originals/8cfe94d606463c44b657466e740996391083b3fbe5bbc87a58c84894c549b3f6.png)
+
