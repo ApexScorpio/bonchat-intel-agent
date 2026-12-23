@@ -2620,3 +2620,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6bdb83459dfa5125d22ffd9eb5ad4c862e5139a63fdeefea17cef0729d74a349.png)
 [Contexto 8](../../assets/originals/91e8f72d337ea0de191b7d2d243c8b590bd73759a88448b407afe4e0fdd3b6f9.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/279b7ce4e0b9488ad2084a4558087efd4e232acc7412f2a60428f6ff87883cb8.png)
+
+```text
+ekira, [2026.12.22 20:12]
+[ Foto ]
+
+Marcelino, [2026.12.22 20:12]
+reunião com Jonathan é amanhã dia 23 as 20h.
+
+nadine, [2026.12.22 20:12]
+Olá boa noite
+
+Fénix Infinity, [2026.12.22 20:13]
+[ Foto ]
+
+maria, [2026.12.22 20:13]
+[ Foto ]
+
+Bia, [2026.12.22 20:13]
+[ Foto ]
+
+Oliveira, [2026.12.22 20:13]
+Boa noite
+
+Sílvio, [2026.12.22 20:13]
+Chegada antecipada 😅😂😂
+
+silva, [2026.12.22 20:13]
+Boa noite
+
+Gonçalo, [2026.12.22 20:13]
+boa noite
+
+Santos, [2026.12.22 20:13]
+boa noite
+
+Adelaida, [2026.12.22 20:13]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91e8f72d337ea0de191b7d2d243c8b590bd73759a88448b407afe4e0fdd3b6f9.png)
+[Contexto 2](../../assets/originals/114dfd4bdf53e06445fd2cb4e244988eceaeef3bc125ee99d2671292a6d8d650.png)
+[Contexto 3](../../assets/originals/be37452c0d2089581543e6ef076b6cdc6a45c3df0f02cc28c2fbe00747e939c8.png)
+[Contexto 4](../../assets/originals/ce804f47da43e4902a12664d202cf692d5eb7aeb190ba5411e5b1e0d23d41e1e.png)
+[Contexto 5](../../assets/originals/c94fb0deb9081cc21690131a116d745e50d80db8b21ad72799781ea178a95a00.png)
+[Contexto 6](../../assets/originals/d4e526dd7d88923037803df2bb9e2d64aeeaa80b83d1695fd56dfd96ca24c5b3.png)
+[Contexto 7](../../assets/originals/695de5cc82784aae6a42c6baccab4a4b671db0d9bced73ec16750e2c1e2f3424.png)
+[Contexto 8](../../assets/originals/279b7ce4e0b9488ad2084a4558087efd4e232acc7412f2a60428f6ff87883cb8.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/abdc52fb5ed76ae587b5c69fe95382007321daab5f945e5974b1c4793739530d.png)
+
+```text
+RitaB, [2026.12.22 20:12]
+[ Foto ]
+
+Natalia, [2026.12.22 20:12]
+Ups.Esto aspera agora 😃
+
+Jessé, [2026.12.22 20:12]
+😂😂😂
+
+Selma Paz, [2026.12.22 20:12]
+Amanhã a reunião kkk
+
+Neves, [2026.12.22 20:12]
+[ Foto ]
+
+Neves, [2026.12.22 20:12]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas e 36 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Hoje é a última vez; quando as vagas forem preenchidas, esta campanha de benefícios termina.
+
+Antônio, [2026.12.22 20:12]
+presente
+
+ekira, [2026.12.22 20:12]
+[ Foto ]
+
+Marcelino, [2026.12.22 20:12]
+reunião com Jonathan é amanhã dia 23 as 20h.
+
+nadine, [2026.12.22 20:12]
+Olá boa noite
+
+Fénix Infinity, [2026.12.22 20:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49a06c35d61fb6f2584ff019582b57ac08e4322570a9c2d96ac6f13e364ff176.png)
+[Contexto 2](../../assets/originals/708fcbfe7a94c8302e1e47227b88e80c4be3852417de6c688023b9ff275b85f1.png)
+[Contexto 3](../../assets/originals/d1f98f63ce96a6b64b885c4fa51c1347ad2d90a590f3c2e54f3ef4cae250e6a8.png)
+[Contexto 4](../../assets/originals/54d1f815a16ef680b90249e96d5ffcefd5085695e386825188512539baca1aaf.png)
+[Contexto 5](../../assets/originals/0c80e4f36ca3534f580ae5c3bc4a1c1a8b75e71efd145a0c7073a5bab3f3b1e8.png)
+[Contexto 6](../../assets/originals/7a0730632dcf3b8ce0c1f0654365f9ba7b662dc9908941ab451b1162dae1d28c.png)
+[Contexto 7](../../assets/originals/3a9ed50b8231c9ace82a778e240a3251d43be3aefe8c9539f13eea0397b6f910.png)
+[Contexto 8](../../assets/originals/7c09534b0e9ccdbb4241f1a930cc808b5ecbf72ad6ec0353734ff5400a00d685.png)
+[Contexto 9](../../assets/originals/abdc52fb5ed76ae587b5c69fe95382007321daab5f945e5974b1c4793739530d.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/08333c3a8669d69c34252313af66c1a7f7ec4982b302f92d0a4be881fc845f37.png)
+
+```text
+Íris Fernandes, [2026.12.22 20:11]
+[ Foto ]
+
+Rita Silvestre, [2026.12.22 20:11]
+presente
+
+Wellington, [2026.12.22 20:11]
+reunião será amanhã
+
+taci, [2026.12.22 20:11]
+Presente
+
+Lilian, [2026.12.22 20:11]
+e amanhã dia 23 rsrs
+
+Neves, [2026.12.22 20:11]
+[ Foto ]
+
+RitaB, [2026.12.22 20:12]
+[ Foto ]
+
+Natalia, [2026.12.22 20:12]
+Ups.Esto aspera agora 😃
+
+Jessé, [2026.12.22 20:12]
+😂😂😂
+
+Selma Paz, [2026.12.22 20:12]
+Amanhã a reunião kkk
+
+Neves, [2026.12.22 20:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abdc52fb5ed76ae587b5c69fe95382007321daab5f945e5974b1c4793739530d.png)
+[Contexto 2](../../assets/originals/ce4e50850332e10c34fb4c67d8cd023a63b82cfdbe1bec270424fea1c169ed81.png)
+[Contexto 3](../../assets/originals/cddd7f408c58ffee3d199db9456011d841feb9d9cfa80537cd514cfb649f531e.png)
+[Contexto 4](../../assets/originals/078ee9da1513402758bd2055ee313444301a617500d822cb0992e9a8d0350f31.png)
+[Contexto 5](../../assets/originals/e418e2cf0774236b9a2853170db162026850afd2e7c95fd71d31bd2efc69a8d5.png)
+[Contexto 6](../../assets/originals/7898bd24626f58c7b0e76dcf8c901e0bc4c1e29e9fbae3015f58de2aa4ed565b.png)
+[Contexto 7](../../assets/originals/35f8ca022de24c498288b7aee6cfb457da7f303e44d55b228251959f7effbbbb.png)
+[Contexto 8](../../assets/originals/08333c3a8669d69c34252313af66c1a7f7ec4982b302f92d0a4be881fc845f37.png)
+
