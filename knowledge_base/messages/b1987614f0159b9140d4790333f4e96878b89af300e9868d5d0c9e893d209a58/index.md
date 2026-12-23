@@ -19349,3 +19349,184 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/13f3a70881fb4f3387d4aa617603c92666b436658d1d932f21c6530e18ffaab1.png)
 [Contexto 8](../../assets/originals/d8706cfef325858d7672f08dcf12bac2d3b59ad217ba1f4e2c234761674ce410.png)
 
+## Bloco 332
+
+[Imagem de contexto](../../assets/originals/2dfa38df4373e3c5a173f99c66542ffd80aa6e2b1d1c3a31023f44c42324f0ad.png)
+
+```text
+Tiago Novais, [2026.12.22 10:26]
+Olá bom dia a todos prazer sou o Tiago olha sou novo aqui ainda estou perdido nisso tudo muita informação ainda aprendendo mexer
+
+Miguel, [2026.12.22 10:27]
+Não se preocupe com o levantamento de quinta-feira você receberá o pagamento pontualmente hoje à noite depois das 22 horas
+
+Miguel, [2026.12.22 10:27]
+[ Foto ]
+
+Carlinda, [2026.12.22 10:28]
+Bemvindo à família TIMI 👏🏻
+
+Douglas, [2026.12.22 10:29]
+Todos os dias o prazo de levantamento ultrapassa 72 horas para receber
+
+mariocosta, [2026.12.22 10:29]
+[ Foto ]
+
+Douglas, [2026.12.22 10:30]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d8706cfef325858d7672f08dcf12bac2d3b59ad217ba1f4e2c234761674ce410.png)
+[Contexto 2](../../assets/originals/a55e6049a1dee118f68cd2dba8111e7a4d5915837d7444a2546e118d1ee47c8e.png)
+[Contexto 3](../../assets/originals/94146f73708681c77c8b42d34e24906a865c6213988e80303655acdef7e85fe0.png)
+[Contexto 4](../../assets/originals/4e6b87023edb7ede945c3dc56b120dbdc9a6997eb26b6040e1ad3295f5117cd0.png)
+[Contexto 5](../../assets/originals/9b3dfb767473004680e3dc5e9b93d1df3f99c33186a04d2772e856b20ec5a996.png)
+[Contexto 6](../../assets/originals/3e6cab96fafdce9c589461dcc925dd752bc3e331a7735264d8c0418b0d84e902.png)
+[Contexto 7](../../assets/originals/704d986625953cc7f964e39817a756b9dd046833cda274e865aa2f3da748e101.png)
+[Contexto 8](../../assets/originals/2dfa38df4373e3c5a173f99c66542ffd80aa6e2b1d1c3a31023f44c42324f0ad.png)
+
+## Bloco 333
+
+[Imagem de contexto](../../assets/originals/2ef863f54a1071ddb86fd2ff9b5a334c91578ce8d20819fa8bccb66553a0daeb.png)
+
+```text
+TIMI--NO.08, [2026.12.22 10:24]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+
+Jesuine, [2026.12.22 10:24]
+👏🏻👏🏻
+
+Nadisonc7, [2026.12.22 10:25]
+bom dia
+
+Mauro Silva, [2026.12.22 10:25]
+Bom dia gostaria de saber quando vou receber o meu levantamento de quinta-feira
+
+nunes, [2026.12.22 10:26]
+Bom dia
+
+Amadeu, [2026.12.22 10:26]
+bom dia
+
+Pedro Esteves, [2026.12.22 10:26]
+Bom dia
+
+PROSPERA, [2026.12.22 10:26]
+[ Foto ]
+
+PROSPERA, [2026.12.22 10:26]
+O Espírito Santo apoia o James Vick como melhor gestor em 2026. 👑 Juntos somos mais fortes! TIMI Espírito Santo — Trabalha e Confia! 💚
+
+Tiago Novais, [2026.12.22 10:26]
+Olá bom dia a todos prazer sou o Tiago olha sou novo aqui ainda estou perdido nisso tudo muita informação ainda aprendendo mexer
+
+Miguel, [2026.12.22 10:27]
+Não se preocupe com o levantamento de quinta-feira você receberá o pagamento pontualmente hoje à noite depois das 22 horas
+
+Miguel, [2026.12.22 10:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2dfa38df4373e3c5a173f99c66542ffd80aa6e2b1d1c3a31023f44c42324f0ad.png)
+[Contexto 2](../../assets/originals/b2a78a0523ee96c75080be9e6577a6a7c2d10070cb08d909c8e43a7ca5258bef.png)
+[Contexto 3](../../assets/originals/453f279d0f7a6f199d548a5d20ce7d3b99a00a4d0d6396ed6bb19931a1692e55.png)
+[Contexto 4](../../assets/originals/c001d5880ca15044b2ff7baef1f4b36b6c799cdf252750037dfc84907b4a582b.png)
+[Contexto 5](../../assets/originals/f00ef43ea113b5576324edc719e3c5219fe8f7c0ae0fb77d2575f19cc94d5350.png)
+[Contexto 6](../../assets/originals/21d1feb9511c0902c25484f0320db3027259a4e5495d67e4ed2b7afae519f930.png)
+[Contexto 7](../../assets/originals/d0c365e8ff513b0324c92a092a1a146f84caa4c3b47ade52e6dcdf2501244fe7.png)
+[Contexto 8](../../assets/originals/2ef863f54a1071ddb86fd2ff9b5a334c91578ce8d20819fa8bccb66553a0daeb.png)
+
+## Bloco 334
+
+[Imagem de contexto](../../assets/originals/a7f502f98f734452f4fed7b7228a0039a968f2942ee0c4d861153c0aaffe217f.png)
+
+```text
+mariocosta, [2026.12.22 10:16]
+[ Foto ]
+
+vera montes, [2026.12.22 10:19]
+Na opção ride a tela não carrega não me aparece nada
+
+Moon Anika, [2026.12.22 10:21]
+[ Foto ]
+
+nunes, [2026.12.22 10:21]
+[ Foto ]
+
+Costa, [2026.12.22 10:22]
+bom dia 🤘🏼
+
+TIMI--NO.08, [2026.12.22 10:24]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 10:24]
+.Primeiro prémio: iPhone 18 × 4 📱
+Números vencedores:
+377.192.157.552
+
+
+Segundo prémio: Televisão de 64 polegadas × 3 unidades
+Números vencedores:
+352.865.664
+
+
+Terceiro prémio: Cartão de experiência T7 de três dias × 5
+Números vencedores:
+578.144.742.359.92
+
+
+Quarto prémio: Vale de 200 em dinheiro × 10
+Números vencedores:
+39.194.360.492.767.597.647.784.488.448.
+
+Quinto prémio: Vale de 100 em dinheiro × 20
+Números vencedores:
+33.83.118.226.268.334.431.572.713.855.570.450.659.914.323.441.11.878.983.978.
+
+
+Sexto prémio: Vale de 50 em dinheiro × 30
+Números vencedores:
+36.80.85.114.149.153.160.198.222.230.272.303.329.364.387.442.689.639.82.676.511.699.60.908.437.370.134.330.122.897.
+
+Jesuine, [2026.12.22 10:24]
+👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ef863f54a1071ddb86fd2ff9b5a334c91578ce8d20819fa8bccb66553a0daeb.png)
+[Contexto 2](../../assets/originals/446c82a6006e905941d577170645a353736da583e3616f049a1d21e3105410b4.png)
+[Contexto 3](../../assets/originals/f9b80dd0c35aec1e2e1d5a1ad308bc8afb9c9550b0f968a246ad023247d9cd0c.png)
+[Contexto 4](../../assets/originals/7d501413958cf15357a39f1609788f892ba20f040563927b8a9ef79ddda55c14.png)
+[Contexto 5](../../assets/originals/8fe2251f1b06b5c63b687e3c863b6aab6915114e32ccbaf4bdfadf8d42449879.png)
+[Contexto 6](../../assets/originals/06198136b3f8843d3e7a2d32ad3fe7e1d11b942491abe34612cda9462bd9abae.png)
+[Contexto 7](../../assets/originals/ccef57682c15094ee14d64f59837482a7298d618c8f6e8301f4ba121c9519859.png)
+[Contexto 8](../../assets/originals/a7f502f98f734452f4fed7b7228a0039a968f2942ee0c4d861153c0aaffe217f.png)
+
