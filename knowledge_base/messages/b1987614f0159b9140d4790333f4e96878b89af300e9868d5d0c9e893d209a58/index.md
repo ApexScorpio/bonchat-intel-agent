@@ -10527,3 +10527,139 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d2c284e6ffcc4d1492e98a912819de55070a6d0aabb0bbcfd21882edc6072ef4.png)
 [Contexto 8](../../assets/originals/bb78277724fdadd603e4651d3fa817889b2ddaebb6a02990bd17fccb10de0b92.png)
 
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/ed1483cf28f0e9e1132159010e6e556053ebf5cfdf7d9f2edcebdb62409b0882.png)
+
+```text
+TIMI--NO.08, [2026.12.22 14:55]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.22 14:55]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 14:55]
+O parceiro Francisco, de Lisboa, organizou um jantar presencial de equipa e, através da comunicação cara a cara durante o jantar, apresentou e divulgou a TIMI a mais amigos.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e transmitam oportunidades, para que a equipa continue a crescer! 👏💪
+
+Costa, [2026.12.22 14:59]
+Hoje às 19:30 temos uma live especial, com uma entrevista exclusiva ao João Cruz — dono da primeira loja 4S da TIMI!
+
+É uma oportunidade de conhecer de perto a história de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+Mauro Silva, [2026.12.22 14:59]
+Também gostaria de organizar um jantar assim mas ainda estou a aprender
+
+Nuno Ferreira TIMI, [2026.12.22 15:00]
+Parceiro tudo a seu tempo, até conseguir com trabalho e dedicação
+
+Fénix Infinity, [2026.12.22 15:01]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 15:01]
+Gente linda a campanha termina já amanhã.
+Vamos dar Gás ao recrutamento.
+Não percam esta oportunidade.
+Força 💪🏻
+Façam uma lista dos contactos no vosso telemóvel que precisam de ganhar dinheiro e que possam investir na cota e assim começam a traçar um caminho rumo ao topo.
+Nem o céu é o limite.
+
+Carlos, [2026.12.22 15:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb78277724fdadd603e4651d3fa817889b2ddaebb6a02990bd17fccb10de0b92.png)
+[Contexto 2](../../assets/originals/64fadb3d8c9bc76266239dcc5ea8bf4b2b03dbc7d6d91ca4791e71d355c9a37b.png)
+[Contexto 3](../../assets/originals/89d2f7b2e571fa8631b1d9cac762748eaece85f3f4952ba0f64943361145487f.png)
+[Contexto 4](../../assets/originals/2401bf7fbd436c46e640c611582d329afaf57d12edef75db5a383a57bb0c4646.png)
+[Contexto 5](../../assets/originals/c4ce1610fee24e6fd2f3cc7bcc65d503a0047415f93309214e238cf77c9b16ac.png)
+[Contexto 6](../../assets/originals/c5ffc5c3a6ef2c9805a03346dc3abf485042445bffb5c9659608c2cea0fa6571.png)
+[Contexto 7](../../assets/originals/a05735eb5636612a10755a31e13047327b4d1aab157e61d0ad5e6601b10fafd3.png)
+[Contexto 8](../../assets/originals/ed1483cf28f0e9e1132159010e6e556053ebf5cfdf7d9f2edcebdb62409b0882.png)
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/fc4327836e112a214545cba29d679b8827e6a531b5e050608ba9a09e1aa6ddf0.png)
+
+```text
+Fénix Infinity, [2026.12.22 14:53]
+[ Foto ]
+
+Cindy, [2026.12.22 14:53]
+[ Foto ]
+
+Cindy, [2026.12.22 14:53]
+Já ajudei os membros que acabaram de se juntar à equipa a carregar as contas TIMI MALL.
+
+Denis Cabral, [2026.12.22 14:55]
+Bom dia família TIMI! ☀️☀️☀️
+
+Denis Cabral, [2026.12.22 14:55]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.22 14:55]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.22 14:55]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.22 14:55]
+O parceiro Francisco, de Lisboa, organizou um jantar presencial de equipa e, através da comunicação cara a cara durante o jantar, apresentou e divulgou a TIMI a mais amigos.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, partilhem experiências e transmitam oportunidades, para que a equipa continue a crescer! 👏💪
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/270892815a156193ed2ebd0974e962e5a79b512ce2099a3659037943bcded3b6.png)
+[Contexto 2](../../assets/originals/be43e35287d6ae9848eecb9f08a3416f3bdee191a6cad708648746bd9f02829f.png)
+[Contexto 3](../../assets/originals/a67423b104637815dddfbd214542d77a4ead6179a066397ba37ade62192d09e9.png)
+[Contexto 4](../../assets/originals/db5613754bc1f56f02a50c31cdfaf29d0a7d16251bc5be82a6cf0ef796d0f04e.png)
+[Contexto 5](../../assets/originals/9726cc4d7adaa52234e967235a37cf72b7405c40d5535d50d8a0dcc96130999f.png)
+[Contexto 6](../../assets/originals/8addbc30df512342db078dbf57e6e5221d562a863fbbc8ae794eebd1f4d23d86.png)
+[Contexto 7](../../assets/originals/b2713dc1b49dbe3c24e2df6766ac843b02be084e25452c7e3035154e742e759a.png)
+[Contexto 8](../../assets/originals/5607a877e0f88ee7d5fa845bb5edca8a0894623251e53e5a514f41b153860b08.png)
+[Contexto 9](../../assets/originals/a3c0d9ed385d8c33062d20dff6b74f42894091c8675b3563ec40898e50bb2b62.png)
+[Contexto 10](../../assets/originals/fc4327836e112a214545cba29d679b8827e6a531b5e050608ba9a09e1aa6ddf0.png)
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/824897badd7925b91f1b1fcdd016997390a949d60fc68dee47bb2bf54779491c.png)
+
+```text
+taism, [2026.12.22 14:48]
+Pessoal, bom dia!!!! Alguém poderia me mandar o post sobre os presentes dos agentes?
+
+ingred, [2026.12.22 14:48]
+[ Foto ]
+
+Carlinda, [2026.12.22 14:49]
+Penso que podes explicar com mais detalhe para nós conseguirmos ajudarte melhor
+
+Douglas, [2026.12.22 14:51]
+[ Foto ]
+
+Thais, [2026.12.22 14:52]
+[ Foto ]
+
+Thais, [2026.12.22 14:52]
+obrigado James pela recompensa de apoio a equipe 😍
+
+Fénix Infinity, [2026.12.22 14:53]
+[ Foto ]
+
+Cindy, [2026.12.22 14:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc4327836e112a214545cba29d679b8827e6a531b5e050608ba9a09e1aa6ddf0.png)
+[Contexto 2](../../assets/originals/f5810efc79d20a9c4c7741bafd40fc24c648f5c15ee99db63ad236391227ef96.png)
+[Contexto 3](../../assets/originals/a0549123e3d500a49a18a4c44c32f1cbc32eaeb90631e401550d77a28fcc394d.png)
+[Contexto 4](../../assets/originals/65db6529bc9ec34da368b47675e3c466c8c17b5d2479474ea6f06322e67b4979.png)
+[Contexto 5](../../assets/originals/f6aed4e5dcc1c828bb00ab342ef0592e53885abc8d92bf1cdc4d057fe5ef0b77.png)
+[Contexto 6](../../assets/originals/ac2c6720701fbd4ead0a1a811a7c1dd8995b519b4f65c8d3a7a492b9863e7549.png)
+[Contexto 7](../../assets/originals/51b8ecd56b3e7d12257019abef073006072ee38bc3c9f9addf1917bece058cf5.png)
+[Contexto 8](../../assets/originals/824897badd7925b91f1b1fcdd016997390a949d60fc68dee47bb2bf54779491c.png)
+
