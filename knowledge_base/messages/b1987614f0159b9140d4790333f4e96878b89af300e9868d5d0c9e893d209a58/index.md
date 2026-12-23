@@ -17435,3 +17435,182 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eeda1c5e72c022f69c6d5a9ef6a2b88c7c9cfacfe1f17565ad7ccfe6ab518438.png)
 [Contexto 8](../../assets/originals/47413f0c256fa3a07d12151b3e6a789a949b48701bc0e7fc3429eaef5848c1f7.png)
 
+## Bloco 304
+
+[Imagem de contexto](../../assets/originals/d851ebddd96b0f8c94479aa5f96bd62dadf4e2ee14cc2cd01ba971bbe5d4099c.png)
+
+```text
+Cindy, [2026.12.22 11:51]
+Olá a todos, sou a Cindy. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Anabela, [2026.12.22 11:52]
+Bom dia
+
+Jessica, [2026.12.22 11:52]
+@TIMI, vocês poderia colocar as bicicletas para rodar de quem está com esse erro
+
+Lilly, [2026.12.22 11:52]
+Eu também
+
+caique, [2026.12.22 11:52]
+Bom dia ! Já fiz tu isso aí e continua igual aqui tbem
+
+caique, [2026.12.22 11:52]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 11:52]
+não funciona!!!!!!!!!!!!!!!
+
+silva, [2026.12.22 11:52]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 11:52]
+[ Foto ]
+
+Miguel Diallo, [2026.12.22 11:52]
+Pessoal abrem o link pelo computador, que funciona normalmente
+
+Pedro, [2026.12.22 11:53]
+Bem vou tentar logo em casa, já usei tds os links da TIMI e nada
+
+Emanuel Q, [2026.12.22 11:53]
+estou no telemóvel.. sempre funcionou
+
+TIMI, [2026.12.22 11:53]
+Não se preocupem. Já iniciaram sessão normalmente na aplicação TIMI. Como hoje foi atualizada com o tema de Natal, pode ser necessário atualizar a página de carregamento e o vídeo, pelo que poderá estar um pouco mais lento.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/47413f0c256fa3a07d12151b3e6a789a949b48701bc0e7fc3429eaef5848c1f7.png)
+[Contexto 2](../../assets/originals/22348aa742833fa87b757c088a0147b48742cbd50d3b040c12a0a5886e8948fe.png)
+[Contexto 3](../../assets/originals/779389a464e30e590a68635405f438fe871fe7769f19ce5649404f4c05e0a740.png)
+[Contexto 4](../../assets/originals/906e34bd01d938c6c84a9ff562f172bace3ea388e97e402c5973d0088e5a77ca.png)
+[Contexto 5](../../assets/originals/0405a45a1676f5cfafee26376ca68a7e8bf2b80977c4e2a9ef6d42639d7dcc22.png)
+[Contexto 6](../../assets/originals/dd502eeefa2b35123cf8c240ebe47f89716627d9f36bb6dedc44e815513f1f41.png)
+[Contexto 7](../../assets/originals/ff057719628508d2cd23e95ec93ea4927b6768cdaa3811fb46052e7a9ac8dbd2.png)
+[Contexto 8](../../assets/originals/d851ebddd96b0f8c94479aa5f96bd62dadf4e2ee14cc2cd01ba971bbe5d4099c.png)
+
+## Bloco 305
+
+[Imagem de contexto](../../assets/originals/48563086732b62e22bc3a581cdd1bc9b8b9f2c09fd915dbf91de3f8bf57d7e92.png)
+
+```text
+TIMI, [2026.12.22 11:49]
+Não se preocupem. Já iniciaram sessão normalmente na aplicação TIMI. Como hoje foi atualizada com o tema de Natal, pode ser necessário atualizar a página de carregamento e o vídeo, pelo que poderá estar um pouco mais lento.
+
+Cindy, [2026.12.22 11:49]
+Ajudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+Carlinda, [2026.12.22 11:50]
+[ Foto ]
+
+Laura Melo, [2026.12.22 11:50]
+Obrigado 🙏🏼🙏🏼
+
+Cindy, [2026.12.22 11:51]
+[ Foto ]
+
+Jessica, [2026.12.22 11:51]
+[ Foto ]
+
+Luzinete, [2026.12.22 11:51]
+Bom diaaaa
+
+Cindy, [2026.12.22 11:51]
+Olá a todos, sou a Cindy. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Anabela, [2026.12.22 11:52]
+Bom dia
+
+Jessica, [2026.12.22 11:52]
+@TIMI, vocês poderia colocar as bicicletas para rodar de quem está com esse erro
+
+Lilly, [2026.12.22 11:52]
+Eu também
+
+caique, [2026.12.22 11:52]
+Bom dia ! Já fiz tu isso aí e continua igual aqui tbem
+
+caique, [2026.12.22 11:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d851ebddd96b0f8c94479aa5f96bd62dadf4e2ee14cc2cd01ba971bbe5d4099c.png)
+[Contexto 2](../../assets/originals/44423f334ee949419e28cb41e6db39609c36262af485dcba9f10d93c73074f02.png)
+[Contexto 3](../../assets/originals/29d5729a55e22185d2a0f2b7b11647642c0cf452f27d056761332764fb703c6d.png)
+[Contexto 4](../../assets/originals/8960e8c66f387ce069130a2154ceba947f93a1632cad5d5d65a74d1fedfd6e6c.png)
+[Contexto 5](../../assets/originals/4f721e7d978370904c7c92298d6d86dbaaefd0d1daa0cb1ac35c9179f0d06395.png)
+[Contexto 6](../../assets/originals/39bbffc2bc0da6985a9da26e68c2d404c8e6ba324cc6967db73def9c0086dcf8.png)
+[Contexto 7](../../assets/originals/73b2665d25fcc762b18c43e45fc4b58ca352c98e89dd9968e50738f7958d985f.png)
+[Contexto 8](../../assets/originals/48563086732b62e22bc3a581cdd1bc9b8b9f2c09fd915dbf91de3f8bf57d7e92.png)
+
+## Bloco 306
+
+[Imagem de contexto](../../assets/originals/94424def743ee0594eb0863d4e1bff2b6b2af96fd25ce9aba9925a29aa15f7df.png)
+
+```text
+Emanuel Q, [2026.12.22 11:47]
+[ Foto ]
+
+TIMI, [2026.12.22 11:47]
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+Luziene Araújo, [2026.12.22 11:48]
+[ Foto ]
+
+Cindy, [2026.12.22 11:48]
+[ Vídeo ]
+
+Pedro, [2026.12.22 11:48]
+Não consigo
+
+TIMI, [2026.12.22 11:49]
+Não se preocupem. Já iniciaram sessão normalmente na aplicação TIMI. Como hoje foi atualizada com o tema de Natal, pode ser necessário atualizar a página de carregamento e o vídeo, pelo que poderá estar um pouco mais lento.
+
+Cindy, [2026.12.22 11:49]
+Ajudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+Carlinda, [2026.12.22 11:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48563086732b62e22bc3a581cdd1bc9b8b9f2c09fd915dbf91de3f8bf57d7e92.png)
+[Contexto 2](../../assets/originals/76730c64a2100447cbfe63e2e1748d990b74ba600263fc7798619cae503421d2.png)
+[Contexto 3](../../assets/originals/d70d6e549a6595ecaaa9f370bb5e6b462d10e3a2ceb3b3d1b755611d86e050c5.png)
+[Contexto 4](../../assets/originals/3edd4776a61ac22a3d7f99205040789181776e2e669fa3f4476bad9e6b5fc3d9.png)
+[Contexto 5](../../assets/originals/13208b1c94ec3828339d66ec8acca3f19b09270f1763eee23a4f7bba5f4c66a2.png)
+[Contexto 6](../../assets/originals/35d8aec950d379825eec8d4910a12732df3c1d48ff80912d4caaf41a917a776a.png)
+[Contexto 7](../../assets/originals/8667af78a53f807231f6ee3d45f282870e9c525f438b8b5b9867adb1a820ba3c.png)
+[Contexto 8](../../assets/originals/94424def743ee0594eb0863d4e1bff2b6b2af96fd25ce9aba9925a29aa15f7df.png)
+
