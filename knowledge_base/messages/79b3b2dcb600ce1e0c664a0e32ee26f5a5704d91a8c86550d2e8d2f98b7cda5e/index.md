@@ -4018,3 +4018,317 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/63d0f0eb3e6005bee7ddf23d485a829fcc76f91ec589356b6d8dc30ed5f3d432.png)
 [Contexto 8](../../assets/originals/4ae9450958c95f6be172a36a39ef35d4f62be2846dbd6b1c0eb56824f2e3c9d6.png)
 
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/6397b171373080624733f2c4151d3cc0e65ef57ed5b9846608a50b4e1609ec4a.png)
+
+```text
+Rosamila, [2026.12.22 21:08]
+família
+
+Richar, [2026.12.22 21:08]
+família, amigos
+
+Jesselainy Quaresma, [2026.12.22 21:08]
+família e  amigos
+
+Marcia, [2026.12.22 21:08]
+A equipa
+
+Fernando, [2026.12.22 21:08]
+Família e parceiros.
+
+Marta Domingos, [2026.12.22 21:08]
+familia
+
+carlos bastos, [2026.12.22 21:08]
+família
+
+joao, [2026.12.22 21:08]
+família
+
+Aline, [2026.12.22 21:08]
+Família principalmente
+
+Claudia, [2026.12.22 21:08]
+familia
+
+Martins, [2026.12.22 21:08]
+amigos e família
+
+Jacyra Sebastião, [2026.12.22 21:08]
+Meu marido, mãe , 2 amigos, pai e irmão
+
+Ana Viegas, [2026.12.22 21:08]
+Família
+
+Faria, [2026.12.22 21:08]
+família
+
+Eva Horta, [2026.12.22 21:08]
+ate dia 6 de Janeiro  e Natal
+
+João Victor, [2026.12.22 21:08]
+família e amigos
+
+João Batista, [2026.12.22 21:08]
+Familia
+
+Xiomara, [2026.12.22 21:08]
+familia e amigos
+
+Miguel, [2026.12.22 21:08]
+familia
+
+franklin costa, [2026.12.22 21:08]
+Família
+
+Cristina, [2026.12.22 21:08]
+familia
+
+Lopes, [2026.12.22 21:08]
+família e amigos
+
+Leonor, [2026.12.22 21:08]
+Família
+
+Samuel jr, [2026.12.22 21:08]
+Família
+
+Jorgedias, [2026.12.22 21:08]
+família
+
+Luísa Montenegro, [2026.12.22 21:08]
+familia
+
+Selma Flor., [2026.12.22 21:08]
+Vizinhos
+
+Hugo, [2026.12.22 21:08]
+familia
+
+Diego Lopes, [2026.12.22 21:08]
+família e amigos
+
+Fernanda, [2026.12.22 21:08]
+não  fazer estou em orbito
+
+Ligia, [2026.12.22 21:08]
+família
+
+Davi, [2026.12.22 21:08]
+família e amigos
+
+Michele, [2026.12.22 21:08]
+familia
+
+Diogo maia, [2026.12.22 21:08]
+Familia
+
+Pedro, [2026.12.22 21:08]
+familia
+
+Alessandro, [2026.12.22 21:08]
+familia
+
+cala gamito, [2026.12.22 21:08]
+família
+
+Solange, [2026.12.22 21:08]
+Família e amigos
+
+Eduardo Pita, [2026.12.22 21:08]
+família
+
+Bruno Ferreira, [2026.12.22 21:08]
+familia
+
+Érica, [2026.12.22 21:08]
+família
+
+Marcos, [2026.12.22 21:08]
+familia
+
+lauri, [2026.12.22 21:08]
+Família e amigos
+
+melo, [2026.12.22 21:08]
+Família e amigos
+
+Anizalda Pires, [2026.12.22 21:08]
+família
+
+Amadeu, [2026.12.22 21:08]
+família
+
+Fernanda, [2026.12.22 21:08]
+familia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ae9450958c95f6be172a36a39ef35d4f62be2846dbd6b1c0eb56824f2e3c9d6.png)
+[Contexto 2](../../assets/originals/a2b32b4c9ca840d22340148e9d342e12c7669a1ef8c7d44bc60cb974ec66b8fc.png)
+[Contexto 3](../../assets/originals/e0e5e2733383cd28e72d58d09a986b44e657b0af13846d9e86c7f994dd72c00f.png)
+[Contexto 4](../../assets/originals/828fc99a074acf533bd2b4ca1a7332e19cffbbdb73b4fdd9cde902f711dc9ba2.png)
+[Contexto 5](../../assets/originals/cbde331435c2c5de47d095499019a5a1cf5e66bb7a4814cb25f4422c43f3b831.png)
+[Contexto 6](../../assets/originals/65ff10a55fb622ae7146753e053febfcfe092849c4082c466b409ecdbf42bf31.png)
+[Contexto 7](../../assets/originals/61ae8c25d395becd035cec8559f989e3a56f6da62efb457b155d8bbeae107794.png)
+[Contexto 8](../../assets/originals/6397b171373080624733f2c4151d3cc0e65ef57ed5b9846608a50b4e1609ec4a.png)
+
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/dacc1abda7f009125d1dd0814feffadf4463f85158d071a039facbf9dc972a28.png)
+
+```text
+Stianeth, [2026.12.22 21:08]
+família
+
+nuñez, [2026.12.22 21:08]
+familia y  amigos
+
+fabio, [2026.12.22 21:08]
+Filho
+
+Lucília, [2026.12.22 21:08]
+Família e amigos
+
+maria quintinhas, [2026.12.22 21:08]
+familia e amigos
+
+Landeiro, [2026.12.22 21:08]
+família e amigos
+
+bicicleta, [2026.12.22 21:08]
+Presente 🎁
+
+MORETTO, [2026.12.22 21:08]
+Namorada
+
+weslaine, [2026.12.22 21:08]
+família
+
+Said Ali, [2026.12.22 21:08]
+Família, amigos
+
+lopes, [2026.12.22 21:08]
+Amigos
+
+Sílvia Diogo, [2026.12.22 21:08]
+família
+
+silvia marcelino, [2026.12.22 21:08]
+Família
+
+Anna Patterson, [2026.12.22 21:08]
+A minha família e os meus colegas.
+
+Elly, [2026.12.22 21:08]
+amigos
+
+Samuel, [2026.12.22 21:08]
+familia
+
+Paulo Ramalho, [2026.12.22 21:08]
+a familia e amigos
+
+Suely Domingues, [2026.12.22 21:08]
+Família e amigos especiais
+
+Denis Cabral, [2026.12.22 21:08]
+família
+
+Ana María, [2026.12.22 21:08]
+familia
+
+mariana, [2026.12.22 21:08]
+familia amigos
+
+Brice Cunha, [2026.12.22 21:08]
+amigos
+
+Carlos, [2026.12.22 21:08]
+família
+
+Jorgedias, [2026.12.22 21:08]
+família
+
+adriana, [2026.12.22 21:08]
+família
+
+Olinda, [2026.12.22 21:08]
+família
+
+Marlon BRASIL, [2026.12.22 21:08]
+família e amigos
+
+Manuel Duarte, [2026.12.22 21:08]
+família e amigos
+
+Pedro Azevedo, [2026.12.22 21:08]
+familia
+
+Cleitin, [2026.12.22 21:08]
+familia
+
+Eduardo Viegas, [2026.12.22 21:08]
+família e amigos
+
+Natércia, [2026.12.22 21:08]
+família e amigos
+
+lorena, [2026.12.22 21:08]
+familia
+
+MGouveia, [2026.12.22 21:08]
+Família
+
+priscilla, [2026.12.22 21:08]
+Amigos
+
+tiago fotógrafo, [2026.12.22 21:08]
+familia
+
+Rosamila, [2026.12.22 21:08]
+família
+
+Richar, [2026.12.22 21:08]
+família, amigos
+
+Jesselainy Quaresma, [2026.12.22 21:08]
+família e  amigos
+
+Marcia, [2026.12.22 21:08]
+A equipa
+
+Fernando, [2026.12.22 21:08]
+Família e parceiros.
+
+Marta Domingos, [2026.12.22 21:08]
+familia
+
+carlos bastos, [2026.12.22 21:08]
+família
+
+joao, [2026.12.22 21:08]
+família
+
+Aline, [2026.12.22 21:08]
+Família principalmente
+
+Claudia, [2026.12.22 21:08]
+familia
+
+Martins, [2026.12.22 21:08]
+amigos e família
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1958388c20b01efd25ea3507c7ccbca879fe480e79ddc6d6cda1ddeb0e68cc03.png)
+[Contexto 2](../../assets/originals/8e9d19698db346eb4e189d566c374c0b331ad1b9835d00b9baba31a31afd9742.png)
+[Contexto 3](../../assets/originals/094a11cdf3b613f893f997016175a6ba8457327c84bff9921f1afe8c456dced2.png)
+[Contexto 4](../../assets/originals/dba5157abe43a0bd638b67c275c0cc11114940aa42fd39d525ea6f60c778f2ac.png)
+[Contexto 5](../../assets/originals/ca4cb2b979406fdb63922419449464496513ad76491f82ecc229fdbac49dc984.png)
+[Contexto 6](../../assets/originals/cd1aef67c8d5bfe45a5cbd8b5cdfb5eee93d7a20f1c595a60377f0e0f13404c3.png)
+[Contexto 7](../../assets/originals/c2cd4d1169e7f4587d5256e07542f079cd0a1b9791d58005ed913ebbd5416473.png)
+[Contexto 8](../../assets/originals/dacc1abda7f009125d1dd0814feffadf4463f85158d071a039facbf9dc972a28.png)
+
