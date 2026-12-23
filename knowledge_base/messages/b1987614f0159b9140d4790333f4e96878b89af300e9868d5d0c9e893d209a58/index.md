@@ -9260,3 +9260,436 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4e757fbf078591b17b242592d15c7701402969c15906231f632dfb72cdc4d84b.png)
 [Contexto 8](../../assets/originals/e824e89a4ecfbb9ece1ee171541200e754e49793039d7a8e49fec04aeff36505.png)
 
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/323d0d8b677c70e50397ec03a309afd2b4cc51e66a5eb616ed3a1b2fe5ca238d.png)
+
+```text
+Nicoly, [2026.12.22 16:04]
+ta bom
+
+Ana, [2026.12.22 16:04]
+Caixas de chocolate
+
+Lorenzo, [2026.12.22 16:04]
+ok
+
+Jesus, [2026.12.22 16:04]
+ok
+
+Eliana, [2026.12.22 16:04]
+ok
+
+brunonettoo, [2026.12.22 16:04]
+Ok
+
+Nicoly, [2026.12.22 16:04]
+aguardando
+
+Edgar Afonso, [2026.12.22 16:04]
+ok
+
+Edgar, [2026.12.22 16:04]
+oferecer chocolates,bebidas
+
+Jamily Nascimento, [2026.12.22 16:04]
+okay
+
+Vieira, [2026.12.22 16:04]
+ok
+
+simone, [2026.12.22 16:04]
+ok
+
+marylene, [2026.12.22 16:04]
+ok
+
+Maria, [2026.12.22 16:04]
+ok
+
+Aline, [2026.12.22 16:04]
+ok
+
+TIMI, [2026.12.22 16:04]
+❤️❤️❤️❤️❤️
+
+Francisco, [2026.12.22 16:04]
+oi
+
+Gabriel, [2026.12.22 16:04]
+tá bom
+
+Ana Petrucci, [2026.12.22 16:04]
+perfumes, roupas
+
+Levi, [2026.12.22 16:04]
+ok
+
+Azorianguy, [2026.12.22 16:04]
+ok
+
+Dias, [2026.12.22 16:04]
+varias coisas
+
+Ray, [2026.12.22 16:04]
+presentes para as crianças
+
+Laura, [2026.12.22 16:04]
+ok
+
+erick, [2026.12.22 16:04]
+Chocolates
+
+Manoel, [2026.12.22 16:04]
+Hum
+
+Manoel, [2026.12.22 16:04]
+👍
+
+Guilherme, [2026.12.22 16:04]
+panettone
+
+vanessa, [2026.12.22 16:04]
+ok
+
+Mily, [2026.12.22 16:04]
+Ok
+
+melo, [2026.12.22 16:04]
+Chocolates
+
+Junior, [2026.12.22 16:04]
+ok
+
+Vanessa Cardoso, [2026.12.22 16:04]
+nem eu recebi
+
+Selma Paz, [2026.12.22 16:04]
+Não tenho parentes aqui como fazer
+
+Guilherme, [2026.12.22 16:04]
+chocotone
+
+TIMI, [2026.12.22 16:04]
+Gostaria também de fazer-vos outra pergunta:
+Para os parceiros que trabalham em Portugal, todos os anos no Natal, a vossa empresa ou o vosso patrão costuma preparar-vos um presente de Natal?
+
+TIMI, [2026.12.22 16:04]
+Ou, dito de outra forma: o vosso patrão já vos ofereceu alguma verba para comprarem presentes de Natal e os oferecerem aos familiares e amigos próximos?
+
+Nobre, [2026.12.22 16:05]
+Sim
+
+Santos, [2026.12.22 16:05]
+não
+
+SérgioSousa, [2026.12.22 16:05]
+não
+
+Ana pimpão, [2026.12.22 16:05]
+Não
+
+Fabiano, [2026.12.22 16:05]
+não
+
+mariocosta, [2026.12.22 16:05]
+Não
+
+Meire, [2026.12.22 16:05]
+nuncaa
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e824e89a4ecfbb9ece1ee171541200e754e49793039d7a8e49fec04aeff36505.png)
+[Contexto 2](../../assets/originals/b1350bef6d37ecc8f3b534f368efda8ab05e29902ee1da026594d6162013f1dc.png)
+[Contexto 3](../../assets/originals/e60e55e7badbc8afda34fbd02de3419ad8fb571e0b691d680f44f44275f22b0e.png)
+[Contexto 4](../../assets/originals/5834952238a54ed1e6c013fc629527082b49c28fd75364cd2bd3afaca83dbfda.png)
+[Contexto 5](../../assets/originals/4f9dda6e1dc3330539399b51b32a9258894d6f79124b6b25ce130aa4015d7b60.png)
+[Contexto 6](../../assets/originals/d1335a7767476032f42b856e987e42f1a1dd27f183ebbf59841ea4efe690feea.png)
+[Contexto 7](../../assets/originals/444a852753ede226cabde041f29016d74aa7155f4d5ee6c87bf577a2112f2f0d.png)
+[Contexto 8](../../assets/originals/323d0d8b677c70e50397ec03a309afd2b4cc51e66a5eb616ed3a1b2fe5ca238d.png)
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/6e016432fa8395e28235bdc112ce559b772e6d888b4c456ea29e6c2de9b8440f.png)
+
+```text
+Jessica, [2026.12.22 16:02]
+sim
+
+Thailla, [2026.12.22 16:02]
+Sim 💚
+
+figueira, [2026.12.22 16:03]
+apenas tenho pena de nao ter recebido as prendas de natal tudo o mundo recebeu menos eu
+
+marylene, [2026.12.22 16:03]
+sim
+
+Galyna, [2026.12.22 16:03]
+sim
+
+jhenifer, [2026.12.22 16:03]
+Sim
+
+Araújo, [2026.12.22 16:03]
+👍
+
+Nicoly, [2026.12.22 16:03]
+sim
+
+melo, [2026.12.22 16:03]
+Claro
+
+ACQuinaglia, [2026.12.22 16:03]
+Sim
+
+Tortosa, [2026.12.22 16:03]
+💚🇪🇸
+
+Elis, [2026.12.22 16:03]
+Vai ser minha primeira vez
+
+Ray, [2026.12.22 16:03]
+sim
+
+Maria, [2026.12.22 16:03]
+sim
+
+Laura, [2026.12.22 16:03]
+lembro
+
+fernando, [2026.12.22 16:03]
+Sim
+
+Sue, [2026.12.22 16:03]
+sim
+
+figueira, [2026.12.22 16:03]
+dizerem me que a ilha da madeira era um zona remota dai nao receber
+
+Fénix Infinity, [2026.12.22 16:03]
+sim
+
+Edgar Afonso, [2026.12.22 16:03]
+Ainda não fazia parte da TIMI!
+
+Fabiano, [2026.12.22 16:03]
+sim
+
+Lucília, [2026.12.22 16:03]
+Ainda não estava na TIMI
+
+TIMI, [2026.12.22 16:03]
+Não se preocupem. Vejam com atenção o conteúdo da interação de hoje; vou ensinar-vos como fazer.
+
+Leonardo, [2026.12.22 16:03]
+aim
+
+erick, [2026.12.22 16:03]
+Sim
+
+Marquinhos95, [2026.12.22 16:03]
+Vai ser meu primeiro natal
+
+Dayanne H Silva, [2026.12.22 16:03]
+Sim
+
+Levi, [2026.12.22 16:03]
+sim
+
+figueira, [2026.12.22 16:03]
+nao percebi porque enfim
+
+TIMI, [2026.12.22 16:03]
+Então, neste Natal, que presentes planeiam preparar para os familiares e amigos próximos?
+
+TIMI, [2026.12.22 16:03]
+Não se preocupem. Vejam com atenção o conteúdo da interação de hoje; vou ensinar-vos como fazer.
+
+Nini, [2026.12.22 16:04]
+ok
+
+Nicoly, [2026.12.22 16:04]
+ta bom
+
+Ana, [2026.12.22 16:04]
+Caixas de chocolate
+
+Lorenzo, [2026.12.22 16:04]
+ok
+
+Jesus, [2026.12.22 16:04]
+ok
+
+Eliana, [2026.12.22 16:04]
+ok
+
+brunonettoo, [2026.12.22 16:04]
+Ok
+
+Nicoly, [2026.12.22 16:04]
+aguardando
+
+Edgar Afonso, [2026.12.22 16:04]
+ok
+
+Edgar, [2026.12.22 16:04]
+oferecer chocolates,bebidas
+
+Jamily Nascimento, [2026.12.22 16:04]
+okay
+
+Vieira, [2026.12.22 16:04]
+ok
+
+simone, [2026.12.22 16:04]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/323d0d8b677c70e50397ec03a309afd2b4cc51e66a5eb616ed3a1b2fe5ca238d.png)
+[Contexto 2](../../assets/originals/76095c7ba3ec255d03c130e5382e4a662aedbcd90fc0822e3ed7b135aedb0139.png)
+[Contexto 3](../../assets/originals/4777affe93e9d47b139f12082b471767337f0e0db9b27c63ff2aaef224e048b3.png)
+[Contexto 4](../../assets/originals/3fce7e0a8dafe3997cf40969ebf23bbc44d1c8b84a0ed8ea5ad80f39f1eacbcd.png)
+[Contexto 5](../../assets/originals/3afc945012122a7933814675d0fcf6c1a22b0ca57bdbfa9ad2a0ef532c74c5c7.png)
+[Contexto 6](../../assets/originals/f5c16a486dc82404a3bcfa8f37745c40d997f625d75a67cb72de30e2484a74b5.png)
+[Contexto 7](../../assets/originals/f058b2988229440af4083583a8b04d9f150ab7ec8e5dd2475d36de6e8e86fe39.png)
+[Contexto 8](../../assets/originals/6e016432fa8395e28235bdc112ce559b772e6d888b4c456ea29e6c2de9b8440f.png)
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/7e3681a8f312dccb0896f77c0adb3dbf1ac1c55f8ee113f61cd0b784465a3ba6.png)
+
+```text
+TIMI, [2026.12.22 16:02]
+[ Foto ]
+
+TIMI, [2026.12.22 16:02]
+Todos ainda se lembram do Natal de 2025? No ano passado, receberam dos amigos próximos doces de Natal, chocolates ou um presente de Natal cuidadosamente preparado?
+
+Santos, [2026.12.22 16:02]
+sempre
+
+Edgar, [2026.12.22 16:02]
+sim
+
+Oliver, [2026.12.22 16:02]
+sim me recordo
+
+Ana pimpão, [2026.12.22 16:02]
+sim
+
+Dias, [2026.12.22 16:02]
+sim
+
+oliveira, [2026.12.22 16:02]
+Sim
+
+Frank, [2026.12.22 16:02]
+sim
+
+Mily, [2026.12.22 16:02]
+Sim
+
+Francisco, [2026.12.22 16:02]
+sim
+
+Eliana, [2026.12.22 16:02]
+sim
+
+Nini, [2026.12.22 16:02]
+sim
+
+Nascimento, [2026.12.22 16:02]
+sim
+
+E Neto, [2026.12.22 16:02]
+sim
+
+Lavres, [2026.12.22 16:02]
+sim
+
+Joyce, [2026.12.22 16:02]
+Sim
+
+Iolanda V., [2026.12.22 16:02]
+ainda não estava na Timi
+
+Mota, [2026.12.22 16:02]
+sim
+
+Tortosa, [2026.12.22 16:02]
+🙂
+
+TIMI, [2026.12.22 16:02]
+❤️❤️❤️❤️❤️
+
+Junior, [2026.12.22 16:02]
+sim
+
+Simoes1974, [2026.12.22 16:02]
+Sim.
+
+Azorianguy, [2026.12.22 16:02]
+sim
+
+Selma Paz, [2026.12.22 16:02]
+Como funciona pra quem tem os parentes no Brasil??
+
+Dhyne, [2026.12.22 16:02]
+sim
+
+Genuino, [2026.12.22 16:02]
+Sim
+
+Manoel, [2026.12.22 16:02]
+sim
+
+Lu, [2026.12.22 16:02]
+sim
+
+Jessica, [2026.12.22 16:02]
+sim
+
+Thailla, [2026.12.22 16:02]
+Sim 💚
+
+figueira, [2026.12.22 16:03]
+apenas tenho pena de nao ter recebido as prendas de natal tudo o mundo recebeu menos eu
+
+marylene, [2026.12.22 16:03]
+sim
+
+Galyna, [2026.12.22 16:03]
+sim
+
+jhenifer, [2026.12.22 16:03]
+Sim
+
+Araújo, [2026.12.22 16:03]
+👍
+
+Nicoly, [2026.12.22 16:03]
+sim
+
+melo, [2026.12.22 16:03]
+Claro
+
+ACQuinaglia, [2026.12.22 16:03]
+Sim
+
+Tortosa, [2026.12.22 16:03]
+💚🇪🇸
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6e016432fa8395e28235bdc112ce559b772e6d888b4c456ea29e6c2de9b8440f.png)
+[Contexto 2](../../assets/originals/857302ce680c19995a04ed7655e30e675b734528d87b4000029e961529b9c0e8.png)
+[Contexto 3](../../assets/originals/993f1bc5750d0ce07f3d31e2985a86b630750beb637fa400fac814873ac70699.png)
+[Contexto 4](../../assets/originals/f41497df4a8234ed52ca009661816603c67a167bad1fdfb05a15c8db545d18ed.png)
+[Contexto 5](../../assets/originals/35224a74913645a2ee4310addcae8fad8095a06acb22d3a3df17fea071e2c6ba.png)
+[Contexto 6](../../assets/originals/17c246248b82b40cfef0ad28127c3ba2c5cac8f206dc61dd9026399ecf1c0962.png)
+[Contexto 7](../../assets/originals/6719f220ca557a01f58c3b1591483123f70ff302b3819c950204486bed5d13b3.png)
+[Contexto 8](../../assets/originals/7e3681a8f312dccb0896f77c0adb3dbf1ac1c55f8ee113f61cd0b784465a3ba6.png)
+
