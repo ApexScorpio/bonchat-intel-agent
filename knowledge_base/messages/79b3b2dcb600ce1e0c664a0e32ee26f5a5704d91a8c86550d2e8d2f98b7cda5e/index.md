@@ -5934,3 +5934,194 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f553c273312e44434d4fa54ff5e8c0693337e897e33a2fdb1db027eec84be48d.png)
 [Contexto 8](../../assets/originals/d4f23f9aed640a2c26a33fcc79af5c844644910b14148fbd06e38a5a50c48aff.png)
 
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/6bfd3aa073968bcd634405d2f4bdbeb727d58955fcd93ead5cc2f1e6ee26b8ba.png)
+
+```text
+Regina Marcelo, [2026.12.22 20:25]
+[ Foto ]
+
+Delfina, [2026.12.22 20:26]
+[ Foto ]
+
+lucio, [2026.12.22 20:26]
+boas tudo ok!!!
+
+Aliona Frunza, [2026.12.22 20:28]
+[ Foto ]
+
+Odália, [2026.12.22 20:30]
+Presente
+
+Fernando, [2026.12.22 20:32]
+[ Foto ]
+
+Elena, [2026.12.22 20:32]
+[ Foto ]
+
+Fernando, [2026.12.22 20:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4f23f9aed640a2c26a33fcc79af5c844644910b14148fbd06e38a5a50c48aff.png)
+[Contexto 2](../../assets/originals/a7c54eae298e9f57bf67fa73906911ced347e25414fb8af710c9ed3ca5d2ad50.png)
+[Contexto 3](../../assets/originals/a15e0973dbece81b7ff3a553b23185cc6586e57ac3a8dd197796a39f30f1888e.png)
+[Contexto 4](../../assets/originals/b712216ff89b4dc4ffc9185b15d0955cd1cd4d7bb75a777e44545f6603baa73d.png)
+[Contexto 5](../../assets/originals/b6390678535a3a111318fe151fc6cba5e1003c7afea32f9004629797046f7755.png)
+[Contexto 6](../../assets/originals/5abfcaa9147365502b21e6b44531449eb706601039268c95d50cfe221b174b2c.png)
+[Contexto 7](../../assets/originals/f697da806bcfce83848ef125dc9e8c59ee4c7e7d8820b4cd2b3eda837a5f8d27.png)
+[Contexto 8](../../assets/originals/6bfd3aa073968bcd634405d2f4bdbeb727d58955fcd93ead5cc2f1e6ee26b8ba.png)
+
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/0802dfc585c6b27849108f43134149116fbe37615e1854d2b4e801ccad15cfc9.png)
+
+```text
+Custódio, [2026.12.22 20:09]
+[ Foto ]
+
+Josiana, [2026.12.22 20:09]
+Boa noite presente
+
+santos, [2026.12.22 20:10]
+presente
+
+cabeça, [2026.12.22 20:12]
+alguém tem o código da noite
+
+Fátima, [2026.12.22 20:15]
+presente boa noite
+
+ingredhcarvalho, [2026.12.22 20:16]
+Presente
+
+Aldo silva, [2026.12.22 20:16]
+Boa noite 
+Presente
+
+silva, [2026.12.22 20:17]
+Boa noite
+
+vera, [2026.12.22 20:17]
+prensete
+
+vera, [2026.12.22 20:17]
+presente
+
+gugabaiao, [2026.12.22 20:18]
+tambem
+
+Erico_Filho, [2026.12.22 20:22]
+Boa noite
+
+Jorgedias, [2026.12.22 20:23]
+boa noite
+
+igor nascimento, [2026.12.22 20:23]
+Presente
+
+Alessandro, [2026.12.22 20:24]
+ops
+
+Antonio, [2026.12.22 20:25]
+[ Foto ]
+
+Regina Marcelo, [2026.12.22 20:25]
+[ Foto ]
+
+Delfina, [2026.12.22 20:26]
+[ Foto ]
+
+lucio, [2026.12.22 20:26]
+boas tudo ok!!!
+
+Aliona Frunza, [2026.12.22 20:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6bfd3aa073968bcd634405d2f4bdbeb727d58955fcd93ead5cc2f1e6ee26b8ba.png)
+[Contexto 2](../../assets/originals/4f7be8ba36f58e98e3f05f058a8de3cf1d24bafee96927e670ee30f8f75c6b35.png)
+[Contexto 3](../../assets/originals/5d45518da8b8da9a020d6d0fac67b26bc8ad2812def5836cbd0222f69bd6e452.png)
+[Contexto 4](../../assets/originals/3c18f3a08bda0ff93839744c1c3a0f877e2136af5aa813a0c16d314f8b2b4be1.png)
+[Contexto 5](../../assets/originals/88d7a9ff2395bd02acff0ff107570b06835a40c34eeb6c7e39fab1c9b0f92c8c.png)
+[Contexto 6](../../assets/originals/f7d480211327598a883721d12cd7b6f018ff3e0a94d5be6e4aad0717a1fd368a.png)
+[Contexto 7](../../assets/originals/65aa521f9f24a1c2ea1bce0efc739080b7715234584f8d322008a58db5a2c7bf.png)
+[Contexto 8](../../assets/originals/0802dfc585c6b27849108f43134149116fbe37615e1854d2b4e801ccad15cfc9.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/6c298778ac7cc83e2b6b20cd24b7f1077a1b15f745537f80f05de50ea538d243.png)
+
+```text
+jorge ssntos, [2026.12.22 20:00]
+[ Foto ]
+
+Selma Flor., [2026.12.22 20:03]
+[ Foto ]
+
+costa, [2026.12.22 20:04]
+👏👏👏👏👏👏
+
+Pedro Valente, [2026.12.22 20:04]
+[ Foto ]
+
+Paulo, [2026.12.22 20:07]
+presente
+
+Pedro Tomas, [2026.12.22 20:07]
+presente
+
+Ailine, [2026.12.22 20:08]
+boa noite a todos
+
+Filipa pires, [2026.12.22 20:08]
+boa noite
+
+Iwurgue, [2026.12.22 20:08]
+presente
+
+Custódio, [2026.12.22 20:09]
+[ Foto ]
+
+Josiana, [2026.12.22 20:09]
+Boa noite presente
+
+santos, [2026.12.22 20:10]
+presente
+
+cabeça, [2026.12.22 20:12]
+alguém tem o código da noite
+
+Fátima, [2026.12.22 20:15]
+presente boa noite
+
+ingredhcarvalho, [2026.12.22 20:16]
+Presente
+
+Aldo silva, [2026.12.22 20:16]
+Boa noite 
+Presente
+
+silva, [2026.12.22 20:17]
+Boa noite
+
+vera, [2026.12.22 20:17]
+prensete
+
+vera, [2026.12.22 20:17]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0802dfc585c6b27849108f43134149116fbe37615e1854d2b4e801ccad15cfc9.png)
+[Contexto 2](../../assets/originals/e91ac35a21da4c285ac6af08939dce7046f33c7826053b0d4af3d3458960d863.png)
+[Contexto 3](../../assets/originals/b2768b35b9ce2518d61e582ae6d65c8ace1a031447b30fb580a214abf4420e6b.png)
+[Contexto 4](../../assets/originals/808b5f5cd7a895de0fa72d7c351a4d1b218b220c827e1a64bfe5bbb3d3f8b656.png)
+[Contexto 5](../../assets/originals/1dc3a3a8b21786926277a39f9d859e9f72732959dd0b4ada1575fdb592b78cbc.png)
+[Contexto 6](../../assets/originals/85e7600a4bdca3659db60bc00eac38c1c640b0c17a8224174200a8ec69a5d7be.png)
+[Contexto 7](../../assets/originals/0565cd75f35cec169ac3613540737f6f23c6176935fb9121b5e8f3c364678c83.png)
+[Contexto 8](../../assets/originals/6c298778ac7cc83e2b6b20cd24b7f1077a1b15f745537f80f05de50ea538d243.png)
+
