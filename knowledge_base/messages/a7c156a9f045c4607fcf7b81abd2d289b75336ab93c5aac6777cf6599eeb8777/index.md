@@ -664,3 +664,161 @@ TIMI Mall — Administrador, [2026.12.22 20:14]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/39d6ed26aaaaba2a65240a61bc7fb5e80e6b53af1f606663426210abc7f4b3af.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/a5611ad0f14bac4d94a32b55a19e26ddd09ad00a76e2a4c82c9390b0a77c64a6.png)
+
+```text
+Aires, [2026.12.22 20:11]
+[ Foto ]
+
+Jesuine, [2026.12.22 20:11]
+[ Foto ]
+
+Jesuine, [2026.12.22 20:11]
+[ Foto ]
+
+Binhanquerem, [2026.12.22 20:11]
+[ Foto ]
+
+Binhanquerem, [2026.12.22 20:11]
+Não consigo
+
+maria, [2026.12.22 20:13]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.22 20:13]
+qualquer seja o produto de pacote de boas vindas so se pode aproveitar uma vez.
+
+Victor De Avila, [2026.12.22 20:13]
+PRA QUEM TÁ COM PROBLEMA, FALEM COM O ORION! FALEI E DEU CERTOOO
+
+Victor De Avila, [2026.12.22 20:13]
+[ Foto ]
+
+Victor De Avila, [2026.12.22 20:14]
+Não sei o q ele fez mas consegui efetuar a compra mesmo sem o código
+
+TIMI Mall — Administrador, [2026.12.22 20:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/39d6ed26aaaaba2a65240a61bc7fb5e80e6b53af1f606663426210abc7f4b3af.png)
+[Contexto 2](../../assets/originals/b845ce8e53e00e945e70d1d6f5dff85e34a70ce7e671bec168ce7d1b0da96143.png)
+[Contexto 3](../../assets/originals/61ab6904a641fdb70f82c5aef0f1d0761f506b769c0aeadd97514b82a2ca78f4.png)
+[Contexto 4](../../assets/originals/20f9d0caf53c5c5b9377dde506e35bc62177e993f59b6639f6d132c4d6d92f21.png)
+[Contexto 5](../../assets/originals/e1827370a307b2df4eac845838278e869c8bacf36f3b7669dd335d072b9a18e5.png)
+[Contexto 6](../../assets/originals/d659e5418fa2bc3a67e77294da12007b3500463d2a76dcc25397a5010a904918.png)
+[Contexto 7](../../assets/originals/435070fb3b9b9299805fc2e3eb8c37a4c6939ef867408e150813ea17238c8fc7.png)
+[Contexto 8](../../assets/originals/a5611ad0f14bac4d94a32b55a19e26ddd09ad00a76e2a4c82c9390b0a77c64a6.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/7c0ca82c1d5ba4ea7cfaaa2f0e26f0cc6cb97c34729bace8c4dd51fb454575bd.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.22 20:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:09]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas e 36 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Hoje é a última vez; quando as vagas forem preenchidas, esta campanha de benefícios termina.
+
+Aires, [2026.12.22 20:09]
+[ Foto ]
+
+Baptista, [2026.12.22 20:09]
+eu também estava com esse problema a resposta certa foi colocar a senha da minha conta timi mall
+
+Gia ❤️🎶💚🎶❤️, [2026.12.22 20:09]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.22 20:09]
+mais um pacote comprado!👏👏
+
+Victor De Avila, [2026.12.22 20:10]
+Acabei de tentar e não deu
+
+Victor De Avila, [2026.12.22 20:10]
+É isso, desisto
+
+Aires, [2026.12.22 20:11]
+[ Foto ]
+
+Jesuine, [2026.12.22 20:11]
+[ Foto ]
+
+Jesuine, [2026.12.22 20:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a5611ad0f14bac4d94a32b55a19e26ddd09ad00a76e2a4c82c9390b0a77c64a6.png)
+[Contexto 2](../../assets/originals/4105338ebe40eb8165a62b8ef067e034dcaae59de74d4ffea567dff38613aae3.png)
+[Contexto 3](../../assets/originals/401866469972b4df0bd108e47360989fd13f2d3d782c0188d14db29fb82a3d2b.png)
+[Contexto 4](../../assets/originals/8f30c070ab4d7be26edd1d7b9a05dc40a593efa3d0c869c0a5ebe6be1566615b.png)
+[Contexto 5](../../assets/originals/5e98ba4c5d9ba2553b16cdba3045c360f23518801fab96aab64a94e440161c9f.png)
+[Contexto 6](../../assets/originals/424b5e31bea6721fad2f2604c9b00cfba3da63681331c0bc53a342881c4dfa79.png)
+[Contexto 7](../../assets/originals/f966fc6d6ae3c1beb821a19fa981095a09b8a6a12d3b199b165b4a62bfb86ba7.png)
+[Contexto 8](../../assets/originals/7c0ca82c1d5ba4ea7cfaaa2f0e26f0cc6cb97c34729bace8c4dd51fb454575bd.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/e711b9376e5b298144d654c46482c1e9fa6ed76488c3b0aa3ad3cc4578770e02.png)
+
+```text
+Victor De Avila, [2026.12.22 20:06]
+Digitei a senha e tá com erro pra comprar
+
+Barbosa, [2026.12.22 20:06]
+[ Foto ]
+
+Victor De Avila, [2026.12.22 20:06]
+Eu comprei as sapatilhas sem problemas há 2 semanas, mas agora não dá certo
+
+Barbosa, [2026.12.22 20:06]
+Não tá a funcionar
+
+Victor De Avila, [2026.12.22 20:07]
+Estou com o mesmo problema
+
+Carlinda, [2026.12.22 20:07]
+[ Foto ]
+
+Neves, [2026.12.22 20:07]
+não alteras te a senha?
+
+Renata, [2026.12.22 20:07]
+Fala com a millie assistente
+
+Custódio, [2026.12.22 20:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:09]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 20:09]
+⏰⏰⏰ Atenção, parceiros: esta ronda de compras tem um total de 200 vagas e 36 % já foram ocupadas.
+
+As vagas continuam a diminuir. Os parceiros interessados devem aproveitar o tempo e concluir a compra o quanto antes, para não perderem esta oportunidade!
+
+📌 Hoje é a última vez; quando as vagas forem preenchidas, esta campanha de benefícios termina.
+
+Aires, [2026.12.22 20:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c0ca82c1d5ba4ea7cfaaa2f0e26f0cc6cb97c34729bace8c4dd51fb454575bd.png)
+[Contexto 2](../../assets/originals/17901177bb5183d44bdbdd96a58d3213627f6c74e1543ea132c1ad3ac726c3c5.png)
+[Contexto 3](../../assets/originals/6d7f20031773ce9c0c9e928b631ea966aae0690eb63efd6638e3c9283259ae6f.png)
+[Contexto 4](../../assets/originals/5ab45fdd6fdf1608e6cca647eaa4877f37131b5f5ee0fd60ae96ba8f132737b3.png)
+[Contexto 5](../../assets/originals/941814d203e2b45e9f283bdfe2350bfc0a9ddf8a176c012f697b199b1281df9a.png)
+[Contexto 6](../../assets/originals/63beb250cbf7155bdb3549ce5af05a79d9ee811192fb8f16627812d4ae13ee57.png)
+[Contexto 7](../../assets/originals/f25026fbb3cb8f1f2f8a291cc58ca05c42da8f6bca78fd4c46618fd82f8fc9b3.png)
+[Contexto 8](../../assets/originals/e711b9376e5b298144d654c46482c1e9fa6ed76488c3b0aa3ad3cc4578770e02.png)
+
