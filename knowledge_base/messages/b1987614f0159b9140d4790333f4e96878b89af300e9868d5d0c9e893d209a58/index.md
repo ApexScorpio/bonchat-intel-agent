@@ -17233,3 +17233,205 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fe75b7a47ccbbc6ef99817e52364bcde6607a09c97040ae89edb04300e30b5cf.png)
 [Contexto 8](../../assets/originals/b9fee3a44b50e0aeff112e27e40c66d281df73b32f91b60a59a184d3a830a721.png)
 
+## Bloco 301
+
+[Imagem de contexto](../../assets/originals/afb4f30bb91995a7bc0192b3a39a85f93b85b1b05e0871072a2fd1cfb08eae40.png)
+
+```text
+Milton Barbosa, [2026.12.22 11:56]
+Já ta😄😄😄
+
+Barbosa, [2026.12.22 11:57]
+[ Foto ]
+
+TIMI, [2026.12.22 11:57]
+[ Foto ]
+
+Manoel, [2026.12.22 11:57]
+👍🏽
+
+Barbosa, [2026.12.22 11:57]
+Não tá dar também
+
+Serra, [2026.12.22 11:57]
+Bom dia pessoal que pode me ajudar para mim não tá dar
+
+kadu, [2026.12.22 11:57]
+[ Foto ]
+
+kadu, [2026.12.22 11:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b9fee3a44b50e0aeff112e27e40c66d281df73b32f91b60a59a184d3a830a721.png)
+[Contexto 2](../../assets/originals/9d355269be2842ff8d657674deffffe15084de549164f7334baff6a0af55988e.png)
+[Contexto 3](../../assets/originals/cb8852c7d910ec3746f8de7d525b86b9ac83a25521863874c5473cc1d92d103d.png)
+[Contexto 4](../../assets/originals/14ef733c967ee527bcd714d26cd6ea0640e25f23f134ff81811c19278fa73783.png)
+[Contexto 5](../../assets/originals/0fb330dbb25383f914cfb2b1a649ebdfc05abe1cbb43b75e762e2a2283051f6f.png)
+[Contexto 6](../../assets/originals/986d9d8050e09658bc7f4b338252af0f1e528e1ecc1281302f8c2cd9c7723270.png)
+[Contexto 7](../../assets/originals/496e3db07220840238809edc306ef12d8d88c231d6e87ed1af4cf9c4618f44a6.png)
+[Contexto 8](../../assets/originals/afb4f30bb91995a7bc0192b3a39a85f93b85b1b05e0871072a2fd1cfb08eae40.png)
+
+## Bloco 302
+
+[Imagem de contexto](../../assets/originals/aee288ed722c050a650d413787fb24ac48b31a2f753421c01e4f056c19c1ed6b.png)
+
+```text
+TIMI, [2026.12.22 11:55]
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+Luis Domingos, [2026.12.22 11:55]
+Olá bom dia qual é a chave hoje
+
+Lara, [2026.12.22 11:55]
+Bom dia
+
+bicicleta, [2026.12.22 11:56]
+[ Foto ]
+
+lucila dos satos, [2026.12.22 11:56]
+Eu já tentei em todos os links e não funciona
+
+mychel, [2026.12.22 11:56]
+Aonde eu vou achar um computador ????
+
+adriana, [2026.12.22 11:56]
+845767
+
+Drazo, [2026.12.22 11:56]
+O meu tbm não vai
+
+bicicleta, [2026.12.22 11:56]
+O meu só fechei tudo e abri funcionando
+
+Djanane, [2026.12.22 11:56]
+[ Foto ]
+
+Serra, [2026.12.22 11:56]
+[ Foto ]
+
+Milton Barbosa, [2026.12.22 11:56]
+Já ta😄😄😄
+
+Barbosa, [2026.12.22 11:57]
+[ Foto ]
+
+TIMI, [2026.12.22 11:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/afb4f30bb91995a7bc0192b3a39a85f93b85b1b05e0871072a2fd1cfb08eae40.png)
+[Contexto 2](../../assets/originals/92c4cd336bcf613596021337cec667f209dc8953f9e0b9c1579d6bba9ec559de.png)
+[Contexto 3](../../assets/originals/7da0ed4f9a78376d7a6474e7ad5ed3d8af712dad818eac7af9cde41b87b3c50f.png)
+[Contexto 4](../../assets/originals/9ba90b8b9ff7868d57119e41c3b1557f3418eb018762b2c848eed010be70e8f7.png)
+[Contexto 5](../../assets/originals/e67d9858ef4e16216f3555db8fa8c299db7f0ca1f993e48a54bb3249f3b82855.png)
+[Contexto 6](../../assets/originals/56f31ce8fce4b9e3739c9d42d3efda62f78ccb21713c545b4f63b9fffe81bbdc.png)
+[Contexto 7](../../assets/originals/d52fd201e99bdd5c793cae8ed67e241891260a3f9ae615f1ae7d191aeabb3be8.png)
+[Contexto 8](../../assets/originals/aee288ed722c050a650d413787fb24ac48b31a2f753421c01e4f056c19c1ed6b.png)
+
+## Bloco 303
+
+[Imagem de contexto](../../assets/originals/47413f0c256fa3a07d12151b3e6a789a949b48701bc0e7fc3429eaef5848c1f7.png)
+
+```text
+Emanuel Q, [2026.12.22 11:52]
+[ Foto ]
+
+Miguel Diallo, [2026.12.22 11:52]
+Pessoal abrem o link pelo computador, que funciona normalmente
+
+Pedro, [2026.12.22 11:53]
+Bem vou tentar logo em casa, já usei tds os links da TIMI e nada
+
+Emanuel Q, [2026.12.22 11:53]
+estou no telemóvel.. sempre funcionou
+
+TIMI, [2026.12.22 11:53]
+Não se preocupem. Já iniciaram sessão normalmente na aplicação TIMI. Como hoje foi atualizada com o tema de Natal, pode ser necessário atualizar a página de carregamento e o vídeo, pelo que poderá estar um pouco mais lento.
+
+glenda, [2026.12.22 11:54]
+Meu n abre 
+N tenho computador
+
+sandraF, [2026.12.22 11:54]
+Bom dia 
+Estou na mesma situação
+
+silva, [2026.12.22 11:54]
+Não está a funcionar, já tentei em farias forma, mesmo assim, não está a dar.
+
+bicicleta, [2026.12.22 11:54]
+Obrigado já consegui merciii 845767
+
+juliocastro, [2026.12.22 11:54]
+Bom dia a todos
+
+bicicleta, [2026.12.22 11:54]
+[ Foto ]
+
+bicicleta, [2026.12.22 11:54]
+[ Foto ]
+
+Drazo, [2026.12.22 11:55]
+Qual a página pra reiniciar ?
+
+Armanda, [2026.12.22 11:55]
+bom dia
+
+TIMI, [2026.12.22 11:55]
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+Luis Domingos, [2026.12.22 11:55]
+Olá bom dia qual é a chave hoje
+
+Lara, [2026.12.22 11:55]
+Bom dia
+
+bicicleta, [2026.12.22 11:56]
+[ Foto ]
+
+lucila dos satos, [2026.12.22 11:56]
+Eu já tentei em todos os links e não funciona
+
+mychel, [2026.12.22 11:56]
+Aonde eu vou achar um computador ????
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa3adbafcb78bf5b05d8d5098e09b0c483ce4486007339fc7d44982bed3c7ae3.png)
+[Contexto 2](../../assets/originals/1eba4e47d4e1951d72c8cc4ab4a7a0ca954882ebba8b381ffaf0ebd65972fd1e.png)
+[Contexto 3](../../assets/originals/ce149042dd29c094ece951660a32d4b27e0b6271d10250f8243ac2a0293e7d67.png)
+[Contexto 4](../../assets/originals/421fefdf5f3fdea85f0315372ecbfd5bcfc1747a491d6752c3fae6f1cad21e59.png)
+[Contexto 5](../../assets/originals/c19d061ec3e001c2ba45d5c192736cae15594db8d5767d3bb9ee081ff5799839.png)
+[Contexto 6](../../assets/originals/cce7235b026abc860160684b665296151be108cae4d962452bc05f75f0aaece8.png)
+[Contexto 7](../../assets/originals/eeda1c5e72c022f69c6d5a9ef6a2b88c7c9cfacfe1f17565ad7ccfe6ab518438.png)
+[Contexto 8](../../assets/originals/47413f0c256fa3a07d12151b3e6a789a949b48701bc0e7fc3429eaef5848c1f7.png)
+
