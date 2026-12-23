@@ -2174,3 +2174,189 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/edcc5f3def71f72ae1ffe71b1cb9b6fa39d877e55d0da84e032ca5e87624729b.png)
 [Contexto 8](../../assets/originals/235da525d9b49ed1e864a5547112a6aeea620391a37f1a74c648c8bc6dfdb2a0.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/80bad4f2cb94c9c977d7ce9f115dee12d85ebafb5fb0443d0228375ce34c5ab0.png)
+
+```text
+nunes, [2026.12.22 20:23]
+[ Foto ]
+
+Tania Martins, [2026.12.22 20:23]
+[ Foto ]
+
+taci, [2026.12.22 20:23]
+Presente
+
+MrPereira, [2026.12.22 20:23]
+presente
+
+nunes, [2026.12.22 20:23]
+presente
+
+luis dias, [2026.12.22 20:23]
+presente
+
+nunes, [2026.12.22 20:23]
+Apoiamos o Gestor Alexey para conquistar o premio de Melhor Gestor do Ano
+
+ANGELINA GOMEZ, [2026.12.22 20:23]
+Hoje tivemos o nosso almoço, um bom momento de partilha e conversa sobre metas e projetos para 2027. 👏👏👏👏👏👏👏
+
+MrPereira, [2026.12.22 20:24]
+chave inválida
+
+Santos, [2026.12.22 20:24]
+presente
+
+Jose Balbino, [2026.12.22 20:24]
+iniciei com T3 mas recebi 3 dias como T4
+
+Gonçalves, [2026.12.22 20:24]
+938432
+
+Lopez, [2026.12.22 20:24]
+Presente
+
+Gonçalves, [2026.12.22 20:25]
+Ê a chave
+
+Tavares, [2026.12.22 20:25]
+presente
+
+Carla Ventura, [2026.12.22 20:25]
+Boa noite TIMIANOS
+
+luiza.felix, [2026.12.22 20:25]
+Olá boa noite
+
+ira, [2026.12.22 20:25]
+[ Foto ]
+
+Lisa, [2026.12.22 20:25]
+Boa noite
+
+Regina Marcelo, [2026.12.22 20:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c15ce0cf8cddcc72b9906528155d7663a101f51f010357d0d5ae770c6c17a32.png)
+[Contexto 2](../../assets/originals/3da1a663488c1d8fdb0a05f03cc7ab3cecb01215ebde11e866ddfd8081b3c750.png)
+[Contexto 3](../../assets/originals/4f4bab977ab3eeb0f1a8a25df60a4fb4ab9d2ab0cd2d82f8591c45e073aba3db.png)
+[Contexto 4](../../assets/originals/6aabbff1d37e4f61257e9756c81f5ace847c8d1b0e496a06c00a8b41f54a3107.png)
+[Contexto 5](../../assets/originals/b0871099d71a7391bd66ed67abfab0d9b05f1fc62cdb67ea3e8cec30e25f5e7b.png)
+[Contexto 6](../../assets/originals/9fae45f458c550a656b2e60c7cb54c9a873d9e21d89e92a9512db84cf298be36.png)
+[Contexto 7](../../assets/originals/9659061c291b7a957663dc69976e577ac1dc16a51d3b122f0a5a7959595546ed.png)
+[Contexto 8](../../assets/originals/80bad4f2cb94c9c977d7ce9f115dee12d85ebafb5fb0443d0228375ce34c5ab0.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/0365b24d1c3cbbcab06e12ca2362cc2346422d7b1f6d41d8a78186635c6e382a.png)
+
+```text
+ANGELINA GOMEZ, [2026.12.22 20:22]
+[ Foto ]
+
+ANGELINA GOMEZ, [2026.12.22 20:22]
+[ Foto ]
+
+ANGELINA GOMEZ, [2026.12.22 20:22]
+[ Foto ]
+
+Jessica, [2026.12.22 20:22]
+Presente
+
+Vanda, [2026.12.22 20:22]
+presente
+
+jose ferreira, [2026.12.22 20:22]
+Presente
+
+nunes, [2026.12.22 20:22]
+presente
+
+marilia, [2026.12.22 20:22]
+551093 código
+
+Jorgedias, [2026.12.22 20:22]
+presente
+
+nunes, [2026.12.22 20:23]
+[ Foto ]
+
+Tania Martins, [2026.12.22 20:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc62ac5c3b586b132be728398d78e7414ae697a2e621833936592a72b95c1758.png)
+[Contexto 2](../../assets/originals/ab706ace098e1308295320322ef14a03fb57954a36f9deb4ede39a8780505718.png)
+[Contexto 3](../../assets/originals/fcb550872f1ecd24ffcf2dcf943926b45f5edf84c9d93d13bbd21b6c807c7a98.png)
+[Contexto 4](../../assets/originals/1f6b220372dd798e9257a6b441e69ca93d78ec26ba6f9b4f05eeb2118f38e694.png)
+[Contexto 5](../../assets/originals/17a7e3b96806881628fb8a557734b349354dff2ebcf066dc94fc469b5350c7b3.png)
+[Contexto 6](../../assets/originals/934fbcf68527de7814ee007b60ebb9a17747408e41139227fd3f860ee6df0c35.png)
+[Contexto 7](../../assets/originals/e16bca65794d836a7e35c13c6fca7713576c910cd502a608894f3ebd2f10628c.png)
+[Contexto 8](../../assets/originals/0365b24d1c3cbbcab06e12ca2362cc2346422d7b1f6d41d8a78186635c6e382a.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/7f5744b687dc2249ebefbec3f4b88100efc1f2dd88b60fd686edec2d0a2b3be0.png)
+
+```text
+Faber, [2026.12.22 20:21]
+Boa noite parceiros esperando a reunião
+
+Douglas Godoi, [2026.12.22 20:21]
+Presente
+
+Juninho, [2026.12.22 20:21]
+boa noite
+
+godoi, [2026.12.22 20:21]
+Presente
+
+igor, [2026.12.22 20:21]
+presente
+
+Thailla, [2026.12.22 20:21]
+Presente
+
+ARL &ALA&JP, [2026.12.22 20:21]
+presente
+
+Thiago Madeira, [2026.12.22 20:21]
+Presente
+
+Licita, [2026.12.22 20:21]
+Present
+
+jose ferreira, [2026.12.22 20:21]
+Ola
+
+Manoel, [2026.12.22 20:21]
+Boa
+
+ANGELINA GOMEZ, [2026.12.22 20:22]
+[ Foto ]
+
+ANGELINA GOMEZ, [2026.12.22 20:22]
+[ Foto ]
+
+ANGELINA GOMEZ, [2026.12.22 20:22]
+[ Foto ]
+
+ANGELINA GOMEZ, [2026.12.22 20:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1fd9be3195a3a4c896c2e71bc6285f698d0139c5d7432af3f04f33d5b67fcc30.png)
+[Contexto 2](../../assets/originals/f4aaa669b8fcc2c3b71ce6ad9db8606078cff89ec56225251dbce171d2534f4e.png)
+[Contexto 3](../../assets/originals/71ad7a7b5d380731f30a25c326362d0e29629c5900a2c6a39f25ceb3ca642b67.png)
+[Contexto 4](../../assets/originals/bf4225b86055633c1fea882b971b6a3fa4226928401a8313078d30aeb5929fd0.png)
+[Contexto 5](../../assets/originals/9e391572b7bacce80a86aaa8d46fcdc1d0996c6a7fb0c68e8e4aa05fbf987d5d.png)
+[Contexto 6](../../assets/originals/9f21e3d5926f112aba3c1b97ac62492d15ddf565ad981e67f183a8127efd260d.png)
+[Contexto 7](../../assets/originals/b37008a8ce8582edbd61c7157c02f2701834a87d8c68d94e1cf2a00696d199c5.png)
+[Contexto 8](../../assets/originals/7f5744b687dc2249ebefbec3f4b88100efc1f2dd88b60fd686edec2d0a2b3be0.png)
+
