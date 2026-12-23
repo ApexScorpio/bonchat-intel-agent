@@ -5871,3 +5871,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c1945d6af6ed2c2c1b95758b5e2d62369a98fce0569841b7562be9d6d6c123f4.png)
 [Contexto 8](../../assets/originals/0743101e69cee06656d871d970bcf60ac134d45e90ae92397c5210c34901b547.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/0b03a2da02a9742b9d122a11dab0bf8a3927bc4b61e360598b4f8eea8c0b73ab.png)
+
+```text
+Elisa, [2026.12.22 17:50]
+[ Foto ]
+
+Pedro Soares, [2026.12.22 17:50]
+[ Foto ]
+
+Pedro Soares, [2026.12.22 17:50]
+[ Foto ]
+
+Pedro Soares, [2026.12.22 17:50]
+Muito obrigado Timi e em especial para o meu querido gestor James Wick pela oferta de jantar de grupo!! 💚
+
+Jesuine, [2026.12.22 17:51]
+👏🏻👏🏻
+
+Neydynha, [2026.12.22 17:51]
+Como já falei, sou nova aqui, entrei hj, e já quero saber tudo
+
+Neydynha, [2026.12.22 17:51]
+principalmente esses brindes
+
+Douglas, [2026.12.22 17:53]
+Se tiveres alguma dúvida podes colocá-la que todos vão ajudar-te a resolver
+
+macedo, [2026.12.22 17:54]
+Alguém tem o video da explicação de como se levanta dinheiro da timi?
+
+Rui Santos, [2026.12.22 17:55]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 17:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0743101e69cee06656d871d970bcf60ac134d45e90ae92397c5210c34901b547.png)
+[Contexto 2](../../assets/originals/36ae3f1ee465c418a220eb8058fd884600191ad5b65642a7a64bf87bfe0b75bd.png)
+[Contexto 3](../../assets/originals/8ebe7fa38db2f522d34848a761aeab69da68506e9d009d686758416d7470cc7a.png)
+[Contexto 4](../../assets/originals/3100ad44cb1e3416df91087b447287dba7fa624209f7d78f6ca6c3ebd95174ea.png)
+[Contexto 5](../../assets/originals/d821e593debab17924efaed22fcfb8585d33d01fcacd7f633e5096f5d0b019ef.png)
+[Contexto 6](../../assets/originals/cdff5add217025b4e832528091b72c12cd73df93ce2ec8c3e038dbe9861b1fb8.png)
+[Contexto 7](../../assets/originals/2a9b972e6b83b3a67dd1e100b71985c8e6e4adc423b51da3ac6cd971a036809f.png)
+[Contexto 8](../../assets/originals/0b03a2da02a9742b9d122a11dab0bf8a3927bc4b61e360598b4f8eea8c0b73ab.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/97c82da6fe5102a3ccef9aed03fc48e5b15c521873bf99c7a61ff5a223c5a333.png)
+
+```text
+Douglas, [2026.12.22 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.22 17:46]
+[ Foto ]
+
+TIMI, [2026.12.22 17:46]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Regina, [2026.12.22 17:47]
+[ Foto ]
+
+Elisa, [2026.12.22 17:50]
+[ Foto ]
+
+Pedro Soares, [2026.12.22 17:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5616ea7331b022e611bd624038b8bd95a5209032c69e148dbccdbc0c480e0975.png)
+[Contexto 2](../../assets/originals/8799f1812e402df532eb0243e6ea5c82cfd604de03511bfc97bd717e48c29fea.png)
+[Contexto 3](../../assets/originals/d6c9940e6402a7ac31dacf84f62436d7e37e824e03d44344e0e27260dedec193.png)
+[Contexto 4](../../assets/originals/ce693e9bd0326a294e37343c0ebcfd04f6fd2a73cbd34747652d0d397311db3c.png)
+[Contexto 5](../../assets/originals/8cd4a1e21012ca4f0196a15664f76d8efbaec067fa78f85c73fb1de2ed134594.png)
+[Contexto 6](../../assets/originals/adf85b596115da5cc1967f7b78294480a726b03478f49ce9478b3a79957d91e7.png)
+[Contexto 7](../../assets/originals/13a71317bea75e5d7c8d038760eaa6b80860951322a79a0bb68cb25c93f179cf.png)
+[Contexto 8](../../assets/originals/97c82da6fe5102a3ccef9aed03fc48e5b15c521873bf99c7a61ff5a223c5a333.png)
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/10b6a56a2d40b911d30a291dc7c756b05f7bb9446c46fe9f5b188a26c0255232.png)
+
+```text
+Fernando Sá, [2026.12.22 17:32]
+oi
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+[ Foto ]
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+A compra do T5 está concluída
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+[ Foto ]
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+Apoio o nosso gestor Alexey para melhor gestor do ano 2026 🕶🕶
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+Olá a todos! 👋😊
+Sou a Mariana🎉 Hoje consegui recrutar 1 novo membro para a equipa🚀📈
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite recebida desta vez: 405
+💵 50% de bónus de recrutamento: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT
+
+Agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+Carlinda, [2026.12.22 17:44]
+👏🏻👏🏻
+
+Douglas, [2026.12.22 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.22 17:46]
+[ Foto ]
+
+TIMI, [2026.12.22 17:46]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/97c82da6fe5102a3ccef9aed03fc48e5b15c521873bf99c7a61ff5a223c5a333.png)
+[Contexto 2](../../assets/originals/ac74e5747a67f6729fad4f247b475fa2be4ef39d0e0c11c7a1c06769c377501f.png)
+[Contexto 3](../../assets/originals/4a1cd74cc22e26a56a57328a91053f9126832cf02601b99ec05d93d16d698b9f.png)
+[Contexto 4](../../assets/originals/62824f08a6dff350b7610ea1cfbe73d126424682d84979803db35ced156a6a39.png)
+[Contexto 5](../../assets/originals/c2583a70d8e89711aa33db37cbceba4a5e55cb1df90822dda93540b0bd503555.png)
+[Contexto 6](../../assets/originals/d0698ec941ad6db73a8f283a1a96f4e7afde6b1fac3c4454a12bfb3b32976525.png)
+[Contexto 7](../../assets/originals/f1cb2e0bfd574918bbb529e8137e9b3c8a579bb57123a607e0255ea3e2e3e491.png)
+[Contexto 8](../../assets/originals/10b6a56a2d40b911d30a291dc7c756b05f7bb9446c46fe9f5b188a26c0255232.png)
+
