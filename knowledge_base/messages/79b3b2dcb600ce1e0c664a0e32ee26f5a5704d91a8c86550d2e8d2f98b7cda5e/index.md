@@ -8106,3 +8106,151 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/503198d8080c1b846f68c964150897e233d2d0637e4cad8595f68fcac04b6bb3.png)
 [Contexto 8](../../assets/originals/b3b9dff2818acfe4ff51580764f1777dd707fff24e7b7d96d3806c2f4b228612.png)
 
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/f09a9c78fa3c1c6706e0f95a1b3ccda7f6672271e34d17a477099d9b6a157cbc.png)
+
+```text
+Carlos, [2026.12.22 15:07]
+[ Foto ]
+
+Carlos, [2026.12.22 15:08]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+borges, [2026.12.22 15:13]
+[ Foto ]
+
+borges, [2026.12.22 15:13]
+[ Vídeo ]
+
+borges, [2026.12.22 15:13]
+[ Vídeo ]
+
+Osvaldo Neto, [2026.12.22 15:26]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.22 15:26]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.22 15:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6a64df1e85eca03c5a43a401313e1e5538f8f6df5e1902200ceab429ce8c77d.png)
+[Contexto 2](../../assets/originals/d5cd50ad06441fe78f36d58bb425a4ae935d4811c4e0b223e232c92c45ecc6b5.png)
+[Contexto 3](../../assets/originals/a90cea6d1fa97c489462d6d6daa66f13ea0bc1b2dc0931c47f4570e69c62fd9e.png)
+[Contexto 4](../../assets/originals/2927af3f7544c8721ef88ac2c1e9b605c71e87880600b99e94a713072bed074c.png)
+[Contexto 5](../../assets/originals/c94da498b4652b140ac2f0bc9c25d93b596d9dc265806b9549cdd2f017330313.png)
+[Contexto 6](../../assets/originals/79c836202f1d9af10c5999016bfb272efb18e8d90d8e20c703fa8904d1daa80d.png)
+[Contexto 7](../../assets/originals/951a99038f371f78a19675ce76da583b2f99a5c7e27a45c7ad4bf3af8d364109.png)
+[Contexto 8](../../assets/originals/f09a9c78fa3c1c6706e0f95a1b3ccda7f6672271e34d17a477099d9b6a157cbc.png)
+
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/fc6ae9491b14ef78f37290c711bb7a9293a081017179b7d2651a1baea377a69d.png)
+
+```text
+Denis Cabral, [2026.12.22 14:55]
+[ Foto ]
+
+Costa, [2026.12.22 14:59]
+Hoje às 19:30 temos uma live especial, com uma entrevista exclusiva ao João Cruz — dono da primeira loja 4S da TIMI!
+
+É uma oportunidade de conhecer de perto a história de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+Carlos, [2026.12.22 15:05]
+[ Foto ]
+
+Carlos, [2026.12.22 15:05]
+[ Foto ]
+
+Carlos, [2026.12.22 15:06]
+Depois de o meu amigo conseguir comprar o dispositivo T4, ele pode usufruir de 5 dias de rendimentos do dispositivo T5, e eu também recebo uma recompensa extra de 50% sobre a comissão. 😊👍
+
+Carlos, [2026.12.22 15:07]
+[ Foto ]
+
+Carlos, [2026.12.22 15:08]
+Olá a todos, sou o Carlos. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+borges, [2026.12.22 15:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f09a9c78fa3c1c6706e0f95a1b3ccda7f6672271e34d17a477099d9b6a157cbc.png)
+[Contexto 2](../../assets/originals/756a935693882cd9bec13ea4a508bfeb80cd50d085402113b985eca28649462c.png)
+[Contexto 3](../../assets/originals/e12381eb09c81bf3b81a02a5579f0e30cfadb15476afc6aabfab5270110043b6.png)
+[Contexto 4](../../assets/originals/27c0322c0c9d3e15674738773dd09844a236bc961b1e01650a3fe67040f2a35b.png)
+[Contexto 5](../../assets/originals/02b52595ac3ed6ae3b4ff116e14304abcc13ab20aee0a69a594593c0baa0395c.png)
+[Contexto 6](../../assets/originals/fd38bf6444bbaa5bcc900631541b4b8318228ad599c8f1d0e82d331309548066.png)
+[Contexto 7](../../assets/originals/00df8dcdf0c29dda88f0c9d144a451a9cfa78ab779ff69077d60fbce48c4cce5.png)
+[Contexto 8](../../assets/originals/fc6ae9491b14ef78f37290c711bb7a9293a081017179b7d2651a1baea377a69d.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/2c036b382580ce9e53a0b2d600f01ae9fde9fa5e8c724c6e77fcb031fd86601a.png)
+
+```text
+TIMI, [2026.12.22 14:45]
+[ Foto ]
+
+TIMI, [2026.12.22 14:45]
+Hoje à noite, às 19h30, teremos uma transmissão em direto especial, com uma entrevista exclusiva a João Cruz — o proprietário da primeira loja 4S da TIMI!
+
+Esta é uma oportunidade de conhecer de perto a experiência de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+📌 Horário da transmissão em direto: 22 de dezembro de 2026 (terça-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Cindy, [2026.12.22 14:53]
+[ Foto ]
+
+Cindy, [2026.12.22 14:53]
+Já ajudei os membros que acabaram de se juntar à equipa a carregar as contas TIMI MALL.
+
+Denis Cabral, [2026.12.22 14:55]
+Bom dia família TIMI! ☀️☀️☀️
+
+Denis Cabral, [2026.12.22 14:55]
+[ Foto ]
+
+Costa, [2026.12.22 14:59]
+Hoje às 19:30 temos uma live especial, com uma entrevista exclusiva ao João Cruz — dono da primeira loja 4S da TIMI!
+
+É uma oportunidade de conhecer de perto a história de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+Carlos, [2026.12.22 15:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7cfb6ffbbb2205cafee1f233f6f1daa95cb3c0e6de2a2db30dd8153a91a184b5.png)
+[Contexto 2](../../assets/originals/756e2e1634e4b25a3ebb3844d6ef3a05365f892c6643259bc8113e56870cd15d.png)
+[Contexto 3](../../assets/originals/0a3f15f6ebf7563cccdf866d6d170de5380781a988ec22a2d2bea0f72b02a29e.png)
+[Contexto 4](../../assets/originals/26f2c3fadf1196bcb4d46806f3ba7bcb4ce8bddf9ba746d57e8b18d8a6440b5a.png)
+[Contexto 5](../../assets/originals/47ebc84293eb5d78e6c0377068e859140e205273051855c044173142e93f398b.png)
+[Contexto 6](../../assets/originals/6840df0d560bd3de38881b5e99371165bdf84d01faaf4fb8791c5d83b80e121f.png)
+[Contexto 7](../../assets/originals/9fe5a03c6189bbbe9ca40b4d48983f482ff8757713adfc2973ee72a2c3b3c3dd.png)
+[Contexto 8](../../assets/originals/2c036b382580ce9e53a0b2d600f01ae9fde9fa5e8c724c6e77fcb031fd86601a.png)
+
