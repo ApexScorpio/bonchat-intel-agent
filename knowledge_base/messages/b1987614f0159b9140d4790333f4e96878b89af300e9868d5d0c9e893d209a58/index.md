@@ -353,3 +353,139 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/79fd7a8d33f3a2e370e74b1e7ae0d0a63d2a762aebcf6f94cdbda0de4010467b.png)
 [Contexto 9](../../assets/originals/92ecada89bf9cf020133b6ab561cdf7103fa72d6e328c3515e032bf919104f81.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/8ce89691b3efb9d64ade36c0e690172145eef7296fc200366a5177048fd64ca8.png)
+
+```text
+Alan_Lacerda, [2026.12.22 21:56]
+boa noite!
+
+Bruno, [2026.12.22 22:00]
+[ Foto ]
+
+António, [2026.12.22 22:05]
+boa noite
+
+Beckham Das Neves, [2026.12.22 22:05]
+Boa noite
+
+Túlio Vaz, [2026.12.22 22:07]
+[ Foto ]
+
+Túlio Vaz, [2026.12.22 22:07]
+A reunião começa amanhã à noite às 20 horas não deixem passar
+
+Monica ld, [2026.12.22 22:07]
+[ Foto ]
+
+Pedro, [2026.12.22 22:08]
+[ Foto ]
+
+Marizita Carvalho, [2026.12.22 22:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92ecada89bf9cf020133b6ab561cdf7103fa72d6e328c3515e032bf919104f81.png)
+[Contexto 2](../../assets/originals/0290e138b755d3d5432599d2798bfc845ebf04f7721e43c8eb2f9c73ddc71b4c.png)
+[Contexto 3](../../assets/originals/bc419cda4711a295ecea1047e954d815793475db60b444e46a955f7e31bc3a4d.png)
+[Contexto 4](../../assets/originals/3defc57d71f42b014b6c50ecfc5570c649b25acdc4203a49a89e72fadf11ddd8.png)
+[Contexto 5](../../assets/originals/5e5d663226c015bbd0c6120bbb7249a0af8cf8ff044b98b7c7a9df882ae42bd8.png)
+[Contexto 6](../../assets/originals/bb3d4c56270143f5a3420ec8a85ec56899fb34bf1a2bc9e335c2f4bc29f09d0e.png)
+[Contexto 7](../../assets/originals/976bbdddf6dadcdf8194dc841d1fd8684147078a25b5088e422e7b7239b188ec.png)
+[Contexto 8](../../assets/originals/8ce89691b3efb9d64ade36c0e690172145eef7296fc200366a5177048fd64ca8.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/f759d8e10f0929309370342c58dccf52c111579512541f79a4add332de7d413b.png)
+
+```text
+Ba, [2026.12.22 21:53]
+[ Foto ]
+
+Túlio Vaz, [2026.12.22 21:53]
+[ Foto ]
+
+Túlio Vaz, [2026.12.22 21:54]
+Obrigado TIMI
+
+Fernando, [2026.12.22 21:54]
+boa noite
+
+TIMI, [2026.12.22 21:55]
+[ Foto ]
+
+TIMI, [2026.12.22 21:55]
+A TIMI sempre insistiu em falar com factos e resultados, sem fazer promessas vazias, deixando que a experiência real seja a prova mais poderosa. Vamos ouvir juntos as vozes mais autênticas, compreender a partir da realidade e julgar com base nos resultados.
+
+Antes de se juntar a nós, se quiser saber como os membros ganham dinheiro, veja o que eles têm a dizer 👇
+
+Depoimentos de parceiros TIMI: https://timiuss.com
+
+Alan_Lacerda, [2026.12.22 21:56]
+boa noite!
+
+Bruno, [2026.12.22 22:00]
+[ Foto ]
+
+António, [2026.12.22 22:05]
+boa noite
+
+Beckham Das Neves, [2026.12.22 22:05]
+Boa noite
+
+Túlio Vaz, [2026.12.22 22:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ce89691b3efb9d64ade36c0e690172145eef7296fc200366a5177048fd64ca8.png)
+[Contexto 2](../../assets/originals/ba35d722560de8605eb2a63a90f7c681e868b55ab7f4469ff0ca3149a589ac80.png)
+[Contexto 3](../../assets/originals/3f4d43334bc4a3416e107b42369c361917b313b8cf73d382f59eaf8911c08afc.png)
+[Contexto 4](../../assets/originals/0a11e34d1743452915a95bff97677d1ccb036210aee29b65427fe2474dbb466b.png)
+[Contexto 5](../../assets/originals/0afa59bb4223c671fd0cc0860360f29a9cf9125bb04c027e08b7d7c88262f577.png)
+[Contexto 6](../../assets/originals/95e818f44a08c67b2dae3e484ceae0108c18cec1853224882f70a1ece1aebae9.png)
+[Contexto 7](../../assets/originals/2772fa09b200d9509c3ef309d1234388a5fda737c040f5905e9907e0e45b5548.png)
+[Contexto 8](../../assets/originals/f759d8e10f0929309370342c58dccf52c111579512541f79a4add332de7d413b.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/0230de29bcbe0ce6bea6925ce8bca222ff32578db3b1fae696956efe0e331c45.png)
+
+```text
+Almeida, [2026.12.22 21:49]
+Boa noite
+
+Eliana, [2026.12.22 21:50]
+[ Foto ]
+
+figueira, [2026.12.22 21:50]
+obrigado
+
+custodio, [2026.12.22 21:51]
+obrigado ao Gestor Theodore,por a recompensa de formação 9 usdt +3pontos , muito agradecido
+
+custodio, [2026.12.22 21:51]
+[ Foto ]
+
+Oliveira, [2026.12.22 21:53]
+boa noite
+
+Ba, [2026.12.22 21:53]
+[ Foto ]
+
+Túlio Vaz, [2026.12.22 21:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/54e0e358f48c7d4d34a0ca744821c12d4a6b3a70d878f2930ad3eddb48c8eaad.png)
+[Contexto 2](../../assets/originals/4849d611b23846c1a682d20cae94e12af80764e8bdf764f782d43577e5247828.png)
+[Contexto 3](../../assets/originals/7044132b209d084e4d9fb77ee073399621bdc172dce68ba1637131e3a39395c9.png)
+[Contexto 4](../../assets/originals/0efe0b6bd8d40fa172f183b8dc9a2e971a60016cca3de356ad5d4e849e16e93f.png)
+[Contexto 5](../../assets/originals/f28fd0bbc9f4de5bc7834554cc6410821dbb151068fc7fab88bb4ddadb148808.png)
+[Contexto 6](../../assets/originals/9a8761140f432a77bcbcfb3ae602fe5489a7dfe01faab0a00fbc4eab80d5cfad.png)
+[Contexto 7](../../assets/originals/fa0dd617f93beb32889b4eb3b33bb9aaec45004e2b092fe6cb82b3a89ef8dc66.png)
+[Contexto 8](../../assets/originals/0230de29bcbe0ce6bea6925ce8bca222ff32578db3b1fae696956efe0e331c45.png)
+
