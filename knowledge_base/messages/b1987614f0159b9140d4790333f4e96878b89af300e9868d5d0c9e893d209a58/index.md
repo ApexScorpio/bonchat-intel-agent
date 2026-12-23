@@ -15305,3 +15305,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e791d89bebe3c38a6c8ad5d2076f2e942aaf30e6a7b9b31d84baa72a5d5a4389.png)
 [Contexto 8](../../assets/originals/816ff2d2e85a7a60fd9bba37130cea6733b24f86e777a9fa28ad575a144b26ca.png)
 
+## Bloco 265
+
+[Imagem de contexto](../../assets/originals/55ec249830691b48ddce47a6aa02d5aa97e340d7b40df133d3fadf02dbe9f596.png)
+
+```text
+Jessica, [2026.12.22 12:50]
+[ Foto ]
+
+keven_dodoi, [2026.12.22 12:51]
+Isso é só com iPhone
+
+keven_dodoi, [2026.12.22 12:51]
+Não tá dar
+
+Rafaela, [2026.12.22 12:51]
+[ Foto ]
+
+Rafaela, [2026.12.22 12:52]
+Boa tarde, já tentei entrar pelos links também e aparece sempre esta tela
+
+Gomes Sanca, [2026.12.22 12:52]
+Eu também
+
+Emanuel Q, [2026.12.22 12:52]
+sempre funcionou perfeitamente com iPhone!!!! Hoje não funciona porquê !!!!???!
+
+Rafaela, [2026.12.22 12:52]
+E também já cliquei nas nuvens para cima e para baixo e também não dá
+
+Junior Almeida, [2026.12.22 12:52]
+Deve ser congestionamento na rede
+
+Junior Almeida, [2026.12.22 12:52]
+Vamos aguardar a estabilidade
+
+Sandra Soares / LavyBela, [2026.12.22 12:52]
+Eu também, mesmo coisa, não consegui entrar
+
+Emanuel Q, [2026.12.22 12:52]
+está visto... hoje não há bicicleta...
+
+Junior Almeida, [2026.12.22 12:52]
+Mais eles poderão estender o tempo!
+
+Douglas, [2026.12.22 12:52]
+Podes partilhar uma captura de tela que nós vamos ajudarte
+
+Ruben Silva, [2026.12.22 12:53]
+Pessoal atenção
+
+Daniel, [2026.12.22 12:53]
+Já tentei de tudo quanto foi jeito, atualizei a página, reiniciei o Celular, já tentei entrar de outro celular, e continua a mesma coisa!
+
+Emanuel Q, [2026.12.22 12:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/816ff2d2e85a7a60fd9bba37130cea6733b24f86e777a9fa28ad575a144b26ca.png)
+[Contexto 2](../../assets/originals/9605d17762e3e7b37d6b150207e6319d4b040fb93a14f23fab83f3fd22502664.png)
+[Contexto 3](../../assets/originals/b307b2cd11c9c56eeaf282ab849c6de9946166893249a95cfa2496f8ac15b9c2.png)
+[Contexto 4](../../assets/originals/17ac5b99a564d1898b46979af11b659a3dc105396e7c8cdeb8fb999a3421da4d.png)
+[Contexto 5](../../assets/originals/9992de460301f1b44e531a9821592fce26aeb94dae15408865b7e6ab2af9089a.png)
+[Contexto 6](../../assets/originals/f2ffbda220390717a7edba2db3d26adc7df18e0e21ebfebc2f3e51aa3371a221.png)
+[Contexto 7](../../assets/originals/c6fa50e22f4a30d5984cd11e3c80895588bb08e282dd18a76d7cdfbadfc72230.png)
+[Contexto 8](../../assets/originals/55ec249830691b48ddce47a6aa02d5aa97e340d7b40df133d3fadf02dbe9f596.png)
+
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/fe813f796615225e503829c411aeb8a7287f4f5874a2f8267574cc5957821787.png)
+
+```text
+Emanuel Q, [2026.12.22 12:49]
+[ Foto ]
+
+Gomes Sanca, [2026.12.22 12:50]
+[ Foto ]
+
+Edmar, [2026.12.22 12:50]
+[ Foto ]
+
+klifton, [2026.12.22 12:50]
+Recebi minha comissão:
+primeiro recrutamento: 50 USDT
+Campanha de Natal: 56 + 28 USDT
+TOTAL: 134 USDT
+OBRIGADO JAMES VICK 🚀
+
+Elaine, [2026.12.22 12:50]
+[ Foto ]
+
+Jessica, [2026.12.22 12:50]
+[ Foto ]
+
+keven_dodoi, [2026.12.22 12:51]
+Isso é só com iPhone
+
+keven_dodoi, [2026.12.22 12:51]
+Não tá dar
+
+Rafaela, [2026.12.22 12:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/39e42f76f136a767402319b564f464f759bb6b55e8720028b40524ff37ae989f.png)
+[Contexto 2](../../assets/originals/778d7ddbe2020dad32dc3bdc9508ae5773d5494f745d9a55a455993c60aa5e7e.png)
+[Contexto 3](../../assets/originals/c7d2a0e4a392c6edd4888739625d383d77fbf35fe74ab8fab12e530a9f55bacc.png)
+[Contexto 4](../../assets/originals/5085a2f7c4f9c4a3b5965eccb0ca4728fd1bbd79dcff1d979bcfcf6d5e8ca231.png)
+[Contexto 5](../../assets/originals/566767852e01bde0e9eaaae7e0cbbc19432aac07433ca8ac1b50b84dab0a9502.png)
+[Contexto 6](../../assets/originals/18edfdf4e2928f2f213781366f7e0e55d761689663e514b631d42b74813d4e94.png)
+[Contexto 7](../../assets/originals/21f20fbd2e881f0466bb9bdddfab3161ba494ff09fd9fd4641512af010eded67.png)
+[Contexto 8](../../assets/originals/a935ee674e1b0388fc51e4b63c213f821586cd6fa353780e2926e47f275fd80c.png)
+[Contexto 9](../../assets/originals/fe813f796615225e503829c411aeb8a7287f4f5874a2f8267574cc5957821787.png)
+
+## Bloco 267
+
+[Imagem de contexto](../../assets/originals/f710f9a4cf73ef0d918b98ba869aa0fffe7c49e0f88943d22362608652e36f34.png)
+
+```text
+ira, [2026.12.22 12:49]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 12:49]
+não funciona. uso iPhone 12 desde sempre e isto nunca aconteceu.
+
+Emanuel Q, [2026.12.22 12:49]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 12:49]
+[ Foto ]
+
+Emanuel Q, [2026.12.22 12:49]
+[ Foto ]
+
+Gomes Sanca, [2026.12.22 12:50]
+[ Foto ]
+
+Edmar, [2026.12.22 12:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe813f796615225e503829c411aeb8a7287f4f5874a2f8267574cc5957821787.png)
+[Contexto 2](../../assets/originals/fb190a001ce79e361d02507a369de05849b490d649100d6b1279376651196f99.png)
+[Contexto 3](../../assets/originals/0d563f8da93019411ea55f1ad59d6b55c9d9249c38184977e69028373bdf0a09.png)
+[Contexto 4](../../assets/originals/c36579daa33818f57ae024fef86c3e54948b0baf6721e21d6021e781d48a0024.png)
+[Contexto 5](../../assets/originals/f75a4f92f020d0ba2efce1c9a0a5a64b213f9f89d591d2ee61f20b03f7adadc8.png)
+[Contexto 6](../../assets/originals/d08716a2ec4e7f3f1d73aa4e135b60d0badaa5f8fe701db58be93c7d10f5947f.png)
+[Contexto 7](../../assets/originals/61ab9a5ceb459785363859ad3fec8d54573bd3238139913396c248013786e704.png)
+[Contexto 8](../../assets/originals/f710f9a4cf73ef0d918b98ba869aa0fffe7c49e0f88943d22362608652e36f34.png)
+
