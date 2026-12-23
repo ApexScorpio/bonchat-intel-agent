@@ -8098,3 +8098,462 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b7bd80faa1b7a17d07dc0311444618e9d45cd829e57e69036b66db3f560afe2f.png)
 [Contexto 8](../../assets/originals/d36638f0eb1dc496eebc912ba05a3f03aaff41e01ce125a1d34ca36a2d03f6b7.png)
 
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/a77cef0cb2cdc4178948443dfaecce93928a3c0bc83a5b237da85d1104e45ba8.png)
+
+```text
+Luiza, [2026.12.22 16:08]
+feliz
+
+Edgar Afonso, [2026.12.22 16:08]
+Muito feliz
+
+Yes, [2026.12.22 16:08]
+Feliz
+
+Lu, [2026.12.22 16:08]
+felicíssima
+
+Lorenzo, [2026.12.22 16:08]
+feliz
+
+karlaGui, [2026.12.22 16:08]
+feliz 💐
+
+Bernardo, [2026.12.22 16:08]
+feliz
+
+maria Lourenço, [2026.12.22 16:08]
+Feliz
+
+Levi, [2026.12.22 16:08]
+feliz
+
+Ana Cunha, [2026.12.22 16:08]
+Muito feliz
+
+Vanessa Cardoso, [2026.12.22 16:08]
+a mim importa me ter dinheiro amanhã para poder comprar as prendas para as minhas filhas
+
+Inês, [2026.12.22 16:08]
+feliz
+
+Cinthia, [2026.12.22 16:08]
+feliz
+
+Wellington, [2026.12.22 16:08]
+feliz
+
+sofia, [2026.12.22 16:08]
+feliz
+
+Leopoldino Matranga, [2026.12.22 16:08]
+Felizes
+
+Ray, [2026.12.22 16:08]
+ficará feliz e ainda irá querer conhecer a empresa
+
+jorgefig, [2026.12.22 16:08]
+feliz
+
+Luziene Araújo, [2026.12.22 16:08]
+feliz
+
+Telma, [2026.12.22 16:08]
+muito feliz
+
+Gabriele, [2026.12.22 16:08]
+agradecido e animado
+
+Greice, [2026.12.22 16:08]
+feliz
+
+Lavres, [2026.12.22 16:08]
+feliz
+
+YARA VARELA, [2026.12.22 16:08]
+👏👏👏
+
+Matheus Vieira, [2026.12.22 16:08]
+Feliz
+
+melo, [2026.12.22 16:08]
+Agradecidos
+
+Miranda, [2026.12.22 16:08]
+feliz
+
+Manzoni, [2026.12.22 16:08]
+Grato
+
+Iolanda V., [2026.12.22 16:08]
+feliz
+
+nuñez, [2026.12.22 16:08]
+Feliz
+
+Miranda, [2026.12.22 16:08]
+Muito feliz.
+
+Elisabete Fernanda, [2026.12.22 16:08]
+feliz
+
+Nascimento, [2026.12.22 16:08]
+Muito feliz
+
+maria neves, [2026.12.22 16:08]
+Feliz
+
+simone, [2026.12.22 16:08]
+feliz por ser lembrado por ele
+
+Vady, [2026.12.22 16:08]
+Satisfação
+
+teixeira, [2026.12.22 16:08]
+feliz
+
+Meire, [2026.12.22 16:08]
+vale para nos aqui no Brasil também?
+
+Manuel 👑, [2026.12.22 16:08]
+feliz
+
+ANELIZA RODRIGUES, [2026.12.22 16:08]
+Feliz
+
+Juvenil, [2026.12.22 16:08]
+feliz
+
+ramonsampaio, [2026.12.22 16:08]
+feliz
+
+TIMI, [2026.12.22 16:08]
+Esperamos que todos participem ativamente e contactem proativamente o vosso gestor, para prepararem uma surpresa de Natal calorosa para os amigos próximos.
+
+TIMI, [2026.12.22 16:09]
+Não sejamos apenas pessoas que recebem calor, mas também pessoas que transmitem calor, para que este Natal se torne mais significativo graças às nossas ações!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d36638f0eb1dc496eebc912ba05a3f03aaff41e01ce125a1d34ca36a2d03f6b7.png)
+[Contexto 2](../../assets/originals/ba90f56a63810a0c52ae56b169fa9b05fd8974971b588b0b6eb93d2330dbab6f.png)
+[Contexto 3](../../assets/originals/cd4e872ecbd1b6fe83c3220daf71bbade7466deac027846e97d609d2f5a5ff19.png)
+[Contexto 4](../../assets/originals/c71632c5adccf63bdfc74422e220dccbf7e2da1e1272b37824d63e8b969ef541.png)
+[Contexto 5](../../assets/originals/609316a1ce2f83468edbea80b51042a111e1c77845a6cad58e808321008c504b.png)
+[Contexto 6](../../assets/originals/f3875f7683c898ee4adca7da3d7a95f22fdfc0de578158a3a4feee3af252cb0f.png)
+[Contexto 7](../../assets/originals/0d8af077ee6474db346708be76f61c8d8d636188de42ef1f5b862a5f7a3c951a.png)
+[Contexto 8](../../assets/originals/a77cef0cb2cdc4178948443dfaecce93928a3c0bc83a5b237da85d1104e45ba8.png)
+
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/2093cedb0a23f263c6026ae89446e28dc2eb739ef006d7b1704f96db9c72eb9f.png)
+
+```text
+Vitorino, [2026.12.22 16:08]
+feliz
+
+kadu, [2026.12.22 16:08]
+Feliz
+
+Lucília, [2026.12.22 16:08]
+feliz
+
+Diane, [2026.12.22 16:08]
+Feliz
+
+Tiago, [2026.12.22 16:08]
+feliz
+
+Mayeuris, [2026.12.22 16:08]
+grato
+
+Mel07, [2026.12.22 16:08]
+contente
+
+Carla Ventura, [2026.12.22 16:08]
+Feliz
+
+Jose Antonio, [2026.12.22 16:08]
+Feliz
+
+ANGELINA GOMEZ, [2026.12.22 16:08]
+Feliz
+
+Marquinhos95, [2026.12.22 16:08]
+Feliz
+
+marilia, [2026.12.22 16:08]
+feliz
+
+Jamily Nascimento, [2026.12.22 16:08]
+muito feliz
+
+Luis, [2026.12.22 16:08]
+feliz
+
+Joelma, [2026.12.22 16:08]
+Feliz
+
+zuleica, [2026.12.22 16:08]
+Feliz
+
+val, [2026.12.22 16:08]
+Feliz
+
+juh, [2026.12.22 16:08]
+feliz
+
+Azorianguy, [2026.12.22 16:08]
+feliz
+
+Hugo Costa, [2026.12.22 16:08]
+feliz
+
+Carlos, [2026.12.22 16:08]
+feliz
+
+Gilberto, [2026.12.22 16:08]
+muito feliz
+
+Maria, [2026.12.22 16:08]
+feliz
+
+Joyce, [2026.12.22 16:08]
+Muito feliz
+
+Elis, [2026.12.22 16:08]
+Felizzz
+
+ismael, [2026.12.22 16:08]
+grato
+
+Carlos Sampaio, [2026.12.22 16:08]
+Feliz
+
+Daniele, [2026.12.22 16:08]
+Agradecida
+
+Ivoneide, [2026.12.22 16:08]
+feliz
+
+Elly, [2026.12.22 16:08]
+Feliz
+
+Fabíola Mourão, [2026.12.22 16:08]
+Feliz
+
+Jessica, [2026.12.22 16:08]
+feliz
+
+MJ Pires, [2026.12.22 16:08]
+Feliz
+
+TIMI, [2026.12.22 16:08]
+❤️❤️❤️❤️❤️❤️
+
+Erick, [2026.12.22 16:08]
+Obrigado James
+
+Luiza, [2026.12.22 16:08]
+feliz
+
+Edgar Afonso, [2026.12.22 16:08]
+Muito feliz
+
+Yes, [2026.12.22 16:08]
+Feliz
+
+Lu, [2026.12.22 16:08]
+felicíssima
+
+Lorenzo, [2026.12.22 16:08]
+feliz
+
+karlaGui, [2026.12.22 16:08]
+feliz 💐
+
+Bernardo, [2026.12.22 16:08]
+feliz
+
+maria Lourenço, [2026.12.22 16:08]
+Feliz
+
+Levi, [2026.12.22 16:08]
+feliz
+
+Ana Cunha, [2026.12.22 16:08]
+Muito feliz
+
+Vanessa Cardoso, [2026.12.22 16:08]
+a mim importa me ter dinheiro amanhã para poder comprar as prendas para as minhas filhas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a77cef0cb2cdc4178948443dfaecce93928a3c0bc83a5b237da85d1104e45ba8.png)
+[Contexto 2](../../assets/originals/38a0ad2b3dfbc75b7fdbac400779556b602cfe4c9d3d9762fe38461436c745bc.png)
+[Contexto 3](../../assets/originals/0e82010a59bd196cf40df72ca3e218988d9e8dd09962e842554cf37ca7a928c2.png)
+[Contexto 4](../../assets/originals/73cdc91479e7333a9ee97a87037a8598cbb7d1ea168404d772e582c286a08223.png)
+[Contexto 5](../../assets/originals/3419e6f63fee717b56b1d9ecd0efb205e885ca56bd2b9ac864f37216b1c8b708.png)
+[Contexto 6](../../assets/originals/c2b972a52b2f5dbf1d0152dbd6f1a875cdd38ee4e0a8c7af9fe83ef492028d00.png)
+[Contexto 7](../../assets/originals/6e964b1ceb0d788cad9c1adb1d7628c4c6ff9f22f04a2d66627b21e5a85a9d50.png)
+[Contexto 8](../../assets/originals/2093cedb0a23f263c6026ae89446e28dc2eb739ef006d7b1704f96db9c72eb9f.png)
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/8bdef606b542f7ece43cc5dd40e4367a8055e39516428321545d1f25c0935f35.png)
+
+```text
+TIMI, [2026.12.22 16:08]
+Imaginem: quando o vosso amigo receber este presente de Natal inesperado e souber que é uma mensagem de Boas Festas vinda de vocês e da TIMI, como se sentirá?
+
+Dias, [2026.12.22 16:08]
+contente
+
+Edgar, [2026.12.22 16:08]
+feliz
+
+fernando, [2026.12.22 16:08]
+Feliz
+
+Nobre, [2026.12.22 16:08]
+Intrigado 😂
+
+Joana, [2026.12.22 16:08]
+Feliz
+
+Araújo, [2026.12.22 16:08]
+☺️
+
+Nicoly, [2026.12.22 16:08]
+feliz
+
+Ana pimpão, [2026.12.22 16:08]
+feliz
+
+Sandra de Sá Pereira, [2026.12.22 16:08]
+Muito bem
+
+Tavares, [2026.12.22 16:08]
+feliz e agradecido
+
+Leonardo, [2026.12.22 16:08]
+feliz
+
+M.João, [2026.12.22 16:08]
+Super contente
+
+Junior, [2026.12.22 16:08]
+feliz
+
+brunonettoo, [2026.12.22 16:08]
+Muito feliz
+
+Bel Picoli, [2026.12.22 16:08]
+feliz eu creio
+
+Cardoso, [2026.12.22 16:08]
+feliz
+
+Rafaela Gonçalves, [2026.12.22 16:08]
+muito bem
+
+Simoes1974, [2026.12.22 16:08]
+Feliz
+
+Fabiano, [2026.12.22 16:08]
+feliz
+
+Henrique Santos, [2026.12.22 16:08]
+Feliz
+
+Santos, [2026.12.22 16:08]
+feliz
+
+Hermes, [2026.12.22 16:08]
+Feliz
+
+Fénix Infinity, [2026.12.22 16:08]
+Muito feliz
+
+Laura, [2026.12.22 16:08]
+feliz
+
+Tortosa, [2026.12.22 16:08]
+sorprendido 😯
+
+Lilian, [2026.12.22 16:08]
+Feliz
+
+Manzoni, [2026.12.22 16:08]
+Feliz
+
+oliveira, [2026.12.22 16:08]
+Felis
+
+Nini, [2026.12.22 16:08]
+vão ficar feliz
+
+timiser, [2026.12.22 16:08]
+feliz
+
+Mariana, [2026.12.22 16:08]
+contente
+
+Francisco, [2026.12.22 16:08]
+feliz
+
+Erick, [2026.12.22 16:08]
+Muito feliz
+
+Eliana, [2026.12.22 16:08]
+feliz
+
+Mily, [2026.12.22 16:08]
+Feliz
+
+Vitorino, [2026.12.22 16:08]
+feliz
+
+kadu, [2026.12.22 16:08]
+Feliz
+
+Lucília, [2026.12.22 16:08]
+feliz
+
+Diane, [2026.12.22 16:08]
+Feliz
+
+Tiago, [2026.12.22 16:08]
+feliz
+
+Mayeuris, [2026.12.22 16:08]
+grato
+
+Mel07, [2026.12.22 16:08]
+contente
+
+Carla Ventura, [2026.12.22 16:08]
+Feliz
+
+Jose Antonio, [2026.12.22 16:08]
+Feliz
+
+ANGELINA GOMEZ, [2026.12.22 16:08]
+Feliz
+
+Marquinhos95, [2026.12.22 16:08]
+Feliz
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2093cedb0a23f263c6026ae89446e28dc2eb739ef006d7b1704f96db9c72eb9f.png)
+[Contexto 2](../../assets/originals/b002a2a669c5d71bc4daeec59848865963ce221e98429fa3fc2af6352630c44b.png)
+[Contexto 3](../../assets/originals/9348f48b96c16cde26997f5acff25aac4e3aac3e7ca107bee135f1f16f16451d.png)
+[Contexto 4](../../assets/originals/bdc6e6c675961a2c0fd8ea487752cf03a578d26250fc361ae59f9bbfc0a0a970.png)
+[Contexto 5](../../assets/originals/0f00501f256617554b6a4cacb4950560821fb321e68ace729b4533f316ed12ce.png)
+[Contexto 6](../../assets/originals/cd70c3dee69d80158274d989e0da1d8e7cb32735c7e44ee68443bfd34b0ea904.png)
+[Contexto 7](../../assets/originals/d35114cff31980d6130cf479ee95cf1b3794481b73bb7ddb0b54e4cd44957ea8.png)
+[Contexto 8](../../assets/originals/8bdef606b542f7ece43cc5dd40e4367a8055e39516428321545d1f25c0935f35.png)
+
