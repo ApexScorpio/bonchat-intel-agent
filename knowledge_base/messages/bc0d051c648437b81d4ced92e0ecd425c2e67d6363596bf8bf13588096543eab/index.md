@@ -844,3 +844,167 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0635b16d4299cd39265b829276726d2222d47d32cf83fb383a16fc8f2a4d0b56.png)
 [Contexto 8](../../assets/originals/a38d654157410179a7d2b3b254a295d70c83d8aa17ead7baa52a32b6f3caf5e3.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/c9f422fdf929ebd979ce2ecadc2779fbe8e0635c4b5558869bb97d1adbbc7f83.png)
+
+```text
+Pedro Soares, [2026.12.22 17:51]
+[ Foto ]
+
+Pedro Soares, [2026.12.22 17:51]
+Muito obrigado Timi e em especial para o meu querido gestor James Wick pela oferta de jantar de grupo!! 💚
+
+Rui Santos, [2026.12.22 17:56]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:56]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:56]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:56]
+[ Foto ]
+
+Rui Santos, [2026.12.22 17:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a38d654157410179a7d2b3b254a295d70c83d8aa17ead7baa52a32b6f3caf5e3.png)
+[Contexto 2](../../assets/originals/03278d7a714ab188d648b617a3319e0d178fb7aeabc8f6f7e603e609d4ddbad2.png)
+[Contexto 3](../../assets/originals/a81c0dda85b6517de4512f0557b0d3c709bec5cdcdfcb8a44ef4042d13fb3351.png)
+[Contexto 4](../../assets/originals/ed9b8f0f663f6fe9441de0fb202abdac46f1fa1d5215afc6d548bec9db0dc046.png)
+[Contexto 5](../../assets/originals/2f816ff5cbc400992a49cb0c0377493855f4ee0b5f5dce6b0c5aeb777b3bd5ad.png)
+[Contexto 6](../../assets/originals/7d822d75031660a9437dbfa0592af168e51615c2d5f344c877e74fc72e696e11.png)
+[Contexto 7](../../assets/originals/8e788766ee1488191b4a6476242e73a27b8275e6acde2e7f3e5d718790b6d504.png)
+[Contexto 8](../../assets/originals/c9f422fdf929ebd979ce2ecadc2779fbe8e0635c4b5558869bb97d1adbbc7f83.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/3e1386a5fb8c745935905b661c5cc1f619b58d5808b44c6baf0756ab409c550c.png)
+
+```text
+Mariana Mónica Silva, [2026.12.22 17:37]
+[ Foto ]
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+A compra do T5 está concluída
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+[ Foto ]
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+Apoio o nosso gestor Alexey para melhor gestor do ano 2026 🕶🕶
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+Olá a todos! 👋😊
+Sou a Mariana🎉 Hoje consegui recrutar 1 novo membro para a equipa🚀📈
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite recebida desta vez: 405
+💵 50% de bónus de recrutamento: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 + 121 + 121 + 121 + 121 + 121 + 121 = 847 USDT
+
+Agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+Pedro Soares, [2026.12.22 17:51]
+[ Foto ]
+
+Pedro Soares, [2026.12.22 17:51]
+[ Foto ]
+
+Pedro Soares, [2026.12.22 17:51]
+Muito obrigado Timi e em especial para o meu querido gestor James Wick pela oferta de jantar de grupo!! 💚
+
+Rui Santos, [2026.12.22 17:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6655856ad101be46b1c8141d7e6b3aa43926fa4d6ff777d0f52869248364af8.png)
+[Contexto 2](../../assets/originals/560074ad6929d16209846d9b8cb0016a2b0bd41d8c0f081c4e615460d9250729.png)
+[Contexto 3](../../assets/originals/f08866e5b40c9e66de4e2dfb534bca0d2be17befb45a3cafac230eb03fd7f5eb.png)
+[Contexto 4](../../assets/originals/d41f784a04b2acc86450bf30c6d25a01b6bab6fa534670e7b4bd87725cebfae7.png)
+[Contexto 5](../../assets/originals/d3e37c9f3e6d7665a18c0193501c83c3d303558dca7ac613059f621be9a9d7d5.png)
+[Contexto 6](../../assets/originals/39bf74a9dd9218e6204d4a1d4ffa8549b37addca6d6c070864023aeb247167a5.png)
+[Contexto 7](../../assets/originals/dab8c2ed6f9a5af9df4f828328c65eb7b8b9205bae239ac66735d610ddc3d299.png)
+[Contexto 8](../../assets/originals/3e1386a5fb8c745935905b661c5cc1f619b58d5808b44c6baf0756ab409c550c.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/704064a7f576aa0490877e57081868298c477dab2fe210dd31e07b7bc731c782.png)
+
+```text
+TIMI, [2026.12.22 17:01]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 4 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 73 prémios de sorte!
+
+📅 Período da atividade: de 21 de dezembro até às 23h59 do dia 31 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+TIMI, [2026.12.22 17:02]
+[ Vídeo ]
+
+TIMI, [2026.12.22 17:02]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+Maria Moitinho, [2026.12.22 17:06]
+Boa rarde a todos!
+
+Maria Moitinho, [2026.12.22 17:09]
+[ Foto ]
+
+Maria Moitinho, [2026.12.22 17:10]
+Obrigafa Timi em 3 dias consegui fazer upgrade de meu equipamejto T3 para  aT4 com aprnas 3 novos cadastros.
+Vamos em frente obrigada
+Theodore e Tihago .
+
+Maria Moitinho, [2026.12.22 17:11]
+Ja ja subo para T5
+
+Maria Moitinho, [2026.12.22 17:11]
+😍
+
+Rui Santos, [2026.12.22 17:21]
+[ Foto ]
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+[ Foto ]
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+A compra do T5 está concluída
+
+Mariana Mónica Silva, [2026.12.22 17:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3e1386a5fb8c745935905b661c5cc1f619b58d5808b44c6baf0756ab409c550c.png)
+[Contexto 2](../../assets/originals/16559783c86ea8c3440d74ecad654888c647653f8f33823e079b7b5083c3b5fb.png)
+[Contexto 3](../../assets/originals/cb56cc250a48f5a51d108510241904bd38956360115487b7eb071be88090444c.png)
+[Contexto 4](../../assets/originals/478f90bbc38e10ef2132c574d4e1949881789c95a2a680d49c62fc99f34e7ee1.png)
+[Contexto 5](../../assets/originals/877d9c4c5b90966dffa1c76dd700bc8ba26ca16a31422ac832c630a6bb24ae63.png)
+[Contexto 6](../../assets/originals/03551d6b840ee8b38bfaa469db3ea3157f302b9960845ddeffde3966622c7d26.png)
+[Contexto 7](../../assets/originals/70249b9a53b6dad53d2a44d002d4a95f1d758504cd52e4398fcddc5257435e4f.png)
+[Contexto 8](../../assets/originals/704064a7f576aa0490877e57081868298c477dab2fe210dd31e07b7bc731c782.png)
+
