@@ -6512,3 +6512,205 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/46d4b8ff61951c6fe5e70f1f2bc38b31eb0ef5b128289b7a032356ace1d66213.png)
 [Contexto 8](../../assets/originals/28f6c0f43a01386c38cf692b62f95c70789ea20774143215c5bdb7e6d1861893.png)
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/e5ac5341aa818e0a7eeddfad0913c8eec47aad1eab158c96f65791407302adbe.png)
+
+```text
+Fernando, [2026.12.22 16:22]
+[ Foto ]
+
+Manoel, [2026.12.22 16:22]
+👈
+
+Fernando, [2026.12.22 16:22]
+[ Foto ]
+
+Fernando, [2026.12.22 16:22]
+A loja de Carnaxide deseja a todos um maravilhoso e Santo Natal a todas as famílias TIMI! 
+E com enorme orgulho e em demonstração de gratidão para com os agentes constituídos neste grupo onde temos o Gestor Theodore como principal alicerce do grupo, que oferecemos uma carinhosa prenda e os seus Certificados personalizados com seus nomes e nível de agentes.
+Feliz Natal! By Fernando Team.
+
+Beatriz, [2026.12.22 16:22]
+[ Foto ]
+
+Beatriz, [2026.12.22 16:22]
+Olá a todos, sou a Beatriz. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Davi, [2026.12.22 16:22]
+👏👏👏 a loja da sorte
+
+Alberto, [2026.12.22 16:23]
+[ Foto ]
+
+Alberto, [2026.12.22 16:23]
+1.4
+
+TIMI--NO.08, [2026.12.22 16:25]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28f6c0f43a01386c38cf692b62f95c70789ea20774143215c5bdb7e6d1861893.png)
+[Contexto 2](../../assets/originals/9fdd1eea18cd0511edc142a779a71efcfb645d90918409f193ee42443c4e3a18.png)
+[Contexto 3](../../assets/originals/bb783392ef4a1f85ca6236fdc5ea27d8241c91aa6d42f4848da5357f50e7c54c.png)
+[Contexto 4](../../assets/originals/a969cce4adabda6eba569b4fc78776b942f34c010f27bd6bf33e7839969d3c67.png)
+[Contexto 5](../../assets/originals/cb3739fa2d199bd383eb518c3c5f9e4d6e54dd4f553e0a4b146d3cfe437e5338.png)
+[Contexto 6](../../assets/originals/72a5f4d6eae105edb42d44d437c5d1a0d237fe85f552e980dda3134fd1af01b0.png)
+[Contexto 7](../../assets/originals/bfef367083aa3e8e236a71cd8c340d7d08accbe8f76ef80b585e66eca9389ec9.png)
+[Contexto 8](../../assets/originals/e5ac5341aa818e0a7eeddfad0913c8eec47aad1eab158c96f65791407302adbe.png)
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/6f31227c0c1f38381369a430657cfee36c3fd15cb41f30cec991bdac696df10a.png)
+
+```text
+Beatriz, [2026.12.22 16:19]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 16:19]
+Boa tarde Gente linda.
+Por exemplo hoje era o 74
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+Nuno Rebelo, [2026.12.22 16:20]
+códigos agora esgotam em 2 segundos?
+
+Beatriz, [2026.12.22 16:20]
+O meu amigo comprou o dispositivo T5 através de mim. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+Fernando, [2026.12.22 16:22]
+[ Foto ]
+
+Manoel, [2026.12.22 16:22]
+👈
+
+Fernando, [2026.12.22 16:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f30dddd64e777a3ac79dd73b2168681bf00d439bfc68cf7bb5c1431edc084d9f.png)
+[Contexto 2](../../assets/originals/4c7f254d7a8c0814aacb631753d13c4a5ac5a05eb6607e3b085d497ad8969167.png)
+[Contexto 3](../../assets/originals/be306e96ba2ebb7cf83778487973ac539779266944d62ebae4faaf0ba17227bb.png)
+[Contexto 4](../../assets/originals/ba6c395ef17f7838eab29755b8966aa851915910cf6590923e7d5191f08200f0.png)
+[Contexto 5](../../assets/originals/6e8efd76a664995d15a4679bc406b0b403ce720b8d4534b1c9e9e767b182fb51.png)
+[Contexto 6](../../assets/originals/e36c93a0f876e4174942f39d237425ba6e8a38534b38b91755fc2e1ca725b20b.png)
+[Contexto 7](../../assets/originals/7bcf716c04a22b6bac847980dfa953aaf2e98e3db5679c72b532f3af66feeebf.png)
+[Contexto 8](../../assets/originals/e9fadaca7b86e0f745aa1a08f0413747d82cd6c8a0daaf0ad5f27ed206462793.png)
+[Contexto 9](../../assets/originals/6f31227c0c1f38381369a430657cfee36c3fd15cb41f30cec991bdac696df10a.png)
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/c4ba6162df388debed9526e93d3a57ad10da6657ca3cb347ec9f87b0ec798f32.png)
+
+```text
+Oliver, [2026.12.22 16:16]
+Número da sorte de hoje:  955289
+
+Número da sorte especial de hoje: xx.74=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Eliana, [2026.12.22 16:16]
+[ Foto ]
+
+Ana pimpão, [2026.12.22 16:16]
+0.55
+
+iza, [2026.12.22 16:17]
+0.72
+
+Fénix Infinity, [2026.12.22 16:17]
+0,55 também
+
+Andreia B., [2026.12.22 16:17]
+obrigada TIMI 👍
+
+Andreia B., [2026.12.22 16:17]
+0.81
+
+Saba, [2026.12.22 16:17]
+[ Foto ]
+
+Nàdiia Pinto 🦋, [2026.12.22 16:17]
+Esgotou nem um 1 m durou
+
+Carvalho, [2026.12.22 16:18]
+Esgotou rápido
+
+Saba, [2026.12.22 16:18]
+IIHHHUUUU!
+Aceitei o número da Sorte!
+🤩🤩🤩🤩
+
+Bel Picoli, [2026.12.22 16:18]
+sempre esgotado rápido rs
+
+Atos, [2026.12.22 16:19]
+👏🏻👏🏻👏🏻👏🏻
+
+Rozelia, [2026.12.22 16:19]
+sempre esta disposto a nós ajudar
+
+Beatriz, [2026.12.22 16:19]
+[ Foto ]
+
+Fénix Infinity, [2026.12.22 16:19]
+Boa tarde Gente linda.
+Por exemplo hoje era o 74
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f31227c0c1f38381369a430657cfee36c3fd15cb41f30cec991bdac696df10a.png)
+[Contexto 2](../../assets/originals/983ad85136d5f5af6cde96f7961731bda4cd3bcb9ba1852c8e95dda1f92a5de8.png)
+[Contexto 3](../../assets/originals/19715c4f31c177a7ed653e99e3660f595ed7caa9e0198d75b05adebb7d2cea5f.png)
+[Contexto 4](../../assets/originals/d43ccebffdb54647dda45899acea8efe3d74bea9ef55bde54452394a21aba213.png)
+[Contexto 5](../../assets/originals/b0f83de3fc614d0c65177ae921c9a29087566ed235ab436cbb26c990c11855a4.png)
+[Contexto 6](../../assets/originals/d90d0e547f7741be7aa6a0a323bef9fa623222ed23eea7e6f196f2d737a3ad31.png)
+[Contexto 7](../../assets/originals/fb5f14d0c2c528b690af6c39c546796cc87ba34749c555927ab6f5eea07b13df.png)
+[Contexto 8](../../assets/originals/c4ba6162df388debed9526e93d3a57ad10da6657ca3cb347ec9f87b0ec798f32.png)
+
