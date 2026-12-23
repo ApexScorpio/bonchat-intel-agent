@@ -7934,3 +7934,175 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2e7803fbcff749db531d2fcf8a858579d18599c17bed3ca7202bdb03b5b6993b.png)
 [Contexto 8](../../assets/originals/8e7c565744c3c06582a55225e43ee2e4d9d78d702f165fe6ef71e42a87bc0019.png)
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/d1ed1b55f451ef9851619f41a016a667b33393b3fedd4a240bf708da600cffb3.png)
+
+```text
+Denis Cabral, [2026.12.22 15:27]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 15:27]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Denis Cabral, [2026.12.22 15:27]
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+Denis Cabral, [2026.12.22 15:27]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 15:28]
+Hoje à noite, às 19h30, teremos uma transmissão em direto especial, com uma entrevista exclusiva a João Cruz — o proprietário da primeira loja 4S da TIMI!
+
+Esta é uma oportunidade de conhecer de perto a experiência de alguém que acreditou neste projeto, agarrou uma oportunidade e deu um passo importante no desenvolvimento da TIMI.
+
+📌 Horário da transmissão em direto: 22 de dezembro de 2026 (terça-feira), 19h30 - 20h30
+
+Link da transmissão em direto: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+ana martins, [2026.12.22 15:33]
+timiswn.com 
+timivzm.com 
+timiyia.com
+timiskd.com
+timiigc.com 
+timikeb.com 
+timihqs.com
+timiwvy.com
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+
+ana martins, [2026.12.22 15:33]
+[ Foto ]
+
+ana martins, [2026.12.22 15:33]
+Todas as noites às 19:30 junta-te a nós para explorar mais coisas interessantes sobre a TIMI. Na minha live vais aprender técnicas para aumentar os rendimentos e ficar a par de todas as novidades da TIMI.
+
+📌 Hora da live: 22 de dezembro de 2026 (terça-feira) 19:30 - 20:30
+
+Link da live: https://www.youtube.com/live/34bIeDHQL0E?is=tSi7GKpzOKbx9LwY
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8e7c565744c3c06582a55225e43ee2e4d9d78d702f165fe6ef71e42a87bc0019.png)
+[Contexto 2](../../assets/originals/e90bc9bff03085acc01103fe8376e539e2de333043180a267ca678b5ba92af63.png)
+[Contexto 3](../../assets/originals/7d466979180893ed663f415d97bd1b5b3ea821d02a65520d4d5a561392b412fa.png)
+[Contexto 4](../../assets/originals/d060142bd1902ee2f683ed42faf4a8d4feb93ea53e720cc493c8a15e6f09b8d9.png)
+[Contexto 5](../../assets/originals/60263906b3c2a9b5e2e1a7488461907b942622c07561e618c4894de8cef85b92.png)
+[Contexto 6](../../assets/originals/8bb190887eb2a8bca2c4783de631a8af0c55fbdc580c3d6fddb1a0407fa273f4.png)
+[Contexto 7](../../assets/originals/a62fa75aaf9b2553a69fcef58c6f63c93f0e8894e1e685889c0dc4eea1757b13.png)
+[Contexto 8](../../assets/originals/d1ed1b55f451ef9851619f41a016a667b33393b3fedd4a240bf708da600cffb3.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/4577d330c1269802ec08b1e78fc5f51b4cc2241245c5766c63b1c22b7ce7bdba.png)
+
+```text
+Osvaldo Neto, [2026.12.22 15:26]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.22 15:26]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.22 15:26]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.22 15:26]
+[ Vídeo ]
+
+Denis Cabral, [2026.12.22 15:27]
+[ Foto ]
+
+Denis Cabral, [2026.12.22 15:27]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Denis Cabral, [2026.12.22 15:27]
+timiswn.com (http://timiswn.com/)
+timivzm.com (http://timivzm.com/)
+timiyia.com (http://timiyia.com/)
+timiskd.com (http://timiskd.com/)
+timiigc.com (http://timiigc.com/)
+timikeb.com (http://timikeb.com/)
+timihqs.com (http://timihqs.com/)
+timiwvy.com (http://timiwvy.com/)
+
+Se tiver problemas de início de sessão, copie o endereço do link e abra-o no navegador do seu telemóvel.
+
+📌Por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão,
+📌por favor, não clique diretamente para iniciar sessão.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8379513cdaffcb75d338d45498aa7e63fc4a2854a77c9ea1a8b5e981070d7378.png)
+[Contexto 2](../../assets/originals/c83494a32f996f7b5cb01ca82715a7aaca111b4d9f26734dda58b27424cbe906.png)
+[Contexto 3](../../assets/originals/8ae2c47362c2098ce9f0cd49a9760fe60b8052cae6770b464e5cae6764897bbb.png)
+[Contexto 4](../../assets/originals/ea9fbcc280dd8ddeac849b09a97417682184e014116cf8c915533167918af54a.png)
+[Contexto 5](../../assets/originals/f0b5b58200dd2af9531b60d8a70f8df61000bf2bc701e6f0c6d6de667ab9be1a.png)
+[Contexto 6](../../assets/originals/b29d3ac2161598264d76b60d047d64f0a799664923e7640ad5faba2f3cd949a2.png)
+[Contexto 7](../../assets/originals/b83b78cb1ad23914adbc67f35fea4fc07f417aa9472d2c295f3e21b87e35c683.png)
+[Contexto 8](../../assets/originals/4577d330c1269802ec08b1e78fc5f51b4cc2241245c5766c63b1c22b7ce7bdba.png)
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/b3b9dff2818acfe4ff51580764f1777dd707fff24e7b7d96d3806c2f4b228612.png)
+
+```text
+Osvaldo Neto, [2026.12.22 15:26]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.22 15:26]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.22 15:26]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.22 15:26]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.22 15:26]
+[ Foto ]
+
+Osvaldo Neto, [2026.12.22 15:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4577d330c1269802ec08b1e78fc5f51b4cc2241245c5766c63b1c22b7ce7bdba.png)
+[Contexto 2](../../assets/originals/87c1494bcefdd9ba1dc880457f314ef3f55726f3e9a42ecd748627f9d44c104c.png)
+[Contexto 3](../../assets/originals/d61fce91d59430cebbdee00d75c81bbb33abbdf7baea07de0776d46343a8a45b.png)
+[Contexto 4](../../assets/originals/9f11a09bfea00fc5029891da422e8d6662a4ce1323818c5b857d466dc983733b.png)
+[Contexto 5](../../assets/originals/4415fd642eee65bef5308bc756217595b95ca981e01187a5abfa1a6fc88e348c.png)
+[Contexto 6](../../assets/originals/dc58316e01b5050cc09ff6b5db03c12246cdba63626e18040b5e0d31dc4f628c.png)
+[Contexto 7](../../assets/originals/503198d8080c1b846f68c964150897e233d2d0637e4cad8595f68fcac04b6bb3.png)
+[Contexto 8](../../assets/originals/b3b9dff2818acfe4ff51580764f1777dd707fff24e7b7d96d3806c2f4b228612.png)
+
