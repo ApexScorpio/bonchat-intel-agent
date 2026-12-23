@@ -18157,3 +18157,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b53ac191f31d44d08d4a9d8655de761beafeb81085838e3e8152d1ee2b1daa82.png)
 [Contexto 8](../../assets/originals/41689871266c53d13e1f46af9858c6c1102b8f371c9e04f2b0c22913f2c0b00c.png)
 
+## Bloco 315
+
+[Imagem de contexto](../../assets/originals/a2cf3be83dc65b19ddff11f2cb2ec0ed7283c36719dee5fed12802205b7680c7.png)
+
+```text
+Ediney007, [2026.12.22 11:37]
+o meu também da erro
+
+Juanito, [2026.12.22 11:37]
+[ Foto ]
+
+Nelson Ramos, [2026.12.22 11:37]
+e preciso e calma
+
+Bangui, [2026.12.22 11:37]
+O meu também está assim
+
+Gusttavo, [2026.12.22 11:37]
+O meu apk não está funcionando
+
+Ruben Silva, [2026.12.22 11:37]
+Nem na app nem no site dá
+
+Jania Ludimila, [2026.12.22 11:37]
+Continua igual
+
+rosi, [2026.12.22 11:37]
+[ Foto ]
+
+Juanito, [2026.12.22 11:37]
+Ja sair e entrei no site e não está a funcionar
+
+Bangui, [2026.12.22 11:37]
+[ Foto ]
+
+Manoel, [2026.12.22 11:37]
+👏
+
+Emanuel Q, [2026.12.22 11:38]
+tudo igual. ja sai e entrei com todos os links e NADA...
+
+Emanuel Q, [2026.12.22 11:38]
+[ Foto ]
+
+Misael Machado, [2026.12.22 11:38]
+O meu funcionou ao abrir pelo computador
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/41689871266c53d13e1f46af9858c6c1102b8f371c9e04f2b0c22913f2c0b00c.png)
+[Contexto 2](../../assets/originals/9558aa5cd3ce036c393b298ac9cc5df5eb81043f066fac62cfb0723d6b0c4e5d.png)
+[Contexto 3](../../assets/originals/dbfd697f751bb50d7e2a8d2f1dd736c3e91cec5848c2344c44edf33bf42b9fe0.png)
+[Contexto 4](../../assets/originals/a198ad1e945c9edbc4eb5047d1f022d5c7d99be5a7f0e50c4db21b8eae62cb2d.png)
+[Contexto 5](../../assets/originals/64ad578a6db8a6376ebe3dcf982f087784dc136dbf2c80444f1e522ad63dceb2.png)
+[Contexto 6](../../assets/originals/ff7a8430760a278c4fb8ed50f36a52e8a714473d39331926451dca4f6a1dfaf1.png)
+[Contexto 7](../../assets/originals/8b916d31eecd418b1d1de3680bddae99fdf4f9b979df68695ce21aabe66905da.png)
+[Contexto 8](../../assets/originals/0e4c6608968d1cbd45adaa361fdcd13943fd3a044ad548bb3aee7b31e6c15640.png)
+[Contexto 9](../../assets/originals/a2cf3be83dc65b19ddff11f2cb2ec0ed7283c36719dee5fed12802205b7680c7.png)
+
+## Bloco 316
+
+[Imagem de contexto](../../assets/originals/204b014dcd296194bf93a5c2992a26a3bcbf5e0c49e117f8e0cf3121a21d41f9.png)
+
+```text
+Lucas, [2026.12.22 11:34]
+O histórico certo de navegação ?
+
+Eunice, [2026.12.22 11:35]
+Bm dia estou cm problema n consigo girar a baike
+
+Bruna de Lima, [2026.12.22 11:35]
+tem gente da minha equipe, que mesmo com esses outros dominios, não abre tbm
+
+Emanuel Q, [2026.12.22 11:35]
+[ Foto ]
+
+Ruben Silva, [2026.12.22 11:35]
+@TIMI já entrei e saí mais de 20 vezes e nada
+
+Nelson Ramos, [2026.12.22 11:35]
+Muito estranho
+
+TIMI, [2026.12.22 11:35]
+timivht.com 
+timikfu.com 
+timilqe.com 
+timibay.com 
+timiegl.com 
+timimjv.com
+
+
+Por favor, copia qualquer um dos links para o navegador do teu telemóvel, cola e abre; não cliques diretamente no link.
+
+Emanuel Q, [2026.12.22 11:35]
+continua tudo igual
+
+Lets, [2026.12.22 11:36]
+não consigo entrar
+
+Jessica, [2026.12.22 11:36]
+Não conseguir acessar por nenhum navegador de internet
+
+Ediney007, [2026.12.22 11:36]
+bom dia
+
+Nelson Ramos, [2026.12.22 11:36]
+pode ter sido alguma falha
+
+Jessica, [2026.12.22 11:36]
+Não está carregando a página para editar o código para a bicicleta rodar
+
+Selma Paz, [2026.12.22 11:36]
+Não dá
+
+Anna, [2026.12.22 11:37]
+Erro
+
+Anna, [2026.12.22 11:37]
+Erro
+
+Anna, [2026.12.22 11:37]
+Erro
+
+Lili, [2026.12.22 11:37]
+Nenhum deles fontiona
+
+Ediney007, [2026.12.22 11:37]
+o meu também da erro
+
+Juanito, [2026.12.22 11:37]
+[ Foto ]
+
+Nelson Ramos, [2026.12.22 11:37]
+e preciso e calma
+
+Bangui, [2026.12.22 11:37]
+O meu também está assim
+
+Gusttavo, [2026.12.22 11:37]
+O meu apk não está funcionando
+
+Ruben Silva, [2026.12.22 11:37]
+Nem na app nem no site dá
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2cf3be83dc65b19ddff11f2cb2ec0ed7283c36719dee5fed12802205b7680c7.png)
+[Contexto 2](../../assets/originals/2e778957c40ecc7341ed2db7f8d46276651698e4afcffd354f1d775e35da6f6d.png)
+[Contexto 3](../../assets/originals/f240f84bf7123cd0cc893f83eae9428ddde16819cd38d52c80fe51aa3b8e785e.png)
+[Contexto 4](../../assets/originals/c3f200863db5cece39fe619ec788765ce9a1d819a6026b65f003180766423dde.png)
+[Contexto 5](../../assets/originals/237cf17884157db282b8518c2f9b390452179a6b0470fe1d5dc7540cbe64b11d.png)
+[Contexto 6](../../assets/originals/31c065c84bff35c27519599c65d1d2866996d90d143c8577195f6533192769d1.png)
+[Contexto 7](../../assets/originals/349a5000aed37cc92d669ecb922468f15c7e547ab76dbc76e2acd9dfadc3fa60.png)
+[Contexto 8](../../assets/originals/204b014dcd296194bf93a5c2992a26a3bcbf5e0c49e117f8e0cf3121a21d41f9.png)
+
