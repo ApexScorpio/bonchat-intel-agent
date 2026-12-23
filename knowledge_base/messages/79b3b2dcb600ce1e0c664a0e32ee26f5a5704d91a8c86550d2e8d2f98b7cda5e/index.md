@@ -9761,3 +9761,234 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eaabe4466eb68cf2e3d0e4eb713006746aec9889239541b30d7f40b2e1b5713b.png)
 [Contexto 8](../../assets/originals/c92bfd6ed3fd0bec31bdc5e342cb3f4678fc0b3e1f4bc9e04ec999f244f32924.png)
 
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/367e2a04b7d677c60f323edc71edecc6c7a7d05536baf6f197cb83b8d7b5eaf4.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.22 10:58]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 10:58]
+📌📌📌Atenção, parceiros:📌📌📌
+
+🔔Hoje é o último dia do pacote de boas-vindas da loja TIMI. Ao meio-dia, às 12h00, abre o período de compra durante 1 hora, com 200 vagas. À noite, às 20h00, abre o período de compra durante 1 hora, com 200 vagas. Quando as vagas forem preenchidas, a atividade termina.
+
+💰Esperamos que todos se lembrem uns aos outros. Os líderes de equipa que já concluíram a compra devem ajudar ativamente os membros da equipa, para que todos usufruam juntos dos benefícios.
+
+bruno silva, [2026.12.22 10:59]
+Bom dia
+
+Arlete, [2026.12.22 10:59]
+Bom dia
+
+Josiana, [2026.12.22 10:59]
+Bom dia
+
+roxana montes, [2026.12.22 11:00]
+Bom dia
+
+Eliseu, [2026.12.22 11:00]
+bom dia
+
+roxana montes, [2026.12.22 11:01]
+Bom dia
+
+Josiana, [2026.12.22 11:02]
+Bom dia
+
+silva, [2026.12.22 11:02]
+bom dia
+
+bruno silva, [2026.12.22 11:02]
+o código já saiu?
+
+Josiana, [2026.12.22 11:02]
+qual é o código
+
+Maryelis, [2026.12.22 11:03]
+Bom día saludos!
+
+TIMI, [2026.12.22 11:03]
+[ Vídeo ]
+
+TIMI, [2026.12.22 11:03]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+igor nascimento, [2026.12.22 11:03]
+Bom dia
+
+Leandro, [2026.12.22 11:03]
+bom dia
+
+Braz, [2026.12.22 11:04]
+😎
+
+lucio, [2026.12.22 11:04]
+bom dia não há código!
+
+Bruna Marques, [2026.12.22 11:04]
+O código ???
+
+Tania Martins, [2026.12.22 11:04]
+😅calma gente
+
+TIMI, [2026.12.22 11:06]
+[ Vídeo ]
+
+TIMI, [2026.12.22 11:06]
+🔥 Com dois meses na TIMI, como conseguir um rendimento de 2200 USDT num só dia?
+
+Hoje vamos aprender juntos com a experiência prática deste parceiro. Esperamos que todos estudem com atenção e encontrem, a partir daí, a sua própria direção de desenvolvimento.
+
+Juvenil, [2026.12.22 11:07]
+tem código sim para colocar a bicicleta pra rodar só ainda não mandarao
+
+TIMI, [2026.12.22 11:08]
+[ Vídeo ]
+
+TIMI, [2026.12.22 11:08]
+👏👏 Com apenas pouco mais de dois meses na TIMI, ele partilhou os ganhos da sua participação no desafio de equipa: conseguiu obter um iPhone 18 Pro Max no valor de 2400 euros, bem como um prémio de desafio de 2300 euros!
+
+Esperamos que todos se inspirem na experiência do Francisco, definam claramente os vossos objetivos e trabalhem ativamente para melhorar as vossas capacidades. A próxima pessoa a alcançar esta honra podes ser tu!
+
+TIMI, [2026.12.22 11:09]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c92bfd6ed3fd0bec31bdc5e342cb3f4678fc0b3e1f4bc9e04ec999f244f32924.png)
+[Contexto 2](../../assets/originals/15fe42e6bc0e55d39ab32614953e4701052b1291e941ffc9449dba3e1367fec2.png)
+[Contexto 3](../../assets/originals/330903436f773c63384d9832a240ddce1b40fe1937bebc8cab7421077d921ef9.png)
+[Contexto 4](../../assets/originals/df578fef23553d846ddb475f20e760fa49526c8aec370bc8dd5d560a22b81370.png)
+[Contexto 5](../../assets/originals/938d9a8dede9889485a398d1f6e2e6832bce96f80bdf55951abffed23009c65d.png)
+[Contexto 6](../../assets/originals/301e0df35f8c6a98475b88273dd7820453a619fd3d888d95522a13f7a9f86685.png)
+[Contexto 7](../../assets/originals/a892d3d7301c732f04dedb4421c185cb88e390071533cea93ee0102d98c92839.png)
+[Contexto 8](../../assets/originals/367e2a04b7d677c60f323edc71edecc6c7a7d05536baf6f197cb83b8d7b5eaf4.png)
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/424becb0f5d66e00337e17a12a52b2a0734ebbf3a9c7d0e061a464c91c1bda87.png)
+
+```text
+Susanna, [2026.12.22 10:47]
+Ajudei o meu amigo a comprar o dispositivo T4. Ele pode usufruir de 5 dias de rendimentos do dispositivo T5, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+Susanna, [2026.12.22 10:47]
+[ Foto ]
+
+Susanna, [2026.12.22 10:48]
+Olá a todos, sou a Susanna... Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda... e também agradeço à empresa TIMI.
+
+Carlos, [2026.12.22 10:52]
+[ Foto ]
+
+Costa, [2026.12.22 10:52]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 10:58]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.22 10:58]
+📌📌📌Atenção, parceiros:📌📌📌
+
+🔔Hoje é o último dia do pacote de boas-vindas da loja TIMI. Ao meio-dia, às 12h00, abre o período de compra durante 1 hora, com 200 vagas. À noite, às 20h00, abre o período de compra durante 1 hora, com 200 vagas. Quando as vagas forem preenchidas, a atividade termina.
+
+💰Esperamos que todos se lembrem uns aos outros. Os líderes de equipa que já concluíram a compra devem ajudar ativamente os membros da equipa, para que todos usufruam juntos dos benefícios.
+
+bruno silva, [2026.12.22 10:59]
+Bom dia
+
+Arlete, [2026.12.22 10:59]
+Bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/367e2a04b7d677c60f323edc71edecc6c7a7d05536baf6f197cb83b8d7b5eaf4.png)
+[Contexto 2](../../assets/originals/8555683eb640f792c36b9af3ff22fb6b195591a7e99bccbb22e880953f78c921.png)
+[Contexto 3](../../assets/originals/f11530df6b2131504ba448967c9ac565998ad3be97a7ff28410b7266b516c899.png)
+[Contexto 4](../../assets/originals/865ed14f844e198d65b6e1310daab1095c716d2d7b51c18ca6f5d4d13be2bcdc.png)
+[Contexto 5](../../assets/originals/cf4fe56b26c3994fe90dfb94f4c680567d164ad64279b0792f049a228335f047.png)
+[Contexto 6](../../assets/originals/42e9df1627d1942c7c1cdf49c216ab885ce9640177b85c2247a4285802966a63.png)
+[Contexto 7](../../assets/originals/64cee5d9146d098232696b30a4a5dcde8e9cdc735c8b900f584c552f8dce90c8.png)
+[Contexto 8](../../assets/originals/424becb0f5d66e00337e17a12a52b2a0734ebbf3a9c7d0e061a464c91c1bda87.png)
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/196c861feac864339edfbffe9710a8a43b175bdc5da0ac75e4b5de2d33048c24.png)
+
+```text
+Moon Anika, [2026.12.22 10:33]
+Ajudei o meu amigo a comprar o dispositivo T5. Ele pode usufruir de 7 dias de rendimentos do dispositivo T6, e eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+Constança, [2026.12.22 10:37]
+[ Foto ]
+
+Constança, [2026.12.22 10:37]
+Sou a Constança e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202,5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+bruno silva, [2026.12.22 10:38]
+Bom dia
+
+TIMI, [2026.12.22 10:41]
+[ Vídeo ]
+
+TIMI, [2026.12.22 10:41]
+❤️❤️❤️Parabéns à agente Branca por ter ganho um cartão de experiência T7 no sorteio de sorte do grupo de elite.
+
+Susanna, [2026.12.22 10:45]
+[ Foto ]
+
+Susanna, [2026.12.22 10:45]
+[ Foto ]
+
+roxana montes, [2026.12.22 10:46]
+Bom dia ☀️
+
+Susanna, [2026.12.22 10:47]
+Ajudei o meu amigo a comprar o dispositivo T4. Ele pode usufruir de 5 dias de rendimentos do dispositivo T5, e eu também recebi uma recompensa extra de 50% sobre a comissão.
+
+Susanna, [2026.12.22 10:47]
+[ Foto ]
+
+Susanna, [2026.12.22 10:48]
+Olá a todos, sou a Susanna... Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda... e também agradeço à empresa TIMI.
+
+Carlos, [2026.12.22 10:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/424becb0f5d66e00337e17a12a52b2a0734ebbf3a9c7d0e061a464c91c1bda87.png)
+[Contexto 2](../../assets/originals/c9758ecc8d2e2d41a689a0284681c2b8c93de92209bf88a9e162e76c0e159f0a.png)
+[Contexto 3](../../assets/originals/f2fe9f3c8f2d939a555f501999902973311c78279308fb9a5955df5bf61b96e1.png)
+[Contexto 4](../../assets/originals/f8106d5d47c8ecda98ee3f0ce493cc7b5cd9b7b654ba584a4a974fbfb1e0506b.png)
+[Contexto 5](../../assets/originals/deea1f685599521dff9381c3336c491d397e33506c521c50a00677dc740720a0.png)
+[Contexto 6](../../assets/originals/8e1913e558dd4d4dd1ad4f0c18c6406be432538aa1b9c1af5aefc8865b2cd535.png)
+[Contexto 7](../../assets/originals/4cdacad47f44b0d615ccb7bfa0c2bfa5093339ac461fc5bfb690d3718c897d6a.png)
+[Contexto 8](../../assets/originals/196c861feac864339edfbffe9710a8a43b175bdc5da0ac75e4b5de2d33048c24.png)
+
