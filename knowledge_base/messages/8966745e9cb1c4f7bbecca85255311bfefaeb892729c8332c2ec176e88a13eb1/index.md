@@ -826,3 +826,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c83f1a305c4fac845d0c1c4693b3b07225de38b33249afe960705ad9f52df0a2.png)
 [Contexto 8](../../assets/originals/ec39994d2792db131c9de1180b9a3c0650365aac405cd54d3fe8dc2c9f976b1e.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/b7e4881a70390a4156d97157443c52132073fc74008db39639d814e7d65b7806.png)
+
+```text
+Laissa, [2026.12.23 20:00]
+[ Foto ]
+
+LOURDINHA, [2026.12.23 20:00]
+[ Foto ]
+
+janaina silvino, [2026.12.23 20:00]
+Presente
+
+Joseane, [2026.12.23 20:00]
+presente!
+
+Garcia, [2026.12.23 20:00]
+presente
+
+Mr.Cavalcante, [2026.12.23 20:00]
+Presente
+
+caganita, [2026.12.23 20:00]
+boa noite
+
+Cardoso, [2026.12.23 20:00]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+souza, [2026.12.23 20:00]
+👍
+
+souza, [2026.12.23 20:00]
+Boa noite
+
+marcilene, [2026.12.23 20:00]
+[ Foto ]
+
+João Paredes, [2026.12.23 20:00]
+Presente
+
+Maria Freitas, [2026.12.23 20:00]
+presente
+
+Balde, [2026.12.23 20:00]
+[ Foto ]
+
+RICKI PIRI, [2026.12.23 20:00]
+[ Arquivo : IMG-20261223-WA0270.jpg ]
+
+jessica, [2026.12.23 20:00]
+presente Jessica
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec39994d2792db131c9de1180b9a3c0650365aac405cd54d3fe8dc2c9f976b1e.png)
+[Contexto 2](../../assets/originals/6231c431271353f9b7b2059f0732cf3b33f6352fa5190734ccb193d1e138e653.png)
+[Contexto 3](../../assets/originals/b3e794dbac25c682ee02cdb29db9ab6e06a4e38cd52f6857d04280c080c8f95f.png)
+[Contexto 4](../../assets/originals/5100d055b5c4ae44b8d3c6fd251d4e42cea14586864f4a041d02e6f2362a0113.png)
+[Contexto 5](../../assets/originals/81c92de6423ce7be4f5b5d3e91c196c71950895fba41f145740a7a2a4bc5a4ff.png)
+[Contexto 6](../../assets/originals/56fb9426621a2202d0edc56af37dc5a605b049799b1e94df7fa726e73cfa2c67.png)
+[Contexto 7](../../assets/originals/669cad12c4caad6820cbbab76a3e789a03fcbfd167b5f9e02e5f019dd1f612b4.png)
+[Contexto 8](../../assets/originals/b7e4881a70390a4156d97157443c52132073fc74008db39639d814e7d65b7806.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/62e12ce72ba43c3d881e42bf12414d07574fef28c75420d3634df324e1f92b99.png)
+
+```text
+Balde, [2026.12.23 20:00]
+[ Foto ]
+
+ekira, [2026.12.23 20:00]
+[ Foto ]
+
+Daniela, [2026.12.23 20:00]
+presente
+
+michael, [2026.12.23 20:00]
+Siga
+
+João Carlos, [2026.12.23 20:00]
+Presente
+
+Laissa, [2026.12.23 20:00]
+[ Foto ]
+
+LOURDINHA, [2026.12.23 20:00]
+[ Foto ]
+
+janaina silvino, [2026.12.23 20:00]
+Presente
+
+Joseane, [2026.12.23 20:00]
+presente!
+
+Garcia, [2026.12.23 20:00]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7e4881a70390a4156d97157443c52132073fc74008db39639d814e7d65b7806.png)
+[Contexto 2](../../assets/originals/788423cd51c422c0fcc1d9b562c7f169ed648e806ee0208ab3dd77b25e742655.png)
+[Contexto 3](../../assets/originals/412df0179eecaaff3189563e6725c4b679c7a5d37aef4be0d8f13e3939126b75.png)
+[Contexto 4](../../assets/originals/4180c4a947b2a50c207dd6e594054cafdb1a930cd406dc0a1d21ef06bc15f4e4.png)
+[Contexto 5](../../assets/originals/6fa1019a59aa1daa9f3821fd4a0c4e06b61337357ada77666c38acdf7e6594a1.png)
+[Contexto 6](../../assets/originals/3e58c235a57fcb7ed648d2caa52beeafe7923c3e50f2ddc84b0ed53cd3d402a2.png)
+[Contexto 7](../../assets/originals/f22e23c982f0d1b85d7795a6a902849bf1f44924c1ae735301cc14d872bf836b.png)
+[Contexto 8](../../assets/originals/62e12ce72ba43c3d881e42bf12414d07574fef28c75420d3634df324e1f92b99.png)
+
