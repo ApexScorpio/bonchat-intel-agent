@@ -476,3 +476,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b3f7123a5d570b04e7afdf95a1e11c32f0edba55ac307520da7dc1af67492c9f.png)
 [Contexto 8](../../assets/originals/864582d4fc3e2dcf5b8b2b70da6b929bfaa59a5281ef1e306c6984c6f9363416.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/44e12d441a2bea52b7d7ddb03cf9c759099036d693fc56b87001cd596da53207.png)
+
+```text
+marcilene, [2026.12.23 20:53]
+[ Foto ]
+
+Ana Petrucci, [2026.12.23 20:54]
+[ Foto ]
+
+Conceição, [2026.12.23 20:58]
+[ Vídeo ]
+
+Mily, [2026.12.23 20:59]
+[ Foto ]
+
+marcilene, [2026.12.23 21:00]
+[ Foto ]
+
+melo, [2026.12.23 21:00]
+[ Foto ]
+
+melo, [2026.12.23 21:01]
+Mais um investimento feito 😊
+
+Aguilar, [2026.12.23 21:01]
+[ Foto ]
+
+Fran, [2026.12.23 21:02]
+[ Foto ]
+
+Isabel Bernardo, [2026.12.23 21:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/864582d4fc3e2dcf5b8b2b70da6b929bfaa59a5281ef1e306c6984c6f9363416.png)
+[Contexto 2](../../assets/originals/c441c78c8467e7c2d510de1424760e1151aadbc638554dbeaccfe9080ee5d3fa.png)
+[Contexto 3](../../assets/originals/d2bc7e26bcf0ef5692e887d278001109c128f86d9e01ca2f3d4c1261535c61f3.png)
+[Contexto 4](../../assets/originals/35921c95e14c791a0f07ece9f972b0eca182c374da65d0ed1f223ccda51c6363.png)
+[Contexto 5](../../assets/originals/15e44915a1bda77bfbf30ff5d716861df63e34b66ce7c6102931a9ebe58558d9.png)
+[Contexto 6](../../assets/originals/2df34b15b94500dbd4c0996331dbd0db181b5f3e29b5b2735ae8e76b48041693.png)
+[Contexto 7](../../assets/originals/ba7ca865a47365cca781ca883c7f27f69991c88913a948b97d35610e3ea34039.png)
+[Contexto 8](../../assets/originals/44e12d441a2bea52b7d7ddb03cf9c759099036d693fc56b87001cd596da53207.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/7bf3fdea165b2b707e7874e38db5e63a5d094bf6c39a5c28f8be4fbb8db45e6e.png)
+
+```text
+Liliana_Leal 🥰❤️, [2026.12.23 20:50]
+mas aqui nao somos todos do mesmo gestor, por isso grupos diferentes
+
+mariocosta, [2026.12.23 20:51]
+[ Foto ]
+
+OLIM, [2026.12.23 20:51]
+So o gestor  a que por por no grupo  0.8
+
+JSoares, [2026.12.23 20:51]
+Bom Natal para todos e vossos familiares
+
+JSoares, [2026.12.23 20:51]
+[ Foto ]
+
+OLIM, [2026.12.23 20:51]
+@mariocosta 
+E ARCA DE NOE
+
+cleide, [2026.12.23 20:51]
+[ Foto ]
+
+Simoes1974, [2026.12.23 20:52]
+🎄 Feliz Natal a todos!!!! boa noite!!!!!
+
+Sandra Soares / LavyBela, [2026.12.23 20:52]
+Boa noite a todos, estou pressente  na  reunião
+
+Regi, [2026.12.23 20:52]
+🙏🏽
+
+marcilene, [2026.12.23 20:53]
+[ Foto ]
+
+Ana Petrucci, [2026.12.23 20:54]
+[ Foto ]
+
+Conceição, [2026.12.23 20:58]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/44e12d441a2bea52b7d7ddb03cf9c759099036d693fc56b87001cd596da53207.png)
+[Contexto 2](../../assets/originals/28c7f00b12efb5d714e247b4d5ddc7c51421742844b79bd5b0c0a8a7c207c65e.png)
+[Contexto 3](../../assets/originals/933dd046e74f648f329f56dceeeb84a62c5818a523c2cb2459b348fb0bcba447.png)
+[Contexto 4](../../assets/originals/9c9413f7a4a458b48d8cd4675967dfe367dc28e00dacad5f154c15d1cb2732f2.png)
+[Contexto 5](../../assets/originals/6b23a196483c9d97d79889bdaac423bd7e6abda2f38bc943ad6547791c767ebe.png)
+[Contexto 6](../../assets/originals/ce3bcb6408dd0cd3e8ed60d6680f3ea703a99a36ae6285fefa291e01cd569b2e.png)
+[Contexto 7](../../assets/originals/1990cb33ae6de8bcc5e673aefa919cb919188e630d7138999b9ac8b6d9b91111.png)
+[Contexto 8](../../assets/originals/7bf3fdea165b2b707e7874e38db5e63a5d094bf6c39a5c28f8be4fbb8db45e6e.png)
+
