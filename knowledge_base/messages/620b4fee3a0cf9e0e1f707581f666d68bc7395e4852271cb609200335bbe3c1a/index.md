@@ -13384,3 +13384,182 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e5850df767f68d1df0aa8956a201252ea924e6dad30dc8e62ea61221a9177c2b.png)
 [Contexto 8](../../assets/originals/735c44de9ace6414e47317ea9bc597f20f2ad993786651eb5f153f39f7a3646e.png)
 
+## Bloco 243
+
+[Imagem de contexto](../../assets/originals/7a99ab6d4391cd72b9c7899361b731b5b3c3d2104dfd11201d49128aa4284c8c.png)
+
+```text
+Costa, [2026.12.23 16:17]
+1.38
+
+Nàdiia Pinto 🦋, [2026.12.23 16:17]
+[ Foto ]
+
+pardal, [2026.12.23 16:17]
+1.48
+
+Alessandra, [2026.12.23 16:17]
+0,59 obrigada
+
+jarizete, [2026.12.23 16:17]
+1,16
+🥳🙏🏽🙏🏽
+
+Sandra de Sá Pereira, [2026.12.23 16:17]
+1,48
+
+Meire, [2026.12.23 16:17]
+0.92 obrigada timiii
+
+Ncono, [2026.12.23 16:17]
+1.0
+
+Tiago, [2026.12.23 16:17]
+obrigado
+
+mariocosta, [2026.12.23 16:17]
+Obrigado  1.49
+
+Filipe, [2026.12.23 16:17]
+[ Foto ]
+
+nunes, [2026.12.23 16:17]
+obrigado pela recompensa timi 🙏🏻
+
+Meire, [2026.12.23 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/735c44de9ace6414e47317ea9bc597f20f2ad993786651eb5f153f39f7a3646e.png)
+[Contexto 2](../../assets/originals/b0651874fcd4cd8ef4224e2207e8666ecd4fc49ce683ae4eb5fdcdb9067ae1f3.png)
+[Contexto 3](../../assets/originals/5b125068b10842564b03dd34c204aebdd225845aca7a4c6b87c9f0852b12f7d9.png)
+[Contexto 4](../../assets/originals/ec85ecf0802e15ed95571fb346d1e3333b8cc828075d285d582b397a4dab53be.png)
+[Contexto 5](../../assets/originals/cf2511b502fd940ee943e2fbfc67e4aa172add7f21743c0f122fc8b6fecf7f65.png)
+[Contexto 6](../../assets/originals/da5d32e0f1f1f5c76e479526d4cb551990f7c1f1431c8763b4862c1b4780b3ac.png)
+[Contexto 7](../../assets/originals/08b24289539b190b5e0547a9a968f8cd6e6706f5cd42617ede9d7e0152bab431.png)
+[Contexto 8](../../assets/originals/7a99ab6d4391cd72b9c7899361b731b5b3c3d2104dfd11201d49128aa4284c8c.png)
+
+## Bloco 244
+
+[Imagem de contexto](../../assets/originals/0877cee63c177b79e1573f092bea9f961779003e1e511c12d3888540273dab9e.png)
+
+```text
+Mara, [2026.12.23 16:17]
+[ Foto ]
+
+Braz, [2026.12.23 16:17]
+😁
+
+Gilberto, [2026.12.23 16:17]
+Tá bom
+
+joão miguel, [2026.12.23 16:17]
+muito bom
+
+Milene, [2026.12.23 16:17]
+[ Foto ]
+
+Ana Goreti, [2026.12.23 16:17]
+certo
+
+Edgar, [2026.12.23 16:17]
+foi pedido pra n enviar ok...e o que fazem?, enviam
+
+Fabíola Mourão, [2026.12.23 16:17]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+🎉 Para celebrar a chegada do Natal, a TIMI incentiva cada parceiro a preparar um presente de Natal significativo para os amigos que vos rodeiam, transmitindo os votos e o cuidado desta época festiva!
+
+Vamos agir proativamente e partilhar esta alegria natalícia com mais pessoas à nossa volta, transmitindo amor e cuidado com ações concretas, para que este Natal seja mais acolhedor e mais significativo!
+
+🌟 Com a TIMI, partilhar alegria, transmitir calor e criar recordações maravilhosas!
+
+🎅 Desejamos a todos os parceiros e às suas famílias um Feliz Natal, felicidade e saúde!
+
+Ramon sousa, [2026.12.23 16:17]
+1.15
+
+Iolanda Gomes, [2026.12.23 16:17]
+1.15
+
+Tiago, [2026.12.23 16:17]
+0?19
+
+nunes, [2026.12.23 16:17]
+Tá bem
+
+Costa, [2026.12.23 16:17]
+1.38
+
+Nàdiia Pinto 🦋, [2026.12.23 16:17]
+[ Foto ]
+
+pardal, [2026.12.23 16:17]
+1.48
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a99ab6d4391cd72b9c7899361b731b5b3c3d2104dfd11201d49128aa4284c8c.png)
+[Contexto 2](../../assets/originals/e86ddcb4077a500d1ca8742e72bb1ff86da1cef313e6d9addef9a52562e9362e.png)
+[Contexto 3](../../assets/originals/311c1367ae7144b7250d9b45ef76213a04b5dddb0ff96a85b5d05f930173652d.png)
+[Contexto 4](../../assets/originals/1c2a39ddbd97217844e0cf6aacd5f20b1a3a3eed13dfea990abb2a856ede3fe8.png)
+[Contexto 5](../../assets/originals/74a3e85cb956f47f7c1a20a1e2b7d11db6f4e1c1f6168dbf5543663b939686f2.png)
+[Contexto 6](../../assets/originals/810b87e0a74ec6aaefbbc4dac6e2839c0f2304780a10c95434035f6751ca3b90.png)
+[Contexto 7](../../assets/originals/52d5095c40820a6683fe81ad67086b8ee03d2fa339375558480ef830c78c1903.png)
+[Contexto 8](../../assets/originals/0877cee63c177b79e1573f092bea9f961779003e1e511c12d3888540273dab9e.png)
+
+## Bloco 245
+
+[Imagem de contexto](../../assets/originals/51426ace6da5891600a81e7ca68598de663533121349ea7ac3f4e5e531f9f381.png)
+
+```text
+Marilda, [2026.12.23 16:17]
+[ Foto ]
+
+Imbonquê, [2026.12.23 16:17]
+ok
+
+Fabiano, [2026.12.23 16:17]
+sabem ler?
+
+Gênero da Cruz, [2026.12.23 16:17]
+tá bom
+
+TIMI, [2026.12.23 16:17]
+Número da sorte de hoje:  215616
+
+Número da sorte especial de hoje: xx.38=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Scila, [2026.12.23 16:17]
+[ Foto ]
+
+Mara, [2026.12.23 16:17]
+[ Foto ]
+
+Braz, [2026.12.23 16:17]
+😁
+
+Gilberto, [2026.12.23 16:17]
+Tá bom
+
+joão miguel, [2026.12.23 16:17]
+muito bom
+
+Milene, [2026.12.23 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0877cee63c177b79e1573f092bea9f961779003e1e511c12d3888540273dab9e.png)
+[Contexto 2](../../assets/originals/cec2828cf4d196b4355def36803ca9cf29b982a944080ddface1c99db4728dd7.png)
+[Contexto 3](../../assets/originals/99db38c55af45fb44e3bcb748e853ff5672aaff8528a0565dd0adf9fa589cfca.png)
+[Contexto 4](../../assets/originals/5f26515f772088f8ce20778aea8ba558ea25bf150c03caa56363fac78b50f925.png)
+[Contexto 5](../../assets/originals/53b2d159bfcba47d1c8a1236404bf84ab8ceb244cf2ccbe025e7a346f86e99fd.png)
+[Contexto 6](../../assets/originals/697cf8d650abe2c211e955c6a8417578632c2c92d8b8d03b6e8f099fdf8b4d02.png)
+[Contexto 7](../../assets/originals/418213ddcafc5c1bdd72cf9d0f0a2f76cf61f51b3cbc13e659e728fa4043e894.png)
+[Contexto 8](../../assets/originals/51426ace6da5891600a81e7ca68598de663533121349ea7ac3f4e5e531f9f381.png)
+
