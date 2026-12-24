@@ -398,3 +398,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9ab22fe677faa50ff5986e93678a174a5cd111afb2b0e76cae367211a27101c9.png)
 [Contexto 8](../../assets/originals/96446c2d73031a87853e59fe4f8918e958131d95ca97bf4d68726b3b0acf7a8a.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/0729f87979981d2588dc9abaeb7ed5ad096c2ceb7cffb0df17720709155b95d0.png)
+
+```text
+Perseverança, [2026.12.23 23:30]
+[ Arquivo : VID_20261223_183755.mp4 ]
+
+viegas, [2026.12.23 23:45]
+Vai da para fazer levantamentos né ?
+
+Bethy Rika, [2026.12.23 23:48]
+Alexey no privado por favor?
+
+Alicia, [2026.12.23 23:49]
+Amanhã é feriado?
+
+Nuno Ferreira TIMI, [2026.12.23 23:51]
+ja fiz essa pergunta sem resposta
+
+Nuno Ferreira TIMI, [2026.12.23 23:52]
+nao faz sentido se a regra e fim de semana e feriado
+
+Junior Almeida, [2026.12.23 23:52]
+Mais um levantamento concluído com sucesso!
+
+Junior Almeida, [2026.12.23 23:52]
+[ Foto ]
+
+Junior Almeida, [2026.12.23 23:52]
+[ Foto ]
+
+Milton, [2026.12.23 23:53]
+[ Foto ]
+
+Milton, [2026.12.23 23:53]
+[ Foto ]
+
+Milton, [2026.12.23 23:53]
+[ Foto ]
+
+Milton, [2026.12.23 23:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96446c2d73031a87853e59fe4f8918e958131d95ca97bf4d68726b3b0acf7a8a.png)
+[Contexto 2](../../assets/originals/2e6244aeb2390accd649413c64a409dddb6de2e35ce3ebaf336fdc8b9eebd7c6.png)
+[Contexto 3](../../assets/originals/cf3bf481db2cd3eff143f0be773ac06e8684ae1fe552206fadcd2e5f383b9bb3.png)
+[Contexto 4](../../assets/originals/31e7ebf9408e018b900cdebcddff986bec0eb8a443b51aa05490ab5defe8a929.png)
+[Contexto 5](../../assets/originals/3d46f3c6953e4550278bff772254380ec41a60900da2ea150085a7c298731cea.png)
+[Contexto 6](../../assets/originals/21917e4ee3d208058ff69663aec087a0011fd4574b6e7eada41e7905412b9a69.png)
+[Contexto 7](../../assets/originals/179316bb9b6f5345d24aeb36caa73150ad04a212309b71f46e9ff70ba635cab3.png)
+[Contexto 8](../../assets/originals/0729f87979981d2588dc9abaeb7ed5ad096c2ceb7cffb0df17720709155b95d0.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/fb1c1d9aa7fe08b1f523ef77030963fa61be8fa633bc049cd569eb1f520aceb8.png)
+
+```text
+Milton, [2026.12.23 23:07]
+[ Foto ]
+
+Fernando, [2026.12.23 23:08]
+[ Foto ]
+
+Aline, [2026.12.23 23:08]
+🙌🙌🙌🙌🙌🙌🙌🙌🙌🙌🙌🙌🤣🤣🤣🤣🤣🤣🤣🤣👍👍
+
+Tiago.L, [2026.12.23 23:24]
+Não haverá código amanhã certo ?
+
+Diego, [2026.12.23 23:25]
+Não, e nem segunda
+
+Perseverança, [2026.12.23 23:27]
+[ Foto ]
+
+Bica, [2026.12.23 23:27]
+[ Foto ]
+
+Perseverança, [2026.12.23 23:30]
+[ Arquivo : VID_20261223_183755.mp4 ]
+
+viegas, [2026.12.23 23:45]
+Vai da para fazer levantamentos né ?
+
+Bethy Rika, [2026.12.23 23:48]
+Alexey no privado por favor?
+
+Alicia, [2026.12.23 23:49]
+Amanhã é feriado?
+
+Nuno Ferreira TIMI, [2026.12.23 23:51]
+ja fiz essa pergunta sem resposta
+
+Nuno Ferreira TIMI, [2026.12.23 23:52]
+nao faz sentido se a regra e fim de semana e feriado
+
+Junior Almeida, [2026.12.23 23:52]
+Mais um levantamento concluído com sucesso!
+
+Junior Almeida, [2026.12.23 23:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0729f87979981d2588dc9abaeb7ed5ad096c2ceb7cffb0df17720709155b95d0.png)
+[Contexto 2](../../assets/originals/b3a54a91d3ff598d45addfc9d79a73d1d45766e01a36048eefee9ae3c3925178.png)
+[Contexto 3](../../assets/originals/91e1f75a67cba78918dc5f628c97833c6817d0eb6ba512b0ecefb6ed0a251781.png)
+[Contexto 4](../../assets/originals/d52e53147ae7510162f3539aef02ac011b94c78dcee2d31322611be608f35e49.png)
+[Contexto 5](../../assets/originals/5512a30bb702605e95cac40ec569ec7aac3c2a7aa31f678e1cfb2701db49a2e2.png)
+[Contexto 6](../../assets/originals/2941644c70796f64d4b2ed8cfd92c509085f1b4e8eb40c3279a09c4f248945ea.png)
+[Contexto 7](../../assets/originals/f714762e5041fc0ee47490e44b5e789c4b1c453496749e0f281309f7db073303.png)
+[Contexto 8](../../assets/originals/fb1c1d9aa7fe08b1f523ef77030963fa61be8fa633bc049cd569eb1f520aceb8.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/e59bf4d130bce048a336379602719d9dafb3e30ff0d56632540753b1516c1cfa.png)
+
+```text
+Milton, [2026.12.23 23:07]
+[ Foto ]
+
+Milton, [2026.12.23 23:07]
+[ Foto ]
+
+Milton, [2026.12.23 23:07]
+[ Foto ]
+
+Milton, [2026.12.23 23:07]
+[ Foto ]
+
+Fernando, [2026.12.23 23:08]
+[ Foto ]
+
+Aline, [2026.12.23 23:08]
+🙌🙌🙌🙌🙌🙌🙌🙌🙌🙌🙌🙌🤣🤣🤣🤣🤣🤣🤣🤣👍👍
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fb1c1d9aa7fe08b1f523ef77030963fa61be8fa633bc049cd569eb1f520aceb8.png)
+[Contexto 2](../../assets/originals/52160cddf06c5f9a0e37e1ff4e5398c921a8c2c7570fa81901f314eb0051d9af.png)
+[Contexto 3](../../assets/originals/2927b452a9dd4867cc45992c275d4c6b66992bd51fd6fbfb18d7ed73d903e49a.png)
+[Contexto 4](../../assets/originals/d49614d71f30b0ec2ef64524e569f3a96d6cd86f534e1821ddef4b91c08ee35c.png)
+[Contexto 5](../../assets/originals/f01945b2b404859338983f9a6ca19c35427d3a3a22a566e2ec820d581d1db1cc.png)
+[Contexto 6](../../assets/originals/20669ae0f502eab66f3eb3519321a14eef0f162ce4fe2ca3acbfbcbab9533732.png)
+[Contexto 7](../../assets/originals/3e82e97fc82894e922c4852d1e03c5167a624044de1e9c224bbd1de7ad645ac4.png)
+[Contexto 8](../../assets/originals/e59bf4d130bce048a336379602719d9dafb3e30ff0d56632540753b1516c1cfa.png)
+
