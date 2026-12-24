@@ -18212,3 +18212,163 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/90c4d7bb3821757a321dea2bdb2665a239a71ea6a35468520ce37b3df04db4c5.png)
 [Contexto 8](../../assets/originals/b3bb3e3480d3a12502615f8c7185f0eff4df9eceaf4099e4f45bfc7fa6a0cc3e.png)
 
+## Bloco 333
+
+[Imagem de contexto](../../assets/originals/36271a29624ffb5e67e94352b3db9df963cdff08ae4d009071d48ce6aebf4920.png)
+
+```text
+TIMI, [2026.12.23 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Mikael, [2026.12.23 13:00]
+[ Foto ]
+
+FerMatos, [2026.12.23 13:00]
+[ Foto ]
+
+TIMI, [2026.12.23 13:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.23 13:01]
+Primeiro quero fazer-vos uma pergunta simples:
+
+Todos se lembram de quanta comissão de recrutamento podemos receber ao recrutar um parceiro T4?
+
+Ana pimpão, [2026.12.23 13:01]
+sim
+
+Carla Ventura, [2026.12.23 13:01]
+Sim
+
+Maria Esteves, [2026.12.23 13:01]
+Sim
+
+Lenin, [2026.12.23 13:01]
+sim
+
+Simoes1974, [2026.12.23 13:01]
+Sim
+
+Manuel 👑, [2026.12.23 13:01]
+sim
+
+Alessandra Pereira, [2026.12.23 13:01]
+sim
+
+Edgar, [2026.12.23 13:01]
+sim
+
+Edu, [2026.12.23 13:01]
+sim
+
+gege, [2026.12.23 13:01]
+Sim
+
+Maria, [2026.12.23 13:01]
+sim
+
+priscilla, [2026.12.23 13:01]
+Sim
+
+Natalia, [2026.12.23 13:01]
+sim
+
+Frank, [2026.12.23 13:01]
+sim
+
+Tortosa, [2026.12.23 13:01]
+ok
+
+Santos, [2026.12.23 13:01]
+sim
+
+Araújo, [2026.12.23 13:01]
+sim
+
+Scila, [2026.12.23 13:01]
+Sim
+
+Jessica, [2026.12.23 13:01]
+Sim
+
+Eva Horta, [2026.12.23 13:01]
+sim
+
+Jadhy, [2026.12.23 13:01]
+sim
+
+MGouveia, [2026.12.23 13:01]
+Sim
+
+macedo, [2026.12.23 13:01]
+sim
+
+Ramon sousa, [2026.12.23 13:01]
+sim
+
+Lilly, [2026.12.23 13:01]
+Ok
+
+Duda, [2026.12.23 13:01]
+sim
+
+mazoni, [2026.12.23 13:01]
+Sim
+
+Max, [2026.12.23 13:01]
+Sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b3bb3e3480d3a12502615f8c7185f0eff4df9eceaf4099e4f45bfc7fa6a0cc3e.png)
+[Contexto 2](../../assets/originals/765061bd5e8b348825712413075bc5b98d0a9d1d64027606d489ac9c1d7b0376.png)
+[Contexto 3](../../assets/originals/de0fa79515e080e8bba461f5e740428540c939de69a47c6f9b018fcf0637193b.png)
+[Contexto 4](../../assets/originals/9a5a4b9d77caa427872ee5beafecfd0f6477be7d13d9787dcf9362b6c22cdc77.png)
+[Contexto 5](../../assets/originals/9def44235727c0840943692d471c5d9fb05258c66b6345b3f46e37af47bd55c1.png)
+[Contexto 6](../../assets/originals/d487114278060b2ea6441fd07d6da4ea159559437304d9f42474729ac8dfd822.png)
+[Contexto 7](../../assets/originals/f027bfacaf59c72d67d8ebb9c79a06e3129b8ae73c18a40164756aa03ebc7bc0.png)
+[Contexto 8](../../assets/originals/36271a29624ffb5e67e94352b3db9df963cdff08ae4d009071d48ce6aebf4920.png)
+
+## Bloco 334
+
+[Imagem de contexto](../../assets/originals/dec5c7d6b36dc2ae8f1b3e40ca1b6ae22d67e627efa140e523648913ff4149eb.png)
+
+```text
+Ana pimpão, [2026.12.23 12:59]
+Boa tarde
+
+FerMatos, [2026.12.23 12:59]
+[ Foto ]
+
+Ana pimpão, [2026.12.23 12:59]
+Boa tarde
+
+Eva Horta, [2026.12.23 12:59]
+boa tarde
+
+Frank, [2026.12.23 12:59]
+ola boa tarde família TIMI
+
+Monteiro, [2026.12.23 12:59]
+[ Foto ]
+
+TIMI, [2026.12.23 13:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Mikael, [2026.12.23 13:00]
+[ Foto ]
+
+FerMatos, [2026.12.23 13:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36271a29624ffb5e67e94352b3db9df963cdff08ae4d009071d48ce6aebf4920.png)
+[Contexto 2](../../assets/originals/bea485eb3eb265c2b944e07e4e0d3d14a52d92ce0c8fbd0e145a934153922f7a.png)
+[Contexto 3](../../assets/originals/d81932dfa47add00bf8e9a98a069a2b97271c3b5c99f6b314af1b566fc14278a.png)
+[Contexto 4](../../assets/originals/0697a82fcff0737eaecc602483ff8d284ffeb48e1d2fa61625b2b0bd270f3cb1.png)
+[Contexto 5](../../assets/originals/fd856c0e320664e02e701cd2d2c3e73f9211d19186ff8d8da47e718df23251ea.png)
+[Contexto 6](../../assets/originals/88df38e48c5ae8cf50617975164f51ea61d5b457037f1c67ccbcdfdcc5ed4ff8.png)
+[Contexto 7](../../assets/originals/507b91866eef86c30f05b6c24a6f13741a97fb7da81d7ff70166568626d17b6e.png)
+[Contexto 8](../../assets/originals/dec5c7d6b36dc2ae8f1b3e40ca1b6ae22d67e627efa140e523648913ff4149eb.png)
+
