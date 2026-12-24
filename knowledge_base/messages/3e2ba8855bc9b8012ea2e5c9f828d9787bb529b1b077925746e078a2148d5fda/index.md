@@ -7428,3 +7428,169 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/4adbafa87f84dc90e847d16df5be14fdd98d929c3ea8e3dd0bf2043c0168fa88.png)
 [Contexto 9](../../assets/originals/372ae3ae70fcf102b7d0985b24fcb90ec1779ddc34fd3fbffdb16bc4a5938f95.png)
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/03aa8694f1244dd008ee5badcc72bea42ef1387df22cb317241947483be45b10.png)
+
+```text
+Denis Cabral, [2026.12.23 11:20]
+[ Foto ]
+
+Denis Cabral, [2026.12.23 11:20]
+[ Foto ]
+
+Denis Cabral, [2026.12.23 11:20]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+roxana montes, [2026.12.23 11:20]
+Bom dia timi
+
+Fernando, [2026.12.23 11:22]
+[ Foto ]
+
+Patrícia, [2026.12.23 11:23]
+[ Vídeo ]
+
+Patrícia, [2026.12.23 11:23]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.23 11:23]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+Sílvia Diogo, [2026.12.23 11:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/372ae3ae70fcf102b7d0985b24fcb90ec1779ddc34fd3fbffdb16bc4a5938f95.png)
+[Contexto 2](../../assets/originals/b698a0b2c5c6bc25fdc3407392d31586c8618142351a0672d278f56d7de2122e.png)
+[Contexto 3](../../assets/originals/015ea1715e927bd40bbc2d33992fc1fd072411a0ffb39bfde877a8110d4fe600.png)
+[Contexto 4](../../assets/originals/c7862dfa4b80cc3959dcada37553308ebb2eecd43f7a1a67724caabd01c2673c.png)
+[Contexto 5](../../assets/originals/78a7b4b6daa4f191ab64f45b5e63707c8be17b0f180b8597a9ffbe8d26aba1ff.png)
+[Contexto 6](../../assets/originals/4ae0b5f7bc28d3eec1a1857b495cf827e4e05019ebd947f037331091543a2b24.png)
+[Contexto 7](../../assets/originals/6df5f61565386883776c42ef432113452b2c384c131e135ac6d5fcc91d416db5.png)
+[Contexto 8](../../assets/originals/03aa8694f1244dd008ee5badcc72bea42ef1387df22cb317241947483be45b10.png)
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/09fac47726cde457195499811b038189836999e2034f143360903db291dc6675.png)
+
+```text
+Denis Cabral, [2026.12.23 11:20]
+Ao longo do último ano, o mercado sofreu alterações significativas, e surgiram várias perspetivas — por vezes, até conflituantes. Contudo, o que realmente merece a nossa atenção é o progresso efetivamente alcançado, o crescimento da nossa equipa e o empenho dedicado de cada um dos nossos parceiros ao longo do ano.
+
+Denis Cabral, [2026.12.23 11:20]
+[ Foto ]
+
+Denis Cabral, [2026.12.23 11:20]
+[ Foto ]
+
+Denis Cabral, [2026.12.23 11:20]
+Este Natal, a TIMI preparou, uma vez mais, doces para si — um pequeno gesto pensado para ajudar os amigos, colegas e familiares que o rodeiam a sentir o calor da época festiva.
+
+Denis Cabral, [2026.12.23 11:20]
+O Natal é um momento de partilha de bênçãos com a família, os amigos e as pessoas que nos rodeiam. Incentivo todos a planearem com antecedência e a prepararem pequenas lembranças para os seus familiares, amigos, colegas e vizinhos, para que a alegria desta época possa ser partilhada com ainda mais pessoas.
+
+Denis Cabral, [2026.12.23 11:20]
+Entretanto, por favor, verifique previamente quais são as suas necessidades em relação aos presentes e informe as quantidades pretendidas ao seu gestor, para que tudo possa ser consolidado e coordenado. Planeie de acordo com as suas necessidades reais, garantindo que cada presente chega a alguém que realmente merece os seus bons votos.
+
+Denis Cabral, [2026.12.23 11:20]
+Por fim, espero que todos aproveitem ao máximo o último dia do evento, planeiem o Natal com antecedência e se preparem para o novo ano.
+
+Denis Cabral, [2026.12.23 11:20]
+Desejamos a todos os parceiros da TIMI um Feliz Natal! Que vocês e as vossas famílias tenham uma época festiva calorosa, feliz e repleta de alegria!
+
+Denis Cabral, [2026.12.23 11:20]
+[ Foto ]
+
+Denis Cabral, [2026.12.23 11:20]
+[ Foto ]
+
+Denis Cabral, [2026.12.23 11:20]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/03aa8694f1244dd008ee5badcc72bea42ef1387df22cb317241947483be45b10.png)
+[Contexto 2](../../assets/originals/c9bfd663a637398cc9c423a4548c7fa770a37a34d400a1c9ec4ea7f8e9f9abaa.png)
+[Contexto 3](../../assets/originals/6dc3e91ed27ef5ac4cac2d74adf03f941c12efdab07cbaaa93f1753cd253a2ee.png)
+[Contexto 4](../../assets/originals/3988bce97914118a9a8d252fd74c08c73287cad47635c4f2030e821e3c5e2579.png)
+[Contexto 5](../../assets/originals/4c2e0cca2c5c4bac8dba589bb6dbbd18be56181246eba3c19eb17ea3ec816d29.png)
+[Contexto 6](../../assets/originals/e40d25c089eaca4bf5b7677e620b376f8119d768c69176d073e353782b6f19a7.png)
+[Contexto 7](../../assets/originals/b38c113e51069ebbc68b018ab8515b569c8e46b229669acd1d2ba8dc484b8470.png)
+[Contexto 8](../../assets/originals/09fac47726cde457195499811b038189836999e2034f143360903db291dc6675.png)
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/fc9c39891b25ab66a53e4190577a89dfa1bbf3e8edf9bb01279de84c2882d99e.png)
+
+```text
+Denis Cabral, [2026.12.23 11:20]
+Além disso, ao aderir à TIMI, os novos membros podem usufruir de um período de teste gratuito de equipamentos de categoria superior, dependendo da categoria do equipamento que alugarem:
+
+Ao alugar um equipamento T3, recebe um período de teste gratuito de 3 dias de um equipamento T4.
+
+Ao alugar um equipamento T4, recebe um período de teste gratuito de 5 dias de um equipamento T5.
+
+Ao alugar um equipamento T5, recebe um período de teste gratuito de 7 dias de um equipamento T6.
+
+Denis Cabral, [2026.12.23 11:20]
+A seguir, gostaria de partilhar uma boa notícia, repleta de espírito festivo.
+
+Denis Cabral, [2026.12.23 11:20]
+[ Foto ]
+
+Denis Cabral, [2026.12.23 11:20]
+[ Foto ]
+
+Denis Cabral, [2026.12.23 11:20]
+O Natal está a chegar. Recordando a época festiva do ano passado, a TIMI preparou presentes com doces para partilhar votos festivos com os nossos parceiros.
+
+Denis Cabral, [2026.12.23 11:20]
+Ao longo do último ano, o mercado sofreu alterações significativas, e surgiram várias perspetivas — por vezes, até conflituantes. Contudo, o que realmente merece a nossa atenção é o progresso efetivamente alcançado, o crescimento da nossa equipa e o empenho dedicado de cada um dos nossos parceiros ao longo do ano.
+
+Denis Cabral, [2026.12.23 11:20]
+[ Foto ]
+
+Denis Cabral, [2026.12.23 11:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09fac47726cde457195499811b038189836999e2034f143360903db291dc6675.png)
+[Contexto 2](../../assets/originals/b8c9d4ee17abfc1901d7825fedbe7948e17bbe1ff2a90aecf06fa78a26e5ca16.png)
+[Contexto 3](../../assets/originals/d04328865b5827d2718d99dd8015b7ff87fd79319297391f9bde9c1997231d8b.png)
+[Contexto 4](../../assets/originals/3a5f33fd8416e90562081ded737edb46993886fd52b0c8404b47553675cbd3bd.png)
+[Contexto 5](../../assets/originals/8d3ea196ab6719525ad07683227646065163479064b0b8c3d250eb5e67121f18.png)
+[Contexto 6](../../assets/originals/8d246ddd75f22d1108e1bd6100e00026506084236af7654564369d36b6fe491d.png)
+[Contexto 7](../../assets/originals/3e05f3fca4a857736dad4b1a666788f875d6d7b480093a0c1a5ede339d50304c.png)
+[Contexto 8](../../assets/originals/fc9c39891b25ab66a53e4190577a89dfa1bbf3e8edf9bb01279de84c2882d99e.png)
+
