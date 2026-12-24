@@ -1,0 +1,100 @@
+{
+  "raw_text": "TIMI, [2026.12.24 00:08]\r\n[ Vídeo ]\r\n\r\nTIMI, [2026.12.24 00:08]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.24 00:08]\r\n🎄 TIMI｜Sorteio de Natal 🎁\r\n\r\n🎉Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento habitual, pode ainda obter oportunidades extra de sorteio!\r\n\r\nAo recrutar um equipamento T3, recebe 1 oportunidade de sorteio;\r\nAo recrutar um equipamento T4, recebe 3 oportunidades de sorteio;\r\nO novo amigo recebe 1 oportunidade de sorteio;\r\nAo recrutar um equipamento T5, recebe 3 oportunidades de sorteio;\r\nO novo amigo recebe 2 oportunidades de sorteio;\r\n\r\nPeríodo da atividade: de 24 de dezembro a 3 de janeiro.\r\n\r\nEsperamos ver mais parceiros a receber os presentes que desejam.",
+  "raw_sha256": "652e4768aca6960ff48d429f90a553cbb891e772df185b91d7cb5b0c272b0f2d",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-24",
+      "time": "00:08",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-24",
+      "time": "00:08",
+      "offset": 39
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-24",
+      "time": "00:08",
+      "offset": 77
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    621,
+    691
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-24T02:30:36.000447",
+  "clipboard_owner_pid": 16228,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "begin_elapsed_seconds": 1.359604400000535,
+      "frame_hash": "a3150ee3bf9d30348e0e6783be17717424f16e0e15d44b58ffeb7a18e38798a7"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 2,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 2.0890339999969,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "03f72a6111fa6b5a59af8da001a176169a87aebe781c54f8f302378ee6127022",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.538461500000267,
+  "elapsed_seconds": 7.101285999997344,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "422b39286b506ae2144c7af3820318b974e58f7edef565d880a0b59d788f68ec",
+    "after_sha256": "422b39286b506ae2144c7af3820318b974e58f7edef565d880a0b59d788f68ec"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "a3150ee3bf9d30348e0e6783be17717424f16e0e15d44b58ffeb7a18e38798a7",
+      "original_sha256": "02b4b9b768df600b9953e9950386cc993c5d3ea314c1d7f8fff4d175f5168c56"
+    },
+    {
+      "frame_hash": "03f72a6111fa6b5a59af8da001a176169a87aebe781c54f8f302378ee6127022",
+      "original_sha256": "a4920f12137ed09a1143278bf7f26abdab2fe9dc8a93a8f5c4e37718c2a555f2"
+    }
+  ],
+  "frame_hash": "03f72a6111fa6b5a59af8da001a176169a87aebe781c54f8f302378ee6127022",
+  "original_sha256": "a4920f12137ed09a1143278bf7f26abdab2fe9dc8a93a8f5c4e37718c2a555f2",
+  "scan_key": "620b4fee3a0cf9e0e1f707581f666d68bc7395e4852271cb609200335bbe3c1a",
+  "block_id": "c436c7f67d783d152fc8f9206936dc7bcdff9dcd71e6ea68c3fc2feb52e1690d",
+  "inherited_from_scan": "f6b5c725cdf13d9687d03e02e4b33fa12eabb00eb806558d4b618cf70c53e963",
+  "context_images": [
+    {
+      "frame_hash": "a3150ee3bf9d30348e0e6783be17717424f16e0e15d44b58ffeb7a18e38798a7",
+      "original_sha256": "02b4b9b768df600b9953e9950386cc993c5d3ea314c1d7f8fff4d175f5168c56",
+      "image": "knowledge_base/assets/originals/02b4b9b768df600b9953e9950386cc993c5d3ea314c1d7f8fff4d175f5168c56.png"
+    },
+    {
+      "frame_hash": "03f72a6111fa6b5a59af8da001a176169a87aebe781c54f8f302378ee6127022",
+      "original_sha256": "a4920f12137ed09a1143278bf7f26abdab2fe9dc8a93a8f5c4e37718c2a555f2",
+      "image": "knowledge_base/assets/originals/a4920f12137ed09a1143278bf7f26abdab2fe9dc8a93a8f5c4e37718c2a555f2.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/a4920f12137ed09a1143278bf7f26abdab2fe9dc8a93a8f5c4e37718c2a555f2.png",
+  "context_image_kind": "conversation_screenshot"
+}
