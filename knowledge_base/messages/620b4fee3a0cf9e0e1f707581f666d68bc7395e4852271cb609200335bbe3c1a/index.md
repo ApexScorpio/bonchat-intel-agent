@@ -18760,3 +18760,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e03afd3dcb7361cbfccc9c5cff3c81db4ff4f548694dc075519311e30bba78a7.png)
 [Contexto 8](../../assets/originals/2a7c9ac197129d43705010f5aca0faad314721bead7e9af8e7c5675074bd60d9.png)
 
+## Bloco 343
+
+[Imagem de contexto](../../assets/originals/b156f5e0b4f1dde826551a99862796f557dacd5e2162b48ed6c145face818956.png)
+
+```text
+TIMI, [2026.12.23 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.23 12:27]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+Duarte, [2026.12.23 12:32]
+Invejo mesmo estes colegas como é que eles conseguiram 👍🏻👍🏻
+
+Dolores, [2026.12.23 12:33]
+[ Foto ]
+
+camila ferreira, [2026.12.23 12:34]
+Ok
+
+Agostinho, [2026.12.23 12:35]
+[ Foto ]
+
+Sol, [2026.12.23 12:37]
+[ Foto ]
+
+Francisco, [2026.12.23 12:38]
+Não precisas de invejar ninguém desde que te esforces também consegues só vês o sucesso dos outros mas não vês o esforço deles
+
+Subtil, [2026.12.23 12:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ce3975a3de4f377d83f2c638d006b83fd4910fe8eef6a3fea845140a41b673f.png)
+[Contexto 2](../../assets/originals/211b077fe231fe1a2a54aae3cbcc1c45d1d00204262a3ed617b8674bb1e2832c.png)
+[Contexto 3](../../assets/originals/41864ef4681b2537bc8acb2df8e7295f2ae0dba4541e7dd2f33678872de5226d.png)
+[Contexto 4](../../assets/originals/11b66e250a4d52704bce5a0cf442ad53b3fdba9ae3d77b5bc3b739c49a9e8405.png)
+[Contexto 5](../../assets/originals/d8b06eb0fe7a0acef5d166f758bf7dd39d4ab9aa9e16c535f27458ad44482a88.png)
+[Contexto 6](../../assets/originals/4879f5e4f1653387b97169930a6143e30eb400a40057caf26d517428ffd03179.png)
+[Contexto 7](../../assets/originals/17510b54c8e0c6b59afafefb3a43b64d97ca97b367d6677777426c1231cc3cbb.png)
+[Contexto 8](../../assets/originals/b156f5e0b4f1dde826551a99862796f557dacd5e2162b48ed6c145face818956.png)
+
+## Bloco 344
+
+[Imagem de contexto](../../assets/originals/84ba24fd00bf427b20be62ef8259ac739de07733fc899dcb2f48ba98399cb137.png)
+
+```text
+TIMI, [2026.12.23 12:24]
+[ Foto ]
+
+TIMI, [2026.12.23 12:24]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Sol, [2026.12.23 12:25]
+[ Foto ]
+
+Sol, [2026.12.23 12:26]
+👏🏼👏🏼👏🏼👏🏼
+
+Amandinha, [2026.12.23 12:26]
+[ Foto ]
+
+TIMI, [2026.12.23 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.23 12:27]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+Duarte, [2026.12.23 12:32]
+Invejo mesmo estes colegas como é que eles conseguiram 👍🏻👍🏻
+
+Dolores, [2026.12.23 12:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b156f5e0b4f1dde826551a99862796f557dacd5e2162b48ed6c145face818956.png)
+[Contexto 2](../../assets/originals/342b04707a7d37a980153402f018186af35a0198c189d3bb7b8457e397a70e96.png)
+[Contexto 3](../../assets/originals/40b505b77826cf2e393ae3a82d1097afb38ea5203a806b3e01b1a9b9805320c0.png)
+[Contexto 4](../../assets/originals/3d00ceac6cfca742c1c505e1d8ee06f7b328dfdc31755668f99a515e7a243cce.png)
+[Contexto 5](../../assets/originals/b682323b09fbde3105070254f6cad96c40b5f90e87cbff1a46b574dc05a4ef00.png)
+[Contexto 6](../../assets/originals/752e579cd4f6455d3b526ef45c6b0c5ed46022b65255bdf065816d3619f28f9a.png)
+[Contexto 7](../../assets/originals/210d2b4b2b56f0ec7cef47d07ab290cc84776b10679af63d5d954a4a86edaa03.png)
+[Contexto 8](../../assets/originals/84ba24fd00bf427b20be62ef8259ac739de07733fc899dcb2f48ba98399cb137.png)
+
