@@ -9083,3 +9083,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5b1b0b120fcc40f6967b93a75085c0bf7cd4724414eb5f0f8c75af76ff3f5937.png)
 [Contexto 8](../../assets/originals/9366aaf46e8b4d4d3c0c1aff415ca2d0a98c14f0d635dd26330c627c43adf0fa.png)
 
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/057b2e36532e92c98b0efc9b94111dce1c2e421e3308c5643a30babb2353025c.png)
+
+```text
+Teixeira, [2026.12.23 19:39]
+Boa noite meu lindo
+
+marinho, [2026.12.23 19:39]
+[ Foto ]
+
+Murilo Olympio, [2026.12.23 19:39]
+Olá
+
+Mendonca, [2026.12.23 19:39]
+[ Foto ]
+
+ritha, [2026.12.23 19:39]
+[ Foto ]
+
+Ana Cunha, [2026.12.23 19:39]
+Olá boa noite equipa TIMI e Jonathan
+
+isael, [2026.12.23 19:39]
+boa tarde
+
+Hernâni, [2026.12.23 19:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9366aaf46e8b4d4d3c0c1aff415ca2d0a98c14f0d635dd26330c627c43adf0fa.png)
+[Contexto 2](../../assets/originals/8f163dde4e86ffc288c25baf27c858080df60e4312faca7f2e7564eb9e1f1f34.png)
+[Contexto 3](../../assets/originals/3085b033672fc011c977e3b2c037e083774b7ba62695f1c1f01eb157c4ec5960.png)
+[Contexto 4](../../assets/originals/1c451fdf8e87e9fdfdb2c59a094a55d1db4d7308dc727357ec15a8a0753d6272.png)
+[Contexto 5](../../assets/originals/713d64c832baea17810fe2b95301ae57e5337dca8927fa2dc99901456aa800b3.png)
+[Contexto 6](../../assets/originals/adb114f6913f93bff2211572b678708a235e9debc5a52213dd6237be7d8b9275.png)
+[Contexto 7](../../assets/originals/f406edc87cb6db3086fa6fade3920e0cc9e878bf35f1559a9396f4c3314ba3a4.png)
+[Contexto 8](../../assets/originals/057b2e36532e92c98b0efc9b94111dce1c2e421e3308c5643a30babb2353025c.png)
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/05f5fd8f8a8d6909f1e86ecd9e93d08198f26d810de26cbc030e4dcd68612fc6.png)
+
+```text
+Svitlana, [2026.12.23 19:38]
+[ Foto ]
+
+Gilmar tj, [2026.12.23 19:38]
+Olá! neste horário,estou fora de casa.Boa reunião a todos.
+
+Filipe duarte, [2026.12.23 19:38]
+boa noite
+
+Melo, [2026.12.23 19:39]
+Boa noite
+
+Luisane santos, [2026.12.23 19:39]
+Olá boa noite
+
+Tânia, [2026.12.23 19:39]
+boa noite
+
+Cintia, [2026.12.23 19:39]
+[ Foto ]
+
+matilde, [2026.12.23 19:39]
+Boa noite
+
+Fernando, [2026.12.23 19:39]
+[ Foto ]
+
+Mendonca, [2026.12.23 19:39]
+[ Arquivo : theodore_melhor_gestor_timi_2026.jpg ]
+
+isael, [2026.12.23 19:39]
+boa tarde
+
+Teixeira, [2026.12.23 19:39]
+Boa noite meu lindo
+
+marinho, [2026.12.23 19:39]
+[ Foto ]
+
+Murilo Olympio, [2026.12.23 19:39]
+Olá
+
+Mendonca, [2026.12.23 19:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/057b2e36532e92c98b0efc9b94111dce1c2e421e3308c5643a30babb2353025c.png)
+[Contexto 2](../../assets/originals/6da3d31d2f08b7c2df4459db900a5888f39245f4a89fbd364ab92fbede3f10d6.png)
+[Contexto 3](../../assets/originals/24a949605fb7ce313a5f6fc31b5751fcb32bfce85e4501a3ef867ca49dbc1f74.png)
+[Contexto 4](../../assets/originals/3f01e0f9e24c5732d23e5064cbf3a4bd859cb16310309eb341f490e414615a4c.png)
+[Contexto 5](../../assets/originals/69e30db274fa53d654120a96398d5578d70e638d95b8f0c5c555f366e6516db4.png)
+[Contexto 6](../../assets/originals/251c567f018f88fa77ef672307b5e7fb067d4af6b09498be4cf256c77ec480d8.png)
+[Contexto 7](../../assets/originals/b3ce5852e56454a0441753bf3db451ac07bf119ab4c52a03b3c3916c1931ef13.png)
+[Contexto 8](../../assets/originals/05f5fd8f8a8d6909f1e86ecd9e93d08198f26d810de26cbc030e4dcd68612fc6.png)
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/d208c0c524a107378488fa4f7c5642cfdcbf1c75fd40ed2a4a395b4e2934d0e5.png)
+
+```text
+José Rosa, [2026.12.23 19:37]
+[ Foto ]
+
+maria, [2026.12.23 19:38]
+[ Foto ]
+
+Ilda, [2026.12.23 19:38]
+[ Foto ]
+
+Svitlana, [2026.12.23 19:38]
+[ Foto ]
+
+Gilmar tj, [2026.12.23 19:38]
+Olá! neste horário,estou fora de casa.Boa reunião a todos.
+
+Filipe duarte, [2026.12.23 19:38]
+boa noite
+
+Melo, [2026.12.23 19:39]
+Boa noite
+
+Luisane santos, [2026.12.23 19:39]
+Olá boa noite
+
+Tânia, [2026.12.23 19:39]
+boa noite
+
+Cintia, [2026.12.23 19:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05f5fd8f8a8d6909f1e86ecd9e93d08198f26d810de26cbc030e4dcd68612fc6.png)
+[Contexto 2](../../assets/originals/4165378dcf177938737d9341ae61ac9f634a26166e7915d58548384520d792b1.png)
+[Contexto 3](../../assets/originals/cb285d3680b0b3b5c4adeea619003828fb23668f8ec4db2b2677dd61d7fd0491.png)
+[Contexto 4](../../assets/originals/e8d8700cbe21d6ce467d614a2cc1ce0d34ad018480de67a88559a52cfcaf79ee.png)
+[Contexto 5](../../assets/originals/f931574b3028482165d8d1e6411451df81c84bbcd02c65af4ef7ccf8eca540fd.png)
+[Contexto 6](../../assets/originals/71f08288effd82590eb7a3a97091b8e9f2df23ce9439eac03cb321ece48a8b05.png)
+[Contexto 7](../../assets/originals/02885f7bc98c523d051fe6f9d9eb983f47f9b17dbe9ba949f0c73b66fd1fed03.png)
+[Contexto 8](../../assets/originals/d208c0c524a107378488fa4f7c5642cfdcbf1c75fd40ed2a4a395b4e2934d0e5.png)
+
