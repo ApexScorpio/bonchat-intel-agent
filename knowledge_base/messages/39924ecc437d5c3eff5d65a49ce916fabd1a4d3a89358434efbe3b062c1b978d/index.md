@@ -548,3 +548,115 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3e82e97fc82894e922c4852d1e03c5167a624044de1e9c224bbd1de7ad645ac4.png)
 [Contexto 8](../../assets/originals/e59bf4d130bce048a336379602719d9dafb3e30ff0d56632540753b1516c1cfa.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/f4464048b37bc6723d68f63f41cac31cbda5de361dcfd32404c537393525ec74.png)
+
+```text
+Martins, [2026.12.23 22:57]
+[ Foto ]
+
+TIMI, [2026.12.23 23:03]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+
+TIMI, [2026.12.23 23:03]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 4 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 73 prémios de sorte!
+
+📅 Período da atividade: de 21 de dezembro até às 23h59 do dia 31 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+João lima, [2026.12.23 23:03]
+boa noite
+
+Milton, [2026.12.23 23:07]
+[ Foto ]
+
+Milton, [2026.12.23 23:07]
+[ Foto ]
+
+Milton, [2026.12.23 23:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e48f9049a46778c2e6ec66396d7dbeaea6594fdd768106e66cd912c0e3562829.png)
+[Contexto 2](../../assets/originals/3dea29c890b9e3d02c4eb474ed40d635981acab8c1491b5209df5b60a4a0689d.png)
+[Contexto 3](../../assets/originals/66f4a05cb2cdcf67bbb4643f92a34e155dbf8bdae5d9544d673fe474afe59af3.png)
+[Contexto 4](../../assets/originals/a4e0663c5baf4c93e92d05b1910c2059ac49ff461ae3c9f7b9815377b9e4b0c3.png)
+[Contexto 5](../../assets/originals/bbb84a3f18348d6e5c893e2e7f78fd6150302a7f9bcb5d1d88e73027df68eb3f.png)
+[Contexto 6](../../assets/originals/bcfaa991dc01e28132496ff5477630a62125eaa9386d3773fe3513b41b739d76.png)
+[Contexto 7](../../assets/originals/3db3f70ee587805b72e6d06c907d6d83cd381b38976bf5ad76d08bf236b81ad6.png)
+[Contexto 8](../../assets/originals/09578f9dcd028a9e0c6ccc1fe3d9d8aa1a3bcc025b50c0223f5ccee666dcbbd6.png)
+[Contexto 9](../../assets/originals/f4464048b37bc6723d68f63f41cac31cbda5de361dcfd32404c537393525ec74.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/a8602a3571ff142b5f4b237b93fc870a325ae5c8f9bd1b45826281b2aff46992.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.23 22:07]
+sim e possivel na quinta feira faz as 72 horas
+
+stanley alberto, [2026.12.23 22:08]
+[ Foto ]
+
+stanley alberto, [2026.12.23 22:08]
+🎉
+
+ASilva, [2026.12.23 22:08]
+Bem vamos confirmar então com o gestores
+
+Nuno Ferreira TIMI, [2026.12.23 22:09]
+isso nao ha duvida amanha e um dia util normal sexta e que e feriado
+
+Quintino, [2026.12.23 22:34]
+[ Foto ]
+
+ASilva, [2026.12.23 22:46]
+Pessoal, dia 24 é véspera de Nat⁠⁠⁠al, não feriado. Se o marketing ⁠e os negócios seguem normalmente⁠ de 24 a 28, os saques, inclusiv⁠e nos dias 24 e 28, também dever⁠⁠iam cair. Dinheiro não tira féri⁠as. Entendo o recesso da equipe,⁠ mas saques feitos na segunda de⁠⁠⁠veriam ser creditados amanhã. O ⁠dia 28 é uma segunda normal. Pre⁠⁠⁠cisamos dos códigos de viagem. Parar saques e viagens em dias út⁠⁠eis não é legal, já que quem qui⁠ser comprar equipamento nesse pe⁠⁠ríodo consegue sem problemas.
+
+Susana leal Assistente, [2026.12.23 22:53]
+@TIMI-Jonathan penso que nós agentes devemos receber uma resposta concreta devido aos muitos parceiros que fizeram o levantamento na segunda feira sem terem conhecimento após a sua reunião informar que amanhã o departamento irá de férias penso que deveria dar um esclarecimento concreto para podermos justificar aos nossos parceiros da equipa
+
+carlos bastos, [2026.12.23 22:55]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 2 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Martins, [2026.12.23 22:57]
+[ Foto ]
+
+TIMI, [2026.12.23 23:03]
+[ Arquivo : Lista do sorteio da sorte.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7a6fb63c42c838d0cdd28d28fefcb6e2e5d2d587a8d03494901159dcf4b65f7b.png)
+[Contexto 2](../../assets/originals/3d278cc05096b716303777517e4fe72bd60071114cfba0fdf48681507ccb5441.png)
+[Contexto 3](../../assets/originals/b3a28cb867a0560b79920296f3f4b3733a8b038bb1a730243144bb01ea3f58ab.png)
+[Contexto 4](../../assets/originals/397b797edf67094e99da09cbace574cd7a16800e95f28b9300a1ed18ced80946.png)
+[Contexto 5](../../assets/originals/8744a68b721a55f9025810f47e8d02e8f9fdffc8b655462db77387d762b5deff.png)
+[Contexto 6](../../assets/originals/6f383878fca9ed03279ac9e4a4a5359a83c4f6c00672c5a1e8a01cbcd97dee58.png)
+[Contexto 7](../../assets/originals/c6a45f01af7d098c295a4b9df4ee7688e41356abe2d3a63da94a6206587dd306.png)
+[Contexto 8](../../assets/originals/a8602a3571ff142b5f4b237b93fc870a325ae5c8f9bd1b45826281b2aff46992.png)
+
