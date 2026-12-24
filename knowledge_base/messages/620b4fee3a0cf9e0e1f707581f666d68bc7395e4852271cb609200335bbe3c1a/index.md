@@ -15145,3 +15145,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e2cf52c40a3d2fa623c15429720f714f2d64b2c5c027cc6c6beb15703719e226.png)
 [Contexto 8](../../assets/originals/cecb7e7bc020b7e911601e951ce8598f66becb19cfd6085b8e7ddbe57dd5e683.png)
 
+## Bloco 274
+
+[Imagem de contexto](../../assets/originals/05ab574c5409ed1abc523960c8b2ab103a825410c2fd322fa0549f787dd56e2e.png)
+
+```text
+Dolores, [2026.12.23 15:00]
+Claro desde a preparação dos presentes até à decoração do local e depois à entrega é preciso que todos colaborem
+
+Meury, [2026.12.23 15:02]
+[ Foto ]
+
+Simoes1974, [2026.12.23 15:04]
+[ Foto ]
+
+Simoes1974, [2026.12.23 15:04]
+[ Foto ]
+
+Simoes1974, [2026.12.23 15:04]
+[ Foto ]
+
+Simoes1974, [2026.12.23 15:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/509cbb4b2f15f20f52730d2b1bbc85c77086d3984c8c47331aadcd888741660e.png)
+[Contexto 2](../../assets/originals/f941ae33bbb2b9cdf0564dbe4f87f1a10be93bcd0ba4d1bff6399e817089e4f0.png)
+[Contexto 3](../../assets/originals/129b5e325c33db0caf8ce8689cb9cb3534756829f910a11e3acc0e3a2664c6eb.png)
+[Contexto 4](../../assets/originals/2885562c3a82a8535f3b7020dedcb98600e8fecbcb4c7225bcbecd94b00771af.png)
+[Contexto 5](../../assets/originals/bdbc07d748ab799b80b479a1ae49c414dd13fe54656a2c8c4f25dd07d09b6173.png)
+[Contexto 6](../../assets/originals/cf43d7a30e4817e65c70d6b874ef1073f033a98101619ec1cf7e6aa57caaaac2.png)
+[Contexto 7](../../assets/originals/e6efb8cbd9f4e7141805f86dc8b51c1552ee1da7d2235c793a6b5e3583890a0e.png)
+[Contexto 8](../../assets/originals/05ab574c5409ed1abc523960c8b2ab103a825410c2fd322fa0549f787dd56e2e.png)
+
+## Bloco 275
+
+[Imagem de contexto](../../assets/originals/a5ca10a1722f747ea1a45dccb20cbfe13693779603bbda550f1ec0ef179f31dc.png)
+
+```text
+Duarte, [2026.12.23 14:56]
+Ao ver que também há funcionários a participar no local esta atividade deve precisar da colaboração de bastante gente
+
+Geo, [2026.12.23 14:57]
+Olá a todos! 👋😊
+Chamo-me Geo 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 50% de bónus de recrutamento: 97,5 USDT
+💵 Bónus de gestor: 100 USDT
+Total acumulado: 195+97,5+100=392,5
+
+O meu amigo recebeu 5 dias de acesso T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Francisco, [2026.12.23 14:58]
+[ Foto ]
+
+Anna, [2026.12.23 14:59]
+O meu amigo já tem o dispositivo T5, tornou-se parceiro TIMI e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6. Eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+Infinity, [2026.12.23 14:59]
+[ Foto ]
+
+Dolores, [2026.12.23 15:00]
+Claro desde a preparação dos presentes até à decoração do local e depois à entrega é preciso que todos colaborem
+
+Meury, [2026.12.23 15:02]
+[ Foto ]
+
+Simoes1974, [2026.12.23 15:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05ab574c5409ed1abc523960c8b2ab103a825410c2fd322fa0549f787dd56e2e.png)
+[Contexto 2](../../assets/originals/9ab1d5f42090dee02f9554aff2419f82fc7384d73e8f67eea2c1b73fc9dc54bf.png)
+[Contexto 3](../../assets/originals/8f89da5f7bc4083247acae19512c2ffccf6d75228a7d43f4e7c21b9ccbee6aeb.png)
+[Contexto 4](../../assets/originals/a69b6ad3d9e73301ac4d708ec91feb7ae9d77fb44e848ce51ed57cd8d614c6ba.png)
+[Contexto 5](../../assets/originals/e94fed705c4aef602afae48be4e8388d39b7091f9cd3f00acc082b71e1509d3e.png)
+[Contexto 6](../../assets/originals/d51c5b52003a15d50ac35d135fa2880aa62bace659eb6b3a64e43e4b98eedb34.png)
+[Contexto 7](../../assets/originals/c1c8272f435cc8b615b4ddaa75c24f33235c71e2ebab5b4c7ae6d2760d4f7518.png)
+[Contexto 8](../../assets/originals/a5ca10a1722f747ea1a45dccb20cbfe13693779603bbda550f1ec0ef179f31dc.png)
+
+## Bloco 276
+
+[Imagem de contexto](../../assets/originals/955a835c9faa4ce52dfed8e534d99812a02a6ae269d8638c5513ba3b498ba18b.png)
+
+```text
+María, [2026.12.23 14:47]
+[ Foto ]
+
+Duarte, [2026.12.23 14:49]
+Nas fotos há muitas caixas de presente diferentes cada uma foi embrulhada com antecedência
+
+Dolores, [2026.12.23 14:51]
+Pelas fotos cada presente foi cuidadosamente preparado e o embrulho também tem um estilo festivo dá para ver que os preparativos exigiram bastante cuidado
+
+Monteiro, [2026.12.23 14:52]
+[ Foto ]
+
+TIMI, [2026.12.23 14:52]
+[ Vídeo ]
+
+TIMI, [2026.12.23 14:52]
+🎉 Na verdade, promover a TIMI não exige necessariamente métodos complicados: um jantar e uma conversa sincera já são um bom começo para criar confiança.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, para fortalecer as amizades através da partilha e crescer em conjunto através do intercâmbio! 💪
+
+María, [2026.12.23 14:54]
+É mesmo assim um pequeno presente também consegue expressar carinho quem o recebe naturalmente fica feliz
+
+Elsa, [2026.12.23 14:55]
+Olá a todos! Sou a Elsa.
+
+Hoje, consegui ajudar o meu colega de equipa Alisya a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Duarte, [2026.12.23 14:56]
+Ao ver que também há funcionários a participar no local esta atividade deve precisar da colaboração de bastante gente
+
+Geo, [2026.12.23 14:57]
+Olá a todos! 👋😊
+Chamo-me Geo 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 50% de bónus de recrutamento: 97,5 USDT
+💵 Bónus de gestor: 100 USDT
+Total acumulado: 195+97,5+100=392,5
+
+O meu amigo recebeu 5 dias de acesso T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Francisco, [2026.12.23 14:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a5ca10a1722f747ea1a45dccb20cbfe13693779603bbda550f1ec0ef179f31dc.png)
+[Contexto 2](../../assets/originals/222e081f7f6ec01cfda69c75cb1427ced9b03b413df29f843f231ef2d814ae09.png)
+[Contexto 3](../../assets/originals/c9f3b2db8e3fa0d4f0deddada3e5521b094194cfa34e263a6f4fc7eeaf182cc1.png)
+[Contexto 4](../../assets/originals/ca6e177433d14d09501e444d4f216a8d6b1587b5bdc04e18e60b9a0e30d5d72d.png)
+[Contexto 5](../../assets/originals/f64e93fe182864d818818d9d043b8c9c541763181aa52624630aa2f073895d88.png)
+[Contexto 6](../../assets/originals/1862ebec961c9ef1fb72d2a2709c02845882631d697c6c36742b852e1df3a5df.png)
+[Contexto 7](../../assets/originals/93a0cfa66254acb8054383195ab637cf4799aa4f79f1e3789e1c60d21e958a66.png)
+[Contexto 8](../../assets/originals/955a835c9faa4ce52dfed8e534d99812a02a6ae269d8638c5513ba3b498ba18b.png)
+
