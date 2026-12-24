@@ -1255,3 +1255,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/569ac4b26853ec7dc3f3b5e1c461b3330a7ba69fed93b2e9c0c72d3d56151f1d.png)
 [Contexto 8](../../assets/originals/f46ea6cb2a21899bfa97f16f01380fc2fa191c8411e3cc11787a78165c4455de.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/7e8069fd6b37f95f688a45d5c72046a62ce4e9eac3b8cf77bc62f5e494b071dc.png)
+
+```text
+Paula Ferreira, [2026.12.23 19:17]
+[ Foto ]
+
+Jacqueline, [2026.12.23 19:19]
+[ Foto ]
+
+Matias, [2026.12.23 19:23]
+[ Arquivo : IMG_3393-2.jpeg ]
+
+Matias, [2026.12.23 19:24]
+[ Vídeo ]
+
+Pedro Bureman, [2026.12.23 19:25]
+Olá a todos, sou o Pedro.
+
+Anteriormente, a minha equipa tinha apenas 2 membros. Hoje, consegui recrutar o terceiro membro e fui promovido a Agente Júnior S Elite.
+
+Comissão de recrutamento: 84 USDT\
+Prémio de promoção a Agente Júnior: 80 USDT\
+Prémio de S Elite Júnior: 150 USDT
+
+💰 Total de prémios recebidos: 314 USDT!
+
+Obrigado ao gerente Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+João Dias, [2026.12.23 19:41]
+[ Foto ]
+
+Marisa Sousa, [2026.12.23 19:44]
+[ Foto ]
+
+Marisa Sousa, [2026.12.23 19:44]
+A preparar as prendinhas de Natal para toda a equipa, muito grata Gestor Alexey por me fazer sentir tão natalícia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/00147a5f4da2fba382de40b66d1d29d34631b18cc101e26595e585d2e530c5c8.png)
+[Contexto 2](../../assets/originals/2b16b3c5bd1b3bddefa1cbc7fd57bcab2e1b0f49038b4c200222168fb3ec6b82.png)
+[Contexto 3](../../assets/originals/e1e81e4bc2e72d0b0683da48c7824ade1ac23e099473362e9cb29202364310fb.png)
+[Contexto 4](../../assets/originals/207c3aea38de490bf5043feb85b567ae025adff47f7f949da120fab4110e9946.png)
+[Contexto 5](../../assets/originals/9c2bc7c0a098d8f2602d521f9af6eda73e5da17d194ab5bf747b71917feb5c46.png)
+[Contexto 6](../../assets/originals/a0a8d56e405ad0545cce58782a89db73246657484d0645a5fd7cb1ada2b1e064.png)
+[Contexto 7](../../assets/originals/7c36147a124e6ebf7cdb50f5ecfab442e95dfc22eac5cd02a41e3f84f9c5782a.png)
+[Contexto 8](../../assets/originals/7e8069fd6b37f95f688a45d5c72046a62ce4e9eac3b8cf77bc62f5e494b071dc.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/3732f7da00f95768f10309083be78ded7e7657d108d68a6178996c493e3044ef.png)
+
+```text
+Andrade, [2026.12.23 18:36]
+[ Foto ]
+
+Andrade, [2026.12.23 18:36]
+[ Vídeo ]
+
+Andrade, [2026.12.23 18:36]
+[ Vídeo ]
+
+Andrade, [2026.12.23 18:36]
+[ Vídeo ]
+
+Goncalves, [2026.12.23 18:42]
+[ Foto ]
+
+Goncalves, [2026.12.23 18:42]
+fui às compras de Natal e paguei tudo com dinheiro ganho na Timi
+
+RBP, [2026.12.23 18:59]
+[ Foto ]
+
+RBP, [2026.12.23 19:00]
+As condições de todos nós melhoraram, desde que estamos nesta empresa
+
+Paula Ferreira, [2026.12.23 19:17]
+[ Foto ]
+
+Jacqueline, [2026.12.23 19:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c64e52752b6b378da563d5fdc51f970b0be67c06af150ac0ecb3e905aa9c439.png)
+[Contexto 2](../../assets/originals/619e7d4e0699de8911d631054e04fd153af162c5a067b46c5fca5e1aeba8f4aa.png)
+[Contexto 3](../../assets/originals/a6e62731dc1350a5034ef6ace9d069331f3e831e1099e9a1755562693be72d2f.png)
+[Contexto 4](../../assets/originals/3b7d5b11169e6205266d9ddaf5c5323487a199f80b64393c929b5f934b0a7f3b.png)
+[Contexto 5](../../assets/originals/0d7d564b526e29ad3364b6d9024909742d2d33ba1faa12cc0b5e49fb11c4e401.png)
+[Contexto 6](../../assets/originals/1a0e43bc4bc51ca59ab3ec0c15ec6783187f2d1070b27daa2558a05d0f9787ba.png)
+[Contexto 7](../../assets/originals/95e0068e09eb1b277048f44b25928c6e05a2baf5a113909744aa605a9c838c7c.png)
+[Contexto 8](../../assets/originals/3732f7da00f95768f10309083be78ded7e7657d108d68a6178996c493e3044ef.png)
+
