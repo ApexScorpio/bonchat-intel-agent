@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-24T00:10:34.178576",
+  "at": "2026-12-24T00:13:38.742430",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-23",
@@ -41,7 +41,10 @@
     },
     "Grupo de reuniões": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "erro RuntimeError",
+      "error_code": "BONCHAT_NATIVE_CHECKBOX_SELECTION_NOT_CONFIRMED",
+      "scan_key": "5f6585d6a9bd0846dd2b8a71b49aeae17e54b4457def5ecff30f19abc75ea5cc",
+      "frames": 1
     },
     "Parceiro sénior.": {
       "complete": false,
@@ -86,7 +89,7 @@
     "native_copy_seconds": 21.748,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 194.063,
+    "elapsed_seconds": 378.625,
     "native_batch_elapsed_seconds": 40.215,
     "native_batch_views": 2,
     "native_batch_messages": 4
@@ -2743,6 +2746,12 @@
       "channel": "TIMI--NO.08",
       "frames": 0,
       "captured_at": "2026-12-23T04:07:50.747595"
+    },
+    {
+      "scan_key": "5f6585d6a9bd0846dd2b8a71b49aeae17e54b4457def5ecff30f19abc75ea5cc",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-24T00:11:20.143038"
     }
   ],
   "latest_native_commit": "e102ce4949b1904c66632b61f4f9aa92c47bcf9b"
