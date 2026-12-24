@@ -2389,3 +2389,183 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/96e1a5f303464448ca35c375ccf93498a632b0ecbc0b8bf299ea1ca01a45aa61.png)
 [Contexto 8](../../assets/originals/009e597ce9ab1a4ee6afb165b4b6b84d7d821cfeaf64c63c84e3d820738ef730.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/7037dbd61190f4964055b81b237e8fa765bd20bc3129a0ae3a0f197c0f319db0.png)
+
+```text
+Ludmila, [2026.12.23 20:44]
+🎄 Feliz Natal a toda a família TIMI! 🎄
+
+Neste Natal, queremos deixar uma palavra muito especial de agradecimento ao Teodoro, a toda a equipa administrativa e a todos aqueles que, diariamente, trabalham para fazer a TIMI crescer e chegar cada vez mais longe.
+
+Obrigado por tudo o que têm feito por nós, pelas oportunidades, pelo trabalho, pela dedicação e por acreditarem num projeto que nos permite crescer, aprender e construir novos caminhos.
+
+Sabemos que por detrás de cada conquista existe muito trabalho, esforço e dedicação. Por isso, queremos que saibam que valorizamos verdadeiramente tudo aquilo que fazem.
+
+Que este Natal seja repleto de paz, amor, saúde e momentos felizes junto das vossas famílias. Que o novo ano traga ainda mais conquistas, união, prosperidade e motivos para continuarmos a crescer juntos.
+
+Obrigado por fazerem parte do nosso caminho!
+
+Com carinho, respeito e gratidão. ❤️
+
+🎄 Feliz Natal e um Próspero Ano Novo para toda a família TIMI! 🎄
+
+miguel silva, [2026.12.23 20:44]
+bom naltal
+
+Wesley, [2026.12.23 20:44]
+feliz Natal
+
+Paula Silva, [2026.12.23 20:44]
+obrigado  e feliz  natal todos
+
+Alicia, [2026.12.23 20:44]
+Espetáculo de reunião
+
+Walison, [2026.12.23 20:44]
+[ Foto ]
+
+PLK2, [2026.12.23 20:44]
+show
+
+raniely, [2026.12.23 20:44]
+Boa noite, feliz natal
+
+Tiago, [2026.12.23 20:44]
+Depois de ouvir a reunião desta noite, tive novas ideias para a atividade de Natal deste ano. Antes, o Natal era só comprar presentes para a família; este ano sinto que pode ser feito de forma mais significativa.
+
+Ligia, [2026.12.23 20:44]
+boa noite pessoal
+
+Iwurgue, [2026.12.23 20:44]
+Um feliz natal a todos. Na consciência real do natal
+
+natalia, [2026.12.23 20:44]
+Boa noite feliz natal a todos
+
+Ligia, [2026.12.23 20:45]
+Obrigado Jonathan pela reunião
+
+Nuno Rebelo, [2026.12.23 20:45]
+Boas festas a todos TIMI'S 🪬✨️🙏🏼💫🧿🍀💖👏🏽👏🏽👏🏽👏🏽👏🏽
+
+Walison, [2026.12.23 20:45]
+Fiz mais um saque na time, eu estou muito feliz de participar desta empresa . Meu equipa,mento é o t4.
+
+Fernandes, [2026.12.23 20:45]
+feliz Natal 🥳💕
+
+Vale, [2026.12.23 20:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/009e597ce9ab1a4ee6afb165b4b6b84d7d821cfeaf64c63c84e3d820738ef730.png)
+[Contexto 2](../../assets/originals/bc80d712d264dea33b20244443f902b38e62577bdcc8b645b5694517ab80d7ba.png)
+[Contexto 3](../../assets/originals/3ba4f0e6f29ef107cde117ec205a60aaed4c91fa015fc827b70cbeaefc190aa8.png)
+[Contexto 4](../../assets/originals/8ff104d49a2cfdb565d068a4480dbf9f6da7d6b3e910a15028d768449869d4e2.png)
+[Contexto 5](../../assets/originals/e614a17a342d97ff5ea19f47b1d3fff8f03c24896c45f1986819bbe39767049b.png)
+[Contexto 6](../../assets/originals/4428c65d81b1d515c1e8db991075f40da26f248aa76cedb1b0c1e0dad5b43b55.png)
+[Contexto 7](../../assets/originals/5d985612584fdb2a6c40cf49384af83082ac280207d37a1cab3bb5c9e80dea1b.png)
+[Contexto 8](../../assets/originals/7037dbd61190f4964055b81b237e8fa765bd20bc3129a0ae3a0f197c0f319db0.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/3b54b98feb1df558506f19c45046cfebc36174cfc9a186b7d9686f5a78a50e6c.png)
+
+```text
+Sílvia Diogo, [2026.12.23 20:37]
+Além disso, todos se lembram da recompensa de fim de ano de 2026 que mencionei na última reunião?
+
+Sílvia Diogo, [2026.12.23 20:37]
+Atualmente, os gestores estão a recomendar-me sucessivamente os talentos excelentes das suas equipas.
+
+Sílvia Diogo, [2026.12.23 20:37]
+Quem vai receber o Prémio anual de melhor proatividade? Quem vai receber o Prémio anual de melhor equipa? E quem vai receber o Prémio anual de melhor agente?
+
+Sílvia Diogo, [2026.12.23 20:37]
+Estas respostas serão reveladas a todos na reunião de fim de ano no final do mês!
+
+Sílvia Diogo, [2026.12.23 20:37]
+No Natal, partilhamos a alegria juntos; na reunião de fim de ano, testemunhamos as honras juntos!
+
+Sílvia Diogo, [2026.12.23 20:37]
+No final do mês, voltaremos a encontrar-nos para partilhar em conjunto o plano de mercado para 2027 e o plano de recompensas para talentos excelentes do novo ano.
+
+Sílvia Diogo, [2026.12.23 20:37]
+Por fim, em nome da TIMI, desejo sinceramente a todos os parceiros e às suas famílias um Feliz Natal, paz e saúde!
+
+Sílvia Diogo, [2026.12.23 20:37]
+Que os sinos de Natal te tragam boa sorte, e que cada voto sincero de bons desejos chegue até ti e à tua família!
+
+Sílvia Diogo, [2026.12.23 20:38]
+🎄 Feliz Natal! Obrigado a todos e boa noite!
+
+Elly, [2026.12.23 20:43]
+Obrigada
+
+Josiana, [2026.12.23 20:43]
+obgd boa noite
+
+Rafael, [2026.12.23 20:43]
+Obrigado
+
+Nuno Rebelo, [2026.12.23 20:43]
+presente 💫🙏🏼✨️🪬
+
+Anna Patterson, [2026.12.23 20:43]
+Vamos trabalhar juntos! Tornar este Natal mais acolhedor e dar um melhor início ao novo ano! 🎄❤️
+
+Nuno Rebelo, [2026.12.23 20:44]
+obrigado
+
+Fátima, [2026.12.23 20:44]
+Um Feliz Natal para todos
+
+Richar, [2026.12.23 20:44]
+Amén 🙏 feliz navidad 🌲
+
+Alis, [2026.12.23 20:44]
+[ Foto ]
+
+SERGIOSILVA, [2026.12.23 20:44]
+obrigado
+
+Ludmila, [2026.12.23 20:44]
+🎄 Feliz Natal a toda a família TIMI! 🎄
+
+Neste Natal, queremos deixar uma palavra muito especial de agradecimento ao Teodoro, a toda a equipa administrativa e a todos aqueles que, diariamente, trabalham para fazer a TIMI crescer e chegar cada vez mais longe.
+
+Obrigado por tudo o que têm feito por nós, pelas oportunidades, pelo trabalho, pela dedicação e por acreditarem num projeto que nos permite crescer, aprender e construir novos caminhos.
+
+Sabemos que por detrás de cada conquista existe muito trabalho, esforço e dedicação. Por isso, queremos que saibam que valorizamos verdadeiramente tudo aquilo que fazem.
+
+Que este Natal seja repleto de paz, amor, saúde e momentos felizes junto das vossas famílias. Que o novo ano traga ainda mais conquistas, união, prosperidade e motivos para continuarmos a crescer juntos.
+
+Obrigado por fazerem parte do nosso caminho!
+
+Com carinho, respeito e gratidão. ❤️
+
+🎄 Feliz Natal e um Próspero Ano Novo para toda a família TIMI! 🎄
+
+miguel silva, [2026.12.23 20:44]
+bom naltal
+
+Wesley, [2026.12.23 20:44]
+feliz Natal
+
+Paula Silva, [2026.12.23 20:44]
+obrigado  e feliz  natal todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f00c0f4f1400489bfc03879c7cedc045821d7caaba9b685f28a6cf91c026e95f.png)
+[Contexto 2](../../assets/originals/0cdb73177602d7793cc8043ca547a74e1655d7381fe9f37747ccc20e12655942.png)
+[Contexto 3](../../assets/originals/0e1030730e5d253d242c45851e6b7070b2ba2dcfa175bdd3eb7382bcbca2c622.png)
+[Contexto 4](../../assets/originals/ce056de85a22c9cc2a2d5b89981a22c52bf051e2a28dfd1cd48fd396b0b64e77.png)
+[Contexto 5](../../assets/originals/38d86589b54a0d15d8a1fb54cf344e760b03c11cfe2e06bf01925575a0822135.png)
+[Contexto 6](../../assets/originals/e6e1e8bee4b8ac42c6b02d87ef321a0a15b4bc07a38789302e60777257653775.png)
+[Contexto 7](../../assets/originals/9c1df5dbea69c598a7a8268af4c3b6ff28f101024d3b9b649cf1af5f37d4cf5a.png)
+[Contexto 8](../../assets/originals/3b54b98feb1df558506f19c45046cfebc36174cfc9a186b7d9686f5a78a50e6c.png)
+
