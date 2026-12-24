@@ -1351,3 +1351,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/95e0068e09eb1b277048f44b25928c6e05a2baf5a113909744aa605a9c838c7c.png)
 [Contexto 8](../../assets/originals/3732f7da00f95768f10309083be78ded7e7657d108d68a6178996c493e3044ef.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/10c6839773661d1ff8141388cf71b681772e69bf2ee5920d3f04406b1a57a16e.png)
+
+```text
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+Fatima Carvalho, [2026.12.23 18:06]
+[ Vídeo ]
+
+Svetlana Percic, [2026.12.23 18:07]
+[ Arquivo : IMG_20261223_073036.jpg ]
+
+Svetlana Percic, [2026.12.23 18:07]
+Hoje partilhamos presentes, sorrisos e gratidão da Timi por nós ter disponibilizado uma pequena lembrança que fazemos parte da família. 
+Obrigada ao Theodore pela oportunidade e reembolso dos presentes 🎄🙏
+
+Svetlana Percic, [2026.12.23 18:07]
+[ Arquivo : IMG_20261223_100909.jpg ]
+
+Svetlana Percic, [2026.12.23 18:08]
+[ Arquivo : IMG_20261222_221530.jpg ]
+
+Svetlana Percic, [2026.12.23 18:08]
+[ Arquivo : IMG_20261223_103021.jpg ]
+
+Svetlana Percic, [2026.12.23 18:11]
+[ Arquivo : IMG_20261223_181020.jpg ]
+
+TIMI, [2026.12.23 18:25]
+[ Vídeo ]
+
+TIMI, [2026.12.23 18:25]
+🎉🎉🎉A excelente agente Cintia, do Porto, obteve o apoio do gestor James, assumiu a gestão de um Centro de Experiência e recebeu 12000 USDT de verba para o Centro de Experiência.
+
+Aguardamos juntos com expectativa a inauguração, o mais breve possível, do Centro de Experiência do Porto!
+
+Esperamos que mais parceiros acompanhem ativamente e participem nas atividades seguintes, para impulsionar em conjunto o desenvolvimento da equipa e dar a conhecer a TIMI a mais pessoas, experimentando a mobilidade verde!
+
+Andrade, [2026.12.23 18:36]
+[ Foto ]
+
+Andrade, [2026.12.23 18:36]
+[ Vídeo ]
+
+Andrade, [2026.12.23 18:36]
+[ Vídeo ]
+
+Andrade, [2026.12.23 18:36]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3732f7da00f95768f10309083be78ded7e7657d108d68a6178996c493e3044ef.png)
+[Contexto 2](../../assets/originals/08141a6e1e7c542132a19f67f389340bcb0c8198b01d716e0c4d4e2f400d8d9a.png)
+[Contexto 3](../../assets/originals/3f375c2ae61b96a3db8bd1a7c98cc17d1f458d03d6978d739acb68381f7a7c56.png)
+[Contexto 4](../../assets/originals/9772726bee941cfb281acf5d9e03ad020dfe96ee4d00e1ba04a9c1ddfdacc9e4.png)
+[Contexto 5](../../assets/originals/00ccb6abe25acb7db63e802eca04bd3fb7cf018a9e156cb102c053597e5d42fa.png)
+[Contexto 6](../../assets/originals/3577eb5e53d8562966511d9a3d0e1a9528ad6e0c301fb11f11ad733daeb7585e.png)
+[Contexto 7](../../assets/originals/d70d61bc530f0018532987b20651fa58cf16953d1f13b36fa635ae3582231145.png)
+[Contexto 8](../../assets/originals/10c6839773661d1ff8141388cf71b681772e69bf2ee5920d3f04406b1a57a16e.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/379812765e0c79aedbb84811b8b3201b8b2f80654a6a09011a4f993cff4f755f.png)
+
+```text
+Carlos, [2026.12.23 17:33]
+obrigado Sr Alexey 
+Deus Abençoe 
+melhor Gestor do ano
+
+Paula Ferreira, [2026.12.23 17:33]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 17:33]
+[ Foto ]
+
+TIMI, [2026.12.23 17:34]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:34]
+🎉 Parabéns calorosos ao excelente parceiro Dario, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que todos tomem o Dario como exemplo, ajam proativamente, liderem a equipa a crescer em conjunto e criem com ações concretas os seus próprios resultados brilhantes!
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+Fatima Carvalho, [2026.12.23 18:06]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/10c6839773661d1ff8141388cf71b681772e69bf2ee5920d3f04406b1a57a16e.png)
+[Contexto 2](../../assets/originals/2139c4f0d6ab9901dd7f903f9101b8a303fcde9da2b896a5e0585ba18e591e3b.png)
+[Contexto 3](../../assets/originals/42e24209eb58bf8899b2986a96141d766fa01b6b8970696ac2026b0371e5a829.png)
+[Contexto 4](../../assets/originals/8978ce714e64846874e2cb6fe1e69b1f85bf7379b918801a342725c00c718a06.png)
+[Contexto 5](../../assets/originals/5d875abb8146e445e67d5e7efc1cbdc976092f0381aa9ebc59eb2d7c1d479e13.png)
+[Contexto 6](../../assets/originals/b9c85fe4e7873f7c03e605df1c5435e5ea8a19caa1d0df8b873dab2f9b55bc63.png)
+[Contexto 7](../../assets/originals/61e0a45f0c7b949d2b8f23bba25fe1485706a3b136969aedf245650d4ffdb1f4.png)
+[Contexto 8](../../assets/originals/379812765e0c79aedbb84811b8b3201b8b2f80654a6a09011a4f993cff4f755f.png)
+
