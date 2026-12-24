@@ -14277,3 +14277,245 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4a28050a9b4182c85ad7b0aaa372f0715749f064a219972714b6a20ceb1b6018.png)
 [Contexto 8](../../assets/originals/c486e536791f3f4d75d95f4807e371d8cc05e5bc16f5cf0e99440a8c385c8f06.png)
 
+## Bloco 259
+
+[Imagem de contexto](../../assets/originals/6316469a1561e910516e20ae17740df7aef27dc6609770b5eda3c94cdb8be2a7.png)
+
+```text
+Alexandra Joaquim, [2026.12.23 16:03]
+Com certeza
+
+Alessandra Pereira, [2026.12.23 16:03]
+sim
+
+Frank, [2026.12.23 16:03]
+🆗
+
+nunes, [2026.12.23 16:03]
+óbvio
+
+Rafaela Gonçalves, [2026.12.23 16:03]
+sim
+
+Iolanda V., [2026.12.23 16:03]
+sim
+
+ANELIZA RODRIGUES, [2026.12.23 16:03]
+Claro
+
+steve, [2026.12.23 16:03]
+SIM
+
+Azorianguy, [2026.12.23 16:03]
+sim
+
+juh, [2026.12.23 16:03]
+simm
+
+Saira, [2026.12.23 16:03]
+por supuesto
+
+nuñez, [2026.12.23 16:03]
+sim
+
+Lavres, [2026.12.23 16:03]
+sim
+
+Vaneide, [2026.12.23 16:03]
+claro
+
+marylene, [2026.12.23 16:03]
+sim
+
+mazoni, [2026.12.23 16:03]
+Sim
+
+Ana Petrucci, [2026.12.23 16:03]
+claro
+
+Lubov, [2026.12.23 16:03]
+sim
+
+E Neto, [2026.12.23 16:03]
+claro
+
+Gama, [2026.12.23 16:03]
+sim com certeza
+
+barata, [2026.12.23 16:03]
+Sim
+
+Gaspar, [2026.12.23 16:03]
+sim
+
+Anderson, [2026.12.23 16:03]
+[ Foto ]
+
+MayaCesar, [2026.12.23 16:03]
+epa e claro quw sim
+
+Amadeu, [2026.12.23 16:03]
+certo 👏🏻
+
+camelia, [2026.12.23 16:03]
+sim
+
+Anderson, [2026.12.23 16:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c486e536791f3f4d75d95f4807e371d8cc05e5bc16f5cf0e99440a8c385c8f06.png)
+[Contexto 2](../../assets/originals/67736b2378c8d617ca2c2d2becfe9fada1ea881c1eb87ceed154c64e671d06d8.png)
+[Contexto 3](../../assets/originals/ee2fb98006ac080b84c4905ea97386c72a99a908eb0208e2f983420ebfa62444.png)
+[Contexto 4](../../assets/originals/a8194dd6fee41a42cc409b3de1388e783468abdddc0d8065d2fb872dced408ae.png)
+[Contexto 5](../../assets/originals/652165b18902eb44ea79867a3f08a402b73096f43d1b239a6590c4c331f0fe6f.png)
+[Contexto 6](../../assets/originals/6903a83a010cd17982972d7884c188e7f9590f6de1d650ddd5954e37b1705d57.png)
+[Contexto 7](../../assets/originals/d48ec863363f231ca91f19e1463b8d72d80afd020a9777361bf2143e3868f24b.png)
+[Contexto 8](../../assets/originals/6316469a1561e910516e20ae17740df7aef27dc6609770b5eda3c94cdb8be2a7.png)
+
+## Bloco 260
+
+[Imagem de contexto](../../assets/originals/9a4a11f918d8d0f306eb798d08f78e810e2267c89e19041dd00d83d386404d67.png)
+
+```text
+TIMI, [2026.12.23 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Amadeu, [2026.12.23 16:00]
+presente
+
+Tortosa, [2026.12.23 16:01]
+buenas tardes 🇪🇸💚
+
+TIMI, [2026.12.23 16:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+TIMI, [2026.12.23 16:01]
+🎄 Caros parceiros, o Natal está quase a chegar; como planeiam passar esta época festiva tão acolhedora e significativa?
+
+jhenifer, [2026.12.23 16:02]
+Sim
+
+Tortosa, [2026.12.23 16:02]
+en familia 💚
+
+Iwurgue, [2026.12.23 16:02]
+com família
+
+Fernandes, [2026.12.23 16:02]
+Com a família
+
+Ana pimpão, [2026.12.23 16:02]
+sim
+
+Edgar, [2026.12.23 16:02]
+sim
+
+ANELIZA RODRIGUES, [2026.12.23 16:02]
+Trabalhando
+
+MJ Pires, [2026.12.23 16:02]
+em família
+
+Marianne Leal, [2026.12.23 16:02]
+Estarei trabalhando 🥲
+
+Sónia Leal assistente, [2026.12.23 16:02]
+Sim
+
+Alexandra Joaquim, [2026.12.23 16:02]
+Com a família
+
+Braz, [2026.12.23 16:02]
+familia
+
+Rosi Bolinos, [2026.12.23 16:02]
+Familia
+
+Gil Guimarães, [2026.12.23 16:02]
+Familia
+
+Raquel Raimundo, [2026.12.23 16:02]
+Com a família
+
+TIMI, [2026.12.23 16:02]
+Na verdade, posso sugerir que, no Natal, enviem um voto de bons desejos aos vossos familiares e amigos, ou convidem alguns amigos para desfrutarem juntos de um jantar acolhedor.
+
+TIMI, [2026.12.23 16:02]
+Então, se as despesas destas atividades puderem ser suportadas pela TIMI, estão dispostos a organizar uma atividade vós próprios?
+
+Fabiano, [2026.12.23 16:03]
+sim
+
+Angie, [2026.12.23 16:03]
+Sim
+
+Tortosa, [2026.12.23 16:03]
+por supuesto
+
+Ana pimpão, [2026.12.23 16:03]
+sim
+
+Ramon sousa, [2026.12.23 16:03]
+sim
+
+Infante, [2026.12.23 16:03]
+claro
+
+nunes, [2026.12.23 16:03]
+sim
+
+Dayanne H Silva, [2026.12.23 16:03]
+Sim
+
+María, [2026.12.23 16:03]
+sim
+
+Francisco, [2026.12.23 16:03]
+sim
+
+Alexandra Joaquim, [2026.12.23 16:03]
+Com certeza
+
+Alessandra Pereira, [2026.12.23 16:03]
+sim
+
+Frank, [2026.12.23 16:03]
+🆗
+
+nunes, [2026.12.23 16:03]
+óbvio
+
+Rafaela Gonçalves, [2026.12.23 16:03]
+sim
+
+Iolanda V., [2026.12.23 16:03]
+sim
+
+ANELIZA RODRIGUES, [2026.12.23 16:03]
+Claro
+
+steve, [2026.12.23 16:03]
+SIM
+
+Azorianguy, [2026.12.23 16:03]
+sim
+
+juh, [2026.12.23 16:03]
+simm
+
+Saira, [2026.12.23 16:03]
+por supuesto
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4605f75ece7252823c754e536ff7f2146a1a76939baf5caa1fb7ad0d5ba5c986.png)
+[Contexto 2](../../assets/originals/e717c3ecd3bc1142f84eb0b9dbd0408dbdd5108b87d2c911047c7a4c27f4a698.png)
+[Contexto 3](../../assets/originals/5ceb345410f7c56deed8e84eb5c45f0cea45722513da30bc20178717edefc851.png)
+[Contexto 4](../../assets/originals/de1c75e57af0f058795a92c212613ba21e536ee2ae5d7a66ecc598f5289ec1b3.png)
+[Contexto 5](../../assets/originals/7ab4b39dc11cf1b81134f86ac405191173d6244e89ed299ad91eb64d1888e569.png)
+[Contexto 6](../../assets/originals/c25fed4a18602d9161cc9ffec1bbde037f9e9a243ca275b8dab6e78c0b9970b8.png)
+[Contexto 7](../../assets/originals/112182b292453c1de6c8b5f265fe5de5b74c1556939fdad58aeae7a29d3272d1.png)
+[Contexto 8](../../assets/originals/9a4a11f918d8d0f306eb798d08f78e810e2267c89e19041dd00d83d386404d67.png)
+
