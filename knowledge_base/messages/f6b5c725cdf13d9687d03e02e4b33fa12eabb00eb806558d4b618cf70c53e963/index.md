@@ -10568,3 +10568,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fc00e1d32f1290493296d40b8ba00455791e351cb060b79de59de4077c58cace.png)
 [Contexto 8](../../assets/originals/7e0d3ab6112552e08263aa373e0fe32159da97f5d9c37e628aaab71e7d1595bd.png)
 
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/a0c6a0ebff0785c3aa6064fa9f21fb5e7ca0eff11ab5d02762725460a7ef6942.png)
+
+```text
+fil4u, [2026.12.23 18:25]
+[ Vídeo ]
+
+M、aA, [2026.12.23 18:26]
+@fil4u É mesmo um vídeo divertido kkkk 😁👏🏻
+
+Dolores, [2026.12.23 18:30]
+[ Foto ]
+
+Dolores, [2026.12.23 18:30]
+Os presentes de Natal já estão prontos
+
+Duarte, [2026.12.23 18:32]
+Excelente amanhã também tenciono ir comprar presentes de Natal 😁😁
+
+ricardo hernandez, [2026.12.23 18:33]
+hola boa noites a todos
+
+Mariam rivero, [2026.12.23 18:34]
+boa noite
+
+Francisco, [2026.12.23 18:34]
+@ricardo hernandez O administrador já avisou muitas vezes para não enviar mensagens de saudação
+
+Francisco, [2026.12.23 18:35]
+[ Foto ]
+
+Leonardo, [2026.12.23 18:35]
+[ Foto ]
+
+perdomo, [2026.12.23 18:35]
+olaaaa a tofos
+
+TIMI, [2026.12.23 18:37]
+[ Foto ]
+
+TIMI, [2026.12.23 18:37]
+🎄 Nesta época cheia de amor e bênçãos, a TIMI espera que cada parceiro possa levar uma surpresa aos amigos que vos rodeiam.
+
+💐 Preparem antecipadamente a lista de amigos a quem querem oferecer presentes e contactem proativamente o vosso gestor para solicitar a verba para os presentes de Natal.
+
+❤️ Façam de um pequeno presente uma ponte de amizade, para que mais amigos conheçam a TIMI e sintam o calor da grande família TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e0d3ab6112552e08263aa373e0fe32159da97f5d9c37e628aaab71e7d1595bd.png)
+[Contexto 2](../../assets/originals/dc74e28af3edc86d2f44ca092b98358111c28beb0b7a62ccaa45c6993767d4fb.png)
+[Contexto 3](../../assets/originals/732729736d71e940937b914f144e63af115e09ee84cde694073396b38f547c02.png)
+[Contexto 4](../../assets/originals/554b712f2718fdcf9eac0dc7033b1ab264113e94268e8705b01d863ca2a2b857.png)
+[Contexto 5](../../assets/originals/bc9a413b3215ee6b447972742bc307097c7be3fd2924e6856ba1d2951a4a1739.png)
+[Contexto 6](../../assets/originals/4d008b5abe3b9e6621f47c7b1e897ccd765525dd4be2a097d52755a34c30ab10.png)
+[Contexto 7](../../assets/originals/714224cc1c0b3cbaf994d8aec3bb59458ce34cae6b138eeddbac70457b2ec7bc.png)
+[Contexto 8](../../assets/originals/a0c6a0ebff0785c3aa6064fa9f21fb5e7ca0eff11ab5d02762725460a7ef6942.png)
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/8d536933240f931b19f63684d6e315ccbf8043c6b8dd9262c3f40e337cbf52ed.png)
+
+```text
+Francisco, [2026.12.23 18:21]
+O código da noite só é divulgado às 19 horas
+
+Francisco, [2026.12.23 18:21]
+[ Foto ]
+
+silva, [2026.12.23 18:22]
+Pois é obrigado😃
+
+Francisco, [2026.12.23 18:22]
+Olá a todos! 👋😊
+Sou o Francisco 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97.5 USDT
+💵 Recompensa do gestor: 100 USDT
+Total acumulado: 195+97.5+100=392.5
+
+Os meus dois amigos receberam 5 dias de direito de utilização T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Francisco, [2026.12.23 18:23]
+👏🏻👏🏻
+
+TIMI, [2026.12.23 18:25]
+[ Vídeo ]
+
+TIMI, [2026.12.23 18:25]
+🎉🎉🎉A excelente agente Cintia, do Porto, obteve o apoio do gestor James, assumiu a gestão de um Centro de Experiência e recebeu 12000 USDT de verba para o Centro de Experiência.
+
+Aguardamos juntos com expectativa a inauguração, o mais breve possível, do Centro de Experiência do Porto!
+
+Esperamos que mais parceiros acompanhem ativamente e participem nas atividades seguintes, para impulsionar em conjunto o desenvolvimento da equipa e dar a conhecer a TIMI a mais pessoas, experimentando a mobilidade verde!
+
+fil4u, [2026.12.23 18:25]
+[ Vídeo ]
+
+M、aA, [2026.12.23 18:26]
+@fil4u É mesmo um vídeo divertido kkkk 😁👏🏻
+
+Dolores, [2026.12.23 18:30]
+[ Foto ]
+
+Dolores, [2026.12.23 18:30]
+Os presentes de Natal já estão prontos
+
+Duarte, [2026.12.23 18:32]
+Excelente amanhã também tenciono ir comprar presentes de Natal 😁😁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a0c6a0ebff0785c3aa6064fa9f21fb5e7ca0eff11ab5d02762725460a7ef6942.png)
+[Contexto 2](../../assets/originals/e4ad4c92213a3903525643245a5a23acc95974a240e5b024f61a2ecd8a74b658.png)
+[Contexto 3](../../assets/originals/3b1904ec61d8aba68c2c4e1faf10f3db2d673b179d997b00d2a88bbd63250389.png)
+[Contexto 4](../../assets/originals/4e069f9a2571b1dbc19d4c086ce7353a9422080623abe98a8a6384162ba9d315.png)
+[Contexto 5](../../assets/originals/dfdc1905820ae67b9399f15a338ffda0c59f3d1b8847f94389cb6e9d462475f2.png)
+[Contexto 6](../../assets/originals/3c60409ec057b1680e57f36a92c4d6426d5c9156389bab9d780cc0291e954ca9.png)
+[Contexto 7](../../assets/originals/522d3ed04f4e92228a3521596a139d67439a8a1553d1b5ad97f4669d80e18b70.png)
+[Contexto 8](../../assets/originals/8d536933240f931b19f63684d6e315ccbf8043c6b8dd9262c3f40e337cbf52ed.png)
+
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/8ebab511ff48ae9a3abc2bd6bfb2024f0534f056f560a430a1269bdf635c1c87.png)
+
+```text
+Thiago lima, [2026.12.23 18:17]
+Hoje me tornei Agente Júnior, ao recrutar meu terceiro L1.
+E como recompensa recebi 80 usdt de promoção, e mais 150 usdt por ter alcançado 50% da Equipe S
+
+Obrigada Theodore, seguimos crescendo!
+
+Francisco, [2026.12.23 18:18]
+[ Foto ]
+
+Francisco, [2026.12.23 18:18]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Tatiane, [2026.12.23 18:20]
+[ Foto ]
+
+silva, [2026.12.23 18:21]
+Boa tarde, já saiu o codico da tarde?
+
+Francisco, [2026.12.23 18:21]
+O código da noite só é divulgado às 19 horas
+
+Francisco, [2026.12.23 18:21]
+[ Foto ]
+
+silva, [2026.12.23 18:22]
+Pois é obrigado😃
+
+Francisco, [2026.12.23 18:22]
+Olá a todos! 👋😊
+Sou o Francisco 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97.5 USDT
+💵 Recompensa do gestor: 100 USDT
+Total acumulado: 195+97.5+100=392.5
+
+Os meus dois amigos receberam 5 dias de direito de utilização T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d536933240f931b19f63684d6e315ccbf8043c6b8dd9262c3f40e337cbf52ed.png)
+[Contexto 2](../../assets/originals/7c87d95dc9360d87d170d3df0ac9d632d9c8291e15df708659627674a51aff9e.png)
+[Contexto 3](../../assets/originals/5d5cd2e861d289550edcbe54531f8eafe93bba0bd780bd16fe1f548b2ecb1be2.png)
+[Contexto 4](../../assets/originals/ca09cce4272a09c5eef0576b7352c3521855b37751c747433ed0e6e657bbbeaa.png)
+[Contexto 5](../../assets/originals/c54ec12f3e091c497c3d024199beccd65353b85830f702678d262182c935253f.png)
+[Contexto 6](../../assets/originals/2032b27d6ff59576c79dd826d06f56d0a98eccfe803a94eb12911b1a80dacc06.png)
+[Contexto 7](../../assets/originals/8100ac0df58a1afe19b39198a7f7cf68e624814d3cb1ed183e9cbd77d91cd6cc.png)
+[Contexto 8](../../assets/originals/8ebab511ff48ae9a3abc2bd6bfb2024f0534f056f560a430a1269bdf635c1c87.png)
+
