@@ -9907,3 +9907,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bab63a7d319a14c51e54fca149aac8b196097be29305a6c8095adacdc6d359b2.png)
 [Contexto 8](../../assets/originals/3a222d871100c51dc665bffa0669ad6591801052548aed176637ec8d441c5663.png)
 
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/0a408df39b2ec5ad33f64c0216af74d671d066f985537151c7ba96f9063057f0.png)
+
+```text
+Eduardo, [2026.12.23 19:23]
+[ Foto ]
+
+Aguilar, [2026.12.23 19:24]
+[ Foto ]
+
+elizangela luz, [2026.12.23 19:24]
+Apoiamos o James Vick o melhor gestor da atualidade 🙌
+
+Anna, [2026.12.23 19:24]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 19:24]
+[ Vídeo ]
+
+Pedro Bureman, [2026.12.23 19:25]
+Olá a todos, sou o Pedro.
+
+Anteriormente, a minha equipa tinha apenas 2 membros. Hoje, consegui recrutar o terceiro membro e fui promovido a Agente Júnior S Elite.
+
+Comissão de recrutamento: 84 USDT\
+Prémio de promoção a Agente Júnior: 80 USDT\
+Prémio de S Elite Júnior: 150 USDT
+
+💰 Total de prémios recebidos: 314 USDT!
+
+Obrigado ao gerente Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+alan, [2026.12.23 19:26]
+[ Foto ]
+
+Jose Oliveira, [2026.12.23 19:26]
+Boa Tarde
+
+Francisco, [2026.12.23 19:26]
+boa noite
+
+Ana pimpão, [2026.12.23 19:26]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a222d871100c51dc665bffa0669ad6591801052548aed176637ec8d441c5663.png)
+[Contexto 2](../../assets/originals/402358eda30bad856365223638b4964a9f25794fdf1efbbb136fbe4e459764e2.png)
+[Contexto 3](../../assets/originals/a455140a337258420d62ea386e9bb7e6b2a03bbc0f31bd2d08505603f52c0ca0.png)
+[Contexto 4](../../assets/originals/5004fc8965370e0f8ef9617f96ec09938a358045f73025c322d5d3d3a58056ef.png)
+[Contexto 5](../../assets/originals/1814ec38ac519cffed1957789b5d97780d8db2855820861d6dce9c8843a515d4.png)
+[Contexto 6](../../assets/originals/56d6951d9774106bd6bccc97854d9f12e3eecb993e1c32f3dd4f4f224088a320.png)
+[Contexto 7](../../assets/originals/7e7d2ca8ecbed822bf2ebe2f9a3338009dc243d49bb3082eed8d0433209a62b4.png)
+[Contexto 8](../../assets/originals/0a408df39b2ec5ad33f64c0216af74d671d066f985537151c7ba96f9063057f0.png)
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/05366e8985588a959fa43886b47122da49f49e500759d27b185b16428121ca5b.png)
+
+```text
+Hélder, [2026.12.23 19:22]
+[ Foto ]
+
+Mendonca, [2026.12.23 19:22]
+Apoiamos o Theodore como melhor gestor 2026...
+
+Hélder, [2026.12.23 19:23]
+Obrigado á TIMI e ao meu gestor Theodore, Prendas prontas para entrega e reembolso recebido.
+Bom Natal a todos
+
+ira, [2026.12.23 19:23]
+[ Foto ]
+
+Heverton, [2026.12.23 19:23]
+💪
+
+Anna, [2026.12.23 19:23]
+[ Arquivo : video-a2559601455d2152044125246d6c09cd-V.mp4 ]
+
+Eduardo, [2026.12.23 19:23]
+[ Foto ]
+
+Aguilar, [2026.12.23 19:24]
+[ Foto ]
+
+elizangela luz, [2026.12.23 19:24]
+Apoiamos o James Vick o melhor gestor da atualidade 🙌
+
+Anna, [2026.12.23 19:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a408df39b2ec5ad33f64c0216af74d671d066f985537151c7ba96f9063057f0.png)
+[Contexto 2](../../assets/originals/8e32e0ac26e6ca82d487e24f7e5bc4a3bd1c1e745fd4335b3014985f165bd5ec.png)
+[Contexto 3](../../assets/originals/a441a186a29e88cf05de88ff0396d5497aa4231c603e9270732594ca0f18257f.png)
+[Contexto 4](../../assets/originals/596cd646c817fbc5f12226161bf5a245aeeec81e605d79a923eb63373b1bd736.png)
+[Contexto 5](../../assets/originals/a98c92829eb9eedeb2f9d9d2c716f08c0163add286eca11f7d3eb95cf6cbd703.png)
+[Contexto 6](../../assets/originals/2b597ff99227a76e19c09f1316edb5825806bd7a6a48816d53ef0a735fe61e9a.png)
+[Contexto 7](../../assets/originals/d8dd0e75a3b0962e933d475c80fa166c189f83628ba19acf0fee04ee5c91922d.png)
+[Contexto 8](../../assets/originals/05366e8985588a959fa43886b47122da49f49e500759d27b185b16428121ca5b.png)
+
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/59830342532b1f77e11ca3e7b4b6c150ea617da9f4a6979031a89c9ea5587a3a.png)
+
+```text
+Anna, [2026.12.23 19:22]
+[ Foto ]
+
+Rodrigo, [2026.12.23 19:22]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Antonio, [2026.12.23 19:22]
+boa noite
+
+Anna, [2026.12.23 19:22]
+[ Arquivo : video-7b02149705ffeabb59394bcea7542d49-V.mp4 ]
+
+Hélder, [2026.12.23 19:22]
+[ Foto ]
+
+Hélder, [2026.12.23 19:22]
+[ Foto ]
+
+Mendonca, [2026.12.23 19:22]
+Apoiamos o Theodore como melhor gestor 2026...
+
+Hélder, [2026.12.23 19:23]
+Obrigado á TIMI e ao meu gestor Theodore, Prendas prontas para entrega e reembolso recebido.
+Bom Natal a todos
+
+ira, [2026.12.23 19:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05366e8985588a959fa43886b47122da49f49e500759d27b185b16428121ca5b.png)
+[Contexto 2](../../assets/originals/df5e5e9d7d91638f6a8f1ca2db58aeb57cb858bae2264a7fd69181a96ac4bfb1.png)
+[Contexto 3](../../assets/originals/b0a645dc6ed46b6e18785c61a2fdf4f6e7ed8b2c983f9a9f972a092381d22897.png)
+[Contexto 4](../../assets/originals/431e713ac21a86bc8469ca364aae948cd94aca73ee99d59f4e9f8e28fa722be4.png)
+[Contexto 5](../../assets/originals/b1e2372a472f5e3df820c0b8b02739074c66b6a7a5794fb7ecb13c3d4ae0a171.png)
+[Contexto 6](../../assets/originals/6bf589f4516ebcf803e0dab4265d8e8a88982c1127f6a7895f0b6c8aaa476839.png)
+[Contexto 7](../../assets/originals/6ce53a5e701de7bf808c765ee6eea29655bb7ca288cc2b8e435e638f4972d078.png)
+[Contexto 8](../../assets/originals/59830342532b1f77e11ca3e7b4b6c150ea617da9f4a6979031a89c9ea5587a3a.png)
+
