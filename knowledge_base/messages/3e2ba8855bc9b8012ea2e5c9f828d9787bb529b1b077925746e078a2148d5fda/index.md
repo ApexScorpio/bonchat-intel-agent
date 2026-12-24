@@ -3962,3 +3962,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/27bccbdb80a65004a21b8c638769fff5c45f24f48017fd0d4b5367b9a827cd50.png)
 [Contexto 8](../../assets/originals/592156e5ee1f213ba97bb64ae4ebd5cd2e2e3f8647ca26496018fd96a923a6cc.png)
 
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/faecc740bb3be78ba1e692f8201c31bf4a60599817b59ddde6bc7bba7f47a0c9.png)
+
+```text
+Denis Cabral, [2026.12.23 18:34]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Denis Cabral, [2026.12.23 18:34]
+Se forem organizar um jantar tenham atenção ao número de pessoas que convidam e á porção por pessoa.
+Se possível peçam fatura em separado das restantes compras para casa 🙏🙏
+Se tiverem alguma dúvida por favor perguntem, estamos aqui para vos ajudar.
+
+Silvia Marjineanu, [2026.12.23 18:35]
+[ Foto ]
+
+Leonardo, [2026.12.23 18:37]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.23 18:37]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.23 18:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/592156e5ee1f213ba97bb64ae4ebd5cd2e2e3f8647ca26496018fd96a923a6cc.png)
+[Contexto 2](../../assets/originals/a9f64dca9d5252f44e6d44e597445b217f2b965c380fbc690fbeb7beddfd0ab3.png)
+[Contexto 3](../../assets/originals/de219ac2aed829e98b8b172f61d6f92e669ac58bdc8f4657f6b66741c211bc55.png)
+[Contexto 4](../../assets/originals/ab107b55c9efc53a551c1ea88ea4594ac2f136a2906a23f0f42245ed315aceb4.png)
+[Contexto 5](../../assets/originals/8797b9852a1d18c86ae0350ea65d67d5223fd3a37ffd9548b47d4cac6daaea0f.png)
+[Contexto 6](../../assets/originals/eb42d3b465735a4031eca85c3581f98a9b831c6ea80308c140259f7c71b64e57.png)
+[Contexto 7](../../assets/originals/eaffcbd8cc36c4291a63b7e4ad714a8ad880c59f6baa3256037098042066cc5d.png)
+[Contexto 8](../../assets/originals/faecc740bb3be78ba1e692f8201c31bf4a60599817b59ddde6bc7bba7f47a0c9.png)
+
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/efbc825e176acbbb394ab4b93eeef5a924f9c13b10c8a4c1b478f3eaa4b6fdf6.png)
+
+```text
+Olga, [2026.12.23 18:27]
+[ Foto ]
+
+Olga, [2026.12.23 18:28]
+Obrigada, Teodoro, pelo reembolso dos presentes de Natal.
+
+Odália, [2026.12.23 18:30]
+Olá a todos
+
+Carlos Reis, [2026.12.23 18:32]
+[ Foto ]
+
+Odália, [2026.12.23 18:33]
+Olá cintia parabéns tudo de bom para você e muito sucesso
+
+Carlos Reis, [2026.12.23 18:33]
+Boa noite pessoal já comprei os presentes de Natal para oferecer e já tenho o reembolso em conta de 41usd vamos lá divulgar este grande nome que é a TIMI
+
+Denis Cabral, [2026.12.23 18:34]
+[ Foto ]
+
+Denis Cabral, [2026.12.23 18:34]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Denis Cabral, [2026.12.23 18:34]
+Se forem organizar um jantar tenham atenção ao número de pessoas que convidam e á porção por pessoa.
+Se possível peçam fatura em separado das restantes compras para casa 🙏🙏
+Se tiverem alguma dúvida por favor perguntem, estamos aqui para vos ajudar.
+
+Silvia Marjineanu, [2026.12.23 18:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/faecc740bb3be78ba1e692f8201c31bf4a60599817b59ddde6bc7bba7f47a0c9.png)
+[Contexto 2](../../assets/originals/73fd53be75d8b597056324ad1d2bf283eb459648243ea615a7d7beb665e447ab.png)
+[Contexto 3](../../assets/originals/8227f1b27bb2a4fc5090891c9533d49646ed6a41166d0173912e0ccf32ed4246.png)
+[Contexto 4](../../assets/originals/5afbbfe4c2ed1785235f8cd3aba42603a4d5f1a927f83568381ecbbce9ec7015.png)
+[Contexto 5](../../assets/originals/55516b1409466dcb5a24da023960a12633a6c692109f484561f7efa494355232.png)
+[Contexto 6](../../assets/originals/d1676b65c2449a079e1c11d286d07b6aac5c8fa550ff32ff48a9a3008b549fa7.png)
+[Contexto 7](../../assets/originals/711eaa7bde1ef44d7fb86fe0514a1eedcb2233264e4413896b8cf5c094ca3c47.png)
+[Contexto 8](../../assets/originals/efbc825e176acbbb394ab4b93eeef5a924f9c13b10c8a4c1b478f3eaa4b6fdf6.png)
+
