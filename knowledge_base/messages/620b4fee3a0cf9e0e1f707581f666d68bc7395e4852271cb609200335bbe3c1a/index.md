@@ -18478,3 +18478,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b74567b40a6d6f812f783d90713bc0c1f523bfd04789f37a7ca3990a4618fc14.png)
 [Contexto 8](../../assets/originals/1580023627087b5bd45ec75359cf2e05ae2c8a40ff8af1ead8fba012232c2104.png)
 
+## Bloco 337
+
+[Imagem de contexto](../../assets/originals/aaaa2414d00baeaebb5075e26b147afb1cfa6be70ec041b6f126ac1774029140.png)
+
+```text
+Wayne, [2026.12.23 12:54]
+[ Foto ]
+
+Simon Gerard, [2026.12.23 12:54]
+bom dia
+
+Manuel 👑, [2026.12.23 12:55]
+oiiii
+
+Rutinha, [2026.12.23 12:55]
+Bom dia
+
+Sónia Leal assistente, [2026.12.23 12:55]
+[ Foto ]
+
+Pereira, [2026.12.23 12:55]
+Olá a todos! Sou a Paula.
+
+Hoje, consegui ajudar o meu colega de equipa José a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Lainam, [2026.12.23 12:56]
+[ Foto ]
+
+Lainam, [2026.12.23 12:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8219b207014a4d89f1a94f290969c1bdcf3da7e6c064987c7515a20f1dc092a.png)
+[Contexto 2](../../assets/originals/f3d99220fecd08b27f8b416e965922e7467814641cf68dfde6fb1242c75d0a1d.png)
+[Contexto 3](../../assets/originals/8c6180c983422a6428eee572f95b54e3868b124793666e9852bc78940c5d0f62.png)
+[Contexto 4](../../assets/originals/b95a8b35ec55c7c23c169c8f0804c39b9b44ca5a937136eec4e2d72826b9b6a4.png)
+[Contexto 5](../../assets/originals/db3b44e66b24dd7060599807d6da67cee666d9d2a63fbdfa164955a27b035927.png)
+[Contexto 6](../../assets/originals/ec165e2155330cbb56383510a8e0559d08c224d992bff054e739bf87a1df3936.png)
+[Contexto 7](../../assets/originals/9680275816af0f79a8bb66de7741d5131438c64f646d67023d75625a6d81f859.png)
+[Contexto 8](../../assets/originals/aaaa2414d00baeaebb5075e26b147afb1cfa6be70ec041b6f126ac1774029140.png)
+
+## Bloco 338
+
+[Imagem de contexto](../../assets/originals/5264c15da16256ea113f2b7d8fbfbd7d9249f34518af6c8b0e56a0acbfba7b4e.png)
+
+```text
+Lana, [2026.12.23 12:49]
+[ Foto ]
+
+Jose, [2026.12.23 12:52]
+Olá a todos! Sou a José.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 562.5 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Michael Conrado, [2026.12.23 12:52]
+[ Foto ]
+
+Natalia, [2026.12.23 12:53]
+[ Foto ]
+
+Wayne, [2026.12.23 12:54]
+[ Foto ]
+
+Simon Gerard, [2026.12.23 12:54]
+bom dia
+
+Manuel 👑, [2026.12.23 12:55]
+oiiii
+
+Rutinha, [2026.12.23 12:55]
+Bom dia
+
+Sónia Leal assistente, [2026.12.23 12:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a097f8747839c0db52f0b18e18628bbf36691edc66f666785613fcebac8ddecc.png)
+[Contexto 2](../../assets/originals/2a78ea9224dbd0a24bdaace6ea2f20f125607a7d63b3c70e7d9f87ef67d2b4d9.png)
+[Contexto 3](../../assets/originals/031f6cc5e2cb8f412c42451b87e66cbbb3216ee5a8e7fd716377fff0a5476610.png)
+[Contexto 4](../../assets/originals/b4027ee4c3876eaa74f2718cb7de9a1154709a0b1e93b8102d58f63eab46fe6e.png)
+[Contexto 5](../../assets/originals/0769cbcc3008b8571d2821fdf2c64f238bc3681ed5dbb429b1b2d3218dd67e31.png)
+[Contexto 6](../../assets/originals/f7eee6faec98c1ffccd596c64d4e2b995a97d0f15e45801c3939165fe50b5369.png)
+[Contexto 7](../../assets/originals/0f5da8883c201dcea3bb193aaeccecb1ab3fbbf82f20632b58dbc7cdf8d3e610.png)
+[Contexto 8](../../assets/originals/5264c15da16256ea113f2b7d8fbfbd7d9249f34518af6c8b0e56a0acbfba7b4e.png)
+
