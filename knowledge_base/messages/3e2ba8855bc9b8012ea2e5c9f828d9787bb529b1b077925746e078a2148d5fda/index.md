@@ -6917,3 +6917,183 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e2b802b6903e35c9952d66c1f9fe9a074ee2547af2aac7b19e300a95f78a05dd.png)
 [Contexto 8](../../assets/originals/a8623b4936f68ce978479311466acbb2d0e02a86b7fadf89ffeba92f83daf2bb.png)
 
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/6fe6fc93ad0cc88f65122b78d3dbb8ae5fda427817b4a38400df82b2623c421c.png)
+
+```text
+Pedro Valente, [2026.12.23 12:15]
+[ Foto ]
+
+Alves, [2026.12.23 12:21]
+Um muito bom dia 🎅
+
+Fabiana, [2026.12.23 12:25]
+[ Foto ]
+
+Fabiana, [2026.12.23 12:25]
+Sou a Fabiana e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202.5 USDT
+
+O meu amigo recebeu o direito de utilização do dispositivo T6 durante 7 dias: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+TIMI, [2026.12.23 12:27]
+[ Vídeo ]
+
+TIMI, [2026.12.23 12:27]
+🔥🔥🔥O excelente parceiro Miguel partilha: ao juntar-se à TIMI há 33 dias, já recebeu um levantamento de 1500 USDT, e atualmente a conta ainda tem 3528 USDT.
+
+Soarez, [2026.12.23 12:29]
+bom dia. sou filipe e sou novo na timi
+entrei a convite. boas festas
+
+santos, [2026.12.23 12:31]
+bom dia hoje não tem código
+
+lança, [2026.12.23 12:33]
+Bom dia sai no grupo 08, o código é 573854
+
+Dulce, [2026.12.23 12:36]
+Sou a Dulce e hoje solicitei ao meu gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é definitivamente possível concretizá-lo.
+
+Número de elementos da equipa: 4 pessoas
+Objetivo do desafio: 40 pessoas
+Duração do desafio: 30 dias
+Recompensa do desafio: 2500 USDT
+
+Espero, através da minha própria ação, completar o desafio e receber a recompensa, e também espero motivar a equipa a progredir em conjunto e a crescer juntos.
+
+Andreia, [2026.12.23 12:44]
+[ Foto ]
+
+Andreia, [2026.12.23 12:44]
+Queremos agradecer à TIMI e ao Theodore por este gesto tão bonito e especial.
+
+A oferta destas prendinhas aos elementos da equipa é muito mais do que um presente. É uma demonstração de carinho, união e reconhecimento por todos aqueles que fazem parte deste caminho.
+
+É também uma forma de nos permitir dar a conhecer esta empresa magnífica, partilhando com os nossos familiares e amigos não só estas lembranças, mas também a alegria e o orgulho de fazer parte desta equipa.
+
+Porque valorizar quem caminha connosco é também valorizar as pessoas que fazem parte da nossa vida.
+
+Obrigada, TIMI, e obrigada, Theodore, pelo apoio, pela atenção e por esta iniciativa tão especial.
+
+Um Feliz Natal para todos! ❤️🎁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8623b4936f68ce978479311466acbb2d0e02a86b7fadf89ffeba92f83daf2bb.png)
+[Contexto 2](../../assets/originals/decbf1a3e39fcdacba4cfdfcabdd5fede6c44c326f346d697668415adb069580.png)
+[Contexto 3](../../assets/originals/78be9887e957999d75541e19a87567e10c4bc3576b7e0b4ca23af9b01a47c55e.png)
+[Contexto 4](../../assets/originals/04eecb24df59832c14e0d810ce3e903919045c141b6ba8d8be32fcae6ada9293.png)
+[Contexto 5](../../assets/originals/bcdeddd0a7311f57044607708fa8cd3da05a91a10eb3d716465385319e933034.png)
+[Contexto 6](../../assets/originals/f5cba816c6d5adf38cdf83d24cce46492b506fdfb0066b23302bfb895c2b03c9.png)
+[Contexto 7](../../assets/originals/6d29f461788bc84bfe4b16863ea1b80fcbea0877788303fe52fca48a0763c415.png)
+[Contexto 8](../../assets/originals/6fe6fc93ad0cc88f65122b78d3dbb8ae5fda427817b4a38400df82b2623c421c.png)
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/408107f171c3ba7e5878b882542a2feeb04ec5b7af5b1637e905763dcf5bd250.png)
+
+```text
+Pedro Valente, [2026.12.23 12:15]
+[ Foto ]
+
+Pedro Valente, [2026.12.23 12:15]
+[ Foto ]
+
+Pedro Valente, [2026.12.23 12:15]
+Obrigado TIMI pelas oferendas. Vai fazer feliz mais algumas pesoas
+
+Pedro Valente, [2026.12.23 12:15]
+[ Foto ]
+
+Pedro Valente, [2026.12.23 12:15]
+[ Foto ]
+
+Alves, [2026.12.23 12:21]
+Um muito bom dia 🎅
+
+Fabiana, [2026.12.23 12:25]
+[ Foto ]
+
+Fabiana, [2026.12.23 12:25]
+Sou a Fabiana e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202.5 USDT
+
+O meu amigo recebeu o direito de utilização do dispositivo T6 durante 7 dias: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6fe6fc93ad0cc88f65122b78d3dbb8ae5fda427817b4a38400df82b2623c421c.png)
+[Contexto 2](../../assets/originals/dc3166e275435e2aa63ecad3c9ee6c1c01db304a29fd289d1a3195b822fc0b74.png)
+[Contexto 3](../../assets/originals/09343ebfd9733b51098fd07cdd792c5853ba0ee5c7ae9bb57566a9e3457b4193.png)
+[Contexto 4](../../assets/originals/3a14851c878bfb4aeb21e808d71ad7dfff9f8d5623e5c8d1c816539cb836c2b5.png)
+[Contexto 5](../../assets/originals/71f3d2767a4d22b59880001107c3d2a2fc92c9927c584bc45d57bbae8e3b8278.png)
+[Contexto 6](../../assets/originals/0980c048340fe91164b301fa4c86222be365e611e1f6703e92246efe2ee76a20.png)
+[Contexto 7](../../assets/originals/61682546d17d18223ae80cf7fd1183461b171388813950b804b11e7961fe488d.png)
+[Contexto 8](../../assets/originals/408107f171c3ba7e5878b882542a2feeb04ec5b7af5b1637e905763dcf5bd250.png)
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/c3d34382cae8ca66e9d933f10a13ee17d332910ab306192a7e0ae58d2c748762.png)
+
+```text
+correia, [2026.12.23 12:02]
+[ Foto ]
+
+correia, [2026.12.23 12:02]
+Primeiro levantamento feito obrigado Timi
+
+Costa, [2026.12.23 12:02]
+[ Foto ]
+
+Costa, [2026.12.23 12:02]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+diego, [2026.12.23 12:05]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Pedro Valente, [2026.12.23 12:15]
+[ Foto ]
+
+Pedro Valente, [2026.12.23 12:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee546f977dbd7f4e9b0568daafef69943505c2696dbdb0133afe5f9c302dd5bd.png)
+[Contexto 2](../../assets/originals/5fc2b02eafb5b92e4df2de116e5ae406d5f6cb19c33a74f2cd8128e3fd11f737.png)
+[Contexto 3](../../assets/originals/3a803da88b27b6dc55e13fae67a5bf215f132cfe53a29d324dc504b82532c5f1.png)
+[Contexto 4](../../assets/originals/9d31972dda4ed70feb62196ac573eb28f7320d48e6129ac124de9773a5d852b8.png)
+[Contexto 5](../../assets/originals/0690f64d37a252a3516cddd67274cc8d36834857f62a58e626a9591150ca13dc.png)
+[Contexto 6](../../assets/originals/223290e031c0a0c421a18c6fda5589cdd07ba2eafbfbf3f27f2ade97f4108e91.png)
+[Contexto 7](../../assets/originals/87545d0481d7d4c75156ec433f56046ab494525b894f2a5e3d58f47d8148382c.png)
+[Contexto 8](../../assets/originals/c3d34382cae8ca66e9d933f10a13ee17d332910ab306192a7e0ae58d2c748762.png)
+
