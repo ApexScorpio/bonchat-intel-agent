@@ -8925,3 +8925,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f29f675911cde3965353c052711d2f1aa40bda9e21bd3aa9bf2ecdd0d5af1bcf.png)
 [Contexto 8](../../assets/originals/f322065a7ce3b2586ed60579cbcdf657bba43c5e96487177b3f35efc82853c40.png)
 
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/a984d5d377967222f7988dfac4740f9ef765ee44d7fd2a435e5a2014f9916014.png)
+
+```text
+Aliona, [2026.12.23 19:41]
+[ Foto ]
+
+Tiago, [2026.12.23 19:41]
+[ Foto ]
+
+Mikael, [2026.12.23 19:42]
+[ Foto ]
+
+Mendonca, [2026.12.23 19:42]
+https://chatgpt.com/s/m_6b2c2424d38881919fab71073b6a206e
+
+Aliona, [2026.12.23 19:42]
+[ Foto ]
+
+Issac Velozo, [2026.12.23 19:42]
+Presente para a reunião com o Jonathan
+
+Américo Ferreira, [2026.12.23 19:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/031f7e725ea9b2d9a24904aa1fed62b4eeeed93d3048436c8088a15653d5699b.png)
+[Contexto 2](../../assets/originals/46e561320fb557a66cb09ded2b78cd4e4a6b520f80f5468d7b7af517a7a9f4a1.png)
+[Contexto 3](../../assets/originals/bbd7268ca23d551a9d71d095e9de2e17f0ea1b8ff3b897db6034dd736bc5e837.png)
+[Contexto 4](../../assets/originals/2976cc858a83f945882e9d441d7bcb3ba281f817b6bcb19e3b803b97988dcd0b.png)
+[Contexto 5](../../assets/originals/17ab31cf2525bed70b72c483bd6a8eb914549c6cbec0e7e504b908fb6acd6ac9.png)
+[Contexto 6](../../assets/originals/ea4f3c4db8f322340c7b8b57028c030a01c42ba0ddc6d40ef343c532a0f0cf7b.png)
+[Contexto 7](../../assets/originals/f3fe551b66bc1c52720533306beda665fbfdd1acbcce3512b56a2c4989ad5e9d.png)
+[Contexto 8](../../assets/originals/a984d5d377967222f7988dfac4740f9ef765ee44d7fd2a435e5a2014f9916014.png)
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/64eaa79d90f0c8abd54b0b37fab11c00861c6651e1d9b0aa15d69586c53c649f.png)
+
+```text
+João Dias, [2026.12.23 19:40]
+[ Foto ]
+
+vanessa, [2026.12.23 19:41]
+🤗🤗🤝🤝🤝🤗
+
+Celsius, [2026.12.23 19:41]
+[ Foto ]
+
+João Ferreira, [2026.12.23 19:41]
+[ Foto ]
+
+Tiago, [2026.12.23 19:41]
+[ Foto ]
+
+Aliona, [2026.12.23 19:41]
+[ Foto ]
+
+Tiago, [2026.12.23 19:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fcaf0a25d1431d8bde4337b2a2f1b3e8e96478443acbd663bad277fd258c28bd.png)
+[Contexto 2](../../assets/originals/8f103a69ecc160c9ac62402a363acdc539407afdc349090843179ad0116b2cf0.png)
+[Contexto 3](../../assets/originals/6da7610d3492064bd8feda53829f61409069908f01d8b4fdd757ed2a5e97f1c4.png)
+[Contexto 4](../../assets/originals/f9940e192576e54eb43e5f8ee409ddda28d8e3dd80d07da68ed3c007375d4d57.png)
+[Contexto 5](../../assets/originals/167e9ed21d6a58a0ecfc48779d9c861ed10bea778cfed129388118e2498cd0d8.png)
+[Contexto 6](../../assets/originals/dc72dbebdcee5fcc533ba4138cc249223171cbf54387d63976f4e0b16b35814b.png)
+[Contexto 7](../../assets/originals/399b111d75866247375de8d935ea6658276242d87dc9b4943738caeb54038e28.png)
+[Contexto 8](../../assets/originals/cbdbc4f2308fb759cbeb559dcd3b55e33259775845dfec6afb6fc3ee72603e23.png)
+[Contexto 9](../../assets/originals/64eaa79d90f0c8abd54b0b37fab11c00861c6651e1d9b0aa15d69586c53c649f.png)
+
