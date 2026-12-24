@@ -3458,3 +3458,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ae06b1df7cab25adededb3f4e308f831ef3cd5e768074dca12a92d034ac2794e.png)
 [Contexto 8](../../assets/originals/9f5ce397677860396c8c979ea7c708ee770b08471d9c428b5e1d848359fefe45.png)
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/fc4b61037d452aaefd48d1ebd29425dc30dc7ba2b8c90e64a7ae2b21df5b4a46.png)
+
+```text
+Tiago, [2026.12.23 19:42]
+[ Foto ]
+
+Aliona, [2026.12.23 19:42]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 19:43]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 19:44]
+Quase a começar 👆👆👆👆
+
+Tiago, [2026.12.23 19:44]
+[ Foto ]
+
+Tiago, [2026.12.23 19:44]
+Olá a todos, sou o Tiago. Acabei de convidar 1 amigo para se juntar à TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Ganho desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% da comissão de convite: 202.5 USDT
+Rendimento acumulado: 607.5 USDT
+O meu amigo recebeu 7 dias de direito de utilização T6: 121x7=847 USDT
+
+Obrigado ao meu gestor pela ajuda; e obrigado à empresa TIMI.
+
+Mendonca, [2026.12.23 19:44]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 19:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f5ce397677860396c8c979ea7c708ee770b08471d9c428b5e1d848359fefe45.png)
+[Contexto 2](../../assets/originals/45319a10b8a45e43fcf1159e56cdbe13d15bb78ecf95bc235edaf6990abd473b.png)
+[Contexto 3](../../assets/originals/57dc81447ae70175247ea1e75686a4db3993edb61aef0d588f5280b09ca74b9c.png)
+[Contexto 4](../../assets/originals/b744970bd52a22af21e2784e1cd983adef16eefc2180319ad546b4abd3fa19c9.png)
+[Contexto 5](../../assets/originals/ceb910ab7673bed691db0aa391a169ce9fbc59aad0c191402ea39f69d3ec74d3.png)
+[Contexto 6](../../assets/originals/fee9b8b003b5db9c489ed3cd34e79a5e172f3fdc54f00f5fcbdb942319f3d170.png)
+[Contexto 7](../../assets/originals/6437458e7ad7d2d2d0629e436f5268327e6e034252ed251e3521b1946cb2c947.png)
+[Contexto 8](../../assets/originals/fc4b61037d452aaefd48d1ebd29425dc30dc7ba2b8c90e64a7ae2b21df5b4a46.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/9f56432c681631f3d810bbbbf925af439db666e4332f73b1c46bba43d3415039.png)
+
+```text
+Sílvia Diogo, [2026.12.23 19:27]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.23 19:34]
+boa noite pessoal Timi
+
+lucio, [2026.12.23 19:35]
+boa noite
+
+Thiago Madeira, [2026.12.23 19:38]
+Boa noite
+
+William, [2026.12.23 19:38]
+boa noite
+
+Aliona, [2026.12.23 19:41]
+Boa noite
+
+Tiago, [2026.12.23 19:42]
+[ Foto ]
+
+Tiago, [2026.12.23 19:42]
+[ Foto ]
+
+Aliona, [2026.12.23 19:42]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 19:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc4b61037d452aaefd48d1ebd29425dc30dc7ba2b8c90e64a7ae2b21df5b4a46.png)
+[Contexto 2](../../assets/originals/31b1b5b0219a23bc01bb4a2d2ffb838d58d8bdd3c224aed61ee0b8dd1da1f654.png)
+[Contexto 3](../../assets/originals/1ebbc2f94ea54977c3f3166e4f447f03ab2212f2cc1b10f415aa9b88ca28a7d3.png)
+[Contexto 4](../../assets/originals/e71752fe43a26a305eaf19ebe2e8ae15c2ab7b03fefaf2fdb316cf5dd9eb0478.png)
+[Contexto 5](../../assets/originals/85a25e757fded87f533e8ba249e3d0bcb5d01b4bf771085b9a7ed8a65ea76473.png)
+[Contexto 6](../../assets/originals/0bb81e0b5ed0b1cc57d546d9fa25ad6759c74ca3514f1bad49dadecb2231a0b5.png)
+[Contexto 7](../../assets/originals/cfb54cdba81f6eb1cfc8d6a01e05e47fdc9a15448ad271549627e016fab67584.png)
+[Contexto 8](../../assets/originals/9f56432c681631f3d810bbbbf925af439db666e4332f73b1c46bba43d3415039.png)
+
