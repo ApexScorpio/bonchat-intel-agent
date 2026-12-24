@@ -1135,3 +1135,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/722814fd2749ec629f2811513a3ffd33088abff67c7fb14500fe8688df026f21.png)
 [Contexto 8](../../assets/originals/24ffe4254138eff4ff9baeb31c2c3f1659e137523a2c3fb569189042c72803fe.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/e3373072727c64a89cd9e05ea84ecc694db775c8d203bd99d1ae1f704a319292.png)
+
+```text
+Carlos, [2026.12.23 20:58]
+[ Foto ]
+
+Martim, [2026.12.23 20:58]
+[ Foto ]
+
+maria, [2026.12.23 20:58]
+boa noite
+
+Tiago, [2026.12.23 20:59]
+boa noite
+
+Elena, [2026.12.23 20:59]
+Saímos dá reunião dê 08 entramos nó 68 Presente
+
+Leonor, [2026.12.23 20:59]
+A atividade de recompensa por convite por tempo limitado ainda tem as últimas 3 horas. Estou a ajudar o meu amigo a comprar T4.
+
+Mena, [2026.12.23 20:59]
+[ Foto ]
+
+costa, [2026.12.23 20:59]
+Olá boa noite
+
+Rosa, [2026.12.23 20:59]
+Bom natal a todos. Cheio de amor, paz e saúde.
+que o nosso maior presente seja estar presente 🎁
+
+Luís, [2026.12.23 20:59]
+presente
+
+Pardal, [2026.12.23 20:59]
+presente
+
+Paula, [2026.12.23 20:59]
+olá
+
+Faria, [2026.12.23 20:59]
+presente
+
+Wesley, [2026.12.23 20:59]
+olá
+
+Igor, [2026.12.23 20:59]
+presente
+
+Martim, [2026.12.23 21:00]
+Acho que a atividade de agora é melhor do que a de Natal. Decidi ajudar já o meu amigo a comprar o equipamento T5.
+
+Elena Marjineanu, [2026.12.23 21:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24ffe4254138eff4ff9baeb31c2c3f1659e137523a2c3fb569189042c72803fe.png)
+[Contexto 2](../../assets/originals/9d26fa16527c7038ab68f6dec84cc778f965a21ef9d295249d65522bdc30d3f7.png)
+[Contexto 3](../../assets/originals/351d63f9ebf452ef7a0f7bc43c6f0d2226902a3cb287ac81fd382abea93ba36c.png)
+[Contexto 4](../../assets/originals/5442986daa5c0373856a5fa8ea3dac3d9b3b6b4bee247630a9bea104b3a9ff14.png)
+[Contexto 5](../../assets/originals/e17bbd53a37d62961de32a32c8165759670a890f4cc69b879a2215fd794111b0.png)
+[Contexto 6](../../assets/originals/8807aff21007aaa9bca6d7a8c6505534e42f765b0fe868db8e33de516ffdf786.png)
+[Contexto 7](../../assets/originals/8b9abdb14810d11bd1ae76f399b4beb7522080a45463da02b3123c1715c0cc08.png)
+[Contexto 8](../../assets/originals/e3373072727c64a89cd9e05ea84ecc694db775c8d203bd99d1ae1f704a319292.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/a2b7f471899de1cf642892290169d4e42b002f360dbd09da6116b08bc8fe150b.png)
+
+```text
+leo mendes, [2026.12.23 20:58]
+prf
+
+T.A, [2026.12.23 20:58]
+Presente
+
+Ferreira, [2026.12.23 20:58]
+[ Foto ]
+
+joao pedro, [2026.12.23 20:58]
+boa noite
+
+leo mendes, [2026.12.23 20:58]
+código de hoje
+
+Carlos, [2026.12.23 20:58]
+[ Foto ]
+
+Carlos, [2026.12.23 20:58]
+[ Foto ]
+
+Martim, [2026.12.23 20:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e3373072727c64a89cd9e05ea84ecc694db775c8d203bd99d1ae1f704a319292.png)
+[Contexto 2](../../assets/originals/107d246672f6454a4d04a683a9d4500c4b02eb7b05851bf600b137506be382ea.png)
+[Contexto 3](../../assets/originals/b0bb900741ace5af9f92717decf9f1761e17a3012b5a7a9c7d68a9dc5efc7e9f.png)
+[Contexto 4](../../assets/originals/6e8a6a4e65f0dbbc1c2e6ac1296930bfcdefce13a4b8a3fe19198e9e4369d654.png)
+[Contexto 5](../../assets/originals/0ef70eb58ca69035068d2603577f332a5ed9c823f03a91a5382a8a307a1a99fd.png)
+[Contexto 6](../../assets/originals/0a658fb5a9ded2c962dde429f6cf9ce4209b891ff9a9a96e0c90474405f8ca8e.png)
+[Contexto 7](../../assets/originals/cbd3c97179827cf6edd3c4090c4589b0073d1805a4009bde44177d518656a152.png)
+[Contexto 8](../../assets/originals/a2b7f471899de1cf642892290169d4e42b002f360dbd09da6116b08bc8fe150b.png)
+
