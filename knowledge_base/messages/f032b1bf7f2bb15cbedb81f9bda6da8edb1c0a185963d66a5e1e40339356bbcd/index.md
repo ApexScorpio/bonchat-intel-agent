@@ -498,3 +498,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/963b9d7627636a624c322f072269174b6f19feb32b7a68032a2df2de932cd05d.png)
 [Contexto 8](../../assets/originals/b362b2ac48a1a6c2715bdab75396c165ed5cb17f97282e2474cfa0dae8a421c4.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/680f0bd6afaaf48ef24217062110211d4cffc4733a899bf74f9f580673500ea8.png)
+
+```text
+Fabiana Valente, [2026.12.23 21:24]
+Obrigada Theodore
+
+Fabiana Valente, [2026.12.23 21:25]
+Já fiz as minhas compras de Natal e já fui reembolsada.
+
+Fabiana Valente, [2026.12.23 21:25]
+Obrigada TIMI
+
+Aliona, [2026.12.23 21:26]
+Sim foi o código nó 08 quero dizer que o Jonathan deo ou código dê resgate
+
+Angela Sousa, [2026.12.23 21:26]
+[ Foto ]
+
+Dora, [2026.12.23 21:27]
+Olá boa noite dodo grupo e parceiros timi
+
+Angela Sousa, [2026.12.23 21:27]
+Eu também já fui às compras e já fui reembolsada obrigada TIMI
+
+Andreia Lima, [2026.12.23 21:34]
+Boa noite TIMI
+
+Sílvia Diogo, [2026.12.23 21:34]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 21:34]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 3 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Sílvia Diogo, [2026.12.23 21:34]
+Quase a acabar...aproveitem 👆👆👆
+
+carla, [2026.12.23 21:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b362b2ac48a1a6c2715bdab75396c165ed5cb17f97282e2474cfa0dae8a421c4.png)
+[Contexto 2](../../assets/originals/84f2f332bd13f94907760ce574e885ed9026c37687f5f23c47c83c21b455b29a.png)
+[Contexto 3](../../assets/originals/35a570ec69aec11bb1a9c29ec7ea15a7f397175909c1f72d0be015cd48df3055.png)
+[Contexto 4](../../assets/originals/97c1301228dbbbcae5aa18071ba4dede1569d1ba35389da149b17147e74a8d15.png)
+[Contexto 5](../../assets/originals/35b408c0cb2cf32a04ac38578747eb330633afed965bb8662971b63200cc1911.png)
+[Contexto 6](../../assets/originals/d5eca351f84141a68419fa767914ce5d01502ebd555ae382d4708d5945bfd9b4.png)
+[Contexto 7](../../assets/originals/28ce021578ff3e89d5791eb43787c216883cf424e2be8cd0b5c559682a751b12.png)
+[Contexto 8](../../assets/originals/680f0bd6afaaf48ef24217062110211d4cffc4733a899bf74f9f580673500ea8.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/a7ce8dc0c11076cef78c3b04d044b233eae12d36c36913fb8dac69b451a129d1.png)
+
+```text
+Sílvia Diogo, [2026.12.23 21:20]
+não vai haver reunião aqui.
+a reunião foi no grupo 08
+
+cheila, [2026.12.23 21:20]
+Ahh ok obrigada 🙏
+
+Sílvia Diogo, [2026.12.23 21:20]
+de nada 😊
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.23 21:23]
+obrigado
+
+Aliona, [2026.12.23 21:23]
+Obrigada
+
+Fabiana Valente, [2026.12.23 21:24]
+[ Foto ]
+
+Fabiana Valente, [2026.12.23 21:24]
+[ Foto ]
+
+Fabiana Valente, [2026.12.23 21:24]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 21:24]
+Peço desculpa não ter respondido mais cedo mas fui jantar pois já tinha a barriga a dar horas 😜😜 foi almoço/ jantar 🫣🫣
+
+Fabiana Valente, [2026.12.23 21:24]
+Obrigada Theodore
+
+Fabiana Valente, [2026.12.23 21:25]
+Já fiz as minhas compras de Natal e já fui reembolsada.
+
+Fabiana Valente, [2026.12.23 21:25]
+Obrigada TIMI
+
+Aliona, [2026.12.23 21:26]
+Sim foi o código nó 08 quero dizer que o Jonathan deo ou código dê resgate
+
+Angela Sousa, [2026.12.23 21:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/680f0bd6afaaf48ef24217062110211d4cffc4733a899bf74f9f580673500ea8.png)
+[Contexto 2](../../assets/originals/364ed5f33373db81df0b054e2a5d55e16a6a52f109aba98777fc59e155715eb0.png)
+[Contexto 3](../../assets/originals/8a2e990edc570ff9be466f027e5b2b71a68792f60629fc61be1128edd4f9f19f.png)
+[Contexto 4](../../assets/originals/dc0437e0ed7b4806a4e940bc13a2ad9da03776eec081d165e8356614741bed66.png)
+[Contexto 5](../../assets/originals/124ce5b72ac1f41a9480f30c1d1f26b97dc6d8651848e1bfce9b365e4ec76b2b.png)
+[Contexto 6](../../assets/originals/495b5c6772fade80e653048cd43994da5dce852fa10ac725e63d4c4e00ff2e80.png)
+[Contexto 7](../../assets/originals/54be548081020bc5862040b178fe876d928a224f986d689682aa1956ee5dec05.png)
+[Contexto 8](../../assets/originals/a7ce8dc0c11076cef78c3b04d044b233eae12d36c36913fb8dac69b451a129d1.png)
+
