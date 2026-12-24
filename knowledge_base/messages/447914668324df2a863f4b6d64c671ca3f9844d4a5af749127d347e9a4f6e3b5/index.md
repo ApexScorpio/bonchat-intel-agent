@@ -721,3 +721,147 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d7b2f094ea7e8a73d2ebdfc31bc50bd0c3227f7d070977740d04f7113dab33f6.png)
 [Contexto 8](../../assets/originals/5d3cc5ba0f62a6e893718ce1b66cd3a0e5951bee0aa4e1bfd867b797fbcbd1a2.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/e5651858c17a0c6d93f026e702ea41f72f78a9b00ec8fb53b03f4435f4ed8532.png)
+
+```text
+Rafaela Gonçalves, [2026.12.23 20:43]
+[ Foto ]
+
+tinoco, [2026.12.23 20:44]
+Boa noite a todos e um santo e feliz natal 🎄🎁
+
+Branca, [2026.12.23 20:44]
+obrigadaa
+
+Sousa, [2026.12.23 20:44]
+top💯💥
+
+Maria Soares, [2026.12.23 20:44]
+[ Foto ]
+
+Lanoria, [2026.12.23 20:44]
+[ Foto ]
+
+Avelina Cobn8, [2026.12.23 20:44]
+Bom apetite na Seia de natal,,que Deus nos abençoe
+
+Victor De Avila, [2026.12.23 20:44]
+O benefício do sorteio de sorte de Natal deste ano será oficialmente aberto pelos administradores do grupo hoje à meia-noite (00h00)!
+
+marcus, [2026.12.23 20:44]
+Olá
+
+Victor De Avila, [2026.12.23 20:44]
+Alguém sabe explicar k q é esse sorteio da sorte?
+
+Maria Soares, [2026.12.23 20:44]
+[ Foto ]
+
+Sousa, [2026.12.23 20:44]
+👍🏽
+
+MORETTO, [2026.12.23 20:44]
+Da hora muito bom
+
+Cesar, [2026.12.23 20:44]
+Bom Natal a todos. Com saúde e paz.
+
+marcus, [2026.12.23 20:44]
+Boa tarde a todos
+
+Ana Rita, [2026.12.23 20:44]
+Obrigada
+
+marluce vasconcelos, [2026.12.23 20:44]
+obrigada
+
+Vale, [2026.12.23 20:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5d3cc5ba0f62a6e893718ce1b66cd3a0e5951bee0aa4e1bfd867b797fbcbd1a2.png)
+[Contexto 2](../../assets/originals/2b0a646bf79967b6e91a742ddba90d79f088fb0dee8f54053ca961240e13a8de.png)
+[Contexto 3](../../assets/originals/25698b8efdfd4e9c3d8ae4c5f75f2d2df8c67f0e4ee014cd3116abc1d2f008bc.png)
+[Contexto 4](../../assets/originals/1e42aba5fd517d7f777f2aacd67f0a5195610267a5e2db9c01fdc0b97888c390.png)
+[Contexto 5](../../assets/originals/dd2874222c4781437093e217c27a1475b9447118942e5ef1d6f97de788a92f32.png)
+[Contexto 6](../../assets/originals/340a05ee7f86c23c5a2b2521cb10702841c6d8be49391068d05b2bd1a36146d5.png)
+[Contexto 7](../../assets/originals/4fa639cab9dbadcf95c009aacc01bccc8e3f72ad2aad3845fee22e81d3f91159.png)
+[Contexto 8](../../assets/originals/23b016779afe017eb2ec5213b7792e5de330f7e8fe82b65abaa0c6a273d531ee.png)
+[Contexto 9](../../assets/originals/e5651858c17a0c6d93f026e702ea41f72f78a9b00ec8fb53b03f4435f4ed8532.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/e9a951be0d021877f8ccf2824969751cd9d5688a55f8661abd4cc85508f65a65.png)
+
+```text
+Roberto, [2026.12.23 20:35]
+obrigado!
+
+Roberto, [2026.12.23 20:35]
+perfeito, farei um investimento agora mesmo
+
+Ana Rodrigues, [2026.12.23 20:41]
+Obrigada
+
+Elly, [2026.12.23 20:42]
+olá
+
+Rafaela Gonçalves, [2026.12.23 20:42]
+obrigada
+
+Avelina Cobn8, [2026.12.23 20:42]
+Obrigada igualmente à todos
+
+Fabinhosp, [2026.12.23 20:43]
+obrigado
+
+lucio, [2026.12.23 20:43]
+muito obrigado..
+
+Céu, [2026.12.23 20:43]
+boa noite para toda a família da time feliz Natal 💫☀️⭐️
+
+Rafaela Gonçalves, [2026.12.23 20:43]
+[ Foto ]
+
+TayePaulo, [2026.12.23 20:43]
+Obrigada
+
+Luciana Monteiro, [2026.12.23 20:43]
+obrigada
+
+Ana Clara, [2026.12.23 20:43]
+[ Foto ]
+
+nunes, [2026.12.23 20:43]
+[ Foto ]
+
+Rafaela Gonçalves, [2026.12.23 20:43]
+[ Foto ]
+
+tinoco, [2026.12.23 20:44]
+Boa noite a todos e um santo e feliz natal 🎄🎁
+
+Branca, [2026.12.23 20:44]
+obrigadaa
+
+Sousa, [2026.12.23 20:44]
+top💯💥
+
+Maria Soares, [2026.12.23 20:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e5651858c17a0c6d93f026e702ea41f72f78a9b00ec8fb53b03f4435f4ed8532.png)
+[Contexto 2](../../assets/originals/a5e7bebff21fd979da83256b3032f5e672b6b883e20701944e32b5bc8df709d2.png)
+[Contexto 3](../../assets/originals/58a751e8bcb3f34f8e099b6cb1057a3e42ec6cae46b46e5a5a3da190d6731169.png)
+[Contexto 4](../../assets/originals/7ff281842bf89731d56c7bda5649fd06357a6f6226821714bcec945611eab8cc.png)
+[Contexto 5](../../assets/originals/790c1ae6d8906eab584ee8051d655550b6d87c616535ab64cdff26eca16236b9.png)
+[Contexto 6](../../assets/originals/34f2163d1cc2891e7dd0bc9684d2e50a3a18faebb9f584b6da140fd3c11e456a.png)
+[Contexto 7](../../assets/originals/a22811de4b16e019bbf5355f4e7800dcdcef5246e49b34789b98c8e4ea7d6cfe.png)
+[Contexto 8](../../assets/originals/e9a951be0d021877f8ccf2824969751cd9d5688a55f8661abd4cc85508f65a65.png)
+
