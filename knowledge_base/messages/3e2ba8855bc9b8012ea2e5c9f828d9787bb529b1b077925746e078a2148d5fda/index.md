@@ -3552,3 +3552,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cfb54cdba81f6eb1cfc8d6a01e05e47fdc9a15448ad271549627e016fab67584.png)
 [Contexto 8](../../assets/originals/9f56432c681631f3d810bbbbf925af439db666e4332f73b1c46bba43d3415039.png)
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/4b43df203b3c5f018ea4d52c7212d57025620d5a6a8d4979d5cd1181aa116663.png)
+
+```text
+Mário Santos, [2026.12.23 19:15]
+Boa tarde
+
+cabeça, [2026.12.23 19:17]
+ola boa noite a todos qual e o código da noite
+
+Hélder, [2026.12.23 19:19]
+[ Foto ]
+
+Hélder, [2026.12.23 19:19]
+[ Foto ]
+
+Luiz, [2026.12.23 19:19]
+Boa noite
+
+Hélder, [2026.12.23 19:20]
+Muito Obrigado ao meu gestor Theodore, prendas prontas para oferecer e reembolso recebido.
+Amanhã a TIMI será falada por todo o Pais. Bom Natal a todos
+
+onesimo maia, [2026.12.23 19:21]
+boa noite já tem o código desta noite
+
+Nuno Ferreira TIMI, [2026.12.23 19:25]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.23 19:27]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.23 19:34]
+boa noite pessoal Timi
+
+lucio, [2026.12.23 19:35]
+boa noite
+
+Thiago Madeira, [2026.12.23 19:38]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89eacf3681cb0dffacde87717859dbce89537fb0c132f6e06ee81c94b5f767c8.png)
+[Contexto 2](../../assets/originals/1bedf7359769fbd96fb627f4511da4d6a3a04899c99a4abeea14463d653f0c2a.png)
+[Contexto 3](../../assets/originals/4a21a3e9f7853d9cf5279cdaf6d76c55ee027f7ec13d6160ee23a10673d8d883.png)
+[Contexto 4](../../assets/originals/0470fec43d9b775367e4f87f1d4073f4baa11738cdfbf362f15138a2b7e2078f.png)
+[Contexto 5](../../assets/originals/1bc8ca01731b286a915695f2080899af527797b7ba5d160270542003cfbf37f2.png)
+[Contexto 6](../../assets/originals/f60108a4fbebc690328be512cec91759348afe57075cdba01379d04868fec3c6.png)
+[Contexto 7](../../assets/originals/6eec31cbaeea00824df6c82477fbbc4237e9aa6fde14e840e004b18115154e17.png)
+[Contexto 8](../../assets/originals/4b43df203b3c5f018ea4d52c7212d57025620d5a6a8d4979d5cd1181aa116663.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/348630260cda597eac6563feba29dfd20821ac191460594d2a1d721230525f82.png)
+
+```text
+Costa, [2026.12.23 19:10]
+A política de proteção de ativos anunciada pela empresa inclui o processamento do reembolso em 10 minutos e a proteção contra perdas de capital. As condições e procedimentos específicos aplicáveis ​​estão sujeitos à política oficial. A TIMI respeita a escolha de cada parceiro e valoriza os direitos e interesses legítimos de todos.
+
+Gicu, [2026.12.23 19:10]
+[ Foto ]
+
+Costa, [2026.12.23 19:11]
+[ Foto ]
+
+Costa, [2026.12.23 19:11]
+Além disso, certifique-se de que reserva o seu tempo com antecedência: na quarta-feira, 23 de dezembro, às 20h00 (hora portuguesa), o Diretor Geral Jonathan realizará uma importante reunião online no TIMI-NO.08 e distribuirá prémios em USDT.
+
+Costa, [2026.12.23 19:12]
+Caros colegas, o Natal não é apenas uma festa para partilhar bênçãos, mas também uma ótima oportunidade para fortalecer laços e espalhar carinho. Esperamos que todos participem ativamente na distribuição de presentes. Por favor, informem o número de participantes e a quantidade necessária de presentes e contactem os vossos responsáveis ​​para fazer os devidos arranjos.
+
+Costa, [2026.12.23 19:12]
+Que os presentes de Natal tragam calor e que o trabalho em equipa gere valor. Feliz Natal a todos e esperamos que cada parceiro alcance o crescimento e o progresso na TIMI!
+
+Paula Ferreira, [2026.12.23 19:15]
+[ Foto ]
+
+Mário Santos, [2026.12.23 19:15]
+Boa tarde
+
+cabeça, [2026.12.23 19:17]
+ola boa noite a todos qual e o código da noite
+
+Hélder, [2026.12.23 19:19]
+[ Foto ]
+
+Hélder, [2026.12.23 19:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4b43df203b3c5f018ea4d52c7212d57025620d5a6a8d4979d5cd1181aa116663.png)
+[Contexto 2](../../assets/originals/ac588162d675af82048b317cf5ea293bcb800d9cb3d62ca8742b080e2928b1f4.png)
+[Contexto 3](../../assets/originals/f36ff902fc2b333c622fc01b979e1d916b82e894efdbedb185fb1c3013dbe31e.png)
+[Contexto 4](../../assets/originals/1f70e574b581c9e231f90355976900c2b66b1e2e3ea252479dd822a2197310c7.png)
+[Contexto 5](../../assets/originals/20e92e7c5841ce520058f620b843d48c9cd72127392b827b8c035be3a1540877.png)
+[Contexto 6](../../assets/originals/a64ccdb1555df102db30b62d005577ebbb5c8a4aa9af96f5d9c74e4ddaac3a9a.png)
+[Contexto 7](../../assets/originals/83a23ce967a9e19fb36665c69051a77bf2d50ceb8766817bb4685675de9122c3.png)
+[Contexto 8](../../assets/originals/c9749af8e4b8ee3ca5416dbf013b193b616d18c4bfbd57d67dad79e7c7bc0124.png)
+[Contexto 9](../../assets/originals/348630260cda597eac6563feba29dfd20821ac191460594d2a1d721230525f82.png)
+
