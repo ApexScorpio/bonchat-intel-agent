@@ -15577,3 +15577,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fac73308c806f5bc21d9ad0f7e045b7ed120a04e39164638ccc60a7ece0e7d87.png)
 [Contexto 8](../../assets/originals/acf8a6d76aaef7c74b96e809588397e9a3a86e059d5d83d72cb65b5bd5a8a49e.png)
 
+## Bloco 283
+
+[Imagem de contexto](../../assets/originals/a37edb76c28d4fd1fd25ce0613df1fa4ea17a1ec39ed3e44cc09e5c34e2e785d.png)
+
+```text
+TIMI, [2026.12.23 14:01]
+[ Foto ]
+
+TIMI, [2026.12.23 14:01]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 10 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+M、aA, [2026.12.23 14:06]
+Já partilhei com os membros da minha equipa
+
+MORETTO, [2026.12.23 14:08]
+👏👏👏
+
+ci, [2026.12.23 14:10]
+Boa tarde
+
+jeff, [2026.12.23 14:11]
+Boa tarde
+
+TIMI, [2026.12.23 14:13]
+[ Foto ]
+
+TIMI, [2026.12.23 14:13]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Esteves, [2026.12.23 14:17]
+[ Foto ]
+
+Esteves, [2026.12.23 14:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b34365a3c1f606174d70df4351d610f6e0cad0d3a78e5ae668b879401866089a.png)
+[Contexto 2](../../assets/originals/5871288e7281e74877344e8b32155de73194fa13efe4f317354b02742af87640.png)
+[Contexto 3](../../assets/originals/9f4c8908b914b9dd1f20c9b30130eaa458a111b15751c86c627ca80d9a17a16b.png)
+[Contexto 4](../../assets/originals/41a24afdfedb98389f67b0c09521d9ab1e30dcfd0fe1a817da3e7250c7396dbf.png)
+[Contexto 5](../../assets/originals/5d7cb0197792969010957e0eb31147d114a93a916ca2cca905c22b097f21828f.png)
+[Contexto 6](../../assets/originals/eaebb1bd86b15cef2d20ccc15ac0fa8b3d48f13851f3d5a14f40f2b3b288adf2.png)
+[Contexto 7](../../assets/originals/7770254948bbb709c0b811f67293a826e5c76f9ec6a7fa4d80ac2075dd9d0845.png)
+[Contexto 8](../../assets/originals/e09a21bf03aac2ff56e31a9bcbd85dd398ed8ef008239dd7f8a71c1b986ce693.png)
+[Contexto 9](../../assets/originals/7e765b5fb177678acd6f6dcf02051e75cf7434b7cc41eb99577ada8040142248.png)
+[Contexto 10](../../assets/originals/a37edb76c28d4fd1fd25ce0613df1fa4ea17a1ec39ed3e44cc09e5c34e2e785d.png)
+
+## Bloco 284
+
+[Imagem de contexto](../../assets/originals/3fc0653ac6361b036f47cd801f42a3210b9f1f39a565bfd058411173efeae636.png)
+
+```text
+Lisley Silva, [2026.12.23 13:52]
+[ Foto ]
+
+pnoqq, [2026.12.23 13:52]
+Olá a todos, sou a pnoqq. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Lisley Silva, [2026.12.23 13:52]
+@james
+
+Loff Barbosa, [2026.12.23 13:54]
+[ Foto ]
+
+Francisco, [2026.12.23 13:54]
+Precisas de partilhar a captura de ecrã com o James ele vai darte a recompensa
+
+María, [2026.12.23 13:58]
+[ Foto ]
+
+TIMI, [2026.12.23 14:01]
+[ Foto ]
+
+TIMI, [2026.12.23 14:01]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 10 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7830aa381894ed9d00d4d4c4505823311d374e6c74ab197f6b176577e5162d38.png)
+[Contexto 2](../../assets/originals/423159a235320f694e3df1f667eb80053f9867da82100f8743a4f52dc083e501.png)
+[Contexto 3](../../assets/originals/c712674dc730df5508ca95fb6a9bf3f06f599a770aeff5548b8b0ca889247cd1.png)
+[Contexto 4](../../assets/originals/87c8a616af8a5190754d357246b1a265309faa3790148d68f0a28757a875499a.png)
+[Contexto 5](../../assets/originals/2e00770406765e2b33b3f6e008cf6eddd9cb5d92b55d86aa0dc77a2c807d15a0.png)
+[Contexto 6](../../assets/originals/ca08cd673dbeba6f573c51535ea9ec8235516fd96a592e746cd17f32628de85b.png)
+[Contexto 7](../../assets/originals/b9a92bd4ac405fe0d7f3c84ebb66a9cd6bae62d1512990b6635a59e711a09d53.png)
+[Contexto 8](../../assets/originals/3fc0653ac6361b036f47cd801f42a3210b9f1f39a565bfd058411173efeae636.png)
+
