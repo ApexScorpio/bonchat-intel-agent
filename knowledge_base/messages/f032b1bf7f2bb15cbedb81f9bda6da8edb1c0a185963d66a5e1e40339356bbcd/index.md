@@ -1973,3 +1973,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c162a7564e328f8d24f53c114188d9bbb716afc451330a128c2859b9995a2892.png)
 [Contexto 8](../../assets/originals/dc0b8e2a020727bd7e7f373aac5ca8146c756b385c6c74575cc0dbe911a9a22d.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/27d1090074d506908099eb04100575575b154174f3e6afb95967e3cf50e85b11.png)
+
+```text
+Sirlei Aparecida Silva, [2026.12.23 20:47]
+[ Foto ]
+
+Cabrita, [2026.12.23 20:48]
+feliz natal a todos !
+
+Sirlei Aparecida Silva, [2026.12.23 20:48]
+[ Foto ]
+
+Francisco, [2026.12.23 20:48]
+Além dos presentes de Natal, a reunião de hoje à noite também apresentou bastante do planeamento para 2027, e acho que vale a pena preparar o novo ano com seriedade.
+
+MARLENE, [2026.12.23 20:48]
+Reunião excelente hoje!
+
+Lopes, [2026.12.23 20:48]
+Feliz Natal para todos
+
+Cido, [2026.12.23 20:48]
+[ Foto ]
+
+Leonor, [2026.12.23 20:48]
+Tens razão! Às vezes uma caixa de chocolates, um cartão, já conseguem trazer um ótimo estado de espírito a alguém.
+
+Aliona, [2026.12.23 20:48]
+Obrigada Jonathan, Feliz Natal pára todos
+
+Odália, [2026.12.23 20:48]
+847584
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dc0b8e2a020727bd7e7f373aac5ca8146c756b385c6c74575cc0dbe911a9a22d.png)
+[Contexto 2](../../assets/originals/c03be20ae33486bdf3edbf826b9cb63404af0dcd2b4eaa2cbe794d8f8a23aad1.png)
+[Contexto 3](../../assets/originals/4f927f049d035cf036f15770f6196e9150f9b47b3e865dc16c9f63f41ea80e66.png)
+[Contexto 4](../../assets/originals/2dd10b7db5af4bc5328070ababc3e2f85ca763c0f0c3c82386ec3941e1f21f0c.png)
+[Contexto 5](../../assets/originals/60bf99d3df3df93c6e54d9ebe2c7ed2f728fdcc0d71456a7051b478d1d0e5294.png)
+[Contexto 6](../../assets/originals/a3c8ce7f9aa7a2610332be03b31a3ab01c6e1f1cd5cee2ebda51c0ced558b6a9.png)
+[Contexto 7](../../assets/originals/8ec2899a8fe3f6fa02dc4f8f9e0f2745df8ccb1c15ace869c154d5a1942974dd.png)
+[Contexto 8](../../assets/originals/27d1090074d506908099eb04100575575b154174f3e6afb95967e3cf50e85b11.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/16cea7a7754b1903cec0c7ded34ea56e1f8676d9854495ad39be75bd91b60fba.png)
+
+```text
+Ferreira, [2026.12.23 20:47]
+[ Foto ]
+
+Oscar Miguel, [2026.12.23 20:47]
+Feliz Natal
+
+Regivaldo, [2026.12.23 20:47]
+Feliz Natal a Todos
+
+Cido, [2026.12.23 20:47]
+feliz natal a todos
+
+CarlosV, [2026.12.23 20:47]
+Bom Natal para todos
+
+CarlosV, [2026.12.23 20:47]
+[ Foto ]
+
+mariana, [2026.12.23 20:47]
+feliz natal para todos e uma boa noite.
+
+Solange, [2026.12.23 20:47]
+Silvia , por que vc printou toda a reunião do 08 de todos tem acesso ???
+
+Josephine Finney, [2026.12.23 20:47]
+É esse o verdadeiro sentido do Natal, não é só receber presentes, é também lembrarmo-nos das pessoas que estão ao nosso lado nesta data especial.
+
+Odália, [2026.12.23 20:47]
+Feliz natal a todos da Timi
+
+Ligia, [2026.12.23 20:47]
+Feliz natal para todos 😍😘
+
+Adriana Pereira, [2026.12.23 20:47]
+Feliz Natal a todos
+
+Sirlei Aparecida Silva, [2026.12.23 20:47]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.23 20:47]
+[ Foto ]
+
+Cabrita, [2026.12.23 20:48]
+feliz natal a todos !
+
+Sirlei Aparecida Silva, [2026.12.23 20:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/adfe6ccb75c1586026894a8cc5aa4aaa105408d1076f66454853546b5dadec16.png)
+[Contexto 2](../../assets/originals/e3fb32589c0ab5a6661af668f284c465ad2df41ee224711d46485267147c206d.png)
+[Contexto 3](../../assets/originals/4dc8efbf3eb78358eff1d59977302765a2647059e5d17b1a6c6d88f8fc0bd528.png)
+[Contexto 4](../../assets/originals/47e925d21a9c15f0bbaeace269ccb00e3dcdb1c8c304f0b52105ee7c529226c1.png)
+[Contexto 5](../../assets/originals/b7f693c1a50da6a141a1a77194ee8321002f36ab8208a9ef82ed587c6171c090.png)
+[Contexto 6](../../assets/originals/0c16e57830b878c45031b9dac5f80fbc68e70f7698a479b6671fe80ccf1c3291.png)
+[Contexto 7](../../assets/originals/ce88bdb6f4678edc363cd5f0306583794ce4a155600cd69e146f0d0f12a890cb.png)
+[Contexto 8](../../assets/originals/16cea7a7754b1903cec0c7ded34ea56e1f8676d9854495ad39be75bd91b60fba.png)
+
