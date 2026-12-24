@@ -729,3 +729,72 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/051c76b0496d7561172e7e4347b39dc0ba52b21068fc21fcd7ec92adbdca414a.png)
 [Contexto 8](../../assets/originals/2ffd2568d265c683777a0f68d52de65c098698255563058e6b5ada72be2f33dd.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/ea516dc231eef2e5c52942b7422a21ce40edfd1ffdd4cbd73b148bbcea0c1bf8.png)
+
+```text
+Andreia, [2026.12.22 23:25]
+Queremos agradecer à TIMI e ao Theodore por este gesto tão bonito e especial.
+
+A oferta destas prendinhas aos elementos da equipa é muito mais do que um presente. É uma demonstração de carinho, união e reconhecimento por todos aqueles que fazem parte deste caminho.
+
+É também uma forma de nos permitir dar a conhecer esta empresa magnífica, partilhando com os nossos familiares e amigos não só estas lembranças, mas também a alegria e o orgulho de fazer parte desta equipa.
+
+Porque valorizar quem caminha connosco é também valorizar as pessoas que fazem parte da nossa vida.
+
+Obrigada, TIMI, e obrigada, Theodore, pelo apoio, pela atenção e por esta iniciativa tão especial.
+
+Um Feliz Natal para todos! ❤️🎁
+
+Theodore, [2026.12.22 23:36]
+Hoje os presentes de Natal que todos prepararam estão muito bonitos e gostei muito! No entanto, a quantidade ainda não é suficiente; espero que cada agente transmita a informação da atividade a todos os membros, garantindo que todos participem ativamente.
+
+Cada agente e membro da equipa precisa de comprar presentes de Natal para oferecer a familiares, amigos, colegas ou vizinhos, transmitindo as bênçãos da TIMI através de um presente e abrindo mais oportunidades de comunicação e cooperação para a equipa.
+
+Quanto às despesas, não se preocupem, pois reembolsarei integralmente o custo dos presentes que cumpram os requisitos da atividade! Espero que todos ajam ativamente para que mais pessoas sintam o calor da TIMI!
+
+Theodore, [2026.12.23 10:12]
+Bom dia a todos.
+
+Theodore, [2026.12.23 10:21]
+Todos devem partilhar ativamente as capturas de ecrã do levantamento no grupo 68 para receber uma recompensa de 2 pontos.
+
+Alicia, [2026.12.23 10:26]
+Ok
+
+Nuno Ferreira TIMI, [2026.12.23 10:29]
+Ok
+
+Marco Cattoi, [2026.12.23 10:29]
+bom dia a tudo
+
+Moura, [2026.12.23 10:30]
+[ Foto ]
+
+Moura, [2026.12.23 10:30]
+pagamento bem sucedido
+
+Marco Cattoi, [2026.12.23 10:34]
+ok buon giorno a tutti
+
+maria quintinhas, [2026.12.23 10:46]
+Amanhã é o último dia da atividade por tempo limitado, temos de agarrar a última oportunidade e dar tudo! Ao mesmo tempo, a atividade dos presentes de Natal tem de ser comunicada a cada membro, garantindo que todos compram ativamente presentes para oferecer a familiares, amigos, colegas e vizinhos. Quero que a nossa equipa seja a mais ativa e influente na entrega de presentes de Natal! O desempenho da atividade tem de disparar, e os presentes de Natal também têm de ser entregues com grande impacto!
+
+Fatima Carvalho, [2026.12.23 11:04]
+[ Foto ]
+
+Marco, [2026.12.23 11:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ffd2568d265c683777a0f68d52de65c098698255563058e6b5ada72be2f33dd.png)
+[Contexto 2](../../assets/originals/92ae486a5df80f44d4dace657ad5c747a0715f4ca766cc91d9906b1aebb78fdb.png)
+[Contexto 3](../../assets/originals/6a7a13a8a1da52077634be386b2842fb97d6c9eaf9ca784c4fecf9a59004c42c.png)
+[Contexto 4](../../assets/originals/d9dd830bb4e28548465e62e9639f61b0288f4ad58781cd3239ee328be0ae4b66.png)
+[Contexto 5](../../assets/originals/bce09c2d66aaa1dc77dd35661355a1939a595c77e3e1b9eca28cb3c43ea5a6e4.png)
+[Contexto 6](../../assets/originals/12fff91199fa27bc297464f40c999bb703f8c18397d19880bf23994377a1c191.png)
+[Contexto 7](../../assets/originals/99584db7778322d1767a4d416aadc84b8d3b8e059c214f49b9d645912fc6a9eb.png)
+[Contexto 8](../../assets/originals/ea516dc231eef2e5c52942b7422a21ce40edfd1ffdd4cbd73b148bbcea0c1bf8.png)
+
