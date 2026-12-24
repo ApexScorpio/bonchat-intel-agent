@@ -981,3 +981,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e9bdf6708e5536f7509326d0af62c77ea5d3ddb9f770b54a979f276a378b959.png)
 [Contexto 8](../../assets/originals/7734831a9f81dcf37668ff051455702227d1eea7d5342efe20496995ac47c124.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/9b35a4193c37405fe3a96c4efa480a6abe54b89ed9da5ed336911e04ac416cf4.png)
+
+```text
+Jessica, [2026.12.23 13:25]
+[ Foto ]
+
+ramonsampaio, [2026.12.23 13:30]
+[ Foto ]
+
+ramonsampaio, [2026.12.23 13:30]
+mais um levantamento que acaba de cair na conta 
+obrigado timi 
+vamos pra cima 💚🚀
+
+Arsénia Brandão, [2026.12.23 15:47]
+[ Foto ]
+
+Simoes1974, [2026.12.23 16:21]
+[ Foto ]
+
+Filipe, [2026.12.23 16:55]
+[ Foto ]
+
+Filipe, [2026.12.23 16:56]
+[ Foto ]
+
+Victor De Avila, [2026.12.23 17:01]
+Que isso!!! Esse fatura bem demais
+
+Victor De Avila, [2026.12.23 17:02]
+Em 106 dias, você mais que dobra o valor
+
+pedro, [2026.12.23 17:03]
+Qual a nova promoção?
+
+sid, [2026.12.23 17:07]
+Essa conta dele
+
+sid, [2026.12.23 17:07]
+Vamos resolver isso
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7734831a9f81dcf37668ff051455702227d1eea7d5342efe20496995ac47c124.png)
+[Contexto 2](../../assets/originals/2a5c40e765d52d5aff2ef9605404f2a8b9a8ab8de8e4f2621bb972f64cf577c2.png)
+[Contexto 3](../../assets/originals/716b5c80685e7efe44ffdec7020fa94f933f595c1e78026ee73b6085a7c3c5af.png)
+[Contexto 4](../../assets/originals/9e2540f1eadce1a0278274f4fa985bf560abe1e9bcde60b8d75370407ad09f2a.png)
+[Contexto 5](../../assets/originals/cf8629504539bc235e0a37b59300ce052223cb72467c9f7276dcf734f6609407.png)
+[Contexto 6](../../assets/originals/3da2b0e91b6f5ca1800c93e64d4234851a2313b6393f28541ba34890356e0c64.png)
+[Contexto 7](../../assets/originals/aeda13ca2ee78dc8532fbcee93731d37da6bcc9ff7ead1013f7365073a461ae1.png)
+[Contexto 8](../../assets/originals/9b35a4193c37405fe3a96c4efa480a6abe54b89ed9da5ed336911e04ac416cf4.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/b365a7c78f83a644ba5b38823484d9dd169eb726476af836a69d14ec53e6ede3.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.22 23:19]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+TIMI Mall — Administrador, [2026.12.23 12:45]
+Por favor, não te preocupes. Já submeti as tuas informações ao assistente da loja do teu gestor. Agora podes ir ver as mensagens; ele vai ajudar-te.
+
+Fernando, [2026.12.23 13:08]
+[ Foto ]
+
+Victor De Avila, [2026.12.23 13:10]
+[ Foto ]
+
+svitlana, [2026.12.23 13:15]
+[ Foto ]
+
+Jessica, [2026.12.23 13:25]
+[ Foto ]
+
+ramonsampaio, [2026.12.23 13:30]
+[ Foto ]
+
+ramonsampaio, [2026.12.23 13:30]
+mais um levantamento que acaba de cair na conta 
+obrigado timi 
+vamos pra cima 💚🚀
+
+Arsénia Brandão, [2026.12.23 15:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9b35a4193c37405fe3a96c4efa480a6abe54b89ed9da5ed336911e04ac416cf4.png)
+[Contexto 2](../../assets/originals/4f65ac3735c731176518b0f4197b2eea8146f1a24c9ecc9084a8b2dafaee9758.png)
+[Contexto 3](../../assets/originals/00398935f1a5c7f83346417f8ccaf28dcedd1ebf7a10c17924badb8249bd00e4.png)
+[Contexto 4](../../assets/originals/c45127b5dd751814adbc4f4e714d75a4475275a1d7a876d4fb3af0f9143086c2.png)
+[Contexto 5](../../assets/originals/3c893cd8bc363fc14bb4c99fcb00147f339d9325efe531831bbfc850f276c71f.png)
+[Contexto 6](../../assets/originals/04b10b244a40292023273fbcce14ac644e3737310e604ab903e51080b2d346aa.png)
+[Contexto 7](../../assets/originals/c30b951ef65c8872d40b10b37e50e37718d9d3bfb39a8b45e060a17cb9513435.png)
+[Contexto 8](../../assets/originals/b365a7c78f83a644ba5b38823484d9dd169eb726476af836a69d14ec53e6ede3.png)
+
