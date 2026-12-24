@@ -6248,3 +6248,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b187cb3982f0421673f35ea77a5ad9dd7ca11860b83e5a7770b46901b8da1efa.png)
 [Contexto 8](../../assets/originals/09caade2516da5d81a58163438854a21d560e015c407bf244d29a8fd841c378b.png)
 
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/1c1e458b39b7d9184b27a1d46a6af3cb37e67d18e281bf07f261766317a5fde9.png)
+
+```text
+mariocosta, [2026.12.23 19:53]
+[ Foto ]
+
+Simoes1974, [2026.12.23 19:53]
+[ Foto ]
+
+Paula Duarte, [2026.12.23 19:53]
+Presente
+
+ira, [2026.12.23 19:53]
+[ Foto ]
+
+Nelson Ramos, [2026.12.23 19:53]
+presente
+
+Jsilva, [2026.12.23 19:53]
+presente
+
+Daisy, [2026.12.23 19:54]
+Olá 👋🏻
+
+Leandro, [2026.12.23 19:54]
+boa noite
+
+LP, [2026.12.23 19:54]
+Presente para reunião! 🙋‍♂️
+
+Cardoso, [2026.12.23 19:54]
+[ Foto ]
+
+ismael, [2026.12.23 19:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09caade2516da5d81a58163438854a21d560e015c407bf244d29a8fd841c378b.png)
+[Contexto 2](../../assets/originals/54abe7157a57b539b37513f18e4942679303cf892789953b4a45b34b71caa44c.png)
+[Contexto 3](../../assets/originals/fd63bbd97da6821e50ae63b1727979bae47ec5788776c98c974017b38a76b18d.png)
+[Contexto 4](../../assets/originals/fad2fbd4b9de08079cf42cd451afea66245c6219554454555c7e2b578b6cb8dc.png)
+[Contexto 5](../../assets/originals/501b136ece450f37319d4356675d7ba4a328d9bfb4130666e84af6f7fe8bad45.png)
+[Contexto 6](../../assets/originals/4615ad9c95085a321a9b1a082c1301ab818c099869417330c943b987d8b0f51a.png)
+[Contexto 7](../../assets/originals/c8d897c9a352cd7b7392ba18e1b186f56e902794ee89cb4bd5e2d68df6d7c742.png)
+[Contexto 8](../../assets/originals/1c1e458b39b7d9184b27a1d46a6af3cb37e67d18e281bf07f261766317a5fde9.png)
+
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/b4267647a313a34279f658f1587280c42090ce75fbe0d9e3418e76941aad8374.png)
+
+```text
+Mikael, [2026.12.23 19:53]
+[ Foto ]
+
+Selma Paz, [2026.12.23 19:53]
+Boas
+
+ira, [2026.12.23 19:53]
+[ Foto ]
+
+MLAurich, [2026.12.23 19:53]
+presente
+
+Carlos, [2026.12.23 19:53]
+presente 👍
+
+Tkapa, [2026.12.23 19:53]
+[ Foto ]
+
+alan, [2026.12.23 19:53]
+boa noite estou presente para a reuniao
+
+mariocosta, [2026.12.23 19:53]
+[ Foto ]
+
+Simoes1974, [2026.12.23 19:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9db027fbe6628b3eef313a260013ca3390969a26852129fd4cb5293a44a27f13.png)
+[Contexto 2](../../assets/originals/876b4ce71e9d3ac89f2ef8c027a6ba972e4670e7b1b6ca66e0888d1368d7997e.png)
+[Contexto 3](../../assets/originals/b60f220a6e55bc5ac99c4910cfcaf3ef85550dc594e5f23260dd453a4bcd38f2.png)
+[Contexto 4](../../assets/originals/043f164ac5d38c79c88f6fc89a19cfd54348cbcc897b9e216e589bf4daf76bee.png)
+[Contexto 5](../../assets/originals/a05cc6547b408181fac9ab42d81ce2e9ddd6de0e968b9e22eaef98c0851e9621.png)
+[Contexto 6](../../assets/originals/390047cc20e5cda8db2812a595ba99529f112541f7b6244606fc77dce2d4764f.png)
+[Contexto 7](../../assets/originals/91df31c032644f7082eee238f6d548156283b1eb4ac9e07957ea284ba7ad5ffc.png)
+[Contexto 8](../../assets/originals/b4267647a313a34279f658f1587280c42090ce75fbe0d9e3418e76941aad8374.png)
+
