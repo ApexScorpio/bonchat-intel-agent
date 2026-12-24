@@ -283,3 +283,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9a4a927b92c0ec62c6e566a560b3d5f504b218ff9dddbba596d0893a6d22cb8b.png)
 [Contexto 8](../../assets/originals/8428f0c0cf7848165a4928e3dffacc8849a05b480d5cf8331999f842727e7880.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/80ce1f468ca856d1bfaef24a1e8e2d8ec13113721638cf9cdb1f80f70f278fee.png)
+
+```text
+Alexandra Salvador, [2026.12.23 21:43]
+[ Foto ]
+
+Pedro Esteves, [2026.12.23 21:44]
+❤️❤️
+
+Alexandra Salvador, [2026.12.23 21:44]
+💪💪💪💪💪
+
+Theodore, [2026.12.23 21:48]
+[ Foto ]
+
+Liliana, [2026.12.23 21:48]
+top👌🏻
+
+mychel, [2026.12.23 21:52]
+Alguém sabe me informar do código da noite ?
+
+Nuno Ferreira TIMI, [2026.12.23 21:52]
+parece que conheco esta feira se for no rio de janeiro
+
+Nuno Ferreira TIMI, [2026.12.23 21:53]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 21:53]
+ai esta
+
+Aguiar, [2026.12.23 21:54]
+ola boa noite
+
+Aliona, [2026.12.23 21:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ec81269295deef45de145d477af79f15d5962a2c3178a07a4cf445484503f6e9.png)
+[Contexto 2](../../assets/originals/12e9da18263f2c38f4e23ec7573b9f8fc333bf678d534c803dfb032b3b8badd1.png)
+[Contexto 3](../../assets/originals/8972e7e6d0d138ea3ec7f573efee6bf2f90f13c2bbaaac1cdab6a03d2929bcda.png)
+[Contexto 4](../../assets/originals/16e9d8700d9ad23f3fe3f84a1c4423203e176a500fda03dcc70c4704f5987ae1.png)
+[Contexto 5](../../assets/originals/fc4e5a8517662ef74d178b7f48c0e003fb0d601eb1ea4197524b8347e0f173d6.png)
+[Contexto 6](../../assets/originals/c68c786faf7a092d5f9c88dadac8be6fd20b0d4cc71e957adbe562f4337ea47d.png)
+[Contexto 7](../../assets/originals/b8c04352beedb80e33d12bbdebb8dfd0ce95a4a46b483f4937d8d3b20bf6ca53.png)
+[Contexto 8](../../assets/originals/80ce1f468ca856d1bfaef24a1e8e2d8ec13113721638cf9cdb1f80f70f278fee.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/604549546e3663ae39397cab5a520d1c92ae4ebef8c828229f925c9264315d76.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.23 21:38]
+Mesmo
+
+Fatima Carvalho, [2026.12.23 21:39]
+Todos por um e um por todos💪💪💪💪💪 poucos mas unidos😊😊😊🔥
+
+Fernanda, [2026.12.23 21:39]
+grupo. Theodore  e um espectáculo
+
+carla, [2026.12.23 21:39]
+Sempre Theodore 🌺
+
+Rosário Matoso, [2026.12.23 21:39]
+sempre juntos💪
+
+Fatima Carvalho, [2026.12.23 21:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 21:39]
+poucos ? ja nem assim tao poucos
+
+Mena, [2026.12.23 21:39]
+[ Foto ]
+
+Mena, [2026.12.23 21:40]
+Theodore é o melhor 👏👏👏
+
+Alexandra Salvador, [2026.12.23 21:43]
+[ Foto ]
+
+Pedro Esteves, [2026.12.23 21:44]
+❤️❤️
+
+Alexandra Salvador, [2026.12.23 21:44]
+💪💪💪💪💪
+
+Theodore, [2026.12.23 21:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d09199a0dd55dfcaa1b077bad8d85138176159ba557d065e437b162cf337f3ed.png)
+[Contexto 2](../../assets/originals/cbafc2a35c89387b7f016ed91af01ac03c318b8373cb4ab62129b5054b9b4a39.png)
+[Contexto 3](../../assets/originals/94d352025dcbbf8de63b326fe8bf2bffa1526e6fcf7d7b19129a1bc301a547a8.png)
+[Contexto 4](../../assets/originals/ab68359851f4a4fcc1fc076eb43b2a75a499167251ba0868331a7c6631be50fc.png)
+[Contexto 5](../../assets/originals/7c789d75c1044ed2e18310163c1199b1229fbd77cfafb9cabbc13b647a28d8c2.png)
+[Contexto 6](../../assets/originals/011890ae9d093dbf3777caeaae7317acd72109c34f2412f2d80a866ee7e79ac3.png)
+[Contexto 7](../../assets/originals/03f9573ca0a945b8368b3746856319d22dd81a0064c37c109ac35b4239c5fa10.png)
+[Contexto 8](../../assets/originals/604549546e3663ae39397cab5a520d1c92ae4ebef8c828229f925c9264315d76.png)
+
