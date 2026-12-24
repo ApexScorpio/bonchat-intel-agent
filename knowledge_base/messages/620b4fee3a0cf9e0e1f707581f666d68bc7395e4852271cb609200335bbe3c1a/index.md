@@ -17292,3 +17292,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c5d050dc0c19bb155db9dd2e1ed837faec35cf0aaf7b8d90129d18f6cac0ca02.png)
 [Contexto 8](../../assets/originals/f71bd8907239291b6cc8d0be965e4ed6c30258b5cd78438312ee6e3e515bc444.png)
 
+## Bloco 318
+
+[Imagem de contexto](../../assets/originals/201ad215a5fb84391020802de82c1d3ab30176d8fcee6ff83405e79b56ead5d1.png)
+
+```text
+Lazara Duarte, [2026.12.23 13:14]
+[ Foto ]
+
+Dinis, [2026.12.23 13:14]
+[ Foto ]
+
+lorena, [2026.12.23 13:14]
+obrigada timi
+
+Elina, [2026.12.23 13:14]
+Olá a todos, sou a Elina. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Ester Nunes, [2026.12.23 13:14]
+0.6
+obrigada
+
+Filipe, [2026.12.23 13:14]
+[ Foto ]
+
+Costa, [2026.12.23 13:14]
+0.66
+
+Alessandra, [2026.12.23 13:14]
+1,17 obrigada
+
+Meire, [2026.12.23 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f71bd8907239291b6cc8d0be965e4ed6c30258b5cd78438312ee6e3e515bc444.png)
+[Contexto 2](../../assets/originals/d45f41c4c75c46185219f61e301b0d058c8cce3239841b05a9367b4107f969dd.png)
+[Contexto 3](../../assets/originals/c54f3d80efc1cfcfdc609396caf7c848af3538c3f943a7522c71098fe2ba13a1.png)
+[Contexto 4](../../assets/originals/0a7580d898026965c4c7be2223d848a7964fd4501e1cdb7d4c6abd1562987de5.png)
+[Contexto 5](../../assets/originals/8cb358f61cb0c254d8ba490fc043d185d08b407eec115dcf2ba90fd091b24b90.png)
+[Contexto 6](../../assets/originals/2579bac0880b806cc7b6fc7b5e13b73ebc92bfa63d377c9bc56f81174025e125.png)
+[Contexto 7](../../assets/originals/aaa6a1233aba24b22704b412869fc39abc0ae92485f11aa0c502bbedba5d8a5f.png)
+[Contexto 8](../../assets/originals/201ad215a5fb84391020802de82c1d3ab30176d8fcee6ff83405e79b56ead5d1.png)
+
+## Bloco 319
+
+[Imagem de contexto](../../assets/originals/76a191839564ba6c61d0efcdcf5edc69c711af7236753a981cbb9b2f3adebbd4.png)
+
+```text
+Silva, [2026.12.23 13:14]
+[ Foto ]
+
+TIMI, [2026.12.23 13:14]
+Número da sorte de hoje:  616638 
+
+Número da sorte especial de hoje: xx.38=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Moraes, [2026.12.23 13:14]
+😃
+
+Elina, [2026.12.23 13:14]
+[ Foto ]
+
+Lazara Duarte, [2026.12.23 13:14]
+[ Foto ]
+
+Dinis, [2026.12.23 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad4f87ab4e098931bce1750de6a2b9bb19941d45d43cb0bbd1af7734dcd25049.png)
+[Contexto 2](../../assets/originals/2419f0c28d9e9049473dc16992a84d38b393af247b3192499fa781a9a59aa388.png)
+[Contexto 3](../../assets/originals/1bbb8cdd1ac444e1c35712d536db5911b97e7b5377f2da6a3a25824097d0f2ba.png)
+[Contexto 4](../../assets/originals/c0e3e83a32d5b5cf6048ca18f763c08300a20091a79aba8597ac1c95669ae3b8.png)
+[Contexto 5](../../assets/originals/7659bada7da4452e0c00a98a2c65e4fb906e25ec84d028b27a86dbaf212eecb5.png)
+[Contexto 6](../../assets/originals/57b7192ec40dd93502f1da79c181011d05ffe5de55651a03f6b081f8b93192e2.png)
+[Contexto 7](../../assets/originals/da9e9da582a365216eec0764b1155dc8066d1f938cd52dfc959684b6caec4ca0.png)
+[Contexto 8](../../assets/originals/76a191839564ba6c61d0efcdcf5edc69c711af7236753a981cbb9b2f3adebbd4.png)
+
+## Bloco 320
+
+[Imagem de contexto](../../assets/originals/4baec3c10aa0c56db93eb681f2f1c45b75f4df9c5873d22cae4a771959fba3a2.png)
+
+```text
+FerMatos, [2026.12.23 13:14]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.23 13:14]
+[ Foto ]
+
+Elina, [2026.12.23 13:14]
+[ Foto ]
+
+Ray, [2026.12.23 13:14]
+pronto
+
+Elina, [2026.12.23 13:14]
+O meu amigo já tem o dispositivo T5, tornou-se parceiro TIMI e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6. Eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+Silva, [2026.12.23 13:14]
+[ Foto ]
+
+TIMI, [2026.12.23 13:14]
+Número da sorte de hoje:  616638 
+
+Número da sorte especial de hoje: xx.38=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8bda41c2f4cba57a03180d596212d214cc0917fce17ebb442b90e37696571d0.png)
+[Contexto 2](../../assets/originals/0cec96a6081d5c8515a65f77914f57a17c78c5bf88c0d06e4f02af0d9df3085c.png)
+[Contexto 3](../../assets/originals/a518e513710ce8337cdbaaf2b6f6b13d86ccfa92dbe26c7d8d2e767b721ec99d.png)
+[Contexto 4](../../assets/originals/9d34dfba29af2a95d183bc6057b790c6ae41cc40b6165141aa3fd205ac554a19.png)
+[Contexto 5](../../assets/originals/1208a06cd8dae986a8d9c0fbc70ea209e50e6fe7b4dfcd3bd0ddb24a6d0bc495.png)
+[Contexto 6](../../assets/originals/f3b9c36021b0f569dc91911857b0fe78eb57439b08bc428b6c55d7d7749d55c7.png)
+[Contexto 7](../../assets/originals/a9293cc64f2f67af879d1385c5c735afde22b2fe0fcf256684a6dfa0da9dc930.png)
+[Contexto 8](../../assets/originals/4baec3c10aa0c56db93eb681f2f1c45b75f4df9c5873d22cae4a771959fba3a2.png)
+
