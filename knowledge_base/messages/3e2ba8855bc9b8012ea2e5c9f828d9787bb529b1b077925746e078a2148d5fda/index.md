@@ -8330,3 +8330,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e4334cb88b5ef670a96b3f4910459fb3eee3d84cf31bc3c4a863d6e8015a8d7a.png)
 [Contexto 8](../../assets/originals/f993a340426293af83c96c0762a7cc8d7c13fa3fa4b98a2115cd7ac0c6bdfe16.png)
 
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/96441b382df31c712f0d111602b8ff12113d3b7de9643bc0981f174133830698.png)
+
+```text
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 14 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5363267eedfdc8a5ce46b8d2bea7d3d0548f735f40c2a4733c7d4e4d6e5e713d.png)
+[Contexto 2](../../assets/originals/578eb21f2204cf9bdc1f309d2ac1336d2efb9f53d042b4c9e1f839756aee6d86.png)
+[Contexto 3](../../assets/originals/7c41957abf8430cba902759e7551784db42f606e22bd7a3930bb9762241a1a73.png)
+[Contexto 4](../../assets/originals/7979f51b97a7b17c0a6c4bf603a8d392413eee6e728439c76962835fc95f87a0.png)
+[Contexto 5](../../assets/originals/493ad3b9be040d6b9a68b472058e011fad23fc32fb4ab4a6c86267a796be513c.png)
+[Contexto 6](../../assets/originals/7a85dbdc952c61771c1ff11daeb9632d4dec65b6d20467bc8bcf531418e15be1.png)
+[Contexto 7](../../assets/originals/908985a30d10e7d4b509f6635552502e0eac8cab913d60a207efa03175038271.png)
+[Contexto 8](../../assets/originals/96441b382df31c712f0d111602b8ff12113d3b7de9643bc0981f174133830698.png)
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/eef9d6aa4a26b2e0cc6f714da41b77f2db61f72b42693e4f2c85794224a8c780.png)
+
+```text
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+🎄 Espalhe as boas festas TIMI!
+
+Podes comprar doces ou pequenas lembranças para oferecer a colegas, família, amigos e vizinhos. O orçamento é de 5–10 dólares por presente e o custo é reembolsado por mim. Cada presente deve levar um cartão de Natal com a marca TIMI. Guarda a fatura e envia uma foto da mesma.
+
+📋 Faz primeiro a contagem de pessoas, presentes e orçamento total e reporta-me tudo junto. Vamos levar as boas festas TIMI a mais famílias em Portugal! 🎁
+
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 14 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96441b382df31c712f0d111602b8ff12113d3b7de9643bc0981f174133830698.png)
+[Contexto 2](../../assets/originals/7fdecfe0ac127f87390f4e9bda7e9406d3ac01ea481c0bbc254c77d9cfc3ddd1.png)
+[Contexto 3](../../assets/originals/248287ef64d3d9ee406f8e20a51dd195c233f4360cf756fd8b04bd9fc50f11da.png)
+[Contexto 4](../../assets/originals/8344df86de60bce3aaeffa641a584dca38aa710befb33dd07986c4303683007c.png)
+[Contexto 5](../../assets/originals/3ba3f3689b8ae649dfadad9a14a772b6b46713ade6ab504bde055f5fa32bca55.png)
+[Contexto 6](../../assets/originals/edee7257b2c6bcf7481aa5e7a1f7aaed217d3bb7f5aef61d018bf641b931545a.png)
+[Contexto 7](../../assets/originals/17b5523f1b4abdc1c1f29803784579a6d6b739c1f68c0fb32a2539b2a665940d.png)
+[Contexto 8](../../assets/originals/eef9d6aa4a26b2e0cc6f714da41b77f2db61f72b42693e4f2c85794224a8c780.png)
+
