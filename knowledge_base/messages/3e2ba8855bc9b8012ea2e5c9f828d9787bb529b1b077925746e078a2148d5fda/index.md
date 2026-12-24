@@ -3655,3 +3655,92 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/c9749af8e4b8ee3ca5416dbf013b193b616d18c4bfbd57d67dad79e7c7bc0124.png)
 [Contexto 9](../../assets/originals/348630260cda597eac6563feba29dfd20821ac191460594d2a1d721230525f82.png)
 
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/60b29f608715869d8961ed076a626b06c4c7f18dee8d22be29041ffc41fa95aa.png)
+
+```text
+Costa, [2026.12.23 19:09]
+[ Foto ]
+
+Costa, [2026.12.23 19:09]
+A empresa fornece a plataforma, e a equipa precisa de ser construída em conjunto. Esperamos que cada agente cumpra diligentemente as suas responsabilidades, lidere a sua equipa de forma eficaz e ajude os membros a crescer. A força da equipa advém da participação de cada indivíduo; só através do apoio mútuo e dos esforços conjuntos podemos ir mais longe.
+
+Miguel Ferreira, [2026.12.23 19:09]
+Obrigado TIMI, Obrigado Theodoro
+
+Costa, [2026.12.23 19:09]
+[ Foto ]
+
+Costa, [2026.12.23 19:10]
+Quer se trate de desenvolvimento de mercado, formação de equipas ou cooperação a longo prazo, a confiança mútua é sempre a base da colaboração. Caso surjam problemas durante o processo de colaboração ou dúvidas sobre a continuidade da parceria, poderá solicitar a desvinculação de acordo com a política da empresa, sem necessidade de apresentar justificações pessoais.
+
+Costa, [2026.12.23 19:10]
+A política de proteção de ativos anunciada pela empresa inclui o processamento do reembolso em 10 minutos e a proteção contra perdas de capital. As condições e procedimentos específicos aplicáveis ​​estão sujeitos à política oficial. A TIMI respeita a escolha de cada parceiro e valoriza os direitos e interesses legítimos de todos.
+
+Gicu, [2026.12.23 19:10]
+[ Foto ]
+
+Costa, [2026.12.23 19:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/348630260cda597eac6563feba29dfd20821ac191460594d2a1d721230525f82.png)
+[Contexto 2](../../assets/originals/829b1e260b52d7737f38b947796419fb6843814c3306accf887e620c803dc15c.png)
+[Contexto 3](../../assets/originals/22f32658fd21c65aaca751debd9cf25a81f6b93b504c5c3a44581cf1e4bc522e.png)
+[Contexto 4](../../assets/originals/5bcefe7fe355e59bd3a666af8d760d7062c478451199dfc3341450017c0c7c62.png)
+[Contexto 5](../../assets/originals/6eaef227752841542ebd162fc447e1fed326bb2515e42955a86d9cb7d291bd27.png)
+[Contexto 6](../../assets/originals/34d1cc40a85877d1153ea2214c39a871b6435ab848cd8c22c2234c79223d992e.png)
+[Contexto 7](../../assets/originals/20e1b446df9eeb4b2bc23068aca8feb665e9bd397d8d09e8c253ed9ca797f771.png)
+[Contexto 8](../../assets/originals/60b29f608715869d8961ed076a626b06c4c7f18dee8d22be29041ffc41fa95aa.png)
+
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/fb9aecf8c3d7b102cf553d9c0410704134e94f0d98c3e9e591aaeabad635f5da.png)
+
+```text
+Costa, [2026.12.23 19:05]
+Assim que as estatísticas estiverem concluídas, contacte imediatamente o seu gestor para informar o número específico de pessoas e o número de presentes, para que sejam tomadas as medidas necessárias.
+
+Costa, [2026.12.23 19:06]
+Todos os agentes devem garantir que esta mensagem é entregue a todos os membros da equipa, assegurando que a notificação é eficaz, as estatísticas são precisas e ninguém é esquecido!
+
+Costa, [2026.12.23 19:06]
+Esperamos levar as bênçãos natalícias da TIMI à vida de mais pessoas e espalhar este calor pelas ruas e ruelas de Portugal!
+
+jose ferreira, [2026.12.23 19:06]
+Hoje sai algum código ?
+
+Costa, [2026.12.23 19:08]
+Entretanto, após a última reunião com o Director Geral Jonathan, cada vez mais parceiros começaram a tomar medidas proactivas para trabalhar em direcção à meta de 2.500 euros de receitas mensais.
+
+Miguel Ferreira, [2026.12.23 19:08]
+[ Foto ]
+
+Costa, [2026.12.23 19:09]
+Muitos parceiros tornaram-se também elites e agentes da TIMI através dos seus próprios esforços. O crescimento destes parceiros excepcionais serve como um modelo a seguir por todos.
+
+Costa, [2026.12.23 19:09]
+[ Foto ]
+
+Costa, [2026.12.23 19:09]
+[ Foto ]
+
+Costa, [2026.12.23 19:09]
+A empresa fornece a plataforma, e a equipa precisa de ser construída em conjunto. Esperamos que cada agente cumpra diligentemente as suas responsabilidades, lidere a sua equipa de forma eficaz e ajude os membros a crescer. A força da equipa advém da participação de cada indivíduo; só através do apoio mútuo e dos esforços conjuntos podemos ir mais longe.
+
+Miguel Ferreira, [2026.12.23 19:09]
+Obrigado TIMI, Obrigado Theodoro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cdc2c8c7e95fe8b4e160c544f34b2bd8b22e6b485fed4db632780fc35ea0a7e5.png)
+[Contexto 2](../../assets/originals/08011501bd73feeec549d966ea639dadd5032b1926e4b4a26e3c43a9c2cbb60a.png)
+[Contexto 3](../../assets/originals/5ba4121e668534011ca2f50b351d2e6bff3fbf3f872d7c97aa5dffe8433fd69b.png)
+[Contexto 4](../../assets/originals/18d0ad3241b7d4f0b4f2f14c2ebda126ba268dfd12ad985218100fc76c3c6a7b.png)
+[Contexto 5](../../assets/originals/9049648caf0d1008abfb283f1a2f3b8cc5e724d2ae8428e231f11de392f908e8.png)
+[Contexto 6](../../assets/originals/ff8560f494910faa162c186deb1c8f64f4cb1d6072e3a0ec6d98f385aac6be73.png)
+[Contexto 7](../../assets/originals/18717c84a822d5ba2bf9000766e007940521226d876da3378936f34824bc0e2b.png)
+[Contexto 8](../../assets/originals/fb9aecf8c3d7b102cf553d9c0410704134e94f0d98c3e9e591aaeabad635f5da.png)
+
