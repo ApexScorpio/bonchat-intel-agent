@@ -8118,3 +8118,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1188f60742533f490439a3b6d63b1ff030d7021ea5aa8866edd28bee0dee331b.png)
 [Contexto 8](../../assets/originals/c59d78802cc07f4924d4cdcde5f4b1ae2f81e61901d16f65efd0a3fc9bb61dd5.png)
 
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/2b77d27a8e824aa2b355c70083c6e5139b86dfd6de7f23ec700be503bfa6e714.png)
+
+```text
+Bob, [2026.12.23 11:02]
+Se conhece alguém que possa ter interesse no TIMI, sinta-se à vontade para apresentar o nosso modelo de parceria e as diretrizes pertinentes, para que essa pessoa possa compreender de forma abrangente as oportunidades disponíveis. Além disso, os parceiros que cumpram os critérios da campanha poderão também ser elegíveis para recompensas adicionais por referência.
+
+TIMI, [2026.12.23 11:03]
+[ Vídeo ]
+
+TIMI, [2026.12.23 11:03]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+rosa, [2026.12.23 11:03]
+bom dia
+
+Bob, [2026.12.23 11:03]
+Amanhã é o último dia da atividade por tempo limitado, temos de agarrar a última oportunidade e dar tudo! Ao mesmo tempo, a atividade dos presentes de Natal tem de ser comunicada a cada membro, garantindo que todos compram ativamente presentes para oferecer a familiares, amigos, colegas e vizinhos. Quero que a nossa equipa seja a mais ativa e influente na entrega de presentes de Natal! O desempenho da atividade tem de disparar, e os presentes de Natal também têm de ser entregues com grande impacto!
+
+TIMI, [2026.12.23 11:03]
+[ Foto ]
+
+TIMI, [2026.12.23 11:03]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 13 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Gênero da Cruz, [2026.12.23 11:04]
+bom dia pessoal Timi
+
+Rodrigo Carvalho, [2026.12.23 11:07]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 11:07]
+Mais um levantamento bem-sucedido obrigado TIMI obrigado Theodoro
+
+Josiana, [2026.12.23 11:08]
+bom dia alguém sabe se já sair o código
+
+TIMI, [2026.12.23 11:08]
+[ Vídeo ]
+
+TIMI, [2026.12.23 11:08]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0d71532e542af1db014130642d9ffc86c6631c3c2b60a59819317d1dca76afb.png)
+[Contexto 2](../../assets/originals/4b63ebf407c29a7c546ced1b7e031797df2ad5a3c3191609b196d043bf38872b.png)
+[Contexto 3](../../assets/originals/a7f2eda8c702808a0914d1dc9cc429ccfc3d44c9047d93084940e2b5643bc9e8.png)
+[Contexto 4](../../assets/originals/f9441143167470cea34e68949bed55c50cd26a8fe363b9379d6b65e372b5b8e2.png)
+[Contexto 5](../../assets/originals/37337bc8c45924dc4e50d5c44bd99a628e11350b5dcd27e7938bb55010f1b867.png)
+[Contexto 6](../../assets/originals/5bfb59e9033f0be3e801d885a50d0bf848f6a834feca6d1a9593d0483e496b46.png)
+[Contexto 7](../../assets/originals/c67afbb38962a4c8af2dfb6e957ba3f1b9f580dddbeef7b69c1a9030b6846d90.png)
+[Contexto 8](../../assets/originals/2b77d27a8e824aa2b355c70083c6e5139b86dfd6de7f23ec700be503bfa6e714.png)
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/d0f9670a87bb10ad6b2660b77a2da96996b3a2e65c84efc7c4d939af2b45b1cc.png)
+
+```text
+Ferr.:, [2026.12.23 10:53]
+[ Foto ]
+
+Ferr.:, [2026.12.23 10:53]
+[ Foto ]
+
+seven, [2026.12.23 10:53]
+Bom dia.os presentes para familia e amigos sao entre os 5 e 10 dolares.
+palavras do theodore.
+
+João Olívio, [2026.12.23 10:53]
+boa dia
+
+Almas, [2026.12.23 11:00]
+[ Foto ]
+
+Bob, [2026.12.23 11:02]
+[ Foto ]
+
+bruno silva, [2026.12.23 11:02]
+Bom dia
+
+Bob, [2026.12.23 11:02]
+Se conhece alguém que possa ter interesse no TIMI, sinta-se à vontade para apresentar o nosso modelo de parceria e as diretrizes pertinentes, para que essa pessoa possa compreender de forma abrangente as oportunidades disponíveis. Além disso, os parceiros que cumpram os critérios da campanha poderão também ser elegíveis para recompensas adicionais por referência.
+
+TIMI, [2026.12.23 11:03]
+[ Vídeo ]
+
+TIMI, [2026.12.23 11:03]
+🚀🚀🚀Em 2 meses na TIMI, acumulou e recebeu 7773 euros. Todos os levantamentos foram creditados com sucesso, e os valores levantados foram ficando cada vez maiores.
+
+rosa, [2026.12.23 11:03]
+bom dia
+
+Bob, [2026.12.23 11:03]
+Amanhã é o último dia da atividade por tempo limitado, temos de agarrar a última oportunidade e dar tudo! Ao mesmo tempo, a atividade dos presentes de Natal tem de ser comunicada a cada membro, garantindo que todos compram ativamente presentes para oferecer a familiares, amigos, colegas e vizinhos. Quero que a nossa equipa seja a mais ativa e influente na entrega de presentes de Natal! O desempenho da atividade tem de disparar, e os presentes de Natal também têm de ser entregues com grande impacto!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b77d27a8e824aa2b355c70083c6e5139b86dfd6de7f23ec700be503bfa6e714.png)
+[Contexto 2](../../assets/originals/d4f74f5d3672e5c0891d21632c570e4cd84bedba82eb5ff2e05c5c8462abc5af.png)
+[Contexto 3](../../assets/originals/cbc82ac78d3b66d2df9d55fc5bc089ec9225ce349d7f34b99626d058eaec2f45.png)
+[Contexto 4](../../assets/originals/7e86260bf200782267061afbe1cbb0d086d7e70ae68155f83ef63f7b7852ed92.png)
+[Contexto 5](../../assets/originals/81f5bcee2ba7636b274635b027a488f4781bc2e58e11d2f4c1dfa2bae6d71ffa.png)
+[Contexto 6](../../assets/originals/719b0c059d2610a5bb46887cf0d64473c34ee45150148f7b829ea01aa1247a5e.png)
+[Contexto 7](../../assets/originals/106eb97492119503c0f6457ef2d6582850abb426c31a0c7cb7fce97ed4495fc0.png)
+[Contexto 8](../../assets/originals/d0f9670a87bb10ad6b2660b77a2da96996b3a2e65c84efc7c4d939af2b45b1cc.png)
+
