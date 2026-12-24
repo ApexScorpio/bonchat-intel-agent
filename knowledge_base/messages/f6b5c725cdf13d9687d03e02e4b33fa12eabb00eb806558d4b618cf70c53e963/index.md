@@ -9230,3 +9230,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/02885f7bc98c523d051fe6f9d9eb983f47f9b17dbe9ba949f0c73b66fd1fed03.png)
 [Contexto 8](../../assets/originals/d208c0c524a107378488fa4f7c5642cfdcbf1c75fd40ed2a4a395b4e2934d0e5.png)
 
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/c083718bf0669c2e24a2aad0002f49e3aa12305ef2814525d1c87fe94c887e48.png)
+
+```text
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+
+José Rosa, [2026.12.23 19:37]
+[ Foto ]
+
+maria, [2026.12.23 19:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab2111df1e4b51edfa6d2812adda76ec5bd4b7a5959a976bbc3b881b20997227.png)
+[Contexto 2](../../assets/originals/04a253e83ae9c99405e64c44b710c352acbc82ebc81a9315204ccd83ad51cdb8.png)
+[Contexto 3](../../assets/originals/5229fc6217e6f738fb1917293b83dd2eda387bddaa3ee6dae0abd3b0c4da4c8b.png)
+[Contexto 4](../../assets/originals/5b808c4bcfc170601da325b31fbed352fe06d9e8ac47743c8d36297f2c7552b5.png)
+[Contexto 5](../../assets/originals/85907dfb45a6be53381e73b36915f1f00ad69f58dbd27074c03d99d011b4d1c8.png)
+[Contexto 6](../../assets/originals/def15643084b3820b9ffe3a7ae4e7ebdcb16866accaf53dda008479fd9b15894.png)
+[Contexto 7](../../assets/originals/3da36d7af9defa5c60d01bd4952652cce25ba08035280ddae9a95b073934b034.png)
+[Contexto 8](../../assets/originals/c083718bf0669c2e24a2aad0002f49e3aa12305ef2814525d1c87fe94c887e48.png)
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/c85775ea85447b3cc9bf2b0317b270e86bf456abf594a9817aee0e3c6b71014a.png)
+
+```text
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c083718bf0669c2e24a2aad0002f49e3aa12305ef2814525d1c87fe94c887e48.png)
+[Contexto 2](../../assets/originals/603d6707efa7764fd881a6f365fc7967bec1395801a2ca74016b6985c85bb5af.png)
+[Contexto 3](../../assets/originals/bf7b4eac7418f090d03f271936181c0fee682590106be3fd2fa2086dcb3d00bb.png)
+[Contexto 4](../../assets/originals/c49e8d7fa399fd827a38567ab50e7f2f3d0f2bf1aa0b70d54c409268149566e5.png)
+[Contexto 5](../../assets/originals/e0d05a3ce89fadb240e1c1034a1971eb20b533a29d7625b350799271f1ae463b.png)
+[Contexto 6](../../assets/originals/23485b86d05e22881c2b6cf8b17be1614448a2558ea0cab7b7d2a3bad2062a4e.png)
+[Contexto 7](../../assets/originals/2802b0f89874a092869e3b314bd3be28fc941ea81f15778d724d0ed78947cfe9.png)
+[Contexto 8](../../assets/originals/c85775ea85447b3cc9bf2b0317b270e86bf456abf594a9817aee0e3c6b71014a.png)
+
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/a060811b7a6ddc06545bc90c7e7fbd7333850015a45ac57ced91ca1c9e3aa0a5.png)
+
+```text
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+
+Tania Martins, [2026.12.23 19:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c85775ea85447b3cc9bf2b0317b270e86bf456abf594a9817aee0e3c6b71014a.png)
+[Contexto 2](../../assets/originals/013d8338359a9103d90906c4dd2de49d4cc958b5e71c04665ddf1d5e5d3531d5.png)
+[Contexto 3](../../assets/originals/bfd27c0307dea9adc7d459b761503f5a17d0c1776f44b3d225d1c5eda5c08200.png)
+[Contexto 4](../../assets/originals/6ea243cbfbf38ac290ba8080aec12a0fe35e1db09fbddafb00b3430a15d5462b.png)
+[Contexto 5](../../assets/originals/50a78ded55d51604c26f016eedc08e6f487b0829e47b53ebe8d70a2361941ec7.png)
+[Contexto 6](../../assets/originals/8e9eb01bac7879e55816648c5cc750ce339bb33201382b561a249c733a1a0661.png)
+[Contexto 7](../../assets/originals/523fb4b9114c910e2b006e81a45a13168024db93bcb2ce16371145584cee25d3.png)
+[Contexto 8](../../assets/originals/9af202c3b2d6098ee2cfee8bf2d252ea4a391d133d379a62e2f7de8759f823e6.png)
+[Contexto 9](../../assets/originals/a060811b7a6ddc06545bc90c7e7fbd7333850015a45ac57ced91ca1c9e3aa0a5.png)
+
