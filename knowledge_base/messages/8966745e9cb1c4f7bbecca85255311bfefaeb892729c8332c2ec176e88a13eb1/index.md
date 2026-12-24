@@ -3617,3 +3617,219 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4fd5e02a9c870f9358320eae8b3f882a7bad94a4f3e1c5c3a6247be11cd802b4.png)
 [Contexto 8](../../assets/originals/a3b29abf5916e9dce56ec25f0a137fd4f6fce6c0da922af0bc3b5cf85de285b2.png)
 
+## Bloco 57
+
+[Imagem de contexto](../../assets/originals/96bd908f3c6cf9dddc313b772f7a73fc8cc6144e460c0aa51e00a0d1feb82c9b.png)
+
+```text
+Ncono, [2026.12.23 19:57]
+presente
+
+maria quintinhas, [2026.12.23 19:57]
+boa noite
+
+Raquel, [2026.12.23 19:57]
+presente
+
+Dora, [2026.12.23 19:57]
+presente
+
+Angelita, [2026.12.23 19:57]
+presente
+
+Maria, [2026.12.23 19:57]
+Boa Noite
+
+Muller, [2026.12.23 19:57]
+[ Foto ]
+
+Andreia, [2026.12.23 19:57]
+Presente
+
+afilhado, [2026.12.23 19:57]
+Boa noite!
+
+Amorim, [2026.12.23 19:57]
+[ Foto ]
+
+Danova, [2026.12.23 19:57]
+Boa noite
+
+Ivan, [2026.12.23 19:57]
+boa noite
+
+vanessa, [2026.12.23 19:58]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.👏👏👏
+
+Igor, [2026.12.23 19:58]
+presente
+
+Novosel, [2026.12.23 19:58]
+presente
+
+Célia, [2026.12.23 19:58]
+Olá boa noite presente
+
+Nora Teixeira, [2026.12.23 19:58]
+[ Foto ]
+
+elizangela luz, [2026.12.23 19:58]
+Presente
+
+Djalma Lucio, [2026.12.23 19:58]
+Boa noite
+
+Vânia, [2026.12.23 19:58]
+Presente
+
+Cardoso, [2026.12.23 19:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6dd208a4c72e767922e69e5246e1c0f821e00baac2219796f777fac4c943d3f4.png)
+[Contexto 2](../../assets/originals/69563d246946de2c43be2818573667470eeed83c4df28a933a77fd93bb9f34b4.png)
+[Contexto 3](../../assets/originals/631da03598f73a41c610f84ee247fb95ac4bb2ed4aa57b76506771972528dd29.png)
+[Contexto 4](../../assets/originals/e7bc8aa1cc2bec66ccce1f3b3bbaad008c8fd74ca9303d2fb0af3c0e3c4ffe88.png)
+[Contexto 5](../../assets/originals/43ad104f938d4a73ca8f8a29dc36d598c133581240431206f7a50c87db798262.png)
+[Contexto 6](../../assets/originals/18ee9114815d9a07694007133e911d2896044b904d1ae1d023cf085658a2aac5.png)
+[Contexto 7](../../assets/originals/a0870dc8af38d8e0a28ba2d9e5aa628b2c8cc8ec10642bbbd966a1b7917a2653.png)
+[Contexto 8](../../assets/originals/96bd908f3c6cf9dddc313b772f7a73fc8cc6144e460c0aa51e00a0d1feb82c9b.png)
+
+## Bloco 58
+
+[Imagem de contexto](../../assets/originals/7230b998e291b2e2427e1fe09ffd6d19bd04931c6931d7010b3c6b02f6db9329.png)
+
+```text
+Caetano, [2026.12.23 19:57]
+Presente boa noite
+
+MatheusG, [2026.12.23 19:57]
+Presente
+
+Paula Marques, [2026.12.23 19:57]
+James
+
+Mary B., [2026.12.23 19:57]
+Presente
+
+Bety, [2026.12.23 19:57]
+Estou aqui
+
+JosFer, [2026.12.23 19:57]
+presente
+
+Paula Marques, [2026.12.23 19:57]
+James
+
+Alexbs, [2026.12.23 19:57]
+boa
+
+vanessa, [2026.12.23 19:57]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.👏👏👏
+
+Morgado, [2026.12.23 19:57]
+boas
+
+Adelino Sousa, [2026.12.23 19:57]
+Boa noite
+
+Ricardo, [2026.12.23 19:57]
+Pronto
+
+Paula Marques, [2026.12.23 19:57]
+james
+
+Valentim, [2026.12.23 19:57]
+Boa noite
+
+Arthur, [2026.12.23 19:57]
+boa noite
+
+CarlosVarela, [2026.12.23 19:57]
+😂😂
+
+Silva, [2026.12.23 19:57]
+Espero que estejam todos bem
+
+Jéssica, [2026.12.23 19:57]
+presente
+
+Mendes, [2026.12.23 19:57]
+Olá gente boa 
+boa noite
+
+Ediney007, [2026.12.23 19:57]
+presente
+
+Isabelly, [2026.12.23 19:57]
+Presente
+
+CelinaG, [2026.12.23 19:57]
+👋🏼💚
+
+luis, [2026.12.23 19:57]
+presente
+
+calisto, [2026.12.23 19:57]
+Presente
+
+ana, [2026.12.23 19:57]
+Boa noite presente para a reunião
+
+Carla Ventura, [2026.12.23 19:57]
+Boa noite TIMIANOS 🙌🏻
+
+Lubov, [2026.12.23 19:57]
+presente
+
+valadas, [2026.12.23 19:57]
+[ Foto ]
+
+Cardoso, [2026.12.23 19:57]
+James
+
+Jauad, [2026.12.23 19:57]
+presente
+
+Ncono, [2026.12.23 19:57]
+presente
+
+maria quintinhas, [2026.12.23 19:57]
+boa noite
+
+Raquel, [2026.12.23 19:57]
+presente
+
+Dora, [2026.12.23 19:57]
+presente
+
+Angelita, [2026.12.23 19:57]
+presente
+
+Maria, [2026.12.23 19:57]
+Boa Noite
+
+Muller, [2026.12.23 19:57]
+[ Foto ]
+
+Andreia, [2026.12.23 19:57]
+Presente
+
+afilhado, [2026.12.23 19:57]
+Boa noite!
+
+Amorim, [2026.12.23 19:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dd8bce3a5fd211ce885673f715c8058d5733de603b30b8e1726e52527f93dade.png)
+[Contexto 2](../../assets/originals/27916e7c6be8109ab91ddf470c138f12e0eda3d8383f2be02361bb4ec9e58abc.png)
+[Contexto 3](../../assets/originals/c43b6b6eac221481e2bf444cd59a6229451a98b94dbc7e92bdbd28eec5ef4b06.png)
+[Contexto 4](../../assets/originals/185c2dbf785cf94125a8455663b0d413e748c3d2317d56763494fffd8a150ebd.png)
+[Contexto 5](../../assets/originals/fb89ee8f183d581eb18c9e92208cd29391784edf0c435d386fdc2ad6c1a6d8ec.png)
+[Contexto 6](../../assets/originals/8af92e806bf5f3ededef418dd09c7cc840bbf365d411ddcbefbe9f267149f0ab.png)
+[Contexto 7](../../assets/originals/9bb2900592015f1e6e0957361d3d03ecbbb2be8a29862c448fc201a868061408.png)
+[Contexto 8](../../assets/originals/7230b998e291b2e2427e1fe09ffd6d19bd04931c6931d7010b3c6b02f6db9329.png)
+
