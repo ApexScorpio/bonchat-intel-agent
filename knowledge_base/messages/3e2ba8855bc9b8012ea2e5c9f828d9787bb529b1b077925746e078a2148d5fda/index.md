@@ -7893,3 +7893,108 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/263621c147a20ce964b941355ecfb1253dac3f6e64638cea39cc700d2600264d.png)
 [Contexto 9](../../assets/originals/18d4e49109dd7571e32d87abf380e9f26267592240abc436a40162c521e49a4a.png)
 
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/df1c0bf9d6ed0b9054187ae0de160a0decaecb6299f1358cd6991c32ee431663.png)
+
+```text
+Sílvia Diogo, [2026.12.23 11:10]
+Desejamos a todos os parceiros da TIMI um Feliz Natal! Que vocês e as vossas famílias tenham uma época festiva calorosa, feliz e repleta de alegria!
+
+Sílvia Diogo, [2026.12.23 11:10]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:11]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:11]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Emília, [2026.12.23 11:11]
+[ Foto ]
+
+Emília, [2026.12.23 11:11]
+Sou a Emília e hoje recrutei com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão dos novos membros: 1300 USDT (T4) 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT 195 USDT
+💵 Bónus de recrutamento de 50%: 97.5 USDT 97.5 USDT
+Bónus de promoção: 80 USDT
+Bónus de elite SS de 50%: 500 USDT
+
+Recompensas acumuladas: 1165 USDT
+
+O meu amigo recebeu o direito de utilização do dispositivo T5 durante 5 dias: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18d4e49109dd7571e32d87abf380e9f26267592240abc436a40162c521e49a4a.png)
+[Contexto 2](../../assets/originals/849927eeaa146e8cb43dd84c578d2c81c4c1fc3e2032a8d9dac57edac6546709.png)
+[Contexto 3](../../assets/originals/1c3ab2dfa222cf34f347cd9a7cc54a307b0943a1048192ee30d93488fda1055c.png)
+[Contexto 4](../../assets/originals/6f3bfa9234026540111fa1fd3a87d68281dbee26c557e20a421bb975110ebba9.png)
+[Contexto 5](../../assets/originals/3b0e27118445ef31eb0feec08d3224b93296ad56655973eff20c1927f5718586.png)
+[Contexto 6](../../assets/originals/12482cbab869fbe572295e4e013f4d79a18a444f1cf355521b5cab97b1611a1a.png)
+[Contexto 7](../../assets/originals/f3e6772dcbcc268605895e5e48b655a59b2be9c2cc9ef4c7512ee80e0188da76.png)
+[Contexto 8](../../assets/originals/df1c0bf9d6ed0b9054187ae0de160a0decaecb6299f1358cd6991c32ee431663.png)
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/c8bf90c07ac3be813d220d392f9779eb77f43f3e6ef5aabe7ab463e7f764500e.png)
+
+```text
+Sílvia Diogo, [2026.12.23 11:10]
+Ao longo do último ano, o mercado sofreu alterações significativas, e surgiram várias perspetivas — por vezes, até conflituantes. Contudo, o que realmente merece a nossa atenção é o progresso efetivamente alcançado, o crescimento da nossa equipa e o empenho dedicado de cada um dos nossos parceiros ao longo do ano.
+
+Sílvia Diogo, [2026.12.23 11:10]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:10]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:10]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:10]
+Este Natal, a TIMI preparou, uma vez mais, doces para si — um pequeno gesto pensado para ajudar os amigos, colegas e familiares que o rodeiam a sentir o calor da época festiva.
+
+Sílvia Diogo, [2026.12.23 11:10]
+O Natal é um momento de partilha de bênçãos com a família, os amigos e as pessoas que nos rodeiam. Incentivo todos a planearem com antecedência e a prepararem pequenas lembranças para os seus familiares, amigos, colegas e vizinhos, para que a alegria desta época possa ser partilhada com ainda mais pessoas.
+
+Sílvia Diogo, [2026.12.23 11:10]
+Entretanto, por favor, verifique previamente quais são as suas necessidades em relação aos presentes e informe as quantidades pretendidas ao seu gestor, para que tudo possa ser consolidado e coordenado. Planeie de acordo com as suas necessidades reais, garantindo que cada presente chega a alguém que realmente merece os seus bons votos.
+
+Sílvia Diogo, [2026.12.23 11:10]
+Por fim, espero que todos aproveitem ao máximo o último dia do evento, planeiem o Natal com antecedência e se preparem para o novo ano.
+
+Sílvia Diogo, [2026.12.23 11:10]
+Desejamos a todos os parceiros da TIMI um Feliz Natal! Que vocês e as vossas famílias tenham uma época festiva calorosa, feliz e repleta de alegria!
+
+Sílvia Diogo, [2026.12.23 11:10]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df1c0bf9d6ed0b9054187ae0de160a0decaecb6299f1358cd6991c32ee431663.png)
+[Contexto 2](../../assets/originals/f366b0c27b2386104bc4ad44821ee76e3a693952e20ee90224019a25c35d45ee.png)
+[Contexto 3](../../assets/originals/325c36488e51c8aeda3e22d5645698b8f0cd93ef5bd0adc7b634b07880aef015.png)
+[Contexto 4](../../assets/originals/b31c434af451262259ec06be6e8c3cf890e0a019cb0e6af3c8531419e7043a72.png)
+[Contexto 5](../../assets/originals/fa0c76127cbfb3129b4567a030fb0e0e5ff1edd491f485ad671ae64dc75fd564.png)
+[Contexto 6](../../assets/originals/b22074b620a5d0aa062d5da3e24b9d778b9fa4649cef6afcb96bcde170876d63.png)
+[Contexto 7](../../assets/originals/55ca95b1b1ee60b024b60beee3c73abb5ab5d97c6df95be0a84c11811cc723cb.png)
+[Contexto 8](../../assets/originals/c8bf90c07ac3be813d220d392f9779eb77f43f3e6ef5aabe7ab463e7f764500e.png)
+
