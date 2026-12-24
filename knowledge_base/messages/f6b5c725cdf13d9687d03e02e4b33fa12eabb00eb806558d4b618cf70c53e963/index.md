@@ -10753,3 +10753,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8100ac0df58a1afe19b39198a7f7cf68e624814d3cb1ed183e9cbd77d91cd6cc.png)
 [Contexto 8](../../assets/originals/8ebab511ff48ae9a3abc2bd6bfb2024f0534f056f560a430a1269bdf635c1c87.png)
 
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/010afef997ae284e02496b64df839dc013f3020f347df5c405309d62137ef7b4.png)
+
+```text
+duduiguaba, [2026.12.23 18:10]
+Boa tarde
+
+Francisco, [2026.12.23 18:10]
+[ Foto ]
+
+Francisco, [2026.12.23 18:11]
+Convidei um amigo a comprar o T4 para entrar na TIMI e tornar-se parceiro, recebi 50% de comissão e o meu amigo ainda pode usufruir de 5 dias de rendimento do equipamento T5.
+
+María, [2026.12.23 18:12]
+@Francisco Parabéns por teres adicionado um novo membro à tua equipa 👏🏻👏🏻
+
+Cristina, [2026.12.23 18:13]
+boa noite parceiro
+
+Francisco, [2026.12.23 18:14]
+[ Foto ]
+
+Dolores, [2026.12.23 18:15]
+[ Foto ]
+
+djalo1, [2026.12.23 18:17]
+boa tarde a todos
+
+Thiago lima, [2026.12.23 18:17]
+Hoje me tornei Agente Júnior, ao recrutar meu terceiro L1.
+E como recompensa recebi 80 usdt de promoção, e mais 150 usdt por ter alcançado 50% da Equipe S
+
+Obrigada Theodore, seguimos crescendo!
+
+Francisco, [2026.12.23 18:18]
+[ Foto ]
+
+Francisco, [2026.12.23 18:18]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ebab511ff48ae9a3abc2bd6bfb2024f0534f056f560a430a1269bdf635c1c87.png)
+[Contexto 2](../../assets/originals/cda35d0873d356aa4e6937de5098f0abce46f5b510fb37b02f5c8893926de8aa.png)
+[Contexto 3](../../assets/originals/4c15202d062fc4e5db0294624dbad5b20ee42b22b956b7c736c23fd0d3adf68b.png)
+[Contexto 4](../../assets/originals/823dbafc41e549121108a02ab3383527e190bfd1b4fb1192e1fa0d83d0d217ac.png)
+[Contexto 5](../../assets/originals/d32ee5574318d18825f8ac6d9b5147b87e95d1e317c31c7f781753608ff6c3e0.png)
+[Contexto 6](../../assets/originals/19da124f7babd8029b34bd712aabd0055499d837df8a26b536ce604a32efc89c.png)
+[Contexto 7](../../assets/originals/2b0c8a2d8fab6f1792cdbb78c701a925b6c30cd7cca47316d2fac0865d858fe1.png)
+[Contexto 8](../../assets/originals/010afef997ae284e02496b64df839dc013f3020f347df5c405309d62137ef7b4.png)
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/5acd41d6cef048341688b232e7f90de3c0f29841988e7bb34e10237eb4e52420.png)
+
+```text
+TIMI, [2026.12.23 17:59]
+[ Foto ]
+
+TIMI, [2026.12.23 17:59]
+🎉 Para celebrar a chegada do Natal, a TIMI incentiva cada parceiro a preparar um presente de Natal cheio de significado para os amigos que vos rodeiam.
+
+🎁 Podem organizar antecipadamente a lista de amigos e solicitar ao vosso gestor a verba para os presentes; depois de aprovada, as despesas correspondentes serão suportadas pelo gestor, de acordo com o plano aprovado.
+
+🌟 Vamos transmitir juntos a alegria do Natal e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Duarte, [2026.12.23 18:01]
+Já falei com o gerente e amanhã também vou comprar alguns presentes de Natal 👍🏻
+
+TIMI-405-Estetica, [2026.12.23 18:03]
+[ Vídeo ]
+
+TIMI, [2026.12.23 18:05]
+[ Foto ]
+
+TIMI, [2026.12.23 18:05]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 6 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Fatima Carvalho, [2026.12.23 18:07]
+[ Vídeo ]
+
+Márcio, [2026.12.23 18:10]
+Que horas soltam o código?
+
+duduiguaba, [2026.12.23 18:10]
+Boa tarde
+
+Francisco, [2026.12.23 18:10]
+[ Foto ]
+
+Francisco, [2026.12.23 18:11]
+Convidei um amigo a comprar o T4 para entrar na TIMI e tornar-se parceiro, recebi 50% de comissão e o meu amigo ainda pode usufruir de 5 dias de rendimento do equipamento T5.
+
+María, [2026.12.23 18:12]
+@Francisco Parabéns por teres adicionado um novo membro à tua equipa 👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/010afef997ae284e02496b64df839dc013f3020f347df5c405309d62137ef7b4.png)
+[Contexto 2](../../assets/originals/b0d407db5c19a62b1877436845ee284c51d7a77a96245160b49a8b346141d891.png)
+[Contexto 3](../../assets/originals/890e89a69c14d88c9f430ae4e6a9087e0a88253ca99c349f89d37b2df5953e49.png)
+[Contexto 4](../../assets/originals/099adea1fbb277a7b5a3546d5dc842693e40aac1e00975c3394f4765bf179f90.png)
+[Contexto 5](../../assets/originals/d1893475d74ec27cd2eba2fb8f949b9abb1687879ea42a224e4adc3687775518.png)
+[Contexto 6](../../assets/originals/7699291ece4c391c102d2b289d3eaf7abed19d07c3f955d1241ae2b1f8e8edbf.png)
+[Contexto 7](../../assets/originals/ab885921d1aeb99fe2aa77e3e96837aae3ba68b33e004baaf263fde680f96393.png)
+[Contexto 8](../../assets/originals/5acd41d6cef048341688b232e7f90de3c0f29841988e7bb34e10237eb4e52420.png)
+
