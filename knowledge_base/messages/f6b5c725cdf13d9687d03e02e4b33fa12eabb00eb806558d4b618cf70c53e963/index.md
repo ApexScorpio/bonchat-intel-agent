@@ -11018,3 +11018,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ddd1c38803038cf09114cf6e9136fd222171e9c29627a32259e905105a0beb5b.png)
 [Contexto 8](../../assets/originals/be49763ffbb783a24ebb9f50cbdbf5c168b615dc7782e6687abac8d7b548ce7a.png)
 
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/65deddf5d31b8dfa129c547c16beb9b3afbeab273b6970c9dd3b98f707e89ccb.png)
+
+```text
+WSousa, [2026.12.23 17:41]
+[ Foto ]
+
+WSousa, [2026.12.23 17:41]
+[ Foto ]
+
+WSousa, [2026.12.23 17:41]
+[ Foto ]
+
+WSousa, [2026.12.23 17:41]
+[ Foto ]
+
+Rickyson, [2026.12.23 17:42]
+[ Foto ]
+
+Dionisia, [2026.12.23 17:42]
+Sim sim tem razão são 740
+
+María, [2026.12.23 17:42]
+Este Pai Natal parece mesmo divertido kkkk
+
+Eduardo, [2026.12.23 17:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c35fca506abedb350fd5321c8f361ad198fcf4d21f672ab900ed9fe5996673a.png)
+[Contexto 2](../../assets/originals/ed7e4049a1d42f51ef365caa22eb55bc26daa5fc841e2841d824484ccbc634d2.png)
+[Contexto 3](../../assets/originals/7c3a180603b931d980a72c3adea47a315ef8a55f0e43b8f0c922004e1da2a6a6.png)
+[Contexto 4](../../assets/originals/9e384e3564f8872e3aa20c820474d53c5c504a1e21aa90c76f9af189ac0332e3.png)
+[Contexto 5](../../assets/originals/2cd95a8189119ab7518fb9f0a7f648a31fc3a85aa898d637070270ac09f50b30.png)
+[Contexto 6](../../assets/originals/e71aeb1f29d7b67f75637d907bb866d63e22c3620758fc0bbfa3ff23d12ce0e8.png)
+[Contexto 7](../../assets/originals/e3869deb29da275e2c94ac81425f483022f5e793bdf5898edba1177d2376bf61.png)
+[Contexto 8](../../assets/originals/65deddf5d31b8dfa129c547c16beb9b3afbeab273b6970c9dd3b98f707e89ccb.png)
+
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/eeb753483decf501858f1a94e3f9e67115d46bb64930c5e29c7b0ccf590bce59.png)
+
+```text
+WSousa, [2026.12.23 17:41]
+[ Foto ]
+
+WSousa, [2026.12.23 17:41]
+[ Foto ]
+
+WSousa, [2026.12.23 17:41]
+[ Foto ]
+
+WSousa, [2026.12.23 17:41]
+[ Foto ]
+
+WSousa, [2026.12.23 17:41]
+[ Foto ]
+
+WSousa, [2026.12.23 17:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65deddf5d31b8dfa129c547c16beb9b3afbeab273b6970c9dd3b98f707e89ccb.png)
+[Contexto 2](../../assets/originals/b4ae6707ab65bda0d68ed4ca6ea4a29568f34875a75a26543a5b74e96d46a89d.png)
+[Contexto 3](../../assets/originals/4c40c8aaabf248fd48430e023be20e6a6b0c336872bbc30f20aecf13a952bf30.png)
+[Contexto 4](../../assets/originals/9fd898e1c0101f4a347ab9dcfc6a2e27eb76e1eb24b26b6f452343c0d751aa13.png)
+[Contexto 5](../../assets/originals/e09db652ef445bbf9df982a56c2a8bf0e416f5dba0655324745ffbbeb078a3bb.png)
+[Contexto 6](../../assets/originals/63872a5cc71dc3747225f2923cab1759d1c7e380847d953da0740eb82cbdd4a2.png)
+[Contexto 7](../../assets/originals/dca64a789a8b711d9318ac7008e77d01129d63b19a8a611115a2b628b448a2d5.png)
+[Contexto 8](../../assets/originals/eeb753483decf501858f1a94e3f9e67115d46bb64930c5e29c7b0ccf590bce59.png)
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/291d00c864c6a514dd748ecfca2abc67ca19726ddccdf362e26f3c9ffdda7a28.png)
+
+```text
+TIMI, [2026.12.23 17:34]
+🎉 Parabéns calorosos ao excelente parceiro Dario, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que todos tomem o Dario como exemplo, ajam proativamente, liderem a equipa a crescer em conjunto e criem com ações concretas os seus próprios resultados brilhantes!
+
+Bruno Rodrigues, [2026.12.23 17:34]
+queria agradecer ao James melhor
+
+carla, [2026.12.23 17:34]
+💪🚴‍♀️👏
+
+Bruno Rodrigues, [2026.12.23 17:34]
+pelo bônus e agora sou nível 1
+
+Bruno Rodrigues, [2026.12.23 17:35]
+[ Foto ]
+
+María, [2026.12.23 17:36]
+Parabéns pela tua promoção a agente de nível 1 👏🏻👏🏻
+
+Joaosousa, [2026.12.23 17:36]
+a promoção de T3 para T4 ainda está disponível até às 24h?
+
+Francisco, [2026.12.23 17:37]
+Atualmente não há nenhuma promoção de upgrade
+
+Joaosousa, [2026.12.23 17:38]
+ah ok
+
+Joaosousa, [2026.12.23 17:38]
+qual o valor para subir de T3 para T4?
+
+Joaosousa, [2026.12.23 17:38]
+540$?
+
+Dionisia, [2026.12.23 17:39]
+560dolares
+
+M、aA, [2026.12.23 17:40]
+1300 menos 560 é igual a 740 USDT de diferença
+
+Dionisia, [2026.12.23 17:41]
+Não há promoção o que termina hoje à meia noite é a recompensa de novos membros , se adquirir o equipamento T3 tem 3 dias para rolar o T4
+
+WSousa, [2026.12.23 17:41]
+[ Foto ]
+
+WSousa, [2026.12.23 17:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/569124d6e77b3eedf2e9673a13b0b57944ac985deaa93013042648a9efaea1f6.png)
+[Contexto 2](../../assets/originals/ecb2d4a57093e21235ddd14c8c9ce804ecfa64d3b60c18d19484528c9fd7992c.png)
+[Contexto 3](../../assets/originals/1d3bb2bfe78a65860ffc3ecf3312e51db96100e191622828265394b8e93891ea.png)
+[Contexto 4](../../assets/originals/b273e11be9fb5bce3a9306dcb4204686d5a6d4562eeb587c45b6c8165146c02d.png)
+[Contexto 5](../../assets/originals/c08dd3c043d0f613ce9ae21d63ede7a5eb81e2088aed73f698cc4d00f4e259bc.png)
+[Contexto 6](../../assets/originals/8bf9d8ff5306a31907270da0850655148e48041b6df38887066ab442913dcbe9.png)
+[Contexto 7](../../assets/originals/41718f21a196f1b37c37e047976045873c8aedd2e66df9345efbaf7e12055ce0.png)
+[Contexto 8](../../assets/originals/291d00c864c6a514dd748ecfca2abc67ca19726ddccdf362e26f3c9ffdda7a28.png)
+
