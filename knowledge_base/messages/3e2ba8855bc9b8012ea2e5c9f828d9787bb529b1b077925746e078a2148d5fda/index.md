@@ -7791,3 +7791,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ff7eb0da4d25672b5535fe5b20137bc329cedb023f6bf6f97a70f7d91a869af4.png)
 [Contexto 8](../../assets/originals/284e234a33b8e380d0af35e6b9457a7c6ee100645a2000f9342000b8d53a2842.png)
 
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/dde51a81a10fa346d643b53d7fcf15cdd58cab4aa8000e78a5e268287bd05650.png)
+
+```text
+Manuel Duarte, [2026.12.23 11:16]
+[ Foto ]
+
+Martim, [2026.12.23 11:16]
+[ Foto ]
+
+MNEVES, [2026.12.23 11:16]
+Bom dia parceiros!
+
+Martim, [2026.12.23 11:16]
+[ Foto ]
+
+Manuel Duarte, [2026.12.23 11:16]
+Recebimento dos fundos da Timi 
+Obrigado Theodore,  obrigado Timi
+
+Martim, [2026.12.23 11:17]
+[ Foto ]
+
+Martim, [2026.12.23 11:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/284e234a33b8e380d0af35e6b9457a7c6ee100645a2000f9342000b8d53a2842.png)
+[Contexto 2](../../assets/originals/d18b958aab073b1af1d193cb2129f5d079cd0af023dccd7514c298e43f175579.png)
+[Contexto 3](../../assets/originals/a29e682ed6c792a9d55491a22559c226d7b4e0a99fc161901d322b0e298410e0.png)
+[Contexto 4](../../assets/originals/ed28418cdaed834f45abbc9db406874f99aa512b0c70e4b188dccdf096f8d986.png)
+[Contexto 5](../../assets/originals/5ab2d2acd91946eaca64b2041fe32ecf3084d4f45884d123714f6e4810f491ed.png)
+[Contexto 6](../../assets/originals/2e8adb37a568f27991df728287285c2011214488c2fbbc010e199f2aa40332f0.png)
+[Contexto 7](../../assets/originals/8245996616eedaeb656f186d56ed0348eb6ba09ae26c920bd1583153656a2fc2.png)
+[Contexto 8](../../assets/originals/dde51a81a10fa346d643b53d7fcf15cdd58cab4aa8000e78a5e268287bd05650.png)
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/18d4e49109dd7571e32d87abf380e9f26267592240abc436a40162c521e49a4a.png)
+
+```text
+Emília, [2026.12.23 11:11]
+[ Foto ]
+
+Emília, [2026.12.23 11:11]
+Sou a Emília e hoje recrutei com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão dos novos membros: 1300 USDT (T4) 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT 195 USDT
+💵 Bónus de recrutamento de 50%: 97.5 USDT 97.5 USDT
+Bónus de promoção: 80 USDT
+Bónus de elite SS de 50%: 500 USDT
+
+Recompensas acumuladas: 1165 USDT
+
+O meu amigo recebeu o direito de utilização do dispositivo T5 durante 5 dias: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Leandro, [2026.12.23 11:15]
+bom dia
+
+Natanael, [2026.12.23 11:15]
+BOM DIA
+
+Marco, [2026.12.23 11:15]
+[ Foto ]
+
+Nuno, [2026.12.23 11:15]
+Sou o Nuno e hoje solicitei ao meu gestor um desafio de equipa.
+Acredito que, desde que haja objetivos e ação, é definitivamente possível concretizá-lo.
+
+Número de elementos da equipa: 4 pessoas
+Objetivo do desafio: 40 pessoas
+Duração do desafio: 20 dias
+Recompensa do desafio: iPhone 18
+
+Espero, através da minha própria ação, completar o desafio e receber a recompensa, e também espero motivar a equipa a progredir em conjunto e a crescer juntos.
+
+dania maia, [2026.12.23 11:15]
+Bom dia
+
+Manuel Duarte, [2026.12.23 11:16]
+[ Foto ]
+
+Martim, [2026.12.23 11:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dde51a81a10fa346d643b53d7fcf15cdd58cab4aa8000e78a5e268287bd05650.png)
+[Contexto 2](../../assets/originals/ebc997fe44fcb2e295ed5f7c6c0c6687c87ed6cb9bbdb7b78a3009a491aa1840.png)
+[Contexto 3](../../assets/originals/520ea3b8d5306c397e6a40d907293a30d592b5c438252ae1210993175bbec0fa.png)
+[Contexto 4](../../assets/originals/59534926cf3b5f581e71f5691b70a55fccef6ac8df8cab419698a2220da84d33.png)
+[Contexto 5](../../assets/originals/2d5dc5383a05ca4a1de9747e9ba4ec3519b2ea083c410cb0520ff978a3d8b91d.png)
+[Contexto 6](../../assets/originals/b2cac429524a9f2e2d92edce237edb99310e55f21be44d563b3a972c1c4ced31.png)
+[Contexto 7](../../assets/originals/b715900d79227e1c54daa16104f8d8972139315e49524247c7ed642765c9d202.png)
+[Contexto 8](../../assets/originals/263621c147a20ce964b941355ecfb1253dac3f6e64638cea39cc700d2600264d.png)
+[Contexto 9](../../assets/originals/18d4e49109dd7571e32d87abf380e9f26267592240abc436a40162c521e49a4a.png)
+
