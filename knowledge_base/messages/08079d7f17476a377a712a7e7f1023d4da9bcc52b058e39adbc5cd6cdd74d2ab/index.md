@@ -2759,3 +2759,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cf119ab0e77c40538abf2f6f8973874ddcd1be6658b74b4a769aaaea410950ad.png)
 [Contexto 8](../../assets/originals/4ed51e870cecf5195c7780522da95ef510f34eb8320f36e820d0c7ec72e87028.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/5d2a7f33edc49b25cd0713da137627194b706c02b7af4ab50e4f4d83362dc8a4.png)
+
+```text
+Sílvia Diogo, [2026.12.23 20:19]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 20:19]
+Por esta altura no ano passado, todos os parceiros da TIMI fizeram isto, e no final foram contabilizados mais de 8000 presentes enviados.
+
+Sílvia Diogo, [2026.12.23 20:19]
+Alguns ofereceram os presentes à família, outros a amigos, vizinhos e colegas, e também houve quem os oferecesse a estranhos que precisavam de ajuda.
+
+Sílvia Diogo, [2026.12.23 20:19]
+Um presente pode não ser caro, mas o sorriso que a outra pessoa mostra ao recebê-lo, acredito que todos ainda se lembram dele até hoje.
+
+Sílvia Diogo, [2026.12.23 20:19]
+Por isso, este ano não é exceção; esperamos continuar a transmitir este calor!
+
+Sílvia Diogo, [2026.12.23 20:19]
+Para celebrar a véspera de Natal e o Natal, todos os parceiros devem informar-se mutuamente, e cada líder de equipa também deve avisar os outros, para que cada parceiro prepare um presente para oferecer às pessoas que o rodeiam.
+
+Sílvia Diogo, [2026.12.23 20:19]
+As despesas com os presentes são reembolsadas pela empresa; antes de comprar, por favor confirmem com o vosso gestor o orçamento, a forma de reembolso e os comprovativos necessários.
+
+Sílvia Diogo, [2026.12.23 20:22]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 20:22]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 20:22]
+Vejam, já há muitos parceiros que prepararam antecipadamente os presentes de Natal!
+
+Sílvia Diogo, [2026.12.23 20:22]
+Os parceiros que ainda não prepararam também podem começar a preparar o presente cheio de significado que querem oferecer.
+
+Sílvia Diogo, [2026.12.23 20:22]
+Pode ser uma caixa de chocolates, uma garrafa de vinho, uma cesta de comida de Natal ou um pequeno presente que a outra pessoa já desejava há muito tempo.
+
+Sílvia Diogo, [2026.12.23 20:22]
+Não te preocupes com o dinheiro. Tu só precisas de oferecer o presente e partilhar; a TIMI paga a conta.
+
+Sílvia Diogo, [2026.12.23 20:22]
+No ano passado, oferecemos juntos 8.000 presentes. Este ano, já temos mais parceiros de diferentes países e cidades.
+
+Sílvia Diogo, [2026.12.23 20:22]
+Estou muito ansioso pelo Natal deste ano, para ver mais famílias a mostrar sorrisos de felicidade por causa deste gesto.
+
+Sílvia Diogo, [2026.12.23 20:22]
+Esperamos também que cada líder de equipa transmita atempadamente este amor aos membros da sua equipa. A empresa espera que todos os parceiros façam isto em conjunto, para que mais pessoas à vossa volta recebam os presentes da TIMI e sintam o amor da TIMI.
+
+Sílvia Diogo, [2026.12.23 20:25]
+Todos podem registar os belos momentos da oferta dos presentes e, depois de obterem o consentimento da outra pessoa, partilhá-los no grupo, para sentirmos juntos o calor natalício de diferentes cidades!
+
+Sílvia Diogo, [2026.12.23 20:26]
+Um presente pode aquecer uma pessoa.
+Um grupo de pessoas a transmitir bondade em conjunto tem a oportunidade de aquecer uma cidade inteira.
+É também isto que a TIMI espera continuar a fazer sempre.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ed51e870cecf5195c7780522da95ef510f34eb8320f36e820d0c7ec72e87028.png)
+[Contexto 2](../../assets/originals/6d9b9aad214d61f59086935a62c884a0f8bd2344dd38326f53c2701c31b32b73.png)
+[Contexto 3](../../assets/originals/012cf8156510f68d504b1688dd3f07e5a3d472dfd2a41aae294684d4961c134f.png)
+[Contexto 4](../../assets/originals/08e80a39456ab4fef86a1c0c8f7a39f2f1de0712bb79c9948b10162bcc81f865.png)
+[Contexto 5](../../assets/originals/dadf30e281689ff7ceebe6504479781ffee5cee3f142f386a160a170c71438bb.png)
+[Contexto 6](../../assets/originals/c4fb5fc283865e3d3ba17ffa2ab9d71ce4b0f7a1c0b83bd1c3abe283d9022e42.png)
+[Contexto 7](../../assets/originals/1d12d43ee812943200f7eaf6b00acdf836d8d269165501aabbb2266293bca6ff.png)
+[Contexto 8](../../assets/originals/5d2a7f33edc49b25cd0713da137627194b706c02b7af4ab50e4f4d83362dc8a4.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/f7b357204ca72eaaaf5b68bbd957d883a08ee9b5d066a12aa9e8355a4bff8984.png)
+
+```text
+Sílvia Diogo, [2026.12.23 20:19]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 20:19]
+Todos se lembram do Natal do ano passado?
+
+Sílvia Diogo, [2026.12.23 20:19]
+Acredito que muitos parceiros que se juntaram à TIMI mais cedo, ao verem estas imagens, se lembrarão das belas recordações do ano passado.
+
+Sílvia Diogo, [2026.12.23 20:19]
+Por esta altura no ano passado, a empresa preparou presentes para todos os parceiros, personalizados e enviados da China; acredito que os parceiros que se juntaram mais cedo já receberam presentes como estes.
+
+Sílvia Diogo, [2026.12.23 20:19]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 20:19]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 20:19]
+Por esta altura no ano passado, todos os parceiros da TIMI fizeram isto, e no final foram contabilizados mais de 8000 presentes enviados.
+
+Sílvia Diogo, [2026.12.23 20:19]
+Alguns ofereceram os presentes à família, outros a amigos, vizinhos e colegas, e também houve quem os oferecesse a estranhos que precisavam de ajuda.
+
+Sílvia Diogo, [2026.12.23 20:19]
+Um presente pode não ser caro, mas o sorriso que a outra pessoa mostra ao recebê-lo, acredito que todos ainda se lembram dele até hoje.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cff40e3b977694a86975e0441e62d6006c1832a07e51a12ab37942afa0e3194a.png)
+[Contexto 2](../../assets/originals/1ddecfabd310f220421792aea97e63947fce4e064b26de5a9312bc8a81e09a74.png)
+[Contexto 3](../../assets/originals/c4d581b17151af77cd945386301175325b6fccca0d5a972b410d21e22e2ca8c3.png)
+[Contexto 4](../../assets/originals/a2adb3bab322e391729a5f5593ce279658bdb7ce1bc11d0f5ba4eab1d80cd1ba.png)
+[Contexto 5](../../assets/originals/2acb1f93dbc7ea9ce27704ce0a802e4d4cc8129fe5a0f80bdd08eb688f959850.png)
+[Contexto 6](../../assets/originals/3a4856e98897ab2c574c310fa3f23eafc9ebdbf9486c7457f10db5b44b8c474f.png)
+[Contexto 7](../../assets/originals/26b60cde0310bc75f688f7f3e0d689c4c2ed4cc6c09f1f93388e83c8245a643b.png)
+[Contexto 8](../../assets/originals/f7b357204ca72eaaaf5b68bbd957d883a08ee9b5d066a12aa9e8355a4bff8984.png)
+
