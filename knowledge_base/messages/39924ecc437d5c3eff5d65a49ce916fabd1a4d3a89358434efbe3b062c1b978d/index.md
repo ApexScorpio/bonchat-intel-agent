@@ -660,3 +660,193 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c6a45f01af7d098c295a4b9df4ee7688e41356abe2d3a63da94a6206587dd306.png)
 [Contexto 8](../../assets/originals/a8602a3571ff142b5f4b237b93fc870a325ae5c8f9bd1b45826281b2aff46992.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/12d0c76cac4cd515bcebcd6c68fc2d161b1a2197ffdcf5438928d81e95f84046.png)
+
+```text
+sirlene, [2026.12.23 21:35]
+Olá a todos! Sou a Sirlene.
+
+Voltei a recrutar com sucesso o quinto membro e subi ao nível de Elite SS Júnior! 🎉
+
+Já recebi a recompensa de 500 USDT do plano de crescimento da Elite SS.
+
+🎁 Esta recompensa inclui o meu bónus do comité de recrutamento, o bónus de promoção de agente e o bónus da equipa de Elite SS.
+
+💰 Valor total da recompensa: 912,5 USDT!
+
+Muito obrigada ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Paula Ferreira, [2026.12.23 21:37]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 21:37]
+❤️
+
+Araújo, [2026.12.23 21:38]
+Olá a todos! Sou a Eliene.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 300 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 920 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+sirlene, [2026.12.23 21:49]
+Olá a todos! Sou a Sirlene.
+
+Voltei a recrutar com sucesso o quinto membro e subi ao nível de Elite SS Júnior! 🎉
+
+Já recebi a recompensa de 500 USDT do plano de crescimento da Elite SS.
+
+🎁 Esta recompensa inclui o meu bónus do comité de recrutamento, o bónus de promoção de agente e o bónus da equipa de Elite SS.
+
+💰 Valor total da recompensa: 912,5 USDT!
+
+Muito obrigada ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Fernando, [2026.12.23 21:53]
+😎 👏👏👏👏👏
+
+Nuno Ferreira TIMI, [2026.12.23 21:54]
+muito obrigado
+
+Fatima Carvalho, [2026.12.23 21:58]
+😍😍
+
+Macedo, [2026.12.23 22:00]
+[ Foto ]
+
+ASilva, [2026.12.23 22:06]
+Olá amigos agentes e administradores. Só me tirem uma dúvida os levantamentos solicitados na segunda-feira não será possível o depósito amanhã?
+
+Nuno Ferreira TIMI, [2026.12.23 22:07]
+sim e possivel na quinta feira faz as 72 horas
+
+stanley alberto, [2026.12.23 22:08]
+[ Foto ]
+
+stanley alberto, [2026.12.23 22:08]
+🎉
+
+ASilva, [2026.12.23 22:08]
+Bem vamos confirmar então com o gestores
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8602a3571ff142b5f4b237b93fc870a325ae5c8f9bd1b45826281b2aff46992.png)
+[Contexto 2](../../assets/originals/e3a145f5cab6119a6b1ffa0ee43f777e74b4217583fbbf00316ff020f3b07751.png)
+[Contexto 3](../../assets/originals/4c3e7a79b449cf02f9c50fb5fda1805271c675ade3e9d1e43824809ab27feffd.png)
+[Contexto 4](../../assets/originals/50cf3b09aa5beb5ec630749c352831018575f452a04db3d264b556db6c5e7b4f.png)
+[Contexto 5](../../assets/originals/f09946fb1b1a210544e10c60c5958821b508f662f2005033606a8152aa7a304c.png)
+[Contexto 6](../../assets/originals/91372136bfee80916b912a01a8d2347d78869dacb5065d0d6fdca48477d3a1ba.png)
+[Contexto 7](../../assets/originals/368ed82c863fbaa183b3283ce544c7e0ddbea484a301480adc5b433c824e0794.png)
+[Contexto 8](../../assets/originals/12d0c76cac4cd515bcebcd6c68fc2d161b1a2197ffdcf5438928d81e95f84046.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/63e3862dbe389cf250776d829b87c5f6e204d8f365e0388cea0c212ff7311409.png)
+
+```text
+Fatima Carvalho, [2026.12.23 21:17]
+[ Foto ]
+
+Emanoelle, [2026.12.23 21:18]
+[ Arquivo : vft74317552033214551641796931539160-VID_20261210_191505.mp4 ]
+
+Fernando, [2026.12.23 21:20]
+😎👏👏👏👏👏
+
+Fernando, [2026.12.23 21:22]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 21:24]
+tambem quero um presentinho ☺️
+
+Fernando, [2026.12.23 21:25]
+👍
+
+Macedo, [2026.12.23 21:26]
+[ Foto ]
+
+sirlene, [2026.12.23 21:35]
+Olá a todos! Sou a Sirlene.
+
+Voltei a recrutar com sucesso o quinto membro e subi ao nível de Elite SS Júnior! 🎉
+
+Já recebi a recompensa de 500 USDT do plano de crescimento da Elite SS.
+
+🎁 Esta recompensa inclui o meu bónus do comité de recrutamento, o bónus de promoção de agente e o bónus da equipa de Elite SS.
+
+💰 Valor total da recompensa: 912,5 USDT!
+
+Muito obrigada ao meu gestor Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Paula Ferreira, [2026.12.23 21:37]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 21:37]
+❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/12d0c76cac4cd515bcebcd6c68fc2d161b1a2197ffdcf5438928d81e95f84046.png)
+[Contexto 2](../../assets/originals/4a9257641ea05a471d3871dae9ef2027eec1bf7e6004b3b49470a8419a7a3aec.png)
+[Contexto 3](../../assets/originals/b6d73db7aca4e333e40e4628fb37ffe0392250c6888f92ef507e83d442728594.png)
+[Contexto 4](../../assets/originals/8d7b0153bd1090394d3ab99330f2aed21165d74f327e327202c2b1f1ea788ab1.png)
+[Contexto 5](../../assets/originals/adead6d4833150c2527f8a21a53e486773fd48a4d2577b58c1eb0acf936c0624.png)
+[Contexto 6](../../assets/originals/5cf6db65d87a318eaedf003c9dc966ec6cb52d10e5570d978e2fe4253f1d0d64.png)
+[Contexto 7](../../assets/originals/e58659ec59509f486453674471266f84524e45b629acf55666720013b9da5dd1.png)
+[Contexto 8](../../assets/originals/63e3862dbe389cf250776d829b87c5f6e204d8f365e0388cea0c212ff7311409.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/095ed9ad4176c61ec389c70860dba399a137d556ef0ffa9f83392944017f02ca.png)
+
+```text
+natalia, [2026.12.23 21:13]
+[ Foto ]
+
+natalia, [2026.12.23 21:13]
+[ Foto ]
+
+natalia, [2026.12.23 21:13]
+[ Foto ]
+
+natalia, [2026.12.23 21:13]
+Por aqui a malta amou
+
+Emanoelle, [2026.12.23 21:15]
+[ Vídeo ]
+
+Emanoelle, [2026.12.23 21:15]
+[ Vídeo ]
+
+Emanoelle, [2026.12.23 21:16]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.23 21:17]
+[ Foto ]
+
+Emanoelle, [2026.12.23 21:18]
+[ Arquivo : vft74317552033214551641796931539160-VID_20261210_191505.mp4 ]
+
+Fernando, [2026.12.23 21:20]
+😎👏👏👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5bf2bf3f91a16d1abf8751763979c6805a0f1dbdbb65f96d71e807dd6c3fd6c7.png)
+[Contexto 2](../../assets/originals/7e9fb097687c6a64d9a0b99dcde7c6f7795c2140f3343c80c53122a4c32a05c9.png)
+[Contexto 3](../../assets/originals/550d4b6384f28e480b80ae64229d03eac8a0e33cc29d53ea50660270b0d11fd2.png)
+[Contexto 4](../../assets/originals/02f8a94a31ff9e40d62120118c305c22719e669bc1232719beac283092004c11.png)
+[Contexto 5](../../assets/originals/5d1c96fd4ca3ba350cf8fc7c0ad40a3d05a3a815001522d38739b06e42656715.png)
+[Contexto 6](../../assets/originals/cd906a52d64ce2d208ce10c7e5e14a7d905309fbffda39784be69c29044fd81e.png)
+[Contexto 7](../../assets/originals/32ffb3244bfc45ba8937a12393d340b58a42e384267834bdfcd97112d60ec9f8.png)
+[Contexto 8](../../assets/originals/095ed9ad4176c61ec389c70860dba399a137d556ef0ffa9f83392944017f02ca.png)
+
