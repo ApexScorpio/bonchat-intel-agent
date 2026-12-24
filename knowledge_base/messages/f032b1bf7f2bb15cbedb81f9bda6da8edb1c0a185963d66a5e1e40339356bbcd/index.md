@@ -2229,3 +2229,163 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c784b5865de91fdbb0a154189fb6aefd3a293293359417338b0c2c47946be3b4.png)
 [Contexto 8](../../assets/originals/6c88f72c11a48cb4de0bffbe9ccec2ff77a999b2c22d56863d45a777255108b5.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/33e966064d11de6ec3ee8cdb29f5b04019d4401c792ec5f1545f4b6346891f96.png)
+
+```text
+carvalho, [2026.12.23 20:45]
+Feliz natal
+
+Jefferson, [2026.12.23 20:45]
+boa noite 
+feliz Natal a todos
+
+Tiago, [2026.12.23 20:45]
+boa noite
+
+martins, [2026.12.23 20:45]
+feliz natal a todos
+
+Esteves, [2026.12.23 20:45]
+boas festas a todos
+
+Francisco, [2026.12.23 20:45]
+[ Vídeo ]
+
+Odália, [2026.12.23 20:45]
+Olá família timi
+
+Cunha, [2026.12.23 20:45]
+Feliz Natal a todos
+
+Natércia, [2026.12.23 20:45]
+Boa noite , feliz Natal para todos
+
+carvalho, [2026.12.23 20:45]
+Feliz natal
+
+cintia cortes, [2026.12.23 20:45]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.23 20:46]
+feliz Natal
+
+Pereira, [2026.12.23 20:46]
+Também eu. Na verdade, os presentes não precisam de ser muito caros; o importante é que quem os recebe sinta a nossa intenção.
+
+Maria Soares, [2026.12.23 20:46]
+[ Foto ]
+
+Francisco, [2026.12.23 20:46]
+[ Vídeo ]
+
+MORETTO, [2026.12.23 20:46]
+Feliz Natal a todos.....
+
+lucio, [2026.12.23 20:46]
+Bom natal a todos...
+
+Rick, [2026.12.23 20:46]
+obrigado pela reunião e feliz natal a todos
+
+Sílvia Diogo, [2026.12.23 20:46]
+sim já acabou
+
+Angela Sousa, [2026.12.23 20:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f0669473210173957c36c778f9759d410d8bf43d4e5fa57fb09e4cb389e21d8.png)
+[Contexto 2](../../assets/originals/1fb856531426b8db7431de3571252b51860c9109846823c6f8baceaabe2c7cb0.png)
+[Contexto 3](../../assets/originals/b4756dde794c412c6fc33724d4b162cf5f90ec7ce45a79ec1aa50cb3240af349.png)
+[Contexto 4](../../assets/originals/5d04898ee0098dff46c4cba827304bf5071afbf520d9d548d25a2f96238a69d0.png)
+[Contexto 5](../../assets/originals/c40abb2c4c142c4c5441efe0e47916a40c9613b947b05524ea49c81c7426c8d5.png)
+[Contexto 6](../../assets/originals/13957a0dee98fbb4153580d8a4bacc97430b98befabc05a22382abb626d449f7.png)
+[Contexto 7](../../assets/originals/64f35807464bb050642c56b3addf45dab7924fe2c91727b19a6014b6e39eb4ca.png)
+[Contexto 8](../../assets/originals/33e966064d11de6ec3ee8cdb29f5b04019d4401c792ec5f1545f4b6346891f96.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/009e597ce9ab1a4ee6afb165b4b6b84d7d821cfeaf64c63c84e3d820738ef730.png)
+
+```text
+Ligia, [2026.12.23 20:44]
+boa noite pessoal
+
+Iwurgue, [2026.12.23 20:44]
+Um feliz natal a todos. Na consciência real do natal
+
+natalia, [2026.12.23 20:44]
+Boa noite feliz natal a todos
+
+Ligia, [2026.12.23 20:45]
+Obrigado Jonathan pela reunião
+
+Nuno Rebelo, [2026.12.23 20:45]
+Boas festas a todos TIMI'S 🪬✨️🙏🏼💫🧿🍀💖👏🏽👏🏽👏🏽👏🏽👏🏽
+
+Walison, [2026.12.23 20:45]
+Fiz mais um saque na time, eu estou muito feliz de participar desta empresa . Meu equipa,mento é o t4.
+
+Fernandes, [2026.12.23 20:45]
+feliz Natal 🥳💕
+
+Vale, [2026.12.23 20:45]
+[ Foto ]
+
+Walison, [2026.12.23 20:45]
+[ Foto ]
+
+barata, [2026.12.23 20:45]
+Gratidão! Feliz natal
+
+carvalho, [2026.12.23 20:45]
+A reunião já acabou meninos ?
+
+Mily, [2026.12.23 20:45]
+Feliz natal para toda nossa família TIMI . Abraços
+
+Ferreira, [2026.12.23 20:45]
+Também já vou começar a contar as quantidades, espero conseguir surpreender mais pessoas este ano.
+
+carvalho, [2026.12.23 20:45]
+Feliz natal
+
+Jefferson, [2026.12.23 20:45]
+boa noite 
+feliz Natal a todos
+
+Tiago, [2026.12.23 20:45]
+boa noite
+
+martins, [2026.12.23 20:45]
+feliz natal a todos
+
+Esteves, [2026.12.23 20:45]
+boas festas a todos
+
+Francisco, [2026.12.23 20:45]
+[ Vídeo ]
+
+Odália, [2026.12.23 20:45]
+Olá família timi
+
+Cunha, [2026.12.23 20:45]
+Feliz Natal a todos
+
+Natércia, [2026.12.23 20:45]
+Boa noite , feliz Natal para todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fdec2dc2447cf5e8a3a00dbcb5b9c3f32bae52191ebd0fa128c0f461a88e3685.png)
+[Contexto 2](../../assets/originals/04a75cbf760a94bd12f5daf8174b0fdca1d72bfd82886eb43d76ec48d845e6fd.png)
+[Contexto 3](../../assets/originals/6b0aa49364100933c68056306f0a83fd46b463694ca3c810c1d0721ca7a06182.png)
+[Contexto 4](../../assets/originals/317655d0737ba2095130a5a1def21d62359dc026386faeddc22e0846f87d8f38.png)
+[Contexto 5](../../assets/originals/9b31b15a2be20d5dbfa72b1a727fc865d96b5e8b3c0f7fb12e191c16ff121003.png)
+[Contexto 6](../../assets/originals/ec0a4fa7022eb219e006340cd0873210ebd0dd9e9f8366a404786578b89d07ea.png)
+[Contexto 7](../../assets/originals/96e1a5f303464448ca35c375ccf93498a632b0ecbc0b8bf299ea1ca01a45aa61.png)
+[Contexto 8](../../assets/originals/009e597ce9ab1a4ee6afb165b4b6b84d7d821cfeaf64c63c84e3d820738ef730.png)
+
