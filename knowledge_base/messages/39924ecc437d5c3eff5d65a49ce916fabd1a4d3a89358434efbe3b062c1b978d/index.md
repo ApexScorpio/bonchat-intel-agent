@@ -1949,3 +1949,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cfdcd2327d5fb12cb7a08d9bebbd95309c94a42c41cd83b5847832988b66f6d2.png)
 [Contexto 8](../../assets/originals/34996f8b2eb18b219fe37e82098c13bab50ad0ae073a9a5f0e936925acb540d4.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/b7d14475ade46bb866b7a103c279f2162f1ed8c5641f2ef04e2b894d5b1b0ce4.png)
+
+```text
+joao Dakosta, [2026.12.23 13:30]
+[ Foto ]
+
+joao Dakosta, [2026.12.23 13:30]
+[ Vídeo ]
+
+jeff, [2026.12.23 14:10]
+Boa tarde
+
+Jeferson, [2026.12.23 14:11]
+👏👏👏
+
+Ludovino, [2026.12.23 14:13]
+[ Foto ]
+
+Ludovino, [2026.12.23 14:14]
+Mais um levantamento com Sucesso
+Obrigado TIMI 🛵 E ao Grande Gestor Theodore
+
+Gustavo Loureiro, [2026.12.23 14:18]
+É isso aí meu grande amigo e irmão João 😃😃 irei aí buscar a minha prenda 😃😃😃
+
+Alberto, [2026.12.23 14:20]
+já é uma boa ajuda para as prendas ,🤙
+
+domingos, [2026.12.23 14:32]
+[ Foto ]
+
+Arsénia Brandão, [2026.12.23 14:34]
+[ Foto ]
+
+Arsénia Brandão, [2026.12.23 14:34]
+O meu primeiro levantamento na timi,obrigada ao meu gestor Theodore.
+
+Alberto, [2026.12.23 14:48]
+parabéns, que  venham muitos mais , boa sorte
+
+Elsa, [2026.12.23 14:53]
+Olá a todos! Sou a Elsa.
+
+Hoje, consegui ajudar o meu colega de equipa Alisya a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/34996f8b2eb18b219fe37e82098c13bab50ad0ae073a9a5f0e936925acb540d4.png)
+[Contexto 2](../../assets/originals/df08c8ab33d6db6cdae3c44677f20e90fc26fec3168e110d421ea94ad9232a9c.png)
+[Contexto 3](../../assets/originals/8f53a0f2abe909a53f20af9769872e1cbabcab1191a68f027c5b46c21981b53f.png)
+[Contexto 4](../../assets/originals/f9eee722a6aff06cdf7d89b7058d668ba55bb4e8307cc4c58b41fdd934dc5dea.png)
+[Contexto 5](../../assets/originals/75c2bb4bce6587c9d63f2ef9f9a11fe4874db94eb031a34a9b4e1e036971044f.png)
+[Contexto 6](../../assets/originals/68ffb86cbb22dd06786fbead243a1326d02afecae790008648871971beda47bb.png)
+[Contexto 7](../../assets/originals/3160d19214cfbd40dc324dcb32a129f444a43c3dbc6ec376e41383bf93f15164.png)
+[Contexto 8](../../assets/originals/b7d14475ade46bb866b7a103c279f2162f1ed8c5641f2ef04e2b894d5b1b0ce4.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/f29504424cdb57f80a1667f25db5465c277b3158be785f7668ba1e1472aa323f.png)
+
+```text
+Fernando B, [2026.12.23 13:18]
+[ Foto ]
+
+keliane, [2026.12.23 13:18]
+[ Foto ]
+
+Elaine, [2026.12.23 13:21]
+[ Foto ]
+
+joao Dakosta, [2026.12.23 13:30]
+[ Foto ]
+
+joao Dakosta, [2026.12.23 13:30]
+[ Vídeo ]
+
+jeff, [2026.12.23 14:10]
+Boa tarde
+
+Jeferson, [2026.12.23 14:11]
+👏👏👏
+
+Ludovino, [2026.12.23 14:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7d14475ade46bb866b7a103c279f2162f1ed8c5641f2ef04e2b894d5b1b0ce4.png)
+[Contexto 2](../../assets/originals/19e159884cfc2874268127d8bf71e6e9093838b75043b32a2eb94dbb53620309.png)
+[Contexto 3](../../assets/originals/757c191dd548ef38da2c2bc2a31083400a2420593d26c1cb124130b801ccfd80.png)
+[Contexto 4](../../assets/originals/382d51d3e06af88286487f283888709463dd7bbb222f58489e990ed314dc237b.png)
+[Contexto 5](../../assets/originals/bd1c1b8536876e9f27d4d79a570b0ad48dcbe005e747e8a186768490fe87ba85.png)
+[Contexto 6](../../assets/originals/3984c4e9e5e05420b8a38bf3294e6e2e6a64b84d4b723fd0422d3e0816f2a6a1.png)
+[Contexto 7](../../assets/originals/d18c41c856b53656a54fe1a8a4a61886b8dc28312a5a5af6335c27bef92e965d.png)
+[Contexto 8](../../assets/originals/ac1d1108e600b093cc6b10e247000759c2c0d2feb31c458e6823ef23d8376643.png)
+[Contexto 9](../../assets/originals/f29504424cdb57f80a1667f25db5465c277b3158be785f7668ba1e1472aa323f.png)
+
