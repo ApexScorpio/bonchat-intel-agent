@@ -19752,3 +19752,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2e89505c4acfe10a2267cfe99b9f18e162151e4ef6d54d8051f09c9e96172431.png)
 [Contexto 8](../../assets/originals/07145d4f5e10937cacff2988f4b31307fef98a4d26341fb8bad4c800400f2872.png)
 
+## Bloco 362
+
+[Imagem de contexto](../../assets/originals/1b9c88976df3280668582676beef97e0e19e1ff47b24a894d7b2cf4e3cb039b3.png)
+
+```text
+António, [2026.12.23 11:29]
+bom dia
+
+letycia, [2026.12.23 11:30]
+Bom dia
+
+Junior, [2026.12.23 11:30]
+[ Foto ]
+
+Teresa, [2026.12.23 11:30]
+.
+
+letycia, [2026.12.23 11:30]
+[ Foto ]
+
+letycia, [2026.12.23 11:30]
+[ Foto ]
+
+arycm, [2026.12.23 11:30]
+🙏🏽🙏🏽🙏🏽
+
+Dinho STVC, [2026.12.23 11:31]
+bom dia
+
+Júlio, [2026.12.23 11:32]
+p8
+l
+
+rosi, [2026.12.23 11:34]
+[ Foto ]
+
+Magalhães, [2026.12.23 11:34]
+código por favor
+
+Jamily Nascimento, [2026.12.23 11:34]
+573854
+
+Ana Petrucci, [2026.12.23 11:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/07145d4f5e10937cacff2988f4b31307fef98a4d26341fb8bad4c800400f2872.png)
+[Contexto 2](../../assets/originals/63bcf1ed2eccbc45d443d7f053286f41817a8e1d292697aecde3bd10703c7137.png)
+[Contexto 3](../../assets/originals/d51a06ad328d56d8cd9df10dfe74226ff8dfc6b04a83fd2e2c9358810a086e14.png)
+[Contexto 4](../../assets/originals/1d84bbe1445d0658cc62c513240da0fda788890ac455db9b381e7f1456ce04f5.png)
+[Contexto 5](../../assets/originals/bbee3e63d77bbfaa375cd2c0d126d059988149fbba9b69135675d72d1c193616.png)
+[Contexto 6](../../assets/originals/967c48be9c8458e5e2a7d941782f19ae4a304b9e5d4ae1a211bb603de7b368c0.png)
+[Contexto 7](../../assets/originals/e9ea13cd8d75707fc520cf5469e86e032bdd4070900c7367c304724fa9806e81.png)
+[Contexto 8](../../assets/originals/8c7da9f66257228bb538e0ad955de8e0947f72752c523bb77a268357caef0974.png)
+[Contexto 9](../../assets/originals/1b9c88976df3280668582676beef97e0e19e1ff47b24a894d7b2cf4e3cb039b3.png)
+
+## Bloco 363
+
+[Imagem de contexto](../../assets/originals/fc772bdfe33bb664ed919f33e0ac2a37ae8d897efb1e0363e8dd9c6395dfb7d2.png)
+
+```text
+joao Dakosta, [2026.12.23 11:27]
+[ Foto ]
+
+mariocosta, [2026.12.23 11:28]
+[ Foto ]
+
+alicealvescosta1010@gmail.com, [2026.12.23 11:28]
+Bom dia
+
+António Gomes, [2026.12.23 11:28]
+[ Foto ]
+
+António, [2026.12.23 11:29]
+bom dia
+
+letycia, [2026.12.23 11:30]
+Bom dia
+
+Junior, [2026.12.23 11:30]
+[ Foto ]
+
+Teresa, [2026.12.23 11:30]
+.
+
+letycia, [2026.12.23 11:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b9c88976df3280668582676beef97e0e19e1ff47b24a894d7b2cf4e3cb039b3.png)
+[Contexto 2](../../assets/originals/198af7de444e9b2cbf097efb8f85d3d349237e077ee00db45c8cbdf6232eddc5.png)
+[Contexto 3](../../assets/originals/e20bd73fbb5260fa153a733313353654fc15944ff3b138ee927ca3fa18cd15de.png)
+[Contexto 4](../../assets/originals/00cc8260696c74c00f289a50401a04652afdeb4b226ef417916d7c620ef5ee8f.png)
+[Contexto 5](../../assets/originals/11c592386a53f09856219fe4368f577cd04e675de0d62501e72c135a2fa9ccbe.png)
+[Contexto 6](../../assets/originals/772da70e1bf89b97391ae02f80a8eeca3e6152c8027ad242b28d359f9d3b64a8.png)
+[Contexto 7](../../assets/originals/47f86735eaec8ab48405ec5d8902070a6e8b9d6fa0c25391b96fa07e2ad4d321.png)
+[Contexto 8](../../assets/originals/fc772bdfe33bb664ed919f33e0ac2a37ae8d897efb1e0363e8dd9c6395dfb7d2.png)
+
