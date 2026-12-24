@@ -20115,3 +20115,162 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/78441c88e8560fdaa026ea0206f914ec8fb370be418a1d27d2f0355696023fa3.png)
 [Contexto 8](../../assets/originals/54b2acd1c23c2aea4b4a588f25ca4216ec2a37bbd94b8345474af928deed9826.png)
 
+## Bloco 370
+
+[Imagem de contexto](../../assets/originals/3dff12106c46a8015ede64ac5f27705e8af6182cde58a4461338634c006bd652.png)
+
+```text
+TIMI--NO.08, [2026.12.23 11:04]
+Além disso, ao aderir à TIMI, os novos membros podem usufruir de um período de teste gratuito de equipamentos de categoria superior, dependendo da categoria do equipamento que alugarem:
+
+Ao alugar um equipamento T3, recebe um período de teste gratuito de 3 dias de um equipamento T4.
+
+Ao alugar um equipamento T4, recebe um período de teste gratuito de 5 dias de um equipamento T5.
+
+Ao alugar um equipamento T5, recebe um período de teste gratuito de 7 dias de um equipamento T6.
+
+TIMI--NO.08, [2026.12.23 11:05]
+A seguir, gostaria de partilhar uma boa notícia, repleta de espírito festivo.
+
+TIMI--NO.08, [2026.12.23 11:06]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 11:06]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 11:06]
+O Natal está a chegar. Recordando a época festiva do ano passado, a TIMI preparou presentes com doces para partilhar votos festivos com os nossos parceiros.
+
+TIMI--NO.08, [2026.12.23 11:07]
+Ao longo do último ano, o mercado sofreu alterações significativas, e surgiram várias perspetivas — por vezes, até conflituantes. Contudo, o que realmente merece a nossa atenção é o progresso efetivamente alcançado, o crescimento da nossa equipa e o empenho dedicado de cada um dos nossos parceiros ao longo do ano.
+
+TIMI--NO.08, [2026.12.23 11:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 11:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/54b2acd1c23c2aea4b4a588f25ca4216ec2a37bbd94b8345474af928deed9826.png)
+[Contexto 2](../../assets/originals/23569e5882d6453c2a745e9c1d1bd7bd5f9d88d790c4ebc2cf9d61437f2df3bb.png)
+[Contexto 3](../../assets/originals/871ee0d296826a1179cf5a83f8dd49be92485859b0ecbd29055ab3271e5a4919.png)
+[Contexto 4](../../assets/originals/cf72ac8af07422cdffe0ab4c7f7ba2bc58f00ce0f0aab34955653d561c0dfdda.png)
+[Contexto 5](../../assets/originals/cd089ae40440ceebad6cba11928856378bb69ec698460b6305143cb80f34ac8e.png)
+[Contexto 6](../../assets/originals/90e722837e4a973c1bc0466091b294865d5b2fc6e2826ce2457dcc7ff35a4f3b.png)
+[Contexto 7](../../assets/originals/1d149127a51b32c4d8b0ae67fbfeccbacb9c0c28139781bc62a45463fbc6a160.png)
+[Contexto 8](../../assets/originals/3dff12106c46a8015ede64ac5f27705e8af6182cde58a4461338634c006bd652.png)
+
+## Bloco 371
+
+[Imagem de contexto](../../assets/originals/6cc78d4c6e19815436a1f419323e82aab8d9378927775e28707ff5a45b7bddc5.png)
+
+```text
+filipa, [2026.12.23 10:58]
+o melhor e sempre que pode ajuda
+
+mariocosta, [2026.12.23 10:59]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 11:00]
+Bom dia, parceiros TIMI!
+
+TIMI--NO.08, [2026.12.23 11:00]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 11:01]
+Hoje é o último dia do evento de recompensas bónus desta campanha de recrutamento; não deixe de acompanhar o horário do evento e aproveite ao máximo o tempo que lhe resta.
+
+TIMI--NO.08, [2026.12.23 11:02]
+Se conhece alguém que possa ter interesse no TIMI, sinta-se à vontade para apresentar o nosso modelo de parceria e as diretrizes pertinentes, para que essa pessoa possa compreender de forma abrangente as oportunidades disponíveis. Além disso, os parceiros que cumpram os critérios da campanha poderão também ser elegíveis para recompensas adicionais por referência.
+
+TIMI--NO.08, [2026.12.23 11:03]
+As recompensas para esta iniciativa de recrutamento são as seguintes:
+
+Recrutamento de um dispositivo T3: 56 + 28 = 84 USDT
+
+Recrutamento de um dispositivo T4: 195 + 97,5 = 292,5 USDT
+
+Recrutamento de um dispositivo T5: 405 + 202,5=607,5 USDT
+
+Por favor, apresente uma visão geral objetiva das diferentes categorias de dispositivos, tendo em conta a sua própria situação e as necessidades específicas da outra parte, assegurando que esta está plenamente informada antes de decidir, por conta própria, se deseja participar.
+
+TIMI--NO.08, [2026.12.23 11:04]
+Além disso, ao aderir à TIMI, os novos membros podem usufruir de um período de teste gratuito de equipamentos de categoria superior, dependendo da categoria do equipamento que alugarem:
+
+Ao alugar um equipamento T3, recebe um período de teste gratuito de 3 dias de um equipamento T4.
+
+Ao alugar um equipamento T4, recebe um período de teste gratuito de 5 dias de um equipamento T5.
+
+Ao alugar um equipamento T5, recebe um período de teste gratuito de 7 dias de um equipamento T6.
+
+TIMI--NO.08, [2026.12.23 11:05]
+A seguir, gostaria de partilhar uma boa notícia, repleta de espírito festivo.
+
+TIMI--NO.08, [2026.12.23 11:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3dff12106c46a8015ede64ac5f27705e8af6182cde58a4461338634c006bd652.png)
+[Contexto 2](../../assets/originals/2bd1d31f19ca888863cfb3149ac98127c8208392118eefc429d9f0cc95129bfc.png)
+[Contexto 3](../../assets/originals/8866c29753ab008ca17737fb999b34c5f0e181d70fac643661b7fdfe3a941c0c.png)
+[Contexto 4](../../assets/originals/3d039d6638aa7d029230ed0c920622aa3f188648ee012b8ec087e814629600ce.png)
+[Contexto 5](../../assets/originals/bc9687fffcd866bbc9ee2700c6da9a1d74ec2490a1bf778cf25db7aa8c923e1d.png)
+[Contexto 6](../../assets/originals/b550a2a2d4611bb62abda22f6efd84857fc419a6b3d9d7c20b9211851b92d340.png)
+[Contexto 7](../../assets/originals/4f0f1589c07f6a2ec3d4ddc98b888f3a2a14632802821d7ac3e99ea6a79d5214.png)
+[Contexto 8](../../assets/originals/6cc78d4c6e19815436a1f419323e82aab8d9378927775e28707ff5a45b7bddc5.png)
+
+## Bloco 372
+
+[Imagem de contexto](../../assets/originals/e0b66a73d4c6ac8ecce9db02ea21c48c6e26ea01a9c8e58e78bd61a0efc3369f.png)
+
+```text
+Milton, [2026.12.23 10:57]
+[ Foto ]
+
+Alessandra, [2026.12.23 10:58]
+Olá a todos! 👋😊
+Sou a Alessandra🎉 Hoje consegui recrutar 1 novo membro para a equipa🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+💵 Bónus de gestor: 50 USDT
+
+O meu amigo recebeu 3 dias de direito de utilização do T4: 30 + 30 + 30 = 90 USDT
+
+Agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+filipa, [2026.12.23 10:58]
+[ Foto ]
+
+Duarte, [2026.12.23 10:58]
+Parabéns por teres recebido um bom pagamento eu também vou receber o pagamento hoje à noite
+
+Alessandra, [2026.12.23 10:58]
+[ Foto ]
+
+filipa, [2026.12.23 10:58]
+o melhor e sempre que pode ajuda
+
+mariocosta, [2026.12.23 10:59]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 11:00]
+Bom dia, parceiros TIMI!
+
+TIMI--NO.08, [2026.12.23 11:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6cc78d4c6e19815436a1f419323e82aab8d9378927775e28707ff5a45b7bddc5.png)
+[Contexto 2](../../assets/originals/feef519dfc74e4920fdb08aff3293171faaf63596801c3ad10daa352edee88a3.png)
+[Contexto 3](../../assets/originals/fa37831af9ae2e3a08c379bc8d31b3e5311d4bfae8facc4dd7f4286447d105f3.png)
+[Contexto 4](../../assets/originals/f054c8701380f2d2af39af91d93ca72bb98f625065bccf9ff69b7c5112d23d7c.png)
+[Contexto 5](../../assets/originals/2ba2d3f4f700d5021e5b3122eda1e5ff9d74e6bc74c1f478770cd25a60029e44.png)
+[Contexto 6](../../assets/originals/019004cbc3173759327f8482a562a113fcd816bbcdb7a0e559eedf0dcf893226.png)
+[Contexto 7](../../assets/originals/af2a0244f69a644d9b3f138b5acf90edbd020ce960c731dc5773ef029907573c.png)
+[Contexto 8](../../assets/originals/e0b66a73d4c6ac8ecce9db02ea21c48c6e26ea01a9c8e58e78bd61a0efc3369f.png)
+
