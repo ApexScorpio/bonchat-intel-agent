@@ -18575,3 +18575,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0f5da8883c201dcea3bb193aaeccecb1ab3fbbf82f20632b58dbc7cdf8d3e610.png)
 [Contexto 8](../../assets/originals/5264c15da16256ea113f2b7d8fbfbd7d9249f34518af6c8b0e56a0acbfba7b4e.png)
 
+## Bloco 339
+
+[Imagem de contexto](../../assets/originals/533a45f08b82e0c707eed05d8e42b78713d0715c1e3b1c19b4a6810a6d698a61.png)
+
+```text
+Doriel, [2026.12.23 12:47]
+[ Foto ]
+
+Doriel, [2026.12.23 12:47]
+mais uma compra na Mall
+
+María, [2026.12.23 12:48]
+👏🏻👏🏻
+
+Monteiro, [2026.12.23 12:48]
+[ Foto ]
+
+Doriel, [2026.12.23 12:48]
+[ Foto ]
+
+Doriel, [2026.12.23 12:48]
+obrigado
+
+Lana, [2026.12.23 12:49]
+[ Foto ]
+
+Jose, [2026.12.23 12:52]
+Olá a todos! Sou a José.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 562.5 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04eac4a3f25fe527189deb83365ddaad138cb57aa5db877ff58a6842dbea39a2.png)
+[Contexto 2](../../assets/originals/258077115472d17c1dd1f1ba5d003dbd92aca06dd1968b0a0fece6bc946a9fe9.png)
+[Contexto 3](../../assets/originals/b9822bf316beef9728e5ea935eafc98ef80d518200707c7cbd183885d3a11d90.png)
+[Contexto 4](../../assets/originals/1e83120898c000cfcf6a20b1e3854acfe21dc2878413e89137f331c707f232cc.png)
+[Contexto 5](../../assets/originals/447f464fbbffe5f0f09ea2a70c7d94be1ca3111ba26567bea339cd8060f6312f.png)
+[Contexto 6](../../assets/originals/29b22ebb57726fbee5134c9011b2f9a783ad2e92921b3cd472281bb87aebecbd.png)
+[Contexto 7](../../assets/originals/4ad5d3e17ba21bda821a14cdf78c063b162a7634d8a267ffe28cbd99e3de3944.png)
+[Contexto 8](../../assets/originals/533a45f08b82e0c707eed05d8e42b78713d0715c1e3b1c19b4a6810a6d698a61.png)
+
+## Bloco 340
+
+[Imagem de contexto](../../assets/originals/026763c5ce387b16de266912dc434355c74a08231de5d625332d1a47d340dfa8.png)
+
+```text
+ACAC, [2026.12.23 12:44]
+[ Foto ]
+
+ACAC, [2026.12.23 12:45]
+O meu amigo tem o dispositivo T5, tornou-se parceiro TIMI e vai usufruir de 7 dias de rendimentos do dispositivo T6. 😊
+
+Lili, [2026.12.23 12:45]
+[ Foto ]
+
+ACAC, [2026.12.23 12:46]
+[ Foto ]
+
+ACAC, [2026.12.23 12:46]
+Olá a todos, sou a ACAC. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Dias, [2026.12.23 12:47]
+Aviso  a  reniâo da s. 20h nâo poço estar poque trabalho
+
+Doriel, [2026.12.23 12:47]
+[ Foto ]
+
+Doriel, [2026.12.23 12:47]
+mais uma compra na Mall
+
+María, [2026.12.23 12:48]
+👏🏻👏🏻
+
+Monteiro, [2026.12.23 12:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/533a45f08b82e0c707eed05d8e42b78713d0715c1e3b1c19b4a6810a6d698a61.png)
+[Contexto 2](../../assets/originals/39d4ef87a71f142900714be18c7c8acaf7dcdb179103afcd8b75ede3198e1e25.png)
+[Contexto 3](../../assets/originals/b9d1fd8b10bb44491fb7aa634a3bd3007c63a50215d124db3d3b02715d2c722e.png)
+[Contexto 4](../../assets/originals/06d1b79a717a130b1989218431ecc40b0a64ae1272b3acd19a83c70ea7b40eac.png)
+[Contexto 5](../../assets/originals/b7f8f593d2a6f099a8f56142c23f9cb06500518fb84d034d31e7cbbb452694cb.png)
+[Contexto 6](../../assets/originals/59b1a741c07d8731b96c8abbb7b286882ad3447875332673a38ab6a4dfa9e153.png)
+[Contexto 7](../../assets/originals/ba9be4b85991947fee870515584ec503833df0b3fd8fd8fa11dc3e514f60de91.png)
+[Contexto 8](../../assets/originals/026763c5ce387b16de266912dc434355c74a08231de5d625332d1a47d340dfa8.png)
+
