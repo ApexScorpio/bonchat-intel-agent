@@ -1,0 +1,94 @@
+{
+  "raw_text": "TIMI, [2026.12.24 00:08]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.24 00:08]\r\n🎄 TIMI｜Sorteio de Natal 🎁\r\n\r\n🎉Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento habitual, pode ainda obter oportunidades extra de sorteio!\r\n\r\nAo recrutar um equipamento T3, recebe 1 oportunidade de sorteio;\r\nAo recrutar um equipamento T4, recebe 3 oportunidades de sorteio;\r\nO novo amigo recebe 1 oportunidade de sorteio;\r\nAo recrutar um equipamento T5, recebe 3 oportunidades de sorteio;\r\nO novo amigo recebe 2 oportunidades de sorteio;\r\n\r\nPeríodo da atividade: de 24 de dezembro a 3 de janeiro.\r\n\r\nEsperamos ver mais parceiros a receber os presentes que desejam.",
+  "raw_sha256": "2c764997dd0f07f21ecd6c8c310561739c42965cd46a97dad442e85628c180d3",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-24",
+      "time": "00:08",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-24",
+      "time": "00:08",
+      "offset": 38
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    621,
+    571
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-24T02:30:24.953102",
+  "clipboard_owner_pid": 16228,
+  "selected_messages": 2,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 2,
+      "visible_controls": 1,
+      "begin_elapsed_seconds": 1.2170881999991252,
+      "frame_hash": "b9833a3d76ac37029aa5e440df2fff456aebdf9ea2988910c8d1414ff3ea9e77"
+    },
+    {
+      "count": 2,
+      "retained_before_extension": 2,
+      "wheel_step": 240,
+      "wheel_cap": 240,
+      "advance_elapsed_seconds": 1.9155790000004345,
+      "visible_controls_before": 1,
+      "selected_visible_before": 1,
+      "frame_hash": "a3150ee3bf9d30348e0e6783be17717424f16e0e15d44b58ffeb7a18e38798a7",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.185238699996262,
+  "elapsed_seconds": 7.457069100004446,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "aa35399f9f97e892ee502e81bb124e15d85d9773605adc7161e6c5f1b91cbdaa",
+    "after_sha256": "aa35399f9f97e892ee502e81bb124e15d85d9773605adc7161e6c5f1b91cbdaa"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "b9833a3d76ac37029aa5e440df2fff456aebdf9ea2988910c8d1414ff3ea9e77",
+      "original_sha256": "8dda7f991b92387db2aa2f7f4cbc6640a23002ca5a58cd1d0eb63d8c7c415500"
+    },
+    {
+      "frame_hash": "a3150ee3bf9d30348e0e6783be17717424f16e0e15d44b58ffeb7a18e38798a7",
+      "original_sha256": "02b4b9b768df600b9953e9950386cc993c5d3ea314c1d7f8fff4d175f5168c56"
+    }
+  ],
+  "frame_hash": "a3150ee3bf9d30348e0e6783be17717424f16e0e15d44b58ffeb7a18e38798a7",
+  "original_sha256": "02b4b9b768df600b9953e9950386cc993c5d3ea314c1d7f8fff4d175f5168c56",
+  "scan_key": "f6b5c725cdf13d9687d03e02e4b33fa12eabb00eb806558d4b618cf70c53e963",
+  "block_id": "e7cedc12a1a562e4eb726f0e02073d1b6f36a37e2d5caab8e6ffc2b3f9a7d9d6",
+  "inherited_from_scan": "182140cd527b7b543a0df156cdb96ea5f0456ac6744650ec5d841ec6d005b671",
+  "context_images": [
+    {
+      "frame_hash": "b9833a3d76ac37029aa5e440df2fff456aebdf9ea2988910c8d1414ff3ea9e77",
+      "original_sha256": "8dda7f991b92387db2aa2f7f4cbc6640a23002ca5a58cd1d0eb63d8c7c415500",
+      "image": "knowledge_base/assets/originals/8dda7f991b92387db2aa2f7f4cbc6640a23002ca5a58cd1d0eb63d8c7c415500.png"
+    },
+    {
+      "frame_hash": "a3150ee3bf9d30348e0e6783be17717424f16e0e15d44b58ffeb7a18e38798a7",
+      "original_sha256": "02b4b9b768df600b9953e9950386cc993c5d3ea314c1d7f8fff4d175f5168c56",
+      "image": "knowledge_base/assets/originals/02b4b9b768df600b9953e9950386cc993c5d3ea314c1d7f8fff4d175f5168c56.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/02b4b9b768df600b9953e9950386cc993c5d3ea314c1d7f8fff4d175f5168c56.png",
+  "context_image_kind": "conversation_screenshot"
+}

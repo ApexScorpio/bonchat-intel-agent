@@ -1,0 +1,91 @@
+{
+  "raw_text": "Tiago, [2026.12.23 19:44]\r\n[ Foto ]\r\n\r\njeison maia, [2026.12.23 19:44]\r\nBoa noite\r\n\r\nTiago, [2026.12.23 19:44]\r\nOlá a todos, sou o Tiago. Acabei de convidar 1 amigo para se juntar à TIMI.\r\n\r\nNível de entrada do novo membro: 2700 USDT (T5)\r\nGanho desta vez: 405 USDT de comissão de recrutamento\r\nRecompensa de 50% da comissão de convite: 202.5 USDT\r\nRendimento acumulado: 607.5 USDT\r\nO meu amigo recebeu 7 dias de direito de utilização T6: 121x7=847 USDT\r\n\r\nObrigado ao meu gestor pela ajuda; e obrigado à empresa TIMI.\r\n\r\nNayara, [2026.12.23 19:44]\r\npresente\r\n\r\nMarisa Silva, [2026.12.23 19:44]\r\nBoa noite",
+  "raw_sha256": "fe8760d94905b633dc0dac7e598a79316f874c5474d1a8dbb911886b005572c6",
+  "native_headers": [
+    {
+      "author": "Tiago",
+      "date": "2026-12-23",
+      "time": "19:44",
+      "offset": 0
+    },
+    {
+      "author": "jeison maia",
+      "date": "2026-12-23",
+      "time": "19:44",
+      "offset": 39
+    },
+    {
+      "author": "Tiago",
+      "date": "2026-12-23",
+      "time": "19:44",
+      "offset": 85
+    },
+    {
+      "author": "Nayara",
+      "date": "2026-12-23",
+      "time": "19:44",
+      "offset": 522
+    },
+    {
+      "author": "Marisa Silva",
+      "date": "2026-12-23",
+      "time": "19:44",
+      "offset": 562
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    566,
+    402
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI--NO.08",
+  "copied_at": "2026-12-24T03:42:34.277094",
+  "clipboard_owner_pid": 16228,
+  "selected_messages": 5,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 5,
+      "visible_controls": 5,
+      "begin_elapsed_seconds": 1.1810661000054097,
+      "frame_hash": "b882a4a8f9c0ff81e2fef8396347a06641203e8414feffc6dcac1cc90aac627f"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.9029311999984202,
+  "elapsed_seconds": 3.752898799997638,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "23ca5b147fe2314adf43881a2199c3003fa9d419176e8a34774e9e73b3aa3bad",
+    "after_sha256": "23ca5b147fe2314adf43881a2199c3003fa9d419176e8a34774e9e73b3aa3bad"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "b882a4a8f9c0ff81e2fef8396347a06641203e8414feffc6dcac1cc90aac627f",
+      "original_sha256": "fa5e7d240ed730a4f616aeccf0f70bce504005aac694984d51a083060f8e8d7e"
+    }
+  ],
+  "frame_hash": "b882a4a8f9c0ff81e2fef8396347a06641203e8414feffc6dcac1cc90aac627f",
+  "original_sha256": "fa5e7d240ed730a4f616aeccf0f70bce504005aac694984d51a083060f8e8d7e",
+  "scan_key": "f6b5c725cdf13d9687d03e02e4b33fa12eabb00eb806558d4b618cf70c53e963",
+  "block_id": "1f8091d3d53b13968b019e1fda31ea20a5a052500489480a38383de972aae366",
+  "context_images": [
+    {
+      "frame_hash": "b882a4a8f9c0ff81e2fef8396347a06641203e8414feffc6dcac1cc90aac627f",
+      "original_sha256": "fa5e7d240ed730a4f616aeccf0f70bce504005aac694984d51a083060f8e8d7e",
+      "image": "knowledge_base/assets/originals/fa5e7d240ed730a4f616aeccf0f70bce504005aac694984d51a083060f8e8d7e.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/fa5e7d240ed730a4f616aeccf0f70bce504005aac694984d51a083060f8e8d7e.png",
+  "context_image_kind": "conversation_screenshot"
+}
