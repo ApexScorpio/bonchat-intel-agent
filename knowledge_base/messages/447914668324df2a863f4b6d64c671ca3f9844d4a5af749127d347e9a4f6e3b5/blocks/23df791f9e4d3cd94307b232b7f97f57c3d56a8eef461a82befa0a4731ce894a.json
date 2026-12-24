@@ -1,0 +1,79 @@
+{
+  "raw_text": "TIMI Mall — Administrador, [2026.12.23 23:07]\r\n[ Foto ]\r\n\r\nTIMI Mall — Administrador, [2026.12.23 23:07]\r\n[ Foto ]\r\n\r\nTIMI Mall — Administrador, [2026.12.23 23:07]\r\nMétodo de cálculo: (calcular da esquerda para a direita:)\r\ncapital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros",
+  "raw_sha256": "bf50837f1d18a7449339bb3f30c8df8483a0bc243fe46621fe4542b3071ecf5d",
+  "native_headers": [
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-23",
+      "time": "23:07",
+      "offset": 0
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-23",
+      "time": "23:07",
+      "offset": 59
+    },
+    {
+      "author": "TIMI Mall — Administrador",
+      "date": "2026-12-23",
+      "time": "23:07",
+      "offset": 118
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    686,
+    741
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI Mall",
+  "copied_at": "2026-12-24T06:11:02.141226",
+  "clipboard_owner_pid": 32572,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 3.729131400003098,
+      "frame_hash": "50eff110255aa1db5a8262fd3141cfd7a9e9f0901a8d8a347420879b60c42d0f"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 2.0053767999925185,
+  "elapsed_seconds": 6.42406829999527,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "6248540bd98a93e1ef491012a3c153d209230812ffe5f457de42ad9381e69af3",
+    "after_sha256": "6248540bd98a93e1ef491012a3c153d209230812ffe5f457de42ad9381e69af3"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "50eff110255aa1db5a8262fd3141cfd7a9e9f0901a8d8a347420879b60c42d0f",
+      "original_sha256": "b458765d8ab2a7b095b67115a0de01603b288a077a493e3d8e4bd7adad3f1ada"
+    }
+  ],
+  "frame_hash": "50eff110255aa1db5a8262fd3141cfd7a9e9f0901a8d8a347420879b60c42d0f",
+  "original_sha256": "b458765d8ab2a7b095b67115a0de01603b288a077a493e3d8e4bd7adad3f1ada",
+  "scan_key": "447914668324df2a863f4b6d64c671ca3f9844d4a5af749127d347e9a4f6e3b5",
+  "block_id": "23df791f9e4d3cd94307b232b7f97f57c3d56a8eef461a82befa0a4731ce894a",
+  "context_images": [
+    {
+      "frame_hash": "50eff110255aa1db5a8262fd3141cfd7a9e9f0901a8d8a347420879b60c42d0f",
+      "original_sha256": "b458765d8ab2a7b095b67115a0de01603b288a077a493e3d8e4bd7adad3f1ada",
+      "image": "knowledge_base/assets/originals/b458765d8ab2a7b095b67115a0de01603b288a077a493e3d8e4bd7adad3f1ada.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/b458765d8ab2a7b095b67115a0de01603b288a077a493e3d8e4bd7adad3f1ada.png",
+  "context_image_kind": "conversation_screenshot"
+}
