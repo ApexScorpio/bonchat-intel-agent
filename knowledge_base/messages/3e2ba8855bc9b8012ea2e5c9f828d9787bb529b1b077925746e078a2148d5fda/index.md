@@ -4514,3 +4514,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6d7b49926899a71fbc6d305688cfd9a56cf832b071bb27bf322be872d6bef650.png)
 [Contexto 8](../../assets/originals/f8d001718f65b6e5723df573c0e2f1ab242a190547c7409bda19735bde58ea8b.png)
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/aa8942687ecc01dccf20f9be93b06f0337934e429a994764cbfa5cdb99538174.png)
+
+```text
+Fatima Carvalho, [2026.12.23 17:31]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:31]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:31]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:31]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.23 17:31]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.23 17:31]
+Hoje dia 23/12 tive a minha prenda de Natal com a ajuda do meu Agente Nuno Ferreira recrutei o meu 5 L1 e passei a Agente Nivel 1 do meu Gestor Theodore e a toda a monha equipa mais um objetivo concluído
+
+Fatima Carvalho, [2026.12.23 17:31]
+[ Vídeo ]
+
+Margarida, [2026.12.23 17:31]
+[ Foto ]
+
+Margarida, [2026.12.23 17:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f8d001718f65b6e5723df573c0e2f1ab242a190547c7409bda19735bde58ea8b.png)
+[Contexto 2](../../assets/originals/432e2b9bf54f11b2042b0308f29f2468929d074a4d3d2e89cd9ba76993fc5130.png)
+[Contexto 3](../../assets/originals/d1b5ce95d2c6a0f0d0e6a4ee81966271e2608e383def7c32ce815e0829c4034e.png)
+[Contexto 4](../../assets/originals/9c96d3b5baf9fabb880c7fe3efcadca6d9bb8e8ac95fb7806892cfcf5b488be6.png)
+[Contexto 5](../../assets/originals/75daa086f65efe9fd9c789b4b923c044fa0c5b5ce66fc643f10d8f925c0c70d2.png)
+[Contexto 6](../../assets/originals/ddf2237260ff1af4015484fa10865fa6f8644e0d7f1d6624ffa7d3767f7472e9.png)
+[Contexto 7](../../assets/originals/2b1051196912d08c09344d5cef2dbec79623f661ed4326066512b8a61f679610.png)
+[Contexto 8](../../assets/originals/3379844f5facb665ebb8f6914f28edf746b84ad2ee5a6ffd28c18a2442670249.png)
+[Contexto 9](../../assets/originals/aa8942687ecc01dccf20f9be93b06f0337934e429a994764cbfa5cdb99538174.png)
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/d0e52389b0fafcf54045e80328e29211b91899b7f06263bd160deacff599308c.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.23 17:27]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:27]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:31]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:31]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa8942687ecc01dccf20f9be93b06f0337934e429a994764cbfa5cdb99538174.png)
+[Contexto 2](../../assets/originals/e6bf2ee86af09a5aa2a5b86c169d6e98874adef204a7c7e5296bb8b5959019f3.png)
+[Contexto 3](../../assets/originals/2e5727b0f29fce07f884faaeed13208b39d2f578948d72dc33ea5ac18db87b9b.png)
+[Contexto 4](../../assets/originals/2d312494a6fee60d1c2a434b627a835402286d63e3528a4826adad9688596407.png)
+[Contexto 5](../../assets/originals/9e556cce1f9dc63fe4882ecf2fb65d7323c485c749e840584a8cadcdce13f55b.png)
+[Contexto 6](../../assets/originals/8bd4976ab9a5437d0cb8f29b5954c70037c193ad7cb19d56469314db5c443069.png)
+[Contexto 7](../../assets/originals/16a988e7cabe1e70f0549ae188c9d6a1cc70ab603512fb1909e8e7788854ad2b.png)
+[Contexto 8](../../assets/originals/8742c1b561efa411db7423e6c047530af921f921622cabad0a87139513c77a24.png)
+[Contexto 9](../../assets/originals/d0e52389b0fafcf54045e80328e29211b91899b7f06263bd160deacff599308c.png)
+
