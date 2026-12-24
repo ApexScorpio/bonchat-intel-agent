@@ -404,3 +404,148 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/94c8955ecfe545b16cd97caf2d660e7848211c261cb45e96ee9312a5ae19b544.png)
 [Contexto 8](../../assets/originals/93cba00a7b48e955c991468640a6cf4885663a1e455e5a53349a3919a022d90d.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/29dc205a0e8cb7225ebed40fdafc752d067aa292bd2344160f683a0bca092e4b.png)
+
+```text
+TIMI-Jonathan, [2026.12.23 20:20]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.23 20:20]
+Vejam, já há muitos parceiros que prepararam antecipadamente os presentes de Natal!
+
+TIMI-Jonathan, [2026.12.23 20:21]
+Os parceiros que ainda não prepararam também podem começar a preparar o presente cheio de significado que querem oferecer.
+
+TIMI-Jonathan, [2026.12.23 20:21]
+Pode ser uma caixa de chocolates, uma garrafa de vinho, uma cesta de comida de Natal ou um pequeno presente que a outra pessoa já desejava há muito tempo.
+
+TIMI-Jonathan, [2026.12.23 20:21]
+Não te preocupes com o dinheiro. Tu só precisas de oferecer o presente e partilhar; a TIMI paga a conta.
+
+TIMI-Jonathan, [2026.12.23 20:21]
+No ano passado, oferecemos juntos 8.000 presentes. Este ano, já temos mais parceiros de diferentes países e cidades.
+
+TIMI-Jonathan, [2026.12.23 20:22]
+Estou muito ansioso pelo Natal deste ano, para ver mais famílias a mostrar sorrisos de felicidade por causa deste gesto.
+
+TIMI-Jonathan, [2026.12.23 20:22]
+Esperamos também que cada líder de equipa transmita atempadamente este amor aos membros da sua equipa. A empresa espera que todos os parceiros façam isto em conjunto, para que mais pessoas à vossa volta recebam os presentes da TIMI e sintam o amor da TIMI.
+
+TIMI-Jonathan, [2026.12.23 20:22]
+Todos podem registar os belos momentos da oferta dos presentes e, depois de obterem o consentimento da outra pessoa, partilhá-los no grupo, para sentirmos juntos o calor natalício de diferentes cidades!
+
+TIMI-Jonathan, [2026.12.23 20:23]
+Um presente pode aquecer uma pessoa.
+Um grupo de pessoas a transmitir bondade em conjunto tem a oportunidade de aquecer uma cidade inteira.
+É também isto que a TIMI espera continuar a fazer sempre.
+
+TIMI-Jonathan, [2026.12.23 20:23]
+Aqui, preparei uma oportunidade especial para todos, esperando aproveitá-la para vos ajudar a apresentar a TIMI aos familiares e amigos que vos rodeiam.
+
+TIMI-Jonathan, [2026.12.23 20:24]
+A atividade de experiência que consiste em carregar 100 dólares para experimentar os rendimentos de aluguer do equipamento de bicicletas partilhadas T4 durante três dias, ganhando 90 dólares, vai regressar em grande destaque!
+
+TIMI-Jonathan, [2026.12.23 20:25]
+Podem aproveitar a oportunidade de oferecer presentes de Natal para apresentar a TIMI aos familiares e amigos que vos rodeiam e convidá-los a participar na atividade de experiência de três dias, para que, através da experiência real, conheçam de forma mais intuitiva o modelo de funcionamento e a filosofia de cooperação da TIMI.
+
+TIMI-Jonathan, [2026.12.23 20:25]
+Espero que, através desta atividade, possa oferecer mais apoio a todos, para que, ao mesmo tempo que transmitem os votos de Natal e oferecem presentes, também possam ajudar mais pessoas à vossa volta a conhecer e compreender a TIMI.
+
+TIMI-Jonathan, [2026.12.23 20:26]
+Experimente o equipamento T4 durante 3 dias para ganhar 90 dólares; a oferta entra em vigor às 00h00. Os administradores do grupo farão um anúncio às 00h00.
+
+TIMI-Jonathan, [2026.12.23 20:26]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.23 20:27]
+Claro, nesta época tão especial, a empresa também não se esqueceu dos agentes que sempre se esforçaram tanto pela equipa.
+
+TIMI-Jonathan, [2026.12.23 20:27]
+Este ano, a TIMI preparou especialmente caixas de presente de Natal exclusivas para os agentes que cumprem as condições. Estes presentes foram enviados da China e já chegaram a Portugal, estando a ser organizada a respetiva distribuição.
+
+TIMI-Jonathan, [2026.12.23 20:28]
+Esperamos que, ao receberem os presentes, possam sentir o agradecimento e as bênçãos da sede da TIMI. Obrigado pelo vosso trabalho árduo ao longo deste ano e por acompanharem a TIMI no seu crescimento!
+
+TIMI-Jonathan, [2026.12.23 20:28]
+E ainda uma surpresa doce vinda da TIMI MALL.
+
+TIMI-Jonathan, [2026.12.23 20:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93cba00a7b48e955c991468640a6cf4885663a1e455e5a53349a3919a022d90d.png)
+[Contexto 2](../../assets/originals/cb46d0ce641c572e8bff5a23b91c03e173be967afe2e9703320f055275516ae3.png)
+[Contexto 3](../../assets/originals/6cdd3294229b3980e2286e05ceff8a8ff22b11550292a6b28712f2e95a184269.png)
+[Contexto 4](../../assets/originals/0c7684c15e67743976a4cba178058a2cd6a2f4caeb0e55893332c8398e551861.png)
+[Contexto 5](../../assets/originals/3f69700490a73412c5db0287c5b3751457bab4e5d19085a3c77628e12c0f98ca.png)
+[Contexto 6](../../assets/originals/16c273b91aec34f39394ae7436fdf453d43d2e8480916b9114661992c38efb77.png)
+[Contexto 7](../../assets/originals/b1c726fd68ce7de01a92addf36c17881c0f5ad8e442e350f60027ce7216e91a0.png)
+[Contexto 8](../../assets/originals/29dc205a0e8cb7225ebed40fdafc752d067aa292bd2344160f683a0bca092e4b.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/24cf4547fdb3e38a5f51bc39d3e503f123d3d6feccf8f465b1fbd603789947ff.png)
+
+```text
+TIMI-Jonathan, [2026.12.23 20:17]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.23 20:17]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.23 20:18]
+Por esta altura no ano passado, todos os parceiros da TIMI fizeram isto, e no final foram contabilizados mais de 8000 presentes enviados.
+
+TIMI-Jonathan, [2026.12.23 20:18]
+Alguns ofereceram os presentes à família, outros a amigos, vizinhos e colegas, e também houve quem os oferecesse a estranhos que precisavam de ajuda.
+
+TIMI-Jonathan, [2026.12.23 20:18]
+Um presente pode não ser caro, mas o sorriso que a outra pessoa mostra ao recebê-lo, acredito que todos ainda se lembram dele até hoje.
+
+TIMI-Jonathan, [2026.12.23 20:18]
+Por isso, este ano não é exceção; esperamos continuar a transmitir este calor!
+
+TIMI-Jonathan, [2026.12.23 20:19]
+Para celebrar a véspera de Natal e o Natal, todos os parceiros devem informar-se mutuamente, e cada líder de equipa também deve avisar os outros, para que cada parceiro prepare um presente para oferecer às pessoas que o rodeiam.
+
+TIMI-Jonathan, [2026.12.23 20:19]
+As despesas com os presentes são reembolsadas pela empresa; antes de comprar, por favor confirmem com o vosso gestor o orçamento, a forma de reembolso e os comprovativos necessários.
+
+TIMI-Jonathan, [2026.12.23 20:19]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.23 20:20]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.23 20:20]
+Vejam, já há muitos parceiros que prepararam antecipadamente os presentes de Natal!
+
+TIMI-Jonathan, [2026.12.23 20:21]
+Os parceiros que ainda não prepararam também podem começar a preparar o presente cheio de significado que querem oferecer.
+
+TIMI-Jonathan, [2026.12.23 20:21]
+Pode ser uma caixa de chocolates, uma garrafa de vinho, uma cesta de comida de Natal ou um pequeno presente que a outra pessoa já desejava há muito tempo.
+
+TIMI-Jonathan, [2026.12.23 20:21]
+Não te preocupes com o dinheiro. Tu só precisas de oferecer o presente e partilhar; a TIMI paga a conta.
+
+TIMI-Jonathan, [2026.12.23 20:21]
+No ano passado, oferecemos juntos 8.000 presentes. Este ano, já temos mais parceiros de diferentes países e cidades.
+
+TIMI-Jonathan, [2026.12.23 20:22]
+Estou muito ansioso pelo Natal deste ano, para ver mais famílias a mostrar sorrisos de felicidade por causa deste gesto.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a33f835a0640aab664291f15d44d55abc6cedeb604db1305933e42674cf233ec.png)
+[Contexto 2](../../assets/originals/db8f5839edb7bd80119c6da3818e361651bc367e4753ebaaa2e4d6f552a0bd15.png)
+[Contexto 3](../../assets/originals/b9b41425080257e39261dc7b20794e397d0ee608e2bb06e3af3708ded26d66d0.png)
+[Contexto 4](../../assets/originals/6fe4fd24e5ccf1e71dfd414af9fd9ad09e2ea46ce3e7ffb8e968ffa18f4c5de5.png)
+[Contexto 5](../../assets/originals/5cd85f212f6bb62c51d409784f9881a35cf07f878192188a5f0c488acec6a502.png)
+[Contexto 6](../../assets/originals/de68cb08278105f7b769c312225db175d5c84b15abea4b24adc47eb85785a4bd.png)
+[Contexto 7](../../assets/originals/b47c1f0956fe1feecedeebe1341b83279d5f236fb2cab04ce1658dcbda72b08b.png)
+[Contexto 8](../../assets/originals/24cf4547fdb3e38a5f51bc39d3e503f123d3d6feccf8f465b1fbd603789947ff.png)
+
