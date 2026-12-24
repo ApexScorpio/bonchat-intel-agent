@@ -5592,3 +5592,143 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/6d99b9960f2762b603f238016697f45536158bea7b075bb71295dc012955786b.png)
 [Contexto 9](../../assets/originals/373374572327ab5f8d5ada011d79f5850eb61c04bea3a71e6bcdd6e736004d80.png)
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/aea8f6f58749d2c771b49cef198d9872cbd53cc375266c44927f7b686da2b3dc.png)
+
+```text
+Aline, [2026.12.23 16:05]
+[ Foto ]
+
+Aline, [2026.12.23 16:05]
+Hoje tive a loja cheia, recebi miminhos dos nossos parceiros ❤️
+E ajuda de duas pessoas muito especiais.
+Marco e Salomé, vendo que eu e o meu assistente estávamos cheios de trabalho, encarregaram-se de me ajudar com todo o carinho e dedicação.
+O Marco ajudou uma parceira na compra de um dispositivo T3, e a Salomé encarregou-se de servir cafés, bolachinhas e trazer mais conforto aos corações de quem veio hoje à loja de Sintra.
+Queria os agradecer no grupo, porque realmente foram excelentes na ajuda que me deram!
+Obrigada Marco e Salomé, vocês são especiais ❤️🙏🎁💚
+Espero vê-los crescer muito na TIMI, hoje mais que nunca, percebi que são mesmo excelentes parceiros.
+O Marco sabe com precisão todos os processos de compras e vendas, parabéns Marco!
+
+Maurícia, [2026.12.23 16:05]
+Olá a todos, sou a Maurícia. Acabei de convidar 1 amigo para se juntar à TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Ganho desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% da comissão de convite: 202.5 USDT
+Rendimento acumulado: 607.5 USDT
+O meu amigo recebeu 7 dias de direito de utilização T6: 121x7=847 USDT
+
+Obrigada ao meu gestor pela ajuda; e obrigada à empresa TIMI.
+
+Sílvia Diogo, [2026.12.23 16:05]
+[ Foto ]
+
+Maurícia, [2026.12.23 16:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 16:05]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/373374572327ab5f8d5ada011d79f5850eb61c04bea3a71e6bcdd6e736004d80.png)
+[Contexto 2](../../assets/originals/98f74e38c0583f23029e0f736c2b861a1aa6cb301486071981b370a9e0fc52cd.png)
+[Contexto 3](../../assets/originals/37901b5480cbc7b0552a77da665f35395fd5006f7a602533e08e6970ba0297d0.png)
+[Contexto 4](../../assets/originals/42991ffe373232a7e4a6023f2158664714e638a13c3332386cbc76718fa699cf.png)
+[Contexto 5](../../assets/originals/44a19efc1b09e38aca5e0458be605001ec945d94c0d4959a85807574c90ad123.png)
+[Contexto 6](../../assets/originals/c97d6579b7766c147b59e69e774deef85e8c0911c83ddbe49f9af7ec6dc45e56.png)
+[Contexto 7](../../assets/originals/c4383680065922d0fd57da860e2424635069c723221080c376af4f19cf46157b.png)
+[Contexto 8](../../assets/originals/aea8f6f58749d2c771b49cef198d9872cbd53cc375266c44927f7b686da2b3dc.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/27e9dffce4053e3295ce6a64c5165b94786fbb48a4790f4396f69517c15ecad9.png)
+
+```text
+Aline, [2026.12.23 16:04]
+[ Foto ]
+
+Aline, [2026.12.23 16:05]
+[ Foto ]
+
+Aline, [2026.12.23 16:05]
+[ Foto ]
+
+Aline, [2026.12.23 16:05]
+[ Foto ]
+
+Aline, [2026.12.23 16:05]
+[ Foto ]
+
+Aline, [2026.12.23 16:05]
+Hoje tive a loja cheia, recebi miminhos dos nossos parceiros ❤️
+E ajuda de duas pessoas muito especiais.
+Marco e Salomé, vendo que eu e o meu assistente estávamos cheios de trabalho, encarregaram-se de me ajudar com todo o carinho e dedicação.
+O Marco ajudou uma parceira na compra de um dispositivo T3, e a Salomé encarregou-se de servir cafés, bolachinhas e trazer mais conforto aos corações de quem veio hoje à loja de Sintra.
+Queria os agradecer no grupo, porque realmente foram excelentes na ajuda que me deram!
+Obrigada Marco e Salomé, vocês são especiais ❤️🙏🎁💚
+Espero vê-los crescer muito na TIMI, hoje mais que nunca, percebi que são mesmo excelentes parceiros.
+O Marco sabe com precisão todos os processos de compras e vendas, parabéns Marco!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a18c78f17938adf506d195df1843560843ab9029cda0fb0da077cebadaa96f7.png)
+[Contexto 2](../../assets/originals/3eb32f99d91180fe7262a02cff58cde10441101806e5fd7a726c12024a43bb08.png)
+[Contexto 3](../../assets/originals/cb98147393df7e933c1580bfb0977e1ef4d5f467043ed906cbed3af2bf5f380e.png)
+[Contexto 4](../../assets/originals/a6292da0563b6df7532fa2fa8135b44b904063a934e67443881f79213379a75e.png)
+[Contexto 5](../../assets/originals/edbbea9c59620c60739b08be5a1b2c76176cdef5e211fcf78fc275cfe5f916e0.png)
+[Contexto 6](../../assets/originals/d4607326eb08783704cf81ded9fe559d51899db2f2495ccdb83741331c5a6de8.png)
+[Contexto 7](../../assets/originals/bb4dc7445305e8ec1eae4122872c8d4695f2f785f38b191f65f1ab66c82e1342.png)
+[Contexto 8](../../assets/originals/27e9dffce4053e3295ce6a64c5165b94786fbb48a4790f4396f69517c15ecad9.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/c5d4efc2acdc21f4d00b115d51671590fbc93b3680746201d018319ada03cc54.png)
+
+```text
+TIMI, [2026.12.23 16:01]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 8 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+TIMI, [2026.12.23 16:01]
+[ Foto ]
+
+Andrea, [2026.12.23 16:01]
+[ Foto ]
+
+Maurícia, [2026.12.23 16:04]
+[ Foto ]
+
+Aline, [2026.12.23 16:04]
+[ Foto ]
+
+Aline, [2026.12.23 16:05]
+[ Foto ]
+
+Aline, [2026.12.23 16:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27e9dffce4053e3295ce6a64c5165b94786fbb48a4790f4396f69517c15ecad9.png)
+[Contexto 2](../../assets/originals/d468169e72ea917271e13aa7c5b029913d9c0fdfc1e4d92349260a4bdf5569a7.png)
+[Contexto 3](../../assets/originals/56443d2ca92f7eef7331d9746d541c6878792bc5c441335aa4c59d2ad982b132.png)
+[Contexto 4](../../assets/originals/8441d2b1ae2e6c27a3eb37e75e8473dea454e4aba7605d66c9196fa2055f6c8e.png)
+[Contexto 5](../../assets/originals/9af27097b7edc9f4fcff92af24a33b656f8c93d607851c39756ab3a0a3c9dd63.png)
+[Contexto 6](../../assets/originals/93905196b9a8efb0b9d9f54b5215cc4a11d11f7ccd941d0497b6daf67e89093a.png)
+[Contexto 7](../../assets/originals/dfbf4e02cd7ee963ba4946af151cce5ae05dd629bc5e249d73f7e67f22216d24.png)
+[Contexto 8](../../assets/originals/de9e6168ef6746b19bf3d48e473961e2d329ad0d89d3e1c9cb5b01b19ac1d775.png)
+[Contexto 9](../../assets/originals/c5d4efc2acdc21f4d00b115d51671590fbc93b3680746201d018319ada03cc54.png)
+
