@@ -19533,3 +19533,90 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/6c8aa414e14c0a08127eb6ec7229e4bdb933bf55335925cd3ba03601b8c9dc8a.png)
 [Contexto 9](../../assets/originals/b88d150167d75c7b0061cdda41aa7109ba7f94763acde1b590367782d8b7c158.png)
 
+## Bloco 357
+
+[Imagem de contexto](../../assets/originals/81262999f4c774fd0aea6f38e3e5b5cc776384a81481189e49ef6675f0fe7dc5.png)
+
+```text
+Maurilio, [2026.12.23 11:45]
+bom dia
+
+Fernando, [2026.12.23 11:45]
+[ Foto ]
+
+Aulela, [2026.12.23 11:47]
+[ Foto ]
+
+Jessica, [2026.12.23 11:47]
+[ Foto ]
+
+Alyssa, [2026.12.23 11:48]
+O meu amigo concluiu a compra do dispositivo T4 e vai usufruir de 5 dias de rendimentos do dispositivo T5. Que bom!
+
+Sue, [2026.12.23 11:49]
+bom dia
+
+keliane, [2026.12.23 11:49]
+[ Foto ]
+
+keliane, [2026.12.23 11:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b88d150167d75c7b0061cdda41aa7109ba7f94763acde1b590367782d8b7c158.png)
+[Contexto 2](../../assets/originals/740aaefef47bd1f2ed5be954422e20d00c0cad8fab14dec31195fc90fe580401.png)
+[Contexto 3](../../assets/originals/6fb93355bdd8f248ea586c9e584d466b89e46b5a0f1d367edd3a6128671fc00f.png)
+[Contexto 4](../../assets/originals/47588427776a4feee2a69d7fd135ba4d782740a97f1c078929068577696deb72.png)
+[Contexto 5](../../assets/originals/9be1f2960d20623d2c0937b1bacb512467a767fd69713a0a0da6bc6f70ac2764.png)
+[Contexto 6](../../assets/originals/31e870e6f6b237cf89f248c1bf395b587aac9d8d7118fb20c42fb45d61005ff1.png)
+[Contexto 7](../../assets/originals/1b32164493e474aa8bdf8513f659c0a19955da3889bd8676000f13373d1e861e.png)
+[Contexto 8](../../assets/originals/8402cd47b8405f0a2916dccd1e0f5d5743865339ddc16004ec958ba12775f90e.png)
+[Contexto 9](../../assets/originals/81262999f4c774fd0aea6f38e3e5b5cc776384a81481189e49ef6675f0fe7dc5.png)
+
+## Bloco 358
+
+[Imagem de contexto](../../assets/originals/fa9a39951af30f21504d1ac29fb345712783d55de7fc0b3e437f1062443c71e5.png)
+
+```text
+Alyssa, [2026.12.23 11:44]
+[ Foto ]
+
+Alyssa, [2026.12.23 11:44]
+[ Foto ]
+
+Ferr.:, [2026.12.23 11:44]
+[ Foto ]
+
+Silva, [2026.12.23 11:44]
+Bom dia
+
+Robin, [2026.12.23 11:44]
+bom dia
+
+Duda, [2026.12.23 11:45]
+bom dia
+
+Maurilio, [2026.12.23 11:45]
+bom
+
+Maurilio, [2026.12.23 11:45]
+bom dia
+
+Fernando, [2026.12.23 11:45]
+[ Foto ]
+
+Aulela, [2026.12.23 11:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81262999f4c774fd0aea6f38e3e5b5cc776384a81481189e49ef6675f0fe7dc5.png)
+[Contexto 2](../../assets/originals/5005b60854a5e1205cb6ddd8fb5fba8ce038466d62ae6362a36777510f0998b2.png)
+[Contexto 3](../../assets/originals/179dbef179f1a110d5a2a90b98acbe4e447605a8f11d643f6e2e391d05c61dc2.png)
+[Contexto 4](../../assets/originals/6839bc714f1203ab22a2f93cf7e70a9d336485d2d633ba1e1114b29efef8f8cb.png)
+[Contexto 5](../../assets/originals/55b8e5587e631a143985b0c6c958f93d91661743ede57294aae82ace7633a148.png)
+[Contexto 6](../../assets/originals/611fe8177658699af2998ce6498ccf9d3c01f4d3c22f68a298703cbe6bb92e67.png)
+[Contexto 7](../../assets/originals/c4999987fbf3d4115fbe4e02e4d3f1584f0835009c27b65164b8d28ea937fc77.png)
+[Contexto 8](../../assets/originals/fa9a39951af30f21504d1ac29fb345712783d55de7fc0b3e437f1062443c71e5.png)
+
