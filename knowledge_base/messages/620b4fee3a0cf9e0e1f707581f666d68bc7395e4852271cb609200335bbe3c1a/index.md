@@ -14672,3 +14672,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/269541b7fbfe6566ee19d97cac38e435adb35c6d58467a940fb1e16f9f743812.png)
 [Contexto 8](../../assets/originals/3982a19efc8ca07c5f0d3354b2c3096d66ea242030bb84e39d231f42cd3e5995.png)
 
+## Bloco 263
+
+[Imagem de contexto](../../assets/originals/d7c71bb0a83d4fb302aa46be9245882e1969db44c2ebe96d955c9a397ea038ec.png)
+
+```text
+Francisco, [2026.12.23 15:35]
+[ Foto ]
+
+Dolores, [2026.12.23 15:37]
+Acho que esta é uma parte muito importante participar ativamente nas festividades locais permite que mais pessoas sintam o entusiasmo da equipa
+
+carvalho, [2026.12.23 15:38]
+[ Foto ]
+
+María, [2026.12.23 15:42]
+Uma atividade de marca verdadeiramente significativa não é só mostrar a imagem da marca também deve dar importância à ligação entre as pessoas
+
+Duarte, [2026.12.23 15:45]
+Ao ver tantos presentes preparados com tanto cuidado também quero dizer aos funcionários que participaram nesta atividade que fizeram um ótimo trabalho
+
+Infinity, [2026.12.23 15:46]
+[ Foto ]
+
+Ana pimpão, [2026.12.23 15:48]
+Boa tarde
+
+Mayara, [2026.12.23 15:49]
+boa tarde
+
+Jessica, [2026.12.23 15:52]
+[ Foto ]
+
+Infinity, [2026.12.23 15:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3982a19efc8ca07c5f0d3354b2c3096d66ea242030bb84e39d231f42cd3e5995.png)
+[Contexto 2](../../assets/originals/2d5ca01f88a4aa8eb9be712bc47b1ab20d451cc096fff43c651f4dafe5d90cd1.png)
+[Contexto 3](../../assets/originals/aed1d487446d3df7925cbab3adc41fd61f2b255fbe492de5ed992cf5c1d85b45.png)
+[Contexto 4](../../assets/originals/442b61a250f5b7c9aad2b404da77d52169efae27e54766293181b6c160c17537.png)
+[Contexto 5](../../assets/originals/cf0374163d85fdfe197924b4e1192d10a2402190b5d9ebfbcca6101cb0c5f1c6.png)
+[Contexto 6](../../assets/originals/a3bbecec94dd7df22fb6362cfbe3456bab012169cee0888fe2f0c0ddcc793532.png)
+[Contexto 7](../../assets/originals/05ea2d9a807873660fe6763e26cb08871d3490d884940db22ac2ce7881a6662e.png)
+[Contexto 8](../../assets/originals/d7c71bb0a83d4fb302aa46be9245882e1969db44c2ebe96d955c9a397ea038ec.png)
+
+## Bloco 264
+
+[Imagem de contexto](../../assets/originals/2ab9cfcf6a4e369af5ba5c7d9ce34b6f481d9b42c754aea4eb7a74848c8bb8f2.png)
+
+```text
+Rodrigo rodrigues, [2026.12.23 15:29]
+estou com um A 08 que comprei
+
+Rodrigo rodrigues, [2026.12.23 15:29]
+no brasil
+
+Francisco, [2026.12.23 15:30]
+Aguarda um pouco vou ver se há algum tutorial
+
+María, [2026.12.23 15:30]
+E estas fotos também vale a pena guardar quando as voltarmos a ver mais tarde ainda nos lembramos dos momentos calorosos que passámos juntos
+
+Rodrigo rodrigues, [2026.12.23 15:31]
+esse ano haverá brindes
+
+M、aA, [2026.12.23 15:32]
+Claro
+
+Duarte, [2026.12.23 15:33]
+Além de dar presentes a empresa também espera aproximarse da comunidade local através deste tipo de atividade
+
+Cristorrone, [2026.12.23 15:33]
+[ Foto ]
+
+Francisco, [2026.12.23 15:35]
+[ Foto ]
+
+Dolores, [2026.12.23 15:37]
+Acho que esta é uma parte muito importante participar ativamente nas festividades locais permite que mais pessoas sintam o entusiasmo da equipa
+
+carvalho, [2026.12.23 15:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d7c71bb0a83d4fb302aa46be9245882e1969db44c2ebe96d955c9a397ea038ec.png)
+[Contexto 2](../../assets/originals/561f218f8fb5ba3104022042a2f1b0a8995eda43f6eed222117fe47a41d331f8.png)
+[Contexto 3](../../assets/originals/19f87b54b7422cf9d689fa289dcd831fdde604ccc4a5896f29f66c4d544bbd0e.png)
+[Contexto 4](../../assets/originals/7bac8b8a1e2afeabf64c02b272afb53c7981070c08838b323dc40c1d51994cff.png)
+[Contexto 5](../../assets/originals/bbf19431cb24deb128b7f131f4fd865c32aa660e2af54f002583ebfaa05cf9f5.png)
+[Contexto 6](../../assets/originals/a90b68241e4e5c2b4086085ac2538cf6e70c18e708d88acf5c2d0d89edbbd3d0.png)
+[Contexto 7](../../assets/originals/31f00228a7edf1a373e20ae6eec8af12f825865b9a1b799ba46d5874558fddcf.png)
+[Contexto 8](../../assets/originals/2ab9cfcf6a4e369af5ba5c7d9ce34b6f481d9b42c754aea4eb7a74848c8bb8f2.png)
+
