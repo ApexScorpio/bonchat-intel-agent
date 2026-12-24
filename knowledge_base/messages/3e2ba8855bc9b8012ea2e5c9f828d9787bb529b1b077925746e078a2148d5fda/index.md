@@ -5841,3 +5841,88 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/e512dfcb359cbd7108f279f36d438eacad4a46c298eb9b4fc9a9688599770164.png)
 [Contexto 9](../../assets/originals/5c9c1c137a5a5a308741da5dfab7502a7c63064e9c3bc267942e853da3ad659a.png)
 
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/350921098df5682ba99684f1fc5327281f936bbf886a8f89e73271ef6644b6c2.png)
+
+```text
+Max, [2026.12.23 15:15]
+[ Foto ]
+
+Xinha, [2026.12.23 15:20]
+[ Foto ]
+
+Xinha, [2026.12.23 15:22]
+minha equipa  vai distribuir  os miminhos  Natalícios  TIMI  🎁
+
+TIMI, [2026.12.23 15:29]
+[ Foto ]
+
+TIMI, [2026.12.23 15:29]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+carvalho, [2026.12.23 15:38]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 15:48]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 15:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c9c1c137a5a5a308741da5dfab7502a7c63064e9c3bc267942e853da3ad659a.png)
+[Contexto 2](../../assets/originals/83620e968ff4d0b43e903d4f7461f0fe05c59a01e7323762ddaeaf88d4e57fe6.png)
+[Contexto 3](../../assets/originals/b2580e57480f97300cd6b70c9c1e272ea039c50bfba9390c087b80304620a8a2.png)
+[Contexto 4](../../assets/originals/737b381fb4c0f43f18cf4e3c702abb74701e36f5a3214ba3c2d7f11d40740a61.png)
+[Contexto 5](../../assets/originals/066c24b3455be3aac0fc64922c9eb49e13cde620f68d3ffc7b828194aa13af67.png)
+[Contexto 6](../../assets/originals/8a92ae151e24c71d2132a54b9a98008ff10e039fd0dc7c635b2320bbf26e0ec4.png)
+[Contexto 7](../../assets/originals/fb8e4f171735c8d547053e7e8f0d190135f8b5cb0d471a7ceb25775d2f295199.png)
+[Contexto 8](../../assets/originals/6a1d174a07e341fd304a6e59de779353b3fc61752c2faf4b0069a8390b9c032e.png)
+[Contexto 9](../../assets/originals/350921098df5682ba99684f1fc5327281f936bbf886a8f89e73271ef6644b6c2.png)
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/1da41165498780c4f61e78a819a9416b5ae7f7180fa27ec7d5604d39a9bdcffa.png)
+
+```text
+Paula Ferreira, [2026.12.23 15:15]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 15:15]
+[ Foto ]
+
+Max, [2026.12.23 15:15]
+[ Foto ]
+
+Max, [2026.12.23 15:15]
+[ Foto ]
+
+Xinha, [2026.12.23 15:20]
+[ Foto ]
+
+Xinha, [2026.12.23 15:22]
+minha equipa  vai distribuir  os miminhos  Natalícios  TIMI  🎁
+
+TIMI, [2026.12.23 15:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/350921098df5682ba99684f1fc5327281f936bbf886a8f89e73271ef6644b6c2.png)
+[Contexto 2](../../assets/originals/7bcacf53952d7e3fd6b82952e295a79c56757e710db99a4fb912955506245fed.png)
+[Contexto 3](../../assets/originals/90235488201f5b44c8a14fcfc8611489b660baf8347b05001388864b20fa1bc0.png)
+[Contexto 4](../../assets/originals/d483b5db4488500f9d074e8d8575a3eabc983c0ff7c1be8518162b9586ecbad1.png)
+[Contexto 5](../../assets/originals/ed35dc866ed34f41979326e3de896506d650fc14463244af54241d858ff08626.png)
+[Contexto 6](../../assets/originals/10650026d5c062d6e4ecde0dce4767350550cb377ad102d62d828facce7fec78.png)
+[Contexto 7](../../assets/originals/45ffa7059d17996c8431711c3ab6f4e4f9070681bcde5e4cdba5293677047eaf.png)
+[Contexto 8](../../assets/originals/1da41165498780c4f61e78a819a9416b5ae7f7180fa27ec7d5604d39a9bdcffa.png)
+
