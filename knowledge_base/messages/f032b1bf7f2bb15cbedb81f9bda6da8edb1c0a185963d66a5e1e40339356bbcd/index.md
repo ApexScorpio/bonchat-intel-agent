@@ -1243,3 +1243,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cbd3c97179827cf6edd3c4090c4589b0073d1805a4009bde44177d518656a152.png)
 [Contexto 8](../../assets/originals/a2b7f471899de1cf642892290169d4e42b002f360dbd09da6116b08bc8fe150b.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/7e752022b2284d8653b6ad325d40ebd5bd0affcc627d9eedda1a2d06e07db044.png)
+
+```text
+Sandra, [2026.12.23 20:57]
+presente
+
+Miguel Ferreira, [2026.12.23 20:57]
+[ Foto ]
+
+RBP, [2026.12.23 20:57]
+[ Foto ]
+
+Hugo, [2026.12.23 20:57]
+presente
+
+Pereira, [2026.12.23 20:57]
+[ Foto ]
+
+leo mendes, [2026.12.23 20:57]
+presente
+
+Nuno Ferreira TIMI, [2026.12.23 20:57]
+😡
+
+leo mendes, [2026.12.23 20:58]
+podem me dizer o código da mota
+
+silvia marcelino, [2026.12.23 20:58]
+Boa noite
+
+leo mendes, [2026.12.23 20:58]
+prf
+
+T.A, [2026.12.23 20:58]
+Presente
+
+Ferreira, [2026.12.23 20:58]
+[ Foto ]
+
+joao pedro, [2026.12.23 20:58]
+boa noite
+
+leo mendes, [2026.12.23 20:58]
+código de hoje
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/207a590029ad052580e4c87b449f3d4478537a7efe0ee66d134c84961855095c.png)
+[Contexto 2](../../assets/originals/dd30651268aa70d651fdffa2dc5366d81bf9adf76e6382c5c512871f10220507.png)
+[Contexto 3](../../assets/originals/8ce956f102a437d91eb939ef7d1446e79186e09f1e1e85086e27be3f94b8518a.png)
+[Contexto 4](../../assets/originals/78a33d617a1026dd8e536bff11b38d91212ef06f861e0d38cde5e18ae7947d95.png)
+[Contexto 5](../../assets/originals/9782fd3912cacba2c090710d0f694f8fe391604d6a8388d34feaa62022cf5fd0.png)
+[Contexto 6](../../assets/originals/eadf18a6f9eefc2cb6aa84d9fff5671ae03f28c295f6826c7b3314ef5de2dd40.png)
+[Contexto 7](../../assets/originals/163bb3e61ed3c35a205081c26d032def4bf0cb5511407953484241362b27c3e4.png)
+[Contexto 8](../../assets/originals/7e752022b2284d8653b6ad325d40ebd5bd0affcc627d9eedda1a2d06e07db044.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/b7340fe1adbceda709739fe91446fd8135168c800872efd487bd30090dbeddce.png)
+
+```text
+Almas, [2026.12.23 20:57]
+[ Foto ]
+
+Almas, [2026.12.23 20:57]
+[ Foto ]
+
+Diego, [2026.12.23 20:57]
+Presente
+
+MORETTO, [2026.12.23 20:57]
+[ Foto ]
+
+Patrícia, [2026.12.23 20:57]
+[ Foto ]
+
+Sandra, [2026.12.23 20:57]
+presente
+
+Miguel Ferreira, [2026.12.23 20:57]
+[ Foto ]
+
+RBP, [2026.12.23 20:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e752022b2284d8653b6ad325d40ebd5bd0affcc627d9eedda1a2d06e07db044.png)
+[Contexto 2](../../assets/originals/7d266a3f5d9970c1d1b2158944358af657856bc76eb683452dc0914f98e6c3d5.png)
+[Contexto 3](../../assets/originals/276ed5d0ce5823bc2125db82be7faf9287069a29de5ce3c0af04bdce385ad3ba.png)
+[Contexto 4](../../assets/originals/36553f52d6eb611a021041ba44e31b6bd2a13c59cbfd2789b39dd5e99d0f5503.png)
+[Contexto 5](../../assets/originals/c814381adc64749fc9c7cfcb14a5a43f8ffc544345eb966e0d037e347c843b01.png)
+[Contexto 6](../../assets/originals/306ae0ffd6d8bc7881d3b23a151e6f35e9284b86cf3eca469a8fb434e560ea24.png)
+[Contexto 7](../../assets/originals/5aa5e06f6ba1aa884fd4a5bd386559f1889bf568cb63ec9d67ca32844605cc43.png)
+[Contexto 8](../../assets/originals/b7340fe1adbceda709739fe91446fd8135168c800872efd487bd30090dbeddce.png)
+
