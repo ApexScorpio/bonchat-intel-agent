@@ -2874,3 +2874,176 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/26b60cde0310bc75f688f7f3e0d689c4c2ed4cc6c09f1f93388e83c8245a643b.png)
 [Contexto 8](../../assets/originals/f7b357204ca72eaaaf5b68bbd957d883a08ee9b5d066a12aa9e8355a4bff8984.png)
 
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/cfaffff1fb90ab2944c021b7b989fecc217e22759b6952b6f0a233850cd07fd5.png)
+
+```text
+Sílvia Diogo, [2026.12.23 20:12]
+Esta é também a última remessa de vagas abertas em 2026.
+
+Sílvia Diogo, [2026.12.23 20:12]
+O cartão VIP de edição limitada global da TIMI MALL tem 3 privilégios:
+
+Sílvia Diogo, [2026.12.23 20:12]
+Privilégio 1: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+
+Sílvia Diogo, [2026.12.23 20:12]
+Privilégio 2: ao comprar equipamento de ciclismo em todas as lojas físicas parceiras da TIMI, desfrutas diretamente de metade do preço (50% de desconto)!
+
+Sílvia Diogo, [2026.12.23 20:12]
+Privilégio 3: este cartão tem um valor de 2888 dólares! Depois de um ano de cooperação, podes trocá-lo diretamente por dinheiro na empresa!
+
+Sílvia Diogo, [2026.12.23 20:12]
+Atualmente ainda há algumas vagas; da próxima vez que a MALL tiver produtos com benefícios, todos poderão recebê-los e obter o cartão VIP de edição limitada global.
+
+Sílvia Diogo, [2026.12.23 20:12]
+Esperamos que, no futuro, todos possam usufruir, em diferentes cidades, da conveniência trazida pela mobilidade partilhada da TIMI e pelas lojas parceiras.
+
+Sílvia Diogo, [2026.12.23 20:12]
+Segundo assunto: organização das férias de Natal e presentes de Natal.
+
+Sílvia Diogo, [2026.12.23 20:13]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 20:13]
+Esta é a organização das férias da empresa para a véspera de Natal e o dia de Natal; por favor, consultem antecipadamente. Durante o período de férias, a promoção de mercado e o negócio da equipa decorrem normalmente.
+
+Sílvia Diogo, [2026.12.23 20:13]
+Aqui, também desejo antecipadamente a todos os parceiros, gestores e colaboradores da TIMI um Feliz Natal!
+
+Sílvia Diogo, [2026.12.23 20:15]
+Amanhã é véspera de Natal. Este ano, todos trabalharam muito. Alguns esforçaram-se pelo bem da família; outros andaram de um lado para o outro pela carreira, sacrificando muito tempo que podiam passar com a família.
+
+Sílvia Diogo, [2026.12.23 20:15]
+Por isso, espero que todos voltem para junto das suas famílias durante as festas, comam juntos um jantar farto, conversem e desfrutem da felicidade de estar em família.
+
+Sílvia Diogo, [2026.12.23 20:15]
+O sentido de trabalharmos arduamente é, no fim de contas, para que nós próprios e as nossas famílias tenhamos uma vida mais feliz.
+
+Sílvia Diogo, [2026.12.23 20:19]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.23 20:19]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 20:19]
+Todos se lembram do Natal do ano passado?
+
+Sílvia Diogo, [2026.12.23 20:19]
+Acredito que muitos parceiros que se juntaram à TIMI mais cedo, ao verem estas imagens, se lembrarão das belas recordações do ano passado.
+
+Sílvia Diogo, [2026.12.23 20:19]
+Por esta altura no ano passado, a empresa preparou presentes para todos os parceiros, personalizados e enviados da China; acredito que os parceiros que se juntaram mais cedo já receberam presentes como estes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/438973bfdfbfc70c89585fb47eac3d5f7b69e91032e0755a664a5890f8724ff6.png)
+[Contexto 2](../../assets/originals/cbe91d6038a2c2e430d97ed38b7fb6f2115ff357c2d740cba57892fe0c65d6d6.png)
+[Contexto 3](../../assets/originals/1caefedd35e3e55c0423e3b0826469d0e33c1c697c4d39b432adc0132a00a6d5.png)
+[Contexto 4](../../assets/originals/c94f384fad523e9a6765b74a18b2cfb8cad5ac2e9ea23681ad4491ad97179443.png)
+[Contexto 5](../../assets/originals/aec997dac2bcd0e38c1051ece586bcf0ce48bfd6e9d5df36fef90c734f0cd995.png)
+[Contexto 6](../../assets/originals/1ad2d8f2be2455347b0468dc68be2cf320bbfc517908d261871bdbfe1fc9a56d.png)
+[Contexto 7](../../assets/originals/830274a15ccec33d21ddcb5f19d43e6d4c4cd4eb2bbe62ffa51d5dc4cd70d5c6.png)
+[Contexto 8](../../assets/originals/cfaffff1fb90ab2944c021b7b989fecc217e22759b6952b6f0a233850cd07fd5.png)
+
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/1dfe64a517ad87be80a7d09b658557921851c7ca0781147ee3583c36ebd1ae63.png)
+
+```text
+Matilde, [2026.12.23 20:03]
+boa noite
+
+Alin, [2026.12.23 20:03]
+Boa noite presente
+
+ina, [2026.12.23 20:03]
+Boa noite
+
+Alin, [2026.12.23 20:03]
+Um bom natal a todos!!
+
+Junior Almeida, [2026.12.23 20:03]
+Parem de dar boa noite!! Já foi falado várias vezes
+
+miguel silva, [2026.12.23 20:03]
+boa noite presente
+
+Theodore, [2026.12.23 20:04]
+Avisem-se uns aos outros; ainda há muitas pessoas que não participaram na reunião. O departamento administrativo vai acompanhar todo o processo, para evitar a dedução de pontos e o impacto nos rendimentos.
+
+Sílvia Diogo, [2026.12.23 20:04]
+Boa noite a todos os gestores e parceiros! Eu sou o Jonathan!
+
+Sílvia Diogo, [2026.12.23 20:04]
+Passou mais uma semana; é um prazer voltar a encontrar-me convosco!
+
+Sílvia Diogo, [2026.12.23 20:04]
+Antes de a reunião começar, vou distribuir algumas recompensas em USDT para todos!
+
+Sílvia Diogo, [2026.12.23 20:05]
+Código de resgate da sorte: 847584
+
+Sílvia Diogo, [2026.12.23 20:09]
+Hoje é 23 de dezembro e amanhã é véspera de Natal. Antes de mais, agradeço a todos por, neste dia tão ocupado e cheio de expetativa, continuarem dispostos a arranjar tempo para participar na reunião desta noite.
+
+Sílvia Diogo, [2026.12.23 20:09]
+Na semana passada, vi no grupo muitos parceiros a partilhar os seus rendimentos, o progresso das suas equipas e as atividades de intercâmbio presenciais realizadas em diversas cidades.
+
+Sílvia Diogo, [2026.12.23 20:09]
+E também há muitos parceiros a preparar presentes de Natal, a organizar jantares e a preparar surpresas para as pessoas à sua volta. Ao ver estas imagens, fico realmente muito feliz!
+
+Sílvia Diogo, [2026.12.23 20:09]
+Hoje, tendo em conta que todos estão ocupados a preparar o Natal, não vou ocupar muito do vosso tempo.
+
+Sílvia Diogo, [2026.12.23 20:09]
+Primeiro assunto: cartão VIP exclusivo de edição limitada global da TIMI MALL.
+
+Sílvia Diogo, [2026.12.23 20:10]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 20:10]
+Anteriormente, preparámos cartões VIP exclusivos para os primeiros 2.000 parceiros da MALL. No entanto, devido a erros na gravação do nome em alguns cartões, a empresa já mandou refazê-los.
+
+Sílvia Diogo, [2026.12.23 20:10]
+Durante este período, também houve muitos parceiros que me contactaram em privado: “Jonathan, antes não consegui obter o cartão VIP; ainda haverá oportunidade mais tarde?”
+
+Sílvia Diogo, [2026.12.23 20:10]
+Tendo em conta as necessidades de todos, voltei a apresentar um pedido à empresa e, por fim, conseguiram-se 4.000 vagas para o cartão VIP de edição limitada global da TIMI MALL de 2026!
+
+Sílvia Diogo, [2026.12.23 20:12]
+Esta é também a última remessa de vagas abertas em 2026.
+
+Sílvia Diogo, [2026.12.23 20:12]
+O cartão VIP de edição limitada global da TIMI MALL tem 3 privilégios:
+
+Sílvia Diogo, [2026.12.23 20:12]
+Privilégio 1: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+
+Sílvia Diogo, [2026.12.23 20:12]
+Privilégio 2: ao comprar equipamento de ciclismo em todas as lojas físicas parceiras da TIMI, desfrutas diretamente de metade do preço (50% de desconto)!
+
+Sílvia Diogo, [2026.12.23 20:12]
+Privilégio 3: este cartão tem um valor de 2888 dólares! Depois de um ano de cooperação, podes trocá-lo diretamente por dinheiro na empresa!
+
+Sílvia Diogo, [2026.12.23 20:12]
+Atualmente ainda há algumas vagas; da próxima vez que a MALL tiver produtos com benefícios, todos poderão recebê-los e obter o cartão VIP de edição limitada global.
+
+Sílvia Diogo, [2026.12.23 20:12]
+Esperamos que, no futuro, todos possam usufruir, em diferentes cidades, da conveniência trazida pela mobilidade partilhada da TIMI e pelas lojas parceiras.
+
+Sílvia Diogo, [2026.12.23 20:12]
+Segundo assunto: organização das férias de Natal e presentes de Natal.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cfaffff1fb90ab2944c021b7b989fecc217e22759b6952b6f0a233850cd07fd5.png)
+[Contexto 2](../../assets/originals/490ea9b4807f821cd859a94dadb86f522116558bfde3c0fd96314e3a329ff49e.png)
+[Contexto 3](../../assets/originals/a1061f9dfa04cabb81169988160f787d2d9127a9940b1536e6a4988ff4510fa1.png)
+[Contexto 4](../../assets/originals/ae95e1c378d2721e561ecdff6b5add11928477b8b75a9ad4142db52233c3a5b4.png)
+[Contexto 5](../../assets/originals/e61ff15387eacb0cab74d1e15fd12a75ac0e7dcd69f049bada2267db26515010.png)
+[Contexto 6](../../assets/originals/2a1a673fa1c629e112d2e0b4096e650c3e80e3f9a5b14ca9b7cc65d37e67bfed.png)
+[Contexto 7](../../assets/originals/a126a1bd0953ff4323579e9c9fd2e9b735bbdd2ea58184e553204d96c51bbe76.png)
+[Contexto 8](../../assets/originals/1dfe64a517ad87be80a7d09b658557921851c7ca0781147ee3583c36ebd1ae63.png)
+
