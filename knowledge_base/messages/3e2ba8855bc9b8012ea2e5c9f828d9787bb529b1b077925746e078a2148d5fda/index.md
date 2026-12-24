@@ -4339,3 +4339,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1cac7c6c4672681a9499d6662997b44a5f2eb9812dac89a1db778775d039e2f3.png)
 [Contexto 8](../../assets/originals/3fbe4eec092afd4bc0176d6332e8b0dc627a1a5d210bb404fa9f15440c4c72dd.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/90c4fd6cfe5167ff85df39e3671bfa8f8ef20f733ece35f682b6896bfb39d210.png)
+
+```text
+Sílvia Diogo, [2026.12.23 17:33]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 17:33]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Sílvia Diogo, [2026.12.23 17:33]
+Se forem organizar um jantar tenham atenção ao número de pessoas que convidam e á porção por pessoa.
+Se possível peçam fatura em separado das restantes compras para casa 🙏🙏
+Se tiverem alguma dúvida por favor perguntem, estamos aqui para vos ajudar.
+
+Jacqueline, [2026.12.23 17:34]
+[ Foto ]
+
+TIMI, [2026.12.23 17:34]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:34]
+🎉 Parabéns calorosos ao excelente parceiro Dario, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que todos tomem o Dario como exemplo, ajam proativamente, liderem a equipa a crescer em conjunto e criem com ações concretas os seus próprios resultados brilhantes!
+
+Margarida, [2026.12.23 17:34]
+prendinhas prontas a entregar aos amigos e familiares 🎅
+
+Theodore, [2026.12.23 17:37]
+Todos devem notificar-se e motivar-se ativamente uns aos outros, desenvolvendo com empenho a atividade de entrega de presentes de Natal, levando as bênçãos da TIMI a mais famílias, ruas e comunidades, para que este calor chegue a cada canto! Podem agir ativamente com tranquilidade: as despesas dos presentes são integralmente suportadas por mim!
+
+Theodore, [2026.12.23 17:38]
+[ Foto ]
+
+Angie, [2026.12.23 17:38]
+Quero sim 💪
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c89e7f9375f15ff163da5d873761e543ecd94116beca81f79adffe573ca3633.png)
+[Contexto 2](../../assets/originals/fbb602c874516b623683a683d1bbd39d7cfaceba993ab89eb72419f210f90ee6.png)
+[Contexto 3](../../assets/originals/21f21705a3a75d4644fe382072399a998819f568a8968f7e961eba495fd38d9f.png)
+[Contexto 4](../../assets/originals/ab7030ba862334cb829661b9962420acd5d6408a7023b7c44d7e3c064ae975a4.png)
+[Contexto 5](../../assets/originals/d7699cc0d56683a98edbbeff07cf8c4692d6eb5c86376ef3407b96585fe64d76.png)
+[Contexto 6](../../assets/originals/fb71c62009f6fbd9c7395b48c9fcef0ae2c9bd2522d34b00b8c3a3c0ec90093d.png)
+[Contexto 7](../../assets/originals/13cb61947626c6806d8641a71f04151cebbf763c7335eddf585a05056d7e40e2.png)
+[Contexto 8](../../assets/originals/90c4fd6cfe5167ff85df39e3671bfa8f8ef20f733ece35f682b6896bfb39d210.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/dcf7d8698e10a15461bda979590ec98bc6373a489735fe0f46e4ab8aa383431d.png)
+
+```text
+Fatima Carvalho, [2026.12.23 17:32]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:32]
+[ Foto ]
+
+Margarida, [2026.12.23 17:32]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 17:32]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:32]
+ate fiquei bem
+
+Sílvia Diogo, [2026.12.23 17:33]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 17:33]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8fd3f0cb4ab3598ed903073ba24432170df5bdd09c6616616d3a91f1ae6a1446.png)
+[Contexto 2](../../assets/originals/842c3932c73ce2b84f759669400036c3d5df81b7854f0d80cd20b12dd358d717.png)
+[Contexto 3](../../assets/originals/f23491c1ec78bc7f18907fc3a0d789532e7bf53035da7c3827e5de42afcc9fb0.png)
+[Contexto 4](../../assets/originals/332eb28943e776cafbfe1b70ce795275e8c760454e9c6172dcfbe890b8bfb517.png)
+[Contexto 5](../../assets/originals/aa875dc067f1ac697e6eee9460a1ce2787bc34b1ac390aa908457274253a5a12.png)
+[Contexto 6](../../assets/originals/f0cef6a2fd1cfe9045d62932c28cc7ea8893440c6d1ddd5f4e1c4d74a36919a2.png)
+[Contexto 7](../../assets/originals/6e7761e4a2c7629365e4bd40b2e07d3bcd8e8d8e9d7f882501ab173a2d591b5b.png)
+[Contexto 8](../../assets/originals/d2e29cbc07096d0a3608f2de3353605b5e08d439e97f2105eb1e3f76fdf5204f.png)
+[Contexto 9](../../assets/originals/dcf7d8698e10a15461bda979590ec98bc6373a489735fe0f46e4ab8aa383431d.png)
+
