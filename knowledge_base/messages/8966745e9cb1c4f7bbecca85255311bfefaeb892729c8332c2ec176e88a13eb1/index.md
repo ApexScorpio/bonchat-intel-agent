@@ -6494,3 +6494,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3b6c351f96c728d6653ac79263a796209551135644dea357e19fa8f89d139b77.png)
 [Contexto 8](../../assets/originals/38cba2e9cd6dd23ebb6697a6fe82dc74f21c7dbc6c9f5c00c8732d5add343f37.png)
 
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/a14fd5a82b43b8b74623e2f4803f3394ea2cd4bf51eaee84f87a37ddf3b81dd5.png)
+
+```text
+João Fonseca, [2026.12.23 19:53]
+[ Foto ]
+
+Frank, [2026.12.23 19:53]
+vamos que vamos
+
+cruz, [2026.12.23 19:53]
+presente
+
+Inês Duarte, [2026.12.23 19:53]
+Presente
+
+de barros Marinho, [2026.12.23 19:53]
+presente
+
+varela, [2026.12.23 19:53]
+[ Foto ]
+
+Vitorino, [2026.12.23 19:53]
+boa noite
+
+Brandao, [2026.12.23 19:53]
+Muito boa noite.. eu sou Theodore
+
+Simoes1974, [2026.12.23 19:53]
+[ Foto ]
+
+Meire, [2026.12.23 19:53]
+presente
+
+Frank, [2026.12.23 19:53]
+presente
+
+Cardoso, [2026.12.23 19:53]
+[ Foto ]
+
+Gaspar, [2026.12.23 19:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/38cba2e9cd6dd23ebb6697a6fe82dc74f21c7dbc6c9f5c00c8732d5add343f37.png)
+[Contexto 2](../../assets/originals/8e04872b23c7ee0940bf11a98c87e2664999a3c05dd116c9fe3d93d2d3143813.png)
+[Contexto 3](../../assets/originals/255c722d49c85936496d96e6e79be068ebb24de9a6ec98f952d6a60e5529b1db.png)
+[Contexto 4](../../assets/originals/3b31a18506dd952fe05de89f947f49e31ee8e5865f85654ef16622f3ea1a206c.png)
+[Contexto 5](../../assets/originals/2f782c93040ba97c743b9da110a988c7863dc7ed84397b5c936519f1d92e92a4.png)
+[Contexto 6](../../assets/originals/638dca607499ae7f75aedd50fdd721b8f23c3af328d3b586690f6604d06e20bc.png)
+[Contexto 7](../../assets/originals/516f2787872d738e8164774bacea3eb0cc707ee70014c4f058eb7c210f5f177c.png)
+[Contexto 8](../../assets/originals/a14fd5a82b43b8b74623e2f4803f3394ea2cd4bf51eaee84f87a37ddf3b81dd5.png)
+
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/7c4f875457b8da1187aed82f10d2bd25866cb2d8ef97f91b52294eeeb3aa6161.png)
+
+```text
+Pedro Soares, [2026.12.23 19:53]
+[ Foto ]
+
+Frank, [2026.12.23 19:53]
+boa noite
+
+Teresa Garrido, [2026.12.23 19:53]
+Présente boa noite
+
+diego, [2026.12.23 19:53]
+presente
+
+João Fonseca, [2026.12.23 19:53]
+boa noite
+
+Thiago Madeira, [2026.12.23 19:53]
+Boa noite
+
+Simoes1974, [2026.12.23 19:53]
+[ Foto ]
+
+João Fonseca, [2026.12.23 19:53]
+[ Foto ]
+
+Frank, [2026.12.23 19:53]
+vamos que vamos
+
+cruz, [2026.12.23 19:53]
+presente
+
+Inês Duarte, [2026.12.23 19:53]
+Presente
+
+de barros Marinho, [2026.12.23 19:53]
+presente
+
+varela, [2026.12.23 19:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a14fd5a82b43b8b74623e2f4803f3394ea2cd4bf51eaee84f87a37ddf3b81dd5.png)
+[Contexto 2](../../assets/originals/58f80cd95db5b9c660edf7b2199470364da60ea72f46a9401895d9db84427ac2.png)
+[Contexto 3](../../assets/originals/5d1f4db37848bb5068ca92ca5923cda6e9309bd0d6be81504cf8af554e1133b5.png)
+[Contexto 4](../../assets/originals/f63ba89a57d00baa7d092a6e0181f2158f0b34f47f6e65fe92dbbe9b1ba60495.png)
+[Contexto 5](../../assets/originals/a489e0ec2138ef8a4e325bacab19dcfcf0677ca76863cde5988570d2598fe994.png)
+[Contexto 6](../../assets/originals/0aecc8d7780420975404d631c931916c6e6f14b45cd54d060a80433549cc0838.png)
+[Contexto 7](../../assets/originals/21e280d36b2a60cac474b566a4dc15e9ee3d9568d1cfe9b75ba53376dd12927b.png)
+[Contexto 8](../../assets/originals/7c4f875457b8da1187aed82f10d2bd25866cb2d8ef97f91b52294eeeb3aa6161.png)
+
