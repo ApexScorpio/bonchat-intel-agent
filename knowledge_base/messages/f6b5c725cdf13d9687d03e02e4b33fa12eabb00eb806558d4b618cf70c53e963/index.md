@@ -11846,3 +11846,159 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4b5aa130f0fb1007121d41b3f132973a92fe576ee6f75bcd5a3918e918c491d5.png)
 [Contexto 8](../../assets/originals/8f1d6c6b763acf7de1f6937c1cf9054c9189d6b7bb11da891f315d13f7d6034d.png)
 
+## Bloco 210
+
+[Imagem de contexto](../../assets/originals/dff861169b3f787f4427f73e5da07e9e63440d2f4632ba835ee27a4d4953003f.png)
+
+```text
+Aline, [2026.12.23 17:08]
+[ Vídeo ]
+
+Aline, [2026.12.23 17:08]
+[ Foto ]
+
+Aline, [2026.12.23 17:08]
+[ Foto ]
+
+Aline, [2026.12.23 17:08]
+[ Foto ]
+
+Aline, [2026.12.23 17:08]
+[ Foto ]
+
+Aline, [2026.12.23 17:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ce3acee96f55acf53858619694a5ed0d16d2f1f9a62483efff43ef735ecb703.png)
+[Contexto 2](../../assets/originals/2a2579667377a8aa200ce02c5dc05f02042cf18c941ef6b24a7e760579290456.png)
+[Contexto 3](../../assets/originals/c1b8a1c785717a54de0699e4e9fb2b2e5a4f677752a696dd806c422a4d223e1e.png)
+[Contexto 4](../../assets/originals/3e1586279beef98469a89d26b7a5a157d48459148d82a8680735b2d39ef1f0e3.png)
+[Contexto 5](../../assets/originals/91a4654602d217405487a7ce01bbd49752a2aeb33897930749031fa861076441.png)
+[Contexto 6](../../assets/originals/eb02351801223d6e52a5077a93278dfac6ede139d8772c0aa151c186453fe3f5.png)
+[Contexto 7](../../assets/originals/e37d02af1783576fd235fceda071676ca9b88ad9b2880b612233b2cf84423512.png)
+[Contexto 8](../../assets/originals/dff861169b3f787f4427f73e5da07e9e63440d2f4632ba835ee27a4d4953003f.png)
+
+## Bloco 211
+
+[Imagem de contexto](../../assets/originals/2be97b6397c37f96ea9a99d1e6ee00cc814865981ef1b586d30582fbe24912c5.png)
+
+```text
+Mozi, [2026.12.23 17:05]
+[ Foto ]
+
+QUIMBERTO, [2026.12.23 17:06]
+Olá a todos! Sou a Quimberto.
+
+Hoje, consegui ajudar o meu colega de equipa João a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Nayane, [2026.12.23 17:06]
+Qual cod da pedalada da tarde ?
+
+Martim, [2026.12.23 17:06]
+boa tarde
+
+Daniele, [2026.12.23 17:06]
+[ Foto ]
+
+Fernando, [2026.12.23 17:06]
+ainda não saiu
+
+TIMI, [2026.12.23 17:06]
+[ Foto ]
+
+TIMI, [2026.12.23 17:06]
+Curiosidade: 🎄 O jantar de Natal é uma boa oportunidade para partilhar e dialogar.
+Durante o período natalício, muitas pessoas terminam o trabalho e desfrutam das férias, tendo também mais tempo para se reunirem com familiares e amigos.
+Este é, pois, o momento ideal para organizar pequenos jantares, reforçar laços e alargar o círculo social.
+Podem combinar com 3 a 5 amigos um jantar conjunto, partilhar as vossas experiências na TIMI e dar-lhes a conhecer que aderir à TIMI pode ajudar a obter um rendimento estável e a melhorar a vida.
+🔴 A TIMI apoia a realização de atividades de jantar por parte de todos; quanto às despesas relevantes, podem contactar o vosso gerente para solicitar o respetivo reembolso.
+
+Arlinda, [2026.12.23 17:07]
+já passou agora tens que esperar da noite.
+
+Mozi, [2026.12.23 17:07]
+Ajudei um amigo a comprar o equipamento T4, ele entrou na TIMI e tornou-se parceiro, e eu também recebi 50% de comissão. Fico contente por o ver a começar bem.
+
+Aline, [2026.12.23 17:08]
+[ Vídeo ]
+
+Aline, [2026.12.23 17:08]
+[ Foto ]
+
+Aline, [2026.12.23 17:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dff861169b3f787f4427f73e5da07e9e63440d2f4632ba835ee27a4d4953003f.png)
+[Contexto 2](../../assets/originals/690b15d731fa728da752d3edd8e4f27d0bba4b080eae6cb6dc307e0c49cd769f.png)
+[Contexto 3](../../assets/originals/d35433e8a3dbc6bb98c011ae7fae090eca0dd9c1be75e2182d044d72d1d31edc.png)
+[Contexto 4](../../assets/originals/508379d98ae901979342f1b1a4b7f644365843de0df9448bc2db3e112e85163f.png)
+[Contexto 5](../../assets/originals/84604156db44231ba9de2bfdff607b0005a47adef7fa802befac71df45df3e1a.png)
+[Contexto 6](../../assets/originals/0cee5d063a122d69dc26ee7b39913de53d1e4501ea5d80726d37f3b4b1f8e94b.png)
+[Contexto 7](../../assets/originals/937b5ba4af5abe84f2b7699976faec256af19d4368b1b9e5b2312cb400df6230.png)
+[Contexto 8](../../assets/originals/2be97b6397c37f96ea9a99d1e6ee00cc814865981ef1b586d30582fbe24912c5.png)
+
+## Bloco 212
+
+[Imagem de contexto](../../assets/originals/0156eefd4a31d841c0e3bbc29dc772047964c8bfff63ddc3c6040c97c21e96cf.png)
+
+```text
+Dolores, [2026.12.23 16:55]
+[ Foto ]
+
+María, [2026.12.23 16:57]
+[ Vídeo ]
+
+María, [2026.12.23 16:57]
+[ Vídeo ]
+
+TIMI, [2026.12.23 16:59]
+[ Foto ]
+
+TIMI, [2026.12.23 16:59]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 7 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Geo, [2026.12.23 17:00]
+[ Foto ]
+
+Mozi, [2026.12.23 17:05]
+[ Foto ]
+
+QUIMBERTO, [2026.12.23 17:06]
+Olá a todos! Sou a Quimberto.
+
+Hoje, consegui ajudar o meu colega de equipa João a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Nayane, [2026.12.23 17:06]
+Qual cod da pedalada da tarde ?
+
+Martim, [2026.12.23 17:06]
+boa tarde
+
+Daniele, [2026.12.23 17:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2be97b6397c37f96ea9a99d1e6ee00cc814865981ef1b586d30582fbe24912c5.png)
+[Contexto 2](../../assets/originals/3377b1461981d7fcb50773469e3366e5eba9b86d64e64207a3dca46e9c16365d.png)
+[Contexto 3](../../assets/originals/f81277e517a233e52c1b7d358bbd0107ab09ffb39020ae1a76292e5e4868b29e.png)
+[Contexto 4](../../assets/originals/87573096afd38b9cd1326e8a7bf094f936a73ed259fd195efb1d32399ae7ffc5.png)
+[Contexto 5](../../assets/originals/55da43d82fa903915e79d04e1a4adca26a70b6890e2193d320c81716bd09de7b.png)
+[Contexto 6](../../assets/originals/ee61d642c7393c1f00c1cc6d8f0caf164d5730979e83fbb1411ced634fb150f4.png)
+[Contexto 7](../../assets/originals/2afe396df589ff07b255a13ab118c489bc8a421b483f7b186a87df02a47ed870.png)
+[Contexto 8](../../assets/originals/0156eefd4a31d841c0e3bbc29dc772047964c8bfff63ddc3c6040c97c21e96cf.png)
+
