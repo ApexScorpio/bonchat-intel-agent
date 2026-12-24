@@ -6288,3 +6288,186 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/94b74eb841ed07269da44050de09182c7b597be2819653063d2895f58fcd7493.png)
 [Contexto 8](../../assets/originals/507cca182ab5aa291815616bb64ad851e0d6dedf314609c9aecbd30d1e4509e8.png)
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/0570c1741f6b401eb5028d42c1ba086f331735e8840c7dd5127d6f60b46c453b.png)
+
+```text
+Miguel Libanio, [2026.12.23 14:06]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Miguel Libanio, [2026.12.23 14:08]
+Olá malta sou o Miguel assistente do Theodore,
+Uma coisa sobre os jantares…
+A TIMI apoia os jantares das equipas, mas já tivemos casos em que andam a mandar coisas que não fazem parte do jantar… por exemplo artigos de limpeza…
+Não façam isso malta, se não ficam proibidos de fazer jantares
+
+Miguel Libanio, [2026.12.23 14:09]
+Alguém tem alguma coisa dúvida ? Sobre os jantares ou sobre outra coisa?
+
+Grazielle Chaves, [2026.12.23 14:09]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.23 14:09]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.23 14:09]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.23 14:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/261d668e5b00d34ac76407e9c56bf4b30a8638244ffc78dcebe3eff109ec8074.png)
+[Contexto 2](../../assets/originals/8c655249206586c8029930a4e511eaf1740980f30fe56057439f08cd4da71380.png)
+[Contexto 3](../../assets/originals/c2c1f059064da14bf3991547594a9505f0894beb68d467508c9e445e0b70ac84.png)
+[Contexto 4](../../assets/originals/daeaca7a8db147bb71e335e7a0ce8bcb679f098d89d669f411946e5677db825e.png)
+[Contexto 5](../../assets/originals/62133eb9572803b24b8cba8ce0b09a24a1df670c5390ab5b029ada8869bc9243.png)
+[Contexto 6](../../assets/originals/99758aad64351c300c4879dc6cf1a907b8ebf2d8c6ceb899721133c01f80803d.png)
+[Contexto 7](../../assets/originals/c46ef53297ad5217a1f760f71bc6290f4569084c81fb8be5afa3fc90121bd5e9.png)
+[Contexto 8](../../assets/originals/0570c1741f6b401eb5028d42c1ba086f331735e8840c7dd5127d6f60b46c453b.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/b4609f7812da472b4de7f502d6253df5cf4dbdd7851a4995720be26c7009d608.png)
+
+```text
+TIMI, [2026.12.23 14:01]
+[ Foto ]
+
+TIMI, [2026.12.23 14:01]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 10 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Filipe, [2026.12.23 14:04]
+[ Foto ]
+
+Filipe, [2026.12.23 14:04]
+Sou o Filipe e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Bónus de recrutamento de 50%: 97.5 USDT
+
+O meu amigo recebeu o direito de utilização do dispositivo T5 durante 5 dias: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Denis Cabral, [2026.12.23 14:04]
+Sim! Pela manhã é das 11 às13hs.!
+
+Sílvia Diogo, [2026.12.23 14:05]
+já saiu mas já não está activo, é só até às 13h00.
+Agora tem de esperar pelo das 19h00
+
+Denis Cabral, [2026.12.23 14:05]
+Lhe resta aguardar das 19 às 22hs. 🙌
+
+Miguel Libanio, [2026.12.23 14:06]
+[ Foto ]
+
+Miguel Libanio, [2026.12.23 14:06]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Miguel Libanio, [2026.12.23 14:08]
+Olá malta sou o Miguel assistente do Theodore,
+Uma coisa sobre os jantares…
+A TIMI apoia os jantares das equipas, mas já tivemos casos em que andam a mandar coisas que não fazem parte do jantar… por exemplo artigos de limpeza…
+Não façam isso malta, se não ficam proibidos de fazer jantares
+
+Miguel Libanio, [2026.12.23 14:09]
+Alguém tem alguma coisa dúvida ? Sobre os jantares ou sobre outra coisa?
+
+Grazielle Chaves, [2026.12.23 14:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0570c1741f6b401eb5028d42c1ba086f331735e8840c7dd5127d6f60b46c453b.png)
+[Contexto 2](../../assets/originals/b007ba918cf895ad9aecec968312a9e195a6dac3db892e311201c1a83df6a719.png)
+[Contexto 3](../../assets/originals/7ee1a886037e3604901dd8d484e8d8825939827647e7dd9e4c1cba510689bcf4.png)
+[Contexto 4](../../assets/originals/157b521f733ff1d712b6104d3f876868e56b8f5a3fc275b0993c61ff7c6387b7.png)
+[Contexto 5](../../assets/originals/cb0848390d5302ed62764ebf8c8a3b943eaf8845d539ad60e7245f3eaa79e268.png)
+[Contexto 6](../../assets/originals/ca5a6d4fa6eb0c535b3a821e7d325629d8feddcbfb4afa1e6c99b2a80239fe62.png)
+[Contexto 7](../../assets/originals/752b82f4c0aebf8324f0728b1e635accc306f33a809f4b63dda81695ae024d58.png)
+[Contexto 8](../../assets/originals/b4609f7812da472b4de7f502d6253df5cf4dbdd7851a4995720be26c7009d608.png)
+
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/60b99f8f9334acc890a85490cb77c03805006cc4a03e435330e519d6a9a928de.png)
+
+```text
+TIMI, [2026.12.23 13:44]
+[ Foto ]
+
+TIMI, [2026.12.23 13:44]
+🎉 O Natal está quase a chegar, e a TIMI incentiva todos os parceiros a participar ativamente na atividade de oferta de presentes natalícios, enviando votos sinceros aos amigos.
+
+💝 Podem comunicar ao vosso gestor o vosso plano de oferta de presentes; depois de obterem aprovação, já podem comprar os presentes de Natal de acordo com o plano aprovado.
+
+🌟 Vamos transmitir carinho com ações concretas e, ao mesmo tempo que fortalecemos as amizades, dar a conhecer a cultura empresarial da TIMI a mais amigos!
+
+Sílvia Diogo, [2026.12.23 13:55]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 13:55]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Sílvia Diogo, [2026.12.23 13:55]
+Se forem organizar um jantar tenham atenção ao número de pessoas que convidam e á porção por pessoa.
+Se possível peçam fatura em separado das restantes compras para casa 🙏🙏
+Se tiverem alguma dúvida por favor perguntem, estamos aqui para vos ajudar.
+
+pinto, [2026.12.23 13:57]
+boa tarde o código da manhã já saiu ?
+
+TIMI, [2026.12.23 14:01]
+[ Foto ]
+
+TIMI, [2026.12.23 14:01]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 10 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Filipe, [2026.12.23 14:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b4609f7812da472b4de7f502d6253df5cf4dbdd7851a4995720be26c7009d608.png)
+[Contexto 2](../../assets/originals/0a9ca9a80fa38edad09e6aa6b7b76459b796e65ed0f0e5114119abeadbb8456f.png)
+[Contexto 3](../../assets/originals/8ee857934008415b3bf8809ff5a242b2972f146424f5c9d2eaa6cd217ff427a4.png)
+[Contexto 4](../../assets/originals/284920364b0b112926b37fe0242e7f5ea5f4bc31ede096abb46adfcf7158659d.png)
+[Contexto 5](../../assets/originals/6f5b2726b8b509e5cbc9c8ea9e36d6e187a809257c6fa9b3ffa3db87cfefb8c3.png)
+[Contexto 6](../../assets/originals/d575f3fb79d7af9c5151ccb6f0cf1b854903d38e76b5aaadf4825a09fe0fd55a.png)
+[Contexto 7](../../assets/originals/98477ae0560666a2e832753bdb546bce80ffa1710f8ab8cf47dadc4ce1c8414e.png)
+[Contexto 8](../../assets/originals/60b99f8f9334acc890a85490cb77c03805006cc4a03e435330e519d6a9a928de.png)
+
