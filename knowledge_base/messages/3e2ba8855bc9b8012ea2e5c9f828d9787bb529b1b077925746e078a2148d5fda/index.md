@@ -6593,3 +6593,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/21bd174d7731df9e1feeb7d08a880da7cd25d05bc335351a022cf604e8460197.png)
 [Contexto 8](../../assets/originals/ceb0636b8eb271266b8a478b69ed1e135523a532cc3b4da036d180d1f29ad525.png)
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/17c3ae5e57321b5be36beda33accbe3cae0d8558b7f46b5f67573faa61bd9f65.png)
+
+```text
+TIMI, [2026.12.23 13:03]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Elina, [2026.12.23 13:10]
+[ Foto ]
+
+Elina, [2026.12.23 13:11]
+O meu amigo já tem o dispositivo T5, tornou-se parceiro TIMI e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6. Eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+silva, [2026.12.23 13:11]
+Bom dia
+
+Elina, [2026.12.23 13:11]
+[ Foto ]
+
+Elina, [2026.12.23 13:14]
+Olá a todos, sou a Elina. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+roxana montes, [2026.12.23 13:18]
+Bom dia a minha  a minha já voltou a uma T 4 e as vossas já terminou Tabem
+
+Sílvia Diogo, [2026.12.23 13:21]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 13:21]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Sílvia Diogo, [2026.12.23 13:21]
+Se forem organizar um jantar tenham atenção ao número de pessoas que convidam e á porção por pessoa.
+Se possível peçam fatura em separado das restantes compras para casa 🙏🙏
+Se tiverem alguma dúvida por favor perguntem, estamos aqui para vos ajudar.
+
+BB, [2026.12.23 13:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ceb0636b8eb271266b8a478b69ed1e135523a532cc3b4da036d180d1f29ad525.png)
+[Contexto 2](../../assets/originals/ae3e2c7bf52f08444d195a5436909761dbaeb7079473d04757a32a17476dad58.png)
+[Contexto 3](../../assets/originals/320ec5574820289994d38f77f3606f7ca06a2aa8dcd8d71f8dbfaddb33b00611.png)
+[Contexto 4](../../assets/originals/bfd52a127b02b96e578b3741d79d7d6765a4c09228de1ffd55a60b7e9ad62502.png)
+[Contexto 5](../../assets/originals/951bc8efc14c50caa67a5f4061c5b8a046086b71506ffcf4009446817b96551b.png)
+[Contexto 6](../../assets/originals/107c9227d881aa0ffccb6bc1e876c0875c2e389786ce077e41cb2ccb61eb11f6.png)
+[Contexto 7](../../assets/originals/bc76a5b3ffd1655f00c5ae73125cccf212858977451f4106dff27898b497c0f1.png)
+[Contexto 8](../../assets/originals/0c50884ca341678cf6da4cc1a3d0aefb9c83b88ce98ad967dd446bf99984be8e.png)
+[Contexto 9](../../assets/originals/17c3ae5e57321b5be36beda33accbe3cae0d8558b7f46b5f67573faa61bd9f65.png)
+
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/57fdd0448d36d33d372df7822e1ca01869a94a93081266c6f93ee6bbaaa80df4.png)
+
+```text
+Sílvia Diogo, [2026.12.23 12:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 12:50]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Simon Gerard, [2026.12.23 12:54]
+bom dia
+
+Rutinha, [2026.12.23 12:55]
+Bom dia
+
+TIMI, [2026.12.23 13:00]
+[ Foto ]
+
+TIMI, [2026.12.23 13:00]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 11 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+TIMI, [2026.12.23 13:03]
+[ Vídeo ]
+
+TIMI, [2026.12.23 13:03]
+🌟🌟🌟O parceiro Wagner, do Brasil, trabalhava em Portugal. Quando conseguiu alcançar um rendimento mensal de 2500 EUR através da TIMI, decidiu demitir-se e voltar ao Brasil para desenvolver a sua própria equipa.
+
+TIMI, [2026.12.23 13:03]
+[ Vídeo ]
+
+TIMI, [2026.12.23 13:03]
+🔥🔥🔥Como ganhar 4700 USDT em 13 dias ao juntar-se à TIMI?🔥🔥🔥
+Através deste vídeo, vais descobrir o que o Nuno conseguiu em 13 dias.
+
+Elina, [2026.12.23 13:10]
+[ Foto ]
+
+Elina, [2026.12.23 13:11]
+O meu amigo já tem o dispositivo T5, tornou-se parceiro TIMI e ainda pode usufruir de 7 dias de rendimentos do dispositivo T6. Eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+silva, [2026.12.23 13:11]
+Bom dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/17c3ae5e57321b5be36beda33accbe3cae0d8558b7f46b5f67573faa61bd9f65.png)
+[Contexto 2](../../assets/originals/dd29020dda328314e0918bdda479efa6792cc4ce9a0f90d9a7c896ec0db28953.png)
+[Contexto 3](../../assets/originals/07a9299830f5c59ba19167b881fe9686e883fd4a852fc005073b02551735d1cd.png)
+[Contexto 4](../../assets/originals/3004bf5e95ad4e922720f8eee380c84dec7463aa47e7352663a08d3c6224c33d.png)
+[Contexto 5](../../assets/originals/cad6d9ebb7ca9b4203d68c67aa0a63a0c6326253e489219587d76c19c6e05027.png)
+[Contexto 6](../../assets/originals/00d05156c56ba25b122b9ae671957bca4a7b7f55659ff7b46fc9ee86c7d42b5f.png)
+[Contexto 7](../../assets/originals/db58c39b4e14f61fadf0415731e32ebc8740ab2628898e80ebfa5405a67070cd.png)
+[Contexto 8](../../assets/originals/57fdd0448d36d33d372df7822e1ca01869a94a93081266c6f93ee6bbaaa80df4.png)
+
