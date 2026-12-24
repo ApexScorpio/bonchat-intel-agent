@@ -17146,3 +17146,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/76d90ec56a93240a7253c1b2599d89abd62783af57b6d221e66e2e3df4e37332.png)
 [Contexto 8](../../assets/originals/029ecd96feccc19eae7ef27876496e89875c343834a7311b8d8bcf9db805356e.png)
 
+## Bloco 316
+
+[Imagem de contexto](../../assets/originals/56a3cf3d870f0154b4b24b0b16ec790bda9ca81944d6e60aed618967c11dd2e8.png)
+
+```text
+maria Lourenço, [2026.12.23 13:15]
+[ Foto ]
+
+Danillo117, [2026.12.23 13:15]
+A 28 dias atrás fiz uma escolha e hoje eu vejo q foi a certa …
+
+ramonsampaio, [2026.12.23 13:15]
+616638
+
+Alessandra Pereira, [2026.12.23 13:15]
+1.05
+
+TIMI, [2026.12.23 13:15]
+Número da sorte de hoje:  616638 
+
+Número da sorte especial de hoje: xx.38=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.23 13:15]
+616638
+
+Iolanda Gomes, [2026.12.23 13:15]
+1.11
+
+Simone, [2026.12.23 13:15]
+1,43
+
+simone, [2026.12.23 13:15]
+0.39
+
+Tiago, [2026.12.23 13:15]
+0.07
+
+Dalva stehlgens, [2026.12.23 13:15]
+1,35
+
+Ana Cunha, [2026.12.23 13:15]
+Obrigada 1,39
+
+svitlana, [2026.12.23 13:15]
+[ Foto ]
+
+Conceição, [2026.12.23 13:15]
+1.46
+
+Silva, [2026.12.23 13:15]
+[ Foto ]
+
+jarizete, [2026.12.23 13:15]
+1,07 
+🥳🥳🙏🏽🙏🏽
+
+Fernanda, [2026.12.23 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/029ecd96feccc19eae7ef27876496e89875c343834a7311b8d8bcf9db805356e.png)
+[Contexto 2](../../assets/originals/a8ec3323b3c21c01f287f727870ad7a4e458c4272b4af5620e46cfa44f92ddc9.png)
+[Contexto 3](../../assets/originals/fea0135d943ba09e9d1dc528bdae30bc5eeaa87b98a2d8c8a8e6b2e069cc1659.png)
+[Contexto 4](../../assets/originals/e2ec5635293cc2da67fcab67587009118ad61dca196038073aea774f3e696fa6.png)
+[Contexto 5](../../assets/originals/118a4b6f856349dfa38bb13b74d91412fdb7149afbdf9f1c01639fd115964579.png)
+[Contexto 6](../../assets/originals/4fbc804e527de10160d1f90ae7e1ae1a9080ad6d3de5c69f794a89357d0d06f6.png)
+[Contexto 7](../../assets/originals/9348898b7a057f6bb3b0a00e70ad6ac043e2a03e31f9bf04e696566784c5723c.png)
+[Contexto 8](../../assets/originals/56a3cf3d870f0154b4b24b0b16ec790bda9ca81944d6e60aed618967c11dd2e8.png)
+
+## Bloco 317
+
+[Imagem de contexto](../../assets/originals/f71bd8907239291b6cc8d0be965e4ed6c30258b5cd78438312ee6e3e515bc444.png)
+
+```text
+Filipe, [2026.12.23 13:14]
+[ Foto ]
+
+Costa, [2026.12.23 13:14]
+0.66
+
+Alessandra, [2026.12.23 13:14]
+1,17 obrigada
+
+Meire, [2026.12.23 13:14]
+[ Foto ]
+
+Ramon sousa, [2026.12.23 13:14]
+0.56
+
+Nàdiia Pinto 🦋, [2026.12.23 13:14]
+[ Foto ]
+
+Ana pimpão, [2026.12.23 13:14]
+0.76
+
+Ana Leticia, [2026.12.23 13:15]
+0.62
+
+Miranda, [2026.12.23 13:15]
+0.5 obrigado
+
+Ana pimpão, [2026.12.23 13:15]
+1.56
+
+Dinis, [2026.12.23 13:15]
+qual é o código
+
+maria Lourenço, [2026.12.23 13:15]
+[ Foto ]
+
+Danillo117, [2026.12.23 13:15]
+A 28 dias atrás fiz uma escolha e hoje eu vejo q foi a certa …
+
+ramonsampaio, [2026.12.23 13:15]
+616638
+
+Alessandra Pereira, [2026.12.23 13:15]
+1.05
+
+TIMI, [2026.12.23 13:15]
+Número da sorte de hoje:  616638 
+
+Número da sorte especial de hoje: xx.38=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.23 13:15]
+616638
+
+Iolanda Gomes, [2026.12.23 13:15]
+1.11
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/56a3cf3d870f0154b4b24b0b16ec790bda9ca81944d6e60aed618967c11dd2e8.png)
+[Contexto 2](../../assets/originals/984218430f3d368aeb921ff524ccb60dbff63f938549a67b6a3beb90d401640b.png)
+[Contexto 3](../../assets/originals/c2b3f6f731bd88f1b8d8de78a2cbf6c9f56b438b104fe0dd6397a51a98c0651f.png)
+[Contexto 4](../../assets/originals/3338e2048161e528a436f24d8a620d559bf666488636a67cc6f89ee7c096b15e.png)
+[Contexto 5](../../assets/originals/c5b9bfe0c4724303ec8f5025c5155b3ec345536a68f7f85b827ccf39892985eb.png)
+[Contexto 6](../../assets/originals/0c2737bd743391b3fd5917924a7b225aea8de2ee8696b370146063b9097e4690.png)
+[Contexto 7](../../assets/originals/c5d050dc0c19bb155db9dd2e1ed837faec35cf0aaf7b8d90129d18f6cac0ca02.png)
+[Contexto 8](../../assets/originals/f71bd8907239291b6cc8d0be965e4ed6c30258b5cd78438312ee6e3e515bc444.png)
+
