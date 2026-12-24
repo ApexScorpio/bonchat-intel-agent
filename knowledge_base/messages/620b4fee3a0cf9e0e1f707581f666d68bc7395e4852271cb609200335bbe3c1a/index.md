@@ -20274,3 +20274,165 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/af2a0244f69a644d9b3f138b5acf90edbd020ce960c731dc5773ef029907573c.png)
 [Contexto 8](../../assets/originals/e0b66a73d4c6ac8ecce9db02ea21c48c6e26ea01a9c8e58e78bd61a0efc3369f.png)
 
+## Bloco 373
+
+[Imagem de contexto](../../assets/originals/9d0cffe5dccc85cb7b80ce16da733428240b8eee553c820dba11599615264713.png)
+
+```text
+Ferr.:, [2026.12.23 10:53]
+[ Foto ]
+
+Ferr.:, [2026.12.23 10:53]
+[ Foto ]
+
+Silva, [2026.12.23 10:56]
+bom dia todos
+
+nuñez, [2026.12.23 10:56]
+Bom dia
+
+Cleiton Lourenço, [2026.12.23 10:57]
+[ Foto ]
+
+Milton, [2026.12.23 10:57]
+[ Foto ]
+
+Alessandra, [2026.12.23 10:58]
+Olá a todos! 👋😊
+Sou a Alessandra🎉 Hoje consegui recrutar 1 novo membro para a equipa🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+💵 Bónus de gestor: 50 USDT
+
+O meu amigo recebeu 3 dias de direito de utilização do T4: 30 + 30 + 30 = 90 USDT
+
+Agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação🙏❤️
+
+filipa, [2026.12.23 10:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e0b66a73d4c6ac8ecce9db02ea21c48c6e26ea01a9c8e58e78bd61a0efc3369f.png)
+[Contexto 2](../../assets/originals/4c99202417f30a723e778cb5e611fbacb6f40b42b5ead6204a32c00c21b900bb.png)
+[Contexto 3](../../assets/originals/33664b84ce959d5137a989a4acd074f4271ed9cae764ba4d1de5ba58cda13c0b.png)
+[Contexto 4](../../assets/originals/dcf8bf0ee6aefcab65da9d4f079dd616249150bdcc458e3662bf89ab1a7c21f8.png)
+[Contexto 5](../../assets/originals/d590f8d357119b023817d4625748508ed94f6d81b1cc845c69c0e5a8f76461b2.png)
+[Contexto 6](../../assets/originals/7a09b4e5a1f6dca7c9fb710634ddb88b0f0437a9989b15b11df55eb1011e6ecd.png)
+[Contexto 7](../../assets/originals/db9ea47f4683eb0c1312710f44700d20cb1f1fa01f51e20af816f28dc8e10d95.png)
+[Contexto 8](../../assets/originals/9d0cffe5dccc85cb7b80ce16da733428240b8eee553c820dba11599615264713.png)
+
+## Bloco 374
+
+[Imagem de contexto](../../assets/originals/a8ca4e19afe69e70e383a9383ad730eac89ebce55dec7d6f1fc32eab16f6838f.png)
+
+```text
+María, [2026.12.23 10:44]
+[ Foto ]
+
+TIMI, [2026.12.23 10:44]
+🎉🎉🎉O excelente agente Bruno, num só período da manhã, preparou chocolates de Natal e materiais de divulgação da TIMI para os membros da equipa, com os custos correspondentes suportados pelo gestor Teodoro.
+
+Um presente simples não só pode reforçar a amizade entre os membros da equipa, como também permitir que mais amigos conheçam e compreendam a TIMI.
+
+Esperamos que todos se inspirem ativamente na experiência do Bruno e comuniquem antecipadamente com o seu gestor, para que este Natal tenha mais calor, mais surpresas e também mais uma nova possibilidade! 🎁
+
+Torrao, [2026.12.23 10:45]
+👍
+
+María, [2026.12.23 10:45]
+Podes guardar esta imagem que te vai ajudar muito
+
+maria quintinhas, [2026.12.23 10:46]
+Amanhã é o último dia da atividade por tempo limitado, temos de agarrar a última oportunidade e dar tudo! Ao mesmo tempo, a atividade dos presentes de Natal tem de ser comunicada a cada membro, garantindo que todos compram ativamente presentes para oferecer a familiares, amigos, colegas e vizinhos. Quero que a nossa equipa seja a mais ativa e influente na entrega de presentes de Natal! O desempenho da atividade tem de disparar, e os presentes de Natal também têm de ser entregues com grande impacto!
+
+Eduardo, [2026.12.23 10:51]
+[ Foto ]
+
+Eduardo, [2026.12.23 10:52]
+[ Foto ]
+
+Ferr.:, [2026.12.23 10:53]
+[ Foto ]
+
+Ferr.:, [2026.12.23 10:53]
+[ Foto ]
+
+Silva, [2026.12.23 10:56]
+bom dia todos
+
+nuñez, [2026.12.23 10:56]
+Bom dia
+
+Cleiton Lourenço, [2026.12.23 10:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9d0cffe5dccc85cb7b80ce16da733428240b8eee553c820dba11599615264713.png)
+[Contexto 2](../../assets/originals/fc73b6f22174f080edb3e294def936bb06c10a9ab231f4aaa572c46d2fd4a7a7.png)
+[Contexto 3](../../assets/originals/98e88fa712ea6aa99634ca081979e72f5dc2e5e6c45707dfca3426d49bb582c1.png)
+[Contexto 4](../../assets/originals/4a84c131bbb7a3eb4672391bf581884ea55c916e3632e8c44449ffed6bda47fc.png)
+[Contexto 5](../../assets/originals/0941ff87ce75c52526ad0b0edeb25fb493e9ec291ce44308547cf87b81d074c9.png)
+[Contexto 6](../../assets/originals/7d47a71d2d25502622cad3024da3a4c4393ba052a93e6e868f2f95a3e9e59144.png)
+[Contexto 7](../../assets/originals/253effff9262520f0fbc59b1d25fe01822ea7a59577a1d777b210fc7149e098e.png)
+[Contexto 8](../../assets/originals/a8ca4e19afe69e70e383a9383ad730eac89ebce55dec7d6f1fc32eab16f6838f.png)
+
+## Bloco 375
+
+[Imagem de contexto](../../assets/originals/b08014551dc7a1b57993b85ff2a204d8eebefc0252c4b51af094a85be8aeb29e.png)
+
+```text
+Eduardo, [2026.12.23 10:43]
+[ Foto ]
+
+Conceição, [2026.12.23 10:43]
+[ Foto ]
+
+Francisco, [2026.12.23 10:43]
+[ Foto ]
+
+Silva, [2026.12.23 10:43]
+bom dia
+
+Eduardo, [2026.12.23 10:43]
+bm dia já saiu o código de roda a bicicleta
+
+Lilly, [2026.12.23 10:44]
+Só as 11hrs
+
+TIMI, [2026.12.23 10:44]
+[ Vídeo ]
+
+María, [2026.12.23 10:44]
+[ Foto ]
+
+TIMI, [2026.12.23 10:44]
+🎉🎉🎉O excelente agente Bruno, num só período da manhã, preparou chocolates de Natal e materiais de divulgação da TIMI para os membros da equipa, com os custos correspondentes suportados pelo gestor Teodoro.
+
+Um presente simples não só pode reforçar a amizade entre os membros da equipa, como também permitir que mais amigos conheçam e compreendam a TIMI.
+
+Esperamos que todos se inspirem ativamente na experiência do Bruno e comuniquem antecipadamente com o seu gestor, para que este Natal tenha mais calor, mais surpresas e também mais uma nova possibilidade! 🎁
+
+Torrao, [2026.12.23 10:45]
+👍
+
+María, [2026.12.23 10:45]
+Podes guardar esta imagem que te vai ajudar muito
+
+maria quintinhas, [2026.12.23 10:46]
+Amanhã é o último dia da atividade por tempo limitado, temos de agarrar a última oportunidade e dar tudo! Ao mesmo tempo, a atividade dos presentes de Natal tem de ser comunicada a cada membro, garantindo que todos compram ativamente presentes para oferecer a familiares, amigos, colegas e vizinhos. Quero que a nossa equipa seja a mais ativa e influente na entrega de presentes de Natal! O desempenho da atividade tem de disparar, e os presentes de Natal também têm de ser entregues com grande impacto!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8ca4e19afe69e70e383a9383ad730eac89ebce55dec7d6f1fc32eab16f6838f.png)
+[Contexto 2](../../assets/originals/fc22f1a27d0e29ecc39fc6cd8e744df45a164ae3542cceef34a584ad0d64f6f8.png)
+[Contexto 3](../../assets/originals/3c1d582b8d580f240acf45b9e073b7703aad44858468934e9e039f7d2feae33a.png)
+[Contexto 4](../../assets/originals/fa761065b672c23e8ff415d048ffc0487bf3ddb34277b43ed31a0695cb6a8675.png)
+[Contexto 5](../../assets/originals/ab706bec76da4b81029f8d6a542158b5343e62eb90018fb62e2d87366850ed3f.png)
+[Contexto 6](../../assets/originals/839d3b6e94fb04041a5e3fc2e6deb386c37a886ebe086cc8796e5e4c049495da.png)
+[Contexto 7](../../assets/originals/520e486e3f7be0c26e0233165db91c7cbc1da9fd42d60a172500286b0e9d4048.png)
+[Contexto 8](../../assets/originals/b08014551dc7a1b57993b85ff2a204d8eebefc0252c4b51af094a85be8aeb29e.png)
+
