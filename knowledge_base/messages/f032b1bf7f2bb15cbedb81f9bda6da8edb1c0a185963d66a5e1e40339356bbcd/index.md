@@ -991,3 +991,147 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f6a1167ab9e15f9fd9805d79e3eedddfa7cd8636c2a113cb5d6b6a8645cc47bd.png)
 [Contexto 8](../../assets/originals/57e34f37c8b30b154a7ebb2d156382ef516a7ec6c5393be2567c8b5c3f7381cb.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/fe4f69e695e20f56f624a6618980b863d5169c41a1199fb98ae0ea047731a89c.png)
+
+```text
+Tatss, [2026.12.23 21:00]
+Present
+
+Fran, [2026.12.23 21:00]
+[ Foto ]
+
+Valentim, [2026.12.23 21:00]
+Boa noite
+
+Fatima Carvalho, [2026.12.23 21:00]
+[ Vídeo ]
+
+Fran, [2026.12.23 21:00]
+[ Foto ]
+
+Daisy, [2026.12.23 21:00]
+Presente
+
+MORETTO, [2026.12.23 21:00]
+Presente tb
+
+Mena, [2026.12.23 21:00]
+[ Foto ]
+
+Mena, [2026.12.23 21:00]
+levantamento com sucesso já deu uma ajudinha para os presentes de natal, obrigada Theodore, obrigada TIMI 🙏🙏🙏
+
+Nuno Ferreira TIMI, [2026.12.23 21:01]
+❤️💪
+
+Patrícia, [2026.12.23 21:01]
+presente
+
+Ilto, [2026.12.23 21:01]
+presente TIMI
+
+Gilberto, [2026.12.23 21:01]
+Presente
+
+Regivaldo, [2026.12.23 21:01]
+presente
+
+Angela Sousa, [2026.12.23 21:01]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 21:01]
+Muita luta, muito trabalho. Mas conseguiste parabéns
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57e34f37c8b30b154a7ebb2d156382ef516a7ec6c5393be2567c8b5c3f7381cb.png)
+[Contexto 2](../../assets/originals/2726a27e990ff8cedb3ec1625207c9c07cd3be890eb20ec732b7d74415a37e2b.png)
+[Contexto 3](../../assets/originals/c83a13e92688475c77585c926af0d49e3fc0465aee4bd3b0d9f0d92ea7f7f2c5.png)
+[Contexto 4](../../assets/originals/e7165021b246faddf313f093aade42ead72c7592d9f0d3cdaf3dcccbb4075027.png)
+[Contexto 5](../../assets/originals/c49a337961c345f1fa52060d6f4667481b40e3f3f3cf747fc966542088e3357e.png)
+[Contexto 6](../../assets/originals/b6ca14ac47b38428df64072afd58805524455aa627b387727cc5943bee93eb28.png)
+[Contexto 7](../../assets/originals/dc84b5390e6c29537b6dd52ac17fe28f77f42eb2e5d97335bbfeb3ba26ef8619.png)
+[Contexto 8](../../assets/originals/fe4f69e695e20f56f624a6618980b863d5169c41a1199fb98ae0ea047731a89c.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/24ffe4254138eff4ff9baeb31c2c3f1659e137523a2c3fb569189042c72803fe.png)
+
+```text
+Mena, [2026.12.23 20:59]
+[ Foto ]
+
+costa, [2026.12.23 20:59]
+Olá boa noite
+
+Rosa, [2026.12.23 20:59]
+Bom natal a todos. Cheio de amor, paz e saúde.
+que o nosso maior presente seja estar presente 🎁
+
+Luís, [2026.12.23 20:59]
+presente
+
+Pardal, [2026.12.23 20:59]
+presente
+
+Paula, [2026.12.23 20:59]
+olá
+
+Faria, [2026.12.23 20:59]
+presente
+
+Wesley, [2026.12.23 20:59]
+olá
+
+Igor, [2026.12.23 20:59]
+presente
+
+Martim, [2026.12.23 21:00]
+Acho que a atividade de agora é melhor do que a de Natal. Decidi ajudar já o meu amigo a comprar o equipamento T5.
+
+Elena Marjineanu, [2026.12.23 21:00]
+[ Foto ]
+
+Henriques Ferreira, [2026.12.23 21:00]
+bora
+
+Fran, [2026.12.23 21:00]
+[ Foto ]
+
+Paula, [2026.12.23 21:00]
+presente
+
+leo mendes, [2026.12.23 21:00]
+presiso do código
+
+Nuno Ferreira TIMI, [2026.12.23 21:00]
+Turma TIMI estao Ai ?
+
+Tatss, [2026.12.23 21:00]
+Present
+
+Fran, [2026.12.23 21:00]
+[ Foto ]
+
+Valentim, [2026.12.23 21:00]
+Boa noite
+
+Fatima Carvalho, [2026.12.23 21:00]
+[ Vídeo ]
+
+Fran, [2026.12.23 21:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe4f69e695e20f56f624a6618980b863d5169c41a1199fb98ae0ea047731a89c.png)
+[Contexto 2](../../assets/originals/cdafed07296f70708a0120b24e82d3370ecf5a6ab8364bdaece0d1c775901bde.png)
+[Contexto 3](../../assets/originals/ad4ea0419e7107e6aee54cfdb6685f8a55a3a24b83fb71e9fee0e8e0ef9c2470.png)
+[Contexto 4](../../assets/originals/c30e118027cdd25dec0ee8f01c957e091d64f23b2d716d91e1401d01996a7994.png)
+[Contexto 5](../../assets/originals/d0bc2b8be4406f4741bfe4484b024f8ba0ac3c29af976dc27b28d3fc2fa5a203.png)
+[Contexto 6](../../assets/originals/2f18748f3ac3d114520b7b2159a5eb52c17f49fc458ce45aad65fa28c537d74d.png)
+[Contexto 7](../../assets/originals/722814fd2749ec629f2811513a3ffd33088abff67c7fb14500fe8688df026f21.png)
+[Contexto 8](../../assets/originals/24ffe4254138eff4ff9baeb31c2c3f1659e137523a2c3fb569189042c72803fe.png)
+
