@@ -15843,3 +15843,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fc8539f4cb5430a8c96cc1dc933a391bead5761c6f02835b1002a747043bf3c7.png)
 [Contexto 8](../../assets/originals/9990da0e64e160f0cc25c6c7f3ecdd30379338a57f471a3169eab4a8009a6c94.png)
 
+## Bloco 288
+
+[Imagem de contexto](../../assets/originals/3fa1b777126ed68a4a4ef0b723c003b8ee988219e0b9ed083a0ec8ad2f02238e.png)
+
+```text
+Silva, [2026.12.23 13:36]
+[ Foto ]
+
+Neydynha, [2026.12.23 13:36]
+Olá! estou fazendo cabelo e explicando pra minha cabeleleira
+
+María, [2026.12.23 13:38]
+Fala com o cabeleireiro sobre este trabalho da TIMI 😊
+
+Mar, [2026.12.23 13:39]
+[ Foto ]
+
+Paula Marques, [2026.12.23 13:42]
+0,35 quase quase
+
+TIMI, [2026.12.23 13:42]
+[ Vídeo ]
+
+TIMI, [2026.12.23 13:42]
+🎉🎉🎉 Parabéns à excelente parceira Marisa, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5!
+
+Esperamos que mais parceiros tomem a Marisa como exemplo, aprendam ativamente, melhorem as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e criem com ações concretas resultados ainda mais excelentes! 🚀
+
+Infinity, [2026.12.23 13:43]
+Boa tarde Gente linda.
+Por exemplo hoje era o 38
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9990da0e64e160f0cc25c6c7f3ecdd30379338a57f471a3169eab4a8009a6c94.png)
+[Contexto 2](../../assets/originals/4e41c0c160c22eb0de2b376064ee408929642e91b8eb5158d4b3f25494ca74e6.png)
+[Contexto 3](../../assets/originals/e032ea9d044b4fbde1286ae211c482c952d86e12a610f9327c9f4d23d09d6173.png)
+[Contexto 4](../../assets/originals/f690438a37692c0e762feec44e7876142a9ca43754b86236afc6723aab854a69.png)
+[Contexto 5](../../assets/originals/e90c7dbab3299f0167fbe5eff7c771a1a94c867b9f251dad4f6bf65177e8f110.png)
+[Contexto 6](../../assets/originals/a3d6d8670acf35f8c0c8b29aeeed6f4f8c05004bb029e198944b6e2a53a2e352.png)
+[Contexto 7](../../assets/originals/6bca1a09d3ec7028ddc5154e8cb3e519ce93f314bdec1dcc2426af9113a910cd.png)
+[Contexto 8](../../assets/originals/3fa1b777126ed68a4a4ef0b723c003b8ee988219e0b9ed083a0ec8ad2f02238e.png)
+
+## Bloco 289
+
+[Imagem de contexto](../../assets/originals/17221a9dd8e8ab7d2c7b7744a2fd1dfeb78beb73686fec44441311e245175f55.png)
+
+```text
+Rita, [2026.12.23 13:33]
+[ Foto ]
+
+Infinity, [2026.12.23 13:35]
+[ Foto ]
+
+Infinity, [2026.12.23 13:35]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 0,86$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Infinity, [2026.12.23 13:35]
+[ Foto ]
+
+Silva, [2026.12.23 13:36]
+[ Foto ]
+
+Neydynha, [2026.12.23 13:36]
+Olá! estou fazendo cabelo e explicando pra minha cabeleleira
+
+María, [2026.12.23 13:38]
+Fala com o cabeleireiro sobre este trabalho da TIMI 😊
+
+Mar, [2026.12.23 13:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dfc6a5d79d6be1578e4a7aa4cb21be176c97ed8eb89375009092617675f2fa37.png)
+[Contexto 2](../../assets/originals/b239262498181b56088888c49c88840f530a44f59b325a96d076c4654ea08cf9.png)
+[Contexto 3](../../assets/originals/45c0465c1b13424feb6bbd29f59e659ca4403fd7f4c436a31870ff493a8f35f8.png)
+[Contexto 4](../../assets/originals/0d49b6bb31a46e312030951b1f19f081dd37c86316d6a75522a4cefe54e985d1.png)
+[Contexto 5](../../assets/originals/ffbc80a904ec9841ff8fc14511d66955893a82b561c1d002e35a823c8681af7f.png)
+[Contexto 6](../../assets/originals/ac877382df5ef13eea3627cd036f26e46b2af2c620f88f53db7d8e2c8d548394.png)
+[Contexto 7](../../assets/originals/bf1590905f054e968e78d3d6d04101148f3b915315fedcf14d58f0df3ca56f10.png)
+[Contexto 8](../../assets/originals/17221a9dd8e8ab7d2c7b7744a2fd1dfeb78beb73686fec44441311e245175f55.png)
+
+## Bloco 290
+
+[Imagem de contexto](../../assets/originals/bd1f45daa61510e3b9744a07e7b568604f06de6511d2d4951a211879204dc329.png)
+
+```text
+edmar, [2026.12.23 13:31]
+[ Foto ]
+
+Carlos Leituga, [2026.12.23 13:31]
+N conta tem quer acabar com .38 se antes tem 1.38 n importa tem q acabar é .38
+
+Carlos Leituga, [2026.12.23 13:32]
+De nada sucesso pra todos e boas festas 🫶🏽
+
+Erick, [2026.12.23 13:32]
+[ Foto ]
+
+Erick, [2026.12.23 13:32]
+Mais levantamento com sucesso ✅
+
+ramonsampaio, [2026.12.23 13:33]
+616638
+
+Infinity, [2026.12.23 13:33]
+[ Foto ]
+
+Rita, [2026.12.23 13:33]
+[ Foto ]
+
+Infinity, [2026.12.23 13:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d54568212da1ffa6570fff455abf11cc4353403c8cfa1a3d795cbde11d224f7f.png)
+[Contexto 2](../../assets/originals/aa179b71b5e5ab6368b6e85537f9c8444e128e20eaec0bc9117bd8eba39ea724.png)
+[Contexto 3](../../assets/originals/dfd5d67a34fb971a925e7d14d114e7315fe7182a048d56b500c99637cc828088.png)
+[Contexto 4](../../assets/originals/b86858a8cf18e37cbdff98d9746741fff9145350227c94e196ef53bb3e303e9c.png)
+[Contexto 5](../../assets/originals/dc56a38b0ffa9db6585e42244caf8abd783f5bb8687a92a51f77f32a01639e31.png)
+[Contexto 6](../../assets/originals/bd7bd8f9df8e1708edcc8c9e932cf037ea71d8f529bb82ce4ac2b822c1e244f3.png)
+[Contexto 7](../../assets/originals/7057c4e5e42380cd9d5e623fadb5b408cd098eeaacbb0435a03764f0b41b1b18.png)
+[Contexto 8](../../assets/originals/bd1f45daa61510e3b9744a07e7b568604f06de6511d2d4951a211879204dc329.png)
+
