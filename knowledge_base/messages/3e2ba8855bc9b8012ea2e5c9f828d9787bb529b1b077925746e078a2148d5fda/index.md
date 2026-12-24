@@ -5415,3 +5415,180 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3e8058282d3ee890883ff7ad920dab71122b1e4d54477bd5773b12b2ccd6ebc3.png)
 [Contexto 8](../../assets/originals/aadfd522a5e3b4ea3c48cf06c6af41483ccf4d85a3612e293d33ac0f5852b25d.png)
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/d2d41df206c1704f3166681aef504924d12305a549cf5d02fbf1740966df4d75.png)
+
+```text
+Costa, [2026.12.23 16:18]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Marisa, [2026.12.23 16:21]
+boa tarde
+
+Victor, [2026.12.23 16:25]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 16:27]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 16:27]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 16:27]
+Mais uma entrega
+
+Sandra, [2026.12.23 16:28]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 16:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aadfd522a5e3b4ea3c48cf06c6af41483ccf4d85a3612e293d33ac0f5852b25d.png)
+[Contexto 2](../../assets/originals/a746b1e978ff72630675f238bbef614edac4ad98e04216483bd92f725b801af3.png)
+[Contexto 3](../../assets/originals/4b5fcb2d721d865108fd2fd293f1e42a2447e8433d6c04f30fb8a94e515f1a5b.png)
+[Contexto 4](../../assets/originals/73fd01012c6d3d93cf329599886842dc2637410da7d6f332905f339fb14a25e7.png)
+[Contexto 5](../../assets/originals/310775a95d20296ee31518fe963bfbd1c47b5893ce14cec16070f62681ad0287.png)
+[Contexto 6](../../assets/originals/9caa9f941c6f65d5fdf5e51938c73d32d93d6fc8f272b9c7236ebee6961d774a.png)
+[Contexto 7](../../assets/originals/80015f8dfb73df3f6011e77bfdbab3d02f1a2a05a8bbd04c8361ab3b8fd76225.png)
+[Contexto 8](../../assets/originals/d2d41df206c1704f3166681aef504924d12305a549cf5d02fbf1740966df4d75.png)
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/2d2c7883838394076943d43b4b80ec2615a2c8d14dd5c228b51fd3876acc8fca.png)
+
+```text
+ana martins, [2026.12.23 16:05]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+ana martins, [2026.12.23 16:06]
+Alguma dúvida de como organizar um jantar/convívio para promover a TIMI e formar equipa?
+
+ana martins, [2026.12.23 16:08]
+Cada parceiro pode organizar antecipadamente uma lista de amigos a quem quer oferecer presentes de Natal e solicitar ao seu gestor a verba para os presentes.
+
+ana martins, [2026.12.23 16:08]
+Depois de obteres a aprovação do gestor, já podes escolher presentes de Natal para os amigos; as despesas correspondentes serão suportadas pela TIMI de acordo com o plano aprovado.
+
+ana martins, [2026.12.23 16:08]
+[ Foto ]
+
+ana martins, [2026.12.23 16:08]
+No processo de oferta dos presentes, precisas de tirar uma fotografia com cada amigo que receber o presente e submeter as fotografias ao teu gestor.
+
+ana martins, [2026.12.23 16:08]
+Todos sabem como organizar um jantar da TIMI?
+
+ana martins, [2026.12.23 16:08]
+Na verdade, é muito simples; mesmo que nunca tenhas organizado uma atividade presencial, não precisas de te preocupar. Agora vou ensinar-vos o que devem fazer.
+
+ana martins, [2026.12.23 16:08]
+Primeiro, convidem 3 a 5 amigos que vos rodeiam para participarem no jantar.
+
+ana martins, [2026.12.23 16:08]
+Também podem convidar o vosso recomendante para participar em conjunto, para que um parceiro com experiência vos ajude a organizar a atividade, apresente a TIMI aos amigos e esclareça dúvidas.
+
+Costa, [2026.12.23 16:18]
+[ Foto ]
+
+Costa, [2026.12.23 16:18]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Marisa, [2026.12.23 16:21]
+boa tarde
+
+Victor, [2026.12.23 16:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d2d41df206c1704f3166681aef504924d12305a549cf5d02fbf1740966df4d75.png)
+[Contexto 2](../../assets/originals/888256e73fd2d1c9d8ca6ca47814f90bc13698deae117eb04e3566c8ea412efb.png)
+[Contexto 3](../../assets/originals/a7fcee513ff91b670a56ab168bf544b37ca5fc5b8e42124e35eb24523484e5c5.png)
+[Contexto 4](../../assets/originals/bb9777b538ea109977a2a17e84cebcf11c64c780310a15979e6d560a452a112c.png)
+[Contexto 5](../../assets/originals/b5e1c301110af09961909c72803bfc64db2f1d1cc2807caeaf4d43f5d09b57e8.png)
+[Contexto 6](../../assets/originals/85b12e2330d93601a232493ea99dac89401e83ca440c1c6dbf54755066784032.png)
+[Contexto 7](../../assets/originals/1782bd9c0d2f478addc51a35003321cb6532c2da09571c2eac62f8e766adff2d.png)
+[Contexto 8](../../assets/originals/2d2c7883838394076943d43b4b80ec2615a2c8d14dd5c228b51fd3876acc8fca.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/373374572327ab5f8d5ada011d79f5850eb61c04bea3a71e6bcdd6e736004d80.png)
+
+```text
+Sílvia Diogo, [2026.12.23 16:05]
+[ Foto ]
+
+Maurícia, [2026.12.23 16:05]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 16:05]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Sílvia Diogo, [2026.12.23 16:05]
+Se forem organizar um jantar tenham atenção ao número de pessoas que convidam e á porção por pessoa.
+Se possível peçam fatura em separado das restantes compras para casa 🙏🙏
+Se tiverem alguma dúvida por favor perguntem, estamos aqui para vos ajudar.
+
+ana martins, [2026.12.23 16:05]
+[ Foto ]
+
+ana martins, [2026.12.23 16:05]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+ana martins, [2026.12.23 16:06]
+Alguma dúvida de como organizar um jantar/convívio para promover a TIMI e formar equipa?
+
+ana martins, [2026.12.23 16:08]
+Cada parceiro pode organizar antecipadamente uma lista de amigos a quem quer oferecer presentes de Natal e solicitar ao seu gestor a verba para os presentes.
+
+ana martins, [2026.12.23 16:08]
+Depois de obteres a aprovação do gestor, já podes escolher presentes de Natal para os amigos; as despesas correspondentes serão suportadas pela TIMI de acordo com o plano aprovado.
+
+ana martins, [2026.12.23 16:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d2c7883838394076943d43b4b80ec2615a2c8d14dd5c228b51fd3876acc8fca.png)
+[Contexto 2](../../assets/originals/dab3bc9b8615129726f930fef825ea7f3d637ba0b01c19fcac162fc0deb934f7.png)
+[Contexto 3](../../assets/originals/519af183cd25312a57d10a541943ea14c918c27c294273fc312e177ffc1d2eff.png)
+[Contexto 4](../../assets/originals/a087f4db051706d425af6e4ba4284e326f969a93b704f12a774ca31dfd6d0468.png)
+[Contexto 5](../../assets/originals/adf9d1c1b2bd22b116220e5ac8821fa7c90418c277b1314975d73d01da9b88a9.png)
+[Contexto 6](../../assets/originals/ff2f4508a0d226804c5485cc691bb86b47e92b2782d81b5702a2a5a325990990.png)
+[Contexto 7](../../assets/originals/22a923ff62df959235ea17bca828a269c9f3686c41ab495a9ba5288f426d488c.png)
+[Contexto 8](../../assets/originals/6d99b9960f2762b603f238016697f45536158bea7b075bb71295dc012955786b.png)
+[Contexto 9](../../assets/originals/373374572327ab5f8d5ada011d79f5850eb61c04bea3a71e6bcdd6e736004d80.png)
+
