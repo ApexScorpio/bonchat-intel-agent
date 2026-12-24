@@ -6159,3 +6159,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5e48e79a72f598ada78672ed205c390daec3763ce28c9c12e2f64969bafaca72.png)
 [Contexto 8](../../assets/originals/7b1de8f3834da78a90c08915c1a8e0f31d9b12173bcdadf49133a04be58bcc37.png)
 
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/649369349cf9e480b622b1ec99d9e51011347bf5b1c40d081470eccf3d68c4cb.png)
+
+```text
+carla, [2026.12.23 14:22]
+[ Foto ]
+
+Miguel Libanio, [2026.12.23 14:22]
+😊
+
+Aline, [2026.12.23 14:25]
+[ Foto ]
+
+Olivia, [2026.12.23 14:30]
+[ Foto ]
+
+Olivia, [2026.12.23 14:31]
+[ Foto ]
+
+Olivia, [2026.12.23 14:31]
+Olá a todos, sou a Olivia. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Arsénia Brandão, [2026.12.23 14:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7b1de8f3834da78a90c08915c1a8e0f31d9b12173bcdadf49133a04be58bcc37.png)
+[Contexto 2](../../assets/originals/ad8d59a9cfdcc9e2b4f8aa1bec99c89a5b696d0ec63ddebd160c92dfcdfa3242.png)
+[Contexto 3](../../assets/originals/7c48c0b313e1f092d76b2b02f21729e2ed1a2531db5b7894cf1e4b2051ba3ced.png)
+[Contexto 4](../../assets/originals/f619273601ad5746e03f64224a7088e4c23372d5577fdd5386dc6c3d484910ba.png)
+[Contexto 5](../../assets/originals/1fd671e91b7c173e9ee2f5ad7d6844d416d438ee866db1c0d6163724df867989.png)
+[Contexto 6](../../assets/originals/cf7d5888771bdb7195de3316987afc3e3b33a45057df2cfbff9063014a8f57ad.png)
+[Contexto 7](../../assets/originals/a298d993122970659581d691586ba0031be74f87b6468cfb39ac45fbfc4e6457.png)
+[Contexto 8](../../assets/originals/649369349cf9e480b622b1ec99d9e51011347bf5b1c40d081470eccf3d68c4cb.png)
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/89f9192abe7e38a20e09398071958c7221717af03e0e370907f4ffeebc62229e.png)
+
+```text
+Tania Martins, [2026.12.23 14:17]
+[ Foto ]
+
+Denis Cabral, [2026.12.23 14:17]
+[ Foto ]
+
+Aline, [2026.12.23 14:19]
+[ Vídeo ]
+
+Aline, [2026.12.23 14:22]
+[ Vídeo ]
+
+carla, [2026.12.23 14:22]
+[ Foto ]
+
+Miguel Libanio, [2026.12.23 14:22]
+😊
+
+Aline, [2026.12.23 14:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/649369349cf9e480b622b1ec99d9e51011347bf5b1c40d081470eccf3d68c4cb.png)
+[Contexto 2](../../assets/originals/2f604ae29c8e773fb4b067030c70f9c97b5484d8368a7fbd51e02982a8ca338f.png)
+[Contexto 3](../../assets/originals/ef7903eee13057179948f728165623795a33c7afba0c6e3a81f17f65a166f00f.png)
+[Contexto 4](../../assets/originals/ecdfe4fd02156b4eef23ab4d149e461c6dc34602fdce6130db41270f6593f5f1.png)
+[Contexto 5](../../assets/originals/050d775e1b1f4639db154cada6367f6623741ed357bb88647e22d20b38dd77c2.png)
+[Contexto 6](../../assets/originals/59ba3cc2f246f37ba4bd7183de2376bf96e7cab21b4a7cef47265eb026fbaf5e.png)
+[Contexto 7](../../assets/originals/303e495faddf52573f76fb932d36b8e31b891159e03049241ddf0c9e4828be1b.png)
+[Contexto 8](../../assets/originals/89f9192abe7e38a20e09398071958c7221717af03e0e370907f4ffeebc62229e.png)
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/507cca182ab5aa291815616bb64ad851e0d6dedf314609c9aecbd30d1e4509e8.png)
+
+```text
+Grazielle Chaves, [2026.12.23 14:09]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.23 14:09]
+[ Foto ]
+
+Silvia, [2026.12.23 14:10]
+As faturas das prendas deverão ser com qual nr contribuinte?
+
+Silvia, [2026.12.23 14:11]
+As faturas das prendas deverão ser com qual nr contribuinte?
+
+Vitor Fonseca, [2026.12.23 14:11]
+ok
+
+Sílvia Diogo, [2026.12.23 14:14]
+não é necessário contribuinte, a empresa não tem esse dado vosso.
+precisam é de separar as compras das prendas das compras para casa se o forem fazer também. peçam faturas separadas e apresentem ao Theodore a fatura correta.
+
+Silvia, [2026.12.23 14:15]
+Compreendi, obrigada 👍🏻
+
+Aline, [2026.12.23 14:16]
+[ Vídeo ]
+
+Tania Martins, [2026.12.23 14:17]
+[ Foto ]
+
+Denis Cabral, [2026.12.23 14:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24ba48f97cf0bfae931aea7f51156bebb6b9c28c93dd5dd2ce689df0ad63928b.png)
+[Contexto 2](../../assets/originals/ca3564ee83d390f65ada781b74f7880a255466115fe0368f49fb0b103ddd11e0.png)
+[Contexto 3](../../assets/originals/1630717e6e018ac6bfe7d3a1e81683e037963558a42d62b65161691aa5d0c4ee.png)
+[Contexto 4](../../assets/originals/b8e7843afae2bc7a240ae9c5053e30fe730dae5a1b60d97040a5c2c7b9521f3b.png)
+[Contexto 5](../../assets/originals/1a2002202195ab41cd2067128e5ce9f69aaf006f1ab869b0f8a29c574433f3a3.png)
+[Contexto 6](../../assets/originals/ac1659f085e68baa275e730f0481d40d1af007dd4a04d0f645274eee51856fa7.png)
+[Contexto 7](../../assets/originals/94b74eb841ed07269da44050de09182c7b597be2819653063d2895f58fcd7493.png)
+[Contexto 8](../../assets/originals/507cca182ab5aa291815616bb64ad851e0d6dedf314609c9aecbd30d1e4509e8.png)
+
