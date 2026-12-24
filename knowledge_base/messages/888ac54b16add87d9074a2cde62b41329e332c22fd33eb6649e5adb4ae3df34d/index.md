@@ -526,3 +526,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b3b4129cae37e1d41b4de323d985533e0036eeaadac60d60cf1d4ad0dfc1ff8f.png)
 [Contexto 8](../../assets/originals/0b58e0d890e19656e0f3bbc0db2616783c3e77e3454fb91a744069101c4d75c4.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/f308c8e13d1be0b0ac51184fcafec0085158a5891b38ccbbb78c03545a89c858.png)
+
+```text
+Bica, [2026.12.23 15:39]
+[ Foto ]
+
+Bica, [2026.12.23 15:39]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:45]
+O pai Natal em pessoa
+
+Lilia, [2026.12.23 15:45]
+[ Foto ]
+
+Lilia, [2026.12.23 15:45]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:46]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:46]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b58e0d890e19656e0f3bbc0db2616783c3e77e3454fb91a744069101c4d75c4.png)
+[Contexto 2](../../assets/originals/283aef3be842bf6c7d9a494377cf6a99bc2332bbdf1b79a983699e02598845c8.png)
+[Contexto 3](../../assets/originals/4ca667661ac1687b75bbc095141180765bdedb13f822a9b6e5698534dc59747c.png)
+[Contexto 4](../../assets/originals/a9627cdd9b31c8997442c86ac91e3083478efe6b16403feb60e38ccdb73caf5c.png)
+[Contexto 5](../../assets/originals/e1cf13ee3920210181c2c00fc785746f9c8f8b8bf746aed08afb165bce630367.png)
+[Contexto 6](../../assets/originals/a95d0cb8d414a5548464ed96fe3d951ba37d6aa9f181c6711513f9c508b566f2.png)
+[Contexto 7](../../assets/originals/8f129f55918f2c3d01e0b1be5312fd10d776f8565f1d7d146b1599c8ca1c82a5.png)
+[Contexto 8](../../assets/originals/f308c8e13d1be0b0ac51184fcafec0085158a5891b38ccbbb78c03545a89c858.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/e16ba4b400d2b2dee48dfcb91f236a9cb5821f7a784ec1ed531947aadb664069.png)
+
+```text
+Ferr.:, [2026.12.23 15:13]
+[ Foto ]
+
+Bica, [2026.12.23 15:39]
+[ Foto ]
+
+Bica, [2026.12.23 15:39]
+[ Foto ]
+
+Bica, [2026.12.23 15:39]
+[ Foto ]
+
+Bica, [2026.12.23 15:39]
+[ Foto ]
+
+Bica, [2026.12.23 15:39]
+[ Foto ]
+
+Bica, [2026.12.23 15:39]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:45]
+O pai Natal em pessoa
+
+Lilia, [2026.12.23 15:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f308c8e13d1be0b0ac51184fcafec0085158a5891b38ccbbb78c03545a89c858.png)
+[Contexto 2](../../assets/originals/d68ffd47a3eb541dbcaa91504ad36218e27f6045d88c39f6008aac8e6b7b1835.png)
+[Contexto 3](../../assets/originals/43ebb7aa53cc4c21cab709c8eebb1f140bbf2d5821feb211df440acab5aecc26.png)
+[Contexto 4](../../assets/originals/f185dedf4417c8684d0a090480789ca37c8b50e57706a60c53842ec0848bc45f.png)
+[Contexto 5](../../assets/originals/d5add8b9f816c90d906a21783a939a553fad55a7a3ec53d4e36cc714e4a513d4.png)
+[Contexto 6](../../assets/originals/8b53550bc0dfdd8d74d6f9bd1a1ced4d438a2397c29858ebe9e47d6f6f856f62.png)
+[Contexto 7](../../assets/originals/86a513277b3ef700849eb8eb55a2f079fc0b57d274e3554dfd8b61ea7c0d1702.png)
+[Contexto 8](../../assets/originals/e16ba4b400d2b2dee48dfcb91f236a9cb5821f7a784ec1ed531947aadb664069.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/e0ca0f4b16777b07a134ec6d3bbaddcb1705a02e68d850cd8c70ee50f23389ff.png)
+
+```text
+Grazielle Chaves, [2026.12.23 14:10]
+[ Foto ]
+
+Ludovino, [2026.12.23 14:12]
+[ Foto ]
+
+Ludovino, [2026.12.23 14:13]
+Mais um levantamento com Sucesso
+Obrigado TIMI 🛵 E ao Grande Gestor Theodore
+
+RBP, [2026.12.23 14:49]
+Foi feito pelas agentes @tania e @liliana 
+🙏
+
+Ferr.:, [2026.12.23 15:13]
+[ Foto ]
+
+Ferr.:, [2026.12.23 15:13]
+[ Foto ]
+
+Ferr.:, [2026.12.23 15:13]
+[ Foto ]
+
+Bica, [2026.12.23 15:39]
+[ Foto ]
+
+Bica, [2026.12.23 15:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e16ba4b400d2b2dee48dfcb91f236a9cb5821f7a784ec1ed531947aadb664069.png)
+[Contexto 2](../../assets/originals/242c669feeadcf8cc991a08114ec494ba75f2f1f456b6cb9322b1dc5cfcf8839.png)
+[Contexto 3](../../assets/originals/6858effc03f3059ef0a1af18945455fc6c2606a23c0d8f5777f3672fdb530151.png)
+[Contexto 4](../../assets/originals/6d0789bca1f4a1133d0d7811deb1686f8160f045ec3083fdfc40a1981b33ecdd.png)
+[Contexto 5](../../assets/originals/a72e6119c42c062ba1a80045231e1dd0af5eeda2418a4336e742de96048d8585.png)
+[Contexto 6](../../assets/originals/af8501491897dff6d55fbf2e09680d793f9a8e292d3b2a49819dec00e4b65148.png)
+[Contexto 7](../../assets/originals/b45e546f9ce0bf7a16d52e345328b01461cfae5e0e8805a2702be36fadc93438.png)
+[Contexto 8](../../assets/originals/e0ca0f4b16777b07a134ec6d3bbaddcb1705a02e68d850cd8c70ee50f23389ff.png)
+
