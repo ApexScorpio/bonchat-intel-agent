@@ -12203,3 +12203,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0de97ed7f2de067103d2a8bef675af3d68a3b1e8af135004a8f331b75cb65815.png)
 [Contexto 8](../../assets/originals/d7f93d5aed0fce8df8fa3a41f719623325287f2f339b94ac9a92c6fd36263383.png)
 
+## Bloco 217
+
+[Imagem de contexto](../../assets/originals/0b3f41ae7e94723b384607dc9c298bab406e2f56570e92f256ae1f9214fe67fe.png)
+
+```text
+Rodrigo Carvalho, [2026.12.23 16:33]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 16:33]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:33]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:33]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:33]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:33]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:33]
+Olá pessoal boa tarde vim aqui para dar um exemplo de como fazer sua atividade de prenda de Natal a Amigos e vizinhos...
+Eu estou na casa de amigos comprei uma prenda para cada e fizemos vídeos de agradecimento *muito SIMPLES*...
+
+Rodrigo Carvalho, [2026.12.23 16:33]
+[ Vídeo ]
+
+M、aA, [2026.12.23 16:33]
+👏🏻👏🏻
+
+María, [2026.12.23 16:34]
+@Rodrigo Carvalho Fizeste um trabalho excelente 👏🏻👏🏻
+
+Monteiro, [2026.12.23 16:34]
+[ Foto ]
+
+Ferr.:, [2026.12.23 16:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d7f93d5aed0fce8df8fa3a41f719623325287f2f339b94ac9a92c6fd36263383.png)
+[Contexto 2](../../assets/originals/3f84a31a7be1c9b183e4735963728d4da031a140fd8cc51343c9782eb67acdd9.png)
+[Contexto 3](../../assets/originals/4ee476c23a6a210eb0c45a86daba1fed7e6dc18b8fae22bc027ac6b71d2a1783.png)
+[Contexto 4](../../assets/originals/8aeaff4ebe7a12ff6b7544f428dac2ec50c8d0fa25e70a5d5473655ee3701d0d.png)
+[Contexto 5](../../assets/originals/e3b922e0d204b76b8bdd4ce38b60eaa6ee08e781d0e8f51775c9f5ff2afc274c.png)
+[Contexto 6](../../assets/originals/9aecd390595cbbfa3ce355bd04163c1a7345fc9f8b37ddf85b021ec21ee9cdbd.png)
+[Contexto 7](../../assets/originals/f7b46c495fedd1d3629fefebe94b5f4ff025868492472992d93b2a10b267e2c1.png)
+[Contexto 8](../../assets/originals/0b3f41ae7e94723b384607dc9c298bab406e2f56570e92f256ae1f9214fe67fe.png)
+
+## Bloco 218
+
+[Imagem de contexto](../../assets/originals/37dce7ea0f745fb9c37c6bc362234b35f65f3541a198a610d103c8c18882aaed.png)
+
+```text
+Gabriele, [2026.12.23 16:31]
+[ Foto ]
+
+Almeida, [2026.12.23 16:32]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 16:33]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 16:33]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 16:33]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 16:33]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:33]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e1426d9ced34633f06f71182250350038c1bc74bced1e1862979c5d5ddf43c41.png)
+[Contexto 2](../../assets/originals/76b383fc6d3d2210a40d134e1b2b6ef68f51133d93db0f435e57be778af43b54.png)
+[Contexto 3](../../assets/originals/fee57f9606117518c2369cc5efd52cb8cd0a3a36d5348bd2feac7bbe7ab65f74.png)
+[Contexto 4](../../assets/originals/42530a65a40541813c8a4f281a56d1487ead3b855550418fe34d78bebcc8c3f1.png)
+[Contexto 5](../../assets/originals/38dc2dfe4ff59c1460f10e2ec1400677947b63c9ce5242044fe7f88c262d7eb5.png)
+[Contexto 6](../../assets/originals/ad91a0d21c37764f24abeee35f694fc44ddbaf378b9ffdc1facbdf4529a61da4.png)
+[Contexto 7](../../assets/originals/57036f28c48e140d8c48c43b596974a36baa99ff2fad1847e8f70409f2ffbf6b.png)
+[Contexto 8](../../assets/originals/37dce7ea0f745fb9c37c6bc362234b35f65f3541a198a610d103c8c18882aaed.png)
+
