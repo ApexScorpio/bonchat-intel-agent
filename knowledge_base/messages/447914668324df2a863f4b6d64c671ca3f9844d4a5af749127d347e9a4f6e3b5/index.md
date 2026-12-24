@@ -865,3 +865,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a22811de4b16e019bbf5355f4e7800dcdcef5246e49b34789b98c8e4ea7d6cfe.png)
 [Contexto 8](../../assets/originals/e9a951be0d021877f8ccf2824969751cd9d5688a55f8661abd4cc85508f65a65.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/11f05ecb341aaead6e199196e6402451b70cc3741796c47d67bf5449ebb252f3.png)
+
+```text
+Paula Ferreira, [2026.12.23 17:34]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 17:34]
+[ Foto ]
+
+Bárbara, [2026.12.23 17:36]
+[ Foto ]
+
+Bárbara, [2026.12.23 17:36]
+[ Foto ]
+
+sid, [2026.12.23 17:37]
+[ Foto ]
+
+sid, [2026.12.23 17:37]
+Só veio 25
+
+Roberto, [2026.12.23 20:35]
+obrigado!
+
+Roberto, [2026.12.23 20:35]
+perfeito, farei um investimento agora mesmo
+
+Ana Rodrigues, [2026.12.23 20:41]
+Obrigada
+
+Elly, [2026.12.23 20:42]
+olá
+
+Rafaela Gonçalves, [2026.12.23 20:42]
+obrigada
+
+Avelina Cobn8, [2026.12.23 20:42]
+Obrigada igualmente à todos
+
+Fabinhosp, [2026.12.23 20:43]
+obrigado
+
+lucio, [2026.12.23 20:43]
+muito obrigado..
+
+Céu, [2026.12.23 20:43]
+boa noite para toda a família da time feliz Natal 💫☀️⭐️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e9a951be0d021877f8ccf2824969751cd9d5688a55f8661abd4cc85508f65a65.png)
+[Contexto 2](../../assets/originals/6938e77e87ed918a77b30ab736b3e297331d0c8d7037cb5ecdbe4b91080f108b.png)
+[Contexto 3](../../assets/originals/4480ef66837c5776bc442541739ce8a641c4bb4aec553e7dec657556ef89c907.png)
+[Contexto 4](../../assets/originals/5048f9219ae1e0d4e05314fe333535b15ba86b06b2570a2fb7cc42a6c205eac4.png)
+[Contexto 5](../../assets/originals/0530658a62c725086ab3630a5979b8f2d0766c04c7141b0f08397decb84291f7.png)
+[Contexto 6](../../assets/originals/8d1eff4125fd5d8b97e14e5c62f3ba107eec81d1e1d733993b58e085fc04f0a7.png)
+[Contexto 7](../../assets/originals/5cbb1b56ed9290ac22304070a2b51a2c9e4fc836b5d8ee87d81fedc37e1277fa.png)
+[Contexto 8](../../assets/originals/11f05ecb341aaead6e199196e6402451b70cc3741796c47d67bf5449ebb252f3.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/7734831a9f81dcf37668ff051455702227d1eea7d5342efe20496995ac47c124.png)
+
+```text
+Filipe, [2026.12.23 16:56]
+[ Foto ]
+
+Victor De Avila, [2026.12.23 17:01]
+Que isso!!! Esse fatura bem demais
+
+Victor De Avila, [2026.12.23 17:02]
+Em 106 dias, você mais que dobra o valor
+
+pedro, [2026.12.23 17:03]
+Qual a nova promoção?
+
+sid, [2026.12.23 17:07]
+Essa conta dele
+
+sid, [2026.12.23 17:07]
+Vamos resolver isso
+
+sid, [2026.12.23 17:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.23 17:11]
+Qual é o problema que encontraste?
+
+Eduardo, [2026.12.23 17:18]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.23 17:20]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.23 17:20]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.23 17:34]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 17:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11f05ecb341aaead6e199196e6402451b70cc3741796c47d67bf5449ebb252f3.png)
+[Contexto 2](../../assets/originals/16a9ebd652f82ca84f4bb10aa9b4b1466d4178dee0b39f852845aa5db1708c75.png)
+[Contexto 3](../../assets/originals/6e046016d4a9fe2923e9e75f58a49c66bb5dec732e70236027596619310a746e.png)
+[Contexto 4](../../assets/originals/24b8787430062ef39db1f2e986228ff960f00af92cec0363ca6486a52a62ea77.png)
+[Contexto 5](../../assets/originals/8f57ab2e970e2ddf989a50197fb872a41fe43e2fa8d1069a7f93e73a7d40685e.png)
+[Contexto 6](../../assets/originals/a9877fd417e11295dc7c2404fab00a05d06c9af285864d746ddc871440fe44eb.png)
+[Contexto 7](../../assets/originals/0e9bdf6708e5536f7509326d0af62c77ea5d3ddb9f770b54a979f276a378b959.png)
+[Contexto 8](../../assets/originals/7734831a9f81dcf37668ff051455702227d1eea7d5342efe20496995ac47c124.png)
+
