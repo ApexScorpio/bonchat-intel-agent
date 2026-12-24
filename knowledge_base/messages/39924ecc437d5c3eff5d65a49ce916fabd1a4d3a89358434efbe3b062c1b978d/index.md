@@ -982,3 +982,156 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a5d2cad4198d2c4c341d5490989219f464f655737dca60b62840a97cd2aa6de5.png)
 [Contexto 8](../../assets/originals/00f4799ef1c1bddf02156743148f072a668fa62690c1a14bb6baefc6af87c475.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/31b8df6baf59846bf7071a8ebb105c2e7d37a715b77fa2515a1ac31f2bc8165a.png)
+
+```text
+Vale, [2026.12.23 20:45]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.23 20:48]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.23 20:48]
+[ Foto ]
+
+JSoares, [2026.12.23 20:49]
+Bom Natal para todos e vossos familiares
+
+JSoares, [2026.12.23 20:49]
+[ Foto ]
+
+Ludmila, [2026.12.23 20:50]
+[ Foto ]
+
+Fabíola Mourão, [2026.12.23 20:50]
+Feliz natal para todos os Timianos e familiares.
+
+Jose, [2026.12.23 20:53]
+Feliz Natal para todos os Gestores, Agentes e todos os Parceiros um Ano Novo cheio de Alegrias e Vitórias 🙏🙏
+
+silva, [2026.12.23 20:53]
+feliz natal a todos
+
+Carlos, [2026.12.23 20:54]
+feliz natal para todos oh ho oh
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d84c0e18205248bfb5eafe1d396b280a07410a93603d00814da4b5ee9826f0e8.png)
+[Contexto 2](../../assets/originals/b4be5dfb4a12487ad8771b7cb18830407b69458976b8b7938b73a22b3ff71890.png)
+[Contexto 3](../../assets/originals/2769b2614e733b159d18ce76b539b6be4a757476022fbc0d7c45f1f8823d14f4.png)
+[Contexto 4](../../assets/originals/daec5ee1b177548f8f58e190b622731d355e410e15268dd0694066b3bbd02ad8.png)
+[Contexto 5](../../assets/originals/10c45a0de9d81c5d60340eeb2ea9eacc397adfd41a1bd6d264234e942eb9105d.png)
+[Contexto 6](../../assets/originals/319de8b59a7ffdd63892e4aa570d21aca6fd23ca362f9af116b1c4eb521dab65.png)
+[Contexto 7](../../assets/originals/a632c0f731dfab358276b6b6011cf8aaa142924edf79ea957401727744086da6.png)
+[Contexto 8](../../assets/originals/31b8df6baf59846bf7071a8ebb105c2e7d37a715b77fa2515a1ac31f2bc8165a.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/8a3e84ee5620b62aa99b1473201945d18decbd16a92f625fd0aa8a9599ed629d.png)
+
+```text
+Nelson Ramos, [2026.12.23 20:44]
+[ Foto ]
+
+Nicoly, [2026.12.23 20:45]
+UM AGRADECIMENTO ESPECIAL! 💚
+
+Gostaríamos de deixar o nosso agradecimento especial ao Jonathan e ao James Vick, por tudo aquilo que nos proporcionam, pela confiança, pelas oportunidades e pelos ganhos que vão muito além do financeiro.
+
+São oportunidades que nos permitem sonhar mais alto, conquistar nossos objetivos e, principalmente, proporcionar uma vida melhor, mais tranquila e com mais qualidade para as nossas famílias. Afinal, não se trata apenas de ganhos financeiros, mas da possibilidade de oferecer mais conforto, segurança e felicidade a quem mais amamos.
+
+A nossa gratidão também à TIMI, por existir e por nos permitir fazer parte deste projeto, que representa tantas possibilidades de crescimento, desenvolvimento e realização.
+
+Da nossa parte, fica o compromisso de continuarmos dando sempre o nosso melhor, com dedicação, união, responsabilidade e empenho, contribuindo para que a TIMI continue evoluindo, crescendo e conquistando cada vez mais espaço no mercado, atraindo novos parceiros e levando o seu nome cada vez mais longe, por Portugal e pelo mundo fora!
+
+Acreditamos que grandes conquistas são construídas por pessoas que compartilham dos mesmos objetivos e caminham juntas em busca de um futuro melhor.
+
+Jonathan e James Vick, fica aqui o nosso muito obrigado!
+
+Que este seja apenas o começo de uma longa caminhada de conquistas, crescimento, sucesso e prosperidade.
+
+Juntos, somos parte desta história! 💚🚀
+
+@James @Jonathan
+
+Vale, [2026.12.23 20:45]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.23 20:48]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.23 20:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31b8df6baf59846bf7071a8ebb105c2e7d37a715b77fa2515a1ac31f2bc8165a.png)
+[Contexto 2](../../assets/originals/b2dfa11a5a1e36836dfd64367737dec3e55e6caebb9b98b65b4b5a82c7ec84b1.png)
+[Contexto 3](../../assets/originals/c6a2bc95529eb86e3c9bacae6121930bde910a1850bfc37d72ada8c163018a0b.png)
+[Contexto 4](../../assets/originals/614debbab1ebcfe212d9dc2fe7877b17602c7163884a61e96a0647cb1675d81c.png)
+[Contexto 5](../../assets/originals/f0cd92a6384116158e43e5f1f729197f122c86652504dca17c1381a4fe5cf05a.png)
+[Contexto 6](../../assets/originals/c59899bc0a174139036ba2d1faa9bbeab350511efee38e5e02208a889fc74a88.png)
+[Contexto 7](../../assets/originals/831d47d8a9cc6ebd022840e2be4791b03d6a1485dd531ad1714ef8186abd3677.png)
+[Contexto 8](../../assets/originals/8a3e84ee5620b62aa99b1473201945d18decbd16a92f625fd0aa8a9599ed629d.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/e35d7a19a0a5e5447b99ad7b63f869df19b9a0a59d9a357f096d7855a216b131.png)
+
+```text
+Iris, [2026.12.23 20:23]
+[ Foto ]
+
+Tiago.L, [2026.12.23 20:41]
+[ Foto ]
+
+RBP, [2026.12.23 20:41]
+Quero deixar um agradecimento especial ao Diretor Jonathan por tudo aquilo que nos proporciona e pelos ganhos que, para além de nos trazerem mais oportunidades, contribuem para uma vida melhor e mais tranquila junto das nossas famílias. É muito mais do que um benefício financeiro, é a possibilidade de proporcionar mais qualidade de vida a quem mais amamos.
+
+Uma palavra também de enorme gratidão à TIMI por existir e por nos permitir fazer parte deste projeto.
+
+Da nossa parte, fica o compromisso de darmos sempre o máximo, com dedicação, união e empenho, para que a TIMI continue a evoluir, a crescer e a conquistar cada vez mais espaço no mercado, atraindo novos parceiros e levando o nome da TIMI cada vez mais longe, por Portugal e pelo mundo fora!
+
+Juntos, somos parte deste crescimento. Que este seja apenas o começo de um caminho de ainda mais sucesso e prosperidade!
+
+ekira, [2026.12.23 20:41]
+[ Foto ]
+
+Nelson Ramos, [2026.12.23 20:44]
+[ Foto ]
+
+Nicoly, [2026.12.23 20:45]
+UM AGRADECIMENTO ESPECIAL! 💚
+
+Gostaríamos de deixar o nosso agradecimento especial ao Jonathan e ao James Vick, por tudo aquilo que nos proporcionam, pela confiança, pelas oportunidades e pelos ganhos que vão muito além do financeiro.
+
+São oportunidades que nos permitem sonhar mais alto, conquistar nossos objetivos e, principalmente, proporcionar uma vida melhor, mais tranquila e com mais qualidade para as nossas famílias. Afinal, não se trata apenas de ganhos financeiros, mas da possibilidade de oferecer mais conforto, segurança e felicidade a quem mais amamos.
+
+A nossa gratidão também à TIMI, por existir e por nos permitir fazer parte deste projeto, que representa tantas possibilidades de crescimento, desenvolvimento e realização.
+
+Da nossa parte, fica o compromisso de continuarmos dando sempre o nosso melhor, com dedicação, união, responsabilidade e empenho, contribuindo para que a TIMI continue evoluindo, crescendo e conquistando cada vez mais espaço no mercado, atraindo novos parceiros e levando o seu nome cada vez mais longe, por Portugal e pelo mundo fora!
+
+Acreditamos que grandes conquistas são construídas por pessoas que compartilham dos mesmos objetivos e caminham juntas em busca de um futuro melhor.
+
+Jonathan e James Vick, fica aqui o nosso muito obrigado!
+
+Que este seja apenas o começo de uma longa caminhada de conquistas, crescimento, sucesso e prosperidade.
+
+Juntos, somos parte desta história! 💚🚀
+
+@James @Jonathan
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a3e84ee5620b62aa99b1473201945d18decbd16a92f625fd0aa8a9599ed629d.png)
+[Contexto 2](../../assets/originals/b96c9045b371d1b27a259975a2b77ca32fecffbcb54520a6cc97f6ab5c53842a.png)
+[Contexto 3](../../assets/originals/8ab3735e0b83115c3df66d6c0ec0b746ffe36ed5915f4ed785c34cb3939b8a17.png)
+[Contexto 4](../../assets/originals/685eb6f126534fc696283ce18950da33d691225e2dda965574427b03503a7b08.png)
+[Contexto 5](../../assets/originals/d0f1f55f0002a3062a9c7d18714470163ff1a0537c37a8b797c08beaaaccfd77.png)
+[Contexto 6](../../assets/originals/bac2d87fd8c5f3d9a45190de26cc543af637e8bf38cc20797711b4053ef3ba44.png)
+[Contexto 7](../../assets/originals/5d311b5900a5e220642a705a59c5f6f5161e49dcbfa76f22b1f4627d986c24a1.png)
+[Contexto 8](../../assets/originals/e35d7a19a0a5e5447b99ad7b63f869df19b9a0a59d9a357f096d7855a216b131.png)
+
