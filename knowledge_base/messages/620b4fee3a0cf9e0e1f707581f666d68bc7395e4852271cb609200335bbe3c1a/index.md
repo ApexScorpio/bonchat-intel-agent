@@ -18679,3 +18679,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ba9be4b85991947fee870515584ec503833df0b3fd8fd8fa11dc3e514f60de91.png)
 [Contexto 8](../../assets/originals/026763c5ce387b16de266912dc434355c74a08231de5d625332d1a47d340dfa8.png)
 
+## Bloco 341
+
+[Imagem de contexto](../../assets/originals/8038b9265f553f8ba20da5a74208b3b2e3dd3d6d3be99adacc9932a37c35fb53.png)
+
+```text
+valerio Rosario Vaz, [2026.12.23 12:42]
+[ Foto ]
+
+Duarte, [2026.12.23 12:43]
+Já percebi tenho estado sempre a esforçar-me por aprender
+
+Andreia, [2026.12.23 12:43]
+[ Foto ]
+
+Andreia, [2026.12.23 12:43]
+Queremos agradecer à TIMI e ao Theodore por este gesto tão bonito e especial.
+
+A oferta destas prendinhas aos elementos da equipa é muito mais do que um presente. É uma demonstração de carinho, união e reconhecimento por todos aqueles que fazem parte deste caminho.
+
+É também uma forma de nos permitir dar a conhecer esta empresa magnífica, partilhando com os nossos familiares e amigos não só estas lembranças, mas também a alegria e o orgulho de fazer parte desta equipa.
+
+Porque valorizar quem caminha connosco é também valorizar as pessoas que fazem parte da nossa vida.
+
+Obrigada, TIMI, e obrigada, Theodore, pelo apoio, pela atenção e por esta iniciativa tão especial.
+
+Um Feliz Natal para todos! ❤️🎁
+
+ACAC, [2026.12.23 12:44]
+[ Foto ]
+
+ACAC, [2026.12.23 12:45]
+O meu amigo tem o dispositivo T5, tornou-se parceiro TIMI e vai usufruir de 7 dias de rendimentos do dispositivo T6. 😊
+
+Lili, [2026.12.23 12:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/026763c5ce387b16de266912dc434355c74a08231de5d625332d1a47d340dfa8.png)
+[Contexto 2](../../assets/originals/eaa0c52ed0bcebaf2f6e476c8a2ec8cfa270a53af3a0b0b332bc2b8380c1aac4.png)
+[Contexto 3](../../assets/originals/eba38ae496f60c967f2e50f0d033574e80e3eaccd0707c4abd6172c702213e0d.png)
+[Contexto 4](../../assets/originals/48bcbf85b1b92a09a9d944c7d5156f499711d172b2907704c33367652c3f3166.png)
+[Contexto 5](../../assets/originals/af5f5a90799666c94aa088d4cadd116889b3b9cdb4a4ca19cd937dda70b88f9f.png)
+[Contexto 6](../../assets/originals/fef176e18967482af460ddbed205653482082272235f3a6763a78c98992c69af.png)
+[Contexto 7](../../assets/originals/271de1677b5465ce787ef4d7c52ef6a9bb81a2ef994c176fc2f7d20bc88ebffa.png)
+[Contexto 8](../../assets/originals/8038b9265f553f8ba20da5a74208b3b2e3dd3d6d3be99adacc9932a37c35fb53.png)
+
+## Bloco 342
+
+[Imagem de contexto](../../assets/originals/2a7c9ac197129d43705010f5aca0faad314721bead7e9af8e7c5675074bd60d9.png)
+
+```text
+Sol, [2026.12.23 12:37]
+[ Foto ]
+
+Francisco, [2026.12.23 12:38]
+Não precisas de invejar ninguém desde que te esforces também consegues só vês o sucesso dos outros mas não vês o esforço deles
+
+Subtil, [2026.12.23 12:40]
+[ Foto ]
+
+valerio Rosario Vaz, [2026.12.23 12:42]
+[ Foto ]
+
+Duarte, [2026.12.23 12:43]
+Já percebi tenho estado sempre a esforçar-me por aprender
+
+Andreia, [2026.12.23 12:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8038b9265f553f8ba20da5a74208b3b2e3dd3d6d3be99adacc9932a37c35fb53.png)
+[Contexto 2](../../assets/originals/f254002ff7c9347f1e4bf24293a128fb624c31f612cc79626299426d015398d4.png)
+[Contexto 3](../../assets/originals/c6d58bc9a825cb5308a3446b602cd687139803785bb0d6218910ab580090b00c.png)
+[Contexto 4](../../assets/originals/6a5046e0484b90f0ef96e9f8e4dc25ef634956ce021e9c6cf8b753b585f4c697.png)
+[Contexto 5](../../assets/originals/0d4e4881447d2626f5e74baf977ed12f54733711621fd03535f7d78586c74825.png)
+[Contexto 6](../../assets/originals/fb5aa8f26c2c100143b40b9b1973609623138c8d4ec11e033bc4868c7b4a56cb.png)
+[Contexto 7](../../assets/originals/e03afd3dcb7361cbfccc9c5cff3c81db4ff4f548694dc075519311e30bba78a7.png)
+[Contexto 8](../../assets/originals/2a7c9ac197129d43705010f5aca0faad314721bead7e9af8e7c5675074bd60d9.png)
+
