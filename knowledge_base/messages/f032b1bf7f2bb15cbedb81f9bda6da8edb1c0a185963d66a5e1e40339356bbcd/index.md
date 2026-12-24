@@ -1439,3 +1439,104 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/800f4fa4d53f1aa9f5f380c1dd9324aafe8b7c20e2741e2511a744f0b709d450.png)
 [Contexto 8](../../assets/originals/ed6dfbd9a0d73b18ee2c7ec8edb262a14ab7f016e77a5f70f306ae0d65b04dd4.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/fb461e90e0e59c35abe2cbc28fa236a92e3e6d3d9ace853d48652a44ad3d7170.png)
+
+```text
+Pereira, [2026.12.23 20:55]
+[ Foto ]
+
+MORETTO, [2026.12.23 20:55]
+Vo falar pro meu Lider que quero desse kkk
+
+Carolina, [2026.12.23 20:55]
+Gostaria de perguntar: o número de candidaturas é uma regra uniforme ou depende do nível do equipamento individual? Quero 30.
+
+Célia, [2026.12.23 20:55]
+Bom natal para todos
+
+Nuno Ferreira TIMI, [2026.12.23 20:55]
+[ Foto ]
+
+Jorgedias, [2026.12.23 20:55]
+feliz natal e um próspero ano novo TIMI!!!
+
+melo, [2026.12.23 20:55]
+[ Foto ]
+
+maria galopim, [2026.12.23 20:56]
+bom noite a todos um bom natal com saúde paz e euros
+
+Gustavo, [2026.12.23 20:56]
+Obrigado
+
+Odália, [2026.12.23 20:56]
+Comprei prendas para família e neto que vai nascer
+
+Paula, [2026.12.23 20:56]
+Feliz Natal Theodoro
+
+Paula Ferreira, [2026.12.23 20:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/799c657960817d1d3bb643712bab2da257a1f85792a345ee429ee164b0e58f4a.png)
+[Contexto 2](../../assets/originals/b3c76b241999e200529cf4399f4c8c58516a9b5d11f84ff0084db2a936a9f17f.png)
+[Contexto 3](../../assets/originals/f2cab394b743d69ec51501668f3d9286b3e89da3ec2fa3a96e8b4d5235f76270.png)
+[Contexto 4](../../assets/originals/2651abf99e31b0e70353a8ae79f374dbe25399d18fab596f602eea741e765a1f.png)
+[Contexto 5](../../assets/originals/9a403f13a10074f52921d92bd2886efc0a15ee3ef5b152a9fe809d663aaa2a54.png)
+[Contexto 6](../../assets/originals/55bef3e48520bf0d4e31f11b2595aa36d57bd9359a6c908451dfd38b04e14ca6.png)
+[Contexto 7](../../assets/originals/bf666ad34332e79281020a7a9db1e6f98ad99a540672b2f99934304e9ace3c25.png)
+[Contexto 8](../../assets/originals/fb461e90e0e59c35abe2cbc28fa236a92e3e6d3d9ace853d48652a44ad3d7170.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/7da1e1c342450c1fc1e579d892b39b49477aeca7923c22e692a0b0da5a341289.png)
+
+```text
+Angelo, [2026.12.23 20:54]
+presente
+
+Pereira, [2026.12.23 20:55]
+[ Foto ]
+
+RBP, [2026.12.23 20:55]
+Quero deixar um agradecimento especial ao Diretor Jonathan por tudo aquilo que nos proporciona e pelos ganhos que, para além de nos trazerem mais oportunidades, contribuem para uma vida melhor e mais tranquila junto das nossas famílias. É muito mais do que um benefício financeiro, é a possibilidade de proporcionar mais qualidade de vida a quem mais amamos.
+
+Uma palavra também de enorme gratidão à TIMI por existir e por nos permitir fazer parte deste projeto.
+
+Da nossa parte, fica o compromisso de darmos sempre o máximo, com dedicação, união e empenho, para que a TIMI continue a evoluir, a crescer e a conquistar cada vez mais espaço no mercado, atraindo novos parceiros e levando o nome da TIMI cada vez mais longe, por Portugal e pelo mundo fora!
+
+Juntos, somos parte deste crescimento. Que este seja apenas o começo de um caminho de ainda mais sucesso e prosperidade!
+
+Martim, [2026.12.23 20:55]
+[ Foto ]
+
+Pereira, [2026.12.23 20:55]
+[ Foto ]
+
+MORETTO, [2026.12.23 20:55]
+Vo falar pro meu Lider que quero desse kkk
+
+Carolina, [2026.12.23 20:55]
+Gostaria de perguntar: o número de candidaturas é uma regra uniforme ou depende do nível do equipamento individual? Quero 30.
+
+Célia, [2026.12.23 20:55]
+Bom natal para todos
+
+Nuno Ferreira TIMI, [2026.12.23 20:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/699a014f2ded191547249eccc9b653ac2b00eb2589c6a736ebc35370047cba1b.png)
+[Contexto 2](../../assets/originals/759a73f2885efaccff38569ea4dc95caebc680210dd29dbc4c6ccf7f00a0ab2a.png)
+[Contexto 3](../../assets/originals/5e32942e2b4066ae3044f968b3721cf5fe30c71788686f59a427b8d616efeaa2.png)
+[Contexto 4](../../assets/originals/6e0d8441e772fa878a92dcb302127aefecdf2139310ba32d0883e226ff0c3bc6.png)
+[Contexto 5](../../assets/originals/d3f1fb9da7f564ffff0039f7783e69b9e5c10f67e4411ceb85f2e001cbf5417c.png)
+[Contexto 6](../../assets/originals/4c30e4764db93f1abd58b937f60af5f739c92402df5f1beb62025d15733af720.png)
+[Contexto 7](../../assets/originals/554ea68fe50dc7b3a7bccef2e5cfe3b158fee49de7f1c40d2f84dbe5caa3301b.png)
+[Contexto 8](../../assets/originals/7da1e1c342450c1fc1e579d892b39b49477aeca7923c22e692a0b0da5a341289.png)
+
