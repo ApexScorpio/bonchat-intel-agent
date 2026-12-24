@@ -5926,3 +5926,72 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/45ffa7059d17996c8431711c3ab6f4e4f9070681bcde5e4cdba5293677047eaf.png)
 [Contexto 8](../../assets/originals/1da41165498780c4f61e78a819a9416b5ae7f7180fa27ec7d5604d39a9bdcffa.png)
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/14471be66416e5f05cd9be8ad08d225486a073d09786d082f1230871285cc548.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.23 15:13]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 15:13]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 15:15]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 15:15]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 15:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/77618a51d23b99e6bd2a43dc1121146c16cf07f52ca22f339deb5163aedd2fe5.png)
+[Contexto 2](../../assets/originals/49e8bc10fc8c48827073150b3ef3ffe197070e3396b5f001785efd2d7e4072ad.png)
+[Contexto 3](../../assets/originals/1070d2a2f185d2c57990d87cb61d755956b9f5120cf79110384cb4f2db76d21f.png)
+[Contexto 4](../../assets/originals/053a533865f991cd4fb4b88c4b10e6d5e528c2a357a54e69573f3281a9d29d45.png)
+[Contexto 5](../../assets/originals/c457a590f6aba56d68800439e55c6e321dbe77c37656bd7b7ec72e7a198e086d.png)
+[Contexto 6](../../assets/originals/a0287e46352ecaa4ebe4ee182ce7617ac36e7b604ec991b3cb0ae20078c4ea28.png)
+[Contexto 7](../../assets/originals/b970842ae4b4a980446da334c7257e77227e1a9465d7e605d07cf419738668f8.png)
+[Contexto 8](../../assets/originals/f12327b1252c61297b3507068a5066c249f122d125d9e97f7f2c7d33748174fb.png)
+[Contexto 9](../../assets/originals/14471be66416e5f05cd9be8ad08d225486a073d09786d082f1230871285cc548.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/6dff0f93fc65644418afd7aff28f653e8fcdb097d3f18d0d7bff6af04959bdce.png)
+
+```text
+…., [2026.12.23 15:03]
+Mais uma retirada com sucesso
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.23 15:12]
+[ Foto ]
+
+Ferr.:, [2026.12.23 15:12]
+[ Foto ]
+
+Ferr.:, [2026.12.23 15:12]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 15:13]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 15:13]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 15:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/14471be66416e5f05cd9be8ad08d225486a073d09786d082f1230871285cc548.png)
+[Contexto 2](../../assets/originals/1e5d2319e5fb78c28ff092b998fc93e5f965bbdc05e94c34a1925fd99992ea39.png)
+[Contexto 3](../../assets/originals/d9a7e0d3eada08b7354d4f23e17eec17be6b18f5a1e75b0ef6160a86ff1bc8ef.png)
+[Contexto 4](../../assets/originals/7b52ad4c74336b4abdc6d5a1d04e424c10d161202a817a504ce00a8e73ef234b.png)
+[Contexto 5](../../assets/originals/ec76bf9596d239512a4e5ef1d27cf81a0dd3a7c692a693703b87034fefda0374.png)
+[Contexto 6](../../assets/originals/d42efa83b7b5423811d4071909be156300e45622261e24ecf66524852b17f963.png)
+[Contexto 7](../../assets/originals/f7e26d5bed195ed421c576e15358de63683113f3f9016364070886e54fe40f85.png)
+[Contexto 8](../../assets/originals/6dff0f93fc65644418afd7aff28f653e8fcdb097d3f18d0d7bff6af04959bdce.png)
+
