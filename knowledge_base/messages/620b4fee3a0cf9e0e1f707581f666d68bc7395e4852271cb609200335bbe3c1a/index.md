@@ -18372,3 +18372,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/507b91866eef86c30f05b6c24a6f13741a97fb7da81d7ff70166568626d17b6e.png)
 [Contexto 8](../../assets/originals/dec5c7d6b36dc2ae8f1b3e40ca1b6ae22d67e627efa140e523648913ff4149eb.png)
 
+## Bloco 335
+
+[Imagem de contexto](../../assets/originals/4da662eb20cc3b163644fe41f20ec48f1e3b68235e4a46c059a980158fd5af24.png)
+
+```text
+Dino Silva, [2026.12.23 12:56]
+[ Foto ]
+
+Lainam, [2026.12.23 12:57]
+O meu amigo tem o dispositivo T4, tornou-se parceiro TIMI e ainda pode usufruir de 5 dias de rendimentos do dispositivo T5.
+
+Lainam, [2026.12.23 12:57]
+[ Foto ]
+
+Simoes1974, [2026.12.23 12:58]
+Boa tarde a todos!!!
+
+Alex Novais, [2026.12.23 12:58]
+[ Foto ]
+
+Jadhy, [2026.12.23 12:58]
+sim 😍😍
+
+Lainam, [2026.12.23 12:58]
+Olá a todos! 👋😊
+Sou a Lainam 🎉 Hoje consegui recrutar com sucesso 1 novo membro para a equipa 🚀📈
+
+💰 Nível de entrada do novo membro: 1300 USDT
+💵 Recompensa da comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97,5 USDT
+💵 Recompensa do gestor: 100 USDT
+Total: 195 + 97,5 + 100 = 392,5
+
+Os meus dois amigos receberam 5 dias de direito de utilização do T5: 63 + 63 + 63 + 63 + 63 = 315 USDT
+
+Agradeço especialmente ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Jadhy, [2026.12.23 12:58]
+[ Foto ]
+
+Ana pimpão, [2026.12.23 12:59]
+Boa tarde
+
+FerMatos, [2026.12.23 12:59]
+[ Foto ]
+
+Ana pimpão, [2026.12.23 12:59]
+Boa tarde
+
+Eva Horta, [2026.12.23 12:59]
+boa tarde
+
+Frank, [2026.12.23 12:59]
+ola boa tarde família TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dec5c7d6b36dc2ae8f1b3e40ca1b6ae22d67e627efa140e523648913ff4149eb.png)
+[Contexto 2](../../assets/originals/97c5fe65208c1b67091f1c18951c5c6e945c2e06c50e43a8ec4c7573c2bb90d4.png)
+[Contexto 3](../../assets/originals/52b02d8c115944fa9cc9339b8997068b924757bfa829595a4c74b7b0d63d6c05.png)
+[Contexto 4](../../assets/originals/934bdd3850fdad56c2f279e915dfb146e86c93de3f2c363e0673dc064422be05.png)
+[Contexto 5](../../assets/originals/8e0b03bfa9eba28966247968cf48d440c0aea9ae227276ba5ce1685bcc24a3c4.png)
+[Contexto 6](../../assets/originals/18d5fbf6ed404b5e95f7d364b1930557751355c607c83d542419ce05ea4e1e9c.png)
+[Contexto 7](../../assets/originals/afb9d7f6b815307d9f24c790278aa38f60803545cdd9a222140acc8d3df8b96a.png)
+[Contexto 8](../../assets/originals/4da662eb20cc3b163644fe41f20ec48f1e3b68235e4a46c059a980158fd5af24.png)
+
+## Bloco 336
+
+[Imagem de contexto](../../assets/originals/1580023627087b5bd45ec75359cf2e05ae2c8a40ff8af1ead8fba012232c2104.png)
+
+```text
+Lainam, [2026.12.23 12:56]
+[ Foto ]
+
+Lainam, [2026.12.23 12:56]
+[ Foto ]
+
+FerMatos, [2026.12.23 12:56]
+[ Foto ]
+
+marie pierre, [2026.12.23 12:56]
+Bonjour
+
+Dino Silva, [2026.12.23 12:56]
+[ Foto ]
+
+Lainam, [2026.12.23 12:57]
+O meu amigo tem o dispositivo T4, tornou-se parceiro TIMI e ainda pode usufruir de 5 dias de rendimentos do dispositivo T5.
+
+Lainam, [2026.12.23 12:57]
+[ Foto ]
+
+Simoes1974, [2026.12.23 12:58]
+Boa tarde a todos!!!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4da662eb20cc3b163644fe41f20ec48f1e3b68235e4a46c059a980158fd5af24.png)
+[Contexto 2](../../assets/originals/67fe522ca4c0f7ab5b3ce743bbeda3498ad1feb69cd5c40e61e3dffa2647dbef.png)
+[Contexto 3](../../assets/originals/2364fb0ae24c2a71e3a6ea6050379b781527a09734552022b26d728c6f6c3563.png)
+[Contexto 4](../../assets/originals/e819985060bb8d058626bb1c8cf6fca835e57cc25d65474f26e272b9539590e1.png)
+[Contexto 5](../../assets/originals/045484c8f8b0f0390f9671ebfddaefe5151e2230314d95395c0f1d7981ebfb25.png)
+[Contexto 6](../../assets/originals/ad9ca3ef1859c06685c5eccbb8af9ca2a94000aeb89900a8df75b1856b8c0843.png)
+[Contexto 7](../../assets/originals/b74567b40a6d6f812f783d90713bc0c1f523bfd04789f37a7ca3990a4618fc14.png)
+[Contexto 8](../../assets/originals/1580023627087b5bd45ec75359cf2e05ae2c8a40ff8af1ead8fba012232c2104.png)
+
