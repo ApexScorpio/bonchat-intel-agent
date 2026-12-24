@@ -15993,3 +15993,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7057c4e5e42380cd9d5e623fadb5b408cd098eeaacbb0435a03764f0b41b1b18.png)
 [Contexto 8](../../assets/originals/bd1f45daa61510e3b9744a07e7b568604f06de6511d2d4951a211879204dc329.png)
 
+## Bloco 291
+
+[Imagem de contexto](../../assets/originals/1a10f74b9be72aed84210bf475ad39ec0b148e12d699f3915240511a3d795855.png)
+
+```text
+alan, [2026.12.23 13:30]
+e se for 0.8 ?
+
+Cristiano Costa, [2026.12.23 13:30]
+[ Foto ]
+
+Carlos Leituga, [2026.12.23 13:31]
+Os ultimos 2 digitos que contam
+
+alan, [2026.12.23 13:31]
+ah ta ok obrigado
+
+edmar, [2026.12.23 13:31]
+[ Foto ]
+
+Carlos Leituga, [2026.12.23 13:31]
+N conta tem quer acabar com .38 se antes tem 1.38 n importa tem q acabar é .38
+
+Carlos Leituga, [2026.12.23 13:32]
+De nada sucesso pra todos e boas festas 🫶🏽
+
+Erick, [2026.12.23 13:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd1f45daa61510e3b9744a07e7b568604f06de6511d2d4951a211879204dc329.png)
+[Contexto 2](../../assets/originals/006e8150e694860fe00c53d22702b402670ee65ed74f35752af0486899811599.png)
+[Contexto 3](../../assets/originals/662a1bc246a6e841a4353fa0f40908de62b00edeedb29bc58ed6e47843fd3504.png)
+[Contexto 4](../../assets/originals/a2a04cad2c7d25455b843e23cd5c50aa4cc23ff4b55e26f5551c7a43c6603958.png)
+[Contexto 5](../../assets/originals/6792ad96a262849f1c096f5d21f6f2459861221f9359d3dd28749d4849f4733b.png)
+[Contexto 6](../../assets/originals/611838a5820ec50e820d33cad0c5675ad922bd6c930bcc20704d6abdf0a0d630.png)
+[Contexto 7](../../assets/originals/38bebdd8c7162b17f9fb5eddf3919130fc8506010e925ddf85d4e09bcfb3d40a.png)
+[Contexto 8](../../assets/originals/1a10f74b9be72aed84210bf475ad39ec0b148e12d699f3915240511a3d795855.png)
+
+## Bloco 292
+
+[Imagem de contexto](../../assets/originals/e8ec743755f2513b85eaa2a9905b06c875d24ba0751832cc44aa4b9209c62f72.png)
+
+```text
+joao Dakosta, [2026.12.23 13:29]
+[ Foto ]
+
+joao Dakosta, [2026.12.23 13:29]
+[ Vídeo ]
+
+rodrigues, [2026.12.23 13:29]
+A mim deu me esgotado
+
+Duarte, [2026.12.23 13:29]
+Só com 0.38 é que consegues obter o bónus extra se for 0.18 não consegues obter o bónus extra
+
+Cristiano Costa, [2026.12.23 13:30]
+[ Foto ]
+
+ramonsampaio, [2026.12.23 13:30]
+[ Foto ]
+
+RICKI PIRI, [2026.12.23 13:30]
+[ Arquivo : AISelect_20261221_163401_YouTube.jpg ]
+
+alan, [2026.12.23 13:30]
+e se for 0.8 ?
+
+Cristiano Costa, [2026.12.23 13:30]
+[ Foto ]
+
+Carlos Leituga, [2026.12.23 13:31]
+Os ultimos 2 digitos que contam
+
+alan, [2026.12.23 13:31]
+ah ta ok obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a10f74b9be72aed84210bf475ad39ec0b148e12d699f3915240511a3d795855.png)
+[Contexto 2](../../assets/originals/e534a22b551e87ee3a4a3286a6f5d3dbbf3d149714011ffb081b418a324e8a8b.png)
+[Contexto 3](../../assets/originals/1b8336c9b191f54c159d7cd69790d49f17077778cc333ac5e2726b9cebbbe9cc.png)
+[Contexto 4](../../assets/originals/19862d08df48fd9fad53314a763a4680a06191a7d7eb6e2fd892c632278da256.png)
+[Contexto 5](../../assets/originals/2b362a711c8cd287f9173b9b3fb6943e25d3d5b2e0fe2fea3ae54ec4351702bd.png)
+[Contexto 6](../../assets/originals/04ac383586caa4bafb652483705fc378d8c3bf9df95d045cda4577da9f9020a4.png)
+[Contexto 7](../../assets/originals/47a0d5f6f657671c383354c13c15563aa642130f29dd006f37c92a55114b4527.png)
+[Contexto 8](../../assets/originals/e8ec743755f2513b85eaa2a9905b06c875d24ba0751832cc44aa4b9209c62f72.png)
+
+## Bloco 293
+
+[Imagem de contexto](../../assets/originals/d9c1f7319c29b6dcd7a19bd4555e51f56c3543cc7bffd49059cfb295cc54f03e.png)
+
+```text
+María, [2026.12.23 13:25]
+[ Foto ]
+
+Carlos Leituga, [2026.12.23 13:27]
+@filipe @anapimpao
+Número da sorte de hoje:  616638 
+
+Número da sorte especial de hoje: xx.38=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Carlos Leituga, [2026.12.23 13:28]
+Quem recolheu o premio com finalidade de .38 mande um print ao gestor que vai receber 10usdt
+
+Lopes, [2026.12.23 13:29]
+[ Foto ]
+
+Lopes, [2026.12.23 13:29]
+partilhado
+
+Alexandra Joaquim, [2026.12.23 13:29]
+[ Foto ]
+
+joao Dakosta, [2026.12.23 13:29]
+[ Foto ]
+
+joao Dakosta, [2026.12.23 13:29]
+[ Vídeo ]
+
+rodrigues, [2026.12.23 13:29]
+A mim deu me esgotado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7bf911a4e5a641d6b5719e153daa8b35c1f43b4bd2c4cbf7d4094e774a03bf6f.png)
+[Contexto 2](../../assets/originals/3f2075a64a4573c7a51edf7f317496103c63159fbf65625757fa4701bf257cbc.png)
+[Contexto 3](../../assets/originals/e06adc7bbf867e34345bf2c606912c1059c7014d25111a5eb31266967ed6ffeb.png)
+[Contexto 4](../../assets/originals/1c90b6c769e29daa35a6fb2445d558e37a90d6fe8f5d72d07b75be43f11940c6.png)
+[Contexto 5](../../assets/originals/7befc8a425b33b928dc89ceaaa2abbd3e85476df7ad2ab3b231422e1dc3137c1.png)
+[Contexto 6](../../assets/originals/2c111befa80221f57e735bc657fc0b94d5cafe781137dc2b17f3218544d5888e.png)
+[Contexto 7](../../assets/originals/6d68e9b939b52050f0b7629592d4270ec69b55ab3f88052a755c3ca3f1c5582a.png)
+[Contexto 8](../../assets/originals/d9c1f7319c29b6dcd7a19bd4555e51f56c3543cc7bffd49059cfb295cc54f03e.png)
+
