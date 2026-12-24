@@ -6726,3 +6726,194 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/db58c39b4e14f61fadf0415731e32ebc8740ab2628898e80ebfa5405a67070cd.png)
 [Contexto 8](../../assets/originals/57fdd0448d36d33d372df7822e1ca01869a94a93081266c6f93ee6bbaaa80df4.png)
 
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/175b4db7966bf9958df02db65e6d2d1ee53f02ffe0133c73573b7aaa5c8c5aa7.png)
+
+```text
+Sílvia Diogo, [2026.12.23 12:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 12:50]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Sílvia Diogo, [2026.12.23 12:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 12:50]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 12 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Sílvia Diogo, [2026.12.23 12:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 12:50]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Simon Gerard, [2026.12.23 12:54]
+bom dia
+
+Rutinha, [2026.12.23 12:55]
+Bom dia
+
+TIMI, [2026.12.23 13:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57fdd0448d36d33d372df7822e1ca01869a94a93081266c6f93ee6bbaaa80df4.png)
+[Contexto 2](../../assets/originals/5bebfd11a02ff9aa8cc0a820f7442d5fb801b6ba3837293c8c6e2d0aef2c4635.png)
+[Contexto 3](../../assets/originals/4dfa59a1098bc8b080aafae16e07cadd28c48e89332a9c4c9fd4603d98c9d3bc.png)
+[Contexto 4](../../assets/originals/a83f1e1c74fe81fe2b5d5532b1a1aea83e55c2108942c20a3485f78be222894d.png)
+[Contexto 5](../../assets/originals/addff00a70647c8aae3b219d3ff6c43e30387c7f29329b94a114be1ddae821eb.png)
+[Contexto 6](../../assets/originals/ac0298180f3d2716f37ad0e567bea08310312a07bade7984ca10372733c9745f.png)
+[Contexto 7](../../assets/originals/1b1f4a95f0e151560a5ac8867ba5c9a69dcfded5c74c0e24dbfeac03a725b8b2.png)
+[Contexto 8](../../assets/originals/175b4db7966bf9958df02db65e6d2d1ee53f02ffe0133c73573b7aaa5c8c5aa7.png)
+
+## Bloco 129
+
+[Imagem de contexto](../../assets/originals/6ea6bc305bd9821cb36b8c136bdb163782c732f8c2e007c3e37e97392df5c8fc.png)
+
+```text
+Sílvia Diogo, [2026.12.23 12:48]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 12:49]
+Bem vindo 🙏💪👏
+Boas festas 🎄🧑‍🎄
+
+Sílvia Diogo, [2026.12.23 12:50]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+Sílvia Diogo, [2026.12.23 12:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 12:50]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 12:50]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/175b4db7966bf9958df02db65e6d2d1ee53f02ffe0133c73573b7aaa5c8c5aa7.png)
+[Contexto 2](../../assets/originals/78e0e9f58e574adc9560eadc213792075a9af8ff148d0e64642b1dd5add2fef8.png)
+[Contexto 3](../../assets/originals/fda8cc914cda7b6fce280a51904c4d4b831ef6e22fc824fbb7262fa57818a4c2.png)
+[Contexto 4](../../assets/originals/6681f1bf2e00cc7b978a52f7cd15904ea8bc538ad2e8b065185816368cd64aac.png)
+[Contexto 5](../../assets/originals/8a147ea9baef50674e439e6ec758662c73b2c7be363a67d9bcc26ed9171f6bd5.png)
+[Contexto 6](../../assets/originals/cb91513cf1adda5b650bf5c0a6c651eaa0ba4da98f8de12bc05db15d1fd5f8d9.png)
+[Contexto 7](../../assets/originals/b3a917ce643da3ba8f04d25131badaf655dff139efd9215decf75c99a266f01f.png)
+[Contexto 8](../../assets/originals/6ea6bc305bd9821cb36b8c136bdb163782c732f8c2e007c3e37e97392df5c8fc.png)
+
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/a8623b4936f68ce978479311466acbb2d0e02a86b7fadf89ffeba92f83daf2bb.png)
+
+```text
+Andreia, [2026.12.23 12:44]
+[ Foto ]
+
+Andreia, [2026.12.23 12:44]
+Queremos agradecer à TIMI e ao Theodore por este gesto tão bonito e especial.
+
+A oferta destas prendinhas aos elementos da equipa é muito mais do que um presente. É uma demonstração de carinho, união e reconhecimento por todos aqueles que fazem parte deste caminho.
+
+É também uma forma de nos permitir dar a conhecer esta empresa magnífica, partilhando com os nossos familiares e amigos não só estas lembranças, mas também a alegria e o orgulho de fazer parte desta equipa.
+
+Porque valorizar quem caminha connosco é também valorizar as pessoas que fazem parte da nossa vida.
+
+Obrigada, TIMI, e obrigada, Theodore, pelo apoio, pela atenção e por esta iniciativa tão especial.
+
+Um Feliz Natal para todos! ❤️🎁
+
+ACAC, [2026.12.23 12:44]
+[ Foto ]
+
+ACAC, [2026.12.23 12:44]
+O meu amigo tem o dispositivo T5, tornou-se parceiro TIMI e vai usufruir de 7 dias de rendimentos do dispositivo T6. 😊
+
+ACAC, [2026.12.23 12:46]
+[ Foto ]
+
+ACAC, [2026.12.23 12:46]
+Olá a todos, sou a ACAC. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Sílvia Diogo, [2026.12.23 12:48]
+o código saiu aqui neste grupo às 11h10
+
+Sílvia Diogo, [2026.12.23 12:48]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 12:49]
+Bem vindo 🙏💪👏
+Boas festas 🎄🧑‍🎄
+
+Sílvia Diogo, [2026.12.23 12:50]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9f899e594e3ef17dc6fd09d032f87292f2c459c6a1d951628f58d94dbbbaecf.png)
+[Contexto 2](../../assets/originals/10bf9e9e146073d4e918f3f8c01901d65aedc4c5b4ff69c1bb4ec213a2edf266.png)
+[Contexto 3](../../assets/originals/e1307ce0ce3e46cc7bbbcb0086621b7a65cd17dad8b87c253e7506878cd9ff74.png)
+[Contexto 4](../../assets/originals/2e09df35f617d704a67bb8d8f59ae1e9cc3d0942d281ed6684cfabd12b0345d8.png)
+[Contexto 5](../../assets/originals/8d0cb98fff154c4e52c8554f0bd004193e5cdedeea2db0da4a4dacdd4de4f7b6.png)
+[Contexto 6](../../assets/originals/228cb78dbaa0aabc7008c3d0ba97dec2b5f0df25eb1057bd93fe87b659394ccf.png)
+[Contexto 7](../../assets/originals/e2b802b6903e35c9952d66c1f9fe9a074ee2547af2aac7b19e300a95f78a05dd.png)
+[Contexto 8](../../assets/originals/a8623b4936f68ce978479311466acbb2d0e02a86b7fadf89ffeba92f83daf2bb.png)
+
