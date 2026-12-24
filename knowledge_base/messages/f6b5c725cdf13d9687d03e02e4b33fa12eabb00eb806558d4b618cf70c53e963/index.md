@@ -11158,3 +11158,165 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/41718f21a196f1b37c37e047976045873c8aedd2e66df9345efbaf7e12055ce0.png)
 [Contexto 8](../../assets/originals/291d00c864c6a514dd748ecfca2abc67ca19726ddccdf362e26f3c9ffdda7a28.png)
 
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/6307291fb54f4ae63c2d07dda375cb83f7982feb53b753be2bf0bff8c42a3fe4.png)
+
+```text
+TIMI, [2026.12.23 17:32]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Paulo Pereira, [2026.12.23 17:32]
+👏👏👏👏👏
+
+Paula Ferreira, [2026.12.23 17:33]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 17:33]
+[ Foto ]
+
+Bruno Rodrigues, [2026.12.23 17:34]
+[ Foto ]
+
+TIMI, [2026.12.23 17:34]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:34]
+🎉 Parabéns calorosos ao excelente parceiro Dario, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que todos tomem o Dario como exemplo, ajam proativamente, liderem a equipa a crescer em conjunto e criem com ações concretas os seus próprios resultados brilhantes!
+
+Bruno Rodrigues, [2026.12.23 17:34]
+queria agradecer ao James melhor
+
+carla, [2026.12.23 17:34]
+💪🚴‍♀️👏
+
+Bruno Rodrigues, [2026.12.23 17:34]
+pelo bônus e agora sou nível 1
+
+Bruno Rodrigues, [2026.12.23 17:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/291d00c864c6a514dd748ecfca2abc67ca19726ddccdf362e26f3c9ffdda7a28.png)
+[Contexto 2](../../assets/originals/35c8e087d7ff7b1ca6b0542d8c06c18b8f5b526402066da76cf869e1ec24a954.png)
+[Contexto 3](../../assets/originals/b86f445d9c41a2006d62296cbe7cba11cea8ad018bb55b46b23d9ecac98ad562.png)
+[Contexto 4](../../assets/originals/273dc6983927abe8d06ba7186f700c63dd620efeb1f22dfae7b17b500f2fac1d.png)
+[Contexto 5](../../assets/originals/7c1e6a6cdcaf6acf16e0874cc56ef6e26d05acaab814ac441b5ca521adf0203c.png)
+[Contexto 6](../../assets/originals/dd425c58fcac930384894e33ce5424efa20bfd982d7ef9e27fc6bdbb17b90b9f.png)
+[Contexto 7](../../assets/originals/419a8d5aa925663c15fcc5b5cd4b7f4a341202d817f59553ba26c23ae56a6f7b.png)
+[Contexto 8](../../assets/originals/6307291fb54f4ae63c2d07dda375cb83f7982feb53b753be2bf0bff8c42a3fe4.png)
+
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/649d803288f44b4d8835a73ffe53ab9b0ea0ae4b19b0246ea91e9b3b333c52f8.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Vídeo ]
+
+Francisco, [2026.12.23 17:29]
+👏🏻👏🏻
+
+Nuno Ferreira TIMI, [2026.12.23 17:31]
+obrigado
+
+TIMI, [2026.12.23 17:32]
+[ Foto ]
+
+TIMI, [2026.12.23 17:32]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Paulo Pereira, [2026.12.23 17:32]
+👏👏👏👏👏
+
+Paula Ferreira, [2026.12.23 17:33]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 17:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6307291fb54f4ae63c2d07dda375cb83f7982feb53b753be2bf0bff8c42a3fe4.png)
+[Contexto 2](../../assets/originals/4c30f44c6c3045b55398e1ff72b9742adb7c08bd5deff334dbd0d77de3b7aa0c.png)
+[Contexto 3](../../assets/originals/21ad87d8b8b5eea0ca1fa9cddd3a8dcb4e363d6007fb60544fa65d0473ce41d8.png)
+[Contexto 4](../../assets/originals/59b42b19cc1c6ff5625f22bcc4650716b9bdde27bb5f1b79628fe60f21267cf3.png)
+[Contexto 5](../../assets/originals/f6143eac955561f008bb18664fd143335b765502461c968c00f1874f5b9879ce.png)
+[Contexto 6](../../assets/originals/3d285a3c1c406f4d92b6f5521c041d048787891d4f000af70c07778a15c21277.png)
+[Contexto 7](../../assets/originals/e80e8dadc672c3ce3ac9826ff945ff45a5cd8eb3ab637693096d2bf0eaf49ff5.png)
+[Contexto 8](../../assets/originals/649d803288f44b4d8835a73ffe53ab9b0ea0ae4b19b0246ea91e9b3b333c52f8.png)
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/9682e252801e400be1455caf0bffd954f3a82e025edfef13f5f1a1d28a4e5b48.png)
+
+```text
+gela, [2026.12.23 17:22]
+Olá a todos, sou a Gela. Acabei de convidar 1 amigo para se juntar à TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Ganho desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% da comissão de convite: 202.5 USDT
+Rendimento acumulado: 607.5 USDT
+O meu amigo recebeu 7 dias de direito de utilização T6: 121x7=847 USDT
+
+Obrigada ao meu gestor pela ajuda; e obrigada à empresa TIMI.
+
+Marco, [2026.12.23 17:24]
+[ Vídeo ]
+
+Marco, [2026.12.23 17:25]
+[ Vídeo ]
+
+Marco, [2026.12.23 17:25]
+[ Vídeo ]
+
+Marco, [2026.12.23 17:25]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/649d803288f44b4d8835a73ffe53ab9b0ea0ae4b19b0246ea91e9b3b333c52f8.png)
+[Contexto 2](../../assets/originals/7d6822fce010c4017820be62780eb28a4c73c7361234ae25e2da2c11941bab5e.png)
+[Contexto 3](../../assets/originals/23e5a331bfa478343894531d37d2f631055124a22ae1728e8d1ba0ce3dfc3ec4.png)
+[Contexto 4](../../assets/originals/d93594c8bb92f29cd772e3242e79c6fa521bcf42587af8bf10d190d58d6c3721.png)
+[Contexto 5](../../assets/originals/c666dd0ef4351f1bc47bdeb3fc3a0a26d83c6dcae58c83ec83560c5c966b6394.png)
+[Contexto 6](../../assets/originals/c387739f67bfc608c86a9ac273fdb36fcf2b38615e49b5c434e6c35a640e1d55.png)
+[Contexto 7](../../assets/originals/67257815ee3a52edc4d0f339728b9e89606ff98e3cf794fa14dcaace6d61c91e.png)
+[Contexto 8](../../assets/originals/9682e252801e400be1455caf0bffd954f3a82e025edfef13f5f1a1d28a4e5b48.png)
+
