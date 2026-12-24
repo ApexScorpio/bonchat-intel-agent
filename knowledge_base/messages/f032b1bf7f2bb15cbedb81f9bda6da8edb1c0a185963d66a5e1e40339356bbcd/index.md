@@ -1540,3 +1540,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/554ea68fe50dc7b3a7bccef2e5cfe3b158fee49de7f1c40d2f84dbe5caa3301b.png)
 [Contexto 8](../../assets/originals/7da1e1c342450c1fc1e579d892b39b49477aeca7923c22e692a0b0da5a341289.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/e5f6ff6ddc978817ae47053b2eb4dde5603bbdb8760c17fe55dc42a4ef2dab41.png)
+
+```text
+MORETTO, [2026.12.23 20:53]
+Creio que hoje teremos nossa confraternização da TIMI com a equipe
+
+Martim, [2026.12.23 20:53]
+[ Foto ]
+
+Leonardo, [2026.12.23 20:53]
+Queria perguntar: quantas candidaturas pode cada parceiro apresentar no máximo? Também gostaria de candidatar-me a 30.
+
+Odália, [2026.12.23 20:53]
+Hoje são muitos presentes
+
+Carlos, [2026.12.23 20:53]
+Todos a partilhar os presentes de Natal que cada um preparou.
+
+Regivaldo, [2026.12.23 20:54]
+E verdade Theodore o agradecimento a Jesus Cristo
+
+maria quintinhas, [2026.12.23 20:54]
+bom natal pra todos que deus vos abençoe  todos merecem
+
+Odália, [2026.12.23 20:54]
+Queria saber disto, tinha feito alguma lembrança
+
+barata, [2026.12.23 20:54]
+Obrigada
+
+Marta, [2026.12.23 20:54]
+Também gostaria de participar. Posso candidatar-me a 20?
+
+Laura Melo, [2026.12.23 20:54]
+Obrigada, boa noite 😘 feliz natal 🎄
+
+Patrícia, [2026.12.23 20:54]
+[ Foto ]
+
+Regivaldo, [2026.12.23 20:54]
+que temos conhecido uma empresa excelente
+
+Angelo, [2026.12.23 20:54]
+presente
+
+Pereira, [2026.12.23 20:55]
+[ Foto ]
+
+RBP, [2026.12.23 20:55]
+Quero deixar um agradecimento especial ao Diretor Jonathan por tudo aquilo que nos proporciona e pelos ganhos que, para além de nos trazerem mais oportunidades, contribuem para uma vida melhor e mais tranquila junto das nossas famílias. É muito mais do que um benefício financeiro, é a possibilidade de proporcionar mais qualidade de vida a quem mais amamos.
+
+Uma palavra também de enorme gratidão à TIMI por existir e por nos permitir fazer parte deste projeto.
+
+Da nossa parte, fica o compromisso de darmos sempre o máximo, com dedicação, união e empenho, para que a TIMI continue a evoluir, a crescer e a conquistar cada vez mais espaço no mercado, atraindo novos parceiros e levando o nome da TIMI cada vez mais longe, por Portugal e pelo mundo fora!
+
+Juntos, somos parte deste crescimento. Que este seja apenas o começo de um caminho de ainda mais sucesso e prosperidade!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7da1e1c342450c1fc1e579d892b39b49477aeca7923c22e692a0b0da5a341289.png)
+[Contexto 2](../../assets/originals/553b827dafb868c22ea7bd84d77497ad3caafab8817ff7e22a956a4d03df21c2.png)
+[Contexto 3](../../assets/originals/7116b0412c787903440dce6fd6c131fc7813fc2e1e374f16ac173b03ab9ea822.png)
+[Contexto 4](../../assets/originals/01ac1cb611923a259c813acca0f02357009cde354f79d805702b8cfa09ade6c6.png)
+[Contexto 5](../../assets/originals/bc2abb88073d2450852bad5e96ae9dd3ac6541bce0e8e3d0197424e66b1dae29.png)
+[Contexto 6](../../assets/originals/032538fbe86cac045ce4bbc72a630e03b7685b5b9755157926281fc7ca667a54.png)
+[Contexto 7](../../assets/originals/520663ba8c72f39fb9c6b5d540c3f50c0248402a32cb78f674234bd0957b5e34.png)
+[Contexto 8](../../assets/originals/e5f6ff6ddc978817ae47053b2eb4dde5603bbdb8760c17fe55dc42a4ef2dab41.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/79d8d53493921f6a049ede2bf324a5c3f05792463fd3f39daa858df9b49aa5df.png)
+
+```text
+Martim, [2026.12.23 20:52]
+[ Foto ]
+
+Ncono, [2026.12.23 20:52]
+Eu também vou oferecer dinheiro
+
+Vitorino, [2026.12.23 20:52]
+[ Foto ]
+
+Carlos, [2026.12.23 20:53]
+[ Foto ]
+
+Ncono, [2026.12.23 20:53]
+aos que necessitam
+
+Fernando, [2026.12.23 20:53]
+Feliz Natal, Família Timi.  Gostaria de lembrar que todos devemos agradecer ao Dono da festa, Jesus Cristo, que,  com certeza, olha por nós e nos ajuda no nosso crescimento na Timi. Abraço a todos.
+
+MORETTO, [2026.12.23 20:53]
+Creio que hoje teremos nossa confraternização da TIMI com a equipe
+
+Martim, [2026.12.23 20:53]
+[ Foto ]
+
+Leonardo, [2026.12.23 20:53]
+Queria perguntar: quantas candidaturas pode cada parceiro apresentar no máximo? Também gostaria de candidatar-me a 30.
+
+Odália, [2026.12.23 20:53]
+Hoje são muitos presentes
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df0de4fef17f536ad02c5e2823275ddb6a9022a98bfa1f00f3ee685560b66f1c.png)
+[Contexto 2](../../assets/originals/ecd2f858e8c197abf2b3eb23b0c890418b0313ba911a32939c6c7d914dbf565b.png)
+[Contexto 3](../../assets/originals/c29c7e8e8b3ee10c6e244c78749bc6bd5d68b180e290724d30d9e174ce8ec04f.png)
+[Contexto 4](../../assets/originals/4a98e7bac28b372dac26c67cd640c62fe27d6135aa178dc7bee93ee97fd03c85.png)
+[Contexto 5](../../assets/originals/d2acd420ef23794f207f08f765ad9acbe0bc8f89d969fc1e66c4d3aa83affdff.png)
+[Contexto 6](../../assets/originals/4ddeaa0f16f09e62d57f557285865926166c27435c6e9f6b882d4948c3d75e1d.png)
+[Contexto 7](../../assets/originals/e92c793d89d60a055951f742e328162f6612e5b52797b6f657726cf2d955af97.png)
+[Contexto 8](../../assets/originals/79d8d53493921f6a049ede2bf324a5c3f05792463fd3f39daa858df9b49aa5df.png)
+
