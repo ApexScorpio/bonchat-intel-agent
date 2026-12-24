@@ -15692,3 +15692,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b9a92bd4ac405fe0d7f3c84ebb66a9cd6bae62d1512990b6635a59e711a09d53.png)
 [Contexto 8](../../assets/originals/3fc0653ac6361b036f47cd801f42a3210b9f1f39a565bfd058411173efeae636.png)
 
+## Bloco 285
+
+[Imagem de contexto](../../assets/originals/b1feb6697144b2181fdeb80fcdf669927218545377ba202970223925f93ecc54.png)
+
+```text
+TIMI, [2026.12.23 13:44]
+[ Foto ]
+
+TIMI, [2026.12.23 13:44]
+🎉 O Natal está quase a chegar, e a TIMI incentiva todos os parceiros a participar ativamente na atividade de oferta de presentes natalícios, enviando votos sinceros aos amigos.
+
+💝 Podem comunicar ao vosso gestor o vosso plano de oferta de presentes; depois de obterem aprovação, já podem comprar os presentes de Natal de acordo com o plano aprovado.
+
+🌟 Vamos transmitir carinho com ações concretas e, ao mesmo tempo que fortalecemos as amizades, dar a conhecer a cultura empresarial da TIMI a mais amigos!
+
+María, [2026.12.23 13:47]
+[ Vídeo ]
+
+María, [2026.12.23 13:48]
+[ Vídeo ]
+
+pnoqq, [2026.12.23 13:51]
+[ Foto ]
+
+pnoqq, [2026.12.23 13:51]
+[ Foto ]
+
+Lisley Silva, [2026.12.23 13:52]
+[ Foto ]
+
+pnoqq, [2026.12.23 13:52]
+Olá a todos, sou a pnoqq. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Lisley Silva, [2026.12.23 13:52]
+@james
+
+Loff Barbosa, [2026.12.23 13:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3fc0653ac6361b036f47cd801f42a3210b9f1f39a565bfd058411173efeae636.png)
+[Contexto 2](../../assets/originals/d38bc342ab7556821c22f39928791223faf1adebf9c32f119a870e0c102a544f.png)
+[Contexto 3](../../assets/originals/79e491410ad421a140fb45ea8e344febd9132a7fb5fbef2925476a1b9cc92982.png)
+[Contexto 4](../../assets/originals/cef316d6424a0724cf4ab212306b16a315ce3eb5a4b15873d988f36cab4d404c.png)
+[Contexto 5](../../assets/originals/f43fcbbf326b53433684f7fc0d9cb6a9a92767f95c11fe3d8e0d96e1e8c2595c.png)
+[Contexto 6](../../assets/originals/6de69f41e1fe06bcc5b0e69197bc55f8c2f30622b17bda0248ba9afbea849337.png)
+[Contexto 7](../../assets/originals/1e9a35f293d77e3b5b94116bbe6cbdbd250449fd09e8043d64e0315ee769f0be.png)
+[Contexto 8](../../assets/originals/b1feb6697144b2181fdeb80fcdf669927218545377ba202970223925f93ecc54.png)
+
+## Bloco 286
+
+[Imagem de contexto](../../assets/originals/0624e38c476c7468c1ab435589607cc27ed6d923bb129d7f18a0f19830d48657.png)
+
+```text
+TIMI, [2026.12.23 13:44]
+[ Foto ]
+
+TIMI, [2026.12.23 13:44]
+[ Foto ]
+
+TIMI, [2026.12.23 13:44]
+[ Foto ]
+
+TIMI, [2026.12.23 13:44]
+[ Foto ]
+
+TIMI, [2026.12.23 13:44]
+🎉 O Natal está quase a chegar, e a TIMI incentiva todos os parceiros a participar ativamente na atividade de oferta de presentes natalícios, enviando votos sinceros aos amigos.
+
+💝 Podem comunicar ao vosso gestor o vosso plano de oferta de presentes; depois de obterem aprovação, já podem comprar os presentes de Natal de acordo com o plano aprovado.
+
+🌟 Vamos transmitir carinho com ações concretas e, ao mesmo tempo que fortalecemos as amizades, dar a conhecer a cultura empresarial da TIMI a mais amigos!
+
+María, [2026.12.23 13:47]
+[ Vídeo ]
+
+María, [2026.12.23 13:48]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b1feb6697144b2181fdeb80fcdf669927218545377ba202970223925f93ecc54.png)
+[Contexto 2](../../assets/originals/9f2ce84c56273241fc6f0629b3441b1355563be9793b24e063dbfb7918960a55.png)
+[Contexto 3](../../assets/originals/6e7ef05e8ddb660aea134def87499a24cfe11f2da23c4675f19d5fa6126e7361.png)
+[Contexto 4](../../assets/originals/ac76db310d6c3c3f0709632c344ec6b1789fa4c9e53935e580f3832fd0336218.png)
+[Contexto 5](../../assets/originals/7d09b2d1e4812630f17b1968d5343335c543d777ee1611b01704e8070fa896e9.png)
+[Contexto 6](../../assets/originals/0ffb59d3ec77f041ec537d9e3e2b6671c9603ade6b82a889dc797057a33a7afa.png)
+[Contexto 7](../../assets/originals/3ca7432ceb273e90799484ce2a60c386aaebf2032e9cf4eed1920bfcb1328c42.png)
+[Contexto 8](../../assets/originals/0624e38c476c7468c1ab435589607cc27ed6d923bb129d7f18a0f19830d48657.png)
+
+## Bloco 287
+
+[Imagem de contexto](../../assets/originals/9990da0e64e160f0cc25c6c7f3ecdd30379338a57f471a3169eab4a8009a6c94.png)
+
+```text
+TIMI, [2026.12.23 13:42]
+[ Vídeo ]
+
+TIMI, [2026.12.23 13:42]
+🎉🎉🎉 Parabéns à excelente parceira Marisa, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5!
+
+Esperamos que mais parceiros tomem a Marisa como exemplo, aprendam ativamente, melhorem as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e criem com ações concretas resultados ainda mais excelentes! 🚀
+
+Infinity, [2026.12.23 13:43]
+Boa tarde Gente linda.
+Por exemplo hoje era o 38
+Não esquecer que caso tenham o número da Sorte, é enviar em menos de 3h, caso contrário já não consegue obter o benefício $.
+Não tem haver com a resposta do agente ele até pode responder 5h depois, o importante é terem enviado antes das 3h
+Como funciona exactamente:
+EXEMPLO:
+Vamos supor que o número da sorte especial de hoje: xx.88=10 USDT se o valor do teu bonus terminar em 0,88 ou 1,88 tens direito a receber 10 USDT
+Às vezes é o último número, por exemplo 8 e tens 5usdt ou 3usdt, depende do que tiver escrito.
+O valor atribuído, acresce ao valor já ganho no cupão.
+Relativamente a ser os 2 últimos números e o ultimo numero tem que estar a informação juntamente com o código.
+Vou explicar melhor.
+Às vezes é os 2 últimos
+outras é 2 últimos e o ultimo
+outras só o ultimo.
+ok?
+Os valores diferem também, nas essa informação está sempre no texto com o código.
+Qualquer dúvida, disponham.
+Volto a frisar, atenção que tens ate 3 horas para reclamares o teu premio junto do teu gestor.
+Bjs
+👍🏻😉😘
+
+TIMI, [2026.12.23 13:44]
+[ Foto ]
+
+TIMI, [2026.12.23 13:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0829b55937d001697f7dfad644442dc9d75f49bf19fbe3f322b2aa2dfe16b10d.png)
+[Contexto 2](../../assets/originals/253715255a77ec7675ee4ed65f033b60572493a0e310c3ce046fdc236b8069be.png)
+[Contexto 3](../../assets/originals/10eb1ad5aa9f3ac142fd237aedad984c57590c1df20779e6bcc6d30d9c8045ea.png)
+[Contexto 4](../../assets/originals/e4f5b81f100d7c3afe05d23b95175a0b9c3b5148850a027293e8ce19a0d8b12c.png)
+[Contexto 5](../../assets/originals/2b1b8e3a858df9276fa3a6fd8dad85c31ecfa090e98f59ebe9260a51ea7624b6.png)
+[Contexto 6](../../assets/originals/35adaf129b9937679bcbdb1a2c634f60c14fae8bac4be184c340fdbeaaba2f0d.png)
+[Contexto 7](../../assets/originals/fc8539f4cb5430a8c96cc1dc933a391bead5761c6f02835b1002a747043bf3c7.png)
+[Contexto 8](../../assets/originals/9990da0e64e160f0cc25c6c7f3ecdd30379338a57f471a3169eab4a8009a6c94.png)
+
