@@ -18853,3 +18853,110 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/210d2b4b2b56f0ec7cef47d07ab290cc84776b10679af63d5d954a4a86edaa03.png)
 [Contexto 8](../../assets/originals/84ba24fd00bf427b20be62ef8259ac739de07733fc899dcb2f48ba98399cb137.png)
 
+## Bloco 345
+
+[Imagem de contexto](../../assets/originals/edacb56ed1d8c153c2ee62f53f4de97cb8970897a5b9291c3b5a85133beb8a8b.png)
+
+```text
+Iacuba, [2026.12.23 12:17]
+Bomdia Alguém pode me ajudar com código d hoje
+
+Iacuba, [2026.12.23 12:17]
+?
+
+Ana Petrucci, [2026.12.23 12:17]
+[ Foto ]
+
+Susana Neto, [2026.12.23 12:18]
+Nova Lista, Novo Horizonte — Uma música motivadora e encorajadora dedicada a todas as pessoas que trabalham (ou já trabalharam) em marketing de rede / multinível e que, um dia, sentiram que o negócio tinha travado quando a lista de amigos e família chegou ao fim.
+
+A lista pessoal esgota-se, mas o teu sonho não tem de acabar aí. Este tema é um convite a abrir horizontes, sair do quadrado, criar uma lista nova com pessoas diferentes e encarar cada "não" como parte natural do caminho até ao próximo "sim" — porque quanto mais procuras e conversas, mais perto ficas de quem realmente está à procura de uma mudança.
+
+https://youtu.be/gNDhqV14yxc?is=eftKQ5ux2hAcPglp
+
+isac dantas, [2026.12.23 12:21]
+[ Foto ]
+
+costa, [2026.12.23 12:23]
+Bacana , bem interessante 👏👏
+
+vanessa, [2026.12.23 12:23]
+🤝🤗🤗
+
+TIMI, [2026.12.23 12:24]
+[ Foto ]
+
+TIMI, [2026.12.23 12:24]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Sol, [2026.12.23 12:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/84ba24fd00bf427b20be62ef8259ac739de07733fc899dcb2f48ba98399cb137.png)
+[Contexto 2](../../assets/originals/97fa81fcfdce9e283fe7fca130d393fa87f78340f1190dea0b0c295c8cffed4a.png)
+[Contexto 3](../../assets/originals/929cd0dce6f6d35d4ff38a752bbdcdc780a4d60c4c2c160c451c8424e3f7c6c6.png)
+[Contexto 4](../../assets/originals/f084c31de013d8d55983c805e8f81a6adba7cc7d55ab0c6de4eb93af89c0a5cd.png)
+[Contexto 5](../../assets/originals/948cda3efed308443f60204bd4476e35bce312851e820da7b7a047e15efa828b.png)
+[Contexto 6](../../assets/originals/c08d68f05da222057868c362bad1b0c4af9006fc4e459c7d6b0b63b95ac536ca.png)
+[Contexto 7](../../assets/originals/1c25471d3ec1d742ad16a022d9d0718b52c97d6f1c5713559db6040e745d322d.png)
+[Contexto 8](../../assets/originals/edacb56ed1d8c153c2ee62f53f4de97cb8970897a5b9291c3b5a85133beb8a8b.png)
+
+## Bloco 346
+
+[Imagem de contexto](../../assets/originals/2bf56b467ca6c3dfc5b3ee5dec046281bfd34fc62d52c6ee91f69135cd036940.png)
+
+```text
+María, [2026.12.23 12:14]
+[ Foto ]
+
+María, [2026.12.23 12:15]
+[ Foto ]
+
+macedo, [2026.12.23 12:15]
+oferta do james pela terminação  de ontem  obrigado
+
+María, [2026.12.23 12:15]
+Já preparei presentes de Natal para os meus amigos e aproveito para falar com eles sobre a TIMI
+
+Victor De Avila, [2026.12.23 12:15]
+[ Foto ]
+
+Joana Assistente, [2026.12.23 12:16]
+👏👏👏😍😍😍😍
+
+Iacuba, [2026.12.23 12:17]
+Bomdia Alguém pode me ajudar com código d hoje
+
+Iacuba, [2026.12.23 12:17]
+?
+
+Ana Petrucci, [2026.12.23 12:17]
+[ Foto ]
+
+Susana Neto, [2026.12.23 12:18]
+Nova Lista, Novo Horizonte — Uma música motivadora e encorajadora dedicada a todas as pessoas que trabalham (ou já trabalharam) em marketing de rede / multinível e que, um dia, sentiram que o negócio tinha travado quando a lista de amigos e família chegou ao fim.
+
+A lista pessoal esgota-se, mas o teu sonho não tem de acabar aí. Este tema é um convite a abrir horizontes, sair do quadrado, criar uma lista nova com pessoas diferentes e encarar cada "não" como parte natural do caminho até ao próximo "sim" — porque quanto mais procuras e conversas, mais perto ficas de quem realmente está à procura de uma mudança.
+
+https://youtu.be/gNDhqV14yxc?is=eftKQ5ux2hAcPglp
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/edacb56ed1d8c153c2ee62f53f4de97cb8970897a5b9291c3b5a85133beb8a8b.png)
+[Contexto 2](../../assets/originals/3a97fb8daa1bafdc05ae36d198f8a82978f66da2233808f49fe903aff2134fbf.png)
+[Contexto 3](../../assets/originals/c41c53b562eff20de1bc34c09aa50f2e30bb010e46336a2a787e29506674072a.png)
+[Contexto 4](../../assets/originals/c813d17468c8fec5341ede6ea3b58043f0e0614a45172e26d1223b2b45d1efb8.png)
+[Contexto 5](../../assets/originals/e67c84edf5994bd5580066fbc9c891f4d9a237246e70900044d22ced83bcd6fd.png)
+[Contexto 6](../../assets/originals/85f8c486b8448f7b99133d2659ec27c7365ec4eef7d7808625a12c5d6dc5888c.png)
+[Contexto 7](../../assets/originals/c1dff549473565172b5abc373570879aeb25c90193b6761421784eb4ec0cfd27.png)
+[Contexto 8](../../assets/originals/2bf56b467ca6c3dfc5b3ee5dec046281bfd34fc62d52c6ee91f69135cd036940.png)
+
