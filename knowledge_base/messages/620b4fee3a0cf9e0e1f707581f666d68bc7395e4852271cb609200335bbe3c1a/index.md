@@ -16328,3 +16328,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e7ea688ec8cc0a848ba60b7deefc581798fa025ab23a6f96557a4a819c7e8df2.png)
 [Contexto 8](../../assets/originals/e0095b3703dd84aefa14292ed4ac819902be0b06bd6306f5d47f4e4152b5dae6.png)
 
+## Bloco 298
+
+[Imagem de contexto](../../assets/originals/254e7e52b9ad22781b3faf0ec9a7df4876c662e7c6ca7af08f1be9e4bdfa9202.png)
+
+```text
+Almeida, [2026.12.23 13:19]
+[ Foto ]
+
+Simoes1974, [2026.12.23 13:19]
+[ Arquivo : Screenshot_20261223_131832_Facebook.jpg ]
+
+Irailde, [2026.12.23 13:19]
+cd o codigo?
+
+Jessica, [2026.12.23 13:19]
+[ Foto ]
+
+Simoes1974, [2026.12.23 13:19]
+[ Foto ]
+
+Lorena, [2026.12.23 13:19]
+616638
+
+Lisley Silva, [2026.12.23 13:19]
+[ Foto ]
+
+Jessica, [2026.12.23 13:19]
+0.42.
+Obrigada TImi
+
+Simoes1974, [2026.12.23 13:19]
+[ Arquivo : Screenshot_20261223_131832_Facebook.jpg ]
+
+alan, [2026.12.23 13:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51366da99634953d4bba6748a359a3cd1d058a4961bd2e1746bda0f1ecebd6c8.png)
+[Contexto 2](../../assets/originals/0980ec8a329f26cc7a974db1eebf251dd5c4c33aa3a19e79e66372cc7d6c36a2.png)
+[Contexto 3](../../assets/originals/06df13f95127282d7202ee3db684386d3353bee5e4447d9254ba8103738a09d3.png)
+[Contexto 4](../../assets/originals/fd76965db1c93a7d6d8d853f16c0ea8e76f9b94cca5197a6b1c636932de153f7.png)
+[Contexto 5](../../assets/originals/4c98408d47314451c6fca53fad8af77ec38dbe03365bc5790412707332e8d0a7.png)
+[Contexto 6](../../assets/originals/dea9ab0c9a62b5c675d7124733317c6e1ef56db35c401c76866fd7b3c0364d4f.png)
+[Contexto 7](../../assets/originals/cc94b157a3f1f51dc6e61ef58b43961fda2f8c7604be655102aec3b499da6563.png)
+[Contexto 8](../../assets/originals/254e7e52b9ad22781b3faf0ec9a7df4876c662e7c6ca7af08f1be9e4bdfa9202.png)
+
+## Bloco 299
+
+[Imagem de contexto](../../assets/originals/2f03ff98141c850216028ed6d48edc8d6d83afa48bba945eb4743f9395ed1856.png)
+
+```text
+tathy, [2026.12.23 13:19]
+[ Foto ]
+
+melo, [2026.12.23 13:19]
+[ Foto ]
+
+Silvia, [2026.12.23 13:19]
+[ Foto ]
+
+Almeida, [2026.12.23 13:19]
+[ Foto ]
+
+Simoes1974, [2026.12.23 13:19]
+[ Arquivo : Screenshot_20261223_131832_Facebook.jpg ]
+
+Irailde, [2026.12.23 13:19]
+cd o codigo?
+
+Jessica, [2026.12.23 13:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/254e7e52b9ad22781b3faf0ec9a7df4876c662e7c6ca7af08f1be9e4bdfa9202.png)
+[Contexto 2](../../assets/originals/bfb3e87e45a6ea9a01b3dc8714513dd333dd6345e5dd643bd664f65c9f9757c4.png)
+[Contexto 3](../../assets/originals/53729a71f308a151d6f88c97316ade74a72897fb054845bfd36ef5863ffa082f.png)
+[Contexto 4](../../assets/originals/96610b579c58226c0cc1e0f457e992c02f1d4b07510f2bef96a967c955fe1537.png)
+[Contexto 5](../../assets/originals/86f33091d2e37cfefe81ea0364daf61342ef772e345391dd6c2e3872e92d7b4d.png)
+[Contexto 6](../../assets/originals/f7fe0043d4d3ca3fae576569b522ac6f890e445a8b920266d4499d22b1072428.png)
+[Contexto 7](../../assets/originals/dedc2421eb63aa4152d17d33bc9415089e81f6658c7b797ccb28ee6524a2a768.png)
+[Contexto 8](../../assets/originals/2f03ff98141c850216028ed6d48edc8d6d83afa48bba945eb4743f9395ed1856.png)
+
