@@ -1811,3 +1811,141 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5378358c8bd6ef15c4f7e021010422d2da9e3299f641c79ae4cf70ca04b65060.png)
 [Contexto 8](../../assets/originals/bcdce77c0aaaa592239621e8024f7e4f825af062b145fff4c38e044bbb1195d4.png)
 
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/53b4417dd976457e7dc838293324d35d948613e55eaddaea4aedd38e57f0817e.png)
+
+```text
+Aline, [2026.12.23 17:07]
+[ Foto ]
+
+Aline, [2026.12.23 17:07]
+[ Foto ]
+
+Aline, [2026.12.23 17:07]
+[ Foto ]
+
+Aline, [2026.12.23 17:07]
+[ Foto ]
+
+Aline, [2026.12.23 17:07]
+[ Foto ]
+
+Aline, [2026.12.23 17:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bcdce77c0aaaa592239621e8024f7e4f825af062b145fff4c38e044bbb1195d4.png)
+[Contexto 2](../../assets/originals/da4d8926adcf289418591c43225a7c871e96525ed4a7dc149771c869469aeb8e.png)
+[Contexto 3](../../assets/originals/18a445967f5f32c2dabfa7ff9d26f45738b1f7b84380d54239516f991cf50962.png)
+[Contexto 4](../../assets/originals/8098a7f3e10c27cf18d980b13c5dda5246a6f9c8a4de0ef639066b74a63800de.png)
+[Contexto 5](../../assets/originals/527bab8df2d5a126b1ad2c1b5c9e8c460145b6641c0f2ded16e44682f23a2e94.png)
+[Contexto 6](../../assets/originals/466592cd2d3a56bccaed3ebabf25e8b9cbf43e4351397c43efcb43871bedd03f.png)
+[Contexto 7](../../assets/originals/a0dc4adb56f37a69f9508e931aaaa38d230c4ad24fbc64c9ae4eff12cfd9291c.png)
+[Contexto 8](../../assets/originals/53b4417dd976457e7dc838293324d35d948613e55eaddaea4aedd38e57f0817e.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/33a39ef2fa6a230d18e21c68b96a2fb8041402d047e72fdc41224ed271297d80.png)
+
+```text
+Aline, [2026.12.23 17:07]
+[ Vídeo ]
+
+Aline, [2026.12.23 17:07]
+[ Foto ]
+
+Aline, [2026.12.23 17:07]
+[ Foto ]
+
+Aline, [2026.12.23 17:07]
+[ Foto ]
+
+Aline, [2026.12.23 17:07]
+[ Foto ]
+
+Aline, [2026.12.23 17:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/53b4417dd976457e7dc838293324d35d948613e55eaddaea4aedd38e57f0817e.png)
+[Contexto 2](../../assets/originals/7c3bd30dab72887fd6912a207c8f58d0e3973c28b1c401042ac6b12af33ae997.png)
+[Contexto 3](../../assets/originals/8374570549b662a65dc0036e879b07df77b21cd4817c344f14de69eb2673643e.png)
+[Contexto 4](../../assets/originals/2e608127e1a6f10bce229a3630cca5cd5762b1c53019643796bd81c319358509.png)
+[Contexto 5](../../assets/originals/0bdc2c8b62bdaba5fbc337ce2977fe554844e11a3c7c809316301a18d60dcd23.png)
+[Contexto 6](../../assets/originals/a0c51d1a75690a81464c4f4ebff3e2fa3871a54aa89d35aa74c4f85a459314ff.png)
+[Contexto 7](../../assets/originals/8fecbbef598e39121a033d6984c06158a5d20acf65e06b6c115862ed3947123e.png)
+[Contexto 8](../../assets/originals/33a39ef2fa6a230d18e21c68b96a2fb8041402d047e72fdc41224ed271297d80.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/34996f8b2eb18b219fe37e82098c13bab50ad0ae073a9a5f0e936925acb540d4.png)
+
+```text
+Arsénia Brandão, [2026.12.23 14:34]
+[ Foto ]
+
+Arsénia Brandão, [2026.12.23 14:34]
+O meu primeiro levantamento na timi,obrigada ao meu gestor Theodore.
+
+Alberto, [2026.12.23 14:48]
+parabéns, que  venham muitos mais , boa sorte
+
+Elsa, [2026.12.23 14:53]
+Olá a todos! Sou a Elsa.
+
+Hoje, consegui ajudar o meu colega de equipa Alisya a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+TIMI, [2026.12.23 15:29]
+[ Foto ]
+
+TIMI, [2026.12.23 15:29]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Junior Almeida, [2026.12.23 15:59]
+Que dia será? Quero enviar alguns amigos que moram na minha cidade natal Londrina
+
+Junior Almeida, [2026.12.23 16:00]
+Acabei de ver a imagem
+
+Elaine, [2026.12.23 16:06]
+Alexey, veja minha mensagem no privado, para finalizar a compra do dispositivo T3.
+
+QUIMBERTO, [2026.12.23 17:06]
+Olá a todos! Sou a Quimberto.
+
+Hoje, consegui ajudar o meu colega de equipa João a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Aline, [2026.12.23 17:07]
+[ Vídeo ]
+
+Aline, [2026.12.23 17:07]
+[ Foto ]
+
+Aline, [2026.12.23 17:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/33a39ef2fa6a230d18e21c68b96a2fb8041402d047e72fdc41224ed271297d80.png)
+[Contexto 2](../../assets/originals/b0aaf0392e4f0e5b4c7e9eefc8ca0374572268968571ef87c676adb60ea8359a.png)
+[Contexto 3](../../assets/originals/e25b06cdae36bc41d7b6ce6254dc3d4fd3d7c8df68e27abc6d3268c134e7e4e5.png)
+[Contexto 4](../../assets/originals/49e8b1f11c80d228baeb3a53780c75aaf49106741081b832f3663d702d55d201.png)
+[Contexto 5](../../assets/originals/768c812bfc5623f7797f321766ce998f4ce6b00570b632969d3e21579fdaf4ab.png)
+[Contexto 6](../../assets/originals/6ea8074e15b82274d381703f4140ff97b724bebb6d8cedde3507437863ce1099.png)
+[Contexto 7](../../assets/originals/cfdcd2327d5fb12cb7a08d9bebbd95309c94a42c41cd83b5847832988b66f6d2.png)
+[Contexto 8](../../assets/originals/34996f8b2eb18b219fe37e82098c13bab50ad0ae073a9a5f0e936925acb540d4.png)
+
