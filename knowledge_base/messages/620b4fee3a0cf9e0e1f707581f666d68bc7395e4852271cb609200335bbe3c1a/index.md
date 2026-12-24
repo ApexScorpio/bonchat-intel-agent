@@ -16245,3 +16245,86 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e55c3b8e688b8603f50dc4a084af164d4ad821fc350d48bafb30d1882addf821.png)
 [Contexto 8](../../assets/originals/b46e871cd100238ce1b288e2c28740bab891ec8ceb0fe34db397327b5d991cac.png)
 
+## Bloco 296
+
+[Imagem de contexto](../../assets/originals/7be74c43dbc2cc3bd3943a5d000c6568647ddb12f5e61cfdae19d3ff4e117c31.png)
+
+```text
+Elaine, [2026.12.23 13:21]
+[ Foto ]
+
+Micaela Meireles, [2026.12.23 13:22]
+[ Foto ]
+
+tinoco, [2026.12.23 13:22]
+Obrigado TIMI
+1,28
+
+Selma Paz, [2026.12.23 13:22]
+Quem ganhou o número da sorte??
+
+adriana, [2026.12.23 13:22]
+[ Foto ]
+
+Telmo, [2026.12.23 13:22]
+eu
+
+Dino Silva, [2026.12.23 13:23]
+[ Foto ]
+
+BB, [2026.12.23 13:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b46e871cd100238ce1b288e2c28740bab891ec8ceb0fe34db397327b5d991cac.png)
+[Contexto 2](../../assets/originals/8bf786cb0771952cd824e4ce4462415908829abf0ff7ade25225daabdf857bb8.png)
+[Contexto 3](../../assets/originals/3d6f2964bc7125a7697a24cf29793c7a1321c5a726a36c81d84a7ef693bb322b.png)
+[Contexto 4](../../assets/originals/f514d7cb10247e20cf2e027cfe474de2bdb70c0d0c0a27066ec9503df72515e6.png)
+[Contexto 5](../../assets/originals/55266e5218f9c76a2d924e5c877d1f1b76cef832918782b4f2c8ebc346019782.png)
+[Contexto 6](../../assets/originals/c3bbfb5b752b377c9ec80384cd3c53838db0f58f24ee853b8921fc7f3e6c18f5.png)
+[Contexto 7](../../assets/originals/7edfff458e2b5fd55124f685728705468bfbbf164b92a4ee31150d7fbdbb37a6.png)
+[Contexto 8](../../assets/originals/2e7c637c18123835ddc0616e5c5fd1ecb99459874528dcd475d4020a287d31c9.png)
+[Contexto 9](../../assets/originals/7be74c43dbc2cc3bd3943a5d000c6568647ddb12f5e61cfdae19d3ff4e117c31.png)
+
+## Bloco 297
+
+[Imagem de contexto](../../assets/originals/e0095b3703dd84aefa14292ed4ac819902be0b06bd6306f5d47f4e4152b5dae6.png)
+
+```text
+Lisley Silva, [2026.12.23 13:19]
+[ Foto ]
+
+Jessica, [2026.12.23 13:19]
+0.42.
+Obrigada TImi
+
+Simoes1974, [2026.12.23 13:19]
+[ Arquivo : Screenshot_20261223_131832_Facebook.jpg ]
+
+alan, [2026.12.23 13:20]
+[ Foto ]
+
+Tortosa, [2026.12.23 13:20]
+1.05 obrigada 🇪🇸💚
+
+Preciosa Correia, [2026.12.23 13:21]
+[ Foto ]
+
+Elaine, [2026.12.23 13:21]
+[ Foto ]
+
+Micaela Meireles, [2026.12.23 13:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7be74c43dbc2cc3bd3943a5d000c6568647ddb12f5e61cfdae19d3ff4e117c31.png)
+[Contexto 2](../../assets/originals/7f8377f9c57596d721d612352899f04f2739c3a00801ab488ff10eb7b84f9260.png)
+[Contexto 3](../../assets/originals/274127759069d77d2d7f0a3124edb413ac5036452de05402eb4ec4eeabc5d1b2.png)
+[Contexto 4](../../assets/originals/223592ef3e79e78695036ecaccbc62d1b38545c34aaf360a6d90fe04f768dade.png)
+[Contexto 5](../../assets/originals/185af5aa6e2ad87ea40d58b158ec8c2796cf40efc574def7fb21c712db581287.png)
+[Contexto 6](../../assets/originals/9a88f1ebdf27446548511f80a5801938bd02fcda92fa9de61c35d235575051e4.png)
+[Contexto 7](../../assets/originals/e7ea688ec8cc0a848ba60b7deefc581798fa025ab23a6f96557a4a819c7e8df2.png)
+[Contexto 8](../../assets/originals/e0095b3703dd84aefa14292ed4ac819902be0b06bd6306f5d47f4e4152b5dae6.png)
+
