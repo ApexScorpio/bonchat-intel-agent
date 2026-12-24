@@ -13204,3 +13204,183 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9182fff1d49d43df03a94c386d827ea9dc51d614ae96ee06e1598ab14b7289ea.png)
 [Contexto 8](../../assets/originals/88f6acecda2c2e18de69e6f7401f08af33e7377f6860330e5fa12850678ae283.png)
 
+## Bloco 240
+
+[Imagem de contexto](../../assets/originals/95a01bf54eab983380213f943cdbc04728921ead7e75a74505eb18ee3b8eb941.png)
+
+```text
+María, [2026.12.23 16:18]
+[ Foto ]
+
+Etélio, [2026.12.23 16:18]
+Olá a todos, sou o Etélio. Acabei de convidar 1 amigo para se juntar à TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% da comissão de convite: 97.5 USDT
+Rendimento de hoje até agora: 292.5 USDT
+O meu amigo recebeu 5 dias de direito de utilização T5: 63x5=315 USDT
+
+Obrigado ao meu gestor pela ajuda; e obrigado à empresa TIMI.
+
+ARL &ALA&JP, [2026.12.23 16:18]
+1.12.
+obrigado TIMI
+
+Fevia, [2026.12.23 16:18]
+Obrigado
+
+Tavares, [2026.12.23 16:18]
+[ Foto ]
+
+Ana Paula, [2026.12.23 16:18]
+Obrigada 0.06
+
+nuñez, [2026.12.23 16:18]
+Obrigada
+
+Lucia, [2026.12.23 16:18]
+1,03 
+Obrigada TIMI
+
+Rozelia, [2026.12.23 16:18]
+[ Foto ]
+
+Francisco, [2026.12.23 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/88f6acecda2c2e18de69e6f7401f08af33e7377f6860330e5fa12850678ae283.png)
+[Contexto 2](../../assets/originals/1b63dafd0cecc13724d05beaec18585ad04e7b15ff8a9559b3bd9e15724d0512.png)
+[Contexto 3](../../assets/originals/3f0c0c99238b248aafcbf60c044a2f480e7ad1b000a435841e0e41cd84b76595.png)
+[Contexto 4](../../assets/originals/a2d3fbbb6e907daccde3357312b889704280637de885e0eb1c90a4c6868023fd.png)
+[Contexto 5](../../assets/originals/c3f3e9cdaa79b29279e024d6a9b79575b8339c6c2600b56cac0dbf61e979d07d.png)
+[Contexto 6](../../assets/originals/f1d6c7ebd4af94ec5d65f25054c97d745c52e48a73379df45686976d8b79168b.png)
+[Contexto 7](../../assets/originals/4cd7c02fbcbf0c9ea5a69f111844c829325259f1a1b3fafa12b8ed9cb18c107c.png)
+[Contexto 8](../../assets/originals/95a01bf54eab983380213f943cdbc04728921ead7e75a74505eb18ee3b8eb941.png)
+
+## Bloco 241
+
+[Imagem de contexto](../../assets/originals/b01e18631344906293daef3cbf24111517bebc1ede762dea9de79bc89039215b.png)
+
+```text
+Dolores, [2026.12.23 16:18]
+[ Foto ]
+
+Laura, [2026.12.23 16:18]
+1,35
+
+nuñez, [2026.12.23 16:18]
+[ Foto ]
+
+Braz, [2026.12.23 16:18]
+1.35
+obrigada
+
+Junior, [2026.12.23 16:18]
+[ Foto ]
+
+simone, [2026.12.23 16:18]
+0.23
+
+Francisco, [2026.12.23 16:18]
+1 ,02 obrigado
+
+Infinity, [2026.12.23 16:18]
+Número da sorte de hoje:  215616
+
+Número da sorte especial de hoje: xx.38=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Neto, [2026.12.23 16:18]
+0.38 ganhei 10 usdt?
+
+María, [2026.12.23 16:18]
+[ Foto ]
+
+Etélio, [2026.12.23 16:18]
+Olá a todos, sou o Etélio. Acabei de convidar 1 amigo para se juntar à TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% da comissão de convite: 97.5 USDT
+Rendimento de hoje até agora: 292.5 USDT
+O meu amigo recebeu 5 dias de direito de utilização T5: 63x5=315 USDT
+
+Obrigado ao meu gestor pela ajuda; e obrigado à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/623fcf0f9d026331efa8ae2e26deec3d75653610b3f68a2a45022ca3e319faf6.png)
+[Contexto 2](../../assets/originals/7dfbcea35f03009d59e3ad37dd72ec89684d291786b595c4461fc4e3499cba4c.png)
+[Contexto 3](../../assets/originals/86ddb67ffc3c8f344f3623a4406a378a05428edcb1e1f632c862baabff91799a.png)
+[Contexto 4](../../assets/originals/815b7215e2df74d4eac022bd833f19a30a07b738dcb9ef4c70cc66eb5d4b3237.png)
+[Contexto 5](../../assets/originals/c5d216805a2a7ac33b5030c834b2bec5b3d7ddda304fed38b9a74bd7bb43b744.png)
+[Contexto 6](../../assets/originals/c710c598c97383309f5844e8e5d99253714318875a4ac360abd343ceecd739e8.png)
+[Contexto 7](../../assets/originals/ca2e8bf160e31c52ed5d711ef1239d160f6c0d82d559500fcf10067bdc125e70.png)
+[Contexto 8](../../assets/originals/b01e18631344906293daef3cbf24111517bebc1ede762dea9de79bc89039215b.png)
+
+## Bloco 242
+
+[Imagem de contexto](../../assets/originals/735c44de9ace6414e47317ea9bc597f20f2ad993786651eb5f153f39f7a3646e.png)
+
+```text
+Filipe, [2026.12.23 16:17]
+[ Foto ]
+
+nunes, [2026.12.23 16:17]
+obrigado pela recompensa timi 🙏🏻
+
+Meire, [2026.12.23 16:17]
+[ Foto ]
+
+brunonettoo, [2026.12.23 16:17]
+Obrigar 1.65
+
+Luisane santos, [2026.12.23 16:17]
+😂😂😂🤐🤦🏽‍♀️
+
+Gia ❤️🎶💚🎶❤️, [2026.12.23 16:17]
+215616
+
+Ana pimpão, [2026.12.23 16:17]
+1.36
+
+Mario Rocha, [2026.12.23 16:17]
+Tà bom 0.46
+
+Fábio, [2026.12.23 16:17]
+0.52
+
+nathy, [2026.12.23 16:18]
+0.26 obrigada
+
+Mario Rocha, [2026.12.23 16:18]
+estarei presente
+
+Leticia, [2026.12.23 16:18]
+1,08 
+Obrigado
+
+Dolores, [2026.12.23 16:18]
+[ Foto ]
+
+Laura, [2026.12.23 16:18]
+1,35
+
+nuñez, [2026.12.23 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/39c6eb0838832d51a72c59f642489730740b391a5bcc69dbb8b0f3b294eee6ab.png)
+[Contexto 2](../../assets/originals/14d0c8d161591ce60dc1549421b8a00b54a4123d41cf86e5321ba87f3dc17b89.png)
+[Contexto 3](../../assets/originals/d42ee5793001581c2675da22406f3d3501040817bce3ddda5c40f027f10a35a5.png)
+[Contexto 4](../../assets/originals/5aa2d1164a9fd3281b04f2fe424bb659f2f7c2380a339c48ad2ffa9c063fb3f4.png)
+[Contexto 5](../../assets/originals/ca274f46ab46596bf1395d421a289a8ee023dbe0f9f7a2ad630b71ab07edc135.png)
+[Contexto 6](../../assets/originals/5d5a65f1f3af07896b72241a13518ce1861739fda7ad3925aee71fc971d4e757.png)
+[Contexto 7](../../assets/originals/e5850df767f68d1df0aa8956a201252ea924e6dad30dc8e62ea61221a9177c2b.png)
+[Contexto 8](../../assets/originals/735c44de9ace6414e47317ea9bc597f20f2ad993786651eb5f153f39f7a3646e.png)
+
