@@ -14122,3 +14122,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ef1a6c3d835663fdab60ce6521fa19325471fd1be78bf3b52a0f9e18b498865a.png)
 [Contexto 8](../../assets/originals/184e80f50b42e33b4ff7bb70cacb2f89c1d6558f2c33384df08798bd7cd3f1af.png)
 
+## Bloco 257
+
+[Imagem de contexto](../../assets/originals/8a0579df6c6f572d67f2dfa8f0b6cfd84befc979b6ead97f9dc02cd847287bb9.png)
+
+```text
+K Ferreira, [2026.12.23 16:03]
+Sim
+
+Lorenzo, [2026.12.23 16:03]
+Pois
+
+Raposo, [2026.12.23 16:03]
+sim
+
+Alessandra, [2026.12.23 16:03]
+sim com certeza
+
+Ana Clara, [2026.12.23 16:03]
+sim
+
+Luciana, [2026.12.23 16:03]
+Sim
+
+TIMI, [2026.12.23 16:04]
+[ Foto ]
+
+TIMI, [2026.12.23 16:04]
+Cada parceiro pode organizar antecipadamente uma lista de amigos a quem quer oferecer presentes de Natal e solicitar ao seu gestor a verba para os presentes.
+
+TIMI, [2026.12.23 16:04]
+Depois de obteres a aprovação do gestor, já podes escolher presentes de Natal para os amigos; as despesas correspondentes serão suportadas pela TIMI de acordo com o plano aprovado.
+
+TIMI, [2026.12.23 16:05]
+[ Foto ]
+
+TIMI, [2026.12.23 16:05]
+No processo de oferta dos presentes, precisas de tirar uma fotografia com cada amigo que receber o presente e submeter as fotografias ao teu gestor.
+
+TIMI, [2026.12.23 16:06]
+Todos sabem como organizar um jantar da TIMI?
+
+TIMI, [2026.12.23 16:06]
+Na verdade, é muito simples; mesmo que nunca tenhas organizado uma atividade presencial, não precisas de te preocupar. Agora vou ensinar-vos o que devem fazer.
+
+TIMI, [2026.12.23 16:06]
+Primeiro, convidem 3 a 5 amigos que vos rodeiam para participarem no jantar.
+
+TIMI, [2026.12.23 16:06]
+Também podem convidar o vosso recomendante para participar em conjunto, para que um parceiro com experiência vos ajude a organizar a atividade, apresente a TIMI aos amigos e esclareça dúvidas.
+
+TIMI, [2026.12.23 16:10]
+Depois de confirmarem o número de participantes, contactem o vosso gestor para solicitar a verba para o jantar.
+
+TIMI, [2026.12.23 16:10]
+Depois de obteres a aprovação do gestor, já podes organizar o jantar; as despesas correspondentes serão suportadas pela TIMI.
+
+TIMI, [2026.12.23 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.23 16:10]
+Durante o jantar, precisas de tirar uma fotografia de grupo e gravar um vídeo curto que mostre o número de participantes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/184e80f50b42e33b4ff7bb70cacb2f89c1d6558f2c33384df08798bd7cd3f1af.png)
+[Contexto 2](../../assets/originals/5e0bcae4d91c1a3bf988c261ff7e958f1f5e0b5dc61e94184ec14d8f91bcd696.png)
+[Contexto 3](../../assets/originals/6db668ae93ce18c2f21729dabdf684fa4ff6254e3e0baad537b015c98b1d800d.png)
+[Contexto 4](../../assets/originals/f431c49aeadbb47f15c564890fe747a4b9591df803591f5ccd476c9c226e4fb3.png)
+[Contexto 5](../../assets/originals/425ae9cd2d68b22d5e35a5ee617780907dc64a622fa35b3443cf125b20a956d2.png)
+[Contexto 6](../../assets/originals/2165607acc5e2c75cfbce0d5f2db2863e1740a4dc0a0a8d6e4b13069ab2c3276.png)
+[Contexto 7](../../assets/originals/81f8c5700cb3683e0cf3632a0ff07e3340a396e88f073c9fe8a84480900818f6.png)
+[Contexto 8](../../assets/originals/8a0579df6c6f572d67f2dfa8f0b6cfd84befc979b6ead97f9dc02cd847287bb9.png)
+
+## Bloco 258
+
+[Imagem de contexto](../../assets/originals/c486e536791f3f4d75d95f4807e371d8cc05e5bc16f5cf0e99440a8c385c8f06.png)
+
+```text
+Anderson, [2026.12.23 16:03]
+[ Foto ]
+
+MayaCesar, [2026.12.23 16:03]
+epa e claro quw sim
+
+Amadeu, [2026.12.23 16:03]
+certo 👏🏻
+
+camelia, [2026.12.23 16:03]
+sim
+
+Anderson, [2026.12.23 16:03]
+[ Foto ]
+
+Gabriel, [2026.12.23 16:03]
+Com certeza
+
+Victor De Avila, [2026.12.23 16:03]
+[ Foto ]
+
+susana, [2026.12.23 16:03]
+sim
+
+Di@n@ Ferreir@💖, [2026.12.23 16:03]
+sim
+
+Gênero da Cruz, [2026.12.23 16:03]
+sim
+
+Selma Paz, [2026.12.23 16:03]
+Sim
+
+sarah, [2026.12.23 16:03]
+Família
+
+Genuino, [2026.12.23 16:03]
+Sim
+
+Nicoly, [2026.12.23 16:03]
+sim
+
+Micaela Meireles, [2026.12.23 16:03]
+sim
+
+K Ferreira, [2026.12.23 16:03]
+Sim
+
+Lorenzo, [2026.12.23 16:03]
+Pois
+
+Raposo, [2026.12.23 16:03]
+sim
+
+Alessandra, [2026.12.23 16:03]
+sim com certeza
+
+Ana Clara, [2026.12.23 16:03]
+sim
+
+Luciana, [2026.12.23 16:03]
+Sim
+
+TIMI, [2026.12.23 16:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a0579df6c6f572d67f2dfa8f0b6cfd84befc979b6ead97f9dc02cd847287bb9.png)
+[Contexto 2](../../assets/originals/22bdccb79e2eff8ae166159d98211235c07504dbfc91f67058ac89da0f92b679.png)
+[Contexto 3](../../assets/originals/897c6e3f80870e439c3abb4573ae9e86600c3884bec737a52898ae43578d7f36.png)
+[Contexto 4](../../assets/originals/3130971bceb108e46e2718c7d3702418b57cf1e780702e2045248ff800edac49.png)
+[Contexto 5](../../assets/originals/77aa6764741d1a7385a5650751bc3bf2d978b6f99b29462ef6843301e3ddfbbc.png)
+[Contexto 6](../../assets/originals/0c10cc9a79bd9f9df4dc4e4ce34da950478fe773bc29ae26f040e54575965df1.png)
+[Contexto 7](../../assets/originals/4a28050a9b4182c85ad7b0aaa372f0715749f064a219972714b6a20ceb1b6018.png)
+[Contexto 8](../../assets/originals/c486e536791f3f4d75d95f4807e371d8cc05e5bc16f5cf0e99440a8c385c8f06.png)
+
