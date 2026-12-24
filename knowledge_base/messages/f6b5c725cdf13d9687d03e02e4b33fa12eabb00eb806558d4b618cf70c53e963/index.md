@@ -10167,3 +10167,192 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/383323c8b4244b0c93bba01274113d611184b98704239bd04e4a81c6e9e39dd6.png)
 [Contexto 9](../../assets/originals/9a5cc84ea3f3ca30594c9b6b18a862868c251b0a9fbeffb54312a8b7beff27b0.png)
 
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/92558fc053740973c8ab070e498a57070473e597e6b4247aa4e5b99887e6ae01.png)
+
+```text
+TIMI--NO.08, [2026.12.23 19:03]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.23 19:03]
+Hoje, gostaria de partilhar convosco algo repleto de espírito natalício: o **Evento de Presentes de Natal da TIMI!**
+
+TIMI--NO.08, [2026.12.23 19:03]
+No ano passado, a TIMI preparou e distribuiu presentes de Natal a muitos parceiros, permitindo-lhes sentir o carinho e as bênçãos da empresa. Este ano, daremos continuidade a esta demonstração de afeto, esperando envolver ainda mais pessoas e fazer com que mais famílias e amigos sintam os votos de Natal da TIMI.
+
+TIMI--NO.08, [2026.12.23 19:04]
+Pode presentear não só a sua família, mas também os seus colegas e amigos, permitindo que mais pessoas à sua volta conheçam a TIMI e partilhem a alegria do festival.
+
+TIMI--NO.08, [2026.12.23 19:04]
+Por favor, ajude-nos a determinar a quantidade de presentes de que necessita, incluindo a quantidade para si, para a sua família, colegas e amigos.
+
+TIMI--NO.08, [2026.12.23 19:05]
+Assim que as estatísticas estiverem concluídas, contacte imediatamente o seu gestor para informar o número específico de pessoas e o número de presentes, para que sejam tomadas as medidas necessárias.
+
+TIMI--NO.08, [2026.12.23 19:05]
+Todos os agentes devem garantir que esta mensagem é entregue a todos os membros da equipa, assegurando que a notificação é eficaz, as estatísticas são precisas e ninguém é esquecido!
+
+TIMI--NO.08, [2026.12.23 19:06]
+Esperamos levar as bênçãos natalícias da TIMI à vida de mais pessoas e espalhar este calor pelas ruas e ruelas de Portugal!
+
+TIMI--NO.08, [2026.12.23 19:07]
+Entretanto, após a última reunião com o Director Geral Jonathan, cada vez mais parceiros começaram a tomar medidas proactivas para trabalhar em direcção à meta de 2.500 euros de receitas mensais.
+
+TIMI--NO.08, [2026.12.23 19:08]
+Muitos parceiros tornaram-se também elites e agentes da TIMI através dos seus próprios esforços. O crescimento destes parceiros excepcionais serve como um modelo a seguir por todos.
+
+TIMI--NO.08, [2026.12.23 19:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 19:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 19:08]
+A empresa fornece a plataforma, e a equipa precisa de ser construída em conjunto. Esperamos que cada agente cumpra diligentemente as suas responsabilidades, lidere a sua equipa de forma eficaz e ajude os membros a crescer. A força da equipa advém da participação de cada indivíduo; só através do apoio mútuo e dos esforços conjuntos podemos ir mais longe.
+
+TIMI--NO.08, [2026.12.23 19:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9a5cc84ea3f3ca30594c9b6b18a862868c251b0a9fbeffb54312a8b7beff27b0.png)
+[Contexto 2](../../assets/originals/6d6f0600971e7922ba80b24f81b1cafd77c0baef8b8a38056d6a524961aa960e.png)
+[Contexto 3](../../assets/originals/a7cc4a1f17896edfcb31be5d60696ae495cec64b0e0a479593a8ae31e7bf05dd.png)
+[Contexto 4](../../assets/originals/d3cc3997dfd790c98591b756e28115d1ac7b8edec3275f957c1751144b854791.png)
+[Contexto 5](../../assets/originals/f2b32ebfdcf1756a278650e7b35d9c24b77c857139b59b4d894952f8aeabf800.png)
+[Contexto 6](../../assets/originals/e2a009c8c146d5a3a18e6a1cf078bbdd11f2f4313c05db47d36df6c99149b5dd.png)
+[Contexto 7](../../assets/originals/384e126567d109b7e0f0fa927cadac1ffa965397fef5334ff9f0d63cc24c0bd3.png)
+[Contexto 8](../../assets/originals/92558fc053740973c8ab070e498a57070473e597e6b4247aa4e5b99887e6ae01.png)
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/f3edd1a44c6e55e3129be3aeba9830bd79b3b989630b9d48c8c2c47ce0741784.png)
+
+```text
+TIMI, [2026.12.23 18:59]
+[ Foto ]
+
+TIMI, [2026.12.23 18:59]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 5 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Maria, [2026.12.23 18:59]
+e só as 19h
+
+TIMI--NO.08, [2026.12.23 19:00]
+Boa noite, parceiros TIMI!
+
+TIMI--NO.08, [2026.12.23 19:01]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 19:01]
+O nosso evento está a chegar ao fim. Aproveite esta oportunidade e conquiste a liberdade financeira! Esperamos que todos aproveitem esta última oportunidade, ajam de forma proativa e procurem mais recompensas para si e para as suas equipas!
+
+TIMI--NO.08, [2026.12.23 19:02]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 19:03]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.23 19:03]
+Hoje, gostaria de partilhar convosco algo repleto de espírito natalício: o **Evento de Presentes de Natal da TIMI!**
+
+TIMI--NO.08, [2026.12.23 19:03]
+No ano passado, a TIMI preparou e distribuiu presentes de Natal a muitos parceiros, permitindo-lhes sentir o carinho e as bênçãos da empresa. Este ano, daremos continuidade a esta demonstração de afeto, esperando envolver ainda mais pessoas e fazer com que mais famílias e amigos sintam os votos de Natal da TIMI.
+
+TIMI--NO.08, [2026.12.23 19:04]
+Pode presentear não só a sua família, mas também os seus colegas e amigos, permitindo que mais pessoas à sua volta conheçam a TIMI e partilhem a alegria do festival.
+
+TIMI--NO.08, [2026.12.23 19:04]
+Por favor, ajude-nos a determinar a quantidade de presentes de que necessita, incluindo a quantidade para si, para a sua família, colegas e amigos.
+
+TIMI--NO.08, [2026.12.23 19:05]
+Assim que as estatísticas estiverem concluídas, contacte imediatamente o seu gestor para informar o número específico de pessoas e o número de presentes, para que sejam tomadas as medidas necessárias.
+
+TIMI--NO.08, [2026.12.23 19:05]
+Todos os agentes devem garantir que esta mensagem é entregue a todos os membros da equipa, assegurando que a notificação é eficaz, as estatísticas são precisas e ninguém é esquecido!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92558fc053740973c8ab070e498a57070473e597e6b4247aa4e5b99887e6ae01.png)
+[Contexto 2](../../assets/originals/ab1a4b6c708391579aec2a2f50ab35cd631f445f42ca838b4716ff1d5d7881bb.png)
+[Contexto 3](../../assets/originals/0f3624f64c4314190cc87886a5683d20265c8a029bf3393d0d9c3a8af55fc57c.png)
+[Contexto 4](../../assets/originals/9946a3b4550e2c229e30b9fc2acf53ad283c92d1f7ab3fa8d8b6f7953ea063d8.png)
+[Contexto 5](../../assets/originals/e858ac8576e4db8b43a24925ecadbbfa8a16836ef8126050a6005ebc0d31b586.png)
+[Contexto 6](../../assets/originals/e33f50179c249df79207f925e64be6cf3191a7f000a7b53589df5f27ab3439ca.png)
+[Contexto 7](../../assets/originals/06b73c2006417dd92a34ab07641659f493e90cae900988cd29dacc610434c06c.png)
+[Contexto 8](../../assets/originals/f3edd1a44c6e55e3129be3aeba9830bd79b3b989630b9d48c8c2c47ce0741784.png)
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/186fa929b4323913dbea3f8cd9757bf0521b4061492d14b290203ed3bc2c40aa.png)
+
+```text
+Antunes, [2026.12.23 18:56]
+[ Foto ]
+
+Olga Dias, [2026.12.23 18:56]
+[ Foto ]
+
+Ana Rodrigues, [2026.12.23 18:57]
+onde vejo codigo p reunião por favor?obrigada
+
+Sam, [2026.12.23 18:57]
+Presente.
+
+Francisco, [2026.12.23 18:57]
+Faltam três minutos para a divulgação do código
+
+Ana Rodrigues, [2026.12.23 18:58]
+muito obrigada
+
+Fernanda, [2026.12.23 18:58]
+Estou á espera.
+
+YARA VARELA, [2026.12.23 18:58]
+Boa noite
+
+Isabel FN😍, [2026.12.23 18:58]
+Presente 🎁
+
+lelê, [2026.12.23 18:59]
+divulgação do código e pra por bicicleta pra andar
+
+TIMI, [2026.12.23 18:59]
+[ Foto ]
+
+TIMI, [2026.12.23 18:59]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 5 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Maria, [2026.12.23 18:59]
+e só as 19h
+
+TIMI--NO.08, [2026.12.23 19:00]
+Boa noite, parceiros TIMI!
+
+TIMI--NO.08, [2026.12.23 19:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3edd1a44c6e55e3129be3aeba9830bd79b3b989630b9d48c8c2c47ce0741784.png)
+[Contexto 2](../../assets/originals/6909884f95f199ccee1d09de08b38f715f69931bd9e934e9eeea5296ab9a4263.png)
+[Contexto 3](../../assets/originals/9aa391355fed609ad017c8c747b8f441c7dc51b4e364c762a589e7af2c82b9d8.png)
+[Contexto 4](../../assets/originals/dd880bac07d6c3d37540bf5ebec4701eac6751446fdaacd47000211a710533e4.png)
+[Contexto 5](../../assets/originals/dbcf05174ada42d6e406f234ea6809cca4567bb5bb858870c922a064e18e3640.png)
+[Contexto 6](../../assets/originals/fa7acbe540982bc33c747a75d98e806ed5dd166edbae8432ee9854982b632ec3.png)
+[Contexto 7](../../assets/originals/e70be9ec61e49992de48da8d42ddda1930359bdfd2564e0349dd9e3a5846dbbb.png)
+[Contexto 8](../../assets/originals/186fa929b4323913dbea3f8cd9757bf0521b4061492d14b290203ed3bc2c40aa.png)
+
