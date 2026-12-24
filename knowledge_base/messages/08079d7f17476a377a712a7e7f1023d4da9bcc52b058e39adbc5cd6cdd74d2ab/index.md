@@ -3047,3 +3047,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a126a1bd0953ff4323579e9c9fd2e9b735bbdd2ea58184e553204d96c51bbe76.png)
 [Contexto 8](../../assets/originals/1dfe64a517ad87be80a7d09b658557921851c7ca0781147ee3583c36ebd1ae63.png)
 
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/b46febdf8a5d6a10a3896bc08ca8cc0469628fa4b32863fd557d333602b20735.png)
+
+```text
+Silvia Marjineanu, [2026.12.23 19:58]
+[ Foto ]
+
+karen, [2026.12.23 19:58]
+Reunião vai ser aqui ? Ou no 08 ?
+
+Olga, [2026.12.23 19:58]
+Boa noite
+
+Sílvia Diogo, [2026.12.23 19:58]
+é no 08
+
+silva, [2026.12.23 19:59]
+🫡
+
+jorge ssntos, [2026.12.23 19:59]
+[ Foto ]
+
+Arsénia Brandão, [2026.12.23 19:59]
+🤚🤚
+
+correia, [2026.12.23 20:00]
+[ Foto ]
+
+miguel silva, [2026.12.23 20:00]
+boa noite
+
+Joao Carvalho, [2026.12.23 20:00]
+Presente
+
+Dani, [2026.12.23 20:00]
+Boa noite
+
+nicole, [2026.12.23 20:00]
+Presente
+
+Josiana, [2026.12.23 20:00]
+boa noite presente
+
+Irailde, [2026.12.23 20:00]
+boa noite
+
+Ester Nunes, [2026.12.23 20:00]
+boa noite
+
+ingredhcarvalho, [2026.12.23 20:00]
+Presente
+
+Joel ferros, [2026.12.23 20:03]
+boa noite
+
+Erico_Filho, [2026.12.23 20:03]
+Boa noite
+
+Roque, [2026.12.23 20:03]
+Boa noite
+
+Matilde, [2026.12.23 20:03]
+boa noite
+
+Alin, [2026.12.23 20:03]
+Boa noite presente
+
+ina, [2026.12.23 20:03]
+Boa noite
+
+Alin, [2026.12.23 20:03]
+Um bom natal a todos!!
+
+Junior Almeida, [2026.12.23 20:03]
+Parem de dar boa noite!! Já foi falado várias vezes
+
+miguel silva, [2026.12.23 20:03]
+boa noite presente
+
+Theodore, [2026.12.23 20:04]
+Avisem-se uns aos outros; ainda há muitas pessoas que não participaram na reunião. O departamento administrativo vai acompanhar todo o processo, para evitar a dedução de pontos e o impacto nos rendimentos.
+
+Sílvia Diogo, [2026.12.23 20:04]
+Boa noite a todos os gestores e parceiros! Eu sou o Jonathan!
+
+Sílvia Diogo, [2026.12.23 20:04]
+Passou mais uma semana; é um prazer voltar a encontrar-me convosco!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1dfe64a517ad87be80a7d09b658557921851c7ca0781147ee3583c36ebd1ae63.png)
+[Contexto 2](../../assets/originals/1c692553bbca2d36e227e31691d54b1d9217f97770c27cb1a3fd3dd275c43f21.png)
+[Contexto 3](../../assets/originals/b8d7cb0a93fa9801e2468ebbc68799753f03303c11e202d6ea8a4f8fe18bea91.png)
+[Contexto 4](../../assets/originals/48c016e5f33dbcaa5f6ef5a45f0a7780bb6b35767594276db72e50fc90f688f8.png)
+[Contexto 5](../../assets/originals/c9e4b5d601490222e8795b1c0fb9f2e0e2bec69d94276c0df9701e35c9dcb72c.png)
+[Contexto 6](../../assets/originals/313b82b56e5c8f1bfe0afd80135a24bae4ee773e4a7d73f064820001308a35d5.png)
+[Contexto 7](../../assets/originals/357dc6eca17d8e498b725613e218cc7e9ef9e2f69ac6912f11fe711097809653.png)
+[Contexto 8](../../assets/originals/b46febdf8a5d6a10a3896bc08ca8cc0469628fa4b32863fd557d333602b20735.png)
+
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/1012207d0eeb70295f56759add472f830f6fbf208e1285a7f5079df5e5390094.png)
+
+```text
+susana, [2026.12.23 19:57]
+[ Foto ]
+
+Gicu, [2026.12.23 19:57]
+[ Foto ]
+
+roxana montes, [2026.12.23 19:57]
+Boa noite presente
+
+Adib Junior, [2026.12.23 19:57]
+Olá boa tarde a todos
+
+FabioPires, [2026.12.23 19:57]
+Boa noite
+
+maria quintinhas, [2026.12.23 19:58]
+boa
+
+Silvia Marjineanu, [2026.12.23 19:58]
+[ Foto ]
+
+karen, [2026.12.23 19:58]
+Reunião vai ser aqui ? Ou no 08 ?
+
+Olga, [2026.12.23 19:58]
+Boa noite
+
+Sílvia Diogo, [2026.12.23 19:58]
+é no 08
+
+silva, [2026.12.23 19:59]
+🫡
+
+jorge ssntos, [2026.12.23 19:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b46febdf8a5d6a10a3896bc08ca8cc0469628fa4b32863fd557d333602b20735.png)
+[Contexto 2](../../assets/originals/3670004f354e3156922e149465c7e45b383a21e207a2379b97be8142f9f1b84b.png)
+[Contexto 3](../../assets/originals/f315bee556a0f4d2c0a6ad0a88e685f998aaa4c2508360e50e3271e4ade5d6d0.png)
+[Contexto 4](../../assets/originals/b59caf71f07b584b2d968c1d9aa93465e9a769e1115b6c92fcc62c9150ede2e9.png)
+[Contexto 5](../../assets/originals/6b8f89655bcf4c22f13efbfac6736ee54548b477dc3790240b7ff5a5e7fa9431.png)
+[Contexto 6](../../assets/originals/0fdd4b58806caef2ddc2ec0e9affae3b5438c9efe5b3be0d827fcc467dc73604.png)
+[Contexto 7](../../assets/originals/19745351f4983f8a14a8dfbe8b4d268cc16552c5cb6e93009dd40f290b713996.png)
+[Contexto 8](../../assets/originals/1012207d0eeb70295f56759add472f830f6fbf208e1285a7f5079df5e5390094.png)
+
