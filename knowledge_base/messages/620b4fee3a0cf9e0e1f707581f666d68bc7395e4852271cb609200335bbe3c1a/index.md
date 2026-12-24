@@ -14519,3 +14519,156 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/112182b292453c1de6c8b5f265fe5de5b74c1556939fdad58aeae7a29d3272d1.png)
 [Contexto 8](../../assets/originals/9a4a11f918d8d0f306eb798d08f78e810e2267c89e19041dd00d83d386404d67.png)
 
+## Bloco 261
+
+[Imagem de contexto](../../assets/originals/59b4377b53e944cc60fd834d61e653f2f4d1cbfbab60589292cb2867bf5b7bb4.png)
+
+```text
+Tortosa, [2026.12.23 15:59]
+buenas tardes 💚🇪🇸
+
+Simoes1974, [2026.12.23 15:59]
+Booa tarde a todos!!!!!!!
+
+Selma Paz, [2026.12.23 16:00]
+Boas
+
+Lorenzo, [2026.12.23 16:00]
+Olá
+
+Braz, [2026.12.23 16:00]
+😃
+
+Rita Guanilho, [2026.12.23 16:00]
+Boa tarde
+
+sarah, [2026.12.23 16:00]
+Boa tarde
+
+mariocosta, [2026.12.23 16:00]
+[ Foto ]
+
+Simoes1974, [2026.12.23 16:00]
+[ Foto ]
+
+Simoes1974, [2026.12.23 16:00]
+[ Foto ]
+
+TIMI, [2026.12.23 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Amadeu, [2026.12.23 16:00]
+presente
+
+Tortosa, [2026.12.23 16:01]
+buenas tardes 🇪🇸💚
+
+TIMI, [2026.12.23 16:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️
+
+TIMI, [2026.12.23 16:01]
+🎄 Caros parceiros, o Natal está quase a chegar; como planeiam passar esta época festiva tão acolhedora e significativa?
+
+jhenifer, [2026.12.23 16:02]
+Sim
+
+Tortosa, [2026.12.23 16:02]
+en familia 💚
+
+Iwurgue, [2026.12.23 16:02]
+com família
+
+Fernandes, [2026.12.23 16:02]
+Com a família
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dfb84b948efa51b5e54a419793e652ddc95c0aa74aa183406e6beb27dd1f4421.png)
+[Contexto 2](../../assets/originals/dcdcb017991073b168354cdf0420a87465385a421681fb327231f8bdd6cb7409.png)
+[Contexto 3](../../assets/originals/cf3e346f430aea59479677aa2866c003bd1cdc265b4e00d3c78673d3af6e3003.png)
+[Contexto 4](../../assets/originals/7d954be3f87998cc3e351ea382a4f63dd9d00c935373aa14d3956b8a4ffdb86e.png)
+[Contexto 5](../../assets/originals/fe20d1d9995e8dc5eb81084e70b6a18502bda41034b61eb27e3384fd615c6be0.png)
+[Contexto 6](../../assets/originals/4f607cb39ec55d42a18a42834c83639f1ef780b1156bfb7caa238e40d81b99bd.png)
+[Contexto 7](../../assets/originals/5f72133c1844f079be80d7f67cb694748b652f22ca80ea57aa9515b5962d17d9.png)
+[Contexto 8](../../assets/originals/59b4377b53e944cc60fd834d61e653f2f4d1cbfbab60589292cb2867bf5b7bb4.png)
+
+## Bloco 262
+
+[Imagem de contexto](../../assets/originals/3982a19efc8ca07c5f0d3354b2c3096d66ea242030bb84e39d231f42cd3e5995.png)
+
+```text
+Mayara, [2026.12.23 15:49]
+boa tarde
+
+Jessica, [2026.12.23 15:52]
+[ Foto ]
+
+Infinity, [2026.12.23 15:52]
+[ Foto ]
+
+Dolores, [2026.12.23 15:52]
+Realmente devemos agradecer a cada participante é graças ao esforço conjunto de todos que esta atividade de Natal ficou mais completa
+
+Infinity, [2026.12.23 15:56]
+Gente linda
+Não se esqueçam que a campanha está  em contagem decrescente...
+Termina em poucas horas.
+Não percam esta excelente oportunidade.
+tic tac, tic tac...
+
+Jose Oliveira, [2026.12.23 15:57]
+Boa Tarde Timi
+
+Dhyne, [2026.12.23 15:57]
+boa tarde ✌🏽
+
+Manuel 👑, [2026.12.23 15:58]
+boa tarde
+
+nuñez, [2026.12.23 15:58]
+boa tarde
+
+Laura, [2026.12.23 15:58]
+boa tarde
+
+Genuino, [2026.12.23 15:58]
+Boa tarde
+
+Xiomara, [2026.12.23 15:58]
+Hola
+
+Tortosa, [2026.12.23 15:59]
+buenas tardes 💚🇪🇸
+
+Simoes1974, [2026.12.23 15:59]
+Booa tarde a todos!!!!!!!
+
+Selma Paz, [2026.12.23 16:00]
+Boas
+
+Lorenzo, [2026.12.23 16:00]
+Olá
+
+Braz, [2026.12.23 16:00]
+😃
+
+Rita Guanilho, [2026.12.23 16:00]
+Boa tarde
+
+sarah, [2026.12.23 16:00]
+Boa tarde
+
+mariocosta, [2026.12.23 16:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/59b4377b53e944cc60fd834d61e653f2f4d1cbfbab60589292cb2867bf5b7bb4.png)
+[Contexto 2](../../assets/originals/1f1abb4c86a3fe019c89a5685ec1989d287476d6e61c204f82f84ca7d86029c6.png)
+[Contexto 3](../../assets/originals/f2b1de71e0a56deebfd93521d3451abf05455dda1d0b868d9898de4899815606.png)
+[Contexto 4](../../assets/originals/af7c7a68a45e6e6bae82562fa6b193817df33713f5a2e338db096ae44ce46f8a.png)
+[Contexto 5](../../assets/originals/d41e272ef7d240e7e67b63f340f26301cf1cd79401f9acc7cf7acf7fb2676df6.png)
+[Contexto 6](../../assets/originals/f061a4f3cdb6307febd18a17debc728db4659ea32280198229ec4e83c74743ce.png)
+[Contexto 7](../../assets/originals/269541b7fbfe6566ee19d97cac38e435adb35c6d58467a940fb1e16f9f743812.png)
+[Contexto 8](../../assets/originals/3982a19efc8ca07c5f0d3354b2c3096d66ea242030bb84e39d231f42cd3e5995.png)
+
