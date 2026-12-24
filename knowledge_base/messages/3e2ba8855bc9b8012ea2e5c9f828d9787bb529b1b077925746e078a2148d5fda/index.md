@@ -3744,3 +3744,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/18717c84a822d5ba2bf9000766e007940521226d876da3378936f34824bc0e2b.png)
 [Contexto 8](../../assets/originals/fb9aecf8c3d7b102cf553d9c0410704134e94f0d98c3e9e591aaeabad635f5da.png)
 
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/e7d28eb1fa8051052d502c2285bb55583b8e2d7b5623a5a95d0eebc7f3b3fd06.png)
+
+```text
+Costa, [2026.12.23 19:02]
+Boa noite, parceiros TIMI!
+
+Costa, [2026.12.23 19:02]
+[ Foto ]
+
+Costa, [2026.12.23 19:02]
+O nosso evento está a chegar ao fim. Aproveite esta oportunidade e conquiste a liberdade financeira! Esperamos que todos aproveitem esta última oportunidade, ajam de forma proativa e procurem mais recompensas para si e para as suas equipas!
+
+Costa, [2026.12.23 19:02]
+[ Foto ]
+
+Costa, [2026.12.23 19:03]
+[ Vídeo ]
+
+Costa, [2026.12.23 19:03]
+Hoje, gostaria de partilhar convosco algo repleto de espírito natalício: o **Evento de Presentes de Natal da TIMI!**
+
+Costa, [2026.12.23 19:04]
+No ano passado, a TIMI preparou e distribuiu presentes de Natal a muitos parceiros, permitindo-lhes sentir o carinho e as bênçãos da empresa. Este ano, daremos continuidade a esta demonstração de afeto, esperando envolver ainda mais pessoas e fazer com que mais famílias e amigos sintam os votos de Natal da TIMI.
+
+Costa, [2026.12.23 19:04]
+Pode presentear não só a sua família, mas também os seus colegas e amigos, permitindo que mais pessoas à sua volta conheçam a TIMI e partilhem a alegria do festival.
+
+Costa, [2026.12.23 19:05]
+Por favor, ajude-nos a determinar a quantidade de presentes de que necessita, incluindo a quantidade para si, para a sua família, colegas e amigos.
+
+Costa, [2026.12.23 19:05]
+Assim que as estatísticas estiverem concluídas, contacte imediatamente o seu gestor para informar o número específico de pessoas e o número de presentes, para que sejam tomadas as medidas necessárias.
+
+Costa, [2026.12.23 19:06]
+Todos os agentes devem garantir que esta mensagem é entregue a todos os membros da equipa, assegurando que a notificação é eficaz, as estatísticas são precisas e ninguém é esquecido!
+
+Costa, [2026.12.23 19:06]
+Esperamos levar as bênçãos natalícias da TIMI à vida de mais pessoas e espalhar este calor pelas ruas e ruelas de Portugal!
+
+jose ferreira, [2026.12.23 19:06]
+Hoje sai algum código ?
+
+Costa, [2026.12.23 19:08]
+Entretanto, após a última reunião com o Director Geral Jonathan, cada vez mais parceiros começaram a tomar medidas proactivas para trabalhar em direcção à meta de 2.500 euros de receitas mensais.
+
+Miguel Ferreira, [2026.12.23 19:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fb9aecf8c3d7b102cf553d9c0410704134e94f0d98c3e9e591aaeabad635f5da.png)
+[Contexto 2](../../assets/originals/63cc8288720ffe5f1e877939d161137a9b846b7961227229bf76b82d550d4392.png)
+[Contexto 3](../../assets/originals/f6298a51d0da17fba63f9d516de99f660667956a069fb593224956d4aa6f7752.png)
+[Contexto 4](../../assets/originals/aa94a5dba1b5d2028e59b37d1b17bcf02b0c5e88681887a49c9eaf976cc857c6.png)
+[Contexto 5](../../assets/originals/1f8db1d92f87c96064d48263735a8b9170d56cf5a78b59ea4d0759df5307fe3b.png)
+[Contexto 6](../../assets/originals/67f53a6b039b31fd5bafb2dec4f751ae600f830ed28c96032858e5aaf04d9a5c.png)
+[Contexto 7](../../assets/originals/c3c6ade8b413baa7b2dc6771d8c99dc04d12c34c7aabb2e0c557e845deb9abd7.png)
+[Contexto 8](../../assets/originals/0534969eac87d2ed520d4e996ff68cad9401549c11ed1cd6adbde8eb71898c52.png)
+[Contexto 9](../../assets/originals/e7d28eb1fa8051052d502c2285bb55583b8e2d7b5623a5a95d0eebc7f3b3fd06.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/4402dbf7bdc5cebf2317de70029a688bd7da6195ca6e74bc940b20e239d79407.png)
+
+```text
+Laura, [2026.12.23 18:46]
+[ Foto ]
+
+Laura, [2026.12.23 18:46]
+Sou a Laura e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202.5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+TIMI, [2026.12.23 18:59]
+[ Foto ]
+
+TIMI, [2026.12.23 18:59]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 5 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+onesimo maia, [2026.12.23 18:59]
+boa noite já tem o código
+
+Andrei Marjineanu, [2026.12.23 19:01]
+[ Foto ]
+
+montes, [2026.12.23 19:02]
+Já saiu o código amigos?
+
+Costa, [2026.12.23 19:02]
+Boa noite, parceiros TIMI!
+
+Costa, [2026.12.23 19:02]
+[ Foto ]
+
+Costa, [2026.12.23 19:02]
+O nosso evento está a chegar ao fim. Aproveite esta oportunidade e conquiste a liberdade financeira! Esperamos que todos aproveitem esta última oportunidade, ajam de forma proativa e procurem mais recompensas para si e para as suas equipas!
+
+Costa, [2026.12.23 19:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7d28eb1fa8051052d502c2285bb55583b8e2d7b5623a5a95d0eebc7f3b3fd06.png)
+[Contexto 2](../../assets/originals/9a17a87ef7368abae45b44c16f90d90e06b0a85a0642cb306bc278e7021e5ad4.png)
+[Contexto 3](../../assets/originals/f5ec5d9afc59229a1557d3aee0510d7336d0462f8c9b55fb9bae0eef594c5cdd.png)
+[Contexto 4](../../assets/originals/b9acdf587875066f588f245ea7926a00765d87e6cf617ac6d7d9b0aade8c71d8.png)
+[Contexto 5](../../assets/originals/e1e874851763ad07bcaa6580dbe5fff181e57e7df6b7c35cf2de941265a582f6.png)
+[Contexto 6](../../assets/originals/37c3e376c4c2da2e8d82d1cd3f01077446ca1ddc40700fe4fcefb734cedda196.png)
+[Contexto 7](../../assets/originals/a38da9be2e9a531bb102efccca226ac17bf57b613403a9452ab331ae7088284b.png)
+[Contexto 8](../../assets/originals/4402dbf7bdc5cebf2317de70029a688bd7da6195ca6e74bc940b20e239d79407.png)
+
