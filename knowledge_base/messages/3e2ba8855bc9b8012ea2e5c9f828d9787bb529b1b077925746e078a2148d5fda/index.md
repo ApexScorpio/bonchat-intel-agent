@@ -6471,3 +6471,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/98477ae0560666a2e832753bdb546bce80ffa1710f8ab8cf47dadc4ce1c8414e.png)
 [Contexto 8](../../assets/originals/60b99f8f9334acc890a85490cb77c03805006cc4a03e435330e519d6a9a928de.png)
 
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/132a6d5732a1a94fcfaf4a5a111f22d4d535c00497dfaca5f6a319ff768c1b14.png)
+
+```text
+TIMI, [2026.12.23 13:44]
+[ Foto ]
+
+TIMI, [2026.12.23 13:44]
+[ Foto ]
+
+TIMI, [2026.12.23 13:44]
+[ Foto ]
+
+TIMI, [2026.12.23 13:44]
+[ Foto ]
+
+TIMI, [2026.12.23 13:44]
+🎉 O Natal está quase a chegar, e a TIMI incentiva todos os parceiros a participar ativamente na atividade de oferta de presentes natalícios, enviando votos sinceros aos amigos.
+
+💝 Podem comunicar ao vosso gestor o vosso plano de oferta de presentes; depois de obterem aprovação, já podem comprar os presentes de Natal de acordo com o plano aprovado.
+
+🌟 Vamos transmitir carinho com ações concretas e, ao mesmo tempo que fortalecemos as amizades, dar a conhecer a cultura empresarial da TIMI a mais amigos!
+
+Sílvia Diogo, [2026.12.23 13:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/60b99f8f9334acc890a85490cb77c03805006cc4a03e435330e519d6a9a928de.png)
+[Contexto 2](../../assets/originals/7a0d5d05f885956c7d10ca7f0abe9d93811fac0eb4a84ad5f19dee7271e1b926.png)
+[Contexto 3](../../assets/originals/c83dab892380d51ca46bc75f16b5ee11ee70031c63d225228433c0d547fc169c.png)
+[Contexto 4](../../assets/originals/1f13a3889dc84a609c577ac56287d064c8b0ebe73ba9d55902a650f559827c80.png)
+[Contexto 5](../../assets/originals/ab137e3e1eec607e8ae8a9183ef7f315a3113fd6919581f366e23f09e67d9a18.png)
+[Contexto 6](../../assets/originals/6cb314696c269ae50493c77e86f86d537a3c04e5640c03a2161ae877ed2c691e.png)
+[Contexto 7](../../assets/originals/c203feb65458bc71045c58f5c9f3aa30468a6df0f04f8b30194c4525b3324785.png)
+[Contexto 8](../../assets/originals/132a6d5732a1a94fcfaf4a5a111f22d4d535c00497dfaca5f6a319ff768c1b14.png)
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/2f95214b90cee00ad18eb4ec41822ca6eed0d80bb3f99e951d5d766d483f83de.png)
+
+```text
+Noleto, [2026.12.23 13:29]
+[ Foto ]
+
+Noleto, [2026.12.23 13:29]
+[ Foto ]
+
+Erick, [2026.12.23 13:33]
+[ Foto ]
+
+Erick, [2026.12.23 13:33]
+Mais um levantamento com sucesso ✅
+
+TIMI, [2026.12.23 13:44]
+[ Foto ]
+
+TIMI, [2026.12.23 13:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/132a6d5732a1a94fcfaf4a5a111f22d4d535c00497dfaca5f6a319ff768c1b14.png)
+[Contexto 2](../../assets/originals/7945c91014860f4c9c39bf7f869266b1a5ce6bb59562c6a49727cea7c882d569.png)
+[Contexto 3](../../assets/originals/bb525103207b0e27df495a473884d0c5074edc4f3aff81437b715a44553da77e.png)
+[Contexto 4](../../assets/originals/561c1a672c7b7a9b16b233d1cc8ba64d75c6bbbee9929052436cf46bbcc4880c.png)
+[Contexto 5](../../assets/originals/8ee3552f7dc7b5d90040d29e521bfa92d6e9194a1c8856b48e659697c92e9fce.png)
+[Contexto 6](../../assets/originals/fceaed161e89d78b70e1802c92b6c600de190b4f61632eb1fb74624f76a9047a.png)
+[Contexto 7](../../assets/originals/e9e7bff7bad125776cbcd1b8432d3945644b443ab3dabaf2630e7e9fe2f77e0e.png)
+[Contexto 8](../../assets/originals/2f95214b90cee00ad18eb4ec41822ca6eed0d80bb3f99e951d5d766d483f83de.png)
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/ceb0636b8eb271266b8a478b69ed1e135523a532cc3b4da036d180d1f29ad525.png)
+
+```text
+Sílvia Diogo, [2026.12.23 13:21]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Sílvia Diogo, [2026.12.23 13:21]
+Se forem organizar um jantar tenham atenção ao número de pessoas que convidam e á porção por pessoa.
+Se possível peçam fatura em separado das restantes compras para casa 🙏🙏
+Se tiverem alguma dúvida por favor perguntem, estamos aqui para vos ajudar.
+
+BB, [2026.12.23 13:23]
+[ Foto ]
+
+BB, [2026.12.23 13:24]
+Olá a todos, sou a BB. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Noleto, [2026.12.23 13:29]
+[ Foto ]
+
+Noleto, [2026.12.23 13:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f95214b90cee00ad18eb4ec41822ca6eed0d80bb3f99e951d5d766d483f83de.png)
+[Contexto 2](../../assets/originals/956cb44ac64f38c4d55c1791b4a2d184e2f2e2417c2949ca94d5b289de2a37cc.png)
+[Contexto 3](../../assets/originals/513db3550d1b14827c1ed91a50bdc73550a6c5eff4e5a83d98441821270ea527.png)
+[Contexto 4](../../assets/originals/066681d3bcd453236ff01c896f42b5a47aa49267ddb2bd77047452f2590894c6.png)
+[Contexto 5](../../assets/originals/c473745cc63a820078f8e35b8164ea6c43686b34f1eca8e1304d51ae59a2ad1b.png)
+[Contexto 6](../../assets/originals/fd17d0c802c098bbfb4ee524f889221b6020a6b1d5ad0bd65e25e2a729c9289c.png)
+[Contexto 7](../../assets/originals/21bd174d7731df9e1feeb7d08a880da7cd25d05bc335351a022cf604e8460197.png)
+[Contexto 8](../../assets/originals/ceb0636b8eb271266b8a478b69ed1e135523a532cc3b4da036d180d1f29ad525.png)
+
