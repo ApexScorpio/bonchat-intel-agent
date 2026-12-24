@@ -1061,3 +1061,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f5b4adebc03a7b9f5d32ab46c794df7244d61b754ca3f2c267f2aec78d0cdae7.png)
 [Contexto 8](../../assets/originals/d2854c5e406b5e857962a1a6a8a3d7cfdbc6d208f65bf2ca675f40b6b74f182f.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/6ed10088e8cb39e770c0b8ee29c8c4cfa3094e277d7d3fbe68466c555cd7558a.png)
+
+```text
+Monteiro, [2026.12.23 20:00]
+presente
+
+paka, [2026.12.23 20:00]
+presencia marcada
+
+vania, [2026.12.23 20:00]
+boa noite
+
+Odete Mateus, [2026.12.23 20:00]
+boa noite
+
+Gusttavo, [2026.12.23 20:00]
+Presente
+
+carvalho, [2026.12.23 20:00]
+Presente
+
+marcilene, [2026.12.23 20:00]
+[ Foto ]
+
+Nataliya, [2026.12.23 20:00]
+presente
+
+Paula Marques, [2026.12.23 20:00]
+James Vick
+
+Tatiane, [2026.12.23 20:00]
+presente
+
+Hernani, [2026.12.23 20:00]
+presente
+
+Célia, [2026.12.23 20:00]
+[ Foto ]
+
+Nobre, [2026.12.23 20:00]
+Ja Não pediram 500 mil vezes pra não dizer BOA NOITE?!?!
+
+LOURDINHA, [2026.12.23 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d2854c5e406b5e857962a1a6a8a3d7cfdbc6d208f65bf2ca675f40b6b74f182f.png)
+[Contexto 2](../../assets/originals/f8433b18313f701e63e1402f215a3c7fa1158a1607dc2d56575bc565f1165a24.png)
+[Contexto 3](../../assets/originals/280929491fd588d7df4c139b01c32e9783372f788023329ef73905952e0a0f4b.png)
+[Contexto 4](../../assets/originals/333efd43c53e09f53afa191282c4a7a6e98ee961adcd18ed895ec9cd36bf7f88.png)
+[Contexto 5](../../assets/originals/93455f608866a1e1e3146085947febae2df7f232ec7704230639e153a0f56661.png)
+[Contexto 6](../../assets/originals/2b477e5e1faefd216945ec8ae2b11444498d089772e721f0cf925339abef4d83.png)
+[Contexto 7](../../assets/originals/2331311d348bab6c312af0986a890baa59b41301db0f5a99d5ad9c179b1c17f7.png)
+[Contexto 8](../../assets/originals/6ed10088e8cb39e770c0b8ee29c8c4cfa3094e277d7d3fbe68466c555cd7558a.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/4c94ae14200e0e093c9b661bf50ce7d08ee203c697833b0453bbe56f04f044be.png)
+
+```text
+Tania Martins, [2026.12.23 20:00]
+[ Foto ]
+
+Cardoso, [2026.12.23 20:00]
+[ Foto ]
+
+voroshylova lyubov, [2026.12.23 20:00]
+espero reuniao
+
+Nobre, [2026.12.23 20:00]
+Ja Não pediram 500 mil vezes pra não dizer BOA NOITE?!?!
+
+Dja Araujo, [2026.12.23 20:00]
+presentw
+
+LOURDINHA, [2026.12.23 20:00]
+[ Foto ]
+
+Tortosa, [2026.12.23 20:00]
+hola💚🇪🇸
+
+A.moreno, [2026.12.23 20:00]
+carrega timi
+
+Hélder, [2026.12.23 20:00]
+Presente
+
+Maksym, [2026.12.23 20:00]
+presente
+
+nicole, [2026.12.23 20:00]
+Presente
+
+Wagner, [2026.12.23 20:00]
+Boa noite
+
+Monteiro, [2026.12.23 20:00]
+presente
+
+paka, [2026.12.23 20:00]
+presencia marcada
+
+vania, [2026.12.23 20:00]
+boa noite
+
+Odete Mateus, [2026.12.23 20:00]
+boa noite
+
+Gusttavo, [2026.12.23 20:00]
+Presente
+
+carvalho, [2026.12.23 20:00]
+Presente
+
+marcilene, [2026.12.23 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6ed10088e8cb39e770c0b8ee29c8c4cfa3094e277d7d3fbe68466c555cd7558a.png)
+[Contexto 2](../../assets/originals/fd313ccf41fb3fe9e66f97932b2a0455b0c0c4b2842ace63c19f471b0d30d54e.png)
+[Contexto 3](../../assets/originals/52314b8328e6cb563b15eca886f139458a82a027695f3bba50127d2309536256.png)
+[Contexto 4](../../assets/originals/81e97c512445ffce8999ebbfc76b5da365854702b35c59825674f648c0d18685.png)
+[Contexto 5](../../assets/originals/2eb1dc103d8c3ce7dbb439e65c61e4ee157c99c22d5d35ae5c8f65635b97b675.png)
+[Contexto 6](../../assets/originals/1511ef4eff963dbc1152ba53a3dc27fd251bb0cca078ae7d72eee7c21dd85122.png)
+[Contexto 7](../../assets/originals/5cabceb4b17105af5c2ebf59ebf7a0439b999dd5238b80d74a019abd488547a6.png)
+[Contexto 8](../../assets/originals/4c94ae14200e0e093c9b661bf50ce7d08ee203c697833b0453bbe56f04f044be.png)
+
