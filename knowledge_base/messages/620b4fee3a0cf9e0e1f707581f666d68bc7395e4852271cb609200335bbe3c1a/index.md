@@ -15457,3 +15457,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/12a813432144244f9a1317698a1c2fcfbba82c39e9949a3ffb3a4821a64f84ac.png)
 [Contexto 8](../../assets/originals/908b258367abb4a460a40332bd01f2894ae1fe13e0721cb51e7869f7b59f3c73.png)
 
+## Bloco 280
+
+[Imagem de contexto](../../assets/originals/1db4383b1a51666136aa440cd533a970b67a6a733c54dcbe37b7577d00b51b52.png)
+
+```text
+carla, [2026.12.23 14:22]
+[ Foto ]
+
+PLK2, [2026.12.23 14:22]
+parabéns pela conquista
+
+lei, [2026.12.23 14:25]
+[ Foto ]
+
+lei, [2026.12.23 14:27]
+bom dia
+
+Francisco, [2026.12.23 14:28]
+[ Foto ]
+
+M、aA, [2026.12.23 14:29]
+Não fiques sempre a enviar essas conversas sem sentido
+
+Olivia, [2026.12.23 14:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/908b258367abb4a460a40332bd01f2894ae1fe13e0721cb51e7869f7b59f3c73.png)
+[Contexto 2](../../assets/originals/24e6c2809bd9d4ba9dfe7e71ce944a25c8fd26703bea5ac990343d61d6e2d05f.png)
+[Contexto 3](../../assets/originals/f0196e83bd95bb7c0355e2b211fdf1d62824fce6b9c65b76af5385357bbe4e61.png)
+[Contexto 4](../../assets/originals/0279eefa56b4dd826b838db8d064f2bcab811347437a63147d3af2ca667a71bd.png)
+[Contexto 5](../../assets/originals/889e823c99e1f8f77382c5a8bfbf2046bad34778c6b490da980ee744d740acd4.png)
+[Contexto 6](../../assets/originals/7e3d6fbb4099564c1911c8811c56487a0547d7a72bfbb6c848f43de772303de2.png)
+[Contexto 7](../../assets/originals/27a758e5721766f22dff461a65925c243c03328c06463b14144f38465b800d97.png)
+[Contexto 8](../../assets/originals/1db4383b1a51666136aa440cd533a970b67a6a733c54dcbe37b7577d00b51b52.png)
+
+## Bloco 281
+
+[Imagem de contexto](../../assets/originals/7c69576c5130b59a19b1f1dea8299d02e87801383af15ecbb338e264852c0ea3.png)
+
+```text
+Esteves, [2026.12.23 14:17]
+[ Foto ]
+
+Esteves, [2026.12.23 14:17]
+Nos preparativos para o Jantar de Natal
+
+Esteves, [2026.12.23 14:18]
+Com o apoio do nosso gestor Alexey irei organizar o jantar de Natal
+
+Ba, [2026.12.23 14:18]
+bom dia 😘
+
+António Gomes, [2026.12.23 14:20]
+[ Foto ]
+
+Neydynha, [2026.12.23 14:21]
+Isso, estou falando!
+
+carla, [2026.12.23 14:22]
+[ Foto ]
+
+PLK2, [2026.12.23 14:22]
+parabéns pela conquista
+
+lei, [2026.12.23 14:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1db4383b1a51666136aa440cd533a970b67a6a733c54dcbe37b7577d00b51b52.png)
+[Contexto 2](../../assets/originals/e3de49979d6b8a3744eb6fd4881c09e2b0ee254bcbf8186df7546700cc201315.png)
+[Contexto 3](../../assets/originals/6d0df5d43c2aad021dc7ee4e429d547d8fc805c2cf88b4c6083b05f20150e4c2.png)
+[Contexto 4](../../assets/originals/d9321923d5d79a82d84a8061f4a87ee48028c3cec146552f1064e8e1af120fe3.png)
+[Contexto 5](../../assets/originals/c12124cca3741751f0d698199f28f74d0aa52a1de8c6ccfcd8111c9c7562f607.png)
+[Contexto 6](../../assets/originals/4a764f6d0f28957b2e2d6cd421dc9e299aa18201dbedb94c85e8e686557d5abc.png)
+[Contexto 7](../../assets/originals/89b76cc76c6e416850e33aa5906cd31186f7bb118b7f87bffc58e84b3bc93ca0.png)
+[Contexto 8](../../assets/originals/7c69576c5130b59a19b1f1dea8299d02e87801383af15ecbb338e264852c0ea3.png)
+
+## Bloco 282
+
+[Imagem de contexto](../../assets/originals/acf8a6d76aaef7c74b96e809588397e9a3a86e059d5d83d72cb65b5bd5a8a49e.png)
+
+```text
+Esteves, [2026.12.23 14:17]
+[ Foto ]
+
+Esteves, [2026.12.23 14:17]
+[ Foto ]
+
+Esteves, [2026.12.23 14:17]
+[ Foto ]
+
+Esteves, [2026.12.23 14:17]
+[ Foto ]
+
+Esteves, [2026.12.23 14:17]
+Nos preparativos para o Jantar de Natal
+
+Esteves, [2026.12.23 14:18]
+Com o apoio do nosso gestor Alexey irei organizar o jantar de Natal
+
+Ba, [2026.12.23 14:18]
+bom dia 😘
+
+António Gomes, [2026.12.23 14:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ebab87924b10e268e029fc5a710db23cb8405b53115339c0f818d9c0e5d38d72.png)
+[Contexto 2](../../assets/originals/042c84d09738a9abacd69042011f066bdd84654718fb089a1703460ba9dc0ebc.png)
+[Contexto 3](../../assets/originals/1aac5149b03610bd49744fbfe969e1900609776288bfabab3f741aa1c9adc538.png)
+[Contexto 4](../../assets/originals/6203eee575ff26a2b19e722a8cb7a0cdedfa064aba9162912ba75598f34ba789.png)
+[Contexto 5](../../assets/originals/9e97b50ac3e807c889c5b74b83e5e1d9fb7071f31db27e2cebbaf9851fff1207.png)
+[Contexto 6](../../assets/originals/3b92d33dfc3e5e644eb3e19172e5210ddbb70a19725349534bf3ca30bb56440c.png)
+[Contexto 7](../../assets/originals/fac73308c806f5bc21d9ad0f7e045b7ed120a04e39164638ccc60a7ece0e7d87.png)
+[Contexto 8](../../assets/originals/acf8a6d76aaef7c74b96e809588397e9a3a86e059d5d83d72cb65b5bd5a8a49e.png)
+
