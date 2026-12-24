@@ -4590,3 +4590,153 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/8742c1b561efa411db7423e6c047530af921f921622cabad0a87139513c77a24.png)
 [Contexto 9](../../assets/originals/d0e52389b0fafcf54045e80328e29211b91899b7f06263bd160deacff599308c.png)
 
+## Bloco 80
+
+[Imagem de contexto](../../assets/originals/3ce04416fcb76219677373f3f70d6bf2923153d56eb13c7c15cb1d6c6bd03218.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.23 17:25]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:25]
+Fátima parabéns nova agente nível 1
+
+Nuno Ferreira TIMI, [2026.12.23 17:25]
+E parabéns a mim agente nível 2
+
+Paula Ferreira, [2026.12.23 17:25]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+Top
+
+Marco, [2026.12.23 17:26]
+Obrigado Aline, é um prazer poder ajudar.
+vocês são todos muito queridos
+
+Nuno Ferreira TIMI, [2026.12.23 17:27]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:27]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0e52389b0fafcf54045e80328e29211b91899b7f06263bd160deacff599308c.png)
+[Contexto 2](../../assets/originals/90580ba3cad1ddbd60276de658a8e29774124bc4ad87be5d296c3dc1f16f2649.png)
+[Contexto 3](../../assets/originals/e899d7fcf87e990047056866ee7e76cbe0932c4f1744bf7152a2e017589eae4e.png)
+[Contexto 4](../../assets/originals/4e435ef3b13a036c6698d0997ba463f4d4f6a72f0a8ac7cb1d3029f4a1bc218e.png)
+[Contexto 5](../../assets/originals/5433af76d3748daebf29776a7f2921e3769c5a02858fa27611e455159f9e2b2e.png)
+[Contexto 6](../../assets/originals/ac7beb82408fd316c6dd7bd4ad23f857b248faebf68d74ade852b69a0fbc1afc.png)
+[Contexto 7](../../assets/originals/6f06353c8f251124f2b3d4882e21c6332d647941dd53f097dfbda8393ef68350.png)
+[Contexto 8](../../assets/originals/3ce04416fcb76219677373f3f70d6bf2923153d56eb13c7c15cb1d6c6bd03218.png)
+
+## Bloco 81
+
+[Imagem de contexto](../../assets/originals/bf16f60e71bde12bc6afdfa20224189f174af22ce924ce35bf633e427034895c.png)
+
+```text
+Marco, [2026.12.23 17:22]
+[ Vídeo ]
+
+gela, [2026.12.23 17:23]
+[ Foto ]
+
+gela, [2026.12.23 17:23]
+Olá a todos, sou a Gela. Acabei de convidar 1 amigo para se juntar à TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Ganho desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% da comissão de convite: 202.5 USDT
+Rendimento acumulado: 607.5 USDT
+O meu amigo recebeu 7 dias de direito de utilização T6: 121x7=847 USDT
+
+Obrigada ao meu gestor pela ajuda; e obrigada à empresa TIMI.
+
+Aline, [2026.12.23 17:23]
+O Marco merece destaque! Sabe muito bem todos os processos, tem uma inteligência gigante, por acaso me surpreendeu. A Salomé igual.
+Estive com a loja cheia e eles ajudaram-me a mim e ao Carlos, bastante
+
+Nuno Ferreira TIMI, [2026.12.23 17:25]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:25]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:25]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:25]
+Fátima parabéns nova agente nível 1
+
+Nuno Ferreira TIMI, [2026.12.23 17:25]
+E parabéns a mim agente nível 2
+
+Paula Ferreira, [2026.12.23 17:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ce04416fcb76219677373f3f70d6bf2923153d56eb13c7c15cb1d6c6bd03218.png)
+[Contexto 2](../../assets/originals/c37e66160a8c76fc1198709a88107510dbbc5054331ce6db862bbc668cb43b6d.png)
+[Contexto 3](../../assets/originals/e363ed57839db511757621d4f12f8b166a6fe8ecdd1ce52d95c252f20df5ba33.png)
+[Contexto 4](../../assets/originals/edfe09b796c3e9cdba6ef166e23ae8852b2bfb654af92bbd40c6d000d18dd435.png)
+[Contexto 5](../../assets/originals/5520e8ab45ac2ab4f61a4a7ba99e9f10fe9699e250b9893a8940b55ac9049ed5.png)
+[Contexto 6](../../assets/originals/6ee34871ef9e1f275ab4e094de3a1aa9f7ca1938e9c210e263cb1bb700c1b512.png)
+[Contexto 7](../../assets/originals/cdd342fe2019fb64d0b4c25ce983b92429d7130389f77138de4a9c672a0490c8.png)
+[Contexto 8](../../assets/originals/bf16f60e71bde12bc6afdfa20224189f174af22ce924ce35bf633e427034895c.png)
+
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/e0792c47ffc4b1ca9df4ddc301850f080f936380e91a54a3ed6077f94f846f2a.png)
+
+```text
+Marco, [2026.12.23 17:21]
+[ Foto ]
+
+Marco, [2026.12.23 17:21]
+[ Foto ]
+
+Marco, [2026.12.23 17:21]
+[ Foto ]
+
+Marco, [2026.12.23 17:22]
+[ Vídeo ]
+
+Marco, [2026.12.23 17:22]
+[ Vídeo ]
+
+Marco, [2026.12.23 17:22]
+[ Vídeo ]
+
+Marco, [2026.12.23 17:22]
+[ Vídeo ]
+
+gela, [2026.12.23 17:23]
+[ Foto ]
+
+gela, [2026.12.23 17:23]
+Olá a todos, sou a Gela. Acabei de convidar 1 amigo para se juntar à TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Ganho desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% da comissão de convite: 202.5 USDT
+Rendimento acumulado: 607.5 USDT
+O meu amigo recebeu 7 dias de direito de utilização T6: 121x7=847 USDT
+
+Obrigada ao meu gestor pela ajuda; e obrigada à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf16f60e71bde12bc6afdfa20224189f174af22ce924ce35bf633e427034895c.png)
+[Contexto 2](../../assets/originals/834b06dc5b824a6e926b7ef2f4b177592f7f06055afa83370cc70caaa31ffc59.png)
+[Contexto 3](../../assets/originals/390a2deba9f4b90dfa4f879f68bcb3fd5385271ac96bd9c34d515f8f042c074b.png)
+[Contexto 4](../../assets/originals/44c1646d6bad7452aa46475112c7793b0f2253c1f0617806cf9a402de1534b25.png)
+[Contexto 5](../../assets/originals/606e62136e0fa52fd33b4b9df97538e1015ed59d57f89f723ac9476b02922c79.png)
+[Contexto 6](../../assets/originals/ee97def863bdbf3affcb7960a2821e5a8ceec84c414de2b4db44393a509540c5.png)
+[Contexto 7](../../assets/originals/cd60d2aa33e64121711ebcfaa6ae48eb587fe79cc7ae96016ca44e31079f0b15.png)
+[Contexto 8](../../assets/originals/e0792c47ffc4b1ca9df4ddc301850f080f936380e91a54a3ed6077f94f846f2a.png)
+
