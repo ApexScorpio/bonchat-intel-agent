@@ -15006,3 +15006,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2d66c6e27b263ba28484de9ef7157892ab41deebca46902344c934ea9c7cf9fa.png)
 [Contexto 8](../../assets/originals/11f824ea2b88191890c31fa3a5dcebb5e60fd88cfab05b76a4088be99303b723.png)
 
+## Bloco 270
+
+[Imagem de contexto](../../assets/originals/2cf0cf3273cc31dcb69b23a6f2eac269b04510df27f396ca9ed1daf37f31d070.png)
+
+```text
+Simoes1974, [2026.12.23 15:06]
+[ Foto ]
+
+Diogo Figueiredo, [2026.12.23 15:07]
+[ Foto ]
+
+Victor De Avila, [2026.12.23 15:07]
+[ Foto ]
+
+Rodrigo rodrigues, [2026.12.23 15:11]
+olá a todos desejo um feliz Natal e um próspero ano novo a todos
+
+Dolores, [2026.12.23 15:11]
+Os membros da equipa poderem participar juntos neste tipo de atividade não só reforça a comunicação como também torna a época festiva mais animada
+
+Rodrigo rodrigues, [2026.12.23 15:12]
+[ Foto ]
+
+Ferr.:, [2026.12.23 15:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/35bc2ad7c48b6115c47edc026a10fb5cdcdda88670547762f286c973099979a3.png)
+[Contexto 2](../../assets/originals/efc7132178b1cc8709f2f5dc5d2c1f4b099b0f6b840523f1eb258baea4111b6f.png)
+[Contexto 3](../../assets/originals/6029ea0a70c4fde6c58e83a7130f8bd2035d09f1391b928d09dc4620671ba5b6.png)
+[Contexto 4](../../assets/originals/a174314f231664fa99001d377a34e637592f13ba172871e8bfe273caa4215f8c.png)
+[Contexto 5](../../assets/originals/ccc28065791675b166a2f252f851d12fd5d46cea5c12a42c403e40a74877cd54.png)
+[Contexto 6](../../assets/originals/10cea57ef91119bcd307f4bd24ec23350a6519a639db36fa092b6e2c5252ba10.png)
+[Contexto 7](../../assets/originals/9acfbe63bd197699dba9bbbf91e8f032392dd97505b52e6fdc5afe0c5288ddf6.png)
+[Contexto 8](../../assets/originals/2cf0cf3273cc31dcb69b23a6f2eac269b04510df27f396ca9ed1daf37f31d070.png)
+
+## Bloco 271
+
+[Imagem de contexto](../../assets/originals/2034e5093de13df3113879d235e026e7ab8d0e7f59e5450c31efe8b23acb7ef6.png)
+
+```text
+Simoes1974, [2026.12.23 15:05]
+[ Foto ]
+
+Simoes1974, [2026.12.23 15:06]
+[ Foto ]
+
+Simoes1974, [2026.12.23 15:06]
+[ Foto ]
+
+Simoes1974, [2026.12.23 15:06]
+[ Foto ]
+
+Diogo Figueiredo, [2026.12.23 15:07]
+[ Foto ]
+
+Victor De Avila, [2026.12.23 15:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2cf0cf3273cc31dcb69b23a6f2eac269b04510df27f396ca9ed1daf37f31d070.png)
+[Contexto 2](../../assets/originals/2173c17b9823bfbe5776bf20e6caa896f573b46ec397af1f8d3e07f75f4c1b4b.png)
+[Contexto 3](../../assets/originals/9f40055d3ea38fe54f91c032c31f673629b4f6d6b7ba0f757370e3d86ef93c6d.png)
+[Contexto 4](../../assets/originals/0f6e7493c99daf21026facc182ca9d02ff16e1cd1a7678a6e76fa441413f4b98.png)
+[Contexto 5](../../assets/originals/de7a8702a23fb4de180e051576eff0dcff127cee4ccb7865fe0a9e11d4673a52.png)
+[Contexto 6](../../assets/originals/454f3aa0c1276c836cbf1a4e882b8e06328e6aa6bbe525e196dae316c84ead3e.png)
+[Contexto 7](../../assets/originals/b25043fe00b4421802714dcce6da449553fd0d44e8f875acfa744440f512a86e.png)
+[Contexto 8](../../assets/originals/2034e5093de13df3113879d235e026e7ab8d0e7f59e5450c31efe8b23acb7ef6.png)
+
