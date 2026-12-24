@@ -12650,3 +12650,166 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/efc0d0257a607eeca418c03e375d8f68e64d5d3c7c5e3babe2b554bdad574c58.png)
 [Contexto 8](../../assets/originals/8f3cfffafab9bbf0e93a3ceefb66858cacb0ca5e88f2e7320ac9405bea15f9d6.png)
 
+## Bloco 228
+
+[Imagem de contexto](../../assets/originals/d78b04cdeb6db57448dfd0f419c092fd5ae1c88c670dea477cdbbc6b482b06be.png)
+
+```text
+Hugo Costa, [2026.12.23 16:19]
+obrigado
+
+Mihaela ghet, [2026.12.23 16:19]
+[ Foto ]
+
+Patrícia, [2026.12.23 16:19]
+1.7 obrigada
+
+diego, [2026.12.23 16:19]
+[ Foto ]
+
+Manuel 👑, [2026.12.23 16:19]
+0.24
+
+diego, [2026.12.23 16:19]
+obrigado timi
+
+Juyce, [2026.12.23 16:19]
+obrigado timi
+
+Iris, [2026.12.23 16:19]
+[ Vídeo ]
+
+Cristian, [2026.12.23 16:19]
+peguei o numero da sorte!
+
+Simoes1974, [2026.12.23 16:19]
+[ Foto ]
+
+Manuel 👑, [2026.12.23 16:20]
+obrigado
+
+diego, [2026.12.23 16:20]
+[ Foto ]
+
+Simoes1974, [2026.12.23 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad04fc3e4896fa25f09af3990d26b348e897cb976da8a693b99ef3f37f778b82.png)
+[Contexto 2](../../assets/originals/f715d7690da2643abc80b52324ab428714f05e26e385ae0fb58cd9e81d5806fc.png)
+[Contexto 3](../../assets/originals/879b3941601be1a3abcd7c17aacc932400ce00accf1052a88cf71bc83def7500.png)
+[Contexto 4](../../assets/originals/80fc0e853672726035943187c90ad5b6ff9fd10f316a63e70cb05f9bec36d7a3.png)
+[Contexto 5](../../assets/originals/a6363cf8a450fa1a248ce51a9d53290b1a7bec2ddcb294f2c9dd51215874aa5f.png)
+[Contexto 6](../../assets/originals/8a14624ed84efc2cd2e1d05ed911a0a2f427fc361fa6c51156ebb0204768232b.png)
+[Contexto 7](../../assets/originals/0299b6da19fa8760b137ac52edd4b313033f8991158b601d33dd0886af94aba1.png)
+[Contexto 8](../../assets/originals/d78b04cdeb6db57448dfd0f419c092fd5ae1c88c670dea477cdbbc6b482b06be.png)
+
+## Bloco 229
+
+[Imagem de contexto](../../assets/originals/09fffd898f1e9c159b7fa61f9f8b15dbd4eaa79e74ca3c7da693976be53072ed.png)
+
+```text
+Hugo Costa, [2026.12.23 16:19]
+[ Foto ]
+
+Patrícia, [2026.12.23 16:19]
+[ Foto ]
+
+Acacio, [2026.12.23 16:19]
+[ Foto ]
+
+Andreia, [2026.12.23 16:19]
+[ Foto ]
+
+Hugo Costa, [2026.12.23 16:19]
+obrigado
+
+Mihaela ghet, [2026.12.23 16:19]
+[ Foto ]
+
+Patrícia, [2026.12.23 16:19]
+1.7 obrigada
+
+diego, [2026.12.23 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d78b04cdeb6db57448dfd0f419c092fd5ae1c88c670dea477cdbbc6b482b06be.png)
+[Contexto 2](../../assets/originals/9e40020d3e146e025ef39316ff03f53dbd866029c2b1e8a4adbb3b864161994c.png)
+[Contexto 3](../../assets/originals/dd05b5a8664fbbd633496273f8e69dcafdebeabe6e64b31c66be4438a027e1d8.png)
+[Contexto 4](../../assets/originals/5b47b911b9dd8bf2669d213673ba58f328469c90b70f8c85027a8f26c2b23eb6.png)
+[Contexto 5](../../assets/originals/c1a9a48b64997ded6d9316e1b2f6ffa1224c0b4a9ba7c846266ef2043ab62173.png)
+[Contexto 6](../../assets/originals/f6d5ab67a59f22e2620c05d0cc1d1f5713de400b8f64504eaf6ff6538d32f0d8.png)
+[Contexto 7](../../assets/originals/3cca8dae3b07d21f59d779b40df9d0b6af91319a4bb9e836b481578b1d7f6b61.png)
+[Contexto 8](../../assets/originals/09fffd898f1e9c159b7fa61f9f8b15dbd4eaa79e74ca3c7da693976be53072ed.png)
+
+## Bloco 230
+
+[Imagem de contexto](../../assets/originals/c081cf70b4e80a784605808b63e068253018cbb98bf2375bc2403269a4a6d9e7.png)
+
+```text
+SERGIOSILVA, [2026.12.23 16:19]
+[ Foto ]
+
+Azorianguy, [2026.12.23 16:19]
+congrads
+
+Neto, [2026.12.23 16:19]
+tá bom
+
+Patrícia, [2026.12.23 16:19]
+0.48
+
+Neto, [2026.12.23 16:19]
+obrigado
+
+Infinity, [2026.12.23 16:19]
+[ Foto ]
+
+Infinity, [2026.12.23 16:19]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 1,31$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Ale, [2026.12.23 16:19]
+Deu nem tempo kkkk
+
+Ana pimpão, [2026.12.23 16:19]
+1.31
+
+Marisa Sousa, [2026.12.23 16:19]
+1.48 🥰🙏
+Amei o novo video e o gingle 🥰❤️
+
+Azorianguy, [2026.12.23 16:19]
+1.71
+
+Patrícia, [2026.12.23 16:19]
+Obrigada!
+
+Hugo Costa, [2026.12.23 16:19]
+[ Foto ]
+
+Patrícia, [2026.12.23 16:19]
+[ Foto ]
+
+Acacio, [2026.12.23 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09fffd898f1e9c159b7fa61f9f8b15dbd4eaa79e74ca3c7da693976be53072ed.png)
+[Contexto 2](../../assets/originals/1a956ee5029596217bd80be3aa16b6753857f1e5da7abacba7c512a6ba6d4757.png)
+[Contexto 3](../../assets/originals/3354de0752ad1ad4a06a8bdf2361ca9b3fba7749a2a2f1fece35ecfb531872cc.png)
+[Contexto 4](../../assets/originals/1407170ed94f9cf8696144e03c0abad09db035705c47b80e94e4dbdeb4f3d8af.png)
+[Contexto 5](../../assets/originals/5ab935ef68c2553c3d306393bd0f97738470c2d57fa4c3728d5e475d95d26a36.png)
+[Contexto 6](../../assets/originals/a3c42d1e74e5be837826f47b7d92120eecc172ade68b4ef2350b166f6871b885.png)
+[Contexto 7](../../assets/originals/e5215c0ecb127b2ca1dbbce01cf5dcc9e51ea195c222973b59bef14198092b28.png)
+[Contexto 8](../../assets/originals/c081cf70b4e80a784605808b63e068253018cbb98bf2375bc2403269a4a6d9e7.png)
+
