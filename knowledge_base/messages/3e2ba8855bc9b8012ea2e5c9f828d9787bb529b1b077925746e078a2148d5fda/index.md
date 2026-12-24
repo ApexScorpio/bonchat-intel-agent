@@ -7704,3 +7704,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c7beda6679aae9ab9c0d6cbbbe48f5fe35a037f07d0e94920cb72f1a33772529.png)
 [Contexto 8](../../assets/originals/8e578f978591e9beb278355cecfacccd3288a7c7fdf571dee9217c7fc1d69cfa.png)
 
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/198c28be6bfccf88f7cee8122a6f7b8685bb786a7c47825e63b0703487b7e190.png)
+
+```text
+Salomé, [2026.12.23 11:18]
+[ Foto ]
+
+Martim, [2026.12.23 11:18]
+Esta é uma foto do nosso evento de lançamento no Porto. Segundo os planos da empresa, o nosso próximo lançamento também está quase a chegar.
+
+Salomé, [2026.12.23 11:18]
+Recebido ❤️
+Gratidão Timi
+
+Sílvia Diogo, [2026.12.23 11:18]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:18]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+Anna Patterson, [2026.12.23 11:18]
+[ Foto ]
+
+Fernando, [2026.12.23 11:18]
+Bom dia, Família Timi.
+
+Fernando, [2026.12.23 11:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8e578f978591e9beb278355cecfacccd3288a7c7fdf571dee9217c7fc1d69cfa.png)
+[Contexto 2](../../assets/originals/c849ea70c4441cc4618613b2e425f724c82467b6a824ee4aeb5467a57114fe5c.png)
+[Contexto 3](../../assets/originals/dcd72f440a87fe9295230e60fdb668c82ff83ffa4932c7052f585b563f4ad1a2.png)
+[Contexto 4](../../assets/originals/1b7e621cadf9390bbf36f3591d2ec2ef147c77675d0c007092ce79f3b0e15107.png)
+[Contexto 5](../../assets/originals/3bca6847420c4c7769b716343f329386f99962dc8a4035c6f20df0a9cee9f66f.png)
+[Contexto 6](../../assets/originals/2ef2720da68ab30f9df3bba74e845c3cd1cd6a8fc1fccd81e87da877b67e47f9.png)
+[Contexto 7](../../assets/originals/735d24e72d963bcacd05bd160f972b45dd6e2009efdb3ad83c824d12537634e8.png)
+[Contexto 8](../../assets/originals/198c28be6bfccf88f7cee8122a6f7b8685bb786a7c47825e63b0703487b7e190.png)
+
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/284e234a33b8e380d0af35e6b9457a7c6ee100645a2000f9342000b8d53a2842.png)
+
+```text
+Manuel Duarte, [2026.12.23 11:16]
+Recebimento dos fundos da Timi 
+Obrigado Theodore,  obrigado Timi
+
+Martim, [2026.12.23 11:17]
+[ Foto ]
+
+Martim, [2026.12.23 11:17]
+[ Foto ]
+
+Martim, [2026.12.23 11:17]
+[ Foto ]
+
+Salomé, [2026.12.23 11:18]
+[ Foto ]
+
+Martim, [2026.12.23 11:18]
+Esta é uma foto do nosso evento de lançamento no Porto. Segundo os planos da empresa, o nosso próximo lançamento também está quase a chegar.
+
+Salomé, [2026.12.23 11:18]
+Recebido ❤️
+Gratidão Timi
+
+Sílvia Diogo, [2026.12.23 11:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01cc3f9a6af5019daac19e2b270f9846c43ecf98b3ec2949f865b7cd94d0d9b4.png)
+[Contexto 2](../../assets/originals/cd52a65b3b2e87cbe64f958448863682ade711d053775b90746461623549ff96.png)
+[Contexto 3](../../assets/originals/7732baa539faa2fd3c96f992722b625f4ce56f425b888432f99baf4f541f1e07.png)
+[Contexto 4](../../assets/originals/bc73a44ad2ca6831cc4229c3dada2f7b31d90b6975889dcfb689c49883ebe380.png)
+[Contexto 5](../../assets/originals/b369d52fbb7f84be208709f1eaab0fdfa2788c1bdbcf0f9e182122cbb6ac3644.png)
+[Contexto 6](../../assets/originals/3beb4ff8e0456c5fb43e973660cc8914c2a44f125a18eec9e845cb16f39eded7.png)
+[Contexto 7](../../assets/originals/ff7eb0da4d25672b5535fe5b20137bc329cedb023f6bf6f97a70f7d91a869af4.png)
+[Contexto 8](../../assets/originals/284e234a33b8e380d0af35e6b9457a7c6ee100645a2000f9342000b8d53a2842.png)
+
