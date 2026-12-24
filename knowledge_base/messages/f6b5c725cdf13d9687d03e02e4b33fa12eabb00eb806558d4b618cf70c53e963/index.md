@@ -10356,3 +10356,215 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e70be9ec61e49992de48da8d42ddda1930359bdfd2564e0349dd9e3a5846dbbb.png)
 [Contexto 8](../../assets/originals/186fa929b4323913dbea3f8cd9757bf0521b4061492d14b290203ed3bc2c40aa.png)
 
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/c02d634a12eddf5d665cc315c79bc313df77ee2c2f44f83714d548f8e5cfc034.png)
+
+```text
+Sylvinha, [2026.12.23 18:51]
+boa noite família Timi !
+
+Sylvinha, [2026.12.23 18:52]
+já saiu o código de agora a noite?
+
+TIMI, [2026.12.23 18:52]
+[ Foto ]
+
+TIMI, [2026.12.23 18:52]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+wesley, [2026.12.23 18:54]
+oi família  timi boa  noite
+
+Dolores, [2026.12.23 18:55]
+[ Foto ]
+
+Bica, [2026.12.23 18:55]
+Presente.
+
+Antunes, [2026.12.23 18:56]
+[ Foto ]
+
+Olga Dias, [2026.12.23 18:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f7cd1e00f69abb9472f0eafc4fdabf344f79d8a672bd8f02a06ffd85d9929c7.png)
+[Contexto 2](../../assets/originals/e5041ac2249ed0040796115275eb44185062cde9c845c0a82680b52f41a997e2.png)
+[Contexto 3](../../assets/originals/6e9183bae0e5a1f987e844e8fffa50624bfb7a2ce702fa031768510b80af6e54.png)
+[Contexto 4](../../assets/originals/899e3a7fe660305dfae76df23510a9ca8e6cc13c7e6ac66697d5d29138e235e8.png)
+[Contexto 5](../../assets/originals/5045b9ceb92179900a6fbfccb204de8e315950f81bc43e91a3cdc57b2f3d94f9.png)
+[Contexto 6](../../assets/originals/2ce4bb4eda36c754df83b3fa469804e5522b0308e6ef3eb9ea87195b4da30b57.png)
+[Contexto 7](../../assets/originals/b4c78f5003eb7cb2e2da7aa76977c6c233611baca1dc247af7394836ce6aa4f0.png)
+[Contexto 8](../../assets/originals/c02d634a12eddf5d665cc315c79bc313df77ee2c2f44f83714d548f8e5cfc034.png)
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/ac70ab90883da700cff5fdccfdeda716242e15d71a218d367774a2d93d36a011.png)
+
+```text
+Ribeiro, [2026.12.23 18:38]
+Boa noite
+
+Neydynha, [2026.12.23 18:39]
+Uau!
+
+Dhyne, [2026.12.23 18:40]
+obrigada pela recompensa TiMI 1,08
+
+Leonardo, [2026.12.23 18:40]
+[ Foto ]
+
+Francisco, [2026.12.23 18:40]
+👏🏻👏🏻
+
+M、aA, [2026.12.23 18:41]
+Cada presente está embrulhado de forma muito bonita 👏🏻👏🏻
+
+Barbosa, [2026.12.23 18:42]
+Boa noite
+
+Dolores, [2026.12.23 18:43]
+[ Foto ]
+
+Leonardo, [2026.12.23 18:43]
+Olá a todos, sou o Leonardo. Acabei de convidar 1 amigo para se juntar à TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% da comissão de convite: 97.5 USDT
+Rendimento de hoje até agora: 292.5 USDT
+O meu amigo recebeu 5 dias de direito de utilização T5: 63x5=315 USDT
+
+Obrigado ao meu gestor pela ajuda; e obrigado à empresa TIMI.
+
+Duarte, [2026.12.23 18:47]
+@Leonardo Parabéns 👏🏻👏🏻
+
+Silva, [2026.12.23 18:48]
+Boa noite
+
+herik, [2026.12.23 18:49]
+ola sou herik e recrutei duas pessoas e essas duas compraram a T5 👌🏻
+
+Silva, [2026.12.23 18:50]
+Parabéns Herik
+
+Francisco, [2026.12.23 18:50]
+Parabéns por a tua equipa ter adicionado dois membros com equipamento T5 👏🏻👏🏻
+
+Dede, [2026.12.23 18:50]
+Parabéns
+
+Davi, [2026.12.23 18:51]
+boa tarde
+
+Sylvinha, [2026.12.23 18:51]
+boa noite família Timi !
+
+Sylvinha, [2026.12.23 18:52]
+já saiu o código de agora a noite?
+
+TIMI, [2026.12.23 18:52]
+[ Foto ]
+
+TIMI, [2026.12.23 18:52]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c02d634a12eddf5d665cc315c79bc313df77ee2c2f44f83714d548f8e5cfc034.png)
+[Contexto 2](../../assets/originals/8755097eacf9743e78c42e10d3b4a6d70927687f2fd17dc97ddb6fd6a07b6d84.png)
+[Contexto 3](../../assets/originals/9118f3695abc9c3c6418f0952e0d599de9c0a468cf053f9237cf6e7460baf7f8.png)
+[Contexto 4](../../assets/originals/d60ac2e95ea6ec492d2a7719f8f31b4f0982299cd1e632557627f014cb7e9f93.png)
+[Contexto 5](../../assets/originals/bd01adb15f11d8a4acc60906ad81f21809803c59e38bf9ea4a391d59afbb070f.png)
+[Contexto 6](../../assets/originals/02f3753afac7f852d8b735a44e1ceef3641a95b24533d8340bea1acc282cf287.png)
+[Contexto 7](../../assets/originals/21a3cf76802f16f53945a64e6c1d7d98f94257f30e621b20f1bbc1d652a5e031.png)
+[Contexto 8](../../assets/originals/ac70ab90883da700cff5fdccfdeda716242e15d71a218d367774a2d93d36a011.png)
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/7e0d3ab6112552e08263aa373e0fe32159da97f5d9c37e628aaab71e7d1595bd.png)
+
+```text
+Leonardo, [2026.12.23 18:35]
+[ Foto ]
+
+perdomo, [2026.12.23 18:35]
+olaaaa a tofos
+
+TIMI, [2026.12.23 18:37]
+[ Foto ]
+
+TIMI, [2026.12.23 18:37]
+🎄 Nesta época cheia de amor e bênçãos, a TIMI espera que cada parceiro possa levar uma surpresa aos amigos que vos rodeiam.
+
+💐 Preparem antecipadamente a lista de amigos a quem querem oferecer presentes e contactem proativamente o vosso gestor para solicitar a verba para os presentes de Natal.
+
+❤️ Façam de um pequeno presente uma ponte de amizade, para que mais amigos conheçam a TIMI e sintam o calor da grande família TIMI!
+
+Leonardo, [2026.12.23 18:37]
+Recebi 50% de comissão e, ao mesmo tempo, o meu amigo ainda vai usufruir de 5 dias de rendimento do equipamento T5. Conseguiu juntar-se à TIMI com sucesso. 😊👍
+
+Andrade, [2026.12.23 18:37]
+[ Foto ]
+
+Andrade, [2026.12.23 18:37]
+[ Vídeo ]
+
+Andrade, [2026.12.23 18:37]
+[ Vídeo ]
+
+vidoi, [2026.12.23 18:37]
+Boa noite
+
+Andrade, [2026.12.23 18:37]
+[ Vídeo ]
+
+Ribeiro, [2026.12.23 18:38]
+Boa noite
+
+Neydynha, [2026.12.23 18:39]
+Uau!
+
+Dhyne, [2026.12.23 18:40]
+obrigada pela recompensa TiMI 1,08
+
+Leonardo, [2026.12.23 18:40]
+[ Foto ]
+
+Francisco, [2026.12.23 18:40]
+👏🏻👏🏻
+
+M、aA, [2026.12.23 18:41]
+Cada presente está embrulhado de forma muito bonita 👏🏻👏🏻
+
+Barbosa, [2026.12.23 18:42]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ac70ab90883da700cff5fdccfdeda716242e15d71a218d367774a2d93d36a011.png)
+[Contexto 2](../../assets/originals/23814c81c2902b83b8ee341a9c820eb060c26e678e0ad53370a32ae2387eb83a.png)
+[Contexto 3](../../assets/originals/793ed24f5f986388b9598cb1dfb044c59072b8b2eb2471c7c6750e996d16a048.png)
+[Contexto 4](../../assets/originals/9cf6054c725c4067f350ffb74084a07a7b3d7311bb76cbca1ae93f2eda07afe2.png)
+[Contexto 5](../../assets/originals/f8eecf1f4514108af1fba4bbd6dec72ebdf75aae82b6438b739fce193ad86997.png)
+[Contexto 6](../../assets/originals/569e80ba5f0b700b367e438c77a206a71725caaacca8a043fc307223195785b2.png)
+[Contexto 7](../../assets/originals/fc00e1d32f1290493296d40b8ba00455791e351cb060b79de59de4077c58cace.png)
+[Contexto 8](../../assets/originals/7e0d3ab6112552e08263aa373e0fe32159da97f5d9c37e628aaab71e7d1595bd.png)
+
