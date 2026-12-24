@@ -16130,3 +16130,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6d68e9b939b52050f0b7629592d4270ec69b55ab3f88052a755c3ca3f1c5582a.png)
 [Contexto 8](../../assets/originals/d9c1f7319c29b6dcd7a19bd4555e51f56c3543cc7bffd49059cfb295cc54f03e.png)
 
+## Bloco 294
+
+[Imagem de contexto](../../assets/originals/0bcdea4b25f7502380ad8a25f50cf990eaea493ea08ce86bc6dbcd7c2d2ae381.png)
+
+```text
+adriana, [2026.12.23 13:24]
+1.31
+
+mariocosta, [2026.12.23 13:24]
+[ Foto ]
+
+Carlos Leituga, [2026.12.23 13:24]
+[ Foto ]
+
+Carlos Leituga, [2026.12.23 13:24]
+@filipe
+
+Ana pimpão, [2026.12.23 13:24]
+1.38
+
+BB, [2026.12.23 13:24]
+Olá a todos, sou a BB. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Carlos Leituga, [2026.12.23 13:24]
+Ganhas te o numero de sorte de hj
+
+Carlos Leituga, [2026.12.23 13:25]
+@anapimpao tu tbm
+
+Ana pimpão, [2026.12.23 13:25]
+obrigada
+
+María, [2026.12.23 13:25]
+[ Foto ]
+
+Carlos Leituga, [2026.12.23 13:27]
+@filipe @anapimpao
+Número da sorte de hoje:  616638 
+
+Número da sorte especial de hoje: xx.38=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Carlos Leituga, [2026.12.23 13:28]
+Quem recolheu o premio com finalidade de .38 mande um print ao gestor que vai receber 10usdt
+
+Lopes, [2026.12.23 13:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d9c1f7319c29b6dcd7a19bd4555e51f56c3543cc7bffd49059cfb295cc54f03e.png)
+[Contexto 2](../../assets/originals/3f62a6268909a39761a049b9ab3bff5b80b4dacf722900787c9ad1dde91fd624.png)
+[Contexto 3](../../assets/originals/f29148d58dd7529a26d4871081c3606361e3ecf06663c9e930e5b0cc0729cd23.png)
+[Contexto 4](../../assets/originals/fa931abaadd71b424ecc3d9ffb827a45f5bbcbc3500d64ace8e9410814d3d8f1.png)
+[Contexto 5](../../assets/originals/0df59fbacabcf458216c1787a0a8f0e65b69604cd135dfbc9763abce8da141f2.png)
+[Contexto 6](../../assets/originals/f83857eb348688e79672f91a3a6cdf40e659975f260c2c5dc772f9ea29f84b28.png)
+[Contexto 7](../../assets/originals/a6be7141cf4c85592a05c89e43b229095844cd197d5ebb4b6cffba3d3ef72170.png)
+[Contexto 8](../../assets/originals/1fc0c9303e268d3325ed63c15200f0962206a6c69c50d8f3e5066d5b55012847.png)
+[Contexto 9](../../assets/originals/0bcdea4b25f7502380ad8a25f50cf990eaea493ea08ce86bc6dbcd7c2d2ae381.png)
+
+## Bloco 295
+
+[Imagem de contexto](../../assets/originals/b46e871cd100238ce1b288e2c28740bab891ec8ceb0fe34db397327b5d991cac.png)
+
+```text
+adriana, [2026.12.23 13:22]
+[ Foto ]
+
+Telmo, [2026.12.23 13:22]
+eu
+
+Dino Silva, [2026.12.23 13:23]
+[ Foto ]
+
+BB, [2026.12.23 13:23]
+[ Foto ]
+
+Telmo, [2026.12.23 13:23]
+[ Foto ]
+
+beto, [2026.12.23 13:23]
+0,98
+
+BB, [2026.12.23 13:23]
+[ Foto ]
+
+adriana, [2026.12.23 13:24]
+1.31
+
+mariocosta, [2026.12.23 13:24]
+[ Foto ]
+
+Carlos Leituga, [2026.12.23 13:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/41ea7a98390470005e6e64885bc17cf778eb3cc7ace7dc5522159d12ad0e2856.png)
+[Contexto 2](../../assets/originals/237bb93914c306db4a577eee9e66ca18c936f0943753e939177a10ecec4fb80a.png)
+[Contexto 3](../../assets/originals/39ddf443895adef654f409202373657d120a4bb10aa992c8f47c1a7c37196187.png)
+[Contexto 4](../../assets/originals/43ea1453258e96ae7f92373dc55889a43588d5dd29b31696e9840e3e21c30f70.png)
+[Contexto 5](../../assets/originals/6810fe786e2294f9e7ca9e66afefd10fb57e5fbb3995582a258f259be06af9a8.png)
+[Contexto 6](../../assets/originals/857add8afb25e09781b4ed8e6b80e377491175619fd87a44e59ddf3c9bcb32a5.png)
+[Contexto 7](../../assets/originals/e55c3b8e688b8603f50dc4a084af164d4ad821fc350d48bafb30d1882addf821.png)
+[Contexto 8](../../assets/originals/b46e871cd100238ce1b288e2c28740bab891ec8ceb0fe34db397327b5d991cac.png)
+
