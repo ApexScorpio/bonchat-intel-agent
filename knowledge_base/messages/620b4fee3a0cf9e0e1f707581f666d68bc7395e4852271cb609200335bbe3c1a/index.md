@@ -13959,3 +13959,166 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/94d0c085b0f4f170611e9c0dbe78e7beaf96091675eb5dae63e2cb0554117090.png)
 [Contexto 8](../../assets/originals/9c09edb2ef7be45d2f0140d4eaab7f8d96719fca0c42d6d20aefb6854976e197.png)
 
+## Bloco 255
+
+[Imagem de contexto](../../assets/originals/c1bc31ab527a2dfe5aaf66269ad8ee631a44be6b94d50309f91b670f4940a97e.png)
+
+```text
+TIMI, [2026.12.23 16:13]
+Partilhar é uma obrigação básica de cada parceiro e também uma forma importante de ampliar a influência da TIMI e impulsionar o desenvolvimento conjunto da equipa.
+Esperamos que cada parceiro que participa hoje na interação vá publicar algo nas redes sociais.
+
+TIMI, [2026.12.23 16:13]
+Vou esperar 3 minutos e enviar o número da sorte, para que todos possam receber a recompensa em USDT.
+
+TIMI, [2026.12.23 16:14]
+Esperamos que cada pessoa que participa na interação vá publicar algo nas redes sociais e depois partilhe uma captura de ecrã no grupo.
+
+TIMI, [2026.12.23 16:15]
+[ Foto ]
+
+TIMI, [2026.12.23 16:15]
+Por favor, todos os parceiros devem partilhar esta informação com cada membro da vossa equipa. É obrigatório participar nas reuniões importantes: ao obterem as informações mais recentes para o vosso próprio desenvolvimento, também devem levar os membros da equipa a desenvolverem-se em conjunto.
+
+TIMI, [2026.12.23 16:16]
+Por favor, não enviem "Sim" nem "OK".
+
+TIMI, [2026.12.23 16:16]
+Por favor, não enviem "Sim" nem "OK".
+
+TIMI, [2026.12.23 16:16]
+Por favor, não enviem "Sim" nem "OK".
+
+Di@n@ Ferreir@💖, [2026.12.23 16:16]
+ok
+
+Joaquim, [2026.12.23 16:16]
+ok
+
+Tiago, [2026.12.23 16:16]
+tá bem
+
+Francisco, [2026.12.23 16:16]
+ok
+
+Sónia Leal assistente, [2026.12.23 16:16]
+[ Foto ]
+
+Deia, [2026.12.23 16:16]
+ok
+
+Gabriel, [2026.12.23 16:16]
+[ Foto ]
+
+Ncono, [2026.12.23 16:16]
+ok
+
+Selma Paz, [2026.12.23 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9c09edb2ef7be45d2f0140d4eaab7f8d96719fca0c42d6d20aefb6854976e197.png)
+[Contexto 2](../../assets/originals/e083551cf00a25b3d05817e1733e2e2f75f19266ea0ee2a27613ffe6cfda27bc.png)
+[Contexto 3](../../assets/originals/29562688c0546f114c2d14c9a67e18a1e20635d6dfd6e92a62e45491cc101f94.png)
+[Contexto 4](../../assets/originals/a190a1ae094e26bf12029a51f416354eb126ca9d6702597d59d29a138bb121b1.png)
+[Contexto 5](../../assets/originals/64fe8ac828d4ffd718ee137fbb530599b61e931442ec960236560ce2b47338c7.png)
+[Contexto 6](../../assets/originals/df87532103cdeb609efe73cf120a792485cda3943ba215781ba9f76c9cc79d63.png)
+[Contexto 7](../../assets/originals/278a534152b98348542ff463cf53fb9992b062ead4bcd43dde6a33609891df37.png)
+[Contexto 8](../../assets/originals/c1bc31ab527a2dfe5aaf66269ad8ee631a44be6b94d50309f91b670f4940a97e.png)
+
+## Bloco 256
+
+[Imagem de contexto](../../assets/originals/184e80f50b42e33b4ff7bb70cacb2f89c1d6558f2c33384df08798bd7cd3f1af.png)
+
+```text
+TIMI, [2026.12.23 16:06]
+Na verdade, é muito simples; mesmo que nunca tenhas organizado uma atividade presencial, não precisas de te preocupar. Agora vou ensinar-vos o que devem fazer.
+
+TIMI, [2026.12.23 16:06]
+Primeiro, convidem 3 a 5 amigos que vos rodeiam para participarem no jantar.
+
+TIMI, [2026.12.23 16:06]
+Também podem convidar o vosso recomendante para participar em conjunto, para que um parceiro com experiência vos ajude a organizar a atividade, apresente a TIMI aos amigos e esclareça dúvidas.
+
+TIMI, [2026.12.23 16:10]
+Depois de confirmarem o número de participantes, contactem o vosso gestor para solicitar a verba para o jantar.
+
+TIMI, [2026.12.23 16:10]
+Depois de obteres a aprovação do gestor, já podes organizar o jantar; as despesas correspondentes serão suportadas pela TIMI.
+
+TIMI, [2026.12.23 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.23 16:10]
+Durante o jantar, precisas de tirar uma fotografia de grupo e gravar um vídeo curto que mostre o número de participantes.
+
+TIMI, [2026.12.23 16:11]
+Depois de o jantar terminar, submete as fotografias, o vídeo e a fatura do jantar ao teu gestor; o teu gestor ajudar-te-á a reembolsar todas as tuas despesas.
+
+TIMI, [2026.12.23 16:11]
+Todos repararam que organizar uma atividade presencial não é, na verdade, tão difícil como se imagina?
+
+TIMI, [2026.12.23 16:11]
+Não precisas de uma grande experiência em organização nem de convidar dezenas de pessoas. Começar por 3 a 5 amigos familiarizados à vossa volta já é uma boa tentativa.
+
+TIMI, [2026.12.23 16:11]
+O Natal não é apenas um momento maravilhoso de reencontro entre familiares e amigos, mas também uma boa oportunidade para fortalecer amizades e partilhar a TIMI.
+
+TIMI, [2026.12.23 16:11]
+Depois de terminar a interação de hoje, já podem começar a preparar o vosso plano de atividades de Natal!
+
+TIMI, [2026.12.23 16:11]
+Quer seja um presente de Natal cuidadosamente preparado, quer seja um jantar acolhedor entre amigos, ambos podem transmitir o nosso cuidado e os nossos votos de bons desejos.
+
+TIMI, [2026.12.23 16:12]
+Esperamos ver mais parceiros a organizar proativamente as suas próprias atividades de Natal, para que este Natal deixe mais recordações maravilhosas!
+
+TIMI, [2026.12.23 16:12]
+————————
+
+TIMI, [2026.12.23 16:12]
+[ Vídeo ]
+
+TIMI, [2026.12.23 16:12]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+🎉 Para celebrar a chegada do Natal, a TIMI incentiva cada parceiro a preparar um presente de Natal significativo para os amigos que vos rodeiam, transmitindo os votos e o cuidado desta época festiva!
+
+Vamos agir proativamente e partilhar esta alegria natalícia com mais pessoas à nossa volta, transmitindo amor e cuidado com ações concretas, para que este Natal seja mais acolhedor e mais significativo!
+
+🌟 Com a TIMI, partilhar alegria, transmitir calor e criar recordações maravilhosas!
+
+🎅 Desejamos a todos os parceiros e às suas famílias um Feliz Natal, felicidade e saúde!
+
+TIMI, [2026.12.23 16:13]
+——————————————————————
+
+TIMI, [2026.12.23 16:13]
+Agora, por favor, todos os parceiros publiquem o vídeo + o texto acima numa publicação nas redes sociais (Facebook, Instagram, YouTube, TikTok, X (Twitter)). Depois de concluírem, partilhem uma captura de ecrã no grupo.
+
+TIMI, [2026.12.23 16:13]
+Partilhar é uma obrigação básica de cada parceiro e também uma forma importante de ampliar a influência da TIMI e impulsionar o desenvolvimento conjunto da equipa.
+Esperamos que cada parceiro que participa hoje na interação vá publicar algo nas redes sociais.
+
+TIMI, [2026.12.23 16:13]
+Vou esperar 3 minutos e enviar o número da sorte, para que todos possam receber a recompensa em USDT.
+
+TIMI, [2026.12.23 16:14]
+Esperamos que cada pessoa que participa na interação vá publicar algo nas redes sociais e depois partilhe uma captura de ecrã no grupo.
+
+TIMI, [2026.12.23 16:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c1bc31ab527a2dfe5aaf66269ad8ee631a44be6b94d50309f91b670f4940a97e.png)
+[Contexto 2](../../assets/originals/1dc882bdfcf22426a888807e44bd6d32fdafe48ad91bef092d58eb8c0b0f6681.png)
+[Contexto 3](../../assets/originals/8a92c098abea0e1ddfaef096b26f8d1f4bda369bf78201e0959b336ce8084c7a.png)
+[Contexto 4](../../assets/originals/d78f25d4ff3d0c2b9679f6a91de3e3cff3428be63aaccee99a8b9017cf55beae.png)
+[Contexto 5](../../assets/originals/3e8a255020785454cc6c8e5ccfb942855379a3a3596b66f3b192dd30f6d2b300.png)
+[Contexto 6](../../assets/originals/d0e9994dbd9dcce2931c78ae6b3dd9d975519eafc3e0559bc21caaeb28dc65f2.png)
+[Contexto 7](../../assets/originals/ef1a6c3d835663fdab60ce6521fa19325471fd1be78bf3b52a0f9e18b498865a.png)
+[Contexto 8](../../assets/originals/184e80f50b42e33b4ff7bb70cacb2f89c1d6558f2c33384df08798bd7cd3f1af.png)
+
