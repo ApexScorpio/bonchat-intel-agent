@@ -19084,3 +19084,156 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dbcde24a6c142a721e21edf1104d9fd25f347981cadf4979f78dc3ec493ef034.png)
 [Contexto 8](../../assets/originals/4e29d8352d46eb57a451e67328422cc8714d7cdf9f11713eeb1bf7d06959e475.png)
 
+## Bloco 349
+
+[Imagem de contexto](../../assets/originals/8a32d4cbcfa950295ba5dc98da1346ef36809c193f698802bebf838eb5a2f33d.png)
+
+```text
+Aguilar, [2026.12.23 12:03]
+[ Foto ]
+
+MiGo, [2026.12.23 12:03]
+[ Foto ]
+
+M、aA, [2026.12.23 12:03]
+Tudo isto é graças à TIMI estes rendimentos ajudam-nos a comprar muitos presentes de Natal
+
+Monteiro, [2026.12.23 12:04]
+[ Foto ]
+
+Nelson, [2026.12.23 12:04]
+bom dia tudo quen pode mi ajudar com código de hoje
+
+MiGo, [2026.12.23 12:05]
+O meu amigo finalmente conseguiu ter o dispositivo T5, juntou-se ao TIMI como parceiro TIMI e vai usufruir de 7 dias de rendimentos do dispositivo T6. Claro que eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+diego, [2026.12.23 12:05]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Neydynha, [2026.12.23 12:06]
+[ Arquivo : Screenshot_2026-12-23-08-13-04-803_uni.app.UNI09E60B7.jpg ]
+
+Levi, [2026.12.23 12:06]
+bom dia
+
+MiGo, [2026.12.23 12:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4e29d8352d46eb57a451e67328422cc8714d7cdf9f11713eeb1bf7d06959e475.png)
+[Contexto 2](../../assets/originals/5585bee1f400d78f5b3f7f07e668b305ed8e3a24c4cad2814c66f5b24faa0b5e.png)
+[Contexto 3](../../assets/originals/f8cff7cc1654b440be0b1a5a5284ac0d908500d32906f6d7c508c421dc6789f2.png)
+[Contexto 4](../../assets/originals/66c192740c0cd38c206f2240ad5f2e9d2830908da7323ac52f4d2da707e4425d.png)
+[Contexto 5](../../assets/originals/a3504a23475c890670a30edf10fcbc02f1f3f68eb8e6f97038693d6902fec25f.png)
+[Contexto 6](../../assets/originals/98d503ea741515e38a79620268f5bdd8bc14749922bc64f3050c66acf2d841b9.png)
+[Contexto 7](../../assets/originals/0cb33c6b067608231f48f060b33986b581df0317efb711ed4bc032b2e5977bc4.png)
+[Contexto 8](../../assets/originals/8a32d4cbcfa950295ba5dc98da1346ef36809c193f698802bebf838eb5a2f33d.png)
+
+## Bloco 350
+
+[Imagem de contexto](../../assets/originals/3bbd7e07a30a492d36644df069871619c17abdd9c42549d1b84ab77e0d577d1f.png)
+
+```text
+correia, [2026.12.23 12:01]
+[ Foto ]
+
+correia, [2026.12.23 12:01]
+Primeiro levantamento feito obrigado Timi
+
+Mayara, [2026.12.23 12:01]
+[ Foto ]
+
+andreia, [2026.12.23 12:02]
+Bom dia
+
+Silvio, [2026.12.23 12:02]
+573854
+
+Aguilar, [2026.12.23 12:03]
+[ Foto ]
+
+MiGo, [2026.12.23 12:03]
+[ Foto ]
+
+M、aA, [2026.12.23 12:03]
+Tudo isto é graças à TIMI estes rendimentos ajudam-nos a comprar muitos presentes de Natal
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a32d4cbcfa950295ba5dc98da1346ef36809c193f698802bebf838eb5a2f33d.png)
+[Contexto 2](../../assets/originals/ba4927e71db2b05d77d976058ab4a74a5eb6b63cf97b707f26323a5e3da6be0e.png)
+[Contexto 3](../../assets/originals/16dd1161d5d6c6a21033cc3ff2bc49f6c67c90bd14db3d77c3a2daa27bd94f52.png)
+[Contexto 4](../../assets/originals/223243044957b58f88b08fb33de8f8ccebf64d567bc40e77883ad2bfe088fea8.png)
+[Contexto 5](../../assets/originals/84f8b150bf306361e2603cec809626c6ad8a2060379adfebbfa5150307409aea.png)
+[Contexto 6](../../assets/originals/0fcbe2bcb36118bb7e09b3888d4b2d964cb3a09938d46a4135be15e88f26f13f.png)
+[Contexto 7](../../assets/originals/feca5c41c0088cd2e617c665a74b03d38d4a208d1b3f893093886e73828b26c8.png)
+[Contexto 8](../../assets/originals/3bbd7e07a30a492d36644df069871619c17abdd9c42549d1b84ab77e0d577d1f.png)
+
+## Bloco 351
+
+[Imagem de contexto](../../assets/originals/608b79d5ca99a2aa54677eb66e7f302d5032fa8f1962535ae74fa904391b480d.png)
+
+```text
+José Gonçalves, [2026.12.23 11:59]
+Olá a todos! 👋😊
+Chamo-me José 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT
+💵 Comissão de convite obtida desta vez: 56 USDT
+💵 50% de bónus de recrutamento: 28 USDT
+💵 Bónus de gestor: 50 USDT
+Total acumulado: 56+28+50=134
+
+Os meus dois amigos receberam 3 dias de acesso T4: 30+30+30=90 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+José Gonçalves, [2026.12.23 11:59]
+[ Foto ]
+
+Ivo Lc, [2026.12.23 11:59]
+bom dia
+
+TIMI, [2026.12.23 12:00]
+[ Foto ]
+
+TIMI, [2026.12.23 12:00]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 12 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+correia, [2026.12.23 12:01]
+[ Foto ]
+
+correia, [2026.12.23 12:01]
+Primeiro levantamento feito obrigado Timi
+
+Mayara, [2026.12.23 12:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46ca84ba76134df84d719adbf7bc021ae7bfb75a61a0365081831159e1661a1d.png)
+[Contexto 2](../../assets/originals/ef790476e41b4bc09a4a353f928bd2df14406b6498d0e9d2d3fd1a6d1e93178e.png)
+[Contexto 3](../../assets/originals/a82f97ce807644faf30d266405c0283a8dfc292f2a2b31698142eb4e71658b18.png)
+[Contexto 4](../../assets/originals/745306cfaac25e1b27a9462597c5cf8856c660d5abd5d90badc1109e0333ea04.png)
+[Contexto 5](../../assets/originals/bd50e5996cc4f068c5b8b939316fba784c86086aba7531db13cfb79e889a1176.png)
+[Contexto 6](../../assets/originals/d41a41e2bc9981069743343c9d6b34c7c87d6b057f35b79cf61d7285cde1876a.png)
+[Contexto 7](../../assets/originals/45e36f9e0025c00acdcf582ae749749000c688b5cac3335a607539e6f7dd50fa.png)
+[Contexto 8](../../assets/originals/608b79d5ca99a2aa54677eb66e7f302d5032fa8f1962535ae74fa904391b480d.png)
+
