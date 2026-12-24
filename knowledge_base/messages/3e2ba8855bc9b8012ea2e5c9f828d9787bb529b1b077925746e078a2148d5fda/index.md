@@ -4861,3 +4861,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bc8a737d642f759385dc2b849b8298c35820ca2cd3784bcbee77b9d1daa0535a.png)
 [Contexto 8](../../assets/originals/fbeb43752ef51846afcf4613290577a330c026e990ce31b21e9a0f0deb834aaf.png)
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/e8fc3d1fd72bef16c50d29c19b4b8829ee69a97b95e01e3007cbeb29ab1b8c3b.png)
+
+```text
+Aline, [2026.12.23 17:05]
+[ Foto ]
+
+Aline, [2026.12.23 17:05]
+[ Foto ]
+
+Martim, [2026.12.23 17:06]
+boas
+
+TIMI, [2026.12.23 17:06]
+[ Foto ]
+
+TIMI, [2026.12.23 17:06]
+Curiosidade: 🎄 O jantar de Natal é uma boa oportunidade para partilhar e dialogar.
+Durante o período natalício, muitas pessoas terminam o trabalho e desfrutam das férias, tendo também mais tempo para se reunirem com familiares e amigos.
+Este é, pois, o momento ideal para organizar pequenos jantares, reforçar laços e alargar o círculo social.
+Podem combinar com 3 a 5 amigos um jantar conjunto, partilhar as vossas experiências na TIMI e dar-lhes a conhecer que aderir à TIMI pode ajudar a obter um rendimento estável e a melhorar a vida.
+🔴 A TIMI apoia a realização de atividades de jantar por parte de todos; quanto às despesas relevantes, podem contactar o vosso gerente para solicitar o respetivo reembolso.
+
+TIMI, [2026.12.23 17:12]
+[ Foto ]
+
+TIMI, [2026.12.23 17:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f65ab934ebdcad312e769e0a728d77ea07c5a5bc1a7ad12ec467ef55d6e43db0.png)
+[Contexto 2](../../assets/originals/c60c4362d13f1da373e33e1db24bf6b77d9d466e3f5ff9467dafd7a05e7e0eef.png)
+[Contexto 3](../../assets/originals/3db6b8083fd82b2f1ffe512ef5afce70a3469079a4cf4988ff26cfeb46829b98.png)
+[Contexto 4](../../assets/originals/99b839804f036bb43504cad0ab9ac3e3a26ae538dd770148d43eee231b612d0d.png)
+[Contexto 5](../../assets/originals/bd467bf97e28825daae80c25124582f6f6e4fdfc65fb7a6fe39427fae0e5fb9c.png)
+[Contexto 6](../../assets/originals/4f4fa23225b2f7681c51112d5d2f305b64a211b7563cea33f5a8b3b358208665.png)
+[Contexto 7](../../assets/originals/681ed86af4483812736c38dd4cfd4b65d0f3a1b76ad0d86ba6e651366c9ebbcd.png)
+[Contexto 8](../../assets/originals/e8fc3d1fd72bef16c50d29c19b4b8829ee69a97b95e01e3007cbeb29ab1b8c3b.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/5833c9c1c17229083308b5cb45e7eccecec4e619eecdb00a1a323dae5550fe28.png)
+
+```text
+Aline, [2026.12.23 17:05]
+[ Foto ]
+
+Aline, [2026.12.23 17:05]
+[ Foto ]
+
+Aline, [2026.12.23 17:05]
+[ Foto ]
+
+Aline, [2026.12.23 17:05]
+[ Foto ]
+
+Aline, [2026.12.23 17:05]
+[ Foto ]
+
+Aline, [2026.12.23 17:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4916e77477548e50ac667eaa92168f70b787e373bc3f0a9d353d930a95f36945.png)
+[Contexto 2](../../assets/originals/764d81e37cf4b1125f437206d356e672e3f284c4f9abfef246bac2559dd21218.png)
+[Contexto 3](../../assets/originals/923aec9dabfb45fb79bd9497f16ff4aa792d2e9d78997e9661ac88d0d67443e5.png)
+[Contexto 4](../../assets/originals/e5aeabff3f57357184344e53648e5655a26b2daa8eee9e85d486e93ce76c0d9f.png)
+[Contexto 5](../../assets/originals/63d7a3c624fbfdb861c02dfb4b156e4bec422d0a4fbf81ad0dd412c1d4922200.png)
+[Contexto 6](../../assets/originals/475b6880ec4f4475cc1256070b0598082cb4894be00dd7d80ef5c30e20959a0f.png)
+[Contexto 7](../../assets/originals/9d21a2d14770b1ecc8df4208972609c757094c85dfcb475b3c7b9569497f520a.png)
+[Contexto 8](../../assets/originals/5833c9c1c17229083308b5cb45e7eccecec4e619eecdb00a1a323dae5550fe28.png)
+
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/394ba0787735f93b4f4781bf1caf026cf74443a2197be74d44c65fed3704ae9c.png)
+
+```text
+Aline, [2026.12.23 17:05]
+[ Foto ]
+
+Aline, [2026.12.23 17:05]
+[ Foto ]
+
+Aline, [2026.12.23 17:05]
+[ Foto ]
+
+Aline, [2026.12.23 17:05]
+[ Foto ]
+
+Aline, [2026.12.23 17:05]
+[ Foto ]
+
+Aline, [2026.12.23 17:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5833c9c1c17229083308b5cb45e7eccecec4e619eecdb00a1a323dae5550fe28.png)
+[Contexto 2](../../assets/originals/f81b80766a3436dc42ae50e8b58bc832cfdcca5b5f2e9f32981358cf2461a9ff.png)
+[Contexto 3](../../assets/originals/321103e6be0bff6364abafbfd89bd99d7d5c63439327d21dc31f98cb34918b86.png)
+[Contexto 4](../../assets/originals/786ebeadd909e0340169e15f80582782d9a27e0a94de8b9dd003b57a6eaceb25.png)
+[Contexto 5](../../assets/originals/7d544b3d0188189142773257c60fb096c5d998cb8798fe8cac77c91fb414ab38.png)
+[Contexto 6](../../assets/originals/f5165d5167256a15b20f43c063bdf9358fae58814d432258dbd3bd31b7daf3c4.png)
+[Contexto 7](../../assets/originals/fe47410f353d2675da0c64d8e77d96ec3fb02a69a967c0401a4db8390137104f.png)
+[Contexto 8](../../assets/originals/394ba0787735f93b4f4781bf1caf026cf74443a2197be74d44c65fed3704ae9c.png)
+
