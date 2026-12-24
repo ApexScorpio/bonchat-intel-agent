@@ -2602,3 +2602,160 @@ Estas respostas serão reveladas a todos na reunião de fim de ano no final do m
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/40ef4a090ce2019ade7c07878c93ccb1f5e476f8a23349614de91b1f8043a88b.png)
 
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/5c73062b9387adc27c792e7999d6998a0919f647a7c2d13d50e17244e5027d05.png)
+
+```text
+Sílvia Diogo, [2026.12.23 20:28]
+E ainda uma surpresa doce vinda da TIMI MALL.
+
+Sílvia Diogo, [2026.12.23 20:30]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 20:30]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 20:30]
+Este é o novo produto de caramelo de leite da TIMI MALL, fruto de uma nova parceria. Sendo uma iguaria, claro que os nossos parceiros têm de ser os primeiros a prová-lo!
+
+Sílvia Diogo, [2026.12.23 20:30]
+Por isso, desta vez também solicitei à empresa 100 caixas de caramelo de leite, que serão distribuídas sucessivamente pelos diversos Centros de Experiência em Portugal e no Brasil.
+
+Sílvia Diogo, [2026.12.23 20:30]
+Prevê-se que cheguem por volta de 20 de janeiro de 2027; a data concreta de levantamento será comunicada a todos no grupo.
+
+Sílvia Diogo, [2026.12.23 20:30]
+Na altura, podem levar a família e os amigos ao centro de experiência mais próximo para provar.
+
+Sílvia Diogo, [2026.12.23 20:30]
+Esperamos que, no novo ano, a vida de todos possa ser cada vez mais doce, tal como estes caramelos!
+
+Sílvia Diogo, [2026.12.23 20:34]
+Já agora, estava inicialmente previsto que o quarto evento de lançamento de produtos se realizasse em Leiria, coincidindo com a conferência anual. Contudo, considerando que, durante o período festivo, todos precisam de tempo para estar com a família e não têm muito tempo para participar, e para que mais parceiros possam estar presentes, decidimos transferir o quarto evento de lançamento de produtos em Leiria para o final de janeiro.
+
+Sílvia Diogo, [2026.12.23 20:34]
+Terceiro tema: o último sorteio de sorte da TIMI em 2026
+
+Sílvia Diogo, [2026.12.23 20:34]
+O benefício do sorteio de sorte de Natal deste ano será oficialmente aberto pelos administradores do grupo hoje à meia-noite (00h00)!
+
+Sílvia Diogo, [2026.12.23 20:34]
+Será um presente de Natal especial que a TIMI oferece a todos.
+
+Sílvia Diogo, [2026.12.23 20:34]
+Esperamos que esta atividade possa acrescentar mais alegria e surpresas ao vosso Natal, e desejamos antecipadamente a cada parceiro que reúne as condições que tenha a oportunidade de ganhar o presente de Natal que deseja! 🎁
+
+Sílvia Diogo, [2026.12.23 20:34]
+Caros parceiros, amanhã é véspera de Natal. Esperamos que todos deixem temporariamente de lado o trabalho ocupado, passem mais tempo com a família e desfrutem da felicidade de estarem reunidos.
+
+Sílvia Diogo, [2026.12.23 20:34]
+Esperamos também que, através desta forma de oferecer presentes de Natal, todos possam transmitir o amor e o calor da TIMI a cada pessoa à vossa volta!
+
+Sílvia Diogo, [2026.12.23 20:34]
+Espero que, nestes próximos dias, ao abrir o grupo, veja imagens fantásticas partilhadas por parceiros de Portugal, do Brasil e de várias cidades, sobre a oferta de presentes, jantares em família e reencontros felizes!
+
+Sílvia Diogo, [2026.12.23 20:37]
+Que este Natal se torne mais acolhedor e mais significativo, porque tu estás presente e porque a TIMI está presente!
+
+Sílvia Diogo, [2026.12.23 20:37]
+Além disso, todos se lembram da recompensa de fim de ano de 2026 que mencionei na última reunião?
+
+Sílvia Diogo, [2026.12.23 20:37]
+Atualmente, os gestores estão a recomendar-me sucessivamente os talentos excelentes das suas equipas.
+
+Sílvia Diogo, [2026.12.23 20:37]
+Quem vai receber o Prémio anual de melhor proatividade? Quem vai receber o Prémio anual de melhor equipa? E quem vai receber o Prémio anual de melhor agente?
+
+Sílvia Diogo, [2026.12.23 20:37]
+Estas respostas serão reveladas a todos na reunião de fim de ano no final do mês!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/40ef4a090ce2019ade7c07878c93ccb1f5e476f8a23349614de91b1f8043a88b.png)
+[Contexto 2](../../assets/originals/357b89999b618b993293a67e6f2f16b5f67efdab48377c878a7402eb416b1059.png)
+[Contexto 3](../../assets/originals/7aa7d39efa8e6a1f2882448685aaedd3e6fb91132bd56cccd2bf54725cd74eaf.png)
+[Contexto 4](../../assets/originals/afa77226d355044ed49c978429f63519ba5278017db885e077993f97dcafb45e.png)
+[Contexto 5](../../assets/originals/424f46e6d10fb7c49b98b1191da8807e750dbf6d9274cf1018b09a88a50cfc37.png)
+[Contexto 6](../../assets/originals/8ca78d02b86cdec417a67bede3e1b05e64d9e1c459512df885e3be33e13e744c.png)
+[Contexto 7](../../assets/originals/7dfe8ffca868dab4ec58d0825e839f39e4cbe6b6b8bcc73fda40b3d25ec459d8.png)
+[Contexto 8](../../assets/originals/5c73062b9387adc27c792e7999d6998a0919f647a7c2d13d50e17244e5027d05.png)
+
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/4ed51e870cecf5195c7780522da95ef510f34eb8320f36e820d0c7ec72e87028.png)
+
+```text
+Sílvia Diogo, [2026.12.23 20:22]
+Os parceiros que ainda não prepararam também podem começar a preparar o presente cheio de significado que querem oferecer.
+
+Sílvia Diogo, [2026.12.23 20:22]
+Pode ser uma caixa de chocolates, uma garrafa de vinho, uma cesta de comida de Natal ou um pequeno presente que a outra pessoa já desejava há muito tempo.
+
+Sílvia Diogo, [2026.12.23 20:22]
+Não te preocupes com o dinheiro. Tu só precisas de oferecer o presente e partilhar; a TIMI paga a conta.
+
+Sílvia Diogo, [2026.12.23 20:22]
+No ano passado, oferecemos juntos 8.000 presentes. Este ano, já temos mais parceiros de diferentes países e cidades.
+
+Sílvia Diogo, [2026.12.23 20:22]
+Estou muito ansioso pelo Natal deste ano, para ver mais famílias a mostrar sorrisos de felicidade por causa deste gesto.
+
+Sílvia Diogo, [2026.12.23 20:22]
+Esperamos também que cada líder de equipa transmita atempadamente este amor aos membros da sua equipa. A empresa espera que todos os parceiros façam isto em conjunto, para que mais pessoas à vossa volta recebam os presentes da TIMI e sintam o amor da TIMI.
+
+Sílvia Diogo, [2026.12.23 20:25]
+Todos podem registar os belos momentos da oferta dos presentes e, depois de obterem o consentimento da outra pessoa, partilhá-los no grupo, para sentirmos juntos o calor natalício de diferentes cidades!
+
+Sílvia Diogo, [2026.12.23 20:26]
+Um presente pode aquecer uma pessoa.
+Um grupo de pessoas a transmitir bondade em conjunto tem a oportunidade de aquecer uma cidade inteira.
+É também isto que a TIMI espera continuar a fazer sempre.
+
+Sílvia Diogo, [2026.12.23 20:26]
+Aqui, preparei uma oportunidade especial para todos, esperando aproveitá-la para vos ajudar a apresentar a TIMI aos familiares e amigos que vos rodeiam.
+
+Sílvia Diogo, [2026.12.23 20:26]
+A atividade de experiência que consiste em carregar 100 dólares para experimentar os rendimentos de aluguer do equipamento de bicicletas partilhadas T4 durante três dias, ganhando 90 dólares, vai regressar em grande destaque!
+
+Sílvia Diogo, [2026.12.23 20:26]
+Podem aproveitar a oportunidade de oferecer presentes de Natal para apresentar a TIMI aos familiares e amigos que vos rodeiam e convidá-los a participar na atividade de experiência de três dias, para que, através da experiência real, conheçam de forma mais intuitiva o modelo de funcionamento e a filosofia de cooperação da TIMI.
+
+Sílvia Diogo, [2026.12.23 20:26]
+Espero que, através desta atividade, possa oferecer mais apoio a todos, para que, ao mesmo tempo que transmitem os votos de Natal e oferecem presentes, também possam ajudar mais pessoas à vossa volta a conhecer e compreender a TIMI.
+
+Sílvia Diogo, [2026.12.23 20:28]
+Experimente o equipamento T4 durante 3 dias para ganhar 90 dólares; a oferta entra em vigor às 00h00. Os administradores do grupo farão um anúncio às 00h00.
+
+Sílvia Diogo, [2026.12.23 20:28]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 20:28]
+Claro, nesta época tão especial, a empresa também não se esqueceu dos agentes que sempre se esforçaram tanto pela equipa.
+
+Sílvia Diogo, [2026.12.23 20:28]
+Este ano, a TIMI preparou especialmente caixas de presente de Natal exclusivas para os agentes que cumprem as condições. Estes presentes foram enviados da China e já chegaram a Portugal, estando a ser organizada a respetiva distribuição.
+
+Sílvia Diogo, [2026.12.23 20:28]
+Esperamos que, ao receberem os presentes, possam sentir o agradecimento e as bênçãos da sede da TIMI. Obrigado pelo vosso trabalho árduo ao longo deste ano e por acompanharem a TIMI no seu crescimento!
+
+Sílvia Diogo, [2026.12.23 20:28]
+E ainda uma surpresa doce vinda da TIMI MALL.
+
+Sílvia Diogo, [2026.12.23 20:30]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 20:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c73062b9387adc27c792e7999d6998a0919f647a7c2d13d50e17244e5027d05.png)
+[Contexto 2](../../assets/originals/7417d0d24597586afcc47acefaba2d422852c3c91f78db9223b2a7119fc417a7.png)
+[Contexto 3](../../assets/originals/8a7de2cb093f7cb3e73161fdc232f25b4e66cd12989e700c958495bc6037aeea.png)
+[Contexto 4](../../assets/originals/d4578a75a5fddb7efa08bc41c9b270ae7e504d42a28ed8783d425061e0bfcf36.png)
+[Contexto 5](../../assets/originals/633af4449008f4853a67a9bf9bd0283c55b79e944ffa60b4aa98b3cd1597af4d.png)
+[Contexto 6](../../assets/originals/23324ff924f0901944b22fff7e8989892d718a0e383bb9639267ad3523614eab.png)
+[Contexto 7](../../assets/originals/cf119ab0e77c40538abf2f6f8973874ddcd1be6658b74b4a769aaaea410950ad.png)
+[Contexto 8](../../assets/originals/4ed51e870cecf5195c7780522da95ef510f34eb8320f36e820d0c7ec72e87028.png)
+
