@@ -274,3 +274,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/be90d86ef61ef38128e25bec610528300e0cd159c52a8fb33bf1ac9e4d7b9269.png)
 [Contexto 8](../../assets/originals/d05389aea850f2e78a8fc7c8433a50bdeaa12deff9ef608e6247f25ac45a665a.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/21d5cb259f4bea1710f6cede312bcf18ed5a8e38639365a8ff767970c2e9ded6.png)
+
+```text
+Theodore, [2026.12.23 20:58]
+[ Foto ]
+
+Noleto, [2026.12.23 21:04]
+[ Foto ]
+
+Noleto, [2026.12.23 21:04]
+[ Foto ]
+
+Noleto, [2026.12.23 21:04]
+[ Foto ]
+
+Noleto, [2026.12.23 21:04]
+[ Foto ]
+
+Noleto, [2026.12.23 21:04]
+[ Vídeo ]
+
+Noleto, [2026.12.23 21:04]
+[ Vídeo ]
+
+Noleto, [2026.12.23 21:26]
+[ Foto ]
+
+Noleto, [2026.12.23 21:26]
+[ Vídeo ]
+
+Noleto, [2026.12.23 21:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d05389aea850f2e78a8fc7c8433a50bdeaa12deff9ef608e6247f25ac45a665a.png)
+[Contexto 2](../../assets/originals/8aef03cd1719e2739d3d00593a952030ffc77016d6d68ba9e62a6fccefa60375.png)
+[Contexto 3](../../assets/originals/e0785f08f6f4b52fa67dba7f477a14943a7897ba88bf5187c0bcbc8e29940d96.png)
+[Contexto 4](../../assets/originals/70c2130974032415a938c59b3ab72360f61d54278aaadd53110a217098c4d64a.png)
+[Contexto 5](../../assets/originals/09a4f83d7d044671416f16edea6d32ccf176d4a9e215ca7a3257a32c0b10fdb1.png)
+[Contexto 6](../../assets/originals/bf12c03b6103ed925fd6c87c7c8352bf0b7df56bcf67c1b3db850d0a69e28670.png)
+[Contexto 7](../../assets/originals/26a652d66ce0e5d80e1ad96c259d8ab5c47a1a465f65915c0436879d6b1006f3.png)
+[Contexto 8](../../assets/originals/21d5cb259f4bea1710f6cede312bcf18ed5a8e38639365a8ff767970c2e9ded6.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/031f43cfb07c86332c5505d3fd349fb9d3adbd2941a58623448f891d6c5d495d.png)
+
+```text
+RBP, [2026.12.23 18:57]
+[ Foto ]
+
+RBP, [2026.12.23 18:58]
+Em meu nome e em nome, acredito de TODOS NÓS 🎄🎄
+
+Theodore, [2026.12.23 19:12]
+Esta noite, às 20:00 em ponto, realizar-se-á uma reunião importante, com a participação de todo o departamento administrativo. Todos os agentes devem notificar todos os membros da equipa para participarem ativamente, evitando perder informações importantes. A ausência injustificada resultará na dedução de pontos conforme as regras e afetará os rendimentos do equipamento; em caso de circunstâncias especiais que impeçam a participação, é obrigatório comunicar com antecedência!
+
+Ludovino, [2026.12.23 19:19]
+Boa noite Patrão
+Estão informados
+
+Nuno Ferreira TIMI, [2026.12.23 19:26]
+[ Vídeo ]
+
+Morais.H, [2026.12.23 19:39]
+🫡
+
+Nuno Ferreira TIMI, [2026.12.23 19:41]
+todos avisados
+
+Jhonatan, [2026.12.23 19:58]
+estamos presentes
+
+RBP, [2026.12.23 19:58]
+[ Foto ]
+
+Theodore, [2026.12.23 20:01]
+Avisem-se uns aos outros; ainda há muitos agentes que não estão online.
+
+Inês Duarte, [2026.12.23 20:08]
+Ok patrão
+
+Paula Duarte, [2026.12.23 20:08]
+Tudo avisado chefe
+
+Paula Silva, [2026.12.23 20:08]
+tudo avisado patrao
+
+Mathew, [2026.12.23 20:08]
+Presente
+
+Theodore, [2026.12.23 20:58]
+[ Foto ]
+
+Noleto, [2026.12.23 21:04]
+[ Foto ]
+
+Noleto, [2026.12.23 21:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21d5cb259f4bea1710f6cede312bcf18ed5a8e38639365a8ff767970c2e9ded6.png)
+[Contexto 2](../../assets/originals/75e81c991744adafcda27d5b00c8fe9bedbdf44036546af6a5feda83ea981ec7.png)
+[Contexto 3](../../assets/originals/9adf9df621969c108b2c0acc7c45722f5b3ae0eba08aa1171235ff61e806097c.png)
+[Contexto 4](../../assets/originals/6ab22603616d9590a011b8b96d9d29efd9478298f1383feba80efd2eec985175.png)
+[Contexto 5](../../assets/originals/c64befad5873e4959ea3287ef44d5072f61785839859a3315ecdcbe68565e8ef.png)
+[Contexto 6](../../assets/originals/db8cb38a139ed32507ce264fb1fa82920a0f658e44657f9b8bc48c540eba5e14.png)
+[Contexto 7](../../assets/originals/03e1f99d3480427b93246060a47723f548aa1755784e1b996631727dc1e80403.png)
+[Contexto 8](../../assets/originals/031f43cfb07c86332c5505d3fd349fb9d3adbd2941a58623448f891d6c5d495d.png)
+
