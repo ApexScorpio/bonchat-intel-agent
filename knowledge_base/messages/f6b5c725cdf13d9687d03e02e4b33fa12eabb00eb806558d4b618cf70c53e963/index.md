@@ -12002,3 +12002,119 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2afe396df589ff07b255a13ab118c489bc8a421b483f7b186a87df02a47ed870.png)
 [Contexto 8](../../assets/originals/0156eefd4a31d841c0e3bbc29dc772047964c8bfff63ddc3c6040c97c21e96cf.png)
 
+## Bloco 213
+
+[Imagem de contexto](../../assets/originals/3fd1f3cc40d10ed137c56f6bf49fe81be410dcb1c4ea887ca935bcd3c82c4b7b.png)
+
+```text
+M、aA, [2026.12.23 16:48]
+Excelente também vou fazer como tu também comprei presentes de Natal
+
+Cristina, [2026.12.23 16:48]
+sim
+
+Daniele, [2026.12.23 16:49]
+isso aí parceiro, fazer nossos familiares e amigos felizes 😘🙏🏻
+e conhecer a dimensão da empresa TIMi 💪🏻
+
+M、aA, [2026.12.23 16:51]
+Sim exatamente vamos passar à ação 😜
+
+TIMI, [2026.12.23 16:53]
+[ Foto ]
+
+TIMI, [2026.12.23 16:53]
+Aviso de Segurança Oficial da TIMI
+
+A todos os parceiros:
+
+Recentemente, descobriu-se que indivíduos mal-intencionados estão a imitar o modelo de negócio e a interface da TIMI, com a intenção de obter confiança de forma fraudulenta. Comunica-se o seguinte:
+
+Todas as comunicações oficiais da TIMI são realizadas exclusivamente na plataforma Bonchat, na área de serviço oficial: TIMI001.
+
+Qualquer solicitação feita em nome da TIMI para transferências bancárias, fornecimento de palavras-passe, clique em links ou descarregamento de aplicações não oficiais é considerada suspeita. Deve ser imediatamente ignorada e comunicada ao superior ou verificada junto dos canais oficiais.
+
+Lembre-se: tudo tem por base a área de serviço no Bonchat: (TIMI001). Este aviso deve ser transmitido a todos os membros da equipa.
+
+Aceda a https://timiim.com/ para obter mais dicas de segurança e informações antifraude.
+
+Dolores, [2026.12.23 16:55]
+[ Foto ]
+
+María, [2026.12.23 16:57]
+[ Vídeo ]
+
+María, [2026.12.23 16:57]
+[ Vídeo ]
+
+TIMI, [2026.12.23 16:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0156eefd4a31d841c0e3bbc29dc772047964c8bfff63ddc3c6040c97c21e96cf.png)
+[Contexto 2](../../assets/originals/6484006b85802b8ba08bdd15fed3c1ccb91d5a23d99eb58ca3c2f94358bebcb9.png)
+[Contexto 3](../../assets/originals/5a947d6609bb06ec066db0c19f9fc987331e03722b7fed5cf29491b2076a9381.png)
+[Contexto 4](../../assets/originals/e5d39c96903731d8315df29b5a4bfa492cb7359df2e319b5515ac97af0abcd71.png)
+[Contexto 5](../../assets/originals/dfe58382b50977808bbb86e2cde0b5444e288965a50f5690643de9f6085ec12c.png)
+[Contexto 6](../../assets/originals/b534aad421c2a9e9077fa361da58042882a0b1c303eec01647f7d03ce2e8e00b.png)
+[Contexto 7](../../assets/originals/883e013d543b6636b51b1ba065d78b6a2a7b1a9c1d2dc4a8440f7a8ba902d30c.png)
+[Contexto 8](../../assets/originals/3fd1f3cc40d10ed137c56f6bf49fe81be410dcb1c4ea887ca935bcd3c82c4b7b.png)
+
+## Bloco 214
+
+[Imagem de contexto](../../assets/originals/6a1a1dc64d40c5e6a94414d4e9655469c1d0a02973cb29506938d8ef352ad1b7.png)
+
+```text
+Daniele, [2026.12.23 16:44]
+[ Foto ]
+
+María, [2026.12.23 16:45]
+l
+
+M、aA, [2026.12.23 16:45]
+@Daniele Parece que todos já começaram a entregar os presentes de Natal aos amigos e vizinhos 👏🏻👏🏻
+
+Bertha Perez Machiz, [2026.12.23 16:45]
+[ Vídeo ]
+
+M、aA, [2026.12.23 16:46]
+[ Foto ]
+
+Daniele, [2026.12.23 16:47]
+Nossa nova parceira do Brasil.
+já presenteie com panetone e bombom.👏🏻🙌🏻🎄🎉
+
+keliane, [2026.12.23 16:48]
+[ Foto ]
+
+keliane, [2026.12.23 16:48]
+[ Foto ]
+
+M、aA, [2026.12.23 16:48]
+Excelente também vou fazer como tu também comprei presentes de Natal
+
+Cristina, [2026.12.23 16:48]
+sim
+
+Daniele, [2026.12.23 16:49]
+isso aí parceiro, fazer nossos familiares e amigos felizes 😘🙏🏻
+e conhecer a dimensão da empresa TIMi 💪🏻
+
+M、aA, [2026.12.23 16:51]
+Sim exatamente vamos passar à ação 😜
+
+TIMI, [2026.12.23 16:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3fd1f3cc40d10ed137c56f6bf49fe81be410dcb1c4ea887ca935bcd3c82c4b7b.png)
+[Contexto 2](../../assets/originals/d2c1d103e63fde07c4923e5bbf7566ebc6c8342b27cb77c8f3789a5e88d426f0.png)
+[Contexto 3](../../assets/originals/20779635145397a60f587b5fbff52480f0b0e7209a98cad72ff5d566871ba7ba.png)
+[Contexto 4](../../assets/originals/41d7df5d87e9f727107ecf2d0ba6cca650877cb2ca4fd5dc7fe5c53c8a61accb.png)
+[Contexto 5](../../assets/originals/42e7d630af60f3a2ebffacf99cbdd55de0f5b6484643cb47b0725e732fc4fd6c.png)
+[Contexto 6](../../assets/originals/103d2628395a6d13f6b961f7f5c824fc5160130cba0d2f0ee8f0def0bcb59078.png)
+[Contexto 7](../../assets/originals/7638f03cbf7e14c05c7729ea67838b52e767a38bf40b40150202c9655cea6838.png)
+[Contexto 8](../../assets/originals/6a1a1dc64d40c5e6a94414d4e9655469c1d0a02973cb29506938d8ef352ad1b7.png)
+
