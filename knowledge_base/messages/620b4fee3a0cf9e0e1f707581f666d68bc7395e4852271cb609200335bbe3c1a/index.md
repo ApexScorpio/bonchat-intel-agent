@@ -18960,3 +18960,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c1dff549473565172b5abc373570879aeb25c90193b6761421784eb4ec0cfd27.png)
 [Contexto 8](../../assets/originals/2bf56b467ca6c3dfc5b3ee5dec046281bfd34fc62d52c6ee91f69135cd036940.png)
 
+## Bloco 347
+
+[Imagem de contexto](../../assets/originals/ef315c9c31766b7462de975f12034bc03bd905f7aa6e413df21cf60806f8a1f6.png)
+
+```text
+TIMI, [2026.12.23 12:10]
+[ Foto ]
+
+TIMI, [2026.12.23 12:10]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+Ribeiro, [2026.12.23 12:11]
+Bom dia a todos
+
+Tiago, [2026.12.23 12:13]
+bom dia
+
+macedo, [2026.12.23 12:14]
+[ Foto ]
+
+Sousa, [2026.12.23 12:14]
+Bom dia e Bom Natal!
+
+María, [2026.12.23 12:14]
+[ Foto ]
+
+María, [2026.12.23 12:15]
+[ Foto ]
+
+macedo, [2026.12.23 12:15]
+oferta do james pela terminação  de ontem  obrigado
+
+María, [2026.12.23 12:15]
+Já preparei presentes de Natal para os meus amigos e aproveito para falar com eles sobre a TIMI
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2bf56b467ca6c3dfc5b3ee5dec046281bfd34fc62d52c6ee91f69135cd036940.png)
+[Contexto 2](../../assets/originals/35736a048a8e76b89a6e3b3f93fc15078f6159ea4499a8d73f7bc69da0325723.png)
+[Contexto 3](../../assets/originals/04e6bbf5a6330ddf1ef9526069e6d21be63a5fcc805c70e526ff60e135c70404.png)
+[Contexto 4](../../assets/originals/b4e3897743e9b8958af4078ff7cc264ca4c831f9b448d9a65fb9e86dcf94ee20.png)
+[Contexto 5](../../assets/originals/30829dd404a789ea4e52778081e7fb850c32db357c0c3d90a3a9dc54a716208a.png)
+[Contexto 6](../../assets/originals/ac28c187ee1064e5b74e9f4946e962b887fcd0052b24077330c78efc271e7384.png)
+[Contexto 7](../../assets/originals/86ce4e9afc14326aa012fdbce8662746da0d2f6c506f3be4f9172f56f9ad8b09.png)
+[Contexto 8](../../assets/originals/ef315c9c31766b7462de975f12034bc03bd905f7aa6e413df21cf60806f8a1f6.png)
+
+## Bloco 348
+
+[Imagem de contexto](../../assets/originals/4e29d8352d46eb57a451e67328422cc8714d7cdf9f11713eeb1bf7d06959e475.png)
+
+```text
+MiGo, [2026.12.23 12:05]
+O meu amigo finalmente conseguiu ter o dispositivo T5, juntou-se ao TIMI como parceiro TIMI e vai usufruir de 7 dias de rendimentos do dispositivo T6. Claro que eu também recebo uma recompensa extra de 50% sobre a comissão.
+
+diego, [2026.12.23 12:05]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Neydynha, [2026.12.23 12:06]
+[ Arquivo : Screenshot_2026-12-23-08-13-04-803_uni.app.UNI09E60B7.jpg ]
+
+Levi, [2026.12.23 12:06]
+bom dia
+
+MiGo, [2026.12.23 12:06]
+[ Foto ]
+
+Tiago Martinho, [2026.12.23 12:07]
+bom dia
+
+MiGo, [2026.12.23 12:07]
+Olá a todos, sou o MiGo. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+pereira, [2026.12.23 12:07]
+Bom dia
+
+Joaquim Jose, [2026.12.23 12:09]
+[ Foto ]
+
+TIMI, [2026.12.23 12:10]
+[ Foto ]
+
+TIMI, [2026.12.23 12:10]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+Ribeiro, [2026.12.23 12:11]
+Bom dia a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f4899f57ba004139cc90cc6fb54c6a94cc05380eec4fc39405f9539f3e0811d9.png)
+[Contexto 2](../../assets/originals/f509353dcd0de1ed73c4a573c9f5b6b886cff970db9fc5340f648e1d5da1bd23.png)
+[Contexto 3](../../assets/originals/55e89eea12bb4e6ba54024cfa7b73280f949119fccca504754cd46991ca2fc9e.png)
+[Contexto 4](../../assets/originals/9109e4598843cc64108d982cc32d92acc1af25370f0eb0fc6faf0d854fa85026.png)
+[Contexto 5](../../assets/originals/89dc593a696898d70c3d578a33def0759bb9fdda65235e30a8cb3726e291f0a6.png)
+[Contexto 6](../../assets/originals/80a0d98dc5c95bd7cb1a3735662cad961cb8300b0bb67c7d5b4eedefeea6f546.png)
+[Contexto 7](../../assets/originals/dbcde24a6c142a721e21edf1104d9fd25f347981cadf4979f78dc3ec493ef034.png)
+[Contexto 8](../../assets/originals/4e29d8352d46eb57a451e67328422cc8714d7cdf9f11713eeb1bf7d06959e475.png)
+
