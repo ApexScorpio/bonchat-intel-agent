@@ -8534,3 +8534,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/022e8c57dbdf05557c7231b2525a1c22d83d7fde21150df47d33cec73ebbd645.png)
 [Contexto 8](../../assets/originals/08eb8eea15fb162403bae05a59674a12a8ba29b0238a48d36c159badf5ee8e84.png)
 
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/7124a54f730768baf1b7437f3b08195d6487ebe8860ce2133728ab7b9a76118f.png)
+
+```text
+Tiago, [2026.12.23 10:27]
+Sou o Tiago e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202.5 USDT
+Bónus de promoção: 80 USDT
+Bónus de elite SS de 50%: 500 USDT
+
+Recompensas acumuladas: 1187.5 USDT
+
+O meu amigo recebeu o direito de utilização do dispositivo T6 durante 7 dias: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Moura, [2026.12.23 10:31]
+[ Foto ]
+
+Moura, [2026.12.23 10:31]
+pagamento bem sucedido
+
+Emanuel Q, [2026.12.23 10:33]
+[ Foto ]
+
+Emanuel Q, [2026.12.23 10:33]
+Bom dia família TIMI... e um BOM NATAL pra todos.
+
+TIMI, [2026.12.23 10:36]
+[ Foto ]
+
+TIMI, [2026.12.23 10:36]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+Bob, [2026.12.23 10:37]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+Bob, [2026.12.23 10:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/08eb8eea15fb162403bae05a59674a12a8ba29b0238a48d36c159badf5ee8e84.png)
+[Contexto 2](../../assets/originals/6ce20d76bb483450214550f3ce258786bc05939520ca2272a69244812436dc78.png)
+[Contexto 3](../../assets/originals/30e0f4ae62fdb8382d8be644c7371cf1280ce1dcd3fba5e37ba413bc0f2c2ba4.png)
+[Contexto 4](../../assets/originals/5312200a27bdba3b71d69285da2668a68b38835efe403a13c326c5251844cbbf.png)
+[Contexto 5](../../assets/originals/4630b2581623e09ba8856cbd1454a4ba90c3a8f52a2ef20335748a6d7d66bad2.png)
+[Contexto 6](../../assets/originals/bce41487f048a21305bc9b706b4e738a36464ddfcbdefb03ddcec9ea4aaa06a0.png)
+[Contexto 7](../../assets/originals/b15d7d059bfcf567c664fd39c5772d0893d8b11b551cf73ff9f4563770750f08.png)
+[Contexto 8](../../assets/originals/7124a54f730768baf1b7437f3b08195d6487ebe8860ce2133728ab7b9a76118f.png)
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/998961fda5c91207791ab84a42e17f9f34eea3109db73605429ef7241f2ff742.png)
+
+```text
+Martim, [2026.12.23 10:26]
+[ Foto ]
+
+Beatriz, [2026.12.23 10:26]
+Olá a todos, sou a Beatriz. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Tiago, [2026.12.23 10:27]
+[ Foto ]
+
+Tiago, [2026.12.23 10:27]
+Sou o Tiago e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202.5 USDT
+Bónus de promoção: 80 USDT
+Bónus de elite SS de 50%: 500 USDT
+
+Recompensas acumuladas: 1187.5 USDT
+
+O meu amigo recebeu o direito de utilização do dispositivo T6 durante 7 dias: 121+121+121+121+121+121+121=847 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Moura, [2026.12.23 10:31]
+[ Foto ]
+
+Moura, [2026.12.23 10:31]
+pagamento bem sucedido
+
+Emanuel Q, [2026.12.23 10:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f6f2300f65c103f1abebebdf4d965ea1b8875b4ad2c3973b4bed42cca6eb5d4f.png)
+[Contexto 2](../../assets/originals/3f5ad82ab37c8cba0f05b9087d078a8d569e9655da479a695273849a34f64c5c.png)
+[Contexto 3](../../assets/originals/49561bbb0e753ea8bd03ff084ce0eff31d7ea99e6d6e02d1cc9af3a13e7d2587.png)
+[Contexto 4](../../assets/originals/e71cf18517929e3cd6c08925cbe1cc07121a0ff678b13f2b5507a7c9e9873f44.png)
+[Contexto 5](../../assets/originals/73f3c869bf78dfa917d0c5f3e02ec834500ddad85e902a1364fcfa9001c440d0.png)
+[Contexto 6](../../assets/originals/7d88006ce7b39f603da9a9c760326566c59883754584be931cab72c1bce0faf8.png)
+[Contexto 7](../../assets/originals/133f6d2cefb087b42b38f335ab129f35be5d27674a8f8ac8c1dadad7827a6730.png)
+[Contexto 8](../../assets/originals/998961fda5c91207791ab84a42e17f9f34eea3109db73605429ef7241f2ff742.png)
+
