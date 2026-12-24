@@ -388,3 +388,141 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/03e1f99d3480427b93246060a47723f548aa1755784e1b996631727dc1e80403.png)
 [Contexto 8](../../assets/originals/031f43cfb07c86332c5505d3fd349fb9d3adbd2941a58623448f891d6c5d495d.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/2f0dd6cc32a150ac8cae9685c0930f3d5bb3e8694e65599dcda3452c4bf7bf40.png)
+
+```text
+Jhonatan, [2026.12.23 16:10]
+[ Foto ]
+
+Jhonatan, [2026.12.23 16:10]
+[ Foto ]
+
+Theodore, [2026.12.23 17:37]
+Todos devem notificar-se e motivar-se ativamente uns aos outros, desenvolvendo com empenho a atividade de entrega de presentes de Natal, levando as bênçãos da TIMI a mais famílias, ruas e comunidades, para que este calor chegue a cada canto! Podem agir ativamente com tranquilidade: as despesas dos presentes são integralmente suportadas por mim!
+
+Theodore, [2026.12.23 17:38]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:43]
+[ Foto ]
+
+RBP, [2026.12.23 18:47]
+O amor da Timi pelas famílias e vizinhos é Maravilhoso, 
+Aproveitar as pessoas ainda andarem na rua...
+A partir de amanhã vive se a família e tudo recolhe aos lares...
+As ruas ficam desertas e vive se a Timi junto da família e amigos..nos Lares.
+
+Proporcionar comida na mesa das nossas famílias e amigos na noite da consoada, também é viver a TIMI 🎄🎄
+
+RBP, [2026.12.23 18:48]
+Dizer este jantar teve a ajuda da Timi e no que eu ganho na Timi, também é Viver e levar a palavra Timi, nesta época Natalícia.
+
+RBP, [2026.12.23 18:57]
+[ Foto ]
+
+RBP, [2026.12.23 18:58]
+Em meu nome e em nome, acredito de TODOS NÓS 🎄🎄
+
+Theodore, [2026.12.23 19:12]
+Esta noite, às 20:00 em ponto, realizar-se-á uma reunião importante, com a participação de todo o departamento administrativo. Todos os agentes devem notificar todos os membros da equipa para participarem ativamente, evitando perder informações importantes. A ausência injustificada resultará na dedução de pontos conforme as regras e afetará os rendimentos do equipamento; em caso de circunstâncias especiais que impeçam a participação, é obrigatório comunicar com antecedência!
+
+Ludovino, [2026.12.23 19:19]
+Boa noite Patrão
+Estão informados
+
+Nuno Ferreira TIMI, [2026.12.23 19:26]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e2d73fe355286b1c1e78ee736d32a9740e00a4c614f6b38faf6f8423394660e9.png)
+[Contexto 2](../../assets/originals/f8e254b433e31718866e4e0c9611422acd9f6df82288286c3785882514409571.png)
+[Contexto 3](../../assets/originals/3cfe868dad45dd06780e614da3a5788e99eb5d7a88f45dddd833bdbe4eaba9af.png)
+[Contexto 4](../../assets/originals/fbdb173aff519e44bbdae9ef4d579007534c4431df0297a57c2f9762482b6093.png)
+[Contexto 5](../../assets/originals/5d3d17dfd95eeaddacf7d7c9fff652b05a908e0a9d0e75d53e6faac6389a31ac.png)
+[Contexto 6](../../assets/originals/1c8e438b2e428d63551a7ceb52032d516776abe23c3eade0df14fdb4911509ef.png)
+[Contexto 7](../../assets/originals/940b62a4c856785a5776019b560078ea57b763fdbe2d9534c50ee747dae5b0d6.png)
+[Contexto 8](../../assets/originals/2f0dd6cc32a150ac8cae9685c0930f3d5bb3e8694e65599dcda3452c4bf7bf40.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/bb8fe8620c606ba78dce367f0062f4034a309d0622d46020f0e777d06fffc54a.png)
+
+```text
+Rhayssa, [2026.12.23 15:46]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:46]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:46]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:46]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:46]
+[ Vídeo ]
+
+Osvaldo Neto, [2026.12.23 16:01]
+Maravilhoso Rayssa 👏👏
+
+Jhonatan, [2026.12.23 16:10]
+[ Foto ]
+
+Jhonatan, [2026.12.23 16:10]
+[ Foto ]
+
+Jhonatan, [2026.12.23 16:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8447288ec649f673675e7b2fc48093fa4557e701c3d2b3dc4333ed97a84fd531.png)
+[Contexto 2](../../assets/originals/49791f317ad97a94c953af2febd49a5091aa16193218e554c1334be5e6f4c0da.png)
+[Contexto 3](../../assets/originals/a37fc78b7025d0bd9d535df8eca1124119308de2de9ef6779642f6c57f428bb4.png)
+[Contexto 4](../../assets/originals/b07ac359d7d9a0fceb867304216ebd12c683e536e68c04f93dcc8bc626cd20b4.png)
+[Contexto 5](../../assets/originals/5c19e0c49fc5e4dd93ea53bfad1ad60a4c64fbe3a1eb9908f2d341dbec3d49d9.png)
+[Contexto 6](../../assets/originals/0113142869b8a459a8ec8bd70d0188cf09e1e09d4fe1a7f99f2de90ffcf0ac48.png)
+[Contexto 7](../../assets/originals/3f054c1c985526008a49c7b2d1c8c89134ee4dc6e329a5e95d3ef18a65101600.png)
+[Contexto 8](../../assets/originals/bb8fe8620c606ba78dce367f0062f4034a309d0622d46020f0e777d06fffc54a.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/0b58e0d890e19656e0f3bbc0db2616783c3e77e3454fb91a744069101c4d75c4.png)
+
+```text
+Rhayssa, [2026.12.23 15:46]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:46]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:46]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:46]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:46]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:46]
+[ Foto ]
+
+Rhayssa, [2026.12.23 15:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb8fe8620c606ba78dce367f0062f4034a309d0622d46020f0e777d06fffc54a.png)
+[Contexto 2](../../assets/originals/5d5ae105c66acf7c6adfe5124953dd2a0c4e8a00eb964a7e7a81f066a36876ab.png)
+[Contexto 3](../../assets/originals/e35e2d4a265794227772bcd213756e6eac145de40f89cff477b8b665b4cfd435.png)
+[Contexto 4](../../assets/originals/2be766c3f1b1d037699a871623da5ab9106af712b1ad6d0219dd9f7bc9062191.png)
+[Contexto 5](../../assets/originals/a15dcfadd4f6794d2a20efbb38974fd40077e1e59e50935bb97e6a72aea40d44.png)
+[Contexto 6](../../assets/originals/dd655628a3c307a7725c6763cf29633f3edaf1e5a549a04fdf3552a1de5451e1.png)
+[Contexto 7](../../assets/originals/b3b4129cae37e1d41b4de323d985533e0036eeaadac60d60cf1d4ad0dfc1ff8f.png)
+[Contexto 8](../../assets/originals/0b58e0d890e19656e0f3bbc0db2616783c3e77e3454fb91a744069101c4d75c4.png)
+
