@@ -20542,3 +20542,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/aeed632c7a12b61342c41bf40e086ce9cff55dd96709c40e5160e9fd51c5ccc3.png)
 [Contexto 8](../../assets/originals/cd112236effd0030ae700ada3a6120c653ede1d43553991b0d4a375ea4b988fa.png)
 
+## Bloco 378
+
+[Imagem de contexto](../../assets/originals/a9b955c44710dd45151af667f3b06e4d6cd46b95b3089516b6b20c445404f17f.png)
+
+```text
+Moon Anika, [2026.12.23 10:30]
+[ Foto ]
+
+Simoes1974, [2026.12.23 10:30]
+Boom dia a todos
+
+M、aA, [2026.12.23 10:31]
+[ Foto ]
+
+Moon Anika, [2026.12.23 10:31]
+[ Foto ]
+
+Emanuel Q, [2026.12.23 10:32]
+Bom dia família TIMI
+
+Moon Anika, [2026.12.23 10:32]
+Olá a todos, sou a Moon Anika. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+Emanuel Q, [2026.12.23 10:33]
+e um BOM NATAL pra todos
+
+Emanuel Q, [2026.12.23 10:33]
+[ Foto ]
+
+Ferr.:, [2026.12.23 10:33]
+[ Foto ]
+
+Ferr.:, [2026.12.23 10:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a483ee31a51284efc20f0663693d33282ad4e377a52f2e58468223771be008b.png)
+[Contexto 2](../../assets/originals/26153a02099575eb4216626be32c499931b442bc11d94d5f32fa1aa984993bad.png)
+[Contexto 3](../../assets/originals/d1f634ef234cd3f4074e0a87b32b583563594a7565b5d58d08af0fdba5b138c0.png)
+[Contexto 4](../../assets/originals/a381a6b7c46b58731614417b51ed030f28746f4541fa525faa54165659d95b09.png)
+[Contexto 5](../../assets/originals/dd5bae580890683ac67a4fb56ba9b7bb143d8541f3a736927295d1e303eca9c2.png)
+[Contexto 6](../../assets/originals/b11804fae51c9bf694c06463b602b4f07b7eff27aa4a1c9609051201c03a2612.png)
+[Contexto 7](../../assets/originals/ca9a85903dd1e67eabd7e5b8810e7a2c443aab0eb3552d17087ffbc367594084.png)
+[Contexto 8](../../assets/originals/a9b955c44710dd45151af667f3b06e4d6cd46b95b3089516b6b20c445404f17f.png)
+
+## Bloco 379
+
+[Imagem de contexto](../../assets/originals/dd55c689cb695fdff91fed79a153d9d0c1464fe7f1314cc1e8a5bf365745b068.png)
+
+```text
+Beatriz, [2026.12.23 10:26]
+Olá a todos, sou a Beatriz. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+M、aA, [2026.12.23 10:26]
+@Beatriz Parabéns por teres adicionado um novo membro à tua equipa 👏🏻👏🏻
+
+isabelle, [2026.12.23 10:28]
+bonjiur
+
+Rui, [2026.12.23 10:29]
+Bom dia
+
+Victor De Avila, [2026.12.23 10:29]
+[ Foto ]
+
+Moura, [2026.12.23 10:29]
+[ Foto ]
+
+Moura, [2026.12.23 10:30]
+pagamento bem sucedido
+
+Moon Anika, [2026.12.23 10:30]
+[ Foto ]
+
+Simoes1974, [2026.12.23 10:30]
+Boom dia a todos
+
+M、aA, [2026.12.23 10:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9b955c44710dd45151af667f3b06e4d6cd46b95b3089516b6b20c445404f17f.png)
+[Contexto 2](../../assets/originals/287c582381c8b024541cf4a78aa20b9f2e37f302c08ac7ebd75362bf0ddf5f87.png)
+[Contexto 3](../../assets/originals/7c5642a04a08d91e522154e517477662fd4f7cdbdf971b4368d4f317106bc992.png)
+[Contexto 4](../../assets/originals/5f0949464d433d1298def045622cc23951a8874e42aa57f2b84a1ff1174e7ffb.png)
+[Contexto 5](../../assets/originals/3422607cb61cbdb4352e16f7d68d517da8f1e21caf996018b05c84d2cf744006.png)
+[Contexto 6](../../assets/originals/a7cd23c0b36b135ec231182bf040f4e4727c85c9910fec1430b3ba8ebdbad045.png)
+[Contexto 7](../../assets/originals/6a5d17d0587a999b167b8f6c36c7ac572acfea741bdd0a0ce9a2e1f23b18620c.png)
+[Contexto 8](../../assets/originals/dd55c689cb695fdff91fed79a153d9d0c1464fe7f1314cc1e8a5bf365745b068.png)
+
