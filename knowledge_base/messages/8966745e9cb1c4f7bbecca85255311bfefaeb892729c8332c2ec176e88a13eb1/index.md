@@ -4777,3 +4777,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a6c99cfe6808f3d423c389a1cfb6184431945eaa6fe12b1949864127edadf6fc.png)
 [Contexto 8](../../assets/originals/d5e21a03298202bdb46f56e3f1ccecb3970b395a06af9ddbdc029f6652c93840.png)
 
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/2994ba90f6578d658d536691a063a54efbe0b7b316a2f5f18056d4481ff4ff6e.png)
+
+```text
+valadas, [2026.12.23 19:56]
+[ Foto ]
+
+Paula Marques, [2026.12.23 19:56]
+James
+
+Dangelo, [2026.12.23 19:56]
+Presente
+
+FabioPires, [2026.12.23 19:56]
+Boa noite
+
+Armindo Bucho, [2026.12.23 19:56]
+[ Foto ]
+
+Vitor, [2026.12.23 19:56]
+boa noite
+
+Arlete, [2026.12.23 19:56]
+presente 🤩
+
+nay, [2026.12.23 19:56]
+ola boa noite
+
+marinho, [2026.12.23 19:56]
+[ Foto ]
+
+Ester, [2026.12.23 19:56]
+boa noite, presente
+
+Paula Marques, [2026.12.23 19:56]
+James
+
+nobregasimoes, [2026.12.23 19:56]
+Boa noite, presente
+
+Alberto, [2026.12.23 19:56]
+Presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6a7d3d0a01894d67f60f1443d1dcb9ab684b660f7329c894c57b46f044f47bb5.png)
+[Contexto 2](../../assets/originals/d0dc1443d09337b3dc549124c265fe453444cca08ea45ceae8ff4b46b94b3af1.png)
+[Contexto 3](../../assets/originals/71e920f4c7a0e320bbbec57e183076f96ebde70f3452c75900a945d6758e4899.png)
+[Contexto 4](../../assets/originals/d8be2065211bea208b8143ae2ba1e98d72c7d86495aa8767686664bbcb253ede.png)
+[Contexto 5](../../assets/originals/dd80aaf73641e389d3b9bb6b168f08148c15d0a850bf8534308aa82d51426052.png)
+[Contexto 6](../../assets/originals/36d5ddf603902bd9fe8747e90e97ea3933a01d5a0f89f223f578511f76976d00.png)
+[Contexto 7](../../assets/originals/b85915fedb877411768013ec505c380b89125bd0dd15e0d8dfc503906f6e6a91.png)
+[Contexto 8](../../assets/originals/fa7655b75b1f2b4b685cd5e3ccca759d1ba7326b5364cba7f4fe3122fe82b708.png)
+[Contexto 9](../../assets/originals/2994ba90f6578d658d536691a063a54efbe0b7b316a2f5f18056d4481ff4ff6e.png)
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/a4d9976d14cfccbbcaeef3dd0d29b26815802e3ad64e12409661e2fbd524016c.png)
+
+```text
+valentina, [2026.12.23 19:56]
+[ Foto ]
+
+marcinha do litoral sp, [2026.12.23 19:56]
+[ Foto ]
+
+Raquel Ribeiro, [2026.12.23 19:56]
+presente
+
+gouveia, [2026.12.23 19:56]
+boa noite
+
+Santos, [2026.12.23 19:56]
+Presente
+
+Graciano, [2026.12.23 19:56]
+Presente
+
+Gabriella, [2026.12.23 19:56]
+presente
+
+sandra, [2026.12.23 19:56]
+🙋
+
+Olga Nikishova, [2026.12.23 19:56]
+ola
+
+Sidnei, [2026.12.23 19:56]
+Boa noite
+
+Álvaro, [2026.12.23 19:56]
+Presente
+
+Jerónimo, [2026.12.23 19:56]
+[ Foto ]
+
+Jerónimo, [2026.12.23 19:56]
+boa noite a todos
+
+valadas, [2026.12.23 19:56]
+[ Foto ]
+
+Paula Marques, [2026.12.23 19:56]
+James
+
+Dangelo, [2026.12.23 19:56]
+Presente
+
+FabioPires, [2026.12.23 19:56]
+Boa noite
+
+Armindo Bucho, [2026.12.23 19:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2994ba90f6578d658d536691a063a54efbe0b7b316a2f5f18056d4481ff4ff6e.png)
+[Contexto 2](../../assets/originals/1d10a58f969eb1ca88d36a89a6f1c9748c1242b0259202235838f6fa953eff66.png)
+[Contexto 3](../../assets/originals/c7ebfed27b33c24592d9507317a33d6465d9b8624d35f59a6a76662b3c840b13.png)
+[Contexto 4](../../assets/originals/2fad9e56879a5caf4458f6b429bea6514453d6d4baf77f76b107bfa26f8d9ad1.png)
+[Contexto 5](../../assets/originals/f045ed690fe617381b1e706a3261711cc71fd0e3e2c04aac7bed0bff16f4c8b6.png)
+[Contexto 6](../../assets/originals/0654d7786e9265148b4555fcd660629bb448424e363dc79c915aa5647b7e06f6.png)
+[Contexto 7](../../assets/originals/a0ed4b66fe02ef8e4ac08fb42ccaf19471ba16b77c569f89d9f971a77dafa329.png)
+[Contexto 8](../../assets/originals/a4d9976d14cfccbbcaeef3dd0d29b26815802e3ad64e12409661e2fbd524016c.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/b84bd7b842ec9f5f4644862b138c1ea55ef83b664e27bb5fcbf0c3d6e237e024.png)
+
+```text
+Lanoria, [2026.12.23 19:56]
+[ Foto ]
+
+feitoza, [2026.12.23 19:56]
+presente
+
+Santos, [2026.12.23 19:56]
+Boa noite
+
+Lisa, [2026.12.23 19:56]
+Vamos lá 💪🏽
+
+Aniger, [2026.12.23 19:56]
+Present
+
+Narciso, [2026.12.23 19:56]
+presente
+
+Gabriel Lucas, [2026.12.23 19:56]
+Presente
+
+Adinilson Oliveira, [2026.12.23 19:56]
+presente
+
+Marcos, [2026.12.23 19:56]
+🚲🚲🚲🚲
+
+Paula Marques, [2026.12.23 19:56]
+James
+
+Alessandra, [2026.12.23 19:56]
+[ Foto ]
+
+Manuel, [2026.12.23 19:56]
+presente 🎁
+
+valentina, [2026.12.23 19:56]
+[ Foto ]
+
+marcinha do litoral sp, [2026.12.23 19:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4d9976d14cfccbbcaeef3dd0d29b26815802e3ad64e12409661e2fbd524016c.png)
+[Contexto 2](../../assets/originals/eaf01348b202b608c31ca05a2d0ec972d0ff71bdb3d4607665a592b9f90c2ded.png)
+[Contexto 3](../../assets/originals/c0cb2962db7e16e6d09a746bdec0d5e15ac1ef8828ce8eb3d5df68177d1a3d2b.png)
+[Contexto 4](../../assets/originals/c820de34391b7f734aa975c0620aa521519539e740a0af4c562926564844852d.png)
+[Contexto 5](../../assets/originals/9ab3e360194d6e5d21b72171ff95dc918cee733abaf408654012aabaa0dcdb57.png)
+[Contexto 6](../../assets/originals/5ad79ef4ca56d9951e10e40dfa5f9913837abb3006387dd4896cc6f3320dee9e.png)
+[Contexto 7](../../assets/originals/0751dab797bd7bccde65a5b0eb3c6d24895c30abdffb616a6fdd25f815bd6a8d.png)
+[Contexto 8](../../assets/originals/9c52d614b73805468ac8067fa7c3e0f8c17179bd025f43d2a9acb7e46de8910e.png)
+[Contexto 9](../../assets/originals/b84bd7b842ec9f5f4644862b138c1ea55ef83b664e27bb5fcbf0c3d6e237e024.png)
+
