@@ -14767,3 +14767,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/31f00228a7edf1a373e20ae6eec8af12f825865b9a1b799ba46d5874558fddcf.png)
 [Contexto 8](../../assets/originals/2ab9cfcf6a4e369af5ba5c7d9ce34b6f481d9b42c754aea4eb7a74848c8bb8f2.png)
 
+## Bloco 265
+
+[Imagem de contexto](../../assets/originals/17f63bef5bde4a599481172b9fa8d136d35fd2c0ddb21685788ab5d65e9a5a0c.png)
+
+```text
+Fernandes, [2026.12.23 15:19]
+[ Foto ]
+
+Fernandes, [2026.12.23 15:21]
+hoje fui na loja Mem Martins e levei um amigo para experimentar a bicicleta
+
+Duarte, [2026.12.23 15:25]
+Acho que o que mais toca neste tipo de atividade é fazer com que todos sintam a alegria da época festiva fora do trabalho agitado
+
+Dolores, [2026.12.23 15:27]
+Exatamente normalmente cada um está ocupado com as suas coisas e o Natal é mesmo uma boa oportunidade para se cumprimentarem e expressarem gratidão
+
+Rodrigo rodrigues, [2026.12.23 15:27]
+alguém sabe como faço isso?
+
+Rodrigo rodrigues, [2026.12.23 15:27]
+Olá pessoal perdi meu telemóvel e estou sem saber como baixar o App 
+da TIMI para ativar minha Bike
+
+Francisco, [2026.12.23 15:28]
+Que telemóvel estás a usar
+
+Rodrigo rodrigues, [2026.12.23 15:29]
+comprei outro
+
+Nini, [2026.12.23 15:29]
+ola
+
+TIMI, [2026.12.23 15:29]
+[ Foto ]
+
+TIMI, [2026.12.23 15:29]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Rodrigo rodrigues, [2026.12.23 15:29]
+estou com um A 08 que comprei
+
+Rodrigo rodrigues, [2026.12.23 15:29]
+no brasil
+
+Francisco, [2026.12.23 15:30]
+Aguarda um pouco vou ver se há algum tutorial
+
+María, [2026.12.23 15:30]
+E estas fotos também vale a pena guardar quando as voltarmos a ver mais tarde ainda nos lembramos dos momentos calorosos que passámos juntos
+
+Rodrigo rodrigues, [2026.12.23 15:31]
+esse ano haverá brindes
+
+M、aA, [2026.12.23 15:32]
+Claro
+
+Duarte, [2026.12.23 15:33]
+Além de dar presentes a empresa também espera aproximarse da comunidade local através deste tipo de atividade
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ab9cfcf6a4e369af5ba5c7d9ce34b6f481d9b42c754aea4eb7a74848c8bb8f2.png)
+[Contexto 2](../../assets/originals/9743873bcb841616f07b249bcc5db094062d09dad59d163e6fa772f02a1b9ad1.png)
+[Contexto 3](../../assets/originals/b4ddd97843531ac74174c429cd622dbb08218c1816ca6dc745c937729ea7771a.png)
+[Contexto 4](../../assets/originals/542287db1486a580a369c499ef7e8409a53e1d75b4b564e6ae6e9486e3d069ee.png)
+[Contexto 5](../../assets/originals/f8e218c790435c92ebc7336defb8327322933297a645865d5a47e2c376c5b1f3.png)
+[Contexto 6](../../assets/originals/2ad9a82a10fc8d6116211c04dfd9ed47fbdcea9b3d75f86b0672bc79462db242.png)
+[Contexto 7](../../assets/originals/2b667f2b7f80d51639e4ebfc34a54111b4bf4b2f9633b41d51f63f3159076b93.png)
+[Contexto 8](../../assets/originals/17f63bef5bde4a599481172b9fa8d136d35fd2c0ddb21685788ab5d65e9a5a0c.png)
+
+## Bloco 266
+
+[Imagem de contexto](../../assets/originals/6c152be28cfee9f676580341df5335d8e9b50b99badee9f9733a7275934fa007.png)
+
+```text
+Fernandes, [2026.12.23 15:19]
+[ Foto ]
+
+Fernandes, [2026.12.23 15:19]
+[ Foto ]
+
+Fernandes, [2026.12.23 15:19]
+[ Foto ]
+
+Fernandes, [2026.12.23 15:19]
+[ Foto ]
+
+Fernandes, [2026.12.23 15:19]
+[ Foto ]
+
+Fernandes, [2026.12.23 15:21]
+hoje fui na loja Mem Martins e levei um amigo para experimentar a bicicleta
+
+Duarte, [2026.12.23 15:25]
+Acho que o que mais toca neste tipo de atividade é fazer com que todos sintam a alegria da época festiva fora do trabalho agitado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5446e8a2a01306b063a44141f5cd433b86b2ef1d176a65a7f3bf1fbc92568a96.png)
+[Contexto 2](../../assets/originals/e3512210999a2bfa7f8900dc62c25c6eaf7ba4c4e5d66da0dea513afd8c10759.png)
+[Contexto 3](../../assets/originals/8d4969194913707bc836d9b33be86ebfa4490d14cbe97860f21d9df4554c1066.png)
+[Contexto 4](../../assets/originals/7ac7e141ba7d991a25501632fd467f7f67f145d37e1cb5d56c821a213c34c3b3.png)
+[Contexto 5](../../assets/originals/289073c1c81c37ddbca43f9aa0f8d20a04db7390bc41ebf32ed0f5007216c01e.png)
+[Contexto 6](../../assets/originals/bf60d2f91d2f1f324489c2b0ec64dcf5970b5a90823a672141d09087110e69b2.png)
+[Contexto 7](../../assets/originals/0596aa662621fc8af6ae8af8c2e12c6f6935577dfad7f9d99f426ec24727a2f9.png)
+[Contexto 8](../../assets/originals/6c152be28cfee9f676580341df5335d8e9b50b99badee9f9733a7275934fa007.png)
+
+## Bloco 267
+
+[Imagem de contexto](../../assets/originals/bf1d26cd152983bc67e1c9e0bcd8e584613f7ef039e666f2e4284811ae4d6fde.png)
+
+```text
+Francisco, [2026.12.23 15:17]
+[ Foto ]
+
+Fernandes, [2026.12.23 15:19]
+[ Foto ]
+
+Fernandes, [2026.12.23 15:19]
+[ Foto ]
+
+Fernandes, [2026.12.23 15:19]
+[ Foto ]
+
+Fernandes, [2026.12.23 15:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c152be28cfee9f676580341df5335d8e9b50b99badee9f9733a7275934fa007.png)
+[Contexto 2](../../assets/originals/81d20e4823d7e3f1caf5741a5b1e790302ce8f51da35e8151168d1aae00c5aad.png)
+[Contexto 3](../../assets/originals/4e6744ccfca1d7b8726406ea8d0a6d5b6418ef58e3d9d7a9206afcc076335c5f.png)
+[Contexto 4](../../assets/originals/3f9a2053676efa4a0f9b2d765f611e853ef6b9801a0c8f0f68e80363dd2dc6b3.png)
+[Contexto 5](../../assets/originals/f5f52216d1ecba3f5d01d9c5ad5d2bba1f31936e17d922f28adfd3e754453778.png)
+[Contexto 6](../../assets/originals/56a01f46abfcab8df0968ccc2ea6f5ec0dcc0eedbdb0270824bb997a6b2a971b.png)
+[Contexto 7](../../assets/originals/97c40b844ef9ffd22af725b59d57f0065f76ffc832c17e644571d82b8e30a7f3.png)
+[Contexto 8](../../assets/originals/bf1d26cd152983bc67e1c9e0bcd8e584613f7ef039e666f2e4284811ae4d6fde.png)
+
