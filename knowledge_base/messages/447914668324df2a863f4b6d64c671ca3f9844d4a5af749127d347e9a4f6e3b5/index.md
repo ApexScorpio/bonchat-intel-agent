@@ -329,3 +329,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3a5aba420b5b842e3c3e4e0737e4ab627c4598de00fcb88175df240b3b638f6e.png)
 [Contexto 8](../../assets/originals/357197dcc19acda93067f9ca9a6bae8728934d4514869297b540215b4783d169.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/172647b42751a3c065f9e8336dec38e7c904b5a59692f1055b5633a0fe127681.png)
+
+```text
+marcus, [2026.12.23 21:06]
+[ Foto ]
+
+Ka, [2026.12.23 21:06]
+Obrigada James! Boas festas
+
+PROSPERA, [2026.12.23 21:07]
+[ Foto ]
+
+marcus, [2026.12.23 21:07]
+James grande líder
+
+PROSPERA, [2026.12.23 21:07]
+Obrigado James , Natal lindo para vc.
+
+marcus, [2026.12.23 21:07]
+[ Foto ]
+
+Loukuras, [2026.12.23 21:08]
+obrigado james bom natal
+
+Ferr.:, [2026.12.23 21:10]
+[ Foto ]
+
+Victor De Avila, [2026.12.23 21:11]
+[ Foto ]
+
+Vinicius, [2026.12.23 21:14]
+[ Foto ]
+
+Almeida, [2026.12.23 21:15]
+show
+
+Faber, [2026.12.23 21:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f071f185ebf1d0f41c3e9c231396a5496f5b1f755849245b1a7806247cbc30e3.png)
+[Contexto 2](../../assets/originals/9bac2f9ab0be337ed2c539257556fde25cf7f404d827eaf96ecca41c154c816d.png)
+[Contexto 3](../../assets/originals/adcb75bfe786ee488ebc523e9d8576d6a4583a7616275fd72f468db1c586be91.png)
+[Contexto 4](../../assets/originals/abf1f4b77423466ae66f288484a99642722ba6c4a55c5cbe1fe40e7369a8047b.png)
+[Contexto 5](../../assets/originals/d5ede5588f8bea6de7f7e07664147033a2bd8afa8f9f999557553272eb9a1caa.png)
+[Contexto 6](../../assets/originals/fdc9fd5633ca0b9599efd69ab8f419a961df4b78eb7a80a792c042ae48f044a3.png)
+[Contexto 7](../../assets/originals/526fb3f36492acc32a70e901420250c355a61996cd29a04f07e6205ea9ac980c.png)
+[Contexto 8](../../assets/originals/172647b42751a3c065f9e8336dec38e7c904b5a59692f1055b5633a0fe127681.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/243849ac8971a30d337fec3d77704bc69aac5e776ed37e9cd2be8709930bf797.png)
+
+```text
+Loukuras, [2026.12.23 21:05]
+todos
+
+marcilene, [2026.12.23 21:05]
+[ Foto ]
+
+PROSPERA, [2026.12.23 21:05]
+[ Foto ]
+
+marcilene, [2026.12.23 21:06]
+[ Foto ]
+
+Luis Domingos, [2026.12.23 21:06]
+Presente
+
+marcus, [2026.12.23 21:06]
+[ Foto ]
+
+Ka, [2026.12.23 21:06]
+Obrigada James! Boas festas
+
+PROSPERA, [2026.12.23 21:07]
+[ Foto ]
+
+marcus, [2026.12.23 21:07]
+James grande líder
+
+PROSPERA, [2026.12.23 21:07]
+Obrigado James , Natal lindo para vc.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/172647b42751a3c065f9e8336dec38e7c904b5a59692f1055b5633a0fe127681.png)
+[Contexto 2](../../assets/originals/eba5b6bf6716b4b3a578f5d1e8e590bb52fb4fd1f3df6204d73ea450f42492d9.png)
+[Contexto 3](../../assets/originals/50491ec8364638bf0f9d7c6aefd13cce70187f5ad31dfd982ead6137d480c18d.png)
+[Contexto 4](../../assets/originals/0d6156f78fdd0fbc64ea43392e9c00b71700f944feaaed2de74348a8c6d53c3c.png)
+[Contexto 5](../../assets/originals/8c7286ce6d6f6d74d8006758816458c1456ba582c0c25c3280df8c1b65fda8b8.png)
+[Contexto 6](../../assets/originals/c9437ddf5e53623110bb1c70cc93c5ba390b9c1bf0af2fd7845ce93215ae45ac.png)
+[Contexto 7](../../assets/originals/5f8f26728e742d1198ae2e5d50198d2d23805fbb5dbc2088b4f54ba78e87fd59.png)
+[Contexto 8](../../assets/originals/243849ac8971a30d337fec3d77704bc69aac5e776ed37e9cd2be8709930bf797.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/864582d4fc3e2dcf5b8b2b70da6b929bfaa59a5281ef1e306c6984c6f9363416.png)
+
+```text
+Aguilar, [2026.12.23 21:01]
+[ Foto ]
+
+Fran, [2026.12.23 21:02]
+[ Foto ]
+
+Isabel Bernardo, [2026.12.23 21:03]
+[ Foto ]
+
+marcus, [2026.12.23 21:04]
+[ Foto ]
+
+marcus, [2026.12.23 21:04]
+Nosso grande gestor
+
+Joaosousa, [2026.12.23 21:04]
+boa noite
+
+Sandra Soares / LavyBela, [2026.12.23 21:04]
+[ Foto ]
+
+Loukuras, [2026.12.23 21:05]
+boas festas tudo de bom a tidos
+
+Loukuras, [2026.12.23 21:05]
+todos
+
+marcilene, [2026.12.23 21:05]
+[ Foto ]
+
+PROSPERA, [2026.12.23 21:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/243849ac8971a30d337fec3d77704bc69aac5e776ed37e9cd2be8709930bf797.png)
+[Contexto 2](../../assets/originals/7def687797ec6c51289e07c32d21af21cf6bee2793e71518444ff763d130e01c.png)
+[Contexto 3](../../assets/originals/2a0087aa584df20b63b807286972f280af81475b6cb52eeb12cd79a106a08bef.png)
+[Contexto 4](../../assets/originals/84e5943ed07d0dac6dcd7c7903cce4cb70335d4ec2abe43e87beff341132c119.png)
+[Contexto 5](../../assets/originals/f16f3f40530a898d0a1b8358d4f34eecd59c2435362f01a622b726258f1a79c5.png)
+[Contexto 6](../../assets/originals/2f43abae39e0881ad7b15e10af80b60ed7cc7a4caef7027d5331d230869609e7.png)
+[Contexto 7](../../assets/originals/b3f7123a5d570b04e7afdf95a1e11c32f0edba55ac307520da7dc1af67492c9f.png)
+[Contexto 8](../../assets/originals/864582d4fc3e2dcf5b8b2b70da6b929bfaa59a5281ef1e306c6984c6f9363416.png)
+
