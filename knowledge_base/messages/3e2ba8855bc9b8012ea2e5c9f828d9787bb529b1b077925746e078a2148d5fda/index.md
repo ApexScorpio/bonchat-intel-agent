@@ -4058,3 +4058,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/711eaa7bde1ef44d7fb86fe0514a1eedcb2233264e4413896b8cf5c094ca3c47.png)
 [Contexto 8](../../assets/originals/efbc825e176acbbb394ab4b93eeef5a924f9c13b10c8a4c1b478f3eaa4b6fdf6.png)
 
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/81f2278abf23f86ff57ab2ea33760382ef398a8111b270893828a1a2366ec430.png)
+
+```text
+TIMI, [2026.12.23 18:25]
+[ Vídeo ]
+
+TIMI, [2026.12.23 18:25]
+🎉🎉🎉A excelente agente Cintia, do Porto, obteve o apoio do gestor James, assumiu a gestão de um Centro de Experiência e recebeu 12000 USDT de verba para o Centro de Experiência.
+
+Aguardamos juntos com expectativa a inauguração, o mais breve possível, do Centro de Experiência do Porto!
+
+Esperamos que mais parceiros acompanhem ativamente e participem nas atividades seguintes, para impulsionar em conjunto o desenvolvimento da equipa e dar a conhecer a TIMI a mais pessoas, experimentando a mobilidade verde!
+
+Silvia Marjineanu, [2026.12.23 18:25]
+[ Foto ]
+
+fil4u, [2026.12.23 18:26]
+[ Vídeo ]
+
+Olga, [2026.12.23 18:27]
+[ Foto ]
+
+Olga, [2026.12.23 18:28]
+Obrigada, Teodoro, pelo reembolso dos presentes de Natal.
+
+Odália, [2026.12.23 18:30]
+Olá a todos
+
+Carlos Reis, [2026.12.23 18:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/efbc825e176acbbb394ab4b93eeef5a924f9c13b10c8a4c1b478f3eaa4b6fdf6.png)
+[Contexto 2](../../assets/originals/7cb9ec6254a4b17e28755ea9663d2dea195404660e2f4cdfce9b7b33b0bca940.png)
+[Contexto 3](../../assets/originals/988006d44ad329fc2b3b6b0ea55f13f8568cf732cbe1a000ed33476aef974c97.png)
+[Contexto 4](../../assets/originals/80906a2e29c7cd3019851a8abd2145de77ec24a903882f2477232338625f8451.png)
+[Contexto 5](../../assets/originals/ad286adcb7c2e718fde81ab47415799375979c605a8a43260fa90c0d28d2fd49.png)
+[Contexto 6](../../assets/originals/1161cde29fc61db27ee43a17b44803ae5789fefa1faff050ced6e4f5826146a9.png)
+[Contexto 7](../../assets/originals/3beb425c757e0da93998763012edc75c113b7a5216260d117b799db69762b2ee.png)
+[Contexto 8](../../assets/originals/81f2278abf23f86ff57ab2ea33760382ef398a8111b270893828a1a2366ec430.png)
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/8fdffd9966fd6be45b3c2891dd1d174bf9de01ee16f56d4b27d24980882f9345.png)
+
+```text
+Silvia Marjineanu, [2026.12.23 17:56]
+[ Foto ]
+
+Aline, [2026.12.23 18:01]
+💚🎁🤗
+
+Aline, [2026.12.23 18:02]
+🤗❤️🎁
+
+TIMI-405-Estetica, [2026.12.23 18:03]
+[ Vídeo ]
+
+TIMI, [2026.12.23 18:05]
+[ Foto ]
+
+TIMI, [2026.12.23 18:05]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 6 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Fatima Carvalho, [2026.12.23 18:07]
+[ Vídeo ]
+
+Marco, [2026.12.23 18:17]
+Obrigado Aline por todo o carinho, desejo que tenhas muito sucesso, pois mereces, por todo o empenho e amor que colocas no que fazes e na forma como nos recebes na tua loja, espero que sejas recompensada por tudo isso
+
+Salomé, [2026.12.23 18:22]
+subscrevo a 1000% ❤️❤️❤️
+
+TIMI, [2026.12.23 18:25]
+[ Vídeo ]
+
+TIMI, [2026.12.23 18:25]
+🎉🎉🎉A excelente agente Cintia, do Porto, obteve o apoio do gestor James, assumiu a gestão de um Centro de Experiência e recebeu 12000 USDT de verba para o Centro de Experiência.
+
+Aguardamos juntos com expectativa a inauguração, o mais breve possível, do Centro de Experiência do Porto!
+
+Esperamos que mais parceiros acompanhem ativamente e participem nas atividades seguintes, para impulsionar em conjunto o desenvolvimento da equipa e dar a conhecer a TIMI a mais pessoas, experimentando a mobilidade verde!
+
+Silvia Marjineanu, [2026.12.23 18:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/81f2278abf23f86ff57ab2ea33760382ef398a8111b270893828a1a2366ec430.png)
+[Contexto 2](../../assets/originals/0a247342275c3954881f7f152f0c4c06266e674ed115f02a9f8c594e9365dbdd.png)
+[Contexto 3](../../assets/originals/bd095dc52e99b9ce57bf1865a29c037135d157eaa8a86bcf396939c6ebd89d71.png)
+[Contexto 4](../../assets/originals/c113120a03eb1ec54fca85bc6816149fa3312172742aaff4c3d1047afb4c14f1.png)
+[Contexto 5](../../assets/originals/1eea56ce85295b8bd8e373c1e2cc3d2ac49fda0b13588847fe79cd0372e06e86.png)
+[Contexto 6](../../assets/originals/035230cf2419168248c331d69555a072ea0e9d71ccf9c87b380ba3f76cbaf137.png)
+[Contexto 7](../../assets/originals/81ff563f9277e6c12bf855d39ab52864f30b5055babce57fb4807026d76e9345.png)
+[Contexto 8](../../assets/originals/8fdffd9966fd6be45b3c2891dd1d174bf9de01ee16f56d4b27d24980882f9345.png)
+
