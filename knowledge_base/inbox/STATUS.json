@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-24T05:45:49.479565",
+  "at": "2026-12-24T05:51:26.725376",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-23",
@@ -41,15 +41,17 @@
     },
     "Grupo de reuniões": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "error_code": "NATIVE_RESTART_LATEST_NOT_CONFIRMED",
-      "scan_key": "5f6585d6a9bd0846dd2b8a71b49aeae17e54b4457def5ecff30f19abc75ea5cc",
+      "reason": "leitura nativa por lotes",
+      "scan_key": "1ad6af277c4153ece293256ee6935d21a869cb6964a6574eb59414bc4b3b4dc2",
       "frames": 1,
-      "read_complete": false
+      "read_complete": false,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-NeWs": {
       "complete": true,
@@ -70,15 +72,15 @@
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-68": {
       "complete": true,
@@ -116,7 +118,7 @@
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "0a5349fc80589cd79a5810477c8a379f3e7787385ec163ec7425feb5ce8c793c",
@@ -128,14 +130,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 564,
-    "native_copy_seconds": 1540.529,
+    "native_copy_calls": 1,
+    "native_copy_seconds": 2.598,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 18804.407,
-    "native_batch_elapsed_seconds": 14602.455,
-    "native_batch_views": 4427,
-    "native_batch_messages": 6422
+    "elapsed_seconds": 29.047,
+    "native_batch_elapsed_seconds": 7.486,
+    "native_batch_views": 1,
+    "native_batch_messages": 6
   },
   "purpose": null,
   "scope_id": null,
@@ -2831,7 +2833,12 @@
       "channel": "TIMI--NO.08",
       "frames": 1597,
       "captured_at": "2026-12-24T02:29:50.090638"
+    },
+    {
+      "scan_key": "1ad6af277c4153ece293256ee6935d21a869cb6964a6574eb59414bc4b3b4dc2",
+      "channel": "Grupo de reuniões",
+      "frames": 1,
+      "captured_at": "2026-12-24T05:51:15.407719"
     }
-  ],
-  "latest_native_commit": "e5f26f1d0743e48d8caa4b6a5aa730cdd5415321"
+  ]
 }
