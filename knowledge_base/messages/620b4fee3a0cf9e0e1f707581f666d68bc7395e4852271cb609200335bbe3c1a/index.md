@@ -20782,3 +20782,125 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/391103c529d09e930f08bd39157bdca28fdd147bb6cbf583f64c824e5ebe490f.png)
 [Contexto 8](../../assets/originals/6097578bedebca09c874a189c9664ad535055ae4b70d47177d89caac392c1e20.png)
 
+## Bloco 383
+
+[Imagem de contexto](../../assets/originals/96c37d41ea7fa116c75004082d4a92509a1c86a6ed671b14aedda8d612d98ddd.png)
+
+```text
+Sol, [2026.12.23 10:18]
+Os códigos dos equipamentos são publicados diariamente em dois períodos, de acordo com a hora local de Portugal:
+
+Período da manhã: os códigos dos equipamentos começam a ser publicados às 11:00 e ficam disponíveis até às 13:00.
+
+Período da noite: os códigos dos equipamentos começam a ser publicados às 19:00 e ficam disponíveis até às 22:00.
+
+Por favor, estejam atentos aos horários de publicação e organizem o vosso tempo de forma adequada. Recomenda-se que acompanhem antecipadamente as informações no grupo para evitar perder a publicação dos códigos dos equipamentos.
+
+María, [2026.12.23 10:18]
+[ Vídeo ]
+
+María, [2026.12.23 10:18]
+[ Vídeo ]
+
+Duarte, [2026.12.23 10:21]
+Muito obrigado pela vossa ajuda agora já percebi vamos ver se amanhã à noite conseguimos receber o levantamento a horas
+
+Beatriz, [2026.12.23 10:21]
+[ Foto ]
+
+rego, [2026.12.23 10:21]
+Bom diaaa
+
+Beatriz, [2026.12.23 10:21]
+[ Foto ]
+
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6097578bedebca09c874a189c9664ad535055ae4b70d47177d89caac392c1e20.png)
+[Contexto 2](../../assets/originals/95400f15de5eea1f17e5727a7150158de2029e66f5e200e692216698991ca07e.png)
+[Contexto 3](../../assets/originals/54d2a57004ef44785a08cdc1ded46d4bb9dc657b0067349ab868770d37cd7a8b.png)
+[Contexto 4](../../assets/originals/0e5468cfa7b78d4b59b7e228fab1ae6c4a726334723bcd63e7094c591e5b6b03.png)
+[Contexto 5](../../assets/originals/f90acc02b1c047921d88c93c5750db417cc119e7988fbcbc0b7fdb65b338cb43.png)
+[Contexto 6](../../assets/originals/4fa85fe387e81dc6346221713b3ef3119fcbd8fe07f4179db6952752672642dd.png)
+[Contexto 7](../../assets/originals/f6d2be8b5c3eb220f42216b637f6c0cbdb8ff1f057397767893359434b9ad3ea.png)
+[Contexto 8](../../assets/originals/96c37d41ea7fa116c75004082d4a92509a1c86a6ed671b14aedda8d612d98ddd.png)
+
+## Bloco 384
+
+[Imagem de contexto](../../assets/originals/844d07b298886d18b1a90cfd0bb0d231156e09d9ae3c49b833328faec7879d67.png)
+
+```text
+Dolores, [2026.12.23 10:13]
+[ Foto ]
+
+Nadisonc7, [2026.12.23 10:13]
+bom dia
+
+Teixeira, [2026.12.23 10:14]
+Bom dia 💪🏼
+
+ely, [2026.12.23 10:15]
+Bom dia!
+
+MENTE MILIONÁRIA, [2026.12.23 10:15]
+[ Foto ]
+
+Duarte, [2026.12.23 10:15]
+Bom dia gostaria de saber quando é que vou receber o meu levantamento de segunda-feira.
+
+rosi, [2026.12.23 10:16]
+quinta a noite
+
+rosi, [2026.12.23 10:16]
+depois das 19 horas
+
+Jose, [2026.12.23 10:16]
+Olá a todos, meu nome é José e acabei de recrutar o meu 5. parceiro, e serei Agente de nível, estou muito feliz e quero fazer um agradecimento muito especial ao meu gestor Alexey, agradecer pela confiança e pela paciência comigo , não foi fácil mas consegui. No entanto tenho de fazer uma ressalva, que nada disto seria possível, sem a ajuda da minha Agente, ela é principal razão de eu conseguir . Estou mesmo feliz 🎉.Obrigada por tudo de coração ♥️
+
+Francisco, [2026.12.23 10:16]
+Não te preocupes o levantamento de segunda-feira será pago depois das 22 horas de quintafeira
+
+Francisco, [2026.12.23 10:16]
+[ Foto ]
+
+Sol, [2026.12.23 10:17]
+Bom dia
+
+María, [2026.12.23 10:18]
+Todos os levantamentos demoram mais de 72 horas a ser recebidos se levantares na segundafeira vais receber na quintafeira se levantares na terça-feira vais receber na sextafeira
+
+Sol, [2026.12.23 10:18]
+Os códigos dos equipamentos são publicados diariamente em dois períodos, de acordo com a hora local de Portugal:
+
+Período da manhã: os códigos dos equipamentos começam a ser publicados às 11:00 e ficam disponíveis até às 13:00.
+
+Período da noite: os códigos dos equipamentos começam a ser publicados às 19:00 e ficam disponíveis até às 22:00.
+
+Por favor, estejam atentos aos horários de publicação e organizem o vosso tempo de forma adequada. Recomenda-se que acompanhem antecipadamente as informações no grupo para evitar perder a publicação dos códigos dos equipamentos.
+
+María, [2026.12.23 10:18]
+[ Vídeo ]
+
+María, [2026.12.23 10:18]
+[ Vídeo ]
+
+Duarte, [2026.12.23 10:21]
+Muito obrigado pela vossa ajuda agora já percebi vamos ver se amanhã à noite conseguimos receber o levantamento a horas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96c37d41ea7fa116c75004082d4a92509a1c86a6ed671b14aedda8d612d98ddd.png)
+[Contexto 2](../../assets/originals/5bfc6a7a8ab402e2f5e6625fd28666749da7856c07f1c0ee0b5eea7a9bf9b75e.png)
+[Contexto 3](../../assets/originals/5f68a1cdb0564542921306f6297caf2977cf3f8f406603a63320a6cb5a66891e.png)
+[Contexto 4](../../assets/originals/9e0b6854bd802d713308d8a03c6e4c7e251e90f9b67d9218899a90798ccbad77.png)
+[Contexto 5](../../assets/originals/566b1a28f1d2cde4647debfeb6c17570efef5cedd3f0e50f14d5d0c2d5a2bd1c.png)
+[Contexto 6](../../assets/originals/4b7ee0006ce839e36a879ca32eac2624eed2a5d1176e631778133a07029e9812.png)
+[Contexto 7](../../assets/originals/6a2cb82186d708e0a9c1da5c7b2e16188df393e3f995950f472a74ab9c1ea2b0.png)
+[Contexto 8](../../assets/originals/844d07b298886d18b1a90cfd0bb0d231156e09d9ae3c49b833328faec7879d67.png)
+
