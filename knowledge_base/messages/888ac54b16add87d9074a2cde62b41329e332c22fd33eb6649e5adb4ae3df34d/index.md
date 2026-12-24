@@ -654,3 +654,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b45e546f9ce0bf7a16d52e345328b01461cfae5e0e8805a2702be36fadc93438.png)
 [Contexto 8](../../assets/originals/e0ca0f4b16777b07a134ec6d3bbaddcb1705a02e68d850cd8c70ee50f23389ff.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/1fe25f44ecb008d37c9dbc32f7e5575c2ea7732147249dc263827e3f6218f107.png)
+
+```text
+Grazielle Chaves, [2026.12.23 14:10]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.23 14:10]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.23 14:10]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.23 14:10]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.23 14:10]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.23 14:10]
+[ Foto ]
+
+Ludovino, [2026.12.23 14:12]
+[ Foto ]
+
+Ludovino, [2026.12.23 14:13]
+Mais um levantamento com Sucesso
+Obrigado TIMI 🛵 E ao Grande Gestor Theodore
+
+RBP, [2026.12.23 14:49]
+Foi feito pelas agentes @tania e @liliana 
+🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e0ca0f4b16777b07a134ec6d3bbaddcb1705a02e68d850cd8c70ee50f23389ff.png)
+[Contexto 2](../../assets/originals/4aee57df1ffde1b366f80dd5aa277152c92bec6efee46d828fc12fd91f53707d.png)
+[Contexto 3](../../assets/originals/23ae0f6b62c225ecbea16f6b9cba9ca995699f53f0259e74427e73da90d77086.png)
+[Contexto 4](../../assets/originals/c0a62dfdd6da5b22c29e79f2ff3ce5888116ca00f0204403ff5d1fa59d013558.png)
+[Contexto 5](../../assets/originals/6bd01f576480577f0d813c338c353434b3c9fb379e25712344caea77491dcafa.png)
+[Contexto 6](../../assets/originals/ed1af30bbf316bb87eede9dbd639aa8a9a77a11f35bcad03b1aaec1bc26c5384.png)
+[Contexto 7](../../assets/originals/dd30518c2d7d9914542c17bdc551d96b75f8af55d38be4dc5bb85d5b84e74959.png)
+[Contexto 8](../../assets/originals/1fe25f44ecb008d37c9dbc32f7e5575c2ea7732147249dc263827e3f6218f107.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/0788bbfbfe65dba6c4eb239db46f61983b447577ec187cad8f69fc697fcd4e58.png)
+
+```text
+Theodore, [2026.12.23 12:27]
+Caros agentes, é obrigatório transmitir o benefício dos presentes de Natal a cada membro da equipa, garantindo que todos compreendam bem o conteúdo da atividade e comprem ativamente presentes para oferecer aos seus familiares, amigos, colegas ou vizinhos. **Isto não é algo que se possa fazer ou não fazer; é um trabalho de equipa que cada agente tem de levar a cabo!**
+
+De seguida, farei verificações por amostragem. Se numa equipa houver 3 ou mais novos membros que não conheçam este benefício, considerarei diretamente a possibilidade de rescindir a relação de cooperação com o agente dessa equipa.
+
+Recentemente, já recebi vários comentários de que muitos membros perderam benefícios da empresa por os agentes não terem notificado a tempo. Isto reflete que alguns responsáveis não dão importância suficiente à equipa nem cumprem a responsabilidade que lhes cabe.
+
+A empresa oferece benefícios na esperança de que cada membro possa usufruir deles. Espero que todos se respeitem mutuamente, sejam sérios e responsáveis, transmitam bem a informação e não deixem que nenhum membro perca os benefícios que lhe são devidos por negligência de gestão!
+
+Theodore, [2026.12.23 12:27]
+Por favor, reencaminhem esta informação para os vossos membros L1 e para os agentes da vossa equipa.
+
+Jhonatan, [2026.12.23 12:32]
+[ Foto ]
+
+Jhonatan, [2026.12.23 12:32]
+aguardando o jantar de natal para distribuir
+
+Inês Duarte, [2026.12.23 13:09]
+Feito
+
+Paula Duarte, [2026.12.23 13:09]
+Ok
+
+Noleto, [2026.12.23 13:29]
+[ Foto ]
+
+Noleto, [2026.12.23 13:29]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.23 14:10]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.23 14:10]
+[ Foto ]
+
+Grazielle Chaves, [2026.12.23 14:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1fe25f44ecb008d37c9dbc32f7e5575c2ea7732147249dc263827e3f6218f107.png)
+[Contexto 2](../../assets/originals/3ceefcadcea9d0d216c33c2028d2503f5b967976bbc16db533ba9ac5e05c33e3.png)
+[Contexto 3](../../assets/originals/9b72c0a2fd1d888a04240bc2f0fe2f12f5c514d700284be55dc8416e72ed4fa3.png)
+[Contexto 4](../../assets/originals/3b2871495d7a8cb83fe7c25a7c8f77900e57a15ba0bd313ba694d3ad2d2d6c93.png)
+[Contexto 5](../../assets/originals/ca8a65cb85e0d0f96c5687d6d56bc5eb35cfab8ff562ef6439559736658ac397.png)
+[Contexto 6](../../assets/originals/1201d68c8511b82c53ddf59691e2fa934959e33f2ade70111ae8e70cf1ef7794.png)
+[Contexto 7](../../assets/originals/c7f8f1d540b39f4c15800a9345e9ce1efa34633a0e46a934526100ed7e3040ad.png)
+[Contexto 8](../../assets/originals/0788bbfbfe65dba6c4eb239db46f61983b447577ec187cad8f69fc697fcd4e58.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/46f8b3e8852827960dd794fec8be3e9c53e15401d6eddeeb780e50308459480c.png)
+
+```text
+Noleto, [2026.12.23 11:31]
+Bom dia ótima quarta-feira a todos
+
+Bica, [2026.12.23 11:42]
+Bom dia malta.
+
+Inês Duarte, [2026.12.23 11:56]
+Bom dia
+
+Paula Silva, [2026.12.23 12:05]
+bom dia maltinha
+
+Lilia, [2026.12.23 12:16]
+[ Foto ]
+
+Lilia, [2026.12.23 12:16]
+[ Foto ]
+
+Lilia, [2026.12.23 12:16]
+[ Foto ]
+
+Jhonatan, [2026.12.23 12:21]
+hoje é dia de comprar as lembranças da Timi para o pessoal 💪
+
+Theodore, [2026.12.23 12:27]
+Caros agentes, é obrigatório transmitir o benefício dos presentes de Natal a cada membro da equipa, garantindo que todos compreendam bem o conteúdo da atividade e comprem ativamente presentes para oferecer aos seus familiares, amigos, colegas ou vizinhos. **Isto não é algo que se possa fazer ou não fazer; é um trabalho de equipa que cada agente tem de levar a cabo!**
+
+De seguida, farei verificações por amostragem. Se numa equipa houver 3 ou mais novos membros que não conheçam este benefício, considerarei diretamente a possibilidade de rescindir a relação de cooperação com o agente dessa equipa.
+
+Recentemente, já recebi vários comentários de que muitos membros perderam benefícios da empresa por os agentes não terem notificado a tempo. Isto reflete que alguns responsáveis não dão importância suficiente à equipa nem cumprem a responsabilidade que lhes cabe.
+
+A empresa oferece benefícios na esperança de que cada membro possa usufruir deles. Espero que todos se respeitem mutuamente, sejam sérios e responsáveis, transmitam bem a informação e não deixem que nenhum membro perca os benefícios que lhe são devidos por negligência de gestão!
+
+Theodore, [2026.12.23 12:27]
+Por favor, reencaminhem esta informação para os vossos membros L1 e para os agentes da vossa equipa.
+
+Jhonatan, [2026.12.23 12:32]
+[ Foto ]
+
+Jhonatan, [2026.12.23 12:32]
+aguardando o jantar de natal para distribuir
+
+Inês Duarte, [2026.12.23 13:09]
+Feito
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0788bbfbfe65dba6c4eb239db46f61983b447577ec187cad8f69fc697fcd4e58.png)
+[Contexto 2](../../assets/originals/e3b9925fdbbc6f72d16161c3f73243639b5433afcb872f91f831ea945b4185a1.png)
+[Contexto 3](../../assets/originals/e3d40a0b0851aba5c27ee0d31b0088dd41b0945e0bd1176c9a31801e9e57db21.png)
+[Contexto 4](../../assets/originals/2a97cb7041b49ce4d3b11020c6cbb0a8eeb14859d66824cda59e7ef40fce2c36.png)
+[Contexto 5](../../assets/originals/af300afa1f2e3ff2c5e5fd60c88af635525a11040ac821292071b83a98e0ea1a.png)
+[Contexto 6](../../assets/originals/1c8c3a3a41edc274a9782fc26027756cf22b26a2b215bc49914473521d660886.png)
+[Contexto 7](../../assets/originals/2caea8c80b0b3fb7f77445101f9ae7fac94e5125a9c0c5e073eed6555772f2e7.png)
+[Contexto 8](../../assets/originals/46f8b3e8852827960dd794fec8be3e9c53e15401d6eddeeb780e50308459480c.png)
+
