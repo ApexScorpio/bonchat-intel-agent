@@ -329,3 +329,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/782784114b13ffd4b32851266beb89680dc6ffee5a2f4b31e109ae8f97600f5d.png)
 [Contexto 8](../../assets/originals/227e02ce045664f341d17d3351f76d72d78f718b5421fe6f3622ee2903b359db.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/72494ff84e67a61fc47ca56618560a87aa89463c6ef5e4e57c1d8e442cf7f8de.png)
+
+```text
+Svetlana Percic, [2026.12.23 18:00]
+[ Arquivo : IMG_20261223_103021.jpg ]
+
+Svetlana Percic, [2026.12.23 18:00]
+[ Arquivo : IMG_20261223_100909.jpg ]
+
+Svetlana Percic, [2026.12.23 18:00]
+[ Arquivo : IMG_20261223_073036.jpg ]
+
+Svetlana Percic, [2026.12.23 18:02]
+Hoje partilhamos presentes, sorrisos e gratidão da Timi por nós ter disponibilizado uma pequena lembrança que fazemos parte da família. 
+Obrigada ao Theodore pela oportunidade e reembolso dos presentes 🎄🙏
+
+TIMI-405-Estetica, [2026.12.23 18:03]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.23 18:08]
+[ Vídeo ]
+
+João lima, [2026.12.23 18:17]
+[ Foto ]
+
+RBP, [2026.12.23 18:46]
+O amor da Timi pelas famílias e vizinhos é Maravilhoso, 
+Aproveitar as pessoas ainda andarem na rua...
+A partir de amanhã vive se a família e tudo recolhe aos lares...
+As ruas ficam desertas e vive se a Timi junto da família e amigos..nos Lares.
+
+Proporcionar comida na mesa das nossas famílias e amigos na noite da consoada, também é viver a TIMI 🎄🎄
+
+RBP, [2026.12.23 18:49]
+Dizer este jantar teve a ajuda da Timi e no que eu ganho na Timi, também é Viver e levar a palavra Timi, nesta época Natalícia.
+
+RBP, [2026.12.23 18:58]
+[ Foto ]
+
+RBP, [2026.12.23 18:58]
+Em meu nome e em nome, acredito de TODOS NÓS 🎄🎄
+
+Theodore, [2026.12.23 19:12]
+Esta noite, às 20:00 em ponto, realizar-se-á uma reunião importante, com a participação de todo o departamento administrativo. Todos os agentes devem notificar todos os membros da equipa para participarem ativamente, evitando perder informações importantes. A ausência injustificada resultará na dedução de pontos conforme as regras e afetará os rendimentos do equipamento; em caso de circunstâncias especiais que impeçam a participação, é obrigatório comunicar com antecedência!
+
+Paula Ferreira, [2026.12.23 19:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/227e02ce045664f341d17d3351f76d72d78f718b5421fe6f3622ee2903b359db.png)
+[Contexto 2](../../assets/originals/c20353cf842c700eddb801c995c317d6129e33bb0b6ecea49aa801724cc7112f.png)
+[Contexto 3](../../assets/originals/7a3e0ce3e1f175a69d058cd5d0127894274fed3cf2c15bb894127fefc24a9da6.png)
+[Contexto 4](../../assets/originals/826af082e6388a3d4217d3cfe10348a9572da3aa766639ae647c062e6df5fa3c.png)
+[Contexto 5](../../assets/originals/b55f123f2efaee0d3d4cb8eb168da43e5feef47b69f186e9462101de3e2abd0a.png)
+[Contexto 6](../../assets/originals/6e6b8214b0b055c98f6bd0531751fa72978b77487698c0d89173bafdd9e8fbc6.png)
+[Contexto 7](../../assets/originals/e4741a471c77a5044972e7016d263caadac754bb49698800bcc65c9fad8a63db.png)
+[Contexto 8](../../assets/originals/72494ff84e67a61fc47ca56618560a87aa89463c6ef5e4e57c1d8e442cf7f8de.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/dd93d76d84dd6b08594e4a552848b0174f5a3dbfec63bb922fdc075cab1792ab.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.23 17:34]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 17:34]
+[ Foto ]
+
+Theodore, [2026.12.23 17:37]
+Todos devem notificar-se e motivar-se ativamente uns aos outros, desenvolvendo com empenho a atividade de entrega de presentes de Natal, levando as bênçãos da TIMI a mais famílias, ruas e comunidades, para que este calor chegue a cada canto! Podem agir ativamente com tranquilidade: as despesas dos presentes são integralmente suportadas por mim!
+
+Theodore, [2026.12.23 17:38]
+[ Foto ]
+
+Svetlana Percic, [2026.12.23 18:00]
+[ Arquivo : IMG_20261223_103021.jpg ]
+
+Svetlana Percic, [2026.12.23 18:00]
+[ Arquivo : IMG_20261223_100909.jpg ]
+
+Svetlana Percic, [2026.12.23 18:00]
+[ Arquivo : IMG_20261223_073036.jpg ]
+
+Svetlana Percic, [2026.12.23 18:02]
+Hoje partilhamos presentes, sorrisos e gratidão da Timi por nós ter disponibilizado uma pequena lembrança que fazemos parte da família. 
+Obrigada ao Theodore pela oportunidade e reembolso dos presentes 🎄🙏
+
+TIMI-405-Estetica, [2026.12.23 18:03]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/72494ff84e67a61fc47ca56618560a87aa89463c6ef5e4e57c1d8e442cf7f8de.png)
+[Contexto 2](../../assets/originals/7d5ee2f9f7f273e5667ad85dd61e5e9a412c7da5173d053e0a957a4205ff364d.png)
+[Contexto 3](../../assets/originals/1d3c3fa63525177fcc03880a07d1517171883e8517429926b0411a0d37ee7b6e.png)
+[Contexto 4](../../assets/originals/1b2d48e318cedd42ab414c84dbf7004ceeafb6e8fc214fae1ed28cffabf8f94f.png)
+[Contexto 5](../../assets/originals/ca4b02533014bd91f0287714046edd5334798b91ed827e1ec2ff0faa586daa04.png)
+[Contexto 6](../../assets/originals/e6b717ce73d68dda671f920334c936421f9eac96d72f4485085df289ceeac472.png)
+[Contexto 7](../../assets/originals/5b9dad4eb63e5f1ac36c1dd3546d43c47e483886bd7f71178e2e1e141bdc3ab6.png)
+[Contexto 8](../../assets/originals/8fc8723b61e1a2143347f35e7269778880bf95dcf021ef4b166f22c70cb966fb.png)
+[Contexto 9](../../assets/originals/dd93d76d84dd6b08594e4a552848b0174f5a3dbfec63bb922fdc075cab1792ab.png)
+
