@@ -141,3 +141,191 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7a48b661da5d3c52bfc33e6ddfaaa26a77a2c705cf8b20c2f3e4b919a9e901b3.png)
 [Contexto 8](../../assets/originals/635d5d4cc80a7f3e5d9fa22ed12146328032905a6cc1e5af1ef5ff5bc65cc50c.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/1eb2ad73217dce01cfedae98cd0d767673694c98897b53c3e0a14369d1c55e06.png)
+
+```text
+Fatima Carvalho, [2026.12.23 21:17]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 21:37]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 21:37]
+❤️
+
+Aliona, [2026.12.23 21:44]
+Feliz Natal Theodore, é pára todos dê grupo dê Agente
+
+Theodore, [2026.12.23 21:50]
+[ Foto ]
+
+Theodore, [2026.12.23 21:50]
+Membros da equipa do Alexey criaram diretamente uma rua comercial; conseguimos fazer isso?
+
+Rodrigo Carvalho, [2026.12.23 21:53]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 21:53]
+É sério?
+
+Aliona, [2026.12.23 21:54]
+É sério isso?
+
+Alicia, [2026.12.23 21:54]
+🤔
+
+Rodrigo Carvalho, [2026.12.23 21:54]
+Eu entendo que você está cobrando mais calma meu diretor isso não é uma rua inteira isso daí é um shopping ele pegou uma ala com várias lojinhas pequenas fez todas as lojas tudo bem efeito maravilhoso mas não é uma rua inteira é pegar um shopping e montar várias lojas um centro comercial e várias lojas uma ao lado da outra dá pra gente tentar fazer isso também vou pedir um colaborador meu tentar fazer isso lá no Brasil temos muita chances de fazer isso😉
+
+Nuno Ferreira TIMI, [2026.12.23 21:55]
+conseguimos de certeza
+
+Fatima Carvalho, [2026.12.23 21:56]
+Bora fazee acontecer
+
+Nuno Ferreira TIMI, [2026.12.23 21:56]
+no brasil sim sera muito facil calma Theodore estamoa a entrar la
+
+Aline, [2026.12.23 22:02]
+Nem é bem um Shopping, é uma praça de alimentação, género de uma "feira", em Belo horizonte, chama-se mercado central, não sei na tua cidade, Rodrigo. 
+Facílimo fazer num local assim, principalmente sendo no Brasil.
+Em Portugal é pouco provável, mas nada é impossível! 🙌🍀
+
+Nuno Ferreira TIMI, [2026.12.23 22:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/635d5d4cc80a7f3e5d9fa22ed12146328032905a6cc1e5af1ef5ff5bc65cc50c.png)
+[Contexto 2](../../assets/originals/af7b1a2555f41f7c3688360a11332a1fa377329448ee84fc5d9d4e27705f42d1.png)
+[Contexto 3](../../assets/originals/5a483f130f6258b7ea9c14d091dca7057a2c30c0d3cfd2810be03a6d625e5db3.png)
+[Contexto 4](../../assets/originals/9f7380a63f404875c2c6df02f295f7367f482ce71061afcf467bd11aa92756e0.png)
+[Contexto 5](../../assets/originals/524aca396fdf189ac2dae7556377806ae7fc0868894e8c30363a5dd8bb0eb534.png)
+[Contexto 6](../../assets/originals/2c621808d90072a628ff5d4131744ffc9162d11a832364963b0698a33862591f.png)
+[Contexto 7](../../assets/originals/5d57fee32bcaeffc1e66f6bbc5281b65ed98afa841d3ca343a78d1cd801f0f39.png)
+[Contexto 8](../../assets/originals/1eb2ad73217dce01cfedae98cd0d767673694c98897b53c3e0a14369d1c55e06.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/c3d016d4905bfb2ff7cd93eeeab80101643f833c8d41bd11ebc156ffee89c7c9.png)
+
+```text
+JSoares, [2026.12.23 20:49]
+[ Foto ]
+
+JSoares, [2026.12.23 20:49]
+Bom Natal para todos e vossos familiares
+
+Aliona, [2026.12.23 20:50]
+Já acabou á reunião com Jonathan Feliz Natal pára todos
+
+Ludmila, [2026.12.23 20:50]
+[ Foto ]
+
+Fernanda, [2026.12.23 20:53]
+Um feliz natal para todos.
+
+Theodore, [2026.12.23 20:58]
+[ Foto ]
+
+natalia, [2026.12.23 21:15]
+[ Vídeo ]
+
+Fatima Carvalho, [2026.12.23 21:17]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 21:37]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 21:37]
+❤️
+
+Aliona, [2026.12.23 21:44]
+Feliz Natal Theodore, é pára todos dê grupo dê Agente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1eb2ad73217dce01cfedae98cd0d767673694c98897b53c3e0a14369d1c55e06.png)
+[Contexto 2](../../assets/originals/18eeda804f7b4f849241b2be9b8e72e24f73273a5d283a34ccfd2a771d77617e.png)
+[Contexto 3](../../assets/originals/9a76dbf0013b50d00ef9cd03ac6a282a8127b244d2d0476b73d5a549dc1531f7.png)
+[Contexto 4](../../assets/originals/c3908093cb22977afbfa239da3afeeaa660b437391dc0c13c0d02a1182359afb.png)
+[Contexto 5](../../assets/originals/3f293fd94f9ba8a1103c992924b4f790251072d97798ee952bbf4dbd37754dde.png)
+[Contexto 6](../../assets/originals/622220b60cc89c22fd6a72ddcda0c3be1cfbf93918786035b372bb252d3da99f.png)
+[Contexto 7](../../assets/originals/0789d7ba35b961a1f2abee2ffdaa0fcfb55ac870fd4ab472627777b0536c0219.png)
+[Contexto 8](../../assets/originals/c3d016d4905bfb2ff7cd93eeeab80101643f833c8d41bd11ebc156ffee89c7c9.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/227e02ce045664f341d17d3351f76d72d78f718b5421fe6f3622ee2903b359db.png)
+
+```text
+RBP, [2026.12.23 18:58]
+[ Foto ]
+
+RBP, [2026.12.23 18:58]
+Em meu nome e em nome, acredito de TODOS NÓS 🎄🎄
+
+Theodore, [2026.12.23 19:12]
+Esta noite, às 20:00 em ponto, realizar-se-á uma reunião importante, com a participação de todo o departamento administrativo. Todos os agentes devem notificar todos os membros da equipa para participarem ativamente, evitando perder informações importantes. A ausência injustificada resultará na dedução de pontos conforme as regras e afetará os rendimentos do equipamento; em caso de circunstâncias especiais que impeçam a participação, é obrigatório comunicar com antecedência!
+
+Paula Ferreira, [2026.12.23 19:17]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 19:27]
+[ Vídeo ]
+
+RBP, [2026.12.23 19:59]
+[ Foto ]
+
+Theodore, [2026.12.23 20:01]
+Avisem-se uns aos outros; ainda há muitos agentes que não estão online.
+
+Mathew, [2026.12.23 20:02]
+Presente
+
+Boni, [2026.12.23 20:02]
+Boa noite,👍
+
+natalia, [2026.12.23 20:03]
+Boa noite
+
+Nillander, [2026.12.23 20:05]
+Boa Noite
+
+Liliana, [2026.12.23 20:09]
+boa noite
+
+Maria Esteves, [2026.12.23 20:10]
+Boa noite, estou na reunião com o Jonathan
+
+Arlinda, [2026.12.23 20:19]
+estamos no 08
+
+Alessandro, [2026.12.23 20:20]
+08
+
+JSoares, [2026.12.23 20:49]
+[ Foto ]
+
+JSoares, [2026.12.23 20:49]
+Bom Natal para todos e vossos familiares
+
+Aliona, [2026.12.23 20:50]
+Já acabou á reunião com Jonathan Feliz Natal pára todos
+
+Ludmila, [2026.12.23 20:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3688cc18244d8aff4cb428ee24a3678d89a0f5d307958c44ce3ed38082b194df.png)
+[Contexto 2](../../assets/originals/c5d552656facab498ec6dcf327108ed68dbe23bccec706ed5bf334bc7ad9b02d.png)
+[Contexto 3](../../assets/originals/259f2e3318834ef85db0ed60a254075d32b82cfbaf702d704b90bd99d83c0a3d.png)
+[Contexto 4](../../assets/originals/c39930b0cc56c8e0e9a22709277efb7f2c4947c69ed27d0d5a3ac864e8beb47f.png)
+[Contexto 5](../../assets/originals/baf3d2e74995b34792f7f6411dff357db5290f54b1b440a72cac12702de3c7a3.png)
+[Contexto 6](../../assets/originals/b30cb95ed4d1a23a3ec7a58d3283363c3e815f20e8db11bafe6dbb263271fb2f.png)
+[Contexto 7](../../assets/originals/782784114b13ffd4b32851266beb89680dc6ffee5a2f4b31e109ae8f97600f5d.png)
+[Contexto 8](../../assets/originals/227e02ce045664f341d17d3351f76d72d78f718b5421fe6f3622ee2903b359db.png)
+
