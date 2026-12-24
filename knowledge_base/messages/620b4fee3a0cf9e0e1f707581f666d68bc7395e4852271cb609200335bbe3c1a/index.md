@@ -14913,3 +14913,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/97c40b844ef9ffd22af725b59d57f0065f76ffc832c17e644571d82b8e30a7f3.png)
 [Contexto 8](../../assets/originals/bf1d26cd152983bc67e1c9e0bcd8e584613f7ef039e666f2e4284811ae4d6fde.png)
 
+## Bloco 268
+
+[Imagem de contexto](../../assets/originals/f258bceef90fbc2e88a12db30b94d900abefa68d97c00bc9dd21311c1e1a09b0.png)
+
+```text
+Massimiliano Grazia, [2026.12.23 15:13]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.23 15:13]
+[ Foto ]
+
+Duarte, [2026.12.23 15:13]
+Se os parceiros locais também quiserem participar neste tipo de atividade podem procurar informar-se sobre os próximos planos
+
+Massimiliano Grazia, [2026.12.23 15:15]
+[ Foto ]
+
+Dolores, [2026.12.23 15:15]
+Sim podem estar atentos aos avisos oficiais para saber a hora exata e a forma de participação na atividade
+
+Tatiana, [2026.12.23 15:16]
+[ Arquivo : WA_1798037429138.jpg ]
+
+María, [2026.12.23 15:17]
+Sim podem estar atentos aos avisos oficiais para saber a hora exata e a forma de participação na atividade
+
+Joao Neto, [2026.12.23 15:17]
+Olá a todos! Sou a João.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Francisco, [2026.12.23 15:17]
+[ Foto ]
+
+Fernandes, [2026.12.23 15:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79cfc451da75351bc75174c2948f727b8dd6622a31dad0a2a5d20743aeb9e4b1.png)
+[Contexto 2](../../assets/originals/4f1eeeef6228d1b77078e579b95ad20992dc4eaf929ed9593695829f1942827b.png)
+[Contexto 3](../../assets/originals/17d00a8bb78d917693ad2b221bc1c63ac01734c1420df694cf819b1338d36a1d.png)
+[Contexto 4](../../assets/originals/5cdb7004521d2bcdd2b99ea333b5f2aedbb94a3e0698479eee149d05b20c21c2.png)
+[Contexto 5](../../assets/originals/aae2e266c30f13f3c0a3e80a8f7af272548397b32c6673049586d9dc6fd0a4f7.png)
+[Contexto 6](../../assets/originals/4f37e4531edfe6393231690e4e9679d418334322f7243af0a6abbbaeba45d4bf.png)
+[Contexto 7](../../assets/originals/388cc504b42472aa49a8cef4c7ecc62d92248602ebd02e22433a6ca777265b42.png)
+[Contexto 8](../../assets/originals/f258bceef90fbc2e88a12db30b94d900abefa68d97c00bc9dd21311c1e1a09b0.png)
+
+## Bloco 269
+
+[Imagem de contexto](../../assets/originals/11f824ea2b88191890c31fa3a5dcebb5e60fd88cfab05b76a4088be99303b723.png)
+
+```text
+Rodrigo rodrigues, [2026.12.23 15:12]
+[ Foto ]
+
+Ferr.:, [2026.12.23 15:13]
+[ Foto ]
+
+Ferr.:, [2026.12.23 15:13]
+[ Foto ]
+
+Massimiliano Grazia, [2026.12.23 15:13]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.23 15:13]
+[ Foto ]
+
+Duarte, [2026.12.23 15:13]
+Se os parceiros locais também quiserem participar neste tipo de atividade podem procurar informar-se sobre os próximos planos
+
+Massimiliano Grazia, [2026.12.23 15:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2c0864f171f9b5fe51d82908345f03b0925515f20ac61bb41f326127d16c11bb.png)
+[Contexto 2](../../assets/originals/0b76f6bb0160bd2b3632f30a103ec3e3fcd643131d65500f71b029e47b8854c4.png)
+[Contexto 3](../../assets/originals/56b6bd2e0e6a0169aab993b10a2680a8fd7fe36f6357848cee9929334ab0f835.png)
+[Contexto 4](../../assets/originals/5a0ea887b7b92215b491577aa0a1059f92d5405a909884138f53db7977530984.png)
+[Contexto 5](../../assets/originals/11265574811d2409ab2bae3b67c7d622715dd8e7ac9336753b5896cd05bb9314.png)
+[Contexto 6](../../assets/originals/6f56d190756c2fe50aeeda74a4a76251e1bf3f1914f1bdc67058bd8800d2136e.png)
+[Contexto 7](../../assets/originals/2d66c6e27b263ba28484de9ef7157892ab41deebca46902344c934ea9c7cf9fa.png)
+[Contexto 8](../../assets/originals/11f824ea2b88191890c31fa3a5dcebb5e60fd88cfab05b76a4088be99303b723.png)
+
