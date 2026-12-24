@@ -1,0 +1,79 @@
+{
+  "raw_text": "Ferr.:, [2026.12.24 00:38]\r\n[ Foto ]\r\n\r\nTheodore, [2026.12.24 00:50]\r\n[ Arquivo : 23.12.2026  TIMI—08.pdf ]\r\n\r\nTheodore, [2026.12.24 00:50]\r\n❤️❤️❤️O conteúdo da reunião do diretor-geral Jonathan de 23 de dezembro de 2026, às 20h00, já foi organizado e publicado.\r\n\r\nPor favor, descarreguem e guardem atempadamente e partilhem com cada membro da vossa equipa, para os ajudar a conhecer as informações detalhadas e a ficar a par das informações e da organização das atividades mais recentes.\r\n\r\nEsperamos que todos estudem com atenção e transmitam proativamente, para que os membros da equipa beneficiem e se desenvolvam em conjunto!",
+  "raw_sha256": "956582ebd6d44b5c974d673d00563fb4c50019c3cfaffa5b476d17d4c0b544bd",
+  "native_headers": [
+    {
+      "author": "Ferr.:",
+      "date": "2026-12-24",
+      "time": "00:38",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-24",
+      "time": "00:50",
+      "offset": 40
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-24",
+      "time": "00:50",
+      "offset": 111
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    641,
+    473
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-24T05:52:30.986625",
+  "clipboard_owner_pid": 20284,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 3.6245678000050248,
+      "frame_hash": "7faf3e1950b05e4b8e6b0f28e2e504326e4357fd2a6c472d79682d3e7e6fb641"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.550723199994536,
+  "elapsed_seconds": 7.794305399998848,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "e9c1fb013c3e8d2d5d57b39d3a4c543d40933c8b205e2276cb7418188e56cd92",
+    "after_sha256": "e9c1fb013c3e8d2d5d57b39d3a4c543d40933c8b205e2276cb7418188e56cd92"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "7faf3e1950b05e4b8e6b0f28e2e504326e4357fd2a6c472d79682d3e7e6fb641",
+      "original_sha256": "8b9464529075d7f562db0f39bf1b00cbb9f07925e09b8a59e20a7dea64a00dfe"
+    }
+  ],
+  "frame_hash": "7faf3e1950b05e4b8e6b0f28e2e504326e4357fd2a6c472d79682d3e7e6fb641",
+  "original_sha256": "8b9464529075d7f562db0f39bf1b00cbb9f07925e09b8a59e20a7dea64a00dfe",
+  "scan_key": "888ac54b16add87d9074a2cde62b41329e332c22fd33eb6649e5adb4ae3df34d",
+  "block_id": "e3acfee7189427e8556cd1e1448173acfc39b7fd184d713a3f70d2db17cfd640",
+  "context_images": [
+    {
+      "frame_hash": "7faf3e1950b05e4b8e6b0f28e2e504326e4357fd2a6c472d79682d3e7e6fb641",
+      "original_sha256": "8b9464529075d7f562db0f39bf1b00cbb9f07925e09b8a59e20a7dea64a00dfe",
+      "image": "knowledge_base/assets/originals/8b9464529075d7f562db0f39bf1b00cbb9f07925e09b8a59e20a7dea64a00dfe.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/8b9464529075d7f562db0f39bf1b00cbb9f07925e09b8a59e20a7dea64a00dfe.png",
+  "context_image_kind": "conversation_screenshot"
+}
