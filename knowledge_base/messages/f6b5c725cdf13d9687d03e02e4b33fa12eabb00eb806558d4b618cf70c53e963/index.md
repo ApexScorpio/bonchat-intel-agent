@@ -12118,3 +12118,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7638f03cbf7e14c05c7729ea67838b52e767a38bf40b40150202c9655cea6838.png)
 [Contexto 8](../../assets/originals/6a1a1dc64d40c5e6a94414d4e9655469c1d0a02973cb29506938d8ef352ad1b7.png)
 
+## Bloco 215
+
+[Imagem de contexto](../../assets/originals/23465c0c42ba9383624d6c3b1afcd18b220898de9b972315a3daeff9d9a7c28b.png)
+
+```text
+Marcio, [2026.12.23 16:38]
+[ Foto ]
+
+Marcio, [2026.12.23 16:39]
+recrutei meu 4° parceiro e recebi 56 USDTs de recompensa + 28 USDTs de bônus!
+obrigado James Vick
+
+Duarte, [2026.12.23 16:40]
+Parabéns por teres recebido o bónus de convite de 28 USDT 👍🏻👍🏻
+
+María, [2026.12.23 16:41]
+[ Foto ]
+
+Nuno, [2026.12.23 16:43]
+bom natal a todos
+
+Daniele, [2026.12.23 16:44]
+[ Foto ]
+
+María, [2026.12.23 16:45]
+l
+
+M、aA, [2026.12.23 16:45]
+@Daniele Parece que todos já começaram a entregar os presentes de Natal aos amigos e vizinhos 👏🏻👏🏻
+
+Bertha Perez Machiz, [2026.12.23 16:45]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/110574c1adced3c251b6af62ef84b80ddab58f4b4af02dbeeef4be64984f063e.png)
+[Contexto 2](../../assets/originals/b64cd6b644e65df9f22d23eb68658c04319e2ec7c2e8a4bab797f75b77850def.png)
+[Contexto 3](../../assets/originals/c993548d140b6ce1458f4b62e5bc9c2bd7bb2eaed42f33d92444c914db97ac87.png)
+[Contexto 4](../../assets/originals/6ac388062707975b37d75a50b9fe82bd154bc4400de8c4d2b98426809ca9fd30.png)
+[Contexto 5](../../assets/originals/355b97a65c69a2b73aa3a9ee11ac8dc6042b8eb150f912dae8cea04af8ada077.png)
+[Contexto 6](../../assets/originals/afaf0b3525fa82f7381de1cd575ab856dda1fbf6099f6f7042e9586a367b6f15.png)
+[Contexto 7](../../assets/originals/79b7392db121aee211804d0197589a1ca5bbbd6764f47b9beaa89668c8500c25.png)
+[Contexto 8](../../assets/originals/23465c0c42ba9383624d6c3b1afcd18b220898de9b972315a3daeff9d9a7c28b.png)
+
+## Bloco 216
+
+[Imagem de contexto](../../assets/originals/d7f93d5aed0fce8df8fa3a41f719623325287f2f339b94ac9a92c6fd36263383.png)
+
+```text
+María, [2026.12.23 16:34]
+@Rodrigo Carvalho Fizeste um trabalho excelente 👏🏻👏🏻
+
+Monteiro, [2026.12.23 16:34]
+[ Foto ]
+
+Ferr.:, [2026.12.23 16:35]
+[ Foto ]
+
+Infinity, [2026.12.23 16:36]
+[ Foto ]
+
+Marcio, [2026.12.23 16:38]
+[ Foto ]
+
+Marcio, [2026.12.23 16:39]
+recrutei meu 4° parceiro e recebi 56 USDTs de recompensa + 28 USDTs de bônus!
+obrigado James Vick
+
+Duarte, [2026.12.23 16:40]
+Parabéns por teres recebido o bónus de convite de 28 USDT 👍🏻👍🏻
+
+María, [2026.12.23 16:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/57827c36b6561ceb34be2fecbd3293683eb95ba54c433387d4ef3603c21c38ef.png)
+[Contexto 2](../../assets/originals/c245365806371d2aafa53d8a1e113599b2d631415951dd85f68db7ef0a64ce81.png)
+[Contexto 3](../../assets/originals/95354a21d226b30fe3a4ed87e547b2470b28d8eb0397050795133ae78b11958f.png)
+[Contexto 4](../../assets/originals/09d89896a649a980515f233902bd4bd94ffa32df6d81406a9e0447abcb918b88.png)
+[Contexto 5](../../assets/originals/0b01e322d34d79d875944484aaf857441f9476bf0df96760c9085a5f66ae6a70.png)
+[Contexto 6](../../assets/originals/1fee00889046a5cf8119a177f1d4123894c6bd5dbbbcf4004a5dd1db125bdc31.png)
+[Contexto 7](../../assets/originals/0de97ed7f2de067103d2a8bef675af3d68a3b1e8af135004a8f331b75cb65815.png)
+[Contexto 8](../../assets/originals/d7f93d5aed0fce8df8fa3a41f719623325287f2f339b94ac9a92c6fd36263383.png)
+
