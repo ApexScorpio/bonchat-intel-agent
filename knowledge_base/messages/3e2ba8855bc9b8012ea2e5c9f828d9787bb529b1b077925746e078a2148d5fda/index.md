@@ -4442,3 +4442,75 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/d2e29cbc07096d0a3608f2de3353605b5e08d439e97f2105eb1e3f76fdf5204f.png)
 [Contexto 9](../../assets/originals/dcf7d8698e10a15461bda979590ec98bc6373a489735fe0f46e4ab8aa383431d.png)
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/568c75a2c74ccc9c09292d4f27f76d323cd8351712a26c2588f4487fb1116f33.png)
+
+```text
+Fatima Carvalho, [2026.12.23 17:32]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:32]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:32]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:32]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:32]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:32]
+[ Foto ]
+
+Margarida, [2026.12.23 17:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dcf7d8698e10a15461bda979590ec98bc6373a489735fe0f46e4ab8aa383431d.png)
+[Contexto 2](../../assets/originals/684f78b88e7bc12d858390ddc5e1ab2a41cf2c90d581453d323ccbed58fd60c0.png)
+[Contexto 3](../../assets/originals/937a28f0c5a60ab26772c6ebf2efd722767a769d65ceb82637f4e29f588b9f54.png)
+[Contexto 4](../../assets/originals/3151484b45ce0de7601579b7d273e32d8e7bde184f5be10f96e7de548241fc1c.png)
+[Contexto 5](../../assets/originals/3eaf6daad4514f2b34795f2318e5303b21534a04b8305e64982ba61bd975098f.png)
+[Contexto 6](../../assets/originals/b71f4752e38fce0ad43ffa24b1ed51f43c28911e17fcef82702efea3857fb8d2.png)
+[Contexto 7](../../assets/originals/8ad9fc456073da4eebdbf8ead54279e5ce6c98be3d8294a29373eba1f8837168.png)
+[Contexto 8](../../assets/originals/1caa15ebfca3ea1f9e59e9c00dbebedcc1ee486ed35345c1265847666dc6c42a.png)
+[Contexto 9](../../assets/originals/568c75a2c74ccc9c09292d4f27f76d323cd8351712a26c2588f4487fb1116f33.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/f8d001718f65b6e5723df573c0e2f1ab242a190547c7409bda19735bde58ea8b.png)
+
+```text
+Margarida, [2026.12.23 17:31]
+[ Foto ]
+
+Margarida, [2026.12.23 17:31]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:32]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:32]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:32]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 17:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/568c75a2c74ccc9c09292d4f27f76d323cd8351712a26c2588f4487fb1116f33.png)
+[Contexto 2](../../assets/originals/80103854c460fd421e5d78588088bdb2decb1bddc091e2d47f31d487f2bcf666.png)
+[Contexto 3](../../assets/originals/a284846b096f6f828d93e98ac5b3a41a37a20baf7c9546ea74f2c94312fc802c.png)
+[Contexto 4](../../assets/originals/ab518ecb161900b185a0fca86297ef0edc4643c073a6acfa47fb375c1a9d1897.png)
+[Contexto 5](../../assets/originals/a213f594d237ea188e302b41d67792aa6856126a299c3ce6560e139f2cd18703.png)
+[Contexto 6](../../assets/originals/293cc99db789d91b2f442fcf335e37838bcc2193ebbe959a642d7e4e5c09ddc1.png)
+[Contexto 7](../../assets/originals/6d7b49926899a71fbc6d305688cfd9a56cf832b071bb27bf322be872d6bef650.png)
+[Contexto 8](../../assets/originals/f8d001718f65b6e5723df573c0e2f1ab242a190547c7409bda19735bde58ea8b.png)
+
