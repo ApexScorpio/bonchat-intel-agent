@@ -7594,3 +7594,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3e05f3fca4a857736dad4b1a666788f875d6d7b480093a0c1a5ede339d50304c.png)
 [Contexto 8](../../assets/originals/fc9c39891b25ab66a53e4190577a89dfa1bbf3e8edf9bb01279de84c2882d99e.png)
 
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/85e0bdcb1d8d5df03c23396dae942423a9359483abcbbbf8f20f1636c224bcd9.png)
+
+```text
+Francisco, [2026.12.23 11:19]
+[ Foto ]
+
+Fernando, [2026.12.23 11:19]
+[ Foto ]
+
+Francisco, [2026.12.23 11:19]
+Muitas pessoas estão a preparar presentes de Natal para oferecer aos colegas, vizinhos e amigos, para fortalecer as relações.
+
+Martins, [2026.12.23 11:19]
+[ Foto ]
+
+Martins, [2026.12.23 11:19]
+573854
+
+Francisco, [2026.12.23 11:19]
+Haha, o melhor é mesmo o Theodoro reembolsar as despesas.
+
+Denis Cabral, [2026.12.23 11:20]
+Hoje é o último dia do evento de recompensas bónus desta campanha de recrutamento; não deixe de acompanhar o horário do evento e aproveite ao máximo o tempo que lhe resta.
+
+Denis Cabral, [2026.12.23 11:20]
+Se conhece alguém que possa ter interesse no TIMI, sinta-se à vontade para apresentar o nosso modelo de parceria e as diretrizes pertinentes, para que essa pessoa possa compreender de forma abrangente as oportunidades disponíveis. Além disso, os parceiros que cumpram os critérios da campanha poderão também ser elegíveis para recompensas adicionais por referência.
+
+Denis Cabral, [2026.12.23 11:20]
+As recompensas para esta iniciativa de recrutamento são as seguintes:
+
+Recrutamento de um dispositivo T3: 56 + 28 = 84 USDT
+
+Recrutamento de um dispositivo T4: 195 + 97,5 = 292,5 USDT
+
+Recrutamento de um dispositivo T5: 405 + 202,5=607,5 USDT
+
+Por favor, apresente uma visão geral objetiva das diferentes categorias de dispositivos, tendo em conta a sua própria situação e as necessidades específicas da outra parte, assegurando que esta está plenamente informada antes de decidir, por conta própria, se deseja participar.
+
+Denis Cabral, [2026.12.23 11:20]
+Além disso, ao aderir à TIMI, os novos membros podem usufruir de um período de teste gratuito de equipamentos de categoria superior, dependendo da categoria do equipamento que alugarem:
+
+Ao alugar um equipamento T3, recebe um período de teste gratuito de 3 dias de um equipamento T4.
+
+Ao alugar um equipamento T4, recebe um período de teste gratuito de 5 dias de um equipamento T5.
+
+Ao alugar um equipamento T5, recebe um período de teste gratuito de 7 dias de um equipamento T6.
+
+Denis Cabral, [2026.12.23 11:20]
+A seguir, gostaria de partilhar uma boa notícia, repleta de espírito festivo.
+
+Denis Cabral, [2026.12.23 11:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc9c39891b25ab66a53e4190577a89dfa1bbf3e8edf9bb01279de84c2882d99e.png)
+[Contexto 2](../../assets/originals/5854b5bbae13c49a19622c4771d77fb27c46b57ab39cb39e35133a6d11ebc8c1.png)
+[Contexto 3](../../assets/originals/8b4cd5546b53f07e3fd4aff5fe92bc0509e932d63aa6fd723a32c0701c8f2499.png)
+[Contexto 4](../../assets/originals/8b35529ee9e38cc3acef7f03c16ad55c19f2e3e10a52269acbc4a8ab9011501d.png)
+[Contexto 5](../../assets/originals/8b904dd3c83fa56d1b5131528160c0e25b3007762fe74592c1fca192703c0086.png)
+[Contexto 6](../../assets/originals/b2844b16453f48a46c43160753373cb1058d174b3d0805a9a4e92a0c184fa7d8.png)
+[Contexto 7](../../assets/originals/265af5e38065dc51fdbae04b46b4b2c3fd2210f06c224390d5cfcc37150f8734.png)
+[Contexto 8](../../assets/originals/85e0bdcb1d8d5df03c23396dae942423a9359483abcbbbf8f20f1636c224bcd9.png)
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/8e578f978591e9beb278355cecfacccd3288a7c7fdf571dee9217c7fc1d69cfa.png)
+
+```text
+Sílvia Diogo, [2026.12.23 11:18]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+Anna Patterson, [2026.12.23 11:18]
+[ Foto ]
+
+Fernando, [2026.12.23 11:18]
+Bom dia, Família Timi.
+
+Fernando, [2026.12.23 11:18]
+[ Foto ]
+
+Francisco, [2026.12.23 11:19]
+[ Foto ]
+
+Fernando, [2026.12.23 11:19]
+[ Foto ]
+
+Francisco, [2026.12.23 11:19]
+Muitas pessoas estão a preparar presentes de Natal para oferecer aos colegas, vizinhos e amigos, para fortalecer as relações.
+
+Martins, [2026.12.23 11:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85e0bdcb1d8d5df03c23396dae942423a9359483abcbbbf8f20f1636c224bcd9.png)
+[Contexto 2](../../assets/originals/5daf8084056456659018a6c7fdf97e8b164740b20e969139dfdbdff5e5b9165b.png)
+[Contexto 3](../../assets/originals/57aaf1c806378c578ad0e240bd09bbbdf02f6b9fcc630407938055c7f94fad51.png)
+[Contexto 4](../../assets/originals/393cfe1d60e73827f664dfb8e9a0ffc908071f141548863c631782601a848f99.png)
+[Contexto 5](../../assets/originals/0ca6b46b2c4b5637ef3f17384ae4e2051f30fca9000fa1c5adaa94e94372e625.png)
+[Contexto 6](../../assets/originals/b9a9d58aa07e707cf4b9f038718e1da1b1df94319a6729a8489df8b24ffc5580.png)
+[Contexto 7](../../assets/originals/c7beda6679aae9ab9c0d6cbbbe48f5fe35a037f07d0e94920cb72f1a33772529.png)
+[Contexto 8](../../assets/originals/8e578f978591e9beb278355cecfacccd3288a7c7fdf571dee9217c7fc1d69cfa.png)
+
