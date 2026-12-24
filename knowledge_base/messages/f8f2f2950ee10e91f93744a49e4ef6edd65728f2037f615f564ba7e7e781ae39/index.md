@@ -444,3 +444,113 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/8fc8723b61e1a2143347f35e7269778880bf95dcf021ef4b166f22c70cb966fb.png)
 [Contexto 9](../../assets/originals/dd93d76d84dd6b08594e4a552848b0174f5a3dbfec63bb922fdc075cab1792ab.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/16e75f7664129564f241c43f890fc6389effaa26851082956de0215895ecff61.png)
+
+```text
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+Olá pessoal boa tarde vim aqui para dar um exemplo de como fazer sua atividade de prenda de Natal a Amigos e vizinhos...
+Eu estou na casa de amigos comprei uma prenda para cada e fizemos vídeos de agradecimento *muito SIMPLES*...
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Marco, [2026.12.23 17:23]
+[ Vídeo ]
+
+Marco, [2026.12.23 17:24]
+[ Vídeo ]
+
+Marco, [2026.12.23 17:24]
+[ Vídeo ]
+
+Marco, [2026.12.23 17:24]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.23 17:26]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dd93d76d84dd6b08594e4a552848b0174f5a3dbfec63bb922fdc075cab1792ab.png)
+[Contexto 2](../../assets/originals/a7ef1428bc42a89e43cf8bf6c331330f3a7d594ff90185856eaaba2aed9c716e.png)
+[Contexto 3](../../assets/originals/1edc8c933a65a8ee3584913225c54e125dba3298612474f551084056690e5666.png)
+[Contexto 4](../../assets/originals/fe44271f832e2ea489d6e0258182eb366d499f00cf46a0a9941567a0fb505620.png)
+[Contexto 5](../../assets/originals/c582578760c0695e1e28d76c5aa30a884622f4ac0ba1e5afbf66d4b784dba11a.png)
+[Contexto 6](../../assets/originals/a1185e8a970469fa4e06df24a429dd38b800beaefcebd3e14e758cd0c5e1ab0f.png)
+[Contexto 7](../../assets/originals/c1c6a922c2251668ab6c99d0615a1ad32d99cfb508245dd2fdb04b6afd5a391f.png)
+[Contexto 8](../../assets/originals/16e75f7664129564f241c43f890fc6389effaa26851082956de0215895ecff61.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/df72f031286b5138f79fadd489a02677c39f4c7c8934d654b9df2a8676f630f2.png)
+
+```text
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+Olá pessoal boa tarde vim aqui para dar um exemplo de como fazer sua atividade de prenda de Natal a Amigos e vizinhos...
+Eu estou na casa de amigos comprei uma prenda para cada e fizemos vídeos de agradecimento *muito SIMPLES*...
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Marco, [2026.12.23 17:23]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/16e75f7664129564f241c43f890fc6389effaa26851082956de0215895ecff61.png)
+[Contexto 2](../../assets/originals/0499c5445504d3f96550637191f1d173387e8ef706a369446d07132c0d11e931.png)
+[Contexto 3](../../assets/originals/91cdd14fad3129583aebd1860d2244a395417f1f99abae178b026fbc3bab6414.png)
+[Contexto 4](../../assets/originals/ef310cfdb96519f379cd30164e702f7a00020c91e7f09a861d262e61decd3d1f.png)
+[Contexto 5](../../assets/originals/05c26235ce08df412adf37e4a7cd891af73458e3e2e3e84d04d17ab944bd88c7.png)
+[Contexto 6](../../assets/originals/f1ff6056a55b1aaa733b63edc269cc23d5b62e391a3603cd682fa22244037fbf.png)
+[Contexto 7](../../assets/originals/a0ef4ab08ff83c5792dcd05d20d435fef5ccb3c8584e9ba10542f1f03a354190.png)
+[Contexto 8](../../assets/originals/5c452ec8c242b7314f9a34fdad3c2af26388f9816d5a58c3c30c91170537838e.png)
+[Contexto 9](../../assets/originals/df72f031286b5138f79fadd489a02677c39f4c7c8934d654b9df2a8676f630f2.png)
+
