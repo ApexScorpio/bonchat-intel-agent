@@ -3869,3 +3869,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a38da9be2e9a531bb102efccca226ac17bf57b613403a9452ab331ae7088284b.png)
 [Contexto 8](../../assets/originals/4402dbf7bdc5cebf2317de70029a688bd7da6195ca6e74bc940b20e239d79407.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/2e3832b22af0c74bc9a1ad909f3d9487b4937dd5a668c268e6a5c266fb1f5f79.png)
+
+```text
+Leonardo, [2026.12.23 18:39]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.23 18:40]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.23 18:40]
+[ Foto ]
+
+Leonardo, [2026.12.23 18:43]
+Olá a todos, sou o Leonardo. Acabei de convidar 1 amigo para se juntar à TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% da comissão de convite: 97.5 USDT
+Rendimento de hoje até agora: 292.5 USDT
+O meu amigo recebeu 5 dias de direito de utilização T5: 63x5=315 USDT
+
+Obrigado ao meu gestor pela ajuda; e obrigado à empresa TIMI.
+
+Odália, [2026.12.23 18:44]
+Olá a todos da Timi
+
+Laura, [2026.12.23 18:46]
+[ Foto ]
+
+Laura, [2026.12.23 18:46]
+Sou a Laura e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+💵 Bónus de recrutamento de 50%: 202.5 USDT
+
+O meu amigo recebeu 7 dias de direito de utilização do dispositivo T6: 121+121+121+121+121+121+121=847 USDT
+
+Agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+TIMI, [2026.12.23 18:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4402dbf7bdc5cebf2317de70029a688bd7da6195ca6e74bc940b20e239d79407.png)
+[Contexto 2](../../assets/originals/dee865fd5638349edc9be36ef141597fd76fa1beceec6e8e84048b38f467c8b6.png)
+[Contexto 3](../../assets/originals/e803947ce268737056ff4791b3bbf680202111d6d57bef21368fb8400d54236c.png)
+[Contexto 4](../../assets/originals/df00c9cd4a83d74b4b8ecc85305b41fdd02389b0ae5991378bc539f08ffaeec0.png)
+[Contexto 5](../../assets/originals/838042fd5ea6356e4bba74f240d467f173fa5bea92e3dcc2ebd414538abf73e1.png)
+[Contexto 6](../../assets/originals/7065db36fa13f4c8dea203d91b2f94f459a11ad4323efa36a7c468f330ef2670.png)
+[Contexto 7](../../assets/originals/61da4ca97d6dc6f8b15fd2fa47ae13d5c47180f4792700e40d1302e7ad159689.png)
+[Contexto 8](../../assets/originals/2e3832b22af0c74bc9a1ad909f3d9487b4937dd5a668c268e6a5c266fb1f5f79.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/592156e5ee1f213ba97bb64ae4ebd5cd2e2e3f8647ca26496018fd96a923a6cc.png)
+
+```text
+Andrei Marjineanu, [2026.12.23 18:37]
+[ Foto ]
+
+Andrei Marjineanu, [2026.12.23 18:37]
+[ Foto ]
+
+Leonardo, [2026.12.23 18:38]
+Recebi 50% de comissão e, ao mesmo tempo, o meu amigo ainda vai usufruir de 5 dias de rendimento do equipamento T5. Conseguiu juntar-se à TIMI com sucesso. 😊👍
+
+Silvia Marjineanu, [2026.12.23 18:39]
+[ Foto ]
+
+Leonardo, [2026.12.23 18:39]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.23 18:40]
+[ Foto ]
+
+Silvia Marjineanu, [2026.12.23 18:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2e3832b22af0c74bc9a1ad909f3d9487b4937dd5a668c268e6a5c266fb1f5f79.png)
+[Contexto 2](../../assets/originals/7f7239019d7273305ad4821f2e234c6bd813c6c88994f0d23c337b209ad1c05f.png)
+[Contexto 3](../../assets/originals/c495ea440fbbe1af416ea7ccc85b22a5e08de50855156b29c746a705e194f215.png)
+[Contexto 4](../../assets/originals/59f81292e29ca74c0221d7f07e2ff175ce0f7ba984175feb7b88c18e873cebbb.png)
+[Contexto 5](../../assets/originals/b9c1ca44ca9edf60110d283f5f28e5cb32231ac32cb22f5dc4cf0a772a77339e.png)
+[Contexto 6](../../assets/originals/be2a10d5a8233a542528c706f45b8f9d6a05f9e9b91641e3e8898d4d9915864f.png)
+[Contexto 7](../../assets/originals/27bccbdb80a65004a21b8c638769fff5c45f24f48017fd0d4b5367b9a827cd50.png)
+[Contexto 8](../../assets/originals/592156e5ee1f213ba97bb64ae4ebd5cd2e2e3f8647ca26496018fd96a923a6cc.png)
+
