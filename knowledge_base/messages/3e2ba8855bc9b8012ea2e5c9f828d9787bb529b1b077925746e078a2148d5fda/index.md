@@ -5165,3 +5165,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/20fb161b78da4e13e308ac8627759421e822000976682c29d1f08b3967310296.png)
 [Contexto 8](../../assets/originals/abbad61294bc6563ff4ef0bffd50760c41f5792aa6f3971f4ac3f27f46214c06.png)
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/31b65a56f4ee381ff945aa74ca375c7c2e3d02a8d5036604e4d6747cbfca4dfd.png)
+
+```text
+Aline, [2026.12.23 17:04]
+[ Foto ]
+
+Aline, [2026.12.23 17:04]
+[ Foto ]
+
+Aline, [2026.12.23 17:04]
+[ Foto ]
+
+Aline, [2026.12.23 17:04]
+[ Foto ]
+
+Aline, [2026.12.23 17:04]
+[ Foto ]
+
+Aline, [2026.12.23 17:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7d7b4075b2d8a5bc04c77246d251073997eab69e9ec12b824802b448083c4932.png)
+[Contexto 2](../../assets/originals/ead4d01b7b81331baa1dbb9fdeae4710e0b4c7bf9648d14cca0d3c03e41840b8.png)
+[Contexto 3](../../assets/originals/d9e25ad07bfbc8cccac4a07b34c1e71f3c8aa0ec5601ec647962fa19cbee96d9.png)
+[Contexto 4](../../assets/originals/e0299a8eca8c4e36cb60131fb398a4969d42f39a45cfb18421928e7470be1bd1.png)
+[Contexto 5](../../assets/originals/8972b84c8abb1c7460515acab78491d8831d6ca63bb0be014682c9f99457c98c.png)
+[Contexto 6](../../assets/originals/27101f729b69cd23784cc94b115bd502d2e0dcc3fe6853e3c8ab6455fbc7c743.png)
+[Contexto 7](../../assets/originals/31fb26fa26e694719bf746f6e888a93df976604ead8a2bac3a8a2bed3fbd9085.png)
+[Contexto 8](../../assets/originals/31b65a56f4ee381ff945aa74ca375c7c2e3d02a8d5036604e4d6747cbfca4dfd.png)
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/8a5687e985958de23b7cc843bc115794d9e2db3f52a2d5b4eafa8f14cb3f712f.png)
+
+```text
+TIMI, [2026.12.23 16:59]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 7 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Aline, [2026.12.23 17:03]
+[ Vídeo ]
+
+Aline, [2026.12.23 17:04]
+[ Foto ]
+
+Aline, [2026.12.23 17:04]
+[ Foto ]
+
+Aline, [2026.12.23 17:04]
+[ Foto ]
+
+Aline, [2026.12.23 17:04]
+[ Foto ]
+
+Aline, [2026.12.23 17:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/31b65a56f4ee381ff945aa74ca375c7c2e3d02a8d5036604e4d6747cbfca4dfd.png)
+[Contexto 2](../../assets/originals/081977d0941c2cb34c05f07e39227536f6bd23c84aaf61269ec8e8a13673079d.png)
+[Contexto 3](../../assets/originals/6f1abc88b04af670bc896b25fb96c98f0cdc4c6ceb863411b48995dcb1db4f68.png)
+[Contexto 4](../../assets/originals/8fa48e9d3c415123d919e3d98bef27a5f256f1cc9b5884b4f4107d0319d5dc32.png)
+[Contexto 5](../../assets/originals/b86d9e886095eb4c110b0a7b4807d842abf72816513ad7cad4960e7da40632f4.png)
+[Contexto 6](../../assets/originals/ba33851ee4273bf025cebfd9722d9672c74c3f74a98df4ef823e6d3c41e1dc13.png)
+[Contexto 7](../../assets/originals/a929ad6c5eb18e3f85281618e8b009c4dd627bc42f566c62ac71432f4c61c4e8.png)
+[Contexto 8](../../assets/originals/8a5687e985958de23b7cc843bc115794d9e2db3f52a2d5b4eafa8f14cb3f712f.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/b6caee05ec810561123778b0607545d8348833f39a6ea69136362e1f7e23636f.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.23 16:32]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 16:32]
+[ Foto ]
+
+TIMI, [2026.12.23 16:59]
+[ Foto ]
+
+TIMI, [2026.12.23 16:59]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 7 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Aline, [2026.12.23 17:03]
+[ Vídeo ]
+
+Aline, [2026.12.23 17:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a5687e985958de23b7cc843bc115794d9e2db3f52a2d5b4eafa8f14cb3f712f.png)
+[Contexto 2](../../assets/originals/db86ebabd56f8331fc0d3eab81419b44aa5addee6cefe9bb209cddd4586b39ff.png)
+[Contexto 3](../../assets/originals/2ebc91488387a87b9b1fd0d3a1c53abd72d6118a816c5948496202025148e649.png)
+[Contexto 4](../../assets/originals/c6579007c67adbcb6445bbed569bb5f0fd0db8d3b203d542408441f2782fd3b8.png)
+[Contexto 5](../../assets/originals/fb72850fa0ea58bb99e6953841b39feddd4459c75b4ec21d37025c3a286218d2.png)
+[Contexto 6](../../assets/originals/fd2de903fafaef494239b42181e346560a67ae21084770144dda9214d09d8d54.png)
+[Contexto 7](../../assets/originals/84e86cd5b6ef478030f31f5c68748b578fabe31fe1a065192d4dcf496a384ec3.png)
+[Contexto 8](../../assets/originals/b6caee05ec810561123778b0607545d8348833f39a6ea69136362e1f7e23636f.png)
+
