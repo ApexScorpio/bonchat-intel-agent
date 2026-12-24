@@ -8654,3 +8654,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/133f6d2cefb087b42b38f335ab129f35be5d27674a8f8ac8c1dadad7827a6730.png)
 [Contexto 8](../../assets/originals/998961fda5c91207791ab84a42e17f9f34eea3109db73605429ef7241f2ff742.png)
 
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/4a72d24e7c9e4fb61acc10f9c23e2bcc657c1aeaa59a5c7983b03308967a4620.png)
+
+```text
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+
+TIMI, [2026.12.23 10:21]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Beatriz, [2026.12.23 10:21]
+[ Foto ]
+
+Beatriz, [2026.12.23 10:23]
+Ajudei o meu colega a comprar o dispositivo T5. Ele usufruiu de 7 dias de rendimentos do dispositivo T6, e eu também recebi uma recompensa extra de 50% sobre a comissão. 😊👏👏👏
+
+Beatriz, [2026.12.23 10:24]
+[ Foto ]
+
+Martim, [2026.12.23 10:26]
+[ Foto ]
+
+Beatriz, [2026.12.23 10:26]
+Olá a todos, sou a Beatriz. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c3dbf4e072671e200065f21d5db83e2558bea773baf358b2b5eef095f344d1b.png)
+[Contexto 2](../../assets/originals/2dec4bd5dfaa72aa420e65155597bf2783ac5214cc7da19ebd35708dc2e2847e.png)
+[Contexto 3](../../assets/originals/afb50312df133dcd7a602a5b6d62476e0d73b91831070901590760f23b813dbb.png)
+[Contexto 4](../../assets/originals/7b3ad2ec41d85563971eca0381bce0e1f0a36c2228b4b90e84ab522362c479c0.png)
+[Contexto 5](../../assets/originals/dd2069b39e309e14a83ae24a64298175dadee27831066f281a1791017fc7e9ed.png)
+[Contexto 6](../../assets/originals/9d3c537dc7479b5a33312ad96d25345d4cfca453c7c3bf13e157ad7195f48942.png)
+[Contexto 7](../../assets/originals/34739e7237cd87c432c4a8e7d1f85bf578f4109157d33f3111de07e7346d2efc.png)
+[Contexto 8](../../assets/originals/4a72d24e7c9e4fb61acc10f9c23e2bcc657c1aeaa59a5c7983b03308967a4620.png)
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/1fdaf03e62dfe52a2af5a6af24fe46ebe28a1dcb722636b7928a3027c0669a5c.png)
+
+```text
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+
+TIMI, [2026.12.23 10:21]
+[ Vídeo ]
+
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+
+TIMI, [2026.12.23 10:21]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Beatriz, [2026.12.23 10:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/725001c8e45968d7888536ac50a4d71a21067250fd11f5b4abf7e92b5765fc92.png)
+[Contexto 2](../../assets/originals/1cd8229e7ce11203ad7e1894c66e4ab0bd7092a8756237c1e9201e29bf944533.png)
+[Contexto 3](../../assets/originals/d9d380a08ede5b6175afe6d7cae4096d738e6acefd36f5461e10e1dfddbe6ebf.png)
+[Contexto 4](../../assets/originals/85f7ff5ec161ceae61512a376fd631c0aded822b9839da4cc856deedb64f2e9c.png)
+[Contexto 5](../../assets/originals/1ab057039bdc58dca1f0dd89dbcd4448112a58987834fe5cf5f7029952861b25.png)
+[Contexto 6](../../assets/originals/a276f436ef50e4befdceddac65f94e980fddfc959e572bdb12c6612de76bfc40.png)
+[Contexto 7](../../assets/originals/0631f729ff82547d245ad1120b2c8d1d327ce78000e499592881e4da6eed9a4a.png)
+[Contexto 8](../../assets/originals/1fdaf03e62dfe52a2af5a6af24fe46ebe28a1dcb722636b7928a3027c0669a5c.png)
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/c1b69a53b6588ea2c44d6f6a80aa00008f2e540c6f3b5c0e260fa57682a870a2.png)
+
+```text
+JSoares, [2026.12.23 10:20]
+[ Foto ]
+
+Josephine Finney, [2026.12.23 10:20]
+O meu levantamento foi processado com sucesso e já caiu na conta.
+
+Beatriz, [2026.12.23 10:21]
+[ Foto ]
+
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+
+TIMI, [2026.12.23 10:21]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04d968301a9710b8e6750b76422047992ca0f4d0b93af76e69251e63c6aba490.png)
+[Contexto 2](../../assets/originals/3807653a07bc0f71dea41837560330e60c6fd63a90ab5858519c4dcc6c23cb28.png)
+[Contexto 3](../../assets/originals/a96853ff73b14be7c8e89dbb3e6511227b7c427e9363a616e208ffae44a23380.png)
+[Contexto 4](../../assets/originals/f69f0823076b349d84208b426ec5da85b94e4a4429dbd9b1093479c993d0d5e4.png)
+[Contexto 5](../../assets/originals/566c84be8559cd7204512d597b191e890db584a0b8bc0e3bd6e88044ec32174f.png)
+[Contexto 6](../../assets/originals/4d64a97b64b1905e82b6727ef12a0f7f3de0a99c7af6fb4fd72d9af68a5d1491.png)
+[Contexto 7](../../assets/originals/4658a459119bc73fdd00139baa74e4c2f26ca83e75679657cc53e809fac6edb8.png)
+[Contexto 8](../../assets/originals/c1b69a53b6588ea2c44d6f6a80aa00008f2e540c6f3b5c0e260fa57682a870a2.png)
+
