@@ -13563,3 +13563,138 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/418213ddcafc5c1bdd72cf9d0f0a2f76cf61f51b3cbc13e659e728fa4043e894.png)
 [Contexto 8](../../assets/originals/51426ace6da5891600a81e7ca68598de663533121349ea7ac3f4e5e531f9f381.png)
 
+## Bloco 246
+
+[Imagem de contexto](../../assets/originals/12fdf9ef85a1380c0b59fe09ef1823174832114df19641563144542318d02f84.png)
+
+```text
+DasNeves, [2026.12.23 16:17]
+[ Foto ]
+
+TIMI, [2026.12.23 16:17]
+Número da sorte de hoje:  215616
+
+Número da sorte especial de hoje: xx.38=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+rosi, [2026.12.23 16:17]
+as pessoas não lêem os avisos
+
+Reji🇧🇷🌹, [2026.12.23 16:17]
+[ Foto ]
+
+Iolanda Gomes, [2026.12.23 16:17]
+[ Foto ]
+
+Marilda, [2026.12.23 16:17]
+[ Foto ]
+
+Imbonquê, [2026.12.23 16:17]
+ok
+
+Fabiano, [2026.12.23 16:17]
+sabem ler?
+
+Gênero da Cruz, [2026.12.23 16:17]
+tá bom
+
+TIMI, [2026.12.23 16:17]
+Número da sorte de hoje:  215616
+
+Número da sorte especial de hoje: xx.38=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/51426ace6da5891600a81e7ca68598de663533121349ea7ac3f4e5e531f9f381.png)
+[Contexto 2](../../assets/originals/f75f441f283d0d349f6c86b5e2083f01a3839a3cfd3c1028fcc5d1aa0a22dd8d.png)
+[Contexto 3](../../assets/originals/caf8139486ff9f9a345d11d969760209dc8c945cc99ff6ee9649be589dbd73af.png)
+[Contexto 4](../../assets/originals/9cd5ed0ab52395e6829e9aae50b25ec0505364c120323ffbd9d97772e05d0bf4.png)
+[Contexto 5](../../assets/originals/0a1e70ccd2f98eb90c888ca7f1118d9208591ab13952b6e65dd0d877406138ee.png)
+[Contexto 6](../../assets/originals/67fbce748789e7587a363a66a73b0b1829bd6951a19a24b32e7142f58e5a78c7.png)
+[Contexto 7](../../assets/originals/d3c201cf36f333f18f29d8431a5563018bc004c5c1bf1894a7d550f9ac47626b.png)
+[Contexto 8](../../assets/originals/12fdf9ef85a1380c0b59fe09ef1823174832114df19641563144542318d02f84.png)
+
+## Bloco 247
+
+[Imagem de contexto](../../assets/originals/b53ece77d7d3754994a22e1753174036a6bb55681fc90538c5bc31a8fce62815.png)
+
+```text
+DasNeves, [2026.12.23 16:17]
+[ Foto ]
+
+diego, [2026.12.23 16:17]
+[ Foto ]
+
+Azorianguy, [2026.12.23 16:17]
+[ Foto ]
+
+laura, [2026.12.23 16:17]
+ok
+
+DasNeves, [2026.12.23 16:17]
+[ Foto ]
+
+TIMI, [2026.12.23 16:17]
+Número da sorte de hoje:  215616
+
+Número da sorte especial de hoje: xx.38=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+rosi, [2026.12.23 16:17]
+as pessoas não lêem os avisos
+
+Reji🇧🇷🌹, [2026.12.23 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/12fdf9ef85a1380c0b59fe09ef1823174832114df19641563144542318d02f84.png)
+[Contexto 2](../../assets/originals/bb04396618ee5a19026b7f16c7702fc171aba76c7e1b5389559a48936ef0451d.png)
+[Contexto 3](../../assets/originals/4cc4ba0aa542fbe12fc78a17bd5ffeb2cbbe38070ab33cbd6218c8f6f9ffaac9.png)
+[Contexto 4](../../assets/originals/fa24e72ffe765c4597b80cb30ca331d9d98a32c99287d1dd205c35927657aa92.png)
+[Contexto 5](../../assets/originals/cf568811a375dcc059c5d5380fe71bef13b3114cb2a8e7f539c895619b1f859c.png)
+[Contexto 6](../../assets/originals/60032b5386926b9d1a84492af4281e68d4f5634058755d7d87052dbe731f08fa.png)
+[Contexto 7](../../assets/originals/12a9b309cc3670f41de81de8fbf3c90b2e5515e2716ef20b24e056e743fc5fdb.png)
+[Contexto 8](../../assets/originals/b53ece77d7d3754994a22e1753174036a6bb55681fc90538c5bc31a8fce62815.png)
+
+## Bloco 248
+
+[Imagem de contexto](../../assets/originals/08533df23b72bc2389532e38d9ae631765e8d8cbe154900feec2e9adbc1f2fee.png)
+
+```text
+Susana, [2026.12.23 16:16]
+[ Foto ]
+
+Oliver, [2026.12.23 16:17]
+[ Foto ]
+
+Fabiano, [2026.12.23 16:17]
+meus Deus
+
+Laissa, [2026.12.23 16:17]
+[ Foto ]
+
+DasNeves, [2026.12.23 16:17]
+[ Foto ]
+
+diego, [2026.12.23 16:17]
+[ Foto ]
+
+Azorianguy, [2026.12.23 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b53ece77d7d3754994a22e1753174036a6bb55681fc90538c5bc31a8fce62815.png)
+[Contexto 2](../../assets/originals/18caf605d27807ce8109163149f7a2dd22f947eaba0a16427730dda3b517f50a.png)
+[Contexto 3](../../assets/originals/2a236d47ea4fed5e80eff046706cb97eccab9e1bca508bbbf58d7ad8b85c0507.png)
+[Contexto 4](../../assets/originals/c5bdf880a1e5206fac63e2f0b0058daa5008ac025bc4842439de623b6b203902.png)
+[Contexto 5](../../assets/originals/756b654e57a47da04de14c2bfd9e1504cba428d737f310c0c4cd7efaef521081.png)
+[Contexto 6](../../assets/originals/17f0c958f3406ddfc302074b359013957950e719ab8d859777cbd0478b2ea9de.png)
+[Contexto 7](../../assets/originals/42d19864541759f55f28ac8e02f679bc880b123972877a53d47b169e5bb2847d.png)
+[Contexto 8](../../assets/originals/08533df23b72bc2389532e38d9ae631765e8d8cbe154900feec2e9adbc1f2fee.png)
+
