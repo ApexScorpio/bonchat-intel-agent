@@ -1135,3 +1135,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5d311b5900a5e220642a705a59c5f6f5161e49dcbfa76f22b1f4627d986c24a1.png)
 [Contexto 8](../../assets/originals/e35d7a19a0a5e5447b99ad7b63f869df19b9a0a59d9a357f096d7855a216b131.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/3c880839bc2a81c9b3ec1214092743e6d7fa58e890cb5026ec504ebc2b52931e.png)
+
+```text
+Da Silva, [2026.12.23 20:14]
+[ Foto ]
+
+Macedo, [2026.12.23 20:16]
+[ Foto ]
+
+Liliana, [2026.12.23 20:17]
+[ Foto ]
+
+Liliana, [2026.12.23 20:18]
+ganhei o tablet por ter subido a agente nível 3
+
+Zenilda, [2026.12.23 20:21]
+boa noite
+
+Jacqueline, [2026.12.23 20:22]
+Parabéns Liliana!!!
+
+Tania Martins, [2026.12.23 20:22]
+🤩🤩🤩🥳🥳🥳🥳🥳🥳🥳🥳
+
+Iris, [2026.12.23 20:23]
+[ Foto ]
+
+Tiago.L, [2026.12.23 20:41]
+[ Foto ]
+
+RBP, [2026.12.23 20:41]
+Quero deixar um agradecimento especial ao Diretor Jonathan por tudo aquilo que nos proporciona e pelos ganhos que, para além de nos trazerem mais oportunidades, contribuem para uma vida melhor e mais tranquila junto das nossas famílias. É muito mais do que um benefício financeiro, é a possibilidade de proporcionar mais qualidade de vida a quem mais amamos.
+
+Uma palavra também de enorme gratidão à TIMI por existir e por nos permitir fazer parte deste projeto.
+
+Da nossa parte, fica o compromisso de darmos sempre o máximo, com dedicação, união e empenho, para que a TIMI continue a evoluir, a crescer e a conquistar cada vez mais espaço no mercado, atraindo novos parceiros e levando o nome da TIMI cada vez mais longe, por Portugal e pelo mundo fora!
+
+Juntos, somos parte deste crescimento. Que este seja apenas o começo de um caminho de ainda mais sucesso e prosperidade!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e35d7a19a0a5e5447b99ad7b63f869df19b9a0a59d9a357f096d7855a216b131.png)
+[Contexto 2](../../assets/originals/f2cda9d7fa908d48f6e67210ffa57583441c2588d45da6639777705009fc0c68.png)
+[Contexto 3](../../assets/originals/7a26233a8eaa8727277f286623003206dbc5b179668126d2faef53c56705a3d7.png)
+[Contexto 4](../../assets/originals/cec9820f830f714065194f46ed30e2f0b794d55d6a8a9ddaffe52fd0e26f0198.png)
+[Contexto 5](../../assets/originals/d6d4b0705e9b775051e6567cdf0b96d461e2e6284de1f1c9cc2703e3aaee13d9.png)
+[Contexto 6](../../assets/originals/a1d8831ea9638ae72812b5cfc60f0462f0a159d73558a9cc359e4625639a9219.png)
+[Contexto 7](../../assets/originals/720cdd9f8fb6115a06483bbd162cd63041426ff4b1bd56d3c2283cc7a4e7e322.png)
+[Contexto 8](../../assets/originals/3c880839bc2a81c9b3ec1214092743e6d7fa58e890cb5026ec504ebc2b52931e.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/0ab05ae817cd71057f71ae51b85fdb2f6a041c050d0abc6236686653451e70f1.png)
+
+```text
+ekira, [2026.12.23 20:02]
+[ Foto ]
+
+Duarte, [2026.12.23 20:11]
+[ Foto ]
+
+Liliana, [2026.12.23 20:12]
+[ Foto ]
+
+Da Silva, [2026.12.23 20:14]
+[ Foto ]
+
+Macedo, [2026.12.23 20:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c880839bc2a81c9b3ec1214092743e6d7fa58e890cb5026ec504ebc2b52931e.png)
+[Contexto 2](../../assets/originals/3d44467bbe7db6265d80e69a5e302044c37456b755849837ea5a91216f22b2cf.png)
+[Contexto 3](../../assets/originals/b2adf9c177dc329c69ba53f7e63dd9562ab80b28d43713a846e31590c94b9095.png)
+[Contexto 4](../../assets/originals/a8d4854593582a2a565f3b9c03599d8edfb7d631ebb7a396a2ce565c040cf57d.png)
+[Contexto 5](../../assets/originals/de27eda3cf31062913c79b8ac9cee9bbec2a20e3b218c9db4f42d156f0fad449.png)
+[Contexto 6](../../assets/originals/f53652455f7fc2cda49dcef1d1fb145f381a9ded132dc106b2bd54aeee3d5b5b.png)
+[Contexto 7](../../assets/originals/e70dc693fcd3596bf8d638cdda622e22e46b9859cabf93990cc64440a58b7b0c.png)
+[Contexto 8](../../assets/originals/0ab05ae817cd71057f71ae51b85fdb2f6a041c050d0abc6236686653451e70f1.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/f46ea6cb2a21899bfa97f16f01380fc2fa191c8411e3cc11787a78165c4455de.png)
+
+```text
+João Dias, [2026.12.23 19:41]
+[ Foto ]
+
+Marisa Sousa, [2026.12.23 19:44]
+[ Foto ]
+
+Marisa Sousa, [2026.12.23 19:44]
+A preparar as prendinhas de Natal para toda a equipa, muito grata Gestor Alexey por me fazer sentir tão natalícia
+
+Pedrosuker, [2026.12.23 19:46]
+[ Foto ]
+
+RBP, [2026.12.23 19:59]
+[ Foto ]
+
+ekira, [2026.12.23 20:02]
+[ Foto ]
+
+Duarte, [2026.12.23 20:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a57b6c991c1027cc501e6c885da62d4737a1bf6ef09d758a187d95ff88fa179a.png)
+[Contexto 2](../../assets/originals/5a332ff2b2eb5230be9f871a203bb226284b0ee5b996032d52614a3448851a11.png)
+[Contexto 3](../../assets/originals/dbecbb91b5d78b65e3d0242a907b2cae06fbe93c987c2195382eba59c7688afe.png)
+[Contexto 4](../../assets/originals/fc09b4b7aa4bb86afbf0d547c4b014a24e61135196313ebee85a697cd48b43ff.png)
+[Contexto 5](../../assets/originals/e4ce41a5e16bc18d6558caa5530f5648d18be06d1500ed2de8e7469d8707337c.png)
+[Contexto 6](../../assets/originals/7f28d02c187887a156e7df34fe87561cbcd38f42185ce444a0537c32d6766a92.png)
+[Contexto 7](../../assets/originals/569ac4b26853ec7dc3f3b5e1c461b3330a7ba69fed93b2e9c0c72d3d56151f1d.png)
+[Contexto 8](../../assets/originals/f46ea6cb2a21899bfa97f16f01380fc2fa191c8411e3cc11787a78165c4455de.png)
+
