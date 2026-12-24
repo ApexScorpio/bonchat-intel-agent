@@ -8430,3 +8430,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/17b5523f1b4abdc1c1f29803784579a6d6b739c1f68c0fb32a2539b2a665940d.png)
 [Contexto 8](../../assets/originals/eef9d6aa4a26b2e0cc6f714da41b77f2db61f72b42693e4f2c85794224a8c780.png)
 
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/074dbc915ed4d01defe1fff0808afcef8e4359187a30466946579624885caa6c.png)
+
+```text
+Moura, [2026.12.23 10:39]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+🎉 A segunda loja de experiência 4S de bicicletas partilhadas da TIMI no Brasil vai abrir oficialmente no dia 27 de dezembro, em Londrina!
+
+📍 Endereço: Rua Benjamin Constant, Centro, Londrina - PR, CEP 86020-320.
+
+Convidamos os parceiros, familiares e amigos das redondezas a aparecerem e a testemunharem juntos este novo marco no desenvolvimento da TIMI no mercado brasileiro! 🚀
+
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+🎄 Espalhe as boas festas TIMI!
+
+Podes comprar doces ou pequenas lembranças para oferecer a colegas, família, amigos e vizinhos. O orçamento é de 5–10 dólares por presente e o custo é reembolsado por mim. Cada presente deve levar um cartão de Natal com a marca TIMI. Guarda a fatura e envia uma foto da mesma.
+
+📋 Faz primeiro a contagem de pessoas, presentes e orçamento total e reporta-me tudo junto. Vamos levar as boas festas TIMI a mais famílias em Portugal! 🎁
+
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eef9d6aa4a26b2e0cc6f714da41b77f2db61f72b42693e4f2c85794224a8c780.png)
+[Contexto 2](../../assets/originals/a7c949dbb2574d8a51917b8c467a8b2ce04a395c98441606d26296819e17eb0c.png)
+[Contexto 3](../../assets/originals/1c39b40c7238f6be1f5cb8d15c9aed44799a540a7c7fcce37d57e1292fcf3aa2.png)
+[Contexto 4](../../assets/originals/c9328877d1afa3bb65e34cb8ef292cc17d9ed3bd8a37613869a6432ebcfc5034.png)
+[Contexto 5](../../assets/originals/4bbdde663da7def2c9d5dd32f46f9f6364b999795b2e52788bb443bf5a23a174.png)
+[Contexto 6](../../assets/originals/e8a3bd607efa9a21bc4722026eaf19d0e5913bd08a6f3a31838f44bd879996b3.png)
+[Contexto 7](../../assets/originals/e4be74f1046c5a287a79a094a44de02806220daadc207aeef903da9540902964.png)
+[Contexto 8](../../assets/originals/074dbc915ed4d01defe1fff0808afcef8e4359187a30466946579624885caa6c.png)
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/08eb8eea15fb162403bae05a59674a12a8ba29b0238a48d36c159badf5ee8e84.png)
+
+```text
+TIMI, [2026.12.23 10:36]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+Bob, [2026.12.23 10:37]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+Bob, [2026.12.23 10:38]
+[ Foto ]
+
+Bob, [2026.12.23 10:38]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Moura, [2026.12.23 10:39]
+Aproveito a oportunidade para desejar a todos, incluindo as respetivas familias, as Boas Festas, com.paz e saúde! 🌟🌟🌟
+
+Moura, [2026.12.23 10:39]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+🎉 A segunda loja de experiência 4S de bicicletas partilhadas da TIMI no Brasil vai abrir oficialmente no dia 27 de dezembro, em Londrina!
+
+📍 Endereço: Rua Benjamin Constant, Centro, Londrina - PR, CEP 86020-320.
+
+Convidamos os parceiros, familiares e amigos das redondezas a aparecerem e a testemunharem juntos este novo marco no desenvolvimento da TIMI no mercado brasileiro! 🚀
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/074dbc915ed4d01defe1fff0808afcef8e4359187a30466946579624885caa6c.png)
+[Contexto 2](../../assets/originals/ba337b070000ea0f25869111e04c4ce7d254f9a75acc18766c9967d0905b4250.png)
+[Contexto 3](../../assets/originals/81f8cd6552f17a9651c23584631c69be7acaee1c2b16d47ef1768fbf37a65b60.png)
+[Contexto 4](../../assets/originals/1bc70c5b16cb05231ee495becddee7f9edcf1347bb787ca02e44e875e725aa10.png)
+[Contexto 5](../../assets/originals/3640239cc39ec37e8a819341664bdf5d8cc237f4585bb9b0210bdd6e4a1f0c03.png)
+[Contexto 6](../../assets/originals/ca48a3198bd940933598d3b462eb5e1015e8a523a7c83a4b708f406ec1bf5acf.png)
+[Contexto 7](../../assets/originals/022e8c57dbdf05557c7231b2525a1c22d83d7fde21150df47d33cec73ebbd645.png)
+[Contexto 8](../../assets/originals/08eb8eea15fb162403bae05a59674a12a8ba29b0238a48d36c159badf5ee8e84.png)
+
