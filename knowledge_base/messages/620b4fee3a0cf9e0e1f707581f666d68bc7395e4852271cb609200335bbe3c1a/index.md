@@ -20650,3 +20650,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6a5d17d0587a999b167b8f6c36c7ac572acfea741bdd0a0ce9a2e1f23b18620c.png)
 [Contexto 8](../../assets/originals/dd55c689cb695fdff91fed79a153d9d0c1464fe7f1314cc1e8a5bf365745b068.png)
 
+## Bloco 380
+
+[Imagem de contexto](../../assets/originals/8e7d5169dba661d06fdd55d969ec3dbc2e551883e9ba46b8f86f7651b71e5239.png)
+
+```text
+Conceição, [2026.12.23 10:22]
+[ Foto ]
+
+MJSilva, [2026.12.23 10:22]
+[ Foto ]
+
+Beatriz, [2026.12.23 10:23]
+Ajudei o meu colega a comprar o dispositivo T5. Ele usufruiu de 7 dias de rendimentos do dispositivo T6, e eu também recebi uma recompensa extra de 50% sobre a comissão. 😊👏👏👏
+
+María, [2026.12.23 10:23]
+Não te preocupes a TIMI nunca atrasa nenhum levantamento
+
+Beatriz, [2026.12.23 10:24]
+[ Foto ]
+
+Beatriz, [2026.12.23 10:26]
+Olá a todos, sou a Beatriz. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Obtido desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% pela comissão de convite: 202,5 USDT
+Rendimento acumulado: 607,5 USDT
+O meu amigo recebeu 7 dias de direito de utilização do T6: 121 × 7 = 847 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+M、aA, [2026.12.23 10:26]
+@Beatriz Parabéns por teres adicionado um novo membro à tua equipa 👏🏻👏🏻
+
+isabelle, [2026.12.23 10:28]
+bonjiur
+
+Rui, [2026.12.23 10:29]
+Bom dia
+
+Victor De Avila, [2026.12.23 10:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dd55c689cb695fdff91fed79a153d9d0c1464fe7f1314cc1e8a5bf365745b068.png)
+[Contexto 2](../../assets/originals/4d3f7278b4fa496bfc493ad68b6d9096246ad733f82a5a3321e75c5fd724fd45.png)
+[Contexto 3](../../assets/originals/f6e385605e8c5ba530029697326f03c6e670b37ea3be3b7b08049b34a6876444.png)
+[Contexto 4](../../assets/originals/1eff547ee7c99b5f4a4971996e0ce48ac261fe0e3f918a5857610a49d7de0da9.png)
+[Contexto 5](../../assets/originals/fbd1cf7cf157ea290c7f2c9a7aa2b73cf2a4ac5c67273756f7640741bda88742.png)
+[Contexto 6](../../assets/originals/b50d81b98364c7e15a5c59d81fcc3b7bb2c35679f67f0bc47f4161f8b022cd71.png)
+[Contexto 7](../../assets/originals/233de5a53e831d93f7c91b8fa48286b2e3525017b30ae41aeeb766d9878f46d2.png)
+[Contexto 8](../../assets/originals/8e7d5169dba661d06fdd55d969ec3dbc2e551883e9ba46b8f86f7651b71e5239.png)
+
+## Bloco 381
+
+[Imagem de contexto](../../assets/originals/67395712547cd179ce7efb719638326e0b42d882e71367ce1a1ec417836a787b.png)
+
+```text
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+
+Barbosa, [2026.12.23 10:21]
+Bm dia
+
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+
+TIMI, [2026.12.23 10:21]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Conceição, [2026.12.23 10:22]
+[ Foto ]
+
+MJSilva, [2026.12.23 10:22]
+[ Foto ]
+
+Beatriz, [2026.12.23 10:23]
+Ajudei o meu colega a comprar o dispositivo T5. Ele usufruiu de 7 dias de rendimentos do dispositivo T6, e eu também recebi uma recompensa extra de 50% sobre a comissão. 😊👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69bece0942c12aee858d59a43cb52d3812854422ad1d49ef8c6df4d37d731cdc.png)
+[Contexto 2](../../assets/originals/4a1cd67fe945c8efaa3c575394c2e4113090183e322c52d8ce762628a178d843.png)
+[Contexto 3](../../assets/originals/d7dbc88922c3795a8ee6ed1f673b1040cbb7bd7f575aef6ac015364bf0d48370.png)
+[Contexto 4](../../assets/originals/1aa38997ac3d94f63234c9fb1fa730e155b34b9bea6f521a44bd48c5e1602954.png)
+[Contexto 5](../../assets/originals/0152c40f9a94e1064a2476be393549896b15b8094eb422e57b0894356f7fd5ef.png)
+[Contexto 6](../../assets/originals/ea6d7c1fe4d8bfe1611a964efe9045a183db0ba1a50d2b864da88e61caca6afd.png)
+[Contexto 7](../../assets/originals/78ed7ab36140dc12637c814f0aa6c11b1d777d3adc3b7be176b982e72612b08d.png)
+[Contexto 8](../../assets/originals/67395712547cd179ce7efb719638326e0b42d882e71367ce1a1ec417836a787b.png)
+
+## Bloco 382
+
+[Imagem de contexto](../../assets/originals/6097578bedebca09c874a189c9664ad535055ae4b70d47177d89caac392c1e20.png)
+
+```text
+Beatriz, [2026.12.23 10:21]
+[ Foto ]
+
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+
+TIMI, [2026.12.23 10:21]
+[ Vídeo ]
+
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+
+Barbosa, [2026.12.23 10:21]
+Bm dia
+
+TIMI, [2026.12.23 10:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/67395712547cd179ce7efb719638326e0b42d882e71367ce1a1ec417836a787b.png)
+[Contexto 2](../../assets/originals/b8728332f7987be3c66264e82f180dd75780abc65c9cd40148692e6f9b30488a.png)
+[Contexto 3](../../assets/originals/b4afd9309b2279553b15598d739f54454d9e4847f6f157878fdb7f52c62a7e96.png)
+[Contexto 4](../../assets/originals/cf962536ecd86b62b44e9d402e011a69cf9479cd12e12ab623e6c5be5c9f50c9.png)
+[Contexto 5](../../assets/originals/ba88efea0766e55ced9ef24958efb1e6a2f91def44f6c8c684bfe627bc07a0b4.png)
+[Contexto 6](../../assets/originals/88cc41e4e1dd05d80081c152083662dded98f64fc1b9dccd55c3164c39d4ab52.png)
+[Contexto 7](../../assets/originals/391103c529d09e930f08bd39157bdca28fdd147bb6cbf583f64c824e5ebe490f.png)
+[Contexto 8](../../assets/originals/6097578bedebca09c874a189c9664ad535055ae4b70d47177d89caac392c1e20.png)
+
