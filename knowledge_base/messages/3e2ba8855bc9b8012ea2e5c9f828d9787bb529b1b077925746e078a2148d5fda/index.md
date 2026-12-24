@@ -7998,3 +7998,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/55ca95b1b1ee60b024b60beee3c73abb5ab5d97c6df95be0a84c11811cc723cb.png)
 [Contexto 8](../../assets/originals/c8bf90c07ac3be813d220d392f9779eb77f43f3e6ef5aabe7ab463e7f764500e.png)
 
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/7529c31a8e3edd4f2394754a73a44da55b698a81eea0b96294be2896942b30dc.png)
+
+```text
+Sílvia Diogo, [2026.12.23 11:10]
+Além disso, ao aderir à TIMI, os novos membros podem usufruir de um período de teste gratuito de equipamentos de categoria superior, dependendo da categoria do equipamento que alugarem:
+
+Ao alugar um equipamento T3, recebe um período de teste gratuito de 3 dias de um equipamento T4.
+
+Ao alugar um equipamento T4, recebe um período de teste gratuito de 5 dias de um equipamento T5.
+
+Ao alugar um equipamento T5, recebe um período de teste gratuito de 7 dias de um equipamento T6.
+
+Sílvia Diogo, [2026.12.23 11:10]
+A seguir, gostaria de partilhar uma boa notícia, repleta de espírito festivo.
+
+Sílvia Diogo, [2026.12.23 11:10]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:10]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:10]
+O Natal está a chegar. Recordando a época festiva do ano passado, a TIMI preparou presentes com doces para partilhar votos festivos com os nossos parceiros.
+
+Sílvia Diogo, [2026.12.23 11:10]
+Ao longo do último ano, o mercado sofreu alterações significativas, e surgiram várias perspetivas — por vezes, até conflituantes. Contudo, o que realmente merece a nossa atenção é o progresso efetivamente alcançado, o crescimento da nossa equipa e o empenho dedicado de cada um dos nossos parceiros ao longo do ano.
+
+Sílvia Diogo, [2026.12.23 11:10]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c8bf90c07ac3be813d220d392f9779eb77f43f3e6ef5aabe7ab463e7f764500e.png)
+[Contexto 2](../../assets/originals/6dea406f305b71fb60d2b2809658626f59277c699dc85448a5c3694de6cb5b80.png)
+[Contexto 3](../../assets/originals/ae65e6ef030da374e2518357df2b8c15ab0c2fe90dc45e96e4d009a5ec0281bf.png)
+[Contexto 4](../../assets/originals/f617a1ac2b6f8e2cde6227c1cf077df810afc915f9b7fd10c5c8ad7e31b855a6.png)
+[Contexto 5](../../assets/originals/15deeeecd9bdb668ee5fd86b52eab3b2a72a124b3c55d1ea346632e8ddd967fe.png)
+[Contexto 6](../../assets/originals/e91873311216c4f8085bd1b33d17a4be258f8c231ea5c0b089e9083ae137b540.png)
+[Contexto 7](../../assets/originals/6dfb74f2f5e5700f9d3748af01350aab85a29b02d1e80cca6c6e62bbef0b8a4e.png)
+[Contexto 8](../../assets/originals/7529c31a8e3edd4f2394754a73a44da55b698a81eea0b96294be2896942b30dc.png)
+
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/c59d78802cc07f4924d4cdcde5f4b1ae2f81e61901d16f65efd0a3fc9bb61dd5.png)
+
+```text
+Rodrigo Carvalho, [2026.12.23 11:07]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 11:07]
+Mais um levantamento bem-sucedido obrigado TIMI obrigado Theodoro
+
+Josiana, [2026.12.23 11:08]
+bom dia alguém sabe se já sair o código
+
+TIMI, [2026.12.23 11:08]
+[ Vídeo ]
+
+TIMI, [2026.12.23 11:08]
+🎉 A agente de nível 4 Tamires, da equipa do gestor James, partilhou o seu rendimento de uma semana na TIMI: 11 074 USDT!
+
+Esperamos que todos troquem ativamente experiências de gestão de equipa, melhorem as vossas capacidades, definam claramente os objetivos de desenvolvimento e avancem com os pés assentes na terra para a próxima etapa.
+
+Bruna Marques, [2026.12.23 11:10]
+Código
+
+Sílvia Diogo, [2026.12.23 11:10]
+Bom dia, parceiros TIMI!
+
+Sílvia Diogo, [2026.12.23 11:10]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:10]
+Hoje é o último dia do evento de recompensas bónus desta campanha de recrutamento; não deixe de acompanhar o horário do evento e aproveite ao máximo o tempo que lhe resta.
+
+Sílvia Diogo, [2026.12.23 11:10]
+Se conhece alguém que possa ter interesse no TIMI, sinta-se à vontade para apresentar o nosso modelo de parceria e as diretrizes pertinentes, para que essa pessoa possa compreender de forma abrangente as oportunidades disponíveis. Além disso, os parceiros que cumpram os critérios da campanha poderão também ser elegíveis para recompensas adicionais por referência.
+
+Sílvia Diogo, [2026.12.23 11:10]
+As recompensas para esta iniciativa de recrutamento são as seguintes:
+
+Recrutamento de um dispositivo T3: 56 + 28 = 84 USDT
+
+Recrutamento de um dispositivo T4: 195 + 97,5 = 292,5 USDT
+
+Recrutamento de um dispositivo T5: 405 + 202,5=607,5 USDT
+
+Por favor, apresente uma visão geral objetiva das diferentes categorias de dispositivos, tendo em conta a sua própria situação e as necessidades específicas da outra parte, assegurando que esta está plenamente informada antes de decidir, por conta própria, se deseja participar.
+
+Sílvia Diogo, [2026.12.23 11:10]
+Além disso, ao aderir à TIMI, os novos membros podem usufruir de um período de teste gratuito de equipamentos de categoria superior, dependendo da categoria do equipamento que alugarem:
+
+Ao alugar um equipamento T3, recebe um período de teste gratuito de 3 dias de um equipamento T4.
+
+Ao alugar um equipamento T4, recebe um período de teste gratuito de 5 dias de um equipamento T5.
+
+Ao alugar um equipamento T5, recebe um período de teste gratuito de 7 dias de um equipamento T6.
+
+Sílvia Diogo, [2026.12.23 11:10]
+A seguir, gostaria de partilhar uma boa notícia, repleta de espírito festivo.
+
+Sílvia Diogo, [2026.12.23 11:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7529c31a8e3edd4f2394754a73a44da55b698a81eea0b96294be2896942b30dc.png)
+[Contexto 2](../../assets/originals/15c2388c29ce829b8fe3e9e30dec1731d06b2c1226d0c964070d7a70f8b1a0fc.png)
+[Contexto 3](../../assets/originals/f452625c4a1bf66f85a5ea9417abc3b672777f0d331c0b7d0b5565a8c10e0f94.png)
+[Contexto 4](../../assets/originals/bbde48ba106a2cd9cade8308bfff7c19d7dd6ee3b4f74b6b617eda23e64a8f01.png)
+[Contexto 5](../../assets/originals/b5279d4a24519e990b0877ca4783109b117f0c2363963d605aefdbd28e8ce357.png)
+[Contexto 6](../../assets/originals/ee18c2020db141b6ec63a90400e08484a128bc93644a2eb00f7f6bfca390db29.png)
+[Contexto 7](../../assets/originals/1188f60742533f490439a3b6d63b1ff030d7021ea5aa8866edd28bee0dee331b.png)
+[Contexto 8](../../assets/originals/c59d78802cc07f4924d4cdcde5f4b1ae2f81e61901d16f65efd0a3fc9bb61dd5.png)
+
