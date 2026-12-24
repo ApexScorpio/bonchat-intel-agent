@@ -549,3 +549,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b47c1f0956fe1feecedeebe1341b83279d5f236fb2cab04ce1658dcbda72b08b.png)
 [Contexto 8](../../assets/originals/24cf4547fdb3e38a5f51bc39d3e503f123d3d6feccf8f465b1fbd603789947ff.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/2a52768f7c156c77baadbf30306ab680cc8517ce59399390d2cdfdf9383fb9d5.png)
+
+```text
+TIMI-Jonathan, [2026.12.23 20:14]
+Amanhã é véspera de Natal. Este ano, todos trabalharam muito. Alguns esforçaram-se pelo bem da família; outros andaram de um lado para o outro pela carreira, sacrificando muito tempo que podiam passar com a família.
+
+TIMI-Jonathan, [2026.12.23 20:14]
+Por isso, espero que todos voltem para junto das suas famílias durante as festas, comam juntos um jantar farto, conversem e desfrutem da felicidade de estar em família.
+
+TIMI-Jonathan, [2026.12.23 20:14]
+O sentido de trabalharmos arduamente é, no fim de contas, para que nós próprios e as nossas famílias tenhamos uma vida mais feliz.
+
+TIMI-Jonathan, [2026.12.23 20:16]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.23 20:16]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.23 20:16]
+Todos se lembram do Natal do ano passado?
+
+TIMI-Jonathan, [2026.12.23 20:16]
+Acredito que muitos parceiros que se juntaram à TIMI mais cedo, ao verem estas imagens, se lembrarão das belas recordações do ano passado.
+
+TIMI-Jonathan, [2026.12.23 20:16]
+Por esta altura no ano passado, a empresa preparou presentes para todos os parceiros, personalizados e enviados da China; acredito que os parceiros que se juntaram mais cedo já receberam presentes como estes.
+
+TIMI-Jonathan, [2026.12.23 20:17]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.23 20:17]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.23 20:18]
+Por esta altura no ano passado, todos os parceiros da TIMI fizeram isto, e no final foram contabilizados mais de 8000 presentes enviados.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/24cf4547fdb3e38a5f51bc39d3e503f123d3d6feccf8f465b1fbd603789947ff.png)
+[Contexto 2](../../assets/originals/6a927069d655efd1be9a72bec5fdff754a9e7e273f250362f47645543ecf73c0.png)
+[Contexto 3](../../assets/originals/fdfaa377d00cc7aec73d58d6e6c2bbec81947986cb445cd6c3c04654931123e0.png)
+[Contexto 4](../../assets/originals/7d9c903af40ad2d4835dbd620bafc5eddd6208f961c4fccf841aa8a2ea0e3f8e.png)
+[Contexto 5](../../assets/originals/eec80dce96c4246afde14330cebb6f77b4193cfa04a7595a2b11b953a5304fdb.png)
+[Contexto 6](../../assets/originals/c2f9f4991868dfa4a25806c261137a5f20315e920fbc11be673f4ed2dc90fcf2.png)
+[Contexto 7](../../assets/originals/3a6507aafb20ab0d44098c96ad3e759c951edde077df1be751fa81cce96d519c.png)
+[Contexto 8](../../assets/originals/2a52768f7c156c77baadbf30306ab680cc8517ce59399390d2cdfdf9383fb9d5.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/b41d116f404f70d12772a34b1b3402f446a4cc0f7168210d450333026afb1786.png)
+
+```text
+TIMI-Jonathan, [2026.12.23 20:09]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.23 20:09]
+Anteriormente, preparámos cartões VIP exclusivos para os primeiros 2.000 parceiros da MALL. No entanto, devido a erros na gravação do nome em alguns cartões, a empresa já mandou refazê-los.
+
+TIMI-Jonathan, [2026.12.23 20:10]
+Durante este período, também houve muitos parceiros que me contactaram em privado: “Jonathan, antes não consegui obter o cartão VIP; ainda haverá oportunidade mais tarde?”
+
+TIMI-Jonathan, [2026.12.23 20:10]
+Tendo em conta as necessidades de todos, voltei a apresentar um pedido à empresa e, por fim, conseguiram-se 4.000 vagas para o cartão VIP de edição limitada global da TIMI MALL de 2026!
+
+TIMI-Jonathan, [2026.12.23 20:10]
+Esta é também a última remessa de vagas abertas em 2026.
+
+TIMI-Jonathan, [2026.12.23 20:10]
+O cartão VIP de edição limitada global da TIMI MALL tem 3 privilégios:
+
+TIMI-Jonathan, [2026.12.23 20:11]
+Privilégio 1: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+
+TIMI-Jonathan, [2026.12.23 20:11]
+Privilégio 2: ao comprar equipamento de ciclismo em todas as lojas físicas parceiras da TIMI, desfrutas diretamente de metade do preço (50% de desconto)!
+
+TIMI-Jonathan, [2026.12.23 20:11]
+Privilégio 3: este cartão tem um valor de 2888 dólares! Depois de um ano de cooperação, podes trocá-lo diretamente por dinheiro na empresa!
+
+TIMI-Jonathan, [2026.12.23 20:11]
+Atualmente ainda há algumas vagas; da próxima vez que a MALL tiver produtos com benefícios, todos poderão recebê-los e obter o cartão VIP de edição limitada global.
+
+TIMI-Jonathan, [2026.12.23 20:11]
+Esperamos que, no futuro, todos possam usufruir, em diferentes cidades, da conveniência trazida pela mobilidade partilhada da TIMI e pelas lojas parceiras.
+
+TIMI-Jonathan, [2026.12.23 20:12]
+Segundo assunto: organização das férias de Natal e presentes de Natal.
+
+TIMI-Jonathan, [2026.12.23 20:12]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.23 20:12]
+Esta é a organização das férias da empresa para a véspera de Natal e o dia de Natal; por favor, consultem antecipadamente. Durante o período de férias, a promoção de mercado e o negócio da equipa decorrem normalmente.
+
+TIMI-Jonathan, [2026.12.23 20:12]
+Aqui, também desejo antecipadamente a todos os parceiros, gestores e colaboradores da TIMI um Feliz Natal!
+
+TIMI-Jonathan, [2026.12.23 20:14]
+Amanhã é véspera de Natal. Este ano, todos trabalharam muito. Alguns esforçaram-se pelo bem da família; outros andaram de um lado para o outro pela carreira, sacrificando muito tempo que podiam passar com a família.
+
+TIMI-Jonathan, [2026.12.23 20:14]
+Por isso, espero que todos voltem para junto das suas famílias durante as festas, comam juntos um jantar farto, conversem e desfrutem da felicidade de estar em família.
+
+TIMI-Jonathan, [2026.12.23 20:14]
+O sentido de trabalharmos arduamente é, no fim de contas, para que nós próprios e as nossas famílias tenhamos uma vida mais feliz.
+
+TIMI-Jonathan, [2026.12.23 20:16]
+[ Vídeo ]
+
+TIMI-Jonathan, [2026.12.23 20:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a52768f7c156c77baadbf30306ab680cc8517ce59399390d2cdfdf9383fb9d5.png)
+[Contexto 2](../../assets/originals/02a66c1fa6aa9763c7631c765b94a21f6413fb37cf22598042dff552744163d4.png)
+[Contexto 3](../../assets/originals/426c33e0c045344fc8137bea8b0fd9fdfbc4a2b6360851038d8afd80a700932c.png)
+[Contexto 4](../../assets/originals/861fe85de4b3c01112ad650c38cd1e160e80d1e10f775329122c17e362e14f25.png)
+[Contexto 5](../../assets/originals/b90b4e76a6a9e0f6cc514fa05116212fccfd8a5978eb58263cd91d34f69810e0.png)
+[Contexto 6](../../assets/originals/86b09dd4535e8d976b478d5577e7595745549cda6b093afa6b3aae74b1b4e8e2.png)
+[Contexto 7](../../assets/originals/aaa5a9144980c6754f5fb07e67e0c379dcc2e7091e1a7a129dc1682817bd0e9b.png)
+[Contexto 8](../../assets/originals/b41d116f404f70d12772a34b1b3402f446a4cc0f7168210d450333026afb1786.png)
+
