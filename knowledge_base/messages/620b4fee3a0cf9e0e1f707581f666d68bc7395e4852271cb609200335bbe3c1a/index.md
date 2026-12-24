@@ -17731,3 +17731,197 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c0d220d75c99b0116b4d2d0b0414b069d11cca160ef16f368244fdff9d93f7b2.png)
 [Contexto 8](../../assets/originals/fe6554e54741472a1a52de23e4cea0c2bd269da90cde4c5df38f414655c92527.png)
 
+## Bloco 328
+
+[Imagem de contexto](../../assets/originals/a628414296e022064da60c8dd049e413f3ec4222881289e6cd4ba11e1ab045cb.png)
+
+```text
+TIMI, [2026.12.23 13:09]
+Partilhar é uma obrigação básica de cada parceiro e também uma forma importante de ampliar a influência da TIMI e impulsionar o desenvolvimento conjunto da equipa.
+
+TIMI, [2026.12.23 13:09]
+Esperamos que cada parceiro que participa hoje na interação vá publicar algo nas redes sociais.
+
+TIMI, [2026.12.23 13:09]
+Vou esperar 3 minutos e enviar o número da sorte, para que todos possam receber a recompensa em USDT.
+
+TIMI, [2026.12.23 13:11]
+Por favor, todos os parceiros devem partilhar esta informação com cada membro da vossa equipa. É obrigatório participar nas reuniões importantes: ao obterem as informações mais recentes para o vosso próprio desenvolvimento, também devem levar os membros da equipa a desenvolverem-se em conjunto.
+
+TIMI, [2026.12.23 13:11]
+[ Foto ]
+
+TIMI, [2026.12.23 13:13]
+Por favor, não enviem "OK" nem "Sim".
+
+Se publicaram nas redes sociais, enviem uma captura de ecrã.
+
+Se não publicaram nas redes sociais, esperamos que, após o fim da interação, possam ir publicar algo. Agradecemos a colaboração de todos.
+
+marie pierre, [2026.12.23 13:13]
+S’il
+
+Ricardo Fernandes, [2026.12.23 13:13]
+[ Foto ]
+
+Natalia, [2026.12.23 13:13]
+[ Foto ]
+
+Galyna, [2026.12.23 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe6554e54741472a1a52de23e4cea0c2bd269da90cde4c5df38f414655c92527.png)
+[Contexto 2](../../assets/originals/c1d13eb8fc1c671518ad9a51d415fcc8ba3f053340996c1b606170bfef71b826.png)
+[Contexto 3](../../assets/originals/d59064ea1c9719d0d5d8affee2da0f32343d7a17f64dd15580ab25d625724fdd.png)
+[Contexto 4](../../assets/originals/1fd04171ac536bc9ae474c258b17897ff9afcc72c21bf7fb1799daf224ceb9ee.png)
+[Contexto 5](../../assets/originals/cb7903647581b07fd20bedc82e343f17b5af2633dc82c7d5d197869e7fa8a8c9.png)
+[Contexto 6](../../assets/originals/8dbfaba1188579106f175ec68ce88dcd36b53585ca2a03366fcdf504e159fd00.png)
+[Contexto 7](../../assets/originals/c3339808bf3e59a06a220807b0d7b7804b20cf9f3df6742c5cafc66c149834d1.png)
+[Contexto 8](../../assets/originals/a628414296e022064da60c8dd049e413f3ec4222881289e6cd4ba11e1ab045cb.png)
+
+## Bloco 329
+
+[Imagem de contexto](../../assets/originals/105537e5c11837a0abf31db64ff5b20df3e4a4aab9de5c1ffee0729e582b9610.png)
+
+```text
+TIMI, [2026.12.23 13:06]
+Se tiveres amigos à tua volta que estão a conhecer a TIMI, podes partilhar atempadamente com eles os detalhes da campanha e responder pacientemente às dúvidas; depois de eles compreenderem bem as condições de participação, ajuda-os a juntar-se à tua equipa. Assim, não só podes ganhar recompensas, como os novos amigos também podem obter o rendimento de um dispositivo de nível superior.
+
+TIMI, [2026.12.23 13:07]
+Os parceiros que tiverem dúvidas sobre as regras da campanha ou sobre a elegibilidade para as recompensas podem também contactar atempadamente o seu gestor para confirmar.
+
+TIMI, [2026.12.23 13:07]
+Esperamos que todos demonstrem hoje a sua capacidade de ação e ponham um ponto final brilhante no desenvolvimento da equipa em 2026!
+
+TIMI, [2026.12.23 13:07]
+[ Foto ]
+
+TIMI, [2026.12.23 13:07]
+Por isso, todos têm de compreender: a recompensa desta campanha de benefícios de fim de ano termina dentro de 11 horas. Esperamos que todos aproveitem a oportunidade, ajudando-se a si próprios e, ao mesmo tempo, ajudando também os novos amigos a ganhar recompensas em conjunto.
+
+TIMI, [2026.12.23 13:08]
+————————————————————
+
+TIMI, [2026.12.23 13:08]
+[ Vídeo ]
+
+TIMI, [2026.12.23 13:08]
+#TIMI sharing technology co ltd 
+#TIMIBicicletasPartilhadas  
+#TIMIPortugal
+❤️ TIMI — Doação de caridade, para que o amor e a ternura caminhem juntos!
+
+A 20 de dezembro de 2026, a TIMI doou alimentos e bens de primeira necessidade ao lar de acolhimento infantil de Hidrolândia, no estado de Goiás, Brasil, levando cuidado e ternura às crianças, e recebeu um certificado de agradecimento emitido pelo lar.
+
+A TIMI não só valoriza o desenvolvimento da empresa, como também dá importância ao cumprimento da responsabilidade social, transmitindo amor e energia positiva através de ações concretas.
+
+Esperamos que cada vez mais parceiros participem em causas de bem-estar público, para que cada gesto de bondade se transforme numa força calorosa, leve esperança a mais pessoas que precisam de ajuda e crie juntos um futuro ainda melhor! ❤️
+
+TIMI, [2026.12.23 13:08]
+——————————————
+——————————————————
+————————————————————————————
+
+TIMI, [2026.12.23 13:08]
+Agora, por favor, todos os parceiros publiquem o vídeo + o texto acima numa publicação nas redes sociais (Facebook, Instagram, YouTube, TikTok, X (Twitter)). Depois de concluírem, partilhem uma captura de ecrã no grupo.
+
+TIMI, [2026.12.23 13:09]
+Partilhar é uma obrigação básica de cada parceiro e também uma forma importante de ampliar a influência da TIMI e impulsionar o desenvolvimento conjunto da equipa.
+
+TIMI, [2026.12.23 13:09]
+Esperamos que cada parceiro que participa hoje na interação vá publicar algo nas redes sociais.
+
+TIMI, [2026.12.23 13:09]
+Vou esperar 3 minutos e enviar o número da sorte, para que todos possam receber a recompensa em USDT.
+
+TIMI, [2026.12.23 13:11]
+Por favor, todos os parceiros devem partilhar esta informação com cada membro da vossa equipa. É obrigatório participar nas reuniões importantes: ao obterem as informações mais recentes para o vosso próprio desenvolvimento, também devem levar os membros da equipa a desenvolverem-se em conjunto.
+
+TIMI, [2026.12.23 13:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a628414296e022064da60c8dd049e413f3ec4222881289e6cd4ba11e1ab045cb.png)
+[Contexto 2](../../assets/originals/37f4c8738f46435596b47524d097ef2b88d83513170363b57d1646ddfe6dd44d.png)
+[Contexto 3](../../assets/originals/d2281ba3e9f2a07a4037f640e4fc36064a2efe69856d4702e3057adf757eecd0.png)
+[Contexto 4](../../assets/originals/94d777090ba0ae5cb343e0c75f18485231a5c4f25682c9fd71e6603ad59bbf79.png)
+[Contexto 5](../../assets/originals/250f3b889b484304378a67025e32ca512090d318ab6cc9e4bbabd0582aed3137.png)
+[Contexto 6](../../assets/originals/88dab67612ab9758e572af0c385e46879f947c7f0a32ef63bd06ee90542f35b4.png)
+[Contexto 7](../../assets/originals/760de440b6f7656abcdf1c7f33a1ab633cc4f428c83f126633f150c0c7e5f008.png)
+[Contexto 8](../../assets/originals/105537e5c11837a0abf31db64ff5b20df3e4a4aab9de5c1ffee0729e582b9610.png)
+
+## Bloco 330
+
+[Imagem de contexto](../../assets/originals/d2acab6ad6c869687aa30ecd92ea1ef5b721960f239e4f72b758ef6eb21cb750.png)
+
+```text
+Filipa, [2026.12.23 13:05]
+sim
+
+Jessica, [2026.12.23 13:05]
+sim
+
+Pedro Soares, [2026.12.23 13:05]
+[ Foto ]
+
+Infinity, [2026.12.23 13:05]
+sim
+
+Maria, [2026.12.23 13:05]
+👍
+
+conceição Portugal, [2026.12.23 13:05]
+correto
+
+marie pierre, [2026.12.23 13:05]
+Oui
+
+Luciana, [2026.12.23 13:05]
+Sim
+
+Simoes1974, [2026.12.23 13:05]
+Claro
+
+Yolanda, [2026.12.23 13:05]
+[ Foto ]
+
+simone, [2026.12.23 13:05]
+sim
+
+TIMI, [2026.12.23 13:05]
+E há ainda uma informação particularmente importante: comprar um nível e receber um nível de experiência.
+
+TIMI, [2026.12.23 13:05]
+Compra do dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Compra do dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Compra do dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+TIMI, [2026.12.23 13:05]
+Este é também um dos pontos altos desta campanha de benefícios de fim de ano: tanto os novos como os antigos parceiros têm a oportunidade de usufruir de diferentes benefícios.
+
+TIMI, [2026.12.23 13:06]
+Se tiveres amigos à tua volta que estão a conhecer a TIMI, podes partilhar atempadamente com eles os detalhes da campanha e responder pacientemente às dúvidas; depois de eles compreenderem bem as condições de participação, ajuda-os a juntar-se à tua equipa. Assim, não só podes ganhar recompensas, como os novos amigos também podem obter o rendimento de um dispositivo de nível superior.
+
+TIMI, [2026.12.23 13:07]
+Os parceiros que tiverem dúvidas sobre as regras da campanha ou sobre a elegibilidade para as recompensas podem também contactar atempadamente o seu gestor para confirmar.
+
+TIMI, [2026.12.23 13:07]
+Esperamos que todos demonstrem hoje a sua capacidade de ação e ponham um ponto final brilhante no desenvolvimento da equipa em 2026!
+
+TIMI, [2026.12.23 13:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/105537e5c11837a0abf31db64ff5b20df3e4a4aab9de5c1ffee0729e582b9610.png)
+[Contexto 2](../../assets/originals/0b3d868191cffdfb7a472ed84f84610e54d81c8fd167873360e893886083a744.png)
+[Contexto 3](../../assets/originals/4695b3b1d275de272b7cf73f9b0c761f63610ac6dd16a8dc4346654e144805ec.png)
+[Contexto 4](../../assets/originals/589fa55f548ca63cc452ac4ecac7bfe8c622b9c262a7febd056f2305b99b74d8.png)
+[Contexto 5](../../assets/originals/89d79025eba234eec1e79455e958e4ae525f6b67fb092fdfdc381dd4e57c7174.png)
+[Contexto 6](../../assets/originals/9853c6b1c32faa9da464d2b89473d0bf9a6572ab2b08cb9fc481b15e8955bfe9.png)
+[Contexto 7](../../assets/originals/db068ca9e18d0e2ed8e4bf521cbc460796db512b63f0d2ec12de2d865a3d2835.png)
+[Contexto 8](../../assets/originals/d2acab6ad6c869687aa30ecd92ea1ef5b721960f239e4f72b758ef6eb21cb750.png)
+
