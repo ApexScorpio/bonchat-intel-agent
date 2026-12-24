@@ -19852,3 +19852,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/47f86735eaec8ab48405ec5d8902070a6e8b9d6fa0c25391b96fa07e2ad4d321.png)
 [Contexto 8](../../assets/originals/fc772bdfe33bb664ed919f33e0ac2a37ae8d897efb1e0363e8dd9c6395dfb7d2.png)
 
+## Bloco 364
+
+[Imagem de contexto](../../assets/originals/e866da068f29bc64ef9d64e7ecd50632f82d9172ec57756c2a0e0e7b147b8b92.png)
+
+```text
+sales, [2026.12.23 11:26]
+[ Foto ]
+
+sales, [2026.12.23 11:26]
+[ Foto ]
+
+Derick Mendes, [2026.12.23 11:26]
+Bom dia
+
+Elaine, [2026.12.23 11:27]
+bom dia
+
+Amandinha, [2026.12.23 11:27]
+[ Foto ]
+
+joao Dakosta, [2026.12.23 11:27]
+[ Foto ]
+
+mariocosta, [2026.12.23 11:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/66d268711ccb5c6f334559d10f5440e919f0cb8d600972d8aa080d847e8c0393.png)
+[Contexto 2](../../assets/originals/52efb57275dc9e18b5ba6eedf165d913953afc80363a6811b97d52a5ae22d27b.png)
+[Contexto 3](../../assets/originals/318714cd9c70643351e73f03ffabc0ebc85e2be5ebcd0791a237e8066aca84ad.png)
+[Contexto 4](../../assets/originals/9424256726345bc92285cf7eef3a38bb4dda6e593ac5790f8909cfe2d4c5efab.png)
+[Contexto 5](../../assets/originals/3a67458ce8af37e58b350977e2b0e9cc6d8eb230ad2453917fc4c0321e2a5252.png)
+[Contexto 6](../../assets/originals/37928206646c2582f13d0e379e93ea950bd5ecaf522d8714a2c0794f66d9c26c.png)
+[Contexto 7](../../assets/originals/49a8534994c7816013180c3ed2a96b8d4794713a9461169f8cd4efd2667e27aa.png)
+[Contexto 8](../../assets/originals/e866da068f29bc64ef9d64e7ecd50632f82d9172ec57756c2a0e0e7b147b8b92.png)
+
+## Bloco 365
+
+[Imagem de contexto](../../assets/originals/fc54ba4a33e204bd6325212302a227dffbf20b3aca04d1be6556bd6f53b4e3a1.png)
+
+```text
+Edite, [2026.12.23 11:25]
+bom dia
+
+Francisco, [2026.12.23 11:26]
+[ Foto ]
+
+mariocosta, [2026.12.23 11:26]
+[ Foto ]
+
+Francisco, [2026.12.23 11:26]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Ferr.:, [2026.12.23 11:26]
+[ Foto ]
+
+Derick Mendes, [2026.12.23 11:26]
+[ Foto ]
+
+sales, [2026.12.23 11:26]
+[ Foto ]
+
+sales, [2026.12.23 11:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5223a44006edad717233a81214d0279bf680e20ce731058c4d20a65df7f72ab8.png)
+[Contexto 2](../../assets/originals/de7247aac0c54bfbcd152a2cda229511a43d8ce07701c0592fc131105caaead2.png)
+[Contexto 3](../../assets/originals/b9ef1bbcef40c86b76db98b5a07cf165a2a3ac215ef67a36820c4d566ee6db87.png)
+[Contexto 4](../../assets/originals/f8a6ba3cca9b33383a14c49b8b42322c343aecc9d38f5aeb11fee82cf816d02e.png)
+[Contexto 5](../../assets/originals/49c039a0813a73f48add5b71f1f5fe7b3701df8e2e3412a16d4821dfe957eecb.png)
+[Contexto 6](../../assets/originals/48b72a8d50f713b40592a21b5643f4c2436f4eacb7247644747eeb8185ff39e6.png)
+[Contexto 7](../../assets/originals/3f717b379dd5b9211682d36f5cee782151edb350963e04acdb37bccda80f62a1.png)
+[Contexto 8](../../assets/originals/fc54ba4a33e204bd6325212302a227dffbf20b3aca04d1be6556bd6f53b4e3a1.png)
+
+## Bloco 366
+
+[Imagem de contexto](../../assets/originals/2039c3d68909ce0b3047d3c5c678d8233226ff17b17b90868857f1b5e71e14b0.png)
+
+```text
+Doriel, [2026.12.23 11:24]
+[ Foto ]
+
+Vânia, [2026.12.23 11:24]
+[ Foto ]
+
+Doriel, [2026.12.23 11:24]
+estamos a pedalar
+
+Vânia, [2026.12.23 11:24]
+[ Foto ]
+
+Carlos H Seixas, [2026.12.23 11:25]
+Bom Dia
+
+Edite, [2026.12.23 11:25]
+bom dia
+
+Francisco, [2026.12.23 11:26]
+[ Foto ]
+
+mariocosta, [2026.12.23 11:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc54ba4a33e204bd6325212302a227dffbf20b3aca04d1be6556bd6f53b4e3a1.png)
+[Contexto 2](../../assets/originals/42bd5da638641bc5fb419a3e11dd3d29762256f0121fa1861aa4d040ba86f412.png)
+[Contexto 3](../../assets/originals/e615d2ba1e968b96ba17e3c964eb2175a96a25ecdedf3bfbbd046628c1e50991.png)
+[Contexto 4](../../assets/originals/5ba788f3231e4a3726c53b63de041e78bf372de318aa2fd301f494f9164d6e91.png)
+[Contexto 5](../../assets/originals/e40adfff88abbf03bb88075f1ccba2d9372cf251f6240e65b36895fb94a2561a.png)
+[Contexto 6](../../assets/originals/f487df76319d13b321586fbc18e17343bcd55601f92ef2205263d64054874d79.png)
+[Contexto 7](../../assets/originals/6941ad4e52179a617f1b1f99b3a8d92c977b9b6e38a928dd192448bfbb7d61c6.png)
+[Contexto 8](../../assets/originals/061898b133ffe50d1ab40b88a0cd64ea6922769c1e282a4ff86afa6c197a6678.png)
+[Contexto 9](../../assets/originals/2039c3d68909ce0b3047d3c5c678d8233226ff17b17b90868857f1b5e71e14b0.png)
+
