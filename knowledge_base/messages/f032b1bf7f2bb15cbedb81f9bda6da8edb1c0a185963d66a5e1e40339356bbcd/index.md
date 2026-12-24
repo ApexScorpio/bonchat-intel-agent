@@ -770,3 +770,224 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1f6630199aff0abebb3f522128d7ca23c7c9440c9f0d24e7c7c2d730d291281a.png)
 [Contexto 8](../../assets/originals/8a30a41edecc9be097a16865b9c9cdd2b548d3c30c339310e6be9cb86ea12c67.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/d31091d03c0460ba9d7d7407c68996d8a88fb961536340d585e7f92a599e95f4.png)
+
+```text
+Higor Santos, [2026.12.23 21:04]
+Boa noite
+
+Alexandra, [2026.12.23 21:05]
+Feliz Natal a todos
+
+RBP, [2026.12.23 21:05]
+Bem ninguém responde, não deve haver reunião
+
+Rogéria mendes, [2026.12.23 21:05]
+boa noite
+
+Kátia, [2026.12.23 21:05]
+👀
+
+Nuno Ferreira TIMI, [2026.12.23 21:05]
+foi anunciada a reuniao
+
+Aliona, [2026.12.23 21:06]
+Pois estava á perguntar sê vai ser reunião com Theodore ninguém responde
+
+Nuno Ferreira TIMI, [2026.12.23 21:06]
+o Theodore esta a acabar a preparacao para a mesma
+
+Licínio Carvalho, [2026.12.23 21:06]
+boas festas de natal e um ano próspero a todos
+
+isaque fernandes, [2026.12.23 21:06]
+boa noite
+
+RBP, [2026.12.23 21:06]
+Onde?
+
+Nuno Ferreira TIMI, [2026.12.23 21:07]
+aqui mesmo no 68
+
+Anna Sofia, [2026.12.23 21:07]
+vai ter reunião??
+
+Fernanda, [2026.12.23 21:07]
+acho que  sim passou no 8 com código  agora é  em 68
+
+Igor, [2026.12.23 21:07]
+presente para a reunião
+
+Lopes, [2026.12.23 21:07]
+houve no 08
+
+Bruna, [2026.12.23 21:08]
+presente aqui também
+
+Fernanda, [2026.12.23 21:09]
+pois pois
+
+nuñez, [2026.12.23 21:09]
+boa noite
+
+benedito, [2026.12.23 21:09]
+boa noite a todos
+
+TIMI, [2026.12.23 21:09]
+[ Foto ]
+
+TIMI, [2026.12.23 21:09]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 3 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+cheila, [2026.12.23 21:10]
+Boa noite
+
+Ritaf, [2026.12.23 21:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a30a41edecc9be097a16865b9c9cdd2b548d3c30c339310e6be9cb86ea12c67.png)
+[Contexto 2](../../assets/originals/e42f8cc254a7891895028642ff7efb2e891d1193b3d70680d599068d7d4e6018.png)
+[Contexto 3](../../assets/originals/c9ffd74cfb84f8af673e85fc394567c17e9d8ad1e927dd9154167cc6ea1ac65f.png)
+[Contexto 4](../../assets/originals/531c76db3705ffd8f8218b349bef03efeb86dae7620a79ceacb8e06ba78dea00.png)
+[Contexto 5](../../assets/originals/e1eb1ff443c3c2ae4a35586d088ece7edea3cb9cdcc843435eddb02aab6d64a8.png)
+[Contexto 6](../../assets/originals/4235908e213ec8ef0abf39a1e451f3634e0601c1ed6d39f06f2901eebf7762f2.png)
+[Contexto 7](../../assets/originals/f7bce3e8ce6508fb6cb7d6eb0c85fb48b897ee7515f15f9c497f7f6d5059f278.png)
+[Contexto 8](../../assets/originals/d31091d03c0460ba9d7d7407c68996d8a88fb961536340d585e7f92a599e95f4.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/57e34f37c8b30b154a7ebb2d156382ef516a7ec6c5393be2567c8b5c3f7381cb.png)
+
+```text
+Gilberto, [2026.12.23 21:01]
+Presente
+
+Regivaldo, [2026.12.23 21:01]
+presente
+
+Angela Sousa, [2026.12.23 21:01]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 21:01]
+Muita luta, muito trabalho. Mas conseguiste parabéns
+
+Paula, [2026.12.23 21:01]
+reuniao novamente?
+
+Angela Sousa, [2026.12.23 21:01]
+Obrigado Theodore
+
+Carlos Brandão, [2026.12.23 21:01]
+Boa noitee
+
+RBP, [2026.12.23 21:02]
+Theodore Há reunião???
+
+MARLENE, [2026.12.23 21:02]
+Presente
+
+Licínio Carvalho, [2026.12.23 21:02]
+obrigado 🫂
+
+Romero, [2026.12.23 21:02]
+presente
+
+Mendes, [2026.12.23 21:03]
+boa noite
+
+Alex Souza Colombo, [2026.12.23 21:03]
+boas
+
+jhordan, [2026.12.23 21:03]
+Boa noite
+
+Dionicio, [2026.12.23 21:03]
+boa noite
+
+Marta pereira, [2026.12.23 21:03]
+boa noite  a todos
+
+Vítor, [2026.12.23 21:03]
+Gostaria de solicitar um vale-presente de 25 pontos. O gestor pode pagar as despesas por mim?
+
+Ana María, [2026.12.23 21:03]
+boa noite
+
+Cláudia F., [2026.12.23 21:03]
+Hello
+
+RBP, [2026.12.23 21:03]
+😅
+
+Aliona, [2026.12.23 21:04]
+Vai ser reunião
+
+Valentim, [2026.12.23 21:04]
+presente
+
+silva, [2026.12.23 21:04]
+🫡
+
+Andreia Baron, [2026.12.23 21:04]
+Feliz Natal 🎄 a todos
+
+Nadisonc7, [2026.12.23 21:04]
+boa noite
+
+monteiro dos reis, [2026.12.23 21:04]
+oi
+
+Higor Santos, [2026.12.23 21:04]
+Boa noite
+
+Alexandra, [2026.12.23 21:05]
+Feliz Natal a todos
+
+RBP, [2026.12.23 21:05]
+Bem ninguém responde, não deve haver reunião
+
+Rogéria mendes, [2026.12.23 21:05]
+boa noite
+
+Kátia, [2026.12.23 21:05]
+👀
+
+Nuno Ferreira TIMI, [2026.12.23 21:05]
+foi anunciada a reuniao
+
+Aliona, [2026.12.23 21:06]
+Pois estava á perguntar sê vai ser reunião com Theodore ninguém responde
+
+Nuno Ferreira TIMI, [2026.12.23 21:06]
+o Theodore esta a acabar a preparacao para a mesma
+
+Licínio Carvalho, [2026.12.23 21:06]
+boas festas de natal e um ano próspero a todos
+
+isaque fernandes, [2026.12.23 21:06]
+boa noite
+
+RBP, [2026.12.23 21:06]
+Onde?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d31091d03c0460ba9d7d7407c68996d8a88fb961536340d585e7f92a599e95f4.png)
+[Contexto 2](../../assets/originals/f5593c8eec93ad5e854fc737aeb73b0d92835a1fbcdf56d83eb82f13f44fd53e.png)
+[Contexto 3](../../assets/originals/242d802ec0d5324868b6455b0d6cb329d0c3dc87261d87c8ae63a76ac8b7eecc.png)
+[Contexto 4](../../assets/originals/9919d7cd9fe0844624245ec9c28cbee17c53b8b3cd93370c2df3c81c8b95afa0.png)
+[Contexto 5](../../assets/originals/41e89e482e5bb672b63830cc71bdf3d5b5240bcb937a399120e6f2c27aa5d2cc.png)
+[Contexto 6](../../assets/originals/99b3e1fb2a17c55a2ea4e4cb997e3a3744ccc63b6d667bdb5688a3c44678a48c.png)
+[Contexto 7](../../assets/originals/f6a1167ab9e15f9fd9805d79e3eedddfa7cd8636c2a113cb5d6b6a8645cc47bd.png)
+[Contexto 8](../../assets/originals/57e34f37c8b30b154a7ebb2d156382ef516a7ec6c5393be2567c8b5c3f7381cb.png)
+
