@@ -11431,3 +11431,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1ee5651c5ceb3b7fa1690c1c6febbc8338e2d3e3dac86744bf0e9aaa21ddc392.png)
 [Contexto 8](../../assets/originals/c10970e30bf581103c252fbc04547b5133ef0cfebd81eb541ed14930654a6d8b.png)
 
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/145f691e6d439bb086a1ba40c5ea7e43191e6888e355a9c5ebfab3d8c7de779f.png)
+
+```text
+TIMI, [2026.12.23 17:12]
+[ Foto ]
+
+TIMI, [2026.12.23 17:12]
+[ Foto ]
+
+TIMI, [2026.12.23 17:12]
+[ Foto ]
+
+TIMI, [2026.12.23 17:12]
+[ Foto ]
+
+TIMI, [2026.12.23 17:12]
+🎉 O Natal está quase a chegar, e a TIMI incentiva todos os parceiros a participar ativamente na atividade de oferta de presentes natalícios, enviando votos sinceros aos amigos.
+
+💝 Podem comunicar ao vosso gestor o vosso plano de oferta de presentes; depois de obterem aprovação, já podem comprar os presentes de Natal de acordo com o plano aprovado.
+
+🌟 Vamos transmitir carinho com ações concretas e, ao mesmo tempo que fortalecemos as amizades, dar a conhecer a cultura empresarial da TIMI a mais amigos!
+
+Pedro Esteves, [2026.12.23 17:12]
+é bom ver este membros a alcançar os seus objetivos
+
+Eduardo, [2026.12.23 17:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c10970e30bf581103c252fbc04547b5133ef0cfebd81eb541ed14930654a6d8b.png)
+[Contexto 2](../../assets/originals/566f9be4c3f6970c1f67b5e27dfec3fdd5b06f94233c2661f7f0e9601740bdb1.png)
+[Contexto 3](../../assets/originals/a2b4714cb1e2cea2a8ff2fbdfc094fb37848f38c205f2d40cba89088e28f693d.png)
+[Contexto 4](../../assets/originals/8cf32dd88ab5d3c82d2d86ffd342928275f8f01eef7d9f3f4fb7bfa30717c195.png)
+[Contexto 5](../../assets/originals/50dd66e5e674b9a9325ba4b3f43beb84f7f846ab6158e55f32662854b782acd7.png)
+[Contexto 6](../../assets/originals/aed22b163451e707f613b0f392dbc4501e4dc4eb76576b58c7f0288163c5a789.png)
+[Contexto 7](../../assets/originals/0d80f52421e25531245c065ffbe2627e2e61715bf3af288d0ddd8b4592032d21.png)
+[Contexto 8](../../assets/originals/145f691e6d439bb086a1ba40c5ea7e43191e6888e355a9c5ebfab3d8c7de779f.png)
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/022c1533aa7bd41ea05ee1d74e46d7b5a27281be53495fcb42b31455e6d91c65.png)
+
+```text
+Dino Silva, [2026.12.23 17:09]
+[ Foto ]
+
+Bertha Perez Machiz, [2026.12.23 17:11]
+[ Foto ]
+
+TIMI, [2026.12.23 17:12]
+[ Foto ]
+
+TIMI, [2026.12.23 17:12]
+[ Foto ]
+
+TIMI, [2026.12.23 17:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd9c5139e62683221f06cbfc7eb28dc5456116699b2ce9ee828413f6792dbbf5.png)
+[Contexto 2](../../assets/originals/254069bcdd869d29c78c66e8258553e5c6af5b05e2546c023916cbfd69f46980.png)
+[Contexto 3](../../assets/originals/1b6c4fce4c48d031dcaa72e8db152c351180bb91d08dac1304f17c7692215cbb.png)
+[Contexto 4](../../assets/originals/e706e8e23546f4a87ca32e711ca3ce88578c24695f9a1739f1c4dc24109dba54.png)
+[Contexto 5](../../assets/originals/4f75b49c14f2d124ffce5fb508f4814dfec9ad5e7298e63ef12ab4a4d366ef1e.png)
+[Contexto 6](../../assets/originals/d026fd10c9927a8ae9399f5d53e40892d2ac0eba9f05dfe91ec4ace25d9a5fab.png)
+[Contexto 7](../../assets/originals/714e76bf05fda69f27b25cca81f778311d08d9ea428c01a56d04ab78c91b2bb1.png)
+[Contexto 8](../../assets/originals/022c1533aa7bd41ea05ee1d74e46d7b5a27281be53495fcb42b31455e6d91c65.png)
+
+## Bloco 200
+
+[Imagem de contexto](../../assets/originals/df41c1ff01ee648fc86a444e18b34b8873478aeb264424ce8f215d83d683a873.png)
+
+```text
+Aline, [2026.12.23 17:08]
+[ Foto ]
+
+Aline, [2026.12.23 17:08]
+[ Foto ]
+
+Mozi, [2026.12.23 17:09]
+[ Foto ]
+
+Mozi, [2026.12.23 17:09]
+Olá a todos! 👋😊
+Sou a Mozi 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97.5 USDT
+💵 Recompensa do gestor: 100 USDT
+Total acumulado: 195+97.5+100=392.5
+
+Os meus dois amigos receberam 5 dias de direito de utilização T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Nayane, [2026.12.23 17:09]
+Obrigada
+
+Dino Silva, [2026.12.23 17:09]
+[ Foto ]
+
+Bertha Perez Machiz, [2026.12.23 17:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/022c1533aa7bd41ea05ee1d74e46d7b5a27281be53495fcb42b31455e6d91c65.png)
+[Contexto 2](../../assets/originals/b275a7f696072f7ff005fed541c738c012434eb2c8f168b3fa3be0ebb56b0576.png)
+[Contexto 3](../../assets/originals/bfae1e42507bdd3639c69e2cd14da1158cbb320fe39d5c02fe5e4e19a77a2ad1.png)
+[Contexto 4](../../assets/originals/cad130174a8f11e0dec5f33367614865bd3dbfbb3867f77562f804bf6304977a.png)
+[Contexto 5](../../assets/originals/50da85c387f488034ada32f36766cb65ea90fd559d3d77ed05fc7877aa35cf2d.png)
+[Contexto 6](../../assets/originals/b386a29931bfc5d6e196f00b64085b791c10ebabe238fb26fc392ec4aa14a130.png)
+[Contexto 7](../../assets/originals/dc51ac17d17696d5af2f5184f1a9a6a33e72346ccb9425cc3feec09e58908a9d.png)
+[Contexto 8](../../assets/originals/df41c1ff01ee648fc86a444e18b34b8873478aeb264424ce8f215d83d683a873.png)
+
