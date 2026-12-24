@@ -20904,3 +20904,195 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6a2cb82186d708e0a9c1da5c7b2e16188df393e3f995950f472a74ab9c1ea2b0.png)
 [Contexto 8](../../assets/originals/844d07b298886d18b1a90cfd0bb0d231156e09d9ae3c49b833328faec7879d67.png)
 
+## Bloco 385
+
+[Imagem de contexto](../../assets/originals/db62c42b9222295379a569939dce816d800ca45a75dc52960b5a9906f5fbf227.png)
+
+```text
+M、aA, [2026.12.23 10:11]
+[ Foto ]
+
+TIMI, [2026.12.23 10:11]
+[ Foto ]
+
+TIMI, [2026.12.23 10:11]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 14 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+M、aA, [2026.12.23 10:11]
+Bom dia Ontem à noite já ajudei os membros da minha equipa a comprar um dispositivo T4
+
+Rodrigo, [2026.12.23 10:12]
+Parabéns
+
+María, [2026.12.23 10:12]
+Parabéns por teres adicionado um novo membro à tua equipa 👏🏻👏🏻
+
+Dolores, [2026.12.23 10:13]
+[ Foto ]
+
+Nadisonc7, [2026.12.23 10:13]
+bom dia
+
+Teixeira, [2026.12.23 10:14]
+Bom dia 💪🏼
+
+ely, [2026.12.23 10:15]
+Bom dia!
+
+MENTE MILIONÁRIA, [2026.12.23 10:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/844d07b298886d18b1a90cfd0bb0d231156e09d9ae3c49b833328faec7879d67.png)
+[Contexto 2](../../assets/originals/bec83bd4c642582d24f297f3d28e5e287531fc0dcb17dbfda96bab78805e2672.png)
+[Contexto 3](../../assets/originals/6662beea1567e3345bf8c8c955fe18817f8ff9904c781c7b081bda6673ac0616.png)
+[Contexto 4](../../assets/originals/1a8f5219ed730a4b58b5b67b03fafc97fec08364183b32993451b467001e9bd5.png)
+[Contexto 5](../../assets/originals/f18b1df9ed05d50e79fd73cf1059ae658448be91b9a3c545954749da74093f97.png)
+[Contexto 6](../../assets/originals/973c54412958eaa815dd09dab54bcf6b0dc2514d43adc12c231928274dbafb07.png)
+[Contexto 7](../../assets/originals/4c8c8ccaecc5f48965cacda20cdb274eb884d4ebabec837d99aae8cd2884455a.png)
+[Contexto 8](../../assets/originals/80804c87f07bc699d6f1cf965308b53f88dd199f3a2b428c7cf9fcd53752fc69.png)
+[Contexto 9](../../assets/originals/db62c42b9222295379a569939dce816d800ca45a75dc52960b5a9906f5fbf227.png)
+
+## Bloco 386
+
+[Imagem de contexto](../../assets/originals/642aa77138a8f8f3a67fc617f4244f3b55f3309a147d4e12b47e34ed4cb13dd8.png)
+
+```text
+Fernando, [2026.12.23 10:08]
+bom dia
+
+TIMI, [2026.12.23 10:09]
+[ Foto ]
+
+TIMI, [2026.12.23 10:09]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+lelê, [2026.12.23 10:09]
+bom dia a todos
+
+M、aA, [2026.12.23 10:11]
+[ Foto ]
+
+TIMI, [2026.12.23 10:11]
+[ Foto ]
+
+TIMI, [2026.12.23 10:11]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 14 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db62c42b9222295379a569939dce816d800ca45a75dc52960b5a9906f5fbf227.png)
+[Contexto 2](../../assets/originals/5dee8bd8124a5912c8926e6af2b667c10fcb80fde1376c361b22aaf37c8a0d5f.png)
+[Contexto 3](../../assets/originals/ecee59f2199e47261961e06d6a4950239fb6a05629bb1c5eaa0464d3bf0925cf.png)
+[Contexto 4](../../assets/originals/6a1961b87193e7cc17ab5d30a3b59970154158112fc5ea950d3ec445f82e0d05.png)
+[Contexto 5](../../assets/originals/79bad781e9b9bc7109df464d51df81b50e18721e50c9b6388c21e5d86bf783bd.png)
+[Contexto 6](../../assets/originals/bc937b77316daf9b8c8b9280af53cb614b5ac110b4a0d2ea59a599c8fd4c4e05.png)
+[Contexto 7](../../assets/originals/44b19ac5e98a20fb7e55cc2646c4f384ae14550f726a44d49c804b4ba60fe9fa.png)
+[Contexto 8](../../assets/originals/642aa77138a8f8f3a67fc617f4244f3b55f3309a147d4e12b47e34ed4cb13dd8.png)
+
+## Bloco 387
+
+[Imagem de contexto](../../assets/originals/1a9ebd55b7be11b34d8a7a2504205bf50cd7b716d5ba13ea8f5062db109ca840.png)
+
+```text
+TIMI, [2026.12.22 22:53]
+🎉 O Natal está a chegar!
+Cada parceiro pode preparar antecipadamente a lista de amigos a quem pretende enviar votos de Boas Festas e solicitar ao gestor o custo dos presentes.
+
+💐 Depois da aprovação do gestor, pode comprar presentes de Natal para os amigos, sendo os custos suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Um presente transmite votos de Boas Festas; uma ação reforça a amizade entre todos.
+Vamos levar juntos o calor e o cuidado da TIMI a mais amigos! 💪🎄
+
+TIMI, [2026.12.22 22:53]
+[ Foto ]
+
+TIMI, [2026.12.22 22:53]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI｜Último dia! Último dia! Último dia!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+Recompensa de recomendação T3: 56 USDT → 84 USDT
+Recompensa de recomendação T4: 195 USDT → 292,5 USDT
+Recompensa de recomendação T5: 405 USDT → 607,5 USDT
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+Comprar o dispositivo T3: usufrui de 3 dias de experiência de rendimento ao nível T4.
+Comprar o dispositivo T4: usufrui de 5 dias de experiência de rendimento ao nível T5.
+Comprar o dispositivo T5: usufrui de 7 dias de experiência de rendimento ao nível T6.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem perder o prazo de candidatura por desconhecerem o período da campanha.
+
+TIMI, [2026.12.23 10:05]
+[ Vídeo ]
+
+Nayra Andrade, [2026.12.23 10:05]
+Bom dia
+
+Tatiana, [2026.12.23 10:06]
+bom dia!!!
+
+Tortosa, [2026.12.23 10:06]
+Bom día
+
+Mayara, [2026.12.23 10:07]
+Olá!
+
+Dolores, [2026.12.23 10:08]
+[ Vídeo ]
+
+Dolores, [2026.12.23 10:08]
+[ Vídeo ]
+
+Fernando, [2026.12.23 10:08]
+bom dia
+
+TIMI, [2026.12.23 10:09]
+[ Foto ]
+
+TIMI, [2026.12.23 10:09]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/642aa77138a8f8f3a67fc617f4244f3b55f3309a147d4e12b47e34ed4cb13dd8.png)
+[Contexto 2](../../assets/originals/36532121575e1473195ea11fed1476d8c86f7da90884a1af80143ad0746995fd.png)
+[Contexto 3](../../assets/originals/b62c0c9bc2e85763781c6a957f21095ed65d237680cdeb02635f840eb3c31131.png)
+[Contexto 4](../../assets/originals/f8db0ff0014209a6320e69a86954dbc456e02f7532ab1213a6f0750896d3d03a.png)
+[Contexto 5](../../assets/originals/0d6c1d615957c06cd6ccf5459fa224a99538a6cf89ae4782f9474e0641d14bf1.png)
+[Contexto 6](../../assets/originals/a97dff5c1f39d723db410b290c52aa903b7b5c611752db2d7522879dafd1e6e4.png)
+[Contexto 7](../../assets/originals/d22b48259a5e3f0cfbc297e3dca5151fe0143fc23320dff6d8bfceb0c2e2060e.png)
+[Contexto 8](../../assets/originals/1a9ebd55b7be11b34d8a7a2504205bf50cd7b716d5ba13ea8f5062db109ca840.png)
+
