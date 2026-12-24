@@ -17423,3 +17423,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a9293cc64f2f67af879d1385c5c735afde22b2fe0fcf256684a6dfa0da9dc930.png)
 [Contexto 8](../../assets/originals/4baec3c10aa0c56db93eb681f2f1c45b75f4df9c5873d22cae4a771959fba3a2.png)
 
+## Bloco 321
+
+[Imagem de contexto](../../assets/originals/72ab3e8d2ac612b3dbc64e5b3de6eb55e6e330e1776733ecbde93441fa22a0a0.png)
+
+```text
+sergio, [2026.12.23 13:14]
+[ Foto ]
+
+mimi, [2026.12.23 13:14]
+Certo
+
+Paula Ferreira, [2026.12.23 13:14]
+[ Foto ]
+
+Ivoneide, [2026.12.23 13:14]
+ok
+
+Scila, [2026.12.23 13:14]
+[ Vídeo ]
+
+Joaquim, [2026.12.23 13:14]
+não consigui
+
+Sandra de Sá Pereira, [2026.12.23 13:14]
+[ Foto ]
+
+FerMatos, [2026.12.23 13:14]
+[ Foto ]
+
+Victória Alves ✨, [2026.12.23 13:14]
+[ Foto ]
+
+Elina, [2026.12.23 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4baec3c10aa0c56db93eb681f2f1c45b75f4df9c5873d22cae4a771959fba3a2.png)
+[Contexto 2](../../assets/originals/f6bd1a09251b297716d71fd5839537f9bab42be52a8110a8ab386e6cd6343cce.png)
+[Contexto 3](../../assets/originals/91feb61bfe3b49e4abed1c0274425c426f170472165e380629a5df80a090e889.png)
+[Contexto 4](../../assets/originals/4c970bbdc05382c40e015d03f5bd60e98742029c260a700187de908c229b3e98.png)
+[Contexto 5](../../assets/originals/9006498512ab3d87d3b6875443ba0d47586cb9620da27bde715347974cfed83a.png)
+[Contexto 6](../../assets/originals/6a92c11092567ef7cbe3a82a6f09b7ef9d3f5a07e4e6ca71ee23bef835622a61.png)
+[Contexto 7](../../assets/originals/c95eb26a87c4f6faa6f69c66ede66be77723fdf1bdeecd188ad85f2a1b93b7ba.png)
+[Contexto 8](../../assets/originals/72ab3e8d2ac612b3dbc64e5b3de6eb55e6e330e1776733ecbde93441fa22a0a0.png)
+
+## Bloco 322
+
+[Imagem de contexto](../../assets/originals/03c1258259abcb73d738a18e26d88ac1418afd6b497d668a795731dc877f50ff.png)
+
+```text
+Elizabete, [2026.12.23 13:13]
+[ Foto ]
+
+Hernani, [2026.12.23 13:13]
+ok
+
+Rogerio, [2026.12.23 13:13]
+N consegui
+
+Marilda, [2026.12.23 13:13]
+[ Foto ]
+
+Albertino Costa, [2026.12.23 13:13]
+Está bem
+
+Milton, [2026.12.23 13:13]
+[ Foto ]
+
+mimi, [2026.12.23 13:14]
+Ok
+
+sergio, [2026.12.23 13:14]
+[ Foto ]
+
+mimi, [2026.12.23 13:14]
+Certo
+
+Paula Ferreira, [2026.12.23 13:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3625e4f2f2bef1f7589bbd9e60cecd8f627a7214d614be66592cdd6cb41a7463.png)
+[Contexto 2](../../assets/originals/1401e662de5a62e8ca45a8491f130e9c0f1565deb9d29adbfbe66c37f4c43fb5.png)
+[Contexto 3](../../assets/originals/5b25816658bac30d19aff87dfefefb31b83f04cfe0da3ace20a4673a6a13c6f4.png)
+[Contexto 4](../../assets/originals/0ba258f6f8e593c98dfb163b9c5e5866e4d76e21a0e15cca29c33ac080714c51.png)
+[Contexto 5](../../assets/originals/5b7678fec4af137300258d8c994821272e4dd84ff8188f74c4062c112c4c6ab4.png)
+[Contexto 6](../../assets/originals/b0b537a396c3b3329aaa01f8fea8e6239c3b3941b5d650fce743e3413397be3b.png)
+[Contexto 7](../../assets/originals/b5865ee56e3bd57b37db5b65e5124df39d282eaade385c29ddc2dcb807a8e3be.png)
+[Contexto 8](../../assets/originals/03c1258259abcb73d738a18e26d88ac1418afd6b497d668a795731dc877f50ff.png)
+
