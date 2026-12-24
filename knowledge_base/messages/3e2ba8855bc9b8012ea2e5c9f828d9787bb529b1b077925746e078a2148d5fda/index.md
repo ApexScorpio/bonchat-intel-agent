@@ -3334,3 +3334,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ced371fdef444751cff32fa47b2b8b9d0214912e80d779f0f5b38142df92c041.png)
 [Contexto 8](../../assets/originals/ff0cbc7a0b78bfdd17b70c444fdaac641902946e1c5654a0db258a9abfd7fb63.png)
 
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/aa4ae1d9e4aee8b74ed1fdb6107a995e88407c26dc174e13938b167afe2b34d9.png)
+
+```text
+Regina Marcelo, [2026.12.23 19:52]
+[ Foto ]
+
+Ediney007, [2026.12.23 19:52]
+boa noite
+
+Sílvia Diogo, [2026.12.23 19:52]
+Vocês estão a perceber que a reunião é no grupo 08??
+
+Aliona Frunza, [2026.12.23 19:53]
+[ Foto ]
+
+Mariana Santos, [2026.12.23 19:53]
+[ Foto ]
+
+Mariana Santos, [2026.12.23 19:53]
+[ Foto ]
+
+Mariana Santos, [2026.12.23 19:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65d344bde346637a6fbb8ce997cdf2066bfde6feec57d1493a206fbf51005897.png)
+[Contexto 2](../../assets/originals/7d7373fccc83a0506313eb686f41c9920db80e4e21d11997d424b09889bb3c36.png)
+[Contexto 3](../../assets/originals/8eef4983806dc0280de634689f4f7b6b955c6279770411bf4493b5a4606805bf.png)
+[Contexto 4](../../assets/originals/4c1f5f3a8c0f887b205ee3522db7591d4850ddb2a79a5ecae490e4ebc6cd9ebf.png)
+[Contexto 5](../../assets/originals/4e2bf93ca43842b4d9c140081c8bdbc5617f460cf63197536e545d7e31e59c8e.png)
+[Contexto 6](../../assets/originals/9096151f5b1dcba8f54b4d6f1dff448323e44da33db23452ec8b01bf5eefddc3.png)
+[Contexto 7](../../assets/originals/7445cb7afd761dfc1d3725eeae4d3dc5fbaf6ced887e1de1d71d79410234374c.png)
+[Contexto 8](../../assets/originals/aa4ae1d9e4aee8b74ed1fdb6107a995e88407c26dc174e13938b167afe2b34d9.png)
+
+## Bloco 56
+
+[Imagem de contexto](../../assets/originals/9f5ce397677860396c8c979ea7c708ee770b08471d9c428b5e1d848359fefe45.png)
+
+```text
+Tiago, [2026.12.23 19:44]
+Olá a todos, sou o Tiago. Acabei de convidar 1 amigo para se juntar à TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Ganho desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% da comissão de convite: 202.5 USDT
+Rendimento acumulado: 607.5 USDT
+O meu amigo recebeu 7 dias de direito de utilização T6: 121x7=847 USDT
+
+Obrigado ao meu gestor pela ajuda; e obrigado à empresa TIMI.
+
+Mendonca, [2026.12.23 19:44]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 19:45]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 19:45]
+Quase a começar 👆👆👆👆
+
+Guilherme, [2026.12.23 19:45]
+presente
+
+Josiana, [2026.12.23 19:46]
+boa noite presente
+
+vitorino, [2026.12.23 19:46]
+ola boa noite
+
+Edna, [2026.12.23 19:46]
+Presente
+
+Sílvia Diogo, [2026.12.23 19:46]
+A reunião é no grupo 08
+
+Edna, [2026.12.23 19:46]
+[ Foto ]
+
+Carlos Sousa, [2026.12.23 19:47]
+Presente
+
+Fernando Sá, [2026.12.23 19:48]
+[ Foto ]
+
+kawã, [2026.12.23 19:48]
+presente
+
+Luís, [2026.12.23 19:49]
+Boa noite
+
+Elena, [2026.12.23 19:50]
+boa noite
+
+Hugo, [2026.12.23 19:51]
+Presente
+
+Diego, [2026.12.23 19:51]
+Boa noite
+
+Regina Marcelo, [2026.12.23 19:52]
+[ Foto ]
+
+Ediney007, [2026.12.23 19:52]
+boa noite
+
+Sílvia Diogo, [2026.12.23 19:52]
+Vocês estão a perceber que a reunião é no grupo 08??
+
+Aliona Frunza, [2026.12.23 19:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c66771a197366f093c86b31a3cbb1969fb7c76b23cd1b878b7ecaea52b44470.png)
+[Contexto 2](../../assets/originals/4978ae8e039c9d2229b57faa60035095cf390e4cc9e37aa3b52a9ad1b9ad9635.png)
+[Contexto 3](../../assets/originals/e89edf33fe44f71c16926d892299f5f0a4fe9cee11805677571b735b3ef0154d.png)
+[Contexto 4](../../assets/originals/c4fecc03561345fc929e88341eda57bac3b58b3f7cb86e6965a6c89baf2abdba.png)
+[Contexto 5](../../assets/originals/d760c9298b04e180236ff6bca1c3491adefc2dde1aa7e11d09a97eecb3f78b9c.png)
+[Contexto 6](../../assets/originals/e90dbae086b5c93cfce58b5df9ac753a5f9aeae786279ddecdff23d106ad1a6a.png)
+[Contexto 7](../../assets/originals/ae06b1df7cab25adededb3f4e308f831ef3cd5e768074dca12a92d034ac2794e.png)
+[Contexto 8](../../assets/originals/9f5ce397677860396c8c979ea7c708ee770b08471d9c428b5e1d848359fefe45.png)
+
