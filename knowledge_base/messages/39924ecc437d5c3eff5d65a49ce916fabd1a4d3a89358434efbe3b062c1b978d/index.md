@@ -2050,3 +2050,199 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/ac1d1108e600b093cc6b10e247000759c2c0d2feb31c458e6823ef23d8376643.png)
 [Contexto 9](../../assets/originals/f29504424cdb57f80a1667f25db5465c277b3158be785f7668ba1e1472aa323f.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/be0f20159539ccd5a90abb1ec3e57bdfad9bd2b979b8ee254c22eac4421a296b.png)
+
+```text
+Junior Almeida, [2026.12.23 11:55]
+Pessoal, criei esse canal no YouTube para postar coisas relevantes sobre a TIMI
+Quem puder, entra comenta, curta e se inscreva no canal! Quanto mais ações fizermos mais a TIMI será enviado para novas pessoas e com isso teremos melhores resultados
+
+https://youtube.com/shorts/wjFmc1387T0?si=siObK6abtHL1-JA0
+
+Jose, [2026.12.23 12:53]
+Olá a todos! Sou a José.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 562.5 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Pereira, [2026.12.23 12:56]
+Olá a todos! Sou a Paula.
+
+Hoje, consegui ajudar o meu colega de equipa José a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+
+Fernando, [2026.12.23 13:08]
+[ Foto ]
+
+svitlana, [2026.12.23 13:15]
+[ Foto ]
+
+Fernando B, [2026.12.23 13:18]
+[ Foto ]
+
+keliane, [2026.12.23 13:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f29504424cdb57f80a1667f25db5465c277b3158be785f7668ba1e1472aa323f.png)
+[Contexto 2](../../assets/originals/f389dd579c88400774c9c3c0b7046a2dd6be3281da4a530d45c9f8dbbc241721.png)
+[Contexto 3](../../assets/originals/58742ecf8b93d89ef9fb26799f566d2aaba68a4e076dd2ae33aaea49930c1233.png)
+[Contexto 4](../../assets/originals/392cfc9bdbb34c5a368a16efe7500e034782a1d89d8b1a684ff9d25cdff922d4.png)
+[Contexto 5](../../assets/originals/988d14aa27416a385e730a4eacf550788ed3c70e27865e15c1a07b2de944e95a.png)
+[Contexto 6](../../assets/originals/673d966db4bebbbabf3b0b65dfa75b9ecbfc8fed57d8813282bfff4a0777a6bd.png)
+[Contexto 7](../../assets/originals/c3aed143e327e239986513291226cc1eea33a0c90660498a59190acb55eaef45.png)
+[Contexto 8](../../assets/originals/be0f20159539ccd5a90abb1ec3e57bdfad9bd2b979b8ee254c22eac4421a296b.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/cfd30e5677d0baaedec72d90e69cc1f937b4629cbceedad4009803d1e95fbce0.png)
+
+```text
+TIMI, [2026.12.23 11:19]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 4 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 73 prémios de sorte!
+
+📅 Período da atividade: de 21 de dezembro até às 23h59 do dia 31 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Edite, [2026.12.23 11:25]
+bom dia
+
+Dafne Dantas, [2026.12.23 11:29]
+[ Foto ]
+
+Dafne Dantas, [2026.12.23 11:29]
+Bom dia, mais um saque recebido, obrigada Timi e Theodore 💚
+
+Fernando, [2026.12.23 11:45]
+[ Foto ]
+
+Ferr.:, [2026.12.23 11:55]
+[ Foto ]
+
+Junior Almeida, [2026.12.23 11:55]
+Pessoal, criei esse canal no YouTube para postar coisas relevantes sobre a TIMI
+Quem puder, entra comenta, curta e se inscreva no canal! Quanto mais ações fizermos mais a TIMI será enviado para novas pessoas e com isso teremos melhores resultados
+
+https://youtube.com/shorts/wjFmc1387T0?si=siObK6abtHL1-JA0
+
+Jose, [2026.12.23 12:53]
+Olá a todos! Sou a José.
+
+Consegui recrutar o meu quinto membro e fui promovido a Junior S Elite! 🎉
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 562.5 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Pereira, [2026.12.23 12:56]
+Olá a todos! Sou a Paula.
+
+Hoje, consegui ajudar o meu colega de equipa José a alcançar a promoção a S Elite!
+
+💰 Também recebi com sucesso uma recompensa de 100 USDT pela formação de uma equipa Elite S! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/be0f20159539ccd5a90abb1ec3e57bdfad9bd2b979b8ee254c22eac4421a296b.png)
+[Contexto 2](../../assets/originals/c5659288f1573eac377fc655e9ecfffab44e3bfcb82131e09c045eb65155af64.png)
+[Contexto 3](../../assets/originals/18c65eab9fdfee8a18413f2c91ae1632a814a6fc84d2054d8dd593f5e754b5db.png)
+[Contexto 4](../../assets/originals/3ef77a8ec00b1f246e5d8c82328413370f192afcacff729b74742b55a213754b.png)
+[Contexto 5](../../assets/originals/42ee9597f1c5bd4306816c30e013c426153cf90d75fd72fa114238ab45c8772a.png)
+[Contexto 6](../../assets/originals/e2f784eb2b85b1d5d39eaaefdaee1a467eadb0dcdf23c3ca1135440822698ac2.png)
+[Contexto 7](../../assets/originals/e47cdd79edc039a7c545c81f54da77632f9a6bc55b9e4ed44affb16f494f2af9.png)
+[Contexto 8](../../assets/originals/cfd30e5677d0baaedec72d90e69cc1f937b4629cbceedad4009803d1e95fbce0.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/00c94c27e1da6e288a265e43d5104bc87ddc5e3d9242b68c459be5cc487c7dae.png)
+
+```text
+TIMI, [2026.12.23 10:36]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+Fatima Carvalho, [2026.12.23 11:04]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 11:04]
+[ Foto ]
+
+RICKI PIRI, [2026.12.23 11:09]
+[ Arquivo : IMG-20261221-WA0238.jpg ]
+
+TIMI, [2026.12.23 11:19]
+[ Foto ]
+
+TIMI, [2026.12.23 11:19]
+🎉 Divulgados os prémios do próximo sorteio de sorte do grupo de elite TIMI! 🎁
+
+🥇 iPhone 18 × 4 📱
+🥈 Televisão de 64 polegadas × 4 📺
+🥉 Cartão de experiência T7 de três dias × 5
+💰 Vales de dinheiro de 200 USDT × 10
+💰 Vales de dinheiro de 100 USDT × 20
+💰 Vales de dinheiro de 50 USDT × 30
+🎊 Um total de 73 prémios de sorte!
+
+📅 Período da atividade: de 21 de dezembro até às 23h59 do dia 31 de dezembro (fim da contagem).
+
+Como obter números para o sorteio?
+
+Ajudar membros da equipa a serem promovidos a agente: recebes 1 número para o sorteio.
+
+A equipa (L1 a L3) adicionar 5 novas pessoas: recebes 1 número para o sorteio.
+
+Ser promovido a um nível de agente superior: recebes 1 número para o sorteio.
+Por exemplo: ao seres promovido a agente júnior, recebes um número para o sorteio; ao seres promovido a agente de nível 1, recebes um número para o sorteio.
+
+Edite, [2026.12.23 11:25]
+bom dia
+
+Dafne Dantas, [2026.12.23 11:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cfd30e5677d0baaedec72d90e69cc1f937b4629cbceedad4009803d1e95fbce0.png)
+[Contexto 2](../../assets/originals/766425db32f441e3b61ff5263f9460f6110ae802e4b6889f5fabcd4243275e60.png)
+[Contexto 3](../../assets/originals/824001a32f519b89acb36e8c97f6d641752ce3407d876ea3e1d1169964b3dae6.png)
+[Contexto 4](../../assets/originals/45a2f7dfa083afdeaadc1b23eb9cc10cbbf99bfcf35e6a526e1239ae8c88e8a6.png)
+[Contexto 5](../../assets/originals/2faedad34589fb9b53c0ce1ede2ef4e6d7afca066df4bcfc5e996e20b53f9c6e.png)
+[Contexto 6](../../assets/originals/1b897fdfb28f3a9652d1343754646b19e65b63b0df644859446a04c37db35c75.png)
+[Contexto 7](../../assets/originals/b4b71ccd9d330415534ec7590eb2cde23a1f5167e27296c166d97dbbce8ba2e8.png)
+[Contexto 8](../../assets/originals/00c94c27e1da6e288a265e43d5104bc87ddc5e3d9242b68c459be5cc487c7dae.png)
+
