@@ -12513,3 +12513,140 @@ gege, [2026.12.23 16:23]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/e292a5ae4af619b84789285dd116c1f2fc76f70abfad63dde5079ba190c76114.png)
 
+## Bloco 225
+
+[Imagem de contexto](../../assets/originals/029edff25bbfc378ecfa9cd02ca543faa8371ec6094508c2bfafc697dadfa864.png)
+
+```text
+Iulian ghet, [2026.12.23 16:21]
+[ Foto ]
+
+Lazara Duarte, [2026.12.23 16:21]
+[ Foto ]
+
+gege, [2026.12.23 16:21]
+Boa tarde tem live hoje
+
+rodrigues, [2026.12.23 16:22]
+Sugestão pessoal que diz ok silenciar
+
+gege, [2026.12.23 16:23]
+???
+
+Santos, [2026.12.23 16:23]
+A que horas seria a live
+
+Graciano, [2026.12.23 16:23]
+[ Foto ]
+
+Francisco, [2026.12.23 16:23]
+[ Foto ]
+
+Francisco, [2026.12.23 16:23]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+gege, [2026.12.23 16:23]
+4:05
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e292a5ae4af619b84789285dd116c1f2fc76f70abfad63dde5079ba190c76114.png)
+[Contexto 2](../../assets/originals/7a31fca3340ced6c288c6cbd4bef7b13f4dc8e4eaed76c792949f823e0d940a3.png)
+[Contexto 3](../../assets/originals/0389b8b1e0c22ff85db3b6c640f816e834cdf0541868250119b4e3f70d05db6a.png)
+[Contexto 4](../../assets/originals/70ca554ea3d11f8c98168c036bc375974f7812098ec98547db022a9c5daefcef.png)
+[Contexto 5](../../assets/originals/47ce27e5b4e807d21ceb88c389e5be0b488fbc0e1dec8332ebf2de7f8e625a9b.png)
+[Contexto 6](../../assets/originals/6fa31053f7f027c261c9b4e0333f6645a5b9127b7cf4584d67a0251e6af50973.png)
+[Contexto 7](../../assets/originals/7f657c2ab0979811b376d9f2bb967499a5004406d6bb7a8c3df1bde4d2b27b88.png)
+[Contexto 8](../../assets/originals/029edff25bbfc378ecfa9cd02ca543faa8371ec6094508c2bfafc697dadfa864.png)
+
+## Bloco 226
+
+[Imagem de contexto](../../assets/originals/0b7a0cc57825cb1e157d036f76386553df5ce7b00d75494bcb0dc8b1ed0d82f5.png)
+
+```text
+Carlos, [2026.12.23 16:20]
+[ Foto ]
+
+Galyna, [2026.12.23 16:20]
+0.38 obrigada
+
+Simoes1974, [2026.12.23 16:20]
+[ Foto ]
+
+Ivoneide, [2026.12.23 16:20]
+1,64
+
+Santos, [2026.12.23 16:20]
+Boa tarde
+
+Marisa, [2026.12.23 16:21]
+boa tarde
+
+João Batista, [2026.12.23 16:21]
+1.04
+
+Iulian ghet, [2026.12.23 16:21]
+[ Foto ]
+
+Lazara Duarte, [2026.12.23 16:21]
+[ Foto ]
+
+gege, [2026.12.23 16:21]
+Boa tarde tem live hoje
+
+rodrigues, [2026.12.23 16:22]
+Sugestão pessoal que diz ok silenciar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/029edff25bbfc378ecfa9cd02ca543faa8371ec6094508c2bfafc697dadfa864.png)
+[Contexto 2](../../assets/originals/0e80358996efb4052a3d099dd73d9ee903e7204834bc48a77527027f0c8d7011.png)
+[Contexto 3](../../assets/originals/bd40f186bd7f3158d552125d6d5c22fcb401e426b37f1d94e4c9977da731977d.png)
+[Contexto 4](../../assets/originals/5bd1e992f325c816a36108c279e5fb186ff5c1cfc3c9d94331656a175853ef30.png)
+[Contexto 5](../../assets/originals/7916a9c18d45f4efbd6ab7987865efa92cf168a4a42e8d62db3337623da237b9.png)
+[Contexto 6](../../assets/originals/9e73e41461cf30870bb0227e9e828ef923b29052992abc7f8f91f0383ec96c20.png)
+[Contexto 7](../../assets/originals/83ba3819d3204517761a63f09e84746817a0f27e45ea068b3ba7abc403891b62.png)
+[Contexto 8](../../assets/originals/0b7a0cc57825cb1e157d036f76386553df5ce7b00d75494bcb0dc8b1ed0d82f5.png)
+
+## Bloco 227
+
+[Imagem de contexto](../../assets/originals/8f3cfffafab9bbf0e93a3ceefb66858cacb0ca5e88f2e7320ac9405bea15f9d6.png)
+
+```text
+diego, [2026.12.23 16:20]
+[ Foto ]
+
+Simoes1974, [2026.12.23 16:20]
+[ Foto ]
+
+gege, [2026.12.23 16:20]
+Boa tarde tem live hoje
+
+Ludovino, [2026.12.23 16:20]
+Esgotado
+É normal
+Com tanto ok,,,, que se diz para não colocar
+A informação fundamental fica mais difícil de se ver
+
+Carlos, [2026.12.23 16:20]
+[ Foto ]
+
+Galyna, [2026.12.23 16:20]
+0.38 obrigada
+
+Simoes1974, [2026.12.23 16:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b7a0cc57825cb1e157d036f76386553df5ce7b00d75494bcb0dc8b1ed0d82f5.png)
+[Contexto 2](../../assets/originals/5a9bbdf2fb4ae7fc3d20dfa38dcb54a7b4dba781835a4f5f73cad39f5ec5ff42.png)
+[Contexto 3](../../assets/originals/93a15ff5df5c1c988296af9d8eeb91a7f8264e3830e6edf19a2363da62d0666e.png)
+[Contexto 4](../../assets/originals/fda4c3d42156f4597802ed0833a55445679dd3e791c05bd6259c3fd10d1d2f8f.png)
+[Contexto 5](../../assets/originals/566470ecad1c642c801aa549109f849a78fd2d3a0d5660891c4d8a8292b0fcc9.png)
+[Contexto 6](../../assets/originals/ed03f09a5db95e1e8606acb723281510cc0187ff64e27aeb2d771d1c7db34fe6.png)
+[Contexto 7](../../assets/originals/efc0d0257a607eeca418c03e375d8f68e64d5d3c7c5e3babe2b554bdad574c58.png)
+[Contexto 8](../../assets/originals/8f3cfffafab9bbf0e93a3ceefb66858cacb0ca5e88f2e7320ac9405bea15f9d6.png)
+
