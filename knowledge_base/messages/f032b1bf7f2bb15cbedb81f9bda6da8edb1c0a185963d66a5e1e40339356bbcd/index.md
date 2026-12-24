@@ -387,3 +387,114 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/03f9573ca0a945b8368b3746856319d22dd81a0064c37c109ac35b4239c5fa10.png)
 [Contexto 8](../../assets/originals/604549546e3663ae39397cab5a520d1c92ae4ebef8c828229f925c9264315d76.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/2caf4cb4d285346d3e206e3027ab5a8ca3bcd35466e82d3a6aed78a678d30599.png)
+
+```text
+carla, [2026.12.23 21:35]
+[ Foto ]
+
+carla, [2026.12.23 21:35]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 21:36]
+top top
+
+Tatss, [2026.12.23 21:36]
+Boa noite
+
+Paula Ferreira, [2026.12.23 21:36]
+Ficou fixe
+
+carla, [2026.12.23 21:37]
+Com muito orgulho de pertencer a tua equipa 🌺
+
+Paula Ferreira, [2026.12.23 21:37]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 21:37]
+❤️❤️🙌🙌
+
+Nuno Ferreira TIMI, [2026.12.23 21:37]
+e eu de te ter na minha nossa equipa
+
+carla, [2026.12.23 21:38]
+Somos uma grande equipa…fortes e sempre unidos por todos
+
+Nuno Ferreira TIMI, [2026.12.23 21:38]
+Mesmo
+
+Fatima Carvalho, [2026.12.23 21:39]
+Todos por um e um por todos💪💪💪💪💪 poucos mas unidos😊😊😊🔥
+
+Fernanda, [2026.12.23 21:39]
+grupo. Theodore  e um espectáculo
+
+carla, [2026.12.23 21:39]
+Sempre Theodore 🌺
+
+Rosário Matoso, [2026.12.23 21:39]
+sempre juntos💪
+
+Fatima Carvalho, [2026.12.23 21:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/604549546e3663ae39397cab5a520d1c92ae4ebef8c828229f925c9264315d76.png)
+[Contexto 2](../../assets/originals/70943db0a5ad71562f6aa16dc58a48c80d97b2fded8aed127570233c0828c5e4.png)
+[Contexto 3](../../assets/originals/e33d327195bec42f844c030f40e58e98de69793a800162e8f8366a534e58de85.png)
+[Contexto 4](../../assets/originals/9985909f4ff59fb7e1c2d3622e7f6934a9686aa3c018ceb2de39813739b4437b.png)
+[Contexto 5](../../assets/originals/1a44dff4bd9539680ce6126cd15b46ac883a4839b50c8eb5fe3facc7232365b4.png)
+[Contexto 6](../../assets/originals/f041e0f6c54c5ad4b9bfb6cec5f3eedb814ba34767c37d80a5b78c287b09fac5.png)
+[Contexto 7](../../assets/originals/4df3ec6294830bf0dab3f041253221152cf0fad23ce2aee284cd95846d68c4a7.png)
+[Contexto 8](../../assets/originals/af90003b4c2056e64a162cc79a201e96e890d8790624cf0eaac62912e6d8e1b1.png)
+[Contexto 9](../../assets/originals/2caf4cb4d285346d3e206e3027ab5a8ca3bcd35466e82d3a6aed78a678d30599.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/b362b2ac48a1a6c2715bdab75396c165ed5cb17f97282e2474cfa0dae8a421c4.png)
+
+```text
+Sílvia Diogo, [2026.12.23 21:34]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 3 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Sílvia Diogo, [2026.12.23 21:34]
+Quase a acabar...aproveitem 👆👆👆
+
+carla, [2026.12.23 21:35]
+[ Foto ]
+
+carla, [2026.12.23 21:35]
+[ Foto ]
+
+carla, [2026.12.23 21:35]
+[ Foto ]
+
+carla, [2026.12.23 21:35]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 21:36]
+top top
+
+Tatss, [2026.12.23 21:36]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2caf4cb4d285346d3e206e3027ab5a8ca3bcd35466e82d3a6aed78a678d30599.png)
+[Contexto 2](../../assets/originals/466945dfa50a59d226903dceedfe1db12e6e26ce09193b77df87a1c1f9f1b459.png)
+[Contexto 3](../../assets/originals/50d6df75afee5f5f98e01a55999c773f0c6cc496056884a30522a54c9efcd188.png)
+[Contexto 4](../../assets/originals/c6bc42e712d64fcdaa0dc4af4478b78697665b27925041cef8adf81e96a2d6b3.png)
+[Contexto 5](../../assets/originals/5be844be17833f227681669569548d9d9883db3b4fa48fcbc3c3a89dfaf5eec3.png)
+[Contexto 6](../../assets/originals/03741d35d79e6b6d19ff5c9deb263b287c89dd434a79ab926c8a8259ee2d6153.png)
+[Contexto 7](../../assets/originals/963b9d7627636a624c322f072269174b6f19feb32b7a68032a2df2de932cd05d.png)
+[Contexto 8](../../assets/originals/b362b2ac48a1a6c2715bdab75396c165ed5cb17f97282e2474cfa0dae8a421c4.png)
+
