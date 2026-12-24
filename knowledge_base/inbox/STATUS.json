@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-24T00:17:02.570312",
+  "at": "2026-12-24T00:23:37.633304",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-23",
@@ -42,44 +42,42 @@
     "Grupo de reuniões": {
       "complete": false,
       "reason": "erro RuntimeError",
-      "error_code": "BONCHAT_NATIVE_CHECKBOX_SELECTION_NOT_CONFIRMED",
+      "error_code": "NATIVE_RESTART_LATEST_NOT_CONFIRMED",
       "scan_key": "5f6585d6a9bd0846dd2b8a71b49aeae17e54b4457def5ecff30f19abc75ea5cc",
-      "frames": 1
+      "frames": 1,
+      "read_complete": false
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "grupo/conta não confirmado"
+      "reason": "por ler"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "erro RuntimeError",
-      "error_code": "BONCHAT_NATIVE_MOUSE_UNCONFIRMED",
-      "scan_key": "50244f456e9a391225b3b2889ef7fad8bf866889cc50498f1ae89bddbc96f07c",
-      "frames": 0
+      "reason": "por ler"
     }
   },
   "complete": false,
-  "review_status": "native_clipboard_partial",
+  "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
   "scans": [
     "0a5349fc80589cd79a5810477c8a379f3e7787385ec163ec7425feb5ce8c793c",
@@ -88,14 +86,11 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 2,
-    "native_copy_seconds": 21.748,
+    "native_copy_calls": 0,
+    "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 582.453,
-    "native_batch_elapsed_seconds": 40.215,
-    "native_batch_views": 2,
-    "native_batch_messages": 4
+    "elapsed_seconds": 86.36
   },
   "purpose": null,
   "scope_id": null,
@@ -2762,6 +2757,5 @@
       "frames": 0,
       "captured_at": "2026-12-24T00:15:43.427813"
     }
-  ],
-  "latest_native_commit": "e102ce4949b1904c66632b61f4f9aa92c47bcf9b"
+  ]
 }
