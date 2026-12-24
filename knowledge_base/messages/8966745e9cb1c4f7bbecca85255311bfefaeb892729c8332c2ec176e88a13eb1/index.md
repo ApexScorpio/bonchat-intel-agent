@@ -6604,3 +6604,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/21e280d36b2a60cac474b566a4dc15e9ee3d9568d1cfe9b75ba53376dd12927b.png)
 [Contexto 8](../../assets/originals/7c4f875457b8da1187aed82f10d2bd25866cb2d8ef97f91b52294eeeb3aa6161.png)
 
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/781e43c6e2b1d3308032ee403301d6a8ff745cf5a12f25595ff5e6b57fec7b95.png)
+
+```text
+marcelo vieira, [2026.12.23 19:53]
+[ Foto ]
+
+Leonor salvador, [2026.12.23 19:53]
+Boa noite
+
+Fernando, [2026.12.23 19:53]
+[ Foto ]
+
+Cardoso, [2026.12.23 19:53]
+[ Foto ]
+
+Pedro Soares, [2026.12.23 19:53]
+[ Foto ]
+
+Frank, [2026.12.23 19:53]
+boa noite
+
+Teresa Garrido, [2026.12.23 19:53]
+Présente boa noite
+
+diego, [2026.12.23 19:53]
+presente
+
+João Fonseca, [2026.12.23 19:53]
+boa noite
+
+Thiago Madeira, [2026.12.23 19:53]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3937f21bb8bc685c3d10a2c569d2234de6112c5747120561a2d651b917900e69.png)
+[Contexto 2](../../assets/originals/1ac074287d53845cb8f189f16299d142a9cd97266050f37dab17f70b0b5e3a7c.png)
+[Contexto 3](../../assets/originals/57770dab7372165975d71986c0bb3c4184fc35b77504b4ea850376a3e328f5ae.png)
+[Contexto 4](../../assets/originals/9ddf604f002e121b8d47e9c94d2f540fc4e6de8247e5e2b06e4497cb850c08ee.png)
+[Contexto 5](../../assets/originals/ca3bd17d7a9bf0d9341327d8edc7d807a559398219f6eeb684f3300b66c84014.png)
+[Contexto 6](../../assets/originals/1de735eb9a2cc19e24ac5696fa09202867f2be20a20443d921fd448fc56d97cf.png)
+[Contexto 7](../../assets/originals/bf38e8510a1f605835dec0e237e457198e6a1e87d4b2d952e164c92fc609eeb3.png)
+[Contexto 8](../../assets/originals/781e43c6e2b1d3308032ee403301d6a8ff745cf5a12f25595ff5e6b57fec7b95.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/e85262bd640a38fdd1f4afdcad0529e0538bb31ef12a592ea88b65d2f435743c.png)
+
+```text
+Raquel Mafuta, [2026.12.23 19:53]
+[ Foto ]
+
+Cristina, [2026.12.23 19:53]
+[ Foto ]
+
+jociano lopes, [2026.12.23 19:53]
+🎁
+
+Carolina calisto, [2026.12.23 19:53]
+Presente
+
+Loff Barbosa, [2026.12.23 19:53]
+[ Foto ]
+
+marcelo vieira, [2026.12.23 19:53]
+[ Foto ]
+
+Leonor salvador, [2026.12.23 19:53]
+Boa noite
+
+Fernando, [2026.12.23 19:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cb5b055a19244e8e3b3b7c0fa4d435dbcb19f42efea97e2ab3c814628d4d9821.png)
+[Contexto 2](../../assets/originals/d4b889fa3d079cb62e6814262b5ac71a860fa47d9e5811b1e2577e18dd3dbab9.png)
+[Contexto 3](../../assets/originals/731779283568240be2ad6ab03471e88da8c75ed2d1feb387c1e424b2567de964.png)
+[Contexto 4](../../assets/originals/c6ea14d9966596579238b2007d873b425c2c32a0915f9770afbe82109525c56e.png)
+[Contexto 5](../../assets/originals/215d236bfca36fa684bd0ee7ebf7f85d34873ad0352045964f1dc15086b67b77.png)
+[Contexto 6](../../assets/originals/f5e3b8e5b65138ec3cd99d105bc7362e283b62c3e1dee64e7ef48cf242e49dbf.png)
+[Contexto 7](../../assets/originals/f2cec3e049edd6d3a92fb3db6557a880cc8db312005d74885defbe9bc66a5417.png)
+[Contexto 8](../../assets/originals/e85262bd640a38fdd1f4afdcad0529e0538bb31ef12a592ea88b65d2f435743c.png)
+
