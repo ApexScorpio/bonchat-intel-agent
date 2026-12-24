@@ -11320,3 +11320,114 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/67257815ee3a52edc4d0f339728b9e89606ff98e3cf794fa14dcaace6d61c91e.png)
 [Contexto 8](../../assets/originals/9682e252801e400be1455caf0bffd954f3a82e025edfef13f5f1a1d28a4e5b48.png)
 
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/38ba1dc21c422c00b0e8380ec4c679e3fc5c298f59399c9689ec5464d15b554d.png)
+
+```text
+Oliver, [2026.12.23 17:19]
+[ Foto ]
+
+Vitor Fonseca, [2026.12.23 17:19]
+boas festas
+
+Manuella Pollo, [2026.12.23 17:20]
+boa tarde a todos pessoal
+
+Nadia, [2026.12.23 17:20]
+[ Arquivo : VID-20261223-WA0164.mp4 ]
+
+gela, [2026.12.23 17:20]
+[ Foto ]
+
+gela, [2026.12.23 17:20]
+[ Foto ]
+
+gela, [2026.12.23 17:20]
+Que alegria! Ajudei um amigo a comprar o equipamento T5, ele já é parceiro TIMI e beneficia de 7 dias de rendimento do equipamento T6. Eu também recebi 50% de comissão. Recomendo a todos que experimentem! 😊😊👍
+
+gela, [2026.12.23 17:22]
+[ Foto ]
+
+gela, [2026.12.23 17:22]
+Olá a todos, sou a Gela. Acabei de convidar 1 amigo para se juntar à TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Ganho desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% da comissão de convite: 202.5 USDT
+Rendimento acumulado: 607.5 USDT
+O meu amigo recebeu 7 dias de direito de utilização T6: 121x7=847 USDT
+
+Obrigada ao meu gestor pela ajuda; e obrigada à empresa TIMI.
+
+Marco, [2026.12.23 17:24]
+[ Vídeo ]
+
+Marco, [2026.12.23 17:25]
+[ Vídeo ]
+
+Marco, [2026.12.23 17:25]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0b3844ef5be8f036660fa937a6b7ec6789c1d1bc54faaf6a558781fee47ced4.png)
+[Contexto 2](../../assets/originals/62998c7c69945c3f30636c7e146adeb64a5be4f7c8f31bd6f7e2464160f4dad0.png)
+[Contexto 3](../../assets/originals/4c272a2d26e1e293cb8008f1150393f8b85478135676060e1e7b4522698ccd50.png)
+[Contexto 4](../../assets/originals/96f98918c386fa6bae8b7f2bcb95c68a30b9b194bba01b6189c79634b8390edc.png)
+[Contexto 5](../../assets/originals/14537090baf9f6d79e20292970d94e46f1ac89057f12d9753b81c4945eff3851.png)
+[Contexto 6](../../assets/originals/b574c04d57b4d8b6597f243d49af44314bc5ec42bff93fe7b67b21c8930acfa3.png)
+[Contexto 7](../../assets/originals/83da6b2d4022ece1287a302bccba7f3a0a15715907fd9cc588eb52371dde7b6a.png)
+[Contexto 8](../../assets/originals/5a98dcb75711e4a1050c1e54e39c800f6e87a14aee2292d7406c409c6ef6ba24.png)
+[Contexto 9](../../assets/originals/38ba1dc21c422c00b0e8380ec4c679e3fc5c298f59399c9689ec5464d15b554d.png)
+
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/c10970e30bf581103c252fbc04547b5133ef0cfebd81eb541ed14930654a6d8b.png)
+
+```text
+TIMI, [2026.12.23 17:12]
+[ Foto ]
+
+TIMI, [2026.12.23 17:12]
+🎉 O Natal está quase a chegar, e a TIMI incentiva todos os parceiros a participar ativamente na atividade de oferta de presentes natalícios, enviando votos sinceros aos amigos.
+
+💝 Podem comunicar ao vosso gestor o vosso plano de oferta de presentes; depois de obterem aprovação, já podem comprar os presentes de Natal de acordo com o plano aprovado.
+
+🌟 Vamos transmitir carinho com ações concretas e, ao mesmo tempo que fortalecemos as amizades, dar a conhecer a cultura empresarial da TIMI a mais amigos!
+
+Pedro Esteves, [2026.12.23 17:12]
+é bom ver este membros a alcançar os seus objetivos
+
+Eduardo, [2026.12.23 17:17]
+[ Foto ]
+
+João Dias, [2026.12.23 17:18]
+[ Foto ]
+
+Oliver, [2026.12.23 17:19]
+[ Foto ]
+
+Vitor Fonseca, [2026.12.23 17:19]
+boas festas
+
+Manuella Pollo, [2026.12.23 17:20]
+boa tarde a todos pessoal
+
+Nadia, [2026.12.23 17:20]
+[ Arquivo : VID-20261223-WA0164.mp4 ]
+
+gela, [2026.12.23 17:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/38ba1dc21c422c00b0e8380ec4c679e3fc5c298f59399c9689ec5464d15b554d.png)
+[Contexto 2](../../assets/originals/5041f413e09088b39842f564dc0047c2e7bf5e96b891ee0f6a4c39acb0d00ebb.png)
+[Contexto 3](../../assets/originals/844b2c975b1f86b7c8e3fc37b25fc933b075cdc493191851100ae7adb3007f94.png)
+[Contexto 4](../../assets/originals/9858ef76e522f7f5136f704a39ceb220b53a66807b9673d1f7833ce598f7e1ed.png)
+[Contexto 5](../../assets/originals/9649532e9aa2abaa692edabc77ba4ee75bd71c1c1b61d3934abf7d4c809ca9db.png)
+[Contexto 6](../../assets/originals/8dd35d890ce9ac6084a407fc890eddb2d5af9069c6ccc3409c43aa40426a6fad.png)
+[Contexto 7](../../assets/originals/1ee5651c5ceb3b7fa1690c1c6febbc8338e2d3e3dac86744bf0e9aaa21ddc392.png)
+[Contexto 8](../../assets/originals/c10970e30bf581103c252fbc04547b5133ef0cfebd81eb541ed14930654a6d8b.png)
+
