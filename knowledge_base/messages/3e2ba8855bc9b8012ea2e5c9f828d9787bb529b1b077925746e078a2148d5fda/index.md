@@ -8778,3 +8778,120 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4658a459119bc73fdd00139baa74e4c2f26ca83e75679657cc53e809fac6edb8.png)
 [Contexto 8](../../assets/originals/c1b69a53b6588ea2c44d6f6a80aa00008f2e540c6f3b5c0e260fa57682a870a2.png)
 
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/5747302571b91f8f7f0b598d16332d249fdcfdc25a5e9c5468b9e2e1beff6343.png)
+
+```text
+TIMI, [2026.12.23 10:08]
+[ Foto ]
+
+TIMI, [2026.12.23 10:08]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+TIMI, [2026.12.23 10:11]
+[ Foto ]
+
+TIMI, [2026.12.23 10:11]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 14 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+Nadisonc7, [2026.12.23 10:13]
+bom dia
+
+João Olívio, [2026.12.23 10:14]
+bom dia a todos
+
+Josephine Finney, [2026.12.23 10:19]
+[ Foto ]
+
+JSoares, [2026.12.23 10:20]
+[ Foto ]
+
+Josephine Finney, [2026.12.23 10:20]
+O meu levantamento foi processado com sucesso e já caiu na conta.
+
+Beatriz, [2026.12.23 10:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a4d87a4661602b512ad5d96fdf2b3276cdcfa4582cec77c026e22166a850d366.png)
+[Contexto 2](../../assets/originals/d54aa1cf0d13a26e051257d99d617dcd11c7d70eaa112656340ad8fff572f180.png)
+[Contexto 3](../../assets/originals/6dc7843f796bff4439424b44feb7b3162a023b691d066512e372e7f83153d9bb.png)
+[Contexto 4](../../assets/originals/ceb5422f9e29e47d6998e7802835ca49629dc89a073397558b71d20bf13650b8.png)
+[Contexto 5](../../assets/originals/ce59271710883186f560b15dbcd6bad32223e2f3e1c5f6499c9e148ce4ce1446.png)
+[Contexto 6](../../assets/originals/29c0c55b9a534321539bb2425b93faae7ecb2c9f2cc9aaa1151e6e78d6f574c8.png)
+[Contexto 7](../../assets/originals/cbd02ba61012693af8e2d0fc7954bb73bd51003302d7b672c7756f4a57d61ab1.png)
+[Contexto 8](../../assets/originals/5747302571b91f8f7f0b598d16332d249fdcfdc25a5e9c5468b9e2e1beff6343.png)
+
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/36b4fab837723063daf84146c553111bb39665eb248a61b6e5294a9c014cca5c.png)
+
+```text
+Theodore, [2026.12.22 23:07]
+[ Foto ]
+
+Theodore, [2026.12.22 23:07]
+🎄 Espalhe as boas festas TIMI!
+
+Podes comprar doces ou pequenas lembranças para oferecer a colegas, família, amigos e vizinhos. O orçamento é de 5–10 dólares por presente e o custo é reembolsado por mim. Cada presente deve levar um cartão de Natal com a marca TIMI. Guarda a fatura e envia uma foto da mesma.
+
+📋 Faz primeiro a contagem de pessoas, presentes e orçamento total e reporta-me tudo junto. Vamos levar as boas festas TIMI a mais famílias em Portugal! 🎁
+
+Theodore, [2026.12.22 23:08]
+[ Foto ]
+
+Theodore, [2026.12.22 23:08]
+🚀 Última contagem decrescente! Hoje é o último dia da campanha de benefícios por tempo limitado TIMI
+
+🎁 Bónus de recomendação com mais 50%
+🎄 Novo parceiro: compre um, leve dois
+⏰ O tempo está a acabar, age agora, partilha e recomenda, não deixes escapar a última oportunidade de benefícios!
+
+TIMI, [2026.12.23 10:08]
+[ Foto ]
+
+TIMI, [2026.12.23 10:08]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+TIMI, [2026.12.23 10:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5747302571b91f8f7f0b598d16332d249fdcfdc25a5e9c5468b9e2e1beff6343.png)
+[Contexto 2](../../assets/originals/c2e4594cbe6afdced46c9626b088ac71c684a6b8f6e1926a880b79a9b77bc09f.png)
+[Contexto 3](../../assets/originals/114ef29b9ac6609314eda3b431d4c9bdf0e2ba7b9422a07f2947dd0e02381f95.png)
+[Contexto 4](../../assets/originals/0e81d0c1b27cfc029f7c6edb7a651ab86ebeb47dbf4a8ebbf1998945ab95031b.png)
+[Contexto 5](../../assets/originals/b96902420f75dae862ba71906982eef0784d865dda6508c2c7fff6bc27b357e3.png)
+[Contexto 6](../../assets/originals/f48b446c674911e44354c09c5ed1fac1ee73feab996ce547d42d700a602fe1dc.png)
+[Contexto 7](../../assets/originals/f2c4dfac340f80e2b89f98ff2173f054d857a0e6d12903000fe9ab44f37dab0e.png)
+[Contexto 8](../../assets/originals/36b4fab837723063daf84146c553111bb39665eb248a61b6e5294a9c014cca5c.png)
+
