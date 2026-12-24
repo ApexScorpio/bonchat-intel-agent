@@ -554,3 +554,178 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/5c452ec8c242b7314f9a34fdad3c2af26388f9816d5a58c3c30c91170537838e.png)
 [Contexto 9](../../assets/originals/df72f031286b5138f79fadd489a02677c39f4c7c8934d654b9df2a8676f630f2.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/0c9ffe3743d8d3de8a62aa5136a7cb398493377adc7984dd93ea040c754efb8b.png)
+
+```text
+Ludovino, [2026.12.23 14:14]
+[ Foto ]
+
+Ludovino, [2026.12.23 14:14]
+Mais um levantamento com Sucesso
+Obrigado TIMI 🛵 E ao Grande Gestor Theodore
+
+Ferr.:, [2026.12.23 15:13]
+[ Foto ]
+
+Ferr.:, [2026.12.23 15:13]
+[ Foto ]
+
+Ferr.:, [2026.12.23 15:13]
+[ Foto ]
+
+Aline, [2026.12.23 16:10]
+Nada justo! Nós SEMPRE os informamos de TUDO. Se eles não agirem, é culpa nossa, porque?
+Os meus presentes estão feitos e vou agora entregar...
+Não é justo pagarmos pela a falta de dedicação dos outros. Desculpe, mas é a verdade.
+
+Andrea, [2026.12.23 16:15]
+As pessoas reclamam que mandamos muitas mensagens repetidas! Mas todos nós informamos a cada um
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df72f031286b5138f79fadd489a02677c39f4c7c8934d654b9df2a8676f630f2.png)
+[Contexto 2](../../assets/originals/085896be7d0b837954e1b7d8b7762af1b5f9f01f14dc328997737f35f6409b04.png)
+[Contexto 3](../../assets/originals/635558e2bb44549303161e6a11f37b533c50b73263f9d0c9f9313cbd39772089.png)
+[Contexto 4](../../assets/originals/47f51897191ca8d65254101a165aff50ec6266045c0fa4eaba3b567407de6c5c.png)
+[Contexto 5](../../assets/originals/030ae083368802131b17469078be3403fd6e5d5bf186790396e8a9151c9709f4.png)
+[Contexto 6](../../assets/originals/decc7ac3119ae2199dfadad42c861330a987e8907f09857130aa8843adcdf417.png)
+[Contexto 7](../../assets/originals/9f16f41e47ec25e1281109a7acb1b6849ab48f9a42449939824ee9e88a77fac4.png)
+[Contexto 8](../../assets/originals/0c9ffe3743d8d3de8a62aa5136a7cb398493377adc7984dd93ea040c754efb8b.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/ee2b3701d8da5c5c65219c94008ba9bf7f9760588bf1b6d7621d46105e824167.png)
+
+```text
+Theodore, [2026.12.23 12:27]
+Caros agentes, é obrigatório transmitir o benefício dos presentes de Natal a cada membro da equipa, garantindo que todos compreendam bem o conteúdo da atividade e comprem ativamente presentes para oferecer aos seus familiares, amigos, colegas ou vizinhos. **Isto não é algo que se possa fazer ou não fazer; é um trabalho de equipa que cada agente tem de levar a cabo!**
+
+De seguida, farei verificações por amostragem. Se numa equipa houver 3 ou mais novos membros que não conheçam este benefício, considerarei diretamente a possibilidade de rescindir a relação de cooperação com o agente dessa equipa.
+
+Recentemente, já recebi vários comentários de que muitos membros perderam benefícios da empresa por os agentes não terem notificado a tempo. Isto reflete que alguns responsáveis não dão importância suficiente à equipa nem cumprem a responsabilidade que lhes cabe.
+
+A empresa oferece benefícios na esperança de que cada membro possa usufruir deles. Espero que todos se respeitem mutuamente, sejam sérios e responsáveis, transmitam bem a informação e não deixem que nenhum membro perca os benefícios que lhe são devidos por negligência de gestão!
+
+Theodore, [2026.12.23 12:27]
+Por favor, reencaminhem esta informação para os vossos membros L1 e para os agentes da vossa equipa.
+
+Nuno Ferreira TIMI, [2026.12.23 12:35]
+Boss desculpe mas muitas vezes são os novos membros ou mesmo os já existentes que não colaboram não querem colaborar pensam eles é que tem essa responsabilidade e não é assim que funciona , funciona sim a cooperação mútua nossa com eles eu já fiz a minha parte
+
+Junior Almeida, [2026.12.23 12:36]
+👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Fatima Carvalho, [2026.12.23 12:39]
+👏👏
+
+Rodrigo Carvalho, [2026.12.23 12:42]
+Isso é verdade nós pedimos e avisamos mas nem sempre eles querem fazer as atividades isso não é nossa culpa mas sempre incentivamos a todos da equipe e eu mesmo entrei em contato com cada L1 e L2
+
+Junior Almeida, [2026.12.23 12:56]
+Pessoal, nós temos que aprender que nem todos serão ativos igual nós, e está tudo bem, uma vez que vocês façam sua parte o resto é com cada um! Mais continuem se esforçando, quem vence são os mais FORTES e dispostos a PAGAR O PREÇO para ter o sucesso!
+
+Junior Almeida, [2026.12.23 12:56]
+Bora pra cima!
+
+Theodore, [2026.12.23 13:00]
+O que temos de fazer é transmitir a informação sobre os benefícios de forma precisa e completa a cada membro. Quanto a participarem ou não, é uma escolha de cada um e devemos respeitá-la. Mas se nem a notificação básica for devidamente assegurada e os membros perderem os benefícios, então isso é responsabilidade e falha nossa enquanto gestores!
+
+Noleto, [2026.12.23 13:30]
+[ Foto ]
+
+Noleto, [2026.12.23 13:30]
+[ Foto ]
+
+Ludovino, [2026.12.23 14:14]
+[ Foto ]
+
+Ludovino, [2026.12.23 14:14]
+Mais um levantamento com Sucesso
+Obrigado TIMI 🛵 E ao Grande Gestor Theodore
+
+Ferr.:, [2026.12.23 15:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c9ffe3743d8d3de8a62aa5136a7cb398493377adc7984dd93ea040c754efb8b.png)
+[Contexto 2](../../assets/originals/f1006e2640a95e94ed6b21f33de938d4a5c160fbdfc34fe837d87ee278f34c39.png)
+[Contexto 3](../../assets/originals/821bbe660027a08de5677ad94f72f19da5850acd188f2ec5d0d59ca1a0a45363.png)
+[Contexto 4](../../assets/originals/0a6f4ba3291930d53bcdde1a273bb67ad284e2e99fa4891e82daf319b42cf8d4.png)
+[Contexto 5](../../assets/originals/b75331c8ee25396b28e8c982d3fc1af4d63acd7ffab32e6370626e6c5c24fd51.png)
+[Contexto 6](../../assets/originals/2401033d332af69bd43eb59b43ea1bb45b0ddeb0ca8dd9909eb51769fbc0ea21.png)
+[Contexto 7](../../assets/originals/c4e0a22fbc22973968eba1c2c296f957a684613bcc113bcc80740a1b7f6eec5e.png)
+[Contexto 8](../../assets/originals/ee2b3701d8da5c5c65219c94008ba9bf7f9760588bf1b6d7621d46105e824167.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/2ffd2568d265c683777a0f68d52de65c098698255563058e6b5ada72be2f33dd.png)
+
+```text
+Fatima Carvalho, [2026.12.23 11:04]
+[ Foto ]
+
+Marco, [2026.12.23 11:15]
+[ Foto ]
+
+Marco, [2026.12.23 11:15]
+mais um levantamento com sucesso
+
+Daisy, [2026.12.23 11:51]
+Bom dia
+
+Daisy, [2026.12.23 11:51]
+👏👏👏
+
+Ferr.:, [2026.12.23 11:54]
+[ Foto ]
+
+Junior Almeida, [2026.12.23 11:55]
+Pessoal, criei esse canal no YouTube para postar coisas relevantes sobre a TIMI
+Quem puder, entra comenta, curta e se inscreva no canal! Quanto mais ações fizermos mais a TIMI será enviado para novas pessoas e com isso teremos melhores resultados
+
+https://youtube.com/shorts/wjFmc1387T0?si=siObK6abtHL1-JA0
+
+Theodore, [2026.12.23 12:27]
+Caros agentes, é obrigatório transmitir o benefício dos presentes de Natal a cada membro da equipa, garantindo que todos compreendam bem o conteúdo da atividade e comprem ativamente presentes para oferecer aos seus familiares, amigos, colegas ou vizinhos. **Isto não é algo que se possa fazer ou não fazer; é um trabalho de equipa que cada agente tem de levar a cabo!**
+
+De seguida, farei verificações por amostragem. Se numa equipa houver 3 ou mais novos membros que não conheçam este benefício, considerarei diretamente a possibilidade de rescindir a relação de cooperação com o agente dessa equipa.
+
+Recentemente, já recebi vários comentários de que muitos membros perderam benefícios da empresa por os agentes não terem notificado a tempo. Isto reflete que alguns responsáveis não dão importância suficiente à equipa nem cumprem a responsabilidade que lhes cabe.
+
+A empresa oferece benefícios na esperança de que cada membro possa usufruir deles. Espero que todos se respeitem mutuamente, sejam sérios e responsáveis, transmitam bem a informação e não deixem que nenhum membro perca os benefícios que lhe são devidos por negligência de gestão!
+
+Theodore, [2026.12.23 12:27]
+Por favor, reencaminhem esta informação para os vossos membros L1 e para os agentes da vossa equipa.
+
+Nuno Ferreira TIMI, [2026.12.23 12:35]
+Boss desculpe mas muitas vezes são os novos membros ou mesmo os já existentes que não colaboram não querem colaborar pensam eles é que tem essa responsabilidade e não é assim que funciona , funciona sim a cooperação mútua nossa com eles eu já fiz a minha parte
+
+Junior Almeida, [2026.12.23 12:36]
+👏🏻👏🏻👏🏻👏🏻👏🏻
+
+Fatima Carvalho, [2026.12.23 12:39]
+👏👏
+
+Rodrigo Carvalho, [2026.12.23 12:42]
+Isso é verdade nós pedimos e avisamos mas nem sempre eles querem fazer as atividades isso não é nossa culpa mas sempre incentivamos a todos da equipe e eu mesmo entrei em contato com cada L1 e L2
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee2b3701d8da5c5c65219c94008ba9bf7f9760588bf1b6d7621d46105e824167.png)
+[Contexto 2](../../assets/originals/fac6c8dcaaae148d7dbdd3167d07966bf6f3d6e504b82503bb9cb71d4c3f14d5.png)
+[Contexto 3](../../assets/originals/c851cbea88c6e5382e00806471e0b0009375e299b8c93e49c3f1238926ab26c6.png)
+[Contexto 4](../../assets/originals/fa3d29634c6266bce5b69ee5f1d38afaede5480d4f892bdf22214587b13a1fcb.png)
+[Contexto 5](../../assets/originals/1c9a46be509ea79bf18beed85f8a8b57d88e39a700b72ea3011ecec0922ab6e0.png)
+[Contexto 6](../../assets/originals/daa7bb1986f142aff82f571aa04f74fcf5192de08319609fc8540ed559f44a0c.png)
+[Contexto 7](../../assets/originals/051c76b0496d7561172e7e4347b39dc0ba52b21068fc21fcd7ec92adbdca414a.png)
+[Contexto 8](../../assets/originals/2ffd2568d265c683777a0f68d52de65c098698255563058e6b5ada72be2f33dd.png)
+
