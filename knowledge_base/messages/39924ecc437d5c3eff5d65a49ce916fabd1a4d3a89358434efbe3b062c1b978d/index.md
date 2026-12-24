@@ -850,3 +850,135 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/32ffb3244bfc45ba8937a12393d340b58a42e384267834bdfcd97112d60ec9f8.png)
 [Contexto 8](../../assets/originals/095ed9ad4176c61ec389c70860dba399a137d556ef0ffa9f83392944017f02ca.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/665f35e3db3cd73d97d9ea31b0dfca72ef27b30f0521c919f6f8a499a5d9fb6c.png)
+
+```text
+Fernando, [2026.12.23 21:09]
+[ Foto ]
+
+Fernando, [2026.12.23 21:09]
+[ Foto ]
+
+Fernando, [2026.12.23 21:09]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 21:10]
+top exelente trabalho
+
+Oliveira, [2026.12.23 21:10]
+Boa noite
+
+Fernando, [2026.12.23 21:10]
+[ Foto ]
+
+Fernando, [2026.12.23 21:10]
+🙏😎
+
+natalia, [2026.12.23 21:13]
+[ Foto ]
+
+natalia, [2026.12.23 21:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/095ed9ad4176c61ec389c70860dba399a137d556ef0ffa9f83392944017f02ca.png)
+[Contexto 2](../../assets/originals/7505dd952866b912f31b8615b2bf009c2b2376cda42edde0cacd7cc45939694f.png)
+[Contexto 3](../../assets/originals/47506a4e64577e5d93e56c913da7a9487e5bc5ebf35b08f48fd70ed6a7322d24.png)
+[Contexto 4](../../assets/originals/03f90529378607a2ff3c74c9e35273eda791eab39d5a16c208bdf0f57af39892.png)
+[Contexto 5](../../assets/originals/abbdf07fb06c5389ef7d21907cff743d97a0e87440e6b8d361ff14ee4d2baa97.png)
+[Contexto 6](../../assets/originals/fd321547372f2b78460a4600c510e90e39e9abdf082c782ca2c39f844030a930.png)
+[Contexto 7](../../assets/originals/0942bcf0eb1b550503c191fe0378c007d86ea874338e3b580d5ee500d5f0996a.png)
+[Contexto 8](../../assets/originals/665f35e3db3cd73d97d9ea31b0dfca72ef27b30f0521c919f6f8a499a5d9fb6c.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/0342e87fb1bcb73e415439356aa6e7d10a18affc4732ec8daf3700d123a36e12.png)
+
+```text
+Silva, [2026.12.23 21:01]
+[ Foto ]
+
+António, [2026.12.23 21:02]
+🎅BOM NATAL PARA TODOS
+
+Silva, [2026.12.23 21:07]
+[ Foto ]
+
+Silva, [2026.12.23 21:08]
+Com incentivo do gestor alexey
+
+Fernando, [2026.12.23 21:09]
+[ Foto ]
+
+Fernando, [2026.12.23 21:09]
+[ Foto ]
+
+Fernando, [2026.12.23 21:09]
+[ Foto ]
+
+Fernando, [2026.12.23 21:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/665f35e3db3cd73d97d9ea31b0dfca72ef27b30f0521c919f6f8a499a5d9fb6c.png)
+[Contexto 2](../../assets/originals/d0fec094e9e91d598b0cfd169c50e2837769d16b3a11da3ec2b622858eb62051.png)
+[Contexto 3](../../assets/originals/6cc4987c73a059382e1e6bb94e1a203f414b6b24b36879984acf69d10d92e8a3.png)
+[Contexto 4](../../assets/originals/6d08f7cc98583d1dde319242f2d6c178473949aceca3d7e196162372e74a8b98.png)
+[Contexto 5](../../assets/originals/cc924b0b33f6d18d6a49fa6615f07c99d5cbec4c1fc3014b8cb22cada8b6a546.png)
+[Contexto 6](../../assets/originals/55628ca5feb3ca146122ea073b78301e8dd16446ee228f0cfa84fe55548f648d.png)
+[Contexto 7](../../assets/originals/3042beb9e5d19d35d268e20bd27d68414bc099957ac18aedfd82613fb0cc2129.png)
+[Contexto 8](../../assets/originals/0342e87fb1bcb73e415439356aa6e7d10a18affc4732ec8daf3700d123a36e12.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/00f4799ef1c1bddf02156743148f072a668fa62690c1a14bb6baefc6af87c475.png)
+
+```text
+Ludmila, [2026.12.23 20:50]
+[ Foto ]
+
+Fabíola Mourão, [2026.12.23 20:50]
+Feliz natal para todos os Timianos e familiares.
+
+Jose, [2026.12.23 20:53]
+Feliz Natal para todos os Gestores, Agentes e todos os Parceiros um Ano Novo cheio de Alegrias e Vitórias 🙏🙏
+
+silva, [2026.12.23 20:53]
+feliz natal a todos
+
+Carlos, [2026.12.23 20:54]
+feliz natal para todos oh ho oh
+
+Jvieira Assistente, [2026.12.23 20:55]
+Um Santo Natal com Saúde e Paz para todos.
+
+ekira, [2026.12.23 21:00]
+[ Foto ]
+
+Neves, [2026.12.23 21:01]
+[ Foto ]
+
+Silva, [2026.12.23 21:01]
+[ Foto ]
+
+António, [2026.12.23 21:02]
+🎅BOM NATAL PARA TODOS
+
+Silva, [2026.12.23 21:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9a107aec35250b9128c2f810702a4321571e278c44c644d9ceacc118b8060a5b.png)
+[Contexto 2](../../assets/originals/94c3a21858029324c71e7f1c3a40edafc8de5f267f5b65ddf050a27cc291d24f.png)
+[Contexto 3](../../assets/originals/b7c9dcc0e00cfcd451f1f706185c0415611d9e2d815f68133e9c1df31389079d.png)
+[Contexto 4](../../assets/originals/fcaaef9cba3ba190feedcb04e9b93cc41f0246bf0e8290d47f709b480a197734.png)
+[Contexto 5](../../assets/originals/07c2130e9f7b58dbd202b2a5e00b9572b6798c5d9f58c1eff87df228c3e37aaf.png)
+[Contexto 6](../../assets/originals/3a6b676f9766e7e67e8f49d3d08e5bddab2179a3c1278e1dc6f75f6a20d5691a.png)
+[Contexto 7](../../assets/originals/a5d2cad4198d2c4c341d5490989219f464f655737dca60b62840a97cd2aa6de5.png)
+[Contexto 8](../../assets/originals/00f4799ef1c1bddf02156743148f072a668fa62690c1a14bb6baefc6af87c475.png)
+
