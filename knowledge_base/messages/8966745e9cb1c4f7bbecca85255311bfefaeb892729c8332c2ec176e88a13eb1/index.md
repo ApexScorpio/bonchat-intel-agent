@@ -6690,3 +6690,95 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f2cec3e049edd6d3a92fb3db6557a880cc8db312005d74885defbe9bc66a5417.png)
 [Contexto 8](../../assets/originals/e85262bd640a38fdd1f4afdcad0529e0538bb31ef12a592ea88b65d2f435743c.png)
 
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/4015b4f4edb2381fc3d3928a36491ac95f7a121bcdb1a1573c81ef03a1b0b4c5.png)
+
+```text
+Catia, [2026.12.23 19:53]
+[ Foto ]
+
+Helia Correia, [2026.12.23 19:53]
+Boa noite presente
+
+Manuel, [2026.12.23 19:53]
+[ Foto ]
+
+Iolan, [2026.12.23 19:53]
+presente
+
+Aliona Frunza, [2026.12.23 19:53]
+[ Foto ]
+
+Samuel jr, [2026.12.23 19:53]
+Presente
+
+Raquel Mafuta, [2026.12.23 19:53]
+[ Foto ]
+
+Cristina, [2026.12.23 19:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c0ea6f1bf27843d5e77da219b9bef046d5196c2bd49bfabc97a8e847ccd0edb.png)
+[Contexto 2](../../assets/originals/1fc03f21dee316a1e533c7c0fb810435e15286fe9dfcd486df9c33788ef510f6.png)
+[Contexto 3](../../assets/originals/ade90b29ca6d4a452c21988eccc18025a2aeb8297a4dd8295ba7617eee362e7a.png)
+[Contexto 4](../../assets/originals/04b49bb46aa20149ac3ee0b0108fb6c35bdf68344fc9ee4627d0d889604521f7.png)
+[Contexto 5](../../assets/originals/56fc3be74aa3ae9815df22c3ae5c4b8b26e7fe52347d1a5f9d78ede270b87497.png)
+[Contexto 6](../../assets/originals/00fc25a2ccaf329c1fb9515ea4cc25b6c241412473bf3dbdb85b78115d93e546.png)
+[Contexto 7](../../assets/originals/04a4403237db860a33f00fcb481fa9e3330078eaf4ec3e1eab6fa5b09e3bfb9f.png)
+[Contexto 8](../../assets/originals/4015b4f4edb2381fc3d3928a36491ac95f7a121bcdb1a1573c81ef03a1b0b4c5.png)
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/574c99114fa934ac5be5802e6d6b8f651c3a4e85d5f60fa530b08edf24c5f495.png)
+
+```text
+OLIM, [2026.12.23 19:52]
+[ Foto ]
+
+Irlla Magalhães, [2026.12.23 19:52]
+[ Foto ]
+
+Ediney007, [2026.12.23 19:52]
+boa noite
+
+Eduardo Cristovao, [2026.12.23 19:52]
+Boa noite
+
+Fabio, [2026.12.23 19:52]
+boa noite
+
+Timi 069 Estética, [2026.12.23 19:52]
+boa noite  alguém  sabe o cod da noite sff
+
+Speciale, [2026.12.23 19:52]
+Boa noite
+
+Joao, [2026.12.23 19:52]
+boa noite
+
+Almeida, [2026.12.23 19:52]
+[ Foto ]
+
+Catia, [2026.12.23 19:53]
+[ Foto ]
+
+Helia Correia, [2026.12.23 19:53]
+Boa noite presente
+
+Manuel, [2026.12.23 19:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4015b4f4edb2381fc3d3928a36491ac95f7a121bcdb1a1573c81ef03a1b0b4c5.png)
+[Contexto 2](../../assets/originals/29d36ce4462de86fde3a0c70c1da9bdc1fe38c69973d39adfdc9b8bccbcbfec3.png)
+[Contexto 3](../../assets/originals/01b3d25831ec3a775fa46fc9059a8145a381a1aa25b62139a6d3fc38674d9c9e.png)
+[Contexto 4](../../assets/originals/62b04802d568eb9c5b7b6627a5157392267713bdb330e42318efad51ea879e04.png)
+[Contexto 5](../../assets/originals/cc82b1495b9740592287f96a50f3c7a6e52b1276ce6c6e3aa9db2f7bd37afb45.png)
+[Contexto 6](../../assets/originals/8df9723103ac6e8e4cee27a981aaaa443aec62577eed0ea216ea3188dfab448e.png)
+[Contexto 7](../../assets/originals/977535d8b221c6b5a9c7a722ed9ef3057a3f5230e10eb8481ac60660a634eda7.png)
+[Contexto 8](../../assets/originals/574c99114fa934ac5be5802e6d6b8f651c3a4e85d5f60fa530b08edf24c5f495.png)
+
