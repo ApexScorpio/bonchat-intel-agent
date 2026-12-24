@@ -815,3 +815,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2caea8c80b0b3fb7f77445101f9ae7fac94e5125a9c0c5e073eed6555772f2e7.png)
 [Contexto 8](../../assets/originals/46f8b3e8852827960dd794fec8be3e9c53e15401d6eddeeb780e50308459480c.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/fcefbb8dcb6235b62bcf40a7823822094f969e3d903dfc5c19197292a8654b46.png)
+
+```text
+Theodore, [2026.12.22 18:53]
+Todos podem também expandir ativamente os canais de oferta, indo aos bairros e ruas circundantes, e contactar também os estabelecimentos locais para oferecer presentes de Natal a residentes, comerciantes e clientes.
+
+Não limitem os presentes apenas aos familiares e amigos próximos; é preciso aproveitar bem cada presente, para que mais pessoas conheçam e compreendam a TIMI.
+
+Quanto mais amplamente os presentes forem distribuídos, mais oportunidades de visibilidade da marca haverá, e também se podem trazer mais potenciais parceiros à equipa, impulsionando o desenvolvimento rápido da equipa!
+
+Theodore, [2026.12.22 23:36]
+Hoje os presentes de Natal que todos prepararam estão muito bonitos e gostei muito! No entanto, a quantidade ainda não é suficiente; espero que cada agente transmita a informação da atividade a todos os membros, garantindo que todos participem ativamente.
+
+Cada agente e membro da equipa precisa de comprar presentes de Natal para oferecer a familiares, amigos, colegas ou vizinhos, transmitindo as bênçãos da TIMI através de um presente e abrindo mais oportunidades de comunicação e cooperação para a equipa.
+
+Quanto às despesas, não se preocupem, pois reembolsarei integralmente o custo dos presentes que cumpram os requisitos da atividade! Espero que todos ajam ativamente para que mais pessoas sintam o calor da TIMI!
+
+Moura, [2026.12.23 10:31]
+[ Foto ]
+
+Moura, [2026.12.23 10:32]
+pagamento bem sucedido
+
+Ferr.:, [2026.12.23 10:32]
+Bom-dia família TIMI
+
+Ferr.:, [2026.12.23 10:33]
+[ Foto ]
+
+Ferr.:, [2026.12.23 10:33]
+[ Foto ]
+
+Jhonatan, [2026.12.23 10:43]
+entendido
+
+Mathew, [2026.12.23 10:45]
+🙏
+
+Frank, [2026.12.23 10:53]
+ola bom dia família TIMI
+
+Neuza Alexandra, [2026.12.23 10:53]
+bom dia🥰
+
+Noleto, [2026.12.23 11:31]
+Bom dia ótima quarta-feira a todos
+
+Bica, [2026.12.23 11:42]
+Bom dia malta.
+
+Inês Duarte, [2026.12.23 11:56]
+Bom dia
+
+Paula Silva, [2026.12.23 12:05]
+bom dia maltinha
+
+Lilia, [2026.12.23 12:16]
+[ Foto ]
+
+Lilia, [2026.12.23 12:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/46f8b3e8852827960dd794fec8be3e9c53e15401d6eddeeb780e50308459480c.png)
+[Contexto 2](../../assets/originals/1827d65abc84f456fb32382cb0fbaae0130f7efc0c6f867949d3295f61eb12e9.png)
+[Contexto 3](../../assets/originals/bf69dd61dbabee3e008a47919ce3896885535b882afa7572f9ca2e0371173872.png)
+[Contexto 4](../../assets/originals/fea762bef4b3f31e1e924dddb00326d4d1ebbfef48d22f43ba2392bbfed17b0b.png)
+[Contexto 5](../../assets/originals/6a329a6848b8d3818c55d1e2d7512aafbf76e41ff93b79a217004ad9f557543f.png)
+[Contexto 6](../../assets/originals/4b9001667bc4a35af497cf64664b788d5359d9ee502c301dbce97136b0ac851f.png)
+[Contexto 7](../../assets/originals/c8c0e70700f340f0c4512e65fa267c53334aa2f6b812f171e42b79d191aa61fc.png)
+[Contexto 8](../../assets/originals/fcefbb8dcb6235b62bcf40a7823822094f969e3d903dfc5c19197292a8654b46.png)
+
