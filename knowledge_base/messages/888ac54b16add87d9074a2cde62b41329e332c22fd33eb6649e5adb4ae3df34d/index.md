@@ -159,3 +159,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8e048e2fda9b81b60584c3d9ec065b6aba6431b930d684ed1e260e0d5a28fe0c.png)
 [Contexto 8](../../assets/originals/f168cc422109949e71e0e89587e18932b50e308b3f6b17e68bbcaef72a02ca42.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/6af728353f6768fecf71883fa189df877cb4cd735ece891a7546a645e5e587bc.png)
+
+```text
+Rhayssa, [2026.12.23 22:01]
+Na Avenida Paulista no Brasil isso é possível em Portugal não é fácil! 
+Para já, em Portimão, o Município multa se não tiver autorização de publicidade
+
+Nuno Ferreira TIMI, [2026.12.23 22:01]
+eu irei estar no brasil em janeiro e vou preparar ja algum terreno para entrar no mercado brasileiro
+
+Jhonatan, [2026.12.23 22:01]
+podemos conversar todos e ver as localidades
+
+Nuno Ferreira TIMI, [2026.12.23 22:01]
+vamos la a isso grupo aberto a parcerias
+
+Jhonatan, [2026.12.23 22:33]
+eu sou do porto
+
+Lopes, [2026.12.23 22:33]
+[ Foto ]
+
+Lopes, [2026.12.23 22:33]
+[ Foto ]
+
+Lopes, [2026.12.23 22:33]
+[ Foto ]
+
+Lopes, [2026.12.23 22:33]
+[ Foto ]
+
+Lopes, [2026.12.23 22:33]
+[ Foto ]
+
+Lopes, [2026.12.23 22:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f168cc422109949e71e0e89587e18932b50e308b3f6b17e68bbcaef72a02ca42.png)
+[Contexto 2](../../assets/originals/ab187131bedb81b369ca162649c62bc7ad65025b46bf18f8e193a571a2c34bdb.png)
+[Contexto 3](../../assets/originals/f5260b0add8460962314cd5e68e57f63dbf089f0af22317421255e6aafc0bf33.png)
+[Contexto 4](../../assets/originals/886a85e91882aa1f8633953029292a1672919e64824a6f1bcc7d741021886f85.png)
+[Contexto 5](../../assets/originals/97b4d9460ab84d66e163e0225b26e9dde94fc49ca9668598ef87d56558af26be.png)
+[Contexto 6](../../assets/originals/91acd04a25df72a16c311c1f9bd85aa66582fc68a020c4f6953f5cb0621c1491.png)
+[Contexto 7](../../assets/originals/271fde0103592de9203d00b3a4dc5c0a9864f6cfdc44801f3e668cdf7aa78724.png)
+[Contexto 8](../../assets/originals/6af728353f6768fecf71883fa189df877cb4cd735ece891a7546a645e5e587bc.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/d05389aea850f2e78a8fc7c8433a50bdeaa12deff9ef608e6247f25ac45a665a.png)
+
+```text
+Noleto, [2026.12.23 21:04]
+[ Vídeo ]
+
+Noleto, [2026.12.23 21:26]
+[ Foto ]
+
+Noleto, [2026.12.23 21:26]
+[ Vídeo ]
+
+Noleto, [2026.12.23 21:32]
+[ Foto ]
+
+Theodore, [2026.12.23 21:49]
+[ Foto ]
+
+Theodore, [2026.12.23 21:49]
+Membros da equipa do Alexey criaram diretamente uma rua comercial; conseguimos fazer isso?
+
+Nuno Ferreira TIMI, [2026.12.23 21:57]
+boss acho mesmo possivel eu conheci essas feirinhas no rio de janeiro e vou em janeiro fazer um levantamento de mercado
+
+Nuno Ferreira TIMI, [2026.12.23 21:57]
+e ataca lo com unhas e dentes
+
+Jhonatan, [2026.12.23 21:59]
+se nos reunirmos acredito que conseguimos sim
+
+Nuno Ferreira TIMI, [2026.12.23 22:00]
+concordo com trabalho de grupo
+
+Rhayssa, [2026.12.23 22:01]
+Na Avenida Paulista no Brasil isso é possível em Portugal não é fácil! 
+Para já, em Portimão, o Município multa se não tiver autorização de publicidade
+
+Nuno Ferreira TIMI, [2026.12.23 22:01]
+eu irei estar no brasil em janeiro e vou preparar ja algum terreno para entrar no mercado brasileiro
+
+Jhonatan, [2026.12.23 22:01]
+podemos conversar todos e ver as localidades
+
+Nuno Ferreira TIMI, [2026.12.23 22:01]
+vamos la a isso grupo aberto a parcerias
+
+Jhonatan, [2026.12.23 22:33]
+eu sou do porto
+
+Lopes, [2026.12.23 22:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6af728353f6768fecf71883fa189df877cb4cd735ece891a7546a645e5e587bc.png)
+[Contexto 2](../../assets/originals/bc57ff3055c989d0a81411bed60317af420ffc22bec8d51660da9d946d4fd5f2.png)
+[Contexto 3](../../assets/originals/fe945e0a07b3e950391e73cd9b58e05c50a18b303f7e1c7e9de12ae93b3e5138.png)
+[Contexto 4](../../assets/originals/ad20ef651a7642bdddd432240ee9b568fed1db88bb1bbfa2945e94bda64dc928.png)
+[Contexto 5](../../assets/originals/f0c3e77603bf74af51e84be44130afa7634fb961ac0c0ad799d514990e02356b.png)
+[Contexto 6](../../assets/originals/208a0cfd467a663426b111c740e9741685b72b04fe4499b101132455436fc9ee.png)
+[Contexto 7](../../assets/originals/be90d86ef61ef38128e25bec610528300e0cd159c52a8fb33bf1ac9e4d7b9269.png)
+[Contexto 8](../../assets/originals/d05389aea850f2e78a8fc7c8433a50bdeaa12deff9ef608e6247f25ac45a665a.png)
+
