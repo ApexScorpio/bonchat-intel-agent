@@ -8234,3 +8234,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/106eb97492119503c0f6457ef2d6582850abb426c31a0c7cb7fce97ed4495fc0.png)
 [Contexto 8](../../assets/originals/d0f9670a87bb10ad6b2660b77a2da96996b3a2e65c84efc7c4d939af2b45b1cc.png)
 
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/f9d8e7bfce07ce5f04aa4bc8029a9620e2d5162fe624d262ca913f1c7d335c23.png)
+
+```text
+TIMI, [2026.12.23 10:44]
+🎉🎉🎉O excelente agente Bruno, num só período da manhã, preparou chocolates de Natal e materiais de divulgação da TIMI para os membros da equipa, com os custos correspondentes suportados pelo gestor Teodoro.
+
+Um presente simples não só pode reforçar a amizade entre os membros da equipa, como também permitir que mais amigos conheçam e compreendam a TIMI.
+
+Esperamos que todos se inspirem ativamente na experiência do Bruno e comuniquem antecipadamente com o seu gestor, para que este Natal tenha mais calor, mais surpresas e também mais uma nova possibilidade! 🎁
+
+maria quintinhas, [2026.12.23 10:46]
+Amanhã é o último dia da atividade por tempo limitado, temos de agarrar a última oportunidade e dar tudo! Ao mesmo tempo, a atividade dos presentes de Natal tem de ser comunicada a cada membro, garantindo que todos compram ativamente presentes para oferecer a familiares, amigos, colegas e vizinhos. Quero que a nossa equipa seja a mais ativa e influente na entrega de presentes de Natal! O desempenho da atividade tem de disparar, e os presentes de Natal também têm de ser entregues com grande impacto!
+
+Glória, [2026.12.23 10:48]
+[ Foto ]
+
+Glória, [2026.12.23 10:48]
+[ Foto ]
+
+Ferr.:, [2026.12.23 10:53]
+[ Foto ]
+
+Ferr.:, [2026.12.23 10:53]
+[ Foto ]
+
+seven, [2026.12.23 10:53]
+Bom dia.os presentes para familia e amigos sao entre os 5 e 10 dolares.
+palavras do theodore.
+
+João Olívio, [2026.12.23 10:53]
+boa dia
+
+Almas, [2026.12.23 11:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d0f9670a87bb10ad6b2660b77a2da96996b3a2e65c84efc7c4d939af2b45b1cc.png)
+[Contexto 2](../../assets/originals/dd2c3b2223132b6a0e0b97e8da62287aff48de7e7ef7ab55d7de1d39d2d4f42e.png)
+[Contexto 3](../../assets/originals/6f2e67f94cb2f0b6476810a23a0bd6b84d4e202cdb69adb5035384dc5ff2bf7a.png)
+[Contexto 4](../../assets/originals/5ed78edeade2a8f283d1852b2f3e28764ab412a80b4fd284e82ea6547493d637.png)
+[Contexto 5](../../assets/originals/2821eff2471fa890945b10ce65a45cbf17c2253adccc847623e59b48df5dde75.png)
+[Contexto 6](../../assets/originals/b3adb13c0e7b24603a474fedfd6c226e4e13d792c833705785b9ceb55b86eb53.png)
+[Contexto 7](../../assets/originals/ea9ecceadd9496530c4d44fcfe1a564d5cdeb9339d7d33af726c58058e5ee368.png)
+[Contexto 8](../../assets/originals/f9d8e7bfce07ce5f04aa4bc8029a9620e2d5162fe624d262ca913f1c7d335c23.png)
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/f993a340426293af83c96c0762a7cc8d7c13fa3fa4b98a2115cd7ac0c6bdfe16.png)
+
+```text
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 10:40]
+🎉O Natal está a chegar. Cada parceiro pode fazer antecipadamente o levantamento dos amigos a quem pretende enviar votos de Boas Festas e solicitar ao seu gestor o custo dos presentes.
+
+💐Depois de obter a aprovação do gestor, pode comprar presentes de Natal para os amigos, e os custos correspondentes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟Vamos transmitir votos de Boas Festas com um presente caloroso, reforçar a amizade entre todos e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Avelina Cobn8, [2026.12.23 10:41]
+muito bem
+
+TIMI, [2026.12.23 10:44]
+[ Vídeo ]
+
+TIMI, [2026.12.23 10:44]
+🎉🎉🎉O excelente agente Bruno, num só período da manhã, preparou chocolates de Natal e materiais de divulgação da TIMI para os membros da equipa, com os custos correspondentes suportados pelo gestor Teodoro.
+
+Um presente simples não só pode reforçar a amizade entre os membros da equipa, como também permitir que mais amigos conheçam e compreendam a TIMI.
+
+Esperamos que todos se inspirem ativamente na experiência do Bruno e comuniquem antecipadamente com o seu gestor, para que este Natal tenha mais calor, mais surpresas e também mais uma nova possibilidade! 🎁
+
+maria quintinhas, [2026.12.23 10:46]
+Amanhã é o último dia da atividade por tempo limitado, temos de agarrar a última oportunidade e dar tudo! Ao mesmo tempo, a atividade dos presentes de Natal tem de ser comunicada a cada membro, garantindo que todos compram ativamente presentes para oferecer a familiares, amigos, colegas e vizinhos. Quero que a nossa equipa seja a mais ativa e influente na entrega de presentes de Natal! O desempenho da atividade tem de disparar, e os presentes de Natal também têm de ser entregues com grande impacto!
+
+Glória, [2026.12.23 10:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9d8e7bfce07ce5f04aa4bc8029a9620e2d5162fe624d262ca913f1c7d335c23.png)
+[Contexto 2](../../assets/originals/387e439b8487fe3db9be564b28cd987a7575851fab13d4adcff0d8948d0c26ca.png)
+[Contexto 3](../../assets/originals/c086f42093068171d7a66fd46cefcddda6faeca2247b0a5932ce76515edd753d.png)
+[Contexto 4](../../assets/originals/c71c5c06de4ecbf756a5edb450845576c3c6e3f84d0152020ebf83f83b4a04bd.png)
+[Contexto 5](../../assets/originals/662434cf624a3ac332ecdc1f5b22becbd89eaa2be06012bcec76139367ae7ced.png)
+[Contexto 6](../../assets/originals/990d37ce8be4481a7d574539503dce475ed0d9a907ddc8e5a65dbfed1d3533b1.png)
+[Contexto 7](../../assets/originals/e4334cb88b5ef670a96b3f4910459fb3eee3d84cf31bc3c4a863d6e8015a8d7a.png)
+[Contexto 8](../../assets/originals/f993a340426293af83c96c0762a7cc8d7c13fa3fa4b98a2115cd7ac0c6bdfe16.png)
+
