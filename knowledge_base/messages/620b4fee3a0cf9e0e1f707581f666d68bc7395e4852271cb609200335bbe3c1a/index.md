@@ -15077,3 +15077,71 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b25043fe00b4421802714dcce6da449553fd0d44e8f875acfa744440f512a86e.png)
 [Contexto 8](../../assets/originals/2034e5093de13df3113879d235e026e7ab8d0e7f59e5450c31efe8b23acb7ef6.png)
 
+## Bloco 272
+
+[Imagem de contexto](../../assets/originals/50e3408e66a5f52372a16dbc2c731925c702282a175c6699dee23303453aaa31.png)
+
+```text
+Simoes1974, [2026.12.23 15:05]
+[ Foto ]
+
+María, [2026.12.23 15:05]
+Os membros da equipa poderem participar juntos neste tipo de atividade não só melhora a comunicação como também torna a época festiva mais animada
+
+Simoes1974, [2026.12.23 15:05]
+[ Foto ]
+
+Simoes1974, [2026.12.23 15:05]
+[ Foto ]
+
+Simoes1974, [2026.12.23 15:05]
+[ Foto ]
+
+Simoes1974, [2026.12.23 15:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/911ba6f4c18e1c4a041cd476f2cccdfc54ffcf2f989dc30e3fa24f9cae3dcdcd.png)
+[Contexto 2](../../assets/originals/f69274734704c5c2eb4f6ad354d45096e4d7fbf2647d3526e2ef22f0307febed.png)
+[Contexto 3](../../assets/originals/e741d4a3377efc58be493db8dde444f4a49eb13c7c60c2268643fc589c877c0f.png)
+[Contexto 4](../../assets/originals/c1f9a98d5599be6135c29c1392c973bdf28068fbf161fd95baf5304811b1ba3a.png)
+[Contexto 5](../../assets/originals/c0951d33be0bd54e48746bed7b50701eb6b2ab522df61c49111b302ad6cf7134.png)
+[Contexto 6](../../assets/originals/15ef2586a19a22988ed87557273cc6c72f6e934ff7ca16883dc887ff76f10757.png)
+[Contexto 7](../../assets/originals/26de4646e18704e439a0171e55392a71d7ad5812621b616a8d9d2826d19d8647.png)
+[Contexto 8](../../assets/originals/50e3408e66a5f52372a16dbc2c731925c702282a175c6699dee23303453aaa31.png)
+
+## Bloco 273
+
+[Imagem de contexto](../../assets/originals/cecb7e7bc020b7e911601e951ce8598f66becb19cfd6085b8e7ddbe57dd5e683.png)
+
+```text
+Simoes1974, [2026.12.23 15:04]
+[ Foto ]
+
+Simoes1974, [2026.12.23 15:05]
+[ Foto ]
+
+Simoes1974, [2026.12.23 15:05]
+[ Foto ]
+
+Simoes1974, [2026.12.23 15:05]
+[ Foto ]
+
+María, [2026.12.23 15:05]
+Os membros da equipa poderem participar juntos neste tipo de atividade não só melhora a comunicação como também torna a época festiva mais animada
+
+Simoes1974, [2026.12.23 15:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a5f46e6b0ff9663ae3848fa49d6ffe0e30616a1fb3527f3716884cb128cf7c6.png)
+[Contexto 2](../../assets/originals/7c657d821936478655588d392cf8ddd7c4bc3ef8dd9d15757e5b651b5b5a49d1.png)
+[Contexto 3](../../assets/originals/4270593a74d4f41e610cbf68fd5ca11f98354dd43237c81d65a62b72bb421439.png)
+[Contexto 4](../../assets/originals/bd33f846516a4f442fe1720f0081e63fb76ea63b8ffef92559acdefc72e4bfc8.png)
+[Contexto 5](../../assets/originals/bb247335046e16ebc8ede16f4c2bf1d325e922bd5f0ee603ff07e2ba8cc854b5.png)
+[Contexto 6](../../assets/originals/6fec98580fb60d07e058d5a001fbdd35c136b214f276cea53f230c084560b638.png)
+[Contexto 7](../../assets/originals/e2cf52c40a3d2fa623c15429720f714f2d64b2c5c027cc6c6beb15703719e226.png)
+[Contexto 8](../../assets/originals/cecb7e7bc020b7e911601e951ce8598f66becb19cfd6085b8e7ddbe57dd5e683.png)
+
