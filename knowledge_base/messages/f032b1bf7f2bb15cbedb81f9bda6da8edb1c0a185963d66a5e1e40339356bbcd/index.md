@@ -1341,3 +1341,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5aa5e06f6ba1aa884fd4a5bd386559f1889bf568cb63ec9d67ca32844605cc43.png)
 [Contexto 8](../../assets/originals/b7340fe1adbceda709739fe91446fd8135168c800872efd487bd30090dbeddce.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/ab4f81c15b39bb867ad0e5c8fb5cdda4a019f704cb30a9a72ffd23fd79409d68.png)
+
+```text
+Fatima Carvalho, [2026.12.23 20:56]
+[ Foto ]
+
+Aliona, [2026.12.23 20:57]
+Estou presente
+
+Tiago, [2026.12.23 20:57]
+Todos podem candidatar-se a várias? Eu quero 40.
+
+camila, [2026.12.23 20:57]
+Boa noite
+
+Nuno Ferreira TIMI, [2026.12.23 20:57]
+❤️
+
+Odália, [2026.12.23 20:57]
+[ Foto ]
+
+Ana Petrucci, [2026.12.23 20:57]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 20:57]
+❤️
+
+Almas, [2026.12.23 20:57]
+[ Foto ]
+
+Almas, [2026.12.23 20:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d32d615c00a2c7863eed35d22d5b2b7b7c278e0a1cec1d4c93f1956a23d257ef.png)
+[Contexto 2](../../assets/originals/92049ebd9ccc74bc0f3ae9bb2ea38b68aab3181c10686bcfcd44e7253a0183a8.png)
+[Contexto 3](../../assets/originals/bab713aa110eaff956830f43ea13ab88ec950d99c5883966fffad7ec4ba372f0.png)
+[Contexto 4](../../assets/originals/f58dbe69332211b0601e5f099c4b272d985fc2e372cf564a70c369171fb60e26.png)
+[Contexto 5](../../assets/originals/9be7b06adc517e532e7802424e835f76506375e086a46aa7f19e7c2723a32712.png)
+[Contexto 6](../../assets/originals/da886dcc457b14921c4c49239b98cdbfd61c4fd9fd47a05fc1999c41d7a50409.png)
+[Contexto 7](../../assets/originals/0b79612a9e80d2362af02059015bc089c6a8fb3825bf88e44d18b4041e4c8480.png)
+[Contexto 8](../../assets/originals/ab4f81c15b39bb867ad0e5c8fb5cdda4a019f704cb30a9a72ffd23fd79409d68.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/ed6dfbd9a0d73b18ee2c7ec8edb262a14ab7f016e77a5f70f306ae0d65b04dd4.png)
+
+```text
+melo, [2026.12.23 20:55]
+[ Foto ]
+
+maria galopim, [2026.12.23 20:56]
+bom noite a todos um bom natal com saúde paz e euros
+
+Gustavo, [2026.12.23 20:56]
+Obrigado
+
+Odália, [2026.12.23 20:56]
+Comprei prendas para família e neto que vai nascer
+
+Paula, [2026.12.23 20:56]
+Feliz Natal Theodoro
+
+Paula Ferreira, [2026.12.23 20:56]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 20:56]
+[ Foto ]
+
+Aliona, [2026.12.23 20:57]
+Estou presente
+
+Tiago, [2026.12.23 20:57]
+Todos podem candidatar-se a várias? Eu quero 40.
+
+camila, [2026.12.23 20:57]
+Boa noite
+
+Nuno Ferreira TIMI, [2026.12.23 20:57]
+❤️
+
+Odália, [2026.12.23 20:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab4f81c15b39bb867ad0e5c8fb5cdda4a019f704cb30a9a72ffd23fd79409d68.png)
+[Contexto 2](../../assets/originals/c950340a8c6f021576bbfd0652844d3fec92f474af2c62f2b714542a0b59d3ab.png)
+[Contexto 3](../../assets/originals/c82b80753600e51bcaf02012d7ad51507b39f35c59b1fe25b980fcb0cbfe4211.png)
+[Contexto 4](../../assets/originals/43ba77f2609ca835e1778183eeacf43c14d6079b70e7d8be9ead26d1ecbab569.png)
+[Contexto 5](../../assets/originals/27c5dc2ab399bf46403ea1d1d6a2f0f2c37c029dfffd8a84269260eeaafc9a49.png)
+[Contexto 6](../../assets/originals/bcbcc5baaaf680f347b2f12d1d4b3707c8843d418e607fbc8882ae845e76ade2.png)
+[Contexto 7](../../assets/originals/800f4fa4d53f1aa9f5f380c1dd9324aafe8b7c20e2741e2511a744f0b709d450.png)
+[Contexto 8](../../assets/originals/ed6dfbd9a0d73b18ee2c7ec8edb262a14ab7f016e77a5f70f306ae0d65b04dd4.png)
+
