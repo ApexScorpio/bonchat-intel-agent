@@ -12293,3 +12293,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/57036f28c48e140d8c48c43b596974a36baa99ff2fad1847e8f70409f2ffbf6b.png)
 [Contexto 8](../../assets/originals/37dce7ea0f745fb9c37c6bc362234b35f65f3541a198a610d103c8c18882aaed.png)
 
+## Bloco 219
+
+[Imagem de contexto](../../assets/originals/85e7bf66310554718324a24f765e8846e5b65f6171ea6dedde5e3625e1c2e44b.png)
+
+```text
+Infinity, [2026.12.23 16:30]
+[ Foto ]
+
+Infinity, [2026.12.23 16:30]
+Por favor, todos os parceiros devem partilhar esta informação com cada membro da vossa equipa. É obrigatório participar nas reuniões importantes: ao obterem as informações mais recentes para o vosso próprio desenvolvimento, também devem levar os membros da equipa a desenvolverem-se em conjunto.
+
+mariocosta, [2026.12.23 16:31]
+[ Foto ]
+
+Sandra, [2026.12.23 16:31]
+[ Foto ]
+
+Sandra, [2026.12.23 16:31]
+presentes que o Theodore pagou
+
+Gabriele, [2026.12.23 16:31]
+[ Foto ]
+
+Almeida, [2026.12.23 16:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/37dce7ea0f745fb9c37c6bc362234b35f65f3541a198a610d103c8c18882aaed.png)
+[Contexto 2](../../assets/originals/5cc815de01ee1ecf1d7340f411532484be890f1f5231c8002e7fbc2cd96660a3.png)
+[Contexto 3](../../assets/originals/e17e34c2cfab02834f9a011d72cc8a5c1b524756aee782b3336bf5f95ad6594d.png)
+[Contexto 4](../../assets/originals/abe3c3b15cc5e87bc0b8b7883d483170bdbc98f695be585ba8f675ef8f030a1c.png)
+[Contexto 5](../../assets/originals/f6328b0140b459b44b557800eabaa02a1edfe12078c77cd9991c4fa3e643a85d.png)
+[Contexto 6](../../assets/originals/fbe48ef2ea91cc92c3c853ab906f3b69569388c72100f2bafc711c664f532eeb.png)
+[Contexto 7](../../assets/originals/8838d3f8433034dacd26743056048ad54a4697334dc07944ecf15b41ebdb7d28.png)
+[Contexto 8](../../assets/originals/85e7bf66310554718324a24f765e8846e5b65f6171ea6dedde5e3625e1c2e44b.png)
+
+## Bloco 220
+
+[Imagem de contexto](../../assets/originals/f7f7275cc28f07bbb9bfc5d308ff233c46d6e8e8c4c9ba6ceb6d3f89986d3cd5.png)
+
+```text
+steve, [2026.12.23 16:29]
+[ Foto ]
+
+Tatiane, [2026.12.23 16:29]
+[ Foto ]
+
+Amiar, [2026.12.23 16:30]
+[ Foto ]
+
+Infinity, [2026.12.23 16:30]
+[ Foto ]
+
+Infinity, [2026.12.23 16:30]
+Por favor, todos os parceiros devem partilhar esta informação com cada membro da vossa equipa. É obrigatório participar nas reuniões importantes: ao obterem as informações mais recentes para o vosso próprio desenvolvimento, também devem levar os membros da equipa a desenvolverem-se em conjunto.
+
+mariocosta, [2026.12.23 16:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85e7bf66310554718324a24f765e8846e5b65f6171ea6dedde5e3625e1c2e44b.png)
+[Contexto 2](../../assets/originals/a0073691700335389747367376c6661a62207b15e63d285eb5a5bdf74caa6b11.png)
+[Contexto 3](../../assets/originals/afc840752f3392558ad087e84f84605f5fdf9ca8970c3f41cd412c2f55a739de.png)
+[Contexto 4](../../assets/originals/cd8e6245cdc050ffaeb55541fd858776858dcbc2f3db3870bbdf022d6ac12f6c.png)
+[Contexto 5](../../assets/originals/bd552850bd26598ba082c11a7e4e370f09886f30c47ff08ea903fc933a22037a.png)
+[Contexto 6](../../assets/originals/ad48257908f3dcdeec0c9d71c398802fc4d49d115b81784818664967c4e1dd40.png)
+[Contexto 7](../../assets/originals/1619db3348172e415ac05db5dfd3f144eb9c40874ba9d82c33599b86c8a0b9c9.png)
+[Contexto 8](../../assets/originals/f7f7275cc28f07bbb9bfc5d308ff233c46d6e8e8c4c9ba6ceb6d3f89986d3cd5.png)
+
