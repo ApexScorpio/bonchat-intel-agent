@@ -17925,3 +17925,290 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/db068ca9e18d0e2ed8e4bf521cbc460796db512b63f0d2ec12de2d865a3d2835.png)
 [Contexto 8](../../assets/originals/d2acab6ad6c869687aa30ecd92ea1ef5b721960f239e4f72b758ef6eb21cb750.png)
 
+## Bloco 331
+
+[Imagem de contexto](../../assets/originals/85eee20adafdf83b305a64a1ea4899eab164dca6cd8dbfb593c6755e8ef6f29e.png)
+
+```text
+TIMI, [2026.12.23 13:04]
+Quando receberes 292 USDT, podes levar os teus familiares, 4 a 5 pessoas, a um jantar farto, certo?
+
+Ana pimpão, [2026.12.23 13:04]
+sim
+
+Iwurgue, [2026.12.23 13:04]
+sim
+
+Natalia, [2026.12.23 13:04]
+sim
+
+priscilla, [2026.12.23 13:04]
+Com certeza
+
+Alessandra Pereira, [2026.12.23 13:04]
+sim
+
+Almeida, [2026.12.23 13:04]
+sim
+
+Omar, [2026.12.23 13:04]
+Sim
+
+Edgar, [2026.12.23 13:04]
+sim certo
+
+mazoni, [2026.12.23 13:04]
+Correto 👍🏻
+
+Tortosa, [2026.12.23 13:04]
+claramente 🇪🇸💚
+
+Edu, [2026.12.23 13:04]
+certíssimo
+
+Laura, [2026.12.23 13:04]
+sim
+
+Rafaela Gonçalves, [2026.12.23 13:04]
+claro
+
+Jamily Nascimento, [2026.12.23 13:04]
+sim com certeza
+
+buba, [2026.12.23 13:04]
+sim
+
+Tiago Vila Nova, [2026.12.23 13:04]
+com certeza
+
+MJ Pires, [2026.12.23 13:04]
+certo
+
+Carla Ventura, [2026.12.23 13:05]
+Sim sim
+
+Mikael, [2026.12.23 13:05]
+sim
+
+Juvenil, [2026.12.23 13:05]
+sim
+
+Nadi 88, [2026.12.23 13:05]
+sim
+
+priscilla, [2026.12.23 13:05]
+Sim
+
+Lucas, [2026.12.23 13:05]
+sim
+
+Azorianguy, [2026.12.23 13:05]
+sim
+
+jhenifer, [2026.12.23 13:05]
+Com certeza
+
+Araújo, [2026.12.23 13:05]
+certeza
+
+Arliany, [2026.12.23 13:05]
+sim. concerteza
+
+Max, [2026.12.23 13:05]
+Com certeza
+
+Nelson Rodrigues, [2026.12.23 13:05]
+certo
+
+Maria Esteves, [2026.12.23 13:05]
+Certíssimo
+
+Santos, [2026.12.23 13:05]
+certíssimo
+
+Marianne Leal, [2026.12.23 13:05]
+Com certeza
+
+Amaral, [2026.12.23 13:05]
+sim
+
+Roseli, [2026.12.23 13:05]
+Sim
+
+Filipa, [2026.12.23 13:05]
+sim
+
+Jessica, [2026.12.23 13:05]
+sim
+
+Pedro Soares, [2026.12.23 13:05]
+[ Foto ]
+
+Infinity, [2026.12.23 13:05]
+sim
+
+Maria, [2026.12.23 13:05]
+👍
+
+conceição Portugal, [2026.12.23 13:05]
+correto
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d2acab6ad6c869687aa30ecd92ea1ef5b721960f239e4f72b758ef6eb21cb750.png)
+[Contexto 2](../../assets/originals/b4b9eb46226353e4fa7344e9d4b01e59f84cbcdd6ac1f630a30bd47dbd64e3f8.png)
+[Contexto 3](../../assets/originals/abb330b5eeeca086a9c6cb7e7aad365af4d3c2a19358c0a0a34f001f58e5f88f.png)
+[Contexto 4](../../assets/originals/b5e47b4cf927b3a25dd7bcb4c4ac35f9e09476654133f477ed859930b68c7a40.png)
+[Contexto 5](../../assets/originals/7e25554b8cc937f82cc7e725be19d0c966bfb2f12dcaf9ab5a0dc49d37080e0a.png)
+[Contexto 6](../../assets/originals/064dca4a2b77801e616090d8821541361f5148a8e56bf8604b4eb2d184c798a2.png)
+[Contexto 7](../../assets/originals/78706d140a62d96b3a1b71057847189a28ca5e5277ad2e1d9c998589f028d403.png)
+[Contexto 8](../../assets/originals/85eee20adafdf83b305a64a1ea4899eab164dca6cd8dbfb593c6755e8ef6f29e.png)
+
+## Bloco 332
+
+[Imagem de contexto](../../assets/originals/b3bb3e3480d3a12502615f8c7185f0eff4df9eceaf4099e4f45bfc7fa6a0cc3e.png)
+
+```text
+Scila, [2026.12.23 13:01]
+Sim
+
+Jessica, [2026.12.23 13:01]
+Sim
+
+Eva Horta, [2026.12.23 13:01]
+sim
+
+Jadhy, [2026.12.23 13:01]
+sim
+
+MGouveia, [2026.12.23 13:01]
+Sim
+
+macedo, [2026.12.23 13:01]
+sim
+
+Ramon sousa, [2026.12.23 13:01]
+sim
+
+Lilly, [2026.12.23 13:01]
+Ok
+
+Duda, [2026.12.23 13:01]
+sim
+
+mazoni, [2026.12.23 13:01]
+Sim
+
+Max, [2026.12.23 13:01]
+Sim
+
+Mily, [2026.12.23 13:01]
+Sim
+
+Pedro Tiago, [2026.12.23 13:01]
+sim
+
+Lucas, [2026.12.23 13:01]
+sim
+
+ANELIZA RODRIGUES, [2026.12.23 13:01]
+Sim
+
+jhenifer, [2026.12.23 13:01]
+Sim
+
+herrera, [2026.12.23 13:01]
+sim
+
+MBarber, [2026.12.23 13:01]
+Sim
+
+Garcia, [2026.12.23 13:02]
+sim
+
+Selma Paz, [2026.12.23 13:02]
+295
+
+Angie, [2026.12.23 13:02]
+Sim
+
+Braz, [2026.12.23 13:02]
+sim
+
+Pedro Soares, [2026.12.23 13:02]
+Sim
+
+Alessandra, [2026.12.23 13:02]
+sim
+
+Tortosa, [2026.12.23 13:02]
+🇪🇸💚
+
+TIMI, [2026.12.23 13:02]
+Vamos fazer uma conta:
+
+Recompensa normal de recomendação: 195 USDT
+
+Recompensa extra de 50% da campanha atual: 97,5 USDT
+
+Recompensa total durante a campanha: 292,5 USDT
+
+TIMI, [2026.12.23 13:02]
+E se conseguires recomendar com sucesso 3 parceiros T4?
+
+TIMI, [2026.12.23 13:02]
+A recompensa normal é de 585 USDT, enquanto a recompensa durante a campanha é de 877,5 USDT, uma diferença de exatamente 292,5 USDT!
+
+TIMI, [2026.12.23 13:03]
+Se agora tiveres um dispositivo T3 e quiseres ganhar 292 USDT, precisas de 22 dias úteis.
+
+TIMI, [2026.12.23 13:03]
+Se agora tiveres um dispositivo T4 e quiseres ganhar 292 USDT, precisas de 10 dias úteis.
+
+TIMI, [2026.12.23 13:04]
+Quando receberes 292 USDT, podes comprar uma boa roupa para o teu filho ou comprar-lhe uma bola de futebol de boa qualidade.
+
+TIMI, [2026.12.23 13:04]
+Quando receberes 292 USDT, podes levar os teus familiares, 4 a 5 pessoas, a um jantar farto, certo?
+
+Ana pimpão, [2026.12.23 13:04]
+sim
+
+Iwurgue, [2026.12.23 13:04]
+sim
+
+Natalia, [2026.12.23 13:04]
+sim
+
+priscilla, [2026.12.23 13:04]
+Com certeza
+
+Alessandra Pereira, [2026.12.23 13:04]
+sim
+
+Almeida, [2026.12.23 13:04]
+sim
+
+Omar, [2026.12.23 13:04]
+Sim
+
+Edgar, [2026.12.23 13:04]
+sim certo
+
+mazoni, [2026.12.23 13:04]
+Correto 👍🏻
+
+Tortosa, [2026.12.23 13:04]
+claramente 🇪🇸💚
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85eee20adafdf83b305a64a1ea4899eab164dca6cd8dbfb593c6755e8ef6f29e.png)
+[Contexto 2](../../assets/originals/b7e5e3315fd9d9f17b84e7285fd7dbde570b0a9179cd69491cc7939b320530de.png)
+[Contexto 3](../../assets/originals/f9338890a187bd7c415f599e6d923468a7638a5e43edd99576a9947d0ec9b6ec.png)
+[Contexto 4](../../assets/originals/c604a8bb3e37a9b92f4efecb9ed4819bb4569e33350e538827d4a61ec6b0309e.png)
+[Contexto 5](../../assets/originals/f5be3472e3160980585938ee85b0a42ca367e813b8104cf933bcff518f84fa0a.png)
+[Contexto 6](../../assets/originals/471c7bc78b59506c381df9c9cbda8c337707bda12f03cfd1fe9dff7fbb261c1a.png)
+[Contexto 7](../../assets/originals/90c4d7bb3821757a321dea2bdb2665a239a71ea6a35468520ce37b3df04db4c5.png)
+[Contexto 8](../../assets/originals/b3bb3e3480d3a12502615f8c7185f0eff4df9eceaf4099e4f45bfc7fa6a0cc3e.png)
+
