@@ -1,0 +1,99 @@
+{
+  "raw_text": "TIMI, [2026.12.24 00:04]\r\n[ Foto ]\r\n\r\nTIMI, [2026.12.24 00:04]\r\n🌟Boas notícias, 🌟boas notícias, 🌟boas notícias,\r\n\r\n💰Os novos parceiros só precisam de 100 dólares para experimentar durante 3 dias os rendimentos de aluguer dos equipamentos T4 de bicicletas partilhadas, ganhando 90 dólares,\r\n\r\n💰No final do período de experiência, podemos ajudar os novos amigos a levantar os fundos, 190 dólares,\r\n\r\n💰Se o novo amigo estiver disposto a juntar-se à sua equipa, pode usar estes fundos como desconto para comprar equipamento, bastando apenas pagar a diferença,\r\n\r\nPeríodo da atividade: de 24 de dezembro a 31 de janeiro.\r\n\r\nTIMI, [2026.12.24 00:04]\r\n[ Foto ]",
+  "raw_sha256": "5f6f1ca71cfb3a18cc794a9c394bec8d5c39b6411d85735595e0f85c1bf5891e",
+  "native_headers": [
+    {
+      "author": "TIMI",
+      "date": "2026-12-24",
+      "time": "00:04",
+      "offset": 0
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-24",
+      "time": "00:04",
+      "offset": 38
+    },
+    {
+      "author": "TIMI",
+      "date": "2026-12-24",
+      "time": "00:04",
+      "offset": 619
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    672,
+    619
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "TIMI-NeWs",
+  "copied_at": "2026-12-24T00:37:17.578276",
+  "clipboard_owner_pid": 32572,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 1.2700041999996756,
+      "frame_hash": "6b63bca76d659ccde020706ae29e07708e626c8c3e2aaf93bd3ee01cbb48db01"
+    },
+    {
+      "count": 3,
+      "retained_before_extension": 3,
+      "wheel_step": 600,
+      "wheel_cap": 600,
+      "advance_elapsed_seconds": 1.7215269000007538,
+      "visible_controls_before": 2,
+      "selected_visible_before": 2,
+      "frame_hash": "7eb8069734db0aceca2c8321f35436551f998b7c3ed8734405bef5301dfa2f12",
+      "continuity_kind": "retained_native_selection"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.8850673000051756,
+  "elapsed_seconds": 6.587022400002752,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      682
+    ],
+    "before_sha256": "55a110eafe51e8f9e027366b44e74135beca346fc5bbe48ef9e58f9db5021931",
+    "after_sha256": "55a110eafe51e8f9e027366b44e74135beca346fc5bbe48ef9e58f9db5021931"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "6b63bca76d659ccde020706ae29e07708e626c8c3e2aaf93bd3ee01cbb48db01",
+      "original_sha256": "9d13cae417e397dc2ce40ad0b721d1f80f4130343812404901cffb999e5c8663"
+    },
+    {
+      "frame_hash": "7eb8069734db0aceca2c8321f35436551f998b7c3ed8734405bef5301dfa2f12",
+      "original_sha256": "b72cca730eb086550a4c144112e8071cbb54fd7a0292dad413d72b37c2da9b08"
+    }
+  ],
+  "frame_hash": "7eb8069734db0aceca2c8321f35436551f998b7c3ed8734405bef5301dfa2f12",
+  "original_sha256": "b72cca730eb086550a4c144112e8071cbb54fd7a0292dad413d72b37c2da9b08",
+  "scan_key": "4626f1dc4871686e88191c932a7c307cab01a90561e42195093159ceb3129f5d",
+  "block_id": "4ab33f306c469f2f30928be01e2eb6459c6ddce185a4eeb9619e23a4b415d0cc",
+  "context_images": [
+    {
+      "frame_hash": "6b63bca76d659ccde020706ae29e07708e626c8c3e2aaf93bd3ee01cbb48db01",
+      "original_sha256": "9d13cae417e397dc2ce40ad0b721d1f80f4130343812404901cffb999e5c8663",
+      "image": "knowledge_base/assets/originals/9d13cae417e397dc2ce40ad0b721d1f80f4130343812404901cffb999e5c8663.png"
+    },
+    {
+      "frame_hash": "7eb8069734db0aceca2c8321f35436551f998b7c3ed8734405bef5301dfa2f12",
+      "original_sha256": "b72cca730eb086550a4c144112e8071cbb54fd7a0292dad413d72b37c2da9b08",
+      "image": "knowledge_base/assets/originals/b72cca730eb086550a4c144112e8071cbb54fd7a0292dad413d72b37c2da9b08.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/b72cca730eb086550a4c144112e8071cbb54fd7a0292dad413d72b37c2da9b08.png",
+  "context_image_kind": "conversation_screenshot"
+}
