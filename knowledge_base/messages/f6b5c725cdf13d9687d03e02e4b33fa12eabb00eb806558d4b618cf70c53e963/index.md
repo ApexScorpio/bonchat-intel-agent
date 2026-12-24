@@ -9706,3 +9706,204 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/602f12d0a42913237cd902e00f1294485ba5bc9a05fbf31b51cc60d053ec0103.png)
 [Contexto 8](../../assets/originals/f1c2b52ba7431aa99dad963d672bdbfb5a409f837c995cdffc9490b81f9c0e01.png)
 
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/67fefb0f5ab67e5eaee8537e10d5bfbb4bc74e9feed551ef454965d9c625768a.png)
+
+```text
+Maria Maximiano, [2026.12.23 19:30]
+Boa noite,
+
+Irlla Magalhães, [2026.12.23 19:30]
+[ Foto ]
+
+keli Benevides, [2026.12.23 19:30]
+Boa noite
+
+ana, [2026.12.23 19:31]
+boa noite
+
+Infante, [2026.12.23 19:31]
+[ Foto ]
+
+Infante, [2026.12.23 19:31]
+Boas
+
+elizangela luz, [2026.12.23 19:31]
+Falta 30 minutos para nossa reunião 🫶
+
+Andrezza Hastenreiter, [2026.12.23 19:31]
+Boa noite a todos
+
+JÚLIO TIMI, [2026.12.23 19:31]
+Olá a todos, sou o Julio
+
+Hoje ajudei com sucesso um membro da equipa a recrutar um parceiro dentro dos 15 dias para novos membros, e recebi a recompensa de apoio de 100 USDT.
+
+Obrigado ao Alexey por todo o apoio e ajuda! E cumpri o trabalho seguindo o método de acompanhamento e transmissão de conhecimentos! 💪
+
+Cristian, [2026.12.23 19:31]
+Sou Cristian e estou ha apenas um mês integrado na TIMI e ja me sinto família! sobre a gestão de James Vick consegui recrutar 2 para a TIMI e estou tentando mais 1 ate o dia 28/12! vamos juntos crescer e apoiar nosso Gestor James Vick ao prêmio de melhor gestor de 2026!
+
+Maria Joaquina, [2026.12.23 19:31]
+[ Foto ]
+
+Marta, [2026.12.23 19:31]
+Boa noite
+
+Cristian, [2026.12.23 19:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3881c958a31dade2b4180257b6789cc501f6a31a2dcae77dd807810df1d56322.png)
+[Contexto 2](../../assets/originals/2989b239d1b20c2a48b4717ee06291485238450867996794669a5b1dd17682f6.png)
+[Contexto 3](../../assets/originals/2de26078de2f85e6b14bc423f1c71dbed1371d5bd00075dc0716f5210ee119d3.png)
+[Contexto 4](../../assets/originals/60450c6242b754d4ea9c5c656055041fe39f2124540b382dcc8fcbe0aef5676c.png)
+[Contexto 5](../../assets/originals/556a1dc2ff567136b74ac6c9b69866e4b21059635e64cf2f0b6b2ca9db310865.png)
+[Contexto 6](../../assets/originals/ca91ea6b327eb0d11610d423c2e6d2bfb180162716f8b1880b9724d9de3fdae0.png)
+[Contexto 7](../../assets/originals/a1d75b1590f8a3058707675c70be1a017486faff1959dd73bdd41c702141b82b.png)
+[Contexto 8](../../assets/originals/67fefb0f5ab67e5eaee8537e10d5bfbb4bc74e9feed551ef454965d9c625768a.png)
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/131c4b41b9ee0c1c825019ac4f1b9fcf0595de1576578ac263ec745149b413ad.png)
+
+```text
+Susana leal Assistente, [2026.12.23 19:30]
+[ Foto ]
+
+Edgar, [2026.12.23 19:30]
+ou então se for erro digite em vez de copiar
+
+TIMI, [2026.12.23 19:30]
+[ Foto ]
+
+TIMI, [2026.12.23 19:30]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Mayara, [2026.12.23 19:30]
+❤️
+
+marie pierre, [2026.12.23 19:30]
+Bonsoir
+
+Maria Maximiano, [2026.12.23 19:30]
+Boa noite,
+
+Irlla Magalhães, [2026.12.23 19:30]
+[ Foto ]
+
+keli Benevides, [2026.12.23 19:30]
+Boa noite
+
+ana, [2026.12.23 19:31]
+boa noite
+
+Infante, [2026.12.23 19:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/67fefb0f5ab67e5eaee8537e10d5bfbb4bc74e9feed551ef454965d9c625768a.png)
+[Contexto 2](../../assets/originals/a48645183c92bc8c26cd9e4c26eee77c2fc72d41690c79e132c879cddc5b01a7.png)
+[Contexto 3](../../assets/originals/597dfe25d137083fe1d2236ce1d1ee89e7b0fa34a920c942b0f469d844c22135.png)
+[Contexto 4](../../assets/originals/67c8d26e723d30a1053ca30fe9733b13bcfe91cbb7141e61b35adcfa63abe1e5.png)
+[Contexto 5](../../assets/originals/54d78d713ed55410f022797edd6d15910317f8dfafb7a561bed8730d7bae39f0.png)
+[Contexto 6](../../assets/originals/41433f10dd7b29b0af11968dcda2cd0f5677d66bfc842284b18545891b11b5f9.png)
+[Contexto 7](../../assets/originals/3ae05e96fc82244805ff7e760a42b9378a755b7df27e3748ca89fb6280e7baef.png)
+[Contexto 8](../../assets/originals/131c4b41b9ee0c1c825019ac4f1b9fcf0595de1576578ac263ec745149b413ad.png)
+
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/3a222d871100c51dc665bffa0669ad6591801052548aed176637ec8d441c5663.png)
+
+```text
+Pedro Bureman, [2026.12.23 19:25]
+Olá a todos, sou o Pedro.
+
+Anteriormente, a minha equipa tinha apenas 2 membros. Hoje, consegui recrutar o terceiro membro e fui promovido a Agente Júnior S Elite.
+
+Comissão de recrutamento: 84 USDT\
+Prémio de promoção a Agente Júnior: 80 USDT\
+Prémio de S Elite Júnior: 150 USDT
+
+💰 Total de prémios recebidos: 314 USDT!
+
+Obrigado ao gerente Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+alan, [2026.12.23 19:26]
+[ Foto ]
+
+Jose Oliveira, [2026.12.23 19:26]
+Boa Tarde
+
+Francisco, [2026.12.23 19:26]
+boa noite
+
+Ana pimpão, [2026.12.23 19:26]
+Boa noite
+
+Rogério, [2026.12.23 19:26]
+boa tarde
+
+LenaMoreira, [2026.12.23 19:26]
+boa noite
+
+Bruno, [2026.12.23 19:27]
+684565
+
+Cabaça, [2026.12.23 19:27]
+boa noite
+
+Angela Sousa, [2026.12.23 19:27]
+[ Foto ]
+
+Mayara, [2026.12.23 19:28]
+boa tarde
+
+Cristian, [2026.12.23 19:28]
+Apoio a James Vick é o reconhecimento do trabalho de um gestor que conduz com atenção e motivação o sue grupo de trabalho!!!
+a Vitória será a concretização de sua capacidade de gerir a sua gestão!
+Esse apoio será sempre de coração em resposta a sua atenciosamente na resolução dos problemas e na motivação do crescimento!
+Vamos juntos a vitória!
+
+elizangela luz, [2026.12.23 19:28]
+👏👏👏👏
+
+lelê, [2026.12.23 19:29]
+o meu códico nunca dá  certo  neste horário
+
+elizangela luz, [2026.12.23 19:29]
+Se não der pra colar , digita
+
+Edgar, [2026.12.23 19:30]
+se já colocou a bike a andar na parte da manhã o da noite não funciona.
+
+Susana leal Assistente, [2026.12.23 19:30]
+[ Foto ]
+
+Edgar, [2026.12.23 19:30]
+ou então se for erro digite em vez de copiar
+
+TIMI, [2026.12.23 19:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f7fbebc0bc1e42b175ffa8b4e66f7da5ca406a8c1aef514e71a57bd3a3553e89.png)
+[Contexto 2](../../assets/originals/774cd4da66eb261283a5e81bba91fd1991c529f79ad9be62af57dea44a7047b5.png)
+[Contexto 3](../../assets/originals/040b780e5fbb59ce6a3e4a0497fee81f7cbb0a8c721004649a091f14565761ee.png)
+[Contexto 4](../../assets/originals/5dc5c9af2757a882aea7a8adf3383b543457cbaa0045135eda65b424ed4fc13e.png)
+[Contexto 5](../../assets/originals/cd5f83ab3cfd154c0192b59d256006a1240e13487eb810550ee76064ca6c796b.png)
+[Contexto 6](../../assets/originals/f3a21144502b4f813df1082a60d515f08c255148bffc582e2021890553e9f04e.png)
+[Contexto 7](../../assets/originals/bab63a7d319a14c51e54fca149aac8b196097be29305a6c8095adacdc6d359b2.png)
+[Contexto 8](../../assets/originals/3a222d871100c51dc665bffa0669ad6591801052548aed176637ec8d441c5663.png)
+
