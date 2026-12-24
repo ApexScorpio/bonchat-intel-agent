@@ -3199,3 +3199,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/19745351f4983f8a14a8dfbe8b4d268cc16552c5cb6e93009dd40f290b713996.png)
 [Contexto 8](../../assets/originals/1012207d0eeb70295f56759add472f830f6fbf208e1285a7f5079df5e5390094.png)
 
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/9a94850f1e48a8ceb2f2c2448369dd48a9f93a452e37f32ccd82574953b398cd.png)
+
+```text
+carla, [2026.12.23 19:56]
+[ Foto ]
+
+valentina, [2026.12.23 19:56]
+[ Foto ]
+
+Marco, [2026.12.23 19:56]
+És muito querida ❤️❤️❤️
+
+Elena Marjineanu, [2026.12.23 19:56]
+[ Foto ]
+
+susana, [2026.12.23 19:57]
+[ Foto ]
+
+Gicu, [2026.12.23 19:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0eb615ab9506f03dda13401e2280b1ea5134f43b9dff243c36198ae997f0ee73.png)
+[Contexto 2](../../assets/originals/164038fbba7de85d26929b3f0a9b79f09189e923a3776e7fab37e01c458c6921.png)
+[Contexto 3](../../assets/originals/85a8ce48ead6e40ad0294531c84969d71d5da8cdca88587bb4eafe7b3d1ef608.png)
+[Contexto 4](../../assets/originals/99fa692573111eccac895025b1b2e88a0c07f9b0d77ac053011a1d5644351b24.png)
+[Contexto 5](../../assets/originals/f3cef06c29ee217127136a9b058eea500725bfa76121c9c98c3afbdbc33edda3.png)
+[Contexto 6](../../assets/originals/e7bd991c52e1949f914afc7a63164bcd661e036775d0d3fca39e272d66ef5b15.png)
+[Contexto 7](../../assets/originals/8d05c72c2d627e3fc5caa9ef0ae6716461336543c95c9e36fe1a91529e72b2e1.png)
+[Contexto 8](../../assets/originals/9a94850f1e48a8ceb2f2c2448369dd48a9f93a452e37f32ccd82574953b398cd.png)
+
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/0e970848573ea43b08aa55360794524d5dcef1d9cce479d2828df8161b91cba6.png)
+
+```text
+Mariana Santos, [2026.12.23 19:53]
+[ Foto ]
+
+diego, [2026.12.23 19:53]
+presente
+
+Thiago Madeira, [2026.12.23 19:53]
+Boa noite
+
+Daisy, [2026.12.23 19:54]
+[ Foto ]
+
+Daisy, [2026.12.23 19:54]
+[ Foto ]
+
+Rafael, [2026.12.23 19:55]
+Presente
+
+Sílvia Diogo, [2026.12.23 19:55]
+a reunião é no grupo 08
+
+carla, [2026.12.23 19:56]
+[ Foto ]
+
+valentina, [2026.12.23 19:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/577a2b0371ba054be7d8def0877872c708d7f5a48d913ed22376f5a7fc00315e.png)
+[Contexto 2](../../assets/originals/d33983d05d7e56b8a0d53623517a90b8cd19a5d4251b24bec5ebae6c1065e7a7.png)
+[Contexto 3](../../assets/originals/06996d3a17362e7886d8cd855332909eddc75cfa828f0050f5eee0671f950c63.png)
+[Contexto 4](../../assets/originals/18e261db568cee59a516da7a24d5dd4a936ea8acf3b7d0bae17a3cf86634d1a0.png)
+[Contexto 5](../../assets/originals/5352d23142208ea7682068710700af8c36a70e5ed247dac550dab73b4e77527a.png)
+[Contexto 6](../../assets/originals/9f2cbc1fe68881546b0514ea79a0a4972d1f9ae55bbe508972649a9d0bf5fa13.png)
+[Contexto 7](../../assets/originals/bfc70d89b0d8001e8b404e43f9af9e0ff8299ce2dc173212b347cd9bf0a163c4.png)
+[Contexto 8](../../assets/originals/0e970848573ea43b08aa55360794524d5dcef1d9cce479d2828df8161b91cba6.png)
+
