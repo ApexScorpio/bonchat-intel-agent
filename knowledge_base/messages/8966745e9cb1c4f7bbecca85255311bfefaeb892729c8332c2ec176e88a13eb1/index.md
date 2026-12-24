@@ -1466,3 +1466,138 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/96335085dc8601d3cc2e667836083ad7cce933742b66a32a920cb288033b3219.png)
 [Contexto 8](../../assets/originals/04fa875d7e781e5502e357a50b635c72c27092f007a0ae282e3f1d9e8baa80f8.png)
 
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/0cd18b0527ce809692d7cc65e1bbe28958fd25ba9556111383c37b9caddaa06d.png)
+
+```text
+José Gonçalves, [2026.12.23 20:00]
+José Gonçalves da equipa Alexey
+
+Nobre, [2026.12.23 20:00]
+Ja Não pediram 500 mil vezes pra não dizer BOA NOITE?!?!
+
+Edgar Afonso, [2026.12.23 20:00]
+[ Foto ]
+
+Irlla Magalhães, [2026.12.23 20:00]
+[ Foto ]
+
+eduardo, [2026.12.23 20:00]
+[ Foto ]
+
+eunice, [2026.12.23 20:00]
+Boa noite
+
+Iris, [2026.12.23 20:00]
+Presente
+
+Paula Marques, [2026.12.23 20:00]
+James Vick
+
+Marilia, [2026.12.23 20:00]
+Boa noite
+
+Rhayssa, [2026.12.23 20:00]
+Oi
+
+Aylton, [2026.12.23 20:00]
+presente
+
+ACQuinaglia, [2026.12.23 20:00]
+Presente
+
+Almeida, [2026.12.23 20:00]
+Presente para reunião
+
+Manu, [2026.12.23 20:00]
+Presente
+
+Felix De Jesus Cardoso, [2026.12.23 20:00]
+Boa
+
+Péricles Ramos, [2026.12.23 20:00]
+Boa noite
+
+Irlla Magalhães, [2026.12.23 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04fa875d7e781e5502e357a50b635c72c27092f007a0ae282e3f1d9e8baa80f8.png)
+[Contexto 2](../../assets/originals/42350d3b1a25d55eaf0944529e1f090e75b92c7c0ec319dacc53d64911c95532.png)
+[Contexto 3](../../assets/originals/577a66695fda874cb2efb90d8a81f167731eacbe6cc265931dd8cf8e2f19b66e.png)
+[Contexto 4](../../assets/originals/4a81c19469e4aca304612eaba7cdf42b701b2883942acee9d98706cc0578d767.png)
+[Contexto 5](../../assets/originals/82191fac6855fbfd4d6d26674d8b750ddf595f5afe599ed7ce6ab0f7cacb2010.png)
+[Contexto 6](../../assets/originals/e5847adbee247e861b6bc2683cbb52ca89f073efc04f927725800bf19ca33d42.png)
+[Contexto 7](../../assets/originals/9dd1bf0c0c0801fcea6b52c41056ffde7d3e4dac727455d4f19bc1b5d9425c94.png)
+[Contexto 8](../../assets/originals/0cd18b0527ce809692d7cc65e1bbe28958fd25ba9556111383c37b9caddaa06d.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/1a5e4b3d20079a99588adb068b6a452bee39570b2bf02010e1af4c77640254b4.png)
+
+```text
+Lenin, [2026.12.23 20:00]
+presente
+
+carvalho, [2026.12.23 20:00]
+[ Foto ]
+
+Peixoto, [2026.12.23 20:00]
+Presente
+
+Pedro, [2026.12.23 20:00]
+Boa noite
+
+Chico, [2026.12.23 20:00]
+Boa noite
+
+Ahrens-Teixeira, [2026.12.23 20:00]
+Olá
+
+Tiago.L, [2026.12.23 20:00]
+[ Foto ]
+
+Ana Goreti, [2026.12.23 20:00]
+presente
+
+miguel, [2026.12.23 20:00]
+Boa noite
+
+silva, [2026.12.23 20:00]
+boa noite
+
+Íris Fernandes, [2026.12.23 20:00]
+[ Foto ]
+
+zero, [2026.12.23 20:00]
+obrigado
+
+carvalho, [2026.12.23 20:00]
+Presente
+
+José Gonçalves, [2026.12.23 20:00]
+José Gonçalves da equipa Alexey
+
+Nobre, [2026.12.23 20:00]
+Ja Não pediram 500 mil vezes pra não dizer BOA NOITE?!?!
+
+Edgar Afonso, [2026.12.23 20:00]
+[ Foto ]
+
+Irlla Magalhães, [2026.12.23 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0cd18b0527ce809692d7cc65e1bbe28958fd25ba9556111383c37b9caddaa06d.png)
+[Contexto 2](../../assets/originals/058a336125e02d20ced67883c254ff830533487f0c17db5358390a0028758380.png)
+[Contexto 3](../../assets/originals/a4359dcf0308f0dcac0bd6992d330946ed4d15c7ae6fea052f437083a5f8d933.png)
+[Contexto 4](../../assets/originals/264a5dfa515f4b26703f183e8b7c5971798a88d4a4ad4b44a1831bd90de404be.png)
+[Contexto 5](../../assets/originals/f6f107249c5120b0c391afd3d44366a047471380f14d0e4d00dfb08c8f6ea09f.png)
+[Contexto 6](../../assets/originals/4d530fe7e52da7103e3bd8dafb7fdc0cca39cd2aff000c4ae7cddfcfaded38f2.png)
+[Contexto 7](../../assets/originals/769e86bc66279f5d791eaf23c52e7dd33785c2695fd83ca50faa072643e95a1f.png)
+[Contexto 8](../../assets/originals/7a06eed19e89628a8706c0a2430e2cafcb20dedacff2d4b939248c54ebad05e3.png)
+[Contexto 9](../../assets/originals/1a5e4b3d20079a99588adb068b6a452bee39570b2bf02010e1af4c77640254b4.png)
+
