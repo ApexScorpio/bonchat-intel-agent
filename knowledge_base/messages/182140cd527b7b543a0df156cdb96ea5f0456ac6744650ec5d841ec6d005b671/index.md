@@ -6852,3 +6852,166 @@ Iulian ghet, [2026.12.23 19:52]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/d5e98dc006a1753a880890ff9e9de365b2c32aa2ee9deb8c012bbd92bff9ac19.png)
 
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/857703120fa11f5ac6cab401c02a20184253d799a3b78b169b4c41b0d571d61f.png)
+
+```text
+Armando, [2026.12.23 19:52]
+[ Foto ]
+
+Econgo, [2026.12.23 19:52]
+boa noite
+
+Santana, [2026.12.23 19:52]
+Boa noite
+
+Murilo Olympio, [2026.12.23 19:52]
+[ Foto ]
+
+Fabiana, [2026.12.23 19:52]
+presente
+
+Joao Pereira, [2026.12.23 19:52]
+Presente
+
+Leonardo, [2026.12.23 19:52]
+presente para reunião
+
+Irlla Magalhães, [2026.12.23 19:52]
+[ Foto ]
+
+Mikael, [2026.12.23 19:52]
+[ Foto ]
+
+Silva, [2026.12.23 19:52]
+boa noite presente
+
+Catia, [2026.12.23 19:52]
+boa noite
+
+Iulian ghet, [2026.12.23 19:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d5e98dc006a1753a880890ff9e9de365b2c32aa2ee9deb8c012bbd92bff9ac19.png)
+[Contexto 2](../../assets/originals/e26ae196cabea9ed535c216597953ba9e648aa48fd4506cdc5012c0a09e573ba.png)
+[Contexto 3](../../assets/originals/281278a7cbbc8801110efe2398a9e8e271cb927be83c0e4fe7628aa30128104f.png)
+[Contexto 4](../../assets/originals/cbf9a25d8cdd4a64af99a4d8a3573e4c6b3efb9375e7ed9c5fe736e6b3bb3c33.png)
+[Contexto 5](../../assets/originals/aa46f4e737f68c23b310949ac3471fe7931c7cf76ca2f9bfb9673fbdc3203fbd.png)
+[Contexto 6](../../assets/originals/db8102c9e5ca75a0e54068917a4235c30f4a4c363a03b7d84e009c40cd29d328.png)
+[Contexto 7](../../assets/originals/775639b1179287b9e848add0140cb3053fd885be26100a0d9ea7140e54e8af2a.png)
+[Contexto 8](../../assets/originals/857703120fa11f5ac6cab401c02a20184253d799a3b78b169b4c41b0d571d61f.png)
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/88715c373fa83514fec1b16f0f327136cdc663673b076ec62968a769dff1d4f9.png)
+
+```text
+Tamang, [2026.12.23 19:52]
+[ Foto ]
+
+Irlla Magalhães, [2026.12.23 19:52]
+[ Foto ]
+
+Eduardo, [2026.12.23 19:52]
+[ Foto ]
+
+Armando, [2026.12.23 19:52]
+[ Foto ]
+
+Econgo, [2026.12.23 19:52]
+boa noite
+
+Santana, [2026.12.23 19:52]
+Boa noite
+
+Murilo Olympio, [2026.12.23 19:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/857703120fa11f5ac6cab401c02a20184253d799a3b78b169b4c41b0d571d61f.png)
+[Contexto 2](../../assets/originals/313471412865ebea420fb8e28598da730e4e68589b0ec1ec737676dfd2457438.png)
+[Contexto 3](../../assets/originals/42af8f001307abd32da681f06855c7310328edbf31c659361ea7c98a2caf100e.png)
+[Contexto 4](../../assets/originals/1d69f6faffc91d83f02c7a0f6d5c810daec1c6ecd909b0b928b9943c54bcbe20.png)
+[Contexto 5](../../assets/originals/a38c9dc6431ba2a87da2ceaeee1ab497de3b76994fa2c47f0c3d871b176b4050.png)
+[Contexto 6](../../assets/originals/369a1eb965cc79bd78efbfdf9ad26cc2f29e3698923c9d072f0d6d1d63f6a802.png)
+[Contexto 7](../../assets/originals/58938f9a1c1d259f8ce6c80bd41ab89195e815ea3f7379541f4bb74b3b812ec7.png)
+[Contexto 8](../../assets/originals/36c417fde947bc8a3ba508292854a6092d6a135f665bfd6c5b466c94976f4e81.png)
+[Contexto 9](../../assets/originals/88715c373fa83514fec1b16f0f327136cdc663673b076ec62968a769dff1d4f9.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/bef70e0d3865beccf65a29d42b0626ebcaa865c1346afb164f9ea8e882946380.png)
+
+```text
+Simoes1974, [2026.12.23 19:52]
+[ Foto ]
+
+Mónica, [2026.12.23 19:52]
+Presente
+
+Nabiça, [2026.12.23 19:52]
+presente
+
+António, [2026.12.23 19:52]
+boa noite
+
+Pedro Esteves, [2026.12.23 19:52]
+[ Foto ]
+
+Luís Louro, [2026.12.23 19:52]
+Presente
+
+Mary, [2026.12.23 19:52]
+Boa noite
+
+djalo1, [2026.12.23 19:52]
+boa noite presente
+
+Marcelo, [2026.12.23 19:52]
+Boa noite!
+
+jose, [2026.12.23 19:52]
+presente
+
+Mr.Cavalcante, [2026.12.23 19:52]
+À espera da reunião…
+
+Polly, [2026.12.23 19:52]
+presente
+
+Gonçalves, [2026.12.23 19:52]
+boa noite
+
+Tamang, [2026.12.23 19:52]
+Presente
+
+Maria Maximiano, [2026.12.23 19:52]
+presente
+
+Charlotte, [2026.12.23 19:52]
+[ Foto ]
+
+bruxinha, [2026.12.23 19:52]
+boa noite
+
+Tamang, [2026.12.23 19:52]
+[ Foto ]
+
+Irlla Magalhães, [2026.12.23 19:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/88715c373fa83514fec1b16f0f327136cdc663673b076ec62968a769dff1d4f9.png)
+[Contexto 2](../../assets/originals/002c0fb434bba3d57b7c8ae1e398621665e06325b99a81fa14f6aab8fe999f01.png)
+[Contexto 3](../../assets/originals/0da3427dc05fa7461f740a61f3e19e2661dcd068adbb775d4b7401a5d51d7aa5.png)
+[Contexto 4](../../assets/originals/1ef99e75e2f6b222f2d2dca35198712c2107c81a16cead05ff09076263b161df.png)
+[Contexto 5](../../assets/originals/f1cca432fc4bc686c4e38c4c435c74b2d4b7ca18962683c1aa4ef54ee53aa5d0.png)
+[Contexto 6](../../assets/originals/afa056fea04251d7c59dec19f9c05e2424318ff02bcb833a90e7fd3677c232bf.png)
+[Contexto 7](../../assets/originals/95c4aad5336a8f730963caff0c53459343a935a125d1869064bcfc20e2045aa0.png)
+[Contexto 8](../../assets/originals/bef70e0d3865beccf65a29d42b0626ebcaa865c1346afb164f9ea8e882946380.png)
+
