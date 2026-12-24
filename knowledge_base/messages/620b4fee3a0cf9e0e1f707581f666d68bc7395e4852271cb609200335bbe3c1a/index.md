@@ -13071,3 +13071,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0a30bf1cfa815c2cc3693c957a499da22d1ca79943d66a959bb65b823efc388f.png)
 [Contexto 8](../../assets/originals/a74fd235ca9ba8b74381617d31cda4fa96b93e18bf55e15fe2e57ba2bba01c95.png)
 
+## Bloco 237
+
+[Imagem de contexto](../../assets/originals/bfb4bea8a217d1a98dea28f8bd0166e60f10a704654403a85978499124248fb2.png)
+
+```text
+Etélio, [2026.12.23 16:18]
+[ Foto ]
+
+Junior, [2026.12.23 16:18]
+0.04 obrigado
+
+Gilberto, [2026.12.23 16:18]
+1.4
+
+Tortosa, [2026.12.23 16:18]
+1.01 🇪🇸💚
+
+Galyna, [2026.12.23 16:18]
+[ Foto ]
+
+Etélio, [2026.12.23 16:18]
+[ Foto ]
+
+CelinaG, [2026.12.23 16:18]
+[ Foto ]
+
+M、aA, [2026.12.23 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a74fd235ca9ba8b74381617d31cda4fa96b93e18bf55e15fe2e57ba2bba01c95.png)
+[Contexto 2](../../assets/originals/9a1aa3f98117ebac2ffc67e065301d567bd57b82c8382290c29a93a873b2c779.png)
+[Contexto 3](../../assets/originals/123f9d47e4ff51dcaab19a6a05127f67145c89366e4870571076ac77340753b9.png)
+[Contexto 4](../../assets/originals/d43e7fce389c0de0fe15974c72b7c44b6e0641b7bf35306d8bfde871fc4116e2.png)
+[Contexto 5](../../assets/originals/ae8266ce26e7cd252863370f1612a06d95bf1fecda648204344f1c7e0d3eedba.png)
+[Contexto 6](../../assets/originals/8db01dde3873b4bf5e679893ffd04bf7a3c2992067ae2c0f86a71b52b8dc434f.png)
+[Contexto 7](../../assets/originals/e12698c373d32031268c94ee93c643d27c5c0a1b34f20ae982514bb65ca5b701.png)
+[Contexto 8](../../assets/originals/bfb4bea8a217d1a98dea28f8bd0166e60f10a704654403a85978499124248fb2.png)
+
+## Bloco 238
+
+[Imagem de contexto](../../assets/originals/1943d2eeff3c468387071f593106ecf5634eff6705e070fdc47ca9baa4284ea8.png)
+
+```text
+Infinity, [2026.12.23 16:18]
+[ Foto ]
+
+juh, [2026.12.23 16:18]
+1,56 obrigada
+
+Mayeuris, [2026.12.23 16:18]
+[ Foto ]
+
+wesley, [2026.12.23 16:18]
+51
+
+Etélio, [2026.12.23 16:18]
+Ajudei um amigo a comprar o equipamento T4 para se juntar à TIMI e tornar-se parceiro TIMI, e também recebi uma recompensa de comissão de 50%.
+
+Marcela, [2026.12.23 16:18]
+0.62 valeu timi
+
+Duda, [2026.12.23 16:18]
+1.5
+
+Ana pimpão, [2026.12.23 16:18]
+0.38
+
+Etélio, [2026.12.23 16:18]
+[ Foto ]
+
+Junior, [2026.12.23 16:18]
+0.04 obrigado
+
+Gilberto, [2026.12.23 16:18]
+1.4
+
+Tortosa, [2026.12.23 16:18]
+1.01 🇪🇸💚
+
+Galyna, [2026.12.23 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bfb4bea8a217d1a98dea28f8bd0166e60f10a704654403a85978499124248fb2.png)
+[Contexto 2](../../assets/originals/a91c61dbba60178c5f164fe30176438e55d3f12c9fa62c7158a40d362663c08d.png)
+[Contexto 3](../../assets/originals/4a53c1632394d9bd375545d8364eb8db24fbe0fb4d266f3381af5e5377e9b9ba.png)
+[Contexto 4](../../assets/originals/8ce6beb3ab37f25e12e082c23a65d6a472f9ba7ea841c0f59e34960a87568820.png)
+[Contexto 5](../../assets/originals/42b96f35918ce1b1751990b0edb8de846eb188611469e0a5db5be497c894ac88.png)
+[Contexto 6](../../assets/originals/74d4d1bbd67a436c177059237c8f51739dbfd4811248f74bf71cfd05930bc5bb.png)
+[Contexto 7](../../assets/originals/d8be6b8960a5ecf2eb1992d6342a29481505750604ce9ae84481e8e1ecf4f842.png)
+[Contexto 8](../../assets/originals/1943d2eeff3c468387071f593106ecf5634eff6705e070fdc47ca9baa4284ea8.png)
+
+## Bloco 239
+
+[Imagem de contexto](../../assets/originals/88f6acecda2c2e18de69e6f7401f08af33e7377f6860330e5fa12850678ae283.png)
+
+```text
+Lucia, [2026.12.23 16:18]
+1,03 
+Obrigada TIMI
+
+Rozelia, [2026.12.23 16:18]
+[ Foto ]
+
+Francisco, [2026.12.23 16:18]
+[ Foto ]
+
+Hernani, [2026.12.23 16:18]
+0,37
+
+Infinity, [2026.12.23 16:18]
+[ Foto ]
+
+juh, [2026.12.23 16:18]
+1,56 obrigada
+
+Mayeuris, [2026.12.23 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1943d2eeff3c468387071f593106ecf5634eff6705e070fdc47ca9baa4284ea8.png)
+[Contexto 2](../../assets/originals/3a6ccb6f3570a43a12516a42b928969d4098f63bfb3d9488a31a3b765314df4d.png)
+[Contexto 3](../../assets/originals/a3d424999705f02201417361cbf62c535cc1ad4a7ad672f1b217ec48a533d5b5.png)
+[Contexto 4](../../assets/originals/e4efd721e4e6fdf9c8923966f0ed6f6e4d94c007b4efb8ebb7d61508b72df7fa.png)
+[Contexto 5](../../assets/originals/e9577479c7e64dfb9f960678090769da1e90691a8e71018fecfc4eb8d56de25b.png)
+[Contexto 6](../../assets/originals/122d30ab3923ac3d7352da8f02ed56d14dabca42c5c9ad767c5a5e52a66cb0fb.png)
+[Contexto 7](../../assets/originals/9182fff1d49d43df03a94c386d827ea9dc51d614ae96ee06e1598ab14b7289ea.png)
+[Contexto 8](../../assets/originals/88f6acecda2c2e18de69e6f7401f08af33e7377f6860330e5fa12850678ae283.png)
+
