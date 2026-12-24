@@ -1884,3 +1884,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/af7e3fc67f209265b398d3f4ce3b99442fdffce2f0159386d85cd96deea65735.png)
 [Contexto 8](../../assets/originals/6c5cc50d910da0e57d8283a0fb8dc5880ad4ed4dc1ab65d119fe008bbd11e12a.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/819afe872a59a86abd5312defb26f8483100b94de83a2d93e96e0afb6d0182fe.png)
+
+```text
+Cido, [2026.12.23 20:48]
+[ Foto ]
+
+JSoares, [2026.12.23 20:48]
+Bom Natal para todos e vossos Familiares
+
+Jenneffer Araujo, [2026.12.23 20:48]
+Feliz natal 🎄
+
+Cido, [2026.12.23 20:48]
+[ Foto ]
+
+JSoares, [2026.12.23 20:48]
+[ Foto ]
+
+Odália, [2026.12.23 20:49]
+Feliz natal a todos família timi
+
+Angela Sousa, [2026.12.23 20:49]
+[ Foto ]
+
+Angela Sousa, [2026.12.23 20:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fccce723862cc677be3f291b122a51c8bb853818ef0df11c837ca70226040d9a.png)
+[Contexto 2](../../assets/originals/2ec78e87b724d363410233b957c6210e66678e51da64a6fdfce5a4d73cb68258.png)
+[Contexto 3](../../assets/originals/74227e538ca514575a4e6b2f00d0883ea731d2f9b19a8534049779b0b27fcfb7.png)
+[Contexto 4](../../assets/originals/0daf4897819d4b99e40e1da8246e4188783fb6da881100c732ec5a2e2f442bc5.png)
+[Contexto 5](../../assets/originals/877cd9504b78d4ef02ab208f77a090115b4579207a9cfe03034058da1898b64b.png)
+[Contexto 6](../../assets/originals/06250ea8ce54925b42fba192f41472af76723fd49e209dd2be9f5df3c913f1de.png)
+[Contexto 7](../../assets/originals/86e10b63a716627ee762c63b7d83d7db301a81a8b08fd98bae0bfb0a5fded78b.png)
+[Contexto 8](../../assets/originals/819afe872a59a86abd5312defb26f8483100b94de83a2d93e96e0afb6d0182fe.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/dc0b8e2a020727bd7e7f373aac5ca8146c756b385c6c74575cc0dbe911a9a22d.png)
+
+```text
+Cido, [2026.12.23 20:48]
+[ Foto ]
+
+Leonor, [2026.12.23 20:48]
+Tens razão! Às vezes uma caixa de chocolates, um cartão, já conseguem trazer um ótimo estado de espírito a alguém.
+
+Aliona, [2026.12.23 20:48]
+Obrigada Jonathan, Feliz Natal pára todos
+
+Odália, [2026.12.23 20:48]
+847584
+
+olga pitel, [2026.12.23 20:48]
+Feliz Natal a todos 🌲💫
+
+Ana Petrucci, [2026.12.23 20:48]
+[ Foto ]
+
+Igor, [2026.12.23 20:48]
+Obrigada Jonathan, Feliz Natal pára todos
+
+Cido, [2026.12.23 20:48]
+[ Foto ]
+
+JSoares, [2026.12.23 20:48]
+Bom Natal para todos e vossos Familiares
+
+Jenneffer Araujo, [2026.12.23 20:48]
+Feliz natal 🎄
+
+Cido, [2026.12.23 20:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/819afe872a59a86abd5312defb26f8483100b94de83a2d93e96e0afb6d0182fe.png)
+[Contexto 2](../../assets/originals/72da7dde88770a41bb55c7c57cf7c4c33e7ac792c0535d0cd3ac786c2bf975b4.png)
+[Contexto 3](../../assets/originals/2de3699c1fbb68b58bb0cc9c06115aa2823a32fff12c2988f8367ae4a82632be.png)
+[Contexto 4](../../assets/originals/053f6bc9fbc533d37bd3efdd9c8f3998e0d7279f0c2ac5bc6591c1db15e222c4.png)
+[Contexto 5](../../assets/originals/fe8bd2e7b876aaed6d5bce59fd7c149eee0f72df8a3ef555487e2b0bb7d6e8e5.png)
+[Contexto 6](../../assets/originals/dc472c490a3aa0e8d2411bcbeb71bbac454a1b9cc798692f1e4edd2c72f11285.png)
+[Contexto 7](../../assets/originals/c162a7564e328f8d24f53c114188d9bbb716afc451330a128c2859b9995a2892.png)
+[Contexto 8](../../assets/originals/dc0b8e2a020727bd7e7f373aac5ca8146c756b385c6c74575cc0dbe911a9a22d.png)
+
