@@ -7097,3 +7097,145 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/87545d0481d7d4c75156ec433f56046ab494525b894f2a5e3d58f47d8148382c.png)
 [Contexto 8](../../assets/originals/c3d34382cae8ca66e9d933f10a13ee17d332910ab306192a7e0ae58d2c748762.png)
 
+## Bloco 134
+
+[Imagem de contexto](../../assets/originals/5d8238178bcfc11f6c2dbe19eb860bcbf4b1f56be332fbf1f64b885e55c2429a.png)
+
+```text
+Ferr.:, [2026.12.23 11:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 11:58]
+[ Foto ]
+
+TIMI, [2026.12.23 12:00]
+[ Foto ]
+
+TIMI, [2026.12.23 12:00]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 12 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+correia, [2026.12.23 12:02]
+[ Foto ]
+
+correia, [2026.12.23 12:02]
+Primeiro levantamento feito obrigado Timi
+
+Costa, [2026.12.23 12:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c3d34382cae8ca66e9d933f10a13ee17d332910ab306192a7e0ae58d2c748762.png)
+[Contexto 2](../../assets/originals/a050e7ac17b5cf6e180772667ca4824ae45234bf180f0a8fe8cf5bb8b12c0059.png)
+[Contexto 3](../../assets/originals/02ccb6570e9b24534eb9275c105b471c49c9fae7fbb92bf641a3685f9afedfe9.png)
+[Contexto 4](../../assets/originals/003c9d7300b358e2f1ec5a64543d68038c6f758c650571f49d45360f262e5090.png)
+[Contexto 5](../../assets/originals/5b3f5f3d4da6e6009e0097f65eebe365e48874529b7f021232c9877bb40435c2.png)
+[Contexto 6](../../assets/originals/8b8c38352d18c360063a6107bc261e93c307e07adda9d4b381aff50138346d9d.png)
+[Contexto 7](../../assets/originals/9d381d4f7e7170c6247dd0a55600faa4492bf07dba815117c9e46216f78b2e29.png)
+[Contexto 8](../../assets/originals/5d8238178bcfc11f6c2dbe19eb860bcbf4b1f56be332fbf1f64b885e55c2429a.png)
+
+## Bloco 135
+
+[Imagem de contexto](../../assets/originals/db21e2d32fa93773f0823a10a66f64872382b38f52def7a2ccc6b1001b12e256.png)
+
+```text
+Alyssa, [2026.12.23 11:45]
+[ Foto ]
+
+Alyssa, [2026.12.23 11:45]
+[ Foto ]
+
+Alyssa, [2026.12.23 11:47]
+O meu amigo concluiu a compra do dispositivo T4 e vai usufruir de 5 dias de rendimentos do dispositivo T5. Que bom!
+
+Alyssa, [2026.12.23 11:51]
+[ Foto ]
+
+Alyssa, [2026.12.23 11:51]
+Olá a todos sou a Alyssa acabei de convidar 1 amigo para se juntar ao TIMI
+
+Nível de adesão do novo membro 1300 USDT T4
+Comissão de recrutamento obtida desta vez 195 USDT
+Recompensa de 50% pela comissão de convite 97,5 USDT
+Rendimento de hoje até agora 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5 63 × 5 = 315 USDT
+
+Agradeço ao meu gestor pela ajuda e também agradeço à empresa TIMI
+
+João silva, [2026.12.23 11:52]
+bom dia
+
+Junior Almeida, [2026.12.23 11:55]
+Pessoal, criei esse canal no YouTube para postar coisas relevantes sobre a TIMI
+Quem puder, entra comenta, curta e se inscreva no canal! Quanto mais ações fizermos mais a TIMI será enviado para novas pessoas e com isso teremos melhores resultados
+
+https://youtube.com/shorts/wjFmc1387T0?si=siObK6abtHL1-JA0
+
+Ferr.:, [2026.12.23 11:55]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 11:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/49812eae5f1cc8ff20f76b8965ae7ca1025386eccc1492cc604ba64a0aee8f1a.png)
+[Contexto 2](../../assets/originals/b0c928218fc181037954576613eeae1447b1fd4278e20d1b76d392e665e552e9.png)
+[Contexto 3](../../assets/originals/9515807333cd865007e7cfeb742ecec267674afee8eb6eb48a7f4ffb71d63536.png)
+[Contexto 4](../../assets/originals/40c5d2646b995ab112fcca338028d4029f42dfa2a981c5ec94c003c434de208b.png)
+[Contexto 5](../../assets/originals/24c992687ac678ac45e2c4513c4b863780b24477175e1b43e548ee0631be413d.png)
+[Contexto 6](../../assets/originals/70aa1673143659d1465abb708331c6c5d29c7112adc763ddeb05e296c20874cf.png)
+[Contexto 7](../../assets/originals/5bab76c5eed4db80b23bb325639d4dbcad00e7576616d433749f91e765a88535.png)
+[Contexto 8](../../assets/originals/51e6ef76bb1bc90a4f57d8dd6a35ff0631043b98f1b7e386b3f0dc7e204d1370.png)
+[Contexto 9](../../assets/originals/db21e2d32fa93773f0823a10a66f64872382b38f52def7a2ccc6b1001b12e256.png)
+
+## Bloco 136
+
+[Imagem de contexto](../../assets/originals/e0d0bcbfbcf992b96bab65ef9bb5b8e3a2bf702c544b1cea2a59395541ef7b0e.png)
+
+```text
+Sílvia Diogo, [2026.12.23 11:35]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:35]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Miguel Libanio, [2026.12.23 11:41]
+Amanhã é o último dia da atividade por tempo limitado, temos de agarrar a última oportunidade e dar tudo! Ao mesmo tempo, a atividade dos presentes de Natal tem de ser comunicada a cada membro, garantindo que todos compram ativamente presentes para oferecer a familiares, amigos, colegas e vizinhos. Quero que a nossa equipa seja a mais ativa e influente na entrega de presentes de Natal! O desempenho da atividade tem de disparar, e os presentes de Natal também têm de ser entregues com grande impacto!
+
+Ferr.:, [2026.12.23 11:44]
+[ Foto ]
+
+Alyssa, [2026.12.23 11:45]
+[ Foto ]
+
+Alyssa, [2026.12.23 11:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db21e2d32fa93773f0823a10a66f64872382b38f52def7a2ccc6b1001b12e256.png)
+[Contexto 2](../../assets/originals/d7b4f2b33085a74ddeec9eee6e85e0e5e1fe71b0255b89e5d4b4d246fe8de4e5.png)
+[Contexto 3](../../assets/originals/ca6aebe24220dba9021db4b6cfbb97c3f26edef99fd1f3bcf545ef576267025b.png)
+[Contexto 4](../../assets/originals/b82374dab86e4897f93494e5c16fe8decaf9143f9d5dfe2a5039d2b05460b428.png)
+[Contexto 5](../../assets/originals/b4610a0d9f7cbf0d6d34902854a0ce79f03191c10c92c2e25b72fed7495299f7.png)
+[Contexto 6](../../assets/originals/63072c8e249f5db39efa9894941c353d0f7a9337682f64d6857feae129ff0718.png)
+[Contexto 7](../../assets/originals/e590a32ed1b9a2521e7caa7aac4cd79b1b6eb2042e9e1c5eb71ae374066eb0f9.png)
+[Contexto 8](../../assets/originals/e0d0bcbfbcf992b96bab65ef9bb5b8e3a2bf702c544b1cea2a59395541ef7b0e.png)
+
