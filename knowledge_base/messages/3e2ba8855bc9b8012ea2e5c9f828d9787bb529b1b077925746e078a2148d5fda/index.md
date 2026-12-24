@@ -7239,3 +7239,192 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e590a32ed1b9a2521e7caa7aac4cd79b1b6eb2042e9e1c5eb71ae374066eb0f9.png)
 [Contexto 8](../../assets/originals/e0d0bcbfbcf992b96bab65ef9bb5b8e3a2bf702c544b1cea2a59395541ef7b0e.png)
 
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/50bd13c71502585c4486b7166fae87dcde0ae9483a086c9ed4ca55ae2802bdd3.png)
+
+```text
+Sara, [2026.12.23 11:30]
+[ Foto ]
+
+Ailine, [2026.12.23 11:33]
+bom dia
+
+Sílvia Diogo, [2026.12.23 11:35]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+Sílvia Diogo, [2026.12.23 11:35]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:35]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:35]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Miguel Libanio, [2026.12.23 11:41]
+Amanhã é o último dia da atividade por tempo limitado, temos de agarrar a última oportunidade e dar tudo! Ao mesmo tempo, a atividade dos presentes de Natal tem de ser comunicada a cada membro, garantindo que todos compram ativamente presentes para oferecer a familiares, amigos, colegas e vizinhos. Quero que a nossa equipa seja a mais ativa e influente na entrega de presentes de Natal! O desempenho da atividade tem de disparar, e os presentes de Natal também têm de ser entregues com grande impacto!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e0d0bcbfbcf992b96bab65ef9bb5b8e3a2bf702c544b1cea2a59395541ef7b0e.png)
+[Contexto 2](../../assets/originals/7e0e931a057fbec7764cb2be0ece95bce5e89ecce1cd2a0f82da7ce83d92e441.png)
+[Contexto 3](../../assets/originals/2cede654f8b82bcc859706404758a1851f7546130ae6b8a319c372f298d864f2.png)
+[Contexto 4](../../assets/originals/2e3a971129591cb834a1a5adcda21541bec42dbeca21a84d64bbbfaa1cabd466.png)
+[Contexto 5](../../assets/originals/df9930386336714bfae8c5c5f23f5994a13fa577527bb8bd2ccefd6fedc1e5a6.png)
+[Contexto 6](../../assets/originals/e277bbdf3cd4687db52107394e1cf10baee2cf3e6d8e59cd82ef3c56c9c33e3b.png)
+[Contexto 7](../../assets/originals/44e044854133824fb2c97029dd527893a09965dbcae332e4ac1b4a585f5c5d96.png)
+[Contexto 8](../../assets/originals/50bd13c71502585c4486b7166fae87dcde0ae9483a086c9ed4ca55ae2802bdd3.png)
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/17bb4141c748b731c00b7e8c52c2459795c8ca7d486d5641d4a12138a3cf72b8.png)
+
+```text
+Sílvia Diogo, [2026.12.23 11:24]
+As recompensas para esta iniciativa de recrutamento são as seguintes:
+
+Recrutamento de um dispositivo T3: 56 + 28 = 84 USDT
+
+Recrutamento de um dispositivo T4: 195 + 97,5 = 292,5 USDT
+
+Recrutamento de um dispositivo T5: 405 + 202,5=607,5 USDT
+
+Por favor, apresente uma visão geral objetiva das diferentes categorias de dispositivos, tendo em conta a sua própria situação e as necessidades específicas da outra parte, assegurando que esta está plenamente informada antes de decidir, por conta própria, se deseja participar.
+
+Sílvia Diogo, [2026.12.23 11:24]
+Além disso, ao aderir à TIMI, os novos membros podem usufruir de um período de teste gratuito de equipamentos de categoria superior, dependendo da categoria do equipamento que alugarem:
+
+Ao alugar um equipamento T3, recebe um período de teste gratuito de 3 dias de um equipamento T4.
+
+Ao alugar um equipamento T4, recebe um período de teste gratuito de 5 dias de um equipamento T5.
+
+Ao alugar um equipamento T5, recebe um período de teste gratuito de 7 dias de um equipamento T6.
+
+Carlos H Seixas, [2026.12.23 11:25]
+Bom Dia
+
+Ferr.:, [2026.12.23 11:26]
+[ Foto ]
+
+Ferr.:, [2026.12.23 11:26]
+[ Foto ]
+
+alicealvescosta1010@gmail.com, [2026.12.23 11:28]
+Bom dia
+
+Mih, [2026.12.23 11:30]
+Bom diaaa
+
+Sara, [2026.12.23 11:30]
+[ Foto ]
+
+Ailine, [2026.12.23 11:33]
+bom dia
+
+Sílvia Diogo, [2026.12.23 11:35]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1e7fafd8af6aeb87749798cb2c575dbdb4d18f1dbd4456701120e9cff396852e.png)
+[Contexto 2](../../assets/originals/871ec70314c40327f9f75df7d72d27cb894c8cd41e1f78d84bf0fb208203ed45.png)
+[Contexto 3](../../assets/originals/ab099e4a6108b546a2441076af64d825129b403041902e467c762c3ca2d0a6b1.png)
+[Contexto 4](../../assets/originals/3a831d53eaccb8bfadcd517bb00225c357c5cfa4676abdec899320352fc0ec24.png)
+[Contexto 5](../../assets/originals/e0a22056a24e80354ecdd65e39c7229a5bf53742186208c32fd4d4890f004336.png)
+[Contexto 6](../../assets/originals/6b3c5808cec96c1adca7412400f5366077ea2f72eda51d22e5af86b6044b308c.png)
+[Contexto 7](../../assets/originals/56045190e8fe859447776bb78105e71179101a6c0c6ff22059c39e48914c1cd2.png)
+[Contexto 8](../../assets/originals/17bb4141c748b731c00b7e8c52c2459795c8ca7d486d5641d4a12138a3cf72b8.png)
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/372ae3ae70fcf102b7d0985b24fcb90ec1779ddc34fd3fbffdb16bc4a5938f95.png)
+
+```text
+Patrícia, [2026.12.23 11:23]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.23 11:23]
+📢📢Caros parceiros, atenção:
+
+Muitos parceiros relataram que o grupo está cheio de simples mensagens de saudação, o que faz com que não consigam ver as informações importantes;
+
+📢Por isso, pedimos que transmitam esta informação uns aos outros:
+
+❌É estritamente proibido enviar no grupo: Bom dia. Boa tarde. Boa noite.
+
+Agradecemos a colaboração de todos.
+
+Sílvia Diogo, [2026.12.23 11:23]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:24]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 11:24]
+Hoje é o último dia do evento de recompensas bónus desta campanha de recrutamento; não deixe de acompanhar o horário do evento e aproveite ao máximo o tempo que lhe resta.
+
+Sílvia Diogo, [2026.12.23 11:24]
+Se conhece alguém que possa ter interesse no TIMI, sinta-se à vontade para apresentar o nosso modelo de parceria e as diretrizes pertinentes, para que essa pessoa possa compreender de forma abrangente as oportunidades disponíveis. Além disso, os parceiros que cumpram os critérios da campanha poderão também ser elegíveis para recompensas adicionais por referência.
+
+Sílvia Diogo, [2026.12.23 11:24]
+As recompensas para esta iniciativa de recrutamento são as seguintes:
+
+Recrutamento de um dispositivo T3: 56 + 28 = 84 USDT
+
+Recrutamento de um dispositivo T4: 195 + 97,5 = 292,5 USDT
+
+Recrutamento de um dispositivo T5: 405 + 202,5=607,5 USDT
+
+Por favor, apresente uma visão geral objetiva das diferentes categorias de dispositivos, tendo em conta a sua própria situação e as necessidades específicas da outra parte, assegurando que esta está plenamente informada antes de decidir, por conta própria, se deseja participar.
+
+Sílvia Diogo, [2026.12.23 11:24]
+Além disso, ao aderir à TIMI, os novos membros podem usufruir de um período de teste gratuito de equipamentos de categoria superior, dependendo da categoria do equipamento que alugarem:
+
+Ao alugar um equipamento T3, recebe um período de teste gratuito de 3 dias de um equipamento T4.
+
+Ao alugar um equipamento T4, recebe um período de teste gratuito de 5 dias de um equipamento T5.
+
+Ao alugar um equipamento T5, recebe um período de teste gratuito de 7 dias de um equipamento T6.
+
+Carlos H Seixas, [2026.12.23 11:25]
+Bom Dia
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/604d1c339666205908bbe7681edd573dc354c8c596a6f985862df88eca6579db.png)
+[Contexto 2](../../assets/originals/19f9f4d3a41ce954a01ef97b3c3f64eb58eef14a21e6b4afc391ac290f4ff313.png)
+[Contexto 3](../../assets/originals/fa6f5fc1f87621d4f92713c0bc3bfd575960e4f903232019ff49a78287db35db.png)
+[Contexto 4](../../assets/originals/615155cfba917bbf13c497b80694f46c6e73161322bcd389eda086f5d5c25f9d.png)
+[Contexto 5](../../assets/originals/87eecd6994facd23d2ab8288a6cc07913f2ddb32b31f486389b1687556fc8091.png)
+[Contexto 6](../../assets/originals/ef616f18e70b4a5973628b348289d0ba53d91dbb6b4bb9729343dec8997b6ebf.png)
+[Contexto 7](../../assets/originals/59bf1902d3123759f9282b8f093be495c7c7c5690ab9e3a120b88f42729be363.png)
+[Contexto 8](../../assets/originals/4adbafa87f84dc90e847d16df5be14fdd98d929c3ea8e3dd0bf2043c0168fa88.png)
+[Contexto 9](../../assets/originals/372ae3ae70fcf102b7d0985b24fcb90ec1779ddc34fd3fbffdb16bc4a5938f95.png)
+
