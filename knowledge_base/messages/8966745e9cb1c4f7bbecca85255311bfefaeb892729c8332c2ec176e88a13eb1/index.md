@@ -1859,3 +1859,267 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/92a7ab70d18b535eb2580d1f96fe48090a3f4063b5b49be27908d3453291570a.png)
 [Contexto 8](../../assets/originals/27874ad1107a0f4edba19f4cb3e4e28a24ddc89d7e2c87fafdcc259f6760f460.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/ff9026236c457597c0ee6c7c361b6e6e39be0714e697050880fbf5486be85bad.png)
+
+```text
+Teresa Garrido, [2026.12.23 19:59]
+Boa noite
+
+Manuel Silva, [2026.12.23 19:59]
+boa noite
+
+Balde, [2026.12.23 19:59]
+Boas
+
+Flávia, [2026.12.23 19:59]
+Alexey
+
+Hercília, [2026.12.23 19:59]
+presente
+
+dania maia, [2026.12.23 19:59]
+Olá na  boa noite
+
+Carvalho etc, [2026.12.23 19:59]
+Boas
+
+Wagner, [2026.12.23 19:59]
+[ Foto ]
+
+Fsantos, [2026.12.23 20:00]
+boa noite
+
+Regina, [2026.12.23 20:00]
+James Vick team
+
+Alberto, [2026.12.23 20:00]
+[ Foto ]
+
+Paula Marques, [2026.12.23 20:00]
+James Vick
+
+Humberto Apolinario, [2026.12.23 20:00]
+boa noite
+
+Sandra, [2026.12.23 20:00]
+presente
+
+Ferreira, [2026.12.23 20:00]
+presente
+
+buba, [2026.12.23 20:00]
+time alexey
+
+Jessica, [2026.12.23 20:00]
+parem de dizer ,Boa noite pá, vcs também irrrrita
+
+caique, [2026.12.23 20:00]
+[ Foto ]
+
+Gscholz, [2026.12.23 20:00]
+presente para reunião
+
+caique, [2026.12.23 20:00]
+[ Foto ]
+
+jessica, [2026.12.23 20:00]
+boa noite...presznte
+
+Arsénia Brandão, [2026.12.23 20:00]
+🤚🤚
+
+lucila dos satos, [2026.12.23 20:00]
+Presente
+
+Balde, [2026.12.23 20:00]
+Boa noite
+
+Jeferson, [2026.12.23 20:00]
+boa noite
+
+Mikael, [2026.12.23 20:00]
+[ Foto ]
+
+Rafael, [2026.12.23 20:00]
+Boa noite
+
+Mikael, [2026.12.23 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/333c9edd3b64b5782206ac6b4505275429d467f46faad499f2ba4ed3d4ad30d9.png)
+[Contexto 2](../../assets/originals/7b6c55b70358163240a47a4f05476b8b2dea75ab3eabc103028f6621704f39fa.png)
+[Contexto 3](../../assets/originals/7b5eea20583d8d8bb65610fbe18bebacfdfd15be510106b0f4eaca221f38e9b0.png)
+[Contexto 4](../../assets/originals/eb13ca00a56eb7c2421d50820bf0b4a7ac6edfcfe10737a6873d5bfdd692f322.png)
+[Contexto 5](../../assets/originals/53b238cf940b4afbc5b365eee9f9ced4368b9e08d8af3e9f775eb0acb4ead9a2.png)
+[Contexto 6](../../assets/originals/213e44fbac4cb016caee134b8901baf056d2ae216af708ee9120f4a742f8c160.png)
+[Contexto 7](../../assets/originals/95e5d6c4384a9e5c67530716786e2fd763f85523b6a5a3834168050e73dfce06.png)
+[Contexto 8](../../assets/originals/ff9026236c457597c0ee6c7c361b6e6e39be0714e697050880fbf5486be85bad.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/c74497f0e0f10be9a7b072cd8c0294e8d8b8abe15242294703ba986f80691cb7.png)
+
+```text
+Fredgomes, [2026.12.23 19:59]
+[ Foto ]
+
+Paula Marques, [2026.12.23 19:59]
+James Vick
+
+Ana, [2026.12.23 19:59]
+Presente
+
+Bruno, [2026.12.23 19:59]
+[ Foto ]
+
+Ribeiro, [2026.12.23 19:59]
+Boa tarde,presente para reunião.
+
+Charlotte, [2026.12.23 19:59]
+pourquoi personne ne leur dit rien ! on devrait les pénalisés ! on nous fait écrire le règlement à la main quand on loupe une réunion. mais aller contre une règle de TIMI et encombrer le chat pour rien non !
+
+miguel silva, [2026.12.23 19:59]
+boa noite
+
+xandim, [2026.12.23 19:59]
+Boa noite
+
+RPM, [2026.12.23 19:59]
+Presente
+
+FerMatos, [2026.12.23 19:59]
+Como vêem o meu Pai Natal veio de bicicleta 🤣🤣 Bom Natal a todos 🤗
+
+Lourdes Br, [2026.12.23 19:59]
+ola pessoal
+
+joão miguel, [2026.12.23 19:59]
+boa noite
+
+Paula Marques, [2026.12.23 19:59]
+James Vick
+
+Manhita, [2026.12.23 19:59]
+Boa noite
+
+Rosélia, [2026.12.23 19:59]
+[ Foto ]
+
+Lisa, [2026.12.23 19:59]
+Boa tarde
+
+Teresa Garrido, [2026.12.23 19:59]
+Boa noite
+
+Manuel Silva, [2026.12.23 19:59]
+boa noite
+
+Balde, [2026.12.23 19:59]
+Boas
+
+Flávia, [2026.12.23 19:59]
+Alexey
+
+Hercília, [2026.12.23 19:59]
+presente
+
+dania maia, [2026.12.23 19:59]
+Olá na  boa noite
+
+Carvalho etc, [2026.12.23 19:59]
+Boas
+
+Wagner, [2026.12.23 19:59]
+[ Foto ]
+
+Fsantos, [2026.12.23 20:00]
+boa noite
+
+Regina, [2026.12.23 20:00]
+James Vick team
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f3642cfc990217690d16c950cbf11fb6e43e7330a6f4284c4d3c0d6bfa91822.png)
+[Contexto 2](../../assets/originals/822c01264c45ddc9ef126a1c39a79ebd4159a9d29f11db7287aefad3b8ca98e3.png)
+[Contexto 3](../../assets/originals/5144f6daf801fb614729b68101a757ea1f2540b62910274c504cc29122d1581f.png)
+[Contexto 4](../../assets/originals/75e82218d5ccc46ea8dc38109fe663f514bbc1ba0ba74762368ff7bbf88b5b75.png)
+[Contexto 5](../../assets/originals/0eb22ae5d288dd5abe3c28db685013ca539e979e9141c3fddc1f40ff0f5beda0.png)
+[Contexto 6](../../assets/originals/b4debe53cf37cfe1bc582a1d036945528440e5f81c4c813504672b28ff1b2981.png)
+[Contexto 7](../../assets/originals/ca34853ac6fdff8b14d7a5d24ba934e4c32ad38a73c7432de704642c31099939.png)
+[Contexto 8](../../assets/originals/c74497f0e0f10be9a7b072cd8c0294e8d8b8abe15242294703ba986f80691cb7.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/2c2bc66f6b85b269d73dbf9a7b0ed6865d60e37e21cfc4ef20adbc077913f842.png)
+
+```text
+figueira, [2026.12.23 19:59]
+[ Foto ]
+
+Sandra, [2026.12.23 19:59]
+presente
+
+Paula Marques, [2026.12.23 19:59]
+James Vick
+
+Bubacar Camará, [2026.12.23 19:59]
+Olá boa noite
+
+Júlio, [2026.12.23 19:59]
+Boa noite
+
+Ana, [2026.12.23 19:59]
+Boa noite
+
+Jose, [2026.12.23 19:59]
+Presente
+
+buba, [2026.12.23 19:59]
+boass
+
+Djenabu, [2026.12.23 19:59]
+ola
+
+ramonsampaio, [2026.12.23 19:59]
+timi Alexey
+
+teixeira, [2026.12.23 19:59]
+presente
+
+Daisy, [2026.12.23 19:59]
+[ Foto ]
+
+Zenilda, [2026.12.23 19:59]
+Boa noite
+
+RBP, [2026.12.23 19:59]
+[ Foto ]
+
+Fredgomes, [2026.12.23 19:59]
+[ Foto ]
+
+Paula Marques, [2026.12.23 19:59]
+James Vick
+
+Ana, [2026.12.23 19:59]
+Presente
+
+Bruno, [2026.12.23 19:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c74497f0e0f10be9a7b072cd8c0294e8d8b8abe15242294703ba986f80691cb7.png)
+[Contexto 2](../../assets/originals/d8c132b69ddd7fdb2b8051ffcda7f77197240659d5fc98e944da8001dec53369.png)
+[Contexto 3](../../assets/originals/e76860070d8c3ed3da4d17151c5a76656248ac1a75562cfc5f0dda398ba85c0e.png)
+[Contexto 4](../../assets/originals/5383bda1bb955bb12924cf7b22bd22f514b19944687a26c06202743697f2bb17.png)
+[Contexto 5](../../assets/originals/990eeb7b0f8775d3a8df37a50a50c83f200dbf56acd9de3c456425fc06ed4f6a.png)
+[Contexto 6](../../assets/originals/f2f435ee4c5b861da71a11ed3fd24b5304de1148f12cb631ae067995bbb11786.png)
+[Contexto 7](../../assets/originals/9488d5f0dda217354594aa7d1fff25f0b81294a50f7734b552d67eaaefd6c77c.png)
+[Contexto 8](../../assets/originals/2c2bc66f6b85b269d73dbf9a7b0ed6865d60e37e21cfc4ef20adbc077913f842.png)
+
