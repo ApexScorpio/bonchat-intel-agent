@@ -10869,3 +10869,152 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ab885921d1aeb99fe2aa77e3e96837aae3ba68b33e004baaf263fde680f96393.png)
 [Contexto 8](../../assets/originals/5acd41d6cef048341688b232e7f90de3c0f29841988e7bb34e10237eb4e52420.png)
 
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/19518baab2e55fcdf277c62ac52e0def03eaef77216ffff47ffe3ecdb37cafbe.png)
+
+```text
+Dolores, [2026.12.23 17:49]
+[ Foto ]
+
+Pedro, [2026.12.23 17:52]
+[ Foto ]
+
+Pedro, [2026.12.23 17:54]
+[ Foto ]
+
+Pedro, [2026.12.23 17:54]
+Olá a todos, sou o Pedro. Acabei de convidar 1 amigo para se juntar à TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% da comissão de convite: 97.5 USDT
+Rendimento de hoje até agora: 292.5 USDT
+O meu amigo recebeu 5 dias de direito de utilização T5: 63x5=315 USDT
+
+Obrigado ao meu gestor pela ajuda; e obrigado à empresa TIMI.
+
+carlos, [2026.12.23 17:57]
+[ Foto ]
+
+TIMI, [2026.12.23 17:59]
+[ Foto ]
+
+TIMI, [2026.12.23 17:59]
+🎉 Para celebrar a chegada do Natal, a TIMI incentiva cada parceiro a preparar um presente de Natal cheio de significado para os amigos que vos rodeiam.
+
+🎁 Podem organizar antecipadamente a lista de amigos e solicitar ao vosso gestor a verba para os presentes; depois de aprovada, as despesas correspondentes serão suportadas pelo gestor, de acordo com o plano aprovado.
+
+🌟 Vamos transmitir juntos a alegria do Natal e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a963f6857caa2b03283c400f1ba4eb4609dacab7e16c4f4de697bbe23c064601.png)
+[Contexto 2](../../assets/originals/48e6f9f9b249e3a28fb338408fff0ed295ce66abf7dbeb7cad004c3cea45dfc6.png)
+[Contexto 3](../../assets/originals/5ffa977e56ce9515aee04ac48c25dce01759564820af8268c3501c231abf3463.png)
+[Contexto 4](../../assets/originals/2cd43ace290a70986f6660b9bc64ece0fa196dc7a367f3cb333e87604171c1c8.png)
+[Contexto 5](../../assets/originals/e25c0be3c49144630d9b94608d4cc2243543880cd5c4af43924603568dc9bb8f.png)
+[Contexto 6](../../assets/originals/cdfa571697ab188ee7c2227409d799cce2056ca7c3c44480cdceb22cca32413b.png)
+[Contexto 7](../../assets/originals/58f9a1814745800e852fd165f8f43475f66c20c30b13a5f1abcc9b369fa757f0.png)
+[Contexto 8](../../assets/originals/19518baab2e55fcdf277c62ac52e0def03eaef77216ffff47ffe3ecdb37cafbe.png)
+
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/d3c8aa15919c363f6548220b08cac0abe31cac67f98d8203834efdb2bf4eca9f.png)
+
+```text
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+Rozhko, [2026.12.23 17:48]
+[ Foto ]
+
+Dolores, [2026.12.23 17:49]
+[ Foto ]
+
+Pedro, [2026.12.23 17:52]
+[ Foto ]
+
+Pedro, [2026.12.23 17:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/19518baab2e55fcdf277c62ac52e0def03eaef77216ffff47ffe3ecdb37cafbe.png)
+[Contexto 2](../../assets/originals/6cb83a4cb6f8cf1b4427db3b5cccef923a0b93ba1aa68ed20a9af635b5b45989.png)
+[Contexto 3](../../assets/originals/0b31689a01b456f1ed9e60bbbe2b7445a76d5cf6f760d78b1e9d2c92c1a28d12.png)
+[Contexto 4](../../assets/originals/c58817f43ff56f3e3f72852297987d4525a84653552c01b4930d3bbcf9602847.png)
+[Contexto 5](../../assets/originals/6b828a283e9ce633eee4b409b7d908392529e876758e2df9f9b6965efe9b45f8.png)
+[Contexto 6](../../assets/originals/a4f6d173ae54ae2acb81a74675a03c7d44ad49bd17442d4cd34aa592d0f81ab1.png)
+[Contexto 7](../../assets/originals/7e242de0f032fde1cf86f0a7a9ab6c1d77db4545cbbfa46b2e77a3b500d4aad4.png)
+[Contexto 8](../../assets/originals/d3c8aa15919c363f6548220b08cac0abe31cac67f98d8203834efdb2bf4eca9f.png)
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/be49763ffbb783a24ebb9f50cbdbf5c168b615dc7782e6687abac8d7b548ce7a.png)
+
+```text
+Rickyson, [2026.12.23 17:42]
+[ Foto ]
+
+Dionisia, [2026.12.23 17:42]
+Sim sim tem razão são 740
+
+María, [2026.12.23 17:42]
+Este Pai Natal parece mesmo divertido kkkk
+
+Eduardo, [2026.12.23 17:42]
+[ Foto ]
+
+António, [2026.12.23 17:44]
+boa noite
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+[ Vídeo ]
+
+TIMI, [2026.12.23 17:46]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d3c8aa15919c363f6548220b08cac0abe31cac67f98d8203834efdb2bf4eca9f.png)
+[Contexto 2](../../assets/originals/44c22bd2b3a18660af665e9bdfd8b074bd6cc79f0723d2574a6a63deaaa83ef0.png)
+[Contexto 3](../../assets/originals/12fe6098f4533bb0e08efe49f00a3afc020c3df39c250a9b41bafc1abd4d1517.png)
+[Contexto 4](../../assets/originals/27af48b66adec87ae129e5153f49c9f577bc1fc25b57bd33353c6f234bb3f312.png)
+[Contexto 5](../../assets/originals/bb9d8fede8512561099ce098083ad0fc6ee33d2e470843d78c8588c7a05cf5b6.png)
+[Contexto 6](../../assets/originals/e3bdc1f3c8e915f266901cae92a1848f8c195cf863ff3c8d5356ca836c3c227b.png)
+[Contexto 7](../../assets/originals/ddd1c38803038cf09114cf6e9136fd222171e9c29627a32259e905105a0beb5b.png)
+[Contexto 8](../../assets/originals/be49763ffbb783a24ebb9f50cbdbf5c168b615dc7782e6687abac8d7b548ce7a.png)
+
