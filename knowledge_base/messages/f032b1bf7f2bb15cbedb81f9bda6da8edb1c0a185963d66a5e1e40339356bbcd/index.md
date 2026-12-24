@@ -1656,3 +1656,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e92c793d89d60a055951f742e328162f6612e5b52797b6f657726cf2d955af97.png)
 [Contexto 8](../../assets/originals/79d8d53493921f6a049ede2bf324a5c3f05792463fd3f39daa858df9b49aa5df.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/408fe2af0bf9438af1c00382697ed5d99257467f2ceb0fbba977f8da47c6a3a9.png)
+
+```text
+Patrícia, [2026.12.23 20:52]
+[ Foto ]
+
+pedrini, [2026.12.23 20:52]
+847584
+
+Nuno Ferreira TIMI, [2026.12.23 20:52]
+[ Foto ]
+
+Martim, [2026.12.23 20:52]
+[ Foto ]
+
+Martim, [2026.12.23 20:52]
+[ Foto ]
+
+Ncono, [2026.12.23 20:52]
+Eu também vou oferecer dinheiro
+
+Vitorino, [2026.12.23 20:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/79d8d53493921f6a049ede2bf324a5c3f05792463fd3f39daa858df9b49aa5df.png)
+[Contexto 2](../../assets/originals/d5a30f895a28128a732f32c666968acf448396d24f933345011219956df878f7.png)
+[Contexto 3](../../assets/originals/7f69acc6f4810dda3be49d17f5f316999789f75726a7717c3241368ebc5e7bcf.png)
+[Contexto 4](../../assets/originals/14215388e5a7cf35aba732df6d8c49efaa6c523ae434496edac4067f39e5be4d.png)
+[Contexto 5](../../assets/originals/1b2037384a760caa69b4e541d52be01b06df1c78ca90a2005f82dd3583d16a9f.png)
+[Contexto 6](../../assets/originals/a7e607ef5aa70b16aa6f5b8af88c061ad43ad7c2546bdf05177e1d5274841f44.png)
+[Contexto 7](../../assets/originals/dc6aaa3d595a9e08eaa62ba7604c1c8429d37a4e06c24959050f1d01e980cde1.png)
+[Contexto 8](../../assets/originals/408fe2af0bf9438af1c00382697ed5d99257467f2ceb0fbba977f8da47c6a3a9.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/a3a2ea5ad25507fd15f1926a36b08a5a6cc0bfd4df2b4307fe80f490da7d8ddc.png)
+
+```text
+Francisco, [2026.12.23 20:51]
+Quero pedir 20. Para dar aos meus vizinhos.
+
+leo mendes, [2026.12.23 20:51]
+boa noite
+
+leo mendes, [2026.12.23 20:51]
+cual o código da noite
+
+Said Ali, [2026.12.23 20:51]
+Obrigada pela excelente reunião Jonathan 😊🙋🎄 
+Feliz Natal para todos 🎅✨
+
+Sílvia Diogo, [2026.12.23 20:51]
+sou assistente do Theodore e esse é um dos meus trabalhos.
+
+Andy, [2026.12.23 20:51]
+reunião boa
+
+Aliona, [2026.12.23 20:51]
+❤️❤️❤️O conteúdo da reunião do diretor-geral Jonathan de 23 de dezembro de 2026, às 20h00, já foi organizado e publicado.
+
+Por favor, descarreguem e guardem atempadamente e partilhem com cada membro da vossa equipa, para os ajudar a conhecer as informações detalhadas e a ficar a par das informações e da organização das atividades mais recentes.
+
+Esperamos que todos estudem com atenção e transmitam proativamente, para que os membros da equipa beneficiem e se desenvolvam em conjunto!
+
+leo mendes, [2026.12.23 20:51]
+cual o código de hoje
+
+Theodore, [2026.12.23 20:51]
+Claro que sim, desde que estejas disposto a participar ativamente e a pôr em prática! Ao oferecer os presentes, lembra-te de tirar uma fotografia de grupo com a pessoa e enviá-la para mim, para registar este momento caloroso. Se a pessoa estiver disposta, podes também deixar o contacto dela, para facilitar a comunicação futura.
+
+Theodore, [2026.12.23 20:52]
+Se a pessoa estiver interessada na TIMI, podes apresentar mais detalhadamente o negócio e a situação de desenvolvimento da empresa, para que fique com um melhor conhecimento; se ambas as partes tiverem vontade de cooperar, podes também convidá-la a juntar-se à tua equipa, para conversarem, apoiarem-se mutuamente e se desenvolverem juntos!
+
+Odália, [2026.12.23 20:52]
+847584
+
+Pereira, [2026.12.23 20:52]
+Quero oferecer alguns chocolates aos meus vizinhos como presente de Natal. Quantas unidades posso oferecer?
+
+Patrícia, [2026.12.23 20:52]
+[ Foto ]
+
+Patrícia, [2026.12.23 20:52]
+[ Foto ]
+
+pedrini, [2026.12.23 20:52]
+847584
+
+Nuno Ferreira TIMI, [2026.12.23 20:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/408fe2af0bf9438af1c00382697ed5d99257467f2ceb0fbba977f8da47c6a3a9.png)
+[Contexto 2](../../assets/originals/5e294eba77f143266200f8394ab0357cf2fa44950c30c6bcdbe4fb7e9d87f673.png)
+[Contexto 3](../../assets/originals/95985474b6819cbb428697453d570e6f7141e096c5b7faad4cc75b64758bbc57.png)
+[Contexto 4](../../assets/originals/490fce2e931d14d95f44c03730ea6a8293a8416b3a82867f81520c5d6ab8ba90.png)
+[Contexto 5](../../assets/originals/10f199aea96a2ec3fdbed7e6bb56b4c35606558e9c4f0c964504248fb570d1cc.png)
+[Contexto 6](../../assets/originals/5a907119bea8f93b8828bf83580d1d073afa8fb397f47e1660ee966f9d2bf079.png)
+[Contexto 7](../../assets/originals/be6139e121677657a5bbfd4eee95371e3743ddd1b36e48af5d1d6bee2d702f4b.png)
+[Contexto 8](../../assets/originals/a3a2ea5ad25507fd15f1926a36b08a5a6cc0bfd4df2b4307fe80f490da7d8ddc.png)
+
