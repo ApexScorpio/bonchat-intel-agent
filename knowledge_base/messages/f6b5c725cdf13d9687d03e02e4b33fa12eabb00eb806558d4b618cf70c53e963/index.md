@@ -10054,3 +10054,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6ce53a5e701de7bf808c765ee6eea29655bb7ca288cc2b8e435e638f4972d078.png)
 [Contexto 8](../../assets/originals/59830342532b1f77e11ca3e7b4b6c150ea617da9f4a6979031a89c9ea5587a3a.png)
 
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/8855ea12bf53020fba53ee5ce1be9347f4fa078235c08ba72a54d86c39085904.png)
+
+```text
+TIMI--NO.08, [2026.12.23 19:10]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 19:10]
+Além disso, certifique-se de que reserva o seu tempo com antecedência: na quarta-feira, 23 de dezembro, às 20h00 (hora portuguesa), o Diretor Geral Jonathan realizará uma importante reunião online no TIMI-NO.08 e distribuirá prémios em USDT.
+
+TIMI--NO.08, [2026.12.23 19:11]
+Caros colegas, o Natal não é apenas uma festa para partilhar bênçãos, mas também uma ótima oportunidade para fortalecer laços e espalhar carinho. Esperamos que todos participem ativamente na distribuição de presentes. Por favor, informem o número de participantes e a quantidade necessária de presentes e contactem os vossos responsáveis ​​para fazer os devidos arranjos.
+
+TIMI--NO.08, [2026.12.23 19:12]
+Que os presentes de Natal tragam calor e que o trabalho em equipa gere valor. Feliz Natal a todos e esperamos que cada parceiro alcance o crescimento e o progresso na TIMI!
+
+TIMI--NO.08, [2026.12.23 19:12]
+[ Foto ]
+
+Manuela, [2026.12.23 19:20]
+sim
+
+Isabel Nobre, [2026.12.23 19:20]
+Boa noite
+
+Ananias Viana, [2026.12.23 19:21]
+Olá a todos, sou o Ananias.
+Hoje recrutei com sucesso o 3.º membro e subi a agente júnior.
+Já recebi 50% da recompensa do plano de crescimento SS Elite, 500 USDT.
+Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção a agente e a recompensa de equipa SS Elite.
+Total desta recompensa: 872,5 USDT!
+Obrigado ao meu convidador Heverton e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescerem juntos!
+
+Iolan, [2026.12.23 19:21]
+ola
+
+Pedro Silva, [2026.12.23 19:21]
+boa noite
+
+Anna, [2026.12.23 19:22]
+[ Foto ]
+
+Rodrigo, [2026.12.23 19:22]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Antonio, [2026.12.23 19:22]
+boa noite
+
+Anna, [2026.12.23 19:22]
+[ Arquivo : video-7b02149705ffeabb59394bcea7542d49-V.mp4 ]
+
+Hélder, [2026.12.23 19:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0352821d08c97ce95c6d962097ead20ba13fb41e38f24437c3b64020283d332d.png)
+[Contexto 2](../../assets/originals/3950285aeb31f3723ab73d03b0e6cb0d5ec79017b1b55b26e44ca9e4fa1a404e.png)
+[Contexto 3](../../assets/originals/0c1ebc6adb08257865af63b443f9a9a66c2adada45aa2cd88de526305fdc60bf.png)
+[Contexto 4](../../assets/originals/c22e6ba82196b3ca67cea255d310871536e881fa144b575e6f87545da34dbb3f.png)
+[Contexto 5](../../assets/originals/c6447779745f3a06c3e7366e73cab3a5c4d37c9d9310adedadd749ffe3984e93.png)
+[Contexto 6](../../assets/originals/1e12fe93928cb7805ebbdd673378c711d3f3e78e260f22d458c0cb20ae68e255.png)
+[Contexto 7](../../assets/originals/9e35596313bf1c1c45e7d4c2e4c75dca9aa1a80c84a889af35b2922151a76852.png)
+[Contexto 8](../../assets/originals/8855ea12bf53020fba53ee5ce1be9347f4fa078235c08ba72a54d86c39085904.png)
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/9a5cc84ea3f3ca30594c9b6b18a862868c251b0a9fbeffb54312a8b7beff27b0.png)
+
+```text
+TIMI--NO.08, [2026.12.23 19:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 19:08]
+A empresa fornece a plataforma, e a equipa precisa de ser construída em conjunto. Esperamos que cada agente cumpra diligentemente as suas responsabilidades, lidere a sua equipa de forma eficaz e ajude os membros a crescer. A força da equipa advém da participação de cada indivíduo; só através do apoio mútuo e dos esforços conjuntos podemos ir mais longe.
+
+TIMI--NO.08, [2026.12.23 19:09]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 19:09]
+Quer se trate de desenvolvimento de mercado, formação de equipas ou cooperação a longo prazo, a confiança mútua é sempre a base da colaboração. Caso surjam problemas durante o processo de colaboração ou dúvidas sobre a continuidade da parceria, poderá solicitar a desvinculação de acordo com a política da empresa, sem necessidade de apresentar justificações pessoais.
+
+TIMI--NO.08, [2026.12.23 19:10]
+A política de proteção de ativos anunciada pela empresa inclui o processamento do reembolso em 10 minutos e a proteção contra perdas de capital. As condições e procedimentos específicos aplicáveis ​​estão sujeitos à política oficial. A TIMI respeita a escolha de cada parceiro e valoriza os direitos e interesses legítimos de todos.
+
+TIMI--NO.08, [2026.12.23 19:10]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 19:10]
+Além disso, certifique-se de que reserva o seu tempo com antecedência: na quarta-feira, 23 de dezembro, às 20h00 (hora portuguesa), o Diretor Geral Jonathan realizará uma importante reunião online no TIMI-NO.08 e distribuirá prémios em USDT.
+
+TIMI--NO.08, [2026.12.23 19:11]
+Caros colegas, o Natal não é apenas uma festa para partilhar bênçãos, mas também uma ótima oportunidade para fortalecer laços e espalhar carinho. Esperamos que todos participem ativamente na distribuição de presentes. Por favor, informem o número de participantes e a quantidade necessária de presentes e contactem os vossos responsáveis ​​para fazer os devidos arranjos.
+
+TIMI--NO.08, [2026.12.23 19:12]
+Que os presentes de Natal tragam calor e que o trabalho em equipa gere valor. Feliz Natal a todos e esperamos que cada parceiro alcance o crescimento e o progresso na TIMI!
+
+TIMI--NO.08, [2026.12.23 19:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8855ea12bf53020fba53ee5ce1be9347f4fa078235c08ba72a54d86c39085904.png)
+[Contexto 2](../../assets/originals/2aa1e3d5b9a0fd366d21e088f21f283143c28f6601de1ffe89e880ee9176cd79.png)
+[Contexto 3](../../assets/originals/1ae7857fd170976adccb0415ee7573abf2dd2848f09c0a789fc7ab122297a3a9.png)
+[Contexto 4](../../assets/originals/8506bab970e53a1bb236d6f0fda1bae9e4a78cf1fb3eb9418f1f74a81b57c24a.png)
+[Contexto 5](../../assets/originals/adf83a46b37ee5bf02f369b3667f8fd11416cdb9348f36993601488bf636b275.png)
+[Contexto 6](../../assets/originals/2988316690a9b2889fa4aff2262f4877506bff1ca6e0b58199f31a6b6902ecbf.png)
+[Contexto 7](../../assets/originals/23222e8cac624506103e451a3d61305ac9c3ded4971d6c0564e3be50bd1957f7.png)
+[Contexto 8](../../assets/originals/383323c8b4244b0c93bba01274113d611184b98704239bd04e4a81c6e9e39dd6.png)
+[Contexto 9](../../assets/originals/9a5cc84ea3f3ca30594c9b6b18a862868c251b0a9fbeffb54312a8b7beff27b0.png)
+
