@@ -9449,3 +9449,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f9f1a4ff6b0b4c7eec950a4922284832e3c9518e16b99ab1acf7fff89e0a90b9.png)
 [Contexto 8](../../assets/originals/b41bfda4205397a9aca5bd4150077a30cd4fec0b2b62e711b836c2414e9269cb.png)
 
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/33efaadb315e77960183a64275e465e7783cb8388595bfcc117eed85b7be02dc.png)
+
+```text
+Rodrigo Nunes, [2026.12.23 19:35]
+[ Foto ]
+
+Guilherme, [2026.12.23 19:35]
+[ Foto ]
+
+JÚLIO TIMI, [2026.12.23 19:36]
+[ Foto ]
+
+Natalie, [2026.12.23 19:36]
+[ Foto ]
+
+Fábio Mendes Assistente, [2026.12.23 19:36]
+[ Foto ]
+
+Natalie, [2026.12.23 19:36]
+Olá a todos! 👋😊
+Sou a Natalie 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 1300 USDT
+💵 Comissão de convite obtida desta vez: 195 USDT
+💵 Recompensa de recrutamento de 50%: 97.5 USDT
+💵 Recompensa do gestor: 100 USDT
+Total acumulado: 195+97.5+100=392.5
+
+Os meus dois amigos receberam 5 dias de direito de utilização T5: 63+63+63+63+63=315 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏❤️
+
+Sónia Leal assistente, [2026.12.23 19:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b41bfda4205397a9aca5bd4150077a30cd4fec0b2b62e711b836c2414e9269cb.png)
+[Contexto 2](../../assets/originals/615dfda08ba55639ae12dd6878494c9cf4e405378dd38382e90045045cf863e8.png)
+[Contexto 3](../../assets/originals/f278f7b993cb3461bbbc2bc166b88cc4480df4b9f71e178e6d98c86ef0ef1478.png)
+[Contexto 4](../../assets/originals/eda77efca68ed7630b512bac5ec3647a8a9eb1c0ae1342867542915b8c04e374.png)
+[Contexto 5](../../assets/originals/74477fa1f9e0d9151f626ede84e5cdaacd2e624207e35f8788ef21a1fc2c5b56.png)
+[Contexto 6](../../assets/originals/522c5b90d95e63cb3ea49455a7b09eb2d071eca97fbe1cd780da03e391595069.png)
+[Contexto 7](../../assets/originals/17da89826e93dfe387d66a5d0ea3ef1dd27f5b92e14d97c867801539d868a961.png)
+[Contexto 8](../../assets/originals/33efaadb315e77960183a64275e465e7783cb8388595bfcc117eed85b7be02dc.png)
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/67777ce1b19920f7e2b6c1b47ba65b3df0db41809a07361e406d67f2427fcd23.png)
+
+```text
+Joana Assistente, [2026.12.23 19:35]
+[ Foto ]
+
+Márcia, [2026.12.23 19:35]
+Boa tarde
+
+Natalie, [2026.12.23 19:35]
+[ Foto ]
+
+Joana Assistente, [2026.12.23 19:35]
+[ Foto ]
+
+lelê, [2026.12.23 19:35]
+Edgar sim já coloquei eu achava que era dia e noite que colocava as obrigada sou nova aqui não sei nada ainda
+
+Rodrigo Nunes, [2026.12.23 19:35]
+[ Foto ]
+
+Guilherme, [2026.12.23 19:35]
+[ Foto ]
+
+JÚLIO TIMI, [2026.12.23 19:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/33efaadb315e77960183a64275e465e7783cb8388595bfcc117eed85b7be02dc.png)
+[Contexto 2](../../assets/originals/1e02cd3e2bbbffd3fd197b5227a6263f126a888a774be11200b06ce81e678f7a.png)
+[Contexto 3](../../assets/originals/3f3f5fedc84170a60aef6a6035d8210dfbc1f7db44c3ebaf69c8e282da1a0a91.png)
+[Contexto 4](../../assets/originals/ac427eed5bcebe4f98fe190676cd79e3492014886c9034414e2cc6f550a3bd64.png)
+[Contexto 5](../../assets/originals/904f9e4a12100d41cd408a0ba31b253ce7cdd9a78b880361160708717ad611a4.png)
+[Contexto 6](../../assets/originals/11c73c47b5ba3c774ebbf435dfb8d86fa645423082eee355758682fbba838c19.png)
+[Contexto 7](../../assets/originals/c32684f54d66c46f0732aaf6b77f72f191d9c456a6e849b8afca9fb265ac41a4.png)
+[Contexto 8](../../assets/originals/67777ce1b19920f7e2b6c1b47ba65b3df0db41809a07361e406d67f2427fcd23.png)
+
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/4976f0d7af5a866a2a4503233e3585dd18636350318aa0cb79ef5a7e8902e83e.png)
+
+```text
+Lilian Souza, [2026.12.23 19:34]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.23 19:34]
+[ Foto ]
+
+Paulo Gabriel, [2026.12.23 19:34]
+Boa noite
+
+Natalie, [2026.12.23 19:34]
+Consegui convidar um amigo para se juntar à TIMI como parceiro e ainda obter 5 dias de rendimento do equipamento T5, e eu também recebo 50% de comissão.
+
+nunes, [2026.12.23 19:34]
+[ Foto ]
+
+Joana Assistente, [2026.12.23 19:35]
+[ Foto ]
+
+Márcia, [2026.12.23 19:35]
+Boa tarde
+
+Natalie, [2026.12.23 19:35]
+[ Foto ]
+
+Joana Assistente, [2026.12.23 19:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/67777ce1b19920f7e2b6c1b47ba65b3df0db41809a07361e406d67f2427fcd23.png)
+[Contexto 2](../../assets/originals/4f1830fe18cc400313325549293d3fa0c3da2698d348d02f40664095297ab6b3.png)
+[Contexto 3](../../assets/originals/5b6ef8552721c6cc656c4511d2b5eaf51faedb9a1ba40e450b90b8d3f1cd92f0.png)
+[Contexto 4](../../assets/originals/e8323db8275afb8a5d2610e586decc4603c29b64b8932183e15f732944395bbd.png)
+[Contexto 5](../../assets/originals/e8721ef8f7c80ecb3e5c8be18f7a14417cf3f09d159d2d74df8922c817af8648.png)
+[Contexto 6](../../assets/originals/ef7d286c98877383df7e268f70f4c53da59049e3145f47d43d221202ec83509a.png)
+[Contexto 7](../../assets/originals/0ee3950bfadd291cb21b53462d2edfa45e088ce5b0f2789f622fe0d5ec75ddd3.png)
+[Contexto 8](../../assets/originals/4976f0d7af5a866a2a4503233e3585dd18636350318aa0cb79ef5a7e8902e83e.png)
+
