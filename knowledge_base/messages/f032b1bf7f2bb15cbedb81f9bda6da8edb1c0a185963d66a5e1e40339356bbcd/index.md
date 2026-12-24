@@ -2083,3 +2083,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ce88bdb6f4678edc363cd5f0306583794ce4a155600cd69e146f0d0f12a890cb.png)
 [Contexto 8](../../assets/originals/16cea7a7754b1903cec0c7ded34ea56e1f8676d9854495ad39be75bd91b60fba.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/64960246bcb8b841c9f69af83261aaeaa681f84fd539ad3e32a85519ed2cdaeb.png)
+
+```text
+Mily, [2026.12.23 20:46]
+[ Foto ]
+
+Marina, [2026.12.23 20:46]
+🎄 Feliz Natal! Obrigado a todos e boa noite!
+
+Miguel, [2026.12.23 20:46]
+Boas festas. Boa noite
+
+Erico_Filho, [2026.12.23 20:46]
+Feliz Natal a todos
+
+lucio, [2026.12.23 20:46]
+excelente
+
+Luisa, [2026.12.23 20:46]
+obrigada
+
+Nunes, [2026.12.23 20:46]
+Feliz Natal a todos
+
+MARLENE, [2026.12.23 20:46]
+Feliz Natal a todos!
+
+Angela Sousa, [2026.12.23 20:46]
+Feliz natal a todos 🤝
+
+Agnalda, [2026.12.23 20:46]
+[ Foto ]
+
+João Olívio, [2026.12.23 20:47]
+boa noite
+
+Ferreira, [2026.12.23 20:47]
+[ Foto ]
+
+Oscar Miguel, [2026.12.23 20:47]
+Feliz Natal
+
+Regivaldo, [2026.12.23 20:47]
+Feliz Natal a Todos
+
+Cido, [2026.12.23 20:47]
+feliz natal a todos
+
+CarlosV, [2026.12.23 20:47]
+Bom Natal para todos
+
+CarlosV, [2026.12.23 20:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/16cea7a7754b1903cec0c7ded34ea56e1f8676d9854495ad39be75bd91b60fba.png)
+[Contexto 2](../../assets/originals/079914f336d855f532be9874628bad7e01905e0709456f6b4a769234664e807d.png)
+[Contexto 3](../../assets/originals/9bcaab6cb9477e3b81460b1224e7a29f01c8c7f35d0d2406e11822466a2fe474.png)
+[Contexto 4](../../assets/originals/1188fc9f7c7463e2642bb6a953338b31e3a1b40f55c5009ee10537c17a790b24.png)
+[Contexto 5](../../assets/originals/5526e933ad45b3223b2561b4b8190a2e74f0bded812092ebcb6d643bd0741a28.png)
+[Contexto 6](../../assets/originals/d9d3c454a68fb0cf3e267816227fd3ad922c9efe0a417f6216b0475f40c2ff0d.png)
+[Contexto 7](../../assets/originals/684b92384648eb6a321815deae275ab67bc3175287083e946185854070eea222.png)
+[Contexto 8](../../assets/originals/64960246bcb8b841c9f69af83261aaeaa681f84fd539ad3e32a85519ed2cdaeb.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/6c88f72c11a48cb4de0bffbe9ccec2ff77a999b2c22d56863d45a777255108b5.png)
+
+```text
+Francisco, [2026.12.23 20:46]
+[ Vídeo ]
+
+MORETTO, [2026.12.23 20:46]
+Feliz Natal a todos.....
+
+lucio, [2026.12.23 20:46]
+Bom natal a todos...
+
+Rick, [2026.12.23 20:46]
+obrigado pela reunião e feliz natal a todos
+
+Sílvia Diogo, [2026.12.23 20:46]
+sim já acabou
+
+Angela Sousa, [2026.12.23 20:46]
+[ Foto ]
+
+alan, [2026.12.23 20:46]
+feliz natal para todos os parceiros timi
+
+Fran, [2026.12.23 20:46]
+boas festas a todos os parceiros TIMI !!!
+
+Maria Soares, [2026.12.23 20:46]
+Bom Natal para todos e Família
+
+Neves, [2026.12.23 20:46]
+Obrigada pela reunião e boas festas !
+
+Odália, [2026.12.23 20:46]
+[ Foto ]
+
+diego, [2026.12.23 20:46]
+muito boa reunião
+
+Mily, [2026.12.23 20:46]
+[ Foto ]
+
+Marina, [2026.12.23 20:46]
+🎄 Feliz Natal! Obrigado a todos e boa noite!
+
+Miguel, [2026.12.23 20:46]
+Boas festas. Boa noite
+
+Erico_Filho, [2026.12.23 20:46]
+Feliz Natal a todos
+
+lucio, [2026.12.23 20:46]
+excelente
+
+Luisa, [2026.12.23 20:46]
+obrigada
+
+Nunes, [2026.12.23 20:46]
+Feliz Natal a todos
+
+MARLENE, [2026.12.23 20:46]
+Feliz Natal a todos!
+
+Angela Sousa, [2026.12.23 20:46]
+Feliz natal a todos 🤝
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/64960246bcb8b841c9f69af83261aaeaa681f84fd539ad3e32a85519ed2cdaeb.png)
+[Contexto 2](../../assets/originals/295ce443357e7e6ed0769d311a20b667be4d76fd6a18b8b9db1aff5a1ec3195b.png)
+[Contexto 3](../../assets/originals/b7f4a6d9dd6ac8535e33fc03d37aedc095b086a94e523546dc1d7fcff6d25e40.png)
+[Contexto 4](../../assets/originals/75c15a69e71d44c25565bdc2ea4df46dce94bab11c4670bce243212b06208073.png)
+[Contexto 5](../../assets/originals/648a40a9adab70affc886a44173f6c2d5ecb79f650980837457f5831461f68b8.png)
+[Contexto 6](../../assets/originals/b57544b8663546c0526cea2e831607e19afe941876f0e02f34a19508594b4a3b.png)
+[Contexto 7](../../assets/originals/c784b5865de91fdbb0a154189fb6aefd3a293293359417338b0c2c47946be3b4.png)
+[Contexto 8](../../assets/originals/6c88f72c11a48cb4de0bffbe9ccec2ff77a999b2c22d56863d45a777255108b5.png)
+
