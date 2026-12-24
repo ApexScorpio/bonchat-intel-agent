@@ -426,3 +426,66 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8449a5da864296ca88925c1a8a6606f82371caa92e993752386e5ebd0877f04a.png)
 [Contexto 8](../../assets/originals/a909fe603b904da114ce6d870fe348f285717a752ac27fd3a9b6a5da3f843a9c.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/90c9c2192013dee7b72ca1fa40ea9c94f126986edeaf7b5d43ceb3a1c7678e6c.png)
+
+```text
+TIMI, [2026.12.22 20:59]
+[ Vídeo ]
+
+TIMI, [2026.12.22 20:59]
+🎉🎉🎉 Parabéns à excelente parceira Marisa, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 5!
+
+Esperamos que mais parceiros tomem a Marisa como exemplo, aprendam ativamente, melhorem as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e criem com ações concretas resultados ainda mais excelentes! 🚀
+
+TIMI, [2026.12.22 22:42]
+[ Foto ]
+
+TIMI, [2026.12.22 22:42]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+TIMI, [2026.12.23 10:08]
+[ Foto ]
+
+TIMI, [2026.12.23 10:08]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+TIMI, [2026.12.23 10:30]
+[ Foto ]
+
+TIMI, [2026.12.23 10:36]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a909fe603b904da114ce6d870fe348f285717a752ac27fd3a9b6a5da3f843a9c.png)
+[Contexto 2](../../assets/originals/89dee07946c08ae98bc79b5573991dc24e86481e2f4a064ccf591eec62108852.png)
+[Contexto 3](../../assets/originals/0b30cabf5ede3edc9064949f6433ebb427d8d368b5b345e69b7a306ac56786b5.png)
+[Contexto 4](../../assets/originals/88bdab31b27b9ad7bd64bef604fcf23d11d9971257f18e591a94dfa2f70742d0.png)
+[Contexto 5](../../assets/originals/df19fdcbcd3ecbc6b9151521e0ac46bee4a9b572c9f2816c64a9dfb9300ff43a.png)
+[Contexto 6](../../assets/originals/0cdf375777dadc61395f770f0d97ece0b441537c2d98e7cb64a32671c1339c01.png)
+[Contexto 7](../../assets/originals/70002dd8e2994fbb1060aa7d226366045b79eb96005046051e251b90757fc2f1.png)
+[Contexto 8](../../assets/originals/90c9c2192013dee7b72ca1fa40ea9c94f126986edeaf7b5d43ceb3a1c7678e6c.png)
+
