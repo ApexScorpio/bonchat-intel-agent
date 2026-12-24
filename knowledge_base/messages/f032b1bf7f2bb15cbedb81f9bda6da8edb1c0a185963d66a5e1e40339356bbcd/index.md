@@ -158,3 +158,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ba82f0250f8d8b4484bd965b05ff8b7863a7114b76ad3da570c1bed417c709e2.png)
 [Contexto 8](../../assets/originals/5c009eab6255ca34c0af814bad9185093c811e8bb8d311b8163ee2b251bd004b.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/9ff50bc969c9533cc2d002566947ae39f65b774c1f5e3bf31ee07a5b5d15ace1.png)
+
+```text
+Matilde, [2026.12.23 22:01]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 22:02]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 22:02]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Sílvia Diogo, [2026.12.23 22:02]
+Se forem organizar um jantar tenham atenção ao número de pessoas que convidam e á porção por pessoa.
+Se possível peçam fatura em separado das restantes compras para casa 🙏🙏
+Se tiverem alguma dúvida por favor perguntem, estamos aqui para vos ajudar.
+
+Andreia Lima, [2026.12.23 22:05]
+Se o jantar for em casa, é possível o reembolso?
+
+Nuno Ferreira TIMI, [2026.12.23 22:05]
+sim é desde que seja com intuito timi
+
+bastos, [2026.12.23 22:08]
+[ Vídeo ]
+
+bastos, [2026.12.23 22:08]
+[ Vídeo ]
+
+bastos, [2026.12.23 22:08]
+[ Vídeo ]
+
+bastos, [2026.12.23 22:08]
+[ Vídeo ]
+
+bastos, [2026.12.23 22:08]
+[ Vídeo ]
+
+bastos, [2026.12.23 22:08]
+[ Vídeo ]
+
+bastos, [2026.12.23 22:08]
+[ Vídeo ]
+
+bastos, [2026.12.23 22:08]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.23 22:08]
+Claro.
+Tem as condições descritas aqui .
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c009eab6255ca34c0af814bad9185093c811e8bb8d311b8163ee2b251bd004b.png)
+[Contexto 2](../../assets/originals/09fad738a8619161df9fc37327bc18d5a338c0b4b9018da7a572dbaaa4fc5304.png)
+[Contexto 3](../../assets/originals/9598aab007a086cf427553fe2d8b5819c817de0e37d82605a441c0fcac3cd59b.png)
+[Contexto 4](../../assets/originals/0fc3d709fc58b84f784a9bf265f9720970204ce7fa9f0e84c608630b327f1715.png)
+[Contexto 5](../../assets/originals/366ae1129423a004fb750335cc4cc668a33a98a9c73f763235655c789abf90a5.png)
+[Contexto 6](../../assets/originals/c45476270c0ab2aa6f064688fc1ec1b25230772f3e60a9ff2cee0665875921be.png)
+[Contexto 7](../../assets/originals/de43ffa07539d0331f1bdc6e3736e76e4383684879affcba110ea43c1431e821.png)
+[Contexto 8](../../assets/originals/9ff50bc969c9533cc2d002566947ae39f65b774c1f5e3bf31ee07a5b5d15ace1.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/8428f0c0cf7848165a4928e3dffacc8849a05b480d5cf8331999f842727e7880.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.23 21:53]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 21:53]
+ai esta
+
+Aguiar, [2026.12.23 21:54]
+ola boa noite
+
+Aliona, [2026.12.23 21:54]
+[ Foto ]
+
+bruno silva, [2026.12.23 21:56]
+Boa noite
+
+Aliona, [2026.12.23 21:56]
+Membros da equipa do Alexey criaram diretamente uma rua comercial; conseguimos fazer isso?
+
+Aliona, [2026.12.23 21:58]
+Isso perguntou ou Theodore sê podemos fazer isso
+
+Nuno Ferreira TIMI, [2026.12.23 21:58]
+eu acho que conseguimos
+
+Matilde, [2026.12.23 22:01]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 22:02]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 22:02]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ff50bc969c9533cc2d002566947ae39f65b774c1f5e3bf31ee07a5b5d15ace1.png)
+[Contexto 2](../../assets/originals/0592ea1cd0a21275aca98c3ea2f5d87af6255b7dd480a362bb2a22f9e648e335.png)
+[Contexto 3](../../assets/originals/b208496c0ecbfe96a9a82b31ad9910d92d9d912154eb5449e6dc44c5e74d15bc.png)
+[Contexto 4](../../assets/originals/66f854a0e0ce91608a20b351cdfbe6aa8a3619923e8384ce083152351ed9ecf4.png)
+[Contexto 5](../../assets/originals/1a3e9808409025dd194b75b003f683b07d118894a5465147b9822a87539dd53d.png)
+[Contexto 6](../../assets/originals/2469baa0e5b4c989d1c0b39a2171fb9a7356a51ff039808995516b58308241c4.png)
+[Contexto 7](../../assets/originals/9a4a927b92c0ec62c6e566a560b3d5f504b218ff9dddbba596d0893a6d22cb8b.png)
+[Contexto 8](../../assets/originals/8428f0c0cf7848165a4928e3dffacc8849a05b480d5cf8331999f842727e7880.png)
+
