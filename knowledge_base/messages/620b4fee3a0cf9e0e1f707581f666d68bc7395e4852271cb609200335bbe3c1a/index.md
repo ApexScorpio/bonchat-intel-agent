@@ -17650,3 +17650,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9efe4d383b55c8e80f751921305255c9911076c167164f339088e7ef4833316f.png)
 [Contexto 8](../../assets/originals/681fad5009496a777433385b949c0ce4c13d28040bf672390b36302ccf63aebf.png)
 
+## Bloco 326
+
+[Imagem de contexto](../../assets/originals/ecb446a89ef815729a8d1432d5afeab3041ac1ff520df5e25a9dd95e96d57fd8.png)
+
+```text
+Pedro Tiago, [2026.12.23 13:13]
+[ Foto ]
+
+Balde, [2026.12.23 13:13]
+Oi
+
+gigante, [2026.12.23 13:13]
+ok
+
+Selma Paz, [2026.12.23 13:13]
+[ Foto ]
+
+lorena, [2026.12.23 13:13]
+[ Foto ]
+
+Beatriz, [2026.12.23 13:13]
+Feito
+
+Francisco, [2026.12.23 13:13]
+sim
+
+Jamily Nascimento, [2026.12.23 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/681fad5009496a777433385b949c0ce4c13d28040bf672390b36302ccf63aebf.png)
+[Contexto 2](../../assets/originals/6f9be259267391278cc22e63f11e17549d2d013ca835d1890b4d867c82e26a7d.png)
+[Contexto 3](../../assets/originals/2ee6dfee34931e40eaeeb55bd17be10bee3a700d6fa5ab8f6c286abd1eb139ce.png)
+[Contexto 4](../../assets/originals/e6b38154a250ebad32535368317cc950c720c9943352e3c67981a4d33fc79132.png)
+[Contexto 5](../../assets/originals/d7cb00ab085f4892dd2e7e94389a1972912bf8c96b090eacf8e75a685910d2f5.png)
+[Contexto 6](../../assets/originals/caf290360415993641b9044f88da1f8f7c6aef6b2c83d85a80d7e85ff16fc351.png)
+[Contexto 7](../../assets/originals/4ac89802cc5619b6039f2a4c5bfb5cf2fe025e1766b0d53237dc468cbcfc1efa.png)
+[Contexto 8](../../assets/originals/4d7905112c569269ec1eba6a7f7b3a68200a4e41015151587a902449c7286049.png)
+[Contexto 9](../../assets/originals/ecb446a89ef815729a8d1432d5afeab3041ac1ff520df5e25a9dd95e96d57fd8.png)
+
+## Bloco 327
+
+[Imagem de contexto](../../assets/originals/fe6554e54741472a1a52de23e4cea0c2bd269da90cde4c5df38f414655c92527.png)
+
+```text
+Natalia, [2026.12.23 13:13]
+[ Foto ]
+
+Galyna, [2026.12.23 13:13]
+[ Foto ]
+
+Sónia Leal assistente, [2026.12.23 13:13]
+[ Foto ]
+
+nuñez, [2026.12.23 13:13]
+ok
+
+Pedro Tiago, [2026.12.23 13:13]
+[ Foto ]
+
+Balde, [2026.12.23 13:13]
+Oi
+
+gigante, [2026.12.23 13:13]
+ok
+
+Selma Paz, [2026.12.23 13:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ecb446a89ef815729a8d1432d5afeab3041ac1ff520df5e25a9dd95e96d57fd8.png)
+[Contexto 2](../../assets/originals/60261f66c13238cc3613d726b20fd7d7483c6ba402e961bd44b2b2429a83149f.png)
+[Contexto 3](../../assets/originals/d653b7b53ce23459dc96d205d96051a02a24f6a07c87ddc6ee608ff3d6ea69f9.png)
+[Contexto 4](../../assets/originals/acd673901375b9dbbba16292a7abcf3ec80d7f72cf733fb3a36d897a4bcb413f.png)
+[Contexto 5](../../assets/originals/95b985517293c2cd5afbf17488eb97a5cf754f24953b65b4a7ef545634b6d274.png)
+[Contexto 6](../../assets/originals/fffb346a04f7c96a9f2c179d800411a49ca06a5e5f90b2319263cbe3fc658d43.png)
+[Contexto 7](../../assets/originals/c0d220d75c99b0116b4d2d0b0414b069d11cca160ef16f368244fdff9d93f7b2.png)
+[Contexto 8](../../assets/originals/fe6554e54741472a1a52de23e4cea0c2bd269da90cde4c5df38f414655c92527.png)
+
