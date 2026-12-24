@@ -26,3 +26,118 @@ Esperamos que todos estudem com atenção e transmitam proativamente, para que o
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/edcf3c41efbac0785ef96181c2c338e0e65e586e9b42388ed97d1c9b8d93b593.png)
 
+## Bloco 2
+
+[Imagem de contexto](../../assets/originals/e01c8170233ab08f09655a3ca825115f4ee6053006d0c92cad9ee4e5336b56cb.png)
+
+```text
+Ferr.:, [2026.12.24 00:09]
+[ Foto ]
+
+Marcia, [2026.12.24 00:35]
+[ Foto ]
+
+Theodore, [2026.12.24 00:50]
+[ Arquivo : 23.12.2026  TIMI—08.pdf ]
+
+Theodore, [2026.12.24 00:50]
+❤️❤️❤️O conteúdo da reunião do diretor-geral Jonathan de 23 de dezembro de 2026, às 20h00, já foi organizado e publicado.
+
+Por favor, descarreguem e guardem atempadamente e partilhem com cada membro da vossa equipa, para os ajudar a conhecer as informações detalhadas e a ficar a par das informações e da organização das atividades mais recentes.
+
+Esperamos que todos estudem com atenção e transmitam proativamente, para que os membros da equipa beneficiem e se desenvolvam em conjunto!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/edcf3c41efbac0785ef96181c2c338e0e65e586e9b42388ed97d1c9b8d93b593.png)
+[Contexto 2](../../assets/originals/e01c8170233ab08f09655a3ca825115f4ee6053006d0c92cad9ee4e5336b56cb.png)
+
+## Bloco 3
+
+[Imagem de contexto](../../assets/originals/bd3d13b74e5d8337049380afed70dbd487d7fd003fef4ad824b8665af72694d3.png)
+
+```text
+Ferr.:, [2026.12.24 00:09]
+[ Foto ]
+
+Marcia, [2026.12.24 00:35]
+[ Foto ]
+
+Theodore, [2026.12.24 00:50]
+[ Arquivo : 23.12.2026  TIMI—08.pdf ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e01c8170233ab08f09655a3ca825115f4ee6053006d0c92cad9ee4e5336b56cb.png)
+[Contexto 2](../../assets/originals/bd3d13b74e5d8337049380afed70dbd487d7fd003fef4ad824b8665af72694d3.png)
+
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/fd779aac80b8c9b58f98f20f5f9e53b3fc9e734dac50f40430940b68008f4aa7.png)
+
+```text
+Junior Almeida, [2026.12.23 23:53]
+[ Foto ]
+
+Junior Almeida, [2026.12.23 23:53]
+[ Foto ]
+
+Ferr.:, [2026.12.24 00:09]
+[ Foto ]
+
+Marcia, [2026.12.24 00:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd3d13b74e5d8337049380afed70dbd487d7fd003fef4ad824b8665af72694d3.png)
+[Contexto 2](../../assets/originals/fd779aac80b8c9b58f98f20f5f9e53b3fc9e734dac50f40430940b68008f4aa7.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/635d5d4cc80a7f3e5d9fa22ed12146328032905a6cc1e5af1ef5ff5bc65cc50c.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.23 21:56]
+no brasil sim sera muito facil calma Theodore estamoa a entrar la
+
+Aline, [2026.12.23 22:02]
+Nem é bem um Shopping, é uma praça de alimentação, género de uma "feira", em Belo horizonte, chama-se mercado central, não sei na tua cidade, Rodrigo. 
+Facílimo fazer num local assim, principalmente sendo no Brasil.
+Em Portugal é pouco provável, mas nada é impossível! 🙌🍀
+
+Nuno Ferreira TIMI, [2026.12.23 22:03]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 22:03]
+[ Foto ]
+
+stanley alberto, [2026.12.23 22:08]
+[ Foto ]
+
+Boni, [2026.12.23 22:47]
+Theodore, também tenho uma pessoa no Brasil que posso desafiar a fechar . isso aqui na verdade é um camelódromo, lojistas conserto de celular
+
+Junior Almeida, [2026.12.23 23:53]
+Mais um levantamento realizado com sucesso!
+
+Junior Almeida, [2026.12.23 23:53]
+[ Foto ]
+
+Junior Almeida, [2026.12.23 23:53]
+[ Foto ]
+
+Ferr.:, [2026.12.24 00:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd779aac80b8c9b58f98f20f5f9e53b3fc9e734dac50f40430940b68008f4aa7.png)
+[Contexto 2](../../assets/originals/79a22b5e58879adf0e1f20da3ca222a096f064eb35cfa2cef37edbec8bf4c224.png)
+[Contexto 3](../../assets/originals/3b2389258efd8f338475fc9f27b15cd548beee2f9ee8d5d088ec846022583917.png)
+[Contexto 4](../../assets/originals/31e9cbeb97c477e979e3678bf911566b0f9582ec557987503884ffe99cebacd2.png)
+[Contexto 5](../../assets/originals/b35fe863ff7b12bbac9687af2236b0c208f7c892064410961584cd0ce06e182a.png)
+[Contexto 6](../../assets/originals/39bdfcd5d6789edcdcb4467860d499068287350ce80ec9609dfcf605d15e2fe0.png)
+[Contexto 7](../../assets/originals/7a48b661da5d3c52bfc33e6ddfaaa26a77a2c705cf8b20c2f3e4b919a9e901b3.png)
+[Contexto 8](../../assets/originals/635d5d4cc80a7f3e5d9fa22ed12146328032905a6cc1e5af1ef5ff5bc65cc50c.png)
+
