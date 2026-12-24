@@ -674,3 +674,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/aaa5a9144980c6754f5fb07e67e0c379dcc2e7091e1a7a129dc1682817bd0e9b.png)
 [Contexto 8](../../assets/originals/b41d116f404f70d12772a34b1b3402f446a4cc0f7168210d450333026afb1786.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/b769ec7c323a164dd2e19a1011f97fb371b135310a8fb309fa17efc95b0d8947.png)
+
+```text
+Balde, [2026.12.23 20:00]
+[ Foto ]
+
+Sacramento, [2026.12.23 20:00]
+Olá 👋🏻 boa tarde a TDS
+
+eliane, [2026.12.23 20:00]
+presente
+
+Repuche, [2026.12.23 20:00]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.23 20:02]
+Boa noite a todos os gestores e parceiros! Eu sou o Jonathan!
+
+TIMI-Jonathan, [2026.12.23 20:02]
+Passou mais uma semana; é um prazer voltar a encontrar-me convosco!
+
+TIMI-Jonathan, [2026.12.23 20:03]
+Antes de a reunião começar, vou distribuir algumas recompensas em USDT para todos!
+
+TIMI-Jonathan, [2026.12.23 20:05]
+Código de resgate da sorte: 847584
+
+TIMI-Jonathan, [2026.12.23 20:07]
+Hoje é 23 de dezembro e amanhã é véspera de Natal. Antes de mais, agradeço a todos por, neste dia tão ocupado e cheio de expetativa, continuarem dispostos a arranjar tempo para participar na reunião desta noite.
+
+TIMI-Jonathan, [2026.12.23 20:07]
+Na semana passada, vi no grupo muitos parceiros a partilhar os seus rendimentos, o progresso das suas equipas e as atividades de intercâmbio presenciais realizadas em diversas cidades.
+
+TIMI-Jonathan, [2026.12.23 20:08]
+E também há muitos parceiros a preparar presentes de Natal, a organizar jantares e a preparar surpresas para as pessoas à sua volta. Ao ver estas imagens, fico realmente muito feliz!
+
+TIMI-Jonathan, [2026.12.23 20:08]
+Hoje, tendo em conta que todos estão ocupados a preparar o Natal, não vou ocupar muito do vosso tempo.
+
+TIMI-Jonathan, [2026.12.23 20:08]
+Primeiro assunto: cartão VIP exclusivo de edição limitada global da TIMI MALL.
+
+TIMI-Jonathan, [2026.12.23 20:09]
+[ Foto ]
+
+TIMI-Jonathan, [2026.12.23 20:09]
+Anteriormente, preparámos cartões VIP exclusivos para os primeiros 2.000 parceiros da MALL. No entanto, devido a erros na gravação do nome em alguns cartões, a empresa já mandou refazê-los.
+
+TIMI-Jonathan, [2026.12.23 20:10]
+Durante este período, também houve muitos parceiros que me contactaram em privado: “Jonathan, antes não consegui obter o cartão VIP; ainda haverá oportunidade mais tarde?”
+
+TIMI-Jonathan, [2026.12.23 20:10]
+Tendo em conta as necessidades de todos, voltei a apresentar um pedido à empresa e, por fim, conseguiram-se 4.000 vagas para o cartão VIP de edição limitada global da TIMI MALL de 2026!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8f88649510d111d74a2579a79c949c9407fb47e0760e936ea927a1f23c2a939f.png)
+[Contexto 2](../../assets/originals/e98e009437729846be8d5eabcfd12db41016261a399f22c0a3c29da5774d8909.png)
+[Contexto 3](../../assets/originals/0b33739ea7fc3bb04411035d42d0019e1bcebf6da9c098ee0c3c01a3c77f923f.png)
+[Contexto 4](../../assets/originals/85e5cc1e3a433c41f8a33f3c678558c358bd5771f4810d97119d030f3c3fb31b.png)
+[Contexto 5](../../assets/originals/708eaf20e66e5b18fbcfae5f4ab921c994119257fcbf6f32722d64fbd8f6c54d.png)
+[Contexto 6](../../assets/originals/9e3c53e9fcc93d4bae34c4e70d208dd71e4701baabba5028a6c478f178a047bc.png)
+[Contexto 7](../../assets/originals/ed9fabe4f922998ad807e32373e5ec237a6cb7854a18b39b7ccb3d002370a2a6.png)
+[Contexto 8](../../assets/originals/b769ec7c323a164dd2e19a1011f97fb371b135310a8fb309fa17efc95b0d8947.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/ec39994d2792db131c9de1180b9a3c0650365aac405cd54d3fe8dc2c9f976b1e.png)
+
+```text
+Maria Freitas, [2026.12.23 20:00]
+presente
+
+Balde, [2026.12.23 20:00]
+[ Foto ]
+
+RICKI PIRI, [2026.12.23 20:00]
+[ Arquivo : IMG-20261223-WA0270.jpg ]
+
+jessica, [2026.12.23 20:00]
+presente Jessica
+
+Luciana, [2026.12.23 20:00]
+Presente
+
+Timi-120-Lar de Idosos, [2026.12.23 20:00]
+Presente
+
+Gia ❤️🎶💚🎶❤️, [2026.12.23 20:00]
+[ Foto ]
+
+João Victor, [2026.12.23 20:00]
+presente
+
+Marcelo, [2026.12.23 20:00]
+presente
+
+MCruz82, [2026.12.23 20:00]
+boa noite
+
+Paula Marques, [2026.12.23 20:00]
+James Vick
+
+Almeida, [2026.12.23 20:00]
+Presente
+
+Cris, [2026.12.23 20:00]
+Vamos equipa!!!!!👏🏼
+
+Cla, [2026.12.23 20:00]
+Presente
+
+Nobre, [2026.12.23 20:00]
+Ja Não pediram 500 mil vezes pra não dizer BOA NOITE?!?!
+
+Guilherme, [2026.12.23 20:00]
+Hope
+
+Tavares, [2026.12.23 20:00]
+presentes este Natal não faltam 😄😄😄
+
+Alin, [2026.12.23 20:00]
+Boa noite presente na reunião
+
+Elsa Morgado, [2026.12.23 20:00]
+boa noite
+
+Balde, [2026.12.23 20:00]
+[ Foto ]
+
+Sacramento, [2026.12.23 20:00]
+Olá 👋🏻 boa tarde a TDS
+
+eliane, [2026.12.23 20:00]
+presente
+
+Repuche, [2026.12.23 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad8990a052465e98a088cc67031adca8f580859e6c5cf3c9aa34d132dbf1b230.png)
+[Contexto 2](../../assets/originals/0341c6511985c5451eb192ae49ce6eb650d1d1cd7cd1fe793d3f68cb53164b82.png)
+[Contexto 3](../../assets/originals/9facbd5e70bff18484eed399fcea0b0e83ddfe5df1d8b91f79b92eae72923f79.png)
+[Contexto 4](../../assets/originals/a3463cc60a9f685e139e8a588b370d76a050b427f9ed725bee577ae03b12b97e.png)
+[Contexto 5](../../assets/originals/9b54a79c51641bc4a9b8c339f49bf89d2860ac29109eef47788ccf363ca709b9.png)
+[Contexto 6](../../assets/originals/f88ab02b9b10bb96b56744f20712f8422371696bc7de96cca919d7fce985816a.png)
+[Contexto 7](../../assets/originals/c83f1a305c4fac845d0c1c4693b3b07225de38b33249afe960705ad9f52df0a2.png)
+[Contexto 8](../../assets/originals/ec39994d2792db131c9de1180b9a3c0650365aac405cd54d3fe8dc2c9f976b1e.png)
+
