@@ -1754,3 +1754,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d474725a7519355220ac25c5449b32d487b6dc79242514eea60b2df323fd3e98.png)
 [Contexto 8](../../assets/originals/3c34ab82603b0becacd9b1167e7696f80a4272932df4a5ba2685edc485b2428b.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/0187dbe972e40870716cf0d04abf435c7f643c81a7aa5217503fbbb7973aad95.png)
+
+```text
+nuno, [2026.12.23 20:00]
+[ Foto ]
+
+Ricardo, [2026.12.23 20:00]
+[ Foto ]
+
+Marco Brandão, [2026.12.23 20:00]
+Boa noite
+
+Paula, [2026.12.23 20:00]
+presente
+
+Mikael, [2026.12.23 20:00]
+[ Foto ]
+
+escobar, [2026.12.23 20:00]
+n
+
+Beatrizandrade, [2026.12.23 20:00]
+presente
+
+João Alexandre, [2026.12.23 20:00]
+boa noite
+
+batista, [2026.12.23 20:00]
+Presente
+
+Ana Azevedo, [2026.12.23 20:00]
+Boa noite TIMI
+
+Tamang, [2026.12.23 20:00]
+Presente
+
+Simoes1974, [2026.12.23 20:00]
+Boa noite a todos!!!!!
+Presente.✌
+
+paka, [2026.12.23 20:00]
+Mbora levar para cima
+
+Mikael, [2026.12.23 20:00]
+[ Foto ]
+
+Correia, [2026.12.23 20:00]
+presente para a reunião
+
+Charlotte, [2026.12.23 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c34ab82603b0becacd9b1167e7696f80a4272932df4a5ba2685edc485b2428b.png)
+[Contexto 2](../../assets/originals/5793bec126dae0ff9e13536a96e8833f55d341e1e0ac0715d64fd2a5260b6970.png)
+[Contexto 3](../../assets/originals/ea0b16c37e256bfb695136104ce95197c8d6e5327f468ee55fbbaca0d06e8282.png)
+[Contexto 4](../../assets/originals/7014717b0e94d4f4ae32ccbc484152a988c582d834ac7b07d9d845126f2c4578.png)
+[Contexto 5](../../assets/originals/4a88606a49cfc584ddf6e3b0dbbf3e8be84d00ecd611986fc328d65338835507.png)
+[Contexto 6](../../assets/originals/982110a08471f5875277e0e54d7a490abbeb79fc970cafebbde1d707da364415.png)
+[Contexto 7](../../assets/originals/05fb0a084652c2b1c4dce061ab6b0afdc2256bacc2e472a145604eb2a17c9c34.png)
+[Contexto 8](../../assets/originals/0187dbe972e40870716cf0d04abf435c7f643c81a7aa5217503fbbb7973aad95.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/27874ad1107a0f4edba19f4cb3e4e28a24ddc89d7e2c87fafdcc259f6760f460.png)
+
+```text
+Mikael, [2026.12.23 20:00]
+[ Foto ]
+
+Rafael, [2026.12.23 20:00]
+Boa noite
+
+Mikael, [2026.12.23 20:00]
+[ Foto ]
+
+nuno, [2026.12.23 20:00]
+[ Foto ]
+
+Ricardo, [2026.12.23 20:00]
+[ Foto ]
+
+Marco Brandão, [2026.12.23 20:00]
+Boa noite
+
+Paula, [2026.12.23 20:00]
+presente
+
+Mikael, [2026.12.23 20:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/857238b66d2fa1e631af34027897289e80b070e5b77ee76749021fc7d486e8c8.png)
+[Contexto 2](../../assets/originals/e7896e5a46fc7353e20e7e1df725c5010453c81a30b26b1922c88c0d57303d32.png)
+[Contexto 3](../../assets/originals/dc8e7f6711ff1cacdcef222a42659ff9367ae39c0cb785c2481e54f8f67ed354.png)
+[Contexto 4](../../assets/originals/cbc07f52541d6b3ef56315b25ffe29ce140a8bee877e78c498ac9e0e8bb3c60f.png)
+[Contexto 5](../../assets/originals/7dee5e2ec9ef73a15bdd6005fc69737365bf41410bf88f9427c97d3318e474e5.png)
+[Contexto 6](../../assets/originals/51f0852fd9ef23936287f91cdd8b72a02ac67ddfed600200a352603914d1c201.png)
+[Contexto 7](../../assets/originals/92a7ab70d18b535eb2580d1f96fe48090a3f4063b5b49be27908d3453291570a.png)
+[Contexto 8](../../assets/originals/27874ad1107a0f4edba19f4cb3e4e28a24ddc89d7e2c87fafdcc259f6760f460.png)
+
