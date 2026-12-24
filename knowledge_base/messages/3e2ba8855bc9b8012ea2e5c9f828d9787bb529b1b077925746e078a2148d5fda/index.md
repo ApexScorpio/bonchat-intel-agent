@@ -5282,3 +5282,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/84e86cd5b6ef478030f31f5c68748b578fabe31fe1a065192d4dcf496a384ec3.png)
 [Contexto 8](../../assets/originals/b6caee05ec810561123778b0607545d8348833f39a6ea69136362e1f7e23636f.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/5b7b73dc70a1d4b6de4a9a16e9adf50eb4a70247a0f632b1974363f701598e19.png)
+
+```text
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+Olá pessoal boa tarde vim aqui para dar um exemplo de como fazer sua atividade de prenda de Natal a Amigos e vizinhos...
+Eu estou na casa de amigos comprei uma prenda para cada e fizemos vídeos de agradecimento *muito SIMPLES*...
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.23 16:32]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 16:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6caee05ec810561123778b0607545d8348833f39a6ea69136362e1f7e23636f.png)
+[Contexto 2](../../assets/originals/c3c2a2066f5b690c7bfeb7827df2d118a9ccb9063e47639a2b8875dd71330216.png)
+[Contexto 3](../../assets/originals/6caf89fc4b28c1a027fe75d61d1fbe3bba5f3b3906c97e86e6439bbb4df06767.png)
+[Contexto 4](../../assets/originals/cc12adb3fc5b64dd79b8c6437a929d5c29095936aed2b2f5e98198e09254911b.png)
+[Contexto 5](../../assets/originals/20cb397860becbff136548f5756cbb805ab84dd27ea817f544689f63de9958b0.png)
+[Contexto 6](../../assets/originals/1038c1042b800c47b2862af2135921788b63bc4d09017212f3981128b1c54177.png)
+[Contexto 7](../../assets/originals/8a4034a08605fdf30abe19981ceded3a2ada51de30b73192fe0287236539adc0.png)
+[Contexto 8](../../assets/originals/5b7b73dc70a1d4b6de4a9a16e9adf50eb4a70247a0f632b1974363f701598e19.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/afadfafcef93d5c4d88e9bab5964d8be349c641f87a881cbd44e708ca5d1e994.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.23 16:28]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 16:28]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 16:28]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.23 16:29]
+Mais uma parceira a chegar a agente Nível 1 parabéns Fátima vamos juntos contra tudo e contra todos
+
+Nuno Ferreira TIMI, [2026.12.23 16:29]
+É claro eu agente Nível 2
+
+Nuno Ferreira TIMI, [2026.12.23 16:29]
+💪
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.23 16:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b7b73dc70a1d4b6de4a9a16e9adf50eb4a70247a0f632b1974363f701598e19.png)
+[Contexto 2](../../assets/originals/fda20706f032a86fa6429c94c66a9f8d98cf3d763aa3c89de23900b892b22d24.png)
+[Contexto 3](../../assets/originals/92bb4fc0109c64917dc194f7bd7ac6eba9ac01b9244e77f2879f9c63e5033c98.png)
+[Contexto 4](../../assets/originals/b6fbb55f65a00178a3992c77e5df87ff4a8cbc6af46af74394bc379a58f6ab6f.png)
+[Contexto 5](../../assets/originals/83374bc169d810eb24bd2adbfbb36b6f4dc903e6ff7775e5cd381aa6d528d7b3.png)
+[Contexto 6](../../assets/originals/86a01ca4578aacf37bcff791b33ea06d5c7e88c9c13c907a6c5d3a1f59f92147.png)
+[Contexto 7](../../assets/originals/1bd9e0d5d515ddabcb1f90f52422c7cdd4f8fae5929d7357da9732c60ce1f71c.png)
+[Contexto 8](../../assets/originals/afadfafcef93d5c4d88e9bab5964d8be349c641f87a881cbd44e708ca5d1e994.png)
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/aadfd522a5e3b4ea3c48cf06c6af41483ccf4d85a3612e293d33ac0f5852b25d.png)
+
+```text
+Fatima Carvalho, [2026.12.23 16:27]
+[ Foto ]
+
+Fatima Carvalho, [2026.12.23 16:27]
+Mais uma entrega
+
+Sandra, [2026.12.23 16:28]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 16:28]
+[ Foto ]
+
+Paula Ferreira, [2026.12.23 16:28]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 16:28]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.23 16:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13ebf4bf9852561df063fbfe161bf876e3e4dada2145d8f34c304297a8331379.png)
+[Contexto 2](../../assets/originals/875b148ad2178e2f899b45cef366c6eec276ecf2e8a7d13a5e10ac3e99def76f.png)
+[Contexto 3](../../assets/originals/94106e7e9c09f4d17cefe453e89a725e2df57f37dd3dbf817bf37825a97e7086.png)
+[Contexto 4](../../assets/originals/702c249fbc8d4277c34ce2c130c1f1529047ef2ed05563be88edd19f6b53b51d.png)
+[Contexto 5](../../assets/originals/3d9ff86c5bf54b39ff08ea0c2cdeb18525870d9b012f2ba33324bcd5a84d6006.png)
+[Contexto 6](../../assets/originals/64e3e79ba92ff7b8ec39e630fe8f47cdc17981b3837137e615ba9a6a0aec19f3.png)
+[Contexto 7](../../assets/originals/3e8058282d3ee890883ff7ad920dab71122b1e4d54477bd5773b12b2ccd6ebc3.png)
+[Contexto 8](../../assets/originals/aadfd522a5e3b4ea3c48cf06c6af41483ccf4d85a3612e293d33ac0f5852b25d.png)
+
