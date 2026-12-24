@@ -578,3 +578,146 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1990cb33ae6de8bcc5e673aefa919cb919188e630d7138999b9ac8b6d9b91111.png)
 [Contexto 8](../../assets/originals/7bf3fdea165b2b707e7874e38db5e63a5d094bf6c39a5c28f8be4fbb8db45e6e.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/006edccaa1109eab8b2e7e5b7feb9320910a97fa2c6e069a456e37fcabfb3e17.png)
+
+```text
+Nicoly, [2026.12.23 20:45]
+UM AGRADECIMENTO ESPECIAL! 💚
+
+Gostaríamos de deixar o nosso agradecimento especial ao Jonathan e ao James Vick, por tudo aquilo que nos proporcionam, pela confiança, pelas oportunidades e pelos ganhos que vão muito além do financeiro.
+
+São oportunidades que nos permitem sonhar mais alto, conquistar nossos objetivos e, principalmente, proporcionar uma vida melhor, mais tranquila e com mais qualidade para as nossas famílias. Afinal, não se trata apenas de ganhos financeiros, mas da possibilidade de oferecer mais conforto, segurança e felicidade a quem mais amamos.
+
+A nossa gratidão também à TIMI, por existir e por nos permitir fazer parte deste projeto, que representa tantas possibilidades de crescimento, desenvolvimento e realização.
+
+Da nossa parte, fica o compromisso de continuarmos dando sempre o nosso melhor, com dedicação, união, responsabilidade e empenho, contribuindo para que a TIMI continue evoluindo, crescendo e conquistando cada vez mais espaço no mercado, atraindo novos parceiros e levando o seu nome cada vez mais longe, por Portugal e pelo mundo fora!
+
+Acreditamos que grandes conquistas são construídas por pessoas que compartilham dos mesmos objetivos e caminham juntas em busca de um futuro melhor.
+
+Jonathan e James Vick, fica aqui o nosso muito obrigado!
+
+Que este seja apenas o começo de uma longa caminhada de conquistas, crescimento, sucesso e prosperidade.
+
+Juntos, somos parte desta história! 💚🚀
+
+@James @Jonathan
+
+mariocosta, [2026.12.23 20:46]
+[ Foto ]
+
+Marina, [2026.12.23 20:46]
+🎄 Feliz Natal! Obrigado a todos e boa noite!
+
+PADRINHO, [2026.12.23 20:47]
+A Timi mall foi aberta em direccao aos ja parceoros da TIMI. É mais uma oportunidade que a empresa proporciona aos seus associados e por consequencia tambem aos novos parceiros.Nesta possibilidade dos parceiros conseguirem mais beneficios pralém das bicicletas e para ter esse beneficio existe uma serie de produtos (elementos tais como luvas ; capacetes, chuteiras .calcado) relacionados com a imagem bicicleta tem que se comprar e tem um periodo de rendimento e também a percentagem retirada é 5%. O plano é bastante atraente e muito bom . Força amigo.
+
+cledjane, [2026.12.23 20:48]
+alguém me poderia ajudar não estou no grupo da arca dos sonhos e nem timi-08??
+
+Liliana_Leal 🥰❤️, [2026.12.23 20:50]
+mas aqui nao somos todos do mesmo gestor, por isso grupos diferentes
+
+mariocosta, [2026.12.23 20:51]
+[ Foto ]
+
+OLIM, [2026.12.23 20:51]
+So o gestor  a que por por no grupo  0.8
+
+JSoares, [2026.12.23 20:51]
+Bom Natal para todos e vossos familiares
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7bf3fdea165b2b707e7874e38db5e63a5d094bf6c39a5c28f8be4fbb8db45e6e.png)
+[Contexto 2](../../assets/originals/4dc352366478af92f5bfeaa000dd7e54260bdb2eaec85be5b0aa2e762e7ff2ee.png)
+[Contexto 3](../../assets/originals/72280de1ec92d525ef4f412de0e07bb7bf4794d4478b4c33e671f3b170374c60.png)
+[Contexto 4](../../assets/originals/2a16da8a25999d56b16e35140c14434bb644e68bcab369a5298bfca51e356847.png)
+[Contexto 5](../../assets/originals/285d0ff340b9faf2475041f9b5e488c0ac5f4cf5932d06a0da5d55b4a30a3ec5.png)
+[Contexto 6](../../assets/originals/e96323fd82533ded92e33f658e1fad551c96560cd2b8fa61528249c770585ef8.png)
+[Contexto 7](../../assets/originals/27f7ec07d6d0d515920504ce1889fb100dfb1b53cb181cdd5fbee6407bbd04f6.png)
+[Contexto 8](../../assets/originals/006edccaa1109eab8b2e7e5b7feb9320910a97fa2c6e069a456e37fcabfb3e17.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/5d3cc5ba0f62a6e893718ce1b66cd3a0e5951bee0aa4e1bfd867b797fbcbd1a2.png)
+
+```text
+Maria Soares, [2026.12.23 20:44]
+[ Foto ]
+
+Sousa, [2026.12.23 20:44]
+👍🏽
+
+MORETTO, [2026.12.23 20:44]
+Da hora muito bom
+
+Cesar, [2026.12.23 20:44]
+Bom Natal a todos. Com saúde e paz.
+
+marcus, [2026.12.23 20:44]
+Boa tarde a todos
+
+Ana Rita, [2026.12.23 20:44]
+Obrigada
+
+marluce vasconcelos, [2026.12.23 20:44]
+obrigada
+
+Vale, [2026.12.23 20:44]
+[ Foto ]
+
+Ingrid Barros, [2026.12.23 20:45]
+Bom natal a todos
+
+Ana Rita, [2026.12.23 20:45]
+Boa noite
+
+MORETTO, [2026.12.23 20:45]
+Creio que é um código da sorte que eles vaum enviar á meia noite
+
+gege, [2026.12.23 20:45]
+Eu não sei
+
+Francisca, [2026.12.23 20:45]
+[ Foto ]
+
+Sousa, [2026.12.23 20:45]
+e enviam a onde?
+
+Ingrid Barros, [2026.12.23 20:45]
+Horário de Portugal 00:00??
+
+Nicoly, [2026.12.23 20:45]
+UM AGRADECIMENTO ESPECIAL! 💚
+
+Gostaríamos de deixar o nosso agradecimento especial ao Jonathan e ao James Vick, por tudo aquilo que nos proporcionam, pela confiança, pelas oportunidades e pelos ganhos que vão muito além do financeiro.
+
+São oportunidades que nos permitem sonhar mais alto, conquistar nossos objetivos e, principalmente, proporcionar uma vida melhor, mais tranquila e com mais qualidade para as nossas famílias. Afinal, não se trata apenas de ganhos financeiros, mas da possibilidade de oferecer mais conforto, segurança e felicidade a quem mais amamos.
+
+A nossa gratidão também à TIMI, por existir e por nos permitir fazer parte deste projeto, que representa tantas possibilidades de crescimento, desenvolvimento e realização.
+
+Da nossa parte, fica o compromisso de continuarmos dando sempre o nosso melhor, com dedicação, união, responsabilidade e empenho, contribuindo para que a TIMI continue evoluindo, crescendo e conquistando cada vez mais espaço no mercado, atraindo novos parceiros e levando o seu nome cada vez mais longe, por Portugal e pelo mundo fora!
+
+Acreditamos que grandes conquistas são construídas por pessoas que compartilham dos mesmos objetivos e caminham juntas em busca de um futuro melhor.
+
+Jonathan e James Vick, fica aqui o nosso muito obrigado!
+
+Que este seja apenas o começo de uma longa caminhada de conquistas, crescimento, sucesso e prosperidade.
+
+Juntos, somos parte desta história! 💚🚀
+
+@James @Jonathan
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/006edccaa1109eab8b2e7e5b7feb9320910a97fa2c6e069a456e37fcabfb3e17.png)
+[Contexto 2](../../assets/originals/522346bf8275bf0cea9ebe30fce06ca1395c405b8f34964aefcc0e504cdb5680.png)
+[Contexto 3](../../assets/originals/3da421a1c8b11c6516bcd7986f21fec7e3e0f98bde554b6bfb1fd16862c12359.png)
+[Contexto 4](../../assets/originals/8ad665a920af0caba45b99c2209f6f941aa910a9e7ce46fa5f206bb58c8d6c20.png)
+[Contexto 5](../../assets/originals/c6b3b1b912c2af95c602f04c7d979d140e6971fcaf6c1b8af0b31c07ba490771.png)
+[Contexto 6](../../assets/originals/2a46d41a74351d58d76e257ed3a54de8e2b22bafcd3c4b91aba32b74e5ab584f.png)
+[Contexto 7](../../assets/originals/d7b2f094ea7e8a73d2ebdfc31bc50bd0c3227f7d070977740d04f7113dab33f6.png)
+[Contexto 8](../../assets/originals/5d3cc5ba0f62a6e893718ce1b66cd3a0e5951bee0aa4e1bfd867b797fbcbd1a2.png)
+
