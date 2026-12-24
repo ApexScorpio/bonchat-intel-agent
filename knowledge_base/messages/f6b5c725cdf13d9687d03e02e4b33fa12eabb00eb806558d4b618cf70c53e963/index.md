@@ -8759,3 +8759,169 @@ Boa noite
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/fa5e7d240ed730a4f616aeccf0f70bce504005aac694984d51a083060f8e8d7e.png)
 
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/7273d57e2ab4976c7e66a8973cef2d649bb3faf6f4a9c2f7bb147fb7a1330fb7.png)
+
+```text
+Bruno Rodrigues, [2026.12.23 19:43]
+vamos pra novidade
+
+Mendonca, [2026.12.23 19:43]
+[ Foto ]
+
+João Batista, [2026.12.23 19:43]
+Presente para a reunião
+
+rego, [2026.12.23 19:43]
+boa noite  presente
+
+marylene, [2026.12.23 19:43]
+bonsoir
+
+Mikael, [2026.12.23 19:43]
+[ Foto ]
+
+moleiro, [2026.12.23 19:44]
+[ Arquivo : PHOTO-2026-12-23-19-43-09.jpg ]
+
+marylene, [2026.12.23 19:44]
+presente
+
+ira, [2026.12.23 19:44]
+presente
+
+Bettencourt, [2026.12.23 19:44]
+boa noite
+
+Djeka, [2026.12.23 19:44]
+Boa noite
+
+Carla, [2026.12.23 19:44]
+presente
+
+Madalena Rodrigues, [2026.12.23 19:44]
+Olá boa noite 
+Presente pra reunião
+
+bmatos, [2026.12.23 19:44]
+boa noite
+
+marie pierre, [2026.12.23 19:44]
+Présente
+
+Tiago, [2026.12.23 19:44]
+[ Foto ]
+
+jeison maia, [2026.12.23 19:44]
+Boa noite
+
+Tiago, [2026.12.23 19:44]
+Olá a todos, sou o Tiago. Acabei de convidar 1 amigo para se juntar à TIMI.
+
+Nível de entrada do novo membro: 2700 USDT (T5)
+Ganho desta vez: 405 USDT de comissão de recrutamento
+Recompensa de 50% da comissão de convite: 202.5 USDT
+Rendimento acumulado: 607.5 USDT
+O meu amigo recebeu 7 dias de direito de utilização T6: 121x7=847 USDT
+
+Obrigado ao meu gestor pela ajuda; e obrigado à empresa TIMI.
+
+Nayara, [2026.12.23 19:44]
+presente
+
+Marisa Silva, [2026.12.23 19:44]
+Boa noite
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fa5e7d240ed730a4f616aeccf0f70bce504005aac694984d51a083060f8e8d7e.png)
+[Contexto 2](../../assets/originals/215b114aa80beabcad0acf8f64ef29557b999dddb8412fbe68fbaeeab1d185e1.png)
+[Contexto 3](../../assets/originals/9b099192a7ed7a0e8ebc772946d142d868053fcc51c1e015c8d5085d6a6d252e.png)
+[Contexto 4](../../assets/originals/ae1569f9e0aa84604ed9ca41a9c7443e6917b41434d03930bfc1dcb14a39a97e.png)
+[Contexto 5](../../assets/originals/20fc452a1d2d8e6a28c08150baf774b76cacdc190de77eca574ba6536c2d29db.png)
+[Contexto 6](../../assets/originals/888c0429836e7af89adcfe3742e6c77ddd4191da9129cc47ea0f0afe34112841.png)
+[Contexto 7](../../assets/originals/37684dd1b126ddc62e914179162f78af8de8984da243f20d8a1ee8bdee80d7a9.png)
+[Contexto 8](../../assets/originals/7273d57e2ab4976c7e66a8973cef2d649bb3faf6f4a9c2f7bb147fb7a1330fb7.png)
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/f322065a7ce3b2586ed60579cbcdf657bba43c5e96487177b3f35efc82853c40.png)
+
+```text
+Aliona, [2026.12.23 19:42]
+[ Foto ]
+
+Issac Velozo, [2026.12.23 19:42]
+Presente para a reunião com o Jonathan
+
+Américo Ferreira, [2026.12.23 19:42]
+[ Foto ]
+
+Cláudia, [2026.12.23 19:43]
+Olá a todos, sou a Cláudia 
+
+Anteriormente, a minha equipa tinha apenas 2 membros. ontem, consegui recrutar o terceiro membro e fui promovida a Agente Júnior S Elite.
+
+Comissão de recrutamento: 84 USDT\
+Prémio de promoção a Agente Júnior: 80 USDT\
+Prémio de S Elite Júnior: 150 USDT
+prêmio de desafio do Alexey: 50 Usdt 
+
+💰 Total de prémios recebidos: 364 USDT!
+
+Obrigado ao gerente Alexey! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+gomes, [2026.12.23 19:43]
+Presente
+
+Aliona, [2026.12.23 19:43]
+Presente Boa noite
+
+Ana pimpão, [2026.12.23 19:43]
+presente
+
+Patrocinio, [2026.12.23 19:43]
+Presente
+
+Nataliya, [2026.12.23 19:43]
+presente
+
+Gilberto, [2026.12.23 19:43]
+Presente para a reunião
+
+Tiago, [2026.12.23 19:43]
+presente
+
+Patrocinio, [2026.12.23 19:43]
+Boa noite
+
+Araújo, [2026.12.23 19:43]
+Áui
+
+Bruno Rodrigues, [2026.12.23 19:43]
+vamos pra novidade
+
+Mendonca, [2026.12.23 19:43]
+[ Foto ]
+
+João Batista, [2026.12.23 19:43]
+Presente para a reunião
+
+rego, [2026.12.23 19:43]
+boa noite  presente
+
+marylene, [2026.12.23 19:43]
+bonsoir
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7273d57e2ab4976c7e66a8973cef2d649bb3faf6f4a9c2f7bb147fb7a1330fb7.png)
+[Contexto 2](../../assets/originals/39d4d3b782a0d033565cfe225692242550d7a036dac6b4880c15fceb8f686b4c.png)
+[Contexto 3](../../assets/originals/1f1b8072bb41b7074b830d8e06239748ce2639c843af1853cafa0369181ce812.png)
+[Contexto 4](../../assets/originals/11302b8b12d30af277052d374f5490eaf00e9ee6bb2a7bcb2273c9ecb528599b.png)
+[Contexto 5](../../assets/originals/135c75620895342f621aecb77c0a04be9f398d14aba11b369d335a752c29bbab.png)
+[Contexto 6](../../assets/originals/172890561f97f43c1bcc7274483444f2da27b906ecbc34fdbe8d5a3a61f20227.png)
+[Contexto 7](../../assets/originals/f29f675911cde3965353c052711d2f1aa40bda9e21bd3aa9bf2ecdd0d5af1bcf.png)
+[Contexto 8](../../assets/originals/f322065a7ce3b2586ed60579cbcdf657bba43c5e96487177b3f35efc82853c40.png)
+
