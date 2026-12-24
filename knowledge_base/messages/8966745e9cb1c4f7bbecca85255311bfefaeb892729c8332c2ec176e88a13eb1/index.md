@@ -2294,3 +2294,183 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/ba4cdb0f368c7a9530c2b0822e573e0ed252694a2403758526ae1722192c4c89.png)
 [Contexto 9](../../assets/originals/09d98cd8663e6156da894ff1eba1e4f00a9748a922d1f997dd47b79d0b810ad0.png)
 
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/3df39bf5fff28b124dfc98736e12cd632b45d717b7535daa1ddf900826e2e7f3.png)
+
+```text
+Irlla Magalhães, [2026.12.23 19:59]
+[ Foto ]
+
+costa, [2026.12.23 19:59]
+boa noite
+
+Beatriz, [2026.12.23 19:59]
+Presente
+
+sergio, [2026.12.23 19:59]
+Presente
+
+ismael, [2026.12.23 19:59]
+[ Foto ]
+
+OtaciliaSilva, [2026.12.23 19:59]
+Equipe Alexey
+
+Balde, [2026.12.23 19:59]
+Boa noite
+
+maria neves, [2026.12.23 19:59]
+Presente
+
+nuno, [2026.12.23 19:59]
+[ Foto ]
+
+RBP, [2026.12.23 19:59]
+[ Foto ]
+
+SiriusBar, [2026.12.23 19:59]
+[ Foto ]
+
+Wellington, [2026.12.23 19:59]
+equipe Belém-PA presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a02a4157ec032730feee86cfc4ee61e25eecd3109421a99bcff973e92cb0d6dd.png)
+[Contexto 2](../../assets/originals/00a109cdd92c87467707efd67aaf8fabfbf87a762a3bf4af91d36b7a2e46759c.png)
+[Contexto 3](../../assets/originals/bac35b625c89ccd18791bf1b0c535a1c71b151ac988b31b4e3b34753aa53e01f.png)
+[Contexto 4](../../assets/originals/89110ab31bb7638bcbff9b71ed016e2ea9fa93ce7c2e02d0bd7502541e256e20.png)
+[Contexto 5](../../assets/originals/b68d25c0523a8db3c14545bf9ac27edd98cded842ccd431e8a0ed02437c880de.png)
+[Contexto 6](../../assets/originals/7d04c92949d91079431810cbbd92e7933ad43700056a22db1648fc2927ca9933.png)
+[Contexto 7](../../assets/originals/7163d7c6b9f0e4afc26be20a6910cfcbeaf5de026aa45e09b4bc9300d7a5c345.png)
+[Contexto 8](../../assets/originals/3df39bf5fff28b124dfc98736e12cd632b45d717b7535daa1ddf900826e2e7f3.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/549b24461a746ef06e1b58435a62aa2cff125c98f71ac66a86327488f669ef09.png)
+
+```text
+Mendonca, [2026.12.23 19:59]
+[ Foto ]
+
+Leticia, [2026.12.23 19:59]
+Boa noite
+
+Cintia, [2026.12.23 19:59]
+hop
+
+Fred, [2026.12.23 19:59]
+Presente para reunião, equipe Theodore!
+
+Ferreira, [2026.12.23 19:59]
+Boa noite
+
+Márcia Sacuienga, [2026.12.23 19:59]
+[ Foto ]
+
+AfonsoMaria, [2026.12.23 19:59]
+boa noite
+
+Antonio, [2026.12.23 19:59]
+Aqui
+
+Ester, [2026.12.23 19:59]
+presente
+
+Francisco, [2026.12.23 19:59]
+presente
+
+Dias, [2026.12.23 19:59]
+la começam eles com o boa noite mesmo sabendo que é proibido
+
+Alis, [2026.12.23 19:59]
+Team Theodore presente
+
+castanheira, [2026.12.23 19:59]
+presente
+
+Irlla Magalhães, [2026.12.23 19:59]
+[ Foto ]
+
+costa, [2026.12.23 19:59]
+boa noite
+
+Beatriz, [2026.12.23 19:59]
+Presente
+
+sergio, [2026.12.23 19:59]
+Presente
+
+ismael, [2026.12.23 19:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3df39bf5fff28b124dfc98736e12cd632b45d717b7535daa1ddf900826e2e7f3.png)
+[Contexto 2](../../assets/originals/8e3d9f0d924affbcacaf3c1957280b2020559ef501bcabd51c7191c5546b904a.png)
+[Contexto 3](../../assets/originals/dde3a69ede44489148cbc001525dbbb0b16edbbb0ba77caa1e614bd4aacfed87.png)
+[Contexto 4](../../assets/originals/3ef81cdb859266a6e98f053b670c6b1cbd9c905fd8d5e7d592f4b045a606c2b5.png)
+[Contexto 5](../../assets/originals/589ba5e78aeed53383375207df9ada8abda4d04eb00d8abf5cea816aee3fa97b.png)
+[Contexto 6](../../assets/originals/b40599d9cbae01ff1fdcde86fe34a55b5e64fd598c4503acccb4de6d30cd3bf4.png)
+[Contexto 7](../../assets/originals/13100ad09150316083c3aab46fd1633885e2a38475e84ba040135c8c7eb7bcdb.png)
+[Contexto 8](../../assets/originals/549b24461a746ef06e1b58435a62aa2cff125c98f71ac66a86327488f669ef09.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/55d1ef5ad62a009c1b30bb5529845e34103299934f1a7096fe55e62868a07406.png)
+
+```text
+fernando rezende, [2026.12.23 19:59]
+Presente
+
+laurinda, [2026.12.23 19:59]
+[ Foto ]
+
+Irlla Magalhães, [2026.12.23 19:59]
+[ Foto ]
+
+OtaciliaSilva, [2026.12.23 19:59]
+Presente
+
+Moraes, [2026.12.23 19:59]
+Presente 🎁
+
+Andriy Atamanyuk, [2026.12.23 19:59]
+Vamos lá
+
+Carlos Oliveira, [2026.12.23 19:59]
+presente
+
+Martins, [2026.12.23 19:59]
+boa noite
+
+Mendonca, [2026.12.23 19:59]
+[ Foto ]
+
+Leticia, [2026.12.23 19:59]
+Boa noite
+
+Cintia, [2026.12.23 19:59]
+hop
+
+Fred, [2026.12.23 19:59]
+Presente para reunião, equipe Theodore!
+
+Ferreira, [2026.12.23 19:59]
+Boa noite
+
+Márcia Sacuienga, [2026.12.23 19:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/431de58cbd48ff1678ba9af69885c8310f46ef3b419cee435e5a76c047b2cc55.png)
+[Contexto 2](../../assets/originals/92e6b654ef28521bab82d6e01b3886021c97259e83fb1dc4de45a5846d2eb932.png)
+[Contexto 3](../../assets/originals/322ddd442418762518d29f6cf63baf17ad4171010aeb8531e6841673cea208b8.png)
+[Contexto 4](../../assets/originals/b88ff761514d050d43aa3af564c7340c14df9c01014c4d3604e935825d241574.png)
+[Contexto 5](../../assets/originals/7228f1eb73878650d852a09c8abb7020ff2c87f06c82f3811ef33f564c0c456d.png)
+[Contexto 6](../../assets/originals/d6c2f750adfa1c764ba5fb90357affbef182896679d530b7a7e944654e281147.png)
+[Contexto 7](../../assets/originals/a442dce2901294ad953ec3f75534eb001ffa6ce9dff892b19c9b2e846e3dd7f8.png)
+[Contexto 8](../../assets/originals/55d1ef5ad62a009c1b30bb5529845e34103299934f1a7096fe55e62868a07406.png)
+
