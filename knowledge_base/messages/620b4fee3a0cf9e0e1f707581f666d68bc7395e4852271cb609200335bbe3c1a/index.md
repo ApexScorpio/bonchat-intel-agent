@@ -19972,3 +19972,146 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/061898b133ffe50d1ab40b88a0cd64ea6922769c1e282a4ff86afa6c197a6678.png)
 [Contexto 9](../../assets/originals/2039c3d68909ce0b3047d3c5c678d8233226ff17b17b90868857f1b5e71e14b0.png)
 
+## Bloco 367
+
+[Imagem de contexto](../../assets/originals/4a7ca30edea8f2b563a8b6f03039650f6cbe56d32ddc6b7559754542834676ac.png)
+
+```text
+TIMI--NO.08, [2026.12.23 11:11]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Mungongo, [2026.12.23 11:22]
+573854
+
+M、aA, [2026.12.23 11:22]
+Obrigado pelo aviso do administrador vou participar na reunião a horas
+
+nunes, [2026.12.23 11:23]
+[ Foto ]
+
+M、aA, [2026.12.23 11:24]
+[ Foto ]
+
+Doriel, [2026.12.23 11:24]
+[ Foto ]
+
+Vânia, [2026.12.23 11:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2039c3d68909ce0b3047d3c5c678d8233226ff17b17b90868857f1b5e71e14b0.png)
+[Contexto 2](../../assets/originals/cc3890a6b030bc7ff0199f0513aa8ffef84156c2878eff38f3c1db31c3de2b99.png)
+[Contexto 3](../../assets/originals/61f537bf3702ec86fd0630cc3897dc1d68d49afefd0e7c31beac8986bff84d21.png)
+[Contexto 4](../../assets/originals/499426c7eb7523c2c42604a5eb44d86e9f605163dfad31150e07b47df45d43fc.png)
+[Contexto 5](../../assets/originals/b2df724b163bca1e36406ec2f30b899f964518cfcfe001296248ab6f843f0f4d.png)
+[Contexto 6](../../assets/originals/6332e62237ae393e5bd79553b7b41b6f1aed0cd813cb141424c2e634281ed15e.png)
+[Contexto 7](../../assets/originals/f9dbdbf4783310ececf56b27d75928185ac3ac21a78c09e9f6a967affae1b6de.png)
+[Contexto 8](../../assets/originals/4a7ca30edea8f2b563a8b6f03039650f6cbe56d32ddc6b7559754542834676ac.png)
+
+## Bloco 368
+
+[Imagem de contexto](../../assets/originals/bc06a2b8b230b5b9652e040ba56665813291f2355c0023e44c207ac93a42501b.png)
+
+```text
+TIMI--NO.08, [2026.12.23 11:10]
+Desejamos a todos os parceiros da TIMI um Feliz Natal! Que vocês e as vossas famílias tenham uma época festiva calorosa, feliz e repleta de alegria!
+
+TIMI--NO.08, [2026.12.23 11:10]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 11:10]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 11:11]
+📢 Aviso importante de reunião TIMI
+
+Hora de Portugal: 23 de dezembro (quarta-feira), às 20h00, o diretor-geral Jonathan realizará uma importante reunião online na TIMI-NO.08.
+
+Haverá prémios de sorte em USDT durante a reunião.
+
+Pedimos a todos os parceiros que organizem o seu tempo com antecedência e informem os membros da equipa, garantindo que a informação importante chega atempadamente a cada parceiro.
+
+Os parceiros que não participarem na reunião sem justificação terão 10–20 pontos de crédito deduzidos, de acordo com o regulamento de gestão da empresa.
+
+Se realmente não puderem participar por motivos de trabalho, família ou outros motivos importantes, informem previamente o vosso gestor.
+
+Mungongo, [2026.12.23 11:22]
+573854
+
+M、aA, [2026.12.23 11:22]
+Obrigado pelo aviso do administrador vou participar na reunião a horas
+
+nunes, [2026.12.23 11:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a7ca30edea8f2b563a8b6f03039650f6cbe56d32ddc6b7559754542834676ac.png)
+[Contexto 2](../../assets/originals/30e60a81f23c7acca1085a9b8159c880d25435521f5b698d85912ed5ede9ad28.png)
+[Contexto 3](../../assets/originals/fa0009a4cb11e80975ce89068fda0155d88fc420f9d80ee8695e46b9c8341671.png)
+[Contexto 4](../../assets/originals/1cfe121594cb0152fe99eca2e83597b54ed32eadaa656b35bca442de531bfb36.png)
+[Contexto 5](../../assets/originals/e9c99e6bdc02a5364564dc596b7c039d7574cabd2fe48577a7fb98f7cfd16e2c.png)
+[Contexto 6](../../assets/originals/33bf5b1ffb8c2816517a8d38647830ea8f6e727d73c118338b3a53e8846da523.png)
+[Contexto 7](../../assets/originals/8585706382407b23557a00b8c43e5ac7a249910b7cdb1e624acda8727107754d.png)
+[Contexto 8](../../assets/originals/bc06a2b8b230b5b9652e040ba56665813291f2355c0023e44c207ac93a42501b.png)
+
+## Bloco 369
+
+[Imagem de contexto](../../assets/originals/54b2acd1c23c2aea4b4a588f25ca4216ec2a37bbd94b8345474af928deed9826.png)
+
+```text
+TIMI--NO.08, [2026.12.23 11:07]
+Ao longo do último ano, o mercado sofreu alterações significativas, e surgiram várias perspetivas — por vezes, até conflituantes. Contudo, o que realmente merece a nossa atenção é o progresso efetivamente alcançado, o crescimento da nossa equipa e o empenho dedicado de cada um dos nossos parceiros ao longo do ano.
+
+TIMI--NO.08, [2026.12.23 11:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 11:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 11:08]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 11:08]
+Este Natal, a TIMI preparou, uma vez mais, doces para si — um pequeno gesto pensado para ajudar os amigos, colegas e familiares que o rodeiam a sentir o calor da época festiva.
+
+TIMI--NO.08, [2026.12.23 11:09]
+O Natal é um momento de partilha de bênçãos com a família, os amigos e as pessoas que nos rodeiam. Incentivo todos a planearem com antecedência e a prepararem pequenas lembranças para os seus familiares, amigos, colegas e vizinhos, para que a alegria desta época possa ser partilhada com ainda mais pessoas.
+
+TIMI--NO.08, [2026.12.23 11:09]
+Entretanto, por favor, verifique previamente quais são as suas necessidades em relação aos presentes e informe as quantidades pretendidas ao seu gestor, para que tudo possa ser consolidado e coordenado. Planeie de acordo com as suas necessidades reais, garantindo que cada presente chega a alguém que realmente merece os seus bons votos.
+
+TIMI--NO.08, [2026.12.23 11:09]
+Por fim, espero que todos aproveitem ao máximo o último dia do evento, planeiem o Natal com antecedência e se preparem para o novo ano.
+
+TIMI--NO.08, [2026.12.23 11:10]
+Desejamos a todos os parceiros da TIMI um Feliz Natal! Que vocês e as vossas famílias tenham uma época festiva calorosa, feliz e repleta de alegria!
+
+TIMI--NO.08, [2026.12.23 11:10]
+[ Foto ]
+
+TIMI--NO.08, [2026.12.23 11:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc06a2b8b230b5b9652e040ba56665813291f2355c0023e44c207ac93a42501b.png)
+[Contexto 2](../../assets/originals/9f4e3c46bbc72602fb4d9fbcb3eb10826ecc67781e7b645007641429c94b7766.png)
+[Contexto 3](../../assets/originals/dd10a4be03d6cdecce19620bd4fc1ff8b810144ca851b3188ac59096a6400804.png)
+[Contexto 4](../../assets/originals/2897cfbc212d537ec6ddddd20047c5308333b7b7a40284e0ccb2de90a24592a1.png)
+[Contexto 5](../../assets/originals/4c218a9b7e189af497a1e457bd1f3ec555ec4d6cc050a009f8668f152abb3182.png)
+[Contexto 6](../../assets/originals/bea51615eeab6fc80b75517f1cc2a1f7fa0b05a7e580770b99722178695c9d35.png)
+[Contexto 7](../../assets/originals/78441c88e8560fdaa026ea0206f914ec8fb370be418a1d27d2f0355696023fa3.png)
+[Contexto 8](../../assets/originals/54b2acd1c23c2aea4b4a588f25ca4216ec2a37bbd94b8345474af928deed9826.png)
+
