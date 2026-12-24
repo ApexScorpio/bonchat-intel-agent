@@ -15296,3 +15296,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/93a0cfa66254acb8054383195ab637cf4799aa4f79f1e3789e1c60d21e958a66.png)
 [Contexto 8](../../assets/originals/955a835c9faa4ce52dfed8e534d99812a02a6ae269d8638c5513ba3b498ba18b.png)
 
+## Bloco 277
+
+[Imagem de contexto](../../assets/originals/13b2e084f0ff9035c34dbb76965e714837e22f29b26ca56f8b8e51edc73a8898.png)
+
+```text
+TIMI, [2026.12.23 14:38]
+🎄 Nesta época cheia de amor e bênçãos, a TIMI espera que cada parceiro possa levar uma surpresa aos amigos que vos rodeiam.
+
+💐 Preparem antecipadamente a lista de amigos a quem querem oferecer presentes e contactem proativamente o vosso gestor para solicitar a verba para os presentes de Natal.
+
+❤️ Façam de um pequeno presente uma ponte de amizade, para que mais amigos conheçam a TIMI e sintam o calor da grande família TIMI!
+
+Dolores, [2026.12.23 14:39]
+Sim ao ver tantos presentes bem embrulhados e também a árvore de Natal e as decorações sente-se um ambiente festivo muito forte
+
+María, [2026.12.23 14:41]
+Exatamente a bicicleta TIMI está ao lado dos presentes tem muito o estilo da marca e todo o local parece muito acolhedor
+
+TIMI, [2026.12.23 14:42]
+[ Foto ]
+
+TIMI, [2026.12.23 14:42]
+🎉 Para celebrar a chegada do Natal, a TIMI incentiva cada parceiro a preparar um presente de Natal cheio de significado para os amigos que vos rodeiam.
+
+🎁 Podem organizar antecipadamente a lista de amigos e solicitar ao vosso gestor a verba para os presentes; depois de aprovada, as despesas correspondentes serão suportadas pelo gestor, de acordo com o plano aprovado.
+
+🌟 Vamos transmitir juntos a alegria do Natal e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Duarte, [2026.12.23 14:43]
+Tenho curiosidade desta vez prepararam tantos presentes é principalmente para enviar votos de Feliz Natal aos parceiros locais
+
+Dolores, [2026.12.23 14:45]
+Sim o Natal é uma festa para partilhar alegria e expressar gratidão através dos presentes também se pode fazer com que todos sintam o calor da época festiva
+
+María, [2026.12.23 14:46]
+E também acho que este tipo de atividade tem muito significado não é só entregar presentes é também uma forma de comunicação entre a empresa e os parceiros locais
+
+María, [2026.12.23 14:47]
+[ Foto ]
+
+Duarte, [2026.12.23 14:49]
+Nas fotos há muitas caixas de presente diferentes cada uma foi embrulhada com antecedência
+
+Dolores, [2026.12.23 14:51]
+Pelas fotos cada presente foi cuidadosamente preparado e o embrulho também tem um estilo festivo dá para ver que os preparativos exigiram bastante cuidado
+
+Monteiro, [2026.12.23 14:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4b9601ce6260be9411409e0dd9c1bc6fa63b715a476a030a7cf1034dd8173c43.png)
+[Contexto 2](../../assets/originals/1f5659de14fa946cefa75a192a5e23b2bd5cb307cb4510087feed35551b6d59c.png)
+[Contexto 3](../../assets/originals/9d1880677003c824e78028e5b647b7febfef2506f0ff09532ac698964afdbe0c.png)
+[Contexto 4](../../assets/originals/d31143b7b66e5c3e14c3b1dac98fac25e81baa531c4d3f503e5c96fd6614677d.png)
+[Contexto 5](../../assets/originals/df26c0a73b4d271e8f9a9a71e5f64db984901aae371344556f942dc2c77495c9.png)
+[Contexto 6](../../assets/originals/bc74e0665d21636964224d93b0707dbf705a23fe1485683ffb5d44bd878d3bfd.png)
+[Contexto 7](../../assets/originals/4b06da9543cd570f12c652d03e673cdbecb9dc37111392b3f39b78500daf276d.png)
+[Contexto 8](../../assets/originals/13b2e084f0ff9035c34dbb76965e714837e22f29b26ca56f8b8e51edc73a8898.png)
+
+## Bloco 278
+
+[Imagem de contexto](../../assets/originals/7283bd496c1ccc894bd7f06d109611922cc09debd44d4e0f3a183cf5301722fd.png)
+
+```text
+domingos, [2026.12.23 14:32]
+[ Foto ]
+
+Adjaksom, [2026.12.23 14:32]
+Bom dia família
+
+Diane, [2026.12.23 14:36]
+Nós da família Time da Bahia, desejamos a todos um feliz Natal! Caravelas -BA, Brasil.
+
+Diane, [2026.12.23 14:36]
+[ Foto ]
+
+Duarte, [2026.12.23 14:38]
+Acabei de ver as fotos partilhadas no grupo o local está muito bem decorado a TIMI preparou mesmo muitos presentes de Natal desta vez
+
+TIMI, [2026.12.23 14:38]
+[ Foto ]
+
+TIMI, [2026.12.23 14:38]
+🎄 Nesta época cheia de amor e bênçãos, a TIMI espera que cada parceiro possa levar uma surpresa aos amigos que vos rodeiam.
+
+💐 Preparem antecipadamente a lista de amigos a quem querem oferecer presentes e contactem proativamente o vosso gestor para solicitar a verba para os presentes de Natal.
+
+❤️ Façam de um pequeno presente uma ponte de amizade, para que mais amigos conheçam a TIMI e sintam o calor da grande família TIMI!
+
+Dolores, [2026.12.23 14:39]
+Sim ao ver tantos presentes bem embrulhados e também a árvore de Natal e as decorações sente-se um ambiente festivo muito forte
+
+María, [2026.12.23 14:41]
+Exatamente a bicicleta TIMI está ao lado dos presentes tem muito o estilo da marca e todo o local parece muito acolhedor
+
+TIMI, [2026.12.23 14:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/13b2e084f0ff9035c34dbb76965e714837e22f29b26ca56f8b8e51edc73a8898.png)
+[Contexto 2](../../assets/originals/4284b6ab4f1ed0203b09c1a29b4e7f104513f4945af096012cae976df7d7ba90.png)
+[Contexto 3](../../assets/originals/088a4e6187009b4a909ec47664791721ace4a30efcf87d08e5d87fa3cc8aae28.png)
+[Contexto 4](../../assets/originals/01dc6bc918bb2d881c878f08ea68528fbb299ff078b7a4da9831750afbb5dffc.png)
+[Contexto 5](../../assets/originals/17349c9d925dd317f0d2f61c7a954606931b371ef1a792565c606f8f4eef3574.png)
+[Contexto 6](../../assets/originals/c33f7dac04ffb33780942f48dce9ee02f7bc53d5adb571d05898bb443e8b47af.png)
+[Contexto 7](../../assets/originals/38ae8b4bf8a5f8d153d44d6da0ca2c2451579a92b7b13a7fab1043e279e6a189.png)
+[Contexto 8](../../assets/originals/7283bd496c1ccc894bd7f06d109611922cc09debd44d4e0f3a183cf5301722fd.png)
+
+## Bloco 279
+
+[Imagem de contexto](../../assets/originals/908b258367abb4a460a40332bd01f2894ae1fe13e0721cb51e7869f7b59f3c73.png)
+
+```text
+Francisco, [2026.12.23 14:28]
+[ Foto ]
+
+M、aA, [2026.12.23 14:29]
+Não fiques sempre a enviar essas conversas sem sentido
+
+Olivia, [2026.12.23 14:30]
+[ Foto ]
+
+Olivia, [2026.12.23 14:30]
+[ Foto ]
+
+Olivia, [2026.12.23 14:31]
+Olá a todos, sou a Olivia. Acabei de convidar 1 amigo para se juntar ao TIMI.
+
+Nível de adesão do novo membro: 1300 USDT (T4)
+Comissão de recrutamento obtida desta vez: 195 USDT
+Recompensa de 50% pela comissão de convite: 97,5 USDT
+Rendimento de hoje até agora: 292,5 USDT
+O meu amigo recebeu 5 dias de direito de utilização do T5: 63 × 5 = 315 USDT.
+
+Agradeço ao meu gestor pela ajuda; e também agradeço à empresa TIMI.
+
+domingos, [2026.12.23 14:32]
+[ Foto ]
+
+Adjaksom, [2026.12.23 14:32]
+Bom dia família
+
+Diane, [2026.12.23 14:36]
+Nós da família Time da Bahia, desejamos a todos um feliz Natal! Caravelas -BA, Brasil.
+
+Diane, [2026.12.23 14:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/175231ddc2177a1a27c69cf6f9339c573744595af924180b13d6f98c53abba4c.png)
+[Contexto 2](../../assets/originals/a6a3aabbbe1b9d4d6d54dcf5a453485e4a447ee7f33aa9a5cf7052da60951cbd.png)
+[Contexto 3](../../assets/originals/7ab7fe4664dce27059eeb9776cd6f77054226af1c53ab92f82291bb6fc22e1fb.png)
+[Contexto 4](../../assets/originals/6eebf9812b46fd730284d3ab7c8054ef4f06c0b5189066581b1617a03d7b7e38.png)
+[Contexto 5](../../assets/originals/4d88aa432979f292a96e0aae204fc7eec79dedcce370cc119097ab51c63f6653.png)
+[Contexto 6](../../assets/originals/1b883d9afc95e13ebe0389589de9890dd1eca3f06c82aad5fc5c572e32e77f41.png)
+[Contexto 7](../../assets/originals/12a813432144244f9a1317698a1c2fcfbba82c39e9949a3ffb3a4821a64f84ac.png)
+[Contexto 8](../../assets/originals/908b258367abb4a460a40332bd01f2894ae1fe13e0721cb51e7869f7b59f3c73.png)
+
