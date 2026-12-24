@@ -615,3 +615,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/54be548081020bc5862040b178fe876d928a224f986d689682aa1956ee5dec05.png)
 [Contexto 8](../../assets/originals/a7ce8dc0c11076cef78c3b04d044b233eae12d36c36913fb8dac69b451a129d1.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/4f430744a5fa21ef05267d08321edff2d77f32203ab8b706efbdb91b98fa68ee.png)
+
+```text
+cheila, [2026.12.23 21:16]
+Eu estive no grupo 08 e não tive que por o código não sei se foi que não consegui logo às 20h 🤷‍♀️
+
+Sílvia Diogo, [2026.12.23 21:16]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 21:16]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Sílvia Diogo, [2026.12.23 21:16]
+Se forem organizar um jantar tenham atenção ao número de pessoas que convidam e á porção por pessoa.
+Se possível peçam fatura em separado das restantes compras para casa 🙏🙏
+Se tiverem alguma dúvida por favor perguntem, estamos aqui para vos ajudar.
+
+Fernanda, [2026.12.23 21:16]
+08 passou com regaste agora é  68
+
+cheila, [2026.12.23 21:16]
+Também com código ?
+
+sofia, [2026.12.23 21:18]
+boa noite
+
+Sílvia Diogo, [2026.12.23 21:19]
+para a bicicleta andar?
+
+Sílvia Diogo, [2026.12.23 21:19]
+[ Foto ]
+
+cheila, [2026.12.23 21:19]
+Não pra A reunião, estão a dizer que vai ver outra agora aqui no68 ?
+
+Sílvia Diogo, [2026.12.23 21:19]
+não percebi, está a aguardar pelo quê?
+
+Sílvia Diogo, [2026.12.23 21:20]
+não vai haver reunião aqui.
+a reunião foi no grupo 08
+
+cheila, [2026.12.23 21:20]
+Ahh ok obrigada 🙏
+
+Sílvia Diogo, [2026.12.23 21:20]
+de nada 😊
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.23 21:23]
+obrigado
+
+Aliona, [2026.12.23 21:23]
+Obrigada
+
+Fabiana Valente, [2026.12.23 21:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7ce8dc0c11076cef78c3b04d044b233eae12d36c36913fb8dac69b451a129d1.png)
+[Contexto 2](../../assets/originals/736ea33e89526fce1292443fd621aee2aa541fe37db30684786532ec4fd308a7.png)
+[Contexto 3](../../assets/originals/5c604687cf8e4098c09c3bcd46b1c2e97b931cca6c60c1b8e18b7e15fa5390aa.png)
+[Contexto 4](../../assets/originals/798ccc08c32af854625d9fd31b33cb4c7af0ef5401d23003861bcbf955ba29d7.png)
+[Contexto 5](../../assets/originals/e4d44e53c3b26351b29b6514bc7bdbe0f3ba8a04fd65eebfaf0f720fc1e031c7.png)
+[Contexto 6](../../assets/originals/1a3f48de066a4677854b283244604581d5b28bb85b4cb00bd57a040d57449944.png)
+[Contexto 7](../../assets/originals/8061a964995f042cdd307d2cd42d13f2e7b732ffd8ffbec8950e35383224bcd8.png)
+[Contexto 8](../../assets/originals/4f430744a5fa21ef05267d08321edff2d77f32203ab8b706efbdb91b98fa68ee.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/8a30a41edecc9be097a16865b9c9cdd2b548d3c30c339310e6be9cb86ea12c67.png)
+
+```text
+TIMI, [2026.12.23 21:09]
+🚨🚨🚨 Campanha de benefícios de fim de ano da TIMI | Restam 3 horas!
+
+🎁 Benefício 1: recompensa de recomendação com aumento extra de 50%
+
+🎁 Benefício 2: os novos parceiros usufruem do benefício de comprar um e receber outro.
+
+Pedimos a todos os parceiros que partilhem atempadamente as informações da campanha com os membros da equipa e com os amigos interessados, para evitarem que alguém perca o prazo de candidatura por desconhecer o período da campanha.
+
+cheila, [2026.12.23 21:10]
+Boa noite
+
+Ritaf, [2026.12.23 21:11]
+[ Foto ]
+
+Ana Petrucci, [2026.12.23 21:11]
+[ Foto ]
+
+Lopes, [2026.12.23 21:12]
+@TIMI o grupo ficou fechado?
+
+Lopes, [2026.12.23 21:12]
+já acabou reunião certo?
+
+Lopes, [2026.12.23 21:12]
+no 08
+
+Nuno Ferreira TIMI, [2026.12.23 21:12]
+pelos vistos hoje so no 08 e ja acabou
+
+Aliona, [2026.12.23 21:12]
+Então como que vai ser reunião ou não?
+
+Nuno Ferreira TIMI, [2026.12.23 21:12]
+vamos dedicarnos as prendinhas
+
+Sílvia Diogo, [2026.12.23 21:14]
+a reunião foi no grupo 08, não vai haver aqui
+
+barata, [2026.12.23 21:14]
+A zero horas ou seja meia noite Portugal vai haver sorteios grupo 08 foi isso que eu entendi
+
+Fatima Carvalho, [2026.12.23 21:15]
+👏❤️
+
+Nuno Ferreira TIMI, [2026.12.23 21:15]
+💪🙏❤️
+
+cheila, [2026.12.23 21:16]
+Eu estive no grupo 08 e não tive que por o código não sei se foi que não consegui logo às 20h 🤷‍♀️
+
+Sílvia Diogo, [2026.12.23 21:16]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.23 21:16]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4f430744a5fa21ef05267d08321edff2d77f32203ab8b706efbdb91b98fa68ee.png)
+[Contexto 2](../../assets/originals/19a6f8c2331c3deb5bf1cf4632738af4c1f44fb0d3907811425b8c81ed36756e.png)
+[Contexto 3](../../assets/originals/ee3f081abba28f445f6582d4f582002d2229262afd91075e6f0c3f58350d9ef8.png)
+[Contexto 4](../../assets/originals/d9dfa07fd8aee17a62bdf0e056aee43e331e15f8a426ebdc9f9e1ba092a66007.png)
+[Contexto 5](../../assets/originals/51e8d12d6f5f5075cc7245116e656fbd133dafc927529fe16a4d5c43bd610c56.png)
+[Contexto 6](../../assets/originals/edd50f3a1d7e34671a29d940d1f7753326d19efbb60e1f4580753f523e30fdc6.png)
+[Contexto 7](../../assets/originals/1f6630199aff0abebb3f522128d7ca23c7c9440c9f0d24e7c7c2d730d291281a.png)
+[Contexto 8](../../assets/originals/8a30a41edecc9be097a16865b9c9cdd2b548d3c30c339310e6be9cb86ea12c67.png)
+
