@@ -849,3 +849,134 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/186c69644bc5de1b1259b3a0524a89c6d5dbf2b61c986380b395b096c2d46bb0.png)
 [Contexto 8](../../assets/originals/02c6da9c1d8434f9f04f21c854ccadf48542fc451756b64d68e877248bae0c9e.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/53117b95c19c19c276455c335d753ae6875ca4448b0ff1ddd8aa474c974d2aef.png)
+
+```text
+Sílvia Diogo, [2026.12.24 11:10]
+[ Foto ]
+
+roxana montes, [2026.12.24 11:11]
+Bom dia novamente alguém pode me informar
+
+thiagopetrucci, [2026.12.24 11:12]
+Ferias da empresa, vilta
+Na terca
+
+Sílvia Diogo, [2026.12.24 11:12]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.24 11:12]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.24 11:12]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.24 11:12]
+✅✅✅🎉🎉🎉
+João Pessoa- Paraíba 
+Mercado público de Mangabeira
+
+A parceria com a rua comercial não só aumenta a notoriedade da marca TIMI, como também impulsiona o desenvolvimento conjunto dos estabelecimentos comerciais da zona. Através desta colaboração, aumentamos a visibilidade das lojas, atraímos mais clientes e promovemos a partilha de recursos, o apoio mútuo e benefícios para todos.
+
+Sílvia Diogo, [2026.12.24 11:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02c6da9c1d8434f9f04f21c854ccadf48542fc451756b64d68e877248bae0c9e.png)
+[Contexto 2](../../assets/originals/e89e189e07735f2ee510982fb023009f11ad30d05f5f39b867236df9c34368bc.png)
+[Contexto 3](../../assets/originals/88239105759566b55d9d8d4a4e4b76ff27c381fb4581059edba14a6502be313f.png)
+[Contexto 4](../../assets/originals/992ed8b25e16b709cc9e2f1690788e3af006d4339511b8618d8739a86b630e37.png)
+[Contexto 5](../../assets/originals/7d85437652acda11328b83d3ab93c464bdf315582dcb7d7c540e1f67fc72f371.png)
+[Contexto 6](../../assets/originals/57892cc757af6b71e93800d79dc3c386b249e1992b0734d7b0b0702a731a612a.png)
+[Contexto 7](../../assets/originals/93ee9580bcff7a51a06115da3e02dd8c1f54eabcc74859c55d9aba74ba32ef75.png)
+[Contexto 8](../../assets/originals/02b225e70df317e2fce63e32cd1b1d4f98d8b26155d8388a21e868b6414ac9a6.png)
+[Contexto 9](../../assets/originals/3aa0cf9ffcabe9df7502a39ceadd161090eb4dc0c3cea1bc0ad7e52cb0de8c35.png)
+[Contexto 10](../../assets/originals/53117b95c19c19c276455c335d753ae6875ca4448b0ff1ddd8aa474c974d2aef.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/57baf6ac017abfa00a0fd1cee3e9bca28cae3edd4dfc9df2c9bf5119042d4202.png)
+
+```text
+carla, [2026.12.24 11:07]
+[ Foto ]
+
+maria quintinhas, [2026.12.24 11:09]
+bom dia
+
+Nadisonc7, [2026.12.24 11:10]
+bom dia
+
+Sílvia Diogo, [2026.12.24 11:10]
+[ Foto ]
+
+maria quintinhas, [2026.12.24 11:10]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.24 11:10]
+[ Foto ]
+
+roxana montes, [2026.12.24 11:11]
+Bom dia novamente alguém pode me informar
+
+thiagopetrucci, [2026.12.24 11:12]
+Ferias da empresa, vilta
+Na terca
+
+Sílvia Diogo, [2026.12.24 11:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/53117b95c19c19c276455c335d753ae6875ca4448b0ff1ddd8aa474c974d2aef.png)
+[Contexto 2](../../assets/originals/dd30181365c2e52a2af0b2b21cb93117c739558725772462de6ec0a313e77965.png)
+[Contexto 3](../../assets/originals/9e1ddcfaec8fdacd799b51f43b90300935ff05877e78ff8316073a335aad5bb1.png)
+[Contexto 4](../../assets/originals/956700f8f49bb94a22ed40d643ee27cf9101c7e2e12e8aa251506d4130a73144.png)
+[Contexto 5](../../assets/originals/87d880d4274b17644a3cf570f69410b6af98a89673080fc50e5ab12a3dd003e2.png)
+[Contexto 6](../../assets/originals/fed405fa976e08cc7a25badd66255608e8d4f90d21885086a5a02008e5a7509c.png)
+[Contexto 7](../../assets/originals/1f0d393544b42fa9399eb58361d3d6ebdde011a55f9614f3d0486fe225d8767d.png)
+[Contexto 8](../../assets/originals/57baf6ac017abfa00a0fd1cee3e9bca28cae3edd4dfc9df2c9bf5119042d4202.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/cd571e0a8d8fdfe35ca7232e1c65afa4138f3ab45be3f6d36d2ed6883dcf238d.png)
+
+```text
+carla, [2026.12.24 11:07]
+[ Foto ]
+
+carla, [2026.12.24 11:07]
+[ Foto ]
+
+carla, [2026.12.24 11:07]
+[ Foto ]
+
+carla, [2026.12.24 11:07]
+[ Foto ]
+
+carla, [2026.12.24 11:07]
+[ Foto ]
+
+maria quintinhas, [2026.12.24 11:09]
+bom dia
+
+Nadisonc7, [2026.12.24 11:10]
+bom dia
+
+Sílvia Diogo, [2026.12.24 11:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dfab5ae2b998cadba383d27afafe23556d2f6cb29f9e0d7378e8652d48b652a6.png)
+[Contexto 2](../../assets/originals/84b9e77c5194e80867dbe2099cae5890dc0b4ee8ad16f0e058f1ec53f0ad2c2d.png)
+[Contexto 3](../../assets/originals/e510f99472037a00770a9d1a24bbb0fdebcebbdfcc98ce0f5563ef396fbfe8bf.png)
+[Contexto 4](../../assets/originals/c77a843d38ddcf49b2c780f0c18834666a482820b911ee0cfb449483a6f1eac0.png)
+[Contexto 5](../../assets/originals/eab1b46a022d6af403784a2873fd3740e2cb8e0c2e927f9bcbeaf0ff704e5a88.png)
+[Contexto 6](../../assets/originals/8296330a195d518bab4ff2c59100d8f3383d3b78d0732034d2a6fe261a4f5e97.png)
+[Contexto 7](../../assets/originals/1065656193797edd64ead09730a656589c2d0a824dad1751f79feb549ebd41c7.png)
+[Contexto 8](../../assets/originals/cd571e0a8d8fdfe35ca7232e1c65afa4138f3ab45be3f6d36d2ed6883dcf238d.png)
+
