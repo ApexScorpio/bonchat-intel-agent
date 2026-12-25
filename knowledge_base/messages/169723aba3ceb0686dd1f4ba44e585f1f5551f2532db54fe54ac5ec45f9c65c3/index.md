@@ -1249,3 +1249,213 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7d90261ebaa550c3c7b58fd21f731c20cb1983493008ce77cbf7bb957fe92344.png)
 [Contexto 8](../../assets/originals/ce2d1b77498f867b916146ba53e412d1b88c4c9b0a38ddef10a6a4928c3176fc.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/0db97a9a557ce09940763555fbd66c07c824570c8d140d0bb595a55117439a94.png)
+
+```text
+Narciso, [2026.12.24 20:23]
+[ Foto ]
+
+Ana, [2026.12.24 20:23]
+👏🏻👏🏻
+
+ira, [2026.12.24 20:23]
+[ Foto ]
+
+TIMI, [2026.12.24 20:25]
+[ Vídeo ]
+
+TIMI, [2026.12.24 20:25]
+🎁🎄Várias caixas cheias de presentes estão a ser abertas uma após outra: presentes personalizados da TIMI para agentes, e cada presente carrega a gratidão e as bênçãos da equipa para com os parceiros. ❤️
+
+✨ Isto não é apenas uma surpresa de Natal, mas também um testemunho caloroso de que a equipa avança de mãos dadas!
+
+A boa notícia é que os parceiros no Brasil também terão a oportunidade de receber este gesto!
+
+Rafael Reis, [2026.12.24 20:26]
+Estou ansioso por isto! 😸
+
+Natalia, [2026.12.24 20:27]
+Meu amigo comprou um T3 há 3 dias.
+
+Rui Couto, [2026.12.24 20:28]
+[ Foto ]
+
+Jvieira Assistente, [2026.12.24 20:29]
+[ Foto ]
+
+Narciso, [2026.12.24 20:30]
+Mas a atividade só começou hoje
+
+Rui Couto, [2026.12.24 20:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce2d1b77498f867b916146ba53e412d1b88c4c9b0a38ddef10a6a4928c3176fc.png)
+[Contexto 2](../../assets/originals/5ee4cd8130aa6aec537abf028dcbf1de2147fd5244f85c8346296885df36b561.png)
+[Contexto 3](../../assets/originals/45f5873855bf819d9ca63c56825eab54a624a2e1863db48e7b8352b3726a48b6.png)
+[Contexto 4](../../assets/originals/979c46f875e0a232fe2b03b28daa82a0f6ac94c106d3b96ded1d80593eb6fa2f.png)
+[Contexto 5](../../assets/originals/67be35e1df27280c47fc4fc3bdbebd19c77022fb983e6f5c735d909454948866.png)
+[Contexto 6](../../assets/originals/b0cb24e3cc3632c6e31e8988f338862edba75e5ba8f20f75935f01bf261b79aa.png)
+[Contexto 7](../../assets/originals/7a99585ed2dd6d56d22f066dc8f3366266fc27ed27b41bb4df9cd246a2f8b857.png)
+[Contexto 8](../../assets/originals/fde79c7ef19760b6ba24d343744ed77e112be87f54319ed9d1f2a2dbdde7b98e.png)
+[Contexto 9](../../assets/originals/0db97a9a557ce09940763555fbd66c07c824570c8d140d0bb595a55117439a94.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/fdef01149cd3ef409e772e883b907dd7a03154b6481770263cca6fe4e19bf0a8.png)
+
+```text
+Ana, [2026.12.24 20:19]
+[ Vídeo ]
+
+Ana, [2026.12.24 20:20]
+Obrigado ao TIMI neste sorteio ganhei 30+50+100 USDT e ainda 195 USDT de comissão de recrutamento num total de 375 USDT
+
+Frank, [2026.12.24 20:21]
+meus parabéns
+
+Natalia, [2026.12.24 20:21]
+Por que não posso?
+
+Ana, [2026.12.24 20:22]
+Obrigado 🙏🏻
+
+Armando, [2026.12.24 20:22]
+Parabéns Ana
+
+Narciso, [2026.12.24 20:22]
+Precisas de convidar novos membros para comprar equipamento para teres direito ao sorteio
+
+Frank, [2026.12.24 20:22]
+[ Foto ]
+
+Santiago, [2026.12.24 20:22]
+Olá a todos! Sou a Sebastião.
+
+Hoje, consegui ajudar o meu colega de equipa Egidio a alcançar a promoção a SS Elite!
+
+💰 Também recebi com sucesso uma recompensa de 200 USDT pela formação de uma equipa Elite SS! 💰
+
+Frank, [2026.12.24 20:22]
+recebi o reembolso do presente
+
+Narciso, [2026.12.24 20:23]
+[ Foto ]
+
+Ana, [2026.12.24 20:23]
+👏🏻👏🏻
+
+ira, [2026.12.24 20:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0db97a9a557ce09940763555fbd66c07c824570c8d140d0bb595a55117439a94.png)
+[Contexto 2](../../assets/originals/97e353d5224020960e1ccdccb5a092acacc354d6de2bb891098a2e3348135921.png)
+[Contexto 3](../../assets/originals/55484bfff59d6ffbcaa24700abc6542d063b8e5fdedfc4e93bcf556bc24dc5e2.png)
+[Contexto 4](../../assets/originals/8cd248e7fb5983ddbc6f21149e550cbabb4a93497644195578f9ae4a92c85bc2.png)
+[Contexto 5](../../assets/originals/cf0aa580fa1e1ae52381af44109034c9f18c10b3eb437db6abea938fc951e337.png)
+[Contexto 6](../../assets/originals/ca64f25b9f688f2030db4b80e31b60f0b083f5388707106d8cc2d8c5cacab695.png)
+[Contexto 7](../../assets/originals/d5419b484da92ec5b77999abe25babea9f28d65112799c4dd8a93d83a6fd2796.png)
+[Contexto 8](../../assets/originals/fdef01149cd3ef409e772e883b907dd7a03154b6481770263cca6fe4e19bf0a8.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/16848f90514d5da693653acff50467978a92d6f5885f1f140e2e2b48ec176ec7.png)
+
+```text
+TIMI, [2026.12.24 20:12]
+[ Foto ]
+
+TIMI, [2026.12.24 20:12]
+🎁 Agradecemos a cada amigo que alguma vez nos deu apoio e ajuda.
+
+💐 O Natal é uma boa oportunidade para expressar gratidão. Podem contactar o vosso gestor para se informarem sobre o pedido dos custos do presente de Natal e enviar aos amigos votos sinceros de Boas Festas.
+
+❤️ Que a gratidão não fique apenas nas palavras, mas se manifeste em cada ação feita com carinho!
+
+Lopes, [2026.12.24 20:12]
+[ Foto ]
+
+Lopes, [2026.12.24 20:12]
+[ Foto ]
+
+Olga, [2026.12.24 20:13]
+A carteira da OKX está a funcionar hoje?
+
+Érica, [2026.12.24 20:13]
+[ Vídeo ]
+
+Lopes, [2026.12.24 20:13]
+obrigado Theodore e TIMI pelas prendas de natal que a minha família vai receber pela TIMI.  Feliz Natal a todos
+
+Érica, [2026.12.24 20:14]
+Sou o Horácio e hoje consegui recrutar com sucesso 2 novos membros para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 50 USDT, 500 USDT
+
+📈 Recompensas acumuladas de hoje: 985 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+Natalia, [2026.12.24 20:15]
+Alguém pode me explicar por que não consigo jogar? Eu deveria ter pelo menos uma chance. Tenho T3.
+
+Gloria, [2026.12.24 20:16]
+vai er código?
+
+Rafael, [2026.12.24 20:16]
+Ai haver reunião?
+
+Gloria, [2026.12.24 20:16]
+ter*
+
+Natalia, [2026.12.24 20:16]
+nao
+
+Gloria, [2026.12.24 20:17]
+ok
+
+Lisa, [2026.12.24 20:18]
+Ok
+
+Ana, [2026.12.24 20:19]
+[ Vídeo ]
+
+Ana, [2026.12.24 20:20]
+Obrigado ao TIMI neste sorteio ganhei 30+50+100 USDT e ainda 195 USDT de comissão de recrutamento num total de 375 USDT
+
+Frank, [2026.12.24 20:21]
+meus parabéns
+
+Natalia, [2026.12.24 20:21]
+Por que não posso?
+
+Ana, [2026.12.24 20:22]
+Obrigado 🙏🏻
+
+Armando, [2026.12.24 20:22]
+Parabéns Ana
+
+Narciso, [2026.12.24 20:22]
+Precisas de convidar novos membros para comprar equipamento para teres direito ao sorteio
+
+Frank, [2026.12.24 20:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fdef01149cd3ef409e772e883b907dd7a03154b6481770263cca6fe4e19bf0a8.png)
+[Contexto 2](../../assets/originals/f99124d8f3729d0241b81a351a9600291caed2c5d01a3180fa1f80599e0f8569.png)
+[Contexto 3](../../assets/originals/605dcdcb5f473be646dac491f2d3b5e7e585f567ce11c6dc48f63c9514f8d302.png)
+[Contexto 4](../../assets/originals/4a85518b6f99468523d632f86410dea7dc942471e1396609db7bf069ff759baf.png)
+[Contexto 5](../../assets/originals/dbb548604e12140654c6ffa2d6d1e5d3722622d3826a42ce8df46be09dff552f.png)
+[Contexto 6](../../assets/originals/163436b30ec318cd2a2e5e5048893ed0ef1209bb063b652bf4f10125914b7110.png)
+[Contexto 7](../../assets/originals/ac99cd9de241aef94e11e69d336e50296fd605eb79390e7cf312b18f52ac6d45.png)
+[Contexto 8](../../assets/originals/16848f90514d5da693653acff50467978a92d6f5885f1f140e2e2b48ec176ec7.png)
+
