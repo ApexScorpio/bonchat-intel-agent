@@ -2404,3 +2404,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d71b69945b3c884e9e72bb6147a43b950f36f95a8f7e1ae1f3a7973a391c1ecd.png)
 [Contexto 8](../../assets/originals/1cb6dd06908d11a5c70fceb102a8bff4329b2358d14264d94e23b158fe5d6d1d.png)
 
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/d686c6dcd2f5c738ee97af6c63d1280d94b146ae9a79b0ae99d995387fd804fb.png)
+
+```text
+Leandro, [2026.12.24 19:05]
+[ Foto ]
+
+Leandro, [2026.12.24 19:05]
+[ Foto ]
+
+larissa, [2026.12.24 19:06]
+hj disseram que quem sacou dinheiro na segunda não iria receber, só vai receber dia 29
+
+Leandro, [2026.12.24 19:06]
+Obrigado ao Theodore e ao Diretor Jonathan pelo reembolso das prendas de Natal, eu agradeço, muito obrigado.
+
+Manuela, [2026.12.24 19:06]
+Qual o código das 19?
+
+gege, [2026.12.24 19:06]
+Não tem
+
+Manuela, [2026.12.24 19:07]
+Mas tem sempre o das 11 e os das 19
+
+gege, [2026.12.24 19:07]
+[ Foto ]
+
+raquel, [2026.12.24 19:11]
+Qual é o código de hoje ?
+
+Silvestre Bettencourt Huerta, [2026.12.24 19:11]
+[ Foto ]
+
+Juliana Fernandes, [2026.12.24 19:11]
+bora pra cima aproveitar esse data e mostrar a time pra família e amigos
+
+Epinto, [2026.12.24 19:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1cb6dd06908d11a5c70fceb102a8bff4329b2358d14264d94e23b158fe5d6d1d.png)
+[Contexto 2](../../assets/originals/8279e8c6eceab28aa8f8c952c5577fbf7a9c90d308161a14c0b755cd7ad14e89.png)
+[Contexto 3](../../assets/originals/c9976ddc16bb5525f96a5a0d5d8318208268251ff4943dfb5892402c7ab3ec9c.png)
+[Contexto 4](../../assets/originals/df55cfa475ccf47dc0ae51a193b0a95cf5223d0d8128d7a2fd185f69f1c8e695.png)
+[Contexto 5](../../assets/originals/e7a092ebecd74a1cc0214759116edd08290e7c01a8bccdcd629b4df8ef3e57c7.png)
+[Contexto 6](../../assets/originals/5ea799efc047a4eeb0efbd56c5f14433e0339dbbdec5e439407f1077253c99a2.png)
+[Contexto 7](../../assets/originals/a2a9128aaee6ad0516f2fba84e0ac512e117298babd7a834e11571881a48bb82.png)
+[Contexto 8](../../assets/originals/d686c6dcd2f5c738ee97af6c63d1280d94b146ae9a79b0ae99d995387fd804fb.png)
+
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/f77229bb8369662a7a71739d7a6b8b0421c94ad07761a082fddf448b70277b04.png)
+
+```text
+Costa, [2026.12.24 19:03]
+[ Foto ]
+
+Almeida, [2026.12.24 19:04]
+Bom natal a todos
+
+larissa, [2026.12.24 19:04]
+está tendo pagamento hj?
+
+gege, [2026.12.24 19:05]
+[ Foto ]
+
+Leandro, [2026.12.24 19:05]
+[ Foto ]
+
+Leandro, [2026.12.24 19:05]
+[ Foto ]
+
+Leandro, [2026.12.24 19:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/923a12da24751e485725041ecd13c2852d3a0c68980b583f9cd1528a670620e2.png)
+[Contexto 2](../../assets/originals/57486ef7d414ac978e7c54e15d75644f85904c5b696d973a97b9890a42f6efd2.png)
+[Contexto 3](../../assets/originals/df4b1688c49cada298e3bcb1b333e0f66134b1d95017a41b3378ebd3cb26d218.png)
+[Contexto 4](../../assets/originals/55701e9097c651e746c7936ddbc99d445470df45ccc110f86e6c3eee3d0d5e32.png)
+[Contexto 5](../../assets/originals/bb53a233b6101d08b34b2310d2effb00b1befa9e65531211447c41907d61fca8.png)
+[Contexto 6](../../assets/originals/29e1219efb07295a5f2605c175373948122cca1b267ff37ac3cab6e3e3410dee.png)
+[Contexto 7](../../assets/originals/0d38c0d695caaf0f5e5edd894c12408a81af894e57d95aefe5833e5606025492.png)
+[Contexto 8](../../assets/originals/f77229bb8369662a7a71739d7a6b8b0421c94ad07761a082fddf448b70277b04.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/429ae138145712ab9b0973cc52f0c34f906727ff22ef9583bf6dcf6e8f225145.png)
+
+```text
+Pedro Silva, [2026.12.24 19:00]
+Feliz Natal para todos
+
+Costa, [2026.12.24 19:01]
+[ Foto ]
+
+Costa, [2026.12.24 19:01]
+[ Foto ]
+
+Costa, [2026.12.24 19:01]
+[ Foto ]
+
+Arsenio, [2026.12.24 19:01]
+Parabéns não te esqueças de partilhar a captura de ecrã do teu levantamento recebido
+
+Costa, [2026.12.24 19:03]
+[ Foto ]
+
+Almeida, [2026.12.24 19:04]
+Bom natal a todos
+
+larissa, [2026.12.24 19:04]
+está tendo pagamento hj?
+
+gege, [2026.12.24 19:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85ae201f32fb66a8ba2c85c599fbd738a0514b2e87697e39bdcf3e4c84e2f096.png)
+[Contexto 2](../../assets/originals/5955f239b16eed6b9f316d2209f792606a0b7ba900b7e982865dfa8b72172ef2.png)
+[Contexto 3](../../assets/originals/ceedc2a244e48405c13a51f7c25f54150c98861fdb023c950f4adad23001e5b2.png)
+[Contexto 4](../../assets/originals/ddc81ae35e54065fe4c44654f9decf2dbe0860a96d770923c33a8bc34814c5b8.png)
+[Contexto 5](../../assets/originals/82c5f73edec86dc1d17df5ddca6249731fa0502962c5b078a569cfb8eea47290.png)
+[Contexto 6](../../assets/originals/6f9b1166d90ff39267b1d7ce16544b6c2db4085ad955dd6ae7ea3b93011da1ea.png)
+[Contexto 7](../../assets/originals/089baf23c73a93ab7eb2a25214f2fe8a344ddd6ef79956b68d2aa649a0ab4a9d.png)
+[Contexto 8](../../assets/originals/8e332a49b863b3578d3f60250c41fe710d766df5e27e9cb69b3c51382f843338.png)
+[Contexto 9](../../assets/originals/429ae138145712ab9b0973cc52f0c34f906727ff22ef9583bf6dcf6e8f225145.png)
+
