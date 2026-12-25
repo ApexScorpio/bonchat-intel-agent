@@ -6761,3 +6761,122 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c8608ba2fa08705295831f42d27dc242a9b34d10ffc23ebf8258c489c567cbe8.png)
 [Contexto 8](../../assets/originals/66ecea39b08ef1db55bae03167a078c4ad170f73b9bbc61ccc3721b929b8e49b.png)
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/1ab229b585e825942c7d7cc859111cb419ed7593054040d3898dc105426c9c05.png)
+
+```text
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Andriy Atamanyuk, [2026.12.24 13:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05788632fdb2cfb9773c2aaa0aeb0db90822c2cb8deb77c69d15eea9ef449139.png)
+[Contexto 2](../../assets/originals/bd0feab215c369d5dbda486e7031c889c31c5ccf18ade3bac3e1fd2c09489b9c.png)
+[Contexto 3](../../assets/originals/4846857dbf1afc28eafc2fb9608e4808d36a78bafdf94a53205cc7547439a62d.png)
+[Contexto 4](../../assets/originals/9e3c1bd182293dfb2455e589b998de2aaf8b087b12a8ea85b9cfb4f4e860b817.png)
+[Contexto 5](../../assets/originals/ed2a5b8ef6662e9445e4aa6d24fc4610aa346df6598edab4995427fe12984b01.png)
+[Contexto 6](../../assets/originals/8651f781d59b95c4b47f781597f9e943092768dec950ae06aceda588a4284a95.png)
+[Contexto 7](../../assets/originals/02bdc4d7423ea40cc71a18ddd05dcc8e0f3493894ce20d6af2ec790a04203491.png)
+[Contexto 8](../../assets/originals/1ab229b585e825942c7d7cc859111cb419ed7593054040d3898dc105426c9c05.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/c9a337b6f1aa7ba1570570f8768b08ea6323a6fa39e418cf44f958b25eb0548a.png)
+
+```text
+Gouveia, [2026.12.24 13:45]
+[ Foto ]
+
+Narciso, [2026.12.24 13:49]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.24 13:53]
+[ Foto ]
+
+TIMI, [2026.12.24 13:54]
+[ Vídeo ]
+
+TIMI, [2026.12.24 13:54]
+🎉🎉🎉Parabéns à Rosi pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+Barbosa, [2026.12.24 13:54]
+Boa tarde
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1ab229b585e825942c7d7cc859111cb419ed7593054040d3898dc105426c9c05.png)
+[Contexto 2](../../assets/originals/8f3def1e7cf5b9987d5589de101fcd5ed241e5a91376ee50489d5ba0d27017a3.png)
+[Contexto 3](../../assets/originals/24974164443b828bad386692ef71f3907d1d5f8e96d5388c9d83b0712d2abbe9.png)
+[Contexto 4](../../assets/originals/f3e8a0c10edbb50bb1a406e6eab5da6325bf956ec8514d76e0bd4d82559ffd4b.png)
+[Contexto 5](../../assets/originals/7d27259cf78713b49bdf04b287de6fbc9cc524492349e6c06dbda166d6ad4ec5.png)
+[Contexto 6](../../assets/originals/32f17809dc25e58e7db20e6fef17306b221f9f258a7e85806fc4731da2e4e716.png)
+[Contexto 7](../../assets/originals/21773e1ba27f44f5467d94c6351e2d42a2ac2d07a3496c0c0a4b0553759e6a57.png)
+[Contexto 8](../../assets/originals/c9a337b6f1aa7ba1570570f8768b08ea6323a6fa39e418cf44f958b25eb0548a.png)
+
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/602e9ffbe689925323d3d79a89e96bf1148d114432a37f3b2bc65e666ce32723.png)
+
+```text
+Silvia, [2026.12.24 13:41]
+[ Foto ]
+
+Silvia, [2026.12.24 13:41]
+[ Vídeo ]
+
+Demetrius, [2026.12.24 13:42]
+iphone 18
+
+Silvia, [2026.12.24 13:42]
+oferta de prendinhas
+
+PMoraes, [2026.12.24 13:43]
+Os códigos são de prêmios para resgatar. E os levantamentos são referentes ao dia de ontem Yolanda. No dia 29 tudo estará 100% novamente! Um excelente Natal
+
+Narciso, [2026.12.24 13:44]
+[ Foto ]
+
+Gouveia, [2026.12.24 13:45]
+[ Foto ]
+
+Narciso, [2026.12.24 13:49]
+[ Foto ]
+
+Liliana_Leal 🥰❤️, [2026.12.24 13:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7cf88fe6b765c2055a460739251f1c1f7a7431169849b1d59418c8d56f804254.png)
+[Contexto 2](../../assets/originals/c1c4d97cf51b11c7a10c97cbda0baa63ed1013be5f259fe90a38b4499515438d.png)
+[Contexto 3](../../assets/originals/854292c3455eb656ab2db6cd586f0af3bb0a08e64d3f3019e799fb24eb5c66d2.png)
+[Contexto 4](../../assets/originals/1a1eb6e190cf4133bcb6e513b538aff8a95650bfec563c20bd52161512cf7576.png)
+[Contexto 5](../../assets/originals/a50f11f0330f6c120aab88a59458d5f80d018ee38ad7376bdd444e6c3b3374cd.png)
+[Contexto 6](../../assets/originals/a809712d4c6226c2d366bc3f330453dec759938a60694f4768fc56c77f0462b7.png)
+[Contexto 7](../../assets/originals/13268e99a73af6d989a5f70e91b891a57ebd321f38f7333c7719fb456bec32bc.png)
+[Contexto 8](../../assets/originals/602e9ffbe689925323d3d79a89e96bf1148d114432a37f3b2bc65e666ce32723.png)
+
