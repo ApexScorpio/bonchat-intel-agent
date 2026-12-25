@@ -253,3 +253,204 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/28d358a0e9f14d2a57307b1732daba9adb42b3b2d94b506aa7b85ac3b500b396.png)
 [Contexto 8](../../assets/originals/2ec024d5ad325d5589ca17d538501c8ef20d0a6ff49949e396163e921a047428.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/53a9ad379e9a851cacdd4dc89477bf4e2729c82c09964d2746e4199cdd442eb0.png)
+
+```text
+keliane, [2026.12.24 22:14]
+[ Foto ]
+
+Sue, [2026.12.24 22:15]
+Feliz Natal  a todos do grupo
+
+TIMI, [2026.12.24 22:21]
+[ Vídeo ]
+
+TIMI, [2026.12.24 22:21]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Francisco, [2026.12.24 22:21]
+[ Vídeo ]
+
+Alexandre, [2026.12.24 22:22]
+Amanhã vou ter um novo membro a entrar vamos ver se consegues ganhar o telemóvel iPhone 18
+
+Francisco, [2026.12.24 22:23]
+[ Vídeo ]
+
+Narciso, [2026.12.24 22:23]
+Acredito que serás o próximo sortudo kkkk
+
+Mazim, [2026.12.24 22:24]
+[ Foto ]
+
+Alexandre, [2026.12.24 22:25]
+@Narciso Obrigado 😁
+
+Feligueira, [2026.12.24 22:26]
+Boas festas a todos!
+
+María, [2026.12.24 22:29]
+[ Foto ]
+
+María, [2026.12.24 22:29]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ec024d5ad325d5589ca17d538501c8ef20d0a6ff49949e396163e921a047428.png)
+[Contexto 2](../../assets/originals/dad22a343cf9d03e46aab58494dc8651ed6fd21ba5376c2a4326c4a75cd54ab7.png)
+[Contexto 3](../../assets/originals/737a1c29ac811d7b2a4487a6f97e94d9ba8d9a7879f3c7d847ba44eaebbb3990.png)
+[Contexto 4](../../assets/originals/6b14a611fb7e7e65f6d48c11d47c56c361109b606f3e0ec6321dbb1292d1599f.png)
+[Contexto 5](../../assets/originals/7f559406a9479080e5ac465df9c11f9093f540695a2a5d1d062601ff2773cf39.png)
+[Contexto 6](../../assets/originals/d93dd069d241cc69474bb4742f7e061738c92910a82b7749c2ae86c2a94977e0.png)
+[Contexto 7](../../assets/originals/939a086d692bd49d07a05e22c7b1ec7bb415491d2f1971aa54e689fe3fe9e730.png)
+[Contexto 8](../../assets/originals/53a9ad379e9a851cacdd4dc89477bf4e2729c82c09964d2746e4199cdd442eb0.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/cca7c40d52d63756db229083c33d32123e22939885bcf114d863d364d65f267f.png)
+
+```text
+Carolina, [2026.12.24 22:00]
+Sou o Onofre e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 20 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 465 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.24 22:04]
+[ Vídeo ]
+
+TIMI, [2026.12.24 22:04]
+🎁 Muitos parabéns à parceira SS da equipa do gestor Alexey, que ganhou com sucesso um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Os parceiros que ainda não participaram na atividade devem lembrar-se de se informar ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+Rúben Almeida, [2026.12.24 22:05]
+um santo e feliz natal.
+
+Goncalves, [2026.12.24 22:08]
+[ Foto ]
+
+Conceição, [2026.12.24 22:09]
+Um santo natal 🎄 pra todos nós família TIMI
+
+Arsenio, [2026.12.24 22:10]
+👏🏻👏🏻
+
+Agri, [2026.12.24 22:10]
+feliz natal a todos do grupo e seus familiares
+
+Goncalves, [2026.12.24 22:10]
+Olá a todos! 👋😊
+Sou o Nuno 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USDT
+💵 Recompensa do sorteio: 50 USDT
+
+O meu amigo recebeu um subsídio de 90 USDT pela compra do equipamento.
+
+Um agradecimento especial ao meu gestor Alexey e à TIMI pelo apoio e orientação que me deram 🙏❤️
+
+keliane, [2026.12.24 22:14]
+[ Foto ]
+
+Sue, [2026.12.24 22:15]
+Feliz Natal  a todos do grupo
+
+TIMI, [2026.12.24 22:21]
+[ Vídeo ]
+
+TIMI, [2026.12.24 22:21]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Francisco, [2026.12.24 22:21]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/53a9ad379e9a851cacdd4dc89477bf4e2729c82c09964d2746e4199cdd442eb0.png)
+[Contexto 2](../../assets/originals/da36e8eacb12d212c360228a42b4e60fbf305289521fbdfb7ae93b1688020c29.png)
+[Contexto 3](../../assets/originals/43e41f37b0c6812a08416f572ae4453e5813035a758ce3e3a6a1b65a57c44075.png)
+[Contexto 4](../../assets/originals/04bdb0e9a9f37b78703b4a3f78d89c79246d4f38791e0bd292ea90d488c50316.png)
+[Contexto 5](../../assets/originals/0eb4779ab728b14583a2897e4159279f78cd0154cc740364e1b0806c026d7315.png)
+[Contexto 6](../../assets/originals/046c78ae62185161df4e053e1bbb05644bf2c5ae894bd788e051d5ab048aff6a.png)
+[Contexto 7](../../assets/originals/110d9d27bd4ea26e6f41d0556f586bbcdc19eea6a27aa72a2c446022e7ce4f1d.png)
+[Contexto 8](../../assets/originals/9f72a99271263fd456e1195c29c8b2c7dd04fe6a3182b0951c4c15cf0a1d9274.png)
+[Contexto 9](../../assets/originals/cca7c40d52d63756db229083c33d32123e22939885bcf114d863d364d65f267f.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/1a1d57afb62f2d42797232344d51aa807f7a905a7b4da21d582a43fe934186f4.png)
+
+```text
+Luis F., [2026.12.24 21:51]
+Feliz Natal família!
+
+Conceição, [2026.12.24 21:53]
+[ Foto ]
+
+Semedo, [2026.12.24 21:55]
+feliz Natal para todos
+
+Carlosh3, [2026.12.24 21:57]
+não disse nada sobre check in amigo
+
+Carolina, [2026.12.24 21:57]
+[ Foto ]
+
+Carolina, [2026.12.24 21:59]
+[ Foto ]
+
+Carolina, [2026.12.24 22:00]
+[ Vídeo ]
+
+Carolina, [2026.12.24 22:00]
+Sou o Onofre e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 20 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 465 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.24 22:04]
+[ Vídeo ]
+
+TIMI, [2026.12.24 22:04]
+🎁 Muitos parabéns à parceira SS da equipa do gestor Alexey, que ganhou com sucesso um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Os parceiros que ainda não participaram na atividade devem lembrar-se de se informar ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+Rúben Almeida, [2026.12.24 22:05]
+um santo e feliz natal.
+
+Goncalves, [2026.12.24 22:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cca7c40d52d63756db229083c33d32123e22939885bcf114d863d364d65f267f.png)
+[Contexto 2](../../assets/originals/444635bd33ea408001e4ce9d924dfc7232a421f4e16eead351cb584beb8d4556.png)
+[Contexto 3](../../assets/originals/e1053604d2f1535f5b0d87aab1423cc6003e924e231a6eb40ef92f80826a7c68.png)
+[Contexto 4](../../assets/originals/84f497a2baa2723a612b015e14e9f575e30bdad995fb942b712cb6ad2ff17a0d.png)
+[Contexto 5](../../assets/originals/3d89cc8c157abc23d34fa65349a985da7f5e3deb2487d12bb16d3d8e27a93d2c.png)
+[Contexto 6](../../assets/originals/efa3e04c0591ace0894c2619097a9ddfe0e0b1e464ab2011cdd4398461877844.png)
+[Contexto 7](../../assets/originals/dd959368e7e3b147d76af32e9fbdb06bacfe310636d142f8914a9545cbe35123.png)
+[Contexto 8](../../assets/originals/1a1d57afb62f2d42797232344d51aa807f7a905a7b4da21d582a43fe934186f4.png)
+
