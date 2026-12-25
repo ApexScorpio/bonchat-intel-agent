@@ -150,3 +150,200 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/862f936d54d4d2719290d29e02ac682bba8d652ea8ab9344ff6060adb50d95ff.png)
 [Contexto 10](../../assets/originals/ed464d6f4f96698b10bcfcc3b722a52eb0c6c470cdd5adfc31c3067397d8b2e9.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/90dd503bfe86d0c9fadca4208444e7c15f81d2ae28da84dfd5c21d244332044a.png)
+
+```text
+André, [2026.12.24 12:05]
+Bom dia, em relação à promoção dos 5 dias T5 retorna nos dias que os equipamentos voltam a andar?
+
+knabben, [2026.12.24 12:09]
+Hoje não há código ?
+
+Itisuaitis, [2026.12.24 12:10]
+Os códigos não eram restritos só nos feriados? NINGUÉM informou que não há códigos em vésperas de feriados
+
+knabben, [2026.12.24 12:10]
+Pois
+
+Elsa, [2026.12.24 12:11]
+Hoje não é ferido devia haver código
+
+Nàdiia Pinto 🦋, [2026.12.24 12:11]
+Mas está amiga conseguiu por
+
+Andreia, [2026.12.24 12:12]
+Reunião de ontem! Prestem atenção as comunicações! Só terá códigos agora na 3.ª
+
+Natalya 🌺, [2026.12.24 12:16]
+[ Foto ]
+
+knabben, [2026.12.24 12:18]
+Nem todos têm disponibilidade para acompanhar as reuniões, principalmente quando são sempre marcadas no nosso horário de trabalho.
+
+Ferreira, [2026.12.24 12:18]
+[ Vídeo ]
+
+William, [2026.12.24 12:19]
+Bom dia a todos
+
+ana martins, [2026.12.24 12:21]
+Não há código até dia 28. Retomamos dia 29 de dezembro com o código.
+
+Mariana Santos, [2026.12.24 12:21]
+[ Vídeo ]
+
+ana martins, [2026.12.24 12:22]
+Ontem houve um comunicado de que a empresa se encontra de férias de 24 a 28 de dezembro
+
+knabben, [2026.12.24 12:23]
+Obrigado 🙏🏼
+
+ana martins, [2026.12.24 12:23]
+[ Foto ]
+
+Ricardo Santos, [2026.12.24 12:28]
+Sou o Ricardo Santos e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 30 USDT
+📈 Recompensas acumuladas de hoje: 475 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ed464d6f4f96698b10bcfcc3b722a52eb0c6c470cdd5adfc31c3067397d8b2e9.png)
+[Contexto 2](../../assets/originals/f34ec272bb02e11974a2afa12eaeb4a59a75f13e08e9fdb6b358579d1275c179.png)
+[Contexto 3](../../assets/originals/0f0f3d52aa1b9dca27689eb02814b5ba668eac0a5c8077503c45f9032ed9e07b.png)
+[Contexto 4](../../assets/originals/d3a72c2ffbe0cfd2737a483f14aef16d2a500bf72ebe2f7e50f814782222a0c4.png)
+[Contexto 5](../../assets/originals/45b40ed2fe77ed842de0d47966451be9f12fa6b648bdbada44ec1e3f8914a7fd.png)
+[Contexto 6](../../assets/originals/982cd6eb107da86b2bea114de8e8d42b690897b44a7298853239f9be670ce21f.png)
+[Contexto 7](../../assets/originals/2722e0e71246394623de67e01a808918e9d7ea224bb9abdf81104fe8aa824b40.png)
+[Contexto 8](../../assets/originals/90dd503bfe86d0c9fadca4208444e7c15f81d2ae28da84dfd5c21d244332044a.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/6288b6e5a5941cc8f77472e69184bf02094f915bd1e182da5f23d20b36698286.png)
+
+```text
+maria, [2026.12.24 11:53]
+[ Foto ]
+
+maria, [2026.12.24 11:54]
+Feliz natal a toda a família Timi 🎁🎄🙏
+
+Fonseca, [2026.12.24 11:54]
+então hoje não vai aver código?
+
+Luis Domingos, [2026.12.24 12:00]
+Olá bom dia qual é o código hoje
+
+Fonseca, [2026.12.24 12:01]
+então quem envestuou na promoção do bónus hoje não recebe?
+
+TIMI, [2026.12.24 12:02]
+[ Foto ]
+
+TIMI, [2026.12.24 12:02]
+🎉 Para celebrar a chegada do Natal, a TIMI incentiva cada parceiro a preparar um presente de Natal cheio de significado para os amigos que vos rodeiam.
+
+🎁 Podem organizar antecipadamente a lista de amigos e solicitar ao vosso gestor a verba para os presentes; depois de aprovada, as despesas correspondentes serão suportadas pelo gestor, de acordo com o plano aprovado.
+
+🌟 Vamos transmitir juntos a alegria do Natal e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+Nàdiia Pinto 🦋, [2026.12.24 12:04]
+Alguém me pode dizer qual é o código pff
+
+sandro, [2026.12.24 12:04]
+hoje não a código
+
+Nàdiia Pinto 🦋, [2026.12.24 12:04]
+Ok
+
+Fernando Gonçalves, [2026.12.24 12:05]
+[ Foto ]
+
+André, [2026.12.24 12:05]
+Bom dia, em relação à promoção dos 5 dias T5 retorna nos dias que os equipamentos voltam a andar?
+
+knabben, [2026.12.24 12:09]
+Hoje não há código ?
+
+Itisuaitis, [2026.12.24 12:10]
+Os códigos não eram restritos só nos feriados? NINGUÉM informou que não há códigos em vésperas de feriados
+
+knabben, [2026.12.24 12:10]
+Pois
+
+Elsa, [2026.12.24 12:11]
+Hoje não é ferido devia haver código
+
+Nàdiia Pinto 🦋, [2026.12.24 12:11]
+Mas está amiga conseguiu por
+
+Andreia, [2026.12.24 12:12]
+Reunião de ontem! Prestem atenção as comunicações! Só terá códigos agora na 3.ª
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/90dd503bfe86d0c9fadca4208444e7c15f81d2ae28da84dfd5c21d244332044a.png)
+[Contexto 2](../../assets/originals/4ba1779d60712007ecd9f4faf5f31d8a51a313693145022e44a7e9ed8a134784.png)
+[Contexto 3](../../assets/originals/00ecffe245aaef3b5de60418561c1deb407d4a470e73382d34eb0786f043c570.png)
+[Contexto 4](../../assets/originals/dad828844c6375a05afea9a02ce85bc3f93adb28527aa0aa20251280fe5059e4.png)
+[Contexto 5](../../assets/originals/dfa39569b61a00800d81a0600b1d634d728653840995a68713091f36e8ab5e39.png)
+[Contexto 6](../../assets/originals/5c48c04dda1b59a6b7b84982e1544994ad7208605005aa488eef8e2493b69fa4.png)
+[Contexto 7](../../assets/originals/1ad3c15914d0e9da2a60b00a5b5bac9af57f3e61f186b81a79f3780fcc50269f.png)
+[Contexto 8](../../assets/originals/6288b6e5a5941cc8f77472e69184bf02094f915bd1e182da5f23d20b36698286.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/04a4eff2f74c8984efc04e3caf2283e71c3f4a1ac2e13e853fefae7904540735.png)
+
+```text
+Tati, [2026.12.24 11:46]
+[ Foto ]
+
+Laenamalaquias_oficial, [2026.12.24 11:47]
+[ Foto ]
+
+Veronica, [2026.12.24 11:47]
+Tamos de férias também não há reuniões?
+
+bruno silva, [2026.12.24 11:49]
+Olá bom dia
+
+Diogo, [2026.12.24 11:49]
+[ Foto ]
+
+maria, [2026.12.24 11:53]
+[ Foto ]
+
+maria, [2026.12.24 11:54]
+Feliz natal a toda a família Timi 🎁🎄🙏
+
+Fonseca, [2026.12.24 11:54]
+então hoje não vai aver código?
+
+Luis Domingos, [2026.12.24 12:00]
+Olá bom dia qual é o código hoje
+
+Fonseca, [2026.12.24 12:01]
+então quem envestuou na promoção do bónus hoje não recebe?
+
+TIMI, [2026.12.24 12:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f7729893f61c52679bf60c8bcc850b1f5750bb4b4ed9fce21ac0dfdec704a964.png)
+[Contexto 2](../../assets/originals/aeedbe86abc63e1798f7b716de258c1a10d44ff892551dd3c97e0e4f202aa64a.png)
+[Contexto 3](../../assets/originals/cbdc8b7fe7a62fca08ecf13fff7c90f047beb3ae8a2e5cdc92e0e876e2ca65a8.png)
+[Contexto 4](../../assets/originals/df09b960b596fdc6a6b8563a8b70cd082c229aeb43f9a0b84773ed77bfd4b7b0.png)
+[Contexto 5](../../assets/originals/9d38de925f47982d5e05be481587737d6d3cc5e17c987de919e26ad6dda3db28.png)
+[Contexto 6](../../assets/originals/3efaa4ef4dd37ef4a814fa1577de6583f29458276eeb7955652d6568fa09ea43.png)
+[Contexto 7](../../assets/originals/bd306525e1864e133131cc50d9567e5770344a2afbfbc2a6aac279862c8b2743.png)
+[Contexto 8](../../assets/originals/04a4eff2f74c8984efc04e3caf2283e71c3f4a1ac2e13e853fefae7904540735.png)
+
