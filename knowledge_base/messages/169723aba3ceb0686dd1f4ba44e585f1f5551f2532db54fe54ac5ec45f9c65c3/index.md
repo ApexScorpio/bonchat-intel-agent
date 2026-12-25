@@ -1926,3 +1926,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5635ce3deed118fc03d68e7e4fa488d9f3954edd9e27cf6307e72ca259256f59.png)
 [Contexto 8](../../assets/originals/e5db28bfcbc0d797eac25dfcb95e989f6e9b8c92d7cd29612f4c76d72074a1f3.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/8664f768595dc2df5a0f4468e25b656951cd14a6d1bc456f0b0dd0f0cebb044f.png)
+
+```text
+Hugo Valério Assistente, [2026.12.24 19:35]
+[ Foto ]
+
+bruno silva, [2026.12.24 19:35]
+Boa noite
+
+Josiana, [2026.12.24 19:36]
+boa noite
+
+Francisco, [2026.12.24 19:36]
+[ Foto ]
+
+Francisco, [2026.12.24 19:36]
+A transmissão em direto já começou 😃
+
+TIMI, [2026.12.24 19:37]
+[ Foto ]
+
+TIMI, [2026.12.24 19:37]
+Bem-vindos todas as noites às 19:30 para explorarem connosco mais conteúdos fantásticos sobre o TIMI na minha transmissão em direto não só aprendes técnicas para aumentar os rendimentos como também ficas a par de todas as novidades do TIMI
+
+📌 Horário da transmissão: 24 de dezembro de 2026 (quinta-feira) 19:30 - 20:30
+
+Link da transmissão: https://www.youtube.com/live/wqGHJGIPhd0?is=x8r2nQydizGOIgjq
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Alexandre, [2026.12.24 19:38]
+[ Foto ]
+
+Vando, [2026.12.24 19:38]
+boa tarde, feliz natal.
+
+TIMI, [2026.12.24 19:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e5db28bfcbc0d797eac25dfcb95e989f6e9b8c92d7cd29612f4c76d72074a1f3.png)
+[Contexto 2](../../assets/originals/83923ded320200d73783b77b9f6980294ee9dd146c93009a7747461a3e46055f.png)
+[Contexto 3](../../assets/originals/5a6b5f80afd3e22275912855ce5cb67f75c31d814fb7c18f78902a340c483c8c.png)
+[Contexto 4](../../assets/originals/57071977850b029699d964d292133957f7612578f6eafec55a887815d7ba7652.png)
+[Contexto 5](../../assets/originals/66ab30c9521953fe673f31c98c453f9cb0e84ab5210ce2332bd139e7e0bcf3e6.png)
+[Contexto 6](../../assets/originals/6bbf69b34cfde9065c75a680868c0a12a542a6d04ea75a34a78047f7519290d9.png)
+[Contexto 7](../../assets/originals/02a82fb2cfc441c13d1f9034815bf7a170089ca6801e77909a5b7841a8ecd02d.png)
+[Contexto 8](../../assets/originals/8664f768595dc2df5a0f4468e25b656951cd14a6d1bc456f0b0dd0f0cebb044f.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/2a9ab3f8ec066b7b27dac18e0c24fba658c572c0896a4056a09f8138e948f6de.png)
+
+```text
+Guiomar Paiva, [2026.12.24 19:31]
+[ Foto ]
+
+Floarea Argane, [2026.12.24 19:31]
+Bom Natal a todos!
+
+Floarea Argane, [2026.12.24 19:32]
+Não há código hoje??
+
+Gscholz, [2026.12.24 19:32]
+[ Foto ]
+
+Guiomar Paiva, [2026.12.24 19:33]
+Sou a Guiomar Paiva e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 30 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 445 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.24 19:34]
+[ Vídeo ]
+
+TIMI, [2026.12.24 19:34]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Joyce, [2026.12.24 19:34]
+Boa noite Alguem sabe o codigo das 7 horas.
+
+Hugo Valério Assistente, [2026.12.24 19:35]
+[ Foto ]
+
+bruno silva, [2026.12.24 19:35]
+Boa noite
+
+Josiana, [2026.12.24 19:36]
+boa noite
+
+Francisco, [2026.12.24 19:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8664f768595dc2df5a0f4468e25b656951cd14a6d1bc456f0b0dd0f0cebb044f.png)
+[Contexto 2](../../assets/originals/ff6c547c0bb51ffc44c7e85a535244b777f184d868394a3ead53241d08858c50.png)
+[Contexto 3](../../assets/originals/d64c9f3155b684cea20fa0843fbf887af08f8d9cefd9a138a8d56ec0c62ca960.png)
+[Contexto 4](../../assets/originals/fc3fb8dea850331611b9acc5367388445e0c7efed42514cfa1d837793d9d7fc5.png)
+[Contexto 5](../../assets/originals/836802ff2d65d80232d75b40daa8044df0a71e27ff1f3649673ba3f4c379e123.png)
+[Contexto 6](../../assets/originals/4ffb161919265fd880c5aeb26bf29c76d91a53df6f5144d85626e2a123e80d5f.png)
+[Contexto 7](../../assets/originals/1a46023d2620907a285873d050e8652393ace7da480e8233a0c1cb550474d349.png)
+[Contexto 8](../../assets/originals/2a9ab3f8ec066b7b27dac18e0c24fba658c572c0896a4056a09f8138e948f6de.png)
+
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/ceb765e833ad31dbb5e8b1d9180dbde38f90707096a6ca0c5d2fce3ff91f0103.png)
+
+```text
+rselingardi, [2026.12.24 19:31]
+o equipamento volta a rodar somente dia 29 mas engraçado é que estou sendo cobrado hoje sobre minha equipe não responder bonchat 😁
+
+Miguel, [2026.12.24 19:31]
+bom natal a todos
+
+Guiomar Paiva, [2026.12.24 19:31]
+[ Foto ]
+
+Guiomar Paiva, [2026.12.24 19:31]
+[ Foto ]
+
+Guiomar Paiva, [2026.12.24 19:31]
+[ Foto ]
+
+Floarea Argane, [2026.12.24 19:31]
+Bom Natal a todos!
+
+Floarea Argane, [2026.12.24 19:32]
+Não há código hoje??
+
+Gscholz, [2026.12.24 19:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a9ab3f8ec066b7b27dac18e0c24fba658c572c0896a4056a09f8138e948f6de.png)
+[Contexto 2](../../assets/originals/51994ea4362f806fce28d18aedf91c1100ec88795c66653fe0f3a791debe05e4.png)
+[Contexto 3](../../assets/originals/b7d6ed9de02dda491b174a86907cdb61d59ab2c7150a230f7a494e00c57f1dc3.png)
+[Contexto 4](../../assets/originals/712302e6f2ac90cb281fc26427f94f640fed41449176e418de76000bd4a49925.png)
+[Contexto 5](../../assets/originals/950612e8d8f8e0c91ce22ca47698862beabcce350d656a6e4701933dc02aed1f.png)
+[Contexto 6](../../assets/originals/b64b5e59417b2fbdbde8d95e563383bacede6b561865593c8779e6787c545dc3.png)
+[Contexto 7](../../assets/originals/9767642e5c88cf8a132101dab54e17b95b2e03cafc4c00065ba15a858b9bce1f.png)
+[Contexto 8](../../assets/originals/ceb765e833ad31dbb5e8b1d9180dbde38f90707096a6ca0c5d2fce3ff91f0103.png)
+
