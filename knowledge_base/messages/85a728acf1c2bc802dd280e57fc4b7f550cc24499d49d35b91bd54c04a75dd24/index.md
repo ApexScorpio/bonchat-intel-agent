@@ -9467,3 +9467,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9724e554aa6438c2263653b7bab238b52a2d5d63602ebac929296ddb13983f5f.png)
 [Contexto 8](../../assets/originals/694a2140f45815e9686af867eb58d0919c5df0a5bd300a7a31d58c744493b01c.png)
 
+## Bloco 164
+
+[Imagem de contexto](../../assets/originals/29be572ddb73579b6c3301558dd0ec053bd4d9da2b4ff807dd9ef41513d44190.png)
+
+```text
+Salvador, [2026.12.24 11:57]
+[ Foto ]
+
+marcus, [2026.12.24 11:57]
+[ Foto ]
+
+Samara 🦋, [2026.12.24 11:57]
+eu pensava que hoje a bicicleta ainda rodava... 
+e que a pausa começaria a partir de amanhã, 25! 😞
+
+Mazim, [2026.12.24 11:57]
+[ Foto ]
+
+Andrade, [2026.12.24 11:57]
+[ Foto ]
+
+joao Dakosta, [2026.12.24 11:59]
+[ Foto ]
+
+Mayeuris, [2026.12.24 12:00]
+Boas festas! Desejo um Feliz Natal e muita saúde para todos nós da equipa TIMI . 
+Agradeço ao gestor Theodore pela iniciativa de nós compartilhar presentes, preparei com carinho 20 pessoas especiais os receberam hoje.
+Abençoado Natal para todos 🙏
+
+Ana, [2026.12.24 12:00]
+Parabéns a todos receberam bons levantamentos 👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6df8f8d5c3acac82831cab9a5d23e6091cbdbd59dca0a3d16c053a237cd1c266.png)
+[Contexto 2](../../assets/originals/3315e1acd9408aea4e3a8d335dc3f614c34a31c52ff292a5c6cb4673097fa3a3.png)
+[Contexto 3](../../assets/originals/7058e79d44e8a435b137cdeb8a2fb4f0977c3b28665ab09e640d269b84fdbfc8.png)
+[Contexto 4](../../assets/originals/52168d2d84707a807ee9e8582efe534597a99baea70cee3bf6861e7caf41765f.png)
+[Contexto 5](../../assets/originals/dffbe9fae1719b19d20a7e4958859f74e183f7da627405c669a18ef674e74991.png)
+[Contexto 6](../../assets/originals/491b53232a125c46445049ebf67a32153136f90181e2e3b5ed08eff1c909d85f.png)
+[Contexto 7](../../assets/originals/b112e704792cd115f36637fdbd673f39964772489e377f3ed0a59f60abe36bcf.png)
+[Contexto 8](../../assets/originals/0f35a1b50fc5c3bdc3bd98cbac2a6896375a012f964dadcea751832c70814d38.png)
+[Contexto 9](../../assets/originals/29be572ddb73579b6c3301558dd0ec053bd4d9da2b4ff807dd9ef41513d44190.png)
+
+## Bloco 165
+
+[Imagem de contexto](../../assets/originals/91ffebda86427560300b47212a5ca3f846856b62ab2f63d42f990f27d1eb386e.png)
+
+```text
+Cardoso, [2026.12.24 11:55]
+[ Foto ]
+
+Narciso, [2026.12.24 11:55]
+Ontem à noite já foi avisado foste tu que não deste atenção
+
+Jorge Dias, [2026.12.24 11:56]
+sim, muito clara mas tardia, com pouca antecedência.
+
+keliane, [2026.12.24 11:57]
+[ Foto ]
+
+Salvador, [2026.12.24 11:57]
+[ Foto ]
+
+marcus, [2026.12.24 11:57]
+[ Foto ]
+
+Samara 🦋, [2026.12.24 11:57]
+eu pensava que hoje a bicicleta ainda rodava... 
+e que a pausa começaria a partir de amanhã, 25! 😞
+
+Mazim, [2026.12.24 11:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/29be572ddb73579b6c3301558dd0ec053bd4d9da2b4ff807dd9ef41513d44190.png)
+[Contexto 2](../../assets/originals/aed0e6ef679b5884df3fc390224fc013ea019b78837436d61d23be6101072495.png)
+[Contexto 3](../../assets/originals/f7eaf2c4c196a6d932734db39a77d29bbc86a4acd9208ac5a00f0b5dd8c77c83.png)
+[Contexto 4](../../assets/originals/0e989c149cf1e58f5c0721addcf03235ec4dbee987e81efc8464cd48d663442b.png)
+[Contexto 5](../../assets/originals/e634c76f21811012915e5381e9b13f15532107326fed7e75204e733146ddc21d.png)
+[Contexto 6](../../assets/originals/34981309bc94c86ffde66909ef9c83167442ece0d1b51973e1dbeb70cdc515c3.png)
+[Contexto 7](../../assets/originals/cfa093201ec0c5afa220fb6e8a63872d1300a816afa66ef92038ca141142ea7a.png)
+[Contexto 8](../../assets/originals/91ffebda86427560300b47212a5ca3f846856b62ab2f63d42f990f27d1eb386e.png)
+
+## Bloco 166
+
+[Imagem de contexto](../../assets/originals/28b2fd952fae02ea2aa828cf0d91130c653410bff03077544dfbf81bbf7fa840.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:49]
+[ Foto ]
+
+Laenamalaquias_oficial, [2026.12.24 11:49]
+[ Foto ]
+
+Leo, [2026.12.24 11:50]
+Feliz Natal a todos!
+
+TIMI, [2026.12.24 11:53]
+[ Vídeo ]
+
+TIMI, [2026.12.24 11:53]
+🔥O Centro de Experiência da TIMI no Brasil está em obras!🔥
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+👏Aguardamos com expectativa a inauguração do Centro de Experiência o mais breve possível, para que mais amigos tenham a oportunidade de entrar na TIMI, conhecer de perto o negócio das bicicletas partilhadas e explorar em conjunto novas oportunidades de desenvolvimento!
+
+Adry, [2026.12.24 11:53]
+código de hoje ?
+
+SERGIOSILVA, [2026.12.24 11:53]
+código só dia 29
+
+Oliveira, [2026.12.24 11:54]
+Pena não terem avisado das férias
+
+Oliveira, [2026.12.24 11:54]
+Comunicação muito clara da parte da timi
+
+Cardoso, [2026.12.24 11:55]
+[ Foto ]
+
+Narciso, [2026.12.24 11:55]
+Ontem à noite já foi avisado foste tu que não deste atenção
+
+Jorge Dias, [2026.12.24 11:56]
+sim, muito clara mas tardia, com pouca antecedência.
+
+keliane, [2026.12.24 11:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8c0b4f0206dca07e58d0a78c64e4417584ecef69fa765ed9ec5fedd1178a035e.png)
+[Contexto 2](../../assets/originals/c2818114e52c5e0191f067928a7010bb56fadfb33e94e5daf1b40abf12f15594.png)
+[Contexto 3](../../assets/originals/de7cb6505df4182701c31d45c1f76c216fe5728682bb2c3829acea6203400aee.png)
+[Contexto 4](../../assets/originals/dd8ca1d11ae22c9147fcaff0a757464031b20dcd2b2663d1933941ac9e0907db.png)
+[Contexto 5](../../assets/originals/9a1896b879a507a87ba8603a3f9622a3212d8f60792734d84241be3a800e79a0.png)
+[Contexto 6](../../assets/originals/216a5c58252d60b4a0fbd151928537b380a8ddb5a14a973ca18d66b0678b2453.png)
+[Contexto 7](../../assets/originals/c800daf0759a26a240b184b589e549963e65122246065e315efc3ec4774b88c6.png)
+[Contexto 8](../../assets/originals/28b2fd952fae02ea2aa828cf0d91130c653410bff03077544dfbf81bbf7fa840.png)
+
