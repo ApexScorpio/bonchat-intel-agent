@@ -498,3 +498,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ea6bf3e8c8863bda3f0136f417b6acd242344d6be053d562a201ae977ffaf551.png)
 [Contexto 8](../../assets/originals/2b73861bdf25d5f49cb920fc996e13e3d13680cdc4754db60b16b2f97de6c980.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/79b2cd46b8a0b447559ef7c623b60350dfec66bb29e4bdd972665a23e257b8c1.png)
+
+```text
+Sandra Filipa, [2026.12.24 11:34]
+[ Foto ]
+
+carla, [2026.12.24 11:36]
+[ Foto ]
+
+carla, [2026.12.24 11:36]
+[ Foto ]
+
+carla, [2026.12.24 11:36]
+[ Foto ]
+
+carla, [2026.12.24 11:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fc744b9cdc461d4936b8f91cb89722bd31d42bb3bd8d53e8533b25b831f639f9.png)
+[Contexto 2](../../assets/originals/d50f848165296ef7a6ca69e1a256806c8bce35f92ff3b8cdc89b0f801374fe1a.png)
+[Contexto 3](../../assets/originals/bea9ddb8b089c745c0dfa5f22e225fb7dc736155b8392bb3e038e14a9cd23e86.png)
+[Contexto 4](../../assets/originals/54166925224cffe482505f8a4a4d4c1eee9289052f91296cb7d6ee529c27123f.png)
+[Contexto 5](../../assets/originals/762f6d1e5710700d98a3bb80e278a4bacf96019783d0faa67e4b98b1a3c52986.png)
+[Contexto 6](../../assets/originals/c87448c06f6be89a7556a704d70717d06777bafd2295f06ae46a21a257d33070.png)
+[Contexto 7](../../assets/originals/b3b385c23add5539e2c95f7ef57e6f1390bca200d29ba517a107a3201e3c935b.png)
+[Contexto 8](../../assets/originals/79b2cd46b8a0b447559ef7c623b60350dfec66bb29e4bdd972665a23e257b8c1.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/3c7639cedaa282dd5b6229e862f71b5a25ba235af3bc9a6edcafdbea47416152.png)
+
+```text
+Sílvia Diogo, [2026.12.24 11:22]
+pois falta de aviso não é, as pessoas não respeitam... eu passo dias inteiros a colocar aviso para não darem os bons dias mas é o que temos.
+também não custa fazer scroll de vez enquando 😜
+Bom Natal 🧑‍🎄🎄
+
+Jacinta, [2026.12.24 11:23]
+🤷🏼‍♀️👍🏼😉
+
+Zé Maria, [2026.12.24 11:24]
+bom natal
+
+Bob, [2026.12.24 11:25]
+PASSO POR AQUI PARA DESEJAR UM FELIZ E SANTO NATAL A TODOS. DEUS NOS ABENÇOE A TODOS NÓS 🙏🙏🙏🙏🙏🙏
+
+Xinha, [2026.12.24 11:26]
+[ Foto ]
+
+Solange, [2026.12.24 11:26]
+Silvia , estou na empresa desde que ela começou e ano passado , por exemplo , só paramos no dia 25/12 , com certeza é 01/01 se não me engano . Então não é uma política seguida ao longo do tempo !!!
+
+Sílvia Diogo, [2026.12.24 11:27]
+estas são mensagens do Theodore, só repassei
+
+sandra, [2026.12.24 11:28]
+Feliz natal para todos
+
+Julia Torres, [2026.12.24 11:28]
+bom dia pessoal
+
+Julia Torres, [2026.12.24 11:28]
+feliz natal para todos
+
+Solange, [2026.12.24 11:28]
+👍
+
+Jeferson, [2026.12.24 11:30]
+feliz natal família
+
+Mário Santos, [2026.12.24 11:32]
+[ Foto ]
+
+Sandra Filipa, [2026.12.24 11:34]
+[ Foto ]
+
+carla, [2026.12.24 11:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9725643a3f86296fc7777c48d69f4fabf6f80954f6038bd1019bfc967ff096ff.png)
+[Contexto 2](../../assets/originals/e572281938caa6ee07ffae4a12f1b4e81cce680ae5135cd222e04ed11b1fc117.png)
+[Contexto 3](../../assets/originals/47bfdbf1b054a581302f54a05beddc5ec9080e5f1c86b0b4c62c3a660fe5d197.png)
+[Contexto 4](../../assets/originals/e045244c08cb94f1d1d1f7616a6d4cb89ebb700d43c81025655288c31ca8a109.png)
+[Contexto 5](../../assets/originals/8cdacbb6247cce9f1f252fab2c6b637ef1ff0fee136e464ab53da7309b27543d.png)
+[Contexto 6](../../assets/originals/63e4c42d17879f2ff8ae122c4376581b0d365f7b1ed4f122566ca1ac610e261f.png)
+[Contexto 7](../../assets/originals/0ee52a477292bb2aa6a9a39c16479bfefa4d8c87b401da6c0e6296e83bcf618b.png)
+[Contexto 8](../../assets/originals/3c7639cedaa282dd5b6229e862f71b5a25ba235af3bc9a6edcafdbea47416152.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/8afba5ed839005de2fb4102c983dc2d05593857d5128e7999eb5fecb695aaf92.png)
+
+```text
+Sílvia Diogo, [2026.12.24 11:15]
+se fizer scroll um pouco para cima tem a justificação.
+
+Sílvia Diogo, [2026.12.24 11:16]
+acabei de publicar informações mas ninguém se dá ao trabalho de ler 🫣🫣🫣
+
+Rafael, [2026.12.24 11:18]
+Não vai haver reunião hoje?
+
+Jacinta, [2026.12.24 11:19]
+e os dois dias vão ser compensados na plantaforma!? o fato da empresa tirar férias não devia ser motivo pra na recebermos os dividendos do rendimento diário visto que não e feriado!?
+
+ana martins, [2026.12.24 11:20]
+[ Foto ]
+
+Jacinta, [2026.12.24 11:20]
+se não houvesse sempre tantos bons dias e boas tarde a bloquear o que é importante se calhar dávamos mais valor ao que se coloca no grupo!! 😉 bom. Natal
+
+ana martins, [2026.12.24 11:20]
+Aqui tem o comunicado da Timi
+
+Sílvia Diogo, [2026.12.24 11:20]
+acho que está bem explícito nesta mensagem do Theodore.👇👇
+O período de férias definido pela empresa decorre de 24 a 28 de dezembro. Durante este período, todos os equipamentos estarão sem funcionar. Esta não é uma regra criada de última hora, mas sim uma política de férias que a empresa tem seguido ao longo do tempo.
+
+Jacinta, [2026.12.24 11:22]
+não e justo
+
+Sílvia Diogo, [2026.12.24 11:22]
+pois falta de aviso não é, as pessoas não respeitam... eu passo dias inteiros a colocar aviso para não darem os bons dias mas é o que temos.
+também não custa fazer scroll de vez enquando 😜
+Bom Natal 🧑‍🎄🎄
+
+Jacinta, [2026.12.24 11:23]
+🤷🏼‍♀️👍🏼😉
+
+Zé Maria, [2026.12.24 11:24]
+bom natal
+
+Bob, [2026.12.24 11:25]
+PASSO POR AQUI PARA DESEJAR UM FELIZ E SANTO NATAL A TODOS. DEUS NOS ABENÇOE A TODOS NÓS 🙏🙏🙏🙏🙏🙏
+
+Xinha, [2026.12.24 11:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c7639cedaa282dd5b6229e862f71b5a25ba235af3bc9a6edcafdbea47416152.png)
+[Contexto 2](../../assets/originals/212a85bb4fc2029d76943ef878f97ba9d6269d6945579baffff58c35391742ea.png)
+[Contexto 3](../../assets/originals/e187ed58f83ac66f5ba8178e24dedfc31dad264207c1b1e98a8675672879fa78.png)
+[Contexto 4](../../assets/originals/1282a0d03482836ea5391e40e44dc069790fc0572fa948919d2e8010e7199b4d.png)
+[Contexto 5](../../assets/originals/b768081df4723ac8bd61e34a05f3fbdfb6e0971ddbad4f138794c75e399bb82b.png)
+[Contexto 6](../../assets/originals/105e57c5300381d9a779f356f183cb6d3eab82e9a9a418fd12ae5056b87a7ec7.png)
+[Contexto 7](../../assets/originals/be5a2e5fbf2f56e2f4ba19fe4ef0831db55e130cc21a9e1633a4b13035f243f9.png)
+[Contexto 8](../../assets/originals/8afba5ed839005de2fb4102c983dc2d05593857d5128e7999eb5fecb695aaf92.png)
+
