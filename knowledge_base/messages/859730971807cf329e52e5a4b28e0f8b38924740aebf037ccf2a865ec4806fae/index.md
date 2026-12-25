@@ -1126,3 +1126,168 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e8569283b9546b8fbf4cc71bc9040365947033bdc75b6ece62384ee12aefdc9d.png)
 [Contexto 8](../../assets/originals/086a320ef67d13e4131cc06edc62d19a2f3061312bcf3bf35d47f38a6e2d9bc6.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/78bfdc697fa90906bde2f572072f78786e061606d5466a43bfb99255899a8b5e.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.24 10:37]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.24 10:37]
+Primeiro meu saque de muitos na TIMI 
+Feliz natal a todos.
+
+Solange, [2026.12.24 10:38]
+Silvia , desculpe o meu questionamento ontem , não sabia que nem todos tem acesso ao canal TIMI-08 !!!!  
+ Espero sinceramente que me desculpe . 
+ Feliz Natal 🎄🎁
+
+Martim, [2026.12.24 10:40]
+[ Foto ]
+
+Patrícia, [2026.12.24 10:41]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.24 10:48]
+feliz Natal a todos e tudo de bom para família de Timi.
+
+Martins, [2026.12.24 10:53]
+Bom dia Feliz natal
+
+Elisa, [2026.12.24 10:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a8dd1fc156c878ea6065e2d9502d2401c137d9309ca0348ecad8d9f7d5fd074c.png)
+[Contexto 2](../../assets/originals/1d5e0359de192a0512d92734e5ab3ee9732ccbcbf2c0d411e86111174fdb7b14.png)
+[Contexto 3](../../assets/originals/f83b782825f310f1ad726e7032265389e6e5719fa3fe00ae55c53b981b450db2.png)
+[Contexto 4](../../assets/originals/6eb9f5a4f24c0d188ea8401e359443493f5114e02d39eba77c8185659e056e77.png)
+[Contexto 5](../../assets/originals/43d5c1bf467acce4c48ad3c7f11fbe87f2d2880b0dcbe3eccb379255773ded28.png)
+[Contexto 6](../../assets/originals/7d8b6ed822d5d2f252c45ee3e88cb2970f42e4d637a6fb0bf7ff47e57f0f59c5.png)
+[Contexto 7](../../assets/originals/286f204ab98a22ad009a56610be4beb68d99e20d1ee0aac2c7ae4807617c63a1.png)
+[Contexto 8](../../assets/originals/78bfdc697fa90906bde2f572072f78786e061606d5466a43bfb99255899a8b5e.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/69d24de9d781174317906eeab37141bf1f1030324197fa7d38f1aa659b8f6d88.png)
+
+```text
+Francisco, [2026.12.24 10:25]
+[ Foto ]
+
+Bia, [2026.12.24 10:28]
+🎉 Olá a todos, sou a Bia! 👋😊
+
+🥳 Acabei de convidar com sucesso 1 amigo para se juntar à TIMI, tornando-se oficialmente membro da minha equipa! 🤝🎊
+
+💎 Nível de adesão do novo membro: 1300 USDT (T4)
+
+💰 Comissão de recrutamento obtida desta vez: 195 USDT
+
+🎁 3 recompensas de sorteio:
+🎉 Primeiro: 50 USDT
+🎉 Segundo: 100 USDT
+🎉 Terceiro: 50 USDT
+
+📈 Rendimento total de hoje até agora: 395 USDT! 💵✨
+
+🙏 O meu sincero agradecimento ao meu gestor pela ajuda e orientação que sempre me tem dado! ❤️
+
+🌹 E também obrigada à empresa TIMI pela plataforma e pela oportunidade!
+
+💪 Vamos continuar a trabalhar e a crescer em equipa, para alcançar melhores resultados juntos! 🚀🌟🎉
+
+Gênero da Cruz, [2026.12.24 10:28]
+bom dia pessoal Timi
+
+Denis Cabral, [2026.12.24 10:30]
+Bom dia família TIMI! 🙌
+No trabalho!!! 💪 🙏
+
+Josiana, [2026.12.24 10:35]
+bom dia
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.24 10:37]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.24 10:37]
+Primeiro meu saque de muitos na TIMI 
+Feliz natal a todos.
+
+Solange, [2026.12.24 10:38]
+Silvia , desculpe o meu questionamento ontem , não sabia que nem todos tem acesso ao canal TIMI-08 !!!!  
+ Espero sinceramente que me desculpe . 
+ Feliz Natal 🎄🎁
+
+Martim, [2026.12.24 10:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2771ba34802e4cf50c9a05cef2b4f0eaef65641151255a3e4ede3beb0096890c.png)
+[Contexto 2](../../assets/originals/b99755f3a269c555f02e9035b8daf5a661867d39ca250061330b7469b987eaa1.png)
+[Contexto 3](../../assets/originals/88d00601a1e437e1ff15e71fb68a48ab64e38f543efe6bed4432859e8fbd4e58.png)
+[Contexto 4](../../assets/originals/125f5552a7236a915b79141e25b831a865445f55f180e36b25ea8c220fff0b2f.png)
+[Contexto 5](../../assets/originals/3fdc8996adefc603d8d95190df896809e7ffa90115b86c69fa74be58cb5c6213.png)
+[Contexto 6](../../assets/originals/e202f1af95af564eef94912f0f2fc5501949047077bfe88d107089b0383d16cf.png)
+[Contexto 7](../../assets/originals/5bdefbbb49e3c274564119f68ada403e6c8d88bbe6ab6ab8922143f6d1af2246.png)
+[Contexto 8](../../assets/originals/69d24de9d781174317906eeab37141bf1f1030324197fa7d38f1aa659b8f6d88.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/526113f8126e49547433f60c49fe7b69e0b7045c881c50984926fcbe9dee362e.png)
+
+```text
+Dias, [2026.12.24 10:22]
+[ Foto ]
+
+Dias, [2026.12.24 10:23]
+o meu dinheiro caiu com sucesso
+
+Francisco, [2026.12.24 10:23]
+[ Vídeo ]
+
+Bia, [2026.12.24 10:23]
+[ Foto ]
+
+Carlos, [2026.12.24 10:23]
+[ Foto ]
+
+Francisco, [2026.12.24 10:25]
+[ Foto ]
+
+Bia, [2026.12.24 10:28]
+🎉 Olá a todos, sou a Bia! 👋😊
+
+🥳 Acabei de convidar com sucesso 1 amigo para se juntar à TIMI, tornando-se oficialmente membro da minha equipa! 🤝🎊
+
+💎 Nível de adesão do novo membro: 1300 USDT (T4)
+
+💰 Comissão de recrutamento obtida desta vez: 195 USDT
+
+🎁 3 recompensas de sorteio:
+🎉 Primeiro: 50 USDT
+🎉 Segundo: 100 USDT
+🎉 Terceiro: 50 USDT
+
+📈 Rendimento total de hoje até agora: 395 USDT! 💵✨
+
+🙏 O meu sincero agradecimento ao meu gestor pela ajuda e orientação que sempre me tem dado! ❤️
+
+🌹 E também obrigada à empresa TIMI pela plataforma e pela oportunidade!
+
+💪 Vamos continuar a trabalhar e a crescer em equipa, para alcançar melhores resultados juntos! 🚀🌟🎉
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69d24de9d781174317906eeab37141bf1f1030324197fa7d38f1aa659b8f6d88.png)
+[Contexto 2](../../assets/originals/66a96f756a76438541eb357660c9e9f7ffd8d58342462b1946027067d511ee3e.png)
+[Contexto 3](../../assets/originals/921b84cef65218645093d8efb8d1b1ec253e4e2763eed23586e7780562aa00b6.png)
+[Contexto 4](../../assets/originals/cfd340a32f534d33b2921cbe44674ba7c59f39a75b68c28452ca89c6b6fe3ecf.png)
+[Contexto 5](../../assets/originals/f63a55a8e72097223f33ba8923d2e3539b17654568124a3ff8cffe57edd1af47.png)
+[Contexto 6](../../assets/originals/bef61f68da898293ed2e0d7cd16ba7997f0ced2186240051de777b47598448cc.png)
+[Contexto 7](../../assets/originals/2d439db7c44f64b3219211920251664603ec374a99bed87b1fdc408bec46a7ae.png)
+[Contexto 8](../../assets/originals/526113f8126e49547433f60c49fe7b69e0b7045c881c50984926fcbe9dee362e.png)
+
