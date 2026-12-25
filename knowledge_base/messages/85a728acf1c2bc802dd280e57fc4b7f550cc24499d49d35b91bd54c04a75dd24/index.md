@@ -9164,3 +9164,165 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/21fe644a4c4a786d4f95fb1f40d89f17e1fb29bb69c306f5522a4be506654136.png)
 [Contexto 8](../../assets/originals/215df4be1ee218287358cc0765b66f066e88a149ca501d4a9dff5f522e16ac15.png)
 
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/58593a960421d184f1c0bbd2cc9a0cfdaf2219edfc9b3b3c31f3abc8492c78d7.png)
+
+```text
+Cardoso, [2026.12.24 12:12]
+os trabalhadores da equipa financeira precisam descansar
+
+Francisco, [2026.12.24 12:12]
+Basta reclamar menos e seguir o que a empresa diz
+
+Cardoso, [2026.12.24 12:12]
+de qualquer das maneiras é uma decisão que a empresa já tomou, temos de aceitar
+
+Botequim, [2026.12.24 12:12]
+qual equipa? 🤣🤣🤣
+
+Salvador, [2026.12.24 12:12]
+[ Foto ]
+
+Ana, [2026.12.24 12:12]
+👏🏻👏🏻
+
+Cardoso, [2026.12.24 12:12]
+👏🏾
+
+Salvador, [2026.12.24 12:13]
+[ Foto ]
+
+Eug, [2026.12.24 12:14]
+Feliz Natal
+
+Patricia, [2026.12.24 12:15]
+Onde está o código de hoje?
+
+gege, [2026.12.24 12:15]
+Não tem
+
+Salvador, [2026.12.24 12:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/215df4be1ee218287358cc0765b66f066e88a149ca501d4a9dff5f522e16ac15.png)
+[Contexto 2](../../assets/originals/35167a4fdfb169bf6aa59f784c33cb5816622f2a196da1e1816f38550282f12f.png)
+[Contexto 3](../../assets/originals/cc1afd282fbf528cd83931babf5c7bb9dc4a2a1aa897f68c3c55ead110d1d547.png)
+[Contexto 4](../../assets/originals/c5e177e959a1738ceaab22034680821ea8436c369c7a4eece13de82be054edbe.png)
+[Contexto 5](../../assets/originals/ce1d91859222f1e941af1d1c49828009e10911939ce1452826b3020810a54fb3.png)
+[Contexto 6](../../assets/originals/7358dac03faa38fc49435bed52f79727ee2885c6863bba8d54dbda6cd46c3161.png)
+[Contexto 7](../../assets/originals/55e74a3301f6ea37a041f7a5417e9c95c38ba6ac55bf0b20ef3f3dd14d0671e6.png)
+[Contexto 8](../../assets/originals/58593a960421d184f1c0bbd2cc9a0cfdaf2219edfc9b3b3c31f3abc8492c78d7.png)
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/eebc45239218592607628d5a08c2a4d6f6f0385ff610667162aa8f9eaf5bc259.png)
+
+```text
+Narciso, [2026.12.24 12:07]
+[ Foto ]
+
+Narciso, [2026.12.24 12:08]
+Vê bem a imagem que partilhei
+
+andrevale09, [2026.12.24 12:09]
+Comprei o t3 ontem não tenho direito a nada? Não há código hoje?
+
+andrevale09, [2026.12.24 12:09]
+Boss festas a todos
+
+Sol, [2026.12.24 12:10]
+[ Foto ]
+
+Sol, [2026.12.24 12:10]
+obrigada TIMI pelo pagamento bem sucedido
+
+Silva, [2026.12.24 12:10]
+bom natal todos
+
+Ana, [2026.12.24 12:10]
+Não há nada a fazer nos feriados não é possível ativar o equipamento
+
+Botequim, [2026.12.24 12:11]
+então hoje não é feriado nem dia 28 e não há código? vão fazer o mesmo no final do ano? 4 dias sem rendimentos e sem receber saques?
+
+Relíquia Tioló, [2026.12.24 12:11]
+Olá bom dia bom Natal a todos !!
+
+Cardoso, [2026.12.24 12:12]
+os trabalhadores da equipa financeira precisam descansar
+
+Francisco, [2026.12.24 12:12]
+Basta reclamar menos e seguir o que a empresa diz
+
+Cardoso, [2026.12.24 12:12]
+de qualquer das maneiras é uma decisão que a empresa já tomou, temos de aceitar
+
+Botequim, [2026.12.24 12:12]
+qual equipa? 🤣🤣🤣
+
+Salvador, [2026.12.24 12:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/58593a960421d184f1c0bbd2cc9a0cfdaf2219edfc9b3b3c31f3abc8492c78d7.png)
+[Contexto 2](../../assets/originals/ab92d08c057364e56890d5fd8be1318fbc1d3c8ecdcaeb30bcee3c93a65039cc.png)
+[Contexto 3](../../assets/originals/1bfb60c76fc22f4efbfb1c2fb6515377999b35a00460e7336962cf5379adcf9f.png)
+[Contexto 4](../../assets/originals/f76e451a9f7ba1006c84119da0737d82ea107ad78f2cb958323a0a9838a2531b.png)
+[Contexto 5](../../assets/originals/90132e85bcf6021c4c886c7186e4ade865fc9bbe0f495f4bce00451f7c64bb40.png)
+[Contexto 6](../../assets/originals/27a0b60f9c223c80f6c79d2949dba5c2b8227dcf3a2c2bbd43dbcffc1bd5753e.png)
+[Contexto 7](../../assets/originals/6d21ba3f6e7a0447f4fa51f57e59343ee86c3573bdc1b990557b0c288dd59729.png)
+[Contexto 8](../../assets/originals/eebc45239218592607628d5a08c2a4d6f6f0385ff610667162aa8f9eaf5bc259.png)
+
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/393db92bd4e4c3684128d5960cbe885f9c8f292ede3dcc15e50c7d398430d75a.png)
+
+```text
+Vaneide, [2026.12.24 12:06]
+sendo o feriado só dia 25
+
+Elsa, [2026.12.24 12:07]
+[ Foto ]
+
+marci, [2026.12.24 12:07]
+Pois é
+
+Damasceno, [2026.12.24 12:07]
+aí é complicado, avisam no dia , hj é véspera!
+
+l, [2026.12.24 12:07]
+Porque mais dia 28 a era código certo
+
+Pereira, [2026.12.24 12:07]
+[ Foto ]
+
+Narciso, [2026.12.24 12:07]
+[ Foto ]
+
+Narciso, [2026.12.24 12:08]
+Vê bem a imagem que partilhei
+
+andrevale09, [2026.12.24 12:09]
+Comprei o t3 ontem não tenho direito a nada? Não há código hoje?
+
+andrevale09, [2026.12.24 12:09]
+Boss festas a todos
+
+Sol, [2026.12.24 12:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/34b86196acddc6c2f7a9eb2d7a6d6ae954c48bf6fac502bd98e1301f45adf7ea.png)
+[Contexto 2](../../assets/originals/161abc6451511fc5913523a987397e172a9a228710da32f5ee63a2267b7757dc.png)
+[Contexto 3](../../assets/originals/1ae75c96028c16eed07bcac81f2182779ce1c7372c8aad21d45fb7ee9e0a2e57.png)
+[Contexto 4](../../assets/originals/339b6c3445e753df2c84c9f4928d65daf518e1257803748c9ab263aa71b09ed9.png)
+[Contexto 5](../../assets/originals/662c93b77f9f308fc0dbc37a2d446e0988baeb1f021ceae979aa0354cc528343.png)
+[Contexto 6](../../assets/originals/877698d7710dc448e9fdb6ab6cc62a8a7b6d0511c60e879c8d6b64046931b45a.png)
+[Contexto 7](../../assets/originals/43b826f2b19c2730d72307ee013a66c85b2e1ddb6f2d603dd00247a5fa4f3eb6.png)
+[Contexto 8](../../assets/originals/393db92bd4e4c3684128d5960cbe885f9c8f292ede3dcc15e50c7d398430d75a.png)
+
