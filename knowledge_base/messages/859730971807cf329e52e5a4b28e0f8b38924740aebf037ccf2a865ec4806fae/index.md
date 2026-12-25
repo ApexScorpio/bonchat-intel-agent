@@ -1518,3 +1518,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/efbbd9f5603e483d80ed66f8d115d4a3363f5eb8879d88203399384ba2113673.png)
 [Contexto 8](../../assets/originals/889f3178cb10ffc4dcc93757f702a1e0a62f123a92ee2273e03a52b0957b95fc.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/d69b328072e4c444f2f57fcac9fb3caf02b85362c94a242d50cd828e6dbfaac1.png)
+
+```text
+FabioPires, [2026.12.24 00:07]
+[ Foto ]
+
+FabioPires, [2026.12.24 00:08]
+🎄 TIMI｜Sorteio de Natal 🎁
+
+🎉Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento habitual, pode ainda obter oportunidades extra de sorteio!
+
+Ao recrutar um equipamento T3, recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T4, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T5, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 2 oportunidades de sorteio;
+
+Período da atividade: de 24 de dezembro a 3 de janeiro.
+
+Esperamos ver mais parceiros a receber os presentes que desejam.
+
+SiriusBar, [2026.12.24 00:08]
+[ Foto ]
+
+SiriusBar, [2026.12.24 00:08]
+Investimento concluído..
+
+Ferr.:, [2026.12.24 00:09]
+Show
+
+nunes, [2026.12.24 00:09]
+Família feliz natal todos
+
+Ferr.:, [2026.12.24 00:10]
+[ Foto ]
+
+barata, [2026.12.24 00:11]
+🙏🥰
+
+vitinho, [2026.12.24 00:11]
+Feliz natal meus amigos
+
+Nuno Ferreira TIMI, [2026.12.24 00:12]
+alguem consegue resposta previligiada sobre amanha e segunda feira se os equipamentos vao rolar ?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/889f3178cb10ffc4dcc93757f702a1e0a62f123a92ee2273e03a52b0957b95fc.png)
+[Contexto 2](../../assets/originals/a3a043ed152b77169273fd6e39fa8bdc99229c426a488688bd52f071bd58c300.png)
+[Contexto 3](../../assets/originals/62a6c6cb6033bca47a00c6a8cf1f8852a2e725e45d9867b1d186cd052cf8b5e9.png)
+[Contexto 4](../../assets/originals/ff39064fec69767ba3f680dc827cccd2d94538445948672f5a260265490b7eb1.png)
+[Contexto 5](../../assets/originals/62870726a9b5755b824d7792c52960defbf60bf0c9fe1704630908dbca0f7973.png)
+[Contexto 6](../../assets/originals/a3a81fbfad379a626a857290bf771a22f3d2c31e250050ef4b47ee6da139f7c4.png)
+[Contexto 7](../../assets/originals/e08b2cc8e85cc10bf9ba02dcb9796b04e24ae373d216d8ed328420e4bc5ff79b.png)
+[Contexto 8](../../assets/originals/41a124513d2a75b6fa837045c834af57b4e06586f8ae7a6e1385c3be6737d846.png)
+[Contexto 9](../../assets/originals/d69b328072e4c444f2f57fcac9fb3caf02b85362c94a242d50cd828e6dbfaac1.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/0115dac7d5bb7a10ddfab5a63aaff5b713b828e289f21ea296b803563cf5718c.png)
+
+```text
+Avelina Cobn8, [2026.12.23 23:57]
+bem bom,,,faça um bom proveito
+
+Diogo Castanheira, [2026.12.24 00:00]
+oi
+
+Sousa, [2026.12.24 00:01]
+tá na hora.
+
+lauri, [2026.12.24 00:01]
+o
+
+Ivonice, [2026.12.24 00:01]
+00:00
+
+FabioPires, [2026.12.24 00:01]
+Oi oi
+
+Andréia Sousa, [2026.12.24 00:01]
+😳
+
+Diogo Castanheira, [2026.12.24 00:01]
+cadê o código?
+
+santos, [2026.12.24 00:02]
+ola
+
+Diogo Castanheira, [2026.12.24 00:02]
+😎
+
+Ivonice, [2026.12.24 00:02]
+ele disse que seria sorteio. Como funciona?
+
+João Olívio, [2026.12.24 00:02]
+boa noite
+
+Diogo Castanheira, [2026.12.24 00:02]
+timi006
+
+rodrigues, [2026.12.24 00:03]
+Não tenho esse como entro nesses
+
+barata, [2026.12.24 00:05]
+Timi 08
+
+nunes, [2026.12.24 00:06]
+Boa noite Teodoro
+
+jhordan, [2026.12.24 00:06]
+[ Foto ]
+
+jhordan, [2026.12.24 00:06]
+Levantamento concluído com sucesso
+
+FabioPires, [2026.12.24 00:07]
+[ Foto ]
+
+FabioPires, [2026.12.24 00:08]
+🎄 TIMI｜Sorteio de Natal 🎁
+
+🎉Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento habitual, pode ainda obter oportunidades extra de sorteio!
+
+Ao recrutar um equipamento T3, recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T4, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T5, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 2 oportunidades de sorteio;
+
+Período da atividade: de 24 de dezembro a 3 de janeiro.
+
+Esperamos ver mais parceiros a receber os presentes que desejam.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d69b328072e4c444f2f57fcac9fb3caf02b85362c94a242d50cd828e6dbfaac1.png)
+[Contexto 2](../../assets/originals/2d785af65d9019893e33840952843b391bf18b7ded56f865ccf0960d105e1444.png)
+[Contexto 3](../../assets/originals/080e142ab7b3571b60e34a9bfc912dbbe584f626516b83d1aefe61c855ceffe4.png)
+[Contexto 4](../../assets/originals/c103c1e31b1fa0d9958c4596eba334e53efdc40677d34ca669724bfc7050e8b5.png)
+[Contexto 5](../../assets/originals/2602ed88b28881f389d4998ec2882955d4dc8141df8830c2891907ed1de61590.png)
+[Contexto 6](../../assets/originals/5c69e712bcee6377ef9abd750dc51ea701b3d1e702037d244de5c3e8347e57c9.png)
+[Contexto 7](../../assets/originals/063d69daa2226310400f9220de0cc171040c39785e94cd8da03ac2dee3c4fa60.png)
+[Contexto 8](../../assets/originals/0115dac7d5bb7a10ddfab5a63aaff5b713b828e289f21ea296b803563cf5718c.png)
+
