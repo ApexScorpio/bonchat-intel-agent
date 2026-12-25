@@ -969,3 +969,200 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7072afa7b8d6c9dedc0b752d476b239d18ed4d6d16c91d775daa375db97e498b.png)
 [Contexto 8](../../assets/originals/7e876dc5c9649f980cc86f1e6f52b337cc69b76aa1fb107e929e114e6a4f1aaa.png)
 
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/bf60eecaa7e7b076b7a3647d8e9ce5f09e61a097a5b44d377fe901574dc9d336.png)
+
+```text
+TIMI-Jonathan, [2026.12.24 12:23]
+Já estás na TIMI há mais de um ano e não sabes que é assim que se avisa em cada período de férias?
+
+Cardoso, [2026.12.24 12:25]
+Olá diretor Jonathan
+
+Ncono, [2026.12.24 12:27]
+Não dá pessoas medo senhor.
+
+Norberto, [2026.12.24 12:27]
+Já que estás na TIMI há mais de um ano e agora és agente sénior, tiveste alguma perda ao juntares-te à empresa TIMI? Podes dizer-me?
+
+Santos, [2026.12.24 12:28]
+Sim. Se for verdade tudo bem! Eu só não quero que me chateiem depois, eu tenho mais de 250 pessoas na equipa e se as pessoas sentirem enganados eu posso agr correr perigo de vida .
+
+Cardoso, [2026.12.24 12:28]
+[ Foto ]
+
+Santos, [2026.12.24 12:28]
+Espero que a TIMI entendam a minha parte , isto é algo sério .
+
+Cardoso, [2026.12.24 12:28]
+As pessoas só pensam em dinheiro depois de tudo o que a TIMI fez, eu sou muito grato a TIMI ao Alexey 
+
+Viva TIMI!!!
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:29]
+o ano passado não tiraram ( infelizmente para vocês) período de férias. 
+mas como já falei vocês têm mais de 1 ano e meio sem férias, sempre a trabalhar,  de segunda para domingo. 
+e mesmo estando de férias o Theodore avisou meu parceiro sobre o sorteio e a promoção de novo parceiro.
+
+Tania Martins, [2026.12.24 12:29]
+sinceramente acho que espalhar o terror não é nada agradável, esta empresa nunca nos falhou em nada, é extremamente desagradável as pessoas que entraram a pouco tempo lerem isto. estou na TIMI desde fevereiro e ao tenho tido lucro! espero que entendam que atrás dos pagamentos, código, etc... existem pessoas a trabalhar para garantir esse processo e essas pessoas também têm direito a terem um natal com as FAMÍLIAS!
+
+Cardoso, [2026.12.24 12:29]
+[ Foto ]
+
+Cardoso, [2026.12.24 12:29]
+As pessoas só pensam em dinheiro depois de tudo o que a TIMI fez, eu sou muito grato a TIMI ao Alexey 
+
+Viva TIMI!!!
+
+Cardoso, [2026.12.24 12:30]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Santos, [2026.12.24 12:30]
+Ok, espero bem que sim , porque é difícil muitos me darem confiança e serem decepcionados.
+
+TIMI-Jonathan, [2026.12.24 12:30]
+Enquanto agente e líder de equipa, se tiveres qualquer dúvida sobre o calendário de férias da empresa, podes perfeitamente consultar o teu gestor ou apresentar-me diretamente as tuas sugestões.
+
+Contudo, considero que a tua forma de expressão no grupo foi demasiado precipitada e revelou falta da serenidade e da racionalidade que se esperam de um líder de equipa.
+
+Santos, [2026.12.24 12:31]
+Eu entendo, mas a confiança é algo que não pode ser quebrado e muitos confiaram em mim .
+
+Pedro Morais, [2026.12.24 12:31]
+Infelizmente continuamos a ter este tipo de comportamentos , se não acreditas na Timi então tens que repensar a tua posiçao !
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7e876dc5c9649f980cc86f1e6f52b337cc69b76aa1fb107e929e114e6a4f1aaa.png)
+[Contexto 2](../../assets/originals/70688822cdcc3b968272693d2f83e1e057107ae11540d18c6bcf4f2d8b728c39.png)
+[Contexto 3](../../assets/originals/09e8c10ed390bcebf4c5976a9e268bfeab76e6506ef292ff6a9c9ac400a8f934.png)
+[Contexto 4](../../assets/originals/7f0e50c13e6e02c76ab9abf1d275faddf52285b7ebda3877b88c210cf77b5380.png)
+[Contexto 5](../../assets/originals/d4c534324e7476609cc653f248818b05698e2d3c15a440c0f3c29951e789e200.png)
+[Contexto 6](../../assets/originals/731f405d2ea86fa7a76f18761d4ac0e218e15e5eefc345491a84fe93233d63b7.png)
+[Contexto 7](../../assets/originals/b32c9cb2167f26f1107c8dd238e87a32dbd28113b016e11512c2a2cdcd2094d4.png)
+[Contexto 8](../../assets/originals/bf60eecaa7e7b076b7a3647d8e9ce5f09e61a097a5b44d377fe901574dc9d336.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/f220f2079954aa6bb95fcc86626544d303952d85f91cdae161edcc75c375d5ec.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:32]
+os equipamentos da Timi mall quando compra mostra a data de finalidade.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:34]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:36]
+o meu de ontem. vai dar na mesma os 5 dias normais  só não vou conseguir fazer o saque. 
+e o saque feito ontem também fica congelado até dia 29. então vou ter de esperar aquele entrar e só depois conseguir sacar desde pacote mesmo que vai estar pronto dia 27.
+
+TIMI Mall — Administrador, [2026.12.24 11:40]
+[ Foto ]
+
+Paula Ferreira, [2026.12.24 11:44]
+Muito engraçados para arranjar mos parceiros a TIMI está trabalhar. Mas para nós dar o código está fechada
+
+Carina Coelho, [2026.12.24 11:45]
+tente levantar...
+
+Rodrigo, [2026.12.24 12:01]
+Pra cima
+
+Botequim, [2026.12.24 12:09]
+isso mesmo, são muito espertos
+
+Francisco, [2026.12.24 12:19]
+Como líder de equipa, deve compreender que a TIMI descansa em todos os feriados. Considero isso perfeitamente razoável. Após o fim do feriado, continuaremos a poder levantar fundos como antes. Portanto, não compreendo por que tem esse tipo de pensamento.
+
+Carina Coelho, [2026.12.24 12:22]
+não dá para levantar.
+
+TIMI-Jonathan, [2026.12.24 12:23]
+Já estás na TIMI há mais de um ano e não sabes que é assim que se avisa em cada período de férias?
+
+Cardoso, [2026.12.24 12:25]
+Olá diretor Jonathan
+
+Ncono, [2026.12.24 12:27]
+Não dá pessoas medo senhor.
+
+Norberto, [2026.12.24 12:27]
+Já que estás na TIMI há mais de um ano e agora és agente sénior, tiveste alguma perda ao juntares-te à empresa TIMI? Podes dizer-me?
+
+Santos, [2026.12.24 12:28]
+Sim. Se for verdade tudo bem! Eu só não quero que me chateiem depois, eu tenho mais de 250 pessoas na equipa e se as pessoas sentirem enganados eu posso agr correr perigo de vida .
+
+Cardoso, [2026.12.24 12:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf60eecaa7e7b076b7a3647d8e9ce5f09e61a097a5b44d377fe901574dc9d336.png)
+[Contexto 2](../../assets/originals/6bf43f452cb1685fb1698d1af54216251bf2749a79c18719d8b073eb98864fb4.png)
+[Contexto 3](../../assets/originals/e9f45ddc5bac81009684c1bd08574537548f0ebab0ef63186937f7415cf6affb.png)
+[Contexto 4](../../assets/originals/eea3e0fb123617fda7f0581918546c373ec1aaa43ac2e31636ea36e2330c594a.png)
+[Contexto 5](../../assets/originals/6e1850ac6d34c0754967faf083eb137e6cd85d0d5562c89d49aa22f7f6e4db9e.png)
+[Contexto 6](../../assets/originals/bf040fafb7c3eefbda1ba610a25206dcd5130223896c9e1bd7c866a4421119d8.png)
+[Contexto 7](../../assets/originals/e1b12283763bb14b52c2f9d657b47ec628e8c1b5a63479db4747851c483515c2.png)
+[Contexto 8](../../assets/originals/f220f2079954aa6bb95fcc86626544d303952d85f91cdae161edcc75c375d5ec.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/b0fbfe5f225b54ff09583a9853bcc7831a1e452138936ccbede6e801d90bdaab.png)
+
+```text
+Gabriel, [2026.12.24 11:18]
+[ Foto ]
+
+Aguilar, [2026.12.24 11:20]
+[ Foto ]
+
+Goncalves, [2026.12.24 11:21]
+[ Foto ]
+
+Goncalves, [2026.12.24 11:21]
+Prenda de Natal da Timi, 885 USDT com taxa de 25%, recebi na minha Chaminé 663,75 USDT, e já tenho 954 USDT acumulado para novo saque, e da Timi Mall vou receber para levantamento 2424 USDT com lucro de 624 USDT, dia 26 de Dezembro, Obrigado Timi, Obrigado Alexey por este Natal tão generoso e abençoado, financeiramente o melhor de sempre em negócios
+
+Reg, [2026.12.24 11:22]
+FELIZ NATAL
+
+Bob, [2026.12.24 11:24]
+PASSO POR AQUI PARA DESEJAR UM FELIZ E SANTO NATAL A TODOS. DEUS NOS ABENÇOE A TODOS NÓS 🙏🙏🙏🙏🙏🙏
+
+Infinity, [2026.12.24 11:29]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:30]
+até dia 29 não  tem código de bicicleta,  de resgate nem saque.
+até  aí aproveitam as novas campanhas da Timi e aproveitam o Natal!
+
+Teixeira, [2026.12.24 11:30]
+Bom dia. Hoje não há código. Só na próxima terça feira
+
+Alves, [2026.12.24 11:31]
+Hoje não há rendimento de alugueres?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:32]
+os equipamentos da Timi mall quando compra mostra a data de finalidade.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:34]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:36]
+o meu de ontem. vai dar na mesma os 5 dias normais  só não vou conseguir fazer o saque. 
+e o saque feito ontem também fica congelado até dia 29. então vou ter de esperar aquele entrar e só depois conseguir sacar desde pacote mesmo que vai estar pronto dia 27.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f220f2079954aa6bb95fcc86626544d303952d85f91cdae161edcc75c375d5ec.png)
+[Contexto 2](../../assets/originals/3bfd6ded562bd0acd62d7eb84a57caead339121504f7088921bb1dc32f962417.png)
+[Contexto 3](../../assets/originals/cf9e9f3c9a49fbe6320f04c9917e1368974af13e7cc826645c45771d03cc9d2b.png)
+[Contexto 4](../../assets/originals/670722fd37ee450a46fd34ed2f30933da6e699cf276fca36b82c6c977536bd93.png)
+[Contexto 5](../../assets/originals/3433f8ff4ffd7d2d20809ba6b0dccc87f252d7ceb5b2024a0dfac8fe1523f4b6.png)
+[Contexto 6](../../assets/originals/741b9cd1b8439187c88ed2da5d8732a850b22114d936abc49dc3569c6a0c286c.png)
+[Contexto 7](../../assets/originals/1b5921eb457bd76427a00a6071b09ee54f2150f1da239be5080e3fc48e924fb8.png)
+[Contexto 8](../../assets/originals/b0fbfe5f225b54ff09583a9853bcc7831a1e452138936ccbede6e801d90bdaab.png)
+
