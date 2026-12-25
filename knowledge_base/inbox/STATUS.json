@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T00:31:11.541295",
+  "at": "2026-12-25T00:32:39.261535",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-24",
@@ -126,7 +126,13 @@
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "leitura nativa por lotes",
+      "read_complete": false,
+      "scan_key": "ae910f318dd22dc81a724d14b00de6f9d12f99b88f13dae8af84a9dacd35f5e0",
+      "frames": 1,
+      "native_blocks": 1,
+      "native_error_count": 0,
+      "native_text_complete": false
     },
     "TIMI-68": {
       "complete": false,
@@ -152,14 +158,14 @@
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
-    "native_copy_calls": 42,
-    "native_copy_seconds": 94.539,
+    "native_copy_calls": 43,
+    "native_copy_seconds": 98.424,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 1283.625,
-    "native_batch_elapsed_seconds": 837.661,
-    "native_batch_views": 276,
-    "native_batch_messages": 456
+    "elapsed_seconds": 1371.343,
+    "native_batch_elapsed_seconds": 846.016,
+    "native_batch_views": 277,
+    "native_batch_messages": 461
   },
   "purpose": null,
   "scope_id": null,
@@ -2861,6 +2867,12 @@
       "channel": "TIMI PORTUGAL DREAM TEAM",
       "frames": 2,
       "captured_at": "2026-12-25T00:01:43.931968"
+    },
+    {
+      "scan_key": "ae910f318dd22dc81a724d14b00de6f9d12f99b88f13dae8af84a9dacd35f5e0",
+      "channel": "Equipa de Agentes de Elite da TIMI",
+      "frames": 1,
+      "captured_at": "2026-12-25T00:32:27.198544"
     }
   ],
   "latest_native_commit": "7531184ccb789c9780b3720b8ac440c16775943e"
