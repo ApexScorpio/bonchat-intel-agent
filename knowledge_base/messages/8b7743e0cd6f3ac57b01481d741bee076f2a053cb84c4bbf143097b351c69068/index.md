@@ -226,3 +226,239 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c43f7d8e27cbd4e2e726f8f7b9d1c30f3b64255a4ad2b74716707dd19ad057fd.png)
 [Contexto 8](../../assets/originals/71a47d4f65de0af7ebf45cde471a83865ba41826cb59074cd7c95a52c967f183.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/27dc17d80d627cd77edbf56d3981b1677742cf96c3c1813a13d7f9d40d4d1d92.png)
+
+```text
+TIMI, [2026.12.24 15:00]
+[ Foto ]
+
+TIMI, [2026.12.24 15:00]
+Bem-vindos todas as noites às 19:30 para se juntarem a nós e explorarem juntos mais conteúdos interessantes sobre a TIMI! Na minha sala de transmissão ao vivo, podem não só aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão ao vivo: 24 de dezembro de 2026 (quinta-feira) 19:30 - 20:30
+
+Link da transmissão ao vivo: https://www.youtube.com/live/wqGHJGIPhd0?is=x8r2nQydizGOIgjq
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+TIMI, [2026.12.24 15:43]
+[ Foto ]
+
+TIMI, [2026.12.24 15:43]
+📢 ESTÃO TODOS CONVIDADOS A PARTICIPAR DA NOSSA LIVE! 🚀
+
+Venham acompanhar, aprender, esclarecer dúvidas e ficar por dentro das novidades da TIMI!
+🎁 Participe e tenha também a possibilidade de ganhar bônus de resgate!
+📅 Segunda, quarta, sexta e sábado
+⏰ Às 16h05
+📺 Acesse nosso canal:
+https://youtube.com/@timiecomov?si=LmkaDVjAsMDr89NX
+💚 Contamos com a participação de todos! Compartilhe e convide seus parceiros!
+
+TIMI, [2026.12.24 15:44]
+[ Vídeo ]
+
+TIMI, [2026.12.24 15:45]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+TIMI, [2026.12.24 16:46]
+[ Foto ]
+
+TIMI, [2026.12.24 16:47]
+🎄 Um feriado verdadeiramente significativo não é apenas ser feliz sozinho, mas também fazer com que as pessoas à nossa volta sintam felicidade.
+
+🎁 Os parceiros podem contactar ativamente o gestor para se informarem sobre o pedido dos custos do presente de Natal e preparar uma surpresa para os amigos.
+
+❤️ Vamos transmitir cuidado com ações concretas, para que mais pessoas sintam o companheirismo e o calor da equipa TIMI!
+
+TIMI, [2026.12.24 17:16]
+[ Vídeo ]
+
+TIMI, [2026.12.24 17:16]
+🎅 Um presente, embora não seja grande, pode transmitir um sentimento sincero.
+
+💐 Incentivamos todos a contactar ativamente o seu gestor e solicitar os custos do presente de Natal, para enviar votos de Boas Festas a amigos, familiares ou pessoas importantes à sua volta.
+
+❤️ Que cada pequeno gesto se torne uma expressão da cultura de calor da TIMI!
+
+TIMI, [2026.12.24 17:23]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/71a47d4f65de0af7ebf45cde471a83865ba41826cb59074cd7c95a52c967f183.png)
+[Contexto 2](../../assets/originals/ced23b3087d08c7ff74fecc7761b016438d26e607733441aac28379e2193ba6c.png)
+[Contexto 3](../../assets/originals/0b7cdbc3ba509c3c1235f8423049f1f9a0e6667a43398983e8be0a8c9ea80cf4.png)
+[Contexto 4](../../assets/originals/0ae47a0ed7b16aa05c6c8a9476f6fde81bd2dfd9674bc77686c1926af2d1514d.png)
+[Contexto 5](../../assets/originals/1850d804181fb3cdff9bda63ddb11578e7579c3b53325a76449aa7e65e9f4e1a.png)
+[Contexto 6](../../assets/originals/d550f56fce35df32c04cf60be1fa0f84d641348535585b7360c278f150b08241.png)
+[Contexto 7](../../assets/originals/2bbb5fa988a1aef9e53b6f6bdf0adbcdc69c2ec00c64bc586e322718c87c0225.png)
+[Contexto 8](../../assets/originals/27dc17d80d627cd77edbf56d3981b1677742cf96c3c1813a13d7f9d40d4d1d92.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/7af57c132603fc28ecf3665aac2c46948636631efbca9e008b94264be2a2235e.png)
+
+```text
+TIMI, [2026.12.24 00:04]
+🎄 TIMI｜Sorteio de Natal 🎁
+
+🎉Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento habitual, pode ainda obter oportunidades extra de sorteio!
+
+Ao recrutar um equipamento T3, recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T4, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T5, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 2 oportunidades de sorteio;
+
+Período da atividade: de 24 de dezembro a 3 de janeiro.
+
+Esperamos ver mais parceiros a receber os presentes que desejam.
+
+TIMI, [2026.12.24 13:35]
+[ Vídeo ]
+
+TIMI, [2026.12.24 13:35]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+TIMI, [2026.12.24 13:54]
+[ Vídeo ]
+
+TIMI, [2026.12.24 13:54]
+🎉🎉🎉Parabéns à Rosi pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.24 14:57]
+[ Foto ]
+
+TIMI, [2026.12.24 14:59]
+🎄 O Natal é um momento maravilhoso para partilhar alegria e transmitir calor.
+
+🎁 Espero que cada parceiro contacte ativamente o seu gestor para se informar sobre o pedido dos custos do presente de Natal, e prepare uma surpresa festiva especial para os amigos à sua volta.
+
+❤️ Vamos transmitir o cuidado da TIMI a mais pessoas, para que este Natal seja cheio de amor e calor!
+
+TIMI, [2026.12.24 15:00]
+[ Foto ]
+
+TIMI, [2026.12.24 15:00]
+Bem-vindos todas as noites às 19:30 para se juntarem a nós e explorarem juntos mais conteúdos interessantes sobre a TIMI! Na minha sala de transmissão ao vivo, podem não só aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão ao vivo: 24 de dezembro de 2026 (quinta-feira) 19:30 - 20:30
+
+Link da transmissão ao vivo: https://www.youtube.com/live/wqGHJGIPhd0?is=x8r2nQydizGOIgjq
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+TIMI, [2026.12.24 15:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/27dc17d80d627cd77edbf56d3981b1677742cf96c3c1813a13d7f9d40d4d1d92.png)
+[Contexto 2](../../assets/originals/b8d9ca908ba165a5e5d724525a8885be2cec78aac466f6f2d75b955aedcbfb86.png)
+[Contexto 3](../../assets/originals/e23a188ef8f89f74ae7b8157f28f0e08c80a76ae9b23ace1a6b24f6b2a7a77f6.png)
+[Contexto 4](../../assets/originals/f6428c115837a8f14a9cd3336e662744d14c685b37846a4e4378ec8a00f6b4af.png)
+[Contexto 5](../../assets/originals/8ccb6192798aa30fd2daf1c67174afe1b857532bb93fc7f33af57be4a1bfa9f1.png)
+[Contexto 6](../../assets/originals/35006ad7650c3fc5b5b642df25092f7959a0ce20cec8c95fc32e304cc534f4a6.png)
+[Contexto 7](../../assets/originals/c13a2ae855e79a1ba7f31aae721b04ce248b63de231ee17137cbb4b6d7a95092.png)
+[Contexto 8](../../assets/originals/7af57c132603fc28ecf3665aac2c46948636631efbca9e008b94264be2a2235e.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/778d4c11f004f7a90db73db8f918be8cd6498c06d8ed0c1e631356caba41dc66.png)
+
+```text
+TIMI, [2026.12.23 20:43]
+[ Vídeo ]
+
+TIMI, [2026.12.23 20:44]
+🔥O Centro de Experiência da TIMI no Brasil está em obras!🔥
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+👏Aguardamos com expectativa a inauguração do Centro de Experiência o mais breve possível, para que mais amigos tenham a oportunidade de entrar na TIMI, conhecer de perto o negócio das bicicletas partilhadas e explorar em conjunto novas oportunidades de desenvolvimento!
+
+TIMI, [2026.12.23 20:50]
+[ Arquivo : 23.12.2026  TIMI—08.pdf ]
+
+TIMI, [2026.12.23 20:50]
+❤️❤️❤️O conteúdo da reunião do diretor-geral Jonathan de 23 de dezembro de 2026, às 20h00, já foi organizado e publicado.
+
+Por favor, descarreguem e guardem atempadamente e partilhem com cada membro da vossa equipa, para os ajudar a conhecer as informações detalhadas e a ficar a par das informações e da organização das atividades mais recentes.
+
+Esperamos que todos estudem com atenção e transmitam proativamente, para que os membros da equipa beneficiem e se desenvolvam em conjunto!
+
+TIMI, [2026.12.24 00:04]
+[ Foto ]
+
+TIMI, [2026.12.24 00:04]
+🌟Boas notícias, 🌟boas notícias, 🌟boas notícias,
+
+💰Os novos parceiros só precisam de 100 dólares para experimentar durante 3 dias os rendimentos de aluguer dos equipamentos T4 de bicicletas partilhadas, ganhando 90 dólares,
+
+💰No final do período de experiência, podemos ajudar os novos amigos a levantar os fundos, 190 dólares,
+
+💰Se o novo amigo estiver disposto a juntar-se à sua equipa, pode usar estes fundos como desconto para comprar equipamento, bastando apenas pagar a diferença,
+
+Período da atividade: de 24 de dezembro a 31 de janeiro.
+
+TIMI, [2026.12.24 00:04]
+[ Foto ]
+
+TIMI, [2026.12.24 00:04]
+🎄 TIMI｜Sorteio de Natal 🎁
+
+🎉Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento habitual, pode ainda obter oportunidades extra de sorteio!
+
+Ao recrutar um equipamento T3, recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T4, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T5, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 2 oportunidades de sorteio;
+
+Período da atividade: de 24 de dezembro a 3 de janeiro.
+
+Esperamos ver mais parceiros a receber os presentes que desejam.
+
+TIMI, [2026.12.24 13:35]
+[ Vídeo ]
+
+TIMI, [2026.12.24 13:35]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7af57c132603fc28ecf3665aac2c46948636631efbca9e008b94264be2a2235e.png)
+[Contexto 2](../../assets/originals/2642466e5fad7014a92a9e9c8de3b48c393630737735020a75da7c6867da0669.png)
+[Contexto 3](../../assets/originals/5ff80a0fc0316afc2aa7dddf1d0c7673f140e5ccd73ba5215ef6837c5b195621.png)
+[Contexto 4](../../assets/originals/b7341e44eb001b64f90a6dc3a6086b8d6d0e1431dd1c57d57becfbdabd28e8e7.png)
+[Contexto 5](../../assets/originals/9b353062f97aaed59108583cc2c4f6da9e2627f8c219a85535ff8c27b2e0333d.png)
+[Contexto 6](../../assets/originals/69690155dde55124d1dd4fe6a9df712a99a6afeeae4142b82468f77f42065faa.png)
+[Contexto 7](../../assets/originals/191e09732e1be2cc3f6a12bfd162967a3043bc8f3aa2533798fd256ad89e6847.png)
+[Contexto 8](../../assets/originals/778d4c11f004f7a90db73db8f918be8cd6498c06d8ed0c1e631356caba41dc66.png)
+
