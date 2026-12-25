@@ -7634,3 +7634,356 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/37d8257f8f137b7aeac7634218512718b4d59aa6ce672325b683e1b2b1c5584f.png)
 [Contexto 8](../../assets/originals/6dc764f5004939ecbd8c758c8d5016f86223cec8331cfbeea0f6765a0f7cd173.png)
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/0ba82e66358712d880d54d136e13e63a8dd93a23063de9b4dbf068349e9a1aa3.png)
+
+```text
+Olga, [2026.12.24 13:13]
+saúde paz
+
+TIMI, [2026.12.24 13:13]
+Número da sorte de hoje:  946095
+
+Número da sorte especial de hoje: xx.95=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Débora, [2026.12.24 13:13]
+500usdc
+
+Cabonguê, [2026.12.24 13:13]
+Usdt
+
+Jesselainy Quaresma, [2026.12.24 13:13]
+dinheiro
+
+Ludovino, [2026.12.24 13:13]
+O que vier é bem vindo
+
+LUZ, [2026.12.24 13:13]
+USDT
+
+Semedo, [2026.12.24 13:13]
+T8
+
+Quintino, [2026.12.24 13:13]
+USDT
+
+Hugo, [2026.12.24 13:13]
+iPhone 18
+
+nunes, [2026.12.24 13:14]
+[ Foto ]
+
+Daniele, [2026.12.24 13:14]
+0.78
+
+Elena, [2026.12.24 13:14]
+[ Foto ]
+
+diego, [2026.12.24 13:14]
+[ Foto ]
+
+nunes, [2026.12.24 13:14]
+Obrigado Teodoro
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6dc764f5004939ecbd8c758c8d5016f86223cec8331cfbeea0f6765a0f7cd173.png)
+[Contexto 2](../../assets/originals/bcdb1b5ee0bde8e98a9b95cb8bbde4caf59ddbcd7825cb9aec16ee2aaa994683.png)
+[Contexto 3](../../assets/originals/4021c0ab41b76b5db7a44e74cb9bbe622bcbd269fcb8c9a54863bd75cf15d5af.png)
+[Contexto 4](../../assets/originals/b1edbc78bbaa1d0ac32baf743937aeadfc6e06728336be674d12483db8c794fc.png)
+[Contexto 5](../../assets/originals/02566a1a86796664f89f2c5faf6e2389b6ca3d915ec31d64f5f17b86fc748440.png)
+[Contexto 6](../../assets/originals/b36d267948e7ae81e81324270fe5b70c4e85196c5a6b7ddf5ee289029d90360a.png)
+[Contexto 7](../../assets/originals/9faad5177490d53642e916f91380260d7de8bced738cafd4794482b17b084884.png)
+[Contexto 8](../../assets/originals/0ba82e66358712d880d54d136e13e63a8dd93a23063de9b4dbf068349e9a1aa3.png)
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/95a901e3e69ee0a6192e37918a9a42e94d0e99a12bf924dde18286b34bc12c56.png)
+
+```text
+Jessica, [2026.12.24 13:13]
+iPhone
+
+buba, [2026.12.24 13:13]
+dinheiro
+
+Daniele, [2026.12.24 13:13]
+iPhone
+
+Pedrosuker, [2026.12.24 13:13]
+iPhone 18
+
+Thaiz GM, [2026.12.24 13:13]
+Usdc
+
+nunes, [2026.12.24 13:13]
+USDT
+
+Ramon sousa, [2026.12.24 13:13]
+Usdt 
+iPhone
+
+Gouveia, [2026.12.24 13:13]
+T7
+
+Beatriz, [2026.12.24 13:13]
+Usdt
+
+Junior Almeida, [2026.12.24 13:13]
+5 dias no T7
+
+Joyce, [2026.12.24 13:13]
+USDT, iPhone
+
+Fernandes, [2026.12.24 13:13]
+iPhone
+
+joão miguel, [2026.12.24 13:13]
+usdt
+
+Dimas Palencia, [2026.12.24 13:13]
+5000us
+
+ana, [2026.12.24 13:13]
+USDT
+
+Dangelo, [2026.12.24 13:13]
+USDT
+
+Pedrosuker, [2026.12.24 13:13]
+ou T7
+
+Susana, [2026.12.24 13:13]
+dinheiro
+
+Lúcio, [2026.12.24 13:13]
+T8
+
+Jadhy, [2026.12.24 13:13]
+iphone
+
+Mungongo, [2026.12.24 13:13]
+iPhone
+
+santos, [2026.12.24 13:13]
+USDT
+
+gabiakerman, [2026.12.24 13:13]
+T7
+
+Gabriel Freitas, [2026.12.24 13:13]
+T7
+
+diego, [2026.12.24 13:13]
+iphone
+
+TIMI, [2026.12.24 13:13]
+Número da sorte de hoje:  946095
+
+Número da sorte especial de hoje: xx.95=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Mota, [2026.12.24 13:13]
+t7
+
+Jadhy, [2026.12.24 13:13]
+t8
+
+Olga, [2026.12.24 13:13]
+saúde paz
+
+TIMI, [2026.12.24 13:13]
+Número da sorte de hoje:  946095
+
+Número da sorte especial de hoje: xx.95=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Débora, [2026.12.24 13:13]
+500usdc
+
+Cabonguê, [2026.12.24 13:13]
+Usdt
+
+Jesselainy Quaresma, [2026.12.24 13:13]
+dinheiro
+
+Ludovino, [2026.12.24 13:13]
+O que vier é bem vindo
+
+LUZ, [2026.12.24 13:13]
+USDT
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ba82e66358712d880d54d136e13e63a8dd93a23063de9b4dbf068349e9a1aa3.png)
+[Contexto 2](../../assets/originals/be16fc034809685aeb28ff857d279539f20436f250b3d8f56d6ac581ab464e1a.png)
+[Contexto 3](../../assets/originals/ab55fa1dc922669d702bbb5e10a83b4c602dec87d5b00c7cc583045c45db7701.png)
+[Contexto 4](../../assets/originals/266c5d5f1518480c68b947189802da43c4100c8d3b9881ff4313e17cdf7a0043.png)
+[Contexto 5](../../assets/originals/493962c549a8be3d46b777a2b13aa3b4f93b0006c7f0fe42526d5588e44e192c.png)
+[Contexto 6](../../assets/originals/8a579e43784ccb5f01d8422ea4518b5039ce38faafe2cc0562dddf24856e31eb.png)
+[Contexto 7](../../assets/originals/104ac0e3036a2ea6ea029f1424ca162a2448a3db886e2075d8be5f38b7c15492.png)
+[Contexto 8](../../assets/originals/95a901e3e69ee0a6192e37918a9a42e94d0e99a12bf924dde18286b34bc12c56.png)
+
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/8f62bb4f7d3302ff9dd31db76d82ffd16622b8ec27a23d89cea61a8bd425144f.png)
+
+```text
+Flávia Mestre, [2026.12.24 13:12]
+usdt
+
+Kelly Melo, [2026.12.24 13:12]
+Usdt
+
+OC, [2026.12.24 13:12]
+iPhone
+
+Pires, [2026.12.24 13:12]
+Dinheiro
+
+Simoes1974, [2026.12.24 13:12]
+iPhone
+
+kruz, [2026.12.24 13:12]
+iPhone
+
+Cardoso, [2026.12.24 13:12]
+iPhone 18
+
+Dias, [2026.12.24 13:12]
+guito
+
+Nicoly, [2026.12.24 13:12]
+udst
+
+Tiago, [2026.12.24 13:12]
+usdt
+
+Luciano, [2026.12.24 13:12]
+usdt
+
+odete fugareu, [2026.12.24 13:12]
+5000 usdt
+
+ekira, [2026.12.24 13:12]
+USDT
+
+Bruno Cardoso, [2026.12.24 13:12]
+usdt
+
+Darcylene, [2026.12.24 13:12]
+iPhone
+
+Osvaldo Neto, [2026.12.24 13:12]
+t7
+
+Braz, [2026.12.24 13:12]
+USDT
+
+ramonsampaio, [2026.12.24 13:12]
+iPhone duo
+
+Mayeuris, [2026.12.24 13:12]
+USDT
+
+gigante, [2026.12.24 13:12]
+usdt
+
+Vailavai, [2026.12.24 13:12]
+Tv
+
+rhuan, [2026.12.24 13:12]
+dinheiro
+
+Godinho, [2026.12.24 13:12]
+Usdt
+
+Lucas, [2026.12.24 13:12]
+dinheiro
+
+Antonio Jimenez, [2026.12.24 13:12]
+phone
+
+keliane, [2026.12.24 13:12]
+USDT
+
+Lisa, [2026.12.24 13:12]
+iPhone
+
+Rafaela Gonçalves, [2026.12.24 13:13]
+iphone
+
+zuleica, [2026.12.24 13:13]
+iPhone 18
+
+Narciso, [2026.12.24 13:13]
+t7
+
+Markinho, [2026.12.24 13:13]
+iPhone 18 teste do T07
+
+Mirik, [2026.12.24 13:13]
+oportunidade de sorte
+
+Nascimento, [2026.12.24 13:13]
+USDT
+
+Adriana santos, [2026.12.24 13:13]
+iPhone
+
+Abranches, [2026.12.24 13:13]
+usdt
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.24 13:13]
+isso também vale para upgrade de loja parceira?
+
+Jessica, [2026.12.24 13:13]
+iPhone
+
+buba, [2026.12.24 13:13]
+dinheiro
+
+Daniele, [2026.12.24 13:13]
+iPhone
+
+Pedrosuker, [2026.12.24 13:13]
+iPhone 18
+
+Thaiz GM, [2026.12.24 13:13]
+Usdc
+
+nunes, [2026.12.24 13:13]
+USDT
+
+Ramon sousa, [2026.12.24 13:13]
+Usdt 
+iPhone
+
+Gouveia, [2026.12.24 13:13]
+T7
+
+Beatriz, [2026.12.24 13:13]
+Usdt
+
+Junior Almeida, [2026.12.24 13:13]
+5 dias no T7
+
+Joyce, [2026.12.24 13:13]
+USDT, iPhone
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/95a901e3e69ee0a6192e37918a9a42e94d0e99a12bf924dde18286b34bc12c56.png)
+[Contexto 2](../../assets/originals/d82d8d9a62646348a38f0efd5ec52ee0b3c3295317d4c1a29cf70b32c197c6f5.png)
+[Contexto 3](../../assets/originals/e9f0221c9cfd273355f33f96efffcc766b371d9981b92e61e2510781126c122f.png)
+[Contexto 4](../../assets/originals/f6374013a1252c8d5bb19ef1703f3e962be5cdee57a7ec306a9aa78090b6ea7c.png)
+[Contexto 5](../../assets/originals/8f9f69baf6adcd128fa62691cebbe681643b87266a46475674d0bb3e7f1bbb7a.png)
+[Contexto 6](../../assets/originals/dbf6e507f4557ebf4691aaab44055ea059309ef62277193c3594a75b0310c61e.png)
+[Contexto 7](../../assets/originals/95521e9d24164aa9e5521b4385c0600c241a76d21d17f34e51c663255e06ff70.png)
+[Contexto 8](../../assets/originals/8f62bb4f7d3302ff9dd31db76d82ffd16622b8ec27a23d89cea61a8bd425144f.png)
+
