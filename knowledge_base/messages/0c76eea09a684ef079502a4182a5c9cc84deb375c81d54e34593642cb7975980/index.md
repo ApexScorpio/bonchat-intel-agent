@@ -687,3 +687,285 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fcad7837170601cacc8502a3345820edb1812b0e1e1730f22e540906696c4bfc.png)
 [Contexto 8](../../assets/originals/73e4aba9d983a97cb7f54230158955711e924858088634e9a287ac47c1563073.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/b53ad34a58835974882c2eb8ce9960f9b65f1cf148a9bd492ecaf688f992b5b5.png)
+
+```text
+Natasha, [2026.12.24 12:37]
+Já te denunciei ao meu gestor, porque vi esse tipo de informação tua em vários grupos, o que afeta gravemente o estado de espírito dos membros da minha equipa. Ganhas rendimentos da empresa TIMI e, por causa de um feriado, vais acusar a TIMI e difamá-la. Estou muito insatisfeito com isso.
+
+Cardoso, [2026.12.24 12:37]
+Viva a TIMI,  viva Alexey
+
+Santos, [2026.12.24 12:39]
+🙄🙄🙄
+
+Cardoso, [2026.12.24 12:39]
+Aqui ninguém come gelados com a testa também,  temos de levar cada conselho com um grão de sal e ter atenção ao risco isso é uma avaliação individual que cada um deve fazer... Mas enfim chega de conversa chata
+
+Viva TIMI ✨️
+
+Pedro Morais, [2026.12.24 12:39]
+Mais uma vez se comprova que a quantidade não é sinônimo de qualidade ! Enfim.
+
+Osvaldo Neto, [2026.12.24 12:39]
+Como podem de toda forma estaria em recesso sexta, sábado e domingo. A única diferença é justa e que a Empresa deu a equipe o dia 24 e a segunda.
+
+Tania Martins, [2026.12.24 12:40]
+quando você vai trabalhar e o seu patrão dá folga extra, você fala aos seus colegas para não trabalhar muito porque isto é estranho?? ou agradeço por poder estar com a sua família?
+
+Lúcio, [2026.12.24 12:40]
+Como alguém que entrou na TIMI há menos de 2 meses, por que é que eu quero ver quanto rendimento este agente sénior já ganhou, ou se há alguma perda em juntar-se à TIMI, e por que é que ele não me quer dizer?
+
+Osvaldo Neto, [2026.12.24 12:41]
+Todos tem direito de preparar jantares, ficar com a Família, e escutar pessoas a deixar outros preocupados ainda mais ser um agente de nível auto. Em vez de ajudar fica causando dores de cabeça, tinha que ter vergonha, de dizer que veste a camisa da Empresa.
+
+Tania Martins, [2026.12.24 12:42]
+,👏🏼👏🏼👏🏼👏🏼👏🏼
+
+Tania Martins, [2026.12.24 12:42]
+está sim, reparei bem em todos os grupos a sua SMS de difamação á empresa!
+
+cledjane, [2026.12.24 12:43]
+hoje tem código??
+
+Marisa Sousa, [2026.12.24 12:43]
+Até agora a TIMI nunca nos falhou, tudo a tempo e ao cêntimo. Vamos manter a calma e aproveitar esta pausa para estar com a família. No dia 29 os saques vão estar nas carteiras de certeza 🙏❤️🚲
+
+A Timi vai estar de volta ao trabalho em apenas 4 dias. Cuidado para não falar coisas erradas que podem comprometer o vosso futuro. Meio mundo está agora de férias, em todos os empregos ,todos têm esse direito...
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:43]
+em 2 meses e meio mas o menos uma pessoa recupera o seu depósito feito inicialmente no Timi . então no  resto de um ano a pessoa só fica a ganhar.  
+nem vou falar dos ganhos extra de trazer novos parceiros,  ter equipe, os benefícios e os sorteios!
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:44]
+não!
+
+Santos, [2026.12.24 12:45]
+OK. ESTÃO CERTOS . 
+
+PEÇO DESCULPAS A TODOS . E PRINCIPALMENTE AO DIRETOR JONATHAN.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:45]
+fazendo a conta que a gente só perde só hoje é segunda feira a bicicleta. 
+amanhã,  sábado e domingo já se sabia que a bicicleta não anda.
+
+Raquel Raimundo, [2026.12.24 12:45]
+🫥
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:46]
+acho que está é a coisa que as pessoas não têm em conta. não são 6 dias perdidas, 3 já eram para estar fechado.
+
+Osvaldo Neto, [2026.12.24 12:46]
+sabe o que vc tinha que fazer agora, era apagar tudo e ter caráter é pedir seu desligamento da Empresa, assim que vc trata seu erro.
+
+Osvaldo Neto, [2026.12.24 12:47]
+pois suas palavrinhas atrapalham a gestão de todos os outros parceiros.
+
+Santos, [2026.12.24 12:47]
+Ok!
+
+Natasha, [2026.12.24 12:47]
+Em nome dos membros da minha equipa, não aceito este tipo de desculpa tua, porque já afetaste gravemente os membros da equipa de todos nós. Sugiro ao meu gestor que te denuncie, ou podes demitir-te e sair da TIMI.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/73e4aba9d983a97cb7f54230158955711e924858088634e9a287ac47c1563073.png)
+[Contexto 2](../../assets/originals/4b71ef42315a9a2899e4852c94cfc3bee32d5357269313a51724a5a574285379.png)
+[Contexto 3](../../assets/originals/198152d894a93df0375642195b517ce03277a65704bb9a1853879d100a521ff7.png)
+[Contexto 4](../../assets/originals/73c9655e45a47069545a26e3ca94ab96d92806d6933c96d27b857efbb304d680.png)
+[Contexto 5](../../assets/originals/5f74db3b6111002e23cfd1906b6271bc57adbfb71d14016e1c3a29b1af81ae76.png)
+[Contexto 6](../../assets/originals/33e0ed3ca4a9eaf3eff900c7b143349fe2a6715fd110a51c4a403727eb6cffd0.png)
+[Contexto 7](../../assets/originals/bd7e16bc498fb870ea20b36cb8f0f2a29024a78830b0bd76e5677f7ef2f9bbd1.png)
+[Contexto 8](../../assets/originals/b53ad34a58835974882c2eb8ce9960f9b65f1cf148a9bd492ecaf688f992b5b5.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/9f51dee458d362f3e70221bde32432a32fa8d728e7f086c5e3bc5792afbfdff0.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:34]
+acho que não leste a parte de ele ter medo para vida dele se algo acontecer.
+vamos ter paciência e compreensão
+
+Natasha, [2026.12.24 12:34]
+Como líder de equipa, devias explicar as informações da empresa TIMI. Vê o nosso gestor, que está sempre a ajudar-nos. Não podes, por causa de um feriado, publicar esse tipo de informação negativa em todos os grupos. Fico muito contente por não seres membro da minha equipa.
+
+Lisa, [2026.12.24 12:34]
+Feliz Natal para todos 🎄🎁
+
+Pedro Morais, [2026.12.24 12:34]
+🎉😂
+
+Santos, [2026.12.24 12:34]
+Liberdade de expressão. Mãe porquê tanta revolta . Só pedi que as pessoas tenham cauleta .
+
+Santos, [2026.12.24 12:35]
+É muito normal.
+
+TIMI-Jonathan, [2026.12.24 12:35]
+Não há problema. Leva os 250 membros da tua equipa e vão todos ter com o teu gestor para tratar do processo de saída. Eu contacto o departamento financeiro para vos tratar o reembolso com a maior brevidade possível.
+
+Tania Martins, [2026.12.24 12:35]
+é notório que nunca leu as regras da empresa, isso é denegrir a imagem da empresa e é uma das regras que poderá ter a sua conta suspensa automaticamente derivado a sua má palavra sobre a empresa!!!
+
+Santos, [2026.12.24 12:36]
+Não estou a degrenir ninguém, pedi cautela simplesmente isso .
+
+Cardoso, [2026.12.24 12:36]
+Não vale de nada entrar em pânico temos de ser racionais, a TIMI é uma empresa séria que tem estado a ajudar varias pessoas.
+
+Caso houvesse algum problema grave as pessoas sabem que existem lojas fisicas parceiras da TIMI portanto, eu imagino que as pessoas iam todas pedir satisfação nessas entidades, mas a questão é que temos de analisar as atitudes da empresa e a TIMI sempre colocou os parceiros em primeiros lugar
+
+Não podenos ser impulsivis
+
+Pedro Morais, [2026.12.24 12:36]
+Exatamente , alguém que ponha ordem na casa , se não estão satisfeitos então a porta é a saída e ainda com reembolso ! Obrigado Jonathan
+
+Cardoso, [2026.12.24 12:36]
+*impulsivos
+
+Aguilar, [2026.12.24 12:36]
+As pessoas não levam em conta o descanso da equipa, e também os riscos de ataques cibernéticos na rede, e principalmente quando se aproveitam das festas. Meu amigo, leve em consideração tudo o que a Timi fez por nós até hoje, não é isso que vai descredibilizar a Timi, e tudo que fez.
+
+Feliz Natal.
+
+Santos, [2026.12.24 12:36]
+Ok, vou me acalmar e esperar como todos .
+
+Santos, [2026.12.24 12:37]
+🙄🙄🙄, estão a se rebater por nada .
+
+Cardoso, [2026.12.24 12:37]
+Calma
+
+Carina Coelho, [2026.12.24 12:37]
+@TIMI-Jonathan mandei mensagem privada.
+
+Natasha, [2026.12.24 12:37]
+Já te denunciei ao meu gestor, porque vi esse tipo de informação tua em vários grupos, o que afeta gravemente o estado de espírito dos membros da minha equipa. Ganhas rendimentos da empresa TIMI e, por causa de um feriado, vais acusar a TIMI e difamá-la. Estou muito insatisfeito com isso.
+
+Cardoso, [2026.12.24 12:37]
+Viva a TIMI,  viva Alexey
+
+Santos, [2026.12.24 12:39]
+🙄🙄🙄
+
+Cardoso, [2026.12.24 12:39]
+Aqui ninguém come gelados com a testa também,  temos de levar cada conselho com um grão de sal e ter atenção ao risco isso é uma avaliação individual que cada um deve fazer... Mas enfim chega de conversa chata
+
+Viva TIMI ✨️
+
+Pedro Morais, [2026.12.24 12:39]
+Mais uma vez se comprova que a quantidade não é sinônimo de qualidade ! Enfim.
+
+Osvaldo Neto, [2026.12.24 12:39]
+Como podem de toda forma estaria em recesso sexta, sábado e domingo. A única diferença é justa e que a Empresa deu a equipe o dia 24 e a segunda.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b53ad34a58835974882c2eb8ce9960f9b65f1cf148a9bd492ecaf688f992b5b5.png)
+[Contexto 2](../../assets/originals/d821a89629ccd4a6452b5e8e715e800feac7e83b77a45b4a3e2a2cafccd80e4b.png)
+[Contexto 3](../../assets/originals/90c5ce5fe97a2d91deb0fe7bd390e826a44128db18ad4d4b3e1c0cbc0a57e4a5.png)
+[Contexto 4](../../assets/originals/4ff5dd9cd88671053fea2b9471710b44ecf88e6c02f9d391c27cc78e94d929d0.png)
+[Contexto 5](../../assets/originals/2fb00ed58dcd55a88d50a8afab2725ac4ea229b490dbc59ec794956c61eef296.png)
+[Contexto 6](../../assets/originals/6b283204f65544c0683aac92698d7621861f7ce62c21b55d9cc7f8d9c8371037.png)
+[Contexto 7](../../assets/originals/5fe68c9ed21b00bc989a5c2c20ba5b628beb67d19ae4ff066e04eb6e5a451678.png)
+[Contexto 8](../../assets/originals/9f51dee458d362f3e70221bde32432a32fa8d728e7f086c5e3bc5792afbfdff0.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/7e876dc5c9649f980cc86f1e6f52b337cc69b76aa1fb107e929e114e6a4f1aaa.png)
+
+```text
+Cardoso, [2026.12.24 12:29]
+As pessoas só pensam em dinheiro depois de tudo o que a TIMI fez, eu sou muito grato a TIMI ao Alexey 
+
+Viva TIMI!!!
+
+Cardoso, [2026.12.24 12:30]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Santos, [2026.12.24 12:30]
+Ok, espero bem que sim , porque é difícil muitos me darem confiança e serem decepcionados.
+
+TIMI-Jonathan, [2026.12.24 12:30]
+Enquanto agente e líder de equipa, se tiveres qualquer dúvida sobre o calendário de férias da empresa, podes perfeitamente consultar o teu gestor ou apresentar-me diretamente as tuas sugestões.
+
+Contudo, considero que a tua forma de expressão no grupo foi demasiado precipitada e revelou falta da serenidade e da racionalidade que se esperam de um líder de equipa.
+
+Santos, [2026.12.24 12:31]
+Eu entendo, mas a confiança é algo que não pode ser quebrado e muitos confiaram em mim .
+
+Pedro Morais, [2026.12.24 12:31]
+Infelizmente continuamos a ter este tipo de comportamentos , se não acreditas na Timi então tens que repensar a tua posiçao !
+
+Lúcio, [2026.12.24 12:31]
+Também tenho muita curiosidade: já que estás na empresa TIMI há um ano, quanto rendimento já ganhaste? Eu só estou na TIMI há 1 mês. Podes ajudar-me a perceber se a empresa TIMI realmente dá para ganhar dinheiro?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:31]
+a gente endende. Cada um tem suas responsabilidades e deveres. Você tenta acalmar seu grupo, manda as 2 fotos que o Timi deu sobre o período de férias e sempre com esperança de tudo correr bem. 
+até dia 29 não vale a pena estar em pânico.
+
+TIMI-Jonathan, [2026.12.24 12:32]
+Se considerares que a forma de gestão da TIMI não corresponde às tuas expectativas, podes contactar o teu gestor e, juntamente com todos os membros da tua equipa, solicitar o reembolso e tratar do processo de cessação da colaboração. E eu próprio contactarei o departamento financeiro para que o teu reembolso seja tratado com prontidão.
+
+A TIMI valoriza sempre relações de cooperação baseadas no respeito mútuo e na confiança mútua, e respeita a escolha autónoma de cada parceiro.
+
+Santos, [2026.12.24 12:32]
+A TIMI enviou SMS e prontos e quem deve convencer mais de 250 pessoas da informação sou eu , por isso acho que estou no direito de pedir cautela das pessoas.
+
+Cardoso, [2026.12.24 12:32]
+As pessoas só pensam em dinheiro depois de tudo o que a TIMI fez, eu sou muito grato a TIMI ao Alexey 
+
+Viva TIMI!!!
+
+Cardoso, [2026.12.24 12:33]
+Eu nunca me preocupo com estas coisas porque os colegas que entraram mais cedo já sabem que no Natal não é possível ativar o equipamento nem fazer levantamentos
+
+Santos, [2026.12.24 12:33]
+Eu ganho dinheiro na TIMI mas felizmente estamos na democracia.
+
+Tania Martins, [2026.12.24 12:33]
+👏🏼👏🏼👏🏼👏🏼
+
+Pedro Morais, [2026.12.24 12:34]
+Chamas a tua atitude de democracia , hum ! Algo errado não está certo !
+
+Santos, [2026.12.24 12:34]
+Estás a fingir, não ver o que está na tua frente . Olha vou me calar, para não ser calada . 🤐
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:34]
+acho que não leste a parte de ele ter medo para vida dele se algo acontecer.
+vamos ter paciência e compreensão
+
+Natasha, [2026.12.24 12:34]
+Como líder de equipa, devias explicar as informações da empresa TIMI. Vê o nosso gestor, que está sempre a ajudar-nos. Não podes, por causa de um feriado, publicar esse tipo de informação negativa em todos os grupos. Fico muito contente por não seres membro da minha equipa.
+
+Lisa, [2026.12.24 12:34]
+Feliz Natal para todos 🎄🎁
+
+Pedro Morais, [2026.12.24 12:34]
+🎉😂
+
+Santos, [2026.12.24 12:34]
+Liberdade de expressão. Mãe porquê tanta revolta . Só pedi que as pessoas tenham cauleta .
+
+Santos, [2026.12.24 12:35]
+É muito normal.
+
+TIMI-Jonathan, [2026.12.24 12:35]
+Não há problema. Leva os 250 membros da tua equipa e vão todos ter com o teu gestor para tratar do processo de saída. Eu contacto o departamento financeiro para vos tratar o reembolso com a maior brevidade possível.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f51dee458d362f3e70221bde32432a32fa8d728e7f086c5e3bc5792afbfdff0.png)
+[Contexto 2](../../assets/originals/fdc6611dc11d1a86dbb8ecb69007548993a013cb487f3cb0d2a4a1a366f90cd3.png)
+[Contexto 3](../../assets/originals/28bcdbb01352a9a58b61ad593048f447e2fb6eab5e5fb6b093bead0dbfd91f8e.png)
+[Contexto 4](../../assets/originals/205c0fb62c27e4954a910583040cf1e175adf6ec0c3be2927ef5726f9993a52a.png)
+[Contexto 5](../../assets/originals/d49016c56ff4c3a14c0a500116ae65dc543eaadc2549d77fb6e10cd460c7a963.png)
+[Contexto 6](../../assets/originals/db86b9b500ba0aedf86bef06456ecc2ab33d9f199d80c0a9634aaa767ceb48ec.png)
+[Contexto 7](../../assets/originals/7072afa7b8d6c9dedc0b752d476b239d18ed4d6d16c91d775daa375db97e498b.png)
+[Contexto 8](../../assets/originals/7e876dc5c9649f980cc86f1e6f52b337cc69b76aa1fb107e929e114e6a4f1aaa.png)
+
