@@ -3879,3 +3879,166 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f0abb780e332dfe52f82dcc661fc792f1b953bfd7abc370306f0c50ae1d96d3e.png)
 [Contexto 8](../../assets/originals/a4d66d12a025658902a5d0637344d27726bd943f665bfcfb79ae795cd0ccba48.png)
 
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/3271d97570b6b2e0c0bb9e699d89fd99c48fec431ca0802468e87179ce41330c.png)
+
+```text
+Saba, [2026.12.24 16:45]
+Boa tarde a todos!
+Sou o Pablo!
+É com muita alegria que dou as boas vindas ao meu amigo Rafael que entrou para Timi vom um equipemento T3!
+
+Valpr do equipamento: 560 USDT;
+Valor da recompensa de recritamento: 56 USDT.
+
+Agredeço a TIMI e a meu gestor pela oportunidade, apoio orientação!
+
+Vamos que vamos!
+Pra cima! 
+✌️😃🤜🤛🤩🤩🤩🤩
+
+Rodrigo, [2026.12.24 16:45]
+[ Foto ]
+
+TIMI, [2026.12.24 16:47]
+[ Foto ]
+
+TIMI, [2026.12.24 16:47]
+🎄 Um feriado verdadeiramente significativo não é apenas ser feliz sozinho, mas também fazer com que as pessoas à nossa volta sintam felicidade.
+
+🎁 Os parceiros podem contactar ativamente o gestor para se informarem sobre o pedido dos custos do presente de Natal e preparar uma surpresa para os amigos.
+
+❤️ Vamos transmitir cuidado com ações concretas, para que mais pessoas sintam o companheirismo e o calor da equipa TIMI!
+
+Joel ferros, [2026.12.24 16:50]
+[ Foto ]
+
+Joel ferros, [2026.12.24 16:50]
+obrigado parceiro 😃
+
+Miguel Santos, [2026.12.24 16:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/84fd331fe44530db219dc4fb21365373c1ceff980c2fa52cd78ec7c253150acf.png)
+[Contexto 2](../../assets/originals/f629afbf795341577319d1eb763f6e24b9db15ba45f189611c41cb06073fa2a4.png)
+[Contexto 3](../../assets/originals/d9655574cad702a917311802bbe8378a7451b887e331e14df2d59f2d459551ad.png)
+[Contexto 4](../../assets/originals/696b87a394edafd44f2a05a119b35af51119e3ec184f11fbff870fcd09cc008e.png)
+[Contexto 5](../../assets/originals/d70516d9d90416103902c448206ff0db13ef2416f8b580b799fff756ebeeaf98.png)
+[Contexto 6](../../assets/originals/5f768be9b3891b441c207cc6cf336223aaa86ef2941bef6f62c821b9eb4cdfc9.png)
+[Contexto 7](../../assets/originals/e0653b8a883cd492eaf206c202f1d78f8358847ba753eaefbc53f0d0bb84af81.png)
+[Contexto 8](../../assets/originals/3271d97570b6b2e0c0bb9e699d89fd99c48fec431ca0802468e87179ce41330c.png)
+
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/e57c0f08572f782155d5a1ae2d2fce8e8d04ed750aa786d030daf1218ebf4be0.png)
+
+```text
+965802074, [2026.12.24 16:39]
+Parabéns a todos!
+
+Fernandes, [2026.12.24 16:40]
+Olá boa tarde a todos e um bom natal para vocês
+
+Francisco, [2026.12.24 16:40]
+Desejo-te que ganhes um telemóvel iPhone 18 no sorteio 🎉🎉
+
+EDILSON AMORIM, [2026.12.24 16:41]
+feliz natal
+
+Saba, [2026.12.24 16:42]
+[ Foto ]
+
+Ana, [2026.12.24 16:44]
+😍😍👏🏻👏🏻
+
+EDILSON AMORIM, [2026.12.24 16:45]
+[ Foto ]
+
+Saba, [2026.12.24 16:45]
+Boa tarde a todos!
+Sou o Pablo!
+É com muita alegria que dou as boas vindas ao meu amigo Rafael que entrou para Timi vom um equipemento T3!
+
+Valpr do equipamento: 560 USDT;
+Valor da recompensa de recritamento: 56 USDT.
+
+Agredeço a TIMI e a meu gestor pela oportunidade, apoio orientação!
+
+Vamos que vamos!
+Pra cima! 
+✌️😃🤜🤛🤩🤩🤩🤩
+
+Rodrigo, [2026.12.24 16:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3271d97570b6b2e0c0bb9e699d89fd99c48fec431ca0802468e87179ce41330c.png)
+[Contexto 2](../../assets/originals/8328686d0235117779b1064fbd6e632a369cb87d6c0696d300ff36255625ef6c.png)
+[Contexto 3](../../assets/originals/27ca23628695b157addcb7f4f5097ab2f49920ec38d0c162eff5d1347079ba89.png)
+[Contexto 4](../../assets/originals/abdf0e6e957a874b731b69fae9fe061328d8088fc3c4ce403339309479b3dfe0.png)
+[Contexto 5](../../assets/originals/b063a77b438a120508b4dfcd9c1c157faca0ff89f9805d7728b0b5ca48fc9b75.png)
+[Contexto 6](../../assets/originals/3e599d65aaac92015d836dfc3bfe3e807eedc3481a232955c7fee9d0fcbbcde1.png)
+[Contexto 7](../../assets/originals/4003d7d310c2358453b3fca3855ef347073813ebdd1b3199dd38b2337450ba48.png)
+[Contexto 8](../../assets/originals/e57c0f08572f782155d5a1ae2d2fce8e8d04ed750aa786d030daf1218ebf4be0.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/485642e70e987af2ba83c8f17f6745e7564ecca85b4e30b4733691719133f244.png)
+
+```text
+ss, [2026.12.24 16:37]
+[ Vídeo ]
+
+ss, [2026.12.24 16:37]
+Sou a SS e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: iPhone 18, 200 USDT, 20 USDT
+
+📈 Recompensas acumuladas de hoje: 625 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏
+
+Costa, [2026.12.24 16:37]
+[ Foto ]
+
+Costa, [2026.12.24 16:37]
+[ Foto ]
+
+Costa, [2026.12.24 16:37]
+[ Foto ]
+
+Arsenio, [2026.12.24 16:38]
+Ótimo parabéns 👏🏻👏🏻
+
+965802074, [2026.12.24 16:39]
+Parabéns a todos!
+
+Fernandes, [2026.12.24 16:40]
+Olá boa tarde a todos e um bom natal para vocês
+
+Francisco, [2026.12.24 16:40]
+Desejo-te que ganhes um telemóvel iPhone 18 no sorteio 🎉🎉
+
+EDILSON AMORIM, [2026.12.24 16:41]
+feliz natal
+
+Saba, [2026.12.24 16:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e57c0f08572f782155d5a1ae2d2fce8e8d04ed750aa786d030daf1218ebf4be0.png)
+[Contexto 2](../../assets/originals/562a185a6a6e336b7ed7d192b8e3d4167a2ccf42fd4eb99704150fe33bb54ce2.png)
+[Contexto 3](../../assets/originals/9f0ff5c4d1eab2a4f9f88f61c26eb639a64cfe57d297fbb822205a4450c4cba9.png)
+[Contexto 4](../../assets/originals/543172c3251c363f1a188d3d82333e370b35a8c613d7d615e59c051232432fba.png)
+[Contexto 5](../../assets/originals/b4bfb4d1038f85d1b57bff7c307aa384b3a7f12c5e95ff9dcaf208bf2b97c535.png)
+[Contexto 6](../../assets/originals/7715c53d143ee98f5a3a59eb799d4074fff48df4928cb0dbd2ab99f704a0521d.png)
+[Contexto 7](../../assets/originals/e4616f23304c2bd26a39767214be72faaf81d017483947b9e1cb4161d98cdf1d.png)
+[Contexto 8](../../assets/originals/485642e70e987af2ba83c8f17f6745e7564ecca85b4e30b4733691719133f244.png)
+
