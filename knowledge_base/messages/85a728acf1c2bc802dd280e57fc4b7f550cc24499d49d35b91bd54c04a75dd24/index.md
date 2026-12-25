@@ -8533,3 +8533,196 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ef8e034ad50c41fd5f00cace362b809378349f1a337156db74fa5ed1cb87d7e8.png)
 [Contexto 8](../../assets/originals/199b8f333233a8f401fca9caa8bbf451e839e416b06b30129739dedd8e7c2b81.png)
 
+## Bloco 149
+
+[Imagem de contexto](../../assets/originals/436c1f3497523c1e196f90c5a16467e4d532eac2d0a6085e3af0348010ceff30.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:55]
+só ontem a noite na reunião com Jonathan fui avisado sobre a pausa de férias.
+temos de entender que é a primeira pausa que ele tiraram desde que estão em Portugal num 1 ano e meia!
+
+Narciso, [2026.12.24 12:55]
+O diretor-geral e o gerente estão sempre a lembrar que nós como gestores de equipa temos de notificar os membros da equipa atempadamente sobre as notícias mais recentes do TIMI
+
+Ruben Silva, [2026.12.24 12:56]
+Não há
+
+Sara, [2026.12.24 12:56]
+Será que vai ter mais pausa depois de dia 31 até janeiro?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:56]
+esperamos que não!
+
+Celsius, [2026.12.24 12:56]
+Não escrevi nada negativo, dei uma opinião como parceiro, leia novamente.
+
+TIMI, [2026.12.24 12:57]
+[ Foto ]
+
+TIMI, [2026.12.24 12:57]
+🎄 O Natal não é apenas um momento de reencontro, mas também uma boa oportunidade para partilhar alegria e expressar carinho.
+
+💐 A TIMI incentiva cada parceiro a contactar proativamente o seu gestor e solicitar a verba para presentes de Natal, para preparar uma surpresa natalícia aos amigos que vos rodeiam.
+
+❤️ Vamos transmitir em conjunto o espírito de equipa da TIMI, positivo, fraterno e de entreajuda, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+Sol, [2026.12.24 12:58]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:58]
+mas o parceiro só entrou ontem a noticia fui dada ontem a noite. então claro que o parceiro novo ficou a pensar aqueles 5 dias que tenho num aparelho superior eu perco ou posso aproveitar depois de período de férias! 
+e só explicar com calma que depois de 29 tudo volta para o normal
+
+Celsius, [2026.12.24 12:58]
+Se houvesse um calendário das férias não teríamos essa dúvida. 🤧
+
+marie pierre, [2026.12.24 12:59]
+Bonjour à tous 👋
+Je vous souhaite de passer un très joyeux Noël 🎄🎁
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:59]
+era impossível eles ter isso já que é primeira vez que tiram num Ano e meio de actividade em Portugal. 
+De aqui para a frente certeza vão conversar e porém tudo em papel melhor é com aviso prévio
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/199b8f333233a8f401fca9caa8bbf451e839e416b06b30129739dedd8e7c2b81.png)
+[Contexto 2](../../assets/originals/e71d50c5e69d2f99d7cb01d66f45306237984b89d96a7379be98eaf2ea5dad7e.png)
+[Contexto 3](../../assets/originals/cc5878c4b217b061c59cb7bd01f3a4656c14f05c1590906f7c2b8df6d919c795.png)
+[Contexto 4](../../assets/originals/9a5319d9d248adf5391bc4b79d20f77a79c4da146b71ddf5ef410fe6ad96adeb.png)
+[Contexto 5](../../assets/originals/2113de5189bd6132f7043113b04bd21ee9cc1991b699bafb008071e9e14afc81.png)
+[Contexto 6](../../assets/originals/3d2e12516192fbd8f242aa80c8fece7beda60720becfce2801d643e4a42201e5.png)
+[Contexto 7](../../assets/originals/f495790a47d5550d82b9e70af2ac7e642953f2e29aa2ea71a61aa090fd361f70.png)
+[Contexto 8](../../assets/originals/436c1f3497523c1e196f90c5a16467e4d532eac2d0a6085e3af0348010ceff30.png)
+
+## Bloco 150
+
+[Imagem de contexto](../../assets/originals/251ece0a3f76f61087377b632324ab7f11a6c23f4b9de12e585b9777f23a33fb.png)
+
+```text
+vruth, [2026.12.24 12:51]
+[ Foto ]
+
+Bernardes, [2026.12.24 12:51]
+[ Foto ]
+
+Martins, [2026.12.24 12:51]
+[ Foto ]
+
+Cardoso, [2026.12.24 12:53]
+A TIMI fez eventos tão bonitos, em Palmela, em Lisboa no Porto e agora pessoas dizem para não investirem mais na TIMI porque o dep financeiro depois de trabalhar o ano inteiro, decide tirar férias, isso para mim é ingratidão e não podemos ser tão apegados ao dinheiro assim parece que não valorizamos os eventos e todas as demonstrações de amor que a empresa fez por nós pessoal, eu sei que alguns não estavam a espera desta pausa mas não podem colocar a empresa em causa pkr uma pequena pausa para férias, juntos somos mais fortes 🫶🏽✨️✨️✨️
+
+Viva TIMI,  Viva nós 🫶🏽🫶🏽🫶🏽
+
+Ba, [2026.12.24 12:53]
+obrigada,mas é difícil, alguém entrar ontem VC não avisou sobre estas coisas,e VC mostrou todas as vantagens depois tens que esperar 5 dias sem nada,para nós q já está um bom tempo não temos dúvidas mas para os novatas é muito complicado
+
+Natasha, [2026.12.24 12:53]
+Como líder de equipa, devemos ajudar ativamente os membros da nossa equipa a compreender os arranjos da empresa TIMI. Sabes que, quando publicas esse tipo de informação negativa, isso pode afetar o desenvolvimento de outras equipas?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:55]
+só ontem a noite na reunião com Jonathan fui avisado sobre a pausa de férias.
+temos de entender que é a primeira pausa que ele tiraram desde que estão em Portugal num 1 ano e meia!
+
+Narciso, [2026.12.24 12:55]
+O diretor-geral e o gerente estão sempre a lembrar que nós como gestores de equipa temos de notificar os membros da equipa atempadamente sobre as notícias mais recentes do TIMI
+
+Ruben Silva, [2026.12.24 12:56]
+Não há
+
+Sara, [2026.12.24 12:56]
+Será que vai ter mais pausa depois de dia 31 até janeiro?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:56]
+esperamos que não!
+
+Celsius, [2026.12.24 12:56]
+Não escrevi nada negativo, dei uma opinião como parceiro, leia novamente.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/436c1f3497523c1e196f90c5a16467e4d532eac2d0a6085e3af0348010ceff30.png)
+[Contexto 2](../../assets/originals/564e2437c12fddf19bf2b8edf262baacab8ca2fd0924bb80786ea82e106b6167.png)
+[Contexto 3](../../assets/originals/c9eceeb3306116fac762f50a68572594fb8b09daccf972c9342baf755c02c61e.png)
+[Contexto 4](../../assets/originals/c5399cc034b56343d17af8c78fe46471650c2406299c9e03993bf992ec2578ab.png)
+[Contexto 5](../../assets/originals/b08374968e3528de5d573a6524fbd5c6409da915111c245fa2b5f13a2506302e.png)
+[Contexto 6](../../assets/originals/1db52b2d066b99462336a6fc5ba24149b499e9d1dac7bae64396e58613e5ef9b.png)
+[Contexto 7](../../assets/originals/82bb2c350e8704705b6c50f54abcfc4d86d4abff5c8dccd4c33ba42a23a25684.png)
+[Contexto 8](../../assets/originals/251ece0a3f76f61087377b632324ab7f11a6c23f4b9de12e585b9777f23a33fb.png)
+
+## Bloco 151
+
+[Imagem de contexto](../../assets/originals/9f0b0c5f2f23fcc736e8bff19906a93c89cee07a21ebb971ac6db480400a67a3.png)
+
+```text
+Ruben Silva, [2026.12.24 12:44]
+Não foi claro o anúncio, disseram que o marketing e o negócio continuavam a funcionar normalmente , para mim negócio é ter as bicicletas a rodar , e tal não vai acontecer
+
+Ruben Silva, [2026.12.24 12:45]
+Como podes tu convidar alguém e incentivar alguém a entrar nesta época se as pessoas não podem obter retorno imediato?
+
+Ruben Silva, [2026.12.24 12:46]
+Todos merecem descanso mas tem de ser mais claros nas mensagens
+
+sandro, [2026.12.24 12:47]
+alguém sabe o código de hoje
+
+juarez oliveira, [2026.12.24 12:47]
+Bom dia
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:47]
+porque voltaram os sorteios para quem trás parceiros novos, também voltou a opção de parceiros novos porém 100 usdc para andar no T3 , 3 dias e ganhar 90 usdc
+
+Anita Lavres, [2026.12.24 12:48]
+boa tarde
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:48]
+até dia 29 Dezembro não vai ter código de bicicleta,  de resgate nem levantamento. 
+férias da empresa!
+
+Celsius, [2026.12.24 12:48]
+Existe calendário de eventos de lançamento só falta termos calendário das férias, porque se realmente somos parceiros não devemos ser informados um  dia antes que empresa estará de férias, se amanhã fosse lançamento oficial em Leiria também iriam avisar ontem? Vi aqui parceiros antigos que relataram por experiência que no ano passado não aconteceu isso. Essa é a minha opinião como parceiro e não investidor!
+
+Ba, [2026.12.24 12:48]
+bom dia gente, alguém para me ajudar e esclarecer a minha dúvida se faz favor, ontem consegui que entrou com o T4,mas não consegui o código pq já passou a hora,e hoje não tem o código,como ela vai conseguir usufruir da promoção do 5 dias se não tem código?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:50]
+os códigos só voltam dia 29. 
+tenta falar com seu gestor para esclarecer o resto.
+
+Marisa, [2026.12.24 12:50]
+feliz natal
+
+Nuno Ferreira TIMI, [2026.12.24 12:50]
+Boas férias para quem as vai ter e boas festas para todos
+
+Francisco, [2026.12.24 12:50]
+Basta esperar que as férias acabem para o equipamento poder abrir e funcionar normalmente
+
+Tania, [2026.12.24 12:50]
+Feliz Natal
+
+Valvira, [2026.12.24 12:51]
+Feliz natal
+
+vruth, [2026.12.24 12:51]
+[ Foto ]
+
+Bernardes, [2026.12.24 12:51]
+[ Foto ]
+
+Martins, [2026.12.24 12:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/251ece0a3f76f61087377b632324ab7f11a6c23f4b9de12e585b9777f23a33fb.png)
+[Contexto 2](../../assets/originals/f29748494622287836c4aeb3b967ea1f91655347b90013096eae295659ded39f.png)
+[Contexto 3](../../assets/originals/5ca1da9fe9ad1ed5c4f1dbd97c2df47a264306e4d82a8d0cd4ff0d82be224cb2.png)
+[Contexto 4](../../assets/originals/2f4fe33a6f0e27d03bc604c3aab243ed09827b25fbbb83de37d0f9d40ff7edc1.png)
+[Contexto 5](../../assets/originals/c7eca83ddee25a1c373bf0fbcb6f4c6098f51ac00dd46b72e23d3ef9ef437932.png)
+[Contexto 6](../../assets/originals/d37ca23a3470b68f5ec232cda30066734c675dfe6750493924d0f9695b4591d3.png)
+[Contexto 7](../../assets/originals/6fe8e692ff7394ab87435c7c6a3c258513dc8ad0452516a3f126d4672b62abf8.png)
+[Contexto 8](../../assets/originals/9f0b0c5f2f23fcc736e8bff19906a93c89cee07a21ebb971ac6db480400a67a3.png)
+
