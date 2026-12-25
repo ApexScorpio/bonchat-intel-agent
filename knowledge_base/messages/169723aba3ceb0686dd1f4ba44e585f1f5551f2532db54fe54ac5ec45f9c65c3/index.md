@@ -3418,3 +3418,190 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/430e669edd17bb6b1cde2ea775e45877c39e76d4c97006e819accd77075964a0.png)
 [Contexto 8](../../assets/originals/0bfbf71ca8be34a05ed5ddfca08d3274fdd6a65bd32b678a1456249af90a8eb2.png)
 
+## Bloco 62
+
+[Imagem de contexto](../../assets/originals/f136eb0b0fd760eebb80be4e47c948f95ffb2194303436d83174a13dc154d8b9.png)
+
+```text
+Alexandre, [2026.12.24 17:30]
+Então é possível preparar uma surpresa para um amigo ou para os companheiros ao lado acho que normalmente todos se ajudam e no Natal também se pode expressar gratidão
+
+Davi, [2026.12.24 17:30]
+ontem ajudei um membro da equipa a recrutar dois L1 e como recompensa recebi 50+11+11+5+5=82 usdt do meu gestor Theodore quero agradecer ao Sanley Souza e ao Fernando da loja de Carnaxide que me deram o suporte necessário para que isso pudesse se tornar possível
+
+TIMI, [2026.12.24 17:32]
+[ Vídeo ]
+
+TIMI, [2026.12.24 17:32]
+🎊🎊🎊Parabéns ao Artur pela promoção a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 1000 USDT pela formação de equipa de elite! 💰
+
+Snejana, [2026.12.24 17:32]
+[ Arquivo : cf961b3b-d112-46bf-8246-7f19b23c9eb0.jpg ]
+
+Ana, [2026.12.24 17:35]
+Claro que sim no Natal não é preciso preparar presentes muito caros às vezes um pequeno gesto já basta para a outra pessoa sentir o teu cuidado
+
+Edgar Afonso, [2026.12.24 17:36]
+[ Foto ]
+
+Edgar Afonso, [2026.12.24 17:36]
+[ Foto ]
+
+Rosa, [2026.12.24 17:37]
+[ Foto ]
+
+Rosa, [2026.12.24 17:37]
+[ Foto ]
+
+Francisco, [2026.12.24 17:38]
+Também penso assim especialmente os companheiros com quem normalmente conversamos e aprendemos juntos se receberem uma mensagem de felicitações na festa é claro que ficam muito contentes
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0bfbf71ca8be34a05ed5ddfca08d3274fdd6a65bd32b678a1456249af90a8eb2.png)
+[Contexto 2](../../assets/originals/c94a5082aa2587763764af0ccdfcb6ef30163af968ab935844be455393883a8d.png)
+[Contexto 3](../../assets/originals/d5ca7dfb189d31d30abd9ca410bc0aa13fea3a115ffc97df254d77eb1cb464f3.png)
+[Contexto 4](../../assets/originals/67924eebc27cc8a17103715f96ae1e28dd7e76e52833d8aa963eea71ff647182.png)
+[Contexto 5](../../assets/originals/d5728305c844831929ea81000a95d87809c77c5cdd38f4aef19610e8ae50b6b6.png)
+[Contexto 6](../../assets/originals/897f58d1dd3ebf2faaa3b702a3bfed5b7f7a5304d1f59312633e467e0ca8b268.png)
+[Contexto 7](../../assets/originals/72fccb04237ce7e611159441450427215e43218bf8a5e1a5e9f740aa43169bc5.png)
+[Contexto 8](../../assets/originals/f136eb0b0fd760eebb80be4e47c948f95ffb2194303436d83174a13dc154d8b9.png)
+
+## Bloco 63
+
+[Imagem de contexto](../../assets/originals/dd61d696a68f35f93f67b43e86bd396079027aaac16f7423be973dd0304031e7.png)
+
+```text
+Kfks, [2026.12.24 17:20]
+[ Vídeo ]
+
+Alexandre, [2026.12.24 17:21]
+Quero perguntar se estes presentes de Natal são todos preparados pela empresa de forma uniforme ou se os parceiros podem escolher segundo as suas próprias ideias
+
+Kfks, [2026.12.24 17:22]
+Sou o Kfks e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 50 USDT, 500 USDT
+
+📈 Recompensas acumuladas de hoje: 975 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.24 17:23]
+[ Vídeo ]
+
+TIMI, [2026.12.24 17:23]
+🎉🎉🎉Parabéns ao Hernâni por ter ajudado o seu subordinado Artur a ser promovido a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 500 USDT pela formação de equipa de elite! 💰
+
+Ana, [2026.12.24 17:24]
+Pelo aviso no grupo os parceiros podem contactar ativamente o seu gerente para saber o custo e os detalhes dos presentes de Natal
+
+TIMI, [2026.12.24 17:26]
+[ Vídeo ]
+
+TIMI, [2026.12.24 17:26]
+🎁 Muitos parabéns à parceira SS da equipa do gestor Alexey, que ganhou com sucesso um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Os parceiros que ainda não participaram na atividade devem lembrar-se de se informar ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+Silva, [2026.12.24 17:27]
+Bom natal para todos
+
+Francisco, [2026.12.24 17:27]
+Assim é muito bom cada pessoa tem destinatários diferentes para os presentes pode primeiro saber que presentes há e depois decidir conforme a sua situação real
+
+Lana, [2026.12.24 17:29]
+[ Foto ]
+
+Alexandre, [2026.12.24 17:30]
+Então é possível preparar uma surpresa para um amigo ou para os companheiros ao lado acho que normalmente todos se ajudam e no Natal também se pode expressar gratidão
+
+Davi, [2026.12.24 17:30]
+ontem ajudei um membro da equipa a recrutar dois L1 e como recompensa recebi 50+11+11+5+5=82 usdt do meu gestor Theodore quero agradecer ao Sanley Souza e ao Fernando da loja de Carnaxide que me deram o suporte necessário para que isso pudesse se tornar possível
+
+TIMI, [2026.12.24 17:32]
+[ Vídeo ]
+
+TIMI, [2026.12.24 17:32]
+🎊🎊🎊Parabéns ao Artur pela promoção a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 1000 USDT pela formação de equipa de elite! 💰
+
+Snejana, [2026.12.24 17:32]
+[ Arquivo : cf961b3b-d112-46bf-8246-7f19b23c9eb0.jpg ]
+
+Ana, [2026.12.24 17:35]
+Claro que sim no Natal não é preciso preparar presentes muito caros às vezes um pequeno gesto já basta para a outra pessoa sentir o teu cuidado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f136eb0b0fd760eebb80be4e47c948f95ffb2194303436d83174a13dc154d8b9.png)
+[Contexto 2](../../assets/originals/079593ef2ac300fba6fb75ad4a6ceb8a3319e0734ab6197edb608331e696c0d1.png)
+[Contexto 3](../../assets/originals/c9236872698a28149a2c48f39415d52ad1b4339ca4888e62e4d6fc65e5ca1853.png)
+[Contexto 4](../../assets/originals/b86693bcb55006a4a64ab5a83cacdc958522ac007537e7d5427cfe28776ff7bf.png)
+[Contexto 5](../../assets/originals/8cd03250693135c3743a065fc549aba11b86bde1a3f925f1c9418c1faae8eba2.png)
+[Contexto 6](../../assets/originals/1d69a3ddff8f1b2ef9e2d8d2eefe203f501f3be5a869a40b31eee72c72cbc663.png)
+[Contexto 7](../../assets/originals/26528e698a01051d0807ce975990873f5bf2e66e28e43f125494325c1703d73b.png)
+[Contexto 8](../../assets/originals/dd61d696a68f35f93f67b43e86bd396079027aaac16f7423be973dd0304031e7.png)
+
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/03fa2fa79a1b3e31132044ac564583ebbef7a8785783386ac832c4d9173fcd1b.png)
+
+```text
+TIMI, [2026.12.24 17:16]
+🎅 Um presente, embora não seja grande, pode transmitir um sentimento sincero.
+
+💐 Incentivamos todos a contactar ativamente o seu gestor e solicitar os custos do presente de Natal, para enviar votos de Boas Festas a amigos, familiares ou pessoas importantes à sua volta.
+
+❤️ Que cada pequeno gesto se torne uma expressão da cultura de calor da TIMI!
+
+Francisco, [2026.12.24 17:17]
+O Natal é por natureza uma festa cheia de calor receber um presente é claro que dá alegria mas acho que quem prepara os presentes também sente felicidade
+
+Kfks, [2026.12.24 17:18]
+[ Foto ]
+
+Kfks, [2026.12.24 17:19]
+[ Foto ]
+
+Joao Ursu, [2026.12.24 17:20]
+[ Foto ]
+
+Kfks, [2026.12.24 17:20]
+[ Vídeo ]
+
+Alexandre, [2026.12.24 17:21]
+Quero perguntar se estes presentes de Natal são todos preparados pela empresa de forma uniforme ou se os parceiros podem escolher segundo as suas próprias ideias
+
+Kfks, [2026.12.24 17:22]
+Sou o Kfks e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 50 USDT, 500 USDT
+
+📈 Recompensas acumuladas de hoje: 975 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.24 17:23]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dd61d696a68f35f93f67b43e86bd396079027aaac16f7423be973dd0304031e7.png)
+[Contexto 2](../../assets/originals/ce5c7258a047d87399cec9bd6f0ea1bc22f42a09f371d77c8a4e81ef0d625335.png)
+[Contexto 3](../../assets/originals/febe4d05e59e1bd0b818d2ad948bd3b27a4b8c6e1d331c49368196dd974819a3.png)
+[Contexto 4](../../assets/originals/f9477e7d48293ea952d9b3a364088d1691c03bd8340e85b771bb78e67dc94c63.png)
+[Contexto 5](../../assets/originals/062d07f17c34b97b8ffbdbadd4a0a0837c193fd7d48dd8786307b8aa1fd793bf.png)
+[Contexto 6](../../assets/originals/7c2703e51188407159809e4d3be1c9930415fcde84755d699daa1299e8cbbac1.png)
+[Contexto 7](../../assets/originals/734329b1d857419c5e8a1e1dd7ace3ea759821a807c94044e99c3a92b58147d4.png)
+[Contexto 8](../../assets/originals/03fa2fa79a1b3e31132044ac564583ebbef7a8785783386ac832c4d9173fcd1b.png)
+
