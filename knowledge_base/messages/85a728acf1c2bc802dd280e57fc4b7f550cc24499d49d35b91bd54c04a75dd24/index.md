@@ -10445,3 +10445,157 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/efe5445b77eced65d40e21600b75d703966dded94fafda239a1c7144fc1f635e.png)
 [Contexto 8](../../assets/originals/74c0533c9242065ea29de614c88f4b6968e4104b8222e3919e8988927f37f9b6.png)
 
+## Bloco 179
+
+[Imagem de contexto](../../assets/originals/2db94973bfe2f4205614dfcd7d1a5d39819d2a5068c77e89903bf8f25aa393ad.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:19]
+Timi tem a política de reembolso para quem quer desistir.
+mas aconselho ter paciência que dia 29 as bicicletas voltam a rodar, as horas de saque começam a contar também ai.
+
+Maria Esteves, [2026.12.24 11:19]
+Bom dia. É Natal e vejo que estão desesperados com o código. Só voltamos a estar com o código dia 28. São os dois dias do Natal e depois os dois dias do fim de semana.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:19]
+dia 29!
+
+Marta, [2026.12.24 11:19]
+[ Foto ]
+
+Danielle Sampaio, [2026.12.24 11:19]
+Na realidade a empresa sempre deixou claro que os equipamentos não funcionam em final de semana e feriados. Seria justo não funcionarem amanhã (25/12) e dia (01/01/27), de resto esperávamos que funcionassem. Mas todos merecem descanso
+
+Fátima Costa, [2026.12.24 11:19]
+Boas Festas
+
+Aguilar, [2026.12.24 11:20]
+[ Foto ]
+
+jefferson, [2026.12.24 11:20]
+Feliz natal a todos
+
+Reg, [2026.12.24 11:20]
+FELIZ NATAL
+
+Ale, [2026.12.24 11:20]
+Os saques também está indisponíveis?
+
+Maria Esteves, [2026.12.24 11:20]
+obrigado pela correção. grata. Tenha um excelente Natal
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:20]
+O melhor para não haver tanta pergunta era pirem um aviso na barra em todos os grupos que até dia 29 não tem código bicicleta,  de resgate nem saques!
+
+Narciso, [2026.12.24 11:20]
+Eu nunca me preocupo com estas coisas porque os colegas que entraram mais cedo já sabem que no Natal não é possível ativar o equipamento nem fazer levantamentos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74c0533c9242065ea29de614c88f4b6968e4104b8222e3919e8988927f37f9b6.png)
+[Contexto 2](../../assets/originals/454376394cc9e926307bbcf93767c24cf88c06144f582d8a3a334623033ba805.png)
+[Contexto 3](../../assets/originals/895c601c88546e24a83715bf3221adaa17d44bd8287cf75b443f2b17a88f1fea.png)
+[Contexto 4](../../assets/originals/230e54889c373b8cb847987972c578d57947fa1a0edeb135162ee708f090a163.png)
+[Contexto 5](../../assets/originals/baf4e02f3d8488fcc12114419fe8b660b2d8b411875a8ab2386f9bf08420b32f.png)
+[Contexto 6](../../assets/originals/adb61b7b25023e3c2e567b37b2df3f322241fc81830c8e90e1849eea918effc0.png)
+[Contexto 7](../../assets/originals/85ad3bfb4f7fbe6112b010f4ca394bc3ef58ae85e25fce06067a1d6e8035f36c.png)
+[Contexto 8](../../assets/originals/2db94973bfe2f4205614dfcd7d1a5d39819d2a5068c77e89903bf8f25aa393ad.png)
+
+## Bloco 180
+
+[Imagem de contexto](../../assets/originals/da156371add8138f9b648fbf3cc8a4523a8d6e85346aad8be1b6f6202e43d1b9.png)
+
+```text
+Alberto, [2026.12.24 11:18]
+[ Foto ]
+
+Patricio, [2026.12.24 11:18]
+mas chave dinâmica? tem hoje?
+
+Tavares, [2026.12.24 11:18]
+e o código da sorte das 13 e 16 horas vai haver?
+
+Iacuba, [2026.12.24 11:18]
+Bomdia
+
+carla, [2026.12.24 11:18]
+[ Foto ]
+
+carla, [2026.12.24 11:18]
+[ Foto ]
+
+vitinho, [2026.12.24 11:18]
+Feliz natal
+
+Infinity, [2026.12.24 11:18]
+Tavares bom dia
+Não
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:19]
+Timi tem a política de reembolso para quem quer desistir.
+mas aconselho ter paciência que dia 29 as bicicletas voltam a rodar, as horas de saque começam a contar também ai.
+
+Maria Esteves, [2026.12.24 11:19]
+Bom dia. É Natal e vejo que estão desesperados com o código. Só voltamos a estar com o código dia 28. São os dois dias do Natal e depois os dois dias do fim de semana.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:19]
+dia 29!
+
+Marta, [2026.12.24 11:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2db94973bfe2f4205614dfcd7d1a5d39819d2a5068c77e89903bf8f25aa393ad.png)
+[Contexto 2](../../assets/originals/1bdd9d8795b7447721e07cf6c140d6942f106793c6ee7ff9458695dab8e10b3b.png)
+[Contexto 3](../../assets/originals/15c7484fbaa53dfae985d3a080e6d1be07ea6daf0ccfaa27b37600d76f58b515.png)
+[Contexto 4](../../assets/originals/00afd848316fc6f9f56996c3eb52aff3e607b4e5dd35978d06c9ae85afddd56a.png)
+[Contexto 5](../../assets/originals/6c86f7741a950d84d92a79a4fd6bdeb9c2c3d04ff8987231627e54d69923b3b5.png)
+[Contexto 6](../../assets/originals/efcbaf02fad45d4732a0a21a63a51adf329c0ce746fb09500b6664bfc693f559.png)
+[Contexto 7](../../assets/originals/0122787a4fbcb610d9d52c6e83a04211e743a71be95d8f2e20d5acae9d8b6718.png)
+[Contexto 8](../../assets/originals/da156371add8138f9b648fbf3cc8a4523a8d6e85346aad8be1b6f6202e43d1b9.png)
+
+## Bloco 181
+
+[Imagem de contexto](../../assets/originals/cad610ec036712e94c24e621f54cf2af933663cdf42ce32b87359f6039536142.png)
+
+```text
+Infinity, [2026.12.24 11:17]
+[ Foto ]
+
+Gabriel, [2026.12.24 11:17]
+[ Foto ]
+
+Mikael, [2026.12.24 11:17]
+Também é impossível desistir.
+
+Alberto, [2026.12.24 11:18]
+[ Foto ]
+
+Alberto, [2026.12.24 11:18]
+[ Foto ]
+
+Patricio, [2026.12.24 11:18]
+mas chave dinâmica? tem hoje?
+
+Tavares, [2026.12.24 11:18]
+e o código da sorte das 13 e 16 horas vai haver?
+
+Iacuba, [2026.12.24 11:18]
+Bomdia
+
+carla, [2026.12.24 11:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/da156371add8138f9b648fbf3cc8a4523a8d6e85346aad8be1b6f6202e43d1b9.png)
+[Contexto 2](../../assets/originals/c1ff7a17b5b39643f57fc408953954ebfc01485b04b6b71a9b78f74c628f3550.png)
+[Contexto 3](../../assets/originals/0f25f05e1f36599af7839780dbee274dd4f1ad7749e9a6d9a96a2e8f25413d27.png)
+[Contexto 4](../../assets/originals/b24981de150fc1083230b15c4971b34f05349e71b5588f28f21f62357890f3c9.png)
+[Contexto 5](../../assets/originals/05f1bedb755f3e8cd57379a61a0ccf32c6daff8aabfde6d292f8b9c28c9c9eb4.png)
+[Contexto 6](../../assets/originals/09fabe5ef60a76985418cc806c05fa0970bd4068fa9102eeffb0f65965b12702.png)
+[Contexto 7](../../assets/originals/a75b1ebeb64b766f41f320a9425794d5850347668b5ace9c6239cd53a1f639ea.png)
+[Contexto 8](../../assets/originals/c59b92defb98e7332896d770b106bcab85207aede486e0c8c2f2fb8b9028209a.png)
+[Contexto 9](../../assets/originals/cad610ec036712e94c24e621f54cf2af933663cdf42ce32b87359f6039536142.png)
+
