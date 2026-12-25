@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T00:02:26.031050",
+  "at": "2026-12-25T00:04:39.928117",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-24",
@@ -18,39 +18,39 @@
     },
     "Grupo de reuniões": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "Parceiro sénior.": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI-NeWs": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI Mall": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "Equipa de Agentes de Elite da TIMI": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI-68": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     },
     "TIMI--NO.08": {
       "complete": false,
-      "reason": "por ler"
+      "reason": "grupo/conta não confirmado"
     }
   },
   "complete": false,
-  "review_status": "automatic_text_image_archive",
+  "review_status": "native_clipboard_partial",
   "native_message_copy_complete": false,
   "scans": [],
   "text_source": "bonchat_native_copy",
@@ -60,7 +60,7 @@
     "native_copy_seconds": 0.0,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 142.094
+    "elapsed_seconds": 276.0
   },
   "purpose": null,
   "scope_id": null,
