@@ -10599,3 +10599,174 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/c59b92defb98e7332896d770b106bcab85207aede486e0c8c2f2fb8b9028209a.png)
 [Contexto 9](../../assets/originals/cad610ec036712e94c24e621f54cf2af933663cdf42ce32b87359f6039536142.png)
 
+## Bloco 182
+
+[Imagem de contexto](../../assets/originals/de6fc0d805f5d88e2e2ba1fafd63003d1bc641f44e7efa9686b2748092efd9c1.png)
+
+```text
+Ana Paula, [2026.12.24 11:17]
+Feliz natal pra todos
+
+Tavares, [2026.12.24 11:17]
+e o código da sorte das 13 e 16 horas vai haver como habitualmente?
+
+Bárbara, [2026.12.24 11:17]
+Um Feliz e Santo Natal para todos voces! 🤶🎅
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:17]
+não tem hoje nem dia 28. Só 29 voltam os códigos
+
+Ale, [2026.12.24 11:17]
+Não é querendo julgar, entendo que é natal, mas o ano todo finais de semana não tem código, eu acharia que como uma forma de recompensa e ainda mais por conta da taxa de saque os equipamentos tinham que funcionar normalmente, até pq pelo que vi só vai voltar a funcionar dia 29, aí dia 31 acho que também já não vai ter código por ser véspera de ano novo. Não estou julgando e sim colocando uma crítica que talvez deveriam repensar
+
+PushMePT, [2026.12.24 11:17]
+[ Foto ]
+
+Infinity, [2026.12.24 11:17]
+[ Foto ]
+
+Infinity, [2026.12.24 11:17]
+[ Foto ]
+
+Gabriel, [2026.12.24 11:17]
+[ Foto ]
+
+Mikael, [2026.12.24 11:17]
+Também é impossível desistir.
+
+Alberto, [2026.12.24 11:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cad610ec036712e94c24e621f54cf2af933663cdf42ce32b87359f6039536142.png)
+[Contexto 2](../../assets/originals/8f2fbbe6b1bdbf6c154b31c6dfda83b78897ab9f55955a310e91442d299a7ad1.png)
+[Contexto 3](../../assets/originals/675a1b9453a92715bdc48ed0b01bb5efedc49cb26c1e6ad4b80503beac879495.png)
+[Contexto 4](../../assets/originals/ff7f4ecd8324cc66c078cdc069bf46868af79dde43127bc4431f96d478000dff.png)
+[Contexto 5](../../assets/originals/47188974e01d813b485e69a20b71905b2953fcf43c8426923e36311952d74028.png)
+[Contexto 6](../../assets/originals/43351392ebf9cd57f443c7c4b6b2add12b0890d5e5e5470979af617c7c77ffae.png)
+[Contexto 7](../../assets/originals/7774574f96e73c21732da428a08f6bbf9ac10906e0c094b779cdac5d2674260c.png)
+[Contexto 8](../../assets/originals/de6fc0d805f5d88e2e2ba1fafd63003d1bc641f44e7efa9686b2748092efd9c1.png)
+
+## Bloco 183
+
+[Imagem de contexto](../../assets/originals/18d7e646e1cdef47c686ef6938aaebdb0c2108dead4336989437be8adb16ab3e.png)
+
+```text
+Cardoso, [2026.12.24 11:15]
+[ Foto ]
+
+Cardoso, [2026.12.24 11:15]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+carla, [2026.12.24 11:16]
+[ Foto ]
+
+R M M B, [2026.12.24 11:16]
+quando soubeste? eu perguntei a semana passada e não obtive resposta. como podes constatar no grupo há dezenas de pessoas que não sabem, se mostrar descontentamento te fez achar que não sabia estás enganado, se vens dizer que não estive na reunião estás enganado. se estás enganado tens que ter atenção à forma como falas. não és ninguém para me vir acusar de não ter estado na reunião
+
+Djeka, [2026.12.24 11:16]
+Hoje não tem código?
+
+Joel ferros, [2026.12.24 11:16]
+tem código sim é preciso calma
+
+elizangela luz, [2026.12.24 11:16]
+Apoiamos o gestor James Vick, o melhor, rumo ao topo!
+
+Darina, [2026.12.24 11:17]
+🎄T🎁I🎄M🚲I🎄
+
+Mily, [2026.12.24 11:17]
+[ Foto ]
+
+Ricardo, [2026.12.24 11:17]
+bom dia só volta dia 29 terça feira
+
+Ana Paula, [2026.12.24 11:17]
+Bom dia
+
+Machado, [2026.12.24 11:17]
+Mas assim ela não tem calma ?😳
+
+Ana Paula, [2026.12.24 11:17]
+Feliz natal pra todos
+
+Tavares, [2026.12.24 11:17]
+e o código da sorte das 13 e 16 horas vai haver como habitualmente?
+
+Bárbara, [2026.12.24 11:17]
+Um Feliz e Santo Natal para todos voces! 🤶🎅
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:17]
+não tem hoje nem dia 28. Só 29 voltam os códigos
+
+Ale, [2026.12.24 11:17]
+Não é querendo julgar, entendo que é natal, mas o ano todo finais de semana não tem código, eu acharia que como uma forma de recompensa e ainda mais por conta da taxa de saque os equipamentos tinham que funcionar normalmente, até pq pelo que vi só vai voltar a funcionar dia 29, aí dia 31 acho que também já não vai ter código por ser véspera de ano novo. Não estou julgando e sim colocando uma crítica que talvez deveriam repensar
+
+PushMePT, [2026.12.24 11:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de6fc0d805f5d88e2e2ba1fafd63003d1bc641f44e7efa9686b2748092efd9c1.png)
+[Contexto 2](../../assets/originals/4e987f8f471477989a4fa8661fea377364cfa93799e1ed4fee15655281a528f1.png)
+[Contexto 3](../../assets/originals/f7ef0da754fee27d4079bd5a7bbfe55344f2377f1126d700d672776009531223.png)
+[Contexto 4](../../assets/originals/51be782d45ecd8de5b37beeeddd2846f11f60022522618bf0ec1a5e4f8d87910.png)
+[Contexto 5](../../assets/originals/9183ba86b071aebfc4692871ee37c61c64145a28a570efa1c73fed8fb1c426c5.png)
+[Contexto 6](../../assets/originals/4ac86ea7973cef789e23e0f8a67119130c176340163f760bd66774bc27815c35.png)
+[Contexto 7](../../assets/originals/3814d7af738afc632743f3d4138c26059a04f8c393e10c12c899c5a0113239b5.png)
+[Contexto 8](../../assets/originals/18d7e646e1cdef47c686ef6938aaebdb0c2108dead4336989437be8adb16ab3e.png)
+
+## Bloco 184
+
+[Imagem de contexto](../../assets/originals/d101848205f5aeedcd262b7b735917f480a3d821a93473e8d23836f2b0625780.png)
+
+```text
+Cardoso, [2026.12.24 11:14]
+[ Foto ]
+
+André V, [2026.12.24 11:14]
+feliz natal
+
+MayaCesar, [2026.12.24 11:14]
+feliz natal
+
+Cardoso, [2026.12.24 11:15]
+Hoje dia 25 e dia 28 é dia de folga da empresa
+
+Debora, [2026.12.24 11:15]
+Feliz natal
+
+Lu, [2026.12.24 11:15]
+Feliz natal família TIMI 🙏🏻
+
+Maria Esteves, [2026.12.24 11:15]
+[ Foto ]
+
+Gabriel, [2026.12.24 11:15]
+[ Foto ]
+
+Juvenal, [2026.12.24 11:15]
+Feliz natal
+
+Cardoso, [2026.12.24 11:15]
+[ Foto ]
+
+Cardoso, [2026.12.24 11:15]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+carla, [2026.12.24 11:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db8d444e8b8f192e14b35cb2c925552b6feb3f813fdd7c7a17ea07d23941a12e.png)
+[Contexto 2](../../assets/originals/dffcdc74274f8aa82d2b6618de27e47cf70826b205237dcec93ec7e42c0c4dda.png)
+[Contexto 3](../../assets/originals/e7991c6e076f41271698d6d7ea2aa4ab588a81d86cfe33398ce5021e70408702.png)
+[Contexto 4](../../assets/originals/4d0b87737931618387d26505301eeaffbeccf5d9de014c904d365dd8dc53e646.png)
+[Contexto 5](../../assets/originals/5b2adf55fbf19f801c352db6149560035b77d679232ed4bbf33fa2ff9ed7c2fb.png)
+[Contexto 6](../../assets/originals/81dab6f233fddae960c52eb2f9c71f0134a9c304269986f1e101586a5233a975.png)
+[Contexto 7](../../assets/originals/9cd3eadbe6a658c2d14a4d7e4258b99a331864dab5c363d5a389da1858b29427.png)
+[Contexto 8](../../assets/originals/d101848205f5aeedcd262b7b735917f480a3d821a93473e8d23836f2b0625780.png)
+
