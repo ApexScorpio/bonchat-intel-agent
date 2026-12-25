@@ -6063,3 +6063,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2f1a8cf1a5e792b1df07b7b46a8af7a1a48bcdb12500ffef8a1a9b9e14545d82.png)
 [Contexto 8](../../assets/originals/5066d0e04f07815b7fc900be6780fe8f478188620b26dc61611e4d8a9b721b29.png)
 
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/335e6e555ba2820d2a4bbbb74f0c028974b1ac1b9713641069374114a0b7559d.png)
+
+```text
+TIMI, [2026.12.24 14:52]
+[ Foto ]
+
+TIMI, [2026.12.24 14:52]
+[ Foto ]
+
+TIMI, [2026.12.24 14:52]
+[ Foto ]
+
+TIMI, [2026.12.24 14:52]
+[ Foto ]
+
+TIMI, [2026.12.24 14:52]
+🎄 O Natal é um momento maravilhoso para partilhar alegria e transmitir calor.
+
+🎁 Espero que cada parceiro contacte ativamente o seu gestor para se informar sobre o pedido dos custos do presente de Natal, e prepare uma surpresa festiva especial para os amigos à sua volta.
+
+❤️ Vamos transmitir o cuidado da TIMI a mais pessoas, para que este Natal seja cheio de amor e calor!
+
+Maria, [2026.12.24 14:55]
+Sou a Maria e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 30 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 475 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+João silva, [2026.12.24 14:58]
+boa tarde
+
+TIMI, [2026.12.24 15:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5066d0e04f07815b7fc900be6780fe8f478188620b26dc61611e4d8a9b721b29.png)
+[Contexto 2](../../assets/originals/7dc0e59c7fe1595ac87a0441e4d7b9111227e9aff4c72b7805138de74f81f3e9.png)
+[Contexto 3](../../assets/originals/1cd4e3ad8a970443376000b1d1921bd7c44c06f024e15c761d631aa4cc1d2328.png)
+[Contexto 4](../../assets/originals/7622e06e488a4f7d0f4c1eefd7bb1deecbbf102e9dd5938512953f5c372f705f.png)
+[Contexto 5](../../assets/originals/87993612b30f222accf9b6b6c97b2e45399bd1bf1405a62f22c6b4ca83f212b5.png)
+[Contexto 6](../../assets/originals/0fa11aae72ab194cdcd7ebde455433821746d17d6e77a37b7a2421c00c68adcc.png)
+[Contexto 7](../../assets/originals/209009a561abaefad541bf83023c952bb8c1cb479c2cb34da19e6d29ebcd00aa.png)
+[Contexto 8](../../assets/originals/335e6e555ba2820d2a4bbbb74f0c028974b1ac1b9713641069374114a0b7559d.png)
+
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/4117cc6d4c49339840ac90a82c40dbcb803b8a3420531b6868fa10b87d1986c4.png)
+
+```text
+Maria, [2026.12.24 14:50]
+[ Foto ]
+
+Maria, [2026.12.24 14:50]
+[ Foto ]
+
+TIMI, [2026.12.24 14:52]
+[ Foto ]
+
+TIMI, [2026.12.24 14:52]
+[ Foto ]
+
+TIMI, [2026.12.24 14:52]
+[ Foto ]
+
+TIMI, [2026.12.24 14:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/335e6e555ba2820d2a4bbbb74f0c028974b1ac1b9713641069374114a0b7559d.png)
+[Contexto 2](../../assets/originals/df00a7a55a5fce274e4e7961956f8d15064c7d7d81756a5892dbfcfd3a625857.png)
+[Contexto 3](../../assets/originals/1488420d636aa313f1ec69200c23dfa302aee6a25badd62b8acf9942c8dfa588.png)
+[Contexto 4](../../assets/originals/fb3e1512954f2420af4a9cf816d60bd220402cbbbe5dbcbf7c765f23586b880b.png)
+[Contexto 5](../../assets/originals/0c6cc181921378190aef34d6d63a255a223d113fa6a3f9cabafb2aad1f21f997.png)
+[Contexto 6](../../assets/originals/4093f2c6543ae59e48ae3d4e66d1ab83c9777c57ed2d5885a289b5e3a6260453.png)
+[Contexto 7](../../assets/originals/7ffdff449ec71475db0e68f293ff285f9c7d4e12eb249aad43c5f02ec571cab3.png)
+[Contexto 8](../../assets/originals/4117cc6d4c49339840ac90a82c40dbcb803b8a3420531b6868fa10b87d1986c4.png)
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/e06b1711e17af4a4f9a2bf3ad3ac84e393866f14997d07125409272e463e0e82.png)
+
+```text
+Lucas Passos, [2026.12.24 14:45]
+[ Foto ]
+
+Maria, [2026.12.24 14:45]
+[ Foto ]
+
+Lucas Passos, [2026.12.24 14:46]
+Obrigado ao TIMI por oferecer novamente presentes de Natal a todos
+
+Maria, [2026.12.24 14:46]
+[ Foto ]
+
+Maria, [2026.12.24 14:47]
+A minha família finalmente ajudou a comprar o equipamento T4 para se tornar parceira TIMI. Eu também posso participar no sorteio e a minha família também pode participar no sorteio. 😊👍
+
+Maria, [2026.12.24 14:50]
+[ Foto ]
+
+Maria, [2026.12.24 14:50]
+[ Foto ]
+
+Maria, [2026.12.24 14:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4117cc6d4c49339840ac90a82c40dbcb803b8a3420531b6868fa10b87d1986c4.png)
+[Contexto 2](../../assets/originals/314baf5187f80519d630dc1eab43acba0a3fde990983cef9506a74f7016fe527.png)
+[Contexto 3](../../assets/originals/60ac8015fd4cc0b15b29f7e833d51dadf24a225efbf84d27e9854c00413c8aad.png)
+[Contexto 4](../../assets/originals/6ac1214c731681119e8978408f449ef43f8cd61ec91988eb225819d3a9a9dbf2.png)
+[Contexto 5](../../assets/originals/2ab7477dfb59af8ddd9d82d5549e3e3ef8d0ace49643cd8895c91d59cef3bec0.png)
+[Contexto 6](../../assets/originals/2751a989e4df160e04d8b1b0ba25550d7c85e0f8132486ef9223652b96511a07.png)
+[Contexto 7](../../assets/originals/267355d06544805649dba4aec6eb6bf53ef97cb7009fd3c78aacbc156146b363.png)
+[Contexto 8](../../assets/originals/e06b1711e17af4a4f9a2bf3ad3ac84e393866f14997d07125409272e463e0e82.png)
+
