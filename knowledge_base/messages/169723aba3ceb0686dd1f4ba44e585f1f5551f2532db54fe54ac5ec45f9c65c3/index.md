@@ -6460,3 +6460,145 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5521b892772550fff866b6bfdcbf49c488665b1081da6958ae07e95fe1f7ad88.png)
 [Contexto 8](../../assets/originals/a7545bff1f36177826bbd43be46fa28f19510c94a4f69363be355741a9f6144b.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/351ba14ce78281bd9d2ba4aa467778038bdee60c7a574caa3a52b2e531ef1fc1.png)
+
+```text
+TIMI, [2026.12.24 14:18]
+🎉 O Natal está a chegar e a TIMI incentiva todos os parceiros a participar ativamente na atividade de oferta de presentes festivos, enviando votos sinceros aos amigos.
+
+💝 Podem comunicar ao vosso gestor o vosso plano de oferta de presentes; após aprovação, podem comprar os presentes de Natal de acordo com o plano aprovado.
+
+🌟 Vamos transmitir cuidado com ações concretas e, ao mesmo tempo que reforçamos a amizade, dar a conhecer a mais amigos a cultura empresarial da TIMI!
+
+Brito, [2026.12.24 14:18]
+[ Foto ]
+
+Brito, [2026.12.24 14:18]
+[ Foto ]
+
+Brito, [2026.12.24 14:18]
+Sou a Joana Brito e quero agradecer ao theodore pelo pagamento das minhas prendinhas de Natal! Desejo a todos um Feliz Natal! E obrigada 🧑‍🎄🎄
+
+MarianA, [2026.12.24 14:19]
+[ Foto ]
+
+Fernando Sá, [2026.12.24 14:21]
+[ Foto ]
+
+Alexandre, [2026.12.24 14:21]
+👏🏻👏🏻
+
+MarianA, [2026.12.24 14:21]
+[ Foto ]
+
+MarianA, [2026.12.24 14:21]
+Consegui convidar o meu colega para se juntar à TIMI como parceiro TIMI. Eu também usufruí do benefício e participei no sorteio, e o meu colega também pode participar no sorteio.
+
+Lora, [2026.12.24 14:22]
+bacana demais! 👏👏👏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7545bff1f36177826bbd43be46fa28f19510c94a4f69363be355741a9f6144b.png)
+[Contexto 2](../../assets/originals/8faaa980f090bcd245e3567f53afd0a45b5aa4ef41c9538094c578886b2cbb58.png)
+[Contexto 3](../../assets/originals/4465adcabd3bad7056387d1d053a90d4d46badc56e8ff30e842a2de5ca2f7446.png)
+[Contexto 4](../../assets/originals/750a2b243f8e3d4f5ea9d48372fe540af17b500d1feddd94f82d2e5f489d26d4.png)
+[Contexto 5](../../assets/originals/cfa6262d5355fef44017b67ee201fd661681083e15076df63c516e30554b3d5c.png)
+[Contexto 6](../../assets/originals/b91b879553400b4f9e83902dfc2b59639336426189097a0ac252b7fbe5d113d7.png)
+[Contexto 7](../../assets/originals/ecae645252a818009f74d7fa7ea447f821b899cc2240f584478fdb5e2b76f25e.png)
+[Contexto 8](../../assets/originals/351ba14ce78281bd9d2ba4aa467778038bdee60c7a574caa3a52b2e531ef1fc1.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/9f943b0e089abd4969e1b376faebb340888e1c6196dfb1d15fe3595264f18347.png)
+
+```text
+TIMI, [2026.12.24 14:18]
+[ Foto ]
+
+TIMI, [2026.12.24 14:18]
+[ Foto ]
+
+salvaleque, [2026.12.24 14:18]
+Boa tarde
+
+TIMI, [2026.12.24 14:18]
+[ Foto ]
+
+TIMI, [2026.12.24 14:18]
+🎉 O Natal está a chegar e a TIMI incentiva todos os parceiros a participar ativamente na atividade de oferta de presentes festivos, enviando votos sinceros aos amigos.
+
+💝 Podem comunicar ao vosso gestor o vosso plano de oferta de presentes; após aprovação, podem comprar os presentes de Natal de acordo com o plano aprovado.
+
+🌟 Vamos transmitir cuidado com ações concretas e, ao mesmo tempo que reforçamos a amizade, dar a conhecer a mais amigos a cultura empresarial da TIMI!
+
+Brito, [2026.12.24 14:18]
+[ Foto ]
+
+Brito, [2026.12.24 14:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/351ba14ce78281bd9d2ba4aa467778038bdee60c7a574caa3a52b2e531ef1fc1.png)
+[Contexto 2](../../assets/originals/7f32b448902e8e76c9e761480d1f2f9f57f46ad7372bb5ee525b674041095f23.png)
+[Contexto 3](../../assets/originals/2c0c1c0a03dfd6e18c24aa578adc5f0ded7a676784ba96c8656b5beebafa2f92.png)
+[Contexto 4](../../assets/originals/3ab3155582ee7f09323fe051c38230e4e5663c8013f4cd2490ff031371e87786.png)
+[Contexto 5](../../assets/originals/4766b5277ad130d853d78aea303a83ca68c8553f52383c7e5cb77553442565bd.png)
+[Contexto 6](../../assets/originals/09d0623980b5fe12c0476f008e6419dad3dcac31165bcca126f9d83125d04a1b.png)
+[Contexto 7](../../assets/originals/23de497ac4abc5139c28df56b75c8bf72b119098bec52e0a5af1579fa3018052.png)
+[Contexto 8](../../assets/originals/9f943b0e089abd4969e1b376faebb340888e1c6196dfb1d15fe3595264f18347.png)
+
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/f6706d7adf26694d315665f6eb2af7fb80d37a6c0a6ff52da13e8e901ba0ca81.png)
+
+```text
+Alessandra, [2026.12.24 14:12]
+[ Foto ]
+
+PROSPERA, [2026.12.24 14:13]
+Nós que somos gratos por nos permitir participar.
+Boas festas
+
+Sol, [2026.12.24 14:14]
+[ Arquivo : VID-20261224-WA0015.mp4 ]
+
+António, [2026.12.24 14:14]
+Sou o António e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 30 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 475 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.24 14:18]
+[ Foto ]
+
+TIMI, [2026.12.24 14:18]
+[ Foto ]
+
+TIMI, [2026.12.24 14:18]
+[ Foto ]
+
+salvaleque, [2026.12.24 14:18]
+Boa tarde
+
+TIMI, [2026.12.24 14:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f943b0e089abd4969e1b376faebb340888e1c6196dfb1d15fe3595264f18347.png)
+[Contexto 2](../../assets/originals/1399b672debcbb05a6d0d097e36805fabda79998bdb4d8feb656c42b53b87dd4.png)
+[Contexto 3](../../assets/originals/0fec2eefd4e3a3790a4a1e282581acb5c91b9f4fdb20cbdb0422ec10dddc3edf.png)
+[Contexto 4](../../assets/originals/f3840e9cbaa83041951af0bc20b28bd2c62803f458e6634faa2d267fe29a51b4.png)
+[Contexto 5](../../assets/originals/7da9008ed40badc3d4279ad418a84adc99f3d28883596f2fe8387ff25a370c67.png)
+[Contexto 6](../../assets/originals/d9d54333160a8b6ee4e0b87b9167b00919ac1b8364d3d3e9a000b5aaf6a69a90.png)
+[Contexto 7](../../assets/originals/8449191def0c0f05780fe4cd5db97831d309b860cd5b751b674649068a08ef33.png)
+[Contexto 8](../../assets/originals/f6706d7adf26694d315665f6eb2af7fb80d37a6c0a6ff52da13e8e901ba0ca81.png)
+
