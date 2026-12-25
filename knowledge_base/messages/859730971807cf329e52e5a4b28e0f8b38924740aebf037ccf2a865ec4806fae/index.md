@@ -653,3 +653,199 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/be5a2e5fbf2f56e2f4ba19fe4ef0831db55e130cc21a9e1633a4b13035f243f9.png)
 [Contexto 8](../../assets/originals/8afba5ed839005de2fb4102c983dc2d05593857d5128e7999eb5fecb695aaf92.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/7ac59067817b5071612e13b3996aee56e6f77db6061ea8cffba9dc89b4b3cd77.png)
+
+```text
+Sílvia Diogo, [2026.12.24 11:12]
+🎄 TIMI｜Sorteio de Natal 🎁
+
+🎉Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento habitual, pode ainda obter oportunidades extra de sorteio!
+
+Ao recrutar um equipamento T3, recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T4, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T5, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 2 oportunidades de sorteio;
+
+Período da atividade: de 24 de dezembro a 3 de janeiro.
+
+Esperamos ver mais parceiros a receber os presentes que desejam.
+
+Sílvia Diogo, [2026.12.24 11:13]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.24 11:13]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+
+Sílvia Diogo, [2026.12.24 11:13]
+Se forem organizar um jantar tenham atenção ao número de pessoas que convidam e á porção por pessoa.
+Se possível peçam fatura em separado das restantes compras para casa 🙏🙏
+Se tiverem alguma dúvida por favor perguntem, estamos aqui para vos ajudar.
+
+lucio, [2026.12.24 11:13]
+bom dia hoje tem codigo!
+
+Sílvia Diogo, [2026.12.24 11:14]
+nem hoje e nem segunda feira haverá código
+
+Maria Esteves, [2026.12.24 11:14]
+[ Foto ]
+
+Jacinta, [2026.12.24 11:14]
+porquê.??? não e feriado!!! 😡
+
+dania maia, [2026.12.24 11:14]
+Atao mas hoje n é fim de semana
+
+Sílvia Diogo, [2026.12.24 11:15]
+se fizer scroll um pouco para cima tem a justificação.
+
+Sílvia Diogo, [2026.12.24 11:16]
+acabei de publicar informações mas ninguém se dá ao trabalho de ler 🫣🫣🫣
+
+Rafael, [2026.12.24 11:18]
+Não vai haver reunião hoje?
+
+Jacinta, [2026.12.24 11:19]
+e os dois dias vão ser compensados na plantaforma!? o fato da empresa tirar férias não devia ser motivo pra na recebermos os dividendos do rendimento diário visto que não e feriado!?
+
+ana martins, [2026.12.24 11:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8afba5ed839005de2fb4102c983dc2d05593857d5128e7999eb5fecb695aaf92.png)
+[Contexto 2](../../assets/originals/739fc0f42b65608f0571b837722376f22bd9083fd13e0a515390dea12e0fd1dc.png)
+[Contexto 3](../../assets/originals/bdad924a9cb46811a7db9070aa8948192840b9618d249f0514a95d6f49b11872.png)
+[Contexto 4](../../assets/originals/2b85aed7bc41f202c6c05de6a24940d1404edb80ea43e0bf74ebe2a8489cadef.png)
+[Contexto 5](../../assets/originals/c0d1f47f585c0e93ea3680f6ec43410247805d0bf8aeab873d57a0afd555fd6f.png)
+[Contexto 6](../../assets/originals/b6f8ce4c37efb7e4f13c59fe0fb614a5ab59096e884a6f1cf111eb59a82ca0fc.png)
+[Contexto 7](../../assets/originals/0e991b0bdeb42ffb4ea5f3515b4dfd9ef8587f5c984d1ddf7ecb946f1f5af70b.png)
+[Contexto 8](../../assets/originals/7ac59067817b5071612e13b3996aee56e6f77db6061ea8cffba9dc89b4b3cd77.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/d5a8af03225a1d152b13dadd57733e9899230e018afe7b33795b79cc0a334823.png)
+
+```text
+Sílvia Diogo, [2026.12.24 11:12]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.24 11:12]
+📢📢📢✍✍✍Esta é a organização das férias da empresa para a véspera de Natal e o dia de Natal; por favor, consultem antecipadamente. Durante o período de férias, a promoção de mercado e o negócio da equipa decorrem normalmente.
+
+Sílvia Diogo, [2026.12.24 11:12]
+O período de férias definido pela empresa decorre de 24 a 28 de dezembro. Durante este período, todos os equipamentos estarão sem funcionar. Esta não é uma regra criada de última hora, mas sim uma política de férias que a empresa tem seguido ao longo do tempo.
+
+Sílvia Diogo, [2026.12.24 11:12]
+Temos aqui milhares de pessoas e, em toda a empresa, somos dezenas de milhares. Muitos colaboram com a empresa há mais de um ano. Todos sabem que, sempre que há um feriado, independentemente de coincidir com um dia útil ou com o fim de semana, os equipamentos ficam suspensos de acordo com as orientações da empresa.
+
+Sílvia Diogo, [2026.12.24 11:12]
+Espero que todos compreendam e respeitem esta decisão. Peço também a todos os agentes que transmitam esta informação corretamente aos membros das suas equipas, para evitar mal-entendidos desnecessários.
+
+Sílvia Diogo, [2026.12.24 11:12]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.24 11:12]
+🎄 TIMI｜Sorteio de Natal 🎁
+
+🎉Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento habitual, pode ainda obter oportunidades extra de sorteio!
+
+Ao recrutar um equipamento T3, recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T4, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T5, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 2 oportunidades de sorteio;
+
+Período da atividade: de 24 de dezembro a 3 de janeiro.
+
+Esperamos ver mais parceiros a receber os presentes que desejam.
+
+Sílvia Diogo, [2026.12.24 11:13]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.24 11:13]
+1. Imprimir os materiais promocionais da empresa e os gráficos básicos de garantia; eu reembolso as despesas de impressão.
+
+2. O jantar precisa do acompanhamento de um agente da equipa. Pode-se convidar ativamente um agente; se o agente não tiver tempo, é preciso dizer-mo; caso contrário, não haverá reembolso.
+
+3. Tirar três fotografias de grupo com os membros da TIMI e gravar um vídeo, anexando documentos comprovativos claros. Estas fotografias e vídeos servirão como prova do nosso crescimento conjunto e também serão utilizados para pedidos de reembolso.
+
+Vamos construir juntos as bases para o futuro através de encontros inspiradores e ações concretas.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7ac59067817b5071612e13b3996aee56e6f77db6061ea8cffba9dc89b4b3cd77.png)
+[Contexto 2](../../assets/originals/9aa7b3dd4bc971acbf0ba9ee8c127dc42f67d4ba20e687476e65903d39593f08.png)
+[Contexto 3](../../assets/originals/02e7414428cdaac58afcf7231854f0b800ce7c6a6c95f75842dd23a737970490.png)
+[Contexto 4](../../assets/originals/efd4d851795c03bdc2f0d7697a6284328b20f2da1f6fcf5eea6c858eefb3957b.png)
+[Contexto 5](../../assets/originals/44acb15ccc7bc680328e362ce231d961924dec57a84c8c6e089ff69ef7aa4a34.png)
+[Contexto 6](../../assets/originals/8b292027e7f5e072121064e0ed68fe4e7d472c1c29cd287b008ba10c2f5cae29.png)
+[Contexto 7](../../assets/originals/1e3053089f07af3ad5d7e16ec8e71bdbc2dde063fdb77f0c90bf25674c0e108c.png)
+[Contexto 8](../../assets/originals/d5a8af03225a1d152b13dadd57733e9899230e018afe7b33795b79cc0a334823.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/02c6da9c1d8434f9f04f21c854ccadf48542fc451756b64d68e877248bae0c9e.png)
+
+```text
+Sílvia Diogo, [2026.12.24 11:12]
+[ Vídeo ]
+
+Sílvia Diogo, [2026.12.24 11:12]
+✅✅✅🎉🎉🎉
+João Pessoa- Paraíba 
+Mercado público de Mangabeira
+
+A parceria com a rua comercial não só aumenta a notoriedade da marca TIMI, como também impulsiona o desenvolvimento conjunto dos estabelecimentos comerciais da zona. Através desta colaboração, aumentamos a visibilidade das lojas, atraímos mais clientes e promovemos a partilha de recursos, o apoio mútuo e benefícios para todos.
+
+Sílvia Diogo, [2026.12.24 11:12]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.24 11:12]
+🎉🎉🎉✍✍✍
+Ao oferecerem presentes e lembranças de Natal, não se esqueçam de incluir um cartão de felicitações da TIMI. Assim, quem receber os presentes poderá não só sentir o carinho por detrás deste gesto, mas também saber que esta mensagem de boas festas vem da TIMI.
+
+Espero que, através desta forma simples e calorosa, mais familiares, amigos e pessoas próximas possam conhecer a TIMI e sentir o carinho e a atenção da nossa equipa. ❤️
+
+Sílvia Diogo, [2026.12.24 11:12]
+[ Arquivo : 23.12.2026  TIMI—08.pdf ]
+
+Sílvia Diogo, [2026.12.24 11:12]
+❤️❤️❤️O conteúdo da reunião do diretor-geral Jonathan de 23 de dezembro de 2026, às 20h00, já foi organizado e publicado.
+
+Por favor, descarreguem e guardem atempadamente e partilhem com cada membro da vossa equipa, para os ajudar a conhecer as informações detalhadas e a ficar a par das informações e da organização das atividades mais recentes.
+
+Esperamos que todos estudem com atenção e transmitam proativamente, para que os membros da equipa beneficiem e se desenvolvam em conjunto!
+
+Sílvia Diogo, [2026.12.24 11:12]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.24 11:12]
+📢📢📢✍✍✍Esta é a organização das férias da empresa para a véspera de Natal e o dia de Natal; por favor, consultem antecipadamente. Durante o período de férias, a promoção de mercado e o negócio da equipa decorrem normalmente.
+
+Sílvia Diogo, [2026.12.24 11:12]
+O período de férias definido pela empresa decorre de 24 a 28 de dezembro. Durante este período, todos os equipamentos estarão sem funcionar. Esta não é uma regra criada de última hora, mas sim uma política de férias que a empresa tem seguido ao longo do tempo.
+
+Sílvia Diogo, [2026.12.24 11:12]
+Temos aqui milhares de pessoas e, em toda a empresa, somos dezenas de milhares. Muitos colaboram com a empresa há mais de um ano. Todos sabem que, sempre que há um feriado, independentemente de coincidir com um dia útil ou com o fim de semana, os equipamentos ficam suspensos de acordo com as orientações da empresa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d5a8af03225a1d152b13dadd57733e9899230e018afe7b33795b79cc0a334823.png)
+[Contexto 2](../../assets/originals/cb5f0adc420775cfbfef397baa84d77eb9efd8e776bbee9c5c9f22321d0c0919.png)
+[Contexto 3](../../assets/originals/6462a2e043a7357de28ee53bc317d9d1a91c48ddade94ae15f337e6f5a0ee255.png)
+[Contexto 4](../../assets/originals/d50e88603ceb92d785aa4842c3c78cdf3d5bc602c71ec000a1c0be758f58523a.png)
+[Contexto 5](../../assets/originals/d46ae651cc367cb0e1296429aa7ac173b92d5532e28c996e8ecffa8d80e9fd04.png)
+[Contexto 6](../../assets/originals/7843f4e160b32ecdcf2d722021c4015ebad562894c2d500646ee13b013cb1c19.png)
+[Contexto 7](../../assets/originals/186c69644bc5de1b1259b3a0524a89c6d5dbf2b61c986380b395b096c2d46bb0.png)
+[Contexto 8](../../assets/originals/02c6da9c1d8434f9f04f21c854ccadf48542fc451756b64d68e877248bae0c9e.png)
+
