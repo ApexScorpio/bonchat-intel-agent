@@ -5779,3 +5779,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9338324c6d54ae3d4501fe9c4cd20352bae31b6073027101ca1009484d291fae.png)
 [Contexto 8](../../assets/originals/e44babfa3c1eac9a0e25548bb1ad7dd83326791d6890d7f34ab44cac62c5afe5.png)
 
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/3b21cfdce92190f8a675b8c18e2ed1258f1c8ca7b9819b2270e5758b4aa48718.png)
+
+```text
+SiriusBar, [2026.12.24 15:23]
+[ Foto ]
+
+Infinity, [2026.12.24 15:23]
+[ Foto ]
+
+TIMI, [2026.12.24 15:24]
+[ Foto ]
+
+TIMI, [2026.12.24 15:24]
+[ Foto ]
+
+TIMI, [2026.12.24 15:24]
+[ Foto ]
+
+TIMI, [2026.12.24 15:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/03e59b678cf5539d4d3d8b7a5f5598b76844a04d60e45162ba6472d0e1207f7d.png)
+[Contexto 2](../../assets/originals/4ea3b9dce7bba6505d09e14bca344e2f935c53758f46b781e84db8233c33760b.png)
+[Contexto 3](../../assets/originals/21401dd8ed752523d8fc5ae4bbcdbdb56f0a05264cba95474440f8a4c0a20f30.png)
+[Contexto 4](../../assets/originals/3dccecc04213ee93a30d1658e697be6447955849cc5cce0f41538a9d35749602.png)
+[Contexto 5](../../assets/originals/b23c5a1386fbc97c617cfb8257896b3c47635d91e17df8580d0170cbfcbb3ebc.png)
+[Contexto 6](../../assets/originals/e5f47d94ff26eb8968155e7d17c3b2d22ff97c64032cf775142acae1179486ac.png)
+[Contexto 7](../../assets/originals/94ed0f5b1ce49b7f04311ef6b83648bac24a4270aef46e4d210487b03404c4f5.png)
+[Contexto 8](../../assets/originals/3b21cfdce92190f8a675b8c18e2ed1258f1c8ca7b9819b2270e5758b4aa48718.png)
+
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/5430fe8115dc8d5cb3717cc60ff3be72044676b6c734144831fbcc0752f05cf9.png)
+
+```text
+Josi, [2026.12.24 15:21]
+[ Foto ]
+
+Josi, [2026.12.24 15:22]
+mais um levantamento realizado com sucesso.  Obrigado Timi !
+
+Infinity, [2026.12.24 15:23]
+[ Foto ]
+
+SiriusBar, [2026.12.24 15:23]
+[ Foto ]
+
+Infinity, [2026.12.24 15:23]
+[ Foto ]
+
+TIMI, [2026.12.24 15:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b21cfdce92190f8a675b8c18e2ed1258f1c8ca7b9819b2270e5758b4aa48718.png)
+[Contexto 2](../../assets/originals/0529324739fc523e88ecfbdffa1b8c71212740ecc9521dfd7905131696dcd317.png)
+[Contexto 3](../../assets/originals/866ade86e541bbf282fa5becd98ea1b58e18675a3080ad236eabbd37509a0f08.png)
+[Contexto 4](../../assets/originals/a370ae519a44d94e446aebd0aaaa4e3e6a9442d68f64125abe6625acb1a5301f.png)
+[Contexto 5](../../assets/originals/ddd08da4b571126510749dab018b89ab0b836a210993457c6eedea07584f975c.png)
+[Contexto 6](../../assets/originals/7416d8f3168d2516dcbcf5234cd315334cc02fcc6b10761b90651d05e4474852.png)
+[Contexto 7](../../assets/originals/969f5cb6923e8187d2c8a6a15a651b5200dd0fbbe86929c9f34562ec83c0574e.png)
+[Contexto 8](../../assets/originals/5430fe8115dc8d5cb3717cc60ff3be72044676b6c734144831fbcc0752f05cf9.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/287c581cec49c2f16d61706afdb8af3e8afe76aa483943500c46c829dfa48f76.png)
+
+```text
+TIMI, [2026.12.24 15:19]
+[ Vídeo ]
+
+TIMI, [2026.12.24 15:19]
+🎉🎉🎉A parceira Dulce, de Lisboa, organizou um jantar presencial de equipa e promoveu ativamente a TIMI.
+
+O jantar presencial não só fortalece os laços entre os membros e permite partilhar experiências, como também dá a mais amigos a oportunidade de conhecerem a TIMI cara a cara, esclarecerem dúvidas e criarem confiança.
+
+Esperamos que todos organizem ativamente atividades semelhantes, para unir a força da equipa através do intercâmbio e impulsionar em conjunto o desenvolvimento da equipa!
+
+Tiago Mariano, [2026.12.24 15:20]
+[ Foto ]
+
+cassama, [2026.12.24 15:20]
+boa tarde
+
+Antônio, [2026.12.24 15:21]
+[ Foto ]
+
+Antônio, [2026.12.24 15:21]
+Estou muito contente. Agradeço à TIMI os presentes de Natal. Já embrulhei os presentes e estou à espera que os meus amigos venham a minha casa recebê-los. É uma oportunidade de encontro muito valiosa. A TIMI é uma grande empresa: não só nos oferece presentes, como também nos permite reunir com os amigos👏❤️🙏
+
+Josi, [2026.12.24 15:21]
+[ Foto ]
+
+Josi, [2026.12.24 15:22]
+mais um levantamento realizado com sucesso.  Obrigado Timi !
+
+Infinity, [2026.12.24 15:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5430fe8115dc8d5cb3717cc60ff3be72044676b6c734144831fbcc0752f05cf9.png)
+[Contexto 2](../../assets/originals/4c627f715d1a83075695d0c737f02dd6a0e87c692ac6ebc08f879d0ea3858fe9.png)
+[Contexto 3](../../assets/originals/d219b2eddf87a1ef6fde9c87a2b206d51ac1637f4a6457bbd6a2080258745d25.png)
+[Contexto 4](../../assets/originals/95af7d56ad54b64bf3c2c5c6f210791402ae917816a63ed09ce0d00c7aabd0c6.png)
+[Contexto 5](../../assets/originals/8eaa739184a66b4a81cba5de105b665eb56bf18387152ce9517bb3fc6630ca1c.png)
+[Contexto 6](../../assets/originals/1fd4bf123393f04591fefe4ec24bbedbdfb9a63c0f3be17c3372efaeba21ca54.png)
+[Contexto 7](../../assets/originals/4d1d90ea391945d5eada3789bb4489f07cb990cf73267f40fdfeb3b694a37f7f.png)
+[Contexto 8](../../assets/originals/287c581cec49c2f16d61706afdb8af3e8afe76aa483943500c46c829dfa48f76.png)
+
