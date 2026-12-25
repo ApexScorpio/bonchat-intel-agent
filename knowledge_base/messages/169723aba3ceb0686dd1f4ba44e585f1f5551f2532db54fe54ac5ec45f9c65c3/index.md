@@ -6880,3 +6880,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/13268e99a73af6d989a5f70e91b891a57ebd321f38f7333c7719fb456bec32bc.png)
 [Contexto 8](../../assets/originals/602e9ffbe689925323d3d79a89e96bf1148d114432a37f3b2bc65e666ce32723.png)
 
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/a303c0f5d062d82d8e866c3afc20124918b9600be3693a987af90a719a98b1c0.png)
+
+```text
+Joana Victória💎, [2026.12.24 13:33]
+Excelente vídeo Raquel 😍 Obrigada pelo feedback e todos estaremos  de volta no dia 29 com o nosso rendimento .
+Boas festas 🎁 para todos os Parceiros TIMI 💎
+
+domingos, [2026.12.24 13:33]
+[ Vídeo ]
+
+TIMI, [2026.12.24 13:35]
+[ Vídeo ]
+
+TIMI, [2026.12.24 13:35]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Lillian, [2026.12.24 13:36]
+[ Vídeo ]
+
+Bismark, [2026.12.24 13:37]
+Ol
+
+Francisco, [2026.12.24 13:40]
+👏🏻👏🏻
+
+Yolanda, [2026.12.24 13:40]
+eu não entendo ontem e hoje todos a falar que não haveria código que não tinha bicicleta que não se podia fazer levantamento e de repente aparece uma reunião um número de codigo para alguns 
+hoje não e final de semana é não é feriado e muitos trabalham está a ter aqui um mal entendido 
+ou será que estou errada?
+deveria ter uma explicação lógica para isso.
+
+Silvia, [2026.12.24 13:41]
+[ Foto ]
+
+Silvia, [2026.12.24 13:41]
+[ Foto ]
+
+Silvia, [2026.12.24 13:41]
+[ Vídeo ]
+
+Demetrius, [2026.12.24 13:42]
+iphone 18
+
+Silvia, [2026.12.24 13:42]
+oferta de prendinhas
+
+PMoraes, [2026.12.24 13:43]
+Os códigos são de prêmios para resgatar. E os levantamentos são referentes ao dia de ontem Yolanda. No dia 29 tudo estará 100% novamente! Um excelente Natal
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/602e9ffbe689925323d3d79a89e96bf1148d114432a37f3b2bc65e666ce32723.png)
+[Contexto 2](../../assets/originals/5d1eec7e2652e64355dfd1d085e0a1a269cfe118f3a953fb0dcc9dd5667620c6.png)
+[Contexto 3](../../assets/originals/dcdaa3f0b8badcd9c448a9c752e56f045abdcb73c254730f8e1419e3c17ba21b.png)
+[Contexto 4](../../assets/originals/189812d31577894ea819ba743b73b3bc04fa62e88ea9b802c5e87a3ddebf1862.png)
+[Contexto 5](../../assets/originals/1d16929b448571e4938af96fc396e67eb36ca16436aa0ad5da1f2c1679da2df2.png)
+[Contexto 6](../../assets/originals/35f6d2af2eddc1865b7ff64158251e7a3956b0fac8c818513d253729b8c7c37a.png)
+[Contexto 7](../../assets/originals/8d2a219a765a49544bdb27050e6209ae7a1b9a07dbef7dba3e50c34f2fc143a3.png)
+[Contexto 8](../../assets/originals/57a946b283a2046cc7570e116bba2b887bd1d5720c905747f5bce45bc30708d4.png)
+[Contexto 9](../../assets/originals/445756dd6127c5741379a51f3088f9f4122056c9abc8cc94f543b772f49ca7bf.png)
+[Contexto 10](../../assets/originals/a303c0f5d062d82d8e866c3afc20124918b9600be3693a987af90a719a98b1c0.png)
+
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/f4b513d674d33f507f168d29f457e86df08032dd2c7079fbf50aa67cb3e0ccc4.png)
+
+```text
+TIMI, [2026.12.24 13:29]
+[ Foto ]
+
+TIMI, [2026.12.24 13:30]
+[ Foto ]
+
+TIMI, [2026.12.24 13:30]
+🎉 O Natal está a chegar e a TIMI incentiva todos os parceiros a participar ativamente na atividade de oferta de presentes festivos, enviando votos sinceros aos amigos.
+
+💝 Podem comunicar ao vosso gestor o vosso plano de oferta de presentes; após aprovação, podem comprar os presentes de Natal de acordo com o plano aprovado.
+
+🌟 Vamos transmitir cuidado com ações concretas e, ao mesmo tempo que reforçamos a amizade, dar a conhecer a mais amigos a cultura empresarial da TIMI!
+
+TIMI, [2026.12.24 13:31]
+[ Vídeo ]
+
+TIMI, [2026.12.24 13:31]
+🎉🎉🎉A parceira Dulce, de Lisboa, organizou um jantar presencial de equipa e promoveu ativamente a TIMI.
+
+O jantar presencial não só fortalece os laços entre os membros e permite partilhar experiências, como também dá a mais amigos a oportunidade de conhecerem a TIMI cara a cara, esclarecerem dúvidas e criarem confiança.
+
+Esperamos que todos organizem ativamente atividades semelhantes, para unir a força da equipa através do intercâmbio e impulsionar em conjunto o desenvolvimento da equipa!
+
+Joana Victória💎, [2026.12.24 13:33]
+Excelente vídeo Raquel 😍 Obrigada pelo feedback e todos estaremos  de volta no dia 29 com o nosso rendimento .
+Boas festas 🎁 para todos os Parceiros TIMI 💎
+
+domingos, [2026.12.24 13:33]
+[ Vídeo ]
+
+TIMI, [2026.12.24 13:35]
+[ Vídeo ]
+
+TIMI, [2026.12.24 13:35]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a303c0f5d062d82d8e866c3afc20124918b9600be3693a987af90a719a98b1c0.png)
+[Contexto 2](../../assets/originals/ca0de00f0e532164fa40fc7fdbb7b4b625d62557ac026ad0e6a96a1ffdc77aa7.png)
+[Contexto 3](../../assets/originals/7e699d6ce7a973e64be2388b674ca6eedd001cda0454f1865d1c2365ea5aaaea.png)
+[Contexto 4](../../assets/originals/afaf00e1500f510129edcf574afab9472e444e6389ef25db138a8e81d48ed3cf.png)
+[Contexto 5](../../assets/originals/f5d19b5894563557390bcd2bb7c60a5afa61f85728556774307edfe9589a34ee.png)
+[Contexto 6](../../assets/originals/2180026a5d2364b3e58f584d3cce774622c061be92d28658de8bba5b14398ebf.png)
+[Contexto 7](../../assets/originals/7122df630c245e1db19722ef250b3b617129cf0a13e1d91c8abe0f8208b6abc0.png)
+[Contexto 8](../../assets/originals/f4b513d674d33f507f168d29f457e86df08032dd2c7079fbf50aa67cb3e0ccc4.png)
+
