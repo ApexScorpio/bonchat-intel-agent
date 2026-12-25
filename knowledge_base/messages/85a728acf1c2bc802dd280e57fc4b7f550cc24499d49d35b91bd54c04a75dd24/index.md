@@ -8388,3 +8388,148 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/03230c198a0767284fef435215d2d549af4358181c949b8fbb616b24c642d700.png)
 [Contexto 9](../../assets/originals/9f075ccbddb598756b1c7a892fc67e780274161d920f44af6219726b81abc57a.png)
 
+## Bloco 146
+
+[Imagem de contexto](../../assets/originals/2421f7f870e6bcd9ef55d1202d280f4cb8cdbd14b4049b762d1b1d81a53f1ed5.png)
+
+```text
+TIMI, [2026.12.24 13:01]
+[ Foto ]
+
+TIMI, [2026.12.24 13:01]
+[ Foto ]
+
+TIMI, [2026.12.24 13:01]
+❤️Quer enviar uma mensagem de Boas Festas aos amigos que tem por perto? Cada parceiro pode preparar antecipadamente uma lista de amigos e solicitar ao seu gestor o custo dos presentes.
+
+💐 Depois da aprovação do gestor, pode comprar presentes de Natal para os amigos, sendo os custos suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Um presente transmite votos de Boas Festas; uma ação reforça a amizade.
+Vamos levar juntos o calor e o cuidado da TIMI a mais amigos! 🎁
+
+TIMI, [2026.12.24 13:01]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Jadhy, [2026.12.24 13:02]
+okay
+
+TIMI, [2026.12.24 13:02]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.24 13:02]
+Hoje trago uma notícia especial muito boa para todos! 🎉
+
+TIMI, [2026.12.24 13:02]
+Para agradecer a todos pelo apoio, confiança e acompanhamento contínuos à TIMI, e também para dar as boas-vindas ao Natal e ao próximo ano de 2027, a TIMI preparou especialmente para os parceiros novos e antigos um sorteio de Natal da TIMI cheio de surpresas.
+
+TIMI, [2026.12.24 13:02]
+Desta vez, não só preparámos ricos presentes de Natal, como também lançámos especialmente um mecanismo de recompensa de sorteio adicional para convidar novos parceiros a participar.
+
+TIMI, [2026.12.24 13:03]
+Ou seja:
+Mantém-se a recompensa original de comissão de recrutamento.
+Ao completar o recrutamento de parceiros designados, pode obter oportunidades de sorteio adicionais.
+
+TIMI, [2026.12.24 13:03]
+Convidar novos parceiros elegíveis para se juntarem também permite obter sorteios adicionais.
+
+TIMI, [2026.12.24 13:04]
+[ Foto ]
+
+TIMI, [2026.12.24 13:04]
+Ao participar no sorteio, tens a oportunidade de ganhar USDT, cupões, cartões de experiência de dispositivos T7 ou T8, iPhones e outros prémios surpresa!
+
+TIMI, [2026.12.24 13:04]
+Período do evento: 24 de dezembro de 2026 — 3 de janeiro de 2027
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f075ccbddb598756b1c7a892fc67e780274161d920f44af6219726b81abc57a.png)
+[Contexto 2](../../assets/originals/59d4002ee49daa30e9d33d83b1f50a18918e04e5ed9f4405f066768c3e6a358f.png)
+[Contexto 3](../../assets/originals/dd930c30415e4773a9e5ef8d7dd9bf5bea7a0be5812400b6736eb71da1f34c02.png)
+[Contexto 4](../../assets/originals/0910a606f8bf35fa546d49eb6e1055edae6005ad19f8546658d2e8e7a0c7de56.png)
+[Contexto 5](../../assets/originals/3acfd3b2b937cce5a3148a5878ed046278ba64d5ebcafe19270c51862acdd3f8.png)
+[Contexto 6](../../assets/originals/54bee1cf9194acf915d64eaa8f0c97b26fabc97c8772036edb4cab43a597ab60.png)
+[Contexto 7](../../assets/originals/696616eae1bdfb093f5acfa022e225c70391e5803120df0d292724cabc4a066a.png)
+[Contexto 8](../../assets/originals/2421f7f870e6bcd9ef55d1202d280f4cb8cdbd14b4049b762d1b1d81a53f1ed5.png)
+
+## Bloco 147
+
+[Imagem de contexto](../../assets/originals/9a5e876b0dee7e364e97451e232744aba16fc6d89fcbfee7342616095d938c36.png)
+
+```text
+TIMI, [2026.12.24 13:01]
+[ Foto ]
+
+TIMI, [2026.12.24 13:01]
+[ Foto ]
+
+TIMI, [2026.12.24 13:01]
+[ Foto ]
+
+TIMI, [2026.12.24 13:01]
+[ Foto ]
+
+TIMI, [2026.12.24 13:01]
+[ Foto ]
+
+TIMI, [2026.12.24 13:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/01de1da81994ac8b41485c62ea123f154aa22f9efe4210983901754ec536f665.png)
+[Contexto 2](../../assets/originals/da208e35b77b35a83257fe7e2c32bc090f823268ccec826a15fc6efe329fda9e.png)
+[Contexto 3](../../assets/originals/0a6de2bd6cd9f9046009a9793b195e4ce90cfa63d20fbea366e94e5b517c31c6.png)
+[Contexto 4](../../assets/originals/e8968a2abb152850884fd82b72861905850561b3fd1ccd80dce05492cdbec420.png)
+[Contexto 5](../../assets/originals/b9edfae8dc0d804680c97c6144cbd3507a954f539378d040b6e27557f355a92a.png)
+[Contexto 6](../../assets/originals/fc8fd75edf8a8bdf6a300cbe27e70c6b192e51f65198636b3f28cc59b586fb94.png)
+[Contexto 7](../../assets/originals/270c56397dcc742942ef96de48622478d8e4fae5e6a615e235820f76a0363711.png)
+[Contexto 8](../../assets/originals/9a5e876b0dee7e364e97451e232744aba16fc6d89fcbfee7342616095d938c36.png)
+
+## Bloco 148
+
+[Imagem de contexto](../../assets/originals/199b8f333233a8f401fca9caa8bbf451e839e416b06b30129739dedd8e7c2b81.png)
+
+```text
+Sol, [2026.12.24 12:58]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:58]
+mas o parceiro só entrou ontem a noticia fui dada ontem a noite. então claro que o parceiro novo ficou a pensar aqueles 5 dias que tenho num aparelho superior eu perco ou posso aproveitar depois de período de férias! 
+e só explicar com calma que depois de 29 tudo volta para o normal
+
+Celsius, [2026.12.24 12:58]
+Se houvesse um calendário das férias não teríamos essa dúvida. 🤧
+
+marie pierre, [2026.12.24 12:59]
+Bonjour à tous 👋
+Je vous souhaite de passer un très joyeux Noël 🎄🎁
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:59]
+era impossível eles ter isso já que é primeira vez que tiram num Ano e meio de actividade em Portugal. 
+De aqui para a frente certeza vão conversar e porém tudo em papel melhor é com aviso prévio
+
+TIMI, [2026.12.24 13:01]
+[ Foto ]
+
+TIMI, [2026.12.24 13:01]
+[ Foto ]
+
+TIMI, [2026.12.24 13:01]
+[ Foto ]
+
+TIMI, [2026.12.24 13:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9a5e876b0dee7e364e97451e232744aba16fc6d89fcbfee7342616095d938c36.png)
+[Contexto 2](../../assets/originals/b83e9dbc31822bccb222994e6f0a5a2ca2fdac7df1da9a930b5a540e7cc254af.png)
+[Contexto 3](../../assets/originals/ef3771b5b614372fcc85519ef456874a2466277acfd7daffbb0396b5a6aec2ad.png)
+[Contexto 4](../../assets/originals/e5dffb6f5c6a22b971b89743eca0d89086c0ba20a4139a5962e00d2d73818bc7.png)
+[Contexto 5](../../assets/originals/6149a2894a42beb5d9abb0f46c461a42a384865f842933ac20c025bca06a2a41.png)
+[Contexto 6](../../assets/originals/29eac66f00e6e0149e318eeb3f0745fc8fdf973b4ef9b6cc701482194cdc948a.png)
+[Contexto 7](../../assets/originals/ef8e034ad50c41fd5f00cace362b809378349f1a337156db74fa5ed1cb87d7e8.png)
+[Contexto 8](../../assets/originals/199b8f333233a8f401fca9caa8bbf451e839e416b06b30129739dedd8e7c2b81.png)
+
