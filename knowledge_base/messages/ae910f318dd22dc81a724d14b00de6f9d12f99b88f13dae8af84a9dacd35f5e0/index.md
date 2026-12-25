@@ -1168,3 +1168,164 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bcc6cd9e41b71f943fae32f4c94014fa5d60b26282c690e98c96984e006fd863.png)
 [Contexto 8](../../assets/originals/f459c32caf6ba200485fec48c0aedeeb46d8ca196ff3b8bb0ea5359d98ba416c.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/b29e58c4b1eb7da4c74e5d2931755c938beb7f5951e149c9ae8c2535c8fcf842.png)
+
+```text
+matpuodzius, [2026.12.24 11:10]
+[ Foto ]
+
+maria quintinhas, [2026.12.24 11:12]
+.
+
+Timóteo, [2026.12.24 11:14]
+Feliz Natal a todos
+
+Goncalves, [2026.12.24 11:21]
+[ Foto ]
+
+Goncalves, [2026.12.24 11:21]
+Prenda de Natal da Timi, 885 USDT com taxa de 25%, recebi na minha Chaminé 663,75 USDT, e já tenho 954 USDT acumulado para novo saque, e da Timi Mall vou receber para levantamento 2424 USDT com lucro de 624 USDT, dia 26 de Dezembro, Obrigado Timi, Obrigado Alexey por este Natal tão generoso e abençoado, financeiramente o melhor de sempre em negócios
+
+Bob, [2026.12.24 11:24]
+PASSO POR AQUI PARA DESEJAR UM FELIZ E SANTO NATAL A TODOS. DEUS NOS ABENÇOE A TODOS NÓS 🙏🙏🙏🙏🙏🙏
+
+Paula Ferreira, [2026.12.24 11:44]
+Muito engraçados para arranjar mos parceiros a TIMI está trabalhar. Mas para nós dar o código está fechada
+
+Pedro Morais, [2026.12.24 11:46]
+Excelente agente mal informada , espetacular mesmo !
+
+keliane, [2026.12.24 11:57]
+[ Foto ]
+
+Mazim, [2026.12.24 11:58]
+[ Foto ]
+
+joao Dakosta, [2026.12.24 11:59]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f459c32caf6ba200485fec48c0aedeeb46d8ca196ff3b8bb0ea5359d98ba416c.png)
+[Contexto 2](../../assets/originals/fe821a83aebe820158abe058c8b36d87e024972ff68d8b9d21bec430637163e5.png)
+[Contexto 3](../../assets/originals/b64d3281bd9523f4022c76cbd11907757172a97fd46156808bc4d2b07dc0bd52.png)
+[Contexto 4](../../assets/originals/73b34318dddb7e597f742d81812468c117db518964c1b5b342ce7de760dc71c5.png)
+[Contexto 5](../../assets/originals/c0833cdcaa18c8b8a6a9805c6e033af59a7a6e262ad2adcb8cdf0702603ac98e.png)
+[Contexto 6](../../assets/originals/9409a2702dce4a8501a86bdc451d97bad12510483c19257ee9c15ee8ba159bb6.png)
+[Contexto 7](../../assets/originals/c4d56a2e302d90bce5508e4f99bf48f09dcc068b824b4c68b01205d12459d2ab.png)
+[Contexto 8](../../assets/originals/b29e58c4b1eb7da4c74e5d2931755c938beb7f5951e149c9ae8c2535c8fcf842.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/aa9035f5dd5eb60f97d100b20e5997f1ee130fab6ce88f0bc58163a835271c74.png)
+
+```text
+Infante, [2026.12.24 10:21]
+[ Foto ]
+
+João Dias, [2026.12.24 10:45]
+[ Foto ]
+
+João Dias, [2026.12.24 10:45]
+Boas Festas a todos 😊
+
+Sónia Leal assistente, [2026.12.24 10:46]
+[ Foto ]
+
+FabioPires, [2026.12.24 10:59]
+Bom dia e bom Natal para todos!
+
+silva, [2026.12.24 11:01]
+Bom dia Ainda sem resposta?
+
+Quibela, [2026.12.24 11:05]
+[ Foto ]
+
+matpuodzius, [2026.12.24 11:10]
+[ Foto ]
+
+maria quintinhas, [2026.12.24 11:12]
+.
+
+Timóteo, [2026.12.24 11:14]
+Feliz Natal a todos
+
+Goncalves, [2026.12.24 11:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b29e58c4b1eb7da4c74e5d2931755c938beb7f5951e149c9ae8c2535c8fcf842.png)
+[Contexto 2](../../assets/originals/9226c160876034d6c3c67c890f39d0e057fba94a493a172b203d3a87d64c8b3d.png)
+[Contexto 3](../../assets/originals/b535f729d0bf861354005f58a3411b29165da92de84908585b2e1633a400d8ac.png)
+[Contexto 4](../../assets/originals/9ac7018aa4571dcc6e83b8c5e8c487a546934bd43b1256c9a1641e97fbfc140a.png)
+[Contexto 5](../../assets/originals/a48ed9beae9a7bff3d19b93c9c4112ea873b5f7b7abf29cc9bdccb9c1d7dd716.png)
+[Contexto 6](../../assets/originals/b6c1d743953490597418eaaaa9475aef5a39eccf718c94440f243093a24bc21b.png)
+[Contexto 7](../../assets/originals/e16f4c2f23657623b02fb5c1bc679b06c9ad72609361e9e529d88042187c1a0f.png)
+[Contexto 8](../../assets/originals/aa9035f5dd5eb60f97d100b20e5997f1ee130fab6ce88f0bc58163a835271c74.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/0e3fe40ce60b4b20c09a13f3a0e4388811281a941082dfbd3cd12ad564fed3f6.png)
+
+```text
+sirlene, [2026.12.24 09:53]
+[ Foto ]
+
+sirlene, [2026.12.24 09:53]
+[ Foto ]
+
+Amandinha, [2026.12.24 10:02]
+[ Foto ]
+
+Maria Moitinho, [2026.12.24 10:03]
+Bom dia lideres !!
+
+Celia, [2026.12.24 10:10]
+Olá a todos, sou a Célia.
+
+Hoje recrutei com sucesso o 5.º membro e subi a S Elite!
+
+Já recebi 300 USDT da recompensa do plano de crescimento S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, a recompensa de promoção de agente e a recompensa de equipa S Elite.
+
+💰 Total desta recompensa: 780 USDT!
+
+Obrigada ao meu convidador Branca e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Infante, [2026.12.24 10:21]
+Bom dia a todos!
+
+Meu nome é Luís Miguel, quero partilhar com todos mais um levantamento concluído e agradecer ao meu recrutador Hélder e ao meu Gestor Alexey por mais um rendimento. 
+Agradeço também a esta fantabolástica empresa Timi.
+Aproveito para desejar a todos um santo e feliz natal 
+
+Boas festas
+
+Infante, [2026.12.24 10:21]
+[ Foto ]
+
+João Dias, [2026.12.24 10:45]
+[ Foto ]
+
+João Dias, [2026.12.24 10:45]
+Boas Festas a todos 😊
+
+Sónia Leal assistente, [2026.12.24 10:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa9035f5dd5eb60f97d100b20e5997f1ee130fab6ce88f0bc58163a835271c74.png)
+[Contexto 2](../../assets/originals/56ca0096809e522744cc753d3f1a0cd8c4f5cecaead0bd311bef5f6305ac04de.png)
+[Contexto 3](../../assets/originals/22fb869dc806677850b9b936e9568ea98998fc090c8142363a9d807efb5fccb4.png)
+[Contexto 4](../../assets/originals/f09cb06c9e7975cb960fb67ad86148139029f9cff90f8f19e53917bf1407b98a.png)
+[Contexto 5](../../assets/originals/6ef01ae6b1f0c76b0062182518973be8d7582461e9487e978d62366afa4a5ab8.png)
+[Contexto 6](../../assets/originals/2ffbb6106de2c7d365089a6ee1d4a4d4c2a39f934086c96b732de8afef0bdfd9.png)
+[Contexto 7](../../assets/originals/58c3fe2808ccf5de4ccdecb819c1f8541439786851edce033ab6d823bee21b20.png)
+[Contexto 8](../../assets/originals/afa34728fbe3a6ba544f6e9ed2346ff7771a7f430e5bacc1912f48682c56dfe8.png)
+[Contexto 9](../../assets/originals/0e3fe40ce60b4b20c09a13f3a0e4388811281a941082dfbd3cd12ad564fed3f6.png)
+
