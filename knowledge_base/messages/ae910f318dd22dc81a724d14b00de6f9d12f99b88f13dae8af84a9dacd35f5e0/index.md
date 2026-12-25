@@ -115,3 +115,133 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bf6b986d3f579cbf4195e776e138fae75462ff8ec0018af69cdfdd8e067fe80f.png)
 [Contexto 8](../../assets/originals/7cec9bc2bb8ae32ad906346eef71afb64f13af5a603ecb8e1ff53273430a57e4.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/43c6a37fc8caab0d34f174bb02af2dc65a3659f42a8be20d25a45472ea65db4d.png)
+
+```text
+Semedo, [2026.12.24 23:10]
+[ Foto ]
+
+Semedo, [2026.12.24 23:10]
+[ Foto ]
+
+Joelma, [2026.12.24 23:15]
+[ Foto ]
+
+Joelma, [2026.12.24 23:15]
+[ Foto ]
+
+Joelma, [2026.12.24 23:15]
+[ Foto ]
+
+Joelma, [2026.12.24 23:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb1e0d2ad4ceed3c9077a3a8888708482b4f7dcb546a0e40eb952c3c4616694a.png)
+[Contexto 2](../../assets/originals/e8cc11767e2f031ca30216c7e05d1e75b11bfd154fbf81edaa2268ab8703fb83.png)
+[Contexto 3](../../assets/originals/2547ef2260f57413649bdadf7050b743f808cbde70c4e8df75a17496a833c0b2.png)
+[Contexto 4](../../assets/originals/7bc491eb334769df6c831841565ee8a3d258f5669e0291d0373d9b8319d385ad.png)
+[Contexto 5](../../assets/originals/8eea3101cf22da80c646ca67dba79ced9e1350a1725c4b5a7e68e68302e09931.png)
+[Contexto 6](../../assets/originals/489d4754ad96e474230075213196eb9cb57a57b124e031b3bda67d88d02c43ba.png)
+[Contexto 7](../../assets/originals/5cf85e69eea54d9d3916212397b83daa584525a14a67a412c008603bdf22154f.png)
+[Contexto 8](../../assets/originals/43c6a37fc8caab0d34f174bb02af2dc65a3659f42a8be20d25a45472ea65db4d.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/2fb3923514e9cdf117d7950612be30a5b8ffb3f390bbb5e2143a6a34ebca99d4.png)
+
+```text
+Macedo, [2026.12.24 22:49]
+[ Foto ]
+
+Macedo, [2026.12.24 22:49]
+[ Foto ]
+
+Paula, [2026.12.24 22:57]
+feliz natal para todos os Timis 🌲✨✨✨
+
+Semedo, [2026.12.24 23:10]
+[ Foto ]
+
+Semedo, [2026.12.24 23:10]
+[ Foto ]
+
+Semedo, [2026.12.24 23:10]
+[ Foto ]
+
+Joelma, [2026.12.24 23:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/43c6a37fc8caab0d34f174bb02af2dc65a3659f42a8be20d25a45472ea65db4d.png)
+[Contexto 2](../../assets/originals/0ca9762569125275b890ed0cbd3cce0c114031a4c1c42be58d778f067b9d5648.png)
+[Contexto 3](../../assets/originals/6ee50951dc2438418f39d6915a9731d591b15b808b049362fd8e618686a2c82a.png)
+[Contexto 4](../../assets/originals/e16c70445742471c69458520044cc5891f5bf0cb56c480cf137ed5fa2c51755a.png)
+[Contexto 5](../../assets/originals/886b4751ead50246557e3f01b9ea791610af5b72c14ed5c2d0be3ef242a132f9.png)
+[Contexto 6](../../assets/originals/43f6d88aebdafcb79a6bff837c49a38dcc170d8f6fb6039e73ae491bc40a263f.png)
+[Contexto 7](../../assets/originals/e6b15d7bb61ddd5f027d1e90b5f98ad81b600975dec44b8d0f339a6bb4a11317.png)
+[Contexto 8](../../assets/originals/2fb3923514e9cdf117d7950612be30a5b8ffb3f390bbb5e2143a6a34ebca99d4.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/98025d8f425e66f7e4c48519923f1252d7065f91c85774835d3d20a43aad9339.png)
+
+```text
+silva, [2026.12.24 22:05]
+feliz natal para todos
+
+Goncalves, [2026.12.24 22:08]
+[ Foto ]
+
+Goncalves, [2026.12.24 22:10]
+Olá a todos! 👋😊
+Sou o Nuno 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USDT
+💵 Recompensa do sorteio: 50 USDT
+
+O meu amigo recebeu um subsídio de 90 USDT pela compra do equipamento.
+
+Um agradecimento especial ao meu gestor Alexey e à TIMI pelo apoio e orientação que me deram 🙏❤️
+
+OtaciliaSilva, [2026.12.24 22:11]
+Feliz natal para toda família Timi 💚🤝
+
+TIMI, [2026.12.24 22:21]
+[ Vídeo ]
+
+TIMI, [2026.12.24 22:21]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+silva, [2026.12.24 22:37]
+parabéns
+
+Macedo, [2026.12.24 22:49]
+[ Foto ]
+
+Macedo, [2026.12.24 22:49]
+[ Foto ]
+
+Macedo, [2026.12.24 22:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f89242c95a0738de917a9c268a6cb344322337bba99088fc864b68a5b415b0db.png)
+[Contexto 2](../../assets/originals/3c611ea0b199eab9b09423caacbd5bdfb4783e8ca4e67d86eb8f07c4d0e4fad3.png)
+[Contexto 3](../../assets/originals/beaf57a7b35415fb6d567fdb770f2a8bdfa43cc82764ac8d91bc59c12fd567da.png)
+[Contexto 4](../../assets/originals/f81544a52401a27042967b52130f242f57db5bc553a77c5bf8b07aaa2a617411.png)
+[Contexto 5](../../assets/originals/a0f74a37b6ca1a8812ce4af5016e4ffdc6dd402cfe264c38113d5c0476e3d29c.png)
+[Contexto 6](../../assets/originals/e3eba3abfe58f6cb9575327ee72be8e6989bf3c1de1194584f81a7de28584304.png)
+[Contexto 7](../../assets/originals/3f9ddf386d985e3144437acbb66a6fdf2309b738dd4a7d5295322bec07f18b3d.png)
+[Contexto 8](../../assets/originals/98025d8f425e66f7e4c48519923f1252d7065f91c85774835d3d20a43aad9339.png)
+
