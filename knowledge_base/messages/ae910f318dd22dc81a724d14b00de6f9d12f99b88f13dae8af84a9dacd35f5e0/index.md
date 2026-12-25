@@ -888,3 +888,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3325b6704f2c79b0e167aeeccc1c3012133a04e7473baf92f34243d9901a5b40.png)
 [Contexto 8](../../assets/originals/1bbc493b9341c582a6dd90f186d3f23a953880e6e1a4d23b5f9094d4498dcfe7.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/88c0020c7eda5bb37e91818ba7596910ca5764a458b56d74dd3dca63b7147c30.png)
+
+```text
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Amandinha, [2026.12.24 13:55]
+[ Foto ]
+
+Amandinha, [2026.12.24 13:55]
+Mais um recebimento, Gratidão Timi, Gestor Alexey, toda a equipa . Feliz Natal a todos 🌲❤️🙏😊
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1bbc493b9341c582a6dd90f186d3f23a953880e6e1a4d23b5f9094d4498dcfe7.png)
+[Contexto 2](../../assets/originals/b2c56fb89b1832f1a1918e27eb4843818e2cb71373cd04edc185f1b06acc10f5.png)
+[Contexto 3](../../assets/originals/2b891cbcc8837fca3e0c75bcb5f014e42df5a39793f2722c80ba2b0c4cada6db.png)
+[Contexto 4](../../assets/originals/4e7a21a5b9d1db229eb5f16945600636461e2ae707adb6db207b699221722f80.png)
+[Contexto 5](../../assets/originals/0038b26ac29614b0ddadae2400aab98b08b32aba0e2e15b185fade768b1bc79f.png)
+[Contexto 6](../../assets/originals/6decd89df1f6de249d51dad96469edd93612a4a06e0673f00234141baed1befc.png)
+[Contexto 7](../../assets/originals/585848f3aa3df70bc4cc3b5c8e859f2f5516f79f7f015399fee955b23812f868.png)
+[Contexto 8](../../assets/originals/88c0020c7eda5bb37e91818ba7596910ca5764a458b56d74dd3dca63b7147c30.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/6632a35d40d08c70da1d28ea5528c6c10dbde258de6fd48c33975e79760f77bd.png)
+
+```text
+Nataliya Voroshylova, [2026.12.24 13:40]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.24 13:40]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.24 13:40]
+[ Foto ]
+
+TIMI, [2026.12.24 13:53]
+[ Vídeo ]
+
+TIMI, [2026.12.24 13:54]
+🎉🎉🎉Parabéns à Rosi pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+Nuno Rebelo, [2026.12.24 13:54]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/178b025d64de4d7b3a1332107529936dce9fda6f0430b21b800a0f818a6f518e.png)
+[Contexto 2](../../assets/originals/e8a953f90f56cb07746be2bc8e77259dc2ff7ba28062cefd79a1ad9e528f9374.png)
+[Contexto 3](../../assets/originals/c8a65da1b92e166e8dc09058b1b4a378000d55de236744d708ebf54b070a1ef0.png)
+[Contexto 4](../../assets/originals/ddc35e8c826380f106bbd4b679905dd4b26fe578ca2db8e45efab39ba6ef4084.png)
+[Contexto 5](../../assets/originals/0e8791f9d78bde2e13dfc454221072899274b430b70385ed98a4c3315af6607f.png)
+[Contexto 6](../../assets/originals/0da7192e55f2051cd6ff9b540ed3eac6cf9a9fa06939a9ac471647a309a2dc98.png)
+[Contexto 7](../../assets/originals/04aa33fd409b210b9e6be26866c117aa18fa3279b653c9facd46463e5a9ea06c.png)
+[Contexto 8](../../assets/originals/23261b6631d8268eb739d28cf592547a27a0a2e2ab0858afaff5e6161004f7ed.png)
+[Contexto 9](../../assets/originals/6632a35d40d08c70da1d28ea5528c6c10dbde258de6fd48c33975e79760f77bd.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/03d41a50b0a5e72e60d4ebb4b211a9535399cefdc8faa5db658564c5d1cd0564.png)
+
+```text
+PMoraes, [2026.12.24 13:24]
+[ Foto ]
+
+PMoraes, [2026.12.24 13:24]
+Como é bom poder presetear nossos amigos e parceiros! A TIMI MUDOU TUDO!
+
+PMoraes, [2026.12.24 13:24]
+Natal muito mais lindo com a TIMI
+
+PMoraes, [2026.12.24 13:24]
+Estes NATAL SERÁ ÉPICO!!!
+
+domingos, [2026.12.24 13:34]
+[ Vídeo ]
+
+TIMI, [2026.12.24 13:35]
+[ Vídeo ]
+
+TIMI, [2026.12.24 13:36]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+Nataliya Voroshylova, [2026.12.24 13:40]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.24 13:40]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.24 13:40]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.24 13:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6632a35d40d08c70da1d28ea5528c6c10dbde258de6fd48c33975e79760f77bd.png)
+[Contexto 2](../../assets/originals/2a2ad5615d2cc0f786926c5035d479167bf3531c94e1ac064eb62f12e4cbbd70.png)
+[Contexto 3](../../assets/originals/8b6af3a2599c7a3ce30d5c7ac774ba8f45b5ff1ff3d9435cf88df01938757198.png)
+[Contexto 4](../../assets/originals/cffab904f0ebbb9628e92d19158460eb4ef14acb357e13d3543a2905757aa01b.png)
+[Contexto 5](../../assets/originals/aba7df1da0e85d8c0e5aed28d7c3c8abecac9cbf6a987c3da587d1174a16c63e.png)
+[Contexto 6](../../assets/originals/2c7e2cd5b2af5786fad25bcddc6552845776eac2d54c89ae5d525eae240a76ef.png)
+[Contexto 7](../../assets/originals/c8797f4ea7d4bd665f8c687ec7b50400f42831d9728563a242df0c4d5c858fd5.png)
+[Contexto 8](../../assets/originals/03d41a50b0a5e72e60d4ebb4b211a9535399cefdc8faa5db658564c5d1cd0564.png)
+
