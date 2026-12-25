@@ -1,19 +1,26 @@
 {
-  "at": "2026-12-25T00:10:04.365639",
+  "at": "2026-12-25T00:10:22.746563",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-24",
   "collector_version": 6,
   "channels": {
     "Grupo de Recompensas por Objetivos 1": {
-      "complete": false,
-      "reason": "leitura nativa por lotes",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "0bc0043b402d737df55682344f5e010c7c161065fdbb916a83ca9b14a8df556d",
       "frames": 1,
-      "native_blocks": 1,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 16.172,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/0bc0043b402d737df55682344f5e010c7c161065fdbb916a83ca9b14a8df556d/index.md",
+      "remote_commit": "4d565c4faac0ed847a4d271012f53525be8e1cd4",
+      "native_message_copy_complete": true,
+      "normal_message_copy_complete": true
     },
     "TIMI PORTUGAL DREAM TEAM": {
       "complete": false,
@@ -59,7 +66,9 @@
   "complete": false,
   "review_status": "automatic_text_image_archive",
   "native_message_copy_complete": false,
-  "scans": [],
+  "scans": [
+    "0bc0043b402d737df55682344f5e010c7c161065fdbb916a83ca9b14a8df556d"
+  ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
   "performance": {
@@ -67,7 +76,7 @@
     "native_copy_seconds": 1.904,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 16.453,
+    "elapsed_seconds": 34.828,
     "native_batch_elapsed_seconds": 5.315,
     "native_batch_views": 1,
     "native_batch_messages": 2
@@ -2772,12 +2781,7 @@
       "channel": "TIMI PORTUGAL DREAM TEAM",
       "frames": 2,
       "captured_at": "2026-12-25T00:01:43.931968"
-    },
-    {
-      "scan_key": "0bc0043b402d737df55682344f5e010c7c161065fdbb916a83ca9b14a8df556d",
-      "channel": "Grupo de Recompensas por Objetivos 1",
-      "frames": 1,
-      "captured_at": "2026-12-25T00:09:55.294945"
     }
-  ]
+  ],
+  "latest_native_commit": "4d565c4faac0ed847a4d271012f53525be8e1cd4"
 }
