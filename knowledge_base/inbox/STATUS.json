@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T02:37:20.505918",
+  "at": "2026-12-25T02:37:59.620518",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-24",
@@ -166,7 +166,13 @@
       "frames": 1461,
       "native_blocks": 200,
       "native_error_count": 0,
-      "native_text_complete": false
+      "native_text_complete": false,
+      "draft_exported": true,
+      "native_published": true,
+      "archive": "knowledge_base/messages/85a728acf1c2bc802dd280e57fc4b7f550cc24499d49d35b91bd54c04a75dd24/index.md",
+      "remote_commit": "2e0b3e5865d351d1ed995d974417bd0c1b2fa1a2",
+      "native_message_copy_complete": false,
+      "normal_message_copy_complete": false
     }
   },
   "complete": false,
@@ -181,7 +187,8 @@
     "afb9fdb79a001ae5637ba48b5211b9c12d125df335c465a22002e6203c5d7a1d",
     "0c76eea09a684ef079502a4182a5c9cc84deb375c81d54e34593642cb7975980",
     "ae910f318dd22dc81a724d14b00de6f9d12f99b88f13dae8af84a9dacd35f5e0",
-    "859730971807cf329e52e5a4b28e0f8b38924740aebf037ccf2a865ec4806fae"
+    "859730971807cf329e52e5a4b28e0f8b38924740aebf037ccf2a865ec4806fae",
+    "85a728acf1c2bc802dd280e57fc4b7f550cc24499d49d35b91bd54c04a75dd24"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -190,7 +197,7 @@
     "native_copy_seconds": 757.409,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 8852.593,
+    "elapsed_seconds": 8891.703,
     "native_batch_elapsed_seconds": 7097.612,
     "native_batch_views": 2373,
     "native_batch_messages": 3540
@@ -2901,13 +2908,7 @@
       "channel": "TIMI--NO.08",
       "frames": 943,
       "captured_at": "2026-12-25T01:05:37.033408"
-    },
-    {
-      "scan_key": "85a728acf1c2bc802dd280e57fc4b7f550cc24499d49d35b91bd54c04a75dd24",
-      "channel": "TIMI--NO.08",
-      "frames": 1461,
-      "captured_at": "2026-12-25T01:05:37.033408"
     }
   ],
-  "latest_native_commit": "4c9d8777d91a1f5c09be4a35ae798ecbe68a8398"
+  "latest_native_commit": "2e0b3e5865d351d1ed995d974417bd0c1b2fa1a2"
 }
