@@ -1639,3 +1639,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bdf0fb3978a6c0e3e140b17fc14510badf2e128d139e16f5557fbc8187344a9c.png)
 [Contexto 8](../../assets/originals/5cecd78ac93d17882c84ddb79785033b9c769d98eaef1298dc2b03b5f0c0df6b.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/c79b330016007e7bdee250ad6034836807b3e07bb31baa66b22f10265cfae67a.png)
+
+```text
+Samuel P, [2026.12.24 19:53]
+[ Foto ]
+
+Julinha Mata, [2026.12.24 19:54]
+[ Foto ]
+
+Julinha Mata, [2026.12.24 19:55]
+[ Foto ]
+
+Julinha Mata, [2026.12.24 19:56]
+[ Foto ]
+
+Julinha Mata, [2026.12.24 19:56]
+[ Foto ]
+
+TIMI, [2026.12.24 19:56]
+[ Foto ]
+
+TIMI, [2026.12.24 19:56]
+🌹 Cada parceiro é um membro da equipa que merece ser valorizado.
+
+🎅 Nesta época festiva cheia de bênçãos, esperamos que todos contactem ativamente o gestor e solicitem os custos do presente de Natal, para oferecer aos amigos um presente caloroso.
+
+❤️ Vamos criar juntos um ambiente de equipa em que todos se preocupam uns com os outros e se apoiam mutuamente!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5cecd78ac93d17882c84ddb79785033b9c769d98eaef1298dc2b03b5f0c0df6b.png)
+[Contexto 2](../../assets/originals/c39bfe2b7e56d49b74e2411db7c6aff2e980b24ca8d07a07682e07b3f05b5f8d.png)
+[Contexto 3](../../assets/originals/e207e82ed9256ce09b5c3d89635251a39660c0889be7aa4978982b6338ba406a.png)
+[Contexto 4](../../assets/originals/101aea0c73d33ed990895605bcb2999eb52e364dc202515fbeb29c85a99526d4.png)
+[Contexto 5](../../assets/originals/5bb6af175a19f2e59c99de49127bb38d4116b421e02157a9f44c801d3dd3ab29.png)
+[Contexto 6](../../assets/originals/37367d1cb7443b113f14338276473dddbf7fa3d1450a17054ad42cb6d7283c02.png)
+[Contexto 7](../../assets/originals/b817885be7eda81bfcea6e69d849d9473874ca0739c4285fe818a9db4c6bdf4f.png)
+[Contexto 8](../../assets/originals/c79b330016007e7bdee250ad6034836807b3e07bb31baa66b22f10265cfae67a.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/bd815211b31aa22870a488af72c79785b34272a3c63f3f2d779b44ce8a63dd04.png)
+
+```text
+Ana, [2026.12.24 19:51]
+Bemvindos os novos membros que entram na minha equipa
+
+Ana, [2026.12.24 19:52]
+[ Foto ]
+
+paulo marques, [2026.12.24 19:52]
+A timi está de férias. Não há código 🤣
+
+Julinha Mata, [2026.12.24 19:53]
+[ Foto ]
+
+Samuel P, [2026.12.24 19:53]
+[ Foto ]
+
+Samuel P, [2026.12.24 19:53]
+[ Foto ]
+
+Julinha Mata, [2026.12.24 19:54]
+[ Foto ]
+
+Julinha Mata, [2026.12.24 19:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c79b330016007e7bdee250ad6034836807b3e07bb31baa66b22f10265cfae67a.png)
+[Contexto 2](../../assets/originals/23945444740b06e71d51f7343d11be11d6ab5dd0a96b5fbf77cb355deac28909.png)
+[Contexto 3](../../assets/originals/531946ff1cdab700ca63897cd925cd29be16c5865cf698152248ebb7a3215957.png)
+[Contexto 4](../../assets/originals/6b2d8d451e3c2bb316ccb2999ad32f4839c82ae1a46f07a20022dcc013d7b07f.png)
+[Contexto 5](../../assets/originals/3f22f42fb76ac1df58690532cbf4889795c04dd1bc53e7b5662258ae6b591ccc.png)
+[Contexto 6](../../assets/originals/095199dd4c441196ebcc30f7b300bd237000c67529ce19f94c576603b66b302c.png)
+[Contexto 7](../../assets/originals/3cb23b32d8d879038a70899bb11fa2bd07c85678d88166297d2932874165354b.png)
+[Contexto 8](../../assets/originals/bd815211b31aa22870a488af72c79785b34272a3c63f3f2d779b44ce8a63dd04.png)
+
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/f05c6a3bc486c74ec5fa5f9a45c56692b4b4f6f9a7645e8a3d9559daa65a5685.png)
+
+```text
+Rodolfo Guedes, [2026.12.24 19:46]
+Feliz natal a todos 🎄🎅
+
+Maia, [2026.12.24 19:46]
+[ Foto ]
+
+miranda, [2026.12.24 19:46]
+Desejo muitas🎁🎂🌹💸
+
+Maia, [2026.12.24 19:47]
+[ Vídeo ]
+
+Maia, [2026.12.24 19:48]
+Sou a Maia e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, cupão de 10% de desconto em equipamento
+📈 Recompensas acumuladas de hoje: 445 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Elisa, [2026.12.24 19:49]
+Feliz Natal a todos. 🎁🎁🎁🎁🎁
+
+Ana, [2026.12.24 19:51]
+[ Foto ]
+
+Ana, [2026.12.24 19:51]
+[ Foto ]
+
+Ana, [2026.12.24 19:51]
+Bemvindos os novos membros que entram na minha equipa
+
+Ana, [2026.12.24 19:52]
+[ Foto ]
+
+paulo marques, [2026.12.24 19:52]
+A timi está de férias. Não há código 🤣
+
+Julinha Mata, [2026.12.24 19:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bd815211b31aa22870a488af72c79785b34272a3c63f3f2d779b44ce8a63dd04.png)
+[Contexto 2](../../assets/originals/1c40fa1834034a30cbdc343046967fd479ef3a35c9afb1b81281fe0991aac61d.png)
+[Contexto 3](../../assets/originals/bc416f12a65c3ee72b5643fb4ff3965843fd54109955256fa9005e781f8df3ed.png)
+[Contexto 4](../../assets/originals/c7ae2fed5b89ae73c415bc10db3daac95c4157c6a4970e29548ca7107f63de1f.png)
+[Contexto 5](../../assets/originals/ece02100ce3180de75216b4e2215b7dc6861230310faa57c795a532ad3475abc.png)
+[Contexto 6](../../assets/originals/3bd4717740614a894ef3fe96e94f35208808e488a9b4b67fc6f2ac96102cdb9d.png)
+[Contexto 7](../../assets/originals/c611ee86b28864b85626d93978528c6c69f3ba42f87ff0ec978e1b462fd14faa.png)
+[Contexto 8](../../assets/originals/f05c6a3bc486c74ec5fa5f9a45c56692b4b4f6f9a7645e8a3d9559daa65a5685.png)
+
