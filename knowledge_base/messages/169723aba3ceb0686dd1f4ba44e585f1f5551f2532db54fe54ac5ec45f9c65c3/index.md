@@ -1071,3 +1071,181 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e5cfc8e833e4121c5df7a5da6d93fc8a7e30d545c37dc881e8bc52374808195c.png)
 [Contexto 8](../../assets/originals/9171837b0865cb44884a21675cf8c18dcffce7c5877e2f85171472336b084188.png)
 
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/96a123411a9a0f8af8d89ab318c1749cc511f537dadd20f00444a54c5d7752fb.png)
+
+```text
+Daniel, [2026.12.24 20:37]
+Olá a todos e feliz Natal. Sou um novo membro da TIMI. Hoje o meu amigo ofereceu-me um presente de Natal da TIMI e apresentou-me detalhadamente o projeto TIMI. Por isso, fiquei muito interessado no desenvolvimento do mercado da empresa em Portugal e optei por carregar 100 USDT para experimentar o equipamento T4 durante 3 dias.
+
+Ivo Lc, [2026.12.24 20:38]
+boa tarde e boas festas para todos...
+
+Alexandre, [2026.12.24 20:39]
+👏🏻👏🏻
+
+Alzira, [2026.12.24 20:40]
+[ Foto ]
+
+Alzira, [2026.12.24 20:40]
+Consegui contactar o gestor e ativar o período de experiência do meu equipamento T4.
+
+TIMI, [2026.12.24 20:41]
+[ Foto ]
+
+TIMI, [2026.12.24 20:41]
+🎉 O Natal está a chegar!
+Cada parceiro pode preparar antecipadamente a lista de amigos a quem pretende enviar votos de Boas Festas e solicitar ao gestor o custo dos presentes.
+
+💐 Depois da aprovação do gestor, pode comprar presentes de Natal para os amigos, sendo os custos suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Um presente transmite votos de Boas Festas; uma ação reforça a amizade entre todos.
+Vamos levar juntos o calor e o cuidado da TIMI a mais amigos! 💪🎄
+
+TIMI, [2026.12.24 20:43]
+[ Vídeo ]
+
+TIMI, [2026.12.24 20:43]
+🎉 Na verdade, promover a TIMI não exige necessariamente métodos complicados: um jantar e uma conversa sincera já são um bom começo para criar confiança.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, para fortalecer as amizades através da partilha e crescer em conjunto através do intercâmbio! 💪
+
+TIMI, [2026.12.24 20:48]
+[ Vídeo ]
+
+TIMI, [2026.12.24 20:48]
+🎉🎉🎉Parabéns ao Hernâni por ter ajudado o seu subordinado Artur a ser promovido a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 500 USDT pela formação de equipa de elite! 💰
+
+TIMI, [2026.12.24 20:51]
+[ Vídeo ]
+
+TIMI, [2026.12.24 20:51]
+🎊🎊🎊Parabéns ao Artur pela promoção a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 1000 USDT pela formação de equipa de elite! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9171837b0865cb44884a21675cf8c18dcffce7c5877e2f85171472336b084188.png)
+[Contexto 2](../../assets/originals/96ec6bed7df9e5399238a0d268c36dda1547eacba03d62ba3b12fa5f9bb9ec36.png)
+[Contexto 3](../../assets/originals/e202ce07799e35e1511cb1c598b5d9aeba3cffa222250bf6eb7a9223b9ad4168.png)
+[Contexto 4](../../assets/originals/2e8d79da9c3d40eae237e58372db2166f6c4e5e2eaa2a7aa1d8dee6c334c0422.png)
+[Contexto 5](../../assets/originals/7f024089532791c2a6274890c8ac0c783c6c67c9f687bf828fa790deb26c2d6d.png)
+[Contexto 6](../../assets/originals/1b4318fa9e2091e66a9f716d74bc7299dc20348a66cce15f6870c076b944bbe6.png)
+[Contexto 7](../../assets/originals/5852b4d0f5da9423b3bbcb14f83d2d08276b73254c2a18301904ba00787ae71b.png)
+[Contexto 8](../../assets/originals/96a123411a9a0f8af8d89ab318c1749cc511f537dadd20f00444a54c5d7752fb.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/95cad361a8b7dc22573edc396e989402ce9879e5ca2d220b4227b8d05d4aec12.png)
+
+```text
+Borges, [2026.12.24 20:32]
+Olá boa noite!
+Alguem tem o código de rodar da noite?
+
+Rui Couto, [2026.12.24 20:32]
+Sou o Rui e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+elizangela luz, [2026.12.24 20:32]
+Amigo hoje não tem código para rodar bicicleta
+
+Francisco, [2026.12.24 20:33]
+Só haverá no dia 29
+
+Francisco, [2026.12.24 20:33]
+[ Foto ]
+
+Natalia, [2026.12.24 20:36]
+ok. já percebeu
+
+Daniel, [2026.12.24 20:36]
+[ Foto ]
+
+Daniel, [2026.12.24 20:37]
+Olá a todos e feliz Natal. Sou um novo membro da TIMI. Hoje o meu amigo ofereceu-me um presente de Natal da TIMI e apresentou-me detalhadamente o projeto TIMI. Por isso, fiquei muito interessado no desenvolvimento do mercado da empresa em Portugal e optei por carregar 100 USDT para experimentar o equipamento T4 durante 3 dias.
+
+Ivo Lc, [2026.12.24 20:38]
+boa tarde e boas festas para todos...
+
+Alexandre, [2026.12.24 20:39]
+👏🏻👏🏻
+
+Alzira, [2026.12.24 20:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96a123411a9a0f8af8d89ab318c1749cc511f537dadd20f00444a54c5d7752fb.png)
+[Contexto 2](../../assets/originals/00cfd24dc8a2e7fed30176576f3c80dae3905d499b9961d206435c01f82dd04d.png)
+[Contexto 3](../../assets/originals/3db0b6105dd3820cef58290105ae59af61dfd0faff19e3f12820106c18b53259.png)
+[Contexto 4](../../assets/originals/76d5ece683abcf07ddd27ff7389a6480081cd5f69dab3151335fcc9d394c35d5.png)
+[Contexto 5](../../assets/originals/d9374898a31601038871bd471b74ea583f52aabf94d1269a2ee81fdd3bae84b7.png)
+[Contexto 6](../../assets/originals/a139fe02a7a21ea59a8d2479b4a83a24268e6034543a2054ca42bcd163d17945.png)
+[Contexto 7](../../assets/originals/e4af613ea8c60510ae37c2f5a19fa55ff0e3d3d5f1a1c0f9f2e4bc2ce232288c.png)
+[Contexto 8](../../assets/originals/95cad361a8b7dc22573edc396e989402ce9879e5ca2d220b4227b8d05d4aec12.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/ce2d1b77498f867b916146ba53e412d1b88c4c9b0a38ddef10a6a4928c3176fc.png)
+
+```text
+Jvieira Assistente, [2026.12.24 20:29]
+[ Foto ]
+
+Narciso, [2026.12.24 20:30]
+Mas a atividade só começou hoje
+
+Rui Couto, [2026.12.24 20:30]
+[ Foto ]
+
+Rui Couto, [2026.12.24 20:30]
+[ Foto ]
+
+Rui Couto, [2026.12.24 20:30]
+[ Foto ]
+
+Borges, [2026.12.24 20:32]
+Olá boa noite!
+Alguem tem o código de rodar da noite?
+
+Rui Couto, [2026.12.24 20:32]
+Sou o Rui e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+elizangela luz, [2026.12.24 20:32]
+Amigo hoje não tem código para rodar bicicleta
+
+Francisco, [2026.12.24 20:33]
+Só haverá no dia 29
+
+Francisco, [2026.12.24 20:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/95cad361a8b7dc22573edc396e989402ce9879e5ca2d220b4227b8d05d4aec12.png)
+[Contexto 2](../../assets/originals/0f91d45d1f5302d57cf8aba1abd6f0744d4d3032465784f5f89034759e07f016.png)
+[Contexto 3](../../assets/originals/2243c4cacab6d48988a3c9575549de573ec33bd4d81e9ec10e4be2c5105d151c.png)
+[Contexto 4](../../assets/originals/0ba8a9bca3f2e5a443586b2d460caa8f8d96ebffb4c092b14e9ae5ea5f5c657c.png)
+[Contexto 5](../../assets/originals/50d26056c84e4468944b25a20b232b0d6239240885335b098236a33c460015e7.png)
+[Contexto 6](../../assets/originals/43a8a4606e94bb7b625de967e5459a96456ad7e549cf3a82bf6272a99e57dfab.png)
+[Contexto 7](../../assets/originals/7d90261ebaa550c3c7b58fd21f731c20cb1983493008ce77cbf7bb957fe92344.png)
+[Contexto 8](../../assets/originals/ce2d1b77498f867b916146ba53e412d1b88c4c9b0a38ddef10a6a4928c3176fc.png)
+
