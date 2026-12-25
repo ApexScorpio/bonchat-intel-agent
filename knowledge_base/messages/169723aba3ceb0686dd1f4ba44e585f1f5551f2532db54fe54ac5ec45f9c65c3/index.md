@@ -4042,3 +4042,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e4616f23304c2bd26a39767214be72faaf81d017483947b9e1cb4161d98cdf1d.png)
 [Contexto 8](../../assets/originals/485642e70e987af2ba83c8f17f6745e7564ecca85b4e30b4733691719133f244.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/c50f6db90cd5e174a1af67172fbf57c7cc6b4123d5c8bad6f46bbca94258447b.png)
+
+```text
+Eunice, [2026.12.24 16:30]
+[ Foto ]
+
+Cristina, [2026.12.24 16:32]
+https://www.youtube.com/live/AhCi-FsoQa8?is=K9-WQ6WkyRLojBbu
+
+Suzana Alcantara, [2026.12.24 16:34]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.24 16:34]
+[ Foto ]
+
+Suzana Alcantara, [2026.12.24 16:35]
+Obrigado ao TIMI e obrigado ao meu gerente
+
+ss, [2026.12.24 16:36]
+[ Foto ]
+
+maria quintinhas, [2026.12.24 16:36]
+boa tarde a motas não  andam des do dia 24 au dia 28
+
+ss, [2026.12.24 16:37]
+[ Vídeo ]
+
+ss, [2026.12.24 16:37]
+Sou a SS e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: iPhone 18, 200 USDT, 20 USDT
+
+📈 Recompensas acumuladas de hoje: 625 USDT
+
+Um agradecimento especial ao meu gestor Alexey e à empresa TIMI pelo apoio e orientação 🙏
+
+Costa, [2026.12.24 16:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/485642e70e987af2ba83c8f17f6745e7564ecca85b4e30b4733691719133f244.png)
+[Contexto 2](../../assets/originals/eb340d892dce4a8f45045836f17896ca6bec6982e1a145177c9c5a4bd1e4f371.png)
+[Contexto 3](../../assets/originals/d402414e3b3f66371697c4258a2036d7e37d4efd18bd45ea51920cae2f9ec3ae.png)
+[Contexto 4](../../assets/originals/2faec8343213560afb4206d0bf40c576069cb1192846c276f1991538c962f685.png)
+[Contexto 5](../../assets/originals/1b1f5b49591fca5b4057add22fe754f535359ba82ff4164e42b6185dd9c16982.png)
+[Contexto 6](../../assets/originals/cb38723a0233a741aeb2628ab45c72bcc45cc89fcf52101d96a50446cce8b14a.png)
+[Contexto 7](../../assets/originals/117fd7992902bc019c3eb2d7f1064b1d9421c3363ee7c05935eabdb094ff067e.png)
+[Contexto 8](../../assets/originals/c50f6db90cd5e174a1af67172fbf57c7cc6b4123d5c8bad6f46bbca94258447b.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/36dcaa67d47276088e1c049f462b7adcfd15e35db1e76f0ec2bdc318a2405f18.png)
+
+```text
+TIMI, [2026.12.24 16:27]
+[ Foto ]
+
+TIMI, [2026.12.24 16:27]
+[ Foto ]
+
+TIMI, [2026.12.24 16:27]
+[ Foto ]
+
+TIMI, [2026.12.24 16:27]
+🎄 Um feriado verdadeiramente significativo não é apenas ser feliz sozinho, mas também fazer com que as pessoas à nossa volta sintam felicidade.
+
+🎁 Os parceiros podem contactar ativamente o gestor para se informarem sobre o pedido dos custos do presente de Natal e preparar uma surpresa para os amigos.
+
+❤️ Vamos transmitir cuidado com ações concretas, para que mais pessoas sintam o companheirismo e o calor da equipa TIMI!
+
+Francisca, [2026.12.24 16:27]
+feliz Natal para todos que essa passagem de ano nós tragam muitas prosperidade
+
+Ivoneide, [2026.12.24 16:28]
+Alexei  mande uma mensagem  no seu pv
+
+Eunice, [2026.12.24 16:30]
+[ Foto ]
+
+Cristina, [2026.12.24 16:32]
+https://www.youtube.com/live/AhCi-FsoQa8?is=K9-WQ6WkyRLojBbu
+
+Suzana Alcantara, [2026.12.24 16:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c50f6db90cd5e174a1af67172fbf57c7cc6b4123d5c8bad6f46bbca94258447b.png)
+[Contexto 2](../../assets/originals/a99b9620635b4369ff18b5e8b479094c9b4d74bf357d2edba4c8353359723dfd.png)
+[Contexto 3](../../assets/originals/232dd95f872bda872706bd75fa98d13ec9a4cce69dbb3adca266c4e0a18b206b.png)
+[Contexto 4](../../assets/originals/d8ecf33e614358ad1cf97352757b4d6d9842d688954b19c31d633c30b9903c07.png)
+[Contexto 5](../../assets/originals/e02ce76cb0444545b3e4f4fd99ac9cff3c702a611b77aac61442f8a95fc2e98b.png)
+[Contexto 6](../../assets/originals/281b7c8283c4ed5f92ba9c0488e40299bf9c9cfa2eea9718496928c7d3caad91.png)
+[Contexto 7](../../assets/originals/93caa7063184a22993db87281f69a237879f5b10200c7557909e4c1d0c86e40f.png)
+[Contexto 8](../../assets/originals/36dcaa67d47276088e1c049f462b7adcfd15e35db1e76f0ec2bdc318a2405f18.png)
+
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/1c9513ff1f4fa37a2499659f2ce2333ebe20e1f39c08df1f79a2d48026332b2a.png)
+
+```text
+RBP, [2026.12.24 16:25]
+Reunião Timi | 23 de dezembro de 2026
+Diretor-geral: Jonathan
+
+A reunião desta quarta-feira, dia 23 de dezembro, trouxe várias novidades e iniciativas da Timi para esta época natalícia e para o novo ano.
+
+* Cartão VIP Timi Mall: abertura de 4.000 novas vagas, com benefícios exclusivos, incluindo dois anos de utilização gratuita de bicicletas, 50% de desconto em equipamentos nas lojas parceiras e possibilidade de conversão do cartão em dinheiro após um ano de cooperação.
+* Natal solidário: a empresa incentiva todos os parceiros a oferecerem presentes a familiares, amigos e outras pessoas, com as despesas reembolsadas pela Timi, mediante confirmação das condições.
+* Campanha T4: regresso da experiência de três dias, com um carregamento de 100 dólares e um rendimento anunciado de 90 dólares.
+* Novidades Timi Mall: distribuição de caixas de presentes de Natal aos agentes elegíveis e chegada prevista de novos produtos, incluindo caramelos de leite, por volta de 20 de janeiro de 2027.
+* Sorteio de Natal: abertura do último sorteio de 2026, com prémios para os parceiros.
+* Reconhecimento dos agentes: no final do mês serão anunciados os prémios anuais de melhor agente, melhor equipa e melhor proatividade.
+
+Foi também anunciado que, no final do mês, serão apresentados os planos de mercado e de recompensas para 2027.
+
+Mensagem final: união, gratidão, partilha e crescimento. A Timi pretende continuar a evoluir, conquistar novos parceiros e criar oportunidades, levando o seu nome cada vez mais longe.
+
+Alexandre, [2026.12.24 16:26]
+Meu Deus o Leandro tem mesmo muita sorte ganhou o telemóvel iPhone 18 👏🏻👏🏻
+
+TIMI, [2026.12.24 16:27]
+[ Foto ]
+
+TIMI, [2026.12.24 16:27]
+[ Foto ]
+
+TIMI, [2026.12.24 16:27]
+[ Foto ]
+
+TIMI, [2026.12.24 16:27]
+[ Foto ]
+
+TIMI, [2026.12.24 16:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36dcaa67d47276088e1c049f462b7adcfd15e35db1e76f0ec2bdc318a2405f18.png)
+[Contexto 2](../../assets/originals/71322aafdb6ca9fccc6b35f419e3cbb3f8d4713984b826bea5c3577825e87320.png)
+[Contexto 3](../../assets/originals/8749772c0e090232dae309dd1397c58289f68e60f22df7bef4ca9c097c514a1f.png)
+[Contexto 4](../../assets/originals/ce721aea67d61b3f645d05fa766870aba45a895dda28fc2c8e9fb077f3aed873.png)
+[Contexto 5](../../assets/originals/cf2b391cb9eb98bffdf379aaaa1bcf1b063b5ff255f750380b487d38365c2569.png)
+[Contexto 6](../../assets/originals/bdaf49ba81a170236dd793423000760244eeb3f8494a5651f1a7935fa7e8a06b.png)
+[Contexto 7](../../assets/originals/4dc13f1a61b6115e40b9f06dc4a5576de22ce5611814f157ca907059e61e9f3d.png)
+[Contexto 8](../../assets/originals/1c9513ff1f4fa37a2499659f2ce2333ebe20e1f39c08df1f79a2d48026332b2a.png)
+
