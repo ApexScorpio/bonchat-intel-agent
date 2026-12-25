@@ -7147,3 +7147,146 @@ Narciso, [2026.12.24 13:26]
 Capturas adicionais deste lote:
 [Contexto 1](../../assets/originals/736e241f33b80e6d86bf66688a685d169cb1ff52809fdffe9e343971485680c4.png)
 
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/3a69d5e81ff2d7773176dc9ceb36c452db30c1b537e957096028c022b7c2374e.png)
+
+```text
+PMoraes, [2026.12.24 13:24]
+Estes NATAL SERÁ ÉPICO!!!
+
+Geovanna, [2026.12.24 13:25]
+[ Foto ]
+
+Ana, [2026.12.24 13:25]
+[ Foto ]
+
+Ana, [2026.12.24 13:25]
+[ Foto ]
+
+Geovanna, [2026.12.24 13:25]
+Feliz natal pra todos! 🙏🏻
+
+Ana, [2026.12.24 13:25]
+[ Foto ]
+
+Narciso, [2026.12.24 13:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/736e241f33b80e6d86bf66688a685d169cb1ff52809fdffe9e343971485680c4.png)
+[Contexto 2](../../assets/originals/6281218036b6e0535a94944b77bc4a56ef51f234bf55cc9566894de6fc8ce5e5.png)
+[Contexto 3](../../assets/originals/c0f846c82c3ad872bdb8dbc56fc3b4e17d731bd75dd690ec18c55e5c83ba1517.png)
+[Contexto 4](../../assets/originals/58a9a14f2f679bfa3754406db70878abaa17ab494dd533f1572b6a3a73a9ab73.png)
+[Contexto 5](../../assets/originals/155bc991df862e60e312f900cbf901509158379cab6ad06568c81466f0ce5078.png)
+[Contexto 6](../../assets/originals/76c83427ce00a1fd9c4b5932029c1621aa133f352a7f7241cb182cdcd8a0c55d.png)
+[Contexto 7](../../assets/originals/0a1f2fee58d7df4b7060ce6926664a7c5e7a4b6160f07f5f7eab6ad04d919b3f.png)
+[Contexto 8](../../assets/originals/3a69d5e81ff2d7773176dc9ceb36c452db30c1b537e957096028c022b7c2374e.png)
+
+## Bloco 132
+
+[Imagem de contexto](../../assets/originals/9361b9a472603ad88a6e0cb75719cbea6182cdb3dd248f85279d6fe5ac2a062a.png)
+
+```text
+TIMI, [2026.12.24 13:21]
+🎉 Para dar as boas-vindas ao Natal, a TIMI incentiva cada parceiro a preparar um presente de Natal cheio de carinho para os amigos à sua volta.
+
+🎁 Todos podem organizar antecipadamente a lista de amigos e solicitar ao seu gestor os custos do presente. Após aprovação, os custos relevantes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Vamos juntos transmitir a alegria do Natal e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+juhh, [2026.12.24 13:22]
+hoje nao ha codigo
+
+Junior Almeida, [2026.12.24 13:23]
+Muita gente não acompanha o grupo! Pessoal os códigos de bicicletas só retornarão dia 29
+
+Junior Almeida, [2026.12.24 13:23]
+Não tem hoje nem amanhã
+
+Neydynha, [2026.12.24 13:24]
+Olá! Um feliz Natal a todos !
+
+Dino Silva, [2026.12.24 13:24]
+[ Foto ]
+
+PMoraes, [2026.12.24 13:24]
+[ Foto ]
+
+PMoraes, [2026.12.24 13:24]
+Natal muito mais lindo com a TIMI
+
+PMoraes, [2026.12.24 13:24]
+Como é bom poder presetear nossos amigos e parceiros! A TIMI MUDOU TUDO!
+
+PMoraes, [2026.12.24 13:24]
+Estes NATAL SERÁ ÉPICO!!!
+
+Geovanna, [2026.12.24 13:25]
+[ Foto ]
+
+Ana, [2026.12.24 13:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3a69d5e81ff2d7773176dc9ceb36c452db30c1b537e957096028c022b7c2374e.png)
+[Contexto 2](../../assets/originals/95d6f6b66784ded45cab33e7cf1dbdfee61e71ef32fc01cb41d4f349b8bb16e2.png)
+[Contexto 3](../../assets/originals/553f5a30fa92b45d82427bee2df268698398dccd57e53c16942e719347c4ff69.png)
+[Contexto 4](../../assets/originals/31ff1558121aeb62dc136cb89253963549c5a6ec4b6c65687cf3fa408ba62f14.png)
+[Contexto 5](../../assets/originals/d4ce904b49440c8b67b8a639758524bff63f20fb4fea7129b6f3778bf5d756ef.png)
+[Contexto 6](../../assets/originals/83cfe61d9bcb4ee0562c21813162a538be1cacfe4b47b19760fb4594099638a2.png)
+[Contexto 7](../../assets/originals/ba2b9bec29c6a365ff3e44e45b77305bda0a4a96e30ba3184bddfb91314c1c2e.png)
+[Contexto 8](../../assets/originals/9361b9a472603ad88a6e0cb75719cbea6182cdb3dd248f85279d6fe5ac2a062a.png)
+
+## Bloco 133
+
+[Imagem de contexto](../../assets/originals/260a7579e23396dc67b8a566f2ff92490dcacb9feb4337922a76fd800991c580.png)
+
+```text
+TIMI, [2026.12.24 13:21]
+[ Foto ]
+
+TIMI, [2026.12.24 13:21]
+[ Foto ]
+
+TIMI, [2026.12.24 13:21]
+[ Foto ]
+
+TIMI, [2026.12.24 13:21]
+[ Foto ]
+
+TIMI, [2026.12.24 13:21]
+🎉 Para dar as boas-vindas ao Natal, a TIMI incentiva cada parceiro a preparar um presente de Natal cheio de carinho para os amigos à sua volta.
+
+🎁 Todos podem organizar antecipadamente a lista de amigos e solicitar ao seu gestor os custos do presente. Após aprovação, os custos relevantes serão suportados pelo gestor de acordo com o plano aprovado.
+
+🌟 Vamos juntos transmitir a alegria do Natal e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+juhh, [2026.12.24 13:22]
+hoje nao ha codigo
+
+Junior Almeida, [2026.12.24 13:23]
+Muita gente não acompanha o grupo! Pessoal os códigos de bicicletas só retornarão dia 29
+
+Junior Almeida, [2026.12.24 13:23]
+Não tem hoje nem amanhã
+
+Neydynha, [2026.12.24 13:24]
+Olá! Um feliz Natal a todos !
+
+Dino Silva, [2026.12.24 13:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9361b9a472603ad88a6e0cb75719cbea6182cdb3dd248f85279d6fe5ac2a062a.png)
+[Contexto 2](../../assets/originals/3c2d828043a3808e97e8db9650f0d01912384ec104dc5dddec6aabcb1242752e.png)
+[Contexto 3](../../assets/originals/42ce9e392e8718195c9cabb1dbf1e0805ae071c4609cc19d6ce1780ce68bbc24.png)
+[Contexto 4](../../assets/originals/880d11ebb9b4216fd8844b9d610859d35d5bedda9afbe0fc3e1d8dd81fd4612b.png)
+[Contexto 5](../../assets/originals/d3c88d0cbbc0462f0becfeee0333a1c92e62a6d0f32e169bfc45b3607f255735.png)
+[Contexto 6](../../assets/originals/b220311fd8e9e3bc8aff04e58a8091faa3821a242c9bfd277171cf5f7ca15801.png)
+[Contexto 7](../../assets/originals/255df6f605471edcd13ea828fe5d0d3feb1fb9ba8aca6463f5c618d3391892ac.png)
+[Contexto 8](../../assets/originals/260a7579e23396dc67b8a566f2ff92490dcacb9feb4337922a76fd800991c580.png)
+
