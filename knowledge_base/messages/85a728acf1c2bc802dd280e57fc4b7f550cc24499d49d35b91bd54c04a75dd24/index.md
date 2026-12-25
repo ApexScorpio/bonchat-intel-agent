@@ -10770,3 +10770,193 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9cd3eadbe6a658c2d14a4d7e4258b99a331864dab5c363d5a389da1858b29427.png)
 [Contexto 8](../../assets/originals/d101848205f5aeedcd262b7b735917f480a3d821a93473e8d23836f2b0625780.png)
 
+## Bloco 185
+
+[Imagem de contexto](../../assets/originals/6f69b12b4fc8c94e006d72d30daafe57be5069c3bb5af9246da828e20d1684bc.png)
+
+```text
+TIMI, [2026.12.24 11:14]
+🎄 TIMI｜Sorteio de Natal 🎁
+
+🎉Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento habitual, pode ainda obter oportunidades extra de sorteio!
+
+Ao recrutar um equipamento T3, recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T4, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T5, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 2 oportunidades de sorteio;
+
+Período da atividade: de 24 de dezembro a 3 de janeiro.
+
+Esperamos ver mais parceiros a receber os presentes que desejam.
+
+Iulian ghet, [2026.12.24 11:14]
+[ Foto ]
+
+dania maia, [2026.12.24 11:14]
+É código ?
+
+Maria Esteves, [2026.12.24 11:14]
+[ Foto ]
+
+Simone Duarte, [2026.12.24 11:14]
+Feliz natal a todos
+
+Cardoso, [2026.12.24 11:14]
+[ Foto ]
+
+André V, [2026.12.24 11:14]
+feliz natal
+
+MayaCesar, [2026.12.24 11:14]
+feliz natal
+
+Cardoso, [2026.12.24 11:15]
+Hoje dia 25 e dia 28 é dia de folga da empresa
+
+Debora, [2026.12.24 11:15]
+Feliz natal
+
+Lu, [2026.12.24 11:15]
+Feliz natal família TIMI 🙏🏻
+
+Maria Esteves, [2026.12.24 11:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d101848205f5aeedcd262b7b735917f480a3d821a93473e8d23836f2b0625780.png)
+[Contexto 2](../../assets/originals/2979eeb6b552ed2c04485ed2803440e8ab787ac342c321a02c7a4eefda80e41f.png)
+[Contexto 3](../../assets/originals/f2d40ce7a31ae165c2ebb4eea41ba3e5e4c05a6c6d74e69d7cc183d8aa25dee4.png)
+[Contexto 4](../../assets/originals/29fa9151c038afaf6447bf05fdddcc7d2ec78aa79d4d632a6b48b94cd9a8e004.png)
+[Contexto 5](../../assets/originals/10552f26fbbad226562aaa2716a7f9de4a45bc97b48de198cbb969a852e090c1.png)
+[Contexto 6](../../assets/originals/5304943b8d9a1495dc1df1ce9a68507728853bb5cb08dbb693718fb5aa6a62a7.png)
+[Contexto 7](../../assets/originals/1305e57c072aa3f5e307e8e8606e7d35c1d572e8fe88fd92ba1bfd33d4f3acca.png)
+[Contexto 8](../../assets/originals/6f69b12b4fc8c94e006d72d30daafe57be5069c3bb5af9246da828e20d1684bc.png)
+
+## Bloco 186
+
+[Imagem de contexto](../../assets/originals/caa07f95b4276213c0f38e40de7287f137ec7a5945e251a1e1e1c261c7d5b602.png)
+
+```text
+Macedo, [2026.12.24 11:13]
+[ Foto ]
+
+jefferson neves, [2026.12.24 11:13]
+Feliz natal TIMI!
+
+Iulian ghet, [2026.12.24 11:13]
+[ Foto ]
+
+TIMI, [2026.12.24 11:14]
+[ Foto ]
+
+Olga, [2026.12.24 11:14]
+Feliz Natal
+
+TIMI, [2026.12.24 11:14]
+🎄 TIMI｜Sorteio de Natal 🎁
+
+🎉Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento habitual, pode ainda obter oportunidades extra de sorteio!
+
+Ao recrutar um equipamento T3, recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T4, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 1 oportunidade de sorteio;
+Ao recrutar um equipamento T5, recebe 3 oportunidades de sorteio;
+O novo amigo recebe 2 oportunidades de sorteio;
+
+Período da atividade: de 24 de dezembro a 3 de janeiro.
+
+Esperamos ver mais parceiros a receber os presentes que desejam.
+
+Iulian ghet, [2026.12.24 11:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f69b12b4fc8c94e006d72d30daafe57be5069c3bb5af9246da828e20d1684bc.png)
+[Contexto 2](../../assets/originals/62a7dd671e864372ebfaa1cb0e62062a86253b05404271bedca53c410c4d3dc2.png)
+[Contexto 3](../../assets/originals/eddb4ce230e6d79df2d749aa6fa1707abfb2a6dc39ce87a4eb61884cffed0ce6.png)
+[Contexto 4](../../assets/originals/9db91e9e1f08187a38b8bb86b1584857d6062361de45ac3f323f146f2d85bd31.png)
+[Contexto 5](../../assets/originals/f839160033597f7b5d747f8cf2095ff653976359863f755797dc17e11c91db53.png)
+[Contexto 6](../../assets/originals/ac9b7f158600ca8532b3cf5cba477685dde8f7140bf6e18217d95cd5a1240b45.png)
+[Contexto 7](../../assets/originals/0efc3cb530d2758287040aeb56868cec3efc159da10e6e12600de7c278fe6c1a.png)
+[Contexto 8](../../assets/originals/caa07f95b4276213c0f38e40de7287f137ec7a5945e251a1e1e1c261c7d5b602.png)
+
+## Bloco 187
+
+[Imagem de contexto](../../assets/originals/ba9f39d5a4476442cd136b9303c72d94bf0c1205e0904cf1d4df1b2d21b3c5ae.png)
+
+```text
+R M M B, [2026.12.24 11:11]
+há quanto tempo sabes isto? só soubeste ontem também quando o Jonathan enviou essa imagem na reunião... então não venhas dizer que eu não estive na reunião quando adiei coisas para conseguir estar presente
+
+Narciso, [2026.12.24 11:11]
+Se estiveste na reunião porque é que dizes algo tão ignorante o Jonathan não avisou ontem à noite
+
+pedro, [2026.12.24 11:11]
+Diz que as actividades de marketing e negocio continuam a funcionar normalmente Devia hacer código ja que é o normal
+
+Bruna Marques, [2026.12.24 11:11]
+O código
+
+taisa, [2026.12.24 11:11]
+[ Foto ]
+
+Lima, [2026.12.24 11:12]
+O código companheiros.
+
+Mariama, [2026.12.24 11:13]
+Feliz natal 🎄
+
+Ale, [2026.12.24 11:13]
+Eu entendo a questão dos códigos, mas é somente um código, hj é véspera de Natal, acredito que deveria ter código, tomara que no ano novo não coloque uma nova regra, pq até o momento só vi aviso sobre o Natal
+
+Narciso, [2026.12.24 11:13]
+Então porque é que dizes que não houve aviso
+
+Wilson, [2026.12.24 11:13]
+Feliz natal para todos!
+
+RRego, [2026.12.24 11:13]
+Feliz Natal para todos.
+
+JÚLIO TIMI, [2026.12.24 11:13]
+Acalmem pessoal, hoje é Natal e o dia está maravilhoso, vocês precisam de muita luz no coração.
+Sobre o faturamento do equipamento nosso diretor geral passou ontem muito bem claro na reunião
+
+Juvenil, [2026.12.24 11:13]
+verdade está falando que as atividades continua tudo normal então teria que ter o código sim
+
+R M M B, [2026.12.24 11:13]
+onde é que eu disse alguma coisa ignorante? acho que não estamos a falar a mesma língua
+
+pedrini, [2026.12.24 11:13]
+feliz natal
+
+Timóteo, [2026.12.24 11:13]
+Feliz Natal a todos
+
+ARL &ALA&JP, [2026.12.24 11:13]
+Feliz Natal Família TIMI
+
+Macedo, [2026.12.24 11:13]
+[ Foto ]
+
+jefferson neves, [2026.12.24 11:13]
+Feliz natal TIMI!
+
+Iulian ghet, [2026.12.24 11:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f32184ce42e2583a20c4dc42ab2475bff161bf67843b300ecad9355fc75aefee.png)
+[Contexto 2](../../assets/originals/4e8c03588435445c964fe6142a03e95042f60d44b59f8203e6a36cfe69364136.png)
+[Contexto 3](../../assets/originals/21bd7224cbec7185cf0ad31ca6030be3c901a5437f6a67c1ab25753746298e4b.png)
+[Contexto 4](../../assets/originals/5cd7c547ed495e063336638a11a53f59623a90ab04e393d6ab0587f7ef67a906.png)
+[Contexto 5](../../assets/originals/583177f57abc349dca4bcb0f5c627ee6cf4b42e0023ce8cf043931a36c3fc021.png)
+[Contexto 6](../../assets/originals/1a8ef1eb124bad6c751b079a8032a54264b2e2f546d7918e1c0712267a63bd73.png)
+[Contexto 7](../../assets/originals/30c676bcb04388b93022ce43bdf648143ec205b43be9b8012b6f285246ba657d.png)
+[Contexto 8](../../assets/originals/ba9f39d5a4476442cd136b9303c72d94bf0c1205e0904cf1d4df1b2d21b3c5ae.png)
+
