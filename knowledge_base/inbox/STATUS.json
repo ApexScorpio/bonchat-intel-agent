@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T08:06:07.847757",
+  "at": "2026-12-25T08:07:13.462571",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-24",
@@ -169,7 +169,11 @@
       "native_text_complete": false,
       "native_message_copy_complete": false,
       "normal_message_copy_complete": false,
-      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY"
+      "error_code": "BONCHAT_NATIVE_VIEWPORT_MOVED_DURING_COPY",
+      "draft_exported": true,
+      "native_published": true,
+      "archive": "knowledge_base/messages/184432246bca273d2e891676600a7d31cbac477042cfa6987cf2739a7ff7f5f1/index.md",
+      "remote_commit": "b1c6e013762fae4fca843381d133a8d6a7ea783e"
     }
   },
   "complete": false,
@@ -184,7 +188,8 @@
     "afb9fdb79a001ae5637ba48b5211b9c12d125df335c465a22002e6203c5d7a1d",
     "0c76eea09a684ef079502a4182a5c9cc84deb375c81d54e34593642cb7975980",
     "ae910f318dd22dc81a724d14b00de6f9d12f99b88f13dae8af84a9dacd35f5e0",
-    "859730971807cf329e52e5a4b28e0f8b38924740aebf037ccf2a865ec4806fae"
+    "859730971807cf329e52e5a4b28e0f8b38924740aebf037ccf2a865ec4806fae",
+    "184432246bca273d2e891676600a7d31cbac477042cfa6987cf2739a7ff7f5f1"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -193,7 +198,7 @@
     "native_copy_seconds": 2.621,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 730.406,
+    "elapsed_seconds": 796.015,
     "native_batch_elapsed_seconds": 22.976,
     "native_batch_views": 4,
     "native_batch_messages": 4
@@ -3054,13 +3059,7 @@
       "channel": "TIMI--NO.08",
       "frames": 1469,
       "captured_at": "2026-12-25T01:05:37.033408"
-    },
-    {
-      "scan_key": "184432246bca273d2e891676600a7d31cbac477042cfa6987cf2739a7ff7f5f1",
-      "channel": "TIMI--NO.08",
-      "frames": 1463,
-      "captured_at": "2026-12-25T01:05:37.033408"
     }
   ],
-  "latest_native_commit": "edcd7fb0c376e870be2485856f3886b6752d3b6a"
+  "latest_native_commit": "b1c6e013762fae4fca843381d133a8d6a7ea783e"
 }
