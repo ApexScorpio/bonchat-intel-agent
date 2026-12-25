@@ -7987,3 +7987,404 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/95521e9d24164aa9e5521b4385c0600c241a76d21d17f34e51c663255e06ff70.png)
 [Contexto 8](../../assets/originals/8f62bb4f7d3302ff9dd31db76d82ffd16622b8ec27a23d89cea61a8bd425144f.png)
 
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/cff1a98df5d2529875382690355873bf742ea6c379c0cfe934ca2fedde70464c.png)
+
+```text
+Pedrosuker, [2026.12.24 13:10]
+recebe 195 dólares e 3 oportunidades de sorteio
+
+Joao, [2026.12.24 13:11]
+Bom dia
+
+Santos, [2026.12.24 13:11]
+Boa tarde
+
+Jose Antonio, [2026.12.24 13:11]
+Sorteio e comissão
+
+Mary B., [2026.12.24 13:11]
+1oportinudade
+
+buba, [2026.12.24 13:11]
+presente
+
+kruz, [2026.12.24 13:11]
+3 oportunidades de sorteio mais 1 para o parceiro
+
+Luciane, [2026.12.24 13:11]
+3 oportunidades
+
+Darcylene, [2026.12.24 13:11]
+Sorteio
+
+Simoes1974, [2026.12.24 13:11]
+A tem 3 oportunidades de sorteio e novo parceiro tem 1
+
+odete fugareu, [2026.12.24 13:11]
+A ganha 195 usdt mas 3 oportunidade de sorteo e B uma oportunidade de sorteoo
+
+Nicoly, [2026.12.24 13:11]
+195 mais 3 oportunidades de sorteio
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 13:11]
+3 oportunidade3 de sorteio para nós, 1 para o novo parceiro
+
+valeria, [2026.12.24 13:11]
+tem 3 oportunidades de sorteio e novo parceiro tem 1
+
+Susana,_leite, [2026.12.24 13:11]
+Bia tarde
+
+Tiago, [2026.12.24 13:11]
+ganhamos um bônus em usdt
+
+Jessica, [2026.12.24 13:11]
+3 oportunidade
+
+Vailavai, [2026.12.24 13:11]
+3 oport. e 1 para o iniciante
+
+Jadhy, [2026.12.24 13:11]
+Convidar um dispositivo T4 permite obter 3 oportunidades de sorteio de sorte, e o novo parceiro pode obter 1 oportunidade de sorteio. + 195
+
+TIMI, [2026.12.24 13:11]
+Segunda pergunta: se A convidar um novo parceiro a escolher o dispositivo T4, o que pode A obter e o que pode o novo parceiro obter?
+
+TIMI, [2026.12.24 13:11]
+A resposta correta é: A pode receber 195 USDT + 3 oportunidades de sorteio de sorte, enquanto o novo amigo pode receber 1 oportunidade de sorteio de sorte.
+
+TIMI, [2026.12.24 13:11]
+Se A convidar um amigo com dispositivo T5, A pode receber 405 USDT + 3 oportunidades de sorteio de sorte, e o novo parceiro também pode receber 2 oportunidades de sorteio de sorte.
+
+TIMI, [2026.12.24 13:12]
+Por fim, gostaria de perguntar a todos: quanto aos prémios deste sorteio de sorte, que tipo de recompensa gostariam mais de receber?
+
+Cleiton Lourenço, [2026.12.24 13:12]
+USDT
+
+Josi, [2026.12.24 13:12]
+iPhone
+
+Natasha, [2026.12.24 13:12]
+iPhone 18
+
+Ricardo, [2026.12.24 13:12]
+iphone 18
+
+Raphael Finotti, [2026.12.24 13:12]
+USDT
+
+fernando, [2026.12.24 13:12]
+USDT
+
+Paula Marques, [2026.12.24 13:12]
+T7
+
+jociano lopes, [2026.12.24 13:12]
+iPhone
+
+Flávia Mestre, [2026.12.24 13:12]
+usdt
+
+Kelly Melo, [2026.12.24 13:12]
+Usdt
+
+OC, [2026.12.24 13:12]
+iPhone
+
+Pires, [2026.12.24 13:12]
+Dinheiro
+
+Simoes1974, [2026.12.24 13:12]
+iPhone
+
+kruz, [2026.12.24 13:12]
+iPhone
+
+Cardoso, [2026.12.24 13:12]
+iPhone 18
+
+Dias, [2026.12.24 13:12]
+guito
+
+Nicoly, [2026.12.24 13:12]
+udst
+
+Tiago, [2026.12.24 13:12]
+usdt
+
+Luciano, [2026.12.24 13:12]
+usdt
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c57a92b0ec5acf063740cab13f3e11028d27d92872f860c3bb7d47ffabe13f1e.png)
+[Contexto 2](../../assets/originals/176a810010512a878b9d50eb520f3f1f98420c78b5a27f27f3201ed9a9ed64a2.png)
+[Contexto 3](../../assets/originals/60d1ecab21a99ce9ba7684bf6a8cb3708fdcbc30ebcb9df2e12cdfa790a498ce.png)
+[Contexto 4](../../assets/originals/45bffa1239d2c57d14e15435de22e957d8821d2efbbf07291fe66d11c074d9d6.png)
+[Contexto 5](../../assets/originals/d518cfb362ce2962680d135c1e27a7acc63c2d13e754662210cca7e393ba513b.png)
+[Contexto 6](../../assets/originals/e5df195659553c7b8fb88df29e2653a3b39f4fef3632aaceb15c8d2fd8523661.png)
+[Contexto 7](../../assets/originals/3592190520bee700b289b5a167c1a6de9e7bccb5e402982959e43e35290a2ceb.png)
+[Contexto 8](../../assets/originals/cff1a98df5d2529875382690355873bf742ea6c379c0cfe934ca2fedde70464c.png)
+
+## Bloco 144
+
+[Imagem de contexto](../../assets/originals/b8c9844f4d747b1dc94ec8f13ba5f71fb68f4d7b1b9200b7b8d8a043581daba4.png)
+
+```text
+fernando, [2026.12.24 13:09]
+56/90
+
+Levi, [2026.12.24 13:09]
+Recrutar dispositivo T3 dá direito a 1 oportunidade de sorteio
+
+Mirik, [2026.12.24 13:09]
+1 oportunidade de sorte
+
+Natasha, [2026.12.24 13:09]
+A pode obter uma oportunidade de sorteio; o novo parceiro não recebe nada.
+
+Tiago, [2026.12.24 13:09]
+uma oportunidade de sorteio
+
+Joyce, [2026.12.24 13:09]
+Recrutar dispositivo T3 dá direito a 1 oportunidade de sorteio
+
+kruz, [2026.12.24 13:09]
+1 oportunidade de sorteio
+
+Elton, [2026.12.24 13:09]
+1 oportunidade de sorteio
+
+Ana Paula, [2026.12.24 13:09]
+1 sorteio
+
+Rafaela Gonçalves, [2026.12.24 13:09]
+sorteio
+
+Braz, [2026.12.24 13:09]
+1 sorteio
+
+Vailavai, [2026.12.24 13:09]
+Sorteio
+
+Eugénia, [2026.12.24 13:09]
+Recrutar dispositivo T3 dá direito a 1 oportunidade de sorteio
+
+odete fugareu, [2026.12.24 13:09]
+A ganha 1 oportunidade de sorteio e B ganha 90 usdt
+
+Josi, [2026.12.24 13:09]
+sorteio
+
+Simoes1974, [2026.12.24 13:09]
+sorteio
+
+LenaMoreira, [2026.12.24 13:09]
+1 oportunidade de sorteio
+
+Lu, [2026.12.24 13:09]
+1 oportunidade
+
+Di@n@ Ferreir@💖, [2026.12.24 13:09]
+1 sorteio
+
+TIMI, [2026.12.24 13:09]
+A resposta correta é: A pode receber 56 USDT + 1 oportunidade de sorteio de sorte, enquanto o novo parceiro não recebe nada.
+
+TIMI, [2026.12.24 13:10]
+Segunda pergunta: se A convidar um novo parceiro a escolher o dispositivo T4, o que pode A obter e o que pode o novo parceiro obter?
+
+Natasha, [2026.12.24 13:10]
+Convidar um dispositivo T4 permite obter 3 oportunidades de sorteio de sorte, e o novo parceiro pode obter 1 oportunidade de sorteio.
+
+Julio, [2026.12.24 13:10]
+3 oportunidade e 1 para novo parceiro
+
+Jadhy, [2026.12.24 13:10]
+192 + Convidar um dispositivo T4 permite obter 3 oportunidades de sorteio de sorte, e o novo parceiro pode obter 1 oportunidade de sorteio.
+
+Simão, [2026.12.24 13:10]
+1 sorteio
+
+Dias, [2026.12.24 13:10]
+3 sorteio mais comissao mais 1 sorteio para ele
+
+Silvia, [2026.12.24 13:10]
+A tem 3 oportunidades de sorteio e novo parceiro tem 1
+
+Beatriz, [2026.12.24 13:10]
+Opa
+
+Fernandes, [2026.12.24 13:10]
+presente
+
+Ramon sousa, [2026.12.24 13:10]
+Recrutar dispositivo T4 dá direito a 3 oportunidades de sorteio, e o novo parceiro recebe 1.
+
+Gabriel, [2026.12.24 13:10]
+A ganha 1 oportunidade de sorteio e B ganha 90 usdt
+
+Pedrosuker, [2026.12.24 13:10]
+recebe 195 dólares e 3 oportunidades de sorteio
+
+Joao, [2026.12.24 13:11]
+Bom dia
+
+Santos, [2026.12.24 13:11]
+Boa tarde
+
+Jose Antonio, [2026.12.24 13:11]
+Sorteio e comissão
+
+Mary B., [2026.12.24 13:11]
+1oportinudade
+
+buba, [2026.12.24 13:11]
+presente
+
+kruz, [2026.12.24 13:11]
+3 oportunidades de sorteio mais 1 para o parceiro
+
+Luciane, [2026.12.24 13:11]
+3 oportunidades
+
+Darcylene, [2026.12.24 13:11]
+Sorteio
+
+Simoes1974, [2026.12.24 13:11]
+A tem 3 oportunidades de sorteio e novo parceiro tem 1
+
+odete fugareu, [2026.12.24 13:11]
+A ganha 195 usdt mas 3 oportunidade de sorteo e B uma oportunidade de sorteoo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cff1a98df5d2529875382690355873bf742ea6c379c0cfe934ca2fedde70464c.png)
+[Contexto 2](../../assets/originals/71f97aab12e5aff1faa2da00e66aa87d9b50811d1826587f74eced4ff12eb5ce.png)
+[Contexto 3](../../assets/originals/3742e042a797df8cda1a8393b74c2c77f567eb2249c02c892d720df6f345d43e.png)
+[Contexto 4](../../assets/originals/6bf7333f37d7a8c64534ab55df932c14014ba22b9b5e83710ad47400d0bf76ea.png)
+[Contexto 5](../../assets/originals/837b34fd3052a56a712435a8530ef327d6fa34af5dfe82ed80e83307705ea8c9.png)
+[Contexto 6](../../assets/originals/276b834159041a09da3a7fe9e4c488bfa55b62fe034addb4ab23677f0e95b308.png)
+[Contexto 7](../../assets/originals/21e952044da1c75f8ca6b379ff625e5c5cd15c55e86547b59a2e73c59717a39c.png)
+[Contexto 8](../../assets/originals/b8c9844f4d747b1dc94ec8f13ba5f71fb68f4d7b1b9200b7b8d8a043581daba4.png)
+
+## Bloco 145
+
+[Imagem de contexto](../../assets/originals/9f075ccbddb598756b1c7a892fc67e780274161d920f44af6219726b81abc57a.png)
+
+```text
+TIMI, [2026.12.24 13:03]
+Convidar novos parceiros elegíveis para se juntarem também permite obter sorteios adicionais.
+
+TIMI, [2026.12.24 13:04]
+[ Foto ]
+
+TIMI, [2026.12.24 13:04]
+Ao participar no sorteio, tens a oportunidade de ganhar USDT, cupões, cartões de experiência de dispositivos T7 ou T8, iPhones e outros prémios surpresa!
+
+TIMI, [2026.12.24 13:04]
+Período do evento: 24 de dezembro de 2026 — 3 de janeiro de 2027
+
+TIMI, [2026.12.24 13:05]
+Isto não é apenas um sorteio de Natal, mas também um momento especial para a TIMI partilhar os resultados com todos e dar as boas-vindas à sorte do novo ano!
+
+TIMI, [2026.12.24 13:05]
+Espero que cada parceiro possa participar ativamente e levar esta surpresa e sorte de Natal a mais amigos!
+
+TIMI, [2026.12.24 13:05]
+Porque é que se incentiva todos a convidar novos parceiros?
+
+TIMI, [2026.12.24 13:05]
+Porque a TIMI espera que cada parceiro antigo possa aproveitar este benefício festivo e, ao mesmo tempo, dar também a oportunidade aos novos parceiros de participarem.
+
+TIMI, [2026.12.24 13:06]
+Um aspeto deste evento que merece muito a atenção de todos:
+
+TIMI, [2026.12.24 13:06]
+Recrutar dispositivo T3 dá direito a 1 oportunidade de sorteio.
+
+Recrutar dispositivo T4 dá direito a 3 oportunidades de sorteio, e o novo parceiro recebe 1.
+
+Recrutar dispositivo T5 dá direito a 3 oportunidades de sorteio, e o novo parceiro recebe 2.
+
+TIMI, [2026.12.24 13:07]
+Este evento não só recompensa quem recomenda, como também permite que os novos parceiros que se juntam desfrutem juntos dos benefícios festivos!
+
+TIMI, [2026.12.24 13:07]
+Por isso, se tiveres amigos à tua volta interessados na oportunidade de cooperação com a TIMI, podes apresentar-lhes a TIMI, para que todos a conheçam e se juntem à tua equipa.
+
+TIMI, [2026.12.24 13:07]
+Ajudas-te a ti próprio a ganhar recompensas e podes também levar os novos amigos a ganhar recompensas juntos.
+
+TIMI, [2026.12.24 13:07]
+Por fim, faço-vos algumas perguntas:
+
+TIMI, [2026.12.24 13:08]
+Se A convidar 1 parceiro a escolher o dispositivo T3, que benefícios pode A obter? E que benefícios pode o novo parceiro obter?
+
+Jadhy, [2026.12.24 13:08]
+Recrutar dispositivo T3 dá direito a 1 oportunidade de sorteio
+
+Dias, [2026.12.24 13:08]
+1 sorteio
+
+Raquel Raimundo, [2026.12.24 13:08]
+A toda minha equipa fiquem tranquilos 🫶🤝
+
+Nicoly, [2026.12.24 13:09]
+Recrutar dispositivo T3 dá direito a 1 oportunidade de sorteio
+
+Raquel Raimundo, [2026.12.24 13:09]
+[ Vídeo ]
+
+caique, [2026.12.24 13:09]
+1 sorteio
+
+fernando, [2026.12.24 13:09]
+56/90
+
+Levi, [2026.12.24 13:09]
+Recrutar dispositivo T3 dá direito a 1 oportunidade de sorteio
+
+Mirik, [2026.12.24 13:09]
+1 oportunidade de sorte
+
+Natasha, [2026.12.24 13:09]
+A pode obter uma oportunidade de sorteio; o novo parceiro não recebe nada.
+
+Tiago, [2026.12.24 13:09]
+uma oportunidade de sorteio
+
+Joyce, [2026.12.24 13:09]
+Recrutar dispositivo T3 dá direito a 1 oportunidade de sorteio
+
+kruz, [2026.12.24 13:09]
+1 oportunidade de sorteio
+
+Elton, [2026.12.24 13:09]
+1 oportunidade de sorteio
+
+Ana Paula, [2026.12.24 13:09]
+1 sorteio
+
+Rafaela Gonçalves, [2026.12.24 13:09]
+sorteio
+
+Braz, [2026.12.24 13:09]
+1 sorteio
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b8c9844f4d747b1dc94ec8f13ba5f71fb68f4d7b1b9200b7b8d8a043581daba4.png)
+[Contexto 2](../../assets/originals/0acefecb4d2dcf98a4e9f2084b81ad72bb105570b3b03847c39945e070deaa97.png)
+[Contexto 3](../../assets/originals/771241ae66aa864fa2a17249e17469e3df1ba54128601b3b220269dd11ab800b.png)
+[Contexto 4](../../assets/originals/8f6a90f68485847aac9118e3157d9647b3140b8870bc3e8cfa7cdeb55dcbc5ce.png)
+[Contexto 5](../../assets/originals/b4f0e15bfde32243f237b8a04db7662e2b6257627c44f098486c58c788d86230.png)
+[Contexto 6](../../assets/originals/e09bb13a7e8461f365e9c4e9b21b068a8ff79eccf90db53de2d94ae1299a0ab9.png)
+[Contexto 7](../../assets/originals/205a5d856bf3c922023699078626c4276905d96cbabbafe7238253bdce648906.png)
+[Contexto 8](../../assets/originals/03230c198a0767284fef435215d2d549af4358181c949b8fbb616b24c642d700.png)
+[Contexto 9](../../assets/originals/9f075ccbddb598756b1c7a892fc67e780274161d920f44af6219726b81abc57a.png)
+
