@@ -400,3 +400,180 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/35299860595b3f8ccbb0369c748a98eb9f90ab079c24e518f9ef98b46f0d9ed0.png)
 [Contexto 8](../../assets/originals/1a8e75cdd8a6534dcde1eb002c8d1c4b811456a54bfe2e104275b2a771c9f520.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/3c5825520d2f95029e2f41558b48553d16daee955b636c5a2db3535b5eb79ead.png)
+
+```text
+Hugo Valério Assistente, [2026.12.24 19:21]
+[ Vídeo ]
+
+Bruno Rodrigues, [2026.12.24 19:21]
+[ Foto ]
+
+Pedro Tiago, [2026.12.24 19:27]
+Olá a todos! Sou o Tiago.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+Pedro Tiago, [2026.12.24 19:27]
+[ Foto ]
+
+Pedro Tiago, [2026.12.24 19:27]
+[ Foto ]
+
+TIMI, [2026.12.24 19:34]
+[ Vídeo ]
+
+TIMI, [2026.12.24 19:34]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+vieira, [2026.12.24 19:39]
+boas festas a todos
+
+Lanes, [2026.12.24 19:47]
+Resumo da reunião da TIMI (grupo TIMI-NO.08, conduzida pelo diretor-geral Jonathan em 23 de dezembro de 2026, às 20h, horário de Portugal):
+​Abertura e sorteios: Código de resgate de recompensa em USDT divulgado na reunião (847584) e anúncio do último sorteio de Natal de 2026 com abertura prevista para 00h00.  
+​Cartão VIP TIMI MALL (edição limitada 2026): Reforço de que houve refazimento por erro de gravação nos primeiros 2.000 cartões e abertura de mais 4.000 vagas (última remessa do ano).  
+​Texto da reunião: 2 anos de bicicletas (comuns e elétricas) gratuitas, 50% de desconto em equipamentos de ciclismo em lojas físicas parceiras e troca por 2.888 dólares após 1 ano de cooperação.  
+​Imagem do cartão: Diverge em pontos relevantes, citando transporte TIMI gratuito por 2 anos, vale-mercado mensal de 600 € ao atingir 500 pontos de reputação e troca por 2.888 € após mais de 1 ano (cancelando os demais benefícios).  
+​Recesso de fim de ano: Encerramento da empresa de 24 a 28 de dezembro, com retorno em 29 de dezembro (terça-feira); operações de marketing e negócios seguem funcionando.  
+​Presentes de Natal e reembolso: Relembra os mais de 8.000 presentes de 2025 e incentiva parceiros a presentearem pessoas próximas com reembolso da empresa (mediante alinhamento prévio de orçamento, forma e comprovantes com o gestor). Caixas para agentes qualificados vindas da China já estariam em Portugal.  
+​Promoção de experiência (T4): Retomada da oferta de 3 dias no equipamento T4 (mencionada como carregar US$ 100 para ganhar US$ 90, com início às 00h00).  
+​Produtos e eventos: Solicitação de 100 caixas de caramelo de leite para centros de experiência em Portugal e no Brasil (previsão em torno de 20 de janeiro de 2027) e adiamento do 4º lançamento em Leiria para o final de janeiro.  
+​Encerramento do ano: Premiações anuais (proatividade, equipe e agente), plano de mercado de 2027 e plano de recompensas serão divulgados na reunião de fim de ano, no final do mês.  
+​Pontos de atenção
+​Há inconsistências internas no próprio material (moedas e regras diferentes entre o texto e o verso do cartão).  
+​Promessas de retorno rápido atreladas a aporte/recarga (como US$ 90 em 3 dias sobre US$ 100), reembolsos informais sem contrato anexo e prêmios em USDT exigem cautela redobrada antes de qualquer compromisso financeiro ou repasse para terceiros.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a8e75cdd8a6534dcde1eb002c8d1c4b811456a54bfe2e104275b2a771c9f520.png)
+[Contexto 2](../../assets/originals/01e9f4851285f206cdba8e147f3d6bccc43dc8d511e2bb3132047db7b5d42c70.png)
+[Contexto 3](../../assets/originals/2f06b4e5ff1cca8c6814f9704fc4b2e8e98d70f8eb615f63891d8d082bd7400a.png)
+[Contexto 4](../../assets/originals/beaa95769ccbf8f5d01d3b9c4af7d02ae15f0ff1b49f6d1975fe5f166d6c09c8.png)
+[Contexto 5](../../assets/originals/5ebda4bf07214fcc86be92cbea9e332fa6c3b45267efb6004df0ed61b8dcfac9.png)
+[Contexto 6](../../assets/originals/08cb4673c700dd79b94fbb7986871e8024885626bd0e31cc32f29724d5b9e779.png)
+[Contexto 7](../../assets/originals/3d580faa5970a5c79f9a88a0d5205381189ee3c3a56176cf4b65a74cd09e8845.png)
+[Contexto 8](../../assets/originals/3c5825520d2f95029e2f41558b48553d16daee955b636c5a2db3535b5eb79ead.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/bb9ac6b5c38d781698c22c12d47703ec8f33064f06f5c79073f45bb7fd50a0e7.png)
+
+```text
+CZ, [2026.12.24 19:13]
+[ Foto ]
+
+Epinto, [2026.12.24 19:14]
+[ Foto ]
+
+Epinto, [2026.12.24 19:14]
+[ Foto ]
+
+Yolanda, [2026.12.24 19:16]
+feliz natal para todos 🙏
+
+Hugo Valério Assistente, [2026.12.24 19:18]
+🎄🎅 FELIZ E SANTO NATAL A TODOS! 🙏🍀
+Quero desejar a todos os assistentes e parceiros um Natal cheio de saúde, paz, união e felicidade, junto das vossas famílias.
+Quero deixar também uma palavra especial de agradecimento ao nosso gestor Theodore e à nossa administradora, pela dedicação, paciência, liderança e apoio que nos dão diariamente. Obrigado por acreditarem na equipa, por nos orientarem e por estarem presentes nos momentos em que precisamos de ajuda.
+Tenho muito orgulho em fazer parte deste grupo. Somos mais do que colegas, somos uma equipa que deve caminhar unida, apoiar-se mutuamente e lutar pelos mesmos objetivos.
+Tenho a certeza de que somos dos melhores assistentes, não apenas pelo que fazemos, mas pela união, responsabilidade e espírito de equipa que devemos demonstrar todos os dias! 
+Que este Natal renove as nossas forças e que o próximo ano seja marcado por ainda mais crescimento, conquistas e sucessos para todos nós.
+Um grande abraço a todos. Feliz Natal!
+
+Hugo Valério Assistente, [2026.12.24 19:21]
+[ Vídeo ]
+
+Bruno Rodrigues, [2026.12.24 19:21]
+[ Foto ]
+
+Pedro Tiago, [2026.12.24 19:27]
+Olá a todos! Sou o Tiago.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3c5825520d2f95029e2f41558b48553d16daee955b636c5a2db3535b5eb79ead.png)
+[Contexto 2](../../assets/originals/7ca5066679a467c32f78a808c426ebe641d36859ce083bfd6f1d06cbcfb0b3bd.png)
+[Contexto 3](../../assets/originals/0f863d346750b983ec15cfcc7bb25cb66504d7cdee8e80055298271febf90f21.png)
+[Contexto 4](../../assets/originals/29c91eb29ba9224c83b431ef4eb2e0a02e66f596c20117a20a9fa2117009b33d.png)
+[Contexto 5](../../assets/originals/c8b42be49cb2e2ce6acecb203616866f30180dfc5b8bc1c5530326ac4f73d25d.png)
+[Contexto 6](../../assets/originals/cdbad54fc63f4b9f2defb70b1e3451087916f19af0b471d40c72c5aaa6d4788d.png)
+[Contexto 7](../../assets/originals/d89e420ee33deaa1d78c7958d4239c9246a8edc2a76ec6e3aee361548d824b8e.png)
+[Contexto 8](../../assets/originals/bb9ac6b5c38d781698c22c12d47703ec8f33064f06f5c79073f45bb7fd50a0e7.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/3ba552c31125dac9a2e6d2e2b2fc8bc6d6ef87e9919ded74cb75c8f898188042.png)
+
+```text
+TIMI, [2026.12.24 18:21]
+[ Vídeo ]
+
+TIMI, [2026.12.24 18:21]
+🎉 Parabéns calorosos ao excelente parceiro Dario, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que todos tomem o Dario como exemplo, ajam proativamente, liderem a equipa a crescer em conjunto e criem com ações concretas os seus próprios resultados brilhantes!
+
+Andreia, [2026.12.24 18:31]
+[ Foto ]
+
+Branca Correia, [2026.12.24 18:48]
+[ Foto ]
+
+Branca Correia, [2026.12.24 18:48]
+Feliz Natal a todos! 
+Que o espírito do Natal traga paz, alegria, saúde e muitas conquistas TIMI a todos! 🎅🎁🚴
+
+TIMI, [2026.12.24 18:51]
+[ Vídeo ]
+
+TIMI, [2026.12.24 18:51]
+🎁 Muitos parabéns à parceira SS da equipa do gestor Alexey, que ganhou com sucesso um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Os parceiros que ainda não participaram na atividade devem lembrar-se de se informar ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+CZ, [2026.12.24 19:13]
+[ Foto ]
+
+Epinto, [2026.12.24 19:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a90268d0adb111ad31b8ba8cb9dd2079d6c402a5441ca0f82730b028cd76354.png)
+[Contexto 2](../../assets/originals/a8ddb2022d33487c2baeb4bc0053b8534d8bb820bfd76b8d4d88745e22ba8321.png)
+[Contexto 3](../../assets/originals/02694074dc28e7c39f970f5eb07e9cd3b584bdee45afff4518362104ae4efbd7.png)
+[Contexto 4](../../assets/originals/8e57f722e2b6007fb6aa6ad435401eb2b8c44f83f9c947483ff4bc0f20850170.png)
+[Contexto 5](../../assets/originals/416401c474047b4e5ec9e7fd2da2074d83b6067421c06eb509c4a70687a82e20.png)
+[Contexto 6](../../assets/originals/3f8c417b5b4ec52bd1898986409f280b88d1fb3ae4c9f605ab79319bec091adc.png)
+[Contexto 7](../../assets/originals/6f01318e3ddfad5b751c8682d4cf96b6fd84fc9b4b32784da4ff900d77cef15b.png)
+[Contexto 8](../../assets/originals/3ba552c31125dac9a2e6d2e2b2fc8bc6d6ef87e9919ded74cb75c8f898188042.png)
+
