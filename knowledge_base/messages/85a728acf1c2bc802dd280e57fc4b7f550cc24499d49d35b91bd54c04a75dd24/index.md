@@ -10230,3 +10230,218 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/31398c8e51f4c67a152cc53eb0ca36fff8fff5979fdb549416ca23532a5beea7.png)
 [Contexto 8](../../assets/originals/97b0c25ce2edc5e270b98f8b7ac58bc12d18044e4bd0ab4bc0c9ed32ef37dba0.png)
 
+## Bloco 176
+
+[Imagem de contexto](../../assets/originals/0fe1fd9d28125ef8cdb56cf61371f4078e68e128f787892b044123eb6e629b95.png)
+
+```text
+António Gomes, [2026.12.24 11:23]
+[ Foto ]
+
+Sérgio, [2026.12.24 11:23]
+[ Foto ]
+
+Amiar, [2026.12.24 11:23]
+Bom Natal a todos, espero que tenham a possibilidade de estar com quem mais gostam. Não existe nenhuma melhor prenda que o dinheiro possa comprar. Bem-haja.
+
+Nadi 88, [2026.12.24 11:23]
+Bom Natal para todos.🌟🌟🌟🌟🎁🎁🎁🎁🎁
+
+Francisco, [2026.12.24 11:24]
+feliz natal a todos
+
+Mário, [2026.12.24 11:24]
+[ Foto ]
+
+Bob, [2026.12.24 11:24]
+PASSO POR AQUI PARA DESEJAR UM FELIZ E SANTO NATAL A TODOS. DEUS NOS ABENÇOE A TODOS NÓS 🙏🙏🙏🙏🙏🙏
+
+Fernandes, [2026.12.24 11:24]
+bom dia, quando vai ter codigo novamente? feliz natal a todos
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:24]
+Bem os antigos sabiam de Natal não de 24 e 28. o Ano passado andaram.
+mas também nós os antigos sabemos que os gestores trabalham a mais de 1 ano e meio sem parar, sempre a tratar de nos, sempre disponíveis seja numa segunda seja num domingo!
+por isso vamos ter paciência e deixar eles descansar e festejar!
+
+Rodrigues, [2026.12.24 11:24]
+bom.dia.e.bom.natal.meu.povo
+
+Zé Maria, [2026.12.24 11:24]
+bom natal
+
+Irina, [2026.12.24 11:24]
+Feliz Natal
+
+Fernando Martins, [2026.12.24 11:25]
+Feliz natal a todos
+
+Fernando Martins, [2026.12.24 11:25]
+há código hoje?
+
+Sheldon, [2026.12.24 11:25]
+Feliz Natal e um próspero Ano Novo
+
+Denise, [2026.12.24 11:25]
+bom dia
+
+Cardoso, [2026.12.24 11:25]
+👏🏾👏🏾👏🏾
+
+Valquria, [2026.12.24 11:25]
+Bom dia
+
+tinoco, [2026.12.24 11:25]
+Bom natal pessoal tudo bom ….🎄
+
+Mily, [2026.12.24 11:25]
+Feliz Natal para toda a família TIMI
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:25]
+não.  até dia 29!
+
+Leonardo, [2026.12.24 11:25]
+Bem colocado, concordo
+
+Narciso, [2026.12.24 11:26]
+@Gia ❤️🎶💚🎶❤️ Exato é isso mesmo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/97b0c25ce2edc5e270b98f8b7ac58bc12d18044e4bd0ab4bc0c9ed32ef37dba0.png)
+[Contexto 2](../../assets/originals/604f3e949f7c9a15c34d5e510e6d53fcaf3685f7c19630f2f1785afbbd16b894.png)
+[Contexto 3](../../assets/originals/1bbe815645da851fc23c81ef56e900f60b634a2a3fe4fe3d55445e7cbb2a7487.png)
+[Contexto 4](../../assets/originals/271caac08b8758166325a012e8f89f5eddf5ab22cf03396ee03e5498aa55afd9.png)
+[Contexto 5](../../assets/originals/12125577405e6646db791bcfe9d7bddd6413376584364a73cf4fc0b339a6e174.png)
+[Contexto 6](../../assets/originals/98a7f2be5604d7e4fd940b2cfe1c95d83bf65a7bf9c913b0dd28cbc1dd69ae1c.png)
+[Contexto 7](../../assets/originals/9f344b3ec4fa632cc83f4ad67c34228f6911bee2d77060d6b4af4c65b6c30ea4.png)
+[Contexto 8](../../assets/originals/0fe1fd9d28125ef8cdb56cf61371f4078e68e128f787892b044123eb6e629b95.png)
+
+## Bloco 177
+
+[Imagem de contexto](../../assets/originals/ee4ed8d6263c30a7d78eddbdfc8d70f762c52c139164155523d86b4d2b99e5d5.png)
+
+```text
+Elena, [2026.12.24 11:21]
+[ Foto ]
+
+Tatyna, [2026.12.24 11:21]
+feliz Natal para todos
+
+keven_dodoi, [2026.12.24 11:22]
+Feliz natal para todos
+
+Andreia sousa, [2026.12.24 11:22]
+feliz Natal
+
+Cardoso, [2026.12.24 11:22]
+👏🏾👏🏾 exemplar colega
+
+Cardoso, [2026.12.24 11:22]
+Viva
+
+carla, [2026.12.24 11:22]
+[ Foto ]
+
+JadersonBrum, [2026.12.24 11:22]
+Bora TIMMi
+
+vania reis, [2026.12.24 11:22]
+Bom dia família o código já saiu
+
+JadersonBrum, [2026.12.24 11:22]
+Ainda não
+
+António Gomes, [2026.12.24 11:22]
+O período de férias definido pela empresa decorre de 24 a 28 de dezembro. Durante este período, todos os equipamentos estarão sem funcionar.
+
+Bob, [2026.12.24 11:23]
+PASSO POR AQUI PARA DESEJAR UM FELIZ E SANTO NATAL A TODOS... DEUS NIS ABENÇOE GRANDE MENTE A TODOS NÓS 🙏🙏🙏🙏
+
+António Gomes, [2026.12.24 11:23]
+[ Foto ]
+
+Sérgio, [2026.12.24 11:23]
+[ Foto ]
+
+Amiar, [2026.12.24 11:23]
+Bom Natal a todos, espero que tenham a possibilidade de estar com quem mais gostam. Não existe nenhuma melhor prenda que o dinheiro possa comprar. Bem-haja.
+
+Nadi 88, [2026.12.24 11:23]
+Bom Natal para todos.🌟🌟🌟🌟🎁🎁🎁🎁🎁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/65ef965bdb7d53a7b1496696a47b29abe2bcf4759e95fb5b37b6b4d55ab404a6.png)
+[Contexto 2](../../assets/originals/f4f18dd2539ece55d9ff541f24952a0a3dac59f501e769a6694aba4684f0b1f0.png)
+[Contexto 3](../../assets/originals/1bdbd86d5fae78e072777b9e28cd257073283946401c5f09fa6e03370609307e.png)
+[Contexto 4](../../assets/originals/dcb10f54b5f822ef7ff5b8a1b3501521482ad4aa2f5ea04910132507e1665e72.png)
+[Contexto 5](../../assets/originals/1e79c73e6c4b0065fb602dafd66c8354447b746ea9d0df816c70688d997ddac8.png)
+[Contexto 6](../../assets/originals/e1f31ccc89945cfa419e8bff215a5a5570b467620370ce781e32819b60bcc8f6.png)
+[Contexto 7](../../assets/originals/0053996272b72341e5df2b3ca3c83a38f7b51dc79ddc2a189388f0cb093160a1.png)
+[Contexto 8](../../assets/originals/ee4ed8d6263c30a7d78eddbdfc8d70f762c52c139164155523d86b4d2b99e5d5.png)
+
+## Bloco 178
+
+[Imagem de contexto](../../assets/originals/74c0533c9242065ea29de614c88f4b6968e4104b8222e3919e8988927f37f9b6.png)
+
+```text
+jefferson, [2026.12.24 11:20]
+Feliz natal a todos
+
+Reg, [2026.12.24 11:20]
+FELIZ NATAL
+
+Ale, [2026.12.24 11:20]
+Os saques também está indisponíveis?
+
+Maria Esteves, [2026.12.24 11:20]
+obrigado pela correção. grata. Tenha um excelente Natal
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:20]
+O melhor para não haver tanta pergunta era pirem um aviso na barra em todos os grupos que até dia 29 não tem código bicicleta,  de resgate nem saques!
+
+Narciso, [2026.12.24 11:20]
+Eu nunca me preocupo com estas coisas porque os colegas que entraram mais cedo já sabem que no Natal não é possível ativar o equipamento nem fazer levantamentos
+
+Goncalves, [2026.12.24 11:20]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:20]
+igualmente para si! Feliz Natal!🌺❤️
+
+Maria Esteves, [2026.12.24 11:21]
+corretíssimo
+
+Goncalves, [2026.12.24 11:21]
+Prenda de Natal da Timi, 885 USDT com taxa de 25%, recebi na minha Chaminé 663,75 USDT, e já tenho 954 USDT acumulado para novo saque, e da Timi Mall vou receber para levantamento 2424 USDT com lucro de 624 USDT, dia 26 de Dezembro, Obrigado Timi, Obrigado Alexey por este Natal tão generoso e abençoado, financeiramente o melhor de sempre em negócios
+
+Elena, [2026.12.24 11:21]
+[ Foto ]
+
+Tatyna, [2026.12.24 11:21]
+feliz Natal para todos
+
+keven_dodoi, [2026.12.24 11:22]
+Feliz natal para todos
+
+Andreia sousa, [2026.12.24 11:22]
+feliz Natal
+
+Cardoso, [2026.12.24 11:22]
+👏🏾👏🏾 exemplar colega
+
+Cardoso, [2026.12.24 11:22]
+Viva
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7043431300e60a0d2826746d738178abed22fb81c4a469e6f9b70447d098fedf.png)
+[Contexto 2](../../assets/originals/39ba1ed2cb0ee8d79b7d7ef225b554d72a4d70eb4f9756ff0b8a18e2f5b09a1c.png)
+[Contexto 3](../../assets/originals/37dd08c39a61bc3d4af0b34aee353553405eeb2383d57c61570d29fe969fd3cb.png)
+[Contexto 4](../../assets/originals/2f64aba0955d280b192a4bee0b4fa0ba0d90a9de4431eb4a4f0b978bb1765148.png)
+[Contexto 5](../../assets/originals/71740678f6b73a1fa44e06549232447919ae6bd1df71dcde5c2106c69c45950f.png)
+[Contexto 6](../../assets/originals/d325aa58a50a59005961a03bcb135e017fdc79b80798cc441ae931cf85510358.png)
+[Contexto 7](../../assets/originals/efe5445b77eced65d40e21600b75d703966dded94fafda239a1c7144fc1f635e.png)
+[Contexto 8](../../assets/originals/74c0533c9242065ea29de614c88f4b6968e4104b8222e3919e8988927f37f9b6.png)
+
