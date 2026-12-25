@@ -1329,3 +1329,137 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/afa34728fbe3a6ba544f6e9ed2346ff7771a7f430e5bacc1912f48682c56dfe8.png)
 [Contexto 9](../../assets/originals/0e3fe40ce60b4b20c09a13f3a0e4388811281a941082dfbd3cd12ad564fed3f6.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/c3427170f5869654851d74e6aaa664edc8b7dc1dcb66da1df679b3cab2fb42d1.png)
+
+```text
+svitlana, [2026.12.24 08:17]
+[ Foto ]
+
+Fernando, [2026.12.24 08:43]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.24 09:08]
+Boas festas Fernando
+
+Pereira, [2026.12.24 09:19]
+[ Arquivo : IMG_5639-2.jpg ]
+
+Alberto, [2026.12.24 09:29]
+[ Foto ]
+
+Castro, [2026.12.24 09:43]
+[ Foto ]
+
+sirlene, [2026.12.24 09:53]
+[ Foto ]
+
+sirlene, [2026.12.24 09:53]
+[ Foto ]
+
+Amandinha, [2026.12.24 10:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0e3fe40ce60b4b20c09a13f3a0e4388811281a941082dfbd3cd12ad564fed3f6.png)
+[Contexto 2](../../assets/originals/7c5d9965f1e2377a55343e564b0c4faecba5f212708f29b5f53cefca03ad0c77.png)
+[Contexto 3](../../assets/originals/5613daed38df68f8067a5862d3099c1a8f1786014e423b518c8bdab8c531ad7e.png)
+[Contexto 4](../../assets/originals/35b6767430f795c86ad994972873d04c20a866af299ee9ecfaa8c372b73b6bfc.png)
+[Contexto 5](../../assets/originals/3bc1abbbf970482422eba601bdf85d947c77a28c9644133b62886e79415c4cc7.png)
+[Contexto 6](../../assets/originals/856e02754d692f1d936e2d9ac2f68dd17849f95b469d36fcee886c66678d87dd.png)
+[Contexto 7](../../assets/originals/e4c87c379942e5eb843edb3c0f0167406dfec4f1562ebc1aace2e19fab4de62e.png)
+[Contexto 8](../../assets/originals/c3427170f5869654851d74e6aaa664edc8b7dc1dcb66da1df679b3cab2fb42d1.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/da8db00d912ef6807590ef540895f223b8ecee1672f78c2577570ec6192fdc10.png)
+
+```text
+debora, [2026.12.24 07:19]
+Mais um levantamento concluído, obrigada Theodore 👏
+
+Pedro Pêgo, [2026.12.24 07:26]
+[ Foto ]
+
+svitlana, [2026.12.24 07:56]
+[ Foto ]
+
+svitlana, [2026.12.24 07:58]
+Mais um valor já está na minha conta.  Obrigada Theodore,  obrigada Timi 🫶
+
+sirlene, [2026.12.24 08:08]
+Eu apoio nosso gestor Alexey para conquistar o prémio de Melhor Gestor do Ano 🏆 só tenho agradecer a Deus por ter me colocado na equipa do Alexey como gestor, sempre solicito e disposto a atender,  solucionar os problemas e ajudar em que preciso,  deixo aqui minha eterna gratidão a você Alexey 🏆👏🏻👏🏻 você e o cara. Sem te conhecer ja te admiro e espero contribuir para que você receba receba o prêmio de melhor gestor do ano 🏆🚀💎👏🏻👏🏻
+
+svitlana, [2026.12.24 08:17]
+[ Foto ]
+
+Fernando, [2026.12.24 08:43]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.24 09:08]
+Boas festas Fernando
+
+Pereira, [2026.12.24 09:19]
+[ Arquivo : IMG_5639-2.jpg ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c3427170f5869654851d74e6aaa664edc8b7dc1dcb66da1df679b3cab2fb42d1.png)
+[Contexto 2](../../assets/originals/2b8d7c0ea1c01416836c21b74e537023eee823c04a302db0e466a37cbfa0ccf3.png)
+[Contexto 3](../../assets/originals/29469d1d21d8feaa30a413d0d0946852d913a2c62416b852de20877a0cb0e934.png)
+[Contexto 4](../../assets/originals/0192b86179ac7f6bba4527eb273eba848e529793583e07918c8f4ec868548790.png)
+[Contexto 5](../../assets/originals/40e26459cd37392b3de11c54f779e6433a8e37223813c9e7bb2e23b76acc4d0a.png)
+[Contexto 6](../../assets/originals/bfb8e15a868d8aca8f5a482f8775846cca18ddb42d550ad3c704ae407d8f32df.png)
+[Contexto 7](../../assets/originals/aafe76028a74934164fef0098113d34777dadbb863261a00ac5a48abd21c4b5a.png)
+[Contexto 8](../../assets/originals/da8db00d912ef6807590ef540895f223b8ecee1672f78c2577570ec6192fdc10.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/23e45403bb0cc73668a95391c49028dcdcd42e9e8f52e3246693204d85c630cf.png)
+
+```text
+Karen, [2026.12.24 00:48]
+[ Foto ]
+
+Karen, [2026.12.24 00:48]
+Bom dia,
+Saque recebido. 
+Obrigado James.
+
+Luis, [2026.12.24 01:11]
+mt bem
+
+Liliana, [2026.12.24 02:53]
+[ Foto ]
+
+Noleto, [2026.12.24 07:04]
+[ Foto ]
+
+Noleto, [2026.12.24 07:05]
+Bom dia mais um levantamento recebido com sucesso obrigado ao meu gestor Theodore ✅🫡🫡
+
+debora, [2026.12.24 07:19]
+[ Foto ]
+
+debora, [2026.12.24 07:19]
+Mais um levantamento concluído, obrigada Theodore 👏
+
+Pedro Pêgo, [2026.12.24 07:26]
+[ Foto ]
+
+svitlana, [2026.12.24 07:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/da8db00d912ef6807590ef540895f223b8ecee1672f78c2577570ec6192fdc10.png)
+[Contexto 2](../../assets/originals/e67a59fad5e019caaf5504e68bf30af483760c721800fb2da8afd7183c1e8991.png)
+[Contexto 3](../../assets/originals/8b5bee7fcfed20cd35fc4ae98f02e2ba52cce60d1b62f5a5a95d467259417991.png)
+[Contexto 4](../../assets/originals/1c54d975575bc0f8ef3082f94dc688b2b100c77fcd10b20a0ac66f2e2f9e2a8d.png)
+[Contexto 5](../../assets/originals/7e684f51eda04d1eedc170c6dd438942a20e41bd21e5af10c95d3651c2625307.png)
+[Contexto 6](../../assets/originals/3fddc4825c07bd181192bce1f8dba58338db014fa6b7dd34c85908ad822c30fc.png)
+[Contexto 7](../../assets/originals/87435be688804f04c0541220ea7863b28852e229c0248fb39c566b92f9274540.png)
+[Contexto 8](../../assets/originals/23e45403bb0cc73668a95391c49028dcdcd42e9e8f52e3246693204d85c630cf.png)
+
