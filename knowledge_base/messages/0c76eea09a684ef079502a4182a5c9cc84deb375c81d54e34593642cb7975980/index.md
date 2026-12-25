@@ -1166,3 +1166,138 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1b5921eb457bd76427a00a6071b09ee54f2150f1da239be5080e3fc48e924fb8.png)
 [Contexto 8](../../assets/originals/b0fbfe5f225b54ff09583a9853bcc7831a1e452138936ccbede6e801d90bdaab.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/858eb7b5a061b77d87a291de7d9ee82579d336d2a10fab3cced56411ce3dd601.png)
+
+```text
+Andrea Bispo, [2026.12.24 11:02]
+[ Foto ]
+
+Andrade, [2026.12.24 11:02]
+Bom dia a todos! Feliz Natal e que 2027 seja um ano repleto de prosperidade!🎄
+
+Eduardo, [2026.12.24 11:13]
+[ Foto ]
+
+Timóteo, [2026.12.24 11:13]
+Feliz Natal a todos
+
+Eduardo, [2026.12.24 11:13]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.24 11:14]
+Feliz Natal, Família TIMI
+
+Cardoso, [2026.12.24 11:16]
+[ Foto ]
+
+Cardoso, [2026.12.24 11:16]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Gabriel, [2026.12.24 11:18]
+[ Foto ]
+
+Aguilar, [2026.12.24 11:20]
+[ Foto ]
+
+Goncalves, [2026.12.24 11:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b0fbfe5f225b54ff09583a9853bcc7831a1e452138936ccbede6e801d90bdaab.png)
+[Contexto 2](../../assets/originals/9d842b1c680e09882400d166bb2ce3f025e2ee8ec2e57e36280ef451aac80192.png)
+[Contexto 3](../../assets/originals/78a251eb4f998c846d5f4aacd6d0e013493325c4a05a0eb1c119eb2484197611.png)
+[Contexto 4](../../assets/originals/df90b368c71233c83bc4c84059363178ae57b34c871c87f8ddd99c00023784de.png)
+[Contexto 5](../../assets/originals/10af958935b652bc57ce11f1c05636a67f1f314ee7ff54b84362041c27ffc967.png)
+[Contexto 6](../../assets/originals/e21aa8ec8b92a7de73a268ef5e83ec88d2245046a450a2b3d530c6ed74a32b1d.png)
+[Contexto 7](../../assets/originals/8c81e90c443a4d023708b650317d269d621a00afadaa5c403d15049aaffa883b.png)
+[Contexto 8](../../assets/originals/858eb7b5a061b77d87a291de7d9ee82579d336d2a10fab3cced56411ce3dd601.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/ac54a83026b6bc28c448c3426e7da927c160c3e1d8b8b6217ca425862e1dda75.png)
+
+```text
+Maria, [2026.12.24 10:56]
+[ Foto ]
+
+Maria, [2026.12.24 10:56]
+Feliz Natal e força, Alexey! 🎅🎁
+
+Infinity, [2026.12.24 11:01]
+[ Foto ]
+
+marcilene, [2026.12.24 11:01]
+[ Foto ]
+
+Infinity, [2026.12.24 11:01]
+Gente linda e Abençoada 
+Desejo que tenham um Feliz, Santo e Próspero Natal para todos vós e toda a vossa Familia.
+Muitos Beijinhos
+😘
+
+Andrea Bispo, [2026.12.24 11:02]
+[ Foto ]
+
+Andrade, [2026.12.24 11:02]
+Bom dia a todos! Feliz Natal e que 2027 seja um ano repleto de prosperidade!🎄
+
+Eduardo, [2026.12.24 11:13]
+[ Foto ]
+
+Timóteo, [2026.12.24 11:13]
+Feliz Natal a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3fc2213c0540f3bdac789500113410585fb5f86b8b18b8843c1f3fbaf89d762f.png)
+[Contexto 2](../../assets/originals/4da20987da50e2a46b11c8d3e966001fc890badaef3bc64d11d47165ee89c617.png)
+[Contexto 3](../../assets/originals/8196e884514a555b8e2ed2c913568b2ee63d783b088670b5c82f011d4f5cea76.png)
+[Contexto 4](../../assets/originals/d25b1597c92c04700635dcccf875a6acdcf3cf3e331899a83fc1c57a42c19fe7.png)
+[Contexto 5](../../assets/originals/adcf7164e019b8c67068e20fed329681d1916f5f1677973b585f1d0330df4f3e.png)
+[Contexto 6](../../assets/originals/aeb99890d8282b519c2c34801b530405dfd5779bf433e01c204842a2ed212484.png)
+[Contexto 7](../../assets/originals/7e21bc8c652afabeb86f2848f388d1e7a1fd79d15fbe719cfc45684b29459cf1.png)
+[Contexto 8](../../assets/originals/ac54a83026b6bc28c448c3426e7da927c160c3e1d8b8b6217ca425862e1dda75.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/530c9f8ae58cf5e1fe7842aadbac5064c56a6f3386d3c6a67c48ad44587bd4ce.png)
+
+```text
+João Dias, [2026.12.24 10:46]
+[ Foto ]
+
+sirlene, [2026.12.24 10:49]
+[ Foto ]
+
+sirlene, [2026.12.24 10:49]
+[ Foto ]
+
+Andrea Bispo, [2026.12.24 10:54]
+[ Foto ]
+
+Francisca, [2026.12.24 10:54]
+[ Foto ]
+
+Maria, [2026.12.24 10:56]
+[ Foto ]
+
+Maria, [2026.12.24 10:56]
+Feliz Natal e força, Alexey! 🎅🎁
+
+Infinity, [2026.12.24 11:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42d15fe5e40ed5809bd39dbaf6ab231af25efd2c9ef058ae8e13cf57e6cf276d.png)
+[Contexto 2](../../assets/originals/6723aa5c7c3ca1f72d2bcbadcbf732a3140e28ea900d35cb9766986a0baf4d72.png)
+[Contexto 3](../../assets/originals/c1d711ce0420e81bb187d245462ac0fbfe84c62366f7a550d666daaad081708d.png)
+[Contexto 4](../../assets/originals/e7545402fafe35187e52a7735755dc7403d7569951c60bc20de4639fc8df5670.png)
+[Contexto 5](../../assets/originals/2289465e66b3d111aa73362def4749ab0ca8592e6ecdbcd0b112e796aa8ff7df.png)
+[Contexto 6](../../assets/originals/4444ec54aecd0354360c62ccb81d2bcb4f7f96c1f6ff73ebf3a561d7398cd7ce.png)
+[Contexto 7](../../assets/originals/16eedf2f2a34d9339d0336e1d91a6604d2579af1b9ad654b36ce694c9d14d86c.png)
+[Contexto 8](../../assets/originals/530c9f8ae58cf5e1fe7842aadbac5064c56a6f3386d3c6a67c48ad44587bd4ce.png)
+
