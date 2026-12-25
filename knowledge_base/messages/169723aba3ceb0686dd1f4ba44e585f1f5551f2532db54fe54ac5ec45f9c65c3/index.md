@@ -2241,3 +2241,166 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/efa4d8fc4aeeb4d88025307ec380132a994d2efd7d1d12e18b2e73603de3e654.png)
 [Contexto 8](../../assets/originals/e70e209b4ca83225773ea7696d93188f3e38e5e4541170146e909ca6ff733d94.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/d67e1afa9af93d1ae70272931f0f70c51fe3b9bbbce8c325809f763c012b4c3d.png)
+
+```text
+Alexandre, [2026.12.24 19:15]
+👏🏻👏🏻
+
+estersilva, [2026.12.24 19:16]
+[ Foto ]
+
+Yolanda, [2026.12.24 19:17]
+feliz natal para todos 🙏
+
+debora, [2026.12.24 19:18]
+boa noite bom natal
+
+Diane, [2026.12.24 19:18]
+[ Vídeo ]
+
+renato, [2026.12.24 19:18]
+Feliz natal a todos 🙏🙏🙏
+
+Hugo Valério Assistente, [2026.12.24 19:18]
+🎄🎅 FELIZ E SANTO NATAL A TODOS! 🙏🍀
+Quero desejar a todos os assistentes e parceiros um Natal cheio de saúde, paz, união e felicidade, junto das vossas famílias.
+Quero deixar também uma palavra especial de agradecimento ao nosso gestor Theodore e à nossa administradora, pela dedicação, paciência, liderança e apoio que nos dão diariamente. Obrigado por acreditarem na equipa, por nos orientarem e por estarem presentes nos momentos em que precisamos de ajuda.
+Tenho muito orgulho em fazer parte deste grupo. Somos mais do que colegas, somos uma equipa que deve caminhar unida, apoiar-se mutuamente e lutar pelos mesmos objetivos.
+Tenho a certeza de que somos dos melhores assistentes, não apenas pelo que fazemos, mas pela união, responsabilidade e espírito de equipa que devemos demonstrar todos os dias! 
+Que este Natal renove as nossas forças e que o próximo ano seja marcado por ainda mais crescimento, conquistas e sucessos para todos nós.
+Um grande abraço a todos. Feliz Natal!
+
+Mónica, [2026.12.24 19:19]
+Qual é o código?
+
+Gaspar, [2026.12.24 19:20]
+[ Foto ]
+
+Jorge Dias, [2026.12.24 19:20]
+hoje não há código, só volta a ter código terça-feira dia 29. a TIMI está de férias. 
+já foi anunciado
+
+gege, [2026.12.24 19:21]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.24 19:21]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e70e209b4ca83225773ea7696d93188f3e38e5e4541170146e909ca6ff733d94.png)
+[Contexto 2](../../assets/originals/87c7a9b4830d2b17d616564c738da3ff371fc51ad6aee43c2be419b91bfaeaf0.png)
+[Contexto 3](../../assets/originals/96af47f1fc270425d290061529bb53f00cfe4b172fc756a1be66b580270becd6.png)
+[Contexto 4](../../assets/originals/4cd536d147253641dac8f95cd545fa7eb8f1894012a5a5c9033336ace8e1b048.png)
+[Contexto 5](../../assets/originals/08323b2b31d9d303044929cb13029fd04e73bb26d4b14a2e9cc302038e18280e.png)
+[Contexto 6](../../assets/originals/62f0c73790723bb75cc7a14d2392cca993d8e6e1308ac4d994aff877396ba8f8.png)
+[Contexto 7](../../assets/originals/6c18ea712861371d289099ada7da02d026f8bd58c31c3fcbf032384be1a0b017.png)
+[Contexto 8](../../assets/originals/d67e1afa9af93d1ae70272931f0f70c51fe3b9bbbce8c325809f763c012b4c3d.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/c0cd3bf07b2f015bc03217bbad58b59a10b2564ea5d8422a61e9cd97a3fc90d0.png)
+
+```text
+larissa, [2026.12.24 19:12]
+A empresa está de férias do dia 24 até dia 28 de dezembro. durante esse período não vai funcionar os equipamentos
+
+CZ, [2026.12.24 19:12]
+[ Foto ]
+
+João Olívio, [2026.12.24 19:13]
+bom Natal para todos
+
+Epinto, [2026.12.24 19:13]
+[ Foto ]
+
+estersilva, [2026.12.24 19:13]
+[ Foto ]
+
+estersilva, [2026.12.24 19:15]
+Obrigada Timi pelo almoço e presentes de Natal,parecería incrivel e de  muito sucesso.obrigada James pelo reembolso e ajuda
+
+Alexandre, [2026.12.24 19:15]
+👏🏻👏🏻
+
+estersilva, [2026.12.24 19:16]
+[ Foto ]
+
+Yolanda, [2026.12.24 19:17]
+feliz natal para todos 🙏
+
+debora, [2026.12.24 19:18]
+boa noite bom natal
+
+Diane, [2026.12.24 19:18]
+[ Vídeo ]
+
+renato, [2026.12.24 19:18]
+Feliz natal a todos 🙏🙏🙏
+
+Hugo Valério Assistente, [2026.12.24 19:18]
+🎄🎅 FELIZ E SANTO NATAL A TODOS! 🙏🍀
+Quero desejar a todos os assistentes e parceiros um Natal cheio de saúde, paz, união e felicidade, junto das vossas famílias.
+Quero deixar também uma palavra especial de agradecimento ao nosso gestor Theodore e à nossa administradora, pela dedicação, paciência, liderança e apoio que nos dão diariamente. Obrigado por acreditarem na equipa, por nos orientarem e por estarem presentes nos momentos em que precisamos de ajuda.
+Tenho muito orgulho em fazer parte deste grupo. Somos mais do que colegas, somos uma equipa que deve caminhar unida, apoiar-se mutuamente e lutar pelos mesmos objetivos.
+Tenho a certeza de que somos dos melhores assistentes, não apenas pelo que fazemos, mas pela união, responsabilidade e espírito de equipa que devemos demonstrar todos os dias! 
+Que este Natal renove as nossas forças e que o próximo ano seja marcado por ainda mais crescimento, conquistas e sucessos para todos nós.
+Um grande abraço a todos. Feliz Natal!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d67e1afa9af93d1ae70272931f0f70c51fe3b9bbbce8c325809f763c012b4c3d.png)
+[Contexto 2](../../assets/originals/6e22938326d73ab98f7ea0229ece7f25e88d7576ad040e54b4df9d02267d2bde.png)
+[Contexto 3](../../assets/originals/35b36c45b15cd35b0926bed03e16bdbf833d002727858517f09354481f9a7995.png)
+[Contexto 4](../../assets/originals/1d5faf2ac7c310aef933e1035c7c3831da9ab0570c3c7e1bc4cb9f04c3afbc37.png)
+[Contexto 5](../../assets/originals/f7df112c10e59ce3b8308a8de093b9e1bc476770a703b607f84c9af817928f8f.png)
+[Contexto 6](../../assets/originals/e3349b54bb5f026795078b009cd71f033e218c4de0b2ed730e64dadeb36f6a52.png)
+[Contexto 7](../../assets/originals/92dec8c4c8c3ced4596e26fe77a285562b83c91d73548931eeaab005b25f3b0d.png)
+[Contexto 8](../../assets/originals/c0cd3bf07b2f015bc03217bbad58b59a10b2564ea5d8422a61e9cd97a3fc90d0.png)
+
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/1cb6dd06908d11a5c70fceb102a8bff4329b2358d14264d94e23b158fe5d6d1d.png)
+
+```text
+raquel, [2026.12.24 19:11]
+Qual é o código de hoje ?
+
+Silvestre Bettencourt Huerta, [2026.12.24 19:11]
+[ Foto ]
+
+Juliana Fernandes, [2026.12.24 19:11]
+bora pra cima aproveitar esse data e mostrar a time pra família e amigos
+
+Epinto, [2026.12.24 19:12]
+[ Foto ]
+
+Epinto, [2026.12.24 19:12]
+[ Foto ]
+
+larissa, [2026.12.24 19:12]
+A empresa está de férias do dia 24 até dia 28 de dezembro. durante esse período não vai funcionar os equipamentos
+
+CZ, [2026.12.24 19:12]
+[ Foto ]
+
+João Olívio, [2026.12.24 19:13]
+bom Natal para todos
+
+Epinto, [2026.12.24 19:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c0cd3bf07b2f015bc03217bbad58b59a10b2564ea5d8422a61e9cd97a3fc90d0.png)
+[Contexto 2](../../assets/originals/68a3105ee425c6898c46ea4064ece1089702384ff444f2d172c55b42ed522c0b.png)
+[Contexto 3](../../assets/originals/c012185ec6349289b1aa63f37f7d430b6cfdbd3ed00555f2fdeb131d08d50d02.png)
+[Contexto 4](../../assets/originals/0ae5d2b8f3c6e29bc5b858fb8eb9713fc88eaec4f7fff3b185c1644784da33a6.png)
+[Contexto 5](../../assets/originals/3820aacdf54164b7d5fea2918ffed86871321bb4735727ad2217308ea659ef35.png)
+[Contexto 6](../../assets/originals/ef83a71b8d3c78a53fd2441af24ce4dc05aa8656881cc589906164019e0ddf96.png)
+[Contexto 7](../../assets/originals/d71b69945b3c884e9e72bb6147a43b950f36f95a8f7e1ae1f3a7973a391c1ecd.png)
+[Contexto 8](../../assets/originals/1cb6dd06908d11a5c70fceb102a8bff4329b2358d14264d94e23b158fe5d6d1d.png)
+
