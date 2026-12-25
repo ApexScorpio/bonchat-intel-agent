@@ -2537,3 +2537,134 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/8e332a49b863b3578d3f60250c41fe710d766df5e27e9cb69b3c51382f843338.png)
 [Contexto 9](../../assets/originals/429ae138145712ab9b0973cc52f0c34f906727ff22ef9583bf6dcf6e8f225145.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/06dd24e02f8b9d9c629cc49187a79caeb1c57ef151953f13a58679f5420ef991.png)
+
+```text
+carla, [2026.12.24 18:55]
+Obrigada ao meu Gerente Theodore pela ajuda e por todo o apoio
+
+Mena, [2026.12.24 18:55]
+qual o codigo de hoje para por a bicicleta andar
+
+Susana leal Assistente, [2026.12.24 18:55]
+[ Foto ]
+
+Francisco, [2026.12.24 18:56]
+Hoje não há códigos
+
+Alvim costa, [2026.12.24 18:56]
+Hj é dia de pausa na bicicleta
+
+Alvim costa, [2026.12.24 18:56]
+Dia de revisão
+
+Ana, [2026.12.24 18:57]
+[ Foto ]
+
+Ana, [2026.12.24 18:57]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Daniel Pinto, [2026.12.24 18:58]
+Hoje recebi a minha primeira transferência!! Muito obrigado james!!!
+
+Pedro Silva, [2026.12.24 19:00]
+Feliz Natal para todos
+
+Costa, [2026.12.24 19:01]
+[ Foto ]
+
+Costa, [2026.12.24 19:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/429ae138145712ab9b0973cc52f0c34f906727ff22ef9583bf6dcf6e8f225145.png)
+[Contexto 2](../../assets/originals/3ad28eb0333ccd59a0900f465ff002eac7422dea8bc9bc9493eae081532d1f82.png)
+[Contexto 3](../../assets/originals/ecc60ed7562f35ce67ba4008670896e11887594be6a000301fbd63d152489e5f.png)
+[Contexto 4](../../assets/originals/dcb2574033416222b667f9b8e66d96fefb523522c0db74e40756818a855f06c4.png)
+[Contexto 5](../../assets/originals/a18db9184428ff1ae4664f979cfa25ac6c3bdf26ebadb0aa42de874cf5bd3c62.png)
+[Contexto 6](../../assets/originals/a4f26941638cd3d93fd29f11dd2d096790af89b33d0c5e2ecc17c5fe9f63dafa.png)
+[Contexto 7](../../assets/originals/69bda96734ab2f88f943735c43adcf386048620001485100e4c188519b6e3347.png)
+[Contexto 8](../../assets/originals/06dd24e02f8b9d9c629cc49187a79caeb1c57ef151953f13a58679f5420ef991.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/e6a962b5914693abf3ff987dc4c2f7a6e5eb76e511704b2b98abaa583d824eb4.png)
+
+```text
+carla, [2026.12.24 18:53]
+[ Foto ]
+
+Rosana Sousa, [2026.12.24 18:53]
+[ Foto ]
+
+carla, [2026.12.24 18:53]
+[ Foto ]
+
+Rosana Sousa, [2026.12.24 18:54]
+[ Foto ]
+
+carla, [2026.12.24 18:55]
+Obrigada ao meu Gerente Theodore pela ajuda e por todo o apoio
+
+Mena, [2026.12.24 18:55]
+qual o codigo de hoje para por a bicicleta andar
+
+Susana leal Assistente, [2026.12.24 18:55]
+[ Foto ]
+
+Francisco, [2026.12.24 18:56]
+Hoje não há códigos
+
+Alvim costa, [2026.12.24 18:56]
+Hj é dia de pausa na bicicleta
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/06dd24e02f8b9d9c629cc49187a79caeb1c57ef151953f13a58679f5420ef991.png)
+[Contexto 2](../../assets/originals/eef438f6d1b7ba4ac0ce92bf522db797bcafc8ace759405c561c5bf99d2d9bad.png)
+[Contexto 3](../../assets/originals/778a8c3bb04ab03ee987ed51f342b106ee1b0387e3d59263ce7eb55f85058294.png)
+[Contexto 4](../../assets/originals/95b1040da770c5bb783997d4bd75598b9fdfa11f47b711915f354e5d61cb58f4.png)
+[Contexto 5](../../assets/originals/40b318b7db1fbe6011db2512f32c173ee02009b30911f3d28c8a9a55256308f5.png)
+[Contexto 6](../../assets/originals/0073272e135188fb74a9984ec65b0bdb6d1e6a9b8bfa0514d7b970a22716988d.png)
+[Contexto 7](../../assets/originals/d351e5e6d22ede14ade03d26a99dfd9ee547c911c9ff857cd7398a3f27a0a31f.png)
+[Contexto 8](../../assets/originals/e6a962b5914693abf3ff987dc4c2f7a6e5eb76e511704b2b98abaa583d824eb4.png)
+
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/ff05109683f2e8fa271cc0c4dee4b02e4b2b8d524b813e96548acf9be0cdc6db.png)
+
+```text
+carla, [2026.12.24 18:53]
+[ Foto ]
+
+carla, [2026.12.24 18:53]
+[ Foto ]
+
+carla, [2026.12.24 18:53]
+[ Foto ]
+
+carla, [2026.12.24 18:53]
+[ Foto ]
+
+Rosana Sousa, [2026.12.24 18:53]
+[ Foto ]
+
+carla, [2026.12.24 18:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e6a962b5914693abf3ff987dc4c2f7a6e5eb76e511704b2b98abaa583d824eb4.png)
+[Contexto 2](../../assets/originals/1523d0745d6c26452fcbad31ebe590a807014f91ea3728ef7fe31d9d05585119.png)
+[Contexto 3](../../assets/originals/05a6563bc6383259657853e49815d3ec4f32e8148bdce198168f8f03c613dc85.png)
+[Contexto 4](../../assets/originals/34c8107dfa90924e36eb284f5c16786230f7b1064b709f6d6826d0d896367dca.png)
+[Contexto 5](../../assets/originals/ca88ffea614d37dde0cead30aff6c15728fd82298b1b6ed53816fc12549de4a8.png)
+[Contexto 6](../../assets/originals/fb042b6ac23481a42a1821c257899bd277b9344f36b6ed396a585afd994545c4.png)
+[Contexto 7](../../assets/originals/05e36d04d28625f8f2801d3e42ec2f9121f3565ce070f24a1e98136303e9c6a2.png)
+[Contexto 8](../../assets/originals/ff05109683f2e8fa271cc0c4dee4b02e4b2b8d524b813e96548acf9be0cdc6db.png)
+
