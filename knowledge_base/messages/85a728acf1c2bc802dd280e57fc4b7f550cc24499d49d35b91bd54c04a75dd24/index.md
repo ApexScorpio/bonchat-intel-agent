@@ -11110,3 +11110,108 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/edb303509add20e5d62f5e63372cf94460bca036623a010e91250a25932cb3ef.png)
 [Contexto 8](../../assets/originals/9422f85fabae1311cbad7b1dc05a9a0bc772cce2328948f6ad5caf0acb6edf37.png)
 
+## Bloco 191
+
+[Imagem de contexto](../../assets/originals/a214bca42025a9db46db42f3da6f59008a09645dcf5d7fa00f345862a8ea4f91.png)
+
+```text
+carla, [2026.12.24 11:06]
+[ Foto ]
+
+carla, [2026.12.24 11:06]
+[ Foto ]
+
+carla, [2026.12.24 11:06]
+[ Foto ]
+
+carla, [2026.12.24 11:06]
+[ Foto ]
+
+R M M B, [2026.12.24 11:07]
+afinal também há dias úteis em que não se ativa o equipamento, nunca fomos avisados, as férias de uma empresa não se avisam na véspera. estes dias não podem ser descontados dos 365 dias úteis do equipamento
+
+Ale, [2026.12.24 11:07]
+Hoje pelo menos deveria ter código
+
+Sandra, [2026.12.24 11:08]
+também estava a espera do código
+
+Narciso, [2026.12.24 11:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/980f4974eecd06cbdf7aa0099afa87dc9a83d6504c9d86487a1a12b5e81d9b9f.png)
+[Contexto 2](../../assets/originals/8e5c805a983bc9a11f1014d64c170f5dd144d4e395ef81f6e793ed3c3ec19ab1.png)
+[Contexto 3](../../assets/originals/e96d384ffd29c7122c998a920b354a2445c943dbb53ef77003b541d7cdd15515.png)
+[Contexto 4](../../assets/originals/86a86cc044bbd43604acd819373c642aa4ced04e48c74f7b48bf0373e1eceff9.png)
+[Contexto 5](../../assets/originals/26f3c14ac41a8fe29448f42aa69def586f7923cf6fa5293b16ce1f9d1b0b138b.png)
+[Contexto 6](../../assets/originals/da70efc32dfdf17e53874a701c5f3192f4b70bc0b0d0a060e2d4b4863cb93235.png)
+[Contexto 7](../../assets/originals/5d562a922f6d90329c81dc9f71288ae98e5b7a638b128ed8d5489a346dcc98e1.png)
+[Contexto 8](../../assets/originals/a214bca42025a9db46db42f3da6f59008a09645dcf5d7fa00f345862a8ea4f91.png)
+
+## Bloco 192
+
+[Imagem de contexto](../../assets/originals/d1649e4396d6cb6852bc64b7eab346d7aa2467e30e9b02080e4f3277a2606f66.png)
+
+```text
+Neves, [2026.12.24 11:06]
+[ Foto ]
+
+carla, [2026.12.24 11:06]
+[ Foto ]
+
+carla, [2026.12.24 11:06]
+[ Foto ]
+
+carla, [2026.12.24 11:06]
+[ Foto ]
+
+carla, [2026.12.24 11:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a214bca42025a9db46db42f3da6f59008a09645dcf5d7fa00f345862a8ea4f91.png)
+[Contexto 2](../../assets/originals/e5ec648c6a12929ca3da8409dbf80d45ce1d96d8891807afa27494cd469f5dbd.png)
+[Contexto 3](../../assets/originals/be2bfc9e993a7676eb608bebea51a60155e4e4c215bae2991e6842a2dacbb534.png)
+[Contexto 4](../../assets/originals/4900f94063f6d193a6a51cd392628802d758cf2bba46c51ef23036655fa5052d.png)
+[Contexto 5](../../assets/originals/7a8b6a5684fce7bd494edb43bc6ef598370225a40b056defeffb547d7aabca37.png)
+[Contexto 6](../../assets/originals/03983af63fa7d07b50593f7cc2cfa30a06dd3f1eae3ea95d3fdb9bcc7ce60f1b.png)
+[Contexto 7](../../assets/originals/98dbb0e2bc42e5afd17b886fe39e2eb2e2076ac49dacb7bcf52fe6d99665a984.png)
+[Contexto 8](../../assets/originals/d1649e4396d6cb6852bc64b7eab346d7aa2467e30e9b02080e4f3277a2606f66.png)
+
+## Bloco 193
+
+[Imagem de contexto](../../assets/originals/5ff92af5f3deeed685cc382ba5c6a9995f8f9737f376ba8df523ea43fa6c8490.png)
+
+```text
+Andrea Bispo, [2026.12.24 11:05]
+[ Foto ]
+
+Neves, [2026.12.24 11:06]
+[ Foto ]
+
+Neves, [2026.12.24 11:06]
+[ Foto ]
+
+Neves, [2026.12.24 11:06]
+[ Foto ]
+
+Neves, [2026.12.24 11:06]
+[ Foto ]
+
+carla, [2026.12.24 11:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42860b107caab99f438919bc73450254c8b3350e2c5e3c771affe782b3418bdb.png)
+[Contexto 2](../../assets/originals/b97ceed7b9deb68ab767a39d9dca32cff1f79f18c9e91b5690d290a87cbec5e1.png)
+[Contexto 3](../../assets/originals/0b35279081e9fae8b58a5f2c5af819aa89cd54ba17a485a3930777663df655be.png)
+[Contexto 4](../../assets/originals/c4ae65bc248c3041c29e294ed17109fc6427f54a54be4fcc20cf9d886a370f9c.png)
+[Contexto 5](../../assets/originals/010bf86e81008492d8929fbfa9bb37562ed7266b1d37051fe4766486282f47d2.png)
+[Contexto 6](../../assets/originals/f1ece0d4c9e1032b93fc220e7e6c01388bc3b5d52bb0fed038b4c0d1ab8d8007.png)
+[Contexto 7](../../assets/originals/b703e10650841f71a614b2ed9acf7fcfc304ba5f908c6026d19256340cde8dff.png)
+[Contexto 8](../../assets/originals/5ff92af5f3deeed685cc382ba5c6a9995f8f9737f376ba8df523ea43fa6c8490.png)
+
