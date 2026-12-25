@@ -980,3 +980,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1065656193797edd64ead09730a656589c2d0a824dad1751f79feb549ebd41c7.png)
 [Contexto 8](../../assets/originals/cd571e0a8d8fdfe35ca7232e1c65afa4138f3ab45be3f6d36d2ed6883dcf238d.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/35c7165fd0a23b70d58296162758d05ebbf54c7a3186eb5bddd10a5437775d7d.png)
+
+```text
+Alicia, [2026.12.24 11:02]
+[ Foto ]
+
+Alicia, [2026.12.24 11:02]
+Mais uma retirada feita com sucesso
+
+Emanuel Q, [2026.12.24 11:02]
+código da bicicleta?
+
+Alicia, [2026.12.24 11:02]
+Hoje até segunda não tem
+
+roxana montes, [2026.12.24 11:04]
+Bom dia não vai a ver código porque
+
+carla, [2026.12.24 11:07]
+[ Foto ]
+
+carla, [2026.12.24 11:07]
+[ Foto ]
+
+carla, [2026.12.24 11:07]
+[ Foto ]
+
+carla, [2026.12.24 11:07]
+[ Foto ]
+
+carla, [2026.12.24 11:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd571e0a8d8fdfe35ca7232e1c65afa4138f3ab45be3f6d36d2ed6883dcf238d.png)
+[Contexto 2](../../assets/originals/c5830e0544c846b3162d7a721603880d93d3fc54fc4a94509e5b7eb48dcb45f7.png)
+[Contexto 3](../../assets/originals/0779c2932d7019b9da9a443c9f64b77345d79308587a432500df5635c6df1f76.png)
+[Contexto 4](../../assets/originals/b5cc1fc664cf02a9ca5c29d23530f486a55e309c92897da990c2a3d515303dcc.png)
+[Contexto 5](../../assets/originals/fea87f2620f8d4a24cc64cd75946157e2cefb66d6598057d055a9efa832a34b6.png)
+[Contexto 6](../../assets/originals/b7519335d5f8f968d62d5233c481448d2f18424c10d5c1667daec89d628bae0c.png)
+[Contexto 7](../../assets/originals/ff6b856249504c4380b3e742b69b718fdb708cfce03f54cae411e5bac4d1e1b4.png)
+[Contexto 8](../../assets/originals/35c7165fd0a23b70d58296162758d05ebbf54c7a3186eb5bddd10a5437775d7d.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/e4eed6ad85565066f6b258500bab48e597fb4d7016d77686c6f28128301bf005.png)
+
+```text
+Andrea Bispo, [2026.12.24 10:54]
+[ Foto ]
+
+Aline, [2026.12.24 10:54]
+[ Foto ]
+
+diego, [2026.12.24 10:59]
+Bom-dia timi
+
+FabioPires, [2026.12.24 10:59]
+Bom dia e bom Natal para todos!
+
+Amélia, [2026.12.24 11:00]
+Olá a todos, hoje estou muito feliz. Ofereci presentes de Natal a 7 colegas e hoje eles escolheram participar no período de experiência. Já ajudei 5 colegas a participar no período de experiência.
+
+Alicia, [2026.12.24 11:02]
+[ Foto ]
+
+Alicia, [2026.12.24 11:02]
+Mais uma retirada feita com sucesso
+
+Emanuel Q, [2026.12.24 11:02]
+código da bicicleta?
+
+Alicia, [2026.12.24 11:02]
+Hoje até segunda não tem
+
+roxana montes, [2026.12.24 11:04]
+Bom dia não vai a ver código porque
+
+carla, [2026.12.24 11:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/35c7165fd0a23b70d58296162758d05ebbf54c7a3186eb5bddd10a5437775d7d.png)
+[Contexto 2](../../assets/originals/8fccd928e0ad69cc91251d39c1aa9411b284b2feb613235b1c3c11c98541e59d.png)
+[Contexto 3](../../assets/originals/a94b592466668866ed2b670dd95562e69d3c4bc87449f792aae2b50b526a1933.png)
+[Contexto 4](../../assets/originals/2f6461c100afed59c2757b4b9b374d8243d825285a5f42e1bff272461ae5e722.png)
+[Contexto 5](../../assets/originals/9e3dce48a884e78f1253937ca19cc2bc5bcfc687aba6c442fb49d6e29f44b8d6.png)
+[Contexto 6](../../assets/originals/fe4b9b42afbc3ec4771e47ab59c8fabf9b79b9537598a65b302caa87f3d3ff63.png)
+[Contexto 7](../../assets/originals/fb4714eb6633f9ea10a3bb8841c7a5779d700d76798da5845069e4276b4a3a11.png)
+[Contexto 8](../../assets/originals/e4eed6ad85565066f6b258500bab48e597fb4d7016d77686c6f28128301bf005.png)
+
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/086a320ef67d13e4131cc06edc62d19a2f3061312bcf3bf35d47f38a6e2d9bc6.png)
+
+```text
+Patrícia, [2026.12.24 10:41]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.24 10:48]
+feliz Natal a todos e tudo de bom para família de Timi.
+
+Martins, [2026.12.24 10:53]
+Bom dia Feliz natal
+
+Elisa, [2026.12.24 10:53]
+[ Foto ]
+
+bruno silva, [2026.12.24 10:53]
+Bom dia
+
+Elisa, [2026.12.24 10:53]
+[ Vídeo ]
+
+Elisa, [2026.12.24 10:54]
+Sou a Elisa e hoje recrutei com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+Recebi 3 sorteios; 50 USDT 100 USDT 200 USDT
+
+Recompensas acumuladas hoje: 755 USDT
+
+Um agradecimento especial ao meu gestor Theodore e ao apoio e orientação da empresa TIMI 🙏
+
+Andrea Bispo, [2026.12.24 10:54]
+[ Foto ]
+
+Aline, [2026.12.24 10:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/de3f8639f996d9339b7e761637c076a640c38cab040877e4f92bc5db5f631709.png)
+[Contexto 2](../../assets/originals/c5d02034a673f440878a58d7d5b104432fff5558aff4f25dccd15818b0e4d5e1.png)
+[Contexto 3](../../assets/originals/59d2718ecbbdc2ffe1e16f4ab1ff5e8dbd2e50d5f44a3128080970b51f5742dc.png)
+[Contexto 4](../../assets/originals/17da9971b2baad12f496eebf7043ee9d114a5425e8139305899f6b8d39566b05.png)
+[Contexto 5](../../assets/originals/0b1fcdd99f18efd1fa3840cf37120b354e3a1eb1a6f6362e08c1be669f2b8a27.png)
+[Contexto 6](../../assets/originals/2eead6a7e98e2e4a838ba47ae27d4833735056f213459992ca926e4d48f8eced.png)
+[Contexto 7](../../assets/originals/e8569283b9546b8fbf4cc71bc9040365947033bdc75b6ece62384ee12aefdc9d.png)
+[Contexto 8](../../assets/originals/086a320ef67d13e4131cc06edc62d19a2f3061312bcf3bf35d47f38a6e2d9bc6.png)
+
