@@ -6188,3 +6188,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/267355d06544805649dba4aec6eb6bf53ef97cb7009fd3c78aacbc156146b363.png)
 [Contexto 8](../../assets/originals/e06b1711e17af4a4f9a2bf3ad3ac84e393866f14997d07125409272e463e0e82.png)
 
+## Bloco 110
+
+[Imagem de contexto](../../assets/originals/2fdf11d315cbb0dcc90adcb985417b14cc5d5af1d47ad859d02fc63ff5076bd5.png)
+
+```text
+Lucas Passos, [2026.12.24 14:44]
+[ Foto ]
+
+Lucas Passos, [2026.12.24 14:44]
+[ Foto ]
+
+Lucas Passos, [2026.12.24 14:45]
+[ Foto ]
+
+Lucas Passos, [2026.12.24 14:45]
+[ Foto ]
+
+Lucas Passos, [2026.12.24 14:45]
+[ Foto ]
+
+Maria, [2026.12.24 14:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4be7101fa72136d7dc06ab310a9596a3171f1724d293ef5d67232e87f0fcba36.png)
+[Contexto 2](../../assets/originals/034a26747583be1c58172d53e2c05cedf186e78a63b22f039673d223ecfee2e7.png)
+[Contexto 3](../../assets/originals/69907ba4367469eec947bbd0cec3b428e25211a65ce1f15971bce79e660c87f1.png)
+[Contexto 4](../../assets/originals/fc70da94751fb50aef9e98793b13f79b390a4e5d96744222da78edffb125d9ae.png)
+[Contexto 5](../../assets/originals/0251604332ca07476c8cb44e988bafe76771cea1e384b2085021b62272c00264.png)
+[Contexto 6](../../assets/originals/7c3eb8816adee119975b09eba65af45a41ec42b2da8d86d6dcd5e185497eba44.png)
+[Contexto 7](../../assets/originals/54dabf00b49e6fb893dcefb1186775db13021d1cbf2c1663c995583335a25687.png)
+[Contexto 8](../../assets/originals/2fdf11d315cbb0dcc90adcb985417b14cc5d5af1d47ad859d02fc63ff5076bd5.png)
+
+## Bloco 111
+
+[Imagem de contexto](../../assets/originals/35d0e8613ee999905ab967af675c324c42e227d0e95442fd6e52f761fffaca54.png)
+
+```text
+TIMI, [2026.12.24 14:42]
+[ Foto ]
+
+TIMI, [2026.12.24 14:42]
+[ Foto ]
+
+TIMI, [2026.12.24 14:42]
+🎄 O Natal não é apenas um momento de reunião, mas também uma boa oportunidade para partilhar alegria e expressar cuidado.
+
+💐 A TIMI incentiva cada parceiro a contactar ativamente o seu gestor e solicitar os custos do presente de Natal, para preparar uma surpresa festiva aos amigos à sua volta.
+
+❤️ Vamos juntos transmitir o espírito de equipa positivo, fraterno e de entreajuda da TIMI, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+Lucas Passos, [2026.12.24 14:44]
+[ Foto ]
+
+Lucas Passos, [2026.12.24 14:44]
+[ Foto ]
+
+Lucas Passos, [2026.12.24 14:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2fdf11d315cbb0dcc90adcb985417b14cc5d5af1d47ad859d02fc63ff5076bd5.png)
+[Contexto 2](../../assets/originals/118efe22a4ed57a6f4830fb62040935997637723d66d460c3a82c5dd8edad182.png)
+[Contexto 3](../../assets/originals/fc5ca07ae82e1131894efbf921002445426ce5d7ab0ad88cafb32b3d001fd258.png)
+[Contexto 4](../../assets/originals/93340beed20ae6284d30ce9915cb06ea905e2602198f130488798e65eb075dc3.png)
+[Contexto 5](../../assets/originals/e59d4341a9859213347ad766f45eb5b39459f5ef12f69a0a411af0fdf6ab2b48.png)
+[Contexto 6](../../assets/originals/aee72319a06e8b607a29bf164db60c7ece308918741561814a821ccc61a40c88.png)
+[Contexto 7](../../assets/originals/0fb05ebc812482caad485a9b1395f7a44866d8d132508d1a66e8224f2b90e0a0.png)
+[Contexto 8](../../assets/originals/35d0e8613ee999905ab967af675c324c42e227d0e95442fd6e52f761fffaca54.png)
+
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/85fe967b56870850fc36991a134cfae6d2a4b05c00d108c78731c90b95a6776e.png)
+
+```text
+TIMI, [2026.12.24 14:42]
+[ Foto ]
+
+TIMI, [2026.12.24 14:42]
+[ Foto ]
+
+TIMI, [2026.12.24 14:42]
+[ Foto ]
+
+TIMI, [2026.12.24 14:42]
+[ Foto ]
+
+TIMI, [2026.12.24 14:42]
+[ Foto ]
+
+TIMI, [2026.12.24 14:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ee29b93e3227c96bc949468d93540c66bf9f7ba70903a35aa255e3ce718e2906.png)
+[Contexto 2](../../assets/originals/e30b606c7819ee3b7395a72f30afcd44f1b1ecb1aa0c888be21ef30d69ce22aa.png)
+[Contexto 3](../../assets/originals/f6194d6d4b74b4b7b3a5f58d60a53677086e775c3c1e1da433c7ab1e940f626f.png)
+[Contexto 4](../../assets/originals/47f1ac2df7af1703047d01e114303fb9e6304bc43062b71688820b9441f55569.png)
+[Contexto 5](../../assets/originals/32ccd968d0ee653f62a6c5934431995760c1faf8a12d8dc5507bc434bc847c72.png)
+[Contexto 6](../../assets/originals/d65d5b56685f74cf485dde9c0b072648109af03533d118019bb3de41c3ea776a.png)
+[Contexto 7](../../assets/originals/dde995f0e72818f598c41b8077acf3c4675557f90e2e55be9876c6da49bda8b8.png)
+[Contexto 8](../../assets/originals/85fe967b56870850fc36991a134cfae6d2a4b05c00d108c78731c90b95a6776e.png)
+
