@@ -8940,3 +8940,227 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/08dfa98625745c058c3a4755b687b4360c3a171cafa35cb1d996e6c85c97a591.png)
 [Contexto 8](../../assets/originals/2da1dfe03e0ed2b73385ff0822c3a6734d4ea75cf8636464e34ee642e56b9b9c.png)
 
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/5ef41b62484efe3646fa6f02d83d17ddd658d7271f046dc8d28e2ece52b94397.png)
+
+```text
+Marisa Sousa, [2026.12.24 12:20]
+[ Foto ]
+
+Marisa Sousa, [2026.12.24 12:20]
+Mais um recebimento, Gratidão Timi, Gestor Alexey, toda a equipa . Feliz Natal a todos 🌲❤️🙏😊
+
+l, [2026.12.24 12:21]
+Não a código hoje ?
+
+Joana, [2026.12.24 12:23]
+bom natal a todos
+
+Joana, [2026.12.24 12:23]
+hoje não há código?
+
+Francisco, [2026.12.24 12:23]
+Também estou no TIMI há mais de um ano desta vez as férias são só três dias mas calharam num fim de semana
+
+bruno Simeão, [2026.12.24 12:23]
+bom natal e muitas felicidades a todos e que sejam felizes é o mais importante saude e felicidades.
+
+Mihai Andrei, [2026.12.24 12:23]
+Código?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:24]
+até dia 29 Dezembro não vai ter código de bicicleta,  de resgate nem levantamento. 
+férias da empresa!
+Crãciun fericit!
+
+Arsenio, [2026.12.24 12:24]
+@Marisa Sousa Parabéns recebeste um bom pagamento 👏🏻👏🏻
+
+Natasha, [2026.12.24 12:25]
+Juntei-me à TIMI há muito tempo. Embora hoje, durante o feriado, os membros da minha equipa estejam um pouco preocupados, disse-lhes que é normal, porque durante o feriado todos precisam de descansar. Após o feriado, podemos continuar a trabalhar normalmente. Através do feriado, podemos organizar melhor as atividades, e o nosso gestor também pagará as despesas, por isso os membros da minha equipa compreendem perfeitamente.
+
+Arliany, [2026.12.24 12:26]
+[ Foto ]
+
+Jhonatan, [2026.12.24 12:27]
+achas que faz algum sentido oque estás a dizer ? alguma vez a Timi nos deu motivo para desconfiar ?? isso não é coisa a se dizer. espero muito que os administradores dêem uma atenção especial para esse seu conselho as pessoas !!
+
+Fernandes, [2026.12.24 12:27]
+[ Foto ]
+
+Ricardo Santos, [2026.12.24 12:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2da1dfe03e0ed2b73385ff0822c3a6734d4ea75cf8636464e34ee642e56b9b9c.png)
+[Contexto 2](../../assets/originals/f0591289b29197c319cb326e3b12ebd6cdb7ae23e2836f96f358f8f324877b8d.png)
+[Contexto 3](../../assets/originals/a3c3c977413e670c3518dc809e41cc068dc9220fbe494b723a486b33e652bd91.png)
+[Contexto 4](../../assets/originals/47ec7764654d35916fc2503606a22ca1402ec4990b64b3f6678048cefe80e46c.png)
+[Contexto 5](../../assets/originals/761862f8cc2010103de3516bbdce12b1964f7847ae090526cd9f409c8083ac45.png)
+[Contexto 6](../../assets/originals/ff4025a3e9ea1b39dea160ac57e8cf245b743280d93b11a2ef6d02f8cf08bdca.png)
+[Contexto 7](../../assets/originals/b86ee31a5b241eea417e9e459e833173ae3c72c5b69cb2310321ef0127925655.png)
+[Contexto 8](../../assets/originals/5ef41b62484efe3646fa6f02d83d17ddd658d7271f046dc8d28e2ece52b94397.png)
+
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/61d09931499f9abb367a5874f18912cf4b78d97433c82c5e85c4e4ae5e968aae.png)
+
+```text
+Salvador, [2026.12.24 12:18]
+Sou o Salvador e hoje consegui recrutar com sucesso 1 novo membro para a equipa 🙏
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 100 USDT, 30 USDT
+📈 Recompensas acumuladas de hoje: 345 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Botequim, [2026.12.24 12:18]
+sim, podes convidar, entrar dinheiro pode, mas sair é que não, são espertos
+
+Santos, [2026.12.24 12:18]
+🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨
+
+EU ESTOU NA TIMI A MAIS DE UM ANO , E NUNCA VI E NEM OUVI ESTÁ REGRA DA EMPRESA TIMI, NO ANO PASSADO SÓ FOI FERIADO NO DIA 25 DE JANEIRO E 1 DE JANEIRO. PORTANTO ESPERO QUE REALMENTE ESTÁ INFORMAÇÃO ( REGRA) DA TIMI SEJA REALMENTE VERDADEIRA.
+
+
+ESPERO QUE TODOS JOGUEM NO SEGURO E NÃO FAÇAM NADA QUE SE POSSAM ARREPENDER . AO MENOS A TIMI NOS INFORMASSE ISSO 2 OU 3 DIAE ANTES .
+
+Mayeuris, [2026.12.24 12:19]
+[ Foto ]
+
+Botequim, [2026.12.24 12:19]
+aconselho toda a gente a não investir até janeiro, isto não é bom sinal
+
+Santos, [2026.12.24 12:19]
+🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨
+
+EU ESTOU NA TIMI A MAIS DE UM ANO , E NUNCA VI E NEM OUVI ESTÁ REGRA DA EMPRESA TIMI, NO ANO PASSADO SÓ FOI FERIADO NO DIA 25 DE JANEIRO E 1 DE JANEIRO. PORTANTO ESPERO QUE REALMENTE ESTÁ INFORMAÇÃO ( REGRA) DA TIMI SEJA REALMENTE VERDADEIRA.
+
+
+ESPERO QUE TODOS JOGUEM NO SEGURO E NÃO FAÇAM NADA QUE SE POSSAM ARREPENDER . AO MENOS A TIMI NOS INFORMASSE ISSO 2 OU 3 DIAE ANTES .
+
+Cristina, [2026.12.24 12:20]
+Olá a todos! Sou a Cristina.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Marisa Sousa, [2026.12.24 12:20]
+[ Foto ]
+
+Marisa Sousa, [2026.12.24 12:20]
+Mais um recebimento, Gratidão Timi, Gestor Alexey, toda a equipa . Feliz Natal a todos 🌲❤️🙏😊
+
+l, [2026.12.24 12:21]
+Não a código hoje ?
+
+Joana, [2026.12.24 12:23]
+bom natal a todos
+
+Joana, [2026.12.24 12:23]
+hoje não há código?
+
+Francisco, [2026.12.24 12:23]
+Também estou no TIMI há mais de um ano desta vez as férias são só três dias mas calharam num fim de semana
+
+bruno Simeão, [2026.12.24 12:23]
+bom natal e muitas felicidades a todos e que sejam felizes é o mais importante saude e felicidades.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ef41b62484efe3646fa6f02d83d17ddd658d7271f046dc8d28e2ece52b94397.png)
+[Contexto 2](../../assets/originals/dc0b58721319b2e593b9b5c96f272d1efc67dc12473308759ce7ca84bc686a09.png)
+[Contexto 3](../../assets/originals/ef7f00c3f46f66476d0bacb0370b117620438fee6c1f438a7c2f0ad3a4af7908.png)
+[Contexto 4](../../assets/originals/beec2183bc43838739c3dfa454e192b12b61097b0fd426ef3ed99725a8433104.png)
+[Contexto 5](../../assets/originals/f22019f8f6887823be3cfccd5fa88fc1e3fb92a66be54a516f3ad1bf27e8680e.png)
+[Contexto 6](../../assets/originals/6acafb454cad3b00f0730214d490cfdf4d1d30fa3c258a70b1d1bb5287d03b24.png)
+[Contexto 7](../../assets/originals/7638a7f754e8f7f9ca6d372904bd0f712ff1023b31d58c08462b84c037437001.png)
+[Contexto 8](../../assets/originals/61d09931499f9abb367a5874f18912cf4b78d97433c82c5e85c4e4ae5e968aae.png)
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/215df4be1ee218287358cc0765b66f066e88a149ca501d4a9dff5f522e16ac15.png)
+
+```text
+Salvador, [2026.12.24 12:13]
+[ Foto ]
+
+Eug, [2026.12.24 12:14]
+Feliz Natal
+
+Patricia, [2026.12.24 12:15]
+Onde está o código de hoje?
+
+gege, [2026.12.24 12:15]
+Não tem
+
+Salvador, [2026.12.24 12:15]
+[ Foto ]
+
+Salvador, [2026.12.24 12:15]
+A minha rede teve um pequeno problema, mas não afetou nada. Tive muita sorte: no sorteio, ganhei um total de 150 USDT. 😂👏👏👏👏
+
+Cardoso, [2026.12.24 12:16]
+Alguém sabe se dá para convidar novos parceiros, como a equipa financeira está de férias
+
+Cardoso, [2026.12.24 12:16]
+?
+
+gege, [2026.12.24 12:16]
+Sim
+
+herrera, [2026.12.24 12:16]
+[ Foto ]
+
+Paula Nunes, [2026.12.24 12:17]
+pode sim
+
+Cardoso, [2026.12.24 12:18]
+ha ... ok 👍
+
+Salvador, [2026.12.24 12:18]
+Sou o Salvador e hoje consegui recrutar com sucesso 1 novo membro para a equipa 🙏
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 100 USDT, 30 USDT
+📈 Recompensas acumuladas de hoje: 345 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Botequim, [2026.12.24 12:18]
+sim, podes convidar, entrar dinheiro pode, mas sair é que não, são espertos
+
+Santos, [2026.12.24 12:18]
+🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨
+
+EU ESTOU NA TIMI A MAIS DE UM ANO , E NUNCA VI E NEM OUVI ESTÁ REGRA DA EMPRESA TIMI, NO ANO PASSADO SÓ FOI FERIADO NO DIA 25 DE JANEIRO E 1 DE JANEIRO. PORTANTO ESPERO QUE REALMENTE ESTÁ INFORMAÇÃO ( REGRA) DA TIMI SEJA REALMENTE VERDADEIRA.
+
+
+ESPERO QUE TODOS JOGUEM NO SEGURO E NÃO FAÇAM NADA QUE SE POSSAM ARREPENDER . AO MENOS A TIMI NOS INFORMASSE ISSO 2 OU 3 DIAE ANTES .
+
+Mayeuris, [2026.12.24 12:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/61d09931499f9abb367a5874f18912cf4b78d97433c82c5e85c4e4ae5e968aae.png)
+[Contexto 2](../../assets/originals/70272760ce108993466f8b27176c584c9a0db808edae99674b19631ebb97a9a6.png)
+[Contexto 3](../../assets/originals/c447002ca08b4d30cd72275197e135ec85402c09bf1e38f07b0d09822653488a.png)
+[Contexto 4](../../assets/originals/3f871075ee675b987784cb764b8054d6f11a75c69bf516f50f6987a2f8357174.png)
+[Contexto 5](../../assets/originals/71959eb7e84c896d9b5a4a383d80c27d3acd32aefc51a3755cc3a584e3bd7460.png)
+[Contexto 6](../../assets/originals/6fc68420b8bb569a51941355be5a768fab2497652ac234e49208a50ed997a2b0.png)
+[Contexto 7](../../assets/originals/21fe644a4c4a786d4f95fb1f40d89f17e1fb29bb69c306f5522a4be506654136.png)
+[Contexto 8](../../assets/originals/215df4be1ee218287358cc0765b66f066e88a149ca501d4a9dff5f522e16ac15.png)
+
