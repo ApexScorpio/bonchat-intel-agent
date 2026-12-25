@@ -245,3 +245,158 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3f9ddf386d985e3144437acbb66a6fdf2309b738dd4a7d5295322bec07f18b3d.png)
 [Contexto 8](../../assets/originals/98025d8f425e66f7e4c48519923f1252d7065f91c85774835d3d20a43aad9339.png)
 
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/98f2f1b2463d8a931eb5881cedab4bd71f1b02fd5bb8ebcabe09cd8b2b5d77ca.png)
+
+```text
+Jvieira Assistente, [2026.12.24 20:30]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.24 20:46]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.24 20:46]
+[ Vídeo ]
+
+TIMI, [2026.12.24 20:50]
+[ Vídeo ]
+
+TIMI, [2026.12.24 20:50]
+🎊🎊🎊Parabéns ao Artur pela promoção a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 1000 USDT pela formação de equipa de elite! 💰
+
+Márcio Santos, [2026.12.24 20:52]
+muito bom 😊
+
+sirlene, [2026.12.24 21:35]
+[ Foto ]
+
+Uellington Silvestre, [2026.12.24 21:57]
+Um feliz Natal para todos! 
+Que luz de Cristo ilumine cada lar nessa noite.
+
+Semedo, [2026.12.24 21:58]
+Feliz Natal família timi
+
+silva, [2026.12.24 22:05]
+feliz natal para todos
+
+Goncalves, [2026.12.24 22:08]
+[ Foto ]
+
+Goncalves, [2026.12.24 22:10]
+Olá a todos! 👋😊
+Sou o Nuno 🎉 Hoje consegui recrutar 1 novo membro para a equipa 🚀📈
+
+💰 Nível de adesão do novo membro: 560 USDT (T3)
+💵 Comissão de convite recebida desta vez: 56 USDT
+💵 Recompensa do sorteio: 50 USDT
+
+O meu amigo recebeu um subsídio de 90 USDT pela compra do equipamento.
+
+Um agradecimento especial ao meu gestor Alexey e à TIMI pelo apoio e orientação que me deram 🙏❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/98025d8f425e66f7e4c48519923f1252d7065f91c85774835d3d20a43aad9339.png)
+[Contexto 2](../../assets/originals/8ddda3976c4af08836073ace3e55b65a49a1227b9968d78e92038aa84cf20cf9.png)
+[Contexto 3](../../assets/originals/08bd0439d7d885f75fa502b962bb21cfa08c8fd7a7816c4432c1ba7f1ef9f6c7.png)
+[Contexto 4](../../assets/originals/a3d09d5a7b34c202bef70449d3b44f8660dde3c42ff2d801ad9d0744f4ad950b.png)
+[Contexto 5](../../assets/originals/05130bd54a35b54e6c12c324648b25d74e7a709efc2569c4e8144c3186cdf812.png)
+[Contexto 6](../../assets/originals/e7747d673076f5c06d377ec28775cf94664eba7d14daebb3275b2e8eb16dccfc.png)
+[Contexto 7](../../assets/originals/39919913687e44ad1428e96d98f8de5a0ca3c30292cf49c66f518f8f33fd320d.png)
+[Contexto 8](../../assets/originals/98f2f1b2463d8a931eb5881cedab4bd71f1b02fd5bb8ebcabe09cd8b2b5d77ca.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/8222fcbbe4eb953105a9bd8ce24dd3f410d953fc1388b88c9e17c50c6f77f29b.png)
+
+```text
+sirlene, [2026.12.24 20:12]
+[ Foto ]
+
+sirlene, [2026.12.24 20:12]
+[ Foto ]
+
+sirlene, [2026.12.24 20:12]
+[ Foto ]
+
+TIMI, [2026.12.24 20:25]
+[ Vídeo ]
+
+TIMI, [2026.12.24 20:25]
+🎁🎄Várias caixas cheias de presentes estão a ser abertas uma após outra: presentes personalizados da TIMI para agentes, e cada presente carrega a gratidão e as bênçãos da equipa para com os parceiros. ❤️
+
+✨ Isto não é apenas uma surpresa de Natal, mas também um testemunho caloroso de que a equipa avança de mãos dadas!
+
+A boa notícia é que os parceiros no Brasil também terão a oportunidade de receber este gesto!
+
+Jvieira Assistente, [2026.12.24 20:30]
+[ Foto ]
+
+Felipe TIMI 🇧🇷, [2026.12.24 20:46]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a2103a78f5939de4b6b45ad9693275eba9992ff2607399445e08228025f8f25d.png)
+[Contexto 2](../../assets/originals/4052c599494cafb0cf335f9006bf4d03244ebd7786c829cec21ec3acec871e30.png)
+[Contexto 3](../../assets/originals/86201bbf49d85d09f54cbbd18303d0eca2bf0c722a614355e3af51c95e8edadf.png)
+[Contexto 4](../../assets/originals/81d443378dd4459b3ceb9eae74bf9555775a90c08c5fcba002c5c7ebd84864f3.png)
+[Contexto 5](../../assets/originals/ef0352a37b1dd96b2cc40b33f7119be0274426120e38d50cd8a2548be172111d.png)
+[Contexto 6](../../assets/originals/b39eaf101c40796c78fa811fe09e024450a24d1357caaeb37a8abe5b3c247803.png)
+[Contexto 7](../../assets/originals/b1c9cc5f4df96249b8e29ef01bc2674f9031a31adcef1f228da5900ab3873f8a.png)
+[Contexto 8](../../assets/originals/8222fcbbe4eb953105a9bd8ce24dd3f410d953fc1388b88c9e17c50c6f77f29b.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/1a8e75cdd8a6534dcde1eb002c8d1c4b811456a54bfe2e104275b2a771c9f520.png)
+
+```text
+TIMI, [2026.12.24 19:34]
+[ Vídeo ]
+
+TIMI, [2026.12.24 19:34]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+vieira, [2026.12.24 19:39]
+boas festas a todos
+
+Lanes, [2026.12.24 19:47]
+Resumo da reunião da TIMI (grupo TIMI-NO.08, conduzida pelo diretor-geral Jonathan em 23 de dezembro de 2026, às 20h, horário de Portugal):
+​Abertura e sorteios: Código de resgate de recompensa em USDT divulgado na reunião (847584) e anúncio do último sorteio de Natal de 2026 com abertura prevista para 00h00.  
+​Cartão VIP TIMI MALL (edição limitada 2026): Reforço de que houve refazimento por erro de gravação nos primeiros 2.000 cartões e abertura de mais 4.000 vagas (última remessa do ano).  
+​Texto da reunião: 2 anos de bicicletas (comuns e elétricas) gratuitas, 50% de desconto em equipamentos de ciclismo em lojas físicas parceiras e troca por 2.888 dólares após 1 ano de cooperação.  
+​Imagem do cartão: Diverge em pontos relevantes, citando transporte TIMI gratuito por 2 anos, vale-mercado mensal de 600 € ao atingir 500 pontos de reputação e troca por 2.888 € após mais de 1 ano (cancelando os demais benefícios).  
+​Recesso de fim de ano: Encerramento da empresa de 24 a 28 de dezembro, com retorno em 29 de dezembro (terça-feira); operações de marketing e negócios seguem funcionando.  
+​Presentes de Natal e reembolso: Relembra os mais de 8.000 presentes de 2025 e incentiva parceiros a presentearem pessoas próximas com reembolso da empresa (mediante alinhamento prévio de orçamento, forma e comprovantes com o gestor). Caixas para agentes qualificados vindas da China já estariam em Portugal.  
+​Promoção de experiência (T4): Retomada da oferta de 3 dias no equipamento T4 (mencionada como carregar US$ 100 para ganhar US$ 90, com início às 00h00).  
+​Produtos e eventos: Solicitação de 100 caixas de caramelo de leite para centros de experiência em Portugal e no Brasil (previsão em torno de 20 de janeiro de 2027) e adiamento do 4º lançamento em Leiria para o final de janeiro.  
+​Encerramento do ano: Premiações anuais (proatividade, equipe e agente), plano de mercado de 2027 e plano de recompensas serão divulgados na reunião de fim de ano, no final do mês.  
+​Pontos de atenção
+​Há inconsistências internas no próprio material (moedas e regras diferentes entre o texto e o verso do cartão).  
+​Promessas de retorno rápido atreladas a aporte/recarga (como US$ 90 em 3 dias sobre US$ 100), reembolsos informais sem contrato anexo e prêmios em USDT exigem cautela redobrada antes de qualquer compromisso financeiro ou repasse para terceiros.
+
+sirlene, [2026.12.24 20:12]
+[ Foto ]
+
+sirlene, [2026.12.24 20:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c82bda25a0476fea2a17fd2d2b193f9613c526b0be8da2e1fafb8589c2e2caaa.png)
+[Contexto 2](../../assets/originals/430a54761aaf872ca7e00ee83349ff2ba3468ae54697004c803c930fad496723.png)
+[Contexto 3](../../assets/originals/fe3f3a33c5e8020675392226fcd57355ce8ddce76f7fedba316ae10018f3aadb.png)
+[Contexto 4](../../assets/originals/efee20f3f490273841b5cdb57b2cee5881581a458341899842d874d27be07455.png)
+[Contexto 5](../../assets/originals/f8d2142ba140042af903a075ae622653ff6d6ad4e36921a2f3e0067b068d4103.png)
+[Contexto 6](../../assets/originals/817de8788f0a3c50b98eecf6b4e7eebe6f195829fcd0907866d56fc281ffc9ef.png)
+[Contexto 7](../../assets/originals/35299860595b3f8ccbb0369c748a98eb9f90ab079c24e518f9ef98b46f0d9ed0.png)
+[Contexto 8](../../assets/originals/1a8e75cdd8a6534dcde1eb002c8d1c4b811456a54bfe2e104275b2a771c9f520.png)
+
