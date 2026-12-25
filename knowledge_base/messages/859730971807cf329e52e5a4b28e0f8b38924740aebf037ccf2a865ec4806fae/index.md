@@ -1291,3 +1291,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2d439db7c44f64b3219211920251664603ec374a99bed87b1fdc408bec46a7ae.png)
 [Contexto 8](../../assets/originals/526113f8126e49547433f60c49fe7b69e0b7045c881c50984926fcbe9dee362e.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/eff29316211652dfed4b8aa8008e0bcbd5f2265f7584c06db11c4daebc34150c.png)
+
+```text
+Martim, [2026.12.24 10:20]
+[ Foto ]
+
+Martim, [2026.12.24 10:21]
+O meu levantamento já caiu com sucesso.
+
+Bia, [2026.12.24 10:21]
+[ Foto ]
+
+Bia, [2026.12.24 10:21]
+[ Foto ]
+
+Bia, [2026.12.24 10:22]
+Convidar um amigo para comprar o equipamento T4 e tornar-se parceiro TIMI não só me dá a recompensa de comissão de convite, como também me dá direito a 3 sorteios. Gosto disso.
+
+Dias, [2026.12.24 10:22]
+[ Foto ]
+
+Dias, [2026.12.24 10:23]
+o meu dinheiro caiu com sucesso
+
+Francisco, [2026.12.24 10:23]
+[ Vídeo ]
+
+Bia, [2026.12.24 10:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dca0325ac8f752857c56c2229f3fcf58f97976b55306f79b640ca28fef2571fa.png)
+[Contexto 2](../../assets/originals/da5d7bc89a12f3304c68f5e047366bca315005323f7fe427df4f615cbb070dfe.png)
+[Contexto 3](../../assets/originals/b7a29c7878b25a1234d61600b548504ed97db4d391e3b3351b98aead385edb47.png)
+[Contexto 4](../../assets/originals/a5454c3d43eca2103cda4e0aa7bc33b5561ae9afb5036c2dc3bafe7d8416f36d.png)
+[Contexto 5](../../assets/originals/bf1b391e3f50da349e9d792b6c84892126f941a2bb23f6c56d393b1434c96791.png)
+[Contexto 6](../../assets/originals/de122d9e7ee0e237b8aa4e9d95339059c8b94d78bad5ee599a018ca1cc1bcb86.png)
+[Contexto 7](../../assets/originals/5a0af9bac14c10a0509a8aaf8411011a812e2916f539a2da49cd7866b2f350af.png)
+[Contexto 8](../../assets/originals/eff29316211652dfed4b8aa8008e0bcbd5f2265f7584c06db11c4daebc34150c.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/2a9e5ff73b85d83e39521a79cb65defd0f30fa154cf7b28252159862e1cb9d48.png)
+
+```text
+Theodore, [2026.12.24 00:50]
+❤️❤️❤️O conteúdo da reunião do diretor-geral Jonathan de 23 de dezembro de 2026, às 20h00, já foi organizado e publicado.
+
+Por favor, descarreguem e guardem atempadamente e partilhem com cada membro da vossa equipa, para os ajudar a conhecer as informações detalhadas e a ficar a par das informações e da organização das atividades mais recentes.
+
+Esperamos que todos estudem com atenção e transmitam proativamente, para que os membros da equipa beneficiem e se desenvolvam em conjunto!
+
+Theodore, [2026.12.24 00:50]
+[ Foto ]
+
+Theodore, [2026.12.24 00:50]
+📢📢📢✍✍✍Esta é a organização das férias da empresa para a véspera de Natal e o dia de Natal; por favor, consultem antecipadamente. Durante o período de férias, a promoção de mercado e o negócio da equipa decorrem normalmente.
+
+Theodore, [2026.12.24 00:50]
+O período de férias definido pela empresa decorre de 24 a 28 de dezembro. Durante este período, todos os equipamentos estarão sem funcionar. Esta não é uma regra criada de última hora, mas sim uma política de férias que a empresa tem seguido ao longo do tempo.
+
+Theodore, [2026.12.24 00:50]
+Temos aqui milhares de pessoas e, em toda a empresa, somos dezenas de milhares. Muitos colaboram com a empresa há mais de um ano. Todos sabem que, sempre que há um feriado, independentemente de coincidir com um dia útil ou com o fim de semana, os equipamentos ficam suspensos de acordo com as orientações da empresa.
+
+Theodore, [2026.12.24 00:50]
+Espero que todos compreendam e respeitem esta decisão. Peço também a todos os agentes que transmitam esta informação corretamente aos membros das suas equipas, para evitar mal-entendidos desnecessários.
+
+Amadeu, [2026.12.24 10:17]
+[ Foto ]
+
+Martim, [2026.12.24 10:20]
+[ Foto ]
+
+Martim, [2026.12.24 10:21]
+O meu levantamento já caiu com sucesso.
+
+Bia, [2026.12.24 10:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eff29316211652dfed4b8aa8008e0bcbd5f2265f7584c06db11c4daebc34150c.png)
+[Contexto 2](../../assets/originals/ec7c4ecdde72cce7edd3b12b4cf6c08aa0eb9b76143106c8380f22248cb75039.png)
+[Contexto 3](../../assets/originals/2fdaa5e9003d7ca8b17cd7742533ab40b9f97ce4151d4ffe523d696442a40d50.png)
+[Contexto 4](../../assets/originals/0b82f59c67750d69463cd75b55be7dac0892166b7a7ca619acd8dc2b9936db13.png)
+[Contexto 5](../../assets/originals/4cfdb198df9d6fdf6b2b1b63454b4182f5191cdd93573f33814204c4288f23a4.png)
+[Contexto 6](../../assets/originals/e8804c357dea06294e1a5469b4a6499f46a1eb2bc7c015b9d6da076abaa73c59.png)
+[Contexto 7](../../assets/originals/9f8ed24b3b67a664340b13c0f7a5714fce755ebd7f21501c99480ee944c63abe.png)
+[Contexto 8](../../assets/originals/2a9e5ff73b85d83e39521a79cb65defd0f30fa154cf7b28252159862e1cb9d48.png)
+
