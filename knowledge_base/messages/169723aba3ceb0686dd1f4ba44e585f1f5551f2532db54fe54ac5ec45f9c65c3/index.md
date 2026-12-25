@@ -5635,3 +5635,147 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fd7dc430238d02242124868b7edb4e9d3f8412a27d306d5657f7050262c012a3.png)
 [Contexto 8](../../assets/originals/d351c60fd78ddfcb31925ac0a36c9f5c33cfc1fdc850bfc6a8c3129de67b0e9f.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/783ab362dec15b2f2310b0c7e212f64992f792d8dd44edd1a785bbeca2be8ccf.png)
+
+```text
+Infinity, [2026.12.24 15:26]
+[ Foto ]
+
+Rosangela, [2026.12.24 15:27]
+Olá Timi estou muito feliz de estar nessa grande equipa ! Tenham todos um Santo Natal
+
+Narciso, [2026.12.24 15:29]
+Bem vindo à família TIMI
+
+Mario da silva santos, [2026.12.24 15:31]
+Bom Natal para todos os da TIMI
+
+Sirlei Aparecida Silva, [2026.12.24 15:31]
+Hoje meu coração está cheio de gratidão!
+Entrei para a empresa TIMI de bicicleta partilhada e com isso ganhei a oportunidade de realizar um grande sonho.
+Agradeço a Deus em primeiro lugar, a Claudilene e ao Theodore da TIMI pela confiança e por abrir essa porta pra mim. Vocês não me deram só uma oportunidade de trabalho, me deram a chance de acreditar que sonhos se realizam quando a gente não desiste e corre atrás.
+Estou muito feliz e motivada! Que venha essa nova fase,com muito trabalho dedicação e amor, Obrigada TIMI ❤️. Feliz Natal a toda equipe da TIMI, que o espírito Natalino nos envolva nos aproximando mais das pessoas que amamos não só nesse momento, mas por toda nossa vida ❤️
+
+Claudilene, [2026.12.24 15:32]
+💕
+
+Francisco, [2026.12.24 15:32]
+@Sirlei Aparecida Silva Muito bem dito 👏🏻👏🏻
+
+TIMI, [2026.12.24 15:37]
+[ Foto ]
+
+TIMI, [2026.12.24 15:37]
+🎄 O Natal é um momento maravilhoso para partilhar alegria e transmitir calor.
+
+🎁 Espero que cada parceiro contacte ativamente o seu gestor para se informar sobre o pedido dos custos do presente de Natal, e prepare uma surpresa festiva especial para os amigos à sua volta.
+
+❤️ Vamos transmitir o cuidado da TIMI a mais pessoas, para que este Natal seja cheio de amor e calor!
+
+Ana, [2026.12.24 15:39]
+Já comprei o presente de Natal e em breve vou enviar o presente de Natal ao meu amigo
+
+Alexandre, [2026.12.24 15:41]
+Sobre a compra do presente de Natal o que é que devo fazer
+
+Júlia Pires, [2026.12.24 15:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d351c60fd78ddfcb31925ac0a36c9f5c33cfc1fdc850bfc6a8c3129de67b0e9f.png)
+[Contexto 2](../../assets/originals/90ebc807bfd5fcbbf4b755912fb2bae19593ffcf9abda86d591212483843ce28.png)
+[Contexto 3](../../assets/originals/b7321a115ba9140f5c0561fbe04673f555ed0aa9ebd1f0945408ce606b83ea02.png)
+[Contexto 4](../../assets/originals/20451d855c963053242e8d78bbc48b650a617fde47479d74af616ad4f145fb7e.png)
+[Contexto 5](../../assets/originals/fdc82048a5b131b59e8e50245b70af852b950dab0eb323700ff8b825f1925b3d.png)
+[Contexto 6](../../assets/originals/7ee2d1e669d124615e454099ff030f7ddf4ccea9865b8514f39d2accbbe80428.png)
+[Contexto 7](../../assets/originals/844bb363d4776a33e92e5308010a8f68fcc363acd008f2fc39fc77bfbc719626.png)
+[Contexto 8](../../assets/originals/783ab362dec15b2f2310b0c7e212f64992f792d8dd44edd1a785bbeca2be8ccf.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/cbb45c3e0980e06d8730506d50aabf6ae1466b563d48ddd43bb9aac9a4455581.png)
+
+```text
+TIMI, [2026.12.24 15:24]
+[ Foto ]
+
+TIMI, [2026.12.24 15:24]
+🎅 Um presente, embora não seja grande, pode transmitir um sentimento sincero.
+
+💐 Encorajamos todos a contactar ativamente o seu gestor e solicitar o orçamento para presentes de Natal, de modo a enviar uma mensagem de felicitação festiva a amigos, familiares ou pessoas importantes à sua volta.
+
+❤️ Que cada pequeno gesto se torne uma expressão da cultura acolhedora da TIMI!
+
+Infinity, [2026.12.24 15:25]
+[ Foto ]
+
+Infinity, [2026.12.24 15:26]
+[ Foto ]
+
+Rosangela, [2026.12.24 15:27]
+Olá Timi estou muito feliz de estar nessa grande equipa ! Tenham todos um Santo Natal
+
+Narciso, [2026.12.24 15:29]
+Bem vindo à família TIMI
+
+Mario da silva santos, [2026.12.24 15:31]
+Bom Natal para todos os da TIMI
+
+Sirlei Aparecida Silva, [2026.12.24 15:31]
+Hoje meu coração está cheio de gratidão!
+Entrei para a empresa TIMI de bicicleta partilhada e com isso ganhei a oportunidade de realizar um grande sonho.
+Agradeço a Deus em primeiro lugar, a Claudilene e ao Theodore da TIMI pela confiança e por abrir essa porta pra mim. Vocês não me deram só uma oportunidade de trabalho, me deram a chance de acreditar que sonhos se realizam quando a gente não desiste e corre atrás.
+Estou muito feliz e motivada! Que venha essa nova fase,com muito trabalho dedicação e amor, Obrigada TIMI ❤️. Feliz Natal a toda equipe da TIMI, que o espírito Natalino nos envolva nos aproximando mais das pessoas que amamos não só nesse momento, mas por toda nossa vida ❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/783ab362dec15b2f2310b0c7e212f64992f792d8dd44edd1a785bbeca2be8ccf.png)
+[Contexto 2](../../assets/originals/2ab594153ff4d0f63f08aa60ae40cedbc272a8e7b3de5f99120425072033447e.png)
+[Contexto 3](../../assets/originals/35b0ec742598bc8e984ff3dc3aa49572d5a355b92dd0daf001281f9b5875b297.png)
+[Contexto 4](../../assets/originals/f19c4c10b627a0809a32338a5d6885d54514e518f969b3d486b5d04d391a446f.png)
+[Contexto 5](../../assets/originals/1a98814f67dbf00410b4835c6e6c3a4109b35b0164c02185ef9eb7474adbf3a3.png)
+[Contexto 6](../../assets/originals/9ec155adf2578c7ea22c88b39d19ff97904d8c0baffac6a089e0a8cf00081897.png)
+[Contexto 7](../../assets/originals/77b32dc172886b365d9068aeea1fff9cb7966374988861a57ee9dd48af2c59de.png)
+[Contexto 8](../../assets/originals/cbb45c3e0980e06d8730506d50aabf6ae1466b563d48ddd43bb9aac9a4455581.png)
+
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/e44babfa3c1eac9a0e25548bb1ad7dd83326791d6890d7f34ab44cac62c5afe5.png)
+
+```text
+TIMI, [2026.12.24 15:24]
+[ Foto ]
+
+TIMI, [2026.12.24 15:24]
+[ Foto ]
+
+TIMI, [2026.12.24 15:24]
+[ Foto ]
+
+TIMI, [2026.12.24 15:24]
+[ Foto ]
+
+TIMI, [2026.12.24 15:24]
+🎅 Um presente, embora não seja grande, pode transmitir um sentimento sincero.
+
+💐 Encorajamos todos a contactar ativamente o seu gestor e solicitar o orçamento para presentes de Natal, de modo a enviar uma mensagem de felicitação festiva a amigos, familiares ou pessoas importantes à sua volta.
+
+❤️ Que cada pequeno gesto se torne uma expressão da cultura acolhedora da TIMI!
+
+Infinity, [2026.12.24 15:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/abf7f895ee4cdcc2915a461eeff0e01dbe46430bf499a89907612bc720f5a147.png)
+[Contexto 2](../../assets/originals/eea5dd95b68241a5e36fd1080dd5cc27f1d24d8552745fbf79926f63aa5f49c1.png)
+[Contexto 3](../../assets/originals/168c79ee93435307cb114cfe21c16bfc965baa016be8f471f7cee134a6ba0255.png)
+[Contexto 4](../../assets/originals/a88d995421cef3a0863aacb121a94e11d0a7dc954d5494abb3ec1e8b68ecf3a9.png)
+[Contexto 5](../../assets/originals/b6ec40c44100e503773e4d134121c0fa5dd5756036d4d9a1f8b61e7994abdb08.png)
+[Contexto 6](../../assets/originals/6c57b875c560b4984fd6e5c2fc6466a810489e0410cb8177b3c51f4f8eb92a93.png)
+[Contexto 7](../../assets/originals/9338324c6d54ae3d4501fe9c4cd20352bae31b6073027101ca1009484d291fae.png)
+[Contexto 8](../../assets/originals/e44babfa3c1eac9a0e25548bb1ad7dd83326791d6890d7f34ab44cac62c5afe5.png)
+
