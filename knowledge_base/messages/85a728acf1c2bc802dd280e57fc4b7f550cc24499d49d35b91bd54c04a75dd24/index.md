@@ -8726,3 +8726,217 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6fe8e692ff7394ab87435c7c6a3c258513dc8ad0452516a3f126d4672b62abf8.png)
 [Contexto 8](../../assets/originals/9f0b0c5f2f23fcc736e8bff19906a93c89cee07a21ebb971ac6db480400a67a3.png)
 
+## Bloco 152
+
+[Imagem de contexto](../../assets/originals/2b0a685d7cd356cfd356229241fc7a287032c7dd4dae54d5b4f03b444e24f3c5.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:36]
+dia 29!
+
+Jhonatan, [2026.12.24 12:36]
+claro exatamente, agora veem aqui no grupo asneiras
+
+Jhonatan, [2026.12.24 12:36]
+correto desculpe enganei me
+
+Rafaela, [2026.12.24 12:38]
+Depois de tudo o que a timi já fez por cada parceiro é inacreditável pessoas ainda pensarem assim a maioria de nós já reviu o nosso investimento e está a fazer cada vez mais lucro e a querer sempre crescer na empresa se não achas que a timi seja confiável então também não deves querer recolher mais lucros
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:38]
+Vamos acalmar , a deja fui feita e implementada. dia 29 estamos aqui de volta para continuar nossa actividade
+
+Cardoso, [2026.12.24 12:39]
+👏🏾👏🏾
+
+TIMI, [2026.12.24 12:40]
+[ Vídeo ]
+
+TIMI, [2026.12.24 12:40]
+🔥O Centro de Experiência da TIMI no Brasil está em obras!🔥
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+👏Aguardamos com expectativa a inauguração do Centro de Experiência o mais breve possível, para que mais amigos tenham a oportunidade de entrar na TIMI, conhecer de perto o negócio das bicicletas partilhadas e explorar em conjunto novas oportunidades de desenvolvimento!
+
+Ricardo, [2026.12.24 12:41]
+[ Foto ]
+
+Arliany, [2026.12.24 12:41]
+já ma mandei msg a ele
+
+Ruben Silva, [2026.12.24 12:42]
+Pararem a atividade num dia que não é feriado durante tanto tempo e com aviso de apenas 1 dia eé sem duvido nenhuma uma forma muito errada de fazer as coisas
+
+Saninho, [2026.12.24 12:42]
+Um feliz natal pra todos. Avisaram que nao havia codigo até dia 28 incluso. Nao sei pk é k hà tanta polémica assim....Aproveitem esses dias com suas familias que a TIMI tbm vai festejar como nòs NATAL. BJS PRA TODOS daqui de FRANÇA
+
+Ruben Silva, [2026.12.24 12:44]
+Não foi claro o anúncio, disseram que o marketing e o negócio continuavam a funcionar normalmente , para mim negócio é ter as bicicletas a rodar , e tal não vai acontecer
+
+Ruben Silva, [2026.12.24 12:45]
+Como podes tu convidar alguém e incentivar alguém a entrar nesta época se as pessoas não podem obter retorno imediato?
+
+Ruben Silva, [2026.12.24 12:46]
+Todos merecem descanso mas tem de ser mais claros nas mensagens
+
+sandro, [2026.12.24 12:47]
+alguém sabe o código de hoje
+
+juarez oliveira, [2026.12.24 12:47]
+Bom dia
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:47]
+porque voltaram os sorteios para quem trás parceiros novos, também voltou a opção de parceiros novos porém 100 usdc para andar no T3 , 3 dias e ganhar 90 usdc
+
+Anita Lavres, [2026.12.24 12:48]
+boa tarde
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9f0b0c5f2f23fcc736e8bff19906a93c89cee07a21ebb971ac6db480400a67a3.png)
+[Contexto 2](../../assets/originals/44facf022f19807e46932a1979ca5d5af65bd3a9e0a4b3b8efbd78b3bf1edc68.png)
+[Contexto 3](../../assets/originals/a0156789b1571980d6065a29d4ac1a2c0e94d0203d61a4e07ad4baf00c5abc47.png)
+[Contexto 4](../../assets/originals/65679f89326349338a675341964627b80dff5e3f17c229bccaee34ac23775b6a.png)
+[Contexto 5](../../assets/originals/afb496ba823936cb32601a96c0dc027ad4f419f653a3a3120de5966c040abf24.png)
+[Contexto 6](../../assets/originals/48dc75e40a508003506523814e81147b7a04841b3de0b4750d88612ec4ae4839.png)
+[Contexto 7](../../assets/originals/0776b8d8d2c8d692094f7768ce6c16c646be8d2fc0bb71504cdae7a884f23163.png)
+[Contexto 8](../../assets/originals/2b0a685d7cd356cfd356229241fc7a287032c7dd4dae54d5b4f03b444e24f3c5.png)
+
+## Bloco 153
+
+[Imagem de contexto](../../assets/originals/6f508606996190b0f75fbde89ef67d3f7b69e8bae15577a73322acb116d11abd.png)
+
+```text
+Francisco, [2026.12.24 12:29]
+Se não confias no TIMI podes escolher sair o TIMI ajuda-te a concluir o reembolso em 10 minutos
+
+Fernandes, [2026.12.24 12:29]
+[ Foto ]
+
+Marta, [2026.12.24 12:30]
+eu não consigo baixar aplicação no telemóvel
+
+Marisa Sousa, [2026.12.24 12:30]
+Até agora a TIMI nunca nos falhou, tudo a tempo e ao cêntimo. Vamos manter a calma e aproveitar esta pausa para estar com a família. No dia 29 os saques vão estar nas carteiras de certeza 🙏❤️🚲
+
+Narciso, [2026.12.24 12:30]
+Se não entendes vai perguntar ao teu gerente ele vai ajudarte a resolver este problema
+
+Marisa Sousa, [2026.12.24 12:30]
+🙏😊
+
+Arsenio, [2026.12.24 12:31]
+@Marisa Sousa Exato é isso mesmo disseste muito bem 👏🏻👏🏻
+
+Alexandre, [2026.12.24 12:32]
+Bom dia alguem tem codigo por favor
+
+Jhonatan, [2026.12.24 12:33]
+não há código amigo , foi dito na reunião ontem férias, retoma apartir do dia 28 ok
+
+Lisa, [2026.12.24 12:34]
+Feliz Natal para todos 🎄🎁
+
+Serra, [2026.12.24 12:35]
+Bom dia pessoal
+
+R. Cardoso, [2026.12.24 12:35]
+não há código até terça feira
+
+Neves, [2026.12.24 12:35]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:36]
+dia 29!
+
+Jhonatan, [2026.12.24 12:36]
+claro exatamente, agora veem aqui no grupo asneiras
+
+Jhonatan, [2026.12.24 12:36]
+correto desculpe enganei me
+
+Rafaela, [2026.12.24 12:38]
+Depois de tudo o que a timi já fez por cada parceiro é inacreditável pessoas ainda pensarem assim a maioria de nós já reviu o nosso investimento e está a fazer cada vez mais lucro e a querer sempre crescer na empresa se não achas que a timi seja confiável então também não deves querer recolher mais lucros
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:38]
+Vamos acalmar , a deja fui feita e implementada. dia 29 estamos aqui de volta para continuar nossa actividade
+
+Cardoso, [2026.12.24 12:39]
+👏🏾👏🏾
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b0a685d7cd356cfd356229241fc7a287032c7dd4dae54d5b4f03b444e24f3c5.png)
+[Contexto 2](../../assets/originals/d45d0190fcd78e6dc35df2da2a91a8c5025f1f525fb30984017e2a5a16da531f.png)
+[Contexto 3](../../assets/originals/485e02a956d71c557c1826d52474a8f0d703a14fe638369cdfd1b1c0bb074e29.png)
+[Contexto 4](../../assets/originals/a2fb34a2768df387533acad26275b28e1d31003814e257e1f68a121adf326fea.png)
+[Contexto 5](../../assets/originals/d96d4773ebdf99b5b89250dac9ab692328f00fdded79028f7f89d026773bc102.png)
+[Contexto 6](../../assets/originals/8973f44993d344f6646a3bea94486ee978b8f290e3c3ef8f811fd5f27391fb47.png)
+[Contexto 7](../../assets/originals/0dbca9806f32cf7d24d79c5fe9847ffb97bb47720000164f0c145cb1cb57720c.png)
+[Contexto 8](../../assets/originals/6f508606996190b0f75fbde89ef67d3f7b69e8bae15577a73322acb116d11abd.png)
+
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/2da1dfe03e0ed2b73385ff0822c3a6734d4ea75cf8636464e34ee642e56b9b9c.png)
+
+```text
+Jhonatan, [2026.12.24 12:27]
+achas que faz algum sentido oque estás a dizer ? alguma vez a Timi nos deu motivo para desconfiar ?? isso não é coisa a se dizer. espero muito que os administradores dêem uma atenção especial para esse seu conselho as pessoas !!
+
+Fernandes, [2026.12.24 12:27]
+[ Foto ]
+
+Ricardo Santos, [2026.12.24 12:28]
+[ Foto ]
+
+Cardoso, [2026.12.24 12:28]
+[ Foto ]
+
+Cardoso, [2026.12.24 12:28]
+As pessoas só pensam em dinheiro depois de tudo o que a TIMI fez, eu sou muito grato a TIMI ao Alexey 
+
+Viva TIMI!!!
+
+Arliany, [2026.12.24 12:28]
+não entendir porque amanhecir com 50 usdt a menos hoje, sendo que participo de Live e reuniões e ligo a bicicleta
+
+Ricardo Santos, [2026.12.24 12:28]
+Sou o Ricardo Santos e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 30 USDT
+📈 Recompensas acumuladas de hoje: 475 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Marta, [2026.12.24 12:28]
+que bom
+
+Francisco, [2026.12.24 12:29]
+Se não confias no TIMI podes escolher sair o TIMI ajuda-te a concluir o reembolso em 10 minutos
+
+Fernandes, [2026.12.24 12:29]
+[ Foto ]
+
+Marta, [2026.12.24 12:30]
+eu não consigo baixar aplicação no telemóvel
+
+Marisa Sousa, [2026.12.24 12:30]
+Até agora a TIMI nunca nos falhou, tudo a tempo e ao cêntimo. Vamos manter a calma e aproveitar esta pausa para estar com a família. No dia 29 os saques vão estar nas carteiras de certeza 🙏❤️🚲
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6f508606996190b0f75fbde89ef67d3f7b69e8bae15577a73322acb116d11abd.png)
+[Contexto 2](../../assets/originals/fe327a2bfa6a1327450e5a95f6c228b3665420fa6cbb4543756894a4ba62d764.png)
+[Contexto 3](../../assets/originals/a9bf5410401a55684cc6e95a093b17e2a9e7d69e505ccb4b559bd8ab40350600.png)
+[Contexto 4](../../assets/originals/0ebd9a80ae9383598cb98802720993cd60f65cfdf4d65f26709aa05c5895b78f.png)
+[Contexto 5](../../assets/originals/78608ba65cd1509cd7c9ae0f080a94418e51189f8091ce86e32d804dd5ef1620.png)
+[Contexto 6](../../assets/originals/df9e9845f701c26a1274d87eafd7a9214cf5de58eac8cab80e722987b94dbb41.png)
+[Contexto 7](../../assets/originals/08dfa98625745c058c3a4755b687b4360c3a171cafa35cb1d996e6c85c97a591.png)
+[Contexto 8](../../assets/originals/2da1dfe03e0ed2b73385ff0822c3a6734d4ea75cf8636464e34ee642e56b9b9c.png)
+
