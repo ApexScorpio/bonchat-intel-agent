@@ -1301,3 +1301,53 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/16eedf2f2a34d9339d0336e1d91a6604d2579af1b9ad654b36ce694c9d14d86c.png)
 [Contexto 8](../../assets/originals/530c9f8ae58cf5e1fe7842aadbac5064c56a6f3386d3c6a67c48ad44587bd4ce.png)
 
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/cbf8b2705ce0508a35953cd5ce2aec159cccc06074cb5d9a7a894429d75c50d8.png)
+
+```text
+Ricardo, [2026.12.23 22:55]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.23 23:06]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.23 23:07]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.23 23:07]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.23 23:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.23 23:07]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.23 23:07]
+Método de cálculo: (calcular da esquerda para a direita:)
+capital × taxa de lucro × período/dias + bónus de compra + capital = rendimento total de capital e juros
+
+Ana, [2026.12.24 10:39]
+[ Foto ]
+
+João Dias, [2026.12.24 10:46]
+Boas Festas a todos 😊
+
+João Dias, [2026.12.24 10:46]
+[ Foto ]
+
+sirlene, [2026.12.24 10:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0a423cc849da23829629c3e474bedd70f81b7cb203a095a5234bab8e491c58d9.png)
+[Contexto 2](../../assets/originals/711c3178ef51e35fd66ba1174e1636836cb5ca9c8d3b6e4abc2ee1c18b42372f.png)
+[Contexto 3](../../assets/originals/384080ff090c0b3500da2cea133ff64381983dc7e25647e68b46a04c7815313a.png)
+[Contexto 4](../../assets/originals/72fcaf71ed4b880ed90f784579c1f3d87ab9918cebec7307d6cb53dfe9d58d58.png)
+[Contexto 5](../../assets/originals/50539292f40d92b07399430a6badc3213dc598e644d44b1a1bd5b0970871bc76.png)
+[Contexto 6](../../assets/originals/aeaf683e932804c5584b4a6e12177ee5b7d778554ba0294547e03c8f7b359a7d.png)
+[Contexto 7](../../assets/originals/cd5ee8f33a6ee7b9088559daa721e66263eab52e1c240b8b717ea6bca44d584d.png)
+[Contexto 8](../../assets/originals/cbf8b2705ce0508a35953cd5ce2aec159cccc06074cb5d9a7a894429d75c50d8.png)
+
