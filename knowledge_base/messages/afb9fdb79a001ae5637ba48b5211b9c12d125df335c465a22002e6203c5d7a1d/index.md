@@ -304,3 +304,162 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e97096d6387c124e545e976e3de6a0e47ef25637c859c7aa0541d94cc332de9e.png)
 [Contexto 8](../../assets/originals/e4e3d528a6d291abea339307ae365d02dd4bbdd58daaa6948d04628cb6f484a5.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/1b1a6452b7cda76576b3258fdf51ab2b2357e14f0229b7f0e6c6d5900b38ff99.png)
+
+```text
+Paula Ferreira, [2026.12.24 11:44]
+Muito engraçados para arranjar mos parceiros a TIMI está trabalhar. Mas para nós dar o código está fechada
+
+Laenamalaquias_oficial, [2026.12.24 11:49]
+[ Foto ]
+
+maria, [2026.12.24 11:52]
+[ Foto ]
+
+Pedro Tomas, [2026.12.24 12:23]
+bom dia
+
+Theodore, [2026.12.24 12:36]
+A atividade de carregar 100 dólares para experimentar durante três dias já está oficialmente aberta! Durante a atividade, pode solicitar o levantamento em qualquer momento, com previsão de chegada à conta em 30 minutos. Todos devem aproveitar bem esta atividade, apresentar ativamente o TIMI a amigos interessados à vossa volta e convidá-los a experimentar. Depois de aderirem à empresa, também podem participar no sorteio de Natal!
+
+JE Castanheira, [2026.12.24 12:56]
+[ Foto ]
+
+JE Castanheira, [2026.12.24 12:56]
+[ Foto ]
+
+Theodore, [2026.12.24 12:56]
+Quero dizer uma coisa sincera a todos: quando todos estão a observar a empresa e a avaliar se é digna de confiança, a empresa também está atenta à atitude de cada parceiro. A confiança sempre foi mútua e exige compreensão, respeito e apoio recíprocos. Acredito que muitos parceiros já colheram resultados aqui e também deram o seu coração e empenho. Espero que todos não esqueçam, por causa de uma dificuldade momentânea, o que se foi conquistando ao longo do caminho — mais compreensão e menos mal-entendidos. A empresa valoriza cada parceiro disposto a caminhar ao seu lado e deseja sinceramente que possamos confiar uns nos outros, crescer de mãos dadas e ir mais longe.
+
+Ludovino, [2026.12.24 13:06]
+👏👏👏
+
+Nuno Ferreira TIMI, [2026.12.24 13:19]
+Vamos apoiar o nosso gestor e o resto é trabalhar e andar para a frente o as conquistas trazem ganhos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e4e3d528a6d291abea339307ae365d02dd4bbdd58daaa6948d04628cb6f484a5.png)
+[Contexto 2](../../assets/originals/c94d575e041485a14b650962f3321fc938132873e94ed494b24fe2aa37cc3162.png)
+[Contexto 3](../../assets/originals/f74ac7c8c21baa658a204d373078709d5f471d62519915813b51ac5b0cc19cfc.png)
+[Contexto 4](../../assets/originals/46caa4cfe4d3c724cf1a431b5de2100ce32915467a96cbe6f525b2103098ef78.png)
+[Contexto 5](../../assets/originals/27d7957783e027e46014bfdf7de2d33a741bda9881fc9170698b3f5e6dc40d8a.png)
+[Contexto 6](../../assets/originals/55ac4872461bd33ab4bc98ad101e69dfdac9ae596b88982ed72871fbe6b5672b.png)
+[Contexto 7](../../assets/originals/e3752bb34c5a5debe478f1cc399786c75eb2950a8441c14ba9fdc1b7f73d8c08.png)
+[Contexto 8](../../assets/originals/58fc65b928882b74aaf79a839f8d1f1a5bc41625c312b18faa03e907db712db1.png)
+[Contexto 9](../../assets/originals/1b1a6452b7cda76576b3258fdf51ab2b2357e14f0229b7f0e6c6d5900b38ff99.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/d211efc382d947a86808c9d6821b78bc8b4210845353063682779bbeb4869910.png)
+
+```text
+Ferr.:, [2026.12.24 00:09]
+[ Foto ]
+
+Marcia, [2026.12.24 00:35]
+[ Foto ]
+
+Theodore, [2026.12.24 00:50]
+[ Arquivo : 23.12.2026  TIMI—08.pdf ]
+
+Theodore, [2026.12.24 00:50]
+❤️❤️❤️O conteúdo da reunião do diretor-geral Jonathan de 23 de dezembro de 2026, às 20h00, já foi organizado e publicado.
+
+Por favor, descarreguem e guardem atempadamente e partilhem com cada membro da vossa equipa, para os ajudar a conhecer as informações detalhadas e a ficar a par das informações e da organização das atividades mais recentes.
+
+Esperamos que todos estudem com atenção e transmitam proativamente, para que os membros da equipa beneficiem e se desenvolvam em conjunto!
+
+Theodore, [2026.12.24 10:22]
+Bom dia a todos.
+
+Cristiana Calixto, [2026.12.24 10:28]
+bom dia
+
+Frederica, [2026.12.24 10:46]
+bom dia 🙌🏼
+
+Aline, [2026.12.24 10:55]
+[ Foto ]
+
+FabioPires, [2026.12.24 10:59]
+Bom dia e bom Natal para todos!
+
+Maria Esteves, [2026.12.24 11:15]
+[ Foto ]
+
+Bob, [2026.12.24 11:24]
+PASSO POR AQUI PARA DESEJAR UM FELIZ E SANTO NATAL A TODOS. DEUS NOS ABENÇOE A TODOS NÓS 🙏🙏🙏🙏🙏🙏
+
+Paula Ferreira, [2026.12.24 11:44]
+Muito engraçados para arranjar mos parceiros a TIMI está trabalhar. Mas para nós dar o código está fechada
+
+Laenamalaquias_oficial, [2026.12.24 11:49]
+[ Foto ]
+
+maria, [2026.12.24 11:52]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b1a6452b7cda76576b3258fdf51ab2b2357e14f0229b7f0e6c6d5900b38ff99.png)
+[Contexto 2](../../assets/originals/d8e99f7488c687de89fb0bcc6142b75381ae5592f99c7582a843753f063e1110.png)
+[Contexto 3](../../assets/originals/27551c3ad1cfd323f4b569b2c2271aef7ff1fef06ee0343a7e135457fd59008c.png)
+[Contexto 4](../../assets/originals/5110b4ea6cc28fb6831d09e2fd6845d55b052d47b318695d1b86087ee7876fb6.png)
+[Contexto 5](../../assets/originals/1163d88de7b830ebb531c1c5c2c4c2c2fc03e105bc1439a193b5c633d7cff63f.png)
+[Contexto 6](../../assets/originals/41cc070ee325b2da2b811038eab1811564db2357d12151f95fbbaf7fcdb31dd5.png)
+[Contexto 7](../../assets/originals/f4b41cc66a8090101fd6d1adfdf30274f1d0b5f99a0938d66ed6f1a4ba44938e.png)
+[Contexto 8](../../assets/originals/d211efc382d947a86808c9d6821b78bc8b4210845353063682779bbeb4869910.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/51efd35d62a29d00a505c4aeee956165ff8e2bbda740f107b54d409884d54f4f.png)
+
+```text
+Nuno Ferreira TIMI, [2026.12.23 22:03]
+[ Foto ]
+
+stanley alberto, [2026.12.23 22:08]
+[ Foto ]
+
+Boni, [2026.12.23 22:47]
+Theodore, também tenho uma pessoa no Brasil que posso desafiar a fechar . isso aqui na verdade é um camelódromo, lojistas conserto de celular
+
+Junior Almeida, [2026.12.23 23:53]
+Mais um levantamento realizado com sucesso!
+
+Junior Almeida, [2026.12.23 23:53]
+[ Foto ]
+
+Junior Almeida, [2026.12.23 23:53]
+[ Foto ]
+
+Ferr.:, [2026.12.24 00:09]
+[ Foto ]
+
+Marcia, [2026.12.24 00:35]
+[ Foto ]
+
+Theodore, [2026.12.24 00:50]
+[ Arquivo : 23.12.2026  TIMI—08.pdf ]
+
+Theodore, [2026.12.24 00:50]
+❤️❤️❤️O conteúdo da reunião do diretor-geral Jonathan de 23 de dezembro de 2026, às 20h00, já foi organizado e publicado.
+
+Por favor, descarreguem e guardem atempadamente e partilhem com cada membro da vossa equipa, para os ajudar a conhecer as informações detalhadas e a ficar a par das informações e da organização das atividades mais recentes.
+
+Esperamos que todos estudem com atenção e transmitam proativamente, para que os membros da equipa beneficiem e se desenvolvam em conjunto!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d211efc382d947a86808c9d6821b78bc8b4210845353063682779bbeb4869910.png)
+[Contexto 2](../../assets/originals/0210c5789f1d04efbfc4144b15555905a5341ba1ca0a28c6aa77082d8332577b.png)
+[Contexto 3](../../assets/originals/c2136c356afcfeab2902968a1634f29a0cefeb899f5ac8fc0f8c5606e5289025.png)
+[Contexto 4](../../assets/originals/b5f737d26c64fb6cbf14c86fa4bfca470a4f366e69145ecce4d470987375ebc1.png)
+[Contexto 5](../../assets/originals/52754b4843f44e3143caa0083ce28e629914fbf08218d1e4ef8cbbfbccdca603.png)
+[Contexto 6](../../assets/originals/47604cbbc64848a33ab181b30f15abf5864b3c8e71a62325588cf2f74e30f3fd.png)
+[Contexto 7](../../assets/originals/75e49963887de3a5ee852d550cd3a004446ff02367c3b5afccf6957466d31911.png)
+[Contexto 8](../../assets/originals/51efd35d62a29d00a505c4aeee956165ff8e2bbda740f107b54d409884d54f4f.png)
+
