@@ -3266,3 +3266,155 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2811cfbec8c26f54d6085614b0f662461627d067384ea001584a58746e0f31a3.png)
 [Contexto 8](../../assets/originals/91c01699c663e3ea3cd9b03b8ba7481e8197222944aefd2a3e6c8b52edb013c3.png)
 
+## Bloco 59
+
+[Imagem de contexto](../../assets/originals/5032ea5ae237e8465680cd80ae1d03a64d010b31dd6cecbc26e10d8eb78faf16.png)
+
+```text
+elizangela luz, [2026.12.24 17:48]
+[ Foto ]
+
+elizangela luz, [2026.12.24 17:48]
+[ Foto ]
+
+elizangela luz, [2026.12.24 17:48]
+[ Foto ]
+
+elizangela luz, [2026.12.24 17:48]
+[ Foto ]
+
+isabelle, [2026.12.24 17:49]
+bonsoir nsoir
+
+Alexandre, [2026.12.24 17:51]
+Acho que o mais significativo desta atividade é dar a todos a oportunidade de expressar a gratidão do dia a dia e não apenas dizer Feliz Natal no grupo
+
+Ana, [2026.12.24 17:54]
+Exato um presente pode não ser nada de especial mas quando a pessoa sabe que preparaste uma surpresa especialmente para ela esse gesto é muito diferente
+
+Tomás, [2026.12.24 17:54]
+[ Vídeo ]
+
+TIMI, [2026.12.24 17:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/91c01699c663e3ea3cd9b03b8ba7481e8197222944aefd2a3e6c8b52edb013c3.png)
+[Contexto 2](../../assets/originals/2297d618164881cc2fcbe06138bec91f12f0b57281bffd4104eb306976cd6963.png)
+[Contexto 3](../../assets/originals/2be59f4b4eddb577ce8b2b12349918be9b2b068a618e7bb10038de78f9c430ba.png)
+[Contexto 4](../../assets/originals/e5cf221aada70d41977683329d032c109936202654e408ea87244e64304be1a7.png)
+[Contexto 5](../../assets/originals/b7550719ae84a799a06972fbc19a47a0c5eda9fb2915436052eb718f975f5588.png)
+[Contexto 6](../../assets/originals/64d65d784a2f384046b462d184dada795a80e22145be99f5596b8cd1f26d225b.png)
+[Contexto 7](../../assets/originals/fbfaa97735d0ccf01b48534923878d806a71c96d429bd13b0d9dc2c688616479.png)
+[Contexto 8](../../assets/originals/5032ea5ae237e8465680cd80ae1d03a64d010b31dd6cecbc26e10d8eb78faf16.png)
+
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/0b1fec944cad7b5b283ffcdf95d057ce81e91e7b86bd9e997480f997255a2675.png)
+
+```text
+Alexandre, [2026.12.24 17:41]
+Mas tenho alguma curiosidade se quiser preparar estes presentes devo primeiro contactar o gerente para saber os custos ou posso escolher diretamente os presentes de que gosto
+
+brunonettoo, [2026.12.24 17:43]
+Em que falar primeiro com ele
+
+Ana, [2026.12.24 17:43]
+O melhor é contactar primeiro o gerente para saber os tipos de presentes os custos e os detalhes e só depois de confirmar bem estas informações pensar se vale a pena preparar
+
+Carlos, [2026.12.24 17:44]
+[ Foto ]
+
+Carlos, [2026.12.24 17:44]
+Hoje ajudei o meu amigo a aderir à TIMI. Ele optou por recarregar 100 USDT para experimentar o equipamento de nível T4 durante 3 dias
+
+Carlos, [2026.12.24 17:45]
+[ Foto ]
+
+Francisco, [2026.12.24 17:47]
+Certo é mais seguro saber primeiro e também podes escolher conforme o teu orçamento não é preciso criar encargos para ti só por preparar presentes
+
+elizangela luz, [2026.12.24 17:48]
+Bia tarde a todos, quero deixar registrado o meu muito obrigado ao James Vick que me apoiou nos mimos para família e amigos, também agradeço a Adriana minha amiga que me apresentou o projeto de negócios TIMI, estou muito grata, a equipe foi excepcional, Andrei, Bruna me ajudou com minhas dividas e vamos avançando em sucesso ! Obrigado aos envolvidos do time TIMI! Feliz natal 🎄
+
+elizangela luz, [2026.12.24 17:48]
+[ Foto ]
+
+elizangela luz, [2026.12.24 17:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5032ea5ae237e8465680cd80ae1d03a64d010b31dd6cecbc26e10d8eb78faf16.png)
+[Contexto 2](../../assets/originals/b8301863e1cbaf1b5f2a3c8f60d1915a1eed97931051f891d1208ea2f04ae4b7.png)
+[Contexto 3](../../assets/originals/64713148fc2004763865f9e9e585f82134ac6fa58a3a51a0575003b644aa8473.png)
+[Contexto 4](../../assets/originals/12db4e7aea52252e0fb956dad4c8c7ffff8f9ff402b71a6b07bd22ed1584d38e.png)
+[Contexto 5](../../assets/originals/fead862b3f9bcc748e5ab58fed0f69f0056ae6cfa91791abb2508cf8c14a80ef.png)
+[Contexto 6](../../assets/originals/f8b3a95a2f6f9fdd691933553538755bb658ea6b4ebaaafce10d06aa8a6c9ea4.png)
+[Contexto 7](../../assets/originals/890dbd87128638b714ae9e702c293a70a9a47db27d3821c6eeb27d2453b8103c.png)
+[Contexto 8](../../assets/originals/0b1fec944cad7b5b283ffcdf95d057ce81e91e7b86bd9e997480f997255a2675.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/0bfbf71ca8be34a05ed5ddfca08d3274fdd6a65bd32b678a1456249af90a8eb2.png)
+
+```text
+Edgar Afonso, [2026.12.24 17:36]
+[ Foto ]
+
+Rosa, [2026.12.24 17:37]
+[ Foto ]
+
+Rosa, [2026.12.24 17:37]
+[ Foto ]
+
+Francisco, [2026.12.24 17:38]
+Também penso assim especialmente os companheiros com quem normalmente conversamos e aprendemos juntos se receberem uma mensagem de felicitações na festa é claro que ficam muito contentes
+
+Rosa, [2026.12.24 17:39]
+[ Vídeo ]
+
+TIMI, [2026.12.24 17:39]
+[ Vídeo ]
+
+TIMI, [2026.12.24 17:39]
+🎄 O significado das festas está em partilhar momentos bons com as pessoas importantes.
+
+💐 Podem aproveitar esta oportunidade de Natal para contactar o vosso gestor e informar-se sobre o pedido de presentes, preparando uma surpresa especial para os amigos à vossa volta.
+
+❤️ Vamos ligar-nos uns aos outros com sinceridade e fazer com que a alegria do Natal continue a transmitir-se na equipa TIMI!
+
+Rosa, [2026.12.24 17:41]
+Sou a Rosa e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 200 USDT, 50 USDT
+📈 Recompensas acumuladas de hoje: 445 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Alexandre, [2026.12.24 17:41]
+Mas tenho alguma curiosidade se quiser preparar estes presentes devo primeiro contactar o gerente para saber os custos ou posso escolher diretamente os presentes de que gosto
+
+brunonettoo, [2026.12.24 17:43]
+Em que falar primeiro com ele
+
+Ana, [2026.12.24 17:43]
+O melhor é contactar primeiro o gerente para saber os tipos de presentes os custos e os detalhes e só depois de confirmar bem estas informações pensar se vale a pena preparar
+
+Carlos, [2026.12.24 17:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b1fec944cad7b5b283ffcdf95d057ce81e91e7b86bd9e997480f997255a2675.png)
+[Contexto 2](../../assets/originals/a3ddfdbd0d38042e4953186a0cc4a9376afbcd5f561ad83c6343327468f03563.png)
+[Contexto 3](../../assets/originals/b7d14c1255d448e4fdef4f3155f8ae93ac997573fa5fd1c8f926b5fb55ed547c.png)
+[Contexto 4](../../assets/originals/46b66718d2097eb064837c16b83e62d3e8040174464f40791c00d975891cc8c3.png)
+[Contexto 5](../../assets/originals/8154e73050f8c6acd6192377a3a22eacdea3a94e26f7b235c735083aa782e2fa.png)
+[Contexto 6](../../assets/originals/7fad4b4d65d3b6d66ce2599a05741872f3031daaeae484302bac7624b8e531e6.png)
+[Contexto 7](../../assets/originals/430e669edd17bb6b1cde2ea775e45877c39e76d4c97006e819accd77075964a0.png)
+[Contexto 8](../../assets/originals/0bfbf71ca8be34a05ed5ddfca08d3274fdd6a65bd32b678a1456249af90a8eb2.png)
+
