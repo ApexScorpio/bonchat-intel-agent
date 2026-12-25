@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T00:17:08.091690",
+  "at": "2026-12-25T00:17:30.337193",
   "mode": "text_only",
   "shift": "FECHO DIARIO (00:00)",
   "target_date": "2026-12-24",
@@ -74,14 +74,21 @@
       "normal_message_copy_complete": true
     },
     "TIMI-NeWs": {
-      "complete": false,
-      "reason": "leitura nativa por lotes",
-      "read_complete": false,
+      "complete": true,
+      "read_complete": true,
+      "reason": "dia completo; fronteira confirmada por copia nativa em lote",
+      "group_header_verified": true,
       "scan_key": "8b7743e0cd6f3ac57b01481d741bee076f2a053cb84c4bbf143097b351c69068",
       "frames": 43,
-      "native_blocks": 7,
-      "native_error_count": 0,
-      "native_text_complete": false
+      "draft_exported": true,
+      "boundary_review_required": false,
+      "elapsed_seconds": 232.125,
+      "native_published": true,
+      "native_text_complete": true,
+      "archive": "knowledge_base/messages/8b7743e0cd6f3ac57b01481d741bee076f2a053cb84c4bbf143097b351c69068/index.md",
+      "remote_commit": "b9989e5474d344b8538580b9660580b45af6d821",
+      "native_message_copy_complete": true,
+      "normal_message_copy_complete": true
     },
     "Theodore.Grupo de Agentes20": {
       "complete": false,
@@ -111,7 +118,8 @@
     "0bc0043b402d737df55682344f5e010c7c161065fdbb916a83ca9b14a8df556d",
     "0e8df914f825d7fb1eaeca2868e04829b834950592405836f0cb3cd91df038a8",
     "2bf7b1776cf2607b782019681444be5a122cd69bb33b6a07ee1869234d0637e2",
-    "498784dbc769ac54e43a0ac3f19c1516981d12fa16e1c8ab9da50448a2235f97"
+    "498784dbc769ac54e43a0ac3f19c1516981d12fa16e1c8ab9da50448a2235f97",
+    "8b7743e0cd6f3ac57b01481d741bee076f2a053cb84c4bbf143097b351c69068"
   ],
   "text_source": "bonchat_native_copy",
   "coverage_policy": "exact_calendar_day_v1",
@@ -120,7 +128,7 @@
     "native_copy_seconds": 23.864,
     "reused_frames": 0,
     "guardian_wait_seconds": 0.0,
-    "elapsed_seconds": 440.171,
+    "elapsed_seconds": 462.421,
     "native_batch_elapsed_seconds": 168.346,
     "native_batch_views": 53,
     "native_batch_messages": 77
@@ -2825,13 +2833,7 @@
       "channel": "TIMI PORTUGAL DREAM TEAM",
       "frames": 2,
       "captured_at": "2026-12-25T00:01:43.931968"
-    },
-    {
-      "scan_key": "8b7743e0cd6f3ac57b01481d741bee076f2a053cb84c4bbf143097b351c69068",
-      "channel": "TIMI-NeWs",
-      "frames": 43,
-      "captured_at": "2026-12-25T00:14:21.932180"
     }
   ],
-  "latest_native_commit": "6f630b008c20cf4b32db5f3940d0390c4d264c24"
+  "latest_native_commit": "b9989e5474d344b8538580b9660580b45af6d821"
 }
