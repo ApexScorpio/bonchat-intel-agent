@@ -5507,3 +5507,131 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/43c2cea780759b64ce18c382c1d155fc8c5c1e9c0d6ae7bdb47bbcd898c80786.png)
 [Contexto 8](../../assets/originals/61799f4c411e68e403114770eaf26445a28cd30b2b18ee0587dbee165a2968df.png)
 
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/ed7f5236db7fa76cf19afba134688003936256f0d923f07ba445a929fa0d306c.png)
+
+```text
+Tiago, [2026.12.24 15:44]
+[ Foto ]
+
+Tiago, [2026.12.24 15:44]
+Agradeço à TIMI os presentes de Natal😍🙏
+
+Laissa, [2026.12.24 15:44]
+[ Foto ]
+
+Francisco, [2026.12.24 15:45]
+Fala com o teu gerente diz-lhe que pretendes comprar presentes de Natal para os amigos qual é o custo previsto e quantos pretendes comprar
+
+Pedro, [2026.12.24 15:45]
+[ Foto ]
+
+Pedro, [2026.12.24 15:46]
+Recebi com sucesso o presente da TIMI. Agradeço o apoio e a ajuda do Alexey
+
+Pedrosuker, [2026.12.24 15:47]
+[ Foto ]
+
+TIMI, [2026.12.24 15:48]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/09bbeab135cb17e191ac9365d6b2a463709bc91b4cb4efa000befbf0a8ef693e.png)
+[Contexto 2](../../assets/originals/dd6eaea849532fda81fa24771bd6c5cb5bb9c084bfe32bb5617abd8485902c14.png)
+[Contexto 3](../../assets/originals/c2fd192323c966c13404a7e8242261ce0b6267bbeb6a2e62eee500df2c2dd173.png)
+[Contexto 4](../../assets/originals/178340ba5ac2a53e456135436cca5fb4e4b68b90dd618a177fb842840672abf5.png)
+[Contexto 5](../../assets/originals/5751fad8db89bfe6c83566d2f519f7dfae0869ee92188df2aee22dfefaa5ac22.png)
+[Contexto 6](../../assets/originals/1657c71d7f0900f5a95c1926bcc5504300f9d5b2c9100f3695f7feb1e6a92ee2.png)
+[Contexto 7](../../assets/originals/e1949855f7a23557c9e0574d4bd213577113f2ce26ad64c7ccd2da216c0c8bf4.png)
+[Contexto 8](../../assets/originals/ed7f5236db7fa76cf19afba134688003936256f0d923f07ba445a929fa0d306c.png)
+
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/5c23b0a5e090d9c9e27f8caedd91464121f6ef167b0cd48a4e5e128c5dedbfc0.png)
+
+```text
+Eliana, [2026.12.24 15:41]
+[ Foto ]
+
+Júlia Pires, [2026.12.24 15:41]
+[ Foto ]
+
+TIMI, [2026.12.24 15:41]
+[ Foto ]
+
+TIMI, [2026.12.24 15:41]
+🎄 O Natal é um momento maravilhoso para partilhar alegria e transmitir calor.
+
+🎁 Espero que cada parceiro contacte ativamente o seu gestor para se informar sobre o pedido dos custos do presente de Natal, e prepare uma surpresa festiva especial para os amigos à sua volta.
+
+❤️ Vamos transmitir o cuidado da TIMI a mais pessoas, para que este Natal seja cheio de amor e calor!
+
+Jose Oliveira, [2026.12.24 15:42]
+Boa Tarde Timi, e um feliz natal
+
+Liliana_Leal 🥰❤️, [2026.12.24 15:43]
+é o seu número de telemóvel
+
+Tiago, [2026.12.24 15:44]
+[ Foto ]
+
+Tiago, [2026.12.24 15:44]
+Agradeço à TIMI os presentes de Natal😍🙏
+
+Laissa, [2026.12.24 15:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ed7f5236db7fa76cf19afba134688003936256f0d923f07ba445a929fa0d306c.png)
+[Contexto 2](../../assets/originals/5279552b6ee018fec8bca4a8251e09a5128e7ac1a16efdc8b26fc0a17992b3bb.png)
+[Contexto 3](../../assets/originals/c0355667874824125c416083eaa33b65e9e12c5e538e29cf279083654d0233f5.png)
+[Contexto 4](../../assets/originals/5efb97fb984058ea358507faa4b01ff93c3baba3782bc6b85f9e989905056a3f.png)
+[Contexto 5](../../assets/originals/081baa4750c01bee3850a8762297afaf813055aef7f0ee8ba8c21120e3bf85dc.png)
+[Contexto 6](../../assets/originals/62e30501947ba7017beb58ec1cc1e1020cad39a6ccfa64708faa669baf610e95.png)
+[Contexto 7](../../assets/originals/8e3b426793df15105fd16932689fdb4fbad8bbc8c3e8b8c3b477e2b7c0146673.png)
+[Contexto 8](../../assets/originals/5c23b0a5e090d9c9e27f8caedd91464121f6ef167b0cd48a4e5e128c5dedbfc0.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/d351c60fd78ddfcb31925ac0a36c9f5c33cfc1fdc850bfc6a8c3129de67b0e9f.png)
+
+```text
+TIMI, [2026.12.24 15:37]
+🎄 O Natal é um momento maravilhoso para partilhar alegria e transmitir calor.
+
+🎁 Espero que cada parceiro contacte ativamente o seu gestor para se informar sobre o pedido dos custos do presente de Natal, e prepare uma surpresa festiva especial para os amigos à sua volta.
+
+❤️ Vamos transmitir o cuidado da TIMI a mais pessoas, para que este Natal seja cheio de amor e calor!
+
+Ana, [2026.12.24 15:39]
+Já comprei o presente de Natal e em breve vou enviar o presente de Natal ao meu amigo
+
+Alexandre, [2026.12.24 15:41]
+Sobre a compra do presente de Natal o que é que devo fazer
+
+Júlia Pires, [2026.12.24 15:41]
+[ Foto ]
+
+Júlia Pires, [2026.12.24 15:41]
+[ Foto ]
+
+Eliana, [2026.12.24 15:41]
+[ Foto ]
+
+Júlia Pires, [2026.12.24 15:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c23b0a5e090d9c9e27f8caedd91464121f6ef167b0cd48a4e5e128c5dedbfc0.png)
+[Contexto 2](../../assets/originals/97046efc394145fd614ace03ea64b5c40a855d96d9ff1926e9ea842fe9612a94.png)
+[Contexto 3](../../assets/originals/c2c25fd87ced02429ca5c8b3df8c59b93a26bea39cf8798ff074786128604cc9.png)
+[Contexto 4](../../assets/originals/c39856952bc9140af244790f7df835e65a15f1c03fab91f4eac85f9826afdf18.png)
+[Contexto 5](../../assets/originals/55d610ca811f6d5f50e452b8c281c3416187af2d7bfc0292b5e0d126f3d70143.png)
+[Contexto 6](../../assets/originals/fc05d3ec6d8cbf1b35967c12c2445a3d58c07e3ce7ec5851e40830dd05f0f32e.png)
+[Contexto 7](../../assets/originals/fd7dc430238d02242124868b7edb4e9d3f8412a27d306d5657f7050262c012a3.png)
+[Contexto 8](../../assets/originals/d351c60fd78ddfcb31925ac0a36c9f5c33cfc1fdc850bfc6a8c3129de67b0e9f.png)
+
