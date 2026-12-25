@@ -1021,3 +1021,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c8797f4ea7d4bd665f8c687ec7b50400f42831d9728563a242df0c4d5c858fd5.png)
 [Contexto 8](../../assets/originals/03d41a50b0a5e72e60d4ebb4b211a9535399cefdc8faa5db658564c5d1cd0564.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/d64f569a0763accb098df47d9c0a5feafee477108f36bda6fcef4decbb9b5533.png)
+
+```text
+gelcripto, [2026.12.24 13:02]
+[ Foto ]
+
+gelcripto, [2026.12.24 13:03]
+obrigado TIMI obrigado James por me ajudar e apoiar, e tenho certeza que em 2027 vai ser um ano muito bom.
+
+Amandinha, [2026.12.24 13:05]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.24 13:06]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.24 13:06]
+A toda minha equipa fiquem tranquilos 🫶🤝
+
+Raquel Raimundo, [2026.12.24 13:06]
+[ Vídeo ]
+
+Pedro, [2026.12.24 13:07]
+Feliz Natal para todos 🌲
+
+rosangela, [2026.12.24 13:09]
+Muito obrigada James
+
+rosangela, [2026.12.24 13:10]
+[ Foto ]
+
+Joelma, [2026.12.24 13:23]
+Feliz Natal 🎄
+
+PMoraes, [2026.12.24 13:24]
+[ Foto ]
+
+PMoraes, [2026.12.24 13:24]
+Como é bom poder presetear nossos amigos e parceiros! A TIMI MUDOU TUDO!
+
+PMoraes, [2026.12.24 13:24]
+Natal muito mais lindo com a TIMI
+
+PMoraes, [2026.12.24 13:24]
+Estes NATAL SERÁ ÉPICO!!!
+
+domingos, [2026.12.24 13:34]
+[ Vídeo ]
+
+TIMI, [2026.12.24 13:35]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/03d41a50b0a5e72e60d4ebb4b211a9535399cefdc8faa5db658564c5d1cd0564.png)
+[Contexto 2](../../assets/originals/611892980e6622dc1648b853d8b1497a3b4dec6470500f8a5b5521a4c8e71475.png)
+[Contexto 3](../../assets/originals/68b903dd52e9bd7c960f882b302b900791e1d19f7f32f41a9ce6b7836c91e719.png)
+[Contexto 4](../../assets/originals/0b337444d557d692ba848294bf09d962f4aff8af1d1e14e86ac94146de4882e5.png)
+[Contexto 5](../../assets/originals/2260c663888c89299fa507f4eeb14129a0c972bc39aee40894704b43f2c0dd2f.png)
+[Contexto 6](../../assets/originals/5d931e1b2a3e56f4a3d1be250cc25fc97e139c535203721c3719983670cfedb8.png)
+[Contexto 7](../../assets/originals/2ec5caa7ada6d00411e4bc6249997efbfd512f4252cc98e24d91e79b64d38654.png)
+[Contexto 8](../../assets/originals/d64f569a0763accb098df47d9c0a5feafee477108f36bda6fcef4decbb9b5533.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/f2df7052a12966ee7f6aae716277ad71e99e268e3bdba4ccd3313a75d53492c9.png)
+
+```text
+Pedro Tomas, [2026.12.24 12:27]
+gestor Theodore melhor Gestor para o ano 2026✋
+
+Lisa, [2026.12.24 12:34]
+Feliz Natal para todos 🎄🎁
+
+Martins, [2026.12.24 12:51]
+[ Foto ]
+
+JE Castanheira, [2026.12.24 12:55]
+[ Foto ]
+
+JE Castanheira, [2026.12.24 12:55]
+[ Foto ]
+
+gelcripto, [2026.12.24 13:02]
+[ Foto ]
+
+gelcripto, [2026.12.24 13:03]
+obrigado TIMI obrigado James por me ajudar e apoiar, e tenho certeza que em 2027 vai ser um ano muito bom.
+
+Amandinha, [2026.12.24 13:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d64f569a0763accb098df47d9c0a5feafee477108f36bda6fcef4decbb9b5533.png)
+[Contexto 2](../../assets/originals/4729613e42f766764b4c2f0035eba1a22e97672faccbde79118d4a0d6fd3b7b7.png)
+[Contexto 3](../../assets/originals/99aedbe7b46cffb2421f59882d85d7276e87872d00c26b54f1c081db676d8df3.png)
+[Contexto 4](../../assets/originals/2a0e1396e25324757d195a078a423088409f1fe58eaf4da199fac42392647c42.png)
+[Contexto 5](../../assets/originals/4aaeb081d901a73e4c778d311d14e04adc92b9dcccb324ad9ea61c622134e79f.png)
+[Contexto 6](../../assets/originals/44bf4528102e8c105bd48ed3598e8a4fd4cfb9509857ab409170b2a4aad66cc5.png)
+[Contexto 7](../../assets/originals/789a450198c0cb8c6099af4e81f29b74f2984da8fa7d0bae1bc60478b7f9a076.png)
+[Contexto 8](../../assets/originals/f2df7052a12966ee7f6aae716277ad71e99e268e3bdba4ccd3313a75d53492c9.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/f459c32caf6ba200485fec48c0aedeeb46d8ca196ff3b8bb0ea5359d98ba416c.png)
+
+```text
+Mazim, [2026.12.24 11:58]
+[ Foto ]
+
+joao Dakosta, [2026.12.24 11:59]
+[ Foto ]
+
+ZWA, [2026.12.24 12:10]
+[ Foto ]
+
+Marisa Sousa, [2026.12.24 12:24]
+[ Foto ]
+
+Marisa Sousa, [2026.12.24 12:24]
+Mais um recebimento, Gratidão Timi, Gestor Alexey, toda a equipa . Feliz Natal a todos 🌲❤️🙏😊
+
+Pedro Tomas, [2026.12.24 12:27]
+gestor Theodore melhor Gestor para o ano 2026✋
+
+Lisa, [2026.12.24 12:34]
+Feliz Natal para todos 🎄🎁
+
+Martins, [2026.12.24 12:51]
+[ Foto ]
+
+JE Castanheira, [2026.12.24 12:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f2df7052a12966ee7f6aae716277ad71e99e268e3bdba4ccd3313a75d53492c9.png)
+[Contexto 2](../../assets/originals/db6a8b0266b3bf0ea1bd9fdabec2dad4aab4c70bcd339a655172d72c9de8993a.png)
+[Contexto 3](../../assets/originals/1bbeddb89d12650abda1c300bc2209c8fe96124b881f7b2e67d171fd84454849.png)
+[Contexto 4](../../assets/originals/d15661847acb27a7204c0011f978208527312464096e9642cd33c39807f52afd.png)
+[Contexto 5](../../assets/originals/6966787de4716cafbd7e847dfbdb07fa9042e0cc9a8e7231db4d9757fe2300bf.png)
+[Contexto 6](../../assets/originals/bd397b7f87bec6f168eee4104b5c36f2aed29fbbed38f720140f58af198cda53.png)
+[Contexto 7](../../assets/originals/bcc6cd9e41b71f943fae32f4c94014fa5d60b26282c690e98c96984e006fd863.png)
+[Contexto 8](../../assets/originals/f459c32caf6ba200485fec48c0aedeeb46d8ca196ff3b8bb0ea5359d98ba416c.png)
+
