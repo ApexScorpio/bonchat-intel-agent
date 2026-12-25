@@ -819,3 +819,255 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c518cc51d5548492f2dc343ffc4008318590be180e783026acf328a3fbbed0df.png)
 [Contexto 8](../../assets/originals/20404e88781add07d0a1556693ed4005096e298e93bbef2568bbc536b0b0a448.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/c42ebe5d10b0d329a1983032f81db4b541f7649831696dce7b0ecdf07a6e07a0.png)
+
+```text
+Fernandes, [2026.12.24 21:01]
+presente!
+
+diego, [2026.12.24 21:01]
+presente
+
+Paula Marques, [2026.12.24 21:01]
+James Vick
+
+vania, [2026.12.24 21:01]
+feliz natal para todos
+
+Jesus, [2026.12.24 21:01]
+acho melhor
+
+Francisco, [2026.12.24 21:02]
+boa noite
+
+Nadia, [2026.12.24 21:02]
+presente
+
+Fernandes, [2026.12.24 21:02]
+Obrigado igualmente
+
+Alex, [2026.12.24 21:02]
+Presente
+
+Alex, [2026.12.24 21:02]
+Um feliz natal a todos
+
+gabiakerman, [2026.12.24 21:02]
+Presente
+
+Jesus, [2026.12.24 21:03]
+presente
+
+Pedro, [2026.12.24 21:04]
+Qual código, colocou?
+
+I Guerra, [2026.12.24 21:04]
+Feliz Natal para todos os parceiros TIMI
+
+Renato, [2026.12.24 21:07]
+Um feliz natal a todos
+
+João Victor, [2026.12.24 21:07]
+boa noite e um feliz natal a todos!!!
+
+Niacol, [2026.12.24 21:09]
+[ Foto ]
+
+Feligueira, [2026.12.24 21:09]
+presente
+
+figueira, [2026.12.24 21:10]
+[ Foto ]
+
+figueira, [2026.12.24 21:10]
+feliz natal para todos
+
+Francisco, [2026.12.24 21:10]
+feliz natal a todos
+
+cristina, [2026.12.24 21:12]
+Feliz natal a toda equipa e  sus familias
+
+juliana, [2026.12.24 21:12]
+feliz Natal  pr todos
+
+Samuel A. Silva, [2026.12.24 21:12]
+Feliz Natal e próspero Ano Novo a todos vocês
+
+Marlon Domingues, [2026.12.24 21:14]
+obrigado S.A.J
+
+Guilherme, [2026.12.24 21:14]
+feliz natal a todos
+
+Aires, [2026.12.24 21:14]
+[ Vídeo ]
+
+alan, [2026.12.24 21:15]
+feliz natal a todos companheiros timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/20404e88781add07d0a1556693ed4005096e298e93bbef2568bbc536b0b0a448.png)
+[Contexto 2](../../assets/originals/a2926bb7f40d438e5d49342080988c1d5e081cff667f0c1a08f89aece8425bd4.png)
+[Contexto 3](../../assets/originals/5b877cb9a20a4b715d443a08b1261fccd73f6a50663ace10b69cf5d9366cc414.png)
+[Contexto 4](../../assets/originals/689d962092e4117f48667ddec08da79b42dc44abbeb9f3871cd4066276fa1cdc.png)
+[Contexto 5](../../assets/originals/63647ce050980906eb6a8a5b86693a53ae70cbd00ea7da0ded736fcfce88c25d.png)
+[Contexto 6](../../assets/originals/b79d89c76f093c9ded010e69a9da109722bd515d15d7fa4b32bddd75d11a5f05.png)
+[Contexto 7](../../assets/originals/ba406b44f6b3409d1d444439d2867deaedc29b7b40fdc53f1fbf548b31de9026.png)
+[Contexto 8](../../assets/originals/c42ebe5d10b0d329a1983032f81db4b541f7649831696dce7b0ecdf07a6e07a0.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/c502a878356761996f64a720602c2036c6224a584ac89042809ee1863b500709.png)
+
+```text
+Aires, [2026.12.24 20:53]
+[ Foto ]
+
+Aires, [2026.12.24 20:53]
+Bemvindos os novos membros vou participar no sorteio 🤣🤣
+
+Aires, [2026.12.24 20:53]
+[ Foto ]
+
+Epinto, [2026.12.24 20:58]
+[ Foto ]
+
+Fernandes, [2026.12.24 20:59]
+Boa noite a todos
+
+eduardo, [2026.12.24 20:59]
+Alou alou
+
+kawã, [2026.12.24 21:00]
+presente
+
+Arthur, [2026.12.24 21:00]
+presente
+
+Paula Marques, [2026.12.24 21:00]
+James Vick
+
+Paula Marques, [2026.12.24 21:00]
+James Vick
+
+Paula Marques, [2026.12.24 21:00]
+James Vick
+
+Fernandes, [2026.12.24 21:00]
+Boa sorte para ti no sorteio
+
+Paula Marques, [2026.12.24 21:00]
+James Vick
+
+eduardo, [2026.12.24 21:00]
+[ Foto ]
+
+Paula Marques, [2026.12.24 21:00]
+James Vick
+
+Jefferson, [2026.12.24 21:01]
+presente!
+
+Fernandes, [2026.12.24 21:01]
+presente!
+
+diego, [2026.12.24 21:01]
+presente
+
+Paula Marques, [2026.12.24 21:01]
+James Vick
+
+vania, [2026.12.24 21:01]
+feliz natal para todos
+
+Jesus, [2026.12.24 21:01]
+acho melhor
+
+Francisco, [2026.12.24 21:02]
+boa noite
+
+Nadia, [2026.12.24 21:02]
+presente
+
+Fernandes, [2026.12.24 21:02]
+Obrigado igualmente
+
+Alex, [2026.12.24 21:02]
+Presente
+
+Alex, [2026.12.24 21:02]
+Um feliz natal a todos
+
+gabiakerman, [2026.12.24 21:02]
+Presente
+
+Jesus, [2026.12.24 21:03]
+presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c42ebe5d10b0d329a1983032f81db4b541f7649831696dce7b0ecdf07a6e07a0.png)
+[Contexto 2](../../assets/originals/b2e654774c8d721a517656c0614cd67456e1d35e4050cead53323d2f8b965c10.png)
+[Contexto 3](../../assets/originals/e61dfedec703179eeb7d560be980b1e45067e1491d088cddbd07db33eb55a063.png)
+[Contexto 4](../../assets/originals/69318e2ec66312be5604b8778f1eb4ba5c1762aace182b67e9b3d66f86821ef9.png)
+[Contexto 5](../../assets/originals/51ed176c5b3f8e38f6bd2c4aaf091f751d389c98aec52280485ea8fe3cb3aeb6.png)
+[Contexto 6](../../assets/originals/9ac9002c71d03416599f36574b26eae2111b894b2f51d215d9b5d22115fa164d.png)
+[Contexto 7](../../assets/originals/6fa10b8629a2ef8a238544a422396f1db816525f51b84f8276123c5be189bfc1.png)
+[Contexto 8](../../assets/originals/c502a878356761996f64a720602c2036c6224a584ac89042809ee1863b500709.png)
+
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/9171837b0865cb44884a21675cf8c18dcffce7c5877e2f85171472336b084188.png)
+
+```text
+TIMI, [2026.12.24 20:43]
+🎉 Na verdade, promover a TIMI não exige necessariamente métodos complicados: um jantar e uma conversa sincera já são um bom começo para criar confiança.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, para fortalecer as amizades através da partilha e crescer em conjunto através do intercâmbio! 💪
+
+TIMI, [2026.12.24 20:48]
+[ Vídeo ]
+
+TIMI, [2026.12.24 20:48]
+🎉🎉🎉Parabéns ao Hernâni por ter ajudado o seu subordinado Artur a ser promovido a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 500 USDT pela formação de equipa de elite! 💰
+
+TIMI, [2026.12.24 20:51]
+[ Vídeo ]
+
+TIMI, [2026.12.24 20:51]
+🎊🎊🎊Parabéns ao Artur pela promoção a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 1000 USDT pela formação de equipa de elite! 💰
+
+Aires, [2026.12.24 20:53]
+[ Foto ]
+
+Aires, [2026.12.24 20:53]
+[ Foto ]
+
+Aires, [2026.12.24 20:53]
+Bemvindos os novos membros vou participar no sorteio 🤣🤣
+
+Aires, [2026.12.24 20:53]
+[ Foto ]
+
+Epinto, [2026.12.24 20:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c502a878356761996f64a720602c2036c6224a584ac89042809ee1863b500709.png)
+[Contexto 2](../../assets/originals/7477cb4025c338ee7b14949aa64416b8b30454ea86fb8882afbdcac374592da9.png)
+[Contexto 3](../../assets/originals/2a504de68bbf0f6ca64b0559a1ad6410a7da76c54cc721e47c3d38e08010b3c7.png)
+[Contexto 4](../../assets/originals/478405ea39ad70f4c16f016584493e3ad867267306618c2ad5543c8dcc5554f5.png)
+[Contexto 5](../../assets/originals/0c366a0138fece7539ba322e5506a0565bbeef654edda97500fffb914fc0222e.png)
+[Contexto 6](../../assets/originals/a712e4e58ef53d64d78b5653726ea127a279fd5961f4c5fb52a206dca493fc9f.png)
+[Contexto 7](../../assets/originals/e5cfc8e833e4121c5df7a5da6d93fc8a7e30d545c37dc881e8bc52374808195c.png)
+[Contexto 8](../../assets/originals/9171837b0865cb44884a21675cf8c18dcffce7c5877e2f85171472336b084188.png)
+
