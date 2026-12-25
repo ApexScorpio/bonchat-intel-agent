@@ -262,3 +262,203 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e8c0037c8a7ba7d60b6f8c40169d32e5512b676051518e98a11200bf25c66621.png)
 [Contexto 8](../../assets/originals/b1997d39afe34c2b42c6d3c1814a999669cff14f9edec3c9a60be6a6420f8ef0.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/9942c7961047879d99455366726f14b725cffeec59b77e93929777561bfaf373.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.24 16:04]
+você pode comprar  x presentes ( chocolates vinho, azeite , -menos de 10 euro cada ) e imprimir fotos de Natal da Timi e oferecer  junto com o presente para seus conhecidos,  vizinhos e família. 1 presente por  cada casa. por cada presente oferecido tem de tirar foto de quem recebeu para enviar para o seu gestor.
+Você faz uma lista quantos presentes quer oferecer e fala com seu gestor depois:  quero dar x presentes para x pessoas para ele aprovar primeiro.
+com acordo dele Você faz a compra, oferece, manda as fotos e o tal valor seu gestor devolve na sua conta Timi.
+claro que a retirar tem o mesmo tempo de espera 72 horas, dias úteis.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 16:14]
+981702
+
+Carina Coelho, [2026.12.24 16:16]
+grata e o presente da Timi para nós?
+
+Armando Saraiva, [2026.12.24 16:19]
+olá feliz natal para todos
+
+nanda, [2026.12.24 16:20]
+😍😍
+
+Francisca, [2026.12.24 16:27]
+feliz Natal para todos que essa passagem de ano nós tragam muitas prosperidade
+
+sirlene, [2026.12.24 16:56]
+Alexey obrigado pelo incentivo 🎁👏🏻👏🏻👏🏻 agradeço imensamente a TIMI por nos proporcionar momentos tão felizes com nossa família
+
+sirlene, [2026.12.24 16:56]
+[ Foto ]
+
+VMMW, [2026.12.24 18:23]
+[ Foto ]
+
+Samuel, [2026.12.24 18:37]
+[ Foto ]
+
+Samuel, [2026.12.24 18:37]
+[ Foto ]
+
+Juliana Fernandes, [2026.12.24 19:12]
+bora pra cima aproveitar esse data e mostrar a time pra família e amigos
+
+Epinto, [2026.12.24 19:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/423e3cb477e13d9ecff658536e1925651feb2c43dc3dc96460f23b3f0ff6a45c.png)
+[Contexto 2](../../assets/originals/3cdac6406421f7f9e275bb9596d72811beddb13c145c524d7f024fa1a4239db8.png)
+[Contexto 3](../../assets/originals/dbe93f25a5e97df206d7aa41ad524cb622557034ebd37648997ce2bb63c2cb15.png)
+[Contexto 4](../../assets/originals/67a88d979af1331472a6c8603a51f4ec20c9637e36737beb17cbd0861b4a8228.png)
+[Contexto 5](../../assets/originals/d591750d606ca7a403fc88a312eab4b3fb9d06ac4c7a1fffac76d1e1e51e720d.png)
+[Contexto 6](../../assets/originals/6eab73e4751c354bcf83384bd31cc87401f16b5daeeda7f6c224bb7781f4ba38.png)
+[Contexto 7](../../assets/originals/119b496a349502a0cff66d45b03d28d59192986a7f1f2f4a04b91cb6f921162c.png)
+[Contexto 8](../../assets/originals/9942c7961047879d99455366726f14b725cffeec59b77e93929777561bfaf373.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/226e5145c77c95414e8a52dd6e99903889432c5787685742bbd111c5e462ae80.png)
+
+```text
+Carina Coelho, [2026.12.24 14:56]
+🎄 O Natal não é apenas um momento de reunião, mas também uma boa oportunidade para partilhar alegria e expressar cuidado.
+
+💐 A TIMI incentiva cada parceiro a contactar ativamente o seu gestor e solicitar os custos do presente de Natal, para preparar uma surpresa festiva aos amigos à sua volta.
+
+❤️ Vamos juntos transmitir o espírito de equipa positivo, fraterno e de entreajuda da TIMI, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+LLIMA, [2026.12.24 15:11]
+tentei realizar um saque, valor já está disponível, mas diz fora do prazo de retirada
+
+Liliana_Leal 🥰❤️, [2026.12.24 15:15]
+hoje nao funciona o serviço financeiro so terca feira
+
+Liliana_Leal 🥰❤️, [2026.12.24 15:15]
+[ Foto ]
+
+Sirlei Aparecida Silva, [2026.12.24 15:31]
+Hoje meu coração está cheio de gratidão!
+Entrei para a empresa TIMI de bicicleta partilhada e com isso ganhei a oportunidade de realizar um grande sonho.
+Agradeço a Deus em primeiro lugar, a Claudilene e ao Theodore da TIMI pela confiança e por abrir essa porta pra mim. Vocês não me deram só uma oportunidade de trabalho, me deram a chance de acreditar que sonhos se realizam quando a gente não desiste e corre atrás.
+Estou muito feliz e motivada! Que venha essa nova fase,com muito trabalho dedicação e amor, Obrigada TIMI ❤️. Feliz Natal a toda equipe da TIMI, que o espírito Natalino nos envolva nos aproximando mais das pessoas que amamos não só nesse momento, mas por toda nossa vida ❤️
+
+Natasha, [2026.12.24 15:51]
+[ Vídeo ]
+
+Natasha, [2026.12.24 15:51]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Carina Coelho, [2026.12.24 15:55]
+alguém explica como é isso do reembolso dos presentes de natal e o presente da TIMI, por gentileza?
+a maioria dos presentes comprei dia 6 de Novembro. :p
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 16:04]
+você pode comprar  x presentes ( chocolates vinho, azeite , -menos de 10 euro cada ) e imprimir fotos de Natal da Timi e oferecer  junto com o presente para seus conhecidos,  vizinhos e família. 1 presente por  cada casa. por cada presente oferecido tem de tirar foto de quem recebeu para enviar para o seu gestor.
+Você faz uma lista quantos presentes quer oferecer e fala com seu gestor depois:  quero dar x presentes para x pessoas para ele aprovar primeiro.
+com acordo dele Você faz a compra, oferece, manda as fotos e o tal valor seu gestor devolve na sua conta Timi.
+claro que a retirar tem o mesmo tempo de espera 72 horas, dias úteis.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 16:14]
+981702
+
+Carina Coelho, [2026.12.24 16:16]
+grata e o presente da Timi para nós?
+
+Armando Saraiva, [2026.12.24 16:19]
+olá feliz natal para todos
+
+nanda, [2026.12.24 16:20]
+😍😍
+
+Francisca, [2026.12.24 16:27]
+feliz Natal para todos que essa passagem de ano nós tragam muitas prosperidade
+
+sirlene, [2026.12.24 16:56]
+Alexey obrigado pelo incentivo 🎁👏🏻👏🏻👏🏻 agradeço imensamente a TIMI por nos proporcionar momentos tão felizes com nossa família
+
+sirlene, [2026.12.24 16:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9942c7961047879d99455366726f14b725cffeec59b77e93929777561bfaf373.png)
+[Contexto 2](../../assets/originals/a694ae7aecdd157432802e5d1058974d63459303ab3be50a1d5d3568f073700a.png)
+[Contexto 3](../../assets/originals/8dddb781f9ee76dac007fc17b3bf6510876896ba294a64466e6da2a9270059f0.png)
+[Contexto 4](../../assets/originals/fff7415747c497fd3d46de97ac8860409ab6741340a69ff5f0ac7939085978b8.png)
+[Contexto 5](../../assets/originals/ad2d6f7f476ed5b58880e7b098f41ad354468fb81e75b1a24d74bf3590df9327.png)
+[Contexto 6](../../assets/originals/1f68cefed1ed3d74d51179ecd40e4974b410459d5fc816c35ec3ae9b6d2e49c5.png)
+[Contexto 7](../../assets/originals/d0803a7e2b475bb779bcf65ddbd9ef591007bb88cb4ad2e2700f0934d4db0157.png)
+[Contexto 8](../../assets/originals/226e5145c77c95414e8a52dd6e99903889432c5787685742bbd111c5e462ae80.png)
+
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/54acded81c70d876ce89f0a022a45a7e48b8bb1003511ac40d4e91bf0fbab4bd.png)
+
+```text
+Dafne Dantas, [2026.12.24 13:53]
+As pessoas da minha equipa estão a tirar férias também 😅
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 14:15]
+está proibido dar nosso código. 
+só quem registou ela o o gestor podem dar o código de registo
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 14:16]
+copiam link e abrem no navegador 
+Link do site TIMI MALL: 
+timiykq.com
+timicsn.com
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 14:16]
+usa este link para fazer sua conta e pede código para seu agente ou gestor!
+
+Sol, [2026.12.24 14:25]
+[ Foto ]
+
+LLIMA, [2026.12.24 14:33]
+nestes próximos dias, não será possível investir? nem realizar saques?
+
+TIMI Mall — Administrador, [2026.12.24 14:42]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.24 14:44]
+A vantagem da loja TIMI é que, se comprares hoje um produto, os teus rendimentos começam a contar a partir de amanhã. Por exemplo, se o ciclo do produto que compraste for de 5 dias, ao fim de 5 dias podes receber o capital + os rendimentos. Esses 5 dias contam quer sejam férias quer sejam feriados.
+
+QUIMBERTO, [2026.12.24 14:49]
+[ Foto ]
+
+Carina Coelho, [2026.12.24 14:56]
+🎄 O Natal não é apenas um momento de reunião, mas também uma boa oportunidade para partilhar alegria e expressar cuidado.
+
+💐 A TIMI incentiva cada parceiro a contactar ativamente o seu gestor e solicitar os custos do presente de Natal, para preparar uma surpresa festiva aos amigos à sua volta.
+
+❤️ Vamos juntos transmitir o espírito de equipa positivo, fraterno e de entreajuda da TIMI, para que mais amigos sintam a sinceridade e o calor da TIMI!
+
+LLIMA, [2026.12.24 15:11]
+tentei realizar um saque, valor já está disponível, mas diz fora do prazo de retirada
+
+Liliana_Leal 🥰❤️, [2026.12.24 15:15]
+hoje nao funciona o serviço financeiro so terca feira
+
+Liliana_Leal 🥰❤️, [2026.12.24 15:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/226e5145c77c95414e8a52dd6e99903889432c5787685742bbd111c5e462ae80.png)
+[Contexto 2](../../assets/originals/fc588ec0ede92a7c2f64ba746233fb948ce1f079987401b52b27b297cd1027f9.png)
+[Contexto 3](../../assets/originals/18aca0fcb68216cca4698da9edc6984aa76ea8512ad4e556d6e41ce5f05a6d76.png)
+[Contexto 4](../../assets/originals/b75a92fac510b4947bd28bfec2bd4c0b2e0541876b003d3e17aa462cd6315dd9.png)
+[Contexto 5](../../assets/originals/594ad11c1383f49bb6e3c7d3a88b88087a1a576fa41025d7f88602c76b159310.png)
+[Contexto 6](../../assets/originals/9b0fecd7e84bac34d7c702f7a8055811781662a039168caf28fc0d671e1cea91.png)
+[Contexto 7](../../assets/originals/808cb4659160923f9f164f8eddb854dc0bccb71f4e4275d9925ff65103508829.png)
+[Contexto 8](../../assets/originals/54acded81c70d876ce89f0a022a45a7e48b8bb1003511ac40d4e91bf0fbab4bd.png)
+
