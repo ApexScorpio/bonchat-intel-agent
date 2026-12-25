@@ -1459,3 +1459,183 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ac99cd9de241aef94e11e69d336e50296fd605eb79390e7cf312b18f52ac6d45.png)
 [Contexto 8](../../assets/originals/16848f90514d5da693653acff50467978a92d6f5885f1f140e2e2b48ec176ec7.png)
 
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/a97813643f864c0c6247674cfcaf2ba6a369b2c19748024671161dbf8de21a6b.png)
+
+```text
+Aires, [2026.12.24 20:11]
+[ Foto ]
+
+Lopes, [2026.12.24 20:11]
+[ Foto ]
+
+Olga, [2026.12.24 20:11]
+❤️ Feliz Natal ❤️
+
+Lopes, [2026.12.24 20:11]
+[ Foto ]
+
+Lopes, [2026.12.24 20:11]
+obrigado Theodore
+
+TIMI, [2026.12.24 20:12]
+[ Foto ]
+
+TIMI, [2026.12.24 20:12]
+🎁 Agradecemos a cada amigo que alguma vez nos deu apoio e ajuda.
+
+💐 O Natal é uma boa oportunidade para expressar gratidão. Podem contactar o vosso gestor para se informarem sobre o pedido dos custos do presente de Natal e enviar aos amigos votos sinceros de Boas Festas.
+
+❤️ Que a gratidão não fique apenas nas palavras, mas se manifeste em cada ação feita com carinho!
+
+Lopes, [2026.12.24 20:12]
+[ Foto ]
+
+Lopes, [2026.12.24 20:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/16848f90514d5da693653acff50467978a92d6f5885f1f140e2e2b48ec176ec7.png)
+[Contexto 2](../../assets/originals/437c46db6d913e439c51c3a5b523d33e21375ba7e300d6042cebc9860582c926.png)
+[Contexto 3](../../assets/originals/36579d5090127c023996c736303d19756895dc2ed4cb31d0a1a97b46a46672b3.png)
+[Contexto 4](../../assets/originals/d7d83a3c6c1885b10afbc04e0cac5d000552d514b80c7b6fff5c579b21b8f306.png)
+[Contexto 5](../../assets/originals/7a079f5b0712bfa81317d5843cef15db5d706cab550e09c91e8e112442c9217b.png)
+[Contexto 6](../../assets/originals/ad9859c9e778dd3134f089162a5f164a819e85cc6e17c1cec87dbed707b78fe2.png)
+[Contexto 7](../../assets/originals/c50eabc21828a5b43a690bd3467c020997afef20e107230af047e74b291a4146.png)
+[Contexto 8](../../assets/originals/a97813643f864c0c6247674cfcaf2ba6a369b2c19748024671161dbf8de21a6b.png)
+
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/f2c411c9b271edd6db3be8189c5370c647e41a24250e490bd5225ea7e1ad2cb3.png)
+
+```text
+Olga, [2026.12.24 20:05]
+[ Foto ]
+
+Joana, [2026.12.24 20:07]
+[ Vídeo ]
+
+Guilherme, [2026.12.24 20:07]
+Feliz natal a todos 💪🏽
+
+melo, [2026.12.24 20:08]
+Boas hoje não códigos só a partir de dia 29
+
+Joana, [2026.12.24 20:08]
+Sou o Serafim e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+gege, [2026.12.24 20:08]
+[ Foto ]
+
+melo, [2026.12.24 20:08]
+Estão de férias
+
+Aires, [2026.12.24 20:11]
+[ Foto ]
+
+Aires, [2026.12.24 20:11]
+[ Foto ]
+
+Lopes, [2026.12.24 20:11]
+[ Foto ]
+
+Olga, [2026.12.24 20:11]
+❤️ Feliz Natal ❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/47fca43e1048209325b5a9b837db8f71b53fb8f61efae3516917e6809372dccd.png)
+[Contexto 2](../../assets/originals/046e25c153062cd0940b4ddcaf026fc68174a7795a827c9c38db23f747695837.png)
+[Contexto 3](../../assets/originals/c029e2f39e1e9765f1e6aadd3562437c2c0b6a281a66b39db0611a700d0811ac.png)
+[Contexto 4](../../assets/originals/2605f73d8c7aaae1ca40f7f2043eb2edb486ddeb4b4ed2ef8ad3b0948817cdf5.png)
+[Contexto 5](../../assets/originals/0314c16af76de41bed294922b407f6336ebf49290a596973a23a4490d3c052bb.png)
+[Contexto 6](../../assets/originals/942b2fdd972bd9524745e5cb3b42f716ad586b466d791f36c20f93f4fcd4d9f5.png)
+[Contexto 7](../../assets/originals/3db78d98a5a300523bf5e99a6f9d4a9fab2662a926f458275d0e946e61678d3e.png)
+[Contexto 8](../../assets/originals/f2c411c9b271edd6db3be8189c5370c647e41a24250e490bd5225ea7e1ad2cb3.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/5cecd78ac93d17882c84ddb79785033b9c769d98eaef1298dc2b03b5f0c0df6b.png)
+
+```text
+Julinha Mata, [2026.12.24 19:56]
+[ Foto ]
+
+TIMI, [2026.12.24 19:56]
+[ Foto ]
+
+TIMI, [2026.12.24 19:56]
+🌹 Cada parceiro é um membro da equipa que merece ser valorizado.
+
+🎅 Nesta época festiva cheia de bênçãos, esperamos que todos contactem ativamente o gestor e solicitem os custos do presente de Natal, para oferecer aos amigos um presente caloroso.
+
+❤️ Vamos criar juntos um ambiente de equipa em que todos se preocupam uns com os outros e se apoiam mutuamente!
+
+Julinha Mata, [2026.12.24 19:58]
+Sou a Julinha Mata e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 30 USDT, 200 USDT
+
+📈 Recompensas acumuladas de hoje: 655 USDT
+
+Um agradecimento especial ao meu gestor Theodore e à empresa TIMI pelo apoio e orientação 🙏
+
+fofa, [2026.12.24 20:00]
+Boa noite
+
+fofa, [2026.12.24 20:00]
+Feliz Natal
+
+Genuino, [2026.12.24 20:04]
+Ola
+
+Cely, [2026.12.24 20:05]
+Alguém sabe o código da tarde da bicicleta?
+
+Olga, [2026.12.24 20:05]
+[ Foto ]
+
+Joana, [2026.12.24 20:07]
+[ Vídeo ]
+
+Guilherme, [2026.12.24 20:07]
+Feliz natal a todos 💪🏽
+
+melo, [2026.12.24 20:08]
+Boas hoje não códigos só a partir de dia 29
+
+Joana, [2026.12.24 20:08]
+Sou o Serafim e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+gege, [2026.12.24 20:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f2c411c9b271edd6db3be8189c5370c647e41a24250e490bd5225ea7e1ad2cb3.png)
+[Contexto 2](../../assets/originals/8c3b4a14c77bde55bfd9de5c9ca9e952cb9eb492e640306e638e144d39704ff1.png)
+[Contexto 3](../../assets/originals/b46d8453603d0dad3e43cc2fd4f759352d7f9901dade48dd1334e077595c3489.png)
+[Contexto 4](../../assets/originals/0d13765b582d86a0386415d6cd4bb62b83e3178210d66be7e5dc42bb80535aa3.png)
+[Contexto 5](../../assets/originals/5ffadbb10d862d46bedadd2fb8547c1e6120d00e6a855801113406d889d59b4b.png)
+[Contexto 6](../../assets/originals/32fd6ec1f6c91ee6e3917ffd499d65bc768ffbbb6b498e3eec0f22e5dfaeac56.png)
+[Contexto 7](../../assets/originals/bdf0fb3978a6c0e3e140b17fc14510badf2e128d139e16f5557fbc8187344a9c.png)
+[Contexto 8](../../assets/originals/5cecd78ac93d17882c84ddb79785033b9c769d98eaef1298dc2b03b5f0c0df6b.png)
+
