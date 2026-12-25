@@ -3732,3 +3732,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5ebc2f0d9c2cc321c504355f5f2f02df26c5bfb8c8313f9e1d9dcc67c7d79260.png)
 [Contexto 8](../../assets/originals/2f177ea6cf8c859b523c9eca5a2225431aa41d30b47132e848d0389126d73eae.png)
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/dd999b8fe01474af69d3cf489ab0f96bc31278ed2628efd1a60abe5c2aaa395c.png)
+
+```text
+sirlene, [2026.12.24 16:56]
+[ Foto ]
+
+sirlene, [2026.12.24 16:56]
+[ Foto ]
+
+Veronica Santos, [2026.12.24 16:59]
+alguém sabe se hoje recebemos saques?
+
+Eduardo, [2026.12.24 17:02]
+672494
+
+Eduardo, [2026.12.24 17:02]
+código
+
+Sonia, [2026.12.24 17:03]
+672494
+
+TIMI, [2026.12.24 17:04]
+[ Vídeo ]
+
+TIMI, [2026.12.24 17:04]
+🎉 Na verdade, promover a TIMI não exige necessariamente métodos complicados: um jantar e uma conversa sincera já são um bom começo para criar confiança.
+
+Esperamos que mais parceiros organizem ativamente atividades presenciais, para fortalecer as amizades através da partilha e crescer em conjunto através do intercâmbio! 💪
+
+Francisco, [2026.12.24 17:04]
+Não hoje não é possível fazer levantamentos
+
+Pailam Kakdn, [2026.12.24 17:05]
+[ Foto ]
+
+Pailam Kakdn, [2026.12.24 17:05]
+Ajudei pessoalmente o meu irmão a pôr a bicicleta do equipamento de experiência T4 a funcionar.
+
+Carlos Fonseca, [2026.12.24 17:09]
+[ Foto ]
+
+brunonettoo, [2026.12.24 17:09]
+Alguém confirma pra mim o valor dos mimos que podemos comprar ?
+
+brunonettoo, [2026.12.24 17:09]
+É de 4 a 10 usdt ?
+
+Francisco, [2026.12.24 17:09]
+5 a 10 USDT
+
+brunonettoo, [2026.12.24 17:10]
+Muito obrigado 🙏🏽🙏🏽
+
+Alexandre, [2026.12.24 17:11]
+Hoje vi no grupo muitas fotos de presentes de Natal partilhadas muitos presentes já estão preparados e parecem ter um ambiente festivo especial 🎄
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2f177ea6cf8c859b523c9eca5a2225431aa41d30b47132e848d0389126d73eae.png)
+[Contexto 2](../../assets/originals/fcb3de457010a07b33a6db4fd7d6cab112c1d1d7a41b3a210556a0669e7c6862.png)
+[Contexto 3](../../assets/originals/a9a0f75c28df86655d6b41af2d11de1e18c03bd15fa9533473ae9680f49e63d9.png)
+[Contexto 4](../../assets/originals/7752502ad19bfae69a71540d52f7f08bc7bef5ce729363f86c01dc3fac174958.png)
+[Contexto 5](../../assets/originals/6d1491447147d4e0e923b18b6b89efedd9463e5f87b9261987d51e71ae7d5174.png)
+[Contexto 6](../../assets/originals/a71ec0f92bec4f18ef83a22401ef4a2b1720d4d391a18256bb19ef048d54ad4c.png)
+[Contexto 7](../../assets/originals/568235683009161ee85b25eaf6a7d8d7a1e0981411483e79f86e6fcdd0258d7a.png)
+[Contexto 8](../../assets/originals/b6a8db7a80df36d3ba7f69b173a6d4f15603159c8578bcba5efddf6aab64e727.png)
+[Contexto 9](../../assets/originals/dd999b8fe01474af69d3cf489ab0f96bc31278ed2628efd1a60abe5c2aaa395c.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/0f5b0fe61efb5a2d4e5c94fd6f6209a619dc73655d13cbf45b69fcca290ad4e5.png)
+
+```text
+Miguel Santos, [2026.12.24 16:51]
+[ Foto ]
+
+Eduardo, [2026.12.24 16:53]
+[ Foto ]
+
+ira, [2026.12.24 16:53]
+[ Foto ]
+
+sirlene, [2026.12.24 16:56]
+Alexey obrigado pelo incentivo 🎁👏🏻👏🏻👏🏻 agradeço imensamente a TIMI por nos proporcionar momentos tão felizes com nossa família
+
+sirlene, [2026.12.24 16:56]
+[ Foto ]
+
+sirlene, [2026.12.24 16:56]
+[ Foto ]
+
+Veronica Santos, [2026.12.24 16:59]
+alguém sabe se hoje recebemos saques?
+
+Eduardo, [2026.12.24 17:02]
+672494
+
+Eduardo, [2026.12.24 17:02]
+código
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dd999b8fe01474af69d3cf489ab0f96bc31278ed2628efd1a60abe5c2aaa395c.png)
+[Contexto 2](../../assets/originals/2d18ef9fbc1a8da61f68436c0a9b51eb48a52d18361ceb4c27880302227c9a57.png)
+[Contexto 3](../../assets/originals/4d925dd1d5fa453af47b8a7707ea887f430daa33d0841b1db24bb4054ab508b0.png)
+[Contexto 4](../../assets/originals/b749b40f4a8635ae9a5ebdfbfe70787b3f62461d3ceda84fa79ca5fe0e1f4909.png)
+[Contexto 5](../../assets/originals/0a4e5c3e45757fb141996f8bceb71d9500802dd5e6dbead848904fb952929a29.png)
+[Contexto 6](../../assets/originals/371c350e330918ef7e259ae1459d066818e50a9bc47113dc59eba912ab82bd12.png)
+[Contexto 7](../../assets/originals/714ece7b64f1439ae90f3b88c3911d629b27cc49a0b5d1b598b85e21a34a1b23.png)
+[Contexto 8](../../assets/originals/0f5b0fe61efb5a2d4e5c94fd6f6209a619dc73655d13cbf45b69fcca290ad4e5.png)
+
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/a4d66d12a025658902a5d0637344d27726bd943f665bfcfb79ae795cd0ccba48.png)
+
+```text
+Joel ferros, [2026.12.24 16:50]
+[ Foto ]
+
+Joel ferros, [2026.12.24 16:50]
+obrigado parceiro 😃
+
+Miguel Santos, [2026.12.24 16:51]
+[ Foto ]
+
+Miguel Santos, [2026.12.24 16:51]
+[ Foto ]
+
+Miguel Santos, [2026.12.24 16:51]
+[ Foto ]
+
+Eduardo, [2026.12.24 16:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6474f97ed659ced81bcc8e702ff78f27aab0e61fd325293f60b5e55306469798.png)
+[Contexto 2](../../assets/originals/d55b2852dd771a04047b37184dccab5a5c1285cd0dd444372e7a2d95c7916211.png)
+[Contexto 3](../../assets/originals/ed94d77db927bd30be2e221719e4e14ad2feeb908e1967de530d2b3e6f27ea0f.png)
+[Contexto 4](../../assets/originals/0019c91fe61197812e94f5e077dbb03dd963d6846cc67f99d58c7b99c559109e.png)
+[Contexto 5](../../assets/originals/3ea66a2009dc72ebd8a0a20f9128ef051b6c05b95a48697192f85583a17e7cac.png)
+[Contexto 6](../../assets/originals/baefc2506e99e9a13902a69ff380ee6ce6bfce1b5737d205294581dbfb3f7929.png)
+[Contexto 7](../../assets/originals/f0abb780e332dfe52f82dcc661fc792f1b953bfd7abc370306f0c50ae1d96d3e.png)
+[Contexto 8](../../assets/originals/a4d66d12a025658902a5d0637344d27726bd943f665bfcfb79ae795cd0ccba48.png)
+
