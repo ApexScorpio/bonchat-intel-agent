@@ -10960,3 +10960,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/30c676bcb04388b93022ce43bdf648143ec205b43be9b8012b6f285246ba657d.png)
 [Contexto 8](../../assets/originals/ba9f39d5a4476442cd136b9303c72d94bf0c1205e0904cf1d4df1b2d21b3c5ae.png)
 
+## Bloco 188
+
+[Imagem de contexto](../../assets/originals/318882f6a01d90d101360a33dbd93e700a32f9e29f06beb0f4ac59da5d036d67.png)
+
+```text
+maria quintinhas, [2026.12.24 11:10]
+[ Foto ]
+
+Rose, [2026.12.24 11:10]
+bom dia compartilhando meus ganhos por indicar um amigo
+
+Infinity, [2026.12.24 11:10]
+Tenham calma meus queridos é Natal
+
+Nadisonc7, [2026.12.24 11:10]
+bom dia
+
+Wilson, [2026.12.24 11:10]
+Bom dia!
+
+Infinity, [2026.12.24 11:10]
+[ Foto ]
+
+Infinity, [2026.12.24 11:10]
+[ Foto ]
+
+Infinity, [2026.12.24 11:11]
+[ Foto ]
+
+R M M B, [2026.12.24 11:11]
+há quanto tempo sabes isto? só soubeste ontem também quando o Jonathan enviou essa imagem na reunião... então não venhas dizer que eu não estive na reunião quando adiei coisas para conseguir estar presente
+
+Narciso, [2026.12.24 11:11]
+Se estiveste na reunião porque é que dizes algo tão ignorante o Jonathan não avisou ontem à noite
+
+pedro, [2026.12.24 11:11]
+Diz que as actividades de marketing e negocio continuam a funcionar normalmente Devia hacer código ja que é o normal
+
+Bruna Marques, [2026.12.24 11:11]
+O código
+
+taisa, [2026.12.24 11:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/88b18434c31c0ff23180e17b025ae12da38cba1be4f54cd0a87f053414e97ace.png)
+[Contexto 2](../../assets/originals/48cf34718cb4765e98fa6df6a54fc5fe0d11851b1f389fd54da6222442c91240.png)
+[Contexto 3](../../assets/originals/feef80d7d5d02ea6c270a729c84af1ffed3ca0d0f6d949f5f65d3fe91525d074.png)
+[Contexto 4](../../assets/originals/cf0fa241381ca677b904cf8cad6b55e712cdc7f40d7d3731706d2d306d8bd03c.png)
+[Contexto 5](../../assets/originals/1b86fa0b370511a87498939980953cdc4faf945681da90d2d3d09fcd20e79da2.png)
+[Contexto 6](../../assets/originals/0c0e04f21ad718a25c402510a29d346f4cf197660af54d3d4940d5c6585b9435.png)
+[Contexto 7](../../assets/originals/e3cedee4607d8c4019401d79e45acf91a383b8c3320c27bcb13ebe4d60c9f8b3.png)
+[Contexto 8](../../assets/originals/318882f6a01d90d101360a33dbd93e700a32f9e29f06beb0f4ac59da5d036d67.png)
+
+## Bloco 189
+
+[Imagem de contexto](../../assets/originals/96900cbf210edb2d56708c015c0253ee44c81ea9558e9144052417a31f96a349.png)
+
+```text
+João Olívio, [2026.12.24 11:09]
+bom dia
+
+Tavares, [2026.12.24 11:09]
+que situação chata, não é feriado
+
+Rose, [2026.12.24 11:09]
+[ Foto ]
+
+R M M B, [2026.12.24 11:09]
+quem és tu para dizer que eu não estive na reunião? mostrar descontentamento não é dizer que não sei. põe-te no teu lugar
+
+Sandra, [2026.12.24 11:10]
+ok
+
+maria quintinhas, [2026.12.24 11:10]
+[ Foto ]
+
+Rose, [2026.12.24 11:10]
+bom dia compartilhando meus ganhos por indicar um amigo
+
+Infinity, [2026.12.24 11:10]
+Tenham calma meus queridos é Natal
+
+Nadisonc7, [2026.12.24 11:10]
+bom dia
+
+Wilson, [2026.12.24 11:10]
+Bom dia!
+
+Infinity, [2026.12.24 11:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45a0ef13f645153d604dc01a1f88d5bcadd6239bd3a98f9ed4c53a39455ea167.png)
+[Contexto 2](../../assets/originals/cf3f53594063116c94fe4ca82d2587ee4bb4ec11e5c9bff605b30718d1160507.png)
+[Contexto 3](../../assets/originals/e02b294ae649d0aa0efc7b63ffeb419f82572b84fcb0c43da2a49e70a2e21e52.png)
+[Contexto 4](../../assets/originals/91f0f00212d9a7be215c31edc347b675b9a6a77cfbaa6845872aeaf641d0482f.png)
+[Contexto 5](../../assets/originals/9bff504284f600733f718ead156c185c73c5ff492528028b4c8fdf19cc095e5a.png)
+[Contexto 6](../../assets/originals/ea4fabae20bf249b959eaea99f1df246d20f3fba5053a412db2379d1c52a7e93.png)
+[Contexto 7](../../assets/originals/d5789c5452594ff4ad5208324fb0be155c8b24c314f575f82e562cf52c585aae.png)
+[Contexto 8](../../assets/originals/96900cbf210edb2d56708c015c0253ee44c81ea9558e9144052417a31f96a349.png)
+
+## Bloco 190
+
+[Imagem de contexto](../../assets/originals/9422f85fabae1311cbad7b1dc05a9a0bc772cce2328948f6ad5caf0acb6edf37.png)
+
+```text
+carla, [2026.12.24 11:06]
+[ Foto ]
+
+R M M B, [2026.12.24 11:07]
+afinal também há dias úteis em que não se ativa o equipamento, nunca fomos avisados, as férias de uma empresa não se avisam na véspera. estes dias não podem ser descontados dos 365 dias úteis do equipamento
+
+Ale, [2026.12.24 11:07]
+Hoje pelo menos deveria ter código
+
+Sandra, [2026.12.24 11:08]
+também estava a espera do código
+
+Narciso, [2026.12.24 11:08]
+[ Foto ]
+
+Narciso, [2026.12.24 11:08]
+Não estiveste na reunião ontem
+
+João Olívio, [2026.12.24 11:09]
+bom dia
+
+Tavares, [2026.12.24 11:09]
+que situação chata, não é feriado
+
+Rose, [2026.12.24 11:09]
+[ Foto ]
+
+R M M B, [2026.12.24 11:09]
+quem és tu para dizer que eu não estive na reunião? mostrar descontentamento não é dizer que não sei. põe-te no teu lugar
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/96900cbf210edb2d56708c015c0253ee44c81ea9558e9144052417a31f96a349.png)
+[Contexto 2](../../assets/originals/5e1ef471c1456067904ccbe8e6b36baeb0f1629fd7bb94d17f39540cb733704e.png)
+[Contexto 3](../../assets/originals/37bdbc2de173aa537cd339c964232c815c04e7acf97d36e21fc8cde18729726f.png)
+[Contexto 4](../../assets/originals/88b5d02e6e30265b630ea0c97381447c7fff524c70fb8a8acd3ec6d52dddc517.png)
+[Contexto 5](../../assets/originals/6588946ed3ffcef5698715cdaa404e726c82c9128afc507ee87915c91c43c0c8.png)
+[Contexto 6](../../assets/originals/7a051f9f9a3bb9f861493c395c0b605b43e7597817056f1d9cbd0f0d69578dfe.png)
+[Contexto 7](../../assets/originals/edb303509add20e5d62f5e63372cf94460bca036623a010e91250a25932cb3ef.png)
+[Contexto 8](../../assets/originals/9422f85fabae1311cbad7b1dc05a9a0bc772cce2328948f6ad5caf0acb6edf37.png)
+
