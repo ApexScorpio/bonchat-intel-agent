@@ -180,3 +180,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8a1957989ffc9e0fc6c7b7bb49d4b9f51e9ba347d17c02ae4aa14fa61cfc0239.png)
 [Contexto 8](../../assets/originals/dcf218fb3641695d31067f817280ece050737a81b44b7eb4740d891606608ff3.png)
 
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/cb1efaf20a4ec7f1809584aeb196b4a40aab8ec307615f6754c5631a959f21aa.png)
+
+```text
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Rui Santos, [2026.12.24 14:28]
+📢 Aviso sobre a organização das atividades durante o período de férias de Natal
+
+Caros parceiros, como as férias de Natal coincidem com o fim de semana, este período de férias será relativamente longo e o tratamento de alguns assuntos poderá ser mais lento do que o habitual. No entanto, podem ficar descansados: as restantes atividades da empresa continuam a funcionar normalmente, incluindo o reembolso de despesas com presentes e outros assuntos, que continuará a ser tratado segundo o procedimento.
+
+Hoje foram submetidos muitos pedidos de reembolso e o gestor precisa de os verificar um a um, pelo que a velocidade de tratamento poderá sofrer algum atraso. Aguardem com paciência e não se preocupem: os pedidos já submetidos serão acompanhados e tratados segundo o procedimento. Agradecemos a vossa compreensão e colaboração!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dcf218fb3641695d31067f817280ece050737a81b44b7eb4740d891606608ff3.png)
+[Contexto 2](../../assets/originals/3ed3dbd200e057936b99080ec93d447a98d07897a74d4ddd0d4e2d7fff6b67f5.png)
+[Contexto 3](../../assets/originals/12004b4c52cc83495db3fe4a93c0c6ff0943cede4df710feec57df6df721c298.png)
+[Contexto 4](../../assets/originals/b383014575048956f6cb38ef2d9eebe888fa881071cf0a4ab3d0ca2b6ae59e77.png)
+[Contexto 5](../../assets/originals/baae485a504fad512a480c196f49f90e0b5a46905188f3f55f9668a9ada0506a.png)
+[Contexto 6](../../assets/originals/12eb09c88658b518f8121df240cc28f12792eaf98d6ac6a6ddd5b73161915af1.png)
+[Contexto 7](../../assets/originals/f2c7eaf6f3af49b3cce2e710c56b50ceaea2384e4c5912ca667d67408cf2214d.png)
+[Contexto 8](../../assets/originals/cb1efaf20a4ec7f1809584aeb196b4a40aab8ec307615f6754c5631a959f21aa.png)
+
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/f0cb741aa6a3a6c4e4dfb47b2ee0189d8298d62f4902cf309f398f81adcd9075.png)
+
+```text
+Nataliya Voroshylova, [2026.12.24 13:50]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.24 13:50]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.24 13:50]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.24 13:50]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c99c9d908047dce740a9e17b9cdacf3024c2fafed91d938e74aa51ddfd1ab32c.png)
+[Contexto 2](../../assets/originals/4e47999b85531307f5ad8c3a191d4ea686b979539575e08c960e335df1119020.png)
+[Contexto 3](../../assets/originals/30986208bedbcbe29ea4d9244b9173be5a91f13c373b1a44d6b97b8a8fe9c27d.png)
+[Contexto 4](../../assets/originals/7bdb5571131187aee77b322d2563d281e7ab924381bac01567c58e89b6cc33bd.png)
+[Contexto 5](../../assets/originals/02b91a17f7e88f54cfbf23f24a7dd1d760da62a4806f1367d9f7224d52a8eb17.png)
+[Contexto 6](../../assets/originals/b0a353285476a96bd132f6897fb68b0bf5f14a6a0baf5d7425f5f5f4ceadf36e.png)
+[Contexto 7](../../assets/originals/e915cec5b4cdab5fd7c2197438ee490f064e2ce9639f418c3e84015a4ae851e3.png)
+[Contexto 8](../../assets/originals/f0cb741aa6a3a6c4e4dfb47b2ee0189d8298d62f4902cf309f398f81adcd9075.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/e4e3d528a6d291abea339307ae365d02dd4bbdd58daaa6948d04628cb6f484a5.png)
+
+```text
+JE Castanheira, [2026.12.24 12:56]
+[ Foto ]
+
+Theodore, [2026.12.24 12:56]
+Quero dizer uma coisa sincera a todos: quando todos estão a observar a empresa e a avaliar se é digna de confiança, a empresa também está atenta à atitude de cada parceiro. A confiança sempre foi mútua e exige compreensão, respeito e apoio recíprocos. Acredito que muitos parceiros já colheram resultados aqui e também deram o seu coração e empenho. Espero que todos não esqueçam, por causa de uma dificuldade momentânea, o que se foi conquistando ao longo do caminho — mais compreensão e menos mal-entendidos. A empresa valoriza cada parceiro disposto a caminhar ao seu lado e deseja sinceramente que possamos confiar uns nos outros, crescer de mãos dadas e ir mais longe.
+
+Ludovino, [2026.12.24 13:06]
+👏👏👏
+
+Nuno Ferreira TIMI, [2026.12.24 13:19]
+Vamos apoiar o nosso gestor e o resto é trabalhar e andar para a frente o as conquistas trazem ganhos
+
+Aline, [2026.12.24 13:45]
+Não se põe em questão a confiança que tenho na empresa, nunca tive, nunca vou ter, caso contrário, não era dona de uma das nossas lojas, a que me dedico com tanto amor.
+E todos devíamos pensar o mesmo!
+A empresa já nos deu muito!. O que são 2 dias de pausa?
+Temos que ser mais compreensíveis uns com os outros.
+A decisão da empresa tem que ser respeitada.
+Dia 29 voltamos à normalidade!
+Sempre aqui para apoiar a empresa 👍🍀
+
+Marcia, [2026.12.24 13:47]
+👏👏👏👏
+
+Nataliya Voroshylova, [2026.12.24 13:50]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.24 13:50]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.24 13:50]
+[ Foto ]
+
+Nataliya Voroshylova, [2026.12.24 13:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f0cb741aa6a3a6c4e4dfb47b2ee0189d8298d62f4902cf309f398f81adcd9075.png)
+[Contexto 2](../../assets/originals/673055973cdb4f120f9667430cc55f65ca2dc7d90ce2456657a4ad7bb20ff5bc.png)
+[Contexto 3](../../assets/originals/133dd775a65420b066838d5bad414ffbb0354fa1aaf30f82d3806f193282e8b8.png)
+[Contexto 4](../../assets/originals/85086ddbff7cce11ebdc94bf13898d18e59f809e14de81bcaaa689fc259cfb70.png)
+[Contexto 5](../../assets/originals/42476d62a2606492eb05870891f0afdc8ff7727dc59e886460301c39e6719f8d.png)
+[Contexto 6](../../assets/originals/7f0793dbb2879290f92a1dffaf2557f3b664c356306f30977d617afdb9ec5916.png)
+[Contexto 7](../../assets/originals/e97096d6387c124e545e976e3de6a0e47ef25637c859c7aa0541d94cc332de9e.png)
+[Contexto 8](../../assets/originals/e4e3d528a6d291abea339307ae365d02dd4bbdd58daaa6948d04628cb6f484a5.png)
+
