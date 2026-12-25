@@ -9326,3 +9326,144 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/43b826f2b19c2730d72307ee013a66c85b2e1ddb6f2d603dd00247a5fa4f3eb6.png)
 [Contexto 8](../../assets/originals/393db92bd4e4c3684128d5960cbe885f9c8f292ede3dcc15e50c7d398430d75a.png)
 
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/f6a28aa2d6022ef5832913c22092b518b900bb995cee2cf83a0c2acffbfe6672.png)
+
+```text
+Algarvio29, [2026.12.24 12:02]
+Bom dia feliz natal e boas festas para todos
+Hoje nao têm codigo?
+
+TIMI, [2026.12.24 12:02]
+[ Foto ]
+
+TIMI, [2026.12.24 12:02]
+🎉 Para celebrar a chegada do Natal, a TIMI incentiva cada parceiro a preparar um presente de Natal cheio de significado para os amigos que vos rodeiam.
+
+🎁 Podem organizar antecipadamente a lista de amigos e solicitar ao vosso gestor a verba para os presentes; depois de aprovada, as despesas correspondentes serão suportadas pelo gestor, de acordo com o plano aprovado.
+
+🌟 Vamos transmitir juntos a alegria do Natal e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+
+ekira, [2026.12.24 12:04]
+[ Foto ]
+
+l, [2026.12.24 12:05]
+Código da tarde
+
+Francisco, [2026.12.24 12:05]
+Hoje até ao dia 28 não haverá códigos
+
+Vaneide, [2026.12.24 12:05]
+não entendo porque  a 🚲  não está  em funcionamento
+
+Vaneide, [2026.12.24 12:06]
+sendo o feriado só dia 25
+
+Elsa, [2026.12.24 12:07]
+[ Foto ]
+
+marci, [2026.12.24 12:07]
+Pois é
+
+Damasceno, [2026.12.24 12:07]
+aí é complicado, avisam no dia , hj é véspera!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/393db92bd4e4c3684128d5960cbe885f9c8f292ede3dcc15e50c7d398430d75a.png)
+[Contexto 2](../../assets/originals/79824897e96ab071605d86b1f22e004ebf4045d3f3f5d6fa5f3e299b2d425513.png)
+[Contexto 3](../../assets/originals/35c7492d4a3c614e9fbdcb7e063ca273d52f8baf70312c0df961fcdc83733789.png)
+[Contexto 4](../../assets/originals/fc5da5a50f91897fb8ad314e82f7fe05f4d4d448d8b83ef86b583347a677f95b.png)
+[Contexto 5](../../assets/originals/dedd9038c1208f16245a5d033e35642fa995175393559463c3890bc886507338.png)
+[Contexto 6](../../assets/originals/cfb3a3e7449fb6932b40c2b93d64167ca30465d399b50ffe8748fd6684ae591e.png)
+[Contexto 7](../../assets/originals/ba5fd7c65bcaf9ae6e13f7704860fa3147265e0c49f4fa8ecc6f355363bb1a65.png)
+[Contexto 8](../../assets/originals/f6a28aa2d6022ef5832913c22092b518b900bb995cee2cf83a0c2acffbfe6672.png)
+
+## Bloco 162
+
+[Imagem de contexto](../../assets/originals/ea14a963b2f2dd157244baa91045cfca1f69ae81c739109fbf53b99b58686753.png)
+
+```text
+Mayeuris, [2026.12.24 12:00]
+[ Foto ]
+
+Mayeuris, [2026.12.24 12:00]
+[ Foto ]
+
+Mayeuris, [2026.12.24 12:00]
+[ Foto ]
+
+Rodrigo, [2026.12.24 12:01]
+Bora família
+
+Salvador, [2026.12.24 12:01]
+[ Foto ]
+
+Gaspar, [2026.12.24 12:01]
+[ Arquivo : 3D1DE47F-0A93-4009-BDDA-4127DEF7F406.PNG ]
+
+Salvador, [2026.12.24 12:02]
+Ajudei o meu colega a comprar o equipamento T4. Além de receber a recompensa de comissão de convite, também ganhei oportunidades de sorteio. Quero ganhar o iPhone 18 e ver como está a minha sorte. 😂😊
+
+Algarvio29, [2026.12.24 12:02]
+Bom dia feliz natal e boas festas para todos
+Hoje nao têm codigo?
+
+TIMI, [2026.12.24 12:02]
+[ Foto ]
+
+TIMI, [2026.12.24 12:02]
+🎉 Para celebrar a chegada do Natal, a TIMI incentiva cada parceiro a preparar um presente de Natal cheio de significado para os amigos que vos rodeiam.
+
+🎁 Podem organizar antecipadamente a lista de amigos e solicitar ao vosso gestor a verba para os presentes; depois de aprovada, as despesas correspondentes serão suportadas pelo gestor, de acordo com o plano aprovado.
+
+🌟 Vamos transmitir juntos a alegria do Natal e fazer com que mais amigos sintam o calor e o cuidado da TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f6a28aa2d6022ef5832913c22092b518b900bb995cee2cf83a0c2acffbfe6672.png)
+[Contexto 2](../../assets/originals/d5cc19dc71be36a5eb79a9716be539216dcd0dd5bbd7a7b3584973409081b282.png)
+[Contexto 3](../../assets/originals/3a1b05eba1ec3f43c8431b67a915474106b4f2f8318d3f991c750a91b11c3ee5.png)
+[Contexto 4](../../assets/originals/1cc5b1112cc3eb6f05f3f59ad960f8ed1f9d1b4f052102a9eef4092ed5b69100.png)
+[Contexto 5](../../assets/originals/9f110c31320fe9b92d1e2f82c9c218e77f8ee3163c99c35b3bccab89d480cdb5.png)
+[Contexto 6](../../assets/originals/91a5da9d557da70b884ba4d942fc3be2d40707ef7b230616bb6021ac8ef4b288.png)
+[Contexto 7](../../assets/originals/f03d56ef66070fb85872e80696cddab72a250102909c79adc7c2e802e6358b3f.png)
+[Contexto 8](../../assets/originals/ea14a963b2f2dd157244baa91045cfca1f69ae81c739109fbf53b99b58686753.png)
+
+## Bloco 163
+
+[Imagem de contexto](../../assets/originals/694a2140f45815e9686af867eb58d0919c5df0a5bd300a7a31d58c744493b01c.png)
+
+```text
+joao Dakosta, [2026.12.24 11:59]
+[ Foto ]
+
+Mayeuris, [2026.12.24 12:00]
+Boas festas! Desejo um Feliz Natal e muita saúde para todos nós da equipa TIMI . 
+Agradeço ao gestor Theodore pela iniciativa de nós compartilhar presentes, preparei com carinho 20 pessoas especiais os receberam hoje.
+Abençoado Natal para todos 🙏
+
+Ana, [2026.12.24 12:00]
+Parabéns a todos receberam bons levantamentos 👏🏻👏🏻
+
+Mayeuris, [2026.12.24 12:00]
+[ Foto ]
+
+Mayeuris, [2026.12.24 12:00]
+[ Foto ]
+
+Mayeuris, [2026.12.24 12:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5497ae523f827eac0d52d8f598c9e05493c8c724e80458965669d4c9d2cab14c.png)
+[Contexto 2](../../assets/originals/0e099966cb143d09ae4fe64096e9afe3ddef840f00561ebb9574688707d411a6.png)
+[Contexto 3](../../assets/originals/5632180f249e07a60302a5c475aa61dc23f86003c36b97bc08173831862faf68.png)
+[Contexto 4](../../assets/originals/c3397a2d272e7c49e3b3c7f2e5f79c4f74c4c4b55efe48783f4db706d500239f.png)
+[Contexto 5](../../assets/originals/e94c1623b0aee355cf3f448872bd3f39c7add8f1a8245c1a491aeb8d2c0a1360.png)
+[Contexto 6](../../assets/originals/15f3097803ec23b763ff6c98e39d7971d4f4e8f50ac9c61ade26b011ef5cfb42.png)
+[Contexto 7](../../assets/originals/9724e554aa6438c2263653b7bab238b52a2d5d63602ebac929296ddb13983f5f.png)
+[Contexto 8](../../assets/originals/694a2140f45815e9686af867eb58d0919c5df0a5bd300a7a31d58c744493b01c.png)
+
