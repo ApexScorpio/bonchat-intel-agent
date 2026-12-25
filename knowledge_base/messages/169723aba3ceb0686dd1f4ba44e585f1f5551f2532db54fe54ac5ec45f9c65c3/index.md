@@ -6294,3 +6294,169 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dde995f0e72818f598c41b8077acf3c4675557f90e2e55be9876c6da49bda8b8.png)
 [Contexto 8](../../assets/originals/85fe967b56870850fc36991a134cfae6d2a4b05c00d108c78731c90b95a6776e.png)
 
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/3b67cb8f10a3777c2302c6417a997a704eda54a315b392a17ccfb6c4abfb34af.png)
+
+```text
+Nunes, [2026.12.24 14:33]
+hoje Não tem pedalada?
+
+Miranda, [2026.12.24 14:33]
+não
+
+SCR, [2026.12.24 14:34]
+Não demora esse tempo, só poderia ser no dia 29 🤣🤣🤣 não viste aí a dizer que não confiava 🤣🤣 e não é no Timi, é na Timi
+
+vera rodregues, [2026.12.24 14:34]
+bom natal para todos
+
+R M M B, [2026.12.24 14:35]
+isso é o Natal, dia 25...
+assim estás a dizer coisas ignorantes amigo Narciso. acho que não devias ter começado essa conversa
+
+TIMI, [2026.12.24 14:36]
+[ Vídeo ]
+
+TIMI, [2026.12.24 14:36]
+🎉🎉🎉Parabéns à Rosi pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+
+Francisco, [2026.12.24 14:37]
+[ Foto ]
+
+TIMI, [2026.12.24 14:37]
+[ Vídeo ]
+
+TIMI, [2026.12.24 14:37]
+🚀🚀🚀Parabéns à Ana pela promoção a Elite SS!
+
+💰 Recebeu com sucesso 1000 USDT de recompensa de formação da equipa de elite! 💰
+
+TIMI, [2026.12.24 14:42]
+[ Foto ]
+
+TIMI, [2026.12.24 14:42]
+[ Foto ]
+
+TIMI, [2026.12.24 14:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/85fe967b56870850fc36991a134cfae6d2a4b05c00d108c78731c90b95a6776e.png)
+[Contexto 2](../../assets/originals/23c071d07114efdebf6322f93269d929a651162aae5ac99799dfab111011bd2b.png)
+[Contexto 3](../../assets/originals/43c08feec37dc90c3fa1cab1f73dd740e3dd45fedef86b73681e76ee29221056.png)
+[Contexto 4](../../assets/originals/d3a2fe3a0560801080721471889d26e89720c23d0e579da5bd8eb4a1e110df4a.png)
+[Contexto 5](../../assets/originals/8fe58b11dca8673701007b7effbb1f0b47b1c0941fe3242a65aff645376c24fc.png)
+[Contexto 6](../../assets/originals/f1ec29c1ddd41cc19e6ea5d93a212e71c44c075ba4e7d69ebc0b269b920c536a.png)
+[Contexto 7](../../assets/originals/e2a6652e831bae73642483c67b2e1f6dcdf27b6228d7e2e7fc80b03ce0d8bb67.png)
+[Contexto 8](../../assets/originals/3b67cb8f10a3777c2302c6417a997a704eda54a315b392a17ccfb6c4abfb34af.png)
+
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/78e37e65fe71ec87b2ab122d6d65cf0386697eef28fed70e71f8ed0589c7ac91.png)
+
+```text
+Narciso, [2026.12.24 14:24]
+[ Foto ]
+
+Sol, [2026.12.24 14:25]
+[ Foto ]
+
+Narciso, [2026.12.24 14:25]
+Ajudei o meu amigo a comprar o equipamento T5 e ainda ganhei três oportunidades de sorteio
+
+João Dias, [2026.12.24 14:27]
+[ Foto ]
+
+Alexandre, [2026.12.24 14:30]
+Isto é experimentar a bicicleta numa loja parceira
+
+TIMI, [2026.12.24 14:33]
+[ Vídeo ]
+
+TIMI, [2026.12.24 14:33]
+🚀🚀🚀Parabéns à Teresa por ter ajudado a sua subordinada Eula a ser promovida a Elite SS!
+
+💰 Recebeu com sucesso 500 USDT de recompensa de formação da equipa de elite! 💰
+
+Nunes, [2026.12.24 14:33]
+hoje Não tem pedalada?
+
+Miranda, [2026.12.24 14:33]
+não
+
+SCR, [2026.12.24 14:34]
+Não demora esse tempo, só poderia ser no dia 29 🤣🤣🤣 não viste aí a dizer que não confiava 🤣🤣 e não é no Timi, é na Timi
+
+vera rodregues, [2026.12.24 14:34]
+bom natal para todos
+
+R M M B, [2026.12.24 14:35]
+isso é o Natal, dia 25...
+assim estás a dizer coisas ignorantes amigo Narciso. acho que não devias ter começado essa conversa
+
+TIMI, [2026.12.24 14:36]
+[ Vídeo ]
+
+TIMI, [2026.12.24 14:36]
+🎉🎉🎉Parabéns à Rosi pela promoção a Elite S!
+
+💰 Recebeu com sucesso 300 USDT de recompensa de formação da equipa de elite! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3b67cb8f10a3777c2302c6417a997a704eda54a315b392a17ccfb6c4abfb34af.png)
+[Contexto 2](../../assets/originals/77481b03a01cdfb3f2766a073bb6c1d141c11aeec35ca7c1d5236e1c368dafcd.png)
+[Contexto 3](../../assets/originals/2d0969dac905021aa337e0c5eb74a0a86560d8ff6c9a6a28ee5d63662e9bb978.png)
+[Contexto 4](../../assets/originals/ec34c7b4f4d6a08ce21bfd9b6c3938a18ec40a2a7e160d6a25a4adfeb089d107.png)
+[Contexto 5](../../assets/originals/99e672ae4e8e16d97904ddef1f134ff245e1bb93bfc66ff9a3b163708c3d3f4a.png)
+[Contexto 6](../../assets/originals/a724c3a8bdfc395f5f90c4d639c89669ec03f6974ac39fa4a9e5d38390b96824.png)
+[Contexto 7](../../assets/originals/edc70967ef0e29a185888347962d63c04191fb7d049779652d8d6f010c299e28.png)
+[Contexto 8](../../assets/originals/78e37e65fe71ec87b2ab122d6d65cf0386697eef28fed70e71f8ed0589c7ac91.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/a7545bff1f36177826bbd43be46fa28f19510c94a4f69363be355741a9f6144b.png)
+
+```text
+Fernando Sá, [2026.12.24 14:21]
+[ Foto ]
+
+Alexandre, [2026.12.24 14:21]
+👏🏻👏🏻
+
+MarianA, [2026.12.24 14:21]
+[ Foto ]
+
+MarianA, [2026.12.24 14:21]
+Consegui convidar o meu colega para se juntar à TIMI como parceiro TIMI. Eu também usufruí do benefício e participei no sorteio, e o meu colega também pode participar no sorteio.
+
+Lora, [2026.12.24 14:22]
+bacana demais! 👏👏👏
+
+Narciso, [2026.12.24 14:24]
+[ Foto ]
+
+Narciso, [2026.12.24 14:24]
+[ Foto ]
+
+Narciso, [2026.12.24 14:24]
+[ Foto ]
+
+Sol, [2026.12.24 14:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0dcb30261ea194ea1986a31f05ff3e233c223565a9a09e3f286cb50ee0f94c89.png)
+[Contexto 2](../../assets/originals/ba6f32a732f56b35f8ea6570b8f02edfdb1645f1ce194ed501b9017fdc11c1fe.png)
+[Contexto 3](../../assets/originals/5106d69179fe76bb1a4441addfae4b5b17b9b7ef0444205dc9895b36740ec035.png)
+[Contexto 4](../../assets/originals/405ad8073f7c0aa11103abe7d5d95e21b935d134a16e08aa764606f5e6139be8.png)
+[Contexto 5](../../assets/originals/e965a345884a49c005b5a63d6d851aa68356d2648e9762deadc15a48aa46608f.png)
+[Contexto 6](../../assets/originals/867fb510287cb2f217dd90337bbd5edc694c85928a73e7bd9fe0f23ad858d6d8.png)
+[Contexto 7](../../assets/originals/5521b892772550fff866b6bfdcbf49c488665b1081da6958ae07e95fe1f7ad88.png)
+[Contexto 8](../../assets/originals/a7545bff1f36177826bbd43be46fa28f19510c94a4f69363be355741a9f6144b.png)
+
