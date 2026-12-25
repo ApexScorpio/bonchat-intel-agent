@@ -10008,3 +10008,225 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/82d86ee0d3a747e9f77c41230e2ccdbe2b4d7724f9d18f9200554c49956827a9.png)
 [Contexto 8](../../assets/originals/08d0f82a0d44cf2e6e4cd1999fff6b513c3960d9476a0cdd0f32969f2ad82186.png)
 
+## Bloco 173
+
+[Imagem de contexto](../../assets/originals/f3f19300b0a0a5cc877eba03ca822813ae68b4ad52bdd5b848ce531fca91ab99.png)
+
+```text
+marcelo vieira, [2026.12.24 11:30]
+[ Foto ]
+
+marcelo vieira, [2026.12.24 11:30]
+Olá parceiros Timi aqui está o meu levantamento para as férias de Natal, boas festas para todos
+
+madalena rocha, [2026.12.24 11:31]
+[ Foto ]
+
+madalena rocha, [2026.12.24 11:31]
+O meu Natal este ano vai ter outro sabor. Vou levar a minha família a passar férias em França, Luxemburgo e na Alemanha e fazer apresentações no estrangeiro tentando recrutar mais parceiros e este dinheiro é que vai garantir isso tudo. Muito obrigado timi e ao nosso gestor alexey!
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:32]
+boas férias e succeso!👏👏
+
+Pedro, [2026.12.24 11:32]
+Bom Natal a todos
+
+Celmany, [2026.12.24 11:32]
+Bom dia família timi, um Feliz Natal para todos ❤️
+
+Infinity, [2026.12.24 11:33]
+Boa Madalena 
+isso é fantástico.
+Boa Sorte.
+👍🏻😉
+Feliz Natal
+
+Ediney007, [2026.12.24 11:33]
+bom dia
+
+gabi, [2026.12.24 11:33]
+Bom dia
+
+Narciso, [2026.12.24 11:33]
+Ótimo é uma boa ideia claro que tudo isto se deve ao TIMI e ao gerente 👏🏻👏🏻
+
+Sandra Filipa, [2026.12.24 11:33]
+[ Foto ]
+
+Bezerra@12, [2026.12.24 11:34]
+Que horas tem outro código hoje?
+
+Mayara, [2026.12.24 11:34]
+bom dia 🙌
+
+Wagner, [2026.12.24 11:34]
+Bom dia e um feliz e abençoado natal pra ti e sua família !!!
+
+isac dantas, [2026.12.24 11:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8dbd66fbd4f19b758c1b56ee4867bd106597c23cde2ad2d312dc8324789ff719.png)
+[Contexto 2](../../assets/originals/26577ceebb06000e3e4699906f22233480e383b11797c937cb4518bbb27c2430.png)
+[Contexto 3](../../assets/originals/1215322233038c22a61e083f5d0f3e59400f6cfe96490dd9d8b674a29bc25975.png)
+[Contexto 4](../../assets/originals/ec1ec01ca425f6b6b18eee5ffe67098ea69b99bc670c75636734917910ad26ba.png)
+[Contexto 5](../../assets/originals/fa2fce9423e1a6054dbbabb8ac09a337d71a16ecb529791b06cb89a47b8acb49.png)
+[Contexto 6](../../assets/originals/25c18c130ebaa3438e16084bcd4a566e3c48233381de2cb397e1151cfc5c7baa.png)
+[Contexto 7](../../assets/originals/ef5da0b533a5e40c9dce6ad324189af9327ea9ee212c2414a459a4d2cb449e2b.png)
+[Contexto 8](../../assets/originals/f3f19300b0a0a5cc877eba03ca822813ae68b4ad52bdd5b848ce531fca91ab99.png)
+
+## Bloco 174
+
+[Imagem de contexto](../../assets/originals/bccb2338071d9e5c07499ed6eb622561838be24c6d6e9b1ede40b3aa505b46c3.png)
+
+```text
+manuel, [2026.12.24 11:28]
+bom dia familia timi
+
+santos, [2026.12.24 11:28]
+vejam o publicado
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:28]
+eu também 😅.
+e vale a pena certeza.
+só que as pessoas deviam ter mais paciência e cuidado da maneira que falam, afinal apresentamos Timi. 
+somos uma família!
+então fala com um parceiro da maneira que falas com um irmão não inimigo.
+tem tanta gente nova que precisa de resposta cuidada não raivosa.
+
+Luzinete, [2026.12.24 11:29]
+Bom diaaaa
+
+Infinity, [2026.12.24 11:30]
+[ Foto ]
+
+rosi, [2026.12.24 11:30]
+O período de férias definido pela empresa decorre de 24 a 28 de dezembro. Durante este período, todos os equipamentos estarão sem funcionar. Esta não é uma regra criada de última hora, mas sim uma política de férias que a empresa tem seguido ao longo do tempo.
+
+T, [2026.12.24 11:30]
+Bom Natal para todos
+
+marcelo vieira, [2026.12.24 11:30]
+[ Foto ]
+
+marcelo vieira, [2026.12.24 11:30]
+Olá parceiros Timi aqui está o meu levantamento para as férias de Natal, boas festas para todos
+
+madalena rocha, [2026.12.24 11:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f3f19300b0a0a5cc877eba03ca822813ae68b4ad52bdd5b848ce531fca91ab99.png)
+[Contexto 2](../../assets/originals/22f2489597a7d732bb33e7180f487f07a0bfa47f12b7606ee38eb398566d5baa.png)
+[Contexto 3](../../assets/originals/2d3a9ceba3581359ae580a40f00b6ad106c184adc20885f759dab769eec4df96.png)
+[Contexto 4](../../assets/originals/b3cf699d2dd5105e0754992c410428be9b5fc0e51d6368903a4328105eb18744.png)
+[Contexto 5](../../assets/originals/c8529d7f3465e7bdcd3942495253c4f0dc3736a5174c0d13abf590adbc30939c.png)
+[Contexto 6](../../assets/originals/5dd15aa9e91b236260d46213364f802239782aa824e382e939f8cfcf2021d0b7.png)
+[Contexto 7](../../assets/originals/36abd1fe48d6c6512646f412c0c5faf94e63ac75b975f0ff21fd3400d7e54196.png)
+[Contexto 8](../../assets/originals/bccb2338071d9e5c07499ed6eb622561838be24c6d6e9b1ede40b3aa505b46c3.png)
+
+## Bloco 175
+
+[Imagem de contexto](../../assets/originals/97b0c25ce2edc5e270b98f8b7ac58bc12d18044e4bd0ab4bc0c9ed32ef37dba0.png)
+
+```text
+Denise, [2026.12.24 11:25]
+bom dia
+
+Cardoso, [2026.12.24 11:25]
+👏🏾👏🏾👏🏾
+
+Valquria, [2026.12.24 11:25]
+Bom dia
+
+tinoco, [2026.12.24 11:25]
+Bom natal pessoal tudo bom ….🎄
+
+Mily, [2026.12.24 11:25]
+Feliz Natal para toda a família TIMI
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:25]
+não.  até dia 29!
+
+Leonardo, [2026.12.24 11:25]
+Bem colocado, concordo
+
+Narciso, [2026.12.24 11:26]
+@Gia ❤️🎶💚🎶❤️ Exato é isso mesmo
+
+Cardoso, [2026.12.24 11:26]
+Não vale a pena colega, eu também estou na emoresa desda Miaozo... enfim, vamos celebrar a TIMI estamos quase a atingir 2% de quota
+
+barata, [2026.12.24 11:26]
+FELIZ NATAL PARA NÓS ! COM RICAS BÊNÇÃOS E MUITO SUCESSO ♥️🙏
+
+Silvio, [2026.12.24 11:26]
+boas festas malta
+
+Djú, [2026.12.24 11:27]
+bom dias familia Timi
+
+Beatriz, [2026.12.24 11:27]
+Bom dia
+
+Erica, [2026.12.24 11:27]
+desejo um natal abençoado a todos
+
+Julia Torres, [2026.12.24 11:27]
+bom dia pessoal
+
+Mónica Amaral, [2026.12.24 11:28]
+[ Foto ]
+
+Julia Torres, [2026.12.24 11:28]
+feliz natal a todos
+
+Neguin, [2026.12.24 11:28]
+vai sair código hj para rodar com a bike?
+
+santos, [2026.12.24 11:28]
+naooo
+
+Infinity, [2026.12.24 11:28]
+Gente linda e Abençoada.
+Compreendam que a equipa (colaboradores) também têm que ter o seu descanso.
+leiam o Aviso que tenho estado a colocar sff.
+Relativamente aos códigos e nomeadamente aos saques.
+Entretanto também já entrou uma nova campanha.
+Já viram?
+Para além da nova campanha, voltou a hipótese do sorteio.
+👍🏻😉
+
+manuel, [2026.12.24 11:28]
+bom dia familia timi
+
+santos, [2026.12.24 11:28]
+vejam o publicado
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:28]
+eu também 😅.
+e vale a pena certeza.
+só que as pessoas deviam ter mais paciência e cuidado da maneira que falam, afinal apresentamos Timi. 
+somos uma família!
+então fala com um parceiro da maneira que falas com um irmão não inimigo.
+tem tanta gente nova que precisa de resposta cuidada não raivosa.
+
+Luzinete, [2026.12.24 11:29]
+Bom diaaaa
+
+Infinity, [2026.12.24 11:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bccb2338071d9e5c07499ed6eb622561838be24c6d6e9b1ede40b3aa505b46c3.png)
+[Contexto 2](../../assets/originals/d40baad762270e485e684c120b078690b061331e230fb26ff5dfbe6d1a81ef3b.png)
+[Contexto 3](../../assets/originals/df3e0ec14f65ca17552c6d1ac8a990af0be1efca0ba554633d8547866a92254e.png)
+[Contexto 4](../../assets/originals/f1d58cca99049fcd8c0692085257194376cf5a7096f46b72f85d70db174c96e1.png)
+[Contexto 5](../../assets/originals/2214ba2e20ebef8f4b750f03bd352ab260bfd649ccb247ec3f4c3d89eda931db.png)
+[Contexto 6](../../assets/originals/64bbe1d46d5a297a2b2a08ebe71c7afbfa3b8a0cedc1d7963d75f923cc8200bb.png)
+[Contexto 7](../../assets/originals/31398c8e51f4c67a152cc53eb0ca36fff8fff5979fdb549416ca23532a5beea7.png)
+[Contexto 8](../../assets/originals/97b0c25ce2edc5e270b98f8b7ac58bc12d18044e4bd0ab4bc0c9ed32ef37dba0.png)
+
