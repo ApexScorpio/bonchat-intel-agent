@@ -577,3 +577,181 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6f01318e3ddfad5b751c8682d4cf96b6fd84fc9b4b32784da4ff900d77cef15b.png)
 [Contexto 8](../../assets/originals/3ba552c31125dac9a2e6d2e2b2fc8bc6d6ef87e9919ded74cb75c8f898188042.png)
 
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/d11630eb4611af81d0412b1e70bd3fb9d21e9040978252b815205767db6b0bff.png)
+
+```text
+RBP, [2026.12.24 16:26]
+Reunião Timi | 23 de dezembro de 2026
+Diretor-geral: Jonathan
+
+A reunião desta quarta-feira, dia 23 de dezembro, trouxe várias novidades e iniciativas da Timi para esta época natalícia e para o novo ano.
+
+* Cartão VIP Timi Mall: abertura de 4.000 novas vagas, com benefícios exclusivos, incluindo dois anos de utilização gratuita de bicicletas, 50% de desconto em equipamentos nas lojas parceiras e possibilidade de conversão do cartão em dinheiro após um ano de cooperação.
+* Natal solidário: a empresa incentiva todos os parceiros a oferecerem presentes a familiares, amigos e outras pessoas, com as despesas reembolsadas pela Timi, mediante confirmação das condições.
+* Campanha T4: regresso da experiência de três dias, com um carregamento de 100 dólares e um rendimento anunciado de 90 dólares.
+* Novidades Timi Mall: distribuição de caixas de presentes de Natal aos agentes elegíveis e chegada prevista de novos produtos, incluindo caramelos de leite, por volta de 20 de janeiro de 2027.
+* Sorteio de Natal: abertura do último sorteio de 2026, com prémios para os parceiros.
+* Reconhecimento dos agentes: no final do mês serão anunciados os prémios anuais de melhor agente, melhor equipa e melhor proatividade.
+
+Foi também anunciado que, no final do mês, serão apresentados os planos de mercado e de recompensas para 2027.
+
+Mensagem final: união, gratidão, partilha e crescimento. A Timi pretende continuar a evoluir, conquistar novos parceiros e criar oportunidades, levando o seu nome cada vez mais longe.
+
+TIMI, [2026.12.24 17:23]
+[ Vídeo ]
+
+TIMI, [2026.12.24 17:23]
+🎉🎉🎉Parabéns ao Hernâni por ter ajudado o seu subordinado Artur a ser promovido a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 500 USDT pela formação de equipa de elite! 💰
+
+Davi, [2026.12.24 17:31]
+ontem ajudei um membro da equipa a recrutar dois L1 e como recompensa recebi 50+11+11+5+5=82 usdt do meu gestor Theodore quero agradecer ao Sanley Souza e ao Fernando da loja de Carnaxide que me deram o suporte necessário para que isso pudesse se tornar possível
+
+TIMI, [2026.12.24 17:32]
+[ Vídeo ]
+
+TIMI, [2026.12.24 17:32]
+🎊🎊🎊Parabéns ao Artur pela promoção a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 1000 USDT pela formação de equipa de elite! 💰
+
+TIMI, [2026.12.24 18:12]
+[ Vídeo ]
+
+TIMI, [2026.12.24 18:12]
+✨ O Natal é um momento maravilhoso de reunião, amizade e partilha!
+
+
+❤️ Participem ativamente e convidem os amigos à vossa volta a juntarem-se a esta festa de Natal, para sentirem juntos a alegria da época, o calor da equipa e novas oportunidades de cooperação!
+
+TIMI, [2026.12.24 18:21]
+[ Vídeo ]
+
+TIMI, [2026.12.24 18:21]
+🎉 Parabéns calorosos ao excelente parceiro Dario, da equipa do gestor Theodore, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que todos tomem o Dario como exemplo, ajam proativamente, liderem a equipa a crescer em conjunto e criem com ações concretas os seus próprios resultados brilhantes!
+
+Andreia, [2026.12.24 18:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ba552c31125dac9a2e6d2e2b2fc8bc6d6ef87e9919ded74cb75c8f898188042.png)
+[Contexto 2](../../assets/originals/c876e098b7dc99c0411de1759cede81a09a7d432dbfde969ffad35b0f20f6a0d.png)
+[Contexto 3](../../assets/originals/76268a7f5e5fec535ad0f68ba76f256226d9b4a00acbd901a7d9c440249fef64.png)
+[Contexto 4](../../assets/originals/852e6143f4535b1d6f5489431335936efc7abe0432aef8852e49530a92e94a0d.png)
+[Contexto 5](../../assets/originals/2e2583b2cd181e238fa571cea63ae3be9414655602e146f82f329bc896bfd1ba.png)
+[Contexto 6](../../assets/originals/fdac169fc924205d6f265c82edf46c1b04357877432f3670dfe9e4ea2aec4584.png)
+[Contexto 7](../../assets/originals/fa39c56a23c08de8a1439904cce7edcd311ddb53e65931d34b24749cf720e548.png)
+[Contexto 8](../../assets/originals/d11630eb4611af81d0412b1e70bd3fb9d21e9040978252b815205767db6b0bff.png)
+
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/c45dea1825837656c64d99002901f892456a78335ce9ed876a07ec79b3e44662.png)
+
+```text
+Raquel Raimundo, [2026.12.24 15:49]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.24 15:49]
+Obrigada mais uma
+Vez a essa empresa que há 1 ano me surpreende cada vez mais positivamente 🫶🎄🤝🚀💰
+
+sirlene, [2026.12.24 16:18]
+[ Foto ]
+
+sirlene, [2026.12.24 16:18]
+[ Foto ]
+
+sirlene, [2026.12.24 16:18]
+Alexey obrigado pelo incentivo 🎁👏🏻👏🏻👏🏻 agradeço imensamente a TIMI por nos proporcionar momentos tão felizes com nossa família
+
+RBP, [2026.12.24 16:26]
+Reunião Timi | 23 de dezembro de 2026
+Diretor-geral: Jonathan
+
+A reunião desta quarta-feira, dia 23 de dezembro, trouxe várias novidades e iniciativas da Timi para esta época natalícia e para o novo ano.
+
+* Cartão VIP Timi Mall: abertura de 4.000 novas vagas, com benefícios exclusivos, incluindo dois anos de utilização gratuita de bicicletas, 50% de desconto em equipamentos nas lojas parceiras e possibilidade de conversão do cartão em dinheiro após um ano de cooperação.
+* Natal solidário: a empresa incentiva todos os parceiros a oferecerem presentes a familiares, amigos e outras pessoas, com as despesas reembolsadas pela Timi, mediante confirmação das condições.
+* Campanha T4: regresso da experiência de três dias, com um carregamento de 100 dólares e um rendimento anunciado de 90 dólares.
+* Novidades Timi Mall: distribuição de caixas de presentes de Natal aos agentes elegíveis e chegada prevista de novos produtos, incluindo caramelos de leite, por volta de 20 de janeiro de 2027.
+* Sorteio de Natal: abertura do último sorteio de 2026, com prémios para os parceiros.
+* Reconhecimento dos agentes: no final do mês serão anunciados os prémios anuais de melhor agente, melhor equipa e melhor proatividade.
+
+Foi também anunciado que, no final do mês, serão apresentados os planos de mercado e de recompensas para 2027.
+
+Mensagem final: união, gratidão, partilha e crescimento. A Timi pretende continuar a evoluir, conquistar novos parceiros e criar oportunidades, levando o seu nome cada vez mais longe.
+
+TIMI, [2026.12.24 17:23]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bafc0deb7f4026bd9384393d633e6428013e0be795e2b5b2bb3ace9c82401547.png)
+[Contexto 2](../../assets/originals/a9502e90643e21ea384b41e336568d41e565126d2675d0ea9278c4001d431fbc.png)
+[Contexto 3](../../assets/originals/31cc0346e3107671f4721c9b6050e17dd4eee12a61f50479205358de0492a42b.png)
+[Contexto 4](../../assets/originals/c38af32ecafe92318572d03aad7abe1eafbfe51f9d371b4b10cf83701470cacd.png)
+[Contexto 5](../../assets/originals/80a2d90990d7b9c6ed5101d373f6bbe8b115ca4345afc36e5f983d42b5b969cd.png)
+[Contexto 6](../../assets/originals/e4a8d9283a559f8a7ccad0bcbc406341cf25c15963f735385263208734bb0214.png)
+[Contexto 7](../../assets/originals/14fb60cfa139bd254e7ea880f8af61106d7cb1733e50e950db93527175b1376a.png)
+[Contexto 8](../../assets/originals/c45dea1825837656c64d99002901f892456a78335ce9ed876a07ec79b3e44662.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/a11c514bf932c15716ab3b9d282ff5a8c1328d421e119ac800703feb6e6a64c8.png)
+
+```text
+Eliana, [2026.12.24 15:15]
+seja-bem vinda ao grupo de Agentes
+
+Eliana, [2026.12.24 15:15]
+parabéns minha irmã vamos que vamos a melhor empresa chama-se Timi
+
+Sirlei Aparecida Silva, [2026.12.24 15:31]
+Hoje meu coração está cheio de gratidão!
+Entrei para a empresa TIMI de bicicleta partilhada e com isso ganhei a oportunidade de realizar um grande sonho.
+Agradeço a Deus em primeiro lugar, a Claudilene e ao Theodore da TIMI pela confiança e por abrir essa porta pra mim. Vocês não me deram só uma oportunidade de trabalho, me deram a chance de acreditar que sonhos se realizam quando a gente não desiste e corre atrás.
+Estou muito feliz e motivada! Que venha essa nova fase,com muito trabalho dedicação e amor, Obrigada TIMI ❤️. Feliz Natal a toda equipe da TIMI, que o espírito Natalino nos envolva nos aproximando mais das pessoas que amamos não só nesse momento, mas por toda nossa vida ❤️
+
+Eliana, [2026.12.24 15:41]
+[ Foto ]
+
+Pedrosuker, [2026.12.24 15:47]
+[ Foto ]
+
+TIMI, [2026.12.24 15:48]
+[ Vídeo ]
+
+TIMI, [2026.12.24 15:48]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+Raquel Raimundo, [2026.12.24 15:49]
+[ Foto ]
+
+Raquel Raimundo, [2026.12.24 15:49]
+Obrigada mais uma
+Vez a essa empresa que há 1 ano me surpreende cada vez mais positivamente 🫶🎄🤝🚀💰
+
+sirlene, [2026.12.24 16:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c45dea1825837656c64d99002901f892456a78335ce9ed876a07ec79b3e44662.png)
+[Contexto 2](../../assets/originals/70f8e3fa5dbc13ab333fcb24f2ce5ab4b7f549f748bdec60f80f7ff4907aeb3a.png)
+[Contexto 3](../../assets/originals/6ac71c0ee924ccd8c83a74f71d08f78895eee4bdc7912911b8a95f157b0319d8.png)
+[Contexto 4](../../assets/originals/4c0253e1f155a0ddab7cbca984f4193bc6fbd2c77c9dba498492224c123bafbb.png)
+[Contexto 5](../../assets/originals/5af306fe15351c2843dea753f24c3ac46542f1a004abf4a2e645eb0c8114957d.png)
+[Contexto 6](../../assets/originals/12460ea6d80268f44af8c3ebd922ab216fa913babb801eb7e5683a84a97b5c93.png)
+[Contexto 7](../../assets/originals/8578ea2adfdc2ece7ad257b6b1b70e7f980782a6fa084185a7eed8c966a02c5a.png)
+[Contexto 8](../../assets/originals/a11c514bf932c15716ab3b9d282ff5a8c1328d421e119ac800703feb6e6a64c8.png)
+
