@@ -3605,3 +3605,130 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/734329b1d857419c5e8a1e1dd7ace3ea759821a807c94044e99c3a92b58147d4.png)
 [Contexto 8](../../assets/originals/03fa2fa79a1b3e31132044ac564583ebbef7a8785783386ac832c4d9173fcd1b.png)
 
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/b1ccecb0054542373cf33088634b53196f9081ae246c746090f638d52235fcbd.png)
+
+```text
+Ana, [2026.12.24 17:15]
+[ Foto ]
+
+Leandro Amado, [2026.12.24 17:16]
+[ Foto ]
+
+Leandro Amado, [2026.12.24 17:16]
+[ Foto ]
+
+Leandro Amado, [2026.12.24 17:16]
+[ Foto ]
+
+TIMI, [2026.12.24 17:16]
+[ Vídeo ]
+
+TIMI, [2026.12.24 17:16]
+🎅 Um presente, embora não seja grande, pode transmitir um sentimento sincero.
+
+💐 Incentivamos todos a contactar ativamente o seu gestor e solicitar os custos do presente de Natal, para enviar votos de Boas Festas a amigos, familiares ou pessoas importantes à sua volta.
+
+❤️ Que cada pequeno gesto se torne uma expressão da cultura de calor da TIMI!
+
+Francisco, [2026.12.24 17:17]
+O Natal é por natureza uma festa cheia de calor receber um presente é claro que dá alegria mas acho que quem prepara os presentes também sente felicidade
+
+Kfks, [2026.12.24 17:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/03fa2fa79a1b3e31132044ac564583ebbef7a8785783386ac832c4d9173fcd1b.png)
+[Contexto 2](../../assets/originals/128ed02a60f6c9161b091b64726a58fff2f9970d3eb170160cfa058dccab31b3.png)
+[Contexto 3](../../assets/originals/e30f8211bb7ad31519a5ad2e8deb6b2cb1967fbea97270f04adf7eb8d971cf7a.png)
+[Contexto 4](../../assets/originals/dbd643428ec8ff0efc0a7f6a030aef5ed0e7c64930ad5f68434fac8b7ca3c703.png)
+[Contexto 5](../../assets/originals/11b5b5cdb4beeeac373823e27fecd061d1ce1fa5269f6d7bc91189c48711121a.png)
+[Contexto 6](../../assets/originals/3d6b094a7c4f0d12f02a4702f89d992d0831f56bc6ae791c8a282f6fab5da19c.png)
+[Contexto 7](../../assets/originals/dfd8dee7ebcfb1e2d8e3945c8159a52c1295b87ed71a66fea79541fbcb638abf.png)
+[Contexto 8](../../assets/originals/b1ccecb0054542373cf33088634b53196f9081ae246c746090f638d52235fcbd.png)
+
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/396cdd4c72dc02f94e6d70cb353f9a961c02548c43ef53dd6d19e7cd51970228.png)
+
+```text
+Ion Ursu, [2026.12.24 17:13]
+[ Foto ]
+
+Ana, [2026.12.24 17:15]
+Sim quando vi também achei muito acolhedor há vinho tinto chocolate e vários presentes bonitos sinto que todos estão a preparar o Natal com dedicação
+
+Ana, [2026.12.24 17:15]
+[ Foto ]
+
+Ana, [2026.12.24 17:15]
+[ Foto ]
+
+Ana, [2026.12.24 17:15]
+[ Foto ]
+
+Leandro Amado, [2026.12.24 17:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b1ccecb0054542373cf33088634b53196f9081ae246c746090f638d52235fcbd.png)
+[Contexto 2](../../assets/originals/9401b5fdd33240f7a1b4b951f4713e1ccfff1638fd0be5a14e36f87c2ea289a6.png)
+[Contexto 3](../../assets/originals/968a72ae7506b167221cf12e8f27c7c8a45143a27a44c7e5572b0656f56b92ec.png)
+[Contexto 4](../../assets/originals/122a3bb09a4cad554ce702a6ac2dbfc8dc8b1fac995a6fcfd5a9b0f2ab9f589b.png)
+[Contexto 5](../../assets/originals/263da7605104a35ba9ef8b3d7b136219e94964d939ee1b322d23e31d97917cb7.png)
+[Contexto 6](../../assets/originals/11eed7ed20fba93aac4555a06a8df808a112b70036dad75a1a0fa2f5cf2ad5a4.png)
+[Contexto 7](../../assets/originals/6cec6de3ae0e7e519d9316f818973481fc057a9d6e3ccd4a4481ee6c9b0c5c65.png)
+[Contexto 8](../../assets/originals/396cdd4c72dc02f94e6d70cb353f9a961c02548c43ef53dd6d19e7cd51970228.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/2f177ea6cf8c859b523c9eca5a2225431aa41d30b47132e848d0389126d73eae.png)
+
+```text
+Carlos Fonseca, [2026.12.24 17:09]
+[ Foto ]
+
+brunonettoo, [2026.12.24 17:09]
+Alguém confirma pra mim o valor dos mimos que podemos comprar ?
+
+brunonettoo, [2026.12.24 17:09]
+É de 4 a 10 usdt ?
+
+Francisco, [2026.12.24 17:09]
+5 a 10 USDT
+
+brunonettoo, [2026.12.24 17:10]
+Muito obrigado 🙏🏽🙏🏽
+
+Alexandre, [2026.12.24 17:11]
+Hoje vi no grupo muitas fotos de presentes de Natal partilhadas muitos presentes já estão preparados e parecem ter um ambiente festivo especial 🎄
+
+Elizabete, [2026.12.24 17:12]
+[ Foto ]
+
+Elizabete, [2026.12.24 17:13]
+nos preparativos para entregar logo mais
+
+Ion Ursu, [2026.12.24 17:13]
+[ Foto ]
+
+Ana, [2026.12.24 17:15]
+Sim quando vi também achei muito acolhedor há vinho tinto chocolate e vários presentes bonitos sinto que todos estão a preparar o Natal com dedicação
+
+Ana, [2026.12.24 17:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/396cdd4c72dc02f94e6d70cb353f9a961c02548c43ef53dd6d19e7cd51970228.png)
+[Contexto 2](../../assets/originals/0e203011279ad1ff19c9212cd14e9602ccd1177f00ae9029ffdc876edf090e2a.png)
+[Contexto 3](../../assets/originals/ede41efca36614bb7a0b617f4a77e287605ae312faa0cc07928078896adf790b.png)
+[Contexto 4](../../assets/originals/6c802f571bdc3e7ef4a71ec299ba9b35cc91e00a4cfbceb8f3f8d43478186077.png)
+[Contexto 5](../../assets/originals/c0bed9ed8de310b437eccd7d027945050a7daeaf09d149a27848a75494d78809.png)
+[Contexto 6](../../assets/originals/1f76750d1767c2b710a547b28a41b95e1e999bf001b9edefe128897b010680d6.png)
+[Contexto 7](../../assets/originals/5ebc2f0d9c2cc321c504355f5f2f02df26c5bfb8c8313f9e1d9dcc67c7d79260.png)
+[Contexto 8](../../assets/originals/2f177ea6cf8c859b523c9eca5a2225431aa41d30b47132e848d0389126d73eae.png)
+
