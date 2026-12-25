@@ -5072,3 +5072,290 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/53bbad3bfe6e5dce3ee4409aa50eed117e3da74a100b80ee36e54837fccf99a9.png)
 [Contexto 9](../../assets/originals/183190ee66f670d2723121a2f0262b257c8238aeb19f3b93e93c3696485f35a8.png)
 
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/2497ea2dd3f7909a36aeb6bbc5f282acebafa7eb3eb3e5c98057e815023dc454.png)
+
+```text
+TIMI, [2026.12.24 16:06]
+[ Foto ]
+
+TIMI, [2026.12.24 16:06]
+E não se esqueçam: agora, para convidar um novo amigo, basta depositar 100 dólares para usufruir dos rendimentos da bicicleta partilhada do dispositivo T4, ganhando 90 dólares em 3 dias.
+
+TIMI, [2026.12.24 16:06]
+No fim do período de experiência, podes ajudar o novo amigo a levantar 190 dólares.
+
+TIMI, [2026.12.24 16:07]
+Se o novo amigo quiser continuar a juntar-se à tua equipa e ganhar dinheiro contigo, só precisa de completar a diferença para se tornar parceiro oficial.
+
+TIMI, [2026.12.24 16:07]
+Por exemplo: se o novo amigo concluir o período de experiência e escolher o dispositivo T4, só precisa de completar a diferença de 1300 USDT - 190 USDT = 1110 USDT para obter o dispositivo T4.
+
+TIMI, [2026.12.24 16:07]
+E tu podes receber 195 USDT de comissão de recrutamento, mais 3 oportunidades de sorteio de sorte, e o novo amigo também pode receber 1 sorteio de sorte.
+
+TIMI, [2026.12.24 16:08]
+Quando tens 3 oportunidades de sorteio de sorte, sabes o que podes receber?
+
+Sandra de Sá Pereira, [2026.12.24 16:08]
+Sim
+
+nuñez, [2026.12.24 16:08]
+sim
+
+Max, [2026.12.24 16:08]
+Sim
+
+kawã, [2026.12.24 16:08]
+sim
+
+Ana pimpão, [2026.12.24 16:08]
+Sim
+
+Alessandra Pereira, [2026.12.24 16:08]
+sim
+
+Rick, [2026.12.24 16:08]
+sim
+
+ANELIZA RODRIGUES, [2026.12.24 16:08]
+Sim
+
+santos, [2026.12.24 16:08]
+sim
+
+Jessica, [2026.12.24 16:08]
+sim
+
+Dias, [2026.12.24 16:08]
+sim
+
+Mariana, [2026.12.24 16:08]
+sim
+
+Santos, [2026.12.24 16:08]
+Sim
+
+Jean Farias, [2026.12.24 16:08]
+sim
+
+Mily, [2026.12.24 16:08]
+Sim
+
+Lana, [2026.12.24 16:08]
+Sim
+
+MBarber, [2026.12.24 16:08]
+Sim
+
+Mayeuris, [2026.12.24 16:08]
+perfeito
+
+Hernani, [2026.12.24 16:08]
+sim
+
+Vailavai, [2026.12.24 16:08]
+Sim sei
+
+juh, [2026.12.24 16:08]
+sim
+
+Jamily Nascimento, [2026.12.24 16:08]
+simm
+
+carla, [2026.12.24 16:08]
+Sim
+
+Braz, [2026.12.24 16:08]
+sim
+
+TIMI, [2026.12.24 16:09]
+[ Foto ]
+
+TIMI, [2026.12.24 16:09]
+Os prémios deste sorteio de sorte são:
+20 USDT
+30 USDT
+50 USDT
+100 USDT
+200 USDT
+500 USDT
+Cupão de desconto de 10% em dispositivos
+Isenção de 5% de taxa de serviço
+Duplicação da recompensa de recomendação
+Cupão de experiência T7 de 3 dias
+Cupão de experiência T8 de 3 dias
+iPhone 18
+iPhone Duo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/183190ee66f670d2723121a2f0262b257c8238aeb19f3b93e93c3696485f35a8.png)
+[Contexto 2](../../assets/originals/c0dc2540798c0ee8fa871f5c0370aeafbd3aa23b50890b59a3d07fd18692138b.png)
+[Contexto 3](../../assets/originals/786fae95ec817267593a91ef8f7fb14afc07bceeb55a8b5f79fa26c8701b205f.png)
+[Contexto 4](../../assets/originals/808ef415aa105a254fd0b9663899d54c2b1ce740cbc41643017ed5e8976bed7e.png)
+[Contexto 5](../../assets/originals/3d15657b9219ce378085888a218c596d022b5ce0fd129c5fd8549b2b1793fe4c.png)
+[Contexto 6](../../assets/originals/717aac83503310549399e9f311f352e6fe3d805242eb267f6bcc9c32f7dbb446.png)
+[Contexto 7](../../assets/originals/0faebc2a2003fc4c3d63d29ce587f2a864befed4aab568640ab137b0378f8a64.png)
+[Contexto 8](../../assets/originals/2497ea2dd3f7909a36aeb6bbc5f282acebafa7eb3eb3e5c98057e815023dc454.png)
+
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/115251cf61516f1b36be3ec79154875431f6f7501eb64167d634d659b95d8730.png)
+
+```text
+TIMI, [2026.12.24 16:02]
+[ Foto ]
+
+TIMI, [2026.12.24 16:03]
+Todos podem organizar antecipadamente a lista de amigos a quem pretendem enviar votos de Boas Festas e contactar ativamente o seu gestor para solicitar os custos correspondentes dos presentes de Natal.
+
+TIMI, [2026.12.24 16:03]
+Após obter a aprovação do gestor, podem escolher e comprar presentes de Natal para os amigos de acordo com o plano aprovado, e os custos correspondentes serão suportados pelo gestor segundo o plano aprovado.
+
+TIMI, [2026.12.24 16:04]
+Isto não é apenas um presente festivo, mas também um agradecimento sincero e um cuidado caloroso, que permite aos amigos sentir o companheirismo e a sinceridade da equipa TIMI!
+
+TIMI, [2026.12.24 16:04]
+Aqui, também gostaria de convidar todos a agir ativamente:
+
+TIMI, [2026.12.24 16:04]
+Agora podem pensar: a que amigos gostariam mais de enviar votos de Boas Festas neste Natal?
+
+Ana pimpão, [2026.12.24 16:04]
+4
+
+Dias, [2026.12.24 16:04]
+ais chegados
+
+Yolanda, [2026.12.24 16:05]
+aos mais chegados
+
+Azorianguy, [2026.12.24 16:05]
+ja pedido
+
+ANELIZA RODRIGUES, [2026.12.24 16:05]
+Aos chegados
+
+Braz, [2026.12.24 16:05]
++ chegados
+
+Bernardo, [2026.12.24 16:05]
+aos mais próximos
+
+Josi, [2026.12.24 16:05]
+aos chegados
+
+Junior, [2026.12.24 16:05]
+aos amigos
+
+Omar, [2026.12.24 16:05]
+Tá
+
+Sergio Santos, [2026.12.24 16:05]
+Ainda estou a pensar
+
+Cristian, [2026.12.24 16:05]
+aqueles que estou explicando como funciona a TIMI.
+
+Sandra de Sá Pereira, [2026.12.24 16:05]
+Aos mais chegados
+
+TIMI, [2026.12.24 16:05]
+❤️❤️❤️❤️
+
+Angie, [2026.12.24 16:05]
++ Chegados
+
+Infinity, [2026.12.24 16:05]
+Aos mais chegados e principalmente àqueles que poderão entrar na Timi
+
+Paula, [2026.12.24 16:05]
+aos mais proximos
+
+TIMI, [2026.12.24 16:05]
+Se, após conhecerem bem, os amigos estiverem interessados na TIMI, podem comunicar mais aprofundadamente sobre cooperação e tornar-se novos parceiros da equipa.
+
+TIMI, [2026.12.24 16:06]
+[ Foto ]
+
+TIMI, [2026.12.24 16:06]
+E não se esqueçam: agora, para convidar um novo amigo, basta depositar 100 dólares para usufruir dos rendimentos da bicicleta partilhada do dispositivo T4, ganhando 90 dólares em 3 dias.
+
+TIMI, [2026.12.24 16:06]
+No fim do período de experiência, podes ajudar o novo amigo a levantar 190 dólares.
+
+TIMI, [2026.12.24 16:07]
+Se o novo amigo quiser continuar a juntar-se à tua equipa e ganhar dinheiro contigo, só precisa de completar a diferença para se tornar parceiro oficial.
+
+TIMI, [2026.12.24 16:07]
+Por exemplo: se o novo amigo concluir o período de experiência e escolher o dispositivo T4, só precisa de completar a diferença de 1300 USDT - 190 USDT = 1110 USDT para obter o dispositivo T4.
+
+TIMI, [2026.12.24 16:07]
+E tu podes receber 195 USDT de comissão de recrutamento, mais 3 oportunidades de sorteio de sorte, e o novo amigo também pode receber 1 sorteio de sorte.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2497ea2dd3f7909a36aeb6bbc5f282acebafa7eb3eb3e5c98057e815023dc454.png)
+[Contexto 2](../../assets/originals/e1a1898a2235c8f8203e6987f4b41aaecc23e016433c6d0055ece6304fab8113.png)
+[Contexto 3](../../assets/originals/cfada4ac9ffe7d7ca95500334122522254bcdc7246179883b078953d9d77b380.png)
+[Contexto 4](../../assets/originals/a430d4ec7f3d94224c686b9c4c9eee35d89bb69beafbb53d7538db4f89525006.png)
+[Contexto 5](../../assets/originals/2b7067a0335466445025d5720d94e953589a59e6d2722325ef22d17d19f3c1cb.png)
+[Contexto 6](../../assets/originals/7c917bb8375498f7597b4c59b067e3d4b94cdaaf7a6755503f8a3aa857c517ce.png)
+[Contexto 7](../../assets/originals/1740e7d58295e2cd167119d8a781452c541dff1cee77292887abcadc3575c960.png)
+[Contexto 8](../../assets/originals/115251cf61516f1b36be3ec79154875431f6f7501eb64167d634d659b95d8730.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/dc1703ccc4b439d2bac31874200915ee79670d3f6701850d2c69f57c91ab3061.png)
+
+```text
+TIMI, [2026.12.24 16:01]
+[ Foto ]
+
+TIMI, [2026.12.24 16:01]
+[ Foto ]
+
+TIMI, [2026.12.24 16:01]
+Alguém dos parceiros viu no grupo imagens ou vídeos sobre os presentes de Natal?
+Muitos parceiros ainda estão curiosos sobre por que razão todos estão a oferecer presentes, por isso leiam com atenção o conteúdo da interação de hoje.
+
+TIMI, [2026.12.24 16:02]
+O Natal está a chegar. É uma época festiva cheia de alegria, gratidão e calor!
+
+TIMI, [2026.12.24 16:02]
+Neste dia especial, não só devemos partilhar a alegria com a família, como também não nos devemos esquecer dos amigos que sempre nos apoiam e acompanham.
+
+TIMI, [2026.12.24 16:02]
+A TIMI incentiva especialmente cada parceiro a participar ativamente na atividade de partilha de presentes de Natal!
+
+TIMI, [2026.12.24 16:02]
+[ Foto ]
+
+TIMI, [2026.12.24 16:02]
+[ Foto ]
+
+TIMI, [2026.12.24 16:03]
+Todos podem organizar antecipadamente a lista de amigos a quem pretendem enviar votos de Boas Festas e contactar ativamente o seu gestor para solicitar os custos correspondentes dos presentes de Natal.
+
+TIMI, [2026.12.24 16:03]
+Após obter a aprovação do gestor, podem escolher e comprar presentes de Natal para os amigos de acordo com o plano aprovado, e os custos correspondentes serão suportados pelo gestor segundo o plano aprovado.
+
+TIMI, [2026.12.24 16:04]
+Isto não é apenas um presente festivo, mas também um agradecimento sincero e um cuidado caloroso, que permite aos amigos sentir o companheirismo e a sinceridade da equipa TIMI!
+
+TIMI, [2026.12.24 16:04]
+Aqui, também gostaria de convidar todos a agir ativamente:
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/115251cf61516f1b36be3ec79154875431f6f7501eb64167d634d659b95d8730.png)
+[Contexto 2](../../assets/originals/3c5753d519dca3be46529551273c3fb7aced16aead0a6bbcb146d5b30b768f85.png)
+[Contexto 3](../../assets/originals/11beb5d451d7a7a39b6e5b0856c023ee7721f0dd46154b0748a13ba523b6c8c3.png)
+[Contexto 4](../../assets/originals/6fe62d7929c8e4624eb7aec43dac4f0a71465b43bd779aa9a345611edf458ce2.png)
+[Contexto 5](../../assets/originals/8e02a06dfb25717ca203f020a31f832c7ce66c28be02abcd56a3e4d28ce92307.png)
+[Contexto 6](../../assets/originals/0037cb03dfadde035ac229dde714ca0afb4fcbccccfa92c10c10a8d78e0973db.png)
+[Contexto 7](../../assets/originals/194a0a0a1f26b02aa607ec16529b9748666c7b86557e0e8456e16969c2859310.png)
+[Contexto 8](../../assets/originals/dc1703ccc4b439d2bac31874200915ee79670d3f6701850d2c69f57c91ab3061.png)
+
