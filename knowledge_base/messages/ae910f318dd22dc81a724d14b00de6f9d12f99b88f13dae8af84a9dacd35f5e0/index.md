@@ -1463,3 +1463,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/87435be688804f04c0541220ea7863b28852e229c0248fb39c566b92f9274540.png)
 [Contexto 8](../../assets/originals/23e45403bb0cc73668a95391c49028dcdcd42e9e8f52e3246693204d85c630cf.png)
 
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/e265f7b4bde755ff7102afa4b218e303c2cad16ee0d2a2c882a9193b455d8b79.png)
+
+```text
+Marcia, [2026.12.24 00:35]
+[ Foto ]
+
+Andreia Christiane, [2026.12.24 00:36]
+Meu gestor é James Vick,  e para mim é o melhor!👊
+
+Cristina, [2026.12.24 00:39]
+o meu Gertor é Alexey para é o melhor 🙏🫶💪💰🚀🫂🚳❤️
+
+RBP, [2026.12.24 00:40]
+[ Foto ]
+
+Suzana Dos Anjos Rodrigues, [2026.12.24 00:40]
+[ Foto ]
+
+Ferr.:, [2026.12.24 00:44]
+[ Foto ]
+
+Karen, [2026.12.24 00:48]
+[ Foto ]
+
+Karen, [2026.12.24 00:48]
+Bom dia,
+Saque recebido. 
+Obrigado James.
+
+Luis, [2026.12.24 01:11]
+mt bem
+
+Liliana, [2026.12.24 02:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/23e45403bb0cc73668a95391c49028dcdcd42e9e8f52e3246693204d85c630cf.png)
+[Contexto 2](../../assets/originals/39932457108cd2c2b20853d8cf286e80fc582b5ae3a31c5572c8c419359566be.png)
+[Contexto 3](../../assets/originals/bbf2b6d94cd59cb2192e8eb7559c8729bacb71ebddff934d01722de6a5b71a5e.png)
+[Contexto 4](../../assets/originals/b37e6dee71088da457724378f1bbb0c9346bc9aace7b5e05508b1fd3fd59a95a.png)
+[Contexto 5](../../assets/originals/338e84e405265810d090f2a69183f0be16ef97ba4caaabc406b75ba0b94fa9aa.png)
+[Contexto 6](../../assets/originals/431f9b616dc59d23ea2db0f122192ee8ea2b66f06af8db4796e329c0d6c2d8a6.png)
+[Contexto 7](../../assets/originals/fad6f1a7267a8033f91f17eafdfab350f3f0aeddf28eb6bcd43902134abd84e8.png)
+[Contexto 8](../../assets/originals/dec0922beb44338bbee40aaeb89cd1d85ebd7a4ff20ff643833a07b5393dc3f0.png)
+[Contexto 9](../../assets/originals/e265f7b4bde755ff7102afa4b218e303c2cad16ee0d2a2c882a9193b455d8b79.png)
+
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/2d9fa6e5e6c42d13bf62ee51303a68c966a225c93323e0f5ea4990d9dc4e65e0.png)
+
+```text
+Milton, [2026.12.23 23:53]
+[ Foto ]
+
+Milton, [2026.12.23 23:53]
+[ Foto ]
+
+Milton, [2026.12.23 23:54]
+[ Foto ]
+
+Alicia, [2026.12.23 23:55]
+Pois, penso o mesmo
+
+Arlete, [2026.12.24 00:03]
+Olá a todos! Sou a Arlete.
+
+Hoje, consegui ajudar o meu colega de equipa Sirlene a alcançar a promoção a SS Elite!
+
+💰 Também recebi com sucesso uma recompensa de 500 USDT pela formação de uma equipa Elite SS! 💰
+
+FabioPires, [2026.12.24 00:06]
+Muitos parabéns Arlete
+
+Fabinhosp, [2026.12.24 00:07]
+Parabéns Arlete😉
+
+Cristina, [2026.12.24 00:34]
+Olá a todos! Sou a Cristina.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+Marcia, [2026.12.24 00:35]
+[ Foto ]
+
+Andreia Christiane, [2026.12.24 00:36]
+Meu gestor é James Vick,  e para mim é o melhor!👊
+
+Cristina, [2026.12.24 00:39]
+o meu Gertor é Alexey para é o melhor 🙏🫶💪💰🚀🫂🚳❤️
+
+RBP, [2026.12.24 00:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9518e80c7af1b138596b9e55bc666e446b73ac2dc334822dbf446f815897e322.png)
+[Contexto 2](../../assets/originals/7c77d5ae5e67ec56726564c9bc6bc29be754d93fd6d4346e56f1afb286ce633f.png)
+[Contexto 3](../../assets/originals/2d11eea13363e1c51839c6b5ee42d629d311b9dbc9cc2b1e8ae8285e697921a4.png)
+[Contexto 4](../../assets/originals/72ad98476243629d54272552595a7885b1d949d009b5c1ec36b62fccb9b0f180.png)
+[Contexto 5](../../assets/originals/340649c699e68ef06117f728c956279f0d1fa692724eadaf3182b1d04f566a8d.png)
+[Contexto 6](../../assets/originals/602248ebcd84045005d227602fcb76e189a0e9606b6b8edbaa0861cbe20e90c4.png)
+[Contexto 7](../../assets/originals/9b3ddf6fc355be71c182df46d3019ca969cbb06a6483e720794e352092147ec7.png)
+[Contexto 8](../../assets/originals/2d9fa6e5e6c42d13bf62ee51303a68c966a225c93323e0f5ea4990d9dc4e65e0.png)
+
