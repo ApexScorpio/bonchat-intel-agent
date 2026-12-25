@@ -9806,3 +9806,205 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fd86ee430e821c884acf279d281605ca5b7e4e535a4fa890d544a15d099c377f.png)
 [Contexto 8](../../assets/originals/b3b395055e632a54cd6c19d5d025bd704af2702365dae121aaa2143bcae9e372.png)
 
+## Bloco 170
+
+[Imagem de contexto](../../assets/originals/86dca2c5a9432abd857292f6e3bac92c4c44c6d6579393bfb66e7b38863a6347.png)
+
+```text
+Lana, [2026.12.24 11:38]
+Não bom
+
+Paulo Jorge, [2026.12.24 11:38]
+hoje não tem código
+
+Blanche, [2026.12.24 11:39]
+Pessoal o código por favor
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:39]
+férias de empresa até 29
+
+Lana, [2026.12.24 11:39]
+Tristeza
+
+Francisco, [2026.12.24 11:39]
+[ Foto ]
+
+Carol, [2026.12.24 11:40]
+Mas então eles vão nos compensar os 6 dias que não estamos a rodar a bicicleta? Espero que eles não contam esses dias nos 365 dias úteis de vida do equipamento
+
+Isabel, [2026.12.24 11:41]
+Mas hoje não é feriado para não haver 🤔
+
+Sandra Filipa, [2026.12.24 11:41]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.24 11:41]
+Recebeu hoje o saque??
+
+Lana, [2026.12.24 11:42]
+Verdade
+
+July, [2026.12.24 11:42]
+Temos cogido hoje?
+
+Lana, [2026.12.24 11:42]
+Não😓
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b3b395055e632a54cd6c19d5d025bd704af2702365dae121aaa2143bcae9e372.png)
+[Contexto 2](../../assets/originals/f7b800718c2923e52720499bb4a7756b6475ef0ea36b71e94b03cc001d44ca21.png)
+[Contexto 3](../../assets/originals/b71d1a78a8442cd49c5f98ae4ac711e143f58de10c2b33a88ddb40c769c12fff.png)
+[Contexto 4](../../assets/originals/2e125799f6f5a52886fe59f9e67e549ee803d11f528bb6c05c6aacf17d3d37f2.png)
+[Contexto 5](../../assets/originals/2c1f9e558b98e76adebc9c45cce93f6d0c031274951f340b5f1849fd0a5c7d2a.png)
+[Contexto 6](../../assets/originals/02f9908055445debf2a6bc7d552dea40a9343edf55d4325bfa62d3f50310b19b.png)
+[Contexto 7](../../assets/originals/71d445db525423438bda5da8af8552747ebb668bbb4c52d9ee761bded56a5da5.png)
+[Contexto 8](../../assets/originals/86dca2c5a9432abd857292f6e3bac92c4c44c6d6579393bfb66e7b38863a6347.png)
+
+## Bloco 171
+
+[Imagem de contexto](../../assets/originals/c7c0e17a797eb6fca923221266cc80bf20151be496943330c72fe4c832e7d987.png)
+
+```text
+JSoares, [2026.12.24 11:35]
+[ Foto ]
+
+Sandra Filipa, [2026.12.24 11:35]
+Convidei um amigo a comprar o equipamento T4 e também ganhei 3 sorteios. Parceiros, desejem-me boa sorte!
+
+Luisane santos, [2026.12.24 11:35]
+Certo
+
+Luisane santos, [2026.12.24 11:35]
+Código só dia 29
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:37]
+até dia 29 Dezembro não vai ter código de bicicleta,  de resgate nem levantamento. 
+férias da empresa!
+
+Alex das Neves, [2026.12.24 11:37]
+Hoje não tem código
+
+Neves, [2026.12.24 11:37]
+foi falado ontem na reunião que eria aver de bicicleta
+
+costa, [2026.12.24 11:37]
+[ Foto ]
+
+Neves, [2026.12.24 11:38]
+malta não anda atenta as reuniões
+
+Lana, [2026.12.24 11:38]
+Quero código
+
+Lana, [2026.12.24 11:38]
+Onde?
+
+costa, [2026.12.24 11:38]
+Mas um levantamento bem sucedido 
+Obrigado TIMI👌
+
+Catarina, [2026.12.24 11:38]
+Feliz natal e boas festas 🎄
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:38]
+até dia 29 Dezembro não vai ter código de bicicleta,  de resgate nem levantamento. 
+férias da empresa!
+
+Fatima Carvalho, [2026.12.24 11:38]
+[ Foto ]
+
+Lana, [2026.12.24 11:38]
+Feriado amanhã
+
+Lana, [2026.12.24 11:38]
+Não bom
+
+Paulo Jorge, [2026.12.24 11:38]
+hoje não tem código
+
+Blanche, [2026.12.24 11:39]
+Pessoal o código por favor
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:39]
+férias de empresa até 29
+
+Lana, [2026.12.24 11:39]
+Tristeza
+
+Francisco, [2026.12.24 11:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/86dca2c5a9432abd857292f6e3bac92c4c44c6d6579393bfb66e7b38863a6347.png)
+[Contexto 2](../../assets/originals/b6bc2d37ca54a857b1199b1c61c92ee4eefc2778bc9b72668703fa071e4d7816.png)
+[Contexto 3](../../assets/originals/4d59aa02f2ae23db013008ba41abf9380f4c53753fb79be6ab4792abf447ce82.png)
+[Contexto 4](../../assets/originals/6c6c5edae456eb66773062d0be65cb69bcba03d2149bc5ad6652cad8313c9253.png)
+[Contexto 5](../../assets/originals/ad2031940f7d3cc406e6677c8fd373644e4cf8f37e463a35771ed2a10d537345.png)
+[Contexto 6](../../assets/originals/0a12bb7c1e59dc8b6c44924743f1fa04470fde1d39a86963b71714678f46dd6b.png)
+[Contexto 7](../../assets/originals/5fc45ac0e4866638486173a4d7c323f190920b72486989b23bc964b89764f261.png)
+[Contexto 8](../../assets/originals/c7c0e17a797eb6fca923221266cc80bf20151be496943330c72fe4c832e7d987.png)
+
+## Bloco 172
+
+[Imagem de contexto](../../assets/originals/08d0f82a0d44cf2e6e4cd1999fff6b513c3960d9476a0cdd0f32969f2ad82186.png)
+
+```text
+Sandra Filipa, [2026.12.24 11:33]
+[ Foto ]
+
+Bezerra@12, [2026.12.24 11:34]
+Que horas tem outro código hoje?
+
+Mayara, [2026.12.24 11:34]
+bom dia 🙌
+
+Wagner, [2026.12.24 11:34]
+Bom dia e um feliz e abençoado natal pra ti e sua família !!!
+
+isac dantas, [2026.12.24 11:34]
+[ Foto ]
+
+isac dantas, [2026.12.24 11:34]
+recebido com sucesso
+
+Sandra Filipa, [2026.12.24 11:35]
+[ Foto ]
+
+JSoares, [2026.12.24 11:35]
+Bom Natal para todos
+
+Paulo Jorge, [2026.12.24 11:35]
+bom dia que horas sai o código
+
+JSoares, [2026.12.24 11:35]
+[ Foto ]
+
+Sandra Filipa, [2026.12.24 11:35]
+Convidei um amigo a comprar o equipamento T4 e também ganhei 3 sorteios. Parceiros, desejem-me boa sorte!
+
+Luisane santos, [2026.12.24 11:35]
+Certo
+
+Luisane santos, [2026.12.24 11:35]
+Código só dia 29
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:37]
+até dia 29 Dezembro não vai ter código de bicicleta,  de resgate nem levantamento. 
+férias da empresa!
+
+Alex das Neves, [2026.12.24 11:37]
+Hoje não tem código
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db9321dbe7200638e9ad981157b7fb95c218305973fbe8b30f2774f617a91e69.png)
+[Contexto 2](../../assets/originals/ec7930b791594ed3757f37fefebd8d16b5eb053fa076275781614136ce38b154.png)
+[Contexto 3](../../assets/originals/8d7b4ef8a749ed1b72927d9aededbadf7a452f37537ab40e21c167f12ff2c177.png)
+[Contexto 4](../../assets/originals/7d462e07217faba64595195ccf069ffd28461b9b18597610537db36c2c91f316.png)
+[Contexto 5](../../assets/originals/ed6664a50123494c0bd0d46e48eae7e65fa5691b1aa55681440e4b9bef040b48.png)
+[Contexto 6](../../assets/originals/07f1f9b4b78b4ace1a20a518e5adbf8bd82c84d8f2ea57dc17f5ec9fd26adea1.png)
+[Contexto 7](../../assets/originals/82d86ee0d3a747e9f77c41230e2ccdbe2b4d7724f9d18f9200554c49956827a9.png)
+[Contexto 8](../../assets/originals/08d0f82a0d44cf2e6e4cd1999fff6b513c3960d9476a0cdd0f32969f2ad82186.png)
+
