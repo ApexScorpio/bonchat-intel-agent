@@ -11359,3 +11359,244 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/782e54f91e3469ff67d7715cde7cbb5288c29cb43a0d462ad12a6a3db2777b83.png)
 [Contexto 8](../../assets/originals/4fe42847034e3d6dc962a5fa5979b281f567438e7a3a8fbc3f7db3d7f7e350a0.png)
 
+## Bloco 197
+
+[Imagem de contexto](../../assets/originals/93511e80b2072e9dc79cc69800d4423c1c23f122f993fffd09b66da5dd4626ec.png)
+
+```text
+joão miguel, [2026.12.24 11:00]
+feliz natal
+
+Mário Santos, [2026.12.24 11:01]
+[ Foto ]
+
+Cardoso, [2026.12.24 11:01]
+[ Foto ]
+
+Josue Neto, [2026.12.24 11:02]
+[ Foto ]
+
+Andrade, [2026.12.24 11:03]
+Bom dia a todos! Feliz Natal e que 2027 seja um ano repleto de prosperidade!🎄
+
+Josue Neto, [2026.12.24 11:03]
+Feliz Natal
+
+Emanuel Q, [2026.12.24 11:03]
+Bom dia família TIMI e BOM NATAL
+
+Emanuel Q, [2026.12.24 11:03]
+código da bicicleta?
+
+priscila, [2026.12.24 11:03]
+Bom dia a todos! Feliz Natal e que 2027 seja um ano repleto de prosperidade!🎄
+
+taisa, [2026.12.24 11:03]
+Feliz Natal
+
+Rasaq, [2026.12.24 11:03]
+ola
+
+viana, [2026.12.24 11:03]
+Bom dia pra todos nós e feliz Natal
+
+joel, [2026.12.24 11:03]
+[ Foto ]
+
+priscila, [2026.12.24 11:03]
+Feliz Natal a todos
+
+JSFMY2020, [2026.12.24 11:03]
+Boas Festas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a7f1572d590ca6fbe83015c0702337a9b827dd3cf894298b807851d4df1375a5.png)
+[Contexto 2](../../assets/originals/c027c9740c5f436d5a16b5ba53b04e6162d810a1e7827e0af3fb4b909e0cd62d.png)
+[Contexto 3](../../assets/originals/03d2f4b9c6964c828477c2a4d401578ded3b96e07fd8a043c70cd78ad307e9e4.png)
+[Contexto 4](../../assets/originals/7361526787bb109f647165e1f07f3fd42d49f144d95066d8a9e8c332e55aa07c.png)
+[Contexto 5](../../assets/originals/16c3ff957ccbf3cc15c99d9a1928ca13f5656af0d995dc0ad0a282c1c63a5600.png)
+[Contexto 6](../../assets/originals/4c5b13fd11a6de6b1d5b6ff5d42e757d0db94a08ec8d892b68066865f6c55a09.png)
+[Contexto 7](../../assets/originals/6a8ee8e3142b1135c14c6dae6aa6e334503f2d58ba2de4e07d673e4409f7dd4c.png)
+[Contexto 8](../../assets/originals/93511e80b2072e9dc79cc69800d4423c1c23f122f993fffd09b66da5dd4626ec.png)
+
+## Bloco 198
+
+[Imagem de contexto](../../assets/originals/0cd3685dffcbc4b8b16385d5e98c98d98e9d6f5a31331689e6aad25bc00e64d7.png)
+
+```text
+Arsenio, [2026.12.24 10:57]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 10:57]
+ele não disse que não confia. não vamos dramatizar agora.
+ele só queria saber com antecedência para organizar a vida dele. certeza como muitos estava a contar com algum saque para o feriado que agora está bloqueado até  dia 29.
+
+diego, [2026.12.24 10:59]
+feliz Natal
+
+FabioPires, [2026.12.24 11:00]
+Bom dia e bom Natal para todos!
+
+Infinity, [2026.12.24 11:00]
+[ Foto ]
+
+Infinity, [2026.12.24 11:00]
+Gente linda e Abençoada 
+Desejo que tenham um Feliz, Santo e Próspero Natal para todos vós e toda a vossa Familia.
+Muitos Beijinhos
+😘
+
+joão miguel, [2026.12.24 11:00]
+feliz natal
+
+Mário Santos, [2026.12.24 11:01]
+[ Foto ]
+
+Cardoso, [2026.12.24 11:01]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/93511e80b2072e9dc79cc69800d4423c1c23f122f993fffd09b66da5dd4626ec.png)
+[Contexto 2](../../assets/originals/4633a844edfc8475e9e73d52c37c0cca7884b99a97c6d20804524c93a772c017.png)
+[Contexto 3](../../assets/originals/7bc954814c36676a95f7458cb94416710d16f2c56464cdc1d07dc3ec510e7850.png)
+[Contexto 4](../../assets/originals/b2e63daf146c4334674ea2cc89b96a2d4984ffe51812343252baa3b132f980ac.png)
+[Contexto 5](../../assets/originals/47dc1bb015194f7226c6b397323ff8e3d5797343840edc177143d10bfacbdb39.png)
+[Contexto 6](../../assets/originals/95cebad90cf0b4628a61c9d09405df3f4fc08bc29bfa562f47204d430396c563.png)
+[Contexto 7](../../assets/originals/a284b5519d2241f808b38a2683faf63dd7ccb21671e2ef755440f32a91f64bf4.png)
+[Contexto 8](../../assets/originals/0cd3685dffcbc4b8b16385d5e98c98d98e9d6f5a31331689e6aad25bc00e64d7.png)
+
+## Bloco 199
+
+[Imagem de contexto](../../assets/originals/0667308bebfca4db16798ca33c477390fc0a047bd122b89ab1016cc1f71bbd80.png)
+
+```text
+Leonor, [2026.12.24 10:54]
+Sou a Leonor e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+Recebi 3 sorteios: 50 USDT, 20 USDT, 20 USDT
+Recompensas acumuladas de hoje: 285 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Ana, [2026.12.24 10:56]
+Feliz Natal a todos 🥳🥳
+
+Arsenio, [2026.12.24 10:57]
+📊 SISTEMA DE PONTOS TIMI
+
+Os pontos refletem o desempenho, a participação e o compromisso de cada parceiro com a empresa.
+
+🟢 1\. Como ganhar pontos (+)
+
+* 🎓 Concluir a formação de 3 dias e aprovação: +3 pontos
+
+* 🤝 Recrutar um novo parceiro: +3 pontos
+
+* 🏆 Ser promovido a Agente Nível 1: +5 pontos
+
+* 🚲 Atualizar o equipamento pessoal: +3 pontos
+
+* 📈 Conseguir bons resultados na equipa: +3 pontos
+
+* 🆘 Ajudar e apoiar os membros da equipa: +3 pontos
+
+🔴 2\. Como perder pontos (-)
+
+* 📵 Mais de 5 dias sem iniciar sessão: -5 a 10 pontos
+
+* 💬 Não responder ao gestor em 48 horas: -5 a 10 pontos
+
+* 🚲 Não cumprir mais de 3 tarefas solicitadas: -3 a 5 pontos
+
+* 📅 Faltar frequentemente a reuniões importantes: -10 pontos
+
+* 📢 Não participar nas atividades promocionais e exposições: -3 a 10 pontos
+
+💰 3\. Pontuação e percentagem de lucro
+
+* 🥇 70 pontos ou mais: 100% do lucro
+
+* 🥈 61 a 69 pontos: 70% do lucro
+
+* 🥉 51 a 60 pontos: 50% do lucro
+
+* 📉 31 a 50 pontos: 30% do lucro
+
+* ⚠️ Menos de 30 pontos: reembolso do valor do equipamento e encerramento da parceria pela empresa.
+
+🌟 Mensagem importante:
+
+O sucesso na TIMI depende da participação ativa, responsabilidade, colaboração e cumprimento das regras. Cada ação conta! Trabalhem diariamente para manter uma boa pontuação e alcançar os melhores resultados. 💪🚀
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 10:57]
+ele não disse que não confia. não vamos dramatizar agora.
+ele só queria saber com antecedência para organizar a vida dele. certeza como muitos estava a contar com algum saque para o feriado que agora está bloqueado até  dia 29.
+
+diego, [2026.12.24 10:59]
+feliz Natal
+
+FabioPires, [2026.12.24 11:00]
+Bom dia e bom Natal para todos!
+
+Infinity, [2026.12.24 11:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0cd3685dffcbc4b8b16385d5e98c98d98e9d6f5a31331689e6aad25bc00e64d7.png)
+[Contexto 2](../../assets/originals/bbdd18d48dbf056490a6f8001f91cfb1a7de6358f9bc4620d6914e76025e01f2.png)
+[Contexto 3](../../assets/originals/f0f3aa8b3251b84c4dc61bbe81565291530f8cd7730224007e0d6365fe3967de.png)
+[Contexto 4](../../assets/originals/8a5cbec0e9c13a1cfaff68abb23ba1e16071be4ad423d46757121e38f56ce882.png)
+[Contexto 5](../../assets/originals/e0e5da537be97596f53f58f5b136cdedb4cf0e4b79317ef9d199c1cc958a9425.png)
+[Contexto 6](../../assets/originals/e0dc94d434e9d96b34f2cc4c02c2d358637d200b343c83000405a2850d0569c8.png)
+[Contexto 7](../../assets/originals/d90ed05277cbc8269714ed0b6ed949f9e9d96d47ad76b12f2b08a1b696b83d5b.png)
+[Contexto 8](../../assets/originals/0667308bebfca4db16798ca33c477390fc0a047bd122b89ab1016cc1f71bbd80.png)
+
