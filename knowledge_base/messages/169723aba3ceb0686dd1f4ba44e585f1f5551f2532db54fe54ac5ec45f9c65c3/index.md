@@ -454,3 +454,197 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dd959368e7e3b147d76af32e9fbdb06bacfe310636d142f8914a9545cbe35123.png)
 [Contexto 8](../../assets/originals/1a1d57afb62f2d42797232344d51aa807f7a905a7b4da21d582a43fe934186f4.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/137e533fc8a5a299406be7081e0b4267fa1e089378077c76ee5ccdfb965490cc.png)
+
+```text
+leandro, [2026.12.24 21:38]
+[ Foto ]
+
+leandro, [2026.12.24 21:38]
+obrigado Timi pelo presente
+
+leandro, [2026.12.24 21:39]
+feliz natal pra todos
+
+Usman Baldé, [2026.12.24 21:42]
+Presente
+
+Carlosh3, [2026.12.24 21:44]
+check in sem bike rodar ? boa tarde!
+
+venusa, [2026.12.24 21:45]
+[ Foto ]
+
+Narciso, [2026.12.24 21:45]
+[ Foto ]
+
+Aissa, [2026.12.24 21:47]
+[ Arquivo : 266ed68a-56df-4d0e-b7bf-49c8c031b2a2.JPG ]
+
+Alexandre, [2026.12.24 21:50]
+👏🏻👏🏻
+
+Aissa, [2026.12.24 21:50]
+Ontem consegui fazer a minha primeira recrutação.
+O meu convidado comprou T5.
+
+TIMI, [2026.12.24 21:50]
+[ Vídeo ]
+
+TIMI, [2026.12.24 21:50]
+❤️❤️❤️Jantar acolhedor da equipa TIMI: fortalecer amizades e planear o desenvolvimento em conjunto!
+
+Esperamos que mais parceiros organizem ativamente encontros presenciais como este, começando por um simples jantar, para que todos se conheçam melhor e a equipa cresça continuamente através do intercâmbio!
+
+Aissa, [2026.12.24 21:50]
+Obrigada 🙏🏾
+
+Luis F., [2026.12.24 21:51]
+Feliz Natal família!
+
+Conceição, [2026.12.24 21:53]
+[ Foto ]
+
+Semedo, [2026.12.24 21:55]
+feliz Natal para todos
+
+Carlosh3, [2026.12.24 21:57]
+não disse nada sobre check in amigo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1a1d57afb62f2d42797232344d51aa807f7a905a7b4da21d582a43fe934186f4.png)
+[Contexto 2](../../assets/originals/805ec78e1976dce6dfcb7bb7dc995308953bec23ae78e85eb75a92d635694445.png)
+[Contexto 3](../../assets/originals/28d13ac557294a20d7f2083904a55fca199445136de79d3030821c72dad97480.png)
+[Contexto 4](../../assets/originals/49804c890537115489008781e35ded4c8526c513e4af2c229058c370a07e7e11.png)
+[Contexto 5](../../assets/originals/8a7d91b9d67d3d20bf76b2a7f2c77440999ebb6bcf12760b058d3b7cc949c06d.png)
+[Contexto 6](../../assets/originals/fa989784bc4937767fdb9cfec325e736c40f6744d27aa50848b4d6acc6f8acca.png)
+[Contexto 7](../../assets/originals/2bc2eb690c219fd75df90392ced5619f356d75b3ccfdf40000793e36ce6e8ca1.png)
+[Contexto 8](../../assets/originals/137e533fc8a5a299406be7081e0b4267fa1e089378077c76ee5ccdfb965490cc.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/4ef8f55364192f27e765667035acb4ced3207d021d71dc45c0dd828ed3e17dc7.png)
+
+```text
+TIMI, [2026.12.24 21:33]
+[ Foto ]
+
+TIMI, [2026.12.24 21:33]
+🎁 Agradecemos a cada amigo que alguma vez nos deu apoio e ajuda.
+
+💐 O Natal é uma boa oportunidade para expressar gratidão. Podem contactar o vosso gestor para se informarem sobre o pedido dos custos do presente de Natal e enviar aos amigos votos sinceros de Boas Festas.
+
+❤️ Que a gratidão não fique apenas nas palavras, mas se manifeste em cada ação feita com carinho!
+
+Diogo Figueiredo, [2026.12.24 21:34]
+fiz um saque na segunda sera que ainda cai hoje?
+
+Paula Nunes, [2026.12.24 21:34]
+[ Foto ]
+
+Neydynha, [2026.12.24 21:37]
+o que é carteira?
+
+Neydynha, [2026.12.24 21:37]
+feliz Natal
+
+Narciso, [2026.12.24 21:38]
+Não é possível só vais receber na próxima semana
+
+leandro, [2026.12.24 21:38]
+[ Foto ]
+
+leandro, [2026.12.24 21:38]
+obrigado Timi pelo presente
+
+leandro, [2026.12.24 21:39]
+feliz natal pra todos
+
+Usman Baldé, [2026.12.24 21:42]
+Presente
+
+Carlosh3, [2026.12.24 21:44]
+check in sem bike rodar ? boa tarde!
+
+venusa, [2026.12.24 21:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/137e533fc8a5a299406be7081e0b4267fa1e089378077c76ee5ccdfb965490cc.png)
+[Contexto 2](../../assets/originals/339b5f230fd76652709ab53fdec33dd7c4ca60c00defc46723b27c7bed8d41e4.png)
+[Contexto 3](../../assets/originals/86359420609eaf6c24ce928890b26f0e5291af53c642eaf62e8b538f382ba555.png)
+[Contexto 4](../../assets/originals/9f0af0e1e9a33c9a5a274d21afd3371cc69710daa1d292a62fb953cf45ac91e6.png)
+[Contexto 5](../../assets/originals/5c9277a7b28f5c35eb0cef2d077cc2732ef36e5bbbfed9b4c8efc74200bea008.png)
+[Contexto 6](../../assets/originals/119f51134a6974b246a4748b72d79224a87b054f145c486e73021fadcc9d0114.png)
+[Contexto 7](../../assets/originals/49390256e0ac76f90b8b74fa138eeb7fe11f512e399cb6e37a6aec12b99aa52c.png)
+[Contexto 8](../../assets/originals/4ef8f55364192f27e765667035acb4ced3207d021d71dc45c0dd828ed3e17dc7.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/70d4a5dbfa299afa175c860055138a61891328a4ff60a305ddcb4e66f5cf4ede.png)
+
+```text
+ira, [2026.12.24 21:22]
+[ Foto ]
+
+Roberta, [2026.12.24 21:23]
+Boa noite Timi
+
+Roberta, [2026.12.24 21:23]
+Alguém sabe o código de hoje
+
+Aguiar, [2026.12.24 21:25]
+Boa noite
+
+Aguiar, [2026.12.24 21:26]
+Feliz natal 🎄
+
+rosi, [2026.12.24 21:26]
+só terça feira que vai ter código
+
+rosi, [2026.12.24 21:26]
+para ligar as bikes
+
+Iolanda Gomes, [2026.12.24 21:26]
+Feliz Natal
+
+Cereja, [2026.12.24 21:28]
+boa noite...qual e código para colocar a bike para rodar agora anoite
+
+Francisco, [2026.12.24 21:28]
+[ Foto ]
+
+Frank, [2026.12.24 21:28]
+código só na terça feira
+
+TIMI, [2026.12.24 21:33]
+[ Foto ]
+
+TIMI, [2026.12.24 21:33]
+🎁 Agradecemos a cada amigo que alguma vez nos deu apoio e ajuda.
+
+💐 O Natal é uma boa oportunidade para expressar gratidão. Podem contactar o vosso gestor para se informarem sobre o pedido dos custos do presente de Natal e enviar aos amigos votos sinceros de Boas Festas.
+
+❤️ Que a gratidão não fique apenas nas palavras, mas se manifeste em cada ação feita com carinho!
+
+Diogo Figueiredo, [2026.12.24 21:34]
+fiz um saque na segunda sera que ainda cai hoje?
+
+Paula Nunes, [2026.12.24 21:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ef8f55364192f27e765667035acb4ced3207d021d71dc45c0dd828ed3e17dc7.png)
+[Contexto 2](../../assets/originals/3651b758b65e6479c8fb86f79a0eda0245645e0043ff96daf930ff27a4ee93b9.png)
+[Contexto 3](../../assets/originals/bb6b8b5c2c8ddfbdb7a2631471e51fc70e87ad591215dcc1814f268af2139316.png)
+[Contexto 4](../../assets/originals/30f24d9cbd19889d4fe82ee32bf9b32289ea3ec608ac88f932bdbf1ecdb61ff9.png)
+[Contexto 5](../../assets/originals/a896986f7850ea9e719e5257971d7dd341267c9227a0a2acca364ee23c086c09.png)
+[Contexto 6](../../assets/originals/33a37443494e7120738bf0489271c04d3cecc82213bcd81b15d8338db83bc2fe.png)
+[Contexto 7](../../assets/originals/f205468f0b2070b420e1e922fe5dd74f396fef7bbd1acff951380850817e3f76.png)
+[Contexto 8](../../assets/originals/70d4a5dbfa299afa175c860055138a61891328a4ff60a305ddcb4e66f5cf4ede.png)
+
