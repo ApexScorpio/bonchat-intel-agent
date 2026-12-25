@@ -9614,3 +9614,195 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c800daf0759a26a240b184b589e549963e65122246065e315efc3ec4774b88c6.png)
 [Contexto 8](../../assets/originals/28b2fd952fae02ea2aa828cf0d91130c653410bff03077544dfbf81bbf7fa840.png)
 
+## Bloco 167
+
+[Imagem de contexto](../../assets/originals/30334956544cf9ba06484ea4ef9419942fc3bcae100975db1a8bc9dc8dba5422.png)
+
+```text
+Narciso, [2026.12.24 11:46]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+ingred, [2026.12.24 11:47]
+[ Foto ]
+
+vania reis, [2026.12.24 11:48]
+Povo maravilhoso família TiMi estamos de ferias dos dias 24 ao 28 
+
+Boas festas 🎁
+
+Diogo, [2026.12.24 11:48]
+[ Foto ]
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 11:49]
+[ Foto ]
+
+Laenamalaquias_oficial, [2026.12.24 11:49]
+[ Foto ]
+
+Leo, [2026.12.24 11:50]
+Feliz Natal a todos!
+
+TIMI, [2026.12.24 11:53]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28b2fd952fae02ea2aa828cf0d91130c653410bff03077544dfbf81bbf7fa840.png)
+[Contexto 2](../../assets/originals/e45e7754ae7cd48fd20fe4094d62a6510b1348d19d6b5b1e6bbad7cfb74e42e9.png)
+[Contexto 3](../../assets/originals/51e0cd0119a71de9ff463f1e863175beeb47e59ccadc6c57767858123f2c6319.png)
+[Contexto 4](../../assets/originals/1f9d1f84fdf7914fe07f71731752f20d88bf2f8933237eb9cd6a27e5258eeefe.png)
+[Contexto 5](../../assets/originals/3481b41507d71a0ec786a2c8298ddbb7886b7eae00f19cbea285316193928347.png)
+[Contexto 6](../../assets/originals/f04c1779d529a6b00b43a3a3e910aefa29e71928a75799522dec1d612adcedc3.png)
+[Contexto 7](../../assets/originals/fd5e92e10472fd452288db6250415ea635d600a353dc2fca77b28c1f97add90e.png)
+[Contexto 8](../../assets/originals/30334956544cf9ba06484ea4ef9419942fc3bcae100975db1a8bc9dc8dba5422.png)
+
+## Bloco 168
+
+[Imagem de contexto](../../assets/originals/962e8aee80556cb0dad6070b54cdbdf7ddd7ce0483c94dc9c30934c1e7371d98.png)
+
+```text
+Bruna Marques, [2026.12.24 11:44]
+Então vamos ficar sem receber nada por causa das férias dos outros
+
+Everton Aguiar, [2026.12.24 11:44]
+se recrutar te tem direito a roleta?
+
+Pedro Morais, [2026.12.24 11:44]
+Está toda a gente muito bem informada ! espetacular !
+
+Everton Aguiar, [2026.12.24 11:44]
+t3
+
+celia, [2026.12.24 11:44]
+agradeço por saber que não há código
+
+celia, [2026.12.24 11:44]
+um santo natal para todos
+
+nunes, [2026.12.24 11:45]
+boas não vai haver códigos agora pois não?
+
+Gscholz, [2026.12.24 11:45]
+[ Foto ]
+
+Everton Aguiar, [2026.12.24 11:45]
+se recrutar t 3 tenho dinheiro a roleta?
+
+Narciso, [2026.12.24 11:46]
+[ Foto ]
+
+Narciso, [2026.12.24 11:46]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+ingred, [2026.12.24 11:47]
+[ Foto ]
+
+vania reis, [2026.12.24 11:48]
+Povo maravilhoso família TiMi estamos de ferias dos dias 24 ao 28 
+
+Boas festas 🎁
+
+Diogo, [2026.12.24 11:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/30334956544cf9ba06484ea4ef9419942fc3bcae100975db1a8bc9dc8dba5422.png)
+[Contexto 2](../../assets/originals/2f4ac2177ad76577be2768641761846780243a58615ba34a496d14224c3ca45f.png)
+[Contexto 3](../../assets/originals/da806b88f67d330a49ca74a261b20bc4853bfdf5757c8e756df3aa6b6596b17f.png)
+[Contexto 4](../../assets/originals/560963ebea2187c106b9b2650bff2ddbc03d7e7a43117ba73ad002ebdc94fd52.png)
+[Contexto 5](../../assets/originals/1d48b2285eb32a5d6f8c0502c1a993c8acc63dce3a0eee6a726da31e7d3a494e.png)
+[Contexto 6](../../assets/originals/20a30b206450e1d78888cc4e6bbd2726df7f5e0905d50f1c906236b298199bf5.png)
+[Contexto 7](../../assets/originals/d48874bbaca8958df65b784bd3e36f3b7e6f2fbc593a40ecbefd32108eb41fa0.png)
+[Contexto 8](../../assets/originals/962e8aee80556cb0dad6070b54cdbdf7ddd7ce0483c94dc9c30934c1e7371d98.png)
+
+## Bloco 169
+
+[Imagem de contexto](../../assets/originals/b3b395055e632a54cd6c19d5d025bd704af2702365dae121aaa2143bcae9e372.png)
+
+```text
+Sandra Filipa, [2026.12.24 11:41]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.24 11:41]
+Recebeu hoje o saque??
+
+Lana, [2026.12.24 11:42]
+Verdade
+
+July, [2026.12.24 11:42]
+Temos cogido hoje?
+
+Lana, [2026.12.24 11:42]
+Não😓
+
+Niacol, [2026.12.24 11:42]
+[ Foto ]
+
+Niacol, [2026.12.24 11:42]
+Super animada
+
+Francisco, [2026.12.24 11:42]
+Não vão compensar os rendimentos destes dias e estes dias de férias também não contam nos dias úteis
+
+Sandra Filipa, [2026.12.24 11:42]
+Sou a Sandra Filipa e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+Recebi 3 sorteios: 50 USDT, 100 USDT, 100 USDT
+Recompensas acumuladas de hoje: 445 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+flavio, [2026.12.24 11:42]
+hoje nao a código?
+
+Paula Ferreira, [2026.12.24 11:42]
+Muito engraçados para arranjar mos parceiros a TIMI está trabalhar. Mas para nós dar o código está fechada
+
+Gscholz, [2026.12.24 11:43]
+não ,
+
+Bruna Marques, [2026.12.24 11:44]
+Não há código ?
+
+Bruna Marques, [2026.12.24 11:44]
+Então vamos ficar sem receber nada por causa das férias dos outros
+
+Everton Aguiar, [2026.12.24 11:44]
+se recrutar te tem direito a roleta?
+
+Pedro Morais, [2026.12.24 11:44]
+Está toda a gente muito bem informada ! espetacular !
+
+Everton Aguiar, [2026.12.24 11:44]
+t3
+
+celia, [2026.12.24 11:44]
+agradeço por saber que não há código
+
+celia, [2026.12.24 11:44]
+um santo natal para todos
+
+nunes, [2026.12.24 11:45]
+boas não vai haver códigos agora pois não?
+
+Gscholz, [2026.12.24 11:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/962e8aee80556cb0dad6070b54cdbdf7ddd7ce0483c94dc9c30934c1e7371d98.png)
+[Contexto 2](../../assets/originals/004069da3b18ffc792f4905f43301b85ea54362f7d32d4418d4fbbf2aa14eaf8.png)
+[Contexto 3](../../assets/originals/e4fbc5eb7b86aefd2a63a14ee844479229a1e5e7d7d9e8df51fb7094834efb1e.png)
+[Contexto 4](../../assets/originals/de1929726869c7dcb6cd79bbe66be5a7bbb1e6e0a9e688e730168d776282fb00.png)
+[Contexto 5](../../assets/originals/b6d07c70601260c3dd279f327727841d18f0f28c381a4028bbe764d09d3ece3a.png)
+[Contexto 6](../../assets/originals/d3b9896c4ff5395f6ba03ff3cba12d71fa6db30efa035c26647f3799e9fdf965.png)
+[Contexto 7](../../assets/originals/fd86ee430e821c884acf279d281605ca5b7e4e535a4fa890d544a15d099c377f.png)
+[Contexto 8](../../assets/originals/b3b395055e632a54cd6c19d5d025bd704af2702365dae121aaa2143bcae9e372.png)
+
