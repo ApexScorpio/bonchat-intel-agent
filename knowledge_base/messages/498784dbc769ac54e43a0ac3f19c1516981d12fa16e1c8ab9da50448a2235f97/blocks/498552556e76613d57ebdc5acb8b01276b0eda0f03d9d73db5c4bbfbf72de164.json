@@ -1,0 +1,79 @@
+{
+  "raw_text": "Theodore, [2026.12.22 18:53]\r\nTodos podem também expandir ativamente os canais de oferta, indo aos bairros e ruas circundantes, e contactar também os estabelecimentos locais para oferecer presentes de Natal a residentes, comerciantes e clientes.\r\n\r\nNão limitem os presentes apenas aos familiares e amigos próximos; é preciso aproveitar bem cada presente, para que mais pessoas conheçam e compreendam a TIMI.\r\n\r\nQuanto mais amplamente os presentes forem distribuídos, mais oportunidades de visibilidade da marca haverá, e também se podem trazer mais potenciais parceiros à equipa, impulsionando o desenvolvimento rápido da equipa!\r\n\r\nTheodore, [2026.12.22 23:36]\r\nHoje os presentes de Natal que todos prepararam estão muito bonitos e gostei muito! No entanto, a quantidade ainda não é suficiente; espero que cada agente transmita a informação da atividade a todos os membros, garantindo que todos participem ativamente.\r\n\r\nCada agente e membro da equipa precisa de comprar presentes de Natal para oferecer a familiares, amigos, colegas ou vizinhos, transmitindo as bênçãos da TIMI através de um presente e abrindo mais oportunidades de comunicação e cooperação para a equipa.\r\n\r\nQuanto às despesas, não se preocupem, pois reembolsarei integralmente o custo dos presentes que cumpram os requisitos da atividade! Espero que todos ajam ativamente para que mais pessoas sintam o calor da TIMI!\r\n\r\nGil, [2026.12.24 22:24]\r\nUm santo e feliz Natal a todos os membros e parceiros. Aproveitar para agradecer ao nosso gestor Theodore por tudo o que faz por nós e por ter mudado a minha vida e a de centenas de pessoasl, para melhor. Boas Festas a todos 🎄🎁✨️",
+  "raw_sha256": "fb1e2e0963510ee166bae3328d2eb1e4ef3dcbf7f55be2cf9ba7bd0968a2bf12",
+  "native_headers": [
+    {
+      "author": "Theodore",
+      "date": "2026-12-22",
+      "time": "18:53",
+      "offset": 0
+    },
+    {
+      "author": "Theodore",
+      "date": "2026-12-22",
+      "time": "23:36",
+      "offset": 633
+    },
+    {
+      "author": "Gil",
+      "date": "2026-12-24",
+      "time": "22:24",
+      "offset": 1392
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    701,
+    123
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Parceiro sénior.",
+  "copied_at": "2026-12-25T00:12:15.778133",
+  "clipboard_owner_pid": 8364,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 2.7892328000016278,
+      "frame_hash": "321080596046c4e05eab2a0feb3e80a32f595126f8f69d570c2faebfa4c5c97f"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 1.8180017999984557,
+  "elapsed_seconds": 5.206258299993351,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "b79cb19210131952ed0591f434a8c51332d7852e83169935f2b1229738d5ce40",
+    "after_sha256": "b79cb19210131952ed0591f434a8c51332d7852e83169935f2b1229738d5ce40"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "321080596046c4e05eab2a0feb3e80a32f595126f8f69d570c2faebfa4c5c97f",
+      "original_sha256": "2fa9e498d51cdc9e3938de7bc10655e7079d9157b6d3547712c20ef66d2b4b97"
+    }
+  ],
+  "frame_hash": "321080596046c4e05eab2a0feb3e80a32f595126f8f69d570c2faebfa4c5c97f",
+  "original_sha256": "2fa9e498d51cdc9e3938de7bc10655e7079d9157b6d3547712c20ef66d2b4b97",
+  "scan_key": "498784dbc769ac54e43a0ac3f19c1516981d12fa16e1c8ab9da50448a2235f97",
+  "block_id": "498552556e76613d57ebdc5acb8b01276b0eda0f03d9d73db5c4bbfbf72de164",
+  "context_images": [
+    {
+      "frame_hash": "321080596046c4e05eab2a0feb3e80a32f595126f8f69d570c2faebfa4c5c97f",
+      "original_sha256": "2fa9e498d51cdc9e3938de7bc10655e7079d9157b6d3547712c20ef66d2b4b97",
+      "image": "knowledge_base/assets/originals/2fa9e498d51cdc9e3938de7bc10655e7079d9157b6d3547712c20ef66d2b4b97.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/2fa9e498d51cdc9e3938de7bc10655e7079d9157b6d3547712c20ef66d2b4b97.png",
+  "context_image_kind": "conversation_screenshot"
+}
