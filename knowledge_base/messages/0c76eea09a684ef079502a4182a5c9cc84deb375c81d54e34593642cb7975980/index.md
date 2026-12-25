@@ -462,3 +462,228 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/808cb4659160923f9f164f8eddb854dc0bccb71f4e4275d9925ff65103508829.png)
 [Contexto 8](../../assets/originals/54acded81c70d876ce89f0a022a45a7e48b8bb1003511ac40d4e91bf0fbab4bd.png)
 
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/18975dab82324df79d4b56405361338a919b49c319515b1896c66f7ceeec1ad5.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.24 13:21]
+e só abrir sua conta Timi mall e escolher o que quiser. mesmo com o período de férias os produtos comprados trabalham por nós.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 13:21]
+[ Foto ]
+
+Marcella Carvalho, [2026.12.24 13:22]
+Eu não tenho conta ainda, como posso fazer?
+
+Andrea Bispo, [2026.12.24 13:24]
+https://academia-timi.netlify.app/
+
+Marcella Carvalho, [2026.12.24 13:24]
+Obrigada
+
+Marcella Carvalho, [2026.12.24 13:25]
+Como cadastro na TIMI Mall?
+
+Andrea Bispo, [2026.12.24 13:28]
+https://academia-timi.netlify.app/?theme=light
+
+Nuno Ferreira TIMI, [2026.12.24 13:29]
+Bom dia quem é o seu agente , peça lhe o link para fazer o registo e respetivas compras
+
+Marcella Carvalho, [2026.12.24 13:30]
+Ok, obrigada
+
+Nuno Ferreira TIMI, [2026.12.24 13:30]
+Estamos cá para isso para nos ajudarmos
+
+Tkapa, [2026.12.24 13:31]
+posso passar o meu link de convite caso nāo tenha ainda. @Marcella Carvalho
+
+glenda, [2026.12.24 13:32]
+Hoje n faz retirada não
+
+domingos, [2026.12.24 13:33]
+[ Vídeo ]
+
+Dafne Dantas, [2026.12.24 13:53]
+[ Foto ]
+
+Dafne Dantas, [2026.12.24 13:53]
+As pessoas da minha equipa estão a tirar férias também 😅
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 14:15]
+está proibido dar nosso código. 
+só quem registou ela o o gestor podem dar o código de registo
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 14:16]
+copiam link e abrem no navegador 
+Link do site TIMI MALL: 
+timiykq.com
+timicsn.com
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 14:16]
+usa este link para fazer sua conta e pede código para seu agente ou gestor!
+
+Sol, [2026.12.24 14:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bf32067b4f50c28e090b104b7b60b845e7e2300fff4a53c35f032ac7a76761d1.png)
+[Contexto 2](../../assets/originals/ac1f24b5674afaf901bdefb3ddc2693113884bf0629a51629f2fb2f315ebb01f.png)
+[Contexto 3](../../assets/originals/d26640500523ed7da4b13be46e84b8fca1bf312f854f6b6e080b5e4368601306.png)
+[Contexto 4](../../assets/originals/071455ff117ff7388dc00bc5fa8339d02fb74fc927ebb07bf460dad8b6c50506.png)
+[Contexto 5](../../assets/originals/1e61bffc1edfc40f2a6cbe0c72614cc012e35418641eea97db84c063970de65d.png)
+[Contexto 6](../../assets/originals/72654e8140636ac7d5e89657df09159c03ec2c7f9bfc9702d6efe75725e8ada6.png)
+[Contexto 7](../../assets/originals/6aea380d8e666325cb9923a5be793b5f38d30e1f0e1464fbf771e7ef4628e2ba.png)
+[Contexto 8](../../assets/originals/18975dab82324df79d4b56405361338a919b49c319515b1896c66f7ceeec1ad5.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/cda644f6a03f30afa2cfff9043188cd3402462cc6c1d0efcfc2a92477175ffa5.png)
+
+```text
+Quaresma Vaz, [2026.12.24 12:55]
+Dia 29 vamos dar GO, viva TIMI
+
+QUIMBERTO, [2026.12.24 12:57]
+Dia 29 estaremos de volta pra fazer o Go.
+Viva TIMI! 
+Não há motivos pra duvidarmos . 
+Aguardemos paciente 🥳🥳
+
+Sol, [2026.12.24 12:58]
+[ Foto ]
+
+Marisa Sousa, [2026.12.24 13:01]
+É isso mesmo Gia. Se todos querem estar com a família e preparar o jantar bem bom de consoada, porque o pessoal administrativo da Timi não pode?
+
+Pedro, [2026.12.24 13:07]
+Feliz Natal para todos 🌲
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 13:07]
+merecem também!
+
+Raquel Raimundo, [2026.12.24 13:08]
+A toda minha equipa fiquem tranquilos 🫶🤝
+
+Raquel Raimundo, [2026.12.24 13:08]
+[ Vídeo ]
+
+Almeida, [2026.12.24 13:12]
+Grande Raquel!!! Bom natal para você e sua família 💚💚💚🎉🎉🎉🤝👏👏
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 13:14]
+946095
+
+Odália, [2026.12.24 13:14]
+Olá boa tarde família da Timi feliz natal a todos
+
+Selma Paz, [2026.12.24 13:16]
+Que é?
+
+Raquel Raimundo, [2026.12.24 13:19]
+Obrigado, Bom natal a você e sua também 🎄
+
+Conceição, [2026.12.24 13:19]
+[ Foto ]
+
+Marcella Carvalho, [2026.12.24 13:20]
+Bom dia!
+Como vejo os valores de investimentos da TIMI Mall?
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 13:21]
+e só abrir sua conta Timi mall e escolher o que quiser. mesmo com o período de férias os produtos comprados trabalham por nós.
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 13:21]
+[ Foto ]
+
+Marcella Carvalho, [2026.12.24 13:22]
+Eu não tenho conta ainda, como posso fazer?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/18975dab82324df79d4b56405361338a919b49c319515b1896c66f7ceeec1ad5.png)
+[Contexto 2](../../assets/originals/d6936c77ae406277bde4f5b55c8c61e832a59c8fb8aa3b3d22ac28b68063cdbb.png)
+[Contexto 3](../../assets/originals/fa9ceb15963fee9c99ae48054db0044572acae8856ccc346515cda56e4a98f72.png)
+[Contexto 4](../../assets/originals/10807603459d81143c40dc1b4d6ead4d840238bd700c9a3655c194f5cfbccdd5.png)
+[Contexto 5](../../assets/originals/d692a0c7bb9a852e9b93e496cdcce16849e9cc11a048feeb8fa89a9ac7d35764.png)
+[Contexto 6](../../assets/originals/aa74d422e605fe8092d27d1c1cfdc90c8b3a74738dcd07bcfab83cc601fa715b.png)
+[Contexto 7](../../assets/originals/369d12b211783f85e15d1ecace3c0d57727841b3ece0846d10fe043f4964c9fe.png)
+[Contexto 8](../../assets/originals/cda644f6a03f30afa2cfff9043188cd3402462cc6c1d0efcfc2a92477175ffa5.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/73e4aba9d983a97cb7f54230158955711e924858088634e9a287ac47c1563073.png)
+
+```text
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:45]
+fazendo a conta que a gente só perde só hoje é segunda feira a bicicleta. 
+amanhã,  sábado e domingo já se sabia que a bicicleta não anda.
+
+Raquel Raimundo, [2026.12.24 12:45]
+🫥
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:46]
+acho que está é a coisa que as pessoas não têm em conta. não são 6 dias perdidas, 3 já eram para estar fechado.
+
+Osvaldo Neto, [2026.12.24 12:46]
+sabe o que vc tinha que fazer agora, era apagar tudo e ter caráter é pedir seu desligamento da Empresa, assim que vc trata seu erro.
+
+Osvaldo Neto, [2026.12.24 12:47]
+pois suas palavrinhas atrapalham a gestão de todos os outros parceiros.
+
+Santos, [2026.12.24 12:47]
+Ok!
+
+Natasha, [2026.12.24 12:47]
+Em nome dos membros da minha equipa, não aceito este tipo de desculpa tua, porque já afetaste gravemente os membros da equipa de todos nós. Sugiro ao meu gestor que te denuncie, ou podes demitir-te e sair da TIMI.
+
+Natasha, [2026.12.24 12:48]
+Essa tua forma de pedir desculpa não tem qualquer sinceridade.
+
+Andrea Bispo, [2026.12.24 12:50]
+[ Foto ]
+
+Selma Paz, [2026.12.24 12:50]
+Eu entrei há poucos dias, e vendo o seguimento da empresa, acredito q quando voltarmos á ativa vamos ser recompensados pois vejo que nossos gestores estão sempre preocupados com todos nós… e se houve esse feriado mais prolongado foi por conta do Natal cair numa quinta-feira, logo foi bom emendar mais dias já que muitas famílias não tem direito de estarem juntas por conta de ter que trabalhar de domingo á domingo.. não reclamem, sejam gratos…. E feliz natal para todos🙏
+
+Cardoso, [2026.12.24 12:53]
+A TIMI fez eventos tão bonitos, em Palmela, em Lisboa no Porto e agora pessoas dizem para não investirem mais na TIMI porque o dep financeiro depois de trabalhar o ano inteiro, decide tirar férias, isso para mim é ingratidão e não podemos ser tão apegados ao dinheiro assim parece que não valorizamos os eventos e todas as demonstrações de amor que a empresa fez por nós pessoal, eu sei que alguns não estavam a espera desta pausa mas não podem colocar a empresa em causa pkr uma pequena pausa para férias, juntos somos mais fortes 🫶🏽✨️✨️✨️
+
+Viva TIMI,  Viva nós 🫶🏽🫶🏽🫶🏽
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 12:53]
+estão sem férias a 1 ano e meio 😅
+o Theodore é não só, no Ano passsado  com as prendas e sorteios mesmo no Natal trabalhou, coitado
+
+fil4u, [2026.12.24 12:54]
+[ Vídeo ]
+
+Quaresma Vaz, [2026.12.24 12:55]
+Dia 29 vamos dar GO, viva TIMI
+
+QUIMBERTO, [2026.12.24 12:57]
+Dia 29 estaremos de volta pra fazer o Go.
+Viva TIMI! 
+Não há motivos pra duvidarmos . 
+Aguardemos paciente 🥳🥳
+
+Sol, [2026.12.24 12:58]
+[ Foto ]
+
+Marisa Sousa, [2026.12.24 13:01]
+É isso mesmo Gia. Se todos querem estar com a família e preparar o jantar bem bom de consoada, porque o pessoal administrativo da Timi não pode?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cda644f6a03f30afa2cfff9043188cd3402462cc6c1d0efcfc2a92477175ffa5.png)
+[Contexto 2](../../assets/originals/4d8e035e15d604ce79a18e8ae24cfb92a2c74dd9d0c226622abc0ea57cdfcdc7.png)
+[Contexto 3](../../assets/originals/e9bf208084bbc68be311df77c723bb09ff26229b1d4df1f9e7b4306a930b2c35.png)
+[Contexto 4](../../assets/originals/f939d70ad380b53a9fe136a5eb7bdbfa1c94e83768eb8676a76b82c1f51ec36b.png)
+[Contexto 5](../../assets/originals/e88e363710786d4a49f08d6f6d1e96ca9349261381b2ccc3fab926e0012a1310.png)
+[Contexto 6](../../assets/originals/c768334ea730499d5eaf11107ddc5ebe72fb5d057262e98af726d91072eb33d4.png)
+[Contexto 7](../../assets/originals/fcad7837170601cacc8502a3345820edb1812b0e1e1730f22e540906696c4bfc.png)
+[Contexto 8](../../assets/originals/73e4aba9d983a97cb7f54230158955711e924858088634e9a287ac47c1563073.png)
+
