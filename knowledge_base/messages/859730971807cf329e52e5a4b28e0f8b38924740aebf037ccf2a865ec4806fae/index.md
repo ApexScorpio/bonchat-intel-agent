@@ -1384,3 +1384,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9f8ed24b3b67a664340b13c0f7a5714fce755ebd7f21501c99480ee944c63abe.png)
 [Contexto 8](../../assets/originals/2a9e5ff73b85d83e39521a79cb65defd0f30fa154cf7b28252159862e1cb9d48.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/4239baae425e5f933d1035a8d9138f3a984cda56a00f63b0bffa3964d2cd9ce5.png)
+
+```text
+Theodore, [2026.12.24 00:50]
+[ Foto ]
+
+Theodore, [2026.12.24 00:50]
+[ Vídeo ]
+
+Theodore, [2026.12.24 00:50]
+✅✅✅🎉🎉🎉
+João Pessoa- Paraíba 
+Mercado público de Mangabeira
+
+A parceria com a rua comercial não só aumenta a notoriedade da marca TIMI, como também impulsiona o desenvolvimento conjunto dos estabelecimentos comerciais da zona. Através desta colaboração, aumentamos a visibilidade das lojas, atraímos mais clientes e promovemos a partilha de recursos, o apoio mútuo e benefícios para todos.
+
+Theodore, [2026.12.24 00:50]
+[ Foto ]
+
+Theodore, [2026.12.24 00:50]
+🎉🎉🎉✍✍✍
+Ao oferecerem presentes e lembranças de Natal, não se esqueçam de incluir um cartão de felicitações da TIMI. Assim, quem receber os presentes poderá não só sentir o carinho por detrás deste gesto, mas também saber que esta mensagem de boas festas vem da TIMI.
+
+Espero que, através desta forma simples e calorosa, mais familiares, amigos e pessoas próximas possam conhecer a TIMI e sentir o carinho e a atenção da nossa equipa. ❤️
+
+Theodore, [2026.12.24 00:50]
+[ Arquivo : 23.12.2026  TIMI—08.pdf ]
+
+Theodore, [2026.12.24 00:50]
+❤️❤️❤️O conteúdo da reunião do diretor-geral Jonathan de 23 de dezembro de 2026, às 20h00, já foi organizado e publicado.
+
+Por favor, descarreguem e guardem atempadamente e partilhem com cada membro da vossa equipa, para os ajudar a conhecer as informações detalhadas e a ficar a par das informações e da organização das atividades mais recentes.
+
+Esperamos que todos estudem com atenção e transmitam proativamente, para que os membros da equipa beneficiem e se desenvolvam em conjunto!
+
+Theodore, [2026.12.24 00:50]
+[ Foto ]
+
+Theodore, [2026.12.24 00:50]
+📢📢📢✍✍✍Esta é a organização das férias da empresa para a véspera de Natal e o dia de Natal; por favor, consultem antecipadamente. Durante o período de férias, a promoção de mercado e o negócio da equipa decorrem normalmente.
+
+Theodore, [2026.12.24 00:50]
+O período de férias definido pela empresa decorre de 24 a 28 de dezembro. Durante este período, todos os equipamentos estarão sem funcionar. Esta não é uma regra criada de última hora, mas sim uma política de férias que a empresa tem seguido ao longo do tempo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a9e5ff73b85d83e39521a79cb65defd0f30fa154cf7b28252159862e1cb9d48.png)
+[Contexto 2](../../assets/originals/a55e3753e637c1a427e3250eb9bdc1117f75c4dcad7d97f960ac1f5370088aef.png)
+[Contexto 3](../../assets/originals/152cafb646be8bbfa9b7ad984e36937b203af5d6a878dc73a2f232d0e825a349.png)
+[Contexto 4](../../assets/originals/d9c2600d5130e55f17c51f7a16bc3822fef352e232a106a3556c4db8b27c9824.png)
+[Contexto 5](../../assets/originals/04d92af3cc559bdf596319f3fe1bf8b49cfbb1c66f971ddf929ebe8ae46da010.png)
+[Contexto 6](../../assets/originals/faff07868815f4681ddbb22d69683c632fd91855a4f1e7553aaa823356632f66.png)
+[Contexto 7](../../assets/originals/40c4fc6375ff7b302b4c5fb5426033766e53c93959cf93e4a2fe86cd887fe1bb.png)
+[Contexto 8](../../assets/originals/4239baae425e5f933d1035a8d9138f3a984cda56a00f63b0bffa3964d2cd9ce5.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/889f3178cb10ffc4dcc93757f702a1e0a62f123a92ee2273e03a52b0957b95fc.png)
+
+```text
+nunes, [2026.12.24 00:09]
+Família feliz natal todos
+
+Ferr.:, [2026.12.24 00:10]
+[ Foto ]
+
+barata, [2026.12.24 00:11]
+🙏🥰
+
+vitinho, [2026.12.24 00:11]
+Feliz natal meus amigos
+
+Nuno Ferreira TIMI, [2026.12.24 00:12]
+alguem consegue resposta previligiada sobre amanha e segunda feira se os equipamentos vao rolar ?
+
+barata, [2026.12.24 00:14]
+Dia 26 é 31 não
+
+T.A, [2026.12.24 00:14]
+Sim  26 e sábado
+
+barata, [2026.12.24 00:16]
+Feriados e fins de semana nao
+
+Nuno Ferreira TIMI, [2026.12.24 00:17]
+ok entao 26 e sabado e normal mas as perguntas eram se amanha 24 e segunda 28
+
+barata, [2026.12.24 00:18]
+Amanhã não é feriado é dia 24
+
+barata, [2026.12.24 00:18]
+A bicicleta não roda dias de feriados e fins de semana!
+
+Nuno Ferreira TIMI, [2026.12.24 00:19]
+sim mas ha pessoas a perguntar se amanha nao havia codigo
+
+Nuno Ferreira TIMI, [2026.12.24 00:19]
+se funciona melhor
+
+barata, [2026.12.24 00:19]
+Há códigos sim até onde eu saiba! Pois tem nos fins de semana
+
+Nuno Ferreira TIMI, [2026.12.24 00:20]
+o codigo e o da biciclete desculpe
+
+Theodore, [2026.12.24 00:50]
+[ Foto ]
+
+Theodore, [2026.12.24 00:50]
+[ Foto ]
+
+Theodore, [2026.12.24 00:50]
+[ Vídeo ]
+
+Theodore, [2026.12.24 00:50]
+✅✅✅🎉🎉🎉
+João Pessoa- Paraíba 
+Mercado público de Mangabeira
+
+A parceria com a rua comercial não só aumenta a notoriedade da marca TIMI, como também impulsiona o desenvolvimento conjunto dos estabelecimentos comerciais da zona. Através desta colaboração, aumentamos a visibilidade das lojas, atraímos mais clientes e promovemos a partilha de recursos, o apoio mútuo e benefícios para todos.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/83723c3450b1128abf3becd881b4e0f2b32f7396d7faf78d10485e217d2bd811.png)
+[Contexto 2](../../assets/originals/9ca0bc43f9cdcbb528ad495551b4b4baffad333050dcdb08f99bb7ffa91580a7.png)
+[Contexto 3](../../assets/originals/dcb55be70e0f775a39e50ad64435a0ab434995a1bace4facee465a880fbf79f4.png)
+[Contexto 4](../../assets/originals/8a48e749722b0d27f114ac8089daccd149be1e80daa9993069aeafb9b693d060.png)
+[Contexto 5](../../assets/originals/91d0b4d1e7e2470758681e0f70e94a1f76919ab1bb4d4e55a005474afa1ca261.png)
+[Contexto 6](../../assets/originals/81a3927fe4f50e92cf8e5e865a7f468725ff17601033adcb377ca7b348a0fabe.png)
+[Contexto 7](../../assets/originals/efbbd9f5603e483d80ed66f8d115d4a3363f5eb8879d88203399384ba2113673.png)
+[Contexto 8](../../assets/originals/889f3178cb10ffc4dcc93757f702a1e0a62f123a92ee2273e03a52b0957b95fc.png)
+
