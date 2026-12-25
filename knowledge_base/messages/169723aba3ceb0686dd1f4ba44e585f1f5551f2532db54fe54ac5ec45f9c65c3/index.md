@@ -4194,3 +4194,162 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4dc13f1a61b6115e40b9f06dc4a5576de22ce5611814f157ca907059e61e9f3d.png)
 [Contexto 8](../../assets/originals/1c9513ff1f4fa37a2499659f2ce2333ebe20e1f39c08df1f79a2d48026332b2a.png)
 
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/5c93e344ba0ebb8fdb5ff9e3c733fc5a1de9759a7baee0d5c7bb8dac58b63b68.png)
+
+```text
+TIMI, [2026.12.24 16:25]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+EDILSON AMORIM, [2026.12.24 16:25]
+Boa tarde entrei recente como é  onprocedimento?
+
+RBP, [2026.12.24 16:25]
+Reunião Timi | 23 de dezembro de 2026
+Diretor-geral: Jonathan
+
+A reunião desta quarta-feira, dia 23 de dezembro, trouxe várias novidades e iniciativas da Timi para esta época natalícia e para o novo ano.
+
+* Cartão VIP Timi Mall: abertura de 4.000 novas vagas, com benefícios exclusivos, incluindo dois anos de utilização gratuita de bicicletas, 50% de desconto em equipamentos nas lojas parceiras e possibilidade de conversão do cartão em dinheiro após um ano de cooperação.
+* Natal solidário: a empresa incentiva todos os parceiros a oferecerem presentes a familiares, amigos e outras pessoas, com as despesas reembolsadas pela Timi, mediante confirmação das condições.
+* Campanha T4: regresso da experiência de três dias, com um carregamento de 100 dólares e um rendimento anunciado de 90 dólares.
+* Novidades Timi Mall: distribuição de caixas de presentes de Natal aos agentes elegíveis e chegada prevista de novos produtos, incluindo caramelos de leite, por volta de 20 de janeiro de 2027.
+* Sorteio de Natal: abertura do último sorteio de 2026, com prémios para os parceiros.
+* Reconhecimento dos agentes: no final do mês serão anunciados os prémios anuais de melhor agente, melhor equipa e melhor proatividade.
+
+Foi também anunciado que, no final do mês, serão apresentados os planos de mercado e de recompensas para 2027.
+
+Mensagem final: união, gratidão, partilha e crescimento. A Timi pretende continuar a evoluir, conquistar novos parceiros e criar oportunidades, levando o seu nome cada vez mais longe.
+
+Alexandre, [2026.12.24 16:26]
+Meu Deus o Leandro tem mesmo muita sorte ganhou o telemóvel iPhone 18 👏🏻👏🏻
+
+TIMI, [2026.12.24 16:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1c9513ff1f4fa37a2499659f2ce2333ebe20e1f39c08df1f79a2d48026332b2a.png)
+[Contexto 2](../../assets/originals/1ac2f29acc9a35ebfedbc16127457c9b725a77acb63cd406d7c9684088372315.png)
+[Contexto 3](../../assets/originals/8cfd169143901cb31953a60584d29d72a2a466a7cf6e09065be987e63321f445.png)
+[Contexto 4](../../assets/originals/6b8ff52070cd3ab8a398c9356fcdd077dd53ac0fef82a9a3de7ec05aaf89b2ee.png)
+[Contexto 5](../../assets/originals/93eca617a64c39beded98b654f6f45afdc2557fded52f5cf2ca6c47957d0017f.png)
+[Contexto 6](../../assets/originals/d3ecd8cdff1b17e5b59440de4b2258632b54c5bac635fb6092b977cb195413f5.png)
+[Contexto 7](../../assets/originals/ec0fcea08518f595de23d9c02f8308c38aa31e12338937adb0a7d6f89c3c530b.png)
+[Contexto 8](../../assets/originals/5c93e344ba0ebb8fdb5ff9e3c733fc5a1de9759a7baee0d5c7bb8dac58b63b68.png)
+
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/bc026f6afa08a997877ef9863cdbdcb844e3ee50a6acf056f7244a796d15024b.png)
+
+```text
+José, [2026.12.24 16:23]
+[ Foto ]
+
+Macedo, [2026.12.24 16:23]
+Feliz natal amigos 🎁
+
+Alexandre, [2026.12.24 16:23]
+Sim já vi
+
+Eduardo, [2026.12.24 16:23]
+[ Foto ]
+
+TIMI, [2026.12.24 16:25]
+[ Vídeo ]
+
+TIMI, [2026.12.24 16:25]
+🎁 Parabéns ao parceiro Leandro, da equipa do gestor Theodore, que ganhou com sorte um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Esta surpresa também nos faz esperar ainda mais pelos próximos momentos de sorte! Os parceiros que ainda não participaram na atividade devem também informar-se ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+🎄 Quem será o próximo sortudo? Talvez sejas tu!
+
+EDILSON AMORIM, [2026.12.24 16:25]
+Boa tarde entrei recente como é  onprocedimento?
+
+RBP, [2026.12.24 16:25]
+Reunião Timi | 23 de dezembro de 2026
+Diretor-geral: Jonathan
+
+A reunião desta quarta-feira, dia 23 de dezembro, trouxe várias novidades e iniciativas da Timi para esta época natalícia e para o novo ano.
+
+* Cartão VIP Timi Mall: abertura de 4.000 novas vagas, com benefícios exclusivos, incluindo dois anos de utilização gratuita de bicicletas, 50% de desconto em equipamentos nas lojas parceiras e possibilidade de conversão do cartão em dinheiro após um ano de cooperação.
+* Natal solidário: a empresa incentiva todos os parceiros a oferecerem presentes a familiares, amigos e outras pessoas, com as despesas reembolsadas pela Timi, mediante confirmação das condições.
+* Campanha T4: regresso da experiência de três dias, com um carregamento de 100 dólares e um rendimento anunciado de 90 dólares.
+* Novidades Timi Mall: distribuição de caixas de presentes de Natal aos agentes elegíveis e chegada prevista de novos produtos, incluindo caramelos de leite, por volta de 20 de janeiro de 2027.
+* Sorteio de Natal: abertura do último sorteio de 2026, com prémios para os parceiros.
+* Reconhecimento dos agentes: no final do mês serão anunciados os prémios anuais de melhor agente, melhor equipa e melhor proatividade.
+
+Foi também anunciado que, no final do mês, serão apresentados os planos de mercado e de recompensas para 2027.
+
+Mensagem final: união, gratidão, partilha e crescimento. A Timi pretende continuar a evoluir, conquistar novos parceiros e criar oportunidades, levando o seu nome cada vez mais longe.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c93e344ba0ebb8fdb5ff9e3c733fc5a1de9759a7baee0d5c7bb8dac58b63b68.png)
+[Contexto 2](../../assets/originals/655dde8807da31f6259edc44a155b6cb55850118c18a3724a6314133456e46a8.png)
+[Contexto 3](../../assets/originals/96a4cc433a87b85bf957cde9ddcc54b1b788306855c714584d54073a628f68ce.png)
+[Contexto 4](../../assets/originals/3359fd6f0133bbf401be1484ac95b7b65c38e1c198e29c2d2bc800a79dee0aef.png)
+[Contexto 5](../../assets/originals/72dedccbd339720583ebf9b46ea883e619389a3d3d9dc170bcf349b3d8db1dc2.png)
+[Contexto 6](../../assets/originals/da66aecfe05538970af2af78c9ce9859d9b76903b2e515e0c9a9299dbd4bc33a.png)
+[Contexto 7](../../assets/originals/4025f7b7b9ee71af3fb61c0d80c0570d70e2d57416bf60771a1dbb27cb204739.png)
+[Contexto 8](../../assets/originals/bc026f6afa08a997877ef9863cdbdcb844e3ee50a6acf056f7244a796d15024b.png)
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/8e07cadce2195bb4fd053d898bb5d404f9345fb219a7731554547008b0903c8b.png)
+
+```text
+Alexandre, [2026.12.24 16:19]
+[ Foto ]
+
+Adelaide, [2026.12.24 16:20]
+[ Foto ]
+
+Adelaide, [2026.12.24 16:20]
+[ Foto ]
+
+Adelaide, [2026.12.24 16:20]
+Agradeço à TIMI e ao gestor pelos presentes de Natal que ofereceram a mim e à minha família
+
+Sol, [2026.12.24 16:21]
+https://youtube.com/live/AhCi-FsoQa8?is=Nqd32zhCEQN64GTq
+
+elizangela luz, [2026.12.24 16:21]
+Obrigado 🙏
+
+Sol, [2026.12.24 16:22]
+live do Gustavo bora assistir
+
+José, [2026.12.24 16:23]
+Mais um levantamento com sucesso 💪🏻
+
+José, [2026.12.24 16:23]
+[ Foto ]
+
+Macedo, [2026.12.24 16:23]
+Feliz natal amigos 🎁
+
+Alexandre, [2026.12.24 16:23]
+Sim já vi
+
+Eduardo, [2026.12.24 16:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ded99167aa8f7f496e25b92f84ce9f022488fc97cb3280d639aa36e11ef59c07.png)
+[Contexto 2](../../assets/originals/033779859edc1718cb9a87acab715e4b06f4b0d18f0ef9e1f3fd90218f1454b5.png)
+[Contexto 3](../../assets/originals/9c764144298be1fec6fd41c93d7ba3e5dc5849e2b4a20818ecb34f2cb44390c3.png)
+[Contexto 4](../../assets/originals/b838b3a5327cf76acc785dad6ea654b396f4ccef938a61870fb874ff76962512.png)
+[Contexto 5](../../assets/originals/5dad68bb9c0e904b7366df8a4876874badfe6cc0f1a3e6559d558456cc7461fe.png)
+[Contexto 6](../../assets/originals/17ae58e68d0fc39d6aee513522e9c228fb78e6b6404c191b4390e649b8efe7c9.png)
+[Contexto 7](../../assets/originals/2bb303cf72cadfcc19b21b7b7b69476f2332c2a80487045922a2a37e84eaa5cb.png)
+[Contexto 8](../../assets/originals/8e07cadce2195bb4fd053d898bb5d404f9345fb219a7731554547008b0903c8b.png)
+
