@@ -6602,3 +6602,162 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8449191def0c0f05780fe4cd5db97831d309b860cd5b751b674649068a08ef33.png)
 [Contexto 8](../../assets/originals/f6706d7adf26694d315665f6eb2af7fb80d37a6c0a6ff52da13e8e901ba0ca81.png)
 
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/05fcd5f00365ef9dfba9fa66e08059f4171f2c51c037697ac015a587b72ad51c.png)
+
+```text
+António, [2026.12.24 14:06]
+[ Foto ]
+
+Rutinha, [2026.12.24 14:08]
+[ Foto ]
+
+Pereira, [2026.12.24 14:09]
+[ Foto ]
+
+Filipe, [2026.12.24 14:09]
+seu gesto por lhe ajudar com isso meu amigo, mande uma mensagem a ele.
+
+Rutinha, [2026.12.24 14:10]
+Feliz natal para todos vocês . 
+Que este natal seja cheio do amor  de Deus.
+
+Paula Marques, [2026.12.24 14:11]
+[ Foto ]
+
+TIMI, [2026.12.24 14:12]
+[ Vídeo ]
+
+TIMI, [2026.12.24 14:12]
+❤️❤️❤️Jantar acolhedor da equipa TIMI: fortalecer amizades e planear o desenvolvimento em conjunto!
+
+Esperamos que mais parceiros organizem ativamente encontros presenciais como este, começando por um simples jantar, para que todos se conheçam melhor e a equipa cresça continuamente através do intercâmbio!
+
+Alessandra, [2026.12.24 14:12]
+[ Foto ]
+
+PROSPERA, [2026.12.24 14:13]
+Nós que somos gratos por nos permitir participar.
+Boas festas
+
+Sol, [2026.12.24 14:14]
+[ Arquivo : VID-20261224-WA0015.mp4 ]
+
+António, [2026.12.24 14:14]
+Sou o António e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 30 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 475 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28f7d95b03343d22cf02fbdb421ce7b2043a09ccc11f826b425057e1f7d7ae43.png)
+[Contexto 2](../../assets/originals/85c1de9391b3866d0d5ac52113258a4f9eb4400199979f5ce1f0fa38a499bc4d.png)
+[Contexto 3](../../assets/originals/5ca4e554691ad2075db3876fd352dd8c0a8d0007ac76f2e5bffaecf37ee98507.png)
+[Contexto 4](../../assets/originals/a9653539109680f1ae794fec687d3c204e2244d957a0e05f68efbd1a2cb70416.png)
+[Contexto 5](../../assets/originals/0173a7d966877d850a1e3493be5b1d94985476cd6e8ec87d3e1af5eb4de21c2c.png)
+[Contexto 6](../../assets/originals/9007b8badbbe50a74890bc9ebb336ebe899d01dd4ade081624df944940f31b45.png)
+[Contexto 7](../../assets/originals/a7d0d0fc274d4895f8d13c95340554ea4e8cdc2d96923a9d0d5d0601d5b8d5eb.png)
+[Contexto 8](../../assets/originals/62e7241cc8d22ad27eb668a138a29dabd9b5922119149ee42cc23ff72b06f8ce.png)
+[Contexto 9](../../assets/originals/05fcd5f00365ef9dfba9fa66e08059f4171f2c51c037697ac015a587b72ad51c.png)
+
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/55d2dd7cf3c59fe0c372e18653064cc4c31b1585392a32135296f93f14bf4750.png)
+
+```text
+António, [2026.12.24 13:59]
+[ Foto ]
+
+Tortosa, [2026.12.24 14:00]
+[ Foto ]
+
+Francisco, [2026.12.24 14:01]
+👏🏻👏🏻
+
+andrevale09, [2026.12.24 14:03]
+Alguém consegue ajudar me? Queria levantar dinheiro pela primeira vez mas pus o endereço da bep.20
+Mas enganei me e escolhi a rede polygon e agora não consigo alterar :( conseguem ajudar me por favor? 
+
+Outra questão. Comprei ontem novo equipamento? Tenho alguma recompensa por isso? 
+
+Obrigado a todos e ótimas festas para todos
+
+ciri, [2026.12.24 14:04]
+Contacta al gestor él te ayuda
+
+António, [2026.12.24 14:05]
+[ Foto ]
+
+António, [2026.12.24 14:06]
+[ Foto ]
+
+Rutinha, [2026.12.24 14:08]
+[ Foto ]
+
+Pereira, [2026.12.24 14:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/05fcd5f00365ef9dfba9fa66e08059f4171f2c51c037697ac015a587b72ad51c.png)
+[Contexto 2](../../assets/originals/7980698e0caa1abaaf5316a15202ac67c4308dfda37b9832e7a9b06184d215a0.png)
+[Contexto 3](../../assets/originals/9f3d3c6bdd0caed7058cd2c29e854c5ee56b823d5c936b9e877aa296383b002f.png)
+[Contexto 4](../../assets/originals/4c4b0dc92a16c0aee43384892c9b30fce8d5e6cfd0305e32fffb8f40e8de05b6.png)
+[Contexto 5](../../assets/originals/60789cede9421ed5df28fdcd22caa53bca0a4572e6016c38b4c6f27fc116ad21.png)
+[Contexto 6](../../assets/originals/ce0c6948ca645abb628005c7ad8e44bda0089dfbb2638d4c67fd916f93e18612.png)
+[Contexto 7](../../assets/originals/51a1698219168d8b529a0b16930d99814fbc526491aafc5601a117409495a7cd.png)
+[Contexto 8](../../assets/originals/55d2dd7cf3c59fe0c372e18653064cc4c31b1585392a32135296f93f14bf4750.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/66ecea39b08ef1db55bae03167a078c4ad170f73b9bbc61ccc3721b929b8e49b.png)
+
+```text
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Andriy Atamanyuk, [2026.12.24 13:56]
+[ Foto ]
+
+serhii, [2026.12.24 13:57]
+[ Foto ]
+
+Gelloliver, [2026.12.24 13:58]
+Olá a todos! Sou a Gerson.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+António, [2026.12.24 13:59]
+[ Foto ]
+
+Tortosa, [2026.12.24 14:00]
+[ Foto ]
+
+Francisco, [2026.12.24 14:01]
+👏🏻👏🏻
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/55d2dd7cf3c59fe0c372e18653064cc4c31b1585392a32135296f93f14bf4750.png)
+[Contexto 2](../../assets/originals/2b86937a4894cf4a727472e5ac69533b6d3c57000139d751fee2d7621ac86318.png)
+[Contexto 3](../../assets/originals/bf216abe4ed9ef1263b7ba29a898327ee83e82b3f284eb304d7ce26fe5de0428.png)
+[Contexto 4](../../assets/originals/a1fb736ce10632d0080a1d0c7120b311e8eef5664cec557db2328249d8cbc179.png)
+[Contexto 5](../../assets/originals/b21c53ce15e6281dde989bc6e8507c8fddbb07110d1c52a41d5cc7e26c847da6.png)
+[Contexto 6](../../assets/originals/f44dd2c12ae7e714a868529970b2b13320c8f3b80470e9007e8c2ec3b1e19f1b.png)
+[Contexto 7](../../assets/originals/c8608ba2fa08705295831f42d27dc242a9b34d10ffc23ebf8258c489c567cbe8.png)
+[Contexto 8](../../assets/originals/66ecea39b08ef1db55bae03167a078c4ad170f73b9bbc61ccc3721b929b8e49b.png)
+
