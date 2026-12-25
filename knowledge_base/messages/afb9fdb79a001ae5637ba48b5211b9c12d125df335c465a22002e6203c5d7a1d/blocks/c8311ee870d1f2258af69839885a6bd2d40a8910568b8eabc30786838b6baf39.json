@@ -1,0 +1,85 @@
+{
+  "raw_text": "Junior Almeida, [2026.12.24 21:33]\r\nComo vou receber aqui no Brasil meu gestor?\r\n\r\nCordeiroElizeu, [2026.12.24 23:55]\r\n[ Arquivo : file_000000007f54920e9b3a73c289e6fa8c.png ]\r\n\r\nCordeiroElizeu, [2026.12.25 00:03]\r\n[ Arquivo : IMG_20261224_210202334.jpg ]\r\n\r\nCordeiroElizeu, [2026.12.25 00:03]\r\n[ Arquivo : IMG_20261224_210153409.jpg ]",
+  "raw_sha256": "5e9a70258fe1678cc8f8e07ffbae040c9d3004f952f5c30b0d52b73cb8436cbb",
+  "native_headers": [
+    {
+      "author": "Junior Almeida",
+      "date": "2026-12-24",
+      "time": "21:33",
+      "offset": 0
+    },
+    {
+      "author": "CordeiroElizeu",
+      "date": "2026-12-24",
+      "time": "23:55",
+      "offset": 83
+    },
+    {
+      "author": "CordeiroElizeu",
+      "date": "2026-12-25",
+      "time": "00:03",
+      "offset": 178
+    },
+    {
+      "author": "CordeiroElizeu",
+      "date": "2026-12-25",
+      "time": "00:03",
+      "offset": 258
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    561,
+    260
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Theodore.Grupo de Agentes20",
+  "copied_at": "2026-12-25T00:17:58.225575",
+  "clipboard_owner_pid": 8364,
+  "selected_messages": 4,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 4,
+      "visible_controls": 4,
+      "begin_elapsed_seconds": 4.619048300010036,
+      "frame_hash": "0b99212001de4bab5db6c198108da5d53fecb960455d96c3b0a756c142c71f78"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.2112421999918297,
+  "elapsed_seconds": 8.407347200001823,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "d53b7a838e7220e82d93eee1b84782f68591e6c6caeb708071bfcbd785685609",
+    "after_sha256": "d53b7a838e7220e82d93eee1b84782f68591e6c6caeb708071bfcbd785685609"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "0b99212001de4bab5db6c198108da5d53fecb960455d96c3b0a756c142c71f78",
+      "original_sha256": "83f6a58a8dca444493546b2904ba1883949e514103154d180c8eb9248018c7c2"
+    }
+  ],
+  "frame_hash": "0b99212001de4bab5db6c198108da5d53fecb960455d96c3b0a756c142c71f78",
+  "original_sha256": "83f6a58a8dca444493546b2904ba1883949e514103154d180c8eb9248018c7c2",
+  "scan_key": "afb9fdb79a001ae5637ba48b5211b9c12d125df335c465a22002e6203c5d7a1d",
+  "block_id": "c8311ee870d1f2258af69839885a6bd2d40a8910568b8eabc30786838b6baf39",
+  "context_images": [
+    {
+      "frame_hash": "0b99212001de4bab5db6c198108da5d53fecb960455d96c3b0a756c142c71f78",
+      "original_sha256": "83f6a58a8dca444493546b2904ba1883949e514103154d180c8eb9248018c7c2",
+      "image": "knowledge_base/assets/originals/83f6a58a8dca444493546b2904ba1883949e514103154d180c8eb9248018c7c2.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/83f6a58a8dca444493546b2904ba1883949e514103154d180c8eb9248018c7c2.png",
+  "context_image_kind": "conversation_screenshot"
+}
