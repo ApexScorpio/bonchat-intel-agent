@@ -1779,3 +1779,150 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c611ee86b28864b85626d93978528c6c69f3ba42f87ff0ec978e1b462fd14faa.png)
 [Contexto 8](../../assets/originals/f05c6a3bc486c74ec5fa5f9a45c56692b4b4f6f9a7645e8a3d9559daa65a5685.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/e67bdb01d12ec297f6c3d07486062db99d1d3d089ddcde1e8062cc964283956f.png)
+
+```text
+Maia, [2026.12.24 19:44]
+[ Foto ]
+
+TIMI, [2026.12.24 19:45]
+[ Vídeo ]
+
+TIMI, [2026.12.24 19:45]
+📌📌📌Bom dia, parceiros da TIMI! As surpresas de fim de ano e de Natal estão a chegar aos poucos! O Fernando já encontrou várias caixas grandes de encomendas misteriosas na loja de Carnachil, e mais surpresas ainda estão a caminho! 🚚
+
+📦 O que estará escondido dentro das caixas? Que surpresas preparou desta vez a TIMI para todos?
+
+✨ Vamos manter a expectativa e ficar atentos às próximas revelações! As surpresas estão quase a chegar e não podem perder este momento!
+
+rselingardi, [2026.12.24 19:45]
+[ Foto ]
+
+rselingardi, [2026.12.24 19:45]
+[ Foto ]
+
+Rodolfo Guedes, [2026.12.24 19:46]
+Feliz natal a todos 🎄🎅
+
+Maia, [2026.12.24 19:46]
+[ Foto ]
+
+miranda, [2026.12.24 19:46]
+Desejo muitas🎁🎂🌹💸
+
+Maia, [2026.12.24 19:47]
+[ Vídeo ]
+
+Maia, [2026.12.24 19:48]
+Sou a Maia e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 200 USDT, cupão de 10% de desconto em equipamento
+📈 Recompensas acumuladas de hoje: 445 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Elisa, [2026.12.24 19:49]
+Feliz Natal a todos. 🎁🎁🎁🎁🎁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f05c6a3bc486c74ec5fa5f9a45c56692b4b4f6f9a7645e8a3d9559daa65a5685.png)
+[Contexto 2](../../assets/originals/5ff842e5b2bf7b71a5a9fd3e21613ae3b4e032654981780a142e99d3edbe036c.png)
+[Contexto 3](../../assets/originals/b4e70102e610c277f8fca7887e82353076175be52a3053f312e4c673d60b4b2d.png)
+[Contexto 4](../../assets/originals/fb332c737f608f01fb193fd138c39631308566cda9942eadd618cc923c1b687a.png)
+[Contexto 5](../../assets/originals/d2d07b44955176f674669674d3d2510985f6547dd19616818e9d8dec7456b9da.png)
+[Contexto 6](../../assets/originals/0785e0a1b6e59dcabe041d7d947b5b947d5b70ecfe416049cddd7b909b9ecc48.png)
+[Contexto 7](../../assets/originals/94e535f3c2888a5ab0d763daacf0b1a6954d815e0065cc71ed272d7845f15dec.png)
+[Contexto 8](../../assets/originals/e67bdb01d12ec297f6c3d07486062db99d1d3d089ddcde1e8062cc964283956f.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/25edbf555276f23b9ac9cd0a7855357398f41248d56dee9fd9c64e9079956e35.png)
+
+```text
+TIMI, [2026.12.24 19:39]
+[ Foto ]
+
+TIMI, [2026.12.24 19:39]
+[ Foto ]
+
+Alexandre, [2026.12.24 19:43]
+Parece mesmo bonito 👏🏻👏🏻
+
+Darllan, [2026.12.24 19:44]
+Tem código hoje
+
+Maia, [2026.12.24 19:44]
+[ Foto ]
+
+TIMI, [2026.12.24 19:45]
+[ Vídeo ]
+
+TIMI, [2026.12.24 19:45]
+📌📌📌Bom dia, parceiros da TIMI! As surpresas de fim de ano e de Natal estão a chegar aos poucos! O Fernando já encontrou várias caixas grandes de encomendas misteriosas na loja de Carnachil, e mais surpresas ainda estão a caminho! 🚚
+
+📦 O que estará escondido dentro das caixas? Que surpresas preparou desta vez a TIMI para todos?
+
+✨ Vamos manter a expectativa e ficar atentos às próximas revelações! As surpresas estão quase a chegar e não podem perder este momento!
+
+rselingardi, [2026.12.24 19:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e67bdb01d12ec297f6c3d07486062db99d1d3d089ddcde1e8062cc964283956f.png)
+[Contexto 2](../../assets/originals/6687b64cdfd29ef7bb61536d64b19f0a536f4675b02e7d98f1c169c2f540be70.png)
+[Contexto 3](../../assets/originals/6ca86858054c86ee24dddac2f5389de7e54f21bbdeb856a36578b7975f002cee.png)
+[Contexto 4](../../assets/originals/d80eed47d388c94f34c834b067a3ba733e7fa272186ba69b715c0e7ca6cf4449.png)
+[Contexto 5](../../assets/originals/f6caaca9d2bf4a17970a67820872c2ed08b948f273ddbb44f50a1f6a9fe4e985.png)
+[Contexto 6](../../assets/originals/13f5cc8dea9c291d2836d68922d0e08129cf67fcc9af16102467163f01e2b4f8.png)
+[Contexto 7](../../assets/originals/a04243ac4236cbc7f2f9a923d7c1669783c46bc98494b9426b97644af19e6ef2.png)
+[Contexto 8](../../assets/originals/25edbf555276f23b9ac9cd0a7855357398f41248d56dee9fd9c64e9079956e35.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/e5db28bfcbc0d797eac25dfcb95e989f6e9b8c92d7cd29612f4c76d72074a1f3.png)
+
+```text
+TIMI, [2026.12.24 19:37]
+Bem-vindos todas as noites às 19:30 para explorarem connosco mais conteúdos fantásticos sobre o TIMI na minha transmissão em direto não só aprendes técnicas para aumentar os rendimentos como também ficas a par de todas as novidades do TIMI
+
+📌 Horário da transmissão: 24 de dezembro de 2026 (quinta-feira) 19:30 - 20:30
+
+Link da transmissão: https://www.youtube.com/live/wqGHJGIPhd0?is=x8r2nQydizGOIgjq
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Alexandre, [2026.12.24 19:38]
+[ Foto ]
+
+Vando, [2026.12.24 19:38]
+boa tarde, feliz natal.
+
+TIMI, [2026.12.24 19:39]
+[ Foto ]
+
+TIMI, [2026.12.24 19:39]
+[ Foto ]
+
+TIMI, [2026.12.24 19:39]
+[ Foto ]
+
+TIMI, [2026.12.24 19:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cc564821bbaae2accfdf42ca7ec6e1ce27be6fa7375f26f4b0cdc133262d36ef.png)
+[Contexto 2](../../assets/originals/58c9c4d33a5d331697b3de5301326b3d3962b1593af721c29ffddee04dc570a4.png)
+[Contexto 3](../../assets/originals/785a407a9050aac66272d93f748a286a7e8ef39d8b904a87062564cb9eb2a9e5.png)
+[Contexto 4](../../assets/originals/eef6456367325454a56dee51cdbfe4099141449357f232a3daa7a9030f7c2fa6.png)
+[Contexto 5](../../assets/originals/eee63c2ba95245dd9026007627ee3020b0f3ce72a32ccde5ece1a3139897c7ef.png)
+[Contexto 6](../../assets/originals/5bb620061592f27544da10262ce6693d972eb0b0e39cc47d8ff966c36c407da8.png)
+[Contexto 7](../../assets/originals/5635ce3deed118fc03d68e7e4fa488d9f3954edd9e27cf6307e72ca259256f59.png)
+[Contexto 8](../../assets/originals/e5db28bfcbc0d797eac25dfcb95e989f6e9b8c92d7cd29612f4c76d72074a1f3.png)
+
