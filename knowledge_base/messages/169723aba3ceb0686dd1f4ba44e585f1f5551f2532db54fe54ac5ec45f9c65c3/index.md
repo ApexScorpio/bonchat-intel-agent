@@ -648,3 +648,174 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f205468f0b2070b420e1e922fe5dd74f396fef7bbd1acff951380850817e3f76.png)
 [Contexto 8](../../assets/originals/70d4a5dbfa299afa175c860055138a61891328a4ff60a305ddcb4e66f5cf4ede.png)
 
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/55f1b7417e9deb5f86cfa7b9a679020310be20fdfe0dc3c105f32c3a76d7ddc6.png)
+
+```text
+Eduardo, [2026.12.24 21:21]
+[ Foto ]
+
+Eduardo, [2026.12.24 21:21]
+[ Foto ]
+
+Guilherme, [2026.12.24 21:21]
+Recompensa de loja parceira recebida com sucesso obrigado Theodore
+
+Guilherme, [2026.12.24 21:21]
+[ Foto ]
+
+edivana, [2026.12.24 21:21]
+[ Foto ]
+
+ira, [2026.12.24 21:22]
+[ Foto ]
+
+Roberta, [2026.12.24 21:23]
+Boa noite Timi
+
+Roberta, [2026.12.24 21:23]
+Alguém sabe o código de hoje
+
+Aguiar, [2026.12.24 21:25]
+Boa noite
+
+Aguiar, [2026.12.24 21:26]
+Feliz natal 🎄
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9bafd995d93bab38a0956d061674472be61690f7e2a67b5052e89990d7106149.png)
+[Contexto 2](../../assets/originals/121beba8627667cfc9824736c870918e9a985093f98db9194cd95b665898a1da.png)
+[Contexto 3](../../assets/originals/2195654105c9b77080cb6eea5653dac8d6289ae03dea47107c0efd0c420b4f1b.png)
+[Contexto 4](../../assets/originals/c00b03723b6d320b2aac6ae6ea34a76513f1a8d979b7f189f7f51c7054de6eef.png)
+[Contexto 5](../../assets/originals/121a4cb93c88a6a0f9797c492686786359394cbac741e81cde95a95021dd78ef.png)
+[Contexto 6](../../assets/originals/5ee2358407cbf6d6f07224b4142b59c46ae66beabedb707c185d5400f9c67b92.png)
+[Contexto 7](../../assets/originals/ee858df6a905c4ec5969c6a84bb9a570b55854e929f87df5e6ac4619f8366ced.png)
+[Contexto 8](../../assets/originals/55f1b7417e9deb5f86cfa7b9a679020310be20fdfe0dc3c105f32c3a76d7ddc6.png)
+
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/0ba0bcd446e07fbcc5452598e8564b3c3ac18320ae90b1248109f48670f8c8a1.png)
+
+```text
+ascaaa, [2026.12.24 21:17]
+[ Foto ]
+
+Alexandre, [2026.12.24 21:17]
+feliz natal
+
+ascaaa, [2026.12.24 21:17]
+Já comprei os presentes de Natal da TIMI para mim, para a minha família e para os meus amigos. Dentro de pouco tempo vou oferecer os presentes de Natal aos meus amigos e familiares. Obrigado à TIMI e ao gestor pelos presentes de Natal. É uma empresa excelente.
+
+Oliver, [2026.12.24 21:17]
+Feliz Natal
+
+Luiza, [2026.12.24 21:18]
+Feliz Natal 🎄
+
+ira, [2026.12.24 21:18]
+[ Foto ]
+
+Aires, [2026.12.24 21:19]
+Hoje no almoço ajudei um novo membro a comprar o equipamento T5 ganhei 405 USDT de recompensa de recrutamento e ainda através do sorteio ganhei 20+200+500=720 num total de 1125 USDT de recompensa 😜
+
+edivana, [2026.12.24 21:20]
+feliz natal a todos
+
+Eduardo, [2026.12.24 21:21]
+[ Foto ]
+
+Eduardo, [2026.12.24 21:21]
+[ Foto ]
+
+Guilherme, [2026.12.24 21:21]
+Recompensa de loja parceira recebida com sucesso obrigado Theodore
+
+Guilherme, [2026.12.24 21:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/55f1b7417e9deb5f86cfa7b9a679020310be20fdfe0dc3c105f32c3a76d7ddc6.png)
+[Contexto 2](../../assets/originals/84d2c659d940411168399e029cabacc226eefc8462b331012c57308363df04ae.png)
+[Contexto 3](../../assets/originals/22a31f6f824f07d165c912dc320e3e08bdf6452c55ecdf4e35886bbe51829fff.png)
+[Contexto 4](../../assets/originals/8174f10e1b32308560690335cb6299471807b12520699d73f4962e381d886e1e.png)
+[Contexto 5](../../assets/originals/12bdcf15d9afdce85ad0c35b5db5389f7a6799ae1a62f88c3aa764661439104f.png)
+[Contexto 6](../../assets/originals/cc2a37d5fbc4a579af13d7ec33078a24ea1694861201c37b5dcf7d069f61b7e3.png)
+[Contexto 7](../../assets/originals/20bf822b982900ecb1b4a41227c553ddecaac5ed9fe0ebe624c4c6e58a38ce1c.png)
+[Contexto 8](../../assets/originals/0ba0bcd446e07fbcc5452598e8564b3c3ac18320ae90b1248109f48670f8c8a1.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/20404e88781add07d0a1556693ed4005096e298e93bbef2568bbc536b0b0a448.png)
+
+```text
+Francisco, [2026.12.24 21:10]
+feliz natal a todos
+
+cristina, [2026.12.24 21:12]
+Feliz natal a toda equipa e  sus familias
+
+juliana, [2026.12.24 21:12]
+feliz Natal  pr todos
+
+Samuel A. Silva, [2026.12.24 21:12]
+Feliz Natal e próspero Ano Novo a todos vocês
+
+Marlon Domingues, [2026.12.24 21:14]
+obrigado S.A.J
+
+Guilherme, [2026.12.24 21:14]
+feliz natal a todos
+
+Aires, [2026.12.24 21:14]
+[ Vídeo ]
+
+alan, [2026.12.24 21:15]
+feliz natal a todos companheiros timi
+
+Marlon Domingues, [2026.12.24 21:15]
+👍
+
+Marcio Souza, [2026.12.24 21:15]
+feliz natal
+
+Duda, [2026.12.24 21:15]
+feliz Natal
+
+Alexandre, [2026.12.24 21:16]
+boa noite
+
+Pedro Tomas, [2026.12.24 21:17]
+[ Foto ]
+
+ascaaa, [2026.12.24 21:17]
+[ Foto ]
+
+Alexandre, [2026.12.24 21:17]
+feliz natal
+
+ascaaa, [2026.12.24 21:17]
+Já comprei os presentes de Natal da TIMI para mim, para a minha família e para os meus amigos. Dentro de pouco tempo vou oferecer os presentes de Natal aos meus amigos e familiares. Obrigado à TIMI e ao gestor pelos presentes de Natal. É uma empresa excelente.
+
+Oliver, [2026.12.24 21:17]
+Feliz Natal
+
+Luiza, [2026.12.24 21:18]
+Feliz Natal 🎄
+
+ira, [2026.12.24 21:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ba0bcd446e07fbcc5452598e8564b3c3ac18320ae90b1248109f48670f8c8a1.png)
+[Contexto 2](../../assets/originals/5d4b195d618b85e88b367e4c6c3dff2794db6135700068c9cf1309e8f2d6f2a9.png)
+[Contexto 3](../../assets/originals/19dd134e4217ccb7cd4c4a3e9827f27240b1e8940eb56899b9f94eb5387ea2b6.png)
+[Contexto 4](../../assets/originals/c646651408e375f014a6269d84d8ac5d8ff56f9806359626f002388d67a4e550.png)
+[Contexto 5](../../assets/originals/906a806a924f6ad38af95a6b6afd59d1208a56f3eb3e1a62a0448a73930d8d1b.png)
+[Contexto 6](../../assets/originals/e6d7aebf3473c30c22f22c7777865de09d527a875afb8c1ad4544437125fb26e.png)
+[Contexto 7](../../assets/originals/c518cc51d5548492f2dc343ffc4008318590be180e783026acf328a3fbbed0df.png)
+[Contexto 8](../../assets/originals/20404e88781add07d0a1556693ed4005096e298e93bbef2568bbc536b0b0a448.png)
+
