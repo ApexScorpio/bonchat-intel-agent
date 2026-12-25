@@ -347,3 +347,154 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bd306525e1864e133131cc50d9567e5770344a2afbfbc2a6aac279862c8b2743.png)
 [Contexto 8](../../assets/originals/04a4eff2f74c8984efc04e3caf2283e71c3f4a1ac2e13e853fefae7904540735.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/e448cd37014809a7b1dbbcf5919c50d486fac27b6dae8c3549461218326cacb6.png)
+
+```text
+Sandra Filipa, [2026.12.24 11:39]
+Convidei um amigo a comprar o equipamento T4 e também ganhei 3 sorteios. Parceiros, desejem-me boa sorte!
+
+ana martins, [2026.12.24 11:39]
+[ Foto ]
+
+ana martins, [2026.12.24 11:40]
+Código só no dia 29 de dezembro! Até lá a empresa encontra-se de férias
+
+Sandra Filipa, [2026.12.24 11:42]
+[ Foto ]
+
+Brazuna, [2026.12.24 11:42]
+Feliz Natal
+
+Nuno Ferreira TIMI, [2026.12.24 11:42]
+Isto é uma total injustiça porque sempre foi dito feriados e fins de semana agora se forem a ver para quem tem equipamentos com elevado rendimento é um rombo valente
+
+Sandra Filipa, [2026.12.24 11:43]
+Sou a Sandra Filipa e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+Recebi 3 sorteios: 50 USDT, 100 USDT, 100 USDT
+Recompensas acumuladas de hoje: 445 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Paula Ferreira, [2026.12.24 11:44]
+Muito engraçados para arranjar mos parceiros a TIMI está trabalhar. Mas para nós dar o código está fechada
+
+Tati, [2026.12.24 11:46]
+[ Foto ]
+
+Laenamalaquias_oficial, [2026.12.24 11:47]
+[ Foto ]
+
+Veronica, [2026.12.24 11:47]
+Tamos de férias também não há reuniões?
+
+bruno silva, [2026.12.24 11:49]
+Olá bom dia
+
+Diogo, [2026.12.24 11:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/04a4eff2f74c8984efc04e3caf2283e71c3f4a1ac2e13e853fefae7904540735.png)
+[Contexto 2](../../assets/originals/096cd4af2985f22f8b280c2fa9c466ec84f99ceb8cf66dba706a8ff43d0ea7da.png)
+[Contexto 3](../../assets/originals/e3e56d58de3af1c5d835367cc98e5ed2cf06758fddfdc4dbc4ff8f547699c30a.png)
+[Contexto 4](../../assets/originals/c1762ab440e99d837c7869ab0be42fa62795c6eb449e1aeb7d94f0d566b9cc72.png)
+[Contexto 5](../../assets/originals/e4f36043f30bfd2afa12e3d3f4fa03e72f5d6e4d9b66db07420cca2bd6177244.png)
+[Contexto 6](../../assets/originals/403911f6419d1cb9a7619c8b8a8dfa0057d75d5e7b09cc82fb2e1089be33acf7.png)
+[Contexto 7](../../assets/originals/fb9989d400ee96d5187e25f98139d7dfbd4578809f9bbbca919a1f7cfd1c85e3.png)
+[Contexto 8](../../assets/originals/e448cd37014809a7b1dbbcf5919c50d486fac27b6dae8c3549461218326cacb6.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/922c325bcaf126ef889b4af470d26c09d0013bcde837d742c7ba16bd942b3e17.png)
+
+```text
+carla, [2026.12.24 11:36]
+[ Foto ]
+
+carla, [2026.12.24 11:36]
+[ Foto ]
+
+Sandra Filipa, [2026.12.24 11:36]
+[ Foto ]
+
+Fonseca, [2026.12.24 11:36]
+bom dia a todos amigos feliz natal para todos
+
+Fonseca, [2026.12.24 11:37]
+vocês já tem o código de hoje?
+
+Catarina, [2026.12.24 11:38]
+Feliz natal e boas festas 🎄
+
+Ncono, [2026.12.24 11:38]
+não nada hoje.
+
+Fatima Carvalho, [2026.12.24 11:38]
+[ Foto ]
+
+ana martins, [2026.12.24 11:38]
+A informação é nos fornecida pelo nosso Gestor. temos de receber e aceitar as ordens e informações dos nossos superiores
+
+Sandra Filipa, [2026.12.24 11:39]
+Convidei um amigo a comprar o equipamento T4 e também ganhei 3 sorteios. Parceiros, desejem-me boa sorte!
+
+ana martins, [2026.12.24 11:39]
+[ Foto ]
+
+ana martins, [2026.12.24 11:40]
+Código só no dia 29 de dezembro! Até lá a empresa encontra-se de férias
+
+Sandra Filipa, [2026.12.24 11:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e448cd37014809a7b1dbbcf5919c50d486fac27b6dae8c3549461218326cacb6.png)
+[Contexto 2](../../assets/originals/f5f4a2f12ae308ebd205a82dad88602ed367b0e675498b1b224baaacc2f47f7d.png)
+[Contexto 3](../../assets/originals/7f2de77cc668db4ade1fca5bf465a5b89de42d10f7e4d0f4b3e376f06682224b.png)
+[Contexto 4](../../assets/originals/c001da08cc76b0dbd47a82b967bbd5a5ef7d51d6da9586dbe4d9364d763ad8a5.png)
+[Contexto 5](../../assets/originals/152f6fa90a6c966ec4aa8f10ed49f52a58e7fe94809f14e5c4a19886364ba8bf.png)
+[Contexto 6](../../assets/originals/eeb4e62eddf136b7625f24a25d0dd3c452cc65185eb3ba020650ef606649504b.png)
+[Contexto 7](../../assets/originals/9e0dfd2fc78782b39260daa354505899ab3725de648840ba833cfda1952aecc2.png)
+[Contexto 8](../../assets/originals/922c325bcaf126ef889b4af470d26c09d0013bcde837d742c7ba16bd942b3e17.png)
+
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/2b73861bdf25d5f49cb920fc996e13e3d13680cdc4754db60b16b2f97de6c980.png)
+
+```text
+carla, [2026.12.24 11:36]
+[ Foto ]
+
+carla, [2026.12.24 11:36]
+[ Foto ]
+
+carla, [2026.12.24 11:36]
+[ Foto ]
+
+carla, [2026.12.24 11:36]
+[ Foto ]
+
+carla, [2026.12.24 11:36]
+[ Foto ]
+
+Sandra Filipa, [2026.12.24 11:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/922c325bcaf126ef889b4af470d26c09d0013bcde837d742c7ba16bd942b3e17.png)
+[Contexto 2](../../assets/originals/a64af06e74b027cbf5b26fc7a3a0c4104f2f89211515d92cb5aa8e8b9f47705b.png)
+[Contexto 3](../../assets/originals/ed73a7780ae236bb321daa227e917d502df7da43b3c94e7cd2566e908edc3f40.png)
+[Contexto 4](../../assets/originals/d02007ee9bbba37d98c2ba324ed0e85a84206c7b65781aa19db43b151f6fbc8a.png)
+[Contexto 5](../../assets/originals/5f72e9cbbe7d0bf4200b2cdc1a4b4a2f1f4435964d19ab4f240579a16b10ff6b.png)
+[Contexto 6](../../assets/originals/a84e1c8f796555d4229edaeebab8fafbf153d30e66a231ab201bb9ab97761718.png)
+[Contexto 7](../../assets/originals/ea6bf3e8c8863bda3f0136f417b6acd242344d6be053d562a201ae977ffaf551.png)
+[Contexto 8](../../assets/originals/2b73861bdf25d5f49cb920fc996e13e3d13680cdc4754db60b16b2f97de6c980.png)
+
