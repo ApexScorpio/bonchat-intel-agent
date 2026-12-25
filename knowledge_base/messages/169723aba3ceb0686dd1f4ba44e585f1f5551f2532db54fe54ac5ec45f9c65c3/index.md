@@ -7010,3 +7010,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7122df630c245e1db19722ef250b3b617129cf0a13e1d91c8abe0f8208b6abc0.png)
 [Contexto 8](../../assets/originals/f4b513d674d33f507f168d29f457e86df08032dd2c7079fbf50aa67cb3e0ccc4.png)
 
+## Bloco 127
+
+[Imagem de contexto](../../assets/originals/1ad0857e8830147c4e08128fdb4caf8f0321a00e91aa4511b4a28ed05c7b4e74.png)
+
+```text
+TIMI, [2026.12.24 13:27]
+[ Foto ]
+
+TIMI, [2026.12.24 13:27]
+🎄 Nesta época festiva cheia de amor e bênçãos, a TIMI espera que cada parceiro possa levar uma surpresa aos amigos à sua volta.
+
+💐 Preparem antecipadamente a lista de amigos a quem pretendem oferecer presentes e contactem ativamente o vosso gestor para solicitar os custos do presente de Natal.
+
+❤️ Façam de um pequeno presente uma ponte de amizade, para que mais amigos conheçam a TIMI e sintam o calor da grande família TIMI!
+
+Neydynha, [2026.12.24 13:27]
+Olá! Feliz Natal
+
+Ana, [2026.12.24 13:28]
+Já comprei o presente de Natal
+
+TIMI, [2026.12.24 13:29]
+[ Foto ]
+
+TIMI, [2026.12.24 13:29]
+[ Foto ]
+
+TIMI, [2026.12.24 13:29]
+[ Foto ]
+
+TIMI, [2026.12.24 13:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd45fbc86c9b1e4119785ddf77e854531ebfa63d4b0902ac4a142dd0c5b75fab.png)
+[Contexto 2](../../assets/originals/010155a79830eab73d91705dd4727c12b2e5b1cadc3a65ef18be065e490f1da0.png)
+[Contexto 3](../../assets/originals/504550d22caa751c19d86e1338cc17b7141900c509d3e2139619936d60b791a5.png)
+[Contexto 4](../../assets/originals/6c67befd00931b3ebe294f5e64f1f197ebed3bc3b532c6e57dd6ea5c0ffa3354.png)
+[Contexto 5](../../assets/originals/099f84f6361ab934969f7178da6839335ad2bf0092e87e632f8acf87766edcac.png)
+[Contexto 6](../../assets/originals/5a77a6982639d957ce2d285c9623c3b2715515aac8cb8f440858d5ab5477e09d.png)
+[Contexto 7](../../assets/originals/29b2001e571e37c85f0588da54f8e429dbb07ca52c799b66f0f40e020fac9c8e.png)
+[Contexto 8](../../assets/originals/1ad0857e8830147c4e08128fdb4caf8f0321a00e91aa4511b4a28ed05c7b4e74.png)
+
+## Bloco 128
+
+[Imagem de contexto](../../assets/originals/ad895045e6e492d89c463d30f4a908ac160ffcee17299d63c6d1a2dde7eb7fed.png)
+
+```text
+TIMI, [2026.12.24 13:27]
+[ Foto ]
+
+TIMI, [2026.12.24 13:27]
+[ Foto ]
+
+TIMI, [2026.12.24 13:27]
+[ Foto ]
+
+TIMI, [2026.12.24 13:27]
+[ Foto ]
+
+TIMI, [2026.12.24 13:27]
+🎄 Nesta época festiva cheia de amor e bênçãos, a TIMI espera que cada parceiro possa levar uma surpresa aos amigos à sua volta.
+
+💐 Preparem antecipadamente a lista de amigos a quem pretendem oferecer presentes e contactem ativamente o vosso gestor para solicitar os custos do presente de Natal.
+
+❤️ Façam de um pequeno presente uma ponte de amizade, para que mais amigos conheçam a TIMI e sintam o calor da grande família TIMI!
+
+Neydynha, [2026.12.24 13:27]
+Olá! Feliz Natal
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f504dac6405e164027e73b00af25c17e4718ba7e84a1456b5c9fea53d44e2883.png)
+[Contexto 2](../../assets/originals/8fec9668573b61bd420b1c5d45bd411a0f1aa959d9edccafa5c5e29606ae5b3a.png)
+[Contexto 3](../../assets/originals/6cc4677d4d55be1380deb49d5b60320f740adc52184acaf339a2db8091c5e302.png)
+[Contexto 4](../../assets/originals/1a6218819907c7a44d90099af32c003c10f1524ec0bb28a90d27b499db114d0d.png)
+[Contexto 5](../../assets/originals/dde60e495a4f9b5c41da8d84f11d1c2cddca4fb5930062fd4f543d8cd9c28e2b.png)
+[Contexto 6](../../assets/originals/00832b687e1817ae5e1113c69a84fcc6d11268c94c7714b0dea56d0e63d3d28c.png)
+[Contexto 7](../../assets/originals/3d17e2ecfc8427869ca3a63606d1f12d77cd66f204dd36be3923a7a1bb3afd20.png)
+[Contexto 8](../../assets/originals/ad895045e6e492d89c463d30f4a908ac160ffcee17299d63c6d1a2dde7eb7fed.png)
+
