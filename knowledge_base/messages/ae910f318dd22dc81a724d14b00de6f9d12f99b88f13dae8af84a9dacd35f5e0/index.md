@@ -755,3 +755,136 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8578ea2adfdc2ece7ad257b6b1b70e7f980782a6fa084185a7eed8c966a02c5a.png)
 [Contexto 8](../../assets/originals/a11c514bf932c15716ab3b9d282ff5a8c1328d421e119ac800703feb6e6a64c8.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/8b0415ac20db9b18820543eb1ee9d534120531ec3ab029caa188a249851b799e.png)
+
+```text
+Fernando, [2026.12.24 14:47]
+[ Foto ]
+
+Fernando, [2026.12.24 14:47]
+[ Foto ]
+
+QUIMBERTO, [2026.12.24 14:48]
+[ Foto ]
+
+Eliana, [2026.12.24 15:15]
+[ Foto ]
+
+Eliana, [2026.12.24 15:15]
+seja-bem vinda ao grupo de Agentes
+
+Eliana, [2026.12.24 15:15]
+parabéns minha irmã vamos que vamos a melhor empresa chama-se Timi
+
+Sirlei Aparecida Silva, [2026.12.24 15:31]
+Hoje meu coração está cheio de gratidão!
+Entrei para a empresa TIMI de bicicleta partilhada e com isso ganhei a oportunidade de realizar um grande sonho.
+Agradeço a Deus em primeiro lugar, a Claudilene e ao Theodore da TIMI pela confiança e por abrir essa porta pra mim. Vocês não me deram só uma oportunidade de trabalho, me deram a chance de acreditar que sonhos se realizam quando a gente não desiste e corre atrás.
+Estou muito feliz e motivada! Que venha essa nova fase,com muito trabalho dedicação e amor, Obrigada TIMI ❤️. Feliz Natal a toda equipe da TIMI, que o espírito Natalino nos envolva nos aproximando mais das pessoas que amamos não só nesse momento, mas por toda nossa vida ❤️
+
+Eliana, [2026.12.24 15:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a11c514bf932c15716ab3b9d282ff5a8c1328d421e119ac800703feb6e6a64c8.png)
+[Contexto 2](../../assets/originals/948ed001942d3ec172bc3a919a10cf09e880657151b182536ab87fb5844c3c95.png)
+[Contexto 3](../../assets/originals/9bac3e2b6fc42173d014a1a1a725fa256a8eb2888facedc28766df4d2e348df7.png)
+[Contexto 4](../../assets/originals/06aa4b8d90477acac9ae098ea2d0bce291540a9d4cf2e53becf4872bc7987b9e.png)
+[Contexto 5](../../assets/originals/ccbb8a329f0e660f9c007ac3ae8bd266cfd5ff6ed7f42e678288562b5014f8e2.png)
+[Contexto 6](../../assets/originals/9d4f708c5a78165a776eef6adcd68ddbb57826a6b620b67be187f3ec0ac5077f.png)
+[Contexto 7](../../assets/originals/2d52270894d7bad15e44bd5483319fc9099222e2aa99f82353eb37aeda40305f.png)
+[Contexto 8](../../assets/originals/8b0415ac20db9b18820543eb1ee9d534120531ec3ab029caa188a249851b799e.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/98a703093ac5cb7fd8aaf20427ba9b423fc8a4d5a4b15a5ae748ee68d3496f47.png)
+
+```text
+svitlana, [2026.12.24 14:25]
+[ Foto ]
+
+svitlana, [2026.12.24 14:25]
+[ Foto ]
+
+svitlana, [2026.12.24 14:25]
+[ Foto ]
+
+Carlos Samuel de Sousa, [2026.12.24 14:26]
+🙏🙏🙏
+
+svitlana, [2026.12.24 14:26]
+[ Foto ]
+
+Fernando, [2026.12.24 14:47]
+Obrigado meu amigo! Um Santo e farto Natal pra vocês, forte abraço pra você e sua esposa.
+
+Fernando, [2026.12.24 14:47]
+[ Foto ]
+
+Fernando, [2026.12.24 14:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/baeacccc3ecbe9e79fd4650fd0f46045b25f49508340be2f949be12c7b845884.png)
+[Contexto 2](../../assets/originals/d8df0983ffaf39a167828182f5b063faeafeb03fa2164cabb1b5b2133fde7cb3.png)
+[Contexto 3](../../assets/originals/8cb2fb25ceb1386f2bd33eb6c217c7a9566b828424da46692c6ae33e1c2d3fdb.png)
+[Contexto 4](../../assets/originals/c5f3c484b2f7d07c33c9fd3c693e3388f601ad71880c301255e9f429eedcc156.png)
+[Contexto 5](../../assets/originals/8bc0ab0ec33e608e662e85461e858a142612b36b29c0b9f3605f8b55da24508e.png)
+[Contexto 6](../../assets/originals/d5b8942bb7ed6fc8441de8a81385d57e5b326a445a399165dfa6f3c961ea967e.png)
+[Contexto 7](../../assets/originals/5bf1fcbc9711adb8982fb3381ad754bf5e84a5c9882a099f47ec50d73974d25b.png)
+[Contexto 8](../../assets/originals/98a703093ac5cb7fd8aaf20427ba9b423fc8a4d5a4b15a5ae748ee68d3496f47.png)
+
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/1bbc493b9341c582a6dd90f186d3f23a953880e6e1a4d23b5f9094d4498dcfe7.png)
+
+```text
+Nuno Rebelo, [2026.12.24 13:55]
+[ Foto ]
+
+Amandinha, [2026.12.24 13:55]
+[ Foto ]
+
+Amandinha, [2026.12.24 13:55]
+Mais um recebimento, Gratidão Timi, Gestor Alexey, toda a equipa . Feliz Natal a todos 🌲❤️🙏😊
+
+Gelloliver, [2026.12.24 13:58]
+Olá a todos! Sou a Gerson.
+
+Consegui recrutar o meu terceiro membro e fui promovida a Júnior S Elite!
+
+Já recebi a recompensa de 150 USDT do Plano de Crescimento Júnior S Elite.
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e o prémio da equipa S Elite.
+
+💰 Valor total das recompensas: 314 USDT!
+
+Muito obrigada ao meu gerente Alexey! Vou continuar a dar o meu melhor e a liderar a equipa para crescermos juntos! 👏
+
+svitlana, [2026.12.24 14:25]
+[ Foto ]
+
+svitlana, [2026.12.24 14:25]
+[ Foto ]
+
+svitlana, [2026.12.24 14:25]
+[ Foto ]
+
+svitlana, [2026.12.24 14:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/98a703093ac5cb7fd8aaf20427ba9b423fc8a4d5a4b15a5ae748ee68d3496f47.png)
+[Contexto 2](../../assets/originals/d8e94fda156e368338127949485cc88285239e56845c161af54203532d001d5c.png)
+[Contexto 3](../../assets/originals/9dd2b90617d1109bd110dbf8c79f7e3e556bf86e4e1d2d4c13ea28d10846b7ac.png)
+[Contexto 4](../../assets/originals/5d6a831e7c44c05346486639ba2749cc0aade6d27ce9e0ba8e88d03b1525925b.png)
+[Contexto 5](../../assets/originals/d61b51404f45994008bf07512e9011e847bcc97f4be45644280cecd93c56ea69.png)
+[Contexto 6](../../assets/originals/c0f7300da834b12291d02e99a25f5c31aa4ba68ff63c84b83c0499b7a000d9ec.png)
+[Contexto 7](../../assets/originals/3325b6704f2c79b0e167aeeccc1c3012133a04e7473baf92f34243d9901a5b40.png)
+[Contexto 8](../../assets/originals/1bbc493b9341c582a6dd90f186d3f23a953880e6e1a4d23b5f9094d4498dcfe7.png)
+
