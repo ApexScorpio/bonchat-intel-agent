@@ -7425,3 +7425,212 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/347b086b29faba934cff225ccd87011297bd0e299262899934a4bf4370cb8708.png)
 [Contexto 8](../../assets/originals/d5652280e1c4c6345801698132b3063ed60187870c56322bf7f954f648a0fefb.png)
 
+## Bloco 137
+
+[Imagem de contexto](../../assets/originals/b71f071e83934b45e0cbacdbb9b80e8dfcf6a59386d03b89dfe6770094b6e8d9.png)
+
+```text
+MORETTO, [2026.12.24 13:15]
+Brigado TIMIII
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 13:15]
+0. 84 obrigada 👏🌺
+
+CardosoPT, [2026.12.24 13:15]
+Feliz natal
+
+Ramon sousa, [2026.12.24 13:15]
+0.27
+
+Alicia, [2026.12.24 13:15]
+Obrigada
+
+Salvador, [2026.12.24 13:16]
+[ Foto ]
+
+Braz, [2026.12.24 13:16]
+0.54
+obrigada
+
+Robenilza, [2026.12.24 13:16]
+Obrigada timi
+
+Rafaela Gonçalves, [2026.12.24 13:16]
+[ Foto ]
+
+Nicoly, [2026.12.24 13:16]
+[ Foto ]
+
+Nicoly, [2026.12.24 13:16]
+0.95
+
+Nicoly, [2026.12.24 13:16]
+uhuuul
+
+Nicoly, [2026.12.24 13:16]
+💚💚🚀
+
+ci, [2026.12.24 13:16]
+Boa tarde
+
+Inss de Obra, [2026.12.24 13:17]
+Código acabou em 1 minuto 😒
+
+Santos, [2026.12.24 13:17]
+0.11
+
+Azorianguy, [2026.12.24 13:17]
+esgotado
+
+Sylvinha, [2026.12.24 13:17]
+esgotado
+
+Jessica, [2026.12.24 13:17]
+O.26
+Obrigada TIMI
+Feliz Natal família TIMI
+
+nuñez, [2026.12.24 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d5652280e1c4c6345801698132b3063ed60187870c56322bf7f954f648a0fefb.png)
+[Contexto 2](../../assets/originals/db2f93695cce2fbea3b06ce8b9e459419fd9bc4edecf699829a993c4d3263547.png)
+[Contexto 3](../../assets/originals/e93139d740491c4f0a2db6eca8880ef40f95c4fbfca94c459edeaae0ba48da7a.png)
+[Contexto 4](../../assets/originals/76e14fff56607453969b2789ae90aac2f66da50ac7ad0b2d0b650a3d884e05a2.png)
+[Contexto 5](../../assets/originals/4069f49368817effd7ab5510dd4c1de8fc95fc678b92aeeff6c51543ee59754d.png)
+[Contexto 6](../../assets/originals/e39e72230fd3dd8291199a2cb112f0ae570e4cbe49414810568bf662fcc70e92.png)
+[Contexto 7](../../assets/originals/4ea5589d53e7e8530f4f2c181345c25d5e81873f1cd3436eb28b375cf9aa0680.png)
+[Contexto 8](../../assets/originals/b71f071e83934b45e0cbacdbb9b80e8dfcf6a59386d03b89dfe6770094b6e8d9.png)
+
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/c11c86f10f2f2b50db5808ec1c0df7a61cf3004d5e3e5b6e23e0c57b75e9c0d8.png)
+
+```text
+jociano lopes, [2026.12.24 13:14]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.24 13:15]
+1,04.
+obrigado TIMI. 
+feliz Natal a todos da família TIMI
+
+Gouveia, [2026.12.24 13:15]
+1,03
+
+santos, [2026.12.24 13:15]
+0.43
+
+Godinho, [2026.12.24 13:15]
+[ Foto ]
+
+ramonsampaio, [2026.12.24 13:15]
+946095
+
+ana, [2026.12.24 13:15]
+obrigado Timi
+
+CardosoPT, [2026.12.24 13:15]
+[ Foto ]
+
+LUZ, [2026.12.24 13:15]
+1.17
+
+CardosoPT, [2026.12.24 13:15]
+Obrigado Timi
+
+ekira, [2026.12.24 13:15]
+Obrigada
+
+MORETTO, [2026.12.24 13:15]
+Brigado TIMIII
+
+Gia ❤️🎶💚🎶❤️, [2026.12.24 13:15]
+0. 84 obrigada 👏🌺
+
+CardosoPT, [2026.12.24 13:15]
+Feliz natal
+
+Ramon sousa, [2026.12.24 13:15]
+0.27
+
+Alicia, [2026.12.24 13:15]
+Obrigada
+
+Salvador, [2026.12.24 13:16]
+[ Foto ]
+
+Braz, [2026.12.24 13:16]
+0.54
+obrigada
+
+Robenilza, [2026.12.24 13:16]
+Obrigada timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3d0b9a4c7c5350a1519c5a606270565f2f5fb7969b087c2fd9dc3cf60a9a1f3e.png)
+[Contexto 2](../../assets/originals/de08c7716ea42082bc3be3dcbe8d6d2500f2a3cda9f4f75d3a67c2a944e64355.png)
+[Contexto 3](../../assets/originals/fe0d909db76167b5cdfd20644a112fdc1da9583345b27c2e760b7c59e7839fce.png)
+[Contexto 4](../../assets/originals/71775f5e95a60f33d4710bda15c6bbe80cdea2d2fb2c4d8d8573e8eda224bc46.png)
+[Contexto 5](../../assets/originals/22d672b218b5c0ff8e60fa9c840c297e3be0a12549490078e9360db12925753c.png)
+[Contexto 6](../../assets/originals/0247bec8d1093a280256ab93a94343eac53c7015723bb64e088f49e70897b0c9.png)
+[Contexto 7](../../assets/originals/e5d9d2b31daa1f9f7165ab2deadaf3e7f28bd3da72ae490af7967d4aa5b6d3f3.png)
+[Contexto 8](../../assets/originals/c11c86f10f2f2b50db5808ec1c0df7a61cf3004d5e3e5b6e23e0c57b75e9c0d8.png)
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/6dc764f5004939ecbd8c758c8d5016f86223cec8331cfbeea0f6765a0f7cd173.png)
+
+```text
+Elena, [2026.12.24 13:14]
+[ Foto ]
+
+diego, [2026.12.24 13:14]
+[ Foto ]
+
+nunes, [2026.12.24 13:14]
+Obrigado Teodoro
+
+Elena, [2026.12.24 13:14]
+obrigada
+
+Mary B., [2026.12.24 13:14]
+1.01
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.24 13:14]
+iPhone 18
+
+diego, [2026.12.24 13:14]
+obrigado timi
+
+jociano lopes, [2026.12.24 13:14]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.24 13:15]
+1,04.
+obrigado TIMI. 
+feliz Natal a todos da família TIMI
+
+Gouveia, [2026.12.24 13:15]
+1,03
+
+santos, [2026.12.24 13:15]
+0.43
+
+Godinho, [2026.12.24 13:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c11c86f10f2f2b50db5808ec1c0df7a61cf3004d5e3e5b6e23e0c57b75e9c0d8.png)
+[Contexto 2](../../assets/originals/6e1fab87c5506bc6cd94fb7496a63607b4820b7654c10a7e3af202dd0edb22f5.png)
+[Contexto 3](../../assets/originals/13466b940a2dba2b7f9c30e8114f133ba5f7e4a681b58d16ac271c948a218cc7.png)
+[Contexto 4](../../assets/originals/e8eb710f8b62fbfc946c2c1f6e338a310154498644b643fba770f12922ea9edf.png)
+[Contexto 5](../../assets/originals/6ffc5e3f956d3ff524f1e235725ca516da27c77b68af34548c36a09900eb4123.png)
+[Contexto 6](../../assets/originals/224fa383c514ad8668407557206cb2f8fa2643cdaead30bf2442aea8d5d357d5.png)
+[Contexto 7](../../assets/originals/37d8257f8f137b7aeac7634218512718b4d59aa6ce672325b683e1b2b1c5584f.png)
+[Contexto 8](../../assets/originals/6dc764f5004939ecbd8c758c8d5016f86223cec8331cfbeea0f6765a0f7cd173.png)
+
