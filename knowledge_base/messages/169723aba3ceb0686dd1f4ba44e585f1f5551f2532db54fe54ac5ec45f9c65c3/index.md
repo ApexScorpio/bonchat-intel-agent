@@ -5894,3 +5894,172 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4d1d90ea391945d5eada3789bb4489f07cb990cf73267f40fdfeb3b694a37f7f.png)
 [Contexto 8](../../assets/originals/287c581cec49c2f16d61706afdb8af3e8afe76aa483943500c46c829dfa48f76.png)
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/cdfd0aabf9e0363855108bfb260e7782e8afcfe96f254c20041861d032d68549.png)
+
+```text
+joaquim moita, [2026.12.24 15:15]
+[ Foto ]
+
+Pedro Joveta, [2026.12.24 15:16]
+Feliz natal e boas festas
+
+Sofia Pinto, [2026.12.24 15:16]
+Olá onde vejo qual é a minha conta Timi? Ë uma referência? O N° telemóvel?
+
+Júlia Pires, [2026.12.24 15:16]
+[ Foto ]
+
+gege, [2026.12.24 15:18]
+[ Foto ]
+
+Júlia Pires, [2026.12.24 15:19]
+[ Foto ]
+
+TIMI, [2026.12.24 15:19]
+[ Vídeo ]
+
+TIMI, [2026.12.24 15:19]
+🎉🎉🎉A parceira Dulce, de Lisboa, organizou um jantar presencial de equipa e promoveu ativamente a TIMI.
+
+O jantar presencial não só fortalece os laços entre os membros e permite partilhar experiências, como também dá a mais amigos a oportunidade de conhecerem a TIMI cara a cara, esclarecerem dúvidas e criarem confiança.
+
+Esperamos que todos organizem ativamente atividades semelhantes, para unir a força da equipa através do intercâmbio e impulsionar em conjunto o desenvolvimento da equipa!
+
+Tiago Mariano, [2026.12.24 15:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/287c581cec49c2f16d61706afdb8af3e8afe76aa483943500c46c829dfa48f76.png)
+[Contexto 2](../../assets/originals/d40ff3082f2523d4d2c7452e78c0b9a125e9fc4cfbe1588513e4592ef6866338.png)
+[Contexto 3](../../assets/originals/b7a9c571fa2c5b5815b6b7cea333ec1caa22b7dfaf8a44347f38d2006248be27.png)
+[Contexto 4](../../assets/originals/f2ff52339f570180867eb0a6a6c54d72ee17cea1b8d7b64bfe8c19b218004ec8.png)
+[Contexto 5](../../assets/originals/5dcc19af53843b43c4c8dcf5d698bec5ad7e8077497739512af85b1337ecaa89.png)
+[Contexto 6](../../assets/originals/1c5fad96d67b1c4a58fe3da67796d457e64253c0d024d48788a7b5c5eea8766d.png)
+[Contexto 7](../../assets/originals/af55a8cc9b25a05a374bb755564ff834b761bfb4351cce4d713e880b7df23187.png)
+[Contexto 8](../../assets/originals/cdfd0aabf9e0363855108bfb260e7782e8afcfe96f254c20041861d032d68549.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/c2c12c044b85412f6bc85f66f4b00fd7ccb53dc43f14139ec08477fc12d98a6d.png)
+
+```text
+Paula Ferreira, [2026.12.24 15:07]
+[ Foto ]
+
+Mariovic, [2026.12.24 15:08]
+Mais um levantamento que chegou ontem à noite 😎
+
+Mariovic, [2026.12.24 15:08]
+[ Foto ]
+
+Gênero da Cruz, [2026.12.24 15:09]
+boa tarde feliz Natal
+
+Nicoly, [2026.12.24 15:09]
+[ Foto ]
+
+Nicoly, [2026.12.24 15:09]
+recompensa dos 10 USDT recebida, obrigada @james
+
+Alexandre, [2026.12.24 15:12]
+Parabéns recebeste um bom pagamento 👏🏻👏🏻
+
+Zaqueu, [2026.12.24 15:14]
+[ Arquivo : VID-20261224-WA0017.mp4 ]
+
+joaquim moita, [2026.12.24 15:15]
+[ Foto ]
+
+Pedro Joveta, [2026.12.24 15:16]
+Feliz natal e boas festas
+
+Sofia Pinto, [2026.12.24 15:16]
+Olá onde vejo qual é a minha conta Timi? Ë uma referência? O N° telemóvel?
+
+Júlia Pires, [2026.12.24 15:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b61096447f75f3df93f647b5fad664adf1c577b4b2a730409887d2fb8f22cbc0.png)
+[Contexto 2](../../assets/originals/0d3eb313501946bd1818881c0f6e45840acfe4be64726b830524e2628f2a4d78.png)
+[Contexto 3](../../assets/originals/bb94ef2076f7eeb14d40956ac2ad39634f8c3bf48954d0a3b73b25556f3ca78c.png)
+[Contexto 4](../../assets/originals/c4346e3d83eba58351c4e48a831acc00b756b01dd60226a65d1997c95baa86e7.png)
+[Contexto 5](../../assets/originals/0ab4541ecf3d7689e758eb543230d85899d22cefda2892838dad696681fe6a78.png)
+[Contexto 6](../../assets/originals/251dfdcf682a0639ef6e702adaec8926b1eb91a2e8e5d646dbd878de466e9b97.png)
+[Contexto 7](../../assets/originals/476f4a17fec1ec6dec90751e676d6bab6f0e0ca65e4d70f90007dd89bcd17e46.png)
+[Contexto 8](../../assets/originals/c2c12c044b85412f6bc85f66f4b00fd7ccb53dc43f14139ec08477fc12d98a6d.png)
+
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/5066d0e04f07815b7fc900be6780fe8f478188620b26dc61611e4d8a9b721b29.png)
+
+```text
+TIMI, [2026.12.24 14:52]
+🎄 O Natal é um momento maravilhoso para partilhar alegria e transmitir calor.
+
+🎁 Espero que cada parceiro contacte ativamente o seu gestor para se informar sobre o pedido dos custos do presente de Natal, e prepare uma surpresa festiva especial para os amigos à sua volta.
+
+❤️ Vamos transmitir o cuidado da TIMI a mais pessoas, para que este Natal seja cheio de amor e calor!
+
+Maria, [2026.12.24 14:55]
+Sou a Maria e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 30 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 475 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+João silva, [2026.12.24 14:58]
+boa tarde
+
+TIMI, [2026.12.24 15:01]
+[ Foto ]
+
+TIMI, [2026.12.24 15:01]
+Bem-vindos todas as noites às 19:30 para se juntarem a nós e explorarem juntos mais conteúdos interessantes sobre a TIMI! Na minha sala de transmissão ao vivo, podem não só aprender técnicas para aumentar os rendimentos, como também ficar a par de todas as novidades da TIMI.
+
+📌 Horário da transmissão ao vivo: 24 de dezembro de 2026 (quinta-feira) 19:30 - 20:30
+
+Link da transmissão ao vivo: https://www.youtube.com/live/wqGHJGIPhd0?is=x8r2nQydizGOIgjq
+
+Link da página principal: https://www.youtube.com/@timisharinginstrucoes
+
+Sara Moreira, [2026.12.24 15:01]
+boa tarde a todos 
+um feliz Natal para esta grande familia
+
+jessica, [2026.12.24 15:05]
+Boa tarde
+
+jessica, [2026.12.24 15:05]
+Feliz natal
+
+Liliana_Leal 🥰❤️, [2026.12.24 15:05]
+[ Vídeo ]
+
+Paula Ferreira, [2026.12.24 15:07]
+[ Foto ]
+
+Mariovic, [2026.12.24 15:08]
+Mais um levantamento que chegou ontem à noite 😎
+
+Mariovic, [2026.12.24 15:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c2c12c044b85412f6bc85f66f4b00fd7ccb53dc43f14139ec08477fc12d98a6d.png)
+[Contexto 2](../../assets/originals/bee004979621b78c44c07286072d221aea2e0400e5cd0315a813e51ef105e089.png)
+[Contexto 3](../../assets/originals/7e85df450fbc42b32d0450278aa534cc17e776620957861a3ff156f045ff3563.png)
+[Contexto 4](../../assets/originals/acc4a1ed7e2db6111c8b48949f55cbe1a946441a9349c91abe94098dda8fecc2.png)
+[Contexto 5](../../assets/originals/72beafcbb1d2487c020cc038f0d4341a21caff23636445531c91a1d74bbc9526.png)
+[Contexto 6](../../assets/originals/bdf0da8ed8437fd41dbe6fb61474807827060a885c00f90617c0d1250286e6eb.png)
+[Contexto 7](../../assets/originals/2f1a8cf1a5e792b1df07b7b46a8af7a1a48bcdb12500ffef8a1a9b9e14545d82.png)
+[Contexto 8](../../assets/originals/5066d0e04f07815b7fc900be6780fe8f478188620b26dc61611e4d8a9b721b29.png)
+
