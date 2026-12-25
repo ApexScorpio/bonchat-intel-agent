@@ -11215,3 +11215,147 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b703e10650841f71a614b2ed9acf7fcfc304ba5f908c6026d19256340cde8dff.png)
 [Contexto 8](../../assets/originals/5ff92af5f3deeed685cc382ba5c6a9995f8f9737f376ba8df523ea43fa6c8490.png)
 
+## Bloco 194
+
+[Imagem de contexto](../../assets/originals/5cce6ebf3d2c029b015ec8351713994107f03bc1bfa237242931cc6748e03975.png)
+
+```text
+Quibela, [2026.12.24 11:04]
+[ Foto ]
+
+Infinity, [2026.12.24 11:05]
+Gente linda
+Hoje não vai vai ter código, vejam o aviso sff
+
+Fernanda, [2026.12.24 11:05]
+ate ao dia 28 não à codigo
+
+Carlosh3, [2026.12.24 11:05]
+hoje era pra ter sim ,
+
+Junior, [2026.12.24 11:05]
+[ Foto ]
+
+Andrea Bispo, [2026.12.24 11:05]
+[ Foto ]
+
+Neves, [2026.12.24 11:06]
+[ Foto ]
+
+Neves, [2026.12.24 11:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5ff92af5f3deeed685cc382ba5c6a9995f8f9737f376ba8df523ea43fa6c8490.png)
+[Contexto 2](../../assets/originals/4323edba0ea587661f6419fea69e7404fea0e7b01b37956003406762122b79ee.png)
+[Contexto 3](../../assets/originals/89a64a21b1807acb32d850e537cee986bd8c6bbf1a19179343244b4a37fa64d2.png)
+[Contexto 4](../../assets/originals/ec65a2180ab87bb11dcdc8259adce6dd0950acfe0c57eef69ec4d616c3025777.png)
+[Contexto 5](../../assets/originals/3c07197fe864bad2761e5b218a99a67f09deec852492fe739336d5d54c55e891.png)
+[Contexto 6](../../assets/originals/4f86d4e7e467af230efbb1c9d8ac19e234bd50bfe02c73614c58182bf7eefb93.png)
+[Contexto 7](../../assets/originals/85ebb1d085126efffc198e578dab6f839994940c0c8fac47ee707db21c988563.png)
+[Contexto 8](../../assets/originals/5cce6ebf3d2c029b015ec8351713994107f03bc1bfa237242931cc6748e03975.png)
+
+## Bloco 195
+
+[Imagem de contexto](../../assets/originals/4a696e854ac9d08a4729b2c5e806b13f1ad6fec558dc046592002ba91d9ed1ed.png)
+
+```text
+Infinity, [2026.12.24 11:04]
+[ Foto ]
+
+Infinity, [2026.12.24 11:04]
+Hoje não tem.
+
+Juvenil, [2026.12.24 11:04]
+ainda não mandão pra bike girar
+
+Paulo Gabriel, [2026.12.24 11:04]
+Acho q é so as 11:15
+
+Andrea Bispo, [2026.12.24 11:04]
+[ Foto ]
+
+Max, [2026.12.24 11:04]
+não tem código
+as bicicletas voltam a pedalar terça feira
+
+Quibela, [2026.12.24 11:04]
+[ Foto ]
+
+Infinity, [2026.12.24 11:05]
+Gente linda
+Hoje não vai vai ter código, vejam o aviso sff
+
+Fernanda, [2026.12.24 11:05]
+ate ao dia 28 não à codigo
+
+Carlosh3, [2026.12.24 11:05]
+hoje era pra ter sim ,
+
+Junior, [2026.12.24 11:05]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6d5c24557b4c8d7f45b8f17a61020c76619a220c7acb53c4f26219cf11460d6.png)
+[Contexto 2](../../assets/originals/127951d8b915794790138aae841ddd661ad4523a31b59a5f702735ed3f274376.png)
+[Contexto 3](../../assets/originals/f577c7ca0d56d069cebfa3ef48c6a120b198d3ddb8aa8aec14a2101afd3d939e.png)
+[Contexto 4](../../assets/originals/2a057bb34285435bb9317a4bfa6d1e0a86be96c365ccdcfb71e694806152c717.png)
+[Contexto 5](../../assets/originals/c0265700b0fbbf7eebbb0e2e620d9cb9729cf63ba959f6f7b797fb9adec7ac41.png)
+[Contexto 6](../../assets/originals/34750188e3f39011434429d7f0a7960c7f083275d02fecd998f2a28c9a58b289.png)
+[Contexto 7](../../assets/originals/b5a435c5b85fdbde011f8fce99781c437993335b11fa44ca0cfcdfb41ba25c5d.png)
+[Contexto 8](../../assets/originals/4a696e854ac9d08a4729b2c5e806b13f1ad6fec558dc046592002ba91d9ed1ed.png)
+
+## Bloco 196
+
+[Imagem de contexto](../../assets/originals/4fe42847034e3d6dc962a5fa5979b281f567438e7a3a8fbc3f7db3d7f7e350a0.png)
+
+```text
+Rasaq, [2026.12.24 11:03]
+ola
+
+viana, [2026.12.24 11:03]
+Bom dia pra todos nós e feliz Natal
+
+joel, [2026.12.24 11:03]
+[ Foto ]
+
+priscila, [2026.12.24 11:03]
+Feliz Natal a todos
+
+JSFMY2020, [2026.12.24 11:03]
+Boas Festas
+
+taisa, [2026.12.24 11:03]
+[ Foto ]
+
+dania maia, [2026.12.24 11:03]
+Feliz natal pra todos
+
+Max, [2026.12.24 11:04]
+só terça feira
+
+Infinity, [2026.12.24 11:04]
+[ Foto ]
+
+Infinity, [2026.12.24 11:04]
+Hoje não tem.
+
+Juvenil, [2026.12.24 11:04]
+ainda não mandão pra bike girar
+
+Paulo Gabriel, [2026.12.24 11:04]
+Acho q é so as 11:15
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4a696e854ac9d08a4729b2c5e806b13f1ad6fec558dc046592002ba91d9ed1ed.png)
+[Contexto 2](../../assets/originals/08549f1803f65559bf28d7f893b9c026aadeab32c8c814934fca44c34c8d6b66.png)
+[Contexto 3](../../assets/originals/3c17fa4704aaad779a518499a462a3badcb03d22941d90655bbb387d040168ea.png)
+[Contexto 4](../../assets/originals/d19caa0ea0dffd5a37dbac1c28dbea5dc6719c1f4490fa1ae4f9d30a68b97d0b.png)
+[Contexto 5](../../assets/originals/c5428ca32d711fac9b91a69593d88509b5b2dfc8447507db76b9ab827d469b78.png)
+[Contexto 6](../../assets/originals/a4912be671ee7dd3a92a88c20261910d91fdb1bbea8852d1d47968dac5426c15.png)
+[Contexto 7](../../assets/originals/782e54f91e3469ff67d7715cde7cbb5288c29cb43a0d462ad12a6a3db2777b83.png)
+[Contexto 8](../../assets/originals/4fe42847034e3d6dc962a5fa5979b281f567438e7a3a8fbc3f7db3d7f7e350a0.png)
+
