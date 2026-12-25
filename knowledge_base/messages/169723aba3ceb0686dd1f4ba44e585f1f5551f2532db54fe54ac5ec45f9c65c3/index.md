@@ -2081,3 +2081,163 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9767642e5c88cf8a132101dab54e17b95b2e03cafc4c00065ba15a858b9bce1f.png)
 [Contexto 8](../../assets/originals/ceb765e833ad31dbb5e8b1d9180dbde38f90707096a6ca0c5d2fce3ff91f0103.png)
 
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/c8c1ab2f4971562b7988963667dd44aded2d2bc1caf810ce2e1f3fef4c75c087.png)
+
+```text
+Fabiano Maximinio, [2026.12.24 19:25]
+só dia 29
+
+Guiomar Paiva, [2026.12.24 19:26]
+[ Foto ]
+
+Pedro Tiago, [2026.12.24 19:27]
+Olá a todos! Sou o Tiago.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+
+Pedro Tiago, [2026.12.24 19:27]
+[ Foto ]
+
+Pedro Tiago, [2026.12.24 19:27]
+[ Foto ]
+
+rselingardi, [2026.12.24 19:31]
+o equipamento volta a rodar somente dia 29 mas engraçado é que estou sendo cobrado hoje sobre minha equipe não responder bonchat 😁
+
+Miguel, [2026.12.24 19:31]
+bom natal a todos
+
+Guiomar Paiva, [2026.12.24 19:31]
+[ Foto ]
+
+Guiomar Paiva, [2026.12.24 19:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ceb765e833ad31dbb5e8b1d9180dbde38f90707096a6ca0c5d2fce3ff91f0103.png)
+[Contexto 2](../../assets/originals/6e32ab535989fb86904738f8f79700914fd429249d28800b2e719fa1baedb623.png)
+[Contexto 3](../../assets/originals/092b12b6c018cc49020e4b9bf1cbc2957498e24f3d652076b1b19f227c48f1a5.png)
+[Contexto 4](../../assets/originals/5ab5337bae654e630d8e7f41b667378eebbe6a6ee4a0d396a7ec57005238a653.png)
+[Contexto 5](../../assets/originals/fe46a214a6d3d752b5ea1ba7a0287233b346d7a67f2a1a7bcf606f15b580c3e1.png)
+[Contexto 6](../../assets/originals/1b179da4e0cb79f05b0c19aa12a0a8aa7d99c39a936ccaaf552e5929626bba79.png)
+[Contexto 7](../../assets/originals/fc47a93864c834c3dfabb4c2f863805c2e4232943c3c93f18599bdd0b3e7cedc.png)
+[Contexto 8](../../assets/originals/a444a3cc86e7cc4118fdc29fbedbd0c5f3f39880672e51388349deb1b6d20786.png)
+[Contexto 9](../../assets/originals/c8c1ab2f4971562b7988963667dd44aded2d2bc1caf810ce2e1f3fef4c75c087.png)
+
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/288d68f22fa6765b51f64f1003461b104bf880e7b524965099f9bf52ac6111f8.png)
+
+```text
+TIMI, [2026.12.24 19:24]
+[ Foto ]
+
+TIMI, [2026.12.24 19:24]
+🎄 As coisas boas merecem ser partilhadas, e a alegria das festas deve ser vivida em conjunto com os amigos.
+
+🎁 Incentivamos todos a comunicar ativamente com o gestor para conhecer o processo de pedido dos custos do presente de Natal e preparar uma surpresa para os amigos à vossa volta.
+
+❤️ Para que mais pessoas conheçam a TIMI e sintam a sua cultura de companheirismo, e passem juntos um Natal acolhedor!
+
+Mário Coutinho, [2026.12.24 19:24]
+tem condico??
+
+Guiomar Paiva, [2026.12.24 19:24]
+[ Foto ]
+
+Mário Coutinho, [2026.12.24 19:25]
+pode me dizer
+
+Mário Coutinho, [2026.12.24 19:25]
+código
+
+Fabiano Maximinio, [2026.12.24 19:25]
+só dia 29
+
+Guiomar Paiva, [2026.12.24 19:26]
+[ Foto ]
+
+Pedro Tiago, [2026.12.24 19:27]
+Olá a todos! Sou o Tiago.
+
+Consegui recrutar o meu 5.º membro e alcancei o nível de Elite S!
+
+Já acumulei um total de 300 USDT em recompensas do Plano de Crescimento Elite S.
+
+🎁 Esta recompensa inclui as minhas comissões de recrutamento, os prémios de promoção de agentes e a recompensa da equipa Elite S.
+
+💰 **Total de recompensas recebidas: 438 USDT!**
+
+Agradeço ao meu gerente James Vick pelo apoio! Vou continuar a esforçar-me e a trabalhar para ajudar toda a equipa a crescer em conjunto! 👏
+
+Make the reward amounts clearer
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c8c1ab2f4971562b7988963667dd44aded2d2bc1caf810ce2e1f3fef4c75c087.png)
+[Contexto 2](../../assets/originals/6154f2b0f236e3c7550748ace3d7eaa06798697b1a30231b09bdf026976043ff.png)
+[Contexto 3](../../assets/originals/c5c724b27f3748c686eb0b166ea691e0247a448819868fd6e726ce9b7799f92a.png)
+[Contexto 4](../../assets/originals/733aa07166e8b0c79707cc207dc47748307ae786933f2f52f58389985e7b7887.png)
+[Contexto 5](../../assets/originals/aa0729a6384345c7c752fc4f8dee0a42ba59766ca3ee81f1611f4af8c0e986e1.png)
+[Contexto 6](../../assets/originals/b4418a9ff28a1f12b548185565935da47f0f78daf333c778b93db317d1ecd5d0.png)
+[Contexto 7](../../assets/originals/f86b044f72a7bf2c2e9561d14c8eb97e605f4d5b9736831cedc6f7657da448fb.png)
+[Contexto 8](../../assets/originals/288d68f22fa6765b51f64f1003461b104bf880e7b524965099f9bf52ac6111f8.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/e70e209b4ca83225773ea7696d93188f3e38e5e4541170146e909ca6ff733d94.png)
+
+```text
+Jorge Dias, [2026.12.24 19:20]
+hoje não há código, só volta a ter código terça-feira dia 29. a TIMI está de férias. 
+já foi anunciado
+
+gege, [2026.12.24 19:21]
+[ Foto ]
+
+Hugo Valério Assistente, [2026.12.24 19:21]
+[ Vídeo ]
+
+Jorge Dias, [2026.12.24 19:21]
+[ Foto ]
+
+Jorge Dias, [2026.12.24 19:22]
+Presentes de natal já prontos com esta imagem colada no embrulho.🎄🎁
+
+TIMI, [2026.12.24 19:24]
+[ Foto ]
+
+TIMI, [2026.12.24 19:24]
+🎄 As coisas boas merecem ser partilhadas, e a alegria das festas deve ser vivida em conjunto com os amigos.
+
+🎁 Incentivamos todos a comunicar ativamente com o gestor para conhecer o processo de pedido dos custos do presente de Natal e preparar uma surpresa para os amigos à vossa volta.
+
+❤️ Para que mais pessoas conheçam a TIMI e sintam a sua cultura de companheirismo, e passem juntos um Natal acolhedor!
+
+Mário Coutinho, [2026.12.24 19:24]
+tem condico??
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/463d4131da982f4d25e874502c5ca20fc47104214ff4702704f37a412cc6a8df.png)
+[Contexto 2](../../assets/originals/22b5feedb629aee967200d641522cbc1f45c3fe927561711715abe2b9a588039.png)
+[Contexto 3](../../assets/originals/b52830fe6cd03e9e7294862d0a59216ef5f6271275e0d06112ba574a6f256e50.png)
+[Contexto 4](../../assets/originals/8af53f620d1bb249cb7344d96296061c8a79265b9bf9843b5f5c164469671d77.png)
+[Contexto 5](../../assets/originals/578d2b8c41eefdc4e1af6d41537f7f07f1d5c214d929ab6c13ec7937cd87a965.png)
+[Contexto 6](../../assets/originals/f7651898e6a9c31a04da97d0d21f8f9f2920413260f67024ac67b4ec38d4589e.png)
+[Contexto 7](../../assets/originals/efa4d8fc4aeeb4d88025307ec380132a994d2efd7d1d12e18b2e73603de3e654.png)
+[Contexto 8](../../assets/originals/e70e209b4ca83225773ea7696d93188f3e38e5e4541170146e909ca6ff733d94.png)
+
