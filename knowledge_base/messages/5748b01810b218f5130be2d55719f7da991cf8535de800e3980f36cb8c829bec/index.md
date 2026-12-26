@@ -3155,3 +3155,138 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/908e51b7068c51cd7e8cbb1f0de4e07b0002ba32276c359dad9d1388066641a1.png)
 [Contexto 8](../../assets/originals/c2e7f388d9b1fd535d0b2ec3ceb92b435aac4b4e7cc6ca6a5b28b0ea54cffe69.png)
 
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/87f14f0fe8c4b86b60ca89e5bf73a7b826f2b46332d1ab82f956ed707cecab7d.png)
+
+```text
+sirlene, [2026.12.25 15:08]
+Eu gostaria de deixar aqui meu relato em relação a TIMI! eu conheci essa empresa através da minha comadre Arlete que hoje e agente nível 4. ela veio ao Brasil para apresentar essa empresa que a princípio fiquei receosa devido a tantas pirâmides aqui no Brasil.  mas ela me mostrou a índole da empresa TIMI,  me mostrou o empenho do nosso gestor ALEXEY em estar disposto a nos ajudar em tudo que  precisamos,  mostrou que a empresa não quer investidores e sim! pessoas que divulgem a sua marca! A TIMI está  me fazendo acreditar em um futuro melhor 🙏 e a Arlete está  me ensinando a apoiar uma equipe e como formala, e acabei entrando na equipa do esposo dela o Manoel que também tem  me ajudado muito,  então quero deixar minha gratidão a Arlete, Antônio,  meu gestor Alexey e a essa empresa maravilhosa que e a empresa das oportunidades,  então todos se dedique e vamos todos ajudar o nosso gestor ALEXEY a alcançar o tão esperado prêmio de melhor gestor 🏆💪🚀💎👏🏻👏🏻
+
+TIMI, [2026.12.25 15:09]
+[ Foto ]
+
+Lucas Passos, [2026.12.25 15:10]
+👏🏻👏🏻
+
+TIMI, [2026.12.25 15:10]
+🎁 Caros parceiros, vamos preparar uma surpresa de Natal especial para os amigos!
+
+❤️Que cada pessoa que receba a prenda sinta a alegria da época festiva!
+
+❤️ Transmitam o espírito de entreajuda e o calor da TIMI com um gesto de carinho!
+
+Sofia, [2026.12.25 15:10]
+[ Foto ]
+
+TIMI, [2026.12.25 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.25 15:14]
+📌📌📌Bom dia, parceiros da TIMI! As surpresas de fim de ano e de Natal estão a chegar aos poucos! O Fernando já encontrou várias caixas grandes de encomendas misteriosas na loja de Carnachil, e mais surpresas ainda estão a caminho! 🚚
+
+📦 O que estará escondido dentro das caixas? Que surpresas preparou desta vez a TIMI para todos?
+
+✨ Vamos manter a expectativa e ficar atentos às próximas revelações! As surpresas estão quase a chegar e não podem perder este momento!
+
+Jose Oliveira, [2026.12.25 15:19]
+Boa Tarde
+
+brunonettoo, [2026.12.25 15:21]
+[ Foto ]
+
+brunonettoo, [2026.12.25 15:21]
+Reembolso da minha ceia e dos mimos que comprei para presentear minha família, tudo isso só foi possível com a ajuda do meu gestor James, muito obrigado James e equipe time ❤️
+
+brunonettoo, [2026.12.25 15:21]
+Equipe timi
+
+Neydynha, [2026.12.25 15:21]
+[ Arquivo : file_000000007b78920e80ca6f58255e1788.png ]
+
+Neydynha, [2026.12.25 15:22]
+[ Arquivo : file_000000007b78920e80ca6f58255e1788.png ]
+
+PROSPERA, [2026.12.25 15:25]
+Bom dia pessoal!
+Passando para agradecer meu gestor James por proporcionar a minha família e aos meus amigos o
+Mimo de Natal.
+Ainda tenho vários a entregar hj , pois isso me ajuda a divulgar a TIME A MEU FAVOR, mais já tenho fotos lindas aqui.
+
+Sofia, [2026.12.25 15:25]
+[ Vídeo ]
+
+Sofia, [2026.12.25 15:26]
+Sou a Sofia e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, cupão de experiência de 3 dias do equipamento T7
+📈 Recompensas acumuladas de hoje: 495 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c2e7f388d9b1fd535d0b2ec3ceb92b435aac4b4e7cc6ca6a5b28b0ea54cffe69.png)
+[Contexto 2](../../assets/originals/e3ad3e6203ab8813dcba9b3977b24bf4bd93194a79ee9f694d64e5bf9c29fff5.png)
+[Contexto 3](../../assets/originals/43216ff97fc76957ad08ffd55fd43741923de747d08ec181b14cfbb4316460a5.png)
+[Contexto 4](../../assets/originals/cc303847a671401bee4018c26496d8f1697cf293b216cc5af2251e23183ac5f7.png)
+[Contexto 5](../../assets/originals/346c2a3f587510d8cd787b7376428107a349b7744073704f06d9c469db6a67f5.png)
+[Contexto 6](../../assets/originals/20f3cf1f03d620de756c32b8c72d530972293ebb362687ca3e58831da7f0fa9d.png)
+[Contexto 7](../../assets/originals/3cb534ab21e0dfbcf78227d501bf43e30a66dc41e7c638311edf30c35f80315b.png)
+[Contexto 8](../../assets/originals/87f14f0fe8c4b86b60ca89e5bf73a7b826f2b46332d1ab82f956ed707cecab7d.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/eaa76f94b77fc10e96d40d0b9b7b3c1a522813c65ddc5969be3fb86d36642d1d.png)
+
+```text
+bruna, [2026.12.25 15:00]
+[ Foto ]
+
+bruna, [2026.12.25 15:00]
+[ Foto ]
+
+bruna, [2026.12.25 15:00]
+obrigada a TIMi pela noite e jantar maravilho que proporcionou pra mim e minha família
+
+Flor, [2026.12.25 15:00]
+Também já preparei a minha família para comprar o produto TIMI MALL esta noite. 😊
+
+Albertino Costa, [2026.12.25 15:03]
+Boa tarde minha equipa,boas festas e felicidades a todos.
+
+bruna, [2026.12.25 15:05]
+feliz natal a todos da equipa
+
+Sofia, [2026.12.25 15:07]
+[ Foto ]
+
+sirlene, [2026.12.25 15:08]
+Eu gostaria de deixar aqui meu relato em relação a TIMI! eu conheci essa empresa através da minha comadre Arlete que hoje e agente nível 4. ela veio ao Brasil para apresentar essa empresa que a princípio fiquei receosa devido a tantas pirâmides aqui no Brasil.  mas ela me mostrou a índole da empresa TIMI,  me mostrou o empenho do nosso gestor ALEXEY em estar disposto a nos ajudar em tudo que  precisamos,  mostrou que a empresa não quer investidores e sim! pessoas que divulgem a sua marca! A TIMI está  me fazendo acreditar em um futuro melhor 🙏 e a Arlete está  me ensinando a apoiar uma equipe e como formala, e acabei entrando na equipa do esposo dela o Manoel que também tem  me ajudado muito,  então quero deixar minha gratidão a Arlete, Antônio,  meu gestor Alexey e a essa empresa maravilhosa que e a empresa das oportunidades,  então todos se dedique e vamos todos ajudar o nosso gestor ALEXEY a alcançar o tão esperado prêmio de melhor gestor 🏆💪🚀💎👏🏻👏🏻
+
+TIMI, [2026.12.25 15:09]
+[ Foto ]
+
+Lucas Passos, [2026.12.25 15:10]
+👏🏻👏🏻
+
+TIMI, [2026.12.25 15:10]
+🎁 Caros parceiros, vamos preparar uma surpresa de Natal especial para os amigos!
+
+❤️Que cada pessoa que receba a prenda sinta a alegria da época festiva!
+
+❤️ Transmitam o espírito de entreajuda e o calor da TIMI com um gesto de carinho!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/87f14f0fe8c4b86b60ca89e5bf73a7b826f2b46332d1ab82f956ed707cecab7d.png)
+[Contexto 2](../../assets/originals/6055f10d7f50523a2a7e7d2737e5c1c827e5610743cef80d74af7c111c36c054.png)
+[Contexto 3](../../assets/originals/c4f2706ccb288a0885640db4fb200397f4f8cc0db060bcf6bb69d5b435b394b2.png)
+[Contexto 4](../../assets/originals/bd268901bca18c5ef46972a6792d2b7a6b4428ddba2c70b275a37b9662d4a53a.png)
+[Contexto 5](../../assets/originals/7b5de61e613ba4bed13befc4882c2d173e902c09b08b5cdb42f67a29f3369a7d.png)
+[Contexto 6](../../assets/originals/5d2dc85b70bec15d514111798c0368bb339a1f0293a99fd712a78996203bf952.png)
+[Contexto 7](../../assets/originals/4b37aec0a46234b31bfb72d60831c07577cf6f6af698720b30c6eef9481b196c.png)
+[Contexto 8](../../assets/originals/eaa76f94b77fc10e96d40d0b9b7b3c1a522813c65ddc5969be3fb86d36642d1d.png)
+
