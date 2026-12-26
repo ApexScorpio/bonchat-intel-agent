@@ -3531,3 +3531,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/11c1110c81d492089d2dc56a40112d48948fc800f105de30323a620d94b661c0.png)
 [Contexto 8](../../assets/originals/ab1403b6f645b8bac12c314f22bdb235ba220b53a44cfd8318aca848b69f5087.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/e0ac923e8b9019f9360e1b381868beaef4e74630bdd905eaeb0051c7e35eadd8.png)
+
+```text
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.25 14:23]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.25 14:23]
+Olá a todos, venho compartilhar com a família TIMI, a foto acima que indica o almoço que tive com meus amigos, para a expansão da marca e Recrutamento de parceiros.
+.
+.
+Foi óptimo o almoço, e feliz por estar na TIMI.
+Desejo Feliz Natal a todos.
+
+jerissi, [2026.12.25 14:25]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.25 14:26]
+Como adquirir essas recompensas?
+
+jerissi, [2026.12.25 14:26]
+meu primeiro recrutamento T4, obrigada James,timi e meu agente Flávio Londrina pela parceria
+
+TIMI, [2026.12.25 14:28]
+[ Foto ]
+
+TIMI, [2026.12.25 14:28]
+🎁 O Natal não é apenas um dia para receber prendas, mas também um dia para partilhar amor!
+Vamos tomar a iniciativa de oferecer surpresas de Natal aos amigos próximos!
+❤️ Que a alegria passe de amigo para amigo e que o calor da TIMI acompanhe cada pessoa!
+
+silva, [2026.12.25 14:29]
+Bom natal cheio de saúde paz amor alegria 🎁🎁🍷🍾🥂
+
+Belmiro, [2026.12.25 14:29]
+🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e6b0dbf4534e547dfae27f1ba346650dad05c14d3d80a8792ccaf9e2f7849841.png)
+[Contexto 2](../../assets/originals/20ad1b41e0a0fb430e0152d01b5651730cf70dd051e1524062861621f12343af.png)
+[Contexto 3](../../assets/originals/55222813a20fcdf6bcdde49ad05c08e240691f9c2e95235711079a3dc180e84d.png)
+[Contexto 4](../../assets/originals/baa9d2a3a21dd7d345005a60dade92233da7ddce1a4a52418e6886a1e8d19792.png)
+[Contexto 5](../../assets/originals/4ebfcbfdce935a01cade3c67111766559792109bb0da75c6dacf9c54807e8e38.png)
+[Contexto 6](../../assets/originals/854edaf2da65dcf5a9a44276db324c1437a526b1d27f1e59a9200e4d51f27226.png)
+[Contexto 7](../../assets/originals/ff72a0fdbd21f2e4fb0e0bd8402e3e0deba3e61e195e0249712db341239595e5.png)
+[Contexto 8](../../assets/originals/e0ac923e8b9019f9360e1b381868beaef4e74630bdd905eaeb0051c7e35eadd8.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/e1837f3343341e236d02c310c91d658c8175cf828be137ae0b373ff5b7a68084.png)
+
+```text
+Gabriel, [2026.12.25 14:15]
+[ Foto ]
+
+Margarida, [2026.12.25 14:21]
+[ Foto ]
+
+Margarida, [2026.12.25 14:22]
+[ Foto ]
+
+Margarida, [2026.12.25 14:22]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.25 14:23]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.25 14:23]
+Olá a todos, venho compartilhar com a família TIMI, a foto acima que indica o almoço que tive com meus amigos, para a expansão da marca e Recrutamento de parceiros.
+.
+.
+Foi óptimo o almoço, e feliz por estar na TIMI.
+Desejo Feliz Natal a todos.
+
+jerissi, [2026.12.25 14:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/989d995a2b816e8618fd8da7096a454fe4153e9297bd66411da0f7faa0e7e27e.png)
+[Contexto 2](../../assets/originals/215f64789c812aa7adf9bab1be8c479df0bf8f0faeb7ae3be533d50fe1d919e5.png)
+[Contexto 3](../../assets/originals/f7800501eaf3113c5e0c79f37adcdf6ec39d41ea9071b320e401a98bd63e1266.png)
+[Contexto 4](../../assets/originals/985523dd2eac98dbcb6bc48e98ae67f844dcb8a2314f0a5b4a00e3cf2ac4d468.png)
+[Contexto 5](../../assets/originals/41ed93e0b3e2512649e08daa9f97004e671af43dee84654c90fb33626d4e0bb7.png)
+[Contexto 6](../../assets/originals/bf95f4865baf47dc304001ba71ac5e5e42a5f1382208c08b9cfb530ee8a29a6a.png)
+[Contexto 7](../../assets/originals/2e2978bf08eb2ddaeb5f77e649dd3a0c0ee7caa53d42381699f09a73703a74f7.png)
+[Contexto 8](../../assets/originals/e1837f3343341e236d02c310c91d658c8175cf828be137ae0b373ff5b7a68084.png)
+
