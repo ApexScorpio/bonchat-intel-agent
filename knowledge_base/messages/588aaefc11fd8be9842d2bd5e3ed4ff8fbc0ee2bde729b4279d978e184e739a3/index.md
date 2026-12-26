@@ -4497,3 +4497,81 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/673d86d535323c0d29755e5cea2e1f200c3f59c1900bee259a484363dfc67827.png)
 [Contexto 8](../../assets/originals/133c80e1c71a76ef538184071dc3c93d32533de7388850b1dc2626adc80e1936.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/2dc08ed4600d2bcc813a18b511776e1e00e2a8642f2a4bfdf60feffc4fc1b17c.png)
+
+```text
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+
+Victor Bravo, [2026.12.25 18:51]
+FELIZ NATAL. 🎁🎄
+
+Sara, [2026.12.25 18:53]
+[ Foto ]
+
+Sara, [2026.12.25 18:53]
+[ Foto ]
+
+TIMI, [2026.12.25 18:54]
+[ Foto ]
+
+TIMI, [2026.12.25 18:54]
+🎉 Uma equipa cheia de energia não existe sem a participação ativa de cada parceiro.
+
+🎁 Durante a época de Natal, esperamos que tomem a iniciativa de contactar os vossos gestores para se informarem sobre os pedidos de comparticipação de despesas com prendas e que participem ativamente nas atividades de partilha natalícia.
+
+❤️ Vamos agir de mãos dadas, levando alegria, carinho e espírito de entreajuda a mais pessoas!
+
+Manuel Duarte, [2026.12.25 18:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2142cbf3cb1a97025ee1be7355dee393dfa50de91b56e097d43a55877303f377.png)
+[Contexto 2](../../assets/originals/c6ad1085c52312d6bb173b6bca700c0bee2d7df02771954f621a69fed4702e6a.png)
+[Contexto 3](../../assets/originals/81b469fda65f96283495e95fbc591cc747c8b75b8bd2bfe00a0564739ef9fef6.png)
+[Contexto 4](../../assets/originals/bdabf58c586b44912344173e3b26c6379ba26604de331f49450af800e027eec1.png)
+[Contexto 5](../../assets/originals/364541dad0636ff1f23afc9515ba8e80bec3487194c60cfc0cd2da3923a0d06c.png)
+[Contexto 6](../../assets/originals/c5e7e1ee452876316675a7204ad4f47182a4fb1e6d587ac5ee791af7d320e049.png)
+[Contexto 7](../../assets/originals/6d82b15c93bf5478b0b7ffc664ed1da1bd002f4ea242a05db186df3cf7808cab.png)
+[Contexto 8](../../assets/originals/2dc08ed4600d2bcc813a18b511776e1e00e2a8642f2a4bfdf60feffc4fc1b17c.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/73254025d0d6546b86a28178dece2e4fdba8960a9e2944d7b566a124b22acf19.png)
+
+```text
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+
+Victor Bravo, [2026.12.25 18:51]
+FELIZ NATAL. 🎁🎄
+
+Sara, [2026.12.25 18:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea214d5fef00f0e7c19c9ebf1564328ac7b600a80df35029316d83f9344de50f.png)
+[Contexto 2](../../assets/originals/1d21fdedf002a1143dde5646e5e1cc5dc7a23a017366884019d0430048699540.png)
+[Contexto 3](../../assets/originals/06ef080047e7ae3b55ff6fa9c46531d02709eb6f4c1d1f1db4f04e71339e26a5.png)
+[Contexto 4](../../assets/originals/9ec5e84f71c09010044650957710d29655df29a7bc60e97e47b7ba22b0214eb0.png)
+[Contexto 5](../../assets/originals/4951b2e2f5538bb050c8cf99a06441d6a5aeb518536e134ae08f3befd57f2acc.png)
+[Contexto 6](../../assets/originals/11a41dc7903f17062deae4b52676232bcfc1136b8b0a26758aa51aef0eae9150.png)
+[Contexto 7](../../assets/originals/d704e3d2c1c7197ba71626116ea2b6dd1d461090a7dc4ae10ab96d62d1c5cd6e.png)
+[Contexto 8](../../assets/originals/73254025d0d6546b86a28178dece2e4fdba8960a9e2944d7b566a124b22acf19.png)
+
