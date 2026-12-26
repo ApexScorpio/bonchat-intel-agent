@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "scan_key": "0c70a39db65f7f9b5cbaba95894b27be8cffee25c1ea0701c87433f6799e5ae1",
+  "channel": "TIMI Mall",
+  "target_date": "2026-12-25",
+  "scan_since": "2026-12-25",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "traversal_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-26T00:21:39.138020",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura por lotes em curso",
+    "hashes": [],
+    "native_dates": [
+      "2026-12-25"
+    ],
+    "continuity_confirmed_pairs": 0,
+    "text_source": "bonchat_native_copy",
+    "acquisition_mode": "native_selection_batch_v1"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "14ad06003c1cfea98f103120755e54bf0c825dfdd7125a8eb1daad83051b964c",
+      "file": "blocks/14ad06003c1cfea98f103120755e54bf0c825dfdd7125a8eb1daad83051b964c.json",
+      "raw_sha256": "9eb66d1424d8d952d542e5a8049612b1ed578ad7184edd07dcf6249903d6e964",
+      "frame_hash": "e2953bcbde91b9a96abc30ef268fcc1bedbfded73ea27dd167c8ded9de65cc4c",
+      "context_frames": [
+        "e2953bcbde91b9a96abc30ef268fcc1bedbfded73ea27dd167c8ded9de65cc4c"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "e2953bcbde91b9a96abc30ef268fcc1bedbfded73ea27dd167c8ded9de65cc4c",
+      "original_sha256": "5fb5c23a903f68318022ec70d770fd984ac5cfee61c11a88c1d3bed28fa0801c",
+      "image": "knowledge_base/assets/originals/5fb5c23a903f68318022ec70d770fd984ac5cfee61c11a88c1d3bed28fa0801c.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "normal_message_copy_complete": false,
+  "complete_with_asset_exceptions": false
+}
