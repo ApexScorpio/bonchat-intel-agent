@@ -5106,3 +5106,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8af52b8c4e221993639dc73d7422f3bc1703a00ac80e2e25dc0951d0f0daa3a1.png)
 [Contexto 8](../../assets/originals/d3c2089b145a98bc1a08d8203616ce09cc838d853722bf0d061b99a01e7799dc.png)
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/1cfa982152948c8cf1bdfc96f9c2610e2be854dfd337e596965eab7227a87a21.png)
+
+```text
+Ferreira, [2026.12.25 18:32]
+[ Foto ]
+
+Ferreira, [2026.12.25 18:32]
+[ Foto ]
+
+Ferreira, [2026.12.25 18:32]
+[ Foto ]
+
+Ferreira, [2026.12.25 18:32]
+[ Foto ]
+
+TIMI, [2026.12.25 18:32]
+[ Foto ]
+
+TIMI, [2026.12.25 18:32]
+🎄 As coisas boas merecem ser partilhadas, e a alegria das festas deve ser vivida em conjunto com os amigos.
+
+🎁 Incentivamos todos a comunicar ativamente com o gestor para conhecer o processo de pedido dos custos do presente de Natal e preparar uma surpresa para os amigos à vossa volta.
+
+❤️ Para que mais pessoas conheçam a TIMI e sintam a sua cultura de companheirismo, e passem juntos um Natal acolhedor!
+
+Patrícia, [2026.12.25 18:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2ca22e85383d43b3226fa5c1f879d106ebb88fd1efc89b6cf10e2d6ce3da752f.png)
+[Contexto 2](../../assets/originals/e6e8ee1fcf78728edba199f7bc686242bf91b39846a0b7aa36a7a2c22af427ca.png)
+[Contexto 3](../../assets/originals/8bffe22d55804a57a728d1f1c2a7c860fa84a426f1da443297914f63c87917a8.png)
+[Contexto 4](../../assets/originals/4e49a5c90324fed5eeafd430b708f69ec298a00c6a571cc4c11edf6fd7c78991.png)
+[Contexto 5](../../assets/originals/c9c94eaafb062324f7cfa7d765f28a530d9fa69b62cf32e92d6c995a1b2eddde.png)
+[Contexto 6](../../assets/originals/cacc3d3f2bcca46f79aeecac630fa631ee316893460d37521691f5c4cd2bc394.png)
+[Contexto 7](../../assets/originals/55b6804797d486cdd9babb0bbe08443510a06fabdeab7dfe2ec46bbb344aec46.png)
+[Contexto 8](../../assets/originals/1cfa982152948c8cf1bdfc96f9c2610e2be854dfd337e596965eab7227a87a21.png)
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/9e573647406680405e9ad36ee7bd9653331fa8dc19ff390feeb6ffc7996e31f7.png)
+
+```text
+Martim, [2026.12.25 18:31]
+[ Foto ]
+
+Ferreira, [2026.12.25 18:32]
+[ Foto ]
+
+Ferreira, [2026.12.25 18:32]
+[ Foto ]
+
+Ferreira, [2026.12.25 18:32]
+[ Foto ]
+
+Ferreira, [2026.12.25 18:32]
+[ Foto ]
+
+Ferreira, [2026.12.25 18:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1cfa982152948c8cf1bdfc96f9c2610e2be854dfd337e596965eab7227a87a21.png)
+[Contexto 2](../../assets/originals/2142266b45ca81703bb45e808551128f0ee42440e0c1ff3edca74c931c13bced.png)
+[Contexto 3](../../assets/originals/7cd05b9aef8cfc2c6602c65b6a256e03a058d8a9d52859fe12ff1680d459a411.png)
+[Contexto 4](../../assets/originals/e634c1cae82525504acec3ad615643d23f2d559b0ac2d1c7500eb02493aa990c.png)
+[Contexto 5](../../assets/originals/2c77df66b84917b44715375c0f560138a140a8daa8bd7cc8ad66d023f11daf75.png)
+[Contexto 6](../../assets/originals/3cb5a8366547d409de034c5d5ccb69f41485839d642a5e106e471e9f6f42439c.png)
+[Contexto 7](../../assets/originals/d03eb66e90573c886a0fc9fa10cb1725c2fc3060d6a5b8c77ef7ada31e301b7a.png)
+[Contexto 8](../../assets/originals/9e573647406680405e9ad36ee7bd9653331fa8dc19ff390feeb6ffc7996e31f7.png)
+
