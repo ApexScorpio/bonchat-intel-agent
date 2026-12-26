@@ -687,3 +687,163 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/573da37618d50b3336f6455c9e00acbd36a55e1019e16f44b140e4765b26fdf1.png)
 [Contexto 8](../../assets/originals/8441ed7fa744e8c532ef034c1b2534168f01444faad80102e394c3c17702270d.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/bfe3f77f977a3ea9653ea447e86198bee3af91b6a83882779d68c156a318827d.png)
+
+```text
+ekira, [2026.12.25 16:16]
+Obrigada
+
+tinoco, [2026.12.25 16:16]
+Obrigada timi
+
+tinoco, [2026.12.25 16:16]
+[ Foto ]
+
+Jefferson, [2026.12.25 16:16]
+0.47.
+obrigado timi
+
+Alisson Medeiros, [2026.12.25 16:16]
+0.74
+
+nunes, [2026.12.25 16:16]
+Obrigado Teodoro
+
+Pedro Tiago, [2026.12.25 16:16]
+agradeço
+
+JosFer, [2026.12.25 16:16]
+obrigado
+
+Mar, [2026.12.25 16:16]
+1.18
+
+Roseli, [2026.12.25 16:16]
+0,76
+
+Cristian, [2026.12.25 16:16]
+obrigado pela recompensa!
+
+Dudinha, [2026.12.25 16:16]
+0,20 gratidão
+
+Mar, [2026.12.25 16:16]
+obrigada
+
+Di@n@ Ferreir@💖, [2026.12.25 16:16]
+ficou logo esgotado 😁
+
+Azorianguy, [2026.12.25 16:16]
+esgotado rapido
+
+Eduardo, [2026.12.25 16:16]
+0,36
+
+Carlos Leituga, [2026.12.25 16:16]
+1.15
+
+Duda, [2026.12.25 16:16]
+0.15 obrigada
+
+Ana, [2026.12.25 16:16]
+0.97 obrigado 🙏
+
+Agnalda, [2026.12.25 16:16]
+0,3 😢
+
+Telma, [2026.12.25 16:16]
+0,75
+
+Godinho, [2026.12.25 16:16]
+[ Foto ]
+
+Mungongo, [2026.12.25 16:16]
+Obrigada aaa
+
+Ludovino, [2026.12.25 16:17]
+Muito rápido
+
+Eduardo, [2026.12.25 16:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8441ed7fa744e8c532ef034c1b2534168f01444faad80102e394c3c17702270d.png)
+[Contexto 2](../../assets/originals/a5544a208b0eaa9ebf112e60f5533c91a853100ee302f7dcb92697c409e8628c.png)
+[Contexto 3](../../assets/originals/aad7f9c13a9438676287dbfee1636536835f172f404c6a6e2453d44bbf5532bc.png)
+[Contexto 4](../../assets/originals/a2f917df515b2ddc7179f4224c894e3249779fa62d5e880316fc59acfaf7e431.png)
+[Contexto 5](../../assets/originals/3aff15ab9f7452b2748dc4082fd7fa3ed0d5cab36efbfb6552ea695204b01957.png)
+[Contexto 6](../../assets/originals/d754a5c789feefc03467c25b73caeceaf07dc55df9489e7eaf67bb10e7f4599c.png)
+[Contexto 7](../../assets/originals/c18d23c7972a3f20c52e4d3702370a5c13572945c490d99fe0283431f2cadcdc.png)
+[Contexto 8](../../assets/originals/bfe3f77f977a3ea9653ea447e86198bee3af91b6a83882779d68c156a318827d.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/d19a701ff67039a6054af1309aacacbc4ba3c0735c1dd00fa4f4947dc275992b.png)
+
+```text
+nuñez, [2026.12.25 16:16]
+[ Foto ]
+
+Ana pimpão, [2026.12.25 16:16]
+[ Foto ]
+
+nuñez, [2026.12.25 16:16]
+Obrigada
+
+marcia, [2026.12.25 16:16]
+0.66
+
+Junior, [2026.12.25 16:16]
+obrigado 0.86
+
+Sergio Santos, [2026.12.25 16:16]
+Obrigado
+
+nunes, [2026.12.25 16:16]
+[ Foto ]
+
+Graciano, [2026.12.25 16:16]
+0.83
+
+Leticia, [2026.12.25 16:16]
+1,11 obrigado
+
+Cristian, [2026.12.25 16:16]
+Obrigado pela reunião!
+
+JosFer, [2026.12.25 16:16]
+0.95
+
+nunes, [2026.12.25 16:16]
+obrigado pela recompensa TIMI
+
+ekira, [2026.12.25 16:16]
+Obrigada
+
+tinoco, [2026.12.25 16:16]
+Obrigada timi
+
+tinoco, [2026.12.25 16:16]
+[ Foto ]
+
+Jefferson, [2026.12.25 16:16]
+0.47.
+obrigado timi
+
+Alisson Medeiros, [2026.12.25 16:16]
+0.74
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bfe3f77f977a3ea9653ea447e86198bee3af91b6a83882779d68c156a318827d.png)
+[Contexto 2](../../assets/originals/122e1540dcc152829c4f7261002df44079bd17ec09f057c5610ad69e55384aae.png)
+[Contexto 3](../../assets/originals/8f9e09a108b8475ec072bd5f7c26d021befc1064e6238559b242a925d87c506d.png)
+[Contexto 4](../../assets/originals/b8a314bd2c7258f9f47d922e11b74282b6a3223a98e9d885226e3a985c3eed50.png)
+[Contexto 5](../../assets/originals/a2f0861e3fc9bc3eb890d5a89b8da0ea81128fcefb4d5daa0f6d1ff8f451e115.png)
+[Contexto 6](../../assets/originals/fb414b1cc043c59db9afbf5bb3df0c51d6eb2b10f0c6b869f870c5039ccd7ffb.png)
+[Contexto 7](../../assets/originals/e5ddb7a3547e55ddb65cf5a6180516fdcbfb07ec19ccb19e8f8709731d9147e7.png)
+[Contexto 8](../../assets/originals/d19a701ff67039a6054af1309aacacbc4ba3c0735c1dd00fa4f4947dc275992b.png)
+
