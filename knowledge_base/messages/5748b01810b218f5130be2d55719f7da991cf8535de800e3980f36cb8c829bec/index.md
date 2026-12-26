@@ -1335,3 +1335,259 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/096ba08a8013d42668881ee439d18de9eaedd91a306f9b6900d189bd9626f84b.png)
 [Contexto 8](../../assets/originals/8a3ee244fede4be45217d1142597198a322774c2d1a186927ae3f2d1defd7493.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/77e9461ac202c3301895340fa81bcf1d55f889a58ad765f04d1ef14f7bc7ecdf.png)
+
+```text
+TIMI, [2026.12.25 16:13]
+[ Foto ]
+
+TIMI, [2026.12.25 16:13]
+📢 ESTÃO TODOS CONVIDADOS A PARTICIPAR DA NOSSA LIVE! 🚀
+
+Venham acompanhar, aprender, esclarecer dúvidas e ficar por dentro das novidades da TIMI!
+🎁 Participe e tenha também a possibilidade de ganhar bônus de resgate!
+📅 Segunda, quarta, sexta e sábado
+⏰ Às 16h05
+📺 Acesse nosso canal:
+https://youtube.com/@timiecomov?si=LmkaDVjAsMDr89NX
+💚 Contamos com a participação de todos! Compartilhe e convide seus parceiros!
+
+Jesus, [2026.12.25 16:14]
+ok
+
+Daisy, [2026.12.25 16:14]
+Ok
+
+Max, [2026.12.25 16:14]
+ok
+
+Jacyra Sebastião, [2026.12.25 16:14]
+Está bem
+
+Di@n@ Ferreir@💖, [2026.12.25 16:14]
+ok
+
+Jessica, [2026.12.25 16:14]
+Ok
+
+frances, [2026.12.25 16:14]
+grata
+
+Niacol, [2026.12.25 16:14]
+Ok
+
+Mirik, [2026.12.25 16:14]
+ok
+
+Francisco, [2026.12.25 16:14]
+ok
+
+Mily, [2026.12.25 16:14]
+Ok n
+
+Carlos Leituga, [2026.12.25 16:14]
+Okay
+
+Gabriel Freitas, [2026.12.25 16:14]
+ok
+
+João, [2026.12.25 16:14]
+ok
+
+Jean Farias, [2026.12.25 16:14]
+ok
+
+Nanda, [2026.12.25 16:14]
+Sim
+
+EDILSON AMORIM, [2026.12.25 16:14]
+ok
+
+Ricardo, [2026.12.25 16:14]
+ok
+
+E Neto, [2026.12.25 16:14]
+ok
+
+Sergio Santos, [2026.12.25 16:14]
+ok
+
+Eduardo, [2026.12.25 16:14]
+ok
+
+beto, [2026.12.25 16:14]
+Oi
+
+Luids, [2026.12.25 16:14]
+ok
+
+Carla Loth, [2026.12.25 16:14]
+ok
+
+figueira, [2026.12.25 16:14]
+[ Foto ]
+
+Lisa, [2026.12.25 16:14]
+Ok
+
+Marcelino, [2026.12.25 16:14]
+ok
+
+Silva, [2026.12.25 16:14]
+ok
+
+Nascimento, [2026.12.25 16:14]
+ok
+
+Karyn, [2026.12.25 16:14]
+ok
+
+Sara Santos, [2026.12.25 16:14]
+Ok
+
+Shina, [2026.12.25 16:14]
+ok
+
+lauri, [2026.12.25 16:14]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a3ee244fede4be45217d1142597198a322774c2d1a186927ae3f2d1defd7493.png)
+[Contexto 2](../../assets/originals/434eaebc3beef8e09413796d383e22b6d4fb1ea7e653c9fe88dcafb822b7505a.png)
+[Contexto 3](../../assets/originals/42da1e34c63f92b7f496078f82c13314b2aa6a4917b521251e9da662f9329fe6.png)
+[Contexto 4](../../assets/originals/b6d8fe07c718ffc92e5d3400c72233efb80e0c8e49619ec858c79d3ff68881d7.png)
+[Contexto 5](../../assets/originals/c752259f304c5a1d1897699f6141fb7178a40c75ea89a0d4969777c537573574.png)
+[Contexto 6](../../assets/originals/2a43f65a064c934481537c41600cef62e08d880b9f3a6960791b7c2464d4b3e7.png)
+[Contexto 7](../../assets/originals/c84856799fa7079598e6b8a7505d1bb0a95b0b3eec0373a2e5d8907640b493a6.png)
+[Contexto 8](../../assets/originals/77e9461ac202c3301895340fa81bcf1d55f889a58ad765f04d1ef14f7bc7ecdf.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/1276e1fc902f3f6ab95cc89b468e87973b68c3a7fac68286ecb01061c1d877f1.png)
+
+```text
+nuñez, [2026.12.25 16:12]
+tv
+
+ekira, [2026.12.25 16:12]
+USDT
+
+Omar, [2026.12.25 16:12]
+iPhone
+
+Silva, [2026.12.25 16:12]
+neste um telemóvel o meu está preso por fita cola kkk
+
+Rita, [2026.12.25 16:12]
+iPhone
+
+lauri, [2026.12.25 16:12]
+iPhone 18
+
+Karyn, [2026.12.25 16:12]
+usdt
+
+Max, [2026.12.25 16:12]
+dinheiro
+
+Filipe, [2026.12.25 16:12]
+experiência T8
+
+Genuino, [2026.12.25 16:12]
+lphone
+
+Gustavo Gomes, [2026.12.25 16:12]
+uma T5 e o que quero
+
+Mily, [2026.12.25 16:12]
+Experiência T 7
+
+Jean Farias, [2026.12.25 16:12]
+iphone 18
+
+machado, [2026.12.25 16:12]
+T7
+
+fahig, [2026.12.25 16:12]
+iPhone
+
+MarDa, [2026.12.25 16:12]
+iPhone
+
+armelys, [2026.12.25 16:12]
+T4
+
+Sergio Santos, [2026.12.25 16:12]
+Quero qualquer coisa.
+
+Leopoldino Matranga, [2026.12.25 16:12]
+T8
+
+José, [2026.12.25 16:12]
+T11
+
+Susana, [2026.12.25 16:12]
+t6
+
+Jessica, [2026.12.25 16:12]
+Subir de nível
+
+Davi, [2026.12.25 16:12]
+iPhone 18
+
+Alexandra Joaquim, [2026.12.25 16:12]
+T7
+
+TIMI, [2026.12.25 16:12]
+Por fim, gostaria de partilhar uma ideia com todos:
+Quando aderimos à TIMI, todos esperamos, através do nosso próprio esforço, melhorar a vida e criar mais oportunidades.
+
+TIMI, [2026.12.25 16:12]
+E o Natal é precisamente uma boa altura para partilhar. Podemos primeiro enviar aos amigos um voto de Boas Festas, para que conheçam a TIMI; se estiverem interessados, convidá-los depois a experimentar e conhecer melhor.
+
+TIMI, [2026.12.25 16:13]
+Ao mesmo tempo que partilhamos a alegria, damos também aos amigos a oportunidade de conhecer novos projetos e recompensas de atividades.
+
+TIMI, [2026.12.25 16:13]
+Esforçarmo-nos sozinhos é para nos tornarmos melhores; crescermos juntos enquanto grupo de parceiros é o que permite que mais pessoas partilhem oportunidades e alegria.
+
+TIMI, [2026.12.25 16:13]
+[ Foto ]
+
+TIMI, [2026.12.25 16:13]
+📢 ESTÃO TODOS CONVIDADOS A PARTICIPAR DA NOSSA LIVE! 🚀
+
+Venham acompanhar, aprender, esclarecer dúvidas e ficar por dentro das novidades da TIMI!
+🎁 Participe e tenha também a possibilidade de ganhar bônus de resgate!
+📅 Segunda, quarta, sexta e sábado
+⏰ Às 16h05
+📺 Acesse nosso canal:
+https://youtube.com/@timiecomov?si=LmkaDVjAsMDr89NX
+💚 Contamos com a participação de todos! Compartilhe e convide seus parceiros!
+
+Jesus, [2026.12.25 16:14]
+ok
+
+Daisy, [2026.12.25 16:14]
+Ok
+
+Max, [2026.12.25 16:14]
+ok
+
+Jacyra Sebastião, [2026.12.25 16:14]
+Está bem
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/77e9461ac202c3301895340fa81bcf1d55f889a58ad765f04d1ef14f7bc7ecdf.png)
+[Contexto 2](../../assets/originals/e6e368a0b25b4bea388d1805cd804f1095ed8dc862aaa13b0a063fdd9128c914.png)
+[Contexto 3](../../assets/originals/04fb00064a914bef3c91354bc523f1d6af9525fef64df39108e37426b01c3207.png)
+[Contexto 4](../../assets/originals/87640aa7eacde5b376e5ceeee123eef8c9e5b01dd93d44d2eefd41d7abff5907.png)
+[Contexto 5](../../assets/originals/cfe931741f3994bed7308084e87fcead220f18c984c751f72d3633e9820155d5.png)
+[Contexto 6](../../assets/originals/1b0e3ad5e2271170dd1872c7ff3676052b4fb04d2b20c847a46dff22be3a3461.png)
+[Contexto 7](../../assets/originals/eeddfd7310daa4ccdbfb41b084fd7c8483a9f4c5eb54e84d4dd77d497221ab2c.png)
+[Contexto 8](../../assets/originals/1276e1fc902f3f6ab95cc89b468e87973b68c3a7fac68286ecb01061c1d877f1.png)
+
