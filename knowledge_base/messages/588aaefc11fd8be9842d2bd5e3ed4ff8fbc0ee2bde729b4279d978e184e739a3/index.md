@@ -5878,3 +5878,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/029a3436e48002339de3e545370d24f93b64cf74815150a3f1c2bc4b8700f346.png)
 [Contexto 8](../../assets/originals/cb1d83c5efe8c487e26e940734ed9e3071a1d1c7a573b7986e823b454d936174.png)
 
+## Bloco 106
+
+[Imagem de contexto](../../assets/originals/9c5901f1f76bc56d0cc6b9d9b4eb617932ee4707f29a26b3bf5d5644c8b9a27a.png)
+
+```text
+Alis, [2026.12.25 16:19]
+[ Foto ]
+
+Alis, [2026.12.25 16:19]
+[ Foto ]
+
+Alis, [2026.12.25 16:19]
+[ Foto ]
+
+TIMI, [2026.12.25 16:26]
+[ Vídeo ]
+
+TIMI, [2026.12.25 16:26]
+🎉🎉Parabéns ao Pedro, membro da equipa do gestor James Vick, por ter ganho no sorteio da sorte: iPhone 18! 🎉
+
+Esta é realmente uma boa notícia! Participem ativamente no sorteio da sorte, quem sabe se o próximo sortudo não será você! 🎁✨
+
+TIMI, [2026.12.25 16:43]
+[ Foto ]
+
+TIMI, [2026.12.25 16:43]
+🎄 Um gesto de cuidado pode aquecer uma pessoa; uma partilha pode transmitir mais alegria.
+
+🎁 Os parceiros podem contactar proativamente os seus gestores para solicitar a comparticipação de despesas com prendas de Natal e partilhar a alegria festiva com os amigos próximos.
+
+❤️ Esperamos que o calor da TIMI não exista apenas dentro da equipa, mas que também chegue a mais amigos!
+
+Algarve, [2026.12.25 16:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/47a81e2d2a2fab8ecbb29103c117bd943d18fefa682e84b3e905137040db6012.png)
+[Contexto 2](../../assets/originals/1172396565ed959769d408a812567beedc3231b0e926061d498913d22ffdaab4.png)
+[Contexto 3](../../assets/originals/14562ab3ae7ef943b6b9b6182d8f3003cdfed7ba86abb2d90fa7251b65232f75.png)
+[Contexto 4](../../assets/originals/99a1454561f22119b73c1307059902806e4bf394ad488b27fd55d5fad9e6ef2a.png)
+[Contexto 5](../../assets/originals/c75be1090b10e747e0db74723ee78857c66211fce71654ee67558b7ab9cefb17.png)
+[Contexto 6](../../assets/originals/60323781a25e7853edfdd2ace34c4f2210c5fcf5dbaf2841fe7693c889021f43.png)
+[Contexto 7](../../assets/originals/8748750331714dbf93294c7b67069a3094a4594da6fa71d68cfd25b3ceb292cf.png)
+[Contexto 8](../../assets/originals/9c5901f1f76bc56d0cc6b9d9b4eb617932ee4707f29a26b3bf5d5644c8b9a27a.png)
+
+## Bloco 107
+
+[Imagem de contexto](../../assets/originals/0ed2c71d15481f3fbb419cb6bb7d9f89c263721e119dcbb9a54f4aaf669a8a20.png)
+
+```text
+Costa, [2026.12.25 16:12]
+[ Foto ]
+
+Alis, [2026.12.25 16:19]
+[ Foto ]
+
+Alis, [2026.12.25 16:19]
+[ Foto ]
+
+Alis, [2026.12.25 16:19]
+[ Foto ]
+
+Alis, [2026.12.25 16:19]
+[ Foto ]
+
+Alis, [2026.12.25 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9c5901f1f76bc56d0cc6b9d9b4eb617932ee4707f29a26b3bf5d5644c8b9a27a.png)
+[Contexto 2](../../assets/originals/c434b565325e58ebc485bd72f02f1e0498a68c6206de8107447437b2f15da7ac.png)
+[Contexto 3](../../assets/originals/80c72ed3b78969d0d3070648103150fd6f4970ef01567babf014eef2ff8dd35d.png)
+[Contexto 4](../../assets/originals/bb44fd989cac751352e160ebbfdc0e45e4a26ff4615da4b837bc87ca56e75ffd.png)
+[Contexto 5](../../assets/originals/f3d1e2ed4a3bc6d3981b45a7db76a458a46ee55e39eb9e5ba0ee8540376b7ce5.png)
+[Contexto 6](../../assets/originals/95adfeb0d2d608917ec89d61869c7d30a21d66e68bc2f15cd0b088087f2cfdbf.png)
+[Contexto 7](../../assets/originals/a59581bc1e88de3ec31a4b2041d8ede6b3a9ec9fdc9d5b8a75d69ff8b5e4cd2b.png)
+[Contexto 8](../../assets/originals/0ed2c71d15481f3fbb419cb6bb7d9f89c263721e119dcbb9a54f4aaf669a8a20.png)
+
