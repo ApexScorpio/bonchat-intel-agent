@@ -2989,3 +2989,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8c701b148b3fa0827928f8dc4f35612861a3365dccbb1fb362d9a0df797aad7a.png)
 [Contexto 8](../../assets/originals/28bc1c25a0bde1b0a50331ed19fe2b0823aec59eac6af751620f80e94a6d9284.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/aa9c0b1409cd08e669367ad3dc46362cce62cdc6b17563539376f92e848c2bd3.png)
+
+```text
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Vídeo ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Vídeo ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Vídeo ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Vídeo ]
+
+Lopez, [2026.12.25 15:27]
+[ Arquivo : IMG_7380-1.jpeg ]
+
+PROSPERA, [2026.12.25 15:27]
+Mais um parceiro!!
+Parabéns
+
+Iris, [2026.12.25 15:30]
+[ Foto ]
+
+Iris, [2026.12.25 15:30]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/28bc1c25a0bde1b0a50331ed19fe2b0823aec59eac6af751620f80e94a6d9284.png)
+[Contexto 2](../../assets/originals/15fb03e8eab8e40f5e17abdd564a812c2f74b88039d89045cd75dac80447f374.png)
+[Contexto 3](../../assets/originals/8324178d25beee55e4cf779a407327fc994589a6dab92249d62f727025a1b117.png)
+[Contexto 4](../../assets/originals/b4ed52559e0d4dfedc85a00d1838641e550e176ee6c36f43611bf6128eb0f02d.png)
+[Contexto 5](../../assets/originals/483bfef393130419af8e896c5173a371f9797ee360601390f57db978add08e42.png)
+[Contexto 6](../../assets/originals/f9d98f99326f1299abe337ba43675bed6ef97bc38dcbf3225cecc73e439fea9d.png)
+[Contexto 7](../../assets/originals/900b079664a206f9c47e4d6b6a560c3f297b8a244c429194b86095191741c21d.png)
+[Contexto 8](../../assets/originals/aa9c0b1409cd08e669367ad3dc46362cce62cdc6b17563539376f92e848c2bd3.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/1294bb5bea2143d8885a71dce396faf905e6aa2e76ece5c24c78e8683caa943c.png)
+
+```text
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/aa9c0b1409cd08e669367ad3dc46362cce62cdc6b17563539376f92e848c2bd3.png)
+[Contexto 2](../../assets/originals/a15f1b077ddaf1288ac81d3c93953cf0117e5404c2b4c3818f0b76b90c4695a6.png)
+[Contexto 3](../../assets/originals/61f51cda9b24fdb289634e3b048489836b78dd5d8c94f9693b42cfcfba83957d.png)
+[Contexto 4](../../assets/originals/440a7d7fbd21ffcba25feeb483b65cb608e8c0ab801f7d75a619bca36a446844.png)
+[Contexto 5](../../assets/originals/86686e0dcae458db79125d6e180a1edba63cd3bd0d286d913b1843f390115ac0.png)
+[Contexto 6](../../assets/originals/025f0096e4592ef8a8b1aaa7bbd06e6f3ca57fc7305ea6870f21d4a6096d6855.png)
+[Contexto 7](../../assets/originals/af020c5a3dd0d6188776c9cf559dc25b1c99b74c6d38455f6b139e4bc7b36add.png)
+[Contexto 8](../../assets/originals/1294bb5bea2143d8885a71dce396faf905e6aa2e76ece5c24c78e8683caa943c.png)
+
