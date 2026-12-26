@@ -4349,3 +4349,128 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c0e0d1ed3a9d58b889d61def85953aa7fdc963b6feefc31e5aa27ddaf400471f.png)
 [Contexto 8](../../assets/originals/a9100d8f22352a6bd954e18601dc82596ee54aad39e7d2bc437703436badf8ab.png)
 
+## Bloco 70
+
+[Imagem de contexto](../../assets/originals/a6d01aba7d5c478642f2766b59bde7295c3dba06b8a23ccade2eddb33f2c90db.png)
+
+```text
+Joyce, [2026.12.25 13:35]
+[ Vídeo ]
+
+Joyce, [2026.12.25 13:35]
+[ Vídeo ]
+
+alves, [2026.12.25 13:35]
+txiii 5 dias sem nada
+
+Ricardo, [2026.12.25 13:36]
+[ Foto ]
+
+soares, [2026.12.25 13:36]
+Bom dia família timi,
+Alguém me sabe dizer qual a taxa de levantamento da timi mall?
+
+Joyce, [2026.12.25 13:36]
+[ Foto ]
+
+Leandro, [2026.12.25 13:37]
+5%
+
+soares, [2026.12.25 13:37]
+Obrigada
+
+Telma, [2026.12.25 13:38]
+Se estiver se referindo ao código de ativação da bike, só só vai funcionar dia 29
+
+Joyce, [2026.12.25 13:38]
+Feliz natal a todos!🎄🧑🏾‍🎄
+
+Madalena, [2026.12.25 13:40]
+[ Foto ]
+
+Telma, [2026.12.25 13:40]
+Nem tanto. Temos os códigos da sorte para nos consolar😄💃🚀
+
+Telma, [2026.12.25 13:40]
+5%
+
+Madalena, [2026.12.25 13:41]
+Consegui convidar um amigo para se juntar à TIMI como parceiro TIMI. A recompensa da comissão de convite já está na minha conta TIMI. Vou ao sorteio.
+
+Joyce, [2026.12.25 13:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a9100d8f22352a6bd954e18601dc82596ee54aad39e7d2bc437703436badf8ab.png)
+[Contexto 2](../../assets/originals/ddd3a27c0884d883f9bf257052ddaefed06df29be172fc14f027e345acf48ca5.png)
+[Contexto 3](../../assets/originals/1ae61ee9253d97b9dbbb3017264a8220cdfce53c1458357261ad4d54e70532e8.png)
+[Contexto 4](../../assets/originals/39658a551e311fb612f2745bda13a7099c6bee294a6b059602d1c70ef755ac7a.png)
+[Contexto 5](../../assets/originals/6e28c5a9b45050e838d484d34d0c2ab4663860f9923a30a9986bade112fea0a9.png)
+[Contexto 6](../../assets/originals/023618b80c346c5a2f07029af977ea8e30a2309a27f66f7e20f98b6cff810e51.png)
+[Contexto 7](../../assets/originals/69a873bdc8c1598c0f3689daad78c3ceb23b89420ae077425ef4ebdabdcd156b.png)
+[Contexto 8](../../assets/originals/a6d01aba7d5c478642f2766b59bde7295c3dba06b8a23ccade2eddb33f2c90db.png)
+
+## Bloco 71
+
+[Imagem de contexto](../../assets/originals/63301065735622c5b409e22dd4ffec6f04344a4c3ab3ed16c8f3aa5a8e36eeac.png)
+
+```text
+TIMI, [2026.12.25 13:28]
+🚀🚀🚀O parceiro Nuno, da região do Porto, organizou com sucesso um jantar com mais de 15 participantes.
+
+Esperamos que todos possam também agir proativamente, começar por partilhar com os amigos que vos rodeiam e acumular experiência em cada intercâmbio, criando novas oportunidades de desenvolvimento! 👏
+
+tinoco, [2026.12.25 13:29]
+Sim
+
+FerMatos, [2026.12.25 13:32]
+[ Foto ]
+
+FerMatos, [2026.12.25 13:33]
+Feliz Natal para toda a família TIMI assim como vossas famílias 🎄💫🤗🤗
+
+alves, [2026.12.25 13:33]
+bom dia.  ontem e hoje não há código?
+
+bruno silva, [2026.12.25 13:33]
+Bom dia
+
+Micaela Meireles, [2026.12.25 13:33]
+Não
+
+gege, [2026.12.25 13:33]
+[ Foto ]
+
+Selma Paz, [2026.12.25 13:34]
+Código só  terça-feira dia 29
+
+alves, [2026.12.25 13:34]
+obrigado
+
+Junior, [2026.12.25 13:34]
+Feliz Natal a todos Da família Timi Que 2027 seja abençoada
+
+Joyce, [2026.12.25 13:35]
+[ Vídeo ]
+
+Joyce, [2026.12.25 13:35]
+[ Vídeo ]
+
+alves, [2026.12.25 13:35]
+txiii 5 dias sem nada
+
+Ricardo, [2026.12.25 13:36]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a6d01aba7d5c478642f2766b59bde7295c3dba06b8a23ccade2eddb33f2c90db.png)
+[Contexto 2](../../assets/originals/adac538b47d443e2f67bb0176d49a64c6022e6985995dc0cdcf65b369eb2c954.png)
+[Contexto 3](../../assets/originals/f06866e4a84face78b4a1f0c36d2159105100e4a61d2027348ea6e9fa6ead671.png)
+[Contexto 4](../../assets/originals/db837cc023e9255187321f4df0a73e4a40beb4690ec234e0eecb000f1eb13929.png)
+[Contexto 5](../../assets/originals/ab6189e732126bbccdc572a4a0bbf20973f4d9e7b7611308c7262ec6dd7a8920.png)
+[Contexto 6](../../assets/originals/385b40e9dccd185f76758b5ab4cbd9eaa185eee45f40232b8969c374dc840025.png)
+[Contexto 7](../../assets/originals/91e3e783648bae2e8e31dffebf010c8ed410329208dcaff3a8b4118920c0d336.png)
+[Contexto 8](../../assets/originals/63301065735622c5b409e22dd4ffec6f04344a4c3ab3ed16c8f3aa5a8e36eeac.png)
+
