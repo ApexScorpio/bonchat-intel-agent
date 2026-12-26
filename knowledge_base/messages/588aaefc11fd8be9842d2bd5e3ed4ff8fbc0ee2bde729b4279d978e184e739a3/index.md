@@ -592,3 +592,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3246aa55f562af303ff5003e48d8e1d4c1b20cb56a3468f72d6c5ecdf6198c6a.png)
 [Contexto 8](../../assets/originals/0e1fdfe7dd49e3e41845c41fd81c82929a3a6806d07c4a89f2aedef92ca426c7.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/eaaf9034f2f66584dd2f0ac4c896c4e43bb30825b822aaa3b093eea15db9ca24.png)
+
+```text
+Francisco, [2026.12.25 22:11]
+[ Foto ]
+
+Francisco, [2026.12.25 22:12]
+[ Foto ]
+
+Francisco, [2026.12.25 22:12]
+[ Foto ]
+
+Francisco, [2026.12.25 22:12]
+[ Foto ]
+
+Tiago, [2026.12.25 22:12]
+parabéns 👏
+
+Francisco, [2026.12.25 22:12]
+Hoje a entrega dos presentes correu muito bem.
+
+Theodore, [2026.12.25 22:12]
+Exactamente! E o nosso papel é aproveitar todas as ferramentas que nos são disponibilizadas! Cada um trabalha a sua maneira e nós não devemos se quer opinar! 
+O importante é atingirmos nossos objetivos e desenvolvermos as nossas equipas ninguém precisa criticar ou julgar ninguém!
+
+👍👍Esta frase está bem dita.
+
+Tiago, [2026.12.25 22:12]
+o sucesso de alguns não pode ser o fracasso de outros parabéns parceiros que tão buscando evoluir na empresa
+
+TIMI, [2026.12.25 22:13]
+[ Foto ]
+
+TIMI, [2026.12.25 22:13]
+🌹 Cada parceiro é um membro da equipa que merece ser valorizado.
+
+🎅 Nesta época festiva cheia de bênçãos, esperamos que todos contactem ativamente o gestor e solicitem os custos do presente de Natal, para oferecer aos amigos um presente caloroso.
+
+❤️ Vamos criar juntos um ambiente de equipa em que todos se preocupam uns com os outros e se apoiam mutuamente!
+
+carla, [2026.12.25 22:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/442c439ee5e4a871458eeb01b4a7f144b4ad21dd3921d1198657ac6aff09ac8a.png)
+[Contexto 2](../../assets/originals/9918e3b1c5979199de783b86769f67ed911b524e6198be72ff175dd60c860a69.png)
+[Contexto 3](../../assets/originals/682232afbbc4fea69724c22d92226730133a2681b78be4f22edaa99052047061.png)
+[Contexto 4](../../assets/originals/4b99c9c1033e4cdacc95afc9fa385950a2eb2f0c2621c064bf5eae4272237046.png)
+[Contexto 5](../../assets/originals/ac8d2e9a3200ff509f9a15c873caf91d9c592a761757d4cc08a4cb5198bd28da.png)
+[Contexto 6](../../assets/originals/2726ce9c650ca02edd2c9f76933b631b2e9750120ba460362b44efe8cef32040.png)
+[Contexto 7](../../assets/originals/293877e0def4ecde0a5415458336c29c3af13ec6f79a08af443cab9dbdb7840b.png)
+[Contexto 8](../../assets/originals/eaaf9034f2f66584dd2f0ac4c896c4e43bb30825b822aaa3b093eea15db9ca24.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/c718153f832188f07d9b3b0eb6c8d9d778c131c0d392240d45d8a07c2467097b.png)
+
+```text
+Duarte, [2026.12.25 22:09]
+Da última vez, na conversa comigo, o Theodore disse que muitos dos nossos parceiros já se juntaram à TIMI há muito tempo e até hoje não fizeram qualquer contribuição para a empresa; sinceramente não sei o que é que este tipo de pessoas faz todos os dias.
+
+Rui Santos, [2026.12.25 22:09]
+Leonor Leonor,  se conhecesse as pessoas,  veria que sao várias a defender,  e nem da mesma equipa somos, mas sim de várias equipas gerais do Theodore
+
+Martim, [2026.12.25 22:09]
+Diz-me lá o que é que trouxeste outra vez para a empresa e para a equipa, o que é que fizeste?
+
+Rhayssa, [2026.12.25 22:10]
+Exactamente! E o nosso papel é aproveitar todas as ferramentas que nos são disponibilizadas! Cada um trabalha a sua maneira e nós não devemos se quer opinar! 
+O importante é atingirmos nossos objetivos e desenvolvermos as nossas equipas ninguém precisa criticar ou julgar ninguém!
+
+Tiago, [2026.12.25 22:11]
+@Rhayssa parabéns 👏
+
+Sílvia Diogo, [2026.12.25 22:11]
+Vou reportar ao Theodore pois já passa das marcas.
+Eu como assistente já lhe pedi para continuar esta conversa no privado e você insiste em continuar a julgar e criticar os parceiros no grupo.
+
+Francisco, [2026.12.25 22:11]
+[ Foto ]
+
+Francisco, [2026.12.25 22:11]
+[ Foto ]
+
+Francisco, [2026.12.25 22:12]
+[ Foto ]
+
+Francisco, [2026.12.25 22:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/eaaf9034f2f66584dd2f0ac4c896c4e43bb30825b822aaa3b093eea15db9ca24.png)
+[Contexto 2](../../assets/originals/edb8b6573259d29d05ca5b537d85a7acc59a5cfd95a796d29a8861bb3e4d510a.png)
+[Contexto 3](../../assets/originals/8d9b87c3bc83e059129af734241f0883c6ed11c3c7883635704933009a14c77d.png)
+[Contexto 4](../../assets/originals/928d1a650f02634a37b02991f1f722b0c2a1cd362b35f84ce976cd0a1017da58.png)
+[Contexto 5](../../assets/originals/487ebdc0b690b451515a2394020b0cd99ec19fb1a4ea1ae153e9d91aa1b24c5a.png)
+[Contexto 6](../../assets/originals/5e892dd7c1f1b7608ad9be9fc1621ac7e2a26378877cca3fdfc19010f7062c0e.png)
+[Contexto 7](../../assets/originals/eceedfa975130aa2f33276eaf87b860bc50cabf98d9d5eca2587793e372fea6a.png)
+[Contexto 8](../../assets/originals/c718153f832188f07d9b3b0eb6c8d9d778c131c0d392240d45d8a07c2467097b.png)
+
