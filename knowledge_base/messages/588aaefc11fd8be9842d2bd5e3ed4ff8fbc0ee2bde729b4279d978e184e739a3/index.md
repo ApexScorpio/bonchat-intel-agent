@@ -1536,3 +1536,149 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7120269d99255da046ecfcae1992950640c3423e4897f24de1684e03d571b98b.png)
 [Contexto 8](../../assets/originals/0c33117ea796240b9b8e4ead4b87ff8d117a7717852f1745f3c3885d0bfd02b8.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/cdf9c3e043f475717a0e46fcce0a59d67a4d3ac85669e67f43086babba8ce37a.png)
+
+```text
+Duarte, [2026.12.25 21:26]
+Amanhã vou continuar a convidar os meus amigos para se registarem; em breve conseguirei tornar-me um agente.
+
+Faria, [2026.12.25 21:26]
+0.69
+
+Fernando, [2026.12.25 21:26]
+Esgotado? Brincadeira.
+
+Rui Santos, [2026.12.25 21:26]
+74 cêntimos
+
+Carlos Brandão, [2026.12.25 21:26]
+1,27
+
+Elizângela 0linda, [2026.12.25 21:26]
+esgotado
+
+Richar, [2026.12.25 21:26]
+🤪🤪
+
+Ivonice, [2026.12.25 21:27]
+esgotado 😔
+
+Daisy, [2026.12.25 21:27]
+[ Foto ]
+
+Marco, [2026.12.25 21:27]
+Feliz Natal para todos 🎄🎄🎁🎁
+
+Sílvia Diogo, [2026.12.25 21:27]
+parabéns 🎉
+
+agomedes, [2026.12.25 21:27]
+[ Foto ]
+
+Leonor, [2026.12.25 21:27]
+Vi que algumas pessoas ofereceram muitos presentes. Não sei se tiveram algum efeito — talvez tenham sido todos comidos por elas próprias😂
+
+agomedes, [2026.12.25 21:27]
+1.26 obrigado
+
+Regivaldo, [2026.12.25 21:27]
+0.81
+
+Denis Cabral, [2026.12.25 21:27]
+🤑🎉🥳🤑 👏👏
+
+Regivaldo, [2026.12.25 21:27]
+obg Theodore
+
+Margarida, [2026.12.25 21:27]
+feliz natal familia Timi 🎅💝
+
+Agnalda, [2026.12.25 21:27]
+mix
+
+Lucas, [2026.12.25 21:28]
+Feliz natal
+
+Patrícia, [2026.12.25 21:28]
+Haha, também acho o mesmo. Muita gente ofereceu imensos presentes e não teve efeito nenhum. Acho que devíamos tirar-lhes o dinheiro de volta. 😁😁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0c33117ea796240b9b8e4ead4b87ff8d117a7717852f1745f3c3885d0bfd02b8.png)
+[Contexto 2](../../assets/originals/ffb0f2ec28c2da3c56910f49bfecc8f93f5518a5d6d807a7d0b4966b3d35b480.png)
+[Contexto 3](../../assets/originals/b4c71160aae4606c691e400ca6067163e14686ba5bb4d8de0caa69e22f403f9d.png)
+[Contexto 4](../../assets/originals/9613ef10f9fd894615a7f60b8eed0ce0e6e7f7a9371bb2e4e085bfccae53207e.png)
+[Contexto 5](../../assets/originals/5f1333c55128505ad35d3c8c868d7685b820671ca633d8fcbc8f13a7ab8ea352.png)
+[Contexto 6](../../assets/originals/611802683dd43ab9056bb65e74e2ac428de1bba2f684ea14bc53fd794e44cbb9.png)
+[Contexto 7](../../assets/originals/e91d05d7991b8b8b427ad1c478925dece6f44033775b169b2b8a523878ab014a.png)
+[Contexto 8](../../assets/originals/cdf9c3e043f475717a0e46fcce0a59d67a4d3ac85669e67f43086babba8ce37a.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/3f78e16937e044d2a2b86a8f23e225a7a3728c16debb785890f706e8bd7560e2.png)
+
+```text
+hellen, [2026.12.25 21:26]
+[ Foto ]
+
+Laura, [2026.12.25 21:26]
+0,71
+
+Vide, [2026.12.25 21:26]
+[ Foto ]
+
+Sérgio Sofia, [2026.12.25 21:26]
+😘
+
+Martim, [2026.12.25 21:26]
+Hoje ainda vou oferecer cerca de 10 presentes aos meus vizinhos, a ver se os ajudo a registarem-se todos na TIMI para participarem na experiência de três dias do T4.
+
+Lilia, [2026.12.25 21:26]
+[ Foto ]
+
+Margarida, [2026.12.25 21:26]
+1.11 ☺️
+
+Patrícia, [2026.12.25 21:26]
+👍👍👍
+
+Irailde, [2026.12.25 21:26]
+foi igual um relâmpago e deu esgotado 😄
+
+Duarte, [2026.12.25 21:26]
+Amanhã vou continuar a convidar os meus amigos para se registarem; em breve conseguirei tornar-me um agente.
+
+Faria, [2026.12.25 21:26]
+0.69
+
+Fernando, [2026.12.25 21:26]
+Esgotado? Brincadeira.
+
+Rui Santos, [2026.12.25 21:26]
+74 cêntimos
+
+Carlos Brandão, [2026.12.25 21:26]
+1,27
+
+Elizângela 0linda, [2026.12.25 21:26]
+esgotado
+
+Richar, [2026.12.25 21:26]
+🤪🤪
+
+Ivonice, [2026.12.25 21:27]
+esgotado 😔
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cdf9c3e043f475717a0e46fcce0a59d67a4d3ac85669e67f43086babba8ce37a.png)
+[Contexto 2](../../assets/originals/7f8411e455b4908f6e093b70b28a0ecd858bde8b4c13384fdaf56bd03b55f89b.png)
+[Contexto 3](../../assets/originals/7aeb38bf54af353c514fdaade0d50ef65df30eb57b0f074b0df201b822872ab1.png)
+[Contexto 4](../../assets/originals/8d99f96beec82bae4a79c24e31e1462cb9a52e467afa63d0ef67c647c4046e0a.png)
+[Contexto 5](../../assets/originals/ba525414fefb59df4ee440518aff9317745f4370409e6672a054ad2391dc94d4.png)
+[Contexto 6](../../assets/originals/0f63a17807d1fc595ce58b1189870b9f88aebf547860cbcd7ff5c34e57f99787.png)
+[Contexto 7](../../assets/originals/46ea2ea3b8e80d25882e72b54e945a3dd268719eb24acce4f273177daa91ce58.png)
+[Contexto 8](../../assets/originals/3f78e16937e044d2a2b86a8f23e225a7a3728c16debb785890f706e8bd7560e2.png)
+
