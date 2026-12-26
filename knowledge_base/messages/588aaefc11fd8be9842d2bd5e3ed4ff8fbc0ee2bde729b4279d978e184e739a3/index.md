@@ -5260,3 +5260,77 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/32cd0a2b70757169dc7f582f08c278ae49a015864cf64e48804ce5f5d17d14ff.png)
 [Contexto 8](../../assets/originals/787ee3915bd4358e4007480a75d9d5f3c7d3eda2e5b3d7f772ab962e8f772c01.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/ff0092e40fcebd05610b53f6b9f5a48b789e14cee2acc2fb4d1f6aafd13c04e3.png)
+
+```text
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:18]
+Boa noite a todos.
+Um Feliz Natal a todos vós🎄🎄🎄
+Venho prestar agradecimento a empresa TIMI, ao nosso gestor Theodore por nos prestar auxílio e orientar nessa organização de prendas que a empresa disponibilizou para trazer um calor natalício aos nossos amigos e familiares !
+Muito obrigado 🫂🫂
+
+TIMI, [2026.12.25 18:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2a505134015b6db9efba9e48e9c89764ecc59dbccc91207e8314e1f047de99c5.png)
+[Contexto 2](../../assets/originals/d00484cbd92167e5472bef7a53b1613607c3ef250b2eefc09364101ea6df9c74.png)
+[Contexto 3](../../assets/originals/5e4f4efe9e14b6ffa19aab545a7c7545d2c44671a42de1bd3106a048ca011c09.png)
+[Contexto 4](../../assets/originals/f4b2f8ae82e85d15a037f1d8f5ee1e44b34daf45e87d75df31d8c7ee4052346e.png)
+[Contexto 5](../../assets/originals/b45eeb1076afa3f7e3210c33fa62c619231fac3a1c656b57df939e342dfeb174.png)
+[Contexto 6](../../assets/originals/1043e427183e282e780e15403dcc414a8c1f67e2ad90218ae2717757b59b9b97.png)
+[Contexto 7](../../assets/originals/98bd7787afeb6f40e46631e0194da3039790d8b765c02bccfcdbd0a2d45e30a5.png)
+[Contexto 8](../../assets/originals/ff0092e40fcebd05610b53f6b9f5a48b789e14cee2acc2fb4d1f6aafd13c04e3.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/6e961132af6ff8bd7192e29fcb5819233c7638f1da28eb372478091ed576d352.png)
+
+```text
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Custódio, [2026.12.25 18:16]
+[ Vídeo ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff0092e40fcebd05610b53f6b9f5a48b789e14cee2acc2fb4d1f6aafd13c04e3.png)
+[Contexto 2](../../assets/originals/3673148f2d680eeedb126a29af50f580c5f3a053304473cfdef1cd97531f6eac.png)
+[Contexto 3](../../assets/originals/81b515264dfe0b032188aa4ea349abced51be96b93201f4af258054880e8c7ed.png)
+[Contexto 4](../../assets/originals/0a4a32f568f04632fb2837b3c39a3c2795f2c27a2be7b1a4990a6cdbc83dbf84.png)
+[Contexto 5](../../assets/originals/1d1b92ee9bb07cc8d0e39e69a308e7d6dcd4a18c6cb86dc1e459a1306200ed15.png)
+[Contexto 6](../../assets/originals/eedba643d75e04b98d6b35a2acc90db3d798544e1829ca3e2c77186c6f6d2135.png)
+[Contexto 7](../../assets/originals/994d7450f9e4111d4c043c33e3836db39be11a392be13d71528379e760a74fa2.png)
+[Contexto 8](../../assets/originals/6e961132af6ff8bd7192e29fcb5819233c7638f1da28eb372478091ed576d352.png)
+
