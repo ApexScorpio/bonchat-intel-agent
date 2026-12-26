@@ -8213,3 +8213,116 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7ddc493793fcd14f769803e99119187711e122cbdd93b2f6c916832cc5ee230e.png)
 [Contexto 8](../../assets/originals/dca6ee7ff4ba3fb42c40f6ad1d95198412abec9ab6e73aea6748756e024a16a6.png)
 
+## Bloco 160
+
+[Imagem de contexto](../../assets/originals/cadd28771bb83a8ce7fca590698f09f8dccafc53411c7ca1d263b904807629af.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.25 10:11]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de bicicleta gratuita (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+André, [2026.12.25 10:23]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.25 10:26]
+Os serviços administrativos estão de férias, não é castigo para ninguém mas simplesmente férias para quem cá está um ano inteiro a nos ajudar.
+Vamos ser mais compreensivos.
+
+TIMI, [2026.12.25 10:26]
+[ Foto ]
+
+TIMI, [2026.12.25 10:26]
+🎉 Uma equipa cheia de energia não existe sem a participação ativa de cada parceiro.
+
+🎁 Durante a época de Natal, esperamos que tomem a iniciativa de contactar os vossos gestores para se informarem sobre os pedidos de comparticipação de despesas com prendas e que participem ativamente nas atividades de partilha natalícia.
+
+❤️ Vamos agir de mãos dadas, levando alegria, carinho e espírito de entreajuda a mais pessoas!
+
+André, [2026.12.25 10:27]
+Obrigado pela recompensa. A recompensa da comissão de convite já está na minha conta TIMI. Vou ao sorteio.
+
+André, [2026.12.25 10:27]
+[ Foto ]
+
+TIMI, [2026.12.25 10:32]
+[ Foto ]
+
+TIMI, [2026.12.25 10:32]
+🌟 Cada gesto de cuidado espontâneo é uma transmissão de energia positiva.
+
+🎄 Esperamos que cada parceiro TIMI aproveite esta oportunidade de Natal para contactar o seu gestor, informar-se sobre o pedido de comparticipação de despesas com prendas e enviar uma mensagem de felicitações natalícias aos amigos.
+
+❤️ Vamos, com uma atitude positiva e ações sinceras, construir juntos uma equipa calorosa e cheia de afeto!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dca6ee7ff4ba3fb42c40f6ad1d95198412abec9ab6e73aea6748756e024a16a6.png)
+[Contexto 2](../../assets/originals/68dab6bc247d2ee1a365b43604be8b1b5c30bb5baa47bb8f7381e19758d1e84d.png)
+[Contexto 3](../../assets/originals/b024779f7bd3822e70a34a1ce2aa6787ff868a7c4ad143f2ce1dca992fde650d.png)
+[Contexto 4](../../assets/originals/d9baadb42dac88a0bad6057c1bd676d7233e5a4b96f053b5a2e3bd0276a335ba.png)
+[Contexto 5](../../assets/originals/099a15e2b749f03c5f15a98fb5c9fc909b3edbf89a52709531eb9c02915297cb.png)
+[Contexto 6](../../assets/originals/a38c6aa06b426a5e938ee8fc5ba5103c6bfa88f54b37c6ca2f99c48011155da9.png)
+[Contexto 7](../../assets/originals/02d317886dd462aeb85981ee1a0bb2afdea1254a7e637f89faac30b99d727684.png)
+[Contexto 8](../../assets/originals/cadd28771bb83a8ce7fca590698f09f8dccafc53411c7ca1d263b904807629af.png)
+
+## Bloco 161
+
+[Imagem de contexto](../../assets/originals/d4ff4abaf980f3da7e894143801a11b492cfafd4375ac2c84830f2f90e4517ad.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.25 10:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:04]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 2 horas para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente do gestor da loja para depositar antecipadamente fundos suficientes na conta da TIMI Mall e participar pontualmente na compra, não deixem escapar esta oportunidade! 🚀
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+TIMI Mall — Administrador, [2026.12.25 10:11]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:11]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de bicicleta gratuita (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+André, [2026.12.25 10:23]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.25 10:26]
+Os serviços administrativos estão de férias, não é castigo para ninguém mas simplesmente férias para quem cá está um ano inteiro a nos ajudar.
+Vamos ser mais compreensivos.
+
+TIMI, [2026.12.25 10:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cadd28771bb83a8ce7fca590698f09f8dccafc53411c7ca1d263b904807629af.png)
+[Contexto 2](../../assets/originals/469f0f9dcd10a89e5e18e9bc0f53dce7a80e4a1992002115b26a5e5380becd82.png)
+[Contexto 3](../../assets/originals/c8d6dbddbfda803fdf03552361168de36cbe90af3bc7a717f3f304c77c0a7783.png)
+[Contexto 4](../../assets/originals/b1a9feb36a9d357655f6dd44f72e5a24bed12b1f02874f15ffa873a27a7aa30e.png)
+[Contexto 5](../../assets/originals/4b91e844e0abd0a9766738b16afdb822accd7945c9eac16b7143f386659e1cf2.png)
+[Contexto 6](../../assets/originals/aa4f71eef4ba3e6992143a87f7ed05a3ffdf8369e3df408f47c47615a6eb44c7.png)
+[Contexto 7](../../assets/originals/5f4780f42e6c9d1552b2d2b7714919248f563062370ab80afe92ec601bef0e95.png)
+[Contexto 8](../../assets/originals/d4ff4abaf980f3da7e894143801a11b492cfafd4375ac2c84830f2f90e4517ad.png)
+
