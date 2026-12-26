@@ -5088,3 +5088,288 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/96b1d174125a62805dab56a92f918c3110936ccfde7dbdd923bc351b22bd8fce.png)
 [Contexto 8](../../assets/originals/4139430486646c964fdc344dda4e1b4495c39372a4b19a33e79762e306353b69.png)
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/21b842d69bc69e9df5e60e4f9fd0cca554c983430770a558ea71c2b7c13bae34.png)
+
+```text
+Marcia, [2026.12.25 13:13]
+ok
+
+Mily, [2026.12.25 13:13]
+Certo
+
+Susana, [2026.12.25 13:13]
+amém
+
+Hamilton Gomes, [2026.12.25 13:13]
+Amém
+
+Felipe TIMI 🇧🇷, [2026.12.25 13:13]
+amém
+
+Tiago Vila Nova, [2026.12.25 13:13]
+obrigado
+
+Paty Braz, [2026.12.25 13:13]
+Obrigada
+
+Jean Farias, [2026.12.25 13:13]
+sim
+
+Gustavo Gomes, [2026.12.25 13:13]
+obrigado
+
+Jesus, [2026.12.25 13:13]
+obrigada
+
+Ncono, [2026.12.25 13:13]
+ok
+
+kawã, [2026.12.25 13:13]
+certo
+
+Diane, [2026.12.25 13:13]
+Obrigada
+
+Mar, [2026.12.25 13:13]
+Obrigada
+
+Tiago, [2026.12.25 13:13]
+obrigado
+
+juliana, [2026.12.25 13:13]
+obrigada
+
+Jessica, [2026.12.25 13:13]
+Amém
+
+Susana, [2026.12.25 13:13]
+Obrigada
+
+Dinis, [2026.12.25 13:13]
+obrigado
+
+Telma, [2026.12.25 13:13]
+ok
+
+Pedro Tomas, [2026.12.25 13:13]
+obrigado
+
+Duda, [2026.12.25 13:13]
+obrigada
+
+TIMI, [2026.12.25 13:13]
+Número da sorte de hoje:  289528 
+
+Número da sorte especial de hoje: xx.28=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+Max, [2026.12.25 13:13]
+Obrigado
+
+Sol, [2026.12.25 13:13]
+Obrigada
+
+Almeida, [2026.12.25 13:13]
+OBRIGADO
+
+Sacramento, [2026.12.25 13:13]
+Amém
+
+Hugo Costa, [2026.12.25 13:13]
+obrigado
+
+nunes, [2026.12.25 13:13]
+Obrigado
+
+Patrícia, [2026.12.25 13:13]
+Sim
+
+Camila, [2026.12.25 13:13]
+Obrigada
+
+LUZ, [2026.12.25 13:13]
+sim, bacana demais
+
+Levi, [2026.12.25 13:13]
+ok
+
+JosFer, [2026.12.25 13:13]
+obrigada
+
+Lisa, [2026.12.25 13:13]
+Sim
+
+Ana Cunha, [2026.12.25 13:13]
+ok
+
+Patrícia, [2026.12.25 13:13]
+Obrigada
+
+ingred, [2026.12.25 13:13]
+Obrigada
+
+joão miguel, [2026.12.25 13:13]
+obrigado
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4139430486646c964fdc344dda4e1b4495c39372a4b19a33e79762e306353b69.png)
+[Contexto 2](../../assets/originals/a416ff6ab04344394fa18778b7113844744dda003379e430c3b26df265d73f49.png)
+[Contexto 3](../../assets/originals/9d673ee81e1ec54bc92ddfd0782ae0f7307378a508712efb5269c9a0bbacd82f.png)
+[Contexto 4](../../assets/originals/6b2a04faab48d2dfe33316cea64619b01cebbbcf632e7c6f3884077f9ae6a46e.png)
+[Contexto 5](../../assets/originals/ffd4a1168ab19a7e7d287b98dd40f6142c0a7cfffc2aa7e7f9d5f1495c974419.png)
+[Contexto 6](../../assets/originals/537cf39b26b74284ee92768ef27fd6a73b6f6da3c7169b413532efe15f230df1.png)
+[Contexto 7](../../assets/originals/0afa591ce2b023a729851469d05136efd37d123f75913e6662b95f7af47d453e.png)
+[Contexto 8](../../assets/originals/21b842d69bc69e9df5e60e4f9fd0cca554c983430770a558ea71c2b7c13bae34.png)
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/fad59f793a1e951de8b4dcc77dff910b576a05689f2aeeda38334109b8c8ff1c.png)
+
+```text
+juh, [2026.12.25 13:11]
+nunca comprei
+
+Gia ❤️🎶💚🎶❤️, [2026.12.25 13:11]
+eu
+
+Lorenzo, [2026.12.25 13:11]
+sim
+
+RRego, [2026.12.25 13:11]
+eu
+
+Sol, [2026.12.25 13:11]
+Sim
+
+Joelma, [2026.12.25 13:11]
+sim
+
+Mily, [2026.12.25 13:11]
+Top
+
+Ludovino, [2026.12.25 13:11]
+Totalmente
+
+Agnalda, [2026.12.25 13:11]
+Ainda não levantei
+
+ANGELINA GOMEZ, [2026.12.25 13:11]
+❤️
+
+Jadhy, [2026.12.25 13:11]
+eu
+
+Ncono, [2026.12.25 13:11]
+eu
+
+ismael, [2026.12.25 13:11]
+comprei
+
+oliveira, [2026.12.25 13:11]
+Top
+
+figueira, [2026.12.25 13:11]
+gostava mas ainda nao tive oportunidade
+
+ANELIZA RODRIGUES, [2026.12.25 13:11]
+Ainda não
+
+TIMI, [2026.12.25 13:11]
+Por isso, os parceiros que já compraram podem agora transmitir estas informações aos outros membros da vossa equipa, para ajudarem todos a usufruir juntos dos benefícios.
+
+TIMI, [2026.12.25 13:12]
+O produto promocional de caramelo de leite desta vez tem ainda uma característica: quando ajudarem um parceiro a concluir a compra com sucesso, recebem uma comissão de 10 USDT; se ajudarem 10 parceiros a comprar, podem receber uma recompensa de comissão de 100 USDT.
+
+TIMI, [2026.12.25 13:12]
+Por isso, ao mesmo tempo que nos ajudamos a nós próprios a ganhar recompensas, podemos também levar os amigos a ganhar rendimentos em conjunto. Acredito que este é o objetivo final de todos ao aderirem à TIMI, certo?
+
+TIMI, [2026.12.25 13:12]
+Vamos conhecer juntos os benefícios das atividades da TIMI MALL, partilhar informações de valor e ajudar mais parceiros a aproveitar as oportunidades adequadas para si!
+
+TIMI, [2026.12.25 13:12]
+Por fim, desejo a cada parceiro que consiga alcançar as suas próprias surpresas e benefícios!
+
+Ana pimpão, [2026.12.25 13:13]
+sim
+
+Henrique Santos, [2026.12.25 13:13]
+Amém 🙏🏾
+
+Nanda, [2026.12.25 13:13]
+Obrigada
+
+Hernani, [2026.12.25 13:13]
+certo
+
+figueira, [2026.12.25 13:13]
+Obrigado
+
+Francisco, [2026.12.25 13:13]
+sim
+
+Joelma, [2026.12.25 13:13]
+sim
+
+Alexandra Joaquim, [2026.12.25 13:13]
+Obrigada
+
+beto, [2026.12.25 13:13]
+Sim
+
+Junior, [2026.12.25 13:13]
+certo
+
+nunes, [2026.12.25 13:13]
+ok
+
+Marcia, [2026.12.25 13:13]
+ok
+
+Mily, [2026.12.25 13:13]
+Certo
+
+Susana, [2026.12.25 13:13]
+amém
+
+Hamilton Gomes, [2026.12.25 13:13]
+Amém
+
+Felipe TIMI 🇧🇷, [2026.12.25 13:13]
+amém
+
+Tiago Vila Nova, [2026.12.25 13:13]
+obrigado
+
+Paty Braz, [2026.12.25 13:13]
+Obrigada
+
+Jean Farias, [2026.12.25 13:13]
+sim
+
+Gustavo Gomes, [2026.12.25 13:13]
+obrigado
+
+Jesus, [2026.12.25 13:13]
+obrigada
+
+Ncono, [2026.12.25 13:13]
+ok
+
+kawã, [2026.12.25 13:13]
+certo
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21b842d69bc69e9df5e60e4f9fd0cca554c983430770a558ea71c2b7c13bae34.png)
+[Contexto 2](../../assets/originals/42ea665f2fcfb5e9b4cd20b143f19910120b43af6a9234c4c53e025b425c0d2b.png)
+[Contexto 3](../../assets/originals/fc4d60c8cb1cb9ced7934a9768bb5292b7c4457527addfb8e185f7fdedb1601f.png)
+[Contexto 4](../../assets/originals/4ebb0ab2d506433409ec29b63c1913c6660ac55137ddaf6844399b265bb8a58b.png)
+[Contexto 5](../../assets/originals/e241385fbf05ad91077d469e3412b41f479fd1ce8097f84798adb7bd6de0368a.png)
+[Contexto 6](../../assets/originals/7ff1bb51a4879367004e8ba6e4133780c17bd03cc8a2246bb000440ced8576e7.png)
+[Contexto 7](../../assets/originals/5397816dbdf367f7f70e43791b4df9ce1c428cf83d1b2dba2f72e603f489adbe.png)
+[Contexto 8](../../assets/originals/fad59f793a1e951de8b4dcc77dff910b576a05689f2aeeda38334109b8c8ff1c.png)
+
