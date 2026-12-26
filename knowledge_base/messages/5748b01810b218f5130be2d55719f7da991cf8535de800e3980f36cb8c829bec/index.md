@@ -4474,3 +4474,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/91e3e783648bae2e8e31dffebf010c8ed410329208dcaff3a8b4118920c0d336.png)
 [Contexto 8](../../assets/originals/63301065735622c5b409e22dd4ffec6f04344a4c3ab3ed16c8f3aa5a8e36eeac.png)
 
+## Bloco 72
+
+[Imagem de contexto](../../assets/originals/506b6cc41a97fb5c7b8b35edaf1f02b6f7c8563f45c68342384d5f46d264b824.png)
+
+```text
+Débora, [2026.12.25 13:24]
+[ Foto ]
+
+Luciane, [2026.12.25 13:24]
+Presentes da Timi entregues com sucesso , obrigada ☺️ James vick
+
+Débora, [2026.12.25 13:25]
+ganhei presente de Natal
+
+Manuel, [2026.12.25 13:26]
+@Débora Pode partilhar para todos verem 😁
+
+José Gonçalves, [2026.12.25 13:26]
+[ Foto ]
+
+Ricardo, [2026.12.25 13:27]
+👏👏👏
+
+Brys177, [2026.12.25 13:27]
+Feliz natal a todos
+
+TIMI, [2026.12.25 13:28]
+[ Vídeo ]
+
+TIMI, [2026.12.25 13:28]
+🚀🚀🚀O parceiro Nuno, da região do Porto, organizou com sucesso um jantar com mais de 15 participantes.
+
+Esperamos que todos possam também agir proativamente, começar por partilhar com os amigos que vos rodeiam e acumular experiência em cada intercâmbio, criando novas oportunidades de desenvolvimento! 👏
+
+tinoco, [2026.12.25 13:29]
+Sim
+
+FerMatos, [2026.12.25 13:32]
+[ Foto ]
+
+FerMatos, [2026.12.25 13:33]
+Feliz Natal para toda a família TIMI assim como vossas famílias 🎄💫🤗🤗
+
+alves, [2026.12.25 13:33]
+bom dia.  ontem e hoje não há código?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63301065735622c5b409e22dd4ffec6f04344a4c3ab3ed16c8f3aa5a8e36eeac.png)
+[Contexto 2](../../assets/originals/f14fd525ccace7a99dea9ca60c967d1787c67e80b7dc3bafb6bd9cdb9a43468a.png)
+[Contexto 3](../../assets/originals/03a2da911380342c8734161a58efc05de28fc793d850ecfe857ceb134be5e9e3.png)
+[Contexto 4](../../assets/originals/de736b840a54999e2cb7d48f350b830efca9146826613d3f77d10c514390cda0.png)
+[Contexto 5](../../assets/originals/e076c40789285969464c178106b429cb2d3dfe71dbbcd0a3bc0fdece5482e182.png)
+[Contexto 6](../../assets/originals/35a37606c9b029d4120f2dbbb4adc51fca873ce8934bafeba080c8a48d7db9eb.png)
+[Contexto 7](../../assets/originals/e977f6214aba6ea5dae333dbf60d2907a2e8469249a1a48afcf9f41e93a78f57.png)
+[Contexto 8](../../assets/originals/506b6cc41a97fb5c7b8b35edaf1f02b6f7c8563f45c68342384d5f46d264b824.png)
+
+## Bloco 73
+
+[Imagem de contexto](../../assets/originals/ab83416c2ef8c226fd924745d453b44e460d9c9c4baab6dc76b35dabf347f306.png)
+
+```text
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+
+Débora, [2026.12.25 13:24]
+[ Foto ]
+
+Luciane, [2026.12.25 13:24]
+Presentes da Timi entregues com sucesso , obrigada ☺️ James vick
+
+Débora, [2026.12.25 13:25]
+ganhei presente de Natal
+
+Manuel, [2026.12.25 13:26]
+@Débora Pode partilhar para todos verem 😁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/72777a44fac0f0219e0dfe16a85a815b019a87514849e729f9e6a199413e394e.png)
+[Contexto 2](../../assets/originals/3101f090bc608569a3de5707a237d8dc0b15fc6417c28e37072d72b09a547629.png)
+[Contexto 3](../../assets/originals/628b1c0cc3760ad5ac5d2ee42b579790b894129149176440f07a854fe6cd7df0.png)
+[Contexto 4](../../assets/originals/35d1e759a5e39d5985441d51f209aed94eb15c5fb2f9bbf6cdf9cc78bf558e0d.png)
+[Contexto 5](../../assets/originals/e031f36b8c1c5d505fe29c72fad67a4af45e115f22fbb486533e5ba5d67b4464.png)
+[Contexto 6](../../assets/originals/9d39faa17e4bd7d23a4302e75b3a89bc6c39f8a874ced4391a25e2ee0ab3a6ff.png)
+[Contexto 7](../../assets/originals/f3d5a11c8633af02e1f73cd9ddefa69c3711a06716f5d3d64dd82ad8c2f3c725.png)
+[Contexto 8](../../assets/originals/ab83416c2ef8c226fd924745d453b44e460d9c9c4baab6dc76b35dabf347f306.png)
+
