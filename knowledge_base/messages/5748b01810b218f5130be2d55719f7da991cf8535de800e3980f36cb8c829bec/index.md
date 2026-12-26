@@ -7690,3 +7690,106 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cd34cd53fddc9f89987c2369b1b944c99eeebc2eab7cfcb948fa121faacbdc17.png)
 [Contexto 8](../../assets/originals/2b438d37e15e6594be288d1aa0661874aa6a68180b89c0d53f82c37d08eade03.png)
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/87e7f54830df55633f028e290574352843cd12bf69de7f9386a3fa9412d350c3.png)
+
+```text
+Rui Lopes, [2026.12.25 10:12]
+[ Foto ]
+
+Rui Lopes, [2026.12.25 10:12]
+[ Foto ]
+
+Rui Lopes, [2026.12.25 10:12]
+[ Foto ]
+
+Diane, [2026.12.25 10:13]
+[ Foto ]
+
+Diane, [2026.12.25 10:13]
+[ Vídeo ]
+
+Diane, [2026.12.25 10:13]
+[ Vídeo ]
+
+Diane, [2026.12.25 10:13]
+🎄✨ Ontem vivemos um momento muito especial! Realizamos nosso Jantar de Natal com a colaboração da TIMI, em uma noite maravilhosa, marcada pela união, alegria, gratidão e troca de experiências.
+
+Foi uma oportunidade de reunir pessoas, fortalecer laços, apresentar um pouco mais sobre a TIMI, conversar sobre seus projetos, suas propostas e as oportunidades de parceria.
+
+Agradecemos à TIMI pela colaboração e a todos que estiveram presentes e contribuíram para tornar esse encontro tão especial.
+
+Que esse seja apenas o começo de muitas conquistas, novas oportunidades e momentos de união!
+
+Feliz Natal a todos e que venha um novo ano de grandes realizações! 💚🎅🚲
+
+Rui Lopes, [2026.12.25 10:13]
+Ajude novamente um amigo a se juntar à minha equipe
+
+jociano lopes, [2026.12.25 10:13]
+feliz Natal família 🥳🥳🥳
+
+Pailam Kakdn, [2026.12.25 10:13]
+Aproveitando o benefício de Natal, comprei o equipamento T4 para a minha família, que se juntou com sucesso à TIMI como parceira, e tanto eu como a minha família podemos participar no sorteio.
+
+Pailam Kakdn, [2026.12.25 10:13]
+[ Foto ]
+
+Vanda, [2026.12.25 10:14]
+Feliz Natal família Timi
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2b438d37e15e6594be288d1aa0661874aa6a68180b89c0d53f82c37d08eade03.png)
+[Contexto 2](../../assets/originals/f4b365395ab13a791a80091d6bafc0fdd8f06864d6e0c81f1016513141cc556d.png)
+[Contexto 3](../../assets/originals/af0e421fb786b5043171635bb3d26ec001064aa2ab536d11b24d7fa2379474ca.png)
+[Contexto 4](../../assets/originals/668c5f5a6db1113a9d1db868e93fbd2f8883fd409acfeffb436aa7b723bb2cca.png)
+[Contexto 5](../../assets/originals/300227151d6aabe9de39c19e2fe5c2bcb79e05f103b8f7538c1ebb647919a2d4.png)
+[Contexto 6](../../assets/originals/9449f0827e3508b8eabd5885fcea32f78d38bc4b0b1372f10dcf2d8ff4886803.png)
+[Contexto 7](../../assets/originals/366a1df98e94d210326de843209c6e4ada30429f219c2e2e671075ba0e15fe69.png)
+[Contexto 8](../../assets/originals/87e7f54830df55633f028e290574352843cd12bf69de7f9386a3fa9412d350c3.png)
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/0ec6965d2ac5fba320dce4b24ca6d6213064f7f50ec8e1c22c2c239c74dad75e.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.25 10:04]
+[ Foto ]
+
+Edgar Afonso, [2026.12.25 10:05]
+[ Vídeo ]
+
+Lucas Passos, [2026.12.25 10:06]
+[ Vídeo ]
+
+Lucas Passos, [2026.12.25 10:06]
+[ Vídeo ]
+
+barata, [2026.12.25 10:10]
+Bom dia!!! Feliz natal 🎁
+
+Pailam Kakdn, [2026.12.25 10:11]
+[ Foto ]
+
+Rui Lopes, [2026.12.25 10:12]
+[ Foto ]
+
+Rui Lopes, [2026.12.25 10:12]
+[ Foto ]
+
+Rui Lopes, [2026.12.25 10:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/87e7f54830df55633f028e290574352843cd12bf69de7f9386a3fa9412d350c3.png)
+[Contexto 2](../../assets/originals/0e28a119f3b324c0f82ada04497304686c0ad25a45317e31641a611cf0d7e3ce.png)
+[Contexto 3](../../assets/originals/bf508304cc5f254f770a935581316a8b4cf6e1f564fc97d5f3233c88073538e1.png)
+[Contexto 4](../../assets/originals/939f936daa94478f87abdcefd3f9c7332f2cbb39cf7a2e019d778d4fc7552722.png)
+[Contexto 5](../../assets/originals/0c64d6ec59e60f8c782ca25d216269d1e7ef62f17d12e3cd154dee007392b9c4.png)
+[Contexto 6](../../assets/originals/bfdcb180e0f4f2659851ce51382eaead27ae7ee69f3f9c3313aab52630a6f76f.png)
+[Contexto 7](../../assets/originals/8952f6cff2c0178f13636dc6d966c816aaf4c2aa2f0c0b3fd3d2579995c25954.png)
+[Contexto 8](../../assets/originals/0ec6965d2ac5fba320dce4b24ca6d6213064f7f50ec8e1c22c2c239c74dad75e.png)
+
