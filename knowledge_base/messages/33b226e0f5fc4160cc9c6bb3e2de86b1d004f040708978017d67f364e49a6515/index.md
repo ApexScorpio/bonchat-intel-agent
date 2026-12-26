@@ -898,3 +898,101 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dfc33c7c740e2007dc9d86785e0c2a08afaf4b1ea3d69a3fa33d0e761b28735d.png)
 [Contexto 8](../../assets/originals/1b23747d328ee20d52fb2e39f8026e21dbde2ae637114c4695de2a41d931838c.png)
 
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/35057809dec4f1df0a9e29a6bea6fdad97510780dc4d5f3824609afda7c85fe9.png)
+
+```text
+raylla, [2026.12.25 00:35]
+feliz natal a todos 🎁🎁🎉
+
+raylla, [2026.12.25 00:35]
+e em especial
+
+raylla, [2026.12.25 00:35]
+[ Foto ]
+
+raylla, [2026.12.25 00:35]
+@theodore
+
+raylla, [2026.12.25 00:35]
+[ Foto ]
+
+raylla, [2026.12.25 00:36]
+[ Foto ]
+
+raylla, [2026.12.25 00:36]
+nosso natal 😍
+
+Vânia, [2026.12.25 00:37]
+[ Foto ]
+
+QUIMBERTO, [2026.12.25 00:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/75cefcfbf009c697d3fdaade3f8c6f5559b45079b17ed5669d512a73ec1cde4f.png)
+[Contexto 2](../../assets/originals/26cd32cea29df1e10ade353f49418d89ddd7a435da81cb9c4219edbda35322c5.png)
+[Contexto 3](../../assets/originals/5d44d4b8cf132649b1e0e7f35d6c60845fdf2a460e5bfbcfce92540798533899.png)
+[Contexto 4](../../assets/originals/09e21d0ed4222bace3550dc5520409bb34b07b85d7e6f7e072a3e8b4dcb1d2a8.png)
+[Contexto 5](../../assets/originals/800cb1fd661b7d2219c009efdf6bae073e931e03302befa804d9cffac590c265.png)
+[Contexto 6](../../assets/originals/aff4470e5c54a350595ce13f9da547dc66db7edc7b84df848382a0c969fa73ff.png)
+[Contexto 7](../../assets/originals/19738e2a5d5e4837b6d26587362821edcb4d6937bf8af1a4d9df7233668280f3.png)
+[Contexto 8](../../assets/originals/35057809dec4f1df0a9e29a6bea6fdad97510780dc4d5f3824609afda7c85fe9.png)
+
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/dc1fd9fe06945a0a99b5af2124badc5047d6c0667c04c2c33d36bed754f5e858.png)
+
+```text
+Fernandes, [2026.12.24 23:25]
+[ Foto ]
+
+Fernandes, [2026.12.24 23:28]
+O TIMI é união e família de todos, por isso a prenda de Timi é para familiares e amigos, mais uma vez agradeço a meu Gestor Theodore.
+
+svitlana, [2026.12.24 23:41]
+[ Foto ]
+
+svitlana, [2026.12.24 23:42]
+[ Foto ]
+
+CordeiroElizeu, [2026.12.24 23:55]
+[ Arquivo : file_000000007f54920e9b3a73c289e6fa8c.png ]
+
+CordeiroElizeu, [2026.12.25 00:02]
+[ Arquivo : IMG_20261224_210202334.jpg ]
+
+CordeiroElizeu, [2026.12.25 00:02]
+[ Arquivo : IMG_20261224_210153409.jpg ]
+
+Raquel Raimundo, [2026.12.25 00:17]
+[ Vídeo ]
+
+Raquel Raimundo, [2026.12.25 00:18]
+Gratidão a empresa TIMI que tem mudado muitas vidas 🤝🎄🚀💰
+
+raylla, [2026.12.25 00:35]
+feliz natal a todos 🎁🎁🎉
+
+raylla, [2026.12.25 00:35]
+e em especial
+
+raylla, [2026.12.25 00:35]
+[ Foto ]
+
+raylla, [2026.12.25 00:35]
+@theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2cdbe6fba9878b3d4e9489afe9b8b95898cc3011b92abd17d2267d67c44880ae.png)
+[Contexto 2](../../assets/originals/d2a29f63a19f9b2d3510ccee37c68d733d023e88198982297637476c5ab9cd9d.png)
+[Contexto 3](../../assets/originals/5006292d0cf9e3eeb357266b91e6d976abd8425621c7b811cf8c8a63c5170bab.png)
+[Contexto 4](../../assets/originals/a13680bd248702b64793f539f72bf2e5c8df4157070cc03de3907fdcc39c1291.png)
+[Contexto 5](../../assets/originals/5cf12d232720db02cd6584f35c4e724edd9395ba25891dd9b55448c5b423cb5a.png)
+[Contexto 6](../../assets/originals/e17120001fdf591d1a9fb0ac765f62d7b3d21507e805a38276637f635718268b.png)
+[Contexto 7](../../assets/originals/a8878cb59909b18bef55a34e358554d9568fbc11804535b95a23e1c8b4cb290e.png)
+[Contexto 8](../../assets/originals/dc1fd9fe06945a0a99b5af2124badc5047d6c0667c04c2c33d36bed754f5e858.png)
+
