@@ -5944,3 +5944,194 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f527b9672aed5c2208fe52a73324453c1c7fba7fe4c93b127ffd284687329cc8.png)
 [Contexto 8](../../assets/originals/df5f313e04c96da4f3dd0f948f68a8488a6f5efa3cdcf45844fc5a3738bc4aa4.png)
 
+## Bloco 88
+
+[Imagem de contexto](../../assets/originals/b7a330fca21a1bfd4953ff4d6c5138977a2a9c5a485dd59d8a7d7ea9cb999735.png)
+
+```text
+TIMI, [2026.12.25 13:01]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Vitória Rodrigues, [2026.12.25 13:01]
+Feliz Natal❤️✨✨✨
+
+TIMI, [2026.12.25 13:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.25 13:03]
+[ Vídeo ]
+
+TIMI, [2026.12.25 13:04]
+Através deste vídeo, todos podem ver que a caixa de Natal exclusiva para agentes TIMI de 2026 já chegou a Portugal.
+
+TIMI, [2026.12.25 13:04]
+Esta é uma caixa de presente exclusiva personalizada pelo diretor-geral Jonathan para agradecer aos parceiros que contribuíram para a promoção do mercado da TIMI.
+
+TIMI, [2026.12.25 13:04]
+E acredito que em breve todos poderão receber esta caixa de Natal especial. Quando a receberem, lembrem-se de tirar algumas fotografias ou gravar vídeos para partilhar, para que todos possam sentir juntos esta alegria.
+
+TIMI, [2026.12.25 13:05]
+[ Foto ]
+
+TIMI, [2026.12.25 13:05]
+Sabiam que, ao aderir ao pacote de boas-vindas da TIMI MALL, além de poder receber benefícios exclusivos, também têm a oportunidade de obter um cartão VIP exclusivo de edição limitada global?
+
+TIMI, [2026.12.25 13:06]
+Aviso especial a todos:
+Muitos parceiros recém-chegados já podem comprar o pacote de boas-vindas para novos membros da TIMI Mall — caramelo de leite. Após concluir a compra, poderão receber o cartão VIP exclusivo de edição limitada global da TIMI MALL.
+
+TIMI, [2026.12.25 13:06]
+O cartão VIP tem uma emissão limitada de 4000 unidades, com quantidade limitada.
+
+TIMI, [2026.12.25 13:06]
+E o cartão VIP tem ainda 3 grandes privilégios;
+
+TIMI, [2026.12.25 13:07]
+Privilégio 1: dois anos de utilização gratuita de bicicletas!
+Pode usufruir de dois anos de direito de utilização gratuita de bicicletas, abrangendo bicicletas normais e bicicletas elétricas.
+
+TIMI, [2026.12.25 13:07]
+Pensem bem: se no dia a dia puderem usufruir desta conveniência nas deslocações, isso será útil para os vossos trajetos?
+
+TIMI, [2026.12.25 13:07]
+Privilégio 2: desconto de 50% nas lojas parceiras físicas!
+Nas lojas físicas parceiras designadas da TIMI MALL, ao comprar equipamento de ciclismo, pode usufruir de um desconto de 50%, de acordo com as regras da campanha.
+
+TIMI, [2026.12.25 13:08]
+Por exemplo: se receber este cartão VIP a 25 de dezembro de 2026, a 25 de dezembro de 2027 já poderá trocar este cartão VIP por 2888 dólares.
+
+TIMI, [2026.12.25 13:08]
+Se puder andar de bicicleta gratuitamente durante dois anos, considera este benefício útil?
+Se comprar equipamento de ciclismo puder usufruir de um desconto de 50%, o que gostaria mais de comprar?
+Dos três grandes privilégios VIP, qual é o que mais lhe interessa?
+
+Carlos, [2026.12.25 13:08]
+sim
+
+Lucas, [2026.12.25 13:08]
+muitooo
+
+Claudia Carvalho, [2026.12.25 13:08]
+Andar 2 anos gratuitamente
+
+Thailla, [2026.12.25 13:08]
+Sim
+
+Mily, [2026.12.25 13:09]
+Sim
+
+Santos, [2026.12.25 13:09]
+Sim
+
+Camila, [2026.12.25 13:09]
+Sim
+
+Diane, [2026.12.25 13:09]
+Sim
+
+ANELIZA RODRIGUES, [2026.12.25 13:09]
+Privilégio 1
+
+Almeida, [2026.12.25 13:09]
+concerteza
+
+leandro, [2026.12.25 13:09]
+sim
+
+Rafaela Gonçalves, [2026.12.25 13:09]
+sim
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/df5f313e04c96da4f3dd0f948f68a8488a6f5efa3cdcf45844fc5a3738bc4aa4.png)
+[Contexto 2](../../assets/originals/59cf0909137b5b48aa6311018a43a8fda283ba4ea853bfdf422e64e1370db6ae.png)
+[Contexto 3](../../assets/originals/87dbd981d2cc61abd8aa7718e442ab67c9b4f1758104278fc6044e81b710cf3b.png)
+[Contexto 4](../../assets/originals/c33f29542c2b65bbe04dd9d77c35df2cf1090d3afae2708cf95b94e0cee86d73.png)
+[Contexto 5](../../assets/originals/1c61733311bd483f96fcfc76a31d7db30fc1f0d314d0b83bb83bbc188e056305.png)
+[Contexto 6](../../assets/originals/afc74a70bd5358fbae091a0e753e721127aea131af307ef1ce67a05fd543f6c6.png)
+[Contexto 7](../../assets/originals/95af50332984aa0a3c656877d1c7aa40493b275f626062e00271412ad8d9145b.png)
+[Contexto 8](../../assets/originals/b7a330fca21a1bfd4953ff4d6c5138977a2a9c5a485dd59d8a7d7ea9cb999735.png)
+
+## Bloco 89
+
+[Imagem de contexto](../../assets/originals/92ee03b3e1cca2f87e34d9874611962b4145cce3bcec4791895feee1fac553eb.png)
+
+```text
+Costa, [2026.12.25 12:48]
+[ Foto ]
+
+Costa, [2026.12.25 12:48]
+[ Foto ]
+
+Laura, [2026.12.25 12:49]
+[ Foto ]
+
+Laura, [2026.12.25 12:49]
+A comissão de convite já está na minha conta TIMI. O que me deixa ainda mais entusiasmado é poder participar também no sorteio. 😊👍👍
+
+MORETTO, [2026.12.25 12:53]
+👏
+
+Laura, [2026.12.25 12:57]
+[ Vídeo ]
+
+Laura, [2026.12.25 12:58]
+Sou o André e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 30 USDT, 200 USDT, 200 USDT
+
+📈 Recompensas acumuladas de hoje: 835 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Fabíola Mourão, [2026.12.25 12:58]
+Eita prenda de Natal boaaa
+
+Laura, [2026.12.25 13:00]
+boa tarde
+
+Jessica, [2026.12.25 13:00]
+boa tarde
+
+Diane, [2026.12.25 13:01]
+✨ Quero agradecer à TIMI pela oportunidade de fazer parte dessa família! Um agradecimento especial à nossa líder, Rose Soares, por incentivar a realização do nosso jantar e nos oferecer tanto apoio e carinho. Ao James, por toda a atenção e disponibilidade, e a cada pessoa que participou e contribuiu para esse momento.
+
+Foi uma noite muito agradável, especial e cheia de boas experiências. Que venham muitos outros momentos de união, crescimento e conquistas ao lado da TIMI! 💚
+
+Diane, [2026.12.25 13:01]
+[ Vídeo ]
+
+TIMI, [2026.12.25 13:01]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+Vitória Rodrigues, [2026.12.25 13:01]
+Feliz Natal❤️✨✨✨
+
+TIMI, [2026.12.25 13:01]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.25 13:03]
+[ Vídeo ]
+
+TIMI, [2026.12.25 13:04]
+Através deste vídeo, todos podem ver que a caixa de Natal exclusiva para agentes TIMI de 2026 já chegou a Portugal.
+
+TIMI, [2026.12.25 13:04]
+Esta é uma caixa de presente exclusiva personalizada pelo diretor-geral Jonathan para agradecer aos parceiros que contribuíram para a promoção do mercado da TIMI.
+
+TIMI, [2026.12.25 13:04]
+E acredito que em breve todos poderão receber esta caixa de Natal especial. Quando a receberem, lembrem-se de tirar algumas fotografias ou gravar vídeos para partilhar, para que todos possam sentir juntos esta alegria.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7a330fca21a1bfd4953ff4d6c5138977a2a9c5a485dd59d8a7d7ea9cb999735.png)
+[Contexto 2](../../assets/originals/699fbc6af9c7d6f5d199910a4a57f6bc5d63189e14026a0ff7b9ca0de23a64cc.png)
+[Contexto 3](../../assets/originals/0579688005e39def4793d213c6b32e233a26472491dd6a5e916793ec1162b1b9.png)
+[Contexto 4](../../assets/originals/7d3cef59291ff69e8fc534f0b748c53c28d54d1e5382230831f7ab948d969394.png)
+[Contexto 5](../../assets/originals/d189af9e9dfca697ef5b6ae37b6ee496eadcdb9e3c6c9a48187e97ab07334f53.png)
+[Contexto 6](../../assets/originals/f0bf76c7d11864a84abc83c37d51ccb140bd87c61be31e4d103b422101f07d46.png)
+[Contexto 7](../../assets/originals/14a58a739f70291ee9469114568d0a72171977c31a51b8042025b5ddc4e69da4.png)
+[Contexto 8](../../assets/originals/92ee03b3e1cca2f87e34d9874611962b4145cce3bcec4791895feee1fac553eb.png)
+
