@@ -446,3 +446,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fea4564e73e79b3f3a3f90d22f4e807aaccedbd95ca6ddd107e1bb104f7a0571.png)
 [Contexto 8](../../assets/originals/ddc23d15811ee7f8e9f08f973fb585b89c7aae5f705e6e4d2c7400c434bb4b91.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/ff47351d50e2e3fef4ffd0cab87927dbc7c68d7f5ae3768da0bd4732f1752d2d.png)
+
+```text
+TIMI, [2026.12.25 11:06]
+[ Foto ]
+
+TIMI, [2026.12.25 11:06]
+🎄 Um gesto de cuidado pode aquecer uma pessoa; uma partilha pode transmitir mais alegria.
+
+🎁 Os parceiros podem contactar proativamente os seus gestores para solicitar a comparticipação de despesas com prendas de Natal e partilhar a alegria festiva com os amigos próximos.
+
+❤️ Esperamos que o calor da TIMI não exista apenas dentro da equipa, mas que também chegue a mais amigos!
+
+TIMI, [2026.12.25 11:11]
+[ Foto ]
+
+TIMI, [2026.12.25 11:11]
+🎅 As prendas de Natal não são apenas uma surpresa, mas representam também uma lembrança e um voto de bons desejos.
+
+💐 Encorajamos todos a contactar proativamente os seus gestores para se informarem sobre o pedido de comparticipação de despesas com prendas de Natal e a preparar um gesto especial para os amigos que merecem ser valorizados.
+
+❤️ Que este Natal seja ainda mais bonito graças à nossa partilha!
+
+TIMI, [2026.12.25 11:35]
+[ Foto ]
+
+TIMI, [2026.12.25 11:35]
+🎄 Caros parceiros TIMI, vamos todos agir juntos!
+
+💐 Contactem proativamente os vossos gestores para se informarem sobre as condições de pedido de comparticipação de despesas com prendas de Natal e ofereçam aos amigos próximos uma prenda natalícia cheia de carinho.
+
+❤️ Façamos da partilha um hábito e do cuidado uma cultura de equipa, para que cada amigo possa sentir a sinceridade, o espírito de entreajuda e o calor da TIMI!
+
+TIMI, [2026.12.25 11:44]
+[ Foto ]
+
+TIMI, [2026.12.25 11:44]
+🎄 Caros parceiros TIMI, vamos todos agir juntos!
+
+💐 Contactem proativamente os vossos gestores para se informarem sobre as condições de pedido de comparticipação de despesas com prendas de Natal e ofereçam aos amigos próximos uma prenda natalícia cheia de carinho.
+
+❤️ Façamos da partilha um hábito e do cuidado uma cultura de equipa, para que cada amigo possa sentir a sinceridade, o espírito de entreajuda e o calor da TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ddc23d15811ee7f8e9f08f973fb585b89c7aae5f705e6e4d2c7400c434bb4b91.png)
+[Contexto 2](../../assets/originals/fa0aaa5c59c1e13fcc02c6f34e1eed186ead3dc1f863ba65d59067696c80523a.png)
+[Contexto 3](../../assets/originals/4c428e96a206a70b2a031837a5de170bcaef6f3f62c2121b26a8a22cf9604e32.png)
+[Contexto 4](../../assets/originals/f208cf6d9347c5901c15de092dc6e3981cdbdbc7938a3033f6ef630f4e9129a2.png)
+[Contexto 5](../../assets/originals/cd41a9081f8b896f2f63c5ac7516177c84e1bc78d0059597e1a654f91d01d3e3.png)
+[Contexto 6](../../assets/originals/46fde728074b60d0dfcb529da2c343d84834c6f3115d59a029596185c91a3c31.png)
+[Contexto 7](../../assets/originals/317a985517f6a6bf89241c95a1a8edd125d98b6b573cb474a821b68f0122b38f.png)
+[Contexto 8](../../assets/originals/913ad476135dfb07e37dbee18ce10aacdb79dc49b989abd47e1a14e1a915b50e.png)
+[Contexto 9](../../assets/originals/ff47351d50e2e3fef4ffd0cab87927dbc7c68d7f5ae3768da0bd4732f1752d2d.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/4193eb1f3bc700e5ef3e5a2a6281dc018ae303c9e0850380aa97ac4a654eb4ae.png)
+
+```text
+TIMI, [2026.12.25 10:26]
+[ Foto ]
+
+TIMI, [2026.12.25 10:26]
+🎉 Uma equipa cheia de energia não existe sem a participação ativa de cada parceiro.
+
+🎁 Durante a época de Natal, esperamos que tomem a iniciativa de contactar os vossos gestores para se informarem sobre os pedidos de comparticipação de despesas com prendas e que participem ativamente nas atividades de partilha natalícia.
+
+❤️ Vamos agir de mãos dadas, levando alegria, carinho e espírito de entreajuda a mais pessoas!
+
+TIMI, [2026.12.25 10:32]
+[ Foto ]
+
+TIMI, [2026.12.25 10:32]
+🌟 Cada gesto de cuidado espontâneo é uma transmissão de energia positiva.
+
+🎄 Esperamos que cada parceiro TIMI aproveite esta oportunidade de Natal para contactar o seu gestor, informar-se sobre o pedido de comparticipação de despesas com prendas e enviar uma mensagem de felicitações natalícias aos amigos.
+
+❤️ Vamos, com uma atitude positiva e ações sinceras, construir juntos uma equipa calorosa e cheia de afeto!
+
+TIMI Mall — Administrador, [2026.12.25 10:43]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:43]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+TIMI, [2026.12.25 11:06]
+[ Foto ]
+
+TIMI, [2026.12.25 11:06]
+🎄 Um gesto de cuidado pode aquecer uma pessoa; uma partilha pode transmitir mais alegria.
+
+🎁 Os parceiros podem contactar proativamente os seus gestores para solicitar a comparticipação de despesas com prendas de Natal e partilhar a alegria festiva com os amigos próximos.
+
+❤️ Esperamos que o calor da TIMI não exista apenas dentro da equipa, mas que também chegue a mais amigos!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff47351d50e2e3fef4ffd0cab87927dbc7c68d7f5ae3768da0bd4732f1752d2d.png)
+[Contexto 2](../../assets/originals/f08e78269986708ede945e0119250284375a5b6450cfd3b844fb98020ed15d99.png)
+[Contexto 3](../../assets/originals/9ca814bdbd71073b508b7ad1c3bfa5c2807c06449eb90d31d8cc86141c1d785a.png)
+[Contexto 4](../../assets/originals/7c84aaada19f4fb0e20e1e28740e7fbd966756385d89bcc3b89d3f3c166db1d5.png)
+[Contexto 5](../../assets/originals/10de9ad5a118a48095b13714db9f75c7e950318f83c30cd85e706d0005d308bf.png)
+[Contexto 6](../../assets/originals/88a22ca7e570b1d58f29b82512c569c7501bc251c770dc82df9559d22e91442d.png)
+[Contexto 7](../../assets/originals/aa4602e80e1874a5c242094dd8264094d330501ffcb44de67ac4e86d84c6d529.png)
+[Contexto 8](../../assets/originals/4193eb1f3bc700e5ef3e5a2a6281dc018ae303c9e0850380aa97ac4a654eb4ae.png)
+
