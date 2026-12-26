@@ -2092,3 +2092,280 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2c84ab99cf12633f458d20a293c6a26203607035bec2201eccd379f7f668ae78.png)
 [Contexto 8](../../assets/originals/176aa310a7f1f1480738304adfc5b44b8bb6e3c32e3497d0d5184ba06735028a.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/ea4f54fc1a21b0e1127bca4c808b82ce4236d087494e2d421c28941f5b42058c.png)
+
+```text
+Scila, [2026.12.25 16:08]
+iPhone
+
+Hermes, [2026.12.25 16:08]
+iPhone
+
+Lavres, [2026.12.25 16:08]
+certo
+
+RenanSilva, [2026.12.25 16:08]
+18 pro Max
+
+silva, [2026.12.25 16:08]
+Usdt até iphone
+
+Duda, [2026.12.25 16:08]
+certo
+
+Vera Cruz, [2026.12.25 16:08]
+iphone
+
+António Gomes, [2026.12.25 16:08]
+Uma qualquer
+
+joao, [2026.12.25 16:08]
+Subir de nível é óptimo
+
+CordeiroElizeu, [2026.12.25 16:08]
+Experiência T7
+
+silva, [2026.12.25 16:08]
+t7 rs
+
+Flávia Mestre, [2026.12.25 16:08]
+Subir de nível
+
+Azorianguy, [2026.12.25 16:08]
+certo
+
+Hernani, [2026.12.25 16:08]
+subir
+
+ARL &ALA&JP, [2026.12.25 16:08]
+subir de nível
+
+Telma, [2026.12.25 16:08]
+só de ganhar um prêmio,  já está ótimo 😄
+
+Francisco, [2026.12.25 16:08]
+ok
+
+beto, [2026.12.25 16:08]
+Certo
+
+Gabriel Freitas, [2026.12.25 16:08]
+subir de nivel
+
+Manuel 👑, [2026.12.25 16:08]
+subir
+
+Francisco, [2026.12.25 16:08]
+ok
+
+Sara 🇧🇷, [2026.12.25 16:08]
+T8
+
+ira, [2026.12.25 16:08]
+ok
+
+MarDa, [2026.12.25 16:08]
+subir
+
+Tyele, [2026.12.25 16:08]
+iPhone
+
+Silva, [2026.12.25 16:08]
+subir
+
+Olivia, [2026.12.25 16:08]
+subir
+
+TIMI, [2026.12.25 16:10]
+[ Foto ]
+
+TIMI, [2026.12.25 16:10]
+Esta atividade estabeleceu vários tipos de recompensas, incluindo:
+
+20, 30, 50, 100, 200, 500 USDT
+Cupão de desconto de 10% em equipamentos
+Recompensa de isenção de 5% de taxa de serviço
+Duplicação da recompensa de recomendação
+Cupão de experiência de 3 dias para equipamentos T7 e T8
+iPhone 18
+iPhone Duo
+
+TIMI, [2026.12.25 16:10]
+Ter 3 oportunidades de sorteio significa que pode obter quaisquer 3 tipos de recompensas entre estas prendas.
+
+TIMI, [2026.12.25 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.25 16:10]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/176aa310a7f1f1480738304adfc5b44b8bb6e3c32e3497d0d5184ba06735028a.png)
+[Contexto 2](../../assets/originals/5700b020fd491119b0815438d995c13a1879f06073b3197d84b618f9ac644e82.png)
+[Contexto 3](../../assets/originals/b169ae69e8a00bec013ac0bb76200902c97efbaac555a946630637c3607b4a33.png)
+[Contexto 4](../../assets/originals/81446a6b533edec1dd21a87d481335b7e27e0a6eca41aebe8a35d795c27c10b4.png)
+[Contexto 5](../../assets/originals/a61a87d30d8a6ef00c450ce70a7e59a09c75359f4f1de25482303950a4585d55.png)
+[Contexto 6](../../assets/originals/33a757a0b9575fa6c537cb4222edf4b03d7df2ab8981d40f69b811ff42b8400e.png)
+[Contexto 7](../../assets/originals/f5d6ed03b3661f3a525319b3ab20e75d4fc5bc455efd73e78ba1928d40fcb5bd.png)
+[Contexto 8](../../assets/originals/ea4f54fc1a21b0e1127bca4c808b82ce4236d087494e2d421c28941f5b42058c.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/2d879e41bc74ce6c74ee60ee2d769734f9d185ea053001fddc1984c0b9246b80.png)
+
+```text
+Mirik, [2026.12.25 16:07]
+subir de nível
+
+Junior, [2026.12.25 16:07]
+seria ótimo
+
+frances, [2026.12.25 16:07]
+subir de nível
+
+Alexandra Joaquim, [2026.12.25 16:07]
+Subir de nível
+
+Jossh', [2026.12.25 16:07]
+iPhone
+
+Carlos, [2026.12.25 16:07]
+👍
+
+Levi, [2026.12.25 16:07]
+iPhone
+
+Genuino, [2026.12.25 16:07]
+certo
+
+MBarber, [2026.12.25 16:07]
+Certo
+
+Nascimento, [2026.12.25 16:08]
+certo
+
+Lorenzo, [2026.12.25 16:08]
+T4
+
+Antonio Jimenez, [2026.12.25 16:08]
+fhone
+
+ismael, [2026.12.25 16:08]
+iPhone
+
+Patricia A, [2026.12.25 16:08]
+iPhone, dinheiro ou desconto taxa de saque
+
+Bertha Perez Machiz, [2026.12.25 16:08]
+certo
+
+Jean Farias, [2026.12.25 16:08]
+muito bom
+
+Bete, [2026.12.25 16:08]
+ótimo
+
+Mary B., [2026.12.25 16:08]
+desde 50 usdt ate um fonhe
+
+Mily, [2026.12.25 16:08]
+iPhone e dinheiro
+
+Cleo, [2026.12.25 16:08]
+Subir de nível
+
+Nayane, [2026.12.25 16:08]
+Subir de nível
+
+Dudinha, [2026.12.25 16:08]
+iPhone?
+
+Davi, [2026.12.25 16:08]
+t6
+
+val, [2026.12.25 16:08]
+dinheiro
+
+Laura, [2026.12.25 16:08]
+seria ótimo
+
+João, [2026.12.25 16:08]
+iPhone
+
+Francisco, [2026.12.25 16:08]
+sim
+
+Mayeuris, [2026.12.25 16:08]
+subir nivel
+
+António Gomes, [2026.12.25 16:08]
+🚀⭐️
+
+Monteiro, [2026.12.25 16:08]
+iPhone 18
+
+Lopez, [2026.12.25 16:08]
+Subir de nível
+
+Fabíola Mourão, [2026.12.25 16:08]
+Dinheiro iPhone
+
+MBarber, [2026.12.25 16:08]
+Subir de nível
+
+Jessica, [2026.12.25 16:08]
+certo
+
+Jesus, [2026.12.25 16:08]
+18 pro max
+
+Scila, [2026.12.25 16:08]
+iPhone
+
+Hermes, [2026.12.25 16:08]
+iPhone
+
+Lavres, [2026.12.25 16:08]
+certo
+
+RenanSilva, [2026.12.25 16:08]
+18 pro Max
+
+silva, [2026.12.25 16:08]
+Usdt até iphone
+
+Duda, [2026.12.25 16:08]
+certo
+
+Vera Cruz, [2026.12.25 16:08]
+iphone
+
+António Gomes, [2026.12.25 16:08]
+Uma qualquer
+
+joao, [2026.12.25 16:08]
+Subir de nível é óptimo
+
+CordeiroElizeu, [2026.12.25 16:08]
+Experiência T7
+
+silva, [2026.12.25 16:08]
+t7 rs
+
+Flávia Mestre, [2026.12.25 16:08]
+Subir de nível
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea4f54fc1a21b0e1127bca4c808b82ce4236d087494e2d421c28941f5b42058c.png)
+[Contexto 2](../../assets/originals/7023d9e0214751372b63f6449ec29476527bc07e877781e169d68d6c5494a08b.png)
+[Contexto 3](../../assets/originals/500fb978add7aa79f3023ccdd1f7965fbc380799f51fdb229eb3b74a6e0a91c7.png)
+[Contexto 4](../../assets/originals/2f0e76511a8cf86ff96a2b3ad70474dd80ed8e90d94eb9f3445410ab62d32892.png)
+[Contexto 5](../../assets/originals/91cfa708bdf0446aa9422ecd0f6b0e2ff8b37d78cf2710d1c6635ec8792fc0eb.png)
+[Contexto 6](../../assets/originals/5d3524440a2c7d1d2e12fb1711e8ae73eb168ce1f0d7f50f644338c7e1a3358b.png)
+[Contexto 7](../../assets/originals/034365088970ef70987268751110dfdb1b4f50d7d3cd48383ade64d75963ad4e.png)
+[Contexto 8](../../assets/originals/2d879e41bc74ce6c74ee60ee2d769734f9d185ea053001fddc1984c0b9246b80.png)
+
