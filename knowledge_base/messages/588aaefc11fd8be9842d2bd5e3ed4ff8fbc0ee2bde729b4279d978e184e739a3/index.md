@@ -6610,3 +6610,118 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/6df547beb98f94d1cbe83a025aa392258e15e9f535aef6e244f74df01eca3288.png)
 [Contexto 9](../../assets/originals/69cf9e348e0ff65ac1d3dfbd2a54b11691c5657fa9d2ac3a87ac42debde1e9b6.png)
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/d71d2f97cae26cc2b53ffde5694a269201e476473ef83b39021c56d974ce4634.png)
+
+```text
+TIMI, [2026.12.25 13:59]
+[ Vídeo ]
+
+TIMI, [2026.12.25 13:59]
+[ Vídeo ]
+
+TIMI, [2026.12.25 13:59]
+🎉🎉🎉A parceira Dulce, de Lisboa, organizou um jantar presencial de equipa e promoveu ativamente a TIMI.
+
+O jantar presencial não só fortalece os laços entre os membros e permite partilhar experiências, como também dá a mais amigos a oportunidade de conhecerem a TIMI cara a cara, esclarecerem dúvidas e criarem confiança.
+
+Esperamos que todos organizem ativamente atividades semelhantes, para unir a força da equipa através do intercâmbio e impulsionar em conjunto o desenvolvimento da equipa!
+
+Nadisonc7, [2026.12.25 14:02]
+bom dia
+
+Margarida, [2026.12.25 14:10]
+[ Foto ]
+
+Margarida, [2026.12.25 14:11]
+A recompensa da comissão de convite já chegou. Vou ao sorteio.
+
+Ediney007, [2026.12.25 14:11]
+bom dia
+
+Margarida, [2026.12.25 14:12]
+[ Foto ]
+
+Andrea Bispo, [2026.12.25 14:12]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 14:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69cf9e348e0ff65ac1d3dfbd2a54b11691c5657fa9d2ac3a87ac42debde1e9b6.png)
+[Contexto 2](../../assets/originals/c59b018a22f5a3c6700f666460149735f3f1fac82757f220351f3b4ee1d301f0.png)
+[Contexto 3](../../assets/originals/bcf057e8bda1f2467b4252ef18758b62e964b82bd543a818f17836f7b56c96da.png)
+[Contexto 4](../../assets/originals/a49827063f46ac43336842d2d225abd5a857e5dd334c74524aaceca9df684896.png)
+[Contexto 5](../../assets/originals/7914c51159cf561f42e4f7ac46538446cb5d91e70165c0d92c315c7717e8f8ba.png)
+[Contexto 6](../../assets/originals/57a6fb533d858d5692063955f2644225483c7a858ac4bdb89d5fe94de4eec3c5.png)
+[Contexto 7](../../assets/originals/7e966874a1b8c90dc711952955e85591ce9338ef8710aebc295f530eba5738ea.png)
+[Contexto 8](../../assets/originals/d71d2f97cae26cc2b53ffde5694a269201e476473ef83b39021c56d974ce4634.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/115148a1d1e5ee8352f274d0e447876520bdfcf5efb046d92fa4fa05ba572d48.png)
+
+```text
+TIMI, [2026.12.25 13:27]
+🚀🚀🚀O parceiro Nuno, da região do Porto, organizou com sucesso um jantar com mais de 15 participantes.
+
+Esperamos que todos possam também agir proativamente, começar por partilhar com os amigos que vos rodeiam e acumular experiência em cada intercâmbio, criando novas oportunidades de desenvolvimento! 👏
+
+Marcia, [2026.12.25 13:34]
+😍
+
+Madalena, [2026.12.25 13:40]
+[ Foto ]
+
+Madalena, [2026.12.25 13:40]
+Consegui convidar um amigo para se juntar à TIMI como parceiro TIMI. A recompensa da comissão de convite já está na minha conta TIMI. Vou ao sorteio.
+
+Madalena, [2026.12.25 13:45]
+Sou a Madalena e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 30 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 525 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Madalena, [2026.12.25 13:45]
+[ Foto ]
+
+Madalena, [2026.12.25 13:45]
+[ Foto ]
+
+TIMI, [2026.12.25 13:59]
+[ Vídeo ]
+
+TIMI, [2026.12.25 13:59]
+[ Vídeo ]
+
+TIMI, [2026.12.25 13:59]
+🎉🎉🎉A parceira Dulce, de Lisboa, organizou um jantar presencial de equipa e promoveu ativamente a TIMI.
+
+O jantar presencial não só fortalece os laços entre os membros e permite partilhar experiências, como também dá a mais amigos a oportunidade de conhecerem a TIMI cara a cara, esclarecerem dúvidas e criarem confiança.
+
+Esperamos que todos organizem ativamente atividades semelhantes, para unir a força da equipa através do intercâmbio e impulsionar em conjunto o desenvolvimento da equipa!
+
+Nadisonc7, [2026.12.25 14:02]
+bom dia
+
+Margarida, [2026.12.25 14:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d71d2f97cae26cc2b53ffde5694a269201e476473ef83b39021c56d974ce4634.png)
+[Contexto 2](../../assets/originals/f0c7fec27404670b9ed10a122201577e6a6bb4b95d9453f323b612472862f561.png)
+[Contexto 3](../../assets/originals/0bc628fa4dd9e4cdddc0e33cba343edc23fc8e17f447550afea8890838cfe66a.png)
+[Contexto 4](../../assets/originals/e57b1e7214e317fc00f885f60d8d4700a1e4835ef11bba114ad5d5c77f05d2fa.png)
+[Contexto 5](../../assets/originals/baa4a2febbd12f330d3492388279da50c0b4c539e33db08066dc29596a771d28.png)
+[Contexto 6](../../assets/originals/c049c0c587b45f1829aaf7bacfc613e6b3ea1b1ef7aaa6649d2cb633b7e1738c.png)
+[Contexto 7](../../assets/originals/901e67808d066f59a4b3f3c180eaf093954212cb72165380da5173e4cc9cf381.png)
+[Contexto 8](../../assets/originals/115148a1d1e5ee8352f274d0e447876520bdfcf5efb046d92fa4fa05ba572d48.png)
+
