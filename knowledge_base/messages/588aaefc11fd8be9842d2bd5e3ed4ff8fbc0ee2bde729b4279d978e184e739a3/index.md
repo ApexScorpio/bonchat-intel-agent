@@ -8028,3 +8028,94 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e3f5e2eef3f1dcc790a44f329c13297e00b21ed65b813de61cfb1bfe5d090fc9.png)
 [Contexto 8](../../assets/originals/a3ad0604fcf95fe122a8f52c662ef4dbebaba3029bac20569e6c6316a905a433.png)
 
+## Bloco 156
+
+[Imagem de contexto](../../assets/originals/94d1421de9e655627a145b46e743ec802f0c7c6468fa014a3f1987595b3d1229.png)
+
+```text
+Ferreira, [2026.12.25 10:55]
+[ Foto ]
+
+Ferreira, [2026.12.25 10:56]
+[ Foto ]
+
+bruno silva, [2026.12.25 10:58]
+Bom dia
+
+Francisco, [2026.12.25 11:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 11:01]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 11:01]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 1 horas para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente do gestor da loja para depositar antecipadamente fundos suficientes na conta da TIMI Mall e participar pontualmente na compra, não deixem escapar esta oportunidade! 🚀
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a3ad0604fcf95fe122a8f52c662ef4dbebaba3029bac20569e6c6316a905a433.png)
+[Contexto 2](../../assets/originals/e619fc0e06c04955a07d7ae56a85bc2ffffcefdd9e9728fb2ab48a9b643d2565.png)
+[Contexto 3](../../assets/originals/1aa8779d0a2546d79c2a43360c975d6e0d36a5cc849e36c3d7cb63622f773a8e.png)
+[Contexto 4](../../assets/originals/61c0e14cd4fe128398b1ffa35e35e10c0784c4bcab531b13fb5dcabe76d6f9af.png)
+[Contexto 5](../../assets/originals/94a9c1e63f0825f291f76b3ccb931751f6002d86f4dcdee67a4039e2798bc703.png)
+[Contexto 6](../../assets/originals/86f86a7a1f1dff38610dae59d5ff102b2fc18c7a006c2c3524edfe238d9975eb.png)
+[Contexto 7](../../assets/originals/a599d346f4358cd2307512773bbaf3a05d72148ed0f61ce2173f13d2a798c5cf.png)
+[Contexto 8](../../assets/originals/94d1421de9e655627a145b46e743ec802f0c7c6468fa014a3f1987595b3d1229.png)
+
+## Bloco 157
+
+[Imagem de contexto](../../assets/originals/4eba8452d48a353e1f44182f592338e1e4d64a06f6cefdb508428a771d0ffb08.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.25 10:43]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:43]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+Patrícia, [2026.12.25 10:44]
+Sim, tens razão. Mas este membro não veio esclarecer nada, veio logo dizer mal da empresa. Acho que este comportamento não é adequado, porque a empresa ajuda-nos a ganhar dinheiro e ela diz que a empresa é má.
+
+Nuno Ferreira TIMI, [2026.12.25 10:51]
+Foi um mal entendido eu já fui explicar a nível particular e está esclarecido somos uma equipa com total apoio tanto da TIMI como do a Theodore portanto todas as pessoas que tenham de dizer seja o que for falem antes de mais com gestor como eu o faço e depois com seu agente é bom natal a todos
+
+Nuno Ferreira TIMI, [2026.12.25 10:54]
+Patrícia não foi essa a intenção acredite
+
+Ferreira, [2026.12.25 10:55]
+[ Foto ]
+
+Ferreira, [2026.12.25 10:55]
+[ Foto ]
+
+Ferreira, [2026.12.25 10:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bc254bfeaece2fd4e2892a830137c66efa119413e4adf8569107861034c22af3.png)
+[Contexto 2](../../assets/originals/0e7cdeb35d2c6f6f02fa62c8111708aac11e4d95f1465723055e12d6d51d67c6.png)
+[Contexto 3](../../assets/originals/500fb9848cdd4dc6274c6b43b92e8422d0e55f64b5b22af90cc9c480aa1a5cd5.png)
+[Contexto 4](../../assets/originals/2b9be83285318ea82ce7e4e5c7c7ba867c839c96ea79fce833c602f2174fbc1a.png)
+[Contexto 5](../../assets/originals/2adf18dc6ec1c3c604643f05a881e091011511e1e236d62e7c080a95e26df198.png)
+[Contexto 6](../../assets/originals/3272c4af672f4bec16903720a2eef63fab47b789e7fffee7853156e375a6a658.png)
+[Contexto 7](../../assets/originals/f987082f8fbe7be62aec99b8e304e54334a9f846930a56c6faa643f656567e3d.png)
+[Contexto 8](../../assets/originals/4eba8452d48a353e1f44182f592338e1e4d64a06f6cefdb508428a771d0ffb08.png)
+
