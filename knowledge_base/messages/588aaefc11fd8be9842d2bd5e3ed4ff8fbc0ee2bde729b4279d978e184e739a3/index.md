@@ -6411,3 +6411,100 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6ec365518f811831e663daa2dc2bee4bd40263bac0a4f2904f7c0019eb3e24b6.png)
 [Contexto 8](../../assets/originals/c5c15a02621043551cf5a05255eab6e46bfbbea786f45d01bfeaeefec102cc90.png)
 
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/8a2e974fcb913db20f1b73e4723965a8e16ff9df26d231abf9dc38395ce4e8d2.png)
+
+```text
+Sílvia Diogo, [2026.12.25 14:19]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.25 14:19]
+🎄 Caros parceiros TIMI, vamos todos agir juntos!
+
+💐 Contactem proativamente os vossos gestores para se informarem sobre as condições de pedido de comparticipação de despesas com prendas de Natal e ofereçam aos amigos próximos uma prenda natalícia cheia de carinho.
+
+❤️ Façamos da partilha um hábito e do cuidado uma cultura de equipa, para que cada amigo possa sentir a sinceridade, o espírito de entreajuda e o calor da TIMI!
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.25 14:19]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.25 14:21]
+Olá a todos, venho compartilhar com a família TIMI, a foto acima que indica o almoço que tive com meus amigos, para a expansão da marca e Recrutamento de parceiros.
+.
+.
+Foi óptimo o almoço, e feliz por estar na TIMI.
+Desejo Feliz Natal a todos.
+
+Margarida, [2026.12.25 14:24]
+[ Foto ]
+
+Margarida, [2026.12.25 14:25]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.25 14:25]
+Como conseguiu essas recompensas Margarida?
+
+silva, [2026.12.25 14:28]
+Boas festas cheio de saúde paz amor alegria 🎁🥂🍾🍷🎁
+
+TIMI, [2026.12.25 14:28]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dcb80be5f842dc1f458759eb2986116f9de29a37030c2f81b2cb7cb3eaf24616.png)
+[Contexto 2](../../assets/originals/35ddd58583c86c3d183fb95d1d62ba57ffa9e7696a444fea73bbed4918e1ae4a.png)
+[Contexto 3](../../assets/originals/4b2c11b36af41cf2228dc1ca2a5c5a3ba3b249f74dae3db1155d82cf09e96b5d.png)
+[Contexto 4](../../assets/originals/d2fdd4080e6814ddcaef74fc451c227b0b4eb8e4c4c40d26fc75b742a33a73e0.png)
+[Contexto 5](../../assets/originals/6584bd725f84d91aa2ba6a17df0703192adac864a6c6f4cfc7df78dd5957dfed.png)
+[Contexto 6](../../assets/originals/298087d57e3b59151a75b9cf45080ec36d94c05a4eb36c97a6260f0ae05a470c.png)
+[Contexto 7](../../assets/originals/8491c3c5a8399ce8f8e479977d80ead590237c1bd4eafb5786dc534940b388d0.png)
+[Contexto 8](../../assets/originals/8a2e974fcb913db20f1b73e4723965a8e16ff9df26d231abf9dc38395ce4e8d2.png)
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/44c3e0a4ec73d867e4c80041853659ca6104eec33e18f93a8a2f1ce0a69760a6.png)
+
+```text
+Sílvia Diogo, [2026.12.25 14:19]
+🎅 As prendas de Natal não são apenas uma surpresa, mas representam também uma lembrança e um voto de bons desejos.
+
+💐 Encorajamos todos a contactar proativamente os seus gestores para se informarem sobre o pedido de comparticipação de despesas com prendas de Natal e a preparar um gesto especial para os amigos que merecem ser valorizados.
+
+❤️ Que este Natal seja ainda mais bonito graças à nossa partilha!
+
+Sílvia Diogo, [2026.12.25 14:19]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.25 14:19]
+🎄 Caros parceiros TIMI, vamos todos agir juntos!
+
+💐 Contactem proativamente os vossos gestores para se informarem sobre as condições de pedido de comparticipação de despesas com prendas de Natal e ofereçam aos amigos próximos uma prenda natalícia cheia de carinho.
+
+❤️ Façamos da partilha um hábito e do cuidado uma cultura de equipa, para que cada amigo possa sentir a sinceridade, o espírito de entreajuda e o calor da TIMI!
+
+Sílvia Diogo, [2026.12.25 14:19]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.25 14:19]
+🎄 Caros parceiros TIMI, vamos todos agir juntos!
+
+💐 Contactem proativamente os vossos gestores para se informarem sobre as condições de pedido de comparticipação de despesas com prendas de Natal e ofereçam aos amigos próximos uma prenda natalícia cheia de carinho.
+
+❤️ Façamos da partilha um hábito e do cuidado uma cultura de equipa, para que cada amigo possa sentir a sinceridade, o espírito de entreajuda e o calor da TIMI!
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.25 14:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8a2e974fcb913db20f1b73e4723965a8e16ff9df26d231abf9dc38395ce4e8d2.png)
+[Contexto 2](../../assets/originals/678c9e6dad792b9b458d41c86181309f3c3df2725173b6cf4678e358305de12a.png)
+[Contexto 3](../../assets/originals/364a7bcc641c27cdd76004b5c4e8d5ba85f17b41a9fb66147bdd37c4b8588fc7.png)
+[Contexto 4](../../assets/originals/dab9f0cd492b9ca0c346102827923365b8302724df798eef790136c9faecc2fc.png)
+[Contexto 5](../../assets/originals/63280ecfbb15f28bb0d88459e948e859fd87b6f6b2147fd920728647751988c6.png)
+[Contexto 6](../../assets/originals/b60308b57b5960e8c9b910dcc5e90e112783dbc0898b32ed00cea2c5d0fb2473.png)
+[Contexto 7](../../assets/originals/ebb413f45a086cff6ebb7815278f5e68370b4bdcb31f5bfe4976571668083dde.png)
+[Contexto 8](../../assets/originals/44c3e0a4ec73d867e4c80041853659ca6104eec33e18f93a8a2f1ce0a69760a6.png)
+
