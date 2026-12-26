@@ -306,3 +306,91 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/844bf26456573d586b4e878a73b333109e11dba27502f0c771a0dc923c8dfedc.png)
 [Contexto 8](../../assets/originals/34c2ed658e00928e64106894f78b152c8f02029a139988f82b4a5b74d29d6ce6.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/5a2c005a4de8afb1a88609eb3748e8a831757e9cdcb7ed762ac1e92aa12853ea.png)
+
+```text
+ARL &ALA&JP, [2026.12.25 16:23]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.25 16:23]
+[ Foto ]
+
+Rafael Reis, [2026.12.25 16:24]
+@ARLEI_JR excelente 👏🏼👏🏼👏🏼
+
+TIMI, [2026.12.25 16:26]
+[ Vídeo ]
+
+TIMI, [2026.12.25 16:26]
+🎉🎉Parabéns ao Pedro, membro da equipa do gestor James Vick, por ter ganho no sorteio da sorte: iPhone 18! 🎉
+
+Esta é realmente uma boa notícia! Participem ativamente no sorteio da sorte, quem sabe se o próximo sortudo não será você! 🎁✨
+
+Wellington, [2026.12.25 16:26]
+@ARLEI_JR parabéns meu irmão! top demais! vamos pra cima!
+
+Kamila, [2026.12.25 16:27]
+Boa tarde! Feliz natal 🎄
+
+Williams, [2026.12.25 16:29]
+👍
+
+Alberto, [2026.12.25 16:33]
+[ Foto ]
+
+Nata, [2026.12.25 16:33]
+[ Foto ]
+
+Bernardino, [2026.12.25 16:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6c643a469c5d48e74e9a52af981b824489a7b2e8d76182e310cc2817d77aebb5.png)
+[Contexto 2](../../assets/originals/dc76568c402c958096ac945d4ff4eca16a8bb34e9d03c851b44b2b044f90981a.png)
+[Contexto 3](../../assets/originals/d4d3f9a480587dcdd47a9384f617320e71ed2f44f40c84158f4eb23b42d6d5d6.png)
+[Contexto 4](../../assets/originals/1687a5c282508d2e0300415d0d2b9fd6c6c5a8a2651408ebebacc6072b852b8e.png)
+[Contexto 5](../../assets/originals/5b7a83ae438ba456d7a480ab142d5b3f3ac627a93473ae772ab02e7fa53bfe05.png)
+[Contexto 6](../../assets/originals/3c996622b1c30e256f65dad01916ae3367aa90f0a6bf7e26e10e4515ab4eae9f.png)
+[Contexto 7](../../assets/originals/52c0ee2bea9e44516e27985a13332c7cbf6f4fa2eb6b21c11041fa3df6397264.png)
+[Contexto 8](../../assets/originals/5a2c005a4de8afb1a88609eb3748e8a831757e9cdcb7ed762ac1e92aa12853ea.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/06e857b643c7627dc408054927c012f2eb217fa5f47d32fc6fdfef8efa55fa3a.png)
+
+```text
+ARL &ALA&JP, [2026.12.25 16:23]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.25 16:23]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.25 16:23]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.25 16:23]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.25 16:23]
+[ Foto ]
+
+Rafael Reis, [2026.12.25 16:24]
+@ARLEI_JR excelente 👏🏼👏🏼👏🏼
+
+TIMI, [2026.12.25 16:26]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5a2c005a4de8afb1a88609eb3748e8a831757e9cdcb7ed762ac1e92aa12853ea.png)
+[Contexto 2](../../assets/originals/48be3f3fb4b4f5f9cff7fb9da70851fd07d13919849471d18bee37ddac405bb0.png)
+[Contexto 3](../../assets/originals/1fa7aaee62e841f698dfba4efcfc187a9fa35ed6aed37ee1ebe55188457383c8.png)
+[Contexto 4](../../assets/originals/f6d249dde16164c313fde1d1777e863710e175a4c83fcf3a558d83a48be72ed4.png)
+[Contexto 5](../../assets/originals/11135880551a1fd3630d7a7ed2c94e812431b40a45323179dd8e17dd990fafee.png)
+[Contexto 6](../../assets/originals/8a72b45e199c63519932b7d11cbc52eaab2936254ccd5fb5161c72dbf5f1c6d9.png)
+[Contexto 7](../../assets/originals/cc4e90898e355b6d1f4d2e49f015b941e4118f515a8f202af394f95f8b7abf10.png)
+[Contexto 8](../../assets/originals/06e857b643c7627dc408054927c012f2eb217fa5f47d32fc6fdfef8efa55fa3a.png)
+
