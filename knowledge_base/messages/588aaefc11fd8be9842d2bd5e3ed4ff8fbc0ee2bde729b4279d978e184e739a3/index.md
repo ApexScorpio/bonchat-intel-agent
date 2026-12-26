@@ -5716,3 +5716,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1d9cd7b145ea8459a3dbff30131ef99db6dbcbf3e2adefef6937b021b454ee15.png)
 [Contexto 8](../../assets/originals/e75415aafa7ec71d0122b80e894321db0f15e6e58b13ba253c0e59cfced0c9cc.png)
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/f5381c62106967e6aacdb31936eb855bcf0c89f0733afcfefb4c389e862f2a04.png)
+
+```text
+Sara, [2026.12.25 17:09]
+[ Foto ]
+
+Sara, [2026.12.25 17:09]
+A família ficou muito feliz com as prendas, Obrigado TIMI e ao meu gestor Theodore
+
+TIMI, [2026.12.25 17:13]
+[ Foto ]
+
+TIMI, [2026.12.25 17:13]
+🎄 Que este Natal seja cheio de amor, gratidão, surpresas e sorrisos!
+
+👏 Ofereçam prendas de Natal aos amigos e votos sinceros a todos!
+
+❤️ Que o calor da TIMI brilhe nesta época festiva tão especial!
+
+TIMI, [2026.12.25 17:23]
+[ Foto ]
+
+TIMI, [2026.12.25 17:23]
+🎄 Uma pequena surpresa pode iluminar o dia inteiro de um amigo!
+
+✨ Vamos transmitir alegria e bons votos através de prendas de Natal!
+
+❤️ Que o calor da TIMI entre na vida de mais pessoas através de cada prenda!
+
+Schulthza Gomes, [2026.12.25 17:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9e1aee02586cef9c327a4df283fa650bef5a9126f0e3c0a4354ecc263515ea2.png)
+[Contexto 2](../../assets/originals/42f30be998873be2d8c80af818c205f48dc48b2e7647a46ca8a218843294adfa.png)
+[Contexto 3](../../assets/originals/9b178cc79552d4ee3f770d96c2c8bdee74d0eb487d67fea9d068d1156fd39369.png)
+[Contexto 4](../../assets/originals/0be684eabbe95cea3ce74bc6b1e0ce9539cf4e44fe681abdb98c53bc7a25e516.png)
+[Contexto 5](../../assets/originals/b51344aedcd76cf26547bcefc12a060fd8b35edabe4a531f3e66461c12f4adac.png)
+[Contexto 6](../../assets/originals/0dc9fdafb9e8cc72aaa79494956534be0d58993e8470c23c7ba5c42ccff15b20.png)
+[Contexto 7](../../assets/originals/9204b887c69bfccf25ca933ce6b325318364a79a776c053dba60ec2cc3de02f8.png)
+[Contexto 8](../../assets/originals/f5381c62106967e6aacdb31936eb855bcf0c89f0733afcfefb4c389e862f2a04.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/90b3aea925a7227528a8bb42f74f010f0c31d4e065263c1327e5a2625c215b12.png)
+
+```text
+TIMI, [2026.12.25 16:53]
+[ Foto ]
+
+TIMI, [2026.12.25 16:53]
+🎄 Os bons votos não devem ficar apenas no coração!
+
+🎉Vamos expressar o nosso cuidado com prendas de Natal e surpreender os amigos!
+
+❤️ Que a sinceridade e o calor da TIMI acompanhem mais pessoas!
+
+simone, [2026.12.25 17:03]
+[ Foto ]
+
+Sara, [2026.12.25 17:09]
+[ Foto ]
+
+Sara, [2026.12.25 17:09]
+[ Foto ]
+
+Sara, [2026.12.25 17:09]
+A família ficou muito feliz com as prendas, Obrigado TIMI e ao meu gestor Theodore
+
+TIMI, [2026.12.25 17:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0fe8699021fe81a3c36cc6eea9125438aab95bfec860b5fb4ae5ea7793f1f6f9.png)
+[Contexto 2](../../assets/originals/e67a6be3b93cd8061447c573fe7df53654f149dc4be86fda0ad86f44f4c07214.png)
+[Contexto 3](../../assets/originals/aa8696ca514f997d53c2be04c0f6efb92f62f9826526e7c9d36643d5b3f803a8.png)
+[Contexto 4](../../assets/originals/f1e345c35c637241831fb9e8829953938cdb681e7e95d9b01e6eddff966516c8.png)
+[Contexto 5](../../assets/originals/4f2f39b604027c23f81cae01f04fd52ffd1aaf51aefa4eacdcb766e0f15f16eb.png)
+[Contexto 6](../../assets/originals/9db6abace7e3e716716fb7f99a69f761df7f9d06a0221d18de52299f78739d47.png)
+[Contexto 7](../../assets/originals/7a6b09d4d7fe334b98e6154faa2edf3c6067c6cd4f389798bcd1e8b238060ee5.png)
+[Contexto 8](../../assets/originals/90b3aea925a7227528a8bb42f74f010f0c31d4e065263c1327e5a2625c215b12.png)
+
