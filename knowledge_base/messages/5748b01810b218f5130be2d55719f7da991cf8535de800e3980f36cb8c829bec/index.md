@@ -4186,3 +4186,76 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/5658e4b8f9919df53570c819ab6aa54612e1130e9c06c041e4b1b1a74f820ea7.png)
 [Contexto 8](../../assets/originals/3008541d17eec99f2dd0bc18b27d76509652640f6877975a339148847ad2d51c.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/6c1817e737a2a932218f551acd09c5c570f739398a0aeca453f6c5e1c65eec7f.png)
+
+```text
+Santiago, [2026.12.25 13:48]
+[ Foto ]
+
+Santiago, [2026.12.25 13:48]
+[ Foto ]
+
+Santiago, [2026.12.25 13:48]
+Desejo um feliz Natal e próspero ano novo a todos
+
+jak, [2026.12.25 13:48]
+vamos apoiar o gestor Alex como o melhor do ano feliz natal a todos e obrigado TiMi
+
+Yolanda, [2026.12.25 13:49]
+código da bicicleta só segunda feira 
+código secreto tem tido sim
+13hrs e as 16hrs
+
+sirlene, [2026.12.25 13:51]
+[ Foto ]
+
+sirlene, [2026.12.25 13:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/300d592e016091d2b4121caee4248168ee331cc7448731e0877a467e7c56bd27.png)
+[Contexto 2](../../assets/originals/da59ac0d55a723bf601e2121f2d886737a4a1f29ef094d72254c0a67f23c9e03.png)
+[Contexto 3](../../assets/originals/9ea0851c769b14dfe1f738cc73ac2bffc1061b0d9fb68d9b85eab2e1d4f40ea3.png)
+[Contexto 4](../../assets/originals/834a15d8cf2751114742f6b64a14b2106c5721e2680531fa16b5c12760a4f37f.png)
+[Contexto 5](../../assets/originals/0a97a18c49abd4ba2514a594984c8f406a8712d07b1a2878567adfc6704c3d65.png)
+[Contexto 6](../../assets/originals/047ac314a1bb17ddeb079462936ad52965dd09738000377e964ba60a02d84f32.png)
+[Contexto 7](../../assets/originals/e2c5a8076aa285b2157ac8aeeeaae2df3dc25160ad3ff5c98bd1059118e3dc5f.png)
+[Contexto 8](../../assets/originals/6c1817e737a2a932218f551acd09c5c570f739398a0aeca453f6c5e1c65eec7f.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/f99b2b1195abceb7a6a65ff60a371cd40853dd2da7c299de35c86b7eb9a196ce.png)
+
+```text
+Santiago, [2026.12.25 13:48]
+[ Foto ]
+
+Santiago, [2026.12.25 13:48]
+[ Foto ]
+
+Santiago, [2026.12.25 13:48]
+[ Foto ]
+
+Santiago, [2026.12.25 13:48]
+[ Foto ]
+
+Santiago, [2026.12.25 13:48]
+[ Foto ]
+
+Santiago, [2026.12.25 13:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b92c446af5b6fae2ad381f997998b5703cd07d76cc76ce5262777289ee77a8ba.png)
+[Contexto 2](../../assets/originals/fe07a00e1a95a5545b68a574eb22d655fafe4674a198351bc7fde262d5fcf3e7.png)
+[Contexto 3](../../assets/originals/295cce2ad216b63b4c7ee648d147184d36937f00bb694ab31af9403ca7f5b3ed.png)
+[Contexto 4](../../assets/originals/b7c78ca24ef042d72554481f70aee28a790ec22b68e589bd63e72c0409636734.png)
+[Contexto 5](../../assets/originals/83c8eb56af2ef304deae7ab688f2f0a7b30ba77d4e1a2d20054b215719a0e576.png)
+[Contexto 6](../../assets/originals/0ae1954f8fd383511eba6a46edb094ef25544666b97ba89e613e3033693dab4b.png)
+[Contexto 7](../../assets/originals/6724c7e0e601f043229c23ecd7ff06fe7adf390270071b1831cf64fbc1ff074e.png)
+[Contexto 8](../../assets/originals/f99b2b1195abceb7a6a65ff60a371cd40853dd2da7c299de35c86b7eb9a196ce.png)
+
