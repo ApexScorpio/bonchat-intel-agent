@@ -7362,3 +7362,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cc5afe006271b57e06fa66abfe016fca600c0378b9b46e1db7ae778d3f7dc0e5.png)
 [Contexto 8](../../assets/originals/cd6e0cb099ac434947ea5d0ff8e88f96f31a735a933e40ae9dfe8102f8fbfaf9.png)
 
+## Bloco 118
+
+[Imagem de contexto](../../assets/originals/fe224ecff5056953ec8c9599b15c48f85a44f570ce65223e6663dfb09695fa8a.png)
+
+```text
+Rosana Sousa, [2026.12.25 10:39]
+[ Foto ]
+
+Rosana Sousa, [2026.12.25 10:39]
+Ajude um membro da equipe a fazer um pedido 😉
+
+Carlos Almeida, [2026.12.25 10:43]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:43]
+[ Foto ]
+
+Carlos Almeida, [2026.12.25 10:44]
+Obrigado ao meu gestor. A recompensa da comissão de convite já está na minha conta TIMI.
+
+Ana Rodrigues, [2026.12.25 10:45]
+Parabéns
+
+Carlos Almeida, [2026.12.25 10:46]
+[ Vídeo ]
+
+Carlos Almeida, [2026.12.25 10:46]
+Sou o André e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 100 USDT
+
+📈 Recompensas acumuladas de hoje: 755 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+isabelle, [2026.12.25 10:54]
+bonjour
+
+Célia, [2026.12.25 10:56]
+[ Foto ]
+
+Célia, [2026.12.25 10:56]
+Um dia feliz a minha equipe recebeu um novo membro
+
+Célia, [2026.12.25 10:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cd6e0cb099ac434947ea5d0ff8e88f96f31a735a933e40ae9dfe8102f8fbfaf9.png)
+[Contexto 2](../../assets/originals/05abc1f97632a33b80827acae12dbc14cdd31d875190613fab62ec5407857b93.png)
+[Contexto 3](../../assets/originals/28845cf2ad4d2eded734fae9af9f112fbebac32a4afe3dd5876e524470126fc5.png)
+[Contexto 4](../../assets/originals/961c3d806f8d3abef798ecee541395ee305406cfd61f987f8713c91a5ce200bf.png)
+[Contexto 5](../../assets/originals/667408a1d8056f2778e74dbaa8c3fc4e3db7b6164966b44a036137560b9b4594.png)
+[Contexto 6](../../assets/originals/c9dde141c0974633b853ecfd370c4c248350ce38ac17c444b119d444dcffcc3f.png)
+[Contexto 7](../../assets/originals/559e507bd78d0059d8a4802b5c4e4612452fd745945c15768530e0d79f3788a6.png)
+[Contexto 8](../../assets/originals/fe224ecff5056953ec8c9599b15c48f85a44f570ce65223e6663dfb09695fa8a.png)
+
+## Bloco 119
+
+[Imagem de contexto](../../assets/originals/20921b290398905f45c5993dfba6278eb6f15e42a79798322c095e66f2425cf5.png)
+
+```text
+André, [2026.12.25 10:32]
+[ Foto ]
+
+André, [2026.12.25 10:32]
+[ Foto ]
+
+André, [2026.12.25 10:32]
+[ Foto ]
+
+André, [2026.12.25 10:33]
+Sou o André e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 30 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 525 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Ciso, [2026.12.25 10:36]
+Bom dia TlMl, e feliz natal a todos
+
+Rosana Sousa, [2026.12.25 10:39]
+[ Foto ]
+
+Rosana Sousa, [2026.12.25 10:39]
+Ajude um membro da equipe a fazer um pedido 😉
+
+Carlos Almeida, [2026.12.25 10:43]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e8142dc493265b2ba2d626d8141b012f5140184a2ea41ac9c8a76dc048e875e3.png)
+[Contexto 2](../../assets/originals/3cb938e76798d7d5a6ef835145b678cd40327a6a0a82c8b692d23d55f1ed77f0.png)
+[Contexto 3](../../assets/originals/dda68ac257ed0589386ddc68b1f19c888e7719aa3b9b29ff13dca4bd48e02723.png)
+[Contexto 4](../../assets/originals/a65cd305cefbe7c94da515e8f35b75e0190c80b1eff13700a27d4b430d3163cf.png)
+[Contexto 5](../../assets/originals/a2ea669cdfa243780f2d26b4ddf3e7dcb21b30daa78e8d497ebc0a713acaf633.png)
+[Contexto 6](../../assets/originals/3e8125503ac8f56f3ebe6113d8d07026bdc2c0a504484900d35fc8375a4c9f3e.png)
+[Contexto 7](../../assets/originals/b8c6b9af019c549ba5db846bcc92399aff7a1640395d41b8ff3360acd4d71734.png)
+[Contexto 8](../../assets/originals/20921b290398905f45c5993dfba6278eb6f15e42a79798322c095e66f2425cf5.png)
+
