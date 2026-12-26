@@ -6508,3 +6508,105 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ebb413f45a086cff6ebb7815278f5e68370b4bdcb31f5bfe4976571668083dde.png)
 [Contexto 8](../../assets/originals/44c3e0a4ec73d867e4c80041853659ca6104eec33e18f93a8a2f1ce0a69760a6.png)
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/fd457143787fe46678267e7d073fa29c8410c5b351c470d88e7689d492f636a9.png)
+
+```text
+TIMI--NO.08, [2026.12.25 14:18]
+O Natal é um dia cheio de alegria e bênçãos; espero que todos o possam passar felizes com a família. Quanto aos reembolsos de jantares, peço a todos que distingam bem entre jantares de família pessoais e atividades de equipa organizadas pela empresa: a consoada de família da véspera de Natal não deve ser apresentada como despesa de jantar da empresa. Todos os reembolsos têm de ser verdadeiros e razoáveis; o departamento financeiro vai verificar rigorosamente.
+
+Além disso, as despesas com os presentes de Natal que solicitaram já foram todas reembolsadas. Lembrem-se: os presentes servem para oferecer à família e aos amigos, transmitindo votos de festas, e não para tirar proveito próprio. Depois de comprados, têm de ser efetivamente oferecidos, não podem ficar para uso próprio. Se se verificar irregularidade, a empresa tratará o assunto com seriedade; em casos graves, a relação de cooperação será imediatamente rescindida. Ao oferecer os presentes, tirem fotografias e partilhem-nas com o gerente e no grupo, para facilitar a confirmação da execução da atividade.
+
+A empresa está disposta a continuar a dar apoio a todos, mas espera também que valorizem esta confiança, cooperem com boa-fé, se respeitem mutuamente e mantenham em conjunto um bom ambiente na equipa.
+
+Sílvia Diogo, [2026.12.25 14:19]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.25 14:19]
+🎄 Um gesto de cuidado pode aquecer uma pessoa; uma partilha pode transmitir mais alegria.
+
+🎁 Os parceiros podem contactar proativamente os seus gestores para solicitar a comparticipação de despesas com prendas de Natal e partilhar a alegria festiva com os amigos próximos.
+
+❤️ Esperamos que o calor da TIMI não exista apenas dentro da equipa, mas que também chegue a mais amigos!
+
+Sílvia Diogo, [2026.12.25 14:19]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.25 14:19]
+🎅 As prendas de Natal não são apenas uma surpresa, mas representam também uma lembrança e um voto de bons desejos.
+
+💐 Encorajamos todos a contactar proativamente os seus gestores para se informarem sobre o pedido de comparticipação de despesas com prendas de Natal e a preparar um gesto especial para os amigos que merecem ser valorizados.
+
+❤️ Que este Natal seja ainda mais bonito graças à nossa partilha!
+
+Sílvia Diogo, [2026.12.25 14:19]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.25 14:19]
+🎄 Caros parceiros TIMI, vamos todos agir juntos!
+
+💐 Contactem proativamente os vossos gestores para se informarem sobre as condições de pedido de comparticipação de despesas com prendas de Natal e ofereçam aos amigos próximos uma prenda natalícia cheia de carinho.
+
+❤️ Façamos da partilha um hábito e do cuidado uma cultura de equipa, para que cada amigo possa sentir a sinceridade, o espírito de entreajuda e o calor da TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/44c3e0a4ec73d867e4c80041853659ca6104eec33e18f93a8a2f1ce0a69760a6.png)
+[Contexto 2](../../assets/originals/9d11f28c22bb2a165b7b2b433fb9c80a619ac0454111ad9940ea6c39a8146d21.png)
+[Contexto 3](../../assets/originals/37dde2f8e482ace391c9e7aa8cba83f03277918854a46dab76a9dd21114f5ba9.png)
+[Contexto 4](../../assets/originals/c59d361096de323f4dc4e2c1e905139465eac989e57cbd43ecdc3163292608c6.png)
+[Contexto 5](../../assets/originals/f90ff5ddcd63e5e23df4a01c38c4f183d97ff38321e06e0e5b5129b16c441c45.png)
+[Contexto 6](../../assets/originals/5b912cf8162d4890f984cf2bf8d76209f014c95c81777b0fe469b88510a06f96.png)
+[Contexto 7](../../assets/originals/6999e5218f43ab345ef41f864e6fca1751e71bdd23666a28d62e9e9c0e436a4c.png)
+[Contexto 8](../../assets/originals/fd457143787fe46678267e7d073fa29c8410c5b351c470d88e7689d492f636a9.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/69cf9e348e0ff65ac1d3dfbd2a54b11691c5657fa9d2ac3a87ac42debde1e9b6.png)
+
+```text
+Andrea Bispo, [2026.12.25 14:12]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 14:16]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 14:16]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+TIMI--NO.08, [2026.12.25 14:18]
+O Natal é um dia cheio de alegria e bênçãos; espero que todos o possam passar felizes com a família. Quanto aos reembolsos de jantares, peço a todos que distingam bem entre jantares de família pessoais e atividades de equipa organizadas pela empresa: a consoada de família da véspera de Natal não deve ser apresentada como despesa de jantar da empresa. Todos os reembolsos têm de ser verdadeiros e razoáveis; o departamento financeiro vai verificar rigorosamente.
+
+Além disso, as despesas com os presentes de Natal que solicitaram já foram todas reembolsadas. Lembrem-se: os presentes servem para oferecer à família e aos amigos, transmitindo votos de festas, e não para tirar proveito próprio. Depois de comprados, têm de ser efetivamente oferecidos, não podem ficar para uso próprio. Se se verificar irregularidade, a empresa tratará o assunto com seriedade; em casos graves, a relação de cooperação será imediatamente rescindida. Ao oferecer os presentes, tirem fotografias e partilhem-nas com o gerente e no grupo, para facilitar a confirmação da execução da atividade.
+
+A empresa está disposta a continuar a dar apoio a todos, mas espera também que valorizem esta confiança, cooperem com boa-fé, se respeitem mutuamente e mantenham em conjunto um bom ambiente na equipa.
+
+Sílvia Diogo, [2026.12.25 14:19]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.25 14:19]
+🎄 Um gesto de cuidado pode aquecer uma pessoa; uma partilha pode transmitir mais alegria.
+
+🎁 Os parceiros podem contactar proativamente os seus gestores para solicitar a comparticipação de despesas com prendas de Natal e partilhar a alegria festiva com os amigos próximos.
+
+❤️ Esperamos que o calor da TIMI não exista apenas dentro da equipa, mas que também chegue a mais amigos!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fd457143787fe46678267e7d073fa29c8410c5b351c470d88e7689d492f636a9.png)
+[Contexto 2](../../assets/originals/5bd5abb8a758af21e963e98901649717484d8f828425bd7754afc4dcb3f6ab7c.png)
+[Contexto 3](../../assets/originals/760f6448324355aeffb46d51f15eced467922ddca6886ed4da6b6d6fd69b45e1.png)
+[Contexto 4](../../assets/originals/0c3a486cf70914510b6d8aa47a253f6efc06971146541ab4fbe5a0b7162d45ad.png)
+[Contexto 5](../../assets/originals/eb0c6379811c111286589e50d7a4ff9b4a4a2f9b0c363512c25d0278f05569ff.png)
+[Contexto 6](../../assets/originals/b14aaa61bc3dbca4dc471787542d7812c004846e9b42546e1f4dab6c21695439.png)
+[Contexto 7](../../assets/originals/a2a3a0a6401340b27abc9129d4e7dd4387e69079dad46f5d3a12a2a699ed54af.png)
+[Contexto 8](../../assets/originals/6df547beb98f94d1cbe83a025aa392258e15e9f535aef6e244f74df01eca3288.png)
+[Contexto 9](../../assets/originals/69cf9e348e0ff65ac1d3dfbd2a54b11691c5657fa9d2ac3a87ac42debde1e9b6.png)
+
