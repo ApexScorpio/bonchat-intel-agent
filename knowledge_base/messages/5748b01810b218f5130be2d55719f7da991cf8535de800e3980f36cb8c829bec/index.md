@@ -152,3 +152,87 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d62a94691dfe9532f38367b093f95003926e99c00c66967c2b6386ffd210736b.png)
 [Contexto 8](../../assets/originals/84767f6ef566a5dd27caad2c1ac484d891576c69aae980c6e496a967634b4801.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/b5a61afd18d5e26ea96e1b9ee1730b1abc14634022d888ecd9a25f0c7b5bba2d.png)
+
+```text
+Silva, [2026.12.25 22:25]
+[ Foto ]
+
+Silva, [2026.12.25 22:25]
+[ Foto ]
+
+Helena, [2026.12.25 22:28]
+Também comprei presentes de Natal e pretendo amanhã ir entregá-los aos meus amigos e vizinhos
+
+TIMI, [2026.12.25 22:50]
+[ Vídeo ]
+
+TIMI, [2026.12.25 22:50]
+🎉 Parabéns à excelente parceira Sofia, da equipa do gestor James Vick, pela promoção bem-sucedida a agente de nível 4!
+
+Esperamos que mais parceiros tomem a Sofia como exemplo, aprendam proativamente, ajam ativamente, melhorem continuamente as suas capacidades de gestão, ajudem os membros da equipa a crescer em conjunto e alcancem, com resultados concretos, a sua próxima superação!
+
+TIMI, [2026.12.25 22:50]
+[ Vídeo ]
+
+TIMI, [2026.12.25 22:50]
+🎉🎉🎉A Elisabete parceira Isabel partilha que, desde que se juntou à empresa TIMI, já fez um total de 50 levantamentos de fundos.
+
+TIMI, [2026.12.25 22:50]
+[ Foto ]
+
+TIMI, [2026.12.25 22:50]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/84767f6ef566a5dd27caad2c1ac484d891576c69aae980c6e496a967634b4801.png)
+[Contexto 2](../../assets/originals/69269213b55de09656e88ef1a0209ec095d7d2a16144ea384ebe5947ad01edb6.png)
+[Contexto 3](../../assets/originals/29f5448f3922fdd64f0c6257397d7d1eb8d85d94a7ab6c61092a0ed88c5a415b.png)
+[Contexto 4](../../assets/originals/7f3e4b093ae2e9d11a34ec8f02945dd4db1a6119d624ed904d5456706fdbab49.png)
+[Contexto 5](../../assets/originals/b190687ce98fd5df93eee81e572640bd6630f4b7818fcebaddcaec2f5ac26730.png)
+[Contexto 6](../../assets/originals/42e8f03418206270f4d055e73c54e4d8f9691b37b825eb37765ecf9b315fce3e.png)
+[Contexto 7](../../assets/originals/6015c788ffb34bbab0a0fb16f3e38f93f847c5ce6304b0eb2346e742bba25644.png)
+[Contexto 8](../../assets/originals/b5a61afd18d5e26ea96e1b9ee1730b1abc14634022d888ecd9a25f0c7b5bba2d.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/b7461e197ad19747a039aa456be94f35c8cdcda5f848567cb79e64aaddbec528.png)
+
+```text
+Rui Lopes, [2026.12.25 22:24]
+[ Foto ]
+
+Rui Lopes, [2026.12.25 22:24]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Silva, [2026.12.25 22:25]
+[ Foto ]
+
+Silva, [2026.12.25 22:25]
+[ Foto ]
+
+Silva, [2026.12.25 22:25]
+[ Foto ]
+
+Silva, [2026.12.25 22:25]
+[ Foto ]
+
+Helena, [2026.12.25 22:28]
+Também comprei presentes de Natal e pretendo amanhã ir entregá-los aos meus amigos e vizinhos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a26d0c4e432a7359626c6258d2dea3a12d12122772219bac0893cbc045dd0695.png)
+[Contexto 2](../../assets/originals/85eef47d27d3e51d4983284f642efa9928380094518ce5da70cdbcaa79292858.png)
+[Contexto 3](../../assets/originals/d341113a652b7bf6cf4d5d91b99ce999469b36278a9ed0931881c356cfca1824.png)
+[Contexto 4](../../assets/originals/f5aa0ceaf52135c9e3a5b5a0a56795500157ad83a67fcc2e69fd1785834b27eb.png)
+[Contexto 5](../../assets/originals/8268440e0530b05beae46f97297146e82ee246607c624d87faf1f8599a15116f.png)
+[Contexto 6](../../assets/originals/4bfd05e0de126f9630376caabc7f106cbe47a84a2d643859c6925cd8ea2a4d09.png)
+[Contexto 7](../../assets/originals/99f4b08a9a1f4c39f255dfaf4b026091a22bb8bfc4c8b8a40d03b4f5b7b0932a.png)
+[Contexto 8](../../assets/originals/b7461e197ad19747a039aa456be94f35c8cdcda5f848567cb79e64aaddbec528.png)
+
