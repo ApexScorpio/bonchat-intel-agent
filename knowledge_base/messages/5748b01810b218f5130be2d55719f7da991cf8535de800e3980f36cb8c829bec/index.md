@@ -7176,3 +7176,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/49a0e5f27d2cbf86218146c3dcbdf59deeb72bae1ead794611c92c6551667f71.png)
 [Contexto 8](../../assets/originals/f3bfcbac3e18e039e78e0c11298ce8571a13939a9000897b9c06a2ada5c39117.png)
 
+## Bloco 114
+
+[Imagem de contexto](../../assets/originals/d4ffc752693052e1ccc8e34e4598d693a6f051cd61f7387d09ef7b0087e45f65.png)
+
+```text
+Max, [2026.12.25 11:07]
+[ Foto ]
+
+Daniele, [2026.12.25 11:07]
+[ Foto ]
+
+Max, [2026.12.25 11:07]
+Obrigado TIMI e Obrigado Theodore por me proporcionar esse presente 🤩💚✅
+
+Aline, [2026.12.25 11:09]
+[ Vídeo ]
+
+Sally, [2026.12.25 11:10]
+Feliz Natal a todos🌲
+
+igor, [2026.12.25 11:11]
+feliz natal a todos
+
+TIMI, [2026.12.25 11:11]
+[ Foto ]
+
+TIMI, [2026.12.25 11:11]
+🎅 As prendas de Natal não são apenas uma surpresa, mas representam também uma lembrança e um voto de bons desejos.
+
+💐 Encorajamos todos a contactar proativamente os seus gestores para se informarem sobre o pedido de comparticipação de despesas com prendas de Natal e a preparar um gesto especial para os amigos que merecem ser valorizados.
+
+❤️ Que este Natal seja ainda mais bonito graças à nossa partilha!
+
+António, [2026.12.25 11:12]
+bom diaaa
+
+Duda, [2026.12.25 11:12]
+bom dia e feliz Natal
+
+Célia, [2026.12.25 11:13]
+[ Foto ]
+
+Célia, [2026.12.25 11:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f1f5fb6d327de540c64e67a72f4df929172ee9fda57af6f958e520305958b5be.png)
+[Contexto 2](../../assets/originals/e994e391e3cf1804b61119962a64817a9733d5a6090b835a900032d71e0f8d7f.png)
+[Contexto 3](../../assets/originals/2ddd994f4bfb368f64b848336eba0dcce633bac30e56d864b56cd6ef0be5f2f6.png)
+[Contexto 4](../../assets/originals/9bbc4f0881375773ed6eac46429398adcdc4d7d759bab36a6e38440dbc8532a2.png)
+[Contexto 5](../../assets/originals/439a1e98690389bc6cb0adecacc9cdbdf9c25daedb6bb1948915bfc3e216bc98.png)
+[Contexto 6](../../assets/originals/bfa8117e18a79795b5e166135882a8b491dbe50b3bc2de13a7feb8b2f2ca973c.png)
+[Contexto 7](../../assets/originals/2ba93cf134b597be8ccd031dad6be578e94a81c1daa2052bdd64fa971ac9fecc.png)
+[Contexto 8](../../assets/originals/d4ffc752693052e1ccc8e34e4598d693a6f051cd61f7387d09ef7b0087e45f65.png)
+
+## Bloco 115
+
+[Imagem de contexto](../../assets/originals/7e29a6d74c7a03663cbe81574abfdc05c77f774e42aa07721a039b13e14118d4.png)
+
+```text
+Aline, [2026.12.25 11:06]
+[ Foto ]
+
+Max, [2026.12.25 11:07]
+[ Foto ]
+
+Max, [2026.12.25 11:07]
+[ Foto ]
+
+Max, [2026.12.25 11:07]
+[ Foto ]
+
+Daniele, [2026.12.25 11:07]
+[ Foto ]
+
+Max, [2026.12.25 11:07]
+Obrigado TIMI e Obrigado Theodore por me proporcionar esse presente 🤩💚✅
+
+Aline, [2026.12.25 11:09]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d4ffc752693052e1ccc8e34e4598d693a6f051cd61f7387d09ef7b0087e45f65.png)
+[Contexto 2](../../assets/originals/fd7675d28d3f2c18a99e8bd0617334f835009e81fc86aa57724d7daee75376c2.png)
+[Contexto 3](../../assets/originals/46470ea621ecf32e0fcab6232aae1ac470c60a8d374a5d26f07f3ce6c04e4f68.png)
+[Contexto 4](../../assets/originals/34922c4058f7102e0a89272281d12c0f166c416b79767b4ad55144aa599acc68.png)
+[Contexto 5](../../assets/originals/f2890753aedc9f09fb1e08f131ab67b0115af61c08d5f4759daf7a6ace5a90dd.png)
+[Contexto 6](../../assets/originals/e3d5d7e498ad06092b6bc0b731d945aca2f23974319ba21867a1bd8bb5f67299.png)
+[Contexto 7](../../assets/originals/03853ba6a5d9c85b78741047f906db31b02c85a187ac5dd03ea58322dae6e955.png)
+[Contexto 8](../../assets/originals/7e29a6d74c7a03663cbe81574abfdc05c77f774e42aa07721a039b13e14118d4.png)
+
