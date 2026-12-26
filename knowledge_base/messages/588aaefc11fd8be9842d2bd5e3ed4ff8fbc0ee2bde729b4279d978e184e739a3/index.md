@@ -6335,3 +6335,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/aac8aa8bd83974488f3287428b9a271c0dcaf8090ebec2d2542cdd1bb590a66e.png)
 [Contexto 8](../../assets/originals/716f6f440ed53eb16d7a6eb55fbf433108bb9dd0fe27b9c114764696165790a4.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/6966b66f3e829faeb50f91e54bfc03fbf6ae629a06af6ea5c8f873689c9b5321.png)
+
+```text
+Teresa, [2026.12.25 14:39]
+[ Foto ]
+
+Teresa, [2026.12.25 14:40]
+[ Foto ]
+
+Martim, [2026.12.25 14:42]
+[ Foto ]
+
+Martim, [2026.12.25 14:42]
+[ Foto ]
+
+Martim, [2026.12.25 14:42]
+[ Foto ]
+
+TIMI, [2026.12.25 14:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/716f6f440ed53eb16d7a6eb55fbf433108bb9dd0fe27b9c114764696165790a4.png)
+[Contexto 2](../../assets/originals/2211f9f4852acb10d3fab3cd79282e090b64bfd37495aba7a0da243b07446aab.png)
+[Contexto 3](../../assets/originals/36536f5dc5bc4acf69ddfe981f41d35882bf1ad633749445f90b539c5e2e8b81.png)
+[Contexto 4](../../assets/originals/6c428d1dc82121980bf52a02a66220bc7b9e70855b7c67ad0c96dc8be304161a.png)
+[Contexto 5](../../assets/originals/2a5a58f36a53ef6daaf36e7003fee7ad552002e81a1484a0d635884ac84c4445.png)
+[Contexto 6](../../assets/originals/80838c8d6bf17e1a2143160892d8b3a9eda5605b8e816d1c0bdccf4e9d049c2c.png)
+[Contexto 7](../../assets/originals/20922880506032851e3005a321000db27920a653a620ac14297a33b9d611b7ae.png)
+[Contexto 8](../../assets/originals/6966b66f3e829faeb50f91e54bfc03fbf6ae629a06af6ea5c8f873689c9b5321.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/c5c15a02621043551cf5a05255eab6e46bfbbea786f45d01bfeaeefec102cc90.png)
+
+```text
+Margarida, [2026.12.25 14:25]
+[ Foto ]
+
+𝕬𝖞𝖗𝖙𝖔𝖓7, [2026.12.25 14:25]
+Como conseguiu essas recompensas Margarida?
+
+silva, [2026.12.25 14:28]
+Boas festas cheio de saúde paz amor alegria 🎁🥂🍾🍷🎁
+
+TIMI, [2026.12.25 14:28]
+[ Foto ]
+
+TIMI, [2026.12.25 14:28]
+🎁 O Natal não é apenas um dia para receber prendas, mas também um dia para partilhar amor!
+Vamos tomar a iniciativa de oferecer surpresas de Natal aos amigos próximos!
+❤️ Que a alegria passe de amigo para amigo e que o calor da TIMI acompanhe cada pessoa!
+
+Teresa, [2026.12.25 14:39]
+[ Foto ]
+
+Teresa, [2026.12.25 14:40]
+[ Foto ]
+
+Martim, [2026.12.25 14:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6966b66f3e829faeb50f91e54bfc03fbf6ae629a06af6ea5c8f873689c9b5321.png)
+[Contexto 2](../../assets/originals/5372bb96793cf28812d019518be04b836e3b8eb4f748e22e33bc5d08c0ee14aa.png)
+[Contexto 3](../../assets/originals/15782ef0e4216a207a249394bd737de64652360539854ed379734652a39e1eba.png)
+[Contexto 4](../../assets/originals/3e5a686613c8b2c2f1126fd8b42a02a5fd4c794797f66ca058171bddb7160e9e.png)
+[Contexto 5](../../assets/originals/e573c6cff9be602b9294114db5c6e5971afe46d1a09fd1a9b105dc25c65f04b2.png)
+[Contexto 6](../../assets/originals/b0d27bed2ca7b1764d3fb83e98e8a201478d04f25789501213e3a9825741b4ab.png)
+[Contexto 7](../../assets/originals/6ec365518f811831e663daa2dc2bee4bd40263bac0a4f2904f7c0019eb3e24b6.png)
+[Contexto 8](../../assets/originals/c5c15a02621043551cf5a05255eab6e46bfbbea786f45d01bfeaeefec102cc90.png)
+
