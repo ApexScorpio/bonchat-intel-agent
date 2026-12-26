@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "scan_key": "5748b01810b218f5130be2d55719f7da991cf8535de800e3980f36cb8c829bec",
+  "channel": "TIMI--NO.08",
+  "target_date": "2026-12-25",
+  "scan_since": "2026-12-25",
+  "collector_version": 6,
+  "coverage_policy": "exact_calendar_day_v1",
+  "purpose": null,
+  "scope_id": null,
+  "read_complete": false,
+  "traversal_complete": false,
+  "full_calendar_day_complete": false,
+  "captured_at": "2026-12-26T02:22:51.887799",
+  "coverage": {
+    "complete": false,
+    "reason": "leitura por lotes em curso",
+    "hashes": [],
+    "native_dates": [
+      "2026-12-25"
+    ],
+    "continuity_confirmed_pairs": 0,
+    "text_source": "bonchat_native_copy",
+    "acquisition_mode": "native_selection_batch_v1"
+  },
+  "source": "bonchat_native_copy",
+  "native_text_complete": true,
+  "complete": false,
+  "native_message_copy_complete": false,
+  "blocks": [
+    {
+      "block_id": "8d1be95c9d90a59d7438fa7caa0306b706a2d830e578c14eed845d6dc193cd8c",
+      "file": "blocks/8d1be95c9d90a59d7438fa7caa0306b706a2d830e578c14eed845d6dc193cd8c.json",
+      "raw_sha256": "c53d13257278f68b62346cc4e9e2a82e933c18d11ad108eea15975e650258d2a",
+      "frame_hash": "8bae9aa94d9d45fdc8365384ef6cce640951a98c786e8bc822f9c3acc470b8c8",
+      "context_frames": [
+        "8bae9aa94d9d45fdc8365384ef6cce640951a98c786e8bc822f9c3acc470b8c8"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "frame_hash": "8bae9aa94d9d45fdc8365384ef6cce640951a98c786e8bc822f9c3acc470b8c8",
+      "original_sha256": "4d903818ff434112dd551ae80e103e7daa0a989fdec3cf5d10b8f562700e78ae",
+      "image": "knowledge_base/assets/originals/4d903818ff434112dd551ae80e103e7daa0a989fdec3cf5d10b8f562700e78ae.png"
+    }
+  ],
+  "missing_native_frames": [],
+  "incomplete_native_frames": [],
+  "copy_confirmations": [],
+  "native_errors": [],
+  "normal_message_copy_complete": false,
+  "known_message_audit": {
+    "applicable": true,
+    "source_available": true,
+    "anchors": [
+      {
+        "code": "289528",
+        "day": "2026-12-25",
+        "slot": "13",
+        "observed_clock": "131340",
+        "proof_sha256": "dbe86d2451b09d1eb7b160b7a6cd7fee26c52be5ef090abae9b2c222185b70cd",
+        "source": "guardian_confirmed_native_code_capture"
+      },
+      {
+        "code": "210036",
+        "day": "2026-12-25",
+        "slot": "16",
+        "observed_clock": "161527",
+        "proof_sha256": "f26919a830345cb31b68ffe3f1e84097d38dbcec470d87aa5475f47ee407a51f",
+        "source": "guardian_confirmed_native_code_capture"
+      }
+    ],
+    "found": [],
+    "missing": [
+      "289528",
+      "210036"
+    ]
+  },
+  "complete_with_asset_exceptions": false
+}
