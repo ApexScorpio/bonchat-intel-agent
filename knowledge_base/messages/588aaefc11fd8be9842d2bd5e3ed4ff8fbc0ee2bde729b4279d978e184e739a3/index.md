@@ -2729,3 +2729,174 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c1637c6cd60acbb20d49dcfeaf69f4dc4bf206f49cf0ad2c71f3b5a25fca7018.png)
 [Contexto 8](../../assets/originals/9da02f3a0160f7900d5d9082324ca6da9f2942447fd75db730a1b139001c5c96.png)
 
+## Bloco 44
+
+[Imagem de contexto](../../assets/originals/06340d4d170de720d6824c6aa02ad74112ea45bf47fd3c68ff0738b9477fde45.png)
+
+```text
+Theodore, [2026.12.25 21:13]
+[ Foto ]
+
+Theodore, [2026.12.25 21:13]
+Quer seja um novo parceiro que acabou de aderir à TIMI, quer seja um membro que já tem uma equipa e assume mais responsabilidades, todos devem pensar seriamente nos seus objetivos de desenvolvimento para a próxima fase.
+
+Theodore, [2026.12.25 21:14]
+Deseja aumentar o seu rendimento pessoal ou construir a sua própria equipa?
+
+Theodore, [2026.12.25 21:14]
+Espera alcançar melhores oportunidades de promoção ou assumir mais responsabilidades no desenvolvimento do negócio? Estes objetivos têm de começar a ser concretizados a partir de agora, passo a passo, através de ações concretas.
+
+Theodore, [2026.12.25 21:15]
+2026 está a chegar ao fim e 2027 abrirá também uma nova fase de desenvolvimento. Não podemos ficar apenas pelos resultados alcançados no passado; temos de olhar para o futuro e planear antecipadamente. O desenvolvimento pessoal não dispensa o esforço próprio, e o fortalecimento da equipa também não dispensa a participação e a colaboração de cada membro.
+
+Theodore, [2026.12.25 21:15]
+Espero que, no novo ano, veja mais parceiros a aprender proativamente e a partilhar ativamente, mais equipas a alcançar avanços e mais membros a obter o reconhecimento e as recompensas da empresa através do seu próprio esforço.
+
+Theodore, [2026.12.25 21:16]
+Por fim, desejo novamente a todos um Feliz Natal, boa saúde e felicidade familiar! E desejo também a cada parceiro da TIMI novos objetivos e novos avanços em 2027.
+
+Theodore, [2026.12.25 21:17]
+A reunião desta noite termina aqui. A seguir, podem partilhar algumas coisas interessantes e imagens de Natal. Dentro de cinco minutos, vou enviar uma recompensa da sorte — como habitualmente, quem tiver o número terminado em 68 pode receber um perfume no valor de 100 dólares.
+
+Richar, [2026.12.25 21:18]
+Construir uma equipa
+
+Jessica, [2026.12.25 21:18]
+Construir equipa
+
+michele, [2026.12.25 21:18]
+construir equipe
+
+Gustavo Gomes, [2026.12.25 21:18]
+obrigado theodore
+
+Paulo, [2026.12.25 21:18]
+chegar a agente
+
+Teixeira, [2026.12.25 21:18]
+Obrigada! Feliz Natal a todos e um bom ano 🥳
+
+Williams, [2026.12.25 21:18]
+👍
+
+Rosamila, [2026.12.25 21:18]
+obrigada chefe
+
+Juliana, [2026.12.25 21:18]
+Feliz Natal a todos
+
+Richar, [2026.12.25 21:18]
+feliz navidad 🌲
+
+michele, [2026.12.25 21:18]
+feliz natal a todos
+
+SCruz, [2026.12.25 21:18]
+reunião construtiva...muito bom...
+
+construir equipa
+
+obrigado Theodore...
+
+Feliz Natal para todos
+
+Miguel, [2026.12.25 21:18]
+Obrigado
+
+cruz, [2026.12.25 21:18]
+obrigado
+
+Quaresma, [2026.12.25 21:18]
+feliz natal 😅
+
+João silva, [2026.12.25 21:18]
+OK
+
+Tiago, [2026.12.25 21:18]
+Obrigado Theodore
+
+Janaina Cordeiro, [2026.12.25 21:18]
+Feliz Natal
+
+Mily, [2026.12.25 21:18]
+Chegar a agenda
+
+simone, [2026.12.25 21:18]
+Feliz Natal a todos
+
+Célia, [2026.12.25 21:18]
+Obrigado Feliz Natal
+
+Juliana, [2026.12.25 21:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9da02f3a0160f7900d5d9082324ca6da9f2942447fd75db730a1b139001c5c96.png)
+[Contexto 2](../../assets/originals/b9e779f4a33f657211553423683c959f64aca49782e69ee3eb1d5f85fda1830a.png)
+[Contexto 3](../../assets/originals/7a275a9c4d2d6b07aff28a30a4589225b5b937da904c342d88ac1b0920229414.png)
+[Contexto 4](../../assets/originals/dbfae3773e731891ad5e3b9f7ba04a61e3145a238f7b5d9927fb0f97256a021e.png)
+[Contexto 5](../../assets/originals/283d06cc588a2097f89939f334c5c488583d9f2518da9ff25b71a3bf65e1a45c.png)
+[Contexto 6](../../assets/originals/e479cb6f4808b665b47df150620f1c634c52181d35826beb7a8854e07f91c18d.png)
+[Contexto 7](../../assets/originals/96a7c963cf182a10728644950406b02d104a2dfeefaaca4faf72af2cd97fe035.png)
+[Contexto 8](../../assets/originals/06340d4d170de720d6824c6aa02ad74112ea45bf47fd3c68ff0738b9477fde45.png)
+
+## Bloco 45
+
+[Imagem de contexto](../../assets/originals/d1458d9dd6570e00472f3da0cbc26b4688d25edde7e0f0908c8b53b4dd926679.png)
+
+```text
+Theodore, [2026.12.25 21:09]
+Além disso, ao fim de semana é possível ativar o equipamento e efetuar levantamentos normalmente. Ao apresentarem, é indispensável explicar claramente as condições relevantes, para garantir que os participantes as compreendem plenamente.
+
+Theodore, [2026.12.25 21:10]
+[ Foto ]
+
+Theodore, [2026.12.25 21:10]
+Além disso, a empresa está atualmente a realizar a atividade de sorteio de Natal. Podem estar atentos às imagens da atividade publicadas; espero que, enquanto aproveitam o ambiente festivo, participem também plenamente nas várias atividades organizadas pela empresa para todos.
+
+Theodore, [2026.12.25 21:11]
+A seguir, vou partilhar com todos um tema diretamente relacionado com o desenvolvimento futuro de cada parceiro: o plano de recompensas anuais de 2026.
+
+Theodore, [2026.12.25 21:11]
+[ Foto ]
+
+Theodore, [2026.12.25 21:11]
+Com a entrada de 2026 na sua fase final, a empresa criou especialmente várias recompensas anuais, destinadas a distinguir os parceiros que ao longo do ano se destacaram, foram proativos e contribuíram para a construção da equipa e o desenvolvimento do negócio.
+
+Theodore, [2026.12.25 21:12]
+Os critérios específicos de elegibilidade, o número de vagas e a atribuição das recompensas ficam sujeitos às regras oficialmente publicadas pela empresa e ao resultado final da avaliação.
+
+Theodore, [2026.12.25 21:12]
+Espero que todos não vejam estas recompensas apenas como um prémio em dinheiro, mas antes como o reconhecimento da empresa pelo desempenho excelente e um incentivo para o desenvolvimento futuro.
+
+Theodore, [2026.12.25 21:13]
+Por trás de cada honra está sempre um investimento contínuo, uma ação proativa e resultados concretos.
+
+Theodore, [2026.12.25 21:13]
+[ Foto ]
+
+Theodore, [2026.12.25 21:13]
+Quer seja um novo parceiro que acabou de aderir à TIMI, quer seja um membro que já tem uma equipa e assume mais responsabilidades, todos devem pensar seriamente nos seus objetivos de desenvolvimento para a próxima fase.
+
+Theodore, [2026.12.25 21:14]
+Deseja aumentar o seu rendimento pessoal ou construir a sua própria equipa?
+
+Theodore, [2026.12.25 21:14]
+Espera alcançar melhores oportunidades de promoção ou assumir mais responsabilidades no desenvolvimento do negócio? Estes objetivos têm de começar a ser concretizados a partir de agora, passo a passo, através de ações concretas.
+
+Theodore, [2026.12.25 21:15]
+2026 está a chegar ao fim e 2027 abrirá também uma nova fase de desenvolvimento. Não podemos ficar apenas pelos resultados alcançados no passado; temos de olhar para o futuro e planear antecipadamente. O desenvolvimento pessoal não dispensa o esforço próprio, e o fortalecimento da equipa também não dispensa a participação e a colaboração de cada membro.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/06340d4d170de720d6824c6aa02ad74112ea45bf47fd3c68ff0738b9477fde45.png)
+[Contexto 2](../../assets/originals/461b12d9ba6047e59412975e1e4dc11de29b1d45a1a24055bafed84b1a690eeb.png)
+[Contexto 3](../../assets/originals/086f442f625cebaf27bf2ce704f0337f5146936c52c4df08486764b061e344ae.png)
+[Contexto 4](../../assets/originals/279a308e2230ff30bbd685ec41990e405d032a5e355917afdeb484d6ee100008.png)
+[Contexto 5](../../assets/originals/9870d6babf196df87d0d951b1adc50a2a7e8e15630049b9e330bec3e2ba35e1b.png)
+[Contexto 6](../../assets/originals/0daa7e3b07af3986208ea1f24d03b54bee89e29bb3b506b55c9b4dd06477db55.png)
+[Contexto 7](../../assets/originals/0337c5f9aac2dc748c55afcf04a98d659654d1fa8f02030f1c6828eac678e3b8.png)
+[Contexto 8](../../assets/originals/c90d53892682ef623d330708a60526f3f0c2f88f930200c9612d40332a295b92.png)
+[Contexto 9](../../assets/originals/d1458d9dd6570e00472f3da0cbc26b4688d25edde7e0f0908c8b53b4dd926679.png)
+
