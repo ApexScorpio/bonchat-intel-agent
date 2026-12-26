@@ -7099,3 +7099,80 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/f5cb7f5f4f70287d0c8c40cf3ff7512d31a36c4d4d35e04b25580e54928076a5.png)
 [Contexto 9](../../assets/originals/3090a7efd7cfac0f687045a9cb3a1387a9691acd2cb0e27a544a849e3072393e.png)
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/ffc44a07120bd8c9fd92b7bd65fb730943101301dfe20efd32d3ab0c52920d92.png)
+
+```text
+Célia, [2026.12.25 11:15]
+Obrigado TIMI não só recebi 195USDT de comissão de recrutamento como também ganhei 30+50+500USDT no sorteio num total de 775USDT
+
+Aline, [2026.12.25 11:16]
+[ Foto ]
+
+Aline, [2026.12.25 11:16]
+[ Foto ]
+
+Aline, [2026.12.25 11:16]
+[ Foto ]
+
+Aline, [2026.12.25 11:16]
+[ Foto ]
+
+Aline, [2026.12.25 11:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3090a7efd7cfac0f687045a9cb3a1387a9691acd2cb0e27a544a849e3072393e.png)
+[Contexto 2](../../assets/originals/6d49fda1348f5acb6f971ce9c6f6e671b257ed5911d598d9eb77fc4fd0d2cc7a.png)
+[Contexto 3](../../assets/originals/54105346a3781f04ebfb40b885b198b02e96b40be0ca5ba034b449e769f80f91.png)
+[Contexto 4](../../assets/originals/1ed0bdbadfcea2a0286c412b96ff0740f946125e5db708c6980c7d4afd7ba7b6.png)
+[Contexto 5](../../assets/originals/ae41ae87f90cbc050f3aecd7a4558c246a681682bc1beb9919fbe1aa464ecec9.png)
+[Contexto 6](../../assets/originals/ae04ca3cc0eba5fe925d4a51bb783e89001716796eb9c6c2b47fb097580845d4.png)
+[Contexto 7](../../assets/originals/835cb0dc24d74df7bc1b37e969699d456165f74274c0620a7d0cb094b57b43ed.png)
+[Contexto 8](../../assets/originals/ffc44a07120bd8c9fd92b7bd65fb730943101301dfe20efd32d3ab0c52920d92.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/f3bfcbac3e18e039e78e0c11298ce8571a13939a9000897b9c06a2ada5c39117.png)
+
+```text
+Célia, [2026.12.25 11:13]
+[ Foto ]
+
+Célia, [2026.12.25 11:13]
+[ Foto ]
+
+Célia, [2026.12.25 11:13]
+[ Foto ]
+
+Frank, [2026.12.25 11:13]
+um feliz natal para todos
+
+Mariama, [2026.12.25 11:13]
+Feliz Natal
+
+Mariama, [2026.12.25 11:14]
+iPhone 18 pro Mac
+
+Célia, [2026.12.25 11:15]
+Obrigado TIMI não só recebi 195USDT de comissão de recrutamento como também ganhei 30+50+500USDT no sorteio num total de 775USDT
+
+Aline, [2026.12.25 11:16]
+[ Foto ]
+
+Aline, [2026.12.25 11:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ffc44a07120bd8c9fd92b7bd65fb730943101301dfe20efd32d3ab0c52920d92.png)
+[Contexto 2](../../assets/originals/0c1976e074fa3889c60932a379e096964fd529f3d2ed755b29d079140ed1c45e.png)
+[Contexto 3](../../assets/originals/3e8a24880c19eb2a71d4f41fd7516e4aa3b2f64e5bd99f2d9df8c4325228ff48.png)
+[Contexto 4](../../assets/originals/bf4fd52a0e3938e291d8e370aed95ab3fdf1149e131ebe9dadd546c57ea2d368.png)
+[Contexto 5](../../assets/originals/1b0690bf01207a721011938006bd998cf8f079973b03db16459a9337296a8e07.png)
+[Contexto 6](../../assets/originals/f4b14119d0f6949e3236d5d7e755bac26e898792b94f239127d365bd6ab678a3.png)
+[Contexto 7](../../assets/originals/49a0e5f27d2cbf86218146c3dcbdf59deeb72bae1ead794611c92c6551667f71.png)
+[Contexto 8](../../assets/originals/f3bfcbac3e18e039e78e0c11298ce8571a13939a9000897b9c06a2ada5c39117.png)
+
