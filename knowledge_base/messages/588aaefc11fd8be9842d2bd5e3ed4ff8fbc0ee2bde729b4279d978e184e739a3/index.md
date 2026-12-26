@@ -3919,3 +3919,130 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1df9c38cbdd5afba8f29cec1c643b6ef448a7d9775a66b1cf86549c753b41f9d.png)
 [Contexto 8](../../assets/originals/cf8ee52f275d94b53d9219347bb47569df9ea0036b56248e6a3b5ec4c30e1c5a.png)
 
+## Bloco 60
+
+[Imagem de contexto](../../assets/originals/9931994d98dd3b6834933cc544b599dbfd9a51ba9d29548f4a7632276b21ff61.png)
+
+```text
+TIMI, [2026.12.25 19:40]
+[ Foto ]
+
+TIMI, [2026.12.25 19:40]
+🎁 Uma prenda transmite um gesto de bondade, uma partilha traz uma dose de alegria!
+
+🎊 Vamos participar ativamente na atividade de oferta de prendas de Natal e aquecer os amigos próximos!
+
+❤️ Que a equipa TIMI se torne uma grande família cheia de amor e bondade!
+
+Maurícia, [2026.12.25 19:48]
+[ Foto ]
+
+Maurícia, [2026.12.25 19:48]
+A recompensa da comissão de convite de 195 já chegou. Obrigado, gestor. Vou ao sorteio.
+
+Maurícia, [2026.12.25 19:49]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.25 19:50]
+📢 Aviso de reunião do grupo TIMI-68
+
+Caros parceiros, hoje às 21:00 vai realizar-se a reunião do grupo TIMI-68.
+
+Esta reunião serve principalmente para organizar as atividades de celebração de Natal, incluindo a distribuição de benefícios de Natal, entrega de presentes e surpresas festivas.
+
+Contamos com a vossa presença pontual para celebrarmos o Natal juntos. 🎄🎁
+
+Lopes, [2026.12.25 19:50]
+[ Foto ]
+
+TIMI, [2026.12.25 19:54]
+[ Vídeo ]
+
+TIMI, [2026.12.25 19:54]
+✨ O Natal é um momento maravilhoso de reunião, amizade e partilha!
+
+
+❤️ Participem ativamente e convidem os amigos à vossa volta a juntarem-se a esta festa de Natal, para sentirem juntos a alegria da época, o calor da equipa e novas oportunidades de cooperação!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf8ee52f275d94b53d9219347bb47569df9ea0036b56248e6a3b5ec4c30e1c5a.png)
+[Contexto 2](../../assets/originals/48177c438bc2c55842dde616a839cf7a0bbcf474ad9b98e43c2adba6197b7711.png)
+[Contexto 3](../../assets/originals/5b837703dd67fc484cf391c22da24a2bafc4a71fd329065a6118263703cfa355.png)
+[Contexto 4](../../assets/originals/a829f7deedbbb72391e2a091167a1db13d1de2d336fcfee6624cc302c4c611e7.png)
+[Contexto 5](../../assets/originals/8aefa290c256860df5ad7c7df3bb617b913f4b44201e128ff1fceecebd70680d.png)
+[Contexto 6](../../assets/originals/316709fa623b2535e3f13e15b0ef69a11e23ccbe323a389216fcf77fa1e5383e.png)
+[Contexto 7](../../assets/originals/4a6d7ba42853863fe27462cde46db1e35b27cffce01a62c5ace4f3491f21f2ed.png)
+[Contexto 8](../../assets/originals/9931994d98dd3b6834933cc544b599dbfd9a51ba9d29548f4a7632276b21ff61.png)
+
+## Bloco 61
+
+[Imagem de contexto](../../assets/originals/0a0c9ebb00b303935505f5f7291c8c0d6fac143a8a549fb1b438656ea588f106.png)
+
+```text
+TIMI, [2026.12.25 19:29]
+🎁 Cada parceiro é um mensageiro de carinho!
+
+🎉 Vamos oferecer prendas de Natal aos amigos e partilhar a felicidade da época festiva!
+
+❤️ Que o cuidado e o espírito de entreajuda da grande família TIMI cheguem cada vez mais longe!
+
+Geovanna, [2026.12.25 19:31]
+Olá a todos, eu sou Geovanna
+
+Hoje recrutei com sucesso o 5.º membro e fui promovido a Elite ( )!
+
+Já recebi ( 300) USDT do prémio do plano de crescimento de Elite ( ).
+
+🎁 Esta recompensa inclui a minha comissão de recrutamento, o prémio de promoção a agente e a recompensa de equipa de Elite ( 200).
+
+💰 Total desta recompensa: ( 500) USDT!
+
+Agradeço ao meu convidante ( Vitinho ) e ao gestor Theodore! Vou continuar a esforçar-me e a liderar a equipa para crescermos juntos! 👏
+
+Andreia, [2026.12.25 19:32]
+https://youtube.com/live/5dujjVZwi9E?is=kM1YGG3PMZlNKyMt
+
+TIMI, [2026.12.25 19:36]
+[ Foto ]
+
+TIMI, [2026.12.25 19:36]
+🎄 As coisas boas merecem ser partilhadas, e a alegria das festas deve ser vivida em conjunto com os amigos.
+
+🎁 Incentivamos todos a comunicar ativamente com o gestor para conhecer o processo de pedido dos custos do presente de Natal e preparar uma surpresa para os amigos à vossa volta.
+
+❤️ Para que mais pessoas conheçam a TIMI e sintam a sua cultura de companheirismo, e passem juntos um Natal acolhedor!
+
+Theodore, [2026.12.25 19:40]
+📢 Aviso de reunião do grupo TIMI-68
+
+Caros parceiros, hoje às 21:00 vai realizar-se a reunião do grupo TIMI-68.
+
+Esta reunião serve principalmente para organizar as atividades de celebração de Natal, incluindo a distribuição de benefícios de Natal, entrega de presentes e surpresas festivas.
+
+Contamos com a vossa presença pontual para celebrarmos o Natal juntos. 🎄🎁
+
+TIMI, [2026.12.25 19:40]
+[ Foto ]
+
+TIMI, [2026.12.25 19:40]
+🎁 Uma prenda transmite um gesto de bondade, uma partilha traz uma dose de alegria!
+
+🎊 Vamos participar ativamente na atividade de oferta de prendas de Natal e aquecer os amigos próximos!
+
+❤️ Que a equipa TIMI se torne uma grande família cheia de amor e bondade!
+
+Maurícia, [2026.12.25 19:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/53a7400c1aa25081b2f0e376281b9f78fbc5ae29c1295c2243e5f7b00eb3af17.png)
+[Contexto 2](../../assets/originals/639e4111b3608667094490cd23a60cb5120496c3e4c69e8dd334ce072499da66.png)
+[Contexto 3](../../assets/originals/19b68de6a97e08a0084bf9620a9837f5ce04231b7aec890e809c9c44e401c5e1.png)
+[Contexto 4](../../assets/originals/6571d993b6c94c2d9d88ad2ad348e2d10d02ce298b050bd0bef7859f218a172b.png)
+[Contexto 5](../../assets/originals/fe90f5348e46d99e45dd8070b38a9669f2cd11f189ccd4d913d1bf5379656cb1.png)
+[Contexto 6](../../assets/originals/04671f732ed4d4f50442c30859c7a6d30641860cb74854b65ddd8dd7f1d54902.png)
+[Contexto 7](../../assets/originals/209c191bbbb843e27040e9e8dec6c4aac7e201249940033cca3cb995496554b1.png)
+[Contexto 8](../../assets/originals/0a0c9ebb00b303935505f5f7291c8c0d6fac143a8a549fb1b438656ea588f106.png)
+
