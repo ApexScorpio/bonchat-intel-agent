@@ -2995,3 +2995,143 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4db2aa64a72047d66ec580548d2ea572f9c8b598b89973f706f16eb0b3756c6d.png)
 [Contexto 8](../../assets/originals/b515b0797c9d8270a2ef4c14b2a3eb5e5a41124980a03c46c7dd1c5074b6a32a.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/047a808b58777226c3aeca531084dbd60a663e2ffe2ade04ecb0461c8ef8c091.png)
+
+```text
+Paula Ferreira, [2026.12.25 21:01]
+[ Foto ]
+
+Gustavo Gomes, [2026.12.25 21:01]
+presente
+
+Theodore, [2026.12.25 21:01]
+Boa noite a todos os parceiros da TIMI!
+
+Theodore, [2026.12.25 21:01]
+Parece que todos estão a aproveitar bem o Natal esta noite e poucos parceiros estão na reunião. Espero que todos tenham umas boas festas e que na próxima possamos reunir-nos com mais parceiros!
+
+Theodore, [2026.12.25 21:02]
+[ Foto ]
+
+Theodore, [2026.12.25 21:02]
+Primeiro, permitam-me enviar a todos os mais sinceros votos de Natal! Feliz Natal para todos; que cada parceiro possa passar umas festas calorosas e agradáveis com a família e os amigos, e espero também que todos continuem a colher novas oportunidades, crescimento e realizações nesta grande família que é a TIMI.
+
+Theodore, [2026.12.25 21:03]
+O Natal é um dia de partilhar calor e transmitir bênçãos, e também uma boa oportunidade para revisitarmos o passado e olharmos para o futuro.
+
+Theodore, [2026.12.25 21:03]
+Hoje, quero aproveitar esta oportunidade para falar com todos sobre as atividades recentes de Natal, o desenvolvimento pessoal e da equipa, e também sobre as recompensas anuais que a empresa vai anunciar em breve.
+
+Theodore, [2026.12.25 21:03]
+Nos últimos dias, vi muitos parceiros a participar ativamente na atividade de presentes de Natal da empresa, a preparar os presentes com cuidado e a levar esta bênção de festas aos familiares, amigos, colegas e vizinhos.
+
+Theodore, [2026.12.25 21:04]
+Fiquei muito contente ao ver as fotografias da atividade partilhadas por todos. Um presente pode não ser grande, mas carrega consigo boa vontade e demonstra o apoio e a participação ativa de todos na atividade.
+
+Theodore, [2026.12.25 21:04]
+[ Foto ]
+
+Theodore, [2026.12.25 21:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9484944e87612a28bb7d6c1305b58c10f4845bd056163f0cf46e409b4c29c041.png)
+[Contexto 2](../../assets/originals/7158d133b45d71464df576575317d99f0a0cd72876362146bee603ecc53f3413.png)
+[Contexto 3](../../assets/originals/0b7952f1b4e49711125e42251f5aa89f1bb2db36c2431827320c9ef2d6aeba9d.png)
+[Contexto 4](../../assets/originals/ba12bf38d1e12ca10fc104f5b91a98dc52f76b27191fd33c4925f1c922df0f66.png)
+[Contexto 5](../../assets/originals/61aa2259335fd625e3548d1affac4155f675551f82c9671b3578f285f74c0059.png)
+[Contexto 6](../../assets/originals/0d77e7b7ba400a0c03b5da4ffaacbc529246a04731ab9f1d7c9bd0df97c6ca78.png)
+[Contexto 7](../../assets/originals/60b5935c96246d9ef6274d123267047290e2f29275491c81168242267a4396b8.png)
+[Contexto 8](../../assets/originals/047a808b58777226c3aeca531084dbd60a663e2ffe2ade04ecb0461c8ef8c091.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/eed29bd7ca956079d90530503157dab8ea83ee05f09500ba16772140ee20013a.png)
+
+```text
+Andreia, [2026.12.25 20:59]
+[ Foto ]
+
+JSoares, [2026.12.25 20:59]
+Bom Natal
+
+Lilia, [2026.12.25 20:59]
+Presente
+
+Rodrigues, [2026.12.25 21:00]
+eu.sou.alberto.presente
+
+Veronica bernardo, [2026.12.25 21:00]
+boa noite
+
+armelys, [2026.12.25 21:00]
+Boa noite
+
+Suely Domingues, [2026.12.25 21:00]
+Presente
+
+monteiro dos reis, [2026.12.25 21:00]
+boa noite
+
+RBP, [2026.12.25 21:00]
+[ Foto ]
+
+Agnalda, [2026.12.25 21:00]
+presente
+
+Lilia, [2026.12.25 21:00]
+[ Foto ]
+
+Amadeu, [2026.12.25 21:00]
+presente
+
+Ana Silva, [2026.12.25 21:00]
+Feliz Natal família Timi
+
+Daisy, [2026.12.25 21:00]
+Olá 👋🏻
+
+Ana Silva, [2026.12.25 21:00]
+🎄✨️🎄✨️
+
+Lopes, [2026.12.25 21:00]
+feliz natal para todos
+
+Zuleica, [2026.12.25 21:01]
+boa noite
+
+Max, [2026.12.25 21:01]
+presente
+
+Sílvia Diogo, [2026.12.25 21:01]
+Boa noite!!
+
+Paula Ferreira, [2026.12.25 21:01]
+[ Foto ]
+
+Gustavo Gomes, [2026.12.25 21:01]
+presente
+
+Theodore, [2026.12.25 21:01]
+Boa noite a todos os parceiros da TIMI!
+
+Theodore, [2026.12.25 21:01]
+Parece que todos estão a aproveitar bem o Natal esta noite e poucos parceiros estão na reunião. Espero que todos tenham umas boas festas e que na próxima possamos reunir-nos com mais parceiros!
+
+Theodore, [2026.12.25 21:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8d01900b45169a2bab11cd237a060c554d842f8b51936304ee7d057695585f41.png)
+[Contexto 2](../../assets/originals/987873209d1ba5bb79aff7c7ef381fb90b9c3003ad1ac8f5444a439a601612be.png)
+[Contexto 3](../../assets/originals/131e3adad2a06f765c41d45f3d546662a38687f1f7016ef0d7bdd9e89335626c.png)
+[Contexto 4](../../assets/originals/d03b14062fc27ed072c38a679c369e48a31efd9e143c3bff418bb0fa72b8442e.png)
+[Contexto 5](../../assets/originals/358451208cbde116da031424943ff8ea3876ca5c1819812cebf96c30bc482616.png)
+[Contexto 6](../../assets/originals/14921e0ed5d1e99890d70bc5a5b2dd1ab8365b87e332287072f8b1e647cdfc7d.png)
+[Contexto 7](../../assets/originals/156f7c65dda60f30e3abd5070c12450e4b6625b4b96fba55e228c9d962c40b13.png)
+[Contexto 8](../../assets/originals/eed29bd7ca956079d90530503157dab8ea83ee05f09500ba16772140ee20013a.png)
+
