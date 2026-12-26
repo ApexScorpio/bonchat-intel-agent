@@ -309,3 +309,140 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/378cd181b6265322acafa905d65374bc00cd628f48edc912ceee508d70e3b3d7.png)
 [Contexto 8](../../assets/originals/421fb1227bf10dfd65d91dfaa950d3487610d6bf5e364618f948dba1abafd8a5.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/da3840b314192e2d1468050e243b186e58675e9ee56dfd8c7ecfe96fac8cbb85.png)
+
+```text
+TIMI, [2026.12.25 15:09]
+[ Foto ]
+
+TIMI, [2026.12.25 15:09]
+🎁 Caros parceiros, vamos preparar uma surpresa de Natal especial para os amigos!
+
+❤️Que cada pessoa que receba a prenda sinta a alegria da época festiva!
+
+❤️ Transmitam o espírito de entreajuda e o calor da TIMI com um gesto de carinho!
+
+TIMI, [2026.12.25 15:41]
+[ Vídeo ]
+
+TIMI, [2026.12.25 15:41]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+TIMI, [2026.12.25 15:58]
+[ Foto ]
+
+TIMI, [2026.12.25 15:58]
+🎄 Queridos parceiros da TIMI, vamos partilhar a alegria do Natal!
+
+🎁 Ofereçam aos vossos amigos um presente de Natal preparado com carinho!
+
+❤️ Que cada surpresa transmita amizade e que cada coração sinta o calor e a alegria desta época tão especial!
+
+TIMI, [2026.12.25 16:25]
+[ Vídeo ]
+
+TIMI, [2026.12.25 16:25]
+🎉🎉Parabéns ao Pedro, membro da equipa do gestor James Vick, por ter ganho no sorteio da sorte: iPhone 18! 🎉
+
+Esta é realmente uma boa notícia! Participem ativamente no sorteio da sorte, quem sabe se o próximo sortudo não será você! 🎁✨
+
+TIMI, [2026.12.25 16:53]
+[ Foto ]
+
+TIMI, [2026.12.25 16:53]
+🎄 Os bons votos não devem ficar apenas no coração!
+
+🎉Vamos expressar o nosso cuidado com prendas de Natal e surpreender os amigos!
+
+❤️ Que a sinceridade e o calor da TIMI acompanhem mais pessoas!
+
+TIMI, [2026.12.25 17:13]
+[ Foto ]
+
+TIMI, [2026.12.25 17:13]
+🎄 Que este Natal seja cheio de amor, gratidão, surpresas e sorrisos!
+
+👏 Ofereçam prendas de Natal aos amigos e votos sinceros a todos!
+
+❤️ Que o calor da TIMI brilhe nesta época festiva tão especial!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/421fb1227bf10dfd65d91dfaa950d3487610d6bf5e364618f948dba1abafd8a5.png)
+[Contexto 2](../../assets/originals/86fd37c317debc31ae0778e2d001cee7f9e31fd0ae2dec5b737fcabd19a4c7a9.png)
+[Contexto 3](../../assets/originals/a73e2af44098c77455cf6be314091a7fd20586daeaffd6bd9d047e6f5e6e42c2.png)
+[Contexto 4](../../assets/originals/6c804e11003a36a987710b92aabc3f4a06b7ed2847f0b43be68834418a92885c.png)
+[Contexto 5](../../assets/originals/b3abcb1151e1f1a81b8f378a0c3cb733a94d38cf8809320ba2a4f63045d0074c.png)
+[Contexto 6](../../assets/originals/2831d5a5f4e0bc99fe55964c30481c0a22ac0cdc243eaab3892e022a3ec3819b.png)
+[Contexto 7](../../assets/originals/8b1e05d8c2c5debd0078a9a3bf1990df589e70940fa843b9069ac9abd4c2c65e.png)
+[Contexto 8](../../assets/originals/da3840b314192e2d1468050e243b186e58675e9ee56dfd8c7ecfe96fac8cbb85.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/ddc23d15811ee7f8e9f08f973fb585b89c7aae5f705e6e4d2c7400c434bb4b91.png)
+
+```text
+TIMI, [2026.12.25 11:35]
+🎄 Caros parceiros TIMI, vamos todos agir juntos!
+
+💐 Contactem proativamente os vossos gestores para se informarem sobre as condições de pedido de comparticipação de despesas com prendas de Natal e ofereçam aos amigos próximos uma prenda natalícia cheia de carinho.
+
+❤️ Façamos da partilha um hábito e do cuidado uma cultura de equipa, para que cada amigo possa sentir a sinceridade, o espírito de entreajuda e o calor da TIMI!
+
+TIMI, [2026.12.25 11:44]
+[ Foto ]
+
+TIMI, [2026.12.25 11:44]
+🎄 Caros parceiros TIMI, vamos todos agir juntos!
+
+💐 Contactem proativamente os vossos gestores para se informarem sobre as condições de pedido de comparticipação de despesas com prendas de Natal e ofereçam aos amigos próximos uma prenda natalícia cheia de carinho.
+
+❤️ Façamos da partilha um hábito e do cuidado uma cultura de equipa, para que cada amigo possa sentir a sinceridade, o espírito de entreajuda e o calor da TIMI!
+
+TIMI, [2026.12.25 14:27]
+[ Foto ]
+
+TIMI, [2026.12.25 14:28]
+🎁 O Natal não é apenas um dia para receber prendas, mas também um dia para partilhar amor!
+Vamos tomar a iniciativa de oferecer surpresas de Natal aos amigos próximos!
+❤️ Que a alegria passe de amigo para amigo e que o calor da TIMI acompanhe cada pessoa!
+
+TIMI, [2026.12.25 14:47]
+[ Foto ]
+
+TIMI, [2026.12.25 14:47]
+🎄 Neste Natal, não nos esqueçamos dos amigos que merecem a nossa atenção!
+
+❤️ Ofereçam uma prenda de Natal e expressem um voto sincero!
+
+❤️ Que a TIMI seja uma ponte para transmitir amor e carinho!
+
+TIMI, [2026.12.25 15:09]
+[ Foto ]
+
+TIMI, [2026.12.25 15:09]
+🎁 Caros parceiros, vamos preparar uma surpresa de Natal especial para os amigos!
+
+❤️Que cada pessoa que receba a prenda sinta a alegria da época festiva!
+
+❤️ Transmitam o espírito de entreajuda e o calor da TIMI com um gesto de carinho!
+
+TIMI, [2026.12.25 15:41]
+[ Vídeo ]
+
+TIMI, [2026.12.25 15:41]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/da3840b314192e2d1468050e243b186e58675e9ee56dfd8c7ecfe96fac8cbb85.png)
+[Contexto 2](../../assets/originals/45bc6a9a946d6e6e9c77df6008eaf1f89c4af2dc9df08aee29e17e81944cac6b.png)
+[Contexto 3](../../assets/originals/c22a548b36fd51d3a93c31a19478bdad9fbbd736d111c71ab50715f466fc3dae.png)
+[Contexto 4](../../assets/originals/08366bb5ea614d23cf81ee83cf5ae6306af9a881adb47376e152f6d4a4fba110.png)
+[Contexto 5](../../assets/originals/b9669e366c46767004be3cfd377651974f794685ec59f8b1b540ecc852c486be.png)
+[Contexto 6](../../assets/originals/68a16e7e4478f5604216eaefc48282ef7bbe6af654348cee65868ba7976005ab.png)
+[Contexto 7](../../assets/originals/fea4564e73e79b3f3a3f90d22f4e807aaccedbd95ca6ddd107e1bb104f7a0571.png)
+[Contexto 8](../../assets/originals/ddc23d15811ee7f8e9f08f973fb585b89c7aae5f705e6e4d2c7400c434bb4b91.png)
+
