@@ -175,3 +175,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/529bee697dcd1c4bb6517a770b00c5710ecb271abd83fea84c87dfcce8ad06ec.png)
 [Contexto 8](../../assets/originals/d3bcd2aa5b506358c8734e4419617fdb5971ed5635d637d8854d1688c5496c08.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/16b6fc58fb944db71e2c67d105fc1191521ecaa3880144578a66b932b93df198.png)
+
+```text
+TIMI--NO.08, [2026.12.25 17:44]
+❤️❤️O valor de uma prenda não está no seu preço nem na sua importância material, mas sim no carinho e na sinceridade com que é oferecida. Mesmo uma prenda simples, desde que acompanhada de votos de felicidade e de consideração, pode transmitir calor e alegria a quem a recebe.
+
+Desejo a todos um Feliz Natal!🎄🎄🎄
+
+TIMI Mall — Administrador, [2026.12.25 17:45]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 17:45]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+TIMI, [2026.12.25 17:52]
+[ Foto ]
+
+TIMI, [2026.12.25 17:52]
+🎄 TIMI — Jantar de Natal! 🎉
+
+Um momento de convívio, partilha e celebração! Vamos celebrar juntos as conquistas deste ano e brindar a um futuro ainda mais brilhante! 🥂
+
+TIMI, [2026.12.25 18:58]
+[ Foto ]
+
+TIMI, [2026.12.25 18:59]
+🎄 Independentemente de onde os amigos estejam, os votos sinceros chegam sempre ao coração!
+
+🎉 Vamos oferecer prendas de Natal e partilhar a alegria da época festiva com mais pessoas!
+
+❤️ Que o cuidado da TIMI supere distâncias e aqueça cada amigo!
+
+TIMI, [2026.12.25 19:03]
+[ Foto ]
+
+TIMI, [2026.12.25 19:03]
+🎁 Caros parceiros, vamos agir agora!
+
+🎉 Preparem uma prenda de Natal para os amigos próximos e enviem votos sinceros!
+
+❤️ Que mais pessoas sintam o calor da TIMI através deste gesto de carinho!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d3bcd2aa5b506358c8734e4419617fdb5971ed5635d637d8854d1688c5496c08.png)
+[Contexto 2](../../assets/originals/42f1c5a2285ffebf88b43f78786433089e4ca7a80bb1b6bbfa06f479e2d5a43b.png)
+[Contexto 3](../../assets/originals/34f0a6d78463b48df6e0ccffe8e4c411b4a7941e084b8fe713d1a5c6c29244d1.png)
+[Contexto 4](../../assets/originals/e642cdeef5093e02d0015a481ab2f57de5e29304700d36bc2663e6bb033669d3.png)
+[Contexto 5](../../assets/originals/dbdb94cc4c23d9203a6913d60b802582bc6a467bef500375a4581299ed2a4d2f.png)
+[Contexto 6](../../assets/originals/0e5ad63744642a80fb0d3ef65159bf07cff7a8f14fef7a901287619936339475.png)
+[Contexto 7](../../assets/originals/c1f1dff1abd7f14e77bd9b1f0613c216ce5ce1bb8ad52ae3552a4e57f8f1bfac.png)
+[Contexto 8](../../assets/originals/16b6fc58fb944db71e2c67d105fc1191521ecaa3880144578a66b932b93df198.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/421fb1227bf10dfd65d91dfaa950d3487610d6bf5e364618f948dba1abafd8a5.png)
+
+```text
+TIMI, [2026.12.25 16:53]
+🎄 Os bons votos não devem ficar apenas no coração!
+
+🎉Vamos expressar o nosso cuidado com prendas de Natal e surpreender os amigos!
+
+❤️ Que a sinceridade e o calor da TIMI acompanhem mais pessoas!
+
+TIMI, [2026.12.25 17:13]
+[ Foto ]
+
+TIMI, [2026.12.25 17:13]
+🎄 Que este Natal seja cheio de amor, gratidão, surpresas e sorrisos!
+
+👏 Ofereçam prendas de Natal aos amigos e votos sinceros a todos!
+
+❤️ Que o calor da TIMI brilhe nesta época festiva tão especial!
+
+TIMI, [2026.12.25 17:22]
+[ Foto ]
+
+TIMI, [2026.12.25 17:23]
+🎄 Uma pequena surpresa pode iluminar o dia inteiro de um amigo!
+
+✨ Vamos transmitir alegria e bons votos através de prendas de Natal!
+
+❤️ Que o calor da TIMI entre na vida de mais pessoas através de cada prenda!
+
+TIMI, [2026.12.25 17:37]
+[ Foto ]
+
+TIMI, [2026.12.25 17:37]
+🎁 A alegria da época festiva está em partilhar e em cuidar uns dos outros!
+
+💐 Vamos tomar a iniciativa de oferecer prendas de Natal aos amigos!
+
+❤️ Que o calor e a alegria trazidos pela TIMI acompanhem cada amigo!
+
+TIMI--NO.08, [2026.12.25 17:44]
+[ Vídeo ]
+
+TIMI--NO.08, [2026.12.25 17:44]
+❤️❤️O valor de uma prenda não está no seu preço nem na sua importância material, mas sim no carinho e na sinceridade com que é oferecida. Mesmo uma prenda simples, desde que acompanhada de votos de felicidade e de consideração, pode transmitir calor e alegria a quem a recebe.
+
+Desejo a todos um Feliz Natal!🎄🎄🎄
+
+TIMI Mall — Administrador, [2026.12.25 17:45]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 17:45]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/16b6fc58fb944db71e2c67d105fc1191521ecaa3880144578a66b932b93df198.png)
+[Contexto 2](../../assets/originals/557f16efa67b28861f9658e2107736f8c94fa25e9caf4f4e75663e37d3687fb4.png)
+[Contexto 3](../../assets/originals/ba441fe56c7044cb24d0cdd011a017a47ee78881b5379fe97c7b0a0c166171cc.png)
+[Contexto 4](../../assets/originals/6d426f47b06404d4a73a8876907ec204fba967b6a6a43318291c8a5d253a3416.png)
+[Contexto 5](../../assets/originals/8c4c2cc992cc15eb80c7cec1b8e6ec34f171314bb578b49df4df48ac79c440c1.png)
+[Contexto 6](../../assets/originals/3492672c7632c9dfadba641ceb0c349b54389a4b5e2041b925eefe36252db357.png)
+[Contexto 7](../../assets/originals/378cd181b6265322acafa905d65374bc00cd628f48edc912ceee508d70e3b3d7.png)
+[Contexto 8](../../assets/originals/421fb1227bf10dfd65d91dfaa950d3487610d6bf5e364618f948dba1abafd8a5.png)
+
