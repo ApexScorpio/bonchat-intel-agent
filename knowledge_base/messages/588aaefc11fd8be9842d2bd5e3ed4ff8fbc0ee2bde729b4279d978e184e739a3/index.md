@@ -2900,3 +2900,98 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/c90d53892682ef623d330708a60526f3f0c2f88f930200c9612d40332a295b92.png)
 [Contexto 9](../../assets/originals/d1458d9dd6570e00472f3da0cbc26b4688d25edde7e0f0908c8b53b4dd926679.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/8598e6f7b3c4b796f002f3f2e5db50e80c8b1bc28bd7f36d840b02cdff932419.png)
+
+```text
+Theodore, [2026.12.25 21:07]
+[ Foto ]
+
+Theodore, [2026.12.25 21:07]
+Claro que o desenvolvimento da equipa tem de assentar numa compreensão plena e na confiança mútua. Por isso, ao apresentar a TIMI a outras pessoas, não é preciso apressar uma decisão.
+
+Theodore, [2026.12.25 21:08]
+Primeiro partilhe as suas próprias experiências reais e, depois, combine os materiais de apresentação da empresa e os vídeos do negócio, para que a outra pessoa compreenda claramente o conteúdo do negócio da empresa, os equipamentos e o modo de funcionamento concreto.
+
+Theodore, [2026.12.25 21:08]
+Quando a outra pessoa tiver uma compreensão inicial e quiser experimentar mais, pode apresentar-lhe a atividade de experiência de três dias com o equipamento T4 por 100 dólares, agora reaberta.
+
+Theodore, [2026.12.25 21:08]
+[ Foto ]
+
+Theodore, [2026.12.25 21:09]
+O valor de participação é de 100 dólares, o período de experiência é de três dias, com um rendimento de 30 dólares por dia; ao fim de três dias, o saldo da conta será de 190 dólares. Pode optar por levantar o dinheiro ou completar a diferença para aderir à sua equipa.
+
+Theodore, [2026.12.25 21:09]
+Além disso, ao fim de semana é possível ativar o equipamento e efetuar levantamentos normalmente. Ao apresentarem, é indispensável explicar claramente as condições relevantes, para garantir que os participantes as compreendem plenamente.
+
+Theodore, [2026.12.25 21:10]
+[ Foto ]
+
+Theodore, [2026.12.25 21:10]
+Além disso, a empresa está atualmente a realizar a atividade de sorteio de Natal. Podem estar atentos às imagens da atividade publicadas; espero que, enquanto aproveitam o ambiente festivo, participem também plenamente nas várias atividades organizadas pela empresa para todos.
+
+Theodore, [2026.12.25 21:11]
+A seguir, vou partilhar com todos um tema diretamente relacionado com o desenvolvimento futuro de cada parceiro: o plano de recompensas anuais de 2026.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d1458d9dd6570e00472f3da0cbc26b4688d25edde7e0f0908c8b53b4dd926679.png)
+[Contexto 2](../../assets/originals/be9ddd19b542bdecd373be6fa4c90f647507b47e218d004adb23d2f7a5b42753.png)
+[Contexto 3](../../assets/originals/50a0cc3ee4f40c641f198c2db288e921cfba3faa1f61cec3fc9bdafe2d702e12.png)
+[Contexto 4](../../assets/originals/681f86a314d8b36c744ff530b34314981d08b3f3b02baa89fc3c5573b7363ae5.png)
+[Contexto 5](../../assets/originals/7dd05fbe98a655fed70cb5270a473fb131c125ec9d0d6ee9bdd7a45b8b3f9575.png)
+[Contexto 6](../../assets/originals/30f68dee95c0caab7b9c6466ba04c8faa52c2233b35caec3e8b6b44a460ff328.png)
+[Contexto 7](../../assets/originals/af2fe0e54852cb3d35e2b3e70f92e7dbdbb721af0e497049721e1f13171e2dee.png)
+[Contexto 8](../../assets/originals/8598e6f7b3c4b796f002f3f2e5db50e80c8b1bc28bd7f36d840b02cdff932419.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/b515b0797c9d8270a2ef4c14b2a3eb5e5a41124980a03c46c7dd1c5074b6a32a.png)
+
+```text
+Theodore, [2026.12.25 21:04]
+[ Foto ]
+
+Theodore, [2026.12.25 21:04]
+[ Foto ]
+
+Theodore, [2026.12.25 21:05]
+Para os parceiros que ainda não começaram a oferecer, espero que organizem isso o quanto antes. Lembrem-se: os presentes têm de ser realmente oferecidos a pessoas conhecidas, não a estranhos. Depois de os oferecerem, partilhem também as fotografias atempadamente, para registarmos juntos estes momentos calorosos.
+
+Theodore, [2026.12.25 21:05]
+Espero que todos possam compreender melhor o significado desta atividade: não é apenas uma bênção de festas, mas também uma oportunidade para criar laços com as pessoas à nossa volta e partilhar experiências.
+
+Theodore, [2026.12.25 21:06]
+No processo de oferecer os presentes, podem naturalmente conversar com os amigos, inteirar-se de como estão e partilhar adequadamente as vossas experiências na TIMI.
+
+Theodore, [2026.12.25 21:06]
+Se a pessoa estiver interessada no nosso negócio, podem apresentar mais detalhadamente o negócio de mobilidade partilhada da TIMI, para que mais pessoas tenham a oportunidade de conhecer a empresa e compreender o projeto.
+
+Theodore, [2026.12.25 21:07]
+Para cada pessoa, isto é também uma via importante para ampliar o espaço de desenvolvimento. Ao partilhar o negócio e convidar pessoas interessadas a conhecer e participar melhor, não só podem construir gradualmente a vossa própria equipa, como também ter a oportunidade de concorrer a prémios de elite e, de acordo com as condições de promoção da empresa, candidatar-se a agente, obtendo o salário fixo correspondente e mais oportunidades de desenvolvimento.
+
+Theodore, [2026.12.25 21:07]
+[ Foto ]
+
+Theodore, [2026.12.25 21:07]
+Claro que o desenvolvimento da equipa tem de assentar numa compreensão plena e na confiança mútua. Por isso, ao apresentar a TIMI a outras pessoas, não é preciso apressar uma decisão.
+
+Theodore, [2026.12.25 21:08]
+Primeiro partilhe as suas próprias experiências reais e, depois, combine os materiais de apresentação da empresa e os vídeos do negócio, para que a outra pessoa compreenda claramente o conteúdo do negócio da empresa, os equipamentos e o modo de funcionamento concreto.
+
+Theodore, [2026.12.25 21:08]
+Quando a outra pessoa tiver uma compreensão inicial e quiser experimentar mais, pode apresentar-lhe a atividade de experiência de três dias com o equipamento T4 por 100 dólares, agora reaberta.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5460395d08ffde60d72c80d5c7ef3fdeaa6bf0230f125781c566793d34314846.png)
+[Contexto 2](../../assets/originals/a3016ea35a766d35a6a8b6af1f234d46826b62e9c80aa3a95e2c0f8537d93796.png)
+[Contexto 3](../../assets/originals/6dc58cd23f093e8be7bd4a99a5db31f3fd77b3dac8533c8d110a1a863c390e15.png)
+[Contexto 4](../../assets/originals/20d20d7c6d150d2abaf19c94731c902cbe062cad62a8e336025bf73243a931ff.png)
+[Contexto 5](../../assets/originals/627f8c12217f0a661d3c478c6b9ed70890844419c05d3b3916ac6fd05515cb99.png)
+[Contexto 6](../../assets/originals/d7705ba60e5f6a8d85540dd02f15e7cbf9bbfa18a0ea65d11067aab744ed1f70.png)
+[Contexto 7](../../assets/originals/4db2aa64a72047d66ec580548d2ea572f9c8b598b89973f706f16eb0b3756c6d.png)
+[Contexto 8](../../assets/originals/b515b0797c9d8270a2ef4c14b2a3eb5e5a41124980a03c46c7dd1c5074b6a32a.png)
+
