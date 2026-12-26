@@ -4646,3 +4646,109 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/bc8dcddc5ca450e7e897b39233ead1873a9418fb24a6626f4d546f928fc53c74.png)
 [Contexto 8](../../assets/originals/b8f4a29a3c27942bea3ab51a3a9c81f353c94a5f88f31fb7a73c88f9b5ca15d7.png)
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/25c6b3615a231978feb937aa5f4059bd7083a5c19859539070d29bf92db57dd3.png)
+
+```text
+Silvia, [2026.12.25 13:19]
+[ Foto ]
+
+Silvia, [2026.12.25 13:19]
+[ Foto ]
+
+Silvia, [2026.12.25 13:19]
+prendas de Natal entregues e reembolso recebido. obrigada Timi
+
+ARL &ALA&JP, [2026.12.25 13:20]
+0.06.
+obrigado TIMI
+
+manoel, [2026.12.25 13:21]
+[ Foto ]
+
+Yolanda, [2026.12.25 13:23]
+disseram que estaria tudo fechado
+e afinal as coisas não são bem assim
+só foi fechado a parte administrativa 
+levantamentos o resto tudo está a funcionar na Timi 
+não entendo
+
+Rosi Soares, [2026.12.25 13:24]
+Feliz Natal família! 🎊🎊🎊
+
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5aff1a0e3c3c4368c11a7f3e64a396ce9de904b438c755f04da7eb2ff2a79891.png)
+[Contexto 2](../../assets/originals/9edaea8443ae04ecb6e223976a7c143ccc735818268fdd40f37e4b1ca14c95df.png)
+[Contexto 3](../../assets/originals/0e81f9c46610b23ce3fba1e5a43f7e6f5bb6863530c2d34d1ae226c176c8aa24.png)
+[Contexto 4](../../assets/originals/37a37244ca42910d1afe1b39c80b5d9dfdfe08a51ca4b3b05a6d4ec698d02164.png)
+[Contexto 5](../../assets/originals/2a42eb2ced8315bf522f735ce22d5fe682efaf917f97fa73ab05161c077f0782.png)
+[Contexto 6](../../assets/originals/ede102d8d200ff6eb743b1d7fea56cf87fbfe3d7c64815549f0fa45e0672ff71.png)
+[Contexto 7](../../assets/originals/51066d443103e532e20468dce44cd221f7c1ff3a7e2c334856e41dc4d74ae7a9.png)
+[Contexto 8](../../assets/originals/25c6b3615a231978feb937aa5f4059bd7083a5c19859539070d29bf92db57dd3.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/ff21857885070037c8d6fa1f1e3fe5995b1c901d3818e96dcb82fa37c9d51183.png)
+
+```text
+Fénix Infinity, [2026.12.25 13:17]
+[ Foto ]
+
+Fénix Infinity, [2026.12.25 13:17]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 1,04$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Manuel, [2026.12.25 13:17]
+[ Foto ]
+
+Diane, [2026.12.25 13:17]
+0.17 obrigada James
+
+Silva, [2026.12.25 13:18]
+esgotado😥
+
+Angela Sousa, [2026.12.25 13:18]
+Pena vi só agora
+
+Graciano, [2026.12.25 13:18]
+0.60 Obrigado 🙏
+
+Angela Sousa, [2026.12.25 13:18]
+Pensei que hoje não teria
+
+paka, [2026.12.25 13:18]
+Resgarei 0,58 obrigado TIMI festas felizes para todos 🥳🥳
+
+Olinda, [2026.12.25 13:18]
+.68
+
+Silvia, [2026.12.25 13:19]
+[ Foto ]
+
+Silvia, [2026.12.25 13:19]
+[ Foto ]
+
+Silvia, [2026.12.25 13:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92f55dea38c2fc10ee9d8629d8250f88db0c36e492ff5a135e541c6ac8777c01.png)
+[Contexto 2](../../assets/originals/476e527f5bdb1d543ad882f11f1fc8525a6d31be6ed92c0c6206eed18c528c90.png)
+[Contexto 3](../../assets/originals/381c64265c4750ee4a7d40e9d1d231ceae2c094e35fbaca7462eec6622e8f9ad.png)
+[Contexto 4](../../assets/originals/dca943dcb93cc3709fb74a91fc8cd13e15d31a524fcf3e070eb9d66ae0997184.png)
+[Contexto 5](../../assets/originals/ca60bfbe6e24a05656ae0f9076261cfe467db40f9910e1e9499e4c942e98e619.png)
+[Contexto 6](../../assets/originals/22903aeba331551a8e5cd8a5620583f24ce625590a983c26fc51429ff01cc24c.png)
+[Contexto 7](../../assets/originals/296c211f50d7fa73ee39d3cac61a86272822586792163b6b323d236bb3397203.png)
+[Contexto 8](../../assets/originals/ff21857885070037c8d6fa1f1e3fe5995b1c901d3818e96dcb82fa37c9d51183.png)
+
