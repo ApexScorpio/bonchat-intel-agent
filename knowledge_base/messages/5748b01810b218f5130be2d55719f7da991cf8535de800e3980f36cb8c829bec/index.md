@@ -2369,3 +2369,190 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/034365088970ef70987268751110dfdb1b4f50d7d3cd48383ade64d75963ad4e.png)
 [Contexto 8](../../assets/originals/2d879e41bc74ce6c74ee60ee2d769734f9d185ea053001fddc1984c0b9246b80.png)
 
+## Bloco 28
+
+[Imagem de contexto](../../assets/originals/64a4e55bebe0de6f2ac5b85127ba509bef11fa8a74477807f0cb6648b70ef9d4.png)
+
+```text
+TIMI, [2026.12.25 16:05]
+[ Foto ]
+
+TIMI, [2026.12.25 16:05]
+Gastar 100 dólares para experimentar a bicicleta partilhada T4 durante 3 dias gera um rendimento de 90 dólares.
+
+TIMI, [2026.12.25 16:06]
+Após o período de experiência, pode levantar livremente 100 dólares + 90 dólares. Terminado o período de experiência, se o novo amigo quiser juntar-se à sua equipa e continuar a ganhar este rendimento extra, só precisa de pagar a diferença para se tornar parceiro oficial.
+
+TIMI, [2026.12.25 16:06]
+Por exemplo, depois de terminado o período de experiência, se o amigo escolher o equipamento T4, a diferença a pagar será:
+
+1300 USDT − 190 USDT = 1110 USDT
+
+TIMI, [2026.12.25 16:06]
+Ele pode então tornar-se parceiro oficial, e você recebe 195 USDT de comissão de recrutamento, além de 3 oportunidades de sorteio de sorte; o novo amigo que aderir também recebe 1 oportunidade de sorteio.
+
+TIMI, [2026.12.25 16:07]
+Se tiver 3 oportunidades de sorteio, que tipo de recompensas pode receber?
+
+Mily, [2026.12.25 16:07]
+Certo
+
+leandro, [2026.12.25 16:07]
+certo
+
+Ana pimpão, [2026.12.25 16:07]
+subir de nível
+
+Joelma, [2026.12.25 16:07]
+ok
+
+Junior, [2026.12.25 16:07]
+certo
+
+Rafaela Gonçalves, [2026.12.25 16:07]
+iphone
+
+Marcelino, [2026.12.25 16:07]
+usdts entre outras
+
+ramonsampaio, [2026.12.25 16:07]
+iPhone duo
+
+Fénix Infinity, [2026.12.25 16:07]
+Dinheiro iPhone é para alcançar
+
+Lucas, [2026.12.25 16:07]
+certo
+
+Cardoso, [2026.12.25 16:07]
+sim
+
+Frank, [2026.12.25 16:07]
+OK
+
+ANGELINA GOMEZ, [2026.12.25 16:07]
+👍
+
+nunes, [2026.12.25 16:07]
+Certo
+
+Oliveira, [2026.12.25 16:07]
+20 a 500 usdc 
+Experimentar t7 e t8
+
+Jacyra Sebastião, [2026.12.25 16:07]
+1 iPhone
+
+Rosi Soares, [2026.12.25 16:07]
+iPhone
+
+Gaspar, [2026.12.25 16:07]
+ok
+
+sofia, [2026.12.25 16:07]
+iphone
+
+Wellington, [2026.12.25 16:07]
+iPhone
+
+John ferreira, [2026.12.25 16:07]
+Ok
+
+Daniela, [2026.12.25 16:07]
+Sim
+
+Mirik, [2026.12.25 16:07]
+subir de nível
+
+Junior, [2026.12.25 16:07]
+seria ótimo
+
+frances, [2026.12.25 16:07]
+subir de nível
+
+Alexandra Joaquim, [2026.12.25 16:07]
+Subir de nível
+
+Jossh', [2026.12.25 16:07]
+iPhone
+
+Carlos, [2026.12.25 16:07]
+👍
+
+Levi, [2026.12.25 16:07]
+iPhone
+
+Genuino, [2026.12.25 16:07]
+certo
+
+MBarber, [2026.12.25 16:07]
+Certo
+
+Nascimento, [2026.12.25 16:08]
+certo
+
+Lorenzo, [2026.12.25 16:08]
+T4
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d879e41bc74ce6c74ee60ee2d769734f9d185ea053001fddc1984c0b9246b80.png)
+[Contexto 2](../../assets/originals/00b781365572e74011e71d5c05586bada5db70a29788dc49b6fe77f640c1beec.png)
+[Contexto 3](../../assets/originals/070b7fb893170d9f7f19839316e3665a5b460e60d83bc51c5433366698450346.png)
+[Contexto 4](../../assets/originals/fc808bdd5312f22d0116832238c63bc07169e66810050b9bed64a908329d5cdc.png)
+[Contexto 5](../../assets/originals/58b693056dbb557be5f6ffb1a2c47dee7e54a97a43bd8d07c3fece7a35f005dd.png)
+[Contexto 6](../../assets/originals/9ab826930982e7566f60ed1f938c929e1463d24d0d7d045b7f51f6ce42d66d99.png)
+[Contexto 7](../../assets/originals/eb7aff9a377724d2fd933008d6d507cfb99064d087a019f8903e516f9c99351f.png)
+[Contexto 8](../../assets/originals/64a4e55bebe0de6f2ac5b85127ba509bef11fa8a74477807f0cb6648b70ef9d4.png)
+
+## Bloco 29
+
+[Imagem de contexto](../../assets/originals/2cd89933bdd98cfdac5e4d215202f62036a789d1b0ece9498b32dcc55bf871d9.png)
+
+```text
+TIMI, [2026.12.25 16:03]
+[ Foto ]
+
+TIMI, [2026.12.25 16:04]
+Ao oferecerem uma prenda a um amigo, lembrem-se sempre de tirar uma fotografia em conjunto com o parceiro que recebe a prenda. Depois de concluída a oferta da prenda, devem enviar essas fotografias ao vosso gestor.
+
+TIMI, [2026.12.25 16:04]
+[ Foto ]
+
+TIMI, [2026.12.25 16:04]
+Por exemplo, se planeia oferecer prendas a 10 amigos, precisa de enviar ao seu gestor fotografias com 10 novos amigos.
+
+TIMI, [2026.12.25 16:04]
+Por vezes, uma simples prenda pode aproximar as pessoas e dar também aos amigos a oportunidade de conhecer melhor a TIMI.
+
+TIMI, [2026.12.25 16:04]
+Se os amigos quiserem conhecer melhor a TIMI, podem convidá-los a participar na atividade de experiência de bicicletas partilhadas T4.
+
+TIMI, [2026.12.25 16:05]
+[ Foto ]
+
+TIMI, [2026.12.25 16:05]
+Gastar 100 dólares para experimentar a bicicleta partilhada T4 durante 3 dias gera um rendimento de 90 dólares.
+
+TIMI, [2026.12.25 16:06]
+Após o período de experiência, pode levantar livremente 100 dólares + 90 dólares. Terminado o período de experiência, se o novo amigo quiser juntar-se à sua equipa e continuar a ganhar este rendimento extra, só precisa de pagar a diferença para se tornar parceiro oficial.
+
+TIMI, [2026.12.25 16:06]
+Por exemplo, depois de terminado o período de experiência, se o amigo escolher o equipamento T4, a diferença a pagar será:
+
+1300 USDT − 190 USDT = 1110 USDT
+
+TIMI, [2026.12.25 16:06]
+Ele pode então tornar-se parceiro oficial, e você recebe 195 USDT de comissão de recrutamento, além de 3 oportunidades de sorteio de sorte; o novo amigo que aderir também recebe 1 oportunidade de sorteio.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/64a4e55bebe0de6f2ac5b85127ba509bef11fa8a74477807f0cb6648b70ef9d4.png)
+[Contexto 2](../../assets/originals/e583e5530aae7dfa2f11a36a9dff2b997d7d17afdfcb1fa166a018a0e1d90a67.png)
+[Contexto 3](../../assets/originals/441cdd4797045bd5dc0d941f1ba454759c917e5a5fd0a24de1f32ac39afc33de.png)
+[Contexto 4](../../assets/originals/1a5712a82225362c0292cce93a955d11f8f20ff1da1a0cce1e78ad2789f3cfc0.png)
+[Contexto 5](../../assets/originals/3ba00e446fa385b36f826c82cd0fcf1ed2d17c253815310d6c5011ace0ec0dda.png)
+[Contexto 6](../../assets/originals/7b79dbab538295964f54df47d677af61dff7aee9bb0ce08607848a423a26e3f6.png)
+[Contexto 7](../../assets/originals/003ffd01973af7c3737f879eaf6a294b5e35c8400d29973bdf5465fa99cb8065.png)
+[Contexto 8](../../assets/originals/2cd89933bdd98cfdac5e4d215202f62036a789d1b0ece9498b32dcc55bf871d9.png)
+
