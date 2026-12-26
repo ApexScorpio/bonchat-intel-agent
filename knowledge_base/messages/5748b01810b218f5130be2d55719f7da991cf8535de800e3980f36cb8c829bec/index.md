@@ -7551,3 +7551,142 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fc9b40ae5bcb6166316a1e89943bc8571d7f38e4c87190b8e0555ccb8a7d68b8.png)
 [Contexto 8](../../assets/originals/19bff3047b64fd4c0878fe6f4f8656be39bd5c42275ea2085f2a2a2c648be63b.png)
 
+## Bloco 122
+
+[Imagem de contexto](../../assets/originals/5712edad1c2641355b9aa7b8f953c024cd1ffda994fe741a7bf2620280cb9afb.png)
+
+```text
+Pailam Kakdn, [2026.12.25 10:15]
+[ Foto ]
+
+Pailam Kakdn, [2026.12.25 10:16]
+Sou o Pailam Kakdn e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 20 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 515 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Silva, [2026.12.25 10:16]
+bom dia
+
+Mel07, [2026.12.25 10:16]
+feliz natal
+
+André, [2026.12.25 10:23]
+[ Foto ]
+
+junior, [2026.12.25 10:23]
+feliz natal
+
+junior, [2026.12.25 10:23]
+[ Foto ]
+
+junior, [2026.12.25 10:23]
+top
+
+PROSPERA, [2026.12.25 10:24]
+Eu a família e amigos
+
+junior, [2026.12.25 10:24]
+olha q lindo
+
+André, [2026.12.25 10:25]
+[ Foto ]
+
+André, [2026.12.25 10:26]
+Obrigado pela recompensa. A recompensa da comissão de convite já está na minha conta TIMI. Vou ao sorteio.
+
+TIMI, [2026.12.25 10:26]
+[ Foto ]
+
+TIMI, [2026.12.25 10:26]
+🎉 Uma equipa cheia de energia não existe sem a participação ativa de cada parceiro.
+
+🎁 Durante a época de Natal, esperamos que tomem a iniciativa de contactar os vossos gestores para se informarem sobre os pedidos de comparticipação de despesas com prendas e que participem ativamente nas atividades de partilha natalícia.
+
+❤️ Vamos agir de mãos dadas, levando alegria, carinho e espírito de entreajuda a mais pessoas!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/19bff3047b64fd4c0878fe6f4f8656be39bd5c42275ea2085f2a2a2c648be63b.png)
+[Contexto 2](../../assets/originals/b2a7c22c4f2d5b6a3ef66f259b96f784fa5b060e185d70b2560c5a2691aa37f8.png)
+[Contexto 3](../../assets/originals/d617781c990cf5219228b8d1801a88837a406f3052ac0ce6f0172ccc533705bd.png)
+[Contexto 4](../../assets/originals/b2e1ba8ad403ee82f1efbcc340b71e2acff38bfd84e2d9dace6f30e5a51455bd.png)
+[Contexto 5](../../assets/originals/5ef8aafaa703d18fee7ab09dc49d3b0202a24d265129d240d5f50cda033f5278.png)
+[Contexto 6](../../assets/originals/4a0dc0fb53795c4e35b5e84bddb2608402ac633ebed68f82b34aae41eec62c2b.png)
+[Contexto 7](../../assets/originals/1e01aa5bc2d988d6228771cd62663926fa6f20bb5d8f1b6b2b643a55f4538b99.png)
+[Contexto 8](../../assets/originals/5712edad1c2641355b9aa7b8f953c024cd1ffda994fe741a7bf2620280cb9afb.png)
+
+## Bloco 123
+
+[Imagem de contexto](../../assets/originals/2b438d37e15e6594be288d1aa0661874aa6a68180b89c0d53f82c37d08eade03.png)
+
+```text
+Diane, [2026.12.25 10:13]
+🎄✨ Ontem vivemos um momento muito especial! Realizamos nosso Jantar de Natal com a colaboração da TIMI, em uma noite maravilhosa, marcada pela união, alegria, gratidão e troca de experiências.
+
+Foi uma oportunidade de reunir pessoas, fortalecer laços, apresentar um pouco mais sobre a TIMI, conversar sobre seus projetos, suas propostas e as oportunidades de parceria.
+
+Agradecemos à TIMI pela colaboração e a todos que estiveram presentes e contribuíram para tornar esse encontro tão especial.
+
+Que esse seja apenas o começo de muitas conquistas, novas oportunidades e momentos de união!
+
+Feliz Natal a todos e que venha um novo ano de grandes realizações! 💚🎅🚲
+
+Rui Lopes, [2026.12.25 10:13]
+Ajude novamente um amigo a se juntar à minha equipe
+
+jociano lopes, [2026.12.25 10:13]
+feliz Natal família 🥳🥳🥳
+
+Pailam Kakdn, [2026.12.25 10:13]
+Aproveitando o benefício de Natal, comprei o equipamento T4 para a minha família, que se juntou com sucesso à TIMI como parceira, e tanto eu como a minha família podemos participar no sorteio.
+
+Pailam Kakdn, [2026.12.25 10:13]
+[ Foto ]
+
+Vanda, [2026.12.25 10:14]
+Feliz Natal família Timi
+
+Silva, [2026.12.25 10:14]
+bom dia
+
+Pailam Kakdn, [2026.12.25 10:15]
+[ Foto ]
+
+Pailam Kakdn, [2026.12.25 10:15]
+[ Foto ]
+
+Pailam Kakdn, [2026.12.25 10:15]
+[ Foto ]
+
+Pailam Kakdn, [2026.12.25 10:16]
+Sou o Pailam Kakdn e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 20 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 515 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Silva, [2026.12.25 10:16]
+bom dia
+
+Mel07, [2026.12.25 10:16]
+feliz natal
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0021d9fa013000acac3235f22c7afbfc2a1727cdb6ab34c41daf99fc2f77d539.png)
+[Contexto 2](../../assets/originals/8ab7015f1cc0ed10ea2f6814b25c2f0059248163563c9ef90f64d8571aaf65d9.png)
+[Contexto 3](../../assets/originals/d4a0bb4a855cca9f1821358b6a0868072bb8cedc9c8b0481ae3faa7b6b9825db.png)
+[Contexto 4](../../assets/originals/cda8654c9e1bf09afdc4d840d1ff2d59a90706bf984cf03d93702389c6fd4d23.png)
+[Contexto 5](../../assets/originals/6f305c3008267f8ac7d55aca6053d67bed52f52fd45763e4e0533872cb5af84a.png)
+[Contexto 6](../../assets/originals/9d0e91133ad230aebc56615f05d1ec9d85f5589aa44851a32ce1ac7fd12887f2.png)
+[Contexto 7](../../assets/originals/cd34cd53fddc9f89987c2369b1b944c99eeebc2eab7cfcb948fa121faacbdc17.png)
+[Contexto 8](../../assets/originals/2b438d37e15e6594be288d1aa0661874aa6a68180b89c0d53f82c37d08eade03.png)
+
