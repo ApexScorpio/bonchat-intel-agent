@@ -3395,3 +3395,191 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/292e5525057387f36d53a9ce7c71765c8912d77fe9dfc709a891bec11ba0498b.png)
 [Contexto 8](../../assets/originals/c84b5ae4465f1648c262e2244a7e249adf1f01f22a0fed235757be118a90338f.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/44d2e0e937f1145be701c73f5c8e3eb540184f3d57a8d2b44ec55b1399c5eefc.png)
+
+```text
+TIMI, [2026.12.25 20:40]
+🎉🎉🎉O excelente parceiro Gil partilha: desde que se juntou à TIMI, já levantou com sucesso um total de 66 729 USDT!
+
+Este resultado não só melhorou a vida dele, como também o deixou cheio de confiança no futuro.
+
+Se este rendimento fosse para ti, que ajuda teria na tua vida?
+
+nuñez, [2026.12.25 20:43]
+boa noite
+
+Josiana, [2026.12.25 20:43]
+boa noite bom natal para todos
+
+Maria Rapouso, [2026.12.25 20:45]
+Boa noite,um Santo Natal ⭐️🎄
+
+Rodrigues, [2026.12.25 20:47]
+boa.noite.e.um.felis.natal
+
+Laura, [2026.12.25 20:49]
+boa noite
+
+CordeiroElizeu, [2026.12.25 20:50]
+Boa noite
+
+TIMI, [2026.12.25 20:51]
+[ Vídeo ]
+
+TIMI, [2026.12.25 20:51]
+❤️❤️❤️Há um ano e dois meses que se juntou à TIMI, já fez 50 levantamentos e partilha uma experiência de rendimentos de quase 21 000 euros!
+
+Das dúvidas e hesitações iniciais até se tornar agente, que crescimento viveu a Branca?
+
+TIMI, [2026.12.25 20:51]
+[ Vídeo ]
+
+TIMI, [2026.12.25 20:51]
+🎉🎉🎉Parabéns ao Hernâni por ter ajudado o seu subordinado Artur a ser promovido a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 500 USDT pela formação de equipa de elite! 💰
+
+TIMI, [2026.12.25 20:51]
+[ Vídeo ]
+
+TIMI, [2026.12.25 20:51]
+🎊🎊🎊Parabéns ao Artur pela promoção a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 1000 USDT pela formação de equipa de elite! 💰
+
+Fábio, [2026.12.25 20:51]
+[ Foto ]
+
+miguel silva, [2026.12.25 20:52]
+boa noite
+
+Josiana, [2026.12.25 20:52]
+boa noite
+
+Fábio, [2026.12.25 20:52]
+Primeiro levantamento!
+
+Theodore, [2026.12.25 20:52]
+📢 Aviso de reunião do grupo TIMI-68
+
+Caros parceiros, hoje às 21:00 vai realizar-se a reunião do grupo TIMI-68.
+
+Esta reunião serve principalmente para organizar as atividades de celebração de Natal, incluindo a distribuição de benefícios de Natal, entrega de presentes e surpresas festivas.
+
+Contamos com a vossa presença pontual para celebrarmos o Natal juntos. 🎄🎁
+
+Albertino Costa, [2026.12.25 20:53]
+Boa noite
+
+Adelino Sousa, [2026.12.25 20:53]
+Boa noite.
+
+Miranda, [2026.12.25 20:54]
+presente
+
+Sandra Pires, [2026.12.25 20:54]
+Bom noite presente
+
+cruz, [2026.12.25 20:54]
+presente
+
+rego, [2026.12.25 20:54]
+Boa noite  , presente
+
+Célia, [2026.12.25 20:54]
+Boa noite presente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/632ed721ab0a6cafd3b1d26d6fb53d04e6159a9f66a8ec6cecb828e76e4ee921.png)
+[Contexto 2](../../assets/originals/77cab5460ad3e9a5d10121940ff91fa0e84f126acae5759b573b2f6828008797.png)
+[Contexto 3](../../assets/originals/7b646ba92b2068f1d798f74f8ce74a7107efa5a1618c946c59ff49f35a8fffe2.png)
+[Contexto 4](../../assets/originals/05c4d614496ae84d12c8d4a6f2626661ff74123bed1e8d2d8447b0919aa10a16.png)
+[Contexto 5](../../assets/originals/b700b1c6bdbc59997be9042e97c9973c2a01876711bcf08814acb4112e1b8189.png)
+[Contexto 6](../../assets/originals/d58971a11752b6861d595bf086edac89fc94a8f4e54587f7224c77e57133c2b2.png)
+[Contexto 7](../../assets/originals/9b77e2b50fb165ba01298b783ae0299d9d4aca9c569561e5b0984b17a2065a5d.png)
+[Contexto 8](../../assets/originals/44d2e0e937f1145be701c73f5c8e3eb540184f3d57a8d2b44ec55b1399c5eefc.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/a7caef9b3c679037a2b91e0bc7d2c562b4ce3f7defc6f7cbb4508dbf7a401dd6.png)
+
+```text
+TIMI, [2026.12.25 20:26]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.25 20:29]
+O Theodore é que irá dizer  se tem ou não 😊
+
+TIMI, [2026.12.25 20:31]
+[ Foto ]
+
+TIMI, [2026.12.25 20:31]
+🎄 Uma pequena surpresa pode iluminar o dia inteiro de um amigo!
+
+✨ Vamos transmitir alegria e bons votos através de prendas de Natal!
+
+❤️ Que o calor da TIMI entre na vida de mais pessoas através de cada prenda!
+
+TIMI, [2026.12.25 20:36]
+[ Vídeo ]
+
+TIMI, [2026.12.25 20:36]
+🎉🎉🎉Convidamos todos os parceiros e os amigos que têm por perto a estarem presentes na cerimónia de inauguração da loja-conceito 4S da TIMI, para testemunharmos mais um novo marco no desenvolvimento da TIMI no mercado brasileiro!
+
+Logradouro: Rua Benjamin Constant 
+Bairro: Centro
+Cidade / UF: Londrina - PR
+CEP: 86020-320
+
+Convidamos todos a trazerem familiares e amigos para estarem presentes, sentirem a cultura de marca e a filosofia de mobilidade verde da TIMI e testemunharem juntos este momento tão esperado!
+
+TIMI, [2026.12.25 20:40]
+[ Vídeo ]
+
+TIMI, [2026.12.25 20:40]
+🎉🎉🎉O excelente parceiro Gil partilha: desde que se juntou à TIMI, já levantou com sucesso um total de 66 729 USDT!
+
+Este resultado não só melhorou a vida dele, como também o deixou cheio de confiança no futuro.
+
+Se este rendimento fosse para ti, que ajuda teria na tua vida?
+
+nuñez, [2026.12.25 20:43]
+boa noite
+
+Josiana, [2026.12.25 20:43]
+boa noite bom natal para todos
+
+Maria Rapouso, [2026.12.25 20:45]
+Boa noite,um Santo Natal ⭐️🎄
+
+Rodrigues, [2026.12.25 20:47]
+boa.noite.e.um.felis.natal
+
+Laura, [2026.12.25 20:49]
+boa noite
+
+CordeiroElizeu, [2026.12.25 20:50]
+Boa noite
+
+TIMI, [2026.12.25 20:51]
+[ Vídeo ]
+
+TIMI, [2026.12.25 20:51]
+❤️❤️❤️Há um ano e dois meses que se juntou à TIMI, já fez 50 levantamentos e partilha uma experiência de rendimentos de quase 21 000 euros!
+
+Das dúvidas e hesitações iniciais até se tornar agente, que crescimento viveu a Branca?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/44d2e0e937f1145be701c73f5c8e3eb540184f3d57a8d2b44ec55b1399c5eefc.png)
+[Contexto 2](../../assets/originals/b631d7372390c0f3b4d39a06ed222ae685615da570184e863b19b7007bb769cd.png)
+[Contexto 3](../../assets/originals/ccd3d3a86a90214d266e2561bc098a9467a6a6157472f412562ad2e832e0e1e3.png)
+[Contexto 4](../../assets/originals/ec767bd99a44b4eccd3a3351d599bd0fa954f986a1ea0c1ba209623e11bcf695.png)
+[Contexto 5](../../assets/originals/d928f44898b75b2a5519c8c2d0ae88963faf638a6764d4395d187efd64477aa9.png)
+[Contexto 6](../../assets/originals/89bbcd4cc173beba5310b5f07076f0f66bf0af0b0307ddc3f1078864daef0674.png)
+[Contexto 7](../../assets/originals/b194e34e99782a872463047525b683695c32487e592445c4f5a79377b3f9b141.png)
+[Contexto 8](../../assets/originals/a7caef9b3c679037a2b91e0bc7d2c562b4ce3f7defc6f7cbb4508dbf7a401dd6.png)
+
