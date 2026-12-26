@@ -4155,3 +4155,99 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/058cf906d3316d7810107e52ebf0153356b4399de8976a3b00c319f33ce99c63.png)
 [Contexto 8](../../assets/originals/5e744aa909bbe0f2c061f03f665f63fcbcf472cf7a3d8e666be1436b9c27e053.png)
 
+## Bloco 64
+
+[Imagem de contexto](../../assets/originals/acd0c3f685ddc43f822f3db6d255510ab29e9b907bd37104b616b6a970681dfb.png)
+
+```text
+Manuel Duarte, [2026.12.25 19:12]
+[ Foto ]
+
+Manuel Duarte, [2026.12.25 19:14]
+[ Foto ]
+
+TIMI, [2026.12.25 19:16]
+[ Foto ]
+
+TIMI, [2026.12.25 19:16]
+🎄 Neste Natal, vamos criar mais surpresas e sorrisos!
+
+👏Ofereçam aos amigos próximos as prendas de Natal cuidadosamente preparadas!
+
+❤️ Que o calor da TIMI acompanhe todos em momentos de felicidade!
+
+TIMI Mall — Administrador, [2026.12.25 19:20]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 19:20]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 40 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e744aa909bbe0f2c061f03f665f63fcbcf472cf7a3d8e666be1436b9c27e053.png)
+[Contexto 2](../../assets/originals/c65d707f391c31319a9f362d7843f3e71e365686484f4d0f3af876db1d20cffe.png)
+[Contexto 3](../../assets/originals/0f183d7458d75221e61e69cbc691f6469579ece6f93cba64ee04ee9e9a1f474b.png)
+[Contexto 4](../../assets/originals/bcf5e28a0c50a48618ab42f6a1a6521548f8a194ef1fbf7effc62a0bbd0b4647.png)
+[Contexto 5](../../assets/originals/c85d3c879470e1b0e82bd26b8600aa906e2e882faa51defa5aba9db5cae20a21.png)
+[Contexto 6](../../assets/originals/8b042fbaf196238778835c91abf0481cc7fdc8ee0ec208ac93bb8d86326ca093.png)
+[Contexto 7](../../assets/originals/0a4e5e018f9f4b68d3b8adc5a40a17eb2337e0b842b262282f9a593fd2206cdd.png)
+[Contexto 8](../../assets/originals/acd0c3f685ddc43f822f3db6d255510ab29e9b907bd37104b616b6a970681dfb.png)
+
+## Bloco 65
+
+[Imagem de contexto](../../assets/originals/6a20444f28879de74015327a882b4a4c813596e7542bee4540bbb98fc4e3c1cc.png)
+
+```text
+maria quintinhas, [2026.12.25 19:09]
+Bom dia e Feliz Natal! A atividade de experiência de 100 dólares foi reaberta. Pode orientar os parceiros que estão a oferecer presentes de Natal para aproveitarem esta oportunidade para apresentar a atividade aos amigos, transmitir votos de felicidades e expandir a equipa!
+
+TIMI, [2026.12.25 19:10]
+[ Foto ]
+
+TIMI, [2026.12.25 19:10]
+🎁 Obrigado pela companhia dos amigos e por cada laço precioso!
+
+🌟 Vamos transmitir gratidão e bons votos através de prendas de Natal!
+
+❤️ Que a ternura da TIMI una cada coração sincero!
+
+Manuel Duarte, [2026.12.25 19:11]
+[ Foto ]
+
+Manuel Duarte, [2026.12.25 19:12]
+Almoço de convívio,  de partilha e de celebração dos meus 78 anos
+Obrigado Theodore, obrigado Timi
+
+Manuel Duarte, [2026.12.25 19:12]
+[ Foto ]
+
+Manuel Duarte, [2026.12.25 19:12]
+[ Foto ]
+
+Manuel Duarte, [2026.12.25 19:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e7bb224c91dac3851899684f0c29ed4cdefddbf7cb29c4b2ccee7d547ee940f8.png)
+[Contexto 2](../../assets/originals/a5843abe8c58831394df1ef34a7bdf037b46a167d580479516bc70928eaf71fb.png)
+[Contexto 3](../../assets/originals/54d414c7903aea1879e7f82da0416848215e25853c24d9a9a6aff4c927b59ea8.png)
+[Contexto 4](../../assets/originals/f3352d63d9071ac62c930c6bcc09bdce9fb38babe972ad6c0c25e1f45948ffcb.png)
+[Contexto 5](../../assets/originals/e4544d83fb9baa4bd5d3f136196fb90466ad43e4f52b57af60936406202c8e7b.png)
+[Contexto 6](../../assets/originals/5cca9a3537fe69661950875a8d8f45ccf3f53412058e1eb5f7b4d5f0a2217282.png)
+[Contexto 7](../../assets/originals/01d0e3792d67f7f63088b7d348e7149ddb17fdefc898bedc555b8241f3fb41d3.png)
+[Contexto 8](../../assets/originals/d051a72c309ccad56548cc79cf2e73255ef4012821def63f76c0e1939287ee69.png)
+[Contexto 9](../../assets/originals/b190de6bc322e101f2ef0251f016edc9ca35ba606d11190cef7f648bb5b09769.png)
+[Contexto 10](../../assets/originals/6a20444f28879de74015327a882b4a4c813596e7542bee4540bbb98fc4e3c1cc.png)
+
