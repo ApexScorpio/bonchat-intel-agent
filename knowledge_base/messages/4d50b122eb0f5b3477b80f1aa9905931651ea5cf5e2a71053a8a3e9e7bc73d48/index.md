@@ -181,3 +181,112 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9a825cf7e36742b682d6ac5053a9e98e9858d8d1edfd1554951b4e23ef10f604.png)
 [Contexto 8](../../assets/originals/2ca20511b9a734aa2be2126872df563fb8b73c90b1d02cb22c732e7721b3c10e.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/b6f4602858f3f8ab527e948d3e8a689ed578a176d7bfd9c7d082d9eacb24b4ee.png)
+
+```text
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Theodore, [2026.12.25 19:40]
+📢 Aviso de reunião do grupo TIMI-68
+
+Caros parceiros, hoje às 21:00 vai realizar-se a reunião do grupo TIMI-68.
+
+Esta reunião serve principalmente para organizar as atividades de celebração de Natal, incluindo a distribuição de benefícios de Natal, entrega de presentes e surpresas festivas.
+
+Contamos com a vossa presença pontual para celebrarmos o Natal juntos. 🎄🎁
+
+Rhayssa, [2026.12.25 19:48]
+Certo chefe! 🫡
+
+RBP, [2026.12.25 20:28]
+Todos avisados 🫡
+
+Osvaldo Neto, [2026.12.25 20:31]
+todos avisados
+
+Jhonatan, [2026.12.25 20:38]
+certo patrão
+
+Solange, [2026.12.25 20:57]
+Chefe , a maioria está ainda reunida com a família !!!!
+
+Solange, [2026.12.25 21:15]
+Sou do Rio e isso aí não é uma rua é o que chamamos de camelódromo !!!! 
+ Tem no Rio , São Paulo e outros lugares mas não é uma rua !!!!
+  É esqueça a avenida Paulista como alguém mencionou . A Paulista é uma Avenida com padrão alto e não uma avenida de “lojinhas”.
+
+Lilia, [2026.12.25 21:41]
+Muito obrigada Theodore pela ajuda e apoio
+
+Lilia, [2026.12.25 21:42]
+[ Foto ]
+
+Lilia, [2026.12.25 21:42]
+[ Foto ]
+
+Lilia, [2026.12.25 21:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/db6326a5505a16e4037d463799c9d4624619e06ddd3976a4cd38df9662b41002.png)
+[Contexto 2](../../assets/originals/6b3d14848ef5ceb3dd85351e9fc8516447a763d3d68a216115b2fe61eb56bed9.png)
+[Contexto 3](../../assets/originals/e9b1466219d0ff901de01a57d0138d1a653862d8d895ff091b8485e6f2e86a4b.png)
+[Contexto 4](../../assets/originals/674dd1ad69444932c5bed92dc87625e8442e888fda17af9f6dfc826cf9e5bc91.png)
+[Contexto 5](../../assets/originals/bbf9752114c7dec2a160f1b7c6c6b51b7ad7a1c731e605e8833dcda5bd9d0fd1.png)
+[Contexto 6](../../assets/originals/38eccf18754af7c35432cb14912dbe8a72dec35fe7c67e83fe231ae44c551779.png)
+[Contexto 7](../../assets/originals/7bb4fe0442f4c975765790258f8c84ff3751a49f8fa3bd00b2ed14f78eb53a54.png)
+[Contexto 8](../../assets/originals/b6f4602858f3f8ab527e948d3e8a689ed578a176d7bfd9c7d082d9eacb24b4ee.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/ad544fce5fc680e8a0af1966c4dfd9cbf1c86363b524303795215f2e6a785584.png)
+
+```text
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Theodore, [2026.12.25 19:40]
+📢 Aviso de reunião do grupo TIMI-68
+
+Caros parceiros, hoje às 21:00 vai realizar-se a reunião do grupo TIMI-68.
+
+Esta reunião serve principalmente para organizar as atividades de celebração de Natal, incluindo a distribuição de benefícios de Natal, entrega de presentes e surpresas festivas.
+
+Contamos com a vossa presença pontual para celebrarmos o Natal juntos. 🎄🎁
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b6f4602858f3f8ab527e948d3e8a689ed578a176d7bfd9c7d082d9eacb24b4ee.png)
+[Contexto 2](../../assets/originals/7ea0530e3dd9ca82606aba0ac80af0c933f4beca437298ef4549bb175debbfd4.png)
+[Contexto 3](../../assets/originals/71244230c59a2e911da761f614317d741a2f2bdf6776bd3d7ec46f1e5b682276.png)
+[Contexto 4](../../assets/originals/0c534e4589123b74b06b5e22aa097764eb517136ed0a0ffceac3f9f7f4348a11.png)
+[Contexto 5](../../assets/originals/0d36b08dd9ed809526bd2c8adf1161b122dd5cfd1cfcc93b8d75700ec1fa254f.png)
+[Contexto 6](../../assets/originals/22fa06fcc6f2fb16a62894deb25325dbdebf24d52c6dc67706b0b54e23342f33.png)
+[Contexto 7](../../assets/originals/e0a8da18dc3cfc637d95a0bbd1feb3517cc96888ad4c9f75bc80968090a713c9.png)
+[Contexto 8](../../assets/originals/ad544fce5fc680e8a0af1966c4dfd9cbf1c86363b524303795215f2e6a785584.png)
+
