@@ -264,3 +264,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3871a79f06fdf9121a56fad239d3136baccc61a9305cdd18ea949430b270ea84.png)
 [Contexto 8](../../assets/originals/36a253ec08c1807bc5ad4ea357f3298d7d730cc90f52874034e2f5caa73256f8.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/54a2896b7666fc51ec4a98ee2a4cdf2b015a8c05aef77179cc3fb24d1fa1a8a6.png)
+
+```text
+Semedo, [2026.12.25 21:08]
+[ Foto ]
+
+Semedo, [2026.12.25 21:08]
+[ Foto ]
+
+Semedo, [2026.12.25 21:08]
+[ Foto ]
+
+Wellington, [2026.12.25 21:19]
+🎉 Parabéns, Pablo Sabadini! 👏
+Sua promoção a Agente Nível 1 da TIMI é motivo de grande alegria! Essa conquista representa mais um passo na sua jornada de crescimento e dedicação. Que seja o início de muitas vitórias, novas oportunidades e grandes realizações. Continue avançando, acreditando no seu potencial e inspirando sua equipe! 🚀
+
+Semedo, [2026.12.25 21:19]
+[ Vídeo ]
+
+Semedo, [2026.12.25 21:19]
+[ Foto ]
+
+Fernando, [2026.12.25 21:22]
+[ Vídeo ]
+
+Fernando, [2026.12.25 21:22]
+[ Vídeo ]
+
+Fernando, [2026.12.25 21:22]
+[ Vídeo ]
+
+Fernando, [2026.12.25 21:22]
+[ Vídeo ]
+
+Fernando, [2026.12.25 21:23]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/36a253ec08c1807bc5ad4ea357f3298d7d730cc90f52874034e2f5caa73256f8.png)
+[Contexto 2](../../assets/originals/28d17ebb1caa62856d52f0ff4c09b6459c46506a25ab29785abb339fc0b1b22e.png)
+[Contexto 3](../../assets/originals/085e40610a521a84f129c85f689ee78035382daf2db8592d063e0c91f1d212ff.png)
+[Contexto 4](../../assets/originals/675416f0a4d2378ef48a91c7928f4ee4a69c138faeafe84f6bd1868dce6ea950.png)
+[Contexto 5](../../assets/originals/db2e7b6453a1643317fa818c40bf533dbd10d2dc7d5082d48ac0e91ea2ed89bc.png)
+[Contexto 6](../../assets/originals/df633f4feebafaa40b03824db82ebce17ed5b90dce10be39bd37bcca9b8e0741.png)
+[Contexto 7](../../assets/originals/25ad16cb3f7c6bb28604bdc894baa96e6233e4ba8514ae020c895d9c18432b8a.png)
+[Contexto 8](../../assets/originals/f8c38b138a29fab73e6a9c9fd110f000b190671d81dc9b52bc8608994ec02d23.png)
+[Contexto 9](../../assets/originals/54a2896b7666fc51ec4a98ee2a4cdf2b015a8c05aef77179cc3fb24d1fa1a8a6.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/278445af04992d3894facf5b21874442a1bb1e0d4fbd6e202378c21bc4cfbde4.png)
+
+```text
+Semedo, [2026.12.25 21:08]
+[ Foto ]
+
+Semedo, [2026.12.25 21:08]
+[ Foto ]
+
+Semedo, [2026.12.25 21:08]
+[ Foto ]
+
+Semedo, [2026.12.25 21:08]
+[ Foto ]
+
+Semedo, [2026.12.25 21:08]
+[ Foto ]
+
+Semedo, [2026.12.25 21:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/54a2896b7666fc51ec4a98ee2a4cdf2b015a8c05aef77179cc3fb24d1fa1a8a6.png)
+[Contexto 2](../../assets/originals/19e304effc34438eb9f63517fc4ebb20e8e2bf3669972297a1224eb81f621a8c.png)
+[Contexto 3](../../assets/originals/fcc5968074083cca784c34c22db91ffa188a36e0a8db86639fba8ecb1660c2e6.png)
+[Contexto 4](../../assets/originals/331a7c6affd9f9f2a7122f13d352cd86228c25b8f89bb5cd69b6c5c3f72a9f6a.png)
+[Contexto 5](../../assets/originals/d04599c5f8d2df415c508986d8fe46d6e97b0b05ffebecd010b56b722ebd3e72.png)
+[Contexto 6](../../assets/originals/d94696a1be0bf53f3cc7008d89ce73ef0ce1f50f28c18d5f84d9c4afa2770c9d.png)
+[Contexto 7](../../assets/originals/b3fbc54fd4555f18ac7fbe497144bfc223e6b483785e598a78c40c3788ffb12a.png)
+[Contexto 8](../../assets/originals/278445af04992d3894facf5b21874442a1bb1e0d4fbd6e202378c21bc4cfbde4.png)
+
