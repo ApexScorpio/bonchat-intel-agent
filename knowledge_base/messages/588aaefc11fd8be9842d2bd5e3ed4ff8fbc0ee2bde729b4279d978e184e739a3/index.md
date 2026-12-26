@@ -1331,3 +1331,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/50f44ca48ab588b7660605428f11a59c8745c4e538081a341db6e8ba5782df36.png)
 [Contexto 8](../../assets/originals/349af9d90d02604224aafc2e321f0f7a92d8784576c9e1c4c689aa68c7a2d9e9.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/e5ca178857daf9035ca986ce7965dbe22a0937e7ab1fd216abcf78e4f8151fdb.png)
+
+```text
+Lilia, [2026.12.25 21:31]
+[ Foto ]
+
+Lilia, [2026.12.25 21:31]
+[ Foto ]
+
+Lilia, [2026.12.25 21:31]
+[ Foto ]
+
+Lilia, [2026.12.25 21:31]
+[ Foto ]
+
+Lilia, [2026.12.25 21:31]
+[ Foto ]
+
+Rui Santos, [2026.12.25 21:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/349af9d90d02604224aafc2e321f0f7a92d8784576c9e1c4c689aa68c7a2d9e9.png)
+[Contexto 2](../../assets/originals/22bed99bb72976508a198dd79e835a10fd9cdf97ee7832eda70bc452e0d0172e.png)
+[Contexto 3](../../assets/originals/bc9620d36ccf65c643d01e2696b796f533fbc1a8d54f4d861b58fde86cd7c35c.png)
+[Contexto 4](../../assets/originals/883a7663dd316f64ccc57e6682ef3dbc17940da1c3e5574ebd42ed832c9b88a9.png)
+[Contexto 5](../../assets/originals/70a012f82b9127039e6c9447da6b0f43f35af87929305d329011552fa9833bc0.png)
+[Contexto 6](../../assets/originals/cc421fbd11df1bd8a2e777a6c11295e48f640333b02eba0ef52e7438bc918004.png)
+[Contexto 7](../../assets/originals/8ae7340c2bc08dc47e1f579b5675b382abef14bd4675259e47a50048c7b18850.png)
+[Contexto 8](../../assets/originals/e5ca178857daf9035ca986ce7965dbe22a0937e7ab1fd216abcf78e4f8151fdb.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/d2c4bb79bd2fc2869934f0d51305494bb76fdc272ac4daf3cee1fc2b7f4df8b2.png)
+
+```text
+Ferr.:, [2026.12.25 21:30]
+[ Foto ]
+
+Leonor, [2026.12.25 21:30]
+Gosto de uma frase que o Theodore disse: tudo o que fazemos serve para nos ajudar a crescer; se não conseguirmos aproveitar bem os recursos que temos nas mãos, então nada do que fizermos terá sentido.
+
+Carlos Fernandes, [2026.12.25 21:30]
+ganhei zero
+
+Rui Santos, [2026.12.25 21:31]
+[ Foto ]
+
+Lilia, [2026.12.25 21:31]
+[ Foto ]
+
+Lilia, [2026.12.25 21:31]
+[ Foto ]
+
+Lilia, [2026.12.25 21:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0261f35dcc3ff67e5e840a1a22900054b1ac2545896afc6b61e579f247509c3d.png)
+[Contexto 2](../../assets/originals/0d38fc81c76bb0f1aa1f897e91d75d0c3d1946a4fed761c085f3bbe6abf6d6c8.png)
+[Contexto 3](../../assets/originals/7ae7fff2204289d31418a105113b4f5aa9572bc8d04f9c48c8fe053a74fa8230.png)
+[Contexto 4](../../assets/originals/5dd9f4030fb2d3de1c4e03d687ab63f9fdc11edaeef8c3aad8bb6031cd1cf136.png)
+[Contexto 5](../../assets/originals/908995d5e78280bb7017444f85e93e71590da4e79caa79c2d824ec22e2a1f64b.png)
+[Contexto 6](../../assets/originals/fd73738a7a98e80934d1c45fa9cc16fc17e03ed360af4d6400df793831c44a00.png)
+[Contexto 7](../../assets/originals/9eb0ee287fa29c4b95b8a63bcb044198c84ea7a193e05e53c276f87b2351979a.png)
+[Contexto 8](../../assets/originals/d2c4bb79bd2fc2869934f0d51305494bb76fdc272ac4daf3cee1fc2b7f4df8b2.png)
+
