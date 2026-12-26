@@ -2799,3 +2799,115 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/ea7a16e36fa260222082f662be11ea9a82848af8214226088eae4210aa6262c6.png)
 [Contexto 8](../../assets/originals/a497344a46b814131a17453e058bf85ad7ca96dc7e5fe2a09e394802d9fe0863.png)
 
+## Bloco 34
+
+[Imagem de contexto](../../assets/originals/7c058919d8ef7fd2f329e27c220df37eb1eef7400a54fb0d658f393f116509d8.png)
+
+```text
+elizangela luz, [2026.12.25 15:40]
+[ Foto ]
+
+TIMI, [2026.12.25 15:40]
+[ Vídeo ]
+
+TIMI, [2026.12.25 15:40]
+❤️❤️❤️A agente Vanessa partilha como obter um rendimento mensal de 2500 EUR ao juntar-se à TIMI. Depois de ver o vídeo da partilha dela, acredito que todos poderão ter novas ideias e novas perspetivas.
+
+TIMI, [2026.12.25 15:41]
+[ Vídeo ]
+
+TIMI, [2026.12.25 15:41]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+Joana, [2026.12.25 15:42]
+Feliz Natal a todos 🎄
+
+Anikk, [2026.12.25 15:47]
+[ Foto ]
+
+marcus, [2026.12.25 15:47]
+[ Vídeo ]
+
+Anikk, [2026.12.25 15:49]
+[ Foto ]
+
+Silva, [2026.12.25 15:51]
+[ Vídeo ]
+
+Maylon Diniz, [2026.12.25 15:51]
+[ Foto ]
+
+Maylon Diniz, [2026.12.25 15:51]
+[ Vídeo ]
+
+Maylon Diniz, [2026.12.25 15:51]
+: «A TIMI Está Presente Neste Natal – Partilhando Alegria e Solidariedade!» 🎄🤝🏻
+
+marcus, [2026.12.25 15:51]
+[ Vídeo ]
+
+Anikk, [2026.12.25 15:52]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a497344a46b814131a17453e058bf85ad7ca96dc7e5fe2a09e394802d9fe0863.png)
+[Contexto 2](../../assets/originals/881e04e511142a9835c2124be4d9b3ba5a497eb35df52c368fd4573aac5d5363.png)
+[Contexto 3](../../assets/originals/b46016fa18ac8693f4396a1b2072d82153d780fd41a8b9a2bb070427fd54ac02.png)
+[Contexto 4](../../assets/originals/a85b06febe1862c377694b8881edd9abd63100c833a2d84f85d79006c671766f.png)
+[Contexto 5](../../assets/originals/462434a1700c766423fe5ac5c256896264cb27be862138d5c8cee3fecae7ab2f.png)
+[Contexto 6](../../assets/originals/e83dc0bd1f360b1cdea0941433e7e569e64eba78d821e24a441c31858dd1c8fd.png)
+[Contexto 7](../../assets/originals/fc7e98b160031573e544fc2bcf7f07a50ced3200e96ebb8a2bff5f9328f1e965.png)
+[Contexto 8](../../assets/originals/7c058919d8ef7fd2f329e27c220df37eb1eef7400a54fb0d658f393f116509d8.png)
+
+## Bloco 35
+
+[Imagem de contexto](../../assets/originals/cf2a5b244b9f8d484778b746f0f4966683aae42fc355afb355b78f4176659a0c.png)
+
+```text
+Dayana, [2026.12.25 15:35]
+[ Foto ]
+
+Dayana, [2026.12.25 15:35]
+[ Foto ]
+
+Dayana, [2026.12.25 15:35]
+[ Foto ]
+
+elizangela luz, [2026.12.25 15:40]
+Gente estou muito feliz nessa empresa, estou 5 dias na TIMI fui recebida com muito amor e carinho por todos os integrantes, em especial pelo James Vick, ele me autorizou a comprar as prendas e já me reembolsaram. Tem noção do que isso causa na vida da gente um impacto enorme. Estou emocionada aqui!
+O meu muito obrigado James Vick! 
+Obrigado Adriana, Andréia e Bruna Deus nos abençoe 🙏🥹
+
+elizangela luz, [2026.12.25 15:40]
+[ Foto ]
+
+TIMI, [2026.12.25 15:40]
+[ Vídeo ]
+
+TIMI, [2026.12.25 15:40]
+❤️❤️❤️A agente Vanessa partilha como obter um rendimento mensal de 2500 EUR ao juntar-se à TIMI. Depois de ver o vídeo da partilha dela, acredito que todos poderão ter novas ideias e novas perspetivas.
+
+TIMI, [2026.12.25 15:41]
+[ Vídeo ]
+
+TIMI, [2026.12.25 15:41]
+🎉🎉🎉O membro da equipa do gestor Alexey, Márcio, completou 3 passos e obtém um rendimento mensal superior a 2500 euros.
+
+Joana, [2026.12.25 15:42]
+Feliz Natal a todos 🎄
+
+Anikk, [2026.12.25 15:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7c058919d8ef7fd2f329e27c220df37eb1eef7400a54fb0d658f393f116509d8.png)
+[Contexto 2](../../assets/originals/21f29f7dfa46d5db6d7006eac5ab3231bcfb65cbad87bd0c3884111a97c59124.png)
+[Contexto 3](../../assets/originals/3969ce945d2462aa8f63eb8a536f7a159824991192ce70fe40acd14335ba794d.png)
+[Contexto 4](../../assets/originals/13d669b2f25508c40fe012bbce393f530ccb561ba4b21b78bae7f0b518de7ee8.png)
+[Contexto 5](../../assets/originals/f8c3052c3490ab66cf1e5eeb1020b43e1870b5bb5cf4cdea0d63450455111841.png)
+[Contexto 6](../../assets/originals/429730834011750d0c15080fec3d3eea3953bb137626f730ca55e2ca594332f2.png)
+[Contexto 7](../../assets/originals/e4cb95a89f959b22a105069ceb27dc1f2eecc857021eadccde58d610b813a0b3.png)
+[Contexto 8](../../assets/originals/cf2a5b244b9f8d484778b746f0f4966683aae42fc355afb355b78f4176659a0c.png)
+
