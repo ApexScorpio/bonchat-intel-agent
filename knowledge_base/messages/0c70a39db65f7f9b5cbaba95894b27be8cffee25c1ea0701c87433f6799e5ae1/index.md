@@ -297,3 +297,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a49a87b9d5115d6e4fe7101a270eafb1a224cf14dcabda219f150779f71ee573.png)
 [Contexto 8](../../assets/originals/f2fc9711dc103083c071c10c83dad91df2c7a64dbe0392796eadc185c052b4fa.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/618d2b9c50da1610daec4ebb2d47a9f311804b758a23513c08df581b7889fb24.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.25 10:12]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de bicicleta gratuita (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+Marisa, [2026.12.25 10:14]
+[ Foto ]
+
+Basílio, [2026.12.25 10:35]
+[ Foto ]
+
+Rosana Sousa, [2026.12.25 10:38]
+[ Foto ]
+
+Rosana Sousa, [2026.12.25 10:39]
+Ajude um membro da equipe a fazer um pedido 😉
+
+TIMI Mall — Administrador, [2026.12.25 10:43]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:43]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f2c0d390315e9f1b2e73924447f668c7cfbceb4dc676969bd96640a0f6efb4bd.png)
+[Contexto 2](../../assets/originals/d6d3b01def81c7cd190fe671bc082621bd52b52d8df416c5d7bbeda98bf34667.png)
+[Contexto 3](../../assets/originals/4dc985596236baee2d63fdd1469b7f362c69494ccf326954edf891474033f001.png)
+[Contexto 4](../../assets/originals/73c11fe2b28924fefcea8c66725d3f0cd1ddb87bb725fa2a7f7e7dcb4b67808d.png)
+[Contexto 5](../../assets/originals/58c95051e43ee4c1bcde46b68dcecf79a2bc1493c70141121b5e7e7254acc2c2.png)
+[Contexto 6](../../assets/originals/16ecfb9356c0ed6bc3002465ec766d3492765afb15bf9c7a986e76516210fbdf.png)
+[Contexto 7](../../assets/originals/47ade219f7cd4f6bb8961e06dea4d189b88f0112491d4ae6b02ba0a3fe62ebc1.png)
+[Contexto 8](../../assets/originals/618d2b9c50da1610daec4ebb2d47a9f311804b758a23513c08df581b7889fb24.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/b7537c0cde7d0ca7560f12538852c03c8ef84a6f36295aa705a655565b95aae6.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.25 10:01]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:01]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:04]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:04]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 2 horas para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente do gestor da loja para depositar antecipadamente fundos suficientes na conta da TIMI Mall e participar pontualmente na compra, não deixem escapar esta oportunidade! 🚀
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+TIMI Mall — Administrador, [2026.12.25 10:12]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:12]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de bicicleta gratuita (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+Marisa, [2026.12.25 10:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/618d2b9c50da1610daec4ebb2d47a9f311804b758a23513c08df581b7889fb24.png)
+[Contexto 2](../../assets/originals/8009b9e6960673029d0879c0cd79419dd76e9256b46e2e0a4c0d0854df8d0248.png)
+[Contexto 3](../../assets/originals/a80bc4f9bd39ea9aa1b2f6c9c95ab3eff363a0ac8a85ded2dacab0812fe15289.png)
+[Contexto 4](../../assets/originals/5548d744883cf3470548188f5e26f2b6515097f5a237a08014663adca4617570.png)
+[Contexto 5](../../assets/originals/9674b5e4d4fdaad9a7500bc186915e34f001e1bfd34c0ed0cc0395426e9180ed.png)
+[Contexto 6](../../assets/originals/cf5ccc9375dc654c073c607cf47373cb4e4c159f8567656412677e26ac1cc370.png)
+[Contexto 7](../../assets/originals/c262342ced33bf255db9a5189036228fb6cfe529ddf8a99c20df6ee58652063e.png)
+[Contexto 8](../../assets/originals/0321452882da25370c31362c3e3e72cb7735c5ecd63621ef68d12677ca9af864.png)
+[Contexto 9](../../assets/originals/b7537c0cde7d0ca7560f12538852c03c8ef84a6f36295aa705a655565b95aae6.png)
+
