@@ -4251,3 +4251,96 @@ Capturas adicionais deste lote:
 [Contexto 9](../../assets/originals/b190de6bc322e101f2ef0251f016edc9ca35ba606d11190cef7f648bb5b09769.png)
 [Contexto 10](../../assets/originals/6a20444f28879de74015327a882b4a4c813596e7542bee4540bbb98fc4e3c1cc.png)
 
+## Bloco 66
+
+[Imagem de contexto](../../assets/originals/1717cd579d7f3b248a8cec45692fe5b68564d0e94f4c08854064e696a7cdfd95.png)
+
+```text
+carla, [2026.12.25 19:03]
+Agradeço ao meu gestor Theodore e ao Nuno e Paula Ferreira por conseguir dar o melhor para a minha família🙏🌺🚴‍♀️
+
+TIMI, [2026.12.25 19:03]
+[ Foto ]
+
+TIMI, [2026.12.25 19:03]
+🎁 Caros parceiros, vamos agir agora!
+
+🎉 Preparem uma prenda de Natal para os amigos próximos e enviem votos sinceros!
+
+❤️ Que mais pessoas sintam o calor da TIMI através deste gesto de carinho!
+
+TIMI, [2026.12.25 19:07]
+[ Foto ]
+
+TIMI, [2026.12.25 19:07]
+🎄 A felicidade não é apenas um sentimento, pode também ser uma pequena surpresa!
+
+🌟Vamos oferecer prendas de Natal aos amigos e partilhar a alegria da época festiva!
+
+❤️ Que o cuidado da TIMI se transforme em calor visível!
+
+maria quintinhas, [2026.12.25 19:09]
+Bom dia e Feliz Natal! A atividade de experiência de 100 dólares foi reaberta. Pode orientar os parceiros que estão a oferecer presentes de Natal para aproveitarem esta oportunidade para apresentar a atividade aos amigos, transmitir votos de felicidades e expandir a equipa!
+
+TIMI, [2026.12.25 19:10]
+[ Foto ]
+
+TIMI, [2026.12.25 19:10]
+🎁 Obrigado pela companhia dos amigos e por cada laço precioso!
+
+🌟 Vamos transmitir gratidão e bons votos através de prendas de Natal!
+
+❤️ Que a ternura da TIMI una cada coração sincero!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6a20444f28879de74015327a882b4a4c813596e7542bee4540bbb98fc4e3c1cc.png)
+[Contexto 2](../../assets/originals/a1b4692ce5f4fff7081f73ffc9a50c7b332be02732fe3d7b0bde8e0e60f4fce0.png)
+[Contexto 3](../../assets/originals/42afe2e6069fae3371c633f521935181c9736261bf2f71c6587ba5c29d4898fe.png)
+[Contexto 4](../../assets/originals/11c93e7f8e0119ed4981e8ff9de14e35a8f398e792afbc8aa9a511173aa19401.png)
+[Contexto 5](../../assets/originals/6c8ca263ac304b8f4a187f44427a0716a8b77986eaedbe28733eef14c2e636d7.png)
+[Contexto 6](../../assets/originals/fb2acb9e80a802b84a3288f96fc19c6f9b55567e6c752ed0d05cea40d85cd750.png)
+[Contexto 7](../../assets/originals/5dd783cf23233d3d1646a3538ae3710b63f8c010b9712085b501735e85f2eae2.png)
+[Contexto 8](../../assets/originals/1717cd579d7f3b248a8cec45692fe5b68564d0e94f4c08854064e696a7cdfd95.png)
+
+## Bloco 67
+
+[Imagem de contexto](../../assets/originals/028ea243b238291849615a023d5f3ee62d1b40c8ec83abba61c7725534cabf50.png)
+
+```text
+carla, [2026.12.25 19:03]
+[ Foto ]
+
+carla, [2026.12.25 19:03]
+[ Foto ]
+
+carla, [2026.12.25 19:03]
+[ Foto ]
+
+carla, [2026.12.25 19:03]
+[ Foto ]
+
+carla, [2026.12.25 19:03]
+Agradeço ao meu gestor Theodore e ao Nuno e Paula Ferreira por conseguir dar o melhor para a minha família🙏🌺🚴‍♀️
+
+TIMI, [2026.12.25 19:03]
+[ Foto ]
+
+TIMI, [2026.12.25 19:03]
+🎁 Caros parceiros, vamos agir agora!
+
+🎉 Preparem uma prenda de Natal para os amigos próximos e enviem votos sinceros!
+
+❤️ Que mais pessoas sintam o calor da TIMI através deste gesto de carinho!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1717cd579d7f3b248a8cec45692fe5b68564d0e94f4c08854064e696a7cdfd95.png)
+[Contexto 2](../../assets/originals/7471ec42e82c4030f0eb2a58b681eb18b54d58f51f5f687b9b9b940273fd9757.png)
+[Contexto 3](../../assets/originals/d061ca77b5a74b814b8a271459e6ea334d9a888c46086fc9caa7ba3611dc5561.png)
+[Contexto 4](../../assets/originals/10f70c232e0dba032452b322cf8f8986f298947d6282376b252f714982358c6e.png)
+[Contexto 5](../../assets/originals/d21d66faab4c654b607c9b55bc93204c3e7427a45b129578b6576322bfb21534.png)
+[Contexto 6](../../assets/originals/45bb42bd40eb0d3952c9791ccec4a1887f93c241dfd74f7851968118a71763eb.png)
+[Contexto 7](../../assets/originals/34dba9727f6aaab3641f114a0dc11dcf1a9f0ea7f226410046a20d9a0ca4e0e3.png)
+[Contexto 8](../../assets/originals/028ea243b238291849615a023d5f3ee62d1b40c8ec83abba61c7725534cabf50.png)
+
