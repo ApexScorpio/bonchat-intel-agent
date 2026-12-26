@@ -5958,3 +5958,94 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a59581bc1e88de3ec31a4b2041d8ede6b3a9ec9fdc9d5b8a75d69ff8b5e4cd2b.png)
 [Contexto 8](../../assets/originals/0ed2c71d15481f3fbb419cb6bb7d9f89c263721e119dcbb9a54f4aaf669a8a20.png)
 
+## Bloco 108
+
+[Imagem de contexto](../../assets/originals/d2c202725225d519809e3ef7fb6c8eb63a5c53f4aac0d420cf17b9b9b2ccdc7f.png)
+
+```text
+TIMI, [2026.12.25 16:05]
+[ Foto ]
+
+TIMI, [2026.12.25 16:05]
+🎄 Queridos parceiros da TIMI, vamos partilhar a alegria do Natal!
+
+🎁 Ofereçam aos vossos amigos um presente de Natal preparado com carinho!
+
+❤️ Que cada surpresa transmita amizade e que cada coração sinta o calor e a alegria desta época tão especial!
+
+Marisa, [2026.12.25 16:07]
+feliz natal a todos
+
+Costa, [2026.12.25 16:12]
+[ Foto ]
+
+Costa, [2026.12.25 16:12]
+[ Foto ]
+
+Alis, [2026.12.25 16:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ed2c71d15481f3fbb419cb6bb7d9f89c263721e119dcbb9a54f4aaf669a8a20.png)
+[Contexto 2](../../assets/originals/6825aa403ce667291709e03fda514a6b7d58964690ce278afea643ae6900db6b.png)
+[Contexto 3](../../assets/originals/fcb2a7232190f2c3562768b2a7e76e194bc62307f8035435918d0e60913d7631.png)
+[Contexto 4](../../assets/originals/de077a7e22082fe8e63a760a53c2b856bcb8b66b0225e9e09255b8d440712d16.png)
+[Contexto 5](../../assets/originals/8a40b586a1b4028ca6635529812428cf8cd78076291ee2164041e841e9e63093.png)
+[Contexto 6](../../assets/originals/f87086952a5b7ea831603f0bb7d3990113d324d8a710110aba0897a8290e9b27.png)
+[Contexto 7](../../assets/originals/345a352610bc229f2f8e79c3b2df0f1f33159746364148267cab21ae95c3046d.png)
+[Contexto 8](../../assets/originals/d2c202725225d519809e3ef7fb6c8eb63a5c53f4aac0d420cf17b9b9b2ccdc7f.png)
+
+## Bloco 109
+
+[Imagem de contexto](../../assets/originals/669fd2b8f63e16c4a82149a55f56a460f7c8f51d602d8432c6d910951cc52771.png)
+
+```text
+Queieoz, [2026.12.25 15:53]
+[ Foto ]
+
+Anikk, [2026.12.25 15:54]
+Sou a Ani e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 2700 USDT (T5)
+💵 Comissão de convite obtida desta vez: 405 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 200 USDT, cupão de experiência de 3 dias do equipamento T7
+
+📈 Recompensas acumuladas de hoje: 705 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.25 15:58]
+[ Foto ]
+
+TIMI, [2026.12.25 15:58]
+🎄 Queridos parceiros da TIMI, vamos partilhar a alegria do Natal!
+
+🎁 Ofereçam aos vossos amigos um presente de Natal preparado com carinho!
+
+❤️ Que cada surpresa transmita amizade e que cada coração sinta o calor e a alegria desta época tão especial!
+
+TIMI, [2026.12.25 16:05]
+[ Foto ]
+
+TIMI, [2026.12.25 16:05]
+🎄 Queridos parceiros da TIMI, vamos partilhar a alegria do Natal!
+
+🎁 Ofereçam aos vossos amigos um presente de Natal preparado com carinho!
+
+❤️ Que cada surpresa transmita amizade e que cada coração sinta o calor e a alegria desta época tão especial!
+
+Marisa, [2026.12.25 16:07]
+feliz natal a todos
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ab7b09167744b81caeaebdddff69e61cc69c5b6b576b6b36095c72e36b38183.png)
+[Contexto 2](../../assets/originals/fc39ac8e9214ca67ce9a9823610b98fb823e5c3f48be106a6f12035ac349f78d.png)
+[Contexto 3](../../assets/originals/736347a556c952e82ccfbf4651856d3435531fdad3166edc99126d0c03b96e09.png)
+[Contexto 4](../../assets/originals/54d4484473e20cbc4b72236df92351b6ee98bf773d71ab2a6b7fbbb32fe418b4.png)
+[Contexto 5](../../assets/originals/4679b03bc26e71f9de1550c323ac6bc23e8add656f06c0b7be2feff58ccd1f94.png)
+[Contexto 6](../../assets/originals/977536e2654b539a2286a689c97d9d0823dbfcfbc7c4b450cde7a821545a6465.png)
+[Contexto 7](../../assets/originals/89974678a2dc33272269dd19c42d9e7538a0619d457b79d9d5739b9eaf3266c9.png)
+[Contexto 8](../../assets/originals/669fd2b8f63e16c4a82149a55f56a460f7c8f51d602d8432c6d910951cc52771.png)
+
