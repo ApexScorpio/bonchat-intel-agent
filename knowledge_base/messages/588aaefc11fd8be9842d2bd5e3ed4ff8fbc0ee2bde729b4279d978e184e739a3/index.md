@@ -405,3 +405,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/33797ec6ba74bcfd9e6c3261e9ea916f1e239792c7b076fd441eed69498282d7.png)
 [Contexto 8](../../assets/originals/f97a9cf431c0396eb737cf6876ed36cc00bcbb39ce63b0542f70853ff6360124.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/cfd40b58e3e10d23122773d495413542c463adebc4b92bcf819f6d4ddb70f3a7.png)
+
+```text
+Denis Cabral, [2026.12.25 22:15]
+Melhor ignorar, Rui... 🤷‍♂️ 
+Muito amarga,  injusta e desinformada a D. Leonor, coitada... continuar, será contagiar negativamente o grupo. A maioria conhecece reconhece seu valor exponencial na TIMI!
+
+carla, [2026.12.25 22:15]
+Obrigada Theodore
+
+Marisa, [2026.12.25 22:16]
+O que a falta de medicação faz🙏
+
+Rui Santos, [2026.12.25 22:16]
+Leonor ja nao vai comentar mais.
+
+Tiago, [2026.12.25 22:18]
+pouco tempo que eu estou na TIMI não tenho nada a reclamar só agradecer
+
+Denis Cabral, [2026.12.25 22:18]
+[ Foto ]
+
+Rhayssa, [2026.12.25 22:19]
+Mas já agora, quantos presentes distribuiu? Quantos contactos conseguiu? Já é agente ? Conseguiu obter resultados com as ferramentas disponíveis? 
+
+Acho que isso sim são as questões que interessam vc fazer a si própria! 
+
+Não preciso e acredito que ninguém aqui precisa também ter as respostas! 
+
+Antes de criticar alguém devemos nos analisar primeiro!
+
+TIMI, [2026.12.25 22:20]
+[ Foto ]
+
+TIMI, [2026.12.25 22:20]
+🎄 O Natal é um dia para partilhar felicidade e também um momento para não esquecer os amigos à nossa volta.
+
+💐 Incentivamos todos a informar-se ativamente junto do gestor sobre o pedido dos custos do presente de Natal, para preparar aos amigos um presente festivo especial.
+
+❤️ Um presente, um gesto sincero, para que mais amigos sintam o calor e a sinceridade da equipa TIMI!
+
+Andrea Bispo, [2026.12.25 22:21]
+💪👏👏👏🙏
+
+Andrea Bispo, [2026.12.25 22:23]
+???🫣🤣💪
+
+Denis Cabral, [2026.12.25 22:24]
+Adoro metáforas e duplo sentido!
+Já foi a sua segunda... 🤭
+Ao imprimir meus adesivos/convites  para minhas prendas, no estabelecimento, enquanto esperava meu atendimento, li uma sensacional: 🍷 algumas pessoas são como vinho. 🍷 ficam melhor 🍷 com uma rolha na boca. 🍷🤭😜😁
+
+Andrea Bispo, [2026.12.25 22:24]
+Somos Rocha. 💪👍🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f97a9cf431c0396eb737cf6876ed36cc00bcbb39ce63b0542f70853ff6360124.png)
+[Contexto 2](../../assets/originals/95ee0de074f61dcb97817f45b1b9733d81b6e550c4c194720d537a0d8fc8ed30.png)
+[Contexto 3](../../assets/originals/29035a674c9b89ff47bfc2fb7892ca7979fc499de19621a562e66d12bd069139.png)
+[Contexto 4](../../assets/originals/b6d4c6a0de6d17fa104fbbd84764c9ce05ea76ded1cfe521177f6574f0fc1245.png)
+[Contexto 5](../../assets/originals/e35ebddf265dbdb97caf1c24328ac3f32c045d2768b3b94f88c698bd7f4f8eb8.png)
+[Contexto 6](../../assets/originals/06f674d10241227ecc1f34e63d53ad9063b376c37b050b453d8b95065359af42.png)
+[Contexto 7](../../assets/originals/ea4d6534e393d3af7c76bf6320dc77a9684ffbcc7ef59106271dceef4c8a5ff1.png)
+[Contexto 8](../../assets/originals/cfd40b58e3e10d23122773d495413542c463adebc4b92bcf819f6d4ddb70f3a7.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/7f2b15e2db02e98c6b477a9bb890d94dcbd4855aca5447e3babf1a45449aed96.png)
+
+```text
+carla, [2026.12.25 22:15]
+[ Foto ]
+
+carla, [2026.12.25 22:15]
+[ Foto ]
+
+carla, [2026.12.25 22:15]
+[ Foto ]
+
+carla, [2026.12.25 22:15]
+[ Foto ]
+
+Denis Cabral, [2026.12.25 22:15]
+Melhor ignorar, Rui... 🤷‍♂️ 
+Muito amarga,  injusta e desinformada a D. Leonor, coitada... continuar, será contagiar negativamente o grupo. A maioria conhecece reconhece seu valor exponencial na TIMI!
+
+carla, [2026.12.25 22:15]
+Obrigada Theodore
+
+Marisa, [2026.12.25 22:16]
+O que a falta de medicação faz🙏
+
+Rui Santos, [2026.12.25 22:16]
+Leonor ja nao vai comentar mais.
+
+Tiago, [2026.12.25 22:18]
+pouco tempo que eu estou na TIMI não tenho nada a reclamar só agradecer
+
+Denis Cabral, [2026.12.25 22:18]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cfd40b58e3e10d23122773d495413542c463adebc4b92bcf819f6d4ddb70f3a7.png)
+[Contexto 2](../../assets/originals/dcf10781bf67c9527913744ca0ce7eb34bfaa1ae9aa1699940504e771e4b2bc7.png)
+[Contexto 3](../../assets/originals/acf8e3dc4057fa5b29641f91d8911bbb97c16e601aa598ef4d481077515ab538.png)
+[Contexto 4](../../assets/originals/fdb9f84ba2c946ca7c1b2631626e683240337ce6c8503bdecbf39d221f3ba915.png)
+[Contexto 5](../../assets/originals/855b7552d629017964299ca8b6cfff25b1b6e55b6fd4b4ee5d2c99d71bfac800.png)
+[Contexto 6](../../assets/originals/db4701a6d95b99f7b0459888d0eaff46d274977c20c844acc3d0f352df887071.png)
+[Contexto 7](../../assets/originals/fe824d61225e241e92002be35042feb954c0c626fefd1843bdf969c800992b9c.png)
+[Contexto 8](../../assets/originals/7f2b15e2db02e98c6b477a9bb890d94dcbd4855aca5447e3babf1a45449aed96.png)
+
