@@ -738,3 +738,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e0375da9e1610b00a1e7edce04b0b63e4c9e39cf4e345dff1538f651632afa99.png)
 [Contexto 8](../../assets/originals/84c737b8e8205f79f3fa4e3c38629a92ad74bfe581108a637cc77d38d50f9646.png)
 
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/1bf26dfc942eb3b2de782196261bc94fcb32320da1bb37b780293cc3d6dcf45d.png)
+
+```text
+CordeiroElizeu, [2026.12.25 00:48]
+[ Foto ]
+
+Aguinaldo Araujo, [2026.12.25 01:05]
+[ Foto ]
+
+Aguinaldo Araujo, [2026.12.25 01:06]
+Gratidão ao James e a TIMI, por mais uma recompensa de recrutamento, Feliz Natal e Próspero Ano Novo a todos nós!!!
+
+isac dantas, [2026.12.25 01:10]
+[ Foto ]
+
+raylla, [2026.12.25 01:11]
+[ Foto ]
+
+isac dantas, [2026.12.25 01:16]
+[ Foto ]
+
+isac dantas, [2026.12.25 01:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5b8f0156483c8b549a983ecdc1a48dd0e905f6dfe5864145765f069d2f25ae47.png)
+[Contexto 2](../../assets/originals/1a7cc2139204f8c02ff923737928c55c762725bbd37e70c5a418064d842435c1.png)
+[Contexto 3](../../assets/originals/6d83747e424501a67d4746ca484b07431ae492fe497357e15fa01e0fbf59a93f.png)
+[Contexto 4](../../assets/originals/95c807542d09756e7bb949b9de5696dcdc2976f74468ec75f2747caa40c2f060.png)
+[Contexto 5](../../assets/originals/9f69102cbd84b29e7dce76cc756dedd4ea6ba32b9e1b113f825e2d66998d4b81.png)
+[Contexto 6](../../assets/originals/4e762661805ceeacde3425efc5df302059780b6867ebb9b25fd8333481015e07.png)
+[Contexto 7](../../assets/originals/15691f6ef4d407981e3d80060becda9af0927bee015282fabbf4ddd629605737.png)
+[Contexto 8](../../assets/originals/1bf26dfc942eb3b2de782196261bc94fcb32320da1bb37b780293cc3d6dcf45d.png)
+
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/6adf4713dd0cd23a3efc7cb992f8c64e9f3dc1031cd93c70c7d0eca589902f18.png)
+
+```text
+Almeida, [2026.12.25 00:48]
+[ Foto ]
+
+Almeida, [2026.12.25 00:48]
+[ Foto ]
+
+Almeida, [2026.12.25 00:48]
+[ Vídeo ]
+
+Almeida, [2026.12.25 00:48]
+[ Vídeo ]
+
+Almeida, [2026.12.25 00:48]
+[ Vídeo ]
+
+Almeida, [2026.12.25 00:48]
+Feliz natal💚💚💚💚🎉👏🤩🎉🎉🎉🎉
+
+CordeiroElizeu, [2026.12.25 00:48]
+[ Foto ]
+
+CordeiroElizeu, [2026.12.25 00:48]
+[ Foto ]
+
+Aguinaldo Araujo, [2026.12.25 01:05]
+[ Foto ]
+
+Aguinaldo Araujo, [2026.12.25 01:06]
+Gratidão ao James e a TIMI, por mais uma recompensa de recrutamento, Feliz Natal e Próspero Ano Novo a todos nós!!!
+
+isac dantas, [2026.12.25 01:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1bf26dfc942eb3b2de782196261bc94fcb32320da1bb37b780293cc3d6dcf45d.png)
+[Contexto 2](../../assets/originals/888e6ec3b1160fc5522bd7ad56b0ef03e67f8ae49dfc97719b77a2812fa01012.png)
+[Contexto 3](../../assets/originals/e833612934d23f6ad2434d87146358e77a0d7624e612968479aa0e8dc4a9c03b.png)
+[Contexto 4](../../assets/originals/bd2993a9443b208569ade59e7e524a194a67676294c27ba9c303abb8ae565bc6.png)
+[Contexto 5](../../assets/originals/1739070ed52d918412e1f55fd2b4a3a181b888950fb01bfdafaa06be9af5ee4a.png)
+[Contexto 6](../../assets/originals/a8d0f709ab144cbe6b3d871ac9ecc88096c441a80fa580f37655934325801693.png)
+[Contexto 7](../../assets/originals/2d142606ac60e80550f42d78cd810ee0721aca80aed029c784aa2158ff8f1806.png)
+[Contexto 8](../../assets/originals/6adf4713dd0cd23a3efc7cb992f8c64e9f3dc1031cd93c70c7d0eca589902f18.png)
+
