@@ -6736,3 +6736,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/082322615f67661fd8485c2f8c90ce33b00097bcf6fc8187c61c7216c5781a6d.png)
 [Contexto 8](../../assets/originals/577186d649b4eabe19201789104821897f03d84d1160f498cfa59313ecd53151.png)
 
+## Bloco 102
+
+[Imagem de contexto](../../assets/originals/ea408cec3267b8463920f534095cd685065d37c2e8e4cfd905ecc567d4e682a6.png)
+
+```text
+João silva, [2026.12.25 11:26]
+bom dia
+
+Denis Cabral, [2026.12.25 11:27]
+Bom dia, família TIMI! ☀️🙏
+
+Denis Cabral, [2026.12.25 11:27]
+[ Foto ]
+
+Denis Cabral, [2026.12.25 11:27]
+[ Foto ]
+
+MiGo, [2026.12.25 11:29]
+[ Foto ]
+
+Sousa, [2026.12.25 11:30]
+Bom Natal!
+
+Bernardino, [2026.12.25 11:32]
+[ Foto ]
+
+MiGo, [2026.12.25 11:32]
+[ Foto ]
+
+Bernardino, [2026.12.25 11:32]
+obrigado Alexey e TIMI! um feliz natal a todas as famílias ❤️
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/577186d649b4eabe19201789104821897f03d84d1160f498cfa59313ecd53151.png)
+[Contexto 2](../../assets/originals/02d6a6d6321718ce51cdf0eb0eb254b4205f345ed7822140e84cbf04af160899.png)
+[Contexto 3](../../assets/originals/d31b1305c0ff914d5fe85517f9a56a332b042792541040541a2cd0e54cd2792c.png)
+[Contexto 4](../../assets/originals/ea68be9c4b5dc497a0a7327c0cde1cefe5e76f22157ee1737714bb72cc09a61c.png)
+[Contexto 5](../../assets/originals/fad50f75105d2646b53a90295e6ee7f735a0216f68c8cb712a41d585e4c39ae3.png)
+[Contexto 6](../../assets/originals/46dd7d44cbcc0901e570401af3112a29ac1216c0e92f1bdae062af9d52bce50a.png)
+[Contexto 7](../../assets/originals/19367bb33dd9dbc3e8dca495354facd3481a6b4ea3b70a21356d2dc19563291b.png)
+[Contexto 8](../../assets/originals/ea408cec3267b8463920f534095cd685065d37c2e8e4cfd905ecc567d4e682a6.png)
+
+## Bloco 103
+
+[Imagem de contexto](../../assets/originals/e53c1c6d1b94c736205517e5d304052b31c44a5ab02dca4941038c61628a71e4.png)
+
+```text
+Oliveira, [2026.12.25 11:23]
+[ Foto ]
+
+Oliveira, [2026.12.25 11:23]
+[ Foto ]
+
+Oliveira, [2026.12.25 11:23]
+[ Vídeo ]
+
+Aline, [2026.12.25 11:25]
+[ Foto ]
+
+Aline, [2026.12.25 11:25]
+Em meu nome e em nome de todos nós, obrigada LÍDER! Por queres que sejamos sempre melhores do que somos, e por nunca soltar as nossas mãos. 🤝🙌🍀
+
+João silva, [2026.12.25 11:26]
+bom dia
+
+Denis Cabral, [2026.12.25 11:27]
+Bom dia, família TIMI! ☀️🙏
+
+Denis Cabral, [2026.12.25 11:27]
+[ Foto ]
+
+Denis Cabral, [2026.12.25 11:27]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ea408cec3267b8463920f534095cd685065d37c2e8e4cfd905ecc567d4e682a6.png)
+[Contexto 2](../../assets/originals/b4564acf8d9d3d1b0c808a50d8d7ed7795091309e40a60961b416eca8f2168dd.png)
+[Contexto 3](../../assets/originals/686044a99adc7e89ab44fe5e74ad76fdc8b136ee7ef040393da6ae984ba59fe3.png)
+[Contexto 4](../../assets/originals/908fb868cb546789c1c5b023e4c8d606c64b95de41bab2636cdffa8ad64a7ea1.png)
+[Contexto 5](../../assets/originals/c47eeaf6e9469da547605b1f1215467bbebc53e82348cd5743f3483d05e0a9b5.png)
+[Contexto 6](../../assets/originals/3165bf2d9ff44cb7e62a179fa46b31c9606252e33070da241d82d1c417931374.png)
+[Contexto 7](../../assets/originals/693191ef81ab545ac3e59aa6f099b8568384251a38d5c58856cbb725572ed7cc.png)
+[Contexto 8](../../assets/originals/e53c1c6d1b94c736205517e5d304052b31c44a5ab02dca4941038c61628a71e4.png)
+
