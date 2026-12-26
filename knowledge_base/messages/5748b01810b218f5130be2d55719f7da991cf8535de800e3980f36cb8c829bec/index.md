@@ -3741,3 +3741,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a0f9eca17d38460821e8adbd2b79c693c2a9b484e06d8099db9329bead92db8d.png)
 [Contexto 8](../../assets/originals/cf0d4aa87ffb80e0f8a67f02d4611506ac744b8fc09a24ae2ced3037e38c2db3.png)
 
+## Bloco 54
+
+[Imagem de contexto](../../assets/originals/6029004b9839d25144969d4e52e841572aad32f1421e7a7689c322bfda9f9daa.png)
+
+```text
+Max, [2026.12.25 13:57]
+[ Foto ]
+
+Fábio, [2026.12.25 13:57]
+aqui só se abre as prendas hoje de tarde
+
+deyvison, [2026.12.25 13:57]
+reembolso do jantar feito com sucesso obrigado James
+
+Emanoelle, [2026.12.25 13:57]
+[ Foto ]
+
+TIMI, [2026.12.25 14:00]
+[ Vídeo ]
+
+TIMI, [2026.12.25 14:00]
+[ Vídeo ]
+
+TIMI, [2026.12.25 14:00]
+🎉🎉🎉A parceira Dulce, de Lisboa, organizou um jantar presencial de equipa e promoveu ativamente a TIMI.
+
+O jantar presencial não só fortalece os laços entre os membros e permite partilhar experiências, como também dá a mais amigos a oportunidade de conhecerem a TIMI cara a cara, esclarecerem dúvidas e criarem confiança.
+
+Esperamos que todos organizem ativamente atividades semelhantes, para unir a força da equipa através do intercâmbio e impulsionar em conjunto o desenvolvimento da equipa!
+
+Neto, [2026.12.25 14:01]
+Feliz Natal parceiros
+
+Conceicao, [2026.12.25 14:02]
+Feliz Natal parceiros
+
+Emanoelle, [2026.12.25 14:02]
+[ Foto ]
+
+Nadisonc7, [2026.12.25 14:02]
+bom dia
+
+Cardoso, [2026.12.25 14:06]
+Feliz Natal
+
+Cardoso, [2026.12.25 14:06]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Silva, [2026.12.25 14:07]
+boas festas para todos
+
+carloesrr79, [2026.12.25 14:09]
+Boas festas
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e114b76effeda02ad0eb377ab07feb872993bbf78c9b852607ee5eaf4dfb83d1.png)
+[Contexto 2](../../assets/originals/d6548408a08a955fb14843ced9b823db5422a3748316e5c101457c7573be0535.png)
+[Contexto 3](../../assets/originals/cfe50613b2cf0f316ba60db81cc4b9e112e8a96d6d2e83ee82f7023479a632a3.png)
+[Contexto 4](../../assets/originals/647eb0fc3faeafd25af2b6b5fb6a75519cfd8f0c42d870aa9c09f6945a702d0f.png)
+[Contexto 5](../../assets/originals/25c02ac79825a8f0db9217f6859f4d6cab29f0a981fe208f7d35048339a246fa.png)
+[Contexto 6](../../assets/originals/a1917809d618b54b49391ff2d499e791e2b278715d0a8dfc18927ae844c4c410.png)
+[Contexto 7](../../assets/originals/9bbcb7be5997b660d64638372ed9a7809e16f7023b7ff4cf322b7250f8049e00.png)
+[Contexto 8](../../assets/originals/6029004b9839d25144969d4e52e841572aad32f1421e7a7689c322bfda9f9daa.png)
+
+## Bloco 55
+
+[Imagem de contexto](../../assets/originals/1ec1100fa8c83e660b78ced8e33b108630f84c829517f2d766202a2194f4dadf.png)
+
+```text
+sirlene, [2026.12.25 13:53]
+[ Foto ]
+
+sirlene, [2026.12.25 13:53]
+festa linda que essa empresa maravilhosa TIMI  juntamente com meu gestor Alexey nos proporcionou,  gratidão
+
+sirlene, [2026.12.25 13:53]
+[ Foto ]
+
+deyvison, [2026.12.25 13:57]
+[ Foto ]
+
+Fábio, [2026.12.25 13:57]
+[ Foto ]
+
+Max, [2026.12.25 13:57]
+[ Foto ]
+
+Fábio, [2026.12.25 13:57]
+aqui só se abre as prendas hoje de tarde
+
+deyvison, [2026.12.25 13:57]
+reembolso do jantar feito com sucesso obrigado James
+
+Emanoelle, [2026.12.25 13:57]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6029004b9839d25144969d4e52e841572aad32f1421e7a7689c322bfda9f9daa.png)
+[Contexto 2](../../assets/originals/a35e07b8d3ef1463c1bdf86016e372599b5c1a9890b992376d33979f5c7569c1.png)
+[Contexto 3](../../assets/originals/c7c1b0eeb652e7159209deac2452c0d2624e5eb043dfbda41c69fffb4a37ef89.png)
+[Contexto 4](../../assets/originals/300f532561bf05d17d216d3c4858bd9d6bac99a492d67d20fa0679c4c29a0051.png)
+[Contexto 5](../../assets/originals/b25b5aafff6ef6b931318a05aee591c5ef2a219e903862a6253ae565ebd5ee1c.png)
+[Contexto 6](../../assets/originals/6cde51a41656038b396289244da7b34631b6bf737ee495a16bd265835ae65634.png)
+[Contexto 7](../../assets/originals/94c53ae13a28d1c02cccc25f4657ba6f60451ee5a5d2e56d2a4d80cb6db70491.png)
+[Contexto 8](../../assets/originals/1ec1100fa8c83e660b78ced8e33b108630f84c829517f2d766202a2194f4dadf.png)
+
