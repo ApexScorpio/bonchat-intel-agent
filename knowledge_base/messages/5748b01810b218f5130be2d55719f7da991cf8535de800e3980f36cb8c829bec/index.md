@@ -6636,3 +6636,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/59dc9aa89be3e94bdb182a76b6cba74119cac386dcab560b38ee0dedb957e133.png)
 [Contexto 8](../../assets/originals/039d584c66797a7f1d382faf7a98044052469a1e1fb4c39c6d9599099eae67e8.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/5cf0c3335d4f89a46c43e73cf0012204b4974aaa0bcea411a08d4ebfe4503ace.png)
+
+```text
+Pedro Bureman, [2026.12.25 11:39]
+Não tem cod hoje só a partir do dia 29
+
+Aline, [2026.12.25 11:39]
+[ Foto ]
+
+Aline, [2026.12.25 11:39]
+Desculpem, mas fico chocada com a falta de informação de algumas pessoas. 😳
+
+Yolanda, [2026.12.25 11:41]
+Aline você já pensou que pode ser um novo membro.
+
+MiGo, [2026.12.25 11:41]
+[ Foto ]
+
+MiGo, [2026.12.25 11:42]
+[ Foto ]
+
+MiGo, [2026.12.25 11:43]
+[ Foto ]
+
+TIMI, [2026.12.25 11:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/039d584c66797a7f1d382faf7a98044052469a1e1fb4c39c6d9599099eae67e8.png)
+[Contexto 2](../../assets/originals/1b2a06dbdb79b901dfb5c828142d3f45c4ad7dab219959979cbe256c43318a29.png)
+[Contexto 3](../../assets/originals/d3475a678e85c1e44ae5aadee65db3a0c36eeed55b68352b0337d28b49694bce.png)
+[Contexto 4](../../assets/originals/246bcfb3e837511b00c3ef1753446ff4d58054d3fb275f85b15a651e9af916e0.png)
+[Contexto 5](../../assets/originals/1186bddc60f6ebcd8f72eebba73967a42d0c9feefc72c3ab5527ce0c13af5976.png)
+[Contexto 6](../../assets/originals/bfe8bc59528d39fa55e8cc4fa31db0cb9663b3ffdf831e656a979c185cc8d20f.png)
+[Contexto 7](../../assets/originals/fc1c053932aa342d3fd8d22f56efe6a9e1ff149cef6d822acfb5e5f72731ef20.png)
+[Contexto 8](../../assets/originals/cb1908b8725392ba8038bc7d1b16442e2ba4466654a4df76344a48bb5d1e0337.png)
+[Contexto 9](../../assets/originals/5cf0c3335d4f89a46c43e73cf0012204b4974aaa0bcea411a08d4ebfe4503ace.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/577186d649b4eabe19201789104821897f03d84d1160f498cfa59313ecd53151.png)
+
+```text
+Sousa, [2026.12.25 11:30]
+Bom Natal!
+
+Bernardino, [2026.12.25 11:32]
+[ Foto ]
+
+MiGo, [2026.12.25 11:32]
+[ Foto ]
+
+Bernardino, [2026.12.25 11:32]
+obrigado Alexey e TIMI! um feliz natal a todas as famílias ❤️
+
+TIMI, [2026.12.25 11:35]
+[ Foto ]
+
+TIMI, [2026.12.25 11:35]
+🎄 Um gesto de cuidado pode aquecer uma pessoa; uma partilha pode transmitir mais alegria.
+
+🎁 Os parceiros podem contactar proativamente os seus gestores para solicitar a comparticipação de despesas com prendas de Natal e partilhar a alegria festiva com os amigos próximos.
+
+❤️ Esperamos que o calor da TIMI não exista apenas dentro da equipa, mas que também chegue a mais amigos!
+
+Iacuba, [2026.12.25 11:36]
+Codigo de hoje sfv!
+
+Yolanda, [2026.12.25 11:37]
+hoje não há código e feriado
+
+Iacuba, [2026.12.25 11:38]
+Oque tem de expecial para hoje?
+
+Pedro Bureman, [2026.12.25 11:39]
+Não tem cod hoje só a partir do dia 29
+
+Aline, [2026.12.25 11:39]
+[ Foto ]
+
+Aline, [2026.12.25 11:39]
+Desculpem, mas fico chocada com a falta de informação de algumas pessoas. 😳
+
+Yolanda, [2026.12.25 11:41]
+Aline você já pensou que pode ser um novo membro.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5cf0c3335d4f89a46c43e73cf0012204b4974aaa0bcea411a08d4ebfe4503ace.png)
+[Contexto 2](../../assets/originals/7d68a3336b8148a84f9160f523d44b6a1554ddd6f32eaf4e8bf2ff857c249082.png)
+[Contexto 3](../../assets/originals/6e9997fe2f982c722b3a72a8b0ed1bfdf92314ef72d7ba665de23c9a50eb4b7d.png)
+[Contexto 4](../../assets/originals/42d51ca4f0b8c4dabd8f7e305ad36d756ac01538657e22966bcdc25a601c9d1e.png)
+[Contexto 5](../../assets/originals/6de3876c28303b278df0febcd3d33c90fba414b20b7eac37953848bd75ef3be2.png)
+[Contexto 6](../../assets/originals/f303f46bd83136d5adc5e9a25b88f04bd81072133c542cb1949ae5eb446fe522.png)
+[Contexto 7](../../assets/originals/082322615f67661fd8485c2f8c90ce33b00097bcf6fc8187c61c7216c5781a6d.png)
+[Contexto 8](../../assets/originals/577186d649b4eabe19201789104821897f03d84d1160f498cfa59313ecd53151.png)
+
