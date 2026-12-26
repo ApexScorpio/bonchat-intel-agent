@@ -7269,3 +7269,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/03853ba6a5d9c85b78741047f906db31b02c85a187ac5dd03ea58322dae6e955.png)
 [Contexto 8](../../assets/originals/7e29a6d74c7a03663cbe81574abfdc05c77f774e42aa07721a039b13e14118d4.png)
 
+## Bloco 116
+
+[Imagem de contexto](../../assets/originals/7f7a9e3738783b9b36df0ed8852351030de353448741f01b2727aae5c8b0c82d.png)
+
+```text
+EDILSON AMORIM, [2026.12.25 10:59]
+bom dia todos e um feliz natal
+
+Cristina, [2026.12.25 11:00]
+Bom dia famílias TIMI 🌞 feliz Natal
+
+TIMI Mall — Administrador, [2026.12.25 11:01]
+[ Foto ]
+
+TIMI, [2026.12.25 11:06]
+[ Foto ]
+
+TIMI, [2026.12.25 11:06]
+🎄 Um gesto de cuidado pode aquecer uma pessoa; uma partilha pode transmitir mais alegria.
+
+🎁 Os parceiros podem contactar proativamente os seus gestores para solicitar a comparticipação de despesas com prendas de Natal e partilhar a alegria festiva com os amigos próximos.
+
+❤️ Esperamos que o calor da TIMI não exista apenas dentro da equipa, mas que também chegue a mais amigos!
+
+Aline, [2026.12.25 11:06]
+[ Foto ]
+
+Max, [2026.12.25 11:07]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e197ed44d09513318682b54771ea77dcc4890f2b174da751af308eb5687d73a2.png)
+[Contexto 2](../../assets/originals/c941b731cceaa00a4b322cbe8ee2b4c8d2e41ee75b222f21215f042b4d24a48f.png)
+[Contexto 3](../../assets/originals/4a6e6defe4077d594aa26d2908718b9c392890751c8a16f94eba8e71d9d000a9.png)
+[Contexto 4](../../assets/originals/148c6b55322059a585978e316a3330a6c0a356b80760017493f52cbd567eba8e.png)
+[Contexto 5](../../assets/originals/df6a7fff8351261734bf578e4c7378d8954e52e12806d9ce5615fa73a4aa0ac0.png)
+[Contexto 6](../../assets/originals/6523dea0bdacbbb37c8f72fca462926002cc2cf2f6010dc7579e934658360ad5.png)
+[Contexto 7](../../assets/originals/26a67ece1071a18a5f3df8f470dad1bdaedd98b2163e7a61add3732f7a00e3cf.png)
+[Contexto 8](../../assets/originals/7f7a9e3738783b9b36df0ed8852351030de353448741f01b2727aae5c8b0c82d.png)
+
+## Bloco 117
+
+[Imagem de contexto](../../assets/originals/cd6e0cb099ac434947ea5d0ff8e88f96f31a735a933e40ae9dfe8102f8fbfaf9.png)
+
+```text
+isabelle, [2026.12.25 10:54]
+bonjour
+
+Célia, [2026.12.25 10:56]
+[ Foto ]
+
+Célia, [2026.12.25 10:56]
+Um dia feliz a minha equipe recebeu um novo membro
+
+Célia, [2026.12.25 10:56]
+[ Foto ]
+
+Célia, [2026.12.25 10:58]
+[ Foto ]
+
+Célia, [2026.12.25 10:58]
+[ Foto ]
+
+Célia, [2026.12.25 10:58]
+Um dia feliz a minha equipe recebeu um novo membro
+
+Célia, [2026.12.25 10:58]
+[ Foto ]
+
+EDILSON AMORIM, [2026.12.25 10:59]
+bom dia todos e um feliz natal
+
+Cristina, [2026.12.25 11:00]
+Bom dia famílias TIMI 🌞 feliz Natal
+
+TIMI Mall — Administrador, [2026.12.25 11:01]
+[ Foto ]
+
+TIMI, [2026.12.25 11:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/7f7a9e3738783b9b36df0ed8852351030de353448741f01b2727aae5c8b0c82d.png)
+[Contexto 2](../../assets/originals/8897134477047a410c23feb2422fd1947a08fde986ce523b7882f8260225efc6.png)
+[Contexto 3](../../assets/originals/5e3e715d6c3a9706b29df96360bec37943261012e525a581b4f4f75c5e7a6041.png)
+[Contexto 4](../../assets/originals/7c16801ed91be289806dd93900c7e26a1b6608ce72444eef9694e94a0106860a.png)
+[Contexto 5](../../assets/originals/8b475cce881df7fdf4ab0f43932bdc614c7971deb7f6d5db3ce27cf10bf43cd2.png)
+[Contexto 6](../../assets/originals/301ee2e06f75591ce25a9f90dec1f874504e374371c59bd3a531c63f5fd51087.png)
+[Contexto 7](../../assets/originals/cc5afe006271b57e06fa66abfe016fca600c0378b9b46e1db7ae778d3f7dc0e5.png)
+[Contexto 8](../../assets/originals/cd6e0cb099ac434947ea5d0ff8e88f96f31a735a933e40ae9dfe8102f8fbfaf9.png)
+
