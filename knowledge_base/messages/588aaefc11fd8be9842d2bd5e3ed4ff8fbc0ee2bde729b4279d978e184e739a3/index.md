@@ -5334,3 +5334,74 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/994d7450f9e4111d4c043c33e3836db39be11a392be13d71528379e760a74fa2.png)
 [Contexto 8](../../assets/originals/6e961132af6ff8bd7192e29fcb5819233c7638f1da28eb372478091ed576d352.png)
 
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/994c63f526388c9ea7d48b6ed835b4891a69c8b631f533d1b97697a3c687297a.png)
+
+```text
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d9c614c8f01dfe8823827ff2449ce3d9105a99a4770e69e799b0bc2e7492294e.png)
+[Contexto 2](../../assets/originals/bd9684061e13af275b7c0cc0540f4a9c40b49b146629d89bb87947f0865e0908.png)
+[Contexto 3](../../assets/originals/bb385949c1def2371e5f11a1c70af85b1f7a9024cd8a600b9e978d185a661199.png)
+[Contexto 4](../../assets/originals/ee296309d677b6d6331088624eb10525751ba7fea94744165018d649a75b660e.png)
+[Contexto 5](../../assets/originals/09c74557574f4a3f332cb0b8062bc353890aabd4c6bee033cab3be17eb3128e4.png)
+[Contexto 6](../../assets/originals/82d45f0d76bbd5ce3b8f9accb08b6237da6908574ce8a66626f7055d6f5cc011.png)
+[Contexto 7](../../assets/originals/6b639e534b8050f15a18fc3be761c629cac6f90bf2153a99f286b039f6246308.png)
+[Contexto 8](../../assets/originals/994c63f526388c9ea7d48b6ed835b4891a69c8b631f533d1b97697a3c687297a.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/980707dee61af6bffcf9276da0dbaf873d0ba2656281bfc4e655835bae369b06.png)
+
+```text
+Gouveia, [2026.12.25 18:11]
+[ Foto ]
+
+Aldegunda, [2026.12.25 18:14]
+[ Foto ]
+
+Aldegunda, [2026.12.25 18:14]
+Os 100 USDT já estão na conta TIMI MALL.
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/994c63f526388c9ea7d48b6ed835b4891a69c8b631f533d1b97697a3c687297a.png)
+[Contexto 2](../../assets/originals/9c3af7b7e478dbe01be0e8fc80d2c74ab26cfae885b3d1cc116d5e15a7288db7.png)
+[Contexto 3](../../assets/originals/ba8d832284095748971f5a6c85cf4292ec21543da1f20ffbdaf429f17556c697.png)
+[Contexto 4](../../assets/originals/77df64f56113c550dc28dc09074cde500b4fbbce5d5cc22f747309ec4ad56107.png)
+[Contexto 5](../../assets/originals/faeae58f4559a6582d45d994d11a4ace7c23b32f9426c856cd0473c7f7bcdbe3.png)
+[Contexto 6](../../assets/originals/656f557fc3399f6930e259a00ca4f0fc7b53a0ff32f62d8152cc9624fa78d4f2.png)
+[Contexto 7](../../assets/originals/d2c09d48947f572203b205dc3acc48e01e70920ea4386e39685ad9e721ed28a9.png)
+[Contexto 8](../../assets/originals/980707dee61af6bffcf9276da0dbaf873d0ba2656281bfc4e655835bae369b06.png)
+
