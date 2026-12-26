@@ -458,3 +458,72 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dbbffb69f29c650a136b4f8c6c269fef31723b1a91fb373b479d624ff1c5ff96.png)
 [Contexto 8](../../assets/originals/40dc72399ddecc06b6fb11b8a404065919ec74904a3b27879a71c6eed3f9e7da.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/7263b3845dbaa22d04ab5f4f160a162cc400844890ab787b55f85f7b60d07510.png)
+
+```text
+Theodore, [2026.12.24 19:42]
+🎄 **Boas notícias! Os presentes de Natal da TIMI já chegaram e serão enviados sucessivamente para as lojas de experiência de várias cidades!** Os agentes elegíveis já podem preparar-se para os receber! 🎁
+
+Atenção: apenas os agentes de nível 1 ou superior podem receber. Os parceiros que ainda não foram promovidos devem esforçar-se mais, para atingirem o nível o mais depressa possível e partilharem a surpresa de Natal!
+
+joao, [2026.12.24 19:44]
+👏👏👏👏👏👏
+
+Theodore, [2026.12.24 20:01]
+[ Foto ]
+
+Frank, [2026.12.24 20:05]
+maravilha
+
+Gil, [2026.12.24 22:24]
+Um santo e feliz Natal a todos os membros e parceiros. Aproveitar para agradecer ao nosso gestor Theodore por tudo o que faz por nós e por ter mudado a minha vida e a de centenas de pessoasl, para melhor. Boas Festas a todos 🎄🎁✨️
+
+D. Reis, [2026.12.25 11:01]
+Um feliz natal a todos 😎
+Que os vossos sonhos se concretizem
+
+Theodore, [2026.12.25 11:05]
+Bom dia a todos. Já começaram todos a oferecer os presentes?
+
+D. Reis, [2026.12.25 11:13]
+Bom dia theodore, hoje vou distribuir após o almoço de Natal 😎👍
+
+D. Reis, [2026.12.25 11:13]
+Vai ser mais um dia de partilha 😎👏
+
+D. Reis, [2026.12.25 11:13]
+Entretanto vou enviar fotos
+
+Theodore, [2026.12.25 11:18]
+Bom dia a todos! 🎄
+
+Fico muito contente por ver que muitos parceiros da equipa já compraram os presentes de Natal e começaram a levar esta bênção aos seus amigos! Depois de entregarem os presentes, lembrem-se de partilhar as fotografias no grupo, para que todos possam partilhar esta alegria e este calor, e para que mais parceiros sintam a felicidade do Natal! ❤️
+
+Ferr.:, [2026.12.25 11:37]
+🌿🙏
+
+Mathew, [2026.12.25 11:38]
+[ Foto ]
+
+Mathew, [2026.12.25 11:38]
+[ Vídeo ]
+
+Nuno Ferreira TIMI, [2026.12.25 11:39]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.25 11:39]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/40dc72399ddecc06b6fb11b8a404065919ec74904a3b27879a71c6eed3f9e7da.png)
+[Contexto 2](../../assets/originals/5068c55756ac245670882ada022295497c2a396ca102074ab29bf8173571f19c.png)
+[Contexto 3](../../assets/originals/1c5ccafd34e9ffb2de7df7b604f648bc17fd86dc6f59ed69e1b52656dec56d63.png)
+[Contexto 4](../../assets/originals/e77cb7d65adbc20045a807a1dbbb86482e3e54cb1c5a6f920c0c059fb6d15576.png)
+[Contexto 5](../../assets/originals/975363fe6c02edaaecbc3583ce17cb340aa0a6fc994b4abdff102641afb2e25b.png)
+[Contexto 6](../../assets/originals/cfd7f113d9c0d292b40db67875f8156d950e6f21fba973cfec0c2d100033fb4e.png)
+[Contexto 7](../../assets/originals/8d9022e793a50d22066022e59e3a43bd757d309910ba9c425e0f5102ab95eb4a.png)
+[Contexto 8](../../assets/originals/7263b3845dbaa22d04ab5f4f160a162cc400844890ab787b55f85f7b60d07510.png)
+
