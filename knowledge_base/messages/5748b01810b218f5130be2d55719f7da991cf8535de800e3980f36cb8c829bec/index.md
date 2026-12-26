@@ -4571,3 +4571,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f3d5a11c8633af02e1f73cd9ddefa69c3711a06716f5d3d64dd82ad8c2f3c725.png)
 [Contexto 8](../../assets/originals/ab83416c2ef8c226fd924745d453b44e460d9c9c4baab6dc76b35dabf347f306.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/37d6cc17f1a2b2a67b6564b78066347e69917397d5f3928dce3517fba6a161af.png)
+
+```text
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ab83416c2ef8c226fd924745d453b44e460d9c9c4baab6dc76b35dabf347f306.png)
+[Contexto 2](../../assets/originals/86e0482c921f24a99973a9782f8e3ff63d4328192cc9ec0583072b04ac0fe042.png)
+[Contexto 3](../../assets/originals/ae638e1756b72a2cf2c45b6032e5329b0feea73a5a7c8faf860ff6a0c154387b.png)
+[Contexto 4](../../assets/originals/ba13d2f9ed25b9eb5dcf4b348141122030d12de11e52fbd16f92a882a640080c.png)
+[Contexto 5](../../assets/originals/a60a4c292c84f6bb1a9400d3465870398dc8c1b43ca198877f234ab527328c05.png)
+[Contexto 6](../../assets/originals/9dff6231a7bc3ebfa9c740ac2fc506139ce39c786935e3dd67d102525027dcc7.png)
+[Contexto 7](../../assets/originals/553cbf71afaa52d4bc137cb59237db7da02d709c740fab865484afa6438eec2e.png)
+[Contexto 8](../../assets/originals/37d6cc17f1a2b2a67b6564b78066347e69917397d5f3928dce3517fba6a161af.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/b8f4a29a3c27942bea3ab51a3a9c81f353c94a5f88f31fb7a73c88f9b5ca15d7.png)
+
+```text
+manoel, [2026.12.25 13:21]
+[ Foto ]
+
+Yolanda, [2026.12.25 13:23]
+disseram que estaria tudo fechado
+e afinal as coisas não são bem assim
+só foi fechado a parte administrativa 
+levantamentos o resto tudo está a funcionar na Timi 
+não entendo
+
+Rosi Soares, [2026.12.25 13:24]
+Feliz Natal família! 🎊🎊🎊
+
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+
+Luciane, [2026.12.25 13:24]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b1bec196e95951c65d582f693050f30a4763dc12f1e2ce69c41bd24deaec38d2.png)
+[Contexto 2](../../assets/originals/20cb7d7fd7ef5bb9a4d0cd5ade744d2a74046d7893731a95e748903f53875b01.png)
+[Contexto 3](../../assets/originals/5c892743dc2cd7965e36a226d3c88370d38a94ca3ca8ee206c88007452e8b879.png)
+[Contexto 4](../../assets/originals/1353eb7a70925c800501deadb3df39b4cbb5cc998d5a94abdc57360c3adec6be.png)
+[Contexto 5](../../assets/originals/942dd2ab73fa52e29b66b5712419dc6a4d873df916d48cee09365e837b67757d.png)
+[Contexto 6](../../assets/originals/94f35a3974a3cc68222b2af5f302b219fbf74ad8092473fe57a3d36e5d270698.png)
+[Contexto 7](../../assets/originals/bc8dcddc5ca450e7e897b39233ead1873a9418fb24a6626f4d546f928fc53c74.png)
+[Contexto 8](../../assets/originals/b8f4a29a3c27942bea3ab51a3a9c81f353c94a5f88f31fb7a73c88f9b5ca15d7.png)
+
