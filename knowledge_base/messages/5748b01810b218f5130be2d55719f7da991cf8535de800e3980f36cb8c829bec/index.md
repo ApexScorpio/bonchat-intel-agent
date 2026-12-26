@@ -6522,3 +6522,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6fee5a77f8fec01aa1012d077107f44ae583466adb53f8f80af8abeb44e23148.png)
 [Contexto 8](../../assets/originals/876085cbbbf868b208c64f2e09689b93b721893d55261ef60b32bd559c60d321.png)
 
+## Bloco 98
+
+[Imagem de contexto](../../assets/originals/561742d2cf79ef1eb8599dab08f68c8d9d6aa71b1b94bf0dc4b0e25ccee83438.png)
+
+```text
+MiGo, [2026.12.25 11:47]
+Sou o MiGo e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 100 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 595 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Soares, [2026.12.25 11:48]
+ola eu não posso fazer compras tou no tratamente da fisioterapia da coluna
+
+Helena, [2026.12.25 11:53]
+[ Foto ]
+
+Helena, [2026.12.25 11:54]
+Agradeço a ajuda do meu convidador Miguel a minha equipe adicionou com sucesso um novo membro
+
+Helena, [2026.12.25 11:54]
+[ Foto ]
+
+svitlana, [2026.12.25 11:58]
+[ Foto ]
+
+nunes, [2026.12.25 12:01]
+excelente dia a todos com as famílias
+
+Debora, [2026.12.25 12:02]
+Feliz natal
+
+Helena, [2026.12.25 12:03]
+[ Foto ]
+
+Rosana Sousa, [2026.12.25 12:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/876085cbbbf868b208c64f2e09689b93b721893d55261ef60b32bd559c60d321.png)
+[Contexto 2](../../assets/originals/b1655e18c69bea85acd292a28749bf0a9c895b27ef190b10dceed2fb17aa687d.png)
+[Contexto 3](../../assets/originals/feb0ab6e90e326dfc3fb0bb3067d654d6079ee82962c352d3ccb0b518d8c44d3.png)
+[Contexto 4](../../assets/originals/b06d21d3ad8377d082625c723fb2685fdc1ccea84283b128c47c57e03f661cbd.png)
+[Contexto 5](../../assets/originals/2cf13116f9c271e08cc70270e54b42f60ef9bd8ac1c083d65e04f154fca5cbe0.png)
+[Contexto 6](../../assets/originals/04d7588f4abb5445b6066fe91f1be80af4403eda89528e6aba93e15bc8960961.png)
+[Contexto 7](../../assets/originals/50c1f9984623a06910cd1313951c83e0d4c3165468599938e39e1bef651c6897.png)
+[Contexto 8](../../assets/originals/561742d2cf79ef1eb8599dab08f68c8d9d6aa71b1b94bf0dc4b0e25ccee83438.png)
+
+## Bloco 99
+
+[Imagem de contexto](../../assets/originals/039d584c66797a7f1d382faf7a98044052469a1e1fb4c39c6d9599099eae67e8.png)
+
+```text
+MiGo, [2026.12.25 11:42]
+[ Foto ]
+
+MiGo, [2026.12.25 11:43]
+[ Foto ]
+
+TIMI, [2026.12.25 11:44]
+[ Foto ]
+
+TIMI, [2026.12.25 11:44]
+🎄 Caros parceiros TIMI, vamos todos agir juntos!
+
+💐 Contactem proativamente os vossos gestores para se informarem sobre as condições de pedido de comparticipação de despesas com prendas de Natal e ofereçam aos amigos próximos uma prenda natalícia cheia de carinho.
+
+❤️ Façamos da partilha um hábito e do cuidado uma cultura de equipa, para que cada amigo possa sentir a sinceridade, o espírito de entreajuda e o calor da TIMI!
+
+edmar, [2026.12.25 11:45]
+não fique assim,de início nós ficamos meio perdidos aos poucos vamos se ajustando viu.
+E vc vai chega lar...Ja está aqui já um grande desfio.
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.25 11:46]
+feliz natal a todos
+
+carlos, [2026.12.25 11:47]
+[ Arquivo : 9d6352bf-fad3-40e6-b617-0a98db70830f-3.JPG ]
+
+gabi, [2026.12.25 11:47]
+Bom día
+
+MiGo, [2026.12.25 11:47]
+Sou o MiGo e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 100 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 595 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Soares, [2026.12.25 11:48]
+ola eu não posso fazer compras tou no tratamente da fisioterapia da coluna
+
+Helena, [2026.12.25 11:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/561742d2cf79ef1eb8599dab08f68c8d9d6aa71b1b94bf0dc4b0e25ccee83438.png)
+[Contexto 2](../../assets/originals/4bc926facda46e460b414bb1a8a42f67d61cdd3fbb4ede5f98247a63988e3fe5.png)
+[Contexto 3](../../assets/originals/f500e4ae28204227a6c2db07b7abab74202f8eca5943e09854eac6a4eddb6e72.png)
+[Contexto 4](../../assets/originals/69f0ef107cc03ab359abc150bc1da879dbc0aa5781d4c7679a912bdfe36bbec1.png)
+[Contexto 5](../../assets/originals/79d9400ce6c45e8bd66a9abd97fd65489035678c8821ef299c5bbd514cc389cf.png)
+[Contexto 6](../../assets/originals/3b81b631c1b2a8d92d2ddd927c07b819916c8d9cf9b2697381f1da2f5b7ab650.png)
+[Contexto 7](../../assets/originals/59dc9aa89be3e94bdb182a76b6cba74119cac386dcab560b38ee0dedb957e133.png)
+[Contexto 8](../../assets/originals/039d584c66797a7f1d382faf7a98044052469a1e1fb4c39c6d9599099eae67e8.png)
+
