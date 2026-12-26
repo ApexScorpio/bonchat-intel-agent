@@ -1591,3 +1591,272 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eeddfd7310daa4ccdbfb41b084fd7c8483a9f4c5eb54e84d4dd77d497221ab2c.png)
 [Contexto 8](../../assets/originals/1276e1fc902f3f6ab95cc89b468e87973b68c3a7fac68286ecb01061c1d877f1.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/ecf910bac3c9eb5f4e82e7798169628dcc3d4c8451e01c4aeb694b8c6b51577d.png)
+
+```text
+oliveira, [2026.12.25 16:12]
+iPhone 18
+
+Silvia, [2026.12.25 16:12]
+qualquer prenda é ótimo
+
+silva, [2026.12.25 16:12]
+crescer mais e mais
+
+Hermes, [2026.12.25 16:12]
+iPhone
+
+Bete, [2026.12.25 16:12]
+recompensa
+
+Duda, [2026.12.25 16:12]
+dinheiro
+
+Marcos Souza, [2026.12.25 16:12]
+T8
+
+LenaMoreira, [2026.12.25 16:12]
+t4
+
+Anabela Pires, [2026.12.25 16:12]
+qualquer um
+
+juh, [2026.12.25 16:12]
+iPhone 18
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.25 16:12]
+upgrade grátis para T7
+
+Levi, [2026.12.25 16:12]
+Wellington
+
+Felipe TIMI 🇧🇷, [2026.12.25 16:12]
+[ Foto ]
+
+henrique, [2026.12.25 16:12]
+iPhone 18
+
+sofia, [2026.12.25 16:12]
+t8
+
+joão miguel, [2026.12.25 16:12]
+oi
+
+Cristian, [2026.12.25 16:12]
+uma T5
+
+Gabriel Freitas, [2026.12.25 16:12]
+T8 💪
+
+Jacyra Sebastião, [2026.12.25 16:12]
+Experimenta T8
+
+Frank, [2026.12.25 16:12]
+t8
+
+Fabíola Mourão, [2026.12.25 16:12]
+500 USDT
+
+SantAnna, [2026.12.25 16:12]
+iPhone 18
+
+Inês, [2026.12.25 16:12]
+iPhone 18
+
+carlos, [2026.12.25 16:12]
+Dinheiro
+
+Lorenzo, [2026.12.25 16:12]
+t5
+
+Rafaela Gonçalves, [2026.12.25 16:12]
+t8
+
+Azorianguy, [2026.12.25 16:12]
+T5
+
+lorena, [2026.12.25 16:12]
+iphone 18
+
+Jefferson Neto, [2026.12.25 16:12]
+T6
+
+Susana, [2026.12.25 16:12]
+outra bicicleta t5
+
+nuñez, [2026.12.25 16:12]
+tv
+
+ekira, [2026.12.25 16:12]
+USDT
+
+Omar, [2026.12.25 16:12]
+iPhone
+
+Silva, [2026.12.25 16:12]
+neste um telemóvel o meu está preso por fita cola kkk
+
+Rita, [2026.12.25 16:12]
+iPhone
+
+lauri, [2026.12.25 16:12]
+iPhone 18
+
+Karyn, [2026.12.25 16:12]
+usdt
+
+Max, [2026.12.25 16:12]
+dinheiro
+
+Filipe, [2026.12.25 16:12]
+experiência T8
+
+Genuino, [2026.12.25 16:12]
+lphone
+
+Gustavo Gomes, [2026.12.25 16:12]
+uma T5 e o que quero
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1276e1fc902f3f6ab95cc89b468e87973b68c3a7fac68286ecb01061c1d877f1.png)
+[Contexto 2](../../assets/originals/620f13a797f6fdf2a1f3622d68461e77d8c2916b15222eaf8991b95cad871f07.png)
+[Contexto 3](../../assets/originals/206889340b9e072cba9567355828314a41a93c807582e53fba550b60972cedac.png)
+[Contexto 4](../../assets/originals/8dea927d8241c53c659127a5dcf20c86539a148b937e66cfc2f593e63fab5cfc.png)
+[Contexto 5](../../assets/originals/21c8d09e7a7060f336d67a14a22b1a5be922a67d6f94434c72de988dfe0ba86e.png)
+[Contexto 6](../../assets/originals/b566d5af93fa2d16febb39f3de3cbda8406f1f7e222914a10b126ceda590e03f.png)
+[Contexto 7](../../assets/originals/b7c30d0a66a4fc7781dea946d4303de3512e849aa50e2b331ebb898bb877ba0a.png)
+[Contexto 8](../../assets/originals/ecf910bac3c9eb5f4e82e7798169628dcc3d4c8451e01c4aeb694b8c6b51577d.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/04e5fb27a8dd47ee7e79e308a39ce76b74b575f9d2108cf7eec0ae0a0275b60e.png)
+
+```text
+Eduardo, [2026.12.25 16:12]
+iPhone 18
+
+Rosi Soares, [2026.12.25 16:12]
+iPhone duo
+
+Agnalda, [2026.12.25 16:12]
+iPhone 18
+
+paka, [2026.12.25 16:12]
+iPhone 18
+
+Guilherme, [2026.12.25 16:12]
+iPhone 18
+
+Rodrigo, [2026.12.25 16:12]
+t4
+
+Nanda, [2026.12.25 16:12]
+t8
+
+Quaresma Vaz, [2026.12.25 16:12]
+T8
+
+Jefferson, [2026.12.25 16:12]
+iPhone 18
+
+Diane, [2026.12.25 16:12]
+iPhone
+
+Fénix Infinity, [2026.12.25 16:12]
+T8
+
+Tiago Vila Nova, [2026.12.25 16:12]
+comprar t,5
+
+Marianne Leal, [2026.12.25 16:12]
+Experiência T8
+
+Carla Loth, [2026.12.25 16:12]
+IPhone 18
+
+PCDL, [2026.12.25 16:12]
+USDT
+
+Man, [2026.12.25 16:12]
+Boas festas
+
+Hugo Miguel, [2026.12.25 16:12]
+iPhone 18
+
+Jesus, [2026.12.25 16:12]
+18 pro max
+
+Ludovino, [2026.12.25 16:12]
+o que vier será bem vindo
+
+Niacol, [2026.12.25 16:12]
+iPhone 18
+
+Jean Farias, [2026.12.25 16:12]
+t8
+
+Mily, [2026.12.25 16:12]
+Dinheiro
+
+Macedo, [2026.12.25 16:12]
+[ Foto ]
+
+Oliveira, [2026.12.25 16:12]
+Experiência t7
+
+ramonsampaio, [2026.12.25 16:12]
+iPhone duo
+
+Carlos Leituga, [2026.12.25 16:12]
+T8
+
+oliveira, [2026.12.25 16:12]
+iPhone 18
+
+Silvia, [2026.12.25 16:12]
+qualquer prenda é ótimo
+
+silva, [2026.12.25 16:12]
+crescer mais e mais
+
+Hermes, [2026.12.25 16:12]
+iPhone
+
+Bete, [2026.12.25 16:12]
+recompensa
+
+Duda, [2026.12.25 16:12]
+dinheiro
+
+Marcos Souza, [2026.12.25 16:12]
+T8
+
+LenaMoreira, [2026.12.25 16:12]
+t4
+
+Anabela Pires, [2026.12.25 16:12]
+qualquer um
+
+juh, [2026.12.25 16:12]
+iPhone 18
+
+Erick Ferreira - Brasil 🇧🇷, [2026.12.25 16:12]
+upgrade grátis para T7
+
+Levi, [2026.12.25 16:12]
+Wellington
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ecf910bac3c9eb5f4e82e7798169628dcc3d4c8451e01c4aeb694b8c6b51577d.png)
+[Contexto 2](../../assets/originals/af81080c9440c48fecde3c8fac5912d1b16c3b9f7abdabdcb9280da9132e1a21.png)
+[Contexto 3](../../assets/originals/4991558bc4056bcde318c12c4685adeafc6c27c5e9b144aaf109cf2a05ac82cb.png)
+[Contexto 4](../../assets/originals/5840f51ffe7b4f9dea4e434de9fff3b93f82bae8a717504779c69ede3d3fa243.png)
+[Contexto 5](../../assets/originals/4d0a41bd960accd5f54353bcdfccd9981648ed162f49ea0f76d7a48044500af1.png)
+[Contexto 6](../../assets/originals/3ba1fa945ecbcf72533ba7dcefbf5ab8d728d745988d1dad3795ada0fa0faeb6.png)
+[Contexto 7](../../assets/originals/c2baa63dd7549fe1b10ea7b3f54a9af8d4aab97e95cc74f0128dfc22ee641cc2.png)
+[Contexto 8](../../assets/originals/04e5fb27a8dd47ee7e79e308a39ce76b74b575f9d2108cf7eec0ae0a0275b60e.png)
+
