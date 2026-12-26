@@ -7394,3 +7394,103 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/dfc66808cc16c14c9157f064a36b2bfaa2d48870b9a248f05384857f76eb4539.png)
 [Contexto 8](../../assets/originals/3db1f39d788b6d85032e7f8129960119664159d2f39d0c19921a745b18db1450.png)
 
+## Bloco 140
+
+[Imagem de contexto](../../assets/originals/ed20f24bcd334375c918bd116a40f67ee67ce61a4f9b835c491235c26159e610.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.25 11:42]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 11:42]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 20 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente do gestor da loja para depositar antecipadamente fundos suficientes na conta da TIMI Mall e participar pontualmente na compra, não deixem escapar esta oportunidade! 🚀
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+TIMI, [2026.12.25 11:44]
+[ Foto ]
+
+TIMI, [2026.12.25 11:44]
+🎄 Caros parceiros TIMI, vamos todos agir juntos!
+
+💐 Contactem proativamente os vossos gestores para se informarem sobre as condições de pedido de comparticipação de despesas com prendas de Natal e ofereçam aos amigos próximos uma prenda natalícia cheia de carinho.
+
+❤️ Façamos da partilha um hábito e do cuidado uma cultura de equipa, para que cada amigo possa sentir a sinceridade, o espírito de entreajuda e o calor da TIMI!
+
+TIMI Mall — Administrador, [2026.12.25 11:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 11:51]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/63423cd7ce65c53b8e44d997edff23288c080e4b769e29c3490927b6441d8acb.png)
+[Contexto 2](../../assets/originals/8c4f3e952bd6ea89d355e57c0c235eecf591c7c626c53731e2560bc069ae271c.png)
+[Contexto 3](../../assets/originals/a13b905c5e99a3d57a51408e5e876adee5794b20dc3905ca5d2cbdadd5322d72.png)
+[Contexto 4](../../assets/originals/4db017a29d72f77fad3df1cfd84aaa4d78983502e3d0124eb38e32c62caaad4a.png)
+[Contexto 5](../../assets/originals/f59432b00a8baf6b152f71e04f0eced6442acbc03f0b0442e8a1d6c0e10e3913.png)
+[Contexto 6](../../assets/originals/cbf1009caa9109dab98294f10dfcb00860358166b5c467ea3ab2fdfc3e7f3432.png)
+[Contexto 7](../../assets/originals/eb279825d319ef6ae2cd9d8e1c8f30093f3a631caf0e1fe38edd64de0be831c2.png)
+[Contexto 8](../../assets/originals/ed20f24bcd334375c918bd116a40f67ee67ce61a4f9b835c491235c26159e610.png)
+
+## Bloco 141
+
+[Imagem de contexto](../../assets/originals/0b4a7b84f7788bd7000a2192449243ffc103280e38a9e7edc34e3c3269a1cbfc.png)
+
+```text
+agomedes, [2026.12.25 11:38]
+[ Foto ]
+
+agomedes, [2026.12.25 11:38]
+[ Foto ]
+
+agomedes, [2026.12.25 11:38]
+[ Foto ]
+
+agomedes, [2026.12.25 11:38]
+esses sao uns dos presentes entregues em parnamirim-rn brazil
+
+TIMI Mall — Administrador, [2026.12.25 11:42]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 11:42]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 20 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente do gestor da loja para depositar antecipadamente fundos suficientes na conta da TIMI Mall e participar pontualmente na compra, não deixem escapar esta oportunidade! 🚀
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ed20f24bcd334375c918bd116a40f67ee67ce61a4f9b835c491235c26159e610.png)
+[Contexto 2](../../assets/originals/7e52c0090f986452353fe90b21f5116b00f9049c687bf7d07e9187dd9b1ba74d.png)
+[Contexto 3](../../assets/originals/137e55e104d7b66ce147c9df14a7b4a37c990718a2d223eaf12dd923e1fa3f86.png)
+[Contexto 4](../../assets/originals/2e73afa057557f2d664a0c428ef20c38d9faa98f3bf54155a9e6ad38ccc7b59f.png)
+[Contexto 5](../../assets/originals/d14299d8a95aea99562281cd881a2b04c84ac2c562b4d4047b648c5cb509f61b.png)
+[Contexto 6](../../assets/originals/f3adbc97a5e3ac1adc24a6bf4421c9a9d06f2fd255edeb9071e51410c9c12893.png)
+[Contexto 7](../../assets/originals/0e0630897552fd7f0cf135a887eb075548970304521fe38045cfd6222fac4912.png)
+[Contexto 8](../../assets/originals/0b4a7b84f7788bd7000a2192449243ffc103280e38a9e7edc34e3c3269a1cbfc.png)
+
