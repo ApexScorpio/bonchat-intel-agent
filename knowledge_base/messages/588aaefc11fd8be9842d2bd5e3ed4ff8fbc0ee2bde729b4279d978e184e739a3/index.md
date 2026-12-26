@@ -6725,3 +6725,96 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/901e67808d066f59a4b3f3c180eaf093954212cb72165380da5173e4cc9cf381.png)
 [Contexto 8](../../assets/originals/115148a1d1e5ee8352f274d0e447876520bdfcf5efb046d92fa4fa05ba572d48.png)
 
+## Bloco 124
+
+[Imagem de contexto](../../assets/originals/fb868f1e69628979af19094406c3834e600924775ba481177c8cc0b794e4518a.png)
+
+```text
+Costa, [2026.12.25 12:48]
+[ Foto ]
+
+Costa, [2026.12.25 12:49]
+[ Foto ]
+
+TIMI, [2026.12.25 13:05]
+[ Vídeo ]
+
+TIMI, [2026.12.25 13:05]
+🎉🎉🎉O excelente parceiro Gil partilha: desde que se juntou à TIMI, já levantou com sucesso um total de 66 729 USDT!
+
+Este resultado não só melhorou a vida dele, como também o deixou cheio de confiança no futuro.
+
+Se este rendimento fosse para ti, que ajuda teria na tua vida?
+
+Angela Sousa, [2026.12.25 13:13]
+[ Foto ]
+
+TIMI, [2026.12.25 13:27]
+[ Vídeo ]
+
+TIMI, [2026.12.25 13:27]
+🚀🚀🚀O parceiro Nuno, da região do Porto, organizou com sucesso um jantar com mais de 15 participantes.
+
+Esperamos que todos possam também agir proativamente, começar por partilhar com os amigos que vos rodeiam e acumular experiência em cada intercâmbio, criando novas oportunidades de desenvolvimento! 👏
+
+Marcia, [2026.12.25 13:34]
+😍
+
+Madalena, [2026.12.25 13:40]
+[ Foto ]
+
+Madalena, [2026.12.25 13:40]
+Consegui convidar um amigo para se juntar à TIMI como parceiro TIMI. A recompensa da comissão de convite já está na minha conta TIMI. Vou ao sorteio.
+
+Madalena, [2026.12.25 13:45]
+Sou a Madalena e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 30 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 525 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/115148a1d1e5ee8352f274d0e447876520bdfcf5efb046d92fa4fa05ba572d48.png)
+[Contexto 2](../../assets/originals/1853971797b76c278de624d4177a374af1072b3e1636ab4bee14127a09af8966.png)
+[Contexto 3](../../assets/originals/07a3af3a42a27ec91a9b23a822fcd4431d19eabde0980a74211721e0a86b72f6.png)
+[Contexto 4](../../assets/originals/420923c707431396598e6b575f51d614f3c34c62afdb083e7da45b3cb8ddcbe1.png)
+[Contexto 5](../../assets/originals/52c1a2792b498d4b5619ad202898d769da0c86c06a8c74466d1787848e49b72c.png)
+[Contexto 6](../../assets/originals/9eacd346ed3be7b9c784ded772d33d538a78083eadcc3f591956db267263fd45.png)
+[Contexto 7](../../assets/originals/f1ea90d42756da010f397fd0f8adfb0a69c34b15d25cad3309e8c3c2411a85cb.png)
+[Contexto 8](../../assets/originals/fb868f1e69628979af19094406c3834e600924775ba481177c8cc0b794e4518a.png)
+
+## Bloco 125
+
+[Imagem de contexto](../../assets/originals/841ff8d056a2b9793f24406833ecdfb4f6d1dd2031fc8b7852e24aa5c4e0916d.png)
+
+```text
+Cido, [2026.12.25 12:46]
+[ Foto ]
+
+Cido, [2026.12.25 12:46]
+[ Foto ]
+
+Cido, [2026.12.25 12:46]
+[ Foto ]
+
+Costa, [2026.12.25 12:48]
+[ Foto ]
+
+Costa, [2026.12.25 12:49]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fb868f1e69628979af19094406c3834e600924775ba481177c8cc0b794e4518a.png)
+[Contexto 2](../../assets/originals/a13cb2371e13a2bbf99b206e576e7b89721521feda9d09b617e04cd2d6bf74ba.png)
+[Contexto 3](../../assets/originals/de1a41906ba7bbfc215fe58db300b106875426faaa11d9d082ae1205de23cb0d.png)
+[Contexto 4](../../assets/originals/18df015703149a27e60ba0c93767201e123bfe4871895dbdde237598337f00f5.png)
+[Contexto 5](../../assets/originals/c07251553a180fd98c096cb502b984cfde3fc4c9047a7bfcd507d1c717b54542.png)
+[Contexto 6](../../assets/originals/81b97afd02c25f455ef487b4c53a2b7653988d2ffd69d841eff845110ae7e12a.png)
+[Contexto 7](../../assets/originals/3655ef60c302d489b01d8db2ee4d8cdac4be59d5b344d0be42950949f21b3559.png)
+[Contexto 8](../../assets/originals/841ff8d056a2b9793f24406833ecdfb4f6d1dd2031fc8b7852e24aa5c4e0916d.png)
+
