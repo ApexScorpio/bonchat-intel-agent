@@ -5181,3 +5181,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d03eb66e90573c886a0fc9fa10cb1725c2fc3060d6a5b8c77ef7ada31e301b7a.png)
 [Contexto 8](../../assets/originals/9e573647406680405e9ad36ee7bd9653331fa8dc19ff390feeb6ffc7996e31f7.png)
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/6e62472a0429189b6c973692a386579caa84e67efa0ef23893bb25cba4bd7f11.png)
+
+```text
+TIMI, [2026.12.25 18:29]
+[ Foto ]
+
+TIMI, [2026.12.25 18:29]
+🌟 O calor não precisa de presentes muito caros; um gesto sincero já basta para comover.
+
+🎁 Incentivamos cada parceiro a contactar ativamente o gestor e informar-se sobre o pedido dos custos do presente de Natal, para enviar aos amigos um pequeno gesto festivo.
+
+❤️ Que cada pessoa possa sentir o cuidado e as bênçãos da TIMI!
+
+Martim, [2026.12.25 18:31]
+[ Foto ]
+
+Martim, [2026.12.25 18:31]
+[ Foto ]
+
+Martim, [2026.12.25 18:31]
+[ Foto ]
+
+Ferreira, [2026.12.25 18:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9e573647406680405e9ad36ee7bd9653331fa8dc19ff390feeb6ffc7996e31f7.png)
+[Contexto 2](../../assets/originals/2444d4d6085709a3c2daac2c81baff7e387da37158b637cab8c5fe74307059f7.png)
+[Contexto 3](../../assets/originals/c9b96a11e7fa1a897db7943b2fc9198b94d79f071ca9621489c4949cf5663b4c.png)
+[Contexto 4](../../assets/originals/1ef35fc7863b137b284e307947ef3ffab3e3332429e480a8c5bf4afc0bb7470c.png)
+[Contexto 5](../../assets/originals/0bafcace458c81bdb2cf94f23323ce355fc0af249106a6980deb73064c30273b.png)
+[Contexto 6](../../assets/originals/0ffddedab34ed0f5c982327e8c8e5b5db0b2043a8652c5486d8ebc55ea52ed46.png)
+[Contexto 7](../../assets/originals/9b79f5f1b3dc402b2d93d65654386794db11f12fd82f40cd688cbf07f0473f49.png)
+[Contexto 8](../../assets/originals/6e62472a0429189b6c973692a386579caa84e67efa0ef23893bb25cba4bd7f11.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/787ee3915bd4358e4007480a75d9d5f3c7d3eda2e5b3d7f772ab962e8f772c01.png)
+
+```text
+Carlos Brandão, [2026.12.25 18:16]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:18]
+Boa noite a todos.
+Um Feliz Natal a todos vós🎄🎄🎄
+Venho prestar agradecimento a empresa TIMI, ao nosso gestor Theodore por nos prestar auxílio e orientar nessa organização de prendas que a empresa disponibilizou para trazer um calor natalício aos nossos amigos e familiares !
+Muito obrigado 🫂🫂
+
+TIMI, [2026.12.25 18:18]
+[ Foto ]
+
+TIMI, [2026.12.25 18:29]
+[ Foto ]
+
+TIMI, [2026.12.25 18:29]
+🌟 O calor não precisa de presentes muito caros; um gesto sincero já basta para comover.
+
+🎁 Incentivamos cada parceiro a contactar ativamente o gestor e informar-se sobre o pedido dos custos do presente de Natal, para enviar aos amigos um pequeno gesto festivo.
+
+❤️ Que cada pessoa possa sentir o cuidado e as bênçãos da TIMI!
+
+Martim, [2026.12.25 18:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0d0901d9bb40e413a40b36f9822040a62f1e93c88fadea0377c089754901a6ed.png)
+[Contexto 2](../../assets/originals/72d024f00e864c1a071b350e7125ed35279a653f92e0b3532bdf502c1fcd189e.png)
+[Contexto 3](../../assets/originals/a8316eaa1db66fc8a8a70a24dd4955d7cd95f414f167ea09c9e15d0d0e3fdde5.png)
+[Contexto 4](../../assets/originals/2bdbe3deb934aa3934f0b5e58a4e6e96ed428fe3e903a2615fda2dc494720f3f.png)
+[Contexto 5](../../assets/originals/6121917e183780021ec1f0ddb21e67f47cf1d433facc215854c15e592fafdff2.png)
+[Contexto 6](../../assets/originals/c6da4614dfa16854cb639e917ce71c0bbea549b68b1e7423328c6c067554202d.png)
+[Contexto 7](../../assets/originals/32cd0a2b70757169dc7f582f08c278ae49a015864cf64e48804ce5f5d17d14ff.png)
+[Contexto 8](../../assets/originals/787ee3915bd4358e4007480a75d9d5f3c7d3eda2e5b3d7f772ab962e8f772c01.png)
+
