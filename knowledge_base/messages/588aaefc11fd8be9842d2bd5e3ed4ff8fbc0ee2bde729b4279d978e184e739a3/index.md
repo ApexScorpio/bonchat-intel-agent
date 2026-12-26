@@ -5625,3 +5625,94 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/a469b144191148598cac36f855fdbfc6e944d8cb4e4882b2a30251e64d5419ef.png)
 [Contexto 8](../../assets/originals/3ffb51b5c670f4c9fe8292928cbf19aa0250359c8272e731a43c7949d167c059.png)
 
+## Bloco 100
+
+[Imagem de contexto](../../assets/originals/0f9b22bf2fc9ba8c9725d23efdc90b6a28102bf59c86c03c0f7ab7cc8d216717.png)
+
+```text
+Novosel, [2026.12.25 17:25]
+[ Foto ]
+
+Mónica, [2026.12.25 17:26]
+[ Foto ]
+
+Novosel, [2026.12.25 17:26]
+obrigada pelo recompensa de prendinhas de Natal ❤️
+
+Olivia, [2026.12.25 17:26]
+[ Foto ]
+
+Mónica, [2026.12.25 17:26]
+[ Vídeo ]
+
+Olivia, [2026.12.25 17:27]
+Consegui ajudar um amigo a comprar o equipamento T4, tornando-se parceiro TIMI e ganhando rendimentos na TIMI. Não só eu ganhei oportunidades de sorteio, como o novo parceiro também pode participar no sorteio.
+
+Olivia, [2026.12.25 17:28]
+[ Foto ]
+
+Olivia, [2026.12.25 17:32]
+[ Vídeo ]
+
+Olivia, [2026.12.25 17:33]
+Sou a Olivia e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 20 USDT, 30 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 745 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+TIMI, [2026.12.25 17:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3ffb51b5c670f4c9fe8292928cbf19aa0250359c8272e731a43c7949d167c059.png)
+[Contexto 2](../../assets/originals/9971998e9fa7810cc9dea4badf1db826e5a3c0124aa80a3440ec4f23e71b9015.png)
+[Contexto 3](../../assets/originals/516c58fbfd1ddfcb2950d958cc70591202f48a9e46c3ed36b15608dff6c71063.png)
+[Contexto 4](../../assets/originals/0c638de35185a5578c0fd5f0d033f6200ad9d9330587ebed12e33d9b4918625d.png)
+[Contexto 5](../../assets/originals/86f1970faeb2502fbaafb7fb08de46b036f5cf26b40a2c5f8a922a5afa02ea49.png)
+[Contexto 6](../../assets/originals/5af72db3ea9a61880216ad9c1b9fb0f12b8861089853a60213b23600ebf05d21.png)
+[Contexto 7](../../assets/originals/89c77d97bffa215d4f9de884ed43713c841b07f3bc68dc28dd67883c8b66a4c9.png)
+[Contexto 8](../../assets/originals/0f9b22bf2fc9ba8c9725d23efdc90b6a28102bf59c86c03c0f7ab7cc8d216717.png)
+
+## Bloco 101
+
+[Imagem de contexto](../../assets/originals/e75415aafa7ec71d0122b80e894321db0f15e6e58b13ba253c0e59cfced0c9cc.png)
+
+```text
+TIMI, [2026.12.25 17:23]
+[ Foto ]
+
+TIMI, [2026.12.25 17:23]
+🎄 Uma pequena surpresa pode iluminar o dia inteiro de um amigo!
+
+✨ Vamos transmitir alegria e bons votos através de prendas de Natal!
+
+❤️ Que o calor da TIMI entre na vida de mais pessoas através de cada prenda!
+
+Schulthza Gomes, [2026.12.25 17:23]
+[ Foto ]
+
+Schulthza Gomes, [2026.12.25 17:23]
+[ Foto ]
+
+Novosel, [2026.12.25 17:25]
+[ Foto ]
+
+Mónica, [2026.12.25 17:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e3ba286021a0e0abb5d82abb7f9b46abe789596dce1b1612aa7a050d603a8be.png)
+[Contexto 2](../../assets/originals/9979bc49077318364319a1ab42d943c456f13c0d394a4fa3978e67d4f1372d12.png)
+[Contexto 3](../../assets/originals/0ad2b0ef808ea7eeab4e5f5eff786ec0b3c827da82d1db79eb7afa6da22af40f.png)
+[Contexto 4](../../assets/originals/f4b6562b26a047e902806c84463bc580f8df4e175bc25698dd3d518b2a471705.png)
+[Contexto 5](../../assets/originals/d64bf1a024368baca2531d2eff885403a0ea415403bfcc9de9ece6db4161a711.png)
+[Contexto 6](../../assets/originals/78ef56a1d7ada453e2945e56bf0447ebece48ed8645304536fc535d03d2f5bb7.png)
+[Contexto 7](../../assets/originals/1d9cd7b145ea8459a3dbff30131ef99db6dbcbf3e2adefef6937b021b454ee15.png)
+[Contexto 8](../../assets/originals/e75415aafa7ec71d0122b80e894321db0f15e6e58b13ba253c0e59cfced0c9cc.png)
+
