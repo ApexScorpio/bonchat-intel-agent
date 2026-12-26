@@ -2156,3 +2156,111 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/af05b09b4aad99d7129b5aa36cb21eb1bc47bc1dcd6267e2390bff9dd3ed563b.png)
 [Contexto 8](../../assets/originals/dddc62ca5624d36ee01272a036cf491a0991e452976925380d1c10405d1e389e.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/69b7b04d41f8bdce221387646d7697555ad6e6e8831dcca3e577d46d61691113.png)
+
+```text
+Duarte, [2026.12.25 21:21]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.25 21:21]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.25 21:21]
+[ Foto ]
+
+Marcia Souza, [2026.12.25 21:21]
+Boa noite
+
+Duarte, [2026.12.25 21:21]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.25 21:22]
+???
+
+Santana Raposo, [2026.12.25 21:22]
+boas festas para todos
+
+Lilia, [2026.12.25 21:22]
+Este Natal, descobri que a TIMI tem mais magia do que o próprio Pai Natal! 🎅🎄
+
+O Pai Natal trabalha apenas uma noite por ano, mas o nosso querido gestor Theodore trabalha todos os dias para nos surpreender, motivar e ajudar a crescer!
+
+Obrigada, Theodore, por seres o nosso Pai Natal durante todo o ano!
+
+Feliz Natal, família TIMI!
+
+Brice Cunha, [2026.12.25 21:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dddc62ca5624d36ee01272a036cf491a0991e452976925380d1c10405d1e389e.png)
+[Contexto 2](../../assets/originals/1af8b2a2d65249b8dd0be050ade8f5c259ca504ff88e639b708e1b50bb7047ce.png)
+[Contexto 3](../../assets/originals/826a7907a7c26221cc95adf66f6b5db6eb268660eb6c4d1fcb25f032ba45378a.png)
+[Contexto 4](../../assets/originals/37a08f90ae34cdd9164948055786379d4623ed67d1728c4561e474b7cb9e6e39.png)
+[Contexto 5](../../assets/originals/15121f2afbab24d573a1e7cf8af1fb38b9a6bf30181408cc24d0ae3bfc0a119a.png)
+[Contexto 6](../../assets/originals/1714d0e90beda357ae046927b3a4aae1ce7187778b889634b7948e0d791c8f0f.png)
+[Contexto 7](../../assets/originals/1c799420d37c1b8c27465571a39844a6821255221f47d72440c2b2e728a7377f.png)
+[Contexto 8](../../assets/originals/69b7b04d41f8bdce221387646d7697555ad6e6e8831dcca3e577d46d61691113.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/699fa4c38a475fde2f038e27318e95ca0bd0bbed6e495a72b95c3626291de7d6.png)
+
+```text
+Gilberto, [2026.12.25 21:21]
+[ Foto ]
+
+festas, [2026.12.25 21:21]
+Continuação de Boas Festas para Todos
+
+Solange, [2026.12.25 21:21]
+[ Foto ]
+
+Boy on Fleek, [2026.12.25 21:21]
+Continuação de um bom Natal para todos 🎅🏾✨️
+
+Vitoria, [2026.12.25 21:21]
+Festas Felizes
+
+Tiago, [2026.12.25 21:21]
+Boas festas
+
+Anizalda Pires, [2026.12.25 21:21]
+boas festas a todos
+
+Joana, [2026.12.25 21:21]
+obrigada
+
+Sirlei Aparecida Silva, [2026.12.25 21:21]
+qual é o código?
+
+Ligia, [2026.12.25 21:21]
+boa noite pessoal
+
+heliodoro, [2026.12.25 21:21]
+boas festas
+
+Duarte, [2026.12.25 21:21]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.25 21:21]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.25 21:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69b7b04d41f8bdce221387646d7697555ad6e6e8831dcca3e577d46d61691113.png)
+[Contexto 2](../../assets/originals/a8246a2684664237e2fa179d588e08ad4299b779cc4ee2ce5a88da29ed033f14.png)
+[Contexto 3](../../assets/originals/7814f7e0976209789c06bc9ecdad6db564d628646049ef104fe18cc673e00b3d.png)
+[Contexto 4](../../assets/originals/095266781f89fcfc31e83ef8254f64ccab0c031dd6662c442ea2fb74570de71b.png)
+[Contexto 5](../../assets/originals/1b6fede1bf8954d6bc617aacbd135d7d78ca427558d82a888c6202749ddf698a.png)
+[Contexto 6](../../assets/originals/204ae898ee276b12014f3ab30759cf8717c49d90303e63518b36eef44f409c13.png)
+[Contexto 7](../../assets/originals/f281f93b4501eac26bd4274bd56142b42e41d98bf83faf12fb21e3d31bbb8cc0.png)
+[Contexto 8](../../assets/originals/9031c18a3ed91d7a207485e142ad2a539c3f228f23a8190764905415d07ba8aa.png)
+[Contexto 9](../../assets/originals/699fa4c38a475fde2f038e27318e95ca0bd0bbed6e495a72b95c3626291de7d6.png)
+
