@@ -4575,3 +4575,75 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d704e3d2c1c7197ba71626116ea2b6dd1d461090a7dc4ae10ab96d62d1c5cd6e.png)
 [Contexto 8](../../assets/originals/73254025d0d6546b86a28178dece2e4fdba8960a9e2944d7b566a124b22acf19.png)
 
+## Bloco 74
+
+[Imagem de contexto](../../assets/originals/e6f8936248d00621da39e46c4058bca83664803326a69e4804e04d0f6d27da64.png)
+
+```text
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/73254025d0d6546b86a28178dece2e4fdba8960a9e2944d7b566a124b22acf19.png)
+[Contexto 2](../../assets/originals/283e39298b3acac59d2e0fb8833c971bca07210410412ca07cda339b63348096.png)
+[Contexto 3](../../assets/originals/38c761dbf2dc30a12098b754332c44fdefdb9afcfad4d6031e89234c21134880.png)
+[Contexto 4](../../assets/originals/7198b908118761960204c4c56e157ce5f163a84577bf3f768744c46145fa1841.png)
+[Contexto 5](../../assets/originals/5753dfe53d052841f868ac69037fd7610cce51f6cddea8505ac523d95da874cf.png)
+[Contexto 6](../../assets/originals/9b55a9f9b98bdb72889bbfc5975d4bdc7528c8224ccb6ea045c3614ce7246891.png)
+[Contexto 7](../../assets/originals/ae94ebd775b223c02aadf8f1a37e4478827c1b2ef40d9bf3769d75798f990eb3.png)
+[Contexto 8](../../assets/originals/e6f8936248d00621da39e46c4058bca83664803326a69e4804e04d0f6d27da64.png)
+
+## Bloco 75
+
+[Imagem de contexto](../../assets/originals/ae40f72e06d65e7276b7d24c6a58b84b7b9f453312a1be2b015c016c17f11f2e.png)
+
+```text
+Ana Silva, [2026.12.25 18:44]
+[ Foto ]
+
+TIMI, [2026.12.25 18:45]
+[ Foto ]
+
+TIMI, [2026.12.25 18:45]
+🎄 O Natal é um dia para partilhar felicidade e também um momento para não esquecer os amigos à nossa volta.
+
+💐 Incentivamos todos a informar-se ativamente junto do gestor sobre o pedido dos custos do presente de Natal, para preparar aos amigos um presente festivo especial.
+
+❤️ Um presente, um gesto sincero, para que mais amigos sintam o calor e a sinceridade da equipa TIMI!
+
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+
+Victor Bravo, [2026.12.25 18:51]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a465daa5c7248c1c464ac7f93e2ac5493efb838d8bbbbb995a04757635ee787c.png)
+[Contexto 2](../../assets/originals/20c8df3fa8358447aa7942432e61f24dbb9d3872e8bf2927dde8c71d93ec66a5.png)
+[Contexto 3](../../assets/originals/e7ce66510f57cbff3698b88a4106a9d87234ae49e9f67c30772b6249f7b58f50.png)
+[Contexto 4](../../assets/originals/3874525f214e459a7a21aadf7f3e08cd55b97a3ea0da8c56fe8260ae0fbe5c42.png)
+[Contexto 5](../../assets/originals/9df72fb0a3dff7e62bb0c41fe5cfd461c7a7e5fae7b76d7522200ce29d1727f4.png)
+[Contexto 6](../../assets/originals/f1efc8380a9eec3fdaa71f088c72c0b102fa603751a6de0d90ee1fee989522c1.png)
+[Contexto 7](../../assets/originals/1ecfcf8f89a46db464317f125e83db68c50c4324c887cc29b65d3983be0a9d35.png)
+[Contexto 8](../../assets/originals/ae40f72e06d65e7276b7d24c6a58b84b7b9f453312a1be2b015c016c17f11f2e.png)
+
