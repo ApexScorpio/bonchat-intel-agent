@@ -3621,3 +3621,123 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2e2978bf08eb2ddaeb5f77e649dd3a0c0ee7caa53d42381699f09a73703a74f7.png)
 [Contexto 8](../../assets/originals/e1837f3343341e236d02c310c91d658c8175cf828be137ae0b373ff5b7a68084.png)
 
+## Bloco 52
+
+[Imagem de contexto](../../assets/originals/99370acc8c7657bc9ced33a671743b386a22ab4af6bcfa0851f8d3cdf7e31403.png)
+
+```text
+Margarida, [2026.12.25 14:11]
+A recompensa da comissão de convite já chegou. Vou ao sorteio.
+
+Gabriel, [2026.12.25 14:12]
+Sou o Gabriel e hoje recrutei com sucesso 1 novo membro para a equipe
+
+💰 Nível de entrada do novo membro 1300 USDT T4
+💵 Comissão de convite obtida desta vez 195 USDT
+3 sorteios obtidos 30 USDT 50 USDT 500 USDT
+
+Recompensa total acumulada hoje 775 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+juliana, [2026.12.25 14:13]
+👏👏👏👏👏
+
+Gabriel, [2026.12.25 14:15]
+[ Foto ]
+
+Gabriel, [2026.12.25 14:15]
+[ Foto ]
+
+Gabriel, [2026.12.25 14:15]
+[ Foto ]
+
+Margarida, [2026.12.25 14:21]
+[ Foto ]
+
+Margarida, [2026.12.25 14:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e1837f3343341e236d02c310c91d658c8175cf828be137ae0b373ff5b7a68084.png)
+[Contexto 2](../../assets/originals/1c17bdce26bf3f79ba715c4bc92eac5feae760543bfefca1c20e124f77e8324f.png)
+[Contexto 3](../../assets/originals/f35142ef556130c2cb0bae758de259d508905abfcc2bda2a84d684f90856fe5d.png)
+[Contexto 4](../../assets/originals/aa57b05cfd17a81753b147113e1519f70db662e181d8844bd50d3f45fffc644f.png)
+[Contexto 5](../../assets/originals/135763809cd88fa297ca80242613dd1df306ed2f294b31d82221e66fcba9a6af.png)
+[Contexto 6](../../assets/originals/4d4614a5a76e808f8b0f162007951460eb43f8c53b1dcba048963ccf2c953175.png)
+[Contexto 7](../../assets/originals/96bfde537158fa36723cdda2b7f81b2bbf5804e24e209f9ae58a38da3822e5e5.png)
+[Contexto 8](../../assets/originals/99370acc8c7657bc9ced33a671743b386a22ab4af6bcfa0851f8d3cdf7e31403.png)
+
+## Bloco 53
+
+[Imagem de contexto](../../assets/originals/cf0d4aa87ffb80e0f8a67f02d4611506ac744b8fc09a24ae2ced3037e38c2db3.png)
+
+```text
+Emanoelle, [2026.12.25 14:02]
+[ Foto ]
+
+Nadisonc7, [2026.12.25 14:02]
+bom dia
+
+Cardoso, [2026.12.25 14:06]
+Feliz Natal
+
+Cardoso, [2026.12.25 14:06]
+Apoiamos o gestor Alexey para conquistar o prémio de Melhor Gestor do Ano.
+
+Silva, [2026.12.25 14:07]
+boas festas para todos
+
+carloesrr79, [2026.12.25 14:09]
+Boas festas
+
+Gabriel, [2026.12.25 14:09]
+[ Foto ]
+
+Gabriel, [2026.12.25 14:09]
+Hoje a minha equipe recebeu o segundo membro
+
+Margarida, [2026.12.25 14:10]
+[ Foto ]
+
+Margarida, [2026.12.25 14:10]
+[ Foto ]
+
+Ediney007, [2026.12.25 14:11]
+bom dia
+
+Gabriel, [2026.12.25 14:11]
+[ Foto ]
+
+Margarida, [2026.12.25 14:11]
+A recompensa da comissão de convite já chegou. Vou ao sorteio.
+
+Gabriel, [2026.12.25 14:12]
+Sou o Gabriel e hoje recrutei com sucesso 1 novo membro para a equipe
+
+💰 Nível de entrada do novo membro 1300 USDT T4
+💵 Comissão de convite obtida desta vez 195 USDT
+3 sorteios obtidos 30 USDT 50 USDT 500 USDT
+
+Recompensa total acumulada hoje 775 USDT
+
+Agradeço especialmente ao meu gestor e ao apoio e orientação da empresa TIMI 🙏
+
+juliana, [2026.12.25 14:13]
+👏👏👏👏👏
+
+Gabriel, [2026.12.25 14:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/99370acc8c7657bc9ced33a671743b386a22ab4af6bcfa0851f8d3cdf7e31403.png)
+[Contexto 2](../../assets/originals/3b04f999bfae4d2b9c854a5e6d3f07db458927e80a1f11253b164b69f00816e7.png)
+[Contexto 3](../../assets/originals/6f0a69eafe131d1d1285c88cafffeb30d9434b5867fea33a1ae81e0d0a4cef37.png)
+[Contexto 4](../../assets/originals/e203fd3dedb0c4fab0d7c4dd6e82706b19aa73923dabc0cf3c15c3aefdc6ea2f.png)
+[Contexto 5](../../assets/originals/b2fcff1b7fe500011a2e429cbabab33f9a47347fdaf4428091747ff50fed6100.png)
+[Contexto 6](../../assets/originals/669f4ec514d9807bd7b7bc67e5f3f6a545a0ce3fc1bcc4bd3c2cb691f4e7f459.png)
+[Contexto 7](../../assets/originals/a0f9eca17d38460821e8adbd2b79c693c2a9b484e06d8099db9329bead92db8d.png)
+[Contexto 8](../../assets/originals/cf0d4aa87ffb80e0f8a67f02d4611506ac744b8fc09a24ae2ced3037e38c2db3.png)
+
