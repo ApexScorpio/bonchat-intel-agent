@@ -6433,3 +6433,92 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/da288af7212556a1f64207eba14e1a139279ac2fe34d3b296fbf508c2203e96c.png)
 [Contexto 9](../../assets/originals/f9fb717bd61935b10e5bcab0f8ccf56b0305fbebe42593e915a8dd64a30b1df9.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/d9214071845e3473c76783a2d887e31f3d63e1e900c94e752e7b4a85e6e4076a.png)
+
+```text
+Rosana Sousa, [2026.12.25 12:04]
+[ Foto ]
+
+diego, [2026.12.25 12:05]
+olá
+
+diego, [2026.12.25 12:06]
+feliz natal
+
+Bruno, [2026.12.25 12:06]
+feliz natal
+
+Margarida, [2026.12.25 12:06]
+[ Foto ]
+
+Lucas Passos, [2026.12.25 12:07]
+[ Foto ]
+
+Catarina, [2026.12.25 12:08]
+[ Foto ]
+
+Rui Lopes, [2026.12.25 12:09]
+[ Foto ]
+
+Cristorrone, [2026.12.25 12:10]
+feliz Natal pessoal
+
+Miguel Santos, [2026.12.25 12:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f9fb717bd61935b10e5bcab0f8ccf56b0305fbebe42593e915a8dd64a30b1df9.png)
+[Contexto 2](../../assets/originals/dbe7c6f93eec8503c4aae9a5b57902e34ed68cd71ac85879f0d471d448446a02.png)
+[Contexto 3](../../assets/originals/90be270991050cd1ea935c40e6b4382715bc2574dd230ba76e6c1a9f979260f5.png)
+[Contexto 4](../../assets/originals/a5075054f8bc5d59f4b67cd6a19ed2d53266fdf8e53d803b71ad4d4edb44a134.png)
+[Contexto 5](../../assets/originals/6ea98948d6c244b1b6302f7b7e6238c0955cea67e0c9168db15719b9d31ed02d.png)
+[Contexto 6](../../assets/originals/e1c7337d7f250e61966c6995ca08a47196afb014890cff9783fba438166955f4.png)
+[Contexto 7](../../assets/originals/27f7bb563e0a76674bc710dc461147ea3de88e6240553b3a8215c80cc69b32f6.png)
+[Contexto 8](../../assets/originals/d9214071845e3473c76783a2d887e31f3d63e1e900c94e752e7b4a85e6e4076a.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/876085cbbbf868b208c64f2e09689b93b721893d55261ef60b32bd559c60d321.png)
+
+```text
+nunes, [2026.12.25 12:01]
+excelente dia a todos com as famílias
+
+Debora, [2026.12.25 12:02]
+Feliz natal
+
+Helena, [2026.12.25 12:03]
+[ Foto ]
+
+Rosana Sousa, [2026.12.25 12:04]
+[ Foto ]
+
+Rosana Sousa, [2026.12.25 12:04]
+[ Foto ]
+
+diego, [2026.12.25 12:05]
+olá
+
+diego, [2026.12.25 12:06]
+feliz natal
+
+Bruno, [2026.12.25 12:06]
+feliz natal
+
+Margarida, [2026.12.25 12:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d9214071845e3473c76783a2d887e31f3d63e1e900c94e752e7b4a85e6e4076a.png)
+[Contexto 2](../../assets/originals/0703f8d372aa88a62f4f8902910e970f02ab2f3cf50ccc5c8f7773d4f6e5d324.png)
+[Contexto 3](../../assets/originals/011380d82dbb3df5a9e59ab1e6dfc30150b5bdfca67f7b4a046cd02deeb88ba8.png)
+[Contexto 4](../../assets/originals/eedd3df034bef97e48f3e3af7269283ef3bcec9b616a6d8506a6fc1b8104618c.png)
+[Contexto 5](../../assets/originals/99033315fb8929d27497d085eb4a57d85ae587d0cf2d7bad09ba64c0c7846549.png)
+[Contexto 6](../../assets/originals/ed0c52948a195a0bece1dfa7644c0ef2a70b9850b5e1c8b4ceac829adec42427.png)
+[Contexto 7](../../assets/originals/6fee5a77f8fec01aa1012d077107f44ae583466adb53f8f80af8abeb44e23148.png)
+[Contexto 8](../../assets/originals/876085cbbbf868b208c64f2e09689b93b721893d55261ef60b32bd559c60d321.png)
+
