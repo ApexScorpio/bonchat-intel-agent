@@ -7916,3 +7916,115 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/3866c2a9658dadaac504ce48442b7572d30ad3103b03420a7b0dce0fb2e66c9b.png)
 [Contexto 8](../../assets/originals/17038bb86c83d1815b079d9d0a062d0d54f4a7d0dc97fd31a9ad358a39e4b1e3.png)
 
+## Bloco 154
+
+[Imagem de contexto](../../assets/originals/cef6d38d9710e71a0be5e5a23585b326d8c15f3dd24eddb83409823107c5dea7.png)
+
+```text
+TIMI, [2026.12.25 11:06]
+🎄 Um gesto de cuidado pode aquecer uma pessoa; uma partilha pode transmitir mais alegria.
+
+🎁 Os parceiros podem contactar proativamente os seus gestores para solicitar a comparticipação de despesas com prendas de Natal e partilhar a alegria festiva com os amigos próximos.
+
+❤️ Esperamos que o calor da TIMI não exista apenas dentro da equipa, mas que também chegue a mais amigos!
+
+rosa, [2026.12.25 11:10]
+bom dia
+
+rosa, [2026.12.25 11:11]
+hoje nao tem codigo?
+
+Aline, [2026.12.25 11:11]
+[ Foto ]
+
+Diogo Castanheira, [2026.12.25 11:11]
+não
+
+rosa, [2026.12.25 11:11]
+ok
+
+TIMI, [2026.12.25 11:12]
+[ Foto ]
+
+TIMI, [2026.12.25 11:12]
+🎅 As prendas de Natal não são apenas uma surpresa, mas representam também uma lembrança e um voto de bons desejos.
+
+💐 Encorajamos todos a contactar proativamente os seus gestores para se informarem sobre o pedido de comparticipação de despesas com prendas de Natal e a preparar um gesto especial para os amigos que merecem ser valorizados.
+
+❤️ Que este Natal seja ainda mais bonito graças à nossa partilha!
+
+Diogo Castanheira, [2026.12.25 11:12]
+só  a partir do dia 29 Dezembro
+
+Aline, [2026.12.25 11:13]
+[ Foto ]
+
+Aline, [2026.12.25 11:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/17038bb86c83d1815b079d9d0a062d0d54f4a7d0dc97fd31a9ad358a39e4b1e3.png)
+[Contexto 2](../../assets/originals/0698718dcaa069cfe1b6e75755e172f68cfcfad16cccee28e002d9469d4adcda.png)
+[Contexto 3](../../assets/originals/342f977191da08f2c93271ffac58966b52571c51b6a3260c5c6290bfa824080a.png)
+[Contexto 4](../../assets/originals/0310bd6fd86a4fe192605bcf4755b03f66b7bbf99c31704529680206ff26fe15.png)
+[Contexto 5](../../assets/originals/5eb959ccdd5ac8159bc6791f75050cf864284f55032a6ba7a22e250a8bab8cfd.png)
+[Contexto 6](../../assets/originals/0678128d8842576cb486e51c3aa1e92f98d2ab40adff27e57b03831ad89a7093.png)
+[Contexto 7](../../assets/originals/9190dc3ec1ca51094d53690ab2435d5ee13b91f2317da1b5778f93e16931b36a.png)
+[Contexto 8](../../assets/originals/cef6d38d9710e71a0be5e5a23585b326d8c15f3dd24eddb83409823107c5dea7.png)
+
+## Bloco 155
+
+[Imagem de contexto](../../assets/originals/a3ad0604fcf95fe122a8f52c662ef4dbebaba3029bac20569e6c6316a905a433.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.25 11:01]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 11:01]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 1 horas para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente do gestor da loja para depositar antecipadamente fundos suficientes na conta da TIMI Mall e participar pontualmente na compra, não deixem escapar esta oportunidade! 🚀
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+TIMI, [2026.12.25 11:06]
+[ Foto ]
+
+Aline, [2026.12.25 11:06]
+[ Foto ]
+
+TIMI, [2026.12.25 11:06]
+🎄 Um gesto de cuidado pode aquecer uma pessoa; uma partilha pode transmitir mais alegria.
+
+🎁 Os parceiros podem contactar proativamente os seus gestores para solicitar a comparticipação de despesas com prendas de Natal e partilhar a alegria festiva com os amigos próximos.
+
+❤️ Esperamos que o calor da TIMI não exista apenas dentro da equipa, mas que também chegue a mais amigos!
+
+rosa, [2026.12.25 11:10]
+bom dia
+
+rosa, [2026.12.25 11:11]
+hoje nao tem codigo?
+
+Aline, [2026.12.25 11:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cef6d38d9710e71a0be5e5a23585b326d8c15f3dd24eddb83409823107c5dea7.png)
+[Contexto 2](../../assets/originals/78fc152847ba3ce5035213117844c3d7fca3b6cc0e3cc91da64901d2e52ef922.png)
+[Contexto 3](../../assets/originals/ef5ebd83805615f917e1391359c2db96ce218757f0f82aac3f6a40844a85ebf9.png)
+[Contexto 4](../../assets/originals/7dd3b6c508a0025ab8075cb3eeb3cd74449924f0140923408ebb3116c024e59a.png)
+[Contexto 5](../../assets/originals/dba2973436f8f38370d421a9d39bb93a406b1838b7ef2cfb34e2f7a2457663c8.png)
+[Contexto 6](../../assets/originals/d2b21f1f01329e2839c5628dc4af752b0e33f96be76d0bbb40625985ae1dc4a9.png)
+[Contexto 7](../../assets/originals/e3f5e2eef3f1dcc790a44f329c13297e00b21ed65b813de61cfb1bfe5d090fc9.png)
+[Contexto 8](../../assets/originals/a3ad0604fcf95fe122a8f52c662ef4dbebaba3029bac20569e6c6316a905a433.png)
+
