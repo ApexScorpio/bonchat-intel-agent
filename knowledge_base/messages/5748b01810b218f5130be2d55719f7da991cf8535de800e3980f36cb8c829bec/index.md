@@ -4752,3 +4752,132 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/296c211f50d7fa73ee39d3cac61a86272822586792163b6b323d236bb3397203.png)
 [Contexto 8](../../assets/originals/ff21857885070037c8d6fa1f1e3fe5995b1c901d3818e96dcb82fa37c9d51183.png)
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/82f2f7cfab52d46b1aaef65ce74d2e6388eb5197c3e9b9519c8eb7362d14c61c.png)
+
+```text
+alan, [2026.12.25 13:16]
+[ Foto ]
+
+Ludovino, [2026.12.25 13:16]
+Continuam os Oks
+
+Ludovino, [2026.12.25 13:16]
+🤨
+
+Lucas Passos, [2026.12.25 13:17]
+[ Foto ]
+
+Fénix Infinity, [2026.12.25 13:17]
+[ Foto ]
+
+Fénix Infinity, [2026.12.25 13:17]
+Muito Obrigada á TIMI 🚴‍♀️ em especial ao meu gestor James.
+Consegui resgatar 1,04$
+...mas o importante é o conteúdo e aprendizagem da reunião.
+Deus vos Abençoe 🙏🏻
+Juntos Rumo ao Topo ⬆️
+Bem haja a todos.
+Bjs 😘
+
+Manuel, [2026.12.25 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ff21857885070037c8d6fa1f1e3fe5995b1c901d3818e96dcb82fa37c9d51183.png)
+[Contexto 2](../../assets/originals/c3407d46a89fc31dca1fcfb63fc41f4b518ff42a2a0e8c922634a1288738ca0d.png)
+[Contexto 3](../../assets/originals/caeb90515831acca25620d74e1c57049ebd339830139c2559231c70ae8319ed3.png)
+[Contexto 4](../../assets/originals/f1cec93dee777670d34847784be757f0bd9f871ea97e4a07782a447a76e2d72a.png)
+[Contexto 5](../../assets/originals/bb861bde62c994dec6d7d7274bfd0c5c1405eec75c5316fe3482a38f7b61631e.png)
+[Contexto 6](../../assets/originals/cba91bf2a794fdda5e1d7dcf83463e789636b4949f58cc70c2aad5b42d19c268.png)
+[Contexto 7](../../assets/originals/bd8a51d0d9fc4c7b80adc5a0d7e6f84b9032aa97cd1a7a8596d675a50e4407a1.png)
+[Contexto 8](../../assets/originals/82f2f7cfab52d46b1aaef65ce74d2e6388eb5197c3e9b9519c8eb7362d14c61c.png)
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/86ddbb9d1cd73dc83bf58de26fa237cd6420542a8e2bb4e8cf959dfa719da27e.png)
+
+```text
+Daisy, [2026.12.25 13:15]
+0,04 obrigada
+
+Silvia, [2026.12.25 13:15]
+obrigada
+
+nunes, [2026.12.25 13:15]
+Alexey obrigado por tudo
+
+Mar, [2026.12.25 13:15]
+0.09
+
+MORETTO, [2026.12.25 13:15]
+Valeu TIMIIIII
+
+Alicia, [2026.12.25 13:15]
+Obrigada
+
+Anabela Pires, [2026.12.25 13:15]
+1.0 obrigado 🫂
+
+Rafaela Gonçalves, [2026.12.25 13:15]
+[ Foto ]
+
+herrera, [2026.12.25 13:15]
+[ Foto ]
+
+Azorianguy, [2026.12.25 13:15]
+o.69
+
+Telma, [2026.12.25 13:15]
+0,34 gratidão 🙏
+
+Ana pimpão, [2026.12.25 13:16]
+0.81
+
+Vitorino, [2026.12.25 13:16]
+0.81
+
+Ludovino, [2026.12.25 13:16]
+Esgotado
+
+Ana, [2026.12.25 13:16]
+0.6 obrigado 🙏
+
+Olinda, [2026.12.25 13:16]
+gratidão
+
+Jessica, [2026.12.25 13:16]
+0.9 
+Obrigada TImi
+
+Robenilza, [2026.12.25 13:16]
+Obrigada
+
+jak, [2026.12.25 13:16]
+obrigado TiMi
+
+alan, [2026.12.25 13:16]
+[ Foto ]
+
+Ludovino, [2026.12.25 13:16]
+Continuam os Oks
+
+Ludovino, [2026.12.25 13:16]
+🤨
+
+Lucas Passos, [2026.12.25 13:17]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/82f2f7cfab52d46b1aaef65ce74d2e6388eb5197c3e9b9519c8eb7362d14c61c.png)
+[Contexto 2](../../assets/originals/92f3bd921e8f42d7898326f8b6141a6126f0917bd331f207c773f47a4fabe463.png)
+[Contexto 3](../../assets/originals/0c30981268b680293046e38a3a1da02b03e0b50a462e6a691f5993558a091e58.png)
+[Contexto 4](../../assets/originals/e2eadfeba97c34c5e9e2c95ce8f8bfe9ba70fd2e5d09cbe840df0abb3a9a4996.png)
+[Contexto 5](../../assets/originals/d1ffe53ca4d2d79d5c244a79984f5b0de17eaa6043e574b317e345a9c686776b.png)
+[Contexto 6](../../assets/originals/a4c850caf3f2bdb41fad417e0dec87b0908354b8765c5439e3765e9559444a08.png)
+[Contexto 7](../../assets/originals/963e2e57fd4d0b7dab62b23df22b5032bac800ef4b8c54e198899309fd659e89.png)
+[Contexto 8](../../assets/originals/86ddbb9d1cd73dc83bf58de26fa237cd6420542a8e2bb4e8cf959dfa719da27e.png)
+
