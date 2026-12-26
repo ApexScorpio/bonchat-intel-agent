@@ -205,3 +205,83 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4e337d106666b51e9654721b8b35688dbd2a0bf18807ad890981a46392df8c81.png)
 [Contexto 8](../../assets/originals/331cc9222b777a1ace676b305d4e46e164f8d84c688b42a9eb997b98cbdaaf8e.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/9ac30ec841109bbff3406ec1770a71f65dda1763ef561dcdcb25d9429b0ff6e8.png)
+
+```text
+Carlos Brandão, [2026.12.25 18:29]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:29]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:29]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:29]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:29]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:29]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb072ba5ae78c8fe4bc878df524b0e2e57a26dab735704685435931cbebd6a0f.png)
+[Contexto 2](../../assets/originals/be333eeaacfbc48fe0ac8c76e6005d5d67650b88ac3f39dd58f2a967f9090137.png)
+[Contexto 3](../../assets/originals/f262021b2a379f8e959cbf13a5329a51a5693b9bee96ce5b9e3875d9293cbe28.png)
+[Contexto 4](../../assets/originals/9570a69d0289b8a8dbd3c2e0a0c6fc6ffebb788d2f045fa3488135445036c4b3.png)
+[Contexto 5](../../assets/originals/cd4d0affbb79396f2f876650a74c996eef37f973bc5bfabf8f94c93c29f5cd14.png)
+[Contexto 6](../../assets/originals/cfc6cfbca036c5f12fefc8c2d2e4fbb3e39f8b12bed402b37c4f76a054268b83.png)
+[Contexto 7](../../assets/originals/2678e0c8147490833a9fcf08fd3671e75358794b631a7d5e9bc64916f63f4842.png)
+[Contexto 8](../../assets/originals/9ac30ec841109bbff3406ec1770a71f65dda1763ef561dcdcb25d9429b0ff6e8.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/ae62617cf94c21711b8f6fb27d58485c0c1ee830231597ebc8050fb3773a8b97.png)
+
+```text
+Marco, [2026.12.25 16:21]
+👏👏👏👏
+
+CordeiroElizeu, [2026.12.25 17:26]
+😍
+
+RBP, [2026.12.25 18:23]
+Estás certo
+
+Carlos Brandão, [2026.12.25 18:29]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:29]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:29]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:29]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:29]
+[ Foto ]
+
+Carlos Brandão, [2026.12.25 18:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9ac30ec841109bbff3406ec1770a71f65dda1763ef561dcdcb25d9429b0ff6e8.png)
+[Contexto 2](../../assets/originals/0842412b047e2923f4d5451cfd49bf42acbb985974e87e8323720b2f916aea5a.png)
+[Contexto 3](../../assets/originals/646b7ce2cda95cc5204f23cade2c553c163429584a0fe3ae9b89f9ffb9cb248f.png)
+[Contexto 4](../../assets/originals/75a219c2487a0567befc2e7cda25a9408b0048f1c89889b59bc5e24b7f68deb5.png)
+[Contexto 5](../../assets/originals/4a3258bf1931716bc13c6ef181b2428411fdcedf530d5aa13aa9f72a909cf5e6.png)
+[Contexto 6](../../assets/originals/11ef4f7886223595f775ab7807a18537c48ef53fc565a57dfa805ea6a1bcba41.png)
+[Contexto 7](../../assets/originals/93c957bb0af0798e5136416192057a8b495cf0ae2ad65594e0216866cac98d79.png)
+[Contexto 8](../../assets/originals/ae62617cf94c21711b8f6fb27d58485c0c1ee830231597ebc8050fb3773a8b97.png)
+
