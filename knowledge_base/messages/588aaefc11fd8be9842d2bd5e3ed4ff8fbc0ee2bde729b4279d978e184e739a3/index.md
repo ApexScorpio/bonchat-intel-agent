@@ -520,3 +520,75 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/fe824d61225e241e92002be35042feb954c0c626fefd1843bdf969c800992b9c.png)
 [Contexto 8](../../assets/originals/7f2b15e2db02e98c6b477a9bb890d94dcbd4855aca5447e3babf1a45449aed96.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/21a004b88763ed0c93ab49201a166f12764485142b8f236a93672e86a14a2c58.png)
+
+```text
+carla, [2026.12.25 22:15]
+[ Foto ]
+
+carla, [2026.12.25 22:15]
+[ Foto ]
+
+carla, [2026.12.25 22:15]
+[ Foto ]
+
+carla, [2026.12.25 22:15]
+[ Foto ]
+
+carla, [2026.12.25 22:15]
+[ Foto ]
+
+carla, [2026.12.25 22:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae3873a7d1a2270937c60c428ffc95357b82f30d3b92984983d33f37f5446500.png)
+[Contexto 2](../../assets/originals/71b40cb7f0b206e6017fbcae60e525cb715b2cd567251d459e42027e24ee8abb.png)
+[Contexto 3](../../assets/originals/64e4d0b769e15556194144171211f57bc6aea88e25cbc8e1ec5e9acf94e85d2b.png)
+[Contexto 4](../../assets/originals/66c8bbb38e4ff5c425a1838324e09dd544fa940ffa4163d8fd2c6bd851a06a9b.png)
+[Contexto 5](../../assets/originals/21c6baf884c7a927e48439366c92877d06808a997a6fcb383db3585d513e2d80.png)
+[Contexto 6](../../assets/originals/e510f2c564acf15ff4478d386a8484c89775435944238e34dfbaf71a76fdb7da.png)
+[Contexto 7](../../assets/originals/2968f36532b6fdcfc3b8a927be1a361273a05435b486fba8a49a605397ebb910.png)
+[Contexto 8](../../assets/originals/21a004b88763ed0c93ab49201a166f12764485142b8f236a93672e86a14a2c58.png)
+
+## Bloco 9
+
+[Imagem de contexto](../../assets/originals/0e1fdfe7dd49e3e41845c41fd81c82929a3a6806d07c4a89f2aedef92ca426c7.png)
+
+```text
+TIMI, [2026.12.25 22:13]
+[ Foto ]
+
+TIMI, [2026.12.25 22:13]
+🌹 Cada parceiro é um membro da equipa que merece ser valorizado.
+
+🎅 Nesta época festiva cheia de bênçãos, esperamos que todos contactem ativamente o gestor e solicitem os custos do presente de Natal, para oferecer aos amigos um presente caloroso.
+
+❤️ Vamos criar juntos um ambiente de equipa em que todos se preocupam uns com os outros e se apoiam mutuamente!
+
+carla, [2026.12.25 22:15]
+[ Foto ]
+
+carla, [2026.12.25 22:15]
+[ Foto ]
+
+carla, [2026.12.25 22:15]
+[ Foto ]
+
+carla, [2026.12.25 22:15]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/21a004b88763ed0c93ab49201a166f12764485142b8f236a93672e86a14a2c58.png)
+[Contexto 2](../../assets/originals/42e57bab3a5bb0defcc31f190b898634e46cde53ea4668c0cac2fc0b90b06bb5.png)
+[Contexto 3](../../assets/originals/f00a71fc82ce40968dee6a21a89e9f872f8e3752ac0f642f1796be8f56b22e7f.png)
+[Contexto 4](../../assets/originals/efb2cc3b4aff848b3f72a275aae4d441a09f8768a55b533afee81f07e48c26a5.png)
+[Contexto 5](../../assets/originals/80cd1d87410c4b822ea9e58a595c85bfc24a018d67ab8f33840618ebccb1f5ba.png)
+[Contexto 6](../../assets/originals/37d05935b0d09ee9b40a715c416c9b672ac8c86885e29c5ce7d514df62112958.png)
+[Contexto 7](../../assets/originals/3246aa55f562af303ff5003e48d8e1d4c1b20cb56a3468f72d6c5ecdf6198c6a.png)
+[Contexto 8](../../assets/originals/0e1fdfe7dd49e3e41845c41fd81c82929a3a6806d07c4a89f2aedef92ca426c7.png)
+
