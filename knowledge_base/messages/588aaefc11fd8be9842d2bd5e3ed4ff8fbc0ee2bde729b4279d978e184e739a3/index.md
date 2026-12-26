@@ -1255,3 +1255,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8d03579d678123e1b67537de4f84c017bafc2a6e736e82328c378498466c6748.png)
 [Contexto 8](../../assets/originals/407eaa2d95aac25cc92c025621f98088d0ab2b4efa7ac54ebd0edb8cc3908845.png)
 
+## Bloco 22
+
+[Imagem de contexto](../../assets/originals/8ea5c49171c9a1a09a0a47012e1f57b8dd0c25b6daf50f53e3952e97664fa762.png)
+
+```text
+Rui Santos, [2026.12.25 21:31]
+[ Foto ]
+
+Rui Santos, [2026.12.25 21:31]
+[ Foto ]
+
+Rui Santos, [2026.12.25 21:31]
+[ Foto ]
+
+Ferr.:, [2026.12.25 21:31]
+[ Vídeo ]
+
+Leonor, [2026.12.25 21:31]
+Vi muitos agentes a oferecer presentes de Natal, mas todos os oferecem aos seus familiares e membros da equipa. Considero que isso não tem qualquer sentido e que é até enganar o dinheiro da empresa, porque eles já teriam de comprar presentes de qualquer forma
+
+Martim, [2026.12.25 21:31]
+Acho que amanhã posso fazer melhor do que hoje. Com o almoço de família de hoje, já há três familiares que aceitaram juntar-se à minha equipa.
+
+Denis Cabral, [2026.12.25 21:32]
+Calma... seja mais otimista.
+O "gostinho" 🤑 fica na mente por até umas 72hs. até acontecer a experiên$$ia.
+Depois vem o "bichinho" do gostei! Quero mais!!! 🤑🥳🎉🤞🤞🤞
+
+Armando, [2026.12.25 21:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/407eaa2d95aac25cc92c025621f98088d0ab2b4efa7ac54ebd0edb8cc3908845.png)
+[Contexto 2](../../assets/originals/3b2041720fd0f8d0b0f339b27e502e3a2c2c5f9b068ca938bf07cbc696284355.png)
+[Contexto 3](../../assets/originals/415f8174a8ec60738ddbcfacf035b0caf8d6bf9508b905802b08df5e970b5ba4.png)
+[Contexto 4](../../assets/originals/90cdd30f50d0563a1bcc6e518eb125f77f9553ec3a6bdf6bff165a02ecda8682.png)
+[Contexto 5](../../assets/originals/9e99ebd605827f0e6bfd0028af68a1cf265d80cb51959e41f5c157303c8f1aa1.png)
+[Contexto 6](../../assets/originals/923a4245d5cb7b8b4ce603d21c89fede53ef95bb104a7ddc544795ff17c689cd.png)
+[Contexto 7](../../assets/originals/c2a36962f9659a78872924a6b40bdcbcae38bbcf5bc158d7297075dd419cd814.png)
+[Contexto 8](../../assets/originals/8ea5c49171c9a1a09a0a47012e1f57b8dd0c25b6daf50f53e3952e97664fa762.png)
+
+## Bloco 23
+
+[Imagem de contexto](../../assets/originals/349af9d90d02604224aafc2e321f0f7a92d8784576c9e1c4c689aa68c7a2d9e9.png)
+
+```text
+Lilia, [2026.12.25 21:31]
+[ Foto ]
+
+Lilia, [2026.12.25 21:31]
+[ Foto ]
+
+Rui Santos, [2026.12.25 21:31]
+[ Foto ]
+
+Lilia, [2026.12.25 21:31]
+[ Foto ]
+
+Rui Santos, [2026.12.25 21:31]
+[ Foto ]
+
+Rui Santos, [2026.12.25 21:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3bd8b387eb3b8b2c82bfbb11ebafbd5865680c1ed41c705940d5da9dcdf6180d.png)
+[Contexto 2](../../assets/originals/37c7ba7822f14f8b9404b7addc19beda607f31c07cd9522712cfae2a4a521230.png)
+[Contexto 3](../../assets/originals/a8252cc1fe19ce934e4e29b2fe0a9225d8905d3980c1dafba33c379bbaf03a9e.png)
+[Contexto 4](../../assets/originals/c3c6fc62cfb7172d9ab2a51d5c9a91a11d93b82121121408d920816ec7ad8d7b.png)
+[Contexto 5](../../assets/originals/819b6bd0ae4a99b7024feb8a57a17f1c9f1e0b2bb6af4897d707ceab07ee6409.png)
+[Contexto 6](../../assets/originals/5fc2b4a4049b57928a80e5974dcc5bec8de730e322ddb8a563a4a007c89c6a9d.png)
+[Contexto 7](../../assets/originals/50f44ca48ab588b7660605428f11a59c8745c4e538081a341db6e8ba5782df36.png)
+[Contexto 8](../../assets/originals/349af9d90d02604224aafc2e321f0f7a92d8784576c9e1c4c689aa68c7a2d9e9.png)
+
