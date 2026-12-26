@@ -5669,3 +5669,278 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eb80d3301cd95ae3d4b23d8d6d9900c257e2cc3175855fa0ee0a50e07add5d10.png)
 [Contexto 8](../../assets/originals/ce8fde3eb0ff1aba56d5b7ca05a8f8c4db29a6816c533eefc1e3d33f7bd4d587.png)
 
+## Bloco 86
+
+[Imagem de contexto](../../assets/originals/1d258ef42e52c45d3d527574cef0a97a88c8550524ad6a48da5fdba2fc2031d8.png)
+
+```text
+Felipe TIMI 🇧🇷, [2026.12.25 13:09]
+o 2
+
+Fabíola Mourão, [2026.12.25 13:09]
+Bom
+
+nuñez, [2026.12.25 13:09]
+sim
+
+Marianne Leal, [2026.12.25 13:09]
+E quem já comprou o pacote de boas-vindas e não consegue mais comprar?
+
+Joana Figueira, [2026.12.25 13:09]
+o 1
+
+ingred, [2026.12.25 13:09]
+Sim
+
+kawã, [2026.12.25 13:09]
+compra 50%
+
+Hamilton Gomes, [2026.12.25 13:09]
+2
+
+Fénix Infinity, [2026.12.25 13:09]
+sim
+
+Galyna, [2026.12.25 13:09]
+2 anos
+
+Daisy, [2026.12.25 13:09]
+2 anos gratuitamente
+
+Mily, [2026.12.25 13:09]
+Óptimo
+
+Guilherme, [2026.12.25 13:09]
+compra com 50%
+
+ANGELINA GOMEZ, [2026.12.25 13:09]
+👍
+
+Omar, [2026.12.25 13:09]
+Muito bom
+
+Marcia, [2026.12.25 13:09]
+todos
+
+Claudia Carvalho, [2026.12.25 13:09]
+Não
+
+simone, [2026.12.25 13:09]
+sim
+
+figueira, [2026.12.25 13:09]
+qualquer um sao bons tem as suas vantagens
+
+Agnalda, [2026.12.25 13:09]
+ótimo
+
+Zuleica, [2026.12.25 13:09]
+muito bom
+
+nando, [2026.12.25 13:09]
+1 seria útil
+
+Carlos, [2026.12.25 13:09]
+não
+
+Paula Marques, [2026.12.25 13:09]
+a validade começa na data em que se recebe ou na data da compra ?
+
+Estevam, [2026.12.25 13:09]
+Sim, maravilhoso
+
+TIMI, [2026.12.25 13:09]
+[ Foto ]
+
+TIMI, [2026.12.25 13:09]
+TIMI MALL — pacote de boas-vindas para novos membros por tempo limitado
+
+Desta vez há apenas 1200 vagas.
+
+Todos os dias, das 12h00 às 13h00
+e das 20h00 às 21h00,
+abre-se a compra relâmpago, com 100 vagas de cada vez.
+
+TIMI, [2026.12.25 13:10]
+Embora o nosso período de compra relâmpago seja de 1 hora, há ainda muitos parceiros a participar, por isso, na maioria das vezes, a compra termina em apenas 15 a 20 minutos.
+
+TIMI, [2026.12.25 13:10]
+Por isso, para conseguirem obter este benefício, devem contactar o vosso referenciador ou o assistente de gestão da loja do vosso gestor, para que vos ajudem a preparar antecipadamente fundos suficientes e evitar perder o momento da compra relâmpago.
+
+TIMI, [2026.12.25 13:10]
+O produto promocional de caramelo de leite desta vez tem o valor de 100 USDT. Ao fim de 5 dias, poderá levantar o capital de 100 USDT + 40 USDT de rendimento, num total de 140 USDT.
+
+TIMI, [2026.12.25 13:10]
+Após concluir a compra, pode contactar o seu gestor, que o ajudará a registar o seu nome para lhe enviar o cartão VIP e ajudá-lo a usufruir dos 3 grandes privilégios.
+
+TIMI, [2026.12.25 13:10]
+Gostaria de saber: entre os parceiros que participaram na interação hoje, quantos já compraram o pacote de boas-vindas no valor de 100 USDT? No final do ciclo, já receberam o capital + o rendimento?
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ce8fde3eb0ff1aba56d5b7ca05a8f8c4db29a6816c533eefc1e3d33f7bd4d587.png)
+[Contexto 2](../../assets/originals/c84b6038a06e59f0459d3c1b6a5394fb822fab13500b1d14d59a76a1bdda6726.png)
+[Contexto 3](../../assets/originals/dd587d7d4d1b4f9873133039681416b4398bd46320f6941a3c7a60b771449849.png)
+[Contexto 4](../../assets/originals/63ad74bd544ff333209ffd32e956c46074955abccd071e37ffc9ecfd58d5d14f.png)
+[Contexto 5](../../assets/originals/da13d700232a488fab0559b75b66bfeca1705574854ccd0a9217e88dde5e701d.png)
+[Contexto 6](../../assets/originals/5bd19c2b1d3fa04407e3643f794df19f8578aec3f5e05f73ff21c9aebeb04505.png)
+[Contexto 7](../../assets/originals/c065b10b75e9741e085aef542d2efec01a202b5259f48cc5c26dfc780b84c054.png)
+[Contexto 8](../../assets/originals/1d258ef42e52c45d3d527574cef0a97a88c8550524ad6a48da5fdba2fc2031d8.png)
+
+## Bloco 87
+
+[Imagem de contexto](../../assets/originals/df5f313e04c96da4f3dd0f948f68a8488a6f5efa3cdcf45844fc5a3738bc4aa4.png)
+
+```text
+Carlos, [2026.12.25 13:08]
+sim
+
+Lucas, [2026.12.25 13:08]
+muitooo
+
+Claudia Carvalho, [2026.12.25 13:08]
+Andar 2 anos gratuitamente
+
+Thailla, [2026.12.25 13:08]
+Sim
+
+Mily, [2026.12.25 13:09]
+Sim
+
+Santos, [2026.12.25 13:09]
+Sim
+
+Camila, [2026.12.25 13:09]
+Sim
+
+Diane, [2026.12.25 13:09]
+Sim
+
+ANELIZA RODRIGUES, [2026.12.25 13:09]
+Privilégio 1
+
+Almeida, [2026.12.25 13:09]
+concerteza
+
+leandro, [2026.12.25 13:09]
+sim
+
+Rafaela Gonçalves, [2026.12.25 13:09]
+sim
+
+Claudia Carvalho, [2026.12.25 13:09]
+Mas os dois são óptimos
+
+Francisco, [2026.12.25 13:09]
+sim
+
+Isaías Jose, [2026.12.25 13:09]
+sim
+
+Duda, [2026.12.25 13:09]
+sim
+
+E Neto, [2026.12.25 13:09]
+sim
+
+Célia, [2026.12.25 13:09]
+sim
+
+Joelma, [2026.12.25 13:09]
+Sim
+
+Azorianguy, [2026.12.25 13:09]
+bom
+
+ismael, [2026.12.25 13:09]
+sim
+
+Amandinha, [2026.12.25 13:09]
+sim
+
+Alessandra Pereira, [2026.12.25 13:09]
+sim
+
+Levi, [2026.12.25 13:09]
+sim
+
+Vady, [2026.12.25 13:09]
+Excelente
+
+CordeiroElizeu, [2026.12.25 13:09]
+sim
+
+Jadhy, [2026.12.25 13:09]
+compra com 50%
+
+Hugo Costa, [2026.12.25 13:09]
+sim
+
+Junior, [2026.12.25 13:09]
+sim
+
+Anabela Pires, [2026.12.25 13:09]
+sim
+
+Tiago, [2026.12.25 13:09]
+sim
+
+Max, [2026.12.25 13:09]
+Com certeza
+
+Dario vicente, [2026.12.25 13:09]
+Sim
+
+Gustavo Gomes, [2026.12.25 13:09]
+sim
+
+beto, [2026.12.25 13:09]
+Sim
+
+Larisa, [2026.12.25 13:09]
+sim
+
+Felipe TIMI 🇧🇷, [2026.12.25 13:09]
+o 2
+
+Fabíola Mourão, [2026.12.25 13:09]
+Bom
+
+nuñez, [2026.12.25 13:09]
+sim
+
+Marianne Leal, [2026.12.25 13:09]
+E quem já comprou o pacote de boas-vindas e não consegue mais comprar?
+
+Joana Figueira, [2026.12.25 13:09]
+o 1
+
+ingred, [2026.12.25 13:09]
+Sim
+
+kawã, [2026.12.25 13:09]
+compra 50%
+
+Hamilton Gomes, [2026.12.25 13:09]
+2
+
+Fénix Infinity, [2026.12.25 13:09]
+sim
+
+Galyna, [2026.12.25 13:09]
+2 anos
+
+Daisy, [2026.12.25 13:09]
+2 anos gratuitamente
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1d258ef42e52c45d3d527574cef0a97a88c8550524ad6a48da5fdba2fc2031d8.png)
+[Contexto 2](../../assets/originals/ffc228367d698068a8784bdd4f310ba630a922c330cb4339bed71d4ed94efe56.png)
+[Contexto 3](../../assets/originals/462c5325d06a3667a766927bd00cfbe6963ee6312f9553760f834ba840e9164e.png)
+[Contexto 4](../../assets/originals/12ecd00156428f905e3ee938d0bc7b36a02f609ea0ba939a698678b053aa6ffe.png)
+[Contexto 5](../../assets/originals/4af3075f7fbd0f4ece0de211fc2ac780b270e636d865086c2a9e9d9d9b78794a.png)
+[Contexto 6](../../assets/originals/cc595135b309dfca047d7810ad54e8d2fa7d7d46490e3dbb81fec44bdc5d74c9.png)
+[Contexto 7](../../assets/originals/f527b9672aed5c2208fe52a73324453c1c7fba7fe4c93b127ffd284687329cc8.png)
+[Contexto 8](../../assets/originals/df5f313e04c96da4f3dd0f948f68a8488a6f5efa3cdcf45844fc5a3738bc4aa4.png)
+
