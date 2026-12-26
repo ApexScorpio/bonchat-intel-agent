@@ -2374,3 +2374,153 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/11baf0afb36450c1394d3c16e267e40afb6c3c5d063c47c6ccdf5e00ac096345.png)
 [Contexto 8](../../assets/originals/23a0ecf10dcf3c4cf8d881d60e97e54495fb88f3da459092a2bdda921a3da753.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/bb118ba547a7a21652b7d28249bd37ab0951f0b1adcbb7ebc44efc07381eb470.png)
+
+```text
+CordeiroElizeu, [2026.12.25 21:20]
+[ Foto ]
+
+CordeiroElizeu, [2026.12.25 21:20]
+[ Foto ]
+
+Agnalda, [2026.12.25 21:20]
+Feliz Natal a todos 🎄
+
+wesley wallas silva, [2026.12.25 21:20]
+Boas festas
+
+Boy on Fleek, [2026.12.25 21:20]
+[ Foto ]
+
+Rodrigo Carvalho, [2026.12.25 21:20]
+[ Foto ]
+
+lauri, [2026.12.25 21:20]
+Feliz natal TIMI
+
+Nilza Batista, [2026.12.25 21:20]
+obrigada boas festas
+
+Theodore, [2026.12.25 21:20]
+[ Foto ]
+
+Ilto, [2026.12.25 21:20]
+Boas festas aos todos parceiros da TIMI
+
+Luciana Monteiro, [2026.12.25 21:20]
+boas festas
+
+CordeiroElizeu, [2026.12.25 21:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/69b9fd87dcd30989449779bd94db283d5f34427cacf47fc015951c6751bcc69e.png)
+[Contexto 2](../../assets/originals/1325fde46c19ce85015386a5a2f4c03fe367e7ca57fc5eaf33afc35e17ebc4de.png)
+[Contexto 3](../../assets/originals/39b2c9f6b9c89050a2681dbfec998faa7510822cf40f0b411079dfe90dfe45ba.png)
+[Contexto 4](../../assets/originals/7bbf40619a322847dba255f0a8e4762be5d9835d62f4315bb6bfc95d1e15348a.png)
+[Contexto 5](../../assets/originals/4fca8d1f9a3eb514fd6f55ae85599bfa622545e4439ff4bccc448b7b083645d8.png)
+[Contexto 6](../../assets/originals/098939702e68b9f7f1d4b05b7d424d2a2948c4d9aacd368ac3ef0e288af364b2.png)
+[Contexto 7](../../assets/originals/b4863629bfa381d7915f31078fb1ccd73f9b0837b2d7297ad6e67fa85b25c541.png)
+[Contexto 8](../../assets/originals/bb118ba547a7a21652b7d28249bd37ab0951f0b1adcbb7ebc44efc07381eb470.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/e51cbbd1c4170c5b1f0e11eef75d5485aadabc9958068b714d87242af52c84e1.png)
+
+```text
+Richar, [2026.12.25 21:19]
+[ Foto ]
+
+Taylor, [2026.12.25 21:19]
+Formar minha equipe para alcançar os objetivos
+
+YARA VARELA, [2026.12.25 21:19]
+Feliz Natal
+
+Issac Velozo, [2026.12.25 21:19]
+Obrigado Theodore Feliz Natal
+
+Armando, [2026.12.25 21:19]
+[ Foto ]
+
+Valter, [2026.12.25 21:19]
+Feliz Natal
+
+Rui Santos, [2026.12.25 21:19]
+boas festas
+
+costa, [2026.12.25 21:19]
+Obrigado
+
+alan, [2026.12.25 21:19]
+feliz natal a todos parceiros
+
+Irailde, [2026.12.25 21:19]
+Obrigada Theodore e Um Bom Natal.
+
+Max, [2026.12.25 21:20]
+aumentar e desenvolver equipa
+
+Jane Marques, [2026.12.25 21:20]
+Boas festas a todos
+
+Sandra sousa, [2026.12.25 21:20]
+feliz natal a todos
+
+Taylor, [2026.12.25 21:20]
+Feliz natal a todos
+
+maria galopim, [2026.12.25 21:20]
+obrigado theodore boas festas
+
+Salomé, [2026.12.25 21:20]
+😁😁🙏🥰
+
+Ferreira, [2026.12.25 21:20]
+Hoje ofereci 5 presentes aos meus vizinhos e convidei 2 vizinhos a registarem-se na TIMI e a participarem na experiência de três dias do T4.
+
+silvia marcelino, [2026.12.25 21:20]
+Feliz Natal para todos
+
+Manel, [2026.12.25 21:20]
+Obrigado Theodore 
+Bom Natal
+
+Albertino Costa, [2026.12.25 21:20]
+Obrigado Theodore e boas festas
+
+Liliana, [2026.12.25 21:20]
+Feliz Natal a todos 🎄
+
+alessandra, [2026.12.25 21:20]
+🙏🏻👏🏻👏🏻😊
+
+Emília, [2026.12.25 21:20]
+Boas festas
+
+nicollas, [2026.12.25 21:20]
+Feliz natal pra todos
+
+Irailde, [2026.12.25 21:20]
+Boas fedtas a todos os parceiros.
+
+CordeiroElizeu, [2026.12.25 21:20]
+[ Foto ]
+
+CordeiroElizeu, [2026.12.25 21:20]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb118ba547a7a21652b7d28249bd37ab0951f0b1adcbb7ebc44efc07381eb470.png)
+[Contexto 2](../../assets/originals/937eb1c46576181140b3831e18fe94ba3de742e18219b863f3adc67a733c96e0.png)
+[Contexto 3](../../assets/originals/7d421f20e2fe3eb3e2790e558b81fedc8d327e47c7ffbb2c85ae8bda0bdc0d52.png)
+[Contexto 4](../../assets/originals/d85c109b86c4d265e4d1831dde24a1047417fd408e237c4575f141fc0e036e78.png)
+[Contexto 5](../../assets/originals/0133b54669e68ae7cbfd8049341b96666de4d64b60344d3f0a0e188034a2ce93.png)
+[Contexto 6](../../assets/originals/4f928413ca87b3456e706366edde5e4813b9812dc32b5f0398f3489914206581.png)
+[Contexto 7](../../assets/originals/cee1099f6696c2171b62035d7a10fd99ed2417896e51cb773580a9c113f6698a.png)
+[Contexto 8](../../assets/originals/e51cbbd1c4170c5b1f0e11eef75d5485aadabc9958068b714d87242af52c84e1.png)
+
