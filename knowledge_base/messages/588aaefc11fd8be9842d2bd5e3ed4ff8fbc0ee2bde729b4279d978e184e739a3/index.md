@@ -7307,3 +7307,90 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/2dd86df303eda5e5a751db29740537f98f6329b30b52f6f4dabdfff1d426438c.png)
 [Contexto 9](../../assets/originals/89c3af10458047b36aa52080860ded07e0fc5a6d7ee58c17692c7d59cd6a3383.png)
 
+## Bloco 138
+
+[Imagem de contexto](../../assets/originals/0eec9b6a40bc59ae5bc84bcfe918d2f3653e649789be403e7eaa0481d29c0d66.png)
+
+```text
+Gustavo henrique, [2026.12.25 11:51]
+[ Foto ]
+
+Gustavo henrique, [2026.12.25 11:51]
+[ Foto ]
+
+Eva Horta, [2026.12.25 11:53]
+[ Foto ]
+
+Eva Horta, [2026.12.25 11:53]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 11:56]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 11:56]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 5 minutos para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 12:00 às 13:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 9:00 às 10:00
+
+⚠️⚠️⚠️Vagas para a compra: 100  
+
+📌 Por favor, preparem-se com antecedência. Podem contactar o vosso convidante ou o assistente do gestor da loja para depositar antecipadamente fundos suficientes na conta da TIMI Mall e participar pontualmente na compra, não deixem escapar esta oportunidade! 🚀
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/89c3af10458047b36aa52080860ded07e0fc5a6d7ee58c17692c7d59cd6a3383.png)
+[Contexto 2](../../assets/originals/69aa50c93203a43f642211438b09fabd5becf5dedd21ff4f7157e55e1779707f.png)
+[Contexto 3](../../assets/originals/21b283b66dfdc8d33fdf05b209b106d9db0016e576346984da19ee1bdc168766.png)
+[Contexto 4](../../assets/originals/d20d66311442610c74faed20f5552f792947bd3f27e547c20b108fc846b0e56e.png)
+[Contexto 5](../../assets/originals/61f8a4f220910fe1c406b196a30cee57f11c8f9d863ceb8661c76ff93bb63fce.png)
+[Contexto 6](../../assets/originals/5bc146f2e5290ecc1fcd56f46ef080a513558cd962cb38b8a8123ecb0e228b04.png)
+[Contexto 7](../../assets/originals/d634a585a0ef180a942ce66dee71a34c73eb5c9466367df6caf4f89395d54b0b.png)
+[Contexto 8](../../assets/originals/0eec9b6a40bc59ae5bc84bcfe918d2f3653e649789be403e7eaa0481d29c0d66.png)
+
+## Bloco 139
+
+[Imagem de contexto](../../assets/originals/3db1f39d788b6d85032e7f8129960119664159d2f39d0c19921a745b18db1450.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.25 11:51]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 11:51]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+Gustavo henrique, [2026.12.25 11:51]
+[ Foto ]
+
+Gustavo henrique, [2026.12.25 11:51]
+[ Foto ]
+
+Gustavo henrique, [2026.12.25 11:51]
+[ Foto ]
+
+Eva Horta, [2026.12.25 11:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0eec9b6a40bc59ae5bc84bcfe918d2f3653e649789be403e7eaa0481d29c0d66.png)
+[Contexto 2](../../assets/originals/c809f3276c85b35d3fa7c4bcc6cdb808441afdf79c2e016cf4c37ff58e2b339b.png)
+[Contexto 3](../../assets/originals/70a539c3b111c5cc505894f4ea079f1ca8fe5ecbfc472cbc842e8bd170ac2618.png)
+[Contexto 4](../../assets/originals/6e6be4e377892187dadb32d6c0c71d70cb3f7d7786f0fcbfffbcbf632acf1686.png)
+[Contexto 5](../../assets/originals/42ff7798c865097d70473ef55d9129831d1c9186a5ae4d836e46ff02777c75b0.png)
+[Contexto 6](../../assets/originals/c042f4db5ebdd73f52a9ab529934a5fbb3de63ace50123bf4f10ddc85c9e2a96.png)
+[Contexto 7](../../assets/originals/dfc66808cc16c14c9157f064a36b2bfaa2d48870b9a248f05384857f76eb4539.png)
+[Contexto 8](../../assets/originals/3db1f39d788b6d85032e7f8129960119664159d2f39d0c19921a745b18db1450.png)
+
