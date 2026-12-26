@@ -4723,3 +4723,92 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c1da2816854c8a7326260ede0e5c7b8d1b63c2a47c50176507c5f017b5ca3459.png)
 [Contexto 8](../../assets/originals/949311ac369d622d2a20b5396b7b307658ac640eb6290c740f86ae4b121ed1e7.png)
 
+## Bloco 78
+
+[Imagem de contexto](../../assets/originals/afbbb81ae2a8caf320086f44afc8ba528c6fbd82e65b39450438818bc912da5f.png)
+
+```text
+Josephine Finney, [2026.12.25 18:42]
+[ Foto ]
+
+Josephine Finney, [2026.12.25 18:42]
+[ Foto ]
+
+Josephine Finney, [2026.12.25 18:42]
+[ Foto ]
+
+Costa, [2026.12.25 18:43]
+[ Foto ]
+
+Costa, [2026.12.25 18:43]
+Obrigado Theodore pelo reembolso das prendas 😊
+
+TIMI, [2026.12.25 18:43]
+[ Foto ]
+
+TIMI, [2026.12.25 18:43]
+🌹 Cada parceiro é um membro da equipa que merece ser valorizado.
+
+🎅 Nesta época festiva cheia de bênçãos, esperamos que todos contactem ativamente o gestor e solicitem os custos do presente de Natal, para oferecer aos amigos um presente caloroso.
+
+❤️ Vamos criar juntos um ambiente de equipa em que todos se preocupam uns com os outros e se apoiam mutuamente!
+
+Vicente, [2026.12.25 18:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f44b0c4e87459d66c4cac5948ce8e12bcd761aa79f3d36c4f41c62470adb663a.png)
+[Contexto 2](../../assets/originals/fb1578090b83b61912f4a4ef35b8a96572fe356c4176e4f97a2c46cf46fa9c46.png)
+[Contexto 3](../../assets/originals/ed10743059dff44e7368baa98bfc6af25d5a12e0d8e11cb0029c3e4cd186b4e1.png)
+[Contexto 4](../../assets/originals/8029339c167632b2e6b49ef45f825c682ad0e1d0f198724c23f4ee136f82febf.png)
+[Contexto 5](../../assets/originals/3fb4d71b58378eb39c3a8bac1b82da37383f754d7d5c3c5eb2377eeab39999c5.png)
+[Contexto 6](../../assets/originals/e54e0dd6f5d90e4398dcb21bd40d715cbfdc0a42883235e8f5eac74edb04d540.png)
+[Contexto 7](../../assets/originals/84ec6850e9a6b7c08750faafe389463ab59e5cefc312a7bd32be083c797d3ad2.png)
+[Contexto 8](../../assets/originals/a130cabb296744b9f61ba97ad942108d6ae7e515f256ca9a43246d7e4c468c2c.png)
+[Contexto 9](../../assets/originals/afbbb81ae2a8caf320086f44afc8ba528c6fbd82e65b39450438818bc912da5f.png)
+
+## Bloco 79
+
+[Imagem de contexto](../../assets/originals/d9526f6f639a32dd3ffeeb656495169ac052d4f04f8c91c3b3f3d66c79329851.png)
+
+```text
+Josephine Finney, [2026.12.25 18:42]
+[ Foto ]
+
+Inácio, [2026.12.25 18:42]
+Sou o Inácio e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 50 USDT, 30 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 775 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Josephine Finney, [2026.12.25 18:42]
+[ Foto ]
+
+Josephine Finney, [2026.12.25 18:42]
+[ Foto ]
+
+Josephine Finney, [2026.12.25 18:42]
+[ Foto ]
+
+Josephine Finney, [2026.12.25 18:42]
+[ Foto ]
+
+Josephine Finney, [2026.12.25 18:42]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/afbbb81ae2a8caf320086f44afc8ba528c6fbd82e65b39450438818bc912da5f.png)
+[Contexto 2](../../assets/originals/2e4edfb4f91d46461cd5c0b04483a86ab0e0568b8517d69f8919a0df3bf2542d.png)
+[Contexto 3](../../assets/originals/4b030e5673b506ff66c9ede0f23362ea97f17949cb92874a847182887d618919.png)
+[Contexto 4](../../assets/originals/68b2d42035e21bc26a8dbdf258c29deb2865946dca6ecff244b975c2a5496817.png)
+[Contexto 5](../../assets/originals/af8dbb265802bd0325eb4d8d6b7a2b3bd0da1b0e10a739452b552947fef32270.png)
+[Contexto 6](../../assets/originals/53f7fb7d7f0f521361893678f94353646f04e60b69d7fcda95229f39c338ca08.png)
+[Contexto 7](../../assets/originals/9de2d5e2054bbd63d149b96c14145ef25f0d643dcc7bbe08a7ecafa63e81ea45.png)
+[Contexto 8](../../assets/originals/d9526f6f639a32dd3ffeeb656495169ac052d4f04f8c91c3b3f3d66c79329851.png)
+
