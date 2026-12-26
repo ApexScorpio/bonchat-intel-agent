@@ -1032,3 +1032,306 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f2bff51a9b90f0dcd488f385987bc73860e9d505f3bce328f9b7e5d94948e914.png)
 [Contexto 8](../../assets/originals/c7a89d3360aef40a41ca2cea88c220de4276ed569b8d476bdac7ea678ebc1871.png)
 
+## Bloco 18
+
+[Imagem de contexto](../../assets/originals/2c08b6a026cf9e19389fe5a27c711635205654a284664019add4f9dc88f80974.png)
+
+```text
+Tamang, [2026.12.25 16:14]
+Ok
+
+Rita, [2026.12.25 16:14]
+ok
+
+Diane, [2026.12.25 16:14]
+Ok
+
+Tamang, [2026.12.25 16:14]
+Ok
+
+isac dantas, [2026.12.25 16:14]
+ok
+
+simone, [2026.12.25 16:14]
+ok
+
+Paula Marques, [2026.12.25 16:15]
+certo
+
+silva, [2026.12.25 16:15]
+ok
+
+nunes, [2026.12.25 16:15]
+Ok
+
+jucilene, [2026.12.25 16:15]
+ok
+
+Paulinha, [2026.12.25 16:15]
+ok
+
+Genuino, [2026.12.25 16:15]
+ok
+
+John ferreira, [2026.12.25 16:15]
+Ok
+
+leandro, [2026.12.25 16:15]
+ok
+
+LUZ, [2026.12.25 16:15]
+ok
+
+Susana, [2026.12.25 16:15]
+ok
+
+Bertha Perez Machiz, [2026.12.25 16:15]
+ok
+
+Joelma, [2026.12.25 16:15]
+ok
+
+Romy, [2026.12.25 16:15]
+iPhone 18
+
+Karen, [2026.12.25 16:15]
+ok
+
+Casto, [2026.12.25 16:15]
+ok
+
+Sam, [2026.12.25 16:15]
+Sim
+
+lorena, [2026.12.25 16:15]
+ok
+
+herrera, [2026.12.25 16:15]
+ok
+
+Macedo, [2026.12.25 16:15]
+Ok
+
+Paquete, [2026.12.25 16:15]
+ok
+
+Pedro Tiago, [2026.12.25 16:15]
+certo
+
+Dudinha, [2026.12.25 16:15]
+ok
+
+Ray, [2026.12.25 16:15]
+ok
+
+Jefferson Neto, [2026.12.25 16:15]
+ok
+
+Tamang, [2026.12.25 16:15]
+Ok
+
+SantAnna, [2026.12.25 16:15]
+ok
+
+Mayeuris, [2026.12.25 16:15]
+ok
+
+Rogerio, [2026.12.25 16:15]
+ok
+
+Isaías Jose, [2026.12.25 16:15]
+ok
+
+Lavres, [2026.12.25 16:15]
+ok
+
+Marconi de oliveira, [2026.12.25 16:15]
+ok
+
+Ana Clara, [2026.12.25 16:15]
+ok
+
+Felipe TIMI 🇧🇷, [2026.12.25 16:15]
+blz
+
+Faber, [2026.12.25 16:15]
+Ok
+
+Jessica, [2026.12.25 16:15]
+Ok
+
+Luciana, [2026.12.25 16:15]
+Ok
+
+Niacol, [2026.12.25 16:15]
+👌🏾
+
+Daniela, [2026.12.25 16:15]
+Ok
+
+TIMI, [2026.12.25 16:15]
+Número da sorte de hoje:  210036 
+
+Número da sorte especial de hoje: xx.28=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c7a89d3360aef40a41ca2cea88c220de4276ed569b8d476bdac7ea678ebc1871.png)
+[Contexto 2](../../assets/originals/371f384999d7e8785eb305b18fb6bdee5d78cb4e1a0f80d1af04f0c2bdb9d394.png)
+[Contexto 3](../../assets/originals/0f98ae297b1976ac0d3bb4d0ca4135636400f2ce9d2e108bc05189ba08869dc8.png)
+[Contexto 4](../../assets/originals/bcba0f62b9b3295c59e0db4a1a0b0596e0e5bc7bd2fbf7a6773670229bb16add.png)
+[Contexto 5](../../assets/originals/247e084499ccfa471ae13806748eccc5e1359829d6ed61e83609e0dfa7bb247f.png)
+[Contexto 6](../../assets/originals/e351fe277220231ca7f5d7c1a0f52886f9f383871b4797f4de8388ba3b7fd87f.png)
+[Contexto 7](../../assets/originals/c10991436b705c52beb4f8f6b37cc7ad2e808d43f28eabe5519b3e44bd358eca.png)
+[Contexto 8](../../assets/originals/2c08b6a026cf9e19389fe5a27c711635205654a284664019add4f9dc88f80974.png)
+
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/8a3ee244fede4be45217d1142597198a322774c2d1a186927ae3f2d1defd7493.png)
+
+```text
+figueira, [2026.12.25 16:14]
+[ Foto ]
+
+Lisa, [2026.12.25 16:14]
+Ok
+
+Marcelino, [2026.12.25 16:14]
+ok
+
+Silva, [2026.12.25 16:14]
+ok
+
+Nascimento, [2026.12.25 16:14]
+ok
+
+Karyn, [2026.12.25 16:14]
+ok
+
+Sara Santos, [2026.12.25 16:14]
+Ok
+
+Shina, [2026.12.25 16:14]
+ok
+
+lauri, [2026.12.25 16:14]
+ok
+
+Carlos Fonseca, [2026.12.25 16:14]
+ok
+
+Tamang, [2026.12.25 16:14]
+Ok
+
+Davi, [2026.12.25 16:14]
+ok
+
+Hernani, [2026.12.25 16:14]
+ok
+
+Duda, [2026.12.25 16:14]
+está bem
+
+Ana Cunha, [2026.12.25 16:14]
+ok
+
+nuñez, [2026.12.25 16:14]
+ok
+
+Manuel 👑, [2026.12.25 16:14]
+ok
+
+Alexandra Joaquim, [2026.12.25 16:14]
+Ok
+
+Andreia Baron, [2026.12.25 16:14]
+Ok
+
+JosFer, [2026.12.25 16:14]
+ok
+
+Frank, [2026.12.25 16:14]
+show
+
+ira, [2026.12.25 16:14]
+ok
+
+Reg, [2026.12.25 16:14]
+ok
+
+Jefferson, [2026.12.25 16:14]
+ok. grato
+
+marcia, [2026.12.25 16:14]
+ok
+
+Junior, [2026.12.25 16:14]
+pode contar comigo
+
+Azorianguy, [2026.12.25 16:14]
+bom
+
+Bete, [2026.12.25 16:14]
+ok
+
+Tamang, [2026.12.25 16:14]
+Ok
+
+Elisabete Fernanda, [2026.12.25 16:14]
+ok
+
+joão miguel, [2026.12.25 16:14]
+ok.
+
+Scila, [2026.12.25 16:14]
+Certo
+
+Santiago, [2026.12.25 16:14]
+ok
+
+Tamang, [2026.12.25 16:14]
+Ok
+
+Rita, [2026.12.25 16:14]
+ok
+
+Diane, [2026.12.25 16:14]
+Ok
+
+Tamang, [2026.12.25 16:14]
+Ok
+
+isac dantas, [2026.12.25 16:14]
+ok
+
+simone, [2026.12.25 16:14]
+ok
+
+Paula Marques, [2026.12.25 16:15]
+certo
+
+silva, [2026.12.25 16:15]
+ok
+
+nunes, [2026.12.25 16:15]
+Ok
+
+jucilene, [2026.12.25 16:15]
+ok
+
+Paulinha, [2026.12.25 16:15]
+ok
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/56a13690e2c48d1dabdd361302b84bcda07536d681083a5a82d720fd0da17d0e.png)
+[Contexto 2](../../assets/originals/19aec1f6aa651f5ebe9945e881bb76649187fbb5cea4b5d2ddce8c2218e621ed.png)
+[Contexto 3](../../assets/originals/d7d97d609815d1d87f1aa2f302f3f845e8d9398c573a0a630c027bdf7869bfc5.png)
+[Contexto 4](../../assets/originals/b1d86bfef0734e30fe87745c599db11d501c3a1abb67905a3f830fb2fd4f606d.png)
+[Contexto 5](../../assets/originals/8e10a96c3db82722efb2c57eac40cee78eb4e285c2a05e3049d5531dfa6d4de7.png)
+[Contexto 6](../../assets/originals/202c8b5eb764794df39104ac79646be31d6aa55838ab044b34e74e8f5583a555.png)
+[Contexto 7](../../assets/originals/096ba08a8013d42668881ee439d18de9eaedd91a306f9b6900d189bd9626f84b.png)
+[Contexto 8](../../assets/originals/8a3ee244fede4be45217d1142597198a322774c2d1a186927ae3f2d1defd7493.png)
+
