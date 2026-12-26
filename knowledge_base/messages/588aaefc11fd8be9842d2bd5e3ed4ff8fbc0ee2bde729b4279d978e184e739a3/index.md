@@ -1867,3 +1867,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/43ce937182a94f17ac9d8c8ccb7b37795ca7e3b56075972fbd7b2082dd42cf64.png)
 [Contexto 8](../../assets/originals/82337406f34f7551a2ae2402fd44dd9b87763270b0a9d30d35589b4d72a0df5b.png)
 
+## Bloco 32
+
+[Imagem de contexto](../../assets/originals/970bf071b6f5df4003d686514549e42b62679c0a23ac4ca864f654fbe57bf793.png)
+
+```text
+Daisy, [2026.12.25 21:24]
+1,05
+
+Selma Flor., [2026.12.25 21:24]
+[ Foto ]
+
+MGouveia, [2026.12.25 21:24]
+Obrigado
+
+Dario vicente, [2026.12.25 21:24]
+0.84
+
+wesley wallas silva, [2026.12.25 21:24]
+0.06
+
+Daisy, [2026.12.25 21:24]
+Obrigada
+
+alan, [2026.12.25 21:24]
+0.3
+
+Tatiane, [2026.12.25 21:24]
+0,07
+
+Rodrigo Carvalho, [2026.12.25 21:25]
+Esgotado
+
+PLK2, [2026.12.25 21:25]
+esgotado
+
+diego, [2026.12.25 21:25]
+0.7
+
+Mélanie, [2026.12.25 21:25]
+0.80
+
+Sílvia Diogo, [2026.12.25 21:25]
+0,28
+
+alessandra, [2026.12.25 21:25]
+0.18
+
+André, [2026.12.25 21:25]
+1.05
+
+Joel ferros, [2026.12.25 21:25]
+[ Foto ]
+
+Rick, [2026.12.25 21:25]
+1.22
+
+Marcia Souza, [2026.12.25 21:25]
+0.46
+
+TIMI 326 Afvrech consultoria Tributaria , contabilidade IRS internacionalização de Empresas, [2026.12.25 21:25]
+0.55
+
+MORETTO, [2026.12.25 21:25]
+Valeu Theodore!
+
+joao pedro, [2026.12.25 21:25]
+[ Foto ]
+
+Andrea Bispo, [2026.12.25 21:25]
+0.39 🤣🙏
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/021567e7bf65467687292f419e9069d0e18e42312762cd3d89b048600c1efb03.png)
+[Contexto 2](../../assets/originals/bd6ab2dd875675a173cb2366cf42673830c94debd8a97e974b8c10ae44e05f6f.png)
+[Contexto 3](../../assets/originals/33c85deedb9866e52fb741fd812a606074f3a765911e44dc00955ca7cb7cc132.png)
+[Contexto 4](../../assets/originals/598d0ee7e4b91e6a7cf79f7cba64914cc07c3fa65941203eb67ba339ae48f291.png)
+[Contexto 5](../../assets/originals/7480908ee06e140994f2ca35218d3d230322b939b60da6077aa16db5200ec11f.png)
+[Contexto 6](../../assets/originals/bfb57f7f9c55b9d770c302c3ba660c62ae0a021aa6113be867f7187ea5926da7.png)
+[Contexto 7](../../assets/originals/d56238a383d9e67993dd8cd20f9c3ced4e1ab2f64f57902bfccb011457f64152.png)
+[Contexto 8](../../assets/originals/970bf071b6f5df4003d686514549e42b62679c0a23ac4ca864f654fbe57bf793.png)
+
+## Bloco 33
+
+[Imagem de contexto](../../assets/originals/71e3d782281e7791de29d5d4c3816c4212c5830c45abebbfe06bedaa589fcc3a.png)
+
+```text
+Cremilde, [2026.12.25 21:22]
+boas festas Theodore boa noite
+
+Ligia, [2026.12.25 21:22]
+Feliz natal 🙏🙏
+
+Josiana, [2026.12.25 21:22]
+boa noite
+
+CordeiroElizeu, [2026.12.25 21:22]
+[ Arquivo : PHOTO-2026-12-25-18-21-43.jpg ]
+
+Andreia, [2026.12.25 21:22]
+[ Foto ]
+
+Duarte, [2026.12.25 21:22]
+Ao fim de 3 dias, vou ajudar o meu amigo a completar a diferença para se juntar à minha equipa.
+
+Fernando, [2026.12.25 21:22]
+Amanhã temos almoço com distribuição de panetones aos parceiros presentes.
+
+Theodore, [2026.12.25 21:23]
+Hoje muitos parceiros tiveram um desempenho excelente, criando ativamente laços com as pessoas à sua volta através da oferta de presentes de Natal e aproveitando isso para desenvolver a sua equipa — o que merece reconhecimento! Esta é realmente uma boa oportunidade, e espero que todos a aproveitem bem.
+
+Theodore, [2026.12.25 21:23]
+Podem primeiro convidar os amigos interessados a conhecer e participar na experiência, para que compreendam bem o projeto, e depois deixar que cada um decida, segundo a sua própria vontade, se quer aderir à empresa. Desde que todos ajam ativamente e partilhem com sinceridade, terão oportunidade de criar mais possibilidades para o desenvolvimento da equipa!
+
+Theodore, [2026.12.25 21:24]
+Código da sorte: 963879
+
+Andreia, [2026.12.25 21:24]
+1.05
+
+Josiana, [2026.12.25 21:24]
+1.13
+
+Jessica, [2026.12.25 21:24]
+0.94
+
+Gilberto, [2026.12.25 21:24]
+0.13
+
+heliodoro, [2026.12.25 21:24]
+0.27
+
+lauri, [2026.12.25 21:24]
+1.1
+
+Costa, [2026.12.25 21:24]
+1.38
+
+Abreu, [2026.12.25 21:24]
+0,89
+
+luana, [2026.12.25 21:24]
+0.75
+
+simone, [2026.12.25 21:24]
+0.86
+
+Teixeira, [2026.12.25 21:24]
+1.07, obrigada!!
+
+lorena, [2026.12.25 21:24]
+1.23 obrigada
+
+Sophie, [2026.12.25 21:24]
+0.08
+
+diogo.31, [2026.12.25 21:24]
+0.22
+
+Daisy, [2026.12.25 21:24]
+1,05
+
+Selma Flor., [2026.12.25 21:24]
+[ Foto ]
+
+MGouveia, [2026.12.25 21:24]
+Obrigado
+
+Dario vicente, [2026.12.25 21:24]
+0.84
+
+wesley wallas silva, [2026.12.25 21:24]
+0.06
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a14b94e9bc009d0c20c9a3163db591cae686742f672d0346eb82be175608fe79.png)
+[Contexto 2](../../assets/originals/c48c7befccc96b547b80fe536237f44edd83db3e655ccea5df1603c5cc510a0a.png)
+[Contexto 3](../../assets/originals/0429bd1511dcb8567feb728e6511822ca9e9ccd9b9cc55f0bf9817a7d3eeff2a.png)
+[Contexto 4](../../assets/originals/96a056c24048b3a042ecaeefdb9d9e42d2907dce0a29670f9c38fd8bb97ac80a.png)
+[Contexto 5](../../assets/originals/8ed2ea49ed40844cae83d6e458f4719d7ac771f225e2828c27eb0e3df8297f97.png)
+[Contexto 6](../../assets/originals/d96163a24490a4f31a9888d3745bccccb32f31f6296f6ea482b1241396645e83.png)
+[Contexto 7](../../assets/originals/777635f17b3f57893f7f21605e89f43a1082d926a28a85d1c223c1db6669e908.png)
+[Contexto 8](../../assets/originals/71e3d782281e7791de29d5d4c3816c4212c5830c45abebbfe06bedaa589fcc3a.png)
+
