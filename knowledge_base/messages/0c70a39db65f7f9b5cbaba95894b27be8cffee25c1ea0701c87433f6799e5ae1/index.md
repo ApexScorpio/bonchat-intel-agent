@@ -401,3 +401,68 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/0321452882da25370c31362c3e3e72cb7735c5ecd63621ef68d12677ca9af864.png)
 [Contexto 9](../../assets/originals/b7537c0cde7d0ca7560f12538852c03c8ef84a6f36295aa705a655565b95aae6.png)
 
+## Bloco 8
+
+[Imagem de contexto](../../assets/originals/456072c1aea2b6f89aa0b541af54694fb553c9878135e6392f9bc4d93e268822.png)
+
+```text
+TIMI Mall — Administrador, [2026.12.24 23:09]
+[ Vídeo ]
+
+TIMI Mall — Administrador, [2026.12.24 23:26]
+Quais são as vantagens da TIMI MALL?
+
+1.Os rendimentos são calculados também aos fins de semana e feriados.
+
+2.Taxa de levantamento: 5%.
+
+3.Não é necessário realizar qualquer operação; não é preciso introduzir o código de verificação todos os dias nem ativar o dispositivo diariamente.
+
+4.O acerto é feito no final do período do projeto, e o utilizador pode levantar o capital e os rendimentos obtidos.
+
+5.Cada compra na TIMI MALL dá oportunidade de obter recompensas de compra e recompensas de recomendação.
+
+Por exemplo:
+A convida B a juntar-se à MALL. B completa 5 compras, B pode receber 5 recompensas de compra, e ao mesmo tempo A também pode receber 5 recompensas de recomendação.
+
+6.É possível comprar simultaneamente vários produtos diferentes e obter separadamente os dividendos de lucro correspondentes a cada produto.
+
+TIMI Mall — Administrador, [2026.12.25 00:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 00:00]
+🎉Boas notícias! 🎉Boas notícias! 🎉Boas notícias!
+
+TIMI MALL Pacote de boas-vindas por tempo limitado | Primeiro a chegar, primeiro a ser servido, até esgotar!
+
+Este pacote de boas-vindas consiste em investir 100 dólares, podendo levantar 140 dólares em 5 dias. Os parceiros que ainda não levantaram o pacote de boas-vindas, por favor apressem-se!
+
+TIMI Mall — Administrador, [2026.12.25 00:00]
+⚠️ Aviso especial: ao levantar primeiro o pacote de boas-vindas, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de passeios gratuitos (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI, ao comprar equipamento de ciclismo, desfruta diretamente de metade do preço (50% de desconto)!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+Aja imediatamente e garanta o pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+
+TIMI Mall — Administrador, [2026.12.25 10:01]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:01]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7537c0cde7d0ca7560f12538852c03c8ef84a6f36295aa705a655565b95aae6.png)
+[Contexto 2](../../assets/originals/91eb3d7e5d2c82f802946597c6b286b00cd65b979943401a03afa24a3cd4f959.png)
+[Contexto 3](../../assets/originals/46586afaeb68add60c816b53c391568277b9eb7658e31812ef5428be4f1dbf3b.png)
+[Contexto 4](../../assets/originals/6eea02c6acc0d4bdd704d6076c25597bd2548fd2c3aafa16fddad9f36bef5c12.png)
+[Contexto 5](../../assets/originals/a4a442d6f30bd3786b0e877cbec318efd3bd0648c196761222d6f058f077091b.png)
+[Contexto 6](../../assets/originals/10c668e8533cd1f59b0c025b55a9116ce320ebe911ad0ece9562d8cf7023f450.png)
+[Contexto 7](../../assets/originals/7b94748a5287b819448593b0984768e712ddbd967f1bf243de11a338fdfd1717.png)
+[Contexto 8](../../assets/originals/456072c1aea2b6f89aa0b541af54694fb553c9878135e6392f9bc4d93e268822.png)
+
