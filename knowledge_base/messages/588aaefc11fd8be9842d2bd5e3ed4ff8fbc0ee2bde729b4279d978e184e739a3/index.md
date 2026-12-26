@@ -5802,3 +5802,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/7a6b09d4d7fe334b98e6154faa2edf3c6067c6cd4f389798bcd1e8b238060ee5.png)
 [Contexto 8](../../assets/originals/90b3aea925a7227528a8bb42f74f010f0c31d4e065263c1327e5a2625c215b12.png)
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/c361513054d852fe6a583c32ea5e8cbeeebd486d684474efd9a53e35099476b6.png)
+
+```text
+Algarve, [2026.12.25 16:45]
+[ Foto ]
+
+Algarve, [2026.12.25 16:45]
+[ Foto ]
+
+Algarve, [2026.12.25 16:45]
+[ Foto ]
+
+TIMI, [2026.12.25 16:53]
+[ Foto ]
+
+TIMI, [2026.12.25 16:53]
+🎄 Os bons votos não devem ficar apenas no coração!
+
+🎉Vamos expressar o nosso cuidado com prendas de Natal e surpreender os amigos!
+
+❤️ Que a sinceridade e o calor da TIMI acompanhem mais pessoas!
+
+simone, [2026.12.25 17:03]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a49cff9f012b09172e0b516164001137718cfee02c556dbbdb94bc094cb669d8.png)
+[Contexto 2](../../assets/originals/8a816954cb5450ae0bdb37492fad454787a0fe4b497afbb8fbd0d6652db7e99c.png)
+[Contexto 3](../../assets/originals/cc5cfe927d54d80a90fc22bc9caec984f6e3c09dfd7b5cace57daf71f0600dcd.png)
+[Contexto 4](../../assets/originals/2fe98d2feedbaf9ff998509db837da7f65eae2a0c5645bd2b4d93adf52fceebf.png)
+[Contexto 5](../../assets/originals/277274d63d9d5fce7c6535671e0204eef1cccae844971e2bb5d5cd5cb58b2e0c.png)
+[Contexto 6](../../assets/originals/e232894b261ee78fc627a04964827720bfa71d020c551828729cb30e284d4a06.png)
+[Contexto 7](../../assets/originals/2db3c1cad1f49214e7a176341afedffdf22ba1941fe7c28e9c1adb1eabf37487.png)
+[Contexto 8](../../assets/originals/c361513054d852fe6a583c32ea5e8cbeeebd486d684474efd9a53e35099476b6.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/cb1d83c5efe8c487e26e940734ed9e3071a1d1c7a573b7986e823b454d936174.png)
+
+```text
+TIMI, [2026.12.25 16:43]
+[ Foto ]
+
+TIMI, [2026.12.25 16:43]
+🎄 Um gesto de cuidado pode aquecer uma pessoa; uma partilha pode transmitir mais alegria.
+
+🎁 Os parceiros podem contactar proativamente os seus gestores para solicitar a comparticipação de despesas com prendas de Natal e partilhar a alegria festiva com os amigos próximos.
+
+❤️ Esperamos que o calor da TIMI não exista apenas dentro da equipa, mas que também chegue a mais amigos!
+
+Algarve, [2026.12.25 16:45]
+[ Foto ]
+
+Algarve, [2026.12.25 16:45]
+[ Foto ]
+
+Algarve, [2026.12.25 16:45]
+[ Foto ]
+
+Algarve, [2026.12.25 16:45]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c361513054d852fe6a583c32ea5e8cbeeebd486d684474efd9a53e35099476b6.png)
+[Contexto 2](../../assets/originals/4e27c9c664e29368585ba5d714781d0fade1dcf9e219532520200605b0d051f8.png)
+[Contexto 3](../../assets/originals/705642dd276604b0a7c1ad34a18cbc623d516199262d3bee941d3b3f00a63e0b.png)
+[Contexto 4](../../assets/originals/a8d69e566254179ea331ec66d3474e3b445ec479a4882af76d70764f4525a1be.png)
+[Contexto 5](../../assets/originals/57367d46cc913f5f2bbbfbb97c9194ab661ae7984a82d44c0f13dafe10128ede.png)
+[Contexto 6](../../assets/originals/178c41a5aea19c483c70a84f7cd2912adf7f9f8d04554390682351b5758fad2b.png)
+[Contexto 7](../../assets/originals/029a3436e48002339de3e545370d24f93b64cf74815150a3f1c2bc4b8700f346.png)
+[Contexto 8](../../assets/originals/cb1d83c5efe8c487e26e940734ed9e3071a1d1c7a573b7986e823b454d936174.png)
+
