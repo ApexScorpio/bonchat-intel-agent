@@ -847,3 +847,188 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e5ddb7a3547e55ddb65cf5a6180516fdcbfb07ec19ccb19e8f8709731d9147e7.png)
 [Contexto 8](../../assets/originals/d19a701ff67039a6054af1309aacacbc4ba3c0735c1dd00fa4f4947dc275992b.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/c139cd625cb9b58771bd262d55f875f65fa579aaa559cb618195e734512d3ecc.png)
+
+```text
+Lisa, [2026.12.25 16:15]
+Obg
+
+Costa, [2026.12.25 16:15]
+0.55
+
+Ana pimpão, [2026.12.25 16:16]
+obrigada
+
+Silvia, [2026.12.25 16:16]
+obrigada
+
+Gia ❤️🎶💚🎶❤️, [2026.12.25 16:16]
+210036
+
+Carvalho etc, [2026.12.25 16:16]
+1.07
+
+Filipe, [2026.12.25 16:16]
+[ Foto ]
+
+Silva, [2026.12.25 16:16]
+1.1
+
+jarizete, [2026.12.25 16:16]
+1,11$
+
+Costa, [2026.12.25 16:16]
+obrigado Timi
+
+val, [2026.12.25 16:16]
+0.64
+Obrigada.
+
+David, [2026.12.25 16:16]
+obrigado
+
+Tiago, [2026.12.25 16:16]
+0.49
+
+Eduardo, [2026.12.25 16:16]
+33
+
+herrera, [2026.12.25 16:16]
+[ Foto ]
+
+nuñez, [2026.12.25 16:16]
+[ Foto ]
+
+Ana pimpão, [2026.12.25 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/405f8d8fa2fabfdf00cd1e0eabf680fd1f8d9b4d86cd6f1aecb64281a2e65743.png)
+[Contexto 2](../../assets/originals/ff1d9abf248d964a181b6d0c2f9ff6e5687424318a3240d9331b38eb1fd4faed.png)
+[Contexto 3](../../assets/originals/25f9f84ef343d117df16953190a9e16d0a5486ddd4217c5c71a2815ce5f8b1c4.png)
+[Contexto 4](../../assets/originals/24e6342df027d5918cd51d2e14cd7b4a2e748b94b4daf48e7214e7105292d1c4.png)
+[Contexto 5](../../assets/originals/6c5665114f6df3dcb19d7ee6cf2bbfdaedc19361139db1f00f37161336c5d836.png)
+[Contexto 6](../../assets/originals/41dd4ef152e23039ef91258cf33a43d3f242f252ecb6b8e50900574bc1a230bd.png)
+[Contexto 7](../../assets/originals/7a2ae8ed42552514b1b8716a972f1b7511773985d26b83049989414fe3fd2b27.png)
+[Contexto 8](../../assets/originals/c139cd625cb9b58771bd262d55f875f65fa579aaa559cb618195e734512d3ecc.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/c7a89d3360aef40a41ca2cea88c220de4276ed569b8d476bdac7ea678ebc1871.png)
+
+```text
+Marconi de oliveira, [2026.12.25 16:15]
+ok
+
+Ana Clara, [2026.12.25 16:15]
+ok
+
+Felipe TIMI 🇧🇷, [2026.12.25 16:15]
+blz
+
+Faber, [2026.12.25 16:15]
+Ok
+
+Jessica, [2026.12.25 16:15]
+Ok
+
+Luciana, [2026.12.25 16:15]
+Ok
+
+Niacol, [2026.12.25 16:15]
+👌🏾
+
+Daniela, [2026.12.25 16:15]
+Ok
+
+TIMI, [2026.12.25 16:15]
+Número da sorte de hoje:  210036 
+
+Número da sorte especial de hoje: xx.28=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+MurilloCosta, [2026.12.25 16:15]
+Ok
+
+ARL &ALA&JP, [2026.12.25 16:15]
+ok
+
+Esdras, [2026.12.25 16:15]
+ok
+
+nunes, [2026.12.25 16:15]
+bora
+
+EDILSON AMORIM, [2026.12.25 16:15]
+aifone
+
+Telma, [2026.12.25 16:15]
+👍
+
+Sue, [2026.12.25 16:15]
+ok
+
+Tamang, [2026.12.25 16:15]
+Ok
+
+TIMI, [2026.12.25 16:15]
+Número da sorte de hoje:  210036 
+
+Número da sorte especial de hoje: xx.28=10 USDT
+
+Todos os dias ao meio-dia (13h00) e às 16h00, ao participarem na interação, podem receber números da sorte para trocar por recompensas em USDT. Por favor, partilhem esta informação com os vossos amigos ou com os membros da vossa equipa, para que mais parceiros participem na interação e todos consigam ganhar mais recompensas em USDT.
+
+AzevedoGNV, [2026.12.25 16:15]
+Ok
+
+lorena, [2026.12.25 16:15]
+obrigada timi
+
+mariocosta, [2026.12.25 16:15]
+Obrigado 0.47
+
+Lisa, [2026.12.25 16:15]
+0,78
+
+Levi, [2026.12.25 16:15]
+siiiiiii
+
+Scila, [2026.12.25 16:15]
+Bgda!!
+
+Lisa, [2026.12.25 16:15]
+Obg
+
+Costa, [2026.12.25 16:15]
+0.55
+
+Ana pimpão, [2026.12.25 16:16]
+obrigada
+
+Silvia, [2026.12.25 16:16]
+obrigada
+
+Gia ❤️🎶💚🎶❤️, [2026.12.25 16:16]
+210036
+
+Carvalho etc, [2026.12.25 16:16]
+1.07
+
+Filipe, [2026.12.25 16:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c139cd625cb9b58771bd262d55f875f65fa579aaa559cb618195e734512d3ecc.png)
+[Contexto 2](../../assets/originals/aefc50654e8add76b866a18d26e35ffa7f4dc5266e47e8fa3e5e5875d374acd1.png)
+[Contexto 3](../../assets/originals/553337a3ce6657f9d68c2d92c78b6f1b5389d50cc5e41d4a7618e501d5c8315f.png)
+[Contexto 4](../../assets/originals/6bea12bc3a0e4725c19b534f92af3eb27f222f6b50894e8a6ecfc82996e6a57d.png)
+[Contexto 5](../../assets/originals/8f5802de5ede1c53a1f35366c77e8c19106f9275ef4634a1a55af693e282a0a8.png)
+[Contexto 6](../../assets/originals/2b0a73b1287501c8013156b174cc585304241648d352aeb3c5799625bd8afb4e.png)
+[Contexto 7](../../assets/originals/f2bff51a9b90f0dcd488f385987bc73860e9d505f3bce328f9b7e5d94948e914.png)
+[Contexto 8](../../assets/originals/c7a89d3360aef40a41ca2cea88c220de4276ed569b8d476bdac7ea678ebc1871.png)
+
