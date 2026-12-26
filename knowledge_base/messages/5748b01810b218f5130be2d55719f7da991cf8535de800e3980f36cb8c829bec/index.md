@@ -236,3 +236,73 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/99f4b08a9a1f4c39f255dfaf4b026091a22bb8bfc4c8b8a40d03b4f5b7b0932a.png)
 [Contexto 8](../../assets/originals/b7461e197ad19747a039aa456be94f35c8cdcda5f848567cb79e64aaddbec528.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/5e68774f4fc38f732c165430e305daee16f229ce632d53153141ab8f9042134e.png)
+
+```text
+Bernardino, [2026.12.25 16:40]
+[ Foto ]
+
+Bernardino, [2026.12.25 16:40]
+[ Foto ]
+
+Helena, [2026.12.25 22:22]
+Todos os que participam no jantar são pessoas que ainda não aderiram à TIMI
+
+carla, [2026.12.25 22:23]
+Agradeço ao meu gestor Theodore! Por proporcionar estes motivos maravilhosos 🌺🌹
+
+Rui Lopes, [2026.12.25 22:24]
+[ Foto ]
+
+Rui Lopes, [2026.12.25 22:24]
+🔥 🔥 🔥 Ao ser promovido a Elite SS, podes receber cumulativamente entre 780 USDT e 2175 USDT de recompensas;
+
+Ao ajudar os membros da equipa a serem promovidos a elite, também podes receber entre 200 USDT e 500 USDT de recompensas.
+
+Silva, [2026.12.25 22:25]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b7461e197ad19747a039aa456be94f35c8cdcda5f848567cb79e64aaddbec528.png)
+[Contexto 2](../../assets/originals/7e90b0ded6ed5b204965d2c90a7c40ca272561274d07c5a7912ac1bf18b0a23c.png)
+[Contexto 3](../../assets/originals/2821e7b64e71d63826a403fe6295f2690489ecec9d502d530e5a87429f112b05.png)
+[Contexto 4](../../assets/originals/87cb5ed42cfc472d082a1b70acb8075389fb1242f1fe745c28e346e16ea689dd.png)
+[Contexto 5](../../assets/originals/875726fd4309c715aecb3ded7c4f2b84b636e0ff5cc5a54c92416d4121b6326c.png)
+[Contexto 6](../../assets/originals/1e15d761fc3d03c1f2b581aa8473ad03c6e9bac3272e7e9e063b92b25ce42417.png)
+[Contexto 7](../../assets/originals/956bd98dec18b697c605c7a72501fd0ad95b0ba11b0673c27fa3afba4faf842e.png)
+[Contexto 8](../../assets/originals/5e68774f4fc38f732c165430e305daee16f229ce632d53153141ab8f9042134e.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/34c2ed658e00928e64106894f78b152c8f02029a139988f82b4a5b74d29d6ce6.png)
+
+```text
+Nata, [2026.12.25 16:33]
+[ Foto ]
+
+Bernardino, [2026.12.25 16:39]
+[ Foto ]
+
+Bernardino, [2026.12.25 16:40]
+[ Foto ]
+
+Bernardino, [2026.12.25 16:40]
+[ Foto ]
+
+Bernardino, [2026.12.25 16:40]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5e68774f4fc38f732c165430e305daee16f229ce632d53153141ab8f9042134e.png)
+[Contexto 2](../../assets/originals/3bd383c0d1ae8c480583fb181008985991cec7fdfa187d60af3920eb37725961.png)
+[Contexto 3](../../assets/originals/296c905f92d04c8c7b371f07d23a9ad740332c17063fee338553083f1ed54725.png)
+[Contexto 4](../../assets/originals/bbcb3df708887f3c57d184ef0099c9aaaae087dd32a26e16a93142410e0653c2.png)
+[Contexto 5](../../assets/originals/38b85bb8c6b126c208e0873728ed263f04a3aad4dbc76e0b628029c644c9661d.png)
+[Contexto 6](../../assets/originals/b9e51311043b976f47e8616354cfb01ecceb89c51475198449c6de3253b8213f.png)
+[Contexto 7](../../assets/originals/844bf26456573d586b4e878a73b333109e11dba27502f0c771a0dc923c8dfedc.png)
+[Contexto 8](../../assets/originals/34c2ed658e00928e64106894f78b152c8f02029a139988f82b4a5b74d29d6ce6.png)
+
