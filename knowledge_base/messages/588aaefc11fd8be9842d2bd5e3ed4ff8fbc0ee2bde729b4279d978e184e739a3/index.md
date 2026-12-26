@@ -8119,3 +8119,97 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f987082f8fbe7be62aec99b8e304e54334a9f846930a56c6faa643f656567e3d.png)
 [Contexto 8](../../assets/originals/4eba8452d48a353e1f44182f592338e1e4d64a06f6cefdb508428a771d0ffb08.png)
 
+## Bloco 158
+
+[Imagem de contexto](../../assets/originals/8a3607baada539f8f0f271244b50b8a68f5d4792cf3ff89db5aff528084a719d.png)
+
+```text
+André, [2026.12.25 10:33]
+[ Foto ]
+
+André, [2026.12.25 10:33]
+[ Foto ]
+
+André, [2026.12.25 10:33]
+Sou o André e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 100 USDT, 30 USDT, 200 USDT
+📈 Recompensas acumuladas de hoje: 525 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Theodore, [2026.12.25 10:34]
+Não compreendo bem o sentido e a intenção da sua forma de expressão. Disse-o de propósito? Será que pretende provocar algum mal-entendido ou chamar a atenção dos outros desta forma? Espero que seja franco e o explique, para não suscitar mal-entendidos desnecessários.
+
+Patrícia, [2026.12.25 10:34]
+Como agente da empresa, não participaste na reunião do nosso diretor-geral, o Jonathan?
+
+Ciso, [2026.12.25 10:35]
+Bom dia TlMl, e feliz natal a todos
+
+Patrícia, [2026.12.25 10:37]
+Se como agente não participas nas reuniões importantes da empresa, como é que os teus membros de equipa vão saber das comunicações da empresa? Ou vão fazer como tu e vir ao grupo criar um mau ambiente?
+
+TIMI Mall — Administrador, [2026.12.25 10:43]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 10:43]
+⚠️ Aviso especial: ao adquirir primeiro o pacote de boas-vindas para novos membros, poderá receber um cartão VIP exclusivo global da TIMI MALL no valor de 2888 euros (apenas 4000 unidades)!
+
+Privilégio 1 do cartão VIP: 2 anos de utilização gratuita de bicicletas (incluindo bicicletas normais e bicicletas elétricas)!
+Privilégio 2 do cartão VIP: nas lojas físicas parceiras da TIMI em todo o mundo, ao comprar equipamento de ciclismo, beneficia diretamente de 50% de desconto!
+Privilégio 3 do cartão VIP: o próprio cartão vale 2888 dólares! Após um ano de cooperação, pode trocá-lo diretamente por dinheiro junto da empresa!
+
+As vagas são limitadas e atribuídas por ordem de chegada. Apresse-se e garanta o seu pacote de boas-vindas e o cartão VIP exclusivo de edição limitada!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4eba8452d48a353e1f44182f592338e1e4d64a06f6cefdb508428a771d0ffb08.png)
+[Contexto 2](../../assets/originals/ff81448ff8b9f114904c5b65d720b824f415519edecf3a8cc747a3f45ef1efcc.png)
+[Contexto 3](../../assets/originals/21b065c6618db60fcc10f3d2a369f3d72bb50b688d5808454e2f0a6240ebd55d.png)
+[Contexto 4](../../assets/originals/21dbb03c0707e1ac4891d161921308bd34ce39447ff77c922efc7f9d6edf0fa4.png)
+[Contexto 5](../../assets/originals/c79c118ac66d4474d57cd444c93e4640cfe2a46ccb672bf68e45435ca371e236.png)
+[Contexto 6](../../assets/originals/4d763355a3842f746b27e435164dd36e55e3b58a5bf05b7d311aa3aeac3edf40.png)
+[Contexto 7](../../assets/originals/f7bcb9ac2b82c440f299658386ad9c9183bd45b55a8004d0d6219679ab309f4e.png)
+[Contexto 8](../../assets/originals/8a3607baada539f8f0f271244b50b8a68f5d4792cf3ff89db5aff528084a719d.png)
+
+## Bloco 159
+
+[Imagem de contexto](../../assets/originals/dca6ee7ff4ba3fb42c40f6ad1d95198412abec9ab6e73aea6748756e024a16a6.png)
+
+```text
+André, [2026.12.25 10:27]
+[ Foto ]
+
+TIMI, [2026.12.25 10:32]
+[ Foto ]
+
+TIMI, [2026.12.25 10:32]
+🌟 Cada gesto de cuidado espontâneo é uma transmissão de energia positiva.
+
+🎄 Esperamos que cada parceiro TIMI aproveite esta oportunidade de Natal para contactar o seu gestor, informar-se sobre o pedido de comparticipação de despesas com prendas e enviar uma mensagem de felicitações natalícias aos amigos.
+
+❤️ Vamos, com uma atitude positiva e ações sinceras, construir juntos uma equipa calorosa e cheia de afeto!
+
+André, [2026.12.25 10:33]
+[ Foto ]
+
+André, [2026.12.25 10:33]
+[ Foto ]
+
+André, [2026.12.25 10:33]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/163e78fb0e33163b56fd4b2a2933920356f1487e3980bd9781da662d26433d50.png)
+[Contexto 2](../../assets/originals/91905dadb377d370ab96f491c872f8f81b70fe5c1fba6b64297d39f8c2d7e9f4.png)
+[Contexto 3](../../assets/originals/e630a8733f7148b0232090b632b151135cb7fcbe6dc272b7e88d6fd316cbc6f7.png)
+[Contexto 4](../../assets/originals/dece8a1ac59844e5ec824ad5c5d28b538d1244d7d501f78df9ea440225257951.png)
+[Contexto 5](../../assets/originals/cfb7101cf67307ba25e049eff6188769b6b01f31f0f666f86b71d503047d582b.png)
+[Contexto 6](../../assets/originals/edcaecce1c51d91f08ba68cc47d555ae52561dd93ee42cd5e921761bc4cdd725.png)
+[Contexto 7](../../assets/originals/7ddc493793fcd14f769803e99119187711e122cbdd93b2f6c916832cc5ee230e.png)
+[Contexto 8](../../assets/originals/dca6ee7ff4ba3fb42c40f6ad1d95198412abec9ab6e73aea6748756e024a16a6.png)
+
