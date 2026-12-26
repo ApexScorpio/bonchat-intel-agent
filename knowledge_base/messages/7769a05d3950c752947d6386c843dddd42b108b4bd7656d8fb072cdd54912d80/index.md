@@ -349,3 +349,84 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b3fbc54fd4555f18ac7fbe497144bfc223e6b483785e598a78c40c3788ffb12a.png)
 [Contexto 8](../../assets/originals/278445af04992d3894facf5b21874442a1bb1e0d4fbd6e202378c21bc4cfbde4.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/a152baa7c3e288b05a7ac7c85c1327c7393b223823ea7a8092a7be2a6987dbaf.png)
+
+```text
+Fernando, [2026.12.25 21:06]
+[ Foto ]
+
+Fernando, [2026.12.25 21:06]
+[ Foto ]
+
+Luciane, [2026.12.25 21:06]
+[ Foto ]
+
+Luciane, [2026.12.25 21:06]
+[ Foto ]
+
+Semedo, [2026.12.25 21:08]
+[ Foto ]
+
+Semedo, [2026.12.25 21:08]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6307764fafa260d404e3766ace00be7621b9399fa33e8c6ce07ca7e328498c46.png)
+[Contexto 2](../../assets/originals/449fe544a79c5a5557819d61ec8e0627d4257cb8891012180ef6ad9e7d73de41.png)
+[Contexto 3](../../assets/originals/0dcc50acc06992b184f25e007650c815d36d9c81fc4a3d0faddc0e7b0946d141.png)
+[Contexto 4](../../assets/originals/e55421b2c950711d4f6f4199c91b711a3d928bcd4ba742c050663231446b5f2c.png)
+[Contexto 5](../../assets/originals/b88c659d107994e1c0fca8a724d7580bd11df6bb78f567f298a8d052d6ed89b7.png)
+[Contexto 6](../../assets/originals/a4318c0768722b159ab872ab4510fe204243af7710a015002a7abfcc0a9735d3.png)
+[Contexto 7](../../assets/originals/9ce0e5b9c70651efd4529a6fa6de95a1c6fa6c6bd12172f6d2fd4eb2334b8d68.png)
+[Contexto 8](../../assets/originals/a152baa7c3e288b05a7ac7c85c1327c7393b223823ea7a8092a7be2a6987dbaf.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/09559256b566185bc98a027a66d6ed51cf4750c0248095bc93cd296257e5456e.png)
+
+```text
+Santiago, [2026.12.25 08:42]
+[ Foto ]
+
+Santiago, [2026.12.25 08:42]
+[ Foto ]
+
+Santiago, [2026.12.25 08:42]
+[ Foto ]
+
+Santiago, [2026.12.25 08:43]
+Bom dia a todos. 
+tenham um feliz Natal
+
+rosangela, [2026.12.25 08:57]
+Bom diaaaaa a todos
+
+rosangela, [2026.12.25 08:58]
+Um feliz natal para todos
+
+jeff, [2026.12.25 08:59]
+Feliz natal a todos
+
+Fernando, [2026.12.25 21:06]
+[ Foto ]
+
+Fernando, [2026.12.25 21:06]
+[ Foto ]
+
+Luciane, [2026.12.25 21:06]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a152baa7c3e288b05a7ac7c85c1327c7393b223823ea7a8092a7be2a6987dbaf.png)
+[Contexto 2](../../assets/originals/430b4cc6e4fc5baef274483db98b21942478f4166430fc7e83d461e3de4bc2f0.png)
+[Contexto 3](../../assets/originals/f3019a780755b71f980ba0a689c17966d8a1f02f7185b2f4514ef298650d0685.png)
+[Contexto 4](../../assets/originals/56f2f07176183da6ade4582c23f1a750243e090cde9be73d00171036b33d2c03.png)
+[Contexto 5](../../assets/originals/49e322e7c440a5f530c4fc82ec02b49c5e28bb5da8b43ca1c00ca33be32b2dd0.png)
+[Contexto 6](../../assets/originals/fff4ff5237a086570227b770d687f1c769414435874b32cd1b82a340d1931c41.png)
+[Contexto 7](../../assets/originals/d5fa6fc468e8e6ebecdf7e69e1b93e803cb2d5db72100b2713a89dd0bca25bbc.png)
+[Contexto 8](../../assets/originals/09559256b566185bc98a027a66d6ed51cf4750c0248095bc93cd296257e5456e.png)
+
