@@ -2264,3 +2264,113 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/9031c18a3ed91d7a207485e142ad2a539c3f228f23a8190764905415d07ba8aa.png)
 [Contexto 9](../../assets/originals/699fa4c38a475fde2f038e27318e95ca0bd0bbed6e495a72b95c3626291de7d6.png)
 
+## Bloco 38
+
+[Imagem de contexto](../../assets/originals/12e2f2bf86bd9758f16e517370534db0085f0003c8cbf0d0ea9fcea70e4c6cf1.png)
+
+```text
+Boy on Fleek, [2026.12.25 21:21]
+[ Foto ]
+
+Adalberto, [2026.12.25 21:21]
+Boas Festas HOHO HO
+
+Maria, [2026.12.25 21:21]
+Feliz Natal
+
+Albertino Costa, [2026.12.25 21:21]
+Foi muito bom a reunião
+
+Boy on Fleek, [2026.12.25 21:21]
+[ Foto ]
+
+Duarte, [2026.12.25 21:21]
+Hoje convidei dois amigos para participarem na experiência de 3 dias do equipamento T4 por 100USDT
+
+Anna Patterson, [2026.12.25 21:21]
+Amanhã vou oferecer prendas de Natal aos meus colegas para os ajudar a conhecer a TIMI.
+
+Gilberto, [2026.12.25 21:21]
+[ Foto ]
+
+festas, [2026.12.25 21:21]
+Continuação de Boas Festas para Todos
+
+Solange, [2026.12.25 21:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/699fa4c38a475fde2f038e27318e95ca0bd0bbed6e495a72b95c3626291de7d6.png)
+[Contexto 2](../../assets/originals/937c52abbd412303a3dbac6f9b53ecc992e1c2719f6d0b5790cc828ef93c975b.png)
+[Contexto 3](../../assets/originals/7ddec227f45c1b97501d04e32a60bd7dd33a7656de186286964f9bbe5997e010.png)
+[Contexto 4](../../assets/originals/b872fcf4375efc02ca5f59234af514736a6465c3e8c7b3edb1955134c7671ed8.png)
+[Contexto 5](../../assets/originals/14948368ca094ee9162bc562243158c10b3fe9439eed41b75a0815aa9a295730.png)
+[Contexto 6](../../assets/originals/f9015ae8273b32d171d06c9591ebeb1d78a05c78d2f88318a1aff3924ecd12b0.png)
+[Contexto 7](../../assets/originals/78156492138b5c9c845f5d208ecf1bc615d543fb0b227962664d62036961a985.png)
+[Contexto 8](../../assets/originals/12e2f2bf86bd9758f16e517370534db0085f0003c8cbf0d0ea9fcea70e4c6cf1.png)
+
+## Bloco 39
+
+[Imagem de contexto](../../assets/originals/23a0ecf10dcf3c4cf8d881d60e97e54495fb88f3da459092a2bdda921a3da753.png)
+
+```text
+Theodore, [2026.12.25 21:20]
+[ Foto ]
+
+Ilto, [2026.12.25 21:20]
+Boas festas aos todos parceiros da TIMI
+
+Luciana Monteiro, [2026.12.25 21:20]
+boas festas
+
+CordeiroElizeu, [2026.12.25 21:20]
+[ Foto ]
+
+borges, [2026.12.25 21:20]
+Feliz natal
+
+Teresa Coelho, [2026.12.25 21:20]
+Boas Festas
+
+Suely Domingues, [2026.12.25 21:20]
+Boas festas a todos
+
+Dinis, [2026.12.25 21:20]
+boa noite e boas festas sr theodore
+
+Daisy, [2026.12.25 21:21]
+Obrigada pela reunião
+
+Laura Melo, [2026.12.25 21:21]
+Obrigado
+
+Irailde, [2026.12.25 21:21]
+[ Foto ]
+
+Boy on Fleek, [2026.12.25 21:21]
+[ Foto ]
+
+Adalberto, [2026.12.25 21:21]
+Boas Festas HOHO HO
+
+Maria, [2026.12.25 21:21]
+Feliz Natal
+
+Albertino Costa, [2026.12.25 21:21]
+Foi muito bom a reunião
+
+Boy on Fleek, [2026.12.25 21:21]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fe6c6b775b2a73e6d6603142ab4098f1bd56c7c7be6864879d821939a9f8d865.png)
+[Contexto 2](../../assets/originals/c9035169a00ce2d3fde0ec59ca23fbd10d791e42c4726fde7ceda735a901861b.png)
+[Contexto 3](../../assets/originals/9538e2938efbbd8188160159f9fa079593f99ea8201823455f216059721c966f.png)
+[Contexto 4](../../assets/originals/5e9d452f57cf183d1b094fb06c7421c5c2dbab6ae6ccc22b877deecd9b82de90.png)
+[Contexto 5](../../assets/originals/42e73cdd0b9bb1d41458c0f0ca1415a933fc418a884503a1a2a5acc6d36da285.png)
+[Contexto 6](../../assets/originals/a5c90147461df2116eec5ec01eebd54b834c79c32d16529ce17c48cfcc670a5b.png)
+[Contexto 7](../../assets/originals/11baf0afb36450c1394d3c16e267e40afb6c3c5d063c47c6ccdf5e00ac096345.png)
+[Contexto 8](../../assets/originals/23a0ecf10dcf3c4cf8d881d60e97e54495fb88f3da459092a2bdda921a3da753.png)
+
