@@ -6135,3 +6135,113 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/14a58a739f70291ee9469114568d0a72171977c31a51b8042025b5ddc4e69da4.png)
 [Contexto 8](../../assets/originals/92ee03b3e1cca2f87e34d9874611962b4145cce3bcec4791895feee1fac553eb.png)
 
+## Bloco 90
+
+[Imagem de contexto](../../assets/originals/4121c909f2e7a1c5165c5fe9a7698eb23b93b95caf6575c699723d7e73b84ea3.png)
+
+```text
+Meire, [2026.12.25 12:38]
+[ Vídeo ]
+
+Carla, [2026.12.25 12:40]
+[ Foto ]
+
+Carla, [2026.12.25 12:41]
+A recompensa da comissão de convite já chegou. Obrigado à TIMI e ao meu gestor. Também posso participar no sorteio.
+
+Rosi Soares, [2026.12.25 12:41]
+Que maravilha ver minha família e amigos fazendo crescer em união com a TIMI. Orgulho de liderar uma galera tão animada e próspera. Obrigada a TIMI e ao nosso grande gestor James Vick. Feliz Natal! 💕
+
+Carla, [2026.12.25 12:41]
+[ Foto ]
+
+Carla, [2026.12.25 12:44]
+[ Vídeo ]
+
+Carla, [2026.12.25 12:44]
+Sou a Carla e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 50 USDT, 500 USDT
+📈 Recompensas acumuladas de hoje: 945 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Costa, [2026.12.25 12:48]
+[ Foto ]
+
+Costa, [2026.12.25 12:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92ee03b3e1cca2f87e34d9874611962b4145cce3bcec4791895feee1fac553eb.png)
+[Contexto 2](../../assets/originals/db08dd10fd48636d398af270b4788cabd0753eb1b2bfe99ef5a0784b0e806300.png)
+[Contexto 3](../../assets/originals/1e96f4a14847390294c1deadabc16577876e29630d8b3fab0aa9ede866f6588c.png)
+[Contexto 4](../../assets/originals/9dde63ca7a07b10372c2c93273f9366c8ceacbb9c60912068854d52689cf2651.png)
+[Contexto 5](../../assets/originals/98c13b58a43be2e0b490e2e55efa665523c298537d3ec471703b383d478ae5fb.png)
+[Contexto 6](../../assets/originals/516d0f0bda193ed1b0c8c9f31a360a715c5222787989368c0669c1fbba4a0503.png)
+[Contexto 7](../../assets/originals/04a009ce0f3a36d6df96b3c7206807125f5a7b42b371c1dbdfcb74a6a44e9adc.png)
+[Contexto 8](../../assets/originals/4121c909f2e7a1c5165c5fe9a7698eb23b93b95caf6575c699723d7e73b84ea3.png)
+
+## Bloco 91
+
+[Imagem de contexto](../../assets/originals/73324ed529ca19a25be98c18a64f0fd54c7d5932f17db65df03b129e767d5596.png)
+
+```text
+Gustavo Loureiro, [2026.12.25 12:34]
+Parabéns Aline 👏👏 top
+
+magri, [2026.12.25 12:34]
+obrigado James pelo nosso jantar de natal!
+
+magri, [2026.12.25 12:35]
+[ Foto ]
+
+magri, [2026.12.25 12:35]
+[ Foto ]
+
+magri, [2026.12.25 12:35]
+[ Foto ]
+
+magri, [2026.12.25 12:35]
+obrigado pelo reembolso do jantar de natal
+
+Diane, [2026.12.25 12:36]
+[ Vídeo ]
+
+machado, [2026.12.25 12:37]
+Bom dia TIMI
+Ontem ajudei a minha parceira a concluir a sua equipa e passou a agente nível 1
+Tive a minha recompensa de 200 USDT por ser agente dela . Ela por sua vez teve 300 USDT por concluir a sua equipa de 5 elementos + 120 USDT por se ter tornado agente + 56 de recrutamento . Parabéns a nós e obrigado Alexey por todo o apoio . Feliz Natal a todos 🎄
+
+Meire, [2026.12.25 12:38]
+[ Vídeo ]
+
+Meire, [2026.12.25 12:38]
+[ Vídeo ]
+
+Meire, [2026.12.25 12:38]
+[ Vídeo ]
+
+Carla, [2026.12.25 12:40]
+[ Foto ]
+
+Carla, [2026.12.25 12:41]
+A recompensa da comissão de convite já chegou. Obrigado à TIMI e ao meu gestor. Também posso participar no sorteio.
+
+Rosi Soares, [2026.12.25 12:41]
+Que maravilha ver minha família e amigos fazendo crescer em união com a TIMI. Orgulho de liderar uma galera tão animada e próspera. Obrigada a TIMI e ao nosso grande gestor James Vick. Feliz Natal! 💕
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4121c909f2e7a1c5165c5fe9a7698eb23b93b95caf6575c699723d7e73b84ea3.png)
+[Contexto 2](../../assets/originals/e1c5369da154c8fc8c3eff80760214f71b58d1bb50eefb6110e64d2e3437e8c8.png)
+[Contexto 3](../../assets/originals/ceb733dd96d292e7efa49abee7b520129c478597b57423f52babfcc56e99783f.png)
+[Contexto 4](../../assets/originals/5dbd675fcddd99fc709a6a3764828150351ede5a7f96afcc71b21e77effe680d.png)
+[Contexto 5](../../assets/originals/97a786f7e3376f3810fd9d4ee830bcaed0b301ff615ecfc8fe7cc0969ca0b2d8.png)
+[Contexto 6](../../assets/originals/f78dacc6df251f58235a60764bfdabd98885597be8403564ca981cc78a0fe2ec.png)
+[Contexto 7](../../assets/originals/67b383fb96c90b7612dc8bece85fd4318a0ec02455cb05b028e1017d58bc430d.png)
+[Contexto 8](../../assets/originals/73324ed529ca19a25be98c18a64f0fd54c7d5932f17db65df03b129e767d5596.png)
+
