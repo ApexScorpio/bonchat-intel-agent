@@ -525,3 +525,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e5602549a7a5f746bd4fba44cf6546d6977145e136b0b00ff2c89c182f91b725.png)
 [Contexto 8](../../assets/originals/2eb9d70e720c57d17e8b2c2fa1c245f178a1888aee7f7a5a06c9c05946549b37.png)
 
+## Bloco 19
+
+[Imagem de contexto](../../assets/originals/fd350d89932a1e0a98a59d02068c4fbdd83fd08dcf7acb25ad1a961a21d8add7.png)
+
+```text
+Pedro Bureman, [2026.12.25 02:22]
+Feliz natal a todos
+
+Ricardo, [2026.12.25 02:37]
+[ Foto ]
+
+sirlene, [2026.12.25 02:53]
+[ Foto ]
+
+Ferr.:, [2026.12.25 02:53]
+[ Vídeo ]
+
+sirlene, [2026.12.25 02:59]
+[ Foto ]
+
+MayaCesar, [2026.12.25 03:11]
+[ Foto ]
+
+Analealuz, [2026.12.25 03:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8ecc1389f5e5183d1d23e7a9e3c05a82220e1948046a1ca28121b04a1edec30c.png)
+[Contexto 2](../../assets/originals/65c6a7b778ec6a4a44b42275614019c0d222bfe969528deb7eb250f561a6c74d.png)
+[Contexto 3](../../assets/originals/4666a6245c228ae7688c430ca809991d6977c7594683a48496d74726d0bcaf3b.png)
+[Contexto 4](../../assets/originals/fa54a7b6deaee19455a30cea35352829363e8cbb10f7dca01166d6a1f9f0d97e.png)
+[Contexto 5](../../assets/originals/43496953ed71f0380b46fe71f9aa645355c03475db96f001a28416f4d69407ec.png)
+[Contexto 6](../../assets/originals/e7d660bf0ccb0bfff59e22f301198d5fe3fd2b1118de67371e3cf836cbbf87d3.png)
+[Contexto 7](../../assets/originals/4000fb6401f81533c83ed731dff4542687cc35b9cde862f5d81d53eb61c4b56b.png)
+[Contexto 8](../../assets/originals/fd350d89932a1e0a98a59d02068c4fbdd83fd08dcf7acb25ad1a961a21d8add7.png)
+
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/2ef625fc56e5c6a5a27d6a5675060de626ea4ed5403b61c75628502fa8bbb280.png)
+
+```text
+sirlene, [2026.12.25 02:17]
+[ Foto ]
+
+sirlene, [2026.12.25 02:17]
+[ Foto ]
+
+Pedro Bureman, [2026.12.25 02:22]
+[ Foto ]
+
+Pedro Bureman, [2026.12.25 02:22]
+[ Foto ]
+
+Pedro Bureman, [2026.12.25 02:22]
+[ Vídeo ]
+
+Pedro Bureman, [2026.12.25 02:22]
+Feliz natal a todos
+
+Ricardo, [2026.12.25 02:37]
+[ Foto ]
+
+sirlene, [2026.12.25 02:53]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1cd02aaaf62b8495ee8a6f7ce3cb0b6ccb5407be0fd72937be9ce434113ba31e.png)
+[Contexto 2](../../assets/originals/74d1adb0b47d1a320ab11247147c0506ab73eae2be02d5743a12e9ea286cdc3c.png)
+[Contexto 3](../../assets/originals/4121de8bc3b8e86c13d0b802d1edcf5921464d572ee3e5625ffbab667103e464.png)
+[Contexto 4](../../assets/originals/586f25fe80206d12f49c89b4d26ceb73ce40ca3e82ea71275487c6832f57d4c5.png)
+[Contexto 5](../../assets/originals/bd2ee3ac25ff843c3c243309614d23f6d6477cdedd85a431e9fe1ff2d2ce7e4a.png)
+[Contexto 6](../../assets/originals/b2c886aeb402a3ddca2b13305a8741f893ac2f24872f84d08e84a5819177948a.png)
+[Contexto 7](../../assets/originals/eefcdc23076bbe9317a03fa956a2c42e8635b25f1bc1aebfa5a5fb35899e35d3.png)
+[Contexto 8](../../assets/originals/2ef625fc56e5c6a5a27d6a5675060de626ea4ed5403b61c75628502fa8bbb280.png)
+
