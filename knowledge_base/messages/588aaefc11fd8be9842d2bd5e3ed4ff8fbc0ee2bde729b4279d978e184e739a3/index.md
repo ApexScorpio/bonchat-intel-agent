@@ -4894,3 +4894,78 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/92cba97d56110365f8afcea819a156c607d6c56b4f927ca670508fcbdc81d0ce.png)
 [Contexto 8](../../assets/originals/5ba522e3773ed78ea07cc05affacc05c7f8fde1a7a6eca727d18a946a854406f.png)
 
+## Bloco 82
+
+[Imagem de contexto](../../assets/originals/c36070e5c95f8d9599699745cb539428f20eb40d4ec72e35fe61bce98e6005ca.png)
+
+```text
+Francisco, [2026.12.25 18:35]
+[ Foto ]
+
+Francisco, [2026.12.25 18:35]
+[ Foto ]
+
+Francisco, [2026.12.25 18:35]
+[ Foto ]
+
+Dora, [2026.12.25 18:36]
+Olá boa tarde
+
+TIMI, [2026.12.25 18:39]
+[ Foto ]
+
+TIMI, [2026.12.25 18:39]
+🌹 Cada parceiro é um membro da equipa que merece ser valorizado.
+
+🎅 Nesta época festiva cheia de bênçãos, esperamos que todos contactem ativamente o gestor e solicitem os custos do presente de Natal, para oferecer aos amigos um presente caloroso.
+
+❤️ Vamos criar juntos um ambiente de equipa em que todos se preocupam uns com os outros e se apoiam mutuamente!
+
+Inácio, [2026.12.25 18:41]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ca97395968edb55719eccf9ce2f3fc318274e6a78a714ce3d8b62c61194d329d.png)
+[Contexto 2](../../assets/originals/1ed64beb98b74ac02f63c835316a027e2bc5c75d925a8a704ef515a99c44b661.png)
+[Contexto 3](../../assets/originals/bbdf6f3f4a1e9f355c0348fa72f07132c04abc17b2767a50704f502120a24824.png)
+[Contexto 4](../../assets/originals/11585a2870fa6843986847f5e23e91474f46c7dfab8ef7826794bed38397275c.png)
+[Contexto 5](../../assets/originals/4813618d43cb8993508e907f7750bc7072f2392cf5122289e4eaaf2eb14a8d32.png)
+[Contexto 6](../../assets/originals/0f6a648a5b708e961e58e7a8ec2a801aed8770828a97273973e96e3ce8c0b078.png)
+[Contexto 7](../../assets/originals/4ee27ac5f358d73dd5577146d74af64a549a7f0da00f6d5a7d93376843375204.png)
+[Contexto 8](../../assets/originals/c36070e5c95f8d9599699745cb539428f20eb40d4ec72e35fe61bce98e6005ca.png)
+
+## Bloco 83
+
+[Imagem de contexto](../../assets/originals/d9f220d1a09d3ce3761c11ad9247b6873e7c258e88cd7da5a2d0874bdf2b6987.png)
+
+```text
+Francisco, [2026.12.25 18:35]
+[ Foto ]
+
+Francisco, [2026.12.25 18:35]
+[ Foto ]
+
+Francisco, [2026.12.25 18:35]
+[ Foto ]
+
+Francisco, [2026.12.25 18:35]
+[ Foto ]
+
+Francisco, [2026.12.25 18:35]
+[ Foto ]
+
+Francisco, [2026.12.25 18:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/443f92ff6f0b8a0b4cc1846bcc7e74f9608da2a521a219e6507f1795f500efca.png)
+[Contexto 2](../../assets/originals/c5d13939ac931b95038323bd21ec15842d0f1dd5da2e770f077ced75942e8ea0.png)
+[Contexto 3](../../assets/originals/fcc4d702a11c1eea8a490c75e6123b0b78aa4508e56fa4e6209abf770af9fe4a.png)
+[Contexto 4](../../assets/originals/524bcc64ac31f2e261646f23064dc7f7ecba61bc561a740e6dd3cac5efdbd119.png)
+[Contexto 5](../../assets/originals/1c9ad2a212ea4c8240462c41072de37b3afd81254d9b457928aa83d803aac058.png)
+[Contexto 6](../../assets/originals/ed954afcb1aae0f04292d753f93343b4a5c093a552d2e441ca684a886195035d.png)
+[Contexto 7](../../assets/originals/e1d4ed31330726aeb7a2c997f58b6cabfe8da367e163b4e1ac784434fab22baa.png)
+[Contexto 8](../../assets/originals/d9f220d1a09d3ce3761c11ad9247b6873e7c258e88cd7da5a2d0874bdf2b6987.png)
+
