@@ -4647,3 +4647,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/1ecfcf8f89a46db464317f125e83db68c50c4324c887cc29b65d3983be0a9d35.png)
 [Contexto 8](../../assets/originals/ae40f72e06d65e7276b7d24c6a58b84b7b9f453312a1be2b015c016c17f11f2e.png)
 
+## Bloco 76
+
+[Imagem de contexto](../../assets/originals/de8890b9b4ff5590fd778e4599ae199f8f6a4f09f9e26ea4e5bfffd9e372ced7.png)
+
+```text
+Ana Silva, [2026.12.25 18:44]
+[ Foto ]
+
+Ana Silva, [2026.12.25 18:44]
+[ Foto ]
+
+Ana Silva, [2026.12.25 18:44]
+[ Foto ]
+
+Ana Silva, [2026.12.25 18:44]
+[ Foto ]
+
+TIMI, [2026.12.25 18:45]
+[ Foto ]
+
+TIMI, [2026.12.25 18:45]
+🎄 O Natal é um dia para partilhar felicidade e também um momento para não esquecer os amigos à nossa volta.
+
+💐 Incentivamos todos a informar-se ativamente junto do gestor sobre o pedido dos custos do presente de Natal, para preparar aos amigos um presente festivo especial.
+
+❤️ Um presente, um gesto sincero, para que mais amigos sintam o calor e a sinceridade da equipa TIMI!
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae40f72e06d65e7276b7d24c6a58b84b7b9f453312a1be2b015c016c17f11f2e.png)
+[Contexto 2](../../assets/originals/b37da6675768b7048919c24924c48f29aa8692b2aa67b8fdeebeec31bb044eaa.png)
+[Contexto 3](../../assets/originals/2c087b247dbf662576ef7507deb444a08de37e53a97347183c481660c1901ba4.png)
+[Contexto 4](../../assets/originals/656741c7fa346b4e760979c80482f32cd8a15f57f38e84def351e69c49ed9d3e.png)
+[Contexto 5](../../assets/originals/c18e06fb92ee8a1e551bce0344b9b32691e01ad10317627b718ea880e9701e85.png)
+[Contexto 6](../../assets/originals/a5eb1ab26433bd3214660e8e254ccb5dae9e48a8e0c4dbae79970912c251e954.png)
+[Contexto 7](../../assets/originals/1b88980e51e82db255f46dbde78a5459337cd7dd3c71383652e827e5780280bc.png)
+[Contexto 8](../../assets/originals/de8890b9b4ff5590fd778e4599ae199f8f6a4f09f9e26ea4e5bfffd9e372ced7.png)
+
+## Bloco 77
+
+[Imagem de contexto](../../assets/originals/949311ac369d622d2a20b5396b7b307658ac640eb6290c740f86ae4b121ed1e7.png)
+
+```text
+TIMI, [2026.12.25 18:43]
+[ Foto ]
+
+TIMI, [2026.12.25 18:43]
+🌹 Cada parceiro é um membro da equipa que merece ser valorizado.
+
+🎅 Nesta época festiva cheia de bênçãos, esperamos que todos contactem ativamente o gestor e solicitem os custos do presente de Natal, para oferecer aos amigos um presente caloroso.
+
+❤️ Vamos criar juntos um ambiente de equipa em que todos se preocupam uns com os outros e se apoiam mutuamente!
+
+Vicente, [2026.12.25 18:43]
+[ Foto ]
+
+Telma Queiroz, [2026.12.25 18:44]
+[ Arquivo : IMG_4483.jpeg ]
+
+Ana Silva, [2026.12.25 18:44]
+[ Foto ]
+
+Ana Silva, [2026.12.25 18:44]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/458d7f726f919e5be3b26a1fadc4db8467bf7b0f433cf146f59e94ee4abf88e8.png)
+[Contexto 2](../../assets/originals/4da5a0e30cb2c67eeeb3fb246ea25b752689ab5d753f43af5f7eea79622e8e2a.png)
+[Contexto 3](../../assets/originals/5182f07a680f3da442fbb2767e5599089cfa0ace13587bb8678004f3d324c968.png)
+[Contexto 4](../../assets/originals/df9348d4b96333ab9f4b638c31f13834344523421a752e22ee989292f9919a52.png)
+[Contexto 5](../../assets/originals/a6015fffd87a577f4bb234b3cf57fb9a4716eff7b2ce3e633de3a67266ce4798.png)
+[Contexto 6](../../assets/originals/e84e2985b43a17baf6e6a63c99eb1e5a27f9ab5d37d97846b8b4cef43555e294.png)
+[Contexto 7](../../assets/originals/c1da2816854c8a7326260ede0e5c7b8d1b63c2a47c50176507c5f017b5ca3459.png)
+[Contexto 8](../../assets/originals/949311ac369d622d2a20b5396b7b307658ac640eb6290c740f86ae4b121ed1e7.png)
+
