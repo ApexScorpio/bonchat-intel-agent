@@ -207,3 +207,201 @@ Capturas adicionais deste lote:
 [Contexto 8](../../assets/originals/48970edc614715f19439483ee743a6decb378f09f07b7242681a9c3dce8c12d6.png)
 [Contexto 9](../../assets/originals/079784a04510faf5322a2efee0ddd7967f1268b47d599fe82c166d3ea895e552.png)
 
+## Bloco 4
+
+[Imagem de contexto](../../assets/originals/5c96e3adf8ebd445780e0d09c4097c77876ffd2c0d3c0978a8070daec51af0e4.png)
+
+```text
+sandro, [2026.12.25 22:30]
+boa noite amigos da timi
+
+Denis Cabral, [2026.12.25 22:31]
+pelo bom humor no grupo, aceito! 🙌
+vamos mudar o tom no grupo... 😉
+
+Andrea Bispo, [2026.12.25 22:31]
+O desafio é  eu canto,  eu toco,  eu encanto. 
+Concurso músical.
+
+Andrea Bispo, [2026.12.25 22:37]
+???
+
+Denis Cabral, [2026.12.25 22:43]
+xápralá 🤭
+
+Costa, [2026.12.25 22:44]
+Malta é Natal, não vale a pena criar atritos. Somos todos uma equipa que se chama TIMI. E temos todos de remar para o mesmo lado 😊
+
+Denis Cabral, [2026.12.25 22:45]
+Mas faz parte... 🤷‍♂️ a gente amadurece e se situa.
+
+Andrea Bispo, [2026.12.25 22:46]
+Não entendi,  podes explicar pôr favor.?
+
+Denis Cabral, [2026.12.25 22:46]
+🙄 😬
+
+leo mendes, [2026.12.25 22:47]
+bom a natal a todos e boas festas
+
+Andrea Bispo, [2026.12.25 22:47]
+Pode ser karaoke 🎤
+
+Costa, [2026.12.25 22:47]
+Era por causa de umas conversas que estavam a decorrer no grupo mais atrás e eu só estava apelar ao espírito natalício de toda gente e relembrar que somos todos uma equipa.
+
+Denis Cabral, [2026.12.25 22:48]
+vou arriscar: quem canta 🎶
+🎵 seus males espanta. 🙄
+
+sandro, [2026.12.25 22:49]
+a reunião já acabou
+
+dania maia, [2026.12.25 22:50]
+Boa noite feliz natal
+
+Andrea Bispo, [2026.12.25 22:51]
+Sim senhor Costa,  quem canta os males espantam.
+So fiz um desafio com  senhor Dennis.
+
+Andrea Bispo, [2026.12.25 22:51]
+🤣🎤
+
+Andrea Bispo, [2026.12.25 22:53]
+Vai ser divertido. 
+Vamos organise?
+
+Costa, [2026.12.25 22:55]
+E você fez muito bem em desafiar o Dennis 😊
+
+Lena Reis, [2026.12.25 22:55]
+O Theodore já resolveu 😊
+
+Costa, [2026.12.25 22:56]
+👍
+
+Costa, [2026.12.25 22:56]
+[ Foto ]
+
+Costa, [2026.12.25 22:57]
+🎄 TIMI｜Sorteio de Natal 🎁
+
+Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento original, pode também obter oportunidades adicionais de sorteio!
+
+Recrutar um equipamento T3 dá-lhe 1 oportunidade de sorteio;
+Recrutar um equipamento T4 dá-lhe 3 oportunidades de sorteio;
+O novo amigo recebe 1 oportunidade de sorteio;
+Recrutar um equipamento T5 dá-lhe 3 oportunidades de sorteio;
+O novo amigo recebe 2 oportunidades de sorteio;
+
+Período da atividade: de 24 de dezembro a 3 de janeiro.
+
+Esperamos ver mais parceiros a receber as prendas que desejam.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/079784a04510faf5322a2efee0ddd7967f1268b47d599fe82c166d3ea895e552.png)
+[Contexto 2](../../assets/originals/e02cb4f633ee7ccfea3e977bb6998dab1f9711a5520b8dce4d67f01eee0537bb.png)
+[Contexto 3](../../assets/originals/7477d7295b726b006043190fcb1aa38a4cfed69fc23e8ee0627a3ed7ca92466e.png)
+[Contexto 4](../../assets/originals/ea20193a829318ecacf9b39ef0bef16f333ac03acb67daee48cd02f0f5756f08.png)
+[Contexto 5](../../assets/originals/7eb0f1bf7ec277588656ddd25582b2db9f6f4811ef1ddf41df0fbe64d4bb3c9f.png)
+[Contexto 6](../../assets/originals/9d43e693acca5977873012446bef4bead93d96dad3e8bdc54edb1b8dde61de24.png)
+[Contexto 7](../../assets/originals/5d209b65020b8d39fa111287a56b7e05f2242f4a88ec3ea0a499c41bc1328964.png)
+[Contexto 8](../../assets/originals/5c96e3adf8ebd445780e0d09c4097c77876ffd2c0d3c0978a8070daec51af0e4.png)
+
+## Bloco 5
+
+[Imagem de contexto](../../assets/originals/f97a9cf431c0396eb737cf6876ed36cc00bcbb39ce63b0542f70853ff6360124.png)
+
+```text
+TIMI, [2026.12.25 22:20]
+🎄 O Natal é um dia para partilhar felicidade e também um momento para não esquecer os amigos à nossa volta.
+
+💐 Incentivamos todos a informar-se ativamente junto do gestor sobre o pedido dos custos do presente de Natal, para preparar aos amigos um presente festivo especial.
+
+❤️ Um presente, um gesto sincero, para que mais amigos sintam o calor e a sinceridade da equipa TIMI!
+
+Andrea Bispo, [2026.12.25 22:21]
+💪👏👏👏🙏
+
+Andrea Bispo, [2026.12.25 22:23]
+???🫣🤣💪
+
+Denis Cabral, [2026.12.25 22:24]
+Adoro metáforas e duplo sentido!
+Já foi a sua segunda... 🤭
+Ao imprimir meus adesivos/convites  para minhas prendas, no estabelecimento, enquanto esperava meu atendimento, li uma sensacional: 🍷 algumas pessoas são como vinho. 🍷 ficam melhor 🍷 com uma rolha na boca. 🍷🤭😜😁
+
+Andrea Bispo, [2026.12.25 22:24]
+Somos Rocha. 💪👍🙏
+
+Marisa, [2026.12.25 22:25]
+😂
+
+Sílvia Diogo, [2026.12.25 22:25]
+também gosto muito dessa metáfora 😜😜😅😅😅😂😂
+
+Tiago, [2026.12.25 22:25]
+KKK
+
+Andrea Bispo, [2026.12.25 22:25]
+Oi?
+
+Denis Cabral, [2026.12.25 22:26]
+😇 🤩
+
+Tiago, [2026.12.25 22:27]
+vamos a nossa equipa tem combustível e um bom gestor
+
+Andrea Bispo, [2026.12.25 22:27]
+😂😂😂
+
+Bernardes, [2026.12.25 22:27]
+Sim
+
+Queieoz, [2026.12.25 22:27]
+Boa noite a todos e feliz natal ! Muito obrigado pela oportunidade das prendas para amigos e familiares, isso é uma raridade
+
+Andrea Bispo, [2026.12.25 22:28]
+Obrigada linda igualmente para você.
+
+Andrea Bispo, [2026.12.25 22:29]
+Senhor Denises,  vamos fazer um desafio?
+
+Denis Cabral, [2026.12.25 22:29]
+[ Foto ]
+
+sandro, [2026.12.25 22:30]
+boa noite amigos da timi
+
+Denis Cabral, [2026.12.25 22:31]
+pelo bom humor no grupo, aceito! 🙌
+vamos mudar o tom no grupo... 😉
+
+Andrea Bispo, [2026.12.25 22:31]
+O desafio é  eu canto,  eu toco,  eu encanto. 
+Concurso músical.
+
+Andrea Bispo, [2026.12.25 22:37]
+???
+
+Denis Cabral, [2026.12.25 22:43]
+xápralá 🤭
+
+Costa, [2026.12.25 22:44]
+Malta é Natal, não vale a pena criar atritos. Somos todos uma equipa que se chama TIMI. E temos todos de remar para o mesmo lado 😊
+
+Denis Cabral, [2026.12.25 22:45]
+Mas faz parte... 🤷‍♂️ a gente amadurece e se situa.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/5c96e3adf8ebd445780e0d09c4097c77876ffd2c0d3c0978a8070daec51af0e4.png)
+[Contexto 2](../../assets/originals/bf9968b2615ec84e6dd5ce3f66037fd22f468e8e56b9563c8784e670d0852d8f.png)
+[Contexto 3](../../assets/originals/bae12c5772685f9163d2a044c6a674fcd7fa723a7c98d855a4366f7b725dc7b8.png)
+[Contexto 4](../../assets/originals/75b9dd2b780b002eee170d9b56b653bcb0e97a5d4dc0d48ffa205a0848739399.png)
+[Contexto 5](../../assets/originals/1cb7279a5f002461c967620c12ec4978d672fcbd93c8ebd93a4f9a8b18ea0bea.png)
+[Contexto 6](../../assets/originals/a3f3a9cd56ff8d1b10df98590dd79106d28935afc1a30c99a5063d2cf6e93c7d.png)
+[Contexto 7](../../assets/originals/33797ec6ba74bcfd9e6c3261e9ea916f1e239792c7b076fd441eed69498282d7.png)
+[Contexto 8](../../assets/originals/f97a9cf431c0396eb737cf6876ed36cc00bcbb39ce63b0542f70853ff6360124.png)
+
