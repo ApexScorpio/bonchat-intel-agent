@@ -7472,3 +7472,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/b8c6b9af019c549ba5db846bcc92399aff7a1640395d41b8ff3360acd4d71734.png)
 [Contexto 8](../../assets/originals/20921b290398905f45c5993dfba6278eb6f15e42a79798322c095e66f2425cf5.png)
 
+## Bloco 120
+
+[Imagem de contexto](../../assets/originals/bc098bcc0ab5c5feda1393866f3dd4b08f487ec0e69e1341c1f43d0dc72bc248.png)
+
+```text
+André, [2026.12.25 10:30]
+[ Foto ]
+
+Rui Lopes, [2026.12.25 10:31]
+[ Vídeo ]
+
+TIMI, [2026.12.25 10:32]
+[ Foto ]
+
+TIMI, [2026.12.25 10:32]
+🌟 Cada gesto de cuidado espontâneo é uma transmissão de energia positiva.
+
+🎄 Esperamos que cada parceiro TIMI aproveite esta oportunidade de Natal para contactar o seu gestor, informar-se sobre o pedido de comparticipação de despesas com prendas e enviar uma mensagem de felicitações natalícias aos amigos.
+
+❤️ Vamos, com uma atitude positiva e ações sinceras, construir juntos uma equipa calorosa e cheia de afeto!
+
+André, [2026.12.25 10:32]
+[ Foto ]
+
+André, [2026.12.25 10:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d17cb74f263d9970c4031dceb1a81f3be021e5fda920fab519a7c4637f5e5179.png)
+[Contexto 2](../../assets/originals/1a207fa44d05d3b2629d4a7518ee68a3b37df391e4dee1321a35828fadc6a0cf.png)
+[Contexto 3](../../assets/originals/fad4fbcf095ffd9b9784c1498b9208738bba6fe36189408d7214958a999c2e72.png)
+[Contexto 4](../../assets/originals/e2c06860786d866c7377042d1a9ad5706831c007fc8ea46ac0449c11958161c1.png)
+[Contexto 5](../../assets/originals/f3e1b1302459bf11799d052a7028fe3e7a56760a11c8ac956022e86e25f076f8.png)
+[Contexto 6](../../assets/originals/15ea6ad1fdcab8b3cc32a8062189758f2663e121b42f70f693a8dea1f08a7096.png)
+[Contexto 7](../../assets/originals/a0ccb1ee36f4aebb2079cff744dfd0742e7f53ae6875b70101aff11da285ca60.png)
+[Contexto 8](../../assets/originals/bc098bcc0ab5c5feda1393866f3dd4b08f487ec0e69e1341c1f43d0dc72bc248.png)
+
+## Bloco 121
+
+[Imagem de contexto](../../assets/originals/19bff3047b64fd4c0878fe6f4f8656be39bd5c42275ea2085f2a2a2c648be63b.png)
+
+```text
+André, [2026.12.25 10:26]
+Obrigado pela recompensa. A recompensa da comissão de convite já está na minha conta TIMI. Vou ao sorteio.
+
+TIMI, [2026.12.25 10:26]
+[ Foto ]
+
+TIMI, [2026.12.25 10:26]
+🎉 Uma equipa cheia de energia não existe sem a participação ativa de cada parceiro.
+
+🎁 Durante a época de Natal, esperamos que tomem a iniciativa de contactar os vossos gestores para se informarem sobre os pedidos de comparticipação de despesas com prendas e que participem ativamente nas atividades de partilha natalícia.
+
+❤️ Vamos agir de mãos dadas, levando alegria, carinho e espírito de entreajuda a mais pessoas!
+
+junior, [2026.12.25 10:28]
+[ Foto ]
+
+André, [2026.12.25 10:30]
+[ Foto ]
+
+Rui Lopes, [2026.12.25 10:31]
+[ Vídeo ]
+
+TIMI, [2026.12.25 10:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/bb7b70a6fa0c4fcc0d863ce368245f98ddb2fffcf841564922fd79306d9cd704.png)
+[Contexto 2](../../assets/originals/c2a5b1cc472e73cfc3d53aeaf361a64dbefec33550eaeae0c1677a5cd1f5a5ea.png)
+[Contexto 3](../../assets/originals/82e713586a44799a52f608763d01566043345fd38311969dd927c224a1659ea9.png)
+[Contexto 4](../../assets/originals/45a46a9677ee402364b571e5678ac854354e364de788a3e5696357f38c478ede.png)
+[Contexto 5](../../assets/originals/0d70d65e96959e351a82ca9a280a162d0f60ecad776b2d776405eceb93509812.png)
+[Contexto 6](../../assets/originals/795934ae2c81ea1ea1294607176a83a2568cef8f1e12557bb094b73f9d44c348.png)
+[Contexto 7](../../assets/originals/fc9b40ae5bcb6166316a1e89943bc8571d7f38e4c87190b8e0555ccb8a7d68b8.png)
+[Contexto 8](../../assets/originals/19bff3047b64fd4c0878fe6f4f8656be39bd5c42275ea2085f2a2a2c648be63b.png)
+
