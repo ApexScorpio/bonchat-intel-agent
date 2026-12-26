@@ -6357,3 +6357,79 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/763b5a6f09d742292b713da64896e558d62b0b7985340f574f1947d52d7f3a1b.png)
 [Contexto 8](../../assets/originals/53dc1e5d999e620c2894968801586fce75359e26933c65ec06d0c5c09ac07e3a.png)
 
+## Bloco 94
+
+[Imagem de contexto](../../assets/originals/45dfe1c54a663f59382172582b3ad30acab94c3aa07cd65fd6574ba9ac2aa459.png)
+
+```text
+Ana Petrucci, [2026.12.25 12:10]
+[ Foto ]
+
+TIMI, [2026.12.25 12:11]
+[ Foto ]
+
+TIMI, [2026.12.25 12:11]
+🎄 Caros parceiros TIMI, vamos todos agir juntos!
+
+💐 Contactem proativamente os vossos gestores para se informarem sobre as condições de pedido de comparticipação de despesas com prendas de Natal e ofereçam aos amigos próximos uma prenda natalícia cheia de carinho.
+
+❤️ Façamos da partilha um hábito e do cuidado uma cultura de equipa, para que cada amigo possa sentir a sinceridade, o espírito de entreajuda e o calor da TIMI!
+
+gege, [2026.12.25 12:12]
+[ Foto ]
+
+gege, [2026.12.25 12:12]
+Obrigado alexey
+
+Rosana Sousa, [2026.12.25 12:12]
+[ Foto ]
+
+Olivia, [2026.12.25 12:13]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/43854cbd21ddc0a2a1b551f768753bb2397598e6b86df01fc0dd26267335cf40.png)
+[Contexto 2](../../assets/originals/9a8b3f3ecbedde519fd9b8c8821218d4dc2b0beae86f141fd55e9b8cf03bf42a.png)
+[Contexto 3](../../assets/originals/c78b9164d488b9b5ab955b3b212af20b8aed2b1e1923dae76357f1e1709c46d4.png)
+[Contexto 4](../../assets/originals/f13cc6e9bfb85c88d493f48ad8004365e3066934d5c8f95ab7de7c642c533059.png)
+[Contexto 5](../../assets/originals/b4c086219cef6a1fd8313097218bdbb2a3045c3bb376c16598dc09a90de563f5.png)
+[Contexto 6](../../assets/originals/3478eed6dd030d81a154cdc2a930f16042f887dc2e5fc662bc5ba78311d0c25c.png)
+[Contexto 7](../../assets/originals/ed6aa554fd145dc70a958b585cb7c084292a3b367129052c8f82fd5fb64856e0.png)
+[Contexto 8](../../assets/originals/45dfe1c54a663f59382172582b3ad30acab94c3aa07cd65fd6574ba9ac2aa459.png)
+
+## Bloco 95
+
+[Imagem de contexto](../../assets/originals/f9fb717bd61935b10e5bcab0f8ccf56b0305fbebe42593e915a8dd64a30b1df9.png)
+
+```text
+Rui Lopes, [2026.12.25 12:09]
+[ Foto ]
+
+Cristorrone, [2026.12.25 12:10]
+feliz Natal pessoal
+
+Miguel Santos, [2026.12.25 12:10]
+[ Foto ]
+
+Rafael, [2026.12.25 12:10]
+feliz natal
+
+Ana Petrucci, [2026.12.25 12:10]
+[ Foto ]
+
+TIMI, [2026.12.25 12:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/45dfe1c54a663f59382172582b3ad30acab94c3aa07cd65fd6574ba9ac2aa459.png)
+[Contexto 2](../../assets/originals/82b289d5221076fc234a462655f2fd6d1f2f07e32b5827dc57bca995e6df4024.png)
+[Contexto 3](../../assets/originals/5da80fdf0d6db93ade8a0725f637e436f6df6511e0e96027b89fa7031d456765.png)
+[Contexto 4](../../assets/originals/c707b393853dd4d217d9d2c62f4616480d8dc0985073ed2c39e0785640ac3507.png)
+[Contexto 5](../../assets/originals/285dad23eaaf91b14f96388eb6e45caf8439efebebfb4ee6961a8a0e51dbdb4c.png)
+[Contexto 6](../../assets/originals/2fd9d557d4c993ac944d574d5ffce64d1ff5b8197f488cb7ac3351c2304768a8.png)
+[Contexto 7](../../assets/originals/84bfec868246c07416d36fc5bf6d2d6486cec7368c3014867f50955465876a8a.png)
+[Contexto 8](../../assets/originals/da288af7212556a1f64207eba14e1a139279ac2fe34d3b296fbf508c2203e96c.png)
+[Contexto 9](../../assets/originals/f9fb717bd61935b10e5bcab0f8ccf56b0305fbebe42593e915a8dd64a30b1df9.png)
+
