@@ -394,3 +394,127 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cc4e90898e355b6d1f4d2e49f015b941e4118f515a8f202af394f95f8b7abf10.png)
 [Contexto 8](../../assets/originals/06e857b643c7627dc408054927c012f2eb217fa5f47d32fc6fdfef8efa55fa3a.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/967ae650ad47b89d5513b596c882198ed4405fbf66f8714bdc6af2fe898ef0e3.png)
+
+```text
+ARL &ALA&JP, [2026.12.25 16:22]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.25 16:22]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.25 16:23]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.25 16:23]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.25 16:23]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/42cb38cf5955d25b02a73c217737891a2a8546214da750091f9c69fc9d04fe69.png)
+[Contexto 2](../../assets/originals/8dfb2564294458b27ba66456081fbf9737b10cb0f3e5086ce88a114d09b190c8.png)
+[Contexto 3](../../assets/originals/bd1409c720208e994c545e06bc70025cd8937c28638c3d761054225ae3315e2a.png)
+[Contexto 4](../../assets/originals/22f4b04f5db81a9b839732d8d2b4cb1b0e94597c0ff37e21d385ec44c73d098e.png)
+[Contexto 5](../../assets/originals/43cf8b2c7cd87378339f144ecc694d65b1f1c6c282bbf28cfcd93f49e838ce54.png)
+[Contexto 6](../../assets/originals/86829085e49bf0c37ac94b35510a476b2c7bffb1c33a93a4584064e555909488.png)
+[Contexto 7](../../assets/originals/e6cd4efa42286b433db2b558c8d6a282816cf7d11b4e6ddc716a132ef9fe3026.png)
+[Contexto 8](../../assets/originals/967ae650ad47b89d5513b596c882198ed4405fbf66f8714bdc6af2fe898ef0e3.png)
+
+## Bloco 11
+
+[Imagem de contexto](../../assets/originals/e62fc163da2a60f3c2a83c549c701206c126c9707eff30d0766b889681a5f04e.png)
+
+```text
+Sara, [2026.12.25 16:18]
+[ Foto ]
+
+Sara, [2026.12.25 16:18]
+Sou a Sara e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, 50 USDT
+📈 Recompensas acumuladas de hoje: 545 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+MORETTO, [2026.12.25 16:18]
+Valeu TIMIIII
+
+Telma, [2026.12.25 16:18]
+Gratidão. 
+Boas festas a todos!
+
+Rogério, [2026.12.25 16:19]
+OK
+
+simone, [2026.12.25 16:19]
+0.23
+
+joao, [2026.12.25 16:19]
+Obrigada
+
+LUZ, [2026.12.25 16:19]
+0.12
+
+Davi, [2026.12.25 16:20]
+quem pegou recompensa está de parabéns pela rapidez
+
+TIMI, [2026.12.25 16:20]
+Espero que todos informem os membros da vossa equipa de que devem iniciar sessão no BonChat e participar na interação. No final da interação, todos poderão receber a recompensa da sorte. Se eles não participarem na interação, não será isso muito injusto para os parceiros que já participaram pontualmente na interação?
+
+Teixeira, [2026.12.25 16:20]
+Sim
+
+Eduardo, [2026.12.25 16:21]
+sim
+
+Pedro, [2026.12.25 16:21]
+[ Vídeo ]
+
+ira, [2026.12.25 16:21]
+ok
+
+Rodrigues, [2026.12.25 16:21]
+0,85
+
+keliane, [2026.12.25 16:21]
+Ok
+
+Jessica, [2026.12.25 16:21]
+Ok
+
+Ludovino, [2026.12.25 16:21]
+Sim
+
+Pedro, [2026.12.25 16:21]
+Hoje a minha equipa recebeu o terceiro membro obtive três oportunidades de sorteio uma de 20USDT uma de 50 e um iPhone 18 agradeço a ajuda do James
+
+TIMI, [2026.12.25 16:21]
+❤️❤️❤️❤️❤️❤️❤️❤️❤️
+
+marcia, [2026.12.25 16:22]
+👏👏👏👏
+
+ARL &ALA&JP, [2026.12.25 16:22]
+[ Foto ]
+
+ARL &ALA&JP, [2026.12.25 16:22]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/967ae650ad47b89d5513b596c882198ed4405fbf66f8714bdc6af2fe898ef0e3.png)
+[Contexto 2](../../assets/originals/fe40a5ecd8fdc377c5199ab949e79fa322134db59ce71198a44b759cbd3c80b3.png)
+[Contexto 3](../../assets/originals/65a9e0515092369fb702ee00406f869f4cba682ce277a8957ae244d65b3bd49a.png)
+[Contexto 4](../../assets/originals/1b9b184bd04567975935e825be0a0ecc140e0d0dc51d395db1c9ad2ab4b31770.png)
+[Contexto 5](../../assets/originals/a487dd1b48e622520d36c432a9f00e09e3e23a4985b6880cee81bffa06f7e6a3.png)
+[Contexto 6](../../assets/originals/14e5f9e03f339125edef5bf9da9066ea4ceb5f96d8e4bcf71938e8e29c2b4aa5.png)
+[Contexto 7](../../assets/originals/d5bc4ec02956e08c3d9c7ec4f2536289d78ba38d3de9fc7e3f92b9b505e7082e.png)
+[Contexto 8](../../assets/originals/e62fc163da2a60f3c2a83c549c701206c126c9707eff30d0766b889681a5f04e.png)
+
