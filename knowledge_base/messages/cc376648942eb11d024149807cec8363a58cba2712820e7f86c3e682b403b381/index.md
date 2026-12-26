@@ -561,3 +561,62 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/aa4602e80e1874a5c242094dd8264094d330501ffcb44de67ac4e86d84c6d529.png)
 [Contexto 8](../../assets/originals/4193eb1f3bc700e5ef3e5a2a6281dc018ae303c9e0850380aa97ac4a654eb4ae.png)
 
+## Bloco 10
+
+[Imagem de contexto](../../assets/originals/7b01753c1a339775aa999e0785f6aff651890423e65e59c4a6f69b425edd13c8.png)
+
+```text
+TIMI, [2026.12.24 20:15]
+[ Vídeo ]
+
+TIMI, [2026.12.24 20:24]
+🎁🎄Várias caixas cheias de presentes estão a ser abertas uma após outra: presentes personalizados da TIMI para agentes, e cada presente carrega a gratidão e as bênçãos da equipa para com os parceiros. ❤️
+
+✨ Isto não é apenas uma surpresa de Natal, mas também um testemunho caloroso de que a equipa avança de mãos dadas!
+
+A boa notícia é que os parceiros no Brasil também terão a oportunidade de receber este gesto!
+
+TIMI, [2026.12.24 20:33]
+[ Foto ]
+
+TIMI, [2026.12.24 20:33]
+🌹 Cada parceiro é um membro da equipa que merece ser valorizado.
+
+🎅 Nesta época festiva cheia de bênçãos, esperamos que todos contactem ativamente o gestor e solicitem os custos do presente de Natal, para oferecer aos amigos um presente caloroso.
+
+❤️ Vamos criar juntos um ambiente de equipa em que todos se preocupam uns com os outros e se apoiam mutuamente!
+
+TIMI, [2026.12.24 22:53]
+[ Foto ]
+
+TIMI, [2026.12.24 22:53]
+🎄 O Natal é um dia para partilhar felicidade e também um momento para não esquecer os amigos à nossa volta.
+
+💐 Incentivamos todos a informar-se ativamente junto do gestor sobre o pedido dos custos do presente de Natal, para preparar aos amigos um presente festivo especial.
+
+❤️ Um presente, um gesto sincero, para que mais amigos sintam o calor e a sinceridade da equipa TIMI!
+
+TIMI, [2026.12.25 10:26]
+[ Foto ]
+
+TIMI, [2026.12.25 10:26]
+🎉 Uma equipa cheia de energia não existe sem a participação ativa de cada parceiro.
+
+🎁 Durante a época de Natal, esperamos que tomem a iniciativa de contactar os vossos gestores para se informarem sobre os pedidos de comparticipação de despesas com prendas e que participem ativamente nas atividades de partilha natalícia.
+
+❤️ Vamos agir de mãos dadas, levando alegria, carinho e espírito de entreajuda a mais pessoas!
+
+TIMI, [2026.12.25 10:32]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4193eb1f3bc700e5ef3e5a2a6281dc018ae303c9e0850380aa97ac4a654eb4ae.png)
+[Contexto 2](../../assets/originals/0aedc1810f086ee9fd41a6be89d252dd1e6b988982bb23db58366cdd57f9e832.png)
+[Contexto 3](../../assets/originals/b68f316178f1d6698611d6b06832edddd72d3a628879b3a00b2180ef0839abef.png)
+[Contexto 4](../../assets/originals/a58470704880a5d770807a97a1c6bde4de6f6218ccb9d4d816923929c8e1489f.png)
+[Contexto 5](../../assets/originals/c7a9c640eaad2f1888cb5aaf5b9a52f4f7d6b1524a5eb95218f118fb32c7a22a.png)
+[Contexto 6](../../assets/originals/90806e3bd736de75747342149419127cdd932d82d85de7761b97c0db405b5842.png)
+[Contexto 7](../../assets/originals/cf7685a3d4f2b629f996d714811d860cb4eabcb3aebf8f5e731fa00b1bcbaa0c.png)
+[Contexto 8](../../assets/originals/7b01753c1a339775aa999e0785f6aff651890423e65e59c4a6f69b425edd13c8.png)
+
