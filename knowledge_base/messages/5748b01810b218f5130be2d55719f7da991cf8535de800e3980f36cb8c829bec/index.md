@@ -3073,3 +3073,85 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/af020c5a3dd0d6188776c9cf559dc25b1c99b74c6d38455f6b139e4bc7b36add.png)
 [Contexto 8](../../assets/originals/1294bb5bea2143d8885a71dce396faf905e6aa2e76ece5c24c78e8683caa943c.png)
 
+## Bloco 40
+
+[Imagem de contexto](../../assets/originals/e506ea476bca21281bc991e4d8787dea03269690254da9b873bf132ceb1bbec9.png)
+
+```text
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f55c092560420139a44adc3edb74d981a539f674088920cd715bcdc6e0692c94.png)
+[Contexto 2](../../assets/originals/aeb2478523b4212e40e252bc2a7e3cc22861f8241cdbe2ac76f4e17efb1b3b7a.png)
+[Contexto 3](../../assets/originals/f15092a960cf763ee9b1d6bbca3d628c5fb2fb28c0aeb6767267b12669dfdd70.png)
+[Contexto 4](../../assets/originals/ef9d385ac4927bbe1ff026c23134e586812376aa5163483c25b6ca21d07cbd82.png)
+[Contexto 5](../../assets/originals/3416aed8531eff4e5dfcd908474ac56ee85200bae26a2054a792ca76dc55e9ce.png)
+[Contexto 6](../../assets/originals/8f2eaf5c5ac56f002b3c13422e6c4bc950d1e4d4d167c5a2b769210156c1ee3f.png)
+[Contexto 7](../../assets/originals/7086deddc10dd02bb6536eec835c601f971d3456741fea079be73c7f4e5e3174.png)
+[Contexto 8](../../assets/originals/0cc627bc5426c33dfc737cbb5c50f1ec909a261a83a24e26442f165578a974ae.png)
+[Contexto 9](../../assets/originals/e506ea476bca21281bc991e4d8787dea03269690254da9b873bf132ceb1bbec9.png)
+
+## Bloco 41
+
+[Imagem de contexto](../../assets/originals/c2e7f388d9b1fd535d0b2ec3ceb92b435aac4b4e7cc6ca6a5b28b0ea54cffe69.png)
+
+```text
+Neydynha, [2026.12.25 15:22]
+[ Arquivo : file_000000007b78920e80ca6f58255e1788.png ]
+
+PROSPERA, [2026.12.25 15:25]
+Bom dia pessoal!
+Passando para agradecer meu gestor James por proporcionar a minha família e aos meus amigos o
+Mimo de Natal.
+Ainda tenho vários a entregar hj , pois isso me ajuda a divulgar a TIME A MEU FAVOR, mais já tenho fotos lindas aqui.
+
+Sofia, [2026.12.25 15:25]
+[ Vídeo ]
+
+Sofia, [2026.12.25 15:26]
+Sou a Sofia e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 100 USDT, cupão de experiência de 3 dias do equipamento T7
+📈 Recompensas acumuladas de hoje: 495 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+
+PROSPERA, [2026.12.25 15:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e506ea476bca21281bc991e4d8787dea03269690254da9b873bf132ceb1bbec9.png)
+[Contexto 2](../../assets/originals/8b84ef10ff7500dd5475f8aaad86108b8d6f4a91441167d1f9805934395a520e.png)
+[Contexto 3](../../assets/originals/c1ba82783898f800682f0845aca8e5eef6395237f91ff7411d713b75ed0327aa.png)
+[Contexto 4](../../assets/originals/b66d9e91c7be066afe5b5eed2b4aea1bcca297a318b74b06a34b6c2fe76c779a.png)
+[Contexto 5](../../assets/originals/41f83be1cb6b8fce6eb9f4ade4d3a0b66d49a7ddf80ecb156ba849f003814971.png)
+[Contexto 6](../../assets/originals/61c12089c37d5bdf9e1e422c47eaaa00c8101100b472b2178b8fb7c973e1bc90.png)
+[Contexto 7](../../assets/originals/908e51b7068c51cd7e8cbb1f0de4e07b0002ba32276c359dad9d1388066641a1.png)
+[Contexto 8](../../assets/originals/c2e7f388d9b1fd535d0b2ec3ceb92b435aac4b4e7cc6ca6a5b28b0ea54cffe69.png)
+
