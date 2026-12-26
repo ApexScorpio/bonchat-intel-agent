@@ -6172,3 +6172,88 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6c687211ddf35dfd0320681a07974cf5e24fe9e2a7583a92136a8687e9f93f54.png)
 [Contexto 8](../../assets/originals/03d5ca050c77b71d5080842bc982f1962fcc84758ea094a9bde1613b138a5925.png)
 
+## Bloco 112
+
+[Imagem de contexto](../../assets/originals/57d02ca25c471827da23643f7090aaeac7adf74262c61f27986ce1f26c2c406e.png)
+
+```text
+OC, [2026.12.25 15:10]
+[ Foto ]
+
+OC, [2026.12.25 15:10]
+[ Foto ]
+
+OC, [2026.12.25 15:10]
+[ Foto ]
+
+TIMI, [2026.12.25 15:14]
+[ Vídeo ]
+
+TIMI, [2026.12.25 15:14]
+📌📌📌Bom dia, parceiros da TIMI! As surpresas de fim de ano e de Natal estão a chegar aos poucos! O Fernando já encontrou várias caixas grandes de encomendas misteriosas na loja de Carnachil, e mais surpresas ainda estão a caminho! 🚚
+
+📦 O que estará escondido dentro das caixas? Que surpresas preparou desta vez a TIMI para todos?
+
+✨ Vamos manter a expectativa e ficar atentos às próximas revelações! As surpresas estão quase a chegar e não podem perder este momento!
+
+Guilherme, [2026.12.25 15:16]
+Muito giro
+
+Monteiro, [2026.12.25 15:18]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/03d5ca050c77b71d5080842bc982f1962fcc84758ea094a9bde1613b138a5925.png)
+[Contexto 2](../../assets/originals/5866f498f106822b55f18530328856d1e1ffcb8b1cc9a15bbdd592b931e8480e.png)
+[Contexto 3](../../assets/originals/844dd0802150bc4c08849b89a5ec0e70fe8823382049608fa5b1fc351aa42860.png)
+[Contexto 4](../../assets/originals/99e1044b242a040f9908efce706b60288053cd34e47b382576b616a884200b9e.png)
+[Contexto 5](../../assets/originals/7e62056fc106f29e9e70cccfd3eb55c5ee1e97d0836e781e5f2aaf91fe4d8973.png)
+[Contexto 6](../../assets/originals/cc0ca0c10a2cf61013e944ef6d2d9d02604fc207edf74f4cdccddf92357e7f72.png)
+[Contexto 7](../../assets/originals/940887001b31a59a2a9240023f15c44dcfd072649d7738aae9415bf07620cc1f.png)
+[Contexto 8](../../assets/originals/57d02ca25c471827da23643f7090aaeac7adf74262c61f27986ce1f26c2c406e.png)
+
+## Bloco 113
+
+[Imagem de contexto](../../assets/originals/08635dc22cacc4274d4be63bf43078123b3012b1938c00544baa4f2b84314032.png)
+
+```text
+Flor, [2026.12.25 15:01]
+[ Foto ]
+
+Flor, [2026.12.25 15:02]
+Também já preparei a minha família para comprar o produto TIMI MALL esta noite. 😊
+
+Albertino Costa, [2026.12.25 15:04]
+Boa tarde minha equipa,boas festas e felicidades a todos.
+
+simone, [2026.12.25 15:08]
+[ Foto ]
+
+TIMI, [2026.12.25 15:10]
+[ Foto ]
+
+TIMI, [2026.12.25 15:10]
+🎁 Caros parceiros, vamos preparar uma surpresa de Natal especial para os amigos!
+
+❤️Que cada pessoa que receba a prenda sinta a alegria da época festiva!
+
+❤️ Transmitam o espírito de entreajuda e o calor da TIMI com um gesto de carinho!
+
+OC, [2026.12.25 15:10]
+[ Foto ]
+
+OC, [2026.12.25 15:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c2988089873da09d515b59fe6816637c004bc53c8ea3947c53e901932afecd87.png)
+[Contexto 2](../../assets/originals/8935453b6da8579c3637f8464132628d997943d48a535118fad9851be889180e.png)
+[Contexto 3](../../assets/originals/b1beb2ef8ccdd8b88d6b2b3ecbd2f7bea4571c5d0b772d3ab2b7047a432419d1.png)
+[Contexto 4](../../assets/originals/76356fcf25ea80320a249a1a4e2c077167554622ee9dc1200f66ec53aebf3ef4.png)
+[Contexto 5](../../assets/originals/48e0b0620bf429121dcae53c5231f1d21a65c6096221bb2011b27696b92e06c4.png)
+[Contexto 6](../../assets/originals/4170c9f3f427627dedf912a94f0c7ce4296b91574f4063b1543827f73677ed80.png)
+[Contexto 7](../../assets/originals/c1a7e9cc8fd4f11d50e40e8f1b81f1ca6f43832abff95434c40883575392c01c.png)
+[Contexto 8](../../assets/originals/08635dc22cacc4274d4be63bf43078123b3012b1938c00544baa4f2b84314032.png)
+
