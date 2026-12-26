@@ -290,3 +290,90 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e0a8da18dc3cfc637d95a0bbd1feb3517cc96888ad4c9f75bc80968090a713c9.png)
 [Contexto 8](../../assets/originals/ad544fce5fc680e8a0af1966c4dfd9cbf1c86363b524303795215f2e6a785584.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/1b77f4131553d6ab0028ba275b74f97258db222c566997bbc28e8ee56753a217.png)
+
+```text
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ad544fce5fc680e8a0af1966c4dfd9cbf1c86363b524303795215f2e6a785584.png)
+[Contexto 2](../../assets/originals/2e8d9e6bbe1e63520a6677e4cb9814930d1462e961235ab5207c0910534ea4cd.png)
+[Contexto 3](../../assets/originals/59f3000e7449a306d6e414b7ac52016cb2e99249f01e665c86d02da2dca94905.png)
+[Contexto 4](../../assets/originals/708fdf17c8ac96a15973f619e35cf8aabbfc4f6d8fca56e1d9c8f504a5d69fd9.png)
+[Contexto 5](../../assets/originals/8e8ea5338f4b52f5b973adf8be65c6accfde75e3ba61a67a7abc47524fff26f1.png)
+[Contexto 6](../../assets/originals/0e84a9292025761862c811572c126b90a8069eb3845baab0c89d9209e7d1cb5a.png)
+[Contexto 7](../../assets/originals/f3e27f4966807384c706f75ebdbbb5c8ce4555fde734686ab8bcf4b89b1050e6.png)
+[Contexto 8](../../assets/originals/1b77f4131553d6ab0028ba275b74f97258db222c566997bbc28e8ee56753a217.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/328a9b4a04d855ddc99b6615aaf995ac2c9d629ad9b533d306d589c904d16919.png)
+
+```text
+Theodore, [2026.12.25 14:16]
+O Natal é um dia cheio de alegria e bênçãos, e espero que todos o possam passar felizes com a família. Quanto aos reembolsos de jantares, peço a todos que distingam bem entre jantares de família pessoais e atividades de equipa organizadas pela empresa: a consoada de família da véspera de Natal não deve ser apresentada como despesa de jantar da empresa. Todos os reembolsos têm de ser verdadeiros e razoáveis; o departamento financeiro vai verificar rigorosamente.
+
+Além disso, já reembolsei todas as despesas com os presentes de Natal que solicitaram. Lembrem-se: os presentes servem para oferecer à família e aos amigos, transmitindo votos de festas, e não para tirar proveito próprio. Depois de comprados, têm de ser efetivamente oferecidos, não podem ficar para uso próprio. Se se verificar irregularidade, a empresa tratará o assunto com seriedade; em casos graves, a relação de cooperação será imediatamente rescindida. Ao oferecer os presentes, tirem fotografias e partilhem-nas comigo, para facilitar a confirmação da execução da atividade.
+
+Estou disposto a continuar a dar apoio a todos, mas espero também que valorizem esta confiança, cooperem com boa-fé, se respeitem mutuamente e mantenham em conjunto um bom ambiente na equipa.
+
+Esteves, [2026.12.25 14:41]
+[ Foto ]
+
+Jhonatan, [2026.12.25 15:26]
+irei distribuir meus presentes amanhã
+
+Ferr.:, [2026.12.25 15:31]
+Show
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+
+Claudilene, [2026.12.25 19:10]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/1b77f4131553d6ab0028ba275b74f97258db222c566997bbc28e8ee56753a217.png)
+[Contexto 2](../../assets/originals/bf6e58f84ba1e3e1816820f0f99b2acc6af720b431ee86cc2681b972805f622f.png)
+[Contexto 3](../../assets/originals/af01e7c7f5b7b29b5f648747dcac6c3d04adacc643345d237e694346de7e8cd4.png)
+[Contexto 4](../../assets/originals/bc3783b628bf627fe9d38723ae1b52ad989e6b31aa652acb6475326b05e56ce9.png)
+[Contexto 5](../../assets/originals/eb0caaa40af6e942343f6b969889e76667830db52c72e1b5cffbae1a6549ddc8.png)
+[Contexto 6](../../assets/originals/25bfab9b1275c492cbbaeba77090068c9010500b4c8f1503d92d1db1d72eec6e.png)
+[Contexto 7](../../assets/originals/0e142aeb218e9c08ecd8e09ed4ae2a2cb2c087e12c1b0251ea871fb6a6066f50.png)
+[Contexto 8](../../assets/originals/328a9b4a04d855ddc99b6615aaf995ac2c9d629ad9b533d306d589c904d16919.png)
+
