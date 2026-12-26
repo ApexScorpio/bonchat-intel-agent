@@ -7494,3 +7494,81 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/0e0630897552fd7f0cf135a887eb075548970304521fe38045cfd6222fac4912.png)
 [Contexto 8](../../assets/originals/0b4a7b84f7788bd7000a2192449243ffc103280e38a9e7edc34e3c3269a1cbfc.png)
 
+## Bloco 142
+
+[Imagem de contexto](../../assets/originals/d477ca73368a122d9ee13b8d32c5d28f97d89ace43c76549d37ff24866da45e6.png)
+
+```text
+Denis Cabral, [2026.12.25 11:27]
+[ Foto ]
+
+Denis Cabral, [2026.12.25 11:27]
+[ Foto ]
+
+TIMI, [2026.12.25 11:34]
+[ Foto ]
+
+TIMI, [2026.12.25 11:34]
+🎄 Um gesto de cuidado pode aquecer uma pessoa; uma partilha pode transmitir mais alegria.
+
+🎁 Os parceiros podem contactar proativamente os seus gestores para solicitar a comparticipação de despesas com prendas de Natal e partilhar a alegria festiva com os amigos próximos.
+
+❤️ Esperamos que o calor da TIMI não exista apenas dentro da equipa, mas que também chegue a mais amigos!
+
+agomedes, [2026.12.25 11:38]
+[ Foto ]
+
+agomedes, [2026.12.25 11:38]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0b4a7b84f7788bd7000a2192449243ffc103280e38a9e7edc34e3c3269a1cbfc.png)
+[Contexto 2](../../assets/originals/46cd80768c656e457a172316ad772be0a26b66a2df88740f9303162610be9148.png)
+[Contexto 3](../../assets/originals/af0913235656840ccdafa13988fcaf1bb1dbc150532b12fddee299ff5f3d03c1.png)
+[Contexto 4](../../assets/originals/b3ca7a0bdb1599dc3bb6e0dd5a06a4e0480d142167daa085f55fa69710977458.png)
+[Contexto 5](../../assets/originals/c62b1b3d39158737cfdaaec3d6a72f168d51ad155b9544a2053d0fb0f13ab669.png)
+[Contexto 6](../../assets/originals/64bf16c7372d892caed763b0605ef8c8dbb1bac9adf288d020dde5e59660dabb.png)
+[Contexto 7](../../assets/originals/f2fc2f1429c7730d5dad257c0b988b96e1046e4f9a22e493ffb630e1c13a416f.png)
+[Contexto 8](../../assets/originals/d477ca73368a122d9ee13b8d32c5d28f97d89ace43c76549d37ff24866da45e6.png)
+
+## Bloco 143
+
+[Imagem de contexto](../../assets/originals/3d45e536237b87c7bd6dec6163d36d4e98142546757fdbb6b602bb4bc44acba2.png)
+
+```text
+Salomé, [2026.12.25 11:21]
+[ Foto ]
+
+Aline, [2026.12.25 11:23]
+[ Foto ]
+
+Aline, [2026.12.25 11:25]
+Em meu nome e em nome de todos nós, obrigada LÍDER! Por queres que sejamos sempre melhores do que somos, e por nunca soltar as nossas mãos. 🤝🙌🍀
+
+João silva, [2026.12.25 11:26]
+bom dia
+
+Denis Cabral, [2026.12.25 11:26]
+Bom dia, família TIMI! ☀️🙏
+
+Denis Cabral, [2026.12.25 11:27]
+[ Foto ]
+
+Denis Cabral, [2026.12.25 11:27]
+[ Foto ]
+
+TIMI, [2026.12.25 11:34]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d477ca73368a122d9ee13b8d32c5d28f97d89ace43c76549d37ff24866da45e6.png)
+[Contexto 2](../../assets/originals/0ce8dfe4d86afff77597c5c70634fc97f18377fb15d43fad39aabb98621e0d5b.png)
+[Contexto 3](../../assets/originals/2dcdc39a04449077a7610f3fad97c43ed6aaf2957546fa643143249b84f85145.png)
+[Contexto 4](../../assets/originals/5d04c27b35b5da21e54bdb6ae431f7335c3fcacd87542e7970f2c42d49ec6941.png)
+[Contexto 5](../../assets/originals/39037dd1c43b981781e796ee61cc2017f668d9e67792a27782c7f46992fe45d9.png)
+[Contexto 6](../../assets/originals/05d5f0a85f7c14423b85cd1c40b11fbf1b18b18c0cec2d24ce56638b772fd9f9.png)
+[Contexto 7](../../assets/originals/50a2c7ae88d1c5c2f8738dba7acb68cd4bc4c7f9be80a928baa938e9d607ecff.png)
+[Contexto 8](../../assets/originals/3d45e536237b87c7bd6dec6163d36d4e98142546757fdbb6b602bb4bc44acba2.png)
+
