@@ -2911,3 +2911,81 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e4cb95a89f959b22a105069ceb27dc1f2eecc857021eadccde58d610b813a0b3.png)
 [Contexto 8](../../assets/originals/cf2a5b244b9f8d484778b746f0f4966683aae42fc355afb355b78f4176659a0c.png)
 
+## Bloco 36
+
+[Imagem de contexto](../../assets/originals/4ae3d0c442d8f64adcaba5dace8f8b4e81fa63477cabe265caf6f4d6fd37435c.png)
+
+```text
+Iris, [2026.12.25 15:30]
+[ Foto ]
+
+Rosana Sousa, [2026.12.25 15:32]
+Fez um trabalho excelente 👏🏻👏🏻
+
+Guilherme, [2026.12.25 15:35]
+Que ótimo trabalho 👏
+
+Dayana, [2026.12.25 15:35]
+[ Foto ]
+
+Dayana, [2026.12.25 15:35]
+[ Foto ]
+
+Dayana, [2026.12.25 15:35]
+[ Foto ]
+
+Dayana, [2026.12.25 15:35]
+[ Foto ]
+
+Dayana, [2026.12.25 15:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/cf2a5b244b9f8d484778b746f0f4966683aae42fc355afb355b78f4176659a0c.png)
+[Contexto 2](../../assets/originals/046daf106516009b85f87c3fee31a39a0e351cbc002673b1868b735c825b1fa9.png)
+[Contexto 3](../../assets/originals/e4331e26635a10b64f87c6c11561b99c1eb0858c72b5cbd8c7375293f470d4ec.png)
+[Contexto 4](../../assets/originals/324b4cf506c87bd29a1a71a05da94b4353906015c679b6745c45bb1ae2b8b7c4.png)
+[Contexto 5](../../assets/originals/643b05f2bc3866a5039029c515df9a56838db397cb0486c8c1b84f5b50636ff9.png)
+[Contexto 6](../../assets/originals/4665a4fda270a6cacdaef8e988643f2b2b5a3ca44d5c03da902249d248776b57.png)
+[Contexto 7](../../assets/originals/1ddcd35b3e6ab438e124c24476206387dcb9aaff79b21a269e06214dd1264225.png)
+[Contexto 8](../../assets/originals/4ae3d0c442d8f64adcaba5dace8f8b4e81fa63477cabe265caf6f4d6fd37435c.png)
+
+## Bloco 37
+
+[Imagem de contexto](../../assets/originals/28bc1c25a0bde1b0a50331ed19fe2b0823aec59eac6af751620f80e94a6d9284.png)
+
+```text
+PROSPERA, [2026.12.25 15:27]
+Mais um parceiro!!
+Parabéns
+
+Iris, [2026.12.25 15:30]
+[ Foto ]
+
+Iris, [2026.12.25 15:30]
+[ Foto ]
+
+Iris, [2026.12.25 15:30]
+[ Foto ]
+
+Rosana Sousa, [2026.12.25 15:32]
+Fez um trabalho excelente 👏🏻👏🏻
+
+Guilherme, [2026.12.25 15:35]
+Que ótimo trabalho 👏
+
+Dayana, [2026.12.25 15:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4ae3d0c442d8f64adcaba5dace8f8b4e81fa63477cabe265caf6f4d6fd37435c.png)
+[Contexto 2](../../assets/originals/d8cc833cb8611cdac6d48f605944800e59add0a818f7dbd7d378b0e43226dcaf.png)
+[Contexto 3](../../assets/originals/a89044c44a734409b8189d936469badd21bcfd1c80867b8ac43a382b45001529.png)
+[Contexto 4](../../assets/originals/dc6edcfd4c6605bc3adae4dc23078d71888ca8060985df08b15387560f3d960c.png)
+[Contexto 5](../../assets/originals/87b19d9d6519fdf2c390d6bf2cbfad03d299b39657bb2cded3cc34f32fc08263.png)
+[Contexto 6](../../assets/originals/0eccfbc6c03887bf880e44231b4abec4caaccd7aca5ea45673cb2a03a18cde38.png)
+[Contexto 7](../../assets/originals/8c701b148b3fa0827928f8dc4f35612861a3365dccbb1fb362d9a0df797aad7a.png)
+[Contexto 8](../../assets/originals/28bc1c25a0bde1b0a50331ed19fe2b0823aec59eac6af751620f80e94a6d9284.png)
+
