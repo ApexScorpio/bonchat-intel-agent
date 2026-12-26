@@ -7002,3 +7002,80 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/4b07a5bc28655681cf521c8ae28fabe74d630189b4da9b9112b8d04d0597cfeb.png)
 [Contexto 8](../../assets/originals/ba6056c5da4704f920e4d1b21e687f028a19c9a92445135daa097b460e5e8cac.png)
 
+## Bloco 130
+
+[Imagem de contexto](../../assets/originals/188fd6869c2ad9c7730ca04d47d063f6a47d31d7e58177235fcd68c0484c869d.png)
+
+```text
+Paulo Ramalho, [2026.12.25 12:07]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.25 12:07]
+mais umas prendas entregues
+
+Paulo Ramalho, [2026.12.25 12:07]
+[ Arquivo : 20261225_004841.mp4 ]
+
+Nuno Ferreira TIMI, [2026.12.25 12:09]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.25 12:09]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.25 12:09]
+[ Foto ]
+
+Nuno Ferreira TIMI, [2026.12.25 12:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ba6056c5da4704f920e4d1b21e687f028a19c9a92445135daa097b460e5e8cac.png)
+[Contexto 2](../../assets/originals/8641c81f0c84ec444b6ff2201947d46c7ab1cfe6a96e91523eb8100d85309ead.png)
+[Contexto 3](../../assets/originals/4a503c731413ab986943f47d22543a9042edb90ed74098f47dddd1115107b9ab.png)
+[Contexto 4](../../assets/originals/d789a87904b6943005c3f5b0ff5e90b5736cbd329809d7acd1a25d62814c0176.png)
+[Contexto 5](../../assets/originals/6ae161de90de1cfae2b14e2526f86a927403f744d8d314ee8dfec03e5bfadb85.png)
+[Contexto 6](../../assets/originals/ae6cbc0f02a75f876fb7884bdad860e79495bdf50efcd941127dbbd5b624f9a7.png)
+[Contexto 7](../../assets/originals/f8657378bad4d39bcc8a579f975f93d4d971ee3f1aafc8ebfa07b523463d91c0.png)
+[Contexto 8](../../assets/originals/188fd6869c2ad9c7730ca04d47d063f6a47d31d7e58177235fcd68c0484c869d.png)
+
+## Bloco 131
+
+[Imagem de contexto](../../assets/originals/351080a32f29c7707087020ce40eef3612a0a7e79463b36719be22f6286b94de.png)
+
+```text
+Paulo Ramalho, [2026.12.25 12:07]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.25 12:07]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.25 12:07]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.25 12:07]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.25 12:07]
+[ Foto ]
+
+Paulo Ramalho, [2026.12.25 12:07]
+mais umas prendas entregues
+
+Paulo Ramalho, [2026.12.25 12:07]
+[ Arquivo : 20261225_004841.mp4 ]
+
+Nuno Ferreira TIMI, [2026.12.25 12:09]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/9437e9413fd1145494f766d34f00071024b20f7a7fa594e9686f44809b6107c5.png)
+[Contexto 2](../../assets/originals/fd0a4efea9fe43827e08ae627160b7da6f37e8764180dfb8eeebc16d06bc220b.png)
+[Contexto 3](../../assets/originals/05a6cb766022a598968f4deabb2d8f555a97462426cd39923a8ee25b579384d5.png)
+[Contexto 4](../../assets/originals/87aa0f2894dbdfb9db8eb87b13e464770606230d9b5d37a6c927f7d2942741fa.png)
+[Contexto 5](../../assets/originals/aee09ccaa3b25ad1d0fc9c262622e44dfa23ba951d892adcbae5c202669520bc.png)
+[Contexto 6](../../assets/originals/7fee5d4a4c3e77f8d6965f00bc847af1c19031a5998ef9979b4abcc718277c4a.png)
+[Contexto 7](../../assets/originals/11217bb5036c6f78308e011ffd359b9957aab53be2b3d6fe1e8a5471b3b6a662.png)
+[Contexto 8](../../assets/originals/351080a32f29c7707087020ce40eef3612a0a7e79463b36719be22f6286b94de.png)
+
