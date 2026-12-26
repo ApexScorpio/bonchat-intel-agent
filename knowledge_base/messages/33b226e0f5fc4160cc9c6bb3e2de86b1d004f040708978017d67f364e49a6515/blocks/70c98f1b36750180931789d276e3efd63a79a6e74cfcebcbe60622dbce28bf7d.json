@@ -1,0 +1,80 @@
+{
+  "raw_text": "Iris, [2026.12.26 00:08]\r\n[ Foto ]\r\n\r\nIris, [2026.12.26 00:08]\r\n[ Vídeo ]\r\n\r\nIris, [2026.12.26 00:08]\r\nQuero deixar aqui minha gratidão ao senhor e a família TIMI, sem dúvidas esses foi o natal mais memorável pra me, proq pude proporcionar a algumas pessoas a benção de receber algo tão singelo mais com um imenso valor \r\nGratidão ao melhor gestor Alexey \r\nGratidão a TIMI \r\nEm 2027 tenho certeza plena que será um ano de grandes avanços",
+  "raw_sha256": "d6e6a6bab27866c232b5366c768502136f33a30d2cba1f769f304c632fdd7980",
+  "native_headers": [
+    {
+      "author": "Iris",
+      "date": "2026-12-26",
+      "time": "00:08",
+      "offset": 0
+    },
+    {
+      "author": "Iris",
+      "date": "2026-12-26",
+      "time": "00:08",
+      "offset": 38
+    },
+    {
+      "author": "Iris",
+      "date": "2026-12-26",
+      "time": "00:08",
+      "offset": 77
+    }
+  ],
+  "copy_menu_attempts": 1,
+  "copy_menu_point": [
+    713,
+    599
+  ],
+  "copy_menu_context": "selection",
+  "source": "bonchat_native_copy",
+  "channel": "Equipa de Agentes de Elite da TIMI",
+  "copied_at": "2026-12-26T00:26:40.428505",
+  "clipboard_owner_pid": 8288,
+  "selected_messages": 3,
+  "header_count_matches_selection": true,
+  "capture_mode": "native_selection_batch_v1",
+  "selection_trace": [
+    {
+      "count": 3,
+      "visible_controls": 2,
+      "begin_elapsed_seconds": 2.60278180000023,
+      "frame_hash": "a7430530db6e387e72bf5febc82433011f8dd5dcc5012eb44ae9b6d9e582f443"
+    }
+  ],
+  "copy_attempts": 1,
+  "copy_elapsed_seconds": 3.0909953999798745,
+  "elapsed_seconds": 7.145183699991321,
+  "viewport_proof": {
+    "kind": "exact_stationary_body_v1",
+    "body_rect": [
+      85,
+      120,
+      650,
+      630
+    ],
+    "before_sha256": "31a411988a1fde7890ee5f32aa97952aeb47da393dceb057bf60ee7361550c55",
+    "after_sha256": "31a411988a1fde7890ee5f32aa97952aeb47da393dceb057bf60ee7361550c55"
+  },
+  "group_confirmed_after_copy": true,
+  "batch_context_frames": [
+    {
+      "frame_hash": "a7430530db6e387e72bf5febc82433011f8dd5dcc5012eb44ae9b6d9e582f443",
+      "original_sha256": "9d76be38c3b8a79ba2c69a99694b54bf2890d9c028ff600410d6ac20b748f36a"
+    }
+  ],
+  "frame_hash": "a7430530db6e387e72bf5febc82433011f8dd5dcc5012eb44ae9b6d9e582f443",
+  "original_sha256": "9d76be38c3b8a79ba2c69a99694b54bf2890d9c028ff600410d6ac20b748f36a",
+  "scan_key": "33b226e0f5fc4160cc9c6bb3e2de86b1d004f040708978017d67f364e49a6515",
+  "block_id": "70c98f1b36750180931789d276e3efd63a79a6e74cfcebcbe60622dbce28bf7d",
+  "inherited_from_scan": "7769a05d3950c752947d6386c843dddd42b108b4bd7656d8fb072cdd54912d80",
+  "context_images": [
+    {
+      "frame_hash": "a7430530db6e387e72bf5febc82433011f8dd5dcc5012eb44ae9b6d9e582f443",
+      "original_sha256": "9d76be38c3b8a79ba2c69a99694b54bf2890d9c028ff600410d6ac20b748f36a",
+      "image": "knowledge_base/assets/originals/9d76be38c3b8a79ba2c69a99694b54bf2890d9c028ff600410d6ac20b748f36a.png"
+    }
+  ],
+  "context_image": "knowledge_base/assets/originals/9d76be38c3b8a79ba2c69a99694b54bf2890d9c028ff600410d6ac20b748f36a.png",
+  "context_image_kind": "conversation_screenshot"
+}
