@@ -2524,3 +2524,208 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/cee1099f6696c2171b62035d7a10fd99ed2417896e51cb773580a9c113f6698a.png)
 [Contexto 8](../../assets/originals/e51cbbd1c4170c5b1f0e11eef75d5485aadabc9958068b714d87242af52c84e1.png)
 
+## Bloco 42
+
+[Imagem de contexto](../../assets/originals/6d6da5a8f94b67c56878330c5d4d108164cdcdef07df3341785c2f15def840e6.png)
+
+```text
+Gustavo Gomes, [2026.12.25 21:19]
+[ Foto ]
+
+Lucas Santos, [2026.12.25 21:19]
+Construir equipa
+Vamos pra cima #TIMI
+
+monteiro dos reis, [2026.12.25 21:19]
+obrigado
+
+Lilia, [2026.12.25 21:19]
+Este Natal, descobri que a TIMI tem mais magia do que o próprio Pai Natal! 🎅🎄
+
+O Pai Natal trabalha apenas uma noite por ano, mas a nossa equipa TIMI trabalha, cresce e sonha todos os dias!
+
+Se hoje a sorte me trouxer um perfume, prometo que o sucesso da TIMI vai ficar ainda mais perfumado em Portimão! 😂🎁
+
+Feliz Natal, família TIMI! Que 2027 seja o nosso ano de grandes conquistas! ✨
+
+lauri, [2026.12.25 21:19]
+crescimento junto ao meu equipe
+
+Sílvia Diogo, [2026.12.25 21:19]
+Obrigada Theodore e Feliz Natal 🎄🧑‍🎄
+
+Leonor, [2026.12.25 21:19]
+Vou começar já a desenvolver a minha equipa. Não se esqueça do nosso desafio, Theodore: quero ser promovido a agente de nível 1 em cinco dias e receber o prémio de elite SS. Hoje, através da oferta de presentes, registei 10 novos parceiros
+
+Rodrigo Carvalho, [2026.12.25 21:19]
+Vamos construir e aumentar a equipa 👏🏻👏🏻👏🏻
+
+sandro, [2026.12.25 21:19]
+feliz natal para todos
+
+Ana, [2026.12.25 21:19]
+Feliz natal
+
+maria, [2026.12.25 21:19]
+feliz natal para todos
+
+Gustavo Gomes, [2026.12.25 21:19]
+feliz natal TIMI
+
+Suely Domingues, [2026.12.25 21:19]
+Nesse ano de 2027vamos pra cima recrutar membros para a equipe TIMI
+
+Gilberto, [2026.12.25 21:19]
+Feliz natal Theodore
+
+Tatiana, [2026.12.25 21:19]
+Feliz Natal
+
+Richar, [2026.12.25 21:19]
+[ Foto ]
+
+Taylor, [2026.12.25 21:19]
+Formar minha equipe para alcançar os objetivos
+
+YARA VARELA, [2026.12.25 21:19]
+Feliz Natal
+
+Issac Velozo, [2026.12.25 21:19]
+Obrigado Theodore Feliz Natal
+
+Armando, [2026.12.25 21:19]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e51cbbd1c4170c5b1f0e11eef75d5485aadabc9958068b714d87242af52c84e1.png)
+[Contexto 2](../../assets/originals/35ed08d0282149300fb0b5198b318da0f796d405df41b8b29e9b6b80c750266a.png)
+[Contexto 3](../../assets/originals/00e2476828cb2b1e713dd79ef6479fa64965417a2853023792f5b1b4cec5a194.png)
+[Contexto 4](../../assets/originals/a5254ce6c28fe2d38565465ede5ff83a8de99b06fa9d8243a0c804f09acb0626.png)
+[Contexto 5](../../assets/originals/6e2f610bab16cc34b9f22503500765713aaccaf40ed113ccc7e17f2020cd410d.png)
+[Contexto 6](../../assets/originals/2491de25819d9bae3a907e51aab584d2cd6f00bd446824128b180a555ea767cb.png)
+[Contexto 7](../../assets/originals/f1e08d44fbaba5692c7d39384df8118873c1b9b99d00249f0f57787c6b4efb6b.png)
+[Contexto 8](../../assets/originals/6d6da5a8f94b67c56878330c5d4d108164cdcdef07df3341785c2f15def840e6.png)
+
+## Bloco 43
+
+[Imagem de contexto](../../assets/originals/9da02f3a0160f7900d5d9082324ca6da9f2942447fd75db730a1b139001c5c96.png)
+
+```text
+João silva, [2026.12.25 21:18]
+OK
+
+Tiago, [2026.12.25 21:18]
+Obrigado Theodore
+
+Janaina Cordeiro, [2026.12.25 21:18]
+Feliz Natal
+
+Mily, [2026.12.25 21:18]
+Chegar a agenda
+
+simone, [2026.12.25 21:18]
+Feliz Natal a todos
+
+Célia, [2026.12.25 21:18]
+Obrigado Feliz Natal
+
+Juliana, [2026.12.25 21:18]
+[ Foto ]
+
+nuñez, [2026.12.25 21:19]
+Feliz natal
+
+lorena, [2026.12.25 21:19]
+feliz natal
+
+Ramos, [2026.12.25 21:19]
+okapa patrão
+
+Costa, [2026.12.25 21:19]
+Obrigado Theodore e um feliz natal a todos
+
+Armando, [2026.12.25 21:19]
+Boas festas
+
+Miranda, [2026.12.25 21:19]
+obrigado
+
+Marcia, [2026.12.25 21:19]
+Feliz natal a todos
+
+jbezerra, [2026.12.25 21:19]
+Feliz natal
+
+tom, [2026.12.25 21:19]
+feliz Natal pra todos
+
+diego, [2026.12.25 21:19]
+obrigado Theodore
+
+Edgar Afonso, [2026.12.25 21:19]
+estou quase chegar ajente 1
+
+Faria, [2026.12.25 21:19]
+obrigado.
+
+Dália Da Silva, [2026.12.25 21:19]
+Também irei construir uma equipa.
+
+Fernanda, [2026.12.25 21:19]
+boas festas Theodore
+
+Maria Soares, [2026.12.25 21:19]
+construir equipa
+
+Jose Balbino, [2026.12.25 21:19]
+Aumentar os meus rendimentos e construir equipa
+
+Juliana, [2026.12.25 21:19]
+hj teve mais entregas de prendas😃
+
+Agnalda, [2026.12.25 21:19]
+obrigada chefe
+
+Daisy, [2026.12.25 21:19]
+Feliz natal a todos
+
+alessandra, [2026.12.25 21:19]
+Construir uma equipa
+
+Elizângela 0linda, [2026.12.25 21:19]
+boa noite
+
+Adelino Sousa, [2026.12.25 21:19]
+Feliz Natal para todos.
+
+Gustavo Gomes, [2026.12.25 21:19]
+[ Foto ]
+
+Lucas Santos, [2026.12.25 21:19]
+Construir equipa
+Vamos pra cima #TIMI
+
+monteiro dos reis, [2026.12.25 21:19]
+obrigado
+
+Lilia, [2026.12.25 21:19]
+Este Natal, descobri que a TIMI tem mais magia do que o próprio Pai Natal! 🎅🎄
+
+O Pai Natal trabalha apenas uma noite por ano, mas a nossa equipa TIMI trabalha, cresce e sonha todos os dias!
+
+Se hoje a sorte me trouxer um perfume, prometo que o sucesso da TIMI vai ficar ainda mais perfumado em Portimão! 😂🎁
+
+Feliz Natal, família TIMI! Que 2027 seja o nosso ano de grandes conquistas! ✨
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/6d6da5a8f94b67c56878330c5d4d108164cdcdef07df3341785c2f15def840e6.png)
+[Contexto 2](../../assets/originals/4aaaf46cc294fd682d5f266293aadba4b8972ecb6cbfa06f65309c3a0ec299ed.png)
+[Contexto 3](../../assets/originals/77aa5d88f37f0da9e914c579d98eb7b17e3a62c53e6ce7c8101ed3116c3aaab3.png)
+[Contexto 4](../../assets/originals/d121d8999c418a7bbe96bd515e808126aa6f9016c538c430443f7ec5aa79e941.png)
+[Contexto 5](../../assets/originals/f7b5f432c4771ab58373d0735305e2aa9deba7d89be20bce15fabacfd5afd92f.png)
+[Contexto 6](../../assets/originals/533ff0c290e542f5a4659b6877de8a4cdac9bc7085e1024f50e851ff024b13be.png)
+[Contexto 7](../../assets/originals/c1637c6cd60acbb20d49dcfeaf69f4dc4bf206f49cf0ad2c71f3b5a25fca7018.png)
+[Contexto 8](../../assets/originals/9da02f3a0160f7900d5d9082324ca6da9f2942447fd75db730a1b139001c5c96.png)
+
