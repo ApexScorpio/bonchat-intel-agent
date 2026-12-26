@@ -7793,3 +7793,66 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/8952f6cff2c0178f13636dc6d966c816aaf4c2aa2f0c0b3fd3d2579995c25954.png)
 [Contexto 8](../../assets/originals/0ec6965d2ac5fba320dce4b24ca6d6213064f7f50ec8e1c22c2c239c74dad75e.png)
 
+## Bloco 126
+
+[Imagem de contexto](../../assets/originals/8dff53a8039d1b298debdac62a60b69962833965bf7268b1a823d4394efa46a7.png)
+
+```text
+TIMI, [2026.12.24 23:10]
+🔥Boas notícias, 🔥boas notícias, 🔥boas notícias!
+
+Um novo parceiro só precisa de 100 dólares para experimentar durante 3 dias os rendimentos de aluguer da bicicleta partilhada do dispositivo T4, ganhando 90 dólares.
+
+No fim do período de experiência, podemos ajudar o novo amigo a levantar 190 dólares.
+
+Se o novo amigo quiser juntar-se à tua equipa, pode usar este valor como desconto para comprar o dispositivo, precisando apenas de pagar a diferença.
+
+Período da atividade: de 24 de dezembro a 31 de janeiro.
+
+TIMI, [2026.12.24 23:11]
+[ Vídeo ]
+
+TIMI, [2026.12.24 23:11]
+[ Vídeo ]
+
+TIMI, [2026.12.24 23:12]
+[ Foto ]
+
+TIMI, [2026.12.24 23:12]
+🎄 TIMI｜Sorteio de sorte de Natal 🎁
+
+Durante o período da atividade, ao recrutar novos parceiros, além da comissão de recrutamento original, podes ainda obter oportunidades de sorteio adicionais!
+
+Ao recrutar um dispositivo T3, podes obter 1 oportunidade de sorteio;
+Ao recrutar um dispositivo T4, podes obter 3 oportunidades de sorteio;
+O novo amigo pode obter 1 oportunidade de sorteio;
+Ao recrutar um dispositivo T5, podes obter 3 oportunidades de sorteio;
+O novo amigo pode obter 2 oportunidades de sorteio;
+
+📅Período da atividade: 24 de dezembro — 3 de janeiro.
+
+Esperamos ver mais parceiros a receber os presentes que desejam.
+
+TIMI Mall — Administrador, [2026.12.25 10:04]
+[ Foto ]
+
+Edgar Afonso, [2026.12.25 10:05]
+[ Vídeo ]
+
+Lucas Passos, [2026.12.25 10:06]
+[ Vídeo ]
+
+Lucas Passos, [2026.12.25 10:06]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/0ec6965d2ac5fba320dce4b24ca6d6213064f7f50ec8e1c22c2c239c74dad75e.png)
+[Contexto 2](../../assets/originals/aa3ab2aa5db8aa4dbf0073c03a8cbab1d92c303c8f4e44ae9a21fde4bc589436.png)
+[Contexto 3](../../assets/originals/57e86fa5369bc14c0accd37efad8e54fcd904657d788ddf9ad0d9f232e7bf3d0.png)
+[Contexto 4](../../assets/originals/c06ca8e7deb714395449341f52421ada8707559e7cb0b8241cad5347816af9bc.png)
+[Contexto 5](../../assets/originals/64b7b3dbb0bd03ec930656af15a84a768f17781fdf180560e5bd1195634596fd.png)
+[Contexto 6](../../assets/originals/001a628c4ba6b0455d7c08fbc9f099b354eba96053aa4bf96c12d2d789facf19.png)
+[Contexto 7](../../assets/originals/6d27d2b180cf11d5a5d63c96a0f780f6e2b62cb803426f54065e455772d9dbee.png)
+[Contexto 8](../../assets/originals/8dff53a8039d1b298debdac62a60b69962833965bf7268b1a823d4394efa46a7.png)
+
