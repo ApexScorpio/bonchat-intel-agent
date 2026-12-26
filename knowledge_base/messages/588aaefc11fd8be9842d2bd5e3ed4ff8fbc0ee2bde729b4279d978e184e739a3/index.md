@@ -831,3 +831,124 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/2e9d90a6582a50320c78dcf371ee1925fe4b215e87c5364c8df180f19c5da4ef.png)
 [Contexto 8](../../assets/originals/b581de68e2593ba6b45de766ea3f45c62339b1cfb21c87b24d682b9595324665.png)
 
+## Bloco 14
+
+[Imagem de contexto](../../assets/originals/e19b667d617ad46950db569b3b89219a78ff5aa4daadd0c9e0ec31363af4adc8.png)
+
+```text
+Rui Santos, [2026.12.25 21:59]
+para sua informação somos 1100 parceiros na minha equipa, cerca de 130 agentes,  5, 4, 3, 2 1 e muitos juniores, acho que você ainda não percebeu quem eu sou, para estar aqui com opiniões ou suposições,  somos a maior equipa da timi, e com muita responsabilidade,  deveres e obrigações com a timi, ou seja também fizemos o nosso trabalho,  já você,  nem sei quem você e, mas vou fazer questão de tentar saber.  Hoje é um dia de festa,  dia de Natal. e parece que você seja uma pessoa amarga,  mesquinha que está a arranjar confusão aqui no grupo, tenta calma, coma, beba e aproveite o dia 
+😎😎😎🎅🎅🎅🎅🎅
+
+Sílvia Diogo, [2026.12.25 21:59]
+Certo, mas quem trata desse assunto é o Theodore.
+Ele não anda a dormir e também tem a ajuda de nós assistentes para isso, portanto acho desnecessário esta conversa de julgamentos e mau humor no grupo .
+
+Denis Cabral, [2026.12.25 22:00]
+Este é o espírito!!! 👏👏
+Aliás, sempre foi!!! 
+Inclusive, refeições entre amigos e equipes. 🤷‍♂️ O momento é propício!
+ Abusos, exageros e críticas negativa sempre  estimularão polêmicas. Mas o bem que aqui é maioria, sempre presiste e avança. Até faz lembrar aquele ditado popular da caravana que passa... 🤷‍♂️🙄
+
+Andreia Lima, [2026.12.25 22:00]
+Boa noite pessoal
+
+Francisco, [2026.12.25 22:01]
+Sim, exatamente. Temos de aproveitar bem a oportunidade que a TIMI e o Theodore nos deram.
+
+Leonor, [2026.12.25 22:01]
+Ter muita gente não significa ser o melhor. Nunca vi os seus vídeos. Diz que é a maior equipa — como é que o prova?
+
+Denis Cabral, [2026.12.25 22:01]
+[ Foto ]
+
+Rhayssa, [2026.12.25 22:02]
+E sabe quem são da equipa dele? Preocupe-se com a sua equipa!
+
+Duarte, [2026.12.25 22:03]
+Todos têm o direito de expressar a sua opinião. Mas o que todos fazem está à vista de todos; ajudar a TIMI a desenvolver-se e a formar agentes de nível mais elevado é a forma de ajudar o Theodore a consolidar a sua posição de melhor gestor.
+
+Sílvia Diogo, [2026.12.25 22:03]
+Pode acabar com julgamentos aqui no grupo por favor.
+se quer continuar essa conversa faça em privado.
+
+Marisa, [2026.12.25 22:03]
+Um bocadinho inconveniente. um bocadinho de açúcar ajudava. 
+Senhora que azeda, viva a vida
+
+Leonor, [2026.12.25 22:04]
+Então este grupo não está aberto para se comunicar?
+
+Martim, [2026.12.25 22:05]
+Acho que amanhã vou fazer melhor do que hoje. Hoje ofereci 10 presentes e três pessoas registaram-se, amanhã vou esforçar-me mais.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b581de68e2593ba6b45de766ea3f45c62339b1cfb21c87b24d682b9595324665.png)
+[Contexto 2](../../assets/originals/8e11171a9730ca38f575f00a44f4e41c1d0dbbc0e2cbcc66a17cebb96a5c383f.png)
+[Contexto 3](../../assets/originals/829001c5b3533cbe74423ce6ac88554a8075d4ea00a9dc55f64165b12f05c272.png)
+[Contexto 4](../../assets/originals/64911909d86804411681e45227d953909ecfea9b31052d4c4bb461e05bfe742a.png)
+[Contexto 5](../../assets/originals/d3d540d8e8568dfcebb15dcc9c5f04aa6155454409b675c8b0af098edc6e9388.png)
+[Contexto 6](../../assets/originals/408db41b71374bb76b444762f706311fe4d964722c1c563cd37b56cdac8044d2.png)
+[Contexto 7](../../assets/originals/a9ba5e9320f4cc4de5d24e845fd103ccc28677314fdef9674284fc742e74bf2f.png)
+[Contexto 8](../../assets/originals/e19b667d617ad46950db569b3b89219a78ff5aa4daadd0c9e0ec31363af4adc8.png)
+
+## Bloco 15
+
+[Imagem de contexto](../../assets/originals/3074551c15a067ddc424d9eeef0ed0815f0cfe6a624a2fcd532ed9f7e17b46ad.png)
+
+```text
+Tiago, [2026.12.25 21:53]
+amanhã vou preparar panfleto e divulgar a marca
+
+Leonor, [2026.12.25 21:53]
+Sei que a sua equipa tem muita gente, até mais de 500 pessoas. Mas não vi os presentes de Natal da vossa equipa — são pouquíssimos.😁
+
+sandro, [2026.12.25 21:54]
+mais a timi não tava de ferias
+
+Sílvia Diogo, [2026.12.25 21:54]
+Lá por ter oferecido e dado a conhecer a empresa não quer dizer que são todos obrigados a aderir.
+Ninguém obriga ninguém a entrar na empresa.
+Portanto não estando na "pele" das outras pessoas não se deve julgar ninguém.
+
+Perpétua, [2026.12.25 21:54]
+[ Foto ]
+
+Tiago, [2026.12.25 21:55]
+@Sílvia Diogo exato podemos divulgar oferecer falar bem da marca deixando as pessoas à vontade para adquirir os equipamentos
+
+Ediney007, [2026.12.25 21:55]
+boa noite
+
+Sílvia Diogo, [2026.12.25 21:56]
+É isso mesmo
+
+Leonor, [2026.12.25 21:57]
+A TIMI é uma empresa de bicicletas partilhadas, mas aos olhos de algumas pessoas parece ter-se tornado uma instituição de caridade — que usa a bondade dos outros para se promover a si própria.
+
+Rui Santos, [2026.12.25 21:59]
+para sua informação somos 1100 parceiros na minha equipa, cerca de 130 agentes,  5, 4, 3, 2 1 e muitos juniores, acho que você ainda não percebeu quem eu sou, para estar aqui com opiniões ou suposições,  somos a maior equipa da timi, e com muita responsabilidade,  deveres e obrigações com a timi, ou seja também fizemos o nosso trabalho,  já você,  nem sei quem você e, mas vou fazer questão de tentar saber.  Hoje é um dia de festa,  dia de Natal. e parece que você seja uma pessoa amarga,  mesquinha que está a arranjar confusão aqui no grupo, tenta calma, coma, beba e aproveite o dia 
+😎😎😎🎅🎅🎅🎅🎅
+
+Sílvia Diogo, [2026.12.25 21:59]
+Certo, mas quem trata desse assunto é o Theodore.
+Ele não anda a dormir e também tem a ajuda de nós assistentes para isso, portanto acho desnecessário esta conversa de julgamentos e mau humor no grupo .
+
+Denis Cabral, [2026.12.25 22:00]
+Este é o espírito!!! 👏👏
+Aliás, sempre foi!!! 
+Inclusive, refeições entre amigos e equipes. 🤷‍♂️ O momento é propício!
+ Abusos, exageros e críticas negativa sempre  estimularão polêmicas. Mas o bem que aqui é maioria, sempre presiste e avança. Até faz lembrar aquele ditado popular da caravana que passa... 🤷‍♂️🙄
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e19b667d617ad46950db569b3b89219a78ff5aa4daadd0c9e0ec31363af4adc8.png)
+[Contexto 2](../../assets/originals/ee00472d9869f0fd2fbae046d61979e60328de316e07eb835f9292962e35fca0.png)
+[Contexto 3](../../assets/originals/706976bedf4e36c094317ebe26706df42e8669382d94442c2c0eece7af32d57d.png)
+[Contexto 4](../../assets/originals/a82a9c8102eb9874cff50b9bc40c53283cfe533d565eaf0f41303828e4c3a19b.png)
+[Contexto 5](../../assets/originals/868d0791a873f9dda3f8d3cef86dd9ee81ad5cf0bcced8a4899f624c5790ce29.png)
+[Contexto 6](../../assets/originals/4506fe44915751235be808fe7597da7690672f6bbe0c8030bc18fe6ed2b71b24.png)
+[Contexto 7](../../assets/originals/280e813006dc448d930aa2479b049707c104c954fd592151b36b28cf2ae0f44d.png)
+[Contexto 8](../../assets/originals/3074551c15a067ddc424d9eeef0ed0815f0cfe6a624a2fcd532ed9f7e17b46ad.png)
+
