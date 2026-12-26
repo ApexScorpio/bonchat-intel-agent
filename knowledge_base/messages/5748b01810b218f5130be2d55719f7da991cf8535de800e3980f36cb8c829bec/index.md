@@ -6822,3 +6822,82 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/693191ef81ab545ac3e59aa6f099b8568384251a38d5c58856cbb725572ed7cc.png)
 [Contexto 8](../../assets/originals/e53c1c6d1b94c736205517e5d304052b31c44a5ab02dca4941038c61628a71e4.png)
 
+## Bloco 104
+
+[Imagem de contexto](../../assets/originals/2d204043ee876cc9514ed1070390c832712f138756b3c12c86871eea0fdd0c60.png)
+
+```text
+Aline, [2026.12.25 11:16]
+[ Foto ]
+
+Aline, [2026.12.25 11:16]
+[ Foto ]
+
+Aline, [2026.12.25 11:16]
+[ Foto ]
+
+Aline, [2026.12.25 11:16]
+A TIMI foi para as ruas desejar feliz natal a todos, com prendinhas ❤️
+
+Alda, [2026.12.25 11:19]
+Feliz Natal
+
+David, [2026.12.25 11:23]
+Bom dia
+
+Oliveira, [2026.12.25 11:23]
+[ Foto ]
+
+Oliveira, [2026.12.25 11:23]
+[ Foto ]
+
+Oliveira, [2026.12.25 11:23]
+[ Vídeo ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e53c1c6d1b94c736205517e5d304052b31c44a5ab02dca4941038c61628a71e4.png)
+[Contexto 2](../../assets/originals/4ca1c282f51dac3d6ae3084598917e6a4ceca7081dfa488d1000f814a4d2993f.png)
+[Contexto 3](../../assets/originals/5bf75b0535c11282c0cf3e405577ded1c98adea2b24062fd43a6c1913c9cd9d3.png)
+[Contexto 4](../../assets/originals/a64ce2e9b64ede1826486745dfe32313d5cac3669a1252647804929082f1b55d.png)
+[Contexto 5](../../assets/originals/79018e78cbd18ab48fac98890520b69c084d214552e1b8b39f94f820ad3fbb61.png)
+[Contexto 6](../../assets/originals/057412b85ab08f3b8970c47da55a1c238aa009de6fce080f5e75a9f53406ffcb.png)
+[Contexto 7](../../assets/originals/990ab46714917daa2a0f3062d0c3a2e3657e48b2800bb8288254fad5297b31fe.png)
+[Contexto 8](../../assets/originals/aa6c5794f7e7558ecbee5d1ff5a060a2e2f31be42e9059e54b624a4e8ba8132e.png)
+[Contexto 9](../../assets/originals/2d204043ee876cc9514ed1070390c832712f138756b3c12c86871eea0fdd0c60.png)
+
+## Bloco 105
+
+[Imagem de contexto](../../assets/originals/8be0dab4117580c035d9224138d6aa9b3a940bc98916699dfdc155cac4f68845.png)
+
+```text
+Aline, [2026.12.25 11:16]
+[ Foto ]
+
+Aline, [2026.12.25 11:16]
+[ Foto ]
+
+Aline, [2026.12.25 11:16]
+[ Foto ]
+
+Aline, [2026.12.25 11:16]
+[ Foto ]
+
+Aline, [2026.12.25 11:16]
+[ Foto ]
+
+Aline, [2026.12.25 11:16]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/2d204043ee876cc9514ed1070390c832712f138756b3c12c86871eea0fdd0c60.png)
+[Contexto 2](../../assets/originals/8f273c9ec4c33862f3e2ff0599fe9a701f18396d0fbcafb2f586fceeb561999d.png)
+[Contexto 3](../../assets/originals/55b3ee8a0709c948d6c1c2d6eb0b67170f2a7d437db451c843a558471f344ea6.png)
+[Contexto 4](../../assets/originals/d450758001e34c96d214e2b9986716682a7e61b7f7b77eedc8939b1a759ece14.png)
+[Contexto 5](../../assets/originals/8aa26837d62b889624aa40184582080e5429e84bf0fa33e8a83c651c74cff50d.png)
+[Contexto 6](../../assets/originals/14c87b7e777264b98b848c509ef07f6411f5685a39a7b2b8cc1b57179b8693df.png)
+[Contexto 7](../../assets/originals/2c5cd9dc2e25c8dda11c6de216581f5a5921d25ea622111afea6cb81e245984d.png)
+[Contexto 8](../../assets/originals/782401b887063c1c95371e57e46244f810c133b61463bbe4a6fb5940c2e878bd.png)
+[Contexto 9](../../assets/originals/8be0dab4117580c035d9224138d6aa9b3a940bc98916699dfdc155cac4f68845.png)
+
