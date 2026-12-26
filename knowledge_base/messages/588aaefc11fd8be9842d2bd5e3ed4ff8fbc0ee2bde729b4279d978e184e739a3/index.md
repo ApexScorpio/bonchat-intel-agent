@@ -952,3 +952,118 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/280e813006dc448d930aa2479b049707c104c954fd592151b36b28cf2ae0f44d.png)
 [Contexto 8](../../assets/originals/3074551c15a067ddc424d9eeef0ed0815f0cfe6a624a2fcd532ed9f7e17b46ad.png)
 
+## Bloco 16
+
+[Imagem de contexto](../../assets/originals/fceb3c4c3b348ff588999fd84ccb41bfab03e1d4d38d15b9e8fac56103a7180b.png)
+
+```text
+Leonor, [2026.12.25 21:39]
+Se ofereceu dez presentes e não conseguiu desenvolver nem um único membro registado, então está certamente a desviar fundos da empresa. Porque os membros não precisam de trocar presentes entre si, podem comprá-los eles próprios, e também não podem ser oferecidos a estranhos. Então porque é que entre amigos e colegas não se consegue desenvolver nem um? Isto mostra que há problemas com muitas pessoas. Este é um tema de que falei com o Theodore. O Theodore não vai culpar ninguém, mas eu considero que isto não está certo.
+
+Tiago, [2026.12.25 21:40]
+[ Foto ]
+
+Tiago, [2026.12.25 21:40]
+nossa confraternização foi top
+
+Tiago, [2026.12.25 21:41]
+obrigado o meu gestor Theodore
+
+Tiago, [2026.12.25 21:42]
+melhor gestor
+
+Duarte, [2026.12.25 21:43]
+Espero que o Theodore possa investigar e verificar este assunto o mais depressa possível. Relativamente às pessoas que, sem autorização, desviaram fundos da empresa ou utilizaram recursos da empresa para assuntos pessoais, a empresa tem de tratar o assunto com seriedade. Uma vez confirmado, devem ser imediatamente destituídas das suas funções ou cessada a relação laboral, sem qualquer tolerância, para salvaguardar os interesses da empresa e o sistema de gestão.
+
+Rui Santos, [2026.12.25 21:45]
+Duarte tenha calma, o Theodore não anda a dormir,  temos detectado varios casos,  a quem os reembolsos foram cancelados,
+
+Carlos, [2026.12.25 21:45]
+Sim, considero isto muito razoável. Há pessoas que são realmente muito más; até consigo ver que hoje ainda há quem esteja a pedir reembolso de despesas de jantares. É engraçado — hoje não é dia de atividade/festival?😆
+
+Rui Santos, [2026.12.25 21:48]
+temos detectado até jantares que não existiram e meteram as imagens feitas por IA, mas esquecem se que nas imagens conseguimos detectar certas situações
+
+Denis Cabral, [2026.12.25 21:48]
+Pensei que eu poderia amenizar seu comentário dúbio mas com pitada discreta de bom humor. Ledo engano o meu... 🤦‍♂️ realmente era negativismo mesmo.
+
+Sílvia Diogo, [2026.12.25 21:49]
+Atenção pois os jantares é a pedido do Theodore para organizarem, claro que segundo os critérios da empresa.
+E também foi pedido para terem atenção nas porções per capita e separar da fatura das compras para casa .
+Aqui ninguém anda a dormir e muito menos o Theodore.
+Tentar podem tentar mas conseguir já é outro assunto e as consequências são aplicadas.
+
+Tiago, [2026.12.25 21:49]
+Sim, também vi muitas pessoas a usar o jantar de Natal como se fosse o seu jantar de divulgação da TIMI. A noite de Natal é em si uma boa oportunidade para estarmos reunidos com a família; no jantar disse a um familiar meu que me juntei à TIMI e que o rendimento diário é de 30 dólares, e ele disse-me que amanhã também quer participar, por isso apresentei-lhe a atividade atual do período de experiência de 100USDT. Acredito que ele se vai juntar a nós depois de terminado o período de experiência.
+
+Leonor, [2026.12.25 21:51]
+Algumas pessoas pediram 20 ou 30 presentes de Natal para oferecer, mas porque continuam ainda a ser agentes júnior? Esta questão precisa de ser pensada seriamente.
+
+Tiago, [2026.12.25 21:52]
+Considero que ele está apenas a aproveitar o benefício de reembolso dos presentes de Natal desta vez da TIMI para construir uma imagem para si próprio, deixando de lado a divulgação da TIMI.
+
+Tiago, [2026.12.25 21:53]
+amanhã vou preparar panfleto e divulgar a marca
+
+Leonor, [2026.12.25 21:53]
+Sei que a sua equipa tem muita gente, até mais de 500 pessoas. Mas não vi os presentes de Natal da vossa equipa — são pouquíssimos.😁
+
+sandro, [2026.12.25 21:54]
+mais a timi não tava de ferias
+
+Sílvia Diogo, [2026.12.25 21:54]
+Lá por ter oferecido e dado a conhecer a empresa não quer dizer que são todos obrigados a aderir.
+Ninguém obriga ninguém a entrar na empresa.
+Portanto não estando na "pele" das outras pessoas não se deve julgar ninguém.
+
+Perpétua, [2026.12.25 21:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/3074551c15a067ddc424d9eeef0ed0815f0cfe6a624a2fcd532ed9f7e17b46ad.png)
+[Contexto 2](../../assets/originals/99fe65bef9a4b0adfcac1d4220e8b533e6ba7bb703ea0a5ad846e7270e49af16.png)
+[Contexto 3](../../assets/originals/0206dd7c94a9ff97738b7facc5b13c4cc32cfd603527c68afbec1665c259ae0d.png)
+[Contexto 4](../../assets/originals/c3bca07484f4bc49dd3f2caf540d0e392e3af32e95dc7f35618ba37247857a37.png)
+[Contexto 5](../../assets/originals/1090b194e362a9414e5d2b457fdf2e5d822c8ab6615d864f60d955a2b1304221.png)
+[Contexto 6](../../assets/originals/957b737b516342f9546fbeb12c56610efb424b3fbb0515c5e911936cb296708e.png)
+[Contexto 7](../../assets/originals/706d3d365ceaf05cc5eb83069d0b3642546417759c9a6412e910be38ba0fdc2d.png)
+[Contexto 8](../../assets/originals/fceb3c4c3b348ff588999fd84ccb41bfab03e1d4d38d15b9e8fac56103a7180b.png)
+
+## Bloco 17
+
+[Imagem de contexto](../../assets/originals/93e14e75576ce775bcb96468184d096d6ed6f050ea7e5653a429edad304f12a8.png)
+
+```text
+heliodoro, [2026.12.25 21:38]
+[ Foto ]
+
+heliodoro, [2026.12.25 21:38]
+[ Foto ]
+
+heliodoro, [2026.12.25 21:38]
+[ Foto ]
+
+Leonor, [2026.12.25 21:39]
+Se ofereceu dez presentes e não conseguiu desenvolver nem um único membro registado, então está certamente a desviar fundos da empresa. Porque os membros não precisam de trocar presentes entre si, podem comprá-los eles próprios, e também não podem ser oferecidos a estranhos. Então porque é que entre amigos e colegas não se consegue desenvolver nem um? Isto mostra que há problemas com muitas pessoas. Este é um tema de que falei com o Theodore. O Theodore não vai culpar ninguém, mas eu considero que isto não está certo.
+
+Tiago, [2026.12.25 21:40]
+[ Foto ]
+
+Tiago, [2026.12.25 21:40]
+nossa confraternização foi top
+
+Tiago, [2026.12.25 21:41]
+obrigado o meu gestor Theodore
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/fceb3c4c3b348ff588999fd84ccb41bfab03e1d4d38d15b9e8fac56103a7180b.png)
+[Contexto 2](../../assets/originals/d3122c6d5cfbf6a66ae5155e5afd7eb2d865ac09e73a92200fd84024fdfd25fe.png)
+[Contexto 3](../../assets/originals/71874e9de3e29d6ad40330e31b0690e9c55809a165a884bebd41c51e7c6886ac.png)
+[Contexto 4](../../assets/originals/24176778b4d370e774e61b7ec8c342f54a928ba89aea91dc40b64ed48af30beb.png)
+[Contexto 5](../../assets/originals/cfc1b9e6995632767b9bf1b3ef59062d7bd03ff1fc75a1ff118c7fbe7bfe1768.png)
+[Contexto 6](../../assets/originals/94c242a8b3033871a5f781ea09056a27c776eef05ba6e1d60ed97e73926c8857.png)
+[Contexto 7](../../assets/originals/11edfe7ec244d5fcee1ac47b884eb825d263b0d73f5d106cc378f6f31928d408.png)
+[Contexto 8](../../assets/originals/93e14e75576ce775bcb96468184d096d6ed6f050ea7e5653a429edad304f12a8.png)
+
