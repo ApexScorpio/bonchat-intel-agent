@@ -1402,3 +1402,137 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/9eb0ee287fa29c4b95b8a63bcb044198c84ea7a193e05e53c276f87b2351979a.png)
 [Contexto 8](../../assets/originals/d2c4bb79bd2fc2869934f0d51305494bb76fdc272ac4daf3cee1fc2b7f4df8b2.png)
 
+## Bloco 26
+
+[Imagem de contexto](../../assets/originals/215204fabe353dc8b773611003cd652272407eb0e385107f61f79dae9da05f13.png)
+
+```text
+Lilia, [2026.12.25 21:28]
+[ Foto ]
+
+Cabrita, [2026.12.25 21:29]
+Feliz natal a toda a familia Timi 🙏
+
+Ferr.:, [2026.12.25 21:29]
+Show
+
+Santos, [2026.12.25 21:29]
+Boa noite
+
+Fernanda, [2026.12.25 21:29]
+obgado
+
+sandro, [2026.12.25 21:30]
+boa noite amigos
+
+Josephine Finney, [2026.12.25 21:30]
+Haha, podemos passar essa situação ao Theodore, porque muita gente está a tentar sacar dinheiro da empresa de forma abusiva.
+
+Ferr.:, [2026.12.25 21:30]
+[ Vídeo ]
+
+Ferr.:, [2026.12.25 21:30]
+[ Vídeo ]
+
+Ferr.:, [2026.12.25 21:30]
+[ Vídeo ]
+
+Ferr.:, [2026.12.25 21:30]
+[ Vídeo ]
+
+Ferr.:, [2026.12.25 21:30]
+[ Vídeo ]
+
+Ferr.:, [2026.12.25 21:30]
+[ Foto ]
+
+Leonor, [2026.12.25 21:30]
+Gosto de uma frase que o Theodore disse: tudo o que fazemos serve para nos ajudar a crescer; se não conseguirmos aproveitar bem os recursos que temos nas mãos, então nada do que fizermos terá sentido.
+
+Carlos Fernandes, [2026.12.25 21:30]
+ganhei zero
+
+Rui Santos, [2026.12.25 21:31]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f5b99c0b001603e63afddb0c110323c76319672cb51e91d2796c60e6b3b130e9.png)
+[Contexto 2](../../assets/originals/63e221e43af460d7732a0059be6a0667e873f1223a5cceccc183392f35fa2fd7.png)
+[Contexto 3](../../assets/originals/643fcef68f6a992ec33f367a484248eaa285510b0ec9c8fc5b4c4945440499e6.png)
+[Contexto 4](../../assets/originals/f6c8a8c66c7d4541d22d795e2823549262f2363ae3551661441fc63cb2fd143d.png)
+[Contexto 5](../../assets/originals/8bd100049bfaf6afe5e7c92f49d0c811eb567f555b438998622f5b3e21c9c2f0.png)
+[Contexto 6](../../assets/originals/f6ce9945bde5acea2cf8100b3b96f7fe7dae917990a942343e18d35b181744d3.png)
+[Contexto 7](../../assets/originals/a4a5d757bf36b1a2a5c401d2b2834a5ebad0f4d403cb765b56e615cbe4dc819f.png)
+[Contexto 8](../../assets/originals/215204fabe353dc8b773611003cd652272407eb0e385107f61f79dae9da05f13.png)
+
+## Bloco 27
+
+[Imagem de contexto](../../assets/originals/0c33117ea796240b9b8e4ead4b87ff8d117a7717852f1745f3c3885d0bfd02b8.png)
+
+```text
+Leonor, [2026.12.25 21:27]
+Vi que algumas pessoas ofereceram muitos presentes. Não sei se tiveram algum efeito — talvez tenham sido todos comidos por elas próprias😂
+
+agomedes, [2026.12.25 21:27]
+1.26 obrigado
+
+Regivaldo, [2026.12.25 21:27]
+0.81
+
+Denis Cabral, [2026.12.25 21:27]
+🤑🎉🥳🤑 👏👏
+
+Regivaldo, [2026.12.25 21:27]
+obg Theodore
+
+Margarida, [2026.12.25 21:27]
+feliz natal familia Timi 🎅💝
+
+Agnalda, [2026.12.25 21:27]
+mix
+
+Lucas, [2026.12.25 21:28]
+Feliz natal
+
+Patrícia, [2026.12.25 21:28]
+Haha, também acho o mesmo. Muita gente ofereceu imensos presentes e não teve efeito nenhum. Acho que devíamos tirar-lhes o dinheiro de volta. 😁😁
+
+Alice, [2026.12.25 21:28]
+[ Foto ]
+
+Lilia, [2026.12.25 21:28]
+[ Foto ]
+
+Lilia, [2026.12.25 21:28]
+[ Foto ]
+
+Cabrita, [2026.12.25 21:29]
+Feliz natal a toda a familia Timi 🙏
+
+Ferr.:, [2026.12.25 21:29]
+Show
+
+Santos, [2026.12.25 21:29]
+Boa noite
+
+Fernanda, [2026.12.25 21:29]
+obgado
+
+sandro, [2026.12.25 21:30]
+boa noite amigos
+
+Josephine Finney, [2026.12.25 21:30]
+Haha, podemos passar essa situação ao Theodore, porque muita gente está a tentar sacar dinheiro da empresa de forma abusiva.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/215204fabe353dc8b773611003cd652272407eb0e385107f61f79dae9da05f13.png)
+[Contexto 2](../../assets/originals/dfccb3f51567c43a4ea6615bcd1074cc0f8f6ae7842b45f9dcee8bd8379ded32.png)
+[Contexto 3](../../assets/originals/aa0cb44d634e73837c959c52b99999a07d8f43b4254b84d963138f53104de1ef.png)
+[Contexto 4](../../assets/originals/b4e4f6a543c525a0bbfc3c0625003ddf79e21b04ce5aea3180ba43594ce7f609.png)
+[Contexto 5](../../assets/originals/16b16cad78c24e321dc84734eff4d9956f69f7525cf00d93f58363c218b43938.png)
+[Contexto 6](../../assets/originals/a56d75ff355b2a417ff2d7e6729d6cb92e6b1d9229f62ebd90a355c9b4d82b59.png)
+[Contexto 7](../../assets/originals/7120269d99255da046ecfcae1992950640c3423e4897f24de1684e03d571b98b.png)
+[Contexto 8](../../assets/originals/0c33117ea796240b9b8e4ead4b87ff8d117a7717852f1745f3c3885d0bfd02b8.png)
+
