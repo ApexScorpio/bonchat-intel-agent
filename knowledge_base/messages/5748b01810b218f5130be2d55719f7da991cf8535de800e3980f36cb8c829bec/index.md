@@ -1860,3 +1860,235 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/c2baa63dd7549fe1b10ea7b3f54a9af8d4aab97e95cc74f0128dfc22ee641cc2.png)
 [Contexto 8](../../assets/originals/04e5fb27a8dd47ee7e79e308a39ce76b74b575f9d2108cf7eec0ae0a0275b60e.png)
 
+## Bloco 24
+
+[Imagem de contexto](../../assets/originals/e23dc2f697dad2360fdc9ec62da57324728937ec960bb7d99d31738a7dc53942.png)
+
+```text
+Costa, [2026.12.25 16:12]
+[ Foto ]
+
+Carlos, [2026.12.25 16:12]
+dinheiro
+
+Guilherme, [2026.12.25 16:12]
+iPhone 18
+
+João, [2026.12.25 16:12]
+iPhone 18
+
+Meire, [2026.12.25 16:12]
+a t5
+
+Junior, [2026.12.25 16:12]
+dinheiro
+
+Costa, [2026.12.25 16:12]
+[ Foto ]
+
+Victor, [2026.12.25 16:12]
+T5
+
+Hernani, [2026.12.25 16:12]
+t8
+
+Rogerio, [2026.12.25 16:12]
+TV
+
+cardoso, [2026.12.25 16:12]
+BMW série 5
+
+Ana pimpão, [2026.12.25 16:12]
+iPhone 18
+
+Mungongo, [2026.12.25 16:12]
+T4
+
+OC, [2026.12.25 16:12]
+3 dias T7
+
+Reg, [2026.12.25 16:12]
+t8
+
+Jadhy, [2026.12.25 16:12]
+dinheiro,  iphone
+
+Sam, [2026.12.25 16:12]
+Um iphone
+
+Leopoldino Matranga, [2026.12.25 16:12]
+iPhone 18
+
+Jessica, [2026.12.25 16:12]
+dinheiro
+
+Mariana, [2026.12.25 16:12]
+iPhone 18
+
+Mirik, [2026.12.25 16:12]
+iPhone 18
+
+eduardo, [2026.12.25 16:12]
+Dinheiro
+
+Luiz Medeiros, [2026.12.25 16:12]
+IPhone 18
+
+Gouveia, [2026.12.25 16:12]
+T8
+
+Ana Clara, [2026.12.25 16:12]
+dinheiro
+
+ANGELINA GOMEZ, [2026.12.25 16:12]
+iPhone
+
+Denis Cabral, [2026.12.25 16:12]
+iPphone
+
+Eduardo, [2026.12.25 16:12]
+iPhone 18
+
+Rosi Soares, [2026.12.25 16:12]
+iPhone duo
+
+Agnalda, [2026.12.25 16:12]
+iPhone 18
+
+paka, [2026.12.25 16:12]
+iPhone 18
+
+Guilherme, [2026.12.25 16:12]
+iPhone 18
+
+Rodrigo, [2026.12.25 16:12]
+t4
+
+Nanda, [2026.12.25 16:12]
+t8
+
+Quaresma Vaz, [2026.12.25 16:12]
+T8
+
+Jefferson, [2026.12.25 16:12]
+iPhone 18
+
+Diane, [2026.12.25 16:12]
+iPhone
+
+Fénix Infinity, [2026.12.25 16:12]
+T8
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/b78205829956a6891f70226821c568003db55c266eb4a85c1d8abebc7d3c4115.png)
+[Contexto 2](../../assets/originals/d27ec9469867e944d44ea40d53849434f98674565346cc95064f6b9644282f05.png)
+[Contexto 3](../../assets/originals/0adaa36a80d1269f9df56f601608b4e0af48f27b5595d80d91203747b04734a1.png)
+[Contexto 4](../../assets/originals/e7af82f0e6bfcef9f058b10a3d521674bbbafeab58c704e3ecb3bc4613a092ae.png)
+[Contexto 5](../../assets/originals/5e5b28308312a38c618b22c44694ea216b1c6a612ee83eae656656bf478e07cc.png)
+[Contexto 6](../../assets/originals/d2b2ffc1dab5367fad1f6d6d3d2ad3859a7fcb6e48dfabaa0fff263c073813ad.png)
+[Contexto 7](../../assets/originals/2e0898a19bdbea1a6a3f8ed60977d5941a4516da5a48bf5994eb434664597409.png)
+[Contexto 8](../../assets/originals/e23dc2f697dad2360fdc9ec62da57324728937ec960bb7d99d31738a7dc53942.png)
+
+## Bloco 25
+
+[Imagem de contexto](../../assets/originals/176aa310a7f1f1480738304adfc5b44b8bb6e3c32e3497d0d5184ba06735028a.png)
+
+```text
+TIMI, [2026.12.25 16:10]
+[ Foto ]
+
+TIMI, [2026.12.25 16:10]
+Esta atividade estabeleceu vários tipos de recompensas, incluindo:
+
+20, 30, 50, 100, 200, 500 USDT
+Cupão de desconto de 10% em equipamentos
+Recompensa de isenção de 5% de taxa de serviço
+Duplicação da recompensa de recomendação
+Cupão de experiência de 3 dias para equipamentos T7 e T8
+iPhone 18
+iPhone Duo
+
+TIMI, [2026.12.25 16:10]
+Ter 3 oportunidades de sorteio significa que pode obter quaisquer 3 tipos de recompensas entre estas prendas.
+
+TIMI, [2026.12.25 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.25 16:10]
+[ Vídeo ]
+
+TIMI, [2026.12.25 16:11]
+Acredito que todos podem ver no grupo que muitos parceiros já participaram no sorteio da sorte e obtiveram várias recompensas, entre as quais o iPhone 18 é a recompensa preferida de todos, e já há parceiros que o receberam.
+
+TIMI, [2026.12.25 16:11]
+Se vos fosse dada uma oportunidade de escolher, que tipo de prenda gostariam de receber?
+
+Felipe TIMI 🇧🇷, [2026.12.25 16:12]
+T8
+
+Lucas, [2026.12.25 16:12]
+dinheirooooo
+
+Mily, [2026.12.25 16:12]
+iPhone 18
+
+Claudia Carvalho, [2026.12.25 16:12]
+Qual quer uma seria bom
+
+Adalberto, [2026.12.25 16:12]
+Usdt
+
+Gabriele, [2026.12.25 16:12]
+iPhone 18
+
+Daisy, [2026.12.25 16:12]
+iPhone 18
+
+silva, [2026.12.25 16:12]
+IPhone
+
+Gomes, [2026.12.25 16:12]
+t4
+
+Fénix Infinity, [2026.12.25 16:12]
+Experiência t 8
+
+Misael Machado, [2026.12.25 16:12]
+iPhone 18
+
+Anderson, [2026.12.25 16:12]
+recompensa
+
+Costa, [2026.12.25 16:12]
+[ Foto ]
+
+Carlos, [2026.12.25 16:12]
+dinheiro
+
+Guilherme, [2026.12.25 16:12]
+iPhone 18
+
+João, [2026.12.25 16:12]
+iPhone 18
+
+Meire, [2026.12.25 16:12]
+a t5
+
+Junior, [2026.12.25 16:12]
+dinheiro
+
+Costa, [2026.12.25 16:12]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/e23dc2f697dad2360fdc9ec62da57324728937ec960bb7d99d31738a7dc53942.png)
+[Contexto 2](../../assets/originals/3857cd46c3e8ebce64039b960aff18addd0c45af27a2bfd5b0c12b52e04b3520.png)
+[Contexto 3](../../assets/originals/32472e67a3cef33c53b526f496568d36e500035c2ecb9c70c40bcd62551144cc.png)
+[Contexto 4](../../assets/originals/b4b847bd757c84d01665f851700a8d3f4f365f3538793b115b3395f8fb41216e.png)
+[Contexto 5](../../assets/originals/f9292e5beff02e86f4531c8b1683b4f7a110282bedf34aa1bada9b57d920efe9.png)
+[Contexto 6](../../assets/originals/6aeb9439a233ed57b8b6a1000dabc2880013dd1cf00c3cd086a6da781b7013a2.png)
+[Contexto 7](../../assets/originals/2c84ab99cf12633f458d20a293c6a26203607035bec2201eccd379f7f668ae78.png)
+[Contexto 8](../../assets/originals/176aa310a7f1f1480738304adfc5b44b8bb6e3c32e3497d0d5184ba06735028a.png)
+
