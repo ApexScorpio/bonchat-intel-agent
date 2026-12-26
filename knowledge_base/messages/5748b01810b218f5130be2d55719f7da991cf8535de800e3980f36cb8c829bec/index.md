@@ -6245,3 +6245,115 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/67b383fb96c90b7612dc8bece85fd4318a0ec02455cb05b028e1017d58bc430d.png)
 [Contexto 8](../../assets/originals/73324ed529ca19a25be98c18a64f0fd54c7d5932f17db65df03b129e767d5596.png)
 
+## Bloco 92
+
+[Imagem de contexto](../../assets/originals/dffbdb3687b10d0465acfc4d56d5ade719a670e7dcd75a3dad2a66835ee9c13a.png)
+
+```text
+Rui Lopes, [2026.12.25 12:15]
+[ Foto ]
+
+Sandra, [2026.12.25 12:18]
+Quero desejar um Feliz Natal, com muitas bençãos e sucesso na vida de todos!
+
+TIMI, [2026.12.25 12:20]
+[ Vídeo ]
+
+TIMI, [2026.12.25 12:20]
+🎉🎉🎉Parabéns ao Rui pela promoção a S Elite!
+💰 Obteve com sucesso 300 USDT de recompensa Elite por formação de equipa! 💰
+
+TIMI, [2026.12.25 12:21]
+[ Vídeo ]
+
+TIMI, [2026.12.25 12:21]
+🎊🎊🎊Parabéns ao Artur pela promoção a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 1000 USDT pela formação de equipa de elite! 💰
+
+Helena, [2026.12.25 12:22]
+[ Vídeo ]
+
+Epinto, [2026.12.25 12:23]
+[ Foto ]
+
+TIMI, [2026.12.25 12:33]
+[ Vídeo ]
+
+TIMI, [2026.12.25 12:33]
+🎁 Muitos parabéns à parceira SS da equipa do gestor Alexey, que ganhou com sucesso um iPhone 18 no sorteio de sorte de Natal da TIMI! 📱🏆
+
+🌟 Os parceiros que ainda não participaram na atividade devem lembrar-se de se informar ativamente sobre as regras da atividade e esforçar-se por obter mais oportunidades de sorteio!
+
+magri, [2026.12.25 12:34]
+[ Foto ]
+
+Gustavo Loureiro, [2026.12.25 12:34]
+Parabéns Aline 👏👏 top
+
+magri, [2026.12.25 12:34]
+obrigado James pelo nosso jantar de natal!
+
+magri, [2026.12.25 12:35]
+[ Foto ]
+
+magri, [2026.12.25 12:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/73324ed529ca19a25be98c18a64f0fd54c7d5932f17db65df03b129e767d5596.png)
+[Contexto 2](../../assets/originals/8aa0094a695213ad2807364077dd49e665c7fd4839ab48cb9c12d0cac445a95a.png)
+[Contexto 3](../../assets/originals/4248f9b7e3d68080bb6968386f18c678c9ff5e14ac3e002d2bebe5aee8dd613c.png)
+[Contexto 4](../../assets/originals/84331d6bba7e72839d1b4f7ab9ecf14dfbc3ec13e79a08f3ab6edd37b3cf8cc3.png)
+[Contexto 5](../../assets/originals/d44cfb795c07b09f31740817a6226e4e6fd4a4586b28619c484ac347658b9777.png)
+[Contexto 6](../../assets/originals/fa20c4de425e4a35c466bd97b7d644bbbfecad167a413342ca75827569cbf7bd.png)
+[Contexto 7](../../assets/originals/e944cdf5a299fa804190ba31d60092dcd973d182b9f7b09ca409511d4e4b060c.png)
+[Contexto 8](../../assets/originals/dffbdb3687b10d0465acfc4d56d5ade719a670e7dcd75a3dad2a66835ee9c13a.png)
+
+## Bloco 93
+
+[Imagem de contexto](../../assets/originals/53dc1e5d999e620c2894968801586fce75359e26933c65ec06d0c5c09ac07e3a.png)
+
+```text
+Rosana Sousa, [2026.12.25 12:12]
+[ Foto ]
+
+Olivia, [2026.12.25 12:13]
+[ Foto ]
+
+Haian, [2026.12.25 12:15]
+[ Foto ]
+
+Rui Lopes, [2026.12.25 12:15]
+[ Foto ]
+
+Sandra, [2026.12.25 12:18]
+Quero desejar um Feliz Natal, com muitas bençãos e sucesso na vida de todos!
+
+TIMI, [2026.12.25 12:20]
+[ Vídeo ]
+
+TIMI, [2026.12.25 12:20]
+🎉🎉🎉Parabéns ao Rui pela promoção a S Elite!
+💰 Obteve com sucesso 300 USDT de recompensa Elite por formação de equipa! 💰
+
+TIMI, [2026.12.25 12:21]
+[ Vídeo ]
+
+TIMI, [2026.12.25 12:21]
+🎊🎊🎊Parabéns ao Artur pela promoção a Elites SS!
+
+💰 Conseguiu com sucesso uma recompensa de 1000 USDT pela formação de equipa de elite! 💰
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/dffbdb3687b10d0465acfc4d56d5ade719a670e7dcd75a3dad2a66835ee9c13a.png)
+[Contexto 2](../../assets/originals/a562dddc14d8db49ae3079acc12b292266bffc644968055ce9be4df553971675.png)
+[Contexto 3](../../assets/originals/6677cd00e2f55b89ae9336c395ae6f2794ab4d5db8d6530e2927ac3bb235f548.png)
+[Contexto 4](../../assets/originals/aa2192c6cc9085182d8367ef9a844dd08335a391878e4d9f59dbcafbd3dcb90c.png)
+[Contexto 5](../../assets/originals/1d2684402d3ac5d4bb5e6bf64a9fe9bf41b301ccb157d5997b300c4d435bdaa9.png)
+[Contexto 6](../../assets/originals/5f1da2cd1e4d50399af46da5909d13ce22334fe16009d212446cafc3a9413046.png)
+[Contexto 7](../../assets/originals/763b5a6f09d742292b713da64896e558d62b0b7985340f574f1947d52d7f3a1b.png)
+[Contexto 8](../../assets/originals/53dc1e5d999e620c2894968801586fce75359e26933c65ec06d0c5c09ac07e3a.png)
+
