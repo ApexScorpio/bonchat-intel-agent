@@ -3436,3 +3436,98 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/77d1aff096638fc9fb80ea078e3936858913d412969c783cd9ea83ef12fa62e5.png)
 [Contexto 8](../../assets/originals/92c6f5efb590b97060fe29237521c97b58f02c63e3460e69f4b603bdbb2a6648.png)
 
+## Bloco 48
+
+[Imagem de contexto](../../assets/originals/9b7d5867762c17f8e42eb1870f54a267eba90e6892275bac86c73f5e3ea30f11.png)
+
+```text
+Teresa, [2026.12.25 14:47]
+[ Foto ]
+
+Joyce, [2026.12.25 14:47]
+Reembolso do meu jantar de Natal, obrigada melhor gestor James!!❤️🙏🏾
+
+Joyce, [2026.12.25 14:47]
+Reembolso do meu jantar de Natal, obrigada melhor gestor James!!❤️🙏🏾
+
+Teresa, [2026.12.25 14:47]
+[ Foto ]
+
+TIMI, [2026.12.25 14:48]
+[ Foto ]
+
+TIMI, [2026.12.25 14:48]
+🎄 Neste Natal, não nos esqueçamos dos amigos que merecem a nossa atenção!
+
+❤️ Ofereçam uma prenda de Natal e expressem um voto sincero!
+
+❤️ Que a TIMI seja uma ponte para transmitir amor e carinho!
+
+Teresa, [2026.12.25 14:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/92c6f5efb590b97060fe29237521c97b58f02c63e3460e69f4b603bdbb2a6648.png)
+[Contexto 2](../../assets/originals/adc8d68d70e9be98099b37291eb766b8c08e59653dd32740a16e552717852cb8.png)
+[Contexto 3](../../assets/originals/c77f323bc812af67417e51de140e6a13235d62b128b684db437058f700f79396.png)
+[Contexto 4](../../assets/originals/30a048426691fa4dd72548ab633f8c027386058db266c7ee97ad42f4e9cc1d08.png)
+[Contexto 5](../../assets/originals/bc0b965b258c37fa91763d03d50519d61a15b7612e15d8351d01df78ba8a2a06.png)
+[Contexto 6](../../assets/originals/e6b78f3875fa7ea8ab109bb00c40c9554d5d777e07b320d5ac012af909c07e92.png)
+[Contexto 7](../../assets/originals/34a035ef298b696b39df768cafc13e13af2c79d516ffaedce96ba6a2ed69a7c1.png)
+[Contexto 8](../../assets/originals/9b7d5867762c17f8e42eb1870f54a267eba90e6892275bac86c73f5e3ea30f11.png)
+
+## Bloco 49
+
+[Imagem de contexto](../../assets/originals/ab1403b6f645b8bac12c314f22bdb235ba220b53a44cfd8318aca848b69f5087.png)
+
+```text
+TIMI, [2026.12.25 14:28]
+[ Foto ]
+
+TIMI, [2026.12.25 14:28]
+🎁 O Natal não é apenas um dia para receber prendas, mas também um dia para partilhar amor!
+Vamos tomar a iniciativa de oferecer surpresas de Natal aos amigos próximos!
+❤️ Que a alegria passe de amigo para amigo e que o calor da TIMI acompanhe cada pessoa!
+
+silva, [2026.12.25 14:29]
+Bom natal cheio de saúde paz amor alegria 🎁🎁🍷🍾🥂
+
+Belmiro, [2026.12.25 14:29]
+🙏
+
+Teresa, [2026.12.25 14:38]
+[ Foto ]
+
+Teresa, [2026.12.25 14:40]
+[ Foto ]
+
+Rui Lopes, [2026.12.25 14:45]
+@Teresa Parabéns a sua equipe adicionou um novo membro 👏🏻👏🏻
+
+Joyce, [2026.12.25 14:46]
+[ Foto ]
+
+Teresa, [2026.12.25 14:47]
+[ Foto ]
+
+Joyce, [2026.12.25 14:47]
+Reembolso do meu jantar de Natal, obrigada melhor gestor James!!❤️🙏🏾
+
+Joyce, [2026.12.25 14:47]
+Reembolso do meu jantar de Natal, obrigada melhor gestor James!!❤️🙏🏾
+
+Teresa, [2026.12.25 14:47]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c7ed3862fc4d709676d3c2b0b00963d517604dc44fffc351c0cd8e75c14ca295.png)
+[Contexto 2](../../assets/originals/41faa622a57bce6ba272f18e3eacfa6a8c23ea758fee06d905f8ab91d5903628.png)
+[Contexto 3](../../assets/originals/240b87ae9adebe92e59db3b4742708d466d7de5a4e4485822ef993f0490a1d8d.png)
+[Contexto 4](../../assets/originals/06713d6efcadb3277dffa011bea1ff01122dce27c229277905c7e8b4bced1a8d.png)
+[Contexto 5](../../assets/originals/f84028becf0199ba616918de5376c4125570df0810d0211504a6cf6b171a1440.png)
+[Contexto 6](../../assets/originals/fbcb378a092e29c8bb0ebf10cf34d1caffe1a5bcb161f0a41c9e762c5776c3a4.png)
+[Contexto 7](../../assets/originals/11c1110c81d492089d2dc56a40112d48948fc800f105de30323a620d94b661c0.png)
+[Contexto 8](../../assets/originals/ab1403b6f645b8bac12c314f22bdb235ba220b53a44cfd8318aca848b69f5087.png)
+
