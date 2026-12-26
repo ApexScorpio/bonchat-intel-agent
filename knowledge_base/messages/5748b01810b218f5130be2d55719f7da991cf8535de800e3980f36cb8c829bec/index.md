@@ -4259,3 +4259,93 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/6724c7e0e601f043229c23ecd7ff06fe7adf390270071b1831cf64fbc1ff074e.png)
 [Contexto 8](../../assets/originals/f99b2b1195abceb7a6a65ff60a371cd40853dd2da7c299de35c86b7eb9a196ce.png)
 
+## Bloco 68
+
+[Imagem de contexto](../../assets/originals/a5572a53b42c85f0174171fa321647aaf009b1abdc54da2189b179ac41de0fd8.png)
+
+```text
+Madalena, [2026.12.25 13:42]
+[ Foto ]
+
+Madalena, [2026.12.25 13:43]
+[ Foto ]
+
+Madalena, [2026.12.25 13:43]
+[ Foto ]
+
+Hermes, [2026.12.25 13:43]
+Apoiamos o gestor Alexey para conquistar o prêmio de melhor gestor do Ano.
+
+Madalena, [2026.12.25 13:45]
+Sou a Madalena e hoje consegui recrutar com sucesso 1 novo membro para a equipa.
+
+💰 Nível de adesão do novo membro: 1300 USDT (T4)
+💵 Comissão de convite obtida desta vez: 195 USDT
+🎁 Recebi 3 sorteios: 200 USDT, 30 USDT, 100 USDT
+📈 Recompensas acumuladas de hoje: 525 USDT
+
+Um agradecimento especial ao meu gestor e à empresa TIMI pelo apoio e orientação 🙏
+
+Santiago, [2026.12.25 13:48]
+[ Foto ]
+
+Santiago, [2026.12.25 13:48]
+[ Foto ]
+
+Santiago, [2026.12.25 13:48]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f99b2b1195abceb7a6a65ff60a371cd40853dd2da7c299de35c86b7eb9a196ce.png)
+[Contexto 2](../../assets/originals/884927c55595b5056bafc49e3a3e0fc9b380405ac715ab01f61f7455e803694c.png)
+[Contexto 3](../../assets/originals/33408a01a986bdc13dab88f17c0aeb61ee99e55d8c8b7b073d566ca18d083acc.png)
+[Contexto 4](../../assets/originals/c1353357c229c48a94dfe53a66eef27432c593f317ffd3a7e464149f46ed9f21.png)
+[Contexto 5](../../assets/originals/658415ba187d05dcf0f0191141100bfeeda19d9b605fd84f4a1ff7d575903188.png)
+[Contexto 6](../../assets/originals/771cb6bcd9a10fd9b9d6801f2e7faacd5ad29f49c1e5f00df199cceddf2f6401.png)
+[Contexto 7](../../assets/originals/1e0c655cb0ff84958be96d87ef8bfcb261e95bce869077ab59fe09fc7e01a19e.png)
+[Contexto 8](../../assets/originals/a5572a53b42c85f0174171fa321647aaf009b1abdc54da2189b179ac41de0fd8.png)
+
+## Bloco 69
+
+[Imagem de contexto](../../assets/originals/a9100d8f22352a6bd954e18601dc82596ee54aad39e7d2bc437703436badf8ab.png)
+
+```text
+Madalena, [2026.12.25 13:40]
+[ Foto ]
+
+Telma, [2026.12.25 13:40]
+Nem tanto. Temos os códigos da sorte para nos consolar😄💃🚀
+
+Telma, [2026.12.25 13:40]
+5%
+
+Madalena, [2026.12.25 13:41]
+Consegui convidar um amigo para se juntar à TIMI como parceiro TIMI. A recompensa da comissão de convite já está na minha conta TIMI. Vou ao sorteio.
+
+Joyce, [2026.12.25 13:41]
+[ Foto ]
+
+Joyce, [2026.12.25 13:41]
+Quero agradecer meu gestor James por me proporcionar um Natal maravilhoso!!
+
+Madalena, [2026.12.25 13:42]
+[ Foto ]
+
+Madalena, [2026.12.25 13:43]
+[ Foto ]
+
+Madalena, [2026.12.25 13:43]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/a5572a53b42c85f0174171fa321647aaf009b1abdc54da2189b179ac41de0fd8.png)
+[Contexto 2](../../assets/originals/40a8c2fba6079271a4d99cb9ea9e259ea4cfb0dbef66de756587afdc346d4382.png)
+[Contexto 3](../../assets/originals/b5737c47ed60e02a4dcf13882579a115270c00f0282054a64609f772644c3f8c.png)
+[Contexto 4](../../assets/originals/9e8c14d449641714bc529d0408f0a9d340e0e2754f73d1e0e263f7ecf5e3afca.png)
+[Contexto 5](../../assets/originals/cdf801744c0c8ed178d0c0585241011446f41e1ba510069f07b48c641eb7e2d8.png)
+[Contexto 6](../../assets/originals/1cace77893f857c6865cf60813adac9296940bc1e78f84707b3794f3b513e558.png)
+[Contexto 7](../../assets/originals/c0e0d1ed3a9d58b889d61def85953aa7fdc963b6feefc31e5aa27ddaf400471f.png)
+[Contexto 8](../../assets/originals/a9100d8f22352a6bd954e18601dc82596ee54aad39e7d2bc437703436badf8ab.png)
+
