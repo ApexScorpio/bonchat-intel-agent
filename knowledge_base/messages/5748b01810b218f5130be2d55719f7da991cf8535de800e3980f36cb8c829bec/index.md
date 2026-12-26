@@ -2556,3 +2556,89 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/003ffd01973af7c3737f879eaf6a294b5e35c8400d29973bdf5465fa99cb8065.png)
 [Contexto 8](../../assets/originals/2cd89933bdd98cfdac5e4d215202f62036a789d1b0ece9498b32dcc55bf871d9.png)
 
+## Bloco 30
+
+[Imagem de contexto](../../assets/originals/23651c1d6c8aef2cb0a6ad5edd5819bccc7bafe0177fb5ca3d18ce1bfa994cb2.png)
+
+```text
+TIMI, [2026.12.25 16:01]
+[ Foto ]
+
+TIMI, [2026.12.25 16:02]
+Queridos parceiros, o Natal é uma época cheia de carinho, alegria e bênçãos. Espero que todos participem ativamente nesta iniciativa de partilha de presentes de Natal, preparando uma pequena surpresa para os amigos que vos rodeiam, para que também eles possam sentir a alegria desta época festiva e o carinho da equipa TIMI.
+
+TIMI, [2026.12.25 16:02]
+[ Foto ]
+
+TIMI, [2026.12.25 16:02]
+Cada pessoa pode pensar antecipadamente em que tipo de prenda pretende oferecer aos seus amigos. Depois de obter a aprovação do seu gestor, pode ir comprar a prenda.
+
+TIMI, [2026.12.25 16:03]
+[ Foto ]
+
+TIMI, [2026.12.25 16:03]
+[ Foto ]
+
+TIMI, [2026.12.25 16:04]
+Ao oferecerem uma prenda a um amigo, lembrem-se sempre de tirar uma fotografia em conjunto com o parceiro que recebe a prenda. Depois de concluída a oferta da prenda, devem enviar essas fotografias ao vosso gestor.
+
+TIMI, [2026.12.25 16:04]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/02b1e2edcc2f78df253017f20ebe1a3070c38dc30b9eaf3d2a6b53883fd190b6.png)
+[Contexto 2](../../assets/originals/2a981c02bf922cf6d2673a8189cb77221c5d1df7539f211ebdca11ec01e6e8fa.png)
+[Contexto 3](../../assets/originals/ee6299c95ce972688167a46182fd1f12de8caef9294957ba34cfa733534f0ffb.png)
+[Contexto 4](../../assets/originals/e271e994be009e21e7edc4b2124022acc61041ae56d325c763030e1d0c7a6210.png)
+[Contexto 5](../../assets/originals/08541e8f48eeedea88c0a64aa4e6782ea2ac62a66fefb3a25e78e9e3414a9017.png)
+[Contexto 6](../../assets/originals/4f19443fbe5088f27f7baeec6bf31f2b65ab9dca27351370a693714a8427df39.png)
+[Contexto 7](../../assets/originals/eca3c1c0c13ac584456cb732e36d05145e04c19cf38e7966a635ad5fb2751096.png)
+[Contexto 8](../../assets/originals/23651c1d6c8aef2cb0a6ad5edd5819bccc7bafe0177fb5ca3d18ce1bfa994cb2.png)
+
+## Bloco 31
+
+[Imagem de contexto](../../assets/originals/ee2663ca22441a94681fa490c5800fa62e1cd186a24c1a3f7135a044dfb7c334.png)
+
+```text
+nuñez, [2026.12.25 15:59]
+boa tarde
+
+figueira, [2026.12.25 16:00]
+[ Foto ]
+
+Lisley Silva, [2026.12.25 16:00]
+Boa tarde
+
+TIMI, [2026.12.25 16:00]
+Boa tarde a todos os parceiros, sou o vosso administrador. Vamos agora iniciar a interação e espero que todos participem ativamente, utilizando as informações que aprenderam para ajudar os novos amigos que precisam de apoio.
+
+mariocosta, [2026.12.25 16:00]
+Boa Tarde a todos!.
+
+TIMI, [2026.12.25 16:00]
+Para que todos possam ver as informações com clareza, vou encerrar a janela de interação. Espero que todos compreendam.❤️❤️❤️❤️❤️
+
+TIMI, [2026.12.25 16:01]
+[ Foto ]
+
+TIMI, [2026.12.25 16:01]
+[ Foto ]
+
+TIMI, [2026.12.25 16:02]
+Queridos parceiros, o Natal é uma época cheia de carinho, alegria e bênçãos. Espero que todos participem ativamente nesta iniciativa de partilha de presentes de Natal, preparando uma pequena surpresa para os amigos que vos rodeiam, para que também eles possam sentir a alegria desta época festiva e o carinho da equipa TIMI.
+
+TIMI, [2026.12.25 16:02]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/724d6aeb20d714cdecba0b74e4de7c62523b04ee01a49b362d8b9afbc75e86aa.png)
+[Contexto 2](../../assets/originals/e5cd1f4d207b0e7c5c43903fa6c4202a3af75fadf1674ee9908375677da068b8.png)
+[Contexto 3](../../assets/originals/cec25a68e532888ce095e139ab4e1fc9226357f0d8a937ae3aaf71f38208f223.png)
+[Contexto 4](../../assets/originals/edf168306847dea32e708d2ae690219642b6fa98eade83d62ed72c5b8a4c3e4e.png)
+[Contexto 5](../../assets/originals/1f28f9aa7000170ad100c7ede92eeeb365208eeaa5cebd294840c2e3c734d24c.png)
+[Contexto 6](../../assets/originals/e47fa2f717bf92d0f1dc00e99a6d9fe363a227e2feb10d2270454b9f5529e257.png)
+[Contexto 7](../../assets/originals/34463e751c91c4c518cf344d3eb84ef139cd3a47542d343c5edb64099ecee0eb.png)
+[Contexto 8](../../assets/originals/ee2663ca22441a94681fa490c5800fa62e1cd186a24c1a3f7135a044dfb7c334.png)
+
