@@ -3358,3 +3358,81 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/f045f332d084d38dd0530ce5fd5564b1d83811fa49192551f511c044ff7a2524.png)
 [Contexto 8](../../assets/originals/7496a8902370f1b40429235b9fd30d425381c04297a4ea2808ca297140c40912.png)
 
+## Bloco 46
+
+[Imagem de contexto](../../assets/originals/4c423e8bfdff80ab2d5fb2b758807a4f4cd1f3646d27e845311be8e5b5ff4b0e.png)
+
+```text
+jonatas, [2026.12.25 14:53]
+[ Foto ]
+
+jonatas, [2026.12.25 14:54]
+[ Foto ]
+
+jonatas, [2026.12.25 14:54]
+[ Foto ]
+
+maria, [2026.12.25 14:55]
+[ Foto ]
+
+Pedro Tiago, [2026.12.25 14:56]
+[ Foto ]
+
+Pedro Tiago, [2026.12.25 14:56]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/11aef6c3bbf825f189a736ef3a91063fbeb542e4c447e7f9e8d1ffd2009aaa8c.png)
+[Contexto 2](../../assets/originals/858bdd3bcb728a7d296d697bdb866d65039cb753d44533f9a108a3986726a291.png)
+[Contexto 3](../../assets/originals/44e65c8adf41c7d4a2b8b499edc2f440d8d7c2816608fb513ee8a85b620bfc79.png)
+[Contexto 4](../../assets/originals/7fd4962bf2ee6f41dc080a6afb821984fb0f921a07ba167ac0e753bf15a8327d.png)
+[Contexto 5](../../assets/originals/a1482270f7f8cfc56f10fbf90a3feccd6e3811b6f0035cb6c7506acf2997bd3d.png)
+[Contexto 6](../../assets/originals/9277561ab028d2a543ec376ad6e8eac3a128a7a699cb9e371dc8a68c2b82ca33.png)
+[Contexto 7](../../assets/originals/4293062c9c6026dfa83ffa0d46f433dc89c4d99e8acd6157af9521050fdd7cea.png)
+[Contexto 8](../../assets/originals/4c423e8bfdff80ab2d5fb2b758807a4f4cd1f3646d27e845311be8e5b5ff4b0e.png)
+
+## Bloco 47
+
+[Imagem de contexto](../../assets/originals/92c6f5efb590b97060fe29237521c97b58f02c63e3460e69f4b603bdbb2a6648.png)
+
+```text
+TIMI, [2026.12.25 14:48]
+[ Foto ]
+
+TIMI, [2026.12.25 14:48]
+🎄 Neste Natal, não nos esqueçamos dos amigos que merecem a nossa atenção!
+
+❤️ Ofereçam uma prenda de Natal e expressem um voto sincero!
+
+❤️ Que a TIMI seja uma ponte para transmitir amor e carinho!
+
+Teresa, [2026.12.25 14:48]
+[ Foto ]
+
+maria, [2026.12.25 14:48]
+[ Foto ]
+
+jonatas, [2026.12.25 14:53]
+Obrigado Time e obrigado ao melhor gestor, Theodore pelo reembolso dos presentes de Natal!
+
+jonatas, [2026.12.25 14:53]
+[ Foto ]
+
+jonatas, [2026.12.25 14:54]
+[ Foto ]
+
+jonatas, [2026.12.25 14:54]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/4c423e8bfdff80ab2d5fb2b758807a4f4cd1f3646d27e845311be8e5b5ff4b0e.png)
+[Contexto 2](../../assets/originals/f6da5e4aa4f72707cef5e2e5cfd1e49e049e5a9321159b977552809060fc49e8.png)
+[Contexto 3](../../assets/originals/6254596588d6861c25071365826ab3a6887a7991fc850f86af6eeaee2b4a4b58.png)
+[Contexto 4](../../assets/originals/ca8b09e335612fea85db50c686d330970c092601269b061b55f3c8821636f634.png)
+[Contexto 5](../../assets/originals/cda666877f50215d6e7af863106b6c4c00b381e47ffb237d07581483297d5c01.png)
+[Contexto 6](../../assets/originals/1495279928e77e1988f7ea28898bde39184abdb1486f1d42dc33c6934e5173f5.png)
+[Contexto 7](../../assets/originals/77d1aff096638fc9fb80ea078e3936858913d412969c783cd9ea83ef12fa62e5.png)
+[Contexto 8](../../assets/originals/92c6f5efb590b97060fe29237521c97b58f02c63e3460e69f4b603bdbb2a6648.png)
+
