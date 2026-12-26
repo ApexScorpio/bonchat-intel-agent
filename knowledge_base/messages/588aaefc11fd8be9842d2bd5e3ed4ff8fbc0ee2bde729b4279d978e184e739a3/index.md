@@ -3135,3 +3135,263 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/156f7c65dda60f30e3abd5070c12450e4b6625b4b96fba55e228c9d962c40b13.png)
 [Contexto 8](../../assets/originals/eed29bd7ca956079d90530503157dab8ea83ee05f09500ba16772140ee20013a.png)
 
+## Bloco 50
+
+[Imagem de contexto](../../assets/originals/d6a650f58590d89a309f17fdc7cabd3ab6d9f6a9f07932fb097209fac0034742.png)
+
+```text
+Faria, [2026.12.25 20:58]
+Boa noite.
+
+Rosamila, [2026.12.25 20:58]
+boa noite
+
+nelson, [2026.12.25 20:58]
+Presente
+
+joao pedro, [2026.12.25 20:58]
+Boa noite
+
+diego, [2026.12.25 20:58]
+presente
+
+miguel silva, [2026.12.25 20:58]
+boa noite presente
+
+Pardal, [2026.12.25 20:58]
+Presente
+
+Eva Horta, [2026.12.25 20:58]
+boa noite
+
+costa, [2026.12.25 20:58]
+Olá boa noite.
+
+Brito, [2026.12.25 20:58]
+[ Foto ]
+
+Rick, [2026.12.25 20:58]
+[ Foto ]
+
+Fernando, [2026.12.25 20:58]
+Isso é justo?
+
+Mily, [2026.12.25 20:58]
+Boa noite
+
+Omar, [2026.12.25 20:59]
+[ Foto ]
+
+Mily, [2026.12.25 20:59]
+Bom Natal para todos
+
+fabiana, [2026.12.25 20:59]
+Presente
+
+fabiana, [2026.12.25 20:59]
+Bom natal a todos
+
+Joana, [2026.12.25 20:59]
+presente
+
+Maria Soares, [2026.12.25 20:59]
+Bom Natal
+
+Carlos Brandão, [2026.12.25 20:59]
+Boa noitee
+
+Joana, [2026.12.25 20:59]
+feliz Natal
+
+Sandra Silva, [2026.12.25 20:59]
+Boa noite e feliz natal a todos
+
+Andreia, [2026.12.25 20:59]
+[ Foto ]
+
+JSoares, [2026.12.25 20:59]
+Bom Natal
+
+Lilia, [2026.12.25 20:59]
+Presente
+
+Rodrigues, [2026.12.25 21:00]
+eu.sou.alberto.presente
+
+Veronica bernardo, [2026.12.25 21:00]
+boa noite
+
+armelys, [2026.12.25 21:00]
+Boa noite
+
+Suely Domingues, [2026.12.25 21:00]
+Presente
+
+monteiro dos reis, [2026.12.25 21:00]
+boa noite
+
+RBP, [2026.12.25 21:00]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/74efe3b81db2a1552af7ae79fb9f6920ef4f1868bf9001061af74a5d1e71329c.png)
+[Contexto 2](../../assets/originals/b5ed3d7fd94f490a6b02e84cabbf329fee2c490ad399742e51e1006f2b108149.png)
+[Contexto 3](../../assets/originals/1a3e7e1612090251485debf35a5136e5ba491e28159bdccf07e5357babf4ffcb.png)
+[Contexto 4](../../assets/originals/c4ea91359f15ef1606e80741b866f294e759606beb4ea9a92c86b8d3a315d6f1.png)
+[Contexto 5](../../assets/originals/afbf2965e770f9ada44d07764daafaeac851736155ee4f3d8c17a69af6916f57.png)
+[Contexto 6](../../assets/originals/553fcc8e1c87cdef2a1868c71b986a9b45e08cad55b144fd066f85341df94df6.png)
+[Contexto 7](../../assets/originals/d52941ecf23972a584332c3045309dcc1a0356dda4f85449ecfdf82f73feea97.png)
+[Contexto 8](../../assets/originals/d6a650f58590d89a309f17fdc7cabd3ab6d9f6a9f07932fb097209fac0034742.png)
+
+## Bloco 51
+
+[Imagem de contexto](../../assets/originals/c84b5ae4465f1648c262e2244a7e249adf1f01f22a0fed235757be118a90338f.png)
+
+```text
+Theodore, [2026.12.25 20:52]
+📢 Aviso de reunião do grupo TIMI-68
+
+Caros parceiros, hoje às 21:00 vai realizar-se a reunião do grupo TIMI-68.
+
+Esta reunião serve principalmente para organizar as atividades de celebração de Natal, incluindo a distribuição de benefícios de Natal, entrega de presentes e surpresas festivas.
+
+Contamos com a vossa presença pontual para celebrarmos o Natal juntos. 🎄🎁
+
+Albertino Costa, [2026.12.25 20:53]
+Boa noite
+
+Adelino Sousa, [2026.12.25 20:53]
+Boa noite.
+
+Miranda, [2026.12.25 20:54]
+presente
+
+Sandra Pires, [2026.12.25 20:54]
+Bom noite presente
+
+cruz, [2026.12.25 20:54]
+presente
+
+rego, [2026.12.25 20:54]
+Boa noite  , presente
+
+Célia, [2026.12.25 20:54]
+Boa noite presente
+
+alan, [2026.12.25 20:54]
+boa noite estou presente
+
+Cozari, [2026.12.25 20:55]
+ola
+
+Ailine, [2026.12.25 20:55]
+boa noite presente
+
+Maria, [2026.12.25 20:55]
+boa noite!
+
+Teixeira, [2026.12.25 20:55]
+Boa noite, presente!
+
+Carlos Sousa, [2026.12.25 20:55]
+Boa noite
+
+kawã, [2026.12.25 20:55]
+boa noite
+
+Lena Reis, [2026.12.25 20:56]
+boa noite e feliz Natal
+
+Tiago, [2026.12.25 20:56]
+presente
+
+Amadeu, [2026.12.25 20:56]
+presente
+
+Rafael, [2026.12.25 20:57]
+Presente
+
+mary, [2026.12.25 20:57]
+presente
+
+silva, [2026.12.25 20:57]
+Presente
+
+luiza, [2026.12.25 20:57]
+boa noite
+
+Gisela Soares, [2026.12.25 20:57]
+Boa noite
+
+kaue, [2026.12.25 20:57]
+Boa noite
+
+Jose, [2026.12.25 20:57]
+Presente
+
+Santos, [2026.12.25 20:57]
+boa noite a todos e um feliz natal
+
+Roger, [2026.12.25 20:57]
+Boa noite a todos
+
+Rick, [2026.12.25 20:57]
+boa noite
+
+Rick, [2026.12.25 20:57]
+estou presente
+
+Carlos, [2026.12.25 20:57]
+Hola!!!!
+
+Gustavo henrique, [2026.12.25 20:57]
+Boa noite
+
+Luisa, [2026.12.25 20:57]
+presente
+
+Josiana, [2026.12.25 20:57]
+boa noite presente
+
+Faria, [2026.12.25 20:58]
+Boa noite.
+
+Rosamila, [2026.12.25 20:58]
+boa noite
+
+nelson, [2026.12.25 20:58]
+Presente
+
+joao pedro, [2026.12.25 20:58]
+Boa noite
+
+diego, [2026.12.25 20:58]
+presente
+
+miguel silva, [2026.12.25 20:58]
+boa noite presente
+
+Pardal, [2026.12.25 20:58]
+Presente
+
+Eva Horta, [2026.12.25 20:58]
+boa noite
+
+costa, [2026.12.25 20:58]
+Olá boa noite.
+
+Brito, [2026.12.25 20:58]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/d6a650f58590d89a309f17fdc7cabd3ab6d9f6a9f07932fb097209fac0034742.png)
+[Contexto 2](../../assets/originals/2333a7618c5652db6fe7771dbdf3a82333012998f6b7843b1fc12e01182877e6.png)
+[Contexto 3](../../assets/originals/60cbe21c6e9c547c34c2a52663df0eae0615201d5144b31297591d9ea320d1ea.png)
+[Contexto 4](../../assets/originals/f0445c60148ed16a59b447939f7c1858f4adb438a3d9b1bd0c7df6a53635112d.png)
+[Contexto 5](../../assets/originals/c0e26ac546cd08664692bfd4b478cb68f0ca15cd70740234cd00f53d0548ebe8.png)
+[Contexto 6](../../assets/originals/702aefe813b0c9e1284ba87ed3c682d7063dae01a9f6e71192222d912867580a.png)
+[Contexto 7](../../assets/originals/292e5525057387f36d53a9ce7c71765c8912d77fe9dfc709a891bec11ba0498b.png)
+[Contexto 8](../../assets/originals/c84b5ae4465f1648c262e2244a7e249adf1f01f22a0fed235757be118a90338f.png)
+
