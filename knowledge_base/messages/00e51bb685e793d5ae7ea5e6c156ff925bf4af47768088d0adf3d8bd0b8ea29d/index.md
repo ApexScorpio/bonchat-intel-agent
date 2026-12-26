@@ -285,3 +285,117 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/93c957bb0af0798e5136416192057a8b495cf0ae2ad65594e0216866cac98d79.png)
 [Contexto 8](../../assets/originals/ae62617cf94c21711b8f6fb27d58485c0c1ee830231597ebc8050fb3773a8b97.png)
 
+## Bloco 6
+
+[Imagem de contexto](../../assets/originals/8394dd8b0c8ee1856c1057d0ebcbb28f914569cef8e280a51099ea90b31658f1.png)
+
+```text
+Theodore, [2026.12.25 11:18]
+Bom dia a todos! 🎄
+
+Fico muito contente por ver que muitos parceiros da equipa já compraram os presentes de Natal e começaram a levar esta bênção aos seus amigos! Depois de entregarem os presentes, lembrem-se de partilhar as fotografias no grupo, para que todos possam partilhar esta alegria e este calor, e para que mais parceiros sintam a felicidade do Natal! ❤️
+
+Boni, [2026.12.25 11:19]
+[ Foto ]
+
+Aline, [2026.12.25 11:26]
+[ Foto ]
+
+Aline, [2026.12.25 11:26]
+Em meu nome e em nome de todos nós, obrigada LÍDER! Por queres que sejamos sempre melhores do que somos, e por nunca soltar as nossas mãos. 🤝🙌🍀
+
+Theodore, [2026.12.25 14:13]
+[ Foto ]
+
+Theodore, [2026.12.25 14:16]
+O Natal é um dia cheio de alegria e bênçãos, e espero que todos o possam passar felizes com a família. Quanto aos reembolsos de jantares, peço a todos que distingam bem entre jantares de família pessoais e atividades de equipa organizadas pela empresa: a consoada de família da véspera de Natal não deve ser apresentada como despesa de jantar da empresa. Todos os reembolsos têm de ser verdadeiros e razoáveis; o departamento financeiro vai verificar rigorosamente.
+
+Além disso, já reembolsei todas as despesas com os presentes de Natal que solicitaram. Lembrem-se: os presentes servem para oferecer à família e aos amigos, transmitindo votos de festas, e não para tirar proveito próprio. Depois de comprados, têm de ser efetivamente oferecidos, não podem ficar para uso próprio. Se se verificar irregularidade, a empresa tratará o assunto com seriedade; em casos graves, a relação de cooperação será imediatamente rescindida. Ao oferecer os presentes, tirem fotografias e partilhem-nas comigo, para facilitar a confirmação da execução da atividade.
+
+Estou disposto a continuar a dar apoio a todos, mas espero também que valorizem esta confiança, cooperem com boa-fé, se respeitem mutuamente e mantenham em conjunto um bom ambiente na equipa.
+
+Max, [2026.12.25 14:42]
+[ Foto ]
+
+Marco, [2026.12.25 16:21]
+👏👏👏👏
+
+CordeiroElizeu, [2026.12.25 17:26]
+😍
+
+RBP, [2026.12.25 18:23]
+Estás certo
+
+Carlos Brandão, [2026.12.25 18:29]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/ae62617cf94c21711b8f6fb27d58485c0c1ee830231597ebc8050fb3773a8b97.png)
+[Contexto 2](../../assets/originals/692b5a32867d8c3e7bcee32de3be9ed9e4053f6750c60e4ae73f9cfde24dc442.png)
+[Contexto 3](../../assets/originals/519df5e598f3356d72bc3bd301779ee9724c556a22a153b4776f968140618db9.png)
+[Contexto 4](../../assets/originals/a5de085438da8379cc6ee89b5f3b9d43cba7f94a678c0f25184dbe11d29d1fdd.png)
+[Contexto 5](../../assets/originals/056b295f12776a93b2cf52adb27d047678415b4f358fd6b3b52017dff098a513.png)
+[Contexto 6](../../assets/originals/42075ce6852820701083ec5e661a1c50554459074d6c2164737ecc1c2fd353f2.png)
+[Contexto 7](../../assets/originals/09306421be699da71abb23d53e6f47c215d3ef1334406a241ad245f7bdc16a3e.png)
+[Contexto 8](../../assets/originals/8394dd8b0c8ee1856c1057d0ebcbb28f914569cef8e280a51099ea90b31658f1.png)
+
+## Bloco 7
+
+[Imagem de contexto](../../assets/originals/e327fde543eaedf70e9be06f06f7560a0967adab0c55925834d96dd8a3c16249.png)
+
+```text
+Theodore, [2026.12.24 19:43]
+🎄 **Boas notícias! Os presentes de Natal da TIMI já chegaram e serão enviados sucessivamente para as lojas de experiência de várias cidades!** Os agentes elegíveis já podem preparar-se para os receber! 🎁
+
+Atenção: apenas os agentes de nível 1 ou superior podem receber. Os parceiros que ainda não foram promovidos devem esforçar-se mais, para atingirem o nível o mais depressa possível e partilharem a surpresa de Natal!
+
+Theodore, [2026.12.24 20:01]
+[ Foto ]
+
+Junior Almeida, [2026.12.24 21:33]
+Como vou receber aqui no Brasil meu gestor?
+
+CordeiroElizeu, [2026.12.24 23:55]
+[ Arquivo : file_000000007f54920e9b3a73c289e6fa8c.png ]
+
+CordeiroElizeu, [2026.12.25 00:03]
+[ Arquivo : IMG_20261224_210202334.jpg ]
+
+CordeiroElizeu, [2026.12.25 00:03]
+[ Arquivo : IMG_20261224_210153409.jpg ]
+
+Theodore, [2026.12.25 11:05]
+Bom dia a todos. Já começaram todos a oferecer os presentes?
+
+Aline, [2026.12.25 11:06]
+[ Foto ]
+
+Aline, [2026.12.25 11:07]
+[ Vídeo ]
+
+Rodrigo Carvalho, [2026.12.25 11:14]
+Trocamos todos ontem à noite mesmo 😅
+
+Theodore, [2026.12.25 11:18]
+Bom dia a todos! 🎄
+
+Fico muito contente por ver que muitos parceiros da equipa já compraram os presentes de Natal e começaram a levar esta bênção aos seus amigos! Depois de entregarem os presentes, lembrem-se de partilhar as fotografias no grupo, para que todos possam partilhar esta alegria e este calor, e para que mais parceiros sintam a felicidade do Natal! ❤️
+
+Boni, [2026.12.25 11:19]
+[ Foto ]
+
+Aline, [2026.12.25 11:26]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/8394dd8b0c8ee1856c1057d0ebcbb28f914569cef8e280a51099ea90b31658f1.png)
+[Contexto 2](../../assets/originals/1595fa6c6534b76bf6fd5a1956f88e1fb699cb60b116d0bfa582a080eb9e3846.png)
+[Contexto 3](../../assets/originals/e4cbb83a0dde230e2be72d693368acd54666a2665a871d45b4e6de772b1fdefc.png)
+[Contexto 4](../../assets/originals/e5257af01b6b4e9d25338cf7bd396d70fae4e046576ecd27c1154c20fd70d18a.png)
+[Contexto 5](../../assets/originals/c313d09b9e20893e97740262ada58da529f8ad5d2085329f52e18a974674a6c9.png)
+[Contexto 6](../../assets/originals/0974a7b3f3379d654889ec346460ae8bcadb969f5fc7204fb805778e8b7e7bb0.png)
+[Contexto 7](../../assets/originals/5306836cfe265d9ff01c9fbe0419716ce1320beb078991e9df01984c7f7a54be.png)
+[Contexto 8](../../assets/originals/e327fde543eaedf70e9be06f06f7560a0967adab0c55925834d96dd8a3c16249.png)
+
