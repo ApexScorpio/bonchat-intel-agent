@@ -1132,3 +1132,126 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/e88b4f79a3174cf48d589394cd8d1262cb11c6680ea227d62912224ea03fd364.png)
 [Contexto 8](../../assets/originals/cf2e977ca5b3cdabaaf1b13f49b87dbd228459667d9f1e9fec236b24ebfa4c37.png)
 
+## Bloco 20
+
+[Imagem de contexto](../../assets/originals/75d22c26265bfe7dddc5c8d6ee1204b8ea833e92645e3b289fbcf41e04fa7e49.png)
+
+```text
+Duarte, [2026.12.25 21:33]
+A empresa pede-nos para oferecer presentes de Natal às pessoas à nossa volta para nos ajudar a desenvolver a equipa e criar mais oportunidades de rendimento; devemos aproveitar o período de experiência de 100USDT desta vez para convidar mais pessoas à nossa volta a participar.
+
+Josephine Finney, [2026.12.25 21:33]
+👍👍👍
+
+Ferreira, [2026.12.25 21:34]
+A empresa dá-nos o reembolso das prendas de Natal, devemos aproveitar esta oportunidade para desenvolver a equipa.
+
+Leonor, [2026.12.25 21:34]
+Sim, vi. E também o conheço.
+
+Leandro, [2026.12.25 21:34]
+0.59
+
+Lilia, [2026.12.25 21:35]
+[ Foto ]
+
+Rui Santos, [2026.12.25 21:35]
+resposta do Theodore:
+
+Para os parceiros que ainda não começaram a oferecer, espero que organizem isso o quanto antes. Lembrem-se: os presentes têm de ser realmente oferecidos a pessoas conhecidas, não a estranhos. Depois de os oferecerem, partilhem também as fotografias atempadamente, para registarmos juntos estes momentos calorosos.
+
+Leonor, [2026.12.25 21:36]
+Estive hoje sempre no grupo e vi que muitas imagens partilhadas mostram presentes trocados entre membros da própria equipa. Será que isso está correto?
+
+Ferreira, [2026.12.25 21:36]
+Também descobri que alguns parceiros estão a pedir ao Theodore o reembolso dos jantares com faturas que incluem muitos artigos de uso pessoal, para tentar sacar dinheiro da empresa de forma abusiva. Isto é uma vergonha. E além disso são jantares sem efeito nenhum. Acho que quem fizer isto deve ser posto fora imediatamente.
+
+Junior Almeida, [2026.12.25 21:37]
+[ Foto ]
+
+Junior Almeida, [2026.12.25 21:37]
+[ Foto ]
+
+Junior Almeida, [2026.12.25 21:37]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/f21698a2c0106501df07f5373af4b69d1a25f03befec5a1e099be4e41920c26f.png)
+[Contexto 2](../../assets/originals/b02070e4587853732ffc7fb314c3e3c675ff6e917f40f87fb8e15e7cc7bc9e63.png)
+[Contexto 3](../../assets/originals/0cdf6152428905c16b88d0ea7a4949e76525a65b06e93f821d3b5ecdcc5f3865.png)
+[Contexto 4](../../assets/originals/fa7ebef6ccb17102dc16261e0b6ac66f02becf5eb4f531850601ec2d4c2c5ff6.png)
+[Contexto 5](../../assets/originals/64363ce7ea0e3d9005d538aa747fe43f194b76502ca2f7df6a80bff46c74f969.png)
+[Contexto 6](../../assets/originals/5ab77d66bac6d4916a0ace2554fe1df8c0e4fa0e814fecc548217d6f3745218f.png)
+[Contexto 7](../../assets/originals/5f7844a965401ab93b8aa6bb2ab6d788a8ffa052b617e08b0b0c306b5498e256.png)
+[Contexto 8](../../assets/originals/75d22c26265bfe7dddc5c8d6ee1204b8ea833e92645e3b289fbcf41e04fa7e49.png)
+
+## Bloco 21
+
+[Imagem de contexto](../../assets/originals/407eaa2d95aac25cc92c025621f98088d0ab2b4efa7ac54ebd0edb8cc3908845.png)
+
+```text
+Leonor, [2026.12.25 21:31]
+Vi muitos agentes a oferecer presentes de Natal, mas todos os oferecem aos seus familiares e membros da equipa. Considero que isso não tem qualquer sentido e que é até enganar o dinheiro da empresa, porque eles já teriam de comprar presentes de qualquer forma
+
+Martim, [2026.12.25 21:31]
+Acho que amanhã posso fazer melhor do que hoje. Com o almoço de família de hoje, já há três familiares que aceitaram juntar-se à minha equipa.
+
+Denis Cabral, [2026.12.25 21:32]
+Calma... seja mais otimista.
+O "gostinho" 🤑 fica na mente por até umas 72hs. até acontecer a experiên$$ia.
+Depois vem o "bichinho" do gostei! Quero mais!!! 🤑🥳🎉🤞🤞🤞
+
+Armando, [2026.12.25 21:32]
+[ Foto ]
+
+Sandra sousa, [2026.12.25 21:32]
+boa noite
+
+João Olívio, [2026.12.25 21:32]
+boa noite presente o natal
+
+Telma Queiroz, [2026.12.25 21:32]
+Boa noite
+
+Lorenzo Barili, [2026.12.25 21:32]
+boa noite
+
+Francisco, [2026.12.25 21:32]
+Sim, acho que se deve tirar o dinheiro do reembolso. Mas se fizeram como o Theodore disse e teve efeito, então não é preciso tirar.
+
+Ferr.:, [2026.12.25 21:33]
+[ Foto ]
+
+Rui Santos, [2026.12.25 21:33]
+voce viu o que o Theodore escreveu????
+
+Duarte, [2026.12.25 21:33]
+A empresa pede-nos para oferecer presentes de Natal às pessoas à nossa volta para nos ajudar a desenvolver a equipa e criar mais oportunidades de rendimento; devemos aproveitar o período de experiência de 100USDT desta vez para convidar mais pessoas à nossa volta a participar.
+
+Josephine Finney, [2026.12.25 21:33]
+👍👍👍
+
+Ferreira, [2026.12.25 21:34]
+A empresa dá-nos o reembolso das prendas de Natal, devemos aproveitar esta oportunidade para desenvolver a equipa.
+
+Leonor, [2026.12.25 21:34]
+Sim, vi. E também o conheço.
+
+Leandro, [2026.12.25 21:34]
+0.59
+
+Lilia, [2026.12.25 21:35]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/75d22c26265bfe7dddc5c8d6ee1204b8ea833e92645e3b289fbcf41e04fa7e49.png)
+[Contexto 2](../../assets/originals/99722ef600ca9a34bf64691038fc0927c912e0393d0afdba0337b7b370a3c60e.png)
+[Contexto 3](../../assets/originals/aff98a3a6b58789a238edd370151c5a1f3434ba6dcdc5233f40b770c495af372.png)
+[Contexto 4](../../assets/originals/496027e34e0827890cd7ea6eab59b0b392dc46d7454258d547fd0ec9a02c6c10.png)
+[Contexto 5](../../assets/originals/46a90a8dca6af1eaa0e4d34e7c93736716eacd6a86fb8150e66b87d0310f084f.png)
+[Contexto 6](../../assets/originals/051a95e817cbffe8b4ab3c3e83e39b20c85c62472bef11327368dd5a0e457edd.png)
+[Contexto 7](../../assets/originals/8d03579d678123e1b67537de4f84c017bafc2a6e736e82328c378498466c6748.png)
+[Contexto 8](../../assets/originals/407eaa2d95aac25cc92c025621f98088d0ab2b4efa7ac54ebd0edb8cc3908845.png)
+
