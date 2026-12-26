@@ -5405,3 +5405,107 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/d2c09d48947f572203b205dc3acc48e01e70920ea4386e39685ad9e721ed28a9.png)
 [Contexto 8](../../assets/originals/980707dee61af6bffcf9276da0dbaf873d0ba2656281bfc4e655835bae369b06.png)
 
+## Bloco 96
+
+[Imagem de contexto](../../assets/originals/48edef52092f67209e5f0c829660e2d918cdcb46d9f0a03110f26a09bc888165.png)
+
+```text
+TIMI, [2026.12.25 18:05]
+🎄 Uma pequena surpresa pode iluminar o dia inteiro de um amigo!
+
+✨ Vamos transmitir alegria e bons votos através de prendas de Natal!
+
+❤️ Que o calor da TIMI entre na vida de mais pessoas através de cada prenda!
+
+Custódio, [2026.12.25 18:09]
+[ Foto ]
+
+Custódio, [2026.12.25 18:09]
+O meu amigo comprou com sucesso o equipamento T5 e juntou-se à TIMI como parceiro. Eu recebo a recompensa da comissão de convite e ainda tenho direito a participar no sorteio. ☺️☺️☺️
+
+Andreia Lima, [2026.12.25 18:09]
+Boa noite TIMI
+
+Gouveia, [2026.12.25 18:11]
+[ Foto ]
+
+Gouveia, [2026.12.25 18:11]
+[ Foto ]
+
+Gouveia, [2026.12.25 18:11]
+[ Foto ]
+
+Aldegunda, [2026.12.25 18:14]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/980707dee61af6bffcf9276da0dbaf873d0ba2656281bfc4e655835bae369b06.png)
+[Contexto 2](../../assets/originals/4f7ab67faaf3a734368388f627a9006a7faf671e2d2405cfb80fce3ec321bc31.png)
+[Contexto 3](../../assets/originals/e1cfcd8dd2e8e78a45856a37c6cdda68999cd0a12facaa3b6a57d1993cf03749.png)
+[Contexto 4](../../assets/originals/5d2314457cb5dd595702235eddf1496dd67f2f08b1ccb8108e93a72e45447fec.png)
+[Contexto 5](../../assets/originals/388776d4092eb163bb936cb13b195fc65c3f6be99560a7973e4245dc2ab998a8.png)
+[Contexto 6](../../assets/originals/c29a46c0af8f1fe94ba03a0c586a935b9881676be9fc47c629768fe988b03332.png)
+[Contexto 7](../../assets/originals/b69c86bf08227e1375cd8346d57ef5b42080bd3f338ba6ee4dd53327ee208554.png)
+[Contexto 8](../../assets/originals/48edef52092f67209e5f0c829660e2d918cdcb46d9f0a03110f26a09bc888165.png)
+
+## Bloco 97
+
+[Imagem de contexto](../../assets/originals/8da47b64b79de7caf48fa2dee01bc6488ed97b10cdd5b72ed0382ef8d19662ef.png)
+
+```text
+TIMI, [2026.12.25 17:52]
+🎄 TIMI — Jantar de Natal! 🎉
+
+Um momento de convívio, partilha e celebração! Vamos celebrar juntos as conquistas deste ano e brindar a um futuro ainda mais brilhante! 🥂
+
+TIMI Mall — Administrador, [2026.12.25 18:00]
+[ Foto ]
+
+TIMI Mall — Administrador, [2026.12.25 18:00]
+🚀🚀🚀Caros parceiros, atenção por favor: faltam 2 horas para o início da compra relâmpago dos produtos de benefício da TIMI Mall!
+
+Hora de Portugal:
+⏰ 20:00 às 21:00
+
+Tendo como referência a hora de Belém, Brasil (GMT-3), o período de compra por tempo limitado é:
+Hora do Brasil
+⏰ 17:00 às 18:00
+
+📌 Esta vez, o pacote de boas-vindas para novos membros tem apenas 100 vagas; ao comprar o pacote de boas-vindas, pode receber um cartão VIP de edição limitada no valor de 2888 dólares.
+
+📌📌📌Atenção: este pacote de boas-vindas destina-se apenas a novos parceiros que nunca compraram antes.
+
+TIMI, [2026.12.25 18:05]
+[ Foto ]
+
+TIMI, [2026.12.25 18:05]
+🎄 Uma pequena surpresa pode iluminar o dia inteiro de um amigo!
+
+✨ Vamos transmitir alegria e bons votos através de prendas de Natal!
+
+❤️ Que o calor da TIMI entre na vida de mais pessoas através de cada prenda!
+
+Custódio, [2026.12.25 18:09]
+[ Foto ]
+
+Custódio, [2026.12.25 18:09]
+O meu amigo comprou com sucesso o equipamento T5 e juntou-se à TIMI como parceiro. Eu recebo a recompensa da comissão de convite e ainda tenho direito a participar no sorteio. ☺️☺️☺️
+
+Andreia Lima, [2026.12.25 18:09]
+Boa noite TIMI
+
+Gouveia, [2026.12.25 18:11]
+[ Foto ]
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48edef52092f67209e5f0c829660e2d918cdcb46d9f0a03110f26a09bc888165.png)
+[Contexto 2](../../assets/originals/2095fe5ece70989ea2190c7c53edda09d4b3be485a69131277aeb721f057f2dc.png)
+[Contexto 3](../../assets/originals/186c148372d5c88e180d0940221268d06efae112c0031a3916f14718f02b9c2e.png)
+[Contexto 4](../../assets/originals/b56b6f77582b12bd7772a95e9407eb52dcce1845d533313df2da6d52fe935a05.png)
+[Contexto 5](../../assets/originals/666f179286071e5731067b0d9cc58d175ac98dbd94ff1d0b417157dd74062c9c.png)
+[Contexto 6](../../assets/originals/e22899f0bea6686d41b98db234db0764eb3f97dea3c3bbc12aa450c3e7ae112a.png)
+[Contexto 7](../../assets/originals/3dc6f9d9336470ec4aab9663750397e279dac2373725d839ecca676732d84686.png)
+[Contexto 8](../../assets/originals/8da47b64b79de7caf48fa2dee01bc6488ed97b10cdd5b72ed0382ef8d19662ef.png)
+
