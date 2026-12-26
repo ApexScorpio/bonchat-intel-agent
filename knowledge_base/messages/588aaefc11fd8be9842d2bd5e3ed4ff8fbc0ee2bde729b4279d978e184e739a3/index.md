@@ -696,3 +696,138 @@ Capturas adicionais deste lote:
 [Contexto 7](../../assets/originals/eceedfa975130aa2f33276eaf87b860bc50cabf98d9d5eca2587793e372fea6a.png)
 [Contexto 8](../../assets/originals/c718153f832188f07d9b3b0eb6c8d9d778c131c0d392240d45d8a07c2467097b.png)
 
+## Bloco 12
+
+[Imagem de contexto](../../assets/originals/48dc18f5bf4b778f42102af85b164d6e6153edb8858f015f2573f6bd5db4444e.png)
+
+```text
+Rui Santos, [2026.12.25 22:05]
+[ Foto ]
+
+Leonor, [2026.12.25 22:05]
+Só expressei o meu ponto de vista, e respeito e defendo o Theodore. Só vi muitas pessoas a aproveitarem-se dos benefícios da empresa para enganar o Theodore. Não compreendo porque é que vocês, como a maior equipa do Theodore, não o ajudam a resolver estas coisas, e em vez disso me criticam e não me deixam publicar a minha opinião.
+
+Denis Cabral, [2026.12.25 22:06]
+👏👏 🙌
+
+Rui Santos, [2026.12.25 22:06]
+Primeiro agentes 5 em Portugal com outro agente 5 na equipa, deve querer dizer que ha muito trabalho feito, tenho pena que certos ignorantes abram a boca para dizer asneiras e. público
+
+Sílvia Diogo, [2026.12.25 22:06]
+👏👏👏👏
+Muito bom 💪💪 
+Sucesso 🤞🤞🤞
+
+Tiago, [2026.12.25 22:07]
+não podemos se limitar temos que fazer a nossa parte e buscar novos membros
+
+Leonor, [2026.12.25 22:08]
+Percebi: são todos da mesma equipa, por isso defendem-se uns aos outros e não reconhecem as próprias falhas. Mas eu não tenho medo de vocês, e vou ultrapassá-los.
+
+Denis Cabral, [2026.12.25 22:08]
+[ Foto ]
+
+Sílvia Diogo, [2026.12.25 22:08]
+Como eu lhe disse o Theodore não anda a dormir e tem assistentes que o ajudam.
+o que você está a fazer é julgar os parceiros, acho que já chega.
+
+Rui Santos, [2026.12.25 22:08]
+como pode saber e estar a afirmar que nao ajudamos o Theodore continua com suposições infundadas
+
+Denis Cabral, [2026.12.25 22:08]
+mais um erro, seu.
+
+Andrea Bispo, [2026.12.25 22:08]
+💪👏👏👏♥️🙏
+
+Duarte, [2026.12.25 22:09]
+Da última vez, na conversa comigo, o Theodore disse que muitos dos nossos parceiros já se juntaram à TIMI há muito tempo e até hoje não fizeram qualquer contribuição para a empresa; sinceramente não sei o que é que este tipo de pessoas faz todos os dias.
+
+Rui Santos, [2026.12.25 22:09]
+Leonor Leonor,  se conhecesse as pessoas,  veria que sao várias a defender,  e nem da mesma equipa somos, mas sim de várias equipas gerais do Theodore
+
+Martim, [2026.12.25 22:09]
+Diz-me lá o que é que trouxeste outra vez para a empresa e para a equipa, o que é que fizeste?
+
+Rhayssa, [2026.12.25 22:10]
+Exactamente! E o nosso papel é aproveitar todas as ferramentas que nos são disponibilizadas! Cada um trabalha a sua maneira e nós não devemos se quer opinar! 
+O importante é atingirmos nossos objetivos e desenvolvermos as nossas equipas ninguém precisa criticar ou julgar ninguém!
+
+Tiago, [2026.12.25 22:11]
+@Rhayssa parabéns 👏
+
+Sílvia Diogo, [2026.12.25 22:11]
+Vou reportar ao Theodore pois já passa das marcas.
+Eu como assistente já lhe pedi para continuar esta conversa no privado e você insiste em continuar a julgar e criticar os parceiros no grupo.
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/c718153f832188f07d9b3b0eb6c8d9d778c131c0d392240d45d8a07c2467097b.png)
+[Contexto 2](../../assets/originals/abfed63ce2773985e238ff1f8ca4bdcd2ef4f89a8f5a94dc696aa431e0fd5648.png)
+[Contexto 3](../../assets/originals/74d9bee334e97bc028b5e080b9f7371cbb632f9eb8c553a603485ef8466893e1.png)
+[Contexto 4](../../assets/originals/eb375033f27556f8fadff0b918da77a646c354973e25b49f306bda709d04d9fa.png)
+[Contexto 5](../../assets/originals/a8c856cbc613635f9a4126a0c1ae14dd6c707d44dae075eb1987523553f63625.png)
+[Contexto 6](../../assets/originals/acc467aabec38e971c055e5ba4f4a36397ee7e8b53cf7547e305e633faffe37d.png)
+[Contexto 7](../../assets/originals/7fa987607a24b42be0c3007b5ac6cc9ba1b8d110fb97d67471b25f2cc03a718b.png)
+[Contexto 8](../../assets/originals/48dc18f5bf4b778f42102af85b164d6e6153edb8858f015f2573f6bd5db4444e.png)
+
+## Bloco 13
+
+[Imagem de contexto](../../assets/originals/b581de68e2593ba6b45de766ea3f45c62339b1cfb21c87b24d682b9595324665.png)
+
+```text
+Rhayssa, [2026.12.25 22:02]
+E sabe quem são da equipa dele? Preocupe-se com a sua equipa!
+
+Duarte, [2026.12.25 22:03]
+Todos têm o direito de expressar a sua opinião. Mas o que todos fazem está à vista de todos; ajudar a TIMI a desenvolver-se e a formar agentes de nível mais elevado é a forma de ajudar o Theodore a consolidar a sua posição de melhor gestor.
+
+Sílvia Diogo, [2026.12.25 22:03]
+Pode acabar com julgamentos aqui no grupo por favor.
+se quer continuar essa conversa faça em privado.
+
+Marisa, [2026.12.25 22:03]
+Um bocadinho inconveniente. um bocadinho de açúcar ajudava. 
+Senhora que azeda, viva a vida
+
+Leonor, [2026.12.25 22:04]
+Então este grupo não está aberto para se comunicar?
+
+Martim, [2026.12.25 22:05]
+Acho que amanhã vou fazer melhor do que hoje. Hoje ofereci 10 presentes e três pessoas registaram-se, amanhã vou esforçar-me mais.
+
+Sílvia Diogo, [2026.12.25 22:05]
+você não está a comunicar, está a julgar quem não conhece
+
+Marisa, [2026.12.25 22:05]
+Comunicar é tudo o que não tem feito.
+
+Denis Cabral, [2026.12.25 22:05]
+Pequenez brutal 😳
+
+Rui Santos, [2026.12.25 22:05]
+[ Foto ]
+
+Rui Santos, [2026.12.25 22:05]
+[ Foto ]
+
+Leonor, [2026.12.25 22:05]
+Só expressei o meu ponto de vista, e respeito e defendo o Theodore. Só vi muitas pessoas a aproveitarem-se dos benefícios da empresa para enganar o Theodore. Não compreendo porque é que vocês, como a maior equipa do Theodore, não o ajudam a resolver estas coisas, e em vez disso me criticam e não me deixam publicar a minha opinião.
+
+Denis Cabral, [2026.12.25 22:06]
+👏👏 🙌
+
+Rui Santos, [2026.12.25 22:06]
+Primeiro agentes 5 em Portugal com outro agente 5 na equipa, deve querer dizer que ha muito trabalho feito, tenho pena que certos ignorantes abram a boca para dizer asneiras e. público
+```
+
+Capturas adicionais deste lote:
+[Contexto 1](../../assets/originals/48dc18f5bf4b778f42102af85b164d6e6153edb8858f015f2573f6bd5db4444e.png)
+[Contexto 2](../../assets/originals/11c6bef432a86be08050cb14d48d53f712799528868427d4909e1015f3b5cb2d.png)
+[Contexto 3](../../assets/originals/59db4c052ed910a9c817409362a8d60ea6ec5665322dea1371bb959a1459c44f.png)
+[Contexto 4](../../assets/originals/002d055516c0369c4c0cb788fd31319bb4b71e4a91df900c279b57fb140fc35f.png)
+[Contexto 5](../../assets/originals/03ba625300a1a9827a04e462d5c0121ef2ee95e9706f515000d14e694d3b1d0c.png)
+[Contexto 6](../../assets/originals/7905254df6374f218431e2574dfca011925e4337f6e0736e5068dda570432a2f.png)
+[Contexto 7](../../assets/originals/2e9d90a6582a50320c78dcf371ee1925fe4b215e87c5364c8df180f19c5da4ef.png)
+[Contexto 8](../../assets/originals/b581de68e2593ba6b45de766ea3f45c62339b1cfb21c87b24d682b9595324665.png)
+
